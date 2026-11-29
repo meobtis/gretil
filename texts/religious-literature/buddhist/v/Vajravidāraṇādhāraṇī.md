@@ -3,18 +3,17 @@ title: Vajravidāraṇādhāraṇī
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_vajravidAraNAdhAraNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vajravidAraNAdhAraNI.xml
-source_edition: '"Āryavajravidāraṇā Nāma Dhāraṇī", in: Dhīḥ 40 (2005), eds. Ngawang
-  Samten and Janardan Pandey, pp. 161-164.'
+source_edition: '"Āryavajravidāraṇā Nāma Dhāraṇī", in: Dhīḥ 40 (2005), eds. Ngawang Samten and Janardan Pandey, pp. 161-164.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -23,20 +22,18 @@ keywords:
 
 Vajravidāraṇā-Dhāraṇī
 
- *(**Vvdh_161**)* 
 āryavajravidāraṇā nāma dhāraṇī
 
 om namo bhagavatyai āryavajravidāraṇāyai |
 
 evaṃ mayā śrutamekasmin samaye bhagavān vajreṣu viharati sma | sarvaśarīraṃ vajramayamadhiṣṭhāya vajrapāṇiśca buddhānubhāvena vajrasamādhiṃ samāpannaḥ | tato vajrapāṇiḥ [sarva]buddhānubhāvena sarvabuddhādhiṣṭhānaṃ [sarvabodhisattvādhiṣṭhā]nañca mahākrodhasambhūtaṃ vajrasāramabhāṣate sma | acchedyamabhedyaṃ satyaṃ dṛḍhaṃ sthiraṃ sarvatrāpratihataṃ sarvatrāparājitaṃ sarvasattvavidrāvaṇakaraṃ sarvasattvotsādanakaraṃ sarvavidyācchedanakaraṃ sarvavidyāstambhanakaraṃ sarvakarmavidhvaṃsanakaraṃ sarvakarmavidrāvaṇakaraṃ sarvagrahotsādanakaraṃ sarvagrahavimokṣaṇakaraṃ sarvabhūtākarṣaṇakaraṃ [sarvabhūtanigrahaṇakaraṃ] sarvavidyāmantrakarmaparāyaṇakaraṃ asiddhānāṃ siddhakaraṃ siddhānāñcāvināśanakaraṃ [sarvakāmapradānakaraṃ] sarvasattvānāṃ rakṣaṇakaraṃ śāntikaṃ pauṣṭikaṃ sarvasattvānāñca stambhanakaraṃ sarvasattvānāṃ ca mohanakaram imaṃ mantraṃ mahāvalaṃ buddhānubhāvena yakṣendro vajrapāṇiḥ pratyabhāṣat |
 
-om namo ratnatrayāya | namaścaṇḍavajrapāṇaye | mahāyakṣasenāpataye | tadyathā - om truṭa truṭa troṭaya troṭaya sphuṭa sphuṭa sphoṭaya sphoṭaya ghurṇa ghurṇa ghurṇāpaya (**Vvdh_162**) ghurṇāpaya sarvasattvānāṃ vibodhaya vibodhaya sambodhaya sambodhaya bhrama bhrama saṃbhrāmaya saṃbhrāmaya sarvabhūtāni kuṭa kuṭa saṃkuṭaya saṃkuṭaya sarvaśatrūn ghaṭa ghaṭa saṃdhāṭaya saṃghāṭaya sarvavidyā vajra vajrasphoṭaya vajra vajra kaṭa vajra vajra maṭa vajra vajra matha vajra vajra aṭṭahāsanīlavajrasuvajrāya svāhā | om he fullu nirufullu nigṛhṇa kullu mili cullu kuru kullu vajravijayāya svāhā | om kilikīlāya svāhā | om kaṭa kaṭa maṭa maṭa raṭa raṭa moṭana pramoṭanāya svāhā | om cara nicara hara hara sara sara māraya vajravidāraṇāya svāhā |
+om namo ratnatrayāya | namaścaṇḍavajrapāṇaye | mahāyakṣasenāpataye | tadyathā - om truṭa truṭa troṭaya troṭaya sphuṭa sphuṭa sphoṭaya sphoṭaya ghurṇa ghurṇa ghurṇāpaya ghurṇāpaya sarvasattvānāṃ vibodhaya vibodhaya sambodhaya sambodhaya bhrama bhrama saṃbhrāmaya saṃbhrāmaya sarvabhūtāni kuṭa kuṭa saṃkuṭaya saṃkuṭaya sarvaśatrūn ghaṭa ghaṭa saṃdhāṭaya saṃghāṭaya sarvavidyā vajra vajrasphoṭaya vajra vajra kaṭa vajra vajra maṭa vajra vajra matha vajra vajra aṭṭahāsanīlavajrasuvajrāya svāhā | om he fullu nirufullu nigṛhṇa kullu mili cullu kuru kullu vajravijayāya svāhā | om kilikīlāya svāhā | om kaṭa kaṭa maṭa maṭa raṭa raṭa moṭana pramoṭanāya svāhā | om cara nicara hara hara sara sara māraya vajravidāraṇāya svāhā |
 
 om chinda chinda bhinda bhinda mahākilikīlāya svāhā | om bandha bandha krodha krodha vajrakilikīlāya svāhā | om curu curu caṇḍakilikīlāya svāhā | om trāsaya trāsaya vajrakilikīlāya svāhā | om hara hara vajradharāya svāhā | om prahara prahara vajraprabhañjanāya svāhā | om matisthiravajra śrutisthiravajra pratisthiravajra mahāvajra apratihatavajra amoghavajra aihivajra śīghraṃ vajrāya svāhā | om dhara dhara dhiri dhiri dhuru dhuru sarvavajrakulamāvartāya svāhā | amukaṃ māraya phaṭ |
 
 om namaḥ samantavajrāṇām | sarvabalamāvartaya mahābale kaṭabale tatale acale maṇḍalamaye ativajra mahābale vegaraṇa ajite jvala jvala tiṭi tiṭi ti(piṃ)ṅgale daha daha tejovati tili tili bandha bandha mahābale vajrāṅkuśajvālāya svāhā |
 
- *(**Vvdh_163**)* 
 om namo ratnatrayāya | namaścaṇḍavajrapāṇaye mahāyakṣasenāpataye | tadyathā - om hara hara vajra matha matha vajra dhuna dhuna vajra daha daha vajra paca paca vajra dhara dhara vajra dhāraya dhāraya vajra dāruṇa dāruṇa vajra chinda chinda vajra bhinda bhinda vajra hūṃ phaṭ |
 
 om namaścaṇḍavajrakrodhāya | om hulu hulu tiṣṭha tiṣṭha bandha bandha hana hana amṛte hūṃ phaṭ | hṛdayopahṛdayamūlamantraḥ ||
@@ -63,7 +60,6 @@ te ca sarve ca duṣṭātmā upasargā sudāruṇāḥ ||
 tejo 'sya ca praśāmyeta samastā sarvamāpnutā |  
 āyuśca barddhate puṇyaṃ sarvapāpairvimokṣitā ||
 
- *(**Vvdh_164**)* 
 maṇisarṣapadūrvābhirratnākṣatasacandanaiḥ |  
 vajragranthitapuṣpaiśca jalāmāpūryakāñcanam ||
 

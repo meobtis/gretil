@@ -3,19 +3,18 @@ title: Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_asaGga-trizatikAyAH-prajJApAramitAyAH-kArikAsaptatiH
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-trizatikAyAH-prajJApAramitAyAH-kArikAsaptatiH.xml
 author: Asaṅga
-source_edition: 'G. Tucci: Minor Buddhist Texts, part I. Roma 1956 (Serie Orientale
-  Roma, 9), pp. 54-92.'
+source_edition: 'G. Tucci: Minor Buddhist Texts, part I. Roma 1956 (Serie Orientale Roma, 9), pp. 54-92.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -25,235 +24,239 @@ keywords:
 Asaṅga: Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ
 
 paramo 'nugraho jñeyaḥ śārīraḥ saparigrahaḥ /  
-prāptāprāptāvihānau ca paramā syāt parīndanā // TśPk_1
+prāptāprāptāvihānau ca paramā syāt parīndanā // 1 //
 
 vipulaḥ paramo 'tyanto 'viparyastaś *ca* cetasi /  
-upakārāśayaḥ sthānaṃ yāne 'smin guṇapūritaḥ // TśPk_2
+upakārāśayaḥ sthānaṃ yāne 'smin guṇapūritaḥ // 2 //
 
 dānaṃ pāramitāṣatkam āmiṣābhayadharmataḥ /  
-ekadvayatrayeṇeha pratipat sā 'pratiṣṭhitā // TśPk_3
+ekadvayatrayeṇeha pratipat sā 'pratiṣṭhitā // 3 //
 
 ātmabhāve pratikṛtau vipāke cāpy asaktatā /  
-apravṛttitadanyārthapravṛttiparivarjane // TśPk_4
+apravṛttitadanyārthapravṛttiparivarjane // 4 //
 
 pragraho maṇḍale tredhā nimittāc cittavāraṇam /  
-uttarottarasaṃdehajanmataś ca nivāraṇā // TśPk_5
+uttarottarasaṃdehajanmataś ca nivāraṇā // 5 //
 
 saṃskṛtatvena saṃkalpya saṃpat prāptau nivāryate /  
-trailakṣaṇyānyathābhāvāt tadabhāvāt tathāgataḥ // TśPk_6
+trailakṣaṇyānyathābhāvāt tadabhāvāt tathāgataḥ // 6 //
 
 sahetuphalagāmbhīryadeśanāsmin yugādhame /  
-na niṣphalā yataḥ santi bodhisattvās trayānvitāḥ // TśPk_7
+na niṣphalā yataḥ santi bodhisattvās trayānvitāḥ // 7 //
 
 śikṣayopāsānāt pūrvaṃ kuśalasyāvaropaṇāt /  
-śīlavanto 'nyabuddheṣu guṇavantaś ca kīrtitāḥ // TśPk_8
+śīlavanto 'nyabuddheṣu guṇavantaś ca kīrtitāḥ // 8 //
 
 sapudgaleṣu dharmeṣu saṃjñāyā viprahāṇataḥ /  
-prajñāvantaś ca saṃjñāyā aṣṭadhāṣṭārthabhedataḥ // TśPk_9
+prajñāvantaś ca saṃjñāyā aṣṭadhāṣṭārthabhedataḥ // 9 //
 
 pṛthagbhāvena saṃtatyā vṛtter ājīvitasthiteḥ /  
-punaś ca gatilīnatvād ātmasaṃjñā caturvidhā // TśPk_10
+punaś ca gatilīnatvād ātmasaṃjñā caturvidhā // 10 //
 
 sarvābhāvād abhāvasya sadbhāvān nābhilāpyataḥ /  
-abhilāpaprayogāc ca dharmasaṃjñā caturvidhā // TśPk_11
+abhilāpaprayogāc ca dharmasaṃjñā caturvidhā // 11 //
 
 adhimuktivaśāt teṣāṃ bhūtasaṃjñā prasādataḥ /  
-yathārutāgrahāt saṃyagdeśitatvasya codgrahāt // TśPk_12
+yathārutāgrahāt saṃyagdeśitatvasya codgrahāt // 12 //
 
 phalato na mitā buddhaiḥ praṇidhijñānalakṣitāḥ /  
-Iābhasatkārakāmānāṃ tadvādavinivṛttaye // TśPk_13
+Iābhasatkārakāmānāṃ tadvādavinivṛttaye // 13 //
 
 asthānād ānukūlyāc ca dharmeṣv adhigamasya hi /  
-kolasyeva parityāgo dharme saṃdhis tato mataḥ // TśPk_14
+kolasyeva parityāgo dharme saṃdhis tato mataḥ // 14 //
 
 nairmāṇikena no buddho dharmo nāpi ca deśitaḥ /  
-deśitas tu dvayāgrāhyo 'vācyo 'vākpathalakṣaṇāt // TśPk_15
+deśitas tu dvayāgrāhyo 'vācyo 'vākpathalakṣaṇāt // 15 //
 
 grahaṇadeśaṇā cāsya nāpārthā pu*ṇya*saṃgrahāt /  
-puṇyaṃ bodhyanupastaṃbhād *upas*taṃbhād dvayasya ca // TśPk_16
+puṇyaṃ bodhyanupastaṃbhād *upas*taṃbhād dvayasya ca // 16 //
 
 svābhāvikāptihetutvāt tadanyasya ca janmanaḥ /  
-kaivalyād buddhadharmāṇām agryatvaṃ puṇyasādhanam // TśPk_17
+kaivalyād buddhadharmāṇām agryatvaṃ puṇyasādhanam // 17 //
 
 agrāhyānabhilapyatvaṃ svaphalānām anudgrahāt /  
-dvayāvaraṇanirmokṣāt subhūtāv araṇādvayaṃ // TśPk_18
+dvayāvaraṇanirmokṣāt subhūtāv araṇādvayaṃ // 18 //
 
 buddhadīpaṃkarāgrāhād vakyenādhigamasya hi /  
-tataś cādhigame siddhā agrāhyānabhilāpyatā // TśPk_19
+tataś cādhigame siddhā agrāhyānabhilāpyatā // 19 //
 
 jñānaniṣyandavijñaptimātratvāt kṣetranodgrahaḥ /  
-avigrahatvād agratvād avyūha*ṃ* vyūhatā matā // TśPk_20
+avigrahatvād agratvād avyūha*ṃ* vyūhatā matā // 20 //
 
 sumeror iva rājatve saṃbhoge nāsti codgrahaḥ /  
-sāsravatvena cābhāvāt saṃskṛtatvena cāsya hi // TśPk_21
+sāsravatvena cābhāvāt saṃskṛtatvena cāsya hi // 21 //
 
 bahutvabhedakhyātyarthaṃ viśeṣasya ca siddhaye /  
-paurvāparyeṇa puṇyasya punar dṛṣṭāntadeśanā // TśPk_22
+paurvāparyeṇa puṇyasya punar dṛṣṭāntadeśanā // 22 //
 
 dvayasya pātrīkaraṇān niṣyandatvamahatvataḥ /  
-asaṃkleśasya hetutvād dhīnābhibhavanād api // TśPk_23
+asaṃkleśasya hetutvād dhīnābhibhavanād api // 23 //
 
 tatphalaśreṣṭhaduḥkhatvād durlabhārthottamārthataḥ /  
-jñeyāpāramitatvāc ca parāsādhāraṇatvataḥ // TśPk_24
+jñeyāpāramitatvāc ca parāsādhāraṇatvataḥ // 24 //
 
 gāḍhagaṃbhīrabhāvāc ca parasūtraviśiṣṭataḥ /  
-mahāśuddhānvayatvāc ca puṇyāt puṇyaṃ viśiṣyate // TśPk_25
+mahāśuddhānvayatvāc ca puṇyāt puṇyaṃ viśiṣyate // 25 //
 
 sahiṣṇutā ca caryāyāṃ duṣkarāyāṃ śubhā yataḥ /  
-tadguṇāparimāṇatvād agrārthena nirucyate // TśPk_26
+tadguṇāparimāṇatvād agrārthena nirucyate // 26 //
 
 ātmavyāpādasaṃjñāyā abhāvād duḥkhatā na ca /  
-sasukhā karuṇābhāvāc caryāduḥkhaphalā tataḥ // TśPk_27
+sasukhā karuṇābhāvāc caryāduḥkhaphalā tataḥ // 27 //
 
 cittātyāgābhinirhāre yatna*ḥ* kāryo dṛḍho yataḥ /  
-kṣāntipāramitāprāptau tatprāyogika eva ca // TśPk_28
+kṣāntipāramitāprāptau tatprāyogika eva ca // 28 //
 
 pratipattiś ca sattvārthā vijñeyā hetubhāvataḥ /  
-sattvavastunimittāt tu vijñeyā parivarjitā // TśPk_29
+sattvavastunimittāt tu vijñeyā parivarjitā // 29 //
 
 nāmaskandhāś ca tadvastu tatsaṃjñāpagamāj jine /  
-tadabhāvo hi buddhānāṃ tattvadarśanayogataḥ // TśPk_30
+tadabhāvo hi buddhānāṃ tattvadarśanayogataḥ // 30 //
 
 phalāpratiṣṭhito mārgas tatphalasyāpi kāraṇam /  
-buddhānāṃ bhūtavāditvāt tac ca jñeyaṃ caturvidham // TśPk_31
+buddhānāṃ bhūtavāditvāt tac ca jñeyaṃ caturvidham // 31 //
 
 pratijñā hīnayānasya mahāyānasya deśanā /  
-sarvavyākaraṇānāṃ ca na visaṃvādinī yataḥ // TśPk_32
+sarvavyākaraṇānāṃ ca na visaṃvādinī yataḥ // 32 //
 
 aprāpter ānukulyāc ca na satyā na mṛṣā matā /  
-yathārutaniveśasya pratipakṣeṇa deśanā // TśPk_33
+yathārutaniveśasya pratipakṣeṇa deśanā // 33 //
 
 x x x x x x x x x x x x x .*a*lābhatā /  
-ajñānāt sapratiṣṭhena jñānād anyena lābhatā // TśPk_34
+ajñānāt sapratiṣṭhena jñānād anyena lābhatā // 34 //
 
 tamaḥprakāśam ajñānaṃ jñānam ālokavan mata*m* /  
-pratipakṣavipakṣasya lābhahānyāmukhatvataḥ // TśPk_35
+pratipakṣavipakṣasya lābhahānyāmukhatvataḥ // 35 //
 
 yādṛśyā pratipa*ttyā* x x x x x x x x x /  
-yat karmikā ca sā dharme pratipattis tad ucyate // TśPk_36
+yat karmikā ca sā dharme pratipattis tad ucyate // 36 //
 
 vyañjane trividhā dharmadharatve śrutavistare /  
-arthasya parato 'dhyātmam āptau śravaṇacintanāt // TśPk_37
+arthasya parato 'dhyātmam āptau śravaṇacintanāt // 37 //
 
 x x x x x x x x x x x x *pari*pācane /  
-vastukālamahatvena puṇyāt puṇyaṃ viśiṣyate // TśPk_38
+vastukālamahatvena puṇyāt puṇyaṃ viśiṣyate // 38 //
 
 agocaratvaṃ kaivalyaṃ mahātmāśritatā tathā /  
-durlabhaśravatā caiva dhātupuṣṭir anu*ttarā* // TśPk_39
+durlabhaśravatā caiva dhātupuṣṭir anu*ttarā* // 39 //
 
-x x x x x x x x x x x *pātra*tāśraye /  
-śodhanāvaraṇānāṃ ca kṣiprābhijñātvam eva ca // TśPk_40
+x x x x x x x x x x x *pātra*tāśraye /
+
+śodhanāvaraṇānāṃ ca kṣiprābhijñātvam eva ca // 40 //
 
 vicitraIokasaṃpattivipākaḥ sumahānn api /  
-karmāṇi etāni dharme pratipatter matā*ni* x // TśPk_41
+karmāṇi etāni dharme pratipatter matā*ni* x // 41 //
 
-x x x x x x x x x *bodhisat*tvakalpanā /  
-cittāvaraṇam ākhyātaṃ yac cittam apratiṣṭhitaṃ // TśPk_42
+x x x x x x x x x *bodhisat*tvakalpanā /
+
+cittāvaraṇam ākhyātaṃ yac cittam apratiṣṭhitaṃ // 42 //
 
 paścādvyākaraṇān no ca caryā dīpaṃkare parā /  
-bodhis tac caryayā tulyā na sa x x x x x x // TśPk_43
+bodhis tac caryayā tulyā na sa x x x x x x // 43 //
 
 x x x x x x x x na mṛṣā paridīpitā /  
-dharmās tato buddhadharmāḥ sarve 'bhāvasvalakṣaṇāḥ // TśPk_44
+dharmās tato buddhadharmāḥ sarve 'bhāvasvalakṣaṇāḥ // 44 //
 
 dharmakāyena buddhas tu mataḥ *saḥ* puruṣopamaḥ /  
-nirāvaraṇato x x x x x x x x x x x // TśPk_45
+nirāvaraṇato x x x x x x x x x x x // 45 //
 
 *guṇamahā*tmyataś cāpi mahākāyaḥ sa eva hi /  
-abhāvakāyabhāvāc ca akāyo 'sau nirucyate // TśPk_46
+abhāvakāyabhāvāc ca akāyo 'sau nirucyate // 46 //
 
 dharmadhātāv akuśalaḥ sattvanirvāpaṇe matiḥ /  
-kṣetrāṇāṃ śodhane caiva x x x x x x x x // TśPk_47
+kṣetrāṇāṃ śodhane caiva x x x x x x x x // 47 //
 
 *sattvānāṃ bodhisattvā*nāṃ dharmān yaś ca nairātmakān /  
-buddhyādhimucyate 'nārya āryo dhīmān sa kaṭhyate // TśPk_48
+buddhyādhimucyate 'nārya āryo dhīmān sa kaṭhyate // 48 //
 
 nopalambhe 'pi dharmāṇāṃ cakṣur na hi na vidyate /  
-buddhānāṃ pañcadhā t*ac ca vitathārthasya darśanāt* // TśPk_49
+buddhānāṃ pañcadhā t*ac ca vitathārthasya darśanāt* // 49 //
 
-*nānāvithatavi*jñapteḥ sṃṛtyupasthānavarjanāt /  
-nirādhāraprabandho 'syā vitathāto nirucyate // TśPk_50
+*nānāvithatavi*jñapteḥ sṃṛtyupasthānavarjanāt /
+
+nirādhāraprabandho 'syā vitathāto nirucyate // 50 //
 
 jñānasyādhārato jñeyā puṇye vitathatā na ca /  
-tataḥ puṇyanimittaṃ hi puna*r dṛṣṭāntakīrtanam* // TśPk_51
+tataḥ puṇyanimittaṃ hi puna*r dṛṣṭāntakīrtanam* // 51 //
 
-*na dharmakāyaniṣpattir anu*vyañjanam ucyate /  
-na ca lakṣaṇasaṃpattis tad akāyatvato matā // TśPk_52
+*na dharmakāyaniṣpattir anu*vyañjanam ucyate /
+
+na ca lakṣaṇasaṃpattis tad akāyatvato matā // 52 //
 
 dharmakāyāvinirbhāgān na dvayaṃ na tathāgataḥ /  
-saṃpattir ucyate bhūyo dvayaṃ nāsty astitā tataḥ // TśPk_53
+saṃpattir ucyate bhūyo dvayaṃ nāsty astitā tataḥ // 53 //
 
 x x x x x x x x x x x x x *ka*lpitā /  
-dharmakāyāvinirbhāgād deśanāpy asvalakṣaṇā // TśPk_54
+dharmakāyāvinirbhāgād deśanāpy asvalakṣaṇā // 54 //
 
 deśyadaiśikagāṃbhīryaśraddhā na ca na santi hi /  
-na sattvā nāpi cāsattvās te 'nāryārya x x x x // TśPk_55
+na sattvā nāpi cāsattvās te 'nāryārya x x x x // 55 //
 
 x x x x x x x x jñeyā bodhir anuttarā /  
-na vṛddhyā dharmadhātau hi śuddhisāmyāt svala*kṣa*ṇāt // TśPk_56
+na vṛddhyā dharmadhātau hi śuddhisāmyāt svala*kṣa*ṇāt // 56 //
 
 upāyānuttaratvāc ca sāsravatvād adharmataḥ /  
-śubhā na dharmā x x x x x x x x x x x // TśPk_57
+śubhā na dharmā x x x x x x x x x x x // 57 //
 
 *naiva*? cāvyākṛtatve 'pi deśanā 'prāptaye matā /  
-dharmaratnaṃ tataś caikaṃ ratnād anyād viśiṣyate // TśPk_58
+dharmaratnaṃ tataś caikaṃ ratnād anyād viśiṣyate // 58 //
 
 saṃkhyāprabhavajātīnāṃ saṃbandhasya viśeṣaṇe /  
-x x x x x x x x x x x x x *labh*yate // TśPk_59
+x x x x x x x x x x x x x *labh*yate // 59 //
 
 samatvād dharmadhātoś ca na sattvā mocitā jinaiḥ /  
-sahanāmnā yataḥ skandhā dharmadhātvabahirgatāḥ // TśPk_60
+sahanāmnā yataḥ skandhā dharmadhātvabahirgatāḥ // 60 //
 
 ātmagrāhasamo dosas ta x x x x x x x /  
-x x x x x grāhe hi agrāhagrāhatā matā // TśPk_61
+x x x x x grāhe hi agrāhagrāhatā matā // 61 //
 
 na caiva rūpakāyena so 'numeyas tathāgataḥ /  
-dharmakāyo yataś cakravartī mābhūt tathāgataḥ // TśPk_62
+dharmakāyo yataś cakravartī mābhūt tathāgataḥ // 62 //
 
 na ca lakṣaṇavaipākyapu*ṇy*. x x x x x x /  
-*dharmakāya*sya lābho hi upāyo yad vilakṣaṇaḥ // TśPk_63
+*dharmakāya*sya lābho hi upāyo yad vilakṣaṇaḥ // 63 //
 
 rūpānuśravamātreṇa na buddhajñaḥ pṛthagjanaḥ /  
-tathatādharmakāyo hi yato 'vijñānagocaraḥ // TśPk_64
+tathatādharmakāyo hi yato 'vijñānagocaraḥ // 64 //
 
 na ca puṇyas x x x x x x x x x x x x /  
-kṣāntilābhe 'pi nocchedo nirmalasyāsya lābhataḥ // TśPk_65
+kṣāntilābhe 'pi nocchedo nirmalasyāsya lābhataḥ // 65 //
 
 punaḥ puṇyanimittaṃ hi tasmād dṛṣṭāntadeśanā /  
-tat puṇyasyāvipākatvān nodgrahaḥ saparigrahaḥ // TśPk_66
+tat puṇyasyāvipākatvān nodgrahaḥ saparigrahaḥ // 66 //
 
 tan nirmāṇaphalaṃ teṣā*ṃ puṇya* x x x x x x /  
-anābhogena yat karma buddhāḥ kurvanti dikṣu ca // TśPk_67
+anābhogena yat karma buddhāḥ kurvanti dikṣu ca // 67 //
 
 gatyādayas tu nirmāṇair buddhās tv avicalāḥ sadā /  
-dharmadhātau ca tatsthānaṃ naikatvānyatvato matam // TśPk_68
+dharmadhātau ca tatsthānaṃ naikatvānyatvato matam // 68 //
 
 rajomaṣīkriyā dhātor dṛ*ṣṭāntas tasya dyota*kaḥ /  
-maṣīkara*ṇa*tā kleśakṣayasyeha nidarśanam // TśPk_69
+maṣīkara*ṇa*tā kleśakṣayasyeha nidarśanam // 69 //
 
 asaṃcayatvāpiṇḍatvam anekatvanidarśanam /  
-saṃhatasthānatā tasmin nānyatve ca nidarśanam // TśPk_70
+saṃhatasthānatā tasmin nānyatve ca nidarśanam // 70 //
 
 vyavahāramātratāyā *bālā*nām udgraho 'nyathā /  
-dvayābhāvān na bodhyāptiḥ prahāṇād ātmadharmayoḥ // TśPk_71
+dvayābhāvān na bodhyāptiḥ prahāṇād ātmadharmayoḥ // 71 //
 
 tasmād dṛṣṭir adṛṣṭiś ca nairarthyābhūtakalpataḥ /  
-sūkṣmam āvaraṇaṃ hy etat tathā jñānāt pra*hīyate* // TśPk_72
+sūkṣmam āvaraṇaṃ hy etat tathā jñānāt pra*hīyate* // 72 //
 
 jñānadvayasamādhānapraheyaṃ tac ca deśitam /  
-nirmāṇaiḥ kaśaṇāt puṇyaṃ tad buddhānāṃ na nākṣayam // TśPk_73
+nirmāṇaiḥ kaśaṇāt puṇyaṃ tad buddhānāṃ na nākṣayam // 73 //
 
 nirmito 'smīti cātmānaṃ kāśayantas tathāgatāḥ /  
-prakāśayanti nā*tmānaṃ* tasmāt sā kāśanā satī // TśPk_74
+prakāśayanti nā*tmānaṃ* tasmāt sā kāśanā satī // 74 //
 
 saṃskāro na tathā nānyaṃ nirvāṇaṃ hi tathāgate /  
-navadhā saṃbhūtasyeha saṃyagjñānaparīkṣaṇāt // TśPk_75
+navadhā saṃbhūtasyeha saṃyagjñānaparīkṣaṇāt // 75 //
 
 dṛṣṭir nimittaṃ vijñānaṃ pratiṣṭhādehabhogatā /  
-atītaṃ vartamānaṃ ca parīkṣyaṃ cāpy anāgatam // TśPk_76
+atītaṃ vartamānaṃ ca parīkṣyaṃ cāpy anāgatam // 76 //
 
 lakṣaṇasyopabhogasya pravṛtteś ca parīkṣaṇāt /  
-nirmalāṃ *teṣu* vaśitāṃ saṃskāreṣu samāpnute // TśPk_77
+nirmalāṃ *teṣu* vaśitāṃ saṃskāreṣu samāpnute // 77 //
 
 triśatikāyāḥ prajñāpāramitā*yāḥ* kārikāsaptatiḥ samāptā // //
 

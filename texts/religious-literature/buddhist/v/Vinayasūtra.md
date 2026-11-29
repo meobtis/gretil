@@ -3,6 +3,7 @@ title: Vinayasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_vinayasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vinayasUtra.xml
@@ -12,12732 +13,7366 @@ contributors:
 - 'contribution to GRETIL: Yoshiyasu Yonezawa et al.'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Vinayasūtra
 
-[1a1] // slob dpon yon tan 'od gyis mdzad pa'i 'dul ba mdo ba'i lags so / shri la
+// slob dpon yon tan 'od gyis mdzad pa'i 'dul ba mdo ba'i lags so / shri la a ka ras bris ga xiv.1 vinayasūtram guṇaprabha (62 patra) Bhadantaguṇaprabhaviracitaṃ [mūlasarvāstivādīyaṃ] vinayasūtram /
 
-a ka ras bris ga xiv.1 vinayasūtram guṇaprabha (62 patra)
+## Vastu 1
 
-Bhadantaguṇaprabhaviracitaṃ
+### \*1. pravrajyāvastu
 
-[mūlasarvāstivādīyaṃ]
+### \*\*(1,1) śrāmaṇeratvopanayam
 
-vinayasūtram /
+/ / namo buddhāya /
 
-## Section 1
+/ atha niryāṇavṛttaṃ / // 1.1 //
 
-#### *Vin_1. pravrajyāvastu
+/ sarvasmin\* sannipatite saṃghe kṛtedaṃ veṣaṃ nipatya pragṛhītāñjalim utkuṭusthaṃ vṛddhāntaṃ yācivantaṃ trir jñapticaturthena karmaṇā saha pravrajyopasaṃpadāv upanayeyur iti purākalpaḥ / // 1.2 //
 
-#### **(Vin_1,1) śrāmaṇeratvopanayam
+/ niśritasya kañcid bhikṣuṃ tatropādhyāyatayā pravrajyopasampadau / // 1.3 //
 
-[1b1] / / namo buddhāya /
+/ pṛṣṭvāntarāyikaṃ pariśuddhāya pūrvopādhyāyatvenāvakāśaṃ kuryāt\* / // 1.4 //
 
-/ atha niryāṇavṛttaṃ /
+/ nānupapannasya pūrvam upāsakatvaśrāmaṇeratvabhikṣutvānām uttaram / // 1.5 //
 
-### Section 2
+śaraṇagatyabhyupagamavacanopakramam upāsakatvaśrāmaṇeratvābhyupagamavacanaṃ kurvīta / // 1.6 //
 
-/ sarvasmin* sannipatite saṃghe kṛtedaṃ veṣaṃ nipatya pragṛhītāñjalim utkuṭusthaṃ vṛddhāntaṃ yācivantaṃ trir jñapticaturthena karmaṇā saha pravrajyopasaṃpadāv upanayeyur iti purākalpaḥ /
+/ anantaram asya śikṣotkīrtanam abhyupagamarūpeṇa / // 1.7 //
 
-### Section 3
+/ svayam upāsakatām upanīyārocakāya saṃghasyārpayet\* bhikṣave / // 1.8 //
 
-/ niśritasya kañcid bhikṣuṃ tatropādhyāyatayā pravrajyopasampadau /
+/ kañcit pariśuddhya tīti pṛṣṭvā śuddham ārocayet\* / // 1.9 //
 
-### Section 4
+/ sarvasannipātena vā saṃniṣaṇṇe 'nulayanam vā / // 1.10 //
 
-/ pṛṣṭvāntarāyikaṃ pariśuddhāya pūrvopādhyāyatvenāvakāśaṃ [1b2] kuryāt* /
+/ sacet\* pariśuddhyatīti sarve brūyuḥ / // 1.11 //
 
-### Section 5
+/ upādhyāyaṃ yācet\* / // 1.12 //
 
-/ nānupapannasya pūrvam upāsakatvaśrāmaṇeratvabhikṣutvānām uttaram /
+/ keśasmaśrv avatārayetācūḍaṃ / // 1.13 //
 
-### Section 6
+/ avatāryatāṃ cūḍeti pṛṣṭenānujñāte tāṃ\* / // 1.14 //
 
-śaraṇagatyabhyupagamavacanopakramam upāsakatvaśrāmaṇeratvābhyupagamavacanaṃ kurvīta /
+/ snāyāt\* / // 1.15 //
 
-### Section 7
+/ upādhyāyaḥ kāṣāyāṇi vastrāṇi dadyāt\* / // 1.16 //
 
-/ anantaram asya śikṣotkīrtanam abhyupagamarūpeṇa /
+/ pādayor nipatya pratigṛhnīt\* / // 1.17 //
 
-### Section 8
+/ upādhyāyaḥ prāvṛṇuyāt\* // 1.18 //
 
-/ svayam upāsakatām upanīyārocakāya saṃghasyārpayet* bhikṣave /
+vyañjanaṃ pratyevekṣetāsaṃcetitaṃ // 1.19 //
 
-### Section 9
+pravrajyām upanayet\* śaraṇagamanopakramaṃ / // 1.20 //
 
-/ kañcit pariśuddhya tīti pṛṣṭvā śuddham ā[1b3]rocayet* /
+/ yājñānantaram vā / // 1.21 //
 
-### Section 10
+/ śramaṇeratvopanāyine ryayet\* bhikṣave / // 1.22 //
 
-/ sarvasannipātena vā saṃniṣaṇṇe 'nulayanam vā /
+/ kañcit pariśuddhyatīti pṛṣṭvā śuddham upanayet\* / // 1.23 //
 
-### Section 11
+/ sa ācāryaḥ / // 1.24 //
 
-/ sacet* pariśuddhyatīti sarve brūyuḥ /
+/ raho nuśāsakakarmakārakaniḥśrayadāyakapāṭhakāś ca / // 1.25 //
 
-### Section 12
+/ vṛtte rthe bhūtatvaṃ / // 1.26 //
 
-/ upādhyāyaṃ yācet* /
+/ abhyupagatāv upādhyāyasya yājñāyāṃ tad udbhūti / // 1.27 //
 
-### Section 13
+/ āvṛttau tṛtīye ṅśe ntyāyāṃ vṛttatvaṃ / // 1.28 //
 
-/ keśasmaśrv avatārayetācūḍaṃ /
+/ tadyathā parotkīrtanakāle śrāmaṇeratvasya / // 1.29 //
 
-### Section 14
+/ paścime tropādhyāyatvasya / // 1.30 //
 
-/ avatāryatāṃ cūḍeti pṛṣṭenānujñāte tāṃ* /
+/ paryanto niḥśreyadānasyaikarātraṃ niḥśrayatvena pratyupasthānaṃ / // 1.31 //
 
-### Section 15
+/ pāṭhasya trir ekagāthāparivartanaṃ / // 1.32 //
 
-/ snāyāt* /
+/ nāpāṭhanābhiprāyeṇoccāraṇe pāṭhatvaṃ / // 1.33 //
 
-### Section 16
+/ nānyathaināv upapadayet\* // 1.34 //
 
-/ upādhyāyaḥ kāṣāyāṇi vastrāṇi dadyāt* /
+naivam anyaṃ / // 1.35 //
 
-### Section 17
+### Chapter 36
 
-/ pādayor nipatya pratigṛhnīt* /
-
-### Section 18
-
-/ upādhyāyaḥ prāvṛṇuyā[1b4]t* //
-
-### Section 19
-
-vyañjanaṃ pratyevekṣetāsaṃcetitaṃ //
-
-### Section 20
-
-pravrajyām upanayet* śaraṇagamanopakramaṃ /
-
-### Section 21
-
-/ yājñānantaram vā /
-
-### Section 22
-
-/ śramaṇeratvopanāyine ryayet* bhikṣave /
-
-### Section 23
-
-/ kañcit pariśuddhyatīti pṛṣṭvā śuddham upanayet* /
-
-### Section 24
-
-/ sa ācāryaḥ /
-
-### Section 25
-
-/ raho nuśāsakakarmakārakaniḥśrayadāyakapāṭhakāś ca /
-
-### Section 26
-
-/ vṛtte rthe bhūtatvaṃ /
-
-### Section 27
-
-/ abhyupagatāv u[1b5]pādhyāyasya yājñāyāṃ tad udbhūti /
-
-### Section 28
-
-/ āvṛttau tṛtīye ṅśe ntyāyāṃ vṛttatvaṃ /
-
-### Section 29
-
-/ tadyathā parotkīrtanakāle śrāmaṇeratvasya /
-
-### Section 30
-
-/ paścime tropādhyāyatvasya /
-
-### Section 31
-
-/ paryanto niḥśreyadānasyaikarātraṃ niḥśrayatvena pratyupasthānaṃ /
-
-### Section 32
-
-/ pāṭhasya trir ekagāthāparivartanaṃ /
-
-### Section 33
-
-/ nāpāṭhanābhiprāyeṇoccāraṇe pāṭhatvaṃ /
-
-### Section 34
-
-/ nānyathaināv upapadayet* //
-
-### Section 35
-
-[1b6] naivam anyaṃ /
-
-### Section 36
-
-/ nānuktvā sahitam arthahetor nāma gṛhnāmīty upādhyāyanāma gṛhnīyāt*
+/ nānuktvā sahitam arthahetor nāma gṛhnāmīty upādhyāyanāma gṛhnīyāt\* // 1.36 //
 
 // śrāmaṇeratvopanayavidhiḥ //
 
-#### **(Vin_1,2) upasampadvidhiḥ
+### 37\. \*\*(1,2) upasampadvidhiḥ
 
-// saṃghād upasaṃ*pat* /
+// saṃghād upasaṃ\*pat\* / // 1.37 //
 
-### Section 38
+/ upādhyāyatāyām unmukhībhūtaḥ karmakārakam adhīcched raho nuśāsakañ ca bhikṣuṃ / // 1.38 //
 
-/ upādhyāyatāyām unmukhībhūtaḥ karmakārakam adhīcched raho nuśāsakañ ca bhikṣuṃ /
+/ upādhyayaṃ yācet\* / // 1.39 //
 
-### Section 39
+/ sa svayam enaṃ tricīvaram adhiṣṭhāpayet\* / // 1.40 //
 
-/ upādhyayaṃ yācet* /
+/ pātrañ copadarśya monam a / /dhikaṃ pāṇḍapetīti saṃghe / // 1.41 //
 
-### Section 40
+/ supātram ity anevaṃ brūyuḥ sarve / // 1.42 //
 
-/ sa svayam enaṃ tricīvaram adhiṣṭhāpayet* /
+/ apakasite ka ity ākhyāpya raha nuśāsakam utsāhya karmakārakaḥ saṃghaṃ yenam anujñā..payet\* / // 1.43 //
 
-### Section 41
+/ śṛṇu tvam iti rahasamanuśaṣyāt\* / // 1.44 //
 
-/ pātrañ copadarśya monam a[2a1] / /dhikaṃ pāṇḍapetīti saṃghe /
+/ tiṣṭha mā śabditā gamiṣyasīty enam uktvā samanuśiṣṭa iti saṃghāya pariśuddhiṃ nivedya kim āgacchatv ity āgamanaṃ pṛcchet\* / // 1.45 //
 
-### Section 42
+/ sacet\* pariśuddhyatīti sarve brūyuḥ // 1.46 //
 
-/ supātram ity anevaṃ brūyuḥ sarve /
+upasaṃpadaṃ karmakārako yācayeta / // 1.47 //
 
-### Section 43
+/ jñāpayitvā saṃghāntarāyikaṃ pṛccheta / // 1.48 //
 
-/ apakasite ka ity ākhyāpya raha nuśāsakam utsāhya karmakārakaḥ saṃghaṃ yenam anujñā..payet* /
+/ upasaṃpadam upanayeta / // 1.49 //
 
-### Section 44
+/ chāya vedayetānantaraṃ mitāṃ / // 1.50 //
 
-/ śṛṇu tvam iti rahasamanuśaṣyāt* /
+/ saṃkunā caturaṅgulenaitat sādhu / // 1.51 //
 
-### Section 45
+/ puruṣatvenāsyānuvyavahāraḥ / // 1.52 //
 
-/ tiṣṭha mā śabditā gamiṣyasīty enam uktvā samanuśiṣṭa iti saṃghāya pariśuddhiṃ nivedya kim āgacchatv ity āgamanaṃ pṛcchet* /
+/ ahorātrāṅśapūrvāhnādikaṃ / // 1.53 //
 
-### Section 46
+/ samayañ ca pañcaite / // 1.54 //
 
-/ sacet* pariśuddhyatīti sarve brūyuḥ
+/ hemantito graismiko vārṣiko mitavārṣik. dīrghavārṣika iti / // 1.55 //
 
-### Section 47
+/ cāturmāsikau pūrvau / // 1.56 //
 
-[2a2] upasaṃpadaṃ karmakārako yācayeta /
+/ māsaḥ paraḥ / // 1.57 //
 
-### Section 48
+/ tato horātrataḥ / // 1.58 //
 
-/ jñāpayitvā saṃghāntarāyikaṃ pṛccheta /
+/ tad ūnam antyo māsatrayaṃ / // 1.59 //
 
-### Section 49
+/ niḥśrayānārocayet\* / // 1.60 //
 
-/ upasaṃpadam upanayeta /
+/ [pa]tanīyān dharmān / // 1.61 //
 
-### Section 50
+/ śramaṇakārakāṃś ca / // 1.62 //
 
-/ chāya vedayetānantaraṃ mitāṃ /
+/ sa[m\*]pannatāṃ samyagtayā ca prepsitasyotgrāhya śīlasāmānyagatatārāgaṇe niyuñjīt\* / // 1.63 //
 
-### Section 51
+/ yātrikasambandhapratibimbane / // 1.64 //
 
-/ saṃkunā caturaṅgulenaitat sādhu /
+/ vinītasamvāsatāyāṃ / // 1.65 //
 
-### Section 52
+/ prayojanānuṣṭhāne / / // 1.66 //
 
-/ puruṣatvenāsyānuvyavahāraḥ /
+/ saṃpa[tsa]mānatām anākhyātasamāttaparijñānasyācakṣīt\* / // 1.67 //
 
-### Section 53
+/ ādare niyuñjīt\* / // 1.68 //
 
-/ ahorātrāṅśapūrvāhnādikaṃ /
+### Chapter 69
 
-### Section 54
-
-/ samayañ ca pañcaite /
-
-### Section 55
-
-/ hemantito graismiko vārṣiko mitavārṣik. dīrghavārṣika iti /
-
-### Section 56
-
-/ cāturmāsikau pū[2a3]rvau /
-
-### Section 57
-
-/ māsaḥ paraḥ /
-
-### Section 58
-
-/ tato horātrataḥ /
-
-### Section 59
-
-/ tad ūnam antyo māsatrayaṃ /
-
-### Section 60
-
-/ niḥśrayānārocayet* /
-
-### Section 61
-
-/ [pa]tanīyān dharmān /
-
-### Section 62
-
-/ śramaṇakārakāṃś ca /
-
-### Section 63
-
-/ sa[m*]pannatāṃ samyagtayā ca prepsitasyotgrāhya śīlasāmānyagatatārāgaṇe niyuñjīt* /
-
-### Section 64
-
-/ yātrikasambandhapratibimbane /
-
-### Section 65
-
-/ vinītasamvāsatāyāṃ /
-
-### Section 66
-
-/ prayojanānuṣṭhāne / /
-
-### Section 67
-
-/ [2a4] saṃpa[tsa]mānatām anākhyātasamāttaparijñānasyācakṣīt* /
-
-### Section 68
-
-/ ādare niyuñjīt* /
-
-### Section 69
-
-/ sopāyākhyānañ ca saṃpādane /
+/ sopāyākhyānañ ca saṃpādane / // 1.69 //
 
 / upasaṃpadvidhiḥ //
 
-#### (ka) niḥśrayagatam /
+### 70\. (ka) niḥśrayagatam /
 
-// nānavalokya niḥśrayaṃ niḥśritaḥ kāraṇīyaṃ kuryāt* /
+// nānavalokya niḥśrayaṃ niḥśritaḥ kāraṇīyaṃ kuryāt\* / // 1.70 //
 
-### Section 71
+/ muktvoccāraprasrāvaṃ / // 1.71 //
 
-/ muktvoccāraprasrāvaṃ /
+/ dantakāṣṭhavisarjanaṃ sopavicāre vihāre cetyam abhivandanaṃ / // 1.72 //
 
-### Section 72
+/ ekānnaṃ pañcāśavyāmaparyantād vihārato gamanaṃ pātracīvarakarmaṇo glānopasthāne kokṛtyaprativinodane pāpakadṛṣṭigatapratiniḥsarge tīvram autsugyam āpadyetāhovatāhaṃ kuryāṃ kārayeyam veti / // 1.73 //
 
-/ dantakāṣṭhavisarjanaṃ sopavicāre vihāre cetyam abhivandanaṃ /
+/ praṇidhātukāme saṃghe ho vata saṃgho syedaṃ praṇidhikarma na kuryād iti / // 1.74 //
 
-### Section 73
+/ kṛte vasārayed iti / // 1.75 //
 
-/ ekānnaṃ pañcāśavyāmaparyantād vihārato gamanaṃ [2a5] pātracīvarakarmaṇo glānopasthāne kokṛtyaprativinodane pāpakadṛṣṭigatapratiniḥsarge tīvram autsugyam āpadyetāhovatāhaṃ kuryāṃ kārayeyam veti /
+/ parivāsamūlaparivāsamānāpy amūlamānāpy āvartaṇārthini niḥśraye ho vata saṃghasya parivāsādi catuṣkaṃ dadyād ābṛhet iti / // 1.76 //
 
-### Section 74
+/ so py etad asmai kuryād utsṛjyāvalokanaṃ / // 1.77 //
 
-/ praṇidhātukāme saṃghe ho vata saṃgho syedaṃ praṇidhikarma na kuryād iti /
+/ nonadaśavarṣa upasaṃpadopādhyāyatvaniḥśrayatvāniḥśritavāsān kuryāt\* / // 1.78 //
 
-### Section 75
+/ nāsamanvite kenacid anantarebhyaḥ samāyogena / // 1.79 //
 
-/ kṛte vasārayed iti /
+/ glānopasthānakaukṛtyaprativinodanapāpakadṛṣṭigatapratiniḥsargānabhiratisthānapramīlanānāṃ karaṇakā[ra]ṇe sīmārthaṃ / // 1.80 //
 
-### Section 76
+/ pā.. .aikṣatvād apañcake saśīlavantā bāhuśrutyaṃ / // 1.81 //
 
-/ parivāsamūlaparivāsamānāpy amūlamānāpy āvartaṇārthini niḥśraye ho vata saṃghasya parivāsādi catuṣkaṃ dadyād ā[2a6]bṛhet iti /
+/ piṭakābhijñatvaṃ / // 1.82 //
 
-### Section 77
+/ grāhaṇa eṣāṃ pratibalatvaṃ / // 1.83 //
 
-/ so py etad asmai kuryād utsṛjyāvalokanaṃ /
+/ adhiśīlacittaprajñāṃ śikṣantā / // 1.84 //
 
-### Section 78
+/ pratibalatvaṃ vā śikṣaṇāyāṃ / // 1.85 //
 
-/ nonadaśavarṣa upasaṃpadopādhyāyatvaniḥśrayatvāniḥśritavāsān kuryāt* /
+/ evam adhyācāravinayaprātimokṣaṃ / // 1.86 //
 
-### Section 79
+/ śraddhāśīlaśrutatyāgaprajñāsampannatvaṃ / // 1.87 //
 
-/ nāsamanvite kenacid anantarebhyaḥ samāyogena /
+/ śīlasamādhiprajñāvimugti(ta)jñānadarśaṇe / // 1.88 //
 
-### Section 80
+/ sārabdhavīryatvaprājñatvaṃ ca / // 1.89 //
 
-/ glānopasthānakaukṛtyaprativinodanapāpakadṛṣṭigatapratiniḥsargānabhiratisthānapramīlanānāṃ karaṇakā[ra]ṇe sīmārthaṃ /
+/ smṛtimattvaṃ / // 1.90 //
 
-### Section 81
+/ pratisaṃlīlanatvaṃ / // 1.91 //
 
-/ pā.. .ai[2b1]kṣatvād apañcake saśīlavantā bāhuśrutyaṃ /
+/ samāhitatvaṃ // 1.92 //
 
-### Section 82
+śaikṣat. ṃ / // 1.93 //
 
-/ piṭakābhijñatvaṃ /
+/ aśaikṣatā / // 1.94 //
 
-### Section 83
+/ utpattiprajñaptyanuprajñāpatipratikṣepābhyanujñābhijñatvaṃ / // 1.95 //
 
-/ grāhaṇa eṣāṃ pratibalatvaṃ /
+/ āntarāyikānāntarāyikābhijñātvākhyāpitānuśāsakatvaṃ / // 1.96 //
 
-### Section 84
+/ saha grāhaṇapratibalatvena niḥśrayasy[ā]niḥśrayasya vā / // 1.97 //
 
-/ adhiśīlacittaprajñāṃ śikṣantā /
+/ āpatyenāpattigurulaghutābhijñatvapravṛttaprātimokṣavistaratvaṃ / // 1.98 //
 
-### Section 85
+/ vṛddhābhāve navakaṃ niśrayet\* / // 1.99 //
 
-/ pratibalatvaṃ vā śikṣaṇāyāṃ /
+/ sāmīcīṃ\* kevala hāpayeta / // 1.100 //
 
-### Section 86
+/ cared aniḥśritaḥ pañcavarṣaḥ paścimasamayogena samanvitajanapadacārikaṃ / // 1.101 //
 
-/ evam adhyācāravinayaprātimokṣaṃ /
+### Chapter 102
 
-### Section 87
-
-/ śraddhāśīlaśrutatyāgaprajñāsampannatvaṃ /
-
-### Section 88
-
-/ śīlasamādhiprajñāvimugti(ta)jñānadarśaṇe /
-
-### Section 89
-
-/ sārabdhavīryatvaprājñatvaṃ ca /
-
-### Section 90
-
-/ smṛtimattvaṃ /
-
-### Section 91
-
-/ pratisaṃlīlanatvaṃ /
-
-### Section 92
-
-/ samāhitatvaṃ //
-
-### Section 93
-
-[2b2] śaikṣat. ṃ /
-
-### Section 94
-
-/ aśaikṣatā /
-
-### Section 95
-
-/ utpattiprajñaptyanuprajñāpatipratikṣepābhyanujñābhijñatvaṃ /
-
-### Section 96
-
-/ āntarāyikānāntarāyikābhijñātvākhyāpitānuśāsakatvaṃ /
-
-### Section 97
-
-/ saha grāhaṇapratibalatvena niḥśrayasy[ā]niḥśrayasya vā /
-
-### Section 98
-
-/ āpatyenāpattigurulaghutābhijñatvapravṛttaprātimokṣavistaratvaṃ /
-
-### Section 99
-
-/ vṛddhābhāve navakaṃ niśrayet* /
-
-### Section 100
-
-/ sāmīcīṃ* kevala hāpayeta /
-
-### Section 101
-
-/ cared a[2b3]niḥśritaḥ pañcavarṣaḥ paścimasamayogena samanvitajanapadacārikaṃ /
-
-### Section 102
-
-/ nānyas traividyo pi /
+/ nānyas traividyo pi / // 1.102 //
 
 / niḥśrayagataṃ //
 
-#### (kha) saṃgrāhyagatam /
+### 103\. (kha) saṃgrāhyagatam /
 
-/ māsi tīrthya iti pravrajyārtham upasaṃkrāntaṃ pṛcched upasampādakāś ca /
+/ māsi tīrthya iti pravrajyārtham upasaṃkrāntaṃ pṛcched upasampādakāś ca / // 1.103 //
 
-### Section 104
+/ nānārādhitacittam utsṛjya śākyam āgneyañ ca jaṭilaṃ tīrthyaṃ pravrajayeyur upasaṃpādayeyur vā kṛte tattīrthyānārādhitāditīrthyānta[ra]varjam\* / // 1.104 //
 
-/ nānārādhitacittam utsṛjya śākyam āgneyañ ca jaṭilaṃ tīrthyaṃ pravrajayeyur upasaṃpādayeyur vā kṛte tattīrthyānārādhitāditīrthyānta[ra]varjam* /
+/ ratnānāṃ varṇasya tīrthyānām avarṇasya bhūtasyoktāv akupyatvamārādhitacittatā / // 1.105 //
 
-### Section 105
+/ tadartham atadvan tam enaṃ kṛtopāsakatāntaṃ caturo māsān parivāsayed\* saṃgho datvā parivāsaṃ karmaṇā / // 1.106 //
 
-/ ratnānāṃ varṇasya [2b4] tīrthyānām avarṇasya bhūtasyoktāv akupyatvamārādhitacittatā /
+/ saṃghāt tasya bhaktaṃ / // 1.107 //
 
-### Section 106
+/ upādhyāyāc cīvaraṃ / // 1.108 //
 
-/ tadartham atadvan tam enaṃ kṛtopāsakatāntaṃ caturo māsān parivāsayed* saṃgho datvā parivāsaṃ karmaṇā /
+/ kartṛtvañ ca karmādānasya / // 1.109 //
 
-### Section 107
+/ paripūrṇapañcadaśavarṣo sīti pravrajyartham upasaṃkrāntaṃ pṛcchet\* / // 1.110 //
 
-/ saṃghāt tasya bhaktaṃ /
+/ nonam asamarthaṃ kākoḍḍāyane samartham vā saptavarṣaṃ pravrajayeyuḥ / // 1.111 //
 
-### Section 108
+/ naikata ūrdhaṃ śramaṇoddeśam upasthāpayet\* / // 1.112 //
 
-/ upādhyāyāc cīvaraṃ /
+/ aruciś ced anekadhyaṃ pravrajyāyāṃ pravrajyātiriktam upasam\*pādayet\* / // 1.113 //
 
-### Section 109
+/ ūnaś ced anyasmā upaniśrityartham arpayet\* / // 1.114 //
 
-/ kartṛtvañ ca karmādānasya /
+/ nāsau tam āchidyāt\* / // 1.115 //
 
-### Section 110
+/ upasaṃpādayed aprayacchato balād ādāya kṛdhāsaḥ / // 1.116 //
 
-/ paripūrṇapañcadaśavarṣo sīti pravrajyartham upasaṃkrāntaṃ pṛcchet* /
+/ vyasiste kasyacit kicid deyam alpaṃ vā prabhūtam vā / // 1.117 //
 
-### Section 111
+/ jīvat pitṛkam ananujñātam\* / // 1.118 //
 
-/ nonam asamarthaṃ kākoḍḍāyane samartham vā [2b5] saptavarṣaṃ pravrajayeyuḥ /
+/ [t]āb[hy]ām ad[ū]radeśaṃ pravrajyāpekṣa saptāhaṃ dhārayet\* / // 1.119 //
 
-### Section 112
+/ nānārocitaṃ dūradeśam apy enaṃ saṃghe pravrājayet\* / // 1.120 //
 
-/ naikata ūrdhaṃ śramaṇoddeśam upasthāpayet* /
+/ yuktaṃ pravrajyāpekṣasya saṃghena bhaktadānaṃ / // 1.121 //
 
-### Section 113
+/ kṛtānujñāte so mātapitṛbhyām ante muktvā dūradeśakaṃ / // 1.122 //
 
-/ aruciś ced anekadhyaṃ pravrajyāyāṃ pravrajyātiriktam upasam*pādayet* /
+/ māsi glānam ity upasaṃkrāntaṃ pṛcchet\* / // 1.123 //
 
-### Section 114
+/ mā te glānyaṃ kañcid astīti vā / // 1.124 //
 
-/ ūnaś ced anyasmā upaniśrityartham arpayet* /
+/ viśeṣata upasaṃpādakāḥ / // 1.125 //
 
-### Section 115
+/ na glānaṃ pravrājayeyu / /r upasampādayeyur vā / // 1.126 //
 
-/ nāsau tam āchidyāt* /
+/ kṛta prāk praṇihitāt\* / // 1.127 //
 
-### Section 116
+/ nāsty asya prarohaṇadharmateti ca / // 1.128 //
 
-/ upasaṃpādayed aprayacchato balād ādāya kṛdhāsaḥ /
+/ nāśanam evaṃ dhasya liṅginaḥ / // 1.129 //
 
-### Section 117
+/ nirmitaḥ / // 1.130 //
 
-/ vyasiste kasyacit kicid deyam alpaṃ vā prabhūtam vā /
+/ paṇḍakaḥ / // 1.131 //
 
-### Section 118
+/ pāñcavidhyam asya jātyā pakṣāsaktaprādurbhāvīrṣayāpatkṛta iti / // 1.132 //
 
-/ jīvat pitṛkam ananujñātam* /
+/ antyasyātra doṣabhaktau nāśanaṃ / steyasaṃvāsikaḥ / jānato kṛtatāṃ vidher upasaṃpado prarūḍhatām vā dvitīyāyāṃ saṃghe na sārdhaṃ karmaṇaḥ pratyanubhūtatāyāṃ tatvaṃ / // 1.133 //
 
-### Section 119
+/ tīrthikāvakrānta[ka]ḥ / // 1.134 //
 
-/ [2b6] [t]āb[hy]ām ad[ū]radeśaṃ pravrajyāpekṣa saptāhaṃ dhārayet* /
+/ samāttedaṃ pravrajyasya taddṛṣṭer nikṣipyedaṃ cīvaran tena dhvajena tatrāruṇodgamane tattvaṃ / // 1.135 //
 
-### Section 120
+/ akṛte dorthāg yathā steyasya / // 1.136 //
 
-/ nānārocitaṃ dūradeśam apy enaṃ saṃghe pravrājayet* /
+/ mātṛghātakaḥ / // 1.137 //
 
-### Section 121
+/ pitṛghātakaḥ / // 1.138 //
 
-/ yuktaṃ pravrajyāpekṣasya saṃghena bhaktadānaṃ /
+/ arhatghātakaḥ / // 1.139 //
 
-### Section 122
+/ saṃghabhedakaḥ / // 1.140 //
 
-/ kṛtānujñāte so mātapitṛbhyām ante muktvā dūradeśakaṃ /
+/ tathāgatasyāntike duṣṭacitta rudhirotpādakaḥ / // 1.141 //
 
-### Section 123
+/ bhikṣuṇīdūṣakaḥ / // 1.142 //
 
-/ māsi glānam ity upasaṃkrāntaṃ pṛcchet* /
+/ caturṇāṃ pārajikānām anyat tam āpattim āpannaḥ / // 1.143 //
 
-### Section 124
+/ bhyupapataḥ syāc cet sāmagrī punaḥ praṇidhānaṃ / // 1.144 //
 
-/ mā te glānyaṃ kañcid astīti vā /
-
-### Section 125
-
-/ viśeṣata upasaṃpādakāḥ /
-
-### Section 126
-
-/ na glānaṃ pravrājayeyu[3a1] / /r upasampādayeyur vā /
-
-### Section 127
-
-/ kṛta prāk praṇihitāt* /
-
-### Section 128
-
-/ nāsty asya prarohaṇadharmateti ca /
-
-### Section 129
-
-/ nāśanam evaṃ dhasya liṅginaḥ /
-
-### Section 130
-
-/ nirmitaḥ /
-
-### Section 131
-
-/ paṇḍakaḥ /
-
-### Section 132
-
-/ pāñcavidhyam asya jātyā pakṣāsaktaprādurbhāvīrṣayāpatkṛta iti /
-
-### Section 133
-
-/ antyasyātra doṣabhaktau nāśanaṃ / steyasaṃvāsikaḥ / jānato kṛtatāṃ vidher upasaṃpado prarūḍhatām vā dvitīyāyāṃ saṃghe na sā[3a2]rdhaṃ karmaṇaḥ pratyanubhūtatāyāṃ tatvaṃ /
-
-### Section 134
-
-/ tīrthikāvakrānta[ka]ḥ /
-
-### Section 135
-
-/ samāttedaṃ pravrajyasya taddṛṣṭer nikṣipyedaṃ cīvaran tena dhvajena tatrāruṇodgamane tattvaṃ /
-
-### Section 136
-
-/ akṛte dorthāg yathā steyasya /
-
-### Section 137
-
-/ mātṛghātakaḥ /
-
-### Section 138
-
-/ pitṛghātakaḥ /
-
-### Section 139
-
-/ arhatghātakaḥ /
-
-### Section 140
-
-/ saṃghabhedakaḥ /
-
-### Section 141
-
-/ tathāgatasyāntike duṣṭacitta rudhirotpādakaḥ /
-
-### Section 142
-
-/ bhikṣuṇīdūṣakaḥ /
-
-### Section 143
-
-/ caturṇāṃ [3a3] pārajikānām anyat tam āpattim āpannaḥ /
-
-### Section 144
-
-/ bhyupapataḥ syāc cet sāmagrī punaḥ praṇidhānaṃ /
-
-### Section 145
+### Chapter 145
 
 / adarśanoktau mṛṣā cet prāyaścittikaṃ /  
-hastachinnāḥ pādachinnā aṅgulīphaṇahastakāḥ /
+hastachinnāḥ pādachinnā aṅgulīphaṇahastakāḥ / // 1.145 //
 
-/ anoṣṭakāś ca citrāṅgā ativṛddhā atibālakāḥ /  
-/ khañjaḥ kāṇḍarikaḥ kāṇaḥ kuṇiḥ kubjo tha vā manaḥ /  
-/ galagaṇḍamūkabadhirāḥ pīṭhasarpī [3a4] ślīpadī /  
-/ strīchinnā bhārachinnā mārgachinnāś ca ye narāḥ /  
-/ tālam uktā kandalichinnāḥ evaṃrūpa hi puruṣāḥ pratikṣiptā maharṣiṇā /  
-/ prāsādikaś ca pravrajyā pariśuddhasyopasaṃpadā /  
-/ ākhyā[tā] satyanāmnā vai saṃbuddhena prajānatā /  
-/ saṃgrāhyagataṃ samāptañ ca pravrajyavastu // #
+/ anoṣṭakāś ca citrāṅgā ativṛddhā atibālakāḥ / / khañjaḥ kāṇḍarikaḥ kāṇaḥ kuṇiḥ kubjo tha vā manaḥ / / galagaṇḍamūkabadhirāḥ pīṭhasarpī ślīpadī / / strīchinnā bhārachinnā mārgachinnāś ca ye narāḥ / / tālam uktā kandalichinnāḥ evaṃrūpa hi puruṣāḥ pratikṣiptā maharṣiṇā / / prāsādikaś ca pravrajyā pariśuddhasyopasaṃpadā / / ākhyā[tā] satyanāmnā vai saṃbuddhena prajānatā / / saṃgrāhyagataṃ samāptañ ca pravrajyavastu // #
 
-#### **(Vin_1,3) kṣudrakādigatam
+### 146\. \*\*(1,3) kṣudrakādigatam
 
-// kṛdrājabhaṭaḥ /
+// kṛdrājabhaṭaḥ / // 1.146 //
 
-### Section 147
+/ ananujñātaṃ rājñā 'dūradeśakaṃ / // 1.147 //
 
-/ ananujñātaṃ rājñā 'dūradeśakaṃ /
+/ kṛnarodhvajavadhakaḥ / // 1.148 //
 
-### Section 148
+/ na rathakāracaṇḍālapukkasatadvidhān\* pravrājayet\* / // 1.149 //
 
-/ [3a5] kṛnarodhvajavadhakaḥ /
+### Chapter 150
 
-### Section 149
+/ nidarśanaṃ hastachinnādayaḥ / // 1.150 //
 
-/ na rathakāracaṇḍālapukkasatadvidhān* pravrājayet* /
+/ hāridrakeśā harikeśā haritakeśās tathaiva ca / / avadātakeśāś ca ye narā nāgakeśā akeśakā / / ghāṭāśirā badraśirā atisthūlāś cipāṭakāḥ / / kharasūkaraśīrṣāś ca dviśīrṣā apy aśīrṣakāḥ / / hastikarṇā aśvakarṇā gaṇamargaṭakarṇakāḥ / / kharasūkarakarṇāś ca ekakarṇā akarṇakāḥ / / lohitākṣā tivadrākṣāś cullākṣātipiṅgalāḥ / / kācākṣā budbudakṣāś ca ekākṣāpy anākṣakāḥ / / hastināsāśvanāsā goṇamargaṭanāsakāḥ / / kharasūkaranāsāś ca ekanāsā [a]nāsakāḥ / / hastijoḍā aśvajoḍā goṇamargaṭajoḍakāḥ / / kharasūkarajoḍāś ca ekajoḍā ajoḍakāḥ / / hastidantāśvadantā goṇamargaṭadantakāḥ / / kharasūkaradantāś ca ekadantā adantakāḥ / / atigrīvā agrīvāś ca skandhākṣā api kubjakāḥ / / lāṃgulachinnā vātāṃḍā ekāṇḍāpy anaṇḍakāḥ / / atidīrghātihrasvāś ca kriśāś cātikilāsinaḥ / / caturbhiś ca chavivarṇaiḥ khelā vikaṭakās tathā / / evaṃvidhānam api taṃ pratikṣepaṃ pradhārayet\* /
 
-### Section 150
+/ na jātikāyaduṣṭaṃ pravrajitam upasthāyet\* / // 1.151 //
 
-/ nidarśanaṃ hastachinnādayaḥ /
+/ yujyate naikasyaikopādhyāyasyaikena vacasopādanam ātrayāt\* / // 1.152 //
 
-/ hāridrakeśā harikeśā haritakeśās tathaiva ca /  
-/ avadātakeśāś ca ye narā nāgakeśā akeśakā /  
-/ ghāṭāśirā badraśirā atisthūlāś cipāṭakāḥ /  
-/ kharasūkaraśīrṣāś ca dviśīrṣā apy aśīrṣakāḥ /  
-/ hastikarṇā aśvakarṇā gaṇa[3a6]margaṭakarṇakāḥ /  
-/ kharasūkarakarṇāś ca ekakarṇā akarṇakāḥ /  
-/ lohitākṣā tivadrākṣāś cullākṣātipiṅgalāḥ /  
-/ kācākṣā budbudakṣāś ca ekākṣāpy anākṣakāḥ /  
-/ hastināsāśvanāsā goṇamargaṭanāsakāḥ /  
-/ kharasūkaranāsāś ca ekanāsā [a]nāsakāḥ /  
-/ hastijoḍā aśvajoḍā goṇamargaṭajoḍakāḥ /  
-/ kharasūka[3b1]rajoḍāś ca ekajoḍā ajoḍakāḥ /  
-/ hastidantāśvadantā goṇamargaṭadantakāḥ /  
-/ kharasūkaradantāś ca ekadantā adantakāḥ /  
-/ atigrīvā agrīvāś ca skandhākṣā api kubjakāḥ /  
-/ lāṃgulachinnā vātāṃḍā ekāṇḍāpy anaṇḍakāḥ /  
-/ atidīrghātihrasvāś ca kriśāś cātikilāsinaḥ /  
-/ caturbhiś ca chavivarṇaiḥ khelā vikaṭakās tathā /  
-/ evaṃvidhā[3b2]nam api taṃ pratikṣepaṃ pradhārayet* /
+/ abhāvas tulyasamayānāṃ parasparaṃ sāmīcīkaraṇasya / // 1.153 //
 
-### Section 151
+/ saṃ<\<prā>>pte prāthamyaṃ / // 1.154 //
 
-/ na jātikāyaduṣṭaṃ pravrajitam upasthāyet* /
+/ na dvyaṅgulād ūrdham āraṇyakaḥ keṣān dhārayet\* / // 1.155 //
 
-### Section 152
+/ naitad arvāgtvāt grāmāntikaḥ / // 1.156 //
 
-/ yujyate naikasyaikopādhyāyasyaikena vacasopādanam ātrayāt* /
+/ na golomakān keśāṃ chedayet\* / // 1.157 //
 
-### Section 153
+/ muktvā vraṇasāmantakaṃ / // 1.158 //
 
-/ abhāvas tulyasamayānāṃ parasparaṃ sāmīcīkaraṇasya /
+/ na cūḍāṃ kā<\<ra>>yet\* / // 1.159 //
 
-### Section 154
+/ na saṃbādhe pradeś[e] romakarma / // 1.160 //
 
-/ saṃ<<prā>>pte prāthamyaṃ /
+/ kārayeta vraṇanimittam arūṭṭāv anyathā vijñān\* sthavirasthavirān avalokya / // 1.161 //
 
-### Section 155
+/ nāṅganāḍīm anetan nimittaṃ / // 1.162 //
 
-/ na dvyaṅgulād ūrdham āraṇyakaḥ keṣān dhārayet* /
+/ nānyatra kāye .. kṣurabhāram vā nakhachedaṃ bhajeta vāsimukhaṃ vā / // 1.163 //
 
-### Section 156
+/ naiṣāṃ mṛṣṭiṃ bhajet\* / // 1.164 //
 
-/ naitad arvāgtvāt grāmāntikaḥ /
+/ bhajeta lekhaṃ malāpakṛṣṭyai na cīvareṇa keśaśmaśrv avatārayet\* / // 1.165 //
 
-### Section 157
+/ dhārayet keśapatigrahaṇaṃ / // 1.166 //
 
-/ na golomakān keśāṃ chedayet* /
+/ abhāve saṃkakṣikayā / // 1.167 //
 
-### Section 158
+/ na saṃstare / // 1.168 //
 
-/ muktvā vraṇa[3b3]sāmantakaṃ /
+na yatra sāṃghikasaṃmarjanīnipātaḥ / // 1.169 //
 
-### Section 159
+/ avatārayeta prasādādau jīrṇo glāno vātātapavarṣeṣu ca / // 1.170 //
 
-/ na cūḍāṃ kā<<ra>>yet* /
+/ taṃ pradeśaṃ parikarmayet\* / // 1.171 //
 
-### Section 160
+/ saṃkīrṇe bālacchauraṇaṃ / // 1.172 //
 
-/ na saṃbādhe pradeś[e] romakarma /
+/ evaṃ nakhachedanaṃ / // 1.173 //
 
-### Section 161
+/ nānadhiṣṭhitā bhikṣuṇyaiṣā puruṣeṇāvītarāgā keśāṃ chedayet / // 1.174 //
 
-/ kārayeta vraṇanimittam arūṭṭāv anyathā vijñān* sthavirasthavirān avalokya /
+/ saṃrajyamānām adhiṣṭhātrī samanuśiṣyān\* smṛtim upasthāpaya kim asmin\* pūtikaḍevare sāram astīti / // 1.175 //
 
-### Section 162
+/ matṛsaṃjñāṃ bhaginyā duhitur veti kalpakaṃ / // 1.176 //
 
-/ nāṅganāḍīm anetan nimittaṃ /
+/ snānaṃ kṛte tra kurvīta / // 1.177 //
 
-### Section 163
+/ pañcāṅgikam vā śaucaṃ na nagnaḥ snāyāt\* / // 1.178 //
 
-/ nānyatra kāye .. kṣurabhāram vā nakhachedaṃ bhajeta vāsimukhaṃ vā /
+/ na bhikṣuṇī puruṣatīrthe na strītīrthe cūrṇena / // 1.179 //
 
-### Section 164
+/ kalpate mutgādegandhaparibhāvitaṃ cūrṇaṃ / // 1.180 //
 
-/ naiṣāṃ mṛṣṭiṃ bhajet* /
+/ pratigrahaṇam asya / // 1.181 //
 
-### Section 165
+/ bhaiṣajyaparibhāvitasya ca glānena / // 1.182 //
 
-/ bhajeta lekhaṃ malāpakṛṣṭyai na cīvareṇa keśaśmaśrv avatārayet* /
+/ na bhikṣuṇī yoṣiti cūrṇaṃ kṣipet\* / // 1.183 //
 
-### Section 166
+/ nāgrathitādhasty apūrvapaścimanivāsitāntai niḥśrayaṇīm adhirohet\* / // 1.184 //
 
-/ dhārayet ke[3b4]śapatigrahaṇaṃ /
+/ nānyadaivaṃ syāt\* / // 1.185 //
 
-### Section 167
+/ nāpratichannavaktra[yā] vṛtim bhajeta / // 1.186 //
 
-/ abhāve saṃkakṣikayā /
+/ dhārayeta snātraśāṭakaṃ / // 1.187 //
 
-### Section 168
+### Chapter 188
 
-/ na saṃstare /
-
-### Section 169
-
-na yatra sāṃghikasaṃmarjanīnipātaḥ /
-
-### Section 170
-
-/ avatārayeta prasādādau jīrṇo glāno vātātapavarṣeṣu ca /
-
-### Section 171
-
-/ taṃ pradeśaṃ parikarmayet* /
-
-### Section 172
-
-/ saṃkīrṇe bālacchauraṇaṃ /
-
-### Section 173
-
-/ evaṃ nakhachedanaṃ /
-
-### Section 174
-
-/ nānadhiṣṭhitā bhikṣuṇyaiṣā puruṣeṇāvītarāgā keśāṃ chedayet /
-
-### Section 175
-
-/ saṃrajyamānām adhiṣṭhātrī samanuśiṣyān* [3b5] smṛtim upasthāpaya kim asmin* pūtikaḍevare sāram astīti /
-
-### Section 176
-
-/ matṛsaṃjñāṃ bhaginyā duhitur veti kalpakaṃ /
-
-### Section 177
-
-/ snānaṃ kṛte tra kurvīta /
-
-### Section 178
-
-/ pañcāṅgikam vā śaucaṃ na nagnaḥ snāyāt* /
-
-### Section 179
-
-/ na bhikṣuṇī puruṣatīrthe na strītīrthe cūrṇena /
-
-### Section 180
-
-/ kalpate mutgādegandhaparibhāvitaṃ cūrṇaṃ /
-
-### Section 181
-
-/ pratigrahaṇam asya /
-
-### Section 182
-
-/ bhaiṣajyaparibhāvitasya ca glānena /
-
-### Section 183
-
-/ na bhikṣuṇī yoṣiti cūrṇaṃ kṣipet* /
-
-### Section 184
-
-/ nā[3b6]grathitādhasty apūrvapaścimanivāsitāntai niḥśrayaṇīm adhirohet* /
-
-### Section 185
-
-/ nānyadaivaṃ syāt* /
-
-### Section 186
-
-/ nāpratichannavaktra[yā] vṛtim bhajeta /
-
-### Section 187
-
-/ dhārayeta snātraśāṭakaṃ /
-
-### Section 188
-
-/ āsaktir dvipuṭe prāṇakānāṃ /
+/ āsaktir dvipuṭe prāṇakānāṃ / // 1.188 //
 
 / traicīvarako pi /
 
-### Section 189
+/ patrāṇy abhāve dattvo pūrataḥ pṛṣṭhataś ca pratigupte pradeśe snānaṃ / // 1.189 //
 
-/ patrāṇy abhāve dattvo pūrataḥ pṛṣṭhataś ca pratigupte pradeśe snānaṃ /
+/ mocanena saktasya prāṇinopagatiḥ / // 1.190 //
 
-### Section 190
+/ udakabhrame vihāra etat\* / // 1.191 //
 
-/ mocanena saktasya prāṇinopagatiḥ /
+/ choraṇaṃ / /ca dravasya / // 1.192 //
 
-### Section 191
+/ karaṇaṃ snātraśālikāyāḥ / // 1.193 //
 
-/ udakabhrame vihāra etat* /
+### Chapter 194
 
-### Section 192
-
-/ choraṇaṃ [4a1] / /ca dravasya /
-
-### Section 193
-
-/ karaṇaṃ snātraśālikāyāḥ /
-
-### Section 194
-
-/ iṣṭakāstārasyāsyāṃ dānaṃ /
+/ iṣṭakāstārasyāsyāṃ dānaṃ / // 1.194 //
 
 / udakabhramasya mokṣaḥ /
 
-### Section 195
+/ śyandanikāyāḥ śocanaṃ / // 1.195 //
 
-/ śyandanikāyāḥ śocanaṃ /
+/ bhrame snātāv anutthānaṃ / // 1.196 //
 
-### Section 196
+/ neṭṭanotgharṣeṇa kāyaṃ śodhayet\* pādābhyām anyaṃ / // 1.197 //
 
-/ bhrame snātāv anutthānaṃ /
+/ nidarśanam e[ta]t tīkṣṇaśauṭīrayoḥ / // 1.198 //
 
-### Section 197
+/ agninā śukteḥ śocanaṃ / // 1.199 //
 
-/ neṭṭanotgharṣeṇa kāyaṃ śodhayet* pādābhyām anyaṃ /
+/ na kiñcit kenacid āmuṣṭi celavarter bhikṣuṇy utgharṣet\* / // 1.200 //
 
-### Section 198
+/ nānapagatasaṃbhāvakodakaś cīvarāṇi prāvṛṇvīta / // 1.201 //
 
-/ nidarśanam e[ta]t tīkṣṇaśauṭīrayoḥ /
+/ dhārayet kāyapocchanaṃ / // 1.202 //
 
-### Section 199
+/ abhāve muhurtam u<\<t\*>>kuṭukena sthitvā snātraśāṭakena pocchanaṃ / // 1.203 //
 
-/ agninā śukteḥ śocanaṃ /
+/ pratiseveta jentākaṃ / // 1.204 //
 
-### Section 200
+/ karaṇḍasya karaṇam uccharkare sādhu / // 1.205 //
 
-/ na kiñcit kenacid āmuṣṭi celavarter bhikṣuṇy utgharṣet* /
+/ bahiḥsaṃvṛttasyāntarviśālasya samudrākṛter vātā<\<ya>>nasya mokṣo madhye / // 1.206 //
 
-### Section 201
+/ jālavātāyanakavāṭikācakrikāghaṭikāśūcīnām atra viniveśanaṃ / // 1.207 //
 
-/ nānapa[4a2]gatasaṃbhāvakodakaś cīvarāṇi prāvṛṇvīta /
+/ ajāpādakadaṇḍopasthāpanañ ca / // 1.208 //
 
-### Section 202
+/ dvāre kavāṭārgaḍakaṭakāyām apaṭṭasamāyoja(n)naṃ / // 1.209 //
 
-/ dhārayet kāyapocchanaṃ /
+/ taptajalasthāpanārtham abhyantarapārśve kapotamā<\<lā>>karaṇaṃ / // 1.210 //
 
-### Section 203
+/ agnikaraṇasthāne bhūmāv iṣṭakās[t]āradānaṃ / // 1.211 //
 
-/ abhāve muhurtam u<<t*>>kuṭukena sthitvā snātraśāṭakena pocchanaṃ /
+/ anirvāṇāya saṃvarta[na]ṃ / // 1.212 //
 
-### Section 204
+/ tadartham āyasasphijadhāraṇaṃ / // 1.213 //
 
-/ pratiseveta jentākaṃ /
+/ jvalaty agnāv aklamāya praveśapariharaṇaṃ / // 1.214 //
 
-### Section 205
+/ tamikānutpattaye saktūnāṃ kaṭukatailamrakṣitānāgnau prakṣepaḥ / // 1.215 //
 
-/ karaṇḍasya karaṇam uccharkare sādhu /
+/ daurgandhyavinivṛttaye dhūpadānaṃ / // 1.216 //
 
-### Section 206
+/ cikkasapiṇḍikayā kṣipragharaṇe pravidhānaṃ / // 1.217 //
 
-/ bahiḥsaṃvṛttasyāntarviśālasya samudrākṛter vātā<<ya>>nasya mokṣo madhye /
+/ āmalagapiṇḍikapācakakṣapiṇḍakotrāsanaṃ / // 1.218 //
 
-### Section 207
+/ tṛṇo bhūmer āstaraṇamātrair autpattikenārdratvena temanena vā / // 1.219 //
 
-/ jālavātāyanakavāṭikācakrikāghaṭikāśūcīnām atra viniveśanaṃ /
+/ kaṇḍūyanārtham āya<\<sa>>darvikākaraṇaṃ / // 1.220 //
 
-### Section 208
+/ chidreṇopanivartya sūtrakenāsyāsthāpanam upadhivārikeṇa gupte / // 1.221 //
 
-/ ajā[4a3]pādakadaṇḍopasthāpanañ ca /
+/ nirmāditatāsaṃpatyartham asyām agnikalpakaraṇaṃ / // 1.222 //
 
-### Section 209
+/ asnānaṃ tatra / // 1.223 //
 
-/ dvāre kavāṭārgaḍakaṭakāyām apaṭṭasamāyoja(n)naṃ /
+/ śālāyās tadarthaṃ karaṇaṃ / // 1.224 //
 
-### Section 210
+/ anāśāya snapayac cīvarāṇām iṣṭakāvabaddhagartakaraṇaṃ / // 1.225 //
 
-/ taptajalasthāpanārtham abhyantarapārśve kapotamā<<lā>>karaṇaṃ /
+/ udakabhramasyāsya mokṣaḥ / // 1.226 //
 
-### Section 211
+/ śiṣṭānām atyuṣṇatāyāṃ jalasyārocanaṃ / // 1.227 //
 
-/ agnikaraṇasthāne bhūmāv iṣṭakās[t]āradānaṃ /
+/ śītenāsya bhedaḥ / // 1.228 //
 
-### Section 212
+/ sekādayo pi / // 1.229 //
 
-/ anirvāṇāya saṃvarta[na]ṃ /
+/ pāṣīgomayadantakāṣṭaparipūrṇakarparopasthāpanaṃ / // 1.230 //
 
-### Section 213
+/ kṣamatā cet purobhaktikākaraṇaṃ / // 1.231 //
 
-/ tadartham āyasasphijadhāraṇaṃ /
+/ madhyapātena pratyupatiṣṭhamānam ajñātam atraitgato nirjñānārthaṃ pṛcchet\* / // 1.232 //
 
-### Section 214
+/ dvārapālasyaitad arthaṃ sthāpanaṃ / // 1.233 //
 
-/ jvalaty agnāv aklamāya praveśapariharaṇaṃ /
+/ apraveśārthaṃ - ca bhikṣoḥ / // 1.234 //
 
-### Section 215
+/ nāśraddhasyātra praveśaṃ dadyāt\* / // 1.235 //
 
-/ tamikānutpattaye saktūnāṃ kaṭukataila[4a4]mrakṣitānāgnau prakṣepaḥ /
+/ sārdham vihāryantevāsikair atra parikarmakaraṇaṃ / // 1.236 //
 
-### Section 216
+/ navakair ity aparaṃ / // 1.237 //
 
-/ daurgandhyavinivṛttaye dhūpadānaṃ /
+/ dīpanakaṭāhakatailadantakāṣṭhagomayasya mṛccūrṇapānīyādyupasthāpanakāṣṭhapratyavekṣaṇodvartanasnehanasnāpayanasaṃmārjanasaṃkarachoraṇād eva / // 1.238 //
 
-### Section 217
+/ teṣāṃ paraspareṇa / // 1.239 //
 
-/ cikkasapiṇḍikayā kṣipragharaṇe pravidhānaṃ /
+/ pīṭhaśuktayoś caukṣatāṃ kṛtva nikṣepo yathāsthāne / // 1.240 //
 
-### Section 218
+/ sarvatraiṣa bhāṇḍe vidhiḥ sarvam upakaraṃ suguptakelā[y]itaṃ kuryāt\* / // 1.241 //
 
-/ āmalagapiṇḍikapācakakṣapiṇḍakotrāsanaṃ /
+/ alpaśabdo tra praviśet\* / // 1.242 //
 
-### Section 219
+/ prāsādikaḥ / // 1.243 //
 
-/ tṛṇo bhūmer āstaraṇamātrair autpattikenārdratvena temanena vā /
+/ susaṃvṛter yaḥ / // 1.244 //
 
-### Section 220
+/ saṃprajānan\* / // 1.245 //
 
-/ kaṇḍūyanārtham āya<<sa>>darvikākaraṇaṃ /
+/ nāgrata sthitvā vitapeta / // 1.246 //
 
-### Section 221
+/ saṃgaṇikāvarjanaṃ / // 1.247 //
 
-/ chidreṇopanivartya sūtrakenāsyāsthāpanam upadhivārikeṇa gupte /
+/ āryan tūṣṇimbhāvāvalambanaṃ / // 1.248 //
 
-### Section 222
+/ tridaṇḍakadānam ante / // 1.249 //
 
-/ nirmā[4a5]ditatāsaṃpatyartham asyām agnikalpakaraṇaṃ /
+/ naikacīvaraḥ parikarma kuryāt\* / // 1.250 //
 
-### Section 223
+/ naitat kāyasyāśraddhena kārayeta / // 1.251 //
 
-/ asnānaṃ tatra /
+/ anitvarātra pūrvatra ca śraddhābhisaṃhitā / // 1.252 //
 
-### Section 224
+/ na siṃ\*hasama<<ḥ>> sṛgālasamam utiṣṭheta / // 1.253 //
 
-/ śālāyās tadarthaṃ karaṇaṃ /
+/ paramo duḥśīlāpy ācāryopādhyāyān upatiṣṭheta / // 1.254 //
 
-### Section 225
+/ mātṛāpitṛglānāṃś cāgārikam api / // 1.255 //
 
-/ anāśāya snapayac cīvarāṇām iṣṭakāvabaddhagartakaraṇaṃ /
+/ snānaṃ saṃbhārakasnātreṇa / // 1.256 //
 
-### Section 226
+/ vātahahamūlagaṇḍapatrapuṣpaphalakvāthasnānaṃ tadākhyaṃ / // 1.257 //
 
-/ udakabhramasyāsya mokṣaḥ /
+/ abhyaṅkyārūkṣatārthaṃ / // 1.258 //
 
-### Section 227
+/ upasnānakenāpagatyai tasya / // 1.259 //
 
-/ śiṣṭānām atyuṣṇatāyāṃ jalasyārocanaṃ /
+/ pūrvārtham antye udakumbhe dvitrasnehabindudānaṃ / // 1.260 //
 
-### Section 228
+/ snāyād apodroṇikāyāṃ / // 1.261 //
 
-/ śītenāsya bhedaḥ /
+/ dhārayed enāṃ glānaḥ / // 1.262 //
 
-### Section 229
+/ dadyād upary asyāḥ pidhānakaṃ / // 1.263 //
 
-/ sekādayo pi /
+/ grīvāyāṃ cātra gaṇḍopadhānikāṃ / // 1.264 //
 
-### Section 230
+/ na yatra kvacana pādau prākṣālayet\* / // 1.265 //
 
-/ pāṣīgomayadantakāṣṭaparipūrṇakarparopasthāpanaṃ /
+/ sthanam asya pranāḍīmukhaṃ / // 1.266 //
 
-### Section 231
+/ kārayaran pādadhāvanikāṃ / // 1.267 //
 
-/ kṣamatā cet purobha[4a6]ktikākaraṇaṃ /
+/ upari vihārasya pūrvadakṣiṇe koṇe / // 1.268 //
 
-### Section 232
+/ kūrmākṛtiṃ\* kharāṃ / // 1.269 //
 
-/ madhyapātena pratyupatiṣṭhamānam ajñātam atraitgato nirjñānārthaṃ pṛcchet* /
+/ upasthāpayet kaṭhillaṃ mṛnmayaṃ hastipadabudhnakārṇikāvantaṃ / // 1.270 //
 
-### Section 233
+/ madhye saṃniveṣṭayā kadambapuṣpākārayā kharayā ca / // 1.271 //
 
-/ dvārapālasyaitad arthaṃ sthāpanaṃ /
+/ prakṣālya sthāpanam avāgmukhasya / // 1.272 //
 
-### Section 234
+/ talakopari sāṃghikasya / // 1.273 //
 
-/ apraveśārthaṃ - ca bhikṣoḥ /
+/ pautgalikasya layane kavāṭasandhau / // 1.274 //
 
-### Section 235
+/ pātranirmādanādi yatra pradeśe vihāre kuryāt tasyā mārjanam udakena pralepanam vā / // 1.275 //
 
-/ nāśraddhasyātra praveśaṃ dadyāt* /
+/ kuntaphalākākāreṇa mṛdaṅgasya vā / // 1.276 //
 
-### Section 236
+/ gomayena mṛdā vā / // 1.277 //
 
-/ sārdham vihāryantevāsikair atra parikarmakaraṇaṃ /
+/ na vidyate ratnārthatāyāṃ pralipter ākārasya niyamaḥ / // 1.278 //
 
-### Section 237
+/ nāpātrakaṃ pravrājayeyur upasampādayeyur vā / // 1.279 //
 
-/ navakair ity aparaṃ /
+/ nonenādhikena pāṇḍunā vā / // 1.280 //
 
-### Section 238
+/ trīṇi pātrāṇi jeṣṭham madhyaṃ kanīyaḥ / // 1.281 //
 
-/ dīpanakaṭāhakatailadantakāṣṭhagomayasya mṛccūrṇapānīyādyupasthāpanakāṣṭhapratyavekṣaṇodvartanasnehanasnā[4b1]payanasaṃmārjanasaṃkarachoraṇād eva /
+/ śeṣeṇordhabhāgāntānantarād aṅguṣṭhodarāt pakvatanḍulaprasthasyordhaṃ vā tad dvayāṃ māgadhakasyodvāhi sasūpasavyañjanasyaitan nyāyyaṃ / // 1.282 //
 
-### Section 239
+/ na bhikṣuṇy ūrdha bhikṣukanīyaso dhārayeta / // 1.283 //
 
-/ teṣāṃ paraspareṇa /
+/ trapumaṇḍalakasyānayātrā niṣāde dānaṃ / // 1.284 //
 
-### Section 240
+/ bodhivaṭapatrasya pāṇitalakasya vā / // 1.285 //
 
-/ pīṭhaśuktayoś caukṣatāṃ kṛtva nikṣepo yathāsthāne /
+/ parimāṇataś ca / // 1.286 //
 
-### Section 241
+/ bhavati satatvaṃ yācitena / // 1.287 //
 
-/ sarvatraiṣa bhāṇḍe vidhiḥ sarvam upakaraṃ suguptakelā[y]itaṃ kuryāt* /
+/ tadvat pañcakaṃ / // 1.288 //
 
-### Section 242
+/ na varṣāsv apātraka<<ḥ>> syāt\* / // 1.289 //
 
-/ alpaśabdo tra praviśet* /
+/ na janapadacārikāṃ caret\* / // 1.290 //
 
-### Section 243
+/ caret sabhayatāyāṃ kupātrakeṇa / // 1.291 //
 
-/ prāsādikaḥ /
+/ pravrājayed abhāve / // 1.292 //
 
-### Section 244
+/ notthitaḥ pātraṃ karṣet prakṣipec choṣayed vā / // 1.293 //
 
-/ susaṃvṛter yaḥ /
+/ mātrayā paribhuñjīt\* / // 1.294 //
 
-### Section 245
+/ / / nānyenātra nisarga prakṣipet\* / // 1.295 //
 
-/ saṃprajānan* /
+/ nānena saṃkāraṃ chorayet\* / // 1.296 //
 
-### Section 246
+/ na cocaṃ na hastamukh[o]dakaṃ dadyāt\* / // 1.297 //
 
-/ nāgrata sthitvā vitapeta /
+/ na pramadanadharmaṇā śrāmaṇ[e]reṇa nirmādayet\* / // 1.298 //
 
-### Section 247
+/ na savālukena gośakṛtā / // 1.299 //
 
-/ saṃgaṇikāvarjanaṃ /
+/ nātyārdraṃ pratiśāmayet\* / // 1.300 //
 
-### Section 248
+/ nātiśuṣka(ṃ)m adhyupekṣeta / // 1.301 //
 
-/ āryan tūṣṇimbhāvāvalambanaṃ /
+/ na śilāyāṃ sthā<\<pa>>yeta / // 1.302 //
 
-### Section 249
+/ nāśucau pradeśe / // 1.303 //
 
-/ tridaṇḍaka[4b2]dānam ante /
+/ na yatra kvacana / // 1.304 //
 
-### Section 250
+/ nāsmin nikṣipet\* / // 1.305 //
 
-/ naikacīvaraḥ parikarma kuryāt* /
+/ mālakasyaitad artha karaṇaṃ / // 1.306 //
 
-### Section 251
+/ uttiṣṭhator vihāraparigaṇayor na khananena bhitteḥ / // 1.307 //
 
-/ naitat kāyasyāśraddhena kārayeta /
+/ cakorakasyāraṇyakaiḥ / // 1.308 //
 
-### Section 252
+/ latāmayasya rajva vā / // 1.309 //
 
-/ anitvarātra pūrvatra ca śraddhābhisaṃhitā /
+/ lipta<\<sya>> gomayamṛdā / // 1.310 //
 
-### Section 253
+/ sataccidvidha[p]idhānasya / // 1.311 //
 
-/ na siṃ*hasama<<ḥ>> sṛgālasamam utiṣṭheta /
+/ lambanam asya kāntārikayā vṛkṣe sādhu / // 1.312 //
 
-### Section 254
+/ na bhūmau sthāpanaṃ / // 1.313 //
 
-/ paramo duḥśīlāpy ācāryopādhyāyān upatiṣṭheta /
+/ nainam atyatra nayet\* / // 1.314 //
 
-### Section 255
+/ prakṣiptaṃ sthavikāyāṃ nayet\* / // 1.315 //
 
-/ mātṛāpitṛglānāṃś cāgārikam api /
+/ na hastena / // 1.316 //
 
-### Section 256
+/ kakṣayāsya nayanamālayanakaṃ datvā / // 1.317 //
 
-/ snānaṃ saṃbhārakasnātreṇa /
+/ pṛthak sthavikāsu - pātra-bhaiṣajya-kolāhalāni sthāpayeta / // 1.318 //
 
-### Section 257
+/ dhārayed enāḥ / // 1.319 //
 
-/ vātahahamūlagaṇḍapatrapuṣpaphalakvāthasnānaṃ tadākhyaṃ /
+/ na tulyāvalambānām āsv ālayanakānāṃ niveśam upayuṃjīta / // 1.320 //
 
-### Section 258
+/ avistīrṇānāñ ca duḥkhānicchuḥ / // 1.321 //
 
-/ [4b3] abhyaṅkyārūkṣatārthaṃ /
+/ saṃkocāsaṃpattaye na matadānaṃ madhye / // 1.322 //
 
-### Section 259
+/ sthānāyāsyāntarāntare kākapādake dānaṃ / // 1.323 //
 
-/ upasnānakenāpagatyai tasya /
+/ cakṣur iva pātraṃ pālayet\* / // 1.324 //
 
-### Section 260
+/ tvacam iva sāṃghāṭīṃ\* / // 1.325 //
 
-/ pūrvārtham antye udakumbhe dvitrasnehabindudānaṃ /
+/ śiṣṭaṃ ca cīvaraṃ / // 1.326 //
 
-### Section 261
+/ na pratisaṃskaraṇam upekṣeta / // 1.327 //
 
-/ snāyād apodroṇikāyāṃ /
+/ anutiṣṭhet pātrabandhanaṃ pratiguptipradeśe / // 1.328 //
 
-### Section 262
+/ upasthāpayet saṃghaḥ karmārabhāṇḍikāṃ / // 1.329 //
 
-/ dhārayed enāṃ glānaḥ /
+/ chidrasyaitad asādhu guḍajatusitthatrapuśīsaiḥ / // 1.330 //
 
-### Section 263
+/ sādhu paṭṭikākīlikāthiggalikāmagaradantikābhiḥ / // 1.331 //
 
-/ dadyād upary asyāḥ pidhānakaṃ /
+/ cūrṇikayā lohasya pāṣāṇasya vā / // 1.332 //
 
-### Section 264
+/ tailena ghṛṣṭirāsitthasādṛśyāl lohena kuruvindena vā / // 1.333 //
 
-/ grīvāyāṃ cātra gaṇḍopadhānikāṃ /
+/ uṣṇe dānaṃ / // 1.334 //
 
-### Section 265
+/ avaguṇṭhya bhūrjena mṛdānulipya pākasya madhyasya / // 1.335 //
 
-/ na yatra kvacana pādau prākṣālayet* /
+/ ghṛṣṭis tailena guḍamṛdamṛnmayasya bhujyamā<\<na>>tve pākyatvaṃ māsaṣaṭkānte / // 1.336 //
 
-### Section 266
+/ mārtan\* cet pakṣasya / // 1.337 //
 
-/ sthanam asya pranāḍīmukhaṃ /
+/ varṣāś cetad virūkṣaṇe mrakṣitatvena kāryāntarāle sya saṃyojyatvaṃ / // 1.338 //
 
-### Section 267
+/ pacanam asya / // 1.339 //
 
-/ kārayaran pādadhāvanikāṃ /
+/ naitad ātmanā kartuṃ yuktaṃ / // 1.340 //
 
-### Section 268
+/ kaṭāhakasya tadartham upasthāpanaṃ / // 1.341 //
 
-/ upari vihārasya pūrva[4b4]dakṣiṇe koṇe /
+/ tatvotpatteḥ / // 1.342 //
 
-### Section 269
+/ kar[p]arakasya vā / // 1.343 //
 
-/ kūrmākṛtiṃ* kharāṃ /
+/ bhasmanaḥ pūrayitvā sādhu bhedanaṃ ghaṭabhedanakena / // 1.344 //
 
-### Section 270
+/ dhāraṇam asya / // 1.345 //
 
-/ upasthāpayet kaṭhillaṃ mṛnmayaṃ hastipadabudhnakārṇikāvantaṃ /
+/ tenāva[cchā]danam apalāpidhūmaṃ / // 1.346 //
 
-### Section 271
+/ dattatuṣamṛttikābahiḥ lepena / // 1.347 //
 
-/ madhye saṃniveṣṭayā kadambapuṣpākārayā kharayā ca /
+/ piṇyākena gomayena vā liptābhyantareṇa upagataśoṣeṇa / // 1.348 //
 
-### Section 272
+/ kṛtaparikarmāyāṃ bhūmāv āstṛtatuṣāyām avakīrṇaruciradhūmakarakapiṇyākādidravyāyāṃ tasyādhobilaṃ / // 1.349 //
 
-/ prakṣālya sthāpanam avāgmukhasya /
+/ gomayai.. palālena vāvaguṇṭhyādīpanaṃ / // 1.350 //
 
-### Section 273
+/ suśītalasyāpanayanaṃ / // 1.351 //
 
-/ talakopari sāṃghikasya /
+/ āniṣpannaraṅgasaṃpatter āvṛttiḥ / // 1.352 //
 
-### Section 274
+/ nirmādya nirmādyāropanaṃ / // 1.353 //
 
-/ pautgalikasya layane kavāṭasandhau /
+/ sāmantakasya prāṇakānām anukampayā sammārjanaṃ sekaś ca / // 1.354 //
 
-### Section 275
+/ prarohasya parivyañjanam ajñāto varṣāgrasyopasaṃpadyaṅgīkaraṇaṃ vyājenāsya pratyavekṣaṇaṃ / // 1.355 //
 
-/ pātranirmādanādi yatra pradeśe vihāre kuryāt tasyā mārjanam udakena pralepanam vā /
+/ uccanāgadantakacīvaravaṅśasthabhāvāvatāraṇādinā / // 1.356 //
 
-### Section 276
+/ nopasaṃpatprekṣaṃ vṛkṣam adhirohayeta / // 1.357 //
 
-/ [4b5] kuntaphalākākāreṇa mṛdaṅgasya vā /
+/ na bahiḥsīmāṃ preṣayeta / // 1.358 //
 
-### Section 277
+/ darśanopavicāra enam avakāśane sthāpayeyuḥ gaṇābhimukhaṃ vragṛhītāñjaliṃ\* / // 1.359 //
 
-/ gomayena mṛdā vā /
+/ na gṛhiṇe niḥśrayānārocayet\* / // 1.360 //
 
-### Section 278
+/ nopasaṃpannamātrāya nārocayet\* / // 1.361 //
 
-/ na vidyate ratnārthatāyāṃ pralipter ākārasya niyamaḥ /
+/ vastukarmopasthāpakaparihāreṇainaṃ parīccheyuḥ / // 1.362 //
 
-### Section 279
+/ daharam apy abhāve vṛddhataram āpṛcchet\* / // 1.363 //
 
-/ nāpātrakaṃ pravrājayeyur upasampādayeyur vā /
+/ bhāve py upaniḥśrayatvena / // 1.364 //
 
-### Section 280
+/ nānavalokya tajjātīyaṃ parikarmayet tena vātmānaṃ / // 1.365 //
 
-/ nonenādhikena pāṇḍunā vā /
+/ nirdoṣam abhāve pravṛttaparyeṣanasya niḥśrayārhasyāniḥśritasya vāse / // 1.366 //
 
-### Section 281
+/ āpañcarātraniṣṭhānāt\* / // 1.367 //
 
-/ trīṇi pātrāṇi jeṣṭham madhyaṃ kanīyaḥ /
+/ arhatvañ ca lābhe / // 1.368 //
 
-### Section 282
+/ viśramyākantuko dvitīye tritīye vāhni niḥśrayaṃ gṛhṇīt\* / // 1.369 //
 
-/ śeṣeṇordhabhāgāntānantarād aṅguṣṭhodarāt pakvatanḍulaprasthasyordhaṃ vā tad dvayāṃ māgadhakasyodvāhi sasūpasavyañjanasyaitan nyāyyaṃ /
+/ naikāhasyārthe / // 1.370 //
 
-### Section 283
+/ anyam asānnidhye niḥśritasyāpṛcchet\* / // 1.371 //
 
-/ [4b6] na bhikṣuṇy ūrdha bhikṣukanīyaso dhārayeta /
+/ nirdoṣam anāpṛṣṭau gatasya karmādāne 'paratadāgatau / // 1.372 //
 
-### Section 284
+/ na yasya tasyāntikāt\* / // 1.373 //
 
-/ trapumaṇḍalakasyānayātrā niṣāde dānaṃ /
+/ nirjñāya vṛttajñānaparivārānugrāhakatvaṃ prasnādināsya grahaṇaṃ saṃvaravat\* / // 1.374 //
 
-### Section 285
+/ prapīḍyobhābhyāṃ pāṇibhyām ubhau pādatalau / // 1.375 //
 
-/ bodhivaṭapatrasya pāṇitalakasya vā /
+/ parīkṣadānaṃ / // 1.376 //
 
-### Section 286
+/ putrapitṛsaṃjñayoḥ niveśanaṃ / // 1.377 //
 
-/ parimāṇataś ca /
+/ tatt[ai]vopādhyāy[e] niḥśritatvaṃ tasmād agrahaṇam asya tatra / // 1.378 //
 
-### Section 287
+/ nirapekṣatāsaṃpattir ubhayor āntaniḥśrayadhvaṃse kāraṇaṃ / // 1.379 //
 
-/ bhavati satatvaṃ yācitena /
+/ sannipattāv anaupādhyāyenābhimatena pravṛttiḥ / // 1.380 //
 
-### Section 288
+/ tenaiva tena / // 1.381 //
 
-/ tadvat pañcakaṃ /
+/ nirantaraṃ dṛṣṭvopādhyāyam āsanaṃ muñcet\* / // 1.382 //
 
-### Section 289
+/ trir divasena niḥśritam upasaṃkrāmet tadvihārasthaḥ / // 1.383 //
 
-/ na varṣāsv apātraka<<ḥ>> syāt* /
+/ araṇyavāsī krośe cet pratyahaṃ / // 1.384 //
 
-### Section 290
+/ pañcaṣair ahobhiḥ krośapañcake / // 1.385 //
 
-/ na janapadacārikāṃ caret* /
+/ poṣadhe rdvatṛtīye (r)yojan[e]ṣu / // 1.386 //
 
-### Section 291
+/ na niḥśritam avasādanārha nāvasādayet\* / // 1.387 //
 
-/ caret sabhayatāyāṃ kupātrakeṇa /
+/ pañcāvasādanāḥ / // 1.388 //
 
-### Section 292
+/ anālāpo navavāda upasthānadharmāmiṣair asaṃbhogaḥ prārabdhakuśalapakṣasamucchedo niḥśrayapratipraśrambhaṇañ ca / // 1.389 //
 
-/ pravrājayed abhāve /
+/ aśraddhasyetad arhatvaṃ / // 1.390 //
 
-### Section 293
+/ kusītasya durvacaso nādṛtasya pāpamitrasya ca / // 1.391 //
 
-/ notthitaḥ pātraṃ karṣet prakṣipec choṣayed vā /
+/ avasāditasaṃgrahe nyasya sthūlātyayaḥ / // 1.392 //
 
-### Section 294
+/ anādṛtau bhikṣoḥ praguṇīkaraṇāya prayogo bhijñasya / // 1.393 //
 
-/ mātrayā paribhuñjīt* /
+/ tyaktanimittasya kṣamaṇaṃ kṣamayataḥ / // 1.394 //
 
-### Section 295
+/ nānarham avasādayet\* / // 1.395 //
 
-/ [5a1] / / nānyenātra nisarga prakṣipet* /
+/ nārhasya na kṣamet\* / // 1.396 //
 
-### Section 296
+/ nānarhasya kṣamet\* / // 1.397 //
 
-/ nānena saṃkāraṃ chorayet* /
+/ sarvathā niṣkāśanam akaraṇīyatāyāṃ layanāt\* / // 1.398 //
 
-### Section 297
+/ pariśrāvaṇakuṇḍike datvā sāntarottarañ ca śrāmaṇerasya / // 1.399 //
 
-/ na cocaṃ na hastamukh[o]dakaṃ dadyāt* /
+/ upasaṃpatprekṣaś cet paṃca pariskārān\* / // 1.400 //
 
-### Section 298
+/ upasampannasya ca / // 1.401 //
 
-/ na pramadanadharmaṇā śrāmaṇ[e]reṇa nirmādayet* /
+/ na siṅhaniṣṇuro bhavet\* / // 1.402 //
 
-### Section 299
+/ na vighātasaṃvartinaṃ / / kriyākāraṃ kurvīran\* / // 1.403 //
 
-/ na savālukena gośakṛtā /
+/ paliśuddhatāparyuṣitatvam āsyasya / // 1.404 //
 
-### Section 300
+/ visarjayet\* dantakāṣṭhaṃ / // 1.405 //
 
-/ nātyārdraṃ pratiśāmayet* /
+/ pratichannaṃ / // 1.406 //
 
-### Section 301
+/ uccāraprasrāvakriyā ca / // 1.407 //
 
-/ nātiśuṣka(ṃ)m adhyupekṣeta /
+/ nopabhogyasyānte vṛkṣasya kuḍyasya vā / // 1.408 //
 
-### Section 302
+/ pramaṇam asya dvādaśakād aṅgulīnāṃ prabhṛtyāṣṭakāta) / // 1.409 //
 
-/ na śilāyāṃ sthā<<pa>>yeta /
+/ ācatuṣkottarād abhāve bahuślaṣmaṇaḥ / // 1.410 //
 
-### Section 303
+/ nāyuktatvaṃ vijanasya layane kaṭhillakasyopare / // 1.411 //
 
-/ nāśucau pradeśe /
+/ nāsaṃpattir atra gupteḥ pranāḍīmukhe / // 1.412 //
 
-### Section 304
+/ hastasāmantakasyātraivaṃjātīyake saṃbhāvyarthaṃ\* / // 1.413 //
 
-/ na yatra kvacana /
+/ jihvām asyānunirlikhet\* [/] // 1.414 //
 
-### Section 305
+/ upasthāpayej jihvanirlekhanikāṃ / // 1.415 //
 
-/ nāsmin nikṣipet* /
+/ śūcīdravyā / // 1.416 //
 
-### Section 306
+/ kalpate trārthe dantakāṣṭha[v]idalaḥ / // 1.417 //
 
-/ mālakasyaitad artha karaṇaṃ /
+/ parasparam asyātīkṣṇatāyai ghṛṣṭiḥ / // 1.418 //
 
-### Section 307
+/ na tīkṣṇena dantaṃ jihvāṃ karṇañ cotghṛṣet\* / // 1.419 //
 
-/ u[5a2]ttiṣṭhator vihāraparigaṇayor na khananena bhitteḥ /
+/ nāśanaiḥ / // 1.420 //
 
-### Section 308
+/ avādhayaṃs tanmāsaṃ / // 1.421 //
 
-/ cakorakasyāraṇyakaiḥ /
+/ nāprakṣālya digdhaṃ mukhamalena pradeśam avaguṇṭhya vā pāṃśunā dantajihvayoḥ yavanaṃ chorayet\* / // 1.422 //
 
-### Section 309
+/ nāviśabdya / // 1.423 //
 
-/ latāmayasya rajva vā /
+/ nidarśanam etat\* / // 1.424 //
 
-### Section 310
+/ uccārapraśrāvakheṭasiṃ\*ghāṇakavāntam viriktam a[p]y anyac ca / // 1.425 //
 
-/ lipta<<sya>> gomayamṛdā /
+/ nirmādanasyāto pi saṃpattir ūṣāḍukagomayād api / // 1.426 //
 
-### Section 311
+/ cetyam anantaraṃ kāyakaraṇīyānuṣṭhānād vandeta / // 1.427 //
 
-/ sataccidvidha[p]idhānasya /
+/ atha niḥśritapratipat\* / // 1.428 //
 
-### Section 312
+/ ato nantaraṃ kālyam upasaṃkramya vandanaṃ / // 1.429 //
 
-/ lambanam asya kāntārikayā vṛkṣe sādhu /
+/ vārtāpracchanaṃ / // 1.430 //
 
-### Section 313
+/ ūṣāḍukodakadantakāṣṭhopanāmanaṃ / // 1.431 //
 
-/ na bhūmau sthāpanaṃ /
+/ mahānasam avalokyam ārocanaṃ / // 1.432 //
 
-### Section 314
+/ priyasyopanāmyatvena manasikaraṇaṃ / // 1.433 //
 
-/ nainam atyatra nayet* /
+/ pātranirmādanaṃ / // 1.434 //
 
-### Section 315
+/ piṇḍapātikaś ced rāvakasya ca / // 1.435 //
 
-/ prakṣiptaṃ sthavikāyāṃ nayet* /
+/ saprayojanaṃ pariśrā<\<va>>ṇasyāpi / // 1.436 //
 
-### Section 316
+/ so pi cet prasnaḥ / // 1.437 //
 
-/ na hastena /
+/ sāhyaṃ ced abhirucitaṃ tenaiva saha praveśaḥ / // 1.438 //
 
-### Section 317
+/ viṣamādau purato gatiḥ / // 1.439 //
 
-/ kakṣayāsya nayanamālayanakaṃ datvā /
+/ praṇītasya tasmai pariṇamanaṃ / // 1.440 //
 
-### Section 318
+/ asaha ced āgatyopadarśanaṃ / // 1.441 //
 
-/ pṛthak sthavikāsu - pātra-bhaiṣajya-[5a3]kolāhalāni sthāpayeta /
+/ varatarasyopanāmanaṃ / // 1.442 //
 
-### Section 319
+/ mātrājño sau sarvatra syāt\* / // 1.443 //
 
-/ dhārayed enāḥ /
+/ udakasthālakapūraṇaṃ / // 1.444 //
 
-### Section 320
+/ kālār[o]canaṃ / // 1.445 //
 
-/ na tulyāvalambānām āsv ālayanakānāṃ niveśam upayuṃjīta /
+/ bhukte pātrādinirmādanaṃ / // 1.446 //
 
-### Section 321
+/ sthāpanam asya / // 1.447 //
 
-/ avistīrṇānāñ ca duḥkhānicchuḥ /
+/ cetyādivandanāyām ūṣāḍukodakāhyupanayaḥ / // 1.448 //
 
-### Section 322
+/ pādaprakṣālanagatānuṣṭhānaṃ / // 1.449 //
 
-/ saṃkocāsaṃpattaye na matadānaṃ madhye /
+/ śayanāsanaprajñapanaṃ / // 1.450 //
 
-### Section 323
+/ prati nivāsanārpaṇaṃ / // 1.451 //
 
-/ sthānāyāsyāntarāntare kākapādake dānaṃ /
+/ nivāsanagrahaṇaṃ / // 1.452 //
 
-### Section 324
+/ pādaudakādhiṣṭhānakaṭhillopanāmanaṃ upānapauccanaṃ / // 1.453 //
 
-/ cakṣur iva pātraṃ pālayet* /
+/ asammatam utthānakārakatvena grihītasammārjanīkaṃ dṛṣṭvālpotsukaṃ kuryāt\* / // 1.454 //
 
-### Section 325
+/ grihītasūcikaṃ cāsammataṃ cīvarasevakatvena / // 1.455 //
 
-/ tvacam iva sāṃghāṭīṃ* /
+/ kalpikīkaraṇālpaharitatāpādanapuṣpaphaloccayadantakāṣṭhopasaṃ\*-hārādy api śrāmaṇoddeśe / // 1.456 //
 
-### Section 326
+/ arga..kākoṭanenābhyantarasthaṃ bodhayet\* / // 1.457 //
 
-/ śiṣṭaṃ ca cīvaraṃ /
+/ śanair etat\* / // 1.458 //
 
-### Section 327
+/ nātivelaṃ / // 1.459 //
 
-/ na pratisaṃskaraṇam upekṣeta /
+/ nātyenaṃ\* vidyet\* / // 1.460 //
 
-### Section 328
+/ śanaiḥ saṃprajānan\* praviś[e]n niṣkrāmec cāsaṃgharṣayaṃ dvāraśākhe / // 1.461 //
 
-/ anutiṣṭhet pātrabandhanaṃ prati[5a4]guptipradeśe /
+/ sa kuryād enaṃ / // 1.462 //
 
-### Section 329
+/ āliyet\* / // 1.463 //
 
-/ upasthāpayet saṃghaḥ karmārabhāṇḍikāṃ /
+/ na tadviruddhiṃ\* / // 1.464 //
 
-### Section 330
+/ apatrapetātaḥ / // 1.465 //
 
-/ chidrasyaitad asādhu guḍajatusitthatrapuśīsaiḥ /
+/ dakṣo sya kṛtye syāt\* / // 1.466 //
 
-### Section 331
+/ satkṛtyakāri prāsādikaprasthānaḥ / // 1.467 //
 
-/ sādhu paṭṭikākīlikāthiggalikāmagaradantikābhiḥ /
+/ hrīmān sagauravaḥ / // 1.468 //
 
-### Section 332
+/ sapratīśaḥ / // 1.469 //
 
-/ cūrṇikayā lohasya pāṣāṇasya vā /
+/ nīcacittaḥ / // 1.470 //
 
-### Section 333
+/ saṃprajān na hāpayan svakāryāṃ / // 1.471 //
 
-/ tailena ghṛṣṭirāsitthasādṛśyāl lohena kuruvindena vā /
+/ kiṃ\*kuśalagaveṣī / // 1.472 //
 
-### Section 334
+/ vikrimayām āpadyamānaṃ nivārayet\* / // 1.473 //
 
-/ uṣṇe dānaṃ /
+/ avṛddhau kuśale nānyatra tat(kara)kare samarpaṇāṃ yācet\* / // 1.474 //
 
-### Section 335
+/ nirjñāya niḥśrayārte rpayet\* / // 1.475 //
 
-/ avaguṇṭhya bhūrjena mṛdānulipya pākasya madhyasya /
+/ pāpamitrāḍhāraṇaṃ / // 1.476 //
 
-### Section 336
+/ kuśale niyogaḥ / // 1.477 //
 
-/ ghṛṣṭis tailena guḍamṛdamṛnma[5a5]yasya bhujyamā<<na>>tve pākyatvaṃ māsaṣaṭkānte /
+/ tadupasaṃhāraḥ vyutthāpanāyām āpatter ānulomikājīvitapariskārasaṃpattau codyogaḥ / // 1.478 //
 
-### Section 337
+/ sārdhanvihāryantevāsikopādhyāyācāryasamānopādhyāyasamānācāryālaptakasam\* laptakasaṃstutakasaṃpr[e]makaṃ glānam upatiṣṭhet\* / // 1.479 //
 
-/ mārtan* cet pakṣasya /
+/ pūrvakriyābhāvād uttaraḥ / // 1.480 //
 
-### Section 338
+/ pāṭhācāryasyāpy atra gṛhītatā / // 1.481 //
 
-/ varṣāś cetad virūkṣaṇe mrakṣitatvena kāryāntarāle sya saṃyojyatvaṃ /
+/ sā hy aśaktau niḥśritaṃ yena pravṛttiḥ / // 1.482 //
 
-### Section 339
+/ pravrajitavad atra prārabdhatalliṅgaḥ / // 1.483 //
 
-/ pacanam asya /
+/ na glāna sabrahmacāriṇam adhyupekṣeran\* / // 1.484 //
 
-### Section 340
+/ upasthāyakam asyābhāve dadīran nāntāt\* / // 1.485 //
 
-/ naitad ātmanā kartuṃ yuktaṃ /
+/ kalpate bhaiṣajyasya saṃghataḥ / // 1.486 //
 
-### Section 341
+/ kevalasya glānasya paribhogaḥ / // 1.487 //
 
-/ kaṭāhakasya tadartham upasthāpanaṃ /
+/ asatva [e]tad upasthāyakaḥ samādāpayet\* / // 1.488 //
 
-### Section 342
+/ asaṃpatto sāṃghikaṃ dadīran\* / // 1.489 //
 
-/ tatvotpatteḥ /
+/ abhāve bauddhikam āśarīragatāt\* / // 1.490 //
 
-### Section 343
+/ yānakachatrāropaṇādikārān enam udiśya kuryuḥ sāṃghikāt\* / // 1.491 //
 
-/ kar[p]arakasya vā /
+/ abhāve sya bodhikāta / // 1.492 //
 
-### Section 344
+/ deyatvam ā[bhy]ām āttasya tenāmṛtyau sati vibhave / // 1.493 //
 
-/ bhasmanaḥ pūrayitvā sādhu bhedanaṃ ghaṭabhedanakena /
+/ nopasthāyaka enaṃ nopatiṣṭhet\* / // 1.494 //
 
-### Section 345
+/ nārthyām asya dharmāñ cājñāṃ vilomayet\* / // 1.495 //
 
-/ dhāraṇam asya /
+/ nādhyavasānavastūpayācito vidhārayet\* / // 1.496 //
 
-### Section 346
+/ na nāvavadet\* / // 1.497 //
 
-/ tenāva[cchā]danam apalāpidhūmaṃ /
+/ nainaṃ glāno tilaṃghayet\* / // 1.498 //
 
-### Section 347
+/ sāṃghikād enam asau māraṇāśaṃkāyāṃ śayanāsanād utthāpya pautgalike niveśayeta / // 1.499 //
 
-/ dattatuṣamṛtti[5a6]kābahiḥ lepena /
+/ abhyañjanasnāpanapūrvakatāvyājena / // 1.500 //
 
-### Section 348
+/ yatnavāṃs tadavasthāparichede syāt\* / // 1.501 //
 
-/ piṇyākena gomayena vā liptābhyantareṇa upagataśoṣeṇa /
+/ tatkāryatvaṃ tatkṛtasaṃkleśānāṃ tanmṛtacīvarāṇāṃ dhāvanasya / // 1.502 //
 
-### Section 349
+/ saṃghasya tatsthavirasaṃnipāte pūrvagamaḥ syāt\* / // 1.503 //
 
-/ kṛtaparikarmāyāṃ bhūmāv āstṛtatuṣāyām avakīrṇaruciradhūmakarakapiṇyākādidravyāyāṃ tasyādhobilaṃ /
+/ gamane vilambitam udīkṣeta / // 1.504 //
 
-### Section 350
+/ te py enaṃ / // 1.505 //
 
-/ gomayai.. palālena vāvaguṇṭhyādīpanaṃ /
+/ anirgatañ ca dūraṃ gatvā / // 1.506 //
 
-### Section 351
+/ grāmānte ca / // 1.507 //
 
-/ suśītalasyāpanayanaṃ /
+/ praveśaś ced atrānuyantaṃ / // 1.508 //
 
-### Section 352
+/ drutaś cet\* syād āgamaya yāvat sthavirāgacchatītenaṃ brūyuḥ / // 1.509 //
 
-/ āniṣpannaraṅgasaṃpatter āvṛttiḥ /
+/ pāṇyudakadāne ca gatatve bhyavahārāyāsti cet\* kālaḥ - // 1.510 //
 
-### Section 353
+/ asaty atropaveśe syāsanaṃ muñceran\* / // 1.511 //
 
-/ nirmādya nirmādyāropanaṃ /
+/ sanniṣaṇṇatāyāṃ bahiś ca pratyavekṣet\* / // 1.512 //
 
-### Section 354
+/ duḥprāvritatve durnivastatāyāṃ vā sauṣṭhavārtham anayor nimittam asmai kurvīt\* / // 1.513 //
 
-/ sāmantakasya prāṇa[5b1]kānām anukampayā sammārjanaṃ sekaś ca /
+/ aprativedhe na[nta]reṇa kārayet\* / // 1.514 //
 
-### Section 355
+/ asaṃpattau svayaṃ nainān\* saṃlāpayen navakān\* / // 1.515 //
 
-/ prarohasya parivyañjanam ajñāto varṣāgrasyopasaṃpadyaṅgīkaraṇaṃ vyājenāsya pratyavekṣaṇaṃ /
+/ yatreṣām vihārāraṇyayor vṛttis tat vṛttaṃ grāhayen niyuñjī / // 1.516 //
 
-### Section 356
+/ / / āgantuka pratyavekṣyāvāsikānām ārocayec chayanāsanārthaṃ / // 1.517 //
 
-/ uccanāgadantakacīvaravaṅśasthabhāvāvatāraṇādinā /
+/ gamiko diksārthāvāsaśayanāsanaṃ sahāyakāBś ca glānyena pahāyitvena tolayitvā prakrāmet\* / // 1.518 //
 
-### Section 357
+/ sarva paścāt mā kasyacit kiñcit pramuṣitam ity apetya dūram utsārayet\* / // 1.519 //
 
-/ nopasaṃpatprekṣaṃ vṛkṣam adhirohayeta /
+/ anuddhatānunnaḍatvai navakāṃ pratisthāpayet\* / // 1.520 //
 
-### Section 358
+/ kulañ copagatān\* sarvaḥ sarvān\* / // 1.521 //
 
-/ na bahiḥsīmāṃ preṣayeta /
+/ saṃjānīta cāryeryopadeśoddeśādibhaktalābhaglānasaṃvidhānādikaraṇīyasaṃpādanenānugṛhṇīt\* / // 1.522 //
 
-### Section 359
+/ varṣopagato nusaṃjñā<\<pa>>ya vihāram apratisaṃskurvataḥ saṃskārayet\* / // 1.523 //
 
-/ darśanopavicāra enam avakāśane sthāpayeyuḥ gaṇābhimukhaṃ vragṛhītāñjaliṃ* /
+/ saṃskurvato bhyutsādayet\* / // 1.524 //
 
-### Section 360
+/ parṣatgatān sarvaḥ kathaiṣitāyām ānulomikadharmopasaṃhāreṇānugṛhṇīt\* / // 1.525 //
 
-/ na gṛhiṇe niḥśrayā[5b2]nārocayet* /
+/ tuṣṇīṃ\*tve ratān upekṣet\* / // 1.526 //
 
-### Section 361
+/ gṛhiṇa upagatāṃ bhaktāt saṃvibhājayet\* / // 1.527 //
 
-/ nopasaṃpannamātrāya nārocayet* /
+/ akaraṇe niṣṭau vā dharmyām ebhyaḥ kathaṃ kṛtvedam asmākaṃ saṃvidyata iti brūyāt\* / // 1.528 //
 
-### Section 362
+/ parṣadaṃ tadvān sarvaḥ pratyavekṣeta / // 1.529 //
 
-/ vastukarmopasthāpakaparihāreṇainaṃ parīccheyuḥ /
+/ mudhācāriṇa[ṃ] nigṛhṇīyāt\* / // 1.530 //
 
-### Section 363
+/ gamanādy atra yathait kuryāt\* / // 1.531 //
 
-/ daharam apy abhāve vṛddhataram āpṛcchet* /
+/ anānātiryakkathas syāt\* / // 1.532 //
 
-### Section 364
+/ na puraḥ paścācchramaṇopagacchet\* / // 1.533 //
 
-/ bhāve py upaniḥśrayatvena /
+/ na tiṣṭhet\* / // 1.534 //
 
-### Section 365
+/ ukto brūyāt\* saṃpādayed vā / // 1.535 //
 
-/ nānavalokya tajjātīyaṃ parikarmayet tena vātmānaṃ /
+/ nāntarakathām avapādayet\* / // 1.536 //
 
-### Section 366
+/ adharma bhāṣamāṇaṃ prativahet\* / // 1.537 //
 
-/ nirdoṣam abhāve pravṛttaparyeṣanasya niḥśrayārhasyāniḥśritasya vāse /
+/ dharmam anumodeta / // 1.538 //
 
-### Section 367
+/ utpannaṃ dhārmikaṃ lābhaṃ pratigṛhṇīta / // 1.539 //
 
-/ āpañcarātraniṣṭhānāt* /
+/ anuddhataḥ kule syād anunnaḍān avasthitaḥ / // 1.540 //
 
-### Section 368
+/ utkṣiptacakṣuḥ / // 1.541 //
 
-/ arhatvañ ca lābhe /
+/ dharmyāṃ gṛhibhyaḥ kathāṃ kuryāt\* / // 1.542 //
 
-### Section 369
+/ dānadamasaṃyamabrahmacaryavāsopoṣadhaśaraṇagamanaśikṣāpadagrahaṇeṣv enān niyuñjita / // 1.543 //
 
-/ [5b3] viśramyākantuko dvitīye tritīye vāhni niḥśrayaṃ gṛhṇīt* /
+/ sarvatrāpattimukhabhūte prasthāne smṛtaḥ pratipadyet\* / // 1.544 //
 
-### Section 370
+/ na naśiṣṭo nugaḥ / // 1.545 //
 
-/ naikāhasyārthe /
+/ ehi svāgatapūrvapriyālāpyabhigate syāt\* / // 1.546 //
 
-### Section 371
+/ uttānamukhavarṇaḥ smatapūrvaṃgamo vigatabhṛkuṭiḥ / // 1.547 //
 
-/ anyam asānnidhye niḥśritasyāpṛcchet* /
+/ gṛhī cet\* dharmyām asmai kathaṃ kuryāt\* / // 1.548 //
 
-### Section 372
+/ anāgacchaty atra grāmāntikas saṃrañjanīyaṃ yathāśakti pravartayet\* / // 1.549 //
 
-/ nirdoṣam anāpṛṣṭau gatasya karmādāne 'paratadāgatau /
+/ pānīyāsanam upasthāpayet\* / // 1.550 //
 
-### Section 373
+/ saṃmārgaśayanāsanaprajñapanapānīyasthāpanacāraṇaḥ bhaktaniḥsargān navakaḥ kuryāt\* / // 1.551 //
 
-/ na yasya tasyāntikāt* /
+/ upagacched vilomāṃ parijanakriyāṃ na cet svaparopaghātāya / // 1.552 //
 
-### Section 374
+/ asmai cec chaktau samucchidyaināṃ dharmyām utpādya tayā saṃjñapayeta / // 1.553 //
 
-/ nirjñāya vṛttajñānaparivārānugrāhakatvaṃ prasnādināsya grahaṇaṃ saṃvaravat* /
+/ bhaṅge praroge vā tannidānaṃ parijanasya pratisaṃskaraṇaṃ / // 1.554 //
 
-### Section 375
+/ aśaktatve nyena prakramanaṃ / // 1.555 //
 
-/ prapīḍyobhābhyāṃ pāṇibhyām ubhau pādatalau /
+/ na tatpratyayaṃ vigṛhya brūyāt\* / // 1.556 //
 
-### Section 376
+/ saṃghārāme parādhyāṃs tathā kuryād yathā svayaṃ grāhikayā grahaṇaṃ gaccheta / // 1.557 //
 
-/ parīkṣadānaṃ /
+/ agacchantam anārocya sahasā kasyacit kumāramitrāmatyabhaṭṭarājaputrapādamūlikān\* grāhayitvā śuddhikāyāṃ parṣadi nihanyāt\* / // 1.558 //
 
-### Section 377
+/ bhikṣuṇī bhikṣusthāne sarvasya pravrajāyāṃ / // 1.559 //
 
-/ [5b4] putrapitṛsaṃjñayoḥ niveśanaṃ /
+/ upasaṃpady anyasya tadyācanādau karmakartuḥ atrācayas saṃghaḥ / // 1.560 //
 
-### Section 378
+/ kathanaṃ bhikṣṇyantaritam āntarāyikasya / // 1.561 //
 
-/ tatt[ai]vopādhyāy[e] niḥśritatvaṃ tasmād agrahaṇam asya tatra /
+/ śikṣamāṇātvaṃ nāma striyām aparaṃ parva / // 1.562 //
 
-### Section 379
+/ ni(ḥ)śritāyām eva / // 1.563 //
 
-/ nirapekṣatāsaṃpattir ubhayor āntaniḥśrayadhvaṃse kāraṇaṃ /
+/ śrāmaṇerikātvabhikṣuṇītvayor antarāle varṣadvayañ caraṇasya kālaḥ / // 1.564 //
 
-### Section 380
+/ tadūnopasaṃpatkālādyādikaḥ prarohasya / // 1.565 //
 
-/ sannipattāv anaupādhyāyenābhimatena pravṛttiḥ /
+/ dvādaśatvaṃ varṣāṇām upasaṃpadyūḍhatāyām ādiḥ / // 1.566 //
 
-### Section 381
+/ dānād utthānaṃ / // 1.567 //
 
-/ tenaiva tena /
+/ bhikṣuṇīsaṃghena / // 1.568 //
 
-### Section 382
+/ śikṣāsaṃvṛtir iti dānaṃ / // 1.569 //
 
-/ nirantaraṃ dṛṣṭvopādhyāyam āsanaṃ muñcet* /
+/ anantaram asya śikṣotkīrtanaṃ / // 1.570 //
 
-### Section 383
+/ nālabdhabrahmacaryopasthānasaṃvṛter upasaṃpat\* / // 1.571 //
 
-/ trir divasena niḥśritam upasaṃkrāmet tadvihārasthaḥ /
+/ rahonuśāsanād ūrdhaṃ taddānaṃ / // 1.572 //
 
-### Section 384
+/ saṃghena / // 1.573 //
 
-/ araṇyavāsī krośe cet pratyahaṃ /
+/ pṛṣṭvāntarāyikaṃ / // 1.574 //
 
-### Section 385
+/ yācitāyāṃ / // 1.575 //
 
-/ pañcaṣair ahobhiḥ krośapañcake /
+/ pañcatvaṃ cīvareṣu / // 1.576 //
 
-### Section 386
+/ ni(ḥ)śrayeṣu vivṛkṣamūlatvaṃ / // 1.577 //
 
-/ [5b5] poṣadhe rdvatṛtīye (r)yojan[e]ṣu /
+/ aṣṭatvaṃ patanīyeṣu / // 1.578 //
 
-### Section 387
+/ gurudharmārocanaṃ / // 1.579 //
 
-/ na niḥśritam avasādanārha nāvasādayet* /
+/ patanīyaśramaṇakarakāntarāle / // 1.580 //
 
-### Section 388
+/ kṛt\*ṣaṭke / // 1.581 //
 
-/ pañcāvasādanāḥ /
+/ nāsty asyāḥ prarohaṇadharmatveti ca / // 1.582 //
 
-### Section 389
+/ ubhayavyañjanā / // 1.583 //
 
-/ anālāpo navavāda upasthānadharmāmiṣair asaṃbhogaḥ prārabdhakuśalapakṣasamucchedo niḥśrayapratipraśrambhaṇañ ca /
+/ saṃbhinnavyañjanā / // 1.584 //
 
-### Section 390
+/ sadāpraśravaṇī / // 1.585 //
 
-/ aśraddhasyetad arhatvaṃ /
+/ alohinī naimittikī / // 1.586 //
 
-### Section 391
+/ nimittamātrabhūtavyañjanā tadākhyā / // 1.587 //
 
-/ kusītasya durvacaso nādṛtasya pāpamitrasya ca /
+### Chapter 588
 
-### Section 392
-
-/ avasāditasaṃgrahe nyasya sthūlātyayaḥ /
-
-### Section 393
-
-/ anādṛtau bhikṣoḥ praguṇīkaraṇā[5b6]ya prayogo bhijñasya /
-
-### Section 394
-
-/ tyaktanimittasya kṣamaṇaṃ kṣamayataḥ /
-
-### Section 395
-
-/ nānarham avasādayet* /
-
-### Section 396
-
-/ nārhasya na kṣamet* /
-
-### Section 397
-
-/ nānarhasya kṣamet* /
-
-### Section 398
-
-/ sarvathā niṣkāśanam akaraṇīyatāyāṃ layanāt* /
-
-### Section 399
-
-/ pariśrāvaṇakuṇḍike datvā sāntarottarañ ca śrāmaṇerasya /
-
-### Section 400
-
-/ upasaṃpatprekṣaś cet paṃca pariskārān* /
-
-### Section 401
-
-/ upasampannasya ca /
-
-### Section 402
-
-/ na siṅhaniṣṇuro bhavet* /
-
-### Section 403
-
-/ na vighātasaṃvartinaṃ [6a1] / / kriyākāraṃ kurvīran* /
-
-### Section 404
-
-/ paliśuddhatāparyuṣitatvam āsyasya /
-
-### Section 405
-
-/ visarjayet* dantakāṣṭhaṃ /
-
-### Section 406
-
-/ pratichannaṃ /
-
-### Section 407
-
-/ uccāraprasrāvakriyā ca /
-
-### Section 408
-
-/ nopabhogyasyānte vṛkṣasya kuḍyasya vā /
-
-### Section 409
-
-/ pramaṇam asya dvādaśakād aṅgulīnāṃ prabhṛtyāṣṭakāta) /
-
-### Section 410
-
-/ ācatuṣkottarād abhāve bahuślaṣmaṇaḥ /
-
-### Section 411
-
-/ nāyuktatvaṃ vijanasya layane kaṭhillakasyopare /
-
-### Section 412
-
-/ nāsaṃpattir atra [6a2] gupteḥ pranāḍīmukhe /
-
-### Section 413
-
-/ hastasāmantakasyātraivaṃjātīyake saṃbhāvyarthaṃ* /
-
-### Section 414
-
-/ jihvām asyānunirlikhet* [/]
-
-### Section 415
-
-/ upasthāpayej jihvanirlekhanikāṃ /
-
-### Section 416
-
-/ śūcīdravyā /
-
-### Section 417
-
-/ kalpate trārthe dantakāṣṭha[v]idalaḥ /
-
-### Section 418
-
-/ parasparam asyātīkṣṇatāyai ghṛṣṭiḥ /
-
-### Section 419
-
-/ na tīkṣṇena dantaṃ jihvāṃ karṇañ cotghṛṣet* /
-
-### Section 420
-
-/ nāśanaiḥ /
-
-### Section 421
-
-/ avādhayaṃs tanmāsaṃ /
-
-### Section 422
-
-/ nāprakṣālya digdhaṃ mukhamalena pradeśam a[6a3]vaguṇṭhya vā pāṃśunā dantajihvayoḥ yavanaṃ chorayet* /
-
-### Section 423
-
-/ nāviśabdya /
-
-### Section 424
-
-/ nidarśanam etat* /
-
-### Section 425
-
-/ uccārapraśrāvakheṭasiṃ*ghāṇakavāntam viriktam a[p]y anyac ca /
-
-### Section 426
-
-/ nirmādanasyāto pi saṃpattir ūṣāḍukagomayād api /
-
-### Section 427
-
-/ cetyam anantaraṃ kāyakaraṇīyānuṣṭhānād vandeta /
-
-### Section 428
-
-/ atha niḥśritapratipat* /
-
-### Section 429
-
-/ ato nantaraṃ kālyam upasaṃkramya vandanaṃ /
-
-### Section 430
-
-/ vārtāpracchanaṃ /
-
-### Section 431
-
-/ ū[6a4]ṣāḍukodakadantakāṣṭhopanāmanaṃ /
-
-### Section 432
-
-/ mahānasam avalokyam ārocanaṃ /
-
-### Section 433
-
-/ priyasyopanāmyatvena manasikaraṇaṃ /
-
-### Section 434
-
-/ pātranirmādanaṃ /
-
-### Section 435
-
-/ piṇḍapātikaś ced rāvakasya ca /
-
-### Section 436
-
-/ saprayojanaṃ pariśrā<<va>>ṇasyāpi /
-
-### Section 437
-
-/ so pi cet prasnaḥ /
-
-### Section 438
-
-/ sāhyaṃ ced abhirucitaṃ tenaiva saha praveśaḥ /
-
-### Section 439
-
-/ viṣamādau purato gatiḥ /
-
-### Section 440
-
-/ praṇītasya tasmai pariṇamanaṃ /
-
-### Section 441
-
-/ asaha ced āgatyopadarśanaṃ /
-
-### Section 442
-
-/ [6a5] varatarasyopanāmanaṃ /
-
-### Section 443
-
-/ mātrājño sau sarvatra syāt* /
-
-### Section 444
-
-/ udakasthālakapūraṇaṃ /
-
-### Section 445
-
-/ kālār[o]canaṃ /
-
-### Section 446
-
-/ bhukte pātrādinirmādanaṃ /
-
-### Section 447
-
-/ sthāpanam asya /
-
-### Section 448
-
-/ cetyādivandanāyām ūṣāḍukodakāhyupanayaḥ /
-
-### Section 449
-
-/ pādaprakṣālanagatānuṣṭhānaṃ /
-
-### Section 450
-
-/ śayanāsanaprajñapanaṃ /
-
-### Section 451
-
-/ prati nivāsanārpaṇaṃ /
-
-### Section 452
-
-/ nivāsanagrahaṇaṃ /
-
-### Section 453
-
-/ pādaudakādhiṣṭhānakaṭhillopanāmanaṃ [6a6] upānapauccanaṃ /
-
-### Section 454
-
-/ asammatam utthānakārakatvena grihītasammārjanīkaṃ dṛṣṭvālpotsukaṃ kuryāt* /
-
-### Section 455
-
-/ grihītasūcikaṃ cāsammataṃ cīvarasevakatvena /
-
-### Section 456
-
-/ kalpikīkaraṇālpaharitatāpādanapuṣpaphaloccayadantakāṣṭhopasaṃ*-hārādy api śrāmaṇoddeśe /
-
-### Section 457
-
-/ arga..kākoṭanenābhyantarasthaṃ bodhayet* /
-
-### Section 458
-
-/ śanair etat* /
-
-### Section 459
-
-/ nātivelaṃ /
-
-### Section 460
-
-/ nātyenaṃ* vidyet* /
-
-### Section 461
-
-/ śanaiḥ saṃ[6b1]prajānan* praviś[e]n niṣkrāmec cāsaṃgharṣayaṃ dvāraśākhe /
-
-### Section 462
-
-/ sa kuryād enaṃ /
-
-### Section 463
-
-/ āliyet* /
-
-### Section 464
-
-/ na tadviruddhiṃ* /
-
-### Section 465
-
-/ apatrapetātaḥ /
-
-### Section 466
-
-/ dakṣo sya kṛtye syāt* /
-
-### Section 467
-
-/ satkṛtyakāri prāsādikaprasthānaḥ /
-
-### Section 468
-
-/ hrīmān sagauravaḥ /
-
-### Section 469
-
-/ sapratīśaḥ /
-
-### Section 470
-
-/ nīcacittaḥ /
-
-### Section 471
-
-/ saṃprajān na hāpayan svakāryāṃ /
-
-### Section 472
-
-/ kiṃ*kuśalagaveṣī /
-
-### Section 473
-
-/ vikrimayām āpadyamānaṃ nivārayet* /
-
-### Section 474
-
-/ avṛddhau kuśale nānyatra tat(kara)kare samarpa[6b2]ṇāṃ yācet* /
-
-### Section 475
-
-/ nirjñāya niḥśrayārte rpayet* /
-
-### Section 476
-
-/ pāpamitrāḍhāraṇaṃ /
-
-### Section 477
-
-/ kuśale niyogaḥ /
-
-### Section 478
-
-/ tadupasaṃhāraḥ vyutthāpanāyām āpatter ānulomikājīvitapariskārasaṃpattau codyogaḥ /
-
-### Section 479
-
-/ sārdhanvihāryantevāsikopādhyāyācāryasamānopādhyāyasamānācāryālaptakasam* laptakasaṃstutakasaṃpr[e]makaṃ glānam upatiṣṭhet* /
-
-### Section 480
-
-/ pūrvakriyābhāvād uttaraḥ /
-
-### Section 481
-
-/ pāṭhācāryasyāpy atra gṛhītatā /
-
-### Section 482
-
-/ [6b3] sā hy aśaktau niḥśritaṃ yena pravṛttiḥ /
-
-### Section 483
-
-/ pravrajitavad atra prārabdhatalliṅgaḥ /
-
-### Section 484
-
-/ na glāna sabrahmacāriṇam adhyupekṣeran* /
-
-### Section 485
-
-/ upasthāyakam asyābhāve dadīran nāntāt* /
-
-### Section 486
-
-/ kalpate bhaiṣajyasya saṃghataḥ /
-
-### Section 487
-
-/ kevalasya glānasya paribhogaḥ /
-
-### Section 488
-
-/ asatva [e]tad upasthāyakaḥ samādāpayet* /
-
-### Section 489
-
-/ asaṃpatto sāṃghikaṃ dadīran* /
-
-### Section 490
-
-/ abhāve bauddhikam āśarīragatāt* /
-
-### Section 491
-
-/ yānakachatrāro[6b4]paṇādikārān enam udiśya kuryuḥ sāṃghikāt* /
-
-### Section 492
-
-/ abhāve sya bodhikāta /
-
-### Section 493
-
-/ deyatvam ā[bhy]ām āttasya tenāmṛtyau sati vibhave /
-
-### Section 494
-
-/ nopasthāyaka enaṃ nopatiṣṭhet* /
-
-### Section 495
-
-/ nārthyām asya dharmāñ cājñāṃ vilomayet* /
-
-### Section 496
-
-/ nādhyavasānavastūpayācito vidhārayet* /
-
-### Section 497
-
-/ na nāvavadet* /
-
-### Section 498
-
-/ nainaṃ glāno tilaṃghayet* /
-
-### Section 499
-
-/ sāṃghikād enam asau māraṇāśaṃkāyāṃ śayanāsanād utthāpya [6b5] pautgalike niveśayeta /
-
-### Section 500
-
-/ abhyañjanasnāpanapūrvakatāvyājena /
-
-### Section 501
-
-/ yatnavāṃs tadavasthāparichede syāt* /
-
-### Section 502
-
-/ tatkāryatvaṃ tatkṛtasaṃkleśānāṃ tanmṛtacīvarāṇāṃ dhāvanasya /
-
-### Section 503
-
-/ saṃghasya tatsthavirasaṃnipāte pūrvagamaḥ syāt* /
-
-### Section 504
-
-/ gamane vilambitam udīkṣeta /
-
-### Section 505
-
-/ te py enaṃ /
-
-### Section 506
-
-/ anirgatañ ca dūraṃ gatvā /
-
-### Section 507
-
-/ grāmānte ca /
-
-### Section 508
-
-/ praveśaś ced atrānuyantaṃ /
-
-### Section 509
-
-/ drutaś cet* syād āgamaya yāvat sthavirāgaccha[6b6]tītenaṃ brūyuḥ /
-
-### Section 510
-
-/ pāṇyudakadāne ca gatatve bhyavahārāyāsti cet* kālaḥ -
-
-### Section 511
-
-/ asaty atropaveśe syāsanaṃ muñceran* /
-
-### Section 512
-
-/ sanniṣaṇṇatāyāṃ bahiś ca pratyavekṣet* /
-
-### Section 513
-
-/ duḥprāvritatve durnivastatāyāṃ vā sauṣṭhavārtham anayor nimittam asmai kurvīt* /
-
-### Section 514
-
-/ aprativedhe na[nta]reṇa kārayet* /
-
-### Section 515
-
-/ asaṃpattau svayaṃ nainān* saṃlāpayen navakān* /
-
-### Section 516
-
-/ yatreṣām vihārāraṇyayor vṛttis tat vṛttaṃ grāhayen niyuñjī /
-
-### Section 517
-
-/ [7a1] / / āgantuka pratyavekṣyāvāsikānām ārocayec chayanāsanārthaṃ /
-
-### Section 518
-
-/ gamiko diksārthāvāsaśayanāsanaṃ sahāyakāBś ca glānyena pahāyitvena tolayitvā prakrāmet* /
-
-### Section 519
-
-/ sarva paścāt mā kasyacit kiñcit pramuṣitam ity apetya dūram utsārayet* /
-
-### Section 520
-
-/ anuddhatānunnaḍatvai navakāṃ pratisthāpayet* /
-
-### Section 521
-
-/ kulañ copagatān* sarvaḥ sarvān* /
-
-### Section 522
-
-/ saṃjānīta cāryeryopadeśoddeśādibhaktalābhaglānasaṃ[7a2]vidhānādikaraṇīyasaṃpādanenānugṛhṇīt* /
-
-### Section 523
-
-/ varṣopagato nusaṃjñā<<pa>>ya vihāram apratisaṃskurvataḥ saṃskārayet* /
-
-### Section 524
-
-/ saṃskurvato bhyutsādayet* /
-
-### Section 525
-
-/ parṣatgatān sarvaḥ kathaiṣitāyām ānulomikadharmopasaṃhāreṇānugṛhṇīt* /
-
-### Section 526
-
-/ tuṣṇīṃ*tve ratān upekṣet* /
-
-### Section 527
-
-/ gṛhiṇa upagatāṃ bhaktāt saṃvibhājayet* /
-
-### Section 528
-
-/ akaraṇe niṣṭau vā dharmyām ebhyaḥ kathaṃ kṛtvedam asmākaṃ saṃvidyata iti brūyāt* /
-
-### Section 529
-
-/ parṣadaṃ [7a3] tadvān sarvaḥ pratyavekṣeta /
-
-### Section 530
-
-/ mudhācāriṇa[ṃ] nigṛhṇīyāt* /
-
-### Section 531
-
-/ gamanādy atra yathait kuryāt* /
-
-### Section 532
-
-/ anānātiryakkathas syāt* /
-
-### Section 533
-
-/ na puraḥ paścācchramaṇopagacchet* /
-
-### Section 534
-
-/ na tiṣṭhet* /
-
-### Section 535
-
-/ ukto brūyāt* saṃpādayed vā /
-
-### Section 536
-
-/ nāntarakathām avapādayet* /
-
-### Section 537
-
-/ adharma bhāṣamāṇaṃ prativahet* /
-
-### Section 538
-
-/ dharmam anumodeta /
-
-### Section 539
-
-/ utpannaṃ dhārmikaṃ lābhaṃ pratigṛhṇīta /
-
-### Section 540
-
-/ anuddhataḥ kule syād anunnaḍā[7a4]n avasthitaḥ /
-
-### Section 541
-
-/ utkṣiptacakṣuḥ /
-
-### Section 542
-
-/ dharmyāṃ gṛhibhyaḥ kathāṃ kuryāt* /
-
-### Section 543
-
-/ dānadamasaṃyamabrahmacaryavāsopoṣadhaśaraṇagamanaśikṣāpadagrahaṇeṣv enān niyuñjita /
-
-### Section 544
-
-/ sarvatrāpattimukhabhūte prasthāne smṛtaḥ pratipadyet* /
-
-### Section 545
-
-/ na naśiṣṭo nugaḥ /
-
-### Section 546
-
-/ ehi svāgatapūrvapriyālāpyabhigate syāt* /
-
-### Section 547
-
-/ uttānamukhavarṇaḥ smatapūrvaṃgamo vigatabhṛkuṭiḥ /
-
-### Section 548
-
-/ gṛhī cet* dharmyām asmai kathaṃ kuryāt* /
-
-### Section 549
-
-/ [7a5] anāgacchaty atra grāmāntikas saṃrañjanīyaṃ yathāśakti pravartayet* /
-
-### Section 550
-
-/ pānīyāsanam upasthāpayet* /
-
-### Section 551
-
-/ saṃmārgaśayanāsanaprajñapanapānīyasthāpanacāraṇaḥ bhaktaniḥsargān navakaḥ kuryāt* /
-
-### Section 552
-
-/ upagacched vilomāṃ parijanakriyāṃ na cet svaparopaghātāya /
-
-### Section 553
-
-/ asmai cec chaktau samucchidyaināṃ dharmyām utpādya tayā saṃjñapayeta /
-
-### Section 554
-
-/ bhaṅge praroge vā tannidānaṃ parijanasya pratisaṃska[7a6]raṇaṃ /
-
-### Section 555
-
-/ aśaktatve nyena prakramanaṃ /
-
-### Section 556
-
-/ na tatpratyayaṃ vigṛhya brūyāt* /
-
-### Section 557
-
-/ saṃghārāme parādhyāṃs tathā kuryād yathā svayaṃ grāhikayā grahaṇaṃ gaccheta /
-
-### Section 558
-
-/ agacchantam anārocya sahasā kasyacit kumāramitrāmatyabhaṭṭarājaputrapādamūlikān* grāhayitvā śuddhikāyāṃ parṣadi nihanyāt* /
-
-### Section 559
-
-/ bhikṣuṇī bhikṣusthāne sarvasya pravrajāyāṃ /
-
-### Section 560
-
-/ upasaṃpady anyasya tadyācanādau karmakartuḥ [7b1] atrācayas saṃghaḥ /
-
-### Section 561
-
-/ kathanaṃ bhikṣṇyantaritam āntarāyikasya /
-
-### Section 562
-
-/ śikṣamāṇātvaṃ nāma striyām aparaṃ parva /
-
-### Section 563
-
-/ ni(ḥ)śritāyām eva /
-
-### Section 564
-
-/ śrāmaṇerikātvabhikṣuṇītvayor antarāle varṣadvayañ caraṇasya kālaḥ /
-
-### Section 565
-
-/ tadūnopasaṃpatkālādyādikaḥ prarohasya /
-
-### Section 566
-
-/ dvādaśatvaṃ varṣāṇām upasaṃpadyūḍhatāyām ādiḥ /
-
-### Section 567
-
-/ dānād utthānaṃ /
-
-### Section 568
-
-/ bhikṣu[7b2]ṇīsaṃghena /
-
-### Section 569
-
-/ śikṣāsaṃvṛtir iti dānaṃ /
-
-### Section 570
-
-/ anantaram asya śikṣotkīrtanaṃ /
-
-### Section 571
-
-/ nālabdhabrahmacaryopasthānasaṃvṛter upasaṃpat* /
-
-### Section 572
-
-/ rahonuśāsanād ūrdhaṃ taddānaṃ /
-
-### Section 573
-
-/ saṃghena /
-
-### Section 574
-
-/ pṛṣṭvāntarāyikaṃ /
-
-### Section 575
-
-/ yācitāyāṃ /
-
-### Section 576
-
-/ pañcatvaṃ cīvareṣu /
-
-### Section 577
-
-/ ni(ḥ)śrayeṣu vivṛkṣamūlatvaṃ /
-
-### Section 578
-
-/ aṣṭatvaṃ patanīyeṣu /
-
-### Section 579
-
-/ gurudharmārocanaṃ /
-
-### Section 580
-
-/ patanīyaśramaṇakarakāntarāle /
-
-### Section 581
-
-/ kṛt*ṣaṭke /
-
-### Section 582
-
-/ nāsty asyāḥ [7b3] prarohaṇadharmatveti ca /
-
-### Section 583
-
-/ ubhayavyañjanā /
-
-### Section 584
-
-/ saṃbhinnavyañjanā /
-
-### Section 585
-
-/ sadāpraśravaṇī /
-
-### Section 586
-
-/ alohinī naimittikī /
-
-### Section 587
-
-/ nimittamātrabhūtavyañjanā tadākhyā /
-
-### Section 588
-
-/ pūrvaṃ pravrajitā /
+/ pūrvaṃ pravrajitā / // 1.588 //
 
 / kṣudrakādipravrajavastugataṃ //
 
-#### **(Vin_1,4) pṛcchāgatam /
+### 589\. \*\*(1,4) pṛcchāgatam /
 
-// nāmanuṣagatikottarakoravakayoḥ
+// nāmanuṣagatikottarakoravakayoḥ // 1.589 //
 
-### Section 590
+saṃvarasya kṣetratvaṃ / // 1.590 //
 
-saṃvarasya kṣetratvaṃ /
+/ na tritīyasyāṃ parivṛtto vyañjanasya / // 1.591 //
 
-### Section 591
+/ na prathamayor vastiḥ / // 1.592 //
 
-/ na tritīyasyāṃ parivṛtto vyañjanasya /
+/ utthānaṃ gṛhyamāṇatve / // 1.593 //
 
-### Section 592
+/ anupādhyāyakatāyāṃ tadvataḥ / // 1.594 //
 
-/ na prathamayor vastiḥ /
+/ anupasaṃpannatve sya / // 1.595 //
 
-### Section 593
+/ na jānāne syābhikṣutvaṃ / // 1.596 //
 
-/ utthānaṃ gṛhyamāṇatve /
+/ nenaṃ pratyācakṣaṇe / // 1.597 //
 
-### Section 594
+/ nānayor nāmānutbhāvane / // 1.598 //
 
-/ anupādhyāya[7b4]katāyāṃ tadvataḥ /
+/ na saṃghasya tadyoneḥ / // 1.599 //
 
-### Section 595
+/ nāgārikatīrthikadhvaje / // 1.600 //
 
-/ anupasaṃpannatve sya /
+/ na nagnakupitapuṃphālinīṣu / // 1.601 //
 
-### Section 596
+/ na nimittaviparyayānabhyupetāv utkṣiptakasya / // 1.602 //
 
-/ na jānāne syābhikṣutvaṃ /
+/ duskritamātrakam apūrvaparvatāyāṃ / // 1.603 //
 
-### Section 597
+/ ayājñāyām upādhyāyasya / // 1.604 //
 
-/ nenaṃ pratyācakṣaṇe /
+/ āntarāyikasyāpraṣṇe pratijñāne syāsato dān[e] / // 1.605 //
 
-### Section 598
+/ na puruṣānukṛtitvaṃ striyā stryanukṛtitvaṃ ca puruṣasya vyañjanāntaraprakāraḥ / // 1.606 //
 
-/ nānayor nāmānutbhāvane /
+/ ākṣiptatvam asya hastachinnādinā / // 1.607 //
 
-### Section 599
+/ pāpalakṣaṇabhinnakalpadvīpāntarajay[o]ḥ / // 1.608 //
 
-/ na saṃghasya tadyoneḥ /
+/ ekanakha-samudrakalekha-pakṣahata-liṅgaśiro-gulmakeś-āntarbahirdvikubja-ṣaṭsahit-ānaṅguli-yakṣma-nakula-kiṃ\*pilaviparītamilita-sikya--kaśmīlitā-kṣākṣākṣi-śālaśaktadadrū-vicarcika-pītāvadātarakta-nāḍīkarṇa-kaṇḍūpiṇḍasthūlakacchvaṇḍalāṃgulapratichanna--mūḍhājihvaikahastapādanīlakeśahastyaśvaśvagomeṣamṛgamatsyāhidīrghabahuśīrṣatālakaṇṭhaśūleryāpathachinnebhyaś cānābādhikānāṃ glānena cetareṣāṃ / // 1.609 //
 
-### Section 600
+/ .aureṇa dasyoḥ / // 1.610 //
 
-/ nāgārikatīrthikadhvaje /
+/ pitṛvat pitrāśayatve nujñāyāṃ rājā / // 1.611 //
 
-### Section 601
+/ parigrahītror anujñānadhāraṇāroca[ne]ṣu pitṛtvaṃ / // 1.612 //
 
-/ na nagnakupitapuṃphālinīṣu /
+/ nāmanuṣyagatikayoḥ / // 1.613 //
 
-### Section 602
+/ nāta ānantaryotthānaṃ / // 1.614 //
 
-/ na nimittaviparyayānabhyupetāv utkṣiptakasya /
+/ janakābhyām etat parivṛttavyaṃ // 1.615 //
 
-### Section 603
+/ / nābhyām api / // 1.616 //
 
-/ duskritamātrakam apūrvaparvatāyāṃ /
+/ etatkṛttvaṃ mātṛghātakādau tantraṃ / // 1.617 //
 
-### Section 604
+/ dūṣakatvam abrahmacaryeṇa svādayator aparājitv[e] / // 1.618 //
 
-/ ayājñāyām upādhyāyasya /
+/ arhatvaṃ pravrajy[o]pasaṃpador upagatau puṃstvasya hīnāyāṃ yoṣiti / // 1.619 //
 
-### Section 605
+/ asādhāraṇaṃ pārājayikam adhyācaritavatyāṃ / // 1.620 //
 
-/ āntarāyikasyāpraṣṇe [7b5] pratijñāne syāsato dān[e] /
+/ āvāsikānāṃ stryupasaṃpādane ṅgatvaṃ / // 1.621 //
 
-### Section 606
+### Chapter 622
 
-/ na puruṣānukṛtitvaṃ striyā stryanukṛtitvaṃ ca puruṣasya vyañjanāntaraprakāraḥ /
-
-### Section 607
-
-/ ākṣiptatvam asya hastachinnādinā /
-
-### Section 608
-
-/ pāpalakṣaṇabhinnakalpadvīpāntarajay[o]ḥ /
-
-### Section 609
-
-/ ekanakha-samudrakalekha-pakṣahata-liṅgaśiro-gulmakeś-āntarbahirdvikubja-ṣaṭsahit-ānaṅguli-yakṣma-nakula-kiṃ*pilaviparītamilita-sikya--kaśmīlitā-kṣākṣākṣi-śālaśaktadadrū-vicarcika-pītāvadātarakta-nāḍī[7b6]karṇa-kaṇḍūpiṇḍasthūlakacchvaṇḍalāṃgulapratichanna--mūḍhājihvaikahastapādanīlakeśahastyaśvaśvagomeṣamṛgamatsyāhidīrghabahuśīrṣatālakaṇṭhaśūleryāpathachinnebhyaś cānābādhikānāṃ glānena cetareṣāṃ /
-
-### Section 610
-
-/ .aureṇa dasyoḥ /
-
-### Section 611
-
-/ pitṛvat pitrāśayatve nujñāyāṃ rājā /
-
-### Section 612
-
-/ parigrahītror anujñānadhāraṇāroca[ne]ṣu pitṛtvaṃ /
-
-### Section 613
-
-/ nāmanuṣyagatikayoḥ /
-
-### Section 614
-
-/ nāta ānantaryotthānaṃ /
-
-### Section 615
-
-/ janakābhyām etat parivṛttavyaṃ
-
-### Section 616
-
-[8a1] / / nābhyām api /
-
-### Section 617
-
-/ etatkṛttvaṃ mātṛghātakādau tantraṃ /
-
-### Section 618
-
-/ dūṣakatvam abrahmacaryeṇa svādayator aparājitv[e] /
-
-### Section 619
-
-/ arhatvaṃ pravrajy[o]pasaṃpador upagatau puṃstvasya hīnāyāṃ yoṣiti /
-
-### Section 620
-
-/ asādhāraṇaṃ pārājayikam adhyācaritavatyāṃ /
-
-### Section 621
-
-/ āvāsikānāṃ stryupasaṃpādane ṅgatvaṃ /
-
-### Section 622
-
-/ dhvaṃso bhavatv asyotsṛṣṭau //
+/ dhvaṃso bhavatv asyotsṛṣṭau // 1.622 //
 
 // pṛcchāprāyaṃ prajavastugataṃ samāptañ ca pravrajavastu //
 
-## Section 2
+## Vastu 2
 
-#### *Vin_2. poṣadhavastu /
+### 1\. \*2. poṣadhavastu /
 
-#### **(Vin_2,1,1) pārājayikam /
+### \*\*(2,1,1) pārājayikam /
 
-#### (ka) bhikṣuvibhaṃgaḥ (1) abrahmacaryapārājayikam /
-[pratyākhyānavidhiḥ]
-// vibhaṅgādigatam* // 6 //
+### (ka) bhikṣuvibhaṃgaḥ (1) abrahmacaryapārājayikam / [pratyākhyānavidhiḥ] // vibhaṅgādigatam\* // 6 //
 
-/ na naṣṭaprakṛtikritatā pratyākhyāta[8a2]tvaṃ /
+/ na naṣṭaprakṛtikritatā pratyākhyātatvaṃ / // 2.1 //
 
-### Section 2
+/ na tatyaṃ / // 2.2 //
 
-/ na tatyaṃ /
+/ na mūke / // 2.3 //
 
-### Section 3
+/ nāmauṣagatike / // 2.4 //
 
-/ na mūke /
+/ nābhodhitatve / // 2.5 //
 
-### Section 4
+/ na rahasi / // 2.6 //
 
-/ nāmauṣagatike /
+/ na rahassaṃjñayā / // 2.7 //
 
-### Section 5
+### Chapter 8
 
-/ nābhodhitatve /
-
-### Section 6
-
-/ na rahasi /
-
-### Section 7
-
-/ na rahassaṃjñayā /
-
-### Section 8
-
-/ śikṣā pratyācakṣe buddhaṃ dharmaṃ saṃghaṃ sūtraṃ vinayaṃ mātṛkām ācāryam upādhyāyam āgārikamāndhārayaśramaṇoddeśaṃ ṣaṇḍkapaṇḍakaṃ bhikṣuṇīdūṣakaṃ / steyasaṃvāsikaṃ nānāsaṃvāsikam asaṃvāsikaṃ tīrthikaṃ tīrthikāvakrāntagaṃ mātṛghātakaṃ pitṛghātakam arhaghātakaṃ saṃghabhedakaṃ [8a3] tathāgatasyāntike duṣṭacittarudhirotpādakam alaṃ me yusmadvidhaiḥ brahmacāritiḥ sārdhaṃ saṃvāsena vāsabhogena ceti pratyākhyānavacanāni /
+/ śikṣā pratyācakṣe buddhaṃ dharmaṃ saṃghaṃ sūtraṃ vinayaṃ mātṛkām ācāryam upādhyāyam āgārikamāndhārayaśramaṇoddeśaṃ ṣaṇḍkapaṇḍakaṃ bhikṣuṇīdūṣakaṃ / steyasaṃvāsikaṃ nānāsaṃvāsikam asaṃvāsikaṃ tīrthikaṃ tīrthikāvakrāntagaṃ mātṛghātakaṃ pitṛghātakam arhaghātakaṃ saṃghabhedakaṃ tathāgatasyāntike duṣṭacittarudhirotpādakam alaṃ me yusmadvidhaiḥ brahmacāritiḥ sārdhaṃ saṃvāsena vāsabhogena ceti pratyākhyānavacanāni / // 2.8 //
 
 // pratyākhyānavidhiḥ //
 
-#### (ka) vibhaṃgagatam /
+### 9\. (ka) vibhaṃgagatam /
 
-/ praviṣṭasparśasvikṛto praśrāvakaraṇasya /
+/ praviṣṭasparśasvikṛto praśrāvakaraṇasya / // 2.9 //
 
-### Section 10
+/ tatra / // 2.10 //
 
-/ tatra /
+/ avikopite / // 2.11 //
 
-### Section 11
+/ mukhe varcomārge vā / // 2.12 //
 
-/ avikopite /
+/ vikopiteṣu sthūlaṃ / // 2.13 //
 
-### Section 12
+/ apratibalatve hrāsaḥ / // 2.14 //
 
-/ mukhe varcomārge vā /
+/ ahāsam amanuṣagatikatvayausnapaṇḍakatāsivasevyasāntaratvamṛtatāsu / // 2.15 //
 
-### Section 13
+/ asaṃcetitanaṣṭaprakṛtyavarsthākām apraviṣṭatve / // 2.16 //
 
-/ vikopiteṣu sthūlaṃ /
+/ svakyatāyāṃ sevyamānasya / // 2.17 //
 
-### Section 14
+/ vahirnigharṣapūrvakatve nantarmukta<\<tve>>paratāyāṃ / // 2.18 //
 
-/ apratibalatve hrāsaḥ /
+/ nāgupto divā pārśvaṃ dattvā middham avakramet\* / // 2.19 //
 
-### Section 15
+/ tisro guptayaḥ / // 2.20 //
 
-/ ahāsam amanuṣagatikatvayausnapaṇḍakatāsiva[8a4]sevyasāntaratvamṛtatāsu /
+### Chapter 21
 
-### Section 16
-
-/ asaṃcetitanaṣṭaprakṛtyavarsthākām apraviṣṭatve /
-
-### Section 17
-
-/ svakyatāyāṃ sevyamānasya /
-
-### Section 18
-
-/ vahirnigharṣapūrvakatve nantarmukta<<tve>>paratāyāṃ /
-
-### Section 19
-
-/ nāgupto divā pārśvaṃ dattvā middham avakramet* /
-
-### Section 20
-
-/ tisro guptayaḥ /
-
-### Section 21
-
-/ baddhadvāraparivṛtasthatvam ārakṣitatvaṃ bhikṣūṇā grathitatvam adhonivasanasya /
+/ baddhadvāraparivṛtasthatvam ārakṣitatvaṃ bhikṣūṇā grathitatvam adhonivasanasya / // 2.21 //
 
 // abrahmacaryapārājikebhaṅga //
 
-#### (kha) kṣudrakagatam /
+### 22\. (kha) kṣudrakagatam /
 
-/ na yatra striyā kāmyeta tatro[8a5]pasaṃkrāmeta /
+/ na yatra striyā kāmyeta tatropasaṃkrāmeta / // 2.22 //
 
-### Section 23
+/ na yatrāmanuṣo sparśāyodyataḥ tatra nivaset\* / // 2.23 //
 
-/ na yatrāmanuṣo sparśāyodyataḥ tatra nivaset* /
+/ dhārayet tīvrarāgo vastiṃ\* / // 2.24 //
 
-### Section 24
+/ chāgacarmaṇo mṛgasya mūṣikasya vā / // 2.25 //
 
-/ dhārayet tīvrarāgo vastiṃ* /
+/ kaṣāyānam adaurgandhyārtham\* / // 2.26 //
 
-### Section 25
+/ śocanaṃ śoṣanañ ca / // 2.27 //
 
-/ chāgacarmaṇo mṛgasya mūṣikasya vā /
+/ tatkālārtham aparan\* / // 2.28 //
 
-### Section 26
+/ prābhūtyena dravībhūtāvāstaradānaṃ / // 2.29 //
 
-/ kaṣāyānam adaurgandhyārtham* /
+/ vālukāyāḥ pāṃśor vā / // 2.30 //
 
-### Section 27
+### Chapter 31
 
-/ śocanaṃ śoṣanañ ca /
+/ nikṣipya śaucaṃ kṛtvā bhojanacaityavandanaṃ / // 2.31 //
 
-### Section 28
+// kṣudrakagatam abrahmacaryapārajayikan\* //
 
-/ tatkālārtham aparan* /
+### 32\. (ga) pṛcchāgatam /
 
-### Section 29
+/ dantāt paraṃ mukhasyādiḥ / // 2.32 //
 
-/ prābhūtyena dravībhūtāvāstaradānaṃ /
+/ varcomārgasya vilagaṇḍikāntāt\* / // 2.33 //
 
-### Section 30
+/ carmapuṭāt prasrāvaṇasya / // 2.34 //
 
-/ vālukāyāḥ pāṃśor vā /
+/ maṇerasya praviṣṭatā tadantaḥ / // 2.35 //
 
-### Section 31
+/ pradeśasyāsyād aṣṭatvaṃ daṣṭatā śūnyatvaṃ klinnatā śaṭitatvaṃ khāditatā prāṇakair iti vikopitatā / // 2.36 //
 
-/ nikṣipya śaucaṃ kṛtvā bhojanacaityavandanaṃ /
+/ na madhyachannatve gamyasyāpy apahrāsaḥ / // 2.37 //
 
-// kṣudrakagatam abrahmacarya[8a6]pārajayikan* //
+/ aprajñāne ca sandheḥ pāṭitasya madhyāsevyasya saṃhitasya / // 2.38 //
 
-#### (ga) pṛcchāgatam /
+/ prajñāne nantaraṃ parva / // 2.39 //
 
-/ dantāt paraṃ mukhasyādiḥ /
+/ sthū[la]kṛtvam pakvasya nirlomnaḥ sūkarādeḥ / // 2.40 //
 
-### Section 33
+/ śirachinne mukhasya / // 2.41 //
 
-/ varcomārgasya vilagaṇḍikāntāt* /
+/ pṛthak\*kṛtayo<<ḥ>> kāyātysevyasevanayoḥ / // 2.42 //
 
-### Section 34
+/ anyayor api parakīyayoḥ paratra samāyojane / // 2.43 //
 
-/ carmapuṭāt prasrāvaṇasya /
+/ anyasya chinne kāyepi chidrasya / // 2.44 //
 
-### Section 35
+### Chapter 45
 
-/ maṇerasya praviṣṭatā tadantaḥ /
-
-### Section 36
-
-/ pradeśasyāsyād aṣṭatvaṃ daṣṭatā śūnyatvaṃ klinnatā śaṭitatvaṃ khāditatā prāṇakair iti vikopitatā /
-
-### Section 37
-
-/ na madhyachannatve gamyasyāpy apahrāsaḥ /
-
-### Section 38
-
-/ aprajñāne ca sandheḥ pāṭitasya madhyāsevyasya saṃhitasya /
-
-### Section 39
-
-/ prajñāne nantaraṃ parva /
-
-### Section 40
-
-/ [8b1] sthū[la]kṛtvam pakvasya nirlomnaḥ sūkarādeḥ /
-
-### Section 41
-
-/ śirachinne mukhasya /
-
-### Section 42
-
-/ pṛthak*kṛtayo<<ḥ>> kāyātysevyasevanayoḥ /
-
-### Section 43
-
-/ anyayor api parakīyayoḥ paratra samāyojane /
-
-### Section 44
-
-/ anyasya chinne kāyepi chidrasya /
-
-### Section 45
-
-/ sevyasya cānantarasya paṇḍikāyāṃ /
+/ sevyasya cānantarasya paṇḍikāyāṃ / // 2.45 //
 
 / yoṣṭhayoḥ /
 
-### Section 46
+/ bāhyasya sīmnaḥ parastāt\* / // 2.46 //
 
-/ bāhyasya sīmnaḥ parastāt* /
+/ prasevikāyāḥ / // 2.47 //
 
-### Section 47
+/ dviguṇīkṛtā spṛṣṭipraveśayoḥ / // 2.48 //
 
-/ prasevikāyāḥ /
+/ tad antyoktāvantaraṇam abhisaṃhitaṃ yenāntaritasya na sarveṇa sarvam asaṃbhāvanaṃ spṛṣṭeḥ / // 2.49 //
 
-### Section 48
+/ anyenāntaritatvam aspṛṣṭipraveśena vyākhyātaṃ // prathame pārājike pṛcchāgataṃ // 2.50 //
 
-/ dviguṇīkṛtā spṛṣṭipraveśayoḥ /
+### 51\. (gha) vinītakāni /
 
-### Section 49
+/ bhikṣubhāvāsaṃcetanaṃ prakritināśaḥ / // 2.51 //
 
-/ tad antyoktāvantaraṇam abhisaṃhitaṃ yenā[8b2]ntaritasya na sarveṇa sarvam asaṃbhāvanaṃ spṛṣṭeḥ /
+/ dvayaṃ vikopitatva(ṃ)m antaḥ vahiś ca / // 2.52 //
 
-### Section 50
+/ kupitatvaṃ śikṣāyāḥ sevāṃ prati parasyābhyupagatau / // 2.53 //
 
-/ anyenāntaritatvam aspṛṣṭipraveśena vyākhyātaṃ //
+/ deyatvam atra punar asyāḥ / // 2.54 //
 
-prathame pārājike pṛcchāgataṃ //
+/ sthūlam asyāṃ bhikṣoḥ / // 2.55 //
 
-#### (gha) vinītakāni /
+/ saṃgrahagatau ca / // 2.56 //
 
-/ bhikṣubhāvāsaṃcetanaṃ prakritināśaḥ /
+/ praveśanārthaṃ vraṇapīḍane / // 2.57 //
 
-### Section 52
+/ bhītilajjayoḥ saṃrāgāsaṃpatteḥ / // 2.58 //
 
-/ dvayaṃ vikopitatva(ṃ)m antaḥ vahiś ca /
+/ sphoṭādaṃgajātasya rasāsaṃvitau / // 2.59 //
 
-### Section 53
+/ akarmaṇyapraveśane / // 2.60 //
 
-/ kupitatvaṃ śikṣāyāḥ sevāṃ prati parasyābhyupagatau /
+/ hastena hastaṃ pādena pādaṃ sandhinā sandhiṃ\* vastinā vastim atyaghaṭṭane / // 2.61 //
 
-### Section 54
+/ iñjitatvamātrake saṃyuktasya / // 2.62 //
 
-/ deyatvam atra punar asyāḥ /
+/ dādudantaśailavastram apadhītikopakrāntāv indriyamātrasya ced avanāmaḥ / // 2.63 //
 
-### Section 55
+/ sarvāṅgeṣu sparśadāneṣu maulaṃ / // 2.64 //
 
-/ sthūlam asyāṃ bhikṣoḥ /
+/ pādasya sevārtham udyatenāṅgajāte prakṣepe / // 2.65 //
 
-### Section 56
+/ vahisparśane sevyasya tanmātraparatayāṅgajātena / // 2.66 //
 
-/ saṃgrahagatau ca /
+/ parājñapane ca sevāyāṃ / // 2.67 //
 
-### Section 57
+/ na prakṛtyā karmaṇyatvam apakrāmakṛt\* / // 2.68 //
 
-/ praveśanārthaṃ vraṇapī[8b3]ḍane /
+/ nāgrapṛṣṭhayoryatayāmbhas tato nyato niṣṭhāne / // 2.69 //
 
-### Section 58
+/ na śiṣṭair api mārgair upakramiṣya iti / // 2.70 //
 
-/ bhītilajjayoḥ saṃrāgāsaṃpatteḥ /
+/ tatbhraṣṭo ham ity abhiprāyaḥ / // 2.71 //
 
-### Section 59
+/ na rogāpagatyarthatā / // 2.72 //
 
-/ sphoṭādaṃgajātasya rasāsaṃvitau /
+/ na mārge nyatvasaṃjñānaṃ vimatir vā / // 2.73 //
 
-### Section 60
+/ sthūlakṛtvam anayor amārge / // 2.74 //
 
-/ akarmaṇyapraveśane /
+/ ..nāpattir atidrutasya stryuparinipāte / // 2.75 //
 
-### Section 61
+/ kaṇṭhe cākāmamārtayā ca lambane / // 2.76 //
 
-/ hastena hastaṃ pādena pādaṃ sandhinā sandhiṃ* vastinā vastim atyaghaṭṭane /
+/ sparśane cauṣṭhenauṣṭhasya / // 2.77 //
 
-### Section 62
+/ na śūnyāḥ purastāt praśrāvaṃ kurvītraḥ / // 2.78 //
 
-/ iñjitatvamātrake saṃyuktasya /
+/ na yatra prāṇātyayāpātas tatrāraṇye prativaset / // 2.79 //
 
-### Section 63
+/ na yatrāṅgajātādānabhayan tāṃ nagno nadīn taret\* / // 2.80 //
 
-/ dādudantaśailavastram apadhītikopakrāntāv indriyamātrasya ced avanāmaḥ /
+/ saṃprajānann enāṃ nāvā taret\* / // 2.81 //
 
-### Section 64
+/ gavāñ ca savye gacchet\* / // 2.82 //
 
-/ sarvāṅgeṣu sparśadāneṣu maulaṃ /
+/ udayana ca prekṣe[t\*] / // 2.83 //
 
-### Section 65
+/ piṇḍāya ca grāmaṃ caret\* / // 2.84 //
 
-/ pādasya sevā[8b4]rtham udyatenāṅgajāte prakṣepe /
+/ supratyavekṣitaṃ kṛtvā pravrājayeta / // 2.85 //
 
-### Section 66
+/ nekāky abhyavakāśe pārśvaṃ dadyāt\* / // 2.86 //
 
-/ vahisparśane sevyasya tanmātraparatayāṅgajātena /
+### Chapter 87
 
-### Section 67
-
-/ parājñapane ca sevāyāṃ /
-
-### Section 68
-
-/ na prakṛtyā karmaṇyatvam apakrāmakṛt* /
-
-### Section 69
-
-/ nāgrapṛṣṭhayoryatayāmbhas tato nyato niṣṭhāne /
-
-### Section 70
-
-/ na śiṣṭair api mārgair upakramiṣya iti /
-
-### Section 71
-
-/ tatbhraṣṭo ham ity abhiprāyaḥ /
-
-### Section 72
-
-/ na rogāpagatyarthatā /
-
-### Section 73
-
-/ na mārge nyatvasaṃjñānaṃ vimatir vā /
-
-### Section 74
-
-/ sthūlakṛtva[8b5]m anayor amārge /
-
-### Section 75
-
-/ ..nāpattir atidrutasya stryuparinipāte /
-
-### Section 76
-
-/ kaṇṭhe cākāmamārtayā ca lambane /
-
-### Section 77
-
-/ sparśane cauṣṭhenauṣṭhasya /
-
-### Section 78
-
-/ na śūnyāḥ purastāt praśrāvaṃ kurvītraḥ /
-
-### Section 79
-
-/ na yatra prāṇātyayāpātas tatrāraṇye prativaset /
-
-### Section 80
-
-/ na yatrāṅgajātādānabhayan tāṃ nagno nadīn taret* /
-
-### Section 81
-
-/ saṃprajānann enāṃ nāvā taret* /
-
-### Section 82
-
-/ gavāñ ca savye gacchet* /
-
-### Section 83
-
-/ uda[8b6]yana ca prekṣe[t*] /
-
-### Section 84
-
-/ piṇḍāya ca grāmaṃ caret* /
-
-### Section 85
-
-/ supratyavekṣitaṃ kṛtvā pravrājayeta /
-
-### Section 86
-
-/ nekāky abhyavakāśe pārśvaṃ dadyāt* /
-
-### Section 87
-
-/ nāpāvṛtadvāre gāre bhikṣuṇī samāpadyeta ca /
+/ nāpāvṛtadvāre gāre bhikṣuṇī samāpadyeta ca / // 2.87 //
 
 / prathame pārājayike vinītakāni /  
-/ abrahmacaryapārājayikaṃ samāptam* //
+/ abrahmacaryapārājayikaṃ samāptam\* //
 
-#### **(Vin_2,1,2) adattādānapārājayikam /
+### 88\. \*\*(2,1,2) adattādānapārājayikam /
 
-#### (ka) vibhaṃgagatam /
+### (ka) vibhaṃgagatam /
 
-/ haraṇahāraṇayoḥ /
+/ haraṇahāraṇayoḥ / // 2.88 //
 
-### Section 89
+/ dūtenāpi / // 2.89 //
 
-/ dūtenāpi /
+/ adattasya / // 2.90 //
 
-### Section 90
+/ pañcamāṣikādeḥ / // 2.91 //
 
-/ adattasya /
+/ steya / /cittena / // 2.92 //
 
-### Section 91
+/ manuṣagitakaparigṛhītasya / // 2.93 //
 
-/ pañcamāṣikādeḥ /
+/ tatsaṃjñāyāṃ / // 2.94 //
 
-### Section 92
+/ anāpetatvaṃ svamitvasyāpahṛtatve nutsṛṣṭatāyām āśayena / // 2.95 //
 
-/ steya[9a1] / /cittena /
+/ bhavaty adhiṣṭhātur apātrāgatīye svāmitvaṃ asatvam āśayānubandhasyābhyavahārāya dāne / // 2.96 //
 
-### Section 93
+/ nān abhiyoktṛsvatvam abhiprayuktānāṃ davadahādibhir ādānārthaṃ mṛgapakṣisarīsṛpā[ṇā]ṃ / // 2.98 //
 
-/ manuṣagitakaparigṛhītasya /
+/ anigalane vastuto vyavasthā / // 2.99 //
 
-### Section 94
+/ hārasthānakālena mūlasya / // 2.100 //
 
-/ tatsaṃjñāyāṃ /
+/ nānabhipretād āpattiḥ / // 2.101 //
 
-### Section 95
+/ svabhāvako likaviśvāsacittaiḥ paraṃ vijñāpya / // 2.102 //
 
-/ anāpetatvaṃ svamitvasyāpahṛtatve nutsṛṣṭatāyām āśayena /
+/ anyathā vināsteyacittena / // 2.103 //
 
-### Section 96
+/ kṛpapardhyāmocane / // 2.104 //
 
-/ bhavaty adhiṣṭhātur apātrāgatīye svāmitvaṃ asatvam āśayānubandhasyābhyavahārāya dāne /
+/ prayoge duḥkṛtaṃ sarvatra / // 2.105 //
 
-### Section 98
+/ sthūlam asminn akāye mūlasya cet\* / // 2.106 //
 
-/ nān abhiyoktṛsvatvam abhiprayuktānāṃ davadahādibhir ādānārthaṃ mṛgapakṣisarīsṛpā[ṇā]ṃ /
+/ anantare cetat\* / // 2.107 //
 
-### Section 99
+/ nyūnāpakṛtau / // 2.108 //
 
-/ anigalane vastuto vyavasthā /
+/ asvāmikasya niveḥ / // 2.109 //
 
-### Section 100
+/ svasyānyagateḥ / // 2.110 //
 
-/ hārasthānakālena [9a2] mūlasya /
+/ asvīkṛtau ca gopananāśanavarbhonsargādau viyojane / // 2.111 //
 
-### Section 101
+/ duṣkṛtaṃ kāruṇyacittena / // 2.112 //
 
-/ nānabhipretād āpattiḥ /
+/ na pratikṛtāvakṛtatvam ādeḥ / // 2.113 //
 
-### Section 102
+/ prayogaprayogatvaṃ prāgāmarśāt\* / // 2.114 //
 
-/ svabhāvako likaviśvāsacittaiḥ paraṃ vijñāpya /
+/ ahānau pratipadaṃ bhedaḥ / // 2.115 //
 
-### Section 103
+/ pratisatvaṃ tatgate / // 2.116 //
 
-/ anyathā vināsteyacittena /
+/ na kīlān mokṣo nāvaḥ sṛṣṭiḥ / // 2.117 //
 
-### Section 104
+/ hāro bhārasya tatkṛtya haraṇe / // 2.118 //
 
-/ kṛpapardhyāmocane /
+/ nikarasyocc[i]tya / // 2.119 //
 
-### Section 105
+/ sthānottamātikrānti<<ḥ>> dravyo tu mena nimajjane / // 2.120 //
 
-/ prayoge duḥkṛtaṃ sarvatra /
+/ nayane sā matir yāsmin yaś cādvāre / // 2.121 //
 
-### Section 106
+/ cyutir apakāśane pārśvādhārasya pārśvāntareṇa sīmnaḥ / // 2.122 //
 
-/ sthūlam asminn akāye mūlasya cet* /
+/ na vyastāntargatasya tadvattve / // 2.123 //
 
-### Section 107
+/ tatra rūpaṃ cāṭasphoṭitapekhāvarṇāntarasandhivyavadhayaḥ / // 2.124 //
 
-/ anantare cetat* /
+/ vyavadhitvaṃ lakṣamāṇapravibhāgārthāṃ prāṇi[ni] pārśvādīnāṃ / // 2.125 //
 
-### Section 108
+/ starasya stṛtatve sthānatvaṃ / // 2.126 //
 
-/ nyūnāpakṛtau /
+/ nikṣiptavat prarohaḥ / // 2.127 //
 
-### Section 109
+/ vivecanam āmuktāsya bhūmyātadatikrāntaḥ śulkasya / // 2.128 //
 
-/ asvāmikasya niveḥ /
+/ manuṣyasya saṃkete na cet tatsaṃpattiḥ / // 2.129 //
 
-### Section 110
+/ utpāṭanaṃ pakṣiṇas tathā cet\* / // 2.130 //
 
-/ svasyānyagateḥ /
+/ muktir vaddhaś ca tiraścaḥ / // 2.131 //
 
-### Section 111
+/ anābhāsitvaṃ nibandhanoryūthanābhyāṃ / // 2.132 //
 
-/ asvīkṛtau ca gopananāśanavarbhonsargādau viyojane /
+/ ābhāsanaṃ mantrair ākarṣaṇe / // 2.133 //
 
-### Section 112
+/ pūrvam anugacchad upaharator hāninivṛtyaprakramapraveśo kośair na tadāttasya / // 2.134 //
 
-/ duṣkṛtaṃ kā[9a3]ruṇyacittena /
+/ nāvaḥ sthalakulyāprakīrṇodakaiḥ / // 2.135 //
 
-### Section 113
+/ anutsnātaś ca / // 2.136 //
 
-/ na pratikṛtāvakṛtatvam ādeḥ /
+/ tiryaṅkvā nābhāṣitāyāṃ tīrāntarasya / // 2.137 //
 
-### Section 114
+/ tatprāptir itarathātve / // 2.138 //
 
-/ prayogaprayogatvaṃ prāgāmarśāt* /
+/ tarapuṭakātikramaḥ pratisrotaḥ niṣpattiḥ svakarmāntasya tadarthaṃ vyadhiketarasyātu chandena parakarmānteṣv ambhasaḥ / // 2.139 //
 
-### Section 115
+/ preraṇena vāraṇe vā / // 2.140 //
 
-/ ahānau pratipadaṃ bhedaḥ /
+/ labdhiraṃśasya tadartham apahartṝṇāṃ pratipatvṛttāntanivedane / // 2.141 //
 
-### Section 116
+/ bhūmidṛhayoḥ parikṣepeṇa saṃdhisaṅgatiḥ / // 2.142 //
 
-/ pratisatvaṃ tatgate /
+/ jayo vivādena rājakule cet\* / // 2.143 //
 
-### Section 117
+/ yuktakule cen nirākṛtaprayogatvaṃ paraasya / // 2.144 //
 
-/ na kīlān mokṣo nāvaḥ sṛṣṭiḥ /
+/ asya prayogatvaṃ / // 2.145 //
 
-### Section 118
+/ anāśaṅkyamaṇadhvasteyacittasya śuklagate doṣotthānaṃ / // 2.146 //
 
-/ hāro bhārasya tatkṛtya haraṇe /
+/ yadātutvaṃ bhāṇḍasya tasya deyatvaṃ / // 2.147 //
 
-### Section 119
+/ na mukte nyadīyātikrāmaṇaṃ na hāraḥ / // 2.148 //
 
-/ nikarasyocc[i]tya /
+/ nāmukto nyenātikrāmayet\* / // 2.149 //
 
-### Section 120
+/ nāsaṃcetitātikrāmaṇāsaṃpatyai na pateta / // 2.150 //
 
-/ sthānottamātikrānti<<ḥ>> dravyo tu mena nimajjane /
+/ ārakṣakasthāpanaṃ bhikṣor anekasya / // 2.151 //
 
-### Section 121
+/ samudāneyatvaṃ tatbhaktasya / // 2.152 //
 
-/ nayane sā matir yāsmin yaś cādvāre /
+/ nivāraṇaṃ tena / // 2.153 //
 
-### Section 122
+/ ākhyānaṃ prakṣiptatāyāṃ / // 2.154 //
 
-/ cyutir apakāśane pārśvādhārasya pārśvāntareṇa [9a4] sīmnaḥ /
+/ cihnakaraṇam asaṃbhave / // 2.155 //
 
-### Section 123
+/ pracchanam ādāne / // 2.156 //
 
-/ na vyastāntargatasya tadvattve /
+/ spṛśyatvam asaṃpattāv anyathāpanayanasya / // 2.157 //
 
-### Section 124
+niryātitatvam apratipātitasya niścayopagatau / // 2.158 //
 
-/ tatra rūpaṃ cāṭasphoṭitapekhāvarṇāntarasandhivyavadhayaḥ /
+/ saṃvarṇanaṃ pitros tad arthonmukyai / // 2.159 //
 
-### Section 125
+/ ratnānāñ ca / // 2.160 //
 
-/ vyavadhitvaṃ lakṣamāṇapravibhāgārthāṃ prāṇi[ni] pārśvādīnāṃ /
+/ dānam itarārthārtham itarārthād udhāragrahaṇadhamarṇā / // 2.161 //
 
-### Section 126
+/ na saśulkakaraṇīyonvoḍhiṃ\* bhajet\* / // 2.162 //
 
-/ starasya stṛtatve sthānatvaṃ /
+/ atatvaṃ raktasya gomayaniṣpīḍyenāpi / // 2.163 //
 
-### Section 127
+/ chinnadaśāyām asya ca / // 2.164 //
 
-/ nikṣiptavat prarohaḥ /
+/ arūḍhis tanmater adṛste / // 2.165 //
 
-### Section 128
+/ na paravṛttau praharet\* / // 2.166 //
 
-/ vivecanam āmuktāsya bhūmyātadatikrāntaḥ śulkasya /
+/ nāviśvasanīye viśvastatāṃ bhajeta / // 2.167 //
 
-### Section 129
+/ tatvam adharasyottarasyāṃ / // 2.168 //
 
-/ manuṣyasya saṃkete na cet tatsaṃpattiḥ /
+/ pṛyo sau manāpo gurur bhāvanīyaḥ pūjyaḥ praśasyaḥ pretāgrahaṇena / // 2.169 //
 
-### Section 130
+/ kuryāt pratikarmaṇā karma puṇyabuddhyā ca / // 2.170 //
 
-/ utpāṭanaṃ pakṣiṇas tathā cet* /
+/ na bhṛtikayā / // 2.171 //
 
-### Section 131
+/ na deśanirukter vyasanaṃ / // 2.172 //
 
-/ muktir vaddhaś ca tiraścaḥ /
+/ nāpabhraṣṭamātumaticiraṃ dhārayet\* / // 2.173 //
 
-### Section 132
+/ upadhivārikasya deyatvaṃ / // 2.174 //
 
-/ anābhāsitvaṃ nibandha[9a5]noryūthanābhyāṃ /
+/ saṃghe tena prāvrajitasaṃbhāvanāyām upadarśanaṃ / // 2.175 //
 
-### Section 133
+/ ananumajje svāminaḥ pratisaṃstarogāyām upanibandhanaṃ / // 2.176 //
 
-/ ābhāsanaṃ mantrair ākarṣaṇe /
+/ nānanujñātāt glānena tatbhaṣajyaṃ pācet\* // adattādānapārājayike vibhaṅgaḥ // 2.177 //
 
-### Section 134
+### 178\. (kha) kṣudrakagatam /
 
-/ pūrvam anugacchad upaharator hāninivṛtyaprakramapraveśo kośair na tadāttasya /
+// na saparigrham anujñā[t]o nyena kalpena svīkuryāt\* / // 2.178 //
 
-### Section 135
+/ na svīkṛtaṃ mocayet\* / // 2.179 //
 
-/ nāvaḥ sthalakulyāprakīrṇodakaiḥ /
+/ yācainaṃ dharmadeśanayā / // 2.180 //
 
-### Section 136
+/ u<\<p>>ārddhamūlyena ca / // 2.181 //
 
-/ anutsnātaś ca /
+/ yuktaṃ pātracīvarasya sphuṭenāpi grahaṇaṃ / // 2.182 //
 
-### Section 137
+/ nāsatsaṃbhāvanā vā hy utsṛṣṭam ity amahājanapratyakṣam adhitiṣṭhet\* / // 2.183 //
 
-/ tiryaṅkvā nābhāṣitāyāṃ tīrāntarasya /
+/ nāmanuṣādhiṣṭhatve śavadravyasyāparigrahatvaṃ / // 2.184 //
 
-### Section 138
+/ pṛṣṭhato sya praduṣṭasya gamanaṃ / // 2.185 //
 
-/ tatprāptir itarathātve /
+/ avamū[rdha]kaṃ nipannāyoparidānaṃ pādāntāt prabhṛti / // 2.186 //
 
-### Section 139
+/ nākṣaṃtāt gṛhnīyāt\* / // 2.187 //
 
-/ tarapuṭakātikramaḥ pratisrotaḥ niṣpattiḥ svakarmāntasya tadarthaṃ vyadhiketarasyātu chandena parakarmānteṣv ambhasaḥ /
+/ na svayaṃ kṣaṇvīta kṣāṇaye[d] vā / // 2.188 //
 
-### Section 140
+### Chapter 189
 
-/ preraṇena vāraṇe vā /
-
-### Section 141
-
-/ [9a6] labdhiraṃśasya tadartham apahartṝṇāṃ pratipatvṛttāntanivedane /
-
-### Section 142
-
-/ bhūmidṛhayoḥ parikṣepeṇa saṃdhisaṅgatiḥ /
-
-### Section 143
-
-/ jayo vivādena rājakule cet* /
-
-### Section 144
-
-/ yuktakule cen nirākṛtaprayogatvaṃ paraasya /
-
-### Section 145
-
-/ asya prayogatvaṃ /
-
-### Section 146
-
-/ anāśaṅkyamaṇadhvasteyacittasya śuklagate doṣotthānaṃ /
-
-### Section 147
-
-/ yadātutvaṃ bhāṇḍasya tasya deyatvaṃ /
-
-### Section 148
-
-/ na mukte nyadīyātikrāmaṇaṃ na hāraḥ /
-
-### Section 149
-
-/ nāmukto nyenātikrāma[9b1]yet* /
-
-### Section 150
-
-/ nāsaṃcetitātikrāmaṇāsaṃpatyai na pateta /
-
-### Section 151
-
-/ ārakṣakasthāpanaṃ bhikṣor anekasya /
-
-### Section 152
-
-/ samudāneyatvaṃ tatbhaktasya /
-
-### Section 153
-
-/ nivāraṇaṃ tena /
-
-### Section 154
-
-/ ākhyānaṃ prakṣiptatāyāṃ /
-
-### Section 155
-
-/ cihnakaraṇam asaṃbhave /
-
-### Section 156
-
-/ pracchanam ādāne /
-
-### Section 157
-
-/ spṛśyatvam asaṃpattāv anyathāpanayanasya /
-
-### Section 158
-
-niryātitatvam apratipātitasya niścayopagatau /
-
-### Section 159
-
-/ saṃvarṇanaṃ pitros tad arthonmukyai /
-
-### Section 160
-
-/ ratnānāñ ca /
-
-### Section 161
-
-/ dānam itarārthārtham itarārthā[9b2]d udhāragrahaṇadhamarṇā /
-
-### Section 162
-
-/ na saśulkakaraṇīyonvoḍhiṃ* bhajet* /
-
-### Section 163
-
-/ atatvaṃ raktasya gomayaniṣpīḍyenāpi /
-
-### Section 164
-
-/ chinnadaśāyām asya ca /
-
-### Section 165
-
-/ arūḍhis tanmater adṛste /
-
-### Section 166
-
-/ na paravṛttau praharet* /
-
-### Section 167
-
-/ nāviśvasanīye viśvastatāṃ bhajeta /
-
-### Section 168
-
-/ tatvam adharasyottarasyāṃ /
-
-### Section 169
-
-/ pṛyo sau manāpo gurur bhāvanīyaḥ pūjyaḥ praśasyaḥ pretāgrahaṇena /
-
-### Section 170
-
-/ kuryāt pratikarmaṇā karma puṇyabuddhyā ca /
-
-### Section 171
-
-/ na bhṛtikayā /
-
-### Section 172
-
-/ [9b3] na deśanirukter vyasanaṃ /
-
-### Section 173
-
-/ nāpabhraṣṭamātumaticiraṃ dhārayet* /
-
-### Section 174
-
-/ upadhivārikasya deyatvaṃ /
-
-### Section 175
-
-/ saṃghe tena prāvrajitasaṃbhāvanāyām upadarśanaṃ /
-
-### Section 176
-
-/ ananumajje svāminaḥ pratisaṃstarogāyām upanibandhanaṃ /
-
-### Section 177
-
-/ nānanujñātāt glānena tatbhaṣajyaṃ pācet* //
-
-adattādānapārājayike vibhaṅgaḥ //
-
-#### (kha) kṣudrakagatam /
-
-// na saparigrham anujñā[t]o nyena kalpena svīkuryāt* /
-
-### Section 179
-
-/ na svīkṛtaṃ mocayet* /
-
-### Section 180
-
-/ [9b4] yācainaṃ dharmadeśanayā /
-
-### Section 181
-
-/ u<<p>>ārddhamūlyena ca /
-
-### Section 182
-
-/ yuktaṃ pātracīvarasya sphuṭenāpi grahaṇaṃ /
-
-### Section 183
-
-/ nāsatsaṃbhāvanā vā hy utsṛṣṭam ity amahājanapratyakṣam adhitiṣṭhet* /
-
-### Section 184
-
-/ nāmanuṣādhiṣṭhatve śavadravyasyāparigrahatvaṃ /
-
-### Section 185
-
-/ pṛṣṭhato sya praduṣṭasya gamanaṃ /
-
-### Section 186
-
-/ avamū[rdha]kaṃ nipannāyoparidānaṃ pādāntāt prabhṛti /
-
-### Section 187
-
-/ nākṣaṃtāt gṛhnīyāt* /
-
-### Section 188
-
-/ na svayaṃ kṣaṇvīta kṣāṇaye[d] vā /
-
-### Section 189
-
-/ pratiśamanam eva dantakā[9b5]ṣṭho .. koṣāḍukagomayamṛdāṃ yathāsukhakaraṇaṃ dhāraṇam akāmaṃ saṃbaddhenāpahṛyamānasya bhikṣoḥ śrāmaṇerasya vā /
+/ pratiśamanam eva dantakāṣṭho .. koṣāḍukagomayamṛdāṃ yathāsukhakaraṇaṃ dhāraṇam akāmaṃ saṃbaddhenāpahṛyamānasya bhikṣoḥ śrāmaṇerasya vā / // 2.189 //
 
 / adattādānapārājike kṣudrakagataṃ //
 
-#### (ga) pṛcchāgatam /
+### 190\. (ga) pṛcchāgatam /
 
-// kākaṇicatuṣkaṃ māṣakaḥ /
+// kākaṇicatuṣkaṃ māṣakaḥ / // 2.190 //
 
-### Section 191
+/ nidarśanaṃ pañcatvaṃ caturthasya kārṣāpaṇāt\* / // 2.191 //
 
-/ nidarśanaṃ pañcatvaṃ caturthasya kārṣāpaṇāt* /
+/ yatrāsya viṅśatiparvatvaṃ tadāśritya / // 2.192 //
 
-### Section 192
+/ hārakālasthānagaṇanenāsya vyavasthā / // 2.193 //
 
-/ yatrāsya viṅśatiparvatvaṃ tadāśritya /
+/ prakarṣaparyantabhūtatvam aśakyakaraṇamūlyasya mahattvena / // 2.194 //
 
-### Section 193
+/ nālpatvena asya nyūnatvenantargatatvaṃ / // 2.195 //
 
-/ hārakālasthānagaṇanenāsya vyavasthā /
+/ atularatnatvam atra buddhadhātoḥ / // 2.196 //
 
-### Section 194
+/ duṣkṛtaṃ pūjārcatāyāṃ / // 2.197 //
 
-/ prakarṣaparyantabhūtatvam aśakyakaraṇamūlyasya mahattvena /
+/ nirdoṣatvaṃ lekhyasya / // 2.198 //
 
-### Section 195
+/ vināśyāpahṛtau tad avasthasya hāravastutvaṃ / // 2.199 //
 
-/ nālpatvena [9b6] asya nyūnatvenantargatatvaṃ /
+/ aparigrahatvam uttarakurau / // 2.200 //
 
-### Section 196
+/ svakyavad etat\* / // 2.201 //
 
-/ atularatnatvam atra buddhadhātoḥ /
+/ tātkālikasyātmanaḥ svāmitvaṃ / // 2.202 //
 
-### Section 197
+/ devatvaṃ nirvṛtasya / // 2.203 //
 
-/ duṣkṛtaṃ pūjārcatāyāṃ /
+/ prayogavad anujñātasya niḥsṛṣṭatvenopabhogaḥ / // 2.204 //
 
-### Section 198
+/ dāyanaṃ ca mantrauṣadhābhyāṃ / // 2.205 //
 
-/ nirdoṣatvaṃ lekhyasya /
+/ pārārthye ca maula / /vidhaṃ / // 2.206 //
 
-### Section 199
+/ kalpena ca / // 2.207 //
 
-/ vināśyāpahṛtau tad avasthasya hāravastutvaṃ /
+/ vicapanaṃ ca rucitāpahārechāyāṃ / // 2.208 //
 
-### Section 200
+/ prayogo vyaṃsanaṃ dyūtena cet\* jitatvabhūtaṃ / // 2.209 //
 
-/ aparigrahatvam uttarakurau /
+/ etad atra hāraḥ / // 2.210 //
 
-### Section 201
+/ tasya saṃkhyāne / // 2.211 //
 
-/ svakyavad etat* /
+/ tatvaṃ lopādhyāropayo cihnasya / // 2.212 //
 
-### Section 202
+/ sthānottare ca nikṣipte / // 2.213 //
 
-/ tātkālikasyātmanaḥ svāmitvaṃ /
+/ niṣpattir atra hāraḥ / // 2.214 //
 
-### Section 203
+/ tadvad vargāntare gaṇanaṃ / // 2.215 //
 
-/ devatvaṃ nirvṛtasya /
+/ vyapalāpaś ca paurvasyetareṣu dvai(n)tarasya vā pūrveṣu / // 2.216 //
 
-### Section 204
+/ yatraitat sarvādau tatrāṃśitvaṃ / // 2.217 //
 
-/ prayogavad anujñātasya niḥsṛṣṭatvenopabhogaḥ /
+/ prāpnuvatotbhāvanañ cāprabhavataḥ / // 2.218 //
 
-### Section 205
+/ anādiṣṭapācanañ ca / // 2.219 //
 
-/ dāyanaṃ ca mantrauṣadhābhyāṃ /
+/ prayogopalāpo(va)<\<yā>>citakāyam ity akaniṣṭakṣepāṇāṃ / // 2.220 //
 
-### Section 206
+/ saṃniṣṭhapanaṃ hāraḥ / // 2.221 //
 
-/ pārārthye ca maula[10a1] / /vidhaṃ /
+/ nihitanikṣepasya saha ced vyācanena pañcāc cātaḥ purastāc cet prayogāntaratvaṃ / // 2.222 //
 
-### Section 207
+/ nāśanaṃ sthūrāṃ chedo māraṇañ ca / // 2.223 //
 
-/ kalpena ca /
+/ sthūlakṛtvaṃ sīmākāśasya śulkabhaṃktau / // 2.224 //
 
-### Section 208
+/ nirdoṣatvam ṛddhinayane nyasīmnaś ca / // 2.225 //
 
-/ vicapanaṃ ca rucitāpahārechāyāṃ /
+/ duṣkṛtam udyojanasya / // 2.226 //
 
-### Section 209
+/ mārgāntaropadeśiś ca / // 2.227 //
 
-/ prayogo vyaṃsanaṃ dyūtena cet* jitatvabhūtaṃ /
+/ nyūnam upā<\<yo>>dāhāraḥ / // 2.228 //
 
-### Section 210
+/ pathivadapathaṃ / // 2.229 //
 
-/ etad atra hāraḥ /
+/ anyāvapanava[ṃ\*] mukhakaṇṭhenāntyasya steyacittatāpagatāv anuṣṭhitatvaṃ / // 2.230 //
 
-### Section 211
+/ na lipyādau hrāsaḥ / // 2.231 //
 
-/ tasya saṃkhyāne /
+/ na prasajya bhañjanaṃ ca hāraḥ / // 2.232 //
 
-### Section 212
+/ na sasthānasya / // 2.233 //
 
-/ tatvaṃ lopādhyāropayo cihnasya /
+/ na māritatvaṃ kṛtatā / // 2.234 //
 
-### Section 213
+/ naikadeśena sthānāmuktau / // 2.235 //
 
-/ sthānottare ca nikṣipte /
+/ śāṭanaṃ tenāpanaye hāraḥ / // 2.236 //
 
-### Section 214
+/ nirgamaḥ syandakarakṛcchridraṇena / // 2.237 //
 
-/ niṣpattir atra hāraḥ /
+/ ekatvañ cāpaścimād ato tra dravyasya / // 2.238 //
 
-### Section 215
+/ pratyādānaṃ rāśeḥ hārabhedaḥ / // 2.239 //
 
-/ tadvad vargāntare gaṇanaṃ /
+/ niyojyānaikye pranitadaṃśam\* / // 2.240 //
 
-### Section 216
+/ hartṛṇāñ ca / // 2.241 //
 
-/ vyapalāpaś ca paurvasyetareṣu dvai(n)tarasya vā pūrveṣu /
+### Chapter 242
 
-### Section 217
-
-/ yatraitat sarvādau tatrāṃśitvaṃ /
-
-### Section 218
-
-/ prāpnuvatotbhāvanañ cāprabhavataḥ /
-
-### Section 219
-
-/ anādiṣṭapāca[10a2]nañ ca /
-
-### Section 220
-
-/ prayogopalāpo(va)<<yā>>citakāyam ity akaniṣṭakṣepāṇāṃ /
-
-### Section 221
-
-/ saṃniṣṭhapanaṃ hāraḥ /
-
-### Section 222
-
-/ nihitanikṣepasya saha ced vyācanena pañcāc cātaḥ purastāc cet prayogāntaratvaṃ /
-
-### Section 223
-
-/ nāśanaṃ sthūrāṃ chedo māraṇañ ca /
-
-### Section 224
-
-/ sthūlakṛtvaṃ sīmākāśasya śulkabhaṃktau /
-
-### Section 225
-
-/ nirdoṣatvam ṛddhinayane nyasīmnaś ca /
-
-### Section 226
-
-/ duṣkṛtam udyojanasya /
-
-### Section 227
-
-/ mārgāntaropadeśiś ca /
-
-### Section 228
-
-/ nyūnam upā<<yo>>dāhāraḥ /
-
-### Section 229
-
-/ pathivadapathaṃ /
-
-### Section 230
-
-/ anyāvapanava[ṃ*] [10a3] mukhakaṇṭhenāntyasya steyacittatāpagatāv anuṣṭhitatvaṃ /
-
-### Section 231
-
-/ na lipyādau hrāsaḥ /
-
-### Section 232
-
-/ na prasajya bhañjanaṃ ca hāraḥ /
-
-### Section 233
-
-/ na sasthānasya /
-
-### Section 234
-
-/ na māritatvaṃ kṛtatā /
-
-### Section 235
-
-/ naikadeśena sthānāmuktau /
-
-### Section 236
-
-/ śāṭanaṃ tenāpanaye hāraḥ /
-
-### Section 237
-
-/ nirgamaḥ syandakarakṛcchridraṇena /
-
-### Section 238
-
-/ ekatvañ cāpaścimād ato tra dravyasya /
-
-### Section 239
-
-/ pratyādānaṃ rāśeḥ hārabhedaḥ /
-
-### Section 240
-
-/ niyojyānaikye pranitadaṃśam* /
-
-### Section 241
-
-/ hartṛṇāñ ca /
-
-### Section 242
-
-/ la[10a4]bheran ekamatye tra hāraḥ //
+/ labheran ekamatye tra hāraḥ // 2.242 //
 
 // adattādāna(ṃ)pārājike pṛcchāgataṃ //
 
-#### (gha) vinītakāni /
+### 243\. (gha) vinītakāni /
 
-// prāgante mṛtatve pratinikṣepyatvaṃ /
+// prāgante mṛtatve pratinikṣepyatvaṃ / // 2.243 //
 
-### Section 244
+/ mṛtapariskāra(ṃ)tvaṃ viparyaye / // 2.244 //
 
-/ mṛtapariskāra(ṃ)tvaṃ viparyaye /
+/ bhrātṛvat saṃgho na tadarthaṃ hāro na svīkāraḥ / // 2.245 //
 
-### Section 245
+/ svavat svamyabhedaḥ / // 2.246 //
 
-/ bhrātṛvat saṃgho na tadarthaṃ hāro na svīkāraḥ /
+/ nāpakrameṇādānaniścaye [vā] śiṣṭaiḥ hṛtau tadgatvaṃ / // 2.247 //
 
-### Section 246
+/ nāṃśasvīkārecchānādānābhiprāyaḥ / // 2.248 //
 
-/ svavat svamyabhedaḥ /
+/ na tatgatakarmānuṣṭhānaṃ na tasya / // 2.249 //
 
-### Section 247
+/ na sārdhamvihāritvaṃ antevāsitā ca hārānutthāne kāraṇaṃ / // 2.250 //
 
-/ nāpakrameṇādānaniścaye [vā] śiṣṭaiḥ hṛtau tadgatvaṃ /
+/ maryādārthe parikṣepe tantraṃ / // 2.251 //
 
-### Section 248
+/ na sthitaṃ maryādāsaṃcāraṇasyānenākṣepaḥ / // 2.252 //
 
-/ nāṃśasvīkārecchānādānābhiprāyaḥ /
+/ samakṣānte py anābhāsitvaṃ hāraḥ vaśīkṛtatvaṃ phalāt grahe manuṣyasya / // 2.253 //
 
-### Section 249
+/ naiṣātmanaḥ / // 2.254 //
 
-/ na tatgatakarmānuṣṭhānaṃ na tasya /
+/ na hāre yad abhisaṃhitaṃ tatsaṃbandhād anābhisaṃhita(ṃ)syāpakramaḥ / // 2.255 //
 
-### Section 250
+/ sthūlaṃ yo yat gṛhṇīte tasya tad iti vyavasthāyām anyahāre / // 2.256 //
 
-/ na sārdhamvihāritvaṃ antevāsitā ca hārā[10a5]nutthāne kāraṇaṃ /
+/ saparigrahācchmaśānāt grahaṇo / // 2.257 //
 
-### Section 251
+/ sūnakavāṭav[ā]ṇḍapatrapuṣpaphalārāmader mantrairśaṣaṇe / // 2.258 //
 
-/ maryādārthe parikṣepe tantraṃ /
+/ grāsānupradānena nayatāśvam adhirūḍhena caivam eṣa hartavyam iti kāyaviprakāre / // 2.259 //
 
-### Section 252
+/ nāvaṃ ca / // 2.260 //
 
-/ na sthitaṃ maryādāsaṃcāraṇasyānenākṣepaḥ /
+/ ita iti ca / // 2.261 //
 
-### Section 253
+/ mātṛpitṛbhratṛbhaginyupādhyācāryasthūpasaṃghādau saṃkalpya śulkakaraṇīyakaraṇīyātikramaṇo / // 2.262 //
 
-/ samakṣānte py anābhāsitvaṃ hāraḥ vaśīkṛtatvaṃ phalāt grahe manuṣyasya /
+/ yācito dhārayor adānasaṃkalpe / // 2.263 //
 
-### Section 254
+/ vaṇṭane cāntyarthaṃ dattasya / // 2.264 //
 
-/ naiṣātmanaḥ /
+/ parigṛhītasaṃjñino parigṛhīte / // 2.265 //
 
-### Section 255
+/ kulmāsaudanasakṣṇumatsyamāṃsakhādyavastukapiṇḍapādaparigrahenājñāte nyatra vastutvaṃ / // 2.266 //
 
-/ na hāre yad abhisaṃhitaṃ tatsaṃbandhād anābhisaṃhita(ṃ)syāpakramaḥ /
+/ nāme dhīṣṭena / // 2.267 //
 
-### Section 256
+/ duṣkṛtam animantritabhojane / // 2.268 //
 
-/ sthūlaṃ yo yat gṛhṇīte tasya tad iti vyavasthāyām anyahāre /
+/ gamane cāpahṛtyai / // 2.269 //
 
-### Section 257
+/ na saṃpradhāraṇā syātaḥ pṛthaktvaṃ / // 2.270 //
 
-/ saparigrahācchmaśānāt grahaṇo /
+/ nirāgraham iti svapratyavekṣitaṃ kṛtvā gṛhṇīyāt\* / // 2.271 //
 
-### Section 258
+/ na kāyāvapādaṃ kuryāt\* / // 2.272 //
 
-/ sūnakavāṭav[ā]ṇḍapatrapuṣpaphalārāmader mantrairśaṣa[10a6]ṇe /
+/ na kulāyakaṃ bhaṃjyet\* / // 2.273 //
 
-### Section 259
+/ nānuṣitas tatra vārṣike cīvarāṃśe vayateta / // 2.274 //
 
-/ grāsānupradānena nayatāśvam adhirūḍhena caivam eṣa hartavyam iti kāyaviprakāre /
+/ na hartur dānapaticittena pratigrahe doṣaḥ / // 2.275 //
 
-### Section 260
+/ nāgamastainyacaurād adhvajabaddhakā gṛhṇīyat\* / // 2.276 //
 
-/ nāvaṃ ca /
+/ śastralūnaṃ durvarṇīkṛtyāto gṛh(ṇ)ītaṃ dhārayet\* / // 2.277 //
 
-### Section 261
+/ dānam evaṃ kṛtasyāpi yācane / // 2.278 //
 
-/ ita iti ca /
+/ na cakrakaṃ kuryāt\* / // 2.279 //
 
-### Section 262
+/ na mantrair mocane doṣaḥ / // 2.280 //
 
-/ mātṛpitṛbhratṛbhaginyupādhyācāryasthūpasaṃghādau saṃkalpya śulkakaraṇīyakaraṇīyātikramaṇo /
+/ mūṣikāpahṛtasya ca svasyādāne nyabhikṣvarthasya tad arthaṃ / // 2.281 //
 
-### Section 263
+/ .. abhidrutasya lubdhaker mṛgasyāśramaṃ praviṣṭasyādāne / // 2.282 //
 
-/ yācito dhārayor adānasaṃkalpe /
+### Chapter 283
 
-### Section 264
+/ mṛtasyāsya tebhyo deyatā // adattā(n)dānapārājayike vinītakāni / // 2.283 //
 
-/ vaṇṭane cāntyarthaṃ dattasya /
+/ adattādānapārājikaṃ samāptam\* //
 
-### Section 265
+### 284\. \*\*(2,1,3) vadhapārājayikam /
 
-/ parigṛhītasaṃjñino parigṛhīte /
+### (ka) vibhaṃgagatam /
 
-### Section 266
+/ na maraṇacetanānuguṇaṃ glānāyopasaṃhāre snapasaṃharet\* / // 2.284 //
 
-/ kulmāsaudanasakṣṇumatsyamāṃsakhādyavastukapiṇḍapādaparigrahe[10b1]nājñāte nyatra vastutvaṃ /
+/ nāvijñ[ā]m asyānuktau mṛtyau pratyanīkatva(ṃ)m upasthāpayet\* / // 2.285 //
 
-### Section 267
+/ na satyāṃ gatau / // 2.286 //
 
-/ nāme dhīṣṭena /
+/ na maraṇopakaraṇam\* / // 2.287 //
 
-### Section 268
+/ maraṇārthād enam anuṣṭhānād upasthāko vārayet\* / // 2.288 //
 
-/ duṣkṛtam animantritabhojane /
+/ nārthārthe parasya mṛtyum ākāṃkṣayet\* / // 2.289 //
 
-### Section 269
+/ akaraṇīyatvaṃ cittaṃ nākaraṇīyakaraṇānumodanasya / // 2.290 //
 
-/ gamane cāpahṛtyai /
+/ jīvatauparodhā / // 2.291 //
 
-### Section 270
+/ tac cittena manuṣagate / // 2.292 //
 
-/ na saṃpradhāraṇā syātaḥ pṛthaktvaṃ /
+/ abhedaḥ kāyatatsaṃbaddhamuktapara<\<sa>>mādāpanānāṃ / // 2.293 //
 
-### Section 271
+/ viṣacūrṇagartadārunaṣṭaprakṛtipreṣaṇor askandapatrakūṭavetāḍamantraprayogānāṃ pātanasya / // 2.294 //
 
-/ nirāgraham iti svapratyavekṣitaṃ kṛtvā gṛhṇīyāt* /
+/ jalāgnyoḥ prakṣipteḥ / // 2.295 //
 
-### Section 272
+/ dhāraṇasya śītoṣṇayoḥ / // 2.296 //
 
-/ na kāyāvapādaṃ kuryāt* /
+/ dautyapreṣaṇādīnāṃ alpatvasyānuṣṭhāne / // 2.297 //
 
-### Section 273
+/ strīpuruṣaṣaṇḍakatve ghātyasya / // 2.298 //
 
-/ na kulāyakaṃ bhaṃjyet* /
+/ anyadā tan nidānaṃ mṛtau / // 2.299 //
 
-### Section 274
+/ animittatvaṃ vivṛndanāt\* parasyām\* / // 2.300 //
 
-/ nānuṣitas tatra vārṣike cīvarāṃśe vayateta /
+/ sthūlam abhisaṃhitasya mātṛgarbhayoḥ kukṣimarde / // 2.301 //
 
-### Section 275
+/ adhivāsanāyāṃ tu tan nimittaṃ vadhapravṛtt[e]ḥ / // 2.302 //
 
-/ na hartur dānapaticittena pratigrahe doṣaḥ /
+/ tvan nāmnā maraṇopakaraṇaṃ dadāmīti cokteḥ / // 2.303 //
 
-### Section 276
+/ anyaghāte vā tiraśco nirmitasyāpi / // 2.304 //
 
-/ nāgamastainyacaurād adhvajabaddhakā gṛhṇīyat* /
+/ nānuktam avalokyena glānāya bhaiṣajyaṃ dadyāt\* / // 2.305 //
 
-### Section 277
+/ vedyatatpravrajitakliṣṭānām atrāvalokyatvaṃ / // 2.306 //
 
-/ [10b2] śastralūnaṃ durvarṇīkṛtyāto gṛh(ṇ)ītaṃ dhārayet* /
+/ vyadhinā ca / // 2.307 //
 
-### Section 278
+/ vṛddhavṛddhānāṃ sapravrajānāṃ bhikṣūṇāṃ / // 2.308 //
 
-/ dānam evaṃ kṛtasyāpi yācane /
+/ pūrvābhāve parasya / // 2.309 //
 
-### Section 279
+/ abhāvo maraṇāya hitakāmatayā bhaiṣajyānupradāne hrāsasya / // 2.310 //
 
-/ na cakrakaṃ kuryāt* /
+/ nāsahyabhāro <\<tra>> kṣepe sāhārjayyaṃ bhajet\* / // 2.311 //
 
-### Section 280
+/ bhajeta dūpaś cet pratyayo vyavakīrṇatāyāṃ gṛhasthair niyuktatāyāṃ samotkṣepe / // 2.312 //
 
-/ na mantrair mocane doṣaḥ /
+/ sthāpane pi samatve niyuñjīt\* / // 2.313 //
 
-### Section 281
+/ neṣṭakā kṣipet\* / // 2.314 //
 
-/ mūṣikāpahṛtasya ca svasyādāne nyabhikṣvarthasya tad arthaṃ /
+/ na caṭitāṃ sphuṭitāṃ vā nārocya tatvam arpyayeta / // 2.315 //
 
-### Section 282
+/ kuryāt taskaraparābhṛtyai phipphiraṃ\* / // 2.316 //
 
-/ .. abhidrutasya lubdhaker mṛgasyāśramaṃ praviṣṭasyādāne /
+/ kṣipet\* parikṛtāṃ saṃgaṇḍhādi / // 2.317 //
 
-### Section 283
+/ anuvātaṃ ca pāṃsughaṭabhasmakarparaṃ / // 2.318 //
 
-/ mṛtasyāsya tebhyo deyatā //
+/ dhārayet\* kṣapanaṃ / // 2.319 //
 
-adattā(n)dānapārājayike vinītakāni /
+/ na śrāntaṃ kṣiped bhikṣuṃ / // 2.320 //
 
-/ adattādānapārājikaṃ samāptam* //
+/ sanāthyasyāsya karaṇam / // 2.321 //
 
-#### **(Vin_2,1,3) vadhapārājayikam /
+/ viśrāmaṇaṃ / // 2.322 //
 
-#### (ka) vibhaṃgagatam /
+/ bhāṇḍikadānaṃ / // 2.323 //
 
-/ na maraṇa[10b3]cetanānuguṇaṃ glānāyopasaṃhāre snapasaṃharet* /
+/ aśaktau prāpṇum āvāsaṃ samaṃ cen na kāle bhaktasya pānakasya vā / // 2.324 //
 
-### Section 285
+/ pātranirmādanaṃ / // 2.325 //
 
-/ nāvijñ[ā]m asyānuktau mṛtyau pratyanīkatva(ṃ)m upasthāpayet* /
+/ gantrīsthāpanaṃ / // 2.326 //
 
-### Section 286
+/ pratigrahaṇaṃ / // 2.327 //
 
-/ na satyāṃ gatau /
+/ pratyavekṣaṇaṃ / // 2.328 //
 
-### Section 287
+/ kāle cet pratyutgamanam ādāya // vadhapārājayike vibhaṅgaḥ // 2.329 //
 
-/ na maraṇopakaraṇam* /
+### 330\. (kha) kṣudrakagatam /
 
-### Section 288
+// hastachedanam manuṣyagatikasya sthūlaṃ / // 2.330 //
 
-/ maraṇārthād enam anuṣṭhānād upasthāko vārayet* /
+/ dave gnidāne / // 2.331 //
 
-### Section 289
-
-/ nārthārthe parasya mṛtyum ākāṃkṣayet* /
-
-### Section 290
-
-/ akaraṇīyatvaṃ cittaṃ nākaraṇīyakaraṇānumodanasya /
-
-### Section 291
-
-/ jīvatauparodhā /
-
-### Section 292
-
-/ tac cittena [10b4] manuṣagate /
-
-### Section 293
-
-/ abhedaḥ kāyatatsaṃbaddhamuktapara<<sa>>mādāpanānāṃ /
-
-### Section 294
-
-/ viṣacūrṇagartadārunaṣṭaprakṛtipreṣaṇor askandapatrakūṭavetāḍamantraprayogānāṃ pātanasya /
-
-### Section 295
-
-/ jalāgnyoḥ prakṣipteḥ /
-
-### Section 296
-
-/ dhāraṇasya śītoṣṇayoḥ /
-
-### Section 297
-
-/ dautyapreṣaṇādīnāṃ alpatvasyānuṣṭhāne /
-
-### Section 298
-
-/ strīpuruṣaṣaṇḍakatve ghātyasya /
-
-### Section 299
-
-/ anyadā tan nidānaṃ mṛtau /
-
-### Section 300
-
-/ animitta[10b5]tvaṃ vivṛndanāt* parasyām* /
-
-### Section 301
-
-/ sthūlam abhisaṃhitasya mātṛgarbhayoḥ kukṣimarde /
-
-### Section 302
-
-/ adhivāsanāyāṃ tu tan nimittaṃ vadhapravṛtt[e]ḥ /
-
-### Section 303
-
-/ tvan nāmnā maraṇopakaraṇaṃ dadāmīti cokteḥ /
-
-### Section 304
-
-/ anyaghāte vā tiraśco nirmitasyāpi /
-
-### Section 305
-
-/ nānuktam avalokyena glānāya bhaiṣajyaṃ dadyāt* /
-
-### Section 306
-
-/ vedyatatpravrajitakliṣṭānām atrāvalokyatvaṃ /
-
-### Section 307
-
-/ vyadhinā ca /
-
-### Section 308
-
-/ vṛddhavṛddhānāṃ [10b6] sapravrajānāṃ bhikṣūṇāṃ /
-
-### Section 309
-
-/ pūrvābhāve parasya /
-
-### Section 310
-
-/ abhāvo maraṇāya hitakāmatayā bhaiṣajyānupradāne hrāsasya /
-
-### Section 311
-
-/ nāsahyabhāro <<tra>> kṣepe sāhārjayyaṃ bhajet* /
-
-### Section 312
-
-/ bhajeta dūpaś cet pratyayo vyavakīrṇatāyāṃ gṛhasthair niyuktatāyāṃ samotkṣepe /
-
-### Section 313
-
-/ sthāpane pi samatve niyuñjīt* /
-
-### Section 314
-
-/ neṣṭakā kṣipet* /
-
-### Section 315
-
-/ na caṭitāṃ sphuṭitāṃ vā nārocya tatvam a[11a1]rpyayeta /
-
-### Section 316
-
-/ kuryāt taskaraparābhṛtyai phipphiraṃ* /
-
-### Section 317
-
-/ kṣipet* parikṛtāṃ saṃgaṇḍhādi /
-
-### Section 318
-
-/ anuvātaṃ ca pāṃsughaṭabhasmakarparaṃ /
-
-### Section 319
-
-/ dhārayet* kṣapanaṃ /
-
-### Section 320
-
-/ na śrāntaṃ kṣiped bhikṣuṃ /
-
-### Section 321
-
-/ sanāthyasyāsya karaṇam /
-
-### Section 322
-
-/ viśrāmaṇaṃ /
-
-### Section 323
-
-/ bhāṇḍikadānaṃ /
-
-### Section 324
-
-/ aśaktau prāpṇum āvāsaṃ samaṃ cen na kāle bhaktasya pānakasya vā /
-
-### Section 325
-
-/ pātranirmādanaṃ /
-
-### Section 326
-
-/ gantrīsthāpanaṃ /
-
-### Section 327
-
-/ pratigrahaṇaṃ /
-
-### Section 328
-
-/ pratya[11a2]vekṣaṇaṃ /
-
-### Section 329
-
-/ kāle cet pratyutgamanam ādāya //
-
-vadhapārājayike vibhaṅgaḥ //
-
-#### (kha) kṣudrakagatam /
-
-// hastachedanam manuṣyagatikasya sthūlaṃ /
-
-### Section 331
-
-/ dave gnidāne /
-
-### Section 332
-
-/ keśavikraye /
-
-### Section 333
+/ keśavikraye / // 2.332 //
 
 / rājakule yena muṣitas tasyārpaṇe /  
-vadhapārājayike kṣudrakagataṃ //
+vadhapārājayike kṣudrakagataṃ // 2.333 //
 
-#### (ga) pṛcchāgatam /
+### 334\. (ga) pṛcchāgatam /
 
-// niyogopadeśaḥ /
+// niyogopadeśaḥ / // 2.334 //
 
-### Section 335
+/ nidarśanam\* mātṛgarbhaḥ / // 2.335 //
 
-/ nidarśanam* mātṛgarbhaḥ /
+/ sthūlam ātmano ghāte / // 2.336 //
 
-### Section 336
+/ duṣkāro sādhur avikṛtacittasya kāraḥ / // 2.337 //
 
-/ sthūlam ātmano ghāte /
+/ nāsaṃhitārthasaṃpatte kartṛtvaṃ / // 2.338 //
 
-### Section 337
+/ na janmāntare karmodayaḥ // vadhapārājayike pṛcchāgataṃ // 2.339 //
 
-/ duṣkāro sādhur avikṛtacittasya kāraḥ /
+### 340\. (gha) vinītakāni /
 
-### Section 338
+// sthūlaṃ mṛtyur evaṃ me bhavatīti bruvāṇasyāprati(ya)<\<pa>>tā tathātvasaṃpādane mṛyatām ity anusthānaiḥ glānasya / // 2.340 //
 
-/ nāsaṃhitā[11a3]rthasaṃpatte kartṛtvaṃ /
+/ asaṃpreyābhyavahāryadāne / // 2.341 //
 
-### Section 339
+/ gaṇḍasyāparipakvasya pāṭane / // 2.342 //
 
-/ na janmāntare karmodayaḥ //
+/ gartaprakṣepakavāṭayī unādau pātane / // 2.343 //
 
-vadhapārājayike pṛcchāgataṃ //
+/ prapātotsargodvandhādau maraṇārthe nuṣṭhāne / // 2.344 //
 
-#### (gha) vinītakāni /
+/ na glānāya sahasā śastrakaṃ rajum vā dadyāt\* / // 2.345 //
 
-// sthūlaṃ mṛtyur evaṃ me bhavatīti bruvāṇasyāprati(ya)<<pa>>tā tathātvasaṃpādane mṛyatām ity anusthānaiḥ glānasya /
+/ saṃprajānaṃ vaiyapṛtyaṃ kuryāt\* / // 2.346 //
 
-### Section 341
+/ mantracapeṭañ ca dadyāt\* / // 2.347 //
 
-/ asaṃpreyābhyavahāryadāne /
+/ prahārañ cāderapanodāya tatbhūtaḥ supratyavekṣitaṃ kṛtva le..yet\* / // 2.348 //
 
-### Section 342
+/ nālpāṃśo gurubhārodyamaṃ kuryāt\* / // 2.349 //
 
-/ gaṇḍasyāparipakvasya pāṭane /
+/ nāvamurdhako gacchet\* / // 2.350 //
 
-### Section 343
+/ nāśikṣitaḥ śikṣāṃ yojayet\* / // 2.351 //
 
-/ gartaprakṣepakavāṭayī unādau pātane /
+/ na praharaṇam uktāv ājñāpayet\* / // 2.352 //
 
-### Section 344
+### Chapter 353
 
-/ prapātotsargodvandhādau maraṇārthe nuṣṭhāne /
+/ na glānam asamarthaninayet\* // vadhapārājayiga vinīta[kā]ni // 2.353 //
 
-### Section 345
+vadhapārājika samāptaḥ //
 
-/ na glānāya sahasā [11a4] śastrakaṃ rajum vā dadyāt* /
+### 354\. \*\*(2,1,4) uttarapralāpapārājayikam /
 
-### Section 346
+### (ka) vibhaṅgagatam /
 
-/ saṃprajānaṃ vaiyapṛtyaṃ kuryāt* /
+// vinidhāya saṃjñām uttaramanuṣyadharmayuktatoktā<\<v ā>>tmanaḥ / // 2.354 //
 
-### Section 347
+/ tatvaṃ paśyāmi mā paśyanti śabdan\* śṛṇomi mama śreṇvanty upakramāmi mānupasaṃkrāmanti sārdham ālapāmi saṃlapāmi pratisaṃmode sātatyam api samāpadye mayā sārdham ity ukte / // 2.355 //
 
-/ mantracapeṭañ ca dadyāt* /
+/ devanāgayakṣagandharvakinnaramahoragapretapiśācakumbhāṇḍakaṭapūtanapratiyokitāyāṃ / // 2.356 //
 
-### Section 348
+/ sthūlakṛtvaṃ pāṃsupiśācakasya / // 2.357 //
 
-/ prahārañ cāderapanodāya tatbhūtaḥ supratyavekṣitaṃ kṛtva le..yet* /
+/ anityādisaṃjñā<\<dhyānā>>pramāṇārūpyaphalābhijñādikam uttaro dharmaḥ / // 2.358 //
 
-### Section 349
+/ sthūlakṛtvaṃ svalakṣaṇagrāhakasya kleśaviskambhinaḥ śamathanimittasya / // 2.359 //
 
-/ nālpāṃśo gurubhārodyamaṃ kuryāt* /
+/ nānuktis tadva tv asya tadvad dharmakatvogtiḥ / // 2.360 //
 
-### Section 350
+/ parāvadeśatvam asty asāv ity upasandhāne svasya / // 2.361 //
 
-/ nāvamurdhako gacchet* /
+/ nopasaṃdhāne / // 2.362 //
 
-### Section 351
+/ nāsamanvāhṛtya vyākuryāt\* // pralāpe vibhaṅgaḥ // 2.363 //
 
-/ nāśikṣitaḥ śikṣāṃ yojayet* /
+### 364\. (kha) pṛcchāgatam /
 
-### Section 352
+/ nākhyāpanam uttarasya prāptaparihānipratipādanam\* / // 2.364 //
 
-/ na praharaṇam uktāv ājñāpayet* /
+/ uttarakhyāpanachandena sanāmārthābhidhāne sthūlaṃ / // 2.365 //
 
-### Section 353
+/ viparyayasya / // 2.366 //
 
-/ na glānam asamarthaninayet* //
+/ saṃsūcanena ca na bhūtottaratve sya jātatvaṃ // pralāpe pṛcchāgataṃ // 2.367 //
 
-vadhapārājayiga vinīta[kā]ni //
+### 368\. (ga) vinītakāni /
 
-[11a5] vadhapārājika samāptaḥ //
+/ sthūlam arhantadantogracārhasi cīvarādikaṃ brāhma[ṇ]o vāhita<\<pa>>āpadharmā ṣaḍgatasyendriyāṇi sudāntaguptarakṣitabhāvitānīty uktasya tūṣṇīmbhāvenādhivāsane / // 2.368 //
 
-#### **(Vin_2,1,4) uttarapralāpapārājayikam /
+/ yadi bhadanto rhan piṇḍapā[t]aṃ me gṛhāṇa praviśa gṛhām āsane niṣīda <\<ha>>stodakaṃ gṛhāṇa bhojanaṃ pratigṛhāṇa sūpikaṃ bhuṃ[k]ṣvānumodasva niṣkrāmeti tadvat saṃpādane // pralāpe vinītakāni // samāpta uttarapralāpaḥ // 2.369 //
 
-#### (ka) vibhaṅgagatam /
+### 370\. 2,2 saṃghāvaśeṣaḥ /
 
-// vinidhāya saṃjñām uttaramanuṣyadharmayuktatoktā<<v ā>>tmanaḥ /
+### \*\*(2,2,1) śukramocanam /
 
-### Section 355
+### (ka) vibhaṅgagatam /
 
-/ tatvaṃ paśyāmi mā paśyanti śabdan* śṛṇomi mama śreṇvanty upakramāmi mānupasaṃkrāmanti sārdham ālapāmi saṃlapāmi pratisaṃmode sātatyam api samāpadye mayā sārdham ity ukte /
+// abhāvavat svapnaḥ / // 2.370 //
 
-### Section 356
+/ akṛtatvaṃ tat\*phalasya / // 2.371 //
 
-/ devanāgayakṣagandharvakinnaramahoragapretapiśācakumbhāṇḍakaṭapūtanapratiyo[11a6]kitāyāṃ /
+/ mocane / // 2.372 //
 
-### Section 357
+/ tacchandena / // 2.373 //
 
-/ sthūlakṛtvaṃ pāṃsupiśācakasya /
+/ svaśukrasya / // 2.374 //
 
-### Section 358
+/ ādye / // 2.375 //
 
-/ anityādisaṃjñā<<dhyānā>>pramāṇārūpyaphalābhijñādikam uttaro dharmaḥ /
+/ aviśeṣaḥ sukhavidyābījabhaiṣajyamīmāṃsārthitānāṃ / // 2.376 //
 
-### Section 359
+/ sparśanena / // 2.377 //
 
-/ sthūlakṛtvaṃ svalakṣaṇagrāhakasya kleśaviskambhinaḥ śamathanimittasya /
+/ vyāpṛtyā / // 2.378 //
 
-### Section 360
+/ aṅgajātasya / // 2.379 //
 
-/ nānuktis tadva tv asya tadvad dharmakatvogtiḥ /
+/ bāhyenāpi satva(ṃ)saṃkhyena sthitena tadāhāre / // 2.380 //
 
-### Section 361
+/ vināpy abhinigrahābhinipīḍanābhyāṃ / // 2.381 //
 
-/ parāvadeśatvam asty asāv ity upasandhāne svasya /
+/ vinirbhogavyāsakavyavasargasukhapratyanubhavaiś ca / // 2.382 //
 
-### Section 362
+/ anāḍīgatasya <\<a>>kṛtatvaṃ vi(d)dhāvasthāyāṃ prativirato samāpteḥ / // 2.383 //
 
-/ nopasaṃdhāne /
+/ hrāsakṛtvaṃ nṛtupranṛtuyoḥ / // 2.385 //
 
-### Section 363
+/ ākāśe kaṭicālanasya / // 2.386 //
 
-/ nāsamanvāhṛtya vyākuryāt* //
+/ pradeśāntaraspṛṣṭeḥ / // 2.387 //
 
-pralāpe vibhaṅgaḥ //
+/ pratiśroto dhāraṇakasya / // 2.388 //
 
-#### (kha) pṛcchāgatam /
+/ prativātañ ca / // 2.389 //
 
-/ [11b1] nākhyāpanam uttarasya prāptaparihānipratipādanam* /
+/ abhinirbhogasukhapratyanubhāvopasaṃpataḥ / // 2.390 //
 
-### Section 365
+/ nāḍīgatasya / // 2.391 //
 
-/ uttarakhyāpanachandena sanāmārthābhidhāne sthūlaṃ /
+/ na māpanārthatayāṃ raktacittatāyāṃ spṛṣṭir aprayogaḥ / // 2.392 //
 
-### Section 366
+/ darśane duṣkṛtaṃ / // 2.393 //
 
-/ viparyayasya /
+/ dhāraṇe cānuśrotovātaṃ / // 2.394 //
 
-### Section 367
+/ anāpatti sahasā atadarthapravṛttāv ūruvastraparasaṃsparśakaṇḍūyanaiḥ / // 2.395 //
 
-/ saṃsūcanena ca na bhūtottaratve sya jātatvaṃ //
+/ aspṛśyānubhūteḥ / // 2.396 //
 
-pralāpe pṛcchāgataṃ //
+/ smaraṇatas tasyāpi // mocane vibhaṅgaḥ // 2.397 //
 
-#### (ga) vinītakāni /
+### 398\. (kha) pṛcchāgatam /
 
-/ sthūlam arhantadantogracārhasi cīvarādikaṃ brāhma[ṇ]o vāhita<<pa>>āpadharmā ṣaḍgatasyendriyāṇi sudāntaguptarakṣitabhāvitānīty uktasya tūṣṇīmbhāvenādhivāsane /
+/ cyaviṣyamāṇācyute samanantaraṃ viṇhanāḍīgate / // 2.398 //
 
-### Section 369
+/ nārambhamātreṇa prayogatvaṃ / // 2.399 //
 
-/ yadi bhadanto rhan piṇḍa[11b2]pā[t]aṃ me gṛhāṇa praviśa gṛhām āsane niṣīda <<ha>>stodakaṃ gṛhāṇa bhojanaṃ pratigṛhāṇa sūpikaṃ bhuṃ[k]ṣvānumodasva niṣkrāmeti tadvat saṃpādane //
+/ tadva tvaṃ niṣprayogāyāṃ muktau svādane / // 2.400 //
 
-pralāpe vinītakāni //
+/ na pīḍamardaparimardānāñ cāṅgajātasya / // 2.401 //
 
-samāpta uttarapralāpaḥ //
+/ karmaṇyasyāsya parimārge bhaiṣajyena mocana / // 2.402 //
 
-#### 2,2 saṃghāvaśeṣaḥ /
+/ parakīyac ca // mocane pṛcchā // 2.403 //
 
-#### **(Vin_2,2,1) śukramocanam /
+### 404\. (ga) vinītakāni
 
-#### (ka) vibhaṅgagatam /
+// vinīlikādau vighaṭiti asthiśaṅkalikayoḥ śira<<ḥ>>karṇanāsasu grivāntare pārśvapṛṣṭhakroḍavaliṣu vālāntare hastāṃsabāhuṣu bāhvantare kaṭyurupādajaṃ\*ghāsu jaṃghāntare ca mocane maulaṃ / // 2.404 //
 
-// abhāvavat svapnaḥ /
+/ sthūlakocavaneamataciliminikabimbopadhānakamaṃcapīṭhavṛśi<\<kāya>>pīṭhāntare ghaṭaghaṭikāghaṭavikarakinīkaṭhillakaśilālepalepāntarārgaḍamāṃsapeśiṣu / // 2.405 //
 
-### Section 371
+/ vraṇapīḍane / // 2.406 //
 
-/ akṛtatvaṃ tat*phalasya /
+/ nipīḍane strīkyaṃ tasyārambhe / // 2.407 //
 
-### Section 372
+/ aṅguṣṭhasyātra prakṣiptau / // 2.408 //
 
-/ mocane /
+/ upasaṃkrāmato muktau / // 2.409 //
 
-### Section 373
+/ saṃkrāmaptaś ca sthānāt sthānaṃ / // 2.410 //
 
-/ tacchandena /
+/ ayoniśaś ca manasikurvataḥ / // 2.411 //
 
-### Section 374
+/ aṃgajātaṃ dhārayataḥ / // 2.412 //
 
-/ svaśukrasya /
+/ anāpattiḥ vastisaṃgharṣaṇāt\* / // 2.413 //
 
-### Section 375
+/ pariṣvaṅgenāpīdānīṃ\* purāṇadvitīyayā / // 2.414 //
 
-/ ādye /
+### Chapter 415
 
-### Section 376
+/ pādajaṃghābāhūrvaṃgulpādau ca striya grahaṇe / // 2.415 //
 
-/ aviśeṣaḥ sukhavidyābījabhaiṣajyamīmāṃsārthitānāṃ /
+// mocane vinītakāni // // mocana samāptam\* // 1 //
 
-### Section 377
+### 416\. \*\*(2,2,2) kāyasaṃsargaḥ /
 
-/ [11b3] sparśanena /
+### (ka) vibhaṅgagataḥ /
 
-### Section 378
+/ striyā kartṛtvam\* / // 2.416 //
 
-/ vyāpṛtyā /
+/ iha / // 2.417 //
 
-### Section 379
+/ rahasi niṣadyāsthānayoḥ / // 2.418 //
 
-/ aṅgajātasya /
+/ sabhojanatāyāñ ca / // 2.419 //
 
-### Section 380
+/ saha śayyāyāṃ adhvanyavijñapuruṣayā sārddhamūḍho / // 2.420 //
 
-/ bāhyenāpi satva(ṃ)saṃkhyena sthitena tadāhāre /
+/ uttaratra dvaye / // 2.421 //
 
-### Section 381
+/ deśene gṛhiṇyāḥ puṃso .ānnidhyavijñasya / // 2.422 //
 
-/ vināpy abhinigrahābhinipīḍanābhyāṃ /
+/ sānnidhye py akalpikāyāṃ / // 2.423 //
 
-### Section 382
+/ duḥkṛtasya / // 2.424 //
 
-/ vinirbhogavyāsakavyavasargasukhapratyanubhavaiś ca /
+/ nyūnatvaṃ dvīpāntarajāvikārabhājo / // 2.425 //
 
-### Section 383
+/ voḍhṛtvam asya / // 2.426 //
 
-/ anāḍīgatasya <<a>>kṛtatvaṃ vi(d)dhāvasthāyāṃ prativirato samāpteḥ /
+/ vyarthaṃ tādvidhye paraṃ liṅgam / // 2.427 //
 
-### Section 385
+/ avatākaram atra / // 2.428 //
 
-/ hrāsakṛtvaṃ nṛtupranṛtuyoḥ /
+/ ājñāne subhaṣitadurbhāśitayor arthasya trayo n.ye nyatra pratisevane methunasyeti pratibalatve maulasya / // 2.429 //
 
-### Section 386
+/ anantarasyānyatra / // 2.430 //
 
-/ ākāśe kaṭicālanasya /
+/ tadvat paṇḍikā paṇḍiko nirmitā ca / // 2.431 //
 
-### Section 387
+/ iha ca traye puruṣa / // 2.432 //
 
-/ pradeśāntaraspṛṣṭeḥ /
+/ tatsukhānubhavanachande cet saṃrāgasaṃprayukteneti / // 2.433 //
 
-### Section 388
+/ gātrasaṃmsarśasvīkāre / // 2.434 //
 
-/ [11b4] pratiśroto dhāraṇakasya /
+/ tadvatvam atra veṇeḥ / // 2.435 //
 
-### Section 389
+/ tatpratibaddhasya ca cīvarasya / // 2.436 //
 
-/ prativātañ ca /
+/ aviśiṣṭatvam āmarṣayāmarśālambhagrahaṇākarṣaparikarṣolliṃgāv aliṅgābhinipīḍānām / // 2.437 //
 
-### Section 390
+/ sevyakṛtvasya ca / // 2.438 //
 
-/ abhinirbhogasukhapratyanubhāvopasaṃpataḥ /
+/ anantaraṃ cīvarāntaraye / // 2.439 //
 
-### Section 391
+/ ananyatvaṃ duṣkṛtahrāsasya / // 2.440 //
 
-/ nāḍīgatasya /
+/ na bhikṣuṇī spṛśeta / // 2.441 //
 
-### Section 392
+/ na striyaṃ / // 2.442 //
 
-/ na māpanārthatayāṃ raktacittatāyāṃ spṛṣṭir aprayogaḥ /
+/ spṛśed aṃbhasyārtām uttāraṇāya bāhau keśeṣu vā mātṛduhitṛbhaginīsaṃjñām upasthāpya / // 2.443 //
 
-### Section 393
+/ vālukāsthāne ceṣṭālābhārtham avāṅmukhāvasthāpanaṃ / // 2.444 //
 
-/ darśane duṣkṛtaṃ /
+/ pīṭhavat\* rakṣaṇaṃ / // 2.445 //
 
-### Section 394
+/ bhaktāyāvalokya gopālapaśupālakāna gamanam\* / // 2.446 //
 
-/ dhāraṇe cānuśrotovātaṃ /
+/ pratyavekṣaṇaṃ jīvati na veti paunaḥpunyena / // 2.447 //
 
-### Section 395
+### Chapter 448
 
-/ anāpatti sahasā atadarthapravṛttāv ūruvastraparasaṃsparśakaṇḍūyanaiḥ /
-
-### Section 396
-
-/ aspṛśyānubhūteḥ /
-
-### Section 397
-
-/ smaraṇatas tasyāpi //
-
-mocane [11b5] vibhaṅgaḥ //
-
-#### (kha) pṛcchāgatam /
-
-/ cyaviṣyamāṇācyute samanantaraṃ viṇhanāḍīgate /
-
-### Section 399
-
-/ nārambhamātreṇa prayogatvaṃ /
-
-### Section 400
-
-/ tadva tvaṃ niṣprayogāyāṃ muktau svādane /
-
-### Section 401
-
-/ na pīḍamardaparimardānāñ cāṅgajātasya /
-
-### Section 402
-
-/ karmaṇyasyāsya parimārge bhaiṣajyena mocana /
-
-### Section 403
-
-/ parakīyac ca //
-
-mocane pṛcchā //
-
-#### (ga) vinītakāni
-
-// vinīlikādau vighaṭiti asthiśaṅkalikayoḥ śira<<ḥ>>karṇanāsasu grivānta[11b6]re pārśvapṛṣṭhakroḍavaliṣu vālāntare hastāṃsabāhuṣu bāhvantare kaṭyurupādajaṃ*ghāsu jaṃghāntare ca mocane maulaṃ /
-
-### Section 405
-
-/ sthūlakocavaneamataciliminikabimbopadhānakamaṃcapīṭhavṛśi<<kāya>>pīṭhāntare ghaṭaghaṭikāghaṭavikarakinīkaṭhillakaśilālepalepāntarārgaḍamāṃsapeśiṣu /
-
-### Section 406
-
-/ vraṇapīḍane /
-
-### Section 407
-
-/ nipīḍane strīkyaṃ tasyārambhe /
-
-### Section 408
-
-/ aṅgu[12a1]ṣṭhasyātra prakṣiptau /
-
-### Section 409
-
-/ upasaṃkrāmato muktau /
-
-### Section 410
-
-/ saṃkrāmaptaś ca sthānāt sthānaṃ /
-
-### Section 411
-
-/ ayoniśaś ca manasikurvataḥ /
-
-### Section 412
-
-/ aṃgajātaṃ dhārayataḥ /
-
-### Section 413
-
-/ anāpattiḥ vastisaṃgharṣaṇāt* /
-
-### Section 414
-
-/ pariṣvaṅgenāpīdānīṃ* purāṇadvitīyayā /
-
-### Section 415
-
-/ pādajaṃghābāhūrvaṃgulpādau ca striya grahaṇe /
-
-// mocane vinītakāni //
-// mocana samāptam* // 1 //
-
-#### **(Vin_2,2,2) kāyasaṃsargaḥ /
-
-#### (ka) vibhaṅgagataḥ /
-
-/ striyā kartṛtvam* /
-
-### Section 417
-
-/ [12a2] iha /
-
-### Section 418
-
-/ rahasi niṣadyāsthānayoḥ /
-
-### Section 419
-
-/ sabhojanatāyāñ ca /
-
-### Section 420
-
-/ saha śayyāyāṃ adhvanyavijñapuruṣayā sārddhamūḍho /
-
-### Section 421
-
-/ uttaratra dvaye /
-
-### Section 422
-
-/ deśene gṛhiṇyāḥ puṃso .ānnidhyavijñasya /
-
-### Section 423
-
-/ sānnidhye py akalpikāyāṃ /
-
-### Section 424
-
-/ duḥkṛtasya /
-
-### Section 425
-
-/ nyūnatvaṃ dvīpāntarajāvikārabhājo /
-
-### Section 426
-
-/ voḍhṛtvam asya /
-
-### Section 427
-
-/ vyarthaṃ tādvidhye paraṃ liṅgam /
-
-### Section 428
-
-/ avatākaram atra /
-
-### Section 429
-
-/ ājñāne subhaṣita[12a3]durbhāśitayor arthasya trayo n.ye nyatra pratisevane methunasyeti pratibalatve maulasya /
-
-### Section 430
-
-/ anantarasyānyatra /
-
-### Section 431
-
-/ tadvat paṇḍikā paṇḍiko nirmitā ca /
-
-### Section 432
-
-/ iha ca traye puruṣa /
-
-### Section 433
-
-/ tatsukhānubhavanachande cet saṃrāgasaṃprayukteneti /
-
-### Section 434
-
-/ gātrasaṃmsarśasvīkāre /
-
-### Section 435
-
-/ tadvatvam atra veṇeḥ /
-
-### Section 436
-
-/ tatpratibaddhasya ca cīvarasya /
-
-### Section 437
-
-/ aviśiṣṭatvam āmarṣayāmarśālambhagrahaṇākarṣaparika[12a4]rṣolliṃgāv aliṅgābhinipīḍānām /
-
-### Section 438
-
-/ sevyakṛtvasya ca /
-
-### Section 439
-
-/ anantaraṃ cīvarāntaraye /
-
-### Section 440
-
-/ ananyatvaṃ duṣkṛtahrāsasya /
-
-### Section 441
-
-/ na bhikṣuṇī spṛśeta /
-
-### Section 442
-
-/ na striyaṃ /
-
-### Section 443
-
-/ spṛśed aṃbhasyārtām uttāraṇāya bāhau keśeṣu vā mātṛduhitṛbhaginīsaṃjñām upasthāpya /
-
-### Section 444
-
-/ vālukāsthāne ceṣṭālābhārtham avāṅmukhāvasthāpanaṃ /
-
-### Section 445
-
-/ pīṭhavat* rakṣaṇaṃ /
-
-### Section 446
-
-/ bhaktāyāvalokya go[12a5]pālapaśupālakāna gamanam* /
-
-### Section 447
-
-/ pratyavekṣaṇaṃ jīvati na veti paunaḥpunyena /
-
-### Section 448
-
-/ nirdoṣo nukampayā śuddhacittasya stripariṣvaṅgaḥ /
+/ nirdoṣo nukampayā śuddhacittasya stripariṣvaṅgaḥ / // 2.448 //
 
 // kāyasaṃsarge vibhaṃgaḥ //
 
-#### (kha) pṛcchāgatam /
+### 449\. (kha) pṛcchāgatam /
 
-/ ślakṣṇoṣṇamṛdukābhiprāyatve sthūlaṃ* /
+/ ślakṣṇoṣṇamṛdukābhiprāyatve sthūlaṃ\* / // 2.449 //
 
-### Section 450
+/ anāpattir anukampayā duḥkhāta mocane / // 2.450 //
 
-/ anāpattir anukampayā duḥkhāta mocane /
+/ mātṛduhitṛbhaginīṣu tatsaṃjñāne / // 2.451 //
 
-### Section 451
+### Chapter 452
 
-/ mātṛduhitṛbhaginīṣu tatsaṃjñāne /
+/ pūrvasaṃbhuktāyāṃ saṃmodane / // 2.452 //
 
-### Section 452
+// kāyasaṃsarge pṛcchā //
 
-/ pūrvasaṃbhuktāyāṃ saṃmodane /
+### 453\. (ga) vinītakāni /
 
-// kāyasaṃsarge pṛ[12a6]cchā //
+/ bhikṣāpāṃsuleḍḍukādeḥ strīndriye prakṣiptau sthūlaṃ / // 2.453 //
 
-#### (ga) vinītakāni /
+/ duṣkṛtaṃ pādāṃśādinā strīghaṭṭane / // 2.454 //
 
-/ bhikṣāpāṃsuleḍḍukādeḥ strīndriye prakṣiptau sthūlaṃ /
+/ tadāsanasya ca / // 2.455 //
 
-### Section 454
+/ picchilitapatitastryutthāpane / // 2.456 //
 
-/ duṣkṛtaṃ pādāṃśādinā strīghaṭṭane /
+/ anāpatti striyāsyai tattrayakaraṇe grahaṇe ca / // 2.457 //
 
-### Section 455
+/ āliṃ\*gane mātrā / // 2.458 //
 
-/ tadāsanasya ca /
+/ duhitrotsaṅge niṣantau / // 2.459 //
 
-### Section 456
+### Chapter 460
 
-/ picchilitapatitastryutthāpane /
+/ striyā praskhalyopari pāte / // 2.460 //
 
-### Section 457
+// kāyasansarge vinītakāni // // kāyasaṃsargaḥ // 2 //
 
-/ anāpatti striyāsyai tattrayakaraṇe grahaṇe ca /
+### 461\. \*\*(2,2,3) maithunābhāṣaṇam /
 
-### Section 458
+### (ka) vibhaṅgagatam /
 
-/ āliṃ*gane mātrā /
+/ methunoktau / // 2.461 //
 
-### Section 459
+/ yādyarthena / // 2.462 //
 
-/ duhitrotsaṅge niṣantau /
+/ yatra boddhuṃ bhavyatā sa vijñapane ntaḥ / // 2.463 //
 
-### Section 460
+/ na tadgatārthokte 'prayogatvaṃ / // 2.464 //
 
-/ striyā praskhalyopari pāte /
+/ aviśiṣṭatvaṃ varṇāvarṇayājñopayājñāpṛcchāparipṛcchākhyānāśaṃsākrośapratyanubhāṣaṇapratipadāṃ / // 2.465 //
 
-// kāyasansarge vinītakāni //
-// kāyasaṃsargaḥ // 2 //
+/ anāpattir arthāntarābhiprāyeṇa janapadaniruktivaśāt\* / // 2.466 //
 
-#### **(Vin_2,2,3) maithunābhāṣaṇam /
+### Chapter 467
 
-#### (ka) vibhaṅgagatam /
-
-/ [12b1] methunoktau /
-
-### Section 462
-
-/ yādyarthena /
-
-### Section 463
-
-/ yatra boddhuṃ bhavyatā sa vijñapane ntaḥ /
-
-### Section 464
-
-/ na tadgatārthokte 'prayogatvaṃ /
-
-### Section 465
-
-/ aviśiṣṭatvaṃ varṇāvarṇayājñopayājñāpṛcchāparipṛcchākhyānāśaṃsākrośapratyanubhāṣaṇapratipadāṃ /
-
-### Section 466
-
-/ anāpattir arthāntarābhiprāyeṇa janapadaniruktivaśāt* /
-
-### Section 467
-
-/ sadṛśāṅśatvasya vā nāmnaḥ /
+/ sadṛśāṅśatvasya vā nāmnaḥ / // 2.467 //
 
 // methunābhāṣaṇe vibhaṅgaḥ //
 
-#### (kha) pṛcchāgatam /
+### 468\. (kha) pṛcchāgatam /
 
-/ sthūlaṃ chekāśīti [12b2]vāde pāpikasīti chekaṃ te pāpakaṃ vā vraṇamukham iti saṃvibhāgaṃ kurviti māṃ saṃvibhajasveti mayā sārdhaṃ svapihi samāgamam vā kurviti /
+/ sthūlaṃ chekāśīti vāde pāpikasīti chekaṃ te pāpakaṃ vā vraṇamukham iti saṃvibhāgaṃ kurviti māṃ saṃvibhajasveti mayā sārdhaṃ svapihi samāgamam vā kurviti / // 2.468 //
 
 // methunabhāṣaṇe pṛcchā //
 
-#### (ga) vinītakāni /
+### 469\. (ga) vinītakāni /
 
-/ tathāvikurvāṇadharmikābhāṣaṇe /
+/ tathāvikurvāṇadharmikābhāṣaṇe / // 2.469 //
 
-### Section 470
+/ yavān dehi dehi bhagini mahyaṃ yatte bhagini paśyāmi tad dehi yat te bhagini puratas tad dehi yat te bhagini mana-āpaṃ tad dehi priyaṃ te deyam ity aham uktā kin te priyam ity ukte tvaṃ me bhagini priyā / // 2.470 //
 
-/ yavān dehi dehi bhagini mahyaṃ yatte bhagini paśyāmi tad dehi yat te bhagini puratas tad dehi yat te bhagini mana-āpaṃ tad dehi priyaṃ te deyam ity aham uktā kin te priyam ity ukte tvaṃ [12b3] me bhagini priyā /
+/ dehi me bhagini pānīyaṃ khādyakaṃ yavāgūṃ bhojanaṃ tvam evaitad ity uktiṣu / // 2.471 //
 
-### Section 471
+/ gardabhās ta etat kurvanta / // 2.472 //
 
-/ dehi me bhagini pānīyaṃ khādyakaṃ yavāgūṃ bhojanaṃ tvam evaitad ity uktiṣu /
+/ cārikāṃ bhagini carasy ullāpayamānā puruṣān piṇḍapātaṃ / // 2.473 //
 
-### Section 472
+/ alātamasmin prakṣipteti ca / // 2.474 //
 
-/ gardabhās ta etat kurvanta /
+### Chapter 475
 
-### Section 473
-
-/ cārikāṃ bhagini carasy ullāpayamānā puruṣān piṇḍapātaṃ /
-
-### Section 474
-
-/ alātamasmin prakṣipteti ca /
-
-### Section 475
-
-/ prakrityā ca dauṣṭhulyabhāṣiṇo duṣṭhulayā bhāṣaṇe /
+/ prakrityā ca dauṣṭhulyabhāṣiṇo duṣṭhulayā bhāṣaṇe / // 2.475 //
 
 // vinītakāni methunābhāṣaṇaṃ //
 
-#### **(Vin_2,2,4) sāṃcaritram /
+### 476\. \*\*(2,2,4) sāṃcaritram /
 
-#### (ka) vibhaṅgagatam /
+### (ka) vibhaṅgagatam /
 
-/ methunenātmanaḥ pari[12b4]caraṇasya varṇane /
+/ methunenātmanaḥ paricaraṇasya varṇane / // 2.476 //
 
-### Section 477
+/ tadvat tad varṇitānumodanārthaṃ vacanaṃ / // 2.477 //
 
-/ tadvat tad varṇitānumodanārthaṃ vacanaṃ /
+/ tad eva pratyuccāraṇaṃ / // 2.478 //
 
-### Section 478
+/ tena methunena vānupasaṃdhāne prayogatvaṃ / // 2.479 //
 
-/ tad eva pratyuccāraṇaṃ /
+/ ubhābhyāṃ tasya / // 2.480 //
 
-### Section 479
+/ paricaryāsaṃvarṇanaṃ / // 2.481 //
 
-/ tena methunena vānupasaṃdhāne prayogatvaṃ /
+/ saṃyoge / // 2.482 //
 
-### Section 480
+/ anyasya / // 2.483 //
 
-/ ubhābhyāṃ tasya /
+/ anyena / // 2.484 //
 
-### Section 481
+/ tadarthaṃ / // 2.485 //
 
-/ paricaryāsaṃvarṇanaṃ /
+/ anupanatopanateḥ sampatyeḥ gṛhītadauteyasya saṃprayojyato nivedi bhavatas tatretaratadukte pūrvatra pravedane / // 2.486 //
 
-### Section 482
+/ kṛtatvaṃ śrutatve pyamadhyavṛtteḥ / // 2.487 //
 
-/ saṃyoge /
+/ pṛthaktvam eṣāṃ karaṇīyatāyām / // 2.488 //
 
-### Section 483
+/ nākartṛtve 'ntyasya nṛtve na prayogatvaṃ / // 2.489 //
 
-/ anyasya /
+/ na phalekyāt pratikartṛsamāpte vyāpārasya lopaḥ / // 2.490 //
 
-### Section 484
+/ svatvam atra dūtasya / // 2.491 //
 
-/ anyena /
+/ saṃprayojyatvaṃ tatprabhoḥ / // 2.492 //
 
-### Section 485
+/ duṣkṛtatvam anyasya / // 2.493 //
 
-/ tadarthaṃ /
+/ vāktvaṃ lipihastam udroddeśaṃ saṃkete nimittānāṃ / // 2.494 //
 
-### Section 486
+/ anupanatir veśyātvaṃ / // 2.495 //
 
-/ anupanatopanateḥ sampatyeḥ gṛhītadauteyasya saṃprayojyato nivedi bhavatas tatretaratadukte pūrvatra pravedane /
+/ pravatatvaṃ cāsvatvena prāk catuṣṭāt\* / // 2.496 //
 
-### Section 487
+/ bhraṣṭatvaṃ phalahitatve / // 2.497 //
 
-/ kṛtatvaṃ śru[12b5]tatve pyamadhyavṛtteḥ /
+/ tadvaśā ced abhāryānuśrāvitatve prāṇivattvaṃ tadantarasamantarakalihitatvatilintilikācchinnatvatrisaṅkarāparitatvācārapratiniḥsṛṣṭatvābhāryānuśrāvitatvaghaṇṭā ca ghuṣṭatvānāṃ duḥkritakṛttvaṃ trayasyāsyām āryasya / // 2.498 //
 
-### Section 488
+### Chapter 499
 
-/ pṛthaktvam eṣāṃ karaṇīyatāyām /
-
-### Section 489
-
-/ nākartṛtve 'ntyasya nṛtve na prayogatvaṃ /
-
-### Section 490
-
-/ na phalekyāt pratikartṛsamāpte vyāpārasya lopaḥ /
-
-### Section 491
-
-/ svatvam atra dūtasya /
-
-### Section 492
-
-/ saṃprayojyatvaṃ tatprabhoḥ /
-
-### Section 493
-
-/ duṣkṛtatvam anyasya /
-
-### Section 494
-
-/ vāktvaṃ lipihastam udroddeśaṃ saṃkete nimittānāṃ /
-
-### Section 495
-
-/ anupanatir veśyātvaṃ /
-
-### Section 496
-
-/ pravatatvaṃ cāsvatvena prāk catuṣṭāt* /
-
-### Section 497
-
-/ [12b6] bhraṣṭatvaṃ phalahitatve /
-
-### Section 498
-
-/ tadvaśā ced abhāryānuśrāvitatve prāṇivattvaṃ tadantarasamantarakalihitatvatilintilikācchinnatvatrisaṅkarāparitatvācārapratiniḥsṛṣṭatvābhāryānuśrāvitatvaghaṇṭā ca ghuṣṭatvānāṃ duḥkritakṛttvaṃ trayasyāsyām āryasya /
-
-### Section 499
-
-/ kasmād ayaṃ na pratitiṣṭhatīyaṃ na gacchati śvaśuragṛhān na nīyata iti coktīnāṃ /
+/ kasmād ayaṃ na pratitiṣṭhatīyaṃ na gacchati śvaśuragṛhān na nīyata iti coktīnāṃ / // 2.499 //
 
 // sāṃcaritre vibhaṅgaḥ //
 
-#### (kha) pṛcchāgatam /
+### 500\. (kha) pṛcchāgatam /
 
-/ [13a1] sthūlaṃ gardhāsannipatāsevanakrīḍopanatātmanāṃ sāṃcaritre /
+/ sthūlaṃ gardhāsannipatāsevanakrīḍopanatātmanāṃ sāṃcaritre / // 2.500 //
 
-### Section 501
+/ vyapadeśe pratīṣṭatāyāṃ / // 2.501 //
 
-/ vyapadeśe pratīṣṭatāyāṃ /
+/ kalihena hāraṇe / // 2.502 //
 
-### Section 502
+/ bhāryām amukā striyaṃ krīṇīhīty uktau / // 2.503 //
 
-/ kalihena hāraṇe /
+/ duṣkṛtaṃ striyam iti / // 2.504 //
 
-### Section 503
+### Chapter 505
 
-/ bhāryām amukā striyaṃ krīṇīhīty uktau /
-
-### Section 504
-
-/ duṣkṛtaṃ striyam iti /
-
-### Section 505
-
-/ kācil labheti ca /
+/ kācil labheti ca / // 2.505 //
 
 // sāṃcaritre pṛcchā //
 
-#### (ga) vinītakāni /
+### 506\. (ga) vinītakāni /
 
-/ sthūlaṃ dattato ttramasamādhānena /
+/ sthūlaṃ dattato ttramasamādhānena / // 2.506 //
 
-### Section 507
+/ dharmopādhiṃ\* puraskṛtya śabdanena / // 2.507 //
 
-/ dharmopādhiṃ* puraskṛtya śabdanena /
+/ anyārthām(a) saṃhitañ ca(ṃ) / // 2.508 //
 
-### Section 508
+### Chapter 509
 
-/ anyārthām(a) saṃhitañ ca(ṃ) /
+/ nāduṣṭatāyā sattvasyānyatrety anākṣiptatvaṃ / // 2.509 //
 
-### Section 509
+sāṃcaritra vinītakāni // // sāṃcaritraṃ // 4 //
 
-/ nāduṣṭatāyā sattvasyānyatrety anākṣiptatvaṃ /
+### 510\. \*\*(2,2,5) kuṭikāvihāragataḥ /
 
-[13a2] sāṃcaritra vinītakāni //
-// sāṃcaritraṃ // 4 //
+### (ka) vibhaṃgagataḥ /
 
-#### **(Vin_2,2,5) kuṭikāvihāragataḥ /
+/ nirdoṣam ayātra īryāpathacatuṣkasya / // 2.510 //
 
-#### (ka) vibhaṃgagataḥ /
+/ atantratvaṃ niyuktatvāniyuktatvayoḥ / // 2.511 //
 
-/ nirdoṣam ayātra īryāpathacatuṣkasya /
+/ svatvaṃ niyuktasya / // 2.512 //
 
-### Section 511
+/ pratīṣṭā vaḥ yathoktakāre kāyena vā vācā vā / // 2.513 //
 
-/ atantratvaṃ niyuktatvāniyuktatvayoḥ /
+/ ekatvaṃ kṛteḥ / // 2.514 //
 
-### Section 512
+/ akartṛtvam aṅgānāṃ bhedasya / // 2.515 //
 
-/ svatvaṃ niyuktasya /
+/ yācite nujñāte vā tena tadvidhenāśuddhe // 2.516 //
 
-### Section 513
+vastuny adeśite āvasasya kāraṇe nte / // 2.517 //
 
-/ pratīṣṭā vaḥ yathoktakāre kāyena vā vācā vā /
+/ anantare py etad ayācitatvaṃ / // 2.518 //
 
-### Section 514
+/ ekārtham atipramāṇasya / // 2.519 //
 
-/ ekatvaṃ kṛteḥ /
+/ akalpikatā sārambhatvam aparākramatety aśuddhiḥ / // 2.520 //
 
-### Section 515
+/ kṣudrajantvāśayavattvaṃ rājakulatīrthakāvasathasanniḥsṛtatvāc chedyavṛkṣatvam arvāgvyāmāntānantaryato bahirnadīprāgbhārodapānāvaṣṭabdhatvam iti yathāsaṃkhyam etāni / // 2.521 //
 
-/ akartṛtvam aṅgānāṃ bhedasya /
+/ prāmaṇiko hasto dhyardhaḥ sugatavitastiḥ / // 2.522 //
 
-### Section 516
+/ tata dvādaśakasaptako pramāṇām antarata / // 2.523 //
 
-/ yācite nujñāte vā tena tadvidhenāśuddhe
+/ labdhadeśanatvaṃ saṃghato deśitatvaṃ / // 2.524 //
 
-### Section 517
+/ nāśuddhasya yācet\* / // 2.525 //
 
-vastuny adeśite āvasasya kāraṇe nte /
+/ svapratyayena vā gaccheyu niyuktānāṃ vā bhikṣūṇām / // 2.526 //
 
-### Section 518
+/ saṃstare py etat / // 2.527 //
 
-/ anantare py etad ayā[13a3]citatvaṃ /
+/ anāpattiḥ kṛtalābhaparibhogayoḥ / // 2.528 //
 
-### Section 519
+### Chapter 529
 
-/ ekārtham atipramāṇasya /
-
-### Section 520
-
-/ akalpikatā sārambhatvam aparākramatety aśuddhiḥ /
-
-### Section 521
-
-/ kṣudrajantvāśayavattvaṃ rājakulatīrthakāvasathasanniḥsṛtatvāc chedyavṛkṣatvam arvāgvyāmāntānantaryato bahirnadīprāgbhārodapānāvaṣṭabdhatvam iti yathāsaṃkhyam etāni /
-
-### Section 522
-
-/ prāmaṇiko hasto dhyardhaḥ sugatavitastiḥ /
-
-### Section 523
-
-/ tata dvādaśakasaptako pramāṇām a[13a4]ntarata /
-
-### Section 524
-
-/ labdhadeśanatvaṃ saṃghato deśitatvaṃ /
-
-### Section 525
-
-/ nāśuddhasya yācet* /
-
-### Section 526
-
-/ svapratyayena vā gaccheyu niyuktānāṃ vā bhikṣūṇām /
-
-### Section 527
-
-/ saṃstare py etat /
-
-### Section 528
-
-/ anāpattiḥ kṛtalābhaparibhogayoḥ /
-
-### Section 529
-
-/ purāṇābhisaṃskaraṇe ca /
+/ purāṇābhisaṃskaraṇe ca / // 2.529 //
 
 // kuṭikāsaṃghāvaśeṣasaṃghārthaṃ // vihārasaṃghāvaśeṣāṃ //
 
-#### (kha) pṛcchāgataḥ /
+### 530\. (kha) pṛcchāgataḥ /
 
-/ prayogatvam ārambhasya /
+/ prayogatvam ārambhasya / // 2.530 //
 
-### Section 531
+/ tadvad acchannakāraṇe ntaḥ / // 2.531 //
 
-/ tadvad acchannakāraṇe ntaḥ /
+/ anekārthaṃ anisṛṣṭe paudgalikena / // 2.532 //
 
-### Section 532
+/ viprakṛtasya ca / // 2.533 //
 
-/ anekārthaṃ [13a5] anisṛṣṭe paudgalikena /
+### Chapter 534
 
-### Section 533
-
-/ viprakṛtasya ca /
-
-### Section 534
-
-/ duṣkṛtam anirvāhe yācanād ūrdhaṃ /
+/ duṣkṛtam anirvāhe yācanād ūrdhaṃ / // 2.534 //
 
 // kuṭikāvihārasaṃghāvaśeṣagatā pṛcchā // 5 //
 
-#### **(Vin_2,2,6) amūlakasaṃghāvaśeṣaḥ /
+### 535\. \*\*(2,2,6) amūlakasaṃghāvaśeṣaḥ /
 
-/ pārājayikādhyācaraṇasya bhikṣor dhvastasyāpy anaṅgam atra pakṣataḥ svatvaṃ mṛṣāvādena kasyacid vijñaptau /
+/ pārājayikādhyācaraṇasya bhikṣor dhvastasyāpy anaṅgam atra pakṣataḥ svatvaṃ mṛṣāvādena kasyacid vijñaptau / // 2.535 //
 
-### Section 536
+/ cyācanacchandena / // 2.536 //
 
-/ cyācanacchandena /
+/ na taṃ mūlam antaraṃ / // 2.537 //
 
-### Section 537
+### Chapter 538
 
-/ na taṃ mūlam antaraṃ /
-
-### Section 538
-
-/ asatvaṃ pramuṣitasya akāraṇamṛṣāvāditve 'rthatatvaṃ /
+/ asatvaṃ pramuṣitasya akāraṇamṛṣāvāditve 'rthatatvaṃ / // 2.538 //
 
 // amūlakasaṃghāvaśeṣā // 6 //
 
-#### **(Vin_2,2,7) anyathābhāgīyānudhvaṃsane /
+### 539\. \*\*(2,2,7) anyathābhāgīyānudhvaṃsane /
 
-/ [13a6] vācyāntarapratiṣṭhena vākyena mṛṣā /
+/ vācyāntarapratiṣṭhena vākyena mṛṣā / // 2.539 //
 
 // anyathābhāgīyānudhvaṃsanasaṃghāvaśeṣā // 7 //
 
-#### **(Vin_2,2,8) amūlakaleśaḥ /
+### 540\. \*\*(2,2,8) amūlakaleśaḥ /
 
-/ sthūlam asevanenānudhvaṃsane /
+/ sthūlam asevanenānudhvaṃsane / // 2.540 //
 
-### Section 541
+/ anut\*grahe ca nāmnaḥ / // 2.541 //
 
-/ anut*grahe ca nāmnaḥ /
+### Chapter 542
 
-### Section 542
-
-/ tathāgatasyāntike duṣṭacittarudhirotpādane saṃghabhede ca saṃsūcane sandhāya bhāṣitam ity api duṣkṛtaṃ /
+/ tathāgatasyāntike duṣṭacittarudhirotpādane saṃghabhede ca saṃsūcane sandhāya bhāṣitam ity api duṣkṛtaṃ / // 2.542 //
 
 // amūlakaleśigapṛcchā // 8 //
 
-#### **(Vin_2,2,9) saṃghabhede /
+### 543\. \*\*(2,2,9) saṃghabhede /
 
-/ paraparṣadapakṛṣṭau sthūlam /
+/ paraparṣadapakṛṣṭau sthūlam / // 2.543 //
 
-### Section 544
+/ nivārarūpeṇāpratinisargānuṣṭhānarūpānugatiḥ / // 2.544 //
 
-/ nivārarūpeṇāpratinisargānuṣṭhānarūpānu[13b1]gatiḥ /
+/ nivāraṇavattvaṃ jñapteḥ ekakṣaṇātvaṃ vākyasya / // 2.545 //
 
-### Section 545
+/ pṛthaktvam āvṛtteḥ / // 2.546 //
 
-/ nivāraṇavattvaṃ jñapteḥ ekakṣaṇātvaṃ vākyasya /
+/ na nigamanasya / // 2.547 //
 
-### Section 546
+/ prayogatvaṃ pravṛtteḥ / // 2.548 //
 
-/ pṛthaktvam āvṛtteḥ /
+/ tasyākṛtapravāsanīyacodanasmāraṇasya / // 2.549 //
 
-### Section 547
+/ anājñapyatvam asya / // 2.550 //
 
-/ na nigamanasya /
+/ naiṣu na nājñapayeyur methakena karmaṇā ca / // 2.551 //
 
-### Section 548
+/ tadante pratinisarge / // 2.552 //
 
-/ prayogatvaṃ pravṛtteḥ /
+/ parākrāntitvasya / // 2.553 //
 
-### Section 549
+/ bhede / // 2.554 //
 
-/ tasyākṛtapravāsanīyacodanasmāraṇasya /
+### Chapter 555
 
-### Section 550
-
-/ anājñapyatvam asya /
-
-### Section 551
-
-/ naiṣu na nājñapayeyur methakena karmaṇā ca /
-
-### Section 552
-
-/ tadante pratinisarge /
-
-### Section 553
-
-/ parākrāntitvasya /
-
-### Section 554
-
-/ bhede /
-
-### Section 555
-
-/ saṃghasya /
+/ saṃghasya / // 2.555 //
 
 // saṃghabhedasaṃghāvaśeṣā // 9 //
 
-#### **(Vin_2,2,10) anuvarttane /
+### 556\. \*\*(2,2,10) anuvarttane /
 
-/ [13b2] tatsāhāyyapratipattṛtāyāḥ /
+/ tatsāhāyyapratipattṛtāyāḥ / // 2.556 //
 
 // anuvartanaṃ saṃghāvaśeṣā // 10 //
 
-#### **(Vin_2,2,11) kuladūṣaṇe /
+### 557\. \*\*(2,2,11) kuladūṣaṇe /
 
-/ svapravāsanasya kartari saṃghe mithyāśāyenaiṣāsyātra pravṛttir iti vaktṛtvasya mṛṣā /
+/ svapravāsanasya kartari saṃghe mithyāśāyenaiṣāsyātra pravṛttir iti vaktṛtvasya mṛṣā / // 2.557 //
 
 // kuladūṣaṇasaṃghāvaśeṣā // 11 //
 
-#### **(Vin_2,2,12) daurvacasye /
+### 558\. \*\*(2,2,12) daurvacasye /
 
-/ coditatve bhikṣuṇādhiśīlam avacanīyatvasyātra bhikṣubhir ātmanaḥ kṛteḥ /
+/ coditatve bhikṣuṇādhiśīlam avacanīyatvasyātra bhikṣubhir ātmanaḥ kṛteḥ / // 2.558 //
 
-// daurvacasyasaṃghāvaśeṣā // 12 //
-// saṃghāvaśeṣāḥ samāptāḥ //
+// daurvacasyasaṃghāvaśeṣā // 12 // // saṃghāvaśeṣāḥ samāptāḥ //
 
-#### 2,3 naissargikaḥ /
+### 559\. 2,3 naissargikaḥ /
 
-#### **(Vin_2,3,1) māraṇe /
+### \*\*(2,3,1) māraṇe /
 
-/ nāpūrve horātre [13b3] nasty asya sattvaṃ /
+/ nāpūrve horātre nasty asya sattvaṃ / // 2.559 //
 
-### Section 560
+/ prayogapātratvavāse / // 2.560 //
 
-/ prayogapātratvavāse /
+/ prathamāruṇādir eṣo sya / // 2.561 //
 
-### Section 561
+/ sūryodgamane karma [vṛtya]ye / // 2.562 //
 
-/ prathamāruṇādir eṣo sya /
+/ satvaṃ naisargike saṃjñānataḥ prādhānyena / // 2.563 //
 
-### Section 562
+/ apetatvam asya niryātitatve (niryācitatve) / // 2.564 //
 
-/ sūryodgamane karma [vṛtya]ye /
+/ tatvaṃ pravrajyāpekṣārthatāyāṃ niyamanasya / // 2.565 //
 
-### Section 563
+/ cīvarād vikalpanāyāñ ca / // 2.566 //
 
-/ satvaṃ naisargike saṃjñānataḥ prādhānyena /
+/ dhvaṃso trānuvṛttatvasya / // 2.567 //
 
-### Section 564
+/ bhraṃse ca prakṛte / // 2.568 //
 
-/ apetatvam asya niryātitatve (niryācitatve) /
+/ sato syānyatrāpi tadvastuni jātatvaṃ / // 2.569 //
 
-### Section 565
+/ sajāto sāptāhike / // 2.570 //
 
-/ tatvaṃ pravrajyāpekṣārthatāyāṃ niyamanasya /
+/ naisargitvasya tadāpattisattāyāṃ svīkṛte pariskāramātre / // 2.571 //
 
-### Section 566
+/ netad ūnatve khaṇḍasya / // 2.572 //
 
-/ cīvarād vikalpanāyāñ ca /
+/ sāṃghikasya ca / // 2.573 //
 
-### Section 567
+/ nistatvam atra tantram\* / // 2.574 //
 
-/ dhvaṃso trānuvṛttatvasya /
+/ nedam\* trayam āstīrṇakaṭhinasya / // 2.575 //
 
-### Section 568
+/ sadbhāve svatvasyānuvṛttasya daśarātraṃ / // 2.576 //
 
-/ bhraṃse ca prakṛte /
+/ parāhādau / // 2.577 //
 
-### Section 569
+/ vāsasi / // 2.578 //
 
-/ sato syānyatrāpi tadvastuni [13b4] jātatvaṃ /
+/ trimaṇḍalas chādiparyantapramāṇe / // 2.579 //
 
-### Section 570
+/ asambaddhe dhiṣṭhānena / // 2.580 //
 
-/ sajāto sāptāhike /
+### Chapter 581
 
-### Section 571
-
-/ naisargitvasya tadāpattisattāyāṃ svīkṛte pariskāramātre /
-
-### Section 572
-
-/ netad ūnatve khaṇḍasya /
-
-### Section 573
-
-/ sāṃghikasya ca /
-
-### Section 574
-
-/ nistatvam atra tantram* /
-
-### Section 575
-
-/ nedam* trayam āstīrṇakaṭhinasya /
-
-### Section 576
-
-/ sadbhāve svatvasyānuvṛttasya daśarātraṃ /
-
-### Section 577
-
-/ parāhādau /
-
-### Section 578
-
-/ vāsasi /
-
-### Section 579
-
-/ trimaṇḍalas chādiparyantapramāṇe /
-
-### Section 580
-
-/ asambaddhe dhiṣṭhānena /
-
-### Section 581
-
-/ [13b5] sambaddhe ca sānuvṛttau anyatrānadhiṣṭhitatadgotrāt prabhṛty anyatra /
+/ sambaddhe ca sānuvṛttau anyatrānadhiṣṭhitatadgotrāt prabhṛty anyatra / // 2.581 //
 
 // dhāraṇe naissargikaṃ // 1 //
 
-#### **(Vin_2,3,2) vipravāse /
+### 582\. \*\*(2,3,2) vipravāse /
 
-#### (ka) vibhaṃghagataḥ /
+### (ka) vibhaṃghagataḥ /
 
-/ nirdoṣo niśadanena vipravāsaḥ /
+/ nirdoṣo niśadanena vipravāsaḥ / // 2.582 //
 
-### Section 583
+/ na pramīlya pratyāstaraṇaṃ gacchen na ced anyaiva pratiprāptir iti saṃsthā / // 2.583 //
 
-/ na pramīlya pratyāstaraṇaṃ gacchen na ced anyaiva pratiprāptir iti saṃsthā /
+/ vāse devam abhipretya gato kālasampattau tatra yācitvaitat\* / // 2.584 //
 
-### Section 584
+/ asampattau caturguṇa uttarāsaṃ\*ge bahutarajāgaraṇena / // 2.585 //
 
-/ vāse devam abhipretya gato kālasampattau tatra yācitvaitat* /
+/ nānarhe saṃghāṭīnikṣipte(r) āvase varṣāṣāṭi nikṣipet\* / // 2.586 //
 
-### Section 585
+/ na vṛṣṭau / // 2.587 //
 
-/ asampattau caturguṇa uttarāsaṃ*ge bahutarajāgaraṇena /
+/ na nadyanteretatve gantavyasya / // 2.588 //
 
-### Section 586
+/ nānayor āśaṅkāyāṃ / // 2.589 //
 
-/ nānarhe saṃghāṭīnikṣipte[13b6](r) āvase varṣāṣāṭi nikṣipet* /
+/ sabhikṣukasakapāṭakatvaṃ\* sāhitam āvāsyavarṣattā devasya varṣāśaṅkitā vā jalāntaritatvaṃ gantavyasyety asyābhāvenādattasamvṛttir aṇāstīrṇakaṭhinaḥ saṃghāṭīṃ\* vinā na kvacid\* gacchet\* / // 2.590 //
 
-### Section 587
+/ anyādhiṣṭhānam utsṛjya cīvarasthānaprāptyasaṃbhave prati / / vidhiḥ / // 2.591 //
 
-/ na vṛṣṭau /
+/ dānam avipravāsasaṃvṛtteḥ saṃghāṭyā gurukatve jīrṇaṃ vādhikayoḥ / // 2.592 //
 
-### Section 588
+/ adhiṣṭhitasyālabdhasamvṛtteḥ kartṛtvaṃ / // 2.593 //
 
-/ na nadyanteretatve gantavyasya /
+/ sopavicārāt tatsthānād anyatra sthitasyāruṇodgatau / // 2.594 //
 
-### Section 589
+/ kṛtamaryāde maryādāsthānaparyantaḥ / // 2.595 //
 
-/ nānayor āśaṅkāyāṃ /
+/ naikatve parigṛhītur avāntaramaryādānāṃ bhetṛtvam / // 2.596 //
 
-### Section 590
+/ avibhaktatāyāṃ ca dhanato dṛṣṭitaś ca / // 2.597 //
 
-/ sabhikṣukasakapāṭakatvaṃ* sāhitam āvāsyavarṣattā devasya varṣāśaṅkitā vā jalāntaritatvaṃ gantavyasyety asyābhāvenādattasamvṛttir aṇāstīrṇakaṭhinaḥ saṃghāṭīṃ* vinā na kvacid* gacchet* /
+/ śākhopaśākhānām asaṃsaṃge pṛthak sthānatvaṃ sādhāraṇyamūlasya / // 2.598 //
 
-### Section 591
+/ mūlāmūlādeś ca / // 2.599 //
 
-/ anyādhiṣṭhānam utsṛjya cīvarasthānaprāptyasaṃbhave prati[14a1] / / vidhiḥ /
+/ saṃsaktaśākhāviṭapavṛkṣāṇām ekasthānatvaṃ / // 2.600 //
 
-### Section 592
+/ talaka iva tatrādhobhāgasya praveśaḥ / // 2.601 //
 
-/ dānam avipravāsasaṃvṛtteḥ saṃghāṭyā gurukatve jīrṇaṃ vādhikayoḥ /
+/ nauśakaṭayoś ca / // 2.602 //
 
-### Section 593
+/ nirmaryāde vyāpyaṅgaparyantaḥ / // 2.603 //
 
-/ adhiṣṭhitasyālabdhasamvṛtteḥ kartṛtvaṃ /
+/ upavicāravyāmas sāmantakena / // 2.604 //
 
-### Section 594
+/ kuḍyaparikṣipto grāme yāvat ṣaḍgavayuktena vaṃśaśakaṭena sphuraṇam adhvanā vā kukkuṭasyotpātya nilayane vāṭaparikṣipte jaiḍakarajāsaṃprakṛtihrīmatpuruṣapravicārabhūmyadhvanā vā / // 2.605 //
 
-/ sopavicārāt tatsthānād anyatra sthitasyāruṇodgatau /
+/ parikhāparikṣipte dvādaśapadikayā niḥśrayaṇyā cchoritasaṃkārasthūlaloṣṭādhvano vā / // 2.606 //
 
-### Section 595
+/ tatsthāne trikaraṇīyaparisarpaṇātinā mana rajobhiś ca yāvatas tadagatasya saṃbhāvanaṃ / // 2.607 //
 
-/ kṛtamaryāde maryādāsthānaparyantaḥ /
+/ nirmaryāde 'dhvanyabhinnaga(ga)ter manuṣyasyekānna(ṃ)pañcāśad vyāmāḥ / // 2.608 //
 
-### Section 596
+### Chapter 609
 
-/ naikatve parigṛhītur avāntaramaryādānāṃ bhetṛtvam /
-
-### Section 597
-
-/ avibhaktatāyāṃ ca dhanato dṛṣṭitaś ca /
-
-### Section 598
-
-/ śākhopa[14a2]śākhānām asaṃsaṃge pṛthak sthānatvaṃ sādhāraṇyamūlasya /
-
-### Section 599
-
-/ mūlāmūlādeś ca /
-
-### Section 600
-
-/ saṃsaktaśākhāviṭapavṛkṣāṇām ekasthānatvaṃ /
-
-### Section 601
-
-/ talaka iva tatrādhobhāgasya praveśaḥ /
-
-### Section 602
-
-/ nauśakaṭayoś ca /
-
-### Section 603
-
-/ nirmaryāde vyāpyaṅgaparyantaḥ /
-
-### Section 604
-
-/ upavicāravyāmas sāmantakena /
-
-### Section 605
-
-/ kuḍyaparikṣipto grāme yāvat ṣaḍgavayuktena vaṃśaśakaṭena[14a3] sphuraṇam adhvanā vā kukkuṭasyotpātya nilayane vāṭaparikṣipte jaiḍakarajāsaṃprakṛtihrīmatpuruṣapravicārabhūmyadhvanā vā /
-
-### Section 606
-
-/ parikhāparikṣipte dvādaśapadikayā niḥśrayaṇyā cchoritasaṃkārasthūlaloṣṭādhvano vā /
-
-### Section 607
-
-/ tatsthāne trikaraṇīyaparisarpaṇātinā mana rajobhiś ca yāvatas tadagatasya saṃbhāvanaṃ /
-
-### Section 608
-
-/ nirmaryāde 'dhvanyabhinnaga[14a4](ga)ter manuṣyasyekānna(ṃ)pañcāśad vyāmāḥ /
-
-### Section 609
-
-/ na sīmāntaraṃ pṛthaktvaṃ krośāntān madhyataḥ parasya /
+/ na sīmāntaraṃ pṛthaktvaṃ krośāntān madhyataḥ parasya / // 2.609 //
 
 // vipravāsanaissargike vibhaṅgaḥ //
 
-#### (ka) kṣudrakagataḥ(?)
+### 610\. (ka) kṣudrakagataḥ(?)
 
-/ na pāpakhaṇḍatopagatāv adhiṣṭhanasya /
+/ na pāpakhaṇḍatopagatāv adhiṣṭhanasya / // 2.610 //
 
-### Section 611
+/ nārūḍhinaisargike / // 2.611 //
 
-/ nārūḍhinaisargike /
+/ sāṃghike ca / // 2.612 //
 
-### Section 612
+/ bhavaty ato vipravāsaḥ / // 2.613 //
 
-/ sāṃghike ca /
+/ nānyādhiṣṭhānād anyasthānatvahāniḥ / // 2.614 //
 
-### Section 613
+/ nānyedaṃ dharmakayoḥ dṛṣṭitaś cedanākṣepaḥ / // 2.615 //
 
-/ bhavaty ato vipravāsaḥ /
+/ na sādhāraṇair dvārakoṣṭhakasya / // 2.616 //
 
-### Section 614
+/ na dhanata iti pitṛputrayoḥ / // 2.617 //
 
-/ nānyādhiṣṭhānād anyasthānatvahāniḥ /
+/ vivarjitāpy etat\* / // 2.618 //
 
-### Section 615
+/ sabhojanatve ca / // 2.619 //
 
-/ nānyedaṃ dharmakayoḥ dṛṣṭitaś cedanākṣepaḥ /
+### Chapter 620
 
-### Section 616
-
-/ [14a5] na sādhāraṇair dvārakoṣṭhakasya /
-
-### Section 617
-
-/ na dhanata iti pitṛputrayoḥ /
-
-### Section 618
-
-/ vivarjitāpy etat* /
-
-### Section 619
-
-/ sabhojanatve ca /
-
-### Section 620
-
-/ nopavicāratvaṃ grāme syābhavato vihārasya /
+/ nopavicāratvaṃ grāme syābhavato vihārasya / // 2.620 //
 
 // vipravāsanaissargikaṃ // 2 //
 
-#### **(Vin_2,3,3) māsike /
+### 621\. \*\*(2,3,3) māsike /
 
-#### (ka) vibhaṃgagataḥ /
+### (ka) vibhaṃgagataḥ /
 
-/ pūrṇavadasatyāṃ pūrakapratyāsāṃ māṃ nyūnaṃ māṃ samasāmantakāt* /
+/ pūrṇavadasatyāṃ pūrakapratyāsāṃ māṃ nyūnaṃ māṃ samasāmantakāt\* / // 2.621 //
 
-### Section 622
+/ satve cādhiṣṭhānikasya / // 2.622 //
 
-/ satve cādhiṣṭhānikasya /
+/ anyatrāsya triṃśadrāhrātikrāntau / // 2.623 //
 
-### Section 623
+/ apūrakatvam vijatiyasya varṇāditaḥ / // 2.624 //
 
-/ anyatrāsya triṃśadrāhrātikrāntau /
+/ sarvavarṇatvaṃ śauklye / // 2.625 //
 
-### Section 624
+/ tadgaṇāhādau ethitatvaṃ saṃpattau tasya / // 2.626 //
 
-/ a[14a6]pūrakatvam vijatiyasya varṇāditaḥ /
+/ puṭadvayam ahatāt saṃghāṭīparyantaḥ / // 2.627 //
 
-### Section 625
+/ niṣadanasya ca / // 2.628 //
 
-/ sarvavarṇatvaṃ śauklye /
+/ eka uttarāsaṃgāntarvāsanau / // 2.629 //
 
-### Section 626
+/ dviguṇam ṛtuhatāt\* / // 2.630 //
 
-/ tadgaṇāhādau ethitatvaṃ saṃpattau tasya /
+/ aniyama pāṃsumayeṣu / // 2.631 //
 
-### Section 627
+/ dadyāllūhatve parittatāyāṃ vādhikāni yāvadartham\* / // 2.632 //
 
-/ puṭadvayam ahatāt saṃghāṭīparyantaḥ /
+/ adeyatvam adhikasya / // 2.633 //
 
-### Section 628
+/ naisargikakṛtvañ ca / // 2.634 //
 
-/ niṣadanasya ca /
+/ na nyāyyam utpāṭayed atraiva parikarma kṛtvāropayiṣya ity anusampādya cittaṃ / // 2.635 //
 
-### Section 629
+/ yathātathotpāṭitasya prāksamāyogān naissargikakṛtvam / // 2.636 //
 
-/ eka uttarāsaṃgāntarvāsanau /
+/ khaṇḍasaṃghāṭyāṃ nava prabhṛtyāṃ pañcāviṃ\*śater yug\*mavarjaṃ / // 2.637 //
 
-### Section 630
+/ ataḥ paraṃ kanthā / // 2.638 //
 
-/ dviguṇam ṛtuhatāt* /
+/ prathama eṣāṃ trikaiḥ dvitṛtīyamaṇḍalakatvaṃ / // 2.639 //
 
-### Section 631
+/ ardhacaturthamaṇḍalakaṃ dvitīye / // 2.640 //
 
-/ aniyama pāṃsumayeṣu /
+/ tṛtīye rdhapañcamamaṇḍalakatvaṃ / // 2.641 //
 
-### Section 632
+/ tripañcakāni svahastaiḥ jyeṣṭhānyādhiṣṭhānikāni / // 2.642 //
 
-/ dadyāllūhatve parittatāyāṃ vādhikāni yā[14b1]vadartham* /
+/ kaniṣṭhāny ubhayato rdhahastam utsṛjya / // 2.643 //
 
-### Section 633
+/ antaraṃ madhyānāṃ pramāṇaṃ / // 2.644 //
 
-/ adeyatvam adhikasya /
+/ antarvāsaso dvipañcakam api dvicatuṣkañ ca / // 2.645 //
 
-### Section 634
+/ ātrimaṇḍalacchāditatvato pi / // 2.646 //
 
-/ naisargikakṛtvañ ca /
+/ kāyasaptāṃśadvayaṃ haste rthaḥ / // 2.647 //
 
-### Section 635
+### Chapter 648
 
-/ na nyāyyam utpāṭayed atraiva parikarma kṛtvāropayiṣya ity anusampādya cittaṃ /
+/ akārayati kusūlakakaraṇam\* / // 2.648 //
 
-### Section 636
+// mā[ṃ]sikanaisargikavibhaṅgaḥ //
 
-/ yathātathotpāṭitasya prāksamāyogān naissargikakṛtvam /
+### 649\. (kha) pṛcchāgataḥ /
 
-### Section 637
+/ duṣkṛtakṛttvaṃ nyūnavad antare / // 2.649 //
 
-/ khaṇḍasaṃghāṭyāṃ nava prabhṛtyāṃ pañcāviṃ*śater yug*mavarjaṃ /
+/ apratyāśatvam acchādane rdhamaṇḍalasya / // 2.650 //
 
-### Section 638
+/ akalpike ca / // 2.651 //
 
-/ ataḥ paraṃ kanthā /
+### Chapter 652
 
-### Section 639
+/ niradhiṣṭhanānāñ ca mukhapocapariśrāvapratyāstaraṇacilimilikādīnāṃ pariskāracīvarāṇāṃ / // 2.652 //
 
-/ prathama eṣāṃ trikaiḥ dvitṛtīyamaṇḍalakatvaṃ /
+// māsikapṛcchā // // māsikanaiḥsargikaṃ // 3 //
 
-### Section 640
+### 653\. \*\*(2,3,4) dhāvane /
 
-/ ardhaca[14b2]turthamaṇḍalakaṃ dvitīye /
+### (ka) vibhaṃgagataḥ /
 
-### Section 641
+/ pratigupter antarātyāsthānaṃ / // 2.653 //
 
-/ tṛtīye rdhapañcamamaṇḍalakatvaṃ /
+/ anupekṣaṇam atra bhikṣuṇībhiḥ / // 2.654 //
 
-### Section 642
+/ piṇḍakasyāsmai dānaṃ / // 2.655 //
 
-/ tripañcakāni svahastaiḥ jyeṣṭhānyādhiṣṭhānikāni /
+/ jñātir āsaptamābhyāṃ pitṛbhyām anyatareṇāpy ekapūrvajaḥ / // 2.656 //
 
-### Section 643
+/ saṃjñānasya kartatvaṃ prādhānyena / / vṛṃde tat / // 2.657 //
 
-/ kaniṣṭhāny ubhayato rdhahastam utsṛjya /
+/ bhikṣuṇītvatadajñātitvayoḥ / // 2.658 //
 
-### Section 644
+/ uttarasmiṃ\*ś ca / // 2.659 //
 
-/ antaraṃ madhyānāṃ pramāṇaṃ /
+/ adhiṣṭhitasvapurāṇadhāvanārhacīvaraniṣadanānāṃ kasya nirdhāvanarañjanākoṭaneṣu vijñaptyā / // 2.660 //
 
-### Section 645
+/ pradeśasyāpi kṛtau karmaṇaḥ kṛtatvaṃ / // 2.661 //
 
-/ antarvāsaso dvipañcakam api dvicatuṣkañ ca /
+/ kṛtatve kāritatvaṃ / // 2.662 //
 
-### Section 646
+/ āphalaparyantād ekatvaṃ / // 2.663 //
 
-/ ātrimaṇḍalacchāditatvato pi /
+/ parvabhūtatve phalānām aikyam / // 2.664 //
 
-### Section 647
+/ saṃjñānapradhānatāyāṃ yathārthe maulaṃ\* // 2.665 //
 
-/ kāyasaptāṃśadvayaṃ haste rthaḥ /
+upamūlatvam ayathārthatve saṃjñānavadvimatiḥ / // 2.666 //
 
-### Section 648
+/ sāṃghikaṃ kriyākāram anurakṣet\* / // 2.667 //
 
-/ akārayati kusūlakakaraṇam* /
+/ anissaraṇam atrāgantukatvaṃ sadasatvarūpanirjñānārtham asya tena praśnaḥ / // 2.668 //
 
-// [14b3] mā[ṃ]sikanaisargikavibhaṅgaḥ //
+/ anati..mayya / // 2.669 //
 
-#### (kha) pṛcchāgataḥ /
+/ na buddhoktaḥ sāṃghikād vicālaḥ / // 2.670 //
 
-/ duṣkṛtakṛttvaṃ nyūnavad antare /
+/ gṛhṇīyān niḥsṛ / / jyamānam atirekaṃ pātracīva<\<ra>>śikyasaritakāyabandhanaṃ saṃgha upanikṣepāya / // 2.671 //
 
-### Section 650
+### Chapter 672
 
-/ apratyāśatvam acchādane rdhamaṇḍalasya /
-
-### Section 651
-
-/ akalpike ca /
-
-### Section 652
-
-/ niradhiṣṭhanānāñ ca mukhapocapariśrāvapratyāstaraṇacilimilikādīnāṃ pariskāracīvarāṇāṃ /
-
-// māsikapṛcchā //
-// māsikanaiḥsargikaṃ // 3 //
-
-#### **(Vin_2,3,4) dhāvane /
-
-#### (ka) vibhaṃgagataḥ /
-
-/ pratigupter antarātyāsthānaṃ /
-
-### Section 654
-
-/ anupekṣaṇam atra bhikṣuṇībhiḥ /
-
-### Section 655
-
-/ [14b4] piṇḍakasyāsmai dānaṃ /
-
-### Section 656
-
-/ jñātir āsaptamābhyāṃ pitṛbhyām anyatareṇāpy ekapūrvajaḥ /
-
-### Section 657
-
-/ saṃjñānasya kartatvaṃ prādhānyena / / vṛṃde tat /
-
-### Section 658
-
-/ bhikṣuṇītvatadajñātitvayoḥ /
-
-### Section 659
-
-/ uttarasmiṃ*ś ca /
-
-### Section 660
-
-/ adhiṣṭhitasvapurāṇadhāvanārhacīvaraniṣadanānāṃ kasya nirdhāvanarañjanākoṭaneṣu vijñaptyā /
-
-### Section 661
-
-/ pradeśasyāpi kṛtau karmaṇaḥ kṛtatvaṃ /
-
-### Section 662
-
-/ kṛtatve kāritatvaṃ /
-
-### Section 663
-
-/ ā[14b5]phalaparyantād ekatvaṃ /
-
-### Section 664
-
-/ parvabhūtatve phalānām aikyam /
-
-### Section 665
-
-/ saṃjñānapradhānatāyāṃ yathārthe maulaṃ*
-
-### Section 666
-
-upamūlatvam ayathārthatve saṃjñānavadvimatiḥ /
-
-### Section 667
-
-/ sāṃghikaṃ kriyākāram anurakṣet* /
-
-### Section 668
-
-/ anissaraṇam atrāgantukatvaṃ sadasatvarūpanirjñānārtham asya tena praśnaḥ /
-
-### Section 669
-
-/ anati..mayya /
-
-### Section 670
-
-/ na buddhoktaḥ sāṃghikād vicālaḥ /
-
-### Section 671
-
-/ gṛhṇīyān niḥsṛ[15a1] / / jyamānam atirekaṃ pātracīva<<ra>>śikyasaritakāyabandhanaṃ saṃgha upanikṣepāya /
-
-### Section 672
-
-/ tathopanikṣepa tasya yatheṣṭaṃ tadvikalair ādānaṃ /
+/ tathopanikṣepa tasya yatheṣṭaṃ tadvikalair ādānaṃ / // 2.672 //
 
 // dhāvananaiḥsargike vibhaṅgaḥ //
 
-#### (kha) pṛcchāgatam /
+### 673\. (kha) pṛcchāgatam /
 
-/ noccāraprasrāvasyandanikākardamādināsitadhāvane sty apahrāsaḥ /
+/ noccāraprasrāvasyandanikākardamādināsitadhāvane sty apahrāsaḥ / // 2.673 //
 
-### Section 674
+### Chapter 674
 
-/ duḥkṛtaṃ ciliminikāgṛhacoḍaupadhānakavikalpitaniḥsṛṣṭasāṃghikānāṃ /
+/ duḥkṛtaṃ ciliminikāgṛhacoḍaupadhānakavikalpitaniḥsṛṣṭasāṃghikānāṃ / // 2.674 //
 
-// dhāvananaiḥsargika[15a2]pṛcchā /
+// dhāvananaiḥsargikapṛcchā /  
 // dhāvananaissargikaḥ // 4 //
 
-#### **(Vin_2,3,5) pratigrahe /
+### 675\. \*\*(2,3,5) pratigrahe /
 
-#### (ka) vibhaṃgagataḥ /
+### (ka) vibhaṃgagataḥ /
 
-/ pratigṛhṇīyād bhikṣuṇī mahārhaṃ vāsaḥ parivarhaṇāya kuryād bhikṣuṇyā sārddhaṃ parivarttaṃ /
+/ pratigṛhṇīyād bhikṣuṇī mahārhaṃ vāsaḥ parivarhaṇāya kuryād bhikṣuṇyā sārddhaṃ parivarttaṃ / // 2.675 //
 
-### Section 676
+/ tulyena tattuṣṭikritā vā // 2.676 //
 
-/ tulyena tattuṣṭikritā vā
+### 677\. // pratigrahe /
 
-#### // pratigrahe /
+/ vijñaptyā cīvarasya / // 2.677 //
 
-/ vijñaptyā cīvarasya /
+/ anāpattiḥ paṭakapradāne saṃghāya saubhāṣanikasya / // 2.678 //
 
-### Section 678
+/ upasaṃpādyamānam uṣitayoḥ / // 2.679 //
 
-/ anāpattiḥ paṭakapradāne saṃghāya saubhāṣanikasya /
+### Chapter 680
 
-### Section 679
-
-/ upasaṃpādyamānam uṣitayoḥ /
-
-### Section 680
-
-/ cittaśraddham udbhāvya purataḥ sthāpayitva nira[15a3]pekṣaṇaṃ prakramaṇe
+/ cittaśraddham udbhāvya purataḥ sthāpayitva nirapekṣaṇaṃ prakramaṇe // 2.680 //
 
 // pratigrahenaissargikevibhaṅgaḥ //
 
-#### (kha) pṛcchāgataḥ /
+### 682\. (kha) pṛcchāgataḥ /
 
-/ hastibhūtatvaṃ labdhadā /
+/ hastibhūtatvaṃ labdhadā / // 2.682 //
 
-### Section 683
+/ darśanopavicāragatatāsyādiḥ prayogatvam asannihitapratiṣṭheḥ / // 2.683 //
 
-/ darśanopavicāragatatāsyādiḥ prayogatvam asannihitapratiṣṭheḥ /
+/ vaiśadyamayātrāvasatvaṃ ca paṭapradānādau tantraṃ / // 2.684 //
 
-### Section 684
+### Chapter 685
 
-/ vaiśadyamayātrāvasatvaṃ ca paṭapradānādau tantraṃ /
+/ anāpattis tāvat kālikacittena vismṛtya mūlyādāne // 2.685 //
 
-### Section 685
-
-/ anāpattis tāvat kālikacittena vismṛtya mūlyādāne
-
-// pratigrahanaissargikapṛcchā /
+// pratigrahanaissargikapṛcchā /  
 // pratigrahanaiḥsargikaḥ // 5 //
 
-#### **(Vin_2,3,6) yācñānaissargikaḥ /
+### 686\. \*\*(2,3,6) yācñānaissargikaḥ /
 
-/ manuṣagati[15a4]gato gṛhībhūtaḥ prāṇyajñātir āpattikṛt /
+/ manuṣagatigato gṛhībhūtaḥ prāṇyajñātir āpattikṛt / // 2.686 //
 
-### Section 687
+/ uttarasmiṃś ca traye / // 2.687 //
 
-/ uttarasmiṃś ca traye /
+/ anācchinnanaṣṭadagdhahṛto rḍhacīvarasya / // 2.688 //
 
-### Section 688
+/ vijñāne duṣkṛtasya / // 2.689 //
 
-/ anācchinnanaṣṭadagdhahṛto rḍhacīvarasya /
+/ maulasya labdhau cīvarasya / // 2.690 //
 
-### Section 689
+/ anūnasya / // 2.691 //
 
-/ vijñāne duṣkṛtasya /
+/ yadvidhasyārghavarṇasamato vijñaptiḥ / // 2.692 //
 
-### Section 690
+/ anāpattir anyasya / // 2.693 //
 
-/ maulasya labdhau cīvarasya /
+/ na tukadaśikayoś ca vijñapane / // 2.694 //
 
-### Section 691
+/ nyūnatvamautostānasya ca / // 2.695 //
 
-/ anūnasya /
+### Chapter 696
 
-### Section 692
+/ tadvat tatprakṛtiḥ / // 2.696 //
 
-/ yadvidhasyārghavarṇasamato vijñaptiḥ /
+// yājñānaissargikaḥ // 6 //
 
-### Section 693
+### 697\. \*\*(2,3,7) vijñāpanārhaḥ /
 
-/ anāpattir anyasya /
+/ sarvasyābhāve dhiṣṭheyasya vijñapanārhatvaṃ / // 2.697 //
 
-### Section 694
+/ asyāpatyatā / // 2.698 //
 
-/ na tukadaśikayoś ca vijñapane /
+/ paraṃ gṛhiṇo dvādaśahastakaḥ paḍakottaram antaraṃ saptadvikaṣāṭakaḥ / // 2.699 //
 
-### Section 695
+/ bhikṣoḥ jyeṣṭhe yathoktapuṭe saṃghāṭīnivasane / // 2.700 //
 
-/ nyūnatvamautostānasya ca /
+/ yugmasya vijñapyatvaṃ / // 2.701 //
 
-### Section 696
+[15'a1]/ anyatarasya / // 2.702 //
 
-/ tadvat tatprakṛtiḥ /
+/ atiriktasyātaḥ pramāṇād avijñapyatvaṃ / // 2.703 //
 
-// yā[15a5]jñānaissargikaḥ // 6 //
+/ pūrvakasya ca pūrvalabdhau uttaralabdhāv adhikasya deyatvaṃ / // 2.704 //
 
-#### **(Vin_2,3,7) vijñāpanārhaḥ /
+/ uttaralābha [15'a2]atikasya deyatvaṃ / // 2.705 //
 
-/ sarvasyābhāve dhiṣṭheyasya vijñapanārhatvaṃ /
+/ vijñaptāv avijñaptasya dukkṛtaṃ / // 2.706 //
 
-### Section 698
+[15a5r]/ vijñaptāv avijñapyasya duṣkṛtaṃ / // 2.707 //
 
-/ asyāpatyatā /
+/ labdhau mūlaṃ / // 2.708 //
 
-### Section 699
+### Chapter 709
 
-/ paraṃ gṛhiṇo dvādaśahastakaḥ paḍakottaram antaraṃ saptadvikaṣāṭakaḥ /
+/ adāne ca deyasya / // 2.709 //
 
-### Section 700
+// vijñapanārhanaissargikaṃ // 7 //
 
-/ bhikṣoḥ jyeṣṭhe yathoktapuṭe saṃghāṭīnivasane /
+### 710\. \*\*(2,3,8) saṃjakalpitaḥ /
 
-### Section 701
+/ saṃkalpitam apravāritasya jñātaṃ tulyam asaṃkalpitena / // 2.710 //
 
-/ yugmasya vijñapyatvaṃ /
+### Chapter 711
 
-### Section 702
-
-[15'a1]/ anyatarasya /
-
-### Section 703
-
-/ atiriktasyātaḥ pramāṇād avijñapyatvaṃ /
-
-### Section 704
-
-/ pūrvakasya ca pūrvalabdhau uttaralabdhāv adhikasya deyatvaṃ /
-
-### Section 705
-
-/ uttaralābha [15'a2]atikasya deyatvaṃ /
-
-### Section 706
-
-/ vijñaptāv avijñaptasya dukkṛtaṃ /
-
-### Section 707
-
-[15a5r]/ vijñaptāv avijñapyasya duṣkṛtaṃ /
-
-### Section 708
-
-/ labdhau mūlaṃ /
-
-### Section 709
-
-/ adāne ca deyasya /
-
-// vijñapanā[15b1]rhanaissargikaṃ // 7 //
-
-#### **(Vin_2,3,8) saṃjakalpitaḥ /
-
-/ saṃkalpitam apravāritasya jñātaṃ tulyam asaṃkalpitena /
-
-### Section 711
-
-/ tad evānyat /
+/ tad evānyat / // 2.711 //
 
 // saṃkalpitamārgaṇanaissargikaḥ // 8 //
 
-#### **(Vin_2,3,9) pratyekaḥ /
+### 712\. \*\*(2,3,9) pratyekaḥ /
 
-/ vaiśadyapi dātuḥ /
+/ vaiśadyapi dātuḥ / // 2.712 //
 
-### Section 713
+### Chapter 713
 
-/ ekatvaṃ labdheḥ prayogaikye /
+/ ekatvaṃ labdheḥ prayogaikye / // 2.713 //
 
 // pratyekanaissargikaḥ // 9 //
 
-#### **(Vin_2,3,10) preṣitaḥ /
+### 714\. \*\*(2,3,10) preṣitaḥ /
 
-/ preṣitam akalpikaṃ cīvaramūlyaṃ pratikṣipya paripraṣṇapūrvakam upadiṣṭaṃ vaiyāpṛtyakaram ādiṣṭaṃ dūtenokto vṛttā[15b2]ntātvākhyānapūrvakañ codayeta /
+/ preṣitam akalpikaṃ cīvaramūlyaṃ pratikṣipya paripraṣṇapūrvakam upadiṣṭaṃ vaiyāpṛtyakaram ādiṣṭaṃ dūtenokto vṛttāntātvākhyānapūrvakañ codayeta / // 2.714 //
 
-### Section 715
+/ nāśaktavattāyāṃ saṃpradhāreṇe coditatvaṃ / // 2.715 //
 
-/ nāśaktavattāyāṃ saṃpradhāreṇe coditatvaṃ /
+/ asampattau dvitīyam api / // 2.716 //
 
-### Section 716
+/ tritīyañ ca / // 2.717 //
 
-/ asampattau dvitīyam api /
+/ tata ātṛtīyam uddeśe tiṣṭhet\* / // 2.718 //
 
-### Section 717
+/ asampattau dātāraṃ śrāvayet\* / // 2.719 //
 
-/ tritīyañ ca /
+/ vṛttāyām evaṃ pratiniḥśriṣṭau prayacchata uktapratiniḥsargād abhyupetadātṛcittagrahaṇānuṣṭhānāt pratigṛhṇīyāt\* / // 2.720 //
 
-### Section 718
+/ paraṃcodanena sthāne 'bhyupete vā / // 2.722 //
 
-/ tata ātṛtīyam uddeśe tiṣṭhet* /
+/ gṛhītau / // 2.723 //
 
-### Section 719
+/ manuṣyadvetrayasya gṛhītve ca / // 2.724 //
 
-/ asampattau dātāraṃ śrāvayet* /
+/ anuktau duṣkṛtaṃ / // 2.725 //
 
-### Section 720
+/ apratikṣepe / // 2.726 //
 
-/ vṛttāyām evaṃ pratiniḥśriṣṭau prayacchata uktapratiniḥsargād abhyupetadātṛcittagrahaṇānuṣṭhānāt pratigṛhṇīyāt* /
+/ apṛṣṭopadeśe ca / // 2.727 //
 
-### Section 722
+### Chapter 728
 
-/ paraṃcoda[15b3]nena sthāne 'bhyupete vā /
-
-### Section 723
-
-/ gṛhītau /
-
-### Section 724
-
-/ manuṣyadvetrayasya gṛhītve ca /
-
-### Section 725
-
-/ anuktau duṣkṛtaṃ /
-
-### Section 726
-
-/ apratikṣepe /
-
-### Section 727
-
-/ apṛṣṭopadeśe ca /
-
-### Section 728
-
-/ nairāśye cāśrāvaṇe /
+/ nairāśye cāśrāvaṇe / // 2.728 //
 
 // preṣitanaiḥsargikaḥ // 10 //
 
-#### **(Vin_2,3,11) kauśeyaḥ /
+### 729\. \*\*(2,3,11) kauśeyaḥ /
 
-#### (ka) vibhaṃgagataḥ /
+### (ka) vibhaṃgagataḥ /
 
-/ dhārayeta saṃstaraṃ /
+/ dhārayeta saṃstaraṃ / // 2.729 //
 
-### Section 730
+/ kṛtikāraṇayoḥ / // 2.730 //
 
-/ kṛtikāraṇayoḥ /
+/ kośeyasya / // 2.731 //
 
-### Section 731
+/ saṃstīrṇatādi saṃstare / // 2.732 //
 
-/ kośeyasya /
+/ kṛtiniṣṭhānasya / // 2.733 //
 
-### Section 732
+### Chapter 734
 
-/ saṃstīrṇatādi saṃstare /
-
-### Section 733
-
-/ kṛtiniṣṭhānasya /
-
-### Section 734
-
-/ anāpattiḥ kṛ[15b4]talābhe bhogābhisaṃskaraṇeṣu /
+/ anāpattiḥ kṛtalābhe bhogābhisaṃskaraṇeṣu / // 2.734 //
 
 // kośeyanaiḥsargike vibhargaḥ //
 
-#### (kha) pṛcchāgataḥ /
+### 735\. (kha) pṛcchāgataḥ /
 
-/ nyūnatvaṃ nyūnamiśratve /
+/ nyūnatvaṃ nyūnamiśratve / // 2.735 //
 
-### Section 736
+### Chapter 736
 
-/ vinaṣṭatāyāñ ca dravyasya /
+/ vinaṣṭatāyāñ ca dravyasya / // 2.736 //
 
 // kośeyanaiḥsargike pṛcchā // 11 //
 
-#### **(Vin_2,3,12) śuddhakāle /
+### 737\. \*\*(2,3,12) śuddhakāle /
 
-/ śuddhakālakaiḍakaromnām* /
+/ śuddhakālakaiḍakaromnām\* / // 2.737 //
 
-### Section 738
+/ jātyā / // 2.738 //
 
-/ jātyā /
+### Chapter 739
 
-### Section 739
-
-/ tatvaṃ nīlakarnamakakaṃcaśakānāṃ /
+/ tatvaṃ nīlakarnamakakaṃcaśakānāṃ / // 2.739 //
 
 // śuddhakālanaiḥsargikaḥ // 12 //
 
-#### **(Vin_2,3,13) dvibhāgaḥ /
+### 740\. \*\*(2,3,13) dvibhāgaḥ /
 
-/ atiriktatve 'rddhasya teṣāṃ /
+/ atiriktatve 'rddhasya teṣāṃ / // 2.740 //
 
-### Section 741
+/ samāṃśatvam itaratrāvadātagocarakānāṃ / // 2.741 //
 
-/ samāṃśa[15b5]tvam itaratrāvadātagocarakānāṃ /
+/ pārśvapṛṣṭhagrīvajaṃ pūrvaṃ / // 2.742 //
 
-### Section 742
+### Chapter 743
 
-/ pārśvapṛṣṭhagrīvajaṃ pūrvaṃ /
-
-### Section 743
-
-/ śirapādodarajam uttaraṃ /
+/ śirapādodarajam uttaraṃ / // 2.743 //
 
 // dvibhāganaiḥsargikaḥ // 13 //
 
-#### **(Vin_2,3,14) ṣaḍvarṣaḥ /
+### 744\. \*\*(2,3,14) ṣaḍvarṣaḥ /
 
-/ dairghyavitastārayor atimātratve chedanaṃ /
+/ dairghyavitastārayor atimātratve chedanaṃ / // 2.744 //
 
-### Section 745
+/ vardhanaṃ hrasvasvāsaṃvṛtatvayoḥ / // 2.745 //
 
-/ vardhanaṃ hrasvasvāsaṃvṛtatvayoḥ /
+/ chede saṃbandhanaṃ / // 2.746 //
 
-### Section 746
+/ prativāyo bhede daurbalyayoḥ / // 2.747 //
 
-/ chede saṃbandhanaṃ /
+/ duṣpratisaṃskaratve dānaṃ / // 2.748 //
 
-### Section 747
+/ alabdhasamvṛtteḥ saty anyatra svakām atyakte vāna<\<ti>>krānte / // 2.749 //
 
-/ prativāyo bhede daurbalyayoḥ /
+/ / / ṣaḍvarṣasaṃgatau kṛtatāyāṃ saṃstarasya / // 2.750 //
 
-### Section 748
+/ satvavad ārambhe viprakṛ<\<t>>tvaṃ / // 2.751 //
 
-/ duṣpratisaṃskaratve dānaṃ /
+/ nāntagatau prayogasyānāpattikṛtvaṃ / // 2.752 //
 
-### Section 749
+### Chapter 753
 
-/ alabdhasamvṛtteḥ saty anyatra svakām atyakte vāna<<ti>>krānte /
-
-### Section 750
-
-/ [16a1] / / ṣaḍvarṣasaṃgatau kṛtatāyāṃ saṃstarasya /
-
-### Section 751
-
-/ satvavad ārambhe viprakṛ<<t>>tvaṃ /
-
-### Section 752
-
-/ nāntagatau prayogasyānāpattikṛtvaṃ /
-
-### Section 753
-
-/ pṛthaktvaṃ pravrajāntarasya /
+/ pṛthaktvaṃ pravrajāntarasya / // 2.753 //
 
 // ṣaḍvarṣanaiḥsargikaḥ // 14 //
 
-#### **(Vin_2,3,15) vitāstiḥ /
+### 754\. \*\*(2,3,15) vitāstiḥ /
 
-/ adattapurāṇaniṣadanasugatavitas tair navaniṣadanasya paribhoge /
+/ adattapurāṇaniṣadanasugatavitas tair navaniṣadanasya paribhoge / // 2.754 //
 
-### Section 755
+/ saccetat / // 2.755 //
 
-/ saccetat /
+/ etāvatāpi / // 2.756 //
 
-### Section 756
+/ śakyapratisaṃskāreṇāpi / // 2.757 //
 
-/ etāvatāpi /
+### Chapter 758
 
-### Section 757
-
-/ śakyapratisaṃskāreṇāpi /
-
-### Section 758
-
-/ saṃdarbhasamudā[16a2]gamena vā /
+/ saṃdarbhasamudāgamena vā / // 2.758 //
 
 // vitastinaiḥsargikaḥ // 15 //
 
-#### **(Vin_2,3,16) ūrṇiḍhiḥ /
+### 759\. \*\*(2,3,16) ūrṇiḍhiḥ /
 
-/ sati voḍharyasati ca yojanatrayādūrdhamaiḍakorṇodvahane /
+/ sati voḍharyasati ca yojanatrayādūrdhamaiḍakorṇodvahane / // 2.759 //
 
-### Section 760
+/ krośo dhvani gater ātmā / // 2.760 //
 
-/ krośo dhvani gater ātmā /
+/ prayogasyārddhaṃ duṣkṛtam ṛddher anyena nabhasā haraṇe nirmite ca / // 2.761 //
 
-### Section 761
+/ nirdoṣaṃ kholāpūlālepyakāyaṣkuñcakaloṭhakamurucikāvyarthaṃ tanmātrāṇāṃ / // 2.762 //
 
-/ prayogasyārddhaṃ duṣkṛtam ṛddher anyena nabhasā haraṇe nirmite ca /
+/ paramāṇvaṇvablohaśaśavigovātāyanacchidrarajolikṣayūgayavāṅgulīnāṃ ṣaṭ\* pūrvam uttaraṃ / // 2.763 //
 
-### Section 762
+/ ṣaṭ caturaṅgulo hasto rdhacaturtha<<ḥ>> hastakaḥ puruṣaś ca caturhastakaṃ dhanus tat śatapañcakaṃ krośaḥ / // 2.764 //
 
-/ nirdoṣaṃ kholāpūlālepyakāyaṣkuñcakaloṭhakamurucikāvyarthaṃ tanmātrāṇāṃ /
+/ tadantādi caraṇyasya na kāyabhāraṃ vaheta / // 2.765 //
 
-### Section 763
+/ na pārśvapṛṣṭakaṭiśirobhiḥ / // 2.766 //
 
-/ paramāṇvaṇvablohaśaśavigovātāyanacchidrarajolikṣayūgayavā[16a3]ṅgulīnāṃ ṣaṭ* pūrvam uttaraṃ /
+/ anāśaṅkyam asminnasādharaṇatvaṃ / // 2.767 //
 
-### Section 764
+### Chapter 768
 
-/ ṣaṭ caturaṅgulo hasto rdhacaturtha<<ḥ>> hastakaḥ puruṣaś ca caturhastakaṃ dhanus tat śatapañcakaṃ krośaḥ /
-
-### Section 765
-
-/ tadantādi caraṇyasya na kāyabhāraṃ vaheta /
-
-### Section 766
-
-/ na pārśvapṛṣṭakaṭiśirobhiḥ /
-
-### Section 767
-
-/ anāśaṅkyam asminnasādharaṇatvaṃ /
-
-### Section 768
-
-/ nārddhabhāgādūrdham utpāṭayet* /
+/ nārddhabhāgādūrdham utpāṭayet\* / // 2.768 //
 
 // ūrṇoḍhinaiḥsargikaḥ // 16
 
-#### **(Vin_2,3,17) ūrṇaparikarma /
+### 769\. \*\*(2,3,17) ūrṇaparikarma /
 
-/ purāṇācīvara[16a4]sya sthāne eḍakaromāṇi /
+/ purāṇācīvarasya sthāne eḍakaromāṇi / // 2.769 //
 
-### Section 770
+### Chapter 770
 
-/ vicaṭanam ākoṭanasya /
+/ vicaṭanam ākoṭanasya / // 2.770 //
 
 // ūrṇaparikarmanaiḥsargikaḥ // 17 //
 
-#### **(Vin_2,3,18) jātarūparajate /
+### 771\. \*\*(2,3,18) jātarūparajate /
 
-/ svīkṛte ratnasya /
+/ svīkṛte ratnasya / // 2.771 //
 
-### Section 772
+/ gamyatāyāṃ tatpūriḥ / // 2.772 //
 
-/ gamyatāyāṃ tatpūriḥ /
+/ svasya cākṛtakalpasya / // 2.773 //
 
-### Section 773
+/ spṛṣṭo sparśena ca / // 2.774 //
 
-/ svasya cākṛtakalpasya /
+/ yathākathañcita / // 2.775 //
 
-### Section 774
+/ pātrikatāmrasya duṣkṛtāṃ / a // 2.776 //
 
-/ spṛṣṭo sparśena ca /
+/ anāpattir anyasya / // 2.777 //
 
-### Section 775
+/ trapusajjaśīsalohānāṃ śrāmaṇerayoś ca / // 2.778 //
 
-/ yathākathañcita /
+/ dānapateḥ svāmitvādhimokṣo vaiyyapṛtyakarasya svāmitvādhimokṣo vaiyāpṛtyākarasya svāmitvābhyupagamanamaidhiṣṭhānam iti kalpāḥ / // 2.779 //
 
-### Section 776
+/ nāvidyamānadharmārthapratyayād anyatra ruḍhiḥ / // 2.781 //
 
-/ pātrikatāmrasya duṣkṛtāṃ / a
+/ na dūratve svāmino dhvastiḥ / // 2.782 //
 
-### Section 777
+/ kalpate kāraṇam ātmārthaṃ bhojanasya / // 2.783 //
 
-/ anāpattir anyasya /
+/ tatkare cārpaṇāya kārṣāpaṇagrahaṇaṃ / // 2.784 //
 
-### Section 778
+/ pathyadanasya cāranāt\* / // 2.785 //
 
-/ trapusajjaśīsalohānāṃ śrāmaṇerayoś ca /
+/ upasthāpayed agnyarthi sūryakāntaṃ / // 2.786 //
 
-### Section 779
+/ nainam agupta sthāpayeta / // 2.787 //
 
-/ [16a5] dānapateḥ svāmitvādhimokṣo vaiyyapṛtyakarasya svāmitvādhimokṣo vaiyāpṛtyākarasya svāmitvābhyupagamanamaidhiṣṭhānam iti kalpāḥ /
+/ danādattādāyinedarṣayet\* / // 2.788 //
 
-### Section 781
+/ phalam utpādyasyāsmai dadyāt\* / // 2.789 //
 
-/ nāvidyamānadharmārthapratyayād anyatra ruḍhiḥ /
+/ udakārthi candrakāntaṃ / // 2.790 //
 
-### Section 782
+/ samānaḥ pālanavidhiḥ / // 2.791 //
 
-/ na dūratve svāmino dhvastiḥ /
+/ anantaḥ kṛtatvam upaskārānujñāne ratnasvīkarasya / // 2.792 //
 
-### Section 783
+/ na rītitāmrakaṃsaṃdārupātraṃ svīkuryāt\* / // 2.793 //
 
-/ kalpate kāraṇam ātmārthaṃ bhojanasya /
+/ svīkṛtasyāsyānyasya vā paribhogaś cet\* bhaiṣajyaśarāvakaparibhogeṇa <\<//>> // 2.794 //
 
-### Section 784
+dvayam adhiṣṭhānikamāyasaṃ mṛnmayañca / // 2.795 //
 
-/ tatkare cārpaṇāya kārṣāpaṇagrahaṇaṃ /
+/ maṇimuktavaidūryaśaṃkhaśilāpravāḍarajatajātarūpa asmagarbham usāragalvalohitikādakṣiṇāvartaprabhṛti ratnaṃ / // 2.796 //
 
-### Section 785
+/ nyūnatvam ayātrike / // 2.797 //
 
-/ pathyadanasya cāranāt* /
+/ anantare pi / // 2.798 //
 
-### Section 786
+### Chapter 799
 
-/ upa[16b1]sthāpayed agnyarthi sūryakāntaṃ /
-
-### Section 787
-
-/ nainam agupta sthāpayeta /
-
-### Section 788
-
-/ danādattādāyinedarṣayet* /
-
-### Section 789
-
-/ phalam utpādyasyāsmai dadyāt* /
-
-### Section 790
-
-/ udakārthi candrakāntaṃ /
-
-### Section 791
-
-/ samānaḥ pālanavidhiḥ /
-
-### Section 792
-
-/ anantaḥ kṛtatvam upaskārānujñāne ratnasvīkarasya /
-
-### Section 793
-
-/ na rītitāmrakaṃsaṃdārupātraṃ svīkuryāt* /
-
-### Section 794
-
-/ svīkṛtasyāsyānyasya vā paribhogaś cet* [16b2] bhaiṣajyaśarāvakaparibhogeṇa <<//>>
-
-### Section 795
-
-dvayam adhiṣṭhānikamāyasaṃ mṛnmayañca /
-
-### Section 796
-
-/ maṇimuktavaidūryaśaṃkhaśilāpravāḍarajatajātarūpa asmagarbham usāragalvalohitikādakṣiṇāvartaprabhṛti ratnaṃ /
-
-### Section 797
-
-/ nyūnatvam ayātrike /
-
-### Section 798
-
-/ anantare pi /
-
-### Section 799
-
-/ chinnabhinnakhaṇḍadagdhāpracaritapūrvānāhatālakṣaṇapratirūpakam etat* /
+/ chinnabhinnakhaṇḍadagdhāpracaritapūrvānāhatālakṣaṇapratirūpakam etat\* / // 2.799 //
 
 // jātarūparajatanaiḥsargikaḥ // 18 //
 
-#### **(Vin_2,3,19) rūpika /
+### 800\. \*\*(2,3,19) rūpika /
 
-/ [16b3] lābhe psorāpattiḥ /
+/ lābhe psorāpattiḥ / // 2.800 //
 
-### Section 801
+/ gṛhītve parasyājñātitve maulī / // 2.801 //
 
-/ gṛhītve parasyājñātitve maulī /
+/ utpattau vṛddheḥ / // 2.802 //
 
-### Section 802
+/ anantare ca / // 2.803 //
 
-/ utpattau vṛddheḥ /
+/ paṇena ratnena vā vyavahārāt\* / // 2.804 //
 
-### Section 803
+/ ekatvaṃ prayoge / // 2.805 //
 
-/ anantare ca /
+/ prayuñjit\* ratnārthaṃ / // 2.806 //
 
-### Section 804
+/ ārāmikopāsakayoḥ satve niyogena / // 2.807 //
 
-/ paṇena ratnena vā vyavahārāt* /
+/ bandhakaṃ dviguṇam ādāya sākṣisamvatsaraṃ āsadivasasaṃghasthavirovārika gṛhītṛdhanalābhānāropya patre / // 2.808 //
 
-### Section 805
+### Chapter 809
 
-/ ekatvaṃ prayoge /
-
-### Section 806
-
-/ prayuñjit* ratnārthaṃ /
-
-### Section 807
-
-/ ārāmikopāsakayoḥ satve niyogena /
-
-### Section 808
-
-/ bandhakaṃ dviguṇam ādāya sākṣisamvatsaraṃ āsadivasasaṃghasthavirovārika gṛhītṛdhanalā[16b4]bhānāropya patre /
-
-### Section 809
-
-/ jñātavānetad itarasmai pravedayet* /
+/ jñātavānetad itarasmai pravedayet\* / // 2.809 //
 
 // rūpikavyavahāranaiḥsargikaḥ // 19 //
 
-#### **(Vin_2,3,20) krayavikraya /
+### 810\. \*\*(2,3,20) krayavikraya /
 
-/ anyena dadyāt sāṃghikaṃ saṃghabhaktopakrīṇate dhānyaṃ mūlyena /
+/ anyena dadyāt sāṃghikaṃ saṃghabhaktopakrīṇate dhānyaṃ mūlyena / // 2.810 //
 
-### Section 811
+/ tasyaiva cet saviśeṣaṃ / // 2.811 //
 
-/ tasyaiva cet saviśeṣaṃ /
+/ krīṇīyāt\* kṣaye saṃghaḥ / // 2.812 //
 
-### Section 812
+/ navañ ca / // 2.813 //
 
-/ krīṇīyāt* kṣaye saṃghaḥ /
+/ purāṇam cikrīya niṣprāṇakaṃ cet\* / // 2.814 //
 
-### Section 813
+/ na mūlyaṃ kuryāta / // 2.815 //
 
-/ navañ ca /
+/ na gṛhivyavahāreṣu hastaṃ prakṣipet\* / // 2.816 //
 
-### Section 814
+/ gṛhiṇā krāyaṇaṃ / // 2.817 //
 
-/ purāṇam cikrīya niṣprāṇakaṃ cet* /
+/ asampattāvātrayād vādniścāraṇaṃ / // 2.818 //
 
-### Section 815
+/ akaraṇaṃ parārthe py utsṛjya ratnatrayaṃ paṇāpaṇaḥ / // 2.819 //
 
-/ na mūlyaṃ kuryāta /
+/ na bandhakaṃ kuryāt\* / // 2.820 //
 
-### Section 816
+/ saṃghena tadarthaṃ saṃghakarmikeṇodhisya dānaṃ / // 2.821 //
 
-/ na gṛhivyavahāreṣu hastaṃ prakṣipet* /
+/ nāpṛṣṭvā vṛddhavṛddhāṃ saṃghārtham udyacchet\* / // 2.822 //
 
-### Section 817
+### Chapter 823
 
-/ gṛhiṇā [16b5]krāyaṇaṃ /
-
-### Section 818
-
-/ asampattāvātrayād vādniścāraṇaṃ /
-
-### Section 819
-
-/ akaraṇaṃ parārthe py utsṛjya ratnatrayaṃ paṇāpaṇaḥ /
-
-### Section 820
-
-/ na bandhakaṃ kuryāt* /
-
-### Section 821
-
-/ saṃghena tadarthaṃ saṃghakarmikeṇodhisya dānaṃ /
-
-### Section 822
-
-/ nāpṛṣṭvā vṛddhavṛddhāṃ saṃghārtham udyacchet* /
-
-### Section 823
-
-/ yatrābhilikhitatā sampattim asyānutiṣṭhet* /
+/ yatrābhilikhitatā sampattim asyānutiṣṭhet\* / // 2.823 //
 
 // krayavikrayanaiḥsargikaḥ // 20 //
 
-#### **(Vin_2,3,21) pātradhāraṇa /
+### 824\. \*\*(2,3,21) pātradhāraṇa /
 
-/ pātrasyādhiṣṭhitasya /
+/ pātrasyādhiṣṭhitasya / // 2.824 //
 
-### Section 825
+/ / / nissṛṣṭhatvaṃ pravrajyāpekṣārthatāyāṃ niyamane / // 2.825 //
 
-/ [17a1] / / nissṛṣṭhatvaṃ pravrajyāpekṣārthatāyāṃ niyamane /
+/ akalpikatvaṃ pāṇḍuśuklādhikānāṃ nyūnatā pyāmasya / // 2.826 //
 
-### Section 826
+### Chapter 827
 
-/ akalpikatvaṃ pāṇḍuśuklādhikānāṃ nyūnatā pyāmasya /
-
-### Section 827
-
-/ nirdoṣatvaṃ kupātrakasyaikasya /
+/ nirdoṣatvaṃ kupātrakasyaikasya / // 2.827 //
 
 // pātradhāraṇanaiḥsargikaḥ // 21 //
 
-#### **(Vin_2,3,22) pātrapariṣṭhi /
+### 828\. \*\*(2,3,22) pātrapariṣṭhi /
 
-/ nādhilobhaṃ kurvīt pariskāre tyadhyāvasānaṃ na patrād astadhāyet* /
+/ nādhilobhaṃ kurvīt pariskāre tyadhyāvasānaṃ na patrād astadhāyet\* / // 2.828 //
 
-### Section 829
+/ yācet pātram apy abhāve / // 2.829 //
 
-/ yācet pātram apy abhāve /
+/ satve sya / // 2.830 //
 
-### Section 830
+/ ācaturbandhana tadarhā / // 2.831 //
 
-/ satve sya /
+/ kṣamasya paribhoge / // 2.832 //
 
-### Section 831
+/ parīṣṭau vijñaptyā gṛhito jñāteḥ / // 2.833 //
 
-/ ācaturbandhana tadarhā /
+/ uttaratrāpyetat\* dvaye / // 2.834 //
 
-### Section 832
+/ vātṛdātrānyeṣu / // 2.835 //
 
-/ kṣamasya paribhoge /
+/ adoṣam ajñātā ca vṛddhipātrayoḥ jñāteḥ / // 2.836 //
 
-### Section 833
+/ duṣkṛtaṃ maulam / // 2.837 //
 
-/ parī[17a2]ṣṭau vijñaptyā gṛhito jñāteḥ /
+/ tato niṣpadhau / // 2.838 //
 
-### Section 834
+/ sammatāvasatve pahāsaḥ / // 2.839 //
 
-/ uttaratrāpyetat* dvaye /
+/ svapariskāraiḥ satve ceṣāṃ / // 2.840 //
 
-### Section 835
+/ parivartaṇe śreṣṭhyacchandena / // 2.841 //
 
-/ vātṛdātrānyeṣu /
+/ saṃghe sya niḥsargaḥ / // 2.842 //
 
-### Section 836
+/ ekasyānekatve bhipretatamasya / // 2.843 //
 
-/ adoṣam ajñātā ca vṛddhipātrayoḥ jñāteḥ /
+/ yojyatvam anyasya / // 2.844 //
 
-### Section 837
+/ idaṃ pravrājyāke / // 2.845 //
 
-/ duṣkṛtaṃ maulam /
+/ pratyavarasyāsmai dānaṃ / // 2.846 //
 
-### Section 838
+/ cāraṇena niṣkarṣaḥ / // 2.847 //
 
-/ tato niṣpadhau /
-
-### Section 839
-
-/ sammatāvasatve pahāsaḥ /
-
-### Section 840
-
-/ svapariskāraiḥ satve ceṣāṃ /
-
-### Section 841
-
-/ parivartaṇe śreṣṭhyacchandena /
-
-### Section 842
-
-/ saṃghe sya niḥsargaḥ /
-
-### Section 843
-
-/ ekasyānekatve bhipretatamasya /
-
-### Section 844
-
-/ yojyatvam anyasya /
-
-### Section 845
-
-/ idaṃ pravrā[17a3]jyāke /
-
-### Section 846
-
-/ pratyavarasyāsmai dānaṃ /
-
-### Section 847
-
-/ cāraṇena niṣkarṣaḥ /
-
-### Section 848
+### Chapter 848
 
 / mammatena /
 
-/ śvo sya kariṣyattāyāṃ tenārocanaṃ /
+/ śvo sya kariṣyattāyāṃ tenārocanaṃ / // 2.848 //
 
-### Section 849
+saṃghe sāmagrivelāyāṃ śvo 'ham āyusmanta unna<\<taṃ>> pātraṃ cārayiṣyāmi yusmābhiḥ svakasvakāni pātrāṇi gṛhītvā saṃghamadhye vataritavyam iti / // 2.849 //
 
-saṃghe sāmagrivelāyāṃ śvo 'ham āyusmanta unna<<taṃ>> pātraṃ cārayiṣyāmi yusmābhiḥ svakasvakāni pātrāṇi gṛhītvā saṃghamadhye vataritavyam iti /
+/ sannisādārtham anuṣṭhānaṃ / // 2.850 //
 
-### Section 850
+/ rocanopasaṃkramam upanāmanam / // 2.851 //
 
-/ sannisādārtham anuṣṭhānaṃ /
+/ sthaviredaṃ <\<pātraṃ>> svacchaṃ parimaṇḍalaṃ paribhogakṣamaṃ sa ced ākāṃkṣasi gṛhāṇeti yathā guṇaṃ rucyā grahaṇaṃ ayācanaṃ gṛhitasyāntaritena / // 2.852 //
 
-### Section 851
+/ adānatvayor vācornottarasyāmanyājyātānādhiṣṭhānikadvayor āpannasya pravedanaṃ / // 2.853 //
 
-/ rocanopasaṃkramam upanāmanam /
+/ upayojanam asyābhedān mandamandaṃ / // 2.854 //
 
-### Section 852
+/ ubhābhyām anena saṃvyavaharaṇam / // 2.855 //
 
-/ sthavi[17a4]redaṃ <<pātraṃ>> svacchaṃ parimaṇḍalaṃ paribhogakṣamaṃ sa ced ākāṃkṣasi gṛhāṇeti yathā guṇaṃ rucyā grahaṇaṃ ayācanaṃ gṛhitasyāntaritena /
+/ atra sādhutarasya viniryuktir upakarasya / // 2.856 //
 
-### Section 853
+/ laghutare sya pramāse / // 2.857 //
 
-/ adānatvayor vācornottarasyāmanyājyātānādhiṣṭhānikadvayor āpannasya pravedanaṃ /
+### Chapter 858
 
-### Section 854
-
-/ upayojanam asyābhedān mandamandaṃ /
-
-### Section 855
-
-/ ubhābhyām anena saṃvyavaharaṇam /
-
-### Section 856
-
-/ atra sādhutarasya viniryuktir upakarasya /
-
-### Section 857
-
-/ la[17a5]ghutare sya pramāse /
-
-### Section 858
-
-/ naiva bhojanakaraṇatve /
+/ naiva bhojanakaraṇatve / // 2.858 //
 
 // pātraparīṣṭinaiḥsargikaḥ //
 
-#### **(Vin_2,3,23) vāyana /
+### 859\. \*\*(2,3,23) vāyana /
 
-/ vinā mūlyena vijñaptyānyenāpi vāpane /
+/ vinā mūlyena vijñaptyānyenāpi vāpane / // 2.859 //
 
-### Section 860
+### Chapter 860
 
-/ na sātyatāyām atatkṛtatvaṃ /
+/ na sātyatāyām atatkṛtatvaṃ / // 2.860 //
 
 // vāpananaissargikaḥ // 23 //
 
-#### **(Vin_2,3,24) upyamānavardhana /
+### 861\. \*\*(2,3,24) upyamānavardhana /
 
-/ tat auddeśikatvam pānīyasya /
+/ tat auddeśikatvam pānīyasya / // 2.861 //
 
-### Section 862
+/ bhūyas tāyāṃ vā durniyogataḥ sauṣṭhave vā / // 2.862 //
 
-/ bhūyas tāyāṃ vā durniyogataḥ sauṣṭhave vā /
+/ kṣayaś ced dātuḥ / // 2.863 //
 
-### Section 863
+/ adānam viniśrayasya / // 2.864 //
 
-/ kṣayaś ced dātuḥ /
+/ anabhyanujñātaiḥ tadarthatvaṃ dātreti kartṛṇi / // 2.865 //
 
-### Section 864
+/ maulasya sampattau / // 2.866 //
 
-/ adānam viniśrayasya /
+/ prāgpratitad auddeśikānuṣṭhānaṃ duṣkṛtasya / // 2.867 //
 
-### Section 865
+### Chapter 868
 
-/ [17b1] anabhyanujñātaiḥ tadarthatvaṃ dātreti kartṛṇi /
-
-### Section 866
-
-/ maulasya sampattau /
-
-### Section 867
-
-/ prāgpratitad auddeśikānuṣṭhānaṃ duṣkṛtasya /
-
-### Section 868
-
-/ tatvam apravāritasyopasaṃkrānteḥ /
+/ tatvam apravāritasyopasaṃkrānteḥ / // 2.868 //
 
 // uyamānavardhananaiḥsargikaḥ // 24 //
 
-#### **(Vin_2,3,25) āccheda /
+### 869\. \*\*(2,3,25) āccheda /
 
-/ bhikṣutvaṃ viyojyasya /
+/ bhikṣutvaṃ viyojyasya / // 2.869 //
 
-### Section 870
+/ asvakṛtvam āchedyasya / // 2.870 //
 
-/ asvakṛtvam āchedyasya /
+/ cīvaratvaṃ tasya / // 2.871 //
 
-### Section 871
+/ samastayor vyastayor vā kāyavācor āchedārthaṃ pravṛttis tasya / // 2.872 //
 
-/ cīvaratvaṃ tasya /
+/ tan niyuktasya ceti kartṛṇi / // 2.873 //
 
-### Section 872
+/ antyasya samāptau pṛthagbhāvasya kāyataḥ / // 2.874 //
 
-/ samastayor vyastayor vā kāyavācor āchedārthaṃ pravṛttis tasya /
+/ prayoge duṣkṛtasya / // 2.875 //
 
-### Section 873
+/ pratideyatvam asya / // 2.876 //
 
-/ [17b2] tan niyuktasya ceti kartṛṇi /
+/ anaṅgam atra svārthatvaṃ / // 2.877 //
 
-### Section 874
+/ niṣkarṣavad anupasampanne / // 2.878 //
 
-/ antyasya samāptau pṛthagbhāvasya kāyataḥ /
+/ svatā<\<panā>>yanabhūtasyātrāvarodha āchedasya / // 2.879 //
 
-### Section 875
+/ asammatikṛtasyānucchavitvaṃ / // 2.880 //
 
-/ prayoge duṣkṛtasya /
+### Chapter 881
 
-### Section 876
-
-/ pratideyatvam asya /
-
-### Section 877
-
-/ anaṅgam atra svārthatvaṃ /
-
-### Section 878
-
-/ niṣkarṣavad anupasampanne /
-
-### Section 879
-
-/ svatā<<panā>>yanabhūtasyātrāvarodha āchedasya /
-
-### Section 880
-
-/ asammatikṛtasyānucchavitvaṃ /
-
-### Section 881
-
-/ anarthāhitakṛt pravṛttivighnanārthenāpattiḥ /
+/ anarthāhitakṛt pravṛttivighnanārthenāpattiḥ / // 2.881 //
 
 // āchedanaiḥsargikaḥ // 25 //
 
-#### **(Vin_2,3,26) ṣaḍrātra /
+### 882\. \*\*(2,3,26) ṣaḍrātra /
 
-/ [17b3] svasthānavat sabhayatāyām āraṇyakasyekatra cīvare gramaḥ /
+/ svasthānavat sabhayatāyām āraṇyakasyekatra cīvare gramaḥ / // 2.882 //
 
-### Section 883
+/ vipravasedato 'sāv antargṛhagatād arthavaśenāṣaṣṭham ahnaḥ / // 2.883 //
 
-/ vipravasedato 'sāv antargṛhagatād arthavaśenāṣaṣṭham ahnaḥ /
+/ aprasrabdhirūddham / // 2.884 //
 
-### Section 884
+/ adoṣo ntarāyavaśenāgatau / // 2.885 //
 
-/ aprasrabdhirūddham /
+### Chapter 886
 
-### Section 885
-
-/ adoṣo ntarāyavaśenāgatau /
-
-### Section 886
-
-/ anaṅgam atrātivāhyatve ṣaḍrātrasya prakrāntau saṃkalpaḥ /
+/ anaṅgam atrātivāhyatve ṣaḍrātrasya prakrāntau saṃkalpaḥ / // 2.886 //
 
 // ṣadrātravipravāsanaiḥsargikaḥ // 26 //
 
-#### **(Vin_2,3,27) varṣāśātī /
+### 887\. \*\*(2,3,27) varṣāśātī /
 
-/ svopagamāhapūrvam āsādiprabhṛ[17b4]ti varṣāśātrīṃ* parīcchet* /
+/ svopagamāhapūrvam āsādiprabhṛti varṣāśātrīṃ\* parīcchet\* / // 2.887 //
 
-### Section 888
+/ āsvavarśodhvārdhamāsāntaṃ dhārayeta / // 2.888 //
 
-/ āsvavarśodhvārdhamāsāntaṃ dhārayeta /
+/ pūrvaparayor ataḥ kālayoḥ kartṛtvaṃ\* / // 2.889 //
 
-### Section 889
+/ dhāraṇe parasyarapūrvasya parīṣṭo duṣkṛtasya / // 2.890 //
 
-/ pūrvaparayor ataḥ kālayoḥ kartṛtvaṃ* /
+/ antyasya saṃpattau / // 2.891 //
 
-### Section 890
+/ nyūnatvam vilīne / // 2.892 //
 
-/ dhāraṇe parasyarapūrvasya parīṣṭo duṣkṛtasya /
+### Chapter 893
 
-### Section 891
-
-/ antyasya saṃpattau /
-
-### Section 892
-
-/ nyūnatvam vilīne /
-
-### Section 893
-
-/ yathopagati tad anugaṃ /
+/ yathopagati tad anugaṃ / // 2.893 //
 
 // varṣāśāṭīnaiḥsargikaḥ // 27 //
 
-#### **(Vin_2,3,28) ātyayika /
+### 894\. \*\*(2,3,28) ātyayika /
 
-/ vārṣikalābhasya kartṛtvaṃ /
+/ vārṣikalābhasya kartṛtvaṃ / // 2.894 //
 
-### Section 895
+/ antarvaṣa svīkṛtau / // 2.895 //
 
-/ antarva[17b5]ṣa svīkṛtau /
+/ utsṛjyāntye tyayavaśād daśāhe labhyamānasya / // 2.896 //
 
-### Section 896
+/ vibhaktau cāsyāpi / // 2.897 //
 
-/ utsṛjyāntye tyayavaśād daśāhe labhyamānasya /
+/ avibhaktau ca / // 2.898 //
 
-### Section 897
+/ antareṇa dātruktivaśatā / // 2.899 //
 
-/ vibhaktau cāsyāpi /
+/ anantare pravāraṇādivaśād ahnyasammatatatgopakānāṃ / // 2.900 //
 
-### Section 898
+### Chapter 901
 
-/ avibhaktau ca /
-
-### Section 899
-
-/ antareṇa dātruktivaśatā /
-
-### Section 900
-
-/ anantare pravāraṇādivaśād ahnyasammatatatgopakānāṃ /
-
-### Section 901
-
-/ nainaṃ na sma manyeran* /
+/ nainaṃ na sma manyeran\* /
 
 // ātyayikanaiḥsargikaḥ // 28 //
 
-#### **(Vin_2,3,29) pariṇāmana /
+### 902\. \*\*(2,3,29) pariṇāmana /
 
-// pudgale nyatra saṃghe vā saṃkalpitasyānyena cīvarasya [18a1] jānatātmani pariṇāmato labdhau /
+// pudgale nyatra saṃghe vā saṃkalpitasyānyena cīvarasya jānatātmani pariṇāmato labdhau / // 2.901 //
 
-/ pariṇamane duṣkṛtam /
+/ pariṇamane duṣkṛtam / // 2.902 //
 
-### Section 903
+/ anyatra cātra / // 2.903 //
 
-/ anyatra cātra /
+/ tatphale ca / // 2.904 //
 
-### Section 904
+/ anyasya ca / // 2.905 //
 
-/ tatphale ca /
+/ asattvasaṃkhyātattve viyojyayojyayoḥ / // 2.906 //
 
-### Section 905
+/ ekapradeśatve ca / // 2.907 //
 
-/ anyasya ca /
+/ anāpattir alābhe paryeṣavighasakhādakatiryagādeḥ / // 2.908 //
 
-### Section 906
+/ kalpate yā cchayā pratinidhyantare sugatasya dānam / // 2.909 //
 
-/ asattvasaṃkhyātattve viyojyayojyayoḥ /
+/ duṣkṛtaṃ saṃkalpyādāne / // 2.910 //
 
-### Section 907
+/ bahiḥ sīmāṃ gatvā sāṃghikādhiṣṭhāne / // 2.911 //
 
-/ ekapradeśatve ca /
+/ vyagrairbhājane / // 2.912 //
 
-### Section 908
+/ anadhiṣṭhāyām / // 2.913 //
 
-/ anāpattir alābhe paryeṣavighasakhādakatiryagādeḥ /
+/ ekasya dvayoḥ trayāṇāṃ vā saṃghādā bhavato lābhasyādāne / // 2.914 //
 
-### Section 909
+/ anayā yotrānyeṣāṃ maṃśikatvasya / // 2.915 //
 
-/ kalpate yā cchayā pratinidhyantare sugatasya dānam /
+/ hāratvaṃ steyacittena / // 2.916 //
 
-### Section 910
+/ na sahasaiva nirāvāsatākaraṇaṃ vihārasya / // 2.917 //
 
-/ duṣkṛtaṃ saṃkalpyādāne /
+/ sānunayasya tatrāvalokaṃ dāne / // 2.918 //
 
-### Section 911
+/ anupanatau daśavarṣāṇyatinamanaḥ / // 2.919 //
 
-/ bahiḥ sīmāṃ gatvā sāṃghikādhiṣṭhāne /
+/ pañcapiṇḍapātena / // 2.920 //
 
-### Section 912
+/ anudbhūtāv atra kāle dānapater aparāṇi sāmantakavihāreṇa sārddham / // 2.921 //
 
-/ [18a2] vyagrairbhājane /
+/ hidukyoṣadhaikalābhatāyāḥ karaṇaṃ karmakaraṇā[t] / // 2.922 //
 
-### Section 913
+/ sāmantakavihāreṣu pramīlane vastūnāṃ nikṣepaḥ / // 2.923 //
 
-/ anadhiṣṭhāyām /
+/ āvāsite dānam / // 2.924 //
 
-### Section 914
+/ na sthānāntarīyaṃ dravyaṃ sthānāntare dadyuḥ / // 2.925 //
 
-/ ekasya dvayoḥ trayāṇāṃ vā saṃghādā bhavato lābhasyādāne /
+/ dāsyatvam eṣām apratilambhate / // 2.926 //
 
-### Section 915
+/ dānatve 'pi gṛhapater niyater abhaṅgaḥ / // 2.927 //
 
-/ anayā yotrānyeṣāṃ maṃśikatvasya /
+/ balād adāne grahaṇam / // 2.928 //
 
-### Section 916
+/ dadyur yācitakatvena / // 2.929 //
 
-/ hāratvaṃ steyacittena /
+/ sthānāntarīyaṃ dravyaṃ sthānāntare / // 2.930 //
 
-### Section 917
+### Chapter 931
 
-/ na sahasaiva nirāvāsatākaraṇaṃ vihārasya /
-
-### Section 918
-
-/ sānunayasya tatrāvalokaṃ dāne /
-
-### Section 919
-
-/ anupanatau daśavarṣāṇyatinamanaḥ /
-
-### Section 920
-
-/ pañcapiṇḍapātena /
-
-### Section 921
-
-/ anudbhū[18a3]tāv atra kāle dānapater aparāṇi sāmantakavihāreṇa sārddham /
-
-### Section 922
-
-/ hidukyoṣadhaikalābhatāyāḥ karaṇaṃ karmakaraṇā[t] /
-
-### Section 923
-
-/ sāmantakavihāreṣu pramīlane vastūnāṃ nikṣepaḥ /
-
-### Section 924
-
-/ āvāsite dānam /
-
-### Section 925
-
-/ na sthānāntarīyaṃ dravyaṃ sthānāntare dadyuḥ /
-
-### Section 926
-
-/ dāsyatvam eṣām apratilambhate /
-
-### Section 927
-
-/ dānatve 'pi gṛhapater niyater abhaṅgaḥ /
-
-### Section 928
-
-/ [18a4] balād adāne grahaṇam /
-
-### Section 929
-
-/ dadyur yācitakatvena /
-
-### Section 930
-
-/ sthānāntarīyaṃ dravyaṃ sthānāntare /
-
-### Section 931
-
-/ nirdoṣam asampattau caityāntare tallābhasya pariṇamanam utsṛjya bodhidharmacakramahāprātihāryadevāvataraṇānām ebhyo 'nyatra /
+/ nirdoṣam asampattau caityāntare tallābhasya pariṇamanam utsṛjya bodhidharmacakramahāprātihāryadevāvataraṇānām ebhyo 'nyatra / // 2.931 //
 
 // [iti] pariṇāmananaiḥsargikaḥ // 29 //
 
-#### **(Vin_2,3,30) sāptāhika /
+### 932\. \*\*(2,3,30) sāptāhika /
 
-/ vyatītaṃ divasam adhiṣṭhitasya sāptāhikasya bhikṣuṃ śrāyet /
+/ vyatītaṃ divasam adhiṣṭhitasya sāptāhikasya bhikṣuṃ śrāyet / // 2.932 //
 
-### Section 933
+/ dhāraṇe / // 2.933 //
 
-/ dhāraṇe /
+/ asya / // 2.934 //
 
-### Section 934
+/ aṣṭamāruṇodgatau / // 2.935 //
 
-/ asya /
+/ atyaye 'hne kalpikasyābhyavahāryasya bhuktivad ity atra vyavasthā / // 2.936 //
 
-### Section 935
+### Chapter 937
 
-/ aṣṭamāruṇodgatau /
+/ yasyātrārthe kalpanaṃ taṃ pratyanāpattiḥ kalpitenāsyābhaṅgayoḥ sannihitam / // 2.937 //
 
-### Section 936
+// [iti] sāptāhikanaiḥsargikaḥ // 30 // // samāptaś ca naiḥsargikaḥ //
 
-/ [18a5] atyaye 'hne kalpikasyābhyavahāryasya bhuktivad ity atra vyavasthā /
+### 938\. 2,4 prāyaścittikam /
 
-### Section 937
+### \*\*(2,4,1) mṛṣāvāde /
 
-/ yasyātrārthe kalpanaṃ taṃ pratyanāpattiḥ kalpitenāsyābhaṅgayoḥ sannihitam /
+/ saṃjñāya saṃghasannidhāv adharmasya dharmato dharmasya cādharmataḥ paridīpanaṃ sthūlātyayaḥ / // 2.938 //
 
-// [iti] sāptāhikanaiḥsargikaḥ // 30 //
-// samāptaś ca naiḥsargikaḥ //
+/ kaccit sthā [a]tra pariśuddhā ityātṛtīyapariprasnāt poṣadhe śuddhasaṃjñasya tūṣṇīm bhāvenātināmanāyā duṣkṛtam / // 2.939 //
 
-#### 2,4 prāyaścittikam /
+/ ābhyāṃ pārājika-saṃghāvaśeṣābhyāṃ cānyasmin mṛṣāvāde / // 2.940 //
 
-#### **(Vin_2,4,1) mṛṣāvāde /
+/ bhāṣamāntve 'pi saṃjñālābhe 'syotthānam / // 2.941 //
 
-/ saṃjñāya saṃghasannidhāv adharmasya dharmato dharmasya cādharmataḥ paridīpanaṃ sthūlātyayaḥ /
+### Chapter 942
 
-### Section 939
-
-/ kaccit sthā [a]tra pariśuddhā ityā[18b1]tṛtīyapariprasnāt poṣadhe śuddhasaṃjñasya tūṣṇīm bhāvenātināmanāyā duṣkṛtam /
-
-### Section 940
-
-/ ābhyāṃ pārājika-saṃghāvaśeṣābhyāṃ cānyasmin mṛṣāvāde /
-
-### Section 941
-
-/ bhāṣamāntve 'pi saṃjñālābhe 'syotthānam /
-
-### Section 942
-
-/ na śapathaṃ kurvīta /
+/ na śapathaṃ kurvīta / // 2.942 //
 
 // [iti] mṛṣāvādaprāyaścittikam // 1 //
 
-#### **(Vin_2,4,2)/ paiśunya /
+### 943\. \*\*(2,4,2)/ paiśunya /
 
-/ bhikṣoḥ /
+/ bhikṣoḥ / // 2.943 //
 
-### Section 944
+/ anantare ca / // 2.944 //
 
-/ anantare ca /
+/ ūnatodbhāvanacchandena / // 2.945 //
 
-### Section 945
+/ ślakṣṇena puruṣeṇa vā / // 2.946 //
 
-/ ūnatodbhāvanacchandena /
+/ yasya kasyacid acarābhimatasyoktau / // 2.947 //
 
-### Section 946
+/ ajāte 'pi maṅgutve / // 2.948 //
 
-/ ślakṣṇena puru[18b2]ṣeṇa vā /
+/ anyasya kṣatriyatābrāhmaṇyādeḥ duṣkṛtam / // 2.949 //
 
-### Section 947
+/ anuvādaḥ / // 2.950 //
 
-/ yasya kasyacid acarābhimatasyoktau /
+/ paiśunyacchandenāmukoktam ity uktau / // 2.951 //
 
-### Section 948
+/ nāmnā cet / // 2.952 //
 
-/ ajāte 'pi maṅgutve /
+### Chapter 953
 
-### Section 949
-
-/ anyasya kṣatriyatābrāhmaṇyādeḥ duṣkṛtam /
-
-### Section 950
-
-/ anuvādaḥ /
-
-### Section 951
-
-/ paiśunyacchandenāmukoktam ity uktau /
-
-### Section 952
-
-/ nāmnā cet /
-
-### Section 953
-
-/ bhikṣutā cāsya duṣkṛtam anyathā /
+/ bhikṣutā cāsya duṣkṛtam anyathā / // 2.953 //
 
 // [iti] paiśunyam // 2 //
 
-#### **(Vin_2,4,3) khoṭane /
+### 954\. \*\*(2,4,3) khoṭane /
 
-/ na hitatāyāṃ samyak saṃghena /
+/ na hitatāyāṃ samyak saṃghena / // 2.954 //
 
-### Section 955
+/ bhikṣoś cādhikaraṇatāyāṃ khoṭane / // 2.955 //
 
-/ bhikṣoś cādhikaraṇatāyāṃ khoṭane /
+/ naivāsikakarmakṛcchandadāyakānām eva maulasya / // 2.956 //
 
-### Section 956
+/ duṣkṛtasyaiva dṛṣṭyāviṣkartāgantukayoḥ / // 2.957 //
 
-/ [18b3] naivāsikakarmakṛcchandadāyakānām eva maulasya /
+/ tadvat tvam adhikaraṇāntaratvenādhikaraṇasya saṃjñāne / // 2.958 //
 
-### Section 957
+### Chapter 959
 
-/ duṣkṛtasyaiva dṛṣṭyāviṣkartāgantukayoḥ /
-
-### Section 958
-
-/ tadvat tvam adhikaraṇāntaratvenādhikaraṇasya saṃjñāne /
-
-### Section 959
-
-/ arddhatvaṃ karmaphalagatasyātattvena samudācāre /
+/ arddhatvaṃ karmaphalagatasyātattvena samudācāre / // 2.959 //
 
 // [iti] khoṭanam // 3 //
 
-#### **(Vin_2,4,4) deśanā /
+### 960\. \*\*(2,4,4) deśanā /
 
-/ deśanāyām /
+/ deśanāyām / // 2.960 //
 
-### Section 961
+/ dharmasya / // 2.961 //
 
-/ dharmasya /
+/ ṣaṣṭhāt padād ūrdhvam / // 2.962 //
 
-### Section 962
+/ jānata ūrdhatāyām / // 2.963 //
 
-/ ṣaṣṭhāt padād ūrdhvam /
+/ pañcamāt pañcapadikopakrame / // 2.964 //
 
-### Section 963
+/ na paṇḍitakṛtottarottaraparipraṣṇanirvnaye parivartanikāsvādhyāyanikāparipṛcchanikopavāsadānadakṣiṇādeśaneṣu / // 2.965 //
 
-/ jānata ūrdhatāyām /
+### Chapter 966
 
-### Section 964
-
-/ pañcamāt pañcapadiko[18b4]pakrame /
-
-### Section 965
-
-/ na paṇḍitakṛtottarottaraparipraṣṇanirvnaye parivartanikāsvādhyāyanikāparipṛcchanikopavāsadānadakṣiṇādeśaneṣu /
-
-### Section 966
-
-/ akṛtatvaṃ sthānāntare pūrvasyāḥ /
+/ akṛtatvaṃ sthānāntare pūrvasyāḥ / // 2.966 //
 
 // [iti] deśanā // 4 //
 
-#### **(Vin_2,4,5) vācanā /
+### 967\. \*\*(2,4,5) vācanā /
 
-/ samam anupasampannena hīnaṃ vā netrībhūtasyoccāraṇe dharmsyākṣarasyāpi /
+/ samam anupasampannena hīnaṃ vā netrībhūtasyoccāraṇe dharmsyākṣarasyāpi / // 2.967 //
 
-### Section 968
+/ utsṛjyākām asampattim / // 2.968 //
 
-/ utsṛjyākām asampattim /
+/ anuśāsya pāṭhanam / // 2.969 //
 
-### Section 969
+### Chapter 970
 
-/ anuśāsya pāṭhanam /
-
-### Section 970
-
-/ svādhyāyanikāṃ pari[18b5]varttanikāṃ paripṛcchanikāṃ ca /
+/ svādhyāyanikāṃ parivarttanikāṃ paripṛcchanikāṃ ca / // 2.970 //
 
 // [iti] vācanā // 5 //
 
-#### **(Vin_2,4,6) kuladūṣaṇam /
+### 971\. \*\*(2,4,6) kuladūṣaṇam /
 
-/ saṃmanyeran pāpayor bhikṣubhikṣuṇyoḥ kulapratisaṃvedakam /
+/ saṃmanyeran pāpayor bhikṣubhikṣuṇyoḥ kulapratisaṃvedakam / // 2.971 //
 
-### Section 972
+/ śṛṇvantvāyuṣmanto kuleṣu kuladūṣakā āśrameṣv āśramadūṣakās tadyathā sampanne śālikṣetre 'śanirvicakrā nipated yāvad eva tasyaiva śāler utsādāya vināśāyānayena vyasanāya saṃpanne vā ikṣukṣetre mañjiṣṭhikā nāma rogajātir niyate[d] yāvad eva tasyaivekṣor utsādāya vināśāyānayena vyasanāya mā yūyam āyuṣmanto 'nena bhikṣunānayā bhikṣuṇyā śāsanaṃ pramiṇuta eṣa bhikṣur eṣā ca bhikṣuṇī dagdhena dhānā aprarohaṇadharmā asmin dharmavinaye bhagavantaṃ paśyata sthavirasthavirāṃś ca bhikṣūn śniti kuleṣu kulapratisaṃvedako brūyāt / // 2.972 //
 
-/ śṛṇvantvāyuṣmanto kuleṣu kuladūṣakā āśrameṣv āśramadūṣakās tadyathā sampanne śālikṣetre 'śanirvicakrā nipated yāvad eva tasyaiva śāler utsādāya vināśāyānayena vyasanāya saṃpanne vā ikṣukṣetre mañjiṣṭhi[19a1]kā nāma rogajātir niyate[d] yāvad eva tasyaivekṣor utsādāya vināśāyānayena vyasanāya mā yūyam āyuṣmanto 'nena bhikṣunānayā bhikṣuṇyā śāsanaṃ pramiṇuta eṣa bhikṣur eṣā ca bhikṣuṇī dagdhena dhānā aprarohaṇadharmā asmin dharmavinaye bhagavantaṃ paśyata sthavirasthavirāṃś ca bhikṣūn śniti kuleṣu kulapratisaṃvedako brūyāt /
+### Chapter 973
 
-### Section 973
-
-/ anutsahamāne [19a2] jñaptiṃ kuryuḥ /
+/ anutsahamāne jñaptiṃ kuryuḥ / // 2.973 //
 
 // [iti] kuladūṣaṇam // 6 //
 
-#### **(Vin_2,4,7) duṣṭhalārocane /
+### 974\. \*\*(2,4,7) duṣṭhalārocane /
 
-/ apratisaṃvihitānupasaṃpannatvayoḥ śrotuḥ /
+/ apratisaṃvihitānupasaṃpannatvayoḥ śrotuḥ / // 2.974 //
 
-### Section 975
+/ ākhyāto pārājikasaṃghāvaśeṣayoḥ / // 2.975 //
 
-/ ākhyāto pārājikasaṃghāvaśeṣayoḥ /
+/ akṛtam asammateḥ / // 2.976 //
 
-### Section 976
+### Chapter 977
 
-/ akṛtam asammateḥ /
-
-### Section 977
-
-/ ajñapte saṃghe /
+/ ajñapte saṃghe / // 2.977 //
 
 // [iti] duṣṭhūlārocanaṃ // 7 //
 
-#### **(Vin_2,4,8) uttaramanuṣyadharmārocane /
+### 978\. \*\*(2,4,8) uttaramanuṣyadharmārocane /
 
-/ satyatāyām /
+/ satyatāyām / // 2.978 //
 
-### Section 979
+/ adṛṣṭasatye 'nupasampadi / // 2.979 //
 
-/ adṛṣṭasatye 'nupasampadi /
+/ nāgārikapurastād ṛddhiṃ vidarśayet / // 2.980 //
 
-### Section 980
+### Chapter 981
 
-/ nāgārikapurastād ṛddhiṃ vidarśayet /
-
-### Section 981
-
-/ na bhikṣuṇī śāstuḥ /
+/ na bhikṣuṇī śāstuḥ / // 2.981 //
 
 // [iti] uttaramanuṣyadharmārocanam // 8 //
 
-#### **(Vin_2,4,9) avavāde /
+### 982\. \*\*(2,4,9) avavāde /
 
-/ [19a3] sthairyeṇa ced artho jñaptipūrvakam arthaṃ kuryuḥ /
+/ sthairyeṇa ced artho jñaptipūrvakam arthaṃ kuryuḥ / // 2.982 //
 
-### Section 983
+/ dattamahasya / // 2.983 //
 
-/ dattamahasya /
+/ pudgalabhikṣusaṃghābhaktalābhasya mithyāpariṇāmakatvena bhikṣor anyatrāpy anāmnā coktau / // 2.984 //
 
-### Section 984
+### Chapter 985
 
-/ pudgalabhikṣusaṃghābhaktalābhasya mithyāpariṇāmakatvena bhikṣor anyatrāpy anāmnā coktau /
-
-### Section 985
-
-/ abhūtārthatāyām /
+/ abhūtārthatāyām / // 2.985 //
 
 // [iti] avavādaprāyaścittikam // 9 //
 
-#### **(Vin_2,4,10) vitaṇḍanā /
+### 986\. \*\*(2,4,10) vitaṇḍanā /
 
-/ vinayapratisaṃyuktabhāṣamānāvadhyānabhūtāyām uktau /
+/ vinayapratisaṃyuktabhāṣamānāvadhyānabhūtāyām uktau / // 2.986 //
 
-### Section 987
+### Chapter 987
 
-/ sūtrāntasya duṣkṛtam /
+/ sūtrāntasya duṣkṛtam / // 2.987 //
 
 // [iti] vitaṇḍanā // 10 //
 
-#### **(Vin_2,4,11) anuparatāvacchedane /
+### 988\. \*\*(2,4,11) anuparatāvacchedane /
 
-/ chedayen navaka[19a4]rmiko vṛkṣaṃ stūpasaṃghārtham /
+/ chedayen navakarmiko vṛkṣaṃ stūpasaṃghārtham / // 2.988 //
 
-### Section 989
+/ prāka tataḥ saptāṣṭeṣu divaseṣv atas tasya maṇḍalakagandhapuṣpadīpadhūpabalidānatridaṇḍakaṃ bhāṣaṇadakṣiṇadeśanāṃ kṛtvā yā devatā 'smin vṛkṣe 'dhyuṣitā sā 'nyad bhavanaṃ samanveṣatvanena vṛkṣeṇa stūpasya saṃghasyeti-karaṇīyaṃ bhaviṣyatīty uktā jānīhi vādena / // 2.989 //
 
-/ prāka tataḥ saptāṣṭeṣu divaseṣv atas tasya maṇḍalakagandhapuṣpadīpadhūpabalidānatridaṇḍakaṃ bhāṣaṇadakṣiṇadeśanāṃ kṛtvā yā devatā 'smin vṛkṣe 'dhyuṣitā sā 'nyad bhavanaṃ samanveṣatvanena vṛkṣeṇa stūpasya saṃghasyeti-karaṇīyaṃ bhaviṣyatīty uktā jānīhi vādena /
+### Chapter 990
 
-### Section 990
-
-/ vikāraś ced agnimokṣarudhirasyandanaśākhākampanapatraśaṭanādir udṛśyeta pakṣe 'tra [19a5] dānamātsaryayoḥ saṃvarṇanivivarṇanaṃ kuryāt /
+/ vikāraś ced agnimokṣarudhirasyandanaśākhākampanapatraśaṭanādir udṛśyeta pakṣe 'tra dānamātsaryayoḥ saṃvarṇanivivarṇanaṃ kuryāt / // 2.990 //
 
 // [iti] anuparatāvacchedanam // 11 //
 
-#### **(Vin_2,4,12) bījaprarohanāśane /
+### 991\. \*\*(2,4,12) bījaprarohanāśane /
 
-/ avinaṣṭatāyām /
+/ avinaṣṭatāyām / // 2.991 //
 
-### Section 992
+/ akṛtakalpabījaprodbhedayoḥ / // 2.992 //
 
-/ akṛtakalpabījaprodbhedayoḥ /
+/ ośīrakādau vināśane / // 2.993 //
 
-### Section 993
+/ yathākathañ cit / // 2.994 //
 
-/ ośīrakādau vināśane /
+/ dhūnanenāpi / // 2.995 //
 
-### Section 994
+/ avaṣṭambhenāpi tṛṇaśādapāṃsuprabhṛtibhiḥ / // 2.996 //
 
-/ yathākathañ cit /
+/ utsargādināpi / // 2.997 //
 
-### Section 995
+/ vātātape 'pi sthāpanena / // 2.998 //
 
-/ dhūnanenāpi /
+/ śuṣke 'pi sthaṇḍile / // 2.999 //
 
-### Section 996
+/ tacchandena svayam anyena vā / // 2.1000 //
 
-/ avaṣṭambhenāpi tṛṇaśādapāṃsuprabhṛtibhiḥ /
-
-### Section 997
-
-/ utsargādināpi /
-
-### Section 998
-
-/ vātātape 'pi sthāpanena /
-
-### Section 999
-
-/ śuṣke 'pi sthaṇḍile /
-
-### Section 1000
-
-/ tacchandena svayam anye[19b1]na vā /
-
-### Section 1001
+### Chapter 1001
 
 / vinaṣṭo mūlīnāṃ vinaṣṭāparimāṇānām /
 
-#gaṇḍataḥ /
+#gaṇḍataḥ / // 2.1001 //
 
-### Section 1002
+/ duṣkṛtānāṃ prayoge / // 2.1002 //
 
-/ duṣkṛtānāṃ prayoge /
+/ pratiprahāram asyātra bhedo na vaktutaḥ / // 2.1003 //
 
-### Section 1003
+/ antatvaṃ viroḍhatve 'pi nirmukteḥ / // 2.1004 //
 
-/ pratiprahāram asyātra bhedo na vaktutaḥ /
+/ tattvam udyāre jalācchevālakaṭabhayoḥ / // 2.1005 //
 
-### Section 1004
+/ andhaḥsaṃpuṭitāsthinigilanaṃ kārasya / // 2.1006 //
 
-/ antatvaṃ viroḍhatve 'pi nirmukteḥ /
+/ sādhu syād yady ayaṃ chidyetety uktor niyuktiḥ / // 2.1007 //
 
-### Section 1005
+/ akāratvam ṛddheḥ / // 2.1008 //
 
-/ tattvam udyāre jalācchevālakaṭabhayoḥ /
+/ tadvattvaṃ bījāntaratvena bījasya saṃjñāne / // 2.1009 //
 
-### Section 1006
+/ tvakphalgupāṇḍupatrapuṣpitapuṣpapakvaphalānām ardham ṛtatayā vyavahāraḥ / // 2.1010 //
 
-/ andhaḥsaṃpuṭitāsthinigilanaṃ kārasya /
+/ nānapetasyaiṣāṃ prakṛter mūlabhūtasya / // 2.1011 //
 
-### Section 1007
+/ arddhajātatayoptasyāsaṃjātamūlasya bījadhāna[yoḥ] / // 2.1012 //
 
-/ sādhu syād yady ayaṃ chidyetety uktor niyuktiḥ /
+/ kṣupyaparyacchatrakakācikāgālacīvarādipuṣpāṇām arddhaprodbhūtatvena / // 2.1013 //
 
-### Section 1008
+/ taptapūṣādikoraṇacaṃkramaṇaśākhādyākarṣaṇamaṇḍalakāmā jñānatad abhiprāyatāyām anāpattiḥ / // 2.1014 //
 
-/ akāratvam ṛddheḥ /
+/ chedane ca kuśāder āpadyavabadhena tenāsambhave mokṣaḥ / // 2.1015 //
 
-### Section 1009
+/ ataś caikenānekatve / // 2.1016 //
 
-/ tadvattvaṃ bī[19b2]jāntaratvena bījasya saṃjñāne /
+/ nābījadharmaṇo do[ṣa?]kṅṛttvam / // 2.1017 //
 
-### Section 1010
+/ saṃsparśo 'gninā kṣatiḥ śastranakhaśūkhairmlānyutpāṭana utdalanabhiducchittir iti kalpāḥ / // 2.1018 //
 
-/ tvakphalgupāṇḍupatrapuṣpitapuṣpapakvaphalānām ardham ṛtatayā vyavahāraḥ /
+/ nābījatvagate kalpane 'pekṣatvam / // 2.1019 //
 
-### Section 1011
+/ nānagnitvam atra vāṣpasya / // 2.1020 //
 
-/ nānapetasyaiṣāṃ prakṛter mūlabhūtasya /
+/ samyamktvasaṃkhyām agninā kalpane phalānāṃ kalpane samudāyarūpasya tantrīkaraṇam / // 2.1021 //
 
-### Section 1012
+/ naikataḥ pradeśāt samudāyasya sambhāvanotthānam / // 2.1022 //
 
-/ arddhajātatayoptasyāsaṃjātamūlasya bījadhāna[yoḥ] /
+/ kṛtatvaṃ kalpānāṃ bhikṣukṛtyatā / // 2.1023 //
 
-### Section 1013
+/ bhūmo cākalpikāyām / // 2.1024 //
 
-/ kṣupyaparyacchatrakakācikāgālacīvarādipuṣpāṇām arddhaprodbhūtatvena /
+/ nānabhikṣitaṃ śītena vāriṇā sāptāhikaṃ yāvaj jīvakam abhyavaharet / // 2.1025 //
 
-### Section 1014
+### Chapter 1026
 
-/ taptapūṣādikoraṇacaṃkramaṇaśākhādyākarṣa[19b3]ṇamaṇḍalakāmā jñānatad abhiprāyatāyām anāpattiḥ /
-
-### Section 1015
-
-/ chedane ca kuśāder āpadyavabadhena tenāsambhave mokṣaḥ /
-
-### Section 1016
-
-/ ataś caikenānekatve /
-
-### Section 1017
-
-/ nābījadharmaṇo do[ṣa?]kṅṛttvam /
-
-### Section 1018
-
-/ saṃsparśo 'gninā kṣatiḥ śastranakhaśūkhairmlānyutpāṭana utdalanabhiducchittir iti kalpāḥ /
-
-### Section 1019
-
-/ nābījatvagate kalpane 'pekṣatvam /
-
-### Section 1020
-
-/ nānagnitvam atra vāṣpasya /
-
-### Section 1021
-
-/ [19b4] samyamktvasaṃkhyām agninā kalpane phalānāṃ kalpane samudāyarūpasya tantrīkaraṇam /
-
-### Section 1022
-
-/ naikataḥ pradeśāt samudāyasya sambhāvanotthānam /
-
-### Section 1023
-
-/ kṛtatvaṃ kalpānāṃ bhikṣukṛtyatā /
-
-### Section 1024
-
-/ bhūmo cākalpikāyām /
-
-### Section 1025
-
-/ nānabhikṣitaṃ śītena vāriṇā sāptāhikaṃ yāvaj jīvakam abhyavaharet /
-
-### Section 1026
-
-/ nābhinnam etena yāmikam /
+/ nābhinnam etena yāmikam / // 2.1026 //
 
 // [iti] bījaprarohanāśanam // 12 //
 
-#### **(Vin_2,4,13) kṣepaṇe /
+### 1027\. \*\*(2,4,13) kṣepaṇe /
 
-/ [19b5] dvādaśānāṃ pudgalānāṃ kartṛtvam /
+/ dvādaśānāṃ pudgalānāṃ kartṛtvam / // 2.1027 //
 
-### Section 1028
+/ asammatānām api / // 2.1028 //
 
-/ asammatānām api /
+/ pratisrabdhaprayogānāṃ ca / // 2.1029 //
 
-### Section 1029
+/ avadhyāne vā svagatenārthena saśrutaṃ kṣepe vā paravyapadeśena / // 2.1030 //
 
-/ pratisrabdhaprayogānāṃ ca /
+/ maulasya gaṇite / // 2.1031 //
 
-### Section 1030
+/ anyatra duṣkṛtasya / // 2.1032 //
 
-/ avadhyāne vā svagatenārthena saśrutaṃ kṣepe vā paravyapadeśena /
+/ nāsamartham aplasyāpy adhivāsanāyāmīrayet / // 2.1033 //
 
-### Section 1031
+### Chapter 1034
 
-/ maulasya gaṇite /
-
-### Section 1032
-
-/ anyatra duṣkṛtasya /
-
-### Section 1033
-
-/ nāsamartham aplasyāpy adhivāsanāyāmīrayet /
-
-### Section 1034
-
-/ na svayam enaṃ dveṣyaḥ karmaṇi yujjīta /
+/ na svayam enaṃ dveṣyaḥ karmaṇi yujjīta / // 2.1034 //
 
 // [iti] kṣepaṇam // 13 //
 
-#### **(Vin_2,4,14) ājñāviheṭhane /
+### 1035\. \*\*(2,4,14) ājñāviheṭhane /
 
-/ [20a1] na na gaṇyeyuś codanatājñā tūṣṇīṃ bhāvaviheṭhakoktapudgalasamukhāvadhāyakaparavyapadeśakṣepakān /
+/ na na gaṇyeyuś codanatājñā tūṣṇīṃ bhāvaviheṭhakoktapudgalasamukhāvadhāyakaparavyapadeśakṣepakān / // 2.1035 //
 
-### Section 1036
+/ jñāpanena / // 2.1036 //
 
-/ jñāpanena /
+/ bhikṣvājñāviheṭhane / // 2.1037 //
 
-### Section 1037
+/ tacchandena / // 2.1038 //
 
-/ bhikṣvājñāviheṭhane /
+/ anyoktyā duṣkṛtaṃ tūṣṇīmbhāvena / // 2.1039 //
 
-### Section 1038
+/ na smarāmīti ca / // 2.1040 //
 
-/ tacchandena /
+/ na ced duḥkham ākhyeyam / // 2.1041 //
 
-### Section 1039
+/ tasmād vadhyadarśanaparipraśne viyapa tāvat pānīyaṃtāvat piba viśrāmya tāvan na paśyāmi na khaṃ vā paramārthataḥ sattvaṃ napaśyāmi vadhyaś cet yuktāv anāpattiḥ / // 2.1042 //
 
-/ anyoktyā duṣkṛtaṃ tūṣṇīmbhāvena /
+/ na yatra sākṣitvena karaṇam āpatet tatrāvasthānaṃ bhajeta / // 2.1043 //
 
-### Section 1040
+### Chapter 1044
 
-/ na smarāmīti ca /
-
-### Section 1041
-
-/ na ced duḥkham ākhyeyam /
-
-### Section 1042
-
-/ tasmād vadhyadarśanaparipraśne viyapa tāvat pānīyaṃtāvat piba viśrāmya tāvan na paśyāmi [20a2] na khaṃ vā paramārthataḥ sattvaṃ napaśyāmi vadhyaś cet yuktāv anāpattiḥ /
-
-### Section 1043
-
-/ na yatra sākṣitvena karaṇam āpatet tatrāvasthānaṃ bhajeta /
-
-### Section 1044
-
-/ nākṛtovaghātadvārabandhaḥ sākṣepaṃ dadyāt /
+/ nākṛtovaghātadvārabandhaḥ sākṣepaṃ dadyāt / // 2.1044 //
 
 // [iti] ājñāviheṭhanam // 14 //
 
-#### **(Vin_2,4,15) śayāsane /
+### 1045\. \*\*(2,4,15) śayāsane /
 
-/ mañcapīṭhavṛśikocakabimbopadhānacaturasrakam iti śayyāsanam /
+/ mañcapīṭhavṛśikocakabimbopadhānacaturasrakam iti śayyāsanam / // 2.1045 //
 
-### Section 1046
+/ ekānna pañcāśad vyāmāstadupavicāraḥ / // 2.1046 //
 
-/ ekānna pañcāśad vyāmāstadupavicāraḥ /
+/ dvārakoṣṭhakāt parivṛte / // 2.1047 //
 
-### Section 1047
+/ tad atikramāya vismṛtyāpi prasthānam antaś ca svapnasamāpatyādinā viparokṣībhāvaḥ / // 2.1048 //
 
-/ dvārakoṣṭhakāt parivṛte /
+/ prāk saṃbhedāt prayogaḥ / // 2.1049 //
 
-### Section 1048
+/ saṃbhede 'tikramaś ca niṣṭhānam / // 2.1050 //
 
-/ tad atikra[20a3]māya vismṛtyāpi prasthānam antaś ca svapnasamāpatyādinā viparokṣībhāvaḥ /
+/ naite kṛtakārito dvārasya / // 2.1051 //
 
-### Section 1049
+/ nāvalokitabhikṣau na saṃkaṭaprāptasya / // 2.1052 //
 
-/ prāk saṃbhedāt prayogaḥ /
+/ kārakavad bhogaḥ / // 2.1053 //
 
-### Section 1050
+/ dvayor ekatra niṣāde paścād utthāyinaḥ karaṇīyavattā / // 2.1054 //
 
-/ saṃbhede 'tikramaś ca niṣṭhānam /
+/ samaṃ cen navakasya / // 2.1055 //
 
-### Section 1051
+/ tulyatāyām ubhayoḥ / // 2.1056 //
 
-/ naite kṛtakārito dvārasya /
+/ alajjisāntarajīrṇaglānānupasaṃpannānām anavalokyam atra / // 2.1057 //
 
-### Section 1052
+/ eṣa vihāraḥ paśya cedaṃ śayanāsaṃ gṛhāṇa cāpāvaraṇīdānam ity avalokanāni / // 2.1058 //
 
-/ nāvalokitabhikṣau na saṃkaṭaprāptasya /
+/ saṃbhedās trayo vātena parivarttanaṃ vṛṣṭyā puṭāntaraprāpti[ḥ] dīpikābhiś ca / // 2.1059 //
 
-### Section 1053
+/ śayanāsanatvaṃ sāṃghikatā tasya svayaṃniyuktakṛtatopanikṣepasyābhyavakāśa iti kartṛṇi / // 2.1060 //
 
-/ kārakavad bhogaḥ /
+/ maulasya niṣṭhāne / // 2.1061 //
 
-### Section 1054
+/ prayoge duṣkṛtasya / // 2.1062 //
 
-/ dvayor ekatra niṣāde paścād utthāyinaḥ karaṇīyavattā /
+/ etat tāvat kālam antaram anyenādhiṣṭhite / // 2.1063 //
 
-### Section 1055
+/ paudgalike ca / // 2.1064 //
 
-/ samaṃ cen navakasya /
+/ uttaratra ca catuṣke / // 2.1065 //
 
-### Section 1056
+/ naivāspṛśyatāyām / // 2.1066 //
 
-/ tulyatāyām ubhayoḥ /
+/ piṇḍāya cet praviṣajyāpraviṣṭe vātavarṣam āgacched vihārasthāḥ praveśayeyuḥ / // 2.1067 //
 
-### Section 1057
+/ āhṛtya praviṣṭaṃ āgacchet / // 2.1068 //
 
-/ alajjisā[20a4]ntarajīrṇaglānānupasaṃpannānām anavalokyam atra /
+/ naitad arthatāyām adoṣo hvāso vā / // 2.1069 //
 
-### Section 1058
+/ vismṛtya ced bahusamatikrāntādhvano gato vā smṛtiṃ labheta na bhūya evaṃ kariṣyāmīti cittam utpādayed vācaṃ ca bhāṣeta / // 2.1070 //
 
-/ eṣa vihāraḥ paśya cedaṃ śayanāsaṃ gṛhāṇa cāpāvaraṇīdānam ity avalokanāni /
+/ pratipathitañ ced bhikṣum ārāgayedudhārāyainaṃ prārthayet / // 2.1071 //
 
-### Section 1059
+/ kartṛtvaṃ prāptatāyām atra yena pratijñātaṃ prakramiṣannāvasād asaṃkaṭaprāpto 'bhisaṃkṣipet śayanāsanam / // 2.1072 //
 
-/ saṃbhedās trayo vātena parivarttanaṃ vṛṣṭyā puṭāntaraprāpti[ḥ] dīpikābhiś ca /
+/ prasphoṭya malinañ cet / // 2.1073 //
 
-### Section 1060
+/ arpayetainam / // 2.1074 //
 
-/ śayanāsanatvaṃ sāṃghikatā tasya svayaṃniyuktakṛtatopanikṣepasyābhyavakāśa iti kartṛṇi /
+/ avalokanam anya eva kruvīta bhikṣoḥ / // 2.1075 //
 
-### Section 1061
+/ abhāve śrāmaṇerasya / // 2.1076 //
 
-/ maulasya niṣṭhāne /
+/ tasyāpi gṛhapateḥ / // 2.1077 //
 
-### Section 1062
+/ sarvābhāve caturdiśaṃ vyavalokyāpāvaraṇīṃ gopayitvā prakrāmet / // 2.1078 //
 
-/ prayoge duṣkṛtasya /
+/ antaramārge ced bhikṣuṃ paśyet taṃ pradeśam asmai brūyāt / // 2.1079 //
 
-### Section 1063
+/ dvāre ced antargṛhopanimantraṇāyāṃ badha āgacchet kuḍyasya mūle vṛkṣasya vā nidhāyādhvani praviśet / // 2.1080 //
 
-/ [20a5] etat tāvat kālam antaram anyenādhiṣṭhite /
+/ dadyus tatrāsanāni / // 2.1081 //
 
-### Section 1064
+/ na svayam ānayeyuḥ / // 2.1082 //
 
-/ paudgalike ca /
+/ āgārikaḥ śrāmaṇerāṇām etat / // 2.1083 //
 
-### Section 1065
+/ abhāve cāvalokya gṛhiṇamānayanārtham āgamanam / // 2.1084 //
 
-/ uttaratra ca catuṣke /
+/ sthāpayeyuḥ gacchan vayam āneṣyāma iti bruvatsu / // 2.1085 //
 
-### Section 1066
+/ ni[ḥ]śrayakaraṇīyais tair anānītāv ānayane / // 2.1086 //
 
-/ naivāspṛśyatāyām /
+/ abhāve svayam / // 2.1087 //
 
-### Section 1067
+/ sarvatāyāṃ gaṇḍim ākoṭya / // 2.1088 //
 
-/ piṇḍāya cet praviṣajyāpraviṣṭe vātavarṣam āgacched vihārasthāḥ praveśayeyuḥ /
+/ dadyur vihāre / // 2.1089 //
 
-### Section 1068
+/ nimantraṇkarebhyaḥ svārthaṃ yācñ[ā]yām āsanāni / // 2.1090 //
 
-/ āhṛtya praviṣṭaṃ āgacchet /
+/ bhikṣuś ceṣām ārakṣāyai sthāpayeyuḥ / // 2.1091 //
 
-### Section 1069
+/ ekānte 'sau tiṣṭhet svakarma kurvann avadhānadānañ ca / // 2.1092 //
 
-/ naitad arthatāyām adoṣo hvāso vā /
+/ prakrānteṣu praveśanam / // 2.1093 //
 
-### Section 1070
+/ śocanaṃ nāśitānāṃ vakkasenādbhiḥ / // 2.1094 //
 
-/ vismṛtya ced bahusamatikrāntādhvano gato vā smṛtiṃ labheta na bhūya evaṃ kariṣyāmīti cittam utpā[20b1]dayed vācaṃ ca bhāṣeta /
+/ snehinopasnānena / // 2.1095 //
 
-### Section 1071
+/ aśucinā mṛdoṣāṭukena gomayena vā / // 2.1096 //
 
-/ pratipathitañ ced bhikṣum ārāgayedudhārāyainaṃ prārthayet /
+/ chittir aśuddhau vātasya / // 2.1097 //
 
-### Section 1072
+/ gṛhiṇā niṣādya praveśitasya dṛṣṭaḥ praveśyatvam / // 2.1098 //
 
-/ kartṛtvaṃ prāptatāyām atra yena pratijñātaṃ prakramiṣannāvasād asaṃkaṭaprāpto 'bhisaṃkṣipet śayanāsanam /
+/ jīraś ced glāno vopadhivārikasya / // 2.1099 //
 
-### Section 1073
+/ ākhyeyatvaṃ tasya / // 2.1100 //
 
-/ prasphoṭya malinañ cet /
+/ glānam avalokayet sarvaḥ / // 2.1101 //
 
-### Section 1074
+/ niṣadya / // 2.1102 //
 
-/ arpayetainam /
+/ na tatrāsanaṃ gṛhītvā gacchet / // 2.1103 //
 
-### Section 1075
+/ upasthāyako glānasya tatrāsanāny upasthāpayet / // 2.1104 //
 
-/ avalokanam anya eva kruvīta bhikṣoḥ /
+/ kuśalapakṣāpagacchaty ācāryopādhyāye na ca ced anyathā vṛddhiḥ kuśalapakṣasya pṛṣṭhato gacchet / // 2.1105 //
 
-### Section 1076
+/ svayam asmāyāsanaṃ nayet / // 2.1106 //
 
-/ abhāve śrāmaṇerasya /
+/ nāpṛṣṭvā gatim / // 2.1107 //
 
-### Section 1077
+/ svayam eva caitad ānayet / // 2.1108 //
 
-/ tasyāpi gṛhapateḥ /
+/ abhyavakāśadharmaśravaṇe vātavarṣapraveśanaṃ śayanāsanasya / // 2.1109 //
 
-### Section 1078
+// svayam aśakto gurutayā vṛttānāṃ navakaiḥ saha parivṛttiḥ / // 2.1110 //
 
-/ sarvābhāve caturdiśaṃ [20b2] vyavalokyāpāvaraṇīṃ gopayitvā prakrāmet /
+/ sākena sārdhaṃ [sthā]payeyuḥ / // 2.1111 //
 
-### Section 1079
+/ dadyur vihārāntare yācyamānaṃ śayanāsanaṃ vastrañ ca / // 2.1112 //
 
-/ antaramārge ced bhikṣuṃ paśyet taṃ pradeśam asmai brūyāt /
+/ na cet vṛṣṭir varṣāśaṃkitā vā / // 2.1113 //
 
-### Section 1080
+/ vātavarṣa n ced antarmārge syād vṛkṣasya mūle kuḍyasya vā sthalaṃ kuryuḥ / // 2.1114 //
 
-/ dvāre ced antargṛhopanimantraṇāyāṃ badha āgacchet kuḍyasya mūle vṛkṣasya vā nidhāyādhvani praviśet /
+/ pracchādayeyuś ca vastreṇaikena pratyavareṇa / // 2.1115 //
 
-### Section 1081
+/ vihāraṃ nītvā vastrāṇāṃ śoṣaṇaṃ / // 2.1116 //
 
-/ dadyus tatrāsanāni /
+/ dagdhāv uḍhau ca sāṃghikasyāpi niṣkāsanaṃ / // 2.1117 //
 
-### Section 1082
+/ vṛtte svapātracīvaraniskāsane / // 2.1118 //
 
-/ na svayam ānayeyuḥ /
+/ niṣkāṣitasya bhikṣum ārakṣāyai sthāpayeyur asamarthataraṃ / // 2.1119 //
 
-### Section 1083
+/ nāsāhyatāyāṃ praviśeyuḥ // śayanāsanaprāyaś cittikaṃ // 2.1120 //
 
-/ āgārikaḥ śrāmaṇerāṇām etat /
+### 1121\. \*\*(2,4,16) saṃstare
 
-### Section 1084
+// kṛtaṃ saṃstaram antargṛhe ..c chorayeyur avalokya gṛhapatiṃ\* // 2.1121 //
 
-/ abhāve cāvalokya gṛhiṇamānayanā[20b3]rtham āgamanam /
+/ araṇe vikopayeyur vā / // 2.1122 //
 
-### Section 1085
+/ kṛtatvam asya śironte pādānte vā kṛtatve / // 2.1123 //
 
-/ sthāpayeyuḥ gacchan vayam āneṣyāma iti bruvatsu /
+/ cīvaraśoṣanāyāpi tṛṇaprajñapteś choryatā / // 2.1124 //
 
-### Section 1086
+/ dānaṃ mṛgayate pratijñātac choraṇāya / // 2.1125 //
 
-/ ni[ḥ]śrayakaraṇīyais tair anānītāv ānayane /
+/ prajñāpayeyuc caṃkrameṣu ghṛṣṭotalayos tṛṇāni / // 2.1126 //
 
-### Section 1087
+/ teṣām api choryatāṃ / // 2.1127 //
 
-/ abhāve svayam /
+/ utsarge choryasya choraṇam agatasyākaraṇīyatāṃ / // 2.1128 //
 
-### Section 1088
+/ anyadā kālena kālaṃ pratyevekṣaṇaṃ parivartanañ ca / // 2.1129 //
 
-/ sarvatāyāṃ gaṇḍim ākoṭya /
+/ snigdhamadhuramṛttike nvahaṃ / // 2.1130 //
 
-### Section 1089
+/ anupakṣam anyatra / // 2.1131 //
 
-/ dadyur vihāre /
+/ avabadhya rajvā vṛkṣe valalambya caṃkrame(yu)ṣu kakṣapiṇḍakānāṃ sthāpanaṃ / // 2.1132 //
 
-### Section 1090
+/ karpare gomayaṃ sthāpayet\* / // 2.1133 //
 
-/ nimantraṇkarebhyaḥ svārthaṃ yācñ[ā]yām āsanāni /
+/ prāg gataṃ prāk prakramiṣyanty asmāt tulyatvaṃ sāhyopabhoge / // 2.1134 //
 
-### Section 1091
+/ tatpatīnāñ cāsāṃghike valokyatvaṃ / // 2.1135 //
 
-/ bhikṣuś ceṣām ārakṣāyai sthāpayeyuḥ /
+### Chapter 1136
 
-### Section 1092
+/ sāṃghikavihāratvam agaḍavālukālikatādy ātmakaḥtvaṃ tatra // 2.1136 //
 
-/ ekānte 'sau tiṣṭhet svakarma kurva[20b4]nn avadhānadānañ ca /
+[śūc]ādīnavayogyatvaṃ bhūme svayaṃniyuktakṛta(ta)saṃstarasyotakartṛṇi // saṃstaraprāyaś cittika //
 
-### Section 1093
+### 1137\. \*\*(2,4,17) vihāre
 
-/ prakrānteṣu praveśanam /
+// bhikṣutvasāṃghikavihāratayoḥ kartṛtvaṃ / // 2.1137 //
 
-### Section 1094
+/ na cet tatsaṃbādhasaṃghasaṃkṣobhajanmānupaśamapraticikirṣaṇ[e] /# // 2.1138 //
 
-/ śocanaṃ nāśitānāṃ vakkasenādbhiḥ /
+/ pareṇāpi parānuvṛtyā ca / // 2.1139 //
 
-### Section 1095
+/ śikṣamāṇaśrāmaṇeraśrāmaṇerikāṇāṃ duṣkṛtasya / // 2.1140 //
 
-/ snehinopasnānena /
+/ āsāṃ ca / // 2.1141 //
 
-### Section 1096
+/ hāsyena ca / // 2.1142 //
 
-/ aśucinā mṛdoṣāṭukena gomayena vā /
+/ gṛhiṇām apuṇyasya bahunaḥ / // 2.1143 //
 
-### Section 1097
+/ niṣkarṣaṇaṃ // vṛta // 2.1144 //
 
-/ chittir aśuddhau vātasya /
+// ārūḍhatāyāṃ / // 2.1145 //
 
-### Section 1098
+/ bhikṣuṇā sāṃghikavihārasthānasya / // 2.1146 //
 
-/ gṛhiṇā niṣādya praveśitasya dṛṣṭaḥ praveśyatvam /
+/ anupraskandya muktvā glānyabhayavaśatām ārūḍhau / // 2.1147 //
 
-### Section 1099
+/ nidarśanam etad viheṭhanachandena bhikṣor viheṭhanānāṃ / // 2.1148 //
 
-/ jīraś ced glāno vopadhivārikasya /
+/ anupraskandyāpātaḥ// 2.1149 //
 
-### Section 1100
+/ sāṃghikavihāropariṣṭatalakatvaṃ kartṛ / // 2.1150 //
 
-/ ākhyeyatvaṃ tasya /
+/ na cet pāriṇāmikatvaṃ phalakatadvidhachada[na]tā vā / // 2.1151 //
 
-### Section 1101
+/ kīlapādakatvaṃ ..[ḍa]cākramaṇīyasya / // 2.1152 //
 
-/ glānam avalokayet sarvaḥ /
+/ muktvottānatāṃ / // 2.1153 //
 
-### Section 1102
+/ dattapratipādakatvañ ca / // 2.1154 //
 
-/ niṣadya /
+/ ākrāntau // vṛtā // 2.1155 //
 
-### Section 1103
+// āhāryapādakāhoha// 2.1156 //
 
-/ na tatrā[20b5]sanaṃ gṛhītvā gacchet /
+// svaparibhogārtha tato nyatra / // 2.1157 //
 
-### Section 1104
+/ saprāṇakopabhogaḥ // 2.1158 //
 
-/ upasthāyako glānasya tatrāsanāny upasthāpayet /
+// dvārakoṣadāna saṃpādayet\* / // 2.1159 //
 
-### Section 1105
+/ argaḍakānāñ ca / // 2.1160 //
 
-/ kuśalapakṣāpagacchaty ācāryopādhyāye na ca ced anyathā vṛddhiḥ kuśalapakṣasya pṛṣṭhato gacchet /
+/ vātāyanānāṃ mokṣaṃ / // 2.1161 //
 
-### Section 1106
+/ vihārasya kartṛtvaṃ / // 2.1162 //
 
-/ svayam asmāyāsanaṃ nayet /
+/ catuṣṭayasyeryapathānāṃ [mā]trasya / // 2.1163 //
 
-### Section 1107
+/ na cet sarvatvena śailaḥ pakvaśailo dārumayo vā / // 2.1164 //
 
-/ nāpṛṣṭvā gatim /
+/ chādanañ codakatrāṇena / // 2.1165 //
 
-### Section 1108
+/ kṛtaṃ paśyāmi niṣṭhitaṃ cety anuktasya dānapatinā / // 2.1166 //
 
-/ svayam eva caitad ānayet /
+/ trayād ūrdham iṣṭakāparyāyadānasaṃpādane / // 2.1167 //
 
-### Section 1109
+/ pareṇāpi / // 2.1168 //
 
-/ abhyavakāśadharmaśravaṇe vātavarṣapraveśanaṃ śayanāsanasya /
+/ taddine / // 2.1169 //
 
-### Section 1110
+/ anyatrāpi niṣkardamāt\* / // 2.1170 //
 
-[21a1] // svayam aśakto gurutayā vṛttānāṃ navakaiḥ saha parivṛttiḥ /
+/ amuktatve codakabhramāṇāṃ / // 2.1171 //
 
-### Section 1111
+/ adattatve vā khātamūlapādasya / // 2.1172 //
 
-/ sākena sārdhaṃ [sthā]payeyuḥ /
-
-### Section 1112
-
-/ dadyur vihārāntare yācyamānaṃ śayanāsanaṃ vastrañ ca /
-
-### Section 1113
-
-/ na cet vṛṣṭir varṣāśaṃkitā vā /
-
-### Section 1114
-
-/ vātavarṣa n ced antarmārge syād vṛkṣasya mūle kuḍyasya vā sthalaṃ kuryuḥ /
-
-### Section 1115
-
-/ pracchādayeyuś ca vastreṇaikena pratyavareṇa /
-
-### Section 1116
-
-/ vihāraṃ nītvā vastrāṇāṃ śoṣaṇaṃ /
-
-### Section 1117
-
-/ dagdhāv uḍhau ca sāṃ[21a2]ghikasyāpi niṣkāsanaṃ /
-
-### Section 1118
-
-/ vṛtte svapātracīvaraniskāsane /
-
-### Section 1119
-
-/ niṣkāṣitasya bhikṣum ārakṣāyai sthāpayeyur asamarthataraṃ /
-
-### Section 1120
-
-/ nāsāhyatāyāṃ praviśeyuḥ //
-
-śayanāsanaprāyaś cittikaṃ //
-
-#### **(Vin_2,4,16) saṃstare
-
-// kṛtaṃ saṃstaram antargṛhe ..c chorayeyur avalokya gṛhapatiṃ*
-
-### Section 1122
-
-/ araṇe vikopayeyur vā /
-
-### Section 1123
-
-/ kṛtatvam asya śironte pādānte vā kṛtatve /
-
-### Section 1124
-
-/ cīvaraśoṣanā[21a3]yāpi tṛṇaprajñapteś choryatā /
-
-### Section 1125
-
-/ dānaṃ mṛgayate pratijñātac choraṇāya /
-
-### Section 1126
-
-/ prajñāpayeyuc caṃkrameṣu ghṛṣṭotalayos tṛṇāni /
-
-### Section 1127
-
-/ teṣām api choryatāṃ /
-
-### Section 1128
-
-/ utsarge choryasya choraṇam agatasyākaraṇīyatāṃ /
-
-### Section 1129
-
-/ anyadā kālena kālaṃ pratyevekṣaṇaṃ parivartanañ ca /
-
-### Section 1130
-
-/ snigdhamadhuramṛttike nvahaṃ /
-
-### Section 1131
-
-/ anupakṣam anyatra /
-
-### Section 1132
-
-/ avabadhya ra[21a4]jvā vṛkṣe valalambya caṃkrame(yu)ṣu kakṣapiṇḍakānāṃ sthāpanaṃ /
-
-### Section 1133
-
-/ karpare gomayaṃ sthāpayet* /
-
-### Section 1134
-
-/ prāg gataṃ prāk prakramiṣyanty asmāt tulyatvaṃ sāhyopabhoge /
-
-### Section 1135
-
-/ tatpatīnāñ cāsāṃghike valokyatvaṃ /
-
-### Section 1136
-
-/ sāṃghikavihāratvam agaḍavālukālikatādy ātmakaḥtvaṃ tatra
-
-[śūc]ādīnavayogyatvaṃ bhūme svayaṃniyuktakṛta(ta)saṃstarasyotakartṛṇi
-// saṃstaraprāyaś cittika //
-
-#### **(Vin_2,4,17) vihāre
-
-// [21a5]bhikṣutvasāṃghikavihāratayoḥ kartṛtvaṃ /
-
-### Section 1138
-
-/ na cet tatsaṃbādhasaṃghasaṃkṣobhajanmānupaśamapraticikirṣaṇ[e] /#
-
-### Section 1139
-
-/ pareṇāpi parānuvṛtyā ca /
-
-### Section 1140
-
-/ śikṣamāṇaśrāmaṇeraśrāmaṇerikāṇāṃ duṣkṛtasya /
-
-### Section 1141
-
-/ āsāṃ ca /
-
-### Section 1142
-
-/ hāsyena ca /
-
-### Section 1143
-
-/ gṛhiṇām apuṇyasya bahunaḥ /
-
-### Section 1144
-
-/ niṣkarṣaṇaṃ // vṛta
-
-### Section 1145
-
-// ārūḍhatāyāṃ /
-
-### Section 1146
-
-/ bhikṣuṇā sāṃghikavihārasthānasya /
-
-### Section 1147
-
-/ [21b1]anupraskandya muktvā glānyabhayavaśatām ārūḍhau /
-
-### Section 1148
-
-/ nidarśanam etad viheṭhanachandena bhikṣor viheṭhanānāṃ /
-
-### Section 1149
-
-/ anupraskandyāpātaḥ//
-
-### Section 1150
-
-/ sāṃghikavihāropariṣṭatalakatvaṃ kartṛ /
-
-### Section 1151
-
-/ na cet pāriṇāmikatvaṃ phalakatadvidhachada[na]tā vā /
-
-### Section 1152
-
-/ kīlapādakatvaṃ ..[ḍa]cākramaṇīyasya /
-
-### Section 1153
-
-/ muktvottānatāṃ /
-
-### Section 1154
-
-/ dattapratipādakatvañ ca /
-
-### Section 1155
-
-/ ākrāntau // vṛtā
-
-### Section 1156
-
-// [21b2] āhāryapādakāhoha//
-
-### Section 1157
-
-// svaparibhogārtha tato nyatra /
-
-### Section 1158
-
-/ saprāṇakopabhogaḥ //
-
-### Section 1159
-
-// dvārakoṣadāna saṃpādayet* /
-
-### Section 1160
-
-/ argaḍakānāñ ca /
-
-### Section 1161
-
-/ vātāyanānāṃ mokṣaṃ /
-
-### Section 1162
-
-/ vihārasya kartṛtvaṃ /
-
-### Section 1163
-
-/ catuṣṭayasyeryapathānāṃ [mā]trasya /
-
-### Section 1164
-
-/ na cet sarvatvena śailaḥ pakvaśailo dārumayo vā /
-
-### Section 1165
-
-/ chādanañ codakatrāṇena /
-
-### Section 1166
-
-/ kṛtaṃ paśyāmi niṣṭhitaṃ cety anuktasya [21b3]dānapatinā /
-
-### Section 1167
-
-/ trayād ūrdham iṣṭakāparyāyadānasaṃpādane /
-
-### Section 1168
-
-/ pareṇāpi /
-
-### Section 1169
-
-/ taddine /
-
-### Section 1170
-
-/ anyatrāpi niṣkardamāt* /
-
-### Section 1171
-
-/ amuktatve codakabhramāṇāṃ /
-
-### Section 1172
-
-/ adattatve vā khātamūlapādasya /
-
-### Section 1173
-
-/ aupariṣṭasya vā dvārakośasya /
-
-### Section 1174
+/ aupariṣṭasya vā dvārakośasya / // 2.1173 //
 
 / nirdoṣam ādyāt pūrvaṃ /  
-vihāraprāyaś cittikaḥ // / vṛta
+vihāraprāyaś cittikaḥ // / vṛta // 2.1174 //
 
-#### **(Vin_2,4,18) asammatāvavāde /
+### 1175\. \*\*(2,4,18) asammatāvavāde /
 
-// aparājitaṃ sūtraṃvinayamātṛkādharam a[21b4]nunaviṃ*śativarṣaṃ nāgaralapitam upanāmitakāyatve bhikṣuṇyā kṛtapratikriyāṃ bhikṣuṇyavavādakaṃ saṃmanyeran* /
+// aparājitaṃ sūtraṃvinayamātṛkādharam anunaviṃ\*śativarṣaṃ nāgaralapitam upanāmitakāyatve bhikṣuṇyā kṛtapratikriyāṃ bhikṣuṇyavavādakaṃ saṃmanyeran\* / // 2.1175 //
 
-### Section 1176
+/ poṣadhe pañcadaśām antasīmni / // 2.1176 //
 
-/ poṣadhe pañcadaśām antasīmni /
+/ abhāve sūtrādidharasya pravṛttaprātimokṣaṃ / // 2.1177 //
 
-### Section 1177
+/ tasyāpi pārājayikasaṃprakāśanaṃ / // 2.1178 //
 
-/ abhāve sūtrādidharasya pravṛttaprātimokṣaṃ /
+/ gurudharmāṇām bā / // 2.1179 //
 
-### Section 1178
+/ paścimakaḥ ka[ści]d vo bhaganyaḥ / // 2.1180 //
 
-/ tasyāpi pārājayikasaṃprakāśanaṃ /
+/ samagro bhikṣuṇīsaṃghaḥ pariśuddhasamaveto navadyo mā vaḥ kaścid asaṃmata<<ḥ>> saṃghena pudgalo vavadate saṃghād va āgacchati pudgalo vavādako na vaḥ kaścid utsahate bhikṣur avavadituṃ saṃghād vo vavādānuśāsanī apramādena bhaginyaḥ / // 2.1181 //
 
-### Section 1179
+/ sampādayetety asya / // 2.1182 //
 
-/ gurudharmāṇām bā /
+/ muktvottaradharmaprabhāvavantaṃ / // 2.1183 //
 
-### Section 1180
+/ ekenāpi vinā tassa<\<asa>>mmatasya ca bhikṣuṇya[va]vādena pūrvaṃ sammata..syāsammatatvaṃ / // 2.1184 //
 
-/ paścimakaḥ ka[ści]d vo bhaganyaḥ /
+/ nirdoṣam apūrau saṃghasyārhasya / / yācñāyāṃ / // 2.1185 //
 
-### Section 1181
+/ tasyāñ ca // asammatāvavādaḥ // vṛta // 2.1186 //
 
-/ samagro bhikṣuṇīsaṃghaḥ pariśuddhasamaveto navadyo mā [21b5]vaḥ kaścid asaṃmata<<ḥ>> saṃghena pudgalo vavadate saṃghād va āgacchati pudgalo vavādako na vaḥ kaścid utsahate bhikṣur avavadituṃ saṃghād vo vavādānuśāsanī apramādena bhaginyaḥ /
+### 1187\. \*\*(2,4,19) astamitāvavāde /
 
-### Section 1182
+/ astamitāyāṃ / // 2.1187 //
 
-/ sampādayetety asya /
+/ muktvā sarvarātrikaṃ dharmaśravaṇaṃ bhikṣuṇyavavāde / // 2.1188 //
 
-### Section 1183
+### Chapter 1189
 
-/ muktvottaradharmaprabhāvavantaṃ /
-
-### Section 1184
-
-/ ekenāpi vinā tassa<<asa>>mmatasya ca bhikṣuṇya[va]vādena pūrvaṃ sammata..syāsammatatvaṃ /
-
-### Section 1185
-
-/ nirdoṣam apūrau saṃghasyārhasya [22a1] / / yācñāyāṃ /
-
-### Section 1186
-
-/ tasyāñ ca //
-
-asammatāvavādaḥ // vṛta
-
-#### **(Vin_2,4,19) astamitāvavāde /
-
-/ astamitāyāṃ /
-
-### Section 1188
-
-/ muktvā sarvarātrikaṃ dharmaśravaṇaṃ bhikṣuṇyavavāde /
-
-### Section 1189
-
-/ na ced apāvṛtadvāras tadā tatbhūtasyāgrato vihārasya varṣakaḥ /
+/ na ced apāvṛtadvāras tadā tatbhūtasyāgrato vihārasya varṣakaḥ / // 2.1189 //
 
 / astamitāvavādaḥ //
 
-#### **(Vin_2,4,20) āmiṣakiñcitkāvavāde /
+### 1190\. \*\*(2,4,20) āmiṣakiñcitkāvavāde /
 
-/ kuryād vaiśāradyāya dharmapraripṛcchāyāṃ bhikṣo bhikṣuṇyāmiṣopasaṃhāraṃ /
+/ kuryād vaiśāradyāya dharmapraripṛcchāyāṃ bhikṣo bhikṣuṇyāmiṣopasaṃhāraṃ / // 2.1190 //
 
-### Section 1191
+/ aṣkuñcakapariaṭṭik[a]loṭhakam urūcikānāñ ca / // 2.1191 //
 
-/ aṣkuñcakaparia[22a2]ṭṭik[a]loṭhakam urūcikānāñ ca /
+/ gṛhṇītādo bhikṣuḥ / // 2.1192 //
 
-### Section 1192
+/ bhikṣor atathābhūtasyāmiṣakiñcitakahetor bhikṣuṇīr avavadatīti vivāde // āmiṣakiñcitkāvavādaḥ // vṛta // 2.1193 //
 
-/ gṛhṇītādo bhikṣuḥ /
+### 1194\. \*\*(2,4,21) cīvarakaraṇam /
 
-### Section 1193
+// ajñātikatāyāṃ bhikṣuṇyāḥ / // 2.1194 //
 
-/ bhikṣor atathābhūtasyāmiṣakiñcitakahetor bhikṣuṇīr avavadatīti vivāde //
+/ syutau cīvarasya // cīvarakaraṇaṃ // vṛta // 2.1195 //
 
-āmiṣakiñcitkāvavādaḥ // vṛta
+### 1196\. \*\*(2,4,22) cīvarapradāne /
 
-#### **(Vin_2,4,21) cīvarakaraṇam /
+// dattau / // 2.1196 //
 
-// ajñātikatāyāṃ bhikṣuṇyāḥ /
+/ apaṭakapradāne / // 2.1197 //
 
-### Section 1195
+/ na cet\* mūṣitāyai saubhāṣiṇikasyopasaṃpadyamānāyai parivartakena vā // cīvarapradānaṃ // 2.1198 //
 
-/ syutau cīvarasya //
+### 1199\. \*\*(2,4,23) bhikṣuṇīkajalayānoḍhau /
 
-cīvarakaraṇaṃ // vṛta
+/ vāhayeyuḥ pātheyaṃ / // 2.1199 //
 
-#### **(Vin_2,4,22) cīvarapradāne /
+/ kalpakārakalpakārīśrāmaṇeraśrāmaṇerībhiḥ / // 2.1200 //
 
-// dattau /
+/ nyāyyam itaretarapatheyavahanaṃ bhikṣubhikṣuṇīnāṃ / // 2.1201 //
 
-### Section 1197
+/ anyo nyapratigrāhaṇañ ca / // 2.1202 //
 
-/ apaṭakapradāne /
+/ na glānaṃ / // 2.1203 //
 
-### Section 1198
+/ sabrahmacāriṇam adhvani chorayeyuḥ / // 2.1204 //
 
-/ na cet* mūṣitāyai saubhāṣiṇikasyopasaṃpadyamānāyai pari[22a3]vartakena vā //
+/ vaheyur enaṃ / // 2.1205 //
 
-cīvarapradānaṃ //
+/ eva[ṃ] bhikṣuṇyaḥ / // 2.1206 //
 
-#### **(Vin_2,4,23) bhikṣuṇīkajalayānoḍhau /
+/ kuryur atra parasparaṃ sāhāyyaḥṃ\* / // 2.1207 //
 
-/ vāhayeyuḥ pātheyaṃ /
+/ śirontagrahaṇena / // 2.1208 //
 
-### Section 1200
+/ grāmaprāptānām adoṣaṃ prakramaṇaṃ / // 2.1209 //
 
-/ kalpakārakalpakārīśrāmaṇeraśrāmaṇerībhiḥ /
+/ samudānīya glānabhaiṣajyapiṇḍapādañ ca / // 2.1210 //
 
-### Section 1201
+/ ekaṃ <\<ca>> sarūpam upasthāyakaṃ sthāpayitvā / // 2.1211 //
 
-/ nyāyyam itaretarapatheyavahanaṃ bhikṣubhikṣuṇīnāṃ /
+/ muktvo sabhayatāyāṃ mārgasyaikasārthapālam abhinnaprayāṇatāyām ekabhikṣuṇyāpi mārgātivāhane/ // 2.1212 //
 
-### Section 1202
+/ pratikroṣaṃ / // 2.1213 //
 
-/ anyo nyapratigrāhaṇañ ca /
+/ pratitadardhaduṣkṛtaṃ // 2.1214 //
 
-### Section 1203
+/ sabhikṣuṇīkādhvorūḍhi // 2.1215 //
 
-/ na glānaṃ /
+// sāntarāyatāyām ubhayakulasyocchṛjyā sambidhau yugapad ekanāvā tiryakpārasaṃtaraṇād anyatra / // 2.1216 //
 
-### Section 1204
+/ vaṅkavaṭavartaparihṛtikarṇayaṣṭidaṇḍavaṃśāvabhaṅgakarṇadhāravaśāc ca tadarthārūḍhau prasthānāntarāt\* // sabhikṣuṇīkajalayānoḍhi // 2.1217 //
 
-/ sabrahmacāriṇam adhvani chorayeyuḥ /
+### 1218\. \*\*(2,4,24) ekasthāne /
 
-### Section 1205
+/ stryekākitārahastvam apravṛttajanapracāratayā pradeśasya / // 2.1218 //
 
-/ vaheyur enaṃ /
+/ sādhāraṇatvam antarvyāmatā veti kartṛṇi / // 2.1219 //
 
-### Section 1206
+/ niṣadane / // 2.1220 //
 
-/ eva[ṃ] bhikṣuṇyaḥ /
+/ āniṣādapratiṣṭhāpanam etat\* / // 2.1221 //
 
-### Section 1207
+/ ekaniṣadyā / // 2.1222 //
 
-/ kuryur atra parasparaṃ sāhā[22a4]yyaḥṃ* /
+/ bhikṣuṇyāsthāne // ekasthānaṃ // vṛti // 2.1223 //
 
-### Section 1208
+### 1224\. \*\*(2,4,25) pācitopabhoge /
 
-/ śirontagrahaṇena /
+/ bhikṣuṇīparipācitāyāṃ / // 2.1224 //
 
-### Section 1209
+/ abhūtair guṇaiḥ / // 2.1225 //
 
-/ grāmaprāptānām adoṣaṃ prakramaṇaṃ /
+/ akṛtanimantraṇake / // 2.1226 //
 
-### Section 1210
+/ kṛte cātiriktasya / // 2.1227 //
 
-/ samudānīya glānabhaiṣajyapiṇḍapādañ ca /
+/ abhyavahāryasya / // 2.1228 //
 
-### Section 1211
+/ pratipattisaṃpattyā / // 2.1229 //
 
-/ ekaṃ <<ca>> sarūpam upasthāyakaṃ sthāpayitvā /
+/ tacchrutena vā / // 2.1230 //
 
-### Section 1212
+/ abhyavahāre kaṇṭhenaitad eṣaḥ / // 2.1231 //
 
-/ muktvo sabhayatāyāṃ mārgasyaikasārthapālam abhinnaprayāṇatāyām ekabhikṣuṇyāpi mārgātivāhane/
+/ hrāsakṛtvaṃ parārthasya / // 2.1232 //
 
-### Section 1213
+### Chapter 1233
 
-/ pratikroṣaṃ /
-
-### Section 1214
-
-/ pratitadardhaduṣkṛtaṃ //
-
-### Section 1215
-
-/ sabhikṣuṇīkādhvorūḍhi //
-
-### Section 1216
-
-// [22a5]sāntarāyatāyām ubhayakulasyocchṛjyā sambidhau yugapad ekanāvā tiryakpārasaṃtaraṇād anyatra /
-
-### Section 1217
-
-/ vaṅkavaṭavartaparihṛtikarṇayaṣṭidaṇḍavaṃśāvabhaṅgakarṇadhāravaśāc ca tadarthārūḍhau prasthānāntarāt* //
-
-sabhikṣuṇīkajalayānoḍhi //
-
-#### **(Vin_2,4,24) ekasthāne /
-
-/ stryekākitārahastvam apravṛttajanapracāratayā pradeśasya /
-
-### Section 1219
-
-/ sādhāraṇatvam antarvyāmatā veti kartṛṇi /
-
-### Section 1220
-
-/ [22b1]niṣadane /
-
-### Section 1221
-
-/ āniṣādapratiṣṭhāpanam etat* /
-
-### Section 1222
-
-/ ekaniṣadyā /
-
-### Section 1223
-
-/ bhikṣuṇyāsthāne //
-
-ekasthānaṃ // vṛti
-
-#### **(Vin_2,4,25) pācitopabhoge /
-
-/ bhikṣuṇīparipācitāyāṃ /
-
-### Section 1225
-
-/ abhūtair guṇaiḥ /
-
-### Section 1226
-
-/ akṛtanimantraṇake /
-
-### Section 1227
-
-/ kṛte cātiriktasya /
-
-### Section 1228
-
-/ abhyavahāryasya /
-
-### Section 1229
-
-/ pratipattisaṃpattyā /
-
-### Section 1230
-
-/ tacchrutena vā /
-
-### Section 1231
-
-/ abhyavahāre kaṇṭhenaitad eṣaḥ /
-
-### Section 1232
-
-/ hrāsakṛtvaṃ parārthasya /
-
-### Section 1233
-
-/ [22b2]dehi cokteḥ piṇḍāya praviṣṭe //
+/ dehi cokteḥ piṇḍāya praviṣṭe // 2.1233 //
 
 // pācitopabhogaḥ //
 
-#### **(Vin_2,4,26) paraṃparābhojane /
+### 1234\. \*\*(2,4,26) paraṃparābhojane /
 
-/ adhivāsayed bhaktopanimantraṇam antargṛhe pi /
+/ adhivāsayed bhaktopanimantraṇam antargṛhe pi / // 2.1234 //
 
-### Section 1235
+/ kālaṃ jñātvā praviśeyuḥ na sā[t]rakālaṃ / // 2.1235 //
 
-/ kālaṃ jñātvā praviśeyuḥ na sā[t]rakālaṃ /
+/ gaṇḍīṃ\* dattvā / // 2.1236 //
 
-### Section 1236
+/ svaparṣadaṃ tatrāvalokayet\* / // 2.1237 //
 
-/ gaṇḍīṃ* dattvā /
+/ ākantukaṃ sthaviraḥ / // 2.1238 //
 
-### Section 1237
+/ na sahasā bhaktachedaṃ kuryāt\* / // 2.1239 //
 
-/ svaparṣadaṃ tatrāvalokayet* /
+/ tiṣṭheyur yācamānāḥ pānakāya / // 2.1240 //
 
-### Section 1238
+/ samaṃ paścād\* vānupetacīvaralābhadvitīyanimantraṇakalabdhiḥ / // 2.1241 //
 
-/ ākantukaṃ sthaviraḥ /
+/ bhojanīyena / // 2.1242 //
 
-### Section 1239
+/ antargatena pañcake / // 2.1243 //
 
-/ na sahasā bhaktachedaṃ kuryāt* /
+/ anenaiva ced anyat\* / // 2.1244 //
 
-### Section 1240
+/ aglānasyākṛtakarmaṇo nūḍhasyādhvani / // 2.1245 //
 
-/ tiṣṭheyur yācamānāḥ pānakāya /
+/ adhivāsanāyāṃ duṣkṛtasya / // 2.1246 //
 
-### Section 1241
+/ abhyavahāre maulasya / // 2.1247 //
 
-/ samaṃ paścād* vānupetacīvara[22b3]lābhadvitīyanimantraṇakalabdhiḥ /
+/ samasāmantakāt\* paryantabhūtaṃ cīvaraṃ / // 2.1248 //
 
-### Section 1242
+/ adhvārdhayojanaṃ / // 2.1249 //
 
-/ bhojanīyena /
+/ anyatrāpi / // 2.1250 //
 
-### Section 1243
+/ atra vā naugamane vā // 2.1251 //
 
-/ antargatena pañcake /
+saṃmārjanaṃ kiliñja[mā]trasyopalepo gopiṭagamātrasyeti karma / // 2.1252 //
 
-### Section 1244
+/ sāṃghikatā staupikatve cāsya / // 2.1253 //
 
-/ anenaiva ced anyat* /
+/ aśaktir glānyasya parimāṇaṃ / // 2.1254 //
 
-### Section 1245
+/ animantraṇakatvaṃ prajñapt[e]ḥ / // 2.1255 //
 
-/ aglānasyākṛtakarmaṇo nūḍhasyādhvani /
+/ saṃdarśanasya ca / // 2.1256 //
 
-### Section 1246
+/ asatvaṃ viheṭhanakṛtasya / // 2.1257 //
 
-/ adhivāsanāyāṃ duṣkṛtasya /
+/ sāṃghikasya [cā]tadauddeśikasya nikṣipe cānyatra pañcake / // 2.1258 //
 
-### Section 1247
+/ dharmatvam asya / // 2.1259 //
 
-/ abhyavahāre maulasya /
+/ grahaṇe py anyasya svīkaraṇaṃ duḥbhikṣo āvat saṃpattinimantraṇakānāṃ / // 2.1260 //
 
-### Section 1248
+/ bhuktiś ca / // 2.1261 //
 
-/ samasāmantakāt* paryantabhūtaṃ cīvaraṃ /
+/ dānam bā / // 2.1262 //
 
-### Section 1249
+/ a<\<na>>bhirucisaṃbhāvane dātur dvitrigrāsābhyavahārād ūrdhaṃ gṛhapate yaṃ bhikṣuḥ piṇḍakena vihanyate numodambā<\<svā>>smai dadāmīty abhirocya // paraṃparabhojanaṃ // 2.1263 //
 
-/ adhvārdhayojanaṃ /
+### 1264\. \*\*(2,4,27) āvasathaparibhoge /
 
-### Section 1250
+// anedaṃdharmakaḥ sagṛhisvāmiko sarvapāṣāṇḍika āvāsathaḥ / // 2.1264 //
 
-/ anyatrāpi /
+/ aglānasyāpravāritasya dānapatinā // 2.1265 //
 
-### Section 1251
+/ / bhuktivatas tadīyam abhyavahāraṃ maulasya / // 2.1266 //
 
-/ atra vā naugamane vā
+/ uṣitavato vāse duṣkṛtasya / // 2.1267 //
 
-### Section 1252
+/ asvāmikaś ca <\</>> // 2.1268 //
 
-[22b4]saṃmārjanaṃ kiliñja[mā]trasyopalepo gopiṭagamātrasyeti karma /
+<\</>> tīrthyavattvam atraidaṃ pravrajyasya / // 2.1269 //
 
-### Section 1253
+/ jñāteś ca // āvasathaparibhogaḥ // 2.1270 //
 
-/ sāṃghikatā staupikatve cāsya /
+### 1271\. \*\*(2,4,28) atiriktagrahaṇe /
 
-### Section 1254
+// pravārayataḥ / // 2.1271 //
 
-/ aśaktir glānyasya parimāṇaṃ /
+/ aprarimitaṃ / // 2.1272 //
 
-### Section 1255
+/ akṛtayathāsukhasya / // 2.1273 //
 
-/ animantraṇakatvaṃ prajñapt[e]ḥ /
+/ gṛhiṇaḥ / // 2.1274 //
 
-### Section 1256
+/ ardhapañcamānāṃ pakvata[ṇḍu]lamāgadhakaprasthāparimāṇānāṃ prasthānām utsṛjya vyañjanam ūrdhaṃ sahāpi sahāyapratyaṃśena piṇḍapātaḥ / // 2.1275 //
 
-/ saṃdarśanasya ca /
+/ abhyavahrikatāv utkṛṣya / // 2.1276 //
 
-### Section 1257
+/ atra duṣkṛtasya/ // 2.1277 //
 
-/ asatvaṃ viheṭhanakṛtasya /
+/ parakṛte ca / // 2.1278 //
 
-### Section 1258
+/ anyathānāpattiḥ / // 2.1279 //
 
-/ sāṃghikasya [cā]tadauddeśikasya nikṣipe cānyatra pañcake /
+/ asaṃṣkṛtasya ca / // 2.1280 //
 
-### Section 1259
+/ grāhyāt prabhūtañ cet bhikṣuṃ saṃvibhajeta // dvitrapātrapūrātiriktagrahaṇaṃ // 2.1281 //
 
-/ dharmatvam asya /
+### 1282\. \*\*(2,4,29) niriktakaraṇe /
 
-### Section 1260
+// bhuñjīd yāvad āptaṃ / // 2.1282 //
 
-/ grahaṇe py anyasya svīkaraṇaṃ duḥbhikṣo [22b5]āvat saṃpattinimantraṇakānāṃ /
+/ nottiṣṭhet viprakṛtāmiṣaḥ / // 2.1283 //
 
-### Section 1261
+/ yāvatos tāvato yasya kasyacid ālavaṇam abhyavahāryasyādāne tadvidhatvaṃ / // 2.1284 //
 
-/ bhuktiś ca /
+/ sthānotsarga<<ḥ>> pravāraṇaṃ / // 2.1285 //
 
-### Section 1262
+/ niṣaṇṇasya / // 2.1286 //
 
-/ dānam bā /
+/ viprakṛtamūlakhādanīyādyāmiṣasya / // 2.1287 //
 
-### Section 1263
+/ mūlagaṇḍapatrapuṣpaphalakhādanīyebhyo nyapaiyāc ca kalpikam asaṃsṛṣ[ṭa]m akalpikenābhyavahāryam abhisaṃbhavanīyapradeśasthasya pratigrāhayato nivāṇaṃ kṛtvā / // 2.1288 //
 
-/ a<<na>>bhirucisaṃbhāvane dātur dvitrigrāsābhyavahārād ūrdhaṃ gṛhapate yaṃ bhikṣuḥ piṇḍakena vihanyate numodambā<<svā>>smai dadāmīty abhirocya //
+/ dehīty asyetat\* / // 2.1289 //
 
-paraṃparabhojanaṃ //
+/ gacchety api / // 2.1290 //
 
-#### **(Vin_2,4,27) āvasathaparibhoge /
+/ bhuktam iti ca / // 2.1291 //
 
-// anedaṃdharmakaḥ sagṛhisvāmiko sarvapāṣāṇḍika āvāsathaḥ /
+/ na ca tāvat śabdopasandhāne / // 2.1292 //
 
-### Section 1265
+/ paryāptam ity api / // 2.1293 //
 
-/ aglānasyāpravāritasya dānapatinā //
+/ sthānasya kalā[c]ikayā ūrdham asaṃpādakatve yavāgvāḥ peyatvaṃ / // 2.1294 //
 
-### Section 1266
+/ tarpaṇasyāprajñāyamānapaṃcāṅgulasya / // 2.1295 //
 
-[23a1] / / bhuktivatas tadīyam abhyavahāraṃ maulasya /
+/ apratigrāhaṇatvaṃ viheṭhanasya / // 2.1296 //
 
-### Section 1267
+/ na bahiḥsīmān abhisaṃbhāvanīyapradeśān agratas[th]e niriktakaraṇasyot[th]ānaṃ? / // 2.1297 //
 
-/ uṣitavato vāse duṣkṛtasya /
+/ nāpāṇistha[ṃ] karaṇīye / // 2.1298 //
 
-### Section 1268
+/ akaraṇīyatvam akalpikasya saṃsṛṣṭasya vā tena / // 2.1299 //
 
-/ asvāmikaś ca <</>>
+/ anutsṛṣṭasya sthānasya kartṛtvaṃ / // 2.1300 //
 
-### Section 1269
+/ kṛtavato pi saṃkalpam abhojane / // 2.1301 //
 
-<</>> tīrthyavattvam atraidaṃ pravrajyasya /
+/ yācitasya / // 2.1302 //
 
-### Section 1270
+/ gaccha tavaiva bhavatv iti vacanaṃ karaṇam\* / // 2.1303 //
 
-/ jñāteś ca //
+/ yathāsukhaṃ paribhuṃkṣvety eke / // 2.1304 //
 
-āvasathaparibhogaḥ //
+/ dvitrān abhyavahṛtyālopaṃ / // 2.1305 //
 
-#### **(Vin_2,4,28) atiriktagrahaṇe /
+/ na nirvṛtakriyaḥ paribhuñjīt\* / // 2.1306 //
 
-// pravārayataḥ /
+/ bhu njitānyasya kṛtaniriktam\* / / // 2.1307 //
 
-### Section 1272
+### 1308\. vṛt\*
 
-/ aprarimitaṃ /
+### \*\*(2,4,30) ekāsanabhonaje /
 
-### Section 1273
+// pravāritatvākṛtaniriktatvayoḥ / // 2.1308 //
 
-/ akṛtayathāsukhasya /
-
-### Section 1274
-
-/ gṛhiṇaḥ /
-
-### Section 1275
-
-/ ardhapañcamānāṃ pakvata[ṇḍu]lamāgadhakaprasthāparimāṇānāṃ [23a2] prasthānām utsṛjya vyañjanam ūrdhaṃ sahāpi sahāyapratyaṃśena piṇḍapātaḥ /
-
-### Section 1276
-
-/ abhyavahrikatāv utkṛṣya /
-
-### Section 1277
-
-/ atra duṣkṛtasya/
-
-### Section 1278
-
-/ parakṛte ca /
-
-### Section 1279
-
-/ anyathānāpattiḥ /
-
-### Section 1280
-
-/ asaṃṣkṛtasya ca /
-
-### Section 1281
-
-/ grāhyāt prabhūtañ cet bhikṣuṃ saṃvibhajeta //
-
-dvitrapātrapūrātiriktagrahaṇaṃ //
-
-#### **(Vin_2,4,29) niriktakaraṇe /
-
-// bhuñjīd yāvad āptaṃ /
-
-### Section 1283
-
-/ nottiṣṭhet viprakṛtāmiṣaḥ /
-
-### Section 1284
-
-/ yāvatos tā[23a3]vato yasya kasyacid ālavaṇam abhyavahāryasyādāne tadvidhatvaṃ /
-
-### Section 1285
-
-/ sthānotsarga<<ḥ>> pravāraṇaṃ /
-
-### Section 1286
-
-/ niṣaṇṇasya /
-
-### Section 1287
-
-/ viprakṛtamūlakhādanīyādyāmiṣasya /
-
-### Section 1288
-
-/ mūlagaṇḍapatrapuṣpaphalakhādanīyebhyo nyapaiyāc ca kalpikam asaṃsṛṣ[ṭa]m akalpikenābhyavahāryam abhisaṃbhavanīyapradeśasthasya pratigrāhayato nivāṇaṃ kṛtvā /
-
-### Section 1289
-
-/ dehīty asyetat* /
-
-### Section 1290
-
-/ [23a4]gacchety api /
-
-### Section 1291
-
-/ bhuktam iti ca /
-
-### Section 1292
-
-/ na ca tāvat śabdopasandhāne /
-
-### Section 1293
-
-/ paryāptam ity api /
-
-### Section 1294
-
-/ sthānasya kalā[c]ikayā ūrdham asaṃpādakatve yavāgvāḥ peyatvaṃ /
-
-### Section 1295
-
-/ tarpaṇasyāprajñāyamānapaṃcāṅgulasya /
-
-### Section 1296
-
-/ apratigrāhaṇatvaṃ viheṭhanasya /
-
-### Section 1297
-
-/ na bahiḥsīmān abhisaṃbhāvanīyapradeśān agratas[th]e niriktakaraṇasyot[th]ānaṃ? /
-
-### Section 1298
-
-/ nāpāṇistha[ṃ] ka[23a5]raṇīye /
-
-### Section 1299
-
-/ akaraṇīyatvam akalpikasya saṃsṛṣṭasya vā tena /
-
-### Section 1300
-
-/ anutsṛṣṭasya sthānasya kartṛtvaṃ /
-
-### Section 1301
-
-/ kṛtavato pi saṃkalpam abhojane /
-
-### Section 1302
-
-/ yācitasya /
-
-### Section 1303
-
-/ gaccha tavaiva bhavatv iti vacanaṃ karaṇam* /
-
-### Section 1304
-
-/ yathāsukhaṃ paribhuṃkṣvety eke /
-
-### Section 1305
-
-/ dvitrān abhyavahṛtyālopaṃ /
-
-### Section 1306
-
-/ na nirvṛtakriyaḥ paribhuñjīt* /
-
-### Section 1307
-
-/ bhu njitānyasya kṛtaniriktam* / /
-
-#### [23b1] vṛt*
-
-#### **(Vin_2,4,30) ekāsanabhonaje /
-
-// pravāritatvākṛtaniriktatvayoḥ /
-
-### Section 1309
-
-/ abhyavahṛtau /
-
-### Section 1310
+/ abhyavahṛtau / // 2.1309 //
 
 / āmiṣamātrasya /  
-ekāsanabhojanaṃ // vṛt*
+ekāsanabhojanaṃ // vṛt\* // 2.1310 //
 
-#### **(Vin_2,4,31) pravāritaniyoge /
+### 1311\. \*\*(2,4,31) pravāritaniyoge /
 
-// niyoge syāṃ bhikṣoḥ //
+// niyoge syāṃ bhikṣoḥ // pravāritaniyogaḥ // vṛta // 2.1311 //
 
-pravāritaniyogaḥ // vṛta
+### 1312\. \*\*(2,4,32) gaṇabhojane /
 
-#### **(Vin_2,4,32) gaṇabhojane /
+// pratiniyatabhaktāvāsekebhyo nyair antaḥsīmasthair bhikṣubhiḥ saṃghabhūtair asahabhaktatāyāṃ / // 2.1312 //
 
-// pratiniyatabhaktāvāsekebhyo nyair antaḥsīmasthair bhikṣubhiḥ saṃghabhūtair asahabhaktatāyāṃ /
+/ sahitasya / // 2.1313 //
 
-### Section 1313
+/ sahabhoktṛtayā / // 2.1314 //
 
-/ sahitasya /
+/ trayādinā / // 2.1315 //
 
-### Section 1314
+/ bhikṣūṇāṃ yadvidhasyācīvaradvitīyabhaktalabdher anūḍhasya ca nāvā / // 2.1316 //
 
-/ sahabhoktṛtayā /
+/ mahāsamājād anyatra / // 2.1317 //
 
-### Section 1315
+/ anyāsyānidaṃ liṅgapravrajitabhaktāt\* / // 2.1318 //
 
-/ trayādinā /
+/ abhyavahār[e] sthitatatrāgantavyatānā<\<m a>>ntaḥsīmāsthānām api pṛcchyāgatatvaṃ / // 2.1319 //
 
-### Section 1316
+/ bhuktir ardhātikramaḥ / // 2.1320 //
 
-/ bhikṣūṇāṃ yadvidhasyācī[23b2]varadvitīyabhaktalabdher anūḍhasya ca nāvā /
+/ saṃcāraṇe stokasyāpi / // 2.1321 //
 
-### Section 1317
+/ yasya kasyacid ekabhaktatvaṃ / // 2.1322 //
 
-/ mahāsamājād anyatra /
+### Chapter 1323
 
-### Section 1318
-
-/ anyāsyānidaṃ liṅgapravrajitabhaktāt* /
-
-### Section 1319
-
-/ abhyavahār[e] sthitatatrāgantavyatānā<<m a>>ntaḥsīmāsthānām api pṛcchyāgatatvaṃ /
-
-### Section 1320
-
-/ bhuktir ardhātikramaḥ /
-
-### Section 1321
-
-/ saṃcāraṇe stokasyāpi /
-
-### Section 1322
-
-/ yasya kasyacid ekabhaktatvaṃ /
-
-### Section 1323
-
-/ na gamikāgantukaglānatadupasthāyakopadhivārikād anyo ya[23b3]vanopanvāhārād abhuktatāyāṃ ma? sarvair utkṛṣṭya bhuñjīt* /
+/ na gamikāgantukaglānatadupasthāyakopadhivārikād anyo yavanopanvāhārād abhuktatāyāṃ ma? sarvair utkṛṣṭya bhuñjīt\* / // 2.1323 //
 
 / gaṇabhojanaṃ //
 
-#### **(Vin_2,4,33) akālabhojane /
+### 1324\. \*\*(2,4,33) akālabhojane /
 
-/ svamadhyāhnāhnaparyantāruṇotgatyantaram akālaḥ /
+/ svamadhyāhnāhnaparyantāruṇotgatyantaram akālaḥ / // 2.1324 //
 
-### Section 1325
+/ tatve vṛt\* / // 2.1325 //
 
-/ tatve vṛt* /
+/ khādanīyabhojanīyābhyavahāre // akālabhojanaṃ // 2.1326 //
 
-### Section 1326
+### 1327\. \*\*(2,4,34) sannihitavarjane /
 
-/ khādanīyabhojanīyābhyavahāre //
+/ pūrvabhakte pratigrāhitaṃ paścāt bhakte tatra yāmātikrāntam iti sannihitaṃ / // 2.1327 //
 
-akālabhojanaṃ //
+/ nodgṛhītaṃ\* gilet\* / // 2.1328 //
 
-#### **(Vin_2,4,34) sannihitavarjane /
+/ na pakvam uṣitam bāntaḥsīmni / // 2.1329 //
 
-/ pūrvabhakte pratigrāhitaṃ paścāt bhakte tatra yāmātikrāntam iti sannihitaṃ /
+/ bhikṣupakvañ ca / // 2.1330 //
 
-### Section 1328
+/ so tra pāko ya āmasya / // 2.1331 //
 
-/ nodgṛhītaṃ* gilet* /
+/ tatvam amṛdūnāṃ prāk tribhāgot svinnatvāt\* / // 2.1332 //
 
-### Section 1329
+/ varṇaparivṛtter mṛdūnāṃ / // 2.1333 //
 
-/ na pakvam uṣitam bāntaḥsīmni /
+/ dravāṇāṃ dvitīyam utthitatvāt\* / // 2.1334 //
 
-### Section 1330
+/ n[ā].inā kalpakaraṇaṃ na pākaḥ / // 2.1335 //
 
-/ bhikṣupakvañ ca /
+/ na janmā[ya]ttanirmitatvaṃ vāsasyānuṣitatvaṃ / // 2.1336 //
 
-### Section 1331
+/ pradeśasthatayāpi pātrasya tatbhūmipakvatā / // 2.1337 //
 
-/ so tra pāko ya āmasya /
+/ na paktus tatgatatvenaṃ / // 2.1338 //
 
-### Section 1332
+/ nāgner apātratvaṃ / // 2.1339 //
 
-/ tatvam amṛdūnāṃ prāk tribhāgot svinnatvāt* /
+/ na tato niṣkṛṣṭanirgatayos tattvaṃ / // 2.1340 //
 
-### Section 1333
+/ vāsatvam upavicā[r]asya / // 2.1341 //
 
-/ varṇaparivṛtter mṛdūnāṃ /
+/ vyāmaṃ / // 2.1342 //
 
-### Section 1334
+/ ūrdhañ ca viyatas saṃbhāvyasya / // 2.1343 //
 
-/ dravāṇāṃ dvitīyam utthitatvāt* /
+/ abhyantarasya ca / // 2.1344 //
 
-### Section 1335
+/ tatvaṃ purāntarasyopariṣṭasya / // 2.1345 //
 
-/ n[ā].inā kalpakaraṇaṃ na pākaḥ /
+/ nānyādhiṣṭhitatve nyavāsatvaṃ / // 2.1346 //
 
-### Section 1336
+/ na yāvaj jīvikānām utgṛhītāntaḥpakvabhikṣupakveṣu tatpratiśedhe saṃśitatvaṃ kālaṃ prati / // 2.1347 //
 
-/ na janmā[ya]ttanirmitatvaṃ vāsasyānuṣitatvaṃ /
+/ ardhāmiṣatvaṃ pariśuddhe / // 2.1350 //
 
-### Section 1337
+/ pānādayo malasyāsye / // 2.1351 //
 
-/ pradeśasthatayāpi pātrasya tatbhūmipakvatā /
+/ bahirasya gomayena mṛdā vā parighṛṣṭodakena sammārgo nirmādanaṃ / // 2.1352 //
 
-### Section 1338
+/ antadvitrodakagaṇḍūṣachoraṇaṃ / // 2.1353 //
 
-/ na paktus ta[23b5]tgatatvenaṃ /
+/ nirmāditatvam āśayato dvitravadhikaṃ dāne visvanato pi pātrasya / // 2.1354 //
 
-### Section 1339
+/ nirdoṣaṃ viralane / // 2.1355 //
 
-/ nāgner apātratvaṃ /
+/ niṣparigodhe ca saṃsparśe / // 2.1356 //
 
-### Section 1340
+/ prakṣālitasya ca trir uṣagomayamṛttikānyatareṇāsnigdhatāyāṃ / // 2.1357 //
 
-/ na tato niṣkṛṣṭanirgatayos tattvaṃ /
+/ apaneyatvam utthitasya / // 2.1358 //
 
-### Section 1341
+/ tasyaiva pradeśaparigodhe prakṣālyatvam\* / // 2.1359 //
 
-/ vāsatvam upavicā[r]asya /
+/ niḥsnehatāyai snigdhasya ca ghaṭāder gambhīra udake hrade nidhānaṃ / // 2.1360 //
 
-### Section 1342
+/ āmatsyakacchapamaṇḍūkaśiśumāravullakair nirlehādhāraṇaṃ / // 2.1361 //
 
-/ vyāmaṃ /
+/ dāruto pi niḥsnehatāpattiḥ / // 2.1362 //
 
-### Section 1343
+/ nirmādane niḥsnehitasyoṣāṭukena gomayena vā śuddhatvaṃ / // 2.1363 //
 
-/ ūrdhañ ca viyatas saṃbhāvyasya /
+/ ardhatvam\* lavaṇakṣārakaluṣodakabhūtasya lavaṇādeḥ / // 2.1364 //
 
-### Section 1344
+/ kalpamānatā ca sarvasyākāle / // 2.1365 //
 
-/ abhyantarasya ca /
+/ asattvam akaraṇe lavaṇakṣārayoḥ svakāryasya / // 2.1366 //
 
-### Section 1345
+/ utpattau pratibimbasyottarasya / // 2.1367 //
 
-/ tatvaṃ purāntarasyopariṣṭasya /
+/ kaṭakaphalenāmbhasaḥ svācchyopagamanaṃ/ // 2.1368 //
 
-### Section 1346
+/ kṣāreṇa saktupiṇḍyā / // 2.1369 //
 
-/ nānyādhiṣṭhitatve nyavāsatvaṃ /
+/ snehanam aviśaraṇāyāsyāḥ / // 2.1370 //
 
-### Section 1347
+/ nāprajñāyamānasya satsaṃkhyatvam ākareṣv anupraviṣṭasya / // 2.1371 //
 
-/ na yāvaj jīvikānām utgṛhītāntaḥpakvabhikṣupakveṣu tatpratiśedhe saṃśitatvaṃ kā[24a1]laṃ prati /
+/ pradeśavyavakare tasyaivāpaneyatvaṃ / // 2.1372 //
 
-### Section 1350
+/ cañcunā kākena spṛṣṭatāyāṃ sāmantakasya / // 2.1373 //
 
-/ ardhāmiṣatvaṃ pariśuddhe /
+/ na tatsaṃyuktadhārā spṛṣṭau na tasya spṛṣṭatā / // 2.1374 //
 
-### Section 1351
+/ na bhrāntyā smṛtipramoṣeṇa vā / // 2.1375 //
 
-/ pānādayo malasyāsye /
+/ nābhyāṃ cyāvitasya sthāpane / // 2.1376 //
 
-### Section 1352
+/ svalpataram antaraṃ sthānam upanayet\* / // 2.1377 //
 
-/ bahirasya gomayena mṛdā vā parighṛṣṭodakena sammārgo nirmādanaṃ /
+/ na vaitarike nodgṛhītatvaṃ pratigrāhita vā / // 2.1378 //
 
-### Section 1353
+/ nānayet pratigrāhaṇārhasambandhasya grahaṇaṃ / // 2.1379 //
 
-/ antadvitrodakagaṇḍūṣachoraṇaṃ /
+/ sambaddhatvaṃ tenāntaravādisaṃbaddhatāyāṃ / // 2.1380 //
 
-### Section 1354
+/ ekatvaṃ sannihitapratigṛhītotgṛhīteṣu tulyayo saṃvareṇābhinnadṛṣṭyoḥ / // 2.1381 //
 
-/ nirmāditatvam āśayato dvitravadhikaṃ dāne visvanato pi pātrasya /
+/ pareṇa cāvarasya / // 2.1382 //
 
-### Section 1355
+/ gṛhivat strīpuṃsayoḥ parasparam\* / // 2.1383 //
 
-/ nirdoṣaṃ viralane /
+/ śrāmaṇeriya spṛṣṭavā gopanāt tadvad doṣakārī / // 2.1384 //
 
-### Section 1356
+/ na sāpekṣeṇa dattasyotsṛṣṭatvaṃ / // 2.1385 //
 
-/ niṣparigodhe ca saṃsparśe /
+/ ardhatvaṃ nirapekṣotsṛṣṭasya sāpekṣatāyāṃ tasmān netad yāceta / // 2.1386 //
 
-### Section 1357
+/ na gṛhṇīta jānan\* / // 2.1387 //
 
-/ prakṣālitasya ca trir uṣagomayamṛttikā[24a2]nyatareṇāsnigdhatāyāṃ /
+/ nākalpikatvaṃ bhāganayane spṛṣṭau nītasya praveśane tadrūpeṣu pratyayeṣu / // 2.1388 //
 
-### Section 1358
+/ vāhāsanaṃ śakaṭe varjyatvaṃ / // 2.1389 //
 
-/ apaneyatvam utthitasya /
+/ pūraṇe pi / // 2.1390 //
 
-### Section 1359
+/ glānādhirohe ca / // 2.1391 //
 
-/ tasyaiva pradeśaparigodhe prakṣālyatvam* /
+/ karṇasya nāvi / // 2.1392 //
 
-### Section 1360
+/ āsanasya ca taddhāraṇārthasya / // 2.1393 //
 
-/ niḥsnehatāyai snigdhasya ca ghaṭāder gambhīra udake hrade nidhānaṃ /
+/ sāṃghikauṣadhayoś codvalator ghaṭṭanāpanayanenāgninirvāpaṇena cīvarakarṇakādibhir vā tadānenetyādau prayatanaṃ / // 2.1394 //
 
-### Section 1361
+/ kalpikam asampattau vidher nadīsaṃtāraṇārthaṃ netari ca saṃprāpaṇārtham udgṛhītam abhāve nyasya pathyadanaṃ / // 2.1395 //
 
-/ āmatsyakacchapamaṇḍūkaśiśumāravullakair nirlehādhāraṇaṃ /
+/ utsāhanam abhāve vāḍhurasya dānapateḥ / // 2.1396 //
 
-### Section 1362
+/ vahanam asampattau svayaṃ // 2.1397 //
 
-/ dāruto pi niḥsnehatāpattiḥ /
+/ saṃpādanañ ca tata eva dānaparivartagrāhyasya / // 2.1398 //
 
-### Section 1363
+/ bhojyatvam asyāpy asaṃpattāv anyasya / // 2.1399 //
 
-/ nirmādane niḥsnehitasyoṣāṭukena gomayena vā śuddhatvaṃ /
+/ apratigrāhitasya ca pratigrāhakābhāve 'sya cānyasya vā kṛtabhaktacchedasya / // 2.1400 //
 
-### Section 1364
+/ prathame hne vyāghram uṣṭeḥ / // 2.1401 //
 
-/ ardhatvam* [24a3] lavaṇakṣārakaluṣodakabhūtasya lavaṇādeḥ /
+/ dvayoḥ dvitīye / // 2.1402 //
 
-### Section 1365
+/ tṛtīye yāvad āptam\* / // 2.1403 //
 
-/ kalpamānatā ca sarvasyākāle /
+/ bhojyatvaṃ phalānām akāle py akṛtakalpānām apy apratigrāhitānāṃ ca / // 2.1404 //
 
-### Section 1366
+/ nirbhaktasya / // 2.1405 //
 
-/ asattvam akaraṇe lavaṇakṣārayoḥ svakāryasya /
+/ taivrye kṣudaḥ / // 2.1406 //
 
-### Section 1367
+/ mūlānāñ ca / // 2.1407 //
 
-/ utpattau pratibimbasyottarasya /
+/ svayaṃ ca pātanotpādyate sāhyatvaṃ ca / // 2.1408 //
 
-### Section 1368
+/ uttarakauvaraprasiddheḥ sarvatrāpratigrāhītopabhogādau prāripsāyām abhidhyānaṃ/ // 2.1409 //
 
-/ kaṭakaphalenāmbhasaḥ svācchyopagamanaṃ/
+/ na karake pānīyaṃ pibet saṃbhave hastanirmādanapatrayoḥ / // 2.1410 //
 
-### Section 1369
+/ asambhave cāpratigrastam\* / // 2.1411 //
 
-/ kṣāreṇa saktupiṇḍyā /
+/ nāsya sajalatāyām api tattvaṃ\* bhajet\* / // 2.1412 //
 
-### Section 1370
+/ traividhyam asya pidhānake / // 2.1413 //
 
-/ snehanam aviśaraṇāyāsyāḥ /
+/ kāṣṭhamayaṃ śailamayam mṛnmayam iti / // 2.1414 //
 
-### Section 1371
+/ dhārayet karakasthālakam / // 2.1415 //
 
-/ nāprajñāyamānasya satsaṃkhya[24a4]tvam ākareṣv anupraviṣṭasya /
+/ kāṣṭhamayaṃ śailamayam vā / // 2.1416 //
 
-### Section 1372
+/ nirdoṣaṃ bhājanatvopayoge patrāṇām apratigrāhitatvaṃ / // 2.1417 //
 
-/ pradeśavyavakare tasyaivāpaneyatvaṃ /
+/ aviśeṣo tra muktāmuktayoḥ / // 2.1418 //
 
-### Section 1373
+### Chapter 1419
 
-/ cañcunā kākena spṛṣṭatāyāṃ sāmantakasya /
-
-### Section 1374
-
-/ na tatsaṃyuktadhārā spṛṣṭau na tasya spṛṣṭatā /
-
-### Section 1375
-
-/ na bhrāntyā smṛtipramoṣeṇa vā /
-
-### Section 1376
-
-/ nābhyāṃ cyāvitasya sthāpane /
-
-### Section 1377
-
-/ svalpataram antaraṃ sthānam upanayet* /
-
-### Section 1378
-
-/ na vaitarike nodgṛhītatvaṃ pratigrāhita vā /
-
-### Section 1379
-
-/ nānayet pratigrā[24a5]haṇārhasambandhasya grahaṇaṃ /
-
-### Section 1380
-
-/ sambaddhatvaṃ tenāntaravādisaṃbaddhatāyāṃ /
-
-### Section 1381
-
-/ ekatvaṃ sannihitapratigṛhītotgṛhīteṣu tulyayo saṃvareṇābhinnadṛṣṭyoḥ /
-
-### Section 1382
-
-/ pareṇa cāvarasya /
-
-### Section 1383
-
-/ gṛhivat strīpuṃsayoḥ parasparam* /
-
-### Section 1384
-
-/ śrāmaṇeriya spṛṣṭavā gopanāt tadvad doṣakārī /
-
-### Section 1385
-
-/ na sāpekṣeṇa dattasyotsṛṣṭatvaṃ /
-
-### Section 1386
-
-/ ardhatvaṃ nirapekṣotsṛṣṭasya sāpe[24b1]kṣatāyāṃ tasmān netad yāceta /
-
-### Section 1387
-
-/ na gṛhṇīta jānan* /
-
-### Section 1388
-
-/ nākalpikatvaṃ bhāganayane spṛṣṭau nītasya praveśane tadrūpeṣu pratyayeṣu /
-
-### Section 1389
-
-/ vāhāsanaṃ śakaṭe varjyatvaṃ /
-
-### Section 1390
-
-/ pūraṇe pi /
-
-### Section 1391
-
-/ glānādhirohe ca /
-
-### Section 1392
-
-/ karṇasya nāvi /
-
-### Section 1393
-
-/ āsanasya ca taddhāraṇārthasya /
-
-### Section 1394
-
-/ sāṃghikauṣadhayoś codvalator ghaṭṭanāpanayanenāgninirvāpaṇena cīvarakarṇakādi[24b2]bhir vā tadānenetyādau prayatanaṃ /
-
-### Section 1395
-
-/ kalpikam asampattau vidher nadīsaṃtāraṇārthaṃ netari ca saṃprāpaṇārtham udgṛhītam abhāve nyasya pathyadanaṃ /
-
-### Section 1396
-
-/ utsāhanam abhāve vāḍhurasya dānapateḥ /
-
-### Section 1397
-
-/ vahanam asampattau svayaṃ
-
-### Section 1398
-
-/ saṃpādanañ ca tata eva dānaparivartagrāhyasya /
-
-### Section 1399
-
-/ bhojyatvam asyāpy asaṃpattāv anyasya /
-
-### Section 1400
-
-/ apratigrāhitasya ca pratigrāhakābhāve 'sya cānyasya vā [24b3] kṛtabhaktacchedasya /
-
-### Section 1401
-
-/ prathame hne vyāghram uṣṭeḥ /
-
-### Section 1402
-
-/ dvayoḥ dvitīye /
-
-### Section 1403
-
-/ tṛtīye yāvad āptam* /
-
-### Section 1404
-
-/ bhojyatvaṃ phalānām akāle py akṛtakalpānām apy apratigrāhitānāṃ ca /
-
-### Section 1405
-
-/ nirbhaktasya /
-
-### Section 1406
-
-/ taivrye kṣudaḥ /
-
-### Section 1407
-
-/ mūlānāñ ca /
-
-### Section 1408
-
-/ svayaṃ ca pātanotpādyate sāhyatvaṃ ca /
-
-### Section 1409
-
-/ uttarakauvaraprasiddheḥ sarvatrāpratigrāhītopa[24b4]bhogādau prāripsāyām abhidhyānaṃ/
-
-### Section 1410
-
-/ na karake pānīyaṃ pibet saṃbhave hastanirmādanapatrayoḥ /
-
-### Section 1411
-
-/ asambhave cāpratigrastam* /
-
-### Section 1412
-
-/ nāsya sajalatāyām api tattvaṃ* bhajet* /
-
-### Section 1413
-
-/ traividhyam asya pidhānake /
-
-### Section 1414
-
-/ kāṣṭhamayaṃ śailamayam mṛnmayam iti /
-
-### Section 1415
-
-/ dhārayet karakasthālakam /
-
-### Section 1416
-
-/ kāṣṭhamayaṃ śailamayam vā /
-
-### Section 1417
-
-/ nirdoṣaṃ bhā[24b5]janatvopayoge patrāṇām apratigrāhitatvaṃ /
-
-### Section 1418
-
-/ aviśeṣo tra muktāmuktayoḥ /
-
-### Section 1419
-
-/ upayojanam asambhave nyasyāmuktānām*
+/ upayojanam asambhave nyasyāmuktānām\* // 2.1419 //
 
 // [iti] sannihitavarjanam // 34 //
 
-#### **(Vin_2,4,35) pratigrāhitabhuktau /
+### 1420\. \*\*(2,4,35) pratigrāhitabhuktau /
 
-/ bhuñjīta tyaktam āśayato dātrānyapratigrāhakābhāve svayaṃ pratigṛhya /
+/ bhuñjīta tyaktam āśayato dātrānyapratigrāhakābhāve svayaṃ pratigṛhya / // 2.1420 //
 
-### Section 1421
+/ sammukhāntaḥsīmny atisaṃbhavanīye pradeśe vasthite nottānapāṇinā kāye tatsaṃbaddhe codgrahaṇasamarthato 'nupasaṃpannād amanuṣyād api dit\*śeyāṅgena tatsaṃ\*baṃdhena cotsṛṣṭasya pratīṣṭiḥ pratigrahaḥ / // 2.1421 //
 
-/ sammukhāntaḥsīmny atisaṃbhavanīye pradeśe vasthite nottānapāṇinā kāye tatsaṃbaddhe codgrahaṇasamarthato 'nupasaṃ[25a1]pannād amanuṣyād api dit*śeyāṅgena tatsaṃ*baṃdhena cotsṛṣṭasya pratīṣṭiḥ pratigrahaḥ /
+/ jaigupsyatāyāṃ janapadasyopanikṣipetyupadarśite maṇḍalake 'pi / // 2.1422 //
 
-### Section 1422
+/ ekyaṃ pātratadadhiṣṭhānayoḥ / // 2.1423 //
 
-/ jaigupsyatāyāṃ janapadasyopanikṣipetyupadarśite maṇḍalake 'pi /
+/ gocaraḥ śākhāmarkaṭānāṃ na tatas tān pratyanabhisaṃbhavanīyatvaṃ bhūmeḥ / // 2.1424 //
 
-### Section 1423
+/ na phalānāṃ pañcapīṭhikotsaṃgapātrādhiṣṭhānaiḥ pratigrahapratīṣṭer anyāyyatvam\* / // 2.1425 //
 
-/ ekyaṃ pātratadadhiṣṭhānayoḥ /
+/ niḥśritair eṣāṃ pratyavekṣaṇaṃ tūṣṇīṃbhāvena / // 2.1426 //
 
-### Section 1424
+/ samapravṛttiṃ cārakaṃ\* rocayeyuḥ / // 2.1427 //
 
-/ gocaraḥ śākhāmarkaṭānāṃ na tatas tān pratyanabhisaṃbhavanīyatvaṃ bhūmeḥ /
+/ nyāhyam bhikṣoś cārakatvaṃ pratigrāhitvasya / // 2.1428 //
 
-### Section 1425
+/ ghṛtatailamadhuphāṇitaghaṭāṃś cārayaṃs tṛṇapatraprabhṛtiś cīvarāṇi vyavadadhyāt\* / // 2.1429 //
 
-/ na phalānāṃ pañcapīṭhikotsaṃgapātrādhiṣṭhānaiḥ pratigrahapratīṣṭer anyāyyatvam* /
+/ pṛthak cārye jyeṣṭhamadhyamakanīyasāṃ karaṇam\* / // 2.1430 //
 
-### Section 1426
+/ pṛthak kṛtya mṛṣṭāmrāṇāṃ cāraṇaṃ\* / // 2.1431 //
 
-/ [25a2] niḥśritair eṣāṃ pratyavekṣaṇaṃ tūṣṇīṃbhāvena /
+/ cārakasyācārya upādhyāyo vā pratigṛhṇīyāt\* / // 2.1432 //
 
-### Section 1427
+/ aprāpyaprāptāv anantarasthānaḥ / // 2.1433 //
 
-/ samapravṛttiṃ cārakaṃ* rocayeyuḥ /
+/ anekatve yāvatām āsanamuktvā pratigrahītuṃ śaktiḥ / // 2.1434 //
 
-### Section 1428
+/ luṭhitasya śakyatāyāṃ svayam amuktvā sthānaṃ grahītum adhvaṃsaḥ pratigrāhasya / // 2.1435 //
 
-/ nyāhyam bhikṣoś cārakatvaṃ pratigrāhitvasya /
+/ spṛṣṭasya ca makṣikākīṭikādibhiḥ / // 2.1436 //
 
-### Section 1429
+/ anyenāsya muktasya bhikṣuṇā / // 2.1437 //
 
-/ ghṛtatailamadhuphāṇitaghaṭāṃś cārayaṃs tṛṇapatraprabhṛtiś cīvarāṇi vyavadadhyāt* /
+/ dhvaṃśakṛn mūṣikaḥ / // 2.1438 //
 
-### Section 1430
+### Chapter 1439
 
-/ pṛthak cārye jyeṣṭhamadhyamakanīyasāṃ karaṇam* /
-
-### Section 1431
-
-/ pṛthak kṛtya mṛṣṭāmrāṇāṃ cāraṇaṃ* /
-
-### Section 1432
-
-/ cārakasyācārya upādhyāyo vā prati[25a3]gṛhṇīyāt* /
-
-### Section 1433
-
-/ aprāpyaprāptāv anantarasthānaḥ /
-
-### Section 1434
-
-/ anekatve yāvatām āsanamuktvā pratigrahītuṃ śaktiḥ /
-
-### Section 1435
-
-/ luṭhitasya śakyatāyāṃ svayam amuktvā sthānaṃ grahītum adhvaṃsaḥ pratigrāhasya /
-
-### Section 1436
-
-/ spṛṣṭasya ca makṣikākīṭikādibhiḥ /
-
-### Section 1437
-
-/ anyenāsya muktasya bhikṣuṇā /
-
-### Section 1438
-
-/ dhvaṃśakṛn mūṣikaḥ /
-
-### Section 1439
-
-/ na pratigrāhi[25a4]kaḥtapratigrahaṇam anyāyyam /
+/ na pratigrāhikaḥtapratigrahaṇam anyāyyam / // 2.1439 //
 
 // pratigrāhitabhuktiḥ] // vṛta // 35 //
 
-#### **(Vin_2,4,36) apratigrāhitabhuktau /
+### 1440\. \*\*(2,4,36) apratigrāhitabhuktau /
 
-/ apratigrāhitāyāṃ /
+/ apratigrāhitāyāṃ / // 2.1440 //
 
-### Section 1441
+/ utsṛjyodakadantakāṣṭham āhāryasya / // 2.1441 //
 
-/ utsṛjyodakadantakāṣṭham āhāryasya /
+/ mukhenābhyavahāre / // 2.1442 //
 
-### Section 1442
+/ anuttarakurau / // 2.1443 //
 
-/ mukhenābhyavahāre /
+/ pratīṣṭhyad glāno nupasampannena bhojanam abhāva upasaṃpannasya / // 2.1444 //
 
-### Section 1443
+### Chapter 1445
 
-/ anuttarakurau /
-
-### Section 1444
-
-/ pratīṣṭhyad glāno nupasampannena bhojanam abhāva upasaṃpannasya /
-
-### Section 1445
-
-/ bhojayed anupasaṃpannam* /
+/ bhojayed anupasaṃpannam\* / // 2.1445 //
 
 // [iti] apratigrāhitabhuktiḥ // 36 //
 
-#### **(Vin_2,4,37) praṇītavijñāpane /
+### 1446\. \*\*(2,4,37) praṇītavijñāpane /
 
-/ kṣīraṃ dadhi navanītaṃ matsyaṃ māṃsam* vallūrā [25a5] iti praṇītabhojanaṃ /
+/ kṣīraṃ dadhi navanītaṃ matsyaṃ māṃsam\* vallūrā iti praṇītabhojanaṃ / // 2.1446 //
 
-### Section 1447
+/ etat kartṛtvaṃ ajñātigṛhītā ca dātuḥ / // 2.1447 //
 
-/ etat kartṛtvaṃ ajñātigṛhītā ca dātuḥ /
+/ svavijñaptyābhyavahṛtau vijñaptau kāritatve cāsyā duṣkṛtasya / // 2.1448 //
 
-### Section 1448
+/ aglānasyākṛtayathāsukhapravāraṇasya / // 2.1449 //
 
-/ svavijñaptyābhyavahṛtau vijñaptau kāritatve cāsyā duṣkṛtasya /
+/ tasmāl labhamānasyāpi ced anyallūhaṃ praṇītam vā samaṃ prakṛṣṭaṃ vā vijñaptiḥ / // 2.1450 //
 
-### Section 1449
+/ ardhatāsmin\* lūhasya / // 2.1451 //
 
-/ aglānasyākṛtayathāsukhapravāraṇasya /
+### Chapter 1452
 
-### Section 1450
-
-/ tasmāl labhamānasyāpi ced anyallūhaṃ praṇītam vā samaṃ prakṛṣṭaṃ vā vijñaptiḥ /
-
-### Section 1451
-
-/ ardhatāsmin* lūhasya /
-
-### Section 1452
-
-/ yathāsukhapravāraṇatvaṃ bhikṣayādāya nirgatena [25b1] tūṣṇīm*
-
-tiṣṭhataḥ pratikṣipto vā tat kiṃ* yācasa iti / prasnasya
+/ yathāsukhapravāraṇatvaṃ bhikṣayādāya nirgatena tūṣṇīm\* tiṣṭhataḥ pratikṣipto vā tat kiṃ\* yācasa iti / prasnasya // 2.1452 //
 
 // [iti] praṇītavijñaptanaṃ // 37 //
 
-#### **(Vin_2,4,38) saprāṇakopabhoge /
+### 1453\. \*\*(2,4,38) saprāṇakopabhoge /
 
-#### (ka) vibhaṅgagatam /
+### (ka) vibhaṅgagatam /
 
-/ svopabhogārthatve pravṛttipravarttaṇayoḥ / vṛta /
+/ svopabhogārthatve pravṛttipravarttaṇayoḥ / vṛta / // 2.1453 //
 
-### Section 1454
+/ saprāṇitāyāṃ / // 2.1454 //
 
-/ saprāṇitāyāṃ /
+/ udakaṃ sarppis tailamadhuphāṇitakṣīradadhinavanītaśuktaśulukadadhimaṇḍakāṃcikaphalakhādyakāder upayojyasya / // 2.1455 //
 
-### Section 1455
+/ dṛśyaiḥ / // 2.1456 //
 
-/ udakaṃ sarppis tailamadhuphāṇitakṣīradadhinavanītaśuktaśulukadadhimaṇḍakāṃcikaphalakhādyakāder upayojyasya /
+/ mṛtau / // 2.1457 //
 
-### Section 1456
+/ pratiprāṇi upabhogaḥ śarīra upayogaḥ / // 2.1458 //
 
-/ dṛśyaiḥ /
+/ tadyathā snānaṃ\* pānaṃ\* dantakāṣṭhavisarjanaṃ\* hastapādaprakṣālanaṃ\* / // 2.1459 //
 
-### Section 1457
+/ upakārye sa upayogo ya upakaraṇeṣu / // 2.1460 //
 
-/ mṛtau /
+/ abhyavahāryapātracīvarasthānadantadhāvanāgniprabhṛtīni śarīropakaraṇāni <\</ // 2.1461 //
 
-### Section 1458
+/>> teṣāṃ mṛdgomayaraṅgatṛṇakāṣṭhaprabhṛti / // 2.1462 //
 
-/ pratiprāṇi upabhogaḥ śarīra upayogaḥ /
+/ teṣu upayogas tadyathā nirmādanaṃ bhāvanaṃ\* rañjanaṃ\* sekaḥ sam\*mārga upalepaḥ / // 2.1463 //
 
-### Section 1459
+/ yūṣamaṇḍayavāgūnāṃ kāraṇaṃ / // 2.1464 //
 
-/ tadyathā [25b2] snānaṃ* pānaṃ* dantakāṣṭhavisarjanaṃ* hastapādaprakṣālanaṃ* /
+/ bandhamokṣayor udakamārgasya / // 2.1465 //
 
-### Section 1460
+/ kāṣṭhaplavayoḥ kṣepākarṣaṇotpāṭanānāṃ / // 2.1466 //
 
-/ upakārye sa upayogo ya upakaraṇeṣu /
+/ akapalasakād anyena romavidhādinā snānaṃ\* / // 2.1467 //
 
-### Section 1461
+### Chapter 1468
 
-/ abhyavahāryapātracīvarasthānadantadhāvanāgniprabhṛtīni śarīropakaraṇāni <</
-
-### Section 1462
-
-/>> teṣāṃ mṛdgomayaraṅgatṛṇakāṣṭhaprabhṛti /
-
-### Section 1463
-
-/ teṣu upayogas tadyathā nirmādanaṃ bhāvanaṃ* rañjanaṃ* sekaḥ sam*mārga upalepaḥ /
-
-### Section 1464
-
-/ yūṣamaṇḍayavāgū[25b3]nāṃ kāraṇaṃ /
-
-### Section 1465
-
-/ bandhamokṣayor udakamārgasya /
-
-### Section 1466
-
-/ kāṣṭhaplavayoḥ kṣepākarṣaṇotpāṭanānāṃ /
-
-### Section 1467
-
-/ akapalasakād anyena romavidhādinā snānaṃ* /
-
-### Section 1468
-
-/ tenāsya hi riktaprāṇakadhātāv udaka ity api prayogāḥ
+/ tenāsya hi riktaprāṇakadhātāv udaka ity api prayogāḥ // 2.1468 //
 
 // saprāṇakopabhogaḥ, vibhaṅgagataḥ //
 
-#### (kha) kṣudrakādigatam /
+### 1469\. (kha) kṣudrakādigatam /
 
-/ dhārayed daṇḍapoṇa* /
+/ dhārayed daṇḍapoṇa\* / // 2.1469 //
 
-### Section 1470
+/ dattapratyeṣṭyabhāṇḍottmākāśāvasthāpyākīryamāṇapavyajalapra-tyeṣṭyapavitya asam\*<\<jananā>>yamārthaya lahakaṇṭakaras tridaṇḍas tadākhyaḥ / // 2.1470 //
 
-/ dattapratyeṣṭyabhāṇḍottmākāśāvasthāpyākīryamāṇapavyajalapra-[25b4]tyeṣṭyapavitya asam*<<jananā>>yamārthaya lahakaṇṭakaras tridaṇḍas tadākhyaḥ /
+/ sthānārthaṃ jalasyāstṛteḥ pariśrāvaṇe dānam / // 2.1471 //
 
-### Section 1471
+/ vālukayā gomayena vā / // 2.1472 //
 
-/ sthānārthaṃ jalasyāstṛteḥ pariśrāvaṇe dānam /
+/ dhāraṇapātrasya vā / // 2.1473 //
 
-### Section 1472
+/ mṛttāmramayor anyatarasya / // 2.1474 //
 
-/ vālukayā gomayena vā /
+/ tridaṇḍayaṣṭyām asya bandhanam\* / // 2.1475 //
 
-### Section 1473
+/ sam\*gṛhya randhre sūtrakeṇa pūrvasya / // 2.1476 //
 
-/ dhāraṇapātrasya vā /
+/ uttarasya ślakṣṇasṛṅkhalikayā / // 2.1477 //
 
-### Section 1474
+/ dhāraṇam asya / // 2.1478 //
 
-/ mṛttāmramayor anyatarasya /
+/ kampikayā muhurmuhuratānestrapariśrāvaṇasya parāghātaḥ / // 2.1479 //
 
-### Section 1475
+/ alpaprayatnena ra<\<va>>ṇaṃ\* / // 2.1480 //
 
-/ tridaṇḍayaṣṭyām asya bandhanam* /
+/ dhāraṇam asya / // 2.1481 //
 
-### Section 1476
+/ mṛdas tāmrasya vā / // 2.1482 //
 
-/ sam*gṛhya randhre sūtrakeṇa pūrvasya /
+/ kumbhakṛty etad adhonāḍiṣu puskaravadantaravivaraṃ\* / // 2.1483 //
 
-### Section 1477
+/ nadukasyaiṣu śodhakatvaṃ / // 2.1484 //
 
-/ uttarasya ślakṣṇasṛṅkhalikayā /
+/ pariśrāvaṇam upasthāpayet\* / // 2.1485 //
 
-### Section 1478
+/ khallagaṃ dharmakaraṃkaṃ mocanapaṭṭakam vā / // 2.1486 //
 
-/ dhāraṇam asya /
+/ ātyuhāyāṃ kalpikajalasya sam\*bhāvadāyāñ ca karakakuṇḍikābhyām etat tadvattvaṃ / nānena vinājanapadacārikañ caret / // 2.1487 //
 
-### Section 1479
+/ na sāntareṇa sārddham\* / // 2.1488 //
 
-/ kampika[25b5]yā muhurmuhuratānestrapariśrāvaṇasya parāghātaḥ /
+/ tadrūpaś cet pratyayaḥ kṣamayitvā kāryakaraṇe stitvam āstitvaṃ / // 2.1489 //
 
-### Section 1480
+/ tasmāt tadvattvam atra dāne pratijñāte nyena / // 2.1490 //
 
-/ alpaprayatnena ra<<va>>ṇaṃ* /
+/ naitaj janapadacārikāyām viyuktau dānāpratijñāne saṃśrayet\* / // 2.1491 //
 
-### Section 1481
+/ nāvighātakṛdantarasaṃcāraś cārikā / // 2.1492 //
 
-/ dhāraṇam asya /
+/ krośapañcakasyaitattvaṃ / // 2.1493 //
 
-### Section 1482
+/ na pramīlya gatasya sthāne tadvattvābhāve kāmajaḥ / // 2.1494 //
 
-/ mṛdas tāmrasya vā /
+/ naikenānekasya tadvattvāsaṃpattir āsaṃghāt\* / // 2.1495 //
 
-### Section 1483
+/ nāvighātakṛttvaṃ śīghrasrotasaḥ / // 2.1496 //
 
-/ kumbhakṛty etad adhonāḍiṣu puskaravadantaravivaraṃ* /
+/ krośamanu gacchato 'syāmanusroto 'nusaṃhitaṃ\* pratyavekṣaṇāt tena pravṛttiḥ / // 2.1497 //
 
-### Section 1484
+/ sambhedaś ced atrodakāntareṇa prāk tataḥ / // 2.1498 //
 
-/ nadukasyaiṣu śodhakatvaṃ /
+/ vyāmasya paritaḥ pratyavekṣitatvaṃ / // 2.1499 //
 
-### Section 1485
+/ cakṣuṣā śuddhatvam udakasya śuddhiḥ / // 2.1500 //
 
-/ pariśrāvaṇam upasthāpayet* /
+/ prākṛtena / // 2.1501 //
 
-### Section 1486
+/ niṣkampatve pratyavekṣaṇam arajasaḥ / // 2.1502 //
 
-/ khallagaṃ dharmakaraṃkaṃ mocanapaṭṭakam vā /
+/ pūrṇatve ghaṭasya / // 2.1503 //
 
-### Section 1487
+/ nātikṛyāsaṃkhyām atra ciratāṃ kuryāta / // 2.1504 //
 
-/ ātyuhāyāṃ kalpikajalasya sam*[26a1]bhāvadāyāñ ca karakakuṇḍikābhyām etat tadvattvaṃ / nānena vinājanapadacārikañ caret /
+/ tūlikayā sukaraṃ prāṇakānāṃ darśayanaṃ\* ślakṣṇayā / // 2.1505 //
 
-### Section 1488
+/ naināṃ klamake dhvanyā kiret\* / // 2.1506 //
 
-/ na sāntareṇa sārddham* /
+/ nānyām\* / // 2.1507 //
 
-### Section 1489
+/ prāṇakapatanaṃ / // 2.1508 //
 
-/ tadrūpaś cet pratyayaḥ kṣamayitvā kāryakaraṇe stitvam āstitvaṃ /
+/ cet pradīpe tatkaraṇenāsya pracchādanam\* / // 2.1509 //
 
-### Section 1490
+/ pañjaraṃ vaṃśavidalikānāṃ śuklavastrasya veṣṭim abhrapaṭalena vā tadākhyam / // 2.1510 //
 
-/ tasmāt tadvattvam atra dāne pratijñāte nyena /
+/ śatākṣaś ca / // 2.1511 //
 
-### Section 1491
+/ ādyakṛtitvā karparaṃ vā ghaṭādeś chidritam / // 2.1512 //
 
-/ naitaj janapadacārikāyām viyuktau dānāpratijñāne saṃśrayet* /
+/ na vālapāśena sarpaṃ badhnīyāt\* / // 2.1513 //
 
-### Section 1492
+/ achaṭāśabdaṃ kṛtvā bhadramukhādarśanapathe tiṣṭheti vadet\* / // 2.1514 //
 
-/ nāvighātakṛdantarasaṃcā[26a2]raś cārikā /
+/ asthitāvajapadakena daṇḍena śanaiṣkumbhe kuṇḍake vā prakṣipya chidrāṇi kṛtvā mukhaṃ pidhāya niṣkāsanam / // 2.1515 //
 
-### Section 1493
+/ asaṃmattau paṭṭikayā loṭhikayā murucikayā vā rajupāśena vā natuke veṣṭitena grīvāyāṃ baddhvā / // 2.1516 //
 
-/ krośapañcakasyaitattvaṃ /
+/ prakṣepe 'py eṣāṃ vinayogaḥ / // 2.1517 //
 
-### Section 1494
+/ na dave cchorayet\* / // 2.1518 //
 
-/ na pramīlya gatasya sthāne tadvattvābhāve kāmajaḥ /
+/ āśayapraveśa tiṣṭet\* / // 2.1519 //
 
-### Section 1495
+/ naduke yūkānāṃ sthāpanam\* / // 2.1520 //
 
-/ naikenānekasya tadvattvāsaṃpattir āsaṃghāt* /
+/ śusire tasya / // 2.1521 //
 
-### Section 1496
+/ śādvale matkuṇānām / // 2.1522 //
 
-/ nāvighātakṛttvaṃ śīghrasrotasaḥ /
+/ śītale vā / // 2.1523 //
 
-### Section 1497
+/ mocanaghaṭikāyāḥ pūrvāvatāraṇārthaṃ\* vāraṇaṃ / // 2.1524 //
 
-/ krośamanu gacchato 'syāmanusroto 'nusaṃhitaṃ* pratyavekṣaṇāt tena pravṛttiḥ /
+/ tenaiva vā pariśrāvaṇenāvatāraṇam\* / // 2.1525 //
 
-### Section 1498
+/ mocanaṃ pariśrāvaṇasya lagnaprāṇakāpanītāv upāyaḥ / // 2.1526 //
 
-/ sambhedaś ced atrodakāntareṇa prāk tataḥ /
+/ bhāvanam malasya / // 2.1527 //
 
-### Section 1499
+/ śoṣyaṇaṃ yau?nyānupagateḥ / // 2.1528 //
 
-/ vyāmasya paritaḥ pratyavekṣitatvaṃ /
+/ niṣpīḍanasya dvaye 'py asminn upakaratvaṃ / // 2.1529 //
 
-### Section 1500
+/ nirāvadyālaṃbhapratyayasaṃghapudgalapariśrāvaṇaprasravaṇapratyayena pravṛttiḥ / // 2.1530 //
 
-/ cakṣuṣā [26a3] śuddhatvam udakasya śuddhiḥ /
+/ āsūryodayāta gṛhṇīto dapānayoḥ pratyavekṣitānuvṛttiḥ / // 2.1531 //
 
-### Section 1501
+/ pādadhāvanikāṃ riktāmullocya pūrayet\* / // 2.1532 //
 
-/ prākṛtena /
+/ upasthāpayed <\<codakā>>nyabhāṇḍam\* / // 2.1533 //
 
-### Section 1502
+/ bhāṇḍagopakasya tadgataḥ sāṃghike vyāpāraḥ / // 2.1534 //
 
-/ niṣkampatve pratyavekṣaṇam arajasaḥ /
+/ nātra dānagrahaṇayoḥ nāntarbhāvaḥ / // 2.1535 //
 
-### Section 1503
+/ dānaṃ gṛhiṇe yācitakatvena / // 2.1536 //
 
-/ pūrṇatve ghaṭasya /
+/ paribhuktasya tatsatve / // 2.1537 //
 
-### Section 1504
+/ nānena dānapatīnāṃ vihāre deyatvasya noktatā navasya bhikṣave niddeyatvena / // 2.1538 //
 
-/ nātikṛyāsaṃkhyām atra ciratāṃ kuryāta /
+/ bhāṇḍārthe layanasaniyojanaṃ / // 2.1539 //
 
-### Section 1505
+/ pṛthaktvena mṛttāmrabhāṇḍikayor nikṣepaḥ / // 2.1540 //
 
-/ tūlikayā sukaraṃ prāṇakānāṃ darśayanaṃ* ślakṣṇayā /
+/ upasthāpanaṃ pānīyasya / // 2.1541 //
 
-### Section 1506
+/ na yatra kvacana sthāpanam\* / // 2.1542 //
 
-/ naināṃ klamake dhvanyā kiret* /
+/ maṇḍapasya tadarthaṃ karaṇaṃ / // 2.1543 //
 
-### Section 1507
+/ dakṣiṇapaścime vihārasya pārśve bhyantarataḥ / // 2.1544 //
 
-/ nānyām* /
+/ vātāyanamokṣeṣṭakāstaradānodakabhramamokṣadvārakaraṇakavāṭakaṭakadānaṃ\* / // 2.1545 //
 
-### Section 1508
+/ vaṃśrasya ca pariśrāvaṇasthāpanārthaṃ / // 2.1546 //
 
-/ prāṇakapatanaṃ /
+/ kāṣṭha(m)mañjikāsu sthāpanaṃ / // 2.1547 //
 
-### Section 1509
+/ iṣṭakapiṇḍikāyām vā / // 2.1548 //
 
-/ cet pradīpe tatkaraṇenāsya pracchādanam* /
+/ ādhārakeṣu / // 2.1549 //
 
-### Section 1510
+/ caukyaṃ pānīyabhāṇḍam āpāribhogokārthāt kuryāt\* / // 2.1550 //
 
-/ pañjaraṃ vaṃśavi[26a4]dalikānāṃ śuklavastrasya veṣṭim abhrapaṭalena vā tadākhyam /
+/ śuci / // 2.1551 //
 
-### Section 1511
+/ pānīyañ ca peyam\* / // 2.1552 //
 
-/ śatākṣaś ca /
+/ nākalpikair enad hastacīvaraiś cārayet\* / // 2.1553 //
 
-### Section 1512
+/ kālena kālam udakabhāṇḍānām antaḥśocanam\* / // 2.1554 //
 
-/ ādyakṛtitvā karparaṃ vā ghaṭādeś chidritam /
+/ gambhīrāṇām uśīrakurvakena patravaibhaṅgukair natrakena vā yaṣṭyām upanibaddhena / // 2.1555 //
 
-### Section 1513
+/ nāto ramvṛtvam āmiṣopadehasya / // 2.1556 //
 
-/ na vālapāśena sarpaṃ badhnīyāt* /
+/ śoṣaṇañ ca / // 2.1557 //
 
-### Section 1514
+/ tadā vighātārtham apahatatvena / // 2.1558 //
 
-/ achaṭāśabdaṃ kṛtvā bhadramukhādarśanapathe tiṣṭheti vadet* /
+### Chapter 1559
 
-### Section 1515
+/ niśrayakaraṇīyānām udakagato vyāpāraḥ / // 2.1559 //
 
-/ asthitāvajapadakena daṇḍena śanaiṣkumbhe kuṇḍake vā prakṣipya chidrāṇi kṛtvā mukhaṃ pidhāya niṣkāsanam /
+// saprāṇakajalasaṃbaddhakṣudrakādigataḥ // 38 // / vṛta
 
-### Section 1516
+### 1560\. \*\*(2,4,39) niṣadane /
 
-/ [26a5] asaṃmattau paṭṭikayā loṭhikayā murucikayā vā rajupāśena vā natuke veṣṭitena grīvāyāṃ baddhvā /
+/ pravṛttāv aunmukhe vā / // 2.1560 //
 
-### Section 1517
+/ sannipāte / // 2.1561 //
 
-/ prakṣepe 'py eṣāṃ vinayogaḥ /
+/ strīpunsayoḥ / // 2.1562 //
 
-### Section 1518
+/ gṛhitve / // 2.1563 //
 
-/ na dave cchorayet* /
+/ anyasthānatāyāṃ / // 2.1564 //
 
-### Section 1519
+/ yogyatve ca / // 2.1565 //
 
-/ āśayapraveśa tiṣṭet* /
+/ nirasyatve saṃprayukteḥ / // 2.1566 //
 
-### Section 1520
+### Chapter 1567
 
-/ naduke yūkānāṃ sthāpanam* /
-
-### Section 1521
-
-/ śusire tasya /
-
-### Section 1522
-
-/ śādvale matkuṇānām /
-
-### Section 1523
-
-/ śītale vā /
-
-### Section 1524
-
-/ mocanaghaṭikāyāḥ pūrvāvatāra[26b1]ṇārthaṃ* vāraṇaṃ /
-
-### Section 1525
-
-/ tenaiva vā pariśrāvaṇenāvatāraṇam* /
-
-### Section 1526
-
-/ mocanaṃ pariśrāvaṇasya lagnaprāṇakāpanītāv upāyaḥ /
-
-### Section 1527
-
-/ bhāvanam malasya /
-
-### Section 1528
-
-/ śoṣyaṇaṃ yau?nyānupagateḥ /
-
-### Section 1529
-
-/ niṣpīḍanasya dvaye 'py asminn upakaratvaṃ /
-
-### Section 1530
-
-/ nirāvadyālaṃbhapratyayasaṃghapudgalapariśrāvaṇaprasravaṇapratyayena pravṛttiḥ /
-
-### Section 1531
-
-/ āsūryodayāta [26b2] gṛhṇīto dapānayoḥ pratyavekṣitānuvṛttiḥ /
-
-### Section 1532
-
-/ pādadhāvanikāṃ riktāmullocya pūrayet* /
-
-### Section 1533
-
-/ upasthāpayed <<codakā>>nyabhāṇḍam* /
-
-### Section 1534
-
-/ bhāṇḍagopakasya tadgataḥ sāṃghike vyāpāraḥ /
-
-### Section 1535
-
-/ nātra dānagrahaṇayoḥ nāntarbhāvaḥ /
-
-### Section 1536
-
-/ dānaṃ gṛhiṇe yācitakatvena /
-
-### Section 1537
-
-/ paribhuktasya tatsatve /
-
-### Section 1538
-
-/ nānena dānapatīnāṃ vihāre deyatvasya noktatā [26b3] navasya bhikṣave niddeyatvena /
-
-### Section 1539
-
-/ bhāṇḍārthe layanasaniyojanaṃ /
-
-### Section 1540
-
-/ pṛthaktvena mṛttāmrabhāṇḍikayor nikṣepaḥ /
-
-### Section 1541
-
-/ upasthāpanaṃ pānīyasya /
-
-### Section 1542
-
-/ na yatra kvacana sthāpanam* /
-
-### Section 1543
-
-/ maṇḍapasya tadarthaṃ karaṇaṃ /
-
-### Section 1544
-
-/ dakṣiṇapaścime vihārasya pārśve bhyantarataḥ /
-
-### Section 1545
-
-/ vātāyanamokṣeṣṭakāstaradānodakabhra[26b4]mamokṣadvārakaraṇakavāṭakaṭakadānaṃ* /
-
-### Section 1546
-
-/ vaṃśrasya ca pariśrāvaṇasthāpanārthaṃ /
-
-### Section 1547
-
-/ kāṣṭha(m)mañjikāsu sthāpanaṃ /
-
-### Section 1548
-
-/ iṣṭakapiṇḍikāyām vā /
-
-### Section 1549
-
-/ ādhārakeṣu /
-
-### Section 1550
-
-/ caukyaṃ pānīyabhāṇḍam āpāribhogokārthāt kuryāt* /
-
-### Section 1551
-
-/ śuci /
-
-### Section 1552
-
-/ pānīyañ ca peyam* /
-
-### Section 1553
-
-/ nākalpikair enad hastacīvaraiś cārayet* /
-
-### Section 1554
-
-/ [26b5] kālena kālam udakabhāṇḍānām antaḥśocanam* /
-
-### Section 1555
-
-/ gambhīrāṇām uśīrakurvakena patravaibhaṅgukair natrakena vā yaṣṭyām upanibaddhena /
-
-### Section 1556
-
-/ nāto ramvṛtvam āmiṣopadehasya /
-
-### Section 1557
-
-/ śoṣaṇañ ca /
-
-### Section 1558
-
-/ tadā vighātārtham apahatatvena /
-
-### Section 1559
-
-/ niśrayakaraṇīyānām udakagato vyāpāraḥ /
-
-// saprāṇakajalasaṃbaddhakṣudrakādigataḥ // 38 //
-[27a1] / vṛta
-
-#### **(Vin_2,4,39) niṣadane /
-
-/ pravṛttāv aunmukhe vā /
-
-### Section 1561
-
-/ sannipāte /
-
-### Section 1562
-
-/ strīpunsayoḥ /
-
-### Section 1563
-
-/ gṛhitve /
-
-### Section 1564
-
-/ anyasthānatāyāṃ /
-
-### Section 1565
-
-/ yogyatve ca /
-
-### Section 1566
-
-/ nirasyatve saṃprayukteḥ /
-
-### Section 1567
-
-/ pratyakṣakalpena niṣadane /
+/ pratyakṣakalpena niṣadane / // 2.1567 //
 
 / sabhojane niṣadanam //
 
-#### **(Vin_2,4,40) sthāne /
+### 1568\. \*\*(2,4,40) sthāne /
 
-/ / sthāne rahaḥkalpena /
+/ / sthāne rahaḥkalpena / // 2.1568 //
 
-### Section 1569
+/ sāvaraṇasya / // 2.1569 //
 
-/ sāvaraṇasya /
+/ na cet bhayavaśāta // 2.1570 //
 
-### Section 1570
+/ duṣkṛtasyāsamvedyasamvetṛtve / // 2.1571 //
 
-/ na cet bhayavaśāta
+/ avadhāne ca sthānāntare / // 2.1572 //
 
-### Section 1571
+/ gocarāntāt\* dṛṣteḥ sthānāntaḥ / // 2.1573 //
 
-/ duṣkṛtasyāsamvedyasamvetṛtve /
+/ antargatatvaṃ gan\*jasya / // 2.1574 //
 
-### Section 1572
+### Chapter 1575
 
-/ avadhāne [27a2]ca sthānāntare /
+/ bhinnatvam\* gṛhāntarasya / // 2.1575 //
 
-### Section 1573
+/ sabhojanasthānam\* //
 
-/ gocarāntāt* dṛṣteḥ sthānāntaḥ /
+### 1576\. \*\*(2,4,41) aceladāne /
 
-### Section 1574
+// striyāḥ puruṣasya vā / // 2.1576 //
 
-/ antargatatvaṃ gan*jasya /
+/ utsṛjya jñātiṃ\* pravrajāpekṣaṃ\* glānañ ca / // 2.1577 //
 
-### Section 1575
+/ anidaṃliṅgapravrajitasyācelakasya kāye kāyasambaddhe vā / // 2.1578 //
 
-/ bhinnatvam* gṛhāntarasya /
+/ khādanīyabhojanīyayoḥ [/] // 2.1579 //
 
-/ sabhojanasthānam* //
+svasya tasya ca / // 2.1580 //
 
-#### **(Vin_2,4,41) aceladāne /
+/ utsṛjya pāpagadṛṣṭigatād vivecanārthatāṃ / // 2.1581 //
 
-// striyāḥ puruṣasya vā /
+/ svayaṃ dāne / // 2.1582 //
 
-### Section 1577
+/ akalpikayoḥ duṣkṛtaṃ / // 2.1583 //
 
-/ utsṛjya jñātiṃ* pravrajāpekṣaṃ* glānañ ca /
+/ dāpane / // 2.1584 //
 
-### Section 1578
+### Chapter 1585
 
-/ anidaṃliṅgapravrajitasyācelakasya kāye kāyasambaddhe vā /
-
-### Section 1579
-
-/ khādanīyabhojanīyayoḥ [/]
-
-### Section 1580
-
-svasya [27a3]tasya ca /
-
-### Section 1581
-
-/ utsṛjya pāpagadṛṣṭigatād vivecanārthatāṃ /
-
-### Section 1582
-
-/ svayaṃ dāne /
-
-### Section 1583
-
-/ akalpikayoḥ duṣkṛtaṃ /
-
-### Section 1584
-
-/ dāpane /
-
-### Section 1585
-
-/ samvibhāge ca /
+/ samvibhāge ca / // 2.1585 //
 
 / aceladānaṃ //
 
-#### **(Vin_2,4,42) senādarśane /
+### 1586\. \*\*(2,4,42) senādarśane /
 
-/ yuddhābhinandisenadarśanārthatayā /
+/ yuddhābhinandisenadarśanārthatayā / // 2.1586 //
 
-### Section 1587
+/ utsṛjya rājadevīkumārāmatyabhaṭavalāgranaigamajānapadoktim\* / // 2.1587 //
 
-/ utsṛjya rājadevīkumārāmatyabhaṭavalāgranaigamajānapadoktim* /
+/ antarāyopapātavaśatāñ ca / // 2.1588 //
 
-### Section 1588
+/ prasthāpitasya / // 2.1589 //
 
-/ antarāyopapātavaśatāñ ca /
+### Chapter 1590
 
-### Section 1589
+/ upavicārāntātikrame dṛṣṭau / // 2.1590 //
 
-/ [27a4]prasthāpitasya /
+/ senādarśanam\* //
 
-### Section 1590
+### 1591\. \*\*(2,4,43) senāvāse /
 
-/ upavicārāntātikrame dṛṣṭau /
+/ vinaite tatra rātrindivadvayaparipūrer ūrdham vāse / // 2.1591 //
 
-/ senādarśanam* //
+### Chapter 1592
 
-#### **(Vin_2,4,43) senāvāse /
-
-/ vinaite tatra rātrindivadvayaparipūrer ūrdham vāse /
-
-### Section 1592
-
-/ animittañ ca pūrvatrāpi /
+/ animittañ ca pūrvatrāpi / // 2.1592 //
 
 / senāvāsaḥ //
 
-#### **(Vin_2,4,44) yuddhāṅgapratyanubhave /
+### 1593\. \*\*(2,4,44) yuddhāṅgapratyanubhave /
 
-/ yuddhāṅgānāṃ kartṛtvaṃ /
+/ yuddhāṅgānāṃ kartṛtvaṃ / // 2.1593 //
 
-### Section 1594
+/ anāntarāyavaśagatasya / // 2.1594 //
 
-/ anāntarāyavaśagatasya /
+/ samastavyastānāṃ / // 2.1595 //
 
-### Section 1595
+/ sajjīkṛtānāṃ / // 2.1596 //
 
-/ samastavyastānāṃ /
+/ maule molasya / // 2.1597 //
 
-### Section 1596
+/ duṣkṛtasya prayuktau / // 2.1598 //
 
-/ sajjīkṛtānāṃ /
+/ asajjīkṛtānāṃ / // 2.1599 //
 
-### Section 1597
+/ ubhayatrāpi duṣkṛtasyaiva / // 2.1600 //
 
-/ maule molasya /
+/ spṛṣṭir udyūthanaṃ prasthāya darśanārtham upavicārāntātikrame dṛṣṭir iti mūlāni / // 2.1601 //
 
-### Section 1598
+/ nyūnatvam anudyatatve / // 2.1602 //
 
-/ duṣkṛtasya prayuktau /
+### Chapter 1603
 
-### Section 1599
-
-/ [27a5]asajjīkṛtānāṃ /
-
-### Section 1600
-
-/ ubhayatrāpi duṣkṛtasyaiva /
-
-### Section 1601
-
-/ spṛṣṭir udyūthanaṃ prasthāya darśanārtham upavicārāntātikrame dṛṣṭir iti mūlāni /
-
-### Section 1602
-
-/ nyūnatvam anudyatatve /
-
-### Section 1603
-
-/ na hastyaśvakukkuṭalāvakavartakastrīpuruṣayuddhādi kuryāt kārayen nirīkṣeta vā /
+/ na hastyaśvakukkuṭalāvakavartakastrīpuruṣayuddhādi kuryāt kārayen nirīkṣeta vā / // 2.1603 //
 
 / yudhāṅgapratyanubhavaḥ //
 
-#### **(Vin_2,4,45) praharaṇe /
+### 1604\. \*\*(2,4,45) praharaṇe /
 
-/ kaluṣacittatayā /
+/ kaluṣacittatayā / // 2.1604 //
 
-### Section 1605
+/ kāyatanniḥsṛṣṭasambaddhair yena kenacid antataḥ pādāṅguṣṭhasarṣapatūlikabhiḥ prahṛtau / // 2.1605 //
 
-/ kāyatanniḥsṛṣṭasambaddhair yena [27b1]kenacid antataḥ pādāṅguṣṭhasarṣapatūlikabhiḥ prahṛtau /
+/ bhikṣo / // 2.1606 //
 
-### Section 1606
+/ parasya / // 2.1607 //
 
-/ bhikṣo /
+/ uttareṣu triṣu / // 2.1608 //
 
-### Section 1607
+/ spṛṣṭo / // 2.1609 //
 
-/ parasya /
+/ pratinipātyam\* / // 2.1610 //
 
-### Section 1608
+/ anipāte duṣkṛtam\* / // 2.1611 //
 
-/ uttareṣu triṣu /
+/ nānyatra prahartavye nyatra praharet / // 2.1612 //
 
-### Section 1609
+/ na stambhe prahāraṃ dadyāt\* / // 2.1613 //
 
-/ spṛṣṭo /
+### Chapter 1614
 
-### Section 1610
+/ na bhittau bhūmyāṃ vṛkṣe nyatra vā / // 2.1614 //
 
-/ pratinipātyam* /
+/ praharaṇam\* //
 
-### Section 1611
+### 1615\. \*\*(2,4,46) avaguraṇe /
 
-/ anipāte duṣkṛtam* /
+/ prahārāvaguraṇe / // 2.1615 //
 
-### Section 1612
+### Chapter 1616
 
-/ nānyatra prahartavye nyatra praharet /
-
-### Section 1613
-
-/ na stambhe prahāraṃ dadyāt* /
-
-### Section 1614
-
-/ na bhittau bhūmyāṃ vṛkṣe nyatra vā /
-
-/ praharaṇam* //
-
-#### **(Vin_2,4,46) avaguraṇe /
-
-/ prahārāvaguraṇe /
-
-### Section 1616
-
-/ pratidravyaṃ /
+/ pratidravyaṃ / // 2.1616 //
 
 / avagūraṇaṃ /
 
-#### **(Vin_2,4,47) avadyapraticchādane /
+### 1617\. \*\*(2,4,47) avadyapraticchādane /
 
-/ [27b2]pārājayikasaṃghāvaśeṣayor utsṛjyāsparśaśrāmaṇyabrahmacaryāntarāyasaṃghasaṃkṣobhāśaṃkavaśatām* /
+/ pārājayikasaṃghāvaśeṣayor utsṛjyāsparśaśrāmaṇyabrahmacaryāntarāyasaṃghasaṃkṣobhāśaṃkavaśatām\* / // 2.1617 //
 
-### Section 1618
+/ pratichādane / // 2.1618 //
 
-/ pratichādane /
+/ ante horātrasya / // 2.1619 //
 
-### Section 1619
+/ prāg duṣkṛtam\* / // 2.1620 //
 
-/ ante horātrasya /
+### Chapter 1621
 
-### Section 1620
+/ anya<\<syā>>śvāpatteḥ / // 2.1621 //
 
-/ prāg duṣkṛtam* /
+/ avadyapratichādanam\* //
 
-### Section 1621
+### 1622\. \*\*(2,4,48) bhaktacchedakāraṇe /
 
-/ anya<<syā>>śvāpatteḥ /
+// saṃ\*cintya muktvā rogapratikṛyārtha tāṃ gṛhī dātṛbhaktachedasya kāraṇe / // 2.1622 //
 
-/ avadyapratichādanam* //
+/ bhaktachedakāraṇam\* //
 
-#### **(Vin_2,4,48) bhaktacchedakāraṇe /
+### 1623\. \*\*(2,4,49) agnivṛtte /
 
-// saṃ*cintya muktvā rogapratikṛyārtha tāṃ gṛhī dātṛbhaktachedasya kāraṇe /
+// na siṃ\*haṃ\* spṛśet\* / // 2.1623 //
 
-/ bhaktachedakāraṇam* //
+/ śāstṛdharmasaṃghasabrahmacāriṇāṃ dharmyakaraṇīyārthatāpekṣā pātraraṃgakarmaṇoś ca samayādhiṣṭhānam\* / // 2.1624 //
 
-#### **(Vin_2,4,49) agnivṛtte /
+/ adhitiṣṭhet\* dīrgham\* / // 2.1625 //
 
-// [27b3]na siṃ*haṃ* spṛśet* /
+/ krīḍāyāṃ caraparayā candrasūryālātacakrādikaraṇataś ca / // 2.1626 //
 
-### Section 1624
+/ agninā / // 2.1627 //
 
-/ śāstṛdharmasaṃghasabrahmacāriṇāṃ dharmyakaraṇīyārthatāpekṣā pātraraṃgakarmaṇoś ca samayādhiṣṭhānam* /
+/ anadhiṣṭḥitasamayasya aglānyavaśatāsthasya spṛṣṭau / // 2.1628 //
 
-### Section 1625
+/ svayan niyogato vā / // 2.1629 //
 
-/ adhitiṣṭhet* dīrgham* /
+/ prajvālanirvāpaṇaspṛṣṭāspṛṣṭendhanasamvavadhānayuktaniṣkarṣaṇāṅgārasamāvartananiṣkarṣaṇeṣu / // 2.1630 //
 
-### Section 1626
+/ ardhāstamitatvaṃ kukūlasya / // 2.1631 //
 
-/ krīḍāyāṃ caraparayā candrasūryālātacakrādikaraṇataś ca /
+/ jvālānāñ ca / // 2.1632 //
 
-### Section 1627
+/ samavadhānaniṣkarṣaṇe tatrendhanasyāgnyantaravṛttam\* / // 2.1633 //
 
-/ agninā /
+/ keśaromāsthinakhakheṭasiṃ\*ghāṇakavāntaviriktamutgamāṣatilatailamadhu-sarpiṣām ardhendhanatvaṃ / // 2.1634 //
 
-### Section 1628
+### Chapter 1635
 
-/ anadhiṣṭḥitasamayasya aglānyavaśatāsthasya spṛṣṭau /
+/ anyasya karaṇīye nyasyaity adhiṣṭhānam ardhādhiṣṭhānam\* // 2.1635 //
 
-### Section 1629
+// agnivṛttam\* //
 
-/ svayan niyoga[27b4]to vā /
+### 1636\. \*\*(2,4,50) chandapratyuddhāre /
 
-### Section 1630
+// bhikṣvarthārthe karmaṇi / // 2.1636 //
 
-/ prajvālanirvāpaṇaspṛṣṭāspṛṣṭendhanasamvavadhānayuktaniṣkarṣaṇāṅgārasamāvartananiṣkarṣaṇeṣu /
+### Chapter 1637
 
-### Section 1631
-
-/ ardhāstamitatvaṃ kukūlasya /
-
-### Section 1632
-
-/ jvālānāñ ca /
-
-### Section 1633
-
-/ samavadhānaniṣkarṣaṇe tatrendhanasyāgnyantaravṛttam* /
-
-### Section 1634
-
-/ keśaromāsthinakhakheṭasiṃ*ghāṇakavāntaviriktamutgamāṣatilatailamadhu-sarpiṣām ardhendhanatvaṃ /
-
-### Section 1635
-
-/ anyasya [27b5]karaṇīye nyasyaity adhiṣṭhānam ardhādhiṣṭhānam* //
-
-// agnivṛttam* //
-
-#### **(Vin_2,4,50) chandapratyuddhāre /
-
-// bhikṣvarthārthe karmaṇi /
-
-### Section 1637
-
-vṛt[ta]sya matadānasya pratyuddhārārthāyām vāpi //
+vṛt[ta]sya matadānasya pratyuddhārārthāyām vāpi // 2.1637 //
 
 // chandapratyuddhāraḥ //
 
-#### **(Vin_2,4,51) [śayane]
+### 1638\. \*\*(2,4,51) [śayane]
 
-// nācandrasūryālokavatyavavarakadeśe śayīta /
+// nācandrasūryālokavatyavavarakadeśe śayīta / // 2.1638 //
 
-### Section 1639
+/ muktvā glānyaglānopasthānavaśatām\* / // 2.1639 //
 
-/ muktvā glānyaglānopasthānavaśatām* /
+/ prāyaś cittikam atrety eke / // 2.1640 //
 
-### Section 1640
+/ ardhatvam a / /nipatteḥ pṛthaktvañ cāhnaḥ / // 2.1641 //
 
-/ prāyaś cittikam atrety eke /
+/ yat bhūyaḥ parivāritam agāraparyantaḥ / // 2.1642 //
 
-### Section 1641
+/ tatgatatvaṃ saṃbaddhasya tat\*dvārapārśvopacārasyāgārabhūtasya / // 2.1643 //
 
-/ ardhatvam a[28a1] / /nipatteḥ pṛthaktvañ cāhnaḥ /
+/ purāntarasya ca tatgatadvārasyānantarasya ca / // 2.1644 //
 
-### Section 1642
+/ na sopacārāt parasya layanamātrāt pṛthagbhūtādhyāsitasya / // 2.1645 //
 
-/ yat bhūyaḥ parivāritam agāraparyantaḥ /
+### Chapter 1646
 
-### Section 1643
-
-/ tatgatatvaṃ saṃbaddhasya tat*dvārapārśvopacārasyāgārabhūtasya /
-
-### Section 1644
-
-/ purāntarasya ca tatgatadvārasyānantarasya ca /
-
-### Section 1645
-
-/ na sopacārāt parasya layanamātrāt pṛthagbhūtādhyāsitasya /
-
-### Section 1646
-
-/ ardhatvaṃ vṛkṣamūlakuḍyaśuśira......vūrtamūlānāṃ /
+/ ardhatvaṃ vṛkṣamūlakuḍyaśuśira......vūrtamūlānāṃ / // 2.1646 //
 
 [ iti śayanaprāyaś cittikam /]
 
-#### **(Vin_2,4,52) strīsahasvapne /
+### 1647\. \*\*(2,4,52) strīsahasvapne /
 
-/ sagahanānāṃ strī[28a2]sahasvapne /
+/ sagahanānāṃ strīsahasvapne / // 2.1647 //
 
-### Section 1648
+/ adhvano tra kukkuṭasyotpātya nilayane ntaram abhūtatvaṃ / // 2.1648 //
 
-/ adhvano tra kukkuṭasyotpātya nilayane ntaram abhūtatvaṃ /
+/ sarvasya sāntarasaṃcārasya niranagārāntaratve chadanasyaikatvaṃ / // 2.1649 //
 
-### Section 1649
+/ pṛthaktvam\* svabhāgagatabandhanabaddhatve dvārasyopacārasyāpi / // 2.1650 //
 
-/ sarvasya sāntarasaṃcārasya niranagārāntaratve chadanasyaikatvaṃ /
+/ tadvadrakṣitatvaṃ bhikṣuṇāpatteḥ / // 2.1651 //
 
-### Section 1650
+/ guptatvañ ca svāminā mātṛgrāmasya / // 2.1652 //
 
-/ pṛthaktvam* svabhāgagatabandhanabaddhatve dvārasyopacārasyāpi /
+/ uddhṛtatvañ ca niḥśrayaṇeḥ purāntare / // 2.1653 //
 
-### Section 1651
+### Chapter 1654
 
-/ tadvadrakṣitatvaṃ bhikṣuṇāpatteḥ /
-
-### Section 1652
-
-/ guptatvañ ca svāminā mātṛgrāmasya /
-
-### Section 1653
-
-/ uddhṛtatvañ ca niḥśrayaṇeḥ purāntare /
-
-### Section 1654
-
-/ hāso nagāratve nyabh ūtāt* /
+/ hāso nagāratve nyabh ūtāt\* / // 2.1654 //
 
 [ iti strīsahasvapnam ]
 
-#### **(Vin_2,4,53) anupasaṃpannasahasvapne /
+### 1655\. \*\*(2,4,53) anupasaṃpannasahasvapne /
 
-/ [28a3]anupasaṃpannena sārdham agāre tritīyasyāṃ rātro svapne /
+/ anupasaṃpannena sārdham agāre tritīyasyāṃ rātro svapne / // 2.1655 //
 
-### Section 1656
+/ ante / // 2.1656 //
 
-/ ante /
+/ prāk duṣgṛtaṃ nirdoṣam adhvapariśrāntasya klāntau / // 2.1657 //
 
-### Section 1657
+/ yathāsyānte pi / // 2.1658 //
 
-/ prāk duṣgṛtaṃ nirdoṣam adhvapariśrāntasya klāntau /
+/ akalpini ca bhikṣor karaṇīye tatsaṃpādakena sārdhaṃ\* glānasya tadupasthāyinaś ca / // 2.1659 //
 
-### Section 1658
+/ śrāmaṇereṇa ca tadvataḥ sannihitatāyāṃ tatrāvāse pāpabhikṣoḥ kṛtakurvattan nivāsaprayatnasya / // 2.1660 //
 
-/ yathāsyānte pi /
+/ upagato paścimakālayor dvayor ādyayor māsayor vartamānasya / // 2.1661 //
 
-### Section 1659
+/ nordham asya vasta[v]yatvam\* / // 2.1662 //
 
-/ akalpini ca bhikṣor karaṇīye tatsaṃpādakena sārdhaṃ* glānasya tadupasthāyinaś ca /
+/ akāryatvaṃ pūrvopagateḥ / // 2.1663 //
 
-### Section 1660
+/ arakṣatvaṃ prāg\* / // 2.1664 //
 
-/ śrāmaṇereṇa ca tadvataḥ sannihitatāyāṃ tatrāvāse pāpabhikṣoḥ kṛtakurvattan nivāsaprayatnasya /
+/ naiṣo nupasthāpitam\* śrāmaṇeram upasthāpayet\* / // 2.1665 //
 
-### Section 1661
+/ middhopapātenādhvani śrāmaṇeram abhiplutaṃ\* purataḥ kṛtvā gacchet\* / // 2.1666 //
 
-/ upagato [28a4]paścimakālayor dvayor ādyayor māsayor vartamānasya /
+/ bubhukṣitaś cet sānukālaṃ dadyād asmai tadāhāram\* / // 2.1667 //
 
-### Section 1662
+### Chapter 1668
 
-/ nordham asya vasta[v]yatvam* /
-
-### Section 1663
-
-/ akāryatvaṃ pūrvopagateḥ /
-
-### Section 1664
-
-/ arakṣatvaṃ prāg* /
-
-### Section 1665
-
-/ naiṣo nupasthāpitam* śrāmaṇeram upasthāpayet* /
-
-### Section 1666
-
-/ middhopapātenādhvani śrāmaṇeram abhiplutaṃ* purataḥ kṛtvā gacchet* /
-
-### Section 1667
-
-/ bubhukṣitaś cet sānukālaṃ dadyād asmai tadāhāram* /
-
-### Section 1668
-
-/ punaś ced velāyāṃ tadā[28a5]pi /
+/ punaś ced velāyāṃ tadāpi / // 2.1668 //
 
 / anupasampannaḥ sahasvapnaḥ //
 
-#### **(Vin_2,4,54) dṛṣṭigatānutsarge /
+### 1669\. \*\*(2,4,54) dṛṣṭigatānutsarge /
 
-// tathāham bhagavato dharmadeśitam ājānāmi yathā <<y[e] adharmā[ḥ] saṃkleśikā[ḥ]>> āntareyikadharmā uktā bhagavato pratiṣevyamāne <<nā>>lam antarāyāyetyādi pravṛttavacanatāvasarge jaigupsyamata enaṃ kuryu jñāpanena /
+// tathāham bhagavato dharmadeśitam ājānāmi yathā <\<y[e] adharmā[ḥ] saṃkleśikā[ḥ]>> āntareyikadharmā uktā bhagavato pratiṣevyamāne <\<nā>>lam antarāyāyetyādi pravṛttavacanatāvasarge jaigupsyamata enaṃ kuryu jñāpanena / // 2.1669 //
 
 / dṛṣtigatānutsargaḥ // vṛta /
 
-#### **(Vin_2,4,55) utkṣiptānupravṛttau /
+### 1670\. \*\*(2,4,55) utkṣiptānupravṛttau /
 
-/ tathā viditaprakṣiptasyāpratikṛ<<ta>>tāyāṃ bhikṣoḥ /
+/ tathā viditaprakṣiptasyāpratikṛ<\<ta>>tāyāṃ bhikṣoḥ / // 2.1670 //
 
-### Section 1671
+/ uddeśadāne / // 2.1671 //
 
-/ udde[28b1]śadāne /
+/ paripracchan nikāyāyāḥ / // 2.1672 //
 
-### Section 1672
+/ saniḥśrayasya / // 2.1673 //
 
-/ paripracchan nikāyāyāḥ /
+/ anuśāsanyāḥ / // 2.1674 //
 
-### Section 1673
+/ avavādasya / // 2.1675 //
 
-/ saniḥśrayasya /
+/ āviṣkaraṇe dṛṣṭeḥ / // 2.1676 //
 
-### Section 1674
+/ āmiṣasaṃbhoge / // 2.1677 //
 
-/ anuśāsanyāḥ /
+/ upasthāpanasvīkṛto / // 2.1678 //
 
-### Section 1675
+/ agāre ca sahasvapne / // 2.1679 //
 
-/ avavādasya /
+/ ante rātreḥ / // 2.1680 //
 
-### Section 1676
+/ anyathā vāsaṃ syandane <\</>> // 2.1681 //
 
-/ āviṣkaraṇe dṛṣṭeḥ /
+### Chapter 1682
 
-### Section 1677
-
-/ āmiṣasaṃbhoge /
-
-### Section 1678
-
-/ upasthāpanasvīkṛto /
-
-### Section 1679
-
-/ agāre ca sahasvapne /
-
-### Section 1680
-
-/ ante rātreḥ /
-
-### Section 1681
-
-/ anyathā vāsaṃ syandane <</>>
-
-### Section 1682
-
-<</>> muktvā glānyadṛgvivecanagatenārthena /
+<\</>> muktvā glānyadṛgvivecanagatenārthena / // 2.1682 //
 
 / utkṣiptānupravṛttiḥ //
 
-#### **(Vin_2,4,56) nāśitasaṃgrahe /
+### 1683\. \*\*(2,4,56) nāśitasaṃgrahe /
 
-// [28b2]pravṛttatadvacanānutsarge srāmaṇeraṃ nāśayeyuḥ /
+// pravṛttatadvacanānutsarge srāmaṇeraṃ nāśayeyuḥ / // 2.1683 //
 
-### Section 1684
+/ jñapte caturthasya te karmaṇa iti pūrvatrottaratranāśanīyasya te ity upakramaṃ jñapti<<ḥ>> kṛtā ni<<ḥ>>sṛjedam evaṃrūpaṃ pāpakaṃ dṛṣṭigataṃ prathamā karmavācanā kṛtā dvitīyeti pratyetadantam asmai bhikṣuṇā śrāvayeyuḥ / // 2.1684 //
 
-/ jñapte caturthasya te karmaṇa iti pūrvatrottaratranāśanīyasya te ity upakramaṃ jñapti<<ḥ>> kṛtā ni<<ḥ>>sṛjedam evaṃrūpaṃ pāpakaṃ dṛṣṭigataṃ prathamā karmavācanā kṛtā dvitīyeti pratyetadantam asmai bhikṣuṇā śrāvayeyuḥ /
+/ <\<a>>nāratāv uttaraṃ kuryuḥ / // 2.1685 //
 
-### Section 1685
+### Chapter 1686
 
-/ <<a>>nāratāv uttaraṃ kuryuḥ /
-
-### Section 1686
-
-/ nāśitatāyāṃ śramaṇoddeśasya /
+/ nāśitatāyāṃ śramaṇoddeśasya / // 2.1686 //
 
 / nāśitasaṃgrahaḥ /
 
-#### **(Vin_2,4,57) araktavastropabhoge /
+### 1687\. \*\*(2,4,57) araktavastropabhoge /
 
-/[28b3]nīlyā gairikena valkalenety anuparaktasya svavāsasaḥ /
+/nīlyā gairikena valkalenety anuparaktasya svavāsasaḥ / // 2.1687 //
 
-### Section 1688
+/ antataḥ pātravasyakasthāvikāpādacoḍakāyabandhanānāṃ prāvaraṇādau paribhoge / // 2.1688 //
 
-/ antataḥ pātravasyakasthāvikāpādacoḍakāyabandhanānāṃ prāvaraṇādau paribhoge /
+/ na nikāyāntarīyasya punaḥ kalpanīyatvaṃ / // 2.1689 //
 
-### Section 1689
+/ nāchinnasya gṛhiṇā / // 2.1690 //
 
-/ na nikāyāntarīyasya punaḥ kalpanīyatvaṃ /
+/ na mahāraṅgaraktaṃ prāvṛttim bhajeta / // 2.1691 //
 
-### Section 1690
+/ nāgārikasya / // 2.1692 //
 
-/ nāchinnasya gṛhiṇā /
+/ bhajed vihārābhyantare pratichātitasya kāṣāyeṇa / // 2.1693 //
 
-### Section 1691
+/ sādhāraṇatvam adhvani yācitaprāvaraṇasya / // 2.1694 //
 
-/ na mahāraṅgaraktaṃ prāvṛttim bhajeta /
+/ sāhāyakaiḥ bhikṣuśrāmaṇairaiḥ / // 2.1695 //
 
-### Section 1692
+/ ekatve vṛddhāntād ārabhya yāvat saṃbhāvanām uparidānaṃ / // 2.1696 //
 
-/ nāgārikasya /
+/ nānavachinnam aparataḥ prāvṛtyaṃ caṃkramyeta / // 2.1697 //
 
-### Section 1693
+### Chapter 1698
 
-/ bhajed vihārābhyantare pratichātitasya kā[28b4]ṣāyeṇa /
-
-### Section 1694
-
-/ sādhāraṇatvam adhvani yācitaprāvaraṇasya /
-
-### Section 1695
-
-/ sāhāyakaiḥ bhikṣuśrāmaṇairaiḥ /
-
-### Section 1696
-
-/ ekatve vṛddhāntād ārabhya yāvat saṃbhāvanām uparidānaṃ /
-
-### Section 1697
-
-/ nānavachinnam aparataḥ prāvṛtyaṃ caṃkramyeta /
-
-### Section 1698
-
-/ anvākrāmed upanimantritaḥ puṇyakāmena navamāchinnadaśāt parāhatyānityatāmanasikāreṇa /
+/ anvākrāmed upanimantritaḥ puṇyakāmena navamāchinnadaśāt parāhatyānityatāmanasikāreṇa / // 2.1698 //
 
 / araktavastropabhoga[ḥ] /
 
-#### **(Vin_2,4,58) uddharṣavastugate /
+### 1699\. \*\*(2,4,58) uddharṣavastugate /
 
-<</>>[28b5]spṛṣṭosparśanayoḥ kartṛratnam asvaṃ /
+<\</>>spṛṣṭosparśanayoḥ kartṛratnam asvaṃ / // 2.1699 //
 
-### Section 1700
+/ tatsammatañ ca / // 2.1700 //
 
-/ tatsammatañ ca /
+/ śastram etat saṃgrāmāvacaraṃ bhāṇḍañ ca gandharvāvacaraṃ / // 2.1701 //
 
-### Section 1701
+/ prāptaṃ yogyatvam upayogāya mūlasya / // 2.1702 //
 
-/ śastram etat saṃgrāmāvacaraṃ bhāṇḍañ ca gandharvāvacaraṃ /
+/ duṣkṛtasyāprāptaṃ / // 2.1703 //
 
-### Section 1702
+/ muktvā svīkārānā anugata <\<tatra>> dravyāvināśacittasya vihāratadupacāragataṃ / // 2.1704 //
 
-/ prāptaṃ yogyatvam upayogāya mūlasya /
+/ na tad upekṣeta / // 2.1705 //
 
-### Section 1703
+/ saptāṣṭān divasanetadupavicāre prakra / /ṣyan pāṃsunā vaibhaṅgukair vā chādayeta / // 2.1706 //
 
-/ duṣkṛtasyāprāptaṃ /
+/ nāsamuditacinnāya svāmy aham iti bruvate dadyāt\* / // 2.1707 //
 
-### Section 1704
+/ anāgame syodhaṃ sāṃghikai gañjopanikṣipet\* / // 2.1708 //
 
-/ muktvā svīkārānā anugata <<tatra>> dravyāvināśacittasya vihāratadupacāragataṃ /
+/ āṣaṣṭhamāsaparyantā dhārayet\* / // 2.1709 //
 
-### Section 1705
+/ ūrdham anāgatau yat bhūmau buddhasāṃghikayor labdhiṃ\* tatropayuktiḥ / // 2.1710 //
 
-/ na tad upekṣeta /
+/ ayogyatve krayanaṃ yogyasya tena sthāvarasya / // 2.1711 //
 
-### Section 1706
+/ tadā cet svāmy āgacched anujñānam āyā..yan ichate dadyuḥ / // 2.1712 //
 
-/ saptāṣṭān divasanetadupavicāre prakra[29a1] / /ṣyan pāṃsunā vaibhaṅgukair vā chādayeta /
+/ vṛddhiñ cet mṛgayed etad eva na bahu manyase yad asmābhiḥ paripālitam iti brūyuḥ / // 2.1713 //
 
-### Section 1707
+/ ghaṭitaviddhatāyāṃ maṇyāder yogyatvaṃ / // 2.1714 //
 
-/ nāsamuditacinnāya svāmy aham iti bruvate dadyāt* /
+/ harṣakaṭakakejūrahārārdhāhāratvaviniveśe ca / // 2.1715 //
 
-### Section 1708
+/ vīṇāveṇuvallarimahatim utghoṣakānāṃ satantrīkatve / // 2.1716 //
 
-/ anāgame syodhaṃ sāṃghikai gañjopanikṣipet* /
+/ vadattāyāṃ śaṅkhabherīpaṭahamuravāṇāṃ / // 2.1717 //
 
-### Section 1709
+/ dhanuṣaḥ saguṇatve / // 2.1718 //
 
-/ āṣaṣṭhamāsaparyantā dhārayet* /
+/ tatve śīlyekato dhārakakuntaḍābhāṇe rdhānāṃ / // 2.1719 //
 
-### Section 1710
+/ śaranārācārdhanārācānāṃ saphalatve(ḥ) / // 2.1720 //
 
-/ ūrdham anāgatau yat bhūmau buddhasāṃghikayor labdhiṃ* tatropayuktiḥ /
+/ sadhātukatve pratimāyāḥ / // 2.1721 //
 
-### Section 1711
+/ nighoṣam asyāḥ śāstṛsaṃjñām upasthāpya / // 2.1722 //
 
-/ ayogyatve krayanaṃ yogyasya tena sthāvarasya /
+/ kācamaṇipalālamālakāṇḍavīnikatalam aḍukapiñjanakatulikākāṇḍānām ardhatvaṃ / // 2.1723 //
 
-### Section 1712
+/ ayogyatvaṃ suvarṇapiṇḍasya / // 2.1724 //
 
-/ tadā cet svāmy āgacched anujñānam āyā..ya[29a2]n ichate dadyuḥ /
+/ gopayitvotrāse gṛhītvā vānuparodhe svasya sāṃghikam\* staupikañ ca hiraṇyasuvarṇam apakramaṇaṃ / // 2.1725 //
 
-### Section 1713
+/ srāddhena śrāmaṇereṇa vā / // 2.1726 //
 
-/ vṛddhiñ cet mṛgayed etad eva na bahu manyase yad asmābhiḥ paripālitam iti brūyuḥ /
+/ abhāve svayam\* / // 2.1727 //
 
-### Section 1714
+/ khananam atra / // 2.1728 //
 
-/ ghaṭitaviddhatāyāṃ maṇyāder yogyatvaṃ /
+/ apagate dānam\* / // 2.1729 //
 
-### Section 1715
+/ utpāṭya tadvat\* / // 2.1730 //
 
-/ harṣakaṭakakejūrahārārdhāhāratvaviniveśe ca /
+/ nirdoṣam amānuṣabhavane puṇyanirjātaṃ ced eṣāṃ ratnamayaṃ bhūmisopādānādi / // 2.1731 //
 
-### Section 1716
+/ bhojane ca bhājanam asambhave nyasya / // 2.1732 //
 
-/ vīṇāveṇuvallarimahatim utghoṣakānāṃ satantrīkatve /
+/ śayanāsanam\* ca niṣāde / // 2.1733 //
 
-### Section 1717
+/ gacched yānena / // 2.1734 //
 
-/ vadattāyāṃ śaṅkhabherīpaṭahamuravāṇāṃ /
+/ dharmārthavaśatayā / // 2.1735 //
 
-### Section 1718
+/ nāṭopavatā / // 2.1736 //
 
-/ dhanuṣaḥ saguṇatve /
+/ na jīrṇaglānābhyāmanyaḥ / // 2.1737 //
 
-### Section 1719
+/ niṣīded dharmaśravaṇārthaṃ ratnamaye siṃ\*hāsane parāhatyānityatāmanasikāreṇa / // 2.1738 //
 
-/ tatve śīlyekato dhārakakuntaḍā[29a3]bhāṇe rdhānāṃ /
+/ niveśane cāgārikīyāṇīti saṃprekṣya tatprajñaptau / // 2.1739 //
 
-### Section 1720
+/ suvarṇakhacitakāṃkaṇikāvṛteṣu vastreṣu / // 2.1740 //
 
-/ śaranārācārdhanārācānāṃ saphalatve(ḥ) /
+/ atra ca maṇipratyupteṣu suvarṇarūpyakhaciteṣu / praveśayeyur etāni / // 2.1741 //
 
-### Section 1721
+nākalpikatvam upasthāpitaśāstṛsaṃjñānām āgārikaśrāmaṇerābhāve buddhapra<\<ti>>kṛter dharmyārthavaśatayā spṛṣṭau / // 2.1742 //
 
-/ sadhātukatve pratimāyāḥ /
+/ ta dravyasya ca / // 2.1743 //
 
-### Section 1722
+/ nābharaṇaprāvṛttim bhajet\* / // 2.1744 //
 
-/ nighoṣam asyāḥ śāstṛsaṃjñām upasthāpya /
+/ dhārayet\* mudrāṃ\* / // 2.1745 //
 
-### Section 1723
+/ aprāvaraṇikīm\* / // 2.1746 //
 
-/ kācamaṇipalālamālakāṇḍavīnikatalam aḍukapiñjanakatulikākāṇḍānām ardhatvaṃ /
+/ traputāmraritīkaṃ sajatukāṣṭhaśailamṛddantaśṛṅgebhyaḥ / // 2.1747 //
 
-### Section 1724
+/ cihnaṃ sāṃghikāyām madhye cakraṃ pārśvayor mṛgāv adhastād vihārasvāmino nāma(ḥ) / // 2.1748 //
 
-/ ayogyatvaṃ suvarṇapiṇḍasya /
+/ paiṅgalikāyām asthisaṃkalāśirakapālam vā / // 2.1749 //
 
-### Section 1725
+/ na phaṇikayā śira prasādhayet\* / // 2.1750 //
 
-/ gopayitvotrāse gṛhītvā vānuparodhe svasya sāṃghikam* [29a4]staupikañ ca hiraṇyasuvarṇam apakramaṇaṃ /
+/ nidarśanam eṣā / // 2.1751 //
 
-### Section 1726
+/ nādarśena mukhaṃ paśyet\* / // 2.1752 //
 
-/ srāddhena śrāmaṇereṇa vā /
+/ udakāt\* / // 2.1753 //
 
-### Section 1727
+/ anāpattir udakapratyavekṣaṇārthatāyāṃ vraṇavalīpalitadarśane pūrvottaranimattodgrahaṇai <\</>> // 2.1754 //
 
-/ abhāve svayam* /
+<\</>>na tryārṣam bhajet\* / // 2.1755 //
 
-### Section 1728
+/ na rocanāmrakṣaṇam\* / // 2.1756 //
 
-/ khananam atra /
+/ na gandhaiḥ / // 2.1757 //
 
-### Section 1729
+/ bhajeta pādayor gandhāṅgadadānaṃ puṇyārthinām\* / // 2.1758 //
 
-/ apagate dānam* /
+/ na tasya puratopanayet\* / // 2.1759 //
 
-### Section 1730
+/ naibhiḥr aktaḥ saṃghe sannipadet\* / // 2.1760 //
 
-/ utpāṭya tadvat* /
+/ na gṛhībhyo dharmaṃ deśayeta / // 2.1761 //
 
-### Section 1731
+/ na kulāny upasaṃkrāmeta / // 2.1762 //
 
-/ nirdoṣam amānuṣabhavane puṇyanirjātaṃ ced eṣāṃ ratnamayaṃ bhūmisopādānādi /
+/ snānam ante bhājeta / // 2.1763 //
 
-### Section 1732
+/ pratigṛhnitaināma / // 2.1764 //
 
-/ bhojane ca bhājanam asambhave nyasya /
+/ puṣpamālāñ ca / // 2.1765 //
 
-### Section 1733
+/ caityai viniyogaḥ / // 2.1766 //
 
-/ śayanāsanam* ca niṣāde /
+/ śrāvakasyāpi / // 2.1767 //
 
-### Section 1734
+/ anabhimato dātuḥ śironte pādānte vā / // 2.1768 //
 
-/ gacched yānena /
+/ asammukhe dvārasya / // 2.1769 //
 
-### Section 1735
+/ bhittau / // 2.1770 //
 
-/ dharmārtha[29a5]vaśatayā /
+/ lambanaṃ mālādyāśūcyām atrāvatūsitāyāṃ kaṇṭake vā / // 2.1771 //
 
-### Section 1736
+/ cakṣuṣyaṃ sugandhīti kālānukālaṃ ghrāṇam\* / // 2.1772 //
 
-/ nāṭopavatā /
+/ na brahmasūtraprāvṛttiṃ\* bhajet\* / // 2.1773 //
 
-### Section 1737
+/ na sūtrakasya / // 2.1774 //
 
-/ na jīrṇaglānābhyāmanyaḥ /
+/ mūlavāhau cikitsārthasya bhajeta vāme / // 2.1775 //
 
-### Section 1738
+/ na yatra kvacana chorayeta / // 2.1776 //
 
-/ niṣīded dharmaśravaṇārthaṃ ratnamaye siṃ*hāsane parāhatyānityatāmanasikāreṇa /
+/ saśeṣaṃ cet\* cīvarakarṇake (ṣ)kuñcake vā bandhanaṃ / // 2.1777 //
 
-### Section 1739
+/ na cet\* stambhasyaśuṣire kuḍyasya vā nikṣepaḥ / // 2.1778 //
 
-/ niveśane cāgārikīyāṇīti saṃprekṣya tatprajñaptau /
+/ na nṛ(i)rtagītavāditam ācaret\* / // 2.1779 //
 
-### Section 1740
+/ na śikṣayet\* / // 2.1780 //
 
-/ suvarṇakhacitakāṃkaṇikāvṛteṣu vastreṣu /
+/ nopasaṃhareta / // 2.1781 //
 
-### Section 1741
+/ na darśanāyopasaṃkrāmet\* / // 2.1782 //
 
-/ atra ca maṇipratyupteṣu suvarṇarūpyakhaciteṣu / praveśayeyur etāni /
+/ na bhikṣuṇyā nṛrtiṃ kārayet\* / // 2.1783 //
 
-### Section 1742
+/ guryāt śāstṛguṇasaṃkīrtane tridaṇḍakadāne ca svaraguptiṃ\* / // 2.1784 //
 
-[29b1]nākalpikatvam upasthāpitaśāstṛsaṃjñānām āgārikaśrāmaṇerābhāve buddhapra<<ti>>kṛter dharmyārthavaśatayā spṛṣṭau /
+/ śikṣetaināṃ pratiguptipradeśe / // 2.1785 //
 
-### Section 1743
+/ na saṃcagghanasaṃkrīḍanasaṃkilikilāyanauddhatyadravakāyatāḍyāni kuryāt\* / // 2.1786 //
 
-/ ta dravyasya ca /
+/ nauddhatyābhiprāyaḥ kāyavāco vikurvīta / // 2.1787 //
 
-### Section 1744
+/ bhāgaśo vyavakare saṃsargaḥ / // 2.1788 //
 
-/ nābharaṇaprāvṛttim bhajet* /
+/ na bhājanasaṃcārakenābhyavahṛtiṃ\* kuryāt\* / // 2.1789 //
 
-### Section 1745
+/ nāa vataṃsakaṃ gra[thn]īyāta / // 2.1790 //
 
-/ dhārayet* mudrāṃ* /
+/ nāmuñceta / // 2.1791 //
 
-### Section 1746
+/ na lālāṭikam anuprayaccheta / // 2.1792 //
 
-/ aprāvaraṇikīm* /
+/ na samāvasthāyāṃ vācet\*/ // 2.1793 //
 
-### Section 1747
+/ na javanaplavane kuryāt\* / // 2.1794 //
 
-/ traputāmraritīkaṃ sajatukāṣṭhaśailamṛddantaśṛṅgebhyaḥ /
+/ noruvāhumatsyaparivartakaṃ parivartet\* / // 2.1795 //
 
-### Section 1748
+/ na jalaśikyikāṃ vidhyeta / // 2.1796 //
 
-/ cihnaṃ sāṃghikāyām madhye cakraṃ pārśvayor mṛgāv adhastād vihārasvā[29b2]mino nāma(ḥ) /
+/ na jalamaṇḍukabherike vādayet\* / // 2.1797 //
 
-### Section 1749
+/ na dakapicchilikāṃ picchilet\* / // 2.1798 //
 
-/ paiṅgalikāyām asthisaṃkalāśirakapālam vā /
+/ na hastikruñcitāśvaheṣitarṣabhagarjitamayūrakokilarutāni kuryāt\* / // 2.1799 //
 
-### Section 1750
+### Chapter 1800
 
-/ na phaṇikayā śira prasādhayet* /
+/ na mukhaśaṃkhaḍuḍḍukabherīvādanam\* / // 2.1800 //
 
-### Section 1751
+/ uddharṣavastugatam\* //
 
-/ nidarśanam eṣā /
+### 1801\. \*\*(2,4,59) snāne /
 
-### Section 1752
+/ śiṣṭād adhyardhato grīsmasya pūrvataś ca varṣāṇāṃ māsāt\* / // 2.1801 //
 
-/ nādarśena mukhaṃ paśyet* /
+/ acīvara<\<sya>> dvitīya<\<sya>> labdho yadvidhasya / // 2.1802 //
 
-### Section 1753
+/ anuddhūtasya vātena / // 2.1803 //
 
-/ udakāt* /
+/ cīvarakarṇakeraṇam\* / / tatparyantaḥ / // 2.1804 //
 
-### Section 1754
+/ anavavṛṣṭasya / // 2.1805 //
 
-/ anāpattir udakapratyavekṣaṇārthatāyāṃ vraṇavalīpalitadarśane pūrvottaranimattodgrahaṇai <</>>
+/ asya bindudvayanipāta kāye / // 2.1806 //
 
-### Section 1755
+/ anyadā pañcadaśād asnānadivasād arvāk[s]nāne / // 2.1807 //
 
-<</>>na tryārṣam bhajet* /
+/ abhiṣekeṇa vāvagāhanena vā / // 2.1808 //
 
-### Section 1756
+/ nābhiprāptau / // 2.1809 //
 
-/ na rocanāmrakṣaṇam* /
+/ purastād duṣkṛtam\* / // 2.1810 //
 
-### Section 1757
+/ sarvatra samayeṣv anadhiṣṭhāne / // 2.1811 //
 
-/ na gandhaiḥ /
+/ nārthāntaraparo jālānubhavaḥ snānam\* / // 2.1812 //
 
-### Section 1758
+/ tasmād uttaraṇaṃ saṃcetitayā mūrchitasekeṣv anāpattiḥ / // 2.1813 //
 
-/ bhajeta pādayor gandhā[29b3]ṅgadadānaṃ puṇyārthinām* /
+/ manyetāṣmaparāntakeṣv asyābhāvaṃ / // 2.1814 //
 
-### Section 1759
+/ na saṃbhave parasyotsvāsakalpaṃ saṃśrayet snātaprāyaś cittikaṃ // 2.1815 //
 
-/ na tasya puratopanayet* /
+### 1816\. \*\*(2,4,60) tiryag\*vadhe /
 
-### Section 1760
+/ vadhakacittena tiraścaḥ prahṛtau <\</>> // 2.1816 //
 
-/ naibhiḥr aktaḥ saṃghe sannipadet* /
+### Chapter 1817
 
-### Section 1761
-
-/ na gṛhībhyo dharmaṃ deśayeta /
-
-### Section 1762
-
-/ na kulāny upasaṃkrāmeta /
-
-### Section 1763
-
-/ snānam ante bhājeta /
-
-### Section 1764
-
-/ pratigṛhnitaināma /
-
-### Section 1765
-
-/ puṣpamālāñ ca /
-
-### Section 1766
-
-/ caityai viniyogaḥ /
-
-### Section 1767
-
-/ śrāvakasyāpi /
-
-### Section 1768
-
-/ anabhimato dātuḥ śironte pādānte vā /
-
-### Section 1769
-
-/ a[29b4]sammukhe dvārasya /
-
-### Section 1770
-
-/ bhittau /
-
-### Section 1771
-
-/ lambanaṃ mālādyāśūcyām atrāvatūsitāyāṃ kaṇṭake vā /
-
-### Section 1772
-
-/ cakṣuṣyaṃ sugandhīti kālānukālaṃ ghrāṇam* /
-
-### Section 1773
-
-/ na brahmasūtraprāvṛttiṃ* bhajet* /
-
-### Section 1774
-
-/ na sūtrakasya /
-
-### Section 1775
-
-/ mūlavāhau cikitsārthasya bhajeta vāme /
-
-### Section 1776
-
-/ na yatra kvacana chorayeta /
-
-### Section 1777
-
-/ saśeṣaṃ cet* cīvarakarṇake (ṣ)kuñcake vā bandhanaṃ /
-
-### Section 1778
-
-/ na cet* stambhasya[29b5]śuṣire kuḍyasya vā nikṣepaḥ /
-
-### Section 1779
-
-/ na nṛ(i)rtagītavāditam ācaret* /
-
-### Section 1780
-
-/ na śikṣayet* /
-
-### Section 1781
-
-/ nopasaṃhareta /
-
-### Section 1782
-
-/ na darśanāyopasaṃkrāmet* /
-
-### Section 1783
-
-/ na bhikṣuṇyā nṛrtiṃ kārayet* /
-
-### Section 1784
-
-/ guryāt śāstṛguṇasaṃkīrtane tridaṇḍakadāne ca svaraguptiṃ* /
-
-### Section 1785
-
-/ śikṣetaināṃ pratiguptipradeśe /
-
-### Section 1786
-
-/ na saṃcagghanasaṃkrīḍanasaṃkilikilāyanauddhatyadravakāyatāḍyāni kuryāt* [30a1] /
-
-### Section 1787
-
-/ nauddhatyābhiprāyaḥ kāyavāco vikurvīta /
-
-### Section 1788
-
-/ bhāgaśo vyavakare saṃsargaḥ /
-
-### Section 1789
-
-/ na bhājanasaṃcārakenābhyavahṛtiṃ* kuryāt* /
-
-### Section 1790
-
-/ nāa vataṃsakaṃ gra[thn]īyāta /
-
-### Section 1791
-
-/ nāmuñceta /
-
-### Section 1792
-
-/ na lālāṭikam anuprayaccheta /
-
-### Section 1793
-
-/ na samāvasthāyāṃ vācet*/
-
-### Section 1794
-
-/ na javanaplavane kuryāt* /
-
-### Section 1795
-
-/ noruvāhumatsyaparivartakaṃ parivartet* /
-
-### Section 1796
-
-/ na jalaśikyi[30a2]kāṃ vidhyeta /
-
-### Section 1797
-
-/ na jalamaṇḍukabherike vādayet* /
-
-### Section 1798
-
-/ na dakapicchilikāṃ picchilet* /
-
-### Section 1799
-
-/ na hastikruñcitāśvaheṣitarṣabhagarjitamayūrakokilarutāni kuryāt* /
-
-### Section 1800
-
-/ na mukhaśaṃkhaḍuḍḍukabherīvādanam* /
-
-/ uddharṣavastugatam* //
-
-#### **(Vin_2,4,59) snāne /
-
-/ śiṣṭād adhyardhato grīsmasya pūrvataś ca varṣāṇāṃ māsāt* /
-
-### Section 1802
-
-/ acīvara<<sya>> dvitīya<<sya>> labdho yadvidhasya /
-
-### Section 1803
-
-/ anuddhūtasya [30a3]vātena /
-
-### Section 1804
-
-/ cīvarakarṇakeraṇam* / / tatparyantaḥ /
-
-### Section 1805
-
-/ anavavṛṣṭasya /
-
-### Section 1806
-
-/ asya bindudvayanipāta kāye /
-
-### Section 1807
-
-/ anyadā pañcadaśād asnānadivasād arvāk[s]nāne /
-
-### Section 1808
-
-/ abhiṣekeṇa vāvagāhanena vā /
-
-### Section 1809
-
-/ nābhiprāptau /
-
-### Section 1810
-
-/ purastād duṣkṛtam* /
-
-### Section 1811
-
-/ sarvatra samayeṣv anadhiṣṭhāne /
-
-### Section 1812
-
-/ nārthāntaraparo jālānubhavaḥ snānam* /
-
-### Section 1813
-
-/ tasmād utta[30a4]raṇaṃ saṃcetitayā mūrchitasekeṣv anāpattiḥ /
-
-### Section 1814
-
-/ manyetāṣmaparāntakeṣv asyābhāvaṃ /
-
-### Section 1815
-
-/ na saṃbhave parasyotsvāsakalpaṃ saṃśrayet snātaprāyaś cittikaṃ //
-
-#### **(Vin_2,4,60) tiryag*vadhe /
-
-/ vadhakacittena tiraścaḥ prahṛtau <</>>
-
-### Section 1817
-
-<</>> tadānyadā vā tannidānaṃ mṛtau duṣkṛta(kṛ)tvaṃ satvāvigrabhasya /
+<\</>> tadānyadā vā tannidānaṃ mṛtau duṣkṛta(kṛ)tvaṃ satvāvigrabhasya / // 2.1817 //
 
 / tiryagvadhaḥ //
 
-#### **(Vin_2,4,61) kaukṛtyopasaṃhāre /
+### 1818\. \*\*(2,4,61) kaukṛtyopasaṃhāre /
 
-// na tvam upasaṃpannaḥ parājayikam asyāpanna ityādyartha bhikṣvarthena kaukṛtyopasaṃhṛtau [30a5]bhikṣoḥ /
+// na tvam upasaṃpannaḥ parājayikam asyāpanna ityādyartha bhikṣvarthena kaukṛtyopasaṃhṛtau bhikṣoḥ / // 2.1818 //
 
-### Section 1819
+/ asparśotpādanacittena / // 2.1819 //
 
-/ asparśotpādanacittena /
+/ hāsyenāpi / // 2.1820 //
 
-### Section 1820
+/ anutpattāv api / // 2.1821 //
 
-/ hāsyenāpi /
+/ kaukṛtyasya / // 2.1822 //
 
-### Section 1821
+### Chapter 1823
 
-/ anutpattāv api /
-
-### Section 1822
-
-/ kaukṛtyasya /
-
-### Section 1823
-
-/ anyena duṣkṛtaṃ /
+/ anyena duṣkṛtaṃ / // 2.1823 //
 
 / kaukṛtyopasaṃhāraḥ //
 
-#### **(Vin_2,4,62) pratodane /
+### 1824\. \*\*(2,4,62) pratodane /
 
-// bhikṣoḥ /
+// bhikṣoḥ / // 2.1824 //
 
-### Section 1825
+/ aṅgulimuṣṭyaratniskandhaśīrṣapārśvapṛṣṭhakaṭyūrujaṃghājānupādāṅguṣṭhādibhiḥ pratodanataḥ spṛṣṭau vikiraṇacittena <\</>> // 2.1825 //
 
-/ aṅgulimuṣṭyaratniskandhaśīrṣapārśvapṛṣṭhakaṭyūrujaṃghājānupādāṅguṣṭhādibhiḥ pratodanataḥ spṛṣṭau vikiraṇacittena <</>>
+<\</>> tasmād vraṇamaśapilpatilakaromāvartādi darśanenāpattiḥ / // 2.1826 //
 
-### Section 1826
+### Chapter 1827
 
-<</>> tasmād vraṇamaśapilpatilakaromāvartādi darśanenāpattiḥ /
+/ eke vānekatve nipātyasya / // 2.1827 //
 
-### Section 1827
+/ pratodanaprāyaś cittikam\* //
 
-/ eke vāneka[30b1]tve nipātyasya /
+### 1828\. \*\*(2,4,64) dravaharṣaṇe /
 
-/ pratodanaprāyaś cittikam* //
+// jalaviṣayakriyānuṣṭhāne / // 2.1828 //
 
-#### **(Vin_2,4,64) dravaharṣaṇe /
+/ avatīrṇasya nimajjanonmajjanatīrāntarasaṃcārānupratisrotovyāyāmajalabherikāmāaṇḍukavādanaśikyikāvedhacakravāḍavajrakakūpakāvartakaraṇalekhā arṣaṇākānāṃ maulaṃ / // 2.1829 //
 
-// jalaviṣayakriyānuṣṭhāne /
+/ ṛṭipyakādānasya duṣkṛtaṃ / // 2.1830 //
 
-### Section 1829
+/ golaghaṭavardhanī śarāve / // 2.1831 //
 
-/ avatīrṇasya nimajjanonmajjanatīrāntarasaṃcārānupratisrotovyāyāmajalabherikāmāaṇḍukavādanaśikyikāvedhacakravāḍavajrakakūpakāvartakaraṇalekhā arṣaṇākānāṃ maulaṃ /
+/ kṣolasūpayūṣamaṇḍe ca satyam api taptatāyāṃ / // 2.1832 //
 
-### Section 1830
+/ ajalaharṣaṇe ca / // 2.1833 //
 
-/ ṛṭipyakādānasya duṣkṛtaṃ /
+/ tadvat tatbhūtakāraṇaṃ / // 2.1834 //
 
-### Section 1831
+/ auddhatyaratapratyanubhavachandena / // 2.1835 //
 
-/ golaghaṭavardhanī śarāve /
+/ tasmāt prahlādanachandenāvatārā<\<nā>>dāv anāpattiḥ / // 2.1836 //
 
-### Section 1832
+/ taraṇaśikṣāyāṃ tiryagāyatam vā vyāyāme / // 2.1837 //
 
-/ kṣolasūpayū[30b2]ṣamaṇḍe ca satyam api taptatāyāṃ /
+### Chapter 1838
 
-### Section 1833
+/ jihlādayiṣayā tapteṣu lekhakarṣaṇe / // 2.1838 //
 
-/ ajalaharṣaṇe ca /
+/ dravaharṣaṇam\* //
 
-### Section 1834
+### 1839\. \*\*(2,4,65) strīsahaśayyāyām\* /
 
-/ tadvat tatbhūtakāraṇaṃ /
+// mātṛgrāmeṇa sārdham ekasmin āgāre middhāvakrāntau niśayāṃ / // 2.1839 //
 
-### Section 1835
+/ anteḥ / // 2.1840 //
 
-/ auddhatyaratapratyanubhavachandena /
+/ prāg duṣkṛtaṃ / // 2.1841 //
 
-### Section 1836
+### Chapter 1842
 
-/ tasmāt prahlādanachandenāvatārā<<nā>>dāv anāpattiḥ /
-
-### Section 1837
-
-/ taraṇaśikṣāyāṃ tiryagāyatam vā vyāyāme /
-
-### Section 1838
-
-/ jihlādayiṣayā tapteṣu lekhakarṣaṇe /
-
-/ dravaharṣaṇam* //
-
-#### **(Vin_2,4,65) strīsahaśayyāyām* /
-
-// mātṛgrāmeṇa sārdham ekasmin āgāre middhāvakrāntau [30b3]niśayāṃ /
-
-### Section 1840
-
-/ anteḥ /
-
-### Section 1841
-
-/ prāg duṣkṛtaṃ /
-
-### Section 1842
-
-/ kukkuṭipramāṇam etat kṛtve ntaḥ /
+/ kukkuṭipramāṇam etat kṛtve ntaḥ / // 2.1842 //
 
 / strīsahaśayyā //
 
-#### **(Vin_2,4,66) bhīṣaṇe /
+### 1843\. \*\*(2,4,66) bhīṣaṇe /
 
-/ hāsaprekṣayāpi bhiṣaṇachandena bhayanimittopasaṃhārapūrvakaṃ vijñapane /
+/ hāsaprekṣayāpi bhiṣaṇachandena bhayanimittopasaṃhārapūrvakaṃ vijñapane / // 2.1843 //
 
-### Section 1844
+/ bhayaṃkarasyāmuko yam iti bhikṣoḥ pareṇāpy anutpattāv api bhayasya / // 2.1844 //
 
-/ bhayaṃkarasyāmuko yam iti bhikṣoḥ pareṇāpy anutpattāv api bhayasya /
+/ maulam amana āpasya / // 2.1845 //
 
-### Section 1845
+/ tad yathā pretapiśācakumbhāṇḍakaṭapūtanatvākhyāpinām\* kīṭanaṃ kīṭakīṭānām aṅgārikā<\<varṇā>>nāṃ dagdhasthūṇānibhānāṃ rūpāṇāṃ / // 2.1846 //
 
-/ maulam amana āpasya /
+/ siṃ\*havyāghradvīpikokapaṭararubhraṣṭorokāśabdānāṃ / // 2.1847 //
 
-### Section 1846
+/ uccāraprasrāvasthavatakaṭagandhānāṃ / // 2.1848 //
 
-/ tad yathā pretapiśācakumbhāṇḍakaṭapūtanatvā[30b4]khyāpinām* kīṭanaṃ kīṭakīṭānām aṅgārikā<<varṇā>>nāṃ dagdhasthūṇānibhānāṃ rūpāṇāṃ /
+/ kiṭakakiṃ\*laṃ\*jakutapasparśānāṃ/ // 2.1849 //
 
-### Section 1847
+/ mana āpasya duṣkṛtaṃ / // 2.1850 //
 
-/ siṃ*havyāghradvīpikokapaṭararubhraṣṭorokāśabdānāṃ /
+/ tad yathā devanāgagandharvayakṣakinnaramahoragatvakhyāpināṃ / // 2.1851 //
 
-### Section 1848
+/ dhaniśreṣṭhisārthavāhādirūpānāṃ / // 2.1852 //
 
-/ uccāraprasrāvasthavatakaṭagandhānāṃ /
+/ vīnādiśabdānāṃ / // 2.1853 //
 
-### Section 1849
+/ agurucandanakuṃkumatamālapatragandhānāṃ / // 2.1854 //
 
-/ kiṭakakiṃ*laṃ*jakutapasparśānāṃ/
+/ paṭṭapaṭaprāvarāṃśukadukūlakoṭṭamvakasparśānām\* / // 2.1855 //
 
-### Section 1850
+/ utsṛṣṭasaṃvegā<\<janā>>rthatāṃ / // 2.1856 //
 
-/ mana āpasya duṣkṛtaṃ /
+/ tasmāt saṃvejanārthaṃ narakatiryakpretamanuṣyakathādāv anapattiḥ <\</>> <\</>> bhīṣaṇam\* // 2.1857 //
 
-### Section 1851
+### 1858\. \*\*(2,4,67) gopane /
 
-/ tad yathā devanāgagandharvayakṣakinnaramahoragatvakhyāpināṃ /
+/ idaṃ pravrajasaṃtakapātracīvarapoṇikākaṃsikā / kāyabandhanādiśrāmaṇakajīvitapariskāranidhāne / // 2.1858 //
 
-### Section 1852
+/ nidhāpane ca / // 2.1859 //
 
-/ dhaniśreṣṭhi[30b5]sārthavāhādirūpānāṃ /
+### Chapter 1860
 
-### Section 1853
-
-/ vīnādiśabdānāṃ /
-
-### Section 1854
-
-/ agurucandanakuṃkumatamālapatragandhānāṃ /
-
-### Section 1855
-
-/ paṭṭapaṭaprāvarāṃśukadukūlakoṭṭamvakasparśānām* /
-
-### Section 1856
-
-/ utsṛṣṭasaṃvegā<<janā>>rthatāṃ /
-
-### Section 1857
-
-/ tasmāt saṃvejanārthaṃ narakatiryakpretamanuṣyakathādāv anapattiḥ <</>>
-
-<</>> bhīṣaṇam* //
-
-#### **(Vin_2,4,67) gopane /
-
-/ idaṃ pravrajasaṃtakapātracīvarapoṇikākaṃsikā[31a1] / kāyabandhanādiśrāmaṇakajīvitapariskāranidhāne /
-
-### Section 1859
-
-/ nidhāpane ca /
-
-### Section 1860
-
-/ utsṛṣṭahitakāmatayā /
+/ utsṛṣṭahitakāmatayā / // 2.1860 //
 
 / gopanaṃ //
 
-#### **(Vin_2,4,68) dattopajīvane /
+### 1861\. \*\*(2,4,68) dattopajīvane /
 
-// dattasya bhikṣor nirdeyaṃ cīvarasya vinā tadanujñānaṃ paribhoge /
+// dattasya bhikṣor nirdeyaṃ cīvarasya vinā tadanujñānaṃ paribhoge / // 2.1861 //
 
-### Section 1862
+### Chapter 1862
 
-/ na ced asya tannidānaṃ prītes sambhāvanā /
+/ na ced asya tannidānaṃ prītes sambhāvanā / // 2.1862 //
 
 / dattopajīvanaṃ //
 
-#### **(Vin_2,4,69) asvākhyāne /
+### 1863\. \*\*(2,4,69) asvākhyāne /
 
-// dhvansanachandena bikṣor vinidhāyasaṃjñā saṃghāvaśeṣāpatanasya vijñaptau /
+// dhvansanachandena bikṣor vinidhāyasaṃjñā saṃghāvaśeṣāpatanasya vijñaptau / // 2.1863 //
 
-### Section 1864
+### Chapter 1864
 
-/ leśanā[31a2]pi /
+/ leśanāpi / // 2.1864 //
 
 / asvākhyānaprāyaś cittikaṃ /
 
-#### **(Vin_2,4,70) strīsahagamane /
+### 1865\. \*\*(2,4,70) strīsahagamane /
 
-/ kāmato dhvanyūḍhau /
+/ kāmato dhvanyūḍhau / // 2.1865 //
 
-### Section 1866
+/ pratikroṣaṃ / // 2.1866 //
 
-/ pratikroṣaṃ /
+/ pratitadardhaṃ duṣkṛtasya / // 2.1867 //
 
-### Section 1867
+/ utsṛjyātiyātrayantīṃ\* / // 2.1868 //
 
-/ pratitadardhaṃ duṣkṛtasya /
+/ naṣṭañ cenam adhvano dhvany avatārayantīṃ\* / // 2.1869 //
 
-### Section 1868
+### Chapter 1870
 
-/ utsṛjyātiyātrayantīṃ* /
-
-### Section 1869
-
-/ naṣṭañ cenam adhvano dhvany avatārayantīṃ* /
-
-### Section 1870
-
-/ aśaktasya vā nirvoḍhum* /
+/ aśaktasya vā nirvoḍhum\* / // 2.1870 //
 
 / strīsahagamanaṃ //
 
-#### **(Vin_2,4,71) steyasahagamane /
+### 1871\. \*\*(2,4,71) steyasahagamane /
 
-// grāmaghātakaiś coraiḥ śulkabhañjakair vā vaṇigbhiḥ /
+// grāmaghātakaiś coraiḥ śulkabhañjakair vā vaṇigbhiḥ / // 2.1871 //
 
-### Section 1872
+### Chapter 1872
 
-/ kāpaṭikaiḥ steyapravrajitaiḥ duṣkṛtaṃ /
+/ kāpaṭikaiḥ steyapravrajitaiḥ duṣkṛtaṃ / // 2.1872 //
 
-/ steya[31a3]sahagamanaṃ // vṛta /
+/ steyasahagamanaṃ // vṛta /
 
-#### **(Vin_2,4,72) ūnopasaṃpādane /
+### 1873\. \*\*(2,4,72) ūnopasaṃpādane /
 
-/ ūnaviṃ*śativarṣatāyām upasaṃpādyasya /
+/ ūnaviṃ\*śativarṣatāyām upasaṃpādyasya / // 2.1873 //
 
-### Section 1874
+/ upādhyāyatvenopasaṃpādane / // 2.1874 //
 
-/ upādhyāyatvenopasaṃpādane /
+/ nāsāv enaṃ pūrṇatāṃ na pṛcchet\* / // 2.1875 //
 
-### Section 1875
+/ nānye / // 2.1876 //
 
-/ nāsāv enaṃ pūrṇatāṃ na pṛcchet* /
+/ nānirjñāyainām upasaṃpādayeyuḥ / // 2.1877 //
 
-### Section 1876
+/ sarvathā paripūrvaṇaviṃ\*śater upasaṃpādo rūḍhiḥ / // 2.1878 //
 
-/ nānye /
+/ itarasya paripūrṇasaṃjñatāyāṃ / // 2.1879 //
 
-### Section 1877
+/ amatyasmitivimatiṣu ca / // 2.1880 //
 
-/ nānirjñāyainām upasaṃpādayeyuḥ /
+/ jñāne ca dhvansaḥ / // 2.1881 //
 
-### Section 1878
+/ na ced adaḥ prāptapūreḥ / // 2.1882 //
 
-/ sarvathā paripūrvaṇaviṃ*śater upasaṃpādo rūḍhiḥ /
+### Chapter 1883
 
-### Section 1879
-
-/ itarasya paripūrṇasaṃjñatāyāṃ /
-
-### Section 1880
-
-/ amatyasmitivimatiṣu ca /
-
-### Section 1881
-
-/ jñāne ca [31a4]dhvansaḥ /
-
-### Section 1882
-
-/ na ced adaḥ prāptapūreḥ /
-
-### Section 1883
-
-/ api garbhādhikamāsakai sā(va)rdhaṃ* /
+/ api garbhādhikamāsakai sā(va)rdhaṃ\* / // 2.1883 //
 
 / ūnopasaṃpādanaṃ //
 
-#### **(Vin_2,4,73) bhūmyud*ghāte /
+### 1884\. \*\*(2,4,73) bhūmyud\*ghāte /
 
-// khananakhānanayoḥ /
+// khananakhānanayoḥ / // 2.1884 //
 
-### Section 1885
+/ mṛtbhuvaḥ / // 2.1885 //
 
-/ mṛtbhuvaḥ /
+/ muktvā caturaṅgulamātrakīlakanikhananaṃ navakarmikasya na[kṣa]traprayogenāsannihitakalpakārasya / // 2.1886 //
 
-### Section 1886
+/ jātika? cet maulaṃ / // 2.1887 //
 
-/ muktvā caturaṅgulamātrakīlakanikhananaṃ navakarmikasya na[kṣa]traprayogenāsannihitakalpakārasya /
+/ na cet\* duṣkṛtaṃ / // 2.1888 //
 
-### Section 1887
+/ trīn māsāṃ paryuṣitāsaṃhatiḥ pūrvā / // 2.1889 //
 
-/ jātika? cet maulaṃ /
+/ vṛṣṭikāntāraṃ cet\* / // 2.1890 //
 
-### Section 1888
+/ ṣaḍ anyadā / // 2.1891 //
 
-/ na cet* duṣkṛtaṃ /
+/ nābhūtvaṃ? kanthāyāṃ manyet\* / // 2.1892 //
 
-### Section 1889
+/ prabhūtyena samudāyeṣu <\<la>>kṣaṇāṃ<\<nāṃ>> prabhāvakatvaṃ / // 2.1893 //
 
-/ trīn māsāṃ paryuṣitāsaṃhatiḥ pūrvā /
+/ tasmāt kārtsnyam eva sa nyūnānyatra vṛtāyāṃ / // 2.1894 //
 
-### Section 1890
+/ naṣṭatādagdhatve / // 2.1895 //
 
-/ [31a5]vṛṣṭikāntāraṃ cet* /
+/ ardhatvaṃ naṣṭasya / // 2.1896 //
 
-### Section 1891
+/ caṭitakānāṃ ca pṛthivīparpaṭakakūlakanthātallepānāṃ / // 2.1897 //
 
-/ ṣaḍ anyadā /
+/ gaḍakavālukādyadhikye va / // 2.1898 //
 
-### Section 1892
+/ kriyāṇāñ ca / // 2.1899 //
 
-/ nābhūtvaṃ? kanthāyāṃ manyet* /
+/ kīlotpāṭanalekhakarṣaṇamṛtkaṇākarṣigomayotpāṭanapaṃkākampanatallagnagolādyutpāṭanaloṇikāśātanātmikānāṃ / // 2.1900 //
 
-### Section 1893
+/ vigopanamater atraitat\* / // 2.1901 //
 
-/ prabhūtyena samudāyeṣu <<la>>kṣaṇāṃ<<nāṃ>> prabhāvakatvaṃ /
+### Chapter 1902
 
-### Section 1894
-
-/ tasmāt kārtsnyam eva sa nyūnānyatra vṛtāyāṃ /
-
-### Section 1895
-
-/ naṣṭatādagdhatve /
-
-### Section 1896
-
-/ ardhatvaṃ naṣṭasya /
-
-### Section 1897
-
-/ caṭitakānāṃ ca pṛthivīparpaṭakakūlakanthātallepānāṃ /
-
-### Section 1898
-
-/ gaḍakavālukādyadhikye va /
-
-### Section 1899
-
-/ kriyāṇāñ ca /
-
-### Section 1900
-
-/ kī[31b1]lotpāṭanalekhakarṣaṇamṛtkaṇākarṣigomayotpāṭanapaṃkākampanatallagnagolādyutpāṭanaloṇikāśātanātmikānāṃ /
-
-### Section 1901
-
-/ vigopanamater atraitat* /
-
-### Section 1902
-
-/ tasmāt gaṇananyasanādyabhiprāyasyānāpattiḥ /
+/ tasmāt gaṇananyasanādyabhiprāyasyānāpattiḥ / // 2.1902 //
 
 / bhūmyutghātaḥ /
 
-#### **(Vin_2,4,74) pravāritārthātisevāyām* /
+### 1903\. \*\*(2,4,74) pravāritārthātisevāyām\* /
 
-// nātiyācet* /
+// nātiyācet\* / // 2.1903 //
 
-### Section 1904
+/ yuktam anārocitakālasya tadasaṃbhāvanāyāṃ pratīṣṭabhojanagṛhopasaṃkramaṇaṃ\* / // 2.1904 //
 
-/ yuktam anārocitakālasya tadasaṃbhāvanāyāṃ pratīṣṭabhojanagṛhopasaṃkramaṇaṃ* /
+/ udyojanañ ca pariveṣaṇe tipattau kālasya / // 2.1905 //
 
-### Section 1905
+/ na tatvaṃ vyajanasyādriyet\* / // 2.1906 //
 
-/ udyoja[31b2]nañ ca pariveṣaṇe tipattau kālasya /
+/ svīkuryāt pratyekapravāraṇāṃ / // 2.1907 //
 
-### Section 1906
+/ sapravāraṇe pi saṃghe / // 2.1908 //
 
-/ na tatvaṃ vyajanasyādriyet* /
+/ sarvakālāṃ ca / // 2.1909 //
 
-### Section 1907
+/ vinā maryādāvyavasthāpanena pravāritavato nyathā paunaḥpuṇyenātyarthatayā cordham akṛtapravāraṇāca<\<t\*>> caturthamāsaparisamāpter ūrdhaṃ prajñaptābhyavahṛtau / // 2.1910 //
 
-/ svīkuryāt pratyekapravāraṇāṃ /
+/ vijñaptau duṣkṛtaṃ / // 2.1911 //
 
-### Section 1908
+/ anāpatte glānye / // 2.1912 //
 
-/ sapravāraṇe pi saṃghe /
+/ jñāto? ca / // 2.1913 //
 
-### Section 1909
+/ pṛthaktvaṃ pūrvasya vibhramāt\* / // 2.1914 //
 
-/ sarvakālāṃ ca /
+/ apravāritadoṣakāritvaṃ tasya / // 2.1915 //
 
-### Section 1910
+### Chapter 1916
 
-/ vinā maryādāvyavasthāpanena pravāritavato nyathā paunaḥpuṇyenātyarthatayā cordham akṛtapravāraṇāca<<t*>> caturthamāsaparisamāpter ūrdhaṃ prajñaptābhyavahṛtau /
+/ purastād api yena na pravāritaḥ / // 2.1916 //
 
-### Section 1911
+/ pravāritārthātisevā // vṛt\* /
 
-/ vijñaptau duṣkṛtaṃ /
+### 1917\. \*\*(2,4,75) śikṣopasaṃhārapratikṣepe /
 
-### Section 1912
+/ abhijñātāyāṃ / // 2.1917 //
 
-/ [31b3]anāpatte glānye /
+/ ākhyātuḥ / // 2.1918 //
 
-### Section 1913
+/ śikṣāyāṃ / // 2.1919 //
 
-/ jñāto? ca /
+/ asyānte śikṣitasya mityākhyā dayamānāyām uddeśena vā bhikṣuṇā na śikṣiṣyāmīty etat kāraṇabhāvena nivedayiturajñatām utbhāvayato vacanasyodāhṛtau / // 2.1920 //
 
-### Section 1914
+### Chapter 1921
 
-/ pṛthaktvaṃ pūrvasya vibhramāt* /
-
-### Section 1915
-
-/ apravāritadoṣakāritvaṃ tasya /
-
-### Section 1916
-
-/ purastād api yena na pravāritaḥ /
-
-/ pravāritārthātisevā // vṛt* /
-
-#### **(Vin_2,4,75) śikṣopasaṃhārapratikṣepe /
-
-/ abhijñātāyāṃ /
-
-### Section 1918
-
-/ ākhyātuḥ /
-
-### Section 1919
-
-/ śikṣāyāṃ /
-
-### Section 1920
-
-/ asyānte śikṣitasya mityākhyā dayamānāyām uddeśena vā bhikṣuṇā na śi[31b4]kṣiṣyāmīty etat kāraṇabhāvena nivedayiturajñatām utbhāvayato vacanasyodāhṛtau /
-
-### Section 1921
-
-/ sautryāṃ duṣkṛtasya /
+/ sautryāṃ duṣkṛtasya / // 2.1921 //
 
 / śikṣopasaṃhārapratikṣepaḥ //
 
-#### **(Vin_2,4,76) upaśravagate /
+### 1922\. \*\*(2,4,76) upaśravagate /
 
-/ bhikṣor adhikaraṇasaṃpradhāraṇasya bhikṣubhir upaśrutyartham utsṛjyopaśamanachandenāvadhāne /
+/ bhikṣor adhikaraṇasaṃpradhāraṇasya bhikṣubhir upaśrutyartham utsṛjyopaśamanachandenāvadhāne / // 2.1922 //
 
-### Section 1923
+/ pratisaṃvedanāyāṃ śabdasya duṣkṛtaṃ / // 2.1923 //
 
-/ pratisaṃvedanāyāṃ śabdasya duṣkṛtaṃ /
+/ arthasya maulaṃ / // 2.1924 //
 
-### Section 1924
+/ kṣopakaraṇaprāhvyeṇa cet\* / // 2.1925 //
 
-/ arthasya maulaṃ /
+/ arthāntaravaśāyām upaśliṣṭau cetanād ūrdham padacchaṭotkāśanaśabdādibhiḥr acetayato na cet mugdhaḥ śamārthī vā niyatamātṛtāyāṃ pātaḥ / // 2.1926 //
 
-### Section 1925
+/ na kalim upod[v]alayet\* / // 2.1927 //
 
-/ kṣopakaraṇaprāhvyeṇa cet* /
+/ nopaśṛṇuyāta nainaṃ kurvantam anuparivātya tiṣṭhet\* / // 2.1928 //
 
-### Section 1926
+### Chapter 1929
 
-/ arthāntara[31b5]vaśāyām upaśliṣṭau cetanād ūrdham padacchaṭotkāśanaśabdādibhiḥr acetayato na cet mugdhaḥ śamārthī vā niyatamātṛtāyāṃ pātaḥ /
+/ nopaśāntyai na prayatet\* / // 2.1929 //
 
-### Section 1927
+/ upaśravagatam\* //
 
-/ na kalim upod[v]alayet* /
+### 1930\. \*\*(2,4,77) sāmagrībhaṅge /
 
-### Section 1928
+// jñaptyādikarma<<ṇi>> saṃnipatitasyānavalokya bhikṣuṃ prakrāntau // 2.1930 //
 
-/ nopaśṛṇuyāta nainaṃ kurvantam anuparivātya tiṣṭhet* /
+/ / śravaṇopavicārātikrame mūlaṃ /
 
-### Section 1929
+/ purastāt\* duṣkṛtaṃ / // 2.1931 //
 
-/ nopaśāntyai na prayatet* /
+/ vinārthena yuktenāpakrāntau / // 2.1932 //
 
-/ upaśravagatam* //
+/ kṛtatve jñapteḥ / // 2.1933 //
 
-#### **(Vin_2,4,77) sāmagrībhaṅge /
+/ adharmya <\<rthe>> ca karmaṇaḥ / // 2.1934 //
 
-// jñaptyādikarma<<ṇi>> saṃnipatitasyānavalokya bhikṣuṃ prakrāntau
+### Chapter 1935
 
-[32a1] / / śravaṇopavicārātikrame mūlaṃ /
-
-### Section 1931
-
-/ purastāt* duṣkṛtaṃ /
-
-### Section 1932
-
-/ vinārthena yuktenāpakrāntau /
-
-### Section 1933
-
-/ kṛtatve jñapteḥ /
-
-### Section 1934
-
-/ adharmya <<rthe>> ca karmaṇaḥ /
-
-### Section 1935
-
-/ śravaṇadeśānatikramecchāyām anāpattiḥ /
+/ śravaṇadeśānatikramecchāyām anāpattiḥ / // 2.1935 //
 
 / samagrībhaṅgaḥ //
 
-#### **(Vin_2,4,78) anādaravṛtte /
+### 1936\. \*\*(2,4,78) anādaravṛtte /
 
-/ sthānagamanaśayanāsanavihāragrahaṇabhāṣatadviparyayāder upanītasyārthāsyānādarād vinā dharmyasaṃjñaptidāne vyati[32a2]krāntau /
+/ sthānagamanaśayanāsanavihāragrahaṇabhāṣatadviparyayāder upanītasyārthāsyānādarād vinā dharmyasaṃjñaptidāne vyatikrāntau / // 2.1936 //
 
-### Section 1937
+/ bhikṣusaṃghena maulaṃ / // 2.1937 //
 
-/ bhikṣusaṃghena maulaṃ /
+/ ācāryopādhyāyaiḥ duṣkṛtaṃ / // 2.1938 //
 
-### Section 1938
+/ adharmyatve jñapteḥ tatvaṃ kathāvapātanasya / // 2.1939 //
 
-/ ācāryopādhyāyaiḥ duṣkṛtaṃ /
+/ sukhaṃ saṃghasya tadvyavahārakaḥ / // 2.1940 //
 
-### Section 1939
+/ saṃghavad buddhaḥ / // 2.1941 //
 
-/ adharmyatve jñapteḥ tatvaṃ kathāvapātanasya /
+### Chapter 1942
 
-### Section 1940
+/ na rājārhan\*saṃghasthavirāṇām ājñāṃ kopayet\* / // 2.1942 //
 
-/ sukhaṃ saṃghasya tadvyavahārakaḥ /
+/ anādaravṛttam\* //
 
-### Section 1941
+### 1943\. \*\*(2,4,79) madyapāne /
 
-/ saṃghavad buddhaḥ /
+// pāne madanīyasya <\</>> // 2.1943 //
 
-### Section 1942
+<\</>> cyutir asya tattvāt kvāthe <\</>> // 2.1944 //
 
-/ na rājārhan*saṃghasthavirāṇām ājñāṃ kopayet* /
+<\</>> vidyate kholavakkasabhakṣaṇe tatpraveśaḥ / // 2.1945 //
 
-/ anādaravṛttam* //
+/ ardhatvaṃ kiṇvapiṇḍikāyāṃ / // 2.1946 //
 
-#### **(Vin_2,4,79) madyapāne /
+/ madanīyānām mūlagaṇḍapatra(pa)puṣpaphalānāṃ madyagandharasānāṃ vā madayitṝṇāṃ peyānāṃ / // 2.1947 //
 
-// pāne madanīyasya <</>>
+/ nirdoṣo varṇamātreṇa madyasya sadṛśam\* / // 2.1948 //
 
-### Section 1944
+/ prayogavat gaṇḍūṣadhāraṇagātramrakṣaṇe / // 2.1949 //
 
-<</>> cyutir asya tattvāt kvāthe <</>>
+### Chapter 1950
 
-### Section 1945
-
-<</>> vidyate kholavakkasabhakṣaṇe [32a3]tatpraveśaḥ /
-
-### Section 1946
-
-/ ardhatvaṃ kiṇvapiṇḍikāyāṃ /
-
-### Section 1947
-
-/ madanīyānām mūlagaṇḍapatra(pa)puṣpaphalānāṃ madyagandharasānāṃ vā madayitṝṇāṃ peyānāṃ /
-
-### Section 1948
-
-/ nirdoṣo varṇamātreṇa madyasya sadṛśam* /
-
-### Section 1949
-
-/ prayogavat gaṇḍūṣadhāraṇagātramrakṣaṇe /
-
-### Section 1950
-
-/ glānyenāpattiḥ /
+/ glānyenāpattiḥ / // 2.1950 //
 
 / madyapānaṃ // vṛta /
 
-#### **(Vin_2,4,80) akālacaryāyām* /
+### 1951\. \*\*(2,4,80) akālacaryāyām\* /
 
-/ akālatāyāma /
+/ akālatāyāma / // 2.1951 //
 
-### Section 1952
+anavalokitasatbhikṣoḥ / // 2.1952 //
 
-[32a4] anavalokitasatbhikṣoḥ /
+/ grāmapraveśe / // 2.1953 //
 
-### Section 1953
+/ na ced atyātyayikakāryasannipātaḥ / // 2.1954 //
 
-/ grāmapraveśe /
+/ anyatra sañcāre tra duṣkṛtaṃ / // 2.1955 //
 
-### Section 1954
+/ abhāve tra bhikṣos tadvat bhikṣuṇī / // 2.1956 //
 
-/ na ced atyātyayikakāryasannipātaḥ /
+/ asyāḥ śrāmaṇeraḥ / // 2.1957 //
 
-### Section 1955
+/ asya śikṣamāṇā / // 2.1958 //
 
-/ anyatra sañcāre tra duṣkṛtaṃ /
+/ tasyāḥ śrāmaṇerī / // 2.1959 //
 
-### Section 1956
+/ asatvam aboddhuḥ / // 2.1960 //
 
-/ abhāve tra bhikṣos tadvat bhikṣuṇī /
+/ sīmāntarasthotkṣiptānyapakṣāṇāñ ca / // 2.1961 //
 
-### Section 1957
+### Chapter 1962
 
-/ asyāḥ śrāmaṇeraḥ /
+/ riddhyā tv anāpattiḥ / // 2.1962 //
 
-### Section 1958
+/ akālacaryā //
 
-/ asya śikṣamāṇā /
+### 1963\. \*\*(2,4,81) kulacaryāyām\* /
 
-### Section 1959
+// caturthādāv akāle kula upasaṃkramaṇe / // 2.1963 //
 
-/ tasyāḥ śrāmaṇerī /
+### Chapter 1964
 
-### Section 1960
-
-/ asatvam aboddhuḥ /
-
-### Section 1961
-
-/ sīmāntarasthotkṣiptānyapakṣāṇāñ ca /
-
-### Section 1962
-
-/ riddhyā tv anāpattiḥ /
-
-/ [32a5] akālacaryā //
-
-#### **(Vin_2,4,81) kulacaryāyām* /
-
-// caturthādāv akāle kula upasaṃkramaṇe /
-
-### Section 1964
-
-/ tanmukhikayā ca saṃghopanimantraṇenāsmad ānāgamanavaśāt pariveṣo 'tipātya ity apariprāpya dātari tṛtīyaprabhṛtau /
+/ tanmukhikayā ca saṃghopanimantraṇenāsmad ānāgamanavaśāt pariveṣo 'tipātya ity apariprāpya dātari tṛtīyaprabhṛtau / // 2.1964 //
 
 / kulacaryā // vṛta /
 
-#### **(Vin_2,4,82) rājakularātricaryāyām* /
+### 1965\. \*\*(2,4,82) rājakularātricaryāyām\* /
 
-/ aprabhātatve /
+/ aprabhātatve / // 2.1965 //
 
-### Section 1966
+/ antyāruṇasyaitad atrānutgatatvaṃ / // 2.1966 //
 
-/ antyāruṇasyaitad atrānutgatatvaṃ /
+/ antaḥpuranivāsasthānasambaddhatāyām\* /  
+1968 / atadā prastutāv api / // 2.1967 //
 
-### Section 1967
+/ pratirātri / // 2.1969 //
 
-/ antaḥpuranivāsasthānasambaddhatāyām* /  
-1968 / [32b1]atadā prastutāv api /
+/ tatkīlopavicārānto tadādiḥ <\</>> // 2.1970 //
 
-### Section 1969
+<\</>> evaṃ rājakulanagarayoḥ / // 2.1971 //
 
-/ pratirātri /
+/ rājakulasthānena ca / // 2.1972 //
 
-### Section 1970
+/ nāgareṇa duṣkṛtaṃ / // 2.1973 //
 
-/ tatkīlopavicārānto tadādiḥ <</>>
+/ tadarthatā cet\* / // 2.1974 //
 
-### Section 1971
+/ dvitīyañ ced atrāvadyaṃ / // 2.1975 //
 
-<</>> evaṃ rājakulanagarayoḥ /
+/ na ced rājadevikumārāmatyāntarāyavinayanavaśena / // 2.1976 //
 
-### Section 1972
+### Chapter 1977
 
-/ rājakulasthānena ca /
-
-### Section 1973
-
-/ nāgareṇa duṣkṛtaṃ /
-
-### Section 1974
-
-/ tadarthatā cet* /
-
-### Section 1975
-
-/ dvitīyañ ced atrāvadyaṃ /
-
-### Section 1976
-
-/ na ced rājadevikumārāmatyāntarāyavinayanavaśena /
-
-### Section 1977
-
-/ nā(na)nuśrāvya rājakulaṃ praviśet* /
+/ nā(na)nuśrāvya rājakulaṃ praviśet\* / // 2.1977 //
 
 / rājakularātricaryā /
 
-#### **(Vin_2,4,83) śikṣāpadadravyatādhyācāre /
+### 1978\. \*\*(2,4,83) śikṣāpadadravyatādhyācāre /
 
-/ [32b2]vartamāne prātimokṣoddeśe nubhūtavatadvayasyāsaṃvignena manasā saṃprati mayā jñātam ayam apy atra dharmo vidyata ity asyoktau /
+/ vartamāne prātimokṣoddeśe nubhūtavatadvayasyāsaṃvignena manasā saṃprati mayā jñātam ayam apy atra dharmo vidyata ity asyoktau / // 2.1978 //
 
-### Section 1979
+/ anyavyañjanenoddeśe sādhāraṇiṃ\* prati duṣkṛtaṃ / // 2.1979 //
 
-/ anyavyañjanenoddeśe sādhāraṇiṃ* prati duṣkṛtaṃ /
+/ sautryāñ ca <\<noktā>> bhāṣamāṇāyāṃ / // 2.1980 //
 
-### Section 1980
+/ anāpattir asādhāraṇīṃ\* / // 2.1981 //
 
-/ sautryāñ ca <<noktā>> bhāṣamāṇāyāṃ /
+### Chapter 1982
 
-### Section 1981
-
-/ anāpattir asādhāraṇīṃ* /
-
-### Section 1982
-
-/ asatkṛtya prātimokṣoddeśaśrutim upanayantaṃ saṃvejayeyuḥ /
+/ asatkṛtya prātimokṣoddeśaśrutim upanayantaṃ saṃvejayeyuḥ / // 2.1982 //
 
 / śikṣāpadadravyatādhyācāraḥ /
 
-#### **(Vin_2,4,84) sūcīgṛhakasaṃpādane /
+### 1983\. \*\*(2,4,84) sūcīgṛhakasaṃpādane /
 
-/ [32b3]dantāsthiviṣāṇamayasūcīgṛhakakaraṇakāraṇe /
+/ dantāsthiviṣāṇamayasūcīgṛhakakaraṇakāraṇe / // 2.1983 //
 
-### Section 1984
+/ kṛtalābhaparibhogayor anāpattiḥ / // 2.1984 //
 
-/ kṛtalābhaparibhogayor anāpattiḥ /
+/ nāpṛṣṭvābhinnatāṃ deśanāṃ pratigṛhṇīyāt\* / // 2.1985 //
 
-### Section 1985
+/ adeśitatvam abhitvā cet\* / // 2.1986 //
 
-/ nāpṛṣṭvābhinnatāṃ deśanāṃ pratigṛhṇīyāt* /
+/ uttareṣv apy etat pañcaprachedopasaṃhitaṃ / // 2.1987 //
 
-### Section 1986
+### Chapter 1988
 
-/ adeśitatvam abhitvā cet* /
+/ uddālena dvitīye / // 2.1988 //
 
-### Section 1987
+/ sūcīgṛhakasaṃpādanam\* //
 
-/ uttareṣv apy etat pañcaprachedopasaṃhitaṃ /
+### 1989\. \*\*(2,4,85)pādakasaṃpādane /
 
-### Section 1988
+// na nikaṭapādikāyāṃ khaṭvāyāṃ śayīt\* / // 2.1989 //
 
-/ uddālena dvitīye /
+/ na śayyāsthānagatamañcānusahite pradeśe pādau prakṣālayet\* <\</>> // 2.1990 //
 
-/ sūcīgṛhakasaṃpādanam* //
+<\</>> sannihitapadatrāṇaḥ / // 2.1991 //
 
-#### **(Vin_2,4,85)pādakasaṃpādane /
+/ anyaś ca muktvā śiraḥ pādāntau / // 2.1992 //
 
-// na nikaṭapādikāyāṃ khaṭvāyāṃ śayīt* /
+/ noccaśayanamahāśayane niṣīden nipadyet\* / // 2.1993 //
 
-### Section 1990
+/ kurvītāsambhave nyasya pūrvam antargṛhe / // 2.1994 //
 
-/ na [32b4]śayyāsthānagatamañcānusahite pradeśe pādau prakṣālayet* <</>>
+/ kalpet\* sapratipādake śayyāṃ <\</>> // 2.1995 //
 
-### Section 1991
+/ na pīṭhātipīṭhe niṣīdet\* / // 2.1996 //
 
-<</>> sannihitapadatrāṇaḥ /
+/ pramāṇād ūrdhaṃ karaṇakāraṇe / // 2.1997 //
 
-### Section 1992
+/ pareṣu ca dvitīyāt triṣu / // 2.1998 //
 
-/ anyaś ca muktvā śiraḥ pādāntau /
+/ māñcapīṭhayoḥ sāṃghikayoḥ / // 2.1999 //
 
-### Section 1993
+/ uttare ca / // 2.2000 //
 
-/ noccaśayanamahāśayane niṣīden nipadyet* /
+/ pādakānāṃ / // 2.2001 //
 
-### Section 1994
+/ ahasta eṣa māṭanikāpradeśavarjyānāṃ pramāṇaṃ / // 2.2002 //
 
-/ kurvītāsambhave nyasya pūrvam antargṛhe /
+/ saugatatṛtīye / // 2.2003 //
 
-### Section 1995
+### Chapter 2004
 
-/ kalpet* sapratipādake śayyāṃ <</>>
+/ uttareṣu ca / // 2.2004 //
 
-### Section 1996
+/ pādakasaṃpādanam\* //
 
-/ na pīṭhātipīṭhe niṣīdet* /
-
-### Section 1997
-
-/ pramāṇād ūrdhaṃ karaṇakāraṇe /
-
-### Section 1998
-
-/ pareṣu ca dvitī[32b5]yāt triṣu /
-
-### Section 1999
-
-/ māñcapīṭhayoḥ sāṃghikayoḥ /
-
-### Section 2000
-
-/ uttare ca /
-
-### Section 2001
-
-/ pādakānāṃ /
-
-### Section 2002
-
-/ ahasta eṣa māṭanikāpradeśavarjyānāṃ pramāṇaṃ /
-
-### Section 2003
-
-/ saugatatṛtīye /
-
-### Section 2004
-
-/ uttareṣu ca /
-
-/ pādakasaṃpādanam* //
-
-#### **(Vin_2,4,86) avanāhe /
+### 2005\. \*\*(2,4,86) avanāhe /
 
 // tūlenopanāhe /
 
-/ svayanniyuktena vā /
+/ svayanniyuktena vā / // 2.2005 //
 
-### Section 2006
+### Chapter 2006
 
-/ pañca tūlāni śālmalamārkaṃ kāśamayaṃ vaukamaira[33a1]kañ ca /
+/ pañca tūlāni śālmalamārkaṃ kāśamayaṃ vaukamairakañ ca / // 2.2006 //
 
 // avanāhaḥ // 86 //
 
-#### **(Vin_2,4,87) niṣadanagate /
+### 2007\. \*\*(2,4,87) niṣadanagate /
 
-/ niṣadanasya pramāṇam asya dairghyasya hastatrayaṃ/
+/ niṣadanasya pramāṇam asya dairghyasya hastatrayaṃ/ // 2.2007 //
 
-### Section 2008
+/ ādhyardhāc cordham akārayataḥ / // 2.2008 //
 
-/ ādhyardhāc cordham akārayataḥ /
+/ vistārasya hastadvayaṃ ṣaḍvāṅgulayaḥ / // 2.2009 //
 
-### Section 2009
+/ duṣkṛtam asya nyūnasyādhiṣṭhānam\* / // 2.2010 //
 
-/ vistārasya hastadvayaṃ ṣaḍvāṅgulayaḥ /
+### Chapter 2011
 
-### Section 2010
-
-/ duṣkṛtam asya nyūnasyādhiṣṭhānam* /
-
-### Section 2011
-
-/ uttarasya ca dvayasya /
+/ uttarasya ca dvayasya / // 2.2011 //
 
 // niṣadanagatam // 87 //
 
-#### **(Vin_2,4,88) kaṇḍūpraticchādane /
+### 2012\. \*\*(2,4,88) kaṇḍūpraticchādane /
 
-/ kaṇḍūpratichādanasya /
+/ kaṇḍūpratichādanasya / // 2.2012 //
 
-### Section 2013
+### Chapter 2013
 
-/ ṣaḍakaṃ hastānāṃ trayaḥ /
+/ ṣaḍakaṃ hastānāṃ trayaḥ / // 2.2013 //
 
-// kaṇḍūpratichādanagataṃ* // 88 //
+// kaṇḍūpratichādanagataṃ\* // 88 //
 
-#### **(Vin_2,4,89) varṣāśāṭyām /
+### 2014\. \*\*(2,4,89) varṣāśāṭyām /
 
-/ [33a2] varṣāṣāṭyāḥ /
+/ varṣāṣāṭyāḥ / // 2.2014 //
 
-### Section 2015
+### Chapter 2015
 
-/ navakaṃ trayam aṣṭāḍaśāṅgulayaḥ /
+/ navakaṃ trayam aṣṭāḍaśāṅgulayaḥ / // 2.2015 //
 
 // varṣāṣāṭīgataṃ // 89 //
 
-#### **(Vin_2,4,90) sugatacīvare /
+### 2016\. \*\*(2,4,90) sugatacīvare /
 
-/ pañcatrikaṃ śāstuḥ svahastena cīvaraṃ /
+/ pañcatrikaṃ śāstuḥ svahastena cīvaraṃ / // 2.2016 //
 
-### Section 2017
+/ tatpramāṇasyātat tanordhvam vā cīvarasya karaṇakāraṇe / // 2.2017 //
 
-/ tatpramāṇasyātat tanordhvam vā cīvarasya karaṇakāraṇe /
+### Chapter 2018
 
-### Section 2018
+/ naitad vārayeta / // 2.2018 //
 
-/ naitad vārayeta /
+// sugatacīvaragatam\* // 90 // // śuddhaprāyaścittakāni samāptāni //
 
-// sugatacīvaragatam* // 90 //
-// śuddhaprāyaścittakāni samāptāni //
+### 2019\. 2,5 prātideśanīyam / // vṛta //
 
-#### 2,5 prātideśanīyam /
-// vṛta //
+/ ajñātikatāyāṃ / // 2.2019 //
 
-/ ajñātikatāyāṃ /
+/ bhikṣuṇyāḥ / // 2.2020 //
 
-### Section 2020
+/ svapratipāditasyāpariveṣeṇa svayaṃ grāmasthena pratigṛhya khādanīyabhojanīyasyābhyavahāre / // 2.2021 //
 
-/ bhikṣuṇyāḥ /
+/ na varṣakasya grāmatvaṃ / // 2.2022 //
 
-### Section 2021
+/ na bhikṣvāvāsasya / // 2.2023 //
 
-/ svapratipādi[33a3]tasyāpariveṣeṇa svayaṃ grāmasthena pratigṛhya khādanīyabhojanīyasyābhyavahāre /
+/ ardhatvam ākāśasya / // 2.2024 //
 
-### Section 2022
+### Chapter 2025
 
-/ na varṣakasya grāmatvaṃ /
-
-### Section 2023
-
-/ na bhikṣvāvāsasya /
-
-### Section 2024
-
-/ ardhatvam ākāśasya /
-
-### Section 2025
-
-/ nāsannidhau nikṣeptur ādānaṃ nikṣiptasya tasmā(mmā)t* /
+/ nāsannidhau nikṣeptur ādānaṃ nikṣiptasya tasmā(mmā)t\* / // 2.2025 //
 
 // bhikṣuṇīpiṇḍagrahaṇaṃ nāma prathamaṃ pratideśanīyam // 2,5,1 //
 
-### Section 2026
+/ khādyakam iha dehi pānakaṃ bhojanaṃ bhūyo cetyādi tasmin\* bhikṣvantare vā vyapadeśapravṛttabhikṣuṇyavasthānakartṛ / // 2.2026 //
 
-/ khādyakam iha dehi pānakaṃ bho[33a4]janaṃ bhūyo cetyādi tasmin* bhikṣvantare vā vyapadeśapravṛttabhikṣuṇyavasthānakartṛ /
+/ na cet tanmukhikayā tatjñātinā vā nimantraṇakam / // 2.2027 //
 
-### Section 2027
+/ utsṛjya gantrivyapadeśam adattadāpanañ ca / // 2.2028 //
 
-/ na cet tanmukhikayā tatjñātinā vā nimantraṇakam /
+/ āgamayasva tāvad bhagini yāvad bhikṣavo bhuñjata ity anājñaptāyāṃ tasyāṃ bhikṣuṇā yena kena cid asahabhujā pitṛprabhṛtibhikṣunimantraṇakabhuktau / // 2.2029 //
 
-### Section 2028
+/ kule / // 2.2030 //
 
-/ utsṛjya gantrivyapadeśam adattadāpanañ ca /
+/ upacāraprāpta cet\* sāvacanasya maulyāḥ / // 2.2031 //
 
-### Section 2029
+/ na cet\* duṣkṛtasya / // 2.2032 //
 
-/ āgamayasva tāvad bhagini yāvad bhikṣavo bhuñjata ity anājñaptāyāṃ tasyāṃ bhikṣuṇā yena kena cid asahabhujā pitṛprabhṛtibhikṣunimantraṇaka[33a5]bhuktau /
+/ tyatātrājñaptatāyāṃ vyavasthāpanaṃ / // 2.2033 //
 
-### Section 2030
+/ tasmāt praśnāyautsukyam āpadyet / // 2.2034 //
 
-/ kule /
+### Chapter 2035
 
-### Section 2031
-
-/ upacāraprāpta cet* sāvacanasya maulyāḥ /
-
-### Section 2032
-
-/ na cet* duṣkṛtasya /
-
-### Section 2033
-
-/ tyatātrājñaptatāyāṃ vyavasthāpanaṃ /
-
-### Section 2034
-
-/ tasmāt praśnāyautsukyam āpadyet /
-
-### Section 2035
-
-/ vṛddhāpravṛttāv atra navakaḥ pravarteta /
+/ vṛddhāpravṛttāv atra navakaḥ pravarteta / // 2.2035 //
 
 // paṃkativaiṣamyavādānavāritatve bhuktidvitīyaṃ prātideśanīyaṃ // 2,5,2 //
 
-### Section 2036
+/ śrāddhasya vighātaś cedd asya dāne kulaśikṣāsamvṛtiṃ dadyuḥ / // 2.2036 //
 
-/ śrāddhasya vighātaś cedd asya dāne kula[33b1]śikṣāsamvṛtiṃ dadyuḥ /
+/ prajñaptyā pratipraśrambhaṇaṃ ca / // 2.2037 //
 
-### Section 2037
+/ dattaitadaś cittaṃ buddhvā niveśanagamanāsanaparibhogadharmadeśanāni kuryāt\* / // 2.2038 //
 
-/ prajñaptyā pratipraśrambhaṇaṃ ca /
+/ na riktapātraḥ praviśet\* / // 2.2039 //
 
-### Section 2038
+/ dadyād asya yācamānebhyo bālebhyaḥ piṇḍapātrāt pūpikām asakalāṃ / // 2.2040 //
 
-/ dattaitadaś cittaṃ buddhvā niveśanagamanāsanaparibhogadharmadeśanāni kuryāt* /
+/ arthini pratipraśrambhaṇam\* / // 2.2041 //
 
-### Section 2039
+### Chapter 2042
 
-/ na riktapātraḥ praviśet* /
+/ dattāśikṣāsamvṛteḥ kulāt prāktaddānād animantritaś ca pratigṛhya khādanīyabhojanīyayor utsṛjyakakaṭikāmūlakaharitakam avighāty abhyavahṛtau / // 2.2042 //
 
-### Section 2040
+// kulaśikṣābhaṅgapravṛttiḥ tṛtīyaṃ pratideśanīyam\* // 2,5,3 //
 
-/ dadyād asya yācamānebhyo bālebhyaḥ piṇḍapātrāt pūpikām asakalāṃ /
+/ sammanyeran vanapratisamvedakāṃ bhikṣuṃ\* / // 2.2043 //
 
-### Section 2041
+/ ardhayojanam asau samantataḥ pratyavekṣet / // 2.2044 //
 
-/ arthini pratipraśrambhaṇam* /
+/ sabhayatāyāṃ dhūmaṃ kuryāt\* / // 2.2045 //
 
-### Section 2042
+/ patāka utsrayeta / // 2.2046 //
 
-/ dattāśikṣāsamvṛteḥ kulāt prāktaddānād animantritaś ca pratigṛhya khādanī[33b2]yabhojanīyayor utsṛjyakakaṭikāmūlakaharitakam avighāty abhyavahṛtau /
+/ patravaibhaṅgukāni mārge sthāpayeta / // 2.2047 //
 
-// kulaśikṣābhaṅgapravṛttiḥ tṛtīyaṃ pratideśanīyam* // 2,5,3 //
+/ dadyur asmai satyārthikatve purobhaktikāṃ / // 2.2048 //
 
-### Section 2043
+/ sahāyakañ ca / vṛta / // 2.2049 //
 
-/ sammanyeran vanapratisamvedakāṃ bhikṣuṃ* /
+/ apratisamviditatāyāṃ vanasya / // 2.2050 //
 
-### Section 2044
+/ araṇye bahirārāmasya pratigṛhya khādanīyaṃ bhojanīyam cābhyavaharet\* / // 2.2051 //
 
-/ ardhayojanam asau samantataḥ pratyavekṣet /
+/ ardhakṛttvaṃ dakṣāsamvāde / // 2.2052 //
 
-### Section 2045
+### Chapter 2053
 
-/ sabhayatāyāṃ dhūmaṃ kuryāt* /
+/ anyatra <\<ca>> bhayasthānād vartamānatāyāṃ / // 2.2053 //
 
-### Section 2046
+// vanaviṣayagataṃ caturthaṃ pratideśanīyaṃ // 2,5,4 // // samāptāni ca prātideśanīyāni //
 
-/ patāka utsrayeta /
+### 2054\. 2,6 kṣudraśikṣāpadāni /
 
-### Section 2047
+/ tathā nivasanaṃ nivasīta yathā parimaṇḍalaṃ saṃsthitaṃ syāt\* / // 2.2054 //
 
-/ patravaibhaṅgukāni mārge sthāpayeta /
+/ na cātyutkṛṣṭan nātyapakṛṣṭaṃ / // 2.2055 //
 
-### Section 2048
+/ nāṃśena śuṇḍāvalambitaṃ / // 2.2056 //
 
-/ dadyur asmai [33b3] satyārthikatve purobhaktikāṃ /
+/ nodgataṃ / // 2.2057 //
 
-### Section 2049
+/ na phaṇavat pratyāgataṃ / // 2.2058 //
 
-/ sahāyakañ ca / vṛta /
+/ na samvartikayā sthitaṃ / // 2.2059 //
 
-### Section 2050
+/ tathā cīvaraṃ prāvṛṇvīta yathā syādyaṃ trayaṃ syāt\* / // 2.2060 //
 
-/ apratisamviditatāyāṃ vanasya /
+/ susaṃvṛto ntargṛhaṃ gaccheta / // 2.2061 //
 
-### Section 2051
+/ supratichanno lpaśabdo nutkṣiptacakṣuḥ yugamātradarśīṃ\* / // 2.2062 //
 
-/ araṇye bahirārāmasya pratigṛhya khādanīyaṃ bhojanīyam cābhyavaharet* /
+/ notguṇṭhikayākṛtikayā notkṛṣṭikayā / // 2.2063 //
 
-### Section 2052
+/ na vitastikayā / // 2.2064 //
 
-/ ardhakṛttvaṃ dakṣāsamvāde /
+/ na paryastikayā / // 2.2065 //
 
-### Section 2053
+/ notṭaṅkikayā / // 2.2066 //
 
-/ anyatra <<ca>> bhayasthānād vartamānatāyāṃ /
+/ nojjaṅghikayā / // 2.2067 //
 
-// vanaviṣayagataṃ caturthaṃ pratideśanīyaṃ // 2,5,4 //
-// samāptāni ca prātideśanīyāni //
+/ nollaṅghikayā / // 2.2068 //
 
-#### 2,6 kṣudraśikṣāpadāni /
+/ notkuṭukikayā / // 2.2069 //
 
-/ [33b4] tathā nivasanaṃ nivasīta yathā parimaṇḍalaṃ saṃsthitaṃ syāt* /
+/ na stambhākṛtā / // 2.2070 //
 
-### Section 2055
+/ na kāyapracālakaṃ / // 2.2071 //
 
-/ na cātyutkṛṣṭan nātyapakṛṣṭaṃ /
+/ na bāhupracālakaṃ / // 2.2072 //
 
-### Section 2056
+/ na śīrśapracālakaṃ / // 2.2073 //
 
-/ nāṃśena śuṇḍāvalambitaṃ /
+/ nāṃse ḍhaukikayā / // 2.2074 //
 
-### Section 2057
+/ na hastasaṃkhagnikayā / // 2.2075 //
 
-/ nodgataṃ /
+/ nātrānanujñātāsane niṣīdeta / // 2.2076 //
 
-### Section 2058
+/ nāpratyavekṣya / // 2.2077 //
 
-/ na phaṇavat pratyāgataṃ /
+/ na sarvakāyaṃ samavadhāya / << napādau pādām ādhāya //>> // 2.2078 //
 
-### Section 2059
+/ na sakthini sakthi / // 2.2079 //
 
-/ na samvartikayā sthitaṃ /
+/ na gulphe gulphaṃ / // 2.2080 //
 
-### Section 2060
+/ na saṃkṣipya pādau / // 2.2081 //
 
-/ tathā cīvaraṃ prāvṛṇvīta yathā syādyaṃ trayaṃ syāt* /
+/ na vikṣipya / // 2.2082 //
 
-### Section 2061
+/ na viḍaṅgikayā / // 2.2083 //
 
-/ susaṃvṛto ntargṛhaṃ gaccheta /
+/ na kare kapolaṃ dattvā / // 2.2084 //
 
-### Section 2062
+/ na pratipuṭakam āsanam utsarpayet / // 2.2085 //
 
-/ supratichanno lpaśabdo nutkṣiptacakṣuḥ yugamātradarśīṃ* /
+/ sarva satkṛtya piṇḍapādaṃ pratigṛhṇīyāta / // 2.2086 //
 
-### Section 2063
+/ na samatittikaṃ / // 2.2087 //
 
-/ notguṇṭhika[33b5]yākṛtikayā notkṛṣṭikayā /
+/ samasūpikaṃ / // 2.2088 //
 
-### Section 2064
+/ sāvadānam\* / // 2.2089 //
 
-/ na vitastikayā /
+/ nānāgate khādanīye bhojanīye pātram upanāmayet\* / // 2.2090 //
 
-### Section 2065
+/ noparyasya dhārayet\* / // 2.2091 //
 
-/ na paryastikayā /
+/ satkṛtya piṇḍapātaṃ pratibhuñjīt\* / // 2.2092 //
 
-### Section 2066
+/ nātikhuddakair ālopaiḥ / // 2.2093 //
 
-/ notṭaṅkikayā /
+/ nātimahadbhiḥ / // 2.2094 //
 
-### Section 2067
+/ nānāgata ālope mukhadvāraṃ vṛṇvīt\* / // 2.2095 //
 
-/ nojjaṅghikayā /
+/ na bhūyaskāmatayaudanena sūpikaṃ sūpikena caudanaṃ pratichādayeta / // 2.2096 //
 
-### Section 2068
+/ nacuccukāraṃ / // 2.2097 //
 
-/ nollaṅghikayā /
+/ na thutthukāraṃ / // 2.2098 //
 
-### Section 2069
+/ na sussukāraṃ / // 2.2099 //
 
-/ notkuṭukikayā /
+/ na sālopena mukhena vācaṃ niścārayet\* / // 2.2100 //
 
-### Section 2070
+/ na sitthapṛthakkāraṃ / // 2.2101 //
 
-/ na stambhākṛtā /
+/ nāvarṇakāraṃ / // 2.2102 //
 
-### Section 2071
+/ nagallāpahāraṃ / // 2.2103 //
 
-/ na kāyapracālakaṃ /
+/ na kavaḍachedaṃ / // 2.2104 //
 
-### Section 2072
+/ na jihvāsphoṭaniścāraṃ / // 2.2105 //
 
-/ na bāhupracālakaṃ /
+/ na stūpākṛtyavamardam\* / // 2.2106 //
 
-### Section 2073
+/ na hastapātrāvalehasan\*dhūnasaṃtolam\* / // 2.2107 //
 
-/ na śīrśapracālakaṃ /
+/ pātrasaṃjñī / // 2.2108 //
 
-### Section 2074
+/ nāvadhyānaprekṣyantarikasya bhikṣoḥ pātram avalokayet\* / // 2.2109 //
 
-/ nāṃse ḍhaukikayā /
+/ na sāmiṣeṇa pāṇinodakasthālakaṃ pratigṛhṇīyāt\* / // 2.2110 //
 
-### Section 2075
+/ na sāmiṣeṇodakenāntarikaṃ bhikṣuṃ siñcet\* / // 2.2111 //
 
-/ na hastasaṃkhagnikayā /
+/ naitad antargṛhe chorayed anavalokya gṛhapatiṃ / // 2.2112 //
 
-### Section 2076
+/ na pātreṇa vighasaṃ chorayet\* / // 2.2113 //
 
-/ nātrānanujñātāsane niṣīdeta /
+/ triḥ prakṣālya pātramārṣabhir gāthābhir abhimantrapātrodakaṃ dadyāt\* / // 2.2114 //
 
-### Section 2077
+/ nānāstīrṇe pṛthivīpradeśe pātraṃ sthāpayeta / // 2.2115 //
 
-/ [34a1] nāpratyavekṣya /
+/ notthito nirmādayeta / // 2.2116 //
 
-### Section 2078
+/ nāsyaitad ubhayam ataṭo kuryāt\* / // 2.2117 //
 
-/ na sarvakāyaṃ samavadhāya / << napādau pādām ādhāya //>>
+/ na prapātena prāgbhāreṇa na catuspathe / // 2.2118 //
 
-### Section 2079
+/ nānuśrotonena nadyāhāryahāriṇyāḥ pānīyaṃ gṛhṇīyāt\* / // 2.2119 //
 
-/ na sakthini sakthi /
+/ prāg uccāraprasrāvād aglānāya / // 2.2120 //
 
-### Section 2080
+/ tatrāglānaḥ / // 2.2121 //
 
-/ na gulphe gulphaṃ /
+/ notthito niṣaṇṇāya dharmaṃ deśayet\* / // 2.2122 //
 
-### Section 2081
+/ na niṣaṇṇo nipannāya / // 2.2123 //
 
-/ na saṃkṣipya pādau /
+/ na nīcatarāsane niṣaṇṇa uccatarake niṣaṇṇāya / // 2.2124 //
 
-### Section 2082
+/ hīnapraṇītato py ete / // 2.2125 //
 
-/ na vikṣipya /
+/ na pṛṣṭato gacchan\* purato gacchane / // 2.2126 //
 
-### Section 2083
+/ notpathena pathaṃ / // 2.2127 //
 
-/ na viḍaṅgikayā /
+/ nodguṇṭhikādikṛtāya / // 2.2128 //
 
-### Section 2084
+/ na hastyaśvayānasibikāmañjapādukārūḍhāya / // 2.2129 //
 
-/ na kare kapolaṃ dattvā /
+/ na kholāmaulyuṣṇīṣaveṣṭitamālāśirase / // 2.2130 //
 
-### Section 2085
+/ na chatradaṇḍaśastrakhatgāyudhapāṇaye / // 2.2131 //
 
-/ na pratipuṭakam āsanam utsarpayet /
+/ na sannaddhāya / // 2.2132 //
 
-### Section 2086
+/ notthita <\<uccāra>>prasrāvaṃ kuryāt\* / // 2.2133 //
 
-/ sarva satkṛtya piṇḍapādaṃ pratigṛhṇīyāta /
+/ na harite pṛthivīpradeśe / // 2.2134 //
 
-### Section 2087
+/ na chorayeta / // 2.2135 //
 
-/ na samatittikaṃ /
+/ kheṭasiṃ\*ghānakavāntaṃ riktañ ca / // 2.2136 //
 
-### Section 2088
+/ nodake / // 2.2137 //
 
-/ samasūpikaṃ /
+/ na puruṣadaghnād ūrdhaṃ vṛkṣasyādhirohed anyatrāpadaḥ / << śaikśāsamāpta / samāptaś ca vibhaṅgaḥ >> atha bhikṣuṇīvibhaṅgaḥ / pārājayikam / // 2.2138 //
 
-### Section 2089
+/ prāgāpattiyoge vacanāt bhiikṣuṇyām\* / // 2.2139 //
 
-/ sāvadānam* /
+/ catuṣṭayaṃ svīkāre / // 2.2140 //
 
-### Section 2090
+/ cakṣurjānvantarālena / // 2.2141 //
 
-/ nānāgate khādanīye bhojanīye pā[34a2]tram upanāmayet* /
+/ sparśasya / // 2.2142 //
 
-### Section 2091
+/ puṃsaḥ / // 2.2143 //
 
-/ noparyasya dhārayet* /
+/ methunarāgena / // 2.2144 //
 
-### Section 2092
+/ aṅgāntareṇa / // 2.2145 //
 
-/ satkṛtya piṇḍapātaṃ pratibhuñjīt* /
+/ sthūlam\* / // 2.2146 //
 
-### Section 2093
+/ hrāso nyena cetasā / // 2.2147 //
 
-/ nātikhuddakair ālopaiḥ /
+/ paṃsaś cet tadānīm\* tatra vijñāyamānan tayaitat(a) / // 2.2148 //
 
-### Section 2094
+/ na cittato pi / // 2.2149 //
 
-/ nātimahadbhiḥ /
+/ anāpattir astvīkṛtau / // 2.2150 //
 
-### Section 2095
+/ aduṣṭaṃ putrasparśanaṃ / // 2.2151 //
 
-/ nānāgata ālope mukhadvāraṃ vṛṇvīt* /
+/ na bālam apy anyanna spṛśet\* / // 2.2152 //
 
-### Section 2096
+/ pratibalatve sevāyāṃ puṃsa kāmopasaṃhite // 2.2153 //
 
-/ na bhūyaskāmatayaudanena sūpikaṃ sūpikena caudanaṃ pratichādayeta /
+### Chapter 2154
 
-### Section 2097
-
-/ nacuccukāraṃ /
-
-### Section 2098
-
-/ na thutthukāraṃ /
-
-### Section 2099
-
-/ na sussukāraṃ /
-
-### Section 2100
-
-/ na sālopena mukhena vācaṃ [34a3] niścārayet* /
-
-### Section 2101
-
-/ na sitthapṛthakkāraṃ /
-
-### Section 2102
-
-/ nāvarṇakāraṃ /
-
-### Section 2103
-
-/ nagallāpahāraṃ /
-
-### Section 2104
-
-/ na kavaḍachedaṃ /
-
-### Section 2105
-
-/ na jihvāsphoṭaniścāraṃ /
-
-### Section 2106
-
-/ na stūpākṛtyavamardam* /
-
-### Section 2107
-
-/ na hastapātrāvalehasan*dhūnasaṃtolam* /
-
-### Section 2108
-
-/ pātrasaṃjñī /
-
-### Section 2109
-
-/ nāvadhyānaprekṣyantarikasya bhikṣoḥ pātram avalokayet* /
-
-### Section 2110
-
-/ na sāmiṣeṇa pāṇinodakasthālakaṃ pratigṛhṇīyāt* /
-
-### Section 2111
-
-/ [34a4] na sāmiṣeṇodakenāntarikaṃ bhikṣuṃ siñcet* /
-
-### Section 2112
-
-/ naitad antargṛhe chorayed anavalokya gṛhapatiṃ /
-
-### Section 2113
-
-/ na pātreṇa vighasaṃ chorayet* /
-
-### Section 2114
-
-/ triḥ prakṣālya pātramārṣabhir gāthābhir abhimantrapātrodakaṃ dadyāt* /
-
-### Section 2115
-
-/ nānāstīrṇe pṛthivīpradeśe pātraṃ sthāpayeta /
-
-### Section 2116
-
-/ notthito nirmādayeta /
-
-### Section 2117
-
-/ nāsyaitad ubhayam ataṭo kuryāt* /
-
-### Section 2118
-
-/ na prapātena prāgbhāreṇa na catuspathe /
-
-### Section 2119
-
-/ [34a5] nānuśrotonena nadyāhāryahāriṇyāḥ pānīyaṃ gṛhṇīyāt* /
-
-### Section 2120
-
-/ prāg uccāraprasrāvād aglānāya /
-
-### Section 2121
-
-/ tatrāglānaḥ /
-
-### Section 2122
-
-/ notthito niṣaṇṇāya dharmaṃ deśayet* /
-
-### Section 2123
-
-/ na niṣaṇṇo nipannāya /
-
-### Section 2124
-
-/ na nīcatarāsane niṣaṇṇa uccatarake niṣaṇṇāya /
-
-### Section 2125
-
-/ hīnapraṇītato py ete /
-
-### Section 2126
-
-/ na pṛṣṭato gacchan* purato gacchane /
-
-### Section 2127
-
-/ notpathena pathaṃ /
-
-### Section 2128
-
-/ nodguṇṭhikādikṛtāya /
-
-### Section 2129
-
-/ [34b1] na hastyaśvayānasibikāmañjapādukārūḍhāya /
-
-### Section 2130
-
-/ na kholāmaulyuṣṇīṣaveṣṭitamālāśirase /
-
-### Section 2131
-
-/ na chatradaṇḍaśastrakhatgāyudhapāṇaye /
-
-### Section 2132
-
-/ na sannaddhāya /
-
-### Section 2133
-
-/ notthita <<uccāra>>prasrāvaṃ kuryāt* /
-
-### Section 2134
-
-/ na harite pṛthivīpradeśe /
-
-### Section 2135
-
-/ na chorayeta /
-
-### Section 2136
-
-/ kheṭasiṃ*ghānakavāntaṃ riktañ ca /
-
-### Section 2137
-
-/ nodake /
-
-### Section 2138
-
-/ na puruṣadaghnād ūrdhaṃ vṛkṣasyādhirohed anyatrāpadaḥ / << śaikśāsamāpta / samāptaś ca vibhaṅgaḥ >> atha bhikṣuṇīvibhaṅgaḥ / pārājayikam /
-
-### Section 2139
-
-/ prāgāpattiyoge vaca[34b2]nāt bhiikṣuṇyām* /
-
-### Section 2140
-
-/ catuṣṭayaṃ svīkāre /
-
-### Section 2141
-
-/ cakṣurjānvantarālena /
-
-### Section 2142
-
-/ sparśasya /
-
-### Section 2143
-
-/ puṃsaḥ /
-
-### Section 2144
-
-/ methunarāgena /
-
-### Section 2145
-
-/ aṅgāntareṇa /
-
-### Section 2146
-
-/ sthūlam* /
-
-### Section 2147
-
-/ hrāso nyena cetasā /
-
-### Section 2148
-
-/ paṃsaś cet tadānīm* tatra vijñāyamānan tayaitat(a) /
-
-### Section 2149
-
-/ na cittato pi /
-
-### Section 2150
-
-/ anāpattir astvīkṛtau /
-
-### Section 2151
-
-/ aduṣṭaṃ putrasparśanaṃ /
-
-### Section 2152
-
-/ na bālam apy anyanna spṛśet* /
-
-### Section 2153
-
-/ pratibalatve sevāyāṃ puṃsa kāmopasaṃhi[34b3]te
-
-### Section 2154
-
-tadgatārthaparijñāne vāci paripūrṇakāritvaṃ /
+tadgatārthaparijñāne vāci paripūrṇakāritvaṃ / // 2.2154 //
 
 // sparśapārājayikaṃ // 2,6,1 //
 
-### Section 2155
+/ pañjaropanikṣepe / // 2.2155 //
 
-/ pañjaropanikṣepe /
+/ raktayā / // 2.2156 //
 
-### Section 2156
+/ pratyupasthitaṃ sevāyāṃ raktan tasyāṃ pumāṃsaṃ tatprāpyatāyāṃ / // 2.2157 //
 
-/ raktayā /
+/ auddhatyasya raktena sārddhaṃ raktayā karaṇe sthūlaṃ / // 2.2158 //
 
-### Section 2157
+/ dravyasya kādaryasya / // 2.2159 //
 
-/ pratyupasthitaṃ sevāyāṃ raktan tasyāṃ pumāṃsaṃ tatprāpyatāyāṃ /
+/ uddeśasya / // 2.2160 //
 
-### Section 2158
+/ atra pratīṣṭau ca / // 2.2161 //
 
-/ auddhatyasya raktena sārddhaṃ raktayā karaṇe sthūlaṃ /
+/ saṃketasya / // 2.2162 //
 
-### Section 2159
+/ nimittasya / // 2.2163 //
 
-/ dravyasya kādaryasya /
+/ āgamanagamanapravṛttasya cāsya / // 2.2164 //
 
-### Section 2160
+### Chapter 2165
 
-/ uddeśasya /
-
-### Section 2161
-
-/ atra pratīṣṭau ca /
-
-### Section 2162
-
-/ saṃketasya /
-
-### Section 2163
-
-/ nimittasya /
-
-### Section 2164
-
-/ āgamanagamanapravṛttasya cāsya /
-
-### Section 2165
-
-/ svī[34b4]kāre /
+/ svīkāre / // 2.2165 //
 
 // pañjaropanikṣepapārājayikaṃ // 2,6,2 //
 
-### Section 2166
+### Chapter 2166
 
-/ pārājayikasya bhikṣuṇyāḥ pratichādane /
+/ pārājayikasya bhikṣuṇyāḥ pratichādane / // 2.2166 //
 
 // [iti] pratichādanapārājayikaṃ // 2,6,3 //
 
-### Section 2167
+/ niścitasyāvasāraṇayācñāyām utkṣiptasya / // 2.2167 //
 
-/ niścitasyāvasāraṇayācñāyām utkṣiptasya /
+/ bhikṣoḥ kṛtāvandanārhasamvṛtajñātvā to nivārakatvasyāpratiniḥsaṅge / // 2.2168 //
 
-### Section 2168
+### Chapter 2169
 
-/ bhikṣoḥ kṛtāvandanārhasamvṛtajñātvā to nivārakatvasyāpratiniḥsaṅge /
+/ parākrantatvasyeva bhedena / // 2.2169 //
 
-### Section 2169
+// nivāraṇapārājayikaṃ // 2,6,4 // samāptāni ca bhikṣuṇīpārājayikāni //
 
-/ parākrantatvasyeva bhedena /
+### 2170\. saṃghāvaśeṣāḥ /
 
-// nivāraṇapārājayikaṃ // 2,6,4 //
-samāptāni ca bhikṣuṇīpārājayikāni //
+/ sāṃcāritraṃ / // 2.2170 //
 
-#### saṃghāvaśeṣāḥ /
+/ āgārikatve bhikṣuṇyāḥ pralobhane sthūlaṃ / // 2.2171 //
 
-/ sāṃcāritraṃ /
+/ veśasya cānyayā vāhane / // 2.2172 //
 
-### Section 2171
+### Chapter 2173
 
-/ āgā[34b5]rikatve bhikṣuṇyāḥ pralobhane sthūlaṃ /
-
-### Section 2172
-
-/ veśasya cānyayā vāhane /
-
-### Section 2173
-
-/ nātaḥ paṇyena dāsyāḥ preṣaṇasya bahir bhāvaḥ /
+/ nātaḥ paṇyena dāsyāḥ preṣaṇasya bahir bhāvaḥ / // 2.2173 //
 
 // bhikṣuṇīsāṃcāritrasaṃghāvaśeṣā // 2,7,1 //
 
-### Section 2174
+/ amūlakaleśike / // 2.2174 //
 
-/ amūlakaleśike /
+/ puṃstve stitvam atra puṃstvam\* / // 2.2175 //
 
-### Section 2175
+/ kiñcitkasvīkāre / // 2.2176 //
 
-/ puṃstve stitvam atra puṃstvam* /
+/ raktayā / // 2.2177 //
 
-### Section 2176
+/ puruṣāt\* / // 2.2178 //
 
-/ kiñcitkasvīkāre /
+/ raktād araktāc ca / // 2.2179 //
 
-### Section 2177
+/ araktayā sthūlaṃ / // 2.2180 //
 
-/ raktayā /
+/ duṣkṛtam araktāt kiñcitkagrahaḥ / // 2.2181 //
 
-### Section 2178
+### Chapter 2182
 
-/ puruṣāt* /
+/ na raktād araktāyāḥ kiñcitkasvīkāre doṣa iti bhikṣuṇībodhane / // 2.2182 //
 
-### Section 2179
+// kiñcitkagrahasamādāpanam\* // 2,7,2 //
 
-/ raktād araktāc ca /
+/ caturṣu uttareṣu vinā bhikṣuṇyāḥ / // 2.2183 //
 
-### Section 2180
+/ vitṛtīyatvaṃ śikṣamāṇatvaṃ tṛtīyo 'ṅgaḥ śrāmaṇerī / // 2.2184 //
 
-/ araktayā sthūlaṃ /
+/ nirdoṣo kāmaviprayogaḥ / // 2.2185 //
 
-### Section 2181
+/ antarāyāpātavaśatayā ca / // 2.2186 //
 
-/ duṣkṛtam araktāt kiñcitkagrahaḥ /
+/ prayogatvaṃ prācyantataḥ kāle gatasya / // 2.2187 //
 
-### Section 2182
+/ astaṅgamānto divasāntaḥ / // 2.2188 //
 
-/ na raktād araktāyāḥ [35a1] kiñcitkasvīkāre doṣa iti bhikṣuṇībodhane /
+### Chapter 2189
 
-// kiñcitkagrahasamādāpanam* // 2,7,2 //
-
-### Section 2183
-
-/ caturṣu uttareṣu vinā bhikṣuṇyāḥ /
-
-### Section 2184
-
-/ vitṛtīyatvaṃ śikṣamāṇatvaṃ tṛtīyo 'ṅgaḥ śrāmaṇerī /
-
-### Section 2185
-
-/ nirdoṣo kāmaviprayogaḥ /
-
-### Section 2186
-
-/ antarāyāpātavaśatayā ca /
-
-### Section 2187
-
-/ prayogatvaṃ prācyantataḥ kāle gatasya /
-
-### Section 2188
-
-/ astaṅgamānto divasāntaḥ /
-
-### Section 2189
-
-/ rātro vahirvarṣakāt bhāve /
+/ rātro vahirvarṣakāt bhāve / // 2.2189 //
 
 // rātrivipravāsaḥ // 2,7,3 //
 
-### Section 2190
+/ divā / // 2.2190 //
 
-/ [35a2] divā /
+/ cīvared ekākinī jñātigṛhabhuktinimittaṃ durbhikṣe labdhāyāṃ jñātibhir sārddhaṃ sambandhopavicārasamvṛtau / // 2.2191 //
 
-### Section 2191
+### Chapter 2192
 
-/ cīvared ekākinī jñātigṛhabhuktinimittaṃ durbhikṣe labdhāyāṃ jñātibhir
-
-sārddhaṃ sambandhopavicārasamvṛtau /
-
-### Section 2192
-
-/ dadyur enām /
+/ dadyur enām / // 2.2192 //
 
 // divāvipravāsaḥ // 2,7,4 //
 
-### Section 2193
+/ adhvrapratipattau / // 2.2193 //
 
-/ adhvrapratipattau /
+/ adhvāvatāraḥ / // 2.2194 //
 
-### Section 2194
+/ nadīpārasantaraṇe / // 2.2195 //
 
-/ adhvāvatāraḥ /
+/ pāraprāptau bāhubhyām\* / // 2.2196 //
 
-### Section 2195
+/ sthūlam arvāk(a) / // 2.2197 //
 
-/ nadīpārasantaraṇe /
+### Chapter 2198
 
-### Section 2196
-
-/ pāraprāptau bāhubhyām* /
-
-### Section 2197
-
-/ sthūlam arvāk(a) /
-
-### Section 2198
-
-/ duṣkṛtaṃ kulyāpārasya /
+/ duṣkṛtaṃ kulyāpārasya / // 2.2198 //
 
 // nadīlaṃghanaṃ // 2,7,5 //
 
-### Section 2199
+/ pravrājane / // 2.2199 //
 
-/ pravrājane /
+/ gaṇasaṃmatasvāmī parityaktarājā svānujñātāyāḥ / // 2.2200 //
 
-### Section 2200
+/ māraṇa prati / // 2.2201 //
 
-/ gaṇasaṃmatasvāmī parityaktarājā svānujñā[35a3]tāyāḥ /
+/ upādhyāyikatvena / // 2.2202 //
 
-### Section 2201
+### Chapter 2203
 
-/ māraṇa prati /
-
-### Section 2202
-
-/ upādhyāyikatvena /
-
-### Section 2203
-
-/ jānantyetat* /
+/ jānantyetat\* / // 2.2203 //
 
 // pravrājanaṃ // 2,7,6 //
 
-### Section 2204
+/ mṛtadhanodgrahaṇe / // 2.2204 //
 
-/ mṛtadhanodgrahaṇe /
+/ anāpatti sāṃghikasya / // 2.2205 //
 
-### Section 2205
+### Chapter 2206
 
-/ anāpatti sāṃghikasya /
+/ alpāyāsena cet\* / // 2.2206 //
 
-### Section 2206
+// udgrahaṇam\* // 2,7,7 //
 
-/ alpāyāsena cet* /
+### Chapter 2207
 
-// udgrahaṇam* // 2,7,7 //
-
-### Section 2207
-
-/ bahiḥsīmny avasāraṇe /
+/ bahiḥsīmny avasāraṇe / // 2.2207 //
 
 // avasāraṇaṃ // 2,7,8 //
 
-### Section 2208
+/ ratnapratyākhyānam idaṃ tulyatvam anyaśramaṇānāṃ tatra brahmacaryacariṣyatva(ṃ)m ity asyāvacanapravṛtter aviratau / // 2.2208 //
 
-/ ratnapratyākhyānam idaṃ tulyatvam anyaśramaṇānāṃ tatra brahmacaryacariṣyatva(ṃ)m ity asyāvacanapravṛtter aviratau /
+/ saṃghabhedapravṛtter iva / // 2.2209 //
 
-### Section 2209
+### Chapter 2210
 
-/ saṃghabhedapravṛtter iva /
+/ uttarādyaś ca / // 2.2210 //
 
-### Section 2210
+// pratyākhyānam\* // 2,7,9 //
 
-/ utta[35a4]rādyaś ca /
+/ chandādigāmitānuyukte(r) bhikṣuṇīnāṃ / // 2.2211 //
 
-// pratyākhyānam* // 2,7,9 //
+### Chapter 2212
 
-### Section 2211
+/ kalahabhaṇḍanavigrahavivādāt bhikṣuṇībhiḥ sārddham vicāraṇe / // 2.2212 //
 
-/ chandādigāmitānuyukte(r) bhikṣuṇīnāṃ /
+// kalahavṛttam\* // 2,7,10 //
 
-### Section 2212
+/ saṃ\*sṛṣṭavihṛte bhikṣuṇyāḥ / // 2.2213 //
 
-/ kalahabhaṇḍanavigrahavivādāt bhikṣuṇībhiḥ sārddham vicāraṇe /
+### Chapter 2214
 
-// kalahavṛttam* // 2,7,10 //
+/ auddhatyadravakātaryahetubhūtayoḥ / // 2.2214 //
 
-### Section 2213
+// strīsansargagatam\* // 2,7,11 //
 
-/ saṃ*sṛṣṭavihṛte bhikṣuṇyāḥ /
+### Chapter 2215
 
-### Section 2214
+/ tatsansargasamādāpane / // 2.2215 //
 
-/ auddhatyadravakātaryahetubhūtayoḥ /
+// samādāpanam\* // 2,7,12 //
 
-// strīsansargagatam* // 2,7,11 //
+### Chapter 2216
 
-### Section 2215
+/ saṃghabhedādeś catuṣṭayā bhikṣu(ṇī)gatāt\* / // 2.2216 //
 
-/ tatsansargasamādāpane /
+// [iti] saṃghabhedādicatuṣṭayam // 2,7,13-16 // // saṃghāvaśeṣasamāptaḥ //
 
-// samādāpanam* // 2,7,12 //
+### 2217\. naissargikāḥ / // daśakam(a) //
 
-### Section 2216
-
-/ saṃghabhedādeś catuṣṭayā bhikṣu(ṇī)gatāt* /
-
-// [iti] saṃghabhedādicatuṣṭayam // 2,7,13-16 //
-// [35a5] saṃghāvaśeṣasamāptaḥ //
-
-#### naissargikāḥ /
-// daśakam(a) //
-
-/ jātarūparajatarūpikakrayavikrayan nahanatantravāyadvayāchedapariṇamanasannidhigatañ ca /
+/ jātarūparajatarūpikakrayavikrayan nahanatantravāyadvayāchedapariṇamanasannidhigatañ ca / // 2.2217 //
 
 // [iti] jātarūparajatādidaśakam // 2,8,1-10 //
 
-### Section 2218
+### Chapter 2218
 
-/ bhikṣor dhāvanādāv ataḥ pratigṛhe /
+/ bhikṣor dhāvanādāv ataḥ pratigṛhe / // 2.2218 //
 
 // [iti] pratigrahaḥ // 2,8,11 //
 
-### Section 2219
+/ bhikṣuṇyai dattvā / // 2.2219 //
 
-/ bhikṣuṇyai dattvā /
+/ na devachandan dhārayeta / // 2.2220 //
 
-### Section 2220
+### Chapter 2221
 
-/ na devachandan dhārayeta /
-
-### Section 2221
-
-/ atirekapātrasyaikāhā ūrdhvaṃ dhāraṇe /
+/ atirekapātrasyaikāhā ūrdhvaṃ dhāraṇe / // 2.2221 //
 
 // pātradhāraṇaṃ // 2,8,12 //
 
-### Section 2222
+### Chapter 2222
 
-/ pratyarddhamāsam ārye hany anadhiṣṭhito vādhiṣṭhānikasya /
+/ pratyarddhamāsam ārye hany anadhiṣṭhito vādhiṣṭhānikasya / // 2.2222 //
 
 // anadhiṣṭhānam(a) // 2,8,13 //
 
-### Section 2223
+/ phalgunāntyadivasādarvāk kaṭhinoddhāre / // 2.2223 //
 
-/ [35a6] phalgunāntyadivasādarvāk kaṭhinoddhāre /
+### Chapter 2224
 
-### Section 2224
-
-/ anāpattiś cauram uṣitakabhikṣuṇyarthatāyāṃ /
+/ anāpattiś cauram uṣitakabhikṣuṇyarthatāyāṃ / // 2.2224 //
 
 // kaṭhinoddhāraḥ // 2,8,14 //
 
-### Section 2225
+/ anuddhāre / // 2.2225 //
 
-/ anuddhāre /
+### Chapter 2226
 
-### Section 2226
-
-/ tat* /
+/ tat\* / // 2.2226 //
 
 // kaṭhinānuddhāraḥ // 2,8,15 //
 
-### Section 2227
+### Chapter 2227
 
-/ hiraṇyasuvarṇavijñapane /
+/ hiraṇyasuvarṇavijñapane / // 2.2227 //
 
-// ratnavijñapanam* // 2,8,16 //
+// ratnavijñapanam\* // 2,8,16 //
 
-### Section 2228
+### Chapter 2228
 
-/ anyārthaṃ labdhasya cīvarasyāmiṣīkṛtyābhyavaharaṇārtham adhiṣṭhāne /
+/ anyārthaṃ labdhasya cīvarasyāmiṣīkṛtyābhyavaharaṇārtham adhiṣṭhāne / // 2.2228 //
 
-// cīvarabhakṣaṇagatam* // 2,8,17 //
+// cīvarabhakṣaṇagatam\* // 2,8,17 //
 
-### Section 2229
+/ cīvaraśayanāsanavarṣakārthañ ca / // 2.2229 //
 
-/ cīvaraśayanāsanavarṣakārthañ ca /
+### Chapter 2230
 
-### Section 2230
+/ yasya kasya cit\* / // 2.2230 //
 
-/ yasya kasya [35b1] cit* /
+// cīvarādibhakṣaṇagatam\* // 2,8,18 //
 
-// cīvarādibhakṣaṇagatam* // 2,8,18 //
+### Chapter 2231
 
-### Section 2231
+/ bhikṣuṇī mahājanārthaṃ samādāpya svatra pariṇamanam\* / // 2.2231 //
 
-/ bhikṣuṇī mahājanārthaṃ samādāpya svatra pariṇamanam* /
+// mahājanoddeśikādhiṣṭhānam\* // 2,8,19 //
 
-// mahājanoddeśikādhiṣṭhānam* // 2,8,19 //
+### Chapter 2232
 
-### Section 2232
-
-/ saṃghārthañ ca /
+/ saṃghārthañ ca / // 2.2232 //
 
 // saṃghoddeśikādhiṣṭhānaṃ // 2,8,20 //
 
-### Section 2233
+### Chapter 2233
 
-/ vacanasvīkārārthaṃ baddhasyārthasya mocane /
+/ vacanasvīkārārthaṃ baddhasyārthasya mocane / // 2.2233 //
 
-// mocanam* // 2,8,21 //
+// mocanam\* // 2,8,21 //
 
-### Section 2234
+### Chapter 2234
 
-/ palaśatikādiviṃ*śatikārṣāpaṇādimūlyasya vāsasaḥ svākāre(ḥ) /
+/ palaśatikādiviṃ\*śatikārṣāpaṇādimūlyasya vāsasaḥ svākāre(ḥ) / // 2.2234 //
 
 // guruvastrasaṃbhajanaṃ // 2,8,22 //
 
-### Section 2235
+### Chapter 2235
 
-/ [35b2] pañcapalikaparyantasya ca /
+/ pañcapalikaparyantasya ca / // 2.2235 //
 
-// laghuvasvan saṃ*bhajanam // 2,8,23 //
-// naiḥsargikāḥ samāptāḥ // // dvisaptatiḥ //
+// laghuvasvan saṃ\*bhajanam // 2,8,23 // // naiḥsargikāḥ samāptāḥ // // dvisaptatiḥ //
 
-#### śuddhakaprāyaścittikam /
+### 2236\. śuddhakaprāyaścittikam /
 
-/ asammatādidaśakaniṣkarṣaṇaparaṃparapraṇītaniṣadyāsthā<<nāt*>> na
+/ asammatādidaśakaniṣkarṣaṇaparaṃparapraṇītaniṣadyāsthā<\<nāt\*>> na pratyuddhṛtonaśāṭīgatavarjam\* // 2,9,1 //
 
-pratyuddhṛtonaśāṭīgatavarjam* // 2,9,1 //
+/ kalpikaṃ bhikṣor āmiṣamopasaṃharaṇaṃ pravrajitāyai / // 2.2237 //
 
-### Section 2237
+/ patnīcaritve pi / // 2.2238 //
 
-/ kalpikaṃ bhikṣor āmiṣamopasaṃharaṇaṃ pravrajitāyai /
+/ grahaṇaṃ ca tasyāḥ / // 2.2239 //
 
-### Section 2238
+/ na saśayyāyāmamahataḥ putrasya varjyatvam\* / // 2.2240 //
 
-/ patnīcaritve pi /
+/ labdhasamvṛteḥ / // 2.2241 //
 
-### Section 2239
+/ dānam asyāḥ / // 2.2242 //
 
-/ grahaṇaṃ ca tasyāḥ /
+/ pravrājanopasaṃpādanayoḥ / // 2.2243 //
 
-### Section 2240
+/ aparipūrṇadvādaśavarṣatāyām\* / // 2.2244 //
 
-/ na saśayyāyāmamahataḥ putrasya [35b3] varjyatvam* /
+/ ātmopasampannatāyāḥ / // 2.2245 //
 
-### Section 2241
+/ ūnopasthānaṃ // 2.2246 //
 
-/ labdhasamvṛteḥ /
+/ dadyuḥ parṣadanalaparṣadupasthāpanasaṃvṛtī / // 2.2247 //
 
-### Section 2242
+/ pratibalāyai tadupasthāpane / // 2.2248 //
 
-/ dānam asyāḥ /
+/ pūrṇatāyāṃ dvādaśatvasyopasaṃpad varṣāṇāṃ / // 2.2249 //
 
-### Section 2243
+/ nānyā yācet\* / // 2.2250 //
 
-/ pravrājanopasaṃpādanayoḥ /
+### Chapter 2251
 
-### Section 2244
+/ alabdhaprāk\* saṃvṛteḥ parṣadupasthāpane / // 2.2251 //
 
-/ aparipūrṇadvādaśavarṣatāyām* /
+// alabdhasaṃvṛtyupasthāpanam\* // 2,9,2 //
 
-### Section 2245
+/ amitaparṣadaḥ parasyāṃ / // 2.2252 //
 
-/ ātmopasampannatāyāḥ /
+/ analopasthāpanam\* / // 2.2253 //
 
-### Section 2246
+### Chapter 2254
 
-/ ūnopasthānaṃ
+/ upasaṃpādane dvādaśavarṣatvād arvāg pariṇītāyāḥ / // 2.2254 //
 
-### Section 2247
+// ūnadvādaśavarṣopasaṃpā<\<da>>nam\* // 2,9,3 //
 
-/ dadyuḥ parṣadanalaparṣadupasthāpanasaṃvṛtī /
+### Chapter 2255
 
-### Section 2248
+/ viṃ\*śater anyasyāḥ / // 2.2255 //
 
-/ pratibalāyai tadupasthāpane /
+// ūnaviṃ\*śativarṣopasaṃpādanaṃ // 2,9,4 //
 
-### Section 2249
+/ upādhyāyikatvenādattaśikṣayoḥ / // 2.2256 //
 
-/ pūrṇatāyāṃ dvādaśatvasyopasaṃpad varṣāṇāṃ /
+/ parvalaṃghane / // 2.2257 //
 
-### Section 2250
+### Chapter 2258
 
-/ nānyā yācet* /
+/ acaritatve syāḥ / // 2.2258 //
 
-### Section 2251
+// aśikṣitaśikṣopasaṃpādanam\* // 2,9,5 //
 
-/ [35b4] alabdhaprāk* saṃvṛteḥ parṣadupasthāpane /
+### Chapter 2259
 
-// alabdhasaṃvṛtyupasthāpanam* // 2,9,2 //
+/ caritatāyāṃ no / // 2.2259 //
 
-### Section 2252
+// caritaśikṣānupasaṃpādanam\* // 2,9,6 //
 
-/ amitaparṣadaḥ parasyāṃ /
+### Chapter 2260
 
-### Section 2253
+/ sa cen me cīvaraṃ dadāsi tataḥ svopasaṃpādayāmīty upasaṃpatprekṣayā vacane / // 2.2260 //
 
-/ analopasthāpanam* /
+// dharmapaṇanam\* // 2,9,7 //
 
-### Section 2254
+### Chapter 2261
 
-/ upasaṃpādane dvādaśavarṣatvād arvāg pariṇītāyāḥ /
+/ pravrājanānukūlyasaṃdarśanena saṃkṣepya gṛhavistaram apravrājane / // 2.2261 //
 
-// ūnadvādaśavarṣopasaṃpā<<da>>nam* // 2,9,3 //
+// vipravādanam\* // 2,9,8 //
 
-### Section 2255
+/ pravrājane nuvarṣam\* / // 2.2262 //
 
-/ viṃ*śater anyasyāḥ /
+/ santānavahulyam\* / // 2.2263 //
 
-// ūnaviṃ*śativarṣopasaṃpādanaṃ // 2,9,4 //
+### Chapter 2264
 
-### Section 2256
-
-/ upādhyāyikatvenādattaśikṣayoḥ /
-
-### Section 2257
-
-/ parvalaṃ[35b5]ghane /
-
-### Section 2258
-
-/ acaritatve syāḥ /
-
-// aśikṣitaśikṣopasaṃpādanam* // 2,9,5 //
-
-### Section 2259
-
-/ caritatāyāṃ no /
-
-// caritaśikṣānupasaṃpādanam* // 2,9,6 //
-
-### Section 2260
-
-/ sa cen me cīvaraṃ dadāsi tataḥ svopasaṃpādayāmīty upasaṃpatprekṣayā vacane /
-
-// dharmapaṇanam* // 2,9,7 //
-
-### Section 2261
-
-/ pravrājanānukūlyasaṃdarśanena saṃkṣepya gṛhavistaram apravrājane /
-
-// vipravādanam* // 2,9,8 //
-
-### Section 2262
-
-/ pravrājane nuvarṣam* /
-
-### Section 2263
-
-/ [36a1] santānavahulyam* /
-
-### Section 2264
-
-/ ananujñātāyāḥ svāminā /
+/ ananujñātāyāḥ svāminā / // 2.2264 //
 
 // [iti] ananujñātopasaṃgrahaḥ // 2,9,9 //
 
-### Section 2265
+/ vyabhicāriṇyāḥ / // 2.2265 //
 
-/ vyabhicāriṇyāḥ /
+/ garbhiṇyāḥ / // 2.2266 //
 
-### Section 2266
+/ śokahatāyāḥ / // 2.2267 //
 
-/ garbhiṇyāḥ /
+### Chapter 2268
 
-### Section 2267
-
-/ śokahatāyāḥ /
-
-### Section 2268
-
-/ bhaṇḍakāriṇyā upasampādane 'pi /
+/ bhaṇḍakāriṇyā upasampādane 'pi / // 2.2268 //
 
 // [iti] sāpakṣālodhvaṃ saṃgrahagatam // 2,9,10 //
 
-### Section 2269
+/ pravrājitopasampāditayor anupagrahe / // 2.2269 //
 
-/ pravrājitopasampāditayor anupagrahe /
+/ anapakarṣaṇe 'ntarāyadṛṣṭau / // 2.2270 //
 
-### Section 2270
+/ aśikṣaṇe / // 2.2271 //
 
-/ anapakarṣaṇe 'ntarāyadṛṣṭau /
+/ anupasthāpane glānayoḥ / // 2.2272 //
 
-### Section 2271
+### Chapter 2273
 
-/ aśikṣaṇe /
-
-### Section 2272
-
-/ a[36a2]nupasthāpane glānayoḥ /
-
-### Section 2273
-
-/ sāntevāsinyoḥ /
+/ sāntevāsinyoḥ / // 2.2273 //
 
 // [iti] adhyupekṣaṇagatam // 2,9,11 //
 
-### Section 2274
+/ svayaṃ sevye jatuloṭhakasyāntarā dhāraṇe / // 2.2274 //
 
-/ svayaṃ sevye jatuloṭhakasyāntarā dhāraṇe /
+/ na pratisroto vyāyaccheta / // 2.2275 //
 
-### Section 2275
+/ na yonadvāre śukraṃ pratikṣipet / // 2.2276 //
 
-/ na pratisroto vyāyaccheta /
+/ na carmapaṭtena pārśvabandhanaṃ kurvīta / // 2.2277 //
 
-### Section 2276
+/ na vemapaṭṭena stanayoḥ / // 2.2278 //
 
-/ na yonadvāre śukraṃ pratikṣipet /
+/ na sugatāntarāyenāntaraṇam / // 2.2279 //
 
-### Section 2277
+### Chapter 2280
 
-/ na carmapaṭtena pārśvabandhanaṃ kurvīta /
-
-### Section 2278
-
-/ na vemapaṭṭena stanayoḥ /
-
-### Section 2279
-
-/ na sugatāntarāyenāntaraṇam /
-
-### Section 2280
-
-/ nidarśanam etat /
+/ nidarśanam etat / // 2.2280 //
 
 // [iti] anaṅgasevā // 2,9,12 //
 
-### Section 2281
+/ aṅguliparvadvayād ūrdhvaṃ vyañjanasyāntaḥśocane / // 2.2281 //
 
-/ aṅguli[36a3]parvadvayād ūrdhvaṃ vyañjanasyāntaḥśocane /
+/ anaṅgam eva pratikṛtiḥ / // 2.2282 //
 
-### Section 2282
+### Chapter 2283
 
-/ anaṅgam eva pratikṛtiḥ /
-
-### Section 2283
-
-/ pāṇitalaghātasyātra dāne /
+/ pāṇitalaghātasyātra dāne / // 2.2283 //
 
 // [iti] anaṅgasev[ā]vidhivyābādhavṛttam // 2,9,13 //
 
-### Section 2284
+### Chapter 2284
 
-/ romāpanīterataḥ karaṇakāraṇayoḥ /
+/ romāpanīterataḥ karaṇakāraṇayoḥ / // 2.2284 //
 
 // [iti] sevyopakalpanam // 2,9,14 //
 
-### Section 2285
+/ gṛhiṇā sārddhaṃ sthitau praticchanne / // 2.2285 //
 
-/ gṛhiṇā sārddhaṃ sthitau praticchanne /
+/ kuḍyavāṭavastragahanāndhakārair etatvaṃ saṃpattiḥ / // 2.2286 //
 
-### Section 2286
+/ bhikṣuṇā / // 2.2287 //
 
-/ kuḍyavāṭavastragahanāndhakārair etatvaṃ saṃpattiḥ /
+/ abhyavakāśe pūrveṇa / // 2.2288 //
 
-### Section 2287
+/ uttareṇa / // 2.2289 //
 
-/ bhikṣuṇā /
+/ ūnāpattiḥ sadvitīyatāyām asya / // 2.2290 //
 
-### Section 2288
+/ sapaścātsacchramaṇikātve bhikṣuṇyāḥ / // 2.2291 //
 
-/ abhyavakāśe pūrveṇa /
+/ gṛhiṇa upakarṇakena sandeśadāne / // 2.2292 //
 
-### Section 2289
+/ gṛhaṇe 'syaiva mataḥ / // 2.2293 //
 
-/ [36a4] uttareṇa /
+/ bhikṣoḥ / // 2.2294 //
 
-### Section 2290
+/ ataś ca / // 2.2295 //
 
-/ ūnāpattiḥ sadvitīyatāyām asya /
+/ vidyodgrahaṇe gṛhiṇaḥ / // 2.2296 //
 
-### Section 2291
+/ pāṭhane 'syāsyāḥ / // 2.2297 //
 
-/ sapaścātsacchramaṇikātve bhikṣuṇyāḥ /
+/ vadhavadhavraṇamocane / // 2.2298 //
 
-### Section 2292
+/ vyājena / // 2.2299 //
 
-/ gṛhiṇa upakarṇakena sandeśadāne /
+### Chapter 2300
 
-### Section 2293
+/ tasmād anāpattiḥ bhūtatāyām arthasya / // 2.2300 //
 
-/ gṛhaṇe 'syaiva mataḥ /
+// [iti] asaṃsparśisaṃsargagatāni // 2,9,15 //
 
-### Section 2294
+### Chapter 2301
 
-/ bhikṣoḥ /
-
-### Section 2295
-
-/ ataś ca /
-
-### Section 2296
-
-/ vidyodgrahaṇe gṛhiṇaḥ /
-
-### Section 2297
-
-/ pāṭhane 'syāsyāḥ /
-
-### Section 2298
-
-/ vadhavadhavraṇamocane /
-
-### Section 2299
-
-/ vyājena /
-
-### Section 2300
-
-/ tasmād anāpattiḥ bhūtatāyām arthasya /
-
-// [iti] asaṃsparśisaṃsarga[36a5]gatāni // 2,9,15 //
-
-### Section 2301
-
-/ santānadhāraṇe /
+/ santānadhāraṇe / // 2.2301 //
 
 // [iti] prasavābhiṣvaṅgaḥ // 2,9,16 //
 
-### Section 2302
+/ gṛhasvāminam anavalokyāntargṛhe rātryatinamane / // 2.2302 //
 
-/ gṛhasvāminam anavalokyāntargṛhe rātryatinamane /
+/ anāpatti stryadhīnatāyāṃ tadavalokane / // 2.2303 //
 
-### Section 2303
+/ rātrer apratyavekṣya praticchanne 'tināmanam / // 2.2304 //
 
-/ anāpatti stryadhīnatāyāṃ tadavalokane /
+/ layane vinā parayā bhikṣuṇyā / // 2.2305 //
 
-### Section 2304
+/ anāpattiḥ hatāditve 'syāḥ / // 2.2306 //
 
-/ rātrer apratyavekṣya praticchanne 'tināmanam /
+### Chapter 2307
 
-### Section 2305
-
-/ layane vinā parayā bhikṣuṇyā /
-
-### Section 2306
-
-/ anāpattiḥ hatāditve 'syāḥ /
-
-### Section 2307
-
-/ avaṣṭambhāyatadvārapariharaṇāni /
+/ avaṣṭambhāyatadvārapariharaṇāni / // 2.2307 //
 
 [/ bhikṣuṇyāsārdhyam ekañ ca ]
 
-### Section 2308
+/ saṃspṛṣṭaśayyākalpane / // 2.2308 //
 
-/ [36b1] saṃspṛṣṭaśayyākalpane /
+/ anāpattir anayā sārddham anekayāpi kṛtāvaraṇatāyāṃ vṛśyādinopasthitasmṛtir anāsvādane 'ṅgasaṃsparśasyācalamañ ce prākṛte saṃstare vā / // 2.2309 //
 
-### Section 2309
+### Chapter 2310
 
-/ anāpattir anayā sārddham anekayāpi kṛtāvaraṇatāyāṃ vṛśyādinopasthitasmṛtir anāsvādane 'ṅgasaṃsparśasyācalamañ ce prākṛte saṃstare vā /
-
-### Section 2310
-
-/ duṣkṛtaṃ saṃbhave /
+/ duṣkṛtaṃ saṃbhave / // 2.2310 //
 
 // [iti] saṃbhogasaṃvāsapratikṣepaḥ // 2,9,17 //
 
-### Section 2311
+/ kāraṇe bhikṣuṇyā svāṅgodvartanasya śikṣamāṇayā / // 2.2311 //
 
-/ kāraṇe bhikṣuṇyā svāṅgodvartanasya śikṣamāṇayā /
+/ śrāmaṇerikayā gṛhiṇyā / // 2.2312 //
 
-### Section 2312
+/ tīrthyatā / // 2.2313 //
 
-/ śrāmaṇerikayā gṛhiṇyā /
+/ utkuṭikākāraṇe / // 2.2314 //
 
-### Section 2313
+/ sugandhadravyaiḥ svāṅgodvartane / // 2.2315 //
 
-/ tīrthyatā /
+### Chapter 2316
 
-### Section 2314
-
-/ utkuṭikākāraṇe /
-
-### Section 2315
-
-/ [36b2] sugandhadravyaiḥ svāṅgodvartane /
-
-### Section 2316
-
-/ piṇyākena /
+/ piṇyākena / // 2.2316 //
 
 // [iti] parikarmagatam // 2,9,18 //
 
-### Section 2317
+### Chapter 2317
 
-/ snāne hastasaṃlagnakayā /
+/ snāne hastasaṃlagnakayā / // 2.2317 //
 
 // [iti] jalasambhogaḥ // 2,9,19 //
 
-### Section 2318
+/ prasādhanārthaṃ niyuktāvuśīrasya / // 2.2318 //
 
-/ prasādhanārthaṃ niyuktāvuśīrasya /
+/ phaṇakūrvatryākhyapratiśīrṣakāṇāñ ca / // 2.2319 //
 
-### Section 2319
+### Chapter 2320
 
-/ phaṇakūrvatryākhyapratiśīrṣakāṇāñ ca /
-
-### Section 2320
-
-/ gṛhālaṃkāraprāvṛttau /
+/ gṛhālaṃkāraprāvṛttau / // 2.2320 //
 
 // [iti] prasādhanagatam // 2,9,20 //
 
-### Section 2321
+/ nṛtto yena kenacid aṅgena / // 2.2321 //
 
-/ nṛtto yena kenacid aṅgena /
+/ gāne / // 2.2322 //
 
-### Section 2322
+/ yatra tatra tadabhiprāyeṇa svaravikāre / // 2.2323 //
 
-/ gāne /
+### Chapter 2324
 
-### Section 2323
-
-/ yatra tatra tadabhiprāyeṇa svaravikāre /
-
-### Section 2324
-
-/ [36b3] vādane vāditrasya /
+/ vādane vāditrasya / // 2.2324 //
 
 // [iti] uddharṣagatam // 2,9,21 //
 
-### Section 2325
+/ chatrasya paribhogabhūte dhāraṇe / // 2.2325 //
 
-/ chatrasya paribhogabhūte dhāraṇe /
+/ upānahoś ca / // 2.2326 //
 
-### Section 2326
+/ anāpattiḥ varṣake śayanāsanaguptyartham / // 2.2327 //
 
-/ upānahoś ca /
+### Chapter 2328
 
-### Section 2327
-
-/ anāpattiḥ varṣake śayanāsanaguptyartham /
-
-### Section 2328
-
-/ āsandī paricaryayoḥ pratyanubhavane /
+/ āsandī paricaryayoḥ pratyanubhavane / // 2.2328 //
 
 // [iti] līlāyitatvagatam // 2,9,22 //
 
-### Section 2329
+### Chapter 2329
 
-/ niṣāde 'nanujñāte 'ntargṛhamāsane /
+/ niṣāde 'nanujñāte 'ntargṛhamāsane / // 2.2329 //
 
 // [iti] prāgalbhyānupraskandanam // 2,9,23 //
 
-### Section 2330
+/ paribhujya dharmaśravaṇadānāvasthāyāgārikaśayanāsanam utsṛjyān avalokya gṛhiṇe prakramaṇe / // 2.2330 //
 
-/ paribhujya dharmaśravaṇadānāvasthāyāgā[36b4]rikaśayanāsanam utsṛjyān avalokya gṛhiṇe prakramaṇe /
+### Chapter 2331
 
-### Section 2331
-
-/ tyaktirasyopavicārasya paryantaḥ /
+/ tyaktirasyopavicārasya paryantaḥ / // 2.2331 //
 
 // [iti] vipravādanam // 2,9,24 //
 
-### Section 2332
+/ karttane sūtrasya / // 2.2332 //
 
-/ karttane sūtrasya /
+/ anāpatti[ḥ] loṭhakāṣṭhañ ca kasyārthe pratigupte pradeśe / // 2.2333 //
 
-### Section 2333
+/ svīkāre bhikṣuṇīgaṇacorasya / // 2.2334 //
 
-/ anāpatti[ḥ] loṭhakāṣṭhañ ca kasyārthe pratigupte pradeśe /
+/ kṛtāvāmiṣavikrayasya / // 2.2335 //
 
-### Section 2334
+/ gṛhavyākulikāyāś ca / // 2.2336 //
 
-/ svīkāre bhikṣuṇīgaṇacorasya /
+/ na madyakarma kuryāt / // 2.2337 //
 
-### Section 2335
+/ na pānāgāraṃ vāhayet / // 2.2338 //
 
-/ kṛtāvāmiṣavikrayasya /
+/ paktāvāmasya / // 2.2339 //
 
-### Section 2336
+### Chapter 2340
 
-/ gṛhavyākulikāyāś ca /
-
-### Section 2337
-
-/ na madyakarma kuryāt /
-
-### Section 2338
-
-/ na pānāgāraṃ vāhayet /
-
-### Section 2339
-
-/ [36b5] paktāvāmasya /
-
-### Section 2340
-
-/ anāpattiḥ bhikṣusaṃghasya ācāryasabrahmacāriṇām arthe pratigupte pradeśe /
+/ anāpattiḥ bhikṣusaṃghasya ācāryasabrahmacāriṇām arthe pratigupte pradeśe / // 2.2340 //
 
 // [iti] gṛhiṇīśilpagatam // 2,9,25 //
 
-### Section 2341
+### Chapter 2341
 
-/ bhuktavattve 'cyutvāsanād abhyavahāre /
+/ bhuktavattve 'cyutvāsanād abhyavahāre / // 2.2341 //
 
 // [iti] lehaḍavṛttam // 2,9,26 //
 
-### Section 2342
+### Chapter 2342
 
-/ lasunasya /
+/ lasunasya / // 2.2342 //
 
 // [iti] asabhyagandhopabhogaḥ // 2,9,27 //
 
-### Section 2343
+/ rajaś coḍasyānādhāraṇe / // 2.2343 //
 
-/ rajaś coḍasyānādhāraṇe /
+/ sūtrake nāsya baddhasyāvasthāpanam / // 2.2344 //
 
-### Section 2344
+/ k[ā]lānukālam asya śocanaṃ rañjanañ ca / // 2.2345 //
 
-/ sūtrake nāsya baddhasyāvasthāpanam /
+/ [u]dakaśāṭikāyāñ ca / // 2.2346 //
 
-### Section 2345
+/ dhārayedene / // 2.2347 //
 
-/ k[ā]lānukālam asya śocanaṃ rañjanañ ca /
+### Chapter 2348
 
-### Section 2346
-
-/ [37a1] [u]dakaśāṭikāyāñ ca /
-
-### Section 2347
-
-/ dhārayedene /
-
-### Section 2348
-
-/ dhāvakena cīvaradhāvane /
+/ dhāvakena cīvaradhāvane / // 2.2348 //
 
 // [iti] guptibhaḥgagatam // 2,9,28 //
 
-### Section 2349
+### Chapter 2349
 
-/ dāne śramaṇacīvarasyāgārikāyāvaguṃṭhanārtham /
+/ dāne śramaṇacīvarasyāgārikāyāvaguṃṭhanārtham / // 2.2349 //
 
 // [iti] dharmadhvahānādaragatam // 2,9,29 //
 
-### Section 2350
+### Chapter 2350
 
-/ bhikṣuṇā sārddhaṃ saṃghāṭyāḥ parivartane /
+/ bhikṣuṇā sārddhaṃ saṃghāṭyāḥ parivartane / // 2.2350 //
 
 // [iti] dhvajaparivartanagatam // 2,9,30 //
 
-### Section 2351
+/ varṇamātsaryakaraṇe / // 2.2351 //
 
-/ varṇamātsaryakaraṇe /
+### Chapter 2352
 
-### Section 2352
-
-/ kulāvāsalābhadharmamātsaryānāñ ca /
+/ kulāvāsalābhadharmamātsaryānāñ ca / // 2.2352 //
 
 // [iti] mātsaryagatam // 2,9,31 //
 
-### Section 2353
+/ niṣkāsane bhikṣuṇīvarṣakāt / // 2.2353 //
 
-/ [37a2] niṣkāsane bhikṣuṇīvarṣakāt /
+/ yathā tathā bhikṣuṇyāḥ / // 2.2354 //
 
-### Section 2354
+### Chapter 2355
 
-/ yathā tathā bhikṣuṇyāḥ /
-
-### Section 2355
-
-/ pūrvopagatāyāś cāntargṛhāt /
+/ pūrvopagatāyāś cāntargṛhāt / // 2.2355 //
 
 // [iti] niṣkarṣaṇagatam // 2,9,32 //
 
-### Section 2356
+### Chapter 2356
 
-/ codane durdṛṣṭyādinā /
+/ codane durdṛṣṭyādinā / // 2.2356 //
 
 // [iti] viheṭhanagatam // 2,9,33 //
 
-### Section 2357
+### Chapter 2357
 
-/ śapathakaraṇe /
+/ śapathakaraṇe / // 2.2357 //
 
 // [iti] viparyayor darśanagatam // 2,9,34 //
 
-### Section 2358
+### Chapter 2358
 
-/ vyathane krodhenātmanaḥ /
+/ vyathane krodhenātmanaḥ / // 2.2358 //
 
 // [iti] adhīravaikṛtam // 2,9,35 //
 
-### Section 2359
+/ avasyaṇḍane bhikṣuṇīgaṇasya / // 2.2359 //
 
-/ avasyaṇḍane bhikṣuṇīgaṇasya /
+/ ākrośane ca / // 2.2360 //
 
-### Section 2360
+/ jyeṣṭhaparṣadaḥ pānīyena seke / // 2.2361 //
 
-/ ākrośane ca /
+/ anāpattir mūrchitasya / // 2.2362 //
 
-### Section 2361
+/ na bhikṣum avaṣṭhīvet / // 2.2363 //
 
-/ jyeṣṭhaparṣadaḥ pānīyena [37a3] seke /
+/ nedaṃpravrājitam ākrośeta / // 2.2364 //
 
-### Section 2362
+/ dvaye 'py etat / // 2.2365 //
 
-/ anāpattir mūrchitasya /
+/ na bhikṣoḥ purastād gocare caret / // 2.2366 //
 
-### Section 2363
+/ nāsthirasaṃkrameṇa bhikṣuṇā sārddhaṃ gacchet / // 2.2367 //
 
-/ na bhikṣum avaṣṭhīvet /
+/ sahadarśanād bhikṣor āsanaṃ muñceta / // 2.2368 //
 
-### Section 2364
+/ niṣāda enāṃ sthitātināmane niṣaṇṇo nimuñcīta / // 2.2369 //
 
-/ nedaṃpravrājitam ākrośeta /
+### Chapter 2370
 
-### Section 2365
-
-/ dvaye 'py etat /
-
-### Section 2366
-
-/ na bhikṣoḥ purastād gocare caret /
-
-### Section 2367
-
-/ nāsthirasaṃkrameṇa bhikṣuṇā sārddhaṃ gacchet /
-
-### Section 2368
-
-/ sahadarśanād bhikṣor āsanaṃ muñceta /
-
-### Section 2369
-
-/ niṣāda enāṃ sthitātināmane niṣaṇṇo nimuñcīta /
-
-### Section 2370
-
-/ akaraṇe 'valokya niṣaṇṇatve 'sya [37a4] bhajeta /
+/ akaraṇe 'valokya niṣaṇṇatve 'sya bhajeta / // 2.2370 //
 
 // [iti] gurubhūtakhalīkaraṇagatam // 2,9,36 //
 
-### Section 2371
+### Chapter 2371
 
-/ anupaśamane sati sāmarthye bhikṣuṇīkaleḥ /
+/ anupaśamane sati sāmarthye bhikṣuṇīkaleḥ / // 2.2371 //
 
 // [iti] saṃkṣopadhyupekṣaṇam // 2,9,37 //
 
-### Section 2372
+### Chapter 2372
 
-/ paryuṣitacchandadāne /
+/ paryuṣitacchandadāne / // 2.2372 //
 
 // [iti] sāmmatyakhelāgatam // 2,9,38 //
 
-### Section 2373
+/ anvarddhamāsam apratyanubhavane bhikṣubhyo 'vavādānuśāsanyāḥ / // 2.2373 //
 
-/ anvarddhamāsam apratyanubhavane bhikṣubhyo 'vavādānuśāsanyāḥ /
+/ vinā bhikṣubhiḥ poṣadhakaraṇe / // 2.2374 //
 
-### Section 2374
+/ varṣopagatāv abhikṣukāvāse / // 2.2375 //
 
-/ vinā bhikṣubhiḥ poṣadhakaraṇe /
+### Chapter 2376
 
-### Section 2375
-
-/ varṣopagatāv abhikṣukāvāse /
-
-### Section 2376
-
-/ saṃghadvaye varṣo[37a5]ṣitāyāstribhiḥ sthānair apravāraṇe /
+/ saṃghadvaye varṣoṣitāyāstribhiḥ sthānair apravāraṇe / // 2.2376 //
 
 // [iti] gurudharmātikramaṇagatam // 2,9,39 //
 
-### Section 2377
+/ daridrasya kaṭhinasamādāpane / // 2.2377 //
 
-/ daridrasya kaṭhinasamādāpane /
+/ kaṭhinoddhārārthamadāpane prasrabdhau sāmagryāḥ / // 2.2378 //
 
-### Section 2378
+/ cīvarabhājanārthañ ca / // 2.2379 //
 
-/ kaṭhinoddhārārthamadāpane prasrabdhau sāmagryāḥ /
+### Chapter 2380
 
-### Section 2379
-
-/ cīvarabhājanārthañ ca /
-
-### Section 2380
-
-/ nāsyā jighṛkṣāyāṃ kṛtatvam /
+/ nāsyā jighṛkṣāyāṃ kṛtatvam / // 2.2380 //
 
 // [iti] paravighātācaraṇagatam // 2,9,40 //
 
-### Section 2381
+/ varṣakam ananuparindya prakrāntau / // 2.2381 //
 
-/ varṣakam ananuparindya prakrāntau /
+/ upacāratyāge / // 2.2382 //
 
-### Section 2382
+/ na varṣakam u[t?]krameṇa dadyāt / // 2.2383 //
 
-/ upacāratyāge /
+### Chapter 2384
 
-### Section 2383
-
-/ na varṣakam u[t?]krameṇa dadyāt /
-
-### Section 2384
-
-/ [37b1] na gṛhavastvāpaṇavastu vā /
+/ na gṛhavastvāpaṇavastu vā / // 2.2384 //
 
 // [iti] varṣakāsphītikaraṇagatam // 2,9,41 //
 
-### Section 2385
+/ janapadacaryācaraṇe 'ntarvarṣam / // 2.2385 //
 
-/ janapadacaryācaraṇe 'ntarvarṣam /
+/ anāpattir antarāyapratyupasthāpane / // 2.2386 //
 
-### Section 2386
+/ varṣoṣitatvād acaraṇe 'syāḥ / // 2.2387 //
 
-/ anāpattir antarāyapratyupasthāpane /
+/ caraṇe sāśaṅke rāṣṭre / // 2.2388 //
 
-### Section 2387
+### Chapter 2389
 
-/ varṣoṣitatvād acaraṇe 'syāḥ /
-
-### Section 2388
-
-/ caraṇe sāśaṅke rāṣṭre /
-
-### Section 2389
-
-/ prativiruddhe ca /
+/ prativiruddhe ca / // 2.2389 //
 
 // [iti] pravaraṇāpracaraṇagatam // 2,9,42 //
 
-### Section 2390
+/ devakulādau tīrthyāśraye gatvā vādasya karaṇe / // 2.2390 //
 
-/ devakulādau tīrthyāśraye gatvā vādasya karaṇe /
+/ pṛcchāyāṃ praśnasyākṛtāvakāśasya / // 2.2391 //
 
-### Section 2391
+### Chapter 2392
 
-/ pṛcchāyāṃ praśnasyā[37b2]kṛtāvakāśasya /
-
-### Section 2392
-
-/ dattvāsanaṃ prati sammodya pṛṣṭāgamābhiyogam avakāśaṃ kārayet /
+/ dattvāsanaṃ prati sammodya pṛṣṭāgamābhiyogam avakāśaṃ kārayet / // 2.2392 //
 
 // [iti] saṃjalpagatam // 2,9,43 //
 
-### Section 2393
+/ bahiḥbhūmyekākinīgamane / // 2.2393 //
 
-/ bahiḥbhūmyekākinīgamane /
+/ choraṇāyām uccārasya harite tṛṇe / // 2.2394 //
 
-### Section 2394
+/ anāpattiḥ glānye sphuṭatve ca nīlatṛṇaiḥ sarvasya / // 2.2395 //
 
-/ choraṇāyām uccārasya harite tṛṇe /
+/ tiraś ca prākāramanavalokya / // 2.2396 //
 
-### Section 2395
+/ anāpattiḥ varaṇṭakapratikṣiptatāyāṃ prākārasya / // 2.2397 //
 
-/ anāpattiḥ glānye sphuṭatve ca nīlatṛṇaiḥ sarvasya /
+### Chapter 2398
 
-### Section 2396
+/ na śucau loṣṭhaṃ kṣipet / // 2.2398 //
 
-/ tiraś ca prākāramanavalokya /
+// [iti] uccārapratisaṃyuktam // 2,9,44 // // śuddhaprāyaścittikāni samāptāni //
 
-### Section 2397
+### 2399\. [R omits 1 line]
 
-/ anāpattiḥ varaṇṭakapratikṣiptatāyāṃ prākārasya /
+### \*\*(2,10)
 
-### Section 2398
+// payasaḥ parakulato vijñaptasyātmārtham abhyavahṛtau / / aglānayā / / vijñaptāpanayāduṣkṛtam / / taddhinavanītaḥ sarpis tailaṃ madhuthāni tamāṃ samatsyavallūrāṇāñ ca / / nāto nyalabdhāv nya vijñapane hrāsaḥ / / lūhasa ca / / tatgate cāsya labdhau / / duṣkṛtatvam asya / / sairgaḥ // // prātideśanīyāni /
 
-/ [37b3] na śucau loṣṭhaṃ kṣipet /
+/ na śroṇīni vastaṃ nivasīta / // 2.2399 //
 
-// [iti] uccārapratisaṃyuktam // 2,9,44 //
-// śuddhaprāyaścittikāni samāptāni //
+/ nāvabhutāntargṛhaṃ gacchet / // 2.2400 //
 
-#### [R omits 1 line]
+/ bhaikṣavāṃś ca / // 2.2401 //
 
-#### **(Vin_2,10)
+### Chapter 2402
 
-// payasaḥ parakulato vijñaptasyātmārtham abhyavahṛtau /  
-/ aglānayā /  
-/ vijñaptāpanayāduṣkṛtam /  
-/ taddhinavanītaḥ sarpis tailaṃ madhuthāni tamāṃ samatsyavallūrāṇāñ ca /  
-/ nāto nyalabdhāv nya vijñapane hrāsaḥ /  
-/ [37b4] lūhasa ca /  
-/ tatgate cāsya labdhau /  
-/ duṣkṛtatvam asya /  
-/ sairgaḥ //
-
-// prātideśanīyāni /
-
-/ na śroṇīni vastaṃ nivasīta /
-
-### Section 2400
-
-/ nāvabhutāntargṛhaṃ gacchet /
-
-### Section 2401
-
-/ bhaikṣavāṃś ca /
-
-### Section 2402
-
-/ śaikṣāḥ /
+/ śaikṣāḥ / // 2.2402 //
 
 // bhikṣuṇīvibhaṅgasūtrāṇi samāptāni // 2,11?
 
-#### **(Vin_2,11)
+### 2403\. \*\*(2,11)
 
-#### prakīrṇaśikṣāpadāni /
+### prakīrṇaśikṣāpadāni /
 
-#### **(Vin_2,11,1) śamathagatāḥ /
+### \*\*(2,11,1) śamathagatāḥ /
 
-/ duṣkṛtam āpattiyoge dhvastāprarūḍhayoḥ /
+/ duṣkṛtam āpattiyoge dhvastāprarūḍhayoḥ / // 2.2403 //
 
-### Section 2404
+/ anupasampatkapravrajitasya ca samānātikrame / // 2.2404 //
 
-/ anupasampatkapravrajitasya ca samānātikrame /
-
-### Section 2405
-
-/ [37b5] tatpakṣāṇāṃ mānasam /  
+/ tatpakṣāṇāṃ mānasam /  
 dhāraṇaṃ vipravāsañ ca sparśam agner nivārite /  
 bhojanaṃ vījāghātañ ca deśe ca harite śuceḥ //
 
@@ -12747,10666 +7382,5624 @@ ratnasparśainabhuktvā ca rajatasānnidhyanānnayoḥ //
 bhūmiprarohaghātābhyāmṛtsṛjyāntaṃ ca putragam /  
 prāvṛṣyekatravasanaṃ poṣadhaḥ sapravāraṇaḥ //
 
-ityādy asyāntabhāg liṅga [38a1] / /anāśāyatakāntārikāgatāṃ tālikām ālaṃbya
+ityādy asyāntabhāg liṅga / /anāśāyatakāntārikāgatāṃ tālikām ālaṃbya tatsthaṃ vā sūtrakam / // 2.2405 //
 
-tatsthaṃ vā sūtrakam /
+/ na sopānatkaścaṃkramyeta / // 2.2406 //
 
-### Section 2406
+/ prajñapanaṃ khalamānakasyādigdhyai pāṃsunā pādayoḥ / // 2.2407 //
 
-/ na sopānatkaścaṃkramyeta /
+/ tṛtīye 'hni prahāṇikaḥ pādau mrakṣayet / // 2.2408 //
 
-### Section 2407
+/ asakto 'svapnas tatrāpi / // 2.2409 //
 
-/ prajñapanaṃ khalamānakasyādigdhyai pāṃsunā pādayoḥ /
+/ āvṛtadvāre / // 2.2410 //
 
-### Section 2408
+/ pārśvam api dattvā / // 2.2411 //
 
-/ tṛtīye 'hni prahāṇikaḥ pādau mrakṣayet /
+/ sammayeran prahānpratijāgarakam / // 2.2412 //
 
-### Section 2409
+/ tadvṛttam utthāyaiva sekasanmārgasukumārī gomayākārṣīṃ prahāṇam / // 2.2413 //
 
-/ asakto 'svapnas tatrāpi /
+/ āsanaprajñapanam / // 2.2414 //
 
-### Section 2410
+/ aśucikuḍyo śocanam / // 2.2415 //
 
-/ āvṛtadvāre /
+/ sekādiśundhanamṛttikāpānīyasthāpanam / // 2.2416 //
 
-### Section 2411
+/ gaṇḍīdānañ cāgamāya / // 2.2417 //
 
-/ pārśvam api dattvā /
+/ kāraṇapṛṣṭham atra sthāpanam / // 2.2418 //
 
-### Section 2412
+/ saṃghasannipātārthaṃ tisro ghumāstāvantaḥ prahārāḥ / // 2.2419 //
 
-/ sammayeran prahānpratijāgarakam /
+/ karmadānārthañ ca dhum[ā]tvekā / // 2.2420 //
 
-### Section 2413
+/ tisraḥ parivṛttayor dvau prahāram ity aparam / // 2.2421 //
 
-/ tadvṛttam utthāyaiva sekasanmā[38a2]rgasukumārī gomayākārṣīṃ prahāṇam /
+/ mṛtasyāṃsadānāya muṇḍikā / // 2.2422 //
 
-### Section 2414
+/ ekaparivarttaḥ prahāraś cetyaparam / // 2.2423 //
 
-/ āsanaprajñapanam /
+/ khakkharakaḥ prahāṇikārtham / // 2.2424 //
 
-### Section 2415
+/ kaṭikety aparaḥ / // 2.2425 //
 
-/ aśucikuḍyo śocanam /
+/ yāvad āptamāpadi / // 2.2426 //
 
-### Section 2416
+/ bhuktyarthasannipātārtham ubhayoḥ kaṭikāgaṇḍyorddānam / // 2.2427 //
 
-/ sekādiśundhanamṛttikāpānīyasthāpanam /
+/ antaritayor vilambena / // 2.2428 //
 
-### Section 2417
+/ asaṃpattau gaṇḍīdānena saṃbodhanasya mahāsannipāte yamalaśaṃkhayor āpūrṇam / // 2.2429 //
 
-/ gaṇḍīdānañ cāgamāya /
+/ bheryāstāḍanam / // 2.2430 //
 
-### Section 2418
+/ na gaṇḍīṃ nābhyudgacchet / // 2.2431 //
 
-/ kāraṇapṛṣṭham atra sthāpanam /
+/ na na kṣipram / // 2.2432 //
 
-### Section 2419
+/ saṃbhāvini kāryasya kāle 'vaśiṣṭe yathāsukhaṃ karaṇaṃ dattatridaṇḍake / // 2.2433 //
 
-/ saṃghasannipātārthaṃ tisro ghumāstāvantaḥ prahārāḥ /
+/ parimaṇḍalasyāsya dānam / // 2.2434 //
 
-### Section 2420
+/ dakṣiṇadeśanakaraṇam / // 2.2435 //
 
-/ karmadānārthañ ca dhum[ā]tvekā /
+/ parimaṇḍalasya / // 2.2436 //
 
-### Section 2421
+/ pṛṣṭata[ḥ] parijāgaritu gamanam / // 2.2437 //
 
-/ tisraḥ parivṛttayor dvau prahāram ity aparam /
+/ āgamanam agrataḥ / // 2.2438 //
 
-### Section 2422
+### Chapter 2439
 
-/ mṛtasyāṃsadānā[38a3]ya muṇḍikā /
-
-### Section 2423
-
-/ ekaparivarttaḥ prahāraś cetyaparam /
-
-### Section 2424
-
-/ khakkharakaḥ prahāṇikārtham /
-
-### Section 2425
-
-/ kaṭikety aparaḥ /
-
-### Section 2426
-
-/ yāvad āptamāpadi /
-
-### Section 2427
-
-/ bhuktyarthasannipātārtham ubhayoḥ kaṭikāgaṇḍyorddānam /
-
-### Section 2428
-
-/ antaritayor vilambena /
-
-### Section 2429
-
-/ asaṃpattau gaṇḍīdānena saṃbodhanasya mahāsannipāte yamalaśaṃkhayor āpūrṇam /
-
-### Section 2430
-
-/ bheryāstāḍanam /
-
-### Section 2431
-
-/ na gaṇḍīṃ nābhyudga[38a4]cchet /
-
-### Section 2432
-
-/ na na kṣipram /
-
-### Section 2433
-
-/ saṃbhāvini kāryasya kāle 'vaśiṣṭe yathāsukhaṃ karaṇaṃ dattatridaṇḍake /
-
-### Section 2434
-
-/ parimaṇḍalasyāsya dānam /
-
-### Section 2435
-
-/ dakṣiṇadeśanakaraṇam /
-
-### Section 2436
-
-/ parimaṇḍalasya /
-
-### Section 2437
-
-/ pṛṣṭata[ḥ] parijāgaritu gamanam /
-
-### Section 2438
-
-/ āgamanam agrataḥ /
-
-### Section 2439
-
-/ tadrūpaś cet pratyayaḥ kṛtakopanāpāvaraṇīvyapadeśaḥ /
+/ tadrūpaś cet pratyayaḥ kṛtakopanāpāvaraṇīvyapadeśaḥ / // 2.2439 //
 
 // [iti] poṣadhavastuni śamathapoṣadhagatam // 1 //
 
-#### **(Vin_2,11,2) sthānagatāḥ /
+### 2440\. \*\*(2,11,2) sthānagatāḥ /
 
-/ [38a5] sammanyeran poṣadhāmukham /
+/ sammanyeran poṣadhāmukham / // 2.2440 //
 
-### Section 2441
+/ sarvajātakṛtaniṣṭhitaṃ vastu / // 2.2441 //
 
-/ sarvajātakṛtaniṣṭhitaṃ vastu /
+/ sa bahir vyāmopavicāram / // 2.2442 //
 
-### Section 2442
+/ abhirucitasaṃghasya / // 2.2443 //
 
-/ sa bahir vyāmopavicāram /
+/ karmāntarāṇām api tatsthānam / // 2.2444 //
 
-### Section 2443
+/ badhnīyuḥ sīmānamārddhatṛtīyayojanaparyantāt / // 2.2445 //
 
-/ abhirucitasaṃghasya /
+/ śailakuḍyastambhavṛkṣaprākāraprāgbhārātimārgodapānādau pratidiśaṃ saṃlakṣya tatjñaiḥ bhikṣubhiḥ parikīrttite sannidhau saṃghasya sthāvare cihne karmaṇaḥ karaṇam / // 2.2446 //
 
-### Section 2444
+/ kṛtāyāṃ saṃvṛtāv atra vipravāsaścīvaraḥ / // 2.2447 //
 
-/ karmāntarāṇām api tatsthānam /
+/ kuryur enām / // 2.2448 //
 
-### Section 2445
+/ sattvoddeśakaṃ karaṇaṃ maṇḍalakasaṃmateḥ / // 2.2449 //
 
-/ badhnīyuḥ sīmānamārddhatṛtīyayojanaparyantāt /
+/ nāprasrabdhe pūrve bandhāntarasya rūḍhiḥ / // 2.2450 //
 
-### Section 2446
+/ muñceyuḥ sīmānam / // 2.2451 //
 
-/ śailakuḍyastambhavṛkṣaprākāraprāgbhārātimārgodapānādau pratidiśaṃ saṃlakṣya tatjñaiḥ bhikṣubhiḥ parikīrttite sannidhau saṃghasya sthāvare cihne karmaṇaḥ [38a6] karaṇam /
+/ yujyate dvayoḥ sīmnor ekena vacasā bandho mokṣo vā / // 2.2452 //
 
-### Section 2447
+/ kuḍyaṃ karmaṇyabaddhasīmnyāvāse sīmā / // 2.2453 //
 
-/ kṛtāyāṃ saṃvṛtāv atra vipravāsaścīvaraḥ /
+/ yatra vāśivavahanī paribhraṣṭodakapātaḥ / // 2.2454 //
 
-### Section 2448
+/ upavicārānto grāme / // 2.2455 //
 
-/ kuryur enām /
+### Chapter 2456
 
-### Section 2449
-
-/ sattvoddeśakaṃ karaṇaṃ maṇḍalakasaṃmateḥ /
-
-### Section 2450
-
-/ nāprasrabdhe pūrve bandhāntarasya rūḍhiḥ /
-
-### Section 2451
-
-/ muñceyuḥ sīmānam /
-
-### Section 2452
-
-/ yujyate dvayoḥ sīmnor ekena vacasā bandho mokṣo vā /
-
-### Section 2453
-
-/ kuḍyaṃ karmaṇyabaddhasīmnyāvāse sīmā /
-
-### Section 2454
-
-/ yatra vāśivavahanī paribhraṣṭodakapātaḥ /
-
-### Section 2455
-
-/ upa[38b1]vicārānto grāme /
-
-### Section 2456
-
-/ krośāntaḥ pratidiśamaraṇye /
+/ krośāntaḥ pratidiśamaraṇye / // 2.2456 //
 
 // [iti] poṣadhavastuni sthānagatam // 2 //
 
-#### **(Vin_2,11,3) sāmagrīgatāḥ /
+### 2457\. \*\*(2,11,3) sāmagrīgatāḥ /
 
-/ sampadyate chandadānatas tena sāmagryam /
+/ sampadyate chandadānatas tena sāmagryam / // 2.2457 //
 
-### Section 2458
+/ na sīmābandhe / // 2.2458 //
 
-/ na sīmābandhe /
+/ kalpikaṃ śikṣādattakāt tadgrahaṇam upasthāpitatadbhikṣusaṃjñasya / // 2.2459 //
 
-### Section 2459
+/ na dānam / // 2.2460 //
 
-/ kalpikaṃ śikṣādattakāt tadgrahaṇam upasthāpitatadbhikṣusaṃjñasya /
+/ bhavati saṃvṛtair unmattakenāpy agratvam / // 2.2461 //
 
-### Section 2460
+/ pariśuddhidānena caikyaṃ poṣadhe / // 2.2462 //
 
-/ na dānam /
+/ pravāraṇāyāñ ca / // 2.2463 //
 
-### Section 2461
+/ taddānena kurvataivam ete / // 2.2464 //
 
-/ bhavati saṃvṛtair unmattakenāpy agratvam /
+/ pratīccheyur evaṃvidhim / // 2.2465 //
 
-### Section 2462
+/ na gaṇaśacchandādisaṃgatyā karmakaraṇam anyāyyam / // 2.2466 //
 
-/ pariśuddhidānena caikyaṃ poṣadhe /
+/ na tulyaprakramāṇāṃ vacanīyānām aviyutyavacanam / // 2.2467 //
 
-### Section 2463
+/ naikenānekaiḥ tadānayanam / // 2.2468 //
 
-/ pravāraṇāyāñ ca /
+/ ākhyānaśakter atra paricchedaḥ / // 2.2469 //
 
-### Section 2464
+/ yathākathaṃcid etad dānānām aśaktau saṃpādanam / // 2.2470 //
 
-/ taddānena [38b2] kurvataivam ete /
+/ api kāyena / // 2.2471 //
 
-### Section 2465
+/ kathaṃcid apy aśaktau saṃghasya vā tatra gamanaṃ tasya vā mañcenānayanam / // 2.2472 //
 
-/ pratīccheyur evaṃvidhim /
+/ naitān gṛhītvā dhāvet / // 2.2473 //
 
-### Section 2466
+/ na javeta / // 2.2474 //
 
-/ na gaṇaśacchandādisaṃgatyā karmakaraṇam anyāyyam /
+/ na plaveta / // 2.2475 //
 
-### Section 2467
+/ na vāṭṭāṃ laṃghayeta / // 2.2476 //
 
-/ na tulyaprakramāṇāṃ vacanīyānām aviyutyavacanam /
+/ na pariṣaṇḍām / // 2.2477 //
 
-### Section 2468
+/ na khe tiṣṭhet / // 2.2478 //
 
-/ naikenānekaiḥ tadānayanam /
+/ na bahiḥ / // 2.2479 //
 
-### Section 2469
+/ nāntarityānyan niḥśrayaṇīpadakam ākrāmet / // 2.2480 //
 
-/ ākhyānaśakter atra paricchedaḥ /
+/ na sopānakaḍevaram / // 2.2481 //
 
-### Section 2470
+/ na kaṣṭhamātram udakam avagāheta / // 2.2482 //
 
-/ yathākathaṃcid etad dānānām aśaktau saṃpādanam /
+/ na svapnan samāpattiṃ kurvīta / // 2.2483 //
 
-### Section 2471
+/ vaitarikatvenāsyanayoḥ garhatvaṃ bhikṣor ārocayet / // 2.2484 //
 
-/ api kāyena /
+/ saṃghasyety aparam / // 2.2485 //
 
-### Section 2472
+/ samanvāharata bhadantā ity upakramaḥ / // 2.2486 //
 
-/ kathaṃcid apy aśaktau saṃghasya vā tatra gamanaṃ [38b3] tasya vā mañcenānayanam /
+/ asaṃprāptasya saṃghamadhyaṃ kālakriyāmāgārikāditvapratijñātvenānītatvam / // 2.2487 //
 
-### Section 2473
+/ ānītatvaṃ saṃprāptasya / // 2.2488 //
 
-/ naitān gṛhītvā dhāvet /
+/ pareṇa pañcadaśyāṃ gṛhītatve bhikṣor muñcainaṃ bhikṣuṃ sabrahmacāryeṣasmākam iti brūyuḥ / // 2.2489 //
 
-### Section 2474
+/ amuktāvasty asmākam anena sārddhaṃ kiñcid eva karaṇīyam iti sādyaṃ / // 2.2490 //
 
-/ na javeta /
+/ tathāpi maṇḍalake kurvīran / // 2.2491 //
 
-### Section 2475
+/ norddham asya mokṣāya na vyāyaccheyuḥ / // 2.2492 //
 
-/ na plaveta /
+/ bhavaty utprekṣitena vyagratvam / // 2.2493 //
 
-### Section 2476
+/ pṛthagbhāvarucim abhinirūpya karmaṇaḥ kṛtau sthūlātyayaḥ / // 2.2494 //
 
-/ na vāṭṭāṃ laṃghayeta /
+/ na vicikitsitaṃ niścitaṃ vā kalpamānatve 'nutthiter doṣasya kartṛ / // 2.2495 //
 
-### Section 2477
+/ kartṛśuddheḥ paryṣitaṃ bhāvato na kalpataḥ / // 2.2496 //
 
-/ na pariṣaṇḍām /
+### Chapter 2497
 
-### Section 2478
+/ mārgaṇaśabdanoccasthadigavalokane cetat / // 2.2497 //
 
-/ na khe tiṣṭhet /
+// [iti] poṣadhavastuni sāmagrīgatam // 3 //
 
-### Section 2479
+### 2498\. \*\*(2,11,4) paribhāṣāḥ /
 
-/ na bahiḥ /
+/ poṣadhaṃ kurvīran pañcadaśyām anvarddhamāsaṃ prātimokṣasūtroddeśena / // 2.2498 //
 
-### Section 2480
+/ na pravāraṇe 'syāsaṃpannatvam / // 2.2499 //
 
-/ nāntarityānyan niḥśrayaṇīpadakam ākrāmet /
+/ jñapanavyavasthodgrahaṇapūrvakaṃ taduddeśaḥ / // 2.2500 //
 
-### Section 2481
+/ bhāṣaṇenaiva nidānoddeśasyoccāraṇena saṃpādanīyatvaṃ jñapteś ca / // 2.2501 //
 
-/ na sopānakaḍevaram /
+/ śrutaśrāvaṇenāpi śiṣṭasya / // 2.2502 //
 
-### Section 2482
+/ ārabdhasya samāpanaṃ vargasya / // 2.2503 //
 
-/ na kaṣṭhamātram udakam avagāheta /
+/ kṛtsnasya turyaspṛṣṭau / // 2.2504 //
 
-### Section 2483
+/ pratyayācñābhāṇḍopabhugdrava / // 2.2505 //
 
-/ na svapnan samāpattiṃ kurvīta /
+/ kāmopaghātasaṃvāsānādarāsodhavastukam / // 2.2506 //
 
-### Section 2484
+/ tulyatvaṃ śikṣādattakasya / // 2.2507 //
 
-/ vaitarikatvenāsyanayoḥ garhatvaṃ [38b4] bhikṣor ārocayet /
+/ anupasaṃpannavattvañ ca / // 2.2508 //
 
-### Section 2485
+/ na tatra / // 2.2509 //
 
-/ saṃghasyety aparam /
+/ śikṣāmāṇāyāñ ca / // 2.2510 //
 
-### Section 2486
+/ gantyantarākārabhajane labdhau bhikṣusaṃjñānasya / // 2.2511 //
 
-/ samanvāharata bhadantā ity upakramaḥ /
+/ alabdho nyūnatvaṃ / // 2.2512 //
 
-### Section 2487
+/ pūrvaprayuktaś ca / // 2.2513 //
 
-/ asaṃprāptasya saṃghamadhyaṃ kālakriyāmāgārikāditvapratijñātvenānītatvam /
+/ tatvaṃ parasya / // 2.2514 //
 
-### Section 2488
+/ dravyasya ca pratikṣiptāt\* / // 2.2515 //
 
-/ ānītatvaṃ saṃprāptasya /
+/ tulyasyāpi / // 2.2516 //
 
-### Section 2489
+/ vyañjanasya pakṣetratvaṃ / // 2.2517 //
 
-/ pareṇa pañcadaśyāṃ gṛhītatve bhikṣor muñcainaṃ bhikṣuṃ sabrahmacāryeṣasmākam iti brūyuḥ /
+/ yat prayogatvaṃ nyūnārthāt\* / // 2.2518 //
 
-### Section 2490
+/ tatvaṃ kṛtasya / // 2.2519 //
 
-/ amuktāvasty asmākam anena sārddhaṃ kiñcid eva karaṇīya[38b5]m iti sādyaṃ /
+/ svatvaṃ nyūnasya / // 2.2520 //
 
-### Section 2491
+/ nyūne ṅśatvaṃ daśāhe / // 2.2521 //
 
-/ tathāpi maṇḍalake kurvīran /
+/ dhvanso kṣetratve / // 2.2522 //
 
-### Section 2492
+/ naitan na pratichādadoṣasya / // 2.2523 //
 
-/ norddham asya mokṣāya na vyāyaccheyuḥ /
+/ naisphalyaṃ caritasya mānāsyasya / // 2.2524 //
 
-### Section 2493
+/ parivṛttir atra kalpānām\* / // 2.2525 //
 
-/ bhavaty utprekṣitena vyagratvam /
+/ tadātanasyātmanaḥ kartṛtvam\* / // 2.2526 //
 
-### Section 2494
+/ nāśvagatitvam anyajasya / // 2.2527 //
 
-/ pṛthagbhāvarucim abhinirūpya karmaṇaḥ kṛtau sthūlātyayaḥ /
+/ gatyantarākābhajane ca ghāte / // 2.2528 //
 
-### Section 2495
+/ nāvasthāntarāpratipattāv anyatvam\* / // 2.2529 //
 
-/ na vicikitsitaṃ niścitaṃ vā kalpamānatve 'nutthiter doṣasya kartṛ /
+/ cheto taddoṣabhāgamanaṃ / // 2.2530 //
 
-### Section 2496
+/ utsargaś ca / // 2.2531 //
 
-/ kartṛśuddheḥ paryṣitaṃ bhāvato na kalpataḥ /
+/ anekatvā ekatra vasuni prajñapteḥ / yāvad eva taddoṣaḥ / // 2.2532 //
 
-### Section 2497
+/ tacchedas tadgatam\* / // 2.2533 //
 
-/ mārgaṇaśabdanoccasthadigavalokane cetat /
+/ sarvatra muktāvanantyatve saṃghāvaśeṣaḥ / // 2.2534 //
 
-// [iti] poṣadha[38b6]vastuni sāmagrīgatam // 3 //
+/ nānekakṛyāphalenāpattivyavadhānam\* / // 2.2535 //
 
-#### **(Vin_2,11,4) paribhāṣāḥ /
+/ ardhatvaṃkāre dukṛtasya / // 2.2536 //
 
-/ poṣadhaṃ kurvīran pañcadaśyām anvarddhamāsaṃ prātimokṣasūtroddeśena /
+/ nyūnāṃśatvaṃ nyūneṣv avadyeṣu / // 2.2537 //
 
-### Section 2499
+/ sarvatra vicikitsataḥ pravṛttau satvānam\* / // 2.2538 //
 
-/ na pravāraṇe 'syāsaṃpannatvam /
+/ saṃjñānaṃ prayoge ṅgam\* / // 2.2539 //
 
-### Section 2500
+/ na tvaṃ sandhāne / // 2.2540 //
 
-/ jñapanavyavasthodgrahaṇapūrvakaṃ taduddeśaḥ /
+/ nābrahmacaryaśukravisṛṣṭyoḥ / // 2.2541 //
 
-### Section 2501
+/ śrotuś cāsatye / // 2.2542 //
 
-/ bhāṣaṇenaiva nidānoddeśasyoccāraṇena saṃpādanīyatvaṃ jñapteś ca /
+/ yogyatvaṃ sarvāṅgeṣu grahaṇagamane sevāyāṃ pratibalatvaṃ / // 2.2543 //
 
-### Section 2502
+/ ūnatvaṃ paratrānyasya / // 2.2544 //
 
-/ śrutaśrāvaṇenāpi śiṣṭasya /
+/ tato py anekavaikalye / // 2.2545 //
 
-### Section 2503
+/ manuṣye ca tiraśca / // 2.2546 //
 
-/ ārabdhasya samāpanaṃ vargasya /
+/ anṛddhi dharmakatvam asparśane ṅge / // 2.2547 //
 
-### Section 2504
+/ adhikṛtaṃ spṛśyama / // 2.2548 //
 
-/ kṛtsnasya turyaspṛṣṭau /
+/ pratode ca / // 2.2549 //
 
-### Section 2505
+/ anyavatvaṃ nakhadantanirmāṃsāsthiromṇām\* / // 2.2550 //
 
-/ pratya[39a1]yācñābhāṇḍopabhugdrava /
+/ manuṣagater vyavahāryatvaṃ na naṣṭaprakṛteḥ / // 2.2551 //
 
-### Section 2506
+/ tadvattvaṃ paṇḍakobhayavyañjanayoḥ / // 2.2552 //
 
-/ kāmopaghātasaṃvāsānādarāsodhavastukam /
+/ vyavahāravat sansargaḥ / // 2.2553 //
 
-### Section 2507
+/ ardhatvam vāhyake pravrājite gṛhītvasyārūḍhidhvastayoś ca / // 2.2554 //
 
-/ tulyatvaṃ śikṣādattakasya /
+/ sopasaṃpatkam adhvastaṃ bhikṣubhikṣuṇītvaṃ / // 2.2555 //
 
-### Section 2508
+/ svapakṣopasaṃpat\*vyañjano [yo]gam ābhyā[ṃ] / // 2.2556 //
 
-/ anupasaṃpannavattvañ ca /
+/ liṅgatvam etatgate gṛhiṇa ūnam\* / // 2.2557 //
 
-### Section 2509
+/ kalpikatvaṃ pravrajitadravyeṣu pramāṇikāditvañ ca / // 2.2558 //
 
-/ na tatra /
+/ svārthatvaṃ matanmukhye / // 2.2559 //
 
-### Section 2510
+/ bodho rthasya vijñaptau / // 2.2560 //
 
-/ śikṣāmāṇāyāñ ca /
+/ taṃ kṛtve vasthito vadhasvārthahārayoḥ / // 2.2561 //
 
-### Section 2511
+/ naitat samādātari / // 2.2562 //
 
-/ gantyantarākārabhajane labdhau bhikṣusaṃjñānasya /
+/ pātram asya / // 2.2563 //
 
-### Section 2512
+/ vāk ca / // 2.2564 //
 
-/ alabdho nyūnatvaṃ /
+/ svā / // 2.2565 //
 
-### Section 2513
+/ ātmopasaṃhitā / // 2.2566 //
 
-/ pūrvaprayuktaś ca /
+### Chapter 2567
 
-### Section 2514
-
-/ tatvaṃ parasya /
-
-### Section 2515
-
-/ dravyasya ca pratikṣiptāt* /
-
-### Section 2516
-
-/ tulyasyāpi /
-
-### Section 2517
-
-/ [39a2] vyañjanasya pakṣetratvaṃ /
-
-### Section 2518
-
-/ yat prayogatvaṃ nyūnārthāt* /
-
-### Section 2519
-
-/ tatvaṃ kṛtasya /
-
-### Section 2520
-
-/ svatvaṃ nyūnasya /
-
-### Section 2521
-
-/ nyūne ṅśatvaṃ daśāhe /
-
-### Section 2522
-
-/ dhvanso kṣetratve /
-
-### Section 2523
-
-/ naitan na pratichādadoṣasya /
-
-### Section 2524
-
-/ naisphalyaṃ caritasya mānāsyasya /
-
-### Section 2525
-
-/ parivṛttir atra kalpānām* /
-
-### Section 2526
-
-/ tadātanasyātmanaḥ kartṛtvam* /
-
-### Section 2527
-
-/ nāśvagatitvam anyajasya /
-
-### Section 2528
-
-/ gatyantarākābhajane ca ghāte /
-
-### Section 2529
-
-/ nāvasthā[39a3]ntarāpratipattāv anyatvam* /
-
-### Section 2530
-
-/ cheto taddoṣabhāgamanaṃ /
-
-### Section 2531
-
-/ utsargaś ca /
-
-### Section 2532
-
-/ anekatvā ekatra vasuni prajñapteḥ / yāvad eva taddoṣaḥ /
-
-### Section 2533
-
-/ tacchedas tadgatam* /
-
-### Section 2534
-
-/ sarvatra muktāvanantyatve saṃghāvaśeṣaḥ /
-
-### Section 2535
-
-/ nānekakṛyāphalenāpattivyavadhānam* /
-
-### Section 2536
-
-/ ardhatvaṃkāre dukṛtasya /
-
-### Section 2537
-
-/ nyūnāṃśatvaṃ nyūneṣv avadyeṣu /
-
-### Section 2538
-
-/ sarvatra vicikitsataḥ [39a4] pravṛttau satvānam* /
-
-### Section 2539
-
-/ saṃjñānaṃ prayoge ṅgam* /
-
-### Section 2540
-
-/ na tvaṃ sandhāne /
-
-### Section 2541
-
-/ nābrahmacaryaśukravisṛṣṭyoḥ /
-
-### Section 2542
-
-/ śrotuś cāsatye /
-
-### Section 2543
-
-/ yogyatvaṃ sarvāṅgeṣu grahaṇagamane sevāyāṃ pratibalatvaṃ /
-
-### Section 2544
-
-/ ūnatvaṃ paratrānyasya /
-
-### Section 2545
-
-/ tato py anekavaikalye /
-
-### Section 2546
-
-/ manuṣye ca tiraśca /
-
-### Section 2547
-
-/ anṛddhi dharmakatvam asparśane ṅge /
-
-### Section 2548
-
-/ adhikṛtaṃ spṛśyama /
-
-### Section 2549
-
-/ prato[39a5]de ca /
-
-### Section 2550
-
-/ anyavatvaṃ nakhadantanirmāṃsāsthiromṇām* /
-
-### Section 2551
-
-/ manuṣagater vyavahāryatvaṃ na naṣṭaprakṛteḥ /
-
-### Section 2552
-
-/ tadvattvaṃ paṇḍakobhayavyañjanayoḥ /
-
-### Section 2553
-
-/ vyavahāravat sansargaḥ /
-
-### Section 2554
-
-/ ardhatvam vāhyake pravrājite gṛhītvasyārūḍhidhvastayoś ca /
-
-### Section 2555
-
-/ sopasaṃpatkam adhvastaṃ bhikṣubhikṣuṇītvaṃ /
-
-### Section 2556
-
-/ svapakṣopasaṃpat*vyañjano [yo]gam ābhyā[ṃ] /
-
-### Section 2557
-
-/ liṅgatvam etatgate gṛhiṇa ū[39b1]nam* /
-
-### Section 2558
-
-/ kalpikatvaṃ pravrajitadravyeṣu pramāṇikāditvañ ca /
-
-### Section 2559
-
-/ svārthatvaṃ matanmukhye /
-
-### Section 2560
-
-/ bodho rthasya vijñaptau /
-
-### Section 2561
-
-/ taṃ kṛtve vasthito vadhasvārthahārayoḥ /
-
-### Section 2562
-
-/ naitat samādātari /
-
-### Section 2563
-
-/ pātram asya /
-
-### Section 2564
-
-/ vāk ca /
-
-### Section 2565
-
-/ svā /
-
-### Section 2566
-
-/ ātmopasaṃhitā /
-
-### Section 2567
-
-/ svādhiṣṭhitatvaṃ kāraṇe /
+/ svādhiṣṭhitatvaṃ kāraṇe / // 2.2567 //
 
 / vibhaṅgagataprāyāḥ paribhāṣāḥ samāptāḥ // 4 // 11?
 
-#### **(Vin_2,11,5) poṣadhavidhiḥ /
+### 2568\. \*\*(2,11,5) poṣadhavidhiḥ /
 
-/ na go[39b2]caraprasṛtayogaṃ vācayeta /
+/ na gocaraprasṛtayogaṃ vācayeta / // 2.2568 //
 
-### Section 2569
+/ nābhyāgame / // 2.2569 //
 
-/ nābhyāgame /
+/ yuktaṃ vikṣiptṛkrūrotgaṇḍakānāṃ pariharaṇaṃ / // 2.2570 //
 
-### Section 2570
+/ māpayeyuḥ prahāṇaśālām\* / // 2.2571 //
 
-/ yuktaṃ vikṣiptṛkrūrotgaṇḍakānāṃ pariharaṇaṃ /
+/ svaruṅgamadhyaṃ layanadvayam\* / // 2.2572 //
 
-### Section 2571
+/ pañcake ṣaṭke vā / // 2.2573 //
 
-/ māpayeyuḥ prahāṇaśālām* /
+/ dvārakapāṭaśabdākaraṇākarṣaṇopāyāṃś ca / // 2.2574 //
 
-### Section 2572
+/ vātāyanañ ca vi tṛtīye ūrdham bahissamvṛtam antarviśālaṃ sādhu / // 2.2575 //
 
-/ svaruṅgamadhyaṃ layanadvayam* /
+/ jālikākavāṭikāsucīr ghaṭikācakrikājapādakadaṇḍāś ca / // 2.2576 //
 
-### Section 2573
+/ karaṇam maṇḍapasyoparyamāne purāntarasyā vā / // 2.2577 //
 
-/ pañcake ṣaṭke vā /
+/ sopānasyādhirohāya / // 2.2578 //
 
-### Section 2574
+/ parikṣepo prapātārthaṃ vedikayā / // 2.2579 //
 
-/ dvārakapāṭaśabdākaraṇākarṣaṇopāyāṃś ca /
+/ kīlanaṃ lohakaṇṭakair akampanārtham asyāḥ / // 2.2580 //
 
-### Section 2575
+/ bahirvā ca prahāṇamaṇḍapasya layanapaṅkter vā / // 2.2581 //
 
-/ vātāyanañ ca vi tṛtīye ūrdham bahissamvṛtam antarviśālaṃ sādhu /
+/ na dvārasammukhaṃ dvāraṃ kuryāt\* / // 2.2582 //
 
-### Section 2576
+/ karaṇaṃ dvārakoṣṭhakasya / // 2.2583 //
 
-/ jālikākavāṭikāsucīr ghaṭikā[39b3]cakrikājapādakadaṇḍāś ca /
+/ kuryur guhām api / // 2.2584 //
 
-### Section 2577
+/ mṛṇmayānyāsanārthe saṃhatāni / // 2.2585 //
 
-/ karaṇam maṇḍapasyoparyamāne purāntarasyā vā /
+/ pīṭhikāñ ca / // 2.2586 //
 
-### Section 2578
+/ caturhastā sau samantaparikṣepeṇa sādhvī / // 2.2587 //
 
-/ sopānasyādhirohāya /
+/ pāṃcavidhyāṃ vāne / // 2.2588 //
 
-### Section 2579
+/ mauñjaṃ sāṇaṃ vālvajaṃ paṭṭikā vetravaibhaṅgukam iti / // 2.2589 //
 
-/ parikṣepo prapātārthaṃ vedikayā /
+/ prajñapayeyur atra tūlikām\* / // 2.2590 //
 
-### Section 2580
+/ gṛṣṭiparito syām adhikatvaṃ sādhu / // 2.2591 //
 
-/ kīlanaṃ lohakaṇṭakair akampanārtham asyāḥ /
+/ arkakāśerakabūkaśalmalīnāṃ tūlaṃ pūraṇaṃ / // 2.2592 //
 
-### Section 2581
+/ ūrṇā śaṇaḥ karpyāso natukāni patravaibhaṅgukañ ca / // 2.2593 //
 
-/ bahirvā ca prahāṇamaṇḍapasya layanapaṅkter vā /
+/ kākapadakānām antaro ntare yathārtham avasthāpanāya dānam / // 2.2594 //
 
-### Section 2582
+/ middhvāgame ghaṭikādhāraṇaṃ / // 2.2595 //
 
-/ na dvārasammukhaṃ dvāraṃ kuryāt* /
+/ sūtrakeṇa karṇopanibadhya / // 2.2596 //
 
-### Section 2583
+/ yaṣṭeḥ sāraṇaṃ / // 2.2597 //
 
-/ karaṇaṃ dvārakoṣṭhakasya /
+/ sanaiḥ aduḥkhanārthamāḍhakaṃ chitter veṣṭitāyāś ca natukaiḥ / // 2.2598 //
 
-### Section 2584
+/ kaṇḍusakakṣepaḥ sūtrakena vadhvasya punarāntyaiḥ / // 2.2599 //
 
-/ kuryur guhām api /
+/ pradīpasyāgrataḥ sthāpanam / // 2.2600 //
 
-### Section 2585
+/ pādasyāvatāraṇaṃ / // 2.2601 //
 
-/ mṛṇma[39b4]yānyāsanārthe saṃhatāni /
+/ aparasyāpi / // 2.2602 //
 
-### Section 2586
+/ caṅkramaṇaṃ / // 2.2603 //
 
-/ pīṭhikāñ ca /
+/ vekṣaṇam atrārdhamāsavṛttasya / // 2.2604 //
 
-### Section 2587
+/ sanipatsyattāyāṃ / // 2.2605 //
 
-/ caturhastā sau samantaparikṣepeṇa sādhvī /
+/ pratikṛtya cetitan sarvatra sanniṣīdet\* / // 2.2606 //
 
-### Section 2588
+/ sanniṣaṇṇatāyāṃ smṛtivimatyor anantar[e] dhiṣṭheta / // 2.2607 //
 
-/ pāṃcavidhyāṃ vāne /
+/ cittena karmakārakaḥ / // 2.2608 //
 
-### Section 2589
+/ svaṃ cedekamatadvantaṃ pañcadaśāṃ manyeta [prema]sapremakaprāguṇye prayatet\* / // 2.2609 //
 
-/ mauñjaṃ sāṇaṃ vālvajaṃ paṭṭikā vetravaibhaṅgukam iti /
+/ ya āyusman idaṃ cedañ ca karoti kiṃ\* tasya bhavati sāpattiko natvāyusmatedaṃ cedaṃ ca kṛtaṃ kṛtam evaṃ saty āyusmān\* sāpattiko nāham āyusmann eko pi tu sarvasaṃgho nenārthenāṅgatāvattvam āyusmān svām āpattiṃ\* yathādharmaṃ pratikuru kin te kariṣyati sarvasaṃgha iti prakrameṇa darśanapathe śiṣṭānām icchāyāṃ deśayet\* / // 2.2610 //
 
-### Section 2590
+/ nākāmamatrainaṃ codayet\* / // 2.2611 //
 
-/ prajñapayeyur atra tūlikām* /
+/ sarve cet\* pañcadaśyām āpattim\* pratīyur vimatim vā svapratikriyārtham āvāsāntare kañcit prasthāpayeyuḥ pratigṛhītṛsaṃvatyartham / // 2.2612 //
 
-### Section 2591
+/ asaṃpattāv adhiṣṭhānaṃ pratijñapanaṃ kāmayeran\* / // 2.2613 //
 
-/ gṛṣṭiparito syām adhikatvaṃ sādhu /
+/ catuṣkato rvāgbhāve vihārakaraṇīyaṃ sthitam eva / // 2.2614 //
 
-### Section 2592
+/ ahāpanam āsanaprajñapteḥ / // 2.2615 //
 
-/ arkakāśerakabūkaśalmalīnāṃ tūlaṃ pūraṇaṃ /
+/ seka-saṃmārgasukumārīgomayakārṣāpradānasiṃ\*hāsanāsanaprajñapanapradīpadharmaśravaṇadāneṣu kriteṣūccatarake pradeśe sthitvā caturdiśaṃ vyavalokanam / // 2.2616 //
 
-### Section 2593
+/ darśana bhikṣuṇām aṅga tāvad āyusmantas tvaritatvaritam āgacchatām āryasaṃghasya poṣadhaḥ pravaraṇā vā pāñcadaśika iti vacanaṃ / // 2.2617 //
 
-/ ūrṇā śaṇaḥ karpyāso natukāni patravaibhaṅgukañ ca /
+/ aparipūro catuṣkasyādhiṣṭhānaṃ / // 2.2618 //
 
-### Section 2594
+/ velāṃ yāvad āgamayya / // 2.2619 //
 
-/ kākapadakānā[39b5]m antaro ntare yathārtham avasthāpanāya dānam /
+/ niṣadya kevalasya / // 2.2620 //
 
-### Section 2595
+/ sānyatve śiṣṭe sannidhau / // 2.2621 //
 
-/ middhvāgame ghaṭikādhāraṇaṃ /
+/ sanniṣadya trayāṇāṃ / // 2.2622 //
 
-### Section 2596
+/ tadvat pravaraṇaṃ caturṇām / // 2.2623 //
 
-/ sūtrakeṇa karṇopanibadhya /
+/ nāsatprātimokṣasūtroddeśake tadāsthāne jñātvā poṣadham āgamayet\* / // 2.2624 //
 
-### Section 2597
+/ na yatrāsyātikramas tatropagacchet\* / // 2.2625 //
 
-/ yaṣṭeḥ sāraṇaṃ /
+/ nopagatim anurakṣet\* / // 2.2626 //
 
-### Section 2598
+/ prāk parātaḥ / // 2.2627 //
 
-/ sanaiḥ aduḥkhanārthamāḍhakaṃ chitter veṣṭitāyāś ca natukaiḥ /
+/ tañ cordham māsadvayāt\* / // 2.2628 //
 
-### Section 2599
+/ vastukarmalābhopasthāyakaparihāreṇoddeśakaṃ parīccheyuḥ āgacchantaṃ sūtradharaṃ pratyudgaccheyuḥ chatradhvajapatākābhiḥ / // 2.2629 //
 
-/ kaṇḍusakakṣepaḥ sūtrakena vadhvasya punarāntyaiḥ /
+/ vinaysasya mātṛkāyāś ca / // 2.2630 //
 
-### Section 2600
+/ ardhatṛtīyāni yojanāni / // 2.2631 //
 
-/ pradīpasyāgrataḥ sthāpanam /
+/ aśaktau krośapañcakam / // 2.2632 //
 
-### Section 2601
+/ trikam ardhayojanaṃ krośam ardhakrośaṃ pariṣaṇḍām vā / // 2.2633 //
 
-/ pādasyāvatāraṇaṃ /
+/ <\<vāksākhilya>>kena pratyutgamya pātracīvaraṃ pratigṛhṇīyuḥ / // 2.2634 //
 
-### Section 2602
+/ snātraṃ kuryuḥ / // 2.2635 //
 
-/ aparasyāpi /
+/ snehalābhañ ca saṃghe / // 2.2636 //
 
-### Section 2603
+/ vastrādiparihāraṃ dadyuḥ / // 2.2637 //
 
-/ caṅkramaṇaṃ /
+/ dharmaśravaṇañ ca / // 2.2638 //
 
-### Section 2604
+/ śāstṛdharatvam eṣāṃ bhikṣum īrṣyantaṃ bodhayeyuḥ / // 2.2639 //
 
-/ [40a1] vekṣaṇam atrārdhamāsavṛttasya /
+/ nākṛtapoṣadhaḥ pravāraṇas taddine prajñāyamānasv ata(da)ḥ sthānāt prakrāmen na cet tadaiva tadvadhe prāptiḥ kalikṛtbhyo vimuktir anuprāptiḥ sat\*vṛttānā<\<m ity e>>tat parāyanatvam vā / // 2.2640 //
 
-### Section 2605
+/ na kalikṛtbhikṣukaṃ sadvṛttabhikṣukād gaccheta / // 2.2641 //
 
-/ sanipatsyattāyāṃ /
+/ nābhikṣukaṃ sabhikṣukād asahitaḥ śiṣṭair anyatrāpadaḥ kāyacittaprasrabdhivaśatā ta vā / // 2.2642 //
 
-### Section 2606
+/ nākṛt\*-poṣadhapravāraṇaṃ krāntau niḥśritam avasṛjeta / // 2.2643 //
 
-/ pratikṛtya cetitan sarvatra sanniṣīdet* /
+/ tat\*rūpatāyāṃ pratyayasya sadvṛttoddeśavantam upadiśya vāsaṃ tatrāvatāre niyuñjīt\* / // 2.2644 //
 
-### Section 2607
+/ nainām uktim atilaṅghayet\* / // 2.2645 //
 
-/ sanniṣaṇṇatāyāṃ smṛtivimatyor anantar[e] dhiṣṭheta /
+/ kalpatāpaścād āgatānām arthe punaḥ karaṇam anayoḥ / // 2.2646 //
 
-### Section 2608
+/ kāmo tra pravṛtto samyaktā cet\* / // 2.2647 //
 
-/ cittena karmakārakaḥ /
+/ samānayātreṣv api / // 2.2648 //
 
-### Section 2609
+/ sāmagram itare yāceran\* / // 2.2649 //
 
-/ svaṃ cedekamatadvantaṃ pañcadaśāṃ manyeta [prema]sapremakaprāguṇye prayatet* /
+/ alābhe sya sīmānte karaṇaṃ / // 2.2650 //
 
-### Section 2610
+/ saṃpattiḥ śeṣānubhavena kriyamānatāyām āgatau / // 2.2651 //
 
-/ ya āyusman idaṃ cedañ ca karoti kiṃ* tasya bhavati sāpattiko natvāyusmatedaṃ cedaṃ ca kṛtaṃ kṛtam evaṃ [40a2] saty āyusmān* sāpattiko nāham āyusmann eko pi tu sarvasaṃgho nenārthenāṅgatāvattvam āyusmān svām āpattiṃ* yathādharmaṃ pratikuru kin te kariṣyati sarvasaṃgha iti prakrameṇa darśanapathe śiṣṭānām icchāyāṃ deśayet* /
+/ niyamo prakrāntatve kasyacit tatsthānāt\* / // 2.2652 //
 
-### Section 2611
+/ bahutaratve cāgatānāṃ / // 2.2653 //
 
-/ nākāmamatrainaṃ codayet* /
+/ kālaṃ prati bahutarāṇām anuvartyatvaṃ / // 2.2654 //
 
-### Section 2612
+/ samatve naivāsikānām\* / // 2.2655 //
 
-/ sarve cet* pañcadaśyām āpattim* pratīyur vimatim vā svapratikriyārtham āvāsāntare kañcit prasthāpayeyuḥ pratigṛhī[40a3]tṛsaṃvatyartham /
+### Chapter 2656
 
-### Section 2613
+/ atra ca // 2.2656 //
 
-/ asaṃpattāv adhiṣṭhānaṃ pratijñapanaṃ kāmayeran* /
+// poṣadhavidhigatam\* //
 
-### Section 2614
+### 2657\. \*\*(2,11,6) vibhaṃgādigatam /
 
-/ catuṣkato rvāgbhāve vihārakaraṇīyaṃ sthitam eva /
+/ na samādher vyutthāpayet\* / // 2.2657 //
 
-### Section 2615
+/ nānavavādakaṃ dhyāyet\* / // 2.2658 //
 
-/ ahāpanam āsanaprajñapteḥ /
+/ nyāyyo ghaṭikāka[ndu]śakaprayogaḥ / // 2.2659 //
 
-### Section 2616
+/ na vīryaṃ sraṃsayet\* / // 2.2660 //
 
-/ seka-saṃmārgasukumārīgomayakārṣāpradānasiṃ*hāsanāsanaprajñapanapradīpadharmaśravaṇadāneṣu kriteṣūccatarake pradeśe sthitvā caturdiśaṃ vyavalokanam /
+/ sūtravad etat\* / // 2.2661 //
 
-### Section 2617
+/ avikṣiptāṅgacittacīvaratayāpi śayyakalpanam / // 2.2662 //
 
-/ darśana bhikṣuṇām aṅga tāvad āyusmanta[40a4]s tvaritatvaritam āgacchatām āryasaṃghasya poṣadhaḥ pravaraṇā vā pāñcadaśika iti vacanaṃ /
+/ nāglāno divā śayīt\* / // 2.2663 //
 
-### Section 2618
+/ dhārayet\* pṛṣṭhāvādhika āyapadam\* / // 2.2664 //
 
-/ aparipūro catuṣkasyādhiṣṭhānaṃ /
+/ antargateś caṃkramyetendriyair abahirgatena mānsasenāvilambitaṃ / // 2.2665 //
 
-### Section 2619
+/ spaṣṭam ṛjuḥ / // 2.2666 //
 
-/ velāṃ yāvad āgamayya /
+/ aśaktau sūtrakeṇākṣipya / // 2.2667 //
 
-### Section 2620
+/ dvādaśa svādhyāyakārakasya hastāścaṃkramaḥ / // 2.2668 //
 
-/ niṣadya kevalasya /
+/ aṣṭādaśa prahāṇikasya / // 2.2669 //
 
-### Section 2621
+/ sūtrayitvāsya karaṇaṃ / // 2.2670 //
 
-/ sānyatve śiṣṭe sannidhau /
+/ deśayet\* bhikṣur dharmaṃ niṣadya / // 2.2671 //
 
-### Section 2622
+/ anekatā cedekaḥ / // 2.2672 //
 
-/ sanniṣadya trayāṇāṃ /
+/ yaḥ kaści[t\*] nānādhīṣṭho na cet tanmukhikayā nirgatiḥ / // 2.2673 //
 
-### Section 2623
+/ na maṇḍalakena / // 2.2674 //
 
-/ tadvat pravaraṇaṃ caturṇām /
+/ nārdhamaṇḍalakena / // 2.2675 //
 
-### Section 2624
+/ na dvāv ekatra / // 2.2676 //
 
-/ nāsatprātimokṣasūtroddeśake tadāsthāne jñātvā poṣadham āgamayet* /
+/ vṛddhānte / // 2.2677 //
 
-### Section 2625
+/ prābhūtyaṃ cet\* dvitrāṇy utsṛjyāsanāni / // 2.2678 //
 
-/ na yatrāsyāti[40a5]kramas tatropagacchet* /
+/ atad āsanaś cet\* / // 2.2679 //
 
-### Section 2626
+/ siṃ\*hāsane ca / // 2.2680 //
 
-/ nopagatim anurakṣet* /
+/ sthāpayet\* kheṭakaṭahakaṃ / // 2.2681 //
 
-### Section 2627
+/ āstaram atra dadyāt\* vālukācchayikā vā / // 2.2682 //
 
-/ prāk parātaḥ /
+/ kāle caitat kālaṃ śocayet\* / // 2.2683 //
 
-### Section 2628
+/ dharmaśravaṇaṃ kuryuḥ niśāyām\* / // 2.2684 //
 
-/ tañ cordham māsadvayāt* /
+/ aṣṭamyāṃ caturdaśyāṃ pañcadaśyāñ ca / // 2.2685 //
 
-### Section 2629
+/ naitad akaraṇe glānasya doṣaḥ / // 2.2686 //
 
-/ vastukarmalābhopasthāyakaparihāreṇoddeśakaṃ parīccheyuḥ
+/ nādhyeṣyamāṇo sya bhāṣaṇārthaṃ na pratīccheta / // 2.2687 //
 
-āgacchantaṃ sūtradharaṃ pratyudgaccheyuḥ chatradhvajapatākābhiḥ /
+/ aśaktyādāv adhyeṣakaṃ saṃjñapayet\* / // 2.2688 //
 
-### Section 2630
+/ asati bhāṣaṇake paripāṭikayot\*smārya bhāṣeran\* / // 2.2689 //
 
-/ vinaysasya mātṛkāyāś ca /
+/ antata ekekāṃ gāthāṃ / // 2.2690 //
 
-### Section 2631
+/ pradīpasyānukaraṇaṃ / // 2.2691 //
 
-/ ardhatṛtīyāni yojanāni /
+/ ardhacandrākāreṇa pra // kṣiriṇyākāreṇa vā dharmaśravaṇasaṃgatiṃ\* prajñapayet\* prakṣīriṇyāṃ / // 2.2692 //
 
-### Section 2632
+/ abhyavakāśe dharmaśravaṇe vitānakaṃ dānam / // 2.2693 //
 
-/ aśaktau krośapañcakam /
+/ vātavarṣe praveśanaṃ / // 2.2694 //
 
-### Section 2633
+/ na tato dharmaśravaṇam utsṛjyeyuḥ / // 2.2695 //
 
-/ trikam ardhayojanaṃ krośam ardhakro[40a6]śaṃ pariṣaṇḍām vā /
+/ muhūrttaṃ sthaviro gregataṃ tūṣṇīm āga<\<ma>>yyātra dharmaṃ bhāṣetānyam vādhīcched vada bhikṣo dharmaṃ <\</>> // 2.2696 //
 
-### Section 2634
+/ bhāṣamāṇam avadhārya dharmaś ced utsāhayet\* / // 2.2697 //
 
-/ <<vāksākhilya>>kena pratyutgamya pātracīvaraṃ pratigṛhṇīyuḥ /
+/ na ced dhārayet\* / // 2.2698 //
 
-### Section 2635
+/ gṛhiṇām atrāgatānāṃ dharmaṃ kathaṃ kuryāt\* / // 2.2699 //
 
-/ snātraṃ kuryuḥ /
+/ tīrthyañ ca pratyavatiṣṭhamānaṃ sunigṛhītam adarśayat kopam ananusūyam\* / // 2.2700 //
 
-### Section 2636
+/ na parṣadam ādāya deśako gacchet\* / // 2.2701 //
 
-/ snehalābhañ ca saṃghe /
+/ <\<nir>>gatām enāṃ dharmamukhe niveśayet\* / // 2.2702 //
 
-### Section 2637
+/ sagauravaḥ sapratīśo nīcacitto vagāhet\* / // 2.2703 //
 
-/ vastrādiparihāraṃ dadyuḥ /
+/ satkṛtya deśayeta / // 2.2704 //
 
-### Section 2638
+/ sagauravo dharme sthiraḥ / // 2.2705 //
 
-/ dharmaśravaṇañ ca /
+/ avikṣiptamānasaḥ / // 2.2706 //
 
-### Section 2639
+/ yuktamukaiḥ padaiḥ / // 2.2707 //
 
-/ śāstṛdharatvam eṣāṃ bhikṣum īrṣyantaṃ bodhayeyuḥ /
+/ avyavakīrṇaiḥ sānusandhi / // 2.2708 //
 
-### Section 2640
+/ maitrānukaṃpānirāmiṣacittaḥ / // 2.2709 //
 
-/ nākṛtapoṣadhaḥ pravāraṇas taddine prajñāyamānasv ata(da)ḥ sthānāt prakrāmen na cet tadaiva tadvadhe prāptiḥ kalikṛtbhyo vimuktir anuprāptiḥ [40b1] sat*vṛttānā<<m ity e>>tat parāyanatvam vā /
+/ harṣarucituṣṭīḥ kurvan\* / // 2.2710 //
 
-### Section 2641
+/ tiṣṭhed asamāpte rthavaśena / // 2.2711 //
 
-/ na kalikṛtbhikṣukaṃ sadvṛttabhikṣukād gaccheta /
+/ bhāṣet svareṇa dharmam\* / // 2.2712 //
 
-### Section 2642
+/ kuryād utthāya vibhāgam\* / // 2.2713 //
 
-/ nābhikṣukaṃ sabhikṣukād asahitaḥ śiṣṭair anyatrāpadaḥ kāyacittaprasrabdhivaśatā ta vā /
+/ uddhṛtya cārtha(ḥ)kathām / // 2.2714 //
 
-### Section 2643
+/ bhaṅgasandhī ca / // 2.2715 //
 
-/ nākṛt*-poṣadhapravāraṇaṃ krāntau niḥśritam avasṛjeta /
+/ divasasya gaṇanaṃ saṃghasthavireṇa sūtraprotavaṃśaśalākāsaṃcāraṇ[e]na / // 2.2716 //
 
-### Section 2644
+/ upadhivārikena tata āgamyārocanaṃ saṃghe / // 2.2717 //
 
-/ tat*rūpatāyāṃ pratyayasya sadvṛttoddeśavantam upadiśya vāsaṃ tatrāvatāre niyuñjīt* /
+/ viśeṣitasya / // 2.2718 //
 
-### Section 2645
+/ pakṣabhedena / // 2.2719 //
 
-/ nainām uktim ati[40b2]laṅghayet* /
+/ vihārasvāmidevatārthañ ca gāthābhāṣaṇe bhikṣūṇāṃ niyogasya vacanaṃ / // 2.2720 //
 
-### Section 2646
+/ anantaram\* / // 2.2721 //
 
-/ kalpatāpaścād āgatānām arthe punaḥ karaṇam anayoḥ /
+/ adya śuklapakṣasya pratipad vihārasvāmino vihāradevatānāṃ cārthāya gāthāṃ bhā<<ṣa>>dhvam iti / // 2.2722 //
 
-### Section 2647
+/ vihārasvāmyupanimantraṇavacanaṃ / // 2.2723 //
 
-/ kāmo tra pravṛtto samyaktā cet* /
+/ evaṃ nāma dānapati śvo bhikṣusaṃghaṃ bhaktenopanimantrayate taṃ bhadanta kalyāṇaiḥ manobhiḥ pratyanukampāntām iti / // 2.2724 //
 
-### Section 2648
+/ ūnarātrapādanaṃ ardhamāsāvaśeṣatāyāmṛtoḥ / // 2.2725 //
 
-/ samānayātreṣv api /
+/ adhikamāsakakaraṇaṃ rājānuvṛtyā / // 2.2726 //
 
-### Section 2649
+/ jotiṣikānuvṛtyā nakṣatrānugatiḥ / // 2.2727 //
 
-/ sāmagram itare yāceran* /
+/ nāvicāryānāgamyya poṣadhaṃ śūnyo yam ita sīmānaṃ badhnīyuḥ / // 2.2728 //
 
-### Section 2650
+/ anaṅgam arūḍho jñātatābaddhatvasya / // 2.2729 //
 
-/ alābhe sya sīmānte karaṇaṃ /
+/ nistatvayāpi prasrabdhiḥ / // 2.2730 //
 
-### Section 2651
+/ kalpikatvasya ca kuṭeḥ / // 2.2731 //
 
-/ saṃpattiḥ śeṣānubhavena kriyamānatāyām āgatau /
+/ na kalpate sīmnā sīmnaḥ parikṣepaḥ / // 2.2732 //
 
-### Section 2652
+/ kalpate maṇḍalakabhikṣuṇīvarṣakayor dakāvarte ca / // 2.2733 //
 
-/ niyamo prakrāntatve kasyacit tatsthānāt* /
+/ vyavatiṣṭhate sīmnyācatuṣṭayād eka<<..>>vṛkṣe 'nekā maryādā / // 2.2734 //
 
-### Section 2653
+/ vyavahārikasyātra cihnatvaṃ / // 2.2735 //
 
-/ bahutaratve cāgatā[40b3]nāṃ /
+/ anevaṃbhūtatvamṛddhimāyākṛtayoḥ / // 2.2736 //
 
-### Section 2654
+/ asthiratvaṃ candrārkatārākiraṇormitaraṅgāṇāṃ / // 2.2737 //
 
-/ kālaṃ prati bahutarāṇām anuvartyatvaṃ /
+/ sīmāntaram vadukaṃ sīmni / // 2.2738 //
 
-### Section 2655
+/ asatvam ekatvasya vichede / // 2.2739 //
 
-/ samatve naivāsikānām* /
+/ viṣayatvaṃ saṃkramasya śiraś cet\* / // 2.2740 //
 
-### Section 2656
+/ anuvṛddhir asya dhvasto punaḥ kṛto / // 2.2741 //
 
-/ atra ca
+/ apratiprasrabdhaprayogatāyāṃ / // 2.2742 //
 
-// poṣadhavidhigatam* //
+/ nordhaṃ saptarātrāt avichedabhūtaṃ nabhaḥ / // 2.2743 //
 
-#### **(Vin_2,11,6) vibhaṃgādigatam /
+satvenaivātra na vyavahāraḥ kutaḥ saṃvardhatayā / // 2.2744 //
 
-/ na samādher vyutthāpayet* /
+/ nordhaṃ madhyato rdhatṛtīyayojanāntāt sīmno bandhasya rūḍhiḥ / // 2.2745 //
 
-### Section 2658
+/ etasmād adhordhaṃ <\<ca>> kharasasaṃbandhasya talavattvaṃ / // 2.2746 //
 
-/ nānavavādakaṃ dhyāyet* /
+/ arūḍhir avipravāsasamvṛter abaddhasīmatāyāṃ bhūmeḥ / // 2.2747 //
 
-### Section 2659
+/ apeti pā[s]e bandhasya / // 2.2748 //
 
-/ nyāyyo ghaṭikāka[ndu]śakaprayogaḥ /
+/ nāsyāsyāḥ / // 2.2749 //
 
-### Section 2660
+/ stūpagahāṅgaṇapoṣadhāmukheṣv api poṣadhe saṃmṛjyatā / // 2.2750 //
 
-/ na vīryaṃ sraṃsayet* /
+/ dattatvaṃ chandādeḥ saṃghe dattatā / // 2.2751 //
 
-### Section 2661
+/ yasya kasyacid atas tadārocakatvena bhavanīyatvaṃ / // 2.2752 //
 
-/ sūtravad etat* /
+/ nainaṃ bahiḥsīmastho dadīta dāpayeta vā / // 2.2753 //
 
-### Section 2662
+/ na paraṃparayā <\</ // 2.2754 //
 
-/ avikṣiptāṅgacittacīvaratayāpi śayyakalpanam /
+/>> duṣkṛtaṃ glānāvaśacaprāṇabrahmacaryāntarāyabhītād anyasya dāne / // 2.2755 //
 
-### Section 2663
+/ anārocane nādarāt\* / // 2.2756 //
 
-/ nāglāno divā śa[40b4]yīt* /
+/ nirdoṣaṃ bahiḥsīmnā <\<a>>nayā bhītyā nayanam\* / // 2.2757 //
 
-### Section 2664
+/ bhikṣūṇāṃ gaṇanam upadhivārikeṇa poṣadhe śalākācāraṇe<\<na>> / // 2.2758 //
 
-/ dhārayet* pṛṣṭhāvādhika āyapadam* /
+/ supravṛttasyārdhvapade pyas khalantāyām uddeśaḥ / // 2.2759 //
 
-### Section 2665
+/ saṃghasthāvirasya / // 2.2760 //
 
-/ antargateś caṃkramyetendriyair abahirgatena mānsasenāvilambitaṃ /
+/ apratibalatve dvitīyasya / // 2.2761 //
 
-### Section 2666
+/ tṛtīyasya tasyāpi / // 2.2762 //
 
-/ spaṣṭam ṛjuḥ /
+/ tasyāpi vāreṇa / // 2.2763 //
 
-### Section 2667
+/ anyasyāśaktāv adhyeṣaṇam\* / // 2.2764 //
 
-/ aśaktau sūtrakeṇākṣipya /
+/ apratipattau saṃghena / // 2.2765 //
 
-### Section 2668
+/ sātatikasyāpi / // 2.2766 //
 
-/ dvādaśa svādhyāyakārakasya hastāścaṃkramaḥ /
+/ viṣṭhāne śeṣasyānyena / // 2.2767 //
 
-### Section 2669
+/ khaṇḍadharatāyāṃ yāvatbhiḥ saṃpattiḥ / // 2.2768 //
 
-/ aṣṭādaśa prahāṇikasya /
+/ anayas sapratyapāyatāyāṃ prāsādikasthānalobhenāsamīpe grāmasya yodhvakaraṇam\* / // 2.2769 //
 
-### Section 2670
+/ karaṇam anavasthāne sārthe sya gacchatbhiḥ / // 2.2770 //
 
-/ sūtrayitvāsya karaṇaṃ /
+/ aniṣṭau śabdanasya saṃkṣepena / // 2.2771 //
 
-### Section 2671
+/ tāvato py adhiṣṭhānam\* / // 2.2772 //
 
-/ deśayet* bhikṣur dharmaṃ niṣadya /
+/ niravadyaṃ srāddhasya pradhānasya ca tuṣṭisaṃbhāvanāyām ācārānuśrāvaṇam\* / // 2.2773 //
 
-### Section 2672
+/ karaṇañ ca sannidhau poṣadhasya / // 2.2774 //
 
-/ anekatā cedekaḥ /
+/ āpadi gṛhisannidau deśanam\* / // 2.2775 //
 
-### Section 2673
+/ anuśrāvaṇañ cāsyācārasya / // 2.2776 //
 
-/ yaḥ kaści[t*] [40b5] nānādhīṣṭho na cet tanmukhikayā nirgatiḥ /
+/ saṃjñaptaye ca rājñaḥ / // 2.2777 //
 
-### Section 2674
+/ nānirvāhaṇe parasyārūḍhiḥ / // 2.2778 //
 
-/ na maṇḍalakena /
+/ uddeśya tadiyantakāloddeṣṭṝṇāṃ tatvānupagṛhītir atrādharmaḥ / // 2.2779 //
 
-### Section 2675
+### Chapter 2780
 
-/ nārdhamaṇḍalakena /
-
-### Section 2676
-
-/ na dvāv ekatra /
-
-### Section 2677
-
-/ vṛddhānte /
-
-### Section 2678
-
-/ prābhūtyaṃ cet* dvitrāṇy utsṛjyāsanāni /
-
-### Section 2679
-
-/ atad āsanaś cet* /
-
-### Section 2680
-
-/ siṃ*hāsane ca /
-
-### Section 2681
-
-/ sthāpayet* kheṭakaṭahakaṃ /
-
-### Section 2682
-
-/ āstaram atra dadyāt* vālukācchayikā vā /
-
-### Section 2683
-
-/ kāle caitat kālaṃ śocayet* /
-
-### Section 2684
-
-/ dharmaśravaṇaṃ [40b6] kuryuḥ niśāyām* /
-
-### Section 2685
-
-/ aṣṭamyāṃ caturdaśyāṃ pañcadaśyāñ ca /
-
-### Section 2686
-
-/ naitad akaraṇe glānasya doṣaḥ /
-
-### Section 2687
-
-/ nādhyeṣyamāṇo sya bhāṣaṇārthaṃ na pratīccheta /
-
-### Section 2688
-
-/ aśaktyādāv adhyeṣakaṃ saṃjñapayet* /
-
-### Section 2689
-
-/ asati bhāṣaṇake paripāṭikayot*smārya bhāṣeran* /
-
-### Section 2690
-
-/ antata ekekāṃ gāthāṃ /
-
-### Section 2691
-
-/ pradīpasyānukaraṇaṃ /
-
-### Section 2692
-
-/ ardhacandrākāreṇa pra[41a1] // kṣiriṇyākāreṇa vā dharmaśravaṇasaṃgatiṃ* prajñapayet* prakṣīriṇyāṃ /
-
-### Section 2693
-
-/ abhyavakāśe dharmaśravaṇe vitānakaṃ dānam /
-
-### Section 2694
-
-/ vātavarṣe praveśanaṃ /
-
-### Section 2695
-
-/ na tato dharmaśravaṇam utsṛjyeyuḥ /
-
-### Section 2696
-
-/ muhūrttaṃ sthaviro gregataṃ tūṣṇīm āga<<ma>>yyātra dharmaṃ bhāṣetānyam vādhīcched vada bhikṣo dharmaṃ <</>>
-
-### Section 2697
-
-/ bhāṣamāṇam avadhārya dharmaś ced utsāhayet* /
-
-### Section 2698
-
-/ na ced dhārayet* /
-
-### Section 2699
-
-/ gṛhiṇām a[41a2]trāgatānāṃ dharmaṃ kathaṃ kuryāt* /
-
-### Section 2700
-
-/ tīrthyañ ca pratyavatiṣṭhamānaṃ sunigṛhītam adarśayat kopam ananusūyam* /
-
-### Section 2701
-
-/ na parṣadam ādāya deśako gacchet* /
-
-### Section 2702
-
-/ <<nir>>gatām enāṃ dharmamukhe niveśayet* /
-
-### Section 2703
-
-/ sagauravaḥ sapratīśo nīcacitto vagāhet* /
-
-### Section 2704
-
-/ satkṛtya deśayeta /
-
-### Section 2705
-
-/ sagauravo dharme sthiraḥ /
-
-### Section 2706
-
-/ avikṣiptamānasaḥ /
-
-### Section 2707
-
-/ yuktamukaiḥ padaiḥ /
-
-### Section 2708
-
-/ avyavakīrṇaiḥ [41a3] sānusandhi /
-
-### Section 2709
-
-/ maitrānukaṃpānirāmiṣacittaḥ /
-
-### Section 2710
-
-/ harṣarucituṣṭīḥ kurvan* /
-
-### Section 2711
-
-/ tiṣṭhed asamāpte rthavaśena /
-
-### Section 2712
-
-/ bhāṣet svareṇa dharmam* /
-
-### Section 2713
-
-/ kuryād utthāya vibhāgam* /
-
-### Section 2714
-
-/ uddhṛtya cārtha(ḥ)kathām /
-
-### Section 2715
-
-/ bhaṅgasandhī ca /
-
-### Section 2716
-
-/ divasasya gaṇanaṃ saṃghasthavireṇa sūtraprotavaṃśaśalākāsaṃcāraṇ[e]na /
-
-### Section 2717
-
-/ upadhivārikena tata āgamyārocanaṃ [41a4] saṃghe /
-
-### Section 2718
-
-/ viśeṣitasya /
-
-### Section 2719
-
-/ pakṣabhedena /
-
-### Section 2720
-
-/ vihārasvāmidevatārthañ ca gāthābhāṣaṇe bhikṣūṇāṃ niyogasya vacanaṃ /
-
-### Section 2721
-
-/ anantaram* /
-
-### Section 2722
-
-/ adya śuklapakṣasya pratipad vihārasvāmino vihāradevatānāṃ cārthāya gāthāṃ bhā<<ṣa>>dhvam iti /
-
-### Section 2723
-
-/ vihārasvāmyupanimantraṇavacanaṃ /
-
-### Section 2724
-
-/ evaṃ nāma dānapati śvo bhikṣusaṃghaṃ bhaktenopanimantrayate taṃ bhadanta kalyā[41a5]ṇaiḥ manobhiḥ pratyanukampāntām iti /
-
-### Section 2725
-
-/ ūnarātrapādanaṃ ardhamāsāvaśeṣatāyāmṛtoḥ /
-
-### Section 2726
-
-/ adhikamāsakakaraṇaṃ rājānuvṛtyā /
-
-### Section 2727
-
-/ jotiṣikānuvṛtyā nakṣatrānugatiḥ /
-
-### Section 2728
-
-/ nāvicāryānāgamyya poṣadhaṃ śūnyo yam ita sīmānaṃ badhnīyuḥ /
-
-### Section 2729
-
-/ anaṅgam arūḍho jñātatābaddhatvasya /
-
-### Section 2730
-
-/ nistatvayāpi prasrabdhiḥ /
-
-### Section 2731
-
-/ kalpikatvasya [41a6] ca kuṭeḥ /
-
-### Section 2732
-
-/ na kalpate sīmnā sīmnaḥ parikṣepaḥ /
-
-### Section 2733
-
-/ kalpate maṇḍalakabhikṣuṇīvarṣakayor dakāvarte ca /
-
-### Section 2734
-
-/ vyavatiṣṭhate sīmnyācatuṣṭayād eka<<..>>vṛkṣe 'nekā maryādā /
-
-### Section 2735
-
-/ vyavahārikasyātra cihnatvaṃ /
-
-### Section 2736
-
-/ anevaṃbhūtatvamṛddhimāyākṛtayoḥ /
-
-### Section 2737
-
-/ asthiratvaṃ candrārkatārākiraṇormitaraṅgāṇāṃ /
-
-### Section 2738
-
-/ sīmāntaram vadukaṃ sīmni /
-
-### Section 2739
-
-/ asa[41b1]tvam ekatvasya vichede /
-
-### Section 2740
-
-/ viṣayatvaṃ saṃkramasya śiraś cet* /
-
-### Section 2741
-
-/ anuvṛddhir asya dhvasto punaḥ kṛto /
-
-### Section 2742
-
-/ apratiprasrabdhaprayogatāyāṃ /
-
-### Section 2743
-
-/ nordhaṃ saptarātrāt avichedabhūtaṃ nabhaḥ /
-
-### Section 2744
-
-satvenaivātra na vyavahāraḥ kutaḥ saṃvardhatayā /
-
-### Section 2745
-
-/ nordhaṃ madhyato rdhatṛtīyayojanāntāt sīmno bandhasya rūḍhiḥ /
-
-### Section 2746
-
-/ etasmād adhordhaṃ <<ca>> kharasasaṃbandhasya talavattvaṃ /
-
-### Section 2747
-
-/ arūḍhi[41b2]r avipravāsasamvṛter abaddhasīmatāyāṃ bhūmeḥ /
-
-### Section 2748
-
-/ apeti pā[s]e bandhasya /
-
-### Section 2749
-
-/ nāsyāsyāḥ /
-
-### Section 2750
-
-/ stūpagahāṅgaṇapoṣadhāmukheṣv api poṣadhe saṃmṛjyatā /
-
-### Section 2751
-
-/ dattatvaṃ chandādeḥ saṃghe dattatā /
-
-### Section 2752
-
-/ yasya kasyacid atas tadārocakatvena bhavanīyatvaṃ /
-
-### Section 2753
-
-/ nainaṃ bahiḥsīmastho dadīta dāpayeta vā /
-
-### Section 2754
-
-/ na paraṃparayā <</
-
-### Section 2755
-
-/>> duṣkṛtaṃ glānāvaśacaprāṇabrahmacaryā[41b3]ntarāyabhītād anyasya dāne /
-
-### Section 2756
-
-/ anārocane nādarāt* /
-
-### Section 2757
-
-/ nirdoṣaṃ bahiḥsīmnā <<a>>nayā bhītyā nayanam* /
-
-### Section 2758
-
-/ bhikṣūṇāṃ gaṇanam upadhivārikeṇa poṣadhe śalākācāraṇe<<na>> /
-
-### Section 2759
-
-/ supravṛttasyārdhvapade pyas khalantāyām uddeśaḥ /
-
-### Section 2760
-
-/ saṃghasthāvirasya /
-
-### Section 2761
-
-/ apratibalatve dvitīyasya /
-
-### Section 2762
-
-/ tṛtīyasya tasyāpi /
-
-### Section 2763
-
-/ tasyāpi vāreṇa /
-
-### Section 2764
-
-/ anyasyā[41b4]śaktāv adhyeṣaṇam* /
-
-### Section 2765
-
-/ apratipattau saṃghena /
-
-### Section 2766
-
-/ sātatikasyāpi /
-
-### Section 2767
-
-/ viṣṭhāne śeṣasyānyena /
-
-### Section 2768
-
-/ khaṇḍadharatāyāṃ yāvatbhiḥ saṃpattiḥ /
-
-### Section 2769
-
-/ anayas sapratyapāyatāyāṃ prāsādikasthānalobhenāsamīpe grāmasya yodhvakaraṇam* /
-
-### Section 2770
-
-/ karaṇam anavasthāne sārthe sya gacchatbhiḥ /
-
-### Section 2771
-
-/ aniṣṭau śabdanasya saṃkṣepena /
-
-### Section 2772
-
-/ tāvato py adhiṣṭhānam* /
-
-### Section 2773
-
-/ [41b5] niravadyaṃ srāddhasya pradhānasya ca tuṣṭisaṃbhāvanāyām ācārānuśrāvaṇam* /
-
-### Section 2774
-
-/ karaṇañ ca sannidhau poṣadhasya /
-
-### Section 2775
-
-/ āpadi gṛhisannidau deśanam* /
-
-### Section 2776
-
-/ anuśrāvaṇañ cāsyācārasya /
-
-### Section 2777
-
-/ saṃjñaptaye ca rājñaḥ /
-
-### Section 2778
-
-/ nānirvāhaṇe parasyārūḍhiḥ /
-
-### Section 2779
-
-/ uddeśya tadiyantakāloddeṣṭṝṇāṃ tatvānupagṛhītir atrādharmaḥ /
-
-### Section 2780
-
-/ śramaṇopavicārād apeta[41b6]tvaṃ prakrāntatā
+/ śramaṇopavicārād apetatvaṃ prakrāntatā // 2.2780 //
 
 // samāptaṃ poṣadhavastu // 2 //
 
-### Section 3
+### Vastu 3
 
-#### *Vin_3. vārṣikavastu /
+### 1\. \*3. vārṣikavastu /
 
-#### **(Vin_3,1) tadgrāhakasammatiḥ /
+### \*\*(3,1) tadgrāhakasammatiḥ /
 
-varṣā upagacchet* /
+varṣā upagacchet\* / // 3.1 //
 
-### Section 2
+/ traimāsīm\* / // 3.2 //
 
-/ traimāsīm* /
+/ pratipadi / // 3.3 //
 
-### Section 3
+/ āṣāḍhyānantarāyām\* / // 3.4 //
 
-/ pratipadi /
+/ śrāvaṇāyā vā / // 3.5 //
 
-### Section 4
+/ vihāraṃ kelāyeyuḥ daśāhārdhamāsena bhaviṣyat tāyāṃ / // 3.6 //
 
-/ āṣāḍhyānantarāyām* /
+/ saptāṣṭair ity aparam\* / // 3.7 //
 
-### Section 5
+/ pūrve hni śayanāsanasya pāta<\<na>>m\* / // 3.8 //
 
-/ śrāvaṇāyā vā /
+### Chapter 9
 
-### Section 6
-
-/ vihāraṃ kelāyeyuḥ daśāhārdhamāsena bhaviṣyat tāyāṃ /
-
-### Section 7
-
-/ saptāṣṭair ity aparam* /
-
-### Section 8
-
-/ pūrve hni śayanāsanasya pāta<<na>>m* /
-
-### Section 9
-
-/ [42a1] / / āpādakaṭhillakāta /
+/ / / āpādakaṭhillakāta / // 3.9 //
 
 // tadgrāhakasaṃmatiḥ // 1 //
 
-#### **(Vin_3,2) śalākāñ cāraṇam /
+### 10\. \*\*(3,2) śalākāñ cāraṇam /
 
-/ apāraṇe nekasya /
+/ apāraṇe nekasya / // 3.10 //
 
-### Section 11
+/ so ktagandhaiś cāṅgerīpaṭalakagate śukle vāsasy upanikṣiptāḥ śalākā vṛddhānte niveśyā yañ cāyaṃ cāsminn āvāse kriyākāro yo yusmākam utsahate tena kriyākāreṇāsminn āvāse varṣāvastuṃ sa śalākāṃ grihṇātu na ca vaḥ kenacid antarvarṣe saṃghamadhye raṇam utpādayitavyo yo vaḥ kasyacit kiñcij jānāti sa idānīṃ\* vadanta yo <\<vo>> ntarvarṣe saṃghe raṇam utpādayiṣyati tasya saṃgha uttara upaparīkṣitavyaṃ matsyata iti bhikṣūn vedayeta / // 3.11 //
 
-/ so ktagandhaiś cāṅgerīpaṭalakagate śukle vāsasy upanikṣiptāḥ śalākā vṛddhānte niveśyā yañ cāyaṃ cāsminn āvāse kriyākāro yo yusmākam utsahate tena kriyākāreṇāsminn āvāse varṣāvastuṃ sa śalākāṃ grihṇātu na ca vaḥ kenacid antarvarṣe saṃghamadhye raṇam utpā[42a2]dayitavyo yo vaḥ kasyacit kiñcij jānāti sa idānīṃ* vadanta yo <<vo>> ntarvarṣe saṃghe raṇam utpādayiṣyati tasya saṃgha uttara upaparīkṣitavyaṃ matsyata iti bhikṣūn vedayeta /
+### Chapter 12
 
-### Section 12
-
-/ grahaṇopaśamanaṃ prati saṃghaṃ jñapayed anyaḥ /
+/ grahaṇopaśamanaṃ prati saṃghaṃ jñapayed anyaḥ / // 3.12 //
 
 // śalākāñ cāraṇaṃ // 2 //
 
-#### **(Vin_3,3) / vāsavastugrahaṇam /
+### 13\. \*\*(3,3) / vāsavastugrahaṇam /
 
-/ śāstur agre grahaṇaṃ /
+/ śāstur agre grahaṇaṃ / // 3.13 //
 
-### Section 14
+/ ardham uktenāsanenānyeḥ / // 3.14 //
 
-/ ardham uktenāsanenānyeḥ /
+/ ācāryopādhyāyaiḥ śrāmaṇerāṇāṃ / // 3.15 //
 
-### Section 15
+/ naivāsikānām asy etad ante śanaiḥ sthāpanama / // 3.16 //
 
-/ ācāryopādhyāyaiḥ śrāmaṇerāṇāṃ /
+### Chapter 17
 
-### Section 16
+/ gaṇayitvā pravedanam iyadbhir bhikṣubhir asminn āvāse śalākā gṛhīteti / // 3.17 //
 
-/ naivāsikānā[42a3]m asy etad ante śanaiḥ sthāpanama /
+// vāsavastugrahaṇam\* // 3 //
 
-### Section 17
+### 18\. \*\*(3,4) pātratadgrahaṇādi /
 
-/ gaṇayitvā pravedanam iyadbhir bhikṣubhir asminn āvāse śalākā gṛhīteti /
-
-// vāsavastugrahaṇam* // 3 //
-
-#### **(Vin_3,4) pātratadgrahaṇādi /
-
-/ anta tasya tattāḍakakuñjikena purataḥ sthitvā rocanopakramaṃ
-
-sthavirāmuko vihāraḥ salābhaḥ sacīvariko gṛhāṇeti yathāguṇam* /
+/ anta tasya tattāḍakakuñjikena purataḥ sthitvā rocanopakramaṃ sthavirāmuko vihāraḥ salābhaḥ sacīvariko gṛhāṇeti yathāguṇam\* / // 3.18 //
 
 // pātratadgrahaṇādi // 4 //
 
-#### **(Vin_3,5) śayanāsanādidānam /
+### 19\. \*\*(3,5) śayanāsanādidānam /
 
-/ jñātvoddeśam astūpasaṃghārthe gatasya gantryā bhāgitvaṃ [42a4] vṛkṣamūlaharitasārdhalasthaṇḍileṣv api yathāvṛddhikoddeśaḥ /
+/ jñātvoddeśam astūpasaṃghārthe gatasya gantryā bhāgitvaṃ vṛkṣamūlaharitasārdhalasthaṇḍileṣv api yathāvṛddhikoddeśaḥ / // 3.19 //
 
-### Section 20
+/ dvādibhyo <<'>>saṃbhāvane layanasyāntato niṣyadanaprāmāṇye<\<nā>>sya bhūmeḥ / // 3.20 //
 
-/ dvādibhyo <<'>>saṃbhāvane layanasyāntato niṣyadanaprāmāṇye<<nā>>sya bhūmeḥ /
+/ pātrakarakoṣā[ṭ]ukadantakoṣṭhasthānasyāpekṣaṇaṃ / // 3.21 //
 
-### Section 21
+/ dvārakoṣṭhakasopānakoṣṭhikāprāsādopasthānabhaktajentākaśālā noddiśeyuḥ / // 3.22 //
 
-/ pātrakarakoṣā[ṭ]ukadantakoṣṭhasthānasyāpekṣaṇaṃ /
+/ na rātro śayanāsanam\* / // 3.23 //
 
-### Section 22
+/ nādhyuṣitaṃ glānenānyasmai layanama / // 3.24 //
 
-/ dvārakoṣṭhakasopānakoṣṭhikāprāsādopasthānabhaktajentākaśālā noddiśeyuḥ /
+/ naitat tv āprāptyabhāve na dadīran\* / // 3.25 //
 
-### Section 23
+/ nainam upasthāyakam vāsya karma kārayeran / // 3.26 //
 
-/ na rātro śayanāsanam* /
+/ na kuṣṭhī sāṃghikaṃ śayanāsanaṃ paribhuñjīta / // 3.27 //
 
-### Section 24
+/ pratyante sya vihāraṃ dadyuḥ / // 3.28 //
 
-/ nādhyuṣitaṃ glānenānyasmai layanama /
+/ na sasave py atra sāṃghike tiṣṭhed āprāsādapuṣkiriṇīdvārakoṣṭhakapariṣaṇḍacaṃkramasthānavṛkṣāt\* / // 3.29 //
 
-### Section 25
+/ na varcaḥprasrāvakuṭyoḥ praviśeta / // 3.30 //
 
-/ [42a5] naitat tv āprāptyabhāve na dadīran* /
+/ upāsthāya<\<ka>>dānenainam anukampayeran\* / // 3.31 //
 
-### Section 26
+/ pātracīvarasthāpanārtham āraṇyakebhyaḥ sarvadā layanam uddiśeyuḥ / // 3.32 //
 
-/ nainam upasthāyakam vāsya karma kārayeran /
+/ varṣopagamane syuḥ kecid āgantava iti vastu śayanāsanañ ca sthāpayeyuḥ / // 3.33 //
 
-### Section 27
+/ prabhūtāgatāv upagateḥ punar uddeśaḥ / // 3.34 //
 
-/ na kuṣṭhī sāṃghikaṃ śayanāsanaṃ paribhuñjīta /
+/ nordham upanāyikātaḥ / // 3.35 //
 
-### Section 28
+/ dvyāder asaṃbhāvanā bhūm[n]y ekasya / // 3.36 //
 
-/ pratyante sya vihāraṃ dadyuḥ /
+/ naikāhasyārthe śayanāsanaṃ gṛhṇīt\* / // 3.37 //
 
-### Section 29
+/ na lābhalobhāt\* vihāram\* / // 3.38 //
 
-/ na sasave py atra sāṃghike tiṣṭhed āprāsādapuṣkiriṇīdvārakoṣṭhakapariṣaṇḍacaṃkramasthānavṛkṣāt* /
+/ sarvaṃ paribhuñjīta / // 3.39 //
 
-### Section 30
+/ pūrvāhṇe kvacit pāṭhasvādhyāyāvasthānacaṃkramāṇāṃ kvacid madhyāhne paratrānyatra <\<pātra>>cīvarasthāpanam āvāso paratra rātrāv ity asya yogaḥ / // 3.40 //
 
-/ na varcaḥprasrāvakuṭyoḥ praviśeta /
+/ khaṇḍaphullam upagato vāsavastunaḥ pratisaṃskurvīta / // 3.41 //
 
-### Section 31
+/ varṣakasya varṣoṣitābhir bhikṣuṇībhir abhisaṃskaraṇaṃ / // 3.42 //
 
-/ upāsthāya<<ka>>dānenainam anukampayeran* /
+/ kalikaraniveśāsaṃpatyartham\* / // 3.43 //
 
-### Section 32
+/ hemantikagraiṣmāv api śayanāsanagrāho kurvīran\* / // 3.44 //
 
-/ [42a6] pātracīvarasthāpanārtham āraṇyakebhyaḥ sarvadā layanam uddiśeyuḥ /
+/ kārsnena coddauśam\* / // 3.45 //
 
-### Section 33
+/ tadyathā sāmantakasyāpi vihāraparigaṇayoḥ / // 3.46 //
 
-/ varṣopagamane syuḥ kecid āgantava iti vastu śayanāsanañ ca sthāpayeyuḥ /
+/ prāsādasyāpi saitadaḥ / // 3.47 //
 
-### Section 34
+/ nordhvam enāṃ prakrāntatvād eṣām anuvarttayeran\* / // 3.48 //
 
-/ prabhūtāgatāv upagateḥ punar uddeśaḥ /
+/ na prakṛtisthārthe ghaṭṭaṃ kurvīran\* / // 3.49 //
 
-### Section 35
+/ na bhāvinārthena / // 3.50 //
 
-/ nordham upanāyikātaḥ /
+/ ayam amutrartāv ahaurātre tadavayave vā bhaviṣyaty ayam amutrāyām ācāryasya bhaviṣyaty ayam upādhyāyasya sārdham vihāriṇo yam ayam antevāsina ālaptakāder ayam iti vihārān nuddiśeyuḥ / // 3.51 //
 
-### Section 36
+/ na pratīcchet\* / // 3.52 //
 
-/ dvyāder asaṃbhāvanā bhūm[n]y ekasya /
+/ latāvārikasyālayapratividhānārtham\* sammatiḥ / // 3.53 //
 
-### Section 37
+/ <\<ni>>raṇḍānāṃ sātanam\* / // 3.54 //
 
-/ naikāhasyārthe śayanāsanaṃ gṛhṇīt* /
+### Chapter 55
 
-### Section 38
-
-/ na lābhalobhāt* [42b1] vihāram* /
-
-### Section 39
-
-/ sarvaṃ paribhuñjīta /
-
-### Section 40
-
-/ pūrvāhṇe kvacit pāṭhasvādhyāyāvasthānacaṃkramāṇāṃ kvacid madhyāhne paratrānyatra <<pātra>>cīvarasthāpanam āvāso paratra rātrāv ity asya yogaḥ /
-
-### Section 41
-
-/ khaṇḍaphullam upagato vāsavastunaḥ pratisaṃskurvīta /
-
-### Section 42
-
-/ varṣakasya varṣoṣitābhir bhikṣuṇībhir abhisaṃskaraṇaṃ /
-
-### Section 43
-
-/ kalikaraniveśāsaṃpatyartham* /
-
-### Section 44
-
-/ hemantikagraiṣmāv api śayanāsana[42b2]grāho kurvīran* /
-
-### Section 45
-
-/ kārsnena coddauśam* /
-
-### Section 46
-
-/ tadyathā sāmantakasyāpi vihāraparigaṇayoḥ /
-
-### Section 47
-
-/ prāsādasyāpi saitadaḥ /
-
-### Section 48
-
-/ nordhvam enāṃ prakrāntatvād eṣām anuvarttayeran* /
-
-### Section 49
-
-/ na prakṛtisthārthe ghaṭṭaṃ kurvīran* /
-
-### Section 50
-
-/ na bhāvinārthena /
-
-### Section 51
-
-/ ayam amutrartāv ahaurātre tadavayave vā bhaviṣyaty ayam amutrāyām ācāryasya bhaviṣyaty ayam upādhyāyasya sā[42b3]rdham vihāriṇo yam ayam antevāsina ālaptakāder ayam iti vihārān nuddiśeyuḥ /
-
-### Section 52
-
-/ na pratīcchet* /
-
-### Section 53
-
-/ latāvārikasyālayapratividhānārtham* sammatiḥ /
-
-### Section 54
-
-/ <<ni>>raṇḍānāṃ sātanam* /
-
-### Section 55
-
-/ kṣaudrāṇāṃ sūtrakeṇāvṛddhye veṣṭanaṃ /
+/ kṣaudrāṇāṃ sūtrakeṇāvṛddhye veṣṭanaṃ / // 3.55 //
 
 // śayanāsanādidānam // 5 //
 
-#### **(Vin_3,6) uddeśyatvādi /
+### 56\. \*\*(3,6) uddeśyatvādi /
 
-/ satve nekasya vṛddhapīṭhānām apy uddeśatvaṃ /
+/ satve nekasya vṛddhapīṭhānām apy uddeśatvaṃ / // 3.56 //
 
-### Section 57
+/ saṃstarāṇāṃ ca / // 3.57 //
 
-/ saṃstarāṇāṃ ca /
+/ na sāṃghikam avanaddhaṃ nāśanadharmaṇe śucinā śrāmaṇerāya śayanāsanaṃ kaścid dadyāt\* / // 3.58 //
 
-### Section 58
+/ na bhikṣuṇyai / // 3.59 //
 
-/ na sāṃghikam ava[42b4]naddhaṃ nāśanadharmaṇe śucinā śrāmaṇerāya śayanāsanaṃ kaścid dadyāt* /
+/ dānam asyai vihārasyātra vāsasampattau paryante / // 3.60 //
 
-### Section 59
+/ śayanāsanasya ca śiṣṭasyāpraṇītasya / // 3.61 //
 
-/ na bhikṣuṇyai /
+/ na vaṣ kenacit sāṃghikaṃ śayanāsanam vinā pratyāstaraṇena paribhoktavyaṃ na kalpapratyāstaraṇena na malapratyāstaraṇeneti vedayeta / // 3.62 //
 
-### Section 60
+/ anvardhamāsa ca pratyavekṣet\* / // 3.63 //
 
-/ dānam asyai vihārasyātra vāsasampattau paryante /
+/ samayam utkramya paribhuktāvāchindyād ārocya niḥśraye niḥśritasyānyasya saṃghe / // 3.64 //
 
-### Section 61
+/ amukena dānapatināmukena vaiyyapṛtyakareṇāmukena gocaragrāmakena svaḥ saṃgho varṣā upagamiṣyatīty ārocayet\* / // 3.65 //
 
-/ śayanāsanasya ca śiṣṭasyāpraṇītasya /
+/ anunmāditvaprativinoditvayoḥ kaukṛtyasyānyasya ca duḥkhadaurmanasyasya sukhasaumanasyasya cotyāditvānurakṣitvayoḥ glānopasthāyakatvasya ca sabrahmacāriṣu bhūteḥ pratyāśaṃsanenāvāsaṃ gocarañ ca piṇḍakabhaiṣajyadātror avalokyopagamanam\* / // 3.66 //
 
-### Section 62
+/ channe bhikṣoḥ purastāt\* / // 3.67 //
 
-/ na vaṣ kenacit sāṃghikaṃ śayanāsanam vinā pratyāstaraṇena paribhoktavyaṃ na kalpapratyāstaraṇena na malapratyāstaraṇeneti vedayeta /
+/ nānekatra vihāre / // 3.68 //
 
-### Section 63
+/ na yasminn abhikṣukatvam akapāṭakatvañ ca sahitam\* / // 3.69 //
 
-/ anvardhamāsa ca pratyavekṣet* /
+/ satve dānapativaiyyāpṛtyakaragocaragramikopasthāyakānām utkīrtanam\* / // 3.70 //
 
-### Section 64
+/ na vahiḥsīmny aruṇodgamayed anadhiṣṭhitam\* / // 3.71 //
 
-/ [42b5] samayam utkramya paribhuktāvāchindyād ārocya niḥśraye niḥśritasyānyasya saṃghe /
+/ saptāham adhiṣṭhitam\* / // 3.72 //
 
-### Section 65
+/ saptāham atitiṣṭhe rthe dharmye / // 3.73 //
 
-/ amukena dānapatināmukena vaiyyapṛtyakareṇāmukena gocaragrāmakena svaḥ saṃgho varṣā upagamiṣyatīty ārocayet* /
+/ tadyathā nāma niryātanavihārapratiṣṭhāpanaśayanāsanadānadhruvabhikṣāprajñapanacaityapratiṣṭhāpayaṣṭidhvajāropaṇapūjākaraṇālacandanakuṃkumasek dānapāṭhakokṛtyaprativinodanadṛṣṭigatapratinisargapakṣasaṃpattyavasāraṇaparivāsādicatuṣkadānāvarttanaglānapraśvasaneṣu bhikṣoḥ / // 3.74 //
 
-### Section 66
+/ bhikṣuṇyā gurudharmamānāpyadāne ca / // 3.75 //
 
-/ anunmāditvaprativinoditvayoḥ kaukṛtyasyānyasya ca duḥkhadaurmanasyasya
+/ brahmacaryopasthānasamvṛteḥ śikṣamāṇāyāḥ / // 3.76 //
 
-sukhasaumanasyasya cotyāditvānurakṣitvayoḥ
+/ upasaṃpādane ca / // 3.77 //
 
-glānopasthāyakatvasya ca [42b6] sabrahmacāriṣu bhūteḥ
+/ atra śrāmaṇerasya / // 3.78 //
 
-pratyāśaṃsanenāvāsaṃ gocarañ ca piṇḍakabhaiṣajyadātror
+/ śrāmaṇerikāyāḥ śikṣāsaṃvṛtidāne / // 3.79 //
 
-avalokyopagamanam* /
+/ śiroveṣṭanarajoharaṇasīmantonnayanajaṭāpaharaṇakuṇḍalabandhaneṣu gṛhigṛhiṇyoḥ / // 3.80 //
 
-### Section 67
+/ <\<vi>>saṃghāvaśeṣagatam anupasaṃpannānāṃ pūrvaṃ / // 3.81 //
 
-/ channe bhikṣoḥ purastāt* /
+/ unmajjanam avasāraṇe gṛhigṛhiṇyoḥ / // 3.82 //
 
-### Section 68
+/ laṅghayed etad bhaktabhaiṣajyopasthāyakābhāve śaktau tair vinā yāpayitum\* / // 3.83 //
 
-/ nānekatra vihāre /
+/ śrāmaṇyajīvitabrahmacaryāntarāyasaṃbhāvane / // 3.84 //
 
-### Section 69
+/ anu<\<nava>>lomikacittotpādanapāpikavāgniścāraṇayoḥ bhedāya parākramamāṇe saṃghasya / // 3.85 //
 
-/ na yasminn abhikṣukatvam akapāṭakatvañ ca sahitam* /
+/ naitac chāntyai sasambhāvano na gacchet\* / // 3.86 //
 
-### Section 70
+/ gato na laṅghayet\* / // 3.87 //
 
-/ satve dānapativaiyyāpṛtyakaragocaragramikopasthāyakānām utkīrtanam* /
+/ na prati<<śūtā>> varṣāvāse nāvāsasya sambandhanam\* / // 3.88 //
 
-### Section 71
+/ na kurvīt\* nāsty asyaikapoṣadhatāyām āvāsayor utthānam\* / // 3.89 //
 
-/ na vahiḥsīmny aruṇodgamayed anadhiṣṭhitam* /
+### Chapter 90
 
-### Section 72
-
-/ [43a1] saptāham adhiṣṭhitam* /
-
-### Section 73
-
-/ saptāham atitiṣṭhe rthe dharmye /
-
-### Section 74
-
-/ tadyathā nāma niryātanavihārapratiṣṭhāpanaśayanāsanadānadhruvabhikṣāprajñapanacaityapratiṣṭhāpayaṣṭidhvajāropaṇapūjākaraṇālacandanakuṃkumasek
-
-dānapāṭhakokṛtyaprativinodanadṛṣṭigatapratinisargapakṣasaṃpattyavasāraṇaparivāsādicatuṣkadānāvarttanaglānapraśvasaneṣu bhikṣoḥ /
-
-### Section 75
-
-/ [43a2] bhikṣuṇyā gurudharmamānāpyadāne ca /
-
-### Section 76
-
-/ brahmacaryopasthānasamvṛteḥ śikṣamāṇāyāḥ /
-
-### Section 77
-
-/ upasaṃpādane ca /
-
-### Section 78
-
-/ atra śrāmaṇerasya /
-
-### Section 79
-
-/ śrāmaṇerikāyāḥ śikṣāsaṃvṛtidāne /
-
-### Section 80
-
-/ śiroveṣṭanarajoharaṇasīmantonnayanajaṭāpaharaṇakuṇḍalabandhaneṣu gṛhigṛhiṇyoḥ /
-
-### Section 81
-
-/ <<vi>>saṃghāvaśeṣagatam anupasaṃpannānāṃ pūrvaṃ /
-
-### Section 82
-
-/ unmajjanam a[43a3]vasāraṇe gṛhigṛhiṇyoḥ /
-
-### Section 83
-
-/ laṅghayed etad bhaktabhaiṣajyopasthāyakābhāve śaktau tair vinā yāpayitum* /
-
-### Section 84
-
-/ śrāmaṇyajīvitabrahmacaryāntarāyasaṃbhāvane /
-
-### Section 85
-
-/ anu<<nava>>lomikacittotpādanapāpikavāgniścāraṇayoḥ bhedāya parākramamāṇe saṃghasya /
-
-### Section 86
-
-/ naitac chāntyai sasambhāvano na gacchet* /
-
-### Section 87
-
-/ gato na laṅghayet* /
-
-### Section 88
-
-/ na prati<<śūtā>> varṣāvāse [43a4] nāvāsasya sambandhanam* /
-
-### Section 89
-
-/ na kurvīt* nāsty asyaikapoṣadhatāyām āvāsayor utthānam* /
-
-### Section 90
-
-/ asty ekalābhatāyāṃ /
+/ asty ekalābhatāyāṃ / // 3.90 //
 
 // vārṣikavastu // 6 //
 
-#### **(Vin_3,7) nidānādigatam /
+### 91\. \*\*(3,7) nidānādigatam /
 
-/ pañcānām api nikāyānām upagantavyatvaṃ /
+/ pañcānām api nikāyānām upagantavyatvaṃ / // 3.91 //
 
-### Section 92
+/ na śuddhānāṃ srāmaṇerāṇāṃ / // 3.92 //
 
-/ na śuddhānāṃ srāmaṇerāṇāṃ /
+/ avārṣikānāñ ca / // 3.93 //
 
-### Section 93
+/ naiṣām eva rūḍhir upagateḥ / // 3.94 //
 
-/ avārṣikānāñ ca /
+/ na grāhyatvaṃ śayanāsanasya / // 3.95 //
 
-### Section 94
+/ nāsatve grāhakasya / // 3.96 //
 
-/ naiṣām eva rūḍhir upagateḥ /
+/ nāsaṃmatena grāhaṇaṃ / // 3.97 //
 
-### Section 95
+/ nānutpāditādau piṭakadharakālikṛtsa<\<dasa>>tvayor asaṃśritatvaṃ / // 3.98 //
 
-/ na grāhyatvaṃ śayanāsanasya /
+/ uṣitatvam anupagatasya sthānāmokṣe / // 3.99 //
 
-### Section 96
+/ nākāśe rūḍhir upagateḥ / // 3.100 //
 
-/ [43a5] nāsatve grāhakasya /
+/ na nāvyutsṛjya prāptapṛthivīm upanibaddhām vā bhūmisthe sthire saṃjanato ntarāpayāyitvam\* / // 3.101 //
 
-### Section 97
+/ dhvansas tad dṛśam abhiniḥsṛtyādharmapakṣasaṃkrāntāv aruṇodgatau na saṃdigdhatāyām\* / // 3.102 //
 
-/ nāsaṃmatena grāhaṇaṃ /
+/ nāntye dhiṣṭhānasya ṣaḍahe rūḍhiḥ / // 3.103 //
 
-### Section 98
+/ dhvanso vagataniṣkārya <\<ta>>syāpratinirvṛtyavasthānayoḥ / // 3.104 //
 
-/ nānutpāditādau piṭakadharakālikṛtsa<<dasa>>tvayor asaṃśritatvaṃ /
+/ paryantaṃ param atra saptāhatvaṃ / // 3.105 //
 
-### Section 99
+/ alabdhaṃ saṃvṛter eṣa paryantaḥ / // 3.106 //
 
-/ uṣitatvam anupagatasya sthānāmokṣe /
+/ anyasya catvāri ṣaḍrātraḥ / // 3.107 //
 
-### Section 100
+/ dānam asyāḥ / // 3.108 //
 
-/ nākāśe rūḍhir upagateḥ /
+/ nāta ūrddhaṃ bahivastavyatā / // 3.109 //
 
-### Section 101
+/ pañcānām api nikāyānām etat\* / // 3.110 //
 
-/ na nāvyutsṛjya prāptapṛthivīm upanibaddhām vā bhūmisthe sthire saṃjanato ntarāpayāyitvam* /
+/ antaḥsīmny asya rūḍhiḥ / // 3.111 //
 
-### Section 102
+/ bhikṣoḥ purastāt\* / // 3.112 //
 
-/ dhvansas tad dṛśam abhiniḥsṛtyādharmapakṣasaṃkrāntāv aruṇodgatau [43a6] na saṃdigdhatāyām* /
+/ anāśaṃkyam anākṣiptatvaṃ tīrthyasya dṛṣṭer vivecanārthaṃ jñāteḥ karaṇīyenāgamādhigamayor ātmanaḥ kāṃkṣāvinodanārthaṃ gamanāyaitatkṛteḥ / // 3.113 //
 
-### Section 103
+/ anu<\<t\*>>kṣaipyatvam upagatatāsthasya / // 3.114 //
 
-/ nāntye dhiṣṭhānasya ṣaḍahe rūḍhiḥ /
+### Chapter 115
 
-### Section 104
+/ nidarśanaṃ vāsaḥ / // 3.115 //
 
-/ dhvanso vagataniṣkārya <<ta>>syāpratinirvṛtyavasthānayoḥ /
+// nidānādigatam\* // 7 // // samāptañ ca vārṣikavastu // 3 //
 
-### Section 105
+### Vastu 4
 
-/ paryantaṃ param atra saptāhatvaṃ /
+### 1\. \*4. pravāraṇavastu /
 
-### Section 106
+### \*\*(4,1) pravāraṇāvidhiḥ /
 
-/ alabdhaṃ saṃvṛter eṣa paryantaḥ /
+/ na maunaṃ samādadīta / // 4.1 //
 
-### Section 107
+/ śuddhim uktyor anena pratyavagatau sthūlātyayaḥ / // 4.2 //
 
-/ anyasya catvāri ṣaḍrātraḥ /
+/ dṛṣṭasrutapariśaṅkābhiḥ varṣoṣitaḥ saṃgha pravārayet\* / // 4.3 //
 
-### Section 108
+/ paścime hni varṣāṇāṃ / // 4.4 //
 
-/ dānam asyāḥ /
+/ gocarā rocayeyuḥ / // 4.5 //
 
-### Section 109
+/ yataḥ prabhṛti kelāyanam iyatbhiḥ divasaiḥ saṃghasya pravāraṇā bhaviṣyati yuṣmākam ārocitam bhavatv iti / // 4.6 //
 
-/ nāta ūrddhaṃ bahivastavyatā /
+/ vihārasya maṇḍanam\* / // 4.7 //
 
-### Section 110
+/ kūṭāgārāṇāṃ bandhanam\* / // 4.8 //
 
-/ pañcānām api nikāyānām etat* /
+/ rāhānāṃ citraṇaṃ stūpānāṃ moccanamolanaṃ ca / // 4.9 //
 
-### Section 111
+/ siddhāsanasya maṇḍanam\* / // 4.10 //
 
-/ antaḥsī[43b1]mny asya rūḍhiḥ /
+/ adya sarvarātrikaṃ dharmaśravaṇaṃ bhaviṣyati tatra yuṣmābhiḥ sāmagrī deyeti gocarārocya sūtravinayamātrakadharair adhiṣṭacaturdaśyāṃ sarvarātrikadharmaśravaṇadāpanam\* / // 4.11 //
 
-### Section 112
+/ parasyāntaiḥ prākkarmato dhamyayā viniścayakathayā rātrer atināmanam\* / // 4.12 //
 
-/ bhikṣoḥ purastāt* /
+/ prāgaruṇasaṃbhedā<\<t>> pravāraṇāt karma / // 4.13 //
 
-### Section 113
+/ pravāraṇakaṃ saṃmanyeran\* bhikṣuṃ / // 4.14 //
 
-/ anāśaṃkyam anākṣiptatvaṃ tīrthyasya dṛṣṭer vivecanārthaṃ jñāteḥ karaṇīyenāgamādhigamayor ātmanaḥ kāṃkṣāvinodanārthaṃ gamanāyaitatkṛteḥ /
+/ apāraṇe nekaṃ / // 4.15 //
 
-### Section 114
+/ nyāyam atrāṃśasaḥ paṃktau vyāpāraṇaṃ / // 4.16 //
 
-/ anu<<t*>>kṣaipyatvam upagatatāsthasya /
+/ darbhānasau cārayet\* / // 4.17 //
 
-### Section 115
+/ pravāraṇaṃ pratyanyena saṃghasya jñapanam\* / // 4.18 //
 
-/ nidarśanaṃ vāsaḥ /
+/ pratibhikṣvā pravāraṇāt puratas tiṣṭhet\* / // 4.19 //
 
-// nidānādigatam* // 7 //
-// samāptañ ca vārṣikavastu // 3 //
+/ tasmai pravāraṇaṃ triḥ / // 4.20 //
 
-### Section 4
+/ dvis tāvatā glāna(na)klāntiśayanāsanasaṃbhedakālātikrāntisambādhasnaṃpattisaṃbhāvane / // 4.21 //
 
-#### *Vin_4. pravāraṇavastu /
+/ tāvatāpi sakṛt\* / // 4.22 //
 
-#### **(Vin_4,1) pravāraṇāvidhiḥ /
+/ tenāparasmai niṣṭhitāyāṃ paṃktau / // 4.23 //
 
-/ na maunaṃ samādadīta /
+/ abhāve nyasmai / // 4.24 //
 
-### Section 2
+### Chapter 25
 
-/ śuddhi[43b2]m uktyor anena pratyavagatau sthūlātyayaḥ /
-
-### Section 3
-
-/ dṛṣṭasrutapariśaṅkābhiḥ varṣoṣitaḥ saṃgha pravārayet* /
-
-### Section 4
-
-/ paścime hni varṣāṇāṃ /
-
-### Section 5
-
-/ gocarā rocayeyuḥ /
-
-### Section 6
-
-/ yataḥ prabhṛti kelāyanam iyatbhiḥ divasaiḥ saṃghasya pravāraṇā bhaviṣyati yuṣmākam ārocitam bhavatv iti /
-
-### Section 7
-
-/ vihārasya maṇḍanam* /
-
-### Section 8
-
-/ kūṭāgārāṇāṃ bandhanam* /
-
-### Section 9
-
-/ rāhānāṃ ci[43b3]traṇaṃ stūpānāṃ moccanamolanaṃ ca /
-
-### Section 10
-
-/ siddhāsanasya maṇḍanam* /
-
-### Section 11
-
-/ adya sarvarātrikaṃ dharmaśravaṇaṃ bhaviṣyati tatra yuṣmābhiḥ sāmagrī deyeti gocarārocya sūtravinayamātrakadharair adhiṣṭacaturdaśyāṃ sarvarātrikadharmaśravaṇadāpanam* /
-
-### Section 12
-
-/ parasyāntaiḥ prākkarmato dhamyayā viniścayakathayā rātrer atināmanam* /
-
-### Section 13
-
-/ prāgaruṇasaṃ[43b4]bhedā<<t>> pravāraṇāt karma /
-
-### Section 14
-
-/ pravāraṇakaṃ saṃmanyeran* bhikṣuṃ /
-
-### Section 15
-
-/ apāraṇe nekaṃ /
-
-### Section 16
-
-/ nyāyam atrāṃśasaḥ paṃktau vyāpāraṇaṃ /
-
-### Section 17
-
-/ darbhānasau cārayet* /
-
-### Section 18
-
-/ pravāraṇaṃ pratyanyena saṃghasya jñapanam* /
-
-### Section 19
-
-/ pratibhikṣvā pravāraṇāt puratas tiṣṭhet* /
-
-### Section 20
-
-/ tasmai pravāraṇaṃ triḥ /
-
-### Section 21
-
-/ dvis tāvatā glāna(na)klāntiśayanāsanasaṃbhedakālātikrānti[43b5]sambādhasnaṃpattisaṃbhāvane /
-
-### Section 22
-
-/ tāvatāpi sakṛt* /
-
-### Section 23
-
-/ tenāparasmai niṣṭhitāyāṃ paṃktau /
-
-### Section 24
-
-/ abhāve nyasmai /
-
-### Section 25
-
-/ sarvasaṃghena prativārite etat tvasya saṃghe nivedanam* /
+/ sarvasaṃghena prativārite etat tvasya saṃghe nivedanam\* / // 4.25 //
 
 / sādhu pravāritaṃ suṣṭhu pravāritam iti /
 
-### Section 26
+/ sarve samarthayeyuḥ / // 4.26 //
 
-/ sarve samarthayeyuḥ /
+### Chapter 27
 
-### Section 27
+/ yena tenāsūceḥ / // 4.27 //
 
-/ yena tenāsūceḥ /
+/ svakyena vastunā vastapravāraṇam ārabheta vacanato gṛhītvā<\<ta>>ḥ saṃghena labhyaṃ bhadantā evaṃ rūpeṇāpi vastunā varṣoṣitam bhikṣusaṃghaṃ pravārayitum iti /
 
-/ svakyena vastunā vastapravāraṇam ārabheta vacanato gṛhītvā<<ta>>ḥ [43b6] saṃghena labhyaṃ bhadantā evaṃ rūpeṇāpi vastunā varṣoṣitam
+/ ataḥ śrāmaṇerān\* pravārayet\* / // 4.28 //
 
-bhikṣusaṃghaṃ pravārayitum iti /
+/ tato bhikṣuṇīḥ / // 4.29 //
 
-### Section 28
+/ pravāritatvam adhiṣṭhāya gatasyārvāktatpravāraṇāyāsahakṛtau / // 4.30 //
 
-/ ataḥ śrāmaṇerān* pravārayet* /
+/ na striyāṃ parivṛtyāpi / // 4.31 //
 
-### Section 29
+/ aśakyatāyām avasthātuṃ bhāgaprāptaṃ bhikṣum avalokayet gaṇapravāraṇena / // 4.32 //
 
-/ tato bhikṣuṇīḥ /
+/ / /pravārayed antarvarṣa prakramiṣyan\* karaṇīyena / // 4.33 //
 
-### Section 30
+/ sthāpayitvāpi vastupudgalam ubhayam vā / // 4.34 //
 
-/ pravāritatvam adhiṣṭhāya gatasyārvāktatpravāraṇāyāsahakṛtau /
+/ pratīccheyur eṇām / // 4.35 //
 
-### Section 31
+### Chapter 36
 
-/ na striyāṃ parivṛtyāpi /
+/ sthāpanena nantyatām upanīya / // 4.36 //
 
-### Section 32
+/ na haiva vayam āyusmann ity arthaṃ sanniṣaṇṇāḥ sannipattitāḥ kaccid āyusman\* vastu sthāpayen na putgalam ity api tu śīlaviśuddhyarthaṃ poṣadha ukto bhagavatā dharmathiśuddhyarthaṃ pravāraṇā saāced ākāṃkṣasi pravārayeti /
 
-/ aśakyatāyām avasthātuṃ bhāgaprāptaṃ bhikṣum avalokayet
+/ putgagalaṃ sthāpayen na na vastv iti vastu sthāpayet\* putgalañ ceti abhaṅgaḥ pratīṣṭaiḥ vyapalāpe sthāpanasya pratīṣṭatāyā sthāpitasya vā / // 4.37 //
 
-gaṇapravāraṇena /
+/ naivaṃvidhaṃ kiñcid astītivāde mṛṣātvam atra pūrvasyāsya vā / // 4.38 //
 
-### Section 33
+/ kalikṛtāñ cet bhikṣūṇām āganam upagatāḥ śṛṇuyuḥ dvitripoṣadhātikrāntiś cet pravārayeyuḥ / // 4.39 //
 
-/ [44a1] / /pravārayed antarvarṣa prakramiṣyan* karaṇīyena /
+/ asaṃpattau yañca pāṇimaṇḍakāni saṃmanyeran\* / // 4.40 //
 
-### Section 34
+/ vākyasvalpakena pratyutgamya pātracīvarapratiśamanaṃ layanam ālaṃkakūṭāgāroddeśaḥ / // 4.41 //
 
-/ sthāpayitvāpi vastupudgalam ubhayam vā /
+/ snātrasnehalābhakaraṇaṃ / // 4.42 //
 
-### Section 35
+/ karaṇadharmaśravaṇadā(da)nam ity eṣāṃ pralobhanāni prayuñjīran\* asaṃpattāv ātmībhāvasya poṣadhaṃ kurvīran\* maṇḍalakeṣu / // 4.43 //
 
-/ pratīccheyur eṇām /
+/ nanu yuṣmākam adya pravāraṇeti bruvāṇānām āgamayatāyuṣmantāgantukā yūyaṃ naivāsikā anenārtheneti prativadeyuḥ / // 4.44 //
 
-### Section 36
+### Chapter 45
 
-/ sthāpanena nantyatām upanīya /
-
-/ na haiva vayam āyusmann ity arthaṃ sanniṣaṇṇāḥ sannipattitāḥ kaccid āyusman* vastu sthāpayen na putgalam ity api tu śīlaviśuddhyarthaṃ poṣadha ukto bhagavatā dharmathiśuddhyarthaṃ pravāraṇā saāced ākāṃ[44a2]kṣasi pravārayeti /
-
-### Section 37
-
-/ putgagalaṃ sthāpayen na na vastv iti vastu sthāpayet* putgalañ ceti
-
-abhaṅgaḥ pratīṣṭaiḥ vyapalāpe sthāpanasya pratīṣṭatāyā sthāpitasya vā /
-
-### Section 38
-
-/ naivaṃvidhaṃ kiñcid astītivāde mṛṣātvam atra pūrvasyāsya vā /
-
-### Section 39
-
-/ kalikṛtāñ cet bhikṣūṇām āganam upagatāḥ śṛṇuyuḥ dvitripoṣadhātikrāntiś cet pravārayeyuḥ /
-
-### Section 40
-
-/ asaṃpattau yañca [44a3] pāṇimaṇḍakāni saṃmanyeran* /
-
-### Section 41
-
-/ vākyasvalpakena pratyutgamya pātracīvarapratiśamanaṃ layanam ālaṃkakūṭāgāroddeśaḥ /
-
-### Section 42
-
-/ snātrasnehalābhakaraṇaṃ /
-
-### Section 43
-
-/ karaṇadharmaśravaṇadā(da)nam ity eṣāṃ pralobhanāni prayuñjīran* asaṃpattāv ātmībhāvasya poṣadhaṃ kurvīran* maṇḍalakeṣu /
-
-### Section 44
-
-/ nanu yuṣmākam adya pravāraṇeti bruvāṇā[44a4]nām āgamayatāyuṣmantāgantukā yūyaṃ naivāsikā anenārtheneti prativadeyuḥ /
-
-### Section 45
-
-/ prakrānteṣu pravāraṇām /
+/ prakrānteṣu pravāraṇām / // 4.45 //
 
 // pravāraṇāvastu // 1 //
 
-#### **(Vin_4,2) kṣudrakādigatam /
+### 46\. \*\*(4,2) kṣudrakādigatam /
 
-/ nākṛtakṣamaṇaḥ sāntarasya pravārayet* /
+/ nākṛtakṣamaṇaḥ sāntarasya pravārayet\* / // 4.46 //
 
-### Section 47
+/ daśārddhamāsena bhaviṣyattāyām asyās tatkālaḥ / // 4.47 //
 
-/ daśārddhamāsena bhaviṣyattāyām asyās tatkālaḥ /
+/ saptāṣṭair ity aparaḥ / // 4.48 //
 
-### Section 48
+/ na sannipātaḥ / // 4.49 //
 
-/ saptāṣṭair ity aparaḥ /
+/ nāsāvakṣāntvānākṛtasaṃmodanasaṃnihitānāṃ sarvas tadā / // 4.50 //
 
-### Section 49
+/ na ruṣitaṃ kṣamayet\* / // 4.51 //
 
-/ na sannipātaḥ /
+/ na bhikṣuṇī bhikṣuṃ bahirāvāsāt\* / // 4.52 //
 
-### Section 50
+/ na pādayor nipatya / // 4.53 //
 
-/ nāsāvakṣāntvānākṛtasaṃmodanasaṃni[44a5]hitānāṃ sarvas tadā /
+/ kṣānte niyatya gamanaṃ / // 4.54 //
 
-### Section 51
+/ naināṃ kṣamayan\*tīmanādṛ(dṛ)tya bhikṣur gacchet\* / // 4.55 //
 
-/ na ruṣitaṃ kṣamayet* /
+/ na vilaṃghayet\* / // 4.56 //
 
-### Section 52
+/ saṃjñapteḥ kṣamanīyasya purastād dāpanam abhijñāna / // 4.57 //
 
-/ na bhikṣuṇī bhikṣuṃ bahirāvāsāt* /
+/ nāniṣṭāv upāyaparyeṣaṇaṃ nāpadyet\* / // 4.58 //
 
-### Section 53
+/ na cīrayet\* / // 4.59 //
 
-/ na pādayor nipatya /
+/ na paryavasthānāpagatin nodīkṣet\* / // 4.60 //
 
-### Section 54
+### Chapter 61
 
-/ kṣānte niyatya gamanaṃ /
+/ na kṣamyamāṇo na kṣameta / // 4.61 //
 
-### Section 55
+// kṣudrakādigataṃ // 2 // // samāptañ ca pravāraṇavastu // 4 //
 
-/ naināṃ kṣamayan*tīmanādṛ(dṛ)tya bhikṣur gacchet* /
+### Vastu 5
 
-### Section 56
+### 1\. \*5. kaṭhinavastu /
 
-/ na vilaṃghayet* /
+### \*\*(5,1) kṣudrakādigatam /
 
-### Section 57
+/ āstrīṇvīran\* kaṭhinam\* / // 5.1 //
 
-/ saṃjñapteḥ kṣamanīyasya purastād dāpanam abhijñāna /
+/ yathā trayam evam āstīrṇasya paraṃparabhojanam api nirdoṣaṃ gaṇabhojanaman āmantryagrāmapraveśaś cīvaravijñapanañ ca / // 5.2 //
 
-### Section 58
+/ sādhāraṇyam asya śiṣṭaiḥ lābhasya / // 5.3 //
 
-/ nāniṣṭāv upāyaparyeṣaṇaṃ nāpadyet* /
+/ anutthānam asyāvārṣikachinnavarṣapaścimavarṣasthānāntaroṣitavarṣeṣu bhūmyantarastheṣu ca / // 5.4 //
 
-### Section 59
+/ viṣṭhānam etat prāptau / // 5.5 //
 
-/ na cīrayet* /
+/ bhāgino vyantyaśrāmaṇerabhūmyantarasthālābhe / // 5.6 //
 
-### Section 60
+/ notkṣiptaḥ / // 5.7 //
 
-/ na parya[44a6]vasthānāpagatin nodīkṣet* /
+/ tattāprāptivad adharmapakṣeṣu yāto bhinneṣu / // 5.8 //
 
-### Section 61
+/ maulakālapravāraṇaparyantavarṣānimittakāstārakādinaparyantasambandhī cīvaralābhasaṃkhyaṃ ca tricīvaram / // 5.9 //
 
-/ na kṣamyamāṇo na kṣameta /
+/ sāṃghikam amṛditam avilikhitam apailotikam / // 5.10 //
 
-// kṣudrakādigataṃ // 2 //
-// samāptañ ca pravāraṇavastu // 4 //
+/ na na varṇitakam\* / // 5.11 //
 
-### Section 5
+/ aparibhuktaṃ / // 5.12 //
 
-#### *Vin_5. kaṭhinavastu /
+/ dṛḍham\* / // 5.13 //
 
-#### **(Vin_5,1) kṣudrakādigatam /
+/ asaṃbandhānimapaṭṭikagaṇḍūṣakattaḍhikapariṣaṇḍana / // 5.14 //
 
-/ āstrīṇvīran* kaṭhinam* /
+/ anaiḥsargikasantatipraskannagatapratyāgatam\* / // 5.15 //
 
-### Section 2
+/ chinnasyūtam\* / // 5.16 //
 
-/ yathā trayam evam āstīrṇasya paraṃparabhojanam api nirdoṣaṃ gaṇabhojanaman āmantryagrāmapraveśaś cīvaravijñapanañ ca /
+/ niṣṭhitaṃ pañcakaṃ / // 5.17 //
 
-### Section 3
+/ uttare vā / // 5.18 //
 
-/ sādhāraṇyam asya śiṣṭaiḥ lābhasya /
+/ anāstīrṇapūrvañ ca / // 5.19 //
 
-### Section 4
+/ āstīrṇam\* / // 5.20 //
 
-/ anutthānam asyāvārṣi[44b1]kachinnavarṣapaścimavarṣasthānāntaroṣitavarṣeṣu bhūmyantarastheṣu ca /
+/ anekam api / // 5.21 //
 
-### Section 5
+/ yāvat tadāstārakaḥ / // 5.22 //
 
-/ viṣṭhānam etat prāptau /
+/ cīvarāntarādhiṣṭhānam etat tasmād uddhṛtyādhiṣṭhitāni / // 5.23 //
 
-### Section 6
+/ rocayeran\* sāmagryām\* / // 5.24 //
 
-/ bhāgino vyantyaśrāmaṇerabhūmyantarasthālābhe /
+/ anuṣitam\* / // 5.25 //
 
-### Section 7
+/ saṃmanyerann antaḥsīmni / // 5.26 //
 
-/ notkṣiptaḥ /
+/ āstārakañ ca / // 5.27 //
 
-### Section 8
+/ yatrāsyotthānam\* / // 5.28 //
 
-/ tattāprāptivad adharmapakṣeṣu yāto bhinneṣu /
+/ tasmai dadīta jñapty ādhāvanasyūtirañjaneṣv asau pūrvaṃgamaḥ syāt\* / // 5.29 //
 
-### Section 9
+/ dvitrānuṣṭhānena / // 5.30 //
 
-/ maulakālapravāraṇaparyantavarṣānimittakāstārakādinaparyantasambandhī cīvaralābhasaṃkhyaṃ ca tricīvaram /
+/ niṣṭhitaṃ saṃpattau dvitrāṇāṃ svayaṃ sūcīpadakānāṃ dānam\* / // 5.31 //
 
-### Section 10
+/ ādānasvayaṃkṛti tad anteṣv āstāriṣyāmy āstṛṇomy āstṛtaṃ mayeti yathāsaṃkhyaṃ cittasyotpādanam\* / // 5.32 //
 
-/ sāṃghikam amṛditam avi[44b2]likhitam apailotikam /
+/ nādyasya hānāv anutthānam\* / // 5.33 //
 
-### Section 11
+/ śvo ham āyuṣmantaḥ kaṭhinam āstariṣyāmi yuṣmābhiḥ svakasvakāni cīvarāṇy uddhartavyāniīti sāmagryām ārocanam\* / // 5.34 //
 
-/ na na varṇitakam* /
+/ sannipātagatānuṣṭhānam\* / // 5.35 //
 
-### Section 12
+/ gandhapuṣpārcitaṃ surabhidhūpadhūpita cāṃgeripaṭalakastham ekaṃ trivānekam ādāya vṛddhānte vasthitenāstṛtes sampādanaṃ pratipadiḥ / // 5.36 //
 
-/ aparibhuktaṃ /
+/ kārtikasya / // 5.37 //
 
-### Section 13
+/ trir uktyā / // 5.38 //
 
-/ dṛḍham* /
+/ āstṛṇomīti / // 5.39 //
 
-### Section 14
+/ pratibhikṣum agrataḥ sthitvā āstṛtamiti nivedanam / // 5.40 //
 
-/ asaṃbandhānimapaṭṭikagaṇḍūṣakattaḍhikapariṣaṇḍana /
+/ sādhv āstṛtaṃ suṣṭhv āstṛtaṃ yo tra lābhaś cānuśaṃsaś ca so 'smākamitītaraḥ / // 5.41 //
 
-### Section 15
+/ pratyanubhūtivad asyānumodanam\* / // 5.42 //
 
-/ anaiḥsargikasantatipraskannagatapratyāgatam* /
+/ sammukhībhūtena / // 5.43 //
 
-### Section 16
+/ kālena kāla śoṣayed ātāpayet\* sphoṭayet\* / // 5.44 //
 
-/ chinnasyūtam* /
+/ na dhūmarajogāre sthāpayet\* / // 5.45 //
 
-### Section 17
+/ na rājñaḥ / // 5.46 //
 
-/ niṣṭhitaṃ pañcakaṃ /
+/ nāto vipravaset\* / // 5.47 //
 
-### Section 18
+/ nādāyānyatra gacchet\* / // 5.48 //
 
-/ uttare vā /
+/ nāśucikuṭim\* praviśet\* / // 5.49 //
 
-### Section 19
+/ abhyavakāśe tiṣṭhet\* / // 5.50 //
 
-/ anāstīrṇapūrvañ ca /
+/ dvividha uddhāraḥ svayaṃ vivartīkṛtṛmaś ca / // 5.51 //
 
-### Section 20
+/ svayam vivṛttiḥ prāpto sīmāntarasya kaṭhinena / // 5.52 //
 
-/ āstīrṇam* /
+/ udgatau niradhiṣṭhatre kartv antaḥsīmno 'raṇasya / // 5.53 //
 
-### Section 21
+/ vicchede tanmaṇḍalāntarbhāvasya / // 5.54 //
 
-/ anekam api /
+/ tam atra prati / // 5.55 //
 
-### Section 22
+/ sīmātikrāntāv asya saṃpattiḥ / // 5.56 //
 
-/ yāvat tadāstārakaḥ /
+/ apratyāgamanacittena / // 5.57 //
 
-### Section 23
+/ asya cotpattau bahiḥsīmni / // 5.58 //
 
-/ cīvarāntarā[44b3]dhiṣṭhānam etat tasmād uddhṛtyādhiṣṭhitāni /
+/ abhāve cīvarakaraṇābhiprayeṇānusyūtes tad eva / // 5.59 //
 
-### Section 24
+/ kariṣyattā vichittau bhāve / // 5.60 //
 
-/ rocayeran* sāmagryām* /
+/ patyāgateṣa / // 5.61 //
 
-### Section 25
+/ traye kariṣyamāṇasyaitat saṃsthānam āśāsamucchede prārabdhanaṣṭau niṣṭhāna iti / // 5.62 //
 
-/ anuṣitam* /
+/ uddhartṛniścayavad vimatiḥ / // 5.63 //
 
-### Section 26
+/ na karmaṇo nyaṅ kāram anuttiṣṭheyuḥ / // 5.64 //
 
-/ saṃmanyerann antaḥsīmni /
+/ phālgunī tatkālaḥ / // 5.65 //
 
-### Section 27
+/ antarā / // 5.66 //
 
-/ āstārakañ ca /
+/ muṣitakārthatāyām arvācīno pi / // 5.67 //
 
-### Section 28
+/ āśruter asminn ananubhūtevan taṃ pratyanuvṛttir anuśaṃse / // 5.68 //
 
-/ yatrāsyotthānam* /
+/ asatve nusyūteḥ / // 5.69 //
 
-### Section 29
+/ āchitteḥ matve / // 5.70 //
 
-/ tasmai dadīta jñapty ādhāvanasyūtirañjaneṣv asau pūrvaṃgamaḥ syāt* /
+### Chapter 71
 
-### Section 30
-
-/ dvitrānuṣṭhānena /
-
-### Section 31
-
-/ niṣṭhitaṃ saṃpattau dvitrāṇāṃ svayaṃ sūcīpadakānāṃ dānam* /
-
-### Section 32
-
-/ ādānasvayaṃkṛti tad anteṣv āstā[44b4]riṣyāmy āstṛṇomy āstṛtaṃ mayeti yathāsaṃkhyaṃ cittasyotpādanam* /
-
-### Section 33
-
-/ nādyasya hānāv anutthānam* /
-
-### Section 34
-
-/ śvo ham āyuṣmantaḥ kaṭhinam āstariṣyāmi yuṣmābhiḥ svakasvakāni cīvarāṇy uddhartavyāniīti sāmagryām ārocanam* /
-
-### Section 35
-
-/ sannipātagatānuṣṭhānam* /
-
-### Section 36
-
-/ gandhapuṣpārcitaṃ surabhidhūpadhūpita cāṃgeripaṭalakastham ekaṃ trivānekam ādāya vṛddhā[44b5]nte vasthitenāstṛtes sampādanaṃ pratipadiḥ /
-
-### Section 37
-
-/ kārtikasya /
-
-### Section 38
-
-/ trir uktyā /
-
-### Section 39
-
-/ āstṛṇomīti /
-
-### Section 40
-
-/ pratibhikṣum agrataḥ sthitvā āstṛtamiti nivedanam /
-
-### Section 41
-
-/ sādhv āstṛtaṃ suṣṭhv āstṛtaṃ yo tra lābhaś cānuśaṃsaś ca so 'smākamitītaraḥ /
-
-### Section 42
-
-/ pratyanubhūtivad asyānumodanam* /
-
-### Section 43
-
-/ sammukhībhūtena /
-
-### Section 44
-
-/ kālena kāla śoṣayed ātāpayet* sphoṭayet* /
-
-### Section 45
-
-/ na dhūmarajogāre [44b6] sthāpayet* /
-
-### Section 46
-
-/ na rājñaḥ /
-
-### Section 47
-
-/ nāto vipravaset* /
-
-### Section 48
-
-/ nādāyānyatra gacchet* /
-
-### Section 49
-
-/ nāśucikuṭim* praviśet* /
-
-### Section 50
-
-/ abhyavakāśe tiṣṭhet* /
-
-### Section 51
-
-/ dvividha uddhāraḥ svayaṃ vivartīkṛtṛmaś ca /
-
-### Section 52
-
-/ svayam vivṛttiḥ prāpto sīmāntarasya kaṭhinena /
-
-### Section 53
-
-/ udgatau niradhiṣṭhatre kartv antaḥsīmno 'raṇasya /
-
-### Section 54
-
-/ vicchede tanmaṇḍalāntarbhāvasya /
-
-### Section 55
-
-/ tam atra prati /
-
-### Section 56
-
-/ [45a1] sīmātikrāntāv asya saṃpattiḥ /
-
-### Section 57
-
-/ apratyāgamanacittena /
-
-### Section 58
-
-/ asya cotpattau bahiḥsīmni /
-
-### Section 59
-
-/ abhāve cīvarakaraṇābhiprayeṇānusyūtes tad eva /
-
-### Section 60
-
-/ kariṣyattā vichittau bhāve /
-
-### Section 61
-
-/ patyāgateṣa /
-
-### Section 62
-
-/ traye kariṣyamāṇasyaitat saṃsthānam āśāsamucchede prārabdhanaṣṭau niṣṭhāna iti /
-
-### Section 63
-
-/ uddhartṛniścayavad vimatiḥ /
-
-### Section 64
-
-/ na karmaṇo nyaṅ kāram anu[45a2]ttiṣṭheyuḥ /
-
-### Section 65
-
-/ phālgunī tatkālaḥ /
-
-### Section 66
-
-/ antarā /
-
-### Section 67
-
-/ muṣitakārthatāyām arvācīno pi /
-
-### Section 68
-
-/ āśruter asminn ananubhūtevan taṃ pratyanuvṛttir anuśaṃse /
-
-### Section 69
-
-/ asatve nusyūteḥ /
-
-### Section 70
-
-/ āchitteḥ matve /
-
-### Section 71
-
-/ nānuddhṛte sarveṣāṃ tātkālikaṃ lābhaṃ bhājayet* /
+/ nānuddhṛte sarveṣāṃ tātkālikaṃ lābhaṃ bhājayet\* / // 5.71 //
 
 // kaṭhinavastu // 1 //
 
-#### **(Vin_5,2) pṛcchāgatam /
+### 72\. \*\*(5,2) pṛcchāgatam /
 
-/ yathāpravāraṇam āstāraḥ /
+/ yathāpravāraṇam āstāraḥ / // 5.72 //
 
-### Section 73
+/ nāpoṣadhānte / // 5.73 //
 
-/ nāpoṣadhānte /
+/ uddhāraś ca / // 5.74 //
 
-### Section 74
+/ taddinatvam asya / // 5.75 //
 
-/ uddhāraś ca /
+/ uddhṛtatvaṃ punaḥ poṣadhe kṛtau / // 5.76 //
 
-### Section 75
+/ pṛthag asyāstīrya bhinneṣu saṃpattiḥ / // 5.77 //
 
-/ taddinatvam a[45a3]sya /
+/ dharmavādināṃ sa tadyāstāraḥ / // 5.78 //
 
-### Section 76
+/ kṛte py atretarair eṣām āvāse lābhe rhatvam\* / // 5.79 //
 
-/ uddhṛtatvaṃ punaḥ poṣadhe kṛtau /
+/ notkṣiptakānāṃ prakṛtisthakāvāse syotthānam\* / // 5.80 //
 
-### Section 77
+/ bhāvasan niveśanam āstāraḥ / // 5.81 //
 
-/ pṛthag asyāstīrya bhinneṣu saṃpattiḥ /
+/ bhavati chandadānavaśāt sahitena karaṇīyasya śiṣṭaiḥ kṛtau kṛtatvam\* / // 5.82 //
 
-### Section 78
+/ tad apacyutir uddhāraḥ / // 5.83 //
 
-/ dharmavādināṃ sa tadyāstāraḥ /
+/ tasmād adatvā cchandaṃ svapnasamāpatyoḥ saṃniṣaṇṇe syānutthānam āstārasyoddhṛteś ca prāk śruvaṇāt\* / // 5.84 //
 
-### Section 79
+/ uṣitatvam ekasīmatāyāṃ tatrāvāsāntaroṣitānām āstāre / // 5.85 //
 
-/ kṛte py atretarair eṣām āvāse lābhe rhatvam* /
+/ tatsthānatvam āstārakāle syām asya / // 5.86 //
 
-### Section 80
+/ yat tad āstṛtya pṛthak sīmakaraṇe cāsya sthānam\* / // 5.87 //
 
-/ notkṣiptakānāṃ prakṛtisthakāvāse syotthānam* /
+/ pratyāvāsaṃ pṛthaktve syaiṣām uddhāraḥ / // 5.88 //
 
-### Section 81
+/ pratipakṣaṃ bhinnatāyām\* / // 5.89 //
 
-/ bhāvasan niveśanam āstāraḥ /
+/ nānuddhṛtir anāstāroddhāraḥ / // 5.90 //
 
-### Section 82
+/ nānutthānakatvād apūrakatvaṃ / // 5.91 //
 
-/ bhavati chandadānavaśāt sahitena karaṇīyasya śiṣṭaiḥ kṛtau kṛtatvam* /
+/ nānāstāratvād uddhāre / // 5.92 //
 
-### Section 83
+/ nirdoṣam āstṛtakaṭhinasya / // 5.93 //
 
-/ tad apacyutir uddhāraḥ /
+### Chapter 94
 
-### Section 84
+/ vināsāṃghāṭyā grāmapraveśādy āśṛṅgāṭake niṣādāt\* / // 5.94 //
 
-/ tasmād a[45a4]datvā cchandaṃ svapnasamāpatyoḥ saṃniṣaṇṇe syānutthānam āstārasyoddhṛteś ca prāk śruvaṇāt* /
+// kaṭhinavastuni pṛcchāgatam\* // 2 // // samāptañ ca kaṭhinavastu // 5 //
 
-### Section 85
+### Vastu 6
 
-/ uṣitatvam ekasīmatāyāṃ tatrāvāsāntaroṣitānām āstāre /
+### 1\. \*6, cīvaravastu /
 
-### Section 86
+### \*\*(6,1) cīvaravastu /
 
-/ tatsthānatvam āstārakāle syām asya /
+/ nāśastralūnaṃ vāsaḥ paribhuñjīta / // 6.1 //
 
-### Section 87
+/ chinnasyūtaṃ cīvaratvāyādhiṣṭhet / // 6.2 //
 
-/ yat tad āstṛtya pṛthak sīmakaraṇe cāsya sthānam* /
+/ bhakticitratāśeṣasamamadhyānyat tadgatapatramukhatvaparimaṇḍitatveḥ / // 6.3 //
 
-### Section 88
+/ antaravāsa uttaravāsaṃgaṃ saṃghāṭīñ ca / // 6.4 //
 
-/ pratyāvāsaṃ pṛthaktve syaiṣām uddhāraḥ /
+/ kūsulakasaṃghakṣike ca yat tadvidhe bhikṣuṇī / // 6.5 //
 
-### Section 89
+/ matasaṃbhave yācñāyāpi / // 6.6 //
 
-/ pratipakṣaṃ bhinnatāyām* /
+/ naitad vihāsarutodgatim āgamayet / // 6.7 //
 
-### Section 90
+/ rohaty anyāsaṃpattāvaraktakasyādhiṣṭhānaṃ / // 6.8 //
 
-/ nānuddhṛtir anā[45a5]stāroddhāraḥ /
+/ achinnakasya ca / // 6.9 //
 
-### Section 91
+/ āsevakānām atra dānaṃ saṃbhavaś cet / // 6.10 //
 
-/ nānutthānakatvād apūrakatvaṃ /
+/ āgārikavidhasya ca / // 6.11 //
 
-### Section 92
+/ namatakocavaprāvārasthūlakambalapailātikam acchinnam āsaivakadānasūtam / // 6.12 //
 
-/ nānāstāratvād uddhāre /
+/ tatkṣaṇād evāśucimrakṣaṇaṃ sampattau śayanāsanaṃ śocayeta / // 6.13 //
 
-### Section 93
+/ nainaṃ sāṃghikam akhaṭamaṃcapīṭhamapratyāstṛtamatenāniṣādāt saṃvaraṇaṃ vā dattāntarddhānam upabhuñjīta / // 6.14 //
 
-/ nirdoṣam āstṛtakaṭhinasya /
+/ sarvañ ca citram abhūyo vinaṣṭaṃ / // 6.15 //
 
-### Section 94
+/ na kalpabhūtena malavavatā vā / // 6.16 //
 
-/ vināsāṃghāṭyā grāmapraveśādy āśṛṅgāṭake niṣādāt* /
+/ dhāraṇaṃ pratyāstaraṇasya yena ekapuṭaṃ nyāyyam / // 6.17 //
 
-// kaṭhinavastuni pṛcchāgatam* // 2 //
-// samāptañ ca kaṭhinavastu // 5 //
+/ dvipuṭaṃ pailotikam / // 6.18 //
 
-### Section 6
+/ akalpikaṃ citropacitraṃ / // 6.19 //
 
-#### *Vin_6, cīvaravastu /
+/ patramukham asya kurvīt\* / // 6.20 //
 
-#### **(Vin_6,1) cīvaravastu /
+/ adhas tṛtīyabhāgādau / // 6.21 //
 
-/ nāśastralūnaṃ vāsaḥ paribhuñjīta /
+/ naikakhaṇḍam adhitiṣṭhet / // 6.22 //
 
-### Section 2
+/ kaṇḍūpratichādanaṃ tadvān dhārayet / // 6.23 //
 
-/ chinnasyūtaṃ cīvaratvāyādhiṣṭhet /
+/ pañcayair enad davisaiḥ śocayet / // 6.24 //
 
-### Section 3
+/ kalpate kośeyamūrṇakaṃ śānakaṃ kṣaumakañ ca / // 6.25 //
 
-/ bhakticitratāśeṣa[45a6]samamadhyānyat tadgatapatramukhatvaparimaṇḍitatveḥ /
+/ nātantotabhāṃgeyam / // 6.26 //
 
-### Section 4
+/ keśamayanāgnyaulūkapakṣikatvasamādānam / // 6.27 //
 
-/ antaravāsa uttaravāsaṃgaṃ saṃghāṭīñ ca /
+/ sthūlam atra / // 6.28 //
 
-### Section 5
+/ anyad etat bhajanam / // 6.29 //
 
-/ kūsulakasaṃghakṣike ca yat tadvidhe bhikṣuṇī /
+/ keśaluñcanaparṇaśāṭyajinasāntarottarayāpanatiriṭāṅganāḍīsarvanīlapravāraṇadīrghadaśaphaṇadaśakaṃcukoṣṇīṣaśiroveṣṭanakutapoṣṭaka balatīrthikadhvajañ ca / // 6.30 //
 
-### Section 6
+/ pulāsapatrapūradīpavartikāmātratayāpi samatayai vibhajanam / // 6.31 //
 
-/ matasaṃbhave yācñāyāpi /
+/ vikrīyakocavatad vidhānām / // 6.32 //
 
-### Section 7
+/ na pāṭayitvā / // 6.33 //
 
-/ naitad vihāsarutodgatim āgamayet /
+/ pañcānāṃ labheḥ bhājane karaṇam adyalābho bhājayiṣyate tatra yuṣmābhiḥ sannipatitavyam ity ārocanaṃ saṃghe / // 6.34 //
 
-### Section 8
+/ gaṇḍyā koṭanam / // 6.35 //
 
-/ rohaty anyāsaṃpattāvaraktakasyādhiṣṭhānaṃ /
+/ śalākācāraṇam / // 6.36 //
 
-### Section 9
+/ gaṇanam / // 6.37 //
 
-/ achinnakasya ca /
+/ pratyaṃśapravāraṇaṃ / // 6.38 //
 
-### Section 10
+/ īśitvakriyamāṇatāyāmāntyādigatasya / // 6.39 //
 
-/ āsevakānām atra dānaṃ saṃbhavaś cet /
+/ nāvasitatve / // 6.40 //
 
-### Section 11
+/ kulābhake py etat / // 6.41 //
 
-/ [45b1] āgārikavidhasya ca /
+/ nānarhaḥ prakrāntāyāṃ tallābhakriyā praviṣṭeḥ / // 6.42 //
 
-### Section 12
+/ tasmān niyuñjīt\* grahaṇe prakrāman / // 6.43 //
 
-/ namatakocavaprāvārasthūlakambalapailātikam acchinnam āsaivakadānasūtam /
+/ dasyutvam agrahaṇe pratijñātavataḥ / // 6.44 //
 
-### Section 13
+/ paṇapañcakāt prabhṛti kulābhake / // 6.45 //
 
-/ tatkṣaṇād evāśucimrakṣaṇaṃ sampattau śayanāsanaṃ śocayeta /
+/ nānukto gṛhṇīyāt / // 6.46 //
 
-### Section 14
+/ gṛhṇīyād ācāryopādhyāyo vā / // 6.47 //
 
-/ nainaṃ sāṃghikam akhaṭamaṃcapīṭhamapratyāstṛtamatenāniṣādāt saṃvaraṇaṃ vā dattāntarddhānam upabhuñjīta /
+/ viśrambhasthānārthañ ca / // 6.48 //
 
-### Section 15
+/ nāsvapakṣārthaṃ / // 6.49 //
 
-/ sarvañ ca citram abhūyo vinaṣṭaṃ /
+/ śayanāsane py etat / // 6.50 //
 
-### Section 16
+/ bhakte vā / // 6.51 //
 
-/ na kalpabhūte[45b2]na malavavatā vā /
+/ parasparārthaṃ gṛhṇan vijñapayet / // 6.52 //
 
-### Section 17
+/ nānābhavan tam antarbhūyaḥ / // 6.53 //
 
-/ dhāraṇaṃ pratyāstaraṇasya yena ekapuṭaṃ nyāyyam /
+/ naikatvam arddhasya suvarutā ca labdher anarhapraveśe kāraṇaṃ / // 6.54 //
 
-### Section 18
+/ anarhaḥ saṃghalābhasyādharmapakṣeṣu patito bhinneṣu / // 6.55 //
 
-/ dvipuṭaṃ pailotikam /
+/ uṣitatvaṃ bahutaram uṣitasya tatkālake lābhe hānāyāsyāvṛttau mṛtyau ca / // 6.56 //
 
-### Section 19
+/ yathāviniyatilābhasya vyavasthā / // 6.57 //
 
-/ akalpikaṃ citropacitraṃ /
+/ labdhṛbhiś ca / // 6.58 //
 
-### Section 20
+/ kṛtsnapratipādane pi / // 6.59 //
 
-/ patramukham asya kurvīt* /
+/ karmasīmnā saṃghasyāparicchede paricchedaḥ / // 6.60 //
 
-### Section 21
+/ tattvam atraikādeḥ / // 6.61 //
 
-/ adhas tṛtīyabhāgādau /
+/ dharmalābhe tadbhāṇakānām īśitvam / // 6.62 //
 
-### Section 22
+/ ekārṣagāthādhāraṇaṃ tattve tra paryantaḥ / // 6.63 //
 
-/ naikakhaṇḍam adhitiṣṭhet /
+/ arhatvaṃ bhinnavyañjanasyetarasannidhau mṛtapariṣkāre / // 6.64 //
 
-### Section 23
+/ tathotkṣiptasya / // 6.65 //
 
-/ kaṇḍūpratichādanaṃ tadvān dhārayet /
+/ asannidhau vā nivṛtte nimittāc cetasi / // 6.66 //
 
-### Section 24
+/ abhinnatvam asya tārādīyamaitadgrāhyatāyāṃ / // 6.67 //
 
-/ pañcayair enad davisaiḥ śocayet /
+/ bhinnatvaṃ bhinnasya / // 6.68 //
 
-### Section 25
+/ nānyasya pravrajitāt sabrahmacāriṇas tadīśitvam / // 6.69 //
 
-/ kalpate kośeyamūrṇakaṃ śānakaṃ [45b3] kṣaumakañ ca /
+/ na jñaptyādhiṣṭhite prāptasya pūrvacarameṇa vā / // 6.70 //
 
-### Section 26
+/ kasyacit tataḥ saṃghavṛddhanavakayoḥ dānaṃ tad ākhyaṃ / // 6.71 //
 
-/ nātantotabhāṃgeyam /
+/ yatrādhiṣṭheyasya gatatā tatsīmāntargatānām adhiṣṭhatṛtvam / // 6.72 //
 
-### Section 27
+/ akaraṇam atra maraṇasthānatā / // 6.73 //
 
-/ keśamayanāgnyaulūkapakṣikatvasamādānam /
+/ sīmāntarikāt sthalagne kāye nyatra vā yātāmākrāntis tāvad gatānāṃ / // 6.74 //
 
-### Section 28
+/ saprativastukatve yatrāsau tadgatatvaṃ pariskārasya / // 6.75 //
 
-/ sthūlam atra /
+/ prativastukenānyastham adhitiṣṭheyuḥ / // 6.76 //
 
-### Section 29
+/ preṣitasyāpratikṣiptasya saṃpradānena tadīyatvam / // 6.77 //
 
-/ anyad etat bhajanam /
+/ pratikṣiptasya preṣayitṛtvam / // 6.78 //
 
-### Section 30
+/ pratikṣiptasyāpi tena / // 6.79 //
 
-/ keśaluñcanaparṇaśāṭyajinasāntarottarayāpanatiriṭāṅganāḍīsarvanīlapravāraṇadīrghadaśaphaṇadaśakaṃcukoṣṇīṣaśiroveṣṭanakutapoṣṭaka balatīrthikadhvajañ ca /
+/ bahir asya rūḍhiḥ / // 6.80 //
 
-### Section 31
+/ sīmno ntaḥ saṃjñinā kevalādhiṣṭhānam / // 6.81 //
 
-/ pulāsapatrapūradīpavarti[45b4]kāmātratayāpi samatayai vibhajanam /
+/ nākṛte nirhārasatkaraṇadharmaśravaṇadakṣiṇādeśane dhitiṣṭhiteyuḥ / // 6.82 //
 
-### Section 32
+/ antargṛhasthatve pātracīvarasya yasmai gṛhapatinā dānaṃ tasyaiśitvam / // 6.83 //
 
-/ vikrīyakocavatad vidhānām /
+/ arhaś cet / // 6.84 //
 
-### Section 33
+/ vihīnaś ca tena / // 6.85 //
 
-/ na pāṭayitvā /
+/ adāne yācitavataḥ / // 6.86 //
 
-### Section 34
+/ krame prathamam / // 6.87 //
 
-/ pañcānāṃ labheḥ bhājane karaṇam adyalābho bhājayiṣyate tatra yuṣmābhiḥ sannipatitavyam ity ārocanaṃ saṃghe /
+/ asattve nuddeśatvāt pṛṣṭau gatavataḥ / // 6.88 //
 
-### Section 35
+/ tadvat krame / // 6.89 //
 
-/ gaṇḍyā koṭanam /
+/ enikodbhūto taddeyaparimāṇasya tadgāmitvaṃ mṛtapariskārasya / // 6.90 //
 
-### Section 36
+/ vibhaktasyāpi / // 6.91 //
 
-/ śalākācāraṇam /
+/ yat tena sārddham avasthitaṃ tasya deyatvaṃ grāhyatā vā na tasyaiva / // 6.92 //
 
-### Section 37
+/ nānena sabrahmacāriṇām ṛṇitvaṃ / // 6.93 //
 
-/ gaṇanam /
+/ ratnā dīpitvaṃ saṃbhāvane yāvadbhya etat tāvatsu nāvakarmikasya viniyogaḥ samaṃ sa glānopasthāyakrātvatadgāmitvaṃ pariskāraṣaṭkasya nādhiṣṭheyatvam / // 6.94 //
 
-### Section 38
+/ sottamādhamam adhyamasya / // 6.95 //
 
-/ pratyaṃśapravāraṇaṃ /
+/ sādhāraṇyam anekatve tasya / // 6.96 //
 
-### Section 39
+/ prakrāntatāyāṃ glānasya mṛtyau tādarthye deyatvaṃ / // 6.97 //
 
-/ īśitvakriyamāṇatāyāmāntyādi[45b5]gatasya /
+/ naitan mṛtadravye narhasya / // 6.98 //
 
-### Section 40
+/ na nānyatropagate / // 6.99 //
 
-/ nāvasitatve /
+/ sarvārhatvam atrānusaṃpanne / // 6.100 //
 
-### Section 41
+/ hāyate glānasyoktoktena dāne yathoktena dāne yathoktaṃ kāryatvaṃ / // 6.101 //
 
-/ kulābhake py etat /
+/ apragamo mṛtakālasvatvasaṃpādane dhaninaḥ / // 6.102 //
 
-### Section 42
+/ pragamo gṛhasthasya / // 6.103 //
 
-/ nānarhaḥ prakrāntāyāṃ tallābhakriyā praviṣṭeḥ /
+/ niryātya gṛhiṇi mṛte putradārasya yathāsukhakaraṇaṃ / // 6.104 //
 
-### Section 43
+/ hastyaśvoṣṭakharavesarasannāhānāṃ rājñi niryātanaṃ / // 6.105 //
 
-/ tasmān niyuñjīt* grahaṇe prakrāman /
+/ traye hiraṇyasuvarṇānyakṛtākṛtānāṃ / // 6.106 //
 
-### Section 44
+/ ratnānāñ ca / // 6.107 //
 
-/ dasyutvam agrahaṇe pratijñātavataḥ /
+/ sa cced anyad etat tadaṃśatvenārthiriktatve pi na ced evam eva buddhe muktānāṃ / // 6.108 //
 
-### Section 45
+/ mahāraṅgasya ca / // 6.109 //
 
-/ paṇapañcakāt prabhṛti kulābhake /
+/ lepasya piṣṭvābhir gandhakuḍyāṃ dānaṃ / // 6.110 //
 
-### Section 46
+/ atadaubodhikasya pratimāgandhakuṭicaityopaskaraṇe viniyogaḥ / // 6.111 //
 
-/ nānukto gṛhṇīyāt /
+/ buddhavacanalekhanasiddhāpayor dhārmikasya / // 6.112 //
 
-### Section 47
+/ yānasya pratimāyāṃ / // 6.113 //
 
-/ gṛhṇīyād ācāryopādhyāyo vā /
+/ dhvajārthaṃ tadvaṃśānāṃ / // 6.114 //
 
-### Section 48
+/ yaṣṭīnāñ ca tadyogyānām / // 6.115 //
 
-/ viśrambhasthānārthañ ca /
+/ anyāsāmnāyudhānāṃ saṃghe / // 6.116 //
 
-### Section 49
+/ khakkharakasūcī śastrakaṃ kṛtveṣāṃ śaraṇaṃ / // 6.117 //
 
-/ nāsvapakṣārthaṃ /
+/ yathārham anyasya sāṃghikasya nikṣepabhājanaṃ bhojanāni kṣetragṛhāpaṇaśayanāsanāyapaskāralohanāpitakulālatakṣā ca varuoḍabhāṇḍadāsīdāsakarmakarapauruṣayagomahiṣyajaiḍakabhaiṣajyabuddhaśāstrapustakānāṃ susādhyalekhānāṃ prathamārhatvaṃ / // 6.118 //
 
-### Section 50
+/ śāṭakapaṭakaprāvarakopyanatpulātailakutupakarakuṇḍikāny apustakalekhyavarṇakānāṃ dvitīyasya / // 6.119 //
 
-/ [45b6] śayanāsane py etat /
+### Chapter 120
 
-### Section 51
-
-/ bhakte vā /
-
-### Section 52
-
-/ parasparārthaṃ gṛhṇan vijñapayet /
-
-### Section 53
-
-/ nānābhavan tam antarbhūyaḥ /
-
-### Section 54
-
-/ naikatvam arddhasya suvarutā ca labdher anarhapraveśe kāraṇaṃ /
-
-### Section 55
-
-/ anarhaḥ saṃghalābhasyādharmapakṣeṣu patito bhinneṣu /
-
-### Section 56
-
-/ uṣitatvaṃ bahutaram uṣitasya tatkālake lābhe hānāyāsyāvṛttau mṛtyau ca /
-
-### Section 57
-
-/ yathāviniyatilābhasya vyavasthā /
-
-### Section 58
-
-/ [46a1] labdhṛbhiś ca /
-
-### Section 59
-
-/ kṛtsnapratipādane pi /
-
-### Section 60
-
-/ karmasīmnā saṃghasyāparicchede paricchedaḥ /
-
-### Section 61
-
-/ tattvam atraikādeḥ /
-
-### Section 62
-
-/ dharmalābhe tadbhāṇakānām īśitvam /
-
-### Section 63
-
-/ ekārṣagāthādhāraṇaṃ tattve tra paryantaḥ /
-
-### Section 64
-
-/ arhatvaṃ bhinnavyañjanasyetarasannidhau mṛtapariṣkāre /
-
-### Section 65
-
-/ tathotkṣiptasya /
-
-### Section 66
-
-/ asannidhau vā nivṛtte nimittāc cetasi /
-
-### Section 67
-
-/ abhinnatvam asya tārādīyamaitadgrā[46a2]hyatāyāṃ /
-
-### Section 68
-
-/ bhinnatvaṃ bhinnasya /
-
-### Section 69
-
-/ nānyasya pravrajitāt sabrahmacāriṇas tadīśitvam /
-
-### Section 70
-
-/ na jñaptyādhiṣṭhite prāptasya pūrvacarameṇa vā /
-
-### Section 71
-
-/ kasyacit tataḥ saṃghavṛddhanavakayoḥ dānaṃ tad ākhyaṃ /
-
-### Section 72
-
-/ yatrādhiṣṭheyasya gatatā tatsīmāntargatānām adhiṣṭhatṛtvam /
-
-### Section 73
-
-/ akaraṇam atra maraṇasthānatā /
-
-### Section 74
-
-/ sīmāntarikāt sthalagne kāye nyatra vā yātāmā[46a3]krāntis tāvad gatānāṃ /
-
-### Section 75
-
-/ saprativastukatve yatrāsau tadgatatvaṃ pariskārasya /
-
-### Section 76
-
-/ prativastukenānyastham adhitiṣṭheyuḥ /
-
-### Section 77
-
-/ preṣitasyāpratikṣiptasya saṃpradānena tadīyatvam /
-
-### Section 78
-
-/ pratikṣiptasya preṣayitṛtvam /
-
-### Section 79
-
-/ pratikṣiptasyāpi tena /
-
-### Section 80
-
-/ bahir asya rūḍhiḥ /
-
-### Section 81
-
-/ sīmno ntaḥ saṃjñinā kevalādhiṣṭhānam /
-
-### Section 82
-
-/ nākṛte nirhārasatkaraṇadharmaśravaṇadakṣi[46a4]ṇādeśane dhitiṣṭhiteyuḥ /
-
-### Section 83
-
-/ antargṛhasthatve pātracīvarasya yasmai gṛhapatinā dānaṃ tasyaiśitvam /
-
-### Section 84
-
-/ arhaś cet /
-
-### Section 85
-
-/ vihīnaś ca tena /
-
-### Section 86
-
-/ adāne yācitavataḥ /
-
-### Section 87
-
-/ krame prathamam /
-
-### Section 88
-
-/ asattve nuddeśatvāt pṛṣṭau gatavataḥ /
-
-### Section 89
-
-/ tadvat krame /
-
-### Section 90
-
-/ enikodbhūto taddeyaparimāṇasya tadgāmitvaṃ mṛtapariskārasya /
-
-### Section 91
-
-/ vibhaktasyāpi /
-
-### Section 92
-
-/ yat tena sā[46a5]rddham avasthitaṃ tasya deyatvaṃ grāhyatā vā na tasyaiva /
-
-### Section 93
-
-/ nānena sabrahmacāriṇām ṛṇitvaṃ /
-
-### Section 94
-
-/ ratnā dīpitvaṃ saṃbhāvane yāvadbhya etat tāvatsu nāvakarmikasya viniyogaḥ samaṃ sa glānopasthāyakrātvatadgāmitvaṃ pariskāraṣaṭkasya nādhiṣṭheyatvam /
-
-### Section 95
-
-/ sottamādhamam adhyamasya /
-
-### Section 96
-
-/ sādhāraṇyam anekatve tasya /
-
-### Section 97
-
-/ prakrāntatāyāṃ glānasya mṛtyau [46a6] tādarthye deyatvaṃ /
-
-### Section 98
-
-/ naitan mṛtadravye narhasya /
-
-### Section 99
-
-/ na nānyatropagate /
-
-### Section 100
-
-/ sarvārhatvam atrānusaṃpanne /
-
-### Section 101
-
-/ hāyate glānasyoktoktena dāne yathoktena dāne yathoktaṃ kāryatvaṃ /
-
-### Section 102
-
-/ apragamo mṛtakālasvatvasaṃpādane dhaninaḥ /
-
-### Section 103
-
-/ pragamo gṛhasthasya /
-
-### Section 104
-
-/ niryātya gṛhiṇi mṛte putradārasya yathāsukhakaraṇaṃ /
-
-### Section 105
-
-/ hastyaśvoṣṭakharavesarasannāhānāṃ [46b1] rājñi niryātanaṃ /
-
-### Section 106
-
-/ traye hiraṇyasuvarṇānyakṛtākṛtānāṃ /
-
-### Section 107
-
-/ ratnānāñ ca /
-
-### Section 108
-
-/ sa cced anyad etat tadaṃśatvenārthiriktatve pi na ced evam eva buddhe muktānāṃ /
-
-### Section 109
-
-/ mahāraṅgasya ca /
-
-### Section 110
-
-/ lepasya piṣṭvābhir gandhakuḍyāṃ dānaṃ /
-
-### Section 111
-
-/ atadaubodhikasya pratimāgandhakuṭicaityopaskaraṇe viniyogaḥ /
-
-### Section 112
-
-/ buddhavacanalekhanasiddhāpayor dhārmikasya /
-
-### Section 113
-
-/ yānasya pratimāyāṃ /
-
-### Section 114
-
-/ dhvajārthaṃ [46b2] tadvaṃśānāṃ /
-
-### Section 115
-
-/ yaṣṭīnāñ ca tadyogyānām /
-
-### Section 116
-
-/ anyāsāmnāyudhānāṃ saṃghe /
-
-### Section 117
-
-/ khakkharakasūcī śastrakaṃ kṛtveṣāṃ śaraṇaṃ /
-
-### Section 118
-
-/ yathārham anyasya sāṃghikasya nikṣepabhājanaṃ bhojanāni kṣetragṛhāpaṇaśayanāsanāyapaskāralohanāpitakulālatakṣā ca varuoḍabhāṇḍadāsīdāsakarmakarapauruṣayagomahiṣyajaiḍakabhaiṣajyabuddhaśāstrapustakānāṃ susādhyalekhā[46b3]nāṃ prathamārhatvaṃ /
-
-### Section 119
-
-/ śāṭakapaṭakaprāvarakopyanatpulātailakutupakarakuṇḍikāny apustakalekhyavarṇakānāṃ dvitīyasya /
-
-### Section 120
-
-/ tṛtīyasya pañcatilavrīhim udgamāṣāvaradhānyānnapānānāṃ /
+/ tṛtīyasya pañcatilavrīhim udgamāṣāvaradhānyānnapānānāṃ / // 6.120 //
 
 // cīvaravastu // 1 //
 
-#### **(Vin_6,2) kṣudrakādigatam /
+### 121\. \*\*(6,2) kṣudrakādigatam /
 
-/ samutvaṃ maṇḍalārdhamaṇḍalameṣu kurvīt* /
+/ samutvaṃ maṇḍalārdhamaṇḍalameṣu kurvīt\* / // 6.121 //
 
-### Section 122
+/ mānārthaṃ tatpramāṇayaṣṭidhāraṇaṃ / // 6.122 //
 
-/ mānārthaṃ tatpramāṇayaṣṭidhāraṇaṃ /
+/ patramukheṣu ca / // 6.123 //
 
-### Section 123
+/ tatpramāṇaśalākādhāraṇaṃ / // 6.124 //
 
-/ patramukheṣu ca /
+/ paryanto sya prakarṣe catvāryaṅgulāni / // 6.125 //
 
-### Section 124
+/ kākavitastir vā / // 6.126 //
 
-/ tatpramāṇaśalākādhāraṇaṃ /
+/ apakarṣe dve sārdhe vāṃguṣṭhotārānā / // 6.127 //
 
-### Section 125
+/ na bhūmau cīvaraṃ vitanvīt\* / // 6.128 //
 
-/ [46b4] paryanto sya prakarṣe catvāryaṅgulāni /
+/ kaṭhinasye tadarthaṃ karaṇaṃ / // 6.129 //
 
-### Section 126
+/ dārumayaṃ vaṃśamayaṃ vā / // 6.130 //
 
-/ kākavitastir vā /
+/ caturasrakaṃ kṛtabandhārthaṃ sūtrakāvakāśārthaṃ chidraṃ tadākhyam(a) / // 6.131 //
 
-### Section 127
+/ yāvac cīvaraṃ / // 6.132 //
 
-/ apakarṣe dve sārdhe vāṃguṣṭhotārānā /
+/ śastrakena pāṭakaṃ / // 6.133 //
 
-### Section 128
+/ dhārayed enaṃ / // 6.134 //
 
-/ na bhūmau cīvaraṃ vitanvīt* /
+/ kākacañcukākāraṃ kukkuṭapakṣakākāraṃ vā / // 6.135 //
 
-### Section 129
+/ nānyad āyasāt / // 6.136 //
 
-/ kaṭhinasye tadarthaṃ karaṇaṃ /
+/ na kamanamṛṣṭena citropacitreṇa vā daṇḍena / // 6.137 //
 
-### Section 130
+/ na ṣaḍalaṅgulātiriktasya pramāṇaṃ / // 6.138 //
 
-/ dārumayaṃ vaṃśamayaṃ vā /
+/ nāṣṭety aparaḥ / // 6.139 //
 
-### Section 131
+/ niṣprayojnatvaṃ ūnacaturaṃlusya / // 6.140 //
 
-/ caturasrakaṃ kṛtabandhārthaṃ sūtrakāvakāśārthaṃ chidraṃ tadākhyam(a) /
+/ dattagomayopalepe sevanaṃ / // 6.141 //
 
-### Section 132
+/ abhāve gomayasya śiktasaṃmṛṣṭe / // 6.142 //
 
-/ yāvac cīvaraṃ /
+/ sīvyed enaṃ / // 6.143 //
 
-### Section 133
+/ sūcyāpi / // 6.144 //
 
-/ śastrakena pāṭakaṃ /
+/ dhārayed enaṃ / // 6.145 //
 
-### Section 134
+/ nānyāṃ rītitāmrakaṃsamomayītaḥ / // 6.146 //
 
-/ dhārayed enaṃ /
+/ tāmrāyasostīkṣṇayor ity aparam / // 6.147 //
 
-### Section 135
+/ dhārayed asyāgṛhakaṃ nāḍikaṃ muṣṭikaṃ vā / // 6.148 //
 
-/ kākacañcukākāraṃ kukkuṭapakṣakākāraṃ vā /
+/ naitad alajjiśrāmaṇerayor adhīnaṃ kurvīt\* / // 6.149 //
 
-### Section 136
+/ madhusitthamrakṣite sūcīśāstrakāṇāṃ kauṭakābhakṣaṇāyānatuke sthāpanaṃ / // 6.150 //
 
-/ [46b5] nānyad āyasāt /
+/ pāśakasyānapagamāya cīvare dānaṃ valakaṃ dattvā / // 6.151 //
 
-### Section 137
+/ granthikāyāś ca / // 6.152 //
 
-/ na kamanamṛṣṭena citropacitreṇa vā daṇḍena /
+/ na rajakena raktam araktaṃ vā vastraṃ śocayet / // 6.153 //
 
-### Section 138
+/ na tadvat svayaṃ / // 6.154 //
 
-/ na ṣaḍalaṅgulātiriktasya pramāṇaṃ /
+/ nāsyāstare na kāṣṭhabhittake / // 6.155 //
 
-### Section 139
+/ kuṇḍā / /lake śocayec<\<l>> lakṣaṇe sukhodakena sanaiḥ / // 6.156 //
 
-/ nāṣṭety aparaḥ /
+/ parivarttanaṃ hastābhyāṃ / // 6.157 //
 
-### Section 140
+/ aśaktau padābhyāṃ / // 6.158 //
 
-/ niṣprayojnatvaṃ ūnacaturaṃlusya /
+/ kalpata evaṃ gṛhiṇaṃ śocanaṃ / // 6.159 //
 
-### Section 141
+/ anyathātvaṃ caraṇam asya rakṣeta / // 6.160 //
 
-/ dattagomayopalepe sevanaṃ /
+/ sudhausyuta raktaṃ paṃsukūlaṃ bhārayeta / // 6.161 //
 
-### Section 142
+/ nāśucimrakṣitāṃ cīvaraṃ / // 6.162 //
 
-/ abhāve gomayasya śiktasaṃmṛṣṭe /
+/ śoṣaṇaṃ sādhutāyai saṃguvyaraṅgasya chāyātape / // 6.163 //
 
-### Section 143
+/ vinā cīlaikvādhvanaṃ / // 6.164 //
 
-/ sīvyed enaṃ /
+/ ātṛtīyād viśiṣṭatvaṃ / // 6.165 //
 
-### Section 144
+/ tasmād bahunānvitve trir ādānaṃ / // 6.166 //
 
-/ sūcyāpi /
+/ hīnataratvaṃ parasya / // 6.167 //
 
-### Section 145
+/ tasmāt pṛthagsthāpanaṃ / // 6.168 //
 
-/ dhārayed enaṃ /
+/ lekhanamayaṃ prathamam ityādi / // 6.169 //
 
-### Section 146
+/ pūrvasya ca prathamam upayogaḥ / // 6.170 //
 
-/ nānyāṃ rītitāmrakaṃsamomayītaḥ /
+/ saṃmṛtitacīvarasya ca / // 6.171 //
 
-### Section 147
+/ tasmād apanīya kuṇḍālake tanmātramollakasya dānaṃ / // 6.172 //
 
-/ tāmrāyasostīkṣṇayor ity aparam /
+/ pradharaṇaṃ drave / // 6.173 //
 
-### Section 148
+/ cittalatvam atiśuṣke / // 6.174 //
 
-/ [46b6] dhārayed asyāgṛhakaṃ nāḍikaṃ muṣṭikaṃ vā /
+/ tasmāt madhyasya / // 6.175 //
 
-### Section 149
+/ kāntārikāyāṃ sādhuśoṣaṇaṃ / // 6.176 //
 
-/ naitad alajjiśrāmaṇerayor adhīnaṃ kurvīt* /
+/ tatāpāṃ antalaganenacarpyaṭakaiḥ / // 6.177 //
 
-### Section 150
+/ durdharāṇāṃ kakṣaprajñaptau / // 6.178 //
 
-/ madhusitthamrakṣite sūcīśāstrakāṇāṃ kauṭakābhakṣaṇāyānatuke sthāpanaṃ /
+/ anekapārśvakatāpair aṅgasya saṃparivarttanaṃ punaḥ punaḥ / // 6.179 //
 
-### Section 151
+/ navaraṅgasya naveṣv eva sādhu dānam / // 6.180 //
 
-/ pāśakasyānapagamāya cīvare dānaṃ valakaṃ dattvā /
+/ purāṇasya purāṇeṣu / // 6.181 //
 
-### Section 152
+/ śoṣaṇaṃ navānām ātape / // 6.182 //
 
-/ granthikāyāś ca /
+/ purāṇānāṃ chāyāyāṃ / // 6.183 //
 
-### Section 153
+/ pānīyollakasyācittalatāyai dānaṃ / // 6.184 //
 
-/ na rajakena raktam araktaṃ vā vastraṃ śocayet /
+/ aparedyuḥ / // 6.185 //
 
-### Section 154
+/ na medhyāṃ caṃkrame vā raṅgakarma kuryuḥ / // 6.186 //
 
-/ na tadvat svayaṃ /
+/ na vihāre / // 6.187 //
 
-### Section 155
+/ upary asya karaṇaṃ / // 6.188 //
 
-/ nāsyāstare na kāṣṭhabhittake /
+/ nācāmanikāsāmantake / // 6.189 //
 
-### Section 156
+/ pralipte tatra pradeśe dānaṃ / // 6.190 //
 
-/ kuṇḍā[47a1] / /lake śocayec<<l>> lakṣaṇe sukhodakena sanaiḥ /
+/ śuddhāpravāliptaś cec chocanaṃ / // 6.191 //
 
-### Section 157
+/ prastute ced vātavarṣāgamaḥ karaṇaṃ prāsāde / // 6.192 //
 
-/ parivarttanaṃ hastābhyāṃ /
+/ praliptes tatra pradeśe kṛte karaṇaṃ / // 6.193 //
 
-### Section 158
+/ gomayena mṛdā vā / // 6.194 //
 
-/ aśaktau padābhyāṃ /
+### Chapter 195
 
-### Section 159
+/ nāsaṃpannakalpākoṭitapratyākoṭitacīvaraparibhukti bhajet / // 6.195 //
 
-/ kalpata evaṃ gṛhiṇaṃ śocanaṃ /
+/ bhaṅgo mṛṣṭer atra kalpaḥ / / pānīye na bollitatvaṃ / / avaśyāya pariśudhe śakyataratvaṃ hastam ardhena bhagasya / / nivāsitasyoparikāyasya bandhanam / / paṭṭikayākhothikayāṅkuñcakena muñcikayā vā / / nānābharaṇakalāpakāt duṇḍhubhakāvaidehakāsu varṇasūtrañ ca / / tadvac citraṃ / / nānāstarāyāṃ bhūmau cīvaraṃ nikṣipet /
 
-### Section 160
+/ nāśucau pradeśe / // 6.196 //
 
-/ anyathātvaṃ caraṇam asya rakṣeta /
+/ na guruṇā sati parākrame bhāreṇākramet / // 6.197 //
 
-### Section 161
+/ nānyaparibhogena paribhuñjīt\* / // 6.198 //
 
-/ sudhausyuta raktaṃ paṃsukūlaṃ bhārayeta /
+/ noccārapraśrāvakaraṇaṃ śuciparikarmaṇeṣūttarāsaṃghaprāvṛttiṃ\* bhajet\* / // 6.199 //
 
-### Section 162
+/ nāsmin nipadyet\* / // 6.200 //
 
-/ nāśucimrakṣitāṃ cīvaraṃ /
+/ na piṇḍapātacaryābhojanacaityābhivandanasāmīcīkaraṇaṃ saṃghasannipātāvavādadharmaśravaṇānubhavanād anyasyāṃ vyāpṛtau sāṃghāṭyāḥ / // 6.201 //
 
-### Section 163
+/ nāsyāṃ niśīden nipadyet tvā / // 6.202 //
 
-/ śoṣaṇaṃ sādhutāyai saṃguvyaraṅgasya chāyātape /
+/ nākramyaināṃ / // 6.203 //
 
-### Section 164
+/ nānayaine kasya kasya cin niyuñjīt\* / // 6.204 //
 
-/ vinā cīlaikvādhvanaṃ /
+/ na kāyasaṃsparśakaṃ paribhuñjīt\* / // 6.205 //
 
-### Section 165
+/ kakṣagharmeṇa dakṣiṇasyāsyāṃ nānanasaṃpattiḥ / // 6.206 //
 
-/ ātṛtīyād viśiṣṭatvaṃ /
+/ tadabhūtyai tatra pradeśe vastrasyāsyāṃ dānaṃ / // 6.207 //
 
-### Section 166
+/ adhyardhahastavitastikasya / // 6.208 //
 
-/ tasmād bahunānvitve [47a2] trir ādānaṃ /
+/ ubhayoḥ pārśvayor aṣṭasūtreṇa laganaṃ / // 6.209 //
 
-### Section 167
+/ kālena kālam asya śocanaṃ rañjanañ ca / // 6.210 //
 
-/ hīnataratvaṃ parasya /
+/ gairikenāsyaitat / // 6.211 //
 
-### Section 168
+/ dhārayet mukhapoccanam / // 6.212 //
 
-/ tasmāt pṛthagsthāpanaṃ /
+/ śravatkāyaḥ kāyodgharṣaṇam / // 6.213 //
 
-### Section 169
+/ abhyantare cīvarād asya prāvaraṇam / // 6.214 //
 
-/ lekhanamayaṃ prathamam ityādi /
+/ lagnasya kaṣāyodakena kṣodamiśreṇa gate mayitvā mandamandam apanayanaṃ pūyaśoṇitasya ca / // 6.215 //
 
-### Section 170
+/ kālena kālam asya śocanaṃ śoṣaṇaṃ rañjanañ ca / // 6.216 //
 
-/ pūrvasya ca prathamam upayogaḥ /
+/ dhātunāsyaitat sādhu / // 6.217 //
 
-### Section 171
+/ na yatra kvacana cīvarāṇi sthāpayet / // 6.218 //
 
-/ saṃmṛtitacīvarasya ca /
+/ vaṃśasya tadarthaṃ samāyojanam / // 6.219 //
 
-### Section 172
+/ droṇikāyās tadartham / // 6.220 //
 
-/ tasmād apanīya kuṇḍālake tanmātramollakasya dānaṃ /
+/ kriyamāṇe vihāre / // 6.221 //
 
-### Section 173
+/ na kṛte chidraṇam / // 6.222 //
 
-/ pradharaṇaṃ drave /
+/ nidarśanam vihāre parigaṇe py etat / // 6.223 //
 
-### Section 174
+/ latārajvorasyasya saṃpattiḥ / // 6.224 //
 
-/ cittalatvam atiśuṣke /
+/ vṛṣikayā sādhu vastrāṇāṃ nayanam / // 6.225 //
 
-### Section 175
+/ kurvītaināṃ / // 6.226 //
 
-/ tasmāt madhyasya /
+/ tryadhyarhahastakasya dviguṇīkṛtya sevanam / // 6.227 //
 
-### Section 176
+/ madhye mukhakaraṇaṃ / // 6.228 //
 
-/ kāntārikāyāṃ sādhuśoṣaṇaṃ /
+/ jālakasyātra dānam asūtrakena / // 6.229 //
 
-### Section 177
+/ apareṇa bandhanam / // 6.230 //
 
-/ tatāpāṃ antalaganenacarpyaṭakaiḥ /
+/ upari paribhujyamānānāṃ sthāpanaṃ / // 6.231 //
 
-### Section 178
+/ avalokya śvo gamiṣyattāyāṃ / // 6.232 //
 
-/ [47a3] durdharāṇāṃ kakṣaprajñaptau /
+/ gurūn anujñāto gacchet / // 6.233 //
 
-### Section 179
+/ kṛtasvāvāsasekādiḥ / // 6.234 //
 
-/ anekapārśvakatāpair aṅgasya saṃparivarttanaṃ punaḥ punaḥ /
+/ dharmyayā vā kathayādhvani gacched āryeṇa vā tūṣṇīmbhāvena / // 6.235 //
 
-### Section 180
+/ viśrāmasthāne gāthāṃ bhāṣed āṣām / // 6.236 //
 
-/ navaraṅgasya naveṣv eva sādhu dānam /
+/ pānīyagrahaṇasya ca / // 6.237 //
 
-### Section 181
+/ yasya tad pānīyaṃ tam uddiśya / // 6.238 //
 
-/ purāṇasya purāṇeṣu /
+/ aparāṃ ca devatāṃ / // 6.239 //
 
-### Section 182
+/ vāsasya tridaṇḍakam / // 6.240 //
 
-/ śoṣaṇaṃ navānām ātape /
+/ dhārayet kāntārikāyāṃ / // 6.241 //
 
-### Section 183
+/ tatpramāṇamadhyardhaṃ śatam upādāya hastānām āśatāt / // 6.242 //
 
-/ purāṇānāṃ chāyāyāṃ /
+/ deśānurūpyeṇety aparaṃ / // 6.243 //
 
-### Section 184
+/ na vinaitayā durlabhākūpapānīye deśe cāgārikāṃ caret / // 6.244 //
 
-/ pānīyollakasyācittalatāyai dānaṃ /
+/ prasphoṭitacīvaro dhvagaḥ snātavāṃ prakṣālitapāṇipādo vā gṛhītapānīyaḥ poccito pānakes tricīvaraṃ prāvṛtya śānteryāpatho vihāraṃ praviśet / // 6.245 //
 
-### Section 185
+/ caturo vṛddhān vanditvāvatiṣṭhet / // 6.246 //
 
-/ aparedyuḥ /
+/ prākṛte pradeśe nyaśabdaḥ / // 6.247 //
 
-### Section 186
+/ prāsādikaḥ susaṃvṛter yaḥ saprabhavenāsya pratiśāmanam / // 6.248 //
 
-/ na medhyāṃ caṃkrame vā raṅgakarma kuryuḥ /
+/ nājñāyamāna pratiśāmayet satīrthyam api / // 6.249 //
 
-### Section 187
+/ pidhvīyatāṃ dvāraṃ na deyaṃ mṛgayate nivāryo gṛhṇāna iti pratyāyitasya pratīcchyāvyupekṣitavatopahṛtau viśvāsavastutāñ copanītena mamaivāyaṃ sahāya ityādi pratipādanayā dāsyatvam / // 6.250 //
 
-/ na vihāre /
+/ abhijñānasaṃśrayaṇam aviditasyāpareṇa viśeṣagatāv upāyaḥ / // 6.251 //
 
-### Section 188
+/ arpyamāṇayātenānte cet pramīlanam / // 6.252 //
 
-/ upary asya karaṇaṃ /
+/ praśnasyānupramādāsaṃpattaye karaṇaṃ / // 6.253 //
 
-### Section 189
+/ nāśane yācitasyāśucinā 'saṃpatto śocādinā cittagrahaṇasya mūlyadānaḥ / // 6.254 //
 
-/ [47a4] nācāmanikāsāmantake /
+/ / /pātracīvarapratigrahaṇaṃ / // 6.255 //
 
-### Section 190
+/ āsanaṃ prajñapanam / // 6.256 //
 
-/ pralipte tatra pradeśe dānaṃ /
+/ pādadhāvanenopanimantraṇam / // 6.257 //
 
-### Section 191
+/ udakena ca / // 6.258 //
 
-/ śuddhāpravāliptaś cec chocanaṃ /
+/ vandanam / // 6.259 //
 
-### Section 192
+/ sukhacaryāpraśnaḥ / // 6.260 //
 
-/ prastute ced vātavarṣāgamaḥ karaṇaṃ prāsāde /
+/ yathāśakti saṃrañjanīyakaraṇaṃ / // 6.261 //
 
-### Section 193
+/ anurūpaśayanāsanadānam / // 6.262 //
 
-/ praliptes tatra pradeśe kṛte karaṇaṃ /
+/ saṃghasthaviram upasaṃkrāmet / // 6.263 //
 
-### Section 194
+/ niḥśrayagrahaṇe sa ced enan niyuñjīta / // 6.264 //
 
-/ gomayena mṛdā vā /
+/ vṛddhaś cet śayanāsanasyāsya dāne tadvārikam / // 6.265 //
 
-### Section 195
+/ na sahasā śayanāsanaṃ yācet / // 6.266 //
 
-/ nāsaṃpannakalpākoṭitapratyākoṭitacīvaraparibhukti bhajet /
+/ pariṣaṇḍādānam antasya cīvare dhvasto pratividhānaṃ ārāpadakais tatsaṃgrahaḥ / // 6.267 //
 
-/ bhaṅgo mṛṣṭer atra kalpaḥ /  
-/ pānīye na bollitatvaṃ /  
-/ avaśyāya pariśudhe śakyataratvaṃ hastam ardhena bhagasya /  
-/ [47a5] nivāsitasyoparikāyasya bandhanam /  
-/ paṭṭikayākhothikayāṅkuñcakena muñcikayā vā /  
-/ nānābharaṇakalāpakāt duṇḍhubhakāvaidehakāsu varṇasūtrañ ca /  
-/ tadvac citraṃ /  
-/ nānāstarāyāṃ bhūmau cīvaraṃ nikṣipet /
+/ parivāsyābhyavakāśe vṛkṣādy upari saptāṣṭānyahāni pañcāṣātīty aparaṃ śocayitvā śavacīvaraṃ bhuñjīt\* / // 6.268 //
 
-### Section 196
+/ pravedite smaśaniko ham ity upanimantritaḥ praveśaṃ vihārakulayoḥ paribhogañ cānutsṛṣṭasvīkārasya śmaśaniko bhajet\* / // 6.269 //
 
-/ nāśucau pradeśe /
+/ na sāṃghikaṃ śayanāsanaṃ paribhuñjīt\* / // 6.270 //
 
-### Section 197
+/ āvyāmāntāc caityaṃ pariharet / // 6.271 //
 
-/ na guruṇā sati parākrame bhāreṇākramet /
+/ dhārayen maśakavāraṇam / // 6.272 //
 
-### Section 198
+/ ūrṇāṃ saṇaṃ karpāsaṃ natukaṃ patramañjarīñ ca / // 6.273 //
 
-/ nānyaparibhogena paribhuñjīt* /
+/ na hastyaśvagobālādikamayaṃ / // 6.274 //
 
-### Section 199
+/ sarvatrākamalamṛṣṭatvaṃ citropacitratācāryośalike daṇḍe / // 6.275 //
 
-/ noccārapraśrāvakaraṇaṃ [47a6] śuciparikarmaṇeṣūttarāsaṃghaprāvṛttiṃ* bhajet* /
+/ maśakakuṭiñ ca / // 6.276 //
 
-### Section 200
+/ upari śaṭakaṣitananaṃ\* / // 6.277 //
 
-/ nāsmin nipadyet* /
+/ daṇḍikāyāṃ bandhanena / // 6.278 //
 
-### Section 201
+/ caturdhihastakasya / // 6.279 //
 
-/ na piṇḍapātacaryābhojanacaityābhivandanasāmīcīkaraṇaṃ saṃghasannipātāvavādadharmaśravaṇānubhavanād anyasyāṃ vyāpṛtau sāṃghāṭyāḥ /
+/ paṭakena parivāraṇaṃ dvādaśahastakena / // 6.280 //
 
-### Section 202
+/ sāvaṣṭambhaṃ / // 6.281 //
 
-/ nāsyāṃ niśīden nipadyet tvā /
+/ athāsya śayanāsane vaṣṭambhaḥ / // 6.282 //
 
-### Section 203
+/ dvārasya karaṇaṃ vikarṇakasya / // 6.283 //
 
-/ nākramyaināṃ /
+/ vījanaṃ dharme pratividhiḥ / // 6.284 //
 
-### Section 204
+/ dhārayed vidhamanam / // 6.285 //
 
-/ nānayaine kasya kasya cin niyuñjīt* /
+/ vāruṭaṃṭetālavṛntaṃ vā / // 6.286 //
 
-### Section 205
+/ na citropacitram / // 6.287 //
 
-/ na kāyasaṃsparśakaṃ paribhuñjīt* /
+/ saṃgho nyad api / // 6.288 //
 
-### Section 206
+/ caitye maṇivālavyavjanasyotpannasya dānam / // 6.289 //
 
-/ kakṣagharmeṇa dakṣiṇa[47b1]syāsyāṃ nānanasaṃpattiḥ /
+/ śrāvakasyāpi / // 6.290 //
 
-### Section 207
+/ dhārayed vṛṣibimbopadhānacaturasrakāni / // 6.291 //
 
-/ tadabhūtyai tatra pradeśe vastrasyāsyāṃ dānaṃ /
+/ putradāralābhe dātṛvaśena pratipattiḥ / // 6.292 //
 
-### Section 208
+/ mocanaṃ cedyā[..]d asyauṣṭaṃ tāvato niṣkrayatvam / // 6.293 //
 
-/ adhyardhahastavitastikasya /
+/ kalpaye punar niryātanam / // 6.294 //
 
-### Section 209
+/ vṛkṣe niryātitasyālaṅkāraś cet tasyaivotsave laṃkaraṇopasthāpanam / // 6.295 //
 
-/ ubhayoḥ pārśvayor aṣṭasūtreṇa laganaṃ /
+/ bhittau llapane cec citraṇāya / // 6.296 //
 
-### Section 210
+/ na cet stambhe ca navakarmaṇe / // 6.297 //
 
-/ kālena kālam asya śocanaṃ rañjanañ ca /
+/ bhūmau / // 6.298 //
 
-### Section 211
+/ agniśālāyāṃ prajvālanikākaraṇaṃ / // 6.299 //
 
-/ gairikenāsyaitat /
+/ snehalābhasya vā / // 6.300 //
 
-### Section 212
+/ bhaiṣajyopasthāpanaṃ glānakalpikaśālāyāṃ / // 6.301 //
 
-/ dhārayet mukhapoccanam /
+/ bhaktaśālāyāṃ bhaktakaraṇaṃ / // 6.302 //
 
-### Section 213
+/ pānakasya pānīyamaṇḍale / // 6.303 //
 
-/ śravatkāyaḥ kāyodgharṣaṇam /
+/ jentākaśālāyāṃ jentākasya snehalābhasya vā / // 6.304 //
 
-### Section 214
+/ snehalābhasya maṇḍalavāṭe sthāpanaśālāyoḥ / // 6.305 //
 
-/ abhyantare cīvarād asya prāvaraṇam /
+/ jātakena khanaṃ vā / // 6.306 //
 
-### Section 215
+/ meḍhīcaṃkramadvārakoṣṭhakaprasādeṣu bhājanam / // 6.307 //
 
-/ lagnasya kaṣāyodakena kṣodamiśreṇa gate ma[47b2]yitvā mandamandam apanayanaṃ pūyaśoṇitasya ca /
+/ puṣkariṇyā ca / // 6.308 //
 
-### Section 216
+/ sthāpanām asyāṃ cāturdiśasāṃghikatvenety ayaṃ\* / // 6.309 //
 
-/ kālena kālam asya śocanaṃ śoṣaṇaṃ rañjanañ ca /
+/ kalpate ratnārthaṃ bhikṣaṇaṃ / // 6.310 //
 
-### Section 217
+/ uddhoṣaṇañ ca grahaṇe / // 6.311 //
 
-/ dhātunāsyaitat sādhu /
+/ cakrasya darśanārthaṃ karaṇaṃ gharmavātavarṣopadraveṇāspṛṣṭyai kūpagārasya dvāravanta / // 6.312 //
 
-### Section 218
+/ ṣṭayavataḥ / // 6.313 //
 
-/ na yatra kvacana cīvarāṇi sthāpayet /
+/ mahasyānte cakrosya dhāraṇaṃ / // 6.314 //
 
-### Section 219
+/ bhāṇḍagopakena lābhasya gopanam / // 6.315 //
 
-/ vaṃśasya tadarthaṃ samāyojanam /
+/ nānuddiśya dvayaṃ śāstṛpūjāyāṃ datte bhikṣuṇīnāṃ sāṃghike praveśaḥ / // 6.316 //
 
-### Section 220
+/ pṛthagāsāmatre kasyāṃ cakro śrūyaṇe sthūlātyayaḥ / // 6.317 //
 
-/ droṇikāyās tadartham /
+/ bhājanaṃ bhāṇḍabhājakena / // 6.318 //
 
-### Section 221
+/ saṃmatir asya / // 6.319 //
 
-/ kriyamāṇe vihāre /
+/ nāthikrīyyāṇāṃ / // 6.320 //
 
-### Section 222
+/ saṃghasannipāte varddhanena / // 6.321 //
 
-/ na kṛte chidraṇam /
+/ tasyaivātra sannipātagatam anuṣṭheyaṃ saṃghasthavireṇa mūlyasya karaṇam / // 6.322 //
 
-### Section 223
+/ madhyamasya / // 6.323 //
 
-/ nidarśanam vihāre parigaṇe py etat /
+/ nātastasya pātyatvam / // 6.324 //
 
-### Section 224
+/ niścitya punar abhūtiṃ\* varddhanasya pātanam / // 6.325 //
 
-/ latārajvorasyasya saṃpattiḥ /
+/ nākrayiko vardhayet / // 6.326 //
 
-### Section 225
+/ na striyam / // 6.327 //
 
-/ vṛṣikayā sādhu [47b3] vastrāṇāṃ nayanam /
+/ nādattamūlyaṃ param paribhuñjīt\* / // 6.328 //
 
-### Section 226
+/ saṃskurvīta vā / // 6.329 //
 
-/ kurvītaināṃ /
+/ daśādyallābhiprabhūtye dāyādānāṃ bhājanam(a) / // 6.330 //
 
-### Section 227
+/ datte kasyacid avibhakte vaṅgān mṛtau tadvargyagāmitvaṃ tadaṃśasya / // 6.331 //
 
-/ tryadhyarhahastakasya dviguṇīkṛtya sevanam /
+/ arhati nirvāṇāśayena pravrajitaḥ śīlavāṃ śatasāhasraṃ vastraṃ śatarasaṃbhojanaṃ pañcasūtaṃ kūṭāgāram / // 6.332 //
 
-### Section 228
+/ saṃghadravyañ ca / // 6.333 //
 
-/ madhye mukhakaraṇaṃ /
+/ āśaikṣāt / // 6.334 //
 
-### Section 229
+/ pṛthagjano pi / // 6.335 //
 
-/ jālakasyātra dānam asūtrakena /
+/ na duḥśīlaḥ / // 6.336 //
 
-### Section 230
+/ ṛṇabhūtaṃ kusītasya pratigrahopajīvanam / // 6.337 //
 
-/ apareṇa bandhanam /
+/ arhaḥ paudgalikavihāratallābhopajīvyantas sīmatāyāṃ saṃghalābhe / // 6.338 //
 
-### Section 231
+/ layane ca niyatasya / // 6.339 //
 
-/ upari paribhujyamānānāṃ sthāpanaṃ /
+/ vāreṇāsyoddeśaḥ / // 6.340 //
 
-### Section 232
+/ pātravipātrakakaṃsikāvindulākuñcikāśastrakasūcīnakhacchedanakakaṭacchvaṅgārasthāpanakuṭṭhārīpacanikāsarakānāmayobhāṇḍebhyo bhājayitavyatā / // 6.341 //
 
-/ avalokya śvo gamiṣyattāyāṃ /
+/ mṛdbhāṇḍebhyaḥ pātravipātrakapacanikāghaṭikākarakakuṇḍakakuṇḍikāpānīyasthālakānām / // 6.342 //
 
-### Section 233
+/ maṃcasya ratnamayāder ayomayāt tasya parivartyā / // 6.343 //
 
-/ gurūn anujñāto gacchet /
+/ na kāṣṭhamayasya raṃgasya paṃcakād anyasya / // 6.344 //
 
-### Section 234
+/ akvāthitasya / // 6.345 //
 
-/ kṛtasvāvāsasekādiḥ /
+/ kvathitasya rañjanīye viniyojyatvam / // 6.346 //
 
-### Section 235
+/ saṃghasya yat / // 6.347 //
 
-/ dharmyayā vā kathayādhvani gacched āryeṇa vā tūṣṇīmbhāvena /
+/ avikriyatāsyāgamavihāratadvastuśayanāsanānāṃ / // 6.348 //
 
-### Section 236
+/ anāpeyatvaṃ / // 6.349 //
 
-/ [47b4] viśrāmasthāne gāthāṃ bhāṣed āṣām /
+/ anadhiṣṭheyatā ca / // 6.350 //
 
-### Section 237
+/ yogaṃ bhaktā chādanena pitror udvahet / // 6.351 //
 
-/ pānīyagrahaṇasya ca /
+/ na cel lābhasya pātracīvarād atirekass amādāpya / // 6.352 //
 
-### Section 238
+### Chapter 353
 
-/ yasya tad pānīyaṃ tam uddiśya /
-
-### Section 239
-
-/ aparāṃ ca devatāṃ /
-
-### Section 240
-
-/ vāsasya tridaṇḍakam /
-
-### Section 241
-
-/ dhārayet kāntārikāyāṃ /
-
-### Section 242
-
-/ tatpramāṇamadhyardhaṃ śatam upādāya hastānām āśatāt /
-
-### Section 243
-
-/ deśānurūpyeṇety aparaṃ /
-
-### Section 244
-
-/ na vinaitayā durlabhākūpapānīye deśe cāgārikāṃ caret /
-
-### Section 245
-
-/ prasphoṭitacīvaro dhvagaḥ [47b5] snātavāṃ prakṣālitapāṇipādo vā gṛhītapānīyaḥ poccito pānakes tricīvaraṃ prāvṛtya śānteryāpatho vihāraṃ praviśet /
-
-### Section 246
-
-/ caturo vṛddhān vanditvāvatiṣṭhet /
-
-### Section 247
-
-/ prākṛte pradeśe nyaśabdaḥ /
-
-### Section 248
-
-/ prāsādikaḥ susaṃvṛter yaḥ saprabhavenāsya pratiśāmanam /
-
-### Section 249
-
-/ nājñāyamāna pratiśāmayet satīrthyam api /
-
-### Section 250
-
-/ pidhvīyatāṃ dvāraṃ na deyaṃ mṛgayate nivāryo gṛhṇāna iti pratyā[47b6]yitasya pratīcchyāvyupekṣitavatopahṛtau viśvāsavastutāñ copanītena mamaivāyaṃ sahāya ityādi pratipādanayā dāsyatvam /
-
-### Section 251
-
-/ abhijñānasaṃśrayaṇam aviditasyāpareṇa viśeṣagatāv upāyaḥ /
-
-### Section 252
-
-/ arpyamāṇayātenānte cet pramīlanam /
-
-### Section 253
-
-/ praśnasyānupramādāsaṃpattaye karaṇaṃ /
-
-### Section 254
-
-/ nāśane yācitasyāśucinā 'saṃpatto śocādinā cittagrahaṇasya mūlyadānaḥ /
-
-### Section 255
-
-/ [48a1] / /pātracīvarapratigrahaṇaṃ /
-
-### Section 256
-
-/ āsanaṃ prajñapanam /
-
-### Section 257
-
-/ pādadhāvanenopanimantraṇam /
-
-### Section 258
-
-/ udakena ca /
-
-### Section 259
-
-/ vandanam /
-
-### Section 260
-
-/ sukhacaryāpraśnaḥ /
-
-### Section 261
-
-/ yathāśakti saṃrañjanīyakaraṇaṃ /
-
-### Section 262
-
-/ anurūpaśayanāsanadānam /
-
-### Section 263
-
-/ saṃghasthaviram upasaṃkrāmet /
-
-### Section 264
-
-/ niḥśrayagrahaṇe sa ced enan niyuñjīta /
-
-### Section 265
-
-/ vṛddhaś cet śayanāsanasyāsya dāne tadvārikam /
-
-### Section 266
-
-/ na sahasā śayanāsanaṃ [48a2] yācet /
-
-### Section 267
-
-/ pariṣaṇḍādānam antasya cīvare dhvasto pratividhānaṃ ārāpadakais tatsaṃgrahaḥ /
-
-### Section 268
-
-/ parivāsyābhyavakāśe vṛkṣādy upari saptāṣṭānyahāni pañcāṣātīty aparaṃ śocayitvā śavacīvaraṃ bhuñjīt* /
-
-### Section 269
-
-/ pravedite smaśaniko ham ity upanimantritaḥ praveśaṃ vihārakulayoḥ paribhogañ cānutsṛṣṭasvīkārasya śmaśaniko bhajet* /
-
-### Section 270
-
-/ na sāṃghikaṃ śayanāsanaṃ paribhuñjīt* /
-
-### Section 271
-
-/ āvyāmā[48a3]ntāc caityaṃ pariharet /
-
-### Section 272
-
-/ dhārayen maśakavāraṇam /
-
-### Section 273
-
-/ ūrṇāṃ saṇaṃ karpāsaṃ natukaṃ patramañjarīñ ca /
-
-### Section 274
-
-/ na hastyaśvagobālādikamayaṃ /
-
-### Section 275
-
-/ sarvatrākamalamṛṣṭatvaṃ citropacitratācāryośalike daṇḍe /
-
-### Section 276
-
-/ maśakakuṭiñ ca /
-
-### Section 277
-
-/ upari śaṭakaṣitananaṃ* /
-
-### Section 278
-
-/ daṇḍikāyāṃ bandhanena /
-
-### Section 279
-
-/ caturdhihastakasya /
-
-### Section 280
-
-/ paṭakena parivāraṇaṃ dvādaśahastakena /
-
-### Section 281
-
-/ sāvaṣṭambhaṃ /
-
-### Section 282
-
-/ [48a4] athāsya śayanāsane vaṣṭambhaḥ /
-
-### Section 283
-
-/ dvārasya karaṇaṃ vikarṇakasya /
-
-### Section 284
-
-/ vījanaṃ dharme pratividhiḥ /
-
-### Section 285
-
-/ dhārayed vidhamanam /
-
-### Section 286
-
-/ vāruṭaṃṭetālavṛntaṃ vā /
-
-### Section 287
-
-/ na citropacitram /
-
-### Section 288
-
-/ saṃgho nyad api /
-
-### Section 289
-
-/ caitye maṇivālavyavjanasyotpannasya dānam /
-
-### Section 290
-
-/ śrāvakasyāpi /
-
-### Section 291
-
-/ dhārayed vṛṣibimbopadhānacaturasrakāni /
-
-### Section 292
-
-/ putradāralābhe dātṛvaśena pratipattiḥ /
-
-### Section 293
-
-/ mo[48a5]canaṃ cedyā[..]d asyauṣṭaṃ tāvato niṣkrayatvam /
-
-### Section 294
-
-/ kalpaye punar niryātanam /
-
-### Section 295
-
-/ vṛkṣe niryātitasyālaṅkāraś cet tasyaivotsave laṃkaraṇopasthāpanam /
-
-### Section 296
-
-/ bhittau llapane cec citraṇāya /
-
-### Section 297
-
-/ na cet stambhe ca navakarmaṇe /
-
-### Section 298
-
-/ bhūmau /
-
-### Section 299
-
-/ agniśālāyāṃ prajvālanikākaraṇaṃ /
-
-### Section 300
-
-/ snehalābhasya vā /
-
-### Section 301
-
-/ bhaiṣajyopasthāpanaṃ glānakalpikaśālāyāṃ /
-
-### Section 302
-
-/ bhaktaśālāyāṃ [48a6] bhaktakaraṇaṃ /
-
-### Section 303
-
-/ pānakasya pānīyamaṇḍale /
-
-### Section 304
-
-/ jentākaśālāyāṃ jentākasya snehalābhasya vā /
-
-### Section 305
-
-/ snehalābhasya maṇḍalavāṭe sthāpanaśālāyoḥ /
-
-### Section 306
-
-/ jātakena khanaṃ vā /
-
-### Section 307
-
-/ meḍhīcaṃkramadvārakoṣṭhakaprasādeṣu bhājanam /
-
-### Section 308
-
-/ puṣkariṇyā ca /
-
-### Section 309
-
-/ sthāpanām asyāṃ cāturdiśasāṃghikatvenety ayaṃ* /
-
-### Section 310
-
-/ kalpate ratnārthaṃ bhikṣaṇaṃ /
-
-### Section 311
-
-/ uddhoṣaṇañ ca [48b1] grahaṇe /
-
-### Section 312
-
-/ cakrasya darśanārthaṃ karaṇaṃ gharmavātavarṣopadraveṇāspṛṣṭyai kūpagārasya dvāravanta /
-
-### Section 313
-
-/ ṣṭayavataḥ /
-
-### Section 314
-
-/ mahasyānte cakrosya dhāraṇaṃ /
-
-### Section 315
-
-/ bhāṇḍagopakena lābhasya gopanam /
-
-### Section 316
-
-/ nānuddiśya dvayaṃ śāstṛpūjāyāṃ datte bhikṣuṇīnāṃ sāṃghike praveśaḥ /
-
-### Section 317
-
-/ pṛthagāsāmatre kasyāṃ cakro śrūyaṇe sthūlātyayaḥ /
-
-### Section 318
-
-/ bhājanaṃ bhāṇḍabhājakena /
-
-### Section 319
-
-/ saṃmatir asya /
-
-### Section 320
-
-/ [48b2] nāthikrīyyāṇāṃ /
-
-### Section 321
-
-/ saṃghasannipāte varddhanena /
-
-### Section 322
-
-/ tasyaivātra sannipātagatam anuṣṭheyaṃ saṃghasthavireṇa mūlyasya karaṇam /
-
-### Section 323
-
-/ madhyamasya /
-
-### Section 324
-
-/ nātastasya pātyatvam /
-
-### Section 325
-
-/ niścitya punar abhūtiṃ* varddhanasya pātanam /
-
-### Section 326
-
-/ nākrayiko vardhayet /
-
-### Section 327
-
-/ na striyam /
-
-### Section 328
-
-/ nādattamūlyaṃ param paribhuñjīt* /
-
-### Section 329
-
-/ saṃskurvīta vā /
-
-### Section 330
-
-/ daśādyallābhiprabhūtye dāyādānāṃ bhājanam(a) /
-
-### Section 331
-
-/ [48b3] datte kasyacid avibhakte vaṅgān mṛtau tadvargyagāmitvaṃ tadaṃśasya /
-
-### Section 332
-
-/ arhati nirvāṇāśayena pravrajitaḥ śīlavāṃ śatasāhasraṃ vastraṃ śatarasaṃbhojanaṃ pañcasūtaṃ kūṭāgāram /
-
-### Section 333
-
-/ saṃghadravyañ ca /
-
-### Section 334
-
-/ āśaikṣāt /
-
-### Section 335
-
-/ pṛthagjano pi /
-
-### Section 336
-
-/ na duḥśīlaḥ /
-
-### Section 337
-
-/ ṛṇabhūtaṃ kusītasya pratigrahopajīvanam /
-
-### Section 338
-
-/ arhaḥ paudgalikavihāratallābhopajīvyantas sīmatāyāṃ saṃghalābhe /
-
-### Section 339
-
-/ [48b4] layane ca niyatasya /
-
-### Section 340
-
-/ vāreṇāsyoddeśaḥ /
-
-### Section 341
-
-/ pātravipātrakakaṃsikāvindulākuñcikāśastrakasūcīnakhacchedanakakaṭacchvaṅgārasthāpanakuṭṭhārīpacanikāsarakānāmayobhāṇḍebhyo bhājayitavyatā /
-
-### Section 342
-
-/ mṛdbhāṇḍebhyaḥ pātravipātrakapacanikāghaṭikākarakakuṇḍakakuṇḍikāpānīyasthālakānām /
-
-### Section 343
-
-/ maṃcasya ratnamayāde[48b5]r ayomayāt tasya parivartyā /
-
-### Section 344
-
-/ na kāṣṭhamayasya raṃgasya paṃcakād anyasya /
-
-### Section 345
-
-/ akvāthitasya /
-
-### Section 346
-
-/ kvathitasya rañjanīye viniyojyatvam /
-
-### Section 347
-
-/ saṃghasya yat /
-
-### Section 348
-
-/ avikriyatāsyāgamavihāratadvastuśayanāsanānāṃ /
-
-### Section 349
-
-/ anāpeyatvaṃ /
-
-### Section 350
-
-/ anadhiṣṭheyatā ca /
-
-### Section 351
-
-/ yogaṃ bhaktā chādanena pitror udvahet /
-
-### Section 352
-
-/ na cel lābhasya pātracīvarād atirekass amā[48b6]dāpya /
-
-### Section 353
-
-/ asaṃpattau bhojanopanater upārdhasyādānam /
+/ asaṃpattau bhojanopanater upārdhasyādānam / // 6.353 //
 
 // kṣudrakādicīvaravastugatam // 2 //
 
-#### **(Vin_6,3) sapṛcchakṣudrakādigatam /
+### 354\. \*\*(6,3) sapṛcchakṣudrakādigatam /
 
-/ paṣaṇaṃvibhāgajñānāya cīvarāṇāṃ /
+/ paṣaṇaṃvibhāgajñānāya cīvarāṇāṃ / // 6.354 //
 
-### Section 355
+/ upacayānāmeṣu dānaṃ / // 6.355 //
 
-/ upacayānāmeṣu dānaṃ /
+/ mapiṭipyakastadāsyaḥ / // 6.356 //
 
-### Section 356
+/ ullapanakānāñ ca / // 6.357 //
 
-/ mapiṭipyakastadāsyaḥ /
+/ daśāpāśāt tayor vardhikākaraṇaṃ / // 6.358 //
 
-### Section 357
+/ nāsāṃghāṭyāṃ chinnādhiṣṭhānaniyamaḥ nāsatve tadrūpāṇāṃ pratyayānām icchanna / /yā grāmāntargṛhayor anayopaveśaḥ praveśaś ca / // 6.359 //
 
-/ ullapanakānāñ ca /
+/ evaṃ tīrthyāvasathe / // 6.360 //
 
-### Section 358
+/ naiva satsūpaveśaḥ / // 6.361 //
 
-/ daśāpāśāt tayor vardhikākaraṇaṃ /
+/ na romavidhaṃ tricīvaratvenādhitiṣṭhet / // 6.362 //
 
-### Section 359
+/ naitat prāvṛtiṃ bhojane bhajet\* / // 6.363 //
 
-/ nāsāṃghāṭyāṃ chinnādhiṣṭhānaniyamaḥ nāsatve tadrūpāṇāṃ pratyayānām icchanna[49a1] / /yā grāmāntargṛhayor anayopaveśaḥ praveśaś ca /
+/ svīkaraṇaṃ viralikāyāḥ / // 6.364 //
 
-### Section 360
+/ cāturvidhyam asyāḥ / // 6.365 //
 
-/ evaṃ tīrthyāvasathe /
+/ aurṇikā kṣomikā dukūlikā kāryāsiketi / // 6.366 //
 
-### Section 361
+/ anyeṣāñ ca laghūnāṃ paṭapravārāṇāṃ nikaṭaromaprabhṛtīnāṃ / // 6.367 //
 
-/ naiva satsūpaveśaḥ /
+/ kocavasya ca / // 6.368 //
 
-### Section 362
+/ na lomasya viheṭhe syānyathā prāvṛtiṃ bhajet\* / // 6.369 //
 
-/ na romavidhaṃ tricīvaratvenādhitiṣṭhet /
+/ nānenaivaṃ prāvṛte caṃkramyet / // 6.370 //
 
-### Section 363
+/ nāryāṇīkocavaprāvāracitracilimilikāsvīkṛtiṃ\* pudgalo bhajet\* / // 6.371 //
 
-/ naitat prāvṛtiṃ bhojane bhajet* /
+/ pratīcchec caṃkrame cilimilikāprajñapanam / // 6.372 //
 
-### Section 364
+/ na nityam ekayaiva dhārayā caṃkramaṇaṃ / // 6.373 //
 
-/ svīkaraṇaṃ viralikāyāḥ /
+/ śakyatāyāṃ pratisaṃskaraṇam / // 6.374 //
 
-### Section 365
+/ sevanadaṇḍakārgaḍakadānaiḥ / // 6.375 //
 
-/ cāturvidhyam asyāḥ /
+/ aśakyatve gomayamradā tatraiva caṃkrame lepanaṃ / // 6.376 //
 
-### Section 366
+/ dhāraṇam anyeṣāṃ dānapativiśvāsena / // 6.377 //
 
-/ aurṇikā kṣomikā dukūlikā kāryāsiketi /
+/ dhārayet prativivasanasaṃkakṣikāpratisaṃkakṣikā / // 6.378 //
 
-### Section 367
+/ pariskāracīvarañ ca / // 6.379 //
 
-/ anyeṣāñ ca laghūnāṃ paṭapravārāṇāṃ nikaṭaromaprabhṛtīnāṃ /
+/ nāsya śaiklye sadaśāpāśātāyāṃ vā doṣaḥ / // 6.380 //
 
-### Section 368
+/ na sāṃghikasya / // 6.381 //
 
-/ kocavasya [49a2] ca /
+/ adhiṣṭhāya tattvenānujñātā cīvaradhāraṇaṃ dhārayed uparāṃ vikalpānekam api / // 6.382 //
 
-### Section 369
+/ nāsthiracittasya vikalpayet / // 6.383 //
 
-/ na lomasya viheṭhe syānyathā prāvṛtiṃ bhajet* /
+/ nānupasaṃpannasya / // 6.384 //
 
-### Section 370
+/ na pratyakṣam / // 6.385 //
 
-/ nānenaivaṃ prāvṛte caṃkramyet /
+/ na deśāntarasthatāyāṃ vikalpasya dhvaṃsaḥ / // 6.386 //
 
-### Section 371
+/ dhvaṃsaś cyutau / // 6.387 //
 
-/ nāryāṇīkocavaprāvāracitracilimilikāsvīkṛtiṃ* pudgalo bhajet* /
+/ jñātau / // 6.388 //
 
-### Section 372
+/ vikalpakasyātra svāmitvam / // 6.389 //
 
-/ pratīcchec caṃkrame cilimilikāprajñapanam /
+/ na niḥsṛṣṭaṃ svīkurvīt\* / // 6.390 //
 
-### Section 373
+/ bhikṣau niḥsṛjet / // 6.391 //
 
-/ na nityam ekayaiva dhārayā caṃkramaṇaṃ /
+/ na saṃghe / // 6.392 //
 
-### Section 374
+/ nāvyakte / // 6.393 //
 
-/ śakyatāyāṃ pratisaṃskaraṇam /
+/ yācanam adāne / // 6.394 //
 
-### Section 375
+/ grahaṇañ ca valena / // 6.395 //
 
-/ sevanadaṇḍakārgaḍakadānaiḥ /
+/ gandhaiḥ parliguddhasya vāsasaḥ śocayitvā paribhogaḥ / // 6.396 //
 
-### Section 376
+/ prasphoṭya cūrṇaiḥ / // 6.397 //
 
-/ aśakyatve gomayamradā tatraiva caṃ[49a3]krame lepanaṃ /
+/ snehena virukṣayitvā / // 6.398 //
 
-### Section 377
+/ na varṣaty abhyavakāśe sāṃghikasya / // 6.399 //
 
-/ dhāraṇam anyeṣāṃ dānapativiśvāsena /
+/ nadhāvanaraṅganapātrakarmakāṣṭhapāṭanādikarma kurtvattāyāṃ / // 6.400 //
 
-### Section 378
+/ samyaktvaṃ saṃkhyam anuktau sāhyasya vyayacāyanikṣeptre dānam na sānikṣepte manonunmattakā tajñātitadgṛhādātuṃ pratigṛhṇīt\* / // 6.401 //
 
-/ dhārayet prativivasanasaṃkakṣikāpratisaṃkakṣikā /
+/ pratigṛhṇīta praṇāyitāt putrāt / // 6.402 //
 
-### Section 379
+/ śmaśānāc ca pratinirvarttitam / // 6.403 //
 
-/ pariskāracīvarañ ca /
+/ pratimṛgayate dānam asya / // 6.404 //
 
-### Section 380
+/ grahaṇaṃ punar labdhau staupikasya vṛtter mūlaphalekṣubhyo nyasya bhaktārthasyoddeśopajīvyasya vā bhājyatvaṃ svīkārāya / // 6.405 //
 
-/ nāsya śaiklye sadaśāpāśātāyāṃ vā doṣaḥ /
+/ varṣikena sīmnā lābhasya praveśaḥ / // 6.406 //
 
-### Section 381
+/ na chinnavarṣatvenartatvam / // 6.407 //
 
-/ na sāṃghikasya /
+/ nokṣiptāyāṃ / // 6.408 //
 
-### Section 382
+/ ekāṃśataivāvaṣṭambhidravyo pi tasya / // 6.409 //
 
-/ adhiṣṭhāya tattvenānujñātā cīvaradhāraṇaṃ dhārayed uparāṃ vikalpānekam api /
+/ svasaṃkhyāṃśatvam asminn avaṣṭambhānāṃ / // 6.410 //
 
-### Section 383
+/ bhūyastvenaivānyatrānekatropagatau vyavasthā / // 6.411 //
 
-/ nāsthiracittasya vikalpayet /
+/ vitṛtīyāṃśatvaṃ śrāmaṇeraśrāmaṇerikayor lābhe / // 6.412 //
 
-### Section 384
+/ sāmyam abhyavahārye / // 6.413 //
 
-/ nānupasaṃpannasya /
+/ upasaṃpatprekṣaśikṣamāṇayoś ca / // 6.414 //
 
-### Section 385
+/ pudgalaśo bhikṣuṇīnāmaṃśaharatā na saṃghaśaḥ / // 6.415 //
 
-/ na pratya[49a4]kṣam /
+/ nānavachinnaṃ bhojanam anulābhe bhikṣuṇīnāṃ bhuktavatve tatrāpraveśaḥ / // 6.416 //
 
-### Section 386
+/ nāsanodakapiṇḍapāteṣu bhikṣo bhikṣuṇīsvīna jyeṣṭhatvaṃ / // 6.417 //
 
-/ na deśāntarasthatāyāṃ vikalpasya dhvaṃsaḥ /
+/ āsanasya vṛddhānte bhikṣuṇībhiḥ sanniṣāde muktiḥ / // 6.418 //
 
-### Section 387
+/ karaṇaṃ sabhikṣutāyām aśaktau teṣāṃ bhikṣuṇyā dakṣiṇādeśanasya sāmānyañ cārayiṣyatīti cārakam āhārasya pratyupasthitapādau dānāya saṃghasthaviro niyuñjīt / // 6.419 //
 
-/ dhvaṃsaś cyutau /
+/ yathāsaṃbhāvanam ity avalokya parṣadaṃ prabhūtyelpatve bhaktasya tadākhyānapūrvakaṃ / // 6.420 //
 
-### Section 388
+/ yathāvibhavanety anyathātve / // 6.421 //
 
-/ jñātau /
+/ na cānudghoṣite saṃprāptam iti vṛddhānta ādau gṛhṇīt / // 6.422 //
 
-### Section 389
+/ sajjīkṛtāvāhārasyoddiṣṭebhyo pareṣām āgatau tadāvedanam / // 6.423 //
 
-/ vikalpakasyātra svāmitvam /
+/ na tricīvaradāne bhikṣuṃ pravartayet / // 6.424 //
 
-### Section 390
+/ naitaj jīvattāyāṃ / // 6.425 //
 
-/ na niḥsṛṣṭaṃ svīkurvīt* /
+/ pratidādyata ity ato nyena manasā saṃghaḥ pratigṛhṇīyāt / // 6.426 //
 
-### Section 391
+/ sāntarottareṇa mṛtacchoraṇaṃ / // 6.427 //
 
-/ bhikṣau niḥsṛjet /
+/ madhyena / // 6.428 //
 
-### Section 392
+### Chapter 429
 
-/ na saṃghe /
+/ nāvaśiṣṭena / // 6.429 //
 
-### Section 393
+// sapṛcchakṣudrākādicīvaravastugatam // 3 // // samāptañ ca cīvaravastu // 6 //
 
-/ nāvyakte /
+### Vastu 7
 
-### Section 394
+### 1\. \*7, carmavastu /
 
-/ yācanam adāne /
+/ maryādā madhyadeśasya / // 7.1 //
 
-### Section 395
+/ pūrveṇa puṇḍakaccho nāma dāvaḥ purataḥ puṇḍavardhanasya / // 7.2 //
 
-/ grahaṇañ ca valena /
+/ śarāvatyās tadupākhyā nadī dakṣiṇetra / // 7.3 //
 
-### Section 396
+/ paścimena sthūṇopasthūṇau brāhmaṇagrāmakau / // 7.4 //
 
-/ gandhaiḥ parliguddhasya vāsasaḥ śocayitvā paribhogaḥ /
+/ uśīragirir uttareṇa / // 7.5 //
 
-### Section 397
+/ dhārayet pratyanta upanahau / // 7.6 //
 
-/ prasphoṭya cūrṇaiḥ /
+/ śayanāsanaguptyarthaṃ ca / // 7.7 //
 
-### Section 398
+/ ekapalāśike / // 7.8 //
 
-/ snehena virukṣayitvā /
+/ argaḍikadānena pratisaṃskaraṇaṃ / // 7.9 //
 
-### Section 399
+/ na puṭāntarasya / // 7.10 //
 
-/ na varṣaty abhyavakā[49a5]śe sāṃghikasya /
+/ sapta padāny antato gṛhiṇā paribhukte bahupuṭau api / // 7.11 //
 
-### Section 400
+/ nākalpikasya kalpikamātrārthatāyāṃ tadyogavaśaṃ grahaṇamāntatā / // 7.12 //
 
-/ nadhāvanaraṅganapātrakarmakāṣṭhapāṭanādikarma kurtvattāyāṃ /
+/ na citropacitrtāṃ / // 7.13 //
 
-### Section 401
+/ na veṣaviṣāṇikāṃ\* / // 7.14 //
 
-/ samyaktvaṃ saṃkhyam anuktau sāhyasya vyayacāyanikṣeptre dānam
+/ nāśvatthakaravīrapatrikāṃ / // 7.15 //
 
-na sānikṣepte manonunmattakā tajñātitadgṛhādātuṃ pratigṛhṇīt* /
+/ na suvarṇarūprakhacitāṃ / // 7.16 //
 
-### Section 402
+/ na kicikicāyantīṃ\* / // 7.17 //
 
-/ pratigṛhṇīta praṇāyitāt putrāt /
+/ na kiṇikiṇāyantīṃ\* / // 7.18 //
 
-### Section 403
+/ na khiṇikhiṇāyantīṃ\* / // 7.19 //
 
-/ śmaśānāc ca pratinirvarttitam /
+/ na jhiṇijhiṇāyantīṃ\* / // 7.20 //
 
-### Section 404
+/ anyad vā śauṭīryam udvahantīṃ\* / // 7.21 //
 
-/ pratimṛgayate dānam asya /
+/ na tiryagvadhiūkatvasyākalpikatvaṃ / // 7.22 //
 
-### Section 405
+/ dhārayet puraḥ prārṣṇipuṭake / // 7.23 //
 
-/ grahaṇaṃ punar labdhau staupikasya vṛtter mū[49a6]laphalekṣubhyo nyasya bhaktārthasyoddeśopajīvyasya vā bhājyatvaṃ svīkārāya /
+/ lālāmbujāṃ / // 7.24 //
 
-### Section 406
+/ muṇḍapūlāṃ ca / // 7.25 //
 
-/ varṣikena sīmnā lābhasya praveśaḥ /
+/ piṇḍībhavajjane ca janapade kholāṃ pūlāṃ ca / // 7.26 //
 
-### Section 407
+/ na mānyasya sannidhāv upānatpravṛttim bhajeta / // 7.27 //
 
-/ na chinnavarṣatvenartatvam /
+/ na siṃ\*havyāghradvīpihastyājāneyāṅgasya kiñcit kāye vasthitatvaṃ / // 7.28 //
 
-### Section 408
+/ kakṣahastikhaṭuṃkāś ca tadanyacaṇḍamṛgān<<ṇ>>ām apy ebhir ākṣepaḥ / // 7.29 //
 
-/ nokṣiptāyāṃ /
+/ nopānāham āsphoṭayeta / // 7.30 //
 
-### Section 409
+/ udāa<\<kā>>rdreṇa natukenaināṃ virajībhāvāya / / pocchayet\* / // 7.31 //
 
-/ ekāṃśataivāvaṣṭambhidravyo pi tasya /
+/ dhārayed enat\* / // 7.32 //
 
-### Section 410
+/ grathnīyād enāṃ / // 7.33 //
 
-/ svasaṃkhyāṃśatvam asminn avaṣṭambhānāṃ /
+/ pratiguptapradeśe 'prāsādavastunaḥ karaṇaṃ / // 7.34 //
 
-### Section 411
+/ dhārayet tadarthamārāṃ vaddhrañ ca / // 7.35 //
 
-/ bhūyastvenaivānyatrānekatropagatau vyavasthā /
+/ na śatrīm / // 7.36 //
 
-### Section 412
+/ na kāṣṭhapādukāyārohed anyatrāntargṛhad aśucikuṭeś ca / // 7.37 //
 
-/ vitṛtīyāṃśatvaṃ śrāmaṇeraśrāmaṇerikayor lābhe /
+/ na vaṃśapatramuṃjasīrīdarbhāṇāṃ / // 7.38 //
 
-### Section 413
+/ rajjoś ca / // 7.39 //
 
-/ sāmyam a[49b1]bhyavahārye /
+/ avātaśoṇite / // 7.40 //
 
-### Section 414
+/ niṣīdec carmaṇyabhāve nyasyāntargṛhe / // 7.41 //
 
-/ upasaṃpatprekṣaśikṣamāṇayoś ca /
+/ atrāpy atra tadrūpeṣv api pratyayeṣv anipattavyatā pratigṛhṇīt tarkṣacarma cakṣuṣe / // 7.42 //
 
-### Section 415
+/ pādasthāne prajñapanam\* / // 7.43 //
 
-/ pudgalaśo bhikṣuṇīnāmaṃśaharatā na saṃghaśaḥ /
+/ gandhakuṭidvāre boddhasya / // 7.44 //
 
-### Section 416
+/ upānahoḥ prāvaraṇam\* / // 7.45 //
 
-/ nānavachinnaṃ bhojanam anulābhe bhikṣuṇīnāṃ bhuktavatve tatrāpraveśaḥ /
+/ vāte niṣadyā nipadyā ca sarvam arśaḥsvetad ity asyopayogaḥ / // 7.46 //
 
-### Section 417
+/ romasaṃsparśeno[pa]kartṛtāṃ vidyāt\* / // 7.47 //
 
-/ nāsanodakapiṇḍapāteṣu bhikṣo bhikṣuṇīsvīna jyeṣṭhatvaṃ /
+/ bahupuṭatvena copanāhoḥ / // 7.48 //
 
-### Section 418
+/ anekoparisthena caikenāpi / // 7.49 //
 
-/ āsanasya vṛddhānte bhikṣuṇībhiḥ sanniṣāde muktiḥ /
+/ nānasmāparāntakeṣu carma dhārayet\* / // 7.50 //
 
-### Section 419
+/ na siṃ\*hādeḥ / // 7.51 //
 
-/ karaṇaṃ sabhikṣutāyām aśaktau teṣāṃ bhikṣuṇyā dakṣiṇādeśa[49b2]nasya sāmānyañ cārayiṣyatīti cārakam āhārasya pratyupasthitapādau dānāya saṃghasthaviro niyuñjīt /
+/ snāyvasthidantamāṃsavaṃsānām api tasyākalpikatvaṃ\* yasya carmaṇaḥ / // 7.52 //
 
-### Section 420
+/ dhārayeta tṛtiṃ\* / // 7.53 //
 
-/ yathāsaṃbhāvanam ity avalokya parṣadaṃ prabhūtyelpatve bhaktasya tadākhyānapūrvakaṃ /
+/ kāṣāyaṃ māṇavakaṃ vā / // 7.54 //
 
-### Section 421
+/ na citropacitram\* / // 7.55 //
 
-/ yathāvibhavanety anyathātve /
+/ na nābhijñāstaraṇe kṛtvā savidhānam agādhamambho vagāhet\* / // 7.56 //
 
-### Section 422
+/ śikṣet tartuṃ pravivikte pradeśe / // 7.57 //
 
-/ na cānudghoṣite saṃprāptam iti vṛddhānta ādau gṛhṇīt /
+/ na tadagādhe hero?gām apāśrayeta muktv[ā]rṣabham\* / // 7.58 //
 
-### Section 423
+### Chapter 59
 
-/ sajjīkṛtāvāhārasyoddiṣṭebhyo pareṣām āgatau tadāvedanam /
+/ apāśrayeta hastyaśvamahiṣyarān\* / // 7.59 //
 
-### Section 424
+// [iti] carmavastu // 7 //
 
-/ [49b3] na tricīvaradāne bhikṣuṃ pravartayet /
+### Vastu 8
 
-### Section 425
+### 1\. \*8. bhaiṣajyavastu /
 
-/ naitaj jīvattāyāṃ /
+### \*\*(8,1) bhaiṣajyavastu /
 
-### Section 426
+/ pratiseveta bhaiṣajyam / // 8.1 //
 
-/ pratidādyata ity ato nyena manasā saṃghaḥ pratigṛhṇīyāt /
+/ cāturvidhyam asya / // 8.2 //
 
-### Section 427
+/ glānaṃ pratyaprathamatā / // 8.3 //
 
-/ sāntarottareṇa mṛtacchoraṇaṃ /
+/ sarvaṃ cocamocakolāśvotthodumbarapuruṣakamṛddhīkakharjūrapānānām / // 8.4 //
 
-### Section 428
+/ tadvac chuktaśulukadadhimaṇḍodaśvinmaṇḍakāni dakabhinnāni paṭṭapariśrutāni svacchāni mukhadarśīni śarakāṇḍavarṇāni / // 8.5 //
 
-/ madhyena /
+/ ayuktiḥ prāg evaṃ [pa]ścād upasaṃpannena yarśanasya samānavyaṃjanena / // 8.6 //
 
-### Section 429
+/ harītakyādeḥ pañcakasya / // 8.7 //
 
-/ nāvaśiṣṭena /
+/ guḍasya ca / // 8.8 //
 
-// sapṛcchakṣudrākādicīvaravastugatam // 3 //
-// samāptañ ca cīvaravastu // 6 //
+/ adhiṣṭhitasyāsya bhakṣaṇe glānavattvamaccoddhopadhivārike navakarmiṇām / // 8.9 //
 
-### Section 7
+/ bhakticchinnakasyātra cākālikābhakṣaṇe ca / // 8.10 //
 
-#### *Vin_7, carmavastu /
+/ pānāniyāmikam / // 8.11 //
 
-/ maryādā madhyadeśasya /
+/ svacchāni / // 8.12 //
 
-### Section 2
+/ atattvāt taddravyasya kālikaṃ ced anupasaṃpannena marddhanaṃ pariśrāvaṇañ ca paṭena / // 8.13 //
 
-/ pūrveṇa puṇḍakaccho nāma dāvaḥ purataḥ puṇḍavardhanasya /
+/ dāḍimavījapūrakād anyeṣv eṣu dravyam / // 8.14 //
 
-### Section 3
+/ kālikatve sya yāmāntaḥ paryantaḥ / // 8.15 //
 
-/ śarāvatyās tadupā[49b4]khyā nadī dakṣiṇetra /
+/ anyatve yastismin / // 8.16 //
 
-### Section 4
+/ anitivṛttāv eṣotivṛttau yataḥ setyekaḥ / // 8.17 //
 
-/ paścimena sthūṇopasthūṇau brāhmaṇagrāmakau /
+/ tadasadatiriktakālāśritāvarūḍhiprāpte tasyāṃ cāgamyatvād bhaviṣyataḥ prākṛtānām anadhiṣṭheyatāpatteḥ / // 8.18 //
 
-### Section 5
+/ praviṣṭatvam atra rasacūrṇāriṣṭayoḥ / // 8.19 //
 
-/ uśīragirir uttareṇa /
+/ sauvīrakasya ca svacchasya / // 8.20 //
 
-### Section 6
+/ pūlādibhaiṣajyaṃ śūtapaclam etat / // 8.21 //
 
-/ dhārayet pratyanta upanahau /
+/ sarppis tailamadhuphāṇitāni saptāhikam / // 8.22 //
 
-### Section 7
+/ sarveṣāṃ guḍakhaṇḍaśakarādīnāṃ phāṇitatvenākṣepaḥ / // 8.23 //
 
-/ śayanāsanaguptyarthaṃ ca /
+/ sarpiṣṭvasudhāyāḥ / // 8.24 //
 
-### Section 8
+/ tailavattvaṃ vaśānāṃ pañca parisūtānām / // 8.25 //
 
-/ ekapalāśike /
+/ matsyaśuśuśiram ārakṣasūkārāṇām / // 8.26 //
 
-### Section 9
+/ āsambhūyān glānya upayogaḥ / // 8.27 //
 
-/ argaḍikadānena pratisaṃskaraṇaṃ /
+/ svasthatāyām āsāṃ glānyānimittaṃ pācate dānam / // 8.28 //
 
-### Section 10
+/ abhāve 'sya glānakoṣṭhikāyāṃ kaṣāyāṃjanayoś ca / // 8.29 //
 
-/ na puṭāntarasya /
+/ yāvaj jīvikaṃ mūlagaṇḍapatraphalam aspharitrāmiṣārthasya / // 8.30 //
 
-### Section 11
+/ tadyathā mustaṃ vacā haridrārdrakamativiṣā / // 8.31 //
 
-/ sapta padāny antato gṛhiṇā paribhukte bahupuṭau api /
+/ candanaṃ cavikā padmakaṃ guḍūci devadāru haridrārdrakam / // 8.32 //
 
-### Section 12
+/ vāsakakeśātakīpaṭolanimbasaptapatrapatrāṇi / // 8.33 //
 
-/ nākalpikasya kalpikamātrārthatāyāṃ tadyogavaśaṃ [49b5] grahaṇamāntatā /
+/ puṣpāni vāsakanimbadhātakīnāgānāṃ padmakesarañ ca / // 8.34 //
 
-### Section 13
+/ haritakyāmalakaṃ bibhītakaṃ marīcaṃ pipyalī / // 8.35 //
 
-/ na citropacitrtāṃ /
+/ jatu / // 8.36 //
 
-### Section 14
+/ tadyathā hiṅgusarjarasaḥ / // 8.37 //
 
-/ na veṣaviṣāṇikāṃ* /
+/ stapaḥ stapakarṇī stapākaraḥ / // 8.38 //
 
-### Section 15
+/ kṣāraḥ / // 8.39 //
 
-/ nāśvatthakaravīrapatrikāṃ /
+/ tadyathā tilapalāśasvarjikāyavaśūkavāsakānām / // 8.40 //
 
-### Section 16
+/ kṣārakṣāraś ca / // 8.41 //
 
-/ na suvarṇarūprakhacitāṃ /
+/ lavaṇam / // 8.42 //
 
-### Section 17
+/ tadyathā saindhavaṃ sauvarcalaṃ viṭaṃ sāmudraṃ romakam / // 8.43 //
 
-/ na kicikicāyantīṃ* /
+/ kaṣāyaḥ / // 8.44 //
 
-### Section 18
+/ tadyathāmranimbakoṣāmbaśirīṣajambūnām / // 8.45 //
 
-/ na kiṇikiṇāyantīṃ* /
+/ yāvad āptaṃ dānaṃ snātvā punarasaṃ sparṣaṃ sakṛt snānam iti kaṣāyadānam / // 8.46 //
 
-### Section 19
+/ na vikṛtabhojanasya bhaiṣajyagrahaṇenāntatā / // 8.47 //
 
-/ na khiṇikhiṇāyantīṃ* /
+/ yāvaj jīvikatvam asya / // 8.48 //
 
-### Section 20
+/ tadākhyaṃ punar uccāraprasrāvau stanyayānayāyināṃ vatsakānāṃ viṣe tāv upakārau / // 8.49 //
 
-/ na jhiṇijhiṇāyantīṃ* /
+/ chāvikā / // 8.50 //
 
-### Section 21
+/ kāñcanapītaśālāśvatthodumbaranyagrodhānāṃ sā / // 8.51 //
 
-/ anyad vā śauṭīryam udvahantīṃ* /
+/ mṛccaturaṅgulādadhobhūmeḥ sādhvī / // 8.52 //
 
-### Section 22
+/ srāddhād asyādānam upāsakāt / // 8.53 //
 
-/ na tiryagvadhiūkatvasyākalpikatvaṃ /
+/ tena pratigrahaṇam / // 8.54 //
 
-### Section 23
+/ māṃsabhaiṣajyasya cāmasya / // 8.55 //
 
-/ dhārayet puraḥ prārṣṇipuṭake /
+/ grahaṇaṃ vastūnātaḥ sarvasya / // 8.56 //
 
-### Section 24
+/ kāryatvam asya / // 8.57 //
 
-/ lālā[49b6]mbujāṃ /
+/ jarakucoccārayavāścedakālopayojyatāyāṃ yācakṛtabhaiṣajyasya tadarthaṃ sphareyuḥ nānyāt paribhuñjīt / // 8.58 //
 
-### Section 25
+/ paṭṭapariśrutā ca dabakṣārī nānyat / // 8.59 //
 
-/ muṇḍapūlāṃ ca /
+/ kokoccārasāṃsaṃcenmāṃsabhaiṣajyasya nānyata / // 8.60 //
 
-### Section 26
+/ paṭṭapariśruteś cedrasako nānyat / // 8.61 //
 
-/ piṇḍībhavajjane ca janapade kholāṃ pūlāṃ ca /
+/ sānye pi sadbhāvas tadadyācārasya tasmād pūrvakalpena tatsāhye pravṛttiḥ / // 8.62 //
 
-### Section 27
+/ nānāpannasya rūpāntaram apūrvarūpatvaṃ tasmān na visaṃpaccitasya parataḥ svakalpenākalpanam / // 8.63 //
 
-/ na mānyasya sannidhāv upānatpravṛttim bhajeta /
+/ sampadyate prakṣālanena śaktataṇḍuleṣu pravṛttāvasthānasya svamātrasaṃkhyatā guḍasya / // 8.64 //
 
-### Section 28
+/ guḍatve guḍavattve pratipattiḥ / // 8.65 //
 
-/ na siṃ*havyāghradvīpihastyājāneyāṅgasya kiñcit kāye vasthitatvaṃ /
+/ anutthānam adhitiṣṭhate sānnihityasyādhitiṣṭhet glānyanimittaparibhogārtham / // 8.66 //
 
-### Section 29
+/ āśvakālaparyantāt / // 8.67 //
 
-/ kakṣahastikhaṭuṃkāś ca tadanyacaṇḍamṛgān<<ṇ>>ām apy ebhir ākṣepaḥ /
+/ pūrvabhakte / // 8.68 //
 
-### Section 30
+/ / / pratigrāhitam / // 8.69 //
 
-/ nopānāham āsphoṭayeta /
+/ rakṣyo 'pratigrāhitasannihitasamparkas tasmān nirmādya hastau / // 8.70 //
 
-### Section 31
+/ nodgṛhītasannihitāpratigrāhitāntaruṣitapakvabhikṣupakveṣv adhiṣṭhānasya rūḍhiḥ / // 8.71 //
 
-/ udāa<<kā>>rdreṇa natukenaināṃ virajībhāvāya [50a1] / / pocchayet* /
+/ sannihitatvaṃ rasācchatā parivṛttau / // 8.72 //
 
-### Section 32
+/ nādhareṇa sārdham adhiṣṭhitaṃ paribhuñjīt / // 8.73 //
 
-/ dhārayed enat* /
+/ nidarśanaṃ bhaiṣajyānu(k)kramaḥ / // 8.74 //
 
-### Section 33
+/ pratisevatāṃjanam / // 8.75 //
 
-/ grathnīyād enāṃ /
+/ nābhaiṣajyārtham / // 8.76 //
 
-### Section 34
+/ yogyam asya bhājanam / // 8.77 //
 
-/ pratiguptapradeśe 'prāsādavastunaḥ karaṇaṃ /
+/ rasāñjanasya samudgakaḥ / // 8.78 //
 
-### Section 35
+/ goṇikāguḍikāṃjanasya / // 8.79 //
 
-/ dhārayet tadarthamārāṃ vaddhrañ ca /
+/ puṣpakalkaṃ cūrṇāṃjanānāṃ nāḍikā / // 8.80 //
 
-### Section 36
+/ dhārayec chalākām / // 8.81 //
 
-/ na śatrīm /
+/ tāmralohayos sādhvī maṇibhūtayoḥ / // 8.82 //
 
-### Section 37
+/ dhārayed āvādhikaḥ kacchapuṭaṃ bhaiṣajyanidhānāya / // 8.83 //
 
-/ na kāṣṭhapādukāyārohed anyatrāntargṛhad aśucikuṭeś ca /
+/ svasaṃbhavatāṃ tatra bhārīkṛtya sūtaṃ vā nidhānam / // 8.84 //
 
-### Section 38
+/ śoṣaṇataḥ kālena kālaṃ nihitasya pautyānupagatiḥ / // 8.85 //
 
-/ na vaṃśapatramuṃjasīrīdarbhāṇāṃ /
+/ chāyātape / // 8.86 //
 
-### Section 39
+/ vīryasya śoṣe hāniḥ / // 8.87 //
 
-/ rajjoś ca /
+/ anayaneta svayam upayātre vināśahetor abhāve nusaṃpannasya / // 8.88 //
 
-### Section 40
+/ dhārayed bhaiṣajyasarāvakam / // 8.89 //
 
-/ avātaśoṇite /
+/ bhaiṣajyakaṭachukam / // 8.90 //
 
-### Section 41
+/ viṣīdanake cānupānapaṭṭakam / // 8.91 //
 
-/ niṣīdec carmaṇyabhāve nyasyāntargṛhe /
+/ āvādhiko lavaṇam / // 8.92 //
 
-### Section 42
+/ nāḍikasya sādhu sthānaṃ sāṅgā / // 8.93 //
 
-/ atrāpy atra tadrūpeṣv api pratyayeṣv ani[50a2]pattavyatā pratigṛhṇīt tarkṣacarma cakṣuṣe /
+/ gomayena parikvāthitasya / // 8.94 //
 
-### Section 43
+/ vidhānakasya tadvirahādoṣābhāvāya dānam / // 8.95 //
 
-/ pādasthāne prajñapanam* /
+/ atanmayasyaiva / // 8.96 //
 
-### Section 44
+/ gandhaparibhāvināṃ mṛdaṃ / // 8.97 //
 
-/ gandhakuṭidvāre boddhasya /
+/ pānīyatāpanārtha(ṃ)mayas piṇḍam / // 8.98 //
 
-### Section 45
+/ upayojayet sarvaḥ / // 8.99 //
 
-/ upānahoḥ prāvaraṇam* /
+/ sṛṅkhalāyās taptotkṣepārthaṃ tatra laganam / // 8.100 //
 
-### Section 46
+/ ārdramṛttikayā tāpanakāle tadavaṣṭambhaḥ / // 8.101 //
 
-/ vāte niṣadyā nipadyā ca sarvam arśaḥsvetad ity asyopayogaḥ /
+/ nāsty āmiṣopadehasya bhāve 'vasthānam / // 8.102 //
 
-### Section 47
+/ kalpikasya pūrvaṃ tāpanaṃ paścāt paribhogikasya / // 8.103 //
 
-/ romasaṃsparśeno[pa]kartṛtāṃ vidyāt* /
+/ bhajanaṃ basticikītsitasya / // 8.104 //
 
-### Section 48
+/ sthūlam atrānyathāśakyatāyāṃ vyutthāpanasya / // 8.105 //
 
-/ bahupuṭatvena copanāhoḥ /
+/ maṇer lohasya vātra nāḍīkasādhvī nāyasaḥ / // 8.106 //
 
-### Section 49
+/ tadvat śastracikitsitam / // 8.107 //
 
-/ anekoparisthena caikenāpi /
+/ naitad anyac cirāvedhānmukhe bhajet / // 8.108 //
 
-### Section 50
+/ nārśasāṃ chedam / // 8.109 //
 
-/ nānasmāparāntakeṣu carma dhārayet* /
+/ anyenāpi śastrāt / // 8.110 //
 
-### Section 51
+/ mantrauṣadhābhyām eṣāṃ vicikitsanam / // 8.111 //
 
-/ na siṃ*hādeḥ /
+/ na praduṣṭena cikitsayet / // 8.112 //
 
-### Section 52
+/ na rātrir abhyavahāre vicikitsāyām apratirūpā / // 8.113 //
 
-/ [50a3] snāyvasthidantamāṃsavaṃsānām api tasyākalpikatvaṃ* yasya carmaṇaḥ /
+/ anāśaṃkyam atrāpratigrāhitasannihitayor akalpikatvam / // 8.114 //
 
-### Section 53
+/ pānaṃ vicikitsāyai dhūpavartteḥ netrikayāsya sampattiḥ / // 8.115 //
 
-/ dhārayeta tṛtiṃ* /
+/ ayomayyāḥ karaṇam / // 8.116 //
 
-### Section 54
+/ dvādaśāṅgulā sādhvī na tīkṣṇā puruṣā vā / // 8.117 //
 
-/ kāṣāyaṃ māṇavakaṃ vā /
+/ sthavikāyāṃ nidhānaṃ mrakṣayitvā sarpiṣā tailena vā / // 8.118 //
 
-### Section 55
+/ nāgadantake cīvaravaṃśe vā tasyā sthāpanam / // 8.119 //
 
-/ na citropacitram* /
+/ nirmādanārtham agnau prakṣepaḥ / // 8.120 //
 
-### Section 56
+/ karaṇaṃ nastaḥ karmaṇaḥ / // 8.121 //
 
-/ na nābhijñāstaraṇe kṛtvā savidhānam agādhamambho vagāhet* /
+/ nastakaraṇe nāsyasaṃpattiḥ / // 8.122 //
 
-### Section 57
+/ dvyatīkṣṇacaṃcukaṃ sādhu / // 8.123 //
 
-/ śikṣet tartuṃ pravivikte pradeśe /
+/ kāraṇam asya / // 8.124 //
 
-### Section 58
+/ pratisevetāmanāṃsaṃ bhaiṣajyārthe / // 8.125 //
 
-/ na tadagādhe hero?gām apāśrayeta muktv[ā]rṣabham* /
+/ bhuktyai tasyāsaktavata upāyaḥ / // 8.126 //
 
-### Section 59
+/ pidhānamakṣṇoḥ paṭṭakena / // 8.127 //
 
-/ apāśrayeta hastyaśvamahiṣyarān* /
+/ bhāvanaṃ sugandhinānutthānāya / // 8.128 //
 
-// [iti] [50a4] carmavastu // 7 //
+/ apetatāyāṃ paligodhasya sthitatve ca manojñasya purataḥ khādyabhojyasya mokṣaḥ / // 8.129 //
 
-### Section 8
+/ sthūlam anyārthe 'syāsyām / // 8.130 //
 
-#### *Vin_8. bhaiṣajyavastu /
+/ sarvatra mānuṣamāṃsasya / // 8.131 //
 
-#### **(Vin_8,1) bhaiṣajyavastu /
+/ noddiśyakṛtaṃ jñātvā māṃsaṃ bhuñjīt / // 8.132 //
 
-/ pratiseveta bhaiṣajyam /
+/ na vyāghraśeṣam / // 8.133 //
 
-### Section 2
+/ na hastyaśvanāgānām / // 8.134 //
 
-/ cāturvidhyam asya /
+/ naikakhurasṛgālamrkaṭakākeṭakakākagṛ(d)dhravalākābhaṣakālikolūkatadanyakuṇapakhādakapakṣivakajāntukopaladdhāgaṇḍūpakakṛmīṇām / // 8.135 //
 
-### Section 3
+/ pratikṣiptamayatāmeti māṃsaṃ pratigrāhayantaṃ pṛcchet / // 8.136 //
 
-/ glānaṃ pratyaprathamatā /
+/ prathamo 'nekatve / // 8.137 //
 
-### Section 4
+/ antarohāpanāyām / // 8.138 //
 
-/ sarvaṃ cocamocakolāśvotthodumbarapuruṣakamṛddhīkakharjūrapānānām /
+/ apy eyatvaṃ hastimānuṣakṣīrayoḥ / // 8.139 //
 
-### Section 5
+/ aduṣṭaṃ tv agvaṇadehanasyadānākṣyañjanam abhakṣyeṇo / // 8.140 //
 
-/ tadvac chuktaśulukadadhimaṇḍodaśvinmaṇḍakāni dakabhinnāni paṭṭapariśrutāni svacchāni mukhadarśīni śarakāṇḍavarṇāni /
+/ peyatvaṃ glānena mūrchitasya / // 8.141 //
 
-### Section 6
+/ sarp(y)iṣā tailena cāmadyasya / // 8.142 //
 
-/ ayuktiḥ prāg evaṃ [pa]ścād upasaṃpannena yarśanasya sa[50a5]mānavyaṃjanena /
+/ nirdoṣamamadyatve / // 8.143 //
 
-### Section 7
+/ saṃpattir asya kvāthāt / // 8.144 //
 
-/ harītakyādeḥ pañcakasya /
+/ prakṣiptabharjitayavasyāsya bhūmau nihitasya sukte tvopagatiḥ / // 8.145 //
 
-### Section 8
+/ bhavaty anupagatiḥ / // 8.146 //
 
-/ guḍasya ca /
+/ madyatve kvāthena drākṣyarasasya / // 8.147 //
 
-### Section 9
+/ nāvyavapṛktatāyām astitvam / // 8.148 //
 
-/ adhiṣṭhitasyāsya bhakṣaṇe glānavattvamaccoddhopadhivārike navakarmiṇām /
+/ satvaṃ vāsanābhūtatvam / // 8.149 //
 
-### Section 10
+/ pānaṃ madyatṛdvigamāya madyagandhaparibhāvitamūlagaṇḍapatrapuṣpa-phalabhaiṣajyaśuṣkacūrṇodakasya / // 8.150 //
 
-/ bhakticchinnakasyātra cākālikābhakṣaṇe ca /
+/ samadye bhāṇḍe lambanasthāpanena paribhāvanam / // 8.151 //
 
-### Section 11
+/ rakṣyas saṃsargas tasmād ūne vigatavegatāyāñ ca / // 8.152 //
 
-/ pānāniyāmikam /
+/ tathā virasīkaraṇenākālapāne cāmiṣeṇa / // 8.153 //
 
-### Section 12
+/ prāsādikañ ca sādhu tasmāc chuklanatrakena sūtīkaraṇam / // 8.154 //
 
-/ svacchāni /
+/ apānaṃ glānena madyasya kuśāgreṇāpi / // 8.155 //
 
-### Section 13
+/ adānañ ca sarveṇaupāsakāt / // 8.156 //
 
-/ atattvāt taddravyasya kālikaṃ ced anupasaṃpannena marddhanaṃ pariśrāvaṇañ ca paṭena /
+/ cikitsārthatāṃ muktvety aprakṛtisāvadye sarvatra śeṣaḥ / // 8.157 //
 
-### Section 14
+/ na laśunaṃ palāṇḍuṃ gṛñjanakaṃ vā paribhuñjīta / // 8.158 //
 
-/ dāḍimavījapūrakād anyeṣv eṣu dravyam /
+/ pratiguptipradeśe glānaḥ / // 8.159 //
 
-### Section 15
+/ nopayuñjanaḥ parataś ca saptāhaṃ laśune palāṇḍau trirātram ekarātraṃ gṛñjanavihāraṃ paribhuñjīt / // 8.160 //
 
-/ kāli[50a6]katve sya yāmāntaḥ paryantaḥ /
+/ śayanāsanam / // 8.161 //
 
-### Section 16
+/ na varcakuṭiṃ praveśet / // 8.162 //
 
-/ anyatve yastismin /
+/ na prasrāvakuṭim / // 8.163 //
 
-### Section 17
+/ na saṃghamadhye 'vataret / // 8.164 //
 
-/ anitivṛttāv eṣotivṛttau yataḥ setyekaḥ /
+/ nopavicāre caityasya / // 8.165 //
 
-### Section 18
+/ vyāmodhva pramāṇam / // 8.166 //
 
-/ tadasadatiriktakālāśritāvarūḍhiprāpte tasyāṃ cāgamyatvād bhaviṣyataḥ prākṛtānām anadhiṣṭheyatāpatteḥ /
+/ na gṛhibhyo dharmaṃ deśayet / // 8.167 //
 
-### Section 19
+/ na kulākṣaya saṃkrāmeta / // 8.168 //
 
-/ praviṣṭatvam atra rasacūrṇāriṣṭayoḥ /
+/ na janākīrṇān pradeśān / // 8.169 //
 
-### Section 20
+/ snānam ante / // 8.170 //
 
-/ sauvīrakasya ca svacchasya /
+/ apanayanañ ca cīvarāṇāṃ gandhasya / // 8.171 //
 
-### Section 21
+/ śocanadhūpanābhyām / // 8.172 //
 
-/ pūlādibhaiṣajyaṃ śūtapaclam etat /
+/ āyuṣkarā durbhikṣe / // 8.173 //
 
-### Section 22
+/ vāhyavakavāyasor adhiṣṭhitaṃ kalpikatvena / // 8.174 //
 
-/ sarppis tailamadhuphāṇitāni saptāhikam /
+/ adhitiṣṭhen na vṛkṣamūlahastiśālatīrthikāvasatharājakulavastu bhikṣuṇī varṣakāvaihāramedhīdvāra / / koṣṭhakaprāsādajentākopasthāpana-śālam / // 8.175 //
 
-### Section 23
+/ abhyavakāśāgniśālācaityavastu gṛhapativasūni caityaparaṃ / // 8.176 //
 
-/ [50b1] sarveṣāṃ guḍakhaṇḍaśakarādīnāṃ phāṇitatvenākṣepaḥ /
+/ sādhanapacanasyāpy atrākāraṇam / // 8.177 //
 
-### Section 24
+/ pañcopaskaraṇañ ca / // 8.178 //
 
-/ sarpiṣṭvasudhāyāḥ /
+/ catvārātrakālāḥ / // 8.179 //
 
-### Section 25
+/ prathamāṣṭakānyasya mānatvam ūrdhvaṃ sanavakarmatvam / // 8.180 //
 
-/ tailavattvaṃ vaśānāṃ pañca parisūtānām /
+/ anyadānapagatabhikṣvadhivāsanatvam / // 8.181 //
 
-### Section 26
+/ niretadodhivasanāya bhikṣūṇāṃ saṃprāptiḥ / // 8.182 //
 
-/ matsyaśuśuśiram ārakṣasūkārāṇām /
+/ ākṛtyāntarārambhapratiśāntibhyāṃ tatvam / // 8.183 //
 
-### Section 27
+/ sarvatra saṃghaḥ karmaṇā / // 8.184 //
 
-/ āsambhūyān glānya upayogaḥ /
+/ prathamayoḥ pudgalo 'pi / // 8.185 //
 
-### Section 28
+/ navakarmikaḥ / // 8.186 //
 
-/ svasthatāyām āsāṃ glānyānimittaṃ pācate dānam /
+/ kevalo 'syādyā / // 8.187 //
 
-### Section 29
+/ bhāṣaṇataḥ / // 8.188 //
 
-/ abhāve 'sya glānakoṣṭhikāyāṃ kaṣāyāṃjanayoś ca /
+/ avadhāne dvitīye saṃbahulānāṃ bhikṣūṇām / // 8.189 //
 
-### Section 30
+/ yāvantastā[va?]ntas sannihitāś caturthe saṃmaṃkalpikaśālām vāṅ bhāvakavacanodāhārataḥ / // 8.190 //
 
-/ yāvaj jīvikaṃ mū[50b2]lagaṇḍapatraphalam aspharitrāmiṣārthasya /
+/ nānye kasyaikasya yānāyāvihārasya kṛtyakaraṇam aprāsādikam / // 8.191 //
 
-### Section 31
+/ na pṛthagbhūtasyaitat kalpikatvam uktam / // 8.192 //
 
-/ tadyathā mustaṃ vacā haridrārdrakamativiṣā /
+/ bhuñjīt bhikṣu[ḥ] pakvodgṛhītapratigṛhīte / // 8.193 //
 
-### Section 32
+/ purobhaktikām / // 8.194 //
 
-/ candanaṃ cavikā padmakaṃ guḍūci devadāru haridrārdrakam /
+/ peyāṃ sarvadā / // 8.195 //
 
-### Section 33
+/ prāgapratigrāhitaṃ pradhvādyotthitaḥ / // 8.196 //
 
-/ vāsakakeśātakīpaṭolanimbasaptapatrapatrāṇi /
+/ uttiṣṭhet tadāntyai / // 8.197 //
 
-### Section 34
+/ śiṣṭam / // 8.198 //
 
-/ puṣpāni vāsakanimbadhātakīnāgānāṃ padmakesarañ ca /
+/ abhinirhṛtam / // 8.199 //
 
-### Section 35
+/ nirhared enat / // 8.200 //
 
-/ haritakyāmalakaṃ bibhītakaṃ marīcaṃ pipyalī /
+/ vanasthikāni / // 8.201 //
 
-### Section 36
+/ tadākhyam / // 8.202 //
 
-/ jatu /
+/ tadyathā drākṣyadāḍimakharjūrākṣoṣṭau vātāma urumānarāmāpikākurumāyikānikocobabhūḥ piñcitikāpuṣkarañ ca tadākhyam / // 8.203 //
 
-### Section 37
+### Chapter 204
 
-/ tadyathā hiṅgusarjarasaḥ /
-
-### Section 38
-
-/ stapaḥ [50b3] stapakarṇī stapākaraḥ /
-
-### Section 39
-
-/ kṣāraḥ /
-
-### Section 40
-
-/ tadyathā tilapalāśasvarjikāyavaśūkavāsakānām /
-
-### Section 41
-
-/ kṣārakṣāraś ca /
-
-### Section 42
-
-/ lavaṇam /
-
-### Section 43
-
-/ tadyathā saindhavaṃ sauvarcalaṃ viṭaṃ sāmudraṃ romakam /
-
-### Section 44
-
-/ kaṣāyaḥ /
-
-### Section 45
-
-/ tadyathāmranimbakoṣāmbaśirīṣajambūnām /
-
-### Section 46
-
-/ yāvad āptaṃ dānaṃ snātvā punarasaṃ sparṣaṃ sakṛt snānam iti kaṣāyadānam /
-
-### Section 47
-
-/ na vikṛtabhojanasya bhaiṣajyagra[50b4]haṇenāntatā /
-
-### Section 48
-
-/ yāvaj jīvikatvam asya /
-
-### Section 49
-
-/ tadākhyaṃ punar uccāraprasrāvau stanyayānayāyināṃ vatsakānāṃ viṣe tāv upakārau /
-
-### Section 50
-
-/ chāvikā /
-
-### Section 51
-
-/ kāñcanapītaśālāśvatthodumbaranyagrodhānāṃ sā /
-
-### Section 52
-
-/ mṛccaturaṅgulādadhobhūmeḥ sādhvī /
-
-### Section 53
-
-/ srāddhād asyādānam upāsakāt /
-
-### Section 54
-
-/ tena pratigrahaṇam /
-
-### Section 55
-
-/ māṃsabhaiṣajyasya cāmasya /
-
-### Section 56
-
-/ grahaṇaṃ [50b5] vastūnātaḥ sarvasya /
-
-### Section 57
-
-/ kāryatvam asya /
-
-### Section 58
-
-/ jarakucoccārayavāścedakālopayojyatāyāṃ yācakṛtabhaiṣajyasya tadarthaṃ sphareyuḥ nānyāt paribhuñjīt /
-
-### Section 59
-
-/ paṭṭapariśrutā ca dabakṣārī nānyat /
-
-### Section 60
-
-/ kokoccārasāṃsaṃcenmāṃsabhaiṣajyasya nānyata /
-
-### Section 61
-
-/ paṭṭapariśruteś cedrasako nānyat /
-
-### Section 62
-
-/ sānye pi sadbhāvas tadadyācārasya tasmād pūrvakalpena tatsāhye pravṛttiḥ /
-
-### Section 63
-
-/ [50b6] nānāpannasya rūpāntaram apūrvarūpatvaṃ tasmān na visaṃpaccitasya parataḥ svakalpenākalpanam /
-
-### Section 64
-
-/ sampadyate prakṣālanena śaktataṇḍuleṣu pravṛttāvasthānasya svamātrasaṃkhyatā guḍasya /
-
-### Section 65
-
-/ guḍatve guḍavattve pratipattiḥ /
-
-### Section 66
-
-/ anutthānam adhitiṣṭhate sānnihityasyādhitiṣṭhet glānyanimittaparibhogārtham /
-
-### Section 67
-
-/ āśvakālaparyantāt /
-
-### Section 68
-
-/ pūrvabhakte /
-
-### Section 69
-
-/ [51a1] / / pratigrāhitam /
-
-### Section 70
-
-/ rakṣyo 'pratigrāhitasannihitasamparkas tasmān nirmādya hastau /
-
-### Section 71
-
-/ nodgṛhītasannihitāpratigrāhitāntaruṣitapakvabhikṣupakveṣv adhiṣṭhānasya rūḍhiḥ /
-
-### Section 72
-
-/ sannihitatvaṃ rasācchatā parivṛttau /
-
-### Section 73
-
-/ nādhareṇa sārdham adhiṣṭhitaṃ paribhuñjīt /
-
-### Section 74
-
-/ nidarśanaṃ bhaiṣajyānu(k)kramaḥ /
-
-### Section 75
-
-/ pratisevatāṃjanam /
-
-### Section 76
-
-/ nābhaiṣajyārtham /
-
-### Section 77
-
-/ yogyam asya bhājanam /
-
-### Section 78
-
-/ rasāñjanasya [51a2] samudgakaḥ /
-
-### Section 79
-
-/ goṇikāguḍikāṃjanasya /
-
-### Section 80
-
-/ puṣpakalkaṃ cūrṇāṃjanānāṃ nāḍikā /
-
-### Section 81
-
-/ dhārayec chalākām /
-
-### Section 82
-
-/ tāmralohayos sādhvī maṇibhūtayoḥ /
-
-### Section 83
-
-/ dhārayed āvādhikaḥ kacchapuṭaṃ bhaiṣajyanidhānāya /
-
-### Section 84
-
-/ svasaṃbhavatāṃ tatra bhārīkṛtya sūtaṃ vā nidhānam /
-
-### Section 85
-
-/ śoṣaṇataḥ kālena kālaṃ nihitasya pautyānupagatiḥ /
-
-### Section 86
-
-/ chāyātape /
-
-### Section 87
-
-/ vīryasya śoṣe hāniḥ /
-
-### Section 88
-
-/ [51a3] anayaneta svayam upayātre vināśahetor abhāve nusaṃpannasya /
-
-### Section 89
-
-/ dhārayed bhaiṣajyasarāvakam /
-
-### Section 90
-
-/ bhaiṣajyakaṭachukam /
-
-### Section 91
-
-/ viṣīdanake cānupānapaṭṭakam /
-
-### Section 92
-
-/ āvādhiko lavaṇam /
-
-### Section 93
-
-/ nāḍikasya sādhu sthānaṃ sāṅgā /
-
-### Section 94
-
-/ gomayena parikvāthitasya /
-
-### Section 95
-
-/ vidhānakasya tadvirahādoṣābhāvāya dānam /
-
-### Section 96
-
-/ atanmayasyaiva /
-
-### Section 97
-
-/ gandhaparibhāvināṃ mṛdaṃ /
-
-### Section 98
-
-/ pā[51a4]nīyatāpanārtha(ṃ)mayas piṇḍam /
-
-### Section 99
-
-/ upayojayet sarvaḥ /
-
-### Section 100
-
-/ sṛṅkhalāyās taptotkṣepārthaṃ tatra laganam /
-
-### Section 101
-
-/ ārdramṛttikayā tāpanakāle tadavaṣṭambhaḥ /
-
-### Section 102
-
-/ nāsty āmiṣopadehasya bhāve 'vasthānam /
-
-### Section 103
-
-/ kalpikasya pūrvaṃ tāpanaṃ paścāt paribhogikasya /
-
-### Section 104
-
-/ bhajanaṃ basticikītsitasya /
-
-### Section 105
-
-/ sthūlam atrānyathāśakyatāyāṃ vyutthāpanasya /
-
-### Section 106
-
-/ maṇer loha[51a5]sya vātra nāḍīkasādhvī nāyasaḥ /
-
-### Section 107
-
-/ tadvat śastracikitsitam /
-
-### Section 108
-
-/ naitad anyac cirāvedhānmukhe bhajet /
-
-### Section 109
-
-/ nārśasāṃ chedam /
-
-### Section 110
-
-/ anyenāpi śastrāt /
-
-### Section 111
-
-/ mantrauṣadhābhyām eṣāṃ vicikitsanam /
-
-### Section 112
-
-/ na praduṣṭena cikitsayet /
-
-### Section 113
-
-/ na rātrir abhyavahāre vicikitsāyām apratirūpā /
-
-### Section 114
-
-/ anāśaṃkyam atrāpratigrāhitasannihitayor akalpikatvam /
-
-### Section 115
-
-/ pānaṃ vicikitsāyai dhūpavartteḥ [51a6] netrikayāsya sampattiḥ /
-
-### Section 116
-
-/ ayomayyāḥ karaṇam /
-
-### Section 117
-
-/ dvādaśāṅgulā sādhvī na tīkṣṇā puruṣā vā /
-
-### Section 118
-
-/ sthavikāyāṃ nidhānaṃ mrakṣayitvā sarpiṣā tailena vā /
-
-### Section 119
-
-/ nāgadantake cīvaravaṃśe vā tasyā sthāpanam /
-
-### Section 120
-
-/ nirmādanārtham agnau prakṣepaḥ /
-
-### Section 121
-
-/ karaṇaṃ nastaḥ karmaṇaḥ /
-
-### Section 122
-
-/ nastakaraṇe nāsyasaṃpattiḥ /
-
-### Section 123
-
-/ dvyatīkṣṇacaṃcukaṃ sādhu /
-
-### Section 124
-
-/ kāraṇam asya /
-
-### Section 125
-
-/ pratiseve[51b1]tāmanāṃsaṃ bhaiṣajyārthe /
-
-### Section 126
-
-/ bhuktyai tasyāsaktavata upāyaḥ /
-
-### Section 127
-
-/ pidhānamakṣṇoḥ paṭṭakena /
-
-### Section 128
-
-/ bhāvanaṃ sugandhinānutthānāya /
-
-### Section 129
-
-/ apetatāyāṃ paligodhasya sthitatve ca manojñasya purataḥ khādyabhojyasya mokṣaḥ /
-
-### Section 130
-
-/ sthūlam anyārthe 'syāsyām /
-
-### Section 131
-
-/ sarvatra mānuṣamāṃsasya /
-
-### Section 132
-
-/ noddiśyakṛtaṃ jñātvā māṃsaṃ bhuñjīt /
-
-### Section 133
-
-/ na vyāghraśeṣam /
-
-### Section 134
-
-/ na hastyaśvanāgānām /
-
-### Section 135
-
-/ [51b2] naikakhurasṛgālamrkaṭakākeṭakakākagṛ(d)dhravalākābhaṣakālikolūkatadanyakuṇapakhādakapakṣivakajāntukopaladdhāgaṇḍūpakakṛmīṇām /
-
-### Section 136
-
-/ pratikṣiptamayatāmeti māṃsaṃ pratigrāhayantaṃ pṛcchet /
-
-### Section 137
-
-/ prathamo 'nekatve /
-
-### Section 138
-
-/ antarohāpanāyām /
-
-### Section 139
-
-/ apy eyatvaṃ hastimānuṣakṣīrayoḥ /
-
-### Section 140
-
-/ aduṣṭaṃ tv agvaṇadehanasyadānākṣyañjanam abhakṣyeṇo /
-
-### Section 141
-
-/ [51b3] peyatvaṃ glānena mūrchitasya /
-
-### Section 142
-
-/ sarp(y)iṣā tailena cāmadyasya /
-
-### Section 143
-
-/ nirdoṣamamadyatve /
-
-### Section 144
-
-/ saṃpattir asya kvāthāt /
-
-### Section 145
-
-/ prakṣiptabharjitayavasyāsya bhūmau nihitasya sukte tvopagatiḥ /
-
-### Section 146
-
-/ bhavaty anupagatiḥ /
-
-### Section 147
-
-/ madyatve kvāthena drākṣyarasasya /
-
-### Section 148
-
-/ nāvyavapṛktatāyām astitvam /
-
-### Section 149
-
-/ satvaṃ vāsanābhūtatvam /
-
-### Section 150
-
-/ pānaṃ madyatṛdvigamāya madyagandhaparibhāvitamūlagaṇḍapatra[51b4]puṣpa-phalabhaiṣajyaśuṣkacūrṇodakasya /
-
-### Section 151
-
-/ samadye bhāṇḍe lambanasthāpanena paribhāvanam /
-
-### Section 152
-
-/ rakṣyas saṃsargas tasmād ūne vigatavegatāyāñ ca /
-
-### Section 153
-
-/ tathā virasīkaraṇenākālapāne cāmiṣeṇa /
-
-### Section 154
-
-/ prāsādikañ ca sādhu tasmāc chuklanatrakena sūtīkaraṇam /
-
-### Section 155
-
-/ apānaṃ glānena madyasya kuśāgreṇāpi /
-
-### Section 156
-
-/ adānañ ca sarveṇaupāsakāt /
-
-### Section 157
-
-/ cikitsārthatāṃ muktve[51b5]ty aprakṛtisāvadye sarvatra śeṣaḥ /
-
-### Section 158
-
-/ na laśunaṃ palāṇḍuṃ gṛñjanakaṃ vā paribhuñjīta /
-
-### Section 159
-
-/ pratiguptipradeśe glānaḥ /
-
-### Section 160
-
-/ nopayuñjanaḥ parataś ca saptāhaṃ laśune palāṇḍau trirātram ekarātraṃ gṛñjanavihāraṃ paribhuñjīt /
-
-### Section 161
-
-/ śayanāsanam /
-
-### Section 162
-
-/ na varcakuṭiṃ praveśet /
-
-### Section 163
-
-/ na prasrāvakuṭim /
-
-### Section 164
-
-/ na saṃghamadhye 'vataret /
-
-### Section 165
-
-/ nopavicāre caityasya /
-
-### Section 166
-
-/ vyāmodhva pramāṇam /
-
-### Section 167
-
-/ [51b6] na gṛhibhyo dharmaṃ deśayet /
-
-### Section 168
-
-/ na kulākṣaya saṃkrāmeta /
-
-### Section 169
-
-/ na janākīrṇān pradeśān /
-
-### Section 170
-
-/ snānam ante /
-
-### Section 171
-
-/ apanayanañ ca cīvarāṇāṃ gandhasya /
-
-### Section 172
-
-/ śocanadhūpanābhyām /
-
-### Section 173
-
-/ āyuṣkarā durbhikṣe /
-
-### Section 174
-
-/ vāhyavakavāyasor adhiṣṭhitaṃ kalpikatvena /
-
-### Section 175
-
-/ adhitiṣṭhen na vṛkṣamūlahastiśālatīrthikāvasatharājakulavastu bhikṣuṇī varṣakāvaihāramedhīdvāra[52a1] / / koṣṭhakaprāsādajentākopasthāpana-śālam /
-
-### Section 176
-
-/ abhyavakāśāgniśālācaityavastu gṛhapativasūni caityaparaṃ /
-
-### Section 177
-
-/ sādhanapacanasyāpy atrākāraṇam /
-
-### Section 178
-
-/ pañcopaskaraṇañ ca /
-
-### Section 179
-
-/ catvārātrakālāḥ /
-
-### Section 180
-
-/ prathamāṣṭakānyasya mānatvam ūrdhvaṃ sanavakarmatvam /
-
-### Section 181
-
-/ anyadānapagatabhikṣvadhivāsanatvam /
-
-### Section 182
-
-/ niretadodhivasanāya bhikṣūṇāṃ saṃprāptiḥ /
-
-### Section 183
-
-/ ākṛtyā[52a2]ntarārambhapratiśāntibhyāṃ tatvam /
-
-### Section 184
-
-/ sarvatra saṃghaḥ karmaṇā /
-
-### Section 185
-
-/ prathamayoḥ pudgalo 'pi /
-
-### Section 186
-
-/ navakarmikaḥ /
-
-### Section 187
-
-/ kevalo 'syādyā /
-
-### Section 188
-
-/ bhāṣaṇataḥ /
-
-### Section 189
-
-/ avadhāne dvitīye saṃbahulānāṃ bhikṣūṇām /
-
-### Section 190
-
-/ yāvantastā[va?]ntas sannihitāś caturthe saṃmaṃkalpikaśālām vāṅ bhāvakavacanodāhārataḥ /
-
-### Section 191
-
-/ nānye kasyaikasya yānāyāvihārasya kṛtyakaraṇam aprāsādikam /
-
-### Section 192
-
-/ na pṛthagbhū[52a3]tasyaitat kalpikatvam uktam /
-
-### Section 193
-
-/ bhuñjīt bhikṣu[ḥ] pakvodgṛhītapratigṛhīte /
-
-### Section 194
-
-/ purobhaktikām /
-
-### Section 195
-
-/ peyāṃ sarvadā /
-
-### Section 196
-
-/ prāgapratigrāhitaṃ pradhvādyotthitaḥ /
-
-### Section 197
-
-/ uttiṣṭhet tadāntyai /
-
-### Section 198
-
-/ śiṣṭam /
-
-### Section 199
-
-/ abhinirhṛtam /
-
-### Section 200
-
-/ nirhared enat /
-
-### Section 201
-
-/ vanasthikāni /
-
-### Section 202
-
-/ tadākhyam /
-
-### Section 203
-
-/ tadyathā drākṣyadāḍimakharjūrākṣoṣṭau vātāma urumānarāmāpikākurumāyikānikocobabhūḥ piñcitikā[52a4]puṣkarañ ca tadākhyam /
-
-### Section 204
-
-/ tadyathā vinmaṃmṛṇālikāveṭṭaśālūkaṃ padmakarkaṭikā /
+/ tadyathā vinmaṃmṛṇālikāveṭṭaśālūkaṃ padmakarkaṭikā / // 8.204 //
 
 // [iti] bhaiṣajyavastu // 1 //
 
-#### **(Vin_8,2) kṣudrakādhikaṃ /
+### 205\. \*\*(8,2) kṣudrakādhikaṃ /
 
-/ na rājyam upārdham vāsya pratīccheta /
+/ na rājyam upārdham vāsya pratīccheta / // 8.205 //
 
-### Section 206
+/ pratigṛhṇīyāt saṃghārthaṃ grāmāṃ / // 8.206 //
 
-/ pratigṛhṇīyāt saṃghārthaṃ grāmāṃ /
+/ kṣetrañ ca / // 8.207 //
 
-### Section 207
+/ naitad abhyupekṣeran / // 8.208 //
 
-/ kṣetrañ ca /
+/ bhogenāsya dānam / // 8.209 //
 
-### Section 208
+/ mārgaṇaṃ bhāgyasya / // 8.210 //
 
-/ naitad abhyupekṣeran /
+/ kṛṣṇāto 'sya vihāre neyatvam / // 8.211 //
 
-### Section 209
+/ prathamataram ātmīyāt / // 8.212 //
 
-/ bhogenāsya dānam /
+/ rakṣaṇāya bhikṣūṇāṃ niyogaḥ / // 8.213 //
 
-### Section 210
+/ nāprajñāyamānāya vyayo bhayānyatare gaṇanāṃ mṛgayet / // 8.214 //
 
-/ mārgaṇaṃ bhāgyasya /
+/ anyatra smṛtisa,prajanyapura[ḥ]saras tatra pravarttet / // 8.215 //
 
-### Section 211
+/ pratigṛjṇīyāta saṃghārtham upasthāyakān / // 8.216 //
 
-/ kṛṣṇāto 'sya vihāre neyatvam /
+/ yato nāgatiḥ śabdasya vihāre tatra kalpakāram āpanam / // 8.217 //
 
-### Section 212
+/ deyatvaṃ bhaktasya karaṇaṃ ceta karmaṇaḥ / // 8.218 //
 
-/ prathamataram ātmīyāt /
+/ gomahiṣyājaiḍakahastyaśvoṣṭragardabhāmadhānyabhājanaṃ ca na stūpasyaiṣām akalpanam / // 8.219 //
 
-### Section 213
+/ dhārayet kalāvikālavaṇapātalikāñ ca / // 8.220 //
 
-/ rakṣaṇāya [52a5] bhikṣūṇāṃ niyogaḥ /
+/ nābhyām anupānapaṭṭakāc cānyat kaṃsabhājanaṃ pudgalo dhārayet / // 8.221 //
 
-### Section 214
+/ upasthāpayed ārāmikam / // 8.222 //
 
-/ nāprajñāyamānāya vyayo bhayānyatare gaṇanāṃ mṛgayet /
+/ grahaṇaṃ rakṣāyai pratipādyamānānām apy anyānāṃ samānavyañjanānām / // 8.223 //
 
-### Section 215
+/ āsaktakaṇṭhacīvarakatvam eṣāṃ veṣaḥ / // 8.224 //
 
-/ anyatra smṛtisa,prajanyapura[ḥ]saras tatra pravarttet /
+/ kaṭyāṃ vā pratipālanam anukampācaritena / // 8.225 //
 
-### Section 216
+/ grahaṇaṃ tat jñātyupasaṃkṛtasya / // 8.226 //
 
-/ pratigṛjṇīyāta saṃghārtham upasthāyakān /
+/ niṣtrayatvena cānte / // 8.227 //
 
-### Section 217
+/ taiś ca kṛtajñatayā / // 8.228 //
 
-/ yato nāgatiḥ śabdasya vihāre tatra kalpakāram āpanam /
+/ naitan mūlyaṃ yācet / // 8.229 //
 
-### Section 218
+/ svīkuryāt phalalābham / // 8.230 //
 
-/ deyatvaṃ bhaktasya karaṇaṃ ceta karmaṇaḥ /
+/ ghṛtatailamadhuphāṇitaghaṭān / // 8.231 //
 
-### Section 219
+/ tadbhājanañ ca / // 8.232 //
 
-/ gomahiṣyājaiḍakahastyaśvoṣṭragardabhāmadhānyabhājanaṃ ca [52a6] na stūpasyaiṣām akalpanam /
+/ sthāpayed enām ādhārake / // 8.233 //
 
-### Section 220
+/ anupabhojyatvam uccāraprasrāvam adya ghaṭānām / // 8.234 //
 
-/ dhārayet kalāvikālavaṇapātalikāñ ca /
+/ pratijāgṛyāt saṃghārthayoḥ sādhanapacanayoḥ / // 8.235 //
 
-### Section 221
+/ nāpārśvanihitatāṃ prāgāvāt pātrasya piṇḍāya pravṛttau bhajet / // 8.236 //
 
-/ nābhyām anupānapaṭṭakāc cānyat kaṃsabhājanaṃ pudgalo dhārayet /
+/ piṇḍopabhānaṃ dhārayet / // 8.237 //
 
-### Section 222
+/ anāśaṃkyam atra lohabhāṇḍādhāraṇe cāsādhāraṇatvam / // 8.238 //
 
-/ upasthāpayed ārāmikam /
+/ akalpikatvaṃ ca glānāyāḥ celābharaṇasya / // 8.239 //
 
-### Section 223
+/ nāviśabharāvakeṇa piṇḍāya kulaṃ praviśet / // 8.240 //
 
-/ grahaṇaṃ rakṣāyai pratipādyamānānām apy anyānāṃ samānavyañjanānām /
+/ dhārayed enam / // 8.241 //
 
-### Section 224
+/ niṣkāśapraveśakauśale prayate[ta] / // 8.242 //
 
-/ āsaktakaṇṭhacīvarakatvam eṣāṃ veṣaḥ /
+/ abhijñānakaraṇena piṇḍāpātā ca karādinā / // 8.243 //
 
-### Section 225
+/ na dharmavaṇijyapajīvitāṃ kalpayet / // 8.244 //
 
-/ kaṭyāṃ vā pratipālanam anukampācaritena /
+/ śocanam asaṃbhave jalasya dadhyādimaṇḍena pādayoḥ / // 8.245 //
 
-### Section 226
+/ niṣadanaṃ piṇḍake / // 8.246 //
 
-/ [52b1] grahaṇaṃ tat jñātyupasaṃkṛtasya /
+/ sthāpanam ekānte 'bhyavakāśe / // 8.247 //
 
-### Section 227
+/ rāśīkṛtyāpi / // 8.248 //
 
-/ niṣtrayatvena cānte /
+/ pramī lanam ante / // 8.249 //
 
-### Section 228
+/ karaṇaṃ prābhūtye pāṭikānekatvasya / // 8.250 //
 
-/ taiś ca kṛtajñatayā /
+/ śatapaṃcakaśaḥ / // 8.251 //
 
-### Section 229
+/ prativṛddhāntam upanvāhāraḥ / // 8.252 //
 
-/ naitan mūlyaṃ yācet /
+/ adhiṣṭhāpakānām apahartṛtve vā karaṇam uddeśaḥ / // 8.253 //
 
-### Section 230
+/ prathamataraṃ bhojanavyāpārikaiḥ bhaktiḥ / // 8.254 //
 
-/ svīkuryāt phalalābham /
+/ yathā vṛddhikayā niṣādanāya dāpanāya ca mahāsannipāte bhikṣūṇām uddeśaḥ / // 8.255 //
 
-### Section 231
+/ niṣadeyuḥ dvitrāvarjāṃ yatheṣṭam atra bhikṣuṇyāḥ / // 8.256 //
 
-/ ghṛtatailamadhuphāṇitaghaṭān /
+/ alpaśabdo 'bhyavahārāgraṃ gacchet / // 8.257 //
 
-### Section 232
+/ susaṃvṛteryaḥ / // 8.258 //
 
-/ tadbhājanañ ca /
+/ prāsādikaḥ / // 8.259 //
 
-### Section 233
+/ evaṃ tiṣṭhet / // 8.260 //
 
-/ sthāpayed enām ādhārake /
+/ nābhyavahāryaṃ pādenākrāmet / // 8.261 //
 
-### Section 234
+/ na yadā pātrādhiṣṭhānaṃ spṛśet / // 8.262 //
 
-/ anupabhojyatvam uccāraprasrāvam adya ghaṭānām /
+/ smṛtim upasthāpyāvikṣiptacitta[ḥ] piṇḍapātaṃ gṛhṇīyāt / // 8.263 //
 
-### Section 235
+/ anavakiran pātrāmātrakam / // 8.264 //
 
-/ pratijāgṛyāt saṃghārthayoḥ sādhanapacanayoḥ /
+/ asaṃmiśrayannena / // 8.265 //
 
-### Section 236
+/ anānvālayam / // 8.266 //
 
-/ nāpārśvanihitatāṃ prāgāvāt pātra[52b2]sya piṇḍāya pravṛttau bhajet /
+/ supratichannam / // 8.267 //
 
-### Section 237
+/ anatipātaṃ kālam abhinirharet / // 8.268 //
 
-/ piṇḍopabhānaṃ dhārayet /
+/ na yena mantrita tato 'nyasya labdheḥ svīkāre 'sty ayuktatvam / // 8.269 //
 
-### Section 238
+/ nirdoṣatvaṃ svabhojane 'nyapratīṣṭeḥ / // 8.270 //
 
-/ anāśaṃkyam atra lohabhāṇḍādhāraṇe cāsādhāraṇatvam /
+/ tad antargatavad anyopanimantraṇe niṣaṇṇasyānujñātaṃ tenānyadattam / // 8.271 //
 
-### Section 239
+/ abhipretenārthena śabdaprayoge vyavasthānaprasiddhena / // 8.272 //
 
-/ akalpikatvaṃ ca glānāyāḥ celābharaṇasya /
+/ nāntaṃ visarjayet dṛṣṭiśīlasampannābhyāmāntasyānyatra yathāsaṃkhyaṃ dānam atiriktasya cālopād yātrākāriṇo grahaṇam / // 8.273 //
 
-### Section 240
+/ bhogaś ca vinipātanaṃ śraddh[ā]deyasya / // 8.274 //
 
-/ nāviśabharāvakeṇa piṇḍāya kulaṃ praviśet /
+/ māt[ā]pitṛglānaputrahyāpekṣakukṣīmatībhyo vineyākāṃ kṣāpiṇḍapātaṃ spṛṣṭavate gṛhiṇe ca saṃprāptāya saṃvibhāgaś ca tatḥ karaṇam / // 8.275 //
 
-### Section 241
+/ ālopapiṇḍāṃ sthāpayet / // 8.276 //
 
-/ dhārayed enam /
+/ avyavacchidya bhokāram / // 8.277 //
 
-### Section 242
+/ tiraś ce ca dadyāt / // 8.278 //
 
-/ niṣkāśapraveśakauśale prayate[ta] /
+/ nānavaśite bhaktyartham upanikṣiptād dadīt\* / // 8.279 //
 
-### Section 243
+/ na nimantraṇake śraddhadeyatvena pātrādhiṣṭhāne 'syocchiṣṭāśilāṃ yathā sukhakaraṇam / // 8.280 //
 
-/ abhijñānakaraṇena piṇḍāpātā ca karādinā /
+/ naivāsikānāṃ balidānam / // 8.281 //
 
-### Section 244
+/ tatkalpānugatyā pūrvāhvādau / // 8.282 //
 
-/ na dharmavaṇijyapajīvitāṃ kalpayet /
+/ bhinnakalpatve bhedena / // 8.283 //
 
-### Section 245
+/ nāvardhako kilikabhāvasthāmāmraṃ bhakṣayet / // 8.284 //
 
-/ [52b3] śocanam asaṃbhave jalasya dadhyādimaṇḍena pādayoḥ /
+/ nākalpikatvaṃ mūlagaṇḍapatrapuṣpaphalakhādanīyaudanakulmāsama(cha?)tsyamāṃsāpūpakṣīradadhinavanītamatsyaval lūrāṇām / // 8.285 //
 
-### Section 246
+/ anāśaṅkyadgasārṣapamūlagaṇḍapatrapuṣpaphalādiyavāgūnām aniṣedhyatvam / // 8.286 //
 
-/ niṣadanaṃ piṇḍake /
+/ ojaskaratvaṃ dūtasyodakenāpi / // 8.287 //
 
-### Section 247
+/ nākalpikatvaṃ tṛtigatasya / // 8.288 //
 
-/ sthāpanam ekānte 'bhyavakāśe /
+/ kalpate bhājane bhojanam / // 8.289 //
 
-### Section 248
+/ yāryāṃ / // 8.290 //
 
-/ rāśīkṛtyāpi /
+/ śelāmaye ca / // 8.291 //
 
-### Section 249
+/ kṛtabhojane 'pi niḥśritavyāpāro nirmādanam / // 8.292 //
 
-/ pramī lanam ante /
+/ bhukte 'pi / // 8.293 //
 
-### Section 250
+/ nāpareṇa sārddham ekatra bhājane bhuñjīt\* / // 8.294 //
 
-/ karaṇaṃ prābhūtye pāṭikānekatvasya /
+/ bhuñjidādhvanyasaṃbhave bhājanānāṃ bhikṣūṇām / // 8.295 //
 
-### Section 251
+/ uddhṛte 'nyasya haste svaṃ prakṣipet / // 8.296 //
 
-/ śatapaṃcakaśaḥ /
+/ śrāmaṇere ca sārddhaṃ paravadayoge kalpakārakānāṃ piṇḍīkṛtya dānam / // 8.297 //
 
-### Section 252
+/ jñātinā sarvatra hārdena prārthitaḥ / // 8.298 //
 
-/ prativṛddhāntam upanvāhāraḥ /
+/ pratigupte pradeśe / // 8.299 //
 
-### Section 253
+/ rakṣatvam anayeṣpratigrahadhvastenapratigrāhitasaṃpṛkteś ca / // 8.300 //
 
-/ adhiṣṭhāpakānām apahartṛtve vā karaṇam uddeśaḥ /
+/ na sopānattho bhuñjīt\* / // 8.301 //
 
-### Section 254
+/ ākramya glānaḥ / // 8.302 //
 
-/ prathamataraṃ bhojanavyāpārikaiḥ bhaktiḥ /
+/ na nagna ekacīvaro vā / // 8.303 //
 
-### Section 255
+/ anāpattir glānasyopasthāyako 'sya guptiṃ kuryāt / // 8.304 //
 
-/ yathā vṛddhikayā [52b4] niṣādanāya dāpanāya ca mahāsannipāte bhikṣūṇām uddeśaḥ /
+/ saṃkakṣikāṃ śaktau saṃśrayeta / // 8.305 //
 
-### Section 256
+/ guptañ ca pradeśam / // 8.306 //
 
-/ niṣadeyuḥ dvitrāvarjāṃ yatheṣṭam atra bhikṣuṇyāḥ /
+/ nedamito vā dehīti bhojanārtham upaviṣṭapariveṣṭāraṃ bodhayet / // 8.307 //
 
-### Section 257
+/ anāpattir glāne 'nuktayasya / // 8.308 //
 
-/ alpaśabdo 'bhyavahārāgraṃ gacchet /
+/ tadyathā mandāgnau pakvasyāmasya dīpatāgnau glānasaṃjñām / // 8.309 //
 
-### Section 258
+/ svatropasthāpya bhuñjīt\* bhaiṣajyasaṃjñām āhāre / // 8.310 //
 
-/ susaṃvṛteryaḥ /
+/ smṛtiñ ca / // 8.311 //
 
-### Section 259
+/ samudāgamasādṛśyapariṇatapratyarthikatvaniṣyanda pratītya vidhiparīṣṭiparādhīnatvan mavyābādhikatvapratyekagatatātirāsthitaprātikulyam / // 8.312 //
 
-/ prāsādikaḥ /
+/ upasthitasmṛtiḥ / // 8.313 //
 
-### Section 260
+/ avikṣiptaḥ / // 8.314 //
 
-/ evaṃ tiṣṭhet /
+/ saṃprajānann alpaśabdaḥ / // 8.315 //
 
-### Section 261
+/ akurvann enam / // 8.316 //
 
-/ nābhyavahāryaṃ pādenākrāmet /
+/ anutthāpayan yavāgvām / // 8.317 //
 
-### Section 262
+/ amaṭamaṭāyamānaḥ / // 8.318 //
 
-/ na yadā pātrādhiṣṭhānaṃ spṛśet /
+/ mṛdukaraṇaṃ śabdakṛtām udakādinā / // 8.319 //
 
-### Section 263
+/ na tadbhuktyarthaṃ vādyamānatve / // 8.320 //
 
-/ smṛtim upasthāpyāvikṣiptacitta[ḥ] piṇḍapātaṃ gṛhṇīyāt /
+/ na deśanakṛyamāṇatāyāṃ pratisaṃveditasya / // 8.321 //
 
-### Section 264
+/ atyaye kālasya dvitrayogārthayoḥ / // 8.322 //
 
-/ anavakiran [52b5] pātrāmātrakam /
+/ gāthāṃ bhuktā bhāṣet\* / // 8.323 //
 
-### Section 265
+/ dakṣiṇādeśanadharmadeśanayoḥ nimantraṇakaṃ bhuktvā karaṇam / // 8.324 //
 
-/ asaṃmiśrayannena /
+/ nirjñāya bhuktivatāṃ sarveṣām / // 8.325 //
 
-### Section 266
+/ avalokanena / // 8.326 //
 
-/ anānvālayam /
+/ prathamenānekatve / // 8.327 //
 
-### Section 267
+/ aśaktāv adhyeṣaṇaṃ pratibalasya / // 8.328 //
 
-/ supratichannam /
+/ akṛte ced gamanapratyayaḥ parivāradānaṃ bhikṣūṇām / // 8.329 //
 
-### Section 268
+/ caturṇām antataḥ / // 8.330 //
 
-/ anatipātaṃ kālam abhinirharet /
+/ gamanapratyaye tra dantasyāvalokya / // 8.331 //
 
-### Section 269
+/ nandopanandayor dakṣiṇādeśane nāmagrahaṇam / // 8.332 //
 
-/ na yena mantrita tato 'nyasya labdheḥ svīkāre 'sty ayuktatvam /
+/ nigileṣva nāḍikokāloṅgarān dvitrānādau chorayitvā mukhaṃ nirmādya / // 8.333 //
 
-### Section 270
+/ naitan nāmiṣam / // 8.334 //
 
-/ nirdoṣatvaṃ svabhojane 'nyapratīṣṭeḥ /
+/ tasmān mukham akāle pravāritaś codgārārāme nirmādayed anyaḥ / // 8.335 //
 
-### Section 271
+/ nāprajñapte pradeśe śleṣmānāṃ chorayet / // 8.336 //
 
-/ tad antargatavad anyopanimantraṇe niṣaṇṇasyānujñātaṃ tenānyadattam /
+/ na parikarimite / // 8.337 //
 
-### Section 272
+/ naitat chandaṃ vā sthāvirasya purataṣkuryāt / // 8.338 //
 
-/ abhipretenārthena śabdaprayoge vyavasthānaprasiddhena /
+/ na bhuñjānasya / // 8.339 //
 
-### Section 273
+/ na punaḥ punaḥ śiṣṭasyāpi / // 8.340 //
 
-/ nāntaṃ visarjayet [52b6] dṛṣṭiśīlasampannābhyāmāntasyānyatra yathāsaṃkhyaṃ dānam atiriktasya cālopād yātrākāriṇo grahaṇam /
+/ anyenāśaktau prakramaṇam / // 8.341 //
 
-### Section 274
+/ nānyasyāsparśakaraṇam / // 8.342 //
 
-/ bhogaś ca vinipātanaṃ śraddh[ā]deyasya /
+/ naktādhvakapraśnaḥ / // 8.343 //
 
-### Section 275
+/ caṃkramaṇe nānyena vā prakramaṇam / // 8.344 //
 
-/ māt[ā]pitṛglānaputrahyāpekṣakukṣīmatībhyo vineyākāṃ kṣāpiṇḍapātaṃ spṛṣṭavate gṛhiṇe ca saṃprāptāya saṃvibhāgaś ca tatḥ karaṇam /
+/ pātram asya hastipadabudhnaṃ sādhārakasya / // 8.345 //
 
-### Section 276
+/ tapa sthāpayed enam / // 8.346 //
 
-/ ālopapiṇḍāṃ sthāpayet /
+/ kṣodakavālukachāyikānāṃ dhāraṇaṃ makṣikāṇāṃ pratividheḥ / // 8.347 //
 
-### Section 277
+/ adurgandhībhāvaprāṇakāsaṃbhavāya kālena kālaṃ śocanaṃ śoṣaṇañ ca / // 8.348 //
 
-/ avyavacchidya bhokāram /
+/ tatkālārtham aparopasthāpanam / // 8.349 //
 
-### Section 278
+/ avighātārthaṃ koṇastambhapārśve vihārasya / // 8.350 //
 
-/ [53a1] tiraś ce ca dadyāt /
+/ caturṇām api śleṣmakaṭakasthāpanam / // 8.351 //
 
-### Section 279
+/ na saśabdaṃ vātakarma kurvīt\* / // 8.352 //
 
-/ nānavaśite bhaktyartham upanikṣiptād dadīt* /
+/ nādho vṛkṣasyoccāraprasrāvam / // 8.353 //
 
-### Section 280
+/ muktāniravakāśatvaṃ tair aṭṭavyām / // 8.354 //
 
-/ na nimantraṇake śraddhadeyatvena pātrādhiṣṭhāne 'syocchiṣṭāśilāṃ yathā sukhakaraṇam /
+/ kaṇṭakinaś ca / // 8.355 //
 
-### Section 281
+/ karaṇaṃ varcaskuṭeḥ / // 8.356 //
 
-/ naivāsikānāṃ balidānam /
+/ vihāre ced uttarapaścime pārśve / // 8.357 //
 
-### Section 282
+/ kṣomasya tam aṅgasya vā / // 8.358 //
 
-/ tatkalpānugatyā pūrvāhvādau /
+/ kaṇṭakināmadho vṛkṣāṇāṃ ropaṇam / // 8.359 //
 
-### Section 283
+/ pādakayor upachidram upari dānam / // 8.360 //
 
-/ bhinnakalpatve bhedena /
+/ kuṇḍikāsthānakaraṇam / // 8.361 //
 
-### Section 284
+/ vikarṇākārayā dvāram / // 8.362 //
 
-/ nāvardhako kilikabhāvasthāmāmraṃ bhakṣayet /
+/ kavāṭasya dānam / // 8.363 //
 
-### Section 285
+/ kaṭakārgaḍayoś ca / // 8.364 //
 
-/ nākalpikatvaṃ mūlagaṇḍapatrapuṣpaphalakhādanīyaudanakulmāsama[53a2](cha?)tsyamāṃsāpūpakṣīradadhinavanītamatsyaval lūrāṇām /
+/ śabdanaṃ pravivikṣatā / // 8.365 //
 
-### Section 286
+/ sūte tatra ca praviṣṭeṇa / // 8.366 //
 
-/ anāśaṅkyadgasārṣapamūlagaṇḍapatrapuṣpaphalādiyavāgūnām aniṣedhyatvam /
+/ susaṃgṛhītacīvaraḥ praviśet saṃprajanan / // 8.367 //
 
-### Section 287
+/ madhye niṣīdeta / // 8.368 //
 
-/ ojaskaratvaṃ dūtasyodakenāpi /
+/ śanairaliṃpanakuṭipādukaṃ kurvīt\* / // 8.369 //
 
-### Section 288
+/ nānāgatam āgamayet / // 8.370 //
 
-/ nākalpikatvaṃ tṛtigatasya /
+/ nāgataṃ vidhārayet / // 8.371 //
 
-### Section 289
+/ na tatpratibaddhakāryād anyena tatsamīpe tiṣṭhet / // 8.372 //
 
-/ kalpate bhājane bhojanam /
+/ pratidinaṃ śocanam upadhivārikena / // 8.373 //
 
-### Section 290
+/ mṛtpātropasthāpanañ ca / // 8.374 //
 
-/ yāryāṃ /
+/ nāprajñapte pradeśe prasrāvaṃ kuryāt\* / // 8.375 //
 
-### Section 291
+/ nānekatra / // 8.376 //
 
-/ śelāmaye ca /
+/ proḍhau gartāyāṃ khānayet\* / // 8.377 //
 
-### Section 292
+/ karaṇaṃ prasrāvakuṭeḥ / // 8.378 //
 
-/ kṛtabhojane 'pi niḥśritavyāpāro nirmādanam /
+/ pārśve syāḥ / // 8.379 //
 
-### Section 293
+/ tamaṅgasya / // 8.380 //
 
-/ bhukte 'pi /
+/ pranāḍikādānam\* / // 8.381 //
 
-### Section 294
+/ samānam itarata / // 8.382 //
 
-/ nāpareṇa sārddham ekatra bhājane bhuñjīt* /
+/ karaṇaṃ chīdrapīṭhasya codanāroge / // 8.383 //
 
-### Section 295
+/ saṃvartanena bālasya / // 8.384 //
 
-/ [53a3] bhuñjidādhvanyasaṃbhave bhājanānāṃ bhikṣūṇām /
+/ asaṃpattau chedanam\* / // 8.385 //
 
-### Section 296
+/ sāmantake duḥkhanaṃ cet pātravaibhaṅgukānāṃ dānam\* / // 8.386 //
 
-/ uddhṛte 'nyasya haste svaṃ prakṣipet /
+/ rakṣyo bhūmināśas tasmād aṣkaryakarasya / // 8.387 //
 
-### Section 297
+/ nānyuccā sādhu / // 8.388 //
 
-/ śrāmaṇere ca sārddhaṃ paravadayoge kalpakārakānāṃ piṇḍīkṛtya dānam /
+/ kālena kālam adurgandhatāyai śocanam\* / // 8.389 //
 
-### Section 298
+/ śoṣaṇaṃ mrakṣaṇañ ca kaṭukatailena / // 8.390 //
 
-/ jñātinā sarvatra hārdena prārthitaḥ /
+/ tatkālārtham aparārjanam\* / // 8.391 //
 
-### Section 299
+/ asaṃpattau patalikādhāratvenopayogaḥ / // 8.392 //
 
-/ pratigupte pradeśe /
+/ kṛtvoccāraṃ tatkaraṇaśuddhet\* / // 8.393 //
 
-### Section 300
+/ na tīkṣṇena tṛṇakurvakena vā / // 8.394 //
 
-/ rakṣatvam anayeṣpratigrahadhvastenapratigrāhitasaṃpṛkteś ca /
+/ natukapattalikapatravaibhaṅgukaloṣṭhakāṣṭhānām atra sādhutvam / // 8.395 //
 
-### Section 301
+/ dvābhyāṃ ca mṛdbhyāṃ śocayet / // 8.396 //
 
-/ na sopānattho bhuñjīt* /
+/ prāk sthāpitābhiḥ / /pravibhāgena mṛdbhir uttaraḥ śocaḥ / // 8.397 //
 
-### Section 302
+/ sanair mandamandamanāśayatāviskambhinācamanikāpādukām / // 8.398 //
 
-/ ākramya glānaḥ /
+/ saptabhir vāmasya / // 8.399 //
 
-### Section 303
+/ saptabhir ubhayoḥ vāhviḥ śocanam\* / // 8.400 //
 
-/ na nagna ekacīvaro vā /
+/ punaḥ hastayor mṛdā / // 8.401 //
 
-### Section 304
+/ aparāyā[ḥ] kuṇḍikāyāḥ pādaprakṣālanam(a) / // 8.402 //
 
-/ anāpattir glānasyopasthā[53a4]yako 'sya guptiṃ kuryāt /
+/ nirdoṣaṃ śūte kukṣeḥ prāgantāt poccanamātraṃ kṛtvāsanaṃ nāto nyaḥ / // 8.403 //
 
-### Section 305
+### Chapter 404
 
-/ saṃkakṣikāṃ śaktau saṃśrayeta /
+/ saty udake nāvānte niṣīdet\* / // 8.404 //
 
-### Section 306
+// [iti] kṣudrakādibhaiṣajyavastugatam\* // 2 // // samāptaṃ bhaiṣajyavastu // 8 //
 
-/ guptañ ca pradeśam /
+### Vastu 9
 
-### Section 307
+### 1\. \*9, karmavastu /
 
-/ nedamito vā dehīti bhojanārtham upaviṣṭapariveṣṭāraṃ bodhayet /
+### \*\*(9,1) karmavastu /
 
-### Section 308
+/ vidhyutkrame karmaṇo rūḍhiḥ / // 9.1 //
 
-/ anāpattir glāne 'nuktayasya /
+/ nāśrāpyaśruto / // 9.2 //
 
-### Section 309
+/ nārūḍhi kuryāt\* / // 9.3 //
 
-/ tadyathā mandāgnau pakvasyāmasya dīpatāgnau glānasaṃjñām /
+/ jñaptivācanāprātimokṣoddeśapravāraṇās tat / // 9.4 //
 
-### Section 310
+/ nādharmeṇa kuryuḥ / // 9.5 //
 
-/ svatropasthāpya bhuñjīt* bhaiṣajyasaṃjñām āhāre /
+/ na vyagrāḥ / // 9.6 //
 
-### Section 311
+/ na gaṇasya / // 9.7 //
 
-/ smṛtiñ ca /
+/ nāsaṃghabhūtāḥ / // 9.8 //
 
-### Section 312
+/ viṃ\*śatiprabhṛtīnām āvartaṇe saṃghatvaṃ / // 9.9 //
 
-/ samudāgamasādṛśyapariṇatapratyarthikatvaniṣyanda pratītya vidhiparīṣṭiparādhīna[53a5]tvan mavyābādhikatvapratyekagatatātirāsthitaprātikulyam /
+/ upasaṃpadi daśaprabhṛtīnāṃ / // 9.10 //
 
-### Section 313
+/ vinayadharapañcamādīnāṃ pratyanteṣv asaṃpattau / // 9.11 //
 
-/ upasthitasmṛtiḥ /
+/ śiṣṭe catuḥprabhṛtīnām\* hiruktvaṃ bhikṣuṇīnāṃ / // 9.12 //
 
-### Section 314
+/ karmaṇi pravāraṇaṃ bhikṣusaṃghe pi / // 9.13 //
 
-/ avikṣiptaḥ /
+/ poṣadhasaṃpannasāmagryāṇāṃ tena / // 9.14 //
 
-### Section 315
+/ chandapoṣadhaharaṇena tatsaṃpādanam\* / // 9.15 //
 
-/ saṃprajānann alpaśabdaḥ /
+/ dvayor atra vyāpṛtiḥ / // 9.16 //
 
-### Section 316
+/ pratibalatvam anayoḥ / // 9.17 //
 
-/ akurvann enam /
+/ abhāva ekasyāgrahītubhikṣusaṃghena niyogo bhikṣoḥ / // 9.18 //
 
-### Section 317
+/ dvārakoṣṭhake tenāvasthānam\* / // 9.19 //
 
-/ anutthāpayan yavāgvām /
+/ palāyamānasya saṃjñapanam\* / // 9.20 //
 
-### Section 318
+/ tenāsyetat / // 9.21 //
 
-/ amaṭamaṭāyamānaḥ /
+/ na palāyanama / // 9.22 //
 
-### Section 319
+ajñāto nāma gotrapraśnaḥ / // 9.23 //
 
-/ mṛdukaraṇaṃ śabdakṛtām udakādinā /
+/ mānāsyavartaṇaṃ dvayos sāme tayoḥ / // 9.24 //
 
-### Section 320
+/ upasaṃpādanañ ca / // 9.25 //
 
-/ na tadbhuktyarthaṃ vādyamānatve /
+/ dvādaśavargo trāsāṃ / // 9.26 //
 
-### Section 321
+/ sapūrvasaṃvṛtidvayaparṣadanalaparṣadupasthānasaṃvṛtidāne 'ntaḥ saṃghasya / // 9.27 //
 
-/ na deśanakṛyamāṇatāyāṃ pratisaṃveditasya /
+/ kalpikam aśaktau karmakārikāyānitīritaṃ tayā bhikṣuṇā kṛtam vacanam\* / // 9.28 //
 
-### Section 322
+/ yasmāt tūṣṇīm ity ataḥ prāk\* / // 9.29 //
 
-/ atyaye kālasya dvitrayogārthayoḥ /
+/ nāsanniṣādasthasya pūrakatvam\* / // 9.30 //
 
-### Section 323
+/ na yasya kriyateḥ tasmād asatvaṃ pūrakatvasya chandapariśuddhir vidheḥ / // 9.31 //
 
-/ gā[53a6]thāṃ bhuktā bhāṣet* /
+/ arhat\*tvam anayoḥ / // 9.32 //
 
-### Section 324
+/ asammatiprakārakatvena / // 9.33 //
 
-/ dakṣiṇādeśanadharmadeśanayoḥ nimantraṇakaṃ bhuktvā karaṇam /
+/ nānupasaṃpatkadhvastānantaryakṛtpāpadṛṣṭibhūmyentarasthanānāsaṃvāsikānām\* / // 9.34 //
 
-### Section 325
+/ saskhalitasya ca / // 9.35 //
 
-/ nirjñāya bhuktivatāṃ sarveṣām /
+/ saṃvarakaraṇīyenāpi / // 9.36 //
 
-### Section 326
+/ bhavaty adhiṣṭhānena śuddhatvam\* / // 9.37 //
 
-/ avalokanena /
+/ na śakyatāyām\* / // 9.38 //
 
-### Section 327
+/ śakyatvaṃ tadātane śuddhaprāyaścittikapratideśanīyaduḥkṛtapratikaraṇasya pratigrahītṛsadbhāve deśanāmātrakatvāt\* / // 9.39 //
 
-/ prathamenānekatve /
+/ yathā saṃgham āpanne pratipadyet / // 9.40 //
 
-### Section 328
+/ nyāyyam evaṃ nāśanaṃ caikasya / // 9.41 //
 
-/ aśaktāv adhyeṣaṇaṃ pratibalasya /
+/ pratikaraṇañ cānekadhā / // 9.42 //
 
-### Section 329
+/ naiṣāṃ kartṛtvaṃ / // 9.43 //
 
-/ akṛte ced gamanapratyayaḥ parivāradānaṃ bhikṣūṇām /
+/ uddeṣṭṭatvaṃ sāvaśeṣaṃ pratikriyāyāṃ / // 9.44 //
 
-### Section 330
+/ vartamānasya nāto nyaibhiḥ saśrutaṃ kuryuḥ / // 9.45 //
 
-/ caturṇām antataḥ /
+/ utsṛjya varjitam anāvṛttaṃ / // 9.46 //
 
-### Section 331
+/ utkṣiptañ ca svakarmaṇi / // 9.47 //
 
-/ gamanapratyaye tra dantasyāvalokya /
+/ annaḥ pṛcchārthaṃ jñaptiprabhṛtau copadyamānaṃ / // 9.48 //
 
-### Section 332
+/ darśanopavicārasthātāyā sāṃmukhyasya / // 9.49 //
 
-/ nandopanandayor dakṣiṇādeśane nāmagrahaṇam /
+/ nivedanenānuśrāvaṇasya tatkaraṇīye saṃpādanaṃ / // 9.50 //
 
-### Section 333
+/ asaṃmukhībhūtasya vihāro unmattakāvandanānālapanāsaṃbhogasaṃvṛtayaḥ / // 9.51 //
 
-/ nigileṣva [53b1]nāḍikokāloṅgarān dvitrānādau chorayitvā mukhaṃ nirmādya /
+/ nājñapite tadarthaṃ vācanā / // 9.52 //
 
-### Section 334
+/ tatsīmāntargatasyārhasya pūraṇe kāyataḥ chandato vā saṃniṣāde nanupraviṣṭatvaṃ pratikroṣantā ca yasya tatkarma tato nyasya pratikūlaṃ cet dharmaṃ vācyutasyeryāpathāt\* prakṛtisthasya saṃyatasya vā cotsṛjyānabhijñasāntarāt\* vyagratvaṃ / // 9.53 //
 
-/ naitan nāmiṣam /
+/ mṛṣāvādaprahvatvam asaṃyatir vācā / // 9.54 //
 
-### Section 335
+/ paiṣunye pāruṣye saṃbhinnapralāpe ca / // 9.55 //
 
-/ tasmān mukham akāle pravāritaś codgārārāme nirmādayed anyaḥ /
+/ aprakṛtisthatvam atra cānyatra vā karaṇīye karaṇīyakṛtau ca / // 9.56 //
 
-### Section 336
+/ cyutirīryāpathād viprakramaṇacittena pravṛttasyāsyotsṛṣṭiḥ / // 9.57 //
 
-/ nāprajñapte pradeśe śleṣmānāṃ chorayet /
+/ saṃghe dṛṣṭim āviskurvīta / // 9.58 //
 
-### Section 337
+/ nānyatra / // 9.59 //
 
-/ na parikarimite /
+/ nānupasaṃpatka / // 9.60 //
 
-### Section 338
+/ anarhe vā pūraṇāyāṃ / // 9.61 //
 
-/ naitat chandaṃ vā sthāvirasya purataṣkuryāt /
+/ nānavaśeṣatve / // 9.62 //
 
-### Section 339
+/ saṃmanyeran\* sādhutaravahutarakāriṇaṃ saṃmatam apasārya / // 9.63 //
 
-/ na bhuñjānasya /
+/ na niyamya kālaṃ paunaḥpunye nyatra vā / // 9.64 //
 
-### Section 340
+/ dadhyur anyatra yāvad arthaṃ parihāraṃ / // 9.65 //
 
-/ na punaḥ punaḥ śiṣṭasyāpi /
+/ śalākagrahaṇenābhāve saṃmatasya bhājanam / // 9.66 //
 
-### Section 341
+/ yasya pūraṇe narhatva śalākācāraṇe pi tasya / // 9.67 //
 
-/ anyenāśaktau prakramaṇam /
+### Chapter 68
 
-### Section 342
-
-/ nānyasyāsparśakaraṇam /
-
-### Section 343
-
-/ naktā[53b2]dhvakapraśnaḥ /
-
-### Section 344
-
-/ caṃkramaṇe nānyena vā prakramaṇam /
-
-### Section 345
-
-/ pātram asya hastipadabudhnaṃ sādhārakasya /
-
-### Section 346
-
-/ tapa sthāpayed enam /
-
-### Section 347
-
-/ kṣodakavālukachāyikānāṃ dhāraṇaṃ makṣikāṇāṃ pratividheḥ /
-
-### Section 348
-
-/ adurgandhībhāvaprāṇakāsaṃbhavāya kālena kālaṃ śocanaṃ śoṣaṇañ ca /
-
-### Section 349
-
-/ tatkālārtham aparopasthāpanam /
-
-### Section 350
-
-/ avighātārthaṃ koṇastambhapārśve vihārasya /
-
-### Section 351
-
-/ caturṇām api [53b3] śleṣmakaṭakasthāpanam /
-
-### Section 352
-
-/ na saśabdaṃ vātakarma kurvīt* /
-
-### Section 353
-
-/ nādho vṛkṣasyoccāraprasrāvam /
-
-### Section 354
-
-/ muktāniravakāśatvaṃ tair aṭṭavyām /
-
-### Section 355
-
-/ kaṇṭakinaś ca /
-
-### Section 356
-
-/ karaṇaṃ varcaskuṭeḥ /
-
-### Section 357
-
-/ vihāre ced uttarapaścime pārśve /
-
-### Section 358
-
-/ kṣomasya tam aṅgasya vā /
-
-### Section 359
-
-/ kaṇṭakināmadho vṛkṣāṇāṃ ropaṇam /
-
-### Section 360
-
-/ pādakayor upachidram upari dānam /
-
-### Section 361
-
-/ kuṇḍikāsthānakaraṇam /
-
-### Section 362
-
-/ vikarṇākārayā dvāram /
-
-### Section 363
-
-/ [53b4] kavāṭasya dānam /
-
-### Section 364
-
-/ kaṭakārgaḍayoś ca /
-
-### Section 365
-
-/ śabdanaṃ pravivikṣatā /
-
-### Section 366
-
-/ sūte tatra ca praviṣṭeṇa /
-
-### Section 367
-
-/ susaṃgṛhītacīvaraḥ praviśet saṃprajanan /
-
-### Section 368
-
-/ madhye niṣīdeta /
-
-### Section 369
-
-/ śanairaliṃpanakuṭipādukaṃ kurvīt* /
-
-### Section 370
-
-/ nānāgatam āgamayet /
-
-### Section 371
-
-/ nāgataṃ vidhārayet /
-
-### Section 372
-
-/ na tatpratibaddhakāryād anyena tatsamīpe tiṣṭhet /
-
-### Section 373
-
-/ pratidinaṃ śocanam upadhivārikena /
-
-### Section 374
-
-/ mṛtpātropasthāpanañ ca /
-
-### Section 375
-
-/ [53b5] nāprajñapte pradeśe prasrāvaṃ kuryāt* /
-
-### Section 376
-
-/ nānekatra /
-
-### Section 377
-
-/ proḍhau gartāyāṃ khānayet* /
-
-### Section 378
-
-/ karaṇaṃ prasrāvakuṭeḥ /
-
-### Section 379
-
-/ pārśve syāḥ /
-
-### Section 380
-
-/ tamaṅgasya /
-
-### Section 381
-
-/ pranāḍikādānam* /
-
-### Section 382
-
-/ samānam itarata /
-
-### Section 383
-
-/ karaṇaṃ chīdrapīṭhasya codanāroge /
-
-### Section 384
-
-/ saṃvartanena bālasya /
-
-### Section 385
-
-/ asaṃpattau chedanam* /
-
-### Section 386
-
-/ sāmantake duḥkhanaṃ cet pātravaibhaṅgukānāṃ dānam* /
-
-### Section 387
-
-/ rakṣyo bhūmināśas tasmād aṣkaryakarasya /
-
-### Section 388
-
-/ [53b6] nānyuccā sādhu /
-
-### Section 389
-
-/ kālena kālam adurgandhatāyai śocanam* /
-
-### Section 390
-
-/ śoṣaṇaṃ mrakṣaṇañ ca kaṭukatailena /
-
-### Section 391
-
-/ tatkālārtham aparārjanam* /
-
-### Section 392
-
-/ asaṃpattau patalikādhāratvenopayogaḥ /
-
-### Section 393
-
-/ kṛtvoccāraṃ tatkaraṇaśuddhet* /
-
-### Section 394
-
-/ na tīkṣṇena tṛṇakurvakena vā /
-
-### Section 395
-
-/ natukapattalikapatravaibhaṅgukaloṣṭhakāṣṭhānām atra sādhutvam /
-
-### Section 396
-
-/ dvābhyāṃ ca mṛdbhyāṃ śocayet /
-
-### Section 397
-
-/ prāk sthāpitābhiḥ [54a1] / /pravibhāgena mṛdbhir uttaraḥ śocaḥ /
-
-### Section 398
-
-/ sanair mandamandamanāśayatāviskambhinācamanikāpādukām /
-
-### Section 399
-
-/ saptabhir vāmasya /
-
-### Section 400
-
-/ saptabhir ubhayoḥ vāhviḥ śocanam* /
-
-### Section 401
-
-/ punaḥ hastayor mṛdā /
-
-### Section 402
-
-/ aparāyā[ḥ] kuṇḍikāyāḥ pādaprakṣālanam(a) /
-
-### Section 403
-
-/ nirdoṣaṃ śūte kukṣeḥ prāgantāt poccanamātraṃ kṛtvāsanaṃ nāto nyaḥ /
-
-### Section 404
-
-/ saty udake nāvānte niṣīdet* /
-
-// [iti] kṣudrakādibhaiṣajyavastu[54a2]gatam* // 2 //
-// samāptaṃ bhaiṣajyavastu // 8 //
-
-### Section 9
-
-#### *Vin_9, karmavastu /
-
-#### **(Vin_9,1) karmavastu /
-
-/ vidhyutkrame karmaṇo rūḍhiḥ /
-
-### Section 2
-
-/ nāśrāpyaśruto /
-
-### Section 3
-
-/ nārūḍhi kuryāt* /
-
-### Section 4
-
-/ jñaptivācanāprātimokṣoddeśapravāraṇās tat /
-
-### Section 5
-
-/ nādharmeṇa kuryuḥ /
-
-### Section 6
-
-/ na vyagrāḥ /
-
-### Section 7
-
-/ na gaṇasya /
-
-### Section 8
-
-/ nāsaṃghabhūtāḥ /
-
-### Section 9
-
-/ viṃ*śatiprabhṛtīnām āvartaṇe saṃghatvaṃ /
-
-### Section 10
-
-/ upasaṃpadi daśaprabhṛtīnāṃ /
-
-### Section 11
-
-/ vinayadharapañcamādīnāṃ pratyanteṣv asaṃpattau /
-
-### Section 12
-
-/ śiṣṭe catuḥ[54a3]prabhṛtīnām* hiruktvaṃ bhikṣuṇīnāṃ /
-
-### Section 13
-
-/ karmaṇi pravāraṇaṃ bhikṣusaṃghe pi /
-
-### Section 14
-
-/ poṣadhasaṃpannasāmagryāṇāṃ tena /
-
-### Section 15
-
-/ chandapoṣadhaharaṇena tatsaṃpādanam* /
-
-### Section 16
-
-/ dvayor atra vyāpṛtiḥ /
-
-### Section 17
-
-/ pratibalatvam anayoḥ /
-
-### Section 18
-
-/ abhāva ekasyāgrahītubhikṣusaṃghena niyogo bhikṣoḥ /
-
-### Section 19
-
-/ dvārakoṣṭhake tenāvasthānam* /
-
-### Section 20
-
-/ palāyamānasya saṃjñapanam* /
-
-### Section 21
-
-/ tenāsyetat /
-
-### Section 22
-
-/ na palāyanama /
-
-### Section 23
-
-[54a4] ajñāto nāma gotrapraśnaḥ /
-
-### Section 24
-
-/ mānāsyavartaṇaṃ dvayos sāme tayoḥ /
-
-### Section 25
-
-/ upasaṃpādanañ ca /
-
-### Section 26
-
-/ dvādaśavargo trāsāṃ /
-
-### Section 27
-
-/ sapūrvasaṃvṛtidvayaparṣadanalaparṣadupasthānasaṃvṛtidāne 'ntaḥ saṃghasya /
-
-### Section 28
-
-/ kalpikam aśaktau karmakārikāyānitīritaṃ tayā bhikṣuṇā kṛtam vacanam* /
-
-### Section 29
-
-/ yasmāt tūṣṇīm ity ataḥ prāk* /
-
-### Section 30
-
-/ nāsanniṣādasthasya pūrakatvam* /
-
-### Section 31
-
-/ na yasya kriyateḥ [54a5] tasmād asatvaṃ pūrakatvasya chandapariśuddhir vidheḥ /
-
-### Section 32
-
-/ arhat*tvam anayoḥ /
-
-### Section 33
-
-/ asammatiprakārakatvena /
-
-### Section 34
-
-/ nānupasaṃpatkadhvastānantaryakṛtpāpadṛṣṭibhūmyentarasthanānāsaṃvāsikānām* /
-
-### Section 35
-
-/ saskhalitasya ca /
-
-### Section 36
-
-/ saṃvarakaraṇīyenāpi /
-
-### Section 37
-
-/ bhavaty adhiṣṭhānena śuddhatvam* /
-
-### Section 38
-
-/ na śakyatāyām* /
-
-### Section 39
-
-/ śakyatvaṃ tadātane śuddhaprāyaścittikapratideśanīyaduḥkṛtapratikaraṇasya pratigra[54a6]hītṛsadbhāve deśanāmātrakatvāt* /
-
-### Section 40
-
-/ yathā saṃgham āpanne pratipadyet /
-
-### Section 41
-
-/ nyāyyam evaṃ nāśanaṃ caikasya /
-
-### Section 42
-
-/ pratikaraṇañ cānekadhā /
-
-### Section 43
-
-/ naiṣāṃ kartṛtvaṃ /
-
-### Section 44
-
-/ uddeṣṭṭatvaṃ sāvaśeṣaṃ pratikriyāyāṃ /
-
-### Section 45
-
-/ vartamānasya nāto nyaibhiḥ saśrutaṃ kuryuḥ /
-
-### Section 46
-
-/ utsṛjya varjitam anāvṛttaṃ /
-
-### Section 47
-
-/ utkṣiptañ ca svakarmaṇi /
-
-### Section 48
-
-/ annaḥ pṛcchārthaṃ jñaptiprabhṛtau copadyamānaṃ /
-
-### Section 49
-
-/ darśa[54b1]nopavicārasthātāyā sāṃmukhyasya /
-
-### Section 50
-
-/ nivedanenānuśrāvaṇasya tatkaraṇīye saṃpādanaṃ /
-
-### Section 51
-
-/ asaṃmukhībhūtasya vihāro unmattakāvandanānālapanāsaṃbhogasaṃvṛtayaḥ /
-
-### Section 52
-
-/ nājñapite tadarthaṃ vācanā /
-
-### Section 53
-
-/ tatsīmāntargatasyārhasya pūraṇe kāyataḥ chandato vā saṃniṣāde nanupraviṣṭatvaṃ pratikroṣantā ca yasya tatkarma tato nyasya pratikūlaṃ cet dharmaṃ vācyutasyeryāpathāt* pra[54b2]kṛtisthasya saṃyatasya vā cotsṛjyānabhijñasāntarāt* vyagratvaṃ /
-
-### Section 54
-
-/ mṛṣāvādaprahvatvam asaṃyatir vācā /
-
-### Section 55
-
-/ paiṣunye pāruṣye saṃbhinnapralāpe ca /
-
-### Section 56
-
-/ aprakṛtisthatvam atra cānyatra vā karaṇīye karaṇīyakṛtau ca /
-
-### Section 57
-
-/ cyutirīryāpathād viprakramaṇacittena pravṛttasyāsyotsṛṣṭiḥ /
-
-### Section 58
-
-/ saṃghe dṛṣṭim āviskurvīta /
-
-### Section 59
-
-/ nānyatra /
-
-### Section 60
-
-/ nānupasaṃpatka /
-
-### Section 61
-
-/ anarhe vā pūraṇāyāṃ /
-
-### Section 62
-
-/ nānava[54b3]śeṣatve /
-
-### Section 63
-
-/ saṃmanyeran* sādhutaravahutarakāriṇaṃ saṃmatam apasārya /
-
-### Section 64
-
-/ na niyamya kālaṃ paunaḥpunye nyatra vā /
-
-### Section 65
-
-/ dadhyur anyatra yāvad arthaṃ parihāraṃ /
-
-### Section 66
-
-/ śalākagrahaṇenābhāve saṃmatasya bhājanam /
-
-### Section 67
-
-/ yasya pūraṇe narhatva śalākācāraṇe pi tasya /
-
-### Section 68
-
-/ saṃghabhede sya rūḍhir anarhe na cāraṇe śalākāṇāṃ /
+/ saṃghabhede sya rūḍhir anarhe na cāraṇe śalākāṇāṃ / // 9.68 //
 
 // karmavastu // 1 //
 
-#### **(Vin_9,2) karmaparibhāṣā /
+### 69\. \*\*(9,2) karmaparibhāṣā /
 
-// nādhikye vācanānām akṛ[54b4]tatvaṃ /
+// nādhikye vācanānām akṛtatvaṃ / // 9.69 //
 
-### Section 70
+/ akṛtatvaṃ hāpane / // 9.70 //
 
-/ akṛtatvaṃ hāpane /
+/ kriyamāṇatāyāṃ prakrāntāvapūrṇasya parvaṇo vigupitatvam\* / // 9.71 //
 
-### Section 71
+/ pūrṇasyānavaśiṣṭatve tatkarmasaṃghaparimāṇānām avyutthitānām\* / // 9.72 //
 
-/ kriyamāṇatāyāṃ prakrāntāvapūrṇasya parvaṇo vigupitatvam* /
+/ nāvaśiṣṭatve / // 9.73 //
 
-### Section 72
+/ punaś cet taccikīrṣādhikopanam vā ca / // 9.74 //
 
-/ pūrṇasyānavaśiṣṭatve tatkarmasaṃghaparimāṇānām avyutthitānām* /
+/ saṃghavijñapanena / // 9.75 //
 
-### Section 73
+/ punar bhadantājñaptiṃ\* kariṣyāmy anuśrāvaṇañ ceti / // 9.76 //
 
-/ nāvaśiṣṭatve /
+/ pratiniḥsṛṣṭyarthā jñapananāsana tatsvabhāvaiṣīyaśikṣāsāmagrītatpoṣadhatīrthyaparivāsatadanyamānāsyamūlāpakarṣasmṛtyamūḍhavinadānopasaṃpādanopasaṃpādanasīmamokṣapraṇidhikarmāvarhaṇeṣu trir vācanā svārthāniriktamaṃtroktiḥ / // 9.77 //
 
-### Section 74
+/ pudgale ca parā rthaṃ / // 9.78 //
 
-/ punaś cet taccikīrṣādhikopanam vā ca /
+/ niṣaṇṇo syotkuṭukikayā purato nirikteś ca / // 9.79 //
 
-### Section 75
+/ rocanaṃ ca / // 9.80 //
 
-/ saṃghavijñapanena /
+/ iṣṭake pārṣṇibhyāṃ viraho 'nuśiṣṭānupasaṃpadi / // 9.81 //
 
-### Section 76
+/ masūrikādau striyāḥ vṛddhānte nanyatantratāyāṃ saṃghe sthitasya parārthe sapraṇatam\* / // 9.82 //
 
-/ punar bhadantājñaptiṃ* kariṣyāmy anuśrāvaṇañ ceti /
+/ antaramārge samanuṣiṣṭatāyāṃ rahasīty ekam\* / // 9.83 //
 
-### Section 77
+/ dravyādhiṣṭhānañ ca / // 9.84 //
 
-/ pratiniḥsṛṣṭyarthā jñapananāsana tatsvabhāvaiṣīya[54b5]śikṣāsāmagrītatpoṣadhatīrthyaparivāsatadanyamānāsyamūlāpakarṣasmṛtyamūḍhavinadānopasaṃpādanopasaṃpādanasīmamokṣapraṇidhikarmāvarhaṇeṣu trir vācanā svārthāniriktamaṃtroktiḥ /
+/ tattvam vikalpanasya / // 9.85 //
 
-### Section 78
+/ gṛhītva tadetat\* / // 9.86 //
 
-/ pudgale ca parā rthaṃ /
+/ pātrabhaiṣajyaṃ vāme pāṇo pratisthāpya pratichādya dakṣiṇena pāṇinā / // 9.87 //
 
-### Section 79
+### Chapter 88
 
-/ niṣaṇṇo syotkuṭukikayā purato nirikteś ca /
-
-### Section 80
-
-/ rocanaṃ ca /
-
-### Section 81
-
-/ iṣṭake pārṣṇibhyāṃ viraho 'nuśiṣṭānupasaṃpadi /
-
-### Section 82
-
-/ masūrikādau striyāḥ [54b6] vṛddhānte nanyatantratāyāṃ saṃghe sthitasya parārthe sapraṇatam* /
-
-### Section 83
-
-/ antaramārge samanuṣiṣṭatāyāṃ rahasīty ekam* /
-
-### Section 84
-
-/ dravyādhiṣṭhānañ ca /
-
-### Section 85
-
-/ tattvam vikalpanasya /
-
-### Section 86
-
-/ gṛhītva tadetat* /
-
-### Section 87
-
-/ pātrabhaiṣajyaṃ vāme pāṇo pratisthāpya pratichādya dakṣiṇena pāṇinā /
-
-### Section 88
-
-/ agrata svasyāgrāhyatāyāṃ
+/ agrata svasyāgrāhyatāyāṃ // 9.88 //
 
 / niṣaṇṇatāyā karma /
 
-### Section 89
+/ asaṃsṛtau saṃghaikadvayoḥ pudgalasya // vijñapyatvaṃ bhikṣoḥ / // 9.89 //
 
-/ asaṃsṛtau saṃghaikadvayoḥ pudgalasya [55a1] // vijñapyatvaṃ bhikṣoḥ /
+/ rohanty asānnidhye cīvarasya manasā vikalpa utsarge dhiṣṭhānañ ca nānutsṛṣṭe pūrvatra / // 9.90 //
 
-### Section 90
+/ vāgbhāṣai caikādhiṣṭhānaṃ tadāśayopasaṃpattipūrvakaṃ / // 9.91 //
 
-/ rohanty asānnidhye cīvarasya manasā vikalpa utsarge dhiṣṭhānañ ca nānutsṛṣṭe pūrvatra /
+/ kṛtaikāṃśottarāsaṃgatvaṃ / // 9.92 //
 
-### Section 91
+/ samāgatatve bhikṣūṇāṃ / // 9.93 //
 
-/ vāgbhāṣai caikādhiṣṭhānaṃ tadāśayopasaṃpattipūrvakaṃ /
+/ sāmīcyā tadarhatveḥ vacanīyatāyā svārthāmantrasya / // 9.94 //
 
-### Section 92
+/ aśiṣṭau ca rahasi / // 9.95 //
 
-/ kṛtaikāṃśottarāsaṃgatvaṃ /
+/ sasāṃghāṭitāyām upasaṃpatsaṃniṣāde / // 9.96 //
 
-### Section 93
+/ ādau ca triḥpragṛhītāṃ jalitvaṃ tādarthye divasārocane ca / // 9.97 //
 
-/ samāgatatve bhikṣūṇāṃ /
+/ aupayikam ity ante svārthaṃ vijñaptena vacanaṃ pudgalaś cet / // 9.98 //
 
-### Section 94
+/ svārthi tadanvitareṇa / // 9.99 //
 
-/ sāmīcyā tadarhatveḥ vacanīyatāyā svārthāmantrasya /
+/ chandadveṣamohabhayagativirahitasya śaktasya kṛtākṛtasmaraṇe saṃmatir utsāhya / // 9.100 //
 
-### Section 95
+/ kṛtākṛtavravedanaṃ sthite / // 9.101 //
 
-/ aśiṣṭau ca rahasi /
+/ vardhatvavardhavyāmānatāyāṃ sīmni pratipattiḥ / // 9.102 //
 
-### Section 96
+/ gaṇḍyākoṭanapṛṣṭavācikāsamanuyogābhyāṃ sanniṣādakena sanniṣādyānāṃ bodhanam / // 9.103 //
 
-/ sasāṃghāṭitāyām upasaṃpatsaṃniṣāde /
+/ tasya tadartham āsanaṃ prajñapanam / // 9.104 //
 
-### Section 97
+/ saṃmatasya tatkāryārthatāyām etattvaṃ / // 9.105 //
 
-/ ādau [55a2] ca triḥpragṛhītāṃ jalitvaṃ tādarthye divasārocane ca /
+/ sarvatra yathā vṛddhikā / // 9.106 //
 
-### Section 98
+### Chapter 107
 
-/ aupayikam ity ante svārthaṃ vijñaptena vacanaṃ pudgalaś cet /
+/ rucyāgrāhye gratvaṃ / // 9.107 //
 
-### Section 99
+// karmaparibhāṣā // 2 // // samāptaṃ karmavastu // 9 //
 
-/ svārthi tadanvitareṇa /
+### Vastu 10
 
-### Section 100
+### 1\. \*10, pratikriyāvastu /
 
-/ chandadveṣamohabhayagativirahitasya śaktasya kṛtākṛtasmaraṇe saṃmatir utsāhya /
+### \*\*(10,1) pratikriyāvastu /
 
-### Section 101
+/ nāpratikṛtājñapanajaṣkarma pratyanubhavet / // 10.1 //
 
-/ kṛtākṛtavravedanaṃ sthite /
+/ utsṛjya poṣadhaṃ pravāraṇāñ ca / // 10.2 //
 
-### Section 102
+/ na sīmāntarasthasya kasmiṃś cid aṅgatvam / // 10.3 //
 
-/ vardhatvavardhavyāmānatāyāṃ sīmni pratipattiḥ /
+/ dhvaṃsas tadgatau sāhya gatasya / // 10.4 //
 
-### Section 103
+/ ubhayasthatvam ekasminn ekatra pāde parasmin paratra / // 10.5 //
 
-/ gaṇḍyākoṭanapṛṣṭavācikāsamanuyogābhyāṃ sanniṣādakena sanni[55a3]ṣādyānāṃ bodhanam /
+/ sarvasminn avaṣṭambhini sthitasyāvaṣṭabdhe / // 10.6 //
 
-### Section 104
+/ rūḍhir evam anekatropagateḥ / // 10.7 //
 
-/ tasya tadartham āsanaṃ prajñapanam /
+/ arhatvam anekaśayanāsanagrāhe / // 10.8 //
 
-### Section 105
+/ yatheṣṭam asya vastavyatā / // 10.9 //
 
-/ saṃmatasya tatkāryārthatāyām etattvaṃ /
+/ na vyagrakāritvaṃ jinasya / // 10.10 //
 
-### Section 106
+/ na pūrakatvam / // 10.11 //
 
-/ sarvatra yathā vṛddhikā /
+/ nākarmaṇā tatkaraṇīyasyotthānam / // 10.12 //
 
-### Section 107
+/ kṛtatvaṃ yadbhūyas kṛtatve vākyasyānuttarasya / // 10.13 //
 
-/ rucyāgrāhye gratvaṃ /
+/ nākīrttitve nimittānāṃ bandhe / // 10.14 //
 
-// karmaparibhāṣā // 2 //
-// samāptaṃ karmavastu // 9 //
+/ pārivāsike nāntasyopasthānasaṃvṛteḥ / // 10.15 //
 
-### Section 10
+/ unmattakena coddeśasya / // 10.16 //
 
-#### *Vin_10, pratikriyāvastu /
+/ jñaptivad bhedānuṣṭhānam / // 10.17 //
 
-#### **(Vin_10,1) pratikriyāvastu /
+/ anaṅgam atra bhinnavyaṃjanatvam / // 10.18 //
 
-/ nāpratikṛtājñapanajaṣkarma pratyanubhavet /
+/ na hāsyabhāvena kasyacit sthūlam arūḍhibuddhyā bhedotkṣepayoḥ / // 10.19 //
 
-### Section 2
+/ duṣkṛtam asaṃghabhūtatve / // 10.20 //
 
-/ utsṛjya poṣadhaṃ pravāraṇāñ ca /
+/ nānyeṣāṃ nānāsaṃvāsikebhyo barhāṇāṃ pūraṇe gaṇena jñaptivācanayoḥ / // 10.21 //
 
-### Section 3
+/ nāsaṃpannatve 'rha[ḥ] svasaṃghena pratyanubhavasya / // 10.22 //
 
-/ na sīmāntarasthasya kasmiṃś cid aṅgatvam /
+/ saṃpannatvaṃ jñaptiśrutāv asya nāvidhir bhavyarūpe pratinidhinā dūtena pravrājanam / // 10.23 //
 
-### Section 4
+/ uttarañ copasaṃpādanāt / // 10.24 //
 
-/ dhvaṃsas tadgatau sāhya gatasya /
+/ nāpratīṣṭo dattatvam / // 10.25 //
 
-### Section 5
+/ dhvaṃso 'tra yācanasya / // 10.26 //
 
-/ ubhayasthatvam ekasminn e[55a4]katra pāde parasmin paratra /
+/ vidhitvaṃ mevakajñapanapūrvakatve 'sya / // 10.27 //
 
-### Section 6
+/ utkṣepe 'py etat / // 10.28 //
 
-/ sarvasminn avaṣṭambhini sthitasyāvaṣṭabdhe /
+/ avadhānaṃ pareṇāsamanvāhārād yukto tantraḥ / // 10.29 //
 
-### Section 7
+/ nārthacchedānā, kramavyatyād arūḍhiḥ / // 10.30 //
 
-/ rūḍhir evam anekatropagateḥ /
+/ akaraṇīyatvaṃ bhreṣasya / // 10.31 //
 
-### Section 8
+/ na vyañjanāntarasaṃśrayāt / // 10.32 //
 
-/ arhatvam anekaśayanāsanagrāhe /
+/ na bhikṣubhikṣuṇītvayor anyakarmavastupratijñapite codakena kalpayati sāṃmukhyaṃ praṇidhikaraṇam / // 10.33 //
 
-### Section 9
+/ pratītimātreṇa sannipātādāne / // 10.34 //
 
-/ yatheṣṭam asya vastavyatā /
+/ anaṅgam adarśane vyāghātitvāt sattvasya pratijñānam / // 10.35 //
 
-### Section 10
+/ avakāśāṃ karaṇe cāyogāt / // 10.36 //
 
-/ na vyagrakāritvaṃ jinasya /
+/ saṃpatyāsvayam anutthāne codakasyotthāpanam / // 10.37 //
 
-### Section 11
+/ [ā]kroṣaroṣakaparibhāṣakatāmalābhāvāsābhyāṃ saṃghasya cetakatvam / // 10.38 //
 
-/ na pūrakatvam /
+/ rājakulayuktakulajñātipudgalapratisaraṇatām apratisartṛtāṃ saṃghasyābibhrataḥ / // 10.39 //
 
-### Section 12
+/ akurvāṇasyāsyāgārikatīrthikadhvajadhāraṇatīrthyasevānācāracaraṇānyaśikṣaṇañ ca bhikṣuśikṣāyām utkacaprakacasya saṃghe roma pātayato niḥsaraṇaṃ pravarttayataḥ samīcīm upadarśayato viramato nimittād avasāraṇaṃ yācite / // 10.40 //
 
-/ nākarmaṇā tatkaraṇīyasyotthānam /
+/ karmadānabarhaṇopasaṃpādanapratiprasrambhannonmajjanañ ca / // 10.41 //
 
-### Section 13
+/ kalahakārakatam jayeyuḥ karmaṇā / // 10.42 //
 
-/ kṛtatvaṃ yadbhūyas kṛtatve vākyasyānuttarasya /
+/ nigarhaṇam abhīkṣṇasaṃghāvaśeṣāpattikasyāpratikṛtya / // 10.43 //
 
-### Section 14
+/ kuladūṣakasya pravāsanam / // 10.44 //
 
-/ nākīrttitve nimittānāṃ bandhe /
+/ adānākaraṇayoś ca tadarthaṃ saṃnipātāvakāśayoḥ / // 10.45 //
 
-### Section 15
+/ udbhāvane ca tadadṛṣṭeḥ / // 10.46 //
 
-/ pārivāsike [55a5] nāntasyopasthānasaṃvṛteḥ /
+/ pratisaṃharaṇamavam paṇḍitāgārikasya / // 10.47 //
 
-### Section 16
+/ tatkṣamaṇakam atra karmaṇaḥ sthāne 'vasāraṇaṃ prati pratītāyām[ā]pattāvapratikṛtāyām apratikāryāyāṃ saṃvareṇādṛṣṭim udbhāvayantam anicchantaṃ pratikṛtim anuṣṭhātum anutsṛjantaṃ ca pāpikāṃ dṛṣṭim utkṣipeyuḥ / // 10.48 //
 
-/ unmattakena coddeśasya /
+/ ihaivainām āpattiṃ pratikurvīthā ayam eva tv āsaṃghaḥ prasrambhayiṣyati ity evaṃ brūyyuḥ / // 10.49 //
 
-### Section 17
+/ nāpattiṃ praticchādayet / // 10.50 //
 
-/ jñaptivad bhedānuṣṭhānam /
+/ nāmnā 'ntataḥ pravedyatvam / // 10.51 //
 
-### Section 18
+/ yathākathaṃcit duṣkṛtasya / // 10.52 //
 
-/ anaṅgam atra bhinnavyaṃjanatvam /
+/ prakṛtisthe / // 10.53 //
 
-### Section 19
+/ ananyadṛṣṭau sopasaṃpadi / // 10.54 //
 
-/ na hāsyabhāvena kasyacit sthūlam arūḍhibuddhyā bhedotkṣepayoḥ /
+/ tulyavyaṃjane / // 10.55 //
 
-### Section 20
+/ ataivaitat sottaram / // 10.56 //
 
-/ duṣkṛtam asaṃghabhūtatve /
+/ kṛtatvam asyaidaṃdharmake / // 10.57 //
 
-### Section 21
+/ sīmāntarasthe ca / // 10.58 //
 
-/ nānyeṣāṃ nānāsaṃvāsikebhyo barhāṇāṃ pūraṇe gaṇena jñaptivācanayoḥ /
+/ saṃghe sarvatrājñāpanajānām / // 10.59 //
 
-### Section 22
+/ sannihite tatrāsrame pratideśanīyasya garhyam āyuṣmantaḥ sthānam āpanno sātmyaṃ pratideśanīyanta dharmaṃ pratide[śa]yāmi iti / // 10.60 //
 
-/ nāsaṃpannatve 'rha[ḥ] svasaṃghena pratyanubhavasya /
+/ naitan mantravat / // 10.61 //
 
-### Section 23
+/ saṃvarakṛter ato vyutthānaṃ mānasītaḥ / // 10.62 //
 
-/ saṃpannatvaṃ [55a6] jñaptiśrutāv asya nāvidhir bhavyarūpe pratinidhinā dūtena pravrājanam /
+/ anya tasmai tado deśanāt / // 10.63 //
 
-### Section 24
+/ ekatra / // 10.64 //
 
-/ uttarañ copasaṃpādanāt /
+/ ananyadṛṣṭo tatra / // 10.65 //
 
-### Section 25
+/ asamāvanye nikāyataḥ / // 10.66 //
 
-/ nāpratīṣṭo dattatvam /
+/ abhāve āpattitaḥ / // 10.67 //
 
-### Section 26
+/ niḥsargavīcanapūrvakānaiḥkātaḥ / // 10.68 //
 
-/ dhvaṃso 'tra yācanasya /
+/ saṃghe sthūlāt sarvatra / // 10.69 //
 
-### Section 27
+/ paṃcakādau saśeṣāgatād guruṇaḥ / // 10.70 //
 
-/ vidhitvaṃ mevakajñapanapūrvakatve 'sya /
+/ aśeṣāgatād anavacchinne bhūyasi / // 10.71 //
 
-### Section 28
+/ liṅghorasmāc catuṣkādau / // 10.72 //
 
-/ utkṣepe 'py etat /
+/ kṛta / /vadante 'trodyuktasyāsaṃpannaprayatve karma / // 10.73 //
 
-### Section 29
+/ duṣkāravattvamūḍhakṛtasya pratyāpattau saṃjñāyamānasya tena / // 10.74 //
 
-/ avadhānaṃ pareṇāsamanvāhārād yukto tantraḥ /
+/ nāmagotropasaṃhitam āpattitvāt kīrttanam / // 10.75 //
 
-### Section 30
+/ iyatkālapraticchannatayā vā saṃghāvaśeṣāyām / // 10.76 //
 
-/ nārthacchedānā, kramavyatyād arūḍhiḥ /
+/ āvarhaṇam ato vyutthānakṛta / // 10.77 //
 
-### Section 31
+/ caritamānāsyasya / // 10.78 //
 
-/ akaraṇīyatvaṃ bhreṣasya /
+/ ṣaḍ aham ādāya saṃghāt / // 10.79 //
 
-### Section 32
+/ arddhamāsaṃ bhikṣuṇyāḥ / // 10.80 //
 
-/ na vyañjanāntara[55b1]saṃśrayāt /
+/ gurudharmātikrame 'py asya caritatvam / // 10.81 //
 
-### Section 33
+/ asati praticchādadoṣe tad rūḍhiḥ / // 10.82 //
 
-/ na bhikṣubhikṣuṇītvayor anyakarmavastupratijñapite codakena kalpayati sāṃmukhyaṃ praṇidhikaraṇam /
+/ parivāena tadapahatiḥ / // 10.83 //
 
-### Section 34
+/ tāvantaṃ kālam ād[ā]ya saṃghāt / // 10.84 //
 
-/ pratītimātreṇa sannipātādāne /
+/ kriyamāntāyām anayos tatsaṃghāvaśeṣāpadane dhvaṃsaḥ kṛtādānayoḥ / // 10.85 //
 
-### Section 35
+/ tasmān mūlopakramatvaṃ dānam / // 10.86 //
 
-/ anaṅgam adarśane vyāghātitvāt sattvasya pratijñānam /
+/ nirvāhya tatprastutam / // 10.87 //
 
-### Section 36
+/ tasmād arūḍhasyāsya pṛthak tadānīm utthāpyatā prathamaṃ ca / // 10.88 //
 
-/ avakāśāṃ karaṇe cāyogāt /
+/ pratikāryaṃ tadāntaram / // 10.89 //
 
-### Section 37
+/ tasmāt tādarthasyāpi saṃśrayatvam / // 10.90 //
 
-/ saṃpatyāsvayam anutthāne codakasyotthāpanam /
+/ avarodhyatā cātiriktasya tatpraticchādakālasya / // 10.91 //
 
-### Section 38
+/ karmaṇā nyoddānam / // 10.92 //
 
-/ [ā]kroṣaroṣakaparibhāṣakatāmalābhāvā[55b2]sābhyāṃ saṃghasya cetakatvam /
+/ āvarhaṇāñ ca / // 10.93 //
 
-### Section 39
+/ tarjanaṃ cātra jñaptiprathamavācanāntarāle / // 10.94 //
 
-/ rājakulayuktakulajñātipudgalapratisaraṇatām apratisartṛtāṃ saṃghasyābibhrataḥ /
+/ nipatitasya tṛṇaprastārakeṇa / // 10.95 //
 
-### Section 40
+/ samudrejanañ ca / // 10.96 //
 
-/ akurvāṇasyāsyāgārikatīrthikadhvajadhāraṇatīrthyasevānācāracaraṇānyaśikṣaṇañ ca bhikṣuśikṣāyām utkacaprakacasya saṃghe roma pātayato niḥsaraṇaṃ pravarttayataḥ samīcīm upadarśayato viramato nimittād avasāraṇaṃ yācite /
+### Chapter 97
 
-### Section 41
-
-/ [55b3] karmadānabarhaṇopasaṃpādanapratiprasrambhannonmajjanañ ca /
-
-### Section 42
-
-/ kalahakārakatam jayeyuḥ karmaṇā /
-
-### Section 43
-
-/ nigarhaṇam abhīkṣṇasaṃghāvaśeṣāpattikasyāpratikṛtya /
-
-### Section 44
-
-/ kuladūṣakasya pravāsanam /
-
-### Section 45
-
-/ adānākaraṇayoś ca tadarthaṃ saṃnipātāvakāśayoḥ /
-
-### Section 46
-
-/ udbhāvane ca tadadṛṣṭeḥ /
-
-### Section 47
-
-/ pratisaṃharaṇamavam paṇḍitāgārikasya /
-
-### Section 48
-
-/ tatkṣama[55b4]ṇakam atra karmaṇaḥ sthāne 'vasāraṇaṃ prati pratītāyām[ā]pattāvapratikṛtāyām apratikāryāyāṃ saṃvareṇādṛṣṭim udbhāvayantam anicchantaṃ pratikṛtim anuṣṭhātum anutsṛjantaṃ ca pāpikāṃ dṛṣṭim utkṣipeyuḥ /
-
-### Section 49
-
-/ ihaivainām āpattiṃ pratikurvīthā ayam eva tv āsaṃghaḥ prasrambhayiṣyati ity evaṃ brūyyuḥ /
-
-### Section 50
-
-/ nāpattiṃ praticchādayet /
-
-### Section 51
-
-/ nāmnā 'ntataḥ [55b5] pravedyatvam /
-
-### Section 52
-
-/ yathākathaṃcit duṣkṛtasya /
-
-### Section 53
-
-/ prakṛtisthe /
-
-### Section 54
-
-/ ananyadṛṣṭau sopasaṃpadi /
-
-### Section 55
-
-/ tulyavyaṃjane /
-
-### Section 56
-
-/ ataivaitat sottaram /
-
-### Section 57
-
-/ kṛtatvam asyaidaṃdharmake /
-
-### Section 58
-
-/ sīmāntarasthe ca /
-
-### Section 59
-
-/ saṃghe sarvatrājñāpanajānām /
-
-### Section 60
-
-/ sannihite tatrāsrame pratideśanīyasya garhyam āyuṣmantaḥ sthānam āpanno sātmyaṃ pratideśanīyanta dharmaṃ pratide[śa]yāmi iti /
-
-### Section 61
-
-/ naitan mantravat /
-
-### Section 62
-
-/ [55b6] saṃvarakṛter ato vyutthānaṃ mānasītaḥ /
-
-### Section 63
-
-/ anya tasmai tado deśanāt /
-
-### Section 64
-
-/ ekatra /
-
-### Section 65
-
-/ ananyadṛṣṭo tatra /
-
-### Section 66
-
-/ asamāvanye nikāyataḥ /
-
-### Section 67
-
-/ abhāve āpattitaḥ /
-
-### Section 68
-
-/ niḥsargavīcanapūrvakānaiḥkātaḥ /
-
-### Section 69
-
-/ saṃghe sthūlāt sarvatra /
-
-### Section 70
-
-/ paṃcakādau saśeṣāgatād guruṇaḥ /
-
-### Section 71
-
-/ aśeṣāgatād anavacchinne bhūyasi /
-
-### Section 72
-
-/ liṅghorasmāc catuṣkādau /
-
-### Section 73
-
-/ kṛta[56a1] / /vadante 'trodyuktasyāsaṃpannaprayatve karma /
-
-### Section 74
-
-/ duṣkāravattvamūḍhakṛtasya pratyāpattau saṃjñāyamānasya tena /
-
-### Section 75
-
-/ nāmagotropasaṃhitam āpattitvāt kīrttanam /
-
-### Section 76
-
-/ iyatkālapraticchannatayā vā saṃghāvaśeṣāyām /
-
-### Section 77
-
-/ āvarhaṇam ato vyutthānakṛta /
-
-### Section 78
-
-/ caritamānāsyasya /
-
-### Section 79
-
-/ ṣaḍ aham ādāya saṃghāt /
-
-### Section 80
-
-/ arddhamāsaṃ bhikṣuṇyāḥ /
-
-### Section 81
-
-/ gurudharmā[56a2]tikrame 'py asya caritatvam /
-
-### Section 82
-
-/ asati praticchādadoṣe tad rūḍhiḥ /
-
-### Section 83
-
-/ parivāena tadapahatiḥ /
-
-### Section 84
-
-/ tāvantaṃ kālam ād[ā]ya saṃghāt /
-
-### Section 85
-
-/ kriyamāntāyām anayos tatsaṃghāvaśeṣāpadane dhvaṃsaḥ kṛtādānayoḥ /
-
-### Section 86
-
-/ tasmān mūlopakramatvaṃ dānam /
-
-### Section 87
-
-/ nirvāhya tatprastutam /
-
-### Section 88
-
-/ tasmād arūḍhasyāsya pṛthak tadānīm utthāpyatā prathamaṃ ca /
-
-### Section 89
-
-/ pratikāryaṃ tadāntaram /
-
-### Section 90
-
-/ tasmāt tādarthasyā[56a3]pi saṃśrayatvam /
-
-### Section 91
-
-/ avarodhyatā cātiriktasya tatpraticchādakālasya /
-
-### Section 92
-
-/ karmaṇā nyoddānam /
-
-### Section 93
-
-/ āvarhaṇāñ ca /
-
-### Section 94
-
-/ tarjanaṃ cātra jñaptiprathamavācanāntarāle /
-
-### Section 95
-
-/ nipatitasya tṛṇaprastārakeṇa /
-
-### Section 96
-
-/ samudrejanañ ca /
-
-### Section 97
-
-/ kṛtatotkīrttanāntaram /
+/ kṛtatotkīrttanāntaram / // 10.97 //
 
 // [iti] pratikriyāvastu // 1 //
 
-#### **(Vin_10,2) kṣudrādigatam /
+### 98\. \*\*(10,2) kṣudrādigatam /
 
-/ niṣkāśanaṃ duḥśīlasya /
+/ niṣkāśanaṃ duḥśīlasya / // 10.98 //
 
-### Section 99
+/ saṃghasyātra pragamaḥ / // 10.99 //
 
-/ saṃghasyātra pragamaḥ /
+/ nāsāvenadavyupekṣeta / // 10.100 //
 
-### Section 100
+/ avasāryatvaṃ nāśitasya / // 10.101 //
 
-/ nāsāvenadavyupekṣeta /
+/ nāsāṃ manye praṇidhātṝṇām avasāraṇasya praṇihitau rūḍhiḥ / // 10.102 //
 
-### Section 101
+/ avastavyatā dūṣitasthāne pravāsitasya / // 10.103 //
 
-/ [56a4] avasāryatvaṃ nāśitasya /
+/ sarvatrotkṣiptake saṃbāsyatvāsaṃbhogyatve / // 10.104 //
 
-### Section 102
+/ saṃjñayātra vyavasthānam / // 10.105 //
 
-/ nāsāṃ manye praṇidhātṝṇām avasāraṇasya praṇihitau rūḍhiḥ /
+/ adharmapakṣasyaitibhinnatāyām itareṇa / // 10.106 //
 
-### Section 103
+/ nānyasya / // 10.107 //
 
-/ avastavyatā dūṣitasthāne pravāsitasya /
+/ nānyatraita praṇihite / // 10.108 //
 
-### Section 104
+/ apāśrayeṇāsya vastavyatā sapremakasya / // 10.109 //
 
-/ sarvatrotkṣiptake saṃbāsyatvāsaṃbhogyatve /
+/ vikṛteḥ kriyamāṇapraṇidhinā dhvastena ca niṣkāsya mānena bhajane bhāṇḍasya choraṇam / // 10.110 //
 
-### Section 105
+/ valāniṣkāśaḥ / // 10.111 //
 
-/ saṃjñayātra vyavasthānam /
+/ avalambanasya chodanam / // 10.112 //
 
-### Section 106
+/ apatanadharmaṇā tatrotpāṭanam / // 10.113 //
 
-/ adharmapakṣasyaitibhinnatāyām itareṇa /
+/ saṃghena tasya pratisaṃskaraṇam / // 10.114 //
 
-### Section 107
+/ saṃpradāsya / // 10.115 //
 
-/ nānyasya /
+/ asaṃpattau vaihārāt / // 10.116 //
 
-### Section 108
+/ na kalahakārakaṃ niṣkāsyamānan vārayet / // 10.117 //
 
-/ nānyatraita praṇihite /
+/ anivṛttau kaler upaśāntyai prayatnād utkṣepaḥ / // 10.118 //
 
-### Section 109
+/ viniścayagate vyupaśamanena / // 10.119 //
 
-/ apāśrayeṇāsya vastavyatā sapremakasya /
+/ niḥśrite niḥśrayaḥ prayatet / // 10.120 //
 
-### Section 110
+/ nimittasyāpi kalerupasaṃhāriṇotkṣepyatā / // 10.121 //
 
-/ vikṛteḥ kriyamāṇapraṇidhinā dhvaste[56a5]na ca niṣkāsya mānena bhajane bhāṇḍasya choraṇam /
+/ saṃsṛṣṭavihāriṇam api bhikṣuṇībhir utkṣipeyuḥ / // 10.122 //
 
-### Section 111
+/ avandanārhasaṃvṛtim atrotkṣiptasya bhikṣuṇyāṣ kuryuḥ / // 10.123 //
 
-/ valāniṣkāśaḥ /
+/ udbhavo 'nyasya praṇidhiḥ nimitte tadarthābhisandhināny aprakṛtau / // 10.124 //
 
-### Section 112
+/ arūḍhir anyathātvaṃ paratra / // 10.125 //
 
-/ avalambanasya chodanam /
+/ anutthānam utkṣepe / // 10.126 //
 
-### Section 113
+/ sthūlaṃ jñātamahāpuṇyasūtravinayamātṛkādharabahuśrutapakṣam anivārāṇāṃ nirdoṣanāgārikabhikṣvādipañcakāvaspaṇḍane 'pi pratisaṃharaṇam / // 10.127 //
 
-/ apatanadharmaṇā tatrotpāṭanam /
+/ nākrośyenāvaspaṇḍanam / // 10.128 //
 
-### Section 114
+/ anāśaṃkyaṃ svasādhāraṇyam / // 10.129 //
 
-/ saṃghena tasya pratisaṃskaraṇam /
+/ anupasaṃpatkasyaiṣāṃ pravrajite kartavyatā / // 10.130 //
 
-### Section 115
+/ na gṛhiṇi / // 10.131 //
 
-/ saṃpradāsya /
+/ pātrasasvākhyātāraṃ prati bhikṣor abhūtena pārājaikena / // 10.132 //
 
-### Section 116
+/ krośakaṃ paribhāṣakaṃ ca nikubjayeran / // 10.133 //
 
-/ asaṃpattau vaihārāt /
+/ vyavasthākaraṇataḥ / // 10.134 //
 
-### Section 117
+/ prajñaptyā / // 10.135 //
 
-/ na kalahakārakaṃ niṣkāsyamānan vārayet /
+/ na nikubjitayā tasya gṛhān gacchet / // 10.136 //
 
-### Section 118
+/ nāsanaṃ paribhuñjīta / // 10.137 //
 
-/ anivṛttau kaler upaśāntyai prayatnād utkṣepaḥ /
+/ na prajñaptān deyadharmaṃ / // 10.138 //
 
-### Section 119
+/ na piṇḍapātaṃ pratigṛhṇītāt / // 10.139 //
 
-/ viniścayagate vyupaśamanena /
+/ na dharmaṃ deśayet / // 10.140 //
 
-### Section 120
+/ yat karma karaṇaṃ tadgatānāṃ nikubjitatvam / // 10.141 //
 
-/ niḥśrite niḥśrayaḥ praya[56a6]tet /
+/ anuttānam asyāsvapakṣakulaṃ pratyotkṣiptakāt / // 10.142 //
 
-### Section 121
+/ tetanamasya kenacit / // 10.143 //
 
-/ nimittasyāpi kalerupasaṃhāriṇotkṣepyatā /
+/ kṣamitataty unmajjanaṃ jñapanena / // 10.144 //
 
-### Section 122
+/ bhavaty utthānam anutpannapraticchādacittasyāntimātaḥ / // 10.145 //
 
-/ saṃsṛṣṭavihāriṇam api bhikṣuṇībhir utkṣipeyuḥ /
+/ śikṣācaraṇena / // 10.146 //
 
-### Section 123
+/ tallabhāyāḥ saṃghataḥ / // 10.147 //
 
-/ avandanārhasaṃvṛtim atrotkṣiptasya bhikṣuṇyāṣ kuryuḥ /
+/ karmaṇā dānam / // 10.148 //
 
-### Section 124
+/ yāvaj jīva[m] / // 10.149 //
 
-/ udbhavo 'nyasya praṇidhiḥ nimitte tadarthābhisandhināny aprakṛtau /
+/ śuddhir ekasya purato deśanena saṃghāvaśeṣato hrīmataḥ / // 10.150 //
 
-### Section 125
+/ sūtradharasya vinayasya mātṛkāyāḥ / // 10.151 //
 
-/ arūḍhir anyathātvaṃ paratra /
+/ jñātasya ca / // 10.152 //
 
-### Section 126
+/ aśayatāpattivyutthānena daṇḍakarmataḥ / // 10.153 //
 
-/ anutthānam utkṣepe /
+/ nikāyato nāmātrāpatter nāma / // 10.154 //
 
-### Section 127
+### Chapter 155
 
-/ sthūlaṃ jñātamahāpuṇyasūtravinayamātṛkādharabahuśrutapakṣam anivārāṇāṃ [56b1] nirdoṣanāgārikabhikṣvādipañcakāvaspaṇḍane 'pi pratisaṃharaṇam /
-
-### Section 128
-
-/ nākrośyenāvaspaṇḍanam /
-
-### Section 129
-
-/ anāśaṃkyaṃ svasādhāraṇyam /
-
-### Section 130
-
-/ anupasaṃpatkasyaiṣāṃ pravrajite kartavyatā /
-
-### Section 131
-
-/ na gṛhiṇi /
-
-### Section 132
-
-/ pātrasasvākhyātāraṃ prati bhikṣor abhūtena pārājaikena /
-
-### Section 133
-
-/ krośakaṃ paribhāṣakaṃ ca nikubjayeran /
-
-### Section 134
-
-/ vyavasthākaraṇataḥ /
-
-### Section 135
-
-/ prajñaptyā /
-
-### Section 136
-
-/ na nikubjitayā tasya [56b2] gṛhān gacchet /
-
-### Section 137
-
-/ nāsanaṃ paribhuñjīta /
-
-### Section 138
-
-/ na prajñaptān deyadharmaṃ /
-
-### Section 139
-
-/ na piṇḍapātaṃ pratigṛhṇītāt /
-
-### Section 140
-
-/ na dharmaṃ deśayet /
-
-### Section 141
-
-/ yat karma karaṇaṃ tadgatānāṃ nikubjitatvam /
-
-### Section 142
-
-/ anuttānam asyāsvapakṣakulaṃ pratyotkṣiptakāt /
-
-### Section 143
-
-/ tetanamasya kenacit /
-
-### Section 144
-
-/ kṣamitataty unmajjanaṃ jñapanena /
-
-### Section 145
-
-/ bhavaty utthānam anutpannapraticchādacittasyāntimātaḥ /
-
-### Section 146
-
-/ śikṣācaraṇena /
-
-### Section 147
-
-/ [56b3] tallabhāyāḥ saṃghataḥ /
-
-### Section 148
-
-/ karmaṇā dānam /
-
-### Section 149
-
-/ yāvaj jīva[m] /
-
-### Section 150
-
-/ śuddhir ekasya purato deśanena saṃghāvaśeṣato hrīmataḥ /
-
-### Section 151
-
-/ sūtradharasya vinayasya mātṛkāyāḥ /
-
-### Section 152
-
-/ jñātasya ca /
-
-### Section 153
-
-/ aśayatāpattivyutthānena daṇḍakarmataḥ /
-
-### Section 154
-
-/ nikāyato nāmātrāpatter nāma /
-
-### Section 155
-
-/ samutthānaṃ gotram /
+/ samutthānaṃ gotram / // 10.155 //
 
 // samāptaṃ pratikriyāvastu // 10 //
 
-### Section 11
+### Vastu 11
 
-#### *Vin_11, kālākālasampātavastu /
+### 1\. \*11, kālākālasampātavastu /
 
-#### **(Vin_11,1) kālākālasampātavstu /
+### \*\*(11,1) kālākālasampātavstu /
 
-/ apratītatve saṃghāvaśeṣāntardhāne [56b4] ntāsthitapratichādacittasyāśaktavattāyāṃ kṛtaṃ ne vā kiṃ* vā kīdṛśyaṃ ceti smartum anupasaṃpa katotkṣiptayoś cānutthānaṃ pratichādasya /
+/ apratītatve saṃghāvaśeṣāntardhāne ntāsthitapratichādacittasyāśaktavattāyāṃ kṛtaṃ ne vā kiṃ\* vā kīdṛśyaṃ ceti smartum anupasaṃpa katotkṣiptayoś cānutthānaṃ pratichādasya / // 11.1 //
 
-### Section 2
+/ bhraṣṭasyāvahārikasaṃjñatāyām āpatter asyāparājayāt\* / // 11.2 //
 
-/ bhraṣṭasyāvahārikasaṃjñatāyām āpatter asyāparājayāt* /
+/ aprajñaptatāyāṃ ca / // 11.3 //
 
-### Section 3
+/ nājñātatvena sraddhitatve vā / // 11.4 //
 
-/ aprajñaptatāyāṃ ca /
+/ anabhijñatāsaṃjñino pi / // 11.5 //
 
-### Section 4
+/ bhūmyantarasthitāyāṃ prāco pi / // 11.6 //
 
-/ nājñātatvena sraddhitatve vā /
+/ jñānavat pratichāde vimatiḥ saṃghāvaśeṣatvaṃ / // 11.7 //
 
-### Section 5
+/ āvaraṇasyāpi sābhūti yā pratichādānutthānasya / // 11.8 //
 
-/ anabhijñatāsaṃjñino pi /
+/ duṣkṛtam anādṛtyaiḥ caraṇotsarge / // 11.9 //
 
-### Section 6
+/ tanaikāyikādhyācāre cātra / // 11.10 //
 
-/ bhūmyantarasthitāyāṃ prāco pi /
+/ saṃbhave cāpratikṛtau / // 11.11 //
 
-### Section 7
+/ tadavasthatvaṃ pratyāgatāvacaraṇabhūmeḥ / // 11.12 //
 
-/ jñānavat pratichāde vimatiḥ saṃghā[56b5]vaśeṣatvaṃ /
+/ śodhite vastuni sāṣānuṣṭhānam anirjñāne pratichādakālasyāsaṃvya ānany ūnatvasya saṃśrayaṇaṃ / // 11.13 //
 
-### Section 8
+/ caritavyatāyāṃ śuddhāntikatvottarasya / // 11.14 //
 
-/ āvaraṇasyāpi sābhūti yā pratichādānutthānasya /
+/ caturo māsāṃ śuddhāntikam iti / // 11.15 //
 
-### Section 9
+/ aparimātvasyāpratichāde / // 11.16 //
 
-/ duṣkṛtam anādṛtyaiḥ caraṇotsarge /
+/ saṃcintya śukre visṛṣṭa-samutthāma-parimāṇām iti / // 11.17 //
 
-### Section 10
+/ yāvatīṣv abhiprāyas tāvat kīmitvam atrātrānuṣṭhiteḥ / // 11.18 //
 
-/ tanaikāyikādhyācāre cātra /
+/ aparimāna ity anirjñāne sya saṃśrayasaṃbahulāḥ parimānavatya iti prābhūtye / // 11.19 //
 
-### Section 11
+/ atiriktena kālānāṃ / // 11.20 //
 
-/ saṃbhave cāpratikṛtau /
+/ prabhṛtimatvena nāmnāṃ / // 11.21 //
 
-### Section 12
+/ gurutvatīvrāśayakṛtatvā //bhyām āditvena / // 11.22 //
 
-/ tadavasthatvaṃ pratyāgatāvacaraṇabhūmeḥ /
+/ carato paraprāksampannapraticikīrṣotpattau pṛ[tha]g\* dānam ekaṃ caraṇaṃ / // 11.23 //
 
-### Section 13
+### Chapter 24
 
-/ śodhite vastuni sāṣānuṣṭhānam anirjñāne pratichādakālasyāsaṃvya ānany ūnatvasya saṃśrayaṇaṃ /
-
-### Section 14
-
-/ caritavyatāyāṃ śuddhāntikatvottarasya /
-
-### Section 15
-
-/ catu[56b6]ro māsāṃ śuddhāntikam iti /
-
-### Section 16
-
-/ aparimātvasyāpratichāde /
-
-### Section 17
-
-/ saṃcintya śukre visṛṣṭa-samutthāma-parimāṇām iti /
-
-### Section 18
-
-/ yāvatīṣv abhiprāyas tāvat kīmitvam atrātrānuṣṭhiteḥ /
-
-### Section 19
-
-/ aparimāna ity anirjñāne sya saṃśrayasaṃbahulāḥ parimānavatya iti prābhūtye /
-
-### Section 20
-
-/ atiriktena kālānāṃ /
-
-### Section 21
-
-/ prabhṛtimatvena nāmnāṃ /
-
-### Section 22
-
-/ gurutvatīvrāśayakṛtatvā[57a1] //bhyām āditvena /
-
-### Section 23
-
-/ carato paraprāksampannapraticikīrṣotpattau pṛ[tha]g* dānam ekaṃ caraṇaṃ /
-
-### Section 24
-
-/ nāsya pratichannatāyāṃ mānāsye saṃbhavaḥ /
+/ nāsya pratichannatāyāṃ mānāsye saṃbhavaḥ / // 11.24 //
 
 // [iti] kālākālasaṃpātavastu // 1 //
 
-#### **(Vin_11,2) pṛcchāgatam /
+### 25\. \*\*(11,2) pṛcchāgatam /
 
-/ nānantye nse horātrasya pratichādotthānam* /
+/ nānantye nse horātrasya pratichādotthānam\* / // 11.25 //
 
-### Section 26
+/ nābhāve ṅgasyodbhāvanāyātmacittānā[ṃ] pratichādaḥ / // 11.26 //
 
-/ nābhāve ṅgasyodbhāvanāyātmacittānā[ṃ] pratichādaḥ /
+/ abhāvamamatyapakrāntivaśasya / // 11.27 //
 
-### Section 27
+/ tadarthavaśatayāpi kṛtau / // 11.28 //
 
-/ abhāvamamatyapakrāntivaśasya /
+/ vinārthena duṣkṛtam / // 11.29 //
 
-### Section 28
+/ prātkānhyāt / // 11.30 //
 
-/ tadarthavaśatayāpi kṛtau /
+### Chapter 31
 
-### Section 29
-
-/ vinārthe[57a2]na duṣkṛtam /
-
-### Section 30
-
-/ prātkānhyāt /
-
-### Section 31
-
-/ anutsṛṣṭatvaṃ pratichādacittasya tatcittatānadorṣamāpatteḥ parājitasyāprakṛtau /
+/ anutsṛṣṭatvaṃ pratichādacittasya tatcittatānadorṣamāpatteḥ parājitasyāprakṛtau / // 11.31 //
 
 // kālākālasaṃpātavastu pṛcchā // 11 //
 
-### Section 12
+### Vastu 12
 
-#### *Vin_12, bhūmyantarasthacaraṇavastu /
+### 1\. \*12, bhūmyantarasthacaraṇavastu /
 
-#### **(Vin_12,1) bhūmyantarasthacaraṇavastu /
+### \*\*(12,1) bhūmyantarasthacaraṇavastu /
 
-/ pārivāsikamānāsyacāribhyām abhivādanavandana-pratyutthānāṃjalisāmīcīkarmaṇāṃ prakṛtisthād bhikṣor asvīkaraṇaṃ /
+/ pārivāsikamānāsyacāribhyām abhivādanavandana-pratyutthānāṃjalisāmīcīkarmaṇāṃ prakṛtisthād bhikṣor asvīkaraṇaṃ / // 12.1 //
 
-### Section 2
+/ yasyābhyāmakaraṇam itarair api tatra tadgatasya / // 12.2 //
 
-/ yasyābhyāmakaraṇam itarair api tatra tadgatasya /
+/ yad aparihāṇikāto nyathānena sārddham acaṃkramaṇam / // 12.3 //
 
-### Section 3
+/ nīcatarāsanakatvād aniṣādaḥ / // 12.4 //
 
-/ yad aparihāṇikāto nyathānena sārddham acaṃkra[57a3]maṇam /
+/ paścācchramaṇātmakatātaṣkulānupasaṃkramaṇaṃ / // 12.5 //
 
-### Section 4
+/ akalpanamekachadane śayyāyāḥ / // 12.6 //
 
-/ nīcatarāsanakatvād aniṣādaḥ /
+/ pravrājanopasaṃpādananiḥśrayadānaśramaṇoddeśopasthāpanānām akaraṇaṃ / // 12.7 //
 
-### Section 5
+/ prajñaptivācanayoś cāpratīṣṭaḥ / // 12.8 //
 
-/ paścācchramaṇātmakatātaṣkulānupasaṃkramaṇaṃ /
+/ karmakārakabhikṣuṇyavavādakasaṃghavaiśvāsikasammateḥ / // 12.9 //
 
-### Section 6
+/ avyāparaṇa prāksammatenāpi / // 12.10 //
 
-/ akalpanamekachadane śayyāyāḥ /
+/ anavavadanañ ca bhikṣuṇīnām\* / // 12.11 //
 
-### Section 7
+/ anuddeśaḥ poṣadhe prātimokṣasya saty anyatroddeṣṭari / // 12.12 //
 
-/ pravrājanopasaṃpādananiḥśrayadānaśramaṇoddeśopasthāpanānām akaraṇaṃ /
+/ acodanaṃ vipattyā bhikṣoḥ / // 12.13 //
 
-### Section 8
+/ anapasāritasya saṃghāt\* / // 12.14 //
 
-/ prajñaptivācanayoś cāpratīṣṭaḥ /
+/ akaraṇaṃ savacanīyatāsakīlatvayoḥ / // 12.15 //
 
-### Section 9
+/ asthāpanam avavādapoṣadhapravāraṇājñaptivācanānāṃ / // 12.16 //
 
-/ karmakārakabhikṣuṇyavavādakasaṃghavaiśvāsikasammateḥ /
+/ asaṃprayogo nena / // 12.17 //
 
-### Section 10
+/ varjanaṃ kṛtadaṇḍanimittasya / // 12.18 //
 
-/ avyāparaṇa prāksammatenāpi /
+/ anyasya cāparādhasya / // 12.19 //
 
-### Section 11
+/ nāparādhyatā sabrahmacāriṣu / // 12.20 //
 
-/ anavava[57a4]danañ ca bhikṣuṇīnām* /
+/ vratasya niḥsāraḥ pravartito bhavatīti manasikaraṇaṃ / // 12.21 //
 
-### Section 12
+/ kālyam utthāya dvāramokṣo dīpasthālakoddharaṇavihārasekasaṃmārgasukumārigomayakārṣyānupradānāni / // 12.22 //
 
-/ anuddeśaḥ poṣadhe prātimokṣasya saty anyatroddeṣṭari /
+/ dhāvanaṃ prasrāvoccārakuṭyāḥ / // 12.23 //
 
-### Section 13
+/ poccana-mṛtakālānurūpapānīyopasthāpanam\* / // 12.24 //
 
-/ acodanaṃ vipattyā bhikṣoḥ /
+/ praṇāḍikāmukhānāṃ dhāvanam\* / // 12.25 //
 
-### Section 14
+/ āsanaṃ prajñapanam\* / // 12.26 //
 
-/ anapasāritasya saṃghāt* /
+/ kālaṃ jñātvā dhūpatatkaṭacchukayor upasthapanama / // 12.27 //
 
-### Section 15
+/ pratibalatā vecchāsturguṇāsaṃkīrtaṇaṃ / // 12.28 //
 
-/ akaraṇaṃ savacanīyatāsakīlatvayoḥ /
+/ na ced bhāṣaṇakādhyeṣaṇaṃ / // 12.29 //
 
-### Section 16
+/ upanvāhṛte gaṇḍīdānam\* / // 12.30 //
 
-/ asthāpanam avavādapoṣadhapravāraṇājñaptivācanānāṃ /
+/ dharmaś ced bhikṣūṇāṃ vījanam\* / // 12.31 //
 
-### Section 17
+/ antyatvam asya sarvopasaṃpannānām / // 12.32 //
 
-/ asaṃprayogo nena /
+/ kṛte bhaktakṛtye śayanāsanasya channe gopanam\* / // 12.33 //
 
-### Section 18
+/ pātrādhiṣṭhānachoraṇaṃ\* / // 12.34 //
 
-/ varjanaṃ kṛtadaṇḍanimittasya /
+/ kālaṃ jñātvā stūpānāṃ saṃmārjanam\* / // 12.35 //
 
-### Section 19
+/ sukumārigomayakārṣyanupradānaṃ / // 12.36 //
 
-/ anyasya cāparādhasya /
+/ sāmagrīvelāyāṃ prajñapanādyāguṇagatāt\* / // 12.37 //
 
-### Section 20
+/ pratibalatā ced divasārocanam\* / // 12.38 //
 
-/ nāparādhyatā sabrahmacāriṣu /
+/ na ced anyasya bhikṣor adhyeṣaṇaṃ / // 12.39 //
 
-### Section 21
+/ pādaśocanaṃ bhikṣūṇāṃ caikālikaṃ kālānurūpeṇāmbunā / // 12.40 //
 
-/ [57a5] vratasya niḥsāraḥ pravartito bhavatīti manasikaraṇaṃ /
+/ mrakṣaṇañ cānicchāyāṃ snehopasaṃhāraḥ / // 12.41 //
 
-### Section 22
+/ vihāre 'sya pratyante rhatvaṃ / // 12.42 //
 
-/ kālyam utthāya dvāramokṣo dīpasthālakoddharaṇavihārasekasaṃmārgasukumārigomayakārṣyānupradānāni /
+/ arhatvaṃ sarvatra lābhe / // 12.43 //
 
-### Section 23
+/ pratijāgriyāt kuśalapakṣe / // 12.44 //
 
-/ dhāvanaṃ prasrāvoccārakuṭyāḥ /
+### Chapter 45
 
-### Section 24
+/ tadvad atra tatprabhāvaiṣīyaśikṣādattakau / // 12.45 //
 
-/ poccana-mṛtakālānurūpapānīyopasthāpanam* /
+[R om.] / naivoddeśaḥ / / avasāraṇena / / pūrvasya prakṛtigateḥ / / arhatvenottarasya / / prāg\* dvāramokṣyād vihārādau ca paryuṣitavac caritapattau / / tathātaritapattau / / tathātarjitanigarhitaprathāsitapratisaṃkṛtotkṣiptāḥ / / naivoddeśaḥ / / varjanam evotkṣiptasyetaraiḥ / / anartatvañ ca tadātvanimittalābhe / / bhinnavat\* / / tadvadbhinneṣv adharmapakṣyaḥ / / arūḍair aprakṛtistheṣu paripāsamānāpy aśikṣācaraṇānāṃ / [end of R om.]
 
-### Section 25
+/ asaṃghe ca / // 12.46 //
 
-/ praṇāḍikāmukhānāṃ dhāvanam* /
+/ paricchinneṣu ca tadāśramapadopagebhyaḥ / // 12.47 //
 
-### Section 26
+/ na bahutāṃ pariharet\* / // 12.48 //
 
-/ āsanaṃ prajñapanam* /
+/ sa sthaviraprātimokṣatāyai prayateta / // 12.49 //
 
-### Section 27
+/ na yatryānye triḥprabhṛtayaḥ sarvathā tadākhyacaraṇās tatra taccaret\* / // 12.50 //
 
-/ kālaṃ jñātvā dhūpatatkaṭacchukayor upasthapanama /
+/ nānyatra prathamāvaraṇeṇānudgamayenāṃ / // 12.51 //
 
-### Section 28
+/ varttsyat vṛttam ārocayetāṃ / // 12.52 //
 
-/ [57a6] pratibalatā vecchāsturguṇāsaṃkīrtaṇaṃ /
+/ saṃnipāte saṃghasya / // 12.53 //
 
-### Section 29
+/ pratyahaṃ na cec ciraṃ caritavyatvaṃ / // 12.54 //
 
-/ na ced bhāṣaṇakādhyeṣaṇaṃ /
+/ atra tricaturaiḥ / // 12.55 //
 
-### Section 30
+/ naivānenārthenāvaspaṇḍayet\* / // 12.56 //
 
-/ upanvāhṛte gaṇḍīdānam* /
+/ kalahakārakāgamanañ ca śrutvā bhayañ cedataḥ pratini[ḥ]sṛjetāṃ saṃghasannidhau pudgale vā / // 12.57 //
 
-### Section 31
+### Chapter 58
 
-/ dharmaś ced bhikṣūṇāṃ vījanam* /
-
-### Section 32
-
-/ antyatvam asya sarvopasaṃpannānām /
-
-### Section 33
-
-/ kṛte bhaktakṛtye śayanāsanasya channe gopanam* /
-
-### Section 34
-
-/ pātrādhiṣṭhānachoraṇaṃ* /
-
-### Section 35
-
-/ kālaṃ jñātvā stūpānāṃ saṃmārjanam* /
-
-### Section 36
-
-/ sukumārigomayakārṣyanupradānaṃ /
-
-### Section 37
-
-/ sāmagrīvelāyāṃ pra[57b1]jñapanādyāguṇagatāt* /
-
-### Section 38
-
-/ pratibalatā ced divasārocanam* /
-
-### Section 39
-
-/ na ced anyasya bhikṣor adhyeṣaṇaṃ /
-
-### Section 40
-
-/ pādaśocanaṃ bhikṣūṇāṃ caikālikaṃ kālānurūpeṇāmbunā /
-
-### Section 41
-
-/ mrakṣaṇañ cānicchāyāṃ snehopasaṃhāraḥ /
-
-### Section 42
-
-/ vihāre 'sya pratyante rhatvaṃ /
-
-### Section 43
-
-/ arhatvaṃ sarvatra lābhe /
-
-### Section 44
-
-/ pratijāgriyāt kuśalapakṣe /
-
-### Section 45
-
-/ tadvad atra tatprabhāvaiṣīyaśikṣādattakau /
-
-[R om.] / naivoddeśaḥ /  
-/ avasāraṇena /  
-/ pūrvasya pra[57b2]kṛtigateḥ /  
-/ arhatvenottarasya /  
-/ prāg* dvāramokṣyād vihārādau ca paryuṣitavac caritapattau /  
-/ tathātaritapattau /  
-/ tathātarjitanigarhitaprathāsitapratisaṃkṛtotkṣiptāḥ /  
-/ naivoddeśaḥ /  
-/ varjanam evotkṣiptasyetaraiḥ /  
-/ anartatvañ ca tadātvanimittalābhe /  
-/ bhinnavat* /  
-/ tadvadbhinneṣv adharmapakṣyaḥ /  
-/ arūḍair aprakṛtistheṣu paripāsamānāpy aśikṣācaraṇānāṃ / [end of R om.]
-
-### Section 46
-
-/ asaṃghe ca /
-
-### Section 47
-
-/ [57b3] paricchinneṣu ca tadāśramapadopagebhyaḥ /
-
-### Section 48
-
-/ na bahutāṃ pariharet* /
-
-### Section 49
-
-/ sa sthaviraprātimokṣatāyai prayateta /
-
-### Section 50
-
-/ na yatryānye triḥprabhṛtayaḥ sarvathā tadākhyacaraṇās tatra taccaret* /
-
-### Section 51
-
-/ nānyatra prathamāvaraṇeṇānudgamayenāṃ /
-
-### Section 52
-
-/ varttsyat vṛttam ārocayetāṃ /
-
-### Section 53
-
-/ saṃnipāte saṃghasya /
-
-### Section 54
-
-/ pratyahaṃ na cec ciraṃ caritavyatvaṃ /
-
-### Section 55
-
-/ atra tricaturaiḥ /
-
-### Section 56
-
-/ naivānenārthenāvaspaṇḍayet* /
-
-### Section 57
-
-/ [57b4] kalahakārakāgamanañ ca śrutvā bhayañ cedataḥ pratini[ḥ]sṛjetāṃ saṃghasannidhau pudgale vā /
-
-### Section 58
-
-/ apagatau bhīter ādānaṃ tatraivaṃ /
+/ apagatau bhīter ādānaṃ tatraivaṃ / // 12.58 //
 
 / bhūmyantarasthacaraṇavastu // 1 //
 
-#### **(Vin_12,2) pṛcchāgatam /
+### 59\. \*\*(12,2) pṛcchāgatam /
 
-/ chedas tadahorātrasya prakṛtisthena sārdham ekachadane parivāsikamānāsyacāriṇoḥ śayyāyāṃ bahi[ḥ]sīmni ca /
+/ chedas tadahorātrasya prakṛtisthena sārdham ekachadane parivāsikamānāsyacāriṇoḥ śayyāyāṃ bahi[ḥ]sīmni ca / // 12.59 //
 
-### Section 60
+/ anārocane ca / // 12.60 //
 
-/ anārocane ca /
+/ nāsannidhau tatsīmni śrāvyāṇām asyotthānaṃ nirdoṣaṃ tadaharāgatau sīmāntare gamanam\* / // 12.61 //
 
-### Section 61
+/ na parivāsikena sārdham ekachadane pārivāsikaḥ śayīt\* / // 12.62 //
 
-/ nāsannidhau tatsīmni śrāvyāṇām asyotthānaṃ nirdoṣaṃ tadaharā[57b5]gatau sīmāntare gamanam* /
+### Chapter 63
 
-### Section 62
-
-/ na parivāsikena sārdham ekachadane pārivāsikaḥ śayīt* /
-
-### Section 63
-
-/ na tīrthyupanivāsasthasya tena sārdham atra doṣaḥ //
+/ na tīrthyupanivāsasthasya tena sārdham atra doṣaḥ // 12.63 //
 
 // bhūmyantarasthacaraṇavastupṛcchā // 12
 
-### Section 13
+### Vastu 13
 
-#### *Vin_13. parikarmavastu
+### 1\. \*13. parikarmavastu
 
-// nāprāsiddhikasya mūlatvaṃ /
+// nāprāsiddhikasya mūlatvaṃ / // 13.1 //
 
-### Section 2
+/ arūḍhir avasitapravāraṇoktau pravāraṇāsthāpanasya / // 13.2 //
 
-/ arūḍhir avasitapravāraṇoktau pravāraṇāsthāpanasya /
+/ tathā glānakartṛkatāyāṃ / // 13.3 //
 
-### Section 3
+/ dūtenāpi / // 13.4 //
 
-/ tathā glānakartṛkatāyāṃ /
+/ glānagatāyāñ ca / // 13.5 //
 
-### Section 4
+/ naitat pratīccheyuḥ / // 13.6 //
 
-/ dūtenāpi /
+/ āgamaya tvam āyuṣmaṃ glānas tvam aprayojyama ity āyusmaṃ bhūteti glāno sāv ananuyojyā iti prativadeyuḥ / // 13.7 //
 
-### Section 5
+/ anavagatasvarūpatāyāṃ kṛtasya kartur vā codanasya / // 13.8 //
 
-/ glānagatāyāñ ca /
+/ śiṣṭe pi nākāle pravarteta / // 13.9 //
 
-### Section 6
+/ nānupasthāsya smṛtisaṃprajanye / // 13.10 //
 
-/ [57b6] naitat pratīccheyuḥ /
+/ nānekānte / // 13.11 //
 
-### Section 7
+/ nākāritāvakāśe / // 13.12 //
 
-/ āgamaya tvam āyuṣmaṃ glānas tvam aprayojyama ity āyusmaṃ bhūteti glāno sāv ananuyojyā iti prativadeyuḥ /
+/ tatvaṃ pravāraṇasya / // 13.13 //
 
-### Section 8
+/ asmṛtau smāraṇaṃ / // 13.14 //
 
-/ anavagatasvarūpatāyāṃ kṛtasya kartur vā codanasya /
+// akaraṇebhyaḥ vacanīyatām asya kuryāt\* / // 13.15 //
 
-### Section 9
+/ savacanīyaṃ tv āyuṣman karomi na tvaṃ yo smādāvāsādanavalokya prakramitavyam asti me āyuṣmati praṇihitaṃ vacanāyeti / // 13.16 //
 
-/ śiṣṭe pi nākāle pravarteta /
+/ āgacchaty eva damanāthamana codyatāṃ / // 13.17 //
 
-### Section 10
+/ ālapanāder asy anuvinivartanam\* / // 13.18 //
 
-/ nānupasthāsya smṛtisaṃprajanye /
+/ tathāpi poṣadhasthāpanaṃ / // 13.19 //
 
-### Section 11
+/ tato pi pravāraṇāyāḥ / // 13.20 //
 
-/ nānekānte /
+/ karaṇam asyatra sthāpakaiḥ sthāpitasya tena sārdham upasāraṇaṃ / // 13.21 //
 
-### Section 12
+/ kṛtatve vakāśasyāmṛdutvaṃ cet sakīlakaraṇaṃ / // 13.22 //
 
-/ nākāritāvakāśe /
+/ vakṣyāmy atrāmutra vā vase mutra vā vāstuni yatra ceṣṭam ity āropya cāmattiṃ\* darśayitvāparādham utsṛjanena / // 13.23 //
 
-### Section 13
+/ śīladṛṣṭyā cārājīva vipatyā sarvasyāsya codanādeḥ kriyāyāṃ ruḍhiḥ samūlakaṃ / // 13.24 //
 
-/ tatvaṃ pravāraṇasya /
+/ na durdūlena kuryāt\* / // 13.25 //
 
-### Section 14
+/ akaraṇam atra vastunaḥ satyatvaṃ / // 13.26 //
 
-/ asmṛtau smāraṇaṃ [58a1] /
+/ kriyānimittānāṃ parasaṃlāpasya sānuśrāvaṇasyeti trividhaṃ śrutaṃ / // 13.27 //
 
-### Section 15
+/ amūlatvam asraddhitasya / // 13.28 //
 
-// akaraṇebhyaḥ vacanīyatām asya kuryāt* /
+/ kāmo nekatve jñātuś codanādau / // 13.29 //
 
-### Section 16
+/ nāpravāraṇe tatsthāvanam\* / // 13.30 //
 
-/ savacanīyaṃ tv āyuṣman karomi na tvaṃ yo smādāvāsādanavalokya prakramitavyam asti me āyuṣmati praṇihitaṃ vacanāyeti /
+/ nāpoṣadhe tasya na kṛtau kṛtatve vā strītve sthāpakasyai[ka]tarasya puṃstve sthāpitatvaṃ sthāpitatā / // 13.31 //
 
-### Section 17
+/ na naṣṭaprakṛtinā / // 13.32 //
 
-/ āgacchaty eva damanāthamana codyatāṃ /
+/ nāśīlaikyena / // 13.33 //
 
-### Section 18
+### Chapter 34
 
-/ ālapanāder asy anuvinivartanam* /
-
-### Section 19
-
-/ tathāpi poṣadhasthāpanaṃ /
-
-### Section 20
-
-/ tato pi pravāraṇāyāḥ /
-
-### Section 21
-
-/ karaṇam asyatra sthāpakaiḥ sthāpitasya tena [58a2] sārdham upasāraṇaṃ /
-
-### Section 22
-
-/ kṛtatve vakāśasyāmṛdutvaṃ cet sakīlakaraṇaṃ /
-
-### Section 23
-
-/ vakṣyāmy atrāmutra vā vase mutra vā vāstuni yatra ceṣṭam ity āropya cāmattiṃ* darśayitvāparādham utsṛjanena /
-
-### Section 24
-
-/ śīladṛṣṭyā cārājīva vipatyā sarvasyāsya codanādeḥ kriyāyāṃ ruḍhiḥ samūlakaṃ /
-
-### Section 25
-
-/ na durdūlena kuryāt* /
-
-### Section 26
-
-/ akaraṇam atra vastunaḥ satyatvaṃ /
-
-### Section 27
-
-/ kriyānimittānāṃ parasaṃlāpa[58a3]sya sānuśrāvaṇasyeti trividhaṃ śrutaṃ /
-
-### Section 28
-
-/ amūlatvam asraddhitasya /
-
-### Section 29
-
-/ kāmo nekatve jñātuś codanādau /
-
-### Section 30
-
-/ nāpravāraṇe tatsthāvanam* /
-
-### Section 31
-
-/ nāpoṣadhe tasya na kṛtau kṛtatve vā strītve sthāpakasyai[ka]tarasya puṃstve sthāpitatvaṃ sthāpitatā /
-
-### Section 32
-
-/ na naṣṭaprakṛtinā /
-
-### Section 33
-
-/ nāśīlaikyena /
-
-### Section 34
-
-/ nānayoḥ /
+/ nānayoḥ / // 13.34 //
 
 / pārikarmaṇavastupṛcchā // 13
 
-### Section 14
+### Vastu 14
 
-#### *Vin_14. karmabhedavastu
+### 1\. \*14. karmabhedavastu
 
-#### **(Vin_14,1) karmabhedaḥ
+### \*\*(14,1) karmabhedaḥ
 
-// na nānātvāya saṃghasya prabhāviṣṇum akā[58a4]maṃ codayed unmoṭayed vā codayatvaṃ /
+// na nānātvāya saṃghasya prabhāviṣṇum akāmaṃ codayed unmoṭayed vā codayatvaṃ / // 14.1 //
 
-### Section 2
+/ na yatra prativirodhas tena sārdham abhinamane samāsīta / // 14.2 //
 
-/ na yatra prativirodhas tena sārdham abhinamane samāsīta /
+/ dvitrāsanāntaritam anyatra / // 14.3 //
 
-### Section 3
+/ evam itaras tena / // 14.4 //
 
-/ dvitrāsanāntaritam anyatra /
+/ antaritasyānayor vihārasya deyatvaṃ grāhyatā ca / // 14.5 //
 
-### Section 4
+/ dharme vinaye caitadvatām adharme ced abhiniveśo jñātvā saṃghasāmagrīn na vidyate / // 14.6 //
 
-/ evam itaras tena /
+/ tasmān na tad anyānāṃ saṃbhūya kṛtau karmaṇo rūḍhin na paraspareṇāvyagratvam\* / // 14.7 //
 
-### Section 5
+/ kaliparāyaṇatva eṣā tadvipakṣasya cāvandyatvam idaṃ dharmabhiḥ / // 14.8 //
 
-/ antaritasyānayor vihārasya deyatvaṃ grāhyatā ca /
+/ pratyutthānāsanopanimantraṇāsaṃlapanālapanasaṃmodanavyavalokanālokanānām apy akaraṇaṃ / // 14.9 //
 
-### Section 6
+/ lūhaśayanāsanānupradānaṃ hastasaṃvyavahārakena / // 14.10 //
 
-/ dharme vinaye caitadvatām adharme ced abhiniveśo jñātvā saṃghasāmagrīn na vidyate /
+/ vacanenānyatra sasūtam ity aparam\* / // 14.11 //
 
-### Section 7
+/ pratyante vihārasya / // 14.12 //
 
-/ tasmān na tad anyānāṃ saṃbhūya kṛtau karmaṇo rūḍhin na paraspareṇāvyagratvam* /
+/ mṛddhadvā vayam iti vadatsu yūtham api śramaṇāḥ śākyaputriyā sma ity ātmānam\* pratijānīdhve / // 14.13 //
 
-### Section 8
+/ yeṣāṃ cedaṃ vṛttam iyaṃ vārtā kāruṇiko vaḥ śāstā yenaitad anujñātam etad api vo na prāpadyata iti prativadeyur anyatra / // 14.14 //
 
-/ [58a5] kaliparāyaṇatva eṣā tadvipakṣasya cāvandyatvam idaṃ dharmabhiḥ /
+/ na bhikṣuṇyāsanamokṣaṃ hāpayet\* / // 14.15 //
 
-### Section 9
+/ dadītopāsakapiṇḍapātam / // 14.16 //
 
-/ pratyutthānāsanopanimantraṇāsaṃlapanālapanasaṃmodanavyavalokanālokanānām apy akaraṇaṃ /
+/ nāpi sāritāām eṣāṃ sāmagyasya vinā sāmagrīlābhenotthāpanaṃ / // 14.17 //
 
-### Section 10
+/ na vinā poṣadhena prakṛtisthatāprāptiḥ / // 14.18 //
 
-/ lūhaśayanāsanānupradānaṃ hastasaṃvyavahārakena /
+/ datvapinaṃ kuryuḥ / // 14.19 //
 
-### Section 11
+/ karmaṇaitat\* / // 14.20 //
 
-/ vacanenānyatra sasūtam ity aparam* /
+/ pūrvaṃ ca / // 14.21 //
 
-### Section 12
+/ kalpate sāmagrīmaṅgalārthamāpadi poṣadhaḥ / // 14.22 //
 
-/ pratyante vihārasya /
+### Chapter 23
 
-### Section 13
-
-/ mṛddhadvā vayam iti vadatsu yūtham api śramaṇāḥ śākyaputriyā sma ity ātmānam* [58a6] pratijānīdhve /
-
-### Section 14
-
-/ yeṣāṃ cedaṃ vṛttam iyaṃ vārtā kāruṇiko vaḥ śāstā yenaitad anujñātam etad api vo na prāpadyata iti prativadeyur anyatra /
-
-### Section 15
-
-/ na bhikṣuṇyāsanamokṣaṃ hāpayet* /
-
-### Section 16
-
-/ dadītopāsakapiṇḍapātam /
-
-### Section 17
-
-/ nāpi sāritāām eṣāṃ sāmagyasya vinā sāmagrīlābhenotthāpanaṃ /
-
-### Section 18
-
-/ na vinā poṣadhena prakṛtisthatāprāptiḥ /
-
-### Section 19
-
-/ datvapinaṃ kuryuḥ /
-
-### Section 20
-
-/ karmaṇaitat* /
-
-### Section 21
-
-/ pūrvaṃ ca /
-
-### Section 22
-
-/ [58b1] kalpate sāmagrīmaṅgalārthamāpadi poṣadhaḥ /
-
-### Section 23
-
-/ tasyaiva cātra kālasya nimittatvaṃ /
+/ tasyaiva cātra kālasya nimittatvaṃ / // 14.23 //
 
 / karmabhedavastu //
 
-#### **(Vin_14,2) pṛcchāgataḥ /
+### 24\. \*\*(14,2) pṛcchāgataḥ /
 
-/ karmaṇaḥ kṛtāvadharmavādibhir antaḥsīmni pṛthak tadbhedo tadacittena /
+/ karmaṇaḥ kṛtāvadharmavādibhir antaḥsīmni pṛthak tadbhedo tadacittena / // 14.24 //
 
-### Section 25
+/ rūḍhir asmin\* pratisvaṃ karmaṇaḥ / // 14.25 //
 
-/ rūḍhir asmin* pratisvaṃ karmaṇaḥ /
+/ nāsvapakṣaṃ prati / // 14.26 //
 
-### Section 26
+/ dharmavādi kṛtatā saṃghasya kṛtatvaṃ / // 14.27 //
 
-/ nāsvapakṣaṃ prati /
+/ sthalasthair atra sanni ced bhikṣuṇīnām acodyatvaṃ / // 14.28 //
 
-### Section 27
+/ vyagratvam eṣāṃ dharmapakṣaiḥ / // 14.29 //
 
-/ dharmavādi kṛtatā saṃghasya kṛtatvaṃ /
+/ dhvanso nuvidhau tattvasya / // 14.30 //
 
-### Section 28
+/ nainaṃ kuryāt\* / // 14.31 //
 
-/ sthalasthair atra sanni ced bhikṣuṇīnām acodyatvaṃ /
+/ acodyatvam\* pakṣāparapakṣavyavasthitasya bhikṣuṇīsaṃghasya / // 14.32 //
 
-### Section 29
+/ nainaḥ bhinnasya / // 14.33 //
 
-/ vyagratvam eṣāṃ dharmapakṣaiḥ /
+/ samagrya yācamānānāṃ niyojyatvaṃ / // 14.34 //
 
-### Section 30
+/ dharmatrādini gāmitvaṃ vārṣikasya / // 14.35 //
 
-/ dhvanso nuvidhau ta[58b2]ttvasya /
+/ ubhayasannipāte cāvibhajyāpratipātitasya saṃghe vaibhājyasya / // 14.36 //
 
-### Section 31
+/ saṃghaparimāṇatā cet tatra teṣāṃ / // 14.37 //
 
-/ nainaṃ kuryāt* /
+/ janatā cetir eṣām / // 14.38 //
 
-### Section 32
+/ tat tatā yadīyasyotsaṃghe pratipādanaṃ dvayoś ced ubhayatra / // 14.39 //
 
-/ acodyatvam* pakṣāparapakṣavyavasthitasya bhikṣuṇīsaṃghasya /
+### Chapter 40
 
-### Section 33
-
-/ nainaḥ bhinnasya /
-
-### Section 34
-
-/ samagrya yācamānānāṃ niyojyatvaṃ /
-
-### Section 35
-
-/ dharmatrādini gāmitvaṃ vārṣikasya /
-
-### Section 36
-
-/ ubhayasannipāte cāvibhajyāpratipātitasya saṃghe vaibhājyasya /
-
-### Section 37
-
-/ saṃghaparimāṇatā cet tatra teṣāṃ /
-
-### Section 38
-
-/ janatā cetir eṣām /
-
-### Section 39
-
-/ tat tatā yadīyasyotsaṃghe pratipādanaṃ [58b3] dvayoś ced ubhayatra /
-
-### Section 40
-
-/ pudgalaso rāṃśitvaṃ na saṃghaśaḥ /
+/ pudgalaso rāṃśitvaṃ na saṃghaśaḥ / // 14.40 //
 
 / karmabhedavastugate pṛcchā māṇavike // 14
 
-### Section 15
+### Vastu 15
 
-#### *Vin_15. cakrabhedavastu /
+### 1\. \*15. cakrabhedavastu /
 
-/ jñapanato vā pṛthagbhāvasya dharmāt saṃghabhedaḥ /
+/ jñapanato vā pṛthagbhāvasya dharmāt saṃghabhedaḥ / // 15.1 //
 
-### Section 2
+/ śalākāgrahaṇato vānenārthena / // 15.2 //
 
-/ śalākāgrahaṇato vānenārthena /
+/ arūḍhir asyāsaṃghaparimāṇatve bhidyamānānām asatve cānyeṣām antaḥsīmni saṃghaparisānānām adharmadharmayoḥ tathātvena pratyavagatāv ānantaryaṃ / // 15.3 //
 
-### Section 3
+### Chapter 4
 
-/ arūḍhir asyāsaṃghaparimāṇatve bhidyamānānām asatve cānyeṣām antaḥsīmni saṃghaparisānānām adharmadharmayoḥ tathātvena pratyavagatāv ānantaryaṃ /
-
-### Section 4
-
-/ dharmasaṃjñi[58b4]no pi bhede /
+/ dharmasaṃjñino pi bhede / // 15.4 //
 
 / cakrabhedavastu / 15
 
-### Section 16
+### Vastu 16
 
-#### *Vin_16. adhikaraṇavastu
+### 1\. \*16. adhikaraṇavastu
 
-#### **(Vin_16,1) adhikaraṇam /
+### \*\*(16,1) adhikaraṇam /
 
-/ catvāri saṃkṣopakaraṇāni /
+/ catvāri saṃkṣopakaraṇāni / // 16.1 //
 
-### Section 2
+/ padārthatathātve vipratipattir varjanaṃ sāpattikā sāmagryadānaṃ karmāṇi / // 16.2 //
 
-/ padārthatathātve vipratipattir varjanaṃ sāpattikā sāmagryadānaṃ karmāṇi /
+/ prathamanimittasyaikotīkaraṇena vyupaśamanam\* / // 16.3 //
 
-### Section 3
+/ anena ca śuddhidāne ca dvitīyanimittasya / // 16.4 //
 
-/ prathamanimittasyaikotīkaraṇena vyupaśamanam* /
+/ tritīyanimittasya pratikaraṇe nivāraṇaniyuktatvādānena ca / // 16.5 //
 
-### Section 4
+/ dāpanenāntyasya / // 16.6 //
 
-/ anena ca śuddhidāne ca dvitīyanimittasya /
+/ sabhyai svayam aśaktau vivaditroḥ saṃpratipādanam\* / // 16.7 //
 
-### Section 5
+/ bhikṣubhir abhirucitaiḥ / // 16.8 //
 
-/ tritīyanimittasya pratikaraṇe nivāraṇaniyuktatvādānena ca /
+/ tayor ekataḥ sthalasthānārocanaṃ / // 16.9 //
 
-### Section 6
+/ sammatir eṣāṃ saṃghena sātatikānāṃ / // 16.10 //
 
-/ dāpanenāntyasya /
+/ anutdyojinaṣkalahe tra saṃmantavyatā / // 16.11 //
 
-### Section 7
+/ lajjinaḥ śikṣākāmasya / // 16.12 //
 
-/ sabhyai svayam aśaktau vivaditroḥ saṃpra[58b5]tipādanam* /
+/ suviniścitasya vinaye / // 16.13 //
 
-### Section 8
+/ kuśalasyādhikaraṇavṛtte dhyācāre ca / // 16.14 //
 
-/ bhikṣubhir abhirucitaiḥ /
+/ viniviṣṭasya / // 16.15 //
 
-### Section 9
+/ dhīr asyāsaṃrabdhaya prasthānasya / // 16.16 //
 
-/ tayor ekataḥ sthalasthānārocanaṃ /
+/ samasya / // 16.17 //
 
-### Section 10
+/ avagantuḥ / // 16.18 //
 
-/ sammatir eṣāṃ saṃghena sātatikānāṃ /
+/ pratyāyakasya / // 16.19 //
 
-### Section 11
+/ viduṣaḥ / // 16.20 //
 
-/ anutdyojinaṣkalahe tra saṃmantavyatā /
+/ anupaśamane taiḥ / // 16.21 //
 
-### Section 12
+/ saṃghe nikṣepaḥ / // 16.22 //
 
-/ lajjinaḥ śikṣākāmasya /
+/ asaktau tena vyūḍhānāṃ saṃmatiḥ / // 16.23 //
 
-### Section 13
+/ anūnānāṃ saṃghaparimāṇāt\* / // 16.24 //
 
-/ suviniścitasya vinaye /
+/ samantṛtvaṃ vargasya svato saktau vyūḍhakeṣu / // 16.25 //
 
-### Section 14
+/ akritāv uttarasyāsaktau yata ādānatantranikṣepaḥ / // 16.26 //
 
-/ kuśalasyādhikaraṇavṛtte dhyācāre ca /
+/ pratyāgate mūlasaṃghe nādhikaraṇasaṃcārakasaṃmatiḥ / // 16.27 //
 
-### Section 15
+/ tena sasthavire saprātimokṣe nyatra saṃgha upanikṣepaḥ / // 16.28 //
 
-/ viniviṣṭasya /
+/ // trimāsyāt kālasya dānaṃ vṛttārocanapūrvakaṃ / // 16.29 //
 
-### Section 16
+/ asyaitat\* / // 16.30 //
 
-/ dhīr asyāsaṃrabdhaya prasthānasya /
+/ pratyarpite tena sūtradharavinayadharamātṛkadhareṣu / // 16.31 //
 
-### Section 17
+/ ṣaṇmāsyāḥ / // 16.32 //
 
-/ samasya /
+/ taiḥ prabhāvite sthavire aparyantasya / // 16.33 //
 
-### Section 18
+/ varjayed asau tataḥ svīkaraṇaṃ kasyacit\* / // 16.34 //
 
-/ avagantuḥ /
+/ oṣāṭukadantakāṣṭhāt\* / // 16.35 //
 
-### Section 19
+/ ekāsananiṣadanaikacaṃkramacaṃkramaṇālāpasaṃlāpāś ca / // 16.36 //
 
-/ pratyāyakasya /
+/ anupadhūta idaṃ vadet teṣāṃ ca āyuṣmanta alābhānālābhādurlabho na sulabhā ye yūyaṃ svākhyāte dharmavinaye pravrajyā kalahajātā viharata bhaṇḍanajātā vikṛhītā vivādam āpannām āyuṣmantaḥ kalaho mā bhaṇḍanaṃ vigraho mā vivādaḥ // nāsti dvayor yudhyato jaya ekasya jaya ekasya parājayaḥ / nāsti dvayor dhāvato jaya ekasya jaya ekasya parājaya iti / // 16.37 //
 
-### Section 20
+/ bahutaramatena saṃsthānam ity aparaḥ saṃpratipādanaprakāraḥ / // 16.38 //
 
-/ [58b6] viduṣaḥ /
+/ dharmaviniścitāvaśyasaṃbhavo na vṛttiviniścitau / // 16.39 //
 
-### Section 21
+/ vivaditṛgatatvāt tadgatāyāḥ pratyavagateḥ / // 16.40 //
 
-/ anupaśamane taiḥ /
+/ kharamarthipratyarthikair gṛhītatve pragāḍham\* ca vyāḍhatve teṣāṃ bhedāśaṃkitāyām asya saṃsrayaṇaṃ / // 16.41 //
 
-### Section 22
+/ asaṃvaraṇakaraṇīyetve rthasya / // 16.42 //
 
-/ saṃghe nikṣepaḥ /
+/ parikṣipteṣu sthaviraparyanteṣu / // 16.43 //
 
-### Section 23
+/ mūlasaṃghena / // 16.44 //
 
-/ asaktau tena vyūḍhānāṃ saṃmatiḥ /
+/ śalākāgrahaṇenātra matasya gṛhītavyatā / // 16.45 //
 
-### Section 24
+/ śalākācārakasaṃmatiḥ / // 16.46 //
 
-/ anūnānāṃ saṃghaparimāṇāt* /
+/ śalākānāṃ tenopasthāpanaṃ dviprakārāṇāṃ / // 16.47 //
 
-### Section 25
+/ ajihmāvaṃkākuṭilasuvarṇasugandhasparśavattve dharmaśalā[kā]sv iha rasma viparyayaḥ / // 16.48 //
 
-/ samantṛtvaṃ vargasya svato saktau vyūḍhakeṣu /
+/ sannipātāyārocanaṃ : saṃghe sarvaiḥ sannipati[ta]vyaṃ\* / śalākāś cārayiṣyāmīti / // 16.49 //
 
-### Section 26
+/ tathā ced adharmaśalākādhikyasaṃpattiṃ\* manyeta na chandānupradānena sāmagrye cārayeta / // 16.50 //
 
-/ akritāv uttarasyāsaktau yata ādānatantranikṣepaḥ /
+/ dakṣiṇena pāṇinā dharmaśalākānāṃ cāraṇakāle grahaṇaṃ vāmenetarāsāṃ / // 16.51 //
 
-### Section 27
+/ pratichādyaināś pūrvāḥ prakāśikṛtyopayācanam\* / sthavire yaṃ dharmaśalākā ajihmā avaṃkā akuṭil[ā] su[va]rṇā sugandhā sukhasaṃsparśā gṛhāṇeti dvayor vācor itarāṃ mṛgaya tena prayacchet\* / // 16.52 //
 
-/ pratyāgate mūlasaṃghe nādhikaraṇasaṃcārakasaṃmatiḥ /
+/ yathā dharmodbhavam\* manyeta tathā cārayec channam vā vṛtaṃ vā / // 16.53 //
 
-### Section 28
+/ āyusman, upādhyāyena te dharmaśalākā gṛhītā ācāryeṇa samānopādhyāyena samānācāryeṇāla[pta]kena na saṃlaptakena saṃstutakena sapremakena tvam api dharmaśalākaṃ gṛhāṇa mātretaiḥ sārdhaṃ virukṣaṇaṃ bhaviṣyatīti vā karṇamūle tantunāyaṃ / // 16.54 //
 
-/ tena sasthavire saprātimokṣe nyatra saṃgha upanikṣepaḥ /
+/ nāptadharmaśalākāṃ gṛhṇīyāt\* / // 16.55 //
 
-### Section 29
+/ nāpṛṣṭvā sūtradharavinayadharamātṛkadharān\* / // 16.56 //
 
-/ [59a1] // trimāsyāt kālasya dānaṃ vṛttārocanapūrvakaṃ /
+/ na bhedodbhavakṣāntyā nādharmyasya na jānannayo bhaviṣyattāṃ / // 16.57 //
 
-### Section 30
+/ samatve mahāśrā[va]kam uddeśyaikadharmaśalākāgrahaṇaṃ / // 16.58 //
 
-/ asyaitat* /
+/ nādharmeṇāpy evam upaśāntaṃ khoṭayeta / // 16.59 //
 
-### Section 31
+/ niravadyacodanaśuddhidānaṃ / // 16.60 //
 
-/ pratyarpite tena sūtradharavinayadharamātṛkadhareṣu /
+/ caturdhā taccodanāvastukamanyānuṣṭhānavaśāt pratikṛtyanapekṣaṇād unmattakṛtena ca / // 16.61 //
 
-### Section 32
+/ triṣv ādyeṣu smṛtivinayadānaṃ / // 16.62 //
 
-/ ṣaṇmāsyāḥ /
+/ amūḍhavinayasyānte // 16.63 //
 
-### Section 33
+trayaḥ sāpattikatvāt saṃkṣobhāḥ / // 16.64 //
 
-/ taiḥ prabhāvite sthavire aparyantasya /
+/ nirvikriyasavikriyaś ca dviprakāraḥ prādeśikaḥ sakalasaṃghagataś ca / // 16.65 //
 
-### Section 34
+/ pakṣāparapakṣavyavasthānena / // 16.66 //
 
-/ varjayed asau tataḥ svīkaraṇaṃ kasyacit* /
+/ prathamataḥ pratikaraṇaṃ pratijñākārakaḥ / // 16.67 //
 
-### Section 35
+/ saṃmukhavinayo dvitīyasmāt\* / // 16.68 //
 
-/ oṣāṭukadantakāṣṭhāt* /
+/ tṛtīyasmāt tṛṇaprastārakaḥ / // 16.69 //
 
-### Section 36
+/ bahūnām arthe trāsaṃghe deśyānām ekena pratikaraṇaṃ / // 16.70 //
 
-/ ekāsananiṣadanaikacaṃkramacaṃkramaṇālāpasaṃlāpāś ca /
+/ saha cānekāsāṃ / // 16.71 //
 
-### Section 37
+/ yām iti coliṅganato jñānodbhāsanena / // 16.72 //
 
-/ anupadhūta idaṃ vadet teṣāṃ ca [59a2] āyuṣmanta alābhānālābhādurlabho na sulabhā ye yūyaṃ svākhyāte dharmavinaye pravrajyā kalahajātā viharata bhaṇḍanajātā vikṛhītā vivādam āpannām āyuṣmantaḥ kalaho mā bhaṇḍanaṃ vigraho mā vivādaḥ // nāsti dvayor yudhyato jaya ekasya jaya ekasya parājayaḥ / nāsti dvayor dhāvato jaya ekasya jaya ekasya parājaya [59a3] iti /
+/ pakṣāntare ca samete / // 16.73 //
 
-### Section 38
+/ nāpratijñātasya vṛthā vā pratideśanāyārūḍhiḥ / // 16.74 //
 
-/ bahutaramatena saṃsthānam ity aparaḥ saṃpratipādanaprakāraḥ /
+/ kalpate sahyena codyatvaṃ / // 16.75 //
 
-### Section 39
+/ tathā codakatvaṃ / // 16.76 //
 
-/ dharmaviniścitāvaśyasaṃbhavo na vṛttiviniścitau /
+/ aniyamo 'tra saṃkhyāviśeṣāṇāṃ / // 16.77 //
 
-### Section 40
+/ samvṛtatvaṃ kāyavāgbhyāṃ piṭakānāṃ vetṛtvamadīyatvam\* / // 16.78 //
 
-/ vivaditṛgatatvāt tadgatāyāḥ pratyavagateḥ /
+/ viparyayato dharmavinayatadviparyayāṇāṃ saṃghamadhye saṃcintyeti trikānvitaṃ codakam ādṛyeran / // 16.79 //
 
-### Section 41
+/ unmoṭanaṃ duḥśīlaviparya[ya]dīpinoḥ / // 16.80 //
 
-/ kharamarthipratyarthikair gṛhītatve pragāḍham* ca vyāḍhatve teṣāṃ bhedāśaṃkitāyām asya saṃsrayaṇaṃ /
+/ saṃjñapanama saṃjñapanamarentaḥ piṭakānāṃ dhārayituran evaṃvidhasya samanuyuñjīrann enaṃ bhāvaḥ pratibodhāya sthānasthāpanena / // 16.81 //
 
-### Section 42
+/ kāladeśeryāpathānuānāni sthānam\* / // 16.82 //
 
-/ asaṃvaraṇakaraṇīyetve rthasya /
+/ arūḍhisthānāntarasaṃcāre kālaṣyopasaṃpattau ca codanasya / // 16.83 //
 
-### Section 43
+/ pratijñānaṃ coditena niṣṭhā dṛṣṭasatyatve prakṛṣṭataratve ca guṇato nyasya catuṣpramāṇīkaraṇaṃ gṛhiṇo pi / // 16.84 //
 
-/ parikṣipteṣu sthaviraparyanteṣu /
+/ saṃvādanaṃ sātyatve / // 16.85 //
 
-### Section 44
+/ na saṃdigdhatāyāpattau jñātatvam / // 16.86 //
 
-/ mūlasaṃghena /
+/ pratijñānavad ato niścayaḥ / // 16.87 //
 
-### Section 45
+/ apratyavagatir avajñānam\* / // 16.88 //
 
-/ [59a4] śalākāgrahaṇenātra matasya gṛhītavyatā /
+/ pratijñāpa saṃghe vajānatā nirdhāraṇaniyogadānam\* / // 16.89 //
 
-### Section 46
+/ tatsvabhāvaiṣatatatvād asya tatprabhāvaiṣiyatvaṃ / // 16.90 //
 
-/ śalākācārakasaṃmatiḥ /
+/ praṇidhikarmarūpeṇāsya keś cid āmnānam / // 16.91 //
 
-### Section 47
+/ asādhu tan sūtravirodhāt\* / // 16.92 //
 
-/ śalākānāṃ tenopasthāpanaṃ dviprakārāṇāṃ /
+/ aniṣṭesvavyupaśamathenāpavargīkaraṇasya / // 16.93 //
 
-### Section 48
+/ tajjanīyādīnām etattvenāvyavasthāpanāt\* / // 16.94 //
 
-/ ajihmāvaṃkākuṭilasuvarṇasugandhasparśavattve dharmaśalā[kā]sv iha rasma viparyayaḥ /
+/ pratipato syaitad avajñānam iti ca pratyavagatāvadarśakatvapratītāyājātatvabhāvāt\* / // 16.95 //
 
-### Section 49
+### Chapter 96
 
-/ sannipātāyārocanaṃ : saṃghe sarvaiḥ sannipati[ta]vyaṃ* / śalākāś cārayiṣyāmīti /
-
-### Section 50
-
-/ tathā ced adharmaśalākādhikyasaṃpattiṃ* [59a5] manyeta na chandānupradānena sāmagrye cārayeta /
-
-### Section 51
-
-/ dakṣiṇena pāṇinā dharmaśalākānāṃ cāraṇakāle grahaṇaṃ vāmenetarāsāṃ /
-
-### Section 52
-
-/ pratichādyaināś pūrvāḥ prakāśikṛtyopayācanam* / sthavire yaṃ dharmaśalākā ajihmā avaṃkā akuṭil[ā] su[va]rṇā sugandhā sukhasaṃsparśā gṛhāṇeti dvayor vācor itarāṃ mṛgaya tena prayacchet* /
-
-### Section 53
-
-/ yathā dharmodbhavam* [59a6] manyeta tathā cārayec channam vā vṛtaṃ vā /
-
-### Section 54
-
-/ āyusman, upādhyāyena te dharmaśalākā gṛhītā ācāryeṇa samānopādhyāyena samānācāryeṇāla[pta]kena na saṃlaptakena saṃstutakena sapremakena tvam api dharmaśalākaṃ gṛhāṇa mātretaiḥ sārdhaṃ virukṣaṇaṃ bhaviṣyatīti vā karṇamūle tantunāyaṃ /
-
-### Section 55
-
-/ nāptadharmaśalākāṃ gṛhṇīyāt* /
-
-### Section 56
-
-/ nāpṛṣṭvā sūtradharavinaya[59b1]dharamātṛkadharān* /
-
-### Section 57
-
-/ na bhedodbhavakṣāntyā nādharmyasya na jānannayo bhaviṣyattāṃ /
-
-### Section 58
-
-/ samatve mahāśrā[va]kam uddeśyaikadharmaśalākāgrahaṇaṃ /
-
-### Section 59
-
-/ nādharmeṇāpy evam upaśāntaṃ khoṭayeta /
-
-### Section 60
-
-/ niravadyacodanaśuddhidānaṃ /
-
-### Section 61
-
-/ caturdhā taccodanāvastukamanyānuṣṭhānavaśāt pratikṛtyanapekṣaṇād unmattakṛtena ca /
-
-### Section 62
-
-/ triṣv ādyeṣu smṛtivinayadānaṃ /
-
-### Section 63
-
-/ amūḍhavinayasyānte
-
-### Section 64
-
-[59b2] trayaḥ sāpattikatvāt saṃkṣobhāḥ /
-
-### Section 65
-
-/ nirvikriyasavikriyaś ca dviprakāraḥ prādeśikaḥ sakalasaṃghagataś ca /
-
-### Section 66
-
-/ pakṣāparapakṣavyavasthānena /
-
-### Section 67
-
-/ prathamataḥ pratikaraṇaṃ pratijñākārakaḥ /
-
-### Section 68
-
-/ saṃmukhavinayo dvitīyasmāt* /
-
-### Section 69
-
-/ tṛtīyasmāt tṛṇaprastārakaḥ /
-
-### Section 70
-
-/ bahūnām arthe trāsaṃghe deśyānām ekena pratikaraṇaṃ /
-
-### Section 71
-
-/ saha cānekāsāṃ /
-
-### Section 72
-
-/ yām iti coliṅgana[59b3]to jñānodbhāsanena /
-
-### Section 73
-
-/ pakṣāntare ca samete /
-
-### Section 74
-
-/ nāpratijñātasya vṛthā vā pratideśanāyārūḍhiḥ /
-
-### Section 75
-
-/ kalpate sahyena codyatvaṃ /
-
-### Section 76
-
-/ tathā codakatvaṃ /
-
-### Section 77
-
-/ aniyamo 'tra saṃkhyāviśeṣāṇāṃ /
-
-### Section 78
-
-/ samvṛtatvaṃ kāyavāgbhyāṃ piṭakānāṃ vetṛtvamadīyatvam* /
-
-### Section 79
-
-/ viparyayato dharmavinayatadviparyayāṇāṃ saṃghamadhye saṃcintyeti trikānvitaṃ codakam ādṛyeran /
-
-### Section 80
-
-/ unmoṭanaṃ duḥ[59b4]śīlaviparya[ya]dīpinoḥ /
-
-### Section 81
-
-/ saṃjñapanama saṃjñapanamarentaḥ piṭakānāṃ dhārayituran evaṃvidhasya samanuyuñjīrann enaṃ bhāvaḥ pratibodhāya sthānasthāpanena /
-
-### Section 82
-
-/ kāladeśeryāpathānuānāni sthānam* /
-
-### Section 83
-
-/ arūḍhisthānāntarasaṃcāre kālaṣyopasaṃpattau ca codanasya /
-
-### Section 84
-
-/ pratijñānaṃ coditena niṣṭhā dṛṣṭasatyatve prakṛṣṭataratve ca guṇato nyasya catuṣpramāṇīkaraṇaṃ gṛhiṇo pi /
-
-### Section 85
-
-/ saṃvā[59b5]danaṃ sātyatve /
-
-### Section 86
-
-/ na saṃdigdhatāyāpattau jñātatvam /
-
-### Section 87
-
-/ pratijñānavad ato niścayaḥ /
-
-### Section 88
-
-/ apratyavagatir avajñānam* /
-
-### Section 89
-
-/ pratijñāpa saṃghe vajānatā nirdhāraṇaniyogadānam* /
-
-### Section 90
-
-/ tatsvabhāvaiṣatatatvād asya tatprabhāvaiṣiyatvaṃ /
-
-### Section 91
-
-/ praṇidhikarmarūpeṇāsya keś cid āmnānam /
-
-### Section 92
-
-/ asādhu tan sūtravirodhāt* /
-
-### Section 93
-
-/ aniṣṭesvavyupaśamathenāpavargīkaraṇasya /
-
-### Section 94
-
-/ tajjanīyādīnā[59b6]m etattvenāvyavasthāpanāt* /
-
-### Section 95
-
-/ pratipato syaitad avajñānam iti ca pratyavagatāvadarśakatvapratītāyājātatvabhāvāt* /
-
-### Section 96
-
-/ na vyupaśamārthamautsukyaṃ nāpadyeran* /
+/ na vyupaśamārthamautsukyaṃ nāpadyeran\* / // 16.96 //
 
 / [iti] adhikaraṇavastu // 1
 
-#### **(Vin_16,2) pṛcchāgatam /
+### 97\. \*\*(16,2) pṛcchāgatam /
 
-/ sarvaśamathānāṃ kṛtyādhikaraṇe vatāraḥ /
+/ sarvaśamathānāṃ kṛtyādhikaraṇe vatāraḥ / // 16.97 //
 
-### Section 98
+/ nānarhasya pūraṇe saṃghavyavahṛtau sabhyatvaṃ / // 16.98 //
 
-/ nānarhasya pūraṇe saṃghavyavahṛtau sabhyatvaṃ /
+/ sopasaṃpatkānām aitaredhikāraḥ / // 16.99 //
 
-### Section 99
+/ arhatvaṃ puṃsāṃ straiṇe / // 16.100 //
 
-/ sopasaṃpatkānām aitaredhikāraḥ /
+/ vyupaśā //ntatvaṃ cyutau jīvitād upasaṃpado vā / // 16.101 //
 
-### Section 100
+/ varjatā-pattāvānyapakṣyatāt\* / // 16.102 //
 
-/ arhatvaṃ puṃsāṃ straiṇe /
+/ prakrāntāv anyena dīrgharogajātasya spṛṣṭau vā / // 16.103 //
 
-### Section 101
+### Chapter 104
 
-/ vyupaśā[60a1] //ntatvaṃ cyutau jīvitād upasaṃpado vā /
+/ arthādāyino bhiyuktasya vā / // 16.104 //
 
-### Section 102
+/ adhikaraṇavastupṛcchā // 2 // samāptañ cādhikaraṇavastu // 16
 
-/ varjatā-pattāvānyapakṣyatāt* /
+### \*17. śayanāsanavastu /
 
-### Section 103
+### \*\*(17,1) śayanāsanavastu /
 
-/ prakrāntāv anyena dīrgharogajātasya spṛṣṭau vā /
+### \*\*(17,1,1) vandyāḥ /
 
-### Section 104
+/ paraḥ prātimokṣasaṃvareṇa pravrajitasya vandyaḥ / // 17.1 //
 
-/ arthādāyino bhiyuktasya vā /
+/ samānaś ca vṛddhaḥ / // 17.2 //
 
-/ adhikaraṇavastupṛcchā // 2
-// samāptañ cādhikaraṇavastu // 16
+/ ananyavyaṃjanaḥ / // 17.3 //
 
-#### *Vin_17. śayanāsanavastu /
+/ pumāṃś cāhīna [stri]yāḥ / // 17.4 //
 
-#### **(Vin_17,1) śayanāsanavastu /
+/ bhūmyantarasthadhvastabhikṣuṇīdūṣakādharmapakṣyanānāsaṃvāsikānantaryacch[a]yitasamāpannavyagrānyacittasyaṣṭhābhimukhāntargṛhabhaktāgrasthavarjam / // 17.5 //
 
-#### **(Vin_17,1,1) vandyāḥ /
+/ āgārikasya pravrajitaḥ / // 17.6 //
 
-/ paraḥ prātimokṣasaṃvareṇa pravrajitasya vandyaḥ /
+/ buddhaḥ sarvasya / // 17.7 //
 
-### Section 2
+### 8\. \*\*(17,1,2) vihārakaraṇam /
 
-/ samānaś ca vṛddhaḥ /
+/ kurvīt\* vihāram\* / // 17.8 //
 
-### Section 3
+/ ekasya gandhakuṭer madhye pakṣasya kartavyatā / // 17.9 //
 
-/ ananyavyaṃjanaḥ /
+/ tadabhimukhaṃ dvārakoṣṭhakasya / // 17.10 //
 
-### Section 4
+/ caturasrasya sādhutvaṃ / // 17.11 //
 
-/ pumāṃś cāhīna [stri]yāḥ /
+/ triśālasya ca / // 17.12 //
 
-### Section 5
+/ pratigṛhṇīt\*[.. .. / // 17.13 //
 
-/ bhūmyanta[60a2]rasthadhvastabhikṣuṇīdūṣakādharmapakṣyanānāsaṃvāsikānantaryacch[a]yitasamāpannavyagrānyacittasyaṣṭhābhimukhāntargṛhabhaktāgrasthavarjam /
+/] vased vihāre // 17.14 //
 
-### Section 6
+anujāniyur anyeṣāṃ sāṃghike vastuni saṃghāya pudgalāya vā bhikṣave vāsavastu(na)karaṇaṃ / // 17.15 //
 
-/ āgārikasya pravrajitaḥ /
+/ saṃśced dānapatir anujñātena / // 17.16 //
 
-### Section 7
+/ kalpante pratikramaṇakabahirantarvā nagarasya / // 17.17 //
 
-/ buddhaḥ sarvasya /
+/ vyavadhyartha bhittikaraṇena svarūpe saṃrāgapratyayaṃ vihanyuḥ / // 17.18 //
 
-#### **(Vin_17,1,2) vihārakaraṇam /
+/ aṃjalipūraṇikayā pāyanena mātṛgrāmam anug[ṛ]hṇīta nācchinnadhārādānena / // 17.19 //
 
-/ kurvīt* vihāram* /
+/ arhastu kāla[t]v[e] ntarvarṣam āgato lābhe / // 17.20 //
 
-### Section 9
+/ bahutaratvaṃ varṣākālasya tallābhakālaḥ / // 17.21 //
 
-/ ekasya gandhakuṭer madhye pakṣasya kartavyatā /
+/ na karmaṇyalābho bhoktā / // 17.22 //
 
-### Section 10
+/ deyatvam aprāpnuvallābhe bhaktasya / // 17.23 //
 
-/ tadabhimukhaṃ dvārakoṣṭhakasya /
+/ nānyalābhe sannipat\* / // 17.24 //
 
-### Section 11
+/ nirdoṣam atadarthaṃ gatasya velāprāptau vihārāntare bhojanam\* / // 17.25 //
 
-/ caturasrasya sādhutvaṃ /
+/ durbhakṣe cānantasya sve / // 17.26 //
 
-### Section 12
+/ atiriktatāyāṃ bhikṣu mātrarthād grahaṇan na vihāram avyuperan\* / // 17.27 //
 
-/ triśālasya ca /
+/ dānapateḥ pratisaṃskaraṇāyotsāhaṇam / // 17.28 //
 
-### Section 13
+/ asaṃpattau sāṃghikasya yāvac chaktiviniyogaḥ / // 17.29 //
 
-/ pratigṛhṇīt*[.. .. /
+/ svayañ ca pratisaṃskaraṇam / // 17.30 //
 
-### Section 14
+/ lābhagrāhiṇo vihārasya sammārjanam\* / // 17.31 //
 
-/] vased vihāre
+/ na prasādalābhasya vaihāratvaṃ / // 17.32 //
 
-### Section 15
+/ badhvā dvāram vihārāt pravareyuḥ / // 17.33 //
 
-[60a3] anujāniyur anyeṣāṃ sāṃghike vastuni saṃghāya pudgalāya vā bhikṣave vāsavastu(na)karaṇaṃ /
+/ pālañ ca sthāpayitvā / // 17.34 //
 
-### Section 16
+/ piṇḍakasyāsatvo smai dā[nā]m\* / // 17.35 //
 
-/ saṃśced dānapatir anujñātena /
+/ nāniryāya cauratantratvābhāvaṃ sadvāram anuprayaccheta / // 17.36 //
 
-### Section 17
+/ darśanamatirukṣaśaraṇapṛṣṭhaṃ mā tvaṃ jvarita iti saṃjñayā khyāpanam ity atropāya[ḥ] / // 17.37 //
 
-/ kalpante pratikramaṇakabahirantarvā nagarasya /
+/ nivāsānām apitṛmātrādeḥ pratyabhijñāne / // 17.38 //
 
-### Section 18
+/ nāpratyabhijñātāya sabhayatāyā dvāraṃ dad[y]uḥ / // 17.39 //
 
-/ vyavadhyartha bhittikaraṇena svarūpe saṃrāgapratyayaṃ vihanyuḥ /
+/ dhārayed āraṇyakaṣkukkaraṃ / // 17.40 //
 
-### Section 19
+/ utthāyaivāsau kālyam avalokayed vihāram\* caityā[ṅ]ganaṃ ca / // 17.41 //
 
-/ aṃjalipūraṇikayā pāyanena mātṛgrāmam anug[ṛ]hṇīta nācchinnadhārādānena /
+/ [..] uccāraś cet tatkṛtaḥ chorayet\* prasrāvaś ced u[ddhū]ṣennakharikābhilikhitaṃ cet samaṃ kuryāt\* / // 17.42 //
 
-### Section 20
+/ ma[ṇḍa]lakam eṣāṃ sthāneṣu / // 17.43 //
 
-/ arhastu kāla[t]v[e] ntarvarṣam ā[60a4]gato lābhe /
+/ pātraśeṣasyāsmai dāne / // 17.44 //
 
-### Section 21
+/ bahiś cetyavihāropavicārataḥ / // 17.45 //
 
-/ bahutaratvaṃ varṣākālasya tallābhakālaḥ /
+/ yavaiṣṭam īryāpathā uddeśadāne / // 17.46 //
 
-### Section 22
+### 47\. \*\*(17,1,3) sāmīcyādi /
 
-/ na karmaṇyalābho bhoktā /
+/ dhātusāmyaṃ pṛṣṭvā sām[ī]cīkaraṇapūrvakaṃ na[ḥ]kasya grahaṇāyeryapathabhajaṇaṃ / // 17.47 //
 
-### Section 23
+/ baddhakratoḥ / // 17.48 //
 
-/ deyatvam aprāpnuvallābhe bhaktasya /
+/ anavanatakāyacittasya / // 17.49 //
 
-### Section 24
+/ rijoḥ / // 17.50 //
 
-/ nānyalābhe sannipat* /
+/ caṃkramyamāṇe padaparihāṇikā caṃkramyasya / // 17.51 //
 
-### Section 25
+/ sthānasya tiṣṭhati / // 17.52 //
 
-/ nirdoṣam atadarthaṃ gatasya velāprāptau vihārāntare bhojanam* /
+/ niṣaṇṇe nipanne ca niṣādasya / // 17.53 //
 
-### Section 26
+/ nīcatarāsane / // 17.54 //
 
-/ durbhakṣe cānantasya sve /
+/ ukte navakasya / // 17.55 //
 
-### Section 27
+/ ukte ḍukikayānukte / // 17.56 //
 
-/ atiriktatāyāṃ bhikṣu mātrarthād grahaṇan na vihāram avyuperan* /
+/ bahutve grāhyasyāvalokanam\* / // 17.57 //
 
-### Section 28
+/ muktvo śramaṇopavicāraṃ svādhyāyanam\* / // 17.58 //
 
-/ dānapateḥ pratisaṃskaraṇāyotsāhaṇam /
+/ darśanopavicāre sthitvā / // 17.59 //
 
-### Section 29
+/ avavādam ekānte pakramya saṃvādayet\* / // 17.60 //
 
-/ [60a5] asaṃpattau sāṃghikasya yāvac chaktiviniyogaḥ /
+/ susvādhyāyitaṃ suparimṛṣṭaṃ niḥsaṃdhigdhaṃ kṛtvoddeśadhāraṇaṃ ca / // 17.61 //
 
-### Section 30
+### 62\. \*\*(17,1,4) bhaktoddeśakādisammatiḥ /
 
-/ svayañ ca pratisaṃskaraṇam /
+/ saṃmanye[ra]n vihārabhagtauddeśakayavāgūkhādyakaphalabhājakam / // 17.62 //
 
-### Section 31
+/ avaramātrakasya / // 17.63 //
 
-/ lābhagrāhiṇo vihārasya sammārjanam* /
+/ śiṣṭam anyedyu(hya)ś cāryaṃ tadākhyam / // 17.64 //
 
-### Section 32
+/ bhāṇḍagopakaṃ\* / // 17.65 //
 
-/ na prasādalābhasya vaihāratvaṃ /
+/ varṣāśā[ṭ]yāḥ (//) kaṭhinasya cīvarāṇāṃ (//) bhājakañ co // 17.66 //
 
-### Section 33
+padhivārikapreṣakau / // 17.67 //
 
-/ badhvā dvāram vihārāt pravareyuḥ /
+/ bhājanavārikam\* / // 17.68 //
 
-### Section 34
+/ cāraṇe syaiṣāṃ vyāpāro bhukte ca gopane / // 17.69 //
 
-/ pālañ ca sthāpayitvā /
+/ pānīyavārikaṃ / // 17.70 //
 
-### Section 35
+/ prāsādakavārikaṃ / // 17.71 //
 
-/ piṇḍakasyāsatvo smai dā[nā]m* /
+/ avalokya tenācchaṭāśabdakaraṇapūrvaka(mu)ṃ saṃsthābhajasānānāṃ pravrajitānāṃ / // 17.72 //
 
-### Section 36
+/ saṃsthāyāṃ viniyojanam\* / // 17.73 //
 
-/ nāniryāya cauratantratvābhāvaṃ sadvāram anuprayaccheta /
+/ tadyathānyaśabdatayā bhojane susaṃvṛtatayā (//) supratichannatayā caityavandane yathāvṛddhikayā ca / // 17.74 //
 
-### Section 37
+/ pariṣaṇḍādhārikaṃ / // 17.75 //
 
-/ darśanamatirukṣaśaraṇapṛṣṭhaṃ mā tvaṃ jvarita iti [60a6] saṃjñayā khyāpanam ity atropāya[ḥ] /
+/ tat prathato bhuktvā vaṃsam ādāya kākacaṭakapāra([ta])tādīnāṃ bhuñjaneṣu tena vāraṇaṃ / // 17.76 //
 
-### Section 38
+/ śayanāsanavārikaṃ // 17.77 //
 
-/ nivāsānām apitṛmātrādeḥ pratyabhijñāne /
+muṇḍaśayanāsanavārikaṃ / // 17.78 //
 
-### Section 39
+/ lokapraveśasakalpikatayoḥ bhojane // 17.79 //
 
-/ nāpratyabhijñātāya sabhayatāyā dvāraṃ dad[y]uḥ /
+### Chapter 80
 
-### Section 40
-
-/ dhārayed āraṇyakaṣkukkaraṃ /
-
-### Section 41
-
-/ utthāyaivāsau kālyam avalokayed vihāram* caityā[ṅ]ganaṃ ca /
-
-### Section 42
-
-/ [..] uccāraś cet tatkṛtaḥ chorayet* prasrāvaś ced u[ddhū]ṣennakharikābhilikhitaṃ cet samaṃ kuryāt* /
-
-### Section 43
-
-/ ma[ṇḍa][60b1]lakam eṣāṃ sthāneṣu /
-
-### Section 44
-
-/ pātraśeṣasyāsmai dāne /
-
-### Section 45
-
-/ bahiś cetyavihāropavicārataḥ /
-
-### Section 46
-
-/ yavaiṣṭam īryāpathā uddeśadāne /
-
-#### **(Vin_17,1,3) sāmīcyādi /
-
-/ dhātusāmyaṃ pṛṣṭvā sām[ī]cīkaraṇapūrvakaṃ na[ḥ]kasya grahaṇāyeryapathabhajaṇaṃ /
-
-### Section 48
-
-/ baddhakratoḥ /
-
-### Section 49
-
-/ anavanatakāyacittasya /
-
-### Section 50
-
-/ rijoḥ /
-
-### Section 51
-
-/ caṃkramyamāṇe padaparihāṇikā caṃkramyasya /
-
-### Section 52
-
-/ sthānasya tiṣṭhati /
-
-### Section 53
-
-/ niṣaṇṇe nipanne ca ni[60b2]ṣādasya /
-
-### Section 54
-
-/ nīcatarāsane /
-
-### Section 55
-
-/ ukte navakasya /
-
-### Section 56
-
-/ ukte ḍukikayānukte /
-
-### Section 57
-
-/ bahutve grāhyasyāvalokanam* /
-
-### Section 58
-
-/ muktvo śramaṇopavicāraṃ svādhyāyanam* /
-
-### Section 59
-
-/ darśanopavicāre sthitvā /
-
-### Section 60
-
-/ avavādam ekānte pakramya saṃvādayet* /
-
-### Section 61
-
-/ susvādhyāyitaṃ suparimṛṣṭaṃ niḥsaṃdhigdhaṃ kṛtvoddeśadhāraṇaṃ ca /
-
-#### **(Vin_17,1,4) bhaktoddeśakādisammatiḥ /
-
-/ saṃmanye[ra]n vihārabhagtauddeśakayavāgūkhādyakaphala[60b3]bhājakam /
-
-### Section 63
-
-/ avaramātrakasya /
-
-### Section 64
-
-/ śiṣṭam anyedyu(hya)ś cāryaṃ tadākhyam /
-
-### Section 65
-
-/ bhāṇḍagopakaṃ* /
-
-### Section 66
-
-/ varṣāśā[ṭ]yāḥ (//) kaṭhinasya cīvarāṇāṃ (//) bhājakañ co
-
-### Section 67
-
-padhivārikapreṣakau /
-
-### Section 68
-
-/ bhājanavārikam* /
-
-### Section 69
-
-/ cāraṇe syaiṣāṃ vyāpāro bhukte ca gopane /
-
-### Section 70
-
-/ pānīyavārikaṃ /
-
-### Section 71
-
-/ prāsādakavārikaṃ /
-
-### Section 72
-
-/ avalokya tenācchaṭāśabdakaraṇapūrvaka(mu)ṃ saṃsthābhajasā[60b4]nānāṃ pravrajitānāṃ /
-
-### Section 73
-
-/ saṃsthāyāṃ viniyojanam* /
-
-### Section 74
-
-/ tadyathānyaśabdatayā bhojane susaṃvṛtatayā (//) supratichannatayā caityavandane yathāvṛddhikayā ca /
-
-### Section 75
-
-/ pariṣaṇḍādhārikaṃ /
-
-### Section 76
-
-/ tat prathato bhuktvā vaṃsam ādāya kākacaṭakapāra([ta])tādīnāṃ bhuñjaneṣu tena vāraṇaṃ /
-
-### Section 77
-
-/ śayanāsanavārikaṃ
-
-### Section 78
-
-muṇḍaśayanāsanavārikaṃ /
-
-### Section 79
-
-/ lokapraveśasakalpi[60b5]katayoḥ bhojane
-
-### Section 80
-
-chaṇḍikavārikam /
+chaṇḍikavārikam / // 17.80 //
 
 // śayanāsanavastu // 1 //
 
-#### **(Vin_17,2) paścimaśayanāsanavastu /
+### 81\. \*\*(17,2) paścimaśayanāsanavastu /
 
-#### **(Vin_17,2,1) vandanam /
+### \*\*(17,2,1) vandanam /
 
-/ sapraṇāmāṃ vacam andhakāravandanasthāne niścārayet* /
+/ sapraṇāmāṃ vacam andhakāravandanasthāne niścārayet\* / // 17.81 //
 
-### Section 82
+/ lopacāraprāptaprasṛto nyasya vandanena vandet\* / // 17.82 //
 
-/ lopacāraprāptaprasṛto nyasya vandanena vandet* /
+/ kṛtatvam asya brāhmyāṃ ṣāmīcyam / // 17.83 //
 
-### Section 83
+/ na sāntarasya sāmīcīṃ\* kuryāt\* / // 17.84 //
 
-/ kṛtatvam asya brāhmyāṃ ṣāmīcyam /
+/ na vandamānaṃ nārogyayet\* / // 17.85 //
 
-### Section 84
+/ nāvandyatvam atītāyātatpratyayāḥ / // 17.86 //
 
-/ na sāntarasya sāmīcīṃ* kuryāt* /
+/ na paliguddhaṃ vandet\* / // 17.87 //
 
-### Section 85
+/ na paliguddha caret\* / // 17.88 //
 
-/ na vandamānaṃ nārogyayet* /
+/ naināṃ svīkurvīt\* / // 17.89 //
 
-### Section 86
+/ na paliguddham\* / // 17.90 //
 
-/ nāvandyatvam atītāyātatpratyayāḥ /
+/ dvayaṃ paligodho bhakṣyamāṇena vā dantakāṣṭhād aśucinā vā tadbhūmiparikarmaṇāt\* / // 17.91 //
 
-### Section 87
+/ paligodha tatra nāgnyam ekacīvaratā cadevandane pañcamaṇḍalakena jaṃghaprapī[ḍa]nikayā ca / // 17.92 //
 
-/ na paliguddhaṃ vandet* /
+/ na kṣut\*vantaṃ jīv[e]ty abhivanded utsṛjyāntyāvayasamāgārikāṃ ca / // 17.93 //
 
-### Section 88
+/ navakam enam ārogyayeta / // 17.94 //
 
-/ [60b6] na paliguddha caret* /
+/ / / vanded vṛddham\* / // 17.95 //
 
-### Section 89
+### 96\. \*\*(17,2,2) nāmagotrāgrahaṇam /
 
-/ naināṃ svīkurvīt* /
+/ kṣutvā ca / // 17.96 //
 
-### Section 90
+/ nāyuṣman nāmagotravādena tathāgataṃ samudācaret\* / // 17.97 //
 
-/ na paliguddham* /
+/ nāsya nirūpāpadaṃ nāma gotram vā gṛhṇīyāt\* / // 17.98 //
 
-### Section 91
+/ na vṛddhasya / // 17.99 //
 
-/ dvayaṃ paligodho bhakṣyamāṇena vā dantakāṣṭhād aśucinā vā tadbhūmiparikarmaṇāt* /
+/ pratirūpam atra sthavirāyuṣmator upapadatvam\* / // 17.100 //
 
-### Section 92
+/ na pūrvatra / // 17.101 //
 
-/ paligodha tatra nāgnyam ekacīvaratā cadevandane pañcamaṇḍalakena jaṃghaprapī[ḍa]nikayā ca /
+### 102\. \*\*(17,2,3) navakarma /
 
-### Section 93
+/ gamanāgamanasaṃpannava[stu]ni navakarmiko vihāraṃ prati sthāpayet\* / // 17.102 //
 
-/ na kṣut*vantaṃ jīv[e]ty abhivanded utsṛjyāntyāvayasamāgārikāṃ ca /
+/ vṛkṣavāpīcaṃkramaiḥ / // 17.103 //
 
-### Section 94
+/ upavicāreṇa / // 17.104 //
 
-/ navakam enam ārogyayeta /
+/ avyākīrṇavilāpaśabdanirghoṣe / // 17.105 //
 
-### Section 95
+/ kāraṇam anujñāte dātrāvihārakaraṇārthād vastunas tatkaraṇabhāṇḍasya / // 17.106 //
 
-/ [61a1] / / vanded vṛddham* /
+/ layanasyāsya sthāpanāya dānam\* / // 17.107 //
 
-#### **(Vin_17,2,2) nāmagotrāgrahaṇam /
+/ krayas tadupayojyasya tailādeḥ mātrayā / // 17.108 //
 
-/ kṣutvā ca /
+/ bhojanaṃ navakarmakeṇa tādṛśasya yādṛśyaṃ yavane / // 17.109 //
 
-### Section 97
+/ nirvihārasya tasya sthānasya / // 17.110 //
 
-/ nāyuṣman nāmagotravādena tathāgataṃ samudācaret* /
+/ pragrahaṇaṃ snehalābhasya / // 17.111 //
 
-### Section 98
+/ sāmantakavihāre pañca[pu]ratvaṃ vihāreṣu paryantaḥ / // 17.112 //
 
-/ nāsya nirūpāpadaṃ nāma gotram vā gṛhṇīyāt* /
+/ tripuratvaṃ bhikṣuṇīnāṃ / // 17.113 //
 
-### Section 99
+/ atirecanaṃ gandhakuṭivātāgrapotikayoḥ puradvayena / // 17.114 //
 
-/ na vṛddhasya /
+/ niravadyam eṣāṃ purojitve bharasya purodveṣṭanam\* / // 17.115 //
 
-### Section 100
+/ prārabdhasya ca vṛhatto lpasya vā karaṇārthaṃ bhañjanam\* / // 17.116 //
 
-/ pratirūpam atra sthavirāyuṣmator upapadatvam* /
+/ bṛhatvārthaṃ [stū]papratimayoḥ / // 17.117 //
 
-### Section 101
+/ sīrṇatānimittaṃ tulyayor api niṣṭhitayoś ca / // 17.118 //
 
-/ na pūrvatra /
+/ pradeśasya ca pratisaṃskaraṇārtham / // 17.119 //
 
-#### **(Vin_17,2,3) navakarma /
+/ avatāraṇañ ca katrādīnāṃ / // 17.120 //
 
-/ gamanāgamanasaṃpannava[stu]ni navakarmiko vihāraṃ prati sthāpayet* /
+/ anyāropanāyāpi / // 17.121 //
 
-### Section 103
+/ naitadartham anuṣṭhāpitā nayet\* / // 17.122 //
 
-/ vṛkṣavāpīcaṃkramaiḥ /
+/ jātakādicitrabuddhavacanalekhanayoś ca / // 17.123 //
 
-### Section 104
+/ bhaṃgyasyaiṣa viśeṣasya kriyāyai / // 17.124 //
 
-/ upavicāreṇa /
+/ karaṇam akṛtāvārabhyānyena śeṣasya / // 17.125 //
 
-### Section 105
+/ deyatvam ardhotthite saṃghārthañ ce[d] utthānakasya / // 17.126 //
 
-/ avyākīrṇavi[61a2]lāpaśabdanirghoṣe /
+/ paścādbhaktaṃ taddāne kālo hemantaś ce[d] grīṣmaś ceti pūrvabhaktaṃ / // 17.127 //
 
-### Section 106
+/ bhaktakaraṇīyakālasya śeṣaṇaṃ / // 17.128 //
 
-/ kāraṇam anujñāte dātrāvihārakaraṇārthād vastunas tatkaraṇabhāṇḍasya /
+### 129\. \*\*(17,2,4) yātrāpravartanam /
 
-### Section 107
+/ nāsajjībhūya tato yatrāyāṃ pravartet\* / // 17.129 //
 
-/ layanasyāsya sthāpanāya dānam* /
+/ prakṣālitaṃ hastapāttatvaṃ tadantaḥ / // 17.130 //
 
-### Section 108
+/ purobhaktikam utthānakārakaḥ samādāpayet\* / // 17.131 //
 
-/ krayas tadupayojyasya tailādeḥ mātrayā /
+/ paścadbhakte pānakahastapādābhyaṃgaṃ / // 17.132 //
 
-### Section 109
+### 133\. \*\*(17,2,5) dvārādikaraṇam /
 
-/ bhojanaṃ navakarmakeṇa tādṛśasya yādṛśyaṃ yavane /
+/ nayanānāṃ dvārakaraṇaṃ / // 17.133 //
 
-### Section 110
+/ kacāṭadānam\* / // 17.134 //
 
-/ nirvihārasya tasya sthānasya /
+/ āyāmakaṭakacarmakhaṇḍikayoḥ / // 17.135 //
 
-### Section 111
+/ vātāyanakaraṇam / // 17.136 //
 
-/ pragrahaṇaṃ snehalābhasya /
+/ madhyebahiḥsaṃvṛtasyābhyantare viśālasya samudrākṛteḥ / // 17.137 //
 
-### Section 112
+/ jālikādānam\* / // 17.138 //
 
-/ sāmantakavihāre pañca[pu]ratvaṃ vihāreṣu parya[61a3]ntaḥ /
+/ kavāṭikāyāś cakrikāghaṭikāśūcīnāṃ / // 17.139 //
 
-### Section 113
+/ ajapādakadaṇḍadhāraṇam\* / // 17.140 //
 
-/ tripuratvaṃ bhikṣuṇīnāṃ /
+/ arāmathaina vānanaṃ / // 17.141 //
 
-### Section 114
+/ karaṇaṃ prāsādasya [vya]yanāgrataḥ / // 17.142 //
 
-/ atirecanaṃ gandhakuṭivātāgrapotikayoḥ puradvayena /
+/ saptāṣṭeṣṭakāstaradānam\* / // 17.143 //
 
-### Section 115
+/ taduparinyāsapaṭṭasya / // 17.144 //
 
-/ niravadyam eṣāṃ purojitve bharasya purodveṣṭanam* /
+/ tasya staṃbhapaṃkteḥ / // 17.145 //
 
-### Section 116
+/ teṣāṃ trikaṭapatrāṇāṃ / // 17.146 //
 
-/ prārabdhasya ca vṛhatto lpasya vā karaṇārthaṃ bhañjanam* /
+/ teṣāṃ sikānāṃ / // 17.147 //
 
-### Section 117
+/ tāsāṃ dharaṇīnāṃ / // 17.148 //
 
-/ bṛhatvārthaṃ [stū]papratimayoḥ /
+/ tāsāṃ paṭṭānām\* / // 17.149 //
 
-### Section 118
+/ teṣām iṣṭakāstarasya / // 17.150 //
 
-/ sīrṇatānimittaṃ tulyayor api niṣṭhitayoś ca /
+/ tasya kṣodakasya / // 17.151 //
 
-### Section 119
+/ aprapātārthaṃ vedikakaraṇaṃ / // 17.152 //
 
-/ pradeśasya ca pratisaṃskaraṇārtham /
+/ akampanāyām asyām avasaṃgadānaṃ / // 17.153 //
 
-### Section 120
+/ lohakīlakair asya saṃparvaṇam\* / // 17.154 //
 
-/ avatāraṇañ ca katrādīnāṃ /
+/ sopānasyātirohārthaṃ karaṇaṃ / // 17.155 //
 
-### Section 121
+/ adhaḥśailamayasya / // 17.156 //
 
-/ anyā[61a4]ropanāyāpi /
+/ mṛnmayasya / // 17.157 //
 
-### Section 122
+/ madhye / // 17.158 //
 
-/ naitadartham anuṣṭhāpitā nayet* /
+/ upari dārumayasya / // 17.159 //
 
-### Section 123
+/ adhirohen niḥśrayaṇyā / // 17.160 //
 
-/ jātakādicitrabuddhavacanalekhanayoś ca /
+/ dāruvaṃsa(ṃ)rajjumayyām api / // 17.161 //
 
-### Section 124
+/ iṣṭakāstaraṇapuṣkariṇikāyāṃ dvārakoṣṭake cākardamībhāvāya dānam\* / // 17.162 //
 
-/ bhaṃgyasyaiṣa viśeṣasya kriyāyai /
+/ tadupari kṣodakasya / // 17.163 //
 
-### Section 125
+/ sudhāyās tasya / // 17.164 //
 
-/ karaṇam akṛtāvārabhyānyena śeṣasya /
+/ abhāve kāṣṭhapaṭṭasya padatrāṇārtham\* / // 17.165 //
 
-### Section 126
+/ antare ntare vaiṣṭakāyāḥ / // 17.166 //
 
-/ deyatvam ardhotthite saṃghārthañ ce[d] utthānakasya /
+/ caitye py etat\* / // 17.167 //
 
-### Section 127
+/ kṛtatvam asyāvyāmamātre kṛtatāyām / // 17.168 //
 
-/ paścādbhaktaṃ taddāne kālo hemantaś ce[d] grīṣmaś ceti pūrvabhaktaṃ /
+### 169\. \*\*(17,2,6) siṃhāsanādikaraṇam /
 
-### Section 128
+/ si[ṃ]hānasya karaṇañ caturasrakasya / // 17.169 //
 
-/ bhaktakaraṇīyakālasya śeṣaṇaṃ /
+/ si[ṃ]hamukhatvaṃ pādakeṣu / // 17.170 //
 
-#### **(Vin_17,2,4) yātrāpravartanam /
+/ grahaṇāya saṃcāraṇe lohakaṇṭakānāṃ catuṣke py eṣu dānam / // 17.171 //
 
-/ nāsajjī[61a5]bhūya tato yatrāyāṃ pravartet* /
+/ paṭṭikābhiḥ dānam\* / // 17.172 //
 
-### Section 130
+/ masūkarasyādānam\* / // 17.173 //
 
-/ prakṣālitaṃ hastapāttatvaṃ tadantaḥ /
+/ upari vitānasya / // 17.174 //
 
-### Section 131
+/ lambanānāṃ sopānakasya karaṇam iṣṭakāmayasya sthire / // 17.175 //
 
-/ purobhaktikam utthānakārakaḥ samādāpayet* /
+/ saṃcārye kāṣṭhamayasya / // 17.176 //
 
-### Section 132
+/ asaṃpattau niḥśrayaṇikāyāḥ / // 17.177 //
 
-/ paścadbhakte pānakahastapādābhyaṃgaṃ /
+/ pādapīṭhasya karaṇam\* / // 17.178 //
 
-#### **(Vin_17,2,5) dvārādikaraṇam /
+/ patravaibhaṅgukānām upari dānam\* / // 17.179 //
 
-/ nayanānāṃ dvārakaraṇaṃ /
+/ kakṣapiṇḍakasya vā / // 17.180 //
 
-### Section 134
+/ pādayor ālambanam atrārthaḥ / // 17.181 //
 
-/ kacāṭadānam* /
+/ saṃpattir asya śilayā kākacaṭakayoḥ / // 17.182 //
 
-### Section 135
+### 183\. \*\*(17,2,7) jālādidānam /
 
-/ āyāmakaṭakacarmakhaṇḍikayoḥ /
+/ pārāvatebhyo bhuñjānānā[mivi]heṭhāya jāladānam\* / // 17.183 //
 
-### Section 136
+/ cāturvidhyam asya / // 17.184 //
 
-/ vātāyanakaraṇam /
+/ mauñje vāvalvajaḥ sāṇakaḥ kārpyāsikā iti / // 17.185 //
 
-### Section 137
+/ cakrikāṇāṃ caturṣu koneṣu dānaṃ / // 17.186 //
 
-/ madhyebahiḥsaṃvṛtasyābhyantare viśālasya samudrākṛteḥ /
+/ tāsu bandhaḥ / // 17.187 //
 
-### Section 138
+/ sphuṭa(nā)naṃ kledaś ca kāṣṭhasya tasmād ayomayīnāṃ / // 17.188 //
 
-/ jāli[61a6]kādānam* /
+/ chidrasyāsyaikadeśe karaṇam / // 17.189 //
 
-### Section 139
+/ bhukte praveśāya / // 17.190 //
 
-/ kavāṭikāyāś cakrikāghaṭikāśūcīnāṃ /
+/ velāyāmasya pidhānam\* / // 17.191 //
 
-### Section 140
+/ pānīyena prāsādasyāplavanāya varṣāsu paṭṭānāṃ dānaṃ [sta]mbhāntareṣu / // 17.192 //
 
-/ ajapādakadaṇḍadhāraṇam* /
+/ ālokāya pradeśam utsṛjya / // 17.193 //
 
-### Section 141
+/ abhāve kiṭakānāṃ kiliñjānām vā / // 17.194 //
 
-/ arāmathaina vānanaṃ /
+/ vārṣikamāsacatuṣṭayānte panayanam\* / // 17.195 //
 
-### Section 142
+### 196\. \*\*(17,2,8) maṇḍalavāṭādikaraṇam /
 
-/ karaṇaṃ prāsādasya [vya]yanāgrataḥ /
+/ karaṇaṃ maṇḍalavāṭasya / // 17.196 //
 
-### Section 143
+/ śītalasthānatāyai bahiḥ bhittidānam\* / // 17.197 //
 
-/ saptāṣṭeṣṭakāstaradānam* /
+/ stambhapaṃkteḥ / // 17.198 //
 
-### Section 144
+/ vātayanamuktiḥ / // 17.199 //
 
-/ taduparinyāsapaṭṭasya /
+/ āsanottamasamānakakṣyāparimānāntānām\* / // 17.200 //
 
-### Section 145
+/ jālikākavāṭikayoḥ dānam\* / // 17.201 //
 
-/ tasya staṃbhapaṃkteḥ /
+/ karaṇabhaktāgnyupasthāpanacaṃkramaṇaśālānām\* / // 17.202 //
 
-### Section 146
+/ avacchādanakānāñ ca kaṇṭhādeśaparikṣiptānāṃ / // 17.203 //
 
-/ teṣāṃ trikaṭapatrāṇāṃ /
+### 204\. \*\*(17,2,9) bhūmigṛhakakaraṇam /
 
-### Section 147
+/ kalpate bhūmigṛhakam\* / // 17.204 //
 
-/ teṣāṃ sikānāṃ /
+/ prāsādavad atra vedikāgataṃ / // 17.205 //
 
-### Section 148
+/ veṣṭikatvañ ca kanthāyāṃ pravrajitārāmasya / // 17.206 //
 
-/ tāsāṃ dharaṇīnāṃ /
+/ / / muktodakabhramatvañ ca bhitt[e]ḥ / // 17.207 //
 
-### Section 149
+/ vāṭaparikhābhyāṃ ca / // 17.208 //
 
-/ tāsāṃ paṭṭānām* /
+/ pudgalasya ca vihāraḥ saparikaraḥ / // 17.209 //
 
-### Section 150
+/ karaṇaṃ nīlādikṛtsnanimittāmukhībhāvāya nīlādicaturvidhyasya layanabhittīnāṃ / // 17.210 //
 
-/ [61b1] teṣām iṣṭakāstarasya /
+### 211\. \*\*(17,2,10)citraṇam ārāmasya /
 
-### Section 151
+/ kalpat[e] citritatvaṃ pravrajitārāmasya / // 17.211 //
 
-/ tasya kṣodakasya /
+/ dvāre yakṣāṇāṃ citraṇaṃ vajradharādihastānāṃ / // 17.212 //
 
-### Section 152
+/ dvārakoṣṭhake saṃsāracakrasya / // 17.213 //
 
-/ aprapātārthaṃ vedikakaraṇaṃ /
+/ gaṇḍapañcakasya karaṇaṃ / // 17.214 //
 
-### Section 153
+/ ūrdhaṃ d[e]vamanuṣyāṇām / // 17.215 //
 
-/ akampanāyām asyām avasaṃgadānaṃ /
+/ caturṇāṃ dvīpānāṃ / // 17.216 //
 
-### Section 154
+/ aupapādukānāṃ satvānāṃ ghaṭiyaṃtravaccyavamānānām upapadyamānānāṃ ca rāgadveṣamohānāṃ pārāvatabhujaṃgasūkarākāreṇa / // 17.217 //
 
-/ lohakīlakair asya saṃparvaṇam* /
+/ grasyamānayor mohena pūrvayoḥ / // 17.218 //
 
-### Section 155
+/ pratītasamutpādasya sāmantake dvādaśāṅgasya / // 17.219 //
 
-/ sopānasyātirohārthaṃ karaṇaṃ /
+/ sarvasyānityatayā gra[sta]sya / // 17.220 //
 
-### Section 156
+/ ūrdhaṃ buddhasya śuklaṃ nirvāṇamaṇḍalam upadarśayet\* / // 17.221 //
 
-/ adhaḥśailamayasya /
+/ gāthayor ārabdham iti dvayor adhastāt\* / // 17.222 //
 
-### Section 157
+/ ākhyātur asya sthāpanam\* / // 17.223 //
 
-/ mṛnmayasya /
+/ sāmantakenāsya mahāprātihāryamārabhaṅgayoḥ / // 17.224 //
 
-### Section 158
+/ prāsāde jātakānāṃ / // 17.225 //
 
-/ madhye /
+/ mālādhārāṇāṃ yakṣāṇāṃ gandhakuṭidvāre // 17.226 //
 
-### Section 159
+upasthāpanaśālāyāṃ sthavirapaṃkteḥ / // 17.227 //
 
-/ upari dārumayasya /
+/ gan\*jadvāre ṅkurahastānāṃ yakṣāṇāṃ / // 17.228 //
 
-### Section 160
+/ khādyahastānāṃ bhojanamaṇḍape / // 17.229 //
 
-/ adhirohen niḥśrayaṇyā /
+/ jentākāśālāyām aṅkurakaśahastānāṃ kubhāṇḍānāṃ cāgnidvīpayatāṃ / // 17.230 //
 
-### Section 161
+/ agniśālāyāṃ mecakādi kurvatām agniṃ\* ca jvālayatāṃ kumbhāṇḍaputrāṇāṃ / // 17.231 //
 
-/ dāruvaṃsa(ṃ)rajjumayyām api /
+/ dānapater dīpaṃ dhārayato devadūti yasya ca / // 17.232 //
 
-### Section 162
+/ nānālaṃkāravibhūṣitānāṃ kalaśa[hastā]nāṃ nāgakanyakānāṃ codakaṃ dhārayantīnāṃ pānīyamaṇḍape / // 17.233 //
 
-/ iṣṭakāstaraṇapu[61b2]ṣkariṇikāyāṃ dvārakoṣṭake cākardamībhāvāya dānam* /
+/ glānakalpikaśālāyāṃ tathāgatasya glānam upatiṣṭhataḥ / // 17.234 //
 
-### Section 163
+/ varcaḥprasrāvakuṭyoḥ śivapathikāyāḥ śiraṣkaroṭer vā / // 17.235 //
 
-/ tadupari kṣodakasya /
+### 236\. \*\*(17,2,11)vihārasammārjanādi /
 
-### Section 164
+/ na vihāre nabhyavakāśe sadhūmam agniṃ\* kuryād dhārayed dhārakuṭṭime sarvaṃ / // 17.236 //
 
-/ sudhāyās tasya /
+/ dhārayet tadarthaṃ bhraṣṭikāṃ / // 17.237 //
 
-### Section 165
+/ samāvartanārthañ cāyomayaṃ daṇḍatapakam\* / // 17.238 //
 
-/ abhāve kāṣṭhapaṭṭasya padatrāṇārtham* /
+/ ḍhiṃ\*sukenāpi dārumayenaitatkāryasampattiḥ / // 17.239 //
 
-### Section 166
+/ vihāram upadhivārikaḥ saṃmṛ[hyā]t pratyahaṃ / // 17.240 //
 
-/ antare ntare vaiṣṭakāyāḥ /
+/ asaktāv upayujyamānaṃ pradeśaṃ / // 17.241 //
 
-### Section 167
+/ avaśiṣṭam aṣṭamyāṃ caturdaśyāṃ ca sarvasaṃghe gaṇḍīm ākoṭṭya dharmyayā vā kathayāryeṇa vā tūṣṇīmbhāvena / // 17.242 //
 
-/ caitye py etat* /
+/ dharmotsave sekaḥ sukumāryāś ca gomayakārṣāḥ pradānam\* / // 17.243 //
 
-### Section 168
+/ snānam antera / // 17.244 //
 
-/ kṛtatvam asyāvyāmamātre kṛtatāyām /
+/ hastapādaprakṣālanam vā / // 17.245 //
 
-#### **(Vin_17,2,6) siṃhāsanādikaraṇam /
+/ gātrasya codakadigdhenānuparimārjanam\* / // 17.246 //
 
-/ si[ṃ]hānasya karaṇañ caturasrakasya /
+/ snehalābhasya karaṇaṃ / // 17.247 //
 
-### Section 170
+/ ratnārthaṃ saṃmṛṣṭāmṛṣṭayor gandhakūṭipratimācaityayaṣṭichayānāṃ cāryāṃ gāthāṃ paṭhatā laṃghaṇaṃ / // 17.248 //
 
-/ si[ṃ]hamukhatvaṃ pādakeṣu /
+/ śayanāsanasyānayor evāhnoḥ pratyavekṣaṇaṃ saṃskaraṇaṃ niḥsṛtaiḥ / // 17.249 //
 
-### Section 171
+/ sekasaṃmārgasukumārigomayakārṣāpradānāni vāsavastuni kurvīt\* / // 17.250 //
 
-/ grahaṇāya saṃcāraṇe lohakaṇṭakānāṃ catu[61b3]ṣke py eṣu dānam /
+/ śayanāsanaṃ malinaṃ prasphoṭayet\* / // 17.251 //
 
-### Section 172
+/ atīva ced dhāvet\* / // 17.252 //
 
-/ paṭṭikābhiḥ dānam* /
+/ ūrdhaṃ sekāssaṃsṛṣṭiḥ / // 17.253 //
 
-### Section 173
+/ tata[ś] ca prajñapanam(a) / // 17.254 //
 
-/ masūkarasyādānam* /
+/ na prasphoṭite sarajaskatāyām ādhāre / // 17.255 //
 
-### Section 174
+/ prajña[pra]nīyebhyo vastrasyaikasya prasphoṭane viniyogaḥ / // 17.256 //
 
-/ upari vitānasya /
+/ lūhasya / // 17.257 //
 
-### Section 175
+/ pratisaṃskaraṇam asya / // 17.258 //
 
-/ lambanānāṃ sopānakasya karaṇam iṣṭakāmayasya sthire /
+/ aśakyatāyāṃ cīrīkṛtya yaṣṭyām upanibadhya prasphoṭanam\* / // 17.259 //
 
-### Section 176
+/ tathāpy ayogyatve gomayamṛdāstambhasuśire kuṇyasya vā lepanam\* / // 17.260 //
 
-/ saṃcārye kāṣṭhamayasya /
+/ puṇyābhivṛddhiciratāyai dāttaḥ / // 17.261 //
 
-### Section 177
+/ na dvārakoṣṭhake prāsāde vā śayyāprajñaptiṃ kṛtvā vā dhāraṇaṃ kuryāt\* / // 17.262 //
 
-/ asaṃpattau niḥśrayaṇikāyāḥ /
+/ kuryād aśadrava pratipakṣeṇārtham aṣṭamīcaturdaśai prāsāde / // 17.263 //
 
-### Section 178
+### 264\. \*\*(17,2,12)maṃcapīṭhādidhāraṇam /
 
-/ pādapīṭhasya karaṇam* /
+/ dhārayet\* maṃcapīṭham\* / // 17.264 //
 
-### Section 179
+/ kuṭimāvināśārtham\* [ maṇḍalam adhaḥpādakachedaṃ kāraye[nu]ṣamuṭake cainaṃ sthāpayen natukena vā veṣṭayet\* / // 17.265 //
 
-/ patravaibhaṅgukānām upari dānam* /
+/ nāsaṃgho lekhyapādakapīṭhakāsvīkṛtaṃ [bha]jeta / // 17.266 //
 
-### Section 180
+/ na bhadrāsanamāyāṅgāsanayoḥ / // 17.267 //
 
-/ kakṣapiṇḍakasya vā /
+/ na dīpavṛkṣasya / // 17.268 //
 
-### Section 181
+/ anekalatakasyety anyaparam\* / // 17.269 //
 
-/ pādayor ālambanam atrā[61b4]rthaḥ /
+/ dhārayec caturasrakaṃ vṛṣīm [vo(pi)]padhānakaṃ ca / // 17.270 //
 
-### Section 182
+/ caturdviguṇyadviguṇīkṛtya sevanam\* / // 17.271 //
 
-/ saṃpattir asya śilayā kākacaṭakayoḥ /
+/ tūlena pūraṇaṃ / // 17.272 //
 
-#### **(Vin_17,2,7) jālādidānam /
+/ nākṛtaṃ pratyavekṣaṇe śayyāṃ kalpayet\* / // 17.273 //
 
-/ pārāvatebhyo bhuñjānānā[mivi]heṭhāya jāladānam* /
+/ nānupasthāpya smṛtim\* / // 17.274 //
 
-### Section 184
+### 275\. \*\*(17,2,13)sahāniṣīdanam /
 
-/ cāturvidhyam asya /
+/ nāpareṇe sārdham ekatra maṃce saṃ[s]tare nyatra vā / // 17.275 //
 
-### Section 185
+/ kalpayed asaṃbhave lajjī pṛtha[k] pratyāsthī[tyā]ntare vṛṣikāpātrasthāvikādi dattvā smṛtim upasthāpya / // 17.276 //
 
-/ mauñje vāvalvajaḥ sāṇakaḥ kārpyāsikā iti /
+/ na trayād ūrdhaṃ pracitiḥ sāhyena maṃcarūḍhatāṃ bhajet\* / // 17.277 //
 
-### Section 186
+/ na dvayā dhīrghapīṭhi / // 17.278 //
 
-/ cakrikāṇāṃ caturṣu koneṣu dānaṃ /
+/ nāsaṃtyām anekaḥ / // 17.279 //
 
-### Section 187
+/ na trivarṣāḥ pareṇāntaritena sārdham āsanasya / // 17.280 //
 
-/ tāsu bandhaḥ /
+/ bhaje[d] āntargṛhe upādhyāyenāpy āsanābhāve smṛtim upasthāpya / // 17.281 //
 
-### Section 188
+/ na kvacid gṛhiṇānupasaṃ[(n)pa]nnena vā / // 17.282 //
 
-/ sphuṭa(nā)naṃ kledaś ca kāṣṭhasya tasmād ayomayīnāṃ /
+/ na ṣaṇṇadṛpaṇḍakamātṛghātakāditīrthyatīrthyākrāntaka[ste]yasaṃvāsikanānāsaṃvāsikāsaṃvāsikaiḥ / // 17.283 //
 
-### Section 189
+/ na śi[kṣā]dattakaḥ / // 17.284 //
 
-/ chidrasyāsyaikadeśe karaṇam /
+### 285\. \*\*(17,2,14)sāṃghikapariṣkāreṣu vartanam /
 
-### Section 190
+/ śikṣādattakenāsanatvaṃ cilinimikāyāḥ sopasaṃpatsaṃghasannipātād anyatra / // 17.285 //
 
-/ bhukte prave[61b5]śāya /
+/ na sthalikāyāḥ saṃkaṭasaṃbādhaprāptāv anāpattiḥ / // 17.286 //
 
-### Section 191
+/ saṃcāraṇe śayanāsanasya dvau ced ekena maṃcapīṭhasya vā grahaṇam apareṇa vṛśyādeḥ / // 17.287 //
 
-/ velāyāmasya pidhānam* /
+### Chapter 288
 
-### Section 192
+/ naita[tsā]ṃghikamadayam ākarṣenniṣkarṣed dhīna tathā kuryād yathāsya // 17.288 //
 
-/ pānīyena prāsādasyāplavanāya varṣāsu paṭṭānāṃ dānaṃ [sta]mbhāntareṣu /
+[drū]mamalarajobhiyogaḥ saṃpadyet\* /
 
-### Section 193
+/ nāsyāśucikuṭyoḥ sā[nni]hityam bhajet\* / // 17.289 //
 
-/ ālokāya pradeśam utsṛjya /
+/ na vinasya chorayet\* / // 17.290 //
 
-### Section 194
+/ ātapanaṃ sye śoṣaṇaṃ prasphoṭanaṃ chidrer gaḍakadānam\* / // 17.291 //
 
-/ abhāve kiṭakānāṃ kiliñjānām vā /
+/ da[ṇḍa]kasya sphoṭo / // 17.292 //
 
-### Section 195
+/ kṣīṇamadhyasyāntayor madhyatākaraṇam / // 17.293 //
 
-/ vārṣikamāsacatuṣṭayānte panayanam* /
+/ raṃjanaṃ tad arhasya / // 17.294 //
 
-#### **(Vin_17,2,8) maṇḍalavāṭādikaraṇam /
+/ aśakyapratisaṃskaraṇatāyāṃ dīpeṣu viniyogo vartikātvena ratnopayogeṣu pudgaladātṛkeṣv api / // 17.295 //
 
-/ karaṇaṃ maṇḍalavāṭasya /
+/ anupayajyamānasyātra kardamena bhittistambhakavāṭasuṣireṣu ratneṣu lepanam ity anupratipattiḥ / // 17.296 //
 
-### Section 197
+/ addeṣṭasye gṛhītrā / // 17.297 //
 
-/ śītalasthānatāyai bahiḥ bhittidānam* /
+/ śiṣṭasya saṃgh[e]na saṃnipatya gaṇḍyākoṭanena / // 17.298 //
 
-### Section 198
+/ na śakyaṃ sāṃghikam apaharantaṃ dṛṣ[ṭra] na nivārayet\* / // 17.299 //
 
-/ stambhapaṃkteḥ /
+/ no trāse sāṃghikam avyupekṣeran\* / // 17.300 //
 
-### Section 199
+/ asaṃprāptasya sthānam\* / // 17.301 //
 
-/ vā[61b6]tayanamuktiḥ /
+/ netarūpatraiyojyatvaṃ / // 17.302 //
 
-### Section 200
+/ paribhuktir asaṃbhave svasthānopanayanasya sthānāntare paribhogena / // 17.303 //
 
-/ āsanottamasamānakakṣyāparimānāntānām* /
+/ na sthānāntarīyaṃ bhaktopakaraṇalābhaṃ sthānāntare paribhuñjīt\* / // 17.304 //
 
-### Section 201
+/ tenamanyasmai dadyuḥ / // 17.305 //
 
-/ jālikākavāṭikayoḥ dānam* /
+/ dāsyatvaṃ grahītuḥ / // 17.306 //
 
-### Section 202
+/ dātur apragame / // 17.307 //
 
-/ karaṇabhaktāgnyupasthāpanacaṃkramaṇaśālānām* /
+/ nirava[d]yoṃsibhiḥ sāṃghikasya svasyaiva nirupayojyasya tṛṇakāṣṭhasyopayogaḥ / // 17.308 //
 
-### Section 203
+/ yathāgatikānuddiṣṭa avṛttyopayojyena yathāvṛddhikā / // 17.309 //
 
-/ avacchādanakānāñ ca kaṇṭhādeśaparikṣiptānāṃ /
+/ sāhye yācanasyaiṣāṃ / // 17.310 //
 
-#### **(Vin_17,2,9) bhūmigṛhakakaraṇam /
+/ nāto viprayuktaṃ viyojayet\* / // 17.311 //
 
-/ kalpate bhūmigṛhakam* /
+/ śuddhatvam udakena pādasyaitat tadbhāvane / // 17.312 //
 
-### Section 205
+/ praviṣṭatvaṃ kuṭau tat\* / // 17.313 //
 
-/ prāsādavad atra vedikāgataṃ /
+/ na niṣadyāyoniṣadyāṣaṇṇam utthāpayeta / // 17.314 //
 
-### Section 206
+/ nāsyāṃ yathāvṛddhikā / // 17.315 //
 
-/ veṣṭikatvañ ca kanthāyāṃ pravrajitārāmasya /
+/ na kardamāmiṣapariśuddhaṃ bhikṣuṃ / // 17.316 //
 
-### Section 207
+/ nāgantryā niṣīdet\* / // 17.317 //
 
-/ [62a1] / / muktodakabhramatvañ ca bhitt[e]ḥ /
+/ na saty arthini kṛtakṛtya āvṛddhi bhojyam\* dhāray[e]t\* / // 17.318 //
 
-### Section 208
+/ akṛtakṛtyatvam antarālārthatantratāyāṃ muktāvāsanasya / // 17.319 //
 
-/ vāṭaparikhābhyāṃ ca /
+/ cīvareṇainadāyapaṭṭena vā tadādhiṣṭhitaṃ kurvīt\* / // 17.320 //
 
-### Section 209
+/ nārthisadbhāve satyāṃ gatau sāṃghikasya paliguddhatāṃ bhajet\* / // 17.321 //
 
-/ pudgalasya ca vihāraḥ saparikaraḥ /
+/ niravadyam evaṃvidhād viyojanaṃ satyarthe / // 17.322 //
 
-### Section 210
+### 323\. \*\*(17,2,15)nāpitabhāṇḍādidhāraṇam /
 
-/ karaṇaṃ nīlādikṛtsnanimittāmukhībhāvāya nīlādicaturvidhyasya layanabhittīnāṃ /
+/ dhārayet saṃgho niṣadāṃ putrakaṃ cāsyāḥ / // 17.323 //
 
-#### **(Vin_17,2,10)citraṇam ārāmasya /
+/ nāpitabhāṇḍañ ca suktyāṃ prakṣipya bhitto sthāpanam\* / // 17.324 //
 
-/ kalpat[e] citritatvaṃ pravrajitārāmasya /
+/ vāsī ca saparaśunakhādanādi ta[d] bhāṇḍam\* / // 17.325 //
 
-### Section 212
+/ dānam anenāmṛnmayasya bhikṣoḥ yācitakatvena / // 17.326 //
 
-/ dvāre yakṣāṇāṃ citraṇaṃ vajradharādihastānāṃ /
+/ na bhikṣuṇīkācabhāṇḍaṃ dhārayet\* / // 17.327 //
 
-### Section 213
+/ dhārayet sarvaṃ tailabhājanam\* / // 17.328 //
 
-/ dvārakoṣṭhake saṃsāracakrasya /
+/ kaurḍavāt prabhṛtyardhakauḍavāt\* / // 17.329 //
 
-### Section 214
+/ sthālīmāyasīñ [ca] / // 17.330 //
 
-/ gaṇḍapañcakasya karaṇaṃ /
+/ asyāḥ paryaṅkikāṃ / // 17.331 //
 
-### Section 215
+/ mṛnmayañ ced dhānam\* / // 17.332 //
 
-/ ūrdhaṃ d[e]vamanuṣyā[62a2]ṇām /
+/ labdhasaṃvṛtiḥ daṇḍāṃ / // 17.333 //
 
-### Section 216
+/ sikyaṃ caikavarṇaṃ / // 17.334 //
 
-/ caturṇāṃ dvīpānāṃ /
+/ da[dyu]r ene? / // 17.335 //
 
-### Section 217
+/ jīrṇaglānayoḥ / // 17.336 //
 
-/ aupapādukānāṃ satvānāṃ ghaṭiyaṃtravaccyavamānānām upapadyamānānāṃ ca rāgadveṣamohānāṃ pārāvatabhujaṃgasūkarākāreṇa /
+/ saṃbhavaty anayor ekena vacasā dānam\* / // 17.337 //
 
-### Section 218
+/ dhāraṇaṃ saśabdasya śarīsṛpādipratikriyārthaṃ daṇḍasya / // 17.338 //
 
-/ grasyamānayor mohena pūrvayoḥ /
+/ bandhanaṃ yaṣṭe mūlāsphoṭe kūṭena / // 17.339 //
 
-### Section 219
+/ prāntādaṭṭanena / // 17.340 //
 
-/ pratītasamutpādasya sāmantake dvādaśāṅgasya /
+/ dhāraye[ccha]traṃ vā rūḍhaṃ [va]rṇamayam vā / // 17.341 //
 
-### Section 220
+/ pañjarapramāṇa daṇḍam\* / // 17.342 //
 
-/ sarvasyānityatayā gra[sta]sya /
+### 343\. \*\*(17,2,16)grāmādicaryā /
 
-### Section 221
+/ nānekagrāmamadhye gaccheta / // 17.343 //
 
-/ ūrdhaṃ buddhasya śuklaṃ nirvāṇamaṇḍalam upadarśayet* /
+/ mārgavaśata cet\* pārśvāvanatena / // 17.344 //
 
-### Section 222
+/ pracaret paṇḍāya varṣattāyāṃ devasya / // 17.345 //
 
-/ gāthayo[62a3]r ārabdham iti dvayor adhastāt* /
+/ nākalpikatvam\* / // 17.346 //
 
-### Section 223
+/ daṇḍe nilīnasya / // 17.347 //
 
-/ ākhyātur asya sthāpanam* /
+/ sthite gṛheṣu sthāpanam\* / // 17.348 //
 
-### Section 224
+/ nirgacchatā grahaṇam\* / // 17.349 //
 
-/ sāmantakenāsya mahāprātihāryamārabhaṅgayoḥ /
+/ na ghoṣaveśapānāgārarājakulacaṇḍalākaṭhinasthatāṃ bhajet\* / // 17.350 //
 
-### Section 225
+/ nāśucikuṭisamīpe vasthānam\* / // 17.351 //
 
-/ prāsāde jātakānāṃ /
+### 352\. \*\*(17,2,17)āraṇyakakaraṇīyam /
 
-### Section 226
+/ na ratnabhūtena vastrenāraṇye nivaset\* / // 17.352 //
 
-/ mālādhārāṇāṃ yakṣāṇāṃ gandhakuṭidvāre
+/ na merukācacūrṇena praṇākāsaṃjātāḥ / // 17.353 //
 
-### Section 227
+/ hiṃ\*goḥ / // 17.354 //
 
-upasthāpanaśālāyāṃ sthavirapaṃkteḥ /
+/ nimvāvāsakapra[traṃ]ṇām vā / // 17.355 //
 
-### Section 228
+/ tatpuṭasya tatropakaraṇata[ra]tvam\* / // 17.356 //
 
-/ gan*jadvāre ṅkurahastānāṃ yakṣāṇāṃ /
+/ śoṣaṇam asye tadartham\* / // 17.357 //
 
-### Section 229
+/ digmārgatithidivasanakṣatreṣv araṇyakakuśalaḥ syāt\* / // 17.358 //
 
-/ khādyahastānāṃ bhojanamaṇḍape /
+/ nityasannihitāgnipānīyaḥ / // 17.359 //
 
-### Section 230
+/ saktut saṃnidadhyānnatukāni madhusarppiṣyi yathāśakti / // 17.360 //
 
-/ jentākāśālāyām aṅkurakaśahastānāṃ kubhā[62a4]ṇḍānāṃ cāgnidvīpayatāṃ /
+/ śeṣaṃ bhojanā jñāyate cet\* / // 17.361 //
 
-### Section 231
+### 362\. \*\*(17,2,18)bhikṣuṇyakaraṇīyam /
 
-/ agniśālāyāṃ mecakādi kurvatām agniṃ* ca jvālayatāṃ kumbhāṇḍaputrāṇāṃ /
+/ na bhikṣuṇy araṇye vaset\* / // 17.362 //
 
-### Section 232
+/ karaṇaṃ varṣakasya nagarābhyaṃtare / // 17.363 //
 
-/ dānapater dīpaṃ dhārayato devadūti yasya ca /
+/ nāsyaiṣāya dvāre tiṣṭhet\* / // 17.364 //
 
-### Section 233
+/ nāvalokanake / // 17.365 //
 
-/ nānālaṃkāravibhūṣitānāṃ kalaśa[hastā]nāṃ nāgakanyakānāṃ codakaṃ dhārayantīnāṃ pānīyamaṇḍape /
+/ na catuṣpatho / // 17.366 //
 
-### Section 234
+/ nāprāvṛtavatī / // 17.367 //
 
-/ glānakalpikaśālāyāṃ tathāgatasya glānam upatiṣṭhataḥ /
+/ prāvaraṇatvam atra saṃkakṣikāyāḥ / // 17.368 //
 
-### Section 235
+/ nāpidhāyino bāhor gṛhisaṃnidhāne / // 17.369 //
 
-/ varcaḥpra[62a5]srāvakuṭyoḥ śivapathikāyāḥ śiraṣkaroṭer vā /
+/ ardhaparyaṅko syāḥ paryaṅkasthāne // 17.370 //
 
-#### **(Vin_17,2,11)vihārasammārjanādi /
+dadīt\* prasrāvakaraṇadvāre prāṇakāpraveśāya vastraprabhṛti / // 17.371 //
 
-/ na vihāre nabhyavakāśe sadhūmam agniṃ* kuryād dhārayed dhārakuṭṭime sarvaṃ /
+/ na praveśāvaraṇaṃ vihāre bhikṣuṇīnāṃ / // 17.372 //
 
-### Section 237
+/ bhikṣavaṣkuryuḥ / // 17.373 //
 
-/ dhārayet tadarthaṃ bhraṣṭikāṃ /
+/ anālāpāne avavādapoṣadhapravāraṇāsthāpanair enāḥ paridamayeyuḥ / // 17.374 //
 
-### Section 238
+/ nānanujñāsyeṣā bhikṣuṃ vihāraṃ praviśet\* / // 17.375 //
 
-/ samāvartanārthañ cāyomayaṃ daṇḍatapakam* /
+/ satyasinasāntare bhyanujñānaṃ / // 17.376 //
 
-### Section 239
+/ prasne nirjayo praduṣṭatāṃ / // 17.377 //
 
-/ ḍhiṃ*sukenāpi dārumayenaitatkāryasampattiḥ /
+### 378\. \*\*(17,2,19)sūcyādisamāyojanam /
 
-### Section 240
+/ śūcīghaṭikācakrikatāṭakākuñcikānāṃ bandhanāya vihāre samāyojanam\* / // 17.378 //
 
-/ vihāram upadhivārikaḥ saṃmṛ[hyā]t pratyahaṃ /
+### 379\. \*\*(17,2,20)upadhivārakakaraṇīyam /
 
-### Section 241
+/ pradoṣabadhvā pratyavekṣaṇam upadhivārikena vihārasya / // 17.379 //
 
-/ asaktāv upayujyamānaṃ pradeśaṃ /
+/ jāgaraṇaṃ sabhayatāyāṃ prāharikatvena / // 17.380 //
 
-### Section 242
+/ ta[tvyū]tena varjanaṃ svapnasamāpa[tyoḥ] / // 17.381 //
 
-/ avaśiṣṭam aṣṭamyāṃ caturdaśyāṃ ca sarvasaṃghe [62a6] gaṇḍīm ākoṭṭya dharmyayā vā kathayāryeṇa vā tūṣṇīmbhāvena /
+/ kṛtatām atra saṃvidhānasya upadhivārikaṃ saṃghasthaviraḥ pṛcchet\* / // 17.382 //
 
-### Section 243
+/ vihāramoṣe na ced baddhatvaṃ samāyuktair upadhivārikasya dāsya / // 17.383 //
 
-/ dharmotsave sekaḥ sukumāryāś ca gomayakārṣāḥ pradānam* /
+/ hāpane yāvatām etattāvatāmaṃśānāṃ / // 17.384 //
 
-### Section 244
+/ dhārayet kuñcikāṃ tāḍakaṃ ca / // 17.385 //
 
-/ snānam antera /
+/ nābaddhvā yāvad bhāvaṃ bandhanaiḥ dvāraṃ prakrāmeta / // 17.386 //
 
-### Section 245
+/ śūnyāvāsaṃ cet praviśe sekādy anukuryāt\* / // 17.387 //
 
-/ hastapādaprakṣālanam vā /
+/ bhāṇḍaṃ viprakṛtaṃ pratiśamayet\* nirmṛjya da[kṣa]maṃ cet\* / // 17.388 //
 
-### Section 246
+/ saṃścet kalpakār[o] lpaharitatāṃ kārayet\* / // 17.389 //
 
-/ gātrasya codakadigdhenānuparimārjanam* /
+/ gṛhiṇaś ced atrāgaccheyur dharmyam ebhyaṣkathām anyac ca śakyadharmaḥ kuryāt\* / // 17.390 //
 
-### Section 247
+### 391\. \*\*(17,2,21)vṛkṣaropaṇam /
 
-/ snehalābhasya karaṇaṃ /
+/ nākalpikaṃ vṛkṣaropaṇam\* / // 17.391 //
 
-### Section 248
+/ nainam uptvā na pālayet\* / // 17.392 //
 
-/ ratnārthaṃ saṃmṛṣṭāmṛṣṭayor gandhakūṭipratimācaityayaṣṭichayānāṃ cāryāṃ gāthāṃ paṭhatā laṃghaṇaṃ /
+/ āyuṣmaṇā tadvṛkṣam / // 17.393 //
 
-### Section 249
+/ anyamāphalanāt\* / // 17.394 //
 
-/ śayanā[62b1]sanasyānayor evāhnoḥ pratyavekṣaṇaṃ saṃskaraṇaṃ niḥsṛtaiḥ /
+/ ciratve paṃcakaṃ varṣāṇāṃ / // 17.395 //
 
-### Section 250
+/ svatvan niyuktasyātra bhikṣoḥ / // 17.396 //
 
-/ sekasaṃmārgasukumārigomayakārṣāpradānāni vāsavastuni kurvīt* /
+/ hastayoḥ śacanam\* / // 17.397 //
 
-### Section 251
+/ pādayoḥ / / dantakāṣṭhavisarjanam\* / // 17.398 //
 
-/ śayanāsanaṃ malinaṃ prasphoṭayet* /
+/ pātranirmādanaṃ snānam iti yāpanam\* / // 17.399 //
 
-### Section 252
+### 400\. \*\*(17,2,22)garbhagṛhakaraṇam /
 
-/ atīva ced dhāvet* /
+/ garbhagṛhakasya śītavāraṇārthaṃ karaṇaṃ / // 17.400 //
 
-### Section 253
+/ gavākṣākānām asyocchvāsāya mokṣaḥ / // 17.401 //
 
-/ ūrdhaṃ sekāssaṃsṛṣṭiḥ /
+/ avacchādanadānam\* / // 17.402 //
 
-### Section 254
+/ gṛṣme syāś cedārtham apanayaḥ pūrvasyāpi varṣāḥ svakledāntam\* / // 17.403 //
 
-/ tata[ś] ca prajñapanam(a) /
+/ nirvāhasya cāmbhasakaraṇaṃ / // 17.404 //
 
-### Section 255
+/ na mūlavṛttim avyupekṣaran\* / // 17.405 //
 
-/ na prasphoṭite sarajaskatāyām ādhāre /
+/ varṣadvibhāgena vibhajya parikarmaṇām\* / // 17.406 //
 
-### Section 256
+/ kvacid dantakāṣṭhabhakṣyaṇam\* kvacin mukhaśocanaṃ kvacit\* pādayor ity evaṃ na tatprasṛtatayā / // 17.407 //
 
-/ prajña[pra]nīyebhyo vastrasyaikasya prasphoṭane viniyogaḥ /
+### 408\. \*\*(17,2,23)puṣpaphalādirakṣā /
 
-### Section 257
+/ puṣpaphalarakṣa[ṇā]ya bhikṣūṇām uddeśaḥ / // 17.408 //
 
-/ lūhasya /
+/ bhaktakālādhvam apareṣām\* / // 17.409 //
 
-### Section 258
+/ prathamataraṃ bhuktvā tair gamanam\* / // 17.410 //
 
-/ prati[62b2]saṃskaraṇam asya /
+### 411\. \*\*(17,2,24)paṭhanam
 
-### Section 259
+/ pṛthag pravṛttyāpi pāṭhako bahutaropasthāpanakāriṇām aśakta sānukampet\* / // 17.411 //
 
-/ aśakyatāyāṃ cīrīkṛtya yaṣṭyām upanibadhya prasphoṭanam* /
+/ anukampetodgṛhya tadvinayaṃ taduddeśasvādhyāyanikaparipṛcchānikadānaiḥ bhikṣuṇīḥ / // 17.412 //
 
-### Section 260
+### 413\. \*\*(17,2,25)lekhanam /
 
-/ tathāpy ayogyatve gomayamṛdāstambhasuśire kuṇyasya vā lepanam* /
+/ likhel lekham\* / // 17.413 //
 
-### Section 261
+/ asamarthaś ca smartuṃ dhāraṇāya vinayaṃ / // 17.414 //
 
-/ puṇyābhivṛddhiciratāyai dāttaḥ /
+/ alekhyatvam asya / // 17.415 //
 
-### Section 262
+/ tadvad atra prātimokṣaḥ / // 17.416 //
 
-/ na dvārakoṣṭhake prāsāde vā śayyāprajñaptiṃ kṛtvā vā dhāraṇaṃ kuryāt* /
+/ tatpratisaṃyuktam / // 17.417 //
 
-### Section 263
+/ paiṅgaligasya ca / // 17.418 //
 
-/ kuryād aśadrava pratipakṣeṇārtham aṣṭamīcaturdaśai prāsāde /
+### 419\. \*\*(17,2,26)pariṣkāreṣu nimittakaraṇam /
 
-#### **(Vin_17,2,12)maṃcapīṭhādidhāraṇam /
+/ adoṣaṃ nimittakaraṇaṃ / // 17.419 //
 
-/ dhārayet* maṃcapīṭham* /
+/ sāṃghike nāmnaḥ śayanāsane lekhanaṃ / // 17.420 //
 
-### Section 265
+/ deyadharmoyamamukasyedaṃnāmni vihāra iti / // 17.421 //
 
-/ kuṭimāvināśārtham* [[62b3] maṇḍalam adhaḥpādakachedaṃ kāraye[nu]ṣamuṭake cainaṃ sthāpayen natukena vā veṣṭayet* /
+/ vastreṣu ca / // 17.422 //
 
-### Section 266
+/ anyatra caivaṃvidhe / // 17.423 //
 
-/ nāsaṃgho lekhyapādakapīṭhakāsvīkṛtaṃ [bha]jeta /
+### 424\. \*\*(17,2,27)buddhavacanasya chandasya nāropaṇam /
 
-### Section 267
+/ na buddhavacanaṃ chandasi pade krame vā tatparāyaṇatayāropya paṭhita u[d]gṛhṇītad vahiḥ śāstrāṇi samarthaḥ parasaṃjñapane anu[t]sṛjan buddhavacanābhiyogam\* / // 17.424 //
 
-/ na bhadrāsanamāyāṅgāsanayoḥ /
+/ tṛtīyo divasabhāgas tatkālo praṇātaḥ / // 17.425 //
 
-### Section 268
+/ rātreś ca / // 17.426 //
 
-/ na dīpavṛkṣasya /
+/ udgṛhṇītānugrāhiṇo mantrān\* / // 17.427 //
 
-### Section 269
+/ prayuñjīt\* / // 17.428 //
 
-/ anekalatakasyety anyaparam* /
+/ nopaghātinaḥ / // 17.429 //
 
-### Section 270
+### 430\. \*\*(17,2,28)ratnatrayabhinnā namasyatā /
 
-/ dhārayec caturasrakaṃ vṛṣīm [vo(pi)]padhānakaṃ ca /
+/ ratratrayasyaiṣu namasyasthāne vyāhāraḥ / // 17.430 //
 
-### Section 271
+/ nānyadevatāṃ namasyet\* / // 17.431 //
 
-/ caturdviguṇyadviguṇīkṛtya sevanam* /
+/ na pūjayet\* / // 17.432 //
 
-### Section 272
+/ nāsatkuryāt\* / // 17.433 //
 
-/ tūlena pūraṇaṃ /
+/ ārṣā gāthāṃ bhāṣaṇenainām abhimukhaṃ sthitvā saṃbodhyachaṭāśabdenāyanaprāpto 'nugṛhṇī[tā] / // 17.434 //
 
-### Section 273
+### 435\. \*\*(17,2,29)śilpānudgrahaṇam /
 
-/ nākṛtaṃ pratyavekṣaṇe śayyāṃ [62b4] kalpayet* /
+/ na śilpam anutiṣṭhet\* / // 17.435 //
 
-### Section 274
+### 436\. \*\*(17,2,30)upasthānādikaraṇīyatā /
 
-/ nānupasthāpya smṛtim* /
+/ śikṣeyer upasthāpayed vā / // 17.436 //
 
-#### **(Vin_17,2,13)sahāniṣīdanam /
+/ tadbhāṇḍa samutsṛjya śastrakośaṃ sūcīgṛhakaṃ melaṃdukaṃ ca / // 17.437 //
 
-/ nāpareṇe sārdham ekatra maṃce saṃ[s]tare nyatra vā /
+/ upatiṣṭhet kuśalaś cikitsayā tīrthyaṃ puṇyabhiprāyenānabhṛtikayā / // 17.438 //
 
-### Section 276
+/ na vivekaṃ dattvānyatra gacchet\* / // 17.439 //
 
-/ kalpayed asaṃbhave lajjī pṛtha[k] pratyāsthī[tyā]ntare vṛṣikāpātrasthāvikādi dattvā smṛtim upasthāpya /
+/ gacchet tadrūpeṣu pratyayeṣu prativihāre sāv upadrave vyapadiśya / // 17.440 //
 
-### Section 277
+/ kuryān nāpitakaraṇīyaṃ sabrahmacāriṇasulyavyajjanasya pratiguptapradeśe / // 17.441 //
 
-/ na trayād ūrdhaṃ pracitiḥ sāhyena maṃcarūḍhatāṃ bhajet* /
+/ ghaṭanaṃ ca bhagnaṃ mañcāṅgasya / // 17.442 //
 
-### Section 278
+/ granthanañ ca ratnārthaṃ mālāguṇānāṃ / // 17.443 //
 
-/ na dvayā dhīrghapīṭhi /
+/ lekhanañ ca ratnapūjabhūtasyāsatvakṛter ālekhyasya / // 17.444 //
 
-### Section 279
+/ tatvaṃ tadarthalekhāyāḥ / // 17.445 //
 
-/ nāsaṃtyām anekaḥ /
+### 446\. \*\*(17,2,31)mṛtakakriyā /
 
-### Section 280
+/ mṛtasya sabrahmacāriṇaḥ śarīrapūjākaraṇaṃ / // 17.446 //
 
-/ na trivarṣāḥ pareṇāntaritena sārdham āsanasya /
+/ dahanam asya na cet saprāṇakavraṇatvaṃ / // 17.447 //
 
-### Section 281
+/ pratyavekṣaṇena niścayaḥ / // 17.448 //
 
-/ bhaje[d] āntargṛhe [62b5] upādhyāyenāpy āsanābhāve smṛtim upasthāpya /
+/ nikhanam āplāvanam vā nadyāṃ / // 17.449 //
 
-### Section 282
+/ ayukto davamadhye sthāpanam\* / // 17.450 //
 
-/ na kvacid gṛhiṇānupasaṃ[(n)pa]nnena vā /
+/ nipadyayodakthiraso dakṣiṇapārśvena / // 17.451 //
 
-### Section 283
+/ kakṣapiṇḍakasya śirasi dānam\* / // 17.452 //
 
-/ na ṣaṇṇadṛpaṇḍakamātṛghātakāditīrthyatīrthyākrāntaka[ste]yasaṃvāsikanānāsaṃvāsikāsaṃvāsikaiḥ /
+/ tṛṇaiḥ patraiḥ vā praticchādanam\* / // 17.453 //
 
-### Section 284
+/ dharmaśravaṇadakṣiṇādeśanayoḥ karaṇaṃ / // 17.454 //
 
-/ na śi[kṣā]dattakaḥ /
+/ spṛṣṭavadbhiḥ sacelasnānasya / // 17.455 //
 
-#### **(Vin_17,2,14)sāṃghikapariṣkāreṣu vartanam /
+/ anyair hastapādaprakṣālanaṃ / // 17.456 //
 
-/ śikṣādattakenāsanatvaṃ cilinimikāyāḥ sopasaṃpatsaṃghasannipātād anyatra /
+/ caityam abhivandya praveśaḥ / // 17.457 //
 
-### Section 286
+### 458\. \*\*(17,2,32)stūpanirmāṇam /
 
-/ na sthalikāyāḥ saṃkaṭasaṃbādhaprāptā[62b6]v anāpattiḥ /
+/ dvaividhyaṃ stūpe / // 17.458 //
 
-### Section 287
+/ sahagatatvaṃ stambhabhūtatā ca / // 17.459 //
 
-/ saṃcāraṇe śayanāsanasya dvau ced ekena maṃcapīṭhasya vā grahaṇam apareṇa vṛśyādeḥ /
+/ arhatvam asya pravrajitānāṃ kalyāṇa[ñ] cet\* / // 17.460 //
 
-### Section 288
+/ sarvākārasya buddhānāṃ / // 17.461 //
 
-/ naita[tsā]ṃghikamadayam ākarṣenniṣkarṣed dhīna tathā kuryād yathāsya
+/ jagatīcatuṣkaṃ jaṅghāṇḍakaharmikāyaṣṭayastrayodaśa chatrāṇi varṣasthālakanityākārāḥ / // 17.462 //
 
-[drū]mamalarajobhiyogaḥ saṃpadyet* /
+/ vivarṣasthālakasya pratyekabuddhānāṃ / // 17.463 //
 
-### Section 289
+/ phalaparimāṇaiḥ chatrair ekādhikair asya śravakānāṃ / // 17.464 //
 
-/ nāsyāśucikuṭyoḥ sā[nni]hityam bhajet* /
+/ tathāgatapā[rśva]deśavaivṛttatā cet tasyāṃ diśi karaṇaṃ yatraiṣāṃ tatparivāradāne ca sthānam abhūt\* / // 17.465 //
 
-### Section 290
+/ nānyasmin na yathāvṛddhikā / // 17.466 //
 
-/ na vinasya chorayet* /
+/ muṇḍakasya pṛthagbhajanānāṃ / // 17.467 //
 
-### Section 291
+/ bahir eṣāṃ saṃghārāmāt kartavyatvaṃ / // 17.468 //
 
-/ ātapanaṃ sye śoṣaṇaṃ prasphoṭanaṃ chidrer gaḍakadānam* /
+/ arhatyārṣastūpam ahaṃ / // 17.469 //
 
-### Section 292
+/ sabrahmacāriṇāṃ śravakastūpe niryātitasyesitvam\* / // 17.470 //
 
-/ da[ṇḍa]kasya sphoṭo /
+/ dharmyaṃ buddhasya lohamayaṃ stūpakaraṇam\* / // 17.471 //
 
-### Section 293
+/ suvarṇarūpyavaidūryasphaṭikamayānāṃ keśanakhastūpānāṃ ca / // 17.472 //
 
-/ [63a1] kṣīṇamadhyasyāntayor madhyatākaraṇam /
+/ anuparivārasyātra karaṇaṃ / // 17.473 //
 
-### Section 294
+/ tuṣitabhavanavāsādiparinirvāṇā[ntaṃ] vṛttaṃ tadākhyam\* / // 17.474 //
 
-/ raṃjanaṃ tad arhasya /
+/ sudhādānam\* / // 17.475 //
 
-### Section 295
+/ śvetanam\* / // 17.476 //
 
-/ aśakyapratisaṃskaraṇatāyāṃ dīpeṣu viniyogo vartikātvena ratnopayogeṣu pudgaladātṛkeṣv api /
+/ dīpapratigrahaṇaṃ / // 17.477 //
 
-### Section 296
+/ vedikayā veṣṭaṇaṃ / // 17.478 //
 
-/ anupayajyamānasyātra kardamena bhittistambhakavāṭasuṣireṣu ratneṣu lepanam ity anupratipattiḥ /
+/ toraṇasyotsrayaṇaṃ / // 17.479 //
 
-### Section 297
+/ dhvajānāṃ dānaṃ / // 17.480 //
 
-/ addeṣṭasye gṛhītrā /
+/ cāturvidhyam asya / // 17.481 //
 
-### Section 298
+/ siṃ\*hadhvajo makaradhvajo nāgarājadhvajo vṛṣabhadhvaja iti / // 17.482 //
 
-/ śiṣṭasya saṃgh[e]na saṃnipatya gaṇḍyākoṭanena /
+/ gahane pi karaṇaṃ / // 17.483 //
 
-### Section 299
+/ toraṇa[syo]t\*[tsra]yaṇaṃ / // 17.484 //
 
-/ na śa[63a2]kyaṃ sāṃghikam apaharantaṃ dṛṣ[ṭra] na nivārayet* /
+/ cairakasya karaṇam vedikayāsya parikṣepaḥ / // 17.485 //
 
-### Section 300
+/ stambhānāṃ gerikena lepanam\* / // 17.486 //
 
-/ no trāse sāṃghikam avyupekṣeran* /
+/ bhittiḥ lākṣayā citraṇaṃ gandhābhiṣekadānam\* / // 17.487 //
 
-### Section 301
+/ tailālacandanakuṃkumaśekānāñ ca / // 17.488 //
 
-/ asaṃprāptasya sthānam* /
+/ na kaṇṭakānāṃ ropa[ṇa]ṃ nāgadantakānāṃ māsasaṃyojanāya dānam uttiṣṭhati / // 17.489 //
 
-### Section 302
+/ na chidraṇāṃ / // 17.490 //
 
-/ netarūpatraiyojyatvaṃ /
+/ noparidīpadānaṃ āgārikaiṣpūjanārtham adhirohaṇam abhāve śramaṇodd[e]śaiṣpādo prakṣālya gandhodakena / // 17.491 //
 
-### Section 303
+/ na ced anena gandhair udvartya vastreṇa vā veṣṭayitvā śāstu saṃjñāmāmukhīkṛtyārtham abhidhyāya smṛtaiḥ / // 17.492 //
 
-/ paribhuktir asaṃbhave svasthānopanayanasya sthānāntare paribhogena /
+/ teṣām api bhikṣubhir evam eva / // 17.493 //
 
-### Section 304
+### Chapter 494
 
-/ na sthānāntarīyaṃ bhaktopakaraṇalābhaṃ sthānāntare paribhuñjīt* /
+/ tadarthaṃ rajjvāsaṃjanam\* / // 17.494 //
 
-### Section 305
+/ ratnamayamāladānam\* /
 
-/ tenamanyasmai dadyuḥ /
+/ avachedanagarbheṇa nāsakaṃ pratibandhāya chādanam\* / // 17.495 //
 
-### Section 306
+/ dvārāṇām anandhakārāyāsya mocanam\* / // 17.496 //
 
-/ dāsyatvaṃ grahītuḥ /
+### 497\. \*\*(17,2,33)buddhapratimākaraṇam /
 
-### Section 307
+/ buddhapratikṛtaiskaraṇam\* / // 17.497 //
 
-/ dātur apragame /
+### 498\. \*\*(17,2,34)buddhapratimāmahaḥ /
 
-### Section 308
+/ mahasyāsyāṣprasthāpanaṃ / // 17.498 //
 
-/ nirava[d]yoṃsibhiḥ [63a3] sāṃghikasya svasyaiva nirupayojyasya tṛṇakāṣṭhasyopayogaḥ /
+/ jātijaṭācūḍābodhimahānāñ ca / // 17.499 //
 
-### Section 309
+/ nagarapraveśe cāsyāṣkaraṇaṃ / // 17.500 //
 
-/ yathāgatikānuddiṣṭa avṛttyopayojyena yathāvṛddhikā /
+/ kalpate tra bhikṣos tadvahanam\* / // 17.501 //
 
-### Section 310
+/ // navakeṣv asya prāptiḥ paṃcabhiḥ nikāyaiḥ parivāradānaṃ / // 17.502 //
 
-/ sāhye yācanasyaiṣāṃ /
+/ ārghyeyasya vṛddher grahaṇaṃ / // 17.503 //
 
-### Section 311
+/ vāditreṇaitadvādyamānena sār[d]vanyena ca mahatā sa[t]kāreṇa nirāvadyaṃ vādanāya kuru kuru bhoṣ puruṣa [śāstu]ḥ pūjām ity udīraṇam\* / // 17.504 //
 
-/ nāto viprayuktaṃ viyojayet* /
+/ udghoṣaṇaṃ rathyāvīthica[phva?] sṛṅgāṭakeṣu śvaḥ paraśvo vā bhaviṣyattāyāṃ likhitasya iti buddhapraveśo bhaviṣyatīti bhujādāvāropitasya hastiskandhe cha[tra]dhvajapatākāparivṛtasya / // 17.505 //
 
-### Section 312
+### 506\. \*\*(17,2,35)bodhisattvapratimākaraṇam /
 
-/ śuddhatvam udakena pādasyaitat tadbhāvane /
+/ dharmyaṃ bodhisatvapratimākaraṇam\* / // 17.506 //
 
-### Section 313
+/ dhvajair asyāḥ parivāro vedikayāveṣṭanam\* lohastambheś ca / // 17.507 //
 
-/ praviṣṭatvaṃ kuṭau tat* /
+/ patākānāṃ teṣu bandhaḥ / // 17.508 //
 
-### Section 314
+/ anumānakaraṇam / // 17.509 //
 
-/ na niṣadyāyoniṣadyāṣaṇṇam utthāpayeta /
+/ ābharaṇapratiyuktir utsṛjya pādābharaṇaṃ karṇapūraṃ ca / // 17.510 //
 
-### Section 315
+/ gandhārgadadānam\* / // 17.511 //
 
-/ nāsyāṃ yathāvṛddhikā /
+/ śivika kāyām vā hiṇḍanam\* / // 17.512 //
 
-### Section 316
+/ rathena ca / // 17.513 //
 
-/ na kardamāmiṣapariśuddhaṃ [63a4] bhikṣuṃ /
+/ chatradhvajapatākānāṃ tatrotsrayanam\* / // 17.514 //
 
-### Section 317
+/ puṣpannatansakasya śirasi dānaṃ / // 17.515 //
 
-/ nāgantryā niṣīdet* /
+/ arghapādyayoś ca / // 17.516 //
 
-### Section 318
+/ abhisārasya niḥśritais taruṇavṛddheś ca nayanam\* / // 17.517 //
 
-/ na saty arthini kṛtakṛtya āvṛddhi bhojyam* dhāray[e]t* /
+/ cakṣaṇa sthaviraiḥ / // 17.518 //
 
-### Section 319
+/ pālaśamudgakasya rathe karaṇaṃ gandhasamu[dga]kena samvidhānam\* / // 17.519 //
 
-/ akṛtakṛtyatvam antarālārthatantratāyāṃ muktāvāsanasya /
+/ mālāmuktiḥ / // 17.520 //
 
-### Section 320
+/ samāptāyāṃ pūjāyāṃ nirvṛteṣu vādyeṣu viprakrānte janakāye maṇḍanāpanamanam\* / // 17.521 //
 
-/ cīvareṇainadāyapaṭṭena vā tadādhiṣṭhitaṃ kurvīt* /
+/ nātrau / // 17.522 //
 
-### Section 321
+/ dharmyaṃ pravrajitavāsam arha prasthāpanaṃ / // 17.523 //
 
-/ nārthisadbhāve satyāṃ gatau sāṃghikasya paliguddhatāṃ bhajet* /
+/ bhaktakalpikasya kalpikasya prativo[ddri]tya kalpikasamāsaḥ / // 17.524 //
 
-### Section 322
+### Chapter 525
 
-/ niravadyam evaṃvidhād viyojanaṃ satyarthe /
+/ uttarasya bhaktṛpratipūrvasy[e]ti kalpikasya / // 17.525 //
 
-#### **(Vin_17,2,15)nāpitabhāṇḍādidhāraṇam /
-
-/ dhārayet saṃgho niṣadāṃ putrakaṃ cā[63a5]syāḥ /
-
-### Section 324
-
-/ nāpitabhāṇḍañ ca suktyāṃ prakṣipya bhitto sthāpanam* /
-
-### Section 325
-
-/ vāsī ca saparaśunakhādanādi ta[d] bhāṇḍam* /
-
-### Section 326
-
-/ dānam anenāmṛnmayasya bhikṣoḥ yācitakatvena /
-
-### Section 327
-
-/ na bhikṣuṇīkācabhāṇḍaṃ dhārayet* /
-
-### Section 328
-
-/ dhārayet sarvaṃ tailabhājanam* /
-
-### Section 329
-
-/ kaurḍavāt prabhṛtyardhakauḍavāt* /
-
-### Section 330
-
-/ sthālīmāyasīñ [ca] /
-
-### Section 331
-
-/ asyāḥ paryaṅkikāṃ /
-
-### Section 332
-
-/ mṛnmayañ ced dhānam* /
-
-### Section 333
-
-/ [63a6] labdhasaṃvṛtiḥ daṇḍāṃ /
-
-### Section 334
-
-/ sikyaṃ caikavarṇaṃ /
-
-### Section 335
-
-/ da[dyu]r ene? /
-
-### Section 336
-
-/ jīrṇaglānayoḥ /
-
-### Section 337
-
-/ saṃbhavaty anayor ekena vacasā dānam* /
-
-### Section 338
-
-/ dhāraṇaṃ saśabdasya śarīsṛpādipratikriyārthaṃ daṇḍasya /
-
-### Section 339
-
-/ bandhanaṃ yaṣṭe mūlāsphoṭe kūṭena /
-
-### Section 340
-
-/ prāntādaṭṭanena /
-
-### Section 341
-
-/ dhāraye[ccha]traṃ vā rūḍhaṃ [va]rṇamayam vā /
-
-### Section 342
-
-/ pañjarapramāṇa daṇḍam* /
-
-#### **(Vin_17,2,16)grāmādicaryā /
-
-/ nānekagrāmamadhye gaccheta /
-
-### Section 344
-
-/ mārgavaśata cet* pā[63b1]rśvāvanatena /
-
-### Section 345
-
-/ pracaret paṇḍāya varṣattāyāṃ devasya /
-
-### Section 346
-
-/ nākalpikatvam* /
-
-### Section 347
-
-/ daṇḍe nilīnasya /
-
-### Section 348
-
-/ sthite gṛheṣu sthāpanam* /
-
-### Section 349
-
-/ nirgacchatā grahaṇam* /
-
-### Section 350
-
-/ na ghoṣaveśapānāgārarājakulacaṇḍalākaṭhinasthatāṃ bhajet* /
-
-### Section 351
-
-/ nāśucikuṭisamīpe vasthānam* /
-
-#### **(Vin_17,2,17)āraṇyakakaraṇīyam /
-
-/ na ratnabhūtena vastrenāraṇye nivaset* /
-
-### Section 353
-
-/ na merukācacūrṇena praṇākāsaṃjātāḥ /
-
-### Section 354
-
-/ [63b2]hiṃ*goḥ /
-
-### Section 355
-
-/ nimvāvāsakapra[traṃ]ṇām vā /
-
-### Section 356
-
-/ tatpuṭasya tatropakaraṇata[ra]tvam* /
-
-### Section 357
-
-/ śoṣaṇam asye tadartham* /
-
-### Section 358
-
-/ digmārgatithidivasanakṣatreṣv araṇyakakuśalaḥ syāt* /
-
-### Section 359
-
-/ nityasannihitāgnipānīyaḥ /
-
-### Section 360
-
-/ saktut saṃnidadhyānnatukāni madhusarppiṣyi yathāśakti /
-
-### Section 361
-
-/ śeṣaṃ bhojanā jñāyate cet* /
-
-#### **(Vin_17,2,18)bhikṣuṇyakaraṇīyam /
-
-/ na bhikṣuṇy araṇye vaset* /
-
-### Section 363
-
-/ karaṇaṃ varṣakasya nagarābhyaṃtare /
-
-### Section 364
-
-/ [63b3] nāsyaiṣāya dvāre tiṣṭhet* /
-
-### Section 365
-
-/ nāvalokanake /
-
-### Section 366
-
-/ na catuṣpatho /
-
-### Section 367
-
-/ nāprāvṛtavatī /
-
-### Section 368
-
-/ prāvaraṇatvam atra saṃkakṣikāyāḥ /
-
-### Section 369
-
-/ nāpidhāyino bāhor gṛhisaṃnidhāne /
-
-### Section 370
-
-/ ardhaparyaṅko syāḥ paryaṅkasthāne
-
-### Section 371
-
-dadīt* prasrāvakaraṇadvāre prāṇakāpraveśāya vastraprabhṛti /
-
-### Section 372
-
-/ na praveśāvaraṇaṃ vihāre bhikṣuṇīnāṃ /
-
-### Section 373
-
-/ bhikṣavaṣkuryuḥ /
-
-### Section 374
-
-/ anālāpāne [63b4] avavādapoṣadhapravāraṇāsthāpanair enāḥ paridamayeyuḥ /
-
-### Section 375
-
-/ nānanujñāsyeṣā bhikṣuṃ vihāraṃ praviśet* /
-
-### Section 376
-
-/ satyasinasāntare bhyanujñānaṃ /
-
-### Section 377
-
-/ prasne nirjayo praduṣṭatāṃ /
-
-#### **(Vin_17,2,19)sūcyādisamāyojanam /
-
-/ śūcīghaṭikācakrikatāṭakākuñcikānāṃ bandhanāya vihāre samāyojanam* /
-
-#### **(Vin_17,2,20)upadhivārakakaraṇīyam /
-
-/ pradoṣabadhvā pratyavekṣaṇam upadhivārikena vihārasya /
-
-### Section 380
-
-/ jāgaraṇaṃ sabhayatāyāṃ prāharikatvena /
-
-### Section 381
-
-/ ta[tvyū]te[63b5]na varjanaṃ svapnasamāpa[tyoḥ] /
-
-### Section 382
-
-/ kṛtatām atra saṃvidhānasya upadhivārikaṃ saṃghasthaviraḥ pṛcchet* /
-
-### Section 383
-
-/ vihāramoṣe na ced baddhatvaṃ samāyuktair upadhivārikasya dāsya /
-
-### Section 384
-
-/ hāpane yāvatām etattāvatāmaṃśānāṃ /
-
-### Section 385
-
-/ dhārayet kuñcikāṃ tāḍakaṃ ca /
-
-### Section 386
-
-/ nābaddhvā yāvad bhāvaṃ bandhanaiḥ dvāraṃ prakrāmeta /
-
-### Section 387
-
-/ śūnyāvāsaṃ cet praviśe sekādy anukuryāt* /
-
-### Section 388
-
-/ bhāṇḍaṃ viprakṛtaṃ pratiśamayet* [63b6]nirmṛjya da[kṣa]maṃ cet* /
-
-### Section 389
-
-/ saṃścet kalpakār[o] lpaharitatāṃ kārayet* /
-
-### Section 390
-
-/ gṛhiṇaś ced atrāgaccheyur dharmyam ebhyaṣkathām anyac ca
-
-śakyadharmaḥ kuryāt* /
-
-#### **(Vin_17,2,21)vṛkṣaropaṇam /
-
-/ nākalpikaṃ vṛkṣaropaṇam* /
-
-### Section 392
-
-/ nainam uptvā na pālayet* /
-
-### Section 393
-
-/ āyuṣmaṇā tadvṛkṣam /
-
-### Section 394
-
-/ anyamāphalanāt* /
-
-### Section 395
-
-/ ciratve paṃcakaṃ varṣāṇāṃ /
-
-### Section 396
-
-/ svatvan niyuktasyātra bhikṣoḥ /
-
-### Section 397
-
-/ hastayoḥ śacanam* /
-
-### Section 398
-
-/ pādayoḥ [64a1] / / dantakāṣṭhavisarjanam* /
-
-### Section 399
-
-/ pātranirmādanaṃ snānam iti yāpanam* /
-
-#### **(Vin_17,2,22)garbhagṛhakaraṇam /
-
-/ garbhagṛhakasya śītavāraṇārthaṃ karaṇaṃ /
-
-### Section 401
-
-/ gavākṣākānām asyocchvāsāya mokṣaḥ /
-
-### Section 402
-
-/ avacchādanadānam* /
-
-### Section 403
-
-/ gṛṣme syāś cedārtham apanayaḥ pūrvasyāpi varṣāḥ svakledāntam* /
-
-### Section 404
-
-/ nirvāhasya cāmbhasakaraṇaṃ /
-
-### Section 405
-
-/ na mūlavṛttim avyupekṣaran* /
-
-### Section 406
-
-/ varṣadvibhāgena vibhajya parikarmaṇām* /
-
-### Section 407
-
-/ kvacid dantakā[64a2]ṣṭhabhakṣyaṇam* kvacin mukhaśocanaṃ kvacit* pādayor ity evaṃ na tatprasṛtatayā /
-
-#### **(Vin_17,2,23)puṣpaphalādirakṣā /
-
-/ puṣpaphalarakṣa[ṇā]ya bhikṣūṇām uddeśaḥ /
-
-### Section 409
-
-/ bhaktakālādhvam apareṣām* /
-
-### Section 410
-
-/ prathamataraṃ bhuktvā tair gamanam* /
-
-#### **(Vin_17,2,24)paṭhanam
-
-/ pṛthag pravṛttyāpi pāṭhako bahutaropasthāpanakāriṇām aśakta sānukampet* /
-
-### Section 412
-
-/ anukampetodgṛhya tadvinayaṃ taduddeśasvādhyāyanikaparipṛcchānikadānaiḥ
-
-bhikṣuṇīḥ /
-
-#### **(Vin_17,2,25)lekhanam /
-
-/ likhel lekham* /
-
-### Section 414
-
-/ [64a3] asamarthaś ca smartuṃ dhāraṇāya vinayaṃ /
-
-### Section 415
-
-/ alekhyatvam asya /
-
-### Section 416
-
-/ tadvad atra prātimokṣaḥ /
-
-### Section 417
-
-/ tatpratisaṃyuktam /
-
-### Section 418
-
-/ paiṅgaligasya ca /
-
-#### **(Vin_17,2,26)pariṣkāreṣu nimittakaraṇam /
-
-/ adoṣaṃ nimittakaraṇaṃ /
-
-### Section 420
-
-/ sāṃghike nāmnaḥ śayanāsane lekhanaṃ /
-
-### Section 421
-
-/ deyadharmoyamamukasyedaṃnāmni vihāra iti /
-
-### Section 422
-
-/ vastreṣu ca /
-
-### Section 423
-
-/ anyatra caivaṃvidhe /
-
-#### **(Vin_17,2,27)buddhavacanasya chandasya nāropaṇam /
-
-/ na buddhavacanaṃ chandasi pade krame vā tatparāyaṇatayāropya paṭhita u[d]gṛhṇītad vahiḥ [64a4] śāstrāṇi samarthaḥ parasaṃjñapane anu[t]sṛjan buddhavacanābhiyogam* /
-
-### Section 425
-
-/ tṛtīyo divasabhāgas tatkālo praṇātaḥ /
-
-### Section 426
-
-/ rātreś ca /
-
-### Section 427
-
-/ udgṛhṇītānugrāhiṇo mantrān* /
-
-### Section 428
-
-/ prayuñjīt* /
-
-### Section 429
-
-/ nopaghātinaḥ /
-
-#### **(Vin_17,2,28)ratnatrayabhinnā namasyatā /
-
-/ ratratrayasyaiṣu namasyasthāne vyāhāraḥ /
-
-### Section 431
-
-/ nānyadevatāṃ namasyet* /
-
-### Section 432
-
-/ na pūjayet* /
-
-### Section 433
-
-/ nāsatkuryāt* /
-
-### Section 434
-
-/ ārṣā gāthāṃ bhāṣaṇenainām abhimukhaṃ sthitvā saṃbo[64a5]dhyachaṭāśabdenāyanaprāpto 'nugṛhṇī[tā] /
-
-#### **(Vin_17,2,29)śilpānudgrahaṇam /
-
-/ na śilpam anutiṣṭhet* /
-
-#### **(Vin_17,2,30)upasthānādikaraṇīyatā /
-
-/ śikṣeyer upasthāpayed vā /
-
-### Section 437
-
-/ tadbhāṇḍa samutsṛjya śastrakośaṃ sūcīgṛhakaṃ melaṃdukaṃ ca /
-
-### Section 438
-
-/ upatiṣṭhet kuśalaś cikitsayā tīrthyaṃ puṇyabhiprāyenānabhṛtikayā /
-
-### Section 439
-
-/ na vivekaṃ dattvānyatra gacchet* /
-
-### Section 440
-
-/ gacchet tadrūpeṣu pratyayeṣu prativihāre sāv upadrave vyapadiśya /
-
-### Section 441
-
-/ kuryān nāpitakaraṇīyaṃ sabrahmacāri[64a6]ṇasulyavyajjanasya pratiguptapradeśe /
-
-### Section 442
-
-/ ghaṭanaṃ ca bhagnaṃ mañcāṅgasya /
-
-### Section 443
-
-/ granthanañ ca ratnārthaṃ mālāguṇānāṃ /
-
-### Section 444
-
-/ lekhanañ ca ratnapūjabhūtasyāsatvakṛter ālekhyasya /
-
-### Section 445
-
-/ tatvaṃ tadarthalekhāyāḥ /
-
-#### **(Vin_17,2,31)mṛtakakriyā /
-
-/ mṛtasya sabrahmacāriṇaḥ śarīrapūjākaraṇaṃ /
-
-### Section 447
-
-/ dahanam asya na cet saprāṇakavraṇatvaṃ /
-
-### Section 448
-
-/ pratyavekṣaṇena niścayaḥ /
-
-### Section 449
-
-/ nikhanam āplāvanam vā nadyāṃ /
-
-### Section 450
-
-/ ayukto dava[64b1]madhye sthāpanam* /
-
-### Section 451
-
-/ nipadyayodakthiraso dakṣiṇapārśvena /
-
-### Section 452
-
-/ kakṣapiṇḍakasya śirasi dānam* /
-
-### Section 453
-
-/ tṛṇaiḥ patraiḥ vā praticchādanam* /
-
-### Section 454
-
-/ dharmaśravaṇadakṣiṇādeśanayoḥ karaṇaṃ /
-
-### Section 455
-
-/ spṛṣṭavadbhiḥ sacelasnānasya /
-
-### Section 456
-
-/ anyair hastapādaprakṣālanaṃ /
-
-### Section 457
-
-/ caityam abhivandya praveśaḥ /
-
-#### **(Vin_17,2,32)stūpanirmāṇam /
-
-/ dvaividhyaṃ stūpe /
-
-### Section 459
-
-/ sahagatatvaṃ stambhabhūtatā ca /
-
-### Section 460
-
-/ arhatvam asya pravrajitānāṃ kalyāṇa[ñ] cet* /
-
-### Section 461
-
-/ [64b2] sarvākārasya buddhānāṃ /
-
-### Section 462
-
-/ jagatīcatuṣkaṃ jaṅghāṇḍakaharmikāyaṣṭayastrayodaśa chatrāṇi
-
-varṣasthālakanityākārāḥ /
-
-### Section 463
-
-/ vivarṣasthālakasya pratyekabuddhānāṃ /
-
-### Section 464
-
-/ phalaparimāṇaiḥ chatrair ekādhikair asya śravakānāṃ /
-
-### Section 465
-
-/ tathāgatapā[rśva]deśavaivṛttatā cet tasyāṃ diśi karaṇaṃ yatraiṣāṃ
-
-tatparivāradāne ca sthānam abhūt* /
-
-### Section 466
-
-/ nānyasmin na yathāvṛddhikā /
-
-### Section 467
-
-/ muṇḍakasya pṛ[64b3]thagbhajanānāṃ /
-
-### Section 468
-
-/ bahir eṣāṃ saṃghārāmāt kartavyatvaṃ /
-
-### Section 469
-
-/ arhatyārṣastūpam ahaṃ /
-
-### Section 470
-
-/ sabrahmacāriṇāṃ śravakastūpe niryātitasyesitvam* /
-
-### Section 471
-
-/ dharmyaṃ buddhasya lohamayaṃ stūpakaraṇam* /
-
-### Section 472
-
-/ suvarṇarūpyavaidūryasphaṭikamayānāṃ keśanakhastūpānāṃ ca /
-
-### Section 473
-
-/ anuparivārasyātra karaṇaṃ /
-
-### Section 474
-
-/ tuṣitabhavanavāsādiparinirvāṇā[ntaṃ] vṛttaṃ tadākhyam* /
-
-### Section 475
-
-/ sudhādānam* /
-
-### Section 476
-
-/ [64b4] śvetanam* /
-
-### Section 477
-
-/ dīpapratigrahaṇaṃ /
-
-### Section 478
-
-/ vedikayā veṣṭaṇaṃ /
-
-### Section 479
-
-/ toraṇasyotsrayaṇaṃ /
-
-### Section 480
-
-/ dhvajānāṃ dānaṃ /
-
-### Section 481
-
-/ cāturvidhyam asya /
-
-### Section 482
-
-/ siṃ*hadhvajo makaradhvajo nāgarājadhvajo vṛṣabhadhvaja iti /
-
-### Section 483
-
-/ gahane pi karaṇaṃ /
-
-### Section 484
-
-/ toraṇa[syo]t*[tsra]yaṇaṃ /
-
-### Section 485
-
-/ cairakasya karaṇam vedikayāsya parikṣepaḥ /
-
-### Section 486
-
-/ stambhānāṃ gerikena lepanam* /
-
-### Section 487
-
-/ bhittiḥ lākṣayā citraṇaṃ gandhābhiṣekadānam* /
-
-### Section 488
-
-/ [64b5] tailālacandanakuṃkumaśekānāñ ca /
-
-### Section 489
-
-/ na kaṇṭakānāṃ ropa[ṇa]ṃ nāgadantakānāṃ māsasaṃyojanāya dānam uttiṣṭhati /
-
-### Section 490
-
-/ na chidraṇāṃ /
-
-### Section 491
-
-/ noparidīpadānaṃ āgārikaiṣpūjanārtham adhirohaṇam abhāve śramaṇodd[e]śaiṣpādo prakṣālya gandhodakena /
-
-### Section 492
-
-/ na ced anena gandhair udvartya vastreṇa vā veṣṭayitvā śāstu saṃjñāmāmukhīkṛtyārtham abhidhyāya smṛtaiḥ /
-
-### Section 493
-
-/ teṣām api bhikṣubhi[64b6]r evam eva /
-
-### Section 494
-
-/ tadarthaṃ rajjvāsaṃjanam* /
-
-/ ratnamayamāladānam* /
-
-### Section 495
-
-/ avachedanagarbheṇa nāsakaṃ pratibandhāya chādanam* /
-
-### Section 496
-
-/ dvārāṇām anandhakārāyāsya mocanam* /
-
-#### **(Vin_17,2,33)buddhapratimākaraṇam /
-
-/ buddhapratikṛtaiskaraṇam* /
-
-#### **(Vin_17,2,34)buddhapratimāmahaḥ /
-
-/ mahasyāsyāṣprasthāpanaṃ /
-
-### Section 499
-
-/ jātijaṭācūḍābodhimahānāñ ca /
-
-### Section 500
-
-/ nagarapraveśe cāsyāṣkaraṇaṃ /
-
-### Section 501
-
-/ kalpate tra bhikṣos tadvahanam* /
-
-### Section 502
-
-/ [65a1] // navakeṣv asya prāptiḥ paṃcabhiḥ nikāyaiḥ parivāradānaṃ /
-
-### Section 503
-
-/ ārghyeyasya vṛddher grahaṇaṃ /
-
-### Section 504
-
-/ vāditreṇaitadvādyamānena sār[d]vanyena ca mahatā sa[t]kāreṇa nirāvadyaṃ vādanāya kuru kuru bhoṣ puruṣa [śāstu]ḥ pūjām ity udīraṇam* /
-
-### Section 505
-
-/ udghoṣaṇaṃ rathyāvīthica[phva?] sṛṅgāṭakeṣu śvaḥ paraśvo vā bhaviṣyattāyāṃ likhitasya iti buddhapraveśo bhaviṣyatīti bhujādāvāropitasya [65a2] hastiskandhe cha[tra]dhvajapatākāparivṛtasya /
-
-#### **(Vin_17,2,35)bodhisattvapratimākaraṇam /
-
-/ dharmyaṃ bodhisatvapratimākaraṇam* /
-
-### Section 507
-
-/ dhvajair asyāḥ parivāro vedikayāveṣṭanam* lohastambheś ca /
-
-### Section 508
-
-/ patākānāṃ teṣu bandhaḥ /
-
-### Section 509
-
-/ anumānakaraṇam /
-
-### Section 510
-
-/ ābharaṇapratiyuktir utsṛjya pādābharaṇaṃ karṇapūraṃ ca /
-
-### Section 511
-
-/ gandhārgadadānam* /
-
-### Section 512
-
-/ śivika kāyām vā hiṇḍanam* /
-
-### Section 513
-
-/ rathena ca /
-
-### Section 514
-
-/ chatradhvajapatākānāṃ tatro[65a3]tsrayanam* /
-
-### Section 515
-
-/ puṣpannatansakasya śirasi dānaṃ /
-
-### Section 516
-
-/ arghapādyayoś ca /
-
-### Section 517
-
-/ abhisārasya niḥśritais taruṇavṛddheś ca nayanam* /
-
-### Section 518
-
-/ cakṣaṇa sthaviraiḥ /
-
-### Section 519
-
-/ pālaśamudgakasya rathe karaṇaṃ gandhasamu[dga]kena samvidhānam* /
-
-### Section 520
-
-/ mālāmuktiḥ /
-
-### Section 521
-
-/ samāptāyāṃ pūjāyāṃ nirvṛteṣu vādyeṣu viprakrānte janakāye maṇḍanāpanamanam* /
-
-### Section 522
-
-/ nātrau /
-
-### Section 523
-
-/ dharmyaṃ pravrajitavā[65a4]sam arha prasthāpanaṃ /
-
-### Section 524
-
-/ bhaktakalpikasya kalpikasya prativo[ddri]tya kalpikasamāsaḥ /
-
-### Section 525
-
-/ uttarasya bhaktṛpratipūrvasy[e]ti kalpikasya /
-
-// śayanāsanavastu kṣudrakādigatam* //
-// samāptañ ca śayanāsanavastu paścimaṃ // 17 //
+// śayanāsanavastu kṣudrakādigatam\* // // samāptañ ca śayanāsanavastu paścimaṃ // 17 //
 
 Vinayakarmasaṃgrahakārikāḥ
 
 dhāraṇaṃ vipravāsaṃ ca sparśam agner nivārite /  
 bhojanaṃ bījāghātaṃ ca deśe ca harite śuciḥ //
 
-utsargaṃ vṛkṣārohaś ca śaikṣā u[65a5]ddeśāyos saha /  
+utsargaṃ vṛkṣārohaś ca śaikṣā uddeśāyos saha /  
 ratnasparśanabhukyā ca jātas sāṃnidhyānāntayoḥ //
 
 bhūmiprarohaghātābhyām utsṛjyānta ca sūtragataṃ /  
 pravṛṣe katra vasanaṃ poṣadhas sapravāraṇāḥ //
 
-ityādy asyāntabhāg liṅga yāñcā bhāṇḍopabhugdrava kāmopabhoga saṃvāsānād
-
-arāśodhakavastukam /  
-sparśapañjaranikṣepau pratichādo nivāraṇam /  
-trayaṃ kiṃcitkacatuṣṭayaṃ [65a6] gaṇamṛtasīmni ratnataḥ //
+ityādy asyāntabhāg liṅga yāñcā bhāṇḍopabhugdrava kāmopabhoga saṃvāsānād arāśodhakavastukam / sparśapañjaranikṣepau pratichādo nivāraṇam / trayaṃ kiṃcitkacatuṣṭayaṃ gaṇamṛtasīmni ratnataḥ //
 
 chandasaṃmṛṣṭasaṃsparśāc catuṣṭayaṃ bhavati paścimam /  
 vidhāraṇaṃ saptakaṃ dve cānye dhāraṇādhiṣṭhānoddhārānuddhāra iti //
 
-hiraṇyānyacīvarāsanavarṣakajanasaṃghārthaṃ vacanapalasaṃcataḥ niṣprayojane
-
-hitvānuddhṛto cānuśāṭī ca dvādaśaparṣya nalaṣaṭkaṃ cīvaraṃ
-
-saṃkṣepasyānvananuvyabhiśokabhaṇḍanam /  
-anvayāśikṣaṇānusthānāt /  
-[65b1] jatvaṅgulitalaromachannau ca karṇakagrahaṇe bhikṣoś ca vidyāpāṭhanamocana
-
-saṃtagradhāraṇaṃ /  
-gṛhe channe layane mañce udvarttanamaṃcaka unmuroṭikā gandhapiṇyākataḥ /  
-snāośīraphalakurvatriśīrṣāṇāṃ kārṇaṅ kāravṛddhādi /  
-chatropānaha āsandī niṣādārikarttanaṃ coḍā // vikrayagṛhapaticyutvā lasuna
-
-rajādaka dhāvana dānaparivarttanataḥ [65b2] / carṇakulāniṣkāsanantarur dṛṣṭa
-
-sapatha vyathanāvasyaṇḍanakrośānasekāvyupaśayanataḥ /  
-chandāvavādapoṣadhavarṣaprāvaraṇakaṭhinoddhārabhājanavarṣākā[la?]caryācara-
-
-ṇavādaḥ /  
-pṛcchā vahiśchoraṇe tiraḥ /
+hiraṇyānyacīvarāsanavarṣakajanasaṃghārthaṃ vacanapalasaṃcataḥ niṣprayojane hitvānuddhṛto cānuśāṭī ca dvādaśaparṣya nalaṣaṭkaṃ cīvaraṃ saṃkṣepasyānvananuvyabhiśokabhaṇḍanam / anvayāśikṣaṇānusthānāt / jatvaṅgulitalaromachannau ca karṇakagrahaṇe bhikṣoś ca vidyāpāṭhanamocana saṃtagradhāraṇaṃ / gṛhe channe layane mañce udvarttanamaṃcaka unmuroṭikā gandhapiṇyākataḥ / snāośīraphalakurvatriśīrṣāṇāṃ kārṇaṅ kāravṛddhādi / chatropānaha āsandī niṣādārikarttanaṃ coḍā // vikrayagṛhapaticyutvā lasuna rajādaka dhāvana dānaparivarttanataḥ / carṇakulāniṣkāsanantarur dṛṣṭa sapatha vyathanāvasyaṇḍanakrośānasekāvyupaśayanataḥ / chandāvavādapoṣadhavarṣaprāvaraṇakaṭhinoddhārabhājanavarṣākā[la?]caryācaraṇavādaḥ / pṛcchā vahiśchoraṇe tiraḥ /
 
 // bhikṣuṇīvibhaṅgoddhānam //
 
 jñapanaṃ sekavākyañ ca satyavākyañ ca tadyathā /  
 rahontaḥ prasrayor arthapoṣadhasyātra sā yadi //
 
-saṃghe [65b3] vaimatike cāsyāṃ vivādaniṣṭhitatvayoḥ
-
-pravāraṇagate cātra sarvasminn ardhapañcake //
+saṃghe vaimatike cāsyāṃ vivādaniṣṭhitatvayoḥ pravāraṇagate cātra sarvasminn ardhapañcake //
 
 varṣopagamane caiva mṛtārthe prativastunā /  
 dāne kaṭhinavastrasya duṣṭhulārocane pi ca //
@@ -23415,7 +13008,7 @@ dāne vstrasya gaṇān catuṣke kulasamvṛti /
 tatprasrabdhyau kubje ca sonmajje jñaptimātrakaṃ //
 
 mukhasīmadvayāvipravāsonmattapravāraka /  
-śayyāsanagṛhagāṇāṃ [65b4] kalpabhūmeś ca sanmati //
+śayyāsanagṛhagāṇāṃ kalpabhūmeś ca sanmati //
 
 kaṭhinasya tadāstartturuddhāro syāvasāraṇaṃ /  
 vihāro deśikādīnāṃ sthalasthavyūḍhanāyakaṃ //
@@ -23426,7 +13019,7 @@ codakasyāpravāsāya sanmetaṣyā tra cāriṇāḥ //
 aprasādapravedāvavaditrorvanavedinaḥ /  
 avandanānalārthaṃ ca daṇḍaśikṣārtham eva ca //
 
-ekalābhakriyāyāñ ca śikṣaṇā na samu[65b5]pasthite /  
+ekalābhakriyāyāñ ca śikṣaṇā na samupasthite /  
 putre jñātau bahiryāne jñapanaṃ śaikṣyāvāsanaṃ //
 
 upasaṃpādanaṃ tīrthyavāsadānaṃ [ca] mocanaṃ /  
@@ -23435,25 +13028,6 @@ sīmnaḥ sāmragra dānaṃ ca poṣadhasya ca saptakaṃ //
 ṣaṭkaṃ ca smṛtyasaṃmūḍha tatsvabhāvagamaṣṭakaṃ /  
 ājñaptadhvastadānaṃ ca jñapanaṃ satrivācanaṃ //
 
-// vinayakarmasaṃgrahakārikāḥ samāptāḥ //
+// vinayakarmasaṃgrahakārikāḥ samāptāḥ // // samāptaṃ vinayasūtram / kṛtir ācāryaguṇaprabhasya // // anena puṇyena sarveṣāṃ lokapiṭakabhājanam // śākyabhikṣu dharmakīrttinā sattvārthe likhitaṃ śrīmad vikramaśilām āśritya phālguṇam āse // gnur chos kyi grags pas bris pa / dpal ldan 'vyri krama śi lar dpye 'sla ra va la[^1] pratham mukhapatre (1a)--- śī la a ka ra sa bris pa (= śīlākaraṇe likhitam) vigrahavyāvartanī pustakānte gnur dha rma kir tis bris pa jo ca myiṅi mkhan vuyin / etasya dharmakīrtter vaṇanaṃ debler sro po granthe /
 
-// samāptaṃ vinayasūtram / [65b6] kṛtir ācāryaguṇaprabhasya //
-
-// anena puṇyena sarveṣāṃ lokapiṭakabhājanam //
-
-śākyabhikṣu dharmakīrttinā sattvārthe likhitaṃ śrīmad vikramaśilām āśritya
-
-phālguṇam āse //
-
-gnur chos kyi grags pas bris pa / dpal ldan 'vyri krama śi lar dpye 'sla ra va la
-
-*(= gnur dharmakīrttinā śrīmadvikramaśilāyāṃ phālguṇe māse)*
-
-pratham mukhapatre (1a)---
-
-śī la a ka ra sa bris pa (= śīlākaraṇe likhitam)
-
-vigrahavyāvartanī pustakānte
-
-gnur dha rma kir tis bris pa jo ca myiṅi mkhan vuyin /  
-etasya dharmakīrtter vaṇanaṃ debler sro po granthe /
+[^1]: = gnur dharmakīrttinā śrīmadvikramaśilāyāṃ phālguṇe māse

@@ -3,18 +3,17 @@ title: Brahmabindūpaniṣad
 category: Veda / Upanisad / Atharvana-Upanisads
 section: Veda / Upanisad / Atharvana-Upanisads
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_brahmabindUpaniSad
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmabindUpaniSad.xml
-source_edition: 'Ramamaya Tarkaratna In: The Atharvana-Upanishads. Calcutta: Ganesha
-  Press, 1872 (Bibliotheca Indica ; 76)'
+source_edition: 'Ramamaya Tarkaratna In: The Atharvana-Upanishads. Calcutta: Ganesha Press, 1872 (Bibliotheca Indica ; 76)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Veda -- Upaniṣad
 ---
@@ -23,67 +22,67 @@ keywords:
 
 oṃ  
 mano hi dvividhaṃ proktaṃ śuddhaṃ cāśuddham eva ca /  
-aśuddhaṃ kāmasaṃkalpaṃ śuddhaṃ kāmavivarjitam // BrbUp_1 //
+aśuddhaṃ kāmasaṃkalpaṃ śuddhaṃ kāmavivarjitam // 1 //
 
 mana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ /  
-bandhāya viṣayāsaktaṃ muktyai nirviṣayaṃ smṛtam // BrbUp_2 //
+bandhāya viṣayāsaktaṃ muktyai nirviṣayaṃ smṛtam // 2 //
 
 yato nirviṣayasyāsya manaso muktir iṣyate /  
-tasmān nirviṣayaṃ nityaṃ manaḥ kāryaṃ mumukṣuṇā // BrbUp_3 //
+tasmān nirviṣayaṃ nityaṃ manaḥ kāryaṃ mumukṣuṇā // 3 //
 
 nirastaviṣayāsaṅgaṃ saṃniruddhaṃ mano hṛdi /  
-yadā yāty unmanībhāvaṃ tadā tat paramamadam // BrbUp_4 //
+yadā yāty unmanībhāvaṃ tadā tat paramamadam // 4 //
 
 tāvad eva niroddhavyaṃ yāvaddhṛdi gataṃ kṣayam /  
-etaj jñānaṃ ca mokṣaṃ ca ato 'nyo granthavistaraḥ // BrbUp_5 //
+etaj jñānaṃ ca mokṣaṃ ca ato 'nyo granthavistaraḥ // 5 //
 
 naiva cintyaṃ na cācintyam acintyaṃ cintyam eva ca /  
-pakṣapātavinirmuktaṃ brahma sampadyate tadā // BrbUp_6 //
+pakṣapātavinirmuktaṃ brahma sampadyate tadā // 6 //
 
 svareṇa saṃdhayed yogam asvaraṃ bhāvayet param /  
-asvareṇa hi bhāvena bhāvo nābhāva iṣyate // BrbUp_7 //
+asvareṇa hi bhāvena bhāvo nābhāva iṣyate // 7 //
 
 tad eva niṣkalaṃ brahma nirvikalpaṃ nirañjanam /  
-tad brahmāham iti jñātvā brahma sampadyate dhruvam // BrbUp_8 //
+tad brahmāham iti jñātvā brahma sampadyate dhruvam // 8 //
 
 nirvikalpam anantaṃ ca hetudṛṣṭāntavarjitam /  
-aprameyam anādyaṃ ca jñātvā ca paramaṃ śivam // BrbUp_9 //
+aprameyam anādyaṃ ca jñātvā ca paramaṃ śivam // 9 //
 
 na nirodho na cotpattir na vandyo na ca śāsanam /  
-na mumukṣā na muktiś ca ity eṣā paramārthatā // BrbUp_10 //
+na mumukṣā na muktiś ca ity eṣā paramārthatā // 10 //
 
 eka evātmā mantavyo jāgratsvapnasuṣuptiṣu /  
-sthānatrayād vyatītasya punarjanma na vidyate // BrbUp_11 //
+sthānatrayād vyatītasya punarjanma na vidyate // 11 //
 
 eka eva hi bhūtātmā bhūte bhūte vyavasthitaḥ /  
-ekadhā bahudhā caiva dṛśyate jalacandravat // BrbUp_12 //
+ekadhā bahudhā caiva dṛśyate jalacandravat // 12 //
 
 ghaṭasaṃbhṛtam ākāśaṃ līyamāne ghaṭe yathā /  
-ghaṭo līyeta nākāśaṃ tadvaj jīvo ghaṭopamaḥ // BrbUp_13 //
+ghaṭo līyeta nākāśaṃ tadvaj jīvo ghaṭopamaḥ // 13 //
 
 ghaṭavad vividhākāraṃ bhidyamānaṃ punaḥ punaḥ /  
-tadbhagnaṃ na ca jānāti sa jānāti ca nityaśaḥ // BrbUp_14 //
+tadbhagnaṃ na ca jānāti sa jānāti ca nityaśaḥ // 14 //
 
 śabdamāyāvṛto yāvat tāvat tiṣṭhati puṣkare /  
-bhinne tamasi caikatvam ekam evānupaśyati // BrbUp_15 //
+bhinne tamasi caikatvam ekam evānupaśyati // 15 //
 
 śabdākṣaraṃ paraṃ brahma yasmin kṣīṇe yad akṣaram /  
-tad vidvān akṣaraṃ dhyāyed yadīcchecchāntim ātmanaḥ // BrbUp_16 //
+tad vidvān akṣaraṃ dhyāyed yadīcchecchāntim ātmanaḥ // 16 //
 
 dve vidye veditavye tu śabdabrahma paraṃ ca yat /  
-śabdabrahmaṇi niṣṇātaḥ paraṃ brahmādhigacchati // BrbUp_17 //
+śabdabrahmaṇi niṣṇātaḥ paraṃ brahmādhigacchati // 17 //
 
 grantham abhyasya medhāvī jñānavijñānatattvataḥ /  
-palālam iva dhānyārthī tyajed grantham aśeṣataḥ // BrbUp_18 //
+palālam iva dhānyārthī tyajed grantham aśeṣataḥ // 18 //
 
 gavām anekavarṇānāṃ kṣīrasyāpy ekavarṇatā /  
-kṣīravat paśyate jñānaṃ liṅginas tu gavāṃ yathā // BrbUp_19 //
+kṣīravat paśyate jñānaṃ liṅginas tu gavāṃ yathā // 19 //
 
 ghṛtam iva payasi nigūḍhaṃ bhūte bhūte ca vasati vijñānam /  
-satataṃ manthayitavyaṃ manasā manthānabhūtena // BrbUp_20 //
+satataṃ manthayitavyaṃ manasā manthānabhūtena // 20 //
 
 jñānanetraṃ samādāya cared vahnim ataḥ param /  
-niṣkalaṃ nirmalaṃ śāntaṃ tad brahmāham iti smṛtam // BrbUp_21 //
+niṣkalaṃ nirmalaṃ śāntaṃ tad brahmāham iti smṛtam // 21 //
 
 sarvabhūtādhivāsaṃ ca yad bhūteṣu vasaty adhi /  
-sarvānugrāhakatvena tad asmy ahaṃ vāsudeva // BrbUp_22 //
+sarvānugrāhakatvena tad asmy ahaṃ vāsudeva // 22 //

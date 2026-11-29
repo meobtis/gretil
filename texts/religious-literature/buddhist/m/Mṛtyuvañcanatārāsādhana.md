@@ -3,20 +3,17 @@ title: Mṛtyuvañcanatārāsādhana
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_mRtyuvaJcanatArAsAdhana
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mRtyuvaJcanatArAsAdhana.xml
-source_edition: 'Johannes Schneider: Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische
-  Lehrschrift zur Abwehr des Todes. Wien : Verlag der Österreichischen Akademie der
-  Wissenschaften 2010. (Beiträge zur Kultur- und Geistesgeschichte Asiens ; 66) (Denkschriften
-  der philosophisch-historischen Klasse ; 394) ISBN 978-3-7001-6722-8, p. 225'
+source_edition: 'Johannes Schneider: Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische Lehrschrift zur Abwehr des Todes. Wien : Verlag der Österreichischen Akademie der Wissenschaften 2010. (Beiträge zur Kultur- und Geistesgeschichte Asiens ; 66) (Denkschriften der philosophisch-historischen Klasse ; 394) ISBN 978-3-7001-6722-8, p. 225'
 contributors:
 - 'data entry: Johannes Schneider'
 - 'contribution to GRETIL: Johannes Schneider'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -29,21 +26,22 @@ Mṛtyuvañcanatārāsādhana
 
 pūrvavac chūnyatāparyantaṃ vibhāvya  
 sitāravindamadhyasthāṃ tāṃbhūtāṃ candraviṣṭarām /  
-ābaddhavajraparyaṅkāṃ varadotpaladhāriṇīm // Mvts_1 //
+ābaddhavajraparyaṅkāṃ varadotpaladhāriṇīm // 1 //
 
 śaraccandrakarākārāṃ pṛṣṭhacandrasamāśritām /  
-sarvālaṅkārasaṃpūrṇāṃ ṣoḍaśābdavapuḥkramām // Mvts_2 //
+sarvālaṅkārasaṃpūrṇāṃ ṣoḍaśābdavapuḥkramām // 2 //
 
 dhyātvāryatārāṃ hṛdaye tasyāś cakraṃ sitadyuti /  
-aṣṭakoṣṭhakam aṣṭābhir akṣaraiḥ paripūritam // Mvts_3 //
+aṣṭakoṣṭhakam aṣṭābhir akṣaraiḥ paripūritam // 3 //
 
 oṃhāvyañjanamadhyasthasādhyanāmādyanābhikam /  
-dhyāyād ekāgracittaḥ san ṣaṇ māsān dṛḍhaniścayaḥ // Mvts_4 //
+dhyāyād ekāgracittaḥ san ṣaṇ māsān dṛḍhaniścayaḥ // 4 //
 
 japed akhinnacittaḥ san mantram enaṃ daśākṣaram //
 
-tatrāiṣa mantraḥ oṃ tāre tuttāre ture svāhā // Mvts_5 //
+tatrāiṣa mantraḥ oṃ tāre tuttāre ture svāhā // 5 //
+
 mṛtyudoṣair na liptaḥ syāt tārāhṛccakrabhāvakaḥ /  
-lābhī ca sarvasiddhīnāṃ ṣaṇmāsāvadhi tatparaḥ // Mvts_6 //
+lābhī ca sarvasiddhīnāṃ ṣaṇmāsāvadhi tatparaḥ // 6 //
 
 // mṛtyuvañcanatārāsādhanam //

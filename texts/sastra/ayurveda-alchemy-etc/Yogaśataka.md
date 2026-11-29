@@ -3,18 +3,17 @@ title: Yogaśataka
 category: Sastra / Ayurveda, alchemy etc.
 section: Sastra / Ayurveda, alchemy etc.
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_yogazataka
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yogazataka.xml
-source_edition: 'Heinz Helmuth Michael Schmidt: Das Yogaśata : Ein Zeugnis altindischer
-  Medizin, Sanskrit und Tibetisch, Bonn 1978 (Diss.).'
+source_edition: 'Heinz Helmuth Michael Schmidt: Das Yogaśata : Ein Zeugnis altindischer Medizin, Sanskrit und Tibetisch, Bonn 1978 (Diss.).'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Āyurveda
 ---
@@ -26,377 +25,374 @@ oṃ namaḥ sarvajñāya //
 oṃ namo dhanvantarāye //
 
 kṛtsnasya tantrasya gṛhītadhāmnaś cikitsitād viprasṛtasya dūram /  
-vidagdhavaidyapratipūjitasya kariṣyate yogaśatasya bandhaḥ // Yś_1 //
+vidagdhavaidyapratipūjitasya kariṣyate yogaśatasya bandhaḥ // 1 //
 
 parīkṣya hetvāmayalakṣaṇāni cikitsitajñena cikitsikena /  
-nirāmadehasya hi bhaiṣajāni bhavanti yuktāny amṛtopamāni // Yś_2 //
+nirāmadehasya hi bhaiṣajāni bhavanti yuktāny amṛtopamāni // 2 //
 
 chinnodbhavāmbudharadhanvayavāsaviśvair duḥsparśaparpaṭakameghakirātatiktaiḥ /  
-mustāṭarūṣakamahauṣadhadhanvayāsaiḥ kvāthaṃ pibed anilapittakaphajvareṣu // Yś_3 //
+mustāṭarūṣakamahauṣadhadhanvayāsaiḥ kvāthaṃ pibed anilapittakaphajvareṣu // 3 //
 
 kṣudrāmṛtānāgarapuṣkarāhvayaiḥ kṛtaḥ kaṣāyaḥ kaphamārutottare /  
-saśvāsakāsārucipārśvarukkare jvare tridoṣaprabhave 'pi śasyate // Yś_4 //
+saśvāsakāsārucipārśvarukkare jvare tridoṣaprabhave 'pi śasyate // 4 //
 
 āragvadhagranthikamustatiktāharītakībhiḥ kvathitaḥ kaṣāyaḥ /  
-sāme saśūle kaphavātayukte jvare hito dīpanapācanaś ca // Yś_5 //
+sāme saśūle kaphavātayukte jvare hito dīpanapācanaś ca // 5 //
 
 drākṣābhayāparpaṭakābdatiktākvāthaṃ saśamyākaphalaṃ vidadhyāt /  
-pralāpamūrchābhramadāhamohatṛṣṇānvite pittabhave jvare tu // Yś_6 //
+pralāpamūrchābhramadāhamohatṛṣṇānvite pittabhave jvare tu // 6 //
 
 nidigdhikānāgarakāmṛtānāṃ kvāthaṃ piben miśritapippalīkam /  
-jīrṇajvarārocakakāsaśūlaśvāsāgnimāndyārditapīnaseṣu // Yś_7 //
+jīrṇajvarārocakakāsaśūlaśvāsāgnimāndyārditapīnaseṣu // 7 //
 
 durālabhāparpaṭakapriyaṅgubhūnimbavāsākaṭurohiṇīnām /  
-kvāthaṃ pibec charkarayāvagāḍhaṃ tṛṣṇāśrapittajvaradāhayuktaḥ // Yś_8 //
+kvāthaṃ pibec charkarayāvagāḍhaṃ tṛṣṇāśrapittajvaradāhayuktaḥ // 8 //
 
 phalatrikaṃ dāruniśāviśālāmustaṃ ca niṣkvāthya niśāṃśakalkam /  
-pibet kaṣāyaṃ madhusaṃprayuktaṃ sarvaprameheṣu samutthiteṣu // Yś_9 //
+pibet kaṣāyaṃ madhusaṃprayuktaṃ sarvaprameheṣu samutthiteṣu // 9 //
 
 savatsakaḥ sātiviṣaḥ sabilvaḥ sodīcyamustaś ca kṛtaḥ kaṣāyaḥ /  
-sāme saśūle ca saśoṇite ca cirapravṛtte 'pi hito 'tisāre // Yś_10 //
+sāme saśūle ca saśoṇite ca cirapravṛtte 'pi hito 'tisāre // 10 //
 
 śuṇṭhīṃ samustātiviṣāguḍūcīṃ pibej jalena kvathitāṃ samāṃśām /  
-mandānalatve satatāmayānām āmānubandhe grahaṇīgade ca // Yś_11 //
+mandānalatve satatāmayānām āmānubandhe grahaṇīgade ca // 11 //
 
 punarnavādārvyabhayāguḍūcīḥ pibet samūtrā mahiṣākṣayuktāḥ /  
-tvagdoṣaśophodarapāṇḍurogasthaulyaprasekordhvakaphāmayeṣu // Yś_12 //
+tvagdoṣaśophodarapāṇḍurogasthaulyaprasekordhvakaphāmayeṣu // 12 //
 
 mustākhuparṇīphaladāruśigrukvāthaḥ sakṛṣṇākṛmiśatrukalkaḥ /  
-mārgadvayenāpi cirapravṛttān kṛmīn nihanyāt kṛmijāṃś ca rogān // Yś_13 //
+mārgadvayenāpi cirapravṛttān kṛmīn nihanyāt kṛmijāṃś ca rogān // 13 //
 
 elopakulyāmadhukāśmabhedakauntīśvadaṃṣṭrāvṛṣakorubūkaiḥ /  
-śṛtaṃ pibed aśmajatupradhānaṃ saśarkare sāśmarimūtrakṛcchre // Yś_14 //
+śṛtaṃ pibed aśmajatupradhānaṃ saśarkare sāśmarimūtrakṛcchre // 14 //
 
 elāśmabhedakaśilājatupippalīnāṃ cūrṇāni taṇḍulajalair lulitāni pītvā /  
-yad vā guḍena sahitāny avalehyamānāny āsannamṛtyur api jīvati mūtrakṛcchrī // Yś_15 //
+yad vā guḍena sahitāny avalehyamānāny āsannamṛtyur api jīvati mūtrakṛcchrī // 15 //
 
 harītakīgokṣurarājavṛkṣapāṣāṇabhiddhanvayavāsakānām /  
-kvāthaṃ piben mākṣikasaṃprayuktaṃ kṛcchre sadāhe saruje vibandhe // Yś_16 //
+kvāthaṃ piben mākṣikasaṃprayuktaṃ kṛcchre sadāhe saruje vibandhe // 16 //
 
 vāsāguḍūcīcaturaṅgulānām eraṇḍatailena pibet kaṣāyam /  
-krameṇa sarvāṅgajam apy aśeṣaṃ jayed asṛgvātabhavaṃ vikāram // Yś_17 //
+krameṇa sarvāṅgajam apy aśeṣaṃ jayed asṛgvātabhavaṃ vikāram // 17 //
 
 rasāñjanaṃ taṇḍulakasya mūlaṃ kṣaudrānvitaṃ taṇḍulatoyapītam /  
-asṛgdaraṃ sarvabhavaṃ nihanti śvāsaṃ ca bhārgī saha nāgareṇa // Yś_18 //
+asṛgdaraṃ sarvabhavaṃ nihanti śvāsaṃ ca bhārgī saha nāgareṇa // 18 //
 
 eraṇḍabilvabṛhatīdvayamātuluṅgapāṣāṇabhittrikaṭamūlakṛtaṃ kaṣāyaḥ /  
-sakṣārahiṅgulavaṇoruhutailamiśraḥ śroṇyaṃsameḍhrahṛdayastanarukṣu peyaḥ // Yś_19 //
+sakṣārahiṅgulavaṇoruhutailamiśraḥ śroṇyaṃsameḍhrahṛdayastanarukṣu peyaḥ // 19 //
 
 hiṅgūgragandhāviḍaśuṇṭhyajājīharītakīpuṣkaramūlakuṣṭham /  
-bhāgottaraṃ cūrṇitam etad iṣṭaṃ gulmodarājīrṇavisūcikāsu // Yś_20 //
+bhāgottaraṃ cūrṇitam etad iṣṭaṃ gulmodarājīrṇavisūcikāsu // 20 //
 
 cūrṇaṃ samaṃ rucakahiṅgumahauṣadhānām śuṇṭhyambunā kaphasamīraṇasaṃbhavāsu /  
-hṛtpārśvapṛṣṭhajaṭharārtivisūcikāsu peyaṃ tathā yavarasena ca viḍvibandhe // Yś_21 //
+hṛtpārśvapṛṣṭhajaṭharārtivisūcikāsu peyaṃ tathā yavarasena ca viḍvibandhe // 21 //
 
 pūtīkapatragajacirbhiṭacavyavahni vyoṣaṃ ca saṃstaracitaṃ lavaṇopadhānam /  
-dagdhvā vicūrṇya dadhimastuyutaṃ prayojyaṃ gulmodaraśvayathupāṇḍugudodbhaveṣu // Yś_22 //
+dagdhvā vicūrṇya dadhimastuyutaṃ prayojyaṃ gulmodaraśvayathupāṇḍugudodbhaveṣu // 22 //
 
 dviruttarā hiṅgu vacā sakuṣṭhā suvarcikā ceti viḍaṃ ca cūrṇam /  
-uṣṇāmbunānāhavisūcikārtihṛdrogagulmordhvasamīraṇaghnam // Yś_23 //
+uṣṇāmbunānāhavisūcikārtihṛdrogagulmordhvasamīraṇaghnam // 23 //
 
 śṛṅgīkaṭutrikaphalatrayakaṇṭakārībhārgīsapuṣkarajaṭā lavaṇāni pañca /  
-cūrṇaṃ pibed aśiśireṇa jalena hikkāśvāsordhvavātakasanārucipīnaseṣu // Yś_24 //
+cūrṇaṃ pibed aśiśireṇa jalena hikkāśvāsordhvavātakasanārucipīnaseṣu // 24 //
 
 nādeyīkuṭajārkaśigrubṛhatīsnugbilvabhallātaka-  
 vyāghrīkiṃśukapāribhadrakajaṭāpāmārganīpāgnikān /  
 vāsāmuṣkakapāṭalāḥ salavaṇā dagdhvā rasaṃ pācitaṃ  
-hiṅgvādiprativāpam etad ucitaṃ gulmodaraplīhiṣu // Yś_25 //
+hiṅgvādiprativāpam etad ucitaṃ gulmodaraplīhiṣu // 25 //
 
 cavyamlavetasakaṭutrikatittiḍīkatālīsajīrakatugādahanaiḥ samāṃśaiḥ /  
-cūrṇaṃ guḍapramṛditaṃ trisugandhiyuktaṃ vaisvaryapīnasakaphāruciṣu praśastam // Yś_26 //
+cūrṇaṃ guḍapramṛditaṃ trisugandhiyuktaṃ vaisvaryapīnasakaphāruciṣu praśastam // 26 //
 
 tālīsacavyamaricaṃ sadṛśaṃ dviraṃśaṃ mūlaṃ tugāṃ magadhajāṃ triguṇāṃ ca śuṇṭhīm /  
-kṛtvā guḍatriguṇitāṃ guḍikāṃ sugandhāṃ kāsāgnimāndyagudajajvararukṣu dadyāt // Yś_27 //
+kṛtvā guḍatriguṇitāṃ guḍikāṃ sugandhāṃ kāsāgnimāndyagudajajvararukṣu dadyāt // 27 //
 
 suṇṭhīkaṇāmaricanāgadalatvagelaṃ cūrṇīkṛtaṃ kramavivardhitam ūrdhvam antyāt /  
-khāded idaṃ samasitaṃ gudajāgnimāndyagulmāruciśvasanakaṇṭhahṛdāmayeṣu // Yś_28 //
+khāded idaṃ samasitaṃ gudajāgnimāndyagulmāruciśvasanakaṇṭhahṛdāmayeṣu // 28 //
 
 sindhūtthahiṅgutriphalāyavānīvyoṣair guḍāṃśair guḍikāṃ prakuryāt /  
-tair bhakṣitais tṛptim avāpnuvan na bhuñjīta mandāgnir api prabhūtam // Yś_29 //
+tair bhakṣitais tṛptim avāpnuvan na bhuñjīta mandāgnir api prabhūtam // 29 //
 
 ayastilatryūṣaṇakolabhāgaiḥ sarvaiḥ samaṃ mākṣikadhātucūrṇam /  
-tair modakaḥ kṣaudrayuto 'nutakraḥ pāṇḍvāmaye dūragate 'pi śastaḥ // Yś_30 //
+tair modakaḥ kṣaudrayuto 'nutakraḥ pāṇḍvāmaye dūragate 'pi śastaḥ // 30 //
 
 guḍena śuṇṭhīm athavopakulyāṃ pathyātṛtīyām atha dāḍimaṃ ca /  
-āmeṣv ajīrṇeṣu gudāmayeṣu varcovibandheṣu ca nityam adyāt // Yś_31 //
+āmeṣv ajīrṇeṣu gudāmayeṣu varcovibandheṣu ca nityam adyāt // 31 //
 
 harītakīnāgaramustacūrṇaṃ guḍena sārdhaṃ guṭikā vidheyā /  
-nivārayaty āsyavidhāriteyaṃ śvāsaṃ pravṛddhaṃ prabalaṃ ca kāsam // Yś_32 //
+nivārayaty āsyavidhāriteyaṃ śvāsaṃ pravṛddhaṃ prabalaṃ ca kāsam // 32 //
 
 vaṭaprarohaṃ madhu kuṣṭham utpalaṃ salājacūrṇaṃ guḍikāṃ prakalpayet /  
-susaṃhitā sā vadanena dhāritā tṛṣṇāṃ pravṛddhām api hanti satvaram // Yś_33 //
+susaṃhitā sā vadanena dhāritā tṛṣṇāṃ pravṛddhām api hanti satvaram // 33 //
 
 manaḥśilāmāgadhikoṣaṇānāṃ cūrṇaṃ kapitthāmlarasena yuktam /  
-lājaiḥ samāṃśair madhunāvalīḍhaṃ chardiṃ prasaktām asakṛn nihanti // Yś_34 //
+lājaiḥ samāṃśair madhunāvalīḍhaṃ chardiṃ prasaktām asakṛn nihanti // 34 //
 
 dūrvāraso dāḍimapuṣpajo vā ghrāṇapravṛtte 'sṛji nasyam uktam /  
-stanyena vālaktarasena vāpi viṇ makṣikānāṃ ca nihanti hikkām // Yś_35 //
+stanyena vālaktarasena vāpi viṇ makṣikānāṃ ca nihanti hikkām // 35 //
 
 dhātrīrasaḥ sarjarasaḥ sapākyaḥ sauvīrapiṣṭaś ca tadāsutaś ca /  
-bhavanti sidhmāni yathā na bhūyas tathaivam udvartanakaṃ karoti // Yś_36 //
+bhavanti sidhmāni yathā na bhūyas tathaivam udvartanakaṃ karoti // 36 //
 
 dūrvābhayāsaindhavacakramardakuṭherakāḥ kāñjikatakrapiṣṭāḥ /  
-tribhiḥ pralepair api baddhamūlāṃ dadruṃ ca kaṇḍuṃ ca vināśayanti // Yś_37 //
+tribhiḥ pralepair api baddhamūlāṃ dadruṃ ca kaṇḍuṃ ca vināśayanti // 37 //
 
 gaṇḍīrikacitrakamārkavārkakuṣṭhadrumatvaglavaṇaiḥ samūtraiḥ /  
-tailaṃ pacen maṇḍalakuṣṭhadadruduṣṭavraṇāruk kiṭimāpahāri // Yś_38 //
+tailaṃ pacen maṇḍalakuṣṭhadadruduṣṭavraṇāruk kiṭimāpahāri // 38 //
 
 sindūraguggulurasāñjanasikthatutthais tulyāṃśakaiḥ kaṭukatailam idaṃ vipakvam /  
-kacchūṃ sravatpiṭakikām athavāpi śuṣkām abhyañjanena sakṛd uddharati prasahya // Yś_39 //
+kacchūṃ sravatpiṭakikām athavāpi śuṣkām abhyañjanena sakṛd uddharati prasahya // 39 //
 
 suvarcikānāgarakuṣṭhamūrvālākṣāniśālohitayaṣṭikābhiḥ /  
-tailaṃ jvare ṣaḍguṇatakrasiddham abhyañjanāc chītavidāhanut syāt // Yś_40 //
+tailaṃ jvare ṣaḍguṇatakrasiddham abhyañjanāc chītavidāhanut syāt // 40 //
 
 sarpir guḍūcīvṛṣakaṇṭakārīkvāthena kalkena ca siddham etat /  
-peyaṃ purāṇajvarakāsaśūlaśvāsāgnimāndyagrahaṇīgadeṣu // Yś_41 //
+peyaṃ purāṇajvarakāsaśūlaśvāsāgnimāndyagrahaṇīgadeṣu // 41 //
 
 vṛṣakhadirapaṭolapatranimbatvagamṛtatāmalakīkaṣāyakalkaiḥ /  
-ghṛtam abhinavam etad āśu siddhaṃ jayati visarpamadāśrakuṣṭhagulmān // Yś_42 //
+ghṛtam abhinavam etad āśu siddhaṃ jayati visarpamadāśrakuṣṭhagulmān // 42 //
 
 tvaṅmāṃsaśoṇitagatair doṣaiḥ prakupitair janitaḥ  
 sarvāṅgaśārīraśoṣaviśeṣo visarpaḥ /  
-mado madyātmo madyapānajanitavikāraḥ // Yś_43 //
+mado madyātmo madyapānajanitavikāraḥ // 43 //
 
 amṛtāpaṭolapicumardadhāvanītriphalākarañjavṛṣakalkavāribhiḥ /  
-ghṛtam uttamaṃ vidhivipakvam ādṛtaḥ prapibann idaṃ jayati kuṣṭham āturaḥ // Yś_44 //
+ghṛtam uttamaṃ vidhivipakvam ādṛtaḥ prapibann idaṃ jayati kuṣṭham āturaḥ // 44 //
 
 khaṇḍān kuṣmāṇḍakānām atha pacanavidhisvinnaśuṣkājyabhṛṣṭān  
 nyasyet khaṇḍe vipakve samaricamagadhāśuṇṭhyajājītrigandhān /  
 leho 'yaṃ bālavṛddhānilarudhirakṛśastrīprasaktakṣatānāṃ  
-tṛṣṇākāsāsrapittaśvasanagudarujācharditānāṃ ca śastaḥ // Yś_45 //
+tṛṣṇākāsāsrapittaśvasanagudarujācharditānāṃ ca śastaḥ // 45 //
 
 vipācya mūtrāmblamadhūni dantīpiṇḍītakṛṣṇāviḍadhūmakuṣṭhaiḥ /  
-vartiṃ karāṅguṣṭhanibhāṃ ghṛtāktāṃ gude rujānāhaharīṃ vidadhyāt // Yś_46 //
+vartiṃ karāṅguṣṭhanibhāṃ ghṛtāktāṃ gude rujānāhaharīṃ vidadhyāt // 46 //
 
 saśarkaraṃ kuṅkumam ājyabhṛṣṭaṃ nasyaṃ vidheyaṃ pavanāsṛgutthe /  
-bhrūkarṇaśaṅkhākṣiśiro'rdhaśūle dinābhivṛddhiprabhave ca roge // Yś_47 //
+bhrūkarṇaśaṅkhākṣiśiro'rdhaśūle dinābhivṛddhiprabhave ca roge // 47 //
 
 pathyākṣadhātrīphalamadhyabījais tridvyekabhāgair vidadhīta vartim /  
-tayāñjayed aśrum atipravṛddham akṣṇor haret kaṣṭam api prakopam // Yś_48 //
+tayāñjayed aśrum atipravṛddham akṣṇor haret kaṣṭam api prakopam // 48 //
 
 harītakīsaindhavatārkṣyaśailaiḥ sagairikaiḥ svacchajalaprapiṣṭaiḥ /  
-bahiṣpralepaṃ nayanasya kuryāt sarvākṣirogopaśamārtham etat // Yś_49 //
+bahiṣpralepaṃ nayanasya kuryāt sarvākṣirogopaśamārtham etat // 49 //
 
 sasaindhavaṃ lodhram athājyabhṛṣṭaṃ sauvīrapiṣṭaṃ sitavastrabaddham /  
-āścyotanaṃ tan nayanasya kuryāt sadāhakaṇḍūṃ ca rujaṃ nihanyāt // Yś_50 //
+āścyotanaṃ tan nayanasya kuryāt sadāhakaṇḍūṃ ca rujaṃ nihanyāt // 50 //
 
 hanty arjunaṃ śarkarayābdhipheno naktāndhatāṃ gośakṛtā ca kṛṣṇā /  
-rasāñjanaṃ vyoṣayutaṃ ca pillaṃ tāpīsamutthaṃ madhunā ca śukram // Yś_51 //
+rasāñjanaṃ vyoṣayutaṃ ca pillaṃ tāpīsamutthaṃ madhunā ca śukram // 51 //
 
 puṣpākhyatārkṣyasasitodadhiphenaśaṅkhasindhūtthagairikaśilāmaricaiḥ samāṃśaiḥ /  
-piṣṭais tu mākṣikarasena rasakriyeyaṃ hanty armakācatimirārjunavartmarogān // Yś_52 //
+piṣṭais tu mākṣikarasena rasakriyeyaṃ hanty armakācatimirārjunavartmarogān // 52 //
 
 mustośīrarajoyavāsamaricāḥ sindhūdbhavaṃ kaṭphalaṃ  
 dārvītutthakaśaṅkhaphenanaladaṃ kālānusāry añjanam /  
 tulyaṃ cūrṇitam āyase vinihitaṃ kṣaudrānvitaṃ śasyate  
-kaṇḍvarmāmayaraktarājitimire pillopadeheṣu ca // Yś_53 //
+kaṇḍvarmāmayaraktarājitimire pillopadeheṣu ca // 53 //
 
 mañjiṣṭhāmadhukotpalodadhikaphatvaksevyagorocanā-  
 māṃsīcandanaśaṅkhapatragirimṛttālīsapuṣpāñjanaiḥ /  
 sarvair eva samāṃśam añjanam idaṃ śastaṃ sadā cakṣuṣaḥ  
-kaṇḍūtkledamalāśruśoṇitarujāpillārmaśukrāpaham // Yś_54 //
+kaṇḍūtkledamalāśruśoṇitarujāpillārmaśukrāpaham // 54 //
 
 kvāthaḥ samustātiviṣendradārukaliṅgapāṭhākaṭurohiṇīnām /  
-gomūtrasiddho madhunā ca yuktaḥ peyo galavyādhiṣu sarvajeṣu // Yś_55 //
+gomūtrasiddho madhunā ca yuktaḥ peyo galavyādhiṣu sarvajeṣu // 55 //
 
 yavāgrajaṃ tejavatīṃ sapāṭhāṃ rasāñjanaṃ dāruniśāṃ sakṛṣṇām /  
-kṣaudreṇa kuryād guṭikāṃ mukhena tāṃ dhārayet sarvagalāmayeṣu // Yś_56 //
+kṣaudreṇa kuryād guṭikāṃ mukhena tāṃ dhārayet sarvagalāmayeṣu // 56 //
 
 dārvīguḍūcīsumanāpravālādrākṣāyavāsatriphalākaṣāyaḥ /  
-kṣaudreṇa yuktaḥ kavalagraho 'yaṃ mukhasya pākaṃ śamayaty udīrṇam // Yś_57 //
+kṣaudreṇa yuktaḥ kavalagraho 'yaṃ mukhasya pākaṃ śamayaty udīrṇam // 57 //
 
 kuṣṭhaṃ dārvī lodhram abdaṃ samaṅgā pāṭhā tiktā tejanī pītikā ca /  
-cūrṇaṃ śastaṃ gharṣaṇaṃ tad dvijānāṃ raktasrāvaṃ hanti kaṇḍūrujaṃ ca // Yś_58 //
+cūrṇaṃ śastaṃ gharṣaṇaṃ tad dvijānāṃ raktasrāvaṃ hanti kaṇḍūrujaṃ ca // 58 //
 
 sauvīraśuktārdrakamātuluṅgamāṃsai rasair guggulusaindhavaś ca /  
-paktvā tu tailaṃ kaṭukaṃ niṣiñcet tat karṇayoḥ karṇarujopaśāntyai // Yś_59 //
+paktvā tu tailaṃ kaṭukaṃ niṣiñcet tat karṇayoḥ karṇarujopaśāntyai // 59 //
 
 vāsānimbapaṭolaparpaṭaphalaśrīcavyadārvyambudaiḥ  
 tiktośiradurālabhātrikaṭukatrāyantikācandanaiḥ /  
 sarpiḥ siddham athordhvajatruvikṛtighrāṇākṣiśūlādiṣu  
-tvagdoṣajvaravidradhivraṇarujāśukreṣu vai ceṣyate // Yś_60 //
+tvagdoṣajvaravidradhivraṇarujāśukreṣu vai ceṣyate // 60 //
 
 dārvīparpaṭanimbavatsakakaṇāduḥsparśayaṣṭīvṛṣās  
 trāyantītriphalāpaṭolakaṭukābhūnimbaraktāmbudāḥ /  
 eṣāṃ kalkakaṣāyasādhitam idaṃ sarpiḥ praśastaṃ dṛśaḥ  
-pittāsṛkprabhaveṣu śukratimireṣūrdhveṣu ca vyādhiṣu // Yś_61 //
+pittāsṛkprabhaveṣu śukratimireṣūrdhveṣu ca vyādhiṣu // 61 //
 
 śuklairaṇḍān mūlam athogrā śatapuṣpā puṣpodbhūtaṃ yac ca bṛhatyās tagaraṃ ca /  
-tailaṃ siddhaṃ taiḥ sapayaskais timiraghnaṃ nasyaṃ śreṣṭhaṃ vyādhiṣu cordhveṣv apareṣu // Yś_62 //
+tailaṃ siddhaṃ taiḥ sapayaskais timiraghnaṃ nasyaṃ śreṣṭhaṃ vyādhiṣu cordhveṣv apareṣu // 62 //
 
 kvāthe muṣkakabhasmano 'nalaśikhādagdhaṃ kṣipec chaṅkhakaṃ  
 tat tenaiva punar jalena vipacet kṣāraṃ sa taile vidhiḥ /  
 yuñjyāt tad vraṇaduṣṭiṣu vraṇarujāsv arśassu nāḍīṣu ca  
-tvagdoṣeṣu bhagaṃdareṣu vividhe kaṇṭhāmaye ca sthire // Yś_63 //
+tvagdoṣeṣu bhagaṃdareṣu vividhe kaṇṭhāmaye ca sthire // 63 //
 
 niśāsayaṣṭīmadhupadmakotpalaiḥ priyaṅgukāsāvaralodhracandanaiḥ /  
-vipācya tailaṃ payasā prayojayet kṣateṣu saṃropaṇadāhanāśanam // Yś_64 //
+vipācya tailaṃ payasā prayojayet kṣateṣu saṃropaṇadāhanāśanam // 64 //
 
 jātīnimbapaṭolapatrakaṭukādārvīniśāsārivā-  
 mañjiṣṭhābhayasikthatutthamadhukair naktāhvabījaiḥ samaiḥ /  
 sarpiḥ siddham anena sūkṣmavadanā marmāśritāḥ srāvino  
-gambhīrāḥ sarujā vraṇāḥ sagatikāḥ śudhyanti rohanti ca // Yś_65 //
+gambhīrāḥ sarujā vraṇāḥ sagatikāḥ śudhyanti rohanti ca // 65 //
 
 śirīṣapuṣpaṃ svarasena bhāvitaṃ sahasrakṛtvo maricaṃ sitāhvayam /  
-prayojayed añjanapānanāvanair vimohitānām api sarpadaṃśinām // Yś_66 //
+prayojayed añjanapānanāvanair vimohitānām api sarpadaṃśinām // 66 //
 
 mayūrapittena tu taṇḍulīyakaṃ kākāṇḍayuktaṃ prapibed analpam /  
-viṣāṇi saṃstāvarajaṅgamāni sopadravāṇy apy acireṇa hanti // Yś_67 //
+viṣāṇi saṃstāvarajaṅgamāni sopadravāṇy apy acireṇa hanti // 67 //
 
 tailaṃ tilānāṃ palalaṃ guḍaṃ ca kṣīraṃ tathārkaṃ samam eva pītam /  
-ālarkam ugraṃ viṣam āśu hanti sadyodbhavaṃ vāyur ivābhravṛndam // Yś_68 //
+ālarkam ugraṃ viṣam āśu hanti sadyodbhavaṃ vāyur ivābhravṛndam // 68 //
 
 āgāradhūmo mahiṣākṣayuktaḥ savājigandhāghṛtataṇḍulīyakaḥ /  
-gomūtrapiṣṭo hy agado nihanti viṣāṇi saṃsthāvarajaṅgamāni // Yś_69 //
+gomūtrapiṣṭo hy agado nihanti viṣāṇi saṃsthāvarajaṅgamāni // 69 //
 
 māṃsīsevyālakauntījalajaladaśilārocanāpadmakeśī-  
 spṛkkācaṇḍāharidrāgadasitapalitāsṛglatāpadmakailāḥ /  
 tulyā gaurāṣṭabhāgāś caturibhakusumā vartayaḥ sarvabhogyāḥ  
-kṛtyālakṣmīpiśācajvaraviṣam agadā ghnanti candrodayākhyāḥ // Yś_70 //
+kṛtyālakṣmīpiśācajvaraviṣam agadā ghnanti candrodayākhyāḥ // 70 //
 
 siddhārthatriphalāśirīṣakaṭabhīśvetākarañjāmṛtā-  
 mañjiṣṭhārajanīdvayatrikaṭukaṃ śyāmā vacā hiṅgu ca /  
 śastaṃ chāgalamūtrapiṣṭam agadaṃ sarvagrahotsādanaṃ  
-kṛtyonmādapiśācarākṣasaharaṃ pānādibhiḥ sevitam // Yś_71 //
+kṛtyonmādapiśācarākṣasaharaṃ pānādibhiḥ sevitam // 71 //
 
 karpāsāsthimayūrapatrabṛhatīnirmālyapiṇḍītakais  
 tvagvāṃśīvṛṣadaṃśaviṭtuṣavacākeśāhinirmocakaiḥ /  
 gośṛṅgīdvipadantahiṅgumaricais tulyaiś ca dhūpaḥ kṛtaḥ  
-skandonmādapiśācarākṣasasurāveśajvaraghnaḥ smṛtaḥ // Yś_72 //
+skandonmādapiśācarākṣasasurāveśajvaraghnaḥ smṛtaḥ // 72 //
 
 trikaṭukadalakuṅkumagranthikakṣārasiṃhīniśākuṣṭhasiddhārthayugmāmbuśakrāhvayaiḥ  
 sitalaśunaphalatrikośīratiktāvacātutthayaṣṭībalālohitākhyāśilāpadmakaiḥ /  
 dadhitagaramadhūkasārapriyāhvāviṣākhyāviṣātārkṣyaśailaiḥ sacavyāmaraiḥ kalkitaiḥ  
-ghṛtam anavam aśeṣamūtrāmbusiddhaṃ smṛtaṃ bhūtarāvaṃ tu pānena tat syād grahaghnaṃ param // Yś_73 //
+ghṛtam anavam aśeṣamūtrāmbusiddhaṃ smṛtaṃ bhūtarāvaṃ tu pānena tat syād grahaghnaṃ param // 73 //
 
-natamadhukakarañjalākṣāpaṭolīsamaṅgāvacāpāṭalīhiṅgusiddhārthasiṃhīniśāyuglatārohiṇī-
+natamadhukakarañjalākṣāpaṭolīsamaṅgāvacāpāṭalīhiṅgusiddhārthasiṃhīniśāyuglatārohiṇīphalakhadirakaṭutrikākāṇḍadārukrimighnājagandhāmarāṅkollakośātakīśigrunimbāmbudendrāhvayaiḥ /
 
-phalakhadirakaṭutrikākāṇḍadārukrimighnājagandhāmarāṅkollakośātakīśigrunimbāmbudendrāhvayaiḥ /  
-gadaśukatarupuṣpabījāmbuyaṣṭyadrikarṇīnikumbhāgnibilvaiḥ
-
-samaiḥ kalkitair mūtravargeṇa siddhaṃ ghṛtaṃ
-
-vidhivinihitam āśu sarvaiḥ kramair yojitaṃ hanti sarvagrahonmādakuṣṭhajvarāṃs tan mahābhūtarāvaṃ smṛtam // Yś_74 //
+gadaśukatarupuṣpabījāmbuyaṣṭyadrikarṇīnikumbhāgnibilvaiḥ  
+samaiḥ kalkitair mūtravargeṇa siddhaṃ ghṛtaṃ  
+vidhivinihitam āśu sarvaiḥ kramair yojitaṃ hanti sarvagrahonmādakuṣṭhajvarāṃs tan mahābhūtarāvaṃ smṛtam // 74 //
 
 dārvī haridrā kuṭajasya bījaṃ siṃhī ca yaṣṭīmadhukaṃ ca tulyam /  
-kvāthaḥ śiśoḥ stanyakṛte ca doṣe sarvātisāreṣu ca sarvajeṣu // Yś_75 //
+kvāthaḥ śiśoḥ stanyakṛte ca doṣe sarvātisāreṣu ca sarvajeṣu // 75 //
 
 bilvaṃ ca puṣpāṇi ca dhātakīnāṃ jalaṃ salodhraṃ gajapippalī ca /  
-kvāthāvalehau madhunā vimiśrau bāleṣu yojyāv atisāriteṣu // Yś_76 //
+kvāthāvalehau madhunā vimiśrau bāleṣu yojyāv atisāriteṣu // 76 //
 
 śṛṅgīṃ sakṛṣṇātiviṣāṃ vicūrṇya lehaṃ vidadhyān madhunā śiśūnām /  
-kāsajvaracchardibhir arditānāṃ samākṣikāṃ cātiviṣām athaikām // Yś_77 //
+kāsajvaracchardibhir arditānāṃ samākṣikāṃ cātiviṣām athaikām // 77 //
 
 dhātrīcūrṇasya kaṃsaṃ svarasaparigataḥ kṣaudrasarpiḥ samāṃśaṃ  
 kṛṣṇāmānīsitāṣṭaprasṛtayutam idaṃ sthāpitaṃ bhasmarāśau /  
 varṣānte tat samaśnan bhavati vipalito rūpavarṇaprabhāvī  
-nirvyādhir buddhimedhāsmṛtivacanabalasthairyasattvair upetaḥ // Yś_78 //
+nirvyādhir buddhimedhāsmṛtivacanabalasthairyasattvair upetaḥ // 78 //
 
 yaṣṭītugāsaindhavapippalībhiḥ saśarkarābhis triphalā prayuktā /  
-āyuḥpradā vṛṣyatamātimedhyā bhavej jarāvyādhivināśanī ca // Yś_79 //
+āyuḥpradā vṛṣyatamātimedhyā bhavej jarāvyādhivināśanī ca // 79 //
 
 cūrṇaṃ śvadaṃṣṭrāmalakāmṛtānāṃ lihet sasarpir madhunā ca yuktam /  
-vṛṣyaḥ sthiraḥ śāntavikāraduḥkhaḥ samāśataṃ jīvati kṛṣṇakeśaḥ // Yś_80 //
+vṛṣyaḥ sthiraḥ śāntavikāraduḥkhaḥ samāśataṃ jīvati kṛṣṇakeśaḥ // 80 //
 
 nimbasya tailaṃ prakṛtistham evaṃ nasyāṃ niṣiktaṃ vidhinā yathāvat /  
-māsena tat kṣīraghṛtopayojyaṃ jarāprabhūtaṃ palitaṃ nihanti // Yś_81 //
+māsena tat kṣīraghṛtopayojyaṃ jarāprabhūtaṃ palitaṃ nihanti // 81 //
 
 gokṣurakaḥ kṣurakaḥ śatamūlī vānari nāgabalātibalā ca /  
-cūrṇam idaṃ payasā niśi peyaṃ yasya gṛhe pramadāśatam asti // Yś_82 //
+cūrṇam idaṃ payasā niśi peyaṃ yasya gṛhe pramadāśatam asti // 82 //
 
 madhukāṃ madhunā ghṛtena ca pralihan kṣīram anuprayojayet /  
-labhate ca na dhātusaṃkṣayaṃ pramadānāṃ ca śataṃ ca gacchati // Yś_83 //
+labhate ca na dhātusaṃkṣayaṃ pramadānāṃ ca śataṃ ca gacchati // 83 //
 
 yaṣṭīkaṣāyaṃ lavaṇāgrayuktaṃ kaliṅgakṛṣṇāphalakalkamiśram /  
-sakṣaudram etad vamanaṃ prayojyaṃ ghrāṇāsyakaṇṭhaśravaṇāmayeṣu // Yś_84 //
+sakṣaudram etad vamanaṃ prayojyaṃ ghrāṇāsyakaṇṭhaśravaṇāmayeṣu // 84 //
 
 harītakībhiḥ kvathitaṃ suvīraṃ dantyaṅghrikṛṣṇāviḍacūrṇayuktam /  
-virecanaṃ sorubutailam etan niratyayaṃ yojyam athāmayaghnam // Yś_85 //
+virecanaṃ sorubutailam etan niratyayaṃ yojyam athāmayaghnam // 85 //
 
 rāsnārāṭhaphalatrayāmṛtalatāyukpañcamūlībalā-  
 māṃsakvāthayutaḥ satailalavaṇakṣaudrāṃśasarpirguḍaḥ /  
 puṣpāhvāghanakuṣṭhabilvaphalinīkṛṣṇāvacākalkito  
-vastiḥ kāñjikadugdhamūtrasahito vātāmayebhyo hitaḥ // Yś_86 //
+vastiḥ kāñjikadugdhamūtrasahito vātāmayebhyo hitaḥ // 86 //
 
 tailaṃ balākvathitakalkasugandhigarbhasiddhaṃ payodadhituṣodakamastucukraiḥ /  
-tadvat sahācarasaraṇyamṛtāvarībhiḥ pratyekapakvam anuvāsasamīraṇaghnam // Yś_87 //
+tadvat sahācarasaraṇyamṛtāvarībhiḥ pratyekapakvam anuvāsasamīraṇaghnam // 87 //
 
 nasyaṃ vidadhyād guḍanāgaraṃ vā sasaindhavāṃ māgadhikām athovā /  
-ghrāṇāsyamanyāhanubāhupṛṣṭhaśirokṣikaṇṭhaśravaṇāmayeṣu // Yś_88 //
+ghrāṇāsyamanyāhanubāhupṛṣṭhaśirokṣikaṇṭhaśravaṇāmayeṣu // 88 //
 
 śreṣṭhaḥ parpaṭako jvareṣu vihitas tṛṣṇāsu pañcāmliko  
 lājā cchardiṣu vastijeṣu girijo meheṣu dhātrīrasaḥ /  
 rāsnā vātagadeṣu mūtram udare plīhāmaye pippalī  
-saṃdhāne kṛmihā viṣe śukataruḥ śophe tathā gugguluḥ // Yś_89 //
+saṃdhāne kṛmihā viṣe śukataruḥ śophe tathā gugguluḥ // 89 //
 
 vṛṣo 'śrapitte kuṭajo 'tisāre bhallātam arśassu gareṣu hema /  
-sthūleṣu dāruḥ kṛmiṣu krimighnaṃ harītakī pāṇḍugadeṣu śasyate // Yś_90 //
+sthūleṣu dāruḥ kṛmiṣu krimighnaṃ harītakī pāṇḍugadeṣu śasyate // 90 //
 
 akṣyāmayeṣu triphalā vadanti śūleṣu sarveṣu tathā rasonam /  
-kuṣṭheṣu nityaṃ khadirasya sāraṃ sarveṣu kāseṣu nidigdhikāṃ ca // Yś_91 //
+kuṣṭheṣu nityaṃ khadirasya sāraṃ sarveṣu kāseṣu nidigdhikāṃ ca // 91 //
 
 śaṃsanti vājīkaraṇe śvadaṃṣṭrām uraḥkṣate nāgabalā balāṃ ca /  
-rasāyaneṣv āmalakaṃ sadevagraheṣu rogeṣu śilāhvayaṃ ca // Yś_92 //
+rasāyaneṣv āmalakaṃ sadevagraheṣu rogeṣu śilāhvayaṃ ca // 92 //
 
 ity ete vidhivihitāḥ prasiddhayogāḥ siddhyarthaṃ vinigaditā bhiṣagvarāṇām /  
-dṛṣṭvaitān katham acikitsako 'pi yuñjyād ity arthaṃ punar api vakṣyate 'tra kiṃcit // Yś_93 //
+dṛṣṭvaitān katham acikitsako 'pi yuñjyād ity arthaṃ punar api vakṣyate 'tra kiṃcit // 93 //
 
 saṃdhāraṇānaśanajāgaraṇoccabhāṣāvyāyāmayānakaṭutiktakaṣāyarūkṣaiḥ /  
-cintāvyavāyabhayalaṅghanaśokaśītair vāyuḥ prakopam upayāti ghanāgame ca // Yś_94 //
+cintāvyavāyabhayalaṅghanaśokaśītair vāyuḥ prakopam upayāti ghanāgame ca // 94 //
 
 kaṭvāmlamadyalavaṇoṣṇavidāhitīkṣṇakrodhānalātapapariśramaśuṣkaśākaiḥ /  
-kṣārādyajīrṇaviṣamāśanabhojanaś ca pittaṃ prakopam upayāti ghanātyaye ca // Yś_95 //
+kṣārādyajīrṇaviṣamāśanabhojanaś ca pittaṃ prakopam upayāti ghanātyaye ca // 95 //
 
 svapnād divā madhuraśītalamatsamāṃsagurvāmlapicchalatilekṣupayovikāraiḥ /  
-snigdhātitṛptilavaṇodakapānabhakṣaiḥ śleṣmā prakopam upayāti tathā vasante // Yś_96 //
+snigdhātitṛptilavaṇodakapānabhakṣaiḥ śleṣmā prakopam upayāti tathā vasante // 96 //
 
 ity evam ete kramaśo dviśo vā doṣāḥ pravṛddhā yugapat trayo vā /  
-kurvanti rogān vividhān śarīre saṃkhyātu saṃjnāvigatān anekān // Yś_97 //
+kurvanti rogān vividhān śarīre saṃkhyātu saṃjnāvigatān anekān // 97 //
 
 pāruṣyasaṃkocanatodaśūlaśyāmatvam aṅgavyathabhaṅgaceṣṭān /  
-suptatvaśītatvakharatvaśoṣān karmāṇi vāyoḥ pravadanti tajjñāḥ // Yś_98 //
+suptatvaśītatvakharatvaśoṣān karmāṇi vāyoḥ pravadanti tajjñāḥ // 98 //
 
 parisravasvedavidāharāgadaurgandhisaṃkledavipākakopān /  
-pralāpamūrchabhramapītabhāvān pittasya karmāṇi vadanti tajjñāḥ // Yś_99 //
+pralāpamūrchabhramapītabhāvān pittasya karmāṇi vadanti tajjñāḥ // 99 //
 
 śvetatvaśītatvagurutvakaṇḍūsnehopadehastimitatvalepān /  
-utsekasaṃghātacirakriyāś ca kaphasya karmāṇi vadanti tajjnāḥ // Yś_100 //
+utsekasaṃghātacirakriyāś ca kaphasya karmāṇi vadanti tajjnāḥ // 100 //
 
 etāni liṅgāni ca tatkṛtānāṃ sarvāmayānām api naikanāmnām /  
-kaścid bhavet prāptiviśeṣa eṣāṃ saṃjñāntaraṃ yena tu saṃprayānti // Yś_101 //
+kaścid bhavet prāptiviśeṣa eṣāṃ saṃjñāntaraṃ yena tu saṃprayānti // 101 //
 
 ālasyatandrāhṛdayāviśuddhidoṣāpravṛttikṣudabhāvamūtraiḥ /  
-gurūdaratvārucisuptatābhir āmānvitaṃ vyādhim udāharanti // Yś_102 //
+gurūdaratvārucisuptatābhir āmānvitaṃ vyādhim udāharanti // 102 //
 
 snigdhoṣṇasthiravṛṣyabalyalavaṇasvādvamlatailātapa-  
 snānābhyañjanavastimāṃsamadirāsaṃvāhanonmardanaiḥ /  
 snehasvedanirūhanasyaśamanasnehopanāhādikaṃ  
-pānāhāravihārabheṣajam idaṃ vātapraśāntim nayet // Yś_103 //
+pānāhāravihārabheṣajam idaṃ vātapraśāntim nayet // 103 //
 
 tiktasvādukaṣāyaśītapavanacchāyāniśāvījanaṃ  
 jyotsnābhūgṛhayantravārijaladastrīgātrasaṃsparśanam /  
 sarpiḥkṣīravirekasekarudhirasrāvapradehādikaṃ  
-pānāhāravihārabheṣajam idaṃ pittaṃ praśāntiṃ nayet // Yś_104 //
+pānāhāravihārabheṣajam idaṃ pittaṃ praśāntiṃ nayet // 104 //
 
 rūkṣakṣārakaṣāyatiktakaṭukavyāyāmaniṣṭīvanaṃ  
 strīsevādhvaniyuddhajāgarajalakrīḍāpadāghātanam /  
 dhūmātyuṣṇaśirovirekavamanasvedopavāsādikaṃ  
-pānāhāravihārabhaiṣajam idaṃ śleṣmānam ugraṃ jayet // Yś_105 //
+pānāhāravihārabhaiṣajam idaṃ śleṣmānam ugraṃ jayet // 105 //
 
 āmaṃ jayel laṅghanakolapeyālaghvannasūpodakatiktayūṣaiḥ /  
-virūkṣaṇasvedanapācanaiś ca saṃśodhanair ūrdhvam adhas tathā ca // Yś_106 //
+virūkṣaṇasvedanapācanaiś ca saṃśodhanair ūrdhvam adhas tathā ca // 106 //
 
 hemantavarṣāśiśireṣu vāyoḥ pittasya toyāntanidāghayoś ca /  
-kaphasya kopaḥ kusumāgame ca kurvanti tad vai vihitaṃ yathaiṣām // Yś_107 //
+kaphasya kopaḥ kusumāgame ca kurvanti tad vai vihitaṃ yathaiṣām // 107 //
 
 kaphasya kope vamanaṃ sanasyaṃ virecanaṃ pittabhave vikāre /  
-vātātmake vastim udāharanti saṃsargaje 'pi vyatimiśram etat // Yś_108 //
+vātātmake vastim udāharanti saṃsargaje 'pi vyatimiśram etat // 108 //
 
 vāto 'mlatailalavaṇair madhurānnapānaiḥ pittaṃ tathā madhuratiktakaṣāyaśītaiḥ /  
-śleṣmāpi tiktakaṭurūkṣakaṣāyatīkṣṇair āmaṃ praśāntim upayānty apatarpaṇena // Yś_109 //
+śleṣmāpi tiktakaṭurūkṣakaṣāyatīkṣṇair āmaṃ praśāntim upayānty apatarpaṇena // 109 //
 
 buddhvaitad anyad api yat tad anuktam atra yuktyā svayaṃ samadhigamya yathānurūpam /  
-rogeṣu bheṣajam analpamatir vidadhyāc chāstraṃ hi kiṃcid upadeśalavaṃ karoti // Yś_110 //
+rogeṣu bheṣajam analpamatir vidadhyāc chāstraṃ hi kiṃcid upadeśalavaṃ karoti // 110 //
 
 guṇādhikaṃ yogaśataṃ nibadhya prāptaṃ mayā puṇyam anuttaraṃ yat /  
-nānāprakārāmayanīḍabhūtaṃ kṛtsnaṃ jagat tena bhavatv arogam // Yś_111 //
+nānāprakārāmayanīḍabhūtaṃ kṛtsnaṃ jagat tena bhavatv arogam // 111 //

@@ -3,28 +3,24 @@ title: Nityakarmapūjāvidhi
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nityakarmapUjAvidhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nityakarmapUjAvidhi.xml
-source_edition: 'Ngawang Samten & J. Pandey: Nityakarmapūjāvidhiḥ. in: Dhīḥ Journal
-  of rare Buddhist Texts Research, Unit 33 (2002), p. 155-166.'
+source_edition: 'Ngawang Samten & J. Pandey: Nityakarmapūjāvidhiḥ. in: Dhīḥ Journal of rare Buddhist Texts Research, Unit 33 (2002), p. 155-166.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Nityakarmapūjāvidhi
 
-*(**Nkpv_157**)* 
-nityakarmapūjāvidhiḥ
-
-oṃ namaḥ śrīvajrasattvāya |
+nityakarmapūjāvidhiḥ oṃ namaḥ śrīvajrasattvāya |
 
 atha nityakarmapūjāvidhiḥ prārabhyate | tatrādau oṃ hrīṃ svāhā 3 kāyaviśodhane svāhā | iti mantreṇa tridhā ācamya pūjābhāṇḍasaṃkalpaṃ kuryāt | tadyathā - oṃ adya śrīmacchrītyādinā saṃkalpoccāraṇānantaramidaṃ mantraṃ paṭhet | oṃ namo bhagavate puṣpaketurājāya tathāgatāyārhate samyaksaṃbuddhāya | tadyathā - oṃ puṣpe 2 mahāpuṣpe supuṣpe puṣpodbhave puṣpasaṃbhave puṣpāvakiraṇe svāhā | idaṃ sapuṣpadhūpadīpa gandharasanaivedyādiyuktaṃ suvarṇapuṣpabhājanaṃ saṃkalpayāmyaham | tato prāṇāyāmādi nyāsayogādi kṛtvā guruṃ ca namaskṛtya śaṅkhaṃ pūjayet || oṃ gurubhyo namaḥ 3 samasta guru ājñā | oṃ ā hūṃ vaṃ vajrodake hūṃ svāhā || śirasi śaṅkhodakenābhiṣiñcet -
 
@@ -38,13 +34,14 @@ kṣāntiṃ kṣudrapipīlikāpanayanaṃ vīryaṃ kriyāsthāpanam |
 dhyānaṃ tatkṣaṇamekacittakaraṇaṃ prajñāsurekhojvalā  
 etāḥ pāramitā ṣaḍeva labhate kṛtvā munermaṇḍalam ||
 
- *(**Nkpv_158**)* 
 bhavati kanakavarṇaḥ sarvarogaurvimuktaḥ  
 suramanujaviśiṣṭaścandravaddīptakāntiḥ |  
 dhanakanakasamṛddhirjāyate rājavaṃśe  
 sugatavaragṛhe 'smin kāyakarmāṇi kṛtvā ||
 
-oṃ sule(re)khe sarvatathāgatādhiṣṭhānādhitiṣṭhantu svāhā | puṣpaikaṃ hastasyopari nyasya nyubjahastaṃ kṛtvā maṇḍale kṣipet | oṃ candrārkavimale svāhā | maṇḍalaṃ pradakṣiṇīkṛtya puṣpaikaṃ balibhāṇḍe kṣipet | oṃ vajrasattva sarvavighnānutsādaya huṃ | pūrvādikrameṇa dviparivartanaṃ kṛtvā ekaviṃśatipuṣpapātanaṃ kuryāt maṇḍale | oṃ haḥ mahāmadhye merave namaḥ | oṃ hrīṃ madhye merave namaḥ | oṃ sūṃ sūkṣmamadhye merave namaḥ | iti madhye | oṃ yaṃ pūrvavidehāya namaḥ | pū | oṃ raṃ jambūdvīpāya namaḥ | da | oṃ laṃ aparagodānīye namaḥ | pa| oṃ vaṃ uttarakurave namaḥ | u | oṃ yā upadvīpāya namaḥ | a | oṃ rā upadvīpāya namaḥ | nai | oṃ lā upadvīpāya namaḥ | vā | oṃ vā upadvīpāya namaḥ | ī | tathaiva | īṃ yaḥ gajaratnāya namaḥ | īṃ raḥ aśvaratnāya namaḥ | oṃ laḥ puruṣaratnāya namaḥ | oṃ vaḥ strīratnāya namaḥ | oṃ yā khaḍgaratnāya namaḥ | oṃ rā cakraratnāya namaḥ | oṃ lā maṇiratnāya namaḥ | oṃ vā sarvanidhānebhyo namaḥ | ī | oṃ caṃ candrāya namaḥ | da| oṃ sūṃ sūryāya namaḥ | u | oṃ āḥ huṃ śrīvajrasattvagurave namaḥ | madhye | pañcopacārapūjā | oṃ vajragandhe svāhā | gandhaḥ | oṃ vajrapuṣpe svāhā | puṣpaṃ | oṃ vajradhūpe svāhā | dhūpaṃ | oṃ vajranaivedye svāhā | naivedyaṃ | oṃ vajradīpe svāhā | dīpaṃ | oṃ vajralājāya svāhā | lājāṃ | puṣpākṣatasahitajaladhārāṃ maṇḍale pātayet -
+oṃ sule(re)khe sarvatathāgatādhiṣṭhānādhitiṣṭhantu svāhā | puṣpaikaṃ hastasyopari nyasya nyubjahastaṃ kṛtvā maṇḍale kṣipet | oṃ candrārkavimale svāhā | maṇḍalaṃ pradakṣiṇīkṛtya puṣpaikaṃ balibhāṇḍe kṣipet | oṃ vajrasattva sarvavighnānutsādaya huṃ | pūrvādikrameṇa dviparivartanaṃ kṛtvā ekaviṃśatipuṣpapātanaṃ kuryāt maṇḍale | oṃ haḥ mahāmadhye merave namaḥ | oṃ hrīṃ madhye merave namaḥ | oṃ sūṃ sūkṣmamadhye merave namaḥ | iti madhye | oṃ yaṃ pūrvavidehāya namaḥ | pū | oṃ raṃ jambūdvīpāya namaḥ | da | oṃ laṃ aparagodānīye namaḥ | pa| oṃ vaṃ uttarakurave namaḥ | u | oṃ yā upadvīpāya namaḥ | a | oṃ rā upadvīpāya namaḥ |
+
+nai | oṃ lā upadvīpāya namaḥ | vā | oṃ vā upadvīpāya namaḥ | ī | tathaiva | īṃ yaḥ gajaratnāya namaḥ | īṃ raḥ aśvaratnāya namaḥ | oṃ laḥ puruṣaratnāya namaḥ | oṃ vaḥ strīratnāya namaḥ | oṃ yā khaḍgaratnāya namaḥ | oṃ rā cakraratnāya namaḥ | oṃ lā maṇiratnāya namaḥ | oṃ vā sarvanidhānebhyo namaḥ | ī | oṃ caṃ candrāya namaḥ | da| oṃ sūṃ sūryāya namaḥ | u | oṃ āḥ huṃ śrīvajrasattvagurave namaḥ | madhye | pañcopacārapūjā | oṃ vajragandhe svāhā | gandhaḥ | oṃ vajrapuṣpe svāhā | puṣpaṃ | oṃ vajradhūpe svāhā | dhūpaṃ | oṃ vajranaivedye svāhā | naivedyaṃ | oṃ vajradīpe svāhā | dīpaṃ | oṃ vajralājāya svāhā | lājāṃ | puṣpākṣatasahitajaladhārāṃ maṇḍale pātayet -
 
 oṃ catūratnamayaṃ merumaṣṭadvīpopaśobhitam |  
 nānāratnasamākīrṇaṃ tadye 'nuttaradāyinaḥ ||
@@ -54,7 +51,6 @@ niryātayāmi bhāvena sampūrṇaṃ ratnamaṇḍalam ||
 
 stutiḥ | oṃ āḥ huṃ (hūṃ) śrīmadvajrasattvasaguruvaracaraṇakamalāya samyagjñānāvabhāsanakarāya namo 'haṃ namaste 'stu namo namaḥ bhaktyāhaṃ tvāṃ namasyāmi gurunātha prasīda me | kṛtāñjalinā tiṣṭhet |
 
- *(**Nkpv_159**)* 
 yasya prasādakiraṇaiḥ sphuritātmatattva  
 ratnaprabhāparikaraiḥ prahatāndhakārāḥ |  
 paśyantyanāviladṛśaiḥ savilāsamuccai  
@@ -87,7 +83,7 @@ kṛtāñjalirduḥkhabhītaḥ praṇipatya punaḥ punaḥ ||
 atyayamatyayaṃ tena pratigṛhṇantu nāyakāḥ |  
 na bhadrakamidaṃ cātha na kartavyaṃ punarmayā ||
 
-yathā te tathāgatā āryārhantaḥ samyaksaṃbuddhā buddhajñānena buddhacakṣuṣā jānanti paśyanti yat kuśalamūlaṃ yajjātikaṃ yannikāyaṃ yādṛśaṃ yatsvabhāvaṃ yallakṣaṇaṃ (**Nkpv_160**) yathādharmatayā saṃvidyate | tatkuśalamūlaṃ nityamanuttarāyāṃ samyaksaṃbodhau pariṇāmitaṃ tathāhaṃ pariṇāmayāmi |
+yathā te tathāgatā āryārhantaḥ samyaksaṃbuddhā buddhajñānena buddhacakṣuṣā jānanti paśyanti yat kuśalamūlaṃ yajjātikaṃ yannikāyaṃ yādṛśaṃ yatsvabhāvaṃ yallakṣaṇaṃ yathādharmatayā saṃvidyate | tatkuśalamūlaṃ nityamanuttarāyāṃ samyaksaṃbodhau pariṇāmitaṃ tathāhaṃ pariṇāmayāmi |
 
 tathā mamānena samānakālaṃ lokasya duḥkhaṃ ca sukhodayaṃ ca |  
 hartuṃ ca kartuṃ ca sadāstu śaktistamaḥprakāśaṃ ca yathaiva bhānoḥ ||
@@ -95,7 +91,9 @@ hartuṃ ca kartuṃ ca sadāstu śaktistamaḥprakāśaṃ ca yathaiva bhāno�
 dṛṣṭaḥ śruto 'nusmṛtimāgato vā pṛthakkathāyogamupāgato vā |  
 sarvaprakāraṃ jagato hitāya kuryāmajastraṃ sukhasaṃhitāya || iti ||
 
-atrāvasare jāpayogaṃ kuryāt | tadāvasāne 'mṛtakuṇḍalivalibhāṇḍe śaṅkhodakaculukaṃ dadyādanena oṃ hrīṃ ācamanaṃ [prokṣaṇaṃ] praticcha svāhā | bhāvanā | tato yaṅkāreṇa vāyumaṇḍalaṃ raṅkāreṇāgnimaṇḍalaṃ tadupari trimuṇḍakṛtacūḍikopari sitapadmabhājanaṃ tatra bhaktādiparipūritaṃ tatropari bruṃ āṃ jiṃ khaṃ huṃ lāṃ māṃ pāṃ tāṃ vaṅkārajātaḥ pañcāmṛtapañcapradīparupaṃ niṣpādya tato garuḍamudrāṃ darśayet | phreṃ 3 | punaḥ śaṅkhodakaculukaṃ dadyādanena - oṃ indrādilokapālebhyaḥ pādyācamanaṃ [nārghaṃ] prokṣaṇaṃ praticcha svāhā | jaḥ huṃ vaṃ horiti mudrāṃ pradarśya indrādidaśadikpālalokapālamudrāṃ ca pradarśya pūrvādikrameṇa balibhāṇḍe puṣpaṃ pātayedebhirmantraiḥ | oṃ indrāya svāhā | oṃ varuṇāya svāhā | oṃ kuverāya svāhā | oṃ agnaye svāhā | oṃ nairṛtye svāhā | oṃ vāyave svāhā | oṃ īśānāya svāhā | oṃ ūrdhvaṃ brahmaṇe svāhā | oṃ adhaḥ pṛthivībhyaḥ svāhā | oṃ sūryāya grahādhipataye svāhā | oṃ candrādi(ya)nakṣatrādhipataye svāhā | oṃ nāgebhyaḥ svāhā | oṃ asurebhyaḥ svāhā | oṃ yakṣebhyaḥ svāhā | oṃ sarvadigvidiglokapālebhyaḥ svāhā | pañcopacārapūjā pūrvavat stutiḥ |
+atrāvasare jāpayogaṃ kuryāt | tadāvasāne 'mṛtakuṇḍalivalibhāṇḍe śaṅkhodakaculukaṃ dadyādanena oṃ hrīṃ ācamanaṃ [prokṣaṇaṃ] praticcha svāhā | bhāvanā | tato yaṅkāreṇa vāyumaṇḍalaṃ raṅkāreṇāgnimaṇḍalaṃ tadupari trimuṇḍakṛtacūḍikopari sitapadmabhājanaṃ tatra bhaktādiparipūritaṃ tatropari bruṃ āṃ jiṃ khaṃ huṃ lāṃ māṃ pāṃ tāṃ vaṅkārajātaḥ pañcāmṛtapañcapradīparupaṃ niṣpādya tato garuḍamudrāṃ darśayet | phreṃ 3 | punaḥ śaṅkhodakaculukaṃ dadyādanena - oṃ indrādilokapālebhyaḥ pādyācamanaṃ [nārghaṃ] prokṣaṇaṃ praticcha svāhā | jaḥ huṃ vaṃ horiti mudrāṃ pradarśya indrādidaśadikpālalokapālamudrāṃ ca pradarśya pūrvādikrameṇa balibhāṇḍe puṣpaṃ pātayedebhirmantraiḥ |
+
+oṃ indrāya svāhā | oṃ varuṇāya svāhā | oṃ kuverāya svāhā | oṃ agnaye svāhā | oṃ nairṛtye svāhā | oṃ vāyave svāhā | oṃ īśānāya svāhā | oṃ ūrdhvaṃ brahmaṇe svāhā | oṃ adhaḥ pṛthivībhyaḥ svāhā | oṃ sūryāya grahādhipataye svāhā | oṃ candrādi(ya)nakṣatrādhipataye svāhā | oṃ nāgebhyaḥ svāhā | oṃ asurebhyaḥ svāhā | oṃ yakṣebhyaḥ svāhā | oṃ sarvadigvidiglokapālebhyaḥ svāhā | pañcopacārapūjā pūrvavat stutiḥ |
 
 indrādayo mahāvīrā lokapālā maharddhikāḥ |  
 kīlayantu daśakrodhā vighnahartā namo 'stu te ||
@@ -105,7 +103,6 @@ tarpaṇam -
 bibhrāṇaṃ buddhabimbaṃ divasakaradhara rāśi yā bindulekham |  
 maitrīyaṃ cārurūpaṃ śirasi varatanuṃ mañjughoṣaṃ ca gātram ||
 
- *(**Nkpv_161**)* 
 padmasthaṃ daṇḍarūpaṃ kuliśavaratanuṃ vajriṇaṃ bhīmanādam |  
 vijñānaṃ jñānarūpaṃ nihitabhavabhayaṃ pañcamūrti praṇamya ||
 
@@ -130,7 +127,6 @@ teṣāṃ ca yo nirodha evaṃvādī mahāśramaṇaṃ ||
 
 pūṣpākṣatajalaiḥ pūjayedanena | oṃ akāro mukhaḥ sarvadharmāṇāmādyanutpannatvāt | oṃ āḥ huṃ (hūṃ) phaṭ svāhā | dakṣiṇā | oṃ mañjuśriye kumārabhūtāya bodhisattvāya mahāsattvāya mahākāruṇikāya taṇḍuladakṣiṇā saṃpraḍho(to)ṣayāmyaham | sākṣatāñjalenā tiṣṭhet | oṃ vajrasattvasamayamanupālaya vajrasattvattvenopatiṣṭha dṛḍho me bhava sutoṣyo me bhava supoṣyo me bhava anurakto me bhava sarvasiddhiṃ me prayaccha sarvakarmasu ca me cittaśriyaṃ kuru huṃ ha ha ha ha ho bhagavan sarvatathāgata vajraṃ mā me muñca vajrībhava mahāsamayasattva āḥ | iti gurumaṇḍalakriyā |
 
- *(**Nkpv_162**)* 
 tato devatāpūjārthaṃ devatāyā śiraḥpradeśe puṣpamāropya etadbhāvanāvākyaṃ paṭhet | oṃ svabhāvaśuddhāḥ sarvadharmāḥ svabhāvaśuddho 'ham | oṃ śūnyatājñānavajrasvabhāvātmako 'ham | dhūpavākyam | oṃ bhagavan śrī amukavajravidyārāja namo 'stu te |
 
 kartumicchāmi te nātha maṇḍalaṃ karuṇātmaka |  
@@ -160,7 +156,6 @@ oṃ kusumāñjalinātha horiti mantraṃ paṭhan devatāsannidhau prakiret |
 
 tadanu snānavidhiḥ || tatrādau suvarṇādibhājane śubhrasvacchasunirmalakāṃsyadarpaṇaṃ dhṛtvā tatra praṇavamekaṃ suvarṇaśalākayā vilikhya tasminneva jaladhārāṃ pātayedanayā gāthayā -
 
- *(**Nkpv_163**)* 
 oṃ yanmaṅgalaṃ sakalasattvahṛdi sthitasya  
 sarvātmakasya varadharmakulādhipasya |  
 niḥśeṣadoṣarahitasya mahāsukhasya  
@@ -173,8 +168,7 @@ agrāhyā anulipyāśca hetukarmasamudbhavāḥ ||
 
 snānodakamātmanaḥ śirapradeśe 'bhiṣecayet | oṃ sarvatathāgatābhiṣekaṃ samāśriye huṃ | iti snānakarmānte jaladhārayā maṇḍaṃ kārayeddevatāsamīpe | oṃ vajrabhūmau surekhe sarvatathāgatādhiṣṭhānādhitiṣṭhantu svāhā | oṃ vajrasuvarṇajaladhāre svāhā | sindūreṇābhūṣayet |
 
-idaṃ te paramaṃ gandhaṃ pavitraṃ ghrāṇatatparam |  
-dadāmi paramaṃ bhaktyā pratigṛhṇa yathāsukham |
+idaṃ te paramaṃ gandhaṃ pavitraṃ ghrāṇatatparam | dadāmi paramaṃ bhaktyā pratigṛhṇa yathāsukham |
 
 oṃ vajragandhe svāhā | oṃ vajratilakabhūṣaṇe svāhā | yajñopavītam | oṃ vajravastrālaṅkārapūjāmeghasamudrasphuraṇayajñopavīta vajrabodhyaṅga dṛḍhakavaca vajravastraṃ svāhā | tato devatāmūlamantreṇāṣṭottaraśatavāraṃ puṣpamabhimantrya (devatāyā śirasi) tatpuṣpaṃ devatābhyaḥ samarpayet |
 
@@ -187,7 +181,6 @@ yo yo 'rthaḥ samabhipretaḥ sarvo 'rtho 'dya samṛddhayatām ||
 svasti vo dvipade bhontu svasti vo 'stu catuṣpade |  
 svasti vo vrajatāṃ mārge svasti pratyāgateṣu ca ||
 
- *(**Nkpv_164**)* 
 svasti rātrau svasti divā svasti madhye dine sthite |  
 sarvatra svasti vo bhontu mā caiṣāṃ pāpamāgamat ||
 
@@ -205,14 +198,7 @@ varṇagandharasopetaṃ pratigṛhṇa yathāsukham ||
 
 atha tarpaṇam -
 
-oṃ namo bhagavate vīravīreśāya huṃ phaṭ |  
-oṃ namo mahākalpāgnisannibhāya huṃ phaṭ |  
-oṃ namo jaṭāmakuṭotkaṭāya huṃ huṃ phaṭ |  
-oṃ namo draṃṣṭākarālograbhīṣaṇamukhāya huṃ huṃ phaṭ |  
-oṃ namo sahasrabhujaprabhāsvarāya huṃ huṃ phaṭ |  
-oṃ namo paraśupāśatriśūlakhaṭvāṅgadhāriṇe huṃ huṃ phaṭ |  
-oṃ namo vyāghracarmāmbaradharāya huṃ huṃ phaṭ |  
-oṃ namo mahādhūmrāndhakāravapuṣe huṃ huṃ phaṭ svāhā |
+oṃ namo bhagavate vīravīreśāya huṃ phaṭ | oṃ namo mahākalpāgnisannibhāya huṃ phaṭ | oṃ namo jaṭāmakuṭotkaṭāya huṃ huṃ phaṭ | oṃ namo draṃṣṭākarālograbhīṣaṇamukhāya huṃ huṃ phaṭ | oṃ namo sahasrabhujaprabhāsvarāya huṃ huṃ phaṭ | oṃ namo paraśupāśatriśūlakhaṭvāṅgadhāriṇe huṃ huṃ phaṭ | oṃ namo vyāghracarmāmbaradharāya huṃ huṃ phaṭ | oṃ namo mahādhūmrāndhakāravapuṣe huṃ huṃ phaṭ svāhā |
 
 godugdhasamarpaṇam |
 
@@ -221,7 +207,7 @@ oṃ sarvatathāgata cintāmṛtadhāre svāhā | dīpārpaṇam |
 netrābhirāmā bahuratnakoṣā narādhipairarcitapādapadmā |  
 jñānapradīpāhatamohajālā ye dīpamālārccayanti tatra ||
 
-oṃ vajradīpe hrīṃ svāhā | tato mūlamantreṇāṣṭottaraśatavāramantritalājābhirye dharmeti gāthāṃ paṭhitvā devatāṃ prakiret | akāramukhetyādinā baliṃ dattvā | mañjuśriyetyādinā dakṣiṇāṃ ca samarpya sākṣatāñjalinā śatākṣaradhāraṇīṃ paṭhet | (**Nkpv_165**) tato 'kṣatārpaṇārthe jalena maṇḍalaṃ kṛtvā tatra daśapuṣpāṇi pātayedebhirmantraiḥ | oṃ pīṭhāya svāhā | oṃ upapīṭhāya svāhā | oṃ kṣetrāya svāhā | oṃ upakṣetrāya svāhā | oṃ chandāya svāhā | oṃ upachandāya svāhā | oṃ melāpakāya svāhā | oṃ upamelāpakāya svāhā | oṃ śmaśānāya svāhā | oṃ upaśmaśānāya svāhā | tatra pañcopacārapūjāṃ kṛtvā baliṃ dadyāt || oṃ pīṭhopapīṭhakṣetropakṣetrachandopachanda- melāpakopamelāpakaśmaśānopaśmaśānādhivāsino vīravīreśvarīḥ sarvān bhaktitaḥ praṇamāmyaham | tato 'kṣatārpaṇasamaye vakṣyamāṇastotrāṇi paṭhet | oṃ āḥ huṃ (hūṃ) śrīmadvajrasattvetyādinā |
+oṃ vajradīpe hrīṃ svāhā | tato mūlamantreṇāṣṭottaraśatavāramantritalājābhirye dharmeti gāthāṃ paṭhitvā devatāṃ prakiret | akāramukhetyādinā baliṃ dattvā | mañjuśriyetyādinā dakṣiṇāṃ ca samarpya sākṣatāñjalinā śatākṣaradhāraṇīṃ paṭhet | tato 'kṣatārpaṇārthe jalena maṇḍalaṃ kṛtvā tatra daśapuṣpāṇi pātayedebhirmantraiḥ | oṃ pīṭhāya svāhā | oṃ upapīṭhāya svāhā | oṃ kṣetrāya svāhā | oṃ upakṣetrāya svāhā | oṃ chandāya svāhā | oṃ upachandāya svāhā | oṃ melāpakāya svāhā | oṃ upamelāpakāya svāhā | oṃ śmaśānāya svāhā | oṃ upaśmaśānāya svāhā | tatra pañcopacārapūjāṃ kṛtvā baliṃ dadyāt || oṃ pīṭhopapīṭhakṣetropakṣetrachandopachanda- melāpakopamelāpakaśmaśānopaśmaśānādhivāsino vīravīreśvarīḥ sarvān bhaktitaḥ praṇamāmyaham | tato 'kṣatārpaṇasamaye vakṣyamāṇastotrāṇi paṭhet | oṃ āḥ huṃ (hūṃ) śrīmadvajrasattvetyādinā |
 
 sarvajñajñānasaṃdohaṃ jagadarthaprasādhakam |  
 cintāmaṇirivodbhūtaṃ śrīsaṃvara namo 'stu te ||
@@ -246,7 +232,6 @@ kuru dānapateḥ śāntiṃ svastiṃ puṣṭiṃ ca sarvadā ||
 yatkṛtaṃ kāyajaṃ pāpaṃ vāgjaṃ pāpaṃ ca yatkṛtam |  
 yatkṛtaṃ cittajaṃ pāpaṃ tatsarva deśayāmyaham ||
 
- *(**Nkpv_166**)* 
 namo 'stu te buddha anantagocare namo 'stu te satyaprakāśaka mune |  
 satyapratiṣṭhāya prajāya me ca sarve ca kāryāḥ saphalā bhavantu ||
 

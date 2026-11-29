@@ -3,6 +3,7 @@ title: Saṃkalpakalpadruma
 category: Poetry / Kavya
 section: Poetry / Kavya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_jIvagosvAmin-saMkalpakalpadruma
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jIvagosvAmin-saMkalpakalpadruma.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: n.n.'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Kāvya
 ---
@@ -33,8 +33,7 @@ anādi-janma-siddhānāṃ gopīnāṃ patir eva yaḥ3 ||2
 navīna-nīrada-śyāmaṃ taṃ rājīva-vilocanam |  
 vallavī-nandanaṃ vande kṛṣṇaṃ gopāla-rūpinam ||3
 
-[yugmam]4
-
+[yugmam]4  
 vṛndāraṇye jaran jīvaḥ kaścit prāha manaḥ prati |  
 mriyase sāmprataṃ5 mūḍhaḥ gūḍhām etāṃ sudhāṃ piba ||4
 
@@ -54,8 +53,7 @@ nemaṃ viriñca ity10evaṃ nāyaṃ śriya iti11 vrajaḥ ||8
 yas taṃ ko vāśrayen nātra kṣitāv indriyavān naraḥ |  
 tasmād bhrātar nija-trātaḥ svānta svāntas tam āśraya ||9
 
-[tribhiḥ kulakam]
-
+[tribhiḥ kulakam]  
 upadeśaṃ deśa-rūpaṃ mama mānaya mānasa |  
 sudhā-dhārā-dharaḥ so'yaṃ kalpaḥ syāt kalpa-bhūruhaḥ ||10||
 
@@ -70,7 +68,7 @@ tadrūpatāṃ nijāṃ vyāñjīt kutaścit kutukād bhuvi ||12||
 yaḥ prāg iti12 hi padyābhyāṃ nandātmajatayā svataḥ |  
 vāsudevatayā kāryavaśād gargeṇa niścitaḥ ||13||
 
-1. (b) śrī-śrī-rādhā-kṛṣṇābhyāṃ namaḥ; 2. Gcp 1v1; 3. GautT. 2.24; there: aneka-janma-śuddhānām, Gcp 15.72 aneka-janma-siddhānāṃ; 4. (b) not found; 5. (b) mriyate 'sāmpratam; 6, BhP iii.2.23; 7. BhP i.3.28||; 8. BhP x.14.34||; 9. BhP x.12.11; 10. BhP x.9.20; 11. BhP x.47.60; 12. BhP x.8.14
+1\. (b) śrī-śrī-rādhā-kṛṣṇābhyāṃ namaḥ; 2. Gcp 1v1; 3. GautT. 2.24; there: aneka-janma-śuddhānām, Gcp 15.72 aneka-janma-siddhānāṃ; 4. (b) not found; 5. (b) mriyate 'sāmpratam; 6, BhP iii.2.23; 7. BhP i.3.28||; 8. BhP x.14.34||; 9. BhP x.12.11; 10. BhP x.9.20; 11. BhP x.47.60; 12. BhP x.8.14
 
 yaḥ śrī-nanda-yaśodāntar-hṛdi sphūrtiṃ gatas tataḥ |  
 udyaṃś cakre dugdha-sindhor indor janma-viḍambanam ||14||
@@ -123,7 +121,7 @@ vṛddhānāṃ sukham ṛddhānāṃ kurvāṇas tāla-pālanam ||29||
 yaḥ krīṇan kara-vibhraṣṭa-mūlyatve 'py amitaṃ phalam |  
 phalāny ananyalabhyoani dade vikrīṇatīṃ prati ||30||
 
-1. (a) oṃ mārāmaṃ; 2. (b) sarvatra; 3. this verse missing from (b); 4. (b) iyivān; 5. (b) suo; 6. (b) sahapāṭavaḥ  
+1\. (a) oṃ mārāmaṃ; 2. (b) sarvatra; 3. this verse missing from (b); 4. (b) iyivān; 5. (b) suo; 6. (b) sahapāṭavaḥ  
 yas tarṇakān purā muñcann añcan bāla-balānvitaḥ |  
 dohānukaraṇaṃ kurvan sukha-dohāya k ptavān ||31||
 
@@ -175,7 +173,7 @@ vyañjan mameti śaraṇāgatān anyān arañjayat ||46||
 yaḥ śukena vraja-premāspadatvenettham īritaḥ |  
 kṛṣṇe 'rpitātma-suhṛd ity ādi procya praśocya ca ||47||
 
-1. (b) bālyaṃ; 2. BhP x.11.15; 3. (b) bhāṣayāmāsa; 4. BhP x.11.36  
+1\. (b) bālyaṃ; 2. BhP x.11.15; 3. (b) bhāṣayāmāsa; 4. BhP x.11.36  
 ābāla-vṛddha-vanitāḥ sarve 'ṅga1 paśu-vṛttayaḥ |  
 nirjagmur gokulād dīnāḥ kṛṣṇa-darśana-lālasāḥ ||48||
 
@@ -226,7 +224,7 @@ tad-aṅga-saṅga-bhikṣārthaṃ veṇu-śikṣām asādhayat ||62||
 yaś cetanācetanāliṃ karṣann apy āśu veṇunā |  
 tāḥ kraṣṭuṃ suṣṭhu nāśaknod yatas tā lajjayā sitāḥ ||63||
 
-1. (b) sarvāṅgo; 2. missing from (b); 3. (b) niṣkrāntā; 4. (b) śubhadra; 5. BRS iii.3.23; 6. (b) odhyānaniṣṭhikāḥ; 7. BhaviṣyaP iv (cf. KS p112); 8yaḥ śrī-bhāṇḍīra-nāmānaṃ baṭaṃ śaśvad aṭann adhāt |  
+1\. (b) sarvāṅgo; 2. missing from (b); 3. (b) niṣkrāntā; 4. (b) śubhadra; 5. BRS iii.3.23; 6. (b) odhyānaniṣṭhikāḥ; 7. BhaviṣyaP iv (cf. KS p112); 8yaḥ śrī-bhāṇḍīra-nāmānaṃ baṭaṃ śaśvad aṭann adhāt |  
 nānā-krīḍāṃ sa-nīḍānām adabhraṃ bibhrad utsavam ||64||
 
 yaḥ śrīdāmnā sudāmnā ca bhadrasenārjunādibhiḥ |  
@@ -277,7 +275,7 @@ evam āhūya bhūyas tān narma-sūnṛta-gīr vṛtam |
 
 [pūrvavat tribhiḥ]
 
-1. (b) tīvrāṃ; 2. BhP x.19.16; 3. BhP x.21.17; 4. BhP x.2.31.  
+1\. (b) tīvrāṃ; 2. BhP x.19.16; 3. BhP x.21.17; 4. BhP x.2.31.  
 yas tāsāṃ yajña-patnīnāṃ mahima-sneha-vṛddhaye |  
 bubhukṣāṃ sakhibhir vyañjann anna-bhikṣāṃ1 vinirmame ||81||
 
@@ -329,7 +327,7 @@ prāmṛjat karuṇaḥ premnā śantamenāṅga-pāṇinā ||96||8
 yaḥ krīḍan vāri-vanayor vikrīḍa9 iva tāḥ punaḥ |  
 anunīya vinirṇīya sva-saṅgaṃ nilayaṃ gataḥ ||97||
 
-1. (a) vyañjann anna-bhikṣā; (b) vyañjan anna-bhikṣām; 2. BhP x.23.22; 3. BhP x.30.11; 4. BhP x.31.1; 5. BhP x.32.2; 6. BhP x.32.22; 7. BhP x.33.6; 8. BhP x.33.21; 9. (b) cikrīḍa yas tīrtha-vyājam avrājīd vrajena vanam āmbikam |  
+1\. (a) vyañjann anna-bhikṣā; (b) vyañjan anna-bhikṣām; 2. BhP x.23.22; 3. BhP x.30.11; 4. BhP x.31.1; 5. BhP x.32.2; 6. BhP x.32.22; 7. BhP x.33.6; 8. BhP x.33.21; 9. (b) cikrīḍa yas tīrtha-vyājam avrājīd vrajena vanam āmbikam |  
 yatrāśeṣeṇa veśena cchalayāmāsa cābalāḥ ||98||
 
 yaḥ sarva-jīvanaṃ jīvaṃ vitaran pitaraṃ prati |  
@@ -379,7 +377,7 @@ rāga-sāgara-nirmagnaś calituṃ nāpi ca kṣamaḥ ||112||
 kiñcit tad-vyakti-vātāli-lajjā-vīci-vicālitaḥ |  
 kaṃsa-ghātamiṣāpāta-nijecchābhāsam āgataḥ ||113||
 
-1. (a) kañjāraṃ, (b) kaṃ cāriṃ; 2. (b) dharṣaṇam; 3. (a) antaryāmīva tano; 4. (b) kaṃseneśitam; 5. (b) veśinaṃ; 6. not found in (b); 7. vip v.23.57; 8. (b) bhāsinam  
+1\. (a) kañjāraṃ, (b) kaṃ cāriṃ; 2. (b) dharṣaṇam; 3. (a) antaryāmīva tano; 4. (b) kaṃseneśitam; 5. (b) veśinaṃ; 6. not found in (b); 7. vip v.23.57; 8. (b) bhāsinam  
 taṭasthatām aṭann urīcakre madhuparīgatim |  
 āḥ kiṃ vācyā vraje yācyā prāṇimātre tanoḥ sthitiḥ ||114||
 
@@ -387,8 +385,9 @@ taṭasthatām aṭann urīcakre madhuparīgatim |
 yaḥ svāṃs tattadguṇaḥ sarvān alaṃ hātuṃ na te ca yam |  
 āstāṃ vraje premaśūrā dūrād eva tathā kathā ||115||
 
-yaḥ pṛthvyā prathamaskandhe dharmāgrevarṇitān guṇān |1
+yaḥ pṛthvyā prathamaskandhe dharmāgrevarṇitān guṇān |1  
 nityam āptas tathātrāpi varṇyaḥ sann avakarṇyatām ||116||
+
 sarvānandapradānandakandas tadvadguṇāvaliḥ |  
 sarvaparvadamāhātmyād varaḥ sarvata īśvaraḥ ||117||
 
@@ -430,9 +429,7 @@ dakṣatālakṣaśikṣākṛd dakṣatābhir vilakṣaṇaḥ ||129||
 
 tucchopakāritābindusindhukārī kṛtajñataḥ |
 
-1. BhP i.16.27||-30||; 2. (b) oprabhā; 3. (b) diṅmātrao; 4 (a) karaṇānanda(?); 5 (b) pakṣa; 6 (a) ovalgād; 7. (b) tanuḥ; 8. (b) obuddhio
-
-sudṛḍhavratatāvrātatrātaśaśvadanuvrataḥ ||130||
+1\. BhP i.16.27||-30||; 2. (b) oprabhā; 3. (b) diṅmātrao; 4 (a) karaṇānanda(?); 5 (b) pakṣa; 6 (a) ovalgād; 7. (b) tanuḥ; 8. (b) obuddhio sudṛḍhavratatāvrātatrātaśaśvadanuvrataḥ ||130||
 
 nijamaryādayā baddhaśrutimaryādaceṣṭitaḥ |  
 ceṣṭitaṃ1 tāvad āstāṃ tad dṛṣṭamātras tathā guṇaḥ ||131||
@@ -486,15 +483,14 @@ nanda te tanaye 'smāsu tasyāpy autpattikaḥ katham? ||1461
 
 [pūrvavad eva yugmakam]
 
-1. (b) ceṣṭataḥ; 2. (b) śūrao; 3. (b) oparaḥ; 4. (a) osambhāṣād eva; 5. (b) prītiḥ; 6. (b) vāvadūkao; 7. (b) budhatāo; 8. (a) yogyāśā; 9. (a) vināsaktiṃ  
-  
+1\. (b) ceṣṭataḥ; 2. (b) śūrao; 3. (b) oparaḥ; 4. (a) osambhāṣād eva; 5. (b) prītiḥ; 6. (b) vāvadūkao; 7. (b) budhatāo; 8. (a) yogyāśā; 9. (a) vināsaktiṃ  
 vimṛśann unmamajja drāg varṣan harṣaṃ jagaty api ||147
 
 yaḥ śakre vakratāṃ paśyan premnā yan vrajavaśyatām |  
 hṛdy arthaṃ tam imaṃ vidvān atra vyānag yathārthatām ||148
 
 tasmān maccharaṇaṃ goṣṭaṃ mannāthaṃ matparigraham |  
-gopāye svātmayogena so 'yaṃ me vrata āhitaḥ ||149*fn
+gopāye svātmayogena so 'yaṃ me vrata āhitaḥ ||149\*fn
 
 [pūrvavad eva yugmakam]  
 yaḥ saṅkalpaṃ vyadhād evaṃkiñca bhūdharadhāraṇam |  
@@ -532,7 +528,7 @@ svasthān kartuṃ vrajāntaḥ-sthān muhuḥ sāntvanam ādadhe ||159
 yaḥ sva-prasthāna-samaye "śarīra-sthā imā nahi |  
 bhaveyur" iti sañjajñe pratijajñe9 nijāgatim ||160||
 
-1. BhP x.26||.13; 2. (b) hṛdyārtham; 3. BhP x.25.18; 4. (b) svena pareṇa; 5. BhP x.32||.22; 6. (b) oprāptān; 7. (a) so 'ntān; 8. (a) śāntuḥ syāṃ (?); 9. (a) pratiyajñe;
+1\. BhP x.26||.13; 2. (b) hṛdyārtham; 3. BhP x.25.18; 4. (b) svena pareṇa; 5. BhP x.32||.22; 6. (b) oprāptān; 7. (a) so 'ntān; 8. (a) śāntuḥ syāṃ (?); 9. (a) pratiyajñe;
 
 yas tatra śukadevena drāghita-ślāghitaṃ1 stutaḥ |  
 ubhayeṣāṃ prema-sāmyaṃ vyañjatā vyañjitāspadaḥ ||161||
@@ -540,16 +536,14 @@ ubhayeṣāṃ prema-sāmyaṃ vyañjatā vyañjitāspadaḥ ||161||
 tās tathā tapyatīr vīkṣya sva-prasthāne yadūttamaḥ |  
 sāntvayāmāsa sapremair āyasya iti dyotakaiḥ ||162||2
 
-[pūrvavad yugmakam]
+[pūrvavad yugmakam] yaḥ kaṃsa-ghnaḥ śaśaṃsedaṃ hari-vaṃśe 'py anūditam3 |
 
-yaḥ kaṃsa-ghnaḥ śaśaṃsedaṃ hari-vaṃśe 'py anūditam3 |  
 niśvāsā yasya vedāḥ syus tad etat katham anyathā? |163||
 
 ahaṃ sa eva go-madhye gopaiḥ saha vanecaraḥ |  
 prītimān vicariṣyāmi kāmacārī yathā gajaḥ ||164||4
 
-[pūrvavad yugmakam]
-
+[pūrvavad yugmakam]  
 yaḥ kaṃse lambhita-dhvaṃse svaṃ vinātivilambitam |  
 kurvantaṃ pitaraṃ proce "śoceḥ katham itaḥ pitaḥ ||165
 
@@ -586,7 +580,7 @@ na yūyam atrāyāteti vyajya vyāñjīd idaṃ punaḥ ||175||
 yadi vātra bhavantaḥ syur gamāgamavidhāyinaḥ |  
 tathāpy acchinnamatsnehaṃ jñātvā hanyur vrajaṃ dviṣaḥ ||176||
 
-1. (b) drāghitaḥ ślāghitaḥ; 2. BhP x.39.35; 3. (b) anuditam; 4. hv 78.35; 5. BhP x.45.23; 6. (b) opradaḥ; 7. (b) osthao  
+1\. (b) drāghitaḥ ślāghitaḥ; 2. BhP x.39.35; 3. (b) anuditam; 4. hv 78.35; 5. BhP x.45.23; 6. (b) opradaḥ; 7. (b) osthao  
 tasmāt tāvad dhīrabhāvaṃ vidhatta vrajasaṃsadi |  
 māṃ ca yuṣmatpriyaṃ nityaṃ lālanaṃ ca samāpsyatha ||177||
 
@@ -600,8 +594,7 @@ yad āha vaḥ samāgatya kṛṣṇaḥ satyaṃ karoti tat ||179||1
 āgamiṣyaty adīrgheṇa kālena vrajam acyutaḥ |  
 priyaṃ vidhāsyate pitror bhagavān sātvatāṃ patiḥ ||180||2
 
-[pūrvavad tribhiḥ]
-
+[pūrvavad tribhiḥ]  
 yaḥ sāsram uddhavaṃ sāsraḥ patis tāsāṃ svayaṃ rahaḥ |  
 asaṅkocam avocetthaṃ preṣṭham ekāntinaṃ kvacit ||181||
 
@@ -620,8 +613,7 @@ smarantyo 'ṅga vimuhyanti virahautkaṇṭhyavihvalāḥ ||185||
 dhārayanty atikṛcchreṇa prāyaḥ prāṇān kathañcana |  
 pratyāgamanasandeśair vallavyo me madātmikāḥ ||186||3
 
-[pūrvavat ṣaḍbhiḥ]
-
+[pūrvavat ṣaḍbhiḥ]  
 yas tathā procya yat pratyāyayat tac ca vilocyatām |  
 yad vilocanamātreṇa bhramas te śvabhratāṃ vrajet ||187||
 
@@ -637,7 +629,7 @@ mayi jāte tayoḥ putre rāme tvayi ca putratā ||190||
 tataś ca tāḥ prati prākhyad vallavyo ma iti sphuṭam |  
 yad amūṣu svadāratve4 vyānañja svayam añjasā ||191||
 
-1. BhP x.46.35; 2. BhP x.46.34||; 3. BhP x.46.2-6; 4. (b) otvaṃ;
+1\. BhP x.46.35; 2. BhP x.46.34||; 3. BhP x.46.2-6; 4. (b) otvaṃ;
 
 maddāratvaṃca tāsāṃ tāḥ sadā yasmān madātmikāḥ |  
 madātmakatvam āśu syād abhedāc chaktitadvatoḥ ||192||
@@ -661,8 +653,7 @@ anusmarantyo māṃ nityam acirān mām upaiṣyatha ||197||2
 yā mayā krīḍatā rātryāṃ vane 'smin vraja āsthitāḥ |  
 alabdharāsāḥ kalyāṇyo māpur madvīryacintayā ||198||3
 
-[pūrvavad tribhiḥ]
-
+[pūrvavad tribhiḥ]  
 yas tadā sandiśan sandīpitam etad vinirmame |  
 tad etac chṛṇu maccitta guptavittaṃ manuṣva ca ||199||
 
@@ -688,13 +679,11 @@ ity evam anyad apy atra manyamānaṃ manaḥ kuru ||205||
 yaḥ śrīrāmeṇa sandiśya priyāsu nijahṛdgatam |  
 yathāvad vyañjayāmāsa śrīparāśaragīr yathā ||206||
 
-1. (b) oprāptiṃ; 2. BhP x.47.36; 3. BhP x.47.37;
-
+1\. (b) oprāptiṃ; 2. BhP x.47.36; 3. BhP x.47.37;  
 sandeśaiḥ sāmamadhuraiḥ premagarbhair agarvitaiḥ |  
 rāmeṇāśvāsitā gopyaḥ kṛṣṇasyātimanoharaiḥ ||207||1
 
-[pūrvavad yugmakam]
-
+[pūrvavad yugmakam]  
 yaḥ kurukṣetrayātrāyā vyājān mātrādikān cirāt |  
 saṃsajyāmūn visṛjyānyān sahavāsamudaṃ dadhe ||208||
 
@@ -735,18 +724,15 @@ tatpratyāgatitātparyā sā tu paryavasāyyate ||219||
 mayi tāḥ preyasām ity8 ādy uktaṃ tena svayaṃ yataḥ |  
 tasmāt taccintanāśaktyā vyaktyā taddarśanārthitā ||220||
 
-tathānugṛhya bhagavān gopīnāṃ sa gurur gatiḥ |9
+tathānugṛhya bhagavān gopīnāṃ sa gurur gatiḥ |9  
 ity anena muniḥ procya tāsāṃ vāñchitapūraṇam ||221||
+
 mayi bhaktir hīti kṛṣṇaproktam eva nyajīgamat |  
 mayy āveśya manaḥ kṛṣṇa ity10 ādy api ca tadvacaḥ ||222||
 
 [pūrvavad tribhiḥ]
 
-1. vip v.24.20; 2. (b) svāgataspṛhi; 3. BhP x.65.6; 4. (b) arthao; 5. BhP x.82||.41; 6 BhP x.82||.44; 7. BhP x.82||.48; 8. BhP x.46.5; 9. BhP x.83.1; 10. BhP x.47.36.
-
-yaḥ pṛthivyā guṇastome satyenādāv abhiṣṭutaḥ
-
-satyaṃ vidhātuṃ satyaṃ tan nāvrajet kiṃ vraje bata ||223||
+1\. vip v.24.20; 2. (b) svāgataspṛhi; 3. BhP x.65.6; 4. (b) arthao; 5. BhP x.82||.41; 6 BhP x.82||.44; 7. BhP x.82||.48; 8. BhP x.46.5; 9. BhP x.83.1; 10. BhP x.47.36. yaḥ pṛthivyā guṇastome satyenādāv abhiṣṭutaḥ satyaṃ vidhātuṃ satyaṃ tan nāvrajet kiṃ vraje bata ||223||
 
 sambhāvanā mamaiveyam iti nātra vicāryatām |  
 vrajasthānāṃ vrajaprāṇavaryasyāpy avadhāryatām ||224||
@@ -797,7 +783,7 @@ brahma māṃ paramaṃ prāpur iti6 padye tu tatpare ||238||
 pacyantāṃ vividhāḥ pākā7 itīvātrārthikaḥ kramaḥ |  
 tā brahma prāpur ity evaṃ tā ity asyātra cānvayaḥ ||239||
 
-1. BhP i.11.9; 2. (b) bhāvyam; 3. BhP xi.12.10; 4. BhP x.46.5; 5. BhP xi.12.12; 6. BhP xi.12.13; 7. BhP x.24.26||
+1\. BhP i.11.9; 2. (b) bhāvyam; 3. BhP xi.12.10; 4. BhP x.46.5; 5. BhP xi.12.12; 6. BhP xi.12.13; 7. BhP x.24.26||
 
 kīdṛg brahmeti bodhāya yat prāha paramaṃ padam |  
 tatrāpy ākāṅkṣayāvādīn mām iti svaṃ punaḥ prabhuḥ ||240||
@@ -847,7 +833,7 @@ eṣa vaḥ śreya ādhasyad ya etasmin maheti9 dik ||254||
 
 nāśād vighnasya kaṃsādeḥ patyābhāsādijasya ca |
 
-1. (b) 'sthairyam; 2. BhP x.47.21; 3. ibid.; 4. x.22.15; 5. gītā 4.11; 6. (a) yat tat; 7. BhP x.46.6; 8. BhP xi.12.13; 9. BhP x.8.16  
+1\. (b) 'sthairyam; 2. BhP x.47.21; 3. ibid.; 4. x.22.15; 5. gītā 4.11; 6. (a) yat tat; 7. BhP x.46.6; 8. BhP xi.12.13; 9. BhP x.8.16  
 sadā svam adadād yasmād vraje kāntāvrajeṣv api ||255||
 
 [pūrvavad yugmakam]  
@@ -866,10 +852,7 @@ golokanāmnā2 tanmadhye gokulākhyaṃ hareḥ padam ||259||
 na tyajāmīti yat tat tu dvidhābhiprāyakaṃ matam |  
 virahe 'pi vraje sphūrtyā pūrtyā śīghrāgater api ||260||
 
-[pūrvavac caturbhiḥ]
-
-yaḥ sva-puryor api sthairyaṃ yāti nityaṃ yathāha ca |  
-mathurā bhagavān yatra nityaṃ sannihito hariḥ ||261||3
+[pūrvavac caturbhiḥ] yaḥ sva-puryor api sthairyaṃ yāti nityaṃ yathāha ca | mathurā bhagavān yatra nityaṃ sannihito hariḥ ||261||3
 
 dvārakāṃ hariṇā tyaktāṃ samudrotplāvayat kṣaṇāt |  
 varjayitvā mahārāja śrīmad-bhagavad-ālayam ||262||4
@@ -877,8 +860,7 @@ varjayitvā mahārāja śrīmad-bhagavad-ālayam ||262||4
 smṛtvāśeṣāśubha-haraṃ sarva-maṅgala-maṅgalaḥ |  
 nityaṃ sannihitas tatra bhagavān madhusūdanaḥ ||263||5
 
-[pūrvavad tribhiḥ]
-
+[pūrvavad tribhiḥ]  
 yas tasmād ubhayatrāpi rājatīti śukena ca |  
 jayatīty6 ādi-vākyena varṇitaḥ kṣitipaṃ prati ||264||
 
@@ -892,11 +874,9 @@ tam abhiyayur amī vrajeśa-mukhyāḥ
 
 [ādim ārabhya mahā-kulakam]
 
-sa ca janaka-mukhān nirīkṣya
-
+sa ca janaka-mukhān nirīkṣya  
 śuṣkān svadṛg-amṛtena siñcati sma |  
-pulaka-kula-miṣād yathāṅkurāṇāṃ
-
+pulaka-kula-miṣād yathāṅkurāṇāṃ  
 tatim adadhur bata te'pi gopavṛkṣāḥ ||267||
 
 atha hari-hariṇīdṛśaś ca tarhi  
@@ -904,7 +884,7 @@ sphuraṇam iva pratipadya pūrva-tulyam |
 nayana-gatatayānyathā ca matvā  
 muhur agaman bhramam abhramaṃ ca tatra ||268||
 
-1. gcp 1.18; gcu 29.96 etc.; 2. (b) nāmnīṃ; 3. BhP x.1.28; 4. BhP xi.31.23; 5. BhP xi.31.24; 6. BhP x.90.48;  
+1\. gcp 1.18; gcu 29.96 etc.; 2. (b) nāmnīṃ; 3. BhP x.1.28; 4. BhP xi.31.23; 5. BhP xi.31.24; 6. BhP x.90.48;  
 vrajam atha viśataḥ sa-ratnam ārātrikam anulabdhavataś ca tasya lokaḥ |  
 kusuma-kula-sahodaraṃ vitanvan jaya-jaya-ghoṣam uvāca bhadra-vācam ||269||
 
@@ -932,11 +912,9 @@ sarabhasam adhunā sma tā vibhajya prakṛta-tanūs tanute premāspadāni ||275
 atha gatavati mūrti-bheda-rītyā yadu-puram atra ca rājamāna-dhāmni |  
 vraja-bhava-jana-mātra-dṛśya-rūpe matir udiyāt tava citta gopa-kṛṣṇe ||276||
 
-iti janmādi-līlā
+iti janmādi-līlā ||1||
 
-||1||
-
-1. (b) pūrvaṃ; 2. (a) tadādio
+1\. (b) pūrvaṃ; 2. (a) tadādio
 
 [2]
 
@@ -985,7 +963,7 @@ guṇagaṇabhṛtabhāratīsamājaḥ sa jayati gokularājavaṃśarājaḥ ||1
 iha harivihṛtīr atītarītyā śṛṇu kathayāmi sadāpi nātibhinnāḥ |  
 yad anṛtam api pūrvarīti cetaḥ praviśati nādyatanaṃ tathā yathārtham ||14||
 
-1. (b) priyatam udārao; 2. (b) cintāmaṇio; 3. obhāsaṃ; 4. (b) parividhad; 5.  
+1\. (b) priyatam udārao; 2. (b) cintāmaṇio; 3. obhāsaṃ; 4. (b) parividhad; 5.  
 pratilavam api citram asya tat tat ka iva sudhīr avasānam ādadīta? ||15||
 
 atha niśi rahasāgatāntarāyāṃ valajam ite stavavādyavidyaloke |  
@@ -1038,7 +1016,7 @@ racayati rahasi priyājane sā svadayitam anv api narmakeliśarma ||31||
 
 [navabhiḥ]
 
-1. (b) ojanao; 2. (a) vāraṃ vāram; 3. (b) osao; 4. (b) anyam; 5. (b) oracitao;  
+1\. (b) ojanao; 2. (a) vāraṃ vāram; 3. (b) osao; 4. (b) anyam; 5. (b) oracitao;  
 bhrukuṭinayanabhaṅgisaṅgi1 kutrāpy ativinayaprathi cāṭu kutracic ca |  
 vaśayati dayitaṃ hariṃ priyā sā kim idam iti prathanāya nāham īśe ||32||
 
@@ -1086,13 +1064,9 @@ sahajasurabhitā tatas tadaṅgād udayam itā vijitā diśaś cakāra ||45||
 tanum anu vavase varāṃśukaṃ sā tadapi tanuś chavim ujjagāra tasyāḥ |  
 ghanatatipihite 'pi sūryabimbe diśi diśi rājati tasya raśmisaṅghaḥ ||46||
 
-athavā,  
-hariratir atigupyate tayā sā tadapi ca tacchavir īkṣyate bahiś ca |
+athavā, hariratir atigupyate tayā sā tadapi ca tacchavir īkṣyate bahiś ca |
 
-1. (b) saṅgibhaṅgi; 2. jīva has not made sandhi of ṛ. 3. (b) saiva saiva; 4. (b) hṛdaye; 5. (b) vibhāvam; 6. (b) sārdram;
-
-vividhamaṇivibhūṣaṇaṃ varākṣyāḥ sukhayati tāḥ svasakhīr itīdam ittham |  
-iha ca hariguṇasmṛtipradīptaṃ pulakamukhaṃ sukhabhūṣaṇaṃ kim īḍe ||47||1
+1\. (b) saṅgibhaṅgi; 2. jīva has not made sandhi of ṛ. 3. (b) saiva saiva; 4. (b) hṛdaye; 5. (b) vibhāvam; 6. (b) sārdram; vividhamaṇivibhūṣaṇaṃ varākṣyāḥ sukhayati tāḥ svasakhīr itīdam ittham | iha ca hariguṇasmṛtipradīptaṃ pulakamukhaṃ sukhabhūṣaṇaṃ kim īḍe ||47||1
 
 vrajanṛpamithunasya cāṅghritīrthaṃ vrajanṛpates tanayasya ca prapīya |  
 japavidhivihitadvivarṇamantrā harijananīm avalokituṃ pratasthe ||48||
@@ -1142,7 +1116,7 @@ paridadhad upavītam anyad āsīj japam anu sandadhad apy adīpi tatra ||62||
 yadupuram anu yat pradhānabhāvaṃ harir akaroj janake 'pi vidyamāne |  
 taducitam ucitaṃ tu nātra yasmāt pitṛsutatāgatatāratamyam asti ||63||
 
-1. this line not found in (b); 2. cirahitā; 3. (b) kṛtehayāsīt; 4. (a) dadatvraja-pati-mithune1 sadāpi bālyaṃ harim anucintayad evam āha nityam |  
+1\. this line not found in (b); 2. cirahitā; 3. (b) kṛtehayāsīt; 4. (a) dadatvraja-pati-mithune1 sadāpi bālyaṃ harim anucintayad evam āha nityam |  
 vayam iha2 sukṛtāni yāni kurmaḥ pratinidhayas tava tatra na svatantrāḥ ||64||
 
 iti harir iha nātidharmakarmāṇy uṣasi karoti pituḥ pramodakārī |  
@@ -1154,9 +1128,7 @@ sa tad avakalayan vadhūnikāyaḥ sapadi sasāra rahasyapākadhāma ||66||
 atha harijananī hariṃ nirīkṣya vrajamahilābhir iyāya tasya pārśvam |  
 sutam anugamanaṃ vyaloki dhenoḥ samam anayā natarāṃ gavāṃ param āsām||67||
 
-padam anu patanaṃ bhaven na tasyāḥ savidhajuṣā hariṇā drutaṃ milantyāḥ
-
-iti harir avanamya dūradeśāc ciram iva tadvad atiṣṭhad iṣṭabhaktiḥ3 ||68||
+padam anu patanaṃ bhaven na tasyāḥ savidhajuṣā hariṇā drutaṃ milantyāḥ iti harir avanamya dūradeśāc ciram iva tadvad atiṣṭhad iṣṭabhaktiḥ3 ||68||
 
 drutam atha jananī tam etya putraṃ drutam udanīnayad4 āgrahaṃ dadhānā |  
 tadanu ca suciraṃ prasajya mūrdhni sravadudakākṣiyugaṃ tam āluloke ||69||
@@ -1194,7 +1166,7 @@ sakhicitam ucitapradeśam añcann aśanavidhiṃ vidhinā vidhitsati sma ||79||
 asitakuṭilakeśaveśabhaṅgījanajanalobhanaśobhayā manojñam |  
 nirupamavadanaṃ6 sanīlaśubhracchavi savilāsasaśoṇakoṇanetram ||81||
 
-1. (b) omithunaṃ; 2. (b) api; 3. (a) obhakti; 4. (a) udanīnamamat; 5. (a) praṇamanaṃ; 6. (b) ovadanaḥ  
+1\. (b) omithunaṃ; 2. (b) api; 3. (a) obhakti; 4. (a) udanīnamamat; 5. (a) praṇamanaṃ; 6. (b) ovadanaḥ  
 alakavitatabhālamaṇḍitapuṇḍraṃ pṛthutaranīradamuktaṃ muktanāsam |  
 maṇigaṇamayakuṇḍalaprabhābhiḥ śavalitagaṇḍarucātirocituṇḍam ||82||
 
@@ -1247,7 +1219,7 @@ haribalajananīyugaṃ ca tulyaṃ parikalaya priyatā hi tatra tulyā ||97||
 dinadinam anu sāvanāya gantuṃ kṛtamanasas tanayasya maṅgalāya |  
 sajalakalasadīpasāram ārātrikamukhamaṅgalavastu visṛṇoti ||98||
 
-1. (b) jaladāṃśujālam; 2. (b) obhṛtibhṛto; 3. (b) ca; 4. (a) osṛṣṭim;  
+1\. (b) jaladāṃśujālam; 2. (b) obhṛtibhṛto; 3. (b) ca; 4. (a) osṛṣṭim;  
 atha calitamanāḥ svamātur ārād aracayad añjalim acyutaḥ praṇamya |  
 iyam avamṛśatī kareṇa cāmūṃ stananayanāmṛtasārdham āha cedam ||99||
 
@@ -1298,7 +1270,7 @@ gṛhakṛtikalanān nināya kālaṃ vṛṣaravijā caritāni tu smarāmi ||11
 yadavadhi harir eti mātṛpārśvaṃ tadavadhi sā ca parāś ca jālarandhrāt |  
 harim avakalayanti yatra sarvā muhur api moham ayanti saṃharanti ||115||
 
-1. (a) mūrdhā; 2. (b) uttamayāma; 3. (a) puragamaṃ; 4. (a) puredhrio; 5. (b) avarodhio  
+1\. (a) mūrdhā; 2. (b) uttamayāma; 3. (a) puragamaṃ; 4. (a) puredhrio; 5. (b) avarodhio  
 yad anupadam iyaṃ tadāryapatnyāṃ dayitakṛte vinidhāya divyam annam |  
 sukham anubhavati sma tat tu māṃ ca kṣipati sudhājaladhāv aho kva yāmi ||116||
 
@@ -1335,9 +1307,7 @@ avasaram anu veṣabhaṅgibhāṣādiṣu vadhupuṃstulitān dideśa subhrū�
 "pratinidhitanavaḥ stha yūyam asmākam iti nijaprabhunā samaṃ prayāta |  
 prabhum api tam upetya madvidhārhaṃ paricaraṇaṃ kuruta vyatiprasajya ||
 
-muhur atha ca bhavādṛg eka ekaḥ sucaritam asya nirīkṣya naḥ sametu |"
-
-iti tad anumataḥ sa sakramāt taṃ muhur anubhūya jagāda tām upetya ||127||
+muhur atha ca bhavādṛg eka ekaḥ sucaritam asya nirīkṣya naḥ sametu |" iti tad anumataḥ sa sakramāt taṃ muhur anubhūya jagāda tām upetya ||127||
 
 atha harir agamat pituḥ sabhāyāṃ divijagaṇastutabhāvabhāvitāyām |  
 paśupatiparipūjyapāśupatyavrajajanabhāskārabhāsitāmbarāyām ||128||
@@ -1353,13 +1323,11 @@ jayajayajayakāravārasāraḥ samajani yena tadānaśe jagac ca ||131||
 
 [caturbhiḥ]
 
-1. (b) suo; 2. this verse missing from (b); 3. (b) mudā; 4. (a) margin: svakao  
+1\. (b) suo; 2. this verse missing from (b); 3. (b) mudā; 4. (a) margin: svakao  
 api varaguravas tam āśu dṛṣṭvā nijanijapīṭhavarā upetavantaḥ |  
 jalanidhim iva rāgitānadī tān prasabham amuṃ vahatīti tac ca yuktam ||132||
 
-kramamanu sa gurūn varān anaṃsīd yugapad atha praṇanāma kāṃścid anyān
-
-samagamad aparān natān bhujābhyāṃ karakamalena tathā dṛśā parāṃs tu ||
+kramamanu sa gurūn varān anaṃsīd yugapad atha praṇanāma kāṃścid anyān samagamad aparān natān bhujābhyāṃ karakamalena tathā dṛśā parāṃs tu ||
 
 vrajam anu paramā varādibhedā davaratayā yad api sphuranti lokāḥ |  
 tadapi vidhir ajalpad atra mitraṃ padam iti hārdam amuṣya vakti suṣṭhu1 ||
@@ -1406,7 +1374,7 @@ gurubhir atitarāṃ tadāśīstatibhir apuṣyata tuṣyad akṣilakṣmi ||146
 atha harir aṭavīm aṭan suhṛdbhiḥ sahajavareṇa ca gāḥ sthirīvibhāvya |  
 abhirucitapathaḥ prayāṇayuktā samavalayan mṛdugānarītihūti ||147
 
-1. (a) sa sma [?]; 2. (b) gāvaḥ;
+1\. (a) sa sma [?]; 2. (b) gāvaḥ;
 
 atha vanam agamad balādisaṅgaṃ paramasukhapradam eṣa manyamānaḥ |  
 vividhatarulatāsu1 kokilādidvijamṛgasaṅgītam āviśat parantu ||148
@@ -1435,8 +1403,9 @@ raviduhitaram atra cāhni līlāḥ sthalagalagā vidadhe tvadīyakāntaḥ ||15
 kvacana ca sakhībhiḥ sameti bhāṇḍīrakam adhiyojanam asti yaḥ prasajya |  
 sthalavanayamunādi kelim asmin vividhavidhaṃ vidadhāti kṛṣṇacandraḥ ||155
 
-ayi tava dayitaḥ kalena veṇoś calayati devagaṇāṃs tathā pataṅgān |
+ayi tava dayitaḥ kalena veṇoś calayati devagaṇāṃs tathā pataṅgān |  
 idam api ghaṭatāṃ parantu citraṃ sa hi dhunute nirasūn acetanāṃś ca |156
+
 hvayati ca dhavalājanāya yarhi tvadadhipatir madhureṇa śabditena |  
 jalam api karakāyamāṇam āsāṃ mṛdu mṛdu carvaṇayā5 rasaṃ bibharti ||157
 
@@ -1457,9 +1426,10 @@ madhurakalatayā yadā tu tasyā ghaṭayati tāṃ kaṭhināṃ kutūhalena ||
 
 kvacid api kavayaḥ śilādravādyaṃ bata kavayanti kavipracāravṛttyā |
 
-1. (a) olatālio; 2. (a) margin: mude mudā vayasyāḥ; 3. (b) prahasanaṃ; 4. this verse absent from (b); 5. (a) ca varṇayā; 6. (a) piparttiḥ; 7. (b) vigatāvṛtio
+1\. (a) olatālio; 2. (a) margin: mude mudā vayasyāḥ; 3. (b) prahasanaṃ; 4. this verse absent from (b); 5. (a) ca varṇayā; 6. (a) piparttiḥ; 7. (b) vigatāvṛtio
 
 dadhati sarasatāṃ ca tatra vijñā harim anu tat tu nijaṃ kim atra varṇyam ||163||
+
 sakhivṛṣamahiṣān mudā yudhā tān valayati saṃvalate ca tatra tatra |  
 kva ca vijayaparājayāv abhīkṣya prahasitam añcati yuṣmadīyakāntaḥ ||164||
 
@@ -1496,14 +1466,13 @@ pitṛmukhagurubhir vriyeta turyaṃ bhavadupayuktam atas tṛtīyam eva ||174
 vrajataṭam aṭataḥ murāriśatror abhigamanaṃ bhavatībhir atra yuktam |  
 sa hi miṣam upadhāya yuṣmadīyaṃ parisaram eṣyati dhāsyate ca śarma ||175
 
-tvaritam iha tu kāntabhojyavaryaṃ kuruta kim apy adhunā tu tāḥ prayānti
-
-vrajanarapatinā samaśnatā yā vyadhiśata dāpayituṃ sutāya bhojyam" ||176
+tvaritam iha tu kāntabhojyavaryaṃ kuruta kim apy adhunā tu tāḥ prayānti vrajanarapatinā samaśnatā yā vyadhiśata dāpayituṃ sutāya bhojyam" ||176
 
 iti harivanitāsu susthitāsu vrajapatigīrvaśataḥ purandhrimukhyāḥ |  
 bahuvidham aśanaṃ vidhāya śīrṣṇi pramadabharaṃ manasi vrajāntam īyuḥ ||
 
-atha nijanijakulyabālasaṅghā kutukaparītatayā dravann amūbhiḥ |  
+atha nijanijakulyabālasaṅghā kutukaparītatayā dravann amūbhiḥ |
+
 kvacid api purataḥ kvacic ca paścāt kvacid api dakṣiṇavāmataḥ prasajya |8
 
 vanalasadaśanapradhānakhelākutukakulaṃ bata citta tasya paśya |  
@@ -1514,6 +1483,7 @@ ka iha bata bhavanti te munīndrāḥ svayam api yacchravaṇe 'pi rādhikā sā
 1.(b) sakirīṭam; 2. (b) oīhāḥ
 
 ajitam api guṇena mohayantī muhur api moham upaiti tatra kas tvam? |180||
+
 hariharisuhṛdaḥ sphuradvihārā dadṛśur amūr amukān amūś ca tatra |  
 tadapi tad ubhayaṃ kulaṃ na bhogaṃ prati viviveca vihāramagnabuddhi |181||
 
@@ -1564,7 +1534,7 @@ amṛtajayirasaprasāraśālā-nibhavibhavaprasarāgraṇīrasānām ||196||
 
 saparimalaṃ jalaṃ tathāmbadhātrī4 praṇayajakopavilāsavalguvācam |
 
-1. (b) pṛthak samupaviśan; 2. (b) samāptān; 3. (a) ocukruḥ; 4. (b) osvadhātrīḥkulavarapariveṣikātatīnāṃ sakhivalayena vivādaśarmajātam ||197||
+1\. (b) pṛthak samupaviśan; 2. (b) samāptān; 3. (a) ocukruḥ; 4. (b) osvadhātrīḥkulavarapariveṣikātatīnāṃ sakhivalayena vivādaśarmajātam ||197||
 
 anubhavad iha rāmakṛṣṇayugmaṃ muhur api bhojanatṛṣṇatām avāpa |  
 tadapi ca nijasevakeṣu phalāvitaraṇakāmatayā tato vyaraṃsīt ||198||
@@ -1615,7 +1585,7 @@ dinadinam anu kāpi devatā māṃ kalayitum eti rahas tataḥ prayāmi ||211||
 tvaritam iha tu yūyam āvrajantaṃ kalayata mām iti dūratām upetya |  
 atha kim ucitam ittham ūhamānas tricaturavālakasaṅgi tiṣṭhati sma ||212||
 
-1. (b) adds kulakam; 2. (a) margin: gataṃ rasāñci;  
+1\. (b) adds kulakam; 2. (a) margin: gataṃ rasāñci;  
 atha kathitacarāḥ sakhīsadṛkṣā navanavavarṣavarā hariṃ parītya |  
 svagatam uta tadīyam iṣṭam arthaṃ samaghaṭayan saha sā babhāṣire ca ||213
 
@@ -1718,7 +1688,7 @@ sarabhasam upasevitāḥ samantāj jitakamalādiguṇād virejuḥ ||244||
 atha sakhi-gaṇa-veṣam āśrayantyaḥ paṭu-gati-varṣa-varā murāri-pārśvam |  
 prati sapadi gatās tadā ca goṣṭhaṃ hari-dayitā nija-sadma-padmam āpa ||245||
 
-1. (b) yat tan; 2. (b) madhuripur; 3. (a) margin: sukhao; 4. (a) ataḥ; 5. (b) kulāli;
+1\. (b) yat tan; 2. (b) madhuripur; 3. (a) margin: sukhao; 4. (a) ataḥ; 5. (b) kulāli;
 
 vrajapadam anugamya goparājñīm1 api tadanujñapitā svadhāma gatvā |  
 svadayitam upasevituṃ rajanyāṃ bahuvidhaśilpavikalpam ācacāra ||246||
@@ -1770,7 +1740,7 @@ tam anu sakhisuhṛtkumāravṛndaṃ vilasati tatra ca śubhrakṛṣṇayugmam
 kvacid api paśunāma bhāṣamāṇaḥ kvacid api rakṣakanāma veṇupāṇiḥ |  
 kvacid api sakhināma miṣṭavaṃśīsvarakalayākhilamoham ātanoti ||261||
 
-1. (a) orājīm;; 2. (b) anyadāvad; 3. (a) padyoskāḥ (?); 4. (b) tathāstu; 5. (b) prayattaḥ; 6. (b) eva;
+1\. (a) orājīm;; 2. (b) anyadāvad; 3. (a) padyoskāḥ (?); 4. (b) tathāstu; 5. (b) prayattaḥ; 6. (b) eva;
 
 upariracitapuṣpavṛṣṭisṛṣṭiḥ stavakṛtasaṃstava eva divyalokaḥ |  
 sukhayati sakhi gokulasya lokān priyam anu sapriyatāṃ hi suṣṭhu dhatte ||262||
@@ -1823,7 +1793,7 @@ yugayugam anutarkyate na śīlāt kva nu jananī jananīyatāvibhāgaḥ ||277||
 śirasi dadhad apūrvapaṭṭapāśaṃ karam anu ratnajacitramitrayaṣṭim |  
 balasahitatayācalaj jananyoś caraṇanatiṃ vidadhat payāṃsi dogdhum ||278||
 
-1. (b) sukhīcakāra; 2. (a) ojanīsucānvatiṣṭhat; 3. (b) atitamaṃ  
+1\. (b) sukhīcakāra; 2. (a) ojanīsucānvatiṣṭhat; 3. (b) atitamaṃ  
 atha kanakaja-dohanādi-pātrāṇy anuga-janāḥ samam eva te gṛhītvā |  
 vyatijaya-manasā dravaṃ dadhānā drava-gamanāḥ samayus tadīya-padyām ||279||
 
@@ -1853,9 +1823,7 @@ harir atha sakalaḥ suhṛdvṛtiśrīḥ kavikavitaḥ sa sasāra rājasadma |
 balam anu sakhibhiḥ sahāsajalpaḥ karakaratāḍanayā mithaḥ pramodī |  
 samadagajagatir vicitravetraḥ parisaram eti saran sarojanetraḥ ||287||
 
-saraṇim anusarann amuṃ pradeśaṃ punar amum apy amum apy amuṃ viveśa
-
-murajid adhiruroha karṇikāgraṃ nijanijasevanasiddhaye prayāmaḥ ||288||
+saraṇim anusarann amuṃ pradeśaṃ punar amum apy amum apy amuṃ viveśa murajid adhiruroha karṇikāgraṃ nijanijasevanasiddhaye prayāmaḥ ||288||
 
 iti vividhatayānuvarṇyamānaḥ savidhasametatayāvakarṇyamānaḥ |  
 upajananaisa etya tannideśāt klamam apanetum iyāya vāsasadma ||289||
@@ -1927,7 +1895,7 @@ sahabalam anugatya mātṛyugmaṃ taducitalālitatāṃ ciraṃ jagāma ||309||
 anumatim atha mātṛyugmadattām avakalayan praṇaman sanamradṛṣṭiḥ |  
 haladharam anugamya taṃ praṇamya śritanavavarṣavaraḥ svavāsam āpa ||310||
 
-1. (b) iha; 2. (a) harir ādio; 3. (b) candraśālīo ; 4. (a) amṛtāśuo  
+1\. (b) iha; 2. (a) harir ādio; 3. (b) candraśālīo ; 4. (a) amṛtāśuo  
 iti muraharavarṇanāṃ sa kurvan muraharam apy avalokya sadmasīmni |  
 drutataram avaruhya rādhikādir nijatadapahṇavam ācacāra vargaḥ ||311||
 
@@ -1994,7 +1962,7 @@ smarayati sāndratayā svam eva subhru ||11||
 
 atha vayam api tāṃ vihārabhūmiṃ tava kalayāma yadi tvadīyam iṣṭam |"
 
-1. (b) not found; the following verse is placed after atha etc.; 2. (a) rukṣaḥ; 3.. (a) margin: cālpa;iti vṛṣaravijādibhiḥ pradiṣṭas tvaritam amūbhir amūṃ hariḥ pratasthe ||12||
+1\. (b) not found; the following verse is placed after atha etc.; 2. (a) rukṣaḥ; 3.. (a) margin: cālpa;iti vṛṣaravijādibhiḥ pradiṣṭas tvaritam amūbhir amūṃ hariḥ pratasthe ||12||
 
 prathamam abhiyayau vasantavantaṃ vipinaviśeṣam atha pradeśam anyam |  
 anubhavatulayānubhāvayaṃś ca pravadati sa sma sanarmasuṣṭhu vācam ||13||
@@ -2025,9 +1993,7 @@ navanavatanayāya padminīnāṃ stanam iva vāriruhaṃ duhanti bhṛṅgāḥ 
 iti vanavalitaṃ chalaṃ vidhāya vrajasumukhīḥ saritaṃ praveśyamānā. |  
 kamalacayanalakṣyataḥ svavāñchālasitavaśāḥ1 sa cakāra tatra tatra ||21||
 
-"kamalam idam aho mayā tu labdhaṃ kanakaruciprathitaṃ tvayā tu nīlam |"
-
-iti vividhamiṣaṃ parasparaṃ tāḥ samam ajitena vihārasāram īyuḥ ||22||
+"kamalam idam aho mayā tu labdhaṃ kanakaruciprathitaṃ tvayā tu nīlam |" iti vividhamiṣaṃ parasparaṃ tāḥ samam ajitena vihārasāram īyuḥ ||22||
 
 hṛdi kim u kamalaṃ lalāga kiṃ vā harikara ity amukā viśaṅkamānāḥ |  
 vrajajanisudṛśas tadā navīnāḥ sapulakaśītkṛtikāritām avāpuḥ ||23||
@@ -2047,7 +2013,7 @@ punar api hasitānunāpabhaṅgyā bahir avadhānam adhāpayan mṛgākṣyaḥ 
 avahitavati jīvanādhināthe vṛṣaravijā drutam asya karṣaṇāya |  
 taṭam aṭitavatīha2 kṛṣṇanāmāpy anugatatāṃ samavāpa rāgabaddhaḥ ||28||
 
-1. (a) ovaṣāḥ; 2. (a) aṭitavatīti  
+1\. (a) ovaṣāḥ; 2. (a) aṭitavatīti  
 drutam atha paricārikā murāriṃ vṛṣaravijāṃ savayastatīr amūś ca |  
 mṛdu mṛdu vasanena mārjitāṅgān akṛṣata vastravarān adhārayaṃś ca ||29||
 
@@ -2100,7 +2066,7 @@ maricavalitam uṣṇam īṣad aśnann aham anurāmamukhaṃ sukhaṃ bhajāmi 
 mama janitithir eṣyatīha bhādre vrajajanaśarma ca tena sārdham aṅga |  
 dvayam api yad idaṃ jaganti dhinvan purataraparva taniṣyati prahṛṣya ||45||
 
-1. (b) ovṛter; 2. (b) ośayyām  
+1\. (b) ovṛter; 2. (b) ośayyām  
 gṛhaśikharaśikhām athādhirūḍhāḥ kalayata niśy api goṣṭhavanyadhāma |  
 pratilavataḍidālidīptibhūmnā dina iva sarvam idaṃ muhur vibhāti ||46||
 
@@ -2153,7 +2119,7 @@ taducitam upajīvanīyabhāve mayi bhavatī bhavatīdṛg eva subhrū ||61||
 taḍidanuvalane gate payodād bata iti mānam ite tathā payode |  
 tvadapagamadaśāṃ nijāṃ purāṇīṃ muhur aham asya tulām anusmarāmi ||62||
 
-1. (a) alpaḥ; 2. (a) upayujyaatha yadi kalayāmi tīranīravrajam anu khañjanahaṃsakañjakāntim |  
+1\. (a) alpaḥ; 2. (a) upayujyaatha yadi kalayāmi tīranīravrajam anu khañjanahaṃsakañjakāntim |  
 varatanu bhavadāgatiṃ vitarkya bhramadaśayā bata vibhramaṃ prayāmi ||63||
 
 abhilaṣati madīyakeliśikṣāgurum iyam acyutavallabhākṣilakṣmīm |  
@@ -2203,7 +2169,7 @@ nijavanitābhir ayaṃ na cāpa sāmyam |
 tam abhidadhur amūr vayaṃ na sandīpanim  
 abhajāma guruṃ kathaṃ nu vidmaḥ ||78||
 
-1. (a) margin: yadāsti; 2. (a) nicāyayāṃ sma  
+1\. (a) margin: yadāsti; 2. (a) nicāyayāṃ sma  
 harir akuruta taṇḍunā praṇītaṃ naṭanam anena jahāra cittam āsām |  
 iha jagadur amūr vayaṃ na padmātulitatamā yad ihāpi śikṣitāḥ smaḥ ||79||
 
@@ -2255,7 +2221,7 @@ paraparadivase tu śītaśīte nahi vihṛtir4 bahir aucitīṃ bhajeta ||93||
 iti harivacanād anena sārdhaṃ vanam anugamya viramya ramya-rūpam |  
 samucitaphalapuṣpasaṅgraheṇa pramadabhṛtaḥ pramadāgṛhaṃ samīyuḥ ||94||
 
-1. (a) opa(rva)tayā; 2. (a) ṛtuśrīṃ; 3. (b) himane niśi; 4. (a) vikṛtir  
+1\. (a) opa(rva)tayā; 2. (a) ṛtuśrīṃ; 3. (b) himane niśi; 4. (a) vikṛtir  
 iti mṛdutaratulikānukūlīkṛtaśayanaṃ nayanābhirāmayugmam |  
 madhuripuvṛṣabhānujāsamākhyaṃ na vapuṣibhedam avāpa nāpi citte ||95||
 
@@ -2308,7 +2274,7 @@ manayujajayisurabhātiśastāṃ prasatikrīṇa ivātra mandamandam ||109||
 iti madhuṛtuvarṇanaṃ vitanvan madhuripur anyanijapriyājanānām |  
 caritavivṛtim anyanāyikānāṃ3 caritamiṣāt kalayann amūṃ stute sma ||110||
 
-1. (a) ovṛkṣaḥ; 2. (a) raśmi; 3. (a) margin: nāyikātām  
+1\. (a) ovṛkṣaḥ; 2. (a) raśmi; 3. (a) margin: nāyikātām  
 kusumakulam idaṃ dadhāti tāvad bhramarapikādigaṇas tathā svarūpam |  
 priyasahacaratā yadā priyāṇāṃ parasamaye śaratāṃ ca vajratāṃ ca ||111||
 
@@ -2360,7 +2326,7 @@ vividhamatatayā prahāsabhedāc chalam api satyam api prajalpinībhiḥ4 ||124|
 kusuma-viracanā-mayaṃ kalāpaṃ vidadhatam āśu ca taṃ pṛthak sṛjantī |  
 nutim anutim api dvaye pi tasmin samiṣa-vacaḥ pracayena tanvatībhiḥ ||126||
 
-1. (b) tan niyojayantī; 2. (a) icchaṃ; 3. (a) dadhātaṃ; 4. (a) prajalpitībhiḥ  
+1\. (b) tan niyojayantī; 2. (a) icchaṃ; 3. (a) dadhātaṃ; 4. (a) prajalpitībhiḥ  
 sva-racita-tad-alaṅkriyāṃ stuvānaṃ sva-racita-tat-tad-dalaṅkṛtiṃ stuvānā |  
 nija-kṛti-janitā-mahattva-buddhiḥ prakṛtir iheti vihasya vādinībhiḥ ||127||
 
@@ -2377,9 +2343,7 @@ surabhi-kusuma-vṛkṣa-vāṭi-kāntaḥ kṣaṇa-śayana-kṣaṇam āpa kā
 maṇimayavaracatvarasya śayyām anu kusumānilalīlayā susevaḥ |  
 paramatamasakhībhir asyamānabhramaratatiḥ sasukhaḥ sukhañcakāra ||130||
 
-iti sarvartu-līlā
-
-||3||
+iti sarvartu-līlā ||3||
 
 [4]
 
@@ -2420,13 +2384,11 @@ dāsā lālyāḥ surabhyaḥ sahacara-halabhṛt-tāta-mātr-ādi-vargāḥ |
 preyasyas tāsu rādhā-pramukha-vara-dṛśāś ceti vṛndaṃ yathordhvaṃ  
 tad-rūpāloka-tṛṣṇak pramadam anudinaṃ hanta paśyāma karhi ||7||
 
-1. (a) margin: vantiṃ, hānīm; (b) hantum; 2. (b) oghaṭao; 3. (a) ākhyāti
+1\. (a) margin: vantiṃ, hānīm; (b) hantum; 2. (b) oghaṭao; 3. (a) ākhyāti
 
-śaśvad dhyāyati dūraga-sthiti mithaḥ sūkṣma-prathaṃ cāyati
-
+śaśvad dhyāyati dūraga-sthiti mithaḥ sūkṣma-prathaṃ cāyati  
 prājyāntargatam ātta-narmas tu sakhī-madhya-sthitaṃ paśyati |  
-rādhā-mādhava-nāma-dheya-mithunaṃ vighnān atītyāmitān
-
+rādhā-mādhava-nāma-dheya-mithunaṃ vighnān atītyāmitān  
 dāmpatye sthitam atra vā yadi rahaḥ prāptaṃ tadā kiṃ punaḥ? ||8||
 
 rādhā-kṛṣṇa-yugaṃ muhur vighaṭanām uttīrya dāmpatya-bhāk  
@@ -2439,11 +2401,9 @@ nṛtyantībhir aśeṣa-mādanakalā vaidagdhya-digdhātmabhiḥ |
 anyonya-priyatā sudhā-parimala-stomonmadābhiḥ sadā  
 rādhā-mādhava-mādhurībhir amitaś3 cittaṃ samākrāmyatām ||10||
 
-iti phala-niṣpattiḥ
+iti phala-niṣpattiḥ ||4||
 
-||4||
-
-1. (a) śarmāṇi; 2. oruco jvalābhir; 3. (b) abhitaś
+1\. (a) śarmāṇi; 2. oruco jvalābhir; 3. (b) abhitaś
 
 [5]
 
@@ -2453,8 +2413,9 @@ na vayaṃ sādhvi sāmreti3 śreṇibhir dvārikā-śriyām ||1 ||
 anayārārādhito nūnam4 itthaṃ pūrvābhir eva ca |  
 purāṇe kvāpi vaiśiṣṭya-sāmānyaṃ neyam ūhyate ||2||
 
-rukmiṇī dvāravatyāṃ tu rādhā vṛndāvane vane |5 iti.
+rukmiṇī dvāravatyāṃ tu rādhā vṛndāvane vane |5 iti.  
 tasyāḥ kāntaḥ sadā kāntaḥ sa syād ekānta-bhāg vaśaḥ ||3||
+
 yāv amū mama cittāntarbhūruha-sneham ūhatu6 |  
 sad-bhakteṣv atulaṃ pitṛvya-7yugalaṃ kṛtvā madīyāṃ gatim ||4||
 
@@ -2477,6 +2438,6 @@ iti śrīsaṅkalapakalpadrumanāmakāvyaṃ samāptam ||
 
 śrī haraye namaḥ ||
 
-1. BhP x.21.17; 2. (a) oramālibhiḥ; 3. BhP x.84.41; 4. BhP x.30.28; 5. SkandaP v.3.197.75 etc.; 6. (a) ūhatuḥ; 7. (b) pitṛo.
+1\. BhP x.21.17; 2. (a) oramālibhiḥ; 3. BhP x.84.41; 4. BhP x.30.28; 5. SkandaP v.3.197.75 etc.; 6. (a) ūhatuḥ; 7. (b) pitṛo.
 
 Saṅkalpa-kalpa-druma

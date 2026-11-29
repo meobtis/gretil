@@ -3,6 +3,7 @@ title: Aparimitāyuḥsūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_aparimitAyuHsUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aparimitAyuHsUtra.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -28,8 +28,11 @@ tatra khalu bhagavān mañjuśrīyāṃ kumārabhūtām āmantrayate sma / asti 
 śṛṇu mañjuśrīḥ kumārabhūtā, ime jambudvipakā manuṣyā alpāyuṣkā varṣaśatāyuṣas, teṣāṃ bahunyākālamaranāni nirdiṣṭāni / ye khalu mañjuśrīḥ sattvastasyāparimitāyuṣaḥ tathāgatasya guṇavarṇaparikīrtana nāma dharmaparyāyaṃ likhiṣyanti likhāpayiṣyanti nāmadheyamātram api śroṣyanti yāvat pustakagatām api kṛtvā gṛhe dhārayiṣyanti vācayiṣyanti puṣpadhūpagandhamālyavilepanacūrṇacīvarachatradhvajaghaṇṭāpatākābhiśca samantāt pūjābhiḥ pūjāyiṣyanti te parikṣiṇāyuṣaḥ punaraiva varṣaśatāyuṣo bhaviṣyanti / ye khalu punarmañjuśrīḥ sattvastasyāparimitāyurjñānasuviniścita tejorājasya tathāgatasya nāmoṣṭottaraśataṃ śroṣyanti dhārayiṣyanti vācayiṣyanti, teṣām āyurvadhayiṣyanti, ye parikṣiṇāyuṣaḥ sattvā nāmadheyaṃ śroṣyanti dhārayiṣyanti vācayiṣyanti teṣām apyāyurvivardhayiṣyati // 3 //
 
 tasmāttarhi mañjuśrīdirghāyuṣkatvaṃ prārthayitukāmaḥ kulaputrā vā kuladuhitaro vā tasyāparimitāyuṣastathāgatasya nāmāṣṭottaraśataṃ śroṣyanti likhiṣyanti teṣām ime guṇānusaṃsā bhaviṣyanti // 4 //
+
 om namo bhagavate aparimitāyurjñānasuviniścitatejorājāya tathāgatāyārhate samyaksambuddhāya, tadyathā, om puṇyamahāpuṇya aparimitāpuṇya aparimitāyupuṇya jñānasambhāropacite, om sarvasaṃskāra pariśuddhadharmate gagaṇasamudgate svabhāvapariśuddhe mahānayāparivāre svāhā // 5 //
+
 imāṃ mañjuśrīstathāgatasya nāmoṣṭottaraśataṃ ye kecil likhiṣyanti likhāpayiṣyanti pustakagatām api kṛtvā gṛhe dhārayiṣyanti vācayiṣyanti, te parikṣīṇāyuṣaḥ punaraiva varṣaśatāyuṣo bhaviṣyanti, itaścutvā aparimitāyuṣastathāgatasya buddhakṣetre upapadyante, aparimitāyuṣaśca bhaviṣyanti aparimitāguṇasañcaye lokadhātau // 6 //
+
 om namo bhagavate / tena khalu punaḥ samayena navanavatīnāṃ buddhakoṭīnām ekamatenaikasvareṇa idam aparimitāyuḥ sūtraṃ bhāṣitam // 7 //
 
 om namo bhagavate / tena khalu punaḥ samayena caturaśītīnāṃ Buddhakoṭīnām ekamatenaikasvareṇa idam aparimitāyuḥ sūtraṃ bhāṣitam // 8 //

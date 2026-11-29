@@ -3,18 +3,17 @@ title: Āryānityatāsūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_AryAnityatAsUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryAnityatAsUtra.xml
-source_edition: 'M.B. Shakya. Buddhist Himalaya Vol.1, No.1. Nepal: Nagarjuna Institute
-  of Exact Methods, 1988, pp. 58-60.'
+source_edition: 'M.B. Shakya. Buddhist Himalaya Vol.1, No.1. Nepal: Nagarjuna Institute of Exact Methods, 1988, pp. 58-60.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---

@@ -3,6 +3,7 @@ title: Śikṣāsamuccayakārikā
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_zikSAsamuccayakArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zikSAsamuccayakArikA.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -22,82 +22,82 @@ keywords:
 Śikṣāsamuccayakārikā (Śsk)
 
 yadā mama pareṣāṃ ca bhayaṃ duḥkhaṃ ca na priyam /  
-tadātmanaḥ ko viśeṣo yattaṃ rakṣāmi netaram // Śsk_1 //
+tadātmanaḥ ko viśeṣo yattaṃ rakṣāmi netaram // 1 //
 
 duḥkhāntaṃ kartukāmena sukhāntaṃ gantumicchatā /  
-śraddhāmūlaṃ dṛḍhīkṛtya bodhau kāryā matirdṛḍhā // Śsk_2 //
+śraddhāmūlaṃ dṛḍhīkṛtya bodhau kāryā matirdṛḍhā // 2 //
 
 (śikṣādaro) mahāyānādbodhisattvasya saṃvaraḥ /  
-marmasthānānyato vidyādyenānāpattiko bhavet // Śsk_3 //
+marmasthānānyato vidyādyenānāpattiko bhavet // 3 //
 
 ātmabhāvasya bhogānāṃ tryadhvavṛtteḥ śubhasya ca /  
-utsargaḥ sarvasattvebhyastadrakṣā śuddhivardhanam // Śsk_4 //
+utsargaḥ sarvasattvebhyastadrakṣā śuddhivardhanam // 4 //
 
 paribhogāya sattvānāmātmabhāvādi dīyate /  
-arakṣite kuto bhogaḥ ki dattaṃ yanna bhujyate // Śsk_5 //
+arakṣite kuto bhogaḥ ki dattaṃ yanna bhujyate // 5 //
 
 tasmātsattvopabhogārthamātmabhāvādi pālayet /  
-kalyāṇamitrānutsargāt sūtrāṇāṃ ca sadekṣaṇāt // Śsk_6 //
+kalyāṇamitrānutsargāt sūtrāṇāṃ ca sadekṣaṇāt // 6 //
 
 tatrātmabhāve kā rakṣā yadanarthavivarjanam /  
-kenaitallabhyate sarvaṃ niṣphalaspandavarjanāt // Śsk_7 //
+kenaitallabhyate sarvaṃ niṣphalaspandavarjanāt // 7 //
 
 etatsidhyetsadā smṛtyā smṛtistīvrādarādbhavet /  
-ādaraḥ śamamāhātmyaṃ jñātvātāpena jāyate // Śsk_8 //
+ādaraḥ śamamāhātmyaṃ jñātvātāpena jāyate // 8 //
 
 samāhito yathābhūtaṃ prajānātītyavadanmuniḥ /  
-śamācca na caleccitaṃ bāhyaceṣṭā nivartanāt // Śsk_9 //
+śamācca na caleccitaṃ bāhyaceṣṭā nivartanāt // 9 //
 
 sarvatrāpacalo mandamatisnigdhābhibhāṣaṇāt /  
-āvavarjayejjanaṃ bhavyamādeyaścāpi jāyate // Śsk_10 //
+āvavarjayejjanaṃ bhavyamādeyaścāpi jāyate // 10 //
 
 anādeyaṃ tu taṃ lokaḥ paribhūya jināṅkuram /  
-bhasmacchanno yathā vahniḥ pacyeta narakādiṣu // Śsk_11 //
+bhasmacchanno yathā vahniḥ pacyeta narakādiṣu // 11 //
 
 ratnameghe jinenoktastena saṅkṣepasaṃvaraḥ /  
-yenāprasādaḥ sattvānāṃ tadyatnena vivarjayet // Śsk_12 //
+yenāprasādaḥ sattvānāṃ tadyatnena vivarjayet // 12 //
 
 eṣā rakṣātmabhāvasya bhaiṣajyavasānādibhiḥ /  
-ātmatṛṣṇopabhogāttu kliṣṭāpattiḥ prajāyate // Śsk_13 //
+ātmatṛṣṇopabhogāttu kliṣṭāpattiḥ prajāyate // 13 //
 
 sukṛṭārambhiṇā bhāvyaṃ mātrajñena ca sarvataḥ /  
-iti śikṣāpadādasya bhogarakṣā na duṣkarā // Śsk_14 //
+iti śikṣāpadādasya bhogarakṣā na duṣkarā // 14 //
 
 svārthavipāka vaitṛṣṇyācchubhaṃ saṃrakṣitaṃ bhavet /  
-paścātāpaṃ na kurvīta na ca kṛtvā prakāśayet // Śsk_15 //
+paścātāpaṃ na kurvīta na ca kṛtvā prakāśayet // 15 //
 
 lābhasatkārabhītaḥ syādunnatiṃ varjayetsadā /  
-bodhisattvaḥ prasannaḥ syāddharme vimatimutsṛjet // Śsk_16 //
+bodhisattvaḥ prasannaḥ syāddharme vimatimutsṛjet // 16 //
 
 śodhitasyātmabhāvasyabhogaḥ pathyo bhaviṣyati /  
-samyaksiddhasya bhaktasya niṣkaṇasyeva dehinām // Śsk_17 //
+samyaksiddhasya bhaktasya niṣkaṇasyeva dehinām // 17 //
 
 tṛṇacchanna yathā śasyaṃ rogaiḥ sīdati naidhate /  
-buddhāṅkurastathā vṛddhiṃ kleśacchanno na gacchati // Śsk_18 //
+buddhāṅkurastathā vṛddhiṃ kleśacchanno na gacchati // 18 //
 
 ātmabhāvasya kā śuddhiḥ pāpakleśaviśodhanam /  
-sambuddhottayarthasāreṇa yatnabhāve tvapāyagaḥ // Śsk_19 //
+sambuddhottayarthasāreṇa yatnabhāve tvapāyagaḥ // 19 //
 
 kṣameta śrutameṣeta saṃśrayeta vanaṃ tataḥ /  
-sāmādhānāya yujyeta bhāvayedaśubhādikam // Śsk_20 //
+sāmādhānāya yujyeta bhāvayedaśubhādikam // 20 //
 
 bhogaśuddhiṃ ca jānīyātsamyagājīvaśodhanāt /  
-śūnyatākaruṇāgarbheceṣṭitātpuṇyaśodhanam // Śsk_21 //
+śūnyatākaruṇāgarbheceṣṭitātpuṇyaśodhanam // 21 //
 
 grahītāraḥ subahavaḥ svalpaṃ ceda manena kim /  
-na cātitṛptijanakaṃ vardhanīyamidaṃ tataḥ // Śsk_22 //
+na cātitṛptijanakaṃ vardhanīyamidaṃ tataḥ // 22 //
 
 ātmabhāvasya kā vṛddhirbalānālasyavardhanam /  
-śūnyatākaruṇāgarbhāddānādbhogasya vardhanam // Śsk_23 //
+śūnyatākaruṇāgarbhāddānādbhogasya vardhanam // 23 //
 
 kṛtvādāveva yatnena vyavasāyāśayau dṛḍhau /  
-karuṇāṃ ca puraskṛtya yateta śubhavṛddhaye // Śsk_24 //
+karuṇāṃ ca puraskṛtya yateta śubhavṛddhaye // 24 //
 
 bhadracaryāvidhiḥ kāryo vandanādiḥ sahādarāt /  
-śraddhādīnāṃ sadābhyāso maitrī buddhādyanusmṛtiḥ // Śsk_25 //
+śraddhādīnāṃ sadābhyāso maitrī buddhādyanusmṛtiḥ // 25 //
 
 sarvāvasthāsu sattvārtho dharmadānaṃ nirāmiṣam /  
-bodhicittaṃ ca puṇyasya vṛddhihetuḥ samāsataḥ // Śsk_26 //
+bodhicittaṃ ca puṇyasya vṛddhihetuḥ samāsataḥ // 26 //
 
 siddhiḥ samyakprahāṇānāmapramādāviyojanāt /  
-smṛtyātha samprajanyena yoniśaścintanena ca // Śsk_27 //
+smṛtyātha samprajanyena yoniśaścintanena ca // 27 //

@@ -3,1633 +3,1095 @@ title: Dramatic Fragments (buddhist)
 category: Poetry / Drama
 section: Poetry / Drama
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_dramatic-fragments-buddhist
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dramatic-fragments-buddhist.xml
-source_edition: 'H. Lüders: Bruchstücke buddhistischer Dramen, Berlin 1911 (Kleinere
-  Sanskrit-Texte 1) [reprint in Monographien zur indischen Archäologie, Kunst und
-  Philologie, Bd. 1, hg. H. Härtel, Wiesbaden 1979, pp. 1-112]. = Lüders 1911'
+source_edition: 'H. Lüders: Bruchstücke buddhistischer Dramen, Berlin 1911 (Kleinere Sanskrit-Texte 1) [reprint in Monographien zur indischen Archäologie, Kunst und Philologie, Bd. 1, hg. H. Härtel, Wiesbaden 1979, pp. 1-112]. = Lüders 1911'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Drama
 ---
 
 # Dramatic Fragments (buddhist)
 
-SHT 16 fragment 1 (IDP SHT 16/1)
+SHT 16 fragment 1 (IDP SHT 16/1) The original is deposited in Berlin, Museum für Asiatische Kunst (MIK III 26); facsimile in Lüders 1911 to the same folio belongs SHT 16/2; cf. Lüders 1911, p. 17 /// + + + + y. bhavanivarttakeṣu kleśeṣu na kiñcid asti pprahātavyaṃ yasya nityam anitya[ṃ] v[ā] na k[i]ñc[i]d ast[i] boddhavya[ṃ] ─ t(a)m(o) y(e)n(a) kṣ(i)pt(aṃ) .. .. .. .. [m]\(a)[y]ūkh(ai)r. + .. [r]\(a)j(o) [y]\(a)sy(a) [dh]v(a)[s]t(aṃ) /// + + yenāv⟨ā⟩ptam paramam amṛtan durllabham ṛtaṃ manobuddhis tasmiṃnn aham abhirame śāntiparame ─ dhṛti ─ asti asti tat matprabhāvaparigṛhītam puruṣasa[ṃ]jñakan tejaḥ prādurbhūta[ṃ] ─ ///
 
-The original is deposited in Berlin, Museum für Asiatische Kunst (MIK III 26); facsimile in Lüders 1911
+(para)s[p]arāyattam i[da]n dvandam iti \_ yatra ⟨⟨hi⟩⟩ buddhir avatiṣṭhate tatra dhṛtiḥ sthāghaṃ @read: sthānaṃ@@ labhate \_ yatra ca dhṛtir ādhīyate tatra buddhir vistīryyate ─ kīrt[t]iḥ ─ evaṃ gate yuvābhyām āya (ttābhyām) /// (i)[d]ānī(ṅ) k. .. .. .. .. ─ buddhiḥ ─ tathā tat\* api ca ─ nityaṃ sa supta [i]va yasya na buddhir asti \_ nityaṃ sa matta iva yo dhṛtiviprahīṇa(ḥ) + + + + + + sa ca ya[s]y(a) n(a) k(ī) (rttir asti) /// tiṣ[ṭh]ati ya[s]ya kīrt(t)⟨i⟩ḥ ─ kīrtti ─ kva punar idānīṃ sa puruṣavigraho dharmaḥ saṃprati viharati ─ buddhiḥ ─ svādhīnāyām ṛddhau kva punar na viha(rati) + + (pakṣī)va vyomni yāti vra (jati) ///
 
-to the same folio belongs SHT 16/2; cf. Lüders 1911, p. 17
+\+ + (niḥ)sa[ṅ]g(a)[s] t(o)[y]\(ava)d gām praviśati bahudhā mūrttiṃ vibha[jati] khe varṣaty ambudhārāṃ jvalati ca yugapat sandhy⟨ā⟩mbuda iva svacchandāt parvva .. .. + + [v]rajati ca vi[dhiv]\(a)d dh(ar)mm(a)ñ c(a) [ca] (rati) /// + + [ṅ] gocaraḥ ─ dhṛtiḥ ─ tena hi sarvvā yeva tāvad enaṃ vāsavṛkṣīkurmaḥ eṣa hi sa maharṣir magadhapurasyopavane samprati ─ sorṇṇabhr[u]s tanumṛdujālapāṇipā[da]\(ḥ) /// + + + + vaśyātmā viharati nispṛhaḥ kṛtār[th]o j[ñ]ānasya ppraśamarasasya caiva pūrṇṇa[ḥ] ─ tataḥ praviśati prabhāmaṇḍalena dīptena .. r. b[bh].ḥ [parama] .. .o .. .. veṣo bhaga(vā)ṃ ⟨⟨śa[rmā]⟩⟩ +
 
-r1 /// + + + + y. bhavanivarttakeṣu kleśeṣu na kiñcid asti pprahātavyaṃ yasya nityam anitya[ṃ] v[ā] na k[i]ñc[i]d ast[i] boddhavya[ṃ] ─ t(a)m(o) y(e)n(a) kṣ(i)pt(aṃ) .. .. .. .. [m](a)[y]ūkh(ai)r. + .. [r](a)j(o) [y](a)sy(a) [dh]v(a)[s]t(aṃ)
-
-2 /// + + yenāv⟨ā⟩ptam paramam amṛtan durllabham ṛtaṃ manobuddhis tasmiṃnn aham abhirame śāntiparame ─ dhṛti ─ asti asti tat matprabhāvaparigṛhītam puruṣasa[ṃ]jñakan tejaḥ prādurbhūta[ṃ] ─
-
-3 /// (para)s[p]arāyattam i[da]n dvandam iti _ yatra ⟨⟨hi⟩⟩ buddhir avatiṣṭhate tatra dhṛtiḥ sthāghaṃ @read: sthānaṃ@@ labhate _ yatra ca dhṛtir ādhīyate tatra buddhir vistīryyate ─ kīrt[t]iḥ ─ evaṃ gate yuvābhyām āya
-
-4 (ttābhyām) /// (i)[d]ānī(ṅ) k. .. .. .. .. ─ buddhiḥ ─ tathā tat* api ca ─ nityaṃ sa supta [i]va yasya na buddhir asti _ nityaṃ sa matta iva yo dhṛtiviprahīṇa(ḥ) + + + + + + sa ca ya[s]y(a) n(a) k(ī)
-
-v1 (rttir asti) /// tiṣ[ṭh]ati ya[s]ya kīrt(t)⟨i⟩ḥ ─ kīrtti ─ kva punar idānīṃ sa puruṣavigraho dharmaḥ saṃprati viharati ─ buddhiḥ ─ svādhīnāyām ṛddhau kva punar na viha(rati) + + (pakṣī)va vyomni yāti vra
-
-2 (jati) /// + + (niḥ)sa[ṅ]g(a)[s] t(o)[y](ava)d gām praviśati bahudhā mūrttiṃ vibha[jati] khe varṣaty ambudhārāṃ jvalati ca yugapat sandhy⟨ā⟩mbuda iva svacchandāt parvva .. .. + + [v]rajati ca vi[dhiv](a)d dh(ar)mm(a)ñ c(a) [ca]
-
-3 (rati) /// + + [ṅ] gocaraḥ ─ dhṛtiḥ ─ tena hi sarvvā yeva tāvad enaṃ vāsavṛkṣīkurmaḥ eṣa hi sa maharṣir magadhapurasyopavane samprati ─ sorṇṇabhr[u]s tanumṛdujālapāṇipā[da](ḥ)
-
-4 /// + + + + vaśyātmā viharati nispṛhaḥ kṛtār[th]o j[ñ]ānasya ppraśamarasasya caiva pūrṇṇa[ḥ] ─ tataḥ praviśati prabhāmaṇḍalena dīptena .. r. b[bh].ḥ [parama] .. .o .. .. veṣo bhaga(vā)ṃ ⟨⟨śa[rmā]⟩⟩ +
-
-SHT 16 fragment 2 (IDP SHT 16/2)
-
-to the same folio belongs SHT 16/1; cf. Lüders 1911 p. 17
-
-Lüders did not read Aa and B2; therefore his A1 is here Ab
-
-Aa /// + + + + + .. .. ///
+SHT 16 fragment 2 (IDP SHT 16/2) to the same folio belongs SHT 16/1; cf. Lüders 1911 p. 17 Lüders did not read Aa and B2; therefore his A1 is here Ab Aa /// + + + + + .. .. ///
 
 b /// .. [k]āraṇam ī[ra] + ///
 
-B1 /// .. + [a]gaṇi[y]. + ///
+/// .. + [a]gaṇi[y]. + ///
 
-2 /// + + + .. .[i] .[o] ///
+/// + + + .. .[i] .[o] ///
 
-SHT 16 fragment 3 (IDP SHT 16/3)
+SHT 16 fragment 3 (IDP SHT 16/3) [siddham\*] .. pāripārśvikaḥ ─ pa .. ///
 
-r1 [siddham*] .. pāripārśvikaḥ ─ pa .. ///
+oṃ mattam amalinam. .. ///
 
-2 oṃ mattam amalinam. .. ///
+\+ .. .. .i .e [p]. [k]. [ra]ṇe + ///
 
-3 + .. .. .i .e [p]. [k]. [ra]ṇe + ///
+t. m. .. .. + + [t]\(a)[t]\(a)[ḥ p]r(a)[v]\(i)ś(ati) ///
 
-v1 t. m. .. .. + + [t](a)[t](a)[ḥ p]r(a)[v](i)ś(ati) ///
+kayyaṃ patikayya[ṃ] vā ─ + ///
 
-2 kayyaṃ patikayya[ṃ] vā ─ + ///
+hakagopiṭṭhe ─ vidū ─ + + ///
 
-3 hakagopiṭṭhe ─ vidū ─ + + ///
+SHT 16 fragment 4 (IDP SHT 16/4); folio 130 /// (on recto) sth. dharma [s]\(a)[r]vv(ā)sv avasthā(su) + + + + + .y. kā(r)yyakāra[ṇā]ya [j]. + + /// + + + + + + + + + + + + + + + + + + + /// (mā) tṛpitṛputrava[y]\(asya) + + + + + .v. .y. .. [n]t[i] maraṇāddhvani .. .t. + + /// + + + + + + + + + + + + + + + + + + + ///
 
-SHT 16 fragment 4 (IDP SHT 16/4); folio 130 /// (on recto)
+jitaḥ ─ maga ─ .. .. pekkhāmi dassanaṃ pi me imassa dullabha(ṃ) /// + .. [y]. [añ]ñ. ⟨⟨ki[la]⟩⟩ + + + + + .. .. + + + + .. /// + + + + + + + + + + + + + + + + + + + ///
 
-r1 sth. dharma [s](a)[r]vv(ā)sv avasthā(su) + + + + + .y. kā(r)yyakāra[ṇā]ya [j]. + + /// + + + + + + + + + + + + + + + + + + + /// (mā)
+nāyakaḥ smayati ─ maga ─ naṅ kahin te geham\* ─ nāya ─ bhava[t]i .. /// (gṛ)[h]\(a)n ta[t]\* \_ loke parigrahavatāṅ g(ṛ)hiṇāṅ g(ṛ)hā[ṇ]i [m]. /// + + + + + + + + + + + + + + + + + + + ///
 
-2 tṛpitṛputrava[y](asya) + + + + + .v. .y. .. [n]t[i] maraṇāddhvani .. .t. + + /// + + + + + + + + + + + + + + + + + + + ///
+manaso gṛhabhūtam eva ─ duṣṭa ─ haṅgho komudagandha \_ dekkha tāva .. + /// [l]\(ī)l(a)m makkaṭah[o] ─ vidū ─ [j]\(i)[ṇ]ṇuy(ā)n. bh. + .. ///
 
-3 jitaḥ ─ maga ─ .. .. pekkhāmi dassanaṃ pi me imassa dullabha(ṃ) /// + .. [y]. [añ]ñ. ⟨⟨ki[la]⟩⟩ + + + + + .. .. + + + + .. /// + + + + + + + + + + + + + + + + + + + ///
+.. [ṭ]ṭh. [a]cchariyaṃ ─ du[ṣṭa] (─) .. m peśśeti \_ ajja te dāśīputta himena pa[l]. /// ti ─ tato vaṭi[y]. .. + + + + + + + + + /// + + + + + + + + + + + + + + + + + ///
 
-4 nāyakaḥ smayati ─ maga ─ naṅ kahin te geham* ─ nāya ─ bhava[t]i .. /// (gṛ)[h](a)n ta[t]* _ loke parigrahavatāṅ g(ṛ)hiṇāṅ g(ṛ)hā[ṇ]i [m]. /// + + + + + + + + + + + + + + + + + + + ///
+dunite makkaṭan tā .. + + + + .[i] .. + .. .. rapaṭalan tā .i .. (─) .. /// + + + + + + + + + + + + + + + + + ///
 
-v1 manaso gṛhabhūtam eva ─ duṣṭa ─ haṅgho komudagandha _ dekkha tāva .. + /// [l](ī)l(a)m makkaṭah[o] ─ vidū ─ [j](i)[ṇ]ṇuy(ā)n. bh. + .. ///
+dhāvanti ─ maudga ─ + + + + + (u)t(t)iṣ[ṭh]ot(t)iṣ[ṭh]a ─ ete hu + + + /// + + + + + + + + + + + + + + + + + ///
 
-2 .. [ṭ]ṭh. [a]cchariyaṃ ─ du[ṣṭa] (─) .. m peśśeti _ ajja te dāśīputta himena pa[l]. /// ti ─ tato vaṭi[y]. .. + + + + + + + + + /// + + + + + + + + + + + + + + + + + ///
+SHT 16 fragment 5 (IDP SHT 16/5); fol. [1]31 (on recto) original found under SHT 810 fragment 329 [cf. SHT X (Erg.)] Lüders r1-2-3; v1-2-3 vidū ─ na ///
 
-3 dunite makkaṭan tā .. + + + + .[i] .. + .. .. rapaṭalan tā .i .. (─) .. /// + + + + + + + + + + + + + + + + + ///
+janmā vāda ///
 
-4 dhāvanti ─ maudga ─ + + + + + (u)t(t)iṣ[ṭh]ot(t)iṣ[ṭh]a ─ ete hu + + + /// + + + + + + + + + + + + + + + + + ///
+.ittim pa[ri] ///
 
-SHT 16 fragment 5 (IDP SHT 16/5); fol. [1]31 (on recto)
+\+ + nananna .. ///
 
-original found under SHT 810 fragment 329 [cf. SHT X (Erg.)]
+viditavedi + ///
 
-Lüders r1-2-3; v1-2-3
+[rmaṃ] kim iha .. ///
 
-r2 vidū ─ na ///
+SHT 16 fragment 6 (IDP SHT 16/6); fol. 130 (on recto) re-ed. Lüders SBAW 1911, p. 409 (= Phil.Ind., p. 211) most part of the original found under SHT 810 fragment 253 and 342 [cf. SHT X (Erg.)] [ā] .v. + ///
 
-3 janmā vāda ///
+vito na .. ///@Lüders 1911: vitto (reading vito preferable)@@ vyādhimara .. + .. + .. ///
 
-4 .ittim pa[ri] ///
+nīloppal. ///
 
-v1 + + nananna .. ///
+tavyam\* aho ///
 
-2 viditavedi + ///
+ṅ. t.ḥ [y]. + ///
 
-3 [rmaṃ] kim iha .. ///
+SHT 16 fragment 7 (IDP SHT 16/7); fol. /// .. (on recto) original found under SHT 810 fragment 361, 500 and 53 [cf. SHT X, XI (Erg.)] and v1 re-ed. Lüders SBAW 1911, p. 409 (= Phil.Ind., p. 211) .. ñc. + + + + + + + + + + + .. .. + + + ///
 
-SHT 16 fragment 6 (IDP SHT 16/6); fol. 130 (on recto)
+guhyaṅ gūhati duṣkarā[ṇi k]urute tatsaṅgatai ///
 
-re-ed. Lüders SBAW 1911, p. 409 (= Phil.Ind., p. 211)
+.. [dhā]c ca na bbhraśyati ─ vidū ─ yadi evaṃ la ///
 
-most part of the original found under SHT 810 fragment 253 and 342 [cf. SHT X (Erg.)]
+\+ + + + + + + \_ paricitataye mag[g]a ///
 
-r1 [ā] .v. + ///
+\+ .[dh]. bṛhadrathenātirathena nirmitaṃ svalaṅkṛta ///
 
-2 vito na .. ///@Lüders 1911: vitto (reading vito preferable)@@
+koṭṭe avappapākārapa[r]ikhaṃ \_ nagaraṃ nive[s]. ///
 
-3 vyādhimara ..
+[s]aṃ m. g. .. .. .. .. .. (pa)riṇāmitenādai ///
 
-v1 + .. + .. ///
+\+ + + + + + + + + + .. + + + + ///
 
-2 nīloppal. ///
+SHT 16 fragment 8 (IDP SHT 16/8) missing parts in italics /// *.īya[m]ā[na]ṃ [a] .i[m]. [t]. [k].ṃ [d]. [k].āma ─ ga[ṇ]i* ─ naṅ kiṅ karotha ─ dhānaṃ ─ bahir yāsyāma iti .. .. .. .. .. + + + + + + + ///
 
-3 tavyam* aho ///
+/// + + .. .. [v]. t[i] \_ na tāva vyākaraṇasya kālaḥ ─ gaṇi ─ kiṅ khu dāni suradavimaddakkha[m]\(a) .. + .. ///
 
-4 ṅ. t.ḥ [y]. + ///
+/// .ī \_ tasminn aparādhe kan daṇḍam anutiṣṭhāmi ─ gaṇi ─ kāmaṅ khu adaṇḍāraho piyo tava tu ma*ha* ///
 
-SHT 16 fragment 7 (IDP SHT 16/7); fol. /// .. (on recto)
+/// (a)[rhe]ssi daṇḍaṃ \_ nāya ─ kaḥ sandeha [─] gaṇi ─ vayassa tuvaṃ sakkhī ─ dhānaṃ ─ bāḍhaṃ ma + + ///
 
-original found under SHT 810 fragment 361, 500 and 53 [cf. SHT X, XI (Erg.)]
+/// + + + avikkhittena hidayena \_ ādaṃso dhārayitavyo ─ nāya ─ prathamaḥ kalpaḥ ─ ga[ṇ]\(i ─) ///
 
-r3 and v1 re-ed. Lüders SBAW 1911, p. 409 (= Phil.Ind., p. 211)
+/// [d]\(ā)ḷ[i]mavicūritena \_ sasovaccalarucakena \_ lavaḷīphalāvada\~saṃ \_ āsavam balakāreṇa pā[ya] ///
 
-r1 .. ñc. + + + + + + + + + + + .. .. + + + ///
+/// + + + + + + stu ─ dhānaṃ ─ magadhavati \_ atitīkṣṇaḥ khalv ayaṃ daṇḍaḥ ─ śṛṇvam puṣ[p]ā + + + ///
 
-2 guhyaṅ gūhati duṣkarā[ṇi k]urute tatsaṅgatai ///
+/// *.. v. mm. hañña[n]tu putt(ā) [ca] n(a)tt(i)kā ca ─* 
 
-3 .. [dhā]c ca na bbhraśyati ─ vidū ─ yadi evaṃ la ///
+SHT 16 fragment 9 (IDP SHT 16/9) additional fragment not edited by Lüders, here bold /// praviśati nāyako **viduṣ.** ///
 
-4 + + + + + + + _ paricitataye mag[g]a ///
+/// hnikakkriyaḥ kṛto \_ + + ///
 
-v1 + .[dh]. bṛhadrathenātirathena nirmitaṃ svalaṅkṛta ///
+/// .o \_ kin [d]āni bhavāṃ \_ .. + + ///
 
-2 koṭṭe avappapākārapa[r]ikhaṃ _ nagaraṃ nive[s]. ///
+/// [h]. nti na pprat[i]grah. + ///
 
-3 [s]aṃ m. g. .. .. .. .. .. (pa)riṇāmitenādai ///
+/// \_ yat khalu somadatta + ///
 
-4 + + + + + + + + + + .. + + + + ///
+/// vissrabdhaṃ ye vi[ṣ]**a hy a** ///
 
-SHT 16 fragment 8 (IDP SHT 16/8)
+SHT 16 fragment 10 (IDP SHT 16/10) /// .. mahatī yaś cāsya prārthito '[r]tthaḥ sa ca hṛdayagataḥ sandṛśya[t]. .. ///
 
-missing parts in italics
+/// puññān(āṃ) \_ añjalim pi karayamānā \_ na jīvanti ─ dhānaṃ ─ śāradvatī + ///
 
-r1 /// *.īya[m]ā[na]ṃ [a] .i[m]. [t]. [k].ṃ [d]. [k].āma ─ ga[ṇ]i* ─ naṅ kiṅ karotha ─ dhānaṃ ─ bahir yāsyāma iti .. .. .. .. .. + + + + + + + ///
+/// .. svantam iva ─ dhānaṃ ─ na me priyaṃ \_ yac cakkravākamithunasya + + ///
 
-2 /// + + .. .. [v]. t[i] _ na tāva vyākaraṇasya kālaḥ ─ gaṇi ─ kiṅ khu dāni suradavimaddakkha[m](a) .. + .. ///
+/// bhoti ─ nāya ─ śi dāsīputtra ─ dhānaṃ ─ nanu ko hetuḥ kala[ha] + ///
 
-3 /// .ī _ tasminn aparādhe kan daṇḍam anutiṣṭhāmi ─ gaṇi ─ kāmaṅ khu adaṇḍāraho piyo tava tu ma*ha* ///
+/// .. pt. p(ar)ṇṇ(ā)nt(a)r(a)n[i]ḥsṛtena g(au)[r]\(e)ṇa cittras tanunātapena \_ nighṛṣṭa .. ///
 
-4 /// (a)[rhe]ssi daṇḍaṃ _ nāya ─ kaḥ sandeha [─] gaṇi ─ vayassa tuvaṃ sakkhī ─ dhānaṃ ─ bāḍhaṃ ma + + ///
+/// [rama]ṇīyaṃṅ kāraṇaṃ \_ na khu vākaṭeyī kalahassa viya \_ nissirīkā u[p]. ///
 
-v1 /// + + + avikkhittena hidayena _ ādaṃso dhārayitavyo ─ nāya ─ prathamaḥ kalpaḥ ─ ga[ṇ](i ─) ///
+/// y. \_ pārāvatamithunasya bbrūhi katha\~ viggraho jātaḥ ─ nāya ─ śṛṇu + ///
 
-2 /// [d](ā)ḷ[i]mavicūritena _ sasovaccalarucakena _ lavaḷīphalāvada~saṃ _ āsavam balakāreṇa pā[ya] ///
+/// tivāhya ⟨⟨pr[ī]t[i]⟩⟩sa\~hṛtavacanām enān [n]idrāvaśagatāṃ mannyamānas tūṣṇī[m]. .. ///
 
-3 /// + + + + + + stu ─ dhānaṃ ─ magadhavati _ atitīkṣṇaḥ khalv ayaṃ daṇḍaḥ ─ śṛṇvam puṣ[p]ā + + + ///
+SHT 16 fragment 11 (IDP SHT 16/11) /// + + + + .. ṭh. + + dh. + + + ṇ. .. .. ///
 
-4 /// *.. v. mm. hañña[n]tu putt(ā) [ca] n(a)tt(i)kā ca ─ *
+/// \_ ta⟨ṃ⟩ yeva ahaṃ pekkhituṃ icchāmi ─ nikkha(nto) ///
 
-SHT 16 fragment 9 (IDP SHT 16/9)
+/// + + ayañ cakk[r]avākamith[u]nasahāyo .i ///
 
-additional fragment not edited by Lüders, here bold
+/// + + + maraṇodvegena khalv aya[ṃ] pravraj(i)t(o) \_ .. ///
 
-A1 /// praviśati nāyako **viduṣ.** ///
+/// bhāmini \_ śreyo 'rtthaviprayogo 'yan na ro .e + ///
 
-2 /// hnikakkriyaḥ kṛto _ + + ///
+/// .. ⟨⟨[ti]⟩⟩ + + .. + .. + + + .i .. + .. .. + ///
 
-3 /// .o _ kin [d]āni bhavāṃ _ .. + + ///
+SHT 16 fragment 12 (IDP SHT 16/12) and B1 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 211) /// .. yañ ca aṭṭhamattā [k]i + .. .. .. .. + + + + + + ///
 
-B1 /// [h]. nti na pprat[i]grah. + ///
+/// rm(m)aḥ \_ paripaṭhitaḥ \_ mokṣike tu yattraiva ma[nas]. ///
 
-2 /// _ yat khalu somadatta + ///
+/// \_ atha bhavati vane 'pi b(bhr)ān(t)apañ(c)en(dr)iyā(ś)[v]o + ///
 
-3 /// vissrabdhaṃ ye vi[ṣ]**a hy a** ///
+/// viya ─ nāya ─ dhik\* \_ abh(i)kṣuk[ī]yam a(n)u(ṣ)ṭh[i]\(tam) ///
 
-SHT 16 fragment 10 (IDP SHT 16/10)
+/// .. yuktam evaṃ hi kurvvato \_ mokṣa syād anyathā .. + + ///
 
-A1 /// .. mahatī yaś cāsya prārthito '[r]tthaḥ sa ca hṛdayagataḥ sandṛśya[t]. .. ///
+/// [d]ikalpāj janayati + + + + + + + + + + + + ///
 
-2 /// puññān(āṃ) _ añjalim pi karayamānā _ na jīvanti ─ dhānaṃ ─ śāradvatī + ///
+SHT 16 fragment 13+103 (compound photo in IDP SHT 16/13) A3, 4 and B1,2 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 211) fragment 103 here bold /// + + + + + + + + .. [k]u[ṭ]umb. + + .[ṛ] + + [yam]. + + + + + .. ma⟨⟨mi⟩⟩ṣṭa .. .. + ///
 
-3 /// .. svantam iva ─ dhānaṃ ─ na me priyaṃ _ yac cakkravākamithunasya + + ///
+/// + + + + + + gṛhavibhūtīr yyasya mitrais ⟨⟨s⟩⟩ahī[y]. [a]mṛtam iva hi pītvā sā[dh]. ///
 
-4 /// bhoti ─ nāya ─ śi dāsīputtra ─ dhānaṃ ─ nanu ko hetuḥ kala[ha] + ///
+/// **[kā] ─ bhaṭṭa iya(ṃ)** mhi ─ dhānaṃ ─ gatāsi \_ somadattassa śvaśurakulaṃ ─ ceṭi ─ bha(ṭṭā) ///
 
-B1 /// .. pt. p(ar)ṇṇ(ā)nt(a)r(a)n[i]ḥsṛtena g(au)[r](e)ṇa cittras tanunātapena _
+/// **[p]a[k]o b(a)h(u)[k]ī(lā)**[l]olo vā tti ─ dhānaṃ ─ susnigdhā samprati pa[k]tīḥ \_ atha snānoda[k]. ///
 
-nighṛṣṭa .. ///
+/// **.y. m a[n]u[ṣ]ṭh(ī)[y]\(a)[t]\(ān tā)[t]\(a)** ─ brāhma ─ bhos tathā ─ niṣkrāntaḥ ─ nāya ─ vayasya gaccha t[v]\(am) ///
 
-2 /// [rama]ṇīyaṃṅ kāraṇaṃ _ na khu vākaṭeyī kalahassa viya _ nissirīkā u[p]. ///
+/// **tatraiva gac[ch]āmi** ─ dhānaṃ ─ ārtthasiddhaye ─ vidū ─ bho dhānañjaya \_ sigghaṃ miṭṭhāmiṭṭhaṃ ///
 
-3 /// y. _ pārāvatamithunasya bbrūhi katha~ viggraho jātaḥ ─ nāya ─ śṛṇu + ///
+/// + + + + + + + [ṇ]ārūḍhake[na] \_ nikkhantā sarvve ─ pratha[m]o ('ṅkaḥ) % ataḥ vṛ[k]. ///
 
-4 /// tivāhya ⟨⟨pr[ī]t[i]⟩⟩sa~hṛtavacanām enān [n]idrāvaśagatāṃ mannyamānas tūṣṇī[m].
+/// + + + + + + + + + [h]e .. .. + + .i .. .. .. + + + + + + + + ⟨⟨[vā]⟩⟩ meṣ. [y]o .. ///
 
-.. ///
+SHT 16 fragment 14+15+32 (IDP SHT 16/14+15, 32) ed. H. Lüders SBAW 1911, p. 404 (= Phil.Ind., p. 205f.) fragm. 14+15 mounted together between glass sheets additional akṣaras not edited by Lüders, here bold + + + + + + + + + + + + **.[r]. .[th].** + + m[ā]nena \_ sarvva⟨⟨tra⟩⟩gate kha[l]u [j]ñ(ā)[n]\(a)[k]\(e)[t]ū .. .. [ṅ] k(ar)[t]t(a)[v]y(aṃ) + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + ///
 
-SHT 16 fragment 11 (IDP SHT 16/11)
+v[i]tavyam\* \_ apar[i]m[i]tārttham av⟨ā⟩ptukāmena \_ satsannikarṣe khalu pp[r]ayatitavyam\* \_ mayā hi **─** + + + [m]. [g]\(a)[t]\(a)[dh]\(ar)[m]m(e) [s]\(ā)[dh]y(a)m(ā)n(e) 'th(a) m(ār)gg(e tad a)mṛtam upalabdham bh[i]kṣum āsā[ddya] ///
 
-A1 /// + + + + .. ṭh. + + dh. + + + ṇ. .. .. ///
+\+ [jādar]e[ṇa] s(th)itamatibhir alab[bh]\(y)aṃ yat (su)raiś (c)āsuraiś ca ─ vi(dū ─ bho upa)jjhāya \_ e[t]**assa** (pava)jitassa vacanaṃ suṇiya apuru(va)mukhavaṇṇena \_ añ[ñ]aṃ viya ///
 
-2 /// _ ta⟨ṃ⟩ yeva ahaṃ pekkhituṃ icchāmi ─ nikkha(nto) ///
+\+ + + + + + + + + + + + + + + + + + + + + + + + + + + brāhmaca(r)[yy]\(a) .. + + + + + + + + + + + + + + + + + + + + + + + + + ///
 
-3 /// + + ayañ cakk[r]avākamith[u]nasahāyo .i ///
+\+ + + + + + + + + + + + + + + + + + + + + + + + + + + .. [gatay]au(vana) .. + + + + + + + + + + + + + + + + + + + + + + + + + ///
 
-B1 /// + + + maraṇodvegena khalv aya[ṃ] pravraj(i)t(o) _ .. ///
+\+ + + + + + + + + + + + + + + + + + + + + + + + + + + .. tam prayā + + + + + + + + + + + + + + + + + + + + + + + + + + + + ///
 
-2 /// bhāmini _ śreyo 'rtthaviprayogo 'yan na ro .e + ///
+\+ + + + + + + + + + + + + + + + + m [i]yan m[e] ta .. + + + + + .. [nā]śanama[ll]**ā va ..** + [a]gnir hi m[e] śaraṇam [ā]padi sindhur uṣṇe [m]\(ar)[g]\(a)ḥ śivo 'ddhvani m(a)h(ā)t(a)[m]\(a)s(ā) [p]pr(aviṣṭe) ///
 
-3 /// .. ⟨⟨[ti]⟩⟩ + + .. + .. + + + .i .. + .. .. + ///
+.. upadeso \_ edisassa bambhaṇajanassa anuggāhako bh(ā)[t]\(i ─ śā)[r]\(i) ─ kiñ ca varṇṇāvare**ṇau**(ṣadha)[m] (u)padiṣṭam āturebhyo \_ na rogappra[ś]\(ama)[n]āya bhavati \_ kiṃ varṇṇaṃ ta + + ///
 
-SHT 16 fragment 12 (IDP SHT 16/12)
+t. na dahanakarmā bhavati \_ āho nikṛṣṭavarṇṇenākhyātam uṣṇaparigat⟨ā⟩yodakan na prahlāda[m] (āvahat)i + + + .[i] + + + + + + + + .[i] .. .. .e .. .e .i .. + + + + ///
 
-A3 and B1 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 211)
+\+ + + + + + + + + + + + .. + + .itamahen(dr)ād abam. .. + .ai + .. + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + ///
 
-A1 /// .. yañ ca aṭṭhamattā [k]i + .. .. .. .. + + + + + + ///
+SHT 16 fragment 15 (IDP SHT 16/15) see SHT 16 fragment 14+15+32
 
-2 /// rm(m)aḥ _ paripaṭhitaḥ _ mokṣike tu yattraiva ma[nas]. ///
+SHT 16 fragment 16 (IDP SHT 16/16) and B3 4 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 212) /// + + + .t. [k]. [t]. + + + .. + .kh. [s]s. ti ─ nirvvarṇṇa[y]\(ati) ///
 
-3 /// _ atha bhavati vane 'pi b(bhr)ān(t)apañ(c)en(dr)iyā(ś)[v]o + ///
+/// .. grāmam prasthitā ─ nāya ─ eṣa panthā gamyatām\* ─ + + ///
 
-B1 /// viya ─ nāya ─ dhik* _ abh(i)kṣuk[ī]yam a(n)u(ṣ)ṭh[i](tam) ///
+/// + + + [tī]rṇṇakena upasṛptā ─ gaṇi ─ somadatta + + + ///
 
-2 /// .. yuktam evaṃ hi kurvvato _ mokṣa syād anyathā .. + + ///
+/// + + .. mas tatra magadhavatyā śrūyatāñ cātra bhū + + + ///
 
-3 /// [d]ikalpāj janayati + + + + + + + + + + + + ///
+/// + + .. .v(e)ṣa śrūyate \_ a .. k. k. takam uktvā ─ .. ///
 
-SHT 16 fragment 13+103 (compound photo in IDP SHT 16/13)
+/// + .. .s. pi pavahaṇaṃ \_ āgacchati \_ nirvvarṇṇi[y]\(a) ///
 
-A3, 4 and B1,2 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 211)
+/// dṛṣṭvā ca prītir āgatā \_ duḥkhe khalv āntare vartte ro[ṣ]. ///
 
-fragment 103 here bold
+/// .i .. .. .. .ā + + .i + (dhā)naṃ ─ ayaṅ kila ///
 
-A1 /// + + + + + + + + .. [k]u[ṭ]umb. + + .[ṛ] + + [yam]. + + + + + .. ma⟨⟨mi⟩⟩ṣṭa .. .. + ///
+SHT 16 fragment 17 (IDP SHT 16/17) /// .. nan dhig aśanan dhik tat su[kh]. + + + + + + ///
 
-2 /// + + + + + + gṛhavibhūtīr yyasya mitrais ⟨⟨s⟩⟩ahī[y]. [a]mṛtam iva hi pītvā sā[dh]. ///
+/// yayā vanaṃ \_ śāntam apāsya [d]uḥkhinaḥ + + + ///
 
-3 /// **[kā] ─ bhaṭṭa iya(ṃ)** mhi ─ dhānaṃ ─ gatāsi _ somadattassa śvaśurakulaṃ ─ ceṭi ─
+/// śā[r]ī(radh)āraṇārttham avaśyakarttavyaś cāhāro na cā ///
 
-bha(ṭṭā) ///
+/// + + (śār)[ī]raṃ hy āhāro ⟨⟨niyata iha dha ///⟩⟩ vikalam upacārai + + ///
 
-4 /// **[p]a[k]o b(a)h(u)[k]ī(lā)**[l]olo vā tti ─ dhānaṃ ─ susnigdhā samprati pa[k]tīḥ _ atha
+/// + + + + + .. .. .i[ś]e .o[m]e \_ .. .i + + + ///
 
-snānoda[k]. ///
+/// + + + + + [g]\(a)cch(a)t(i) ─ n[ā]ya ─ śa .y. + + ///
 
-B1 /// **.y. m a[n]u[ṣ]ṭh(ī)[y](a)[t](ān tā)[t](a)** ─ brāhma ─ bhos tathā ─ niṣkrāntaḥ ─ nāya ─
+/// + + + .uśattrubhūtaṃ⟨⟨m\*⟩⟩ \_ dravyaṃ hi matsari .. + ///
 
-vayasya gaccha t[v](am) ///
+/// .. nāṃ [a]ñcitacaraṇakaṇṭakilānāṃ \_ asan .ivi .. ///
 
-2 /// **tatraiva gac[ch]āmi** ─ dhānaṃ ─ ārtthasiddhaye ─ vidū ─ bho dhānañjaya _ sigghaṃ
+/// cayo na māṃsam pītī \_ ke(va)laṃ ⟨⟨adha⟩⟩ \_ a + + + + ///
 
-miṭṭhāmiṭṭhaṃ ///
+/// va prāṇahiṃsā mahada + + + + + + + + + ///
 
-3 /// + + + + + + + [ṇ]ārūḍhake[na] _ nikkhantā sarvve ─ pratha[m]o ('ṅkaḥ) % ataḥ
+SHT 16 fragment 18 (IDP SHT 16/18) /// [m]. r. y. \_ app(ā)v(a)kk(a)y(a)k(a)ssa + ///
 
-vṛ[k]. ///
+/// [ṣ]v ahiṃsro bhavet sarvve hi k[r]ima[y]o ///
 
-4 /// + + + + + + + + + [h]e .. .. + + .i .. .. .. + + + + + + + + ⟨⟨[vā]⟩⟩ meṣ. [y]o .. ///
+///.. d bhadantaḥ praśāntena veṣeṇa ─ [m]u ///
 
-SHT 16 fragment 14+15+32 (IDP SHT 16/14+15, 32)
+/// .. .. .. .e .. .i .ā .. .. .i[d]ā[m]. + ///
 
-ed. H. Lüders SBAW 1911, p. 404 (= Phil.Ind., p. 205f.)
+SHT 16 fragment 19 (IDP SHT 16/19) /// + somadatto .. .. ///
 
-fragm. 14+15 mounted together between glass sheets
+/// .. yādisā \_ la + ///
 
-additional akṣaras not edited by Lüders, here bold
+/// .. mando 'pi bhava .y. ///
 
-r1 + + + + + + + + + + + + **.[r]. .[th].** + + m[ā]nena _ sarvva⟨⟨tra⟩⟩gate kha[l]u [j]ñ(ā)[n](a)[k](e)[t]ū .. .. [ṅ] k(ar)[t]t(a)[v]y(aṃ) + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + ///
+/// [s]appatu \_ [ay]e ///
 
-2 v[i]tavyam* _ apar[i]m[i]tārttham av⟨ā⟩ptukāmena _ satsannikarṣe khalu pp[r]ayatitavyam* _ mayā hi **─** + + + [m]. [g](a)[t](a)[dh](ar)[m]m(e) [s](ā)[dh]y(a)m(ā)n(e) 'th(a) m(ār)gg(e tad a)mṛtam upalabdham bh[i]kṣum āsā[ddya] ///
+SHT 16 fragment 20 (IDP SHT 16/20) /// + + + + + + + + + + .. m. ṅk. r[o] + + + + ///
 
-3 + [jādar]e[ṇa] s(th)itamatibhir alab[bh](y)aṃ yat (su)raiś (c)āsuraiś ca ─ vi(dū ─ bho upa)jjhāya _ e[t]**assa** (pava)jitassa vacanaṃ suṇiya apuru(va)mukhavaṇṇena _ añ[ñ]aṃ viya ///
+/// + + + + + +.. [dhara]ṇitalāto \_ ji + + + ///
 
-4 + + + + + + + + + + + + + + + + + + + + + + + + + + + brāhmaca(r)[yy](a) .. + + + + + + + + + + + + + + + + + + + + + + + + + ///
+/// + + .s. .t. .. (dā)[s]\(īp)u[t]t(a) \_ etañ jana .g. + .. ///
 
-5 + + + + + + + + + + + + + + + + + + + + + + + + + + + .. [gatay]au(vana) .. + + + + + + + + + + + + + + + + + + + + + + + + + ///
+/// .. nadīkūladurbbale śarīre \_ visrambhaḥ \_ a[pi] ///
 
-v1 + + + + + + + + + + + + + + + + + + + + + + + + + + + .. tam prayā + + + + + + + + + + + + + + + + + + + + + + + + + + + + ///
+/// .. ṣ[ṭ]ānidhava[g]. .. na svastham api vā \_ tathā .. ///
 
-2 + + + + + + + + + + + + + + + + + m [i]yan m[e] ta .. + + + + + .. [nā]śanama[ll]**ā va ..** + [a]gnir hi m[e] śaraṇam [ā]padi sindhur uṣṇe [m](ar)[g](a)ḥ śivo 'ddhvani m(a)h(ā)t(a)[m](a)s(ā) [p]pr(aviṣṭe) ///
+/// + .uttā ⟨⟨rāgā⟩⟩ y. .. + y. \_ yava[ṅ]kurap[ī]takena + ///
 
-3 .. upadeso _ edisassa bambhaṇajanassa anuggāhako bh(ā)[t](i ─ śā)[r](i) ─ kiñ ca varṇṇāvare**ṇau**(ṣadha)[m] (u)padiṣṭam āturebhyo _ na rogappra[ś](ama)[n]āya bhavati _ kiṃ varṇṇaṃ ta + + ///
+///..ṃ \_ ambavallariṅ kaṇṭhe lagiya madanaghuṇṇama .. ///
 
-4 t. na dahanakarmā bhavati _ āho nikṛṣṭavarṇṇenākhyātam uṣṇaparigat⟨ā⟩yodakan na prahlāda[m] (āvahat)i + + + .[i] + + + + + + + + .[i] .. .. .e .. .e .i .. + + + + ///
+/// + .ir b[b]an[dh]\(a)ḥ \_ [a]ho mohāt[m]akasya manaso \_ .. ///
 
-5 + + + + + + + + + + + + .. + + .itamahen(dr)ād abam. .. + .ai + .. + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + ///
+/// + + + + + + + + [p]. harati dveṣa + + + + ///
 
-SHT 16 fragment 15 (IDP SHT 16/15)
+/// + + + + + + .. .i[y]. \_ aj[j]a [j]i + + + + ///
 
-see SHT 16 fragment 14+15+32
+SHT 16 fragment 21 (IDP SHT 16/21) Lüders did not read B1; therefore his B1 is here B2 etc. /// + ṣvā[r]th[e]⟨⟨ṣu⟩⟩ pravarttamānaḥ \_ ///
 
-SHT 16 fragment 16 (IDP SHT 16/16)
+/// [t]i bhayaṃ śramañ ca ─ vidū ─ ///
 
-A1 2 and B3 4 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 212)
+/// ..ṃ \_ ovuṭṭhakesarabhari[t]. ///
 
-A1 /// + + + .t. [k]. [t]. + + + .. + .kh. [s]s. ti ─ nirvvarṇṇa[y](ati) ///
+/// + .. \_ ekaṃ mahisaṃ mi .. ///
 
-2 /// .. grāmam prasthitā ─ nāya ─ eṣa panthā gamyatām* ─ + + ///
+/// + + + + + .. .. + + + ///
 
-3 /// + + + [tī]rṇṇakena upasṛptā ─ gaṇi ─ somadatta + + + ///
+/// + mṛt[e] hi naśyati prajā [s]. ///
 
-4 /// + + .. mas tatra magadhavatyā śrūyatāñ cātra bhū + + + ///
+/// .guṇai devaḥ kutaḥ ─ ⟨⟨iha hi⟩⟩ .. + + ///@Lüders read 3 /// .tuṇai@@ /// .. n dhārayati ─ ⟨⟨[gṛ]ham iva ─ //⟩⟩ dṛṣṭvā ─ na ///
 
-B1 /// + + .. .v(e)ṣa śrūyate _ a .. k. k. takam uktvā ─ .. ///
+/// .. \_ [p]i yat(n)ād [b]\(r)āh[m]a(ṇa) ///
 
-2 /// + .. .s. pi pavahaṇaṃ _ āgacchati _ nirvvarṇṇi[y](a) ///
+SHT 16 fragment 22 (IDP SHT 16/22) /// + \_ v[i]dū ─ kim puna vi[c]cha[ḍ]ḍa[m]. + + ///
 
-3 /// dṛṣṭvā ca prītir āgatā _ duḥkhe khalv āntare vartte ro[ṣ]. ///
+/// .[i]ṭṭhā khu \_ ahakaṃ na vutte \_ vicchaḍ[ḍ]. ///
 
-4 /// .i .. .. .. .ā + + .i + (dhā)naṃ ─ ayaṅ kila ///
+/// + [g]i(r)i(yagga)[sa]mājaṅ [ga]mis.i + + ///
 
-SHT 16 fragment 17 (IDP SHT 16/17)
+/// .. n. k. [bam]bhaṇā bhonti ─ vi[dū] + ///
 
-A1 /// .. nan dhig aśanan dhik tat su[kh]. + + + + + + ///
+/// .. [sa]ndesena ─ duṣṭa ─ mā tāva mā tāva ///
 
-2 /// yayā vanaṃ _ śāntam apāsya [d]uḥkhinaḥ + + + ///
+/// + m[m]akena \_ ālapiyati \_ e[va]ṃ ///
 
-3 /// śā[r]ī(radh)āraṇārttham avaśyakarttavyaś cāhāro na cā ///
+/// + + + + + + + .. .. + + + + ///
 
-4 /// + + (śār)[ī]raṃ hy āhāro ⟨⟨niyata iha dha ///⟩⟩ vikalam upacārai + + ///
+SHT 16 fragment 23+50+89+112+one new fragment not yet found (here bold/italics) (IDP SHT 16/23, 50, 89, 112) ed. Lüders SBAW 1911, pp. 393f. = K IV (= Phil.Ind., p. 196) additional fragment not edited by Lüders, here bold ///*(fragm. 23)* + + + [dh]y. + .. ///*(fragm. 112)* + **.. pa ⟨⟨.. rat[ā]⟩⟩ ra sr[o]t.** + + + + ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* (ni)mnaṅ gatam bhava[t]\(i) + + + + .r. + + r. + + ///
 
-5 /// + + + + + .. .. .i[ś]e .o[m]e _ .. .i + + + ///
+///*(fragm. 23)* + (buddh)isrotaso [v]\(a)*(fragm. 112)*[r]\(tta)[m]**ā**n**a**sya bhaga[v]\(atā) ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* (het)ukasya notpadya[t]\(e) \_ bījodakaṃ \_ pṛthivyart. ///
 
-B1 /// + + + + + [g](a)cch(a)t(i) ─ n[ā]ya ─ śa .y. + + ///
+///*(fragm. 23)* (asmi)n (v)inaṣ(ṭ)e m(u)[k]\(ta) ///*(fragm. 112)* [i]ti niś(c)ayaḥ k(ṛ)taḥ ///*(fragm. 89)* [k]\(ar)[m]\(ak)ṣ(et)r(am) b(ījam) u(t)[p]\(at)t(icetas). .. .. .. .. .. .. .. .. .. .. .. ///*(fragm. 50)* + evaṃ loka[ḥ] sasyavaj jāyamāno jñānā[d]i ///
 
-2 /// + + + .uśattrubhūtaṃ⟨⟨m*⟩⟩ _ dravyaṃ hi matsari .. + ///
+///*(fragm. 23)* + + + + + + + ///*(fragm. 112)* + + + + + + + + ///***?.. .. .. .. .. .. [ga]tena mārgge[ṇa] .. .. .. .. .. .. .. ..*** ///*(fragm. 89)* .. ṇa kṛtaparikarmaṇoḥ \_ [a] ///*(fragm. 50)* + [d]\(ṛ)[ṣ]\(ṭ)i[ś]\(a)[l]\(ya)[y]o(ḥ) + + + + .i + + ///
 
-3 /// .. nāṃ [a]ñcitacaraṇakaṇṭakilānāṃ _ asan .ivi .. ///
+///*(fragm. 23)* + + + + + + + ///*(fragm. 112)* + + + + + + + + ///***?.. .. .. .. .. .r. .. e .. ..*** ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* + + + + + + + + + + + + + + + + + ///
 
-4 /// cayo na māṃsam pītī _ ke(va)laṃ ⟨⟨adha⟩⟩ _ a + + + + ///
+///*(fragm. 23)* + + + + + + ///*(fragm. 112)* + + + + + + + + + ///***?.. .. .. .. .. ya[v]. .. .. .. .. .. ..*** ///*(fragm. 89)* .y. r. .. .. .. + + + + + + ///*(fragm. 50)* + + + + + + + + + + + + + + + + + ///
 
-5 /// va prāṇahiṃsā mahada + + + + + + + + + ///
+///*(fragm. 23)* + .. + + + + ///*(fragm. 112)* + + + + + + + + + ///***? .. .. .. .. .. vyam iti a .. .. .. .. ..*** ///*(fragm. 89)* yamānenās[m]i śreṣ[ṭh]iput[r]e(ṇa) ///*(fragm. 50)* + .. .. [ś]. ṣ. .. [s]. .. .. .. + + .y. .. .. [s]. + ///
 
-SHT 16 fragment 18 (IDP SHT 16/18)
+///*(fragm. 23)* .. d idānīn tatrai(va) *(fragm. 112)* gacchāmi \_ parikkramya ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* (ma)hanto khu āmodo gaṇikākule \_ sabahu ///
 
-A1 /// [m]. r. y. _ app(ā)v(a)kk(a)y(a)k(a)ssa + ///
+///*(fragm. 23)* + tanti dhīti[k]. ///*(fragm. 112)* .. **[k]. .. .. ─ da .. .. ..** ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* + ni[ha]stai(ḥ) saṃ[v]i[hā]payanti \_ vandhakīm a ///
 
-2 /// [ṣ]v ahiṃsro bhavet sarvve hi k[r]ima[y]o ///
+///*(fragm. 23)* + + + + + + ///*(fragm. 112)* + **gaṇikā vi** + + + + ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* .. ṅ kila upā[sa] + + + + + + + + + + ///
 
-B1 ///.. d bhadantaḥ praśāntena veṣeṇa ─ [m]u ///
+SHT 16 fragment 24 (IDP SHT 16/24) /// yamatikaṃtaṃ rū .. ///
 
-2 /// .. .. .. .e .. .i .ā .. .. .i[d]ā[m]. + ///
+///.. kṛṣṭebbhya iva gau + ///
 
-SHT 16 fragment 19 (IDP SHT 16/19)
+/// ssa \_ avatthānena .. ///
 
-A1 /// + somadatto .. .. ///
+/// r.. vati \_ sa deśaḥ ⟨⟨sudeśaḥ⟩⟩ .. ///
 
-2 /// .. yādisā _ la + ///
+SHT 16 fragment 25 (IDP SHT 16/25) /// [k]ā aṅgule[yi] ///
 
-B1 /// .. mando 'pi bhava .y. ///
+/// (dhā)naṃ ─ bhoḥ + ///
 
-2 /// [s]appatu _ [ay]e ///
+/// + [t]ā[g]. [r]e + ///
 
-SHT 16 fragment 20 (IDP SHT 16/20)
+/// + [a]bh. .p. + ///
 
-A1 /// + + + + + + + + + + .. m. ṅk. r[o] + + + + ///
+/// + somadat[t]a ///
 
-2 /// + + + + + +.. [dhara]ṇitalāto _ ji + + + ///
+/// ṇṭārthanaṃ hi [s]. ///
 
-3 /// + + .s. .t. .. (dā)[s](īp)u[t]t(a) _ etañ jana .g. + .. ///
+SHT 16 fragment 26(+64)+68+75+101+(2 fragments ed. by Lüders SBAW 1911 for the first time: 119+120); (IDP SHT 16/26+64, 68, 75, 101, 119, 120) ed. H. Lüders SBAW 1911, pp. 392f. = K I (= Phil.Ind., p. 195) fragm. 26+64 mounted together between glass sheets fragm. 101 found under SHT 810 fragment 183 [cf. SHT X (Erg.)], akṣaras in italics/bold still missing (probably restored from SHT 57a r2 or 57b r2?) ///*(fragm. 101)* + [k]ṛt. sv. ─ m(audga ─ upatiṣya) ///*(fragm. 120)* .. .. tr. ⟨⟨(upa)tiṣya⟩⟩ .. .m. + + ///*(fragm. 68)* .. .. .. .. .. .. .[t]. .. ///
 
-4 /// .. nadīkūladurbbale śarīre _ visrambhaḥ _ a[pi] ///
+///*(fragm. 26)* + + .[y]. [k]. + + + + + + + + + ///*(fragm. 119*)ñ ca vāyo(*fragm. 101*)ḥ \_ ātmeśvara***dh[y]ānaba***(**fragm. 120**)lena kuryyur nna [y]. ///*(fragm. 68)* .. .. + .. .. .. [r].. ///
 
-5 /// .. ṣ[ṭ]ānidhava[g]. .. na svastham api vā _ tathā .. ///
+///*(fragm. 26)* + ryyaṃ \_ munica(*fragm. 64*)ryyam anivāryyam ⟨ā⟩[ryya]\(m). ///*(fragm. 120)* + + + [ya] daṃ śa ///
 
-B1 /// + .uttā ⟨⟨rāgā⟩⟩ y. .. + y. _ yava[ṅ]kurap[ī]takena + ///
+///*(fragm. 26)* [pa]taye ─ maudga *(fragm. 64)* ─ mohāndhasya janasya ///*(fragm. 75)* naṣṭasya sa ///
 
-2 ///..ṃ _ ambavallariṅ kaṇṭhe lagiya madanaghuṇṇama .. ///
+///*(fragm. 26)* + + + + + + *(fragm. 64)* [k]\(a)[r]\(aṃ) ─ b(u)d(dh)a ─ s(v)āgataṃ .. ///*(fragm. 75)* + .. + + ///
 
-3 /// + .ir b[b]an[dh](a)ḥ _ [a]ho mohāt[m]akasya manaso _ .. ///
+///*(fragm. 26)* + + + + .. .. + + *(fragm. 64)* [b]u[d]dh[aḥ] ─ u[p]\(a)[t]\(i)[ṣ]y(a) [y]. ///
 
-4 /// + + + + + + + + [p]. harati dveṣa + + + + ///
+///*(fragm. 26)* [d] (v)[i]śuddhasya ⟨⟨..⟩⟩ manaso *(fragm. 64)* rāgam alpena yatnena .. ///*(fragm. 75)* .v(i)śuddhe 'ddhyāśa[y]\(e) ///
 
-5 /// + + + + + + .. .i[y]. _ aj[j]a [j]i + + + + ///
+///*(fragm. 26)* + + .. pari # + .i(*fragm. 64*)śais tais taiḥ svajanagata[m].///*(fragm. 120)* + + + .. ryyanti ///
 
-SHT 16 fragment 21 (IDP SHT 16/21)
+///*(fragm. 26+64)* + + .. .. + + + + + + + + + + ///*(fragm. 119)* [rda]vāgnipa(*fragm. 101*)rigatam iva n[ī]***ḷa[d]ru[m]a***(**fragm. 120**)ṅ gaganatala[v]i ///
 
-Lüders did not read B1; therefore his B1 is here B2 etc.
+///*(fragm. 101)* [ṣ]. t. sukhān[ā]\(ṃ) ///*(fragm.120)* .. [dā]nāṃ \_ [s]. .i ///*(fragm. 68)* .. [m]\(a)[dh]u[gh]ṛt(ā)[m]\(e)[ddh]y(a) ///
 
-A1 /// + ṣvā[r]th[e]⟨⟨ṣu⟩⟩ pravarttamānaḥ _ ///
+SHT 16 fragment 27 (IDP SHT 16/27) /// + + + + + + + + + + + + .. cuṇṇayamāno ─ nā[ya] ///
 
-2 /// [t]i bhayaṃ śramañ ca ─ vidū ─ ///
+/// + + + + + + + + + + + .r. [h]. .r. .[y]. ⟨⟨hyaṃ⟩⟩ na viśeṣeṣu \_ pra ///
 
-3 /// ..ṃ _ ovuṭṭhakesarabhari[t]. ///
+/// + + + + + + + dh. kutaḥ ─ paśyatty asyānnya[ca]kṣur .i + + + ///
 
-4 /// + .. _ ekaṃ mahisaṃ mi .. ///
+/// [ye] ppradveṣam api vā tad vāryyaṅ gocarebbhyo mana iha cala + + ///
 
-B1 /// + + + + + .. .. + + + ///
+/// ni⟨⟨[v]asiya⟩⟩ \_ ajja rājagahavisayaṃ āgatā \_ iminā yeva \_ saja + + ///
 
-2 /// + mṛt[e] hi naśyati prajā [s]. ///
+/// + + + + + + + + + .. samādhānam utpadyate jñānañ ca .r. .. .. .. ///
 
-3 /// .guṇai devaḥ kutaḥ ─ ⟨⟨iha hi⟩⟩ .. + + ///@Lüders read 3 /// .tuṇai@@
+/// + + + + + + + + + + + + + + .. s[y]a (ś)r(ī)viyuktam puraṃ syāt\* ///
 
-4 /// .. n dhārayati ─ ⟨⟨[gṛ]ham iva ─ //⟩⟩ dṛṣṭvā ─ na ///
+/// + + + + + + + + + + + + + + + + ummāṃsena \_ sarīreṇa ///
 
-5 /// .. _ [p]i yat(n)ād [b](r)āh[m]a(ṇa) ///
+SHT 16 fragment 28 (IDP SHT 16/28) /// tyā gato 'smi ku .. ///
 
-SHT 16 fragment 22 (IDP SHT 16/22)
+/// + .. bho bh. d. .. ///
 
-A1 /// + _ v[i]dū ─ kim puna vi[c]cha[ḍ]ḍa[m]. + + ///
+/// + .. \_ anuva .tt. ///
 
-2 /// .[i]ṭṭhā khu _ ahakaṃ na vutte _ vicchaḍ[ḍ]. ///
+/// .. kaṅ gṛhasthas.ai + ///
 
-3 /// + [g]i(r)i(yagga)[sa]mājaṅ [ga]mis.i + + ///
+SHT 16 fragment 29 (IDP SHT 16/29) an additional fragment for A1 and B4 respectively, ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 212) /// + (pa)ryyākula \_ ājīvika(ḥ) + + + + + ///
 
-B1 /// .. n. k. [bam]bhaṇā bhonti ─ vi[dū] + ///
+/// + (d)ukkho ⟨⟨khu⟩⟩ piyavinābhāvo ─ dhān[aṃ] ─ [ś]. + + ///
 
-2 /// .. [sa]ndesena ─ duṣṭa ─ mā tāva mā tāva ///
+/// (nā)ya ─ na samīpastheṣv an⟨ā⟩sthā \_ dūrasthe .. ///
 
-3 /// + m[m]akena _ ālapiyati _ e[va]ṃ ///
+/// + [ṇa]m pucchatha \_ suṇiya yadi kuppita .. ///
 
-4 /// + + + + + + + .. .. + + + + ///
+/// .. .. gilāyamānaṃ \_ ājīv[i]kasama(ṇaṃ) ///
 
-SHT 16 fragment 23+50+89+112+one new fragment not yet found (here bold/italics) (IDP SHT 16/23,  
-50, 89, 112)
+/// .. ṣṭvā ─ vidū ─ ai kileso \_ gambhīravaṭu[m]. ///
 
-ed. Lüders SBAW 1911, pp. 393f. = K IV (= Phil.Ind., p. 196)
+/// + kayānakenāgacchati ─ [nāya] (─) + ///
 
-additional fragment not edited by Lüders, here bold
+/// + + [ga]cchati ─ gaṇi ─ kahi(ṃ) ..
 
-r1 ///*(fragm. 23)* + + + [dh]y. + .. ///*(fragm. 112)* + **.. pa ⟨⟨.. rat[ā]⟩⟩ ra sr[o]t.** + + + + ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* (ni)mnaṅ gatam bhava[t](i) + + + + .r. + + r. + + ///
+SHT 16 fragment 30+31+42+105 (compound photo in IDP SHT 16/30) /// + yo pi tāva \_ ta[s]sa dhānañjayo yassa pasādena \_ ajjha[y]. /// + + + + + ḷakena \_ yo .. [ni]russāsaṃ kariya idāni kathañci ussasati ─ + ///
 
-2 ///*(fragm. 23)* + (buddh)isrotaso [v](a)*(fragm. 112)*[r](tta)[m]**ā**n**a**sya bhaga[v](atā) ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* (het)ukasya notpadya[t](e) _ bījodakaṃ _ pṛthivyart. ///
+/// .. gacchamāne \_ n[i]lu⟨⟨lu⟩⟩ssāsaṅ kaleti ─ vidū ─ kathaṃ kathaṃ nilussā(saṃ) + /// .. n nāma \_ mā tāva mā tāva \_ dāsīputta \_ akitañña \_ yaṃ vinītacapalamadhura .. ///
 
-3 ///*(fragm. 23)* (asmi)n (v)inaṣ(ṭ)e m(u)[k](ta) ///*(fragm. 112)* [i]ti niś(c)ayaḥ k(ṛ)taḥ ///*(fragm. 89)* [k](ar)[m](ak)ṣ(et)r(am) b(ījam) u(t)[p](at)t(icetas). .. .. .. .. .. .. .. .. .. .. .. ///*(fragm. 50)* + evaṃ loka[ḥ] sasyavaj jāyamāno jñānā[d]i ///
+/// .[ī]yaṃ \_ pavahaṇapotakaṃ vāhayamā + + + + + + + /// + + + .. + + .iṃ [v]icchaḍḍayamāno viya \_ sahakā + + + + + + + + ///
 
-4 ///*(fragm. 23)* + + + + + + + ///*(fragm. 112)* + + + + + + + + ///***?.. .. .. .. .. .. [ga]tena mārgge[ṇa] .. .. .. .. .. .. .. ..*** ///*(fragm. 89)* .. ṇa kṛtaparikarmaṇoḥ _ [a] ///*(fragm. 50)* + [d](ṛ)[ṣ](ṭ)i[ś](a)[l](ya)[y]o(ḥ) + + + + .i + + ///
+/// .i [p]ā[ṭa]yamāno viya m[u]h[u]ttena rā + + + + + + + /// + + + + + + + + + ke \_ sassirīkaṃ p(u)ññāḷīm. .. + + + + + + + + + + + ///
 
-5 ///*(fragm. 23)* + + + + + + + ///*(fragm. 112)* + + + + + + + + ///***?.. .. .. .. .. .r. .. e .. ..*** ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* + + + + + + + + + + + + + + + + + ///
+/// t. .. s. .. ṇ. n[īl]\(a)[k]u[vala]yadāma v[iy]\(a) + + + + + /// + + + + + + + + + r. s[e]ka[jani]tā \_ duguṇa[b]u[bh]u[k]kh(ā) + + + + + + + + + ///
 
-v1 ///*(fragm. 23)* + + + + + + ///*(fragm. 112)* + + + + + + + + + ///***?.. .. .. .. .. ya[v]. .. .. .. .. .. ..*** ///*(fragm. 89)* .y. r. .. .. .. + + + + + + ///*(fragm. 50)* + + + + + + + + + + + + + + + + + ///
+/// disiṭṭhaniṭṭhānaṃ sottiyakulasabhāvasa + + + + + + /// + + + + .. + t. somadattena \_ na bhuttaṃ bhuñjamāno + + + + .. .. .. + + ///
 
-2 ///*(fragm. 23)* + .. + + + + ///*(fragm. 112)* + + + + + + + + + ///***? .. .. .. .. .. vyam iti a .. .. .. .. ..*** ///*(fragm. 89)* yamānenās[m]i śreṣ[ṭh]iput[r]e(ṇa) ///*(fragm. 50)* + .. .. [ś]. ṣ. .. [s]. .. .. .. + + .y. .. .. [s]. + ///
+///.. gobaṃ ─ icchāmi pupphā yeva bhaṭṭidālake \_ nalakaggā + /// .. ke \_ palinatatālaphalavannīkāhi \_ bhuj[j]itāhi \_ kusalavā tam accha(liyaṃ) ///
 
-3 ///*(fragm. 23)* .. d idānīn tatrai(va) *(fragm. 112)* gacchāmi _ parikkramya ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* (ma)hanto khu āmodo gaṇikākule _ sabahu ///
+/// .. \_ paccaggaka[kkha]tudantaponatittakena \_ poṭṭīkalasaṃ[ni] /// + + + (na)[va]mālikākusu[ma]paṇḍalākaṃ \_ kaḷamodanākaṃ \_ bhuṃjitaye + ///
 
-4 ///*(fragm. 23)* + tanti dhīti[k]. ///*(fragm. 112)* .. **[k]. .. .. ─ da .. .. ..** ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* + ni[ha]stai(ḥ) saṃ[v]i[hā]payanti _ vandhakīm a ///
+SHT 16 fragment 31 (IDP SHT 16/30) see fragment 30
 
-5 ///*(fragm. 23)* + + + + + + ///*(fragm. 112)* + **gaṇikā vi** + + + + ///*(fragm. 89)* + + + + + + + + + + + ///*(fragm. 50)* .. ṅ kila upā[sa] + + + + + + + + + + ///
+SHT 16 fragment 32 (IDP SHT 16/32) see fragment 14+15+32
 
-SHT 16 fragment 24 (IDP SHT 16/24)
+SHT 16 fragment 33 (IDP SHT 16/33) /// + + (bh)ūya[ḥ] samm(o)hamā + ///
 
-A1 /// yamatikaṃtaṃ rū .. ///
+/// ñ [j]anayati \_ vyāhanti prī .i ///
 
-2 ///.. kṛṣṭebbhya iva gau + ///
+/// .. yamānā v[i]ya \_ meghā ///
 
-B1 /// ssa _ avatthānena .. ///
+/// + + duvāre \_ hasante ⟨⟨keḍamānaṃ ca⟩⟩ mpe ///
 
-2 /// r.. vati _ sa deśaḥ ⟨⟨sudeśaḥ⟩⟩ .. ///
+/// + + + .. .. .. .. r.i .. .. ///
 
-SHT 16 fragment 25 (IDP SHT 16/25)
+SHT 16 fragment 34 (IDP SHT 16/34) /// + .v. + + + + .ṭ. + + + + + + + + + ///
 
-A1 /// [k]ā aṅgule[yi] ///
+/// .. ḷā viya \_ sa⟨r⟩vvakā[la]ṃ + .. + + .. + + ///
 
-2 /// (dhā)naṃ ─ bhoḥ + ///
+/// .. .[ī]ye ─ tāpa ─ ekan tu icchāmi \_ bhaga[va] + ///
 
-3 /// + [t]ā[g]. [r]e + ///
+/// + [ṅ] kāhāma tti ─ vidū ─ āma yathā tuva[n] dh. ///
 
-B1 /// + [a]bh. .p. + ///
+/// + yaḥ svastho 'dhvānañ carāmy aparigrahaḥ \_ ja ///
 
-2 /// + somadat[t]a ///
+/// .. [nn]o 'ddhvānañ carāmi bubhukkhitoḥ \_ bahu dadhi pi + ///
 
-3 /// ṇṭārthanaṃ hi [s]. ///
+/// [v]ā \_ saṅkīrṇṇa⟨⟨deśa⟩⟩parityāgārt[th]aṃ [v]ā \_ [eṣ]ā .. + + ///
 
-SHT 16 fragment 26(+64)+68+75+101+(2 fragments ed. by Lüders SBAW 1911 for the first time:
+/// yāś[v]air apahṛtamata[yo] + + + + + + + ///
 
-119+120); (IDP SHT 16/26+64, 68, 75, 101, 119, 120)
+SHT 16 fragment 35 (IDP SHT 16/35) /// yo ⟨⟨yo⟩⟩ \_ atthī tti \_ .. ///
 
-ed. H. Lüders SBAW 1911, pp. 392f. = K I (= Phil.Ind., p. 195)
+/// + \_ atī[n]dri[y]. .. ///
 
-fragm. 26+64 mounted together between glass sheets
+/// + .. vān sukhārtthaṃ [y]. ///
 
-fragm. 101 found under SHT 810 fragment 183 [cf. SHT X (Erg.)],  
-akṣaras in italics/bold still missing (probably restored from SHT 57a r2 or 57b r2?)
+/// + .. jar[ā]vyādhija[ni] ///
 
-r1 ///*(fragm. 101)* + [k]ṛt. sv. ─ m(audga ─ upatiṣya) ///*(fragm. 120)* .. .. tr. ⟨⟨(upa)tiṣya⟩⟩ .. .m. + + ///*(fragm. 68)* .. .. .. .. .. .. .[t]. .. ///
+/// + [sā]n dharmma[ma] .. + ///
 
-2 ///*(fragm. 26)* + + .[y]. [k]. + + + + + + + + + ///*(fragm. 119)*ñ ca vāyo*(fragm. 101)*ḥ _ ātmeśvara***dh[y]ānaba*(fragm. 120)**lena kuryyur nna [y]. ///*(fragm. 68)* .. .. + .. .. .. [r].. ///
+/// dain[y]ena bhayā + + ///
 
-3 ///*(fragm. 26)* + ryyaṃ _ munica*(fragm. 64)*ryyam anivāryyam ⟨ā⟩[ryya](m). ///*(fragm. 120)* + + + [ya] daṃ śa ///
+SHT 16 fragment 36 (IDP SHT 16/36) /// + .. .. \_ n[i]kh[i]ḷa .. .. + .. ///
 
-4 ///*(fragm. 26)* [pa]taye ─ maudga *(fragm. 64)* ─ mohāndhasya janasya ///*(fragm. 75)* naṣṭasya sa ///
+/// (i)dānim ācāryyaśuśr. + + ///
 
-5 ///*(fragm. 26)* + + + + + + *(fragm. 64)* [k](a)[r](aṃ) ─ b(u)d(dh)a ─ s(v)āgataṃ .. ///*(fragm. 75)* + .. + + ///
+/// + + + [na]so \_ vib[bh]. .. + + ///
 
-v1 ///*(fragm. 26)* + + + + .. .. + + *(fragm. 64)* [b]u[d]dh[aḥ] ─ u[p](a)[t](i)[ṣ]y(a) [y]. ///
+/// + .. .. yantelikā .. + ///
 
-2 ///*(fragm. 26)* [d] (v)[i]śuddhasya ⟨⟨..⟩⟩ manaso *(fragm. 64)* rāgam alpena yatnena .. ///*(fragm. 75)* .v(i)śuddhe 'ddhyāśa[y](e) ///
+/// .. .i ─ vidū ─ etaṃ sadisaṃ ///
 
-3 ///*(fragm. 26)* + + .. pari # + .i*(fragm. 64)*śais tais taiḥ svajanagata[m].///*(fragm. 120)* + + + .. ryyanti ///
+SHT 16 fragment 37 (IDP SHT 16/37) /// (ma)ga ─ sādhu ala[ṃ] \_ a ///
 
-4 ///*(fragm. 26+64)* + + .. .. + + + + + + + + + + ///*(fragm. 119)* [rda]vāgnipa*(fragm. 101)*rigatam iva n[ī]***ḷa[d]ru[m]a*(fragm. 120)**ṅ gaganatala[v]i ///
+/// .. \_ ṭīyati ─ .. + ///
 
-5 ///*(fragm. 101)* [ṣ]. t. sukhān[ā](ṃ) ///*(fragm.120)* .. [dā]nāṃ _ [s]. .i ///*(fragm. 68)* .. [m](a)[dh]u[gh]ṛt(ā)[m](e)[ddh]y(a) ///
+/// [m]ānā hotu ─ + + ///
 
-SHT 16 fragment 27 (IDP SHT 16/27)
+/// .. yaiḥ ─ a .. + + ///
 
-A1 /// + + + + + + + + + + + + .. cuṇṇayamāno ─ nā[ya] ///
+/// + laddhe kaṇṭhe [v]i[ddh]. ///
 
-2 /// + + + + + + + + + + + .r. [h]. .r. .[y]. ⟨⟨hyaṃ⟩⟩ na viśeṣeṣu _ pra ///
+/// + [d]uṣṭa ─ na ni .. ///
 
-3 /// + + + + + + + dh. kutaḥ ─ paśyatty asyānnya[ca]kṣur .i + + + ///
+SHT 16 fragment 38 (IDP SHT 16/38) /// .. .. .. + [k]. .. nd. n. .. + ///
 
-4 /// [ye] ppradveṣam api vā tad vāryyaṅ gocarebbhyo mana iha cala + + ///
+/// (m)ādha ─ kiṃn nu khu diṭṭhapuru[vo] + ///
 
-B1 /// ni⟨⟨[v]asiya⟩⟩ _ ajja rājagahavisayaṃ āgatā _ iminā yeva _ saja + + ///
+/// + + kathā[ḥ \_ magadha]\(vatī) ///
 
-2 /// + + + + + + + + + .. samādhānam utpadyate jñānañ ca .r. .. .. .. ///
+/// + .. [m]mu .. + .. + .. + ///
 
-3 /// + + + + + + + + + + + + + + .. s[y]a (ś)r(ī)viyuktam puraṃ syāt* ///
+/// .sṛṣṭ[ā] \_ na vaimukhyena \_ [du] ///
 
-4 /// + + + + + + + + + + + + + + + + ummāṃsena _ sarīreṇa ///
+/// + .i + + + .. .. .e .. ///
 
-SHT 16 fragment 28 (IDP SHT 16/28)
+SHT 16 fragment 39 (IDP SHT 16/39) /// + + + .. ṣṭaḥ ─ .. + ///
 
-A1 /// tyā gato 'smi ku .. ///
+/// .. namaroṣaṇakiṅ[k]i .. ///
 
-2 /// + .. bho bh. d. .. ///
+/// [ye] ─ gaṇ[i]kā ⟨⟨+ +⟩⟩ m upasṛ(tya) ///
 
-B1 /// + .. _ anuva .tt. ///
+/// + + + .. [h]. d[dh]ī .. + ///
 
-2 /// .. kaṅ gṛhasthas.ai + ///
+SHT 16 fragment 40 (IDP SHT 16/40) /// + + + + + .. ⟨⟨[śl].⟩⟩ n. kkh. + ///
 
-SHT 16 fragment 29 (IDP SHT 16/29)
+/// .. \_ pravrajyā{{śyā}}gha .. ///
 
-an additional fragment for A1 and B4 respectively, ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 212)
+/// + + .. .. .. .. .. \_ .. ///
 
-A1 /// + (pa)ryyākula _ ājīvika(ḥ) + + + + + ///
+/// śrama ─ na khu e[ke] .. ///
 
-2 /// + (d)ukkho ⟨⟨khu⟩⟩ piyavinābhāvo ─ dhān[aṃ] ─ [ś]. + + ///
+/// + + + + .. ni .. ///
 
-3 /// (nā)ya ─ na samīpastheṣv an⟨ā⟩sthā _ dūrasthe .. ///
+SHT 16 fragment 41 (IDP SHT 16/41) /// myāḫ pure 'smin narā⟨⟨ḥ⟩⟩ svasth. + ///
 
-4 /// + [ṇa]m pucchatha _ suṇiya yadi kuppita .. ///
+/// .. haṇārūḍhakena \_ [ga]ṇi[k]ā + ///
 
-B1 /// .. .. gilāyamānaṃ _ ājīv[i]kasama(ṇaṃ) ///
+/// ..ḥ sarūpa⟨⟨kṣa⟩⟩vṛkṣo 'phalaśakaṭā ///
 
-2 /// .. ṣṭvā ─ vidū ─ ai kileso _ gambhīravaṭu[m]. ///
+/// .. .. gehe \_ [na]ṭ.avāro ti ///
 
-3 /// + kayānakenāgacchati ─ [nāya] (─) + ///
+/// [u]cc(a)kul(a)y(au)v(a)n(a)rūp(a)[m]. + ///
 
-4 /// + + [ga]cchati ─ gaṇi ─ kahi(ṃ) ..
+/// [v]ijānanto vā#vattakāyyo ─ ///
 
-SHT 16 fragment 30+31+42+105 (compound photo in IDP SHT 16/30)
+/// .. bhavatīm anudarśayāmi + ///
 
-A1 /// + yo pi tāva _ ta[s]sa dhānañjayo yassa pasādena _ ajjha[y]. /// + + + + + ḷakena _ yo .. [ni]russāsaṃ kariya idāni kathañci ussasati ─ + ///
+/// .. vinikkhitte \_ silāpa + + ///
 
-2 /// .. gacchamāne _ n[i]lu⟨⟨lu⟩⟩ssāsaṅ kaleti ─ vidū ─ kathaṃ kathaṃ nilussā(saṃ) + /// .. n nāma _ mā tāva mā tāva _ dāsīputta _ akitañña _ yaṃ vinītacapalamadhura .. ///
+SHT 16 fragment 42 (IDP SHT 16/30) see fragment 30
 
-3 /// .[ī]yaṃ _ pavahaṇapotakaṃ vāhayamā + + + + + + + /// + + + .. + + .iṃ [v]icchaḍḍayamāno viya _ sahakā + + + + + + + + ///
+SHT 16 fragment 43 (IDP SHT 16/43) Lüders did not read A1; therefore his A1 is here A2 etc. ///+ + + + + + .. .. + + ///
 
-4 /// .i [p]ā[ṭa]yamāno viya m[u]h[u]ttena rā + + + + + + + /// + + + + + + + + + ke _ sassirīkaṃ p(u)ññāḷīm. .. + + + + + + + + + + + ///
+/// tena ⟨⟨rūpeṇa⟩⟩ pavvajissiti ─ ///
 
-B1 /// t. .. s. .. ṇ. n[īl](a)[k]u[vala]yadāma v[iy](a) + + + + + /// + + + + + + + + + r. s[e]ka[jani]tā _ duguṇa[b]u[bh]u[k]kh(ā) + + + + + + + + + ///
+/// .ā[d]i[s]e .. + + + + ///
 
-2 /// disiṭṭhaniṭṭhānaṃ sottiyakulasabhāvasa + + + + + + /// + + + + .. + t. somadattena _ na bhuttaṃ bhuñjamāno + + + + .. .. .. + + ///
+/// + ha āvus(o) [ab]bhu .. ///
 
-3 ///.. gobaṃ ─ icchāmi pupphā yeva bhaṭṭidālake _ nalakaggā + /// .. ke _ palinatatālaphalavannīkāhi _ bhuj[j]itāhi _ kusalavā tam accha(liyaṃ) ///
+/// .. śreyo dharmmaparigraha ///
 
-4 /// .. _ paccaggaka[kkha]tudantaponatittakena _ poṭṭīkalasaṃ[ni] /// + + + (na)[va]mālikākusu[ma]paṇḍalākaṃ _ kaḷamodanākaṃ _ bhuṃjitaye + ///
+SHT 16 fragment 44 (IDP SHT 16/44) /// .. t. k(ar)[m]m(ā)[ṇ]\(i) [an]u[v]\(ar)tt(a)y(a) ─ ga[ṇ]\(i ─) ///
 
-SHT 16 fragment 31 (IDP SHT 16/30)
+/// + + ura \_ iyaṃ sakhīvi[t]\(t)ā [m]\(a)[g]\(adhavatī) /// + + + + + .. .ṭ. + + + + + ///
 
-see fragment 30
+/// .. jjuke diḍhaṅ khu \_ appā + .. ///
 
-SHT 16 fragment 32 (IDP SHT 16/32)
+/// .i \_ .. [c]e[ṭ]i (─) .. .. [th]ā \_ [ati]ṇ. pa ///
 
-see fragment 14+15+32
+SHT 16 fragment 45 (IDP SHT 16/45) /// + + + s. + + .. + + + + + + /// .. \_ [ma]ṇḍapaṃ pavisati .. + + + + + /// + \_ [n]ik[kh]antā ubhaye 2 % ataḥ /// + + + viṣayeṣu jagat pramattaṅ .i .o /// + + + + \_ giriyaggasamājassa .. + /// + + .. ṅ kalemi \_ na jim[bh]āye ─ vidū ─ /// (du)ṣ(ṭa) ─ [k]iśśa kālanā ─ vi[dū] + + + + + /// + + .i + .i + + .i + + + + + +
 
-SHT 16 fragment 33 (IDP SHT 16/33)
+SHT 16 fragment 46+97 (compound photo in IDP SHT 16/46) ed. H. Lüders SBAW 1911, p. 411 (= Phil.Ind., p. 212) most probably fragment 47 belongs to the same folio /// [ṇ]ṭhā ─ upā ─ evam\* tāva brāhma[ṇ]. + ///
 
-A1 /// + + (bh)ūya[ḥ] samm(o)hamā + ///
+/// .. d (u)paiti bhāga[ma]hato ya .n. + + ///
 
-2 /// ñ [j]anayati _ vyāhanti prī .i ///
+/// + + + + + + to ayan tassa pa .. ///
 
-B1 /// .. yamānā v[i]ya _ meghā ///
+/// + + + + + vopaśamaras{{y}}asya ///
 
-2 /// + + duvāre _ hasante ⟨⟨keḍamānaṃ ca⟩⟩ mpe ///
+/// + + + + .ṭ. .. .. tikayya[k]i[yā] + ///
 
-3 /// + + + .. .. .. .. r.i .. .. ///
+/// ti mayābhihitaṃ \_ mada i[v]. +
 
-SHT 16 fragment 34 (IDP SHT 16/34)
+SHT 16 fragment 47 (IDP SHT 16/47) most probably fragment 46 belongs to the same folio /// .. [ṇ]. sya \_ brāhmaṇajanasya \_ parila //
 
-A1 /// + .v. + + + + .ṭ. + + + + + + + + + ///
+/// [na]rakaṃ loke ca garhām [p]arān tasmān . + ///
 
-2 /// .. ḷā viya _ sa⟨r⟩vvakā[la]ṃ + .. + + .. + + ///
+/// + [dha]r[m]\(m)ā(t)\* [par]āṅ[m]\(u)khī + + + + + + + ///
 
-3 /// .. .[ī]ye ─ tāpa ─ ekan tu icchāmi _ bhaga[va] + ///
+/// + + .. .. .. .. [m]. tth. + + + + + + + ///
 
-4 /// + [ṅ] kāhāma tti ─ vidū ─ āma yathā tuva[n] dh. ///
+/// upā ─ bhavati \_ nāham ekāntata + ///
 
-B1 /// + yaḥ svastho 'dhvānañ carāmy aparigrahaḥ _ ja ///
+/// + bhavatī ─ santo 'rtthaṃ visṛjanti dharm(m)a ///
 
-2 /// .. [nn]o 'ddhvānañ carāmi bubhukkhitoḥ _ bahu dadhi pi + ///
+SHT 16 fragment 48 (IDP SHT 16/48) /// + + [t]. .. .y. .. .. .. + .. .. + + ///
 
-3 /// [v]ā _ saṅkīrṇṇa⟨⟨deśa⟩⟩parityāgārt[th]aṃ [v]ā _ [eṣ]ā .. + + ///
+/// .. + .. [m]. etassa maggassa \_ yathāva .. ///
 
-4 /// yāś[v]air apahṛtamata[yo] + + + + + + + ///
+/// (a)bhimukhā gamis[s]āma ─ tāpa ─ ki ///
 
-SHT 16 fragment 35 (IDP SHT 16/35)
+SHT 16 fragment 49 (IDP SHT 16/49) /// + ttānam piyañ ca ///
 
-A1 /// yo ⟨⟨yo⟩⟩ _ atthī tti _ .. ///
+/// .. tati \_ ta[t]o ///
 
-2 /// + _ atī[n]dri[y]. .. ///
+/// [śra]maṇaḥ \_ .. ///
 
-3 /// + .. vān sukhārtthaṃ [y]. ///
+/// + kuñc[i]t[oṣ]ṭh. + ///
 
-B1 /// + .. jar[ā]vyādhija[ni] ///
+/// .. \_ yo me t. ///
 
-2 /// + [sā]n dharmma[ma] .. + ///
+/// [n]. kuppati \_ ci ///
 
-3 /// dain[y]ena bhayā + + ///
+SHT 16 fragment 50 (IDP SHT 16/50) see fragment 23+50+89+112
 
-SHT 16 fragment 36 (IDP SHT 16/36)
+SHT 16 fragment 51 (IDP SHT 16/51) [an]ukampāy(e) \_ h. m. .. + + + .. .t. + ///
 
-A1 /// + .. .. _ n[i]kh[i]ḷa .. .. + .. ///
+[y]i .. [k]ā[m]ā [k]āṭīyati ─ maga ─ aniyuttā ///
 
-2 /// (i)dānim ācāryyaśuśr. + + ///
+prav(i)ṣṭaḥ [ah]\(a)m bhavān n(ā)tr(a) {:} pravivikṣāmi ─ nā[ya] ///
 
-3 /// + + + [na]so _ vib[bh]. .. + + ///
+[bh]iḫ [p]\(r)a[t]īg(ṛ)hītāmiṣas(ya) + + .o .. .. .. ///
 
-B1 /// + .. .. yantelikā .. + ///
+SHT 16 fragment 52 (IDP SHT 16/52) /// .v. gaḥ kaṣṭam\* ─ + + ///
 
-2 /// .. .i ─ vidū ─ etaṃ sadisaṃ ///
+/// + jagat\* ─ vidū ─ bho u .. ///
 
-SHT 16 fragment 37 (IDP SHT 16/37)
+/// + padumarāgaṃ \_ uttarā[y]. ///
 
-A1 /// (ma)ga ─ sādhu ala[ṃ] _ a ///
+/// ⟨⟨bhamati⟩⟩ .. ntapatito ─ nā[ya] + + + ///
 
-2 /// .. _ ṭīyati ─ .. + ///
+SHT 16 fragment 53 (IDP SHT 16/53) ed. Lüders SBAW 1911, p. 411 (= Phil.Ind., p. 212f.) /// + + [kaṇ]ṭhabaddhe \_ kaṇṭhaviṭṭhit(ālā)n(e) śa(ṃ)vutt[e] ─ /// (śoma)[da]ttena \_ śaha śamāgaccha[tu] \_ hi /// + ntantena ca tan na cārcchati tatas tad dhetu /// ⟨⟨parivārā hasantī dhīrod⟨ā⟩tta⟩⟩ /// avasthitā ca maga[dh]a(va)[t]ī .. .i ..
 
-3 /// [m]ānā hotu ─ + + ///
+SHT 16 fragment 54 (IDP SHT 16/54) re-ed. Lüders SBAW 1911, p. 407 (= Phil.Ind., p. 209) Lüders did not read A1; therefore his A1 is here A2 etc. /// + + + + + + + .. .. + + .. + .. .. + + + ///
 
-B1 /// .. yaiḥ ─ a .. + + ///
+/// + .t. + + .. + vā naitad āścaryyaṃm bhagavat. .. ///
 
-2 /// + laddhe kaṇṭhe [v]i[ddh]. ///
+/// [s]ād⟨⟨dhy⟩⟩am asti ─ tataḥ praviśanti \_ śramaṇa .. .i ///
 
-3 /// + [d]uṣṭa ─ na ni .. ///
+/// + .. r. ñ. m. .. + .. .. [ye] .. [k]ī[tau] + + ///
 
-SHT 16 fragment 38 (IDP SHT 16/38)
+/// + + skarot[i] vi[du]\(ṣo) jñ[ā]nasya jāna[n]. + ///
 
-A1 /// .. .. .. + [k]. .. nd. n. .. + ///
+/// .. tau śāriputramaudgalyāyanau śramaṇen. ///
 
-2 /// (m)ādha ─ kiṃn nu khu diṭṭhapuru[vo] + ///
+/// + + + + + thā \_ yathā āsanībh. + ///
 
-3 /// + + kathā[ḥ _ magadha](vatī) ///
+SHT 16 fragment 55 (IDP SHT 16/55) /// ─ kauṇ[ḍi] ─ a .. ///
 
-B1 /// + .. [m]mu .. + .. + .. + ///
+/// .. c. t. + + ///
 
-2 /// .sṛṣṭ[ā] _ na vaimukhyena _ [du] ///
+/// .. .ir .i ..ṃ ///
 
-3 /// + .i + + + .. .. .e .. ///
+SHT 16 fragment 56 (IDP SHT 16/56) re-ed. with two additional fragments Lüders SBAW 1911, p. 407 (= Phil.Ind., pp. 208f.) missing parts in italics /// *.. .. .. .. .. .. ..* .. ddhataḥ ─ [k]\(au)ṇḍi ─ bhagavan\* \_ et(au) kh(alu) ///
 
-SHT 16 fragment 39 (IDP SHT 16/39)
+/// *⟨⟨caratāṃ //⟩⟩ k[i]ñc[i]d aty. ..* (āgaccha)ta iti [paś]\(y)ā[m]i \_ .. + .. + + + .. + ///
 
-A1 /// + + + .. ṣṭaḥ ─ .. + ///
+/// *.. .. .. .. .. .. ..* .. y. .. + + + + + + + + + + + + ///
 
-2 /// .. namaroṣaṇakiṅ[k]i .. ///
+/// *.. [k]\(a)[m]\(a)[l]\(a)[s]\(a)[d]ṛ[ś]\(a) .. .. .. .. ..* lv. n. y. + + + + + + + + + + ///
 
-B1 /// [ye] ─ gaṇ[i]kā ⟨⟨+ +⟩⟩ m upasṛ(tya) ///
+/// *.. [g]au[ra]ve[ṇ]. .. .. .. .. ..* mānau \_ nyast. [d]. n. t. .. + + + + + ///
 
-2 /// + + + .. [h]. d[dh]ī .. + ///
+/// *.. .. .. .. .. .. .. ..* ⟨⟨vanasya //⟩⟩ .. dāha .. ..ḥ śīlām. ṣo bhās(v)ara(ḥ) ///
 
-SHT 16 fragment 40 (IDP SHT 16/40)
+SHT 16 fragment 57 (IDP SHT 16/57) /// nti hi yañ ca te hettha + + .. .. + ///
 
-A1 /// + + + + + .. ⟨⟨[śl].⟩⟩ n. kkh. + ///
+/// + ppravrajyā # saṃvartteta ─ [k]āmaṃ ///
 
-2 /// .. _ pravrajyā{{śyā}}gha .. ///
+/// .. yeṣu priyeṣ(u) + + + + ///
 
-3 /// + + .. .. .. .. .. _ .. ///
+//// + b. hati te .. + + + + + ///
 
-B1 /// śrama ─ na khu e[ke] .. ///
+/// (pa)[v]v(a)jita \_ atta + + + + + ///
 
-2 /// + + + + .. ni .. ///
+/// .. ssitāye ─ ta[va] + + + + ///
 
-SHT 16 fragment 41 (IDP SHT 16/41)
+/// .. ─ snigdham priyaṃ s[v]ajanam aśru ///
 
-A1 /// myāḫ pure 'smin narā⟨⟨ḥ⟩⟩ svasth. + ///
+/// .. pṛcchemas tāva[t\*] ─ \_ .. + .. + ///
 
-2 /// .. haṇārūḍhakena _ [ga]ṇi[k]ā + ///
+SHT 16 fragment 58 (IDP SHT 16/58) Lüders did not read A1; therefore his A1 is here A2 etc. /// .. .. + + + + ///
 
-3 /// ..ḥ sarūpa⟨⟨kṣa⟩⟩vṛkṣo 'phalaśakaṭā ///
+/// [ta]ḥ ─ śāri ─ [a] ///
 
-4 /// .. .. gehe _ [na]ṭ.avāro ti ///
+/// [j]āyaba .. + ///
 
-B1 /// [u]cc(a)kul(a)y(au)v(a)n(a)rūp(a)[m]. + ///
+/// .. .. + .. + .ch. ///
 
-2 /// [v]ijānanto vā#vattakāyyo ─ ///
+/// .. syodyāne \_ ///
 
-3 /// .. bhavatīm anudarśayāmi + ///
+/// .. .. .i .i .. ///
 
-4 /// .. vinikkhitte _ silāpa + + ///
+SHT 16 fragment 59 (IDP SHT 16/59) /// .. ye ubhayattha d[i]ssat(i) ─ nāya ─ hanta .. ///
 
-SHT 16 fragment 42 (IDP SHT 16/30)
+/// .. tas[ya] \_ yāthātm(ya)to bhavati nāpi g(ṛ)h(a)n (na) + ///
 
-see fragment 30
+/// + [ā]vu[s]\(o) [n]\(a) [r]ū[p]\(a)[l]\(a)kkh(a)ṇān(i) \_ [a]\(n)u(vat)t(an)t(i) + + ///
 
-SHT 16 fragment 43 (IDP SHT 16/43)
+/// .. ṅ kiñcit (ku)lav(y)asanam ad[ṛṣṭ]\(v)ā \_ manas(v)ijanad[u]rvi ///
 
-Lüders did not read A1; therefore his A1 is here A2 etc.
+SHT 16 fragment 60 (IDP SHT 16/60) /// + .. parihitāye parivā .i .. ///
 
-A1 ///+ + + + + + .. .. + + ///
+/// .. gṛhītam bhavatā ─ vi[d]\(u ─) + + ///
 
-2 /// tena ⟨⟨rūpeṇa⟩⟩ pavvajissiti ─ ///
+/// di bhavati pure [p]\(a)kṣ(a)n ta + + + ///
 
-3 /// .ā[d]i[s]e .. + + + + ///
+/// .. himayo \_ kośikī maha .. ///
 
-B1 /// + ha āvus(o) [ab]bhu .. ///
+SHT 16 fragment 61 (IDP SHT 16/61) /// + .. ─ etad [ī]\(d)ṛś(a)n dṛṣṭv(ā) s. /// (pra)pañ[c]o nyāyyoḥ \_ dṛṣ(ṭ)ī mā te /// .. .. + .. .. .r. .y. + .y. /// v[i]dū ─ suṭṭhu bhavām bhaṇāti /// .idhānam a .i ..ṃ [r]. [t]. sā
 
-2 /// .. śreyo dharmmaparigraha ///
+SHT 16 fragment 62+114 (compound photo in IDP SHT 16/62) Lüders did not read B1; therefore his B1 is here B2 etc. /// .. nt. [ā] + .. + .. + .. + + .. .. + + t. + ///
 
-SHT 16 fragment 44 (IDP SHT 16/44)
+/// .. vvatāḷiṃ \_ ālokema \_ ajjāp[i] ca \_ rājagahaṃ ///
 
-A1 /// .. t. k(ar)[m]m(ā)[ṇ](i) [an]u[v](ar)tt(a)y(a) ─ ga[ṇ](i ─) ///
+/// .. .. .i[m]a[t]ā \_ .. [m]e .ī .. + + + + + + ///
 
-2 /// + + ura _ iyaṃ sakhīvi[t](t)ā [m](a)[g](adhavatī)
+/// .. + + .. + + .. + + + + + + + + + + ///
 
-B1 /// + + + + + .. .ṭ. + + + + + ///
+/// .. [m m]alinayati kulaṃ vṛttan t[u]layate \_ tadrā ///
 
-2 /// .. jjuke diḍhaṅ khu _ appā + .. ///
+/// + dham.o .i \_ .. .. .. + [y]o + + .i .. ///
 
-3 /// .i _ .. [c]e[ṭ]i (─) .. .. [th]ā _ [ati]ṇ. pa ///
+SHT 16 fragment 63 (IDP SHT 16/63) /// [ya]t kṛtvā vyasanam parasya la ///
 
-SHT 16 fragment 45 (IDP SHT 16/45)
+/// + + + + + .. [ś]. [k]ibhi[k]. ///
 
-A1 /// + + + s. + + .. + + + + + +
+/// .. s. + t. [k]. ⟨⟨ḷa⟩⟩ [ṭ]umbajjhat[i] \_ .. ///
 
-2 /// .. _ [ma]ṇḍapaṃ pavisati .. + + + + +
+/// .. [gh]ṛṇaś ca eṣa samāsaḥ [─] ///
 
-3 /// + _ [n]ik[kh]antā ubhaye 2 % ataḥ
+SHT 16 fragment 64 (IDP SHT 16/64) see fragment 26+64+68+75+101+119+120
 
-4 /// + + + viṣayeṣu jagat pramattaṅ .i .o
+SHT 16 fragment 65 (IDP SHT 16/65) /// + [vā]gataś cāyam pratipannaś cā(śca)[ry]yasrotaḥ \_ ///
 
-B1 /// + + + + _ giriyaggasamājassa .. +
+/// .. s tathāyaṃ śayita iva sad⟨a⟩śvo ghaṭṭitaś cotthi ///
 
-2 /// + + .. ṅ kalemi _ na jim[bh]āye ─ vidū ─
+/// .. ste garbbhavāsasyāśuceḥ par[y]\(y)ā(ya)ḥ d. [kh]. .e + ///
 
-3 /// (du)ṣ(ṭa) ─ [k]iśśa kālanā ─ vi[dū] + + + + +
+/// .. \_ cakk[r]am apahṛtam bha[ga] + + + + + + + ///
 
-4 /// + + .i + .i + + .i + + + + + +
+/// + yaḥ paśya vyudayavyaya .c. + + + + + + ///
 
-SHT 16 fragment 46+97 (compound photo in IDP SHT 16/46)
+/// [y]āt kṛtvāpi citrāḥ kathāḥ ─ śa + .. .y. .. .r. .y. ///
 
-ed. H. Lüders SBAW 1911, p. 411 (= Phil.Ind., p. 212)
+/// [a]śvabhiniveśayitā śreyasi gṛhīto bhavā[n]\* ///@read āśv abhiniveśayitā?@@ /// + + [ya]tanam upaśamāyatana(m pra)śasyapuru(ṣaḥ) ///
 
-most probably fragment 47 belongs to the same folio
+SHT 16 fragment 66 (IDP SHT 16/66) /// [d]u[ṣ]ṭa \_ ///
 
-A1 /// [ṇ]ṭhā ─ upā ─ evam* tāva brāhma[ṇ]. + ///
+/// [v]i[d]\(ū) ─ .. ///
 
-2 /// .. d (u)paiti bhāga[ma]hato ya .n. + + ///
+/// [ñ] j(i)[ṇ]ṇu[y]\(āna) ///
 
-3 /// + + + + + + to ayan tassa pa .. ///
+/// + + .. .. .. ///
 
-B1 /// + + + + + vopaśamaras{{y}}asya ///
+SHT 16 fragment 67 (IDP SHT 16/67) /// ─ vidū ─ ///
 
-2 /// + + + + .ṭ. .. .. tikayya[k]i[yā] + ///
+/// ta adi ///
 
-3 /// ti mayābhihitaṃ _ mada i[v]. +
+/// rato ra ///
 
-SHT 16 fragment 47 (IDP SHT 16/47)
+/// + .. .. j. ///
 
-most probably fragment 46 belongs to the same folio
+/// + pp[i]ni[v]. ///
 
-A1 /// .. [ṇ]. sya _ brāhmaṇajanasya _ parila //
+/// + hamana ///
 
-2 /// [na]rakaṃ loke ca garhām [p]arān tasmān . + ///
+/// .. dasyā jā ///
 
-3 /// + [dha]r[m](m)ā(t)* [par]āṅ[m](u)khī + + + + + + + ///
+SHT 16 fragment 68 (IDP SHT 16/68) see fragment 26+64+68+75+101+119+120
 
-B1 /// + + .. .. .. .. [m]. tth. + + + + + + + ///
+SHT 16 fragment 69 (IDP SHT 16/) additional fragment not edited by Lüders, here bold /// (vi)dū ─ dukkarakar[e] .. /// **.. .[e] .. .. ..** ///
 
-2 /// upā ─ bhavati _ nāham ekāntata + ///
+/// **.. y. [s]s. k. .. +** ///
 
-3 /// + bhavatī ─ santo 'rtthaṃ visṛjanti dharm(m)a ///
+/// (a)ham an[u]jā[n]\(āmi) ///
 
-SHT 16 fragment 48 (IDP SHT 16/48)
+SHT 16 fragment 70 (IDP SHT 16/70) Lüders did not read A1; therefore his A1 is here A2 etc. /// .. .. + .. + + .. ///
 
-A1 /// + + [t]. .. .y. .. .. .. + .. .. + + ///
+/// [ś]\(a)yito bhavān\* ─ ///
 
-2 /// .. + .. [m]. etassa maggassa _ yathāva .. ///
+/// [ya]ḥ p[r]ād[u]rb[bhū]taḥ ///
 
-B1 /// (a)bhimukhā gamis[s]āma ─ tāpa ─ ki ///
+/// + .. .. .. ⟨⟨ttaka⟩⟩ + + .. ///
 
-SHT 16 fragment 49 (IDP SHT 16/49)
+/// (dh)ānaṃ ─ vayasya ///
 
-A1 /// + ttānam piyañ ca ///
+/// parasparajani ///
 
-2 /// .. tati _ ta[t]o ///
+SHT 16 fragment 71 (IDP SHT 16/71) /// \_ s. + + + + ///
 
-3 /// [śra]maṇaḥ _ .. ///
+/// [m]ādha ─ [h]. [t]u[m]. ///
 
-B1 /// + kuñc[i]t[oṣ]ṭh. + ///
+/// + take .. + + + ///
 
-2 /// .. _ yo me t. ///
+/// + + bhen. + + + ///
 
-3 /// [n]. kuppati _ ci ///
+/// (pa)[ri]ggeṇ[h]iya \_ [a] ///
 
-SHT 16 fragment 50 (IDP SHT 16/50)
+/// + .. [p]. tā + + + + ///
 
-see fragment 23+50+89+112
+SHT 16 fragment 72 (IDP SHT 16/72) /// + [t]. [u] .v. ///
 
-SHT 16 fragment 51 (IDP SHT 16/51)
+/// (dhā)naṃ ─ na ///
 
-A1 [an]ukampāy(e) _ h. m. .. + + + .. .t. + ///
+/// + + .c. + ///
 
-2 [y]i .. [k]ā[m]ā [k]āṭīyati ─ maga ─ aniyuttā ///
+/// [l]. gokula ///
 
-B1 prav(i)ṣṭaḥ [ah](a)m bhavān n(ā)tr(a) {:} pravivikṣāmi ─ nā[ya] ///
+SHT 16 fragment 73 (IDP SHT 16/73) Lüders did not read B1; therefore his B1 is here B2 /// .. n(a) s(a)r(ī)r(e)ṇ(a) \_ [m]. ///
 
-2 [bh]iḫ [p](r)a[t]īg(ṛ)hītāmiṣas(ya) + + .o .. .. .. ///
+/// .āva[d]. + + + + + ///
 
-SHT 16 fragment 52 (IDP SHT 16/52)
+/// .. .. + + + ///
 
-A1 /// .v. gaḥ kaṣṭam* ─ + + ///
+/// vimṛśat(i) \_ ///
 
-2 /// + jagat* ─ vidū ─ bho u .. ///
+SHT 16 fragment 74 (IDP SHT 16/74) /// ni ettha vi[k]. ///
 
-B1 /// + padumarāgaṃ _ uttarā[y]. ///
+/// + śe ─ .. .i ///
 
-2 /// ⟨⟨bhamati⟩⟩ .. ntapatito ─ nā[ya] + + + ///
+/// + c. .. + + + ///
 
-SHT 16 fragment 53 (IDP SHT 16/53)
+/// .. malaṃ ru[d]. t. ///
 
-ed. Lüders SBAW 1911, p. 411 (= Phil.Ind., p. 212f.)
+/// pit[y]anto \_ nat. ///
 
-A1 /// + + [kaṇ]ṭhabaddhe _ kaṇṭhaviṭṭhit(ālā)n(e) śa(ṃ)vutt[e] ─
+SHT 16 fragment 75 (IDP SHT 16/75) see fragment 26+64+68+75+101+119+120
 
-2 /// (śoma)[da]ttena _ śaha śamāgaccha[tu] _ hi
+SHT 16 fragment 76 (IDP SHT 16/76) /// [y]. hataḥ ─ ///
 
-B1 /// + ntantena ca tan na cārcchati tatas tad dhetu
+/// idam amare[ṣ]\(v) i ///
 
-2 /// ⟨⟨parivārā hasantī dhīrod⟨ā⟩tta⟩⟩
+SHT 16 fragment 77 (IDP SHT 16/77) Lüders did not read B1; therefore his B1 is here B2 /// ⟨⟨t.⟩⟩ + + .y. ///
 
-3 /// avasthitā ca maga[dh]a(va)[t]ī .. .i ..
+/// haṅgho + ///
 
-SHT 16 fragment 54 (IDP SHT 16/54)
+/// .. + + + ///
 
-B1 re-ed. Lüders SBAW 1911, p. 407 (= Phil.Ind., p. 209)
+/// .i p[u]na dā ///
 
-Lüders did not read A1; therefore his A1 is here A2 etc.
+SHT 16 fragment 78 (IDP SHT 16/78) /// m ap[i] tas[m]ai \_ ///
 
-A1 /// + + + + + + + .. .. + + .. + .. .. + + + ///
+/// .. .. .. + + ///
 
-2 /// + .t. + + .. + vā naitad āścaryyaṃm bhagavat. .. ///
+/// .j. pi khu naṃ .. ///
 
-3 /// [s]ād⟨⟨dhy⟩⟩am asti ─ tataḥ praviśanti _ śramaṇa .. .i ///
+SHT 16 fragment 79 (IDP SHT 16/79) Lüders did not read A1 and B1; therefore his A1 is here A2 and his B1 is here B2 /// + + + .. .. + + ///
 
-4 /// + .. r. ñ. m. .. + .. .. [ye] .. [k]ī[tau] + + ///
+/// .. t. kkh[u] gahītan nā[m]. ///
 
-B1 /// + + skarot[i] vi[du](ṣo) jñ[ā]nasya jāna[n]. + ///
+/// + + .. .[r]. + + .. ///
 
-2 /// .. tau śāriputramaudgalyāyanau śramaṇen. ///
+/// pañcendriyāśvo nā ///
 
-3 /// + + + + + thā _ yathā āsanībh. + ///
+/// + + + + .i .. + ///
 
-SHT 16 fragment 55 (IDP SHT 16/55)
+SHT 16 fragment 80 (IDP SHT 16/80) /// .. vitarkkitam e .. ///
 
-A1 /// ─ kauṇ[ḍi] ─ a .. ///
+/// .. .. [n]. pā[d]. + .. + ///
 
-B1 /// .. c. t. + + ///
+/// .. [r]utam\* + + + ///
 
-2 /// .. .ir .i ..ṃ ///
+/// tr[i]yādāvā .. ///
 
-SHT 16 fragment 56 (IDP SHT 16/56)
+SHT 16 fragment 81 (IDP SHT 16/81) /// + + nt. .. .. .t. + ///
 
-re-ed. with two additional fragments Lüders SBAW 1911, p. 407 (= Phil.Ind., pp. 208f.)
+/// gatā mhi \_ pucchi ///
 
-missing parts in italics
+/// + .. .ī .. + + + ///
 
-A1 /// *.. .. .. .. .. .. ..* .. ddhataḥ ─ [k](au)ṇḍi ─ bhagavan* _ et(au) kh(alu) ///
+/// + .. [s]v. .. + + + ///
 
-2 /// *⟨⟨caratāṃ //⟩⟩ k[i]ñc[i]d aty. ..* (āgaccha)ta iti [paś](y)ā[m]i _ .. + .. + + + .. + ///
+/// .. vihāpeh[i] \_ .. ///
 
-3 /// *.. .. .. .. .. .. ..* .. y. .. + + + + + + + + + + + + ///
+/// + .. r. .. + + + ///
 
-B1 /// *.. [k](a)[m](a)[l](a)[s](a)[d]ṛ[ś](a) .. .. .. .. ..* lv. n. y. + + + + + + + + + + ///
+SHT 16 fragment 82 (IDP SHT 16/82) /// .. tti ─ vidū ─ ///
 
-2 /// *.. [g]au[ra]ve[ṇ]. .. .. .. .. ..* mānau _ nyast. [d]. n. t. .. + + + + + ///
+/// + [g]o \_ .. ///
 
-3 /// *.. .. .. .. .. .. .. ..* ⟨⟨vanasya //⟩⟩ .. dāha .. ..ḥ śīlām. ṣo bhās(v)ara(ḥ) ///
+/// \_ āsohi .. ///
 
-SHT 16 fragment 57 (IDP SHT 16/57)
+/// + + + .. .. ///
 
-A1 /// nti hi yañ ca te hettha + + .. .. + ///
+SHT 16 fragment 83 (IDP SHT 16/83) Lüders did not read A1; therefore his A1 is here A2 /// + .. + + + .[r]. ///
 
-2 /// + ppravrajyā # saṃvartteta ─ [k]āmaṃ ///
+/// jarābhayakāya ///
 
-3 /// .. yeṣu priyeṣ(u) + + + + ///
+/// .. sadṛśa .. .. y. ///
 
-4 //// + b. hati te .. + + + + + ///
+/// .. r b(b)ah(u)[v]idhair . + ///
 
-B1 /// (pa)[v]v(a)jita _ atta + + + + + ///
+SHT 16 fragment 84 (IDP SHT 16/84) Lüders did not read B1; therefore his B1 is here B2 etc. /// k[i]m\* \_ ayaṃ jānāti tahim u ///
 
-2 /// .. ssitāye ─ ta[va] + + + + ///
+/// + .idīye \_ girikagga .. + ///
 
-3 /// .. ─ snigdham priyaṃ s[v]ajanam aśru ///
+/// + + + + + + .. + + + ///
 
-4 /// .. pṛcchemas tāva[t*] ─ _ .. + .. + ///
+/// .v. .. dhāvati ─ vidū ─ [ha] .. ///
 
-SHT 16 fragment 58 (IDP SHT 16/58)
+/// .. māno maudgalyāyanaś ca sa ///
 
-Lüders did not read A1; therefore his A1 is here A2 etc.
+SHT 16 fragment 85 (IDP SHT 16/85) Lüders did not read A1 and B1; therefore his A1 is here A2 and his B1 is here B2 /// .. .. + + + .. + + ///
 
-A1 /// .. .. + + + + ///
+/// [p]\(r)aviśati \_ nāya(kaḥ) ///
 
-2 /// [ta]ḥ ─ śāri ─ [a] ///
+/// .. .. + + + .. + ///
 
-3 /// [j]āyaba .. + ///
+/// \_ na śakkan tahiṅ ga .. ///
 
-B1 /// .. .. + .. + .ch. ///
+SHT 16 fragment 86 (IDP SHT 16/86) /// (a)lpam analpa(ṃ) + + ///
 
-2 /// .. syodyāne _ ///
+/// + darśitam ācā(r)[yy]\(eṇa) ///
 
-3 /// .. .. .i .i .. ///
+/// .[y]. dā ─ anādeḥ ///
 
-SHT 16 fragment 59 (IDP SHT 16/59)
+/// [śa]mam amṛta .. ///
 
-A1 /// .. ye ubhayattha d[i]ssat(i) ─ nāya ─ hanta .. ///
+SHT 16 fragment 87 (IDP SHT 16/87) Lüders did not read A1; therefore his A1 is here A2 /// .[v]. + + + + + + ///
 
-2 /// .. tas[ya] _ yāthātm(ya)to bhavati nāpi g(ṛ)h(a)n (na) + ///
+/// .āvaṅ gamis[s]āma ─ ///
 
-B1 /// + [ā]vu[s](o) [n](a) [r]ū[p](a)[l](a)kkh(a)ṇān(i) _ [a](n)u(vat)t(an)t(i) + + ///
+/// + + .. .. .v. .. + + ///
 
-2 /// .. ṅ kiñcit (ku)lav(y)asanam ad[ṛṣṭ](v)ā _ manas(v)ijanad[u]rvi ///
+/// [ya]ḥ \_ rāg⟨ā⟩n[dh]ā s[v]. ku .. ///
 
-SHT 16 fragment 60 (IDP SHT 16/60)
+SHT 16 fragment 88 (IDP SHT 16/88) Lüders did not read A1; therefore his A1 is here A2 /// + + .. .. + + .. + + + ///
 
-A1 /// + .. parihitāye parivā .i .. ///
+/// + vipayogo santāp[e] + ///
 
-2 /// .. gṛhītam bhavatā ─ vi[d](u ─) + + ///
+/// (vi)d(ū) ─ na hi upaj(jh)ā(ya) ///
 
-B1 /// di bhavati pure [p](a)kṣ(a)n ta + + + ///
+/// (du)[ṣ]ṭa ─ ś(ā)p(a)mah[i]mā .. + + ///
 
-2 /// .. himayo _ kośikī maha .. ///
+/// + hāye \_ jiṇṇapokkha(riṇī) ///
 
-SHT 16 fragment 61 (IDP SHT 16/61)
+SHT 16 fragment 89 (IDP SHT 16/89) see fragment 23+50+89+112
 
-A1 /// + .. ─ etad [ī](d)ṛś(a)n dṛṣṭv(ā) s.
+SHT 16 fragment 90 (IDP SHT 16/90) Lüders did not read B1; therefore his B1 is here B2 etc. /// (u)pajjhāya \_ yathā + ///
 
-2 /// (pra)pañ[c]o nyāyyoḥ _ dṛṣ(ṭ)ī mā te
+/// + \_ yady eṣa bha[v]. ///
 
-B1 /// .. .. + .. .. .r. .y. + .y.
+/// + + + + + .y. + ///
 
-2 /// v[i]dū ─ suṭṭhu bhavām bhaṇāti
+/// (mau)dga ─ ittha[ṃ] śreya ///
 
-3 /// .idhānam a .i ..ṃ [r]. [t]. sā
+/// eṣa duṣkaro na ma ///
 
-SHT 16 fragment 62+114 (compound photo in IDP SHT 16/62)
+SHT 16 fragment 91 (IDP SHT 16/91) Side B different scribe /// raṃ baṃmbhaṇa /// himāye /// .. bandhanena /// mi bhotī na
 
-Lüders did not read B1; therefore his B1 is here B2 etc.
+SHT 16 fragment 92 (IDP SHT 16/92) /// + tam\* \_ pa[śy]. ///
 
-A1 /// .. nt. [ā] + .. + .. + .. + + .. .. + + t. + ///
+/// ddh. pavvajit(e) ///
 
-2 /// .. vvatāḷiṃ _ ālokema _ ajjāp[i] ca _ rājagahaṃ ///
+/// .. tha \_ ete ///
 
-3 /// .. .. .i[m]a[t]ā _ .. [m]e .ī .. + + + + + + ///
+/// (pu)ṇyakṣa[y]\(a) ///
 
-B1 /// .. + + .. + + .. + + + + + + + + + + ///
+SHT 16 fragment 93 (IDP SHT 16/93) /// + + .. .. janapari ///
 
-2 /// .. [m m]alinayati kulaṃ vṛttan t[u]layate _ tadrā ///
+/// s[v]abhāvas(y)a ca kaḥ \_ .u ///
 
-3 /// + dham.o .i _ .. .. .. + [y]o + + .i .. ///
+/// .. .. .. kr. + + .. .. ///
 
-SHT 16 fragment 63 (IDP SHT 16/63)
+/// + .e[n]a [v]ā \_ siddhārttho .. ///
 
-A1 /// [ya]t kṛtvā vyasanam parasya la ///
+SHT 16 fragment 94 (IDP SHT 16/94) fragment found under SHT 810 fragment 346 [cf. SHT X (Erg.)] A2, B1: The akṣaras **[ṣ]\(ṭa)** and **du[ṣ]\(ṭa)** are missing to date, but see facsimile plate V /// ccha \_ chijjis[s]i ///
 
-2 /// + + + + + .. [ś]. [k]ibhi[k]. ///
+/// ⟨⟨..⟩⟩ ye ─ [d]\(u)[ṣ]\(ṭa) ///
 
-B1 /// .. s. + t. [k]. ⟨⟨ḷa⟩⟩ [ṭ]umbajjhat[i] _ .. ///
+///.. ruh. ss. ─ du[ṣ]\(ṭa ─) ///
 
-2 /// .. [gh]ṛṇaś ca eṣa samāsaḥ [─] ///
+/// .. \_ āyuś ca va .. ///
 
-SHT 16 fragment 64 (IDP SHT 16/64)
+SHT 16 fragment 95 (IDP SHT 16/95) /// hihī \_ aho sam. ///
 
-see fragment 26+64+68+75+101+119+120
+/// dhar. nā(r)tthaḥ \_ tac cāva .. ///
 
-SHT 16 fragment 65 (IDP SHT 16/65)
+SHT 16 fragment 96 (IDP SHT 16/96) most part of fragment 96 found under SHT 810 fragment 325 [cf. SHT X (Erg.)] the akṣara of B3 is missing to date, but see facsimile plate VI /// + + [k]. ssa + + ///
 
-A1 /// + [vā]gataś cāyam pratipannaś cā(śca)[ry]yasrotaḥ _ ///
+/// (du)[ṣ]ṭa ─ ba[m]bha(ṇa) ///
 
-2 /// .. s tathāyaṃ śayita iva sad⟨a⟩śvo ghaṭṭitaś cotthi ///
+/// + yavatu sā + ///
 
-3 /// .. ste garbbhavāsasyāśuceḥ par[y](y)ā(ya)ḥ d. [kh]. .e + ///
+/// tthitāpi muni ///
 
-4 /// .. _ cakk[r]am apahṛtam bha[ga] + + + + + + + ///
+/// .. sahaka + ///
 
-B1 /// + yaḥ paśya vyudayavyaya .c. + + + + + + ///
+/// + .. ma .. + ///
 
-2 /// [y]āt kṛtvāpi citrāḥ kathāḥ ─ śa + .. .y. .. .r. .y. ///
+SHT 16 fragment 97 (IDP SHT 16/97) see fragment 46+97
 
-3 /// [a]śvabhiniveśayitā śreyasi gṛhīto bhavā[n]* ///@read āśv abhiniveśayitā?@@
+SHT 16 fragment 98 (IDP SHT 16/98) original is missing to date, but see facimile plate VI /// najano \_ parija[ne] ///
 
-4 /// + + [ya]tanam upaśamāyatana(m pra)śasyapuru(ṣaḥ) ///
+/// .. [r]\(a)kṣati \_ bhraṣṭa ///
 
-SHT 16 fragment 66 (IDP SHT 16/66)
+SHT 16 fragment 99 (IDP SHT 16/99) fragment found under SHT 810 fragment 354 [cf. SHT X (Erg.)] /// .. m ātmano vyupa ///
 
-A1 /// [d]u[ṣ]ṭa _ ///
+/// raḥ ─ ataḥ pra[vi]\(śati) ///
 
-2 /// [v]i[d](ū) ─ .. ///
+SHT 16 fragment 100 (IDP SHT 16/100) akṣaras in italics are missing to date, but see facsimile plate VI /// hi vaya*ṅ (k)al[l]aṃ yeva* ///
 
-B1 /// [ñ] j(i)[ṇ]ṇu[y](āna) ///
+/// + + + *.. .v. .th.* + .. + + .. ///
 
-2 /// + + .. .. .. ///
+/// (upa)jjhāya \_ yathā tathā ///
 
-SHT 16 fragment 67 (IDP SHT 16/67)
+SHT 16 fragment 101 (IDP SHT 16/101) see fragment 26+64+68+75+101+119+120
 
-A1 /// ─ vidū ─ ///
+SHT 16 fragment 102 (IDP SHT 16/102) /// .v. + + + + ///
 
-2 /// ta adi ///
+/// jike nṛtta .. ///
 
-3 /// rato ra ///
+/// .i .. .. .. ///
 
-B1 /// + .. .. j. ///
+/// .. [t]u[t]. \_ .. + ///
 
-2 /// + pp[i]ni[v]. ///
+/// parivattan[t]i ///
 
-3 /// + hamana ///
+/// + .. .. .. .. ///
 
-4 /// .. dasyā jā ///
+SHT 16 fragment 103 (IDP SHT 16/103) see fragment 13+103
 
-SHT 16 fragment 68 (IDP SHT 16/68)
+SHT 16 fragment 104 (IDP SHT 16/104) most part of fragment 104 found under SHT 810 fragment 339 [cf. SHT X (Erg.)] the akṣaras in italics are missing to date, but see plate VI /// (pa)riṇataśu*bhaka(rma)* ///
 
-see fragment 26+64+68+75+101+119+120
+/// .. [p]r(ā)[p]t(aca)*[k]ṣu[r].* ///
 
-SHT 16 fragment 69 (IDP SHT 16/)
+SHT 16 fragment 105 (IDP SHT 16/30) see fragment 30
 
-additional fragment not edited by Lüders, here bold
+SHT 16 fragment 106 (IDP SHT 16/106) akṣaras in italics are missing to date, but see facsimile plate VI /// + + .. yojiya \_ [s]e .. ///
 
-A1 /// (vi)dū ─ dukkarakar[e] ..
+/// *[m]. t.ḥ* [k]e .ā .i + .. ///
 
-2 /// **.. .[e] .. .. ..** ///
+/// *[khal]u* + + + + + ///
 
-B1 /// **.. y. [s]s. k. .. +** ///
+/// + + [hṛ]dayaḥ śī[l]. ///
 
-2 /// (a)ham an[u]jā[n](āmi) ///
+/// + + .. .i .. .. .. .. ///
 
-SHT 16 fragment 70 (IDP SHT 16/70)
+SHT 16 fragment 107 (IDP SHT 16/107) /// .. m. h. .y. ///
 
-Lüders did not read A1; therefore his A1 is here A2 etc.
+/// l[o]kaḥ svas.e ///
 
-A1 /// .. .. + .. + + .. ///
+/// \_ sāṭaken. ///
 
-2 /// [ś](a)yito bhavān* ─ ///
+/// [s]o naccati ///
 
-3 /// [ya]ḥ p[r]ād[u]rb[bhū]taḥ ///
+SHT 16 fragment 108 (IDP SHT 16/108) /// + d ete hi bha ///
 
-B1 /// + .. .. .. ⟨⟨ttaka⟩⟩ + + .. ///
+/// .. ti ca na ti ///
 
-2 /// (dh)ānaṃ ─ vayasya ///
+/// .. dharmmo vṛto .. ///
 
-3 /// parasparajani ///
+/// s. royana .. ///
 
-SHT 16 fragment 71 (IDP SHT 16/71)
+SHT 16 fragment 109 (IDP SHT 16/109) original found under SHT 810 fragment 538 [cf. SHT X (Erg.)] /// ..ḥ [ya]⟨⟨taḥ⟩⟩ /// .. \_ āgamanaṃ /// .. patituñ carā /// śrama ─ praj(ñ)āto .i +
 
-A1 /// _ s. + + + + ///
+SHT 16 fragment 110 (IDP SHT 16/110) original found under SHT 810 fragment 469 [cf. SHT X (Erg.)] /// [sy]a na duḥkhinā ///
 
-2 /// [m]ādha ─ [h]. [t]u[m]. ///
+/// .. hati ─ nā(ya ─) ..
 
-3 /// + take .. + + + ///
+SHT 16 fragment 111 (IDP SHT 16/111) /// .. sarvv. laj(j)arikaṃ mallyānulepanā ///
 
-B1 /// + + bhen. + + + ///
+/// .. + + + + + + + .. .ā .ī ///
 
-2 /// (pa)[ri]ggeṇ[h]iya _ [a] ///
+/// + + + + + + + + .. h. t. + ///
 
-3 /// + .. [p]. tā + + + + ///
+/// m [i]va mal[i]nam iva \_ vaddh[y]am iva ///
 
-SHT 16 fragment 72 (IDP SHT 16/72)
+/// + + + + + + + + + + ⟨⟨apitā⟩⟩ ///
 
-A1 /// + [t]. [u] .v. ///
+SHT 16 fragment 112 (IDP SHT 16/112) see fragment 23+50+89+112
 
-2 /// (dhā)naṃ ─ na ///
+SHT 16 fragment 113 (IDP SHT 16/113) /// ṇapariśrama it[i] ─ ///
 
-B1 /// + + .c. + ///
+/// .. vo eso \_ tum(h)āk(aṃ) ///
 
-2 /// [l]. gokula ///
+SHT 16 fragment 114 (IDP SHT 16/62+114) see fragment 62+114
 
-SHT 16 fragment 73 (IDP SHT 16/73)
+SHT 16 fragment 115 (IDP SHT 16/115) most part of the fragment found under SHT 810 fragment 427 [cf. SHT X (Erg.)] akṣaras in italics are missing to date, but see facsimile plate VI /// *t*. rā*j*ag*ṛ*[h]. .. /// *(ka)luṣaya* + ///
 
-Lüders did not read B1; therefore his B1 is here B2
+/// .. titam. ///
 
-A1 /// .. n(a) s(a)r(ī)r(e)ṇ(a) _ [m]. ///
+SHT 16 fragment 116 (IDP SHT 16/116): Aśvaghoṣa, Śāriputraprakaraṇa belongs to SHT 57a; see there, third fragment (in italics)
 
-2 /// .āva[d]. + + + + + ///
+SHT 16 fragment 117 (IDP SHT 16/117) original is missing .. kam pekkha ─ .. .. ṅ kappatha ─ ..
 
-B1 /// .. .. + + + ///
+SHT 16 fragment 118 (IDP SHT 16/118) original is missing .. ham. .. .. ai bho .. .. t. kena .. .. ya ─ ..
 
-2 /// vimṛśat(i) _ ///
+SHT 16 fragment 119 (IDP SHT 16/119) see fragment 26+64+68+75+101+119+120
 
-SHT 16 fragment 74 (IDP SHT 16/74)
+SHT 16 fragment 120 (IDP SHT 16/120) see fragment 26+64+68+75+101+119+120
 
-A1 /// ni ettha vi[k]. ///
+SHT 57: Aśvaghoṣa, Śāriputraprakaraṇa, ed. Lüders SBAW 1911, pp. 390 392 (= Phil.Ind., pp. 192 195)
 
-2 /// + śe ─ .. .i ///
+SHT 57a + SHT 16 fragment 116 (in italics) (Lüders SBAW 1911, pp. 390f.: C1 (= Phil.Ind., pp. 192f.); restored text according to SHT 16/26(+64+68+75+101+119+120); fol. .. .. (on recto) akṣaras in bold not read by Lüders + + + + .y. + + + + .. c[ā]nnyadṛ[ṣ]ṭi[to] de[h]. + + (bud)dh(a ─) [u]\(patiṣya) /// + .. .. + + + + + + + + .. + + + + .. bhāvaḥ a[tha] + + + + + [ṣa]yā buddhitapasām ṛddhayaḥ // + + + + + + + + + + + + + + + + + + + + (ñ ca vāyoḥ) [ā]tme(śvaraddh)yānabalena kuryyur na yoginā[ṃ] duṣkaram asti (k)i(ñcit ─) [ś]āri ─ tasmād ātmasaṃ(s)ā(ra)sya ka + + + + + + + + + (buddhaḥ) [// u]\(patiṣ)y(a) .. + + + + [ry]yam utta(mav)āryyaṃ municaryyam avinivāryyavī ryyam āryam\* [v]iga[ta] .. + + + bhayadaṃ śaraṇam a**ha[m] a[ra] ..** + + + + + + + + + *[ma]ti ─ buddha ─ svāga[ta]ṃ* + + + + nauẖkarṇ[ṇ]adhārāya bhaviṣyate dharmasenapata[ye] maudga //
 
-B1 /// + c. .. + + + ///
+mohāndhasya (janasya) [d]\(a)[r]śanakaraṃ naṣṭasya sa[**ṃj]ñ[āk]\(a)[r].** + + + + + + + + + *[s]ya saṃvi[t]karam\* mṛ* + + + + .. kṣ. .. .. .. (j)ñ(ā)n(a)ppr(a)t(i)ṣṭh(ā)k(a)r(aṃ) v(a)nd(e) .. .. (śā)[rī] ─ [ka]bodhanakaraṃ ś[r]eya .. + + .. ram\* ⟨─⟩ buddha ─ svāgataṃ bh**ā[v]i[ne] vi ..** + + + + + + + *[ṛ]d[dh]ivikalpeśvarāya* + + + + ṣa ─ tṛ[bh]iś śiṣyaiḫ parivṛtaḥ śobhate municandramāḥ .. .. .. [n]. tr[i] .. + + + + + [y]ukta iva candramāḥ bu(d)dh(a ─) upati[ṣ]\(ya) + + + + + + + + + + + + + + + + + + + + [n]āma j. .. + .. bbhyantaraṃ varṣaśatān na bhaviṣyatīty e + + .. [pr]. .. .. .. .. + + + .. bbhya etān tāvad viśuddhasya manaso rā(gam alpena yatnena) + + + + + + + + + + + + + nāsaṃ .e + kṣāt parāṃmukhībhūtaḥ pratipadyate śre + + + + + + + + + + + .. y[uvābhyā]ṃ .. .. + + + .. .. + + + + + + + + + + + + + + + + + + + + .. .. + + + + + .. .. .. .. .o .e .. + + +
 
-2 /// .. malaṃ ru[d]. t. ///
+SHT 57b ed. Lüders SBAW 1911, p. 391: C2 (= Phil.Ind., pp. 193f.) restored text according to SHT 16/26(+64+68+75+101+119+120) bold akṣara marks the beginning of the line .. .. .. .. .. + + + + + + + + + + .. .. .. + + + + + + .. .. .. .. khi .. + + + + + + + + + + + (r davāgniparigatam i**va**) [nīḷa]dru[ma]\(ṃ ga)[ganata]\(la)vipp[ra]\(sthi)[tasya] śakuner ādīptaṃ trai(lo)ky(a)m .. .. .y. .o .. kva + + + + + riniṣpa .. [s]. .. + + reva .. .. .. .. .. .. .. (su)[khā]\(nā)[m atṛptikara]ṇāṃ paridāhā[tmakānām ā] .. .. + + + + .. caritaḥ ─ .. .. .. .. madhughṛtā[meddhyapay]. + + + + + + + .. spṛṣṭaṃ [yat tat priya]m api dahaty apriya .. + + + + [h]. tty eva viṣa .. .. [na] eva viṣa[y]. + + + + + + + + + + + + [śar]ī[r]e .. [pradahati madāji] .. [ma] .. .. + + + + + .. .. .ām. .. .. .y. .. .. .. + + + + + + + + + + .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. + + + + + .. .. .. .. .. .. .. [ya] .[ena] samya[g a]bhihitam\* + + + + + [h]. bhṛgu[sa]ttam[o] .. [nibhṛtair yattā] .. .. .ai .. + + + + + .. .. .. .. .. .. .. .. [k]ṛ[ta]ṃ bhṛśaviṣai spṛ(ṣ)ṭ(aṃ yathā)śīviṣaiḥ ─ buddha ─ .. .. .. .. .. .. .. .. .. + + + + + .. .. .. .. .. .. .. .. .. ddhi .ṛ .. [etad] api pū(rva)[karmmasaṃ]skṛta[yor anahaṅ kṛta]yor yuvayor a + + + + + + .ā .. .. .. .. .. [tpa]tti .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. no .. .. .. .. .. + + + + + + .. .. .. .. ..
 
-3 /// pit[y]anto _ nat. ///
-
-SHT 16 fragment 75 (IDP SHT 16/75)
-
-see fragment 26+64+68+75+101+119+120
-
-SHT 16 fragment 76 (IDP SHT 16/76)
-
-A1 /// [y]. hataḥ ─ ///
-
-B1 /// idam amare[ṣ](v) i ///
-
-SHT 16 fragment 77 (IDP SHT 16/77)
-
-Lüders did not read B1; therefore his B1 is here B2
-
-A1 /// ⟨⟨t.⟩⟩ + + .y. ///
-
-2 /// haṅgho + ///
-
-B1 /// .. + + + ///
-
-2 /// .i p[u]na dā ///
-
-SHT 16 fragment 78 (IDP SHT 16/78)
-
-A1 /// m ap[i] tas[m]ai _ ///
-
-2 /// .. .. .. + + ///
-
-B1 /// .j. pi khu naṃ .. ///
-
-SHT 16 fragment 79 (IDP SHT 16/79)
-
-Lüders did not read A1 and B1; therefore his A1 is here A2 and his B1 is here B2
-
-A1 /// + + + .. .. + + ///
-
-2 /// .. t. kkh[u] gahītan nā[m]. ///
-
-B1 /// + + .. .[r]. + + .. ///
-
-2 /// pañcendriyāśvo nā ///
-
-3 /// + + + + .i .. + ///
-
-SHT 16 fragment 80 (IDP SHT 16/80)
-
-A1 /// .. vitarkkitam e .. ///
-
-2 /// .. .. [n]. pā[d]. + .. + ///
-
-B1 /// .. [r]utam* + + + ///
-
-2 /// tr[i]yādāvā .. ///
-
-SHT 16 fragment 81 (IDP SHT 16/81)
-
-A1 /// + + nt. .. .. .t. + ///
-
-2 /// gatā mhi _ pucchi ///
-
-3 /// + .. .ī .. + + + ///
-
-B1 /// + .. [s]v. .. + + + ///
-
-2 /// .. vihāpeh[i] _ .. ///
-
-3 /// + .. r. .. + + + ///
-
-SHT 16 fragment 82 (IDP SHT 16/82)
-
-A1 /// .. tti ─ vidū ─ ///
-
-2 /// + [g]o _ .. ///
-
-B1 /// _ āsohi .. ///
-
-2 /// + + + .. .. ///
-
-SHT 16 fragment 83 (IDP SHT 16/83)
-
-Lüders did not read A1; therefore his A1 is here A2
-
-A1 /// + .. + + + .[r]. ///
-
-2 /// jarābhayakāya ///
-
-B1 /// .. sadṛśa .. .. y. ///
-
-2 /// .. r b(b)ah(u)[v]idhair . + ///
-
-SHT 16 fragment 84 (IDP SHT 16/84)
-
-Lüders did not read B1; therefore his B1 is here B2 etc.
-
-A1 /// k[i]m* _ ayaṃ jānāti tahim u ///
-
-2 /// + .idīye _ girikagga .. + ///
-
-B1 /// + + + + + + .. + + + ///
-
-2 /// .v. .. dhāvati ─ vidū ─ [ha] .. ///
-
-3 /// .. māno maudgalyāyanaś ca sa ///
-
-SHT 16 fragment 85 (IDP SHT 16/85)
-
-Lüders did not read A1 and B1; therefore his A1 is here A2 and his B1 is here B2
-
-A1 /// .. .. + + + .. + + ///
-
-2 /// [p](r)aviśati _ nāya(kaḥ) ///
-
-B1 /// .. .. + + + .. + ///
-
-B2 /// _ na śakkan tahiṅ ga .. ///
-
-SHT 16 fragment 86 (IDP SHT 16/86)
-
-A1 /// (a)lpam analpa(ṃ) + + ///
-
-2 /// + darśitam ācā(r)[yy](eṇa) ///
-
-B1 /// .[y]. dā ─ anādeḥ ///
-
-2 /// [śa]mam amṛta .. ///
-
-SHT 16 fragment 87 (IDP SHT 16/87)
-
-Lüders did not read A1; therefore his A1 is here A2
-
-A1 /// .[v]. + + + + + + ///
-
-2 /// .āvaṅ gamis[s]āma ─ ///
-
-B1 /// + + .. .. .v. .. + + ///
-
-2 /// [ya]ḥ _ rāg⟨ā⟩n[dh]ā s[v]. ku .. ///
-
-SHT 16 fragment 88 (IDP SHT 16/88)
-
-Lüders did not read A1; therefore his A1 is here A2
-
-A1 /// + + .. .. + + .. + + + ///
-
-2 /// + vipayogo santāp[e] + ///
-
-3 /// (vi)d(ū) ─ na hi upaj(jh)ā(ya) ///
-
-B1 /// (du)[ṣ]ṭa ─ ś(ā)p(a)mah[i]mā .. + + ///
-
-2 /// + hāye _ jiṇṇapokkha(riṇī) ///
-
-SHT 16 fragment 89 (IDP SHT 16/89)
-
-see fragment 23+50+89+112
-
-SHT 16 fragment 90 (IDP SHT 16/90)
-
-Lüders did not read B1; therefore his B1 is here B2 etc.
-
-A1 /// (u)pajjhāya _ yathā + ///
-
-2 /// + _ yady eṣa bha[v]. ///
-
-B1 /// + + + + + .y. + ///
-
-2 /// (mau)dga ─ ittha[ṃ] śreya ///
-
-3 /// eṣa duṣkaro na ma ///
-
-SHT 16 fragment 91 (IDP SHT 16/91)
-
-Side B different scribe
-
-A1 /// raṃ baṃmbhaṇa
-
-2 /// himāye
-
-B1 /// .. bandhanena
-
-2 /// mi bhotī na
-
-SHT 16 fragment 92 (IDP SHT 16/92)
-
-A1 /// + tam* _ pa[śy]. ///
-
-2 /// ddh. pavvajit(e) ///
-
-B1 /// .. tha _ ete ///
-
-2 /// (pu)ṇyakṣa[y](a) ///
-
-SHT 16 fragment 93 (IDP SHT 16/93)
-
-A1 /// + + .. .. janapari ///
-
-2 /// s[v]abhāvas(y)a ca kaḥ _ .u ///
-
-B1 /// .. .. .. kr. + + .. .. ///
-
-2 /// + .e[n]a [v]ā _ siddhārttho .. ///
-
-SHT 16 fragment 94 (IDP SHT 16/94)
-
-fragment found under SHT 810 fragment 346 [cf. SHT X (Erg.)]
-
-A2, B1: The akṣaras **[ṣ](ṭa)** and **du[ṣ](ṭa)** are missing to date, but see facsimile plate
-
-V
-
-A1 /// ccha _ chijjis[s]i ///
-
-2 /// ⟨⟨..⟩⟩ ye ─ [d](u)[ṣ](ṭa) ///
-
-B1 ///.. ruh. ss. ─ du[ṣ](ṭa ─) ///
-
-2 /// .. _ āyuś ca va .. ///
-
-SHT 16 fragment 95 (IDP SHT 16/95)
-
-A1 /// hihī _ aho sam. ///
-
-B1 /// dhar. nā(r)tthaḥ _ tac cāva .. ///
-
-SHT 16 fragment 96 (IDP SHT 16/96)
-
-most part of fragment 96 found under SHT 810 fragment 325 [cf. SHT X (Erg.)]
-
-the akṣara of B3 is missing to date, but see facsimile plate VI
-
-A1 /// + + [k]. ssa + + ///
-
-2 /// (du)[ṣ]ṭa ─ ba[m]bha(ṇa) ///
-
-3 /// + yavatu sā + ///
-
-B1 /// tthitāpi muni ///
-
-2 /// .. sahaka + ///
-
-3 /// + .. ma .. + ///
-
-SHT 16 fragment 97 (IDP SHT 16/97)
-
-see fragment 46+97
-
-SHT 16 fragment 98 (IDP SHT 16/98)
-
-original is missing to date, but see facimile plate VI
-
-A1 /// najano _ parija[ne] ///
-
-B1 /// .. [r](a)kṣati _ bhraṣṭa ///
-
-SHT 16 fragment 99 (IDP SHT 16/99)
-
-fragment found under SHT 810 fragment 354 [cf. SHT X (Erg.)]
-
-A1 /// .. m ātmano vyupa ///
-
-B1 /// raḥ ─ ataḥ pra[vi](śati) ///
-
-SHT 16 fragment 100 (IDP SHT 16/100)
-
-akṣaras in italics are missing to date, but see facsimile plate VI
-
-A1 /// hi vaya*ṅ (k)al[l]aṃ yeva* ///
-
-B1 /// + + + *.. .v. .th.* + .. + + .. ///
-
-2 /// (upa)jjhāya _ yathā tathā ///
-
-SHT 16 fragment 101 (IDP SHT 16/101)
-
-see fragment 26+64+68+75+101+119+120
-
-SHT 16 fragment 102 (IDP SHT 16/102)
-
-A1 /// .v. + + + + ///
-
-2 /// jike nṛtta .. ///
-
-3 /// .i .. .. .. ///
-
-B1 /// .. [t]u[t]. _ .. + ///
-
-2 /// parivattan[t]i ///
-
-3 /// + .. .. .. .. ///
-
-SHT 16 fragment 103 (IDP SHT 16/103)
-
-see fragment 13+103
-
-SHT 16 fragment 104 (IDP SHT 16/104)
-
-most part of fragment 104 found under SHT 810 fragment 339 [cf. SHT X (Erg.)]
-
-the akṣaras in italics are missing to date, but see plate VI
-
-A1 /// (pa)riṇataśu*bhaka(rma)* ///
-
-B1 /// .. [p]r(ā)[p]t(aca)*[k]ṣu[r].* ///
-
-SHT 16 fragment 105 (IDP SHT 16/30)
-
-see fragment 30
-
-SHT 16 fragment 106 (IDP SHT 16/106)
-
-akṣaras in italics are missing to date, but see facsimile plate VI
-
-A1 /// + + .. yojiya _ [s]e .. ///
-
-2 /// *[m]. t.ḥ* [k]e .ā .i + .. ///
-
-B1 /// *[khal]u* + + + + + ///
-
-2 /// + + [hṛ]dayaḥ śī[l]. ///
-
-3 /// + + .. .i .. .. .. .. ///
-
-SHT 16 fragment 107 (IDP SHT 16/107)
-
-A1 /// .. m. h. .y. ///
-
-2 /// l[o]kaḥ svas.e ///
-
-B1 /// _ sāṭaken. ///
-
-2 /// [s]o naccati ///
-
-SHT 16 fragment 108 (IDP SHT 16/108)
-
-A1 /// + d ete hi bha ///
-
-2 /// .. ti ca na ti ///
-
-B1 /// .. dharmmo vṛto .. ///
-
-2 /// s. royana .. ///
-
-SHT 16 fragment 109 (IDP SHT 16/109)
-
-original found under SHT 810 fragment 538 [cf. SHT X (Erg.)]
-
-A1 /// ..ḥ [ya]⟨⟨taḥ⟩⟩
-
-2 /// .. _ āgamanaṃ
-
-B1 /// .. patituñ carā
-
-2 /// śrama ─ praj(ñ)āto .i +
-
-SHT 16 fragment 110 (IDP SHT 16/110)
-
-original found under SHT 810 fragment 469 [cf. SHT X (Erg.)]
-
-A1 /// [sy]a na duḥkhinā ///
-
-B1 /// .. hati ─ nā(ya ─) ..
-
-SHT 16 fragment 111 (IDP SHT 16/111)
-
-A1 /// .. sarvv. laj(j)arikaṃ mallyānulepanā ///
-
-2 /// .. + + + + + + + .. .ā .ī ///
-
-B1 /// + + + + + + + + .. h. t. + ///
-
-2 /// m [i]va mal[i]nam iva _ vaddh[y]am iva ///
-
-3 /// + + + + + + + + + + ⟨⟨apitā⟩⟩ ///
-
-SHT 16 fragment 112 (IDP SHT 16/112)
-
-see fragment 23+50+89+112
-
-SHT 16 fragment 113 (IDP SHT 16/113)
-
-A1 /// ṇapariśrama it[i] ─ ///
-
-B1 /// .. vo eso _ tum(h)āk(aṃ) ///
-
-SHT 16 fragment 114 (IDP SHT 16/62+114)
-
-see fragment 62+114
-
-SHT 16 fragment 115 (IDP SHT 16/115)
-
-most part of the fragment found under SHT 810 fragment 427 [cf. SHT X (Erg.)]
-
-akṣaras in italics are missing to date, but see facsimile plate VI
-
-A1 /// *t*. rā*j*ag*ṛ*[h]. ..
-
-B1 /// *(ka)luṣaya* + ///
-
-2 /// .. titam. ///
-
-SHT 16 fragment 116 (IDP SHT 16/116): Aśvaghoṣa, Śāriputraprakaraṇa
-
-belongs to SHT 57a; see there, third fragment (in italics)
-
-SHT 16 fragment 117 (IDP SHT 16/117)
-
-original is missing
-
-A1 .. kam pekkha ─ ..
-
-B1 .. ṅ kappatha ─ ..
-
-SHT 16 fragment 118 (IDP SHT 16/118)
-
-original is missing
-
-A1 .. ham. ..
-
-2 .. ai bho ..
-
-B1 .. t. kena ..
-
-2 .. ya ─ ..
-
-SHT 16 fragment 119 (IDP SHT 16/119)
-
-see fragment 26+64+68+75+101+119+120
-
-SHT 16 fragment 120 (IDP SHT 16/120)
-
-see fragment 26+64+68+75+101+119+120
-
-SHT 57: Aśvaghoṣa, Śāriputraprakaraṇa, ed. Lüders SBAW 1911, pp. 390 392 (= Phil.Ind., pp.
-
-192 195)
-
-SHT 57a + SHT 16 fragment 116 (in italics) (Lüders SBAW 1911, pp. 390f.: C1 (= Phil.Ind., pp. 192f.);
-
-restored text according to SHT 16/26(+64+68+75+101+119+120); fol. .. .. (on recto)
-
-akṣaras in bold not read by Lüders
-
-r1 + + + + .y. + + + + .. c[ā]nnyadṛ[ṣ]ṭi[to] de[h]. + + (bud)dh(a ─) [u](patiṣya) /// + .. .. + + + + + + + + .. + + + +
-
-2 .. bhāvaḥ a[tha] + + + + + [ṣa]yā buddhitapasām ṛddhayaḥ // + + + + + + + + + + + + + + + + + + + + (ñ ca vāyoḥ) [ā]tme(śvaraddh)yānabalena kuryyur na yoginā[ṃ]
-
-3 duṣkaram asti (k)i(ñcit ─) [ś]āri ─ tasmād ātmasaṃ(s)ā(ra)sya ka + + + + + + + + + (buddhaḥ) [// u](patiṣ)y(a) .. + + + + [ry]yam utta(mav)āryyaṃ municaryyam avinivāryyavī
-
-4 ryyam āryam* [v]iga[ta] .. + + + bhayadaṃ śaraṇam a**ha[m] a[ra] ..** + + + + + + + + + *[ma]ti ─ buddha ─ svāga[ta]ṃ* + + + + nauẖkarṇ[ṇ]adhārāya bhaviṣyate dharmasenapata[ye]
-
-v1 maudga // mohāndhasya (janasya) [d](a)[r]śanakaraṃ naṣṭasya sa**[ṃj]ñ[āk](a)[r].** + + + + + + + + + *[s]ya saṃvi[t]karam* mṛ* + + + + .. kṣ. .. .. .. (j)ñ(ā)n(a)ppr(a)t(i)ṣṭh(ā)k(a)r(aṃ) v(a)nd(e) .. .. (śā)[rī] ─
-
-2 [ka]bodhanakaraṃ ś[r]eya .. + + .. ram* ⟨─⟩ buddha ─ svāgataṃ bh**ā[v]i[ne] vi ..** + + + + + + + *[ṛ]d[dh]ivikalpeśvarāya* + + + + ṣa ─ tṛ[bh]iś śiṣyaiḫ parivṛtaḥ śobhate municandramāḥ
-
-3 .. .. .. [n]. tr[i] .. + + + + + [y]ukta iva candramāḥ bu(d)dh(a ─) upati[ṣ](ya) + + + + + + + + + + + + + + + + + + + + [n]āma j. .. + .. bbhyantaraṃ varṣaśatān na bhaviṣyatīty e
-
-4 + + .. [pr]. .. .. .. .. + + + .. bbhya etān tāvad viśuddhasya manaso rā(gam alpena yatnena) + + + + + + + + + + + + + nāsaṃ .e + kṣāt parāṃmukhībhūtaḥ pratipadyate śre
-
-5 + + + + + + + + + + + .. y[uvābhyā]ṃ .. .. + + + .. .. + + + + + + + + + + + + + + + + + + + + .. .. + + + + + .. .. .. .. .o .e .. + + +
-
-SHT 57b
-
-ed. Lüders SBAW 1911, p. 391: C2 (= Phil.Ind., pp. 193f.)
-
-restored text according to SHT 16/26(+64+68+75+101+119+120)
-
-bold akṣara marks the beginning of the line
-
-r1 .. .. .. .. .. + + + + + + + + + + .. .. .. + + + + + + .. .. .. .. khi .. + + + + + + + + + + +
-
-2 (r davāgniparigatam i**va**) [nīḷa]dru[ma](ṃ ga)[ganata](la)vipp[ra](sthi)[tasya] śakuner ādīptaṃ trai(lo)ky(a)m .. .. .y. .o .. kva + + + + + riniṣpa .. [s]. ..
-
-3 + + reva .. .. .. .. .. .. .. (su)[khā](nā)[m atṛptikara]ṇāṃ paridāhā[tmakānām ā] .. .. + + + + .. caritaḥ ─ ..
-
-4 .. .. .. madhughṛtā[meddhyapay]. + + + + + + + .. spṛṣṭaṃ [yat tat priya]m api dahaty apriya .. + + + + [h]. tty eva viṣa ..
-
-5 .. [na] eva viṣa[y]. + + + + + + + + + + + + [śar]ī[r]e .. [pradahati madāji] .. [ma] .. .. + + + + + .. .. .ām. ..
-
-v1 .. .y. .. .. .. + + + + + + + + + + .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. + + + + + .. .. .. .. .. ..
-
-2 .. [ya] .[ena] samya[g a]bhihitam* + + + + + [h]. bhṛgu[sa]ttam[o] .. [nibhṛtair yattā] .. .. .ai .. + + + + + .. .. .. .. .. ..
-
-3 .. .. [k]ṛ[ta]ṃ bhṛśaviṣai spṛ(ṣ)ṭ(aṃ yathā)śīviṣaiḥ ─ buddha ─ .. .. .. .. .. .. .. .. .. + + + + + .. .. .. .. .. ..
-
-4 .. .. .. ddhi .ṛ .. [etad] api pū(rva)[karmmasaṃ]skṛta[yor anahaṅ kṛta]yor yuvayor a + + + + + + .ā .. .. .. ..
-
-5 .. [tpa]tti .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. no .. .. .. .. .. + + + + + + .. .. .. .. ..
-
-A small fragment mounted between the glass plates at the right side:
-
-Aa /// .. .. .[o] .. ///
+A small fragment mounted between the glass plates at the right side: Aa /// .. .. .[o] .. ///
 
 Ba /// .. [v]. [g]. .. ///
 
 b /// + + .. + ///
 
-SHT 57c
+SHT 57c ed. Lüders SBAW 1911, pp. 391f.: C4 (= Phil.Ind., pp. 194f.); fol. .. 7 (on recto) original in Museum für Asiatische Kunst (III 27); facsimile in Lüders SBAW 1911 bold akṣara marks the beginning of a line va .. .. nno bhāvāt\* so .. [kṣi] .. y. .. nopā .. .. .. e[vaṃ hi] sati [i]\(da)[n] tu yat[n]ena jñā[yatāṃ] .. .. .. .. .. .. he ki(ñ)c. + .. + .. .. yy. .. .. na [hi] + + + .. .. .. .. .. .. .. + (śa)**rī**[ra]nirmuktam ā[tma]sa[ṃ]jñakam buddhis[au]kṣmyaṃ tat\* ─ sūkṣmatvāc caiva doṣāṇām avyāpārāc ca cetasaḥ (d)[⟨ī⟩]\(rghatvā)[d ā]yuṣaś caiva mokṣa(s tu) [pa]rikalpyate ─ śāri ─ (bhaga)van\* asya dharmasya + .. .. .. thātma[#]grāhe sata @read sati@@ na naiṣṭhikī nirvṛttir @read nirvṛtir@@ bhavati nairātmyādarśanāc ca bhavati tadyathā [nadī]srotaso varttamāna[sya] pra[t]yu .. [śya] .e .. .. ddhya + (a)sminn uparate 'syo + .. prāptaṃ tac ca yathā nimnagatam bhavati tatrādau srota uparataṃ vinaṣ[ṭ]am iti [bhava]ti [evam a]s. .. .ā ..ṃ śarī[r]endriy. + buddhisrotaso varttamā[na]\(sya) bhagavatādhi[ga] + ve kalyaṃ kriyata tatkṛto 'hetukasya notpadyate bīj⟨o⟩daka⟨ṃ⟩ p[ṛ]thiv(ya)r(t).ṃ .ai .. .. .[eva]ṅ.. ..[ḥ] tasmin na .. .. .[ya]mān. .. .. .. .. + + + [a]smiṃ vi(naṣṭe mukta iti niścayaḥ kṛtaḥ) karmmā @read karmma@@ kṣetram bījam utpatticetas tṛṣṇā kledacchādanañ cā[p]y [ava]\(ndh)ya(ṃ) [e]\(vaṃ lo)[k]\(aḥ) [s]\(as)y(a)[v]\(a)j j[ā]yamāno jñānāditye + + + + + + t. ─ [b]\(uddhaḥ ─) + (gatena mārgeṇa)
 
-ed. Lüders SBAW 1911, pp. 391f.: C4 (= Phil.Ind., pp. 194f.); fol. .. 7 (on recto)
-
-original in Museum für Asiatische Kunst (III 27); facsimile in Lüders SBAW 1911
-
-bold akṣara marks the beginning of a line
-
-r1 va .. .. nno bhāvāt* so .. [kṣi] .. y. .. nopā .. .. .. e[vaṃ hi] sati [i](da)[n] tu yat[n]ena jñā[yatāṃ] .. .. .. .. .. .. he ki(ñ)c. + .. + .. .. yy. .. .. na [hi] + + + .. .. .. .. .. .. .. +
-
-2 (śa)**rī**[ra]nirmuktam ā[tma]sa[ṃ]jñakam buddhis[au]kṣmyaṃ tat* ─ sūkṣmatvāc caiva doṣāṇām avyāpārāc ca cetasaḥ (d)[⟨ī⟩](rghatvā)[d ā]yuṣaś caiva mokṣa(s tu) [pa]rikalpyate ─ śāri ─ (bhaga)van* asya dharmasya +
-
-3 .. .. .. thātma[#]grāhe sata @read sati@@ na naiṣṭhikī nirvṛttir @read nirvṛtir@@ bhavati nairātmyādarśanāc ca bhavati tadyathā [nadī]srotaso varttamāna[sya] pra[t]yu .. [śya] .e .. .. ddhya + (a)sminn uparate 'syo +
-
-4 .. prāptaṃ tac ca yathā nimnagatam bhavati tatrādau srota uparataṃ vinaṣ[ṭ]am iti [bhava]ti [evam a]s. .. .ā ..ṃ śarī[r]endriy. + buddhisrotaso varttamā[na](sya) bhagavatādhi[ga] +
-
-5 ve kalyaṃ kriyata tatkṛto 'hetukasya notpadyate bīj⟨o⟩daka⟨ṃ⟩ p[ṛ]thiv(ya)r(t).ṃ .ai .. .. .[eva]ṅ.. ..[ḥ] tasmin na .. .. .[ya]mān. .. .. .. .. + + + [a]smiṃ vi(naṣṭe mukta iti niścayaḥ kṛtaḥ)
-
-v1 karmmā @read karmma@@ kṣetram bījam utpatticetas tṛṣṇā kledacchādanañ cā[p]y [ava](ndh)ya(ṃ) [e](vaṃ lo)[k](aḥ) [s](as)y(a)[v](a)j j[ā]yamāno jñānāditye + + + + + + t. ─ [b](uddhaḥ ─) + (gatena mārgeṇa)
-
-2 vinītayor ya[t]i#dharmmeṇa kṛtaparikarmmaṇoḥ asmāt siddhāntapprativedhād uddhṛtavividhadṛṣ[ṭ]i[śa]lyayo[ḥ] ś[u]d[dha]manasor yuva(yo)ḥ yad e ..ṃ + dhavā[di]jñā[nasyā] .. @reading dhavā[vi]jñā[nasyā] is also possible@@
-
-3 śiṣṭaṃ duẖkhaṃ sro#tasi nirvvāṇasya varttate tat* ─ ataḥ paraṃ jñānam idaṃ yatendriyau nirantaram bhāvayatuṃ @read bhāvayituṃ@@ vimuktaye śi .. su bhikṣ⟨ā⟩m akhilām aka + + nirāmay[au pā]tu +
-
-4 sarve & // śāriputraprakaraṇe navamo 'ṅkaḥ 9 āryyasuvarṇṇākṣiputrasyāryyāśvaghoṣasya kṛtiś śāradvatīputrapprakaraṇaṃ samāptaṃ [sa]māptāni cāṅkāni nava + .. gyam anu[ṣṭubhe] ccha ..
+vinītayor ya[t]i#dharmmeṇa kṛtaparikarmmaṇoḥ asmāt siddhāntapprativedhād uddhṛtavividhadṛṣ[ṭ]i[śa]lyayo[ḥ] ś[u]d[dha]manasor yuva(yo)ḥ yad e ..ṃ + dhavā[di]jñā[nasyā] .. @reading dhavā[vi]jñā[nasyā] is also possible@@  
+śiṣṭaṃ duẖkhaṃ sro#tasi nirvvāṇasya varttate tat\* ─ ataḥ paraṃ jñānam idaṃ yatendriyau nirantaram bhāvayatuṃ @read bhāvayituṃ@@ vimuktaye śi .. su bhikṣ⟨ā⟩m akhilām aka + + nirāmay[au pā]tu +  
+sarve & // śāriputraprakaraṇe navamo 'ṅkaḥ 9 āryyasuvarṇṇākṣiputrasyāryyāśvaghoṣasya kṛtiś śāradvatīputrapprakaraṇaṃ samāptaṃ [sa]māptāni cāṅkāni nava + .. gyam anu[ṣṭubhe] ccha ..

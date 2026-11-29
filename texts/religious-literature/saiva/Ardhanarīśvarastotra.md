@@ -3,6 +3,7 @@ title: Ardhanarīśvarastotra
 category: Religious Literature / Saiva
 section: Religious Literature / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_kalhaNa-ardhanarIzvarastotra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kalhaNa-ardhanarIzvarastotra.xml
@@ -11,64 +12,63 @@ contributors:
 - 'data entry: Walter Slaje'
 - 'contribution to GRETIL: Walter Slaje'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskirt -- Religious Literature -- Śaiva
 ---
 
 # Ardhanarīśvarastotra
 
-bhālaṃ vahniśikhāṅkitaṃ dadhad adhiśrotraṃ vahan saṃbhṛta-krīḍatkuṇḍalijṛmbhitaṃ jaladhijacchāyācchakaṇṭhacchaviḥ /  
-vakṣo bibhrad ahīnakañcukacitaṃ baddhāṅganārdhasya vo bhāgaḥ puṃgavalakṣmaṇo 'stu yaśase vāmo 'tha vā dakṣiṇaḥ //
+bhālaṃ vahniśikhāṅkitaṃ dadhad adhiśrotraṃ vahan saṃbhṛtakrīḍatkuṇḍalijṛmbhitaṃ jaladhijacchāyācchakaṇṭhacchaviḥ /  
+vakṣo bibhrad ahīnakañcukacitaṃ baddhāṅganārdhasya vo bhāgaḥ puṃgavalakṣmaṇo 'stu yaśase vāmo 'tha vā dakṣiṇaḥ // 1 //
 
 vāme sāñjanam akṣi dakṣiṇadiśi śyāmāyamāno galaḥ pāṇau tiṣṭhati darpaṇo 'tra mukuṭe 'mutra sthitaś candramāḥ /  
-tan māteyam ayaṃ piteti sucirāt sapratyabhijñaṃ śanair yasyotsaṅgam agād guho bhavatu vaḥ prītyai sa gaurīśvaraḥ //
+tan māteyam ayaṃ piteti sucirāt sapratyabhijñaṃ śanair yasyotsaṅgam agād guho bhavatu vaḥ prītyai sa gaurīśvaraḥ // 2 //
 
 muñcebhājinam asya kumbhakuhare muktāḥ kucāgrocitāḥ kiṃ bhālajvalanena kajjalam ataḥ kāryaṃ tavākṣṇoḥ kṛte /  
-saṃdhāne vapurardhayor bhagavator itthaṃ niṣedhe 'py aheḥ kartavye priyayottarānusaraṇodyukto haraḥ pātu vaḥ //
+saṃdhāne vapurardhayor bhagavator itthaṃ niṣedhe 'py aheḥ kartavye priyayottarānusaraṇodyukto haraḥ pātu vaḥ // 3 //
 
 vihitam ajagośṛṅgāgrābhyāṃ dhanur ghaṭitaṃ tathā narakaraṭinor dehārdhābhyāṃ gaṇaṃ parigṛhṇataḥ /  
-dvividharacanāvāllabhyānāṃ nidher ucitā vibhor jayati laṭabhāpuṃbhāgābhyāṃ śarīravinirmitiḥ //
+dvividharacanāvāllabhyānāṃ nidher ucitā vibhor jayati laṭabhāpuṃbhāgābhyāṃ śarīravinirmitiḥ // 4 //
 
 nedaṃ parṇasamīraṇāśanatapomāhātmyam ukṣoragau paśyaitāv ata eva saṃprati kṛtau tanmātravṛttī bahiḥ /  
-premṇaivārdham idaṃ carācaraguroḥ prāpeyam ātmastutīr itthaṃ devavadhūmukhāc chrutisukhāḥ śṛṇvaty aparṇāvatāt //
+premṇaivārdham idaṃ carācaraguroḥ prāpeyam ātmastutīr itthaṃ devavadhūmukhāc chrutisukhāḥ śṛṇvaty aparṇāvatāt // 5 //
 
 kāpy eteṣu ruciḥ kaceṣu phaṇināṃ puṃskokilasyeva te gobhiḥ kaṇṭhataṭasya hṛṣyati puro dṛk paśya cakṣuḥśruteḥ /  
-saṃdhāne 'bhinave mitho bhagavator jihvāpṛthakspandinī bhinnārthāṃ sadṛśākṣarām api vadanty evaṃ giraṃ pātu vaḥ //
+saṃdhāne 'bhinave mitho bhagavator jihvāpṛthakspandinī bhinnārthāṃ sadṛśākṣarām api vadanty evaṃ giraṃ pātu vaḥ // 6 //
 
 dātuṃ vāñchati dakṣiṇe 'pi nayane vāmaḥ karaḥ kajjalaṃ bhaujaṅgaṃ ca bhuje 'ṅgadaṃ ghaṭayituṃ vāme 'pi vāmetaraḥ /  
-itthaṃ svaṃ svam aśikṣitaṃ bhagavator ardhaṃ vapuḥ paśyatoḥ sādhārasmitalāñchitaṃ diśatu vo vaktraṃ manovāñchitam //
+itthaṃ svaṃ svam aśikṣitaṃ bhagavator ardhaṃ vapuḥ paśyatoḥ sādhārasmitalāñchitaṃ diśatu vo vaktraṃ manovāñchitam // 7 //
 
 gāḍhāliṅgana maṅgalaṃ bhavatu te svasty astu vaś cāṭavaḥ kiṃ brūmaḥ priyayā vilāsakalaha śraddheya evāsi na /  
-ity ukte nibiḍapravāsacakitair yāvad guṇaiḥ sthīyate saṃghaṭṭaḥ śivayoḥ sa tāvad adhikaspaṣṭaḥ śivāyāstu vaḥ //
+ity ukte nibiḍapravāsacakitair yāvad guṇaiḥ sthīyate saṃghaṭṭaḥ śivayoḥ sa tāvad adhikaspaṣṭaḥ śivāyāstu vaḥ // 8 //
 
 tad ardhanārīśvaramūrdharatnam ardhaṃ vidhor astu samṛddhaye vaḥ /  
-yad adrikanyāvadanātirikta-dvitīyabhāgabhramam ātanoti //
+yad adrikanyāvadanātiriktadvitīyabhāgabhramam ātanoti // 9 //
 
 tadvītavyatirekam adritanayādehena miśrībhavan niṣpratyūham iha vyapohatu vapuḥ sthāṇor abhadrāṇi vaḥ /  
-veṇyā bhogivadhūśarīrakuṭilaśyāmatviṣā veṣṭitā jūṭāher api yatra bhāti dayitāmūrtyeva pṛktā tanuḥ //
+veṇyā bhogivadhūśarīrakuṭilaśyāmatviṣā veṣṭitā jūṭāher api yatra bhāti dayitāmūrtyeva pṛktā tanuḥ // 10 //
 
 prauḍhāḥ kañcukino jaradvṛṣavaraḥ kubjas tuṣāradyutir nityāpto 'pi bahiṣkṛtaḥ parikaraḥ so 'yaṃ samasto 'py aho /  
-ardhād yadvasatīkṛtād bhagavatā cāritracaryāvidā sā bhidyād duritaṃ carācaraguror antaḥpuraṃ pārvatī //
+ardhād yadvasatīkṛtād bhagavatā cāritracaryāvidā sā bhidyād duritaṃ carācaraguror antaḥpuraṃ pārvatī // 11 //
 
 līlodyānavanaśmaśānagamane svecchāparādhīnayoḥ samyaksāmbaratādigambaradaśāsavrīḍanirvrīḍayoḥ /  
-paryāptātularāmaṇīyakamahāśrībhairavākārayoḥ kṣemaṃ vaḥ śivayoḥ samāsamadṛśor diśyād acintyaṃ vapuḥ //
+paryāptātularāmaṇīyakamahāśrībhairavākārayoḥ kṣemaṃ vaḥ śivayoḥ samāsamadṛśor diśyād acintyaṃ vapuḥ // 12 //
 
 cūḍendor iva rociṣā mukulitaṃ vātāyanābhaṃ śriyaḥ pānārthaṃ pariṣevitaṃ madhukarākāraiḥ kumārānanaiḥ /  
-aunnatyād adhivāsya vaktrapavanair ghrāṇopayogīkṛtaṃ kasyorojasarojam asti na manastoṣāya gaurīśayoḥ //
+aunnatyād adhivāsya vaktrapavanair ghrāṇopayogīkṛtaṃ kasyorojasarojam asti na manastoṣāya gaurīśayoḥ // 13 //
 
 ardhaṃ snigdhavimugdham iddhahutabhugdigdhaṃ tathārdhaṃ jagat pāyād īśvarayos tad akṣi tilakasthānasthitaṃ vīkṣya yat /  
-krīḍākarmaṇi kārmukaṃ karatale kartuṃ kirīṭendunā sotsekaś ca nirutsukaś ca yugapad devaḥ smaro jāyate //
+krīḍākarmaṇi kārmukaṃ karatale kartuṃ kirīṭendunā sotsekaś ca nirutsukaś ca yugapad devaḥ smaro jāyate // 14 //
 
 vyālā vāyubhujas tṛṇeḍhi ca tṛṇāny ukṣā bubhukṣāturo niṣkaupīnapaṭaḥ kuṭumbabharaṇo kiṃ tv asmi cintākulaḥ /  
-daurgatyād iti piṇḍam ekam akarod gaurīśarūpeṇa yo yaś cābhīṣṭaphalapradas trijagataḥ kasmaicid asmai namaḥ //
+daurgatyād iti piṇḍam ekam akarod gaurīśarūpeṇa yo yaś cābhīṣṭaphalapradas trijagataḥ kasmaicid asmai namaḥ // 15 //
 
 jyāghoṣair badhirīkaroti kakubho bāhū muhuḥ paśyati svasya svena vikatthate racayati proccaistarāṃ tarjanīm /  
-yasmin kevalam eva kelirabhasāj jāte 'rdhanārīśvare vīraṃmanyatayā sa manmathabhaṭo vātūlitas taṃ stumaḥ //
+yasmin kevalam eva kelirabhasāj jāte 'rdhanārīśvare vīraṃmanyatayā sa manmathabhaṭo vātūlitas taṃ stumaḥ // 16 //
 
 vapuḥkhaṇḍe khaṇḍaḥ prativasati śailendraduhituḥ śikhaṇḍe khaṇḍenduḥ svayam api vibhuḥ khaṇḍaparaśuḥ /  
-tathāpi pratyagraṃ śaraṇam upayātaṃ prati vibhor akhaṇḍo vyāpāro jagati karuṇāyā vijayate //
+tathāpi pratyagraṃ śaraṇam upayātaṃ prati vibhor akhaṇḍo vyāpāro jagati karuṇāyā vijayate // 17 //
 
 premnārdhaṃ vapuṣo vilokya militaṃ devyā samaṃ svāmino maulau yasya niśāpatir nagasutāveṇīniśāmiśritaḥ /  
-āste svāmyanuvartanārtham iva tat kṛtvā vapuḥ khaṇḍitaṃ deyād advayabhāvanāṃ sa bhagavān devo 'rdhanārīśvaraḥ //
+āste svāmyanuvartanārtham iva tat kṛtvā vapuḥ khaṇḍitaṃ deyād advayabhāvanāṃ sa bhagavān devo 'rdhanārīśvaraḥ // 18 //

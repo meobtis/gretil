@@ -3,93 +3,51 @@ title: Arthaśāstra
 category: Sastra / Arthasastra
 section: Sastra / Arthasastra
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_kauTilya-arthazAstra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauTilya-arthazAstra.xml
 author: Kauṭilya
-source_edition: 'R. P. Kangle''s edition: The Kauṭilīya Arthaśāstra, A critical Edtion
-  with a Glossary, Second edition, University of Bombay 1969.'
+source_edition: 'R. P. Kangle''s edition: The Kauṭilīya Arthaśāstra, A critical Edtion with a Glossary, Second edition, University of Bombay 1969.'
 contributors:
 - 'data entry: Muneo Tokunaga'
 - 'contribution to GRETIL: Muneo Tokunaga'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Arthaśāstra
 ---
 
 # Arthaśāstra
 
-(1) Members of a compound are separated by periods.
-
-(2) External sandhi is decomposed with ^.
-
-(3) Prose sections are subdivided by a,b,c, etc..
+(1) Members of a compound are separated by periods. (2) External sandhi is decomposed with ^. (3) Prose sections are subdivided by a,b,c, etc..
 
 = Kauṭilīya.artha.śāstraṃ =
 
-(Book.1: Concerning the topic of training)
-
-(Chap..1: Enumeration of sections and books)
-
-oṃ.namaḥ.śukra.bṛhaspatibhyāṃ --
-
-KAZ01.1.01/.pṛthivyā lābhe pālane ca yāvanty artha.śāstrāṇi pūrva.ācāryaiḥ prasthāpitāni prāyaśas tāni saṃhṛtya^ekam idam artha.śāstraṃ kṛtam //
+(Book.1: Concerning the topic of training) (Chap..1: Enumeration of sections and books) oṃ.namaḥ.śukra.bṛhaspatibhyāṃ -- KAZ01.1.01/.pṛthivyā lābhe pālane ca yāvanty artha.śāstrāṇi pūrva.ācāryaiḥ prasthāpitāni prāyaśas tāni saṃhṛtya^ekam idam artha.śāstraṃ kṛtam //
 
 KAZ01.1.02/ tasya^ayaṃ prakaraṇa.adhikaraṇa.samuddeśaḥ //
 
-KAZ01.1.03a/ vidyā.samuddeśaḥ, vṛddha.samuddeśaḥ, indriya.jayaḥ, amātya.utpattiḥ, mantri.purohita.utpattiḥ, upadhābhiḥ śauca.aśauca.jñānam amātyānām, - -
+KAZ01.1.03a/ vidyā.samuddeśaḥ, vṛddha.samuddeśaḥ, indriya.jayaḥ, amātya.utpattiḥ, mantri.purohita.utpattiḥ, upadhābhiḥ śauca.aśauca.jñānam amātyānām, - - KAZ01.1.03b/ gūḍha.puruṣa.praṇidhiḥ, sva.viṣaye kṛtya.akṛtya.pakṣa.rakṣaṇam, para.viṣaye kṛtya.akṛtya.pakṣa.upagrahaḥ, - KAZ01.1.03c/ mantra.adhikāraḥ, dūta.praṇidhiḥ, rāja.putra.rakṣaṇam, aparuddha.vṛttam, aparuddhe vṛttiḥ, rāja.praṇidhiḥ, niśānta.praṇidhiḥ, ātma.rakṣitakam, --, iti vinaya.adhikārikaṃ prathamam adhikaraṇam //
 
-KAZ01.1.03b/ gūḍha.puruṣa.praṇidhiḥ, sva.viṣaye kṛtya.akṛtya.pakṣa.rakṣaṇam, para.viṣaye kṛtya.akṛtya.pakṣa.upagrahaḥ, -
+KAZ01.1.04a/ janapada.niveśaḥ, bhūmic.chidra.apidhānam, durga.vidhānam, durga.niveśaḥ, samnidhātṛ.nicaya.karma, samāhartṛ.samudaya.prasthāpanam, akṣa.paṭale gāṇanikya.adhikāraḥ, - KAZ01.1.04b/ samudayasya yukta.apahṛtasya pratyānayanam, upayukta.parīkṣā, śāsana.adhikāraḥ, kośa.praveśya.ratna.parīkṣā, ākara.karma.anta.pravartanam, akṣa.śālāyāṃ suvarṇa.adhyakṣaḥ - KAZ01.1.04c/ viśikhāyāṃ sauvarṇika.pracāraḥ, koṣṭha.āgāra.adhyakṣaḥ, paṇya.adhyakṣaḥ, kupya.adhyakṣaḥ, āyudha.adhyakṣaḥ, tulā.māna.pautavam, - KAZ01.1.04d/ deśa.kāla.mānam, śulka.adhyakṣaḥ, sūtra.adhyakṣaḥ, sīta.adhyakṣaḥ, surā.adhyakṣaḥ, sūna.adhyakṣaḥ, gaṇikā.adhyakṣaḥ, - KAZ01.1.04e/ nāv.adhyakṣaḥ, go.adhyakṣaḥ, aśva.adhyakṣaḥ, hasty.adhyakṣaḥ, ratha.adhyakṣaḥ, patty.adhyakṣaḥ, senā.pati.pracāraḥ, mudrā.adhyakṣaḥ, vivīta.adhyakṣaḥ, samāhartṛ.pracāraḥ, - KAZ01.1.04f/ gṛha.patika.vaidehaka.tāpasa.vyañjanāḥ praṇidhayaḥ, nāgarika.praṇidhiḥ -- ity adhyakṣa.pracāro dvitīyam adhikaraṇam //
 
-KAZ01.1.03c/ mantra.adhikāraḥ, dūta.praṇidhiḥ, rāja.putra.rakṣaṇam, aparuddha.vṛttam, aparuddhe vṛttiḥ, rāja.praṇidhiḥ, niśānta.praṇidhiḥ, ātma.rakṣitakam, --, iti vinaya.adhikārikaṃ prathamam adhikaraṇam //
+KAZ01.1.05a/ vyavahāra.sthāpanā, vivāda.pada.nibandhaḥ, vivāha.samyuktam, dāya.vibhāgaḥ, vāstukam, samayasya anapākarma, ṛṇa.adānam, aupanidhikam, dāsa.karma.kara.kalpaḥ, - KAZ01.1.05b/ sambhūya samutthānam, vikrīta.krīta.anuśayaḥ, dattasya anapākarma, asvāmi.vikrayaḥ, sva.svāmi.sambandhaḥ, sāhasam, vāk.pāruṣyam, daṇḍa.pāruṣyam, dyūta.samāhvayam, prakīrṇakaṃ - iti, dharma.sthīyaṃ tṛtīyam adhikaraṇam //
 
-KAZ01.1.04a/ janapada.niveśaḥ, bhūmic.chidra.apidhānam, durga.vidhānam, durga.niveśaḥ, samnidhātṛ.nicaya.karma, samāhartṛ.samudaya.prasthāpanam, akṣa.paṭale gāṇanikya.adhikāraḥ, -
-
-KAZ01.1.04b/ samudayasya yukta.apahṛtasya pratyānayanam, upayukta.parīkṣā, śāsana.adhikāraḥ, kośa.praveśya.ratna.parīkṣā, ākara.karma.anta.pravartanam, akṣa.śālāyāṃ suvarṇa.adhyakṣaḥ -
-
-KAZ01.1.04c/ viśikhāyāṃ sauvarṇika.pracāraḥ, koṣṭha.āgāra.adhyakṣaḥ, paṇya.adhyakṣaḥ, kupya.adhyakṣaḥ, āyudha.adhyakṣaḥ, tulā.māna.pautavam, -
-
-KAZ01.1.04d/ deśa.kāla.mānam, śulka.adhyakṣaḥ, sūtra.adhyakṣaḥ, sīta.adhyakṣaḥ, surā.adhyakṣaḥ, sūna.adhyakṣaḥ, gaṇikā.adhyakṣaḥ, -
-
-KAZ01.1.04e/ nāv.adhyakṣaḥ, go.adhyakṣaḥ, aśva.adhyakṣaḥ, hasty.adhyakṣaḥ, ratha.adhyakṣaḥ, patty.adhyakṣaḥ, senā.pati.pracāraḥ, mudrā.adhyakṣaḥ, vivīta.adhyakṣaḥ, samāhartṛ.pracāraḥ, -
-
-KAZ01.1.04f/ gṛha.patika.vaidehaka.tāpasa.vyañjanāḥ praṇidhayaḥ, nāgarika.praṇidhiḥ -- ity adhyakṣa.pracāro dvitīyam adhikaraṇam //
-
-KAZ01.1.05a/ vyavahāra.sthāpanā, vivāda.pada.nibandhaḥ, vivāha.samyuktam, dāya.vibhāgaḥ, vāstukam, samayasya anapākarma, ṛṇa.adānam, aupanidhikam, dāsa.karma.kara.kalpaḥ, -
-
-KAZ01.1.05b/ sambhūya samutthānam, vikrīta.krīta.anuśayaḥ, dattasya anapākarma, asvāmi.vikrayaḥ, sva.svāmi.sambandhaḥ, sāhasam, vāk.pāruṣyam, daṇḍa.pāruṣyam, dyūta.samāhvayam, prakīrṇakaṃ - iti, dharma.sthīyaṃ tṛtīyam adhikaraṇam //
-
-KAZ01.1.06a/ kāru.kara.kṣaṇam, vaidehaka.rakṣaṇam, upanipāta.pratīkāraḥ, gūḍha.ājīvināṃ rakṣā, siddha.vyañjanair māṇava.prakāśanam, śaṅkā.rūpa.karma.abhigrahaḥ, -
-
-KAZ01.1.06b/ āśu.mṛtaka.parīkṣā, vākya.karma.anuyogaḥ, sarva.adhikaraṇa.rakṣaṇaṃ -
-
-KAZ01.1.06c/ eka.aṅga.vadha.niṣkrayaḥ, śuddhaś citraś ca daṇḍa kalpaḥ, kanyā.prakarma, aticāra.daṇḍāḥ - iti kaṇṭaka.śodhanaṃ caturtham adhikaraṇam //
+KAZ01.1.06a/ kāru.kara.kṣaṇam, vaidehaka.rakṣaṇam, upanipāta.pratīkāraḥ, gūḍha.ājīvināṃ rakṣā, siddha.vyañjanair māṇava.prakāśanam, śaṅkā.rūpa.karma.abhigrahaḥ, - KAZ01.1.06b/ āśu.mṛtaka.parīkṣā, vākya.karma.anuyogaḥ, sarva.adhikaraṇa.rakṣaṇaṃ - KAZ01.1.06c/ eka.aṅga.vadha.niṣkrayaḥ, śuddhaś citraś ca daṇḍa kalpaḥ, kanyā.prakarma, aticāra.daṇḍāḥ - iti kaṇṭaka.śodhanaṃ caturtham adhikaraṇam //
 
 KAZ01.1.07/ dāṇḍakarmikam, kośa.abhisaṃharaṇam, bhṛtya.bharaṇīyam, anujīvi.vṛttam, samaya.ācārikam, rājya.pratisaṃdhānam, eka.aiśvaryaṃ - iti yoga.vṛttaṃ pañcamam adhikaraṇam //
 
 KAZ01.1.08/ prakṛti.sampadaḥ, śama.vyāyāmikaṃ - iti maṇḍala.yoniḥ ṣaṣṭham adhikaraṇam //
 
-KAZ01.1.09a/ ṣāḍguṇya.samuddeśaḥ, kṣaya.sthāna.vṛddhi.niścayaḥ, saṃśraya.vṛttiḥ, samahīna.jyāyasāṃ guṇa.abhiniveśaḥ, hīna.saṃdhayaḥ, vigṛhya āsanam, saṃdhāya āsanam, vigṛhya yānam, saṃdhāya yānam, -
-
-KAZ01.1.09b/ sambhūya prayāṇam, yātavya.amitrayor abhigraha.cintā, kṣaya.lobha.virāga.hetavaḥ prakṛtīnām, sāmavāyika.viparimarśaḥ, -
-
-KAZ01.1.09c/ saṃhita prayāṇikam, paripaṇita.aparipaṇita.apasṛtāḥ saṃdhayaḥ, dvaidhī.bhāvikāḥ saṃdhi.vikramāḥ, yātavya.vṛttiḥ, anugrāhya.mitra.viśeṣāḥ, -
-
-KAZ01.1.09d/ mitra.hiraṇya.bhūmi.karma.saṃdhayaḥ, pārṣṇi.grāha.cintā, hīna.śakti.pūraṇam, balavatā vigṛhya uparodha.hetavaḥ, daṇḍa.upanata.vṛttam, -
-
-KAZ01.1.09e/ daṇḍa.upanāyi.vṛttam, saṃdhi.karma, samādhi.mokṣaḥ, madhyama.caritam, udāsīna.caritam, maṇḍala.caritaṃ - iti ṣāḍguṇyaṃ saptamam adhikaraṇam //
+KAZ01.1.09a/ ṣāḍguṇya.samuddeśaḥ, kṣaya.sthāna.vṛddhi.niścayaḥ, saṃśraya.vṛttiḥ, samahīna.jyāyasāṃ guṇa.abhiniveśaḥ, hīna.saṃdhayaḥ, vigṛhya āsanam, saṃdhāya āsanam, vigṛhya yānam, saṃdhāya yānam, - KAZ01.1.09b/ sambhūya prayāṇam, yātavya.amitrayor abhigraha.cintā, kṣaya.lobha.virāga.hetavaḥ prakṛtīnām, sāmavāyika.viparimarśaḥ, - KAZ01.1.09c/ saṃhita prayāṇikam, paripaṇita.aparipaṇita.apasṛtāḥ saṃdhayaḥ, dvaidhī.bhāvikāḥ saṃdhi.vikramāḥ, yātavya.vṛttiḥ, anugrāhya.mitra.viśeṣāḥ, - KAZ01.1.09d/ mitra.hiraṇya.bhūmi.karma.saṃdhayaḥ, pārṣṇi.grāha.cintā, hīna.śakti.pūraṇam, balavatā vigṛhya uparodha.hetavaḥ, daṇḍa.upanata.vṛttam, - KAZ01.1.09e/ daṇḍa.upanāyi.vṛttam, saṃdhi.karma, samādhi.mokṣaḥ, madhyama.caritam, udāsīna.caritam, maṇḍala.caritaṃ - iti ṣāḍguṇyaṃ saptamam adhikaraṇam //
 
 KAZ01.1.10/ prakṛti.vyasana.vargaḥ, rāja.rājyayor vyasana.cintā, puruṣa.vyasana.vargaḥ, pīḍana.vargaḥ, stambha.vargaḥ, kośa.saṅga.vargaḥ, mitra.vyasana.vargaḥ - iti vyasana.ādhikārikam aṣṭamam adhikaraṇam //
 
-KAZ01.1.11a/ śakti.deśa.kāla.bala.abala.jñānam, yātrā.kālāḥ, bala.upādāna.kālāḥ, samnāha.guṇāḥ, pratibala.karma, paścāt kopa.cintā, bāhya.ābhyantara.prakṛti.kopa.pratīkārāḥ -
+KAZ01.1.11a/ śakti.deśa.kāla.bala.abala.jñānam, yātrā.kālāḥ, bala.upādāna.kālāḥ, samnāha.guṇāḥ, pratibala.karma, paścāt kopa.cintā, bāhya.ābhyantara.prakṛti.kopa.pratīkārāḥ - KAZ01.1.11b/ kṣaya.vyaya.lābha.viparimarśaḥ, bāhya.ābhyantarāś ca^āpadaḥ, duṣya.śatru.samyuktāḥ, artha.anartha.saṃśaya.yuktāḥ, tāsām upāya.vikalpajāḥ siddhayaḥ - ity abhiyāsyat karma navamam adhikaraṇam //
 
-KAZ01.1.11b/ kṣaya.vyaya.lābha.viparimarśaḥ, bāhya.ābhyantarāś ca^āpadaḥ, duṣya.śatru.samyuktāḥ, artha.anartha.saṃśaya.yuktāḥ, tāsām upāya.vikalpajāḥ siddhayaḥ - ity abhiyāsyat karma navamam adhikaraṇam //
-
-KAZ01.1.12/ skandha.āvāra.niveśaḥ, skandha.āvāra.prayāṇam, bala.vyasana.avaskanda.kāla.rakṣaṇam, kūṭa.yuddha.vikalpāḥ, sva.sainya.utsāhanam, sva.bala.anya.bala.vyāyogaḥ, yuddha.bhūmayaḥ, patty.aśva.ratha.hasti.karmāṇi, pakṣa.kakṣa.urasyānāṃ bala.agrato vyūha.vibhāgaḥ, sāra.phalgu.bala.vibhāgaḥ, patty.aśva.ratha.hasti.yuddhāni,  
-daṇḍa.bhoga.maṇḍala.asaṃhata.vyūha.vyūhanam, tasya prativyūha.sthāpanaṃ - iti sāṃgrāmikaṃ daśamam adhikaraṇam //
+KAZ01.1.12/ skandha.āvāra.niveśaḥ, skandha.āvāra.prayāṇam, bala.vyasana.avaskanda.kāla.rakṣaṇam, kūṭa.yuddha.vikalpāḥ, sva.sainya.utsāhanam, sva.bala.anya.bala.vyāyogaḥ, yuddha.bhūmayaḥ, patty.aśva.ratha.hasti.karmāṇi, pakṣa.kakṣa.urasyānāṃ bala.agrato vyūha.vibhāgaḥ, sāra.phalgu.bala.vibhāgaḥ, patty.aśva.ratha.hasti.yuddhāni, daṇḍa.bhoga.maṇḍala.asaṃhata.vyūha.vyūhanam, tasya prativyūha.sthāpanaṃ - iti sāṃgrāmikaṃ daśamam adhikaraṇam //
 
 KAZ01.1.13/ bheda.upādānāni, upāṃśu.daṇḍāḥ - iti saṃgha.vṛttam ekādaśam adhikaraṇam //
 
@@ -103,14 +61,9 @@ KAZ01.1.17/ tantra.yuktayaḥ - iti tantra.yuktiḥ pañcadaśam adhikaraṇam /
 
 KAZ01.1.18/ śāstra.samuddeśaḥ pañcadaśa.adhikaraṇāni sa-aśīti.prakaraṇa.śataṃ sa-pañcāśad.adhyāya.śataṃ ṣaṭ.śloka.sahasrāṇi^iti //
 
-KAZ01.1.19ab/ sukha.grahaṇa.vijñeyaṃ tattva.artha.pada.niścitam /  
-KAZ01.1.19cd/ kauṭilyena kṛtaṃ śāstraṃ vimukta.grantha.vistaram //E
+KAZ01.1.19ab/ sukha.grahaṇa.vijñeyaṃ tattva.artha.pada.niścitam / KAZ01.1.19cd/ kauṭilyena kṛtaṃ śāstraṃ vimukta.grantha.vistaram //E
 
-(Chap.2, ṣection.1: Enumeration of the sciences)
-
-((i) Establishing (the necessity of) philosophy)
-
-KAZ01.2.01/ ānvīkṣikī trayī vārttā daṇḍa.nītiś ca^iti vidyāḥ //
+(Chap.2, ṣection.1: Enumeration of the sciences) ((i) Establishing (the necessity of) philosophy) KAZ01.2.01/ ānvīkṣikī trayī vārttā daṇḍa.nītiś ca^iti vidyāḥ //
 
 KAZ01.2.02/ trayī vārttā daṇḍa nītiś ca^iti mānavāḥ //
 
@@ -132,12 +85,9 @@ KAZ01.2.10/ sāṃkhyaṃ yogo lokāyataṃ ca^ity ānvīkṣikī //
 
 KAZ01.2.11/ dharma.adharmau trayyām artha.anarthau vārttāyāṃ naya.anayau daṇḍa.nītyāṃ bala.abale ca etāsāṃ hetubhir anvīkṣamāṇā lokasya upakaroti vyasane^abhyudaye ca buddhim avasthāpayati prajñā.vākya.kriyā.vaiśāradyaṃ ca karoti //
 
-KAZ01.2.12ab/ pradīpaḥ sarva.vidyānām upāyaḥ sarva.karmaṇām /  
-KAZ01.2.12cd/ āśrayaḥ sarva.dharmāṇāṃ śaśvad ānvīkṣikī matā //E
+KAZ01.2.12ab/ pradīpaḥ sarva.vidyānām upāyaḥ sarva.karmaṇām / KAZ01.2.12cd/ āśrayaḥ sarva.dharmāṇāṃ śaśvad ānvīkṣikī matā //E
 
-(Chap.3, ṣection.1, (ī) Establishing (the necessity of) the Vedic ḷore)
-
-KAZ01.3.01/ sāma.ṛg.yajur.vedās trayas trayī //
+(Chap.3, ṣection.1, (ī) Establishing (the necessity of) the Vedic ḷore) KAZ01.3.01/ sāma.ṛg.yajur.vedās trayas trayī //
 
 KAZ01.3.02/ atharva.veda.itihāsa.vedau ca vedāḥ //
 
@@ -170,12 +120,9 @@ KAZ01.3.15/ tasya^atikrame lokaḥ saṃkarād ucchidyeta //
 KAZ01.3.16ab/ tasmāt svadharmaṃ bhūtānāṃ rājā na vyabhicārayet /  
 KAZ01.3.16cd/ svadharmaṃ saṃdadhāno hi pretya ca^iha ca nandati //
 
-KAZ01.3.17ab/ vyavasthita.ārya.maryādaḥ kṛta.varṇa.āśrama.sthitiḥ /  
-KAZ01.3.17cd/ trayyā^abhirakṣito lokaḥ prasīdati na sīdati //E
+KAZ01.3.17ab/ vyavasthita.ārya.maryādaḥ kṛta.varṇa.āśrama.sthitiḥ / KAZ01.3.17cd/ trayyā^abhirakṣito lokaḥ prasīdati na sīdati //E
 
-((īi) Establishing (the necessity of) Economics, and (iv) the ṣcience of Politics)
-
-KAZ01.4.01/ kṛṣi.pāśupālye vaṇijyā ca vārtā, dhānya.paśu.hiraṇya.kupya.viṣṭi.pradānād aupakārikī //
+((īi) Establishing (the necessity of) Economics, and (iv) the ṣcience of Politics) KAZ01.4.01/ kṛṣi.pāśupālye vaṇijyā ca vārtā, dhānya.paśu.hiraṇya.kupya.viṣṭi.pradānād aupakārikī //
 
 KAZ01.4.02/ tayā sva.pakṣaṃ para.pakṣaṃ ca vaśī.karoti kośa.daṇḍābhyām //
 
@@ -205,12 +152,9 @@ KAZ01.4.14/ balīyān abalaṃ hi grasate daṇḍa.dhara.abhāve //
 
 KAZ01.4.15/ sa tena guptaḥ prabhavati iti //
 
-KAZ01.4.16ab/ catur.varṇa.āśramo loko rājñā daṇḍena pālitaḥ /  
-KAZ01.4.16cd/ svadharma.karma.abhirato vartate sveṣu vartmasu //E
+KAZ01.4.16ab/ catur.varṇa.āśramo loko rājñā daṇḍena pālitaḥ / KAZ01.4.16cd/ svadharma.karma.abhirato vartate sveṣu vartmasu //E
 
-(ṣection.2: Association with elders)
-
-KAZ01.5.01/ tasmād daṇḍa.mūlās tisro vidyāḥ //
+(ṣection.2: Association with elders) KAZ01.5.01/ tasmād daṇḍa.mūlās tisro vidyāḥ //
 
 KAZ01.5.02/ vinaya.mūlo daṇḍaḥ prāṇabhṛtāṃ yoga.kṣema.āvahaḥ //
 
@@ -241,12 +185,9 @@ KAZ01.5.15/ śeṣam ahorātra.bhāgam apūrva.grahaṇaṃ gṛhīta.paricaya�
 
 KAZ01.5.16/ śrutādd hi prajñā^upajāyate prajñāyā yogo yogād ātmavattā^iti vidyānāṃ sāmarthyam //
 
-KAZ01.5.17ab/ vidyā.vinīto rājā hi prajānāṃ vinaye rataḥ /  
-KAZ01.5.17cd/ ananyāṃ pṛthivīṃ bhuṅkte sarva.bhūta.hite rataḥ //E
+KAZ01.5.17ab/ vidyā.vinīto rājā hi prajānāṃ vinaye rataḥ / KAZ01.5.17cd/ ananyāṃ pṛthivīṃ bhuṅkte sarva.bhūta.hite rataḥ //E
 
-(ṣection.3: Control over the senses, (i) Casting out the group of six enemies)
-
-KAZ01.6.01/ vidyā vinaya.hetur indriya.jayaḥ kāma.krodha.lobha.māna.mada.harṣa.tyāgāt kāryaḥ //
+(ṣection.3: Control over the senses, (i) Casting out the group of six enemies) KAZ01.6.01/ vidyā vinaya.hetur indriya.jayaḥ kāma.krodha.lobha.māna.mada.harṣa.tyāgāt kāryaḥ //
 
 KAZ01.6.02/ karṇa.tvag.akṣi.jihvā.ghrāṇa.indriyāṇāṃ śabda.sparśa.rūpa.rasa.gandheṣv avipratipattir indriya.jayaḥ, śāstra.anuṣṭhānaṃ vā //
 
@@ -268,12 +209,9 @@ KAZ01.6.10/ harṣād vātāpir agastyam atyāsādayan, vṛṣṇi.saṃghaś c
 KAZ01.6.11ab/ ete ca^anye ca bahavaḥ śatru.ṣaḍ.vargam āśritāḥ /  
 KAZ01.6.11cd/ sa-bandhu.rāṣṭrā rājāno vineśur ajita.indriyāḥ //
 
-KAZ01.6.12ab/ śatru.ṣaḍ.vargam utsṛjya jāmadagnyo jita.indriyaḥ /  
-KAZ01.6.12cd/ ambarīṣaś ca nābhāgo bubhujāte ciraṃ mahīm //E
+KAZ01.6.12ab/ śatru.ṣaḍ.vargam utsṛjya jāmadagnyo jita.indriyaḥ / KAZ01.6.12cd/ ambarīṣaś ca nābhāgo bubhujāte ciraṃ mahīm //E
 
-((ī) ṭhe life of a sage-like king)
-
-KAZ01.7.01/ tasmād ari.ṣaḍ.varga.tyāgena^indriya.jayaṃ kurvīta, vṛddha.samyogena prajñām, cāreṇa cakṣuḥ, utthānena yoga.kṣema.sādhanam, kārya.anuśāsanena svadharma.sthāpanam, vinayaṃ vidyā.upadeśena, loka.priyatvam artha.samyogena vṛttim //
+((ī) ṭhe life of a sage-like king) KAZ01.7.01/ tasmād ari.ṣaḍ.varga.tyāgena^indriya.jayaṃ kurvīta, vṛddha.samyogena prajñām, cāreṇa cakṣuḥ, utthānena yoga.kṣema.sādhanam, kārya.anuśāsanena svadharma.sthāpanam, vinayaṃ vidyā.upadeśena, loka.priyatvam artha.samyogena vṛttim //
 
 KAZ01.7.02/ evaṃ vaśya.indriyaḥ para.strī.dravya.hiṃsāś ca varjayet, svapnaṃ laulyam anṛtam uddhata.veṣatvam anarthya.samyogam adharma.samyuktam anartha.samyuktaṃ ca vyavahāram //
 
@@ -289,12 +227,9 @@ KAZ01.7.07/ artha.mūlau hi dharma.kāmāv iti //
 
 KAZ01.7.08/ maryādāṃ sthāpayed ācāryān amātyān vā, ya^enam apāya sthānebhyo vārayeyuḥ, chāyā.nālikā.pratodena vā rahasi pramādyantam abhitudeyuḥ //
 
-KAZ01.7.09ab/ sahāya.sādhyaṃ rājatvaṃ cakram ekaṃ na vartate /  
-KAZ01.7.09cd/ kurvīta sacivāṃs tasmāt teṣāṃ ca śṛṇuyān matam //E
+KAZ01.7.09ab/ sahāya.sādhyaṃ rājatvaṃ cakram ekaṃ na vartate / KAZ01.7.09cd/ kurvīta sacivāṃs tasmāt teṣāṃ ca śṛṇuyān matam //E
 
-(Appointment of ministers)
-
-KAZ01.8.01/ "saha.adhyāyino amātyān kurvīta, dṛṣṭa.śauca.sāmarthyatvāt" iti bhāradvājaḥ //
+(Appointment of ministers) KAZ01.8.01/ "saha.adhyāyino amātyān kurvīta, dṛṣṭa.śauca.sāmarthyatvāt" iti bhāradvājaḥ //
 
 KAZ01.8.02/ "te hy asya viśvāsyā bhavanti" iti //
 
@@ -351,12 +286,9 @@ KAZ01.8.27/ sarvam upapannam iti kauṭilyaḥ //
 
 KAZ01.8.28/ kārya.sāmarthyādd hi puruṣa.sāmarthyaṃ kalpyate //
 
-KAZ01.8.29ab/ sāmarthyaś ca -- vibhajya^amātya.vibhavaṃ deśa.kālau ca karma ca /  
-KAZ01.8.29cd/ amātyāḥ sarva eva^ete kāryāḥ syur na tu mantriṇaḥ //E
+KAZ01.8.29ab/ sāmarthyaś ca -- vibhajya^amātya.vibhavaṃ deśa.kālau ca karma ca / KAZ01.8.29cd/ amātyāḥ sarva eva^ete kāryāḥ syur na tu mantriṇaḥ //E
 
-(Appointment of counsellors and chaplain)
-
-KAZ01.9.01/ jānapado abhijātaḥ svavagrahaḥ kṛta.śilpaś cakṣuṣmān prājño dhārayiṣṇur dakṣo vāgmī pragalbhaḥ pratipattimān utsāha.prabhāva.yuktaḥ kleśa.sahaḥ śucir maitro dṛḍha.bhaktiḥ śīla.bala.ārogya.sattva.yuktaḥ stambha.cāpala.hīnaḥ sampriyo vairāṇām akartā^ity amātya.sampat //
+(Appointment of counsellors and chaplain) KAZ01.9.01/ jānapado abhijātaḥ svavagrahaḥ kṛta.śilpaś cakṣuṣmān prājño dhārayiṣṇur dakṣo vāgmī pragalbhaḥ pratipattimān utsāha.prabhāva.yuktaḥ kleśa.sahaḥ śucir maitro dṛḍha.bhaktiḥ śīla.bala.ārogya.sattva.yuktaḥ stambha.cāpala.hīnaḥ sampriyo vairāṇām akartā^ity amātya.sampat //
 
 KAZ01.9.02/ ataḥ pāda.argha.guṇa.hīnau madhyama.avarau //
 
@@ -370,17 +302,13 @@ KAZ01.9.06/ para.upadiṣṭaṃ parokṣam //
 
 KAZ01.9.07/ karmasu kṛtena^akṛta.avekṣaṇam anumeyam //
 
-KAZ01.9.08/ yaugapadyāt tu karmaṇām anekatvād anekasthatvāc ca deśa.kāla.atyayo mā bhūd iti parokṣam amātyaiḥ kārayet // ity amātya.karma /  
-KAZ01.9.09/ purohitam udita.udita.kula.śīlaṃ sa-aṅge vede daive nimitte daṇḍa.nītyāṃ ca^abhivinītam āpadāṃ daiva.mānuṣīṇām atharvabhir upāyaiś ca pratikartāraṃ kurvīta //
+KAZ01.9.08/ yaugapadyāt tu karmaṇām anekatvād anekasthatvāc ca deśa.kāla.atyayo mā bhūd iti parokṣam amātyaiḥ kārayet // ity amātya.karma / KAZ01.9.09/ purohitam udita.udita.kula.śīlaṃ sa-aṅge vede daive nimitte daṇḍa.nītyāṃ ca^abhivinītam āpadāṃ daiva.mānuṣīṇām atharvabhir upāyaiś ca pratikartāraṃ kurvīta //
 
 KAZ01.9.10/ tam ācāryaṃ śiṣyaḥ pitaraṃ putro bhṛtyaḥ svāminam iva ca^anuvarteta //
 
-KAZ01.9.11ab/ brāhmaṇena^edhitaṃ kṣatraṃ mantri.mantra.abhimantritam /  
-KAZ01.9.11cd/ jayaty ajitam atyantaṃ śāstra.anugama.śastritam //E
+KAZ01.9.11ab/ brāhmaṇena^edhitaṃ kṣatraṃ mantri.mantra.abhimantritam / KAZ01.9.11cd/ jayaty ajitam atyantaṃ śāstra.anugama.śastritam //E
 
-(Ascertainment of the integrity or the absence of integrity of minister by means of secret tests)
-
-KAZ01.10.01/ mantri.purohita.sakhaḥ sāmānyeṣv adhikaraṇeṣu sthāpayitvā^amātyān upadhābhiḥ śodhayet //
+(Ascertainment of the integrity or the absence of integrity of minister by means of secret tests) KAZ01.10.01/ mantri.purohita.sakhaḥ sāmānyeṣv adhikaraṇeṣu sthāpayitvā^amātyān upadhābhiḥ śodhayet //
 
 KAZ01.10.02/ purohitam ayājya.yājana.adhyāpane niyuktam amṛṣyamāṇaṃ rājā^avakṣipet //
 
@@ -422,12 +350,9 @@ KAZ01.10.18cd/ kadācidd hi praduṣṭasya na^adhigamyeta bheṣajam //
 KAZ01.10.19ab/ kṛtā ca kaluṣā.buddhir upadhābhiś caturvidhā /  
 KAZ01.10.19cd/ na^agatvā^antaṃ nivarteta sthitā sattvavatāṃ dhṛtau //
 
-KAZ01.10.20ab/ tasmād bāhyam adhiṣṭhānaṃ kṛtvā kārye caturvidhe /  
-KAZ01.10.20cd/ śauca.aśaucam amātyānāṃ rājā mārgeta sattribhiḥ //E
+KAZ01.10.20ab/ tasmād bāhyam adhiṣṭhānaṃ kṛtvā kārye caturvidhe / KAZ01.10.20cd/ śauca.aśaucam amātyānāṃ rājā mārgeta sattribhiḥ //E
 
-(Appointment of persons in secret service)
-
-KAZ01.11.01/ upadhābhiḥ śuddha.amātya.vargo gūḍha.puruṣān utpādayet kāpaṭika.udāsthita.gṛha.patika.vaidehaka.tāpasa.vyañjanān sattri.tīṣkṇa.rasada.bhikṣukīś ca //
+(Appointment of persons in secret service) KAZ01.11.01/ upadhābhiḥ śuddha.amātya.vargo gūḍha.puruṣān utpādayet kāpaṭika.udāsthita.gṛha.patika.vaidehaka.tāpasa.vyañjanān sattri.tīṣkṇa.rasada.bhikṣukīś ca //
 
 KAZ01.11.02/ para.marmajñaḥ pragalbhaś chātraḥ kāpaṭikaḥ //
 
@@ -469,12 +394,9 @@ KAZ01.11.20/ mantrī ca^eṣāṃ vṛtti.karmabhyāṃ viyateta //
 
 KAZ01.11.21/ ye ca kāraṇād abhikruddhās tān artha.mānābhyāṃ śamayet, akāraṇa.kruddhāṃs tūṣṇīṃ daṇḍena, rāja.dviṣṭa.kāriṇaś ca //
 
-KAZ01.11.22ab/ pūjitāś ca^artha.mānābhyāṃ rājñā rāja.upajīvinām /  
-KAZ01.11.22cd/ jānīyuḥ śaucam ity etāḥ pañca.saṃsthāḥ prakīrtitāḥ //E
+KAZ01.11.22ab/ pūjitāś ca^artha.mānābhyāṃ rājñā rāja.upajīvinām / KAZ01.11.22cd/ jānīyuḥ śaucam ity etāḥ pañca.saṃsthāḥ prakīrtitāḥ //E
 
-(Appointment of roving spies^ ṛules for secret servants)
-
-KAZ01.12.01/ ye ca^apy asmabandhino avaśya.bhartavyās te lakṣaṇam aṅga.vidyāṃ jambhaka.vidyāṃ māyā.gatam āśrama.dharmaṃ nimittam antara.cakram ity adhīyānāḥ sattriṇaḥ, saṃsarga.vidyāṃ ca //
+(Appointment of roving spies^ ṛules for secret servants) KAZ01.12.01/ ye ca^apy asmabandhino avaśya.bhartavyās te lakṣaṇam aṅga.vidyāṃ jambhaka.vidyāṃ māyā.gatam āśrama.dharmaṃ nimittam antara.cakram ity adhīyānāḥ sattriṇaḥ, saṃsarga.vidyāṃ ca //
 
 KAZ01.12.02/ ye janapade śūrās tyakta.ātmāno hastinaṃ vyālaṃ vā dravya.hetoḥ pratiyodhayeyus te tīkṣṇāḥ //
 
@@ -482,8 +404,7 @@ KAZ01.12.03/ ye bandhuṣu nihsnehāḥ krūrā alasāś ca te rasadāḥ //
 
 KAZ01.12.04/ parivrājikā vṛtti.kāmā daridrā vidhavā pragalbhā brāhmaṇy antaḥpure kṛta.satkārā mahā.mātra.kulāny abhigacchet //
 
-KAZ01.12.05/ etayā muṇḍā vṛṣalyo vyākhyātāḥ // iti saṃcārāḥ /  
-KAZ01.12.06/ tān rājā sva.viṣaye mantri.purohita.senā.pati.yuva.rāja.dauvārika.antarvaṃśika.praśāstṛ.samāhartṛ.samnidhātṛ.pradeṣṭṛ.nāyaka.paura.vyāvahārika.kārmāntika.mantri.pariṣad.adhyakṣa.daṇḍa.durga.antapāla.āṭavikeṣu śraddheya.deśa.veṣa.śilpa.bhāṣā.abhijana.apadeśān bhaktitaḥ sāmarthya.yogāc ca^apasarpayet //
+KAZ01.12.05/ etayā muṇḍā vṛṣalyo vyākhyātāḥ // iti saṃcārāḥ / KAZ01.12.06/ tān rājā sva.viṣaye mantri.purohita.senā.pati.yuva.rāja.dauvārika.antarvaṃśika.praśāstṛ.samāhartṛ.samnidhātṛ.pradeṣṭṛ.nāyaka.paura.vyāvahārika.kārmāntika.mantri.pariṣad.adhyakṣa.daṇḍa.durga.antapāla.āṭavikeṣu śraddheya.deśa.veṣa.śilpa.bhāṣā.abhijana.apadeśān bhaktitaḥ sāmarthya.yogāc ca^apasarpayet //
 
 KAZ01.12.07/ teṣāṃ bāhyaṃ cāraṃ chatra.bhṛṅgāra.vyajana.pāduka.āsana.yāna.vāhana.upagrāhiṇas tīkṣṇā vidyuḥ //
 
@@ -527,8 +448,7 @@ KAZ01.12.23cd/ para.pravṛtti.jñāna.arthāḥ śīghrāś.cāra.paramparāḥ
 KAZ01.12.24ab/ parasya ca^ete boddhavyās tādṛśair eva tādṛśāḥ /  
 KAZ01.12.24cd/ cāra.saṃcāriṇaḥ saṃsthā gūḍhāś ca^agūḍha.saṃjñitāḥ //
 
-KAZ01.12.25ab/ akṛtyān kṛtya.pakṣīyair darśitān kārya.hetubhiḥ /  
-KAZ01.12.25cd/ para.apasarpa.jñāna.arthaṃ mukhyān anteṣu vāsayet //E
+KAZ01.12.25ab/ akṛtyān kṛtya.pakṣīyair darśitān kārya.hetubhiḥ / KAZ01.12.25cd/ para.apasarpa.jñāna.arthaṃ mukhyān anteṣu vāsayet //E
 
 (Keeping a watch over the seducible and non-seducible parties in one's own territory)
 
@@ -581,16 +501,13 @@ KAZ01.13.23/ teṣāṃ kārtāntika.naimittika.mauhūrtika.vyañjanāḥ parasp
 KAZ01.13.24/ tuṣṭān artha.mānābhyāṃ pūjayet /  
 KAZ01.13.25/ atuṣṭān sāma.dāna.bheda.daṇḍaiḥ sādhayet //
 
-KAZ01.13.26ab/ evaṃ sva.viṣaye kṛtyān akṛtyāṃś ca vicakṣaṇaḥ /  
-KAZ01.13.26cd/ para.upajāpāt samrakṣet pradhānān kṣudrakān api //E
+KAZ01.13.26ab/ evaṃ sva.viṣaye kṛtyān akṛtyāṃś ca vicakṣaṇaḥ / KAZ01.13.26cd/ para.upajāpāt samrakṣet pradhānān kṣudrakān api //E
 
 (Winning over the seducible and non-seducible parties in the enemy"s territory)
 
 KAZ01.14.01/ kṛtya.akṛtya.pakṣa.upagrahaḥ sva.viṣaye vyākhyātaḥ, para.viṣaye vācyaḥ //
 
-KAZ01.14.02/ saṃśrutya^arthān vipralabdhaḥ, tulya.kāriṇoḥ śilpe vā^upakāre vā vimānitaḥ, vallabha.avaruddhaḥ, samāhūya parājitaḥ, pravāsa.upataptaḥ, kṛtvā vyayam alabdha.kāryaḥ, svadharmād dāyādyād vā^uparuddhaḥ, māna.adhikārābhyāṃ bhraṣṭaḥ, kulyair antarhitaḥ, prasabha.abhimṛṣṭa.strīkaḥ, kāra.abhinyastaḥ, para.ukta.daṇḍitaḥ, mithyā.ācāra.vāritaḥ, sarva.svam
-
-āhāritaḥ, bandhana.parikliṣṭaḥ, pravāsita.bandhuḥ - iti kruddha.vargaḥ //
+KAZ01.14.02/ saṃśrutya^arthān vipralabdhaḥ, tulya.kāriṇoḥ śilpe vā^upakāre vā vimānitaḥ, vallabha.avaruddhaḥ, samāhūya parājitaḥ, pravāsa.upataptaḥ, kṛtvā vyayam alabdha.kāryaḥ, svadharmād dāyādyād vā^uparuddhaḥ, māna.adhikārābhyāṃ bhraṣṭaḥ, kulyair antarhitaḥ, prasabha.abhimṛṣṭa.strīkaḥ, kāra.abhinyastaḥ, para.ukta.daṇḍitaḥ, mithyā.ācāra.vāritaḥ, sarva.svam āhāritaḥ, bandhana.parikliṣṭaḥ, pravāsita.bandhuḥ - iti kruddha.vargaḥ //
 
 KAZ01.14.03/ svayam upahataḥ, viprakṛtaḥ, pāpa.karma.abhikhyātaḥ, tulya.doṣa.daṇḍena^udvignaḥ, paryātta.bhūmiḥ, daṇḍena^upanataḥ, sarva.adhikaraṇasthaḥ, sahasā.upacita.arthaḥ, tat.kulīna.upāśaṃsuḥ, pradviṣṭo rājñā, rāja.dveṣī ca - iti bhīta.vargaḥ //
 
@@ -611,12 +528,9 @@ KAZ01.14.10/ "yathā caṇḍāla.uda.pānaś caṇḍālānām eva^upabhogyo na
 KAZ01.14.11ab/ tathā^iti pratipannāṃs tān saṃhitān paṇa.karmaṇā /  
 KAZ01.14.11cd/ yojayeta yathā.śakti sa-apasarpān sva.karmasu //
 
-KAZ01.14.12ab/ labheta sāma.dānābhyāṃ kṛtyāṃś ca para.bhūmiṣu /  
-KAZ01.14.12cd/ akṛtyān bheda.daṇḍābhyāṃ para.doṣāṃś ca darśayan //E
+KAZ01.14.12ab/ labheta sāma.dānābhyāṃ kṛtyāṃś ca para.bhūmiṣu / KAZ01.14.12cd/ akṛtyān bheda.daṇḍābhyāṃ para.doṣāṃś ca darśayan //E
 
-(ṭhe topic of counsel)
-
-KAZ01.15.01/ kṛta.sva.pakṣa.para.pakṣa.upagrahaḥ kārya.ārambhāṃś cintayet //
+(ṭhe topic of counsel) KAZ01.15.01/ kṛta.sva.pakṣa.para.pakṣa.upagrahaḥ kārya.ārambhāṃś cintayet //
 
 KAZ01.15.02/ mantra.pūrvāḥ sarva.ārambhāḥ //
 
@@ -658,10 +572,7 @@ KAZ01.15.20/ anupalabdhasya jñānam upalabdhasya niścita.bala.ādhānam artha.
 
 KAZ01.15.21/ tasmād buddhi.vṛddhaiḥ sārdham adhyāsīta mantram //
 
-KAZ01.15.22ab/ "na kaṃcid avamanyeta sarvasya śṛṇuyān matam /  
-KAZ01.15.22cd/ bālasya^apy arthavad.vākyam upayuñjīta paṇḍitaḥ //"
-
-KAZ01.15.23/ "etan mantra.jñānam, na^etan mantra.rakṣaṇam" iti pārāśarāḥ //
+KAZ01.15.22ab/ "na kaṃcid avamanyeta sarvasya śṛṇuyān matam / KAZ01.15.22cd/ bālasya^apy arthavad.vākyam upayuñjīta paṇḍitaḥ //" KAZ01.15.23/ "etan mantra.jñānam, na^etan mantra.rakṣaṇam" iti pārāśarāḥ //
 
 KAZ01.15.24/ "yad asya kāryam abhipretaṃ tat.pratirūpakaṃ mantriṇaḥ pṛcchet - "kāryam idam evam āsīt, evaṃ vā yadi bhavet, tat kathaṃ kartavyam" iti //
 
@@ -697,9 +608,7 @@ KAZ01.15.39/ mahā.doṣam upapannaṃ tu bhavati //
 
 KAZ01.15.40/ tataḥ pareṣu kṛcchreṇa^artha.niścayo gamyate, mantro vā rakṣyate //
 
-KAZ01.15.41/ deśa.kāla.kārya.vaśena tv ekena saha dvābhyām eko vā yathā.sāmarthyaṃ mantrayeta //(alterṇative views approved)
-
-KAZ01.15.42/ karmaṇām ārambha.upāyaḥ puruṣa.dravya.sampad deśa.kāla.vibhāgo vinipāta.pratīkāraḥ kārya.siddhir iti pañca.aṅgo mantraḥ //
+KAZ01.15.41/ deśa.kāla.kārya.vaśena tv ekena saha dvābhyām eko vā yathā.sāmarthyaṃ mantrayeta //(alterṇative views approved) KAZ01.15.42/ karmaṇām ārambha.upāyaḥ puruṣa.dravya.sampad deśa.kāla.vibhāgo vinipāta.pratīkāraḥ kārya.siddhir iti pañca.aṅgo mantraḥ //
 
 KAZ01.15.43/ tān ekaikaśaḥ pṛcchet samastāṃś ca //
 
@@ -735,17 +644,11 @@ KAZ01.15.58/ ātyayike kārye mantriṇo mantri.pariṣadaṃ ca^āhūya brūyā
 
 KAZ01.15.59/ tatra yad.bhūyiṣṭhā brūyuḥ kārya.siddhi.karaṃ vā tat kuryāt //
 
-KAZ01.15.60/ kurvataś ca --
+KAZ01.15.60/ kurvataś ca -- KAZ01.15.60ab/ na^asya guhyaṃ pare vidyuś chidraṃ vidyāt parasya ca / KAZ01.15.60cd/ gūhet kūrma^iva^aṅgāni yat syād vivṛtam ātmanaḥ //
 
-KAZ01.15.60ab/ na^asya guhyaṃ pare vidyuś chidraṃ vidyāt parasya ca /  
-KAZ01.15.60cd/ gūhet kūrma^iva^aṅgāni yat syād vivṛtam ātmanaḥ //
+KAZ01.15.61ab/ yathā hy aśrotriyaḥ śrāddhaṃ na satāṃ bhoktum arhati / KAZ01.15.61cd/ evam aśruta.śāstra.artho na mantraṃ śrotum arhati //E
 
-KAZ01.15.61ab/ yathā hy aśrotriyaḥ śrāddhaṃ na satāṃ bhoktum arhati /  
-KAZ01.15.61cd/ evam aśruta.śāstra.artho na mantraṃ śrotum arhati //E
-
-(ṛules for the envoy)
-
-KAZ01.16.01/ udvṛtta.mantro dūta.praṇidhiḥ //
+(ṛules for the envoy) KAZ01.16.01/ udvṛtta.mantro dūta.praṇidhiḥ //
 
 KAZ01.16.02/ amātya.sampadā^upeto nisṛṣṭa.arthaḥ //
 
@@ -801,8 +704,7 @@ KAZ01.16.27/ pareṇa ca^uktaḥ svāsāṃ prakṛtīnāṃ pramāṇaṃ na^ā
 
 KAZ01.16.28/ "sarvaṃ veda bhavān" iti brūyāt, kārya.siddhi.karaṃ vā //
 
-KAZ01.16.29/ kāryasya^asiddhāv uparudhyamānas tarkayet - "kiṃ bhartur me vyasanam āsannaṃ paśyan, svaṃ vā vyasanaṃ pratikartu.kāmaḥ, pārṣṇi.grāham āsāram antaḥ.kopam āṭavikaṃ vā samutthāpayitu.kāmaḥ, mitram ākrandaṃ vā vyāghātayitu.kāmaḥ, svaṃ vā parato vigraham antaḥ.kopam āṭavikaṃ vā pratikartu.kāmaḥ, saṃsiddhaṃ vā me bhartur yātrā.kālam abhihantu.kāmaḥ,  
-sasya.paṇya.kupya.saṃgrahaṃ durga.karma bala.samuddānaṃ vā kartu.kāmaḥ, sva.sainyānāṃ vā vyāyāmasya deśa.kālāv ākāṅkṣamāṇaḥ, paribhava.pramādābhyāṃ vā, saṃsarga.anubandha.arthī vā, mām uparuṇaddhi" iti //
+KAZ01.16.29/ kāryasya^asiddhāv uparudhyamānas tarkayet - "kiṃ bhartur me vyasanam āsannaṃ paśyan, svaṃ vā vyasanaṃ pratikartu.kāmaḥ, pārṣṇi.grāham āsāram antaḥ.kopam āṭavikaṃ vā samutthāpayitu.kāmaḥ, mitram ākrandaṃ vā vyāghātayitu.kāmaḥ, svaṃ vā parato vigraham antaḥ.kopam āṭavikaṃ vā pratikartu.kāmaḥ, saṃsiddhaṃ vā me bhartur yātrā.kālam abhihantu.kāmaḥ, sasya.paṇya.kupya.saṃgrahaṃ durga.karma bala.samuddānaṃ vā kartu.kāmaḥ, sva.sainyānāṃ vā vyāyāmasya deśa.kālāv ākāṅkṣamāṇaḥ, paribhava.pramādābhyāṃ vā, saṃsarga.anubandha.arthī vā, mām uparuṇaddhi" iti //
 
 KAZ01.16.30/ jñātvā vased apasared vā //
 
@@ -816,12 +718,9 @@ KAZ01.16.33cd/ upajāpaḥ suhṛd.bhedo gūḍha.daṇḍa.atisāraṇam //
 KAZ01.16.34ab/ bandhu.ratna.apaharaṇaṃ cāra.jñānaṃ parākramaḥ /  
 KAZ01.16.34cd/ samādhi.mokṣo dūtasya karma yogasya ca^āśrayaḥ //
 
-KAZ01.16.35ab/ sva.dūtaiḥ kārayed etat para.dūtāṃś ca rakṣayet /  
-KAZ01.16.35cd/ pratidūta.apasarpābhyāṃ dṛśya.adṛśyaiś ca rakṣibhiḥ //E
+KAZ01.16.35ab/ sva.dūtaiḥ kārayed etat para.dūtāṃś ca rakṣayet / KAZ01.16.35cd/ pratidūta.apasarpābhyāṃ dṛśya.adṛśyaiś ca rakṣibhiḥ //E
 
-(ṅuarding against princes)
-
-KAZ01.17.01/ rakṣito rājā rājyaṃ rakṣaty āsannebhyaḥ parebhyaś ca, pūrvaṃ dārebhyaḥ putrebhyaś ca //
+(ṅuarding against princes) KAZ01.17.01/ rakṣito rājā rājyaṃ rakṣaty āsannebhyaḥ parebhyaś ca, pūrvaṃ dārebhyaḥ putrebhyaś ca //
 
 KAZ01.17.02/ dāra.rakṣaṇaṃ niśānta.praṇidhau vakṣyāmaḥ //
 
@@ -926,14 +825,9 @@ KAZ01.17.51/ na ca^eka.putram avinītaṃ rājye sthāpayet //
 KAZ01.17.52ab/ bahūnām eka.samrodhaḥ pitā putra.hito bhavet /  
 KAZ01.17.52cd/ anyatra^āpada aiśvaryaṃ jyeṣṭha.bhāgi tu pūjyate //
 
-KAZ01.17.53ab/ kulasya vā bhaved rājyaṃ kula.saṃgho hi durjayaḥ /  
-KAZ01.17.53cd/ arāja.vyasana.ābādhaḥ śaśvad āvasati kṣitim //E
+KAZ01.17.53ab/ kulasya vā bhaved rājyaṃ kula.saṃgho hi durjayaḥ / KAZ01.17.53cd/ arāja.vyasana.ābādhaḥ śaśvad āvasati kṣitim //E
 
-(ṭhe conduct of a prince in disfavour)
-
-(Behaviour towards a prince in disfavour)
-
-KAZ01.18.01/ vinīto rāja.putraḥ kṛcchra.vṛttir asadṛśe karmaṇi niyuktaḥ pitaram anuvarteta, anyatra prāṇa.ābādhaka.prakṛti.kopaka.pātakebhyaḥ //
+(ṭhe conduct of a prince in disfavour) (Behaviour towards a prince in disfavour) KAZ01.18.01/ vinīto rāja.putraḥ kṛcchra.vṛttir asadṛśe karmaṇi niyuktaḥ pitaram anuvarteta, anyatra prāṇa.ābādhaka.prakṛti.kopaka.pātakebhyaḥ //
 
 KAZ01.18.02/ puṇye karmaṇi niyuktaḥ puruṣam adhiṣṭhātāraṃ yācet //
 
@@ -955,19 +849,15 @@ KAZ01.18.10/ pāragrāmikaṃ vā yogam ātiṣṭhet //
 
 KAZ01.18.11/ mātuḥ parijana.upagraheṇa vā ceṣṭeta //
 
-KAZ01.18.12/ kāru.śilpi.kuśīlava.cikitsaka.vāg.jīvana.pāṣaṇḍac.chadmabhir vā naṣṭa.rūpas tad.vyañjana.sakhaś.chidreṣu praviśya rājñaḥ śastra.rasābhyāṃ prahṛtya brūyāt - "aham asau kumāraḥ, saha.bhogyam idaṃ rājyam, eko na^arhati bhoktum, ye kāmayante māṃ bhartuṃ tān ahaṃ dviguṇena bhakta.vetanena^upasthāsyāmi" iti // ity aparuddha.vṛttam /  
-KAZ01.18.13/ aparuddhaṃ tu mukhya.putra.apasarpāḥ pratipādya^ānayeyuḥ, mātā vā pratigṛhītā //
+KAZ01.18.12/ kāru.śilpi.kuśīlava.cikitsaka.vāg.jīvana.pāṣaṇḍac.chadmabhir vā naṣṭa.rūpas tad.vyañjana.sakhaś.chidreṣu praviśya rājñaḥ śastra.rasābhyāṃ prahṛtya brūyāt - "aham asau kumāraḥ, saha.bhogyam idaṃ rājyam, eko na^arhati bhoktum, ye kāmayante māṃ bhartuṃ tān ahaṃ dviguṇena bhakta.vetanena^upasthāsyāmi" iti // ity aparuddha.vṛttam / KAZ01.18.13/ aparuddhaṃ tu mukhya.putra.apasarpāḥ pratipādya^ānayeyuḥ, mātā vā pratigṛhītā //
 
 KAZ01.18.14/ tyaktaṃ gūḍha.puruṣāḥ śastra.rasābhyāṃ hanyuḥ //
 
 KAZ01.18.15/ atyaktaṃ tulya.śīlābhiḥ strībhiḥ pānena mṛgayayā vā prasañjayitvā rātrāv upagṛhya^ānayeyuḥ //
 
-KAZ01.18.16ab/ upasthitaṃ ca rājyena mad.ūrdhvam iti sāntvayet /  
-KAZ01.18.16cd/ ekastham atha samrundhyāt putravāṃs tu pravāsayet //E
+KAZ01.18.16ab/ upasthitaṃ ca rājyena mad.ūrdhvam iti sāntvayet / KAZ01.18.16cd/ ekastham atha samrundhyāt putravāṃs tu pravāsayet //E
 
-(ṛules for the king)
-
-KAZ01.19.01/ rājānam utthitam anūttiṣṭhante bhṛtyāḥ //
+(ṛules for the king) KAZ01.19.01/ rājānam utthitam anūttiṣṭhante bhṛtyāḥ //
 
 KAZ01.19.02/ pramādyantam anupramādyanti //
 
@@ -1024,36 +914,9 @@ KAZ01.19.28/ tena prakṛti.kopam ari.vaśaṃ vā gacchet //
 
 KAZ01.19.29/ tasmād devatā.āśrama.pāṣaṇḍa.śrotriya.paśu.puṇya.sthānānāṃ bāla.vṛddha.vyādhita.vyasany.anāthānāṃ strīṇāṃ ca krameṇa kāryāṇi paśyet, kārya.gauravād ātyayika.vaśena vā //
 
-KAZ01.19.30ab/ sarvam ātyayikaṃ kāryaṃ śṛṇuyān na^atipātayet /[ś]
+KAZ01.19.30ab/ sarvam ātyayikaṃ kāryaṃ śṛṇuyān na^atipātayet /[ś] KAZ01.19.30cd/ kṛcchra.sādhyam atikrāntam asādhyaṃ vā^api jāyate //[ś] KAZ01.19.31ab/ agny.agāra.gataḥ kāryaṃ paśyed vaidya.tapasvinām /[ś] KAZ01.19.31cd/ purohita.ācārya.sakhaḥ pratyutthāya^abhivādya ca //[ś] KAZ01.19.32ab/ tapasvināṃ tu kāryāṇi traividyaiḥ saha kārayet /[ś] KAZ01.19.32cd/ māyā.yogavidāṃ caiva na svayaṃ kopa.kāraṇāt //[ś] KAZ01.19.33ab/ rājño hi vratam utthānaṃ yajñaḥ kārya.anuśāsanam /[ś] KAZ01.19.33cd/ dakṣiṇā vṛtti.sāmyaṃ tu dīkṣā tasya^abhiṣecanam //[ś] KAZ01.19.34ab/ prajā.sukhe sukhaṃ rājñaḥ prajānāṃ ca hite hitam /[ś] KAZ01.19.34cd/ na^ātma.priyaṃ hitaṃ rājñaḥ prajānāṃ tu priyaṃ hitam //[ś] KAZ01.19.35ab/ tasmān nitya.utthito rājā kuryād artha.anuśāsanam / KAZ01.19.35cd/ arthasya mūlam utthānam anarthasya viparyayaḥ //[ś] KAZ01.19.36ab/ anutthāne dhruvo nāśaḥ prāptasya^anāgatasya ca /[ś] KAZ01.19.36cd/ prāpyate phalam utthānāl labhate ca^arthasampadam //[ś]
 
-KAZ01.19.30cd/ kṛcchra.sādhyam atikrāntam asādhyaṃ vā^api jāyate //[ś]
-
-KAZ01.19.31ab/ agny.agāra.gataḥ kāryaṃ paśyed vaidya.tapasvinām /[ś]
-
-KAZ01.19.31cd/ purohita.ācārya.sakhaḥ pratyutthāya^abhivādya ca //[ś]
-
-KAZ01.19.32ab/ tapasvināṃ tu kāryāṇi traividyaiḥ saha kārayet /[ś]
-
-KAZ01.19.32cd/ māyā.yogavidāṃ caiva na svayaṃ kopa.kāraṇāt //[ś]
-
-KAZ01.19.33ab/ rājño hi vratam utthānaṃ yajñaḥ kārya.anuśāsanam /[ś]
-
-KAZ01.19.33cd/ dakṣiṇā vṛtti.sāmyaṃ tu dīkṣā tasya^abhiṣecanam //[ś]
-
-KAZ01.19.34ab/ prajā.sukhe sukhaṃ rājñaḥ prajānāṃ ca hite hitam /[ś]
-
-KAZ01.19.34cd/ na^ātma.priyaṃ hitaṃ rājñaḥ prajānāṃ tu priyaṃ hitam //[ś]
-
-KAZ01.19.35ab/ tasmān nitya.utthito rājā kuryād artha.anuśāsanam /  
-KAZ01.19.35cd/ arthasya mūlam utthānam anarthasya viparyayaḥ //[ś]
-
-KAZ01.19.36ab/ anutthāne dhruvo nāśaḥ prāptasya^anāgatasya ca /[ś]
-
-KAZ01.19.36cd/ prāpyate phalam utthānāl labhate ca^arthasampadam //[ś]
-
-ṛegulations for the royal resideñce
-
-KAZ01.20.01/ vāstuka.praśaste deśe saprākāra.parikhā.dvāram aneka.kakṣyā.parigatam antaḥpuraṃ kārayet //
+ṛegulations for the royal resideñce KAZ01.20.01/ vāstuka.praśaste deśe saprākāra.parikhā.dvāram aneka.kakṣyā.parigatam antaḥpuraṃ kārayet //
 
 KA01.20.02/ kośagṛha.vidhānena madhye vāsa.gṛham, gūḍha.bhitti.saṃcāraṃ mohana.gṛhaṃ tan.madhye vā vāsa.gṛham, bhūmi.gṛhaṃ vā^āsanna.caitya.kāṣṭha.devatā.apidhāna.dvāram aneka.suruṅgā.saṃcāraṃ tasya^upari prāsādaṃ gūḍha.bhitti.sopānaṃ suṣira.stambha.praveśa.apasāraṃ vā vāsa.gṛhaṃ yantra.baddha.tala.avapātaṃ kārayet, āpat.pratīkāra.artham āpadi vā //
 
@@ -1095,17 +958,9 @@ KAZ01.20.20/ rūpa.ājīvāḥ snāna.pragharṣa.śuddha.śarīrāḥ parivarti
 
 KAZ01.20.21/ aśītikāḥ puruṣāḥ pañcāśatkāḥ striyo vā mātā.pitṛ.vyañjanāḥ sthavira.varṣadhara.abhyāgārikāś ca^avarodhānāṃ śauca.āśaucaṃ vidyuḥ, sthāpayeyuś ca svāmi.hite, //
 
-KAZ01.20.22ab/ sva.bhūmau ca vaset sarvaḥ para.bhūmau na saṃcaret /[ś]
+KAZ01.20.22ab/ sva.bhūmau ca vaset sarvaḥ para.bhūmau na saṃcaret /[ś] KAZ01.20.22cd/ na ca bāhyena saṃsargaṃ kaścid ābhyantaro vrajet //[ś] KAZ01.20.23ab/ sarvaṃ ca^avekṣitaṃ dravyaṃ nibaddha.āgama.nirgamam /[ś] KAZ01.20.23cd/ nirgacched abhigacched vā mudrā.saṃkrānta.bhūmikam //[ś] E
 
-KAZ01.20.22cd/ na ca bāhyena saṃsargaṃ kaścid ābhyantaro vrajet //[ś]
-
-KAZ01.20.23ab/ sarvaṃ ca^avekṣitaṃ dravyaṃ nibaddha.āgama.nirgamam /[ś]
-
-KAZ01.20.23cd/ nirgacched abhigacched vā mudrā.saṃkrānta.bhūmikam //[ś] E
-
-(Concerning the protection of (the king"s) own person)
-
-KAZ01.21.01/ śayanād utthitaḥ strī.gaṇair dhanvibhiḥ parigṛhyate, dvitīyasyāṃ kakṣyāyāṃ kañcuka.uṣṇīṣibhir varṣa.dhara.abhyāgārikaiḥ, tṛtīyasyāṃ kubja.vāmana.kirātaiḥ, caturthyāṃ mantribhiḥ sambandhibhir dauvārikaiś ca prāsa.pāṇibhiḥ //
+(Concerning the protection of (the king"s) own person) KAZ01.21.01/ śayanād utthitaḥ strī.gaṇair dhanvibhiḥ parigṛhyate, dvitīyasyāṃ kakṣyāyāṃ kañcuka.uṣṇīṣibhir varṣa.dhara.abhyāgārikaiḥ, tṛtīyasyāṃ kubja.vāmana.kirātaiḥ, caturthyāṃ mantribhiḥ sambandhibhir dauvārikaiś ca prāsa.pāṇibhiḥ //
 
 KAZ01.21.02/ pitṛ.paitāmahaṃ sambandha.anubaddhaṃ śikṣitam anuraktaṃ kṛta.karmāṇaṃ ca janam āsannaṃ kurvīta, na^anyato.deśīyam akṛta.artha.mānaṃ sva.deśīyaṃ vā^apy apakṛtya^upagṛhītam //
 
@@ -1117,21 +972,7 @@ KAZ01.21.05/ tad rajā tathaiva pratibhuñjīta pūrvam agnaye vayobhyaś ca bal
 
 KAZ01.21.06/ agner jvālā.dhūma.nīlatā śabda.sphoṭanaṃ ca viṣa.yuktasya, vayasāṃ vipattiś ca //
 
-KAZ01.21.07a/ annasya ūṣmā mayūra.grīva.ābhaḥ śaityam āśu kliṣṭasya^iva vaivarṇyaṃ sa-udakatvam aklinnatvaṃ ca -
-
-KAZ01.21.07b/ vyañjanānām āśu śuṣkatvaṃ ca kvātha.dhyāma.phena.paṭala.vicchinna.bhāvo gandha.sparśa.rasa.vadhaś ca -
-
-KAZ01.21.07c/ draveṣu hīna.atiriktac.chāyā.darśanaṃ phena.paṭala.sīmanta.ūrdhva.rājī.darśanaṃ ca -
-
-KAZ01.21.07d/ rasasya madhye nīlā rājī, payasas tāmrā, madya.toyayoḥ kālī, dadhnaḥ śyāmā, madhunaḥ śvetā, dravyāṇām ārdrāṇām āśu pramlānatvam utpakva.bhāvaḥ kvātha.nīla.śyāvatā ca -
-
-KAZ01.21.07e/ śuṣkāṇām āśu śātanaṃ vaivarṇyaṃ ca, -
-
-KAZ01.21.07f/ kaṭhinānāṃ mṛdutvaṃ mṛdūnāṃ ca kaṭhinatvam, tad.abhyāśe kṣudra.sattva.vadhaś ca, -
-
-KAZ01.21.07g/ āstaraṇa.pravaraṇānāṃ dhyāma.maṇḍalatā tanturoma.pakṣma.śātanaṃ ca, -
-
-KAZ01.21.07h/ loha.maṇimayānāṃ paṅkama.lopadehatā sneha.rāga.gaurava.prabhāva.varṇa.sparśavadhaś ca - iti viṣayuktasya liṅgāni //
+KAZ01.21.07a/ annasya ūṣmā mayūra.grīva.ābhaḥ śaityam āśu kliṣṭasya^iva vaivarṇyaṃ sa-udakatvam aklinnatvaṃ ca - KAZ01.21.07b/ vyañjanānām āśu śuṣkatvaṃ ca kvātha.dhyāma.phena.paṭala.vicchinna.bhāvo gandha.sparśa.rasa.vadhaś ca - KAZ01.21.07c/ draveṣu hīna.atiriktac.chāyā.darśanaṃ phena.paṭala.sīmanta.ūrdhva.rājī.darśanaṃ ca - KAZ01.21.07d/ rasasya madhye nīlā rājī, payasas tāmrā, madya.toyayoḥ kālī, dadhnaḥ śyāmā, madhunaḥ śvetā, dravyāṇām ārdrāṇām āśu pramlānatvam utpakva.bhāvaḥ kvātha.nīla.śyāvatā ca - KAZ01.21.07e/ śuṣkāṇām āśu śātanaṃ vaivarṇyaṃ ca, - KAZ01.21.07f/ kaṭhinānāṃ mṛdutvaṃ mṛdūnāṃ ca kaṭhinatvam, tad.abhyāśe kṣudra.sattva.vadhaś ca, - KAZ01.21.07g/ āstaraṇa.pravaraṇānāṃ dhyāma.maṇḍalatā tanturoma.pakṣma.śātanaṃ ca, - KAZ01.21.07h/ loha.maṇimayānāṃ paṅkama.lopadehatā sneha.rāga.gaurava.prabhāva.varṇa.sparśavadhaś ca - iti viṣayuktasya liṅgāni //
 
 KAZ01.21.08/ viṣa.pradasya tu śuṣka.śyāva.vaktratā vāk.saṅgaḥ svedo vijṛmbhaṇaṃ ca^atimātraṃ vepathuḥ praskhalanaṃ vākya.viprekṣaṇam āvegaḥ karmaṇi sva.bhūmau ca^anavasthānam iti //
 
@@ -1175,15 +1016,9 @@ KAZ01.21.27/ na puruṣa.sambādham avagāheta //
 
 KAZ01.21.28/ yātrā.samāja.utsava.prahavaṇāni ca daśa.vargika.adhiṣṭhitāni gacchet //
 
-KAZ01.21.29ab/ yathā ca yoga.puruṣair anyān rājā^adhitiṣṭhati /[ś]
+KAZ01.21.29ab/ yathā ca yoga.puruṣair anyān rājā^adhitiṣṭhati /[ś] KAZ01.21.30cd/ tathā^ayam anya.ābādhebhyo rakṣed ātmānam ātmavān //[ś] E
 
-KAZ01.21.30cd/ tathā^ayam anya.ābādhebhyo rakṣed ātmānam ātmavān //[ś] E
-
-(Book ṭwo: ṭhe activity of the heads of departments)
-
-(Chap, 1, ṣec, 19: ṣettlement of the countryside)
-
-KAZ02.01.01/ bhūta.pūrvam abhūta.pūrvaṃ vā jana.padaṃ para.deśa.apavāhanena sva.deśa.abhiṣyanda.vamanena vā niveśayet //
+(Book ṭwo: ṭhe activity of the heads of departments) (Chap, 1, ṣec, 19: ṣettlement of the countryside) KAZ02.01.01/ bhūta.pūrvam abhūta.pūrvaṃ vā jana.padaṃ para.deśa.apavāhanena sva.deśa.abhiṣyanda.vamanena vā niveśayet //
 
 KAZ02.01.02/ śūdra.karṣaka.prāyaṃ kula.śata.avaraṃ pañca.kula.śata.paraṃ grāmaṃ krośad.vikrośa.sīmānam anyonya.ārakṣaṃ niveśayet //
 
@@ -1195,9 +1030,7 @@ KAZ02.01.05/ anteṣv anta.pāla.durgāṇi jana.pada.dvārāṇy anta.pāla.adh
 
 KAZ02.01.06/ teṣām antarāṇi vāgurika.śabara.pulinda.caṇḍāla.araṇya.carā rakṣeyuḥ //
 
-KAZ02.01.07a/ ṛtvig.ācārya.purohita.śrotriyebhyo brahma.deyāny adaṇḍa.karāṇy abhirūpa.dāyādakāni prayacchet -
-
-KAZ02.01.07b/ adhyakṣa.saṃkhyāyaka.ādibhyo gopa.sthānika.anīkastha.cikitsaka.aśva.damaka.jaṅghākārikebhyaś ca vikraya.ādhāna.varjāni //
+KAZ02.01.07a/ ṛtvig.ācārya.purohita.śrotriyebhyo brahma.deyāny adaṇḍa.karāṇy abhirūpa.dāyādakāni prayacchet - KAZ02.01.07b/ adhyakṣa.saṃkhyāyaka.ādibhyo gopa.sthānika.anīkastha.cikitsaka.aśva.damaka.jaṅghākārikebhyaś ca vikraya.ādhāna.varjāni //
 
 KAZ02.01.08/ karadebhyaḥ kṛta.kṣetrāṇy aikapuruṣikāṇi prayacchet //
 
@@ -1255,25 +1088,9 @@ KAZ02.01.34/ naṭa.nartaka.gāyana.vādaka.vāg.jīvana.kuśīlavā na karma.vi
 
 KAZ02.01.35/ nirāśrayatvād grāmāṇāṃ kṣetra.abhiratatvāc ca puruṣāṇāṃ kośa.viṣṭi.dravya.dhānya.rasa.vṛddhir bhavati //
 
-KAZ02.01.36ab/ para.cakra.aṭavī.grastaṃ vyādhi.durbhikṣa.pīḍitam /[ś]
+KAZ02.01.36ab/ para.cakra.aṭavī.grastaṃ vyādhi.durbhikṣa.pīḍitam /[ś] KAZ02.01.36cd/ deśaṃ parihared rājā vyaya.krīḍāś ca vārayet //[ś] KAZ02.01.37ab/ daṇḍa.viṣṭi.kara.ābādhai rakṣed upahatāṃ kṛṣim /[ś] KAZ02.01.37cd/ stena.vyāla.viṣa.grāhair vyādhibhiś ca paśu.vrajān //[ś] KAZ02.01.38ab/ vallabhaiḥ kārmikaiḥ stenair anta.pālaiś ca pīḍitam /[ś] KAZ02.01.38cd/ śodhayet paśu.saṃghaiś ca kṣīyamāṇaṃ vaṇik.patham //[ś] KAZ02.01.39ab/ evaṃ dravya.dvi.pavanaṃ setu.bandham atha^ākarān /[ś] KAZ02.01.39cd/ rakṣet pūrva.kṛtān rājā navāṃś ca^abhipravartayet //[ś] E
 
-KAZ02.01.36cd/ deśaṃ parihared rājā vyaya.krīḍāś ca vārayet //[ś]
-
-KAZ02.01.37ab/ daṇḍa.viṣṭi.kara.ābādhai rakṣed upahatāṃ kṛṣim /[ś]
-
-KAZ02.01.37cd/ stena.vyāla.viṣa.grāhair vyādhibhiś ca paśu.vrajān //[ś]
-
-KAZ02.01.38ab/ vallabhaiḥ kārmikaiḥ stenair anta.pālaiś ca pīḍitam /[ś]
-
-KAZ02.01.38cd/ śodhayet paśu.saṃghaiś ca kṣīyamāṇaṃ vaṇik.patham //[ś]
-
-KAZ02.01.39ab/ evaṃ dravya.dvi.pavanaṃ setu.bandham atha^ākarān /[ś]
-
-KAZ02.01.39cd/ rakṣet pūrva.kṛtān rājā navāṃś ca^abhipravartayet //[ś] E
-
-(ḍisposal of non-agricultural land)
-
-KAZ02.2.01/ akṛṣyāyāṃ bhūmau paśubhyo vivītāni prayacchet //
+(ḍisposal of non-agricultural land) KAZ02.2.01/ akṛṣyāyāṃ bhūmau paśubhyo vivītāni prayacchet //
 
 KAZ02.2.02/ pradiṣṭa.abhaya.sthāvara.jaṅgamāni ca brahma.soma.araṇyāni tapasvibhyo go.ruta.parāṇi prayacchet //
 
@@ -1301,17 +1118,9 @@ KAZ02.2.13/ hasti.pradhānaṃ vijayo rājñaḥ //
 
 KAZ02.2.14/ para.anīka.vyūha.durga.skandha.āvāra.pramardanā hy atipramāṇa.śarīrāḥ prāṇa.hara.karmāṇo hastinaḥ //
 
-KAZ02.2.15ab/ kāliṅga.aṅgarajāḥ śreṣṭhāḥ prācyāś cedi.karūṣajāḥ /[ś]
+KAZ02.2.15ab/ kāliṅga.aṅgarajāḥ śreṣṭhāḥ prācyāś cedi.karūṣajāḥ /[ś] KAZ02.2.15cd/ dāśārṇāś ca^apara.antāś ca dvipānāṃ madhyamā matāḥ //[ś] KAZ02.2.16ab/ saurāṣṭrikāḥ pāñcanadās teṣāṃ pratyavarāḥ smṛtāḥ /[ś] KAZ02.2.16cd/ sarveṣāṃ karmaṇā vīryaṃ javas tejaś ca vardhate //[ś] E
 
-KAZ02.2.15cd/ dāśārṇāś ca^apara.antāś ca dvipānāṃ madhyamā matāḥ //[ś]
-
-KAZ02.2.16ab/ saurāṣṭrikāḥ pāñcanadās teṣāṃ pratyavarāḥ smṛtāḥ /[ś]
-
-KAZ02.2.16cd/ sarveṣāṃ karmaṇā vīryaṃ javas tejaś ca vardhate //[ś] E
-
-(Construction of forts)
-
-KAZ02.3.01/ caturdiśaṃ jana.pada.ante sāmparāyikaṃ daiva.kṛtaṃ durgaṃ kārayet, antar.dvīpaṃ sthalaṃ vā nimna.avaruddham audakam, prāstaraṃ guhāṃ vā pārvatam, nirudaka.stambam iriṇaṃ vā dhānvanam, khañjana.udakaṃ stamba.gahanaṃ vā vana.durgam //
+(Construction of forts) KAZ02.3.01/ caturdiśaṃ jana.pada.ante sāmparāyikaṃ daiva.kṛtaṃ durgaṃ kārayet, antar.dvīpaṃ sthalaṃ vā nimna.avaruddham audakam, prāstaraṃ guhāṃ vā pārvatam, nirudaka.stambam iriṇaṃ vā dhānvanam, khañjana.udakaṃ stamba.gahanaṃ vā vana.durgam //
 
 KAZ02.3.02/ teṣāṃ nadī.parvata.durgaṃ jana.pada.ārakṣa.sthānam, dhānvana.vana.durgam aṭavī.sthānam āpady apasāro vā //
 
@@ -1323,9 +1132,7 @@ KAZ02.3.05/ caturdaṇḍa.apakṛṣṭaṃ parikhāyāḥ ṣaḍdaṇḍa.ucc
 
 KAZ02.3.06/ pāṃsu.śeṣeṇa vāstuc.chidraṃ rāja.bhavanaṃ vā pūrayet //
 
-KAZ02.3.07a/ vaprasya^upari prākāraṃ viṣkambha.dviguṇa.utsedham aiṣṭakaṃ dvādaśa.hastād ūrdhvam ojaṃ yugmaṃ vā ā caturviṃśati.hastād iti kārayet -
-
-KAZ02.3.07b/ ratha.caryā.saṃcāraṃ tāla.mūlaṃ murajakaiḥ kapi.śīrṣakaiś ca^ācita.agram //
+KAZ02.3.07a/ vaprasya^upari prākāraṃ viṣkambha.dviguṇa.utsedham aiṣṭakaṃ dvādaśa.hastād ūrdhvam ojaṃ yugmaṃ vā ā caturviṃśati.hastād iti kārayet - KAZ02.3.07b/ ratha.caryā.saṃcāraṃ tāla.mūlaṃ murajakaiḥ kapi.śīrṣakaiś ca^ācita.agram //
 
 KAZ02.3.08/ pṛthu.śilā.saṃhataṃ vā śailaṃ kārayet, na tv eva kāṣṭamayam //
 
@@ -1379,17 +1186,9 @@ KAZ02.3.32/ prākāra.madhye vāpīṃ kṛtvā puṣkariṇī.dvāram, catuḥ.
 
 KAZ02.3.33/ tri.bhāga.adhika.āyāmā bhāṇḍa.vāhinīḥ kulyāḥ kārayet //
 
-KAZ02.3.34ab/ tāsu pāṣāṇa.kuddālāḥ kuṭhārī.kāṇḍa.kalpanāḥ /[ś]
+KAZ02.3.34ab/ tāsu pāṣāṇa.kuddālāḥ kuṭhārī.kāṇḍa.kalpanāḥ /[ś] KAZ02.3.34cd/ muṣuṇḍhī.mudgarā daṇḍāś cakra.yantra.śataghnayaḥ //[ś] KAZ02.3.35ab/ kāryāḥ kārmārikāḥ śūlā vedhana.agrāś ca veṇavaḥ /[ś] KAZ02.3.35cd/ uṣṭra.grīvyo^agni.samyogāḥ kupya.kalpe ca yo vidhiḥ //[ś] E
 
-KAZ02.3.34cd/ muṣuṇḍhī.mudgarā daṇḍāś cakra.yantra.śataghnayaḥ //[ś]
-
-KAZ02.3.35ab/ kāryāḥ kārmārikāḥ śūlā vedhana.agrāś ca veṇavaḥ /[ś]
-
-KAZ02.3.35cd/ uṣṭra.grīvyo^agni.samyogāḥ kupya.kalpe ca yo vidhiḥ //[ś] E
-
-(ḷay-out of the fortified city)
-
-KAZ02.4.01/ trayaḥ prācīnā rāja.mārgās traya udīcīnā iti vāstu.vibhāgaḥ //
+(ḷay-out of the fortified city) KAZ02.4.01/ trayaḥ prācīnā rāja.mārgās traya udīcīnā iti vāstu.vibhāgaḥ //
 
 KAZ02.4.02/ sa dvādaśa.dvāro yukta.udaka.bhramac.channa.pathaḥ //
 
@@ -1451,13 +1250,9 @@ KAZ02.4.30/ aneka.mukhyaṃ hi paraspara.bhayāt para.upajāpaṃ na^upaiti //
 
 KAZ02.4.31/ etena^anta.pāla.durga.saṃskārā vyākhyātāḥ //
 
-KAZ02.4.32ab/ na ca bāhirikān kuryāt pure rāṣṭra.upaghātakān /[ś]
+KAZ02.4.32ab/ na ca bāhirikān kuryāt pure rāṣṭra.upaghātakān /[ś] KAZ02.4.32cd/ kṣipej jana.pade ca^etān sarvān vā dāpayet karān //[ś] E
 
-KAZ02.4.32cd/ kṣipej jana.pade ca^etān sarvān vā dāpayet karān //[ś] E
-
-(ṭhe work of store-keeping by the director of stories)
-
-KAZ02.5.01/ samnidhātā kośa.gṛhaṃ paṇya.gṛhaṃ koṣṭha.agāraṃ kupya.gṛham āyudha.agāraṃ bandhana.agāraṃ ca kārayet //
+(ṭhe work of store-keeping by the director of stories) KAZ02.5.01/ samnidhātā kośa.gṛhaṃ paṇya.gṛhaṃ koṣṭha.agāraṃ kupya.gṛham āyudha.agāraṃ bandhana.agāraṃ ca kārayet //
 
 KAZ02.5.02/ catur.aśrāṃ vāpīm an-udaka.upasnehāṃ khānayitvā pṛthu.śilābhir ubhayataḥ pārśvaṃ mūlaṃ ca pracitya sāra.dāru.pañjaraṃ bhūmi.samaṃ tri.talam aneka.vidhānaṃ kuṭṭima.deśa.sthāna.talam eka.dvāraṃ yantra.yukta.sopānaṃ bhūmi.gṛhaṃ kārayet //
 
@@ -1465,11 +1260,7 @@ KAZ02.5.03/ tasya^upari^ubhayato.niṣedhaṃ sa-pragrīvam aiṣṭakaṃ bhā�
 
 KAZ02.5.04/ jana.pada.ante dhruva.nidhim āpad.artham abhityaktaiḥ kārayet //
 
-KAZ02.5.05a/ pakva.iṣṭakā.stambhaṃ catuḥ.śālam eka.dvāram aneka.sthāna.talaṃ vivṛta.stambha.apasāram ubhayataḥ paṇya.gṛhaṃ koṣṭha.agāraṃ ca -
-
-KAZ02.5.05b/ dīrgha.bahu.śālaṃ kakṣya.āvṛta.kuḍyam antaḥ kupya.gṛham, tad eva bhūmi.gṛha.yuktam āyudha.agāraṃ -
-
-KAZ02.5.05c/ pṛthag.dharma.sthīyaṃ mahā.mātrīyaṃ vibhakta.strī.puruṣa.sthānam apasārataḥ sugupta.kakṣyaṃ bandhana.agāraṃ kārayet //
+KAZ02.5.05a/ pakva.iṣṭakā.stambhaṃ catuḥ.śālam eka.dvāram aneka.sthāna.talaṃ vivṛta.stambha.apasāram ubhayataḥ paṇya.gṛhaṃ koṣṭha.agāraṃ ca - KAZ02.5.05b/ dīrgha.bahu.śālaṃ kakṣya.āvṛta.kuḍyam antaḥ kupya.gṛham, tad eva bhūmi.gṛha.yuktam āyudha.agāraṃ - KAZ02.5.05c/ pṛthag.dharma.sthīyaṃ mahā.mātrīyaṃ vibhakta.strī.puruṣa.sthānam apasārataḥ sugupta.kakṣyaṃ bandhana.agāraṃ kārayet //
 
 KAZ02.5.06/ sarveṣāṃ śālāḥ khāta.uda.pāna.varca.snāna.gṛha.agni.viṣa.trāṇa.mārjāra.nakula.ārakṣā.sva.daivata.pūjana.yuktāḥ kārayet //
 
@@ -1501,13 +1292,9 @@ KAZ02.5.19/ paribhāṣaṇam avijñāte //
 
 KAZ02.5.20/ corāṇām abhipradharṣaṇe citro ghātaḥ //
 
-KAZ02.5.21/ tasmād āpta.puruWa.adhiṣṭhitaḥ samnidhātā nicayān anutiṣṭhet //KAZ02.5.22a/ bāhyam abhyantaraṃ cāyaṃ vidyād varṣa.śatād api / [ś]
+KAZ02.5.21/ tasmād āpta.puruWa.adhiṣṭhitaḥ samnidhātā nicayān anutiṣṭhet //KAZ02.5.22a/ bāhyam abhyantaraṃ cāyaṃ vidyād varṣa.śatād api / [ś] KAZ02.5.22b/ yathā pṛṣṭo na sajjeta vyaye śeṣe ca saṃcaye // [ś] E
 
-KAZ02.5.22b/ yathā pṛṣṭo na sajjeta vyaye śeṣe ca saṃcaye // [ś] E
-
-Chapter 6 section24 ṭhe settiṅg up of revenue by the administration
-
-KAZ02.6.01/ samāhartā durgaṃ rāṣṭraṃ khaniṃ setuṃ vanaṃ vrajaṃ vaṇik.pathaṃ ca^avekṣeta //
+Chapter 6 section24 ṭhe settiṅg up of revenue by the administration KAZ02.6.01/ samāhartā durgaṃ rāṣṭraṃ khaniṃ setuṃ vanaṃ vrajaṃ vaṇik.pathaṃ ca^avekṣeta //
 
 KAZ02.6.02/ śulkaṃ daṇḍaḥ pautavaṃ nāgariko lakṣaṇa.adhyakṣo mudrā.adhyakṣaḥ surā sūnā sūtraṃ tailaṃ ghṛtaṃ kṣāraḥ sauvarṇikaḥ paṇya.saṃsthā veśyā dyūtaṃ vāstukaṃ kāru.śilpi.gaṇo devatā.adhyakṣo dvāra.bahirikā.ādeyaṃ ca durgam //
 
@@ -1561,17 +1348,11 @@ KAZ02.6.26/ tayor utpanno nitya.utpādiko lābha.utpādika iti vyayaḥ //
 
 KAZ02.6.27/ saṃjātād āya.vyaya.viśuddhā nīvī, prāptā ca^anuvṛttā ca //
 
-KAZ02.6.28ab/ evaṃ kuryāt samudayaṃ vṛddhiṃ ca^āyasya darśayet /[ś]
+KAZ02.6.28ab/ evaṃ kuryāt samudayaṃ vṛddhiṃ ca^āyasya darśayet /[ś] KAZ02.6.28cd/ hrāsaṃ vyayasya ca prājñaḥ sādhayec ca viparyayam //[ś] E
 
-KAZ02.6.28cd/ hrāsaṃ vyayasya ca prājñaḥ sādhayec ca viparyayam //[ś] E
+(ṭhe topic of accounts in the records and audit office) KAZ02.7.01/ akṣa.paṭalam adhyakṣaḥ prān.mukham udan.mukhaṃ vā vibhakta.upasthānaṃ nibandha.pustaka.sthānaṃ kārayet //
 
-(ṭhe topic of accounts in the records and audit office)
-
-KAZ02.7.01/ akṣa.paṭalam adhyakṣaḥ prān.mukham udan.mukhaṃ vā vibhakta.upasthānaṃ nibandha.pustaka.sthānaṃ kārayet //
-
-KAZ02.7.02/ tatra^adhikaraṇānāṃ saṃkhyā.pracāra.saṃjāta.agram, karma.antānāṃ dravya.prayoga.vṛddhi.kṣaya.vyaya.prayāma.vyājī.yoga.sthāna.vetana.viṣṭi.pramāṇam, ratna.sāra.phalgu.kupyānām argha.prativarṇaka.māna.pratimāna.unmāna.avamāna.bhāṇḍam, deśa.grāma.jāti.kula.saṃghānāṃ dharma.vyavahāra.caritra.saṃsthānam, rāja.upajīvināṃ
-
-pragraha.pradeśa.bhoga.parihāra.bhakta.vetana.lābham, rājñaś ca patnī.putrāṇāṃ ratna.bhūmi.lābhaṃ nirdeśa.utpātika.pratīkāra.lābham, mitra.amitrāṇāṃ ca saṃdhi.vigraha.pradāna.ādānaṃ nibandha.pustakasthaṃ kārayet //
+KAZ02.7.02/ tatra^adhikaraṇānāṃ saṃkhyā.pracāra.saṃjāta.agram, karma.antānāṃ dravya.prayoga.vṛddhi.kṣaya.vyaya.prayāma.vyājī.yoga.sthāna.vetana.viṣṭi.pramāṇam, ratna.sāra.phalgu.kupyānām argha.prativarṇaka.māna.pratimāna.unmāna.avamāna.bhāṇḍam, deśa.grāma.jāti.kula.saṃghānāṃ dharma.vyavahāra.caritra.saṃsthānam, rāja.upajīvināṃ pragraha.pradeśa.bhoga.parihāra.bhakta.vetana.lābham, rājñaś ca patnī.putrāṇāṃ ratna.bhūmi.lābhaṃ nirdeśa.utpātika.pratīkāra.lābham, mitra.amitrāṇāṃ ca saṃdhi.vigraha.pradāna.ādānaṃ nibandha.pustakasthaṃ kārayet //
 
 KAZ02.7.03/ tataḥ sarva.adhikaraṇānāṃ karaṇīyaṃ siddhaṃ śeṣam āya.vyayau nīvīm upasthānaṃ pracāraṃ caritraṃ saṃsthānaṃ ca nibandhena prayacchet //
 
@@ -1587,9 +1368,7 @@ KAZ02.7.08/ karaṇa.adhiṣṭhitam adhimāsakaṃ kuryāt //
 
 KAZ02.7.09/ apasarpa.adhiṣṭhitaṃca pracāram //
 
-KAZ02.7.10/ pracāra.caritra.saṃsthānāny anupalabhamāno hi prakṛtaḥ samudayam ajñānena parihāpayati, utthāna.kleśa.asahatvād ālasyena, śabdādiṣv indriya.artheṣu prasaktaḥ pramādena, saṃkrośa.adharma.anartha.bhīru.bhāyena, kārya.arthiṣv anugraha.buddhiḥ kāmena, hiṃsā.buddhiḥ kopena, vidyā.dravya.vallabha.apāśrayād darpeṇa, tulā.māna.tarka.gaṇita.antara.upadhānāt^
-
-lobhena //
+KAZ02.7.10/ pracāra.caritra.saṃsthānāny anupalabhamāno hi prakṛtaḥ samudayam ajñānena parihāpayati, utthāna.kleśa.asahatvād ālasyena, śabdādiṣv indriya.artheṣu prasaktaḥ pramādena, saṃkrośa.adharma.anartha.bhīru.bhāyena, kārya.arthiṣv anugraha.buddhiḥ kāmena, hiṃsā.buddhiḥ kopena, vidyā.dravya.vallabha.apāśrayād darpeṇa, tulā.māna.tarka.gaṇita.antara.upadhānāt^ lobhena //
 
 KAZ02.7.11/ "teṣām ānupūrvyā yāvān artha.upaghātas tāvān eka.uttaro daṇḍaḥ" iti mānavāḥ //
 
@@ -1651,13 +1430,9 @@ KAZ02.7.39/ mithyā.vāde steya.daṇḍaḥ //
 
 KAZ02.7.40/ paścāt.pratijñāte dvi.guṇaḥ, prasmṛta.utpanne ca //
 
-KAZ02.7.41ab/ aparādhaṃ saheta^alpaṃ tuṣyed alpe^api ca^udaye / [ś]
+KAZ02.7.41ab/ aparādhaṃ saheta^alpaṃ tuṣyed alpe^api ca^udaye / [ś] KAZ02.7.41cd/ mahā.upakāraṃ ca^adhyakṣaṃ pragraheṇa^abhipūjayet //[ś] E
 
-KAZ02.7.41cd/ mahā.upakāraṃ ca^adhyakṣaṃ pragraheṇa^abhipūjayet //[ś] E
-
-(ṛecovery of revenue misappropriated by state employees)
-
-KAZ02.8.01/ kośa.pūrvāḥ sarva.ārambhāḥ //
+(ṛecovery of revenue misappropriated by state employees) KAZ02.8.01/ kośa.pūrvāḥ sarva.ārambhāḥ //
 
 KAZ02.8.02/ tasmāt pūrvaṃ kośam avekṣeta //
 
@@ -1697,19 +1472,9 @@ KAZ02.8.19/ tatra dvādaśa.guṇo daṇḍaḥ //
 
 KAZ02.8.20/ teṣāṃ haraṇa.upāyāś catvāriṃśat //
 
-KAZ02.8.21a/ pūrvaṃ siddhaṃ paścād avatāritam, paścāt siddhaṃ pūrvam avatāritam, sādhyaṃ na siddham, asādhyaṃ siddham, siddham asiddhaṃ kṛtam, asiddhaṃ siddhaṃ kṛtam, alpa.siddhaṃ bahu kṛtam, bahu.siddham alpaṃ kṛtam, anyat siddham anyat kṛtam, anyataḥ siddham anyataḥ kṛtam,-
+KAZ02.8.21a/ pūrvaṃ siddhaṃ paścād avatāritam, paścāt siddhaṃ pūrvam avatāritam, sādhyaṃ na siddham, asādhyaṃ siddham, siddham asiddhaṃ kṛtam, asiddhaṃ siddhaṃ kṛtam, alpa.siddhaṃ bahu kṛtam, bahu.siddham alpaṃ kṛtam, anyat siddham anyat kṛtam, anyataḥ siddham anyataḥ kṛtam,- KAZ02.8.21b/ deyaṃ na dattam, adeyaṃ dattam, kāle na dattam, akāle dattam, alpaṃ dattaṃ bahu kṛtam, bahu dattam alpaṃ kṛtam, anyad dattam anyat kṛtam, anyato dattam anyataḥ kṛtam,- KAZ02.8.21c/ praviṣṭam apraviṣṭaṃ kṛtam, apraviṣṭaṃ praviṣṭaṃ kṛtam, kupyam adatta.mūlyaṃ praviṣṭam, datta.mūlyaṃ na praviṣṭaṃ - KAZ02.8.21d/ saṃkṣepo vikṣepaḥ kṛtaḥ, vikṣepaḥ saṃkṣepo vā, mahā.argham alpa.argheṇa parivartitam, alpa.arghaṃ mahā.argheṇa vā - KAZ02.8.21e/
 
-KAZ02.8.21b/ deyaṃ na dattam, adeyaṃ dattam, kāle na dattam, akāle dattam, alpaṃ dattaṃ bahu kṛtam, bahu dattam alpaṃ kṛtam, anyad dattam anyat kṛtam, anyato dattam anyataḥ kṛtam,-
-
-KAZ02.8.21c/ praviṣṭam apraviṣṭaṃ kṛtam, apraviṣṭaṃ praviṣṭaṃ kṛtam, kupyam adatta.mūlyaṃ praviṣṭam, datta.mūlyaṃ na praviṣṭaṃ -
-
-KAZ02.8.21d/ saṃkṣepo vikṣepaḥ kṛtaḥ, vikṣepaḥ saṃkṣepo vā, mahā.argham alpa.argheṇa parivartitam, alpa.arghaṃ mahā.argheṇa vā -
-
-KAZ02.8.21e/ samāropito^arghaḥ, pratyavaropito vā, saṃvatsaro māsa.viṣamaḥ kṛtaḥ, māso divasa.viṣamo vā, samāgama.viṣamaḥ, mukha.viṣamaḥ, kārmika.viṣamaḥ -
-
-KAZ02.8.21f/ nirvartana.viṣamaḥ, piṇḍa.viṣamaḥ, varṇa.viṣamaḥ, argha.viṣamaḥ, māna.viṣamaḥ, māpana.viṣamaḥ, bhājana.viṣamaḥ - iti haraṇa.upāyāḥ // -
-
-KAZ02.8.22/ tatra^upayukta.nidhāyaka.nibandhaka.pratigrāhaka.dāyaka.dāpaka.mantri.vaiyāvṛtya.karān eka.ekaśo^anuyuñjīta //
+samāropito^arghaḥ, pratyavaropito vā, saṃvatsaro māsa.viṣamaḥ kṛtaḥ, māso divasa.viṣamo vā, samāgama.viṣamaḥ, mukha.viṣamaḥ, kārmika.viṣamaḥ - KAZ02.8.21f/ nirvartana.viṣamaḥ, piṇḍa.viṣamaḥ, varṇa.viṣamaḥ, argha.viṣamaḥ, māna.viṣamaḥ, māpana.viṣamaḥ, bhājana.viṣamaḥ - iti haraṇa.upāyāḥ // - KAZ02.8.22/ tatra^upayukta.nidhāyaka.nibandhaka.pratigrāhaka.dāyaka.dāpaka.mantri.vaiyāvṛtya.karān eka.ekaśo^anuyuñjīta //
 
 KAZ02.8.23/ mithyā.vāde ca^eṣāṃ yukta.samo daṇḍaḥ //
 
@@ -1729,13 +1494,9 @@ KAZ02.8.30/ prabhūta.abhiyogād alpa.niṣpattau niṣpannasya^aṃśaṃ labhe
 
 KAZ02.8.31/ aniṣpanne śārīraṃ hairaṇyaṃ vā daṇḍaṃ labheta, na ca^anugrāhyaḥ //
 
-KAZ02.8.32ab/ niṣpattau nikṣiped vādam ātmānaṃ vā^apavāhayet /[ś]
+KAZ02.8.32ab/ niṣpattau nikṣiped vādam ātmānaṃ vā^apavāhayet /[ś] KAZ02.8.32cd/ abhiyukta.upajāpāt tu sūcako vadham āpnuyāt //[ś] E
 
-KAZ02.8.32cd/ abhiyukta.upajāpāt tu sūcako vadham āpnuyāt //[ś] E
-
-(Inspection of the ṛork of officers)
-
-KAZ02.9.01/ amātya.sampadā^upetāḥ sarva.adhyakṣāḥ śaktitaḥ karmasu niyojyāḥ //
+(Inspection of the ṛork of officers) KAZ02.9.01/ amātya.sampadā^upetāḥ sarva.adhyakṣāḥ śaktitaḥ karmasu niyojyāḥ //
 
 KAZ02.9.02/ karmasu ca^eṣāṃ nityaṃ parīkṣāṃ kārayet, citta.anityatvāt^ manuṣyānām //
 
@@ -1797,29 +1558,9 @@ KAZ02.9.30/ teṣām antevāsinaḥ śilpa.śauca.yuktāḥ saṃkhyāyaka.ādī
 
 KAZ02.9.31/ bahu.mukhyam anityaṃ ca^adhikaraṇaṃ sthāpayet //
 
-KAZ02.9.32ab/ yathā hy anāsvādayituṃ na śakyaṃ jihvā.talasthaṃ madhu7 vā viṣaṃ vā / [ś]
+KAZ02.9.32ab/ yathā hy anāsvādayituṃ na śakyaṃ jihvā.talasthaṃ madhu7 vā viṣaṃ vā / [ś] KAZ02.9.32cd/ arthas tathā hy artha.careṇa rājñaḥ svalpo^apy anāsvādayituṃ na śakyaḥ //[ś] KAZ02.9.33ab/ matsyā yathā^antaḥ salile caranto jñātuṃ na śakyāḥ salilaṃ pibantaḥ /[ś] KAZ02.9.33cd/ yuktās tathā kārya.vidhau niyuktā jñātuṃ na śakyā dhanam ādadānāḥ //[ś] KAZ02.9.34ab/ api śakyā gatir jñātuṃ patatāṃ khe patatriṇām /[ś] KAZ02.9.34cd/ na tu pracchanna.bhāvānāṃ yuktānāṃ caratāṃ gatiḥ //[ś] KAZ02.9.35ab/ āsrāvayec ca^upacitān viparyasyec ca karmasu /[ś] KAZ02.9.35cd/ yathā na bhakṣayanty arthaṃ bhakṣitaṃ nirvamanti vā //[ś] KAZ02.9.36ab/ na bhakṣayanti ye tv arthān nyāyato vardhayanti ca /[ś] KAZ02.9.36cd/ nitya.adhikārāḥ kāryās te rājñaḥ priya.hite ratāḥ //[ś] E
 
-KAZ02.9.32cd/ arthas tathā hy artha.careṇa rājñaḥ svalpo^apy anāsvādayituṃ na śakyaḥ //[ś]
-
-KAZ02.9.33ab/ matsyā yathā^antaḥ salile caranto jñātuṃ na śakyāḥ salilaṃ pibantaḥ /[ś]
-
-KAZ02.9.33cd/ yuktās tathā kārya.vidhau niyuktā jñātuṃ na śakyā dhanam ādadānāḥ //[ś]
-
-KAZ02.9.34ab/ api śakyā gatir jñātuṃ patatāṃ khe patatriṇām /[ś]
-
-KAZ02.9.34cd/ na tu pracchanna.bhāvānāṃ yuktānāṃ caratāṃ gatiḥ //[ś]
-
-KAZ02.9.35ab/ āsrāvayec ca^upacitān viparyasyec ca karmasu /[ś]
-
-KAZ02.9.35cd/ yathā na bhakṣayanty arthaṃ bhakṣitaṃ nirvamanti vā //[ś]
-
-KAZ02.9.36ab/ na bhakṣayanti ye tv arthān nyāyato vardhayanti ca /[ś]
-
-KAZ02.9.36cd/ nitya.adhikārāḥ kāryās te rājñaḥ priya.hite ratāḥ //[ś] E
-
-(On edicts)
-
-#KAZ02.10.01/ śāsane śāsanam ity ācakṣate //
+(On edicts) #KAZ02.10.01/ śāsane śāsanam ity ācakṣate //
 
 KAZ02.10.02/ śāsana.pradhānā hi rājānaḥ, tan.mūlatvāt saṃdhi.vigrahayoḥ //
 
@@ -1827,11 +1568,7 @@ KAZ02.10.03/ tasmād amātya.sampadā^upetaḥ sarva.samayavid āśu.granthaś c
 
 KAZ02.10.04/ so^avyagra.manā rājñaḥ saṃdeśaṃ śrutvā niścita.arthaṃ lekhaṃ vidadhyāt deśa.aiśvarya.vaṃśa.nāmadheya.upacāram īśvarasya, deśa.nāmadheya.upacāram anīśvarasya //
 
-KAZ02.10.05ab/ jātiṃ kulaṃ sthāna.vayaḥ.śrutāni karma.ṛddhi.śīlāny atha deśa.kālau /[ś]
-
-KAZ02.10.05cd/ yauna.anubandhaṃ ca samīkṣya kārye lekhaṃ vidadhyāt puruṣa.anurūpam //[ś]
-
-KAZ02.10.06/ artha.kramaḥ sambandhaḥ paripūrṇatā mādhuryam audāryaṃ spaṣṭatvam iti lekha.sampat //
+KAZ02.10.05ab/ jātiṃ kulaṃ sthāna.vayaḥ.śrutāni karma.ṛddhi.śīlāny atha deśa.kālau /[ś] KAZ02.10.05cd/ yauna.anubandhaṃ ca samīkṣya kārye lekhaṃ vidadhyāt puruṣa.anurūpam //[ś] KAZ02.10.06/ artha.kramaḥ sambandhaḥ paripūrṇatā mādhuryam audāryaṃ spaṣṭatvam iti lekha.sampat //
 
 KAZ02.10.07/ tatra yathāvad anupūrva.kriyā pradhānasya^arthasya pūrvam abhiniveśa ity artha.kramaḥ //
 
@@ -1865,15 +1602,7 @@ KAZ02.10.21/ eka.pada.avaras tri.pada.paraḥ para.pada.artha.anuparodhena varga
 
 KAZ02.10.22/ lekha.parisaṃharaṇa.artha iti.śabdo vācikam asya^iti ca //
 
-KAZ02.10.23ab/ nindā praśaṃsā pṛcchā ca tathā^ākhyānam atha^arthanā /[ś]
-
-KAZ02.10.23cd/ pratyākhyānam upālambhaḥ pratiṣedho^atha codanā //[ś]
-
-KAZ02.10.24ab/ sāntvam abhyupapattiś ca bhartsana.anunayau tathā /[ś]
-
-KAZ02.10.24cd/ eteṣv arthāḥ pravartante trayodaśasu lekhajāḥ //[ś]
-
-KAZ02.10.25/ tatra^abhijana.śarīra.karmaṇāṃ doṣa.vacanaṃ nindā //
+KAZ02.10.23ab/ nindā praśaṃsā pṛcchā ca tathā^ākhyānam atha^arthanā /[ś] KAZ02.10.23cd/ pratyākhyānam upālambhaḥ pratiṣedho^atha codanā //[ś] KAZ02.10.24ab/ sāntvam abhyupapattiś ca bhartsana.anunayau tathā /[ś] KAZ02.10.24cd/ eteṣv arthāḥ pravartante trayodaśasu lekhajāḥ //[ś] KAZ02.10.25/ tatra^abhijana.śarīra.karmaṇāṃ doṣa.vacanaṃ nindā //
 
 KAZ02.10.26/ guṇa.vacanam eteṣām eva praśaṃsā //
 
@@ -1899,41 +1628,9 @@ KAZ02.10.36/ sadoṣam āyati.pradarśanam abhibhartsanam //
 
 KAZ02.10.37/ anunayas trividho^artha.kṛtāv atikrame puruṣa.ādi.vyasane ca^iti //
 
-KAZ02.10.38ab/ prajñāpana.ājñā.paridāna.lekhās tathā parīhāra.nisṛṣṭi.lekhau /[ś]
+KAZ02.10.38ab/ prajñāpana.ājñā.paridāna.lekhās tathā parīhāra.nisṛṣṭi.lekhau /[ś] KAZ02.10.38cd/ prāvṛttikaś ca pratilekha eva sarvatragaś ca^iti hi śāsanāni //[ś] KAZ02.10.39ab/ anena vijñāpitam evam āha tad dīyatāṃ ced yadi tattvam asti /[ś] KAZ02.10.39cd/ rājñaḥ samīpe vara.kāram āha prajñāpanā^eṣā vividhā^upadiṣṭā //[ś] KAZ02.10.40ab/ bhartur ājñā bhaved yatra nigraha.anugrahau prati /[ś] KAZ02.10.40cd/ viśeṣeṇa tu bhṛtyeṣu tad.ājñā.lekha.lakṣaṇam //[ś] KAZ02.10.41ab/ yathā.arha.guṇa.samyuktā pūjā yatra^upalakṣyate /[ś] KAZ02.10.41cd/ apy ādhau paridāne vā bhavatas tāv upagrahau //[ś] KAZ02.10.42ab/
 
-KAZ02.10.38cd/ prāvṛttikaś ca pratilekha eva sarvatragaś ca^iti hi śāsanāni //[ś]
-
-KAZ02.10.39ab/ anena vijñāpitam evam āha tad dīyatāṃ ced yadi tattvam asti /[ś]
-
-KAZ02.10.39cd/ rājñaḥ samīpe vara.kāram āha prajñāpanā^eṣā vividhā^upadiṣṭā //[ś]
-
-KAZ02.10.40ab/ bhartur ājñā bhaved yatra nigraha.anugrahau prati /[ś]
-
-KAZ02.10.40cd/ viśeṣeṇa tu bhṛtyeṣu tad.ājñā.lekha.lakṣaṇam //[ś]
-
-KAZ02.10.41ab/ yathā.arha.guṇa.samyuktā pūjā yatra^upalakṣyate /[ś]
-
-KAZ02.10.41cd/ apy ādhau paridāne vā bhavatas tāv upagrahau //[ś]
-
-KAZ02.10.42ab/ jāter viśeṣeṣu pareṣu caiva grāmeṣu deśeṣu ca teṣu teṣu /[ś]
-
-KAZ02/10.42cd/ anugraho yo nṛpter nideśāt taj.jñaḥ parīhāra iti vyavasyet //[ś]
-
-KAZ02.10.43ab/ nisṛṣṭisthā^āpanā kārya.karaṇe vacane tathā /[ś]
-
-KAZ02.10.43cd/ eṣa vācika.lekhaḥ syād bhaven naisṛṣṭiko^api vā //[ś]
-
-KAZ02.10.44ab/ vividhāṃ daiva.samyuktāṃ tattvajāṃ caiva mānuṣīm /[ś]
-
-KAZ02.10.44cd/ dvi.vidhāṃ tāṃ vyavasyanti pravṛttiṃ śāsanaṃ prati //[ś]
-
-KAZ02.10.45ab/ dṛṣṭvā lekhaṃ yathā.tattvaṃ tataḥ pratyanubhāṣya ca /[ś]
-
-KAZ02.10.45cd/ pratilekho bhavet kāryo yathā rāja.vacas tathā //[ś]
-
-KAZ02.10.46ab/ yatra^īśvarāṃś ca^adhikṛtāṃś ca rājā rakṣā.upakārau pathika.artham āha /[ś]
-
-KAZ02.10.46cd/ sarvatrago nāma bhavet sa mārge deśe ca sarvatra ca veditavyaḥ //
+jāter viśeṣeṣu pareṣu caiva grāmeṣu deśeṣu ca teṣu teṣu /[ś] KAZ02/10.42cd/ anugraho yo nṛpter nideśāt taj.jñaḥ parīhāra iti vyavasyet //[ś] KAZ02.10.43ab/ nisṛṣṭisthā^āpanā kārya.karaṇe vacane tathā /[ś] KAZ02.10.43cd/ eṣa vācika.lekhaḥ syād bhaven naisṛṣṭiko^api vā //[ś] KAZ02.10.44ab/ vividhāṃ daiva.samyuktāṃ tattvajāṃ caiva mānuṣīm /[ś] KAZ02.10.44cd/ dvi.vidhāṃ tāṃ vyavasyanti pravṛttiṃ śāsanaṃ prati //[ś] KAZ02.10.45ab/ dṛṣṭvā lekhaṃ yathā.tattvaṃ tataḥ pratyanubhāṣya ca /[ś] KAZ02.10.45cd/ pratilekho bhavet kāryo yathā rāja.vacas tathā //[ś] KAZ02.10.46ab/ yatra^īśvarāṃś ca^adhikṛtāṃś ca rājā rakṣā.upakārau pathika.artham āha /[ś] KAZ02.10.46cd/ sarvatrago nāma bhavet sa mārge deśe ca sarvatra ca veditavyaḥ //
 
 KAZ02.10.47/ upāyāḥ sāma.upapradāna.bheda.daṇḍāḥ //
 
@@ -1967,13 +1664,9 @@ KAZ02.10.61/ liṅga.vacana.kāla.kārakāṇām anyathā.prayogo^apaśabdaḥ /
 
 KAZ02.10.62/ avarge varga.karaṇaṃ ca^avarga.kriyā guṇa.viparyāsaḥ samplavaḥ / iti //
 
-KAZ02.10.63ab/ sarva.śāstrāṇy anukramya prayogam upalabhya ca /[ś]
+KAZ02.10.63ab/ sarva.śāstrāṇy anukramya prayogam upalabhya ca /[ś] KAZ02.10.63cd/ kauṭilyena nara.indra.arthe śāsanasya vidhiḥ kṛtaḥ //[ś] E
 
-KAZ02.10.63cd/ kauṭilyena nara.indra.arthe śāsanasya vidhiḥ kṛtaḥ //[ś] E
-
-(Examination of the precious articles to be received into the treasury)
-
-KAZ02.11.01/ kośa.adhyakṣaḥ kośa.praveśyaṃ ratnaṃ sāraṃ phalguṃ kupyaṃ vā taj.jāta.karaṇa.adhiṣṭhitaḥ pratigṛhṇīyāt //
+(Examination of the precious articles to be received into the treasury) KAZ02.11.01/ kośa.adhyakṣaḥ kośa.praveśyaṃ ratnaṃ sāraṃ phalguṃ kupyaṃ vā taj.jāta.karaṇa.adhiṣṭhitaḥ pratigṛhṇīyāt //
 
 KAZ02.11.02/ tāmra.parṇikaṃ pāṇḍyaka.vāṭakaṃ pāśikyaṃ kauleyaṃ caurṇeyaṃ māhendraṃ kārdamikaṃ srautasīyaṃ hrādīyaṃ haimavataṃ ca mauktikam //
 
@@ -2204,12 +1897,9 @@ KAZ02.11.115/ mādhuram āparāntakaṃ kāliṅgaṃ kāśikaṃ vāṅgakaṃ 
 KAZ02.11.116/ ataḥ pareṣāṃ ratnānāṃ pramāṇaṃ mūlya.lakṣaṇam /  
 KAZ02.11.117/ jātiṃ rūpaṃ ca jānīyān nidhānaṃ nava.karma ca //
 
-KAZ02.11.118/ purāṇa.pratisaṃskāraṃ karma guhyam upaskarān /  
-KAZ02.11.119/ deśa.kāla.parībhogaṃ hiṃsrāṇāṃ ca pratikriyām //E
+KAZ02.11.118/ purāṇa.pratisaṃskāraṃ karma guhyam upaskarān / KAZ02.11.119/ deśa.kāla.parībhogaṃ hiṃsrāṇāṃ ca pratikriyām //E
 
-(ṣtarting or mines and factories)
-
-KAZ02.12.01/ ākara.adhyakṣaḥ śulba.dhātu.śāstra.rasa.pāka.maṇi.rāgajñas tajjña.sakho vā taj.jāta.karma.kara.upakaraṇa.sampannaḥ kiṭṭa.mūṣa.aṅgāra.bhasma.liṅgaṃ vā^ākaraṃ bhūta.pūrvam abhuta.pūrvaṃ vā bhūmi.prastara.rasa.dhātum atyartha.varṇa.gauravam ugra.gandha.rasaṃ parīkṣeta //
+(ṣtarting or mines and factories) KAZ02.12.01/ ākara.adhyakṣaḥ śulba.dhātu.śāstra.rasa.pāka.maṇi.rāgajñas tajjña.sakho vā taj.jāta.karma.kara.upakaraṇa.sampannaḥ kiṭṭa.mūṣa.aṅgāra.bhasma.liṅgaṃ vā^ākaraṃ bhūta.pūrvam abhuta.pūrvaṃ vā bhūmi.prastara.rasa.dhātum atyartha.varṇa.gauravam ugra.gandha.rasaṃ parīkṣeta //
 
 KAZ02.12.02/ parvatānām abhijñāta.uddeśānāṃ bila.guha.upatyaka.ālayana.gūḍha.khāteṣv antaḥ prasyandino jambū.cūta.tāla.phala.pakva.haridrā.bheda.guḍa(gūḍa?).hari.tāla.manaḥ.śilā.kṣaudra.hiṅguluka.puṇḍarīka.śuka.mayūra.pattra.varṇāḥ savarṇa.udaka.oṣadhi.paryantāś cikkaṇā viśadā bhārikāś ca rasāḥ kāñcanikāḥ //
 
@@ -2217,9 +1907,7 @@ KAZ02.12.03/ apsu niṣṭhyūtās tailavad.visarpiṇaḥ ṣaṅka.mala.grāhi
 
 KAZ02.12.04/ tat.pratirūpakam ugra.gandha.rasaṃ śilā.jatu vidyāt //
 
-KAZ02.12.05/ pītakās.tāmrakās tāmra.pītakā vā bhūmi.prastara.dhātavo bhinnā nīla.rājīvanto mudga.māṣa.kṛsara.varṇā vā dadhi.bindu.piṇḍa.citrā haridrā.harītakī.padma.pattra.śaivala.yakṛt.plīha.anavadya.varṇā bhinnāś cuñcu.vāluka.ālekhā.bindu.svastikavantaḥ sugulikā arciṣmantas tāpyamānā na bhidyante bahu.phena.dhūmāś ca suvarṇa.dhātavaḥ pratīvāpa.arthās
-
-tāmra.rūpya.vedhanāḥ //
+KAZ02.12.05/ pītakās.tāmrakās tāmra.pītakā vā bhūmi.prastara.dhātavo bhinnā nīla.rājīvanto mudga.māṣa.kṛsara.varṇā vā dadhi.bindu.piṇḍa.citrā haridrā.harītakī.padma.pattra.śaivala.yakṛt.plīha.anavadya.varṇā bhinnāś cuñcu.vāluka.ālekhā.bindu.svastikavantaḥ sugulikā arciṣmantas tāpyamānā na bhidyante bahu.phena.dhūmāś ca suvarṇa.dhātavaḥ pratīvāpa.arthās tāmra.rūpya.vedhanāḥ //
 
 KAZ02.12.06/ śaṅkha.karpūra.sphaṭika.nava.nīta.kapota.pārāvata.vimalaka.mayūra.grīvā.varṇāḥ sasyaka.gomedaka.guḍa.matsyaṇḍikā.varṇāḥ kovidāra.padma.pāṭalīka.lāya.kṣauma.atasī.puṣpa.varṇāḥ sa-sīsāḥ sa.añjanā visrā bhinnāḥ śveta.ābhāḥ kṛṣṇāḥ kṛṣṇa.ābhāḥ śvetāḥ sarve vā lekhā.bindu.citrā mṛdavo dhmāyamānā na sphuṭanti bahu.phena.dhūmāś ca rūpya.dhātavaḥ //
 
@@ -2256,9 +1944,7 @@ KAZ02.12.21/ stenam anisṛṣṭa.upajīvinaṃ ca baddhaṃ karma kārayet, da
 
 KAZ02.12.22/ vyaya.kriyā.bhārikam āakaraṃ bhāgena prakrayeṇa vā dadyāt, lāghavikam ātmanā kārayet //
 
-KAZ02.12.23/ loha.adhyakṣas tāmra.sīsa.trapu.vaikṛnta.kāra.kūṭa.vṛtta.kaṃsa.tāla.loha.karma.antān kārayet, loha.bhāṇḍa.vyavahāraṃ ca //KAZ02.12.24/ lakṣaṇa.adhyakṣaś catur.bhāga.tāmraṃ rūpya.rūpaṃ tīkṣṇa.trapu.sīsa.añjanānām anyatama.māṣa.bīja.yuktaṃ kārayet - paṇam ardha.paṇaṃ pādam, aṣṭa.bhāgam iti, pāda.ājīvaṃ tāmra.rūpaṃ - māṣakam ardha.māṣakaṃ kākaṇīm
-
-ardha.kākaṇīm iti //
+KAZ02.12.23/ loha.adhyakṣas tāmra.sīsa.trapu.vaikṛnta.kāra.kūṭa.vṛtta.kaṃsa.tāla.loha.karma.antān kārayet, loha.bhāṇḍa.vyavahāraṃ ca //KAZ02.12.24/ lakṣaṇa.adhyakṣaś catur.bhāga.tāmraṃ rūpya.rūpaṃ tīkṣṇa.trapu.sīsa.añjanānām anyatama.māṣa.bīja.yuktaṃ kārayet - paṇam ardha.paṇaṃ pādam, aṣṭa.bhāgam iti, pāda.ājīvaṃ tāmra.rūpaṃ - māṣakam ardha.māṣakaṃ kākaṇīm ardha.kākaṇīm iti //
 
 KAZ02.12.25/ rūpa.darśakaḥ paṇa.yātrāṃ vyāvahārikīṃ kośa.praveśyāṃ ca sthāpayet //
 
@@ -2286,12 +1972,9 @@ KAZ02.12.35cd/ śulkaṃ vaidharaṇaṃ daṇḍaṃ rūpaṃ rūpikam eva ca /
 KAZ02.12.36ab/ khanibhyo dvādaśa.vidhaṃ dhātuṃ paṇyaṃ ca saṃharet /  
 KAZ02.12.36cd/ evaṃ sarveṣu paṇyeṣu sthāpayen mukha.saṃgraham //
 
-KAZ02.12.37ab/ ākara.prabhaḥ kośaḥ kośād daṇḍaḥ prajāyate /  
-KAZ02.12.37cd/ pṛthivī kośa.daṇḍābhyāṃ prāpyate kośa.bhūṣaṇā //E
+KAZ02.12.37ab/ ākara.prabhaḥ kośaḥ kośād daṇḍaḥ prajāyate / KAZ02.12.37cd/ pṛthivī kośa.daṇḍābhyāṃ prāpyate kośa.bhūṣaṇā //E
 
-(ṣuperintendent of gold in the ṛorkshop)
-
-KAZ02.13.01/ suvarṇa.adhyakṣaḥ suvarṇa.rajata.karma.antānām asambandha.āveśana.catuḥ.śālām eka.dvārām akṣa.śālāṃ kārayet //
+(ṣuperintendent of gold in the ṛorkshop) KAZ02.13.01/ suvarṇa.adhyakṣaḥ suvarṇa.rajata.karma.antānām asambandha.āveśana.catuḥ.śālām eka.dvārām akṣa.śālāṃ kārayet //
 
 KAZ02.13.02/ viśikhā.madhye sauvarṇikaṃ śilpavantam abhijātaṃ prātyayikaṃ ca sthāpayet //
 
@@ -2381,8 +2064,7 @@ KAZ02.13.44/ tvaṣṭṛ.karmaṇaḥ śulba.bhāṇḍaṃ sama.suvarṇena sa
 
 KAZ02.13.45/ rūpya.bhāṇḍaṃ ghanaṃ suṣiraṃ vā suvarṇa.ardhena^avalepayet //
 
-KAZ02.13.46/ catur.bhāga.suvarṇaṃ vā vālukā.hiṅgulukasya rasena cūrṇena vā vāsayet /  
-KAZ02.13.47/ tapanīyaṃ jyeṣṭhaṃ suvarṇaṃ surāgaṃ sama.sīsa.atikrāntaṃ pāka.pattra.pakvaṃ saindhavikayā^ujjvālitaṃ nīla.pīta.śveta.harita.śuka.pattra.varṇānāṃ prakṛtir bhavati //
+KAZ02.13.46/ catur.bhāga.suvarṇaṃ vā vālukā.hiṅgulukasya rasena cūrṇena vā vāsayet / KAZ02.13.47/ tapanīyaṃ jyeṣṭhaṃ suvarṇaṃ surāgaṃ sama.sīsa.atikrāntaṃ pāka.pattra.pakvaṃ saindhavikayā^ujjvālitaṃ nīla.pīta.śveta.harita.śuka.pattra.varṇānāṃ prakṛtir bhavati //
 
 KAZ02.13.48/ tīkṣṇaṃ ca^asya mayūra.grīva.ābhaṃ śveta.bhaṅgaṃ cimicimāyitaṃ pīta.cūrṇitaṃ kākaṇikaḥ suvarṇa.rāgaḥ //
 
@@ -2410,12 +2092,9 @@ KAZ02.13.59/ tasmād vajra.maṇi.muktā.pravāla.rūpāṇām apaneyi.mānaṃ 
 KAZ02.13.60ab/ sama.rāgaṃ sama.dvandvam asakta.pṛṣataṃ sthiram /  
 KAZ02.13.60cd/ supramṛṣṭam asampītaṃ vibhaktaṃ dhāraṇe sukham //
 
-KAZ02.13.61ab/ abhinītaṃ prabhā.yuktaṃ saṃsthānam adhuraṃ samam /  
-KAZ02.13.61cd/ mano.netra.abhirāmaṃ ca tapanīya.guṇāḥ smṛtāḥ //E
+KAZ02.13.61ab/ abhinītaṃ prabhā.yuktaṃ saṃsthānam adhuraṃ samam / KAZ02.13.61cd/ mano.netra.abhirāmaṃ ca tapanīya.guṇāḥ smṛtāḥ //E
 
-(Activity of the goldsmith in the market-highṛay)
-
-KAZ02.14.01/ sauvarṇikaḥ paura.jāna.padānāṃ rūpya.suvarṇam āveśanibhiḥ kārayet //
+(Activity of the goldsmith in the market-highṛay) KAZ02.14.01/ sauvarṇikaḥ paura.jāna.padānāṃ rūpya.suvarṇam āveśanibhiḥ kārayet //
 
 KAZ02.14.02/ nirdiṣṭa.kāla.kāryaṃ ca karma kuryuḥ, anirdiṣṭa.kālaṃ kārya.apadeśam //
 
@@ -2521,12 +2200,9 @@ KAZ02.14.53/ avakṣepaḥ pratimānam agnir gaṇḍikā bhaṇḍika.adhikara�
 
 KAZ02.14.54/ rājatānāṃ visraṃ mala.grāhi paruṣaṃ prastīnaṃ vivarṇaṃ vā duṣṭam iti vidyāt //
 
-KAZ02.14.55ab/ evaṃ navaṃ ca jīrṇaṃ ca virūpaṃ ca^api bhāṇḍakam /  
-KAZ02.14.55cd/ parīkṣeta^atyayaṃ ca^eṣāṃ yathā.uddiṣṭaṃ prakalpayet //E
+KAZ02.14.55ab/ evaṃ navaṃ ca jīrṇaṃ ca virūpaṃ ca^api bhāṇḍakam / KAZ02.14.55cd/ parīkṣeta^atyayaṃ ca^eṣāṃ yathā.uddiṣṭaṃ prakalpayet //E
 
-(ṣuperintendent of the magaśin)
-
-KAZ02.15.01/ koṣṭha.agāra.adhyakṣaḥ sītā.rāṣṭra.krayima.parivartaka.prāmityaka.āpamityaka.saṃhanika.anya.jāta.vyaya.pratyāya.upasthānāny upalabhet //
+(ṣuperintendent of the magaśin) KAZ02.15.01/ koṣṭha.agāra.adhyakṣaḥ sītā.rāṣṭra.krayima.parivartaka.prāmityaka.āpamityaka.saṃhanika.anya.jāta.vyaya.pratyāya.upasthānāny upalabhet //
 
 KAZ02.15.02/ sītā.adhyakṣa.upanītaḥ sasya.varṇakaḥ sītā //
 
@@ -2652,12 +2328,9 @@ KAZ02.15.62/ tulā.māna.bhāṇḍaṃ rocanī.dṛṣan.musala.ulūkhala.kuṭ
 
 KAZ02.15.63/ mārjaka.rakṣaka.dharaka.māyaka.māpaka.dāyaka.dāpaka.śalāka.apratigrāhaka.dāsa.karma.kara.vargaś ca viṣṭiḥ //
 
-KAZ02.15.64ab/ uccair dhānyasya nikṣepo mūtāḥ kṣārasya saṃhatāḥ /  
-KAZ02.15.64cd/ mṛt.kāṣṭha.koṣṭhāḥ snehasya pṛthivī lavaṇasya ca //E
+KAZ02.15.64ab/ uccair dhānyasya nikṣepo mūtāḥ kṣārasya saṃhatāḥ / KAZ02.15.64cd/ mṛt.kāṣṭha.koṣṭhāḥ snehasya pṛthivī lavaṇasya ca //E
 
-(ḍirector of trade)
-
-KAZ02.16.01/ paṇya.adhyakṣaḥ sthala.jalajānāṃ nānā.vidhānāṃ paṇyānāṃ sthala.patha.vāri.patha.upayātānāṃ sāra.phalgv.argha.antaraṃ priya.apriyatāṃ ca vidyāt, tathā vikṣepa.saṃkṣepa.kraya.vikraya.prayoga.kālān //
+(ḍirector of trade) KAZ02.16.01/ paṇya.adhyakṣaḥ sthala.jalajānāṃ nānā.vidhānāṃ paṇyānāṃ sthala.patha.vāri.patha.upayātānāṃ sāra.phalgv.argha.antaraṃ priya.apriyatāṃ ca vidyāt, tathā vikṣepa.saṃkṣepa.kraya.vikraya.prayoga.kālān //
 
 KAZ02.16.02/ yac ca paṇyaṃ pracuraṃ syāt tad ekī.kṛtya^argham āropayet //
 
@@ -2705,12 +2378,9 @@ KAZ02.16.23/ ātmano vā bhūmiṃ prāptaḥ sarva.deya.viśuddhaṃ vyavaharet
 
 KAZ02.16.24/ vāri.pathe vā yāna.bhāgaka.pathy.adana.paṇya.pratipaṇya.argha.pramāṇa.yātrā.kāla.bhaya.pratīkāra.paṇya.pattana.cāritrāṇy upalabheta //
 
-KAZ02.16.25ab/ nadī.pathe ca vijñāya vyavahāraṃ caritrataḥ /  
-KAZ02.16.25cd/ yato lābhas tato gacched alābhaṃ parivarjayet //E
+KAZ02.16.25ab/ nadī.pathe ca vijñāya vyavahāraṃ caritrataḥ / KAZ02.16.25cd/ yato lābhas tato gacched alābhaṃ parivarjayet //E
 
-(ḍirector of forest produce)
-
-KAZ02.17.01/ kupya.adhyakṣo dravya.vana.pālaiḥ kupyam ānāyayet //
+(ḍirector of forest produce) KAZ02.17.01/ kupya.adhyakṣo dravya.vana.pālaiḥ kupyam ānāyayet //
 
 KAZ02.17.02/ dravya.vana.karma.antāṃś ca prayojayet //
 
@@ -2742,12 +2412,9 @@ KAZ02.17.15/ vidala.mṛttikāmayaṃ bhāṇḍam //
 
 KAZ02.17.16/ aṅgāra.tuṣa.bhasmāni, mṛga.paśu.pakṣi.vyāla.vāṭāḥ kāṣṭha.tṛṇa.vāṭāś ca / iti //
 
-KAZ02.17.17ab/ bahir antaś ca karma.antā vibhaktāḥ sārvabhāṇḍikāḥ /  
-KAZ02.17.17cd/ ājīva.pura.rakṣā.arthāḥ kāryāḥ kupya.upajīvinā //E
+KAZ02.17.17ab/ bahir antaś ca karma.antā vibhaktāḥ sārvabhāṇḍikāḥ / KAZ02.17.17cd/ ājīva.pura.rakṣā.arthāḥ kāryāḥ kupya.upajīvinā //E
 
-(ṣuperintendent of the armoury)
-
-KAZ02.18.01/ āyudha.agāra.adhyakṣaḥ sāṃgrāmikaṃ daurgakarmikaṃ para.pura.abhighātikaṃ ca yantram āyudham āvaraṇam upakaraṇaṃ ca taj.jāta.kāru.śilpibhiḥ kṛta.karma.pramāṇa.kāla.vetana.phala.niṣpattibhiḥ kārayet, sva.bhūmiṣu ca sthāpayet //
+(ṣuperintendent of the armoury) KAZ02.18.01/ āyudha.agāra.adhyakṣaḥ sāṃgrāmikaṃ daurgakarmikaṃ para.pura.abhighātikaṃ ca yantram āyudham āvaraṇam upakaraṇaṃ ca taj.jāta.kāru.śilpibhiḥ kṛta.karma.pramāṇa.kāla.vetana.phala.niṣpattibhiḥ kārayet, sva.bhūmiṣu ca sthāpayet //
 
 KAZ02.18.02/ sthāna.parivartanam ātapa.pravāta.pradānaṃ ca bahuśaḥ kuryāt //
 
@@ -2785,12 +2452,9 @@ KAZ02.18.18/ hasti.ratha.vājināṃ yogyā.bhāṇḍam ālaṃkārikaṃ samn�
 
 KAZ02.18.19/ aindrajālikam aupaniṣadikaṃ ca karma //
 
-KAZ02.18.20ab/ karma.antānāṃ ca - icchām ārambha.niṣpattiṃ prayogaṃ vyājam uddayam /  
-KAZ02.18.20cd/ kṣaya.vyayau ca jānīyāt kupyānām āyudha.īśvaraḥ //E
+KAZ02.18.20ab/ karma.antānāṃ ca - icchām ārambha.niṣpattiṃ prayogaṃ vyājam uddayam / KAZ02.18.20cd/ kṣaya.vyayau ca jānīyāt kupyānām āyudha.īśvaraḥ //E
 
-(ṣtandardisation of ṛeights and measures)
-
-KAZ02.19.01/ pautava.adhyakṣaḥ pautava.karma.antān kārayet //
+(ṣtandardisation of ṛeights and measures) KAZ02.19.01/ pautava.adhyakṣaḥ pautava.karma.antān kārayet //
 
 KAZ02.19.02/ dhānya.māṣā daśa suvarṇa.māṣakaḥ, pañca vā guñjāḥ //
 
@@ -2884,9 +2548,7 @@ KAZ02.19.46/ kuḍubāś catur.aśītir vārakaḥ sarpiṣo mataḥ //
 
 KAZ02.19.47/ catuḥ.ṣaṣṭis tu tailasya pādaś ca ghaṭikā^anayoḥ //
 
-(ṃeasures of space and time)
-
-KAZ02.20.01/ māna.adhyakṣyo deśa.kāla.mānaṃ vidyāt //
+(ṃeasures of space and time) KAZ02.20.01/ māna.adhyakṣyo deśa.kāla.mānaṃ vidyāt //
 
 KAZ02.20.02/ aṣṭau parama.aṇavo ratha.cakra.vipruṭ //
 
@@ -3017,12 +2679,9 @@ KAZ02.20.64/ pañca.saṃvatsaro yugam / iti //
 KAZ02.20.65ab/ divasasya haraty arkaḥ ṣaṣṭi.bhāgam ṛtau tataḥ /  
 KAZ02.20.65cd/ karoty ekam ahaś.chedaṃ tathā^eva^ekaṃ ca candramāḥ //
 
-KAZ02.20.66ab/ evam ardha.tṛtīyānām abdānām adhimāsakam /  
-KAZ02.20.66cd/ grīṣme janayataḥ pūrvaṃ pañca.abda.ante ca paścimam //E
+KAZ02.20.66ab/ evam ardha.tṛtīyānām abdānām adhimāsakam / KAZ02.20.66cd/ grīṣme janayataḥ pūrvaṃ pañca.abda.ante ca paścimam //E
 
-(Collector of costums and tolls)
-
-KAZ02.21.01/ śulka.adhyakṣaḥ śulka.śālāṃ dhvajaṃ ca prān.mukham udan.mukhaṃ vā mahā.dvāra.abhyāśe niveśayet //
+(Collector of costums and tolls) KAZ02.21.01/ śulka.adhyakṣaḥ śulka.śālāṃ dhvajaṃ ca prān.mukham udan.mukhaṃ vā mahā.dvāra.abhyāśe niveśayet //
 
 KAZ02.21.02/ śulka.ādāyinaś catvāraḥ pañca vā sārtha.upayātān vaṇijo likheyuḥ - ke kutastyāḥ kiyat.paṇyāḥ kva ca^abhijñānaṃ mudrā vā kṛtā iti //
 
@@ -3082,12 +2741,9 @@ KAZ02.21.29/ tataḥ sārtham adhyakṣo^abhigamya brūyāt "idam amuṣyām u�
 
 KAZ02.21.30/ nihūhataḥ phalgu.bhāṇḍaṃ śulka.aṣṭa.guṇo daṇḍaḥ, sāra.bhāṇḍaṃ sarva.apahāraḥ //
 
-KAZ02.21.31ab/ rāṣṭra.pīḍā.karaṃ bhāṇḍam ucchindyād aphalaṃ ca yat /  
-KAZ02.21.31cd/ mahā.upakāram ucchulkaṃ kuryād bījaṃ ca durlabham //E
+KAZ02.21.31ab/ rāṣṭra.pīḍā.karaṃ bhāṇḍam ucchindyād aphalaṃ ca yat / KAZ02.21.31cd/ mahā.upakāram ucchulkaṃ kuryād bījaṃ ca durlabham //E
 
-(ṭariff of duties and tolls)
-
-KAZ02.22.01/ bāhyam ābhyantaraṃ ca^ātithyam //
+(ṭariff of duties and tolls) KAZ02.22.01/ bāhyam ābhyantaraṃ ca^ātithyam //
 
 KAZ02.22.02/ niṣkrāmyaṃ praveśyaṃ ca śulkam //
 
@@ -3115,12 +2771,9 @@ KAZ02.22.13/ kṣetrebhyaḥ sarva.sasya.ādāne tri.pañcāśat.paṇaḥ //
 
 KAZ02.22.14/ paṇo^adhyardha.paṇaś ca sītā.atyayaḥ //
 
-KAZ02.22.15ab/ ato nava.purāṇāṃ deśa.jāti.caritrataḥ /  
-KAZ02.22.15cd/ paṇyānāṃ sthāpayec^śuklam atyayaṃ ca^apakārataḥ //E
+KAZ02.22.15ab/ ato nava.purāṇāṃ deśa.jāti.caritrataḥ / KAZ02.22.15cd/ paṇyānāṃ sthāpayec^śuklam atyayaṃ ca^apakārataḥ //E
 
-(ṣuperintendent of yarns (and teṣtiles))
-
-KAZ02.23.01/ sūtra.adhyakṣaḥ sūtra.varma.vastra.rajju.vyavahāraṃ taj.jāta.puruṣaiḥ kārayet //
+(ṣuperintendent of yarns (and teṣtiles)) KAZ02.23.01/ sūtra.adhyakṣaḥ sūtra.varma.vastra.rajju.vyavahāraṃ taj.jāta.puruṣaiḥ kārayet //
 
 KAZ02.23.02/ ūrṇā.valka.kārpāsa.tūla.śaṇa.kṣaumāṇi ca vidhavā.nyaṅgā.kanyā.pravrajitā.daṇḍa.pratikāriṇībhī rūpa.ājīvā.mātṛkābhir vṛddha.rāja.dāsībhir vyuparata.upasthāna.deva.dāsībhiś ca kartayet //
 
@@ -3156,12 +2809,9 @@ KAZ02.23.17/ rajju.vartakair varma.kāraiś ca svayaṃ saṃsṛjyeta //
 
 KAZ02.23.18/ bhāṇḍāni ca varatra.ādīni vartayet //
 
-KAZ02.23.19ab/ sūtra.valkamayī rajjur varatrā vaitra.vaiṇavīḥ /  
-KAZ02.23.19cd/ sāmnāhyā bandha.nīyāś ca yāna.yugyasya karayet //E
+KAZ02.23.19ab/ sūtra.valkamayī rajjur varatrā vaitra.vaiṇavīḥ / KAZ02.23.19cd/ sāmnāhyā bandha.nīyāś ca yāna.yugyasya karayet //E
 
-(ḍirector of agriculture)
-
-KAZ02.24.01/ sītā.adhyakṣaḥ kṛṣi.tantra.śulba.vṛkṣa.āyur.vedajñas taj.jña.sakho vā sarva.dhānya.puṣpa.phala.śāka.kanda.mūla.vāllikya.kṣauma.kārpāsa.bījāni yathā.kālaṃ gṛhṇīyāt //
+(ḍirector of agriculture) KAZ02.24.01/ sītā.adhyakṣaḥ kṛṣi.tantra.śulba.vṛkṣa.āyur.vedajñas taj.jña.sakho vā sarva.dhānya.puṣpa.phala.śāka.kanda.mūla.vāllikya.kṣauma.kārpāsa.bījāni yathā.kālaṃ gṛhṇīyāt //
 
 KAZ02.24.02/ bahu.hala.parikṛṣṭāyāṃ sva.bhūmau dāsa.karma.kara.daṇḍa.pratikartṛbhir vāpayet //
 
@@ -3230,12 +2880,9 @@ KAZ02.24.31cd/ na kṣetre sthāpayet kiṃcit palālam api paṇḍitaḥ //
 KAZ02.24.32ab/ prākārāṇāṃ samucchrayān valabhīr vā tathā.vidhāḥ /  
 KAZ02.24.32cd/ na saṃhatāni kurvīta na tucchāni śirāṃsi ca //
 
-KAZ02.24.33ab/ khalasya prakarān kuryān maṇḍala.ante samāśritān /  
-KAZ02.24.33cd/ anagnikāḥ sa-udakāś ca khale syuḥ parikarmiṇaḥ //E
+KAZ02.24.33ab/ khalasya prakarān kuryān maṇḍala.ante samāśritān / KAZ02.24.33cd/ anagnikāḥ sa-udakāś ca khale syuḥ parikarmiṇaḥ //E
 
-(Controller of spiritual liquors)
-
-KAZ02.25.01/ surā.adhyakṣaḥ surā.kiṇva.vyavahārān durge jana.pade skandha.āvāre vā taj.jāta.surā.kiṇva.vyavahāribhiḥ kārayed, eka.mukham aneka.mukhaṃ vā vikraya.kraya.vaśena vā //
+(Controller of spiritual liquors) KAZ02.25.01/ surā.adhyakṣaḥ surā.kiṇva.vyavahārān durge jana.pade skandha.āvāre vā taj.jāta.surā.kiṇva.vyavahāribhiḥ kārayed, eka.mukham aneka.mukhaṃ vā vikraya.kraya.vaśena vā //
 
 KAZ02.25.02/ ṣaṭ.śatam atyayam anyatra kartṛ.kretṛ.vikretṛṛṇāṃ sthāpayet //
 
@@ -3313,12 +2960,9 @@ KAZ02.25.38/ surā.kiṇva.vicayaṃ striyo bālāś ca kuryuḥ //
 
 KAZ02.25.39/ arāja.paṇyāḥ pañcakaṃ śataṃ śulkaṃ dadyuḥ, surakā.medaka.ariṣṭa.madhu.phala.āmla.āmla.śīdhūnāṃ ca //
 
-KAZ02.25.40ab/ ahnaś ca vikrayaṃ jñātvā vyājīṃ māna.hiraṇyayoḥ /  
-KAZ02.25.40cd/ tathā vaidharaṇaṃ kuryād ucitaṃ ca^anuvartayet //E
+KAZ02.25.40ab/ ahnaś ca vikrayaṃ jñātvā vyājīṃ māna.hiraṇyayoḥ / KAZ02.25.40cd/ tathā vaidharaṇaṃ kuryād ucitaṃ ca^anuvartayet //E
 
-(ṣupervisor of (animal-)slaughter)
-
-KAZ02.26.01/ sūnā.adhyakṣaḥ pradiṣṭa.abhayānām abhaya.vana.vāsināṃ ca mṛga.paśu.pakṣi.matsyānāṃ bandha.vadha.hiṃsāyām uttamaṃ daṇḍaṃ kārayet, kuṭumbinām abhaya.vana.parigraheṣu madhyamam //
+(ṣupervisor of (animal-)slaughter) KAZ02.26.01/ sūnā.adhyakṣaḥ pradiṣṭa.abhayānām abhaya.vana.vāsināṃ ca mṛga.paśu.pakṣi.matsyānāṃ bandha.vadha.hiṃsāyām uttamaṃ daṇḍaṃ kārayet, kuṭumbinām abhaya.vana.parigraheṣu madhyamam //
 
 KAZ02.26.02/ apravṛtta.vadhānāṃ matsya.pakṣiṇāṃ bandha.vadha.hiṃsāyāṃ pāda.ūna.sapta.viṃśati.paṇam atyayaṃ kuryāt, mṛga.paśūnāṃ dvi.guṇam //
 
@@ -3344,12 +2988,9 @@ KAZ02.26.12/ pariśūnam aśiraḥ.pāda.asthi vigandhaṃ svayaṃ.mṛtaṃ ca
 
 KAZ02.26.13/ anyathā dvādaśa.paṇo daṇḍaḥ //
 
-KAZ02.26.14ab/ duṣṭāḥ paśu.mṛga.vyālā matsyaś ca^abhaya.cāriṇaḥ /  
-KAZ02.26.14cd/ anyatra gupti.sthānebhyo vadha.bandham avāpnuyuḥ //E
+KAZ02.26.14ab/ duṣṭāḥ paśu.mṛga.vyālā matsyaś ca^abhaya.cāriṇaḥ / KAZ02.26.14cd/ anyatra gupti.sthānebhyo vadha.bandham avāpnuyuḥ //E
 
-(ṣuperintendent of courtesans)
-
-KAZ02.27.01/ gaṇikā.adhyakṣo gaṇikā.anvayām agaṇikā.anvayāṃ vā rūpa.yauvana.śilpa.sampannāṃ sahasreṇa gaṇikāṃ kārayet, kuṭumba.ardhena pratigaṇikām //
+(ṣuperintendent of courtesans) KAZ02.27.01/ gaṇikā.adhyakṣo gaṇikā.anvayām agaṇikā.anvayāṃ vā rūpa.yauvana.śilpa.sampannāṃ sahasreṇa gaṇikāṃ kārayet, kuṭumba.ardhena pratigaṇikām //
 
 KAZ02.27.02/ niṣpatitā.pretayor duhitā bhaginī vā kuṭumbaṃ bhareta, mātā vā pratigaṇikāṃ sthāpayet //
 
@@ -3407,12 +3048,9 @@ KAZ02.27.28/ gīta.vādya.pāṭhya.nṛtya.nāṭya.akṣara.citra.vīṇā.ve�
 
 KAZ02.27.29/ gaṇikā.putrān raṅga.upajīvināṃ ca mukhyān niṣpādayeyuḥ, sarva.tāla.avacarāṇāṃ ca //
 
-KAZ02.27.30ab/ saṃjñā.bhāṣā.antarajñāś ca striyas teṣām anātmasu /  
-KAZ02.27.30cd/ cāra.ghāta.pramāda.arthaṃ prayojyā bandhu.vāhanāḥ //E
+KAZ02.27.30ab/ saṃjñā.bhāṣā.antarajñāś ca striyas teṣām anātmasu / KAZ02.27.30cd/ cāra.ghāta.pramāda.arthaṃ prayojyā bandhu.vāhanāḥ //E
 
-(Controller of shipping)
-
-KAZ02.28.01/ nāv.adhyakṣaḥ samudra.samyāna.nadī.mukhatara.pracārān deva.saro.visaro.nadī.tarāṃś ca sthānīya.ādiṣv avekṣeta //
+(Controller of shipping) KAZ02.28.01/ nāv.adhyakṣaḥ samudra.samyāna.nadī.mukhatara.pracārān deva.saro.visaro.nadī.tarāṃś ca sthānīya.ādiṣv avekṣeta //
 
 KAZ02.28.02/ tad.velā.kūla.grāmāḥ klṛptaṃ dadyuḥ //
 
@@ -3464,12 +3102,7 @@ KAZ02.28.25/ pratyanteṣu tarāḥ śulkam ātivāhikaṃ vartanīṃ ca gṛh�
 
 KAZ02.28.26/ puruṣa.upakaraṇa.hīnāyām asaṃskṛtāyāṃ vā nāvi vipannāyāṃ nāv.adhhyakṣo naṣṭaṃ vinaṣṭaṃ vā^abhyāvahet //
 
-KAZ02.28.27ab/ sapta.aha.vṛttām āṣāḍhīṃ kārttikīṃ ca^antarā taraḥ /  
-KAZ02.28.27cd/ kārmikaḥ pratyayaṃ dadyān nityaṃ ca^āhnikam āvahet //E
-
-(ṣuperintendent of cattle)
-
-KAZ02.29.01/ go.adhyakṣo vetana.upagrāhikaṃ kara.pratikaraṃ bhagna.utsṛṣṭakaṃ bhāga.anupraviṣṭakaṃ vraja.paryagraṃ naṣṭaṃ vinaṣṭaṃ kṣīra.ghṛta.saṃjātaṃ ca^upalabheta //
+KAZ02.28.27ab/ sapta.aha.vṛttām āṣāḍhīṃ kārttikīṃ ca^antarā taraḥ / KAZ02.28.27cd/ kārmikaḥ pratyayaṃ dadyān nityaṃ ca^āhnikam āvahet //E (ṣuperintendent of cattle) KAZ02.29.01/ go.adhyakṣo vetana.upagrāhikaṃ kara.pratikaraṃ bhagna.utsṛṣṭakaṃ bhāga.anupraviṣṭakaṃ vraja.paryagraṃ naṣṭaṃ vinaṣṭaṃ kṣīra.ghṛta.saṃjātaṃ ca^upalabheta //
 
 KAZ02.29.02/ go.pālaka.piṇḍāraka.dohaka.manthaka.lubdhakāḥ śataṃ śataṃ dhenūnāṃ hiraṇya.bhṛtāḥ pālayeyuḥ //
 
@@ -3553,9 +3186,7 @@ KAZ02.29.41/ ajāvīnāṃ ṣaṇ.māsikī.mūrṇāṃ grāhayet //
 
 KAZ02.29.42/ tena^aśva.khara.uṣṭra.varāha.vrajā vyākhyātāḥ //
 
-KAZ02.29.43/ balīvardānāṃ nasya.aśva.bhadra.gati.vāhināṃ yava.sasya.ardha.bhāras tṛṇasya dvi.guṇam, tulā ghāṇa.piṇyākasya, daśa.āḍhakaṃ kaṇa.kuṇḍakasya, pañca.palikaṃ mukha.lavanAm, taila.kuḍubo nasyaṃ prasthaḥ pānaṃ, māṃsa.tulā, dadhnaś ca^āḍhakam, yava.droṇaṃ māṣāṇāṃ vā pulākaḥ, kṣīra.droṇam ardha.āḍhakaṃ vā surāyāḥ sneha.prasthaḥ kṣāra.daśa.palaṃ śṛṅgibera.palaṃ
-
-ca pratipānam //
+KAZ02.29.43/ balīvardānāṃ nasya.aśva.bhadra.gati.vāhināṃ yava.sasya.ardha.bhāras tṛṇasya dvi.guṇam, tulā ghāṇa.piṇyākasya, daśa.āḍhakaṃ kaṇa.kuṇḍakasya, pañca.palikaṃ mukha.lavanAm, taila.kuḍubo nasyaṃ prasthaḥ pānaṃ, māṃsa.tulā, dadhnaś ca^āḍhakam, yava.droṇaṃ māṣāṇāṃ vā pulākaḥ, kṣīra.droṇam ardha.āḍhakaṃ vā surāyāḥ sneha.prasthaḥ kṣāra.daśa.palaṃ śṛṅgibera.palaṃ ca pratipānam //
 
 KAZ02.29.44/ pāda.ūnam aśvatara.go.kharāṇām, dvi.guṇaṃ mahiṣa.uṣṭrāṇām //
 
@@ -3565,12 +3196,9 @@ KAZ02.29.46/ sarveṣāṃ tṛṇa.udaka.prākāmyam //
 
 KAZ02.29.47/ iti go.maṇḍalaṃ vyākhyātam //
 
-KAZ02.29.48ab/ pañca.ṛṣabhaṃ khara.aśvānām aja.avīnāṃ daśa.ṛṣabham /  
-KAZ02.29.48cd/ śatyaṃ go.mahiṣa.uṣṭrāṇāṃ yūthaṃ kuryāc catur.vṛṣam //E
+KAZ02.29.48ab/ pañca.ṛṣabhaṃ khara.aśvānām aja.avīnāṃ daśa.ṛṣabham / KAZ02.29.48cd/ śatyaṃ go.mahiṣa.uṣṭrāṇāṃ yūthaṃ kuryāc catur.vṛṣam //E
 
-(ṣuperintendent of horses)
-
-KAZ02.30.01/ aśva.adhyakṣaḥ paṇya.āgārikaṃ kraya.upāgatam āhava.labdham ājātaṃ sāhāyya.āgatakaṃ paṇa.sthitaṃ yāvat.kālikaṃ vā^aśva.paryagraṃ kula.vayo.varṇa.cihna.varga.āgamair lekhayet //
+(ṣuperintendent of horses) KAZ02.30.01/ aśva.adhyakṣaḥ paṇya.āgārikaṃ kraya.upāgatam āhava.labdham ājātaṃ sāhāyya.āgatakaṃ paṇa.sthitaṃ yāvat.kālikaṃ vā^aśva.paryagraṃ kula.vayo.varṇa.cihna.varga.āgamair lekhayet //
 
 KAZ02.30.02/ apraśasta.nyaṅga.vyādhitāṃś ca^āvedayet //
 
@@ -3669,12 +3297,9 @@ KAZ02.30.49/ tena go.maṇḍalaṃ khara.uṣṭra.mahiṣam aja.avikaṃ ca vy
 KAZ02.30.50ab/ dvir ahnaḥ snānam aśvānāṃ gandha.mālyaṃ ca dāpayet /  
 KAZ02.30.50cd/ kṛṣṇa.saṃdhiṣu bhūta.ijyāḥ śukleṣu svasti.vācanam //
 
-KAZ02.30.51ab/ nīrājanām āśvayuje kārayen navame^ahani /  
-KAZ02.30.51cd/ yātrā.ādāv avasāne vā vyādhau vā śāntike rataḥ //E
+KAZ02.30.51ab/ nīrājanām āśvayuje kārayen navame^ahani / KAZ02.30.51cd/ yātrā.ādāv avasāne vā vyādhau vā śāntike rataḥ //E
 
-(ṣuperintendent of elephants)
-
-KAZ02.31.01/ hasty.adhyakṣo hasti.vana.rakṣāṃ damya.karma.kṣāntānāṃ hasti.hastinī.kalabhānāṃ śālā.sthāna.śayyā.karma.vidhā.yavasa.pramāṇaṃ karmasv āyogaṃ bandhana.upakaraṇaṃ sāṃgrāmikam alaṃkāraṃ cikitsaka.anīkastha.aupasthāyika.vargaṃ ca^anutiṣṭhet //
+(ṣuperintendent of elephants) KAZ02.31.01/ hasty.adhyakṣo hasti.vana.rakṣāṃ damya.karma.kṣāntānāṃ hasti.hastinī.kalabhānāṃ śālā.sthāna.śayyā.karma.vidhā.yavasa.pramāṇaṃ karmasv āyogaṃ bandhana.upakaraṇaṃ sāṃgrāmikam alaṃkāraṃ cikitsaka.anīkastha.aupasthāyika.vargaṃ ca^anutiṣṭhet //
 
 KAZ02.31.02/ hasty.āyāma.dvi.guṇa.utsedha.viṣkambha.āyāmāṃ hastinī.sthāna.adhikāṃ sapragrīvāṃ kumārī.saṃgrahāṃ prān.mukhīm udan.mukhīṃ vā śālāṃ niveśayet //
 
@@ -3698,8 +3323,7 @@ KAZ02.31.11/ sapta.aratni utsedho nava.āyāmo daśa pariṇāhaḥ pramāṇata
 
 KAZ02.31.12/ tayoḥ pāda.avaro vidhā.vidhiḥ //
 
-KAZ02.31.13/ aratnau taṇula.droṇaḥ, ardha.āḍhakaṃ tailasya, sarpiṣas trayaḥ prasthāḥ, daśa.palaṃ lavaṇasya, māṃsaṃ pañcāśat.palikam, rasasya^āḍhakaṃ dvi.guṇaṃ vā dadhnaḥ piṇḍa.kledana.artham, kṣāra.daśa.palikaṃ madyasya^āḍhakaṃ dvi.guṇaṃ vā payasaḥ pratipānam, gātra.avasekas taila.prasthaḥ, śiraso^aṣṭa.bhāgaḥ prādīpikaś ca, yavasasya dvau bhārau sa-pādau,  
-śaṣpasya śuṣkasya^ardha.tṛtīyo bhāraḥ, kaḍaṅkarasya^aniyamaḥ //
+KAZ02.31.13/ aratnau taṇula.droṇaḥ, ardha.āḍhakaṃ tailasya, sarpiṣas trayaḥ prasthāḥ, daśa.palaṃ lavaṇasya, māṃsaṃ pañcāśat.palikam, rasasya^āḍhakaṃ dvi.guṇaṃ vā dadhnaḥ piṇḍa.kledana.artham, kṣāra.daśa.palikaṃ madyasya^āḍhakaṃ dvi.guṇaṃ vā payasaḥ pratipānam, gātra.avasekas taila.prasthaḥ, śiraso^aṣṭa.bhāgaḥ prādīpikaś ca, yavasasya dvau bhārau sa-pādau, śaṣpasya śuṣkasya^ardha.tṛtīyo bhāraḥ, kaḍaṅkarasya^aniyamaḥ //
 
 KAZ02.31.14/ sapta.aratninā tulya.bhojano^aṣṭa.aratnir atyarālaḥ //
 
@@ -3712,9 +3336,7 @@ KAZ02.31.17/ saṃjāta.lohitā praticchannā samlipta.pakṣā sama.kakṣyā v
 KAZ02.31.18ab/ śobhā.vaśena vyāyāmaṃ bhadrma mandaṃ ca kārayet /  
 KAZ02.31.18cd/ mṛgaṃ saṃkīrṇa.liṅgaṃ ca karmasv ṛtu.vaśena vā //
 
-(Activity of elephants)
-
-KAZ02.32.01/ karma.skandhāś catvāro damyaḥ sāmnāhya aupavāhyo vyālaś ca //
+(Activity of elephants) KAZ02.32.01/ karma.skandhāś catvāro damyaḥ sāmnāhya aupavāhyo vyālaś ca //
 
 KAZ02.32.02/ tatra damyaḥ pañca.vidhaḥ skandha.gataḥ stambha.gato vāri.gato^avapāta.gato yūtha.gataś ca^iti //
 
@@ -3757,16 +3379,9 @@ KAZ02.32.20/ tam eṣāṃ bhakta.vetanād ādadīta //
 KAZ02.32.21ab/ tisro nīrājanāḥ kāryāś cāturmāsya.ṛtu.saṃdhiṣu /  
 KAZ02.32.21cd/ bhūtānāṃ kṛṣṇa.saṃdhī^ijyāḥ senānyaḥ śukla.saṃdhuṣu //
 
-KAZ02.32.22ab/ danta.mūla.parīṇāha.dvi.guṇaṃ projjhya kalpayet /  
-KAZ02.32.22cd/ abde dvy.ardhe nadī.jānāṃ pañca.abde parvata.okasām //E
+KAZ02.32.22ab/ danta.mūla.parīṇāha.dvi.guṇaṃ projjhya kalpayet / KAZ02.32.22cd/ abde dvy.ardhe nadī.jānāṃ pañca.abde parvata.okasām //E
 
-(ṣuperintendent of chariots)
-
-(ṣuperintendent of foot-soldiers)
-
-(Activity of the commandant of the army)
-
-KAZ02.33.01/ aśva.adhyakṣeṇa ratha.adhyakṣo vyākhyātaḥ //
+(ṣuperintendent of chariots) (ṣuperintendent of foot-soldiers) (Activity of the commandant of the army) KAZ02.33.01/ aśva.adhyakṣeṇa ratha.adhyakṣo vyākhyātaḥ //
 
 KAZ02.33.02/ sa ratha.karma.antān kārayet //
 
@@ -3786,14 +3401,9 @@ KAZ02.33.09/ ted eva senā.patiḥ sarva.yuddha.praharaṇa.vidyā.vinīto hasty
 
 KAZ02.33.10/ sva.bhūmiṃ yuddha.kālaṃ pratyanīkam abhinna.bhedanaṃ bhinna.saṃdhānaṃ saṃhata.bhedanaṃ bhinna.vadhaṃ durga.vadhaṃ yātrā.kālaṃ ca paśyet //
 
-KAZ02.33.11ab/ tūrya.dhvaja.patākābhir vyūha.saṃjñāḥ prakalpayet /  
-KAZ02.33.11cd/ sthāne yāne praharaṇe sainyānāṃ vinaye rataḥ //E
+KAZ02.33.11ab/ tūrya.dhvaja.patākābhir vyūha.saṃjñāḥ prakalpayet / KAZ02.33.11cd/ sthāne yāne praharaṇe sainyānāṃ vinaye rataḥ //E
 
-(ṣuperintendent of passports)
-
-(ṣuperintendent of pasture lands)
-
-KAZ02.34.01/ mudrā.adhyakṣo mudrāṃ māṣakeṇa dadyāt //
+(ṣuperintendent of passports) (ṣuperintendent of pasture lands) KAZ02.34.01/ mudrā.adhyakṣo mudrāṃ māṣakeṇa dadyāt //
 
 KAZ02.34.02/ sa-mudro jana.padaṃ praveṣṭuṃ niṣkramituṃ vā labheta //
 
@@ -3815,14 +3425,9 @@ KAZ02.34.10/ taskara.amitra.abhyāgame śaṅkha.dundubhi.śabdam agrāhyāḥ k
 
 KAZ02.34.11/ amitra.aṭavī.saṃcāraṃ ca rājño gṛha.kapotair mudrā.yuktair hārayet, dhūma.agni.paramparayā vā //
 
-KAZ02.34.12ab/ dravya.hasti.vana.ājīvaṃ vartanīṃ cora.rakṣaṇam /  
-KAZ02.34.12cd/ sārtha.ativāhyaṃ go.rakṣyaṃ vyavahāraṃ ca kārayet //E
+KAZ02.34.12ab/ dravya.hasti.vana.ājīvaṃ vartanīṃ cora.rakṣaṇam / KAZ02.34.12cd/ sārtha.ativāhyaṃ go.rakṣyaṃ vyavahāraṃ ca kārayet //E
 
-(Activity of the adiministrator)
-
-(ṣecret agents in the disguise of householders, traders, and ascetics)
-
-KAZ02.35.01/ samāhartā caturdhā jana.apdaṃ vibhajya jyeṣṭha.madhyama.kaniṣṭha.vibhāgena grāma.agraṃ parihārakam āyudhīyaṃ dhānya.paśu.hiraṇya.kupya.viṣṭi.pratikaram idam etāvad iti nibandhayet //
+(Activity of the adiministrator) (ṣecret agents in the disguise of householders, traders, and ascetics) KAZ02.35.01/ samāhartā caturdhā jana.apdaṃ vibhajya jyeṣṭha.madhyama.kaniṣṭha.vibhāgena grāma.agraṃ parihārakam āyudhīyaṃ dhānya.paśu.hiraṇya.kupya.viṣṭi.pratikaram idam etāvad iti nibandhayet //
 
 KAZ02.35.02/ tat.pradiṣṭaḥ pañca.grāmīṃ daśa.grāmīṃ vā gopaś cintayet //
 
@@ -3850,12 +3455,9 @@ KAZ02.35.13/ evaṃ samāhartṛ.pradiṣṭās tāpasa.vyañjanāḥ karṣaka.
 
 KAZ02.35.14/ purāṇa cora.vyañjanāś ca^antevāsinaś caitya.catuṣpatha.śūnya.pada.uda.pāna.nadī.nipāna.tīrtha.āyatana.āśrama.araṇya.śaila.vana.gahaneṣu stena.amitra.pravīra.puruṣāṇāṃ ca praveśana.sthāna.gamana.prayojanāny upalabheran //
 
-KAZ02.35.15ab/ samāhartā jana.padaṃ cintayed evam utthitaḥ /  
-KAZ02.35.15cd/ cintayeyuś ca saṃsthās tāḥ saṃsthāś ca^anyāḥ sva.yonayaḥ //E
+KAZ02.35.15ab/ samāhartā jana.padaṃ cintayed evam utthitaḥ / KAZ02.35.15cd/ cintayeyuś ca saṃsthās tāḥ saṃsthāś ca^anyāḥ sva.yonayaḥ //E
 
-(ṛules for the city-superintendent)
-
-KAZ02.36.01/ samāhartṛvan nāgariko nagaraṃ cintayet //
+(ṛules for the city-superintendent) KAZ02.36.01/ samāhartṛvan nāgariko nagaraṃ cintayet //
 
 KAZ02.36.02/ daśa.kulīṃ gopo viṃśati.kulīṃ catvāriṃśat.kulīṃ vā //
 
@@ -3948,14 +3550,9 @@ KAZ02.36.45/ paṇya.śīlāḥ samaya.anubaddhā vā doṣa.niṣkrayaṃ dadyu
 KAZ02.36.46ab/ divase pañca.rātre vā bandhanasthān viśodhayet /  
 KAZ02.36.46cd/ karmaṇā kāya.daṇḍena hiraṇya.anugraheṇa vā //
 
-KAZ02.36.47ab/ apūrva.deśa.adhigame yuva.rāja.abhiṣecane /  
-KAZ02.36.47cd/ putra.janmani vā mokṣo bandhanasya vidhīyate //E
+KAZ02.36.47ab/ apūrva.deśa.adhigame yuva.rāja.abhiṣecane / KAZ02.36.47cd/ putra.janmani vā mokṣo bandhanasya vidhīyate //E
 
-(ḍetermination of (valid and invalid) transactions)
-
-(Filing of law-suits)
-
-KAZ03.1.01/ dharmasthās trayas trayo^amātyā jana.pada.saṃdhi.saṃgrahaṇa.droṇa.mukha.sthānīyeṣu vyāvahārikān arthān kuryuḥ //
+(ḍetermination of (valid and invalid) transactions) (Filing of law-suits) KAZ03.1.01/ dharmasthās trayas trayo^amātyā jana.pada.saṃdhi.saṃgrahaṇa.droṇa.mukha.sthānīyeṣu vyāvahārikān arthān kuryuḥ //
 
 KAZ03.1.02/ tirohita.antar.agāra.nakta.araṇya.upadhy.upahvara.kṛtāṃś ca vyavahārān pratiṣedhayeyuḥ //
 
@@ -3985,13 +3582,11 @@ KAZ03.1.14/ kartṛ.kārayitṛ.śrotṛṛṇāṃ pṛthag yathā.uktā daṇ�
 
 KAZ03.1.15/ sve sve tu varge deśe kāle ca sva.karaṇa.kṛtāḥ sampūrṇa.ācārāḥ śuddha.deśā dṛṣṭa.rūpa.lakṣaṇa.pramāṇa.guṇāḥ sarva.vyavahārāḥ sidhyeyuḥ //
 
-KAZ03.1.16/ paścimaṃ ca^eṣāṃ karaṇam ādeśa.ādhivarjaṃ śraddheyam // iti vyavahāra.sthāpanā /  
-KAZ03.1.17/ saṃvatsaram ṛtuṃ māsaṃ pakṣaṃ divasaṃ karaṇam adhikaraṇam ṛṇaṃ vedaka.āvedakayoḥ kṛta.samartha.avasthayor deśa.grāma.jāti.gotra.nāma.karmāṇi ca^abhilikhya vādi.prativādi.praśnān artha.ānupūrvyā niveśayet //
+KAZ03.1.16/ paścimaṃ ca^eṣāṃ karaṇam ādeśa.ādhivarjaṃ śraddheyam // iti vyavahāra.sthāpanā / KAZ03.1.17/ saṃvatsaram ṛtuṃ māsaṃ pakṣaṃ divasaṃ karaṇam adhikaraṇam ṛṇaṃ vedaka.āvedakayoḥ kṛta.samartha.avasthayor deśa.grāma.jāti.gotra.nāma.karmāṇi ca^abhilikhya vādi.prativādi.praśnān artha.ānupūrvyā niveśayet //
 
 KAZ03.1.18/ niviṣṭāṃś ca^avekṣeta //
 
-KAZ03.1.19/ nibaddhaṃ vādam utsṛjya^anyaṃ vādaṃ saṃkrāmati, pūrva.uktaṃ paścimena^arthena na^abhisaṃdhatte, para.vākyam anabhigrāhyam abhigrāhya^avatiṣṭhate, pratijñāya deśaṃ nirdiśa^ity ukte na nirdiśati, hīna.deśam adeśaṃ vā nirdiśati, nirdiṣṭād deśād anyaṃ deśam upasthāpayati, upasthite deśe^artha.vacanaṃ na^evam ity apavyayate, sākṣibhir avadhṛtaṃ na^icchati,  
-asambhāṣye deśe sākṣibhir mithaḥ sambhāṣate, iti parā.ukta.hetavaḥ //
+KAZ03.1.19/ nibaddhaṃ vādam utsṛjya^anyaṃ vādaṃ saṃkrāmati, pūrva.uktaṃ paścimena^arthena na^abhisaṃdhatte, para.vākyam anabhigrāhyam abhigrāhya^avatiṣṭhate, pratijñāya deśaṃ nirdiśa^ity ukte na nirdiśati, hīna.deśam adeśaṃ vā nirdiśati, nirdiṣṭād deśād anyaṃ deśam upasthāpayati, upasthite deśe^artha.vacanaṃ na^evam ity apavyayate, sākṣibhir avadhṛtaṃ na^icchati, asambhāṣye deśe sākṣibhir mithaḥ sambhāṣate, iti parā.ukta.hetavaḥ //
 
 KAZ03.1.20/ parā.ukta.daṇḍaḥ pañca.bandhaḥ //
 
@@ -4056,14 +3651,9 @@ KAZ03.1.45cd/ nyāyas tatra pramāṇaṃ syāt tatra pāṭho hi naśyati //
 KAZ03.1.46ab/ dṛṣṭa.doṣaḥ svayaṃ.vādaḥ sva.pakṣa.para.pakṣayoḥ /  
 KAZ03.1.46cd/ anuyoga.ārjavaṃ hetuḥ śapathaś ca^artha.sādhakaḥ //
 
-KAZ03.1.47ab/ pūrva.uttara.artha.vyāghāte sākṣi.vaktavya.kāraṇe /  
-KAZ03.1.47cd/ cāra.hastāc ca niṣpāte pradeṣṭavyaḥ parājayaḥ //E
+KAZ03.1.47ab/ pūrva.uttara.artha.vyāghāte sākṣi.vaktavya.kāraṇe / KAZ03.1.47cd/ cāra.hastāc ca niṣpāte pradeṣṭavyaḥ parājayaḥ //E
 
-(Concerning marriage)
-
-((i) ḷaw of marriage^ (ī) ṛules concerning woman's property^ (īi) Concerning supersession (of a wife) by a second marriage)
-
-KAZ03.2.01/ vivāha.pūrvo vyavahāraḥ //
+(Concerning marriage) ((i) ḷaw of marriage^ (ī) ṛules concerning woman's property^ (īi) Concerning supersession (of a wife) by a second marriage) KAZ03.2.01/ vivāha.pūrvo vyavahāraḥ //
 
 KAZ03.2.02/ kanyā.dānaṃ kanyām alaṃkṛtya brāhmo vivāhaḥ //
 
@@ -4134,8 +3724,7 @@ KAZ03.2.35/ ūrdhvaṃ dāyādaṃ gacchet //
 
 KAZ03.2.36/ jīvati bhartari mṛtāyāḥ putrā duhitaraś ca strī.dhanaṃ vibhajeran, aputrāyā duhitaraḥ, tad.abhāve bhartā //
 
-KAZ03.2.37/ śulkam anvādheyam anyad vā bandhubhir dattaṃ bāndhavā hareyuḥ // iti strī.dhana.kalpaḥ /  
-KAZ03.2.38/ varṣāṇy aṣṭāv aprajāyamānām aputrāṃ vandhyāṃ ca^ākāṅkṣeta, daśa nindum, dvādaśa kanyā.prasavinīm //
+KAZ03.2.37/ śulkam anvādheyam anyad vā bandhubhir dattaṃ bāndhavā hareyuḥ // iti strī.dhana.kalpaḥ / KAZ03.2.38/ varṣāṇy aṣṭāv aprajāyamānām aputrāṃ vandhyāṃ ca^ākāṅkṣeta, daśa nindum, dvādaśa kanyā.prasavinīm //
 
 KAZ03.2.39/ tataḥ putra.arthī dvitīyāṃ vindeta //
 
@@ -4155,15 +3744,11 @@ KAZ03.2.46/ na ca^akāmaḥ puruṣaḥ kuṣṭhinīm unmattāṃ vā gacchet /
 
 KAZ03.2.47/ strī tu putra.artham evaṃ.bhūtaṃ vā^upagacchet //
 
-KAZ03.2.48ab/ nīcatvaṃ para.deśaṃ vā prasthito rāja.kilbiṣī /  
-KAZ03.2.48cd/ prāṇa.abhihantā patitas tyājyaḥ klībo^api vā patiḥ //E
+KAZ03.2.48ab/ nīcatvaṃ para.deśaṃ vā prasthito rāja.kilbiṣī / KAZ03.2.48cd/ prāṇa.abhihantā patitas tyājyaḥ klībo^api vā patiḥ //E
 
-((iv) ṃarital duty^ (v) ṃaintenance^ (vi) Cruelty^ (vī) ḍisaffection^ (vīi) ṃisconduct^ (ix) Prohibition of favours and dealings)
+((iv) ṃarital duty^ (v) ṃaintenance^ (vi) Cruelty^ (vī) ḍisaffection^ (vīi) ṃisconduct^ (ix) Prohibition of favours and dealings) KAZ03.3.01/ dvādaśa.varṣā strī prāpta.vyavahārā bhavati, ṣoḍaśa.varṣaḥ pumān //
 
-KAZ03.3.01/ dvādaśa.varṣā strī prāpta.vyavahārā bhavati, ṣoḍaśa.varṣaḥ pumān //
-
-KAZ03.3.02/ ata ūrdhvam aśuśrūṣāyāṃ dvādaśa.paṇaḥ striyā daṇḍaḥ, puṃso dvi.guṇaḥ // iti śuśrūṣā /  
-KAZ03.3.03/ bharmaṇyāyām anirdiṣṭa.kālāyāṃ grāsa.ācchādanaṃ vā^adhikaṃ yathā.puruṣa.parivāpaṃ saviśeṣaṃ dadyāt //
+KAZ03.3.02/ ata ūrdhvam aśuśrūṣāyāṃ dvādaśa.paṇaḥ striyā daṇḍaḥ, puṃso dvi.guṇaḥ // iti śuśrūṣā / KAZ03.3.03/ bharmaṇyāyām anirdiṣṭa.kālāyāṃ grāsa.ācchādanaṃ vā^adhikaṃ yathā.puruṣa.parivāpaṃ saviśeṣaṃ dadyāt //
 
 KAZ03.3.04/ nirdiṣṭa.kālāyāṃ tad eva saṃkhyāya bandhaṃ ca dadyāt //
 
@@ -4178,8 +3763,7 @@ KAZ03.3.09/ tasya^atikrame vāg.daṇḍa.pāruṣya.daṇḍābhyām ardha.da�
 
 KAZ03.3.10/ tad eva striyā bhartari prasiddha.doṣāyāḥ //
 
-KAZ03.3.11/ īrṣyayā bāhya.vihāreṣu dvāreṣv atyayo yathā.nirdiṣṭaḥ // iti pāruṣyam /  
-KAZ03.3.12/ bhartāraṃ dviṣatī strī sapta.ārtavāny amaṇḍayamānā tadānīm eva sthāpya^ābharaṇaṃ nidhāya bhartāram anyayā saha śayānam anuśayīta //
+KAZ03.3.11/ īrṣyayā bāhya.vihāreṣu dvāreṣv atyayo yathā.nirdiṣṭaḥ // iti pāruṣyam / KAZ03.3.12/ bhartāraṃ dviṣatī strī sapta.ārtavāny amaṇḍayamānā tadānīm eva sthāpya^ābharaṇaṃ nidhāya bhartāram anyayā saha śayānam anuśayīta //
 
 KAZ03.3.13/ bhikṣuky.anvādhi.jñāti.kulānām anyatame vā bhartā dviṣan striyam ekām anuśayīta //
 
@@ -4212,16 +3796,11 @@ KAZ03.3.27/ śaṅkita.sthāne sambhāṣāyāṃ ca paṇa.sthāne śiphā.da�
 
 KAZ03.3.28/ strīṇāṃ grāma.madhye caṇḍālaḥ pakṣa.antare pañca.śiphā dadyāt //
 
-KAZ03.3.29/ paṇikaṃ vā prahāraṃ mokṣayet // ity atīcāraḥ /  
-KAZ03.3.30/ pratiṣiddhayoḥ strī.puṃsayor anyonya.upakāre kṣudraka.dravyāṇāṃ dvādaśa.paṇo daṇḍaḥ, sthūlaka.dravyāṇāṃ catur.viṃśati.paṇaḥ, hiraṇya.suvarṇayoś catuṣ.pañcāśat.paṇaḥ striyā daṇḍaḥ, puṃsor dvi.guṇaḥ //
+KAZ03.3.29/ paṇikaṃ vā prahāraṃ mokṣayet // ity atīcāraḥ / KAZ03.3.30/ pratiṣiddhayoḥ strī.puṃsayor anyonya.upakāre kṣudraka.dravyāṇāṃ dvādaśa.paṇo daṇḍaḥ, sthūlaka.dravyāṇāṃ catur.viṃśati.paṇaḥ, hiraṇya.suvarṇayoś catuṣ.pañcāśat.paṇaḥ striyā daṇḍaḥ, puṃsor dvi.guṇaḥ //
 
-KAZ03.3.31/ ta eva^agamyayor ardha.daṇḍāḥ, tathā pratiṣiddha.puruṣa.vyavahāreṣu ca // iti pratiṣedhaḥ /  
-KAZ03.3.32ab/ rāja.dviṣṭa.aticārābhyām ātma.apakramaṇena ca /  
-KAZ03.3.32cd/ strī.dhana.ānīta.śulkānām asvāmyaṃ jāyate striyāḥ //E
+KAZ03.3.31/ ta eva^agamyayor ardha.daṇḍāḥ, tathā pratiṣiddha.puruṣa.vyavahāreṣu ca // iti pratiṣedhaḥ / KAZ03.3.32ab/ rāja.dviṣṭa.aticārābhyām ātma.apakramaṇena ca / KAZ03.3.32cd/ strī.dhana.ānīta.śulkānām asvāmyaṃ jāyate striyāḥ //E
 
-(ḷeaving home^ ṅoing away (with a man)^ ṣhort absence from home^ ḷong absence from home)
-
-KAZ03.4.01/ pati.kulān niṣpatitāyāḥ striyāḥ ṣaṭ.paṇo daṇḍaḥ, anyatra viprakārāt //
+(ḷeaving home^ ṅoing away (with a man)^ ṣhort absence from home^ ḷong absence from home) KAZ03.4.01/ pati.kulān niṣpatitāyāḥ striyāḥ ṣaṭ.paṇo daṇḍaḥ, anyatra viprakārāt //
 
 KAZ03.4.02/ pratiṣiddhāyāṃ dvādaśa.paṇaḥ //
 
@@ -4264,8 +3843,7 @@ KAZ03.4.21/ pathi vyantare gūḍha.deśa.abhigamane maithuna.arthena śaṅkita
 
 KAZ03.4.22/ tāla.avacara.cāraṇa.matsya.bandhaka.lubdhaka.go.pālaka.śauṇḍikānām anyeṣāṃ ca prasṛṣṭa.strīkāṇāṃ pathy.anusaraṇam adoṣaḥ //
 
-KAZ03.4.23/ pratiṣiddhe vā nayataḥ puṃsaḥ striyo vā gacchantyās ta eva^ardha.daṇḍāḥ // iti pathy.anusaraṇam /  
-KAZ03.4.24/ hrasva.pravāsināṃ śūdra.vaiśya.kṣatriya.brāhmaṇānāṃ bhāryāḥ saṃvatsara.uttaraṃ kālam ākāṅkṣeran aprajātāḥ, saṃvatsara.adhikaṃ prajātāḥ //
+KAZ03.4.23/ pratiṣiddhe vā nayataḥ puṃsaḥ striyo vā gacchantyās ta eva^ardha.daṇḍāḥ // iti pathy.anusaraṇam / KAZ03.4.24/ hrasva.pravāsināṃ śūdra.vaiśya.kṣatriya.brāhmaṇānāṃ bhāryāḥ saṃvatsara.uttaraṃ kālam ākāṅkṣeran aprajātāḥ, saṃvatsara.adhikaṃ prajātāḥ //
 
 KAZ03.4.25/ prativihitā dvi.guṇaṃ kālam //
 
@@ -4301,14 +3879,9 @@ KAZ03.4.40/ tad.abhāve^apy asodaryaṃ sapiṇḍaṃ kulyaṃ vā^āsannam //
 
 KAZ03.4.41/ eteṣām eṣa eva kramaḥ //
 
-KAZ03.4.42ab/ etān utkramya dāyādān vedane jāra.karmaṇi /  
-KAZ03.4.42cd/ jāra.strī.dātṛ.vettāraḥ samprāptāḥ saṃgraha.atyayam //E
+KAZ03.4.42ab/ etān utkramya dāyādān vedane jāra.karmaṇi / KAZ03.4.42cd/ jāra.strī.dātṛ.vettāraḥ samprāptāḥ saṃgraha.atyayam //E
 
-(Partition of inheritance)
-
-(Order of inheritance)
-
-KAZ03.5.01/ anīśvarāḥ pitṛmantaḥ sthita.pitṛ.mātṛkāḥ putrāḥ //
+(Partition of inheritance) (Order of inheritance) KAZ03.5.01/ anīśvarāḥ pitṛmantaḥ sthita.pitṛ.mātṛkāḥ putrāḥ //
 
 KAZ03.5.02/ teṣām ūrdhvaṃ pitṛto dāya.vibhāgaḥ pitṛ.dravyāṇām //
 
@@ -4370,12 +3943,9 @@ KAZ03.5.31/ sati bhārya.arthe teṣām apatyam atad.vidhaṃ bhāgaṃ haret //
 
 KAZ03.5.32/ grāsa.ācchādanam itare patita.varjāḥ //
 
-KAZ03.5.33ab/ teṣāṃ ca kṛta.dārāṇāṃ lupte prajanane sati /  
-KAZ03.5.33cd/ sṛjeyur bāndhavāḥ putrāṃs teṣām aṃśān prakalpayet //E
+KAZ03.5.33ab/ teṣāṃ ca kṛta.dārāṇāṃ lupte prajanane sati / KAZ03.5.33cd/ sṛjeyur bāndhavāḥ putrāṃs teṣām aṃśān prakalpayet //E
 
-(ḍivision into shares)
-
-KAZ03.6.01/ eka.strī.putrāṇāṃ jyeṣṭha.aṃśaḥ - brāhmaṇānām ajāḥ, kṣatriyāṇām aśvāḥ, vaiśyānāṃ gāvaḥ, śūdrāṇām avayaḥ //
+(ḍivision into shares) KAZ03.6.01/ eka.strī.putrāṇāṃ jyeṣṭha.aṃśaḥ - brāhmaṇānām ajāḥ, kṣatriyāṇām aśvāḥ, vaiśyānāṃ gāvaḥ, śūdrāṇām avayaḥ //
 
 KAZ03.6.02/ kāṇa.laṅgās teṣāṃ madhyama.aṃśaḥ, bhinna.varṇāḥ kaniṣṭha.aṃśaḥ //
 
@@ -4421,12 +3991,9 @@ KAZ03.6.22/ brāhmaṇānāṃ tu pāraśavas tṛtīyam aṃśaṃ labheta, dv�
 
 KAZ03.6.23/ tad.abhāve pitur ācāryo^antevāsī vā //
 
-KAZ03.6.24ab/ kṣetre vā janayed asya niyuktaḥ kṣetrajaṃ sutam /  
-KAZ03.6.24cd/ mātṛ.bandhuḥ sagotro vā tasmai tat pradiśed dhanam //E
+KAZ03.6.24ab/ kṣetre vā janayed asya niyuktaḥ kṣetrajaṃ sutam / KAZ03.6.24cd/ mātṛ.bandhuḥ sagotro vā tasmai tat pradiśed dhanam //E
 
-(Classification of sons)
-
-KAZ03.7.01/ "para.parigrahe bījam utsṛṣṭaṃ kṣetriṇaḥ" ity ācāryāḥ //
+(Classification of sons) KAZ03.7.01/ "para.parigrahe bījam utsṛṣṭaṃ kṣetriṇaḥ" ity ācāryāḥ //
 
 KAZ03.7.02/ "mātā bhastrā, yasya retas tasya^apatyam" ity apare //
 
@@ -4460,8 +4027,7 @@ KAZ03.7.16/ svayaṃ bandhubhir vā putra.bhāva.upagata upagataḥ //
 
 KAZ03.7.17/ putratve^adhikṛtaḥ kṛtakaḥ //
 
-KAZ03.7.18/ parikrītaḥ krītaḥ // iti /  
-KAZ03.7.19/ aurase tu^utpanne savarṇās tṛtīya.aṃśa.harāḥ, asavarṇā grāsa.ācchādana.bhāginaḥ //
+KAZ03.7.18/ parikrītaḥ krītaḥ // iti / KAZ03.7.19/ aurase tu^utpanne savarṇās tṛtīya.aṃśa.harāḥ, asavarṇā grāsa.ācchādana.bhāginaḥ //
 
 KAZ03.7.20/ brāhmaṇa.kṣatriyayor anantarā.putrāḥ savarṇāḥ, eka.antarā asavarṇāḥ //
 
@@ -4503,14 +4069,9 @@ KAZ03.7.38/ kevalam evaṃ vartamānaḥ svargam āpnoti rājā, narakam anyath�
 
 KAZ03.7.39/ sarveṣām antarālānāṃ samo vibhāgaḥ //
 
-KAZ03.7.40ab/ deśasya jātyāḥ saṃghasya dharmo grāmasya vā^api yaḥ /  
-KAZ03.7.40cd/ ucitas tasya tena^eva dāya.dharmaṃ prakalpayet //E
+KAZ03.7.40ab/ deśasya jātyāḥ saṃghasya dharmo grāmasya vā^api yaḥ / KAZ03.7.40cd/ ucitas tasya tena^eva dāya.dharmaṃ prakalpayet //E
 
-(Immovable property)
-
-(ḍwelling-places)
-
-KAZ03.8.01/ sāmanta.pratyayā vāstu.vivādāḥ //
+(Immovable property) (ḍwelling-places) KAZ03.8.01/ sāmanta.pratyayā vāstu.vivādāḥ //
 
 KAZ03.8.02/ gṛhaṃ kṣetram ārāmaḥ setu.bandhas taṭākam ādhāro vā vāstuḥ //
 
@@ -4536,7 +4097,7 @@ KAZ03.8.12/ tasya^atikrame catur.viṃśati.paṇo daṇḍaḥ //
 
 KAZ03.8.13/ sarva.vāstukayoḥ prākṣiptakayor vā śālayoḥ kiṣkur antarikā tripadī vā //
 
-KAZ03.8.14/ tayoś catur.aṅgulaṃ nīpra.antaram<nīvra.antaram?> samārūḍhakaṃ vā //
+KAZ03.8.14/ tayoś catur.aṅgulaṃ nīpra.antaram\<nīvra.antaram?> samārūḍhakaṃ vā //
 
 KAZ03.8.15/ kiṣku.mātram āṇi.dvāram antarikāyāṃ khaṇḍa.phulla.artham asampātaṃ kārayet //
 
@@ -4564,12 +4125,9 @@ KAZ03.8.26/ sāmānye veśmani sāhāyyam aprayacchataḥ, sāmānyam uparundhat
 
 KAZ03.8.27/ vināśayatas tad.dvi.guṇaḥ //
 
-KAZ03.8.28ab/ koṣṭhaka.aṅgaṇa.varcānām agni.kuṭṭana.śālayoḥ /  
-KAZ03.8.28cd/ vivṛtānāṃ ca sarveṣāṃ sāmānyo bhoga iṣyate //E
+KAZ03.8.28ab/ koṣṭhaka.aṅgaṇa.varcānām agni.kuṭṭana.śālayoḥ / KAZ03.8.28cd/ vivṛtānāṃ ca sarveṣāṃ sāmānyo bhoga iṣyate //E
 
-(ṣale of immovable property^ Fixing of boundaries^ Encroachment and ḍamage)
-
-KAZ03.9.01/ jñāti.sāmanta.dhanikāḥ krameṇa bhūmi.parigrahān kretum abhyābhaveyuḥ //
+(ṣale of immovable property^ Fixing of boundaries^ Encroachment and ḍamage) KAZ03.9.01/ jñāti.sāmanta.dhanikāḥ krameṇa bhūmi.parigrahān kretum abhyābhaveyuḥ //
 
 KAZ03.9.02/ tato^anye bāhyāḥ //
 
@@ -4585,8 +4143,7 @@ KAZ03.9.07/ asvāmi.pratikrośe catur.viṃśati.paṇo daṇḍaḥ //
 
 KAZ03.9.08/ sapta.rātrād ūrdhvam anabhisarataḥ pratikruṣṭo vikrīṇīta //
 
-KAZ03.9.09/ pratikruṣṭa.atikrame vāstuni dviśato daṇḍaḥ, anyatra catur.viṃśati.paṇo daṇḍaḥ // iti vāstu.vikrayaḥ /  
-KAZ03.9.10/ sīma.vivādaṃ grāmayor ubhayoḥ sāmantā pañca.grāmī daśa.grāmī vā setubhiḥ sthāvaraiḥ kṛtrimair vā kuryāt //
+KAZ03.9.09/ pratikruṣṭa.atikrame vāstuni dviśato daṇḍaḥ, anyatra catur.viṃśati.paṇo daṇḍaḥ // iti vāstu.vikrayaḥ / KAZ03.9.10/ sīma.vivādaṃ grāmayor ubhayoḥ sāmantā pañca.grāmī daśa.grāmī vā setubhiḥ sthāvaraiḥ kṛtrimair vā kuryāt //
 
 KAZ03.9.11/ karṣaka.go.pālaka.vṛddhāḥ pūrva.bhuktikā vā bāhyāḥ setūnām abhijñā bahava eko vā nirdiśya sīma.setūn viparīta.veṣāḥ sīmānaṃ nayeyuḥ //
 
@@ -4609,8 +4166,7 @@ KAZ03.9.21/ maryādā.apaharaṇe pūrvaḥ sāhasa.daṇḍaḥ //
 
 KAZ03.9.22/ maryādā.bhede catur.viṃśati.paṇaḥ //
 
-KAZ03.9.23/ tena tapo.vana.vivīta.mahā.patha.śmaśāna.deva.kula.yajana.puṇya.sthāna.vivādā vyākhyātāḥ // iti maryādā.sthāpanam /  
-KAZ03.9.24/ sarva eva vivādāḥ sāmanta.pratyayāḥ //
+KAZ03.9.23/ tena tapo.vana.vivīta.mahā.patha.śmaśāna.deva.kula.yajana.puṇya.sthāna.vivādā vyākhyātāḥ // iti maryādā.sthāpanam / KAZ03.9.24/ sarva eva vivādāḥ sāmanta.pratyayāḥ //
 
 KAZ03.9.25/ vivīta.sthala.kedāra.ṣaṇḍa.khala.veśma.vāhana.koṣṭhānāṃ pūrvaṃ.pūrvam ābādhaṃ saheta //
 
@@ -4638,12 +4194,9 @@ KAZ03.9.36/ prakraya.avakraya.adhibhāga.bhoganiṣṛṣṭa.upabhoktāraś ca^
 
 KAZ03.9.37/ arpatīkāre hīna.dvi.guṇo daṇḍaḥ //
 
-KAZ03.9.38ab/ setubhyo muñcatas toyam avāre ṣaṭ.paṇo damaḥ /  
-KAZ03.9.38cd/ vāre vā toyam anyeṣāṃ pramādena^uparundhataḥ //E
+KAZ03.9.38ab/ setubhyo muñcatas toyam avāre ṣaṭ.paṇo damaḥ / KAZ03.9.38cd/ vāre vā toyam anyeṣāṃ pramādena^uparundhataḥ //E
 
-(ḍamage to pastures, fields and roads)
-
-KAZ03.10.01/ karma.udaka.mārgam ucitaṃ rundhataḥ kurvato^anucitaṃ vā pūrvaḥ sāhasa.daṇḍaḥ, setu.kūpa.puṇya.sthāna.caitya.deva.āyatanāni ca para.bhūmau niveśayataḥ //
+(ḍamage to pastures, fields and roads) KAZ03.10.01/ karma.udaka.mārgam ucitaṃ rundhataḥ kurvato^anucitaṃ vā pūrvaḥ sāhasa.daṇḍaḥ, setu.kūpa.puṇya.sthāna.caitya.deva.āyatanāni ca para.bhūmau niveśayataḥ //
 
 KAZ03.10.02/ pūrva.anuvṛttaṃ dharma.setum ādhānaṃ vikrayaṃ vā nayato nāyayato vā madhyamaḥ sāhasa.daṇḍaḥ, śrotṛṛṇām uttamaḥ, anyatra bhagna.utsṛṣṭāt //
 
@@ -4732,12 +4285,9 @@ KAZ03.10.44/ prahavaṇeṣu ca^eṣāṃ brāhmaṇā na^akāmāḥ kuryuḥ, a
 
 KAZ03.10.45/ tena deśa.jāti.kula.saṃghānāṃ samayasya^anapākarma vyākhyātam //
 
-KAZ03.10.46ab/ rājā deśa.hitān setūn kurvatāṃ pathi saṃkramān /  
-KAZ03.10.46cd/ grāma.śobhāś ca rakṣāś ca teṣāṃ priya.hitaṃ caret //E
+KAZ03.10.46ab/ rājā deśa.hitān setūn kurvatāṃ pathi saṃkramān / KAZ03.10.46cd/ grāma.śobhāś ca rakṣāś ca teṣāṃ priya.hitaṃ caret //E
 
-(ṇon-payment of debts)
-
-KAZ03.11.01/ sapāda.paṇā dharmyā māsa.vṛddhiḥ paṇa.śatasya, pañca.paṇā vyāvahārikī, daśa.paṇā kāntāragāṇām, viṃśati.paṇā sāmudrāṇām //
+(ṇon-payment of debts) KAZ03.11.01/ sapāda.paṇā dharmyā māsa.vṛddhiḥ paṇa.śatasya, pañca.paṇā vyāvahārikī, daśa.paṇā kāntāragāṇām, viṃśati.paṇā sāmudrāṇām //
 
 KAZ03.11.02/ tataḥ paraṃ kartuḥ kārayituś ca pūrvaḥ sāhasa.daṇḍaḥ, śrotṛṛṇām eka.ekaṃ pratyardha.daṇḍaḥ //
 
@@ -4835,12 +4385,9 @@ KAZ03.11.48/ dhruvaṃ hi sākṣibhiḥ śrotavyam //
 
 KAZ03.11.49/ aśṛṇvatāṃ catur.viṃśati.paṇo daṇḍaḥ, tato^ardham abruvāṇānām //
 
-KAZ03.11.50ab/ deśa.kāla.avidūrasthān sākṣiṇaḥ pratipādayet /  
-KAZ03.11.50cd/ dūrasthān aprasārān vā svāmi.vākyena sādhayet //E
+KAZ03.11.50ab/ deśa.kāla.avidūrasthān sākṣiṇaḥ pratipādayet / KAZ03.11.50cd/ dūrasthān aprasārān vā svāmi.vākyena sādhayet //E
 
-(ḍeposits)
-
-KAZ03.12.01/ upanidhir ṛṇena vyākhyātaḥ //
+(ḍeposits) KAZ03.12.01/ upanidhir ṛṇena vyākhyātaḥ //
 
 KAZ03.12.02/ para.cakra.āṭavikābhyāṃ durga.rāṣṭra.vilope vā, pratirodhakair vā grāma.sārtha.vraja.vilope, cakra.yukta.nāśe vā, grāma.madhya.agny.udaka.ābādhe jvālā.vega.uparuddhe vā, nāvi nimagnāyāṃ muṣitāyāṃ vā svayam uparūḍho na^upanidhim abhyāvahet //
 
@@ -4944,12 +4491,9 @@ KAZ03.12.51/ dravya.bhogānām āgamaṃ ca^asya^anuyuñjīta, tasya ca^arthasya
 
 KAZ03.12.52/ etena mithaḥ.samavāyo vyākhyātaḥ //
 
-KAZ03.12.53ab/ tasmāt sākṣimad acchannaṃ kuryāt samyag.vibhāṣitam /  
-KAZ03.12.53cd/ sve pare vā jane kāryaṃ deśa.kāla.agra.varṇataḥ //E
+KAZ03.12.53ab/ tasmāt sākṣimad acchannaṃ kuryāt samyag.vibhāṣitam / KAZ03.12.53cd/ sve pare vā jane kāryaṃ deśa.kāla.agra.varṇataḥ //E
 
-(ḷaw concerning slaves and labourers)
-
-KAZ03.13.01/ udara.dāsa.varjam ārya.prāṇam aprāpta.vyavahāraṃ śūdraṃ vikraya.ādhānaṃ nayataḥ sva.janasya dvādaśa.paṇo daṇḍaḥ, vaiśyaṃ dvi.guṇaḥ, kṣatriyaṃ tri.guṇaḥ, brāhmaṇaṃ catur.guṇaḥ //
+(ḷaw concerning slaves and labourers) KAZ03.13.01/ udara.dāsa.varjam ārya.prāṇam aprāpta.vyavahāraṃ śūdraṃ vikraya.ādhānaṃ nayataḥ sva.janasya dvādaśa.paṇo daṇḍaḥ, vaiśyaṃ dvi.guṇaḥ, kṣatriyaṃ tri.guṇaḥ, brāhmaṇaṃ catur.guṇaḥ //
 
 KAZ03.13.02/ para.janasya pūrva.madhyama.uttama.vadhā daṇḍāḥ, kretṛ.śrotṛṛṇāṃ ca //
 
@@ -4997,8 +4541,7 @@ KAZ03.13.23/ svāminaḥ svasyāṃ dāsyāṃ jātaṃ samātṛkam adāsaṃ v
 
 KAZ03.13.24/ gṛhyā cet kuṭumba.artha.cintanī mātā bhrātā bhaginī ca^asyā adāsāḥ syuḥ //
 
-KAZ03.13.25/ dāsaṃ dāsīṃ vā niṣkrīya punar vikraya.ādhānaṃ nayato dvādaśa.paṇo daṇḍaḥ, anyatra svayaṃ.vādibhyaḥ // iti dāsa.kalpaḥ /  
-KAZ03.13.26/ karma.karasya karma.sambandham āsannā vidyuḥ //
+KAZ03.13.25/ dāsaṃ dāsīṃ vā niṣkrīya punar vikraya.ādhānaṃ nayato dvādaśa.paṇo daṇḍaḥ, anyatra svayaṃ.vādibhyaḥ // iti dāsa.kalpaḥ / KAZ03.13.26/ karma.karasya karma.sambandham āsannā vidyuḥ //
 
 KAZ03.13.27/ yathā.sambhāṣitaṃ vetanaṃ labheta, karma.kāla.anurūpam asambhāṣita.vetanaḥ //
 
@@ -5020,14 +4563,9 @@ KAZ03.13.35/ nadī.vega.jvālā.stena.vyāla.uparuddhaḥ sarva.sva.putra.dāra.
 
 KAZ03.13.36/ tena sarvatra^ārta.dāna.anuśayā vyākhyātāḥ //
 
-KAZ03.13.37ab/ labheta puṃścalī bhogaṃ saṃgamasya^upaliṅganāt /  
-KAZ03.13.37cd/ atiyācnā tu jīyeta daurmatya.avinayena vā //E
+KAZ03.13.37ab/ labheta puṃścalī bhogaṃ saṃgamasya^upaliṅganāt / KAZ03.13.37cd/ atiyācnā tu jīyeta daurmatya.avinayena vā //E
 
-(ḍuties of servants)
-
-(Undertaking in partnership)
-
-KAZ03.14.01/ gṛhītvā vetanaṃ karma^akurvato bhṛtakasya dvādaśa.paṇo daṇḍaḥ, saṃrodhaś ca^ā.karaṇāt //
+(ḍuties of servants) (Undertaking in partnership) KAZ03.14.01/ gṛhītvā vetanaṃ karma^akurvato bhṛtakasya dvādaśa.paṇo daṇḍaḥ, saṃrodhaś ca^ā.karaṇāt //
 
 KAZ03.14.02/ aśaktaḥ kutsite karmaṇi vyādhau vyasane vā^anuśayaṃ labheta, pareṇa vā kārayitum //
 
@@ -5102,12 +4640,9 @@ KAZ03.14.36/ asamāpte tu karmaṇi yājyaṃ yājakaṃ vā tyajataḥ pūrva�
 KAZ03.14.37ab/ anāhita.agniḥ śata.guru.yajvā ca sahasraguḥ /  
 KAZ03.14.37cd/ surāpo vṛṣalī.bhartā brahmahā guru.talpagaḥ //
 
-KAZ03.14.38ab/ asat.pratigrahe yuktaḥ stenaḥ kutsita.yājakaḥ /  
-KAZ03.14.38cd/ adoṣas tyaktum anyonyaṃ karma.saṃkara.niścayāt //E
+KAZ03.14.38ab/ asat.pratigrahe yuktaḥ stenaḥ kutsita.yājakaḥ / KAZ03.14.38cd/ adoṣas tyaktum anyonyaṃ karma.saṃkara.niścayāt //E
 
-(ṛescission of sale and purchase)
-
-KAZ03.15.01/ vikrīya paṇyam aprayacchato dvādaśa.paṇo daṇḍaḥ, anyatra doṣa.upanipāta.aviṣahyebhyaḥ //
+(ṛescission of sale and purchase) KAZ03.15.01/ vikrīya paṇyam aprayacchato dvādaśa.paṇo daṇḍaḥ, anyatra doṣa.upanipāta.aviṣahyebhyaḥ //
 
 KAZ03.15.02/ paṇya.doṣo doṣaḥ //
 
@@ -5141,16 +4676,9 @@ KAZ03.15.17/ ā.tri.pakṣād iti catuṣpadānām upāvartanam, ā.saṃvatsar�
 
 KAZ03.15.18/ tāvatā hi kālena śakyaṃ śauca.āśauce jñātum //
 
-KAZ03.15.19ab/ dātā pratigrahītā ca syātāṃ na^upahatau yathā /  
-KAZ03.15.19cd/ dāne kraye vā^anuśayaṃ tathā kuryuḥ sabhāsadaḥ //E
+KAZ03.15.19ab/ dātā pratigrahītā ca syātāṃ na^upahatau yathā / KAZ03.15.19cd/ dāne kraye vā^anuśayaṃ tathā kuryuḥ sabhāsadaḥ //E
 
-(ṇon-conveyance of gifts)
-
-(ṣale without ownership)
-
-(ṛelation of ownership)
-
-KAZ03.16.01/ dattasya^apradānam ṛṇa.ādānena vyākhyātam //
+(ṇon-conveyance of gifts) (ṣale without ownership) (ṛelation of ownership) KAZ03.16.01/ dattasya^apradānam ṛṇa.ādānena vyākhyātam //
 
 KAZ03.16.02/ dattam avyavahāryam ekatra^anuśaye varteta //
 
@@ -5166,8 +4694,7 @@ KAZ03.16.07/ roṣa.dānaṃ para.hiṃsāyāṃ, rājñām upari darpa.dānaṃ
 
 KAZ03.16.08/ tatra^uttamo daṇḍaḥ //
 
-KAZ03.16.09/ prātibhāvyaṃ daṇḍa.śulka.śeṣam ākṣikaṃ saurikaṃ ca na^akāmaḥ putro dāyādo vā riktha.haro dadyāt // iti dattasya^anapākarma /  
-KAZ03.16.10/ asvāmi.vikrayas tu - naṣṭa.apahṛtam āsādya svāmī dharmasthena grāhayet //
+KAZ03.16.09/ prātibhāvyaṃ daṇḍa.śulka.śeṣam ākṣikaṃ saurikaṃ ca na^akāmaḥ putro dāyādo vā riktha.haro dadyāt // iti dattasya^anapākarma / KAZ03.16.10/ asvāmi.vikrayas tu - naṣṭa.apahṛtam āsādya svāmī dharmasthena grāhayet //
 
 KAZ03.16.11/ deśa.kāla.atipattau vā svayaṃ gṛhītvā^upaharet //
 
@@ -5203,8 +4730,7 @@ KAZ03.16.26/ cora.hṛtam avidyamānaṃ sva.dravyebhyaḥ prayacchet, pratyāne
 
 KAZ03.16.27/ svayaṃ.grāheṇa^āhṛtaṃ pratyānīya tan.niṣkrayaṃ vā prayacchet //
 
-KAZ03.16.28/ para.viṣayād vā vikrameṇa^ānītaṃ yathā.pradiṣṭaṃ rājñā bhuñjīta, anyatra^ārya.prāṇebhyo deva.brāhmaṇa.tapasvi.dravyebhyaś ca // ity asvāmi.vikrayaḥ /  
-KAZ03.16.29/ sva.svāmi.sambandhas tu - bhoga.anuvṛttir ucchinna.deśānāṃ yathā.svaṃ dravyāṇām //
+KAZ03.16.28/ para.viṣayād vā vikrameṇa^ānītaṃ yathā.pradiṣṭaṃ rājñā bhuñjīta, anyatra^ārya.prāṇebhyo deva.brāhmaṇa.tapasvi.dravyebhyaś ca // ity asvāmi.vikrayaḥ / KAZ03.16.29/ sva.svāmi.sambandhas tu - bhoga.anuvṛttir ucchinna.deśānāṃ yathā.svaṃ dravyāṇām //
 
 KAZ03.16.30/ yat svaṃ dravyam anyair bhujyamānaṃ daśa varṣāṇy upekṣeta, hīyeta^asya, anyatra bāla.vṛddha.vyādhita.vyasani.proṣita.deśa.tyāga.rājya.vibhramebhyaḥ //
 
@@ -5230,12 +4756,9 @@ KAZ03.16.40/ te yathā.svam upavāsa.vratair ārādhayeyuḥ, anyatra pāruṣya
 
 KAZ03.16.41/ teṣu yathā.uktā daṇḍāḥ kāryāḥ //
 
-KAZ03.16.42ab/ pravrajyāsu vṛthā.ācārān rājā daṇḍena vārayet /  
-KAZ03.16.42cd/ dharmo hy adharma.upahataḥ śāstāraṃ hanty upekṣitaḥ //E
+KAZ03.16.42ab/ pravrajyāsu vṛthā.ācārān rājā daṇḍena vārayet / KAZ03.16.42cd/ dharmo hy adharma.upahataḥ śāstāraṃ hanty upekṣitaḥ //E
 
-(Forcible seiśure)
-
-KAZ03.17.01/ sāhasam anvayavat prasabha.karma //
+(Forcible seiśure) KAZ03.17.01/ sāhasam anvayavat prasabha.karma //
 
 KAZ03.17.02/ niranvaye steyam, apavyayane ca //
 
@@ -5266,12 +4789,9 @@ KAZ03.17.14/ sa cet kopaṃ madaṃ mohaṃ vā^apadiśed yathā.uktavad daṇ�
 KAZ03.17.15ab/ daṇḍa.karmasu sarveṣu rūpam aṣṭa.paṇaṃ śatam /  
 KAZ03.17.15cd/ śatāt pareṣu vyājīṃ ca vidyāt pañca.paṇaṃ śatam //
 
-KAZ03.17.16ab/ prajānāṃ doṣa.bāhulyād rājñāṃ vā bhāva.doṣataḥ /  
-KAZ03.17.16cd/ rūpa.vyājyāv adharmiṣṭhe dharmyā tu prakṛtiḥ smṛtā //E
+KAZ03.17.16ab/ prajānāṃ doṣa.bāhulyād rājñāṃ vā bhāva.doṣataḥ / KAZ03.17.16cd/ rūpa.vyājyāv adharmiṣṭhe dharmyā tu prakṛtiḥ smṛtā //E
 
-(Verbal injury)
-
-KAZ03.18.01/ vāk.pāruṣyam upavādaḥ kutsanam abhibhartsanam iti //
+(Verbal injury) KAZ03.18.01/ vāk.pāruṣyam upavādaḥ kutsanam abhibhartsanam iti //
 
 KAZ03.18.02/ śarīra.prakṛti.śruta.vṛtti.jana.padānāṃ śarīra.upavāde kāṇa.khañja.ādibhiḥ satye tri.paṇo daṇḍaḥ, mithyā.upavāde ṣaṭ.paṇo daṇḍaḥ //
 
@@ -5293,12 +4813,9 @@ KAZ03.18.10/ aśaktaḥ kopaṃ madaṃ mohaṃ vā^apadiśed dvādaśa.paṇa�
 
 KAZ03.18.11/ jāta.vaira.āśayaḥ śaktaś ca^apakartuṃ yāvaj.jīvika.avasthaṃ dadyāt //
 
-KAZ03.18.12ab/ sva.deśa.grāmayoḥ pūrvaṃ madhyamaṃ jāti.saṃghayoḥ /  
-KAZ03.18.12cd/ ākrośād deva.caityānām uttamaṃ daṇḍam arhati //E
+KAZ03.18.12ab/ sva.deśa.grāmayoḥ pūrvaṃ madhyamaṃ jāti.saṃghayoḥ / KAZ03.18.12cd/ ākrośād deva.caityānām uttamaṃ daṇḍam arhati //E
 
-(Physical injury)
-
-KAZ03.19.01/ daṇḍa.pāruṣyaṃ sparśanam avagūrṇaṃ prahatam iti //
+(Physical injury) KAZ03.19.01/ daṇḍa.pāruṣyaṃ sparśanam avagūrṇaṃ prahatam iti //
 
 KAZ03.19.02/ nābher adhaḥ.kāyaṃ hasta.paṅka.bhasma.pāṃsubhir iti spṛśatas tri.paṇo daṇḍaḥ, tair eva^amedhyaiḥ pāda.ṣṭhīvikābhyāṃ ca ṣaṭ.paṇaḥ, chardi.mūtra.purīṣa.ādibhir dvādaśa.paṇaḥ //
 
@@ -5356,14 +4873,9 @@ KAZ03.19.28/ pura.upavana.vanaspatīnāṃ puṣpa.phalac.chāyāvatāṃ praroh
 
 KAZ03.19.29/ puṣpa.phalac.chāyāvad.gulma.latāsv ardha.daṇḍāḥ, puṇya.sthāna.tapo.vana.śmaśāna.drumeṣu ca //
 
-KAZ03.19.30ab/ sīma.vṛkṣeṣu caityeṣu drumeṣv ālakṣiteṣu ca /  
-KAZ03.19.30cd/ ta eva dvi.guṇā daṇḍāḥ kāryā rāja.vaneṣu ca //E
+KAZ03.19.30ab/ sīma.vṛkṣeṣu caityeṣu drumeṣv ālakṣiteṣu ca / KAZ03.19.30cd/ ta eva dvi.guṇā daṇḍāḥ kāryā rāja.vaneṣu ca //E
 
-(ṅambling and betting)
-
-(ṃiscellaneous)
-
-KAZ03.20.01/ dyūta.adhyakṣo dyūtam eka.mukhaṃ kārayet //
+(ṅambling and betting) (ṃiscellaneous) KAZ03.20.01/ dyūta.adhyakṣo dyūtam eka.mukhaṃ kārayet //
 
 KAZ03.20.02/ anyatra dīvyato dvādaśa.paṇo daṇḍo gūḍha.ājīvi.jñāpana.artham //
 
@@ -5409,14 +4921,9 @@ KAZ03.20.22/ deva.brāhmaṇa.tapasvi.strī.bāla.vṛddha.vyādhitānām anāth
 
 KAZ03.20.23/ pūjyā vidyā.buddhi.pauruṣa.abhijana.karma.atiśayataś ca puruṣāḥ //
 
-KAZ03.20.24ab/ evaṃ kāryāṇi dharmasthāḥ kuryur acchala.darśinaḥ /  
-KAZ03.20.24cd/ samāḥ sarveṣu bhāveṣu viśvāsyā loka.sampriyāḥ //E
+KAZ03.20.24ab/ evaṃ kāryāṇi dharmasthāḥ kuryur acchala.darśinaḥ / KAZ03.20.24cd/ samāḥ sarveṣu bhāveṣu viśvāsyā loka.sampriyāḥ //E
 
-(ṣuppression of criminals)
-
-(Keeping a watch over artisans)
-
-KAZ04.1.01/ pradeṣṭāras trayas trayo^amātyāḥ kaṇṭaka.śodhanaṃ kuryuḥ //
+(ṣuppression of criminals) (Keeping a watch over artisans) KAZ04.1.01/ pradeṣṭāras trayas trayo^amātyāḥ kaṇṭaka.śodhanaṃ kuryuḥ //
 
 KAZ04.1.02/ arthya.pratīkārāḥ kāru.śāsitāraḥ saṃnikṣeptāraḥ sva.vitta.kāravaḥ śreṇī.pramāṇā nikṣepaṃ gṛhṇīyuḥ //
 
@@ -5544,12 +5051,9 @@ KAZ04.1.63/ teṣām ayaḥ.śūlena yāvataḥ paṇān abhivadeyus tāvantaḥ
 
 KAZ04.1.64/ śeṣāṇāṃ karmaṇāṃ niṣpatti.vetanaṃ śilpināṃ kalpayet //
 
-KAZ04.1.65ab/ evaṃ corān acora.ākhyān vaṇik.kāru.kuśīlavān /  
-KAZ04.1.66cd/ bhikṣukān kuhakāṃś ca^anyān vārayed deśa.pīḍanāt //E
+KAZ04.1.65ab/ evaṃ corān acora.ākhyān vaṇik.kāru.kuśīlavān / KAZ04.1.66cd/ bhikṣukān kuhakāṃś ca^anyān vārayed deśa.pīḍanāt //E
 
-(Keeping a watch over traders)
-
-KAZ04.2.01/ saṃsthā.adhyakṣaḥ paṇya.saṃsthāyāṃ purāṇa.bhāṇḍānāṃ sva.karaṇa.viśuddhānām ādhānaṃ vikrayaṃ vā sthāpayet //
+(Keeping a watch over traders) KAZ04.2.01/ saṃsthā.adhyakṣaḥ paṇya.saṃsthāyāṃ purāṇa.bhāṇḍānāṃ sva.karaṇa.viśuddhānām ādhānaṃ vikrayaṃ vā sthāpayet //
 
 KAZ04.2.02/ tulā.māna.bhāṇḍāni ca^avekṣeta pautava.apacārāt //
 
@@ -5619,12 +5123,9 @@ KAZ04.2.34/ teṣv avikrīteṣu na^anye vikrīṇīran //
 
 KAZ04.2.35/ tāni divasa.vetanena vikrīṇīrann anugraheṇa prajānām //
 
-KAZ04.2.36ab/ deśa.kāla.antaritānāṃ tu paṇyānāṃ - prakṣepaṃ paṇya.niṣpattiṃ śulkaṃ vṛddhim avakrayam /  
-KAZ04.2.36cd/ vyayān anyāṃś ca saṃkhyāya sthāpayed argham arghavit //E
+KAZ04.2.36ab/ deśa.kāla.antaritānāṃ tu paṇyānāṃ - prakṣepaṃ paṇya.niṣpattiṃ śulkaṃ vṛddhim avakrayam / KAZ04.2.36cd/ vyayān anyāṃś ca saṃkhyāya sthāpayed argham arghavit //E
 
-(ṛemedial measures during calamities)
-
-KAZ04.3.01/ daivāny aṣṭau mahā.bhayāni - agnir udakaṃ vyādhir durbhikṣaṃ mūṣikā vyālāḥ sarpā rakṣāṃsi^iti //
+(ṛemedial measures during calamities) KAZ04.3.01/ daivāny aṣṭau mahā.bhayāni - agnir udakaṃ vyādhir durbhikṣaṃ mūṣikā vyālāḥ sarpā rakṣāṃsi^iti //
 
 KAZ04.3.02/ tebhyo jana.padaṃ rakṣet //
 
@@ -5710,12 +5211,9 @@ KAZ04.3.42/ "caruṃ vaś carāmaḥ" ity evaṃ sarva.bhayeṣv aho.rātraṃ c
 
 KAZ04.3.43/ sarvatra ca^upahatān pitā^iva^anugṛhṇīyāt //
 
-KAZ04.3.44ab/ māyā.yogavidas tasmād viṣaye siddha.tāpasāḥ /  
-KAZ04.3.44cd/ vaseyuḥ pūjitā rājñā daiva.āpat.pratikāriṇaḥ //E
+KAZ04.3.44ab/ māyā.yogavidas tasmād viṣaye siddha.tāpasāḥ / KAZ04.3.44cd/ vaseyuḥ pūjitā rājñā daiva.āpat.pratikāriṇaḥ //E
 
-(ṅuarding against persons with secret means of income)
-
-KAZ04.4.01/ samāhartṛ.praṇidhau jana.pada.rakṣaṇam uktam //
+(ṅuarding against persons with secret means of income) KAZ04.4.01/ samāhartṛ.praṇidhau jana.pada.rakṣaṇam uktam //
 
 KAZ04.4.02/ tasya kaṇṭaka.śodhanaṃ vakṣyāmaḥ //
 
@@ -5759,12 +5257,9 @@ KAZ04.4.21/ prajñātaḥ kūṭa.rūpa.kāraka iti pravāsyeta //
 
 KAZ04.4.22/ tena rāgasya^apahartā kūṭa.suvarṇa.vyavahārī ca vyākhyātaḥ //
 
-KAZ04.4.23ab/ ārabdhāras tu hiṃsāyāṃ gūḍha.ājīvās trayodaśa /  
-KAZ04.4.23cd/ pravāsyā niṣkraya.arthaṃ vā dadyur doṣa.viśeṣataḥ //E
+KAZ04.4.23ab/ ārabdhāras tu hiṃsāyāṃ gūḍha.ājīvās trayodaśa / KAZ04.4.23cd/ pravāsyā niṣkraya.arthaṃ vā dadyur doṣa.viśeṣataḥ //E
 
-(ḍetection of criminals through secret agents in the disguise of holy men)
-
-KAZ04.5.01/ sattri.prayogād ūrdhvaṃ siddha.vyañjanā māṇavān māṇava.vidyābhiḥ pralobhayeyuḥ, prasvāpana.antar.dhāna.dvāra.apoha.mantreṇa pratirodhakān, saṃvadana.mantreṇa pāratalpikān //
+(ḍetection of criminals through secret agents in the disguise of holy men) KAZ04.5.01/ sattri.prayogād ūrdhvaṃ siddha.vyañjanā māṇavān māṇava.vidyābhiḥ pralobhayeyuḥ, prasvāpana.antar.dhāna.dvāra.apoha.mantreṇa pratirodhakān, saṃvadana.mantreṇa pāratalpikān //
 
 KAZ04.5.02/ teṣāṃ kṛta.utsāhānāṃ mahāntaṃ saṃgham ādāya rātrāv anyaṃ grāmam uddiśya^anyaṃ grāmaṃ kṛtaka.strī.puruṣaṃ gatvā brūyuḥ - "iha^eva vidyā.prabhāvo dṛśyatāṃ, kṛcchraḥ para.grāmo gantum" iti //
 
@@ -5798,30 +5293,13 @@ KAZ04.5.16/ abhiyoge gūḍha.balair ghātayeyuḥ, madana.rasa.yuktena vā path
 
 KAZ04.5.17/ gṛhīta.loptra.bhārān āyata.gata.pariśrāntān prasvapataḥ prahavaṇeṣu yoga.surā.mattān vā grāhayeyuḥ //
 
-KAZ04.5.18ab/ pūrvavac ca gṛhītvā^enān samāhartā prarūpayet /  
-KAZ04.5.18cd/ sarvajña.khyāpanaṃ rājñaḥ kārayan rāṣṭra.vāsiṣu //E
+KAZ04.5.18ab/ pūrvavac ca gṛhītvā^enān samāhartā prarūpayet / KAZ04.5.18cd/ sarvajña.khyāpanaṃ rājñaḥ kārayan rāṣṭra.vāsiṣu //E
 
-(Arrest on suspicion, with the stolen article and by indications of the act)
+(Arrest on suspicion, with the stolen article and by indications of the act) KAZ04.6.01/ siddha.prayogād ūrdhvaṃ śaṅkā.rūpa.karma.abhigrahaḥ //
 
-KAZ04.6.01/ siddha.prayogād ūrdhvaṃ śaṅkā.rūpa.karma.abhigrahaḥ //
+KAZ04.6.02a/ kṣīṇa.dāya.kuṭumbam, alpa.nirveśaṃ, viparīta.deśa.jāti.gotra.nāma.karma.apadeśaṃ, pracchanna.vṛtti.karmāṇaṃ,- KAZ04.6.02b/ māṃsa.surā.bhakṣya.bhojana.gandha.mālya.vastra.vibhūṣaṇeṣu prasaktam, ativyaya.kartāraṃ, puṃścalī.dyūta.śauṇḍikeṣu prasaktam,- KAZ04.6.02c/ abhīkṣṇa.pravāsinam, avijñāta.sthāna.gamanam, ekānta.araṇya.niṣkuṭa.vikāla.cāriṇaṃ, pracchanne sa.āmiṣe vā deśe bahu.mantra.saṃnipātaṃ,- KAZ04.6.02d/ sadyaḥ.kṣata.vraṇānāṃ gūḍha.pratīkāra.kārayitāram, antar.gṛha.nityam, abhyadhigantāraṃ, kāntā.paraṃ,- KAZ04.6.02e/ para.parigrahāṇāṃ para.strī.dravya.veśmanām abhīkṣṇa.praṣṭāraṃ, kutsita.karma.śāstra.upakaraṇa.saṃsargaṃ,- KAZ04.6.02f/
 
-KAZ04.6.02a/ kṣīṇa.dāya.kuṭumbam, alpa.nirveśaṃ, viparīta.deśa.jāti.gotra.nāma.karma.apadeśaṃ, pracchanna.vṛtti.karmāṇaṃ,-
-
-KAZ04.6.02b/ māṃsa.surā.bhakṣya.bhojana.gandha.mālya.vastra.vibhūṣaṇeṣu prasaktam, ativyaya.kartāraṃ, puṃścalī.dyūta.śauṇḍikeṣu prasaktam,-
-
-KAZ04.6.02c/ abhīkṣṇa.pravāsinam, avijñāta.sthāna.gamanam, ekānta.araṇya.niṣkuṭa.vikāla.cāriṇaṃ, pracchanne sa.āmiṣe vā deśe bahu.mantra.saṃnipātaṃ,-
-
-KAZ04.6.02d/ sadyaḥ.kṣata.vraṇānāṃ gūḍha.pratīkāra.kārayitāram, antar.gṛha.nityam, abhyadhigantāraṃ, kāntā.paraṃ,-
-
-KAZ04.6.02e/ para.parigrahāṇāṃ para.strī.dravya.veśmanām abhīkṣṇa.praṣṭāraṃ, kutsita.karma.śāstra.upakaraṇa.saṃsargaṃ,-
-
-KAZ04.6.02f/ virātre channa.kuḍyac.chāyā.saṃcāriṇaṃ, virūpa.dravyāṇām adeśa.kāla.vikretāraṃ, jāta.vairaśayaṃ, hīna.karma.jātiṃ,-
-
-KAZ04.6.02g/ vigūhamāna.rūpaṃ, liṅgena^āliṅginaṃ, liṅginaṃ vā bhinna.ācāraṃ, pūrva.kṛta.apadānaṃ, sva.karmabhir apadiṣṭaṃ,-
-
-KAZ04.6.02h/ nāgarika.mahā.mātra.darśane guhamānam apasarantam anucchvāsa.upaveśinam āvignaṃ śuṣka.bhinna.svara.mukha.varṇaṃ,-
-
-KAZ04.6.02i/ śastra.hasta.manuṣya.sampāta.trāsinaṃ, hiṃsra.stena.nidhi.nikṣepa.apahāra.para.prayoga.gūḍha.ājīvinām anyatamaṃ śaṅketa // iti śaṅkā.abhigrahaḥ //
+virātre channa.kuḍyac.chāyā.saṃcāriṇaṃ, virūpa.dravyāṇām adeśa.kāla.vikretāraṃ, jāta.vairaśayaṃ, hīna.karma.jātiṃ,- KAZ04.6.02g/ vigūhamāna.rūpaṃ, liṅgena^āliṅginaṃ, liṅginaṃ vā bhinna.ācāraṃ, pūrva.kṛta.apadānaṃ, sva.karmabhir apadiṣṭaṃ,- KAZ04.6.02h/ nāgarika.mahā.mātra.darśane guhamānam apasarantam anucchvāsa.upaveśinam āvignaṃ śuṣka.bhinna.svara.mukha.varṇaṃ,- KAZ04.6.02i/ śastra.hasta.manuṣya.sampāta.trāsinaṃ, hiṃsra.stena.nidhi.nikṣepa.apahāra.para.prayoga.gūḍha.ājīvinām anyatamaṃ śaṅketa // iti śaṅkā.abhigrahaḥ //
 
 KAZ04.6.03/ rūpa.abhigrahas tu - naṣṭa.apahṛtam avidyamānaṃ taj.jāta.vyavahāriṣu nivedayet //
 
@@ -5845,29 +5323,17 @@ KAZ04.6.13/ ujjhita.pranaṣṭa.niṣpatita.upalabdhasya deśa.kāla.lābha.upa
 
 KAZ04.6.14/ aśuddhas tac ca tāvac ca daṇḍaṃ dadyāt //
 
-KAZ04.6.15/ anyathā steya.daṇḍaṃ bhajeta // iti rūpa.abhigrahaḥ /  
-KAZ04.6.16/ karma.abhigrahas tu - muṣita.veśmanaḥ praveśa.niṣkasanam advāreṇa, dvārasya saṃdhinā bījena vā vedham, uttama.agārasya jāla.vāta.ayana.nīpra.vedham, ārohaṇa.avataraṇe ca kuḍyasya vedham, upakhananaṃ vā gūḍha.dravya.nikṣepaṇa.grahaṇa.upāyam, upadeśa.upalabhyam abhyantarac.cheda.utkara.parimarda.upakaraṇam abhyantara.kṛtaṃ vidyāt //
+KAZ04.6.15/ anyathā steya.daṇḍaṃ bhajeta // iti rūpa.abhigrahaḥ / KAZ04.6.16/ karma.abhigrahas tu - muṣita.veśmanaḥ praveśa.niṣkasanam advāreṇa, dvārasya saṃdhinā bījena vā vedham, uttama.agārasya jāla.vāta.ayana.nīpra.vedham, ārohaṇa.avataraṇe ca kuḍyasya vedham, upakhananaṃ vā gūḍha.dravya.nikṣepaṇa.grahaṇa.upāyam, upadeśa.upalabhyam abhyantarac.cheda.utkara.parimarda.upakaraṇam abhyantara.kṛtaṃ vidyāt //
 
 KAZ04.6.17/ viparyaye bāhya.kṛtam, ubhayata ubhaya.kṛtam //
 
-KAZ04.6.18a/ abhyantara.kṛte puruṣam āsannaṃ vyasaninaṃ krūra.sahāyaṃ taskara.upakaraṇa.saṃsargaṃ, striyaṃ vā daridra.kulām anya.prasaktāṃ vā,-
-
-KAZ04.6.18b/ paricāraka.janaṃ vā tad.vidha.ācāram, atisvapnaṃ, nidrā.klāntam, āvignaṃ. śuṣka.bhinna.svara.mukha.varṇam, anavasthitam,-
-
-KAZ04.6.18c/ atipralāpinam, ucca.ārohaṇa.saṃrabdha.gātraṃ, vilūna.nighṛṣṭa.bhinna.pāṭita.śarīra.vastraṃ, jāta.kiṇa.saṃrabdha.hasta.pādaṃ,-
-
-KAZ04.6.18d/ pāṃsu.pūrṇa.keśa.nakhaṃ vilūna.bhugna.keśa.nakhaṃ vā, samyak.snāta.anuliptaṃ taila.pramṛṣṭa.gātraṃ sadyo.dauta.hasta.pādaṃ vā,-
-
-KAZ04.6.18e/ pāṃsu.picchileṣu tulya.pāda.pada.nikṣepaṃ, praveśa.niṣkasanayor vā tulya.mālya.madya.gandha.vastrac.cheda.vilepana.svedaṃ parīkṣeta //
+KAZ04.6.18a/ abhyantara.kṛte puruṣam āsannaṃ vyasaninaṃ krūra.sahāyaṃ taskara.upakaraṇa.saṃsargaṃ, striyaṃ vā daridra.kulām anya.prasaktāṃ vā,- KAZ04.6.18b/ paricāraka.janaṃ vā tad.vidha.ācāram, atisvapnaṃ, nidrā.klāntam, āvignaṃ. śuṣka.bhinna.svara.mukha.varṇam, anavasthitam,- KAZ04.6.18c/ atipralāpinam, ucca.ārohaṇa.saṃrabdha.gātraṃ, vilūna.nighṛṣṭa.bhinna.pāṭita.śarīra.vastraṃ, jāta.kiṇa.saṃrabdha.hasta.pādaṃ,- KAZ04.6.18d/ pāṃsu.pūrṇa.keśa.nakhaṃ vilūna.bhugna.keśa.nakhaṃ vā, samyak.snāta.anuliptaṃ taila.pramṛṣṭa.gātraṃ sadyo.dauta.hasta.pādaṃ vā,- KAZ04.6.18e/ pāṃsu.picchileṣu tulya.pāda.pada.nikṣepaṃ, praveśa.niṣkasanayor vā tulya.mālya.madya.gandha.vastrac.cheda.vilepana.svedaṃ parīkṣeta //
 
 KAZ04.6.19/ coraṃ pāradārikaṃ vā vidyāt //
 
-KAZ04.6.20ab/ sagopa.sthāniko bāhyaṃ pradeṣṭā cora.mārgaṇam /  
-KAZ04.6.20cd/ kuryān nāgarikaś ca^antar.durge nirdiṣṭa.hetubhiḥ //E
+KAZ04.6.20ab/ sagopa.sthāniko bāhyaṃ pradeṣṭā cora.mārgaṇam / KAZ04.6.20cd/ kuryān nāgarikaś ca^antar.durge nirdiṣṭa.hetubhiḥ //E
 
-(Inquest of sudden deaths)
-
-KAZ04.7.01/ taila.abhyaktam āśu.mṛtakaṃ parīkṣeta //
+(Inquest of sudden deaths) KAZ04.7.01/ taila.abhyaktam āśu.mṛtakaṃ parīkṣeta //
 
 KAZ04.7.02/ niṣkīrṇa.mūtra.purīṣaṃ vāta.pūrṇa.koṣṭha.tvakkaṃ śūna.pāda.pāṇimān mīlita.akṣaṃ savyañjana.kaṇṭhaṃ pīṭana.niruddha.ucchvāsa.hataṃ vidyāt //
 
@@ -5925,16 +5391,13 @@ KAZ04.7.26cd/ na śmaśāna.vidhis teṣāṃ na sambandhi.kriyās tathā //
 KAZ04.7.27ab/ bandhus teṣāṃ tu yaḥ kuryāt preta.kārya.kriyā.vidhim /  
 KAZ04.7.27cd/ tad.gatiṃ sa caret paścāt sva.janād vā pramucyate //
 
-KAZ04.7.28ab/ saṃvatsareṇa patati patitena samācaran /  
-KAZ04.7.28cd/ yājana.adhyāpanād yaunāt taiś ca^anyo^api samācaran //E
+KAZ04.7.28ab/ saṃvatsareṇa patati patitena samācaran / KAZ04.7.28cd/ yājana.adhyāpanād yaunāt taiś ca^anyo^api samācaran //E
 
-(Investigation through interrogation and through torture)
-
-KAZ04.8.01/ muṣita.saṃnidhau bāhyānām abhyantarāṇāṃ ca sākṣiṇām abhiśastasya deśa.jāti.gotra.nāma.karma.sāra.sahāya.nivāsān anuyuñjīta //
+(Investigation through interrogation and through torture) KAZ04.8.01/ muṣita.saṃnidhau bāhyānām abhyantarāṇāṃ ca sākṣiṇām abhiśastasya deśa.jāti.gotra.nāma.karma.sāra.sahāya.nivāsān anuyuñjīta //
 
 KAZ04.8.02/ tāṃś ca^apadeśaiḥ pratisamānayet //
 
-KAZ04.8.03/ tataḥ pūrvasya^ahnaḥ pracāraṃ rātrau nivāsaṃ ca<cā> grahaṇād ity anuyuñjīta //
+KAZ04.8.03/ tataḥ pūrvasya^ahnaḥ pracāraṃ rātrau nivāsaṃ ca\<cā> grahaṇād ity anuyuñjīta //
 
 KAZ04.8.04/ tasya^apasāra.pratisaṃdhāne śuddhaḥ syāt, anyathā karma.prāptaḥ //
 
@@ -5986,20 +5449,15 @@ KAZ04.8.27/ sarva.aparādheṣv apīḍanīyo brāhmaṇaḥ //
 
 KAZ04.8.28/ tasya^abhiśasta.aṅko lalāṭe syād vyavahāra.patanāya, steyo śvā, manuṣya.vadhe kabandhaḥ, guru.talpe bhagam, surā.pāne madya.dhvajaḥ //
 
-KAZ04.8.29ab/ brāhmaṇaṃ pāpa.karmāṇam udghuṣya^aṅka.kṛta.vraṇam /  
-KAZ04.8.29cd/ kuryān nirviṣayaṃ rājā vāsayed ākareṣu vā //E
+KAZ04.8.29ab/ brāhmaṇaṃ pāpa.karmāṇam udghuṣya^aṅka.kṛta.vraṇam / KAZ04.8.29cd/ kuryān nirviṣayaṃ rājā vāsayed ākareṣu vā //E
 
-(Keeping a watch over officers of all departments)
-
-KAZ04.9.01/ samāhartṛ.pradeṣṭāraḥ pūrvam adhyakṣāṇām adhyakṣa.puruṣāṇāṃ ca niyamanaṃ kuryuḥ //
+(Keeping a watch over officers of all departments) KAZ04.9.01/ samāhartṛ.pradeṣṭāraḥ pūrvam adhyakṣāṇām adhyakṣa.puruṣāṇāṃ ca niyamanaṃ kuryuḥ //
 
 KAZ04.9.02/ khani.sāra.karma.antebhyaḥ sāraṃ ratnaṃ vā^apaharataḥ śuddha.vadhaḥ //
 
 KAZ04.9.03/ phalgu.dravya.karma.antebhyaḥ phalgu dravyam upaskaraṃ vā pūrvaḥ sāhasa.daṇḍaḥ //
 
-KAZ04.9.04/ paṇya.bhūmibhyo vā rāja.paṇyaṃ māṣa.mūlyād ūrdhvam āpāda.mūlyād ity apaharato dvādaśa.paṇo daṇḍaḥ, ā.dvi.pāda.mūlyād iti catur.viṃśati.paṇaḥ, ā.tri.pāda.mūlyād iti ṣaṭ.triṃśat.paṇaḥ, ā.paṇa.mūlyād ity aṣṭa.catvāriṃśat.paṇaḥ, ā.dvi.paṇa.mūlyād iti pūrvaḥ sāhasa.daṇḍaḥ, ā.catuṣpaṇa.mūlyād iti madhyamaḥ, ā.aṣṭa.paṇa.mūlyād ity uttamaḥ, ā.daśa.paṇa.mūlyād
-
-iti vadhaḥ //
+KAZ04.9.04/ paṇya.bhūmibhyo vā rāja.paṇyaṃ māṣa.mūlyād ūrdhvam āpāda.mūlyād ity apaharato dvādaśa.paṇo daṇḍaḥ, ā.dvi.pāda.mūlyād iti catur.viṃśati.paṇaḥ, ā.tri.pāda.mūlyād iti ṣaṭ.triṃśat.paṇaḥ, ā.paṇa.mūlyād ity aṣṭa.catvāriṃśat.paṇaḥ, ā.dvi.paṇa.mūlyād iti pūrvaḥ sāhasa.daṇḍaḥ, ā.catuṣpaṇa.mūlyād iti madhyamaḥ, ā.aṣṭa.paṇa.mūlyād ity uttamaḥ, ā.daśa.paṇa.mūlyād iti vadhaḥ //
 
 KAZ04.9.05/ koṣṭha.paṇya.kupya.āyudha.agārebhyaḥ kupya.bhāṇḍa.upaskara.apahāreṣv ardha.mūlyeṣu eta eva daṇḍāḥ //
 
@@ -6009,10 +5467,7 @@ KAZ04.9.07/ corāṇām abhipradharṣaṇe citro ghātaḥ //
 
 KAZ04.9.08/ iti rāja.parigraheṣu vyākhyātam //
 
-KAZ04.9.09/ bāhyeṣu tu - pracchannam ahani kṣetra.khala.veśma.āpaṇebhyaḥ kupya.bhāṇḍam upaskaraṃ vā māṣa.mūlyād ūrdhvam ā.pāda.mūlyād ity apaharatas tri.paṇo daṇḍaḥ, gomaya.pradehena vā pralipya^avaghoṣaṇam^ ā.dvi.pāda.mūlyād iti ṣaṭ.paṇaḥ, gomaya.bhasmanā vā pralipya^avaghoṣaṇam, ā.tri.pāda.mūlyād iti nava.paṇaḥ, gomaya.bhasmanā vā pralipya^avaghoṣaṇam,  
-śarāva.mekhalayā vā^ ā.paṇa.mūlyād iti dvādaśa.paṇaḥ, muṇḍanaṃ pravrājanaṃ vā^ ā.dvi.paṇa.mūlyād iti catur.viṃśati.paṇaḥ, muṇḍasya^iṣṭakā.śakalena pravrājanaṃ vā^ ā.catuṣ.paṇa.mūlyād iti ṣaṭ.triṃśat.paṇah^ ā.pañca.paṇa.mūlyād
-
-ity aṣṭa.catvāriṃśat.paṇaḥ, ā.daśa.paṇa.mūlyād iti pūrvaḥ sāhasa.daṇḍah^ ā.viṃśati.paṇa.mūlyād it dviśatah^ ā.triṃśat.paṇa.mūlyād iti pañca.śatah^ ā.catvāriṃśat.paṇa.mūlyād iti sāhasrah^ ā.pañcāśat.paṇa.mūlyād iti vadhaḥ //
+KAZ04.9.09/ bāhyeṣu tu - pracchannam ahani kṣetra.khala.veśma.āpaṇebhyaḥ kupya.bhāṇḍam upaskaraṃ vā māṣa.mūlyād ūrdhvam ā.pāda.mūlyād ity apaharatas tri.paṇo daṇḍaḥ, gomaya.pradehena vā pralipya^avaghoṣaṇam^ ā.dvi.pāda.mūlyād iti ṣaṭ.paṇaḥ, gomaya.bhasmanā vā pralipya^avaghoṣaṇam, ā.tri.pāda.mūlyād iti nava.paṇaḥ, gomaya.bhasmanā vā pralipya^avaghoṣaṇam, śarāva.mekhalayā vā^ ā.paṇa.mūlyād iti dvādaśa.paṇaḥ, muṇḍanaṃ pravrājanaṃ vā^ ā.dvi.paṇa.mūlyād iti catur.viṃśati.paṇaḥ, muṇḍasya^iṣṭakā.śakalena pravrājanaṃ vā^ ā.catuṣ.paṇa.mūlyād iti ṣaṭ.triṃśat.paṇah^ ā.pañca.paṇa.mūlyād ity aṣṭa.catvāriṃśat.paṇaḥ, ā.daśa.paṇa.mūlyād iti pūrvaḥ sāhasa.daṇḍah^ ā.viṃśati.paṇa.mūlyād it dviśatah^ ā.triṃśat.paṇa.mūlyād iti pañca.śatah^ ā.catvāriṃśat.paṇa.mūlyād iti sāhasrah^ ā.pañcāśat.paṇa.mūlyād iti vadhaḥ //
 
 KAZ04.9.10/ prasahya divā rātrau vā^āntaryāmikam apaharato^ardha.mūlyeṣu eta eva daṇḍāḥ //
 
@@ -6050,12 +5505,9 @@ KAZ04.9.26/ tad eva^akṣaṇa.gṛhītāyām āryāyāṃ vidyāt, dāsyāṃ p
 
 KAZ04.9.27/ cārakam abhittvā niṣpātayato madhyamaḥ, bhittvā vadhaḥ, bandhana.agārāt sarva.svaṃ vadhaś ca //
 
-KAZ04.9.28ab/ evam artha.carān pūrvaṃ rājā daṇḍena śodhayet /  
-KAZ04.9.28cd/ śodhayeyuś ca śuddhās te paura.jānapadān damaiḥ //E
+KAZ04.9.28ab/ evam artha.carān pūrvaṃ rājā daṇḍena śodhayet / KAZ04.9.28cd/ śodhayeyuś ca śuddhās te paura.jānapadān damaiḥ //E
 
-(ṛedemption from the cutting of individual limbs)
-
-KAZ04.10.01/ tīrtha.ghāta.granthi.bheda.ūrdhva.karāṇāṃ prathame^aparādhe saṃdeśac.chedanaṃ catuṣ.pañcāśat.paṇo vā daṇḍaḥ, dvitīye chedanaṃ paṇasya śatyo vā daṇḍaḥ, tṛtīye dakṣiṇa.hasta.vadhaś catuḥ.śato vā daṇḍaḥ, caturthe yathā.kāmī vadhaḥ //
+(ṛedemption from the cutting of individual limbs) KAZ04.10.01/ tīrtha.ghāta.granthi.bheda.ūrdhva.karāṇāṃ prathame^aparādhe saṃdeśac.chedanaṃ catuṣ.pañcāśat.paṇo vā daṇḍaḥ, dvitīye chedanaṃ paṇasya śatyo vā daṇḍaḥ, tṛtīye dakṣiṇa.hasta.vadhaś catuḥ.śato vā daṇḍaḥ, caturthe yathā.kāmī vadhaḥ //
 
 KAZ04.10.02/ pañca.viṃśati.paṇa.avareṣu kukkuṭa.nakula.mārjāra.śva.sūkara.steyeṣu hiṃsāyāṃ vā catuṣ.pañcāśat.paṇo daṇḍaḥ, nāsa.agrac.chedanaṃ vā^ caṇḍāla.araṇya.carāṇām ardha.daṇḍāḥ //
 
@@ -6090,12 +5542,9 @@ KAZ04.10.16/ deva.paśu.pratimā.manuṣya.kṣetra.gṛha.hiraṇya.suvarṇa.r
 KAZ04.10.17ab/ puruṣaṃ ca^aparādhaṃ ca kāraṇaṃ guru.lāghavam /  
 KAZ04.10.17cd/ anubandhaṃ tadātvaṃ ca deśa.kālau samīkṣya ca //
 
-KAZ04.10.18ab/ uttama.avara.madhyatvaṃ pradeṣṭā daṇḍa.karmaṇi /  
-KAZ04.10.18cd/ rājñaś ca prakṛtīnāṃ ca kalpayed antarā sthitaḥ //E
+KAZ04.10.18ab/ uttama.avara.madhyatvaṃ pradeṣṭā daṇḍa.karmaṇi / KAZ04.10.18cd/ rājñaś ca prakṛtīnāṃ ca kalpayed antarā sthitaḥ //E
 
-(ḷaw of capital punishment, simple and with torture)
-
-KAZ04.11.01/ kalahe ghnataḥ puruṣaṃ citro ghātaḥ //
+(ḷaw of capital punishment, simple and with torture) KAZ04.11.01/ kalahe ghnataḥ puruṣaṃ citro ghātaḥ //
 
 KAZ04.11.02/ sapta.rātrasya^antar.mṛte śuddha.vadhaḥ, pakṣasya^antar uttamaḥ, māsasya^antaḥ pañca.śataḥ samutthāna.vyayaś ca //
 
@@ -6145,12 +5594,9 @@ KAZ04.11.24/ meḍhra.phala.upaghātinas tad evac^chedayet //
 
 KAZ04.11.25/ jihvā.nāsa.upaghāte saṃdaṃśa.vadhaḥ //
 
-KAZ04.11.26ab/ ete śāstreṣv anugatāḥ kleśa.daṇḍā mahātmanām /  
-KAZ04.11.26cd/ akliṣṭānāṃ tu pāpānāṃ dharmyaḥ śuddha.vadhaḥ smṛtaḥ //E
+KAZ04.11.26ab/ ete śāstreṣv anugatāḥ kleśa.daṇḍā mahātmanām / KAZ04.11.26cd/ akliṣṭānāṃ tu pāpānāṃ dharmyaḥ śuddha.vadhaḥ smṛtaḥ //E
 
-(Violation of maidens)
-
-KAZ04.12.01/ savarṇām aprāpta.phalāṃ prakurvato hasta.vadhaḥ, catuḥ.śato vā daṇḍaḥ //
+(Violation of maidens) KAZ04.12.01/ savarṇām aprāpta.phalāṃ prakurvato hasta.vadhaḥ, catuḥ.śato vā daṇḍaḥ //
 
 KAZ04.12.02/ mṛtāyāṃ vadhaḥ //
 
@@ -6228,12 +5674,9 @@ KAZ04.12.38cd/ nistārayitvā kāntārān naṣṭāṃ tyaktāṃ mṛtā^iti v
 KAZ04.12.39ab/ bhuñjīta striyam anyeṣāṃ yathā.saṃbhāṣitaṃ naraḥ /  
 KAZ04.12.39cd/ na tu rāja.pratāpena pramuktāṃ svajanena vā //
 
-KAZ04.12.40ab/ na ca^uttamāṃ na ca^akāmāṃ pūrva.apatyavatīṃ na ca /  
-KAZ04.12.40cd/ īdṛśīṃ tv anurūpeṇa niṣkrayeṇa^apavāhayet //E
+KAZ04.12.40ab/ na ca^uttamāṃ na ca^akāmāṃ pūrva.apatyavatīṃ na ca / KAZ04.12.40cd/ īdṛśīṃ tv anurūpeṇa niṣkrayeṇa^apavāhayet //E
 
-(Punishments for transgressions)
-
-KAZ04.13.01/ brāhmaṇam apeyam abhakṣyaṃ vā grāsayata uttamo daṇḍaḥ, kṣatriyaṃ madhyamaḥ, vaiśyaṃ pūrvaḥ sāhasa.daṇḍaḥ, śūdraṃ catuṣ.pañcāśat.paṇo daṇḍaḥ //
+(Punishments for transgressions) KAZ04.13.01/ brāhmaṇam apeyam abhakṣyaṃ vā grāsayata uttamo daṇḍaḥ, kṣatriyaṃ madhyamaḥ, vaiśyaṃ pūrvaḥ sāhasa.daṇḍaḥ, śūdraṃ catuṣ.pañcāśat.paṇo daṇḍaḥ //
 
 KAZ04.13.02/ svayaṃ grasitāro nirviṣayāḥ kāryāḥ //
 
@@ -6319,12 +5762,9 @@ KAZ04.13.41cd/ daivata.pratimānāṃ ca gamane dvi.guṇaḥ smṛtaḥ //
 KAZ04.13.42ab/ adaṇḍya.daṇḍane rājño daṇḍas triṃśad.guṇo^aṃbhasi /  
 KAZ04.13.42cd/ varuṇāya pradātavyo brāhmaṇebhyas tataḥ param //
 
-KAZ04.13.43ab/ tena tat pūyate pāpaṃ rājño daṇḍa.apacārajam /  
-KAZ04.13.43cd/ śāstā hi varuṇo rājñāṃ mithyā vyācaratāṃ nṛṣu //E
+KAZ04.13.43ab/ tena tat pūyate pāpaṃ rājño daṇḍa.apacārajam / KAZ04.13.43cd/ śāstā hi varuṇo rājñāṃ mithyā vyācaratāṃ nṛṣu //E
 
-(Infliction of secret punishment)
-
-KAZ05.1.01/ durga.rāṣṭrayoḥ kaṇṭaka.śodhanam uktam //
+(Infliction of secret punishment) KAZ05.1.01/ durga.rāṣṭrayoḥ kaṇṭaka.śodhanam uktam //
 
 KAZ05.1.02/ rāja.rājyayor vakṣyāmaḥ //
 
@@ -6400,9 +5840,7 @@ KAZ05.1.37/ ity upaniṣat.pratiṣedhaḥ //
 
 KAZ05.1.38/ ubhaya.dūṣya.pratiṣedhas tu //
 
-KAZ05.1.39/ yatra dūṣyaḥ pratiṣeddhavyas tatra dūṣyam eva phalgu.bala.tīkṣṇa.yuktaṃ preṣayet, gaccha, amuṣmin durge rāṣṭre vā sainyam utthāpaya hiraṇyaṃ vā, vallabhād vā hiraṇyam āhāraya, vallabha.kanyāṃ vā prasahya^ānaya, durga.setu.vaṇik.patha.śūnya.niveśa.khani.dravya.hasti.vana.karmaṇām anyatamad vā kāraya rāṣṭra.pālyam anta.pālyaṃ vā^ yaś ca tvā pratiṣedhayen
-
-na vā te sāhāyyaṃ dadyāt sa bandhavyaḥ syāt" iti //
+KAZ05.1.39/ yatra dūṣyaḥ pratiṣeddhavyas tatra dūṣyam eva phalgu.bala.tīkṣṇa.yuktaṃ preṣayet, gaccha, amuṣmin durge rāṣṭre vā sainyam utthāpaya hiraṇyaṃ vā, vallabhād vā hiraṇyam āhāraya, vallabha.kanyāṃ vā prasahya^ānaya, durga.setu.vaṇik.patha.śūnya.niveśa.khani.dravya.hasti.vana.karmaṇām anyatamad vā kāraya rāṣṭra.pālyam anta.pālyaṃ vā^ yaś ca tvā pratiṣedhayen na vā te sāhāyyaṃ dadyāt sa bandhavyaḥ syāt" iti //
 
 KAZ05.1.40/ tathaiva^itareṣāṃ preṣayed "amuṣya^avinayaḥ pratiṣeddhavyaḥ" iti //
 
@@ -6438,12 +5876,9 @@ KAZ05.1.55/ teṣāṃ ca putreṣv anukṣiyatsu yo nirvikāraḥ sa pitṛ.dā
 
 KAZ05.1.56/ evam asya putra.pautrān anuvartate rājyam apāsta.puruṣa.doṣam //
 
-KAZ05.1.57ab/ sva.pakṣe para.pakṣe vā tūṣṇīṃ daṇḍaṃ prayojayet /  
-KAZ05.1.57cd/ āyatyāṃ ca tadātve ca kṣamāvān aviśaṅkitaḥ //E
+KAZ05.1.57ab/ sva.pakṣe para.pakṣe vā tūṣṇīṃ daṇḍaṃ prayojayet / KAZ05.1.57cd/ āyatyāṃ ca tadātve ca kṣamāvān aviśaṅkitaḥ //E
 
-(ṛeplenishment of the treasury)
-
-KAZ05.2.01/ kośam akośaḥ pratyutpanna.artha.kṛcchraḥ saṃgṛhṇīyāt //
+(ṛeplenishment of the treasury) KAZ05.2.01/ kośam akośaḥ pratyutpanna.artha.kṛcchraḥ saṃgṛhṇīyāt //
 
 KAZ05.2.02/ jana.padaṃ mahāntam alpa.pramāṇaṃ vā^adeva.mātṛkaṃ prabhūta.dhānyaṃ dhānyasya^aṃśaṃ tṛtīyaṃ caturthaṃ vā yāceta, yathā.sāraṃ madhyam avaraṃ vā //
 
@@ -6579,12 +6014,9 @@ KAZ05.2.68/ pratyāsanno vā dūṣyasya sattrī praṇihitam abhiṣeka.bhāṇ
 
 KAZ05.2.69/ evaṃ dūṣyeṣv adhārmikeṣu ca varteta, na^itareṣu //
 
-KAZ05.2.70ab/ pakvaṃ pakvam iva^ārāmāt phalaṃ rājyād avāpnuyāt /  
-KAZ05.2.70cd/ ātmac.cheda.bhayād āmaṃ varjayet kopa.kārakam //E
+KAZ05.2.70ab/ pakvaṃ pakvam iva^ārāmāt phalaṃ rājyād avāpnuyāt / KAZ05.2.70cd/ ātmac.cheda.bhayād āmaṃ varjayet kopa.kārakam //E
 
-(ṣalaries of state servants)
-
-KAZ05.3.01/ durga.jana.pada.śaktyā bhṛtya.karma samudaya.pādena sthāpayet, kārya.sādhana.sahena vā bhṛtya.lābhena //
+(ṣalaries of state servants) KAZ05.3.01/ durga.jana.pada.śaktyā bhṛtya.karma samudaya.pādena sthāpayet, kārya.sādhana.sahena vā bhṛtya.lābhena //
 
 KAZ05.3.02/ śarīram avekṣeta, na dharma.arthau pīḍayet //
 
@@ -6676,12 +6108,9 @@ KAZ05.3.45/ evam avekṣita.āya.vyayaḥ kośa.daṇḍa.vyasanaṃ na^avāpnot
 
 KAZ05.3.46/ iti bhakta.vetana.vikalpaḥ //
 
-KAZ05.3.47ab/ sattriṇaś ca^āyudhīyānāṃ veśyāḥ kāru.kuśīlavāḥ /  
-KAZ05.3.47cd/ daṇḍa.vṛddhāś ca jānīyuḥ śauca.aśaucam atandritāḥ //E
+KAZ05.3.47ab/ sattriṇaś ca^āyudhīyānāṃ veśyāḥ kāru.kuśīlavāḥ / KAZ05.3.47cd/ daṇḍa.vṛddhāś ca jānīyuḥ śauca.aśaucam atandritāḥ //E
 
-(Proper conduct for a dependant)
-
-KAZ05.4.01/ loka.yātrāvid rājānam ātma.dravya.prakṛti.saṃpannaṃ priya.hita.dvāreṇa^āśrayeta //
+(Proper conduct for a dependant) KAZ05.4.01/ loka.yātrāvid rājānam ātma.dravya.prakṛti.saṃpannaṃ priya.hita.dvāreṇa^āśrayeta //
 
 KAZ05.4.02/ yaṃ vā manyeta "yathā^aham āśraya.īpsur evam asau vinaya.īpsur ābhigāmika.guṇa.yuktaḥ" iti, dravya.prakṛti.hīnam apy enam āśrayeta, na tv eva^anātma.saṃpannam //
 
@@ -6699,9 +6128,7 @@ KAZ05.4.08/ ādiṣṭaḥ pradiṣṭāyāṃ bhūmāv anujñātaḥ praviśet,
 
 KAZ05.4.09/ vigṛhya kathanam asabhyam apratyakṣam aśraddheyam anṛtaṃ ca vākyam uccair anarmaṇi hāsaṃ vāta.ṣṭhīvane ca śabdavatī na kuryāt //
 
-KAZ05.4.10/ mithaḥ kathanam anyena, jana.vāde dvandva.kathanam, rājño veṣam uddhata.kuhakānāṃ ca, ratna.atiśaya.prakāśa.abhyarthanam, eka.akṣy.oṣṭha.nirbhogaṃ bhrukuṭī.karma vākya.avakṣepaṇaṃ ca bruvati, balavat saṃyukta.virodham, strībhiḥ strī.darśibhiḥ sāmanta.dūtair dveṣya.pakṣa.avakṣiptān arthyaiś ca pratisaṃsargam eka.artha.caryāṃ saṃghātaṃ ca varjayet
-
-//
+KAZ05.4.10/ mithaḥ kathanam anyena, jana.vāde dvandva.kathanam, rājño veṣam uddhata.kuhakānāṃ ca, ratna.atiśaya.prakāśa.abhyarthanam, eka.akṣy.oṣṭha.nirbhogaṃ bhrukuṭī.karma vākya.avakṣepaṇaṃ ca bruvati, balavat saṃyukta.virodham, strībhiḥ strī.darśibhiḥ sāmanta.dūtair dveṣya.pakṣa.avakṣiptān arthyaiś ca pratisaṃsargam eka.artha.caryāṃ saṃghātaṃ ca varjayet //
 
 KAZ05.4.11ab/ ahīna.kālaṃ rāja.arthaṃ sva.arthaṃ priya.hitaiḥ saha /  
 KAZ05.4.11cd/ para.arthaṃ deśa.kāle ca brūyād dharma.artha.saṃhitam //
@@ -6712,21 +6139,14 @@ KAZ05.4.12cd/ apriyaṃ vā hitaṃ brūyāt^śṛṇvato^anumato mithaḥ //
 KAZ05.4.13ab/ tūṣṇīṃ vā prativākye syād veṣya.ādīṃś ca na varṇayet /  
 KAZ05.4.13cd/ apriyā api dakṣāḥ syus tad.bhāvād ye bahiṣ.kṛtāḥ //
 
-KAZ05.4.14ab/ anarthyāś ca priyā dṛṣṭāś citta.jñāna.anuvartinaḥ /  
-KAZ05.4.14cd/ abhihāsyeṣv abhihased ghora.hāsāṃś ca varjayet //E
-
-KAZ05.4.15ab/ parāt saṃkrāmayed ghoraṃ na ca ghoraṃ pare vadet /  
-KAZ05.4.15cd/ titikṣeta^ātmanaś caiva kṣamāvān pṛthivī.samaḥ //
+KAZ05.4.14ab/ anarthyāś ca priyā dṛṣṭāś citta.jñāna.anuvartinaḥ / KAZ05.4.14cd/ abhihāsyeṣv abhihased ghora.hāsāṃś ca varjayet //E KAZ05.4.15ab/ parāt saṃkrāmayed ghoraṃ na ca ghoraṃ pare vadet / KAZ05.4.15cd/ titikṣeta^ātmanaś caiva kṣamāvān pṛthivī.samaḥ //
 
 KAZ05.4.16ab/ ātma.rakṣā hi satataṃ pūrvaṃ kāryā vijānatā /  
 KAZ05.4.16cd/ agnāv iva hi saṃproktā vṛttī rājā^upajīvinām //
 
-KAZ05.4.17ab/ eka.deśaṃ dahed agniḥ śarīraṃ vā paraṃ gataḥ /  
-KAZ05.4.17cd/ sa-putra.dāraṃ rājā tu ghātayed ardhayeta vā //E
+KAZ05.4.17ab/ eka.deśaṃ dahed agniḥ śarīraṃ vā paraṃ gataḥ / KAZ05.4.17cd/ sa-putra.dāraṃ rājā tu ghātayed ardhayeta vā //E
 
-(Proper behaviour for a courtier)
-
-KAZ05.5.01/ niyuktaḥ karmasu vyaya.viśuddham udayaṃ darśayet //
+(Proper behaviour for a courtier) KAZ05.5.01/ niyuktaḥ karmasu vyaya.viśuddham udayaṃ darśayet //
 
 KAZ05.5.02/ ābhyantaraṃ bāhyaṃ guhyaṃ prakāśyam ātyayikam upekṣitavyaṃ vā kāryaṃ "idam evam" iti viśeṣayec ca //
 
@@ -6738,13 +6158,11 @@ KAZ05.5.05/ iṅgita.ākārau ca^asya lakṣayet //
 
 KAZ05.5.06/ kāma.dveṣa.harṣa.dainya.vyavasāya.bhaya.dvandva.viparyāsam iṅgita.ākārābhyāṃ hi mantra.saṃvaraṇa.artham ācarati prājñaḥ //
 
-KAZ05.5.07/ darśane prasīdati, vākyaṃ pratigṛhṇāti, āsanaṃ dadāti, vivikto darśayate, śaṅkā.sthāne na^atiśaṅkate, kathāyāṃ ramate, parijñāpyeṣv avekṣate, pathyam uktaṃ sahate, smayamāno niyuṅkte, hastena spṛśati, ślāghye na^upahasati, parokṣaṃ guṇaṃ bravīti, bhakṣyeṣu smarati, saha vihāraṃ yāti, vyasane^abhyupapadyate, tad.bhaktīn pūjayati, guhyam ācaṣṭe,  
-mānaṃ vardhayati, arthaṃ karoti, anarthaṃ pratihanti - iti tuṣṭa.jñānam //
+KAZ05.5.07/ darśane prasīdati, vākyaṃ pratigṛhṇāti, āsanaṃ dadāti, vivikto darśayate, śaṅkā.sthāne na^atiśaṅkate, kathāyāṃ ramate, parijñāpyeṣv avekṣate, pathyam uktaṃ sahate, smayamāno niyuṅkte, hastena spṛśati, ślāghye na^upahasati, parokṣaṃ guṇaṃ bravīti, bhakṣyeṣu smarati, saha vihāraṃ yāti, vyasane^abhyupapadyate, tad.bhaktīn pūjayati, guhyam ācaṣṭe, mānaṃ vardhayati, arthaṃ karoti, anarthaṃ pratihanti - iti tuṣṭa.jñānam //
 
 KAZ05.5.08/ etad eva viparītam atuṣṭasya, bhūyaś ca vakṣyāmaḥ //
 
-KAZ05.5.09/ saṃdarśane kopaḥ, vākyasya^aśravaṇa.pratiṣedhau, āsana.cakṣuṣor adānam, varṇa.svara.bhedaḥ, eka.akṣi.bhrukuṭy.oṣṭha.nirbhogaḥ, sveda.śvāsa.smitānām asthāna.utpattiḥ, para.mantraṇam, akasmād.vrajanam, vardhanam anyasya, bhūmi.gātra.vilekhanam, anyasya^upatodanam, vidyā.varṇa.deśa.kutsā, sama.doṣa.nindā, pratidoṣa.nindā, pratiloma.stavaḥ,  
-sukṛta.anavekṣaṇam, duṣkṛta.anukīrtanam, pṛṣṭha.avadhānam, atityāgaḥ, mithyā.abhibhāṣaṇam, rāja.darśināṃ ca tad.vṛtta.anyatvam //
+KAZ05.5.09/ saṃdarśane kopaḥ, vākyasya^aśravaṇa.pratiṣedhau, āsana.cakṣuṣor adānam, varṇa.svara.bhedaḥ, eka.akṣi.bhrukuṭy.oṣṭha.nirbhogaḥ, sveda.śvāsa.smitānām asthāna.utpattiḥ, para.mantraṇam, akasmād.vrajanam, vardhanam anyasya, bhūmi.gātra.vilekhanam, anyasya^upatodanam, vidyā.varṇa.deśa.kutsā, sama.doṣa.nindā, pratidoṣa.nindā, pratiloma.stavaḥ, sukṛta.anavekṣaṇam, duṣkṛta.anukīrtanam, pṛṣṭha.avadhānam, atityāgaḥ, mithyā.abhibhāṣaṇam, rāja.darśināṃ ca tad.vṛtta.anyatvam //
 
 KAZ05.5.10/ vṛtti.vikāraṃ ca^avekṣeta^apy amānuṣāṇām //
 
@@ -6756,14 +6174,9 @@ KAZ05.5.13/ svāmi.śīlam ātmanaś ca kilbiṣam upalabhya vā pratikurvīta /
 
 KAZ05.5.14/ mitram upakṛṣṭaṃ vā^asya gacchet //
 
-KAZ05.5.15ab/ tatrastho doṣa.nirghātaṃ mitrair bhartari ca^ācaret /  
-KAZ05.5.15cd/ tato bhartari jīve vā mṛte vā punar āvrajet //E
+KAZ05.5.15ab/ tatrastho doṣa.nirghātaṃ mitrair bhartari ca^ācaret / KAZ05.5.15cd/ tato bhartari jīve vā mṛte vā punar āvrajet //E
 
-(Continuance of the kingdom)
-
-(Continuous sovereignty)
-
-KAZ05.6.01/ rāja.vyasanam evam amātyaḥ pratikurvīta //
+(Continuance of the kingdom) (Continuous sovereignty) KAZ05.6.01/ rāja.vyasanam evam amātyaḥ pratikurvīta //
 
 KAZ05.6.02/ prāg eva maraṇa.ābādha.bhayād rājñaḥ priya.hita.upagraheṇa māsa.dvi.māsa.antaraṃ darśanaṃ sthāpayed "deśa.pīḍā.apaham amitra.apaham āyuṣyaṃ putrīyaṃ vā karma rājā sādhayati" ity apadeśena //
 
@@ -6861,14 +6274,9 @@ KAZ05.6.46cd/ araṇyaṃ dīrgha.sattraṃ vā seveta^ārucyatāṃ gataḥ //
 KAZ05.6.47ab/ mukhyair avagṛhītaṃ vā rājānaṃ tat.priya.āśritaḥ /  
 KAZ05.6.47cd/ itihāsa.purāṇābhyāṃ bodhayed artha.śāstravit //
 
-KAZ05.6.48ab/ siddha.vyañjana.rūpo vā yogam āsthāya pārthivam /  
-KAZ05.6.48cd/ labheta labdhvā dūṣyeṣu dāṇḍakarmikam ācaret //E
+KAZ05.6.48ab/ siddha.vyañjana.rūpo vā yogam āsthāya pārthivam / KAZ05.6.48cd/ labheta labdhvā dūṣyeṣu dāṇḍakarmikam ācaret //E
 
-((maṇḍala.yoniḥ ṣaṣṭham adhikaraṇam))
-
-(ṣaṇ.ṇavatitamaṃ prakaraṇaṃ - prakṛti.sampadah)
-
-KAZ06.1.01/ svāmy.amātya.jana.pada.durga.kośa.daṇḍa.mitrāṇi prakṛtayaḥ //
+((maṇḍala.yoniḥ ṣaṣṭham adhikaraṇam)) (ṣaṇ.ṇavatitamaṃ prakaraṇaṃ - prakṛti.sampadah) KAZ06.1.01/ svāmy.amātya.jana.pada.durga.kośa.daṇḍa.mitrāṇi prakṛtayaḥ //
 
 KAZ06.1.02/ tatra svāmi.sampat //
 
@@ -6878,15 +6286,11 @@ KAZ06.1.04/ śuśrūṣā.śravaṇa.grahaṇa.dhāraṇa.vijñāna.ūha.apoha.t
 
 KAZ06.1.05/ śauryam amarṣaḥ śīghratā dākṣyaṃ ca^utsāha.guṇāḥ //
 
-KAZ06.1.06/ vāgmī pragalbhaḥ smṛti.mati.balavān udagraḥ sv.avagrahaḥ kṛta.śilpo^avyasano daṇḍa.nāyy upakāra.apakārayor dṛṣṭa.pratīkārī hrīmān āpat.prakṛtyor viniyoktā dīrgha.dūra.darśī deśa.kāla.puruṣa.kāra.kārya.pradhānaḥ saṃdhi.vikrama.tyāga.samyama.paṇa.parac.chidra.vibhāgī saṃvṛto^adīna.abhihāsya.jihma.bhrukuṭī.kṣaṇaḥ
-
-kāma.krodha.lobha.stambha.cāpala.upatāpa.paiśunya.hīnaḥ śaklaḥ smita.udagra.abhibhāṣī vṛddha.upadeśa.ācāra ity ātma.sampat //
+KAZ06.1.06/ vāgmī pragalbhaḥ smṛti.mati.balavān udagraḥ sv.avagrahaḥ kṛta.śilpo^avyasano daṇḍa.nāyy upakāra.apakārayor dṛṣṭa.pratīkārī hrīmān āpat.prakṛtyor viniyoktā dīrgha.dūra.darśī deśa.kāla.puruṣa.kāra.kārya.pradhānaḥ saṃdhi.vikrama.tyāga.samyama.paṇa.parac.chidra.vibhāgī saṃvṛto^adīna.abhihāsya.jihma.bhrukuṭī.kṣaṇaḥ kāma.krodha.lobha.stambha.cāpala.upatāpa.paiśunya.hīnaḥ śaklaḥ smita.udagra.abhibhāṣī vṛddha.upadeśa.ācāra ity ātma.sampat //
 
 KAZ06.1.07/ amātya.sampad uktā purastāt //
 
-KAZ06.1.08/ madhye ca^ante ca sthānavān ātma.dhāraṇaḥ para.dhāraṇaś ca^āpadi sva.ārakṣaḥ sva.ājīvaḥ śatru.dveṣī śakya.sāmantaḥ paṅka.pāṣāṇa.uṣara.viṣama.kaṇṭaka.śreṇī.vyāla.mṛga.aṭavī.hīnaḥ kāntaḥ sītā.khani.dravya.hasti.vanavān gavyaḥ pauruṣeyo gupta.gocaraḥ paśumān adeva.mātṛko vāri.sthala.pathābhyām upetaḥ sāra.citra.bahu.paṇyo daṇḍa.kara.sahaḥ
-
-karma.śīla.karṣako^abāliśa.svāmy.avara.varṇa.prāyo bhakta.śuci.manuṣya iti jana.pada.sampat //
+KAZ06.1.08/ madhye ca^ante ca sthānavān ātma.dhāraṇaḥ para.dhāraṇaś ca^āpadi sva.ārakṣaḥ sva.ājīvaḥ śatru.dveṣī śakya.sāmantaḥ paṅka.pāṣāṇa.uṣara.viṣama.kaṇṭaka.śreṇī.vyāla.mṛga.aṭavī.hīnaḥ kāntaḥ sītā.khani.dravya.hasti.vanavān gavyaḥ pauruṣeyo gupta.gocaraḥ paśumān adeva.mātṛko vāri.sthala.pathābhyām upetaḥ sāra.citra.bahu.paṇyo daṇḍa.kara.sahaḥ karma.śīla.karṣako^abāliśa.svāmy.avara.varṇa.prāyo bhakta.śuci.manuṣya iti jana.pada.sampat //
 
 KAZ06.1.09/ durga.sampad uktā purastāt //
 
@@ -6909,12 +6313,9 @@ KAZ06.1.16cd/ vivṛddhāś ca^anuraktāś ca prakṛtīr hanty anātmavān //
 KAZ06.1.17ab/ tataḥ sa duṣṭa.prakṛtiś cāturanto^apy anātmavān /  
 KAZ06.1.17cd/ hanyate vā prakṛtibhir yāti vā dviṣatāṃ vaśam //
 
-KAZ06.1.18ab/ ātmavāṃs tv alpa.deśo^api yuktaḥ prakṛti.sampadā /  
-KAZ06.1.18cd/nayajñaḥ pṛthivīṃ kṛtsnāṃ jayaty eva na hīyate //E
+KAZ06.1.18ab/ ātmavāṃs tv alpa.deśo^api yuktaḥ prakṛti.sampadā / KAZ06.1.18cd/nayajñaḥ pṛthivīṃ kṛtsnāṃ jayaty eva na hīyate //E
 
-(śama.vyāyāmikam)
-
-KAZ06.2.01/ śama.vyāyāmau yoga.kṣemayor yoniḥ //
+(śama.vyāyāmikam) KAZ06.2.01/ śama.vyāyāmau yoga.kṣemayor yoniḥ //
 
 KAZ06.2.02/ karma.ārambhāṇāṃ yoga.ārādhano vyāyāmaḥ //
 
@@ -6988,20 +6389,14 @@ KAZ06.2.36/ tasmāt^śaktiṃ siddhiṃ ca ghaṭeta^ātmany āveśayitum, sādh
 
 KAZ06.2.37/ dūṣya.amitrābhyāṃ vā^apakraṣṭuṃ yateta //
 
-KAZ06.2.38/ yadi vā paśyet "amitro me śakti.yukto vāg.daṇḍa.pāruṣya.artha.dūṣaṇaiḥ prakṛtīr upahaniṣyati, siddhi.yukto vā mṛgayā.dyūta.madya.strībhiḥ pramādaṃ gamiṣyati, sa virakta.prakṛtir upakṣīṇaḥ pramatto vā sādhyo me bhaviṣyati, vigraha.abhiyukto vā sarva.saṃdohena^ekastho^adurgastho vā sthāsyati, sa saṃhata.sainyo mitra.durga.viyuktaḥ sādhyo me bhaviṣyati,  
-"balavān vā rājā parataḥ śatrum ucchettu.kāmaḥ tam ucchidya mām ucchindyād" iti balavatā prārthitasya me vipanna.karma.ārambhasya vā sāhāyyaṃ dāsyati", madhyama.lipsāyāṃ ca, ity evaṃ.ādiṣu kāraṇeṣv amitrasya^api śaktiṃ
-
-siddhiṃ ca^icchet //
+KAZ06.2.38/ yadi vā paśyet "amitro me śakti.yukto vāg.daṇḍa.pāruṣya.artha.dūṣaṇaiḥ prakṛtīr upahaniṣyati, siddhi.yukto vā mṛgayā.dyūta.madya.strībhiḥ pramādaṃ gamiṣyati, sa virakta.prakṛtir upakṣīṇaḥ pramatto vā sādhyo me bhaviṣyati, vigraha.abhiyukto vā sarva.saṃdohena^ekastho^adurgastho vā sthāsyati, sa saṃhata.sainyo mitra.durga.viyuktaḥ sādhyo me bhaviṣyati, "balavān vā rājā parataḥ śatrum ucchettu.kāmaḥ tam ucchidya mām ucchindyād" iti balavatā prārthitasya me vipanna.karma.ārambhasya vā sāhāyyaṃ dāsyati", madhyama.lipsāyāṃ ca, ity evaṃ.ādiṣu kāraṇeṣv amitrasya^api śaktiṃ siddhiṃ ca^icchet //
 
 KAZ06.2.39ab/ nemim eka.antarān rājñaḥ kṛtvā ca^anantarān arān /  
 KAZ06.2.39cd/ nābhim ātmānam āyacchen netā prakṛti.maṇḍale //
 
-KAZ06.2.40ab/ madhye hy upahitaḥ śatrur netur mitrasya ca^ubhayoḥ /  
-KAZ06.2.40cd/ ucchedyaḥ pīḍanīyo vā balavān api jāyate //E
+KAZ06.2.40ab/ madhye hy upahitaḥ śatrur netur mitrasya ca^ubhayoḥ / KAZ06.2.40cd/ ucchedyaḥ pīḍanīyo vā balavān api jāyate //E
 
-(ṣāḍguṇya.samuddeśaḥ - kṣaya.sthāna.vṛddhi.niścayah)
-
-KAZ07.1.01/ ṣāḍguṇyasya prakṛti.maṇḍalaṃ yoniḥ //
+(ṣāḍguṇya.samuddeśaḥ - kṣaya.sthāna.vṛddhi.niścayah) KAZ07.1.01/ ṣāḍguṇyasya prakṛti.maṇḍalaṃ yoniḥ //
 
 KAZ07.1.02/ "saṃdhi.vigraha.āsana.yāna.saṃśraya.dvaidhī.bhāvāḥ ṣāḍguṇyam" ity ācāryāḥ //
 
@@ -7085,12 +6480,9 @@ KAZ07.1.36/ yadi vā manyeta "na^asmi śaktaḥ para.karmāṇy upahantum, sva.k
 
 KAZ07.1.37/ yadi vā manyeta "saṃdhinā^ekataḥ sva.karmāṇi pravartayiṣyāmi, vigraheṇa^ekataḥ para.karmāṇy upahaniṣyāmi" iti dvaidhī.bhāvena vṛddhim ātiṣṭhet //
 
-KAZ07.1.38ab/ evaṃ ṣaḍbhir guṇair etaiḥ sthitaḥ prakṛti.maṇḍale /  
-KAZ07.1.38cd/ paryeṣeta kṣayāt sthānaṃ sthānād vṛddhiṃ ca karmasu //E
+KAZ07.1.38ab/ evaṃ ṣaḍbhir guṇair etaiḥ sthitaḥ prakṛti.maṇḍale / KAZ07.1.38cd/ paryeṣeta kṣayāt sthānaṃ sthānād vṛddhiṃ ca karmasu //E
 
-(saṃśraya.vṛtti)
-
-KAZ07.2.01/ saṃdhi.vigrahayos tulyāyāṃ vṛddhau saṃdhim upeyāt //
+(saṃśraya.vṛtti) KAZ07.2.01/ saṃdhi.vigrahayos tulyāyāṃ vṛddhau saṃdhim upeyāt //
 
 KAZ07.2.02/ vigrahe hi kṣaya.vyaya.pravāsa.pratyavāyā bhavanti //
 
@@ -7138,12 +6530,9 @@ KAZ07.2.23/ dvābhyām ucchinno vā madhyama.udāsīnayos tat.pakṣīyāṇā�
 
 KAZ07.2.24/ tulyānāṃ vā yasya prakṛtayaḥ sukhyeyur enam, yatrastho vā śaknuyād ātmānam uddhartum, yatra vā pūrva.puruṣa.ucitā gatir āsannaḥ sambandho vā, mitrāṇi bhūyāṃsy atiśaktimanti vā bhaveyuḥ //
 
-KAZ07.2.25ab/ priyo yasya bhaved yo vā priyo^asya kataras tayoḥ /  
-KAZ07.2.25cd/ priyo yasya sa taṃ gacched ity āśraya.gatiḥ parā //E
+KAZ07.2.25ab/ priyo yasya bhaved yo vā priyo^asya kataras tayoḥ / KAZ07.2.25cd/ priyo yasya sa taṃ gacched ity āśraya.gatiḥ parā //E
 
-(sama.hīna.jyāyasāṃ guṇa.abhiniveśaḥ - hīna.saṃdhayah)
-
-KAZ07.3.01/ vijigīṣuḥ śakty.apekṣaḥ ṣāḍguṇyam upayuñjīta //
+(sama.hīna.jyāyasāṃ guṇa.abhiniveśaḥ - hīna.saṃdhayah) KAZ07.3.01/ vijigīṣuḥ śakty.apekṣaḥ ṣāḍguṇyam upayuñjīta //
 
 KAZ07.3.02/ sama.jyāyobhyāṃ saṃdhīyeta, hīnena vigṛhṇīyāt //
 
@@ -7227,12 +6616,9 @@ KAZ07.3.34cd/ phala.atimukto bhūmibhyaḥ saṃdhiḥ sa paridūṣaṇaḥ //
 KAZ07.3.35ab/ kuryād avekṣaṇaṃ pūrvau paścimau tv ābalīyasam /  
 KAZ07.3.35cd/ ādāya phalam ity ete deśa.upanata.saṃdhayaḥ //
 
-KAZ07.3.36ab/ sva.kāryāṇāṃ vaśena^ete deśe kāle ca bhāṣitāḥ /  
-KAZ07.3.36cd/ ābalīyasikāḥ kāryās trividhā hīna.saṃdhayaḥ //E
+KAZ07.3.36ab/ sva.kāryāṇāṃ vaśena^ete deśe kāle ca bhāṣitāḥ / KAZ07.3.36cd/ ābalīyasikāḥ kāryās trividhā hīna.saṃdhayaḥ //E
 
-(vigṛhya.āsanaṃ - saṃdhāya.āsanaṃ - vigṛhya.yānaṃ - saṃdhāya.yānaṃ - sambhūya.prayāṇam)
-
-KAZ07.4.01/ saṃdhi.vigrahayor āsanaṃ yānaṃ ca vyākhyātam //
+(vigṛhya.āsanaṃ - saṃdhāya.āsanaṃ - vigṛhya.yānaṃ - saṃdhāya.yānaṃ - sambhūya.prayāṇam) KAZ07.4.01/ saṃdhi.vigrahayor āsanaṃ yānaṃ ca vyākhyātam //
 
 KAZ07.4.02/ sthānam āsanam upekṣaṇaṃ ca^ity āsana.paryāyāḥ //
 
@@ -7282,12 +6668,9 @@ KAZ07.4.20/ teṣām asamavāye daṇḍam anyatamasmān niviṣṭa.aṃśena y
 
 KAZ07.4.21/ sambhūya.abhigamanena vā nirviśyeta, dhruve lābhe nirdiṣṭena^aṃśena, adhruve lābha.aṃśena //
 
-KAZ07.4.22ab/ aṃśo daṇḍa.samaḥ pūrvaḥ prayāsa.sama uttamaḥ /  
-KAZ07.4.22cd/ vilopo vā yathā.lābhaṃ prakṣepa.sama eva vā //E
+KAZ07.4.22ab/ aṃśo daṇḍa.samaḥ pūrvaḥ prayāsa.sama uttamaḥ / KAZ07.4.22cd/ vilopo vā yathā.lābhaṃ prakṣepa.sama eva vā //E
 
-(yātavya.amitrayor abhigraha.cintāḥ - kṣaya.lobha.virāga.hetavaḥ prakṛtīnāṃ - sāmavāyika.viparimarśah)
-
-KAZ07.5.01/ tulya.sāmanta.vyasane yātavyam amitraṃ vā^ity amitram abhiyāyāt, tat.siddhau yātavyam //
+(yātavya.amitrayor abhigraha.cintāḥ - kṣaya.lobha.virāga.hetavaḥ prakṛtīnāṃ - sāmavāyika.viparimarśah) KAZ07.5.01/ tulya.sāmanta.vyasane yātavyam amitraṃ vā^ity amitram abhiyāyāt, tat.siddhau yātavyam //
 
 KAZ07.5.02/ amitra.siddhau hi yātavyaḥ sāhāyyaṃ dadyān na^amitro yātavya.siddhau //
 
@@ -7396,12 +6779,9 @@ KAZ07.5.47cd/ abhyuccitaś ca^aviśvāsyo vṛddhiś citta.vikāriṇī //
 KAZ07.5.48ab/ viśiṣṭād alpam apy aṃśaṃ labdhvā tuṣṭa.mukho vrajet /  
 KAZ07.5.48cd/ anaṃśo vā tato^asya^aṅke prahṛtya dvi.guṇaṃ haret //
 
-KAZ07.5.49ab/ kṛta.arthas tu svayaṃ netā visṛjet sāmavāyikān /  
-KAZ07.5.49cd/ api jīyeta na jayen maṇḍala.iṣṭas tathā bhavet //E
+KAZ07.5.49ab/ kṛta.arthas tu svayaṃ netā visṛjet sāmavāyikān / KAZ07.5.49cd/ api jīyeta na jayen maṇḍala.iṣṭas tathā bhavet //E
 
-(saṃhita.prayāṇikaṃ - paripaṇita.aparipaṇita.apasṛtāḥ saṃdhayah)
-
-KAZ07.6.01/ vijigīṣur dvitīyāṃ prakṛtim evam atisaṃdadhyāt //
+(saṃhita.prayāṇikaṃ - paripaṇita.aparipaṇita.apasṛtāḥ saṃdhayah) KAZ07.6.01/ vijigīṣur dvitīyāṃ prakṛtim evam atisaṃdadhyāt //
 
 KAZ07.6.02/ sāmantaṃ saṃhita.prayāṇe yojayet "tvam ito yāhi, aham ito yāsyāmi, samāno lābhaḥ" iti //
 
@@ -7499,12 +6879,9 @@ KAZ07.6.41ab/ ekatra tyāga.ghātau ca kūṭa.yuddhasya mātṛkā //
 
 KAZ07.6.41cd/ yoga.gūḍha.upajāpa.arthaṃ tūṣṇīṃ.yuddhasya lakṣaṇam //E
 
-(dvaidhī.bhāvikāḥ saṃdhi.vikramāh)
+(dvaidhī.bhāvikāḥ saṃdhi.vikramāh) KAZ07.7.01/ vijigīṣur dvitīyāṃ prakṛtim evam upagṛhṇīyāt //
 
-KAZ07.7.01/ vijigīṣur dvitīyāṃ prakṛtim evam upagṛhṇīyāt //
-
-KAZ07.7.02/ sāmantaṃ sāmantena sambhūya yāyāt, yadi vā manyeta "pārṣṇiṃ me na grahīṣyati, pārṣṇi.grāhaṃ vārayiṣyati, yātavyaṃ na^abhisariṣyati, bala.dvaiguṇyaṃ me bhaviṣyati, vīvadha.āsārau me pravartayiṣyati, parasya vārayiṣyati, bahv.ābādhe me pathi kaṇṭakān mardayiṣyati, durga.aṭavy.apasāreṣu daṇḍena cariṣyati, yātavyam aviṣahye doṣe saṃdhau vā sthāpayiṣyati,  
-labdha.lābha.aṃśo vā śatrūn anyān me viśvāsayiṣyati" iti //
+KAZ07.7.02/ sāmantaṃ sāmantena sambhūya yāyāt, yadi vā manyeta "pārṣṇiṃ me na grahīṣyati, pārṣṇi.grāhaṃ vārayiṣyati, yātavyaṃ na^abhisariṣyati, bala.dvaiguṇyaṃ me bhaviṣyati, vīvadha.āsārau me pravartayiṣyati, parasya vārayiṣyati, bahv.ābādhe me pathi kaṇṭakān mardayiṣyati, durga.aṭavy.apasāreṣu daṇḍena cariṣyati, yātavyam aviṣahye doṣe saṃdhau vā sthāpayiṣyati, labdha.lābha.aṃśo vā śatrūn anyān me viśvāsayiṣyati" iti //
 
 KAZ07.7.03/ dvaidhī.bhūto vā kośena daṇḍaṃ daṇḍena kośaṃ sāmantānām anyatamāl lipseta //
 
@@ -7566,9 +6943,7 @@ KAZ07.7.31ab/ ādau budhyeta paṇitaḥ paṇamānaś ca kāraṇam //
 
 KAZ07.7.31cd/ tato vitarkya.ubhayato yataḥ śreyaś tato vrajet //E
 
-(yātavya.vṛttiḥ - anugrāhya.mitra.viśeṣāh)
-
-KAZ07.8.01/ yātavyo^abhiyāsyamānaḥ saṃdhi.kāraṇam ādātu.kāmo vihantu.kāmo vā sāmavāyikānām anyatamaṃ lābha.dvaiguṇyena paṇeta //
+(yātavya.vṛttiḥ - anugrāhya.mitra.viśeṣāh) KAZ07.8.01/ yātavyo^abhiyāsyamānaḥ saṃdhi.kāraṇam ādātu.kāmo vihantu.kāmo vā sāmavāyikānām anyatamaṃ lābha.dvaiguṇyena paṇeta //
 
 KAZ07.8.02/ paṇamānaḥ kṣaya.vyaya.pravāsa.pratyavāya.para.upakāra.śarīra.ābādhāṃś ca^asya varṇayet //
 
@@ -7638,9 +7013,7 @@ KAZ07.8.34ab/ same hi lābhe saṃdhiḥ syād viṣame vikramo mataḥ //
 
 KAZ07.8.34cd/ sama.hīna.viśiṣṭānām ity uktāḥ saṃdhi.vikramāḥ //E
 
-(mitra.hiraṇya.bhūmi.karma.saṃdhayaḥ, tatra mitra.saṃdhiḥ hiraṇya.saṃdhiś ca)
-
-KAZ07.9.01/ saṃhita.prayāṇe mitra.hiraṇya.bhūmi.lābhānām uttara.uttaro lābhaḥ śreyān //
+(mitra.hiraṇya.bhūmi.karma.saṃdhayaḥ, tatra mitra.saṃdhiḥ hiraṇya.saṃdhiś ca) KAZ07.9.01/ saṃhita.prayāṇe mitra.hiraṇya.bhūmi.lābhānām uttara.uttaro lābhaḥ śreyān //
 
 KAZ07.9.02/ mitra.hiraṇye hi bhūmi.lābhād bhavataḥ, mitraṃ hiraṇya.lābhāt //
 
@@ -7756,12 +7129,9 @@ KAZ07.9.51/ na^iti kauṭilyaḥ //
 
 KAZ07.9.52/ cirād avinipātī bīja.sadharmā mahāml lābhaḥ śreyān, viparyaye pūrvaḥ //
 
-KAZ07.9.53ab/ evaṃ dṛṣṭvā dhruve lābhe lābha.aṃśe ca guṇa.udayam /  
-KAZ07.9.53cd/ sva.artha.siddhi.paro yāyāt saṃhitaḥ sāmavāyikaiḥ //E
+KAZ07.9.53ab/ evaṃ dṛṣṭvā dhruve lābhe lābha.aṃśe ca guṇa.udayam / KAZ07.9.53cd/ sva.artha.siddhi.paro yāyāt saṃhitaḥ sāmavāyikaiḥ //E
 
-(mitra.hiraṇya.bhūmi.karma.saṃdhayaḥ, tatra bhūmi.saṃdhih)
-
-KAZ07.10.01/ "tvaṃ ca^ahaṃ ca bhūmiṃ labhāvahe" iti bhūmi.saṃdhiḥ //
+(mitra.hiraṇya.bhūmi.karma.saṃdhayaḥ, tatra bhūmi.saṃdhih) KAZ07.10.01/ "tvaṃ ca^ahaṃ ca bhūmiṃ labhāvahe" iti bhūmi.saṃdhiḥ //
 
 KAZ07.10.02/ tayor yaḥ pratyupasthita.arthaḥ sampannāṃ bhūmim avāpnoti so^atisaṃdhatte //
 
@@ -7835,12 +7205,9 @@ KAZ07.10.36/ khanaka.ākāśa.yodhibhyaḥ khanakebhyo bhūmi.lābhaḥ śreyān
 
 KAZ07.10.37/ khanakā hi khātena śastreṇa ca^ubhayathā yudhyante, śastreṇa^eva^ākāśa.yodhinaḥ //
 
-KAZ07.10.38ab/ evaṃ.vidhyebhyaḥ pṛthivīṃ labhamāno^artha.śāstravit /  
-KAZ07.10.38cd/ saṃhitebhyaḥ parebhyaś ca viśeṣam adhigacchati //E
+KAZ07.10.38ab/ evaṃ.vidhyebhyaḥ pṛthivīṃ labhamāno^artha.śāstravit / KAZ07.10.38cd/ saṃhitebhyaḥ parebhyaś ca viśeṣam adhigacchati //E
 
-(mitra.hiraṇya.bhūmi.karma.samdhayah - tatra anavasita.samdhih)
-
-KAZ07.11.01/ "tvaṃ ca^ahaṃ ca śūnyaṃ niveśayāvahe" ity anavasita.saṃdhiḥ //
+(mitra.hiraṇya.bhūmi.karma.samdhayah - tatra anavasita.samdhih) KAZ07.11.01/ "tvaṃ ca^ahaṃ ca śūnyaṃ niveśayāvahe" ity anavasita.saṃdhiḥ //
 
 KAZ07.11.02/ tayor yaḥ pratyupasthita.artho yathā.ukta.guṇāṃ bhūmiṃ niveśayati so^atisaṃdhatte //
 
@@ -7928,12 +7295,9 @@ KAZ07.11.43/ samena vā yācitaḥ kāraṇam avekṣya dadyāt "pratyādeyā me
 
 KAZ07.11.44/ tena hīnaḥ kretā vyākhyātaḥ //
 
-KAZ07.11.45ab/ evaṃ mitraṃ hiraṇyaṃ ca sajanām ajanāṃ ca gām /  
-KAZ07.11.45cd/ labhamāno^atisaṃdhatte śāstravit sāmavāyikān //E
+KAZ07.11.45ab/ evaṃ mitraṃ hiraṇyaṃ ca sajanām ajanāṃ ca gām / KAZ07.11.45cd/ labhamāno^atisaṃdhatte śāstravit sāmavāyikān //E
 
-(mitra.hiraṇya.bhūmi.karma.samdhayah, tatra karma.samdhih)
-
-KAZ07.12.01/ "tvaṃ ca^ahaṃ ca durgaṃ kārayāvahe" iti karma.saṃdhiḥ //
+(mitra.hiraṇya.bhūmi.karma.samdhayah, tatra karma.samdhih) KAZ07.12.01/ "tvaṃ ca^ahaṃ ca durgaṃ kārayāvahe" iti karma.saṃdhiḥ //
 
 KAZ07.12.02/ tayor yo daiva.kṛtam aviṣahyam alpa.vyaya.ārambhaṃ durgaṃ kārayati so^atisaṃdhatte //
 
@@ -8001,9 +7365,7 @@ KAZ07.12.33/ tasmād alpa.vyaya.ārambhaṃ durga.ādiṣu mahā.udayam //
 
 KAZ07.12.34/ karma labdhvā viśiṣṭaḥ syād ity uktāḥ karma.saṃdhayaḥ //E
 
-(pārṣṇi.grāh.cintā)
-
-KAZ07.13.01/ saṃhatya^ari.vijigīṣvor amitrayoḥ para.abhiyoginoḥ pārṣṇiṃ gṛhṇator yaḥ śakti.sampannasya pārṣṇiṃ gṛhṇāti so^atisaṃdhatte //
+(pārṣṇi.grāh.cintā) KAZ07.13.01/ saṃhatya^ari.vijigīṣvor amitrayoḥ para.abhiyoginoḥ pārṣṇiṃ gṛhṇator yaḥ śakti.sampannasya pārṣṇiṃ gṛhṇāti so^atisaṃdhatte //
 
 KAZ07.13.02/ śakti.sampanno hy amitram ucchidya pārṣṇi.grāham ucchindyāt, na hīna.śaktir alabdha.lābhaḥ //
 
@@ -8098,12 +7460,9 @@ KAZ07.13.42cd/ pṛṣṭhataś ca purastāc ca mitra.prakṛti.sampadā //
 KAZ07.13.43ab/ kṛtsne ca maṇḍale nityaṃ dūtān gūḍhāṃś ca vāsayet /  
 KAZ07.13.43cd/ mitra.bhūtaḥ sapatnānāṃ hatvā hatvā ca saṃvṛtaḥ //
 
-KAZ07.13.44ab/ asaṃvṛtasya kāryāṇi prāptāny api viśeṣataḥ /  
-KAZ07.13.44cd/ nihsaṃśayaṃ vipadyante bhinna.plava iva^udadhau //E
+KAZ07.13.44ab/ asaṃvṛtasya kāryāṇi prāptāny api viśeṣataḥ / KAZ07.13.44cd/ nihsaṃśayaṃ vipadyante bhinna.plava iva^udadhau //E
 
-(hīna.śakti.pūraṇam)
-
-KAZ07.14.01/ sāmavāyikair evam abhiyukto vijigīṣur yas teṣāṃ pradhānas taṃ brūyāt "tvayā me saṃdhiḥ, idaṃ hiraṇyam, ahaṃ ca mitram, dvi.guṇā te vṛddhiḥ, na^arhasy ātma.kṣayeṇa mitra.mukhān amitrān vardhayitum, ete hi vṛddhās tvām eva paribhaviṣyanti" iti //
+(hīna.śakti.pūraṇam) KAZ07.14.01/ sāmavāyikair evam abhiyukto vijigīṣur yas teṣāṃ pradhānas taṃ brūyāt "tvayā me saṃdhiḥ, idaṃ hiraṇyam, ahaṃ ca mitram, dvi.guṇā te vṛddhiḥ, na^arhasy ātma.kṣayeṇa mitra.mukhān amitrān vardhayitum, ete hi vṛddhās tvām eva paribhaviṣyanti" iti //
 
 KAZ07.14.02/ bhedaṃ vā brūyāt "anapakāro yathā^aham etaiḥ sambhūya^abhiyuktas tathā tvām apy ete saṃhita.balāḥ svasthā vyasane vā^abhiyokṣyante, balaṃ hi cittaṃ vikaroti, tad eṣāṃ vighātaya" iti //
 
@@ -8121,10 +7480,7 @@ KAZ07.14.08/ atha^ubhaya.vetanā bhūyo bhedam eṣāṃ kuryuḥ "evaṃ tad ya
 
 KAZ07.14.09/ bhinneṣv anyatama.upagraheṇa ceṣṭeta //
 
-KAZ07.14.10/ pradhāna.abhāve sāmavāyikānām utsāhayitāraṃ sthira.karmāṇam anurakta.prakṛktiṃ lobhād bhayād vā saṃghātam upāgataṃ vijigīṣor bhītaṃ rājya.pratisambaddhaṃ mitraṃ cala.amitraṃ vā pūrvān uttara.abhāve sādhayet - utsāhayitāram ātma.nisargeṇa, sthira.karmāṇaṃ sāntva.praṇipātena, anurakta.prakṛtiṃ kanyā.dāna.yāpanābhyām, lubdham aṃśa.dvaiguṇyena,  
-bhītam ebhyaḥ kośa.daṇḍa.anugraheṇa, svato bhītaṃ viśvāsya pratibhū.pradānena, rājya.pratisambaddham ekī.bhāva.upagamanena, mitram ubhayataḥ priya.hitābhyām, upakāra.tyāgena vā, cala.amitram avadhṛtam anapakāra.upakārābhyām
-
-//
+KAZ07.14.10/ pradhāna.abhāve sāmavāyikānām utsāhayitāraṃ sthira.karmāṇam anurakta.prakṛktiṃ lobhād bhayād vā saṃghātam upāgataṃ vijigīṣor bhītaṃ rājya.pratisambaddhaṃ mitraṃ cala.amitraṃ vā pūrvān uttara.abhāve sādhayet - utsāhayitāram ātma.nisargeṇa, sthira.karmāṇaṃ sāntva.praṇipātena, anurakta.prakṛtiṃ kanyā.dāna.yāpanābhyām, lubdham aṃśa.dvaiguṇyena, bhītam ebhyaḥ kośa.daṇḍa.anugraheṇa, svato bhītaṃ viśvāsya pratibhū.pradānena, rājya.pratisambaddham ekī.bhāva.upagamanena, mitram ubhayataḥ priya.hitābhyām, upakāra.tyāgena vā, cala.amitram avadhṛtam anapakāra.upakārābhyām //
 
 KAZ07.14.11/ yo vā yathā^ayogaṃ bhajeta taṃ tathā sādhayet, sāma.dāna.bheda.daṇḍair vā yathā^āpatsu vyākhyāsyāmaḥ //
 
@@ -8162,12 +7518,9 @@ KAZ07.14.27/ utsāha.hīnaḥ śreṇī.pravīra.puruṣāṇāṃ cora.gaṇa.�
 
 KAZ07.14.28/ para.miśra.apratīkāram ābalīyasaṃ vā pareṣu prayuñjīta //
 
-KAZ07.14.29ab/ evaṃ pakṣeṇa mantreṇa dravyeṇa ca balena ca /  
-KAZ07.14.29cd/ sampannaḥ pratinirgacchet para.avagraham ātmanaḥ //E
+KAZ07.14.29ab/ evaṃ pakṣeṇa mantreṇa dravyeṇa ca balena ca / KAZ07.14.29cd/ sampannaḥ pratinirgacchet para.avagraham ātmanaḥ //E
 
-(vigṛhya.uparodha.hetavah - daṇḍa.upanata.vṛttam)
-
-KAZ07.15.01/ durbalo rājā balavatā^abhiyuktas tad.viśiṣṭa.balam āśrayeta yam itaro mantra.śaktyā na^atisaṃdadhyāt //
+(vigṛhya.uparodha.hetavah - daṇḍa.upanata.vṛttam) KAZ07.15.01/ durbalo rājā balavatā^abhiyuktas tad.viśiṣṭa.balam āśrayeta yam itaro mantra.śaktyā na^atisaṃdadhyāt //
 
 KAZ07.15.02/ tulya.mantra.śaktīnām āyatta.sampado vṛddha.samyogād vā viśeṣaḥ //
 
@@ -8235,12 +7588,9 @@ KAZ07.15.28/ daivata.svasti.vācaneṣu tat.parā āśiṣo vācayet //
 
 KAZ07.15.29/ sarvatra^ātma.nisargaṃ guṇaṃ brūyāt //
 
-KAZ07.15.30ab/ samyukta.balavat.sevī viruddhaḥ śaṅkita.ādibhiḥ /  
-KAZ07.15.30cd/ varteta daṇḍa.upanato bhartary evam avasthitaḥ //E
+KAZ07.15.30ab/ samyukta.balavat.sevī viruddhaḥ śaṅkita.ādibhiḥ / KAZ07.15.30cd/ varteta daṇḍa.upanato bhartary evam avasthitaḥ //E
 
-(daṇḍa.upanāyi.vṛttam)
-
-KAZ07.16.01/ anujñāta.saṃdhi.paṇa.udvega.karaṃ balavān vijigīṣamāṇo yataḥ sva.bhūmiḥ sva.ṛtu.vṛttiś ca sva.sainyānām, adurga.apasāraḥ śatrur.apārṣṇir anāsāraś ca, tato yāyāt //
+(daṇḍa.upanāyi.vṛttam) KAZ07.16.01/ anujñāta.saṃdhi.paṇa.udvega.karaṃ balavān vijigīṣamāṇo yataḥ sva.bhūmiḥ sva.ṛtu.vṛttiś ca sva.sainyānām, adurga.apasāraḥ śatrur.apārṣṇir anāsāraś ca, tato yāyāt //
 
 KAZ07.16.02/ viparyaye kṛta.pratīkāro yāyāt //
 
@@ -8308,12 +7658,9 @@ KAZ07.16.31/ ye ca^asya^amātyāḥ sva.bhūmiṣv āyattās te ca^asya^udvignā
 
 KAZ07.16.32/ svayaṃ vā rājyaṃ prāṇān vā^asya^abhimanyante //
 
-KAZ07.16.33ab/ sva.bhūmiṣu ca rājānas tasmāt sāmnā^anupālitāḥ /  
-KAZ07.16.33cd/ bhavanty anuguṇā rājñaḥ putra.pautra.anuvartinaḥ //E
+KAZ07.16.33ab/ sva.bhūmiṣu ca rājānas tasmāt sāmnā^anupālitāḥ / KAZ07.16.33cd/ bhavanty anuguṇā rājñaḥ putra.pautra.anuvartinaḥ //E
 
-(samdhi.karma -samādhi.mokṣah)
-
-KAZ07.17.01/ śamaḥ saṃdhiḥ samādhir ity eko^arthaḥ //
+(samdhi.karma -samādhi.mokṣah) KAZ07.17.01/ śamaḥ saṃdhiḥ samādhir ity eko^arthaḥ //
 
 KAZ07.17.02/ rājñāṃ viśvāsa.upagamaḥ śamaḥ saṃdhiḥ samādhir iti //
 
@@ -8337,9 +7684,7 @@ KAZ07.17.11/ bandhu.mukhya.pragrahaḥ pratigrahaḥ //
 
 KAZ07.17.12/ tasmin yo dūṣya.amātyaṃ dūṣya.apatyaṃ vā dadāti, so^atisaṃdhatte //
 
-KAZ07.17.13/ viparīto^atisaṃdhīyate
-
-KAZ07.17.14/ pratigraha.grahaṇa.viśvastasya hi paraś chidreṣu nirapekṣaḥ praharati //
+KAZ07.17.13/ viparīto^atisaṃdhīyate KAZ07.17.14/ pratigraha.grahaṇa.viśvastasya hi paraś chidreṣu nirapekṣaḥ praharati //
 
 KAZ07.17.15/ apatya.samādhau tu kanyā.putra.dāne dadat tu kanyām atisaṃdhatte //
 
@@ -8435,9 +7780,7 @@ KAZ07.17.61a/ upāttac.channa.śastro vā rātrau vikramya rakṣiṣu //
 
 KAZ07.17.61b/ śīghra.pātair apasared gūḍha.praṇihitaiḥ saha //E
 
-(madhyama.caritam - udāsīna.caritam - maṇḍala.caritam)
-
-KAZ07.18.01/ madhyamasya^ātmā tṛtīyā pañcamī ca prakṛtī prakṛtayaḥ //
+(madhyama.caritam - udāsīna.caritam - maṇḍala.caritam) KAZ07.18.01/ madhyamasya^ātmā tṛtīyā pañcamī ca prakṛtī prakṛtayaḥ //
 
 KAZ07.18.02/ dvitīyā caturthī ṣaṣṭhī ca vikṛtayaḥ //
 
@@ -8493,8 +7836,9 @@ KAZ07.18.27/ udāsīnaś cen madhyamaṃ lipseta, yataḥ śatrum atisaṃdadhy�
 
 KAZ07.18.28/ evam upabṛhya^ātmānam ari.prakṛtiṃ karśayen mitra.prakṛtiṃ ca^upagṛhṇīyāt //
 
-KAZ07.18.29a/ saty apy amitra.bhāve tasya^anātmavān nitya.apakārī śatruḥ śatru.saṃhitaḥ pārṣṇi.grāho vā vyasanī yātavyo vyasane vā netur abhiyoktā ity ari.bhāvinaḥ, eka.artha.abhiprayātaḥ pṛthag.artha.abhiprayātaḥ sambhūya.yātrikaḥ saṃhita.prayāṇikaḥ sva.artha.abhiprayātaḥ sāmutthāyikaḥ kośa.daṇḍayor anyatarasya kretā vikretā vā dvaidhī.bhāvika iti mitra.bhāvinaḥ,  
-- //
+KAZ07.18.29a/ saty apy amitra.bhāve tasya^anātmavān nitya.apakārī śatruḥ śatru.saṃhitaḥ pārṣṇi.grāho vā vyasanī yātavyo vyasane vā netur abhiyoktā ity ari.bhāvinaḥ, eka.artha.abhiprayātaḥ pṛthag.artha.abhiprayātaḥ sambhūya.yātrikaḥ saṃhita.prayāṇikaḥ sva.artha.abhiprayātaḥ sāmutthāyikaḥ kośa.daṇḍayor anyatarasya kretā vikretā vā dvaidhī.bhāvika iti mitra.bhāvinaḥ,
+
+\- //
 
 KAZ07.18.29b/ sāmanto balavataḥ pratighāto^antardhiḥ prativeśo vā balavataḥ pārṣṇi.grāho vā svayam upanataḥ pratāpa.upanato vā daṇḍa.upanata iti bhṛtya.bhāvinaḥ sāmantāḥ //
 
@@ -8543,9 +7887,7 @@ KAZ07.18.43ab/ evam anyonya.saṃcāraṃ ṣāḍguṇyaṃ yo^anupaśyati //
 
 KAZ07.18.43cd/ sa buddhi.nigalair baddhair iṣṭaṃ krīḍati pārthivaiḥ //E
 
-(prakṛti.vyasana.vargah)
-
-KAZ08.1.01/ vyasana.yaugapadye saukaryato yātavyaṃ rakṣitavyaṃ vā^iti vyasana.cintā //
+(prakṛti.vyasana.vargah) KAZ08.1.01/ vyasana.yaugapadye saukaryato yātavyaṃ rakṣitavyaṃ vā^iti vyasana.cintā //
 
 KAZ08.1.02/ daivaṃ mānuṣaṃ vā prakṛti.vyasanam anaya.apanayābhyāṃ sambhavati //
 
@@ -8671,12 +8013,9 @@ KAZ08.1.61cd/ bahu.bhāvo^anurāgo vā sāro vā kārya.sādhakaḥ //
 KAZ08.1.62ab/ dvayos tu vyasane tulye viśeṣo guṇataḥ kṣayāt /  
 KAZ08.1.62cd/ śeṣa.prakṛti.sādguṇyaṃ yadi syān na^avidheyakam //
 
-KAZ08.1.63ab/ śeṣa.prakṛti.nāśas tu yatra^eka.vyasanād bhavet /  
-KAZ08.1.63cd/ vyasanaṃ tad garīyaḥ syāt pradhānasya^itarasya vā //E
+KAZ08.1.63ab/ śeṣa.prakṛti.nāśas tu yatra^eka.vyasanād bhavet / KAZ08.1.63cd/ vyasanaṃ tad garīyaḥ syāt pradhānasya^itarasya vā //E
 
-(rāja.rājyayor vyasana.cintā)
-
-KAZ08.2.01/ rājā rājyam iti prakṛti.saṃkṣepaḥ //
+(rāja.rājyayor vyasana.cintā) KAZ08.2.01/ rājā rājyam iti prakṛti.saṃkṣepaḥ //
 
 KAZ08.2.02/ rājño^abhyantaro bāhyo vā kopa iti //
 
@@ -8726,12 +8065,9 @@ KAZ08.2.24/ balavataś ca^anabhijātasya^upajāpaṃ visaṃvādayanti, anurāge
 
 KAZ08.2.25/ prayāsa.vadhāt sasya.vadho muṣṭi.vadhāt pāpīyān, nirājīvatvād avṛṣṭir ativṛṣṭitaḥ //
 
-KAZ08.2.26ab/ dvayor dvayor vyasanayoḥ prakṛtīnāṃ bala.abalam /  
-KAZ08.2.26cd/ pāramparya.krameṇa^uktaṃ yāne sthāne ca kāraṇam //E
+KAZ08.2.26ab/ dvayor dvayor vyasanayoḥ prakṛtīnāṃ bala.abalam / KAZ08.2.26cd/ pāramparya.krameṇa^uktaṃ yāne sthāne ca kāraṇam //E
 
-(puruṣa.vyasana.vargah)
-
-KAZ08.3.01/ avidyā.vinayaḥ puruṣa.vyasana.hetuḥ //
+(puruṣa.vyasana.vargah) KAZ08.3.01/ avidyā.vinayaḥ puruṣa.vyasana.hetuḥ //
 
 KAZ08.3.02/ avinīto hi vyasana.doṣān na paśyati //
 
@@ -8860,12 +8196,9 @@ KAZ08.3.64/ viśeṣataś ca saṃghānāṃ saṃgha.dharmiṇāṃ ca rāja.ku
 KAZ08.3.65ab/ asatāṃ pragrahaḥ kāmaḥ kopaś ca^avagrahaḥ satām /  
 KAZ08.3.65cd/ vyasanaṃ doṣa.bāhulyād atyantam ubhayaṃ matam //
 
-KAZ08.3.66ab/ tasmāt kopaṃ ca kāmaṃ ca vyasana.ārambham ātmavān /  
-KAZ08.3.66cd/ parityajen mūla.haraṃ vṛddha.sevī jita.indriyaḥ //E
+KAZ08.3.66ab/ tasmāt kopaṃ ca kāmaṃ ca vyasana.ārambham ātmavān / KAZ08.3.66cd/ parityajen mūla.haraṃ vṛddha.sevī jita.indriyaḥ //E
 
-(pīḍana.vargah - stambha.vargah - kośa.sanga.vargah)
-
-KAZ08.4.01/ daiva.pīḍanaṃ - agnir udakaṃ vyādhir durbhikṣaṃ maraka iti //
+(pīḍana.vargah - stambha.vargah - kośa.sanga.vargah) KAZ08.4.01/ daiva.pīḍanaṃ - agnir udakaṃ vyādhir durbhikṣaṃ maraka iti //
 
 KAZ08.4.02/ "agny.udakayor agni.pīḍanam apratikāryaṃ sarva.dāhi ca, śakya.apagamanaṃ tārya.ābādham udaka.pīḍanam" ity ācāryāḥ //
 
@@ -8959,17 +8292,11 @@ KAZ08.4.46/ sva.para.sthānīya.upakārayoḥ sva.sthānīya.upakāro dhānya.pa
 
 KAZ08.4.47/ viparītaḥ para.sthānīya.upakāraḥ //
 
-KAZ08.4.48/ iti pīḍanāni - ābhyantaro mukhya.stambho bāhyo^amitra.aṭavī.stambhaḥ // [iti stambha.vargah]
+KAZ08.4.48/ iti pīḍanāni - ābhyantaro mukhya.stambho bāhyo^amitra.aṭavī.stambhaḥ // [iti stambha.vargah] KAZ08.4.49/ tābhyāṃ pīḍanair yathā.uktaiś ca pīḍitaḥ, sakto mukhyeṣu, parihāra.upahataḥ, prakīrṇo, mithyā.saṃhṛtaḥ, sāmanta.aṭavī.hṛta iti kośa.saṅga.vargaḥ //
 
-KAZ08.4.49/ tābhyāṃ pīḍanair yathā.uktaiś ca pīḍitaḥ, sakto mukhyeṣu, parihāra.upahataḥ, prakīrṇo, mithyā.saṃhṛtaḥ, sāmanta.aṭavī.hṛta iti kośa.saṅga.vargaḥ //
+KAZ08.4.50ab/ pīḍanānām anutpattāv utpannānāṃ ca vāraṇe / KAZ08.4.50cd/ yateta deśa.vṛddhy.arthaṃ nāśe ca stambha.saṅgayoḥ //E
 
-KAZ08.4.50ab/ pīḍanānām anutpattāv utpannānāṃ ca vāraṇe /  
-KAZ08.4.50cd/ yateta deśa.vṛddhy.arthaṃ nāśe ca stambha.saṅgayoḥ //E
-
-(bala.vyasana.vargah - mitra.vyasana.vargah)
-
-KAZ08.5.01/ bala.vyasanāni - amānitam, vimānitam, abhṛtam, vyādhitam, nava.āgatam, dūra.āyātam, pariśrāntam, parikṣīṇam, pratihatam, hata.agra.vegam, anṛtu.prāptam, abhūmi.prāptam, āśā.nirvedi, parisṛptam, kalatra.garbhi, antaḥ.śalyam, kupita.mūlam, bhinna.garbham, apasṛtam, atikṣiptam, upaniviṣṭam, samāptam, uparuddham, parikṣiptam, chinna.dhānya.puruṣa.vīvadham,  
-sva.vikṣiptam, mitra.vikṣiptam, dūṣya.yuktam, duṣṭa.pārṣṇi.grāham, śūnya.mūlam, asvāmi.saṃhatam, bhinna.kūṭam, andham iti //
+(bala.vyasana.vargah - mitra.vyasana.vargah) KAZ08.5.01/ bala.vyasanāni - amānitam, vimānitam, abhṛtam, vyādhitam, nava.āgatam, dūra.āyātam, pariśrāntam, parikṣīṇam, pratihatam, hata.agra.vegam, anṛtu.prāptam, abhūmi.prāptam, āśā.nirvedi, parisṛptam, kalatra.garbhi, antaḥ.śalyam, kupita.mūlam, bhinna.garbham, apasṛtam, atikṣiptam, upaniviṣṭam, samāptam, uparuddham, parikṣiptam, chinna.dhānya.puruṣa.vīvadham, sva.vikṣiptam, mitra.vikṣiptam, dūṣya.yuktam, duṣṭa.pārṣṇi.grāham, śūnya.mūlam, asvāmi.saṃhatam, bhinna.kūṭam, andham iti //
 
 KAZ08.5.02/ teṣām amānita.vimānita.aniyatayor amānitaṃ kṛta.artha.mānaṃ yudhyeta, na vimānitam antaḥ.kopam //
 
@@ -9037,12 +8364,9 @@ KAZ08.5.28cd/ mānitaṃ vā na sadṛśaṃ śaktito vā nivāritam //
 KAZ08.5.29ab/ mitra.upaghāta.trastaṃ vā śaṅkitaṃ vā^ari.saṃhitāt /  
 KAZ08.5.29cd/ dūṣyair vā bhedituṃ mitraṃ sādhyaṃ siddhaṃ ca tiṣṭhati //
 
-KAZ08.5.30ab/ tasmān na^utpādayed enān doṣān mitra.upaghātakān /  
-KAZ08.5.30cd/ utpannān vā praśamayed guṇair doṣa.upaghātibhiḥ //E
+KAZ08.5.30ab/ tasmān na^utpādayed enān doṣān mitra.upaghātakān / KAZ08.5.30cd/ utpannān vā praśamayed guṇair doṣa.upaghātibhiḥ //E
 
-(śakti.deśa.kāla.bala.abala.jnānam - yātrā.kālāh)
-
-KAZ09.1.01/ vijigīṣur ātmanaḥ parasya ca bala.abalaṃ śakti.deśa.kāla.yātrā.kāla.bala.samuddāna.kāla.paścāt.kopa.kṣaya.vyaya.lābha.āpadāṃ jñātvā viśiṣṭa.balo yāyāt, anyathā^āsīta //
+(śakti.deśa.kāla.bala.abala.jnānam - yātrā.kālāh) KAZ09.1.01/ vijigīṣur ātmanaḥ parasya ca bala.abalaṃ śakti.deśa.kāla.yātrā.kāla.bala.samuddāna.kāla.paścāt.kopa.kṣaya.vyaya.lābha.āpadāṃ jñātvā viśiṣṭa.balo yāyāt, anyathā^āsīta //
 
 KAZ09.1.02/ "utsāha.prabhāvayor utsāhaḥ śreyān //
 
@@ -9144,36 +8468,25 @@ KAZ09.1.50/ varṣati maru.prāyaṃ catur.aṅga.balo yāyāt //
 
 KAZ09.1.51/ sama.viṣama.nimna.sthala.hrasva.dīrgha.vaśena vā^adhvano yātrāṃ vibhajet //
 
-KAZ09.1.52ab/ sarvā vā hrasva.kālāḥ syur yātavyāḥ kārya.lāghavāt /  
-KAZ09.1.52cd/ dīrghāḥ kārya.gurutvād vā varṣā.vāsaḥ paratra ca //E
+KAZ09.1.52ab/ sarvā vā hrasva.kālāḥ syur yātavyāḥ kārya.lāghavāt / KAZ09.1.52cd/ dīrghāḥ kārya.gurutvād vā varṣā.vāsaḥ paratra ca //E
 
-(bala.upādāna.kālāh -samnāha.guṇāh -pratibala.karma)
+(bala.upādāna.kālāh -samnāha.guṇāh -pratibala.karma) KAZ09.2.01/ maula.bhṛtaka.śreṇī.mitra.amitra.aṭavī.balānāṃ samuddāna.kālāḥ //
 
-KAZ09.2.01/ maula.bhṛtaka.śreṇī.mitra.amitra.aṭavī.balānāṃ samuddāna.kālāḥ //
-
-KAZ09.2.02/ mūla.rakṣaṇād atiriktaṃ maula.balam, atyāvāpa.yuktā vā maulā mūle vikurvīran, bahula.anurakta.maula.balaḥ sāra.balo vā pratiyoddhā, vyāyāmena yoddhavyam, prakṛṣṭe^adhvani kāle vā kṣaya.vyaya.sahatvān maulānām, bahula.anurakta.sampāte ca yātavyasya^upajāpa.bhayād anya.sainyānāṃ bhṛta.ādīnām aviśvāse, bala.kṣaye vā sarva.sainyānāṃ - iti maula.bala.kālaḥ
-
-//
+KAZ09.2.02/ mūla.rakṣaṇād atiriktaṃ maula.balam, atyāvāpa.yuktā vā maulā mūle vikurvīran, bahula.anurakta.maula.balaḥ sāra.balo vā pratiyoddhā, vyāyāmena yoddhavyam, prakṛṣṭe^adhvani kāle vā kṣaya.vyaya.sahatvān maulānām, bahula.anurakta.sampāte ca yātavyasya^upajāpa.bhayād anya.sainyānāṃ bhṛta.ādīnām aviśvāse, bala.kṣaye vā sarva.sainyānāṃ - iti maula.bala.kālaḥ //
 
 KAZ09.2.03/ "prabhūtaṃ me bhṛta.balam alpaṃ ca maula.balamṇ" "parasya^alpaṃ viraktaṃ vā maula.balam, phalgu.prāyam asāraṃ vā bhṛta.sainyamṇ" "mantreṇa yoddhavyam alpa.vyāyāmenaṇ" "hrasvo deśaḥ kālo vā tanu.kṣaya.vyayahṇ" "alpa.āvāpaṃ śānta.upajāpaṃ viśvastaṃ vā me sainyamṇ" "parasya^alpaḥ prasāro hantavyahṇ" - iti bhṛta.bala.kālaḥ //
 
 KAZ09.2.04/ "prabhūtaṃ me śreṇī.balam, śakyaṃ mūle yātrāyāṃ ca^ādhātumṇ" hrasvaḥ pravāsaḥ, śreṇī.bala.prāyaḥ pratiyoddhā mantra.vyāyāmābhyāṃ pratiyoddhu.kāmaḥ, daṇḍa.bala.vyavahāraḥ - iti śreṇī.bala.kālaḥ //
 
-KAZ09.2.05/ "prabhūtaṃ me mitra.balaṃ śakyaṃ mūle yātrāyāṃ ca^ādhātumṇ" "alpaḥ pravāso mantra.yuddhāc ca bhūyo vyāyāma.yuddhamṇ" "mitra.balena vā pūrvam aṭavīṃ nagara.sthānam āsāraṃ vā yodhayitvā paścāt sva.balena yoddhayiṣyāmiṇ" "mitra.sādhāraṇaṃ vā me kāryamṇ" "mitra.āyattā vā me kārya.siddhihṇ" "āsannam anugrāhyaṃ vā me mitramṇ" "atyāvāpaṃ vā^asya sādayiṣyāmi"
+KAZ09.2.05/ "prabhūtaṃ me mitra.balaṃ śakyaṃ mūle yātrāyāṃ ca^ādhātumṇ" "alpaḥ pravāso mantra.yuddhāc ca bhūyo vyāyāma.yuddhamṇ" "mitra.balena vā pūrvam aṭavīṃ nagara.sthānam āsāraṃ vā yodhayitvā paścāt sva.balena yoddhayiṣyāmiṇ" "mitra.sādhāraṇaṃ vā me kāryamṇ" "mitra.āyattā vā me kārya.siddhihṇ" "āsannam anugrāhyaṃ vā me mitramṇ" "atyāvāpaṃ vā^asya sādayiṣyāmi" - iti mitra.bala.kālaḥ //
 
-- iti mitra.bala.kālaḥ //
-
-KAZ09.2.06/ "prabhūtaṃ me śatru.balam, śatru.balena yodhayiṣyāmi nagara.sthānam aṭavīṃ vā, tatra me śva.varāhayoḥ kalahe caṇḍālasya^iva^anyatara.siddhir bhaviṣyatiṇ" "āsārāṇām aṭavīnāṃ vā kaṇṭaka.mardanam etat kariṣyāmiṇ" - atyupacitaṃ vā kopa.bhayān nityam āsannam ari.balaṃ vāsayed, anyatra.abhyantara.kopa.śaṅkāyāḥ - śatru.yuddha.avara.yuddha.kālaś ca
-
-- ity amitra.bala.kālaḥ //
+KAZ09.2.06/ "prabhūtaṃ me śatru.balam, śatru.balena yodhayiṣyāmi nagara.sthānam aṭavīṃ vā, tatra me śva.varāhayoḥ kalahe caṇḍālasya^iva^anyatara.siddhir bhaviṣyatiṇ" "āsārāṇām aṭavīnāṃ vā kaṇṭaka.mardanam etat kariṣyāmiṇ" - atyupacitaṃ vā kopa.bhayān nityam āsannam ari.balaṃ vāsayed, anyatra.abhyantara.kopa.śaṅkāyāḥ - śatru.yuddha.avara.yuddha.kālaś ca - ity amitra.bala.kālaḥ //
 
 KAZ09.2.07/ tena^aṭavī.bala.kālo vyākhyātaḥ //
 
 KAZ09.2.08/ mārga.ādeśikam, para.bhūmi.yogyam, ari.yuddha.pratilomam, aṭavī.bala.prāyaḥ śatrur vā, "bilvaṃ bilvena hanyatāmṇ" alpaḥ prasāro hantavyaḥ - ity aṭavī.bala.kālaḥ //
 
-KAZ09.2.09/ sainyam anekam anekastham uktam anuktaṃ vā vilopa.arthaṃ yad uttiṣṭhati tad autsāhikaṃ - abhakta.vetanaṃ vilopa.viṣṭi.pratāpa.karaṃ bhedyaṃ pareṣām, abhedyaṃ tulya.deśa.jāti.śilpa.prāyaṃ saṃhataṃ mahat // [iti bala.upādāna.kālāh]
-
-KAZ09.2.10/ teṣāṃ kupya.bhṛtam amitra.aṭavī.balaṃ vilopa.bhṛtaṃ vā kuryāt //
+KAZ09.2.09/ sainyam anekam anekastham uktam anuktaṃ vā vilopa.arthaṃ yad uttiṣṭhati tad autsāhikaṃ - abhakta.vetanaṃ vilopa.viṣṭi.pratāpa.karaṃ bhedyaṃ pareṣām, abhedyaṃ tulya.deśa.jāti.śilpa.prāyaṃ saṃhataṃ mahat // [iti bala.upādāna.kālāh] KAZ09.2.10/ teṣāṃ kupya.bhṛtam amitra.aṭavī.balaṃ vilopa.bhṛtaṃ vā kuryāt //
 
 KAZ09.2.11/ amitrasya vā bala.kāle pratyutpanne śatru.balam avagṛhṇīyāt, anyatra vā preṣayet, aphalaṃ vā kuryāt, vikṣiptaṃ vā vāsayet, kāle vā^atikrānte visṛjet //
 
@@ -9213,12 +8526,9 @@ KAZ09.2.28/ tad eva^aśvānāṃ pratibalam, varmiṇo vā hastino^aśvā vā va
 
 KAZ09.2.29/ kavacino rathā āvaraṇinaḥ pattayaś ca catur.aṅga.balasya pratibalam //
 
-KAZ09.2.30ab/ evaṃ bala.samuddānaṃ para.sainya.nivāraṇam /  
-KAZ09.2.30cd/ vibhavena sva.sainyānāṃ kuryād aṅga.vikalpaśaḥ //E
+KAZ09.2.30ab/ evaṃ bala.samuddānaṃ para.sainya.nivāraṇam / KAZ09.2.30cd/ vibhavena sva.sainyānāṃ kuryād aṅga.vikalpaśaḥ //E
 
-(paścāt.kopa.cintā - bāhya.abhyantara.prakṛti.kopa.pratīkārah)
-
-KAZ09.3.01/ alpaḥ paścāt.kopo mahān purastāl.lābha iti alpaḥ paścāt.kopo garīyān //
+(paścāt.kopa.cintā - bāhya.abhyantara.prakṛti.kopa.pratīkārah) KAZ09.3.01/ alpaḥ paścāt.kopo mahān purastāl.lābha iti alpaḥ paścāt.kopo garīyān //
 
 KAZ09.3.02/ alpaṃ paścāt.kopaṃ prayātassya dūṣya.amitra.āṭavikā hi sarvataḥ samedhayanti, prakṛti.kopo vā //
 
@@ -9292,24 +8602,17 @@ KAZ09.3.36/ yaḥ kopaṃ kartuṃ śamayituṃ vā śaktas tatra^upajāpaḥ k�
 
 KAZ09.3.37/ yaḥ satya.saṃdhaḥ śaktaḥ karmaṇi phala.avāptau ca^anugrahītuṃ vinipāte ca trātuṃ tatra pratijāpaḥ kāryaḥ, tarkayitavyaś ca kalyāṇa.buddhir uta^aho śaṭha iti //
 
-KAZ09.3.38/ śaṭho hi bāhyo^abhyantaram evam upajapati - "bhartāraṃ cedd hatvā māṃ pratipādayiṣyati śatru.vadho bhūmi.lābhaś ca me dvividho lābho bhaviṣyati, atha vā śatrur enam āhaniṣyati^iti hata.bandhu.pakṣas tulya.doṣa.daṇḍena^udvignaś ca me bhūyān akṛtya.pakṣo bhaviṣyati, tad.vidhe vā^anyasminn api śaṅkito bhaviṣyati, anyam anyaṃ ca^asya mukhyam
+KAZ09.3.38/ śaṭho hi bāhyo^abhyantaram evam upajapati - "bhartāraṃ cedd hatvā māṃ pratipādayiṣyati śatru.vadho bhūmi.lābhaś ca me dvividho lābho bhaviṣyati, atha vā śatrur enam āhaniṣyati^iti hata.bandhu.pakṣas tulya.doṣa.daṇḍena^udvignaś ca me bhūyān akṛtya.pakṣo bhaviṣyati, tad.vidhe vā^anyasminn api śaṅkito bhaviṣyati, anyam anyaṃ ca^asya mukhyam abhityakta.śāsanena ghātayiṣyāmi" iti //
 
-abhityakta.śāsanena ghātayiṣyāmi" iti //
-
-KAZ09.3.39/ abhyantaro vā śaṭho bāhyam evam upajapati - "kośam asya hariṣyāmi, daṇḍaṃ vā^asya haniṣyāmi, duṣṭaṃ vā bhartāram anena ghātayiṣyāmi, pratipannaṃ bāhyam amitra.āṭavikeṣu vikramayiṣyāmi "cakram asya sajyatām, vairam asya prasajyatām, tataḥ sva.adhīno me bhaviṣyati, tato bhartāram eva prasādayiṣyāmi, svayaṃ vā rājyaṃ grahīṣyāmiṇ" baddhvā vā bāhya.bhūmiṃ
-
-bhartṛ.bhūmiṃ ca^ubhayam avāpsyāmi, viruddhaṃ vā^āvāhayitvā bāhyaṃ viśvastaṃ ghātayiṣyāmi, śūnyaṃ vā^asya mūlaṃ hariṣyāmi" iti //
+KAZ09.3.39/ abhyantaro vā śaṭho bāhyam evam upajapati - "kośam asya hariṣyāmi, daṇḍaṃ vā^asya haniṣyāmi, duṣṭaṃ vā bhartāram anena ghātayiṣyāmi, pratipannaṃ bāhyam amitra.āṭavikeṣu vikramayiṣyāmi "cakram asya sajyatām, vairam asya prasajyatām, tataḥ sva.adhīno me bhaviṣyati, tato bhartāram eva prasādayiṣyāmi, svayaṃ vā rājyaṃ grahīṣyāmiṇ" baddhvā vā bāhya.bhūmiṃ bhartṛ.bhūmiṃ ca^ubhayam avāpsyāmi, viruddhaṃ vā^āvāhayitvā bāhyaṃ viśvastaṃ ghātayiṣyāmi, śūnyaṃ vā^asya mūlaṃ hariṣyāmi" iti //
 
 KAZ09.3.40/ kalyāṇa.buddhis tu saha.jīvy artham upajapati //
 
 KAZ09.3.41/ kalyāṇa.buddhinā saṃdadhīta, śaṭhaṃ "tathā" iti pratigṛhya^atisaṃdadhyāt - iti //
 
-KAZ09.3.42ab/ evam upalabhya - pare parebhyaḥ sve svebhyaḥ sve parebhyaḥ svataḥ pare /  
-KAZ09.3.42cd/ rakṣyāḥ svebhyaḥ parebhyaś ca nityam ātmā vipaścitā //E
+KAZ09.3.42ab/ evam upalabhya - pare parebhyaḥ sve svebhyaḥ sve parebhyaḥ svataḥ pare / KAZ09.3.42cd/ rakṣyāḥ svebhyaḥ parebhyaś ca nityam ātmā vipaścitā //E
 
-(kṣaya.vyaya.lābha.viparimarśah)
-
-KAZ09.4.01/ yugya.puruṣa.apacayaḥ kṣayaḥ //
+(kṣaya.vyaya.lābha.viparimarśah) KAZ09.4.01/ yugya.puruṣa.apacayaḥ kṣayaḥ //
 
 KAZ09.4.02/ hiraṇya.dhānya.apacayo vyayaḥ //
 
@@ -9323,10 +8626,7 @@ KAZ09.4.06/ viparyaye pratyādeyaḥ //
 
 KAZ09.4.07/ tam ādadānas tatrastho vā vināśaṃ prāpnoti //
 
-KAZ09.4.08/ yadi vā paśyet "pratyādeyam ādāya kośa.daṇḍa.nicaya.rakṣā.vidhānāny avasrāvayiṣyāmi, khani.dravya.hasti.vana.setu.bandha.vaṇik.pathān uddhṛta.sārān kariṣyāmi, prakṛtīr asya karśayiṣyāmi, apavāhayiṣyāmi, āyogena^ārādhayiṣyāmi vā, tāḥ paraṃ pratiyogena kopayiṣyati, pratipakṣe vā^asya paṇyam enaṃ kariṣyāmi, mitram aparuddhaṃ vā^asya pratipādayiṣyāmi,  
-mitrasya svasya vā deśasya pīḍām atrasthas taskarebhyaḥ parebhyaś ca pratikariṣyāmi, mitram āśrayaṃ vā^asya vaiguṇyaṃ grāhayiṣyāmi, tad amitra.viraktaṃ tat.kulīnaṃ pratipatsyate, satkṛtya vā^asmai bhūmiṃ dāsyāmi iti
-
-saṃhita.samutthitaṃ mitraṃ me cirāya bhaviṣyati" iti pratyādeyam api lābham ādadīta //
+KAZ09.4.08/ yadi vā paśyet "pratyādeyam ādāya kośa.daṇḍa.nicaya.rakṣā.vidhānāny avasrāvayiṣyāmi, khani.dravya.hasti.vana.setu.bandha.vaṇik.pathān uddhṛta.sārān kariṣyāmi, prakṛtīr asya karśayiṣyāmi, apavāhayiṣyāmi, āyogena^ārādhayiṣyāmi vā, tāḥ paraṃ pratiyogena kopayiṣyati, pratipakṣe vā^asya paṇyam enaṃ kariṣyāmi, mitram aparuddhaṃ vā^asya pratipādayiṣyāmi, mitrasya svasya vā deśasya pīḍām atrasthas taskarebhyaḥ parebhyaś ca pratikariṣyāmi, mitram āśrayaṃ vā^asya vaiguṇyaṃ grāhayiṣyāmi, tad amitra.viraktaṃ tat.kulīnaṃ pratipatsyate, satkṛtya vā^asmai bhūmiṃ dāsyāmi iti saṃhita.samutthitaṃ mitraṃ me cirāya bhaviṣyati" iti pratyādeyam api lābham ādadīta //
 
 KAZ09.4.09/ ity ādeya.pratyādeyau vyākhyātau //
 
@@ -9340,15 +8640,9 @@ KAZ09.4.13/ dūṣya.mantriṇām anādarāl lābho labhyamānaḥ kopako bhavat
 
 KAZ09.4.14/ viparītaḥ prasādakaḥ //
 
-KAZ09.4.15/ iti prasādaka.kopakau vyākhyātau
+KAZ09.4.15/ iti prasādaka.kopakau vyākhyātau KAZ09.4.16/ gamana.mātra.sādhyatvād hrasva.kālah KAZ09.4.17/ mantra.sādhyatvāt tanu.kṣayaḥ //
 
-KAZ09.4.16/ gamana.mātra.sādhyatvād hrasva.kālah
-
-KAZ09.4.17/ mantra.sādhyatvāt tanu.kṣayaḥ //
-
-KAZ09.4.18/ bhakta.mātra.vyayatvād alpa.vyayah
-
-KAZ09.4.19/ tadātva.vaipulyān mahān //
+KAZ09.4.18/ bhakta.mātra.vyayatvād alpa.vyayah KAZ09.4.19/ tadātva.vaipulyān mahān //
 
 KAZ09.4.20/ artha.anubandhakatvād vṛddhy.udayaḥ //
 
@@ -9365,12 +8659,9 @@ KAZ09.4.25/ lābha.vighnāḥ - kāmaḥ kopaḥ sādhvasaṃ kāruṇyaṃ hrī
 KAZ09.4.26ab/ nakṣatram ati pṛcchantaṃ bālam artho^ativartate /  
 KAZ09.4.26cd/ artho hy arthasya nakṣatraṃ kiṃ kariṣyanti tārakāḥ //
 
-KAZ09.4.27ab/ na^adhanāḥ prāpnuvanty arthān narā yatna.śatair api /  
-KAZ09.4.27cd/ arthair arthā prabadhyante gajāḥ prajigajair iva //E
+KAZ09.4.27ab/ na^adhanāḥ prāpnuvanty arthān narā yatna.śatair api / KAZ09.4.27cd/ arthair arthā prabadhyante gajāḥ prajigajair iva //E
 
-(bāhya.abhyantarāś ca^āpadah)
-
-KAZ09.5.01/ saṃdhy.ādīnām ayathā.uddeśa.avasthāpanam apanayaḥ //
+(bāhya.abhyantarāś ca^āpadah) KAZ09.5.01/ saṃdhy.ādīnām ayathā.uddeśa.avasthāpanam apanayaḥ //
 
 KAZ09.5.02/ tasmād āpadaḥ sambhavanti //
 
@@ -9432,12 +8723,9 @@ KAZ09.5.30/ etāsāṃ catasṛṇām āpadām abhyantarām eva pūrvaṃ sādha
 
 KAZ09.5.31/ ahi.bhayād abhyantara.kopo bāhya.kopāt pāpīyān ity uktaṃ purastād //
 
-KAZ09.5.32ab/ pūrvāṃ pūrvāṃ vijānīyāl laghvīm āpadam āpadām /  
-KAZ09.5.32cd/ utthitāṃ balavadbhyo vā gurvīṃ laghvīṃ viparyaye //E
+KAZ09.5.32ab/ pūrvāṃ pūrvāṃ vijānīyāl laghvīm āpadam āpadām / KAZ09.5.32cd/ utthitāṃ balavadbhyo vā gurvīṃ laghvīṃ viparyaye //E
 
-(dūṣya.śatru.samyuktāh <āpadah>)
-
-KAZ09.6.01/ dūṣyebhyaḥ śatrubhyaś ca dvividhā śuddhā //
+(dūṣya.śatru.samyuktāh <āpadah>) KAZ09.6.01/ dūṣyebhyaḥ śatrubhyaś ca dvividhā śuddhā //
 
 KAZ09.6.02/ dūṣya.śuddhāyāṃ paureṣu jānapadeṣu vā daṇḍa.varjān upāyān prayuñjīta //
 
@@ -9581,12 +8869,9 @@ KAZ09.6.71/ sāmanta.āṭavika.tat.kulīna.aparuddhaiś ca^eṣāṃ rājyāni 
 
 KAZ09.6.72/ paraspara.apāśrayāś ca^eṣāṃ jāti.saṃghāś chidreṣu prahareyuḥ, gūḍhāś ca^agni.rasa.śastreṇa //
 
-KAZ09.6.73ab/ vītaṃsa.gilavac ca^arīn yogair ācaritaiḥ śaṭhaḥ /  
-KAZ09.6.73cd/ ghātayet para.miśrāyāṃ viśvāsena^āmiṣeṇa ca //E
+KAZ09.6.73ab/ vītaṃsa.gilavac ca^arīn yogair ācaritaiḥ śaṭhaḥ / KAZ09.6.73cd/ ghātayet para.miśrāyāṃ viśvāsena^āmiṣeṇa ca //E
 
-(artha.anartha.samśaya.yuktāh <āpadah> - tāsām upāya.vikalpajāh siddhayah)
-
-KAZ09.7.01/ kāma.ādir utsekaḥ svāḥ prakṛtīḥ kopayati, apanayo bāhyāḥ //
+(artha.anartha.samśaya.yuktāh <āpadah> - tāsām upāya.vikalpajāh siddhayah) KAZ09.7.01/ kāma.ādir utsekaḥ svāḥ prakṛtīḥ kopayati, apanayo bāhyāḥ //
 
 KAZ09.7.02/ tad ubhayam āsurī vṛttiḥ //
 
@@ -9746,18 +9031,13 @@ KAZ09.7.79/ tāvantaḥ pratilomāḥ //
 
 KAZ09.7.80/ teṣām ekena^upāyena siddhir eka.siddhiḥ, dvābhyāṃ dvi.siddhiḥ, tribhis tri.siddhiḥ, caturbhiś catuḥ.siddhir iti //
 
-KAZ09.7.81/ dharma.mūlatvāt kāma.phalatvāc ca^arthasya dharma.artha.kāma.anubandhā yā^arthasya siddhiḥ sā sarva.artha.siddhiḥ // <iti siddhayah>
-
-KAZ09.7.82/ daivād agnir udakaṃ vyādhiḥ pramāro vidravo durbhikṣam āsurī sṛṣṭir ity āpadaḥ //
+KAZ09.7.81/ dharma.mūlatvāt kāma.phalatvāc ca^arthasya dharma.artha.kāma.anubandhā yā^arthasya siddhiḥ sā sarva.artha.siddhiḥ // \<iti siddhayah> KAZ09.7.82/ daivād agnir udakaṃ vyādhiḥ pramāro vidravo durbhikṣam āsurī sṛṣṭir ity āpadaḥ //
 
 KAZ09.7.83/ tāsāṃ daivata.brāhmaṇa.rpaṇipātataḥ siddhiḥ //
 
-KAZ09.7.84ab/ ativṛṣṭir avṛṣṭir vā sṛṣṭir vā yā^āsurī bhavet /  
-KAZ09.7.84cd/ tasyām ātharvaṇaṃ karma siddha.ārambhāś ca siddhayaḥ //E
+KAZ09.7.84ab/ ativṛṣṭir avṛṣṭir vā sṛṣṭir vā yā^āsurī bhavet / KAZ09.7.84cd/ tasyām ātharvaṇaṃ karma siddha.ārambhāś ca siddhayaḥ //E
 
-(skandha.āvāra.niveśah)
-
-KAZ10.1.01/ vāstuka.praśaste vāstuni nāyaka.vardhaki mauhūrtikāḥ skandha.āvāram, vṛttaṃ dīrghaṃ catur.aśraṃ vā bhūmi.vaśena vā, catur.dvāraṃ ṣaṭ.pathaṃ nava.saṃsthānaṃ māpayeyuḥ khāta.vapra.sāla.dvāra.aṭṭālaka.sampannaṃ bhaye sthāne ca //
+(skandha.āvāra.niveśah) KAZ10.1.01/ vāstuka.praśaste vāstuni nāyaka.vardhaki mauhūrtikāḥ skandha.āvāram, vṛttaṃ dīrghaṃ catur.aśraṃ vā bhūmi.vaśena vā, catur.dvāraṃ ṣaṭ.pathaṃ nava.saṃsthānaṃ māpayeyuḥ khāta.vapra.sāla.dvāra.aṭṭālaka.sampannaṃ bhaye sthāne ca //
 
 KAZ10.1.02/ madhyamasya^uttare nava.bhāge rāja.vāstukaṃ dhanuḥ.śata.āyāmam ardha.vistāram, paścima.ardhe tasya^antaḥ.puram //
 
@@ -9789,12 +9069,9 @@ KAZ10.1.15/ vivāda.saurika.samāja.dyūta.vāraṇaṃ ca kārayet, mudrā.rak�
 
 KAZ10.1.16/ senā.nivṛttam āyudhīyam aśāsanaṃ śūnya.pālo badhnīyāt //
 
-KAZ10.1.17ab/ purastād adhvanaḥ samyak.praśāstā rakṣaṇāni ca /  
-KAZ10.1.17cd/ yāyād vardhaki.viṣṭibhyām udakāni ca kārayet //E
+KAZ10.1.17ab/ purastād adhvanaḥ samyak.praśāstā rakṣaṇāni ca / KAZ10.1.17cd/ yāyād vardhaki.viṣṭibhyām udakāni ca kārayet //E
 
-(skandha.āvāra.prayāṇam - bala.vyasana.avaskanda.kāla.rakṣaṇam)
-
-KAZ10.2.01/ grāma.araṇyānām adhvani niveśān yavasa.indhana.udaka.vaśena parisaṃkhyāya sthāna.āsana.gamana.kālaṃ ca yātrāṃ yāyāt //
+(skandha.āvāra.prayāṇam - bala.vyasana.avaskanda.kāla.rakṣaṇam) KAZ10.2.01/ grāma.araṇyānām adhvani niveśān yavasa.indhana.udaka.vaśena parisaṃkhyāya sthāna.āsana.gamana.kālaṃ ca yātrāṃ yāyāt //
 
 KAZ10.2.02/ tat.pratīkāra.dvi.guṇaṃ bhakta.upakaraṇaṃ vāhayet //
 
@@ -9818,8 +9095,7 @@ KAZ10.2.11/ abhūmiṣṭhānāṃ hi sva.bhūmiṣṭhā yuddhe pratilomā bhav
 
 KAZ10.2.12/ yojanam adhamā, adhyardhaṃ madhyamā, dvi.yojanam uttamā, sambhāvyā vā gatiḥ //
 
-KAZ10.2.13/ āśraya.kārī sampanna.ghātī pārṣṇir āsāro madhyama udāsīno vā pratikartavyaḥ, saṃkaṭo mārgaḥ śodhayitavyaḥ, kośo daṇḍo mitra.amitra.aṭavī.balaṃ viṣṭi.ṛtur vā pratīkṣyāḥ, kṛta.durga.karma.nicaya.rakṣā.kṣayaḥ krīta.bala.nirvedo mitra.bala.nirvedaś ca^āgamiṣyati, upajapitāro vā na^atitvarayanti, śatrur abhiprāyaṃ vā pūrayiṣyati, iti śanair yāyāt,  
-viparyaye śīghram //
+KAZ10.2.13/ āśraya.kārī sampanna.ghātī pārṣṇir āsāro madhyama udāsīno vā pratikartavyaḥ, saṃkaṭo mārgaḥ śodhayitavyaḥ, kośo daṇḍo mitra.amitra.aṭavī.balaṃ viṣṭi.ṛtur vā pratīkṣyāḥ, kṛta.durga.karma.nicaya.rakṣā.kṣayaḥ krīta.bala.nirvedo mitra.bala.nirvedaś ca^āgamiṣyati, upajapitāro vā na^atitvarayanti, śatrur abhiprāyaṃ vā pūrayiṣyati, iti śanair yāyāt, viparyaye śīghram //
 
 KAZ10.2.14/ hasti.stambha.saṃkrama.setu.bandha.nau.kāṣṭha.veṇu.saṃghātair alābu.carma.karaṇḍa.dṛti.plava.gaṇḍikā.veṇikābhiś ca^udakāni tārayet //
 
@@ -9827,20 +9103,15 @@ KAZ10.2.15/ tīrtha.abhigrahe hasty.aśvair anyato rātrāv uttārya sattraṃ g
 
 KAZ10.2.16/ anudake cakri.catuṣpadaṃ ca^adhva.pramāṇena śaktyā^udakaṃ vāhayet //
 
-KAZ10.2.17/ dīrgha.kāntāram anudakaṃ yavasa.indhana.udaka.hīnaṃ vā kṛcchra.adhvānam abhiyoga.praskannaṃ kṣut.pipāsā.adhva.klāntaṃ paṅka.toya.gambhīrāṇāṃ vā nadī.darī.śailānām udyāna.apayāne vyāsaktam eka.ayana.mārge śaila.viṣame saṃkaṭe vā bahulī.bhūtaṃ niveśe prasthite visamnāhaṃ bhojana.vyāsaktam āyata.gata.pariśrāntam avasuptaṃ vyādhi.maraka.durbhikṣa.pīḍitaṃ
-
-vyādhita.patty.aśva.dvipam abhūmiṣṭhaṃ vā bala.vyasaneṣu vā sva.sainyaṃ rakṣet, para.sainyaṃ ca^abhihanyāt //
+KAZ10.2.17/ dīrgha.kāntāram anudakaṃ yavasa.indhana.udaka.hīnaṃ vā kṛcchra.adhvānam abhiyoga.praskannaṃ kṣut.pipāsā.adhva.klāntaṃ paṅka.toya.gambhīrāṇāṃ vā nadī.darī.śailānām udyāna.apayāne vyāsaktam eka.ayana.mārge śaila.viṣame saṃkaṭe vā bahulī.bhūtaṃ niveśe prasthite visamnāhaṃ bhojana.vyāsaktam āyata.gata.pariśrāntam avasuptaṃ vyādhi.maraka.durbhikṣa.pīḍitaṃ vyādhita.patty.aśva.dvipam abhūmiṣṭhaṃ vā bala.vyasaneṣu vā sva.sainyaṃ rakṣet, para.sainyaṃ ca^abhihanyāt //
 
 KAZ10.2.18/ eka.ayana.mārga.prayātasya senā.niścāra.grāsa.āhāra.śayyā.prastāra.agni.nidhāna.dhvaja.āyudha.saṃkhyānena para.bala.jñānam //
 
 KAZ10.2.19/ tadā^ātmāno gūhayet //
 
-KAZ10.2.20ab/ pārvataṃ vana.durgaṃ vā sāpasāra.pratigraham /  
-KAZ10.2.20cd/ sva.bhumau pṛṣṭhataḥ kṛtvā yudhyeta niviśeta ca //E
+KAZ10.2.20ab/ pārvataṃ vana.durgaṃ vā sāpasāra.pratigraham / KAZ10.2.20cd/ sva.bhumau pṛṣṭhataḥ kṛtvā yudhyeta niviśeta ca //E
 
-(kūṭa.yuddha.vikalpāh - sva.sainya.utsāhanam - sva.balāny abala.vyāyogah)
-
-KAZ10.3.01/ bala.viśiṣṭaḥ kṛta.upajāpaḥ prativihita.ṛtuḥ sva.bhūmyāṃ prakāśa.yuddham upeyāt //
+(kūṭa.yuddha.vikalpāh - sva.sainya.utsāhanam - sva.balāny abala.vyāyogah) KAZ10.3.01/ bala.viśiṣṭaḥ kṛta.upajāpaḥ prativihita.ṛtuḥ sva.bhūmyāṃ prakāśa.yuddham upeyāt //
 
 KAZ10.3.02/ viparyaye kūṭa.yuddham //
 
@@ -9952,12 +9223,9 @@ KAZ10.3.55/ sama.balena yācitaḥ saṃdadhīta //
 
 KAZ10.3.56/ hīnam anuhanyāt, na tv eva sva.bhūmi.prāptaṃ tyakta.ātmānaṃ vā //
 
-KAZ10.3.57ab/ punar.āvartamānasya nirāśasya ca jīvite /  
-KAZ10.3.57cd/ adhāryo jāyate vegas tasmād bhagnaṃ na pīḍayet //E
+KAZ10.3.57ab/ punar.āvartamānasya nirāśasya ca jīvite / KAZ10.3.57cd/ adhāryo jāyate vegas tasmād bhagnaṃ na pīḍayet //E
 
-(yuddha.bhūmayah - patty.aśva.ratha.hasti.karmāṇi)
-
-KAZ10.4.01/ sva.bhūmiḥ patty.aśva.ratha.dvipānām iṣṭā yuddhe niveśe ca //
+(yuddha.bhūmayah - patty.aśva.ratha.hasti.karmāṇi) KAZ10.4.01/ sva.bhūmiḥ patty.aśva.ratha.dvipānām iṣṭā yuddhe niveśe ca //
 
 KAZ10.4.02/ dhānvana.vana.nimna.sthala.yodhināṃ khanaka.ākāśa.divā.rātri.yodhināṃ ca puruṣāṇāṃ nādeya.pārvata.ānūpa.sārasānāṃ ca hastinām aśvānāṃ ca yathā.svam iṣṭā yuddha.bhūmayaḥ kālāś ca //
 
@@ -9991,12 +9259,9 @@ KAZ10.4.16/ sarva.deśa.kāla.śastra.vahanaṃ vyāyāmaś ca^iti padāti.karm�
 
 KAZ10.4.17/ śibira.mārga.setu.kūpa.tīrtha.śodhana.karma yantra.āyudha.āvaraṇa.upakaraṇa.grāsa.vahanam āyodhanāc ca praharaṇa.āvaraṇa.pratividdha.apanayanam iti viṣṭi.karmāṇi //
 
-KAZ10.4.18ab/ kuryād gava.aśva.vyāyogaṃ ratheṣv alpa.hayo nṛpaḥ /  
-KAZ10.4.18cd/ khara.uṣṭra.śakaṭānāṃ vā garbham alpa.gajas tathā //E
+KAZ10.4.18ab/ kuryād gava.aśva.vyāyogaṃ ratheṣv alpa.hayo nṛpaḥ / KAZ10.4.18cd/ khara.uṣṭra.śakaṭānāṃ vā garbham alpa.gajas tathā //E
 
-(pakṣa.kakṣa.urasyānām bala.agrato vyūha.vibhāgah - sāra.phalgu.bala.vibhāgah - patty.aśva.ratha.hasti.yuddhāni)
-
-KAZ10.5.01/ pañca.dhanuḥ.śata.apakṛṣṭaṃ durgam avasthāpya yuddham upeyāt, bhūmi.vaśena vā //
+(pakṣa.kakṣa.urasyānām bala.agrato vyūha.vibhāgah - sāra.phalgu.bala.vibhāgah - patty.aśva.ratha.hasti.yuddhāni) KAZ10.5.01/ pañca.dhanuḥ.śata.apakṛṣṭaṃ durgam avasthāpya yuddham upeyāt, bhūmi.vaśena vā //
 
 KAZ10.5.02/ vibhakta.mukhyām acakṣur.viṣaye mokṣayitvā senāṃ senā.pati.nāyakau vyūheyātām //
 
@@ -10076,9 +9341,7 @@ KAZ10.5.39/ iti dvy.aṅga.bala.vibhāgaḥ //
 
 KAZ10.5.40/ tena tr.aṅga.bala.vibhāgo vyākhyātaḥ //
 
-KAZ10.5.41/ daṇḍa.sampat sāra.balaṃ puṃsāṃ
-
-KAZ10.5.42/ hasty.aśvayor viśeṣaḥ kulaṃ jātiḥ sattvaṃ vayaḥ.sthatā prāṇo varṣma javas tejaḥ śilpaṃ stairyam udagratā vidheyatvaṃ suvyañjana.ācāratā^iti //
+KAZ10.5.41/ daṇḍa.sampat sāra.balaṃ puṃsāṃ KAZ10.5.42/ hasty.aśvayor viśeṣaḥ kulaṃ jātiḥ sattvaṃ vayaḥ.sthatā prāṇo varṣma javas tejaḥ śilpaṃ stairyam udagratā vidheyatvaṃ suvyañjana.ācāratā^iti //
 
 KAZ10.5.43/ patty.aśva.ratha.dvipānāṃ sāra.tri.bhāgam urasyaṃ sthāpayet, dvau tri.bhāgau kakṣaṃ pakṣaṃ ca^ubhayataḥ, anulomam anusāram, pratilomaṃ tṛtīya.sāram, phalgu pratilomam //
 
@@ -10111,12 +9374,9 @@ KAZ10.5.56/ sarva.deśa.kāla.praharaṇam upāṃśu.daṇḍaś ca^iti patti.y
 KAZ10.5.57ab/ etena vidhinā vyūhān ojān yugmāṃś ca kārayet /  
 KAZ10.5.57cd/ vibhavo yāvad aṅgānāṃ caturṇāṃ sadṛśo bhavet //
 
-KAZ10.5.58ab/ dve śate dhanuṣāṃ gatvā rājā tiṣṭhet pratigrahe /  
-KAZ10.5.58cd/ bhinna.saṃghātanaṃ tasmān na yudhyeta^apratigrahaḥ //E
+KAZ10.5.58ab/ dve śate dhanuṣāṃ gatvā rājā tiṣṭhet pratigrahe / KAZ10.5.58cd/ bhinna.saṃghātanaṃ tasmān na yudhyeta^apratigrahaḥ //E
 
-(daṇḍa.bhoga.maṇḍala.asamhata.vyūha.vyūhanam - tasya prativyūha.sthānam)
-
-KAZ10.6.01/ pakṣāv urasyaṃ pratigraha ity auśanaso vyūha.vibhāgaḥ //
+(daṇḍa.bhoga.maṇḍala.asamhata.vyūha.vyūhanam - tasya prativyūha.sthānam) KAZ10.6.01/ pakṣāv urasyaṃ pratigraha ity auśanaso vyūha.vibhāgaḥ //
 
 KAZ10.6.02/ pakṣau kakṣāv urasym pratigraha iti bārhasptyaḥ //
 
@@ -10219,12 +9479,9 @@ KAZ10.6.49cd/ koṭī.jaghana.ghātair vā dūta.vyañjana.bhedanaiḥ //
 KAZ10.6.50ab/ "durgaṃ dagdhaṃ hṛtaṃ vā te kopaḥ kulyaḥ samutthitaḥ /  
 KAZ10.6.50cd/ śatrur āṭaviko vā" iti parasya^udvegam ācaret //
 
-KAZ10.6.51ab/ ekaṃ hanyān na vā hanyād iṣuḥ kṣipto dhanuṣmatā /  
-KAZ10.6.51cd/ prajñānena tu matiḥ kṣiptā hanyād garbha.gatān api //E
+KAZ10.6.51ab/ ekaṃ hanyān na vā hanyād iṣuḥ kṣipto dhanuṣmatā / KAZ10.6.51cd/ prajñānena tu matiḥ kṣiptā hanyād garbha.gatān api //E
 
-(bheda.upādānāni - upāmśu.daṇḍāh)
-
-KAZ11.1.01/ saṃgha.lābho daṇḍa.mitra.lābhānām uttamaḥ //
+(bheda.upādānāni - upāmśu.daṇḍāh) KAZ11.1.01/ saṃgha.lābho daṇḍa.mitra.lābhānām uttamaḥ //
 
 KAZ11.1.02/ saṃghā hi saṃhatatvād adhṛṣyāḥ pareṣām //
 
@@ -10334,12 +9591,9 @@ KAZ11.1.54/ saṃgheṣv evam eka.rājo varteta //
 
 KAZ11.1.55/ saṃghāś ca^apy evam eka.rājād etebhyo^atisaṃghān ebhyo rakṣayeyuḥ //
 
-KAZ11.1.56ab/ saṃgha.mukhyaś ca saṃgheṣu nyāya.vṛttir hitaḥ priyaḥ /  
-KAZ11.1.56cd/ dānto yukta.janas tiṣṭhet sarva.citta.anuvartakaḥ //E
+KAZ11.1.56ab/ saṃgha.mukhyaś ca saṃgheṣu nyāya.vṛttir hitaḥ priyaḥ / KAZ11.1.56cd/ dānto yukta.janas tiṣṭhet sarva.citta.anuvartakaḥ //E
 
-(dūta.karma)
-
-KAZ12.1.01/ "balīyasā^abhiyukto durbalaḥ sarvatra^anupraṇato vetasa.dharmā tiṣṭhet //
+(dūta.karma) KAZ12.1.01/ "balīyasā^abhiyukto durbalaḥ sarvatra^anupraṇato vetasa.dharmā tiṣṭhet //
 
 KAZ12.1.02/ indrasya hi sa praṇamati yo balīyaso namati" iti bhāradvājaḥ //
 
@@ -10401,12 +9655,9 @@ KAZ12.1.30/ bhūmi.saṃdhiṃ yāceta, pratyādeyāṃ nitya.amitrām anapāśr
 
 KAZ12.1.31/ sarva.svena vā rāja.dhānī.varjena saṃdhiṃ yāceta balīyasaḥ //
 
-KAZ12.1.32ab/ yat prasahya hared anyas tat prayacced upāyataḥ /  
-KAZ12.1.32cd/ rakṣet sva.dehaṃ na dhanaṃ kā hy anitye dhane dayā //E
+KAZ12.1.32ab/ yat prasahya hared anyas tat prayacced upāyataḥ / KAZ12.1.32cd/ rakṣet sva.dehaṃ na dhanaṃ kā hy anitye dhane dayā //E
 
-(mantra.yuddha)
-
-KAZ12.2.01/ sa cet saṃdhau na^avatiṣṭheta, brūyād enaṃ - "ime śatru.ṣaḍ.varga.vaśagā rājāno vinaṣṭāḥ, teṣām anātmavatāṃ na^arhasi mārgam anugantum //
+(mantra.yuddha) KAZ12.2.01/ sa cet saṃdhau na^avatiṣṭheta, brūyād enaṃ - "ime śatru.ṣaḍ.varga.vaśagā rājāno vinaṣṭāḥ, teṣām anātmavatāṃ na^arhasi mārgam anugantum //
 
 KAZ12.2.02/ dharmam arthaṃ ca^avekṣasva //
 
@@ -10470,12 +9721,9 @@ KAZ12.2.31/ samutpanne doṣe śūnya.pālaṃ samāhartāraṃ vā prakṛti.ko
 
 KAZ12.2.32/ tat.kulīnam aparuddhaṃ vā pratipādayeyuḥ //
 
-KAZ12.2.33ab/ antaḥ.pura.pura.dvāraṃ dravya.dhānya.parigrahān /  
-KAZ12.2.33cd/ daheyus tāṃś ca hanyur vā brūyur asya^ārta.vādinaḥ //E
+KAZ12.2.33ab/ antaḥ.pura.pura.dvāraṃ dravya.dhānya.parigrahān / KAZ12.2.33cd/ daheyus tāṃś ca hanyur vā brūyur asya^ārta.vādinaḥ //E
 
-(senā.mukhya.vadhah<dvitīyo bhāgah> - maṇḍala.protsāhanam)
-
-KAZ12.3.01/ rājño rāja.vallabhānāṃ ca^āsannāḥ sattriṇaḥ patty.aśva.ratha.dvipa.mukhyānāṃ "rājā kruddhaḥ" iti suhṛd.viśvāsena mitra.sthānīyeṣu kathayeyuḥ //
+(senā.mukhya.vadhah\<dvitīyo bhāgah> - maṇḍala.protsāhanam) KAZ12.3.01/ rājño rāja.vallabhānāṃ ca^āsannāḥ sattriṇaḥ patty.aśva.ratha.dvipa.mukhyānāṃ "rājā kruddhaḥ" iti suhṛd.viśvāsena mitra.sthānīyeṣu kathayeyuḥ //
 
 KAZ12.3.02/ bahulī.bhūte tīkṣṇāḥ kṛta.rātri.cāra.pratīkārā gṛheṣu "svāmi.vacanena^āgamyatām" iti brūyuḥ //
 
@@ -10515,12 +9763,9 @@ KAZ12.3.19/ mitrāṇi vā^asya brūyāt "ahaṃ vaḥ setuḥ, mayi vibhinne sa
 
 KAZ12.3.20/ tat.saṃhatānām asaṃhatānāṃ ca preṣayet "eṣa khalu rājā mām utpāṭya bhavatsu karma kariṣyati, budhyadhvam, ahaṃ vaḥ śreyān abhyupapattum" iti //
 
-KAZ12.3.21ab/ madhyamasya prahiṇuyād udāsīnasya vā punaḥ /  
-KAZ12.3.21cd/ yathā^āsannasya mokṣa.arthaṃ sarva.svena tad.arpaṇam //E
+KAZ12.3.21ab/ madhyamasya prahiṇuyād udāsīnasya vā punaḥ / KAZ12.3.21cd/ yathā^āsannasya mokṣa.arthaṃ sarva.svena tad.arpaṇam //E
 
-(śastra.agni.rasa.praṇidhayah - vīvadhā.sāra.prrasāra.vadhah)
-
-KAZ12.4.01/ ye ca^asya durgeṣu vaidehakavyañjanāḥ, grāmesu gṛhapatika.vyañjanāḥ, jana.pada.saṃdhiṣu go.rakṣaka.tāpasa.vyañjanāḥ, te sāmanta.āṭavika.tat.kulīna.aparuddhānāṃ paṇya.āgāra.pūrvaṃ preṣayeyuḥ "ayaṃ deśo hāryaḥ" iti //
+(śastra.agni.rasa.praṇidhayah - vīvadhā.sāra.prrasāra.vadhah) KAZ12.4.01/ ye ca^asya durgeṣu vaidehakavyañjanāḥ, grāmesu gṛhapatika.vyañjanāḥ, jana.pada.saṃdhiṣu go.rakṣaka.tāpasa.vyañjanāḥ, te sāmanta.āṭavika.tat.kulīna.aparuddhānāṃ paṇya.āgāra.pūrvaṃ preṣayeyuḥ "ayaṃ deśo hāryaḥ" iti //
 
 KAZ12.4.02/ āgatāṃś ca^eṣāṃ durge gūḍha.puruṣān artha.mānābhyām abhisatkṛtya prakṛtic.chidrāṇi pradarśayeyuḥ //
 
@@ -10576,12 +9821,9 @@ KAZ12.4.27/ dhānvana.vana.durga.nimna.durgasthaṃ vā yoga.agni.dhūmābhyā�
 
 KAZ12.4.28/ saṃkaṭa.gatam agninā, dhānvana.gataṃ dhūmena, nidhāna.gataṃ rasena, toya.avagāḍhaṃ duṣṭa.grāhair udaka.caraṇair vā tīkṣṇāḥ sādhayeyuḥ, ādīpta.āvāsān niṣpatantaṃ vā //
 
-KAZ12.4.29ab/ yoga.vāmana.yogābhyāṃ yogena^anyatamena vā /  
-KAZ12.4.29cd/ amitram atisaṃdadhyāt saktam uktāsu bhūmiṣu //E
+KAZ12.4.29ab/ yoga.vāmana.yogābhyāṃ yogena^anyatamena vā / KAZ12.4.29cd/ amitram atisaṃdadhyāt saktam uktāsu bhūmiṣu //E
 
-(yoga.atisamdhānam - daṇḍa.atisamdhānam - eka.vijayah)
-
-KAZ12.5.01/ daiva.tejyāyām(devatā.ijyāyām?) yātrāyām amitrasya bahūni pūjā.āgama.sthānāni bhaktitaḥ //
+(yoga.atisamdhānam - daṇḍa.atisamdhānam - eka.vijayah) KAZ12.5.01/ daiva.tejyāyām(devatā.ijyāyām?) yātrāyām amitrasya bahūni pūjā.āgama.sthānāni bhaktitaḥ //
 
 KAZ12.5.02/ tatra^asya yogam ubjayet //
 
@@ -10621,9 +9863,7 @@ KAZ12.5.19/ jñāte suruṅgā.pathe pratisuruṅgāṃ kārayet //
 
 KAZ12.5.20/ madhye bhittvā dhūmam udakaṃ vā prayacchet //
 
-KAZ12.5.21/ prativihita.durgo vā mūle dāyād<am> kṛtvā pratilomām asya diśaṃ gacchet, yato vā mitrair bandhubhir āṭavikair vā saṃsṛjyeta parasya^amitrair dūṣyair vā mahadbhiḥ, yato vā gato^asya mitrair viyogaṃ kuryāt pārṣṇiṃ vā gṛhṇīyāt rājyaṃ vā^asya hārayet vīvadha.āsāra.prasārān vā vārayet, yato vā śaknuyād ākṣikavad apakṣepeṇa^asya prahartum, yato vā
-
-svaṃ rājyaṃ trāyeta mūlasya^upacayaṃ vā kuryāt //
+KAZ12.5.21/ prativihita.durgo vā mūle dāyād\<am> kṛtvā pratilomām asya diśaṃ gacchet, yato vā mitrair bandhubhir āṭavikair vā saṃsṛjyeta parasya^amitrair dūṣyair vā mahadbhiḥ, yato vā gato^asya mitrair viyogaṃ kuryāt pārṣṇiṃ vā gṛhṇīyāt rājyaṃ vā^asya hārayet vīvadha.āsāra.prasārān vā vārayet, yato vā śaknuyād ākṣikavad apakṣepeṇa^asya prahartum, yato vā svaṃ rājyaṃ trāyeta mūlasya^upacayaṃ vā kuryāt //
 
 KAZ12.5.22/ yataḥ saṃdhim abhipretaṃ labheta tato vā gacchet //
 
@@ -10683,18 +9923,13 @@ KAZ12.5.49/ pratyutpanne vā kāraṇe yad yad upapadyeta tat tad amitre^antaḥ
 
 KAZ12.5.50/ tato gūḍham eva^apagacchet, svajana.saṃjñāṃ ca prarūpayet //
 
-KAZ12.4.51ab/ dvāhsthān varṣadharāṃś ca^anyān nigūḍha.upahitān pare /  
-KAZ12.4.51cd/tūrya.saṃjñābhir āhūya dviṣat.śeṣāṇi ghātayet //E
+KAZ12.4.51ab/ dvāhsthān varṣadharāṃś ca^anyān nigūḍha.upahitān pare / KAZ12.4.51cd/tūrya.saṃjñābhir āhūya dviṣat.śeṣāṇi ghātayet //E
 
-(upajāpah)
-
-KAZ13.1.01/ vijigīṣuḥ para.grāmam avāptu.kāmaḥ sarvajña.daivata.samyoga.khyāpanābhyāṃ sva.pakṣam uddharṣayet, para.pakṣaṃ ca^udvejayet //
+(upajāpah) KAZ13.1.01/ vijigīṣuḥ para.grāmam avāptu.kāmaḥ sarvajña.daivata.samyoga.khyāpanābhyāṃ sva.pakṣam uddharṣayet, para.pakṣaṃ ca^udvejayet //
 
 KAZ13.1.02/ sarvajña.khyāpanaṃ tu - gṛha.guhya.pravṛtti.jñānena pratyādeśo mukhyānām, kaṇṭaka.śodhana.apasarpa.avagamena prakāśanaṃ rāja.dviṣṭa.kāriṇām, vijñāpya.upāyana.khyāpanam adṛṣṭa.saṃsarga.vidyā.saṃjñā.ādibhiḥ, videśa.pravṛtti.jñānaṃ tad ahar eva gṛha.kapotena mudrā.samyuktena //
 
-KAZ13.1.03/ daivata.samyoga.khyāpanaṃ tu - suruṅgā.mukhena^agni.caitya.daivata.pratimāc.chidrān anupraviṣṭair agni.caitya.daivata.vyañjanaiḥ sambhāṣaṇaṃ pūjanaṃ ca, udakād utthitair vā nāga.varuṇa.vyañjanaiḥ sambhāṣaṇaṃ pūjanaṃ ca, rātrāv antar.udake samudra.vālukā.kośaṃ praṇidhāya^agni.mālā.darśanam, śilā.śikya.avagṛhīte plavake sthānam, udaka.bastinā
-
-jarāyuṇā vā śiro^avagūḍha.nāsaḥ pṛṣata.antra.kulīra.nakra.śiṃśumāra.udravasābhir vā śata.pākyaṃ tailaṃ nastaḥ prayogaḥ //
+KAZ13.1.03/ daivata.samyoga.khyāpanaṃ tu - suruṅgā.mukhena^agni.caitya.daivata.pratimāc.chidrān anupraviṣṭair agni.caitya.daivata.vyañjanaiḥ sambhāṣaṇaṃ pūjanaṃ ca, udakād utthitair vā nāga.varuṇa.vyañjanaiḥ sambhāṣaṇaṃ pūjanaṃ ca, rātrāv antar.udake samudra.vālukā.kośaṃ praṇidhāya^agni.mālā.darśanam, śilā.śikya.avagṛhīte plavake sthānam, udaka.bastinā jarāyuṇā vā śiro^avagūḍha.nāsaḥ pṛṣata.antra.kulīra.nakra.śiṃśumāra.udravasābhir vā śata.pākyaṃ tailaṃ nastaḥ prayogaḥ //
 
 KAZ13.1.04/ tena rātri.gaṇaś carati //
 
@@ -10720,24 +9955,17 @@ KAZ13.1.14/ tena para.pakṣam utsāhayed yathā.uktaṃ purastāt //
 
 KAZ13.1.15/ bhūyaś ca vakṣyāmaḥ //
 
-KAZ13.1.16/ sādhāraṇa.gardabhena dakṣān, lakuṭa.śākhā.hananābhyāṃ daṇḍa.cāriṇaḥ, kula.eḍakena ca^udvignān, aśani.varṣeṇa vimānitān, vidulena^avakeśinā vāyasa.piṇḍena kaitavaja.meghena^iti vihata.āśān durbhaga.alaṃkāreṇa dveṣiṇā^iti pūjā.phalān, vyāghra.carmaṇā mṛtyu.kūṭena ca^upahitān, pīlu.vikhādanena karaka.yoṣṭrayā gardabhī.kṣīrā.abhimanthanena^iti
+KAZ13.1.16/ sādhāraṇa.gardabhena dakṣān, lakuṭa.śākhā.hananābhyāṃ daṇḍa.cāriṇaḥ, kula.eḍakena ca^udvignān, aśani.varṣeṇa vimānitān, vidulena^avakeśinā vāyasa.piṇḍena kaitavaja.meghena^iti vihata.āśān durbhaga.alaṃkāreṇa dveṣiṇā^iti pūjā.phalān, vyāghra.carmaṇā mṛtyu.kūṭena ca^upahitān, pīlu.vikhādanena karaka.yoṣṭrayā gardabhī.kṣīrā.abhimanthanena^iti dhruva.upakāriṇa iti //
 
-dhruva.upakāriṇa iti //
-
-KAZ13.1.17/ pratipannān artha.mānābhyāṃ yojayet
-
-KAZ13.1.18/ dravya.bhaktac.chidreṣu ca^enān dravya.bhakta.dānair anugṛhṇīyāt //
+KAZ13.1.17/ pratipannān artha.mānābhyāṃ yojayet KAZ13.1.18/ dravya.bhaktac.chidreṣu ca^enān dravya.bhakta.dānair anugṛhṇīyāt //
 
 KAZ13.1.19/ apratigṛhṇatāṃ strī.kumāra.alaṃkārān abhihareyuḥ //
 
 KAZ13.1.20/ durbhikṣa.stena.aṭavy.upaghāteṣu ca paura.jānapadān utsāhayantaḥ sattriṇo brūyuḥ "rājānam anugrahaṃ yācāmahe^ niranugrahāḥ paratra gacchāmaḥ" iti //
 
-KAZ13.1.21ab/ tathā^iti pratipanneṣu dravya.dhānyāny aparigrahaiḥ /  
-KAZ13.1.21cd/ sācivyaṃ kāryam ity etad upajāpād bhūtaṃ mahat //E
+KAZ13.1.21ab/ tathā^iti pratipanneṣu dravya.dhānyāny aparigrahaiḥ / KAZ13.1.21cd/ sācivyaṃ kāryam ity etad upajāpād bhūtaṃ mahat //E
 
-(yoga.vāmanam)
-
-KAZ13.2.01/ muṇḍo jaṭilo vā parvata.guha.āvāsī catur.varṣa.śata.āyur bruvāṇaḥ prabhūta.jaṭila.ante.vāsī nagara.abhyāśe tiṣṭhet //
+(yoga.vāmanam) KAZ13.2.01/ muṇḍo jaṭilo vā parvata.guha.āvāsī catur.varṣa.śata.āyur bruvāṇaḥ prabhūta.jaṭila.ante.vāsī nagara.abhyāśe tiṣṭhet //
 
 KAZ13.2.02/ śiṣyāś ca^asya mūla.phala.upagamanair amātyān rājānaṃ ca bhagavad.darśanāya yojayeyuḥ //
 
@@ -10836,15 +10064,9 @@ KAZ13.2.47cd/ yatra^asya^ārakṣi.saṃcāro durdine saṃkuleṣu vā /
 KAZ13.2.48ab/ vipra.sthāne pradīpte vā praviṣṭe nirjane^api vā /  
 KAZ13.2.48cd/ vastra.ābharaṇa.mālyānāṃ phelābhiḥ śayana.āsanaiḥ //
 
-KAZ13.2.49ab/ madya.bhojana.phelābhis tūryair vā^abhigatāḥ saha /  
-KAZ13.2.49cd/ prahareyur ariṃ tīkṣṇāḥ pūrva.praṇihitaiḥ saha //E
+KAZ13.2.49ab/ madya.bhojana.phelābhis tūryair vā^abhigatāḥ saha / KAZ13.2.49cd/ prahareyur ariṃ tīkṣṇāḥ pūrva.praṇihitaiḥ saha //E KAZ13.2.50ab/ yathaiva praviśeyuś ca dviṣataḥ sattra.hetubhiḥ / KAZ13.2.50cd/ tathaiva ca^apagaccheyur ity uktaṃ yoga.vāmanam //
 
-KAZ13.2.50ab/ yathaiva praviśeyuś ca dviṣataḥ sattra.hetubhiḥ /  
-KAZ13.2.50cd/ tathaiva ca^apagaccheyur ity uktaṃ yoga.vāmanam //
-
-(apasarpa.praṇidhih)
-
-KAZ13.3.01/ śreṇī.mukhyam āptaṃ niṣpātayet //
+(apasarpa.praṇidhih) KAZ13.3.01/ śreṇī.mukhyam āptaṃ niṣpātayet //
 
 KAZ13.3.02/ sa param āśrtya pakṣa.apadeśena sva.viṣayāt sācivya.kara.sahāya.upādānaṃ kurvīta //
 
@@ -10958,12 +10180,9 @@ KAZ13.3.56/ śauṇḍika.vyañjano vā daivata.preta.kārya.utsava.samājeṣv 
 
 KAZ13.3.57/ atha^avaskandaṃ dadyāt //
 
-KAZ13.3.58ab/ grāma.ghāta.praviṣṭāṃ vā vikṣipya bahudhā^aṭavīm /  
-KAZ13.3.58cd/ ghātayed iti corāṇām apasarpāḥ prakīrtitāḥ //E
+KAZ13.3.58ab/ grāma.ghāta.praviṣṭāṃ vā vikṣipya bahudhā^aṭavīm / KAZ13.3.58cd/ ghātayed iti corāṇām apasarpāḥ prakīrtitāḥ //E
 
-(paryupāsana.karma - avamardah)
-
-KAZ13.4.01/ karśana.pūrvaṃ paryupāsana.karma //
+(paryupāsana.karma - avamardah) KAZ13.4.01/ karśana.pūrvaṃ paryupāsana.karma //
 
 KAZ13.4.02/ jana.padaṃ yathā.niviṣṭam abhaye sthāpayet //
 
@@ -11010,9 +10229,7 @@ KAZ13.4.22/ na tv eva vidyamāne parākrame^agnim avasṛjet //
 
 KAZ13.4.23/ aviśvāsyo hy agnir daiva.pīḍanaṃ ca, apratisaṃkhyāta.prāṇi.dhānya.paśu.hiraṇya.kupya.dravya.kṣaya.karaḥ //
 
-KAZ13.4.24/ kṣīṇa.nicayaṃ ca^avāptam api rājyaṃ kṣayāya^eva bhavati // (iti paryupāsana.karma)
-
-KAZ13.4.25/ "sarva.ārambha.upakaraṇa.viṣṭi.sampanno^asmi, vyādhitaḥ para upadhā.viruddha.prakṛtir akṛta.durga.karma.nicayo vā, nirāsāraḥ sāsāro vā purā mitraiḥ saṃdhatte" ity avamarda.kālaḥ //
+KAZ13.4.24/ kṣīṇa.nicayaṃ ca^avāptam api rājyaṃ kṣayāya^eva bhavati // (iti paryupāsana.karma) KAZ13.4.25/ "sarva.ārambha.upakaraṇa.viṣṭi.sampanno^asmi, vyādhitaḥ para upadhā.viruddha.prakṛtir akṛta.durga.karma.nicayo vā, nirāsāraḥ sāsāro vā purā mitraiḥ saṃdhatte" ity avamarda.kālaḥ //
 
 KAZ13.4.26/ svayam agnau jāte samutthāpite vā prahavaṇe prekṣā.anīka.darśana.saṅga.saurika.kalaheṣu nitya.yuddha.śrānta.bale bahula.yuddha.pratividdha.preta.puruṣe jāgaraṇa.klānta.supta.jane durdine nadī.vege vā nīhāra.samplave vā^avamṛdnīyāt //
 
@@ -11088,12 +10305,9 @@ KAZ13.4.61/ eṣa caturtho mārgaḥ pṛthivīṃ jetum //
 
 KAZ13.4.62/ jitvā ca pṛthivīṃ vibhakta.varṇa.āśramāṃ sva.dharmeṇa bhuñjīta //
 
-KAZ13.4.63ab/ upajāpo^apasarpaś ca vāmanaṃ paryupāsanam /  
-KAZ13.4.63cd/ avamardaś ca pañca^ete durga.lambhasya hetavaḥ //E
+KAZ13.4.63ab/ upajāpo^apasarpaś ca vāmanaṃ paryupāsanam / KAZ13.4.63cd/ avamardaś ca pañca^ete durga.lambhasya hetavaḥ //E
 
-(labdha.praśamanam)
-
-KAZ13.5.01/ dvividhaṃ vijigīṣoḥ samutthānaṃ - aṭavy.ādikam eka.grāma.ādikaṃ ca //
+(labdha.praśamanam) KAZ13.5.01/ dvividhaṃ vijigīṣoḥ samutthānaṃ - aṭavy.ādikam eka.grāma.ādikaṃ ca //
 
 KAZ13.5.02/ trividhaś ca^asya lambhaḥ - navo, bhūta.pūrvaḥ, pitrya iti //
 
@@ -11139,12 +10353,9 @@ KAZ13.5.22/ bhūta.pūrve yena doṣeṇa^apavṛttas taṃ prakṛti.doṣaṃ 
 
 KAZ13.5.23/ pitrye pitur doṣāṃś chādayet, guṇāṃś ca prakāśayet - iti //
 
-KAZ13.5.24ab/ caritram akṛtaṃ dharmyaṃ kṛtaṃ ca^anyaiḥ pravartayet /  
-KAZ13.5.24cd/ pravartayen na ca^adharmyaṃ kṛtaṃ ca^anyair nivartayet //E
+KAZ13.5.24ab/ caritram akṛtaṃ dharmyaṃ kṛtaṃ ca^anyaiḥ pravartayet / KAZ13.5.24cd/ pravartayen na ca^adharmyaṃ kṛtaṃ ca^anyair nivartayet //E
 
-para.bala.ghāta.prayogah)
-
-KAZ14.1.01/ cāturvarṇya.rakṣā.artham aupaniṣadikam adharmiṣṭheṣu prayuñjīta //
+para.bala.ghāta.prayogah) KAZ14.1.01/ cāturvarṇya.rakṣā.artham aupaniṣadikam adharmiṣṭheṣu prayuñjīta //
 
 KAZ14.1.02/ kāla.kūṭa.ādir viṣa.vargaḥ śraddheya.deśa.veṣa.śilpa.bhāṣā.abhijana.apadeśaiḥ kubja.vāmana.kirāta.mūka.badhira.jaḍa.andhac.chadmabhir mleccha.jātīyair abhipretaiḥ strībhiḥ pumbhiś ca para.śarīra.upabhogeṣv avadhātavyaḥ //
 
@@ -11169,9 +10380,7 @@ KAZ14.1.11/ pūti.karañja.pattra.hari.tāla.manaḥ.śilā.guñja.ārakta.kārp
 
 KAZ14.1.12/ sarpa.nirmokaṃ go.aśva.purīṣam andha.ahika.śiraś ca^andhī.karo dhūmaḥ //
 
-KAZ14.1.13/ pārāvata.plavaka.kravya.adānāṃ hasti.nara.varāhāṇāṃ ca mūtra.purīṣaṃ kāsīsa.hiṅgu.yava.tuṣa.kaṇa.taṇḍulāḥ kārpāsa.kuṭaja.kośa.atakīnāṃ ca bījāni go.mūtrikā.bhāṇḍī.mūlaṃ nimba.śigru.phaṇirja.kākṣīva.pīluka.bhaṅgaḥ sarpa.śapharī.carma hasti.nakha.śṛṅga.cūrṇam ity eṣa dhūmo madana.kodrava.palālena hasti.karṇa.palāśa.palālena vā praṇītaḥ pratyekaśo
-
-yāvac carati tāvan mārayati //
+KAZ14.1.13/ pārāvata.plavaka.kravya.adānāṃ hasti.nara.varāhāṇāṃ ca mūtra.purīṣaṃ kāsīsa.hiṅgu.yava.tuṣa.kaṇa.taṇḍulāḥ kārpāsa.kuṭaja.kośa.atakīnāṃ ca bījāni go.mūtrikā.bhāṇḍī.mūlaṃ nimba.śigru.phaṇirja.kākṣīva.pīluka.bhaṅgaḥ sarpa.śapharī.carma hasti.nakha.śṛṅga.cūrṇam ity eṣa dhūmo madana.kodrava.palālena hasti.karṇa.palāśa.palālena vā praṇītaḥ pratyekaśo yāvac carati tāvan mārayati //
 
 KAZ14.1.14/ kālī.kuṣṭha.naḍa.śatāvalī.mūlaṃ sarpa.pracalāka.kṛkaṇa.pañca.kuṣṭha.cūrṇaṃ vā dhūmaḥ pūrva.kalpena^ārdra.śuṣka.palālena vā praṇītaḥ saṃgrāma.avataraṇa.avaskandana.saṃkuleṣu kṛta.nejana.udaka.akṣi.pratīkāraiḥ praṇītaḥ sarva.prāṇināṃ netraghnaḥ //
 
@@ -11232,9 +10441,7 @@ KAZ14.1.39/ adite namaste, anumate namaste, sarasvati namaste, deva savitar nam�
 
 KAZ14.1.40/ agnaye svāhā, somāya svāhā, bhūḥ svāhā bhuvaḥ svāhā //E
 
-(pralambhanam, tatra adbhuta.utpādanam)
-
-KAZ14.2.01/ śirīṣa.udumbara.śamī.cūrṇaṃ sarpiṣā saṃhṛtya^ardha.māsikaḥ kṣud.yogaḥ //
+(pralambhanam, tatra adbhuta.utpādanam) KAZ14.2.01/ śirīṣa.udumbara.śamī.cūrṇaṃ sarpiṣā saṃhṛtya^ardha.māsikaḥ kṣud.yogaḥ //
 
 KAZ14.2.02/ kaśeruka.utpala.kandekṣu.mūla.bisa.dūrvā.kṣīra.ghṛta.maṇḍa.siddho māsikaḥ //
 
@@ -11303,9 +10510,7 @@ KAZ14.2.32/ strī.puṣpa.pāyitā māṣā vrajakulī.mūlaṃ maṇḍūka.vas
 
 KAZ14.2.33/ cullī.śodhanaṃ pratīkāraḥ //
 
-KAZ14.2.34/ pīlumayo maṇir agni.garbhaḥ suvarcalā.mūla.granthiḥ sūtra.granthir vā picu.pariveṣṭito mukhyād agni.dhūma.utsargaḥ //E
-
-KAZ14.2.35/ kuśa.āmra.phala.taila.sikto^agnir varṣa.pravāteṣu jvalati //
+KAZ14.2.34/ pīlumayo maṇir agni.garbhaḥ suvarcalā.mūla.granthiḥ sūtra.granthir vā picu.pariveṣṭito mukhyād agni.dhūma.utsargaḥ //E KAZ14.2.35/ kuśa.āmra.phala.taila.sikto^agnir varṣa.pravāteṣu jvalati //
 
 KAZ14.2.36/ samudra.phenakas taila.yukto^ambhasi plavamāno jvalati //
 
@@ -11326,12 +10531,9 @@ KAZ14.2.43/ śyena.kaṅka.kāka.gṛdhra.haṃsa.krauñca.vīcī.rallānāṃ m
 
 KAZ14.2.44/ sārvavarṇikāni garbha.patanāny uṣṭrikāyām abhiṣūya śmaśāne preta.śiśūn vā tat.samutthitaṃ medo yojana.śatāya //
 
-KAZ14.2.45a/ aniṣṭair adbhuta.utpātaiḥ parasya^udvegam ācaret /  
-KAZ14.2.45b/ ārājyāya^iti nirvādaḥ samānaḥ kopa ucyate //E
+KAZ14.2.45a/ aniṣṭair adbhuta.utpātaiḥ parasya^udvegam ācaret / KAZ14.2.45b/ ārājyāya^iti nirvādaḥ samānaḥ kopa ucyate //E
 
-(pralambhanam, tatra bhaiṣajya.mantra.yogah)
-
-KAZ14.3.01/ mārjāra.uṣṭra.vṛka.varāha.śva.avi.dvāgulī.naptṛ.kāka.ulūkānām anyeṣāṃ vā niśā.carāṇāṃ sattvānām ekasya dvayor bahūnāṃ vā dakṣiṇāni vāmāni ca^akṣīṇi gṛhītvā dvidhā cūrṇaṃ kārayet //
+(pralambhanam, tatra bhaiṣajya.mantra.yogah) KAZ14.3.01/ mārjāra.uṣṭra.vṛka.varāha.śva.avi.dvāgulī.naptṛ.kāka.ulūkānām anyeṣāṃ vā niśā.carāṇāṃ sattvānām ekasya dvayor bahūnāṃ vā dakṣiṇāni vāmāni ca^akṣīṇi gṛhītvā dvidhā cūrṇaṃ kārayet //
 
 KAZ14.3.02/ tato dakṣiṇaṃ vāmena vāmaṃ dakṣiṇena samabhyajya rātrau tamasi ca paśyati //
 
@@ -11474,9 +10676,7 @@ KAZ14.3.62/ "caṇḍālī.kumbhī.tumba.kaṭuka.sāra.oghaḥ sanārī.bhago^a
 
 KAZ14.3.63/ tāla.udghāṭanaṃ prasvāpanaṃ ca //
 
-KAZ14.3.64/ tri.rātra.upoṣitaḥ puṣyeṇa śastra.hatasya śūla.protasya vā puṃsaḥ śiraḥ.kapāle mṛttikāyāṃ tuvarī.rāvāsya^udakena secayet //(?)
-
-KAZ14.3.65/ jātānāṃ puṣyeṇa^eva gṛhītvā rajjukāṃ vartayet //
+KAZ14.3.64/ tri.rātra.upoṣitaḥ puṣyeṇa śastra.hatasya śūla.protasya vā puṃsaḥ śiraḥ.kapāle mṛttikāyāṃ tuvarī.rāvāsya^udakena secayet //(?) KAZ14.3.65/ jātānāṃ puṣyeṇa^eva gṛhītvā rajjukāṃ vartayet //
 
 KAZ14.3.66/ tataḥ sajyānāṃ dhanuṣāṃ yantrāṇāṃ ca purastāc chedanaṃ jyāc.chedanaṃ karoti //
 
@@ -11530,12 +10730,9 @@ KAZ14.3.85/ tāṃ svayaṃ patitāṃ gṛhṇīyāt //
 
 KAZ14.3.87/ tayā vṛkṣa.phalāny ākāritāny āgacchanti //
 
-KAZ14.3.88ab/ mantra.bhaiṣajya.samyuktā yogā māyā.kṛtāś ca ye /  
-KAZ14.3.88cd/ upahanyād amitrāṃs taiḥ sva.janaṃ ca^abhipālayet //E
+KAZ14.3.88ab/ mantra.bhaiṣajya.samyuktā yogā māyā.kṛtāś ca ye / KAZ14.3.88cd/ upahanyād amitrāṃs taiḥ sva.janaṃ ca^abhipālayet //E
 
-(sva.bala.upaghāta.pratīkārah)
-
-KAZ14.4.01/ sva.pakṣe para.prayuktānāṃ dūṣī.viṣa.garāṇāṃ pratīkāraḥ //
+(sva.bala.upaghāta.pratīkārah) KAZ14.4.01/ sva.pakṣe para.prayuktānāṃ dūṣī.viṣa.garāṇāṃ pratīkāraḥ //
 
 KAZ14.4.02/ śleṣmātaka.kapittha.danti.danta.śaṭha.goji.śirīṣa.pāṭalī.balāsyonāga.punar.navā.śveta.vāraṇa.kvātha.yuktam(?) candana.sālā.vṛkī.lohita.yuktaṃ nejana.udakaṃ rāja.upabhogyānāṃ guhya.prakṣālanaṃ strīṇām, senāyāś ca viṣa.pratīkāraḥ //
 
@@ -11562,17 +10759,13 @@ KAZ14.4.12/ jīvantī.śvetā.muṣkaka.puṣpa.vandākānām akṣīve jātasya
 KAZ14.4.13ab/ tūryāṇāṃ taiḥ praliptānāṃ śabdo viṣa.vināśanaḥ /  
 KAZ14.4.13cd/ lipta.dhvajaṃ patākāṃ vā dṛṣṭvā bhavati nirviṣaḥ //
 
-KAZ14.4.14ab/ etaiḥ kṛtvā pratīkāraṃ sva.sainyānām atha^ātmanaḥ /  
-KAZ14.4.14cd/ amitreṣu prayuñjīta viṣa.dhūma.ambu.dūṣaṇān //E
+KAZ14.4.14ab/ etaiḥ kṛtvā pratīkāraṃ sva.sainyānām atha^ātmanaḥ / KAZ14.4.14cd/ amitreṣu prayuñjīta viṣa.dhūma.ambu.dūṣaṇān //E
 
-(tantra.yuktayah)
-
-KAZ15.1.01/ manuṣyāṇāṃ vṛttir arthaḥ, manuṣyavatī bhūmir ity arthaḥ //
+(tantra.yuktayah) KAZ15.1.01/ manuṣyāṇāṃ vṛttir arthaḥ, manuṣyavatī bhūmir ity arthaḥ //
 
 KAZ15.1.02/ tasyāḥ pṛthivyā lābha.pālana.upāyaḥ śāstram artha.śāstram iti //
 
-KAZ15.1.03/ tad.dvātriṃśad yukti.yuktaṃ - adhikaraṇam, vidhānam, yogaḥ, pada.arthaḥ, hetv.arthaḥ, uddeśaḥ, nirdeśaḥ, upadeśaḥ, apadeśaḥ, atideśaḥ, pradeśaḥ, upamānam, artha.āpattiḥ, saṃśayaḥ, prasaṅgaḥ, viparyayaḥ, vākya.śeṣaḥ, anumatam, vyākhyānam, nirvacanam, nidarśanam, apavargaḥ, sva.saṃjñā, pūrva.pakṣaḥ, uttara.pakṣaḥ, eka.antaḥ, anāgata.avekṣaṇam,  
-atikrānta.avekṣaṇam, niyogaḥ, vikalpaḥ, samuccayaḥ ūhyam iti //
+KAZ15.1.03/ tad.dvātriṃśad yukti.yuktaṃ - adhikaraṇam, vidhānam, yogaḥ, pada.arthaḥ, hetv.arthaḥ, uddeśaḥ, nirdeśaḥ, upadeśaḥ, apadeśaḥ, atideśaḥ, pradeśaḥ, upamānam, artha.āpattiḥ, saṃśayaḥ, prasaṅgaḥ, viparyayaḥ, vākya.śeṣaḥ, anumatam, vyākhyānam, nirvacanam, nidarśanam, apavargaḥ, sva.saṃjñā, pūrva.pakṣaḥ, uttara.pakṣaḥ, eka.antaḥ, anāgata.avekṣaṇam, atikrānta.avekṣaṇam, niyogaḥ, vikalpaḥ, samuccayaḥ ūhyam iti //
 
 KAZ15.1.04/ yam artham adhikṛtya^ucyate tad adhikaraṇam //
 
@@ -11626,9 +10819,7 @@ KAZ15.1.28/ "nivṛtta.parihārān pitā^iva^anugṛhṇīyāt" iti //
 
 KAZ15.1.29/ yad anuktam arthād āpadyate sā^artha.āpattiḥ //
 
-KAZ15.1.30/ "loka.yātrāvid rājānam ātma.dravya.prakṛti.sampannaṃ priya.hita.dvāreṇa^āśrayeta"
-
-KAZ15.1.31/ "na^apriya.hita.dvāreṇa^āśrayeta" ity arthād āpannaṃ bhavati^iti //
+KAZ15.1.30/ "loka.yātrāvid rājānam ātma.dravya.prakṛti.sampannaṃ priya.hita.dvāreṇa^āśrayeta" KAZ15.1.31/ "na^apriya.hita.dvāreṇa^āśrayeta" ity arthād āpannaṃ bhavati^iti //
 
 KAZ15.1.32/ ubhayato.hetumān arthaḥ saṃśayaḥ //
 
@@ -11706,10 +10897,7 @@ KAZ15.1.68/ "svayaṃjātaḥ pitur bandhūnāṃ ca dāyādaḥ" iti //
 
 KAZ15.1.69/ anukta.karaṇam ūhyam //
 
-KAZ15.1.70/ "yathā ca dātā pratigrahītā ca na^upahatau syātāṃ tathā^anuśayaṃ kuśalāḥ kalpayeyuḥ" iti
-
-KAZ15.1.71ab/ evaṃ śāstram idaṃ yuktam etābhis tantra.yuktibhiḥ /  
-KAZ15.1.71cd/ avāptau pālane ca^uktaṃ lokasya^asya parasya ca //
+KAZ15.1.70/ "yathā ca dātā pratigrahītā ca na^upahatau syātāṃ tathā^anuśayaṃ kuśalāḥ kalpayeyuḥ" iti KAZ15.1.71ab/ evaṃ śāstram idaṃ yuktam etābhis tantra.yuktibhiḥ / KAZ15.1.71cd/ avāptau pālane ca^uktaṃ lokasya^asya parasya ca //
 
 KAZ15.1.72ab/ dharmam arthaṃ ca kāmaṃ ca pravartayati pāti ca /  
 KAZ15.1.72cd/ adharma.anartha.vidveṣān idaṃ śāstraṃ nihanti ca //

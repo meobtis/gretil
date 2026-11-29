@@ -3,20 +3,17 @@ title: Mālinīvijayottaratantra
 category: Religious Literature / Saiva
 section: Religious Literature / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_mAlinIvijayottaratantra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mAlinIvijayottaratantra.xml
-source_edition: 'Adhikaras 1-4, 7, 11-17: critical edition by Somadeva Vasudeva, Wolfson
-  College, Oxford, July 2000 (critical apparatus not included) (also publ. Pondichery
-  c2004, Collection indologie, 97); Adhikaras 5, 6, 8-10, 18-23: ed. by Madhusudan
-  Kaul Shastri, Bombay 1922 (Kashmir series of texts and studies ; 37)'
+source_edition: 'Adhikaras 1-4, 7, 11-17: critical edition by Somadeva Vasudeva, Wolfson College, Oxford, July 2000 (critical apparatus not included) (also publ. Pondichery c2004, Collection indologie, 97); Adhikaras 5, 6, 8-10, 18-23: ed. by Madhusudan Kaul Shastri, Bombay 1922 (Kashmir series of texts and studies ; 37)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Śaiva
 ---
@@ -27,5069 +24,3825 @@ mālinīvijayottaratantram
 
 sṛṣṭyadhikāraḥ prathamaḥ
 
-1.1ab: jayanti jagadānandavipakṣakṣapaṇakṣamāḥ
+jayanti jagadānandavipakṣakṣapaṇakṣamāḥ  
+parameśamukhodbhūtajñānacandramarīcayaḥ // 1.1 //
 
-1.1cd: parameśamukhodbhūtajñānacandramarīcayaḥ
+jagadarṇavamagnānāṃ tārakaṃ tārakāntakam  
+sanatkumārasanakasanātanasanandanāḥ // 1.2 //
 
-1.2ab: jagadarṇavamagnānāṃ tārakaṃ tārakāntakam
+nāradāgastyasaṃvartavasiṣṭhādyā maharṣayaḥ  
+jijñāsavaḥ paraṃ tattvaṃ śivaśaktyunmukhīkṛtāḥ // 1.3 //
 
-1.2cd: sanatkumārasanakasanātanasanandanāḥ
+samabhyarcya vidhānena te tam ūcuḥ praharṣitāḥ  
+bhagavadyogasaṃsiddhikāṅkṣiṇo vayam āgatāḥ // 1.4 //
 
-1.3ab: nāradāgastyasaṃvartavasiṣṭhādyā maharṣayaḥ
+sā ca yogaṃ vinā yasmān na bhavet tam ato vada  
+ṛṣibhir yogam icchadbhiḥ sa tair evam udāhṛtaḥ // 1.5 //
 
-1.3cd: jijñāsavaḥ paraṃ tattvaṃ śivaśaktyunmukhīkṛtāḥ
+pratyuvāca prahṛṣṭātmā namaskṛtya maheśvaram  
+śṛṇudhvaṃ saṃpravakṣyāmi sarvasiddhiphalapradam // 1.6 //
 
-1.4ab: samabhyarcya vidhānena te tam ūcuḥ praharṣitāḥ
+mālinīvijayaṃ tantraṃ parameśamukhodgatam  
+bhuktimuktipradātāram umeśam amarārcitam // 1.7 //
 
-1.4cd: bhagavadyogasaṃsiddhikāṅkṣiṇo vayam āgatāḥ
+svasthānastham umā devī praṇipatyedam abravīt  
+siddhayogeśvarītantraṃ navakoṭipravistaram // 1.8 //
 
-1.5ab: sā ca yogaṃ vinā yasmān na bhavet tam ato vada
+yat tvayā kathitaṃ pūrvaṃ bhedatrayavisarpitam  
+mālinīvijaye tantre koṭitritayalakṣite // 1.9 //
 
-1.5cd: ṛṣibhir yogam icchadbhiḥ sa tair evam udāhṛtaḥ
+yogamārgas tvayā proktaḥ suvistīrṇo maheśvara  
+bhūyas tasyopasaṃhāraḥ prokto dvādaśabhis tathā // 1.10 //
 
-1.6ab: pratyuvāca prahṛṣṭātmā namaskṛtya maheśvaram
+sahasraiḥ so 'pi vistīrṇo gṛhyate nālpabuddhibhiḥ  
+atas tam upasaṃhṛtya samāsād alpadhīhitam // 1.11 //
 
-1.6cd: śṛṇudhvaṃ saṃpravakṣyāmi sarvasiddhiphalapradam
+sarvasiddhikaraṃ brūhi prasādāt parameśvara  
+evam uktas tadā devyā prahasyovāca viśvarāṭ // 1.12 //
 
-1.7ab: mālinīvijayaṃ tantraṃ parameśamukhodgatam
+śṛṇu devi pravakṣyāmi siddhayogeśvarīmatam  
+yan na kasya cid ākhyātaṃ mālinīvijayottaram // 1.13 //
 
-1.7cd: bhuktimuktipradātāram umeśam amarārcitam
+mayāpy etat purā prāptam aghorāt paramātmanaḥ  
+upādeyaṃ ca heyaṃ ca vijñeyaṃ paramārthataḥ // 1.14 //
 
-1.8ab: svasthānastham umā devī praṇipatyedam abravīt
+śivaḥ śaktiḥ savidyeśā mantrā mantreśvarāṇavaḥ  
+upādeyam iti proktam etat ṣaṭkaṃ phalārthinām // 1.15 //
 
-1.8cd: siddhayogeśvarītantraṃ navakoṭipravistaram
+malaḥ karma ca māyā ca māyīyam akhilaṃ jagat  
+sarvaṃ heyam iti proktaṃ vijñeyaṃ vastu niścitam // 1.16 //
 
-1.9ab: yat tvayā kathitaṃ pūrvaṃ bhedatrayavisarpitam
+etaj jñātvā parityajya sarvasiddhiphalaṃ labhet  
+tatreśaḥ sarvakṛc chāntaḥ sarvajñaḥ sarvakṛt prabhuḥ // 1.17 //
 
-1.9cd: mālinīvijaye tantre koṭitritayalakṣite
+sakalo niṣkalo 'nantaḥ śaktir apy asya tadvidhā  
+sa sisṛkṣur jagat sṛṣṭer ādāv eva nijecchayā // 1.18 //
 
-1.10ab: yogamārgas tvayā proktaḥ suvistīrṇo maheśvara
+vijñānakevalān aṣṭau bodhayām āsa pudgalān  
+aghoraḥ paramo ghoro ghorarūpas tadānanaḥ // 1.19 //
 
-1.10cd: bhūyas tasyopasaṃhāraḥ prokto dvādaśabhis tathā
+bhīmaś ca bhīṣaṇaś caiva vamanaḥ pivanas tathā  
+etān aṣṭau sthitidhvaṃsarakṣānugrahakāriṇaḥ // 1.20 //
 
-1.11ab: sahasraiḥ so 'pi vistīrṇo gṛhyate nālpabuddhibhiḥ
+mantramantreśvare śuddhe saṃniyojya tataḥ punaḥ  
+mantrāṇām asṛjat tadvat saptakoṭīḥ samaṇḍalāḥ // 1.21 //
 
-1.11cd: atas tam upasaṃhṛtya samāsād alpadhīhitam
+sarve 'py ete mahātmāno mantrāḥ sarvaphalapradāḥ  
+ātmā caturvidho jñeyas tatra vijñānakevalaḥ // 1.22 //
 
-1.12ab: sarvasiddhikaraṃ brūhi prasādāt parameśvara
+malaikayuktas tatkarmayuktaḥ pralayakevalaḥ  
+malam ajñānam icchanti saṃsārāṅkurakāraṇam // 1.23 //
 
-1.12cd: evam uktas tadā devyā prahasyovāca viśvarāṭ
+dharmādharmātmakaṃ karma sukhaduḥkhādilakṣaṇam  
+īśvarecchāvaśād asya bhogecchā saṃprajāyate // 1.24 //
 
-1.13ab: śṛṇu devi pravakṣyāmi siddhayogeśvarīmatam
+bhogasādhanasaṃsiddhyai bhogecchor asya mantrarāṭ  
+jagad utpādayām āsa māyām āviśya śaktibhiḥ // 1.25 //
 
-1.13cd: yan na kasya cid ākhyātaṃ mālinīvijayottaram
+sā caikā vyāpinī sūkṣmā niṣkalā jagato nidhiḥ  
+anādyantāśiveśānī vyayahīnā ca kathyate // 1.26 //
 
-1.14ab: mayāpy etat purā prāptam aghorāt paramātmanaḥ
+asūta sā kalātattvaṃ yad yogād abhavat pumān  
+jātakartṛtvasāmarthyo vidyārāgau tato 'sṛjat // 1.27 //
 
-1.14cd: upādeyaṃ ca heyaṃ ca vijñeyaṃ paramārthataḥ
+vidyā vivecayaty asya karma tatkāryakāraṇe  
+rāgo 'nurañjayaty enaṃ svabhogeṣv aśuciṣv api // 1.28 //
 
-1.15ab: śivaḥ śaktiḥ savidyeśā mantrā mantreśvarāṇavaḥ
+niyatir yojayaty enaṃ svake karmaṇi pudgalam  
+kālo 'pi kalayaty enaṃ tuṭyādibhir avasthitaḥ // 1.29 //
 
-1.15cd: upādeyam iti proktam etat ṣaṭkaṃ phalārthinām
+tata eva kalātattvād avyaktam asṛjat tataḥ  
+guṇān aṣṭaguṇāṃ tebhyo dhiyaṃ dhīto 'py ahaṅkṛtim // 1.30 //
 
-1.16ab: malaḥ karma ca māyā ca māyīyam akhilaṃ jagat
+tat tridhā taijasāt tasmān mano 'kṣeśam ajāyata  
+vaikārikāt tato 'kṣāṇi tanmātrāṇi tṛtīyakāt // 1.31 //
 
-1.16cd: sarvaṃ heyam iti proktaṃ vijñeyaṃ vastu niścitam
+śrotraṃ tvakcakṣuṣī jihvā ghrāṇaṃ buddhīndriyāṇi tu  
+karmendriyāṇi vākpāṇipāyūpasthāṅghrayaḥ kramāt // 1.32 //
 
-1.17ab: etaj jñātvā parityajya sarvasiddhiphalaṃ labhet
+kalādikṣitiparyantam etat saṃsāramaṇḍalam  
+samudrādi jagat kṛtsnaṃ parivartayatīcchayā // 1.33 //
 
-1.17cd: tatreśaḥ sarvakṛc chāntaḥ sarvajñaḥ sarvakṛt prabhuḥ
+bhedaḥ paraḥ kalādīnāṃ bhuvanatvena yaḥ sthitaḥ  
+asṛjat tam asāv eva bhogināṃ bhogasiddhaye // 1.34 //
 
-1.18ab: sakalo niṣkalo 'nantaḥ śaktir apy asya tadvidhā
+ity anena kalādyena dharāntena samanvitāḥ  
+pumāṃsaḥ sakalā jñeyās tadavasthājighāṃsubhiḥ // 1.35 //
 
-1.18cd: sa sisṛkṣur jagat sṛṣṭer ādāv eva nijecchayā
+avasthātritaye 'py asmiṃs tirobhāvanaśīlayā  
+śivaśaktyā samākrāntāḥ prakurvanti viceṣṭitam // 1.36 //
 
-1.19ab: vijñānakevalān aṣṭau bodhayām āsa pudgalān
+evaṃ jagati sarvatra rudrāṇāṃ yogyatāvaśāt  
+aṅguṣṭhamātrapūrvāṇāṃ śatam aṣṭādaśottaram // 1.37 //
 
-1.19cd: aghoraḥ paramo ghoro ghorarūpas tadānanaḥ
+anugṛhya śivaḥ sākṣān mantreśatve niyuktavān  
+te svagocaram āsādya bhuktimuktiphalārthinām // 1.38 //
 
-1.20ab: bhīmaś ca bhīṣaṇaś caiva vamanaḥ pivanas tathā
+brahmādīnāṃ prayacchanti svabalena samaṃ phalam  
+ṛṣibhyas te 'pi te cānu manvantebhyo mahādhipāḥ // 1.39 //
 
-1.20cd: etān aṣṭau sthitidhvaṃsarakṣānugrahakāriṇaḥ
+heyopādeyavijñānaṃ kathayanti śivoditam  
+brahmādistambaparyante jātamātre jagaty alam // 1.40 //
 
-1.21ab: mantramantreśvare śuddhe saṃniyojya tataḥ punaḥ
+mantrāṇāṃ koṭayas tisraḥ sārdhāḥ śivaniyojitāḥ  
+anugṛhyāṇusaṃghātaṃ yātāḥ padam anāmayam // 1.41 //
 
-1.21cd: mantrāṇām asṛjat tadvat saptakoṭīḥ samaṇḍalāḥ
+evam asyātmanaḥ kāle kasmiṃś cid yogyatāvaśāt  
+śaivī saṃbadhyate śaktiḥ śāntā muktiphalapradā // 1.42 //
 
-1.22ab: sarve 'py ete mahātmāno mantrāḥ sarvaphalapradāḥ
+tatsaṃbandhāt tataḥ kaś cit tatkṣaṇād apavṛjyate  
+ajñānena sahaikatvaṃ kasya cid vinivartate // 1.43 //
 
-1.22cd: ātmā caturvidho jñeyas tatra vijñānakevalaḥ
+rudraśaktisamāviṣṭaḥ sa yiyāsuḥ śivecchayā  
+bhuktimuktiprasiddhyarthaṃ nīyate sadguruṃ prati // 1.44 //
 
-1.23ab: malaikayuktas tatkarmayuktaḥ pralayakevalaḥ
+tam ārādhya tatas tuṣṭād dīkṣām āsādya śāṅkarīm  
+tatkṣaṇād vopabhogād vā dehapāte śivaṃ vrajet // 1.45 //
 
-1.23cd: malam ajñānam icchanti saṃsārāṅkurakāraṇam
+yogadīkṣāṃ samāsādya jñātvā yogaṃ samabhyaset  
+yogasiddhim avāpnoti tadante śāśvataṃ padam // 1.46 //
 
-1.24ab: dharmādharmātmakaṃ karma sukhaduḥkhādilakṣaṇam
+anena kramayogena saṃprāptaḥ paramaṃ padam  
+na bhūyaḥ paśutām eti śuddhe svātmani tiṣṭhati // 1.47 //
 
-1.24cd: īśvarecchāvaśād asya bhogecchā saṃprajāyate
+ātmā caturvidho hy eṣa punar eṣa caturvidhaḥ  
+ācāryatvādibhedena śuddhātmā paripaṭhyate // 1.48 //
 
-1.25ab: bhogasādhanasaṃsiddhyai bhogecchor asya mantrarāṭ
+nityāditritayaṃ kuryād guruḥ sādhaka eva ca  
+nityam eva dvayaṃ cānyo yāvajjīvaṃ śivājñayā // 1.49 //
 
-1.25cd: jagad utpādayām āsa māyām āviśya śaktibhiḥ
-
-1.26ab: sā caikā vyāpinī sūkṣmā niṣkalā jagato nidhiḥ
-
-1.26cd: anādyantāśiveśānī vyayahīnā ca kathyate
-
-1.27ab: asūta sā kalātattvaṃ yad yogād abhavat pumān
-
-1.27cd: jātakartṛtvasāmarthyo vidyārāgau tato 'sṛjat
-
-1.28ab: vidyā vivecayaty asya karma tatkāryakāraṇe
-
-1.28cd: rāgo 'nurañjayaty enaṃ svabhogeṣv aśuciṣv api
-
-1.29ab: niyatir yojayaty enaṃ svake karmaṇi pudgalam
-
-1.29cd: kālo 'pi kalayaty enaṃ tuṭyādibhir avasthitaḥ
-
-1.30ab: tata eva kalātattvād avyaktam asṛjat tataḥ
-
-1.30cd: guṇān aṣṭaguṇāṃ tebhyo dhiyaṃ dhīto 'py ahaṅkṛtim
-
-1.31ab: tat tridhā taijasāt tasmān mano 'kṣeśam ajāyata
-
-1.31cd: vaikārikāt tato 'kṣāṇi tanmātrāṇi tṛtīyakāt
-
-1.32ab: śrotraṃ tvakcakṣuṣī jihvā ghrāṇaṃ buddhīndriyāṇi tu
-
-1.32cd: karmendriyāṇi vākpāṇipāyūpasthāṅghrayaḥ kramāt
-
-1.33ab: kalādikṣitiparyantam etat saṃsāramaṇḍalam
-
-1.33cd: samudrādi jagat kṛtsnaṃ parivartayatīcchayā
-
-1.34ab: bhedaḥ paraḥ kalādīnāṃ bhuvanatvena yaḥ sthitaḥ
-
-1.34cd: asṛjat tam asāv eva bhogināṃ bhogasiddhaye
-
-1.35ab: ity anena kalādyena dharāntena samanvitāḥ
-
-1.35cd: pumāṃsaḥ sakalā jñeyās tadavasthājighāṃsubhiḥ
-
-1.36ab: avasthātritaye 'py asmiṃs tirobhāvanaśīlayā
-
-1.36cd: śivaśaktyā samākrāntāḥ prakurvanti viceṣṭitam
-
-1.37ab: evaṃ jagati sarvatra rudrāṇāṃ yogyatāvaśāt
-
-1.37cd: aṅguṣṭhamātrapūrvāṇāṃ śatam aṣṭādaśottaram
-
-1.38ab: anugṛhya śivaḥ sākṣān mantreśatve niyuktavān
-
-1.38cd: te svagocaram āsādya bhuktimuktiphalārthinām
-
-1.39ab: brahmādīnāṃ prayacchanti svabalena samaṃ phalam
-
-1.39cd: ṛṣibhyas te 'pi te cānu manvantebhyo mahādhipāḥ
-
-1.40ab: heyopādeyavijñānaṃ kathayanti śivoditam
-
-1.40cd: brahmādistambaparyante jātamātre jagaty alam
-
-1.41ab: mantrāṇāṃ koṭayas tisraḥ sārdhāḥ śivaniyojitāḥ
-
-1.41cd: anugṛhyāṇusaṃghātaṃ yātāḥ padam anāmayam
-
-1.42ab: evam asyātmanaḥ kāle kasmiṃś cid yogyatāvaśāt
-
-1.42cd: śaivī saṃbadhyate śaktiḥ śāntā muktiphalapradā
-
-1.43ab: tatsaṃbandhāt tataḥ kaś cit tatkṣaṇād apavṛjyate
-
-1.43cd: ajñānena sahaikatvaṃ kasya cid vinivartate
-
-1.44ab: rudraśaktisamāviṣṭaḥ sa yiyāsuḥ śivecchayā
-
-1.44cd: bhuktimuktiprasiddhyarthaṃ nīyate sadguruṃ prati
-
-1.45ab: tam ārādhya tatas tuṣṭād dīkṣām āsādya śāṅkarīm
-
-1.45cd: tatkṣaṇād vopabhogād vā dehapāte śivaṃ vrajet
-
-1.46ab: yogadīkṣāṃ samāsādya jñātvā yogaṃ samabhyaset
-
-1.46cd: yogasiddhim avāpnoti tadante śāśvataṃ padam
-
-1.47ab: anena kramayogena saṃprāptaḥ paramaṃ padam
-
-1.47cd: na bhūyaḥ paśutām eti śuddhe svātmani tiṣṭhati
-
-1.48ab: ātmā caturvidho hy eṣa punar eṣa caturvidhaḥ
-
-1.48cd: ācāryatvādibhedena śuddhātmā paripaṭhyate
-
-1.49ab: nityāditritayaṃ kuryād guruḥ sādhaka eva ca
-
-1.49cd: nityam eva dvayaṃ cānyo yāvajjīvaṃ śivājñayā
-
-1.50ab: upādeyaṃ ca heyaṃ ca tad etat parikīrtitam
-
-1.50cd: jñātvaitaj jñeyasarvasvaṃ sarvasiddhyaraho bhavet
+upādeyaṃ ca heyaṃ ca tad etat parikīrtitam  
+jñātvaitaj jñeyasarvasvaṃ sarvasiddhyaraho bhavet // 1.50 //
 
 iti śrīmālinīvijayottare tantre prathamo 'dhikāraḥ samāptaḥ
 
 vyāptyadhikāro dvitīyaḥ
 
-2.1ab: athaiṣām eva tattvānāṃ dharādīnām anukramāt
+athaiṣām eva tattvānāṃ dharādīnām anukramāt  
+prapañcaḥ kathyate leśād yogināṃ yogasiddhaye // 2.1 //
 
-2.1cd: prapañcaḥ kathyate leśād yogināṃ yogasiddhaye
+śaktimacchaktibhedena dharātattvaṃ vibhidyate  
+svarūpasahitaṃ tac ca vijñeyaṃ daśapañcadhā // 2.2 //
 
-2.2ab: śaktimacchaktibhedena dharātattvaṃ vibhidyate
+śivādisakalātmāntāḥ śaktimantaḥ prakīrtitāḥ  
+tacchaktayaś ca vijñeyās tadvad eva vicakṣaṇaiḥ // 2.3 //
 
-2.2cd: svarūpasahitaṃ tac ca vijñeyaṃ daśapañcadhā
+evaṃ jalādimūlāntaṃ tattvavrātam idaṃ mahat  
+pṛthag bhedair imair bhinnaṃ vijñeyaṃ tatphalepsubhiḥ // 2.4 //
 
-2.3ab: śivādisakalātmāntāḥ śaktimantaḥ prakīrtitāḥ
+anenaiva vidhānena puṃstattvāt tu kalāntikam  
+trayodaśavidhaṃ jñeyaṃ rudravat pralayākalaḥ // 2.5 //
 
-2.3cd: tacchaktayaś ca vijñeyās tadvad eva vicakṣaṇaiḥ
+tadvan māyāpi vijñeyā navadhā jñānakevalaḥ  
+mantrāḥ saptavidhās tadvat pañcadhā mantranāyakāḥ // 2.6 //
 
-2.4ab: evaṃ jalādimūlāntaṃ tattvavrātam idaṃ mahat
+tridhā mantreśvareśānāḥ śivaḥ sākṣān na bhidyate  
+bhedaḥ prakathito leśād ananto vistarād ayam // 2.7 //
 
-2.4cd: pṛthag bhedair imair bhinnaṃ vijñeyaṃ tatphalepsubhiḥ
+evaṃ bhuvanamālāpi bhinnā bhedair imaiḥ sphuṭam  
+vijñeyā yogasiddhyarthaṃ yogibhir yogapūjitā // 2.8 //
 
-2.5ab: anenaiva vidhānena puṃstattvāt tu kalāntikam
+eteṣām eva tattvānāṃ bhuvanānāṃ ca śāṅkari  
+ya ekam api jānāti so 'pi yogaphalaṃ labhet // 2.9 //
 
-2.5cd: trayodaśavidhaṃ jñeyaṃ rudravat pralayākalaḥ
+yaḥ punaḥ sarvatattvāni vetty etāni yathārthataḥ  
+sa gurur matsamaḥ prokto mantravīryaprakāśakaḥ // 2.10 //
 
-2.6ab: tadvan māyāpi vijñeyā navadhā jñānakevalaḥ
+dṛṣṭāḥ saṃbhāṣitās tena spṛṣṭāś ca prītacetasā  
+narāḥ pāpaiḥ pramucyante saptajanmakṛtair api // 2.11 //
 
-2.6cd: mantrāḥ saptavidhās tadvat pañcadhā mantranāyakāḥ
+ye punar dīkṣitās tena prāṇinaḥ śivacoditāḥ  
+te yatheṣṭaṃ phalaṃ prāpya gacchanti paramaṃ padam // 2.12 //
 
-2.7ab: tridhā mantreśvareśānāḥ śivaḥ sākṣān na bhidyate
+rudraśaktisamāveśas tatra nityaṃ pratiṣṭhitaḥ  
+sati tasmiṃś ca cihnāni tasyaitāni vilakṣayet // 2.13 //
 
-2.7cd: bhedaḥ prakathito leśād ananto vistarād ayam
+tatraitat prathamaṃ cihnaṃ rudre bhaktiḥ suniścalā  
+dvitīyaṃ mantrasiddhiḥ syāt sadyaḥpratyayakārikā // 2.14 //
 
-2.8ab: evaṃ bhuvanamālāpi bhinnā bhedair imaiḥ sphuṭam
+sarvasattvavaśitvaṃ ca tṛtīyaṃ lakṣaṇaṃ smṛtam  
+prārabdhakāryaniṣpattiś cihnam āhuś caturthakam // 2.15 //
 
-2.8cd: vijñeyā yogasiddhyarthaṃ yogibhir yogapūjitā
+kavitvaṃ pañcamaṃ proktaṃ sālaṃkāraṃ manoharam  
+sarvaśāstrārthavettṛtvam akasmāc cāsya jāyate // 2.16 //
 
-2.9ab: eteṣām eva tattvānāṃ bhuvanānāṃ ca śāṅkari
+rudraśaktisamāveśaḥ pañcadhā paripaṭhyate  
+bhūtatattvātmamantreśaśaktibhedād varānane // 2.17 //
 
-2.9cd: ya ekam api jānāti so 'pi yogaphalaṃ labhet
+pañcadhā bhūtasaṃjñas tu tathā triṃśatidhā paraḥ  
+ātmākhyas trividhaḥ prokto daśadhā mantrasaṃjñakaḥ // 2.18 //
 
-2.10ab: yaḥ punaḥ sarvatattvāni vetty etāni yathārthataḥ
+dvividhaḥ śaktisaṃjño 'pi jñātavyaḥ paramārthataḥ  
+pañcāśadbhedabhinno 'yaṃ samāveśaḥ prakīrtitaḥ // 2.19 //
 
-2.10cd: sa gurur matsamaḥ prokto mantravīryaprakāśakaḥ
+āṇavo 'yaṃ samākhyātaḥ śākto 'py evaṃvidhaḥ smṛtaḥ  
+evaṃ śāmbhavam apy ebhir bhedair bhinnaṃ vilakṣayet // 2.20 //
 
-2.11ab: dṛṣṭāḥ saṃbhāṣitās tena spṛṣṭāś ca prītacetasā
+uccārakaraṇadhyānavarṇasthānaprakalpanaiḥ  
+yo bhavet sa samāveśaḥ samyag āṇava ucyate // 2.21 //
 
-2.11cd: narāḥ pāpaiḥ pramucyante saptajanmakṛtair api
+uccārarahitaṃ vastu cetasaiva vicintayan  
+yam āveśam avāpnoti śāktaḥ so 'trābhidhīyate // 2.22 //
 
-2.12ab: ye punar dīkṣitās tena prāṇinaḥ śivacoditāḥ
+akiṃciccintakasyaiva guruṇā pratibodhataḥ  
+jāyate yaḥ samāveśaḥ śāmbhavo 'sāv udīritaḥ // 2.23 //
 
-2.12cd: te yatheṣṭaṃ phalaṃ prāpya gacchanti paramaṃ padam
+sārdham etac chataṃ proktaṃ bhedānām anupūrvaśaḥ  
+saṃkṣepād vistarād asya parisaṃkhyā na vidyate // 2.24 //
 
-2.13ab: rudraśaktisamāveśas tatra nityaṃ pratiṣṭhitaḥ
+saṃvittiphalabhedo 'tra na prakalpyo manīṣibhiḥ  
+bhedo 'paro 'pi saṃkṣepāt kathyamāno 'vadhāryatām // 2.25 //
 
-2.13cd: sati tasmiṃś ca cihnāni tasyaitāni vilakṣayet
+jāgratsvapnādibhedena sarvāveśakramo budhaiḥ  
+pañcabhinnaḥ parijñeyaḥ svavyāpārāt pṛthak pṛthak // 2.26 //
 
-2.14ab: tatraitat prathamaṃ cihnaṃ rudre bhaktiḥ suniścalā
+tatra svarūpaṃ śaktiś ca sakalaś ceti tattrayam  
+iti jāgradavastheyaṃ bhede pañcadaśātmake // 2.27 //
 
-2.14cd: dvitīyaṃ mantrasiddhiḥ syāt sadyaḥpratyayakārikā
+akalau dvau parijñeyau samyak svapnasuṣuptayoḥ  
+mantrāditatpatīśānavargas turya iti smṛtaḥ // 2.28 //
 
-2.15ab: sarvasattvavaśitvaṃ ca tṛtīyaṃ lakṣaṇaṃ smṛtam
+śaktiśaṃbhū parijñeyau turyātīte varānane  
+trayodaśātmake bhede svarūpam akalāv ubhau // 2.29 //
 
-2.15cd: prārabdhakāryaniṣpattiś cihnam āhuś caturthakam
+mantramantreśvareśānāḥ śaktiśaṃbhū ca kīrtitau  
+pralayākalabhede 'pi svaṃ vijñānakalāv ubhau // 2.30 //
 
-2.16ab: kavitvaṃ pañcamaṃ proktaṃ sālaṃkāraṃ manoharam
+mantramantreśvareśānāḥ śaktīśāv api pūrvavat  
+navadhā kīrtite bhede svaṃ mantrā mantranāyakāḥ // 2.31 //
 
-2.16cd: sarvaśāstrārthavettṛtvam akasmāc cāsya jāyate
+tadīśāḥ śaktiśaṃbhū ca pañcāvasthāḥ prakīrtitāḥ  
+pūrvavat saptabhede 'pi svaṃ mantreśeśaśaktayaḥ // 2.32 //
 
-2.17ab: rudraśaktisamāveśaḥ pañcadhā paripaṭhyate
+śivaś ceti parijñeyāḥ pañcaiva varavarṇini  
+svaṃ śaktiḥ sanijeśānā śaktiśaṃbhū ca pañcake // 2.33 //
 
-2.17cd: bhūtatattvātmamantreśaśaktibhedād varānane
+trike svaśaktiśaktīcchāśivapadaṃ vilakṣayet  
+svavyāpārādhipatvena taddhīnaprerakatvataḥ // 2.34 //
 
-2.18ab: pañcadhā bhūtasaṃjñas tu tathā triṃśatidhā paraḥ
+icchānivṛtteḥ svasthatvād abhinnam api pañcadhā  
+iti pañcātmake bhede vijñeyaṃ vastu kīrtitam // 2.35 //
 
-2.18cd: ātmākhyas trividhaḥ prokto daśadhā mantrasaṃjñakaḥ
+bhūyo 'py āsām avasthānāṃ saṃjñābhedaḥ prakāśyate  
+piṇḍasthaḥ sarvatobhadro jāgrannāmadvayaṃ matam // 2.36 //
 
-2.19ab: dvividhaḥ śaktisaṃjño 'pi jñātavyaḥ paramārthataḥ
+dvisaṃjñaṃ svapnam icchanti padasthaṃ vyāptir ity api  
+rūpasthaṃ tu mahāvyāptiḥ suṣuptasyāpi taddvayam // 2.37 //
 
-2.19cd: pañcāśadbhedabhinno 'yaṃ samāveśaḥ prakīrtitaḥ
+pracayaṃ rūpātītaṃ ca samyak turyam udāhṛtam  
+mahāpracayam icchanti turyātītaṃ vicakṣaṇāḥ // 2.38 //
 
-2.20ab: āṇavo 'yaṃ samākhyātaḥ śākto 'py evaṃvidhaḥ smṛtaḥ
+pṛthak tattvaprabhedena bhedo 'yaṃ samudāhṛtaḥ  
+sarvāṇi eva tattvāni pañcaitāni yathā śṛṇu // 2.39 //
 
-2.20cd: evaṃ śāmbhavam apy ebhir bhedair bhinnaṃ vilakṣayet
+bhūtatattvābhidhānānāṃ yo 'ṃśo 'dhiṣṭheya iṣyate  
+piṇḍastham iti taṃ prāhuḥ padastham aparaṃ viduḥ // 2.40 //
 
-2.21ab: uccārakaraṇadhyānavarṇasthānaprakalpanaiḥ
+mantrās tatpatayaḥ seśā rūpastham iti kīrtyate  
+rūpātītaṃ parā śaktiḥ savyāpārāpy anāmayā // 2.41 //
 
-2.21cd: yo bhavet sa samāveśaḥ samyag āṇava ucyate
+niṣprapañco nirābhāsaḥ śuddhaḥ svātmany avasthitaḥ  
+sarvātītaḥ śivo jñeyo yaṃ viditvā vimucyate // 2.42 //
 
-2.22ab: uccārarahitaṃ vastu cetasaiva vicintayan
+caturvidhaṃ tu piṇḍastham abuddhaṃ buddham eva ca  
+prabuddhaṃ suprabuddhaṃ ca padasthaṃ ca caturvidham // 2.43 //
 
-2.22cd: yam āveśam avāpnoti śāktaḥ so 'trābhidhīyate
+gatāgataṃ suvikṣiptaṃ saṅgataṃ susamāhitam  
+caturdhā rūpasaṃsthaṃ tu jñātavyaṃ yogacintakaiḥ // 2.44 //
 
-2.23ab: akiṃciccintakasyaiva guruṇā pratibodhataḥ
+uditaṃ vipulaṃ śāntaṃ suprasannam athāparam  
+manonmanam anantaṃ ca sarvārthaṃ satatoditam // 2.45 //
 
-2.23cd: jāyate yaḥ samāveśaḥ śāmbhavo 'sāv udīritaḥ
+pracaye tatra saṃjñeyam ekaṃ tanmahati sthitam  
+ity evaṃ pañcadhādhvānaṃ tridhedānīṃ nigadyate // 2.46 //
 
-2.24ab: sārdham etac chataṃ proktaṃ bhedānām anupūrvaśaḥ
+vijñānākalaparyantam ātmatattvam udāhṛtam  
+īśvarāntaṃ ca vidyāhvaṃ śeṣaṃ śivapadaṃ viduḥ // 2.47 //
 
-2.24cd: saṃkṣepād vistarād asya parisaṃkhyā na vidyate
+evaṃ bhedair imair bhinnas tatrādhvā parikīrtitaḥ  
+yugapat sarvamārgāṇāṃ prabhedaḥ procyate 'dhunā // 2.48 //
 
-2.25ab: saṃvittiphalabhedo 'tra na prakalpyo manīṣibhiḥ
+pārthivaṃ prākṛtaṃ caiva māyīyaṃ śāktam eva ca  
+iti saṅkṣepataḥ proktam etad aṇḍacatuṣṭayam // 2.49 //
 
-2.25cd: bhedo 'paro 'pi saṃkṣepāt kathyamāno 'vadhāryatām
+pṛthag dvayam asaṅkhyātam ekam ekaṃ pṛthak pṛthak  
+ādyaṃ dhārikayā vyāptaṃ tatraikaṃ tattvam iṣyate // 2.50 //
 
-2.26ab: jāgratsvapnādibhedena sarvāveśakramo budhaiḥ
+ekam ekaṃ pṛthak kṣārṇaṃ padārṇamanuṣu smaret  
+kālāgnibhuvanād yāvad vīrabhadrapurottamam // 2.51 //
 
-2.26cd: pañcabhinnaḥ parijñeyaḥ svavyāpārāt pṛthak pṛthak
+puraṣoḍaśakaṃ jñeyaṃ ṣaḍvidho 'dhvā prakīrtitaḥ  
+āpyāyinyā dvitīyaṃ ca tatra tattvāni lakṣayet // 2.52 //
 
-2.27ab: tatra svarūpaṃ śaktiś ca sakalaś ceti tattrayam
+trayoviṃśatyabādīni tadvad dhādyakṣarāṇi ca  
+padāni pañca mantrāś ca ṣaṭpañcāśatpurāṇi ca // 2.53 //
 
-2.27cd: iti jāgradavastheyaṃ bhede pañcadaśātmake
+tattvāni sapta bodhinyā tac caturdhā purāṇi ca  
+tṛtīye sapta varṇāḥ syuḥ padamantradvayaṃ dvayam // 2.54 //
 
-2.28ab: akalau dvau parijñeyau samyak svapnasuṣuptayoḥ
+utpūyinyā caturthaṃ tu tatra tattvatrayaṃ viduḥ  
+varṇatrayaṃ mantram ekaṃ padam ekaṃ ca lakṣayet // 2.55 //
 
-2.28cd: mantrāditatpatīśānavargas turya iti smṛtaḥ
+aṣṭādaśa vijānīyād bhuvanāni samāsataḥ  
+śivatattvaṃ paraṃ śāntaṃ kalā tatrāvakāśadā // 2.56 //
 
-2.29ab: śaktiśaṃbhū parijñeyau turyātīte varānane
+svaraṣoḍaśakaṃ mantraṃ padaṃ caikaṃ vilakṣayet  
+ity evaṃ ṣaḍvidho 'py adhvā samāsāt parikīrtitaḥ // 2.57 //
 
-2.29cd: trayodaśātmake bhede svarūpam akalāv ubhau
+śuddhāśuddhaṃ jagatsarvaṃ brahmāṇḍaprabhavaṃ yataḥ  
+tasmāc chuddham imaiḥ śuddhair brahmāṇḍaiḥ sarvam iṣyate // 2.58 //
 
-2.30ab: mantramantreśvareśānāḥ śaktiśaṃbhū ca kīrtitau
+brahmā viṣṇuś ca rudraś ca īśvaraś ceti suvrate  
+pṛthag eteṣu boddhavyaṃ śāntaṃ paticatuṣṭayam // 2.59 //
 
-2.30cd: pralayākalabhede 'pi svaṃ vijñānakalāv ubhau
-
-2.31ab: mantramantreśvareśānāḥ śaktīśāv api pūrvavat
-
-2.31cd: navadhā kīrtite bhede svaṃ mantrā mantranāyakāḥ
-
-2.32ab: tadīśāḥ śaktiśaṃbhū ca pañcāvasthāḥ prakīrtitāḥ
-
-2.32cd: pūrvavat saptabhede 'pi svaṃ mantreśeśaśaktayaḥ
-
-2.33ab: śivaś ceti parijñeyāḥ pañcaiva varavarṇini
-
-2.33cd: svaṃ śaktiḥ sanijeśānā śaktiśaṃbhū ca pañcake
-
-2.34ab: trike svaśaktiśaktīcchāśivapadaṃ vilakṣayet
-
-2.34cd: svavyāpārādhipatvena taddhīnaprerakatvataḥ
-
-2.35ab: icchānivṛtteḥ svasthatvād abhinnam api pañcadhā
-
-2.35cd: iti pañcātmake bhede vijñeyaṃ vastu kīrtitam
-
-2.36ab: bhūyo 'py āsām avasthānāṃ saṃjñābhedaḥ prakāśyate
-
-2.36cd: piṇḍasthaḥ sarvatobhadro jāgrannāmadvayaṃ matam
-
-2.37ab: dvisaṃjñaṃ svapnam icchanti padasthaṃ vyāptir ity api
-
-2.37cd: rūpasthaṃ tu mahāvyāptiḥ suṣuptasyāpi taddvayam
-
-2.38ab: pracayaṃ rūpātītaṃ ca samyak turyam udāhṛtam
-
-2.38cd: mahāpracayam icchanti turyātītaṃ vicakṣaṇāḥ
-
-2.39ab: pṛthak tattvaprabhedena bhedo 'yaṃ samudāhṛtaḥ
-
-2.39cd: sarvāṇi eva tattvāni pañcaitāni yathā śṛṇu
-
-2.40ab: bhūtatattvābhidhānānāṃ yo 'ṃśo 'dhiṣṭheya iṣyate
-
-2.40cd: piṇḍastham iti taṃ prāhuḥ padastham aparaṃ viduḥ
-
-2.41ab: mantrās tatpatayaḥ seśā rūpastham iti kīrtyate
-
-2.41cd: rūpātītaṃ parā śaktiḥ savyāpārāpy anāmayā
-
-2.42ab: niṣprapañco nirābhāsaḥ śuddhaḥ svātmany avasthitaḥ
-
-2.42cd: sarvātītaḥ śivo jñeyo yaṃ viditvā vimucyate
-
-2.43ab: caturvidhaṃ tu piṇḍastham abuddhaṃ buddham eva ca
-
-2.43cd: prabuddhaṃ suprabuddhaṃ ca padasthaṃ ca caturvidham
-
-2.44ab: gatāgataṃ suvikṣiptaṃ saṅgataṃ susamāhitam
-
-2.44cd: caturdhā rūpasaṃsthaṃ tu jñātavyaṃ yogacintakaiḥ
-
-2.45ab: uditaṃ vipulaṃ śāntaṃ suprasannam athāparam
-
-2.45cd: manonmanam anantaṃ ca sarvārthaṃ satatoditam
-
-2.46ab: pracaye tatra saṃjñeyam ekaṃ tanmahati sthitam
-
-2.46cd: ity evaṃ pañcadhādhvānaṃ tridhedānīṃ nigadyate
-
-2.47ab: vijñānākalaparyantam ātmatattvam udāhṛtam
-
-2.47cd: īśvarāntaṃ ca vidyāhvaṃ śeṣaṃ śivapadaṃ viduḥ
-
-2.48ab: evaṃ bhedair imair bhinnas tatrādhvā parikīrtitaḥ
-
-2.48cd: yugapat sarvamārgāṇāṃ prabhedaḥ procyate 'dhunā
-
-2.49ab: pārthivaṃ prākṛtaṃ caiva māyīyaṃ śāktam eva ca
-
-2.49cd: iti saṅkṣepataḥ proktam etad aṇḍacatuṣṭayam
-
-2.50ab: pṛthag dvayam asaṅkhyātam ekam ekaṃ pṛthak pṛthak
-
-2.50cd: ādyaṃ dhārikayā vyāptaṃ tatraikaṃ tattvam iṣyate
-
-2.51ab: ekam ekaṃ pṛthak kṣārṇaṃ padārṇamanuṣu smaret
-
-2.51cd: kālāgnibhuvanād yāvad vīrabhadrapurottamam
-
-2.52ab: puraṣoḍaśakaṃ jñeyaṃ ṣaḍvidho 'dhvā prakīrtitaḥ
-
-2.52cd: āpyāyinyā dvitīyaṃ ca tatra tattvāni lakṣayet
-
-2.53ab: trayoviṃśatyabādīni tadvad dhādyakṣarāṇi ca
-
-2.53cd: padāni pañca mantrāś ca ṣaṭpañcāśatpurāṇi ca
-
-2.54ab: tattvāni sapta bodhinyā tac caturdhā purāṇi ca
-
-2.54cd: tṛtīye sapta varṇāḥ syuḥ padamantradvayaṃ dvayam
-
-2.55ab: utpūyinyā caturthaṃ tu tatra tattvatrayaṃ viduḥ
-
-2.55cd: varṇatrayaṃ mantram ekaṃ padam ekaṃ ca lakṣayet
-
-2.56ab: aṣṭādaśa vijānīyād bhuvanāni samāsataḥ
-
-2.56cd: śivatattvaṃ paraṃ śāntaṃ kalā tatrāvakāśadā
-
-2.57ab: svaraṣoḍaśakaṃ mantraṃ padaṃ caikaṃ vilakṣayet
-
-2.57cd: ity evaṃ ṣaḍvidho 'py adhvā samāsāt parikīrtitaḥ
-
-2.58ab: śuddhāśuddhaṃ jagatsarvaṃ brahmāṇḍaprabhavaṃ yataḥ
-
-2.58cd: tasmāc chuddham imaiḥ śuddhair brahmāṇḍaiḥ sarvam iṣyate
-
-2.59ab: brahmā viṣṇuś ca rudraś ca īśvaraś ceti suvrate
-
-2.59cd: pṛthag eteṣu boddhavyaṃ śāntaṃ paticatuṣṭayam
-
-2.60ab: yo hi yasmād guṇotkṛṣṭaḥ sa tasmād ūrdhva ucyate
-
-2.60cd: etat te kathitaṃ sarvaṃ kim anyat paripṛcchasi
+yo hi yasmād guṇotkṛṣṭaḥ sa tasmād ūrdhva ucyate  
+etat te kathitaṃ sarvaṃ kim anyat paripṛcchasi // 2.60 //
 
 iti śrīmālinīvijayottare tantre vyāptyadhikāro dvitīyaḥ samāptaḥ
 
-mantroddhārādhikāras tṛtīyaḥ
+mantroddhārādhikāras tṛtīyaḥ  
+evam uktā mahādevī jagadānandakāriṇā  
+praṇipatya punar vākyam idam āha jagatpatim // 3.1 //
 
-3.1ab: evam uktā mahādevī jagadānandakāriṇā
+evam etan mahādeva nānyathā samudāhṛtam  
+yathākhyātaṃ tathā jñātam āditaḥ samanukramāt // 3.2 //
 
-3.1cd: praṇipatya punar vākyam idam āha jagatpatim
+śivādivasturūpāṇāṃ vācakān parameśvara  
+sāṃprataṃ śrotum icchāmi prasādād vaktum arhasi // 3.3 //
 
-3.2ab: evam etan mahādeva nānyathā samudāhṛtam
+ity uktaḥ sa maheśānyā jagadārtiharo haraḥ  
+vācakān avadan mantrān pāramparyakramāgatān // 3.4 //
 
-3.2cd: yathākhyātaṃ tathā jñātam āditaḥ samanukramāt
+yā sā śaktir jagaddhātuḥ kathitā samavāyinī  
+icchātvaṃ tasya sā devi sisṛkṣoḥ pratipadyate // 3.5 //
 
-3.3ab: śivādivasturūpāṇāṃ vācakān parameśvara
+saikāpi saty anekatvaṃ yathā gacchati tac chṛṇu  
+evam etad iti jñeyaṃ nānyatheti suniścitam // 3.6 //
 
-3.3cd: sāṃprataṃ śrotum icchāmi prasādād vaktum arhasi
+jñāpayantī jagaty atra jñānaśaktir nigadyate  
+evaṃbhūtam idaṃ vastu bhavatv iti yadā punaḥ // 3.7 //
 
-3.4ab: ity uktaḥ sa maheśānyā jagadārtiharo haraḥ
+jātā tadaiva tat tadvat kurvaty atra kriyocyate  
+evam eṣā dvirūpāpi punar bhedair anantatām // 3.8 //
 
-3.4cd: vācakān avadan mantrān pāramparyakramāgatān
+arthopādhivaśād yāti cintāmaṇir iveśvarī  
+tatra tāvat samāpannā mātṛbhāvaṃ vibhidyate // 3.9 //
 
-3.5ab: yā sā śaktir jagaddhātuḥ kathitā samavāyinī
+dvidhā ca navadhā caiva pañcāśaddhā ca mālinī  
+bījayonyātmakād bhedād dvidhā bījaṃ svarā matāḥ // 3.10 //
 
-3.5cd: icchātvaṃ tasya sā devi sisṛkṣoḥ pratipadyate
+kādibhiś ca smṛtā yonir navadhā vargabhedataḥ  
+pṛthag varṇavibhedena śatārdhakiraṇojjvalā // 3.11 //
 
-3.6ab: saikāpi saty anekatvaṃ yathā gacchati tac chṛṇu
+bījam atra śivaḥ śaktir yonir ity abhidhīyate  
+vācakatvena sarvāpi śaṃbhoḥ śaktiś ca śasyate // 3.12 //
 
-3.6cd: evam etad iti jñeyaṃ nānyatheti suniścitam
+vargāṣṭakam iha jñeyam aghorādyam anukramāt  
+tad eva śaktibhedena māheśvaryādi cāṣṭakam // 3.13 //
 
-3.7ab: jñāpayantī jagaty atra jñānaśaktir nigadyate
+māheśī brāhmaṇī caiva kaumārī vaiṣṇavī tathā  
+aindrī yāmyā ca cāmuṇḍā yogīśī ceti tā matāḥ // 3.14 //
 
-3.7cd: evaṃbhūtam idaṃ vastu bhavatv iti yadā punaḥ
+śatārdhabhedabhinnānāṃ tatsaṃkhyānāṃ varānane  
+rudrāṇāṃ vācakatvena kalpitāḥ parameṣṭhinā // 3.15 //
 
-3.8ab: jātā tadaiva tat tadvat kurvaty atra kriyocyate
+tadvad eva ca śaktīnāṃ tatsaṃkhyānām anukramāt  
+sarvaṃ ca kathayiṣyāmi tāsāṃ bhedaṃ yathā śṛṇu // 3.16 //
 
-3.8cd: evam eṣā dvirūpāpi punar bhedair anantatām
+amṛto 'mṛtapūrṇaś ca amṛtābho 'mṛtadravaḥ  
+amṛtaugho 'mṛtormiś ca amṛtasyandano 'paraḥ // 3.17 //
 
-3.9ab: arthopādhivaśād yāti cintāmaṇir iveśvarī
+amṛtāṅgo 'mṛtavapur amṛtodgāra eva ca  
+amṛtāsyo 'mṛtatanus tathā cāmṛtasecanaḥ // 3.18 //
 
-3.9cd: tatra tāvat samāpannā mātṛbhāvaṃ vibhidyate
+tanmūrtir amṛteśaś ca sarvāmṛtadharo 'paraḥ  
+ṣoḍaśaite samākhyātā rudrabījasamudbhavāḥ // 3.19 //
 
-3.10ab: dvidhā ca navadhā caiva pañcāśaddhā ca mālinī
+jayaś ca vijayaś caiva jayantaś cāparājitaḥ  
+sujayo jayarudraś ca jayakīrtir jayāvahaḥ // 3.20 //
 
-3.10cd: bījayonyātmakād bhedād dvidhā bījaṃ svarā matāḥ
+jayamūrtir jayotsāho jayado jayavardhanaḥ  
+balaś cātibalaś caiva balabhadro balapradaḥ // 3.21 //
 
-3.11ab: kādibhiś ca smṛtā yonir navadhā vargabhedataḥ
+balāvahaś ca balavān baladātā baleśvaraḥ  
+nandanaḥ sarvatobhadro bhadramūrtiḥ śivapradaḥ // 3.22 //
 
-3.11cd: pṛthag varṇavibhedena śatārdhakiraṇojjvalā
+sumanāḥ spṛhaṇo durgo bhadrakālo manonugaḥ  
+kauśikaḥ kālaviśveśau suśivaḥ kopavardhanaḥ // 3.23 //
 
-3.12ab: bījam atra śivaḥ śaktir yonir ity abhidhīyate
+ete yonisamudbhūtāś catustriṃśat prakīrtitāḥ  
+strīpāṭhavaśam āpannā eta evātra śaktayaḥ // 3.24 //
 
-3.12cd: vācakatvena sarvāpi śaṃbhoḥ śaktiś ca śasyate
+bījayonisamudbhūtā rudraśaktisamāśrayāḥ  
+vācakānām anantatvāt parisaṃkhyā na vidyate // 3.25 //
 
-3.13ab: vargāṣṭakam iha jñeyam aghorādyam anukramāt
+sarvaśāstrārthagarbhiṇyā ity evaṃvidhayānayā  
+aghoraṃ bodhayām āsa svecchayā parameśvaraḥ // 3.26 //
 
-3.13cd: tad eva śaktibhedena māheśvaryādi cāṣṭakam
+sa tayā saṃprabuddhaḥ san yoniṃ vikṣobhya śaktibhiḥ  
+tatsamānaśrutīn varṇāṃs tatsaṃkhyān asṛjat prabhuḥ // 3.27 //
 
-3.14ab: māheśī brāhmaṇī caiva kaumārī vaiṣṇavī tathā
+te tair āliṅgitāḥ santaḥ sarvakāmaphalapradāḥ  
+bhavanti sādhakendrāṇāṃ nānyathā vīravandite // 3.28 //
 
-3.14cd: aindrī yāmyā ca cāmuṇḍā yogīśī ceti tā matāḥ
+tair idaṃ saṃtataṃ viśvaṃ sadevāsuramānuṣam  
+tebhyaḥ śāstrāṇi vedāś ca saṃbhavanti punaḥ punaḥ // 3.29 //
 
-3.15ab: śatārdhabhedabhinnānāṃ tatsaṃkhyānāṃ varānane
+anantasyāpi bhedasya śivaśakter mahātmanaḥ  
+kāryabhedān mahādevi traividhyaṃ samudāhṛtam // 3.30 //
 
-3.15cd: rudrāṇāṃ vācakatvena kalpitāḥ parameṣṭhinā
+viṣayeṣv eva saṃlīnān adho 'dhaḥ pātayanty aṇūn  
+rudrāṇūnyāḥ samāliṅgya ghorataryo 'parāḥ smṛtāḥ // 3.31 //
 
-3.16ab: tadvad eva ca śaktīnāṃ tatsaṃkhyānām anukramāt
+miśrakarmaphalāsaktiṃ pūrvavaj janayanti yāḥ  
+muktimārganirodhinyās tāḥ syur ghorāḥ parāparāḥ // 3.32 //
 
-3.16cd: sarvaṃ ca kathayiṣyāmi tāsāṃ bhedaṃ yathā śṛṇu
+pūrvavaj jantujātasya śivadhāmaphalapradāḥ  
+parāḥ prakathitās tajjñair aghorāḥ śivaśaktayaḥ // 3.33 //
 
-3.17ab: amṛto 'mṛtapūrṇaś ca amṛtābho 'mṛtadravaḥ
+etāḥ sarvāṇusaṃghātam api niṣṭhā yathā sthitāḥ  
+tathā te kathitāḥ śaṃbhoḥ śaktir ekaiva śāṅkarī // 3.34 //
 
-3.17cd: amṛtaugho 'mṛtormiś ca amṛtasyandano 'paraḥ
+asyā vācakabhedena bhedo 'nyaḥ saṃpracakṣyate  
+yatheṣṭaphalasaṃsiddhyai mantratantrānuvartinām // 3.35 //
 
-3.18ab: amṛtāṅgo 'mṛtavapur amṛtodgāra eva ca
+viśeṣavidhihīneṣu nyāsakarmasu mantravit  
+nyasec chāktaśarīrārthaṃ bhinnayoniṃ tu mālinīm // 3.36 //
 
-3.18cd: amṛtāsyo 'mṛtatanus tathā cāmṛtasecanaḥ
+na śikhā ṛ.Rḷṭ ca śiromālā tha mastakam  
+netrāṇi cadha vai nāsā ī samudre ṇuṇū śrutī // 3.37 //
 
-3.19ab: tanmūrtir amṛteśaś ca sarvāmṛtadharo 'paraḥ
+bakavarga iā vaktradantajihvāsu vāci ca  
+vabhayāḥ kaṇṭhadakṣādiskandhayor bhujayor ḍaḍhau // 3.38 //
 
-3.19cd: ṣoḍaśaite samākhyātā rudrabījasamudbhavāḥ
+ṭho hastayor jhañau śākhā jraṭau śūlakapālake  
+pa hṛc chalau stanau kṣīram ā sa jīvo visargayuk // 3.39 //
 
-3.20ab: jayaś ca vijayaś caiva jayantaś cāparājitaḥ
+tatparaḥ kathitaḥ prāṇaḥ ṣakṣāv udaranābhigau  
+maśaṃtāḥ kaṭiguhyoru yugmagā jānunī tathā // 3.40 //
 
-3.20cd: sujayo jayarudraś ca jayakīrtir jayāvahaḥ
+eaikārau tathā jaṅghe tatparau caraṇau daphau  
+ato vidyāś ca mantrāś ca samuddhāryā yathā śṛṇu // 3.41 //
 
-3.21ab: jayamūrtir jayotsāho jayado jayavardhanaḥ
+sabindukāṃ dakṣajaṅghāṃ tato vācaṃ prakalpayet  
+tayaiva jaṅghayā yuktaṃ caturthaṃ daśanaṃ tataḥ // 3.42 //
 
-3.21cd: balaś cātibalaś caiva balabhadro balapradaḥ
+dakṣajānuyutaṃ daṇḍaṃ prāṇaṃ daṇḍastham īryutam  
+pṛthag ghṛddaṇḍakaṭigā dvijadaṇḍau ca pūrvavat // 3.43 //
 
-3.22ab: balāvahaś ca balavān baladātā baleśvaraḥ
+usthitaṃ binduyukprāṇaṃ pūrvavad daśanaṃ tataḥ  
+daṇḍaṃ kevalam uddhṛtya vāmamudrānvitaṃ punaḥ // 3.44 //
 
-3.22cd: nandanaḥ sarvatobhadro bhadramūrtiḥ śivapradaḥ
+dakṣajānuyutaṃ hṛc ca prāṇaṃ jīvātmanā yutam  
+daśanaṃ purvavan nyasya daṇḍaṃ kevalam eva ca // 3.45 //
 
-3.23ab: sumanāḥ spṛhaṇo durgo bhadrakālo manonugaḥ
+nitambaṃ dakṣamudretaṃ dvitīyaṃ jihvayā dvijam  
+sanāsaṃ dakṣaśikharaṃ nitambaṃ kevalaṃ tataḥ // 3.46 //
 
-3.23cd: kauśikaḥ kālaviśveśau suśivaḥ kopavardhanaḥ
+punas tathaiva śikharaṃ jaṭharaṃ kevalaṃ tataḥ  
+dakṣajānuyutaṃ karṇaṃ kaṇṭhaṃ kevalam eva ca // 3.47 //
 
-3.24ab: ete yonisamudbhūtāś catustriṃśat prakīrtitāḥ
+nitambaṃ kevalaṃ nyasya hṛdayaṃ jihvayā yutam  
+vaktraṃ kevalam uddhṛtya prāṇam ādyena jānunā // 3.48 //
 
-3.24cd: strīpāṭhavaśam āpannā eta evātra śaktayaḥ
+śūladaṇḍacatuṣkaṃ ca tatrādyaṃ dvayam usthitam  
+vāmapādaṃ ca tasyānte kapālaṃ patitaṃ nyaset // 3.49 //
 
-3.25ab: bījayonisamudbhūtā rudraśaktisamāśrayāḥ
+tataḥ paramaghorāntaṃ pādyakādye ca pūrvavat  
+parāparā samākhyātā aparā ca prakathyate // 3.50 //
 
-3.25cd: vācakānām anantatvāt parisaṃkhyā na vidyate
+aghorāntaṃ nyased ādau prāṇaṃ binduyutaṃ punaḥ  
+vāmamudrānvitaṃ nyasya pādyaṃ kādyena pūrvavat // 3.51 //
 
-3.26ab: sarvaśāstrārthagarbhiṇyā ity evaṃvidhayānayā
+apareyaṃ samākhyātā rudraśaktiṃ parāṃ śṛṇu  
+mantrāḥ saṃmukhatāṃ yānti yayoccāritamātrayā // 3.52 //
 
-3.26cd: aghoraṃ bodhayām āsa svecchayā parameśvaraḥ
+kampate gātrayaṣṭiś ca drutaṃ cotpatanaṃ bhavet  
+mudrābandhaṃ ca geyaṃ ca śivāruditam eva ca // 3.53 //
 
-3.27ab: sa tayā saṃprabuddhaḥ san yoniṃ vikṣobhya śaktibhiḥ
+atītānagatārthasya kuryād vā kathanādikam  
+vāmajaṅghānvito jīvaḥ pāramparyakramāgataḥ // 3.54 //
 
-3.27cd: tatsamānaśrutīn varṇāṃs tatsaṃkhyān asṛjat prabhuḥ
+pareyam anayā siddhiḥ sarvakāmaphalapradā  
+nāśiṣyāya pradeyeyaṃ nābhaktāya kadā cana // 3.55 //
 
-3.28ab: te tair āliṅgitāḥ santaḥ sarvakāmaphalapradāḥ
+rudraś ca rudraśaktiś ca guruś ceti trayaṃ samam  
+bhaktyā prapaśyate yas tu tasmai deyā varānane // 3.56 //
 
-3.28cd: bhavanti sādhakendrāṇāṃ nānyathā vīravandite
+śiṣyenāpi tadā grāhyā yadā saṃtoṣito guruḥ  
+śarīradravyavijñānaśuddhikarmaguṇādibhiḥ // 3.57 //
 
-3.29ab: tair idaṃ saṃtataṃ viśvaṃ sadevāsuramānuṣam
+bodhitā tu yadā tena guruṇā hṛṣṭacetasā  
+tadā siddhipradā jñeyā nānyathā vīravandite // 3.58 //
 
-3.29cd: tebhyaḥ śāstrāṇi vedāś ca saṃbhavanti punaḥ punaḥ
+parāparāṅgasaṃbhūtā yoginyo 'ṣṭau mahābalāḥ  
+pañca ṣaṭ pañca catvāri dvitridvyarṇāḥ krameṇa tu // 3.59 //
 
-3.30ab: anantasyāpi bhedasya śivaśakter mahātmanaḥ
+jñeyāḥ saptaikādaśārṇā ekārdhārṇadvayānvitā  
+jīvo dīrghasvaraiḥ ṣaḍbhiḥ pṛthag jātivibheditaḥ // 3.60 //
 
-3.30cd: kāryabhedān mahādevi traividhyaṃ samudāhṛtam
+vidyātrayasya gātrāṇi hrasvair vaktrāṇi pañcabhiḥ  
+oṃkāraiḥ pañcabhir mantro vidyāṅgahṛdayaṃ bhavet // 3.61 //
 
-3.31ab: viṣayeṣv eva saṃlīnān adho 'dhaḥ pātayanty aṇūn
+oṃ amṛte tejomālini svāhā padāni bhūṣitam  
+ekādaśākṣaraṃ proktam etad brahmaśiraḥ priye // 3.62 //
 
-3.31cd: rudrāṇūnyāḥ samāliṅgya ghorataryo 'parāḥ smṛtāḥ
+vedavedini hūṃphaṭ ca ca praṇavādisamanvitā  
+rudrāṇy aṣṭākṣarā jñeyā śikhā vidyāgaṇasya tu // 3.63 //
 
-3.32ab: miśrakarmaphalāsaktiṃ pūrvavaj janayanti yāḥ
+vajriṇe vajradharāya svāhāntaṃ praṇavādikam  
+ekādaśākṣaraṃ varma puruṣṭutam iti smṛṭam // 3.64 //
 
-3.32cd: muktimārganirodhinyās tāḥ syur ghorāḥ parāparāḥ
+ślīpadaṃ paśuśabdaṃ ca hūṃphaḍantaṃ bhavādikam  
+etat pāśupataṃ proktam ardhasaptākṣaraṃ param // 3.65 //
 
-3.33ab: pūrvavaj jantujātasya śivadhāmaphalapradāḥ
+laraṭakṣavayair dīrghaiḥ sūmāyuktaiḥ sabindukaiḥ  
+indrādīn kalpayed dhrasvais tadastrāṇi vicakṣaṇaḥ // 3.66 //
 
-3.33cd: parāḥ prakathitās tajjñair aghorāḥ śivaśaktayaḥ
+tadvan nāsāpayobhyāṃ tu kalpyau viṣṇuprajāpatī  
+svarāv ādyatṛtīyau tu vācakau padmacakrayoḥ // 3.67 //
 
-3.34ab: etāḥ sarvāṇusaṃghātam api niṣṭhā yathā sthitāḥ
-
-3.34cd: tathā te kathitāḥ śaṃbhoḥ śaktir ekaiva śāṅkarī
-
-3.35ab: asyā vācakabhedena bhedo 'nyaḥ saṃpracakṣyate
-
-3.35cd: yatheṣṭaphalasaṃsiddhyai mantratantrānuvartinām
-
-3.36ab: viśeṣavidhihīneṣu nyāsakarmasu mantravit
-
-3.36cd: nyasec chāktaśarīrārthaṃ bhinnayoniṃ tu mālinīm
-
-3.37ab: na śikhā ṛ.Rḷṭ ca śiromālā tha mastakam
-
-3.37cd: netrāṇi cadha vai nāsā ī samudre ṇuṇū śrutī
-
-3.38ab: bakavarga iā vaktradantajihvāsu vāci ca
-
-3.38cd: vabhayāḥ kaṇṭhadakṣādiskandhayor bhujayor ḍaḍhau
-
-3.39ab: ṭho hastayor jhañau śākhā jraṭau śūlakapālake
-
-3.39cd: pa hṛc chalau stanau kṣīram ā sa jīvo visargayuk
-
-3.40ab: tatparaḥ kathitaḥ prāṇaḥ ṣakṣāv udaranābhigau
-
-3.40cd: maśaṃtāḥ kaṭiguhyoru yugmagā jānunī tathā
-
-3.41ab: eaikārau tathā jaṅghe tatparau caraṇau daphau
-
-3.41cd: ato vidyāś ca mantrāś ca samuddhāryā yathā śṛṇu
-
-3.42ab: sabindukāṃ dakṣajaṅghāṃ tato vācaṃ prakalpayet
-
-3.42cd: tayaiva jaṅghayā yuktaṃ caturthaṃ daśanaṃ tataḥ
-
-3.43ab: dakṣajānuyutaṃ daṇḍaṃ prāṇaṃ daṇḍastham īryutam
-
-3.43cd: pṛthag ghṛddaṇḍakaṭigā dvijadaṇḍau ca pūrvavat
-
-3.44ab: usthitaṃ binduyukprāṇaṃ pūrvavad daśanaṃ tataḥ
-
-3.44cd: daṇḍaṃ kevalam uddhṛtya vāmamudrānvitaṃ punaḥ
-
-3.45ab: dakṣajānuyutaṃ hṛc ca prāṇaṃ jīvātmanā yutam
-
-3.45cd: daśanaṃ purvavan nyasya daṇḍaṃ kevalam eva ca
-
-3.46ab: nitambaṃ dakṣamudretaṃ dvitīyaṃ jihvayā dvijam
-
-3.46cd: sanāsaṃ dakṣaśikharaṃ nitambaṃ kevalaṃ tataḥ
-
-3.47ab: punas tathaiva śikharaṃ jaṭharaṃ kevalaṃ tataḥ
-
-3.47cd: dakṣajānuyutaṃ karṇaṃ kaṇṭhaṃ kevalam eva ca
-
-3.48ab: nitambaṃ kevalaṃ nyasya hṛdayaṃ jihvayā yutam
-
-3.48cd: vaktraṃ kevalam uddhṛtya prāṇam ādyena jānunā
-
-3.49ab: śūladaṇḍacatuṣkaṃ ca tatrādyaṃ dvayam usthitam
-
-3.49cd: vāmapādaṃ ca tasyānte kapālaṃ patitaṃ nyaset
-
-3.50ab: tataḥ paramaghorāntaṃ pādyakādye ca pūrvavat
-
-3.50cd: parāparā samākhyātā aparā ca prakathyate
-
-3.51ab: aghorāntaṃ nyased ādau prāṇaṃ binduyutaṃ punaḥ
-
-3.51cd: vāmamudrānvitaṃ nyasya pādyaṃ kādyena pūrvavat
-
-3.52ab: apareyaṃ samākhyātā rudraśaktiṃ parāṃ śṛṇu
-
-3.52cd: mantrāḥ saṃmukhatāṃ yānti yayoccāritamātrayā
-
-3.53ab: kampate gātrayaṣṭiś ca drutaṃ cotpatanaṃ bhavet
-
-3.53cd: mudrābandhaṃ ca geyaṃ ca śivāruditam eva ca
-
-3.54ab: atītānagatārthasya kuryād vā kathanādikam
-
-3.54cd: vāmajaṅghānvito jīvaḥ pāramparyakramāgataḥ
-
-3.55ab: pareyam anayā siddhiḥ sarvakāmaphalapradā
-
-3.55cd: nāśiṣyāya pradeyeyaṃ nābhaktāya kadā cana
-
-3.56ab: rudraś ca rudraśaktiś ca guruś ceti trayaṃ samam
-
-3.56cd: bhaktyā prapaśyate yas tu tasmai deyā varānane
-
-3.57ab: śiṣyenāpi tadā grāhyā yadā saṃtoṣito guruḥ
-
-3.57cd: śarīradravyavijñānaśuddhikarmaguṇādibhiḥ
-
-3.58ab: bodhitā tu yadā tena guruṇā hṛṣṭacetasā
-
-3.58cd: tadā siddhipradā jñeyā nānyathā vīravandite
-
-3.59ab: parāparāṅgasaṃbhūtā yoginyo 'ṣṭau mahābalāḥ
-
-3.59cd: pañca ṣaṭ pañca catvāri dvitridvyarṇāḥ krameṇa tu
-
-3.60ab: jñeyāḥ saptaikādaśārṇā ekārdhārṇadvayānvitā
-
-3.60cd: jīvo dīrghasvaraiḥ ṣaḍbhiḥ pṛthag jātivibheditaḥ
-
-3.61ab: vidyātrayasya gātrāṇi hrasvair vaktrāṇi pañcabhiḥ
-
-3.61cd: oṃkāraiḥ pañcabhir mantro vidyāṅgahṛdayaṃ bhavet
-
-3.62ab: oṃ amṛte tejomālini svāhā padāni bhūṣitam
-
-3.62cd: ekādaśākṣaraṃ proktam etad brahmaśiraḥ priye
-
-3.63ab: vedavedini hūṃphaṭ ca ca praṇavādisamanvitā
-
-3.63cd: rudrāṇy aṣṭākṣarā jñeyā śikhā vidyāgaṇasya tu
-
-3.64ab: vajriṇe vajradharāya svāhāntaṃ praṇavādikam
-
-3.64cd: ekādaśākṣaraṃ varma puruṣṭutam iti smṛṭam
-
-3.65ab: ślīpadaṃ paśuśabdaṃ ca hūṃphaḍantaṃ bhavādikam
-
-3.65cd: etat pāśupataṃ proktam ardhasaptākṣaraṃ param
-
-3.66ab: laraṭakṣavayair dīrghaiḥ sūmāyuktaiḥ sabindukaiḥ
-
-3.66cd: indrādīn kalpayed dhrasvais tadastrāṇi vicakṣaṇaḥ
-
-3.67ab: tadvan nāsāpayobhyāṃ tu kalpyau viṣṇuprajāpatī
-
-3.67cd: svarāv ādyatṛtīyau tu vācakau padmacakrayoḥ
-
-3.68ab: iti mantragaṇaḥ proktaḥ sarvakāmaphalapradaḥ
-
-3.68cd: yogināṃ yogasiddhyarthaṃ kim anyat paripṛcchasi
+iti mantragaṇaḥ proktaḥ sarvakāmaphalapradaḥ  
+yogināṃ yogasiddhyarthaṃ kim anyat paripṛcchasi // 3.68 //
 
 iti śrīmālinīvijayottare tantre mantroddhārādhikāras tṛtīyaḥ samāptaḥ
 
 yogalakṣaṇadhikāraś caturthaḥ
 
-4.1ab: athaitad upasaṃśrutya munayo muditekṣaṇāḥ
+athaitad upasaṃśrutya munayo muditekṣaṇāḥ  
+praṇamya krauñcahantāraṃ punar ūcur idaṃ vacaḥ // 4.1 //
 
-4.1cd: praṇamya krauñcahantāraṃ punar ūcur idaṃ vacaḥ
+yogamārgavidhiṃ devyā pṛṣṭena parameṣṭhinā  
+tatpratijñāvatāpy uktaṃ kimarthaṃ mantralakṣaṇam // 4.2 //
 
-4.2ab: yogamārgavidhiṃ devyā pṛṣṭena parameṣṭhinā
+evam uktaḥ sa taiḥ samyak kārtikeyo mahāmatiḥ  
+idam āha vacas teṣāṃ saṃdehavinivṛttaye // 4.3 //
 
-4.2cd: tatpratijñāvatāpy uktaṃ kimarthaṃ mantralakṣaṇam
+yogam ekatvam icchanti vastuno 'nyena vastunā  
+yad vastu jñeyam ity uktaṃ heyatvādiprasiddhaye // 4.4 //
 
-4.3ab: evam uktaḥ sa taiḥ samyak kārtikeyo mahāmatiḥ
+dvirūpam api taj jñānaṃ vinā jñātuṃ na śakyate  
+tatprasiddhyai śivenoktaṃ jñānaṃ yad upavarṇitam // 4.5 //
 
-4.3cd: idam āha vacas teṣāṃ saṃdehavinivṛttaye
+sabījayogasaṃsiddhyai mantralakṣaṇam apy alam  
+na cādhikāritā dīkṣāṃ vinā yoge 'sti śāṅkare // 4.6 //
 
-4.4ab: yogam ekatvam icchanti vastuno 'nyena vastunā
+kriyājñānavibhedena sā ca dvedhā nigadyate  
+dvividhā sā prakartavyā tena caitad udāhṛtam // 4.7 //
 
-4.4cd: yad vastu jñeyam ity uktaṃ heyatvādiprasiddhaye
+na ca yogādhikāritvam ekam evānayā bhavet  
+api mantrādhikāritvaṃ muktiś ca śivadīkṣayā // 4.8 //
 
-4.5ab: dvirūpam api taj jñānaṃ vinā jñātuṃ na śakyate
+śrutvā caitat pater vākyaṃ romāñcitaśarīriṇī  
+idam āha punar vākyam ambā munivarottamāḥ // 4.9 //
 
-4.5cd: tatprasiddhyai śivenoktaṃ jñānaṃ yad upavarṇitam
+abhinnamālinīkāye tattvāni bhuvanāni ca  
+kalāḥ padāni mantrāś ca yathāvad avadhāritāḥ // 4.10 //
 
-4.6ab: sabījayogasaṃsiddhyai mantralakṣaṇam apy alam
+bhinnayonis tu yā deva tvayoktā mālinī mama  
+tasyā aṅge yathaitāni saṃsthitāni tathā vada // 4.11 //
 
-4.6cd: na cādhikāritā dīkṣāṃ vinā yoge 'sti śāṅkare
+evam ukto mahādevyā bhairavo bhūribhogadaḥ  
+sphuraddhimāṃśusaṃtānaprakāśitadigantaraḥ // 4.12 //
 
-4.7ab: kriyājñānavibhedena sā ca dvedhā nigadyate
+surāsuraśiromaulimālālālitaśāsanaḥ  
+uvāca madhurāṃ vācam imām akleśitāśayām // 4.13 //
 
-4.7cd: dvividhā sā prakartavyā tena caitad udāhṛtam
+yā mayā kathitā devi bhinnayonis tu mālinī  
+tadaṅge saṃpravakṣyāmi sarvam etad yathā sthitam // 4.14 //
 
-4.8ab: na ca yogādhikāritvam ekam evānayā bhavet
+phe dharātattvam uddiṣṭaṃ dādijhānte 'nupūrvaśaḥ  
+trayoviṃśatyabādīni pradhānāntāni lakṣayet // 4.15 //
 
-4.8cd: api mantrādhikāritvaṃ muktiś ca śivadīkṣayā
+ṭhādau ca saptake sapta puruṣādīni pūrvavat  
+iṅagheṣu trayaṃ vidyād vidyātaḥ sakalāvadhi // 4.16 //
 
-4.9ab: śrutvā caitat pater vākyaṃ romāñcitaśarīriṇī
+śivatattve gakārādināntān ṣoḍaśa lakṣayet  
+kalāḥ padāni mantrāś ca bhuvanāni ca sundari // 4.17 //
 
-4.9cd: idam āha punar vākyam ambā munivarottamāḥ
+pūrvavad veditavyāni tat saṅkhyārṇavibhedataḥ  
+vidyātrayavibhāgena yathedānīṃ tathā śṛṇu // 4.18 //
 
-4.10ab: abhinnamālinīkāye tattvāni bhuvanāni ca
+niṣkale padam ekārṇaṃ tryarṇaikārṇam atha dvayam  
+sakale tu parijñeyaṃ pañcaikārṇadvayaṃ dvaye // 4.19 //
 
-4.10cd: kalāḥ padāni mantrāś ca yathāvad avadhāritāḥ
+caturekākṣare dve ca māyāditritaye mate  
+caturakṣaram ekaṃ ca kālādidvitaye matam // 4.20 //
 
-4.11ab: bhinnayonis tu yā deva tvayoktā mālinī mama
+rañjake dvyarṇam uddiṣṭaṃ pradhāne tryarṇam iṣyate  
+buddhau devāṣṭakavyāptyā padaṃ dvyakṣaram iṣyate // 4.21 //
 
-4.11cd: tasyā aṅge yathaitāni saṃsthitāni tathā vada
+tataḥ pañcāṣṭakavyāptyā dvyekadvidvyakṣarāṇi tu  
+vidyāpadāni catvāri sārdhavarṇaṃ tu pañcamam // 4.22 //
 
-4.12ab: evam ukto mahādevyā bhairavo bhūribhogadaḥ
+ekaikasārdhavarṇāni trīṇi tattve tu pārthive  
+parāṅge sarvam anyac ca varṇamantrakalādikam // 4.23 //
 
-4.12cd: sphuraddhimāṃśusaṃtānaprakāśitadigantaraḥ
+sārdhenāṇḍadvayaṃ vyāptam ekaikena pṛthag dvayam  
+aparāyāḥ samākhyātā vyāptir eṣā vilomataḥ // 4.24 //
 
-4.13ab: surāsuraśiromaulimālālālitaśāsanaḥ
+sārṇenāṇḍatrayaṃ vyāptaṃ triśūlena caturthakam  
+sarvātītaṃ visargeṇa parāvyāptir udāhṛtā // 4.25 //
 
-4.13cd: uvāca madhurāṃ vācam imām akleśitāśayām
+etat sarvaṃ parijñeyaṃ yoginā hitam icchatā  
+ātmano vā pareṣāṃ vā nānyathā tad avāpyate // 4.26 //
 
-4.14ab: yā mayā kathitā devi bhinnayonis tu mālinī
+dvāv eva mokṣadau jñeyau jñānī yogī ca śāṅkari  
+pṛthaktvāt tatra [3] boddhavyaṃ phalakāṅkṣibhiḥ // 4.27 //
 
-4.14cd: tadaṅge saṃpravakṣyāmi sarvam etad yathā sthitam
+jñānaṃ ca trividhaṃ proktaṃ tatrādyaṃ śrutam iṣyate  
+cintāmayam athānyac ca bhāvanāmayam eva ca // 4.28 //
 
-4.15ab: phe dharātattvam uddiṣṭaṃ dādijhānte 'nupūrvaśaḥ
+śāstrārthasya parijñānaṃ vikṣiptasya śrutaṃ matam  
+idam atredam atreti idam atropayujyate // 4.29 //
 
-4.15cd: trayoviṃśatyabādīni pradhānāntāni lakṣayet
+sarvam ālocya śāstrārtham ānupūrvyā vyavasthitam  
+tadvac cintāmayaṃ jñānaṃ dvirūpam upadiśyate // 4.30 //
 
-4.16ab: ṭhādau ca saptake sapta puruṣādīni pūrvavat
+mandasvabhyastabhedena tatra svabhyastam ucyate  
+suniṣpanne tatas tasmiñ jāyate bhāvanāmayam // 4.31 //
 
-4.16cd: iṅagheṣu trayaṃ vidyād vidyātaḥ sakalāvadhi
+yato yogaṃ samāsādya yogī yogaphalaṃ labhet  
+evaṃ vijñānabhedena jñānī proktaś caturvidhaḥ // 4.32 //
 
-4.17ab: śivatattve gakārādināntān ṣoḍaśa lakṣayet
+saṃprāpto ghaṭamānaś ca siddhaḥ siddhatamo 'nyathā  
+yogī caturvidho devi yathāvat pratipadyate // 4.33 //
 
-4.17cd: kalāḥ padāni mantrāś ca bhuvanāni ca sundari
+samāveśoktivad yogas trividhaḥ samudāhṛtaḥ  
+tatra prāptopadeśas tu pāramparyakrameṇa yaḥ // 4.34 //
 
-4.18ab: pūrvavad veditavyāni tat saṅkhyārṇavibhedataḥ
+prāptayogaḥ sa vijñeyas trividho 'pi manīṣibhiḥ  
+cetaso ghaṭanaṃ tattvāc calitasya punaḥ punaḥ // 4.35 //
 
-4.18cd: vidyātrayavibhāgena yathedānīṃ tathā śṛṇu
+yaḥ karoti tam icchanti ghaṭamānaṃ manīṣiṇaḥ  
+tad eva cetasā nānyad dvitīyam avalambate // 4.36 //
 
-4.19ab: niṣkale padam ekārṇaṃ tryarṇaikārṇam atha dvayam
+siddhayogas tadā jñeyo yogī yogaphalārthibhiḥ  
+yaḥ punar yatra tatraiva saṃsthito 'pi yathā tathā // 4.37 //
 
-4.19cd: sakale tu parijñeyaṃ pañcaikārṇadvayaṃ dvaye
+bhuñjānas tatphalaṃ tena hīyate na kathañ cana  
+susiddhaḥ sa tu boddhavyaḥ sadāśivasamaḥ priye // 4.38 //
 
-4.20ab: caturekākṣare dve ca māyāditritaye mate
+uttarottaravaiśiṣṭyam eteṣāṃ samudāhṛtam  
+jñānināṃ yogināṃ caiva dvayor yogavid uttamaḥ // 4.39 //
 
-4.20cd: caturakṣaram ekaṃ ca kālādidvitaye matam
+yato 'sya jñānam apy asti pūrvo yogaphalojjhitaḥ  
+yataś ca mokṣadaḥ proktaḥ svabhyastajñānavān budhaiḥ // 4.40 //
 
-4.21ab: rañjake dvyarṇam uddiṣṭaṃ pradhāne tryarṇam iṣyate
-
-4.21cd: buddhau devāṣṭakavyāptyā padaṃ dvyakṣaram iṣyate
-
-4.22ab: tataḥ pañcāṣṭakavyāptyā dvyekadvidvyakṣarāṇi tu
-
-4.22cd: vidyāpadāni catvāri sārdhavarṇaṃ tu pañcamam
-
-4.23ab: ekaikasārdhavarṇāni trīṇi tattve tu pārthive
-
-4.23cd: parāṅge sarvam anyac ca varṇamantrakalādikam
-
-4.24ab: sārdhenāṇḍadvayaṃ vyāptam ekaikena pṛthag dvayam
-
-4.24cd: aparāyāḥ samākhyātā vyāptir eṣā vilomataḥ
-
-4.25ab: sārṇenāṇḍatrayaṃ vyāptaṃ triśūlena caturthakam
-
-4.25cd: sarvātītaṃ visargeṇa parāvyāptir udāhṛtā
-
-4.26ab: etat sarvaṃ parijñeyaṃ yoginā hitam icchatā
-
-4.26cd: ātmano vā pareṣāṃ vā nānyathā tad avāpyate
-
-4.27ab: dvāv eva mokṣadau jñeyau jñānī yogī ca śāṅkari
-
-4.27cd: pṛthaktvāt tatra [3] boddhavyaṃ phalakāṅkṣibhiḥ
-
-4.28ab: jñānaṃ ca trividhaṃ proktaṃ tatrādyaṃ śrutam iṣyate
-
-4.28cd: cintāmayam athānyac ca bhāvanāmayam eva ca
-
-4.29ab: śāstrārthasya parijñānaṃ vikṣiptasya śrutaṃ matam
-
-4.29cd: idam atredam atreti idam atropayujyate
-
-4.30ab: sarvam ālocya śāstrārtham ānupūrvyā vyavasthitam
-
-4.30cd: tadvac cintāmayaṃ jñānaṃ dvirūpam upadiśyate
-
-4.31ab: mandasvabhyastabhedena tatra svabhyastam ucyate
-
-4.31cd: suniṣpanne tatas tasmiñ jāyate bhāvanāmayam
-
-4.32ab: yato yogaṃ samāsādya yogī yogaphalaṃ labhet
-
-4.32cd: evaṃ vijñānabhedena jñānī proktaś caturvidhaḥ
-
-4.33ab: saṃprāpto ghaṭamānaś ca siddhaḥ siddhatamo 'nyathā
-
-4.33cd: yogī caturvidho devi yathāvat pratipadyate
-
-4.34ab: samāveśoktivad yogas trividhaḥ samudāhṛtaḥ
-
-4.34cd: tatra prāptopadeśas tu pāramparyakrameṇa yaḥ
-
-4.35ab: prāptayogaḥ sa vijñeyas trividho 'pi manīṣibhiḥ
-
-4.35cd: cetaso ghaṭanaṃ tattvāc calitasya punaḥ punaḥ
-
-4.36ab: yaḥ karoti tam icchanti ghaṭamānaṃ manīṣiṇaḥ
-
-4.36cd: tad eva cetasā nānyad dvitīyam avalambate
-
-4.37ab: siddhayogas tadā jñeyo yogī yogaphalārthibhiḥ
-
-4.37cd: yaḥ punar yatra tatraiva saṃsthito 'pi yathā tathā
-
-4.38ab: bhuñjānas tatphalaṃ tena hīyate na kathañ cana
-
-4.38cd: susiddhaḥ sa tu boddhavyaḥ sadāśivasamaḥ priye
-
-4.39ab: uttarottaravaiśiṣṭyam eteṣāṃ samudāhṛtam
-
-4.39cd: jñānināṃ yogināṃ caiva dvayor yogavid uttamaḥ
-
-4.40ab: yato 'sya jñānam apy asti pūrvo yogaphalojjhitaḥ
-
-4.40cd: yataś ca mokṣadaḥ proktaḥ svabhyastajñānavān budhaiḥ
-
-4.41ab: ity etat kathitaṃ sarvaṃ vijñeyaṃ yogipūjite
-
-4.41cd: tantrārtham upasaṃhṛtya samāsād yogināṃ hitam
+ity etat kathitaṃ sarvaṃ vijñeyaṃ yogipūjite  
+tantrārtham upasaṃhṛtya samāsād yogināṃ hitam // 4.41 //
 
 iti śrīmālinīvijayottare tantre caturtho 'dhikāraḥ samāptaḥ
 
 atha pañcamo 'dhikāraḥ
 
-5.1ab: athātaḥ saṃpravakṣyāmi bhuvanādhvānam īśvari
+athātaḥ saṃpravakṣyāmi bhuvanādhvānam īśvari  
+ādau kālāgnibhuvanaṃ śodhitavyaṃ prayatnataḥ // 5.1 //
 
-5.1cd: ādau kālāgnibhuvanaṃ śodhitavyaṃ prayatnataḥ
+avīciḥ kumbhīpākaś ca rauravaś ca tṛtīyakaḥ  
+kūṣmāṇḍabhuvane śuddhe sarve śuddhā na saṃśayaḥ // 5.2 //
 
-5.2ab: avīciḥ kumbhīpākaś ca rauravaś ca tṛtīyakaḥ
+pātālāni tataḥ sapta teṣām ādau mahātalam  
+rasātalaṃ tataś cānyat talātalam ataḥ param // 5.3 //
 
-5.2cd: kūṣmāṇḍabhuvane śuddhe sarve śuddhā na saṃśayaḥ
+sutalaṃ nitalaṃ ceti vitalaṃ talam eva ca  
+hāṭakena viśuddhena sarveṣāṃ śuddhir iṣyate // 5.4 //
 
-5.3ab: pātālāni tataḥ sapta teṣām ādau mahātalam
+tadūrdhvaṃ pṛthivī jñeyā saptadvīpārṇavānvitā  
+devānām āśrayo merus tanmadhye saṃvyavasthitaḥ // 5.5 //
 
-5.3cd: rasātalaṃ tataś cānyat talātalam ataḥ param
+bhuvolokas tadūrdhve ca svarlokas tasya copari  
+maho janas tapaḥ satyam ity etal lokasaptakam // 5.6 //
 
-5.4ab: sutalaṃ nitalaṃ ceti vitalaṃ talam eva ca
+caturdaśavidho yatra bhūtagrāmaḥ pravartate  
+sthāvaraḥ sarpajātiś ca pakṣijātis tathāparā // 5.7 //
 
-5.4cd: hāṭakena viśuddhena sarveṣāṃ śuddhir iṣyate
+mṛgasaṃjñaś ca paśvākhyaḥ pañcamo 'nyaś ca mānuṣaḥ  
+paiśāco rākṣaso yākṣo gāndharvaś caindra eva ca // 5.8 //
 
-5.5ab: tadūrdhvaṃ pṛthivī jñeyā saptadvīpārṇavānvitā
+saumyaś ca prājāpatyaś ca brāhmaś cātra caturdaśa  
+sarvasyaivāsya saṃśuddhir brāhme saṃśodhite sati // 5.9 //
 
-5.5cd: devānām āśrayo merus tanmadhye saṃvyavasthitaḥ
+bhuvanaṃ vaiṣṇavaṃ tasmān madīyaṃ tadanantaram  
+tatra śuddhe bhavec chuddhaṃ sarvam etan na saṃśayaḥ // 5.10 //
 
-5.6ab: bhuvolokas tadūrdhve ca svarlokas tasya copari
+kālāgnipūrvakair ebhir bhuvanaiḥ pañcabhiḥ priye  
+śuddhaiḥ sarvam idaṃ śuddhaṃ brahmāṇḍāntarvyavasthitam // 5.11 //
 
-5.6cd: maho janas tapaḥ satyam ity etal lokasaptakam
+tadbahiḥ śatarudrāṇāṃ bhuvanāni pṛthak pṛthak  
+daśa saṃśodhayet paścād ekaṃ tannāyakāvṛtam // 5.12 //
 
-5.7ab: caturdaśavidho yatra bhūtagrāmaḥ pravartate
+anantaḥ prathamas teṣāṃ kapālīśas tathāparaḥ  
+agnirudro yamaś caiva nairṛto bala eva ca // 5.13 //
 
-5.7cd: sthāvaraḥ sarpajātiś ca pakṣijātis tathāparā
+śīghro nidhīśvaraś caiva sarvavidyādhipo 'paraḥ  
+śaṃbhuś ca vīrabhadraś ca vidhūmajvalanaprabhaḥ // 5.14 //
 
-5.8ab: mṛgasaṃjñaś ca paśvākhyaḥ pañcamo 'nyaś ca mānuṣaḥ
+ebhir daśaikasaṃkhyātaiḥ śuddhaiḥ śuddhaṃ śataṃ matam  
+upariṣṭāt puras teṣām aṣṭakāḥ pañca saṃsthitāḥ // 5.15 //
 
-5.8cd: paiśāco rākṣaso yākṣo gāndharvaś caindra eva ca
+lakulī bhārabhūtiś ca diṇḍhyāṣāḍhī sapuṣkarau  
+naimiṣaṃ ca prabhāsaṃ ca amareśam athāṣṭakam // 5.16 //
 
-5.9ab: saumyaś ca prājāpatyaś ca brāhmaś cātra caturdaśa
+etat pratyātmakaṃ proktam ato guhyātiguhyakam  
+tatra bhairavakedāramahākālāḥ samadhyamāḥ // 5.17 //
 
-5.9cd: sarvasyaivāsya saṃśuddhir brāhme saṃśodhite sati
+āmrātikeśajalpeśaśrīśailāḥ saharīndavaḥ  
+bhīmeśvaramahendrāṭṭahāsāḥ savimaleśvarāḥ // 5.18 //
 
-5.10ab: bhuvanaṃ vaiṣṇavaṃ tasmān madīyaṃ tadanantaram
+kanakhalaṃ nākhalaṃ ca kurukṣetraṃ gayā tathā  
+guhyam etat tṛtīyaṃ tu pavitram adhunocyate // 5.19 //
 
-5.10cd: tatra śuddhe bhavec chuddhaṃ sarvam etan na saṃśayaḥ
+sthānusvarṇākṣakāv ādyau bhadragokarṇakau parau  
+mahākālāvimukteśarudrakoṭyambarāpadāḥ // 5.20 //
 
-5.11ab: kālāgnipūrvakair ebhir bhuvanaiḥ pañcabhiḥ priye
+sthūlaḥ sthūleśvaraḥ śaṅkukarṇakālañjarāv api  
+maṇḍaleśvaramākoṭadviraṇḍachagalāṇḍakau // 5.21 //
 
-5.11cd: śuddhaiḥ sarvam idaṃ śuddhaṃ brahmāṇḍāntarvyavasthitam
+sthāṇvāṣṭakam iti proktam ahaṅkārāvadhi sthitam  
+devayonyaṣṭakaṃ buddhau kathyamānaṃ mayā śṛṇu // 5.22 //
 
-5.12ab: tadbahiḥ śatarudrāṇāṃ bhuvanāni pṛthak pṛthak
+paiśācaṃ rākṣasaṃ yākṣaṃ gāndharvaṃ caindram eva ca  
+tathā saumyaṃ saprājeśaṃ brāhmam aṣṭamam iṣyate // 5.23 //
 
-5.12cd: daśa saṃśodhayet paścād ekaṃ tannāyakāvṛtam
+yogāṣṭakaṃ pradhāne tu tatrādāv akṛtaṃ bhavet  
+kṛtaṃ ca raibhavaṃ brāhmaṃ vaiṣṇavaṃ tadanantaram // 5.24 //
 
-5.13ab: anantaḥ prathamas teṣāṃ kapālīśas tathāparaḥ
+kaumāram aumaṃ śraikaṇṭham iti yogāṣṭakaṃ tathā  
+puruṣe vāmabhīmograbhaveśānaikavīrakāḥ // 5.25 //
 
-5.13cd: agnirudro yamaś caiva nairṛto bala eva ca
+pracaṇḍomādhavājāś ca anantaikaśivāv atha  
+krodheśacaṇḍau vidyāyāṃ saṃvarto jyotir eva ca // 5.26 //
 
-5.14ab: śīghro nidhīśvaraś caiva sarvavidyādhipo 'paraḥ
+kalātattve parijñeyau surapañcāntakau pare  
+ekavīraśikhaṇḍīśaśrīkaṇṭḥāḥ kālam āśritāḥ // 5.27 //
 
-5.14cd: śaṃbhuś ca vīrabhadraś ca vidhūmajvalanaprabhaḥ
+mahātejaḥ prabhṛtayoḥ maṇḍaleśānasaṃjñakāḥ  
+māyātattve sthitās tatra vāmadevabhavodbhavau // 5.28 //
 
-5.15ab: ebhir daśaikasaṃkhyātaiḥ śuddhaiḥ śuddhaṃ śataṃ matam
+ekapiṅgekṣaṇeśānabhuvaneśapuraḥsarāḥ  
+aṅguṣṭhamātrasahitāḥ kālānalasamatviṣaḥ // 5.29 //
 
-5.15cd: upariṣṭāt puras teṣām aṣṭakāḥ pañca saṃsthitāḥ
+vidyātattve 'pi pañcāhur bhuvanāni manīṣiṇaḥ  
+tatra hālāhalaḥ pūrvo rudraḥ krodhas tathāparaḥ // 5.30 //
 
-5.16ab: lakulī bhārabhūtiś ca diṇḍhyāṣāḍhī sapuṣkarau
+ambikā ca aghorā ca vāmadevī ca kīrtyate  
+īśvare pivanādyāḥ syur aghorāntā maheśvarāḥ // 5.31 //
 
-5.16cd: naimiṣaṃ ca prabhāsaṃ ca amareśam athāṣṭakam
+raudrī jyeṣṭhā ca vāmā ca tathā śaktisadāśivau  
+etāni sakale pañca bhuvanāni vidur budhāḥ // 5.32 //
 
-5.17ab: etat pratyātmakaṃ proktam ato guhyātiguhyakam
+evaṃ tu sarvatattveṣu śatam aṣṭādaśottaram  
+bhuvanānāṃ parijñeyaṃ saṅkṣepān na tu vistarāt // 5.33 //
 
-5.17cd: tatra bhairavakedāramahākālāḥ samadhyamāḥ
+śuddhenānena śuddhyanti sarvāṇy api na saṃśayaḥ  
+sarvamārgaviśuddhau tu kartavyāyāṃ mahāmatiḥ // 5.34 //
 
-5.18ab: āmrātikeśajalpeśaśrīśailāḥ saharīndavaḥ
+sakalāvadhi saṃśodhya śive yogaṃ prakalpayet  
+bubhukṣoḥ sakalaṃ dhyātvā yogaṃ kurvīta yogavit // 5.35 //
 
-5.18cd: bhīmeśvaramahendrāṭṭahāsāḥ savimaleśvarāḥ
-
-5.19ab: kanakhalaṃ nākhalaṃ ca kurukṣetraṃ gayā tathā
-
-5.19cd: guhyam etat tṛtīyaṃ tu pavitram adhunocyate
-
-5.20ab: sthānusvarṇākṣakāv ādyau bhadragokarṇakau parau
-
-5.20cd: mahākālāvimukteśarudrakoṭyambarāpadāḥ
-
-5.21ab: sthūlaḥ sthūleśvaraḥ śaṅkukarṇakālañjarāv api
-
-5.21cd: maṇḍaleśvaramākoṭadviraṇḍachagalāṇḍakau
-
-5.22ab: sthāṇvāṣṭakam iti proktam ahaṅkārāvadhi sthitam
-
-5.22cd: devayonyaṣṭakaṃ buddhau kathyamānaṃ mayā śṛṇu
-
-5.23ab: paiśācaṃ rākṣasaṃ yākṣaṃ gāndharvaṃ caindram eva ca
-
-5.23cd: tathā saumyaṃ saprājeśaṃ brāhmam aṣṭamam iṣyate
-
-5.24ab: yogāṣṭakaṃ pradhāne tu tatrādāv akṛtaṃ bhavet
-
-5.24cd: kṛtaṃ ca raibhavaṃ brāhmaṃ vaiṣṇavaṃ tadanantaram
-
-5.25ab: kaumāram aumaṃ śraikaṇṭham iti yogāṣṭakaṃ tathā
-
-5.25cd: puruṣe vāmabhīmograbhaveśānaikavīrakāḥ
-
-5.26ab: pracaṇḍomādhavājāś ca anantaikaśivāv atha
-
-5.26cd: krodheśacaṇḍau vidyāyāṃ saṃvarto jyotir eva ca
-
-5.27ab: kalātattve parijñeyau surapañcāntakau pare
-
-5.27cd: ekavīraśikhaṇḍīśaśrīkaṇṭḥāḥ kālam āśritāḥ
-
-5.28ab: mahātejaḥ prabhṛtayoḥ maṇḍaleśānasaṃjñakāḥ
-
-5.28cd: māyātattve sthitās tatra vāmadevabhavodbhavau
-
-5.29ab: ekapiṅgekṣaṇeśānabhuvaneśapuraḥsarāḥ
-
-5.29cd: aṅguṣṭhamātrasahitāḥ kālānalasamatviṣaḥ
-
-5.30ab: vidyātattve 'pi pañcāhur bhuvanāni manīṣiṇaḥ
-
-5.30cd: tatra hālāhalaḥ pūrvo rudraḥ krodhas tathāparaḥ
-
-5.31ab: ambikā ca aghorā ca vāmadevī ca kīrtyate
-
-5.31cd: īśvare pivanādyāḥ syur aghorāntā maheśvarāḥ
-
-5.32ab: raudrī jyeṣṭhā ca vāmā ca tathā śaktisadāśivau
-
-5.32cd: etāni sakale pañca bhuvanāni vidur budhāḥ
-
-5.33ab: evaṃ tu sarvatattveṣu śatam aṣṭādaśottaram
-
-5.33cd: bhuvanānāṃ parijñeyaṃ saṅkṣepān na tu vistarāt
-
-5.34ab: śuddhenānena śuddhyanti sarvāṇy api na saṃśayaḥ
-
-5.34cd: sarvamārgaviśuddhau tu kartavyāyāṃ mahāmatiḥ
-
-5.35ab: sakalāvadhi saṃśodhya śive yogaṃ prakalpayet
-
-5.35cd: bubhukṣoḥ sakalaṃ dhyātvā yogaṃ kurvīta yogavit
-
-5.36ab: ity eṣa kīrtito mārgo bhuvanākhyasya me mataḥ
+ity eṣa kīrtito mārgo bhuvanākhyasya me mataḥ // 5.36 //
 
 iti śrīmālinīvijayottare tantre pañcamo 'dhikāraḥ samāptaḥ
 
 atha dehamārgādhikāraḥ ṣaṣṭhaḥ
 
-6.1ab: athāsya vastujātasya yathā dehe vyavasthitiḥ
+athāsya vastujātasya yathā dehe vyavasthitiḥ  
+kriyate jñānadīkṣāsu tathedānīṃ nigadyate // 6.1 //
 
-6.1cd: kriyate jñānadīkṣāsu tathedānīṃ nigadyate
+pādādhaḥ pañcabhūtāni vyāptyā dvyaṅgulayā nyaset  
+dharātattvaṃ ca gulphāntam abādīni tataḥ kramāt // 6.2 //
 
-6.2ab: pādādhaḥ pañcabhūtāni vyāptyā dvyaṅgulayā nyaset
+tadvat tundopariṣṭāt tu parvaṣaṭkāvasānakam  
+puṃstattvāt kalātattvāntaṃ tattvaṣaṭkaṃ vicintayet // 6.3 //
 
-6.2cd: dharātattvaṃ ca gulphāntam abādīni tataḥ kramāt
+tato māyāditattvāni catvāri susamāhitaḥ  
+caturaṅgulayā vyāptyā sakalāntāni bhāvayet // 6.4 //
 
-6.3ab: tadvat tundopariṣṭāt tu parvaṣaṭkāvasānakam
+śivatattvaṃ tataḥ paścāt tejorūpam anākulam  
+sarveṣāṃ vyāpakatvena sabāhyābhyantaraṃ smaret // 6.5 //
 
-6.3cd: puṃstattvāt kalātattvāntaṃ tattvaṣaṭkaṃ vicintayet
+ṣaṭtriṃśattattvabhedena nyāso 'yaṃ samudāhṛtaḥ  
+adhunā pañca tattvāni yathā dehe tathocyate // 6.6 //
 
-6.4ab: tato māyāditattvāni catvāri susamāhitaḥ
+nābher ūrdhvaṃ tu yāvat syāt parvaṣaṭkam anukramāt  
+dharātattvena gulphāntaṃ vyāptaṃ śeṣam ihāmbunā // 6.7 //
 
-6.4cd: caturaṅgulayā vyāptyā sakalāntāni bhāvayet
+dvāviṃśatiś ca parvāṇi tadūrdhvaṃ tejasāvṛtam  
+tasmād dvādaśa parvāṇi vāyuvyāptir udāhṛtā // 6.8 //
 
-6.5ab: śivatattvaṃ tataḥ paścāt tejorūpam anākulam
+ākāśāntaṃ paraṃ śāntaṃ sarveṣāṃ vyāpakaṃ smaret  
+śaktyādipañcakhaṇḍādhvavidhiṣv apy evam iṣyate // 6.9 //
 
-6.5cd: sarveṣāṃ vyāpakatvena sabāhyābhyantaraṃ smaret
+trikhaṇḍe kaṇṭhaparyantam ātmatattvam udāhṛtam  
+vidyātattvam atordhvaṃ ca śivatattvaṃ tu pūrvavat // 6.10 //
 
-6.6ab: ṣaṭtriṃśattattvabhedena nyāso 'yaṃ samudāhṛtaḥ
+evaṃ tattvavidhiḥ prokto bhuvanādhvā tathocyate  
+kālāgner vīrabhadrāntaṃ puraṣoḍaśakaṃ tataḥ // 6.11 //
 
-6.6cd: adhunā pañca tattvāni yathā dehe tathocyate
+gulphāntaṃ vinyased dhyātvā yathāvad anupūrvaśaḥ  
+tasmād ekāṅgulavyāptyā lakulīśāditaḥ kramāt // 6.12 //
 
-6.7ab: nābher ūrdhvaṃ tu yāvat syāt parvaṣaṭkam anukramāt
+vinyaset tu dviraṇḍāntaṃ tryaṅgulaṃ chagalāṇḍakam  
+tataḥ pādāṅgulavyāptyā devayogāṣṭakaṃ pṛthak // 6.13 //
 
-6.7cd: dharātattvena gulphāntaṃ vyāptaṃ śeṣam ihāmbunā
+tato 'py ardhāṅgulavyāptyā puraṣaṭkam anukramāt  
+catuṣkaṃ tu dvaye 'nyasminn ekam ekatra cintayet // 6.14 //
 
-6.8ab: dvāviṃśatiś ca parvāṇi tadūrdhvaṃ tejasāvṛtam
+uttarādikramād dvyekabhedo vidyādike traye  
+kāle pratyekam uddiṣṭam ekaikaṃ tu yathākramaṃ // 6.15 //
 
-6.8cd: tasmād dvādaśa parvāṇi vāyuvyāptir udāhṛtā
+maṇḍalādhipatīnāṃ tu vyāptir ardhāṅgulā matā  
+tribhāganyūnaparvākhyā tritayasya tathopari // 6.16 //
 
-6.9ab: ākāśāntaṃ paraṃ śāntaṃ sarveṣāṃ vyāpakaṃ smaret
+dvitayasya ca saṃpūrṇā pañcakaṃ samudāhṛtam  
+aṣṭakaṃ pañcakaṃ cānyad evam eva vilakṣayet // 6.17 //
 
-6.9cd: śaktyādipañcakhaṇḍādhvavidhiṣv apy evam iṣyate
+bhuvanādhvavidhāv atra pūrvavac cintayec chivam  
+padāni dvividhāny atra vargavidyāvibhedataḥ // 6.18 //
 
-6.10ab: trikhaṇḍe kaṇṭhaparyantam ātmatattvam udāhṛtam
+teṣāṃ tanmantravad vyāptir yathedānīṃ tathā śṛṇu  
+caturaṅgulam ādyaṃ tu dve cānye 'ṣṭāṅgule pṛthak // 6.19 //
 
-6.10cd: vidyātattvam atordhvaṃ ca śivatattvaṃ tu pūrvavat
+daśāṅgulāni trīṇy asmād ekaṃ pañcadaśāṅgulam  
+caturbhir adhikaiś cānyad vyāpakaṃ navamaṃ mahat // 6.20 //
 
-6.11ab: evaṃ tattvavidhiḥ prokto bhuvanādhvā tathocyate
+ūnaviṃśatike bhede padānāṃ vyāptir ucyate  
+ekaikaṃ dvyaṅgulaṃ jñeyaṃ tatra pūrvaṃ padatrayam // 6.21 //
 
-6.11cd: kālāgner vīrabhadrāntaṃ puraṣoḍaśakaṃ tataḥ
+aṣṭāṅgulāni catvāri daśāṅgulam ataḥ param  
+dvyaṅgule dve pade cānye ṣaḍaṅgulam ataḥ param // 6.22 //
 
-6.12ab: gulphāntaṃ vinyased dhyātvā yathāvad anupūrvaśaḥ
+dvādaśāṅgulam anyac ca dve 'nye pañcāṅgule pṛthak  
+padadvayaṃ catuṣparva tathānye dve dviparvaṇī // 6.23 //
 
-6.12cd: tasmād ekāṅgulavyāptyā lakulīśāditaḥ kramāt
+vyāpakaṃ padam anyac ca pūrvavat parikīrtitaṃ  
+aparo 'yaṃ vidhiḥ proktaḥ parāparam ataḥ śṛṇu // 6.24 //
 
-6.13ab: vinyaset tu dviraṇḍāntaṃ tryaṅgulaṃ chagalāṇḍakam
+pūrvavat pṛthivītattvaṃ vijñeyaṃ caturaṅgulam  
+sārdhadvyaṅgulamānāni dhiṣaṇāntāni lakṣayet // 6.25 //
 
-6.13cd: tataḥ pādāṅgulavyāptyā devayogāṣṭakaṃ pṛthak
+pradhānaṃ tryaṅgulaṃ jñeyaṃ śeṣaṃ pūrvavad ādiśet  
+pare 'pi pūrvavat pṛthvī tryaṅgulāny aparāṇi ca // 6.26 //
 
-6.14ab: tato 'py ardhāṅgulavyāptyā puraṣaṭkam anukramāt
+catuṣparva pradhānaṃ ca śeṣaṃ pūrvavad āśrayet  
+dvividho 'pi hi varṇānāṃ ṣaḍvidho bheda ucyate // 6.27 //
 
-6.14cd: catuṣkaṃ tu dvaye 'nyasminn ekam ekatra cintayet
+tattvamārgavidhānena jñātavyaḥ paramārthataḥ  
+padamantrakalādīnāṃ pūrvasūtrānusārataḥ // 6.28 //
 
-6.15ab: uttarādikramād dvyekabhedo vidyādike traye
+tritayatvaṃ prakurvīta tattvavarṇoktavartmanā  
+itthaṃ bhūtaśarīrasya guruṇā śivamūrtinā // 6.29 //
 
-6.15cd: kāle pratyekam uddiṣṭam ekaikaṃ tu yathākramaṃ
-
-6.16ab: maṇḍalādhipatīnāṃ tu vyāptir ardhāṅgulā matā
-
-6.16cd: tribhāganyūnaparvākhyā tritayasya tathopari
-
-6.17ab: dvitayasya ca saṃpūrṇā pañcakaṃ samudāhṛtam
-
-6.17cd: aṣṭakaṃ pañcakaṃ cānyad evam eva vilakṣayet
-
-6.18ab: bhuvanādhvavidhāv atra pūrvavac cintayec chivam
-
-6.18cd: padāni dvividhāny atra vargavidyāvibhedataḥ
-
-6.19ab: teṣāṃ tanmantravad vyāptir yathedānīṃ tathā śṛṇu
-
-6.19cd: caturaṅgulam ādyaṃ tu dve cānye 'ṣṭāṅgule pṛthak
-
-6.20ab: daśāṅgulāni trīṇy asmād ekaṃ pañcadaśāṅgulam
-
-6.20cd: caturbhir adhikaiś cānyad vyāpakaṃ navamaṃ mahat
-
-6.21ab: ūnaviṃśatike bhede padānāṃ vyāptir ucyate
-
-6.21cd: ekaikaṃ dvyaṅgulaṃ jñeyaṃ tatra pūrvaṃ padatrayam
-
-6.22ab: aṣṭāṅgulāni catvāri daśāṅgulam ataḥ param
-
-6.22cd: dvyaṅgule dve pade cānye ṣaḍaṅgulam ataḥ param
-
-6.23ab: dvādaśāṅgulam anyac ca dve 'nye pañcāṅgule pṛthak
-
-6.23cd: padadvayaṃ catuṣparva tathānye dve dviparvaṇī
-
-6.24ab: vyāpakaṃ padam anyac ca pūrvavat parikīrtitaṃ
-
-6.24cd: aparo 'yaṃ vidhiḥ proktaḥ parāparam ataḥ śṛṇu
-
-6.25ab: pūrvavat pṛthivītattvaṃ vijñeyaṃ caturaṅgulam
-
-6.25cd: sārdhadvyaṅgulamānāni dhiṣaṇāntāni lakṣayet
-
-6.26ab: pradhānaṃ tryaṅgulaṃ jñeyaṃ śeṣaṃ pūrvavad ādiśet
-
-6.26cd: pare 'pi pūrvavat pṛthvī tryaṅgulāny aparāṇi ca
-
-6.27ab: catuṣparva pradhānaṃ ca śeṣaṃ pūrvavad āśrayet
-
-6.27cd: dvividho 'pi hi varṇānāṃ ṣaḍvidho bheda ucyate
-
-6.28ab: tattvamārgavidhānena jñātavyaḥ paramārthataḥ
-
-6.28cd: padamantrakalādīnāṃ pūrvasūtrānusārataḥ
-
-6.29ab: tritayatvaṃ prakurvīta tattvavarṇoktavartmanā
-
-6.29cd: itthaṃ bhūtaśarīrasya guruṇā śivamūrtinā
-
-6.30ab: prakartavyā vidhānena dīkṣā sarvaphalapradā
+prakartavyā vidhānena dīkṣā sarvaphalapradā // 6.30 //
 
 iti śrīmālinīvijayottare tantre dehamārgādhikāraḥ ṣaṣṭhaḥ samāptaḥ
 
 mudrādhikāraḥ saptamaḥ
 
-7.1ab: athātaḥ saṃpravakṣyāmi mudrākhyāḥ śivaśaktayaḥ
+athātaḥ saṃpravakṣyāmi mudrākhyāḥ śivaśaktayaḥ  
+yābhiḥ saṃrakṣito mantrī mantrasiddhim avāpnuyāt // 7.1 //
 
-7.1cd: yābhiḥ saṃrakṣito mantrī mantrasiddhim avāpnuyāt
+triśūlaṃ ca tathā padmaṃ śaktiś cakraṃ savajrakam  
+daṇḍadaṃṣṭre mahāpretā mahāmudrā khageśvarī // 7.2 //
 
-7.2ab: triśūlaṃ ca tathā padmaṃ śaktiś cakraṃ savajrakam
+mahodayā karālā ca khaṭvāṅgaṃ sakapālakam  
+halaṃ pāśāṅkuśā ghaṇṭā mudgaras triśikho 'paraḥ // 7.3 //
 
-7.2cd: daṇḍadaṃṣṭre mahāpretā mahāmudrā khageśvarī
+āvāhasthāpanīrodhā dravyadā natir eva ca  
+amṛtā yogamudreti vijñeyā vīravandite // 7.4 //
 
-7.3ab: mahodayā karālā ca khaṭvāṅgaṃ sakapālakam
+tarjanīmadhyamānāmā dakṣiṇasya prasāritāḥ  
+kaṇiṣṭhāṅguṣṭhakākrāntās triśūlaṃ parikīrtitam // 7.5 //
 
-7.3cd: halaṃ pāśāṅkuśā ghaṇṭā mudgaras triśikho 'paraḥ
+padmākārau karau kṛtvā padmamudrāṃ pradarśayet  
+saṃmukhau prasṛtau kṛtvā karāv antaritāṅgulī // 7.6 //
 
-7.4ab: āvāhasthāpanīrodhā dravyadā natir eva ca
+prasṛte madhyame lagne kaumāryāḥ śaktir iṣyate  
+uttānavāmamuṣṭes tu dakṣa[6] // 7.7 //
 
-7.4cd: amṛtā yogamudreti vijñeyā vīravandite
+[4] kṣipen muṣṭiṃ cakraṃ nārāyaṇīpriyam  
+uttānavāmakasyordhvaṃ nyased dakṣam adhomukham // 7.8 //
 
-7.5ab: tarjanīmadhyamānāmā dakṣiṇasya prasāritāḥ
+kaniṣṭhāṅguṣṭhakau śliṣṭau śeṣāḥ syur maṇibandhagā  
+vajramudreti vikhyātā aindrīsaṃtoṣakārikā // 7.9 //
 
-7.5cd: kaṇiṣṭhāṅguṣṭhakākrāntās triśūlaṃ parikīrtitam
+ūrdhvaprasārito muṣṭir dakṣiṇo 'ṅguṣṭhagarbhagaḥ  
+daṇḍamudreti vikhyātā vaivasvatakulapriyā // 7.10 //
 
-7.6ab: padmākārau karau kṛtvā padmamudrāṃ pradarśayet
+vāmato vaktragāṃ kuryād vāmamuṣṭeḥ kaniṣṭhikām  
+daṃṣṭreyaṃ kīrtitā devi cāmuṇḍākulanandinī // 7.11 //
 
-7.6cd: saṃmukhau prasṛtau kṛtvā karāv antaritāṅgulī
+vāmajānugataṃ pādaṃ but hastau pṛṣṭhapralambinau  
+vikṛte locane grīvā bhagnā jihvā prasāritā // 7.12 //
 
-7.7ab: prasṛte madhyame lagne kaumāryāḥ śaktir iṣyate
+sarvayogigaṇasyeṣṭā pretā yogīśvarī matā  
+hastāv adhomukhau padbhyāṃ hṛdayāntaṃ nayed budhaḥ // 7.13 //
 
-7.7cd: uttānavāmamuṣṭes tu dakṣa[6]
+tiryag mukhāntam upari saṃmukhāv ūrdhvagau nayet  
+mahāmudreti vikhyātā dehaśodhanakarmaṇi // 7.14 //
 
-7.8ab: [4] kṣipen muṣṭiṃ cakraṃ nārāyaṇīpriyam
+sarvakarmakarī caiṣā yogināṃ yogasiddhaye  
+baddhvā padmāsanaṃ yogī nābhāv akṣeśvaraṃ nyaset // 7.15 //
 
-7.8cd: uttānavāmakasyordhvaṃ nyased dakṣam adhomukham
+daṇḍākāraṃ tu taṃ tāvan nayed yāvat kakhatrayam  
+nigṛhya tatra tat tūrṇaṃ prerayet khatrayeṇa tu // 7.16 //
 
-7.9ab: kaniṣṭhāṅguṣṭhakau śliṣṭau śeṣāḥ syur maṇibandhagā
+etāṃ baddhvā mahāvīraḥ khe gatiṃ pratipadyate  
+adhomukhasya dakṣasya vāmam uttānam ūrdhvataḥ // 7.17 //
 
-7.9cd: vajramudreti vikhyātā aindrīsaṃtoṣakārikā
+anāmāmadhyame tasya vāmāṅguṣṭhena pīḍayet  
+tarjanyā tatkaniṣṭhāṃ ca tarjanīṃ ca kaniṣṭhayā // 7.18 //
 
-7.10ab: ūrdhvaprasārito muṣṭir dakṣiṇo 'ṅguṣṭhagarbhagaḥ
+madhyamānāmikābhyāṃ ca tadaṅguṣṭhaṃ nipīḍayet  
+mudrā mahodayākhyeyaṃ mahodayakarī nṛṇām // 7.19 //
 
-7.10cd: daṇḍamudreti vikhyātā vaivasvatakulapriyā
+anāmikākaniṣṭhābhyāṃ sṛkviṇyau pravidārayet  
+jihvāṃ ca lālayen mantrī hāhākāraṃ ca kārayet // 7.20 //
 
-7.11ab: vāmato vaktragāṃ kuryād vāmamuṣṭeḥ kaniṣṭhikām
+kruddhadṛṣṭiḥ karāleyaṃ mudrā duṣṭabhayaṅkarī  
+vāmaskandhagato vāma muṣṭir ucchritatarjanī // 7.21 //
 
-7.11cd: daṃṣṭreyaṃ kīrtitā devi cāmuṇḍākulanandinī
+khaṭvāṅgākhyā smṛtā mudrā kapālam adhunā śṛṇu  
+nimnaṃ pāṇitalaṃ dakṣam īṣat saṃkucitāṅguli // 7.22 //
 
-7.12ab: vāmajānugataṃ pādaṃ but hastau pṛṣṭhapralambinau
+kapālam iti vijñeyam adhunā halam ucyate  
+muṣṭibaddhasya dakṣasya tarjanī vāmamuṣṭinā // 7.23 //
 
-7.12cd: vikṛte locane grīvā bhagnā jihvā prasāritā
+vakratarjaninā grastā halamudreti kīrtitā  
+muṣṭyā pṛṣṭhagayor dakṣa vāmayos tarjanīdvayam // 7.24 //
 
-7.13ab: sarvayogigaṇasyeṣṭā pretā yogīśvarī matā
+vāmāṅguṣṭhāgrasaṃlagnaṃ pāśaḥ prasṛtakuñcitaḥ  
+hale muṣṭir yathā vāmo dakṣahīnas tathāṅkuśaḥ // 7.25 //
 
-7.13cd: hastāv adhomukhau padbhyāṃ hṛdayāntaṃ nayed budhaḥ
+adhomukhasthite vāme dakṣiṇāṃ tarjanīṃ budhaḥ  
+cālayen madhyadeśasthāṃ ghaṇṭāmudrā priyā matā // 7.26 //
 
-7.14ab: tiryag mukhāntam upari saṃmukhāv ūrdhvagau nayet
+karāv ūrdhvamukhau kāryāv anyonyāntaritāṅgulī  
+anāme madhyapṛṣṭhasthe tarjanyau mūlaparvage // 7.27 //
 
-7.14cd: mahāmudreti vikhyātā dehaśodhanakarmaṇi
+madhyame dve yute kārye kaniṣṭhe puruṣāvadhi  
+tarjanyau madhyapārśvasthe virale parikalpite // 7.28 //
 
-7.15ab: sarvakarmakarī caiṣā yogināṃ yogasiddhaye
+mudgaras triśikho hy eṣa kṣaṇād āveśakārakaḥ  
+karābhyām añjaliṃ kṛtvā anāmāmūlaparvagau // 7.29 //
 
-7.15cd: baddhvā padmāsanaṃ yogī nābhāv akṣeśvaraṃ nyaset
+aṅguṣṭhau kalpayed vidvān mantrāvāhanakarmaṇi  
+muṣṭī dvāv unnatāṅguṣṭhau sthāpanī parikīrtitā // 7.30 //
 
-7.16ab: daṇḍākāraṃ tu taṃ tāvan nayed yāvat kakhatrayam
+dvāv eva garbhagāṅguṣṭhau vijñeyā saṃnirodhinī  
+dravyadā tu samākhyātā [4]tra saṃmukhī // 7.31 //
 
-7.16cd: nigṛhya tatra tat tūrṇaṃ prerayet khatrayeṇa tu
+hṛdaye saṃmukhau hastau saṃlagnau prasṛtāṅgulī  
+namaskṛtir iyaṃ mudrā mantravandanakarmaṇi // 7.32 //
 
-7.17ab: etāṃ baddhvā mahāvīraḥ khe gatiṃ pratipadyate
+anyonyāntaritāḥ sarvāḥ karayor aṅgulīḥ sthitāḥ  
+kaniṣṭhāṃ dakṣiṇāṃ vāme 'nāmikāgre niyojayet // 7.33 //
 
-7.17cd: adhomukhasya dakṣasya vāmam uttānam ūrdhvataḥ
+dakṣiṇe ca tathā vāmaṃ tarjanīmadhyame tathā  
+aṅguṣṭhau madhyamūlasthau mudreyam amṛtaprabhā // 7.34 //
 
-7.18ab: anāmāmadhyame tasya vāmāṅguṣṭhena pīḍayet
+dakṣiṇaṃ nābhimūle tu vāmasyopari saṃsthitam  
+tarjanyaṅguṣṭhakau lagnau ucchritau yogakarmaṇi // 7.35 //
 
-7.18cd: tarjanyā tatkaniṣṭhāṃ ca tarjanīṃ ca kaniṣṭhayā
-
-7.19ab: madhyamānāmikābhyāṃ ca tadaṅguṣṭhaṃ nipīḍayet
-
-7.19cd: mudrā mahodayākhyeyaṃ mahodayakarī nṛṇām
-
-7.20ab: anāmikākaniṣṭhābhyāṃ sṛkviṇyau pravidārayet
-
-7.20cd: jihvāṃ ca lālayen mantrī hāhākāraṃ ca kārayet
-
-7.21ab: kruddhadṛṣṭiḥ karāleyaṃ mudrā duṣṭabhayaṅkarī
-
-7.21cd: vāmaskandhagato vāma muṣṭir ucchritatarjanī
-
-7.22ab: khaṭvāṅgākhyā smṛtā mudrā kapālam adhunā śṛṇu
-
-7.22cd: nimnaṃ pāṇitalaṃ dakṣam īṣat saṃkucitāṅguli
-
-7.23ab: kapālam iti vijñeyam adhunā halam ucyate
-
-7.23cd: muṣṭibaddhasya dakṣasya tarjanī vāmamuṣṭinā
-
-7.24ab: vakratarjaninā grastā halamudreti kīrtitā
-
-7.24cd: muṣṭyā pṛṣṭhagayor dakṣa vāmayos tarjanīdvayam
-
-7.25ab: vāmāṅguṣṭhāgrasaṃlagnaṃ pāśaḥ prasṛtakuñcitaḥ
-
-7.25cd: hale muṣṭir yathā vāmo dakṣahīnas tathāṅkuśaḥ
-
-7.26ab: adhomukhasthite vāme dakṣiṇāṃ tarjanīṃ budhaḥ
-
-7.26cd: cālayen madhyadeśasthāṃ ghaṇṭāmudrā priyā matā
-
-7.27ab: karāv ūrdhvamukhau kāryāv anyonyāntaritāṅgulī
-
-7.27cd: anāme madhyapṛṣṭhasthe tarjanyau mūlaparvage
-
-7.28ab: madhyame dve yute kārye kaniṣṭhe puruṣāvadhi
-
-7.28cd: tarjanyau madhyapārśvasthe virale parikalpite
-
-7.29ab: mudgaras triśikho hy eṣa kṣaṇād āveśakārakaḥ
-
-7.29cd: karābhyām añjaliṃ kṛtvā anāmāmūlaparvagau
-
-7.30ab: aṅguṣṭhau kalpayed vidvān mantrāvāhanakarmaṇi
-
-7.30cd: muṣṭī dvāv unnatāṅguṣṭhau sthāpanī parikīrtitā
-
-7.31ab: dvāv eva garbhagāṅguṣṭhau vijñeyā saṃnirodhinī
-
-7.31cd: dravyadā tu samākhyātā [4]tra saṃmukhī
-
-7.32ab: hṛdaye saṃmukhau hastau saṃlagnau prasṛtāṅgulī
-
-7.32cd: namaskṛtir iyaṃ mudrā mantravandanakarmaṇi
-
-7.33ab: anyonyāntaritāḥ sarvāḥ karayor aṅgulīḥ sthitāḥ
-
-7.33cd: kaniṣṭhāṃ dakṣiṇāṃ vāme 'nāmikāgre niyojayet
-
-7.34ab: dakṣiṇe ca tathā vāmaṃ tarjanīmadhyame tathā
-
-7.34cd: aṅguṣṭhau madhyamūlasthau mudreyam amṛtaprabhā
-
-7.35ab: dakṣiṇaṃ nābhimūle tu vāmasyopari saṃsthitam
-
-7.35cd: tarjanyaṅguṣṭhakau lagnau ucchritau yogakarmaṇi
-
-7.36ab: evaṃ mudrāgaṇaṃ mantrī badhnīyad dhṛdaye budhaḥ
-
-7.36cd: sarvāsāṃ vācakāś cāsāṃ oṃ hrīṃ nāma tato namaḥ
+evaṃ mudrāgaṇaṃ mantrī badhnīyad dhṛdaye budhaḥ  
+sarvāsāṃ vācakāś cāsāṃ oṃ hrīṃ nāma tato namaḥ // 7.36 //
 
 iti śrīmālinīvijayottare tantre mudrādhikāro saptamaḥ samāptaḥ
 
-8.1ab: athātaḥ saṃpravakṣyāmi yajanaṃ sarvakāmadam
+athātaḥ saṃpravakṣyāmi yajanaṃ sarvakāmadam  
+yasya darśanamātreṇa yoginīsaṃmato bhavet // 8.1 //
 
-8.1cd: yasya darśanamātreṇa yoginīsaṃmato bhavet
+tatrādau yāgasadanaṃ śubhe kṣetre manoramam  
+kārayed agnikuṇḍena vartulena samanvitam // 8.2 //
 
-8.2ab: tatrādau yāgasadanaṃ śubhe kṣetre manoramam
+pañcaviṃśatiparveṇa samantād ardhanābhinā  
+turyāṃśamekhalenāpi parvauṣṭhena suśobhinā // 8.3 //
 
-8.2cd: kārayed agnikuṇḍena vartulena samanvitam
+tataḥ snātvā jitadvandvo bhāvasnānena mantravit  
+tac ca ṣaḍvidham uddiṣṭaṃ bhasmasnānādyanukramāt // 8.4 //
 
-8.3ab: pañcaviṃśatiparveṇa samantād ardhanābhinā
+bhasmasnānaṃ mahāstreṇa bhasma saptābhimantritam  
+malasnānāya saṃhārakrameṇoddhūlayet tanum // 8.5 //
 
-8.3cd: turyāṃśamekhalenāpi parvauṣṭhena suśobhinā
+vidyāṅgaiḥ pañcabhiḥ paścāc chiraḥ prabhṛti guṇṭhayet  
+abhiṣekaṃ tu kurvīta mūlenaiva ṣaḍaṅginā // 8.6 //
 
-8.4ab: tataḥ snātvā jitadvandvo bhāvasnānena mantravit
+tato 'vāsāḥ suvāsā ca hastau pādau ca dhāvayet  
+ācamya mārjanaṃ kuryād vidyayā bhūrivarṇayā // 8.7 //
 
-8.4cd: tac ca ṣaḍvidham uddiṣṭaṃ bhasmasnānādyanukramāt
+nyāsaṃ kṛtvā tu sāmānyām aghamarṣaṃ dvitīyayā  
+upasthānaṃ ca mālinyā japec caikākṣarāṃ parām // 8.8 //
 
-8.5ab: bhasmasnānaṃ mahāstreṇa bhasma saptābhimantritam
+jalasnāne 'pi cāstreṇa mṛdaṃ saptābhimantritam  
+pūrvavat tanum ālabhya malasnānaṃ samācaret // 8.9 //
 
-8.5cd: malasnānāya saṃhārakrameṇoddhūlayet tanum
+vidhisnānādikaṃ cātra pūrvavat kiṃ tu vāriṇā  
+sādhāraṇavidhisnāto vidyātritayamantritam // 8.10 //
 
-8.6ab: vidyāṅgaiḥ pañcabhiḥ paścāc chiraḥ prabhṛti guṇṭhayet
+toyaṃ vinikṣipen mūrdhni mantrasnānāya mantravit  
+rajasā godhutenaiva vāyavyaṃ snānam ācaret // 8.11 //
 
-8.6cd: abhiṣekaṃ tu kurvīta mūlenaiva ṣaḍaṅginā
+mahāstram uccaran gacched dhyānayuk padasaptakam  
+tad eva punar āgacched anusmṛtya parāparām // 8.12 //
 
-8.7ab: tato 'vāsāḥ suvāsā ca hastau pādau ca dhāvayet
+varṣātapasamāyogād divyo .apy evaṃvidho mataḥ  
+kiṃ tu tatra parāṃ mantrī sravantīm amṛtaṃ smaret // 8.13 //
 
-8.7cd: ācamya mārjanaṃ kuryād vidyayā bhūrivarṇayā
+astreṇāṅguṣṭhamūlāt tu vahnim utthāpya nirdahet  
+svatanuṃ plāvayet paścāt parayaivāmṛtena tu // 8.14 //
 
-8.8ab: nyāsaṃ kṛtvā tu sāmānyām aghamarṣaṃ dvitīyayā
+sūryādau mantram ādāya gacched astram anusmaran  
+yāgaveśmāstrasaṃśuddhaṃ viśec chucir anākulaḥ // 8.15 //
 
-8.8cd: upasthānaṃ ca mālinyā japec caikākṣarāṃ parām
+tatra dvārapatīn pūjya mahāstreṇābhimantritam  
+puṣpaṃ vinikṣiped dhyātvā jvaladvighnapraśāntaye // 8.16 //
 
-8.9ab: jalasnāne 'pi cāstreṇa mṛdaṃ saptābhimantritam
+daśasv api tato 'streṇa dikṣu saṃkalpya rakṣaṇaṃ  
+praviśed yāgasadanaṃ vahnivad vahnisaṃyutam // 8.17 //
 
-8.9cd: pūrvavat tanum ālabhya malasnānaṃ samācaret
+pūrvāsyaḥ saumyavaktro vā viśeṣanyāsam ārabhet  
+tatrādāv astramantreṇa kālānalasamatviṣā // 8.18 //
 
-8.10ab: vidhisnānādikaṃ cātra pūrvavat kiṃ tu vāriṇā
+aṅguṣṭhāgrāt tanuṃ dagdhāṃ sabāhyābhyantarāṃ smaret  
+vikīryamāṇaṃ tadbhasma dhyātvā kavacavāyunā // 8.19 //
 
-8.10cd: sādhāraṇavidhisnāto vidyātritayamantritam
+śivabindusamākāram ātmānam anucintayet  
+tato 'sya yojayec chaktiṃ so 'ham ity aparājitaḥ // 8.20 //
 
-8.11ab: toyaṃ vinikṣipen mūrdhni mantrasnānāya mantravit
+vidyāmūrtiṃ tato dadhyān mantreṇānena śāṅkari  
+daṇḍākrāntaṃ mahāprāṇaṃ daṇḍārūḍhaṃ sanābhikam // 8.21 //
 
-8.11cd: rajasā godhutenaiva vāyavyaṃ snānam ācaret
+nitambaṃ tadadhastāc ca vāmastanam adhaḥ punaḥ  
+kaṇṭhaṃ ca vāmaśikharaṃ vāmamudrāvibhūṣitam // 8.22 //
 
-8.12ab: mahāstram uccaran gacched dhyānayuk padasaptakam
+bindvardhacandrakhaṃ nādaśaktibinduvibhūṣitam  
+eṣa piṇḍakaro devi navātmaka iti śrutaḥ // 8.23 //
 
-8.12cd: tad eva punar āgacched anusmṛtya parāparām
+sarvasiddhikaraś cāyaṃ sarahasyam udāhṛtaḥ  
+eṣa tryarṇojjhito .adhastād dīrghaiḥ ṣaḍbhiḥ svarair yutaḥ // 8.24 //
 
-8.13ab: varṣātapasamāyogād divyo .apy evaṃvidho mataḥ
+ṣaḍaṅgāni hṛdādīni jātibhedena kalpayet  
+kṣayaravalabījaiś ca dīptair binduvibhūṣitaiḥ // 8.25 //
 
-8.13cd: kiṃ tu tatra parāṃ mantrī sravantīm amṛtaṃ smaret
+vaktrāṇi kalpayet pūrvam ūrdhvavaktrāditaḥ kramāt  
+pratyaṅgavidhisiddhyarthaṃ lalāṭādiṣv atho nyaset // 8.26 //
 
-8.14ab: astreṇāṅguṣṭhamūlāt tu vahnim utthāpya nirdahet
+a lalāṭe dvitīyaṃ ca vaktre saṃparikalpayet  
+i ī netradvaye dattvā u ū karṇadvaye nyaset // 8.27 //
 
-8.14cd: svatanuṃ plāvayet paścāt parayaivāmṛtena tu
+ṛ .R nāsāpuṭe tadvad ḷ .L gaṇḍadvaye tathā  
+e ai adhordhvadanteṣu o-aukārau tathoṣṭhayoḥ // 8.28 //
 
-8.15ab: sūryādau mantram ādāya gacched astram anusmaran
+aṃ śikhāyāṃ visargeṇa jihvāṃ saṃparikalpayet  
+dakṣiṇaskandhadordaṇḍa karāṅgulinakheṣu ca // 8.29 //
 
-8.15cd: yāgaveśmāstrasaṃśuddhaṃ viśec chucir anākulaḥ
+kavargaṃ vinyased vāme tadvac cādyam anukramāt  
+ṭatādyau pūrvavad vargau nitamborvādiṣu nyaset // 8.30 //
 
-8.16ab: tatra dvārapatīn pūjya mahāstreṇābhimantritam
+pādyaṃ pārśvadvaye pṛṣṭhe jaṭhare hṛdy anukramāt  
+tvagraktamāṃsasūtreṣu yavargaṃ parikalpayet // 8.31 //
 
-8.16cd: puṣpaṃ vinikṣiped dhyātvā jvaladvighnapraśāntaye
+śādyam asthivasāśukraprāṇakopeṣu pañcakam  
+mūrtyaṅgāni tato dattvā śivam āvāhayed budhaḥ // 8.32 //
 
-8.17ab: daśasv api tato 'streṇa dikṣu saṃkalpya rakṣaṇaṃ
+prāṇopari nyasen nābhiṃ tadūrdhve dakṣiṇāṅgulim  
+vāmakarṇaprameyotaḥ sarvasiddhipradaḥ śivaḥ // 8.33 //
 
-8.17cd: praviśed yāgasadanaṃ vahnivad vahnisaṃyutam
+sadbhāvaḥ paramo hy eṣaḥ bhairavasya mahātmanaḥ  
+aṅgāny anena kāryāṇi pūrvavat svarabhedataḥ // 8.34 //
 
-8.18ab: pūrvāsyaḥ saumyavaktro vā viśeṣanyāsam ārabhet
+mūrtiḥ sṛṣṭis tritattvaṃ ca aṣṭau mūrtyaṅgasaṃyutāḥ  
+śivaḥ sāṅgaś ca ṣoḍhaiva nyāsaḥ saṃparikīrtitaḥ // 8.35 //
 
-8.18cd: tatrādāv astramantreṇa kālānalasamatviṣā
+asyopari tataḥ śāktaṃ kuryān nyāsaṃ yathā śṛṇu  
+mūrtau parāparāṃ nyasya tadvaktrāṇi ca mālinīm // 8.36 //
 
-8.19ab: aṅguṣṭhāgrāt tanuṃ dagdhāṃ sabāhyābhyantarāṃ smaret
+parāditritayaṃ paścāc chikhāhṛtpādagaṃ nyaset  
+kavaktrakaṇṭhahṛnnābhiguhyorūpādagaṃ kramāt // 8.37 //
 
-8.19cd: vikīryamāṇaṃ tadbhasma dhyātvā kavacavāyunā
+aghoryādyaṣṭakaṃ nyasya vidyāṅgāni tu pūrvavat  
+tatas tv āvāhayec chaktiṃ sarvayoginamaskṛtām // 8.38 //
 
-8.20ab: śivabindusamākāram ātmānam anucintayet
+jīvaḥ prāṇapuṭāntasthaḥ kālānalasamadyutiḥ  
+atidīptas tu vāmāṅghribhūṣito mūrdhni bindunā // 8.39 //
 
-8.20cd: tato 'sya yojayec chaktiṃ so 'ham ity aparājitaḥ
+dakṣajānuyutaś cāyaṃ sarvamātṛgaṇānvitaḥ  
+anena prīṇitāḥ sarvā dadate vāñchitaṃ phalam // 8.40 //
 
-8.21ab: vidyāmūrtiṃ tato dadhyān mantreṇānena śāṅkari
+sadbhāvaḥ paramo hy eṣa mātṛṇāṃ paripaṭhyate  
+tasmād enāṃ japen mantrī ya icchet siddhim uttamām // 8.41 //
 
-8.21cd: daṇḍākrāntaṃ mahāprāṇaṃ daṇḍārūḍhaṃ sanābhikam
+rudraśaktisamāveśo nityam atra pratiṣṭhitaḥ  
+yasmād eṣā parāśaktir bhedenānena kīrtitā // 8.42 //
 
-8.22ab: nitambaṃ tadadhastāc ca vāmastanam adhaḥ punaḥ
+yāvatyaḥ siddhayas tantre sarvāḥ syur anayā kṛtāḥ  
+aṅgāni kalpayed asyāḥ pūrvavat svarabhedataḥ // 8.43 //
 
-8.22cd: kaṇṭhaṃ ca vāmaśikharaṃ vāmamudrāvibhūṣitam
+mūrtiḥ savaktrā śaktiś ca vidyātritaya eva ca  
+aghoryādyaṣṭakaṃ ceti tathā vidyāṅgapañcakam // 8.44 //
 
-8.23ab: bindvardhacandrakhaṃ nādaśaktibinduvibhūṣitam
+sāṅgāś caiva parā śaktir nyāsaḥ prokto .atha ṣaḍvidhaḥ  
+yāmalo 'yam ato nyāsaḥ sarvasiddhiprasiddhaye // 8.45 //
 
-8.23cd: eṣa piṇḍakaro devi navātmaka iti śrutaḥ
+vāmo vāyaṃ vidhiḥ kāryo muktimārgāvalambibhiḥ  
+varṇamantravibhedena pṛthag vā tatphalārthibhiḥ // 8.46 //
 
-8.24ab: sarvasiddhikaraś cāyaṃ sarahasyam udāhṛtaḥ
+yāvantaḥ kīrtitā bhedaiḥ śaṃbhuśaktyaṇuvācakāḥ  
+tāvatsv apy evam evāyaṃ nyāsaḥ pañcavidho mataḥ // 8.47 //
 
-8.24cd: eṣa tryarṇojjhito .adhastād dīrghaiḥ ṣaḍbhiḥ svarair yutaḥ
+kiṃ tu bāhyas tu yo yatra sa tatrāṅgasamanvitaḥ  
+ṣaṣṭhaḥ syād iti sarvatra ṣoḍhaivāyam udāhṛtaḥ // 8.48 //
 
-8.25ab: ṣaḍaṅgāni hṛdādīni jātibhedena kalpayet
+svānuṣṭhānāvirodhena bhāvābhāvavikalpanaiḥ  
+yāgadravyāṇi sarvāṇi kāryāṇi vidhivad budhaiḥ // 8.49 //
 
-8.25cd: kṣayaravalabījaiś ca dīptair binduvibhūṣitaiḥ
+tato 'rghapātram ādāya bhāvābhāvavikalpitam  
+tataś cāstrāgnisaṃdagdhaṃ śaktyambuplāvitaṃ śuci // 8.50 //
 
-8.26ab: vaktrāṇi kalpayet pūrvam ūrdhvavaktrāditaḥ kramāt
+kartavyā yasya saṃśuddhir anyasyāpy atra vastunaḥ  
+tasyānenaiva mārgeṇa prakartavyā vijānatā // 8.51 //
 
-8.26cd: pratyaṅgavidhisiddhyarthaṃ lalāṭādiṣv atho nyaset
+na cāsaṃśodhitaṃ vastu kiñcid apy atra kalpayet  
+tena śuddhaṃ tu sarvaṃ yad aśuddham api tac chuci // 8.52 //
 
-8.27ab: a lalāṭe dvitīyaṃ ca vaktre saṃparikalpayet
+tad ambunā samāpūrya ṣaḍbhir aṅgaiḥ samarpya ca  
+amṛtīkṛtya sarvāṇi tena dravyāṇi śodhayet // 8.53 //
 
-8.27cd: i ī netradvaye dattvā u ū karṇadvaye nyaset
+ātmānaṃ pūjayitvā tu kuryād antaḥkṛtiṃ yathā  
+tathā te kathayiṣyāmi sarvayogigaṇārcite // 8.54 //
 
-8.28ab: ṛ .R nāsāpuṭe tadvad ḷ .L gaṇḍadvaye tathā
+ādāvauāv ādhāraśaktiṃ tu nābhyadhaś caturaṅgulām  
+dharāṃ surodaṃ potaṃ ca kandaś ceti catuṣṭayam // 8.55 //
 
-8.28cd: e ai adhordhvadanteṣu o-aukārau tathoṣṭhayoḥ
+ekaikāṅgulam etat syāc chūlasyāmalasārakam  
+tato nālam anantākhyaṃ daṇḍam asya prakalpayet // 8.56 //
 
-8.29ab: aṃ śikhāyāṃ visargeṇa jihvāṃ saṃparikalpayet
+lambikāvadhitaś cātra śūlordhvaṃ granthir iṣyate  
+abhittvainaṃ mahādevi pāśajālamahārṇavam // 8.57 //
 
-8.29cd: dakṣiṇaskandhadordaṇḍa karāṅgulinakheṣu ca
+na sa yogam avāpnoti śivena saha mānavaḥ  
+dharmaṃ jñānaṃ ca vairāgyam aiśvaryaṃ ca catuṣṭayam // 8.58 //
 
-8.30ab: kavargaṃ vinyased vāme tadvac cādyam anukramāt
+koṇeṣu cintayen mantrī āgneyādiṣv anukramāt  
+gātrakāṇāṃ catuṣkaṃ ca dikṣu pūrvādiṣu smaret // 8.59 //
 
-8.30cd: ṭatādyau pūrvavad vargau nitamborvādiṣu nyaset
+granther ūrdhvaṃ triśūlādho bhavitavyā catuṣkikā  
+vidyātattvaṃ tad evāhuś chadanatrayasaṃyutam // 8.60 //
 
-8.31ab: pādyaṃ pārśvadvaye pṛṣṭhe jaṭhare hṛdy anukramāt
+kakhalambikayor madhye tat tattvam anucintayet  
+padmākṛti kakhatattvam aiśvaraṃ cintayed budhaḥ // 8.61 //
 
-8.31cd: tvagraktamāṃsasūtreṣu yavargaṃ parikalpayet
+karṇikākesaropetaṃ sabījaṃ vikasat sitam  
+pūrvapatrāditaḥ paścād vāmādinavakaṃ nyaset // 8.62 //
 
-8.32ab: śādyam asthivasāśukraprāṇakopeṣu pañcakam
+vāmā jyeṣṭhā ca raudrī ca kālī ceti tathā parā  
+kalavikaraṇī caiva balavikaraṇī tathā // 8.63 //
 
-8.32cd: mūrtyaṅgāni tato dattvā śivam āvāhayed budhaḥ
+balapramathanī cānyā sarvabhūtadamany api  
+manonmanī ca madhye 'pi bhānumārgeṇa vinyaset // 8.64 //
 
-8.33ab: prāṇopari nyasen nābhiṃ tadūrdhve dakṣiṇāṅgulim
+vibhvādinavakaṃ cānyad vilomāt parikalpayet  
+vibhur jñānī kriyā cecchā vāgīśī jvālinī tathā // 8.65 //
 
-8.33cd: vāmakarṇaprameyotaḥ sarvasiddhipradaḥ śivaḥ
+vāmā jyeṣṭhā ca raudrī ca sarvāḥ kālānalaprabhāḥ  
+brahmaviṣṇuharāḥ pūrvaṃ ye śāktāḥ pratipāditāḥ // 8.66 //
 
-8.34ab: sadbhāvaḥ paramo hy eṣaḥ bhairavasya mahātmanaḥ
+dalakesaramadhyasthā maṇḍalānāṃ ta īśvarāḥ  
+dhvani [?] cārkenduvahnīnāṃ saṃjñeyā paribhāvayet // 8.67 //
 
-8.34cd: aṅgāny anena kāryāṇi pūrvavat svarabhedataḥ
+īśvaraṃ ca mahāpretaṃ prahasantaṃ sacetanam  
+kālāgnikoṭivapuṣam ity evaṃ sarvam āsanam // 8.68 //
 
-8.35ab: mūrtiḥ sṛṣṭis tritattvaṃ ca aṣṭau mūrtyaṅgasaṃyutāḥ
+tasya nābhyutthitaṃ śaktiśūlaśṛṅgatrayaṃ smaret  
+kakhatrayeṇa niryātaṃ dvādaśāntāvasānakam // 8.69 //
 
-8.35cd: śivaḥ sāṅgaś ca ṣoḍhaiva nyāsaḥ saṃparikīrtitaḥ
+cintayet tasya śṛṅgeṣu śāktaṃ padmatrayaṃ tataḥ  
+sarvādhiṣṭhāyakaṃ śuklamām ity etat paramāsanam // 8.70 //
 
-8.36ab: asyopari tataḥ śāktaṃ kuryān nyāsaṃ yathā śṛṇu
+tatropari tato mūrtiṃ vidyākhyām anucintayet  
+ātmākhyāṃ ca tatas tasyāṃ pūrvanyāsaṃ śivātmakam // 8.71 //
 
-8.36cd: mūrtau parāparāṃ nyasya tadvaktrāṇi ca mālinīm
+tato madhye parāṃ śaktiṃ dakṣiṇottarayor dvayam  
+parāparāṃ svarūpeṇa raktavarṇāṃ mahābalām // 8.72 //
 
-8.37ab: parāditritayaṃ paścāc chikhāhṛtpādagaṃ nyaset
+icchārūpadharāṃ dhyātvā kiṃ cid ugrāṃ na bhīṣaṇām  
+aparāṃ vāmaśṛṅge tu bhīṣaṇāṃ kṛṣṇapiṅgalām // 8.73 //
 
-8.37cd: kavaktrakaṇṭhahṛnnābhiguhyorūpādagaṃ kramāt
+icchārūpadharāṃ devīṃ praṇatārtivināśinīm  
+parāṃ cāpyāyanīṃ devīṃ candrakoṭyayutaprabhām // 8.74 //
 
-8.38ab: aghoryādyaṣṭakaṃ nyasya vidyāṅgāni tu pūrvavat
+ṣaḍvidhe 'pi kṛte śākte mūrtyādāv api cintayet  
+vidyāṅgapañcakaṃ paścād āgneyyādiṣu vinyaset // 8.75 //
 
-8.38cd: tatas tv āvāhayec chaktiṃ sarvayoginamaskṛtām
+agnīśarakṣovāyūnāṃ dakṣiṇe ca yathākrama  
+śaktyaṅgāni śivāṅgāni tathaiva vidhinā smaret // 8.76 //
 
-8.39ab: jīvaḥ prāṇapuṭāntasthaḥ kālānalasamadyutiḥ
+kiṃ tu śakrādidikṣv astramantraṃ madhye ca locanam  
+aghorādyaṣṭakaṃ dhyāyed aghoryādyaṣṭakānvitam // 8.77 //
 
-8.39cd: atidīptas tu vāmāṅghribhūṣito mūrdhni bindunā
+sarvāsām āvṛtatvena lokapālāṃś ca bāhyataḥ  
+sāstrān svamantraiḥ saṃcintya japaṃ paścāt samārabhet // 8.78 //
 
-8.40ab: dakṣajānuyutaś cāyaṃ sarvamātṛgaṇānvitaḥ
+svarūpe tallayo bhūtvā ekaikāṃ daśadhā smaret  
+jvalatpāvakasaṃkāśāṃ dhyātvā svāhāntam uccaret // 8.79 //
 
-8.40cd: anena prīṇitāḥ sarvā dadate vāñchitaṃ phalam
+sakṛd ekaikaśo mantrī homakarmaprasiddhaye  
+ity eva mānaso yāgaḥ kathitaḥ sāmudāyikaḥ // 8.80 //
 
-8.41ab: sadbhāvaḥ paramo hy eṣa mātṛṇāṃ paripaṭhyate
+etat triśūlam uddiṣṭam ekadaṇḍaṃ triśaktikam  
+ittham etad avijñāya śaktiśūlaṃ varānane // 8.81 //
 
-8.41cd: tasmād enāṃ japen mantrī ya icchet siddhim uttamām
+baddhvāpi khecarīṃ mudrāṃ notpatayaty avanītalāt  
+ity etac chāmbhavaṃ proktam aṣṭāntaṃ śāktam iṣyate // 8.82 //
 
-8.42ab: rudraśaktisamāveśo nityam atra pratiṣṭhitaḥ
+turyāntam āṇavaṃ vidyād iti śūlatrayaṃ matam  
+pṛthag yāgavidhānena śakticakraṃ vicintayet // 8.83 //
 
-8.42cd: yasmād eṣā parāśaktir bhedenānena kīrtitā
+tenāpi khecarīṃ baddhvā tyajaty evaṃ mahītalam  
+tato 'bhimantrya dhānyāni mahāstreṇa trisaptadhā // 8.84 //
 
-8.43ab: yāvatyaḥ siddhayas tantre sarvāḥ syur anayā kṛtāḥ
+nikṣiped dikṣu sarvāsu jvalatpāvakavat smaret  
+nirvighnaṃ tad gṛhaṃ dhyātvā saṃhṛtyeśadiśaṃ nayet // 8.85 //
 
-8.43cd: aṅgāni kalpayed asyāḥ pūrvavat svarabhedataḥ
+pañcagavyaṃ tataḥ kuryād vadanaiḥ pañcabhir budhaḥ  
+gomūtraṃ gomayaṃ caiva kṣīraṃ dadhi ghṛtaṃ tathā // 8.86 //
 
-8.44ab: mūrtiḥ savaktrā śaktiś ca vidyātritaya eva ca
+mantrayed ūrdhvaparyantaiḥ ṣaḍaṅgena kuśodakam  
+mudre dravyāmṛtaṃ baddhvā tattvaṃ tasya vicintayet // 8.87 //
 
-8.44cd: aghoryādyaṣṭakaṃ ceti tathā vidyāṅgapañcakam
+tena saṃprokṣayed bhūmiṃ svalpenānyannidhāpayet  
+vāstuyāgaṃ tataḥ kuryān mālinyuccārayogataḥ // 8.88 //
 
-8.45ab: sāṅgāś caiva parā śaktir nyāsaḥ prokto .atha ṣaḍvidhaḥ
+puṣpair añjalim āpūrya phakārādi samuccaret  
+dhyātvā śaktyantam adhvānaṃ nakārānte vinikṣipet // 8.89 //
 
-8.45cd: yāmalo 'yam ato nyāsaḥ sarvasiddhiprasiddhaye
+gandhadhūpādikaṃ dattvā gaṇeśānaṃ prapūjayet  
+ṣaḍuttham āsanaṃ nyasya praṇavena tatopari // 8.90 //
 
-8.46ab: vāmo vāyaṃ vidhiḥ kāryo muktimārgāvalambibhiḥ
+gām ity anena vighneśaṃ gandhapuṣpādibhir yajet  
+asyāṅgāni gakāreṇa ṣaḍdīrghasvarayogataḥ // 8.91 //
 
-8.46cd: varṇamantravibhedena pṛthag vā tatphalārthibhiḥ
+trinetraṃ muditaṃ dhyātvā gajāsyaṃ vāmanākṛtim  
+visarjya siddhikāmas tu mahāstram anupūjayet // 8.92 //
 
-8.47ab: yāvantaḥ kīrtitā bhedaiḥ śaṃbhuśaktyaṇuvācakāḥ
+dattvānantaṃ tathā dharmaṃ jñānaṃ vairāgyam eva ca  
+aiśvaryaṃ karṇikāṃ ceti ṣaḍuttham idam āsanam // 8.93 //
 
-8.47cd: tāvatsv apy evam evāyaṃ nyāsaḥ pañcavidho mataḥ
+asyopari nyased dhyātvā khaḍgakheṭakadhāriṇam  
+vikarālaṃ mahādaṃṣṭraṃ mahograṃ bhrūkuṭīmukham // 8.94 //
 
-8.48ab: kiṃ tu bāhyas tu yo yatra sa tatrāṅgasamanvitaḥ
+svāṅgaṣaṭkasamopetaṃ diṅmātṛparivāritam  
+svārṇair evāṅgaṣaṭkaṃ tu phaṭkāraparidīpitam // 8.95 //
 
-8.48cd: ṣaṣṭhaḥ syād iti sarvatra ṣoḍhaivāyam udāhṛtaḥ
+tadrūpam eva saṃcintya tato mātraṣṭakaṃ yajet  
+indrāṇīṃ pūrvapatre tu savajrāṃ yugapat smaret // 8.96 //
 
-8.49ab: svānuṣṭhānāvirodhena bhāvābhāvavikalpanaiḥ
+āgneyiṃ śaktihastāṃ tu yāmyāṃ daṇḍakarāṃ tataḥ  
+nairṛtīṃ varuṇānīṃ ca vāyavīṃ ca vicakṣaṇaḥ // 8.97 //
 
-8.49cd: yāgadravyāṇi sarvāṇi kāryāṇi vidhivad budhaiḥ
+khaḍgapāśadhvajair yuktāṃ cintayed yugapat priye  
+kauverīṃ mudgarakarām īśānīṃ śūlasaṃyutām // 8.98 //
 
-8.50ab: tato 'rghapātram ādāya bhāvābhāvavikalpitam
+gandhapuṣpādibhiḥ pūjya svatantre homam ācaret  
+ādau ca kalaśaṃ kuryāt sahasrādhikamantritam // 8.99 //
 
-8.50cd: tataś cāstrāgnisaṃdagdhaṃ śaktyambuplāvitaṃ śuci
+sahasraṃ homayet tatra tato japtvā visarjayet  
+śatam aṣṭottaraṃ pūrṇaṃ paścād yajanam ārabhet // 8.100 //
 
-8.51ab: kartavyā yasya saṃśuddhir anyasyāpy atra vastunaḥ
+tatrādau kumbham ādāya hemādimayam avraṇam  
+sarvamantrauṣadhīgarbhaṃ gandhāmbuparipūritam // 8.101 //
 
-8.51cd: tasyānenaiva mārgeṇa prakartavyā vijānatā
+cūtapallavavaktraṃ ca sraksūtrasitakaṇṭhakam  
+rakṣoghnatilakākrāntaṃ sitavastrayugāvṛtam // 8.102 //
 
-8.52ab: na cāsaṃśodhitaṃ vastu kiñcid apy atra kalpayet
+śatāṣṭottarasaṃjaptaṃ mūlamantraprapūjitam  
+vārdhāny api tathābhūtā kiṃ tu sāstreṇa pūjitā // 8.103 //
 
-8.52cd: tena śuddhaṃ tu sarvaṃ yad aśuddham api tac chuci
+vikirair āsanaṃ dattvā pūrvoktaṃ tu vicakṣaṇaḥ  
+indrādīn pūjayet paścāt svadikṣu proktasasvaraiḥ // 8.104 //
 
-8.53ab: tad ambunā samāpūrya ṣaḍbhir aṅgaiḥ samarpya ca
+avicchinnāṃ tato dhārāṃ vārdhānyā pratipādayet  
+bhrāmayet kalaśaṃ paścād brūyal lokeśvarān idam // 8.105 //
 
-8.53cd: amṛtīkṛtya sarvāṇi tena dravyāṇi śodhayet
+bho bhoḥ śakra tvayā svasyāṃ diśi vighnapraśāntaye  
+sāvadhānena karmāntaṃ bhavitavyaṃ śivājñayā // 8.106 //
 
-8.54ab: ātmānaṃ pūjayitvā tu kuryād antaḥkṛtiṃ yathā
+nītvā tatrāsane pūrvaṃ mūrtibhūtaṃ ghaṭaṃ nyaset  
+tasya dakṣiṇadigbhāge vārdhānīṃ viniveśayet // 8.107 //
 
-8.54cd: tathā te kathayiṣyāmi sarvayogigaṇārcite
+ātmamūrtyādipūjyāntaṃ kumbhe vinyasya mantravit  
+gandhapuṣpādibhiḥ pūjya vārdhānyāṃ pūjayed imam // 8.108 //
 
-8.55ab: ādāvauāv ādhāraśaktiṃ tu nābhyadhaś caturaṅgulām
+gandhair maṇḍalakaṃ kṛtvā brahmasthāne vicakṣanaḥ  
+tatra saṃpūjayet ṣaṭkaṃ trikaṃ vāpy ekam eva vā // 8.109 //
 
-8.55cd: dharāṃ surodaṃ potaṃ ca kandaś ceti catuṣṭayam
+kuṇḍasyollekhanaṃ lekhaḥ kuṭṭanaṃ copalepanam  
+catuṣpathākṣavāṭaṃ ca vajrasaṃsthāpanaṃ tathā // 8.110 //
 
-8.56ab: ekaikāṅgulam etat syāc chūlasyāmalasārakam
+kuśāstaraṇaparidhiviṣṭarāṇāṃ ca kalpanam  
+sarvam astreṇa kūrvīta vidyām oṃ hrīm iti nyaset // 8.111 //
 
-8.56cd: tato nālam anantākhyaṃ daṇḍam asya prakalpayet
+śivam om iti vinyasya saṃpūjya dvitayaṃ punaḥ  
+tāmrapātre śarāve vā ānayej jātavedasam // 8.112 //
 
-8.57ab: lambikāvadhitaś cātra śūlordhvaṃ granthir iṣyate
+śivaśukram iti dhyātvā vidyāyonau vinikṣipet  
+tatas tv āhūtayaḥ pañca vidyāṅgair eva homayet // 8.113 //
 
-8.57cd: abhittvainaṃ mahādevi pāśajālamahārṇavam
+jananādi tataḥ karma sarvam evaṃkṛte kṛtam  
+parāparām anusmṛtya dadyāt pūrṇāhutiṃ punaḥ // 8.114 //
 
-8.58ab: na sa yogam avāpnoti śivena saha mānavaḥ
+saṃpūjya mātaraṃ vahneḥ pitaraṃ ca visarjayet  
+carvādisādhanāyāgniṃ samuddhṛtya tataḥ punaḥ // 8.115 //
 
-8.58cd: dharmaṃ jñānaṃ ca vairāgyam aiśvaryaṃ ca catuṣṭayam
+jvalitasyāthavā vahneś citiṃ vāmena vāyunā  
+ākṛṣya hṛdi saṃkumbhya dakṣiṇena punaḥ kṣipet // 8.116 //
 
-8.59ab: koṇeṣu cintayen mantrī āgneyādiṣv anukramāt
+pūrṇāṃ ca pūrvavad dadyāc chivāgner aparo vidhiḥ  
+śivarūpaṃ tam ālokya tasyātmāntaḥkṛtiḥ kramāt // 8.117 //
 
-8.59cd: gātrakāṇāṃ catuṣkaṃ ca dikṣu pūrvādiṣu smaret
+kuryād antaḥkṛtiṃ mantrī tato homaṃ samārabhet  
+mūlaṃ śatena saṃtarpya tadaṅgāni ṣaḍaṅgataḥ // 8.118 //
 
-8.60ab: granther ūrdhvaṃ triśūlādho bhavitavyā catuṣkikā
+śeṣāṇāṃ mantrajātīnāṃ daśāṃśenaiva tarpaṇam  
+tataḥ praveśayec chiṣyāñ śucīn snātānupoṣitān // 8.119 //
 
-8.60cd: vidyātattvaṃ tad evāhuś chadanatrayasaṃyutam
+praṇamya devadeveśaṃ catuṣṭayagataṃ kramāt  
+pañcagavyaṃ caruṃ dadyād dantadhāvanam eva ca // 8.120 //
 
-8.61ab: kakhalambikayor madhye tat tattvam anucintayet
+hṛdayena caroḥ siddhir yājñikaiḥ kṣīrataṇḍulaiḥ  
+saṃpātaṃ saptabhir mantrais tataḥ ṣaḍbhāgabhājitam // 8.121 //
 
-8.61cd: padmākṛti kakhatattvam aiśvaraṃ cintayed budhaḥ
+śivāgniguruśiṣyāṇāṃ vārdhānīkumbhayoḥ samam  
+dantakāṣṭhaṃ tato dadyāt kṣīravṛkṣasamudbhavam // 8.122 //
 
-8.62ab: karṇikākesaropetaṃ sabījaṃ vikasat sitam
+tasya pātaḥ śubhaḥ prācīsaumyaiśāpy ordhvadiggataḥ  
+aśubho 'nyatra tatrāpi homo 'ṣṭaśatiko bhavet // 8.123 //
 
-8.62cd: pūrvapatrāditaḥ paścād vāmādinavakaṃ nyaset
+bahiḥkarma tataḥ kuryād dikṣu sarvāsu daiśikaḥ  
+oṃ kṣaḥ kṣaḥ sarvabhūtebhyaḥ svāheti manunāmunā // 8.124 //
 
-8.63ab: vāmā jyeṣṭhā ca raudrī ca kālī ceti tathā parā
+samācamya kṛtanyāsaḥ samabhyarcya ca śaṅkaram  
+[lacuna] gṛhe śuciḥ // 8.125 //
 
-8.63cd: kalavikaraṇī caiva balavikaraṇī tathā
+nyāsaṃ kṛtvā tu śiṣyāṇām ātmanaś ca viśeṣataḥ  
+prabhāte nityakarmādi kṛtvā svapnaṃ vicārayet // 8.126 //
 
-8.64ab: balapramathanī cānyā sarvabhūtadamany api
+śubhaṃ prakāśayet teṣāṃ aśubhe homam ācaret  
+tataḥ puṣpaphalādīnāṃ suveśābharaṇāḥ striyaḥ // 8.127 //
 
-8.64cd: manonmanī ca madhye 'pi bhānumārgeṇa vinyaset
+āpaduttaraṇaṃ caiva śubhadeśāvarohaṇam  
+madyapānaṃ śiraśchedam āmamāṃsasya bhakṣaṇam // 8.128 //
 
-8.65ab: vibhvādinavakaṃ cānyad vilomāt parikalpayet
+devatādarśanaṃ sākṣāt tathā viṣṭānulepanam  
+evaṃvidhaṃ śubhaṃ dṛṣṭvā siddhiṃ prāpnoty abhīpsitām // 8.129 //
 
-8.65cd: vibhur jñānī kriyā cecchā vāgīśī jvālinī tathā
+etad evānyathābhūtaṃ duḥsvapna iti kīrtyate  
+pakvamāṃsāśanābhyaṅgagartādipatanādikam // 8.130 //
 
-8.66ab: vāmā jyeṣṭhā ca raudrī ca sarvāḥ kālānalaprabhāḥ
+tantroktāṃ niṣkṛtiṃ kṛtvā dvijatvāpādanaṃ tataḥ  
+devāgnigurudevīnāṃ pūjāṃ kṛtvā sadā budhaḥ // 8.131 //
 
-8.66cd: brahmaviṣṇuharāḥ pūrvaṃ ye śāktāḥ pratipāditāḥ
+eteṣām anivedyaiva na kiṃ cid api bhakṣayet  
+devadravyaṃ gurudravyaṃ caṇḍīdravyaṃ ca varjayet // 8.132 //
 
-8.67ab: dalakesaramadhyasthā maṇḍalānāṃ ta īśvarāḥ
+niṣphalaṃ naiva ceṣṭeta muhūrtam api mantravit  
+yogābhyāsarato bhūyān mantrābhyāsarato 'pi vā // 8.133 //
 
-8.67cd: dhvani [?] cārkenduvahnīnāṃ saṃjñeyā paribhāvayet
+ity evam ādisamayāñ śrāvayitvā visarjayet  
+devadevaṃ tataḥ snānaṃ śiṣyāṇām ātmano 'pi vā // 8.134 //
 
-8.68ab: īśvaraṃ ca mahāpretaṃ prahasantaṃ sacetanam
-
-8.68cd: kālāgnikoṭivapuṣam ity evaṃ sarvam āsanam
-
-8.69ab: tasya nābhyutthitaṃ śaktiśūlaśṛṅgatrayaṃ smaret
-
-8.69cd: kakhatrayeṇa niryātaṃ dvādaśāntāvasānakam
-
-8.70ab: cintayet tasya śṛṅgeṣu śāktaṃ padmatrayaṃ tataḥ
-
-8.70cd: sarvādhiṣṭhāyakaṃ śuklamām ity etat paramāsanam
-
-8.71ab: tatropari tato mūrtiṃ vidyākhyām anucintayet
-
-8.71cd: ātmākhyāṃ ca tatas tasyāṃ pūrvanyāsaṃ śivātmakam
-
-8.72ab: tato madhye parāṃ śaktiṃ dakṣiṇottarayor dvayam
-
-8.72cd: parāparāṃ svarūpeṇa raktavarṇāṃ mahābalām
-
-8.73ab: icchārūpadharāṃ dhyātvā kiṃ cid ugrāṃ na bhīṣaṇām
-
-8.73cd: aparāṃ vāmaśṛṅge tu bhīṣaṇāṃ kṛṣṇapiṅgalām
-
-8.74ab: icchārūpadharāṃ devīṃ praṇatārtivināśinīm
-
-8.74cd: parāṃ cāpyāyanīṃ devīṃ candrakoṭyayutaprabhām
-
-8.75ab: ṣaḍvidhe 'pi kṛte śākte mūrtyādāv api cintayet
-
-8.75cd: vidyāṅgapañcakaṃ paścād āgneyyādiṣu vinyaset
-
-8.76ab: agnīśarakṣovāyūnāṃ dakṣiṇe ca yathākrama
-
-8.76cd: śaktyaṅgāni śivāṅgāni tathaiva vidhinā smaret
-
-8.77ab: kiṃ tu śakrādidikṣv astramantraṃ madhye ca locanam
-
-8.77cd: aghorādyaṣṭakaṃ dhyāyed aghoryādyaṣṭakānvitam
-
-8.78ab: sarvāsām āvṛtatvena lokapālāṃś ca bāhyataḥ
-
-8.78cd: sāstrān svamantraiḥ saṃcintya japaṃ paścāt samārabhet
-
-8.79ab: svarūpe tallayo bhūtvā ekaikāṃ daśadhā smaret
-
-8.79cd: jvalatpāvakasaṃkāśāṃ dhyātvā svāhāntam uccaret
-
-8.80ab: sakṛd ekaikaśo mantrī homakarmaprasiddhaye
-
-8.80cd: ity eva mānaso yāgaḥ kathitaḥ sāmudāyikaḥ
-
-8.81ab: etat triśūlam uddiṣṭam ekadaṇḍaṃ triśaktikam
-
-8.81cd: ittham etad avijñāya śaktiśūlaṃ varānane
-
-8.82ab: baddhvāpi khecarīṃ mudrāṃ notpatayaty avanītalāt
-
-8.82cd: ity etac chāmbhavaṃ proktam aṣṭāntaṃ śāktam iṣyate
-
-8.83ab: turyāntam āṇavaṃ vidyād iti śūlatrayaṃ matam
-
-8.83cd: pṛthag yāgavidhānena śakticakraṃ vicintayet
-
-8.84ab: tenāpi khecarīṃ baddhvā tyajaty evaṃ mahītalam
-
-8.84cd: tato 'bhimantrya dhānyāni mahāstreṇa trisaptadhā
-
-8.85ab: nikṣiped dikṣu sarvāsu jvalatpāvakavat smaret
-
-8.85cd: nirvighnaṃ tad gṛhaṃ dhyātvā saṃhṛtyeśadiśaṃ nayet
-
-8.86ab: pañcagavyaṃ tataḥ kuryād vadanaiḥ pañcabhir budhaḥ
-
-8.86cd: gomūtraṃ gomayaṃ caiva kṣīraṃ dadhi ghṛtaṃ tathā
-
-8.87ab: mantrayed ūrdhvaparyantaiḥ ṣaḍaṅgena kuśodakam
-
-8.87cd: mudre dravyāmṛtaṃ baddhvā tattvaṃ tasya vicintayet
-
-8.88ab: tena saṃprokṣayed bhūmiṃ svalpenānyannidhāpayet
-
-8.88cd: vāstuyāgaṃ tataḥ kuryān mālinyuccārayogataḥ
-
-8.89ab: puṣpair añjalim āpūrya phakārādi samuccaret
-
-8.89cd: dhyātvā śaktyantam adhvānaṃ nakārānte vinikṣipet
-
-8.90ab: gandhadhūpādikaṃ dattvā gaṇeśānaṃ prapūjayet
-
-8.90cd: ṣaḍuttham āsanaṃ nyasya praṇavena tatopari
-
-8.91ab: gām ity anena vighneśaṃ gandhapuṣpādibhir yajet
-
-8.91cd: asyāṅgāni gakāreṇa ṣaḍdīrghasvarayogataḥ
-
-8.92ab: trinetraṃ muditaṃ dhyātvā gajāsyaṃ vāmanākṛtim
-
-8.92cd: visarjya siddhikāmas tu mahāstram anupūjayet
-
-8.93ab: dattvānantaṃ tathā dharmaṃ jñānaṃ vairāgyam eva ca
-
-8.93cd: aiśvaryaṃ karṇikāṃ ceti ṣaḍuttham idam āsanam
-
-8.94ab: asyopari nyased dhyātvā khaḍgakheṭakadhāriṇam
-
-8.94cd: vikarālaṃ mahādaṃṣṭraṃ mahograṃ bhrūkuṭīmukham
-
-8.95ab: svāṅgaṣaṭkasamopetaṃ diṅmātṛparivāritam
-
-8.95cd: svārṇair evāṅgaṣaṭkaṃ tu phaṭkāraparidīpitam
-
-8.96ab: tadrūpam eva saṃcintya tato mātraṣṭakaṃ yajet
-
-8.96cd: indrāṇīṃ pūrvapatre tu savajrāṃ yugapat smaret
-
-8.97ab: āgneyiṃ śaktihastāṃ tu yāmyāṃ daṇḍakarāṃ tataḥ
-
-8.97cd: nairṛtīṃ varuṇānīṃ ca vāyavīṃ ca vicakṣaṇaḥ
-
-8.98ab: khaḍgapāśadhvajair yuktāṃ cintayed yugapat priye
-
-8.98cd: kauverīṃ mudgarakarām īśānīṃ śūlasaṃyutām
-
-8.99ab: gandhapuṣpādibhiḥ pūjya svatantre homam ācaret
-
-8.99cd: ādau ca kalaśaṃ kuryāt sahasrādhikamantritam
-
-8.100ab: sahasraṃ homayet tatra tato japtvā visarjayet
-
-8.100cd: śatam aṣṭottaraṃ pūrṇaṃ paścād yajanam ārabhet
-
-8.101ab: tatrādau kumbham ādāya hemādimayam avraṇam
-
-8.101cd: sarvamantrauṣadhīgarbhaṃ gandhāmbuparipūritam
-
-8.102ab: cūtapallavavaktraṃ ca sraksūtrasitakaṇṭhakam
-
-8.102cd: rakṣoghnatilakākrāntaṃ sitavastrayugāvṛtam
-
-8.103ab: śatāṣṭottarasaṃjaptaṃ mūlamantraprapūjitam
-
-8.103cd: vārdhāny api tathābhūtā kiṃ tu sāstreṇa pūjitā
-
-8.104ab: vikirair āsanaṃ dattvā pūrvoktaṃ tu vicakṣaṇaḥ
-
-8.104cd: indrādīn pūjayet paścāt svadikṣu proktasasvaraiḥ
-
-8.105ab: avicchinnāṃ tato dhārāṃ vārdhānyā pratipādayet
-
-8.105cd: bhrāmayet kalaśaṃ paścād brūyal lokeśvarān idam
-
-8.106ab: bho bhoḥ śakra tvayā svasyāṃ diśi vighnapraśāntaye
-
-8.106cd: sāvadhānena karmāntaṃ bhavitavyaṃ śivājñayā
-
-8.107ab: nītvā tatrāsane pūrvaṃ mūrtibhūtaṃ ghaṭaṃ nyaset
-
-8.107cd: tasya dakṣiṇadigbhāge vārdhānīṃ viniveśayet
-
-8.108ab: ātmamūrtyādipūjyāntaṃ kumbhe vinyasya mantravit
-
-8.108cd: gandhapuṣpādibhiḥ pūjya vārdhānyāṃ pūjayed imam
-
-8.109ab: gandhair maṇḍalakaṃ kṛtvā brahmasthāne vicakṣanaḥ
-
-8.109cd: tatra saṃpūjayet ṣaṭkaṃ trikaṃ vāpy ekam eva vā
-
-8.110ab: kuṇḍasyollekhanaṃ lekhaḥ kuṭṭanaṃ copalepanam
-
-8.110cd: catuṣpathākṣavāṭaṃ ca vajrasaṃsthāpanaṃ tathā
-
-8.111ab: kuśāstaraṇaparidhiviṣṭarāṇāṃ ca kalpanam
-
-8.111cd: sarvam astreṇa kūrvīta vidyām oṃ hrīm iti nyaset
-
-8.112ab: śivam om iti vinyasya saṃpūjya dvitayaṃ punaḥ
-
-8.112cd: tāmrapātre śarāve vā ānayej jātavedasam
-
-8.113ab: śivaśukram iti dhyātvā vidyāyonau vinikṣipet
-
-8.113cd: tatas tv āhūtayaḥ pañca vidyāṅgair eva homayet
-
-8.114ab: jananādi tataḥ karma sarvam evaṃkṛte kṛtam
-
-8.114cd: parāparām anusmṛtya dadyāt pūrṇāhutiṃ punaḥ
-
-8.115ab: saṃpūjya mātaraṃ vahneḥ pitaraṃ ca visarjayet
-
-8.115cd: carvādisādhanāyāgniṃ samuddhṛtya tataḥ punaḥ
-
-8.116ab: jvalitasyāthavā vahneś citiṃ vāmena vāyunā
-
-8.116cd: ākṛṣya hṛdi saṃkumbhya dakṣiṇena punaḥ kṣipet
-
-8.117ab: pūrṇāṃ ca pūrvavad dadyāc chivāgner aparo vidhiḥ
-
-8.117cd: śivarūpaṃ tam ālokya tasyātmāntaḥkṛtiḥ kramāt
-
-8.118ab: kuryād antaḥkṛtiṃ mantrī tato homaṃ samārabhet
-
-8.118cd: mūlaṃ śatena saṃtarpya tadaṅgāni ṣaḍaṅgataḥ
-
-8.119ab: śeṣāṇāṃ mantrajātīnāṃ daśāṃśenaiva tarpaṇam
-
-8.119cd: tataḥ praveśayec chiṣyāñ śucīn snātānupoṣitān
-
-8.120ab: praṇamya devadeveśaṃ catuṣṭayagataṃ kramāt
-
-8.120cd: pañcagavyaṃ caruṃ dadyād dantadhāvanam eva ca
-
-8.121ab: hṛdayena caroḥ siddhir yājñikaiḥ kṣīrataṇḍulaiḥ
-
-8.121cd: saṃpātaṃ saptabhir mantrais tataḥ ṣaḍbhāgabhājitam
-
-8.122ab: śivāgniguruśiṣyāṇāṃ vārdhānīkumbhayoḥ samam
-
-8.122cd: dantakāṣṭhaṃ tato dadyāt kṣīravṛkṣasamudbhavam
-
-8.123ab: tasya pātaḥ śubhaḥ prācīsaumyaiśāpy ordhvadiggataḥ
-
-8.123cd: aśubho 'nyatra tatrāpi homo 'ṣṭaśatiko bhavet
-
-8.124ab: bahiḥkarma tataḥ kuryād dikṣu sarvāsu daiśikaḥ
-
-8.124cd: oṃ kṣaḥ kṣaḥ sarvabhūtebhyaḥ svāheti manunāmunā
-
-8.125ab: samācamya kṛtanyāsaḥ samabhyarcya ca śaṅkaram
-
-8.125cd: [lacuna] gṛhe śuciḥ
-
-8.126ab: nyāsaṃ kṛtvā tu śiṣyāṇām ātmanaś ca viśeṣataḥ
-
-8.126cd: prabhāte nityakarmādi kṛtvā svapnaṃ vicārayet
-
-8.127ab: śubhaṃ prakāśayet teṣāṃ aśubhe homam ācaret
-
-8.127cd: tataḥ puṣpaphalādīnāṃ suveśābharaṇāḥ striyaḥ
-
-8.128ab: āpaduttaraṇaṃ caiva śubhadeśāvarohaṇam
-
-8.128cd: madyapānaṃ śiraśchedam āmamāṃsasya bhakṣaṇam
-
-8.129ab: devatādarśanaṃ sākṣāt tathā viṣṭānulepanam
-
-8.129cd: evaṃvidhaṃ śubhaṃ dṛṣṭvā siddhiṃ prāpnoty abhīpsitām
-
-8.130ab: etad evānyathābhūtaṃ duḥsvapna iti kīrtyate
-
-8.130cd: pakvamāṃsāśanābhyaṅgagartādipatanādikam
-
-8.131ab: tantroktāṃ niṣkṛtiṃ kṛtvā dvijatvāpādanaṃ tataḥ
-
-8.131cd: devāgnigurudevīnāṃ pūjāṃ kṛtvā sadā budhaḥ
-
-8.132ab: eteṣām anivedyaiva na kiṃ cid api bhakṣayet
-
-8.132cd: devadravyaṃ gurudravyaṃ caṇḍīdravyaṃ ca varjayet
-
-8.133ab: niṣphalaṃ naiva ceṣṭeta muhūrtam api mantravit
-
-8.133cd: yogābhyāsarato bhūyān mantrābhyāsarato 'pi vā
-
-8.134ab: ity evam ādisamayāñ śrāvayitvā visarjayet
-
-8.134cd: devadevaṃ tataḥ snānaṃ śiṣyāṇām ātmano 'pi vā
-
-8.135ab: kārayec chivakumbhena sarvaduṣkṛtahāriṇā
-
-8.135cd: ity etat sāmayaṃ karma samāsāt parikīrtitam
+kārayec chivakumbhena sarvaduṣkṛtahāriṇā  
+ity etat sāmayaṃ karma samāsāt parikīrtitam // 8.135 //
 
 iti śrīmālinīvijayottare samayādhikāro 'ṣṭamaḥ sargaḥ
 
 kriyādikṣādhikāro navamaḥ
 
-9.1ab: athaiṣāṃ samayasthānāṃ kuryād dīkṣāṃ yada guruḥ
+athaiṣāṃ samayasthānāṃ kuryād dīkṣāṃ yada guruḥ  
+tadādhivāsanaṃ kṛtvā [lacuna] // 9.1 //
 
-9.1cd: tadādhivāsanaṃ kṛtvā [lacuna]
+sa ca pūrvaṃ diśaṃ samyak sūtram āsphālayet tataḥ  
+tanmadhyāt pūrvavāruṇyā vaṅkayeta samāntaram // 9.2 //
 
-9.2ab: sa ca pūrvaṃ diśaṃ samyak sūtram āsphālayet tataḥ
+pūrvāparasamāsena sūtreṇottaradakṣiṇam  
+aṅkayed aparād aṅkād pūrvād api tathaiva te // 9.3 //
 
-9.2cd: tanmadhyāt pūrvavāruṇyā vaṅkayeta samāntaram
+matsyamadhye kṣipet sūtram āyataṃ dakṣiṇottare  
+matakṣetrārdhamānena madhyād dikṣv aṅkayet samam // 9.4 //
 
-9.3ab: pūrvāparasamāsena sūtreṇottaradakṣiṇam
+tadvad diksthāc ca koṇeṣu anulomavilomataḥ  
+pātayet teṣu sūtrāṇi caturaśraprasiddhaye // 9.5 //
 
-9.3cd: aṅkayed aparād aṅkād pūrvād api tathaiva te
+vedāśrite hi haste prāk pūrvam ardhaṃ vibhājayet  
+hastārdhaṃ sarvatas tyaktvā pūrvodagyāmadiggatam // 9.6 //
 
-9.4ab: matsyamadhye kṣipet sūtram āyataṃ dakṣiṇottare
+guṇāṅgulasamair bhāgaiḥ śeṣam asya vibhājayet  
+tryaṅgulaiḥ koṣṭakair ūrdhvais tiryak cāṣṭadvidhātmakaiḥ // 9.7 //
 
-9.4cd: matakṣetrārdhamānena madhyād dikṣv aṅkayet samam
+dvau dvau bhāgau parityajya punar dakṣiṇasaumyagau  
+brahmaṇaḥ pārśvayor jīvāc caturthāt pūrvatas tathā // 9.8 //
 
-9.5ab: tadvad diksthāc ca koṇeṣu anulomavilomataḥ
+bhāgārdhabhāgamānaṃ tu khaṇḍacandradvayaṃ dvayam  
+tayor antas tṛtīye tu dakṣiṇottarapārśvayoḥ // 9.9 //
 
-9.5cd: pātayet teṣu sūtrāṇi caturaśraprasiddhaye
+jīve khaṇḍenduyugalaṃ kuryād antarbhramād budhaḥ  
+tayor aparamarmasthaṃ khaṇḍendudvayakoṭigam // 9.10 //
 
-9.6ab: vedāśrite hi haste prāk pūrvam ardhaṃ vibhājayet
+bahir mukhabhramaṃ kuryāt khaṇḍacandradvayaṃ dvayam  
+tadvad brahmaṇi kurvīta bhāgabhāgārdhasaṃmitam // 9.11 //
 
-9.6cd: hastārdhaṃ sarvatas tyaktvā pūrvodagyāmadiggatam
+tato dvitīyabhāgānte brahmaṇaḥ pārśvayor dvayoḥ  
+dve rekhe pūrvage neye bhāgatryaṃśaśame budhaiḥ // 9.12 //
 
-9.7ab: guṇāṅgulasamair bhāgaiḥ śeṣam asya vibhājayet
+ekārdhendūrdhvakoṭisthaṃ brahmasūtrāgrasaṃgataṃ  
+sūtradvayaṃ prakurvīta madhyaśṛṅgaprasiddhaye // 9.13 //
 
-9.7cd: tryaṅgulaiḥ koṣṭakair ūrdhvais tiryak cāṣṭadvidhātmakaiḥ
+tadagrapārśvayor jīvāt sūtram ekāntare śritam  
+ādidvitīyakhaṇḍendu koṇāt koṇāntam āśrayet // 9.14 //
 
-9.8ab: dvau dvau bhāgau parityajya punar dakṣiṇasaumyagau
+tayor evāparāj jīvāt prathamārdhendukoṇataḥ  
+tadvad eva nayet sūtraṃ śṛṅgadvitayasiddhaye // 9.15 //
 
-9.8cd: brahmaṇaḥ pārśvayor jīvāc caturthāt pūrvatas tathā
+kṣetrārdhe cāpare daṇḍo dvikaracchannapañcakaḥ  
+dvikaraṃ pañca tadbhāgāḥ pañcapīṭhatirohitāḥ // 9.16 //
 
-9.9ab: bhāgārdhabhāgamānaṃ tu khaṇḍacandradvayaṃ dvayam
+śeṣam anyad bhaved dṛśyaṃ pṛthutvād bhāgasaṃmitam  
+ṣaḍvistṛtaṃ caturdīrghaṃ tadadho 'malasārakam // 9.17 //
 
-9.9cd: tayor antas tṛtīye tu dakṣiṇottarapārśvayoḥ
+vedāṅgulaṃ ca tadadho mūlaṃ tīkṣṇāgram iṣyate  
+ādikṣetrasya kurvīta dikṣu dvāracatuṣṭayam // 9.18 //
 
-9.10ab: jīve khaṇḍenduyugalaṃ kuryād antarbhramād budhaḥ
+hastāyāmaṃ tadardhaṃ tu vistarād api atasamam  
+dviguṇaṃ bāhyataḥ kuryāt tataḥ padmaṃ yathā śṛṇu // 9.19 //
 
-9.10cd: tayor aparamarmasthaṃ khaṇḍendudvayakoṭigam
+ekaikabhāgamānāni kuryād vṛttāni vedavat  
+dikṣv aṣṭau punar apy aṣṭau jīvasūtrāṇi ṣoḍaśa // 9.20 //
 
-9.11ab: bahir mukhabhramaṃ kuryāt khaṇḍacandradvayaṃ dvayam
+dvayor dvayoḥ punar madhye tatsaṃkhyātāni pātayet  
+eṣāṃ tṛtīyavṛttasthaṃ pārśvajīvasamaṃ bhramam // 9.21 //
 
-9.11cd: tadvad brahmaṇi kurvīta bhāgabhāgārdhasaṃmitam
+etad antaṃ prakurvīta tato jīvāgram ānayet  
+yatraiva kutra cit saṅgas tatsaṃbandhe sthirīkṛte // 9.22 //
 
-9.12ab: tato dvitīyabhāgānte brahmaṇaḥ pārśvayor dvayoḥ
+tatra kṛtvā nayen mantrī patrāgrāṇāṃ prasiddhaye  
+ekaikasmin dale kuryāt kesarāṇāṃ trayaṃ trayam // 9.23 //
 
-9.12cd: dve rekhe pūrvage neye bhāgatryaṃśaśame budhaiḥ
+dviguṇāṣṭāṅgulaṃ kāryaṃ tadvac chṛṅgakajatrayam  
+tataḥ prapūjayen mantrī rajobhiḥ sitapūrakaiḥ // 9.24 //
 
-9.13ab: ekārdhendūrdhvakoṭisthaṃ brahmasūtrāgrasaṃgataṃ
+raktaiḥ kṛṣṇais tathāpītair haritaiś ca viśeṣataḥ  
+karṇikāḷpītavarṇena mūlamadhyāgradeśataḥ // 9.25 //
 
-9.13cd: sūtradvayaṃ prakurvīta madhyaśṛṅgaprasiddhaye
+sitaṃ raktaṃ tathā pītaṃ kāryaṃ kesarajālakam  
+dalāni śuklavarṇāni prativāraṇayā saha // 9.26 //
 
-9.14ab: tadagrapārśvayor jīvāt sūtram ekāntare śritam
+pītaṃ tadvac catuṣkoṇaṃ karṇikārdhasamaṃ bahiḥ  
+sitaraktapītakṛṣṇais tatpādān vahnitaḥ kramāt // 9.27 //
 
-9.14cd: ādidvitīyakhaṇḍendu koṇāt koṇāntam āśrayet
+caturbhir api śṛṅgāṇi tribhir maṇḍalam iṣyate  
+daṇḍaḥ syān nīlaraktena pītamāmalasārakam // 9.28 //
 
-9.15ab: tayor evāparāj jīvāt prathamārdhendukoṇataḥ
+raktaṃ śūlaṃ prakurvīta yat tat pūrvaṃ prakalpitam  
+paścād dvārasya pūrveṇa tyaktvāṅgulacatuṣṭayam // 9.29 //
 
-9.15cd: tadvad eva nayet sūtraṃ śṛṅgadvitayasiddhaye
+dvāraṃ vedāśri vṛttaṃ vā saṃkīrṇaṃ vā vicitritam  
+ekadvitripuraṃ tulyaṃ sāmudgam atha vobhayam // 9.30 //
 
-9.16ab: kṣetrārdhe cāpare daṇḍo dvikaracchannapañcakaḥ
+kapālakaṇṭhaśobhopa śobhādibahucitritam  
+vicitrākārasaṃsthānaṃ vallīsūkṣmagṛhānvitam // 9.31 //
 
-9.16cd: dvikaraṃ pañca tadbhāgāḥ pañcapīṭhatirohitāḥ
+evam atra suniṣpanne gandhavastreṇa mārjanam  
+kṛtvā snānaṃ prakurvīta pūrvoktenaiva karmaṇā // 9.32 //
 
-9.17ab: śeṣam anyad bhaved dṛśyaṃ pṛthutvād bhāgasaṃmitam
+praviśya pūrvavan mantrī upaviśya yathā purā  
+nyasya pūrvoditaṃ sarvaṃ pañcadhā bhairavātmakam // 9.33 //
 
-9.17cd: ṣaḍvistṛtaṃ caturdīrghaṃ tadadho 'malasārakam
+uttare vinyasec chṛṅge devadevaṃ navātmakam  
+madhye bhairavasadbhāvaṃ dakṣiṇe ratiśekharam // 9.34 //
 
-9.18ab: vedāṅgulaṃ ca tadadho mūlaṃ tīkṣṇāgram iṣyate
+raktatvaṅmāṃsasūtrais tu vāmakarṇavibhūṣitam  
+binduyuktaṃ prameyotaṃ ratiśekharam ādiśet // 9.35 //
 
-9.18cd: ādikṣetrasya kurvīta dikṣu dvāracatuṣṭayam
+śāktaṃ ca pūrvavat kṛtvā tarpayet pūrvavad budhaḥ  
+punar abhyarcya deveśaṃ bhaktyā vijñāpayed idam // 9.36 //
 
-9.19ab: hastāyāmaṃ tadardhaṃ tu vistarād api atasamam
+gurutvena tvayaivāham ājñātaḥ parameśvara  
+anugrāhyās tvayā śiṣyāḥ śivaśaktipracoditāḥ // 9.37 //
 
-9.19cd: dviguṇaṃ bāhyataḥ kuryāt tataḥ padmaṃ yathā śṛṇu
+tad ete tadvidhāḥ prāptās tvam eṣāṃ kurv anugraham  
+madīyāṃ tanum āviśya yenāhaṃ tvat samo bhavan // 9.38 //
 
-9.20ab: ekaikabhāgamānāni kuryād vṛttāni vedavat
+karomy evam iti prokto harṣād utphullalocanaḥ  
+tataḥ ṣaḍvidham adhvānam anenādhiṣṭhitaṃ smaret // 9.39 //
 
-9.20cd: dikṣv aṣṭau punar apy aṣṭau jīvasūtrāṇi ṣoḍaśa
+sṛṣṭyādipañcakarmāṇi niṣpādyāny asya cintayet  
+śaktibhir jīvamūrtiḥ syād dvidhaivāsya parāparā // 9.40 //
 
-9.21ab: dvayor dvayoḥ punar madhye tatsaṃkhyātāni pātayet
+mūrtāmūrtatvabhedena mām apy eṣānutiṣṭhati  
+karaṇatvaṃ prayānty asya mantrā ye hṛdayādayaḥ // 9.41 //
 
-9.21cd: eṣāṃ tṛtīyavṛttasthaṃ pārśvajīvasamaṃ bhramam
+evaṃbhūtaṃ śivaṃ dhyātvā tadgatenāntarātmanā  
+bhāvyaṃ tanmayam ātmānaṃ daśadhāvartayec chivam // 9.42 //
 
-9.22ab: etad antaṃ prakurvīta tato jīvāgram ānayet
+triḥkṛtvā sarvamantrāṃś ca garbhāvaraṇasaṃsthitān  
+sitoṣṇīṣaṃ tato buddhvā saptajaptaṃ navātmanā // 9.43 //
 
-9.22cd: yatraiva kutra cit saṅgas tatsaṃbandhe sthirīkṛte
+śivahastaṃ tataḥ kuryāt pāśaviśleṣakārakam  
+prakṣālya gandhatoyena hastaṃ hastena kena cit // 9.44 //
 
-9.23ab: tatra kṛtvā nayen mantrī patrāgrāṇāṃ prasiddhaye
+gandhadigdho yajed devaṃ sāṅgam āsanavarjitam  
+ātmany ālabhanaṃ kuryād grahaṇaṃ yojanaṃ tathā // 9.45 //
 
-9.23cd: ekaikasmin dale kuryāt kesarāṇāṃ trayaṃ trayam
+viyogaṃ ca tathoddhāraṃ pāśacchedādikaṃ ca yat  
+evaṃ patitvam āsādya prapañcavyāptitaḥ śivam // 9.46 //
 
-9.24ab: dviguṇāṣṭāṅgulaṃ kāryaṃ tadvac chṛṅgakajatrayam
+bhāvayet pṛthag ātmānaṃ tatsamānaguṇaṃ tataḥ  
+maṇḍalastho 'ham evāyaṃ sākṣīvākhilakarmasu // 9.47 //
 
-9.24cd: tataḥ prapūjayen mantrī rajobhiḥ sitapūrakaiḥ
+homādhikaraṇatvena vahnāv aham avasthitaḥ  
+ā yāgāntam ahaṃ kumbhe saṃsthito vighnaśāntaye // 9.48 //
 
-9.25ab: raktaiḥ kṛṣṇais tathāpītair haritaiś ca viśeṣataḥ
+śiṣyadehe ca tatpāśa viśleṣatvaprasiddhaye  
+sākṣāt svadehasaṃstho 'haṃ kartānugrahakarmaṇaḥ // 9.49 //
 
-9.25cd: karṇikāḷpītavarṇena mūlamadhyāgradeśataḥ
+ity etat sarvam ālocya śodhyādhvānaṃ vicintayet  
+dīkṣāṃ yenādhvanā mantrī śiṣyāṇāṃ kartum icchati // 9.50 //
 
-9.26ab: sitaṃ raktaṃ tathā pītaṃ kāryaṃ kesarajālakam
+tatraivālocayet sarvaṃ yāyāt padam anāmayam  
+tatra tenāpṛthagbhūtvā punaḥ saṃcintayed idam // 9.51 //
 
-9.26cd: dalāni śuklavarṇāni prativāraṇayā saha
+aham eva paraṃ tattvaṃ mayi sarvam idaṃ jagat  
+adhiṣṭhātā ca kartā ca sarvasyāham avasthitaḥ // 9.52 //
 
-9.27ab: pītaṃ tadvac catuṣkoṇaṃ karṇikārdhasamaṃ bahiḥ
+tatsamatvaṃ gato jantur mukta ity abhidhīyate  
+evaṃ saṃcintya bhūyo 'pi śodhyam ādyaṃ samāśrayet // 9.53 //
 
-9.27cd: sitaraktapītakṛṣṇais tatpādān vahnitaḥ kramāt
+śiṣyamaṇḍalavahnīnāṃ tatraikaṃ bhāvayet sthitam  
+śodhyādhvānaṃ tu śiṣyāṇāṃ nyasya dehe puroktavat // 9.54 //
 
-9.28ab: caturbhir api śṛṅgāṇi tribhir maṇḍalam iṣyate
+svena svenaiva mantreṇa svavyāptidhyānam āśrayet  
+āgantu sahajaṃ śāktaṃ buddhvādau pāśapañjaraṃ // 9.55 //
 
-9.28cd: daṇḍaḥ syān nīlaraktena pītamāmalasārakam
+bāhukaṇṭhaśikhāgreṣu triṣu (vṛt) triguṇatantunā  
+svamantreṇa tatas tattvam āvāhyeṣṭvā pratarpya ca // 9.56 //
 
-9.29ab: raktaṃ śūlaṃ prakurvīta yat tat pūrvaṃ prakalpitam
+tatas tacchodhyayonīnāṃ vyāpinīṃ yoniṃ ānayet  
+māyānte 'dhvani tām eva śuddhe vidyāṃ vicakṣaṇaḥ // 9.57 //
 
-9.29cd: paścād dvārasya pūrveṇa tyaktvāṅgulacatuṣṭayam
+tasyāṃ saṃtarpaṇaṃ kṛtvā śiṣyam astreṇa tāḍayet  
+ālabhya hṛdaye vidvāñ chivahastena taṃ punaḥ // 9.58 //
 
-9.30ab: dvāraṃ vedāśri vṛttaṃ vā saṃkīrṇaṃ vā vicitritam
+grahaṇaṃ tasya kūrvīta raśmimātrāviyogataḥ  
+nāḍīmārgeṇa gatvā tu haṃhṛnmantrapuṭīkṛtam // 9.59 //
 
-9.30cd: ekadvitripuraṃ tulyaṃ sāmudgam atha vobhayam
+kṛtvātmasthaṃ tato yonau garbhādhānaṃ vicintayet  
+tryarṇārdhākṣarayā mantrī sarvagarbhakriyānvitam // 9.60 //
 
-9.31ab: kapālakaṇṭhaśobhopa śobhādibahucitritam
+bhogyabhoktṛtvasāmarthya niṣpattyā jananaṃ budhaḥ  
+dakṣaśṛṅgasthayā mantrī prakurvīta sulocane // 9.61 //
 
-9.31cd: vicitrākārasaṃsthānaṃ vallīsūkṣmagṛhānvitam
+pibatīpūrvikābhiś ca astrādyaiḥ parayāpi ca  
+samyag āhutayo dadyād daśa pañca vicakṣaṇaḥ // 9.62 //
 
-9.32ab: evam atra suniṣpanne gandhavastreṇa mārjanam
+tato 'syāparayā kāryaṃ pāśavicchedanaṃ budhaiḥ  
+bhuvaneśam athāmantrya tattveśvaram athāpi vā // 9.63 //
 
-9.32cd: kṛtvā snānaṃ prakurvīta pūrvoktenaiva karmaṇā
+bhogabhāgā[lacuna] paścāt tam idam ādiśet  
+bhuvaneśa tvayā nāsya sādhakasya śivājñayā // 9.64 //
 
-9.33ab: praviśya pūrvavan mantrī upaviśya yathā purā
+pratibandhaḥ prakartavyo yātuḥ padam anāmayam  
+utkṣepaṇaṃ tataḥ kuryāt tayaivādhyuṣṭavarṇayā // 9.65 //
 
-9.33cd: nyasya pūrvoditaṃ sarvaṃ pañcadhā bhairavātmakam
+avyāptimantrasaṃyogat pṛthaṅ mārgaviśuddhaye  
+dadyād ekaikaśo dhyātvā āhutīnāṃ trayaṃ trayam // 9.66 //
 
-9.34ab: uttare vinyasec chṛṅge devadevaṃ navātmakam
+tataḥ pūrṇāhutiṃ dadyāt parayā vauṣaḍantayā  
+śiśum utkṣipya cātmasthaṃ taddehasthaṃ ca kārayet // 9.67 //
 
-9.34cd: madhye bhairavasadbhāvaṃ dakṣiṇe ratiśekharam
+āhutīnāṃ trayaṃ dadyād dattvā pūrṇāhutiṃ budhaḥ  
+mahāpāśupatāstreṇa vilomādiviśuddhaye // 9.68 //
 
-9.35ab: raktatvaṅmāṃsasūtrais tu vāmakarṇavibhūṣitam
+visarjayitvā vāgīśīṃ tattvaṃ tu tadantaraṃ  
+vilīnaṃ bhāvayec chuddhaṃ aśuddhe parameśvari // 9.69 //
 
-9.35cd: binduyuktaṃ prameyotaṃ ratiśekharam ādiśet
+kālāntavyāptisaṃśuddhau kṛtāyām evam ādarāt  
+bāhupāśaṃ tu taṃ chittvā homayed ājyasaṃyutam // 9.70 //
 
-9.36ab: śāktaṃ ca pūrvavat kṛtvā tarpayet pūrvavad budhaḥ
+māyātattve viśudhe tu kaṇṭhapāśe tathā budhaḥ  
+māyāntamārgasaṃśuddhau dīkṣākarmaṇi sarvataḥ // 9.71 //
 
-9.36cd: punar abhyarcya deveśaṃ bhaktyā vijñāpayed idam
+kriyāsv anuktamantrāsu yojayed aparām budhaḥ  
+vidyādisakalānte ca tadvad eva parāparām // 9.72 //
 
-9.37ab: gurutvena tvayaivāham ājñātaḥ parameśvara
+yoyayen naiśvarād ūrdhvaṃ pibantyādikam aṣṭakam  
+na cāpi sakalād ūrdhvam aṅgaṣaṭkaṃ vicakṣaṇaḥ // 9.73 //
 
-9.37cd: anugrāhyās tvayā śiṣyāḥ śivaśaktipracoditāḥ
+niṣkale parayā kāryaṃ yat kiṃ cid vidhicoditam  
+viśuddhe sakalānte tu śikhāṃ chittvā vicakṣaṇaḥ // 9.74 //
 
-9.38ab: tad ete tadvidhāḥ prāptās tvam eṣāṃ kurv anugraham
+hutvā cājyaṃ tataḥ śiṣyaṃ snāpayed anupūrvataḥ  
+ācamyābhyarcya deveśaṃ sruvam āpūrya sarpiṣā // 9.75 //
 
-9.38cd: madīyāṃ tanum āviśya yenāhaṃ tvat samo bhavan
+kṛtvā śiṣyaṃ tathātmasthaṃ mūlamantram anusmaret  
+śivaśaktiṃ tathātmānaṃ śiṣyaṃ sarpis tathānalam // 9.76 //
 
-9.39ab: karomy evam iti prokto harṣād utphullalocanaḥ
+ekīkurvañ chanair gacched dvādaśāntam ananyadhīḥ  
+tatra kumbhakam āsthāya dhyāyan sakalaniṣkalam // 9.77 //
 
-9.39cd: tataḥ ṣaḍvidham adhvānam anenādhiṣṭhitaṃ smaret
+tiṣṭhet tāvad anudvigno yāvad ājyakṣayo bhavet  
+evaṃ yukte pare tattve guruṇa śivamūrtinā // 9.78 //
 
-9.40ab: sṛṣṭyādipañcakarmāṇi niṣpādyāny asya cintayet
+na bhūyaḥ paśutāṃ eti dagdhamāyānibandhanaḥ  
+vidhir eṣa samākhyāto dīkṣākarmaṇi bhauvane // 9.79 //
 
-9.40cd: śaktibhir jīvamūrtiḥ syād dvidhaivāsya parāparā
+itarādhvavidhiṃ muktvā śivayogavidhiṃ tathā  
+vilomakarma saṃtyajya dviguṇas tattvavartmani // 9.80 //
 
-9.41ab: mūrtāmūrtatvabhedena mām apy eṣānutiṣṭhati
+tadvac ca varṇamārge 'pi caturdhā padavartmani  
+aṣṭadhā mantramārge 'pi kalākhye 'pi ca tad dvidhā // 9.81 //
 
-9.41cd: karaṇatvaṃ prayānty asya mantrā ye hṛdayādayaḥ
+trikhaṇḍe viṃśatiguṇaḥ sa eva parikīrtitaḥ  
+iti sarvādhvasaṃśuddhiḥ samāsāt parikīrtitā // 9.82 //
 
-9.42ab: evaṃbhūtaṃ śivaṃ dhyātvā tadgatenāntarātmanā
-
-9.42cd: bhāvyaṃ tanmayam ātmānaṃ daśadhāvartayec chivam
-
-9.43ab: triḥkṛtvā sarvamantrāṃś ca garbhāvaraṇasaṃsthitān
-
-9.43cd: sitoṣṇīṣaṃ tato buddhvā saptajaptaṃ navātmanā
-
-9.44ab: śivahastaṃ tataḥ kuryāt pāśaviśleṣakārakam
-
-9.44cd: prakṣālya gandhatoyena hastaṃ hastena kena cit
-
-9.45ab: gandhadigdho yajed devaṃ sāṅgam āsanavarjitam
-
-9.45cd: ātmany ālabhanaṃ kuryād grahaṇaṃ yojanaṃ tathā
-
-9.46ab: viyogaṃ ca tathoddhāraṃ pāśacchedādikaṃ ca yat
-
-9.46cd: evaṃ patitvam āsādya prapañcavyāptitaḥ śivam
-
-9.47ab: bhāvayet pṛthag ātmānaṃ tatsamānaguṇaṃ tataḥ
-
-9.47cd: maṇḍalastho 'ham evāyaṃ sākṣīvākhilakarmasu
-
-9.48ab: homādhikaraṇatvena vahnāv aham avasthitaḥ
-
-9.48cd: ā yāgāntam ahaṃ kumbhe saṃsthito vighnaśāntaye
-
-9.49ab: śiṣyadehe ca tatpāśa viśleṣatvaprasiddhaye
-
-9.49cd: sākṣāt svadehasaṃstho 'haṃ kartānugrahakarmaṇaḥ
-
-9.50ab: ity etat sarvam ālocya śodhyādhvānaṃ vicintayet
-
-9.50cd: dīkṣāṃ yenādhvanā mantrī śiṣyāṇāṃ kartum icchati
-
-9.51ab: tatraivālocayet sarvaṃ yāyāt padam anāmayam
-
-9.51cd: tatra tenāpṛthagbhūtvā punaḥ saṃcintayed idam
-
-9.52ab: aham eva paraṃ tattvaṃ mayi sarvam idaṃ jagat
-
-9.52cd: adhiṣṭhātā ca kartā ca sarvasyāham avasthitaḥ
-
-9.53ab: tatsamatvaṃ gato jantur mukta ity abhidhīyate
-
-9.53cd: evaṃ saṃcintya bhūyo 'pi śodhyam ādyaṃ samāśrayet
-
-9.54ab: śiṣyamaṇḍalavahnīnāṃ tatraikaṃ bhāvayet sthitam
-
-9.54cd: śodhyādhvānaṃ tu śiṣyāṇāṃ nyasya dehe puroktavat
-
-9.55ab: svena svenaiva mantreṇa svavyāptidhyānam āśrayet
-
-9.55cd: āgantu sahajaṃ śāktaṃ buddhvādau pāśapañjaraṃ
-
-9.56ab: bāhukaṇṭhaśikhāgreṣu triṣu (vṛt) triguṇatantunā
-
-9.56cd: svamantreṇa tatas tattvam āvāhyeṣṭvā pratarpya ca
-
-9.57ab: tatas tacchodhyayonīnāṃ vyāpinīṃ yoniṃ ānayet
-
-9.57cd: māyānte 'dhvani tām eva śuddhe vidyāṃ vicakṣaṇaḥ
-
-9.58ab: tasyāṃ saṃtarpaṇaṃ kṛtvā śiṣyam astreṇa tāḍayet
-
-9.58cd: ālabhya hṛdaye vidvāñ chivahastena taṃ punaḥ
-
-9.59ab: grahaṇaṃ tasya kūrvīta raśmimātrāviyogataḥ
-
-9.59cd: nāḍīmārgeṇa gatvā tu haṃhṛnmantrapuṭīkṛtam
-
-9.60ab: kṛtvātmasthaṃ tato yonau garbhādhānaṃ vicintayet
-
-9.60cd: tryarṇārdhākṣarayā mantrī sarvagarbhakriyānvitam
-
-9.61ab: bhogyabhoktṛtvasāmarthya niṣpattyā jananaṃ budhaḥ
-
-9.61cd: dakṣaśṛṅgasthayā mantrī prakurvīta sulocane
-
-9.62ab: pibatīpūrvikābhiś ca astrādyaiḥ parayāpi ca
-
-9.62cd: samyag āhutayo dadyād daśa pañca vicakṣaṇaḥ
-
-9.63ab: tato 'syāparayā kāryaṃ pāśavicchedanaṃ budhaiḥ
-
-9.63cd: bhuvaneśam athāmantrya tattveśvaram athāpi vā
-
-9.64ab: bhogabhāgā[lacuna] paścāt tam idam ādiśet
-
-9.64cd: bhuvaneśa tvayā nāsya sādhakasya śivājñayā
-
-9.65ab: pratibandhaḥ prakartavyo yātuḥ padam anāmayam
-
-9.65cd: utkṣepaṇaṃ tataḥ kuryāt tayaivādhyuṣṭavarṇayā
-
-9.66ab: avyāptimantrasaṃyogat pṛthaṅ mārgaviśuddhaye
-
-9.66cd: dadyād ekaikaśo dhyātvā āhutīnāṃ trayaṃ trayam
-
-9.67ab: tataḥ pūrṇāhutiṃ dadyāt parayā vauṣaḍantayā
-
-9.67cd: śiśum utkṣipya cātmasthaṃ taddehasthaṃ ca kārayet
-
-9.68ab: āhutīnāṃ trayaṃ dadyād dattvā pūrṇāhutiṃ budhaḥ
-
-9.68cd: mahāpāśupatāstreṇa vilomādiviśuddhaye
-
-9.69ab: visarjayitvā vāgīśīṃ tattvaṃ tu tadantaraṃ
-
-9.69cd: vilīnaṃ bhāvayec chuddhaṃ aśuddhe parameśvari
-
-9.70ab: kālāntavyāptisaṃśuddhau kṛtāyām evam ādarāt
-
-9.70cd: bāhupāśaṃ tu taṃ chittvā homayed ājyasaṃyutam
-
-9.71ab: māyātattve viśudhe tu kaṇṭhapāśe tathā budhaḥ
-
-9.71cd: māyāntamārgasaṃśuddhau dīkṣākarmaṇi sarvataḥ
-
-9.72ab: kriyāsv anuktamantrāsu yojayed aparām budhaḥ
-
-9.72cd: vidyādisakalānte ca tadvad eva parāparām
-
-9.73ab: yoyayen naiśvarād ūrdhvaṃ pibantyādikam aṣṭakam
-
-9.73cd: na cāpi sakalād ūrdhvam aṅgaṣaṭkaṃ vicakṣaṇaḥ
-
-9.74ab: niṣkale parayā kāryaṃ yat kiṃ cid vidhicoditam
-
-9.74cd: viśuddhe sakalānte tu śikhāṃ chittvā vicakṣaṇaḥ
-
-9.75ab: hutvā cājyaṃ tataḥ śiṣyaṃ snāpayed anupūrvataḥ
-
-9.75cd: ācamyābhyarcya deveśaṃ sruvam āpūrya sarpiṣā
-
-9.76ab: kṛtvā śiṣyaṃ tathātmasthaṃ mūlamantram anusmaret
-
-9.76cd: śivaśaktiṃ tathātmānaṃ śiṣyaṃ sarpis tathānalam
-
-9.77ab: ekīkurvañ chanair gacched dvādaśāntam ananyadhīḥ
-
-9.77cd: tatra kumbhakam āsthāya dhyāyan sakalaniṣkalam
-
-9.78ab: tiṣṭhet tāvad anudvigno yāvad ājyakṣayo bhavet
-
-9.78cd: evaṃ yukte pare tattve guruṇa śivamūrtinā
-
-9.79ab: na bhūyaḥ paśutāṃ eti dagdhamāyānibandhanaḥ
-
-9.79cd: vidhir eṣa samākhyāto dīkṣākarmaṇi bhauvane
-
-9.80ab: itarādhvavidhiṃ muktvā śivayogavidhiṃ tathā
-
-9.80cd: vilomakarma saṃtyajya dviguṇas tattvavartmani
-
-9.81ab: tadvac ca varṇamārge 'pi caturdhā padavartmani
-
-9.81cd: aṣṭadhā mantramārge 'pi kalākhye 'pi ca tad dvidhā
-
-9.82ab: trikhaṇḍe viṃśatiguṇaḥ sa eva parikīrtitaḥ
-
-9.82cd: iti sarvādhvasaṃśuddhiḥ samāsāt parikīrtitā
-
-9.83ab: sādhakācāryayoḥ karma kathyamānam ataḥ śṛṇu
+sādhakācāryayoḥ karma kathyamānam ataḥ śṛṇu // 9.83 //
 
 iti śrīmālinīvijayottare tantre kriyādīkṣādhikāro navamaḥ samāptaḥ
 
 abhiṣekādhikāro daśamaḥ
 
-10.1ab: atha lakṣaṇasaṃpannaṃ siddhisādhanatatparam
+atha lakṣaṇasaṃpannaṃ siddhisādhanatatparam  
+śāstrajñaṃ saṃyataṃ dhīram alubdham aśaṭhaṃ dṛḍham // 10.1 //
 
-10.1cd: śāstrajñaṃ saṃyataṃ dhīram alubdham aśaṭhaṃ dṛḍham
+aparīkṣya gurus tadvat sādhakatve niyojayet  
+samabhyarcya vidhānena pūrvavat parameśvaram // 10.2 //
 
-10.2ab: aparīkṣya gurus tadvat sādhakatve niyojayet
+dvitīye pūrvavat kumbhaṃ hemādimayam avraṇam  
+sarvatra madhyapadmasya dakṣiṇaṃ dalam āśritam // 10.3 //
 
-10.2cd: samabhyarcya vidhānena pūrvavat parameśvaram
+nāyakānāṃ pṛthaṅ mantrān pūjayet kusumādibhiḥ  
+taṃ saṃtarpya sahasreṇa prakuryād abhiṣecanam // 10.4 //
 
-10.3ab: dvitīye pūrvavat kumbhaṃ hemādimayam avraṇam
+bhadrapīṭhe śubhe sthāpya śrīparṇe dārunirmite  
+pūrvāmukham udagvaktraṃ snātaṃ puṣpādyalaṅkṛtam // 10.5 //
 
-10.3cd: sarvatra madhyapadmasya dakṣiṇaṃ dalam āśritam
+kṛtamantratanuḥ samyak samyak ca kṛtamaṅgalaḥ  
+śaṅkhabheryādinirghoṣair vedamaṅgalanisvanaiḥ // 10.6 //
 
-10.4ab: nāyakānāṃ pṛthaṅ mantrān pūjayet kusumādibhiḥ
+sarvarājopacāreṇa kṛtvā tasyābhiṣecanam  
+sadāśivasamaṃ dhyātvā tatas tam api bhūṣayet // 10.7 //
 
-10.4cd: taṃ saṃtarpya sahasreṇa prakuryād abhiṣecanam
+punaḥ saṃpūjya deveśaṃ mantram asmai daded budhaḥ  
+puṣpākṣatatilopetaḥ sajala[lacuna]śvaraṃ nyaset // 10.8 //
 
-10.5ab: bhadrapīṭhe śubhe sthāpya śrīparṇe dārunirmite
+so 'pi mūrdhani taṃ tadvan mūrtim āśritya dakṣiṇam  
+abhiṣicya tato 'streṇa rudraśaktiṃ prakāśayet // 10.9 //
 
-10.5cd: pūrvāmukham udagvaktraṃ snātaṃ puṣpādyalaṅkṛtam
+sa tayāliṅgya tanmantraṃ sahasreṇa pratarpayet  
+tadā prabhṛti tanniṣṭhas tatsamānaguṇo bhavet // 10.10 //
 
-10.6ab: kṛtamantratanuḥ samyak samyak ca kṛtamaṅgalaḥ
+ācāryasyābhiṣeko 'yaṃ sa[lacuna]mantravidhiṃ vinā  
+kiṃ tu tasya [lacuna] adhivāsapadānvitam // 10.11 //
 
-10.6cd: śaṅkhabheryādinirghoṣair vedamaṅgalanisvanaiḥ
+evam etat padaṃ prāpyaṃ duṣprāpyam akṛtātmanām  
+sādhako mantrasiddhyarthaṃ mantravratam upācaret // 10.12 //
 
-10.7ab: sarvarājopacāreṇa kṛtvā tasyābhiṣecanam
+evaṃ kṛtvābhiṣekoktaṃ snātvā vidyādhipaṃ japet  
+lakṣam ekaṃ daśāṃśena tasya tarpaṇam ācaret // 10.13 //
 
-10.7cd: sadāśivasamaṃ dhyātvā tatas tam api bhūṣayet
+pūrvavac cābhiṣekaṃ ca kṛtvā brahmaśiro japet  
+tallakṣyas tanmayo bhūtvā lakṣadvayam atandritaḥ // 10.14 //
 
-10.8ab: punaḥ saṃpūjya deveśaṃ mantram asmai daded budhaḥ
+lakṣadvayaṃ ca rudrāṇīṃ catuṣkaṃ tu puruṣṭutam  
+lakṣāṇāṃ pañcakaṃ devi mahāpāśupataṃ japet // 10.15 //
 
-10.8cd: puṣpākṣatatilopetaḥ sajala[lacuna]śvaraṃ nyaset
+sitaraktapītakṛṣṇa vicitrāmbarabhūṣaṇaḥ  
+tataḥ saṃrakṣito mantrair ebhir apratimo bhavet // 10.16 //
 
-10.9ab: so 'pi mūrdhani taṃ tadvan mūrtim āśritya dakṣiṇam
+avācyaḥ sarvaduṣṭānāṃ mantratejopabṛṃhitaḥ  
+evaṃ cīrṇavrato bhūtvā yaṃ sādhayitum icchati // 10.17 //
 
-10.9cd: abhiṣicya tato 'streṇa rudraśaktiṃ prakāśayet
+dattvārghaṃ tasya lakṣāṇāṃ japen navakam ādarāt  
+uttamadravyahomāc ca taddaśāṃśena tarpaṇam // 10.18 //
 
-10.10ab: sa tayāliṅgya tanmantraṃ sahasreṇa pratarpayet
+mahākṣmāpapalāny āhur uttamādīni tadvidaḥ  
+madhyame dviguṇaṃ kṛtvā triguṇaṃ kanyase 'pi ca // 10.19 //
 
-10.10cd: tadā prabhṛti tanniṣṭhas tatsamānaguṇo bhavet
+ājyaguggulanṛsnehā mahāmāṃsasamāḥ matāḥ  
+dadhibilvapayaḥpadmāḥ kṣmāsamāḥ parikīrtitāḥ // 10.20 //
 
-10.11ab: ācāryasyābhiṣeko 'yaṃ sa[lacuna]mantravidhiṃ vinā
+dhātrīdurvāmṛtāmīnāḥ samyag ājyasamā matāḥ  
+tilādyair atha kurvīta navaṣaṭtriguṇaṃ kramāt // 10.21 //
 
-10.11cd: kiṃ tu tasya [lacuna] adhivāsapadānvitam
+pūrvam evam imaṃ kṛtvā siddher arghaṃ daded budhaḥ  
+dattvārghaṃ tu japet tāvad yāvat siddhir abhīpsitā // 10.22 //
 
-10.12ab: evam etat padaṃ prāpyaṃ duṣprāpyam akṛtātmanām
+lakṣeṇaikena pṛthvīśaḥ sabhṛtyabalavāhanaḥ  
+vaśam ānīyate devi dvābhyāṃ rājyam avāpnuyāt // 10.23 //
 
-10.12cd: sādhako mantrasiddhyarthaṃ mantravratam upācaret
+tribhir nidhānasaṃsiddhiś caturbhir balasiddhayaḥ  
+pañcabhir medinī sarvā ṣaḍbhir apsarasāṃ gaṇaḥ // 10.24 //
 
-10.13ab: evaṃ kṛtvābhiṣekoktaṃ snātvā vidyādhipaṃ japet
+saptabhiḥ sapta lokāś ca daśabhis tatsamo bhavet  
+pañcāśadbhis tato gacched avyaktāntaṃ maheśvari // 10.25 //
 
-10.13cd: lakṣam ekaṃ daśāṃśena tasya tarpaṇam ācaret
+māyāntaṃ ṣaṣtibhir lakṣair īśvarāntam aśītibhiḥ  
+sakalāvaniparyantaṃ koṭijaptasya siddhyati // 10.26 //
 
-10.14ab: pūrvavac cābhiṣekaṃ ca kṛtvā brahmaśiro japet
+athavā vīracittaḥ syāt kṛtvā sevāṃ yathoditām  
+kṛṣṇabhūtadine rātrau vidhim enaṃ samācaret // 10.27 //
 
-10.14cd: tallakṣyas tanmayo bhūtvā lakṣadvayam atandritaḥ
+kṛtvā pūrvoditaṃ yāgaṃ hutvā dravyam athottaram  
+ūrdhvakāyo japen mantrī suniṣkampottarāmukhaḥ // 10.28 //
 
-10.15ab: lakṣadvayaṃ ca rudrāṇīṃ catuṣkaṃ tu puruṣṭutam
+tāvad yāvat samāyātā yogeśvaryaḥ samantataḥ  
+kṛtvā kalakalārāvam atighoraṃ sudāruṇam // 10.29 //
 
-10.15cd: lakṣāṇāṃ pañcakaṃ devi mahāpāśupataṃ japet
+bhūmau nipatya tiṣṭhanti veṣṭyāntaḥ sādhakeśvaram  
+tāsāṃ kṛtvā namaskāraṃ bhittvā vāmāṅgam ātmanaḥ // 10.30 //
 
-10.16ab: sitaraktapītakṛṣṇa vicitrāmbarabhūṣaṇaḥ
+tadutthena tatas tāsāṃ dattvārghaṃ tatsamo bhavet  
+ācāryo 'pi ca ṣaṇmāsaṃ maunī pratidinaṃ caret // 10.31 //
 
-10.16cd: tataḥ saṃrakṣito mantrair ebhir apratimo bhavet
+daśa pañca ca ye mantrāḥ pūrvam uktā mayā tava  
+pūrvanyāsena saṃnaddhas trikālaṃ vahnikāryakṛt // 10.32 //
 
-10.17ab: avācyaḥ sarvaduṣṭānāṃ mantratejopabṛṃhitaḥ
+dhyāyet pūrvoditaṃ śūlaṃ brahmacaryaṃ samāśritaḥ  
+kṛtvā pūrvoditaṃ yāgaṃ triśaktiparimaṇḍalam // 10.33 //
 
-10.17cd: evaṃ cīrṇavrato bhūtvā yaṃ sādhayitum icchati
+abhiṣiñcet tadātmānam ādāv ante ca daiśikaḥ  
+evaṃ cīrṇavrato bhūtvā mantrī mantravid uttamaḥ // 10.34 //
 
-10.18ab: dattvārghaṃ tasya lakṣāṇāṃ japen navakam ādarāt
+nigrahānugrahaṃ karma kurvan na pratihanyate  
+śuddhayor vinyasen mūla madhyāditritaye trayam // 10.35 //
 
-10.18cd: uttamadravyahomāc ca taddaśāṃśena tarpaṇam
+vāmāṅguṣṭhe tule netre tarjanyām astram eva ca  
+akṣahrīm iti khaṇḍena śabdarāśiṃ niveśayet // 10.36 //
 
-10.19ab: mahākṣmāpapalāny āhur uttamādīni tadvidaḥ
+naphahrīm ityanenāpi śaktimūrtiṃ vicakṣaṇaḥ  
+viparītamahāmudrā prayogān mūlam eva ca // 10.37 //
 
-10.19cd: madhyame dviguṇaṃ kṛtvā triguṇaṃ kanyase 'pi ca
-
-10.20ab: ājyaguggulanṛsnehā mahāmāṃsasamāḥ matāḥ
-
-10.20cd: dadhibilvapayaḥpadmāḥ kṣmāsamāḥ parikīrtitāḥ
-
-10.21ab: dhātrīdurvāmṛtāmīnāḥ samyag ājyasamā matāḥ
-
-10.21cd: tilādyair atha kurvīta navaṣaṭtriguṇaṃ kramāt
-
-10.22ab: pūrvam evam imaṃ kṛtvā siddher arghaṃ daded budhaḥ
-
-10.22cd: dattvārghaṃ tu japet tāvad yāvat siddhir abhīpsitā
-
-10.23ab: lakṣeṇaikena pṛthvīśaḥ sabhṛtyabalavāhanaḥ
-
-10.23cd: vaśam ānīyate devi dvābhyāṃ rājyam avāpnuyāt
-
-10.24ab: tribhir nidhānasaṃsiddhiś caturbhir balasiddhayaḥ
-
-10.24cd: pañcabhir medinī sarvā ṣaḍbhir apsarasāṃ gaṇaḥ
-
-10.25ab: saptabhiḥ sapta lokāś ca daśabhis tatsamo bhavet
-
-10.25cd: pañcāśadbhis tato gacched avyaktāntaṃ maheśvari
-
-10.26ab: māyāntaṃ ṣaṣtibhir lakṣair īśvarāntam aśītibhiḥ
-
-10.26cd: sakalāvaniparyantaṃ koṭijaptasya siddhyati
-
-10.27ab: athavā vīracittaḥ syāt kṛtvā sevāṃ yathoditām
-
-10.27cd: kṛṣṇabhūtadine rātrau vidhim enaṃ samācaret
-
-10.28ab: kṛtvā pūrvoditaṃ yāgaṃ hutvā dravyam athottaram
-
-10.28cd: ūrdhvakāyo japen mantrī suniṣkampottarāmukhaḥ
-
-10.29ab: tāvad yāvat samāyātā yogeśvaryaḥ samantataḥ
-
-10.29cd: kṛtvā kalakalārāvam atighoraṃ sudāruṇam
-
-10.30ab: bhūmau nipatya tiṣṭhanti veṣṭyāntaḥ sādhakeśvaram
-
-10.30cd: tāsāṃ kṛtvā namaskāraṃ bhittvā vāmāṅgam ātmanaḥ
-
-10.31ab: tadutthena tatas tāsāṃ dattvārghaṃ tatsamo bhavet
-
-10.31cd: ācāryo 'pi ca ṣaṇmāsaṃ maunī pratidinaṃ caret
-
-10.32ab: daśa pañca ca ye mantrāḥ pūrvam uktā mayā tava
-
-10.32cd: pūrvanyāsena saṃnaddhas trikālaṃ vahnikāryakṛt
-
-10.33ab: dhyāyet pūrvoditaṃ śūlaṃ brahmacaryaṃ samāśritaḥ
-
-10.33cd: kṛtvā pūrvoditaṃ yāgaṃ triśaktiparimaṇḍalam
-
-10.34ab: abhiṣiñcet tadātmānam ādāv ante ca daiśikaḥ
-
-10.34cd: evaṃ cīrṇavrato bhūtvā mantrī mantravid uttamaḥ
-
-10.35ab: nigrahānugrahaṃ karma kurvan na pratihanyate
-
-10.35cd: śuddhayor vinyasen mūla madhyāditritaye trayam
-
-10.36ab: vāmāṅguṣṭhe tule netre tarjanyām astram eva ca
-
-10.36cd: akṣahrīm iti khaṇḍena śabdarāśiṃ niveśayet
-
-10.37ab: naphahrīm ityanenāpi śaktimūrtiṃ vicakṣaṇaḥ
-
-10.37cd: viparītamahāmudrā prayogān mūlam eva ca
-
-10.38ab: svasthāneṣu tathāṅgāni nyāsaḥ sāmānya ity ayam
+svasthāneṣu tathāṅgāni nyāsaḥ sāmānya ity ayam // 10.38 //
 
 iti śrīmālinīvijayottare 'bhiṣekādhikāro daśamaḥ samāptaḥ
 
 dīkṣādhikāra ekādaśaḥ
 
-11.1ab: athātaḥ saṃpravakṣyāmi dīkṣāṃ paramadurlabhām
+athātaḥ saṃpravakṣyāmi dīkṣāṃ paramadurlabhām  
+bhuktimuktikarīṃ samyak sadyaḥpratyayakārikām // 11.1 //
 
-11.1cd: bhuktimuktikarīṃ samyak sadyaḥpratyayakārikām
+nāsyāṃ maṇḍalakuṇādi kiṃ cid apy upayujyate  
+na ca nyāsādikaṃ pūrvaṃ snānādi ca yathecchayā // 11.2 //
 
-11.2ab: nāsyāṃ maṇḍalakuṇādi kiṃ cid apy upayujyate
+praviśya yāgasadanaṃ sūpaliptaṃ sucarcitam  
+prāṅmukhodaṅmukho vāpi supuṣpāmbarabhūṣitaḥ // 11.3 //
 
-11.2cd: na ca nyāsādikaṃ pūrvaṃ snānādi ca yathecchayā
+dīptāṃ śaktim anusmṛtya pādāgrān mastakāvadhi  
+mahāmudrāprayogena nirdagdhāṃ cintayet tanum // 11.4 //
 
-11.3ab: praviśya yāgasadanaṃ sūpaliptaṃ sucarcitam
+anulomaprayogāc ca mālinīm amṛtaprabhām  
+cintayet tanuniṣpattyai taddhyānagatamānasaḥ // 11.5 //
 
-11.3cd: prāṅmukhodaṅmukho vāpi supuṣpāmbarabhūṣitaḥ
+śodhyādhvānaṃ tato dehe pūrvoktam anucintayet  
+tataḥ saṃśodhya vastūni śaktyaivāmṛtatāṃ nayet // 11.6 //
 
-11.4ab: dīptāṃ śaktim anusmṛtya pādāgrān mastakāvadhi
+parāsaṃpuṭamadhyasthāṃ mālinīṃ sarvakarmasu  
+yojayet vidhānajñaḥ parāṃ vā kevalāṃ priye // 11.7 //
 
-11.4cd: mahāmudrāprayogena nirdagdhāṃ cintayet tanum
+gaṇeśaṃ pūjayitvā tu purā vighnapraśāntaye  
+tataḥ svagurum ārabhya pūjayed gurupaddhatim // 11.8 //
 
-11.5ab: anulomaprayogāc ca mālinīm amṛtaprabhām
+gaṇeśādhas tataḥ sarvaṃ yajen mantrakadambakam  
+tatpatīnāṃ tato 'rghaṃ tatraiva paripūjayet // 11.9 //
 
-11.5cd: cintayet tanuniṣpattyai taddhyānagatamānasaḥ
+antyādhaḥ pūjayed vidyāṃ tadvad vidyāṃ maheśvarīm  
+mantravidyāgaṇasyāntaḥ kulaśaktiṃ niveśayet // 11.10 //
 
-11.6ab: śodhyādhvānaṃ tato dehe pūrvoktam anucintayet
+pūrvayāmyāparodakṣu māheśyādicatuṣṭayam  
+indrāṇīpūrvakaṃ tadvad aiśādidala antagam // 11.11 //
 
-11.6cd: tataḥ saṃśodhya vastūni śaktyaivāmṛtatāṃ nayet
+tatropari nyased devaṃ kūṭarūpāṇunāmunā  
+jīvaṃ daṇḍasamākrāntaṃ śūlasyopari saṃsthitam // 11.12 //
 
-11.7ab: parāsaṃpuṭamadhyasthāṃ mālinīṃ sarvakarmasu
+dakṣāṅguliṃ tato 'dhastāt tato vāmapayodharam  
+nābhikaṇṭhau tatodhastād vāmaskandhavibhūṣaṇau // 11.13 //
 
-11.7cd: yojayet vidhānajñaḥ parāṃ vā kevalāṃ priye
+śivajihvānvitaḥ paścāt tadūrdhvoṣṭhena copari  
+sarvayoginicakrāṇām adhipo 'yam udāhṛtaḥ // 11.14 //
 
-11.8ab: gaṇeśaṃ pūjayitvā tu purā vighnapraśāntaye
+asyāpy uccāraṇād eva saṃvittiḥ syāt paroditā  
+tato vīrāṣṭakaṃ paścāc chaktyuktavidhinā yajet // 11.15 //
 
-11.8cd: tataḥ svagurum ārabhya pūjayed gurupaddhatim
+prabhūtair vividhair iṣṭvā gandhadhūpaiḥ sragādibhiḥ  
+śrīkārapūrvakaṃ nāma pādāntaṃ parikalpayet // 11.16 //
 
-11.9ab: gaṇeśādhas tataḥ sarvaṃ yajen mantrakadambakam
+tataḥ śiṣyaṃ samāhūya bahudhā suparīkṣitam  
+rudraśaktyā tu saṃprokṣya devāgre viniveśayet // 11.17 //
 
-11.9cd: tatpatīnāṃ tato 'rghaṃ tatraiva paripūjayet
+bhujau tasya samālokya rudraśaktyā pradīpayet  
+tathaivāpy arpayet puṣpaṃ karayor gandhadigdhayoḥ // 11.18 //
 
-11.10ab: antyādhaḥ pūjayed vidyāṃ tadvad vidyāṃ maheśvarīm
+nirālambau tu tau dhyātvā śaktyākṛṣṭau vicintayet  
+śaktimantritanetreṇa baddhvā netre tu pūrvavat // 11.19 //
 
-11.10cd: mantravidyāgaṇasyāntaḥ kulaśaktiṃ niveśayet
+tataḥ prakṣepayet puṣpaṃ sā śaktis tatkarasthitā  
+yatra tat patate puṣpaṃ tatkulaṃ tasya lakṣayet // 11.20 //
 
-11.11ab: pūrvayāmyāparodakṣu māheśyādicatuṣṭayam
+mukham udghāṭya taṃ paścāt pādayoḥ pratipātayet  
+tato 'sya mastake cakraṃ hastayoś cārcya yogavit // 11.21 //
 
-11.11cd: indrāṇīpūrvakaṃ tadvad aiśādidala antagam
+taddhastau prerayec chaktyā yāvan mūrdhāntam āgatau  
+śivahastavidhiḥ proktaḥ sadyaḥpratyayakārakaḥ // 11.22 //
 
-11.12ab: tatropari nyased devaṃ kūṭarūpāṇunāmunā
+carukaṃ dāpayet paścāṭ kharjūrādiphalodbhavam  
+śaktyālambāṃ tanuṃ kṛtvā sthāpayed agrataḥ śiśoḥ // 11.23 //
 
-11.12cd: jīvaṃ daṇḍasamākrāntaṃ śūlasyopari saṃsthitam
+puṣpakṣepaprayogena hastam ākṛṣya dakṣiṇam  
+carukaṃ grāhayen mantrī taddhyānagatamānasaḥ // 11.24 //
 
-11.13ab: dakṣāṅguliṃ tato 'dhastāt tato vāmapayodharam
+śivahastaprayogena samāropya mukhaṃ nayet  
+anenaiva vidhānena kṣīravṛkṣasamudbhavam // 11.25 //
 
-11.13cd: nābhikaṇṭhau tatodhastād vāmaskandhavibhūṣaṇau
+dantakāṣṭhaṃ dadet devi ṣoḍaśāṅgulam āyatam  
+eteṣāṃ cālanān mantrī śaktipātaṃ parīkṣayet // 11.26 //
 
-11.14ab: śivajihvānvitaḥ paścāt tadūrdhvoṣṭhena copari
+mandatīvrādibhedena mandatīvrādikān budhaḥ  
+ity ayaṃ samayī proktaḥ saṃsthitoktena vartmanā // 11.27 //
 
-11.14cd: sarvayoginicakrāṇām adhipo 'yam udāhṛtaḥ
+cikīrṣuś ca yadāḷdīkṣām asyaivārpitamānasaḥ  
+tad iṣṭvā pūrvavad yogī kuleśaṃ tam anukramāt // 11.28 //
 
-11.15ab: asyāpy uccāraṇād eva saṃvittiḥ syāt paroditā
+saṃpūjya pūrvavac chiṣyam ṛjudehe vilokayet  
+śaktiṃ saṃcintya pādāgrān mastakāntaṃ vicakṣaṇaḥ // 11.29 //
 
-11.15cd: tato vīrāṣṭakaṃ paścāc chaktyuktavidhinā yajet
+śodhyādhvānaṃ tato nyasya sarvādhvavyāptibhāṣanām  
+śaktitattvādibhedena pūrvoktena ca vartmanā // 11.30 //
 
-11.16ab: prabhūtair vividhair iṣṭvā gandhadhūpaiḥ sragādibhiḥ
+upaviśya tatas tasya vidhānam idam ācaret  
+mūlaśodhyāt samārabhya śaktiṃ dīptānalaprabhām // 11.31 //
 
-11.16cd: śrīkārapūrvakaṃ nāma pādāntaṃ parikalpayet
+yojayec chodhyasaṃśuddhi bhāvanāgatamānasaḥ  
+evaṃ sarvāṇi śodhyāni nirdahantīm anāmayām // 11.32 //
 
-11.17ab: tataḥ śiṣyaṃ samāhūya bahudhā suparīkṣitam
+śive saṃcintayel līnāṃ niṣkale sakale 'pi vā  
+yoginā yojitā mārge svajātīyasya poṣaṇam // 11.33 //
 
-11.17cd: rudraśaktyā tu saṃprokṣya devāgre viniveśayet
+kurute nirdahaty anyad bhinnajātikadambakam  
+anayā śodhyamānasya śiṣyasyāsya mahāmatiḥ // 11.34 //
 
-11.18ab: bhujau tasya samālokya rudraśaktyā pradīpayet
+lakṣayec cihnasaṃghātam ānandādikam ādarāt  
+ānanda udbhavaḥ kampo nidrā ghūrṇiś ca pañcamī // 11.35 //
 
-11.18cd: tathaivāpy arpayet puṣpaṃ karayor gandhadigdhayoḥ
+evam āviṣṭayā śaktyā mandatīvrādibhedataḥ  
+pāśastobhapaśugrahau prakurvīta yathecchayā // 11.36 //
 
-11.19ab: nirālambau tu tau dhyātvā śaktyākṛṣṭau vicintayet
+gṛhītasya punaḥ kuryān niyogaṃ śeṣabhuktaye  
+athavā kasya cin nāyam āveśaḥ saṃprajāyate // 11.37 //
 
-11.19cd: śaktimantritanetreṇa baddhvā netre tu pūrvavat
+tad enaṃ yugapac chaktyā sabāhyābhyantare dahet  
+tayā saṃdahyamāno 'sau cchinnamūla iva drumaḥ // 11.38 //
 
-11.20ab: tataḥ prakṣepayet puṣpaṃ sā śaktis tatkarasthitā
+patate kāśyapīpṛṣṭhe ākṣepaṃ vā karoty asau  
+yasya tv evam api syān na taṃ caivopalavat tyajet // 11.39 //
 
-11.20cd: yatra tat patate puṣpaṃ tatkulaṃ tasya lakṣayet
+pṛthaktattvavidhau dīkṣāṃ yogyatāvaśyavarjinaḥ  
+tattvābhyāsavidhānena vakṣyamāṇena kārayet // 11.40 //
 
-11.21ab: mukham udghāṭya taṃ paścāt pādayoḥ pratipātayet
+iti saṃdīkṣitasyāsya mumukṣoḥ śeṣavartanam  
+kulakrameṣṭir ādeśyā pañcāvasthāsamanvitā // 11.41 //
 
-11.21cd: tato 'sya mastake cakraṃ hastayoś cārcya yogavit
+bubhukṣos tu prakurvīta samyagyogābhiṣecanam  
+tatreṣṭvā pūrvavad dehaṃ vistīrṇair vibudhair budhaiḥ [?] // 11.42 //
 
-11.22ab: taddhastau prerayec chaktyā yāvan mūrdhāntam āgatau
+hemādidīpakān aṣṭau ghṛtenāruṇavartikān  
+kulāṣṭakena saṃbodhya śivaṃ śaṅkhe prapūjayet // 11.43 //
 
-11.22cd: śivahastavidhiḥ proktaḥ sadyaḥpratyayakārakaḥ
+sarvaratnauṣadhīgarbhe gandhāmbuparipūrite  
+tenābhiṣecayet taṃ tu śivahastoktavartmanā // 11.44 //
 
-11.23ab: carukaṃ dāpayet paścāṭ kharjūrādiphalodbhavam
+ācāryasyābhiṣeko 'yam adhikārapadānvitaḥ  
+kuryāt piṇḍādibhis tadvac catuḥṣaṣṭiṃ pradīpakān // 11.45 //
 
-11.23cd: śaktyālambāṃ tanuṃ kṛtvā sthāpayed agrataḥ śiśoḥ
+abhiṣiktavidhāv eva sarvayogigaṇena tu  
+viditau bhavatas tatra gurur mokṣaprado bhavet // 11.46 //
 
-11.24ab: puṣpakṣepaprayogena hastam ākṛṣya dakṣiṇam
-
-11.24cd: carukaṃ grāhayen mantrī taddhyānagatamānasaḥ
-
-11.25ab: śivahastaprayogena samāropya mukhaṃ nayet
-
-11.25cd: anenaiva vidhānena kṣīravṛkṣasamudbhavam
-
-11.26ab: dantakāṣṭhaṃ dadet devi ṣoḍaśāṅgulam āyatam
-
-11.26cd: eteṣāṃ cālanān mantrī śaktipātaṃ parīkṣayet
-
-11.27ab: mandatīvrādibhedena mandatīvrādikān budhaḥ
-
-11.27cd: ity ayaṃ samayī proktaḥ saṃsthitoktena vartmanā
-
-11.28ab: cikīrṣuś ca yadāḷdīkṣām asyaivārpitamānasaḥ
-
-11.28cd: tad iṣṭvā pūrvavad yogī kuleśaṃ tam anukramāt
-
-11.29ab: saṃpūjya pūrvavac chiṣyam ṛjudehe vilokayet
-
-11.29cd: śaktiṃ saṃcintya pādāgrān mastakāntaṃ vicakṣaṇaḥ
-
-11.30ab: śodhyādhvānaṃ tato nyasya sarvādhvavyāptibhāṣanām
-
-11.30cd: śaktitattvādibhedena pūrvoktena ca vartmanā
-
-11.31ab: upaviśya tatas tasya vidhānam idam ācaret
-
-11.31cd: mūlaśodhyāt samārabhya śaktiṃ dīptānalaprabhām
-
-11.32ab: yojayec chodhyasaṃśuddhi bhāvanāgatamānasaḥ
-
-11.32cd: evaṃ sarvāṇi śodhyāni nirdahantīm anāmayām
-
-11.33ab: śive saṃcintayel līnāṃ niṣkale sakale 'pi vā
-
-11.33cd: yoginā yojitā mārge svajātīyasya poṣaṇam
-
-11.34ab: kurute nirdahaty anyad bhinnajātikadambakam
-
-11.34cd: anayā śodhyamānasya śiṣyasyāsya mahāmatiḥ
-
-11.35ab: lakṣayec cihnasaṃghātam ānandādikam ādarāt
-
-11.35cd: ānanda udbhavaḥ kampo nidrā ghūrṇiś ca pañcamī
-
-11.36ab: evam āviṣṭayā śaktyā mandatīvrādibhedataḥ
-
-11.36cd: pāśastobhapaśugrahau prakurvīta yathecchayā
-
-11.37ab: gṛhītasya punaḥ kuryān niyogaṃ śeṣabhuktaye
-
-11.37cd: athavā kasya cin nāyam āveśaḥ saṃprajāyate
-
-11.38ab: tad enaṃ yugapac chaktyā sabāhyābhyantare dahet
-
-11.38cd: tayā saṃdahyamāno 'sau cchinnamūla iva drumaḥ
-
-11.39ab: patate kāśyapīpṛṣṭhe ākṣepaṃ vā karoty asau
-
-11.39cd: yasya tv evam api syān na taṃ caivopalavat tyajet
-
-11.40ab: pṛthaktattvavidhau dīkṣāṃ yogyatāvaśyavarjinaḥ
-
-11.40cd: tattvābhyāsavidhānena vakṣyamāṇena kārayet
-
-11.41ab: iti saṃdīkṣitasyāsya mumukṣoḥ śeṣavartanam
-
-11.41cd: kulakrameṣṭir ādeśyā pañcāvasthāsamanvitā
-
-11.42ab: bubhukṣos tu prakurvīta samyagyogābhiṣecanam
-
-11.42cd: tatreṣṭvā pūrvavad dehaṃ vistīrṇair vibudhair budhaiḥ [?]
-
-11.43ab: hemādidīpakān aṣṭau ghṛtenāruṇavartikān
-
-11.43cd: kulāṣṭakena saṃbodhya śivaṃ śaṅkhe prapūjayet
-
-11.44ab: sarvaratnauṣadhīgarbhe gandhāmbuparipūrite
-
-11.44cd: tenābhiṣecayet taṃ tu śivahastoktavartmanā
-
-11.45ab: ācāryasyābhiṣeko 'yam adhikārapadānvitaḥ
-
-11.45cd: kuryāt piṇḍādibhis tadvac catuḥṣaṣṭiṃ pradīpakān
-
-11.46ab: abhiṣiktavidhāv eva sarvayogigaṇena tu
-
-11.46cd: viditau bhavatas tatra gurur mokṣaprado bhavet
-
-11.47ab: anayoḥ kathayej jñānaṃ trividhaṃ sarvam apy alam
-
-11.47cd: svakīyājñāṃ daded yogī svakriyākaraṇaṃ prati
+anayoḥ kathayej jñānaṃ trividhaṃ sarvam apy alam  
+svakīyājñāṃ daded yogī svakriyākaraṇaṃ prati // 11.47 //
 
 iti śrīmālinīvijayottare tantre dīkṣādhikāra ekādaśaḥ samāptaḥ
 
 dhāraṇādhikāro dvādaśaḥ
 
-12.1ab: athaitāṃ devadevasya śrutvā vācam atisphuṭām
+athaitāṃ devadevasya śrutvā vācam atisphuṭām  
+praharṣotphullanayanā jagadānandakāriṇī // 12.1 //
 
-12.1cd: praharṣotphullanayanā jagadānandakāriṇī
+saṃtoṣāmṛtasaṃtṛptā devī devagaṇārcitā  
+praṇamyāndhakahantāraṃ punar āheti bhāratīm // 12.2 //
 
-12.2ab: saṃtoṣāmṛtasaṃtṛptā devī devagaṇārcitā
+pūrvam eva tvayā proktaṃ yogī yogaṃ samabhyaset  
+tasyābhyāsaḥ kathaṃ kāryaḥ kathyatāṃ tripurāntaka // 12.3 //
 
-12.2cd: praṇamyāndhakahantāraṃ punar āheti bhāratīm
+evam ukto jagaddhātryā bhairavo bhayanāśanaḥ  
+prāha prasannagambhīrāṃ giram etām udāradhīḥ // 12.4 //
 
-12.3ab: pūrvam eva tvayā proktaṃ yogī yogaṃ samabhyaset
+yogābhyāsavidhiṃ devi kathyamānaṃ mayā śṛṇu  
+sthirībhūtena yeneha yogī siddhim avāpsyati // 12.5 //
 
-12.3cd: tasyābhyāsaḥ kathaṃ kāryaḥ kathyatāṃ tripurāntaka
+guhāyāṃ bhūgṛhe vāpi niḥśabde sumanorame  
+sarvabādhāvinirmukte yogī yogaṃ samabhyaset // 12.6 //
 
-12.4ab: evam ukto jagaddhātryā bhairavo bhayanāśanaḥ
+jitāsano jitamanā jitaprāṇo jitendriyaḥ  
+jitanidro jitakrodho jitodvego gatavyathaḥ // 12.7 //
 
-12.4cd: prāha prasannagambhīrāṃ giram etām udāradhīḥ
+lakṣyabhedena vā sarvam athavā cittabhedataḥ  
+dharādiśaktiparyantaṃ yogīśas tu prasādhayet // 12.8 //
 
-12.5ab: yogābhyāsavidhiṃ devi kathyamānaṃ mayā śṛṇu
+vyomavigrahabindvarṇabhuvanadhvanibhedataḥ  
+lakṣyabhedaḥ smṛtaḥ ṣoḍhā yathāvad upadiśyate // 12.9 //
 
-12.5cd: sthirībhūtena yeneha yogī siddhim avāpsyati
+bāhyābhyantarabhedena samuccayakṛtena ca  
+trividhaṃ kīrtitaṃ vyoma daśadhā bindur iṣyate // 12.10 //
 
-12.6ab: guhāyāṃ bhūgṛhe vāpi niḥśabde sumanorame
+kadambagolakākāraḥ sphurattārakasaprabhaḥ  
+śuklādibhedabhedena eko 'pi daśadhā mataḥ // 12.11 //
 
-12.6cd: sarvabādhāvinirmukte yogī yogaṃ samabhyaset
+ciñcinīcīravākādiprabhedād daśadhā dhvaniḥ  
+vigrahaḥ svāṇubhedāc ca dvidhā bhinno 'py anekadhā // 12.12 //
 
-12.7ab: jitāsano jitamanā jitaprāṇo jitendriyaḥ
+bhuvanānāṃ na saṅkhyāsti varṇānāṃ sā śatārdhikā  
+ekasminn api sādhye vai lakṣed atrānuṣaṅgataḥ // 12.13 //
 
-12.7cd: jitanidro jitakrodho jitodvego gatavyathaḥ
+anyāny api phalāni syur lakṣyabhedaḥ sa ucyate  
+ekam eva phalaṃ yatra cittabhedas tv asau mataḥ // 12.14 //
 
-12.8ab: lakṣyabhedena vā sarvam athavā cittabhedataḥ
+homadīkṣāviśuddhātmā samāveśopadeśavān  
+yaṃ siṣādhayiṣur yogam ādāv eva samācaret // 12.15 //
 
-12.8cd: dharādiśaktiparyantaṃ yogīśas tu prasādhayet
+hastayos tu parābījaṃ nyasya śaktim anusmaret  
+mahāmudrāprayogena viparītavidhau budhaḥ // 12.16 //
 
-12.9ab: vyomavigrahabindvarṇabhuvanadhvanibhedataḥ
+jvaladvahnipratīkāśāṃ pādāgrān mastakāntikam  
+namaskāraṃ tataḥ paścād baddhvā hṛdi dhṛtānilaḥ // 12.17 //
 
-12.9cd: lakṣyabhedaḥ smṛtaḥ ṣoḍhā yathāvad upadiśyate
+svarūpeṇa parābījam atidīptam anusmaret  
+tasya mātrātrayaṃ dhyāyet kakhatrayavinirgatam // 12.18 //
 
-12.10ab: bāhyābhyantarabhedena samuccayakṛtena ca
+tatas tālaśatād yogī samāveśam avāpnuyāt  
+brahmaghno 'pi hi saptāhāt prativāsaram abhyaset // 12.19 //
 
-12.10cd: trividhaṃ kīrtitaṃ vyoma daśadhā bindur iṣyate
+evam āviṣṭadehas tu yathoktaṃ vidhim ācaret  
+yaḥ punar guruṇaivādau kṛtāveśavidhikramaḥ // 12.20 //
 
-12.11ab: kadambagolakākāraḥ sphurattārakasaprabhaḥ
+sa vāsanānubhāvena bhūmikājayam ārabhet  
+gaṇanāthaṃ namaskṛtya saṃsmṛtya trigurukramam // 12.21 //
 
-12.11cd: śuklādibhedabhedena eko 'pi daśadhā mataḥ
+samyag āviṣṭadehaḥ syād iti dhyāyed ananyadhīḥ  
+svadehaṃ hemasaṅkāśaṃ turyāśraṃ vajralāñchitam // 12.22 //
 
-12.12ab: ciñcinīcīravākādiprabhedād daśadhā dhvaniḥ
+tato gurutvam āyāti saptaviṃśatibhir dinaiḥ  
+divasāt saptamād ūrdhvaṃ jaḍatā cāsya jāyate // 12.23 //
 
-12.12cd: vigrahaḥ svāṇubhedāc ca dvidhā bhinno 'py anekadhā
+ṣaḍbhir māsair jitavyādhir drutahemanibho bhavet  
+vajradehas tribhiś cābdair navanāgaparākramaḥ // 12.24 //
 
-12.13ab: bhuvanānāṃ na saṅkhyāsti varṇānāṃ sā śatārdhikā
+eṣā te pārthivī śuddhā dhāraṇā parikīrtitā  
+ādyā pūrvodite devi bhede pañcadaśātmake // 12.25 //
 
-12.13cd: ekasminn api sādhye vai lakṣed atrānuṣaṅgataḥ
+savyāpāraṃ smared dehaṃ drutahemasamaprabham  
+upaviṣṭaṃ ca turyāśre maṇḍale vajrabhūṣite // 12.26 //
 
-12.14ab: anyāny api phalāni syur lakṣyabhedaḥ sa ucyate
+saptāhād gurutām eti māsād vyādhivivarjitaḥ  
+ṣaḍbhir māsair dharāntaḥsthaṃ sarvaṃ jānāti tattvataḥ // 12.27 //
 
-12.14cd: ekam eva phalaṃ yatra cittabhedas tv asau mataḥ
+tribhir abdair mahīṃ bhuṅkte saptāmbhonidhimekhalām  
+dvitīyaḥ kathito bhedas tṛtīyam adhunā śṛṇu // 12.28 //
 
-12.15ab: homadīkṣāviśuddhātmā samāveśopadeśavān
+tadvad eva smared dehaṃ kiṃ tu vyāpāravarjitam  
+pūrvoktaṃ phalam āpnoti tadvat pātālasaṃyutam // 12.29 //
 
-12.15cd: yaṃ siṣādhayiṣur yogam ādāv eva samācaret
+caturthe hṛdgataṃ dhyāyed dvādaśāṅgulam āyatam  
+pūrvavarṇasvarūpeṇa savyāpāram atandritaḥ // 12.30 //
 
-12.16ab: hastayos tu parābījaṃ nyasya śaktim anusmaret
+prāpya pūrvoditaṃ sarvaṃ pātālādhipatir bhavet  
+tad eva sthiram āpnoti nirvyāpāre tu pañcame // 12.31 //
 
-12.16cd: mahāmudrāprayogena viparītavidhau budhaḥ
+sphuratsūryanibhaṃ pītaṃ ṣaṣṭhe kṛṣṇaghanāvṛtam  
+nistaraṅgaṃ smaret tadvat saptame 'pi vicakṣaṇaḥ // 12.32 //
 
-12.17ab: jvaladvahnipratīkāśāṃ pādāgrān mastakāntikam
+dvaye 'py atra sthirībhūte bhūr bhuvaḥ svar iti trayam  
+vetti bhuṅkte ca lokānāṃ puroktair eva vatsaraiḥ // 12.33 //
 
-12.17cd: namaskāraṃ tataḥ paścād baddhvā hṛdi dhṛtānilaḥ
+sakalaṃ hṛdayāntaḥstham ātmānaṃ kanakaprabham  
+svaprabhādyotitāśeṣa dehāntam anucintayet // 12.34 //
 
-12.18ab: svarūpeṇa parābījam atidīptam anusmaret
+savyāpārādibhedena saptalokīṃ tu pūrvavat  
+vetti bhuṅkte sthirībhūte bhede 'smin navame budhaḥ // 12.35 //
 
-12.18cd: tasya mātrātrayaṃ dhyāyet kakhatrayavinirgatam
+ravibimbanibhaṃ pītaṃ pūrvavad dvitayaṃ smaret  
+brahmalokam avāpnoti pūrvoktenaiva vartmanā // 12.36 //
 
-12.19ab: tatas tālaśatād yogī samāveśam avāpnuyāt
+adhaḥprakāśakaṃ pītaṃ dvirūpaṃ pūrvavan mahat  
+cintayen matsamo bhūtvā mallokam anugacchati // 12.37 //
 
-12.19cd: brahmaghno 'pi hi saptāhāt prativāsaram abhyaset
+sabāhyābhyantaraṃ pītaṃ tejaḥ sarvaprakāśakam  
+cintayec chatarudrāṇām adhipatvam avāpnuyāt // 12.38 //
 
-12.20ab: evam āviṣṭadehas tu yathoktaṃ vidhim ācaret
+ity evaṃ pṛthivītattvam abhyasyaṃ daśapañcadhā  
+yogibhir yogasiddhyarthaṃ tatphalāni bubhukṣayā // 12.39 //
 
-12.20cd: yaḥ punar guruṇaivādau kṛtāveśavidhikramaḥ
+yogyatāvaśagā jātā yasya yatraiva vāsanā  
+sa tatraiva niyoktavyo dīkṣākāle vicakṣaṇaiḥ // 12.40 //
 
-12.21ab: sa vāsanānubhāvena bhūmikājayam ārabhet
+yo yatra yojitas tattve sa tasmān na nivartate  
+tatphalaṃ sarvam āsādya śivayukto 'pavṛjyate // 12.41 //
 
-12.21cd: gaṇanāthaṃ namaskṛtya saṃsmṛtya trigurukramam
+ayukto 'py adhvasaṃśuddhiṃ saṃprāpya bhuvaneśataḥ  
+śuddhaḥ śivatvam āyāti dagdhasaṃsārabandhanaḥ // 12.42 //
 
-12.22ab: samyag āviṣṭadehaḥ syād iti dhyāyed ananyadhīḥ
-
-12.22cd: svadehaṃ hemasaṅkāśaṃ turyāśraṃ vajralāñchitam
-
-12.23ab: tato gurutvam āyāti saptaviṃśatibhir dinaiḥ
-
-12.23cd: divasāt saptamād ūrdhvaṃ jaḍatā cāsya jāyate
-
-12.24ab: ṣaḍbhir māsair jitavyādhir drutahemanibho bhavet
-
-12.24cd: vajradehas tribhiś cābdair navanāgaparākramaḥ
-
-12.25ab: eṣā te pārthivī śuddhā dhāraṇā parikīrtitā
-
-12.25cd: ādyā pūrvodite devi bhede pañcadaśātmake
-
-12.26ab: savyāpāraṃ smared dehaṃ drutahemasamaprabham
-
-12.26cd: upaviṣṭaṃ ca turyāśre maṇḍale vajrabhūṣite
-
-12.27ab: saptāhād gurutām eti māsād vyādhivivarjitaḥ
-
-12.27cd: ṣaḍbhir māsair dharāntaḥsthaṃ sarvaṃ jānāti tattvataḥ
-
-12.28ab: tribhir abdair mahīṃ bhuṅkte saptāmbhonidhimekhalām
-
-12.28cd: dvitīyaḥ kathito bhedas tṛtīyam adhunā śṛṇu
-
-12.29ab: tadvad eva smared dehaṃ kiṃ tu vyāpāravarjitam
-
-12.29cd: pūrvoktaṃ phalam āpnoti tadvat pātālasaṃyutam
-
-12.30ab: caturthe hṛdgataṃ dhyāyed dvādaśāṅgulam āyatam
-
-12.30cd: pūrvavarṇasvarūpeṇa savyāpāram atandritaḥ
-
-12.31ab: prāpya pūrvoditaṃ sarvaṃ pātālādhipatir bhavet
-
-12.31cd: tad eva sthiram āpnoti nirvyāpāre tu pañcame
-
-12.32ab: sphuratsūryanibhaṃ pītaṃ ṣaṣṭhe kṛṣṇaghanāvṛtam
-
-12.32cd: nistaraṅgaṃ smaret tadvat saptame 'pi vicakṣaṇaḥ
-
-12.33ab: dvaye 'py atra sthirībhūte bhūr bhuvaḥ svar iti trayam
-
-12.33cd: vetti bhuṅkte ca lokānāṃ puroktair eva vatsaraiḥ
-
-12.34ab: sakalaṃ hṛdayāntaḥstham ātmānaṃ kanakaprabham
-
-12.34cd: svaprabhādyotitāśeṣa dehāntam anucintayet
-
-12.35ab: savyāpārādibhedena saptalokīṃ tu pūrvavat
-
-12.35cd: vetti bhuṅkte sthirībhūte bhede 'smin navame budhaḥ
-
-12.36ab: ravibimbanibhaṃ pītaṃ pūrvavad dvitayaṃ smaret
-
-12.36cd: brahmalokam avāpnoti pūrvoktenaiva vartmanā
-
-12.37ab: adhaḥprakāśakaṃ pītaṃ dvirūpaṃ pūrvavan mahat
-
-12.37cd: cintayen matsamo bhūtvā mallokam anugacchati
-
-12.38ab: sabāhyābhyantaraṃ pītaṃ tejaḥ sarvaprakāśakam
-
-12.38cd: cintayec chatarudrāṇām adhipatvam avāpnuyāt
-
-12.39ab: ity evaṃ pṛthivītattvam abhyasyaṃ daśapañcadhā
-
-12.39cd: yogibhir yogasiddhyarthaṃ tatphalāni bubhukṣayā
-
-12.40ab: yogyatāvaśagā jātā yasya yatraiva vāsanā
-
-12.40cd: sa tatraiva niyoktavyo dīkṣākāle vicakṣaṇaiḥ
-
-12.41ab: yo yatra yojitas tattve sa tasmān na nivartate
-
-12.41cd: tatphalaṃ sarvam āsādya śivayukto 'pavṛjyate
-
-12.42ab: ayukto 'py adhvasaṃśuddhiṃ saṃprāpya bhuvaneśataḥ
-
-12.42cd: śuddhaḥ śivatvam āyāti dagdhasaṃsārabandhanaḥ
-
-iti śrīmālinīvijayottare tantre prathamadhāraṇādhikāro dvādaśaḥ
-
+iti śrīmālinīvijayottare tantre prathamadhāraṇādhikāro dvādaśaḥ  
 samāptaḥ
 
 jalādimahābhūtajayādhikāras trayodaśaḥ
 
-13.1ab: athātaḥ sampravakṣyāmi dhāraṇāṃ vāruṇīm imām
+athātaḥ sampravakṣyāmi dhāraṇāṃ vāruṇīm imām  
+yayā saṃsiddhayogena jalāntādhipatir bhavet // 13.1 //
 
-13.1cd: yayā saṃsiddhayogena jalāntādhipatir bhavet
+jalāntaḥsthaṃ smared dehaṃ sitaṃ śītaṃ suvartulam  
+sabāhyābhyantaraṃ yogī nānyad astīti cintayet // 13.2 //
 
-13.2ab: jalāntaḥsthaṃ smared dehaṃ sitaṃ śītaṃ suvartulam
+evam abhyasyatas tasya saptāhāt klinnatā bhavet  
+pittavyādhiparityakto māsena bhavati dhruvam // 13.3 //
 
-13.2cd: sabāhyābhyantaraṃ yogī nānyad astīti cintayet
+snigdhāṅgaḥ snigdhadṛṣṭiś ca nīlakuñcitamūrdhajaḥ  
+bhavaty abdena yogīndras tribhir varṣati meghavat // 13.4 //
 
-13.3ab: evam abhyasyatas tasya saptāhāt klinnatā bhavet
+ity eṣā vāruṇī proktā prathamā śuddhadhāraṇā  
+adhunā saṃpravakṣyāmi bhedair bhinnām imāṃ punaḥ // 13.5 //
 
-13.3cd: pittavyādhiparityakto māsena bhavati dhruvam
+pūrvavac cintayed dehaṃ savyāpāraṃ sitaṃ svakam  
+jalopari sthitaṃ devi tadgatenāntarātmanā // 13.6 //
 
-13.4ab: snigdhāṅgaḥ snigdhadṛṣṭiś ca nīlakuñcitamūrdhajaḥ
+saptāhān mucyate rogaiḥ sarvaiḥ pittasamudbhavaiḥ  
+ṣaṇmāsāj jāyate sthairyaṃ yadi tanmayatāṃ gataḥ // 13.7 //
 
-13.4cd: bhavaty abdena yogīndras tribhir varṣati meghavat
+jalāvaraṇavijñānam abdair asya tribhir bhavet  
+nirvyāpāraprabhede 'pi sarvatra varuṇopamaḥ // 13.8 //
 
-13.5ab: ity eṣā vāruṇī proktā prathamā śuddhadhāraṇā
+sa yāti vāruṇaṃ tattvaṃ bhūmikāḥ kramaśo 'bhyaset  
+pūrvavat kaṇṭhamadhyastham ātmānaṃ dvādaśāṅgulam // 13.9 //
 
-13.5cd: adhunā saṃpravakṣyāmi bhedair bhinnām imāṃ punaḥ
+saṃsmarañ jalatattveśaṃ prapaśyaty acirād dhruvam  
+taddṛṣṭiḥ sthiratām eti svarūpe pañcame sthire // 13.10 //
 
-13.6ab: pūrvavac cintayed dehaṃ savyāpāraṃ sitaṃ svakam
+dvibhede 'pi sthirībhūte candrabimbe ghanāvṛte  
+tatsamānatvam abhyeti tataḥ sakalarūpiṇī // 13.11 //
 
-13.6cd: jalopari sthitaṃ devi tadgatenāntarātmanā
+cintyate deham āpūrya sitavarṇena tejasā  
+tad eva sthiratām eti tatra susthiratāṃ gate // 13.12 //
 
-13.7ab: saptāhān mucyate rogaiḥ sarvaiḥ pittasamudbhavaiḥ
+ghanamuktendubimbābhaṃ tataḥ samanucintayet  
+tatpatitvaṃ samabhyeti dvitīye sthiratāṃ vrajet // 13.13 //
 
-13.7cd: ṣaṇmāsāj jāyate sthairyaṃ yadi tanmayatāṃ gataḥ
+adhaḥprakāśakaṃ śuklaṃ tatas tejo vicintayet  
+vidyeśvaratvam āpnoti jalāvaraṇasaṃbhavam // 13.14 //
 
-13.8ab: jalāvaraṇavijñānam abdair asya tribhir bhavet
+svadehavyāpini dhyāte tatrasthe śuklatejasi  
+sarvādhipatyam āpnoti susthire tatra susthiram // 13.15 //
 
-13.8cd: nirvyāpāraprabhede 'pi sarvatra varuṇopamaḥ
+dhyeyatattvasamānatvam avasthātritaye sthire  
+dvitaye ca tadīśāna saṃvittir upajāyate // 13.16 //
 
-13.9ab: sa yāti vāruṇaṃ tattvaṃ bhūmikāḥ kramaśo 'bhyaset
+dvitaye 'nyatra tattulyaḥ sthiro bhavati yogavit  
+ṣaṭke sarveśatām eti dvitaye 'nyatra tu cyutiḥ // 13.17 //
 
-13.9cd: pūrvavat kaṇṭhamadhyastham ātmānaṃ dvādaśāṅgulam
+ity ayaṃ sarvatattveṣu bhede pañcadaśātmake  
+jñeyo vidhir vidhānajñaiḥ phalapañcakasiddhidaḥ // 13.18 //
 
-13.10ab: saṃsmarañ jalatattveśaṃ prapaśyaty acirād dhruvam
+tat phalāntaram etasmād uktaṃ yac cāpi vakṣyate  
+anuṣaṅgaphalaṃ jñeyaṃ tat sarvam avicārataḥ // 13.19 //
 
-13.10cd: taddṛṣṭiḥ sthiratām eti svarūpe pañcame sthire
+itīyaṃ vāruṇī proktā prabhedair daśapañcabhiḥ  
+yogināṃ yogasiddhyartham āgneyīm adhunā śṛṇu // 13.20 //
 
-13.11ab: dvibhede 'pi sthirībhūte candrabimbe ghanāvṛte
+trikoṇaṃ cintayed dehaṃ raktajvālāvalīdharam  
+svaśarīrotthito vahnir jvalan vai sarvadāhakaḥ // 13.21 //
 
-13.11cd: tatsamānatvam abhyeti tataḥ sakalarūpiṇī
+saptabhir divasair devi taikṣṇyam asyopajāyate  
+vātaśleṣmabhavaiḥ sarvair māsān mucyati sādhakaḥ // 13.22 //
 
-13.12ab: cintyate deham āpūrya sitavarṇena tejasā
+nidrāhīnaś ca bahvāśī svalpaviṇmūtrakṛd bhavet  
+icchayā nirdahed yad yat spṛṣṭaṃ vastu ṛtukṣayāt // 13.23 //
 
-13.12cd: tad eva sthiratām eti tatra susthiratāṃ gate
+tryabdād agnisamo bhūtvā krīḍaty agnir yathecchayā  
+sarvaṃ nirdahati kruddhaḥ saśailavanakānanam // 13.24 //
 
-13.13ab: ghanamuktendubimbābhaṃ tataḥ samanucintayet
+trikoṇamaṇḍalārūḍham ātmānam anucintayet  
+savyāpārādibhedena sarvatrāpi vicakṣaṇaḥ // 13.25 //
 
-13.13cd: tatpatitvaṃ samabhyeti dvitīye sthiratāṃ vrajet
+saptāhād vyādhibhir hīnaḥ ṣaṇmāsād agnivad bhavet  
+tribhir abdaiḥ sa saṃpūrṇaṃ tejastattvaṃ prapaśyati // 13.26 //
 
-13.14ab: adhaḥprakāśakaṃ śuklaṃ tatas tejo vicintayet
+yacchaktibhede yad dṛṣṭaṃ tat tadbhede sthirībhavet  
+pūrvavat tālumadhyastham ātmānaṃ jvalanaprabham // 13.27 //
 
-13.14cd: vidyeśvaratvam āpnoti jalāvaraṇasaṃbhavam
+dhyāyan prapaśyate tejas tattveśān akhilān kramāt  
+dhūmākrāntāgnisaṃkāśaṃ ravibimbasamākṛtim // 13.28 //
 
-13.15ab: svadehavyāpini dhyāte tatrasthe śuklatejasi
+dhyāyaṃs tanmadhyatas tejas tattveśasamatāṃ vrajet  
+prabhāhatatamojālaṃ vidhūmāgnisamaprabham // 13.29 //
 
-13.15cd: sarvādhipatyam āpnoti susthire tatra susthiram
+tatraiva sakalaṃ dhyāyet tatpatitvam avāpnuyāt  
+divasāgniprabhākāraṃ tatra tejo vicintayet // 13.30 //
 
-13.16ab: dhyeyatattvasamānatvam avasthātritaye sthire
+tanmantreśvaratām eti tatra susthiratām gataḥ  
+maṇipradīpasaṃkāśaṃ tejas tatra prakāśayet // 13.31 //
 
-13.16cd: dvitaye ca tadīśāna saṃvittir upajāyate
+mantreśeśatvam abhyeti yogī tanmayatāṃ gataḥ  
+sabāhyābhyantaraṃ tejo dhyāyan sarvatra tadgataḥ // 13.32 //
 
-13.17ab: dvitaye 'nyatra tattulyaḥ sthiro bhavati yogavit
+tasmān na cyavate sthānād āsaṃhāram akhaṇḍitaḥ  
+saṃhāre tu paraṃ śāntaṃ padam abhyeti śāṅkaram // 13.33 //
 
-13.17cd: ṣaṭke sarveśatām eti dvitaye 'nyatra tu cyutiḥ
+ity eṣā pañcadaśadhā kathitā vahnidhāraṇā  
+svadehaṃ cintayet kṛṣṇaṃ vṛttaṃ ṣaḍbindulāñchitam // 13.34 //
 
-13.18ab: ity ayaṃ sarvatattveṣu bhede pañcadaśātmake
+calaṃ sacūcūśabdaṃ ca vāyavīṃ dhāraṇāṃ śritaḥ  
+calatvaṃ kaphajavyādhivicchedād vāyuvad bhavet // 13.35 //
 
-13.18cd: jñeyo vidhir vidhānajñaiḥ phalapañcakasiddhidaḥ
+ṣaṇmāsam abhyased yogī tadgatenāntarātmanā  
+yojanānāṃ śataṃ gatvā muhūrtād ety akhedataḥ // 13.36 //
 
-13.19ab: tat phalāntaram etasmād uktaṃ yac cāpi vakṣyate
+vatsarais tu tribhiḥ sākṣād vāyurūpadharo bhavet  
+cūrṇayaty adrisaṃghātaṃ vṛkṣān unmūlayaty api // 13.37 //
 
-13.19cd: anuṣaṅgaphalaṃ jñeyaṃ tat sarvam avicārataḥ
+kruddhaś cālayate śakraṃ sabhṛtyabalavāhanam  
+nīlāñjananibhaṃ deham ātmīyam anucintayet // 13.38 //
 
-13.20ab: itīyaṃ vāruṇī proktā prabhedair daśapañcabhiḥ
+pūrvoktaṃ sarvam āpnoti ṣaṇmāsān nātra saṃśayaḥ  
+tryabdāt prapaśyate vāyu tattvaṃ tanmayatāṃ gataḥ // 13.39 //
 
-13.20cd: yogināṃ yogasiddhyartham āgneyīm adhunā śṛṇu
+bhruvor madhye smared rūpam ātmano 'ñjanasaṃnibham  
+paśyate vāyutattveśān āśugān akhilān api // 13.40 //
 
-13.21ab: trikoṇaṃ cintayed dehaṃ raktajvālāvalīdharam
+ghanāvṛtendranīlābharavibimbasamākṛtim  
+dhyāyaṃs tatsamatām eti tatsaṃlīno yadā bhavet // 13.41 //
 
-13.21cd: svaśarīrotthito vahnir jvalan vai sarvadāhakaḥ
+bhinnendranīlasaṃkāśaṃ sakalaṃ tatra cintayet  
+tanmantreśatvam āpnoti tatas tasyeśatām api // 13.42 //
 
-13.22ab: saptabhir divasair devi taikṣṇyam asyopajāyate
+sarvavyāpini tadvarṇe dhyāte tejasy avāpnuyāt  
+tadāpradhṛṣyatām eti tatrādhordhvavisarpiṇi // 13.43 //
 
-13.22cd: vātaśleṣmabhavaiḥ sarvair māsān mucyati sādhakaḥ
+itīyaṃ kathitā divyā dhāraṇā vāyusambhavā  
+svadehaṃ vāyuvad dhyātvā tadabhāvam anusmaran // 13.44 //
 
-13.23ab: nidrāhīnaś ca bahvāśī svalpaviṇmūtrakṛd bhavet
+divasaiḥ saptabhir yogī śūnyatāṃ pratipadyate  
+māsamātreṇa bhogīndrair api daṣṭo na muhyati // 13.45 //
 
-13.23cd: icchayā nirdahed yad yat spṛṣṭaṃ vastu ṛtukṣayāt
+sarvavyādhiparityakto valīpalitavarjitaḥ  
+ṣaṇmāsād gaganākāraḥ sūkṣmarandhrair api vrajet // 13.46 //
 
-13.24ab: tryabdād agnisamo bhūtvā krīḍaty agnir yathecchayā
+vatsaratritayāt sākṣād vyomavac ca bhaviṣyati  
+icchayaiva mahākāyaḥ sūkṣmadehas tathecchayā // 13.47 //
 
-13.24cd: sarvaṃ nirdahati kruddhaḥ saśailavanakānanam
+acchedyaś cāpy abhedyaś ca cchidrāṃ paśyati medinīm  
+śatapuṣparasocchiṣṭam ūṣāgarbhakhavan nijam // 13.48 //
 
-13.25ab: trikoṇamaṇḍalārūḍham ātmānam anucintayet
+dehaṃ cintayatas tryabdād vyomajñānaṃ prajāyate  
+pūrvoktaṃ ca phalaṃ sarvaṃ saptāhādikam āpnuyāt // 13.49 //
 
-13.25cd: savyāpārādibhedena sarvatrāpi vicakṣaṇaḥ
+lalāṭe cintayet tadvad dvādaśāṅgulam āyatam  
+tattattveśān kramāt sarvān prapaśyaty agrataḥ sthitān // 13.50 //
 
-13.26ab: saptāhād vyādhibhir hīnaḥ ṣaṇmāsād agnivad bhavet
+rāhugrastendubimbābhaṃ dhyāyaṃs tatsamatāṃ vrajet  
+sakalaṃ candrabimbābham tatrastham anucintayet // 13.51 //
 
-13.26cd: tribhir abdaiḥ sa saṃpūrṇaṃ tejastattvaṃ prapaśyati
+tanmantreśatvam āpnoti jyotsnayā cendratām api  
+tayaivādhovisarpiṇyā sabāhyābhyantaraṃ budhaḥ // 13.52 //
 
-13.27ab: yacchaktibhede yad dṛṣṭaṃ tat tadbhede sthirībhavet
+mantreśvareśatām āpya vijñānam atulaṃ labhet  
+tayā cordhvavisarpiṇyā jyotsnayāmṛtarūpayā // 13.53 //
 
-13.27cd: pūrvavat tālumadhyastham ātmānaṃ jvalanaprabham
+svatantratvam anuprāpya na kva cit pratihanyate  
+ity evaṃ pañcatattvānāṃ dhāraṇāḥ parikīrtitāḥ // 13.54 //
 
-13.28ab: dhyāyan prapaśyate tejas tattveśān akhilān kramāt
+śuddhādyasthā tu saṃvittir bhūtāveśo 'tra pañcadhā  
+tāsv eva saṃdadhac cittaṃ viṣādikṣaya ātmanaḥ // 13.55 //
 
-13.28cd: dhūmākrāntāgnisaṃkāśaṃ ravibimbasamākṛtim
+anyasyām api saṃvittau yasyām eva nijecchayā  
+cetaḥ samyak sthirīkuryāt tayā tatphalam aśnute // 13.56 //
 
-13.29ab: dhyāyaṃs tanmadhyatas tejas tattveśasamatāṃ vrajet
+ekāpi bhāvyamāneyam avāntaravibhedataḥ  
+antarāyatvam abhyeti tatra kuryān na saṃsthitim // 13.57 //
 
-13.29cd: prabhāhatatamojālaṃ vidhūmāgnisamaprabham
+saṃsthitiṃ tatra kurvanto na prāpsyanty uttamaṃ phalam  
+dhāraṇāpañcake siddhe piśācādyā guṇāṣṭakāḥ // 13.58 //
 
-13.30ab: tatraiva sakalaṃ dhyāyet tatpatitvam avāpnuyāt
+aindrāntāḥ pañca siddhyanti yogināṃ bhedato 'pi vā  
+iṣṭāḥ pañcadaśāvasthāḥ krameṇaiva samabhyasan // 13.59 //
 
-13.30cd: divasāgniprabhākāraṃ tatra tejo vicintayet
+tryabdād ādyāṃ prasādhyānyāṃ dvābhyām ekena cāparām  
+ṣaṇmāsāt pañcabhiś cānyāṃ caturbhis tribhir eva ca // 13.60 //
 
-13.31ab: tanmantreśvaratām eti tatra susthiratām gataḥ
+dvābhyām ekena pakṣeṇa daśabhiḥ pañcabhir dinaiḥ  
+tribhir dvābhyām athaikena vyastecchoḥ pūrvavat kramaḥ // 13.61 //
 
-13.31cd: maṇipradīpasaṃkāśaṃ tejas tatra prakāśayet
-
-13.32ab: mantreśeśatvam abhyeti yogī tanmayatāṃ gataḥ
-
-13.32cd: sabāhyābhyantaraṃ tejo dhyāyan sarvatra tadgataḥ
-
-13.33ab: tasmān na cyavate sthānād āsaṃhāram akhaṇḍitaḥ
-
-13.33cd: saṃhāre tu paraṃ śāntaṃ padam abhyeti śāṅkaram
-
-13.34ab: ity eṣā pañcadaśadhā kathitā vahnidhāraṇā
-
-13.34cd: svadehaṃ cintayet kṛṣṇaṃ vṛttaṃ ṣaḍbindulāñchitam
-
-13.35ab: calaṃ sacūcūśabdaṃ ca vāyavīṃ dhāraṇāṃ śritaḥ
-
-13.35cd: calatvaṃ kaphajavyādhivicchedād vāyuvad bhavet
-
-13.36ab: ṣaṇmāsam abhyased yogī tadgatenāntarātmanā
-
-13.36cd: yojanānāṃ śataṃ gatvā muhūrtād ety akhedataḥ
-
-13.37ab: vatsarais tu tribhiḥ sākṣād vāyurūpadharo bhavet
-
-13.37cd: cūrṇayaty adrisaṃghātaṃ vṛkṣān unmūlayaty api
-
-13.38ab: kruddhaś cālayate śakraṃ sabhṛtyabalavāhanam
-
-13.38cd: nīlāñjananibhaṃ deham ātmīyam anucintayet
-
-13.39ab: pūrvoktaṃ sarvam āpnoti ṣaṇmāsān nātra saṃśayaḥ
-
-13.39cd: tryabdāt prapaśyate vāyu tattvaṃ tanmayatāṃ gataḥ
-
-13.40ab: bhruvor madhye smared rūpam ātmano 'ñjanasaṃnibham
-
-13.40cd: paśyate vāyutattveśān āśugān akhilān api
-
-13.41ab: ghanāvṛtendranīlābharavibimbasamākṛtim
-
-13.41cd: dhyāyaṃs tatsamatām eti tatsaṃlīno yadā bhavet
-
-13.42ab: bhinnendranīlasaṃkāśaṃ sakalaṃ tatra cintayet
-
-13.42cd: tanmantreśatvam āpnoti tatas tasyeśatām api
-
-13.43ab: sarvavyāpini tadvarṇe dhyāte tejasy avāpnuyāt
-
-13.43cd: tadāpradhṛṣyatām eti tatrādhordhvavisarpiṇi
-
-13.44ab: itīyaṃ kathitā divyā dhāraṇā vāyusambhavā
-
-13.44cd: svadehaṃ vāyuvad dhyātvā tadabhāvam anusmaran
-
-13.45ab: divasaiḥ saptabhir yogī śūnyatāṃ pratipadyate
-
-13.45cd: māsamātreṇa bhogīndrair api daṣṭo na muhyati
-
-13.46ab: sarvavyādhiparityakto valīpalitavarjitaḥ
-
-13.46cd: ṣaṇmāsād gaganākāraḥ sūkṣmarandhrair api vrajet
-
-13.47ab: vatsaratritayāt sākṣād vyomavac ca bhaviṣyati
-
-13.47cd: icchayaiva mahākāyaḥ sūkṣmadehas tathecchayā
-
-13.48ab: acchedyaś cāpy abhedyaś ca cchidrāṃ paśyati medinīm
-
-13.48cd: śatapuṣparasocchiṣṭam ūṣāgarbhakhavan nijam
-
-13.49ab: dehaṃ cintayatas tryabdād vyomajñānaṃ prajāyate
-
-13.49cd: pūrvoktaṃ ca phalaṃ sarvaṃ saptāhādikam āpnuyāt
-
-13.50ab: lalāṭe cintayet tadvad dvādaśāṅgulam āyatam
-
-13.50cd: tattattveśān kramāt sarvān prapaśyaty agrataḥ sthitān
-
-13.51ab: rāhugrastendubimbābhaṃ dhyāyaṃs tatsamatāṃ vrajet
-
-13.51cd: sakalaṃ candrabimbābham tatrastham anucintayet
-
-13.52ab: tanmantreśatvam āpnoti jyotsnayā cendratām api
-
-13.52cd: tayaivādhovisarpiṇyā sabāhyābhyantaraṃ budhaḥ
-
-13.53ab: mantreśvareśatām āpya vijñānam atulaṃ labhet
-
-13.53cd: tayā cordhvavisarpiṇyā jyotsnayāmṛtarūpayā
-
-13.54ab: svatantratvam anuprāpya na kva cit pratihanyate
-
-13.54cd: ity evaṃ pañcatattvānāṃ dhāraṇāḥ parikīrtitāḥ
-
-13.55ab: śuddhādyasthā tu saṃvittir bhūtāveśo 'tra pañcadhā
-
-13.55cd: tāsv eva saṃdadhac cittaṃ viṣādikṣaya ātmanaḥ
-
-13.56ab: anyasyām api saṃvittau yasyām eva nijecchayā
-
-13.56cd: cetaḥ samyak sthirīkuryāt tayā tatphalam aśnute
-
-13.57ab: ekāpi bhāvyamāneyam avāntaravibhedataḥ
-
-13.57cd: antarāyatvam abhyeti tatra kuryān na saṃsthitim
-
-13.58ab: saṃsthitiṃ tatra kurvanto na prāpsyanty uttamaṃ phalam
-
-13.58cd: dhāraṇāpañcake siddhe piśācādyā guṇāṣṭakāḥ
-
-13.59ab: aindrāntāḥ pañca siddhyanti yogināṃ bhedato 'pi vā
-
-13.59cd: iṣṭāḥ pañcadaśāvasthāḥ krameṇaiva samabhyasan
-
-13.60ab: tryabdād ādyāṃ prasādhyānyāṃ dvābhyām ekena cāparām
-
-13.60cd: ṣaṇmāsāt pañcabhiś cānyāṃ caturbhis tribhir eva ca
-
-13.61ab: dvābhyām ekena pakṣeṇa daśabhiḥ pañcabhir dinaiḥ
-
-13.61cd: tribhir dvābhyām athaikena vyastecchoḥ pūrvavat kramaḥ
-
-13.62ab: śāśvataṃ padam āpnoti bhuktvā siddhiṃ yathepsitām
+śāśvataṃ padam āpnoti bhuktvā siddhiṃ yathepsitām // 13.62 //
 
 iti śrīmālinīvijayottare tantre bhūtajayādhikāras trayodaśaḥ samāptaḥ
 
 tanmātradhāraṇādhikāraś caturdaśaḥ
 
-14.1ab: atha gandhādipūrvāṇāṃ tanmātrāṇām anukramāt
+atha gandhādipūrvāṇāṃ tanmātrāṇām anukramāt  
+dhāraṇāḥ saṃpravakṣyāmi tatphalānāṃ prasiddhaye // 14.1 //
 
-14.1cd: dhāraṇāḥ saṃpravakṣyāmi tatphalānāṃ prasiddhaye
+pītakaṃ gandhatanmātraṃ turyāśraṃ parvasaṃmitam  
+nāsārandhrāgragaṃ dhyāyed vajralāñchanalāñchitam // 14.2 //
 
-14.2ab: pītakaṃ gandhatanmātraṃ turyāśraṃ parvasaṃmitam
+daśamād divasād ūrdhvaṃ yogino 'nanyacetasaḥ  
+kvāpi gandhaḥ samāyāti dvidhābhūto 'py anekadhā // 14.3 //
 
-14.2cd: nāsārandhrāgragaṃ dhyāyed vajralāñchanalāñchitam
+tato 'sya ṛtumātreṇa śuddho gandhaḥ sthirībhavet  
+ṣaḍbhir māsaiḥ svayaṃ gandha maya eva bhaviṣyati // 14.4 //
 
-14.3ab: daśamād divasād ūrdhvaṃ yogino 'nanyacetasaḥ
+yo yatra rocate gandhas taṃ tatra kurute bhṛśam  
+tryabdāt siddhim avāpnoti prepsitāṃ pāñcabhautikīm // 14.5 //
 
-14.3cd: kvāpi gandhaḥ samāyāti dvidhābhūto 'py anekadhā
+tadūrdhvam ātmano rūpaṃ tatra saṃcintayed yadi  
+gandhāvaraṇavijñānaṃ tribhir abdair avāpnuyāt // 14.6 //
 
-14.4ab: tato 'sya ṛtumātreṇa śuddho gandhaḥ sthirībhavet
+īṣaddīptiyutaṃ tatra tanmaṇḍalavivarjitam  
+dhyāyan prapaśyate sarvān gandhāvaraṇavāsinaḥ // 14.7 //
 
-14.4cd: ṣaḍbhir māsaiḥ svayaṃ gandha maya eva bhaviṣyati
+dharātattvoktabimbābhaṃ tatraivam anucintayan  
+tatsamānatvam abhyeti pūrvavad dvitaye sthire // 14.8 //
 
-14.5ab: yo yatra rocate gandhas taṃ tatra kurute bhṛśam
+svarūpaṃ tatra saṃcintya bhāsayantam adhaḥsthitam  
+tadīśatvam avāpnoti pūrvoktenaiva vartmanā // 14.9 //
 
-14.5cd: tryabdāt siddhim avāpnoti prepsitāṃ pāñcabhautikīm
+dharātattvoktavat sarvam ata ūrdhvam anusmaran  
+tadrūpaṃ phalam āpnoti gandhāvaraṇasaṃsthitam // 14.10 //
 
-14.6ab: tadūrdhvam ātmano rūpaṃ tatra saṃcintayed yadi
+rasarūpām ato vakṣye dhāraṇāṃ yogisevitām  
+yayā sarvarasāvāptir yoginaḥ saṃprajāyate // 14.11 //
 
-14.6cd: gandhāvaraṇavijñānaṃ tribhir abdair avāpnuyāt
+jalabudbudasaṃkāśaṃ rājanāḍyagrasaṃsthitaṃ  
+cintayed rasatanmātraṃ jihvāgrādhāram ātmanaḥ // 14.12 //
 
-14.7ab: īṣaddīptiyutaṃ tatra tanmaṇḍalavivarjitam
+suśītaṃ ṣaḍrasaṃ snigdhaṃ tadgatenāntarātmanā  
+tato 'sya māsamātreṇa rasāsvādaḥ pravartate // 14.13 //
 
-14.7cd: dhyāyan prapaśyate sarvān gandhāvaraṇavāsinaḥ
+lavaṇādīn parityajya yadā madhuratāṃ gataḥ  
+tadā tan nigiran yogī ṣaṇmāsān mṛtyujid bhavet // 14.14 //
 
-14.8ab: dharātattvoktabimbābhaṃ tatraivam anucintayan
+jarāvyādhivinirmuktaḥ kṛṣṇakeśo 'cyutadyutiḥ  
+jīved ācandratārārkam abhyasyaṃś ca kva cit kva cit // 14.15 //
 
-14.8cd: tatsamānatvam abhyeti pūrvavad dvitaye sthire
+pūrvoktabudbudākāraṃ svarūpam anucintayan  
+nīrāvaraṇavijñānam āpnotīti kim adbhutam // 14.16 //
 
-14.9ab: svarūpaṃ tatra saṃcintya bhāsayantam adhaḥsthitam
+tam eva dyutisaṃyuktaṃ dhyāyann ādhāravarjitam  
+paśyate vatsaraiḥ sarvaṃ rasāvaraṇam āśritam // 14.17 //
 
-14.9cd: tadīśatvam avāpnoti pūrvoktenaiva vartmanā
+jalatattvoktabimbādi tadūrdhvam anucintayan  
+pūrvoktaṃ sarvam āpnoti rasāvaraṇajaṃ sphuṭam // 14.18 //
 
-14.10ab: dharātattvoktavat sarvam ata ūrdhvam anusmaran
+ato rūpavatīṃ vakṣye divyadṛṣṭipradāṃ śubhām  
+dhāraṇāṃ sarvasiddhyarthaṃ rūpatanmātram āśritām // 14.19 //
 
-14.10cd: tadrūpaṃ phalam āpnoti gandhāvaraṇasaṃsthitam
+ekāntastho yadā yogī bahirmīlitalocanaḥ  
+śaratsaṃdhyābhrasaṃkāśaṃ yat tat kiṃ cit prapaśyati // 14.20 //
 
-14.11ab: rasarūpām ato vakṣye dhāraṇāṃ yogisevitām
+tatra cetaḥ samādhāya yāvad āste daśāhnikam  
+tāvat sa paśyate tatra bindūn sūkṣmatamān api // 14.21 //
 
-14.11cd: yayā sarvarasāvāptir yoginaḥ saṃprajāyate
+ke cit tatra sitā raktāḥ pītā nīlās tathāpare  
+tān dṛṣṭvā teṣu saṃdadhyān mano 'tyantam ananyadhīḥ // 14.22 //
 
-14.12ab: jalabudbudasaṃkāśaṃ rājanāḍyagrasaṃsthitaṃ
+ṣaṇmāsāt paśyate teṣu rūpāṇi subahūni ca  
+tryabdāt tāny eva tejobhiḥ pradīptāni sthirāṇi ca // 14.23 //
 
-14.12cd: cintayed rasatanmātraṃ jihvāgrādhāram ātmanaḥ
+tāny abhyasyaṃs tato dvyabdād bimbākārāṇi paśyati  
+tato 'bdāt paśyate tejaḥ ṣaṇmāsāt puruṣākṛti // 14.24 //
 
-14.13ab: suśītaṃ ṣaḍrasaṃ snigdhaṃ tadgatenāntarātmanā
+trimāsād vyāpakaṃ tejo māsāt sarvaṃ visarpitam  
+kālakramāc ca pūrvoktaṃ rūpāvaraṇam āśritam // 14.25 //
 
-14.13cd: tato 'sya māsamātreṇa rasāsvādaḥ pravartate
+sarvaṃ phalam avāpnoti divyadṛṣṭiś ca jāyate  
+itīyaṃ kalpanāśūnyā dhāraṇākṛtakoditā // 14.26 //
 
-14.14ab: lavaṇādīn parityajya yadā madhuratāṃ gataḥ
+daśapañcavidho bhedaḥ svayam evātra jāyate  
+ato 'syāṃ niścayaṃ kuryāt kim anyaiḥ śāstraḍambaraiḥ // 14.27 //
 
-14.14cd: tadā tan nigiran yogī ṣaṇmāsān mṛtyujid bhavet
+ataḥ sparśavatīm anyāṃ kathayāmi tavādhunā  
+dhāraṇāṃ tu yayā yogī vajradehaḥ prajāyate // 14.28 //
 
-14.15ab: jarāvyādhivinirmuktaḥ kṛṣṇakeśo 'cyutadyutiḥ
+ṣaṭkoṇamaṇḍalāntaḥstham ātmānaṃ paribhāvayet  
+rūkṣam añjanasaṃkāśaṃ pratyaṅgasphuritākulam // 14.29 //
 
-14.15cd: jīved ācandratārārkam abhyasyaṃś ca kva cit kva cit
+tato 'sya daśabhir devi divasais tvaci sarvataḥ  
+bhavet pipīlikāsparśas tatas tam anucintayan // 14.30 //
 
-14.16ab: pūrvoktabudbudākāraṃ svarūpam anucintayan
+vajradehatvam āsādya pūrvoktaṃ pūrvaval labhet  
+pūrvoktamaṇḍalākāraṃ pūrvarūpaṃ vicintayan // 14.31 //
 
-14.16cd: nīrāvaraṇavijñānam āpnotīti kim adbhutam
+sparśatattvāvṛtijñānaṃ labhan kena nivāryate  
+hīnamaṇḍalam ātmānaṃ dhyāyet tatpatisiddhaye // 14.32 //
 
-14.17ab: tam eva dyutisaṃyuktaṃ dhyāyann ādhāravarjitam
+yayā saṃsiddhayā sarva sparśavedī bhaviṣyati  
+karṇau pidhāya yatnena nimīlitavilocanaḥ // 14.33 //
 
-14.17cd: paśyate vatsaraiḥ sarvaṃ rasāvaraṇam āśritam
+saṃśṛṇoti mahāghoṣaṃ cetas tatrānusaṃdadhet  
+dīpyate jāṭharo vahnis tato 'sya daśabhir dinaiḥ // 14.34 //
 
-14.18ab: jalatattvoktabimbādi tadūrdhvam anucintayan
+dūrāc chravaṇavijñānaṃ ṣaṇmāsād upajāyate  
+yas tasyānte dhvanir mandaḥ kiṃ cit kiṃ cid vibhāvyate // 14.35 //
 
-14.18cd: pūrvoktaṃ sarvam āpnoti rasāvaraṇajaṃ sphuṭam
+sakalātmā sa vijñeyas tadabhyāsād ananyadhīḥ  
+śabdāvaraṇavijñānam āpnoti sthiratāṃ gatam // 14.36 //
 
-14.19ab: ato rūpavatīṃ vakṣye divyadṛṣṭipradāṃ śubhām
+yaḥ punaḥ śrūyate śabdas tadante śaṅkhanādavat  
+pralayākalarūpaṃ tad abhyasyaṃ tatphalepsubhiḥ // 14.37 //
 
-14.19cd: dhāraṇāṃ sarvasiddhyarthaṃ rūpatanmātram āśritām
+sa evātitarām anyaśabdapracchādako yadā  
+vijñānākala ity uktas tadāsāv aparājite // 14.38 //
 
-14.20ab: ekāntastho yadā yogī bahirmīlitalocanaḥ
+manohlādakaro yo 'nyas tadante saṃvibhāvyate  
+sa mantra iti vijñeyo yogibhir yogakāṅkṣibhiḥ // 14.39 //
 
-14.20cd: śaratsaṃdhyābhrasaṃkāśaṃ yat tat kiṃ cit prapaśyati
+tatas tu śrūyate yo 'nyaḥ śāntaghaṇṭāninādavat  
+sa mantreśa iti proktaḥ sarvasiddhiphalapradaḥ // 14.40 //
 
-14.21ab: tatra cetaḥ samādhāya yāvad āste daśāhnikam
+ghaṇṭānādavirāmānte yaḥ śabdaḥ saṃprajāyate  
+mantreśeśapadaṃ tad dhi siddhīnāṃ kāraṇaṃ mahat // 14.41 //
 
-14.21cd: tāvat sa paśyate tatra bindūn sūkṣmatamān api
+anilenāhatā vīṇā yādṛṅ nādaṃ vimuñcati  
+tādṛśo yo dhvanis tatra taṃ vidyāc chāmbhavaṃ padaṃ // 14.42 //
 
-14.22ab: ke cit tatra sitā raktāḥ pītā nīlās tathāpare
+pṛthag vā kramaśo vāpi sarvān etān samabhyaset  
+prāpnoti sarvavit siddhīḥ śabdāvaraṇam āśritāḥ // 14.43 //
 
-14.22cd: tān dṛṣṭvā teṣu saṃdadhyān mano 'tyantam ananyadhīḥ
+ity etāḥ kathitāḥ pañca tanmātrāṇāṃ tu dhāraṇāḥ // 14.44 //
 
-14.23ab: ṣaṇmāsāt paśyate teṣu rūpāṇi subahūni ca
-
-14.23cd: tryabdāt tāny eva tejobhiḥ pradīptāni sthirāṇi ca
-
-14.24ab: tāny abhyasyaṃs tato dvyabdād bimbākārāṇi paśyati
-
-14.24cd: tato 'bdāt paśyate tejaḥ ṣaṇmāsāt puruṣākṛti
-
-14.25ab: trimāsād vyāpakaṃ tejo māsāt sarvaṃ visarpitam
-
-14.25cd: kālakramāc ca pūrvoktaṃ rūpāvaraṇam āśritam
-
-14.26ab: sarvaṃ phalam avāpnoti divyadṛṣṭiś ca jāyate
-
-14.26cd: itīyaṃ kalpanāśūnyā dhāraṇākṛtakoditā
-
-14.27ab: daśapañcavidho bhedaḥ svayam evātra jāyate
-
-14.27cd: ato 'syāṃ niścayaṃ kuryāt kim anyaiḥ śāstraḍambaraiḥ
-
-14.28ab: ataḥ sparśavatīm anyāṃ kathayāmi tavādhunā
-
-14.28cd: dhāraṇāṃ tu yayā yogī vajradehaḥ prajāyate
-
-14.29ab: ṣaṭkoṇamaṇḍalāntaḥstham ātmānaṃ paribhāvayet
-
-14.29cd: rūkṣam añjanasaṃkāśaṃ pratyaṅgasphuritākulam
-
-14.30ab: tato 'sya daśabhir devi divasais tvaci sarvataḥ
-
-14.30cd: bhavet pipīlikāsparśas tatas tam anucintayan
-
-14.31ab: vajradehatvam āsādya pūrvoktaṃ pūrvaval labhet
-
-14.31cd: pūrvoktamaṇḍalākāraṃ pūrvarūpaṃ vicintayan
-
-14.32ab: sparśatattvāvṛtijñānaṃ labhan kena nivāryate
-
-14.32cd: hīnamaṇḍalam ātmānaṃ dhyāyet tatpatisiddhaye
-
-14.33ab: yayā saṃsiddhayā sarva sparśavedī bhaviṣyati
-
-14.33cd: karṇau pidhāya yatnena nimīlitavilocanaḥ
-
-14.34ab: saṃśṛṇoti mahāghoṣaṃ cetas tatrānusaṃdadhet
-
-14.34cd: dīpyate jāṭharo vahnis tato 'sya daśabhir dinaiḥ
-
-14.35ab: dūrāc chravaṇavijñānaṃ ṣaṇmāsād upajāyate
-
-14.35cd: yas tasyānte dhvanir mandaḥ kiṃ cit kiṃ cid vibhāvyate
-
-14.36ab: sakalātmā sa vijñeyas tadabhyāsād ananyadhīḥ
-
-14.36cd: śabdāvaraṇavijñānam āpnoti sthiratāṃ gatam
-
-14.37ab: yaḥ punaḥ śrūyate śabdas tadante śaṅkhanādavat
-
-14.37cd: pralayākalarūpaṃ tad abhyasyaṃ tatphalepsubhiḥ
-
-14.38ab: sa evātitarām anyaśabdapracchādako yadā
-
-14.38cd: vijñānākala ity uktas tadāsāv aparājite
-
-14.39ab: manohlādakaro yo 'nyas tadante saṃvibhāvyate
-
-14.39cd: sa mantra iti vijñeyo yogibhir yogakāṅkṣibhiḥ
-
-14.40ab: tatas tu śrūyate yo 'nyaḥ śāntaghaṇṭāninādavat
-
-14.40cd: sa mantreśa iti proktaḥ sarvasiddhiphalapradaḥ
-
-14.41ab: ghaṇṭānādavirāmānte yaḥ śabdaḥ saṃprajāyate
-
-14.41cd: mantreśeśapadaṃ tad dhi siddhīnāṃ kāraṇaṃ mahat
-
-14.42ab: anilenāhatā vīṇā yādṛṅ nādaṃ vimuñcati
-
-14.42cd: tādṛśo yo dhvanis tatra taṃ vidyāc chāmbhavaṃ padaṃ
-
-14.43ab: pṛthag vā kramaśo vāpi sarvān etān samabhyaset
-
-14.43cd: prāpnoti sarvavit siddhīḥ śabdāvaraṇam āśritāḥ
-
-14.44ab: ity etāḥ kathitāḥ pañca tanmātrāṇāṃ tu dhāraṇāḥ
-
-iti śrīmālinīvijayottare tantre tanmātradhāraṇādhikāraś caturdaśaḥ
-
+iti śrīmālinīvijayottare tantre tanmātradhāraṇādhikāraś caturdaśaḥ  
 samāptaḥ
 
 akṣadhāraṇādhikāraḥ pañcadaśaḥ
 
-15.1ab: atha vāgindriyādīnāṃ manontānām anukramāt
+atha vāgindriyādīnāṃ manontānām anukramāt  
+dhāraṇāḥ saṃpravakṣyāmi daśaikāñ ca samāsataḥ // 15.1 //
 
-15.1cd: dhāraṇāḥ saṃpravakṣyāmi daśaikāñ ca samāsataḥ
+vadanāntar namaḥśabdam ātmanaś cintayed budhaḥ  
+gṛhītavāktvam abhyeti maunena madhusūdani // 15.2 //
 
-15.2ab: vadanāntar namaḥśabdam ātmanaś cintayed budhaḥ
+sarvatrāskhalitā vāṇī ṣaḍbhir māsaiḥ pravartate  
+sarvaśāstrārthavettṛtvaṃ vatsarād upajāyate // 15.3 //
 
-15.2cd: gṛhītavāktvam abhyeti maunena madhusūdani
+vāg evāsya pravarteta kāvyālaṅkārabhūṣitā  
+tribhir abdaiḥ svayaṃ kartā śāstrāṇāṃ saṃprajāyate // 15.4 //
 
-15.3ab: sarvatrāskhalitā vāṇī ṣaḍbhir māsaiḥ pravartate
+tatraiva cintayed dehaṃ svakīyam anurūpataḥ  
+bhūyas tam eva dhavalam īṣattejovabhāsitam // 15.5 //
 
-15.3cd: sarvaśāstrārthavettṛtvaṃ vatsarād upajāyate
+rasāntaḥsomabimbāditejontaṃ tam anusmaret  
+sarvaṃ phalam avāpnoti vāgāvaraṇajaṃ kramāt // 15.6 //
 
-15.4ab: vāg evāsya pravarteta kāvyālaṅkārabhūṣitā
+pāṇau cittaṃ samādāya ṣaṇmāsād dūrasaṃsthitam  
+vastu gṛhṇāty asaṃdehāt tryabdāt pāre 'pi vāridheḥ // 15.7 //
 
-15.4cd: tribhir abdaiḥ svayaṃ kartā śāstrāṇāṃ saṃprajāyate
+tatrātmadehapūrvaṃ tu padmābham anucintayan  
+savyāpārādibhedena caturdaśakam ādarāt // 15.8 //
 
-15.5ab: tatraiva cintayed dehaṃ svakīyam anurūpataḥ
+puroktakālaniyamāt pūrvoktenaiva vartmanā  
+sarvaṃ phalam avāpnoti hastāvṛtisamāśritam // 15.9 //
 
-15.5cd: bhūyas tam eva dhavalam īṣattejovabhāsitam
+pādāv evaṃvidhau dhyāyan vatsaratrayam ādarāt  
+muhūrtena samudrāntām aśrānto bhramati kṣitim // 15.10 //
 
-15.6ab: rasāntaḥsomabimbāditejontaṃ tam anusmaret
+caturdaśa samabhyarcya svadehādikam abhyasan  
+prāpnoti pūrvavat sarvaṃ phalaṃ pādāvṛtisthitam // 15.11 //
 
-15.6cd: sarvaṃ phalam avāpnoti vāgāvaraṇajaṃ kramāt
+pāyāv api manastattvaṃ sthirīkurvann avāpsyati  
+māsena tadbhavavyādhi vimuktim avilambataḥ // 15.12 //
 
-15.7ab: pāṇau cittaṃ samādāya ṣaṇmāsād dūrasaṃsthitam
+puṇyaślokatvam āpnoti tribhir abdair anādarāt  
+caturdaśavidhaṃ cātra pūrvavat phalam āpsyati // 15.13 //
 
-15.7cd: vastu gṛhṇāty asaṃdehāt tryabdāt pāre 'pi vāridheḥ
+svarūpataḥ smarel liṅgaṃ māsamātrāj jitendriyaḥ  
+ṣaḍbhir māsair anāyāsād icchākāmitvam āpnuyāt // 15.14 //
 
-15.8ab: tatrātmadehapūrvaṃ tu padmābham anucintayan
+caturdaśavidhe bhede tatrābhyaste mahāmatiḥ  
+liṅgāvaraṇajaṃ sarvaṃ pūrvaval labhate phalam // 15.15 //
 
-15.8cd: savyāpārādibhedena caturdaśakam ādarāt
+svajihvām induvarṇābhāṃ cintayed daśabhir dinaiḥ  
+prāpnoty anubhavaṃ yogī jihvābhāvam ivātmanaḥ // 15.16 //
 
-15.9ab: puroktakālaniyamāt pūrvoktenaiva vartmanā
+āsvādayati dūrasthaṃ ṣaṇmāsād ekamānasaḥ  
+vatsarais tu tribhiḥ sākṣāl leḍhy asau paramāmṛtam // 15.17 //
 
-15.9cd: sarvaṃ phalam avāpnoti hastāvṛtisamāśritam
+yenāsau bhavate yogī jarāmaraṇavarjitaḥ  
+apeyādiprasakto 'pi na pāpaiḥ paribhūyate // 15.18 //
 
-15.10ab: pādāv evaṃvidhau dhyāyan vatsaratrayam ādarāt
+pūrvavat sarvam anyac ca svadehādy anucintayan  
+phalam āpnoty asaṃdehād rasanāvṛtisaṃbhavam // 15.19 //
 
-15.10cd: muhūrtena samudrāntām aśrānto bhramati kṣitim
+kanakābhaṃ svakaṃ ghrāṇam anucintayataḥ śanaih  
+divasair daśabhir ghrāṇaśunyatānubhavo bhavet // 15.20 //
 
-15.11ab: caturdaśa samabhyarcya svadehādikam abhyasan
+ṣaṇmāsād gandham āghrāti dūrasthasyāpi vastunaḥ  
+ghātayed gandham āghrāya yasya ruṣṭo bhaviṣyati // 15.21 //
 
-15.11cd: prāpnoti pūrvavat sarvaṃ phalaṃ pādāvṛtisthitam
+vatsarais tu tribhir divyaṃ gandham āsādya yogavit  
+jarāmaraṇanairguṇyayukto divyatvam arhati // 15.22 //
 
-15.12ab: pāyāv api manastattvaṃ sthirīkurvann avāpsyati
+sarvam anyad yathoddiṣṭaṃ tathaiva ca vicintayet  
+kramikaṃ phalam āpnoti ghrāṇāvaraṇam āsthitam // 15.23 //
 
-15.12cd: māsena tadbhavavyādhi vimuktim avilambataḥ
+udayādityasaṃkāśe cintayaṃś cakṣuṣī nije  
+daśāhāc cakṣuṣo raktasrāvānubhavam āpsyati // 15.24 //
 
-15.13ab: puṇyaślokatvam āpnoti tribhir abdair anādarāt
+vedanā mahatī cāsya lalāṭe saṃprajāyate  
+na bhetavyaṃ mahādevi na cābhyāsaṃ parityajet // 15.25 //
 
-15.13cd: caturdaśavidhaṃ cātra pūrvavat phalam āpsyati
+saṃtyajann andhatām eti tena yatnāt samabhyaset  
+ṣaḍbhir māsair mahāyogī divyadṛṣṭiḥ prajāyate // 15.26 //
 
-15.14ab: svarūpataḥ smarel liṅgaṃ māsamātrāj jitendriyaḥ
+chidrāṃ prapaśyate bhūmiṃ kaṭāhāntām atandritaḥ  
+ādhruvāntam athordhvaṃ ca karāmalakavad budhaḥ // 15.27 //
 
-15.14cd: ṣaḍbhir māsair anāyāsād icchākāmitvam āpnuyāt
+vatsarais tu tribhir yogī brahmāṇḍāntaṃ prapaśyati  
+tadantar yoginījñānaṃ śarīrasthaṃ prajāyate // 15.28 //
 
-15.15ab: caturdaśavidhe bhede tatrābhyaste mahāmatiḥ
+svadehādikam anyac ca pūrvoktaṃ pūrvavat smaran  
+nayanāvṛtijaṃ sarvam āpnotīti kim adbhutam // 15.29 //
 
-15.15cd: liṅgāvaraṇajaṃ sarvaṃ pūrvaval labhate phalam
+sarvatrāñjanapatrābhāṃ nistaraṅgāṃ tvacaṃ smaran  
+śastrair api na māsena chettuṃ śakyo bhaviṣyati // 15.30 //
 
-15.16ab: svajihvām induvarṇābhāṃ cintayed daśabhir dinaiḥ
+ṣaṇmāsād atitīvreṇa nāgnināpy eṣa dahyate  
+vatsaratritayād yogī vajropalaviṣāhibhiḥ // 15.31 //
 
-15.16cd: prāpnoty anubhavaṃ yogī jihvābhāvam ivātmanaḥ
+pīḍyate na kadā cit syād ajarāmaratāṃ gataḥ  
+sparśāvṛtijavijñāna gītavac ca caturdaśa // 15.32 //
 
-15.17ab: āsvādayati dūrasthaṃ ṣaṇmāsād ekamānasaḥ
+bhedāḥ saha phalair jñeyāḥ pūrvakālānusārataḥ  
+kiṃ tv atra cintayed dehaṃ svadehādibhir āvṛtam // 15.33 //
 
-15.17cd: vatsarais tu tribhiḥ sākṣāl leḍhy asau paramāmṛtam
+saṃdadhānaḥ svakaṃ cetaḥ śrotrākāśe vicakṣaṇaḥ  
+dūrāc chravaṇavijñānaṃ ṣaṇmāsād upajāyate // 15.34 //
 
-15.18ab: yenāsau bhavate yogī jarāmaraṇavarjitaḥ
+tribhiḥ saṃvatsarair devi brahmāṇḍāntar udīritam  
+śṛṇoti sa sphuṭaṃ sarvaṃ jarāmaraṇavarjitaḥ // 15.35 //
 
-15.18cd: apeyādiprasakto 'pi na pāpaiḥ paribhūyate
+tatrākāśoktavat sarvaṃ svadehādy anucintayet  
+śrotrāvaraṇajaṃ sarvaṃ phalam āpnoti pūrvavat // 15.36 //
 
-15.19ab: pūrvavat sarvam anyac ca svadehādy anucintayan
+manovatīm ato vakṣye dhāraṇāṃ sarvasiddhidām  
+yayā saṃsiddhayā devi sarvasiddhiphalaṃ labhet // 15.37 //
 
-15.19cd: phalam āpnoty asaṃdehād rasanāvṛtisaṃbhavam
+mana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ  
+tasmāt tad abhyasen mantrī yadīcchen mokṣam akṣayam // 15.38 //
 
-15.20ab: kanakābhaṃ svakaṃ ghrāṇam anucintayataḥ śanaih
+tad ardhacandrasaṃkāśam adhovaktraṃ hṛdi sthitam  
+cintayan māsamātreṇa pratibhāṃ pratipatsyate // 15.39 //
 
-15.20cd: divasair daśabhir ghrāṇaśunyatānubhavo bhavet
+akasmāt paśyate kiṃ cid akasmāc chṛṇute tathā  
+sarvendriyātmakaṃ jñānaṃ akasmāc ca kva cit kva cit // 15.40 //
 
-15.21ab: ṣaṇmāsād gandham āghrāti dūrasthasyāpi vastunaḥ
+svasvakendriyavijñānaṃ saṃpaśyed vatsaratrayāt  
+bhavate yogayuktasya yoginaḥ suparisphuṭam // 15.41 //
 
-15.21cd: ghātayed gandham āghrāya yasya ruṣṭo bhaviṣyati
+svadehādikam apy atra pūrvoktavad anusmaran  
+cittāvaraṇavijñānaṃ prāpya somaguṇaṃ labhet // 15.42 //
 
-15.22ab: vatsarais tu tribhir divyaṃ gandham āsādya yogavit
+ity ekādaśa gītāni samabhyasyāni te tathā  
+indriyāṇi yataḥ sarvaṃ phalam eṣu pratiṣṭhitam // 15.43 //
 
-15.22cd: jarāmaraṇanairguṇyayukto divyatvam arhati
+bandhamokṣāv ubhāv etāv indriyāṇi jagur budhāḥ  
+vigṛhītāni bandhāya vimuktāni vimuktaye // 15.44 //
 
-15.23ab: sarvam anyad yathoddiṣṭaṃ tathaiva ca vicintayet
+etāni vyāpake bhāve yadā syur manasā saha  
+vimuktānīti vidvadbhir jñātavyāni tadā priye // 15.45 //
 
-15.23cd: kramikaṃ phalam āpnoti ghrāṇāvaraṇam āsthitam
+yadā tu viṣaye kvāpi pradeśāntaravartini  
+saṃsthitāni tadā tāni baddhānīti pracakṣate // 15.46 //
 
-15.24ab: udayādityasaṃkāśe cintayaṃś cakṣuṣī nije
+ity ayaṃ dvividho bhāvaḥ śuddhāśuddhaprabhedataḥ  
+indriyāṇāṃ samākhyātaḥ siddhayogīśvarīmate // 15.47 //
 
-15.24cd: daśāhāc cakṣuṣo raktasrāvānubhavam āpsyati
-
-15.25ab: vedanā mahatī cāsya lalāṭe saṃprajāyate
-
-15.25cd: na bhetavyaṃ mahādevi na cābhyāsaṃ parityajet
-
-15.26ab: saṃtyajann andhatām eti tena yatnāt samabhyaset
-
-15.26cd: ṣaḍbhir māsair mahāyogī divyadṛṣṭiḥ prajāyate
-
-15.27ab: chidrāṃ prapaśyate bhūmiṃ kaṭāhāntām atandritaḥ
-
-15.27cd: ādhruvāntam athordhvaṃ ca karāmalakavad budhaḥ
-
-15.28ab: vatsarais tu tribhir yogī brahmāṇḍāntaṃ prapaśyati
-
-15.28cd: tadantar yoginījñānaṃ śarīrasthaṃ prajāyate
-
-15.29ab: svadehādikam anyac ca pūrvoktaṃ pūrvavat smaran
-
-15.29cd: nayanāvṛtijaṃ sarvam āpnotīti kim adbhutam
-
-15.30ab: sarvatrāñjanapatrābhāṃ nistaraṅgāṃ tvacaṃ smaran
-
-15.30cd: śastrair api na māsena chettuṃ śakyo bhaviṣyati
-
-15.31ab: ṣaṇmāsād atitīvreṇa nāgnināpy eṣa dahyate
-
-15.31cd: vatsaratritayād yogī vajropalaviṣāhibhiḥ
-
-15.32ab: pīḍyate na kadā cit syād ajarāmaratāṃ gataḥ
-
-15.32cd: sparśāvṛtijavijñāna gītavac ca caturdaśa
-
-15.33ab: bhedāḥ saha phalair jñeyāḥ pūrvakālānusārataḥ
-
-15.33cd: kiṃ tv atra cintayed dehaṃ svadehādibhir āvṛtam
-
-15.34ab: saṃdadhānaḥ svakaṃ cetaḥ śrotrākāśe vicakṣaṇaḥ
-
-15.34cd: dūrāc chravaṇavijñānaṃ ṣaṇmāsād upajāyate
-
-15.35ab: tribhiḥ saṃvatsarair devi brahmāṇḍāntar udīritam
-
-15.35cd: śṛṇoti sa sphuṭaṃ sarvaṃ jarāmaraṇavarjitaḥ
-
-15.36ab: tatrākāśoktavat sarvaṃ svadehādy anucintayet
-
-15.36cd: śrotrāvaraṇajaṃ sarvaṃ phalam āpnoti pūrvavat
-
-15.37ab: manovatīm ato vakṣye dhāraṇāṃ sarvasiddhidām
-
-15.37cd: yayā saṃsiddhayā devi sarvasiddhiphalaṃ labhet
-
-15.38ab: mana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ
-
-15.38cd: tasmāt tad abhyasen mantrī yadīcchen mokṣam akṣayam
-
-15.39ab: tad ardhacandrasaṃkāśam adhovaktraṃ hṛdi sthitam
-
-15.39cd: cintayan māsamātreṇa pratibhāṃ pratipatsyate
-
-15.40ab: akasmāt paśyate kiṃ cid akasmāc chṛṇute tathā
-
-15.40cd: sarvendriyātmakaṃ jñānaṃ akasmāc ca kva cit kva cit
-
-15.41ab: svasvakendriyavijñānaṃ saṃpaśyed vatsaratrayāt
-
-15.41cd: bhavate yogayuktasya yoginaḥ suparisphuṭam
-
-15.42ab: svadehādikam apy atra pūrvoktavad anusmaran
-
-15.42cd: cittāvaraṇavijñānaṃ prāpya somaguṇaṃ labhet
-
-15.43ab: ity ekādaśa gītāni samabhyasyāni te tathā
-
-15.43cd: indriyāṇi yataḥ sarvaṃ phalam eṣu pratiṣṭhitam
-
-15.44ab: bandhamokṣāv ubhāv etāv indriyāṇi jagur budhāḥ
-
-15.44cd: vigṛhītāni bandhāya vimuktāni vimuktaye
-
-15.45ab: etāni vyāpake bhāve yadā syur manasā saha
-
-15.45cd: vimuktānīti vidvadbhir jñātavyāni tadā priye
-
-15.46ab: yadā tu viṣaye kvāpi pradeśāntaravartini
-
-15.46cd: saṃsthitāni tadā tāni baddhānīti pracakṣate
-
-15.47ab: ity ayaṃ dvividho bhāvaḥ śuddhāśuddhaprabhedataḥ
-
-15.47cd: indriyāṇāṃ samākhyātaḥ siddhayogīśvarīmate
-
-iti śrīmālinīvijayottare tantre 'kṣadhāraṇādhikāraḥ pañcadaśaḥ
-
+iti śrīmālinīvijayottare tantre 'kṣadhāraṇādhikāraḥ pañcadaśaḥ  
 samāptaḥ
 
 dhāraṇādhikāraḥ ṣoḍaśaḥ
 
-16.1ab: atha garvamayīṃ divyāṃ dhāraṇāṃ dhāraṇottamām
+atha garvamayīṃ divyāṃ dhāraṇāṃ dhāraṇottamām  
+mahāgarvakarīṃ vakṣye yogināṃ yogavandite // 16.1 //
 
-16.1cd: mahāgarvakarīṃ vakṣye yogināṃ yogavandite
+ṣoḍaśāraṃ smarec cakram ātmadeham ananyadhīḥ  
+eṣo 'ham iti saṃcintya svakāryaparivāritam // 16.2 //
 
-16.2ab: ṣoḍaśāraṃ smarec cakram ātmadeham ananyadhīḥ
+apradhṛṣyo bhaved yogī vatsaratritayena tu  
+mamatvam acyutaṃ tasya bhavet sarvatra kutra cit // 16.3 //
 
-16.2cd: eṣo 'ham iti saṃcintya svakāryaparivāritam
+tādṛgrūpasya cakrasya nābhiṃ mūrtiṃ svakāṃ smaran  
+cintayet sarvam evāhaṃ mayi sarvam avasthitam // 16.4 //
 
-16.3ab: apradhṛṣyo bhaved yogī vatsaratritayena tu
+tato 'haṅkāravijñānaṃ prāpnotīti kim adbhutam  
+hṛccakre samanudhyāyan matsvarūpam atandritaḥ // 16.5 //
 
-16.3cd: mamatvam acyutaṃ tasya bhavet sarvatra kutra cit
+avilambam avāpnoti garvāvaraṇajaṃ phalam  
+bimbādikaṃ kramāt sarvaṃ cintayan nīlalohitam // 16.6 //
 
-16.4ab: tādṛgrūpasya cakrasya nābhiṃ mūrtiṃ svakāṃ smaran
+tadbhavaṃ sarvam āpnoti daśāvasthāpracoditam  
+iti garvamayī proktā prajāpatiguṇapradā // 16.7 //
 
-16.4cd: cintayet sarvam evāhaṃ mayi sarvam avasthitam
+udyadādityabimbābhaṃ hṛdi padmam anusmaran  
+dharmādibhāvasaṃyuktam aṣṭapatraṃ sakarṇikam // 16.8 //
 
-16.5ab: tato 'haṅkāravijñānaṃ prāpnotīti kim adbhutam
+māsena sthirabuddhiḥ syāt ṣaḍbhiḥ śrutidharo bhavet  
+tribhir abdaiḥ svayaṃ kartā śāstrāṇāṃ saṃprajāyate // 16.9 //
 
-16.5cd: hṛccakre samanudhyāyan matsvarūpam atandritaḥ
+svāṃ tatra cintayen mūrtiṃ buddhitattvaṃ prapaśyati  
+tadīśajñānam āpnoti brahmāṇam anucintayan // 16.10 //
 
-16.6ab: avilambam avāpnoti garvāvaraṇajaṃ phalam
+vedān udgirate suptaḥ samādhistho 'thavā muniḥ  
+susthirās te sadābhyāsād anadhītā api sphuṭam // 16.11 //
 
-16.6cd: bimbādikaṃ kramāt sarvaṃ cintayan nīlalohitam
+bimbādikaṃ kramāt sarvaṃ pūrvoktam anucintayan  
+prāpnoti brāhmam aiśvaryaṃ buddhyāvaraṇam āśritam // 16.12 //
 
-16.7ab: tadbhavaṃ sarvam āpnoti daśāvasthāpracoditam
+hṛdi bimbaṃ raver dhyāyet tadantaḥ somamaṇḍalam  
+evam abhyasatas tasya ṣaṇmāsād upajāyate // 16.13 //
 
-16.7cd: iti garvamayī proktā prajāpatiguṇapradā
+divyacakṣur anāyāsāt siddhiḥ syād vatsaratrayāt  
+svadehaṃ cintayaṃs tatra guṇajñānam avāpsyati // 16.14 //
 
-16.8ab: udyadādityabimbābhaṃ hṛdi padmam anusmaran
+liṅgākāraṃ smaran dīptaṃ tadīśatvam avāpnuyāt  
+bimbādi pūrvavad dhyāyan daśakaṃ daśakātmakam // 16.15 //
 
-16.8cd: dharmādibhāvasaṃyuktam aṣṭapatraṃ sakarṇikam
+phalam āpnoty asaṃdehād guṇāvaraṇasaṃsthitam  
+caturviṃśaty amī proktāḥ pratyekaṃ daśapañcadhā // 16.16 //
 
-16.9ab: māsena sthirabuddhiḥ syāt ṣaḍbhiḥ śrutidharo bhavet
+dhāraṇāḥ kṣmāditattvānāṃ samāsād yogināṃ hitāḥ  
+trayodaśātmake bhede ṣaḍ anyāḥ saṃsthitā yathā // 16.17 //
 
-16.9cd: tribhir abdaiḥ svayaṃ kartā śāstrāṇāṃ saṃprajāyate
+yoginām anuvarṇyante tathā yogaprasiddhaye  
+dehaṃ muktvā svarūpeṇa nānyat kiṃ cid iti smaret // 16.18 //
 
-16.10ab: svāṃ tatra cintayen mūrtiṃ buddhitattvaṃ prapaśyati
+sitapadmāsanāsīnaṃ maṇḍalatritayopari  
+evam atra sthirībhūte māsamātreṇa yogavit // 16.19 //
 
-16.10cd: tadīśajñānam āpnoti brahmāṇam anucintayan
+sarvavyādhivinirmukto bhavatīti kim adbhutam  
+ṣaṇmāsād asya vijñānaṃ jāyate pṛthivītale // 16.20 //
 
-16.11ab: vedān udgirate suptaḥ samādhistho 'thavā muniḥ
+abdāj jarādinirmuktas tribhiḥ puṃstattvadṛg bhavet  
+hṛdadhaḥ paṅkaje 'traiva dvādaśārdhāṅgulāṃ tanum // 16.21 //
 
-16.11cd: susthirās te sadābhyāsād anadhītā api sphuṭam
+hṛdantāṃ bhāvayet svākyāṃ ṣaṇmāsān mṛtyujid bhavet  
+tribhir abdaiḥ samāpnoti puṃstattveśvaratulyatām // 16.22 //
 
-16.12ab: bimbādikaṃ kramāt sarvaṃ pūrvoktam anucintayan
+bimbādau pūrvavat sarvaṃ tatra saṃcintite sati  
+phalam āpnoty asaṃdehāt puruṣāvaraṇasthitam // 16.23 //
 
-16.12cd: prāpnoti brāhmam aiśvaryaṃ buddhyāvaraṇam āśritam
+etad vedāntavijñānaṃ samāsād upavarṇitam  
+kapilasya purā proktam etad vistaraśo mayā // 16.24 //
 
-16.13ab: hṛdi bimbaṃ raver dhyāyet tadantaḥ somamaṇḍalam
+śaratsaṃdhyābhrasaṃghābhaṃ svadeham anucintayan  
+vītarāgatvam abhyeti ṣaḍbhir māsair na saṃśayaḥ // 16.25 //
 
-16.13cd: evam abhyasatas tasya ṣaṇmāsād upajāyate
+jarāmaraṇanirmukto varṣeṇaivopajāyate  
+tryabdāj jñānam avāpnoti rāgāvaraṇajaṃ mahat // 16.26 //
 
-16.14ab: divyacakṣur anāyāsāt siddhiḥ syād vatsaratrayāt
+raktaṃ saṃcintayed dehaṃ saṃpūrṇābhroparisthitam  
+māsaṣaṭkam anudvigno vītarāgatvasiddhaye // 16.27 //
 
-16.14cd: svadehaṃ cintayaṃs tatra guṇajñānam avāpsyati
+smaran saṃvatsare samyaṅ mṛtyunā na prapīḍyate  
+tribhir abdair jitadvandvo rāge ca samatāṃ vrajet // 16.28 //
 
-16.15ab: liṅgākāraṃ smaran dīptaṃ tadīśatvam avāpnuyāt
+raktapadmasthitaṃ raktaṃ pañcaparvaṃ hṛdāvadhi  
+dhyāyan phalam avāpnoti pūrvoktam akhilaṃ kramāt // 16.29 //
 
-16.15cd: bimbādi pūrvavad dhyāyan daśakaṃ daśakātmakam
+bimbādi cātra pūrvoktam anucintayato muhuḥ  
+phalaṃ bhavati niḥśeṣaṃ rañjakāvṛtisaṃbhavam // 16.30 //
 
-16.16ab: phalam āpnoty asaṃdehād guṇāvaraṇasaṃsthitam
+hṛdi padmaṃ sitaṃ dhyāyed dvyaṣṭapatraṃ sakesaram  
+sarvāmṛtamayaṃ divyaṃ candrakalpitakarṇikam // 16.31 //
 
-16.16cd: caturviṃśaty amī proktāḥ pratyekaṃ daśapañcadhā
+niścalaṃ tatra saṃyamya ceto nidrāntam ātmanaḥ  
+tato yat paśyate svapne tathyaṃ tat tasya jāyate // 16.32 //
 
-16.17ab: dhāraṇāḥ kṣmāditattvānāṃ samāsād yogināṃ hitāḥ
+evam abhyasatas tasya buddhipadmoditaṃ phalam  
+sarvaṃ prajāyate tasya tatkālakramayogataḥ // 16.33 //
 
-16.17cd: trayodaśātmake bhede ṣaḍ anyāḥ saṃsthitā yathā
+caturaṅguladehādi sarvaṃ tatra vicintayan  
+pūrvavat sarvam āpnoti vidyātattvasamudbhavam // 16.34 //
 
-16.18ab: yoginām anuvarṇyante tathā yogaprasiddhaye
+hṛdayād ekam ekaṃ tu vyatikramyārdham aṅgulam  
+pṛthak cakratrayaṃ dhyāyed raktanīlāsitaṃ kramāt // 16.35 //
 
-16.18cd: dehaṃ muktvā svarūpeṇa nānyat kiṃ cid iti smaret
+tatratyadvyekaparvaṃ tu puruṣaṃ tatsamadyutim  
+bimbādikaṃ ca yat proktaṃ tattvatrayam idaṃ mahat // 16.36 //
 
-16.19ab: sitapadmāsanāsīnaṃ maṇḍalatritayopari
+trayodaśātmakaṃ bhedam etadantaṃ vidur budhāḥ  
+ekādaśaprabhedena tattvadvayam athocyate // 16.37 //
 
-16.19cd: evam atra sthirībhūte māsamātreṇa yogavit
+kaṇṭhakūpāvadhau cakre pañcāre nābhisaṃsthitam  
+dhyāyet svarūpam ātmīyaṃ dīptanetropalabdhavat // 16.38 //
 
-16.20ab: sarvavyādhivinirmukto bhavatīti kim adbhutam
+kṣityādikālatattvānte yad vastu sthitam adhvani  
+sarvaṃ prasādhya yogīndro na kālenābhibhūyate // 16.39 //
 
-16.20cd: ṣaṇmāsād asya vijñānaṃ jāyate pṛthivītale
+bimbādike 'pi tatrasthe yoginām anucintite  
+bhavatīti kilāścaryam anāyāsena tatphalam // 16.40 //
 
-16.21ab: abdāj jarādinirmuktas tribhiḥ puṃstattvadṛg bhavet
+kaṇṭhākāśe sthiraṃ cetaḥ kurvan yogī dine dine  
+māyotthaṃ phalam āpnoti bimbādāv api tatrage // 16.41 //
 
-16.21cd: hṛdadhaḥ paṅkaje 'traiva dvādaśārdhāṅgulāṃ tanum
+kaṇṭhakūpavidhānābhaṃ rāhugrastendubimbavat  
+cintayan na punar yāti māyāder vaśavartitām // 16.42 //
 
-16.22ab: hṛdantāṃ bhāvayet svākyāṃ ṣaṇmāsān mṛtyujid bhavet
+tad eva tatra svarbhānumuktavat paricintayan  
+tejodehādikaṃ cāpi prāpnoti parameśatām // 16.43 //
 
-16.22cd: tribhir abdaiḥ samāpnoti puṃstattveśvaratulyatām
+madhyandinakarākāraṃ lambakasthaṃ vicintayet  
+samastamantracakrasya rūpaṃ yat sāmudāyikam // 16.44 //
 
-16.23ab: bimbādau pūrvavat sarvaṃ tatra saṃcintite sati
+tataḥ kālakramād yogī mantratvam adhigacchati  
+anuṣaṅgaphalaṃ cātra pūrvoktaṃ sarvam iṣyate // 16.45 //
 
-16.23cd: phalam āpnoty asaṃdehāt puruṣāvaraṇasthitam
+mūrtiṃ tatraiva saṃcintya mantreśatvam avāpnuyāt  
+tadadhodīpakaṃ tejo dhyātvā tatpatitāṃ vrajet // 16.46 //
 
-16.24ab: etad vedāntavijñānaṃ samāsād upavarṇitam
+sabāhyābhyantaraṃ tasmād adhordhvaṃ vyāpi ca smaran  
+tejo mantreśvareśānapadān na cyavate naraḥ // 16.47 //
 
-16.24cd: kapilasya purā proktam etad vistaraśo mayā
+baddhvā padmāsanaṃ yogī parābījam anusmaran  
+bhruvor madhye nyasec cittaṃ tadbahiḥ kiṃ cid agrataḥ // 16.48 //
 
-16.25ab: śaratsaṃdhyābhrasaṃghābhaṃ svadeham anucintayan
+nimīlitākṣo hṛṣṭātmā śabdālokavivarjite  
+paśyate puruṣaṃ tatra dvādaśāṅgulam āyatam // 16.49 //
 
-16.25cd: vītarāgatvam abhyeti ṣaḍbhir māsair na saṃśayaḥ
+tatra cetaḥ sthiraṃ kuryāt tato māsatrayopari  
+sarvāvayavasaṃpūrṇaṃ tejorūpam acañcalam // 16.50 //
 
-16.26ab: jarāmaraṇanirmukto varṣeṇaivopajāyate
+prasannam indusaṃkāśaṃ paśyati divyacakṣuṣā  
+taṃ dṛṣṭvā puruṣam divyaṃ kālajñānaṃ pravartate // 16.51 //
 
-16.26cd: tryabdāj jñānam avāpnoti rāgāvaraṇajaṃ mahat
+aśiraske bhaven mṛtyuḥ ṣaṇmāsābhyantareṇa tu  
+vañcanaṃ tatra kurvīta yatnāt kālasya yogavit // 16.52 //
 
-16.27ab: raktaṃ saṃcintayed dehaṃ saṃpūrṇābhroparisthitam
+brahmarandhropari dhyāyec candrabimbam akalmaṣam  
+sravantam amṛtaṃ divyaṃ svadehāpūrakaṃ bahu // 16.53 //
 
-16.27cd: māsaṣaṭkam anudvigno vītarāgatvasiddhaye
+tenāpūritam ātmānaṃ cetonālānusarpiṇā  
+sabāhyābhyantaraṃ dhyāyan daśāhān mṛtyujid bhavet // 16.54 //
 
-16.28ab: smaran saṃvatsare samyaṅ mṛtyunā na prapīḍyate
+mahāvyādhivināśe 'pi yogam enaṃ samabhyaset  
+pratyaṅgavyādhināśāya pratyaṅgagam anusmaran // 16.55 //
 
-16.28cd: tribhir abdair jitadvandvo rāge ca samatāṃ vrajet
+dhūmravarṇaṃ yadā paśyen mahāvyādhis tadā bhavet  
+kṛṣṇe kuṣṭham avāpnoti nīle śītalikābhayam // 16.56 //
 
-16.29ab: raktapadmasthitaṃ raktaṃ pañcaparvaṃ hṛdāvadhi
+hīnacakṣuṣi tadrogaṃ nāsāhīne tadātmakam  
+yad yad aṅgaṃ na paśyeta tatra tadvyādhim ādiśet // 16.57 //
 
-16.29cd: dhyāyan phalam avāpnoti pūrvoktam akhilaṃ kramāt
+ātmano vā pareṣāṃ vā yogī yogapathe sthitaḥ  
+varṣais tu pañcabhiḥ sarvam vidyātattvāntam īśvari // 16.58 //
 
-16.30ab: bimbādi cātra pūrvoktam anucintayato muhuḥ
+vetti bhuṅkte ca satataṃ na ca tasmāt prahīyate  
+tatrasthe tejasi dhyāte sarvadehavisarpiṇi // 16.59 //
 
-16.30cd: phalaṃ bhavati niḥśeṣaṃ rañjakāvṛtisaṃbhavam
+pūrvoktaṃ sarvam āpnoti tatkālakramayogataḥ  
+athordhvavyāpini dhyāne tatra tasmād akhaṇḍitaḥ // 16.60 //
 
-16.31ab: hṛdi padmaṃ sitaṃ dhyāyed dvyaṣṭapatraṃ sakesaram
+sarvamantreśvareśatvān na bhūyo 'pi nivartate  
+evaṃ lalāṭadeśe 'pi mahādīptam anusmaran // 16.61 //
 
-16.31cd: sarvāmṛtamayaṃ divyaṃ candrakalpitakarṇikam
+prapaśyaty acirād eva varṇāṣṭakayutaṃ kramāt  
+indranīlapratīkāśaṃ śikhikaṇṭhasamadyuti // 16.62 //
 
-16.32ab: niścalaṃ tatra saṃyamya ceto nidrāntam ātmanaḥ
+rājāvartanibhaṃ cānyat tathā vaiḍūryasaṃnibham  
+puṣparāganibhaṃ cānyat pravālakasamadyuti // 16.63 //
 
-16.32cd: tato yat paśyate svapne tathyaṃ tat tasya jāyate
+padmarāgapratīkāśam anyac candrasamadyuti  
+tāṃ dṛṣṭvā paramāṃ jyotsnāṃ divyajñānaṃ pravartate // 16.64 //
 
-16.33ab: evam abhyasatas tasya buddhipadmoditaṃ phalam
+vihārapādacārādi tataḥ sarvaṃ pravartate  
+adhordhvaṃ vyāpini dhyāte na tasmāc cyavate padāt // 16.65 //
 
-16.33cd: sarvaṃ prajāyate tasya tatkālakramayogataḥ
+ity etat sarvam ākhyātaṃ lakṣyabhedavyavasthitam  
+adhunā cittabhedo 'pi samāsād upadiśyate // 16.66 //
 
-16.34ab: caturaṅguladehādi sarvaṃ tatra vicintayan
+piśācānantaparyantaguṇāṣṭakasamīhayā  
+tattadrūpaguṇaṃ kuryāt samyag īśe sthiraṃ manaḥ // 16.67 //
 
-16.34cd: pūrvavat sarvam āpnoti vidyātattvasamudbhavam
-
-16.35ab: hṛdayād ekam ekaṃ tu vyatikramyārdham aṅgulam
-
-16.35cd: pṛthak cakratrayaṃ dhyāyed raktanīlāsitaṃ kramāt
-
-16.36ab: tatratyadvyekaparvaṃ tu puruṣaṃ tatsamadyutim
-
-16.36cd: bimbādikaṃ ca yat proktaṃ tattvatrayam idaṃ mahat
-
-16.37ab: trayodaśātmakaṃ bhedam etadantaṃ vidur budhāḥ
-
-16.37cd: ekādaśaprabhedena tattvadvayam athocyate
-
-16.38ab: kaṇṭhakūpāvadhau cakre pañcāre nābhisaṃsthitam
-
-16.38cd: dhyāyet svarūpam ātmīyaṃ dīptanetropalabdhavat
-
-16.39ab: kṣityādikālatattvānte yad vastu sthitam adhvani
-
-16.39cd: sarvaṃ prasādhya yogīndro na kālenābhibhūyate
-
-16.40ab: bimbādike 'pi tatrasthe yoginām anucintite
-
-16.40cd: bhavatīti kilāścaryam anāyāsena tatphalam
-
-16.41ab: kaṇṭhākāśe sthiraṃ cetaḥ kurvan yogī dine dine
-
-16.41cd: māyotthaṃ phalam āpnoti bimbādāv api tatrage
-
-16.42ab: kaṇṭhakūpavidhānābhaṃ rāhugrastendubimbavat
-
-16.42cd: cintayan na punar yāti māyāder vaśavartitām
-
-16.43ab: tad eva tatra svarbhānumuktavat paricintayan
-
-16.43cd: tejodehādikaṃ cāpi prāpnoti parameśatām
-
-16.44ab: madhyandinakarākāraṃ lambakasthaṃ vicintayet
-
-16.44cd: samastamantracakrasya rūpaṃ yat sāmudāyikam
-
-16.45ab: tataḥ kālakramād yogī mantratvam adhigacchati
-
-16.45cd: anuṣaṅgaphalaṃ cātra pūrvoktaṃ sarvam iṣyate
-
-16.46ab: mūrtiṃ tatraiva saṃcintya mantreśatvam avāpnuyāt
-
-16.46cd: tadadhodīpakaṃ tejo dhyātvā tatpatitāṃ vrajet
-
-16.47ab: sabāhyābhyantaraṃ tasmād adhordhvaṃ vyāpi ca smaran
-
-16.47cd: tejo mantreśvareśānapadān na cyavate naraḥ
-
-16.48ab: baddhvā padmāsanaṃ yogī parābījam anusmaran
-
-16.48cd: bhruvor madhye nyasec cittaṃ tadbahiḥ kiṃ cid agrataḥ
-
-16.49ab: nimīlitākṣo hṛṣṭātmā śabdālokavivarjite
-
-16.49cd: paśyate puruṣaṃ tatra dvādaśāṅgulam āyatam
-
-16.50ab: tatra cetaḥ sthiraṃ kuryāt tato māsatrayopari
-
-16.50cd: sarvāvayavasaṃpūrṇaṃ tejorūpam acañcalam
-
-16.51ab: prasannam indusaṃkāśaṃ paśyati divyacakṣuṣā
-
-16.51cd: taṃ dṛṣṭvā puruṣam divyaṃ kālajñānaṃ pravartate
-
-16.52ab: aśiraske bhaven mṛtyuḥ ṣaṇmāsābhyantareṇa tu
-
-16.52cd: vañcanaṃ tatra kurvīta yatnāt kālasya yogavit
-
-16.53ab: brahmarandhropari dhyāyec candrabimbam akalmaṣam
-
-16.53cd: sravantam amṛtaṃ divyaṃ svadehāpūrakaṃ bahu
-
-16.54ab: tenāpūritam ātmānaṃ cetonālānusarpiṇā
-
-16.54cd: sabāhyābhyantaraṃ dhyāyan daśāhān mṛtyujid bhavet
-
-16.55ab: mahāvyādhivināśe 'pi yogam enaṃ samabhyaset
-
-16.55cd: pratyaṅgavyādhināśāya pratyaṅgagam anusmaran
-
-16.56ab: dhūmravarṇaṃ yadā paśyen mahāvyādhis tadā bhavet
-
-16.56cd: kṛṣṇe kuṣṭham avāpnoti nīle śītalikābhayam
-
-16.57ab: hīnacakṣuṣi tadrogaṃ nāsāhīne tadātmakam
-
-16.57cd: yad yad aṅgaṃ na paśyeta tatra tadvyādhim ādiśet
-
-16.58ab: ātmano vā pareṣāṃ vā yogī yogapathe sthitaḥ
-
-16.58cd: varṣais tu pañcabhiḥ sarvam vidyātattvāntam īśvari
-
-16.59ab: vetti bhuṅkte ca satataṃ na ca tasmāt prahīyate
-
-16.59cd: tatrasthe tejasi dhyāte sarvadehavisarpiṇi
-
-16.60ab: pūrvoktaṃ sarvam āpnoti tatkālakramayogataḥ
-
-16.60cd: athordhvavyāpini dhyāne tatra tasmād akhaṇḍitaḥ
-
-16.61ab: sarvamantreśvareśatvān na bhūyo 'pi nivartate
-
-16.61cd: evaṃ lalāṭadeśe 'pi mahādīptam anusmaran
-
-16.62ab: prapaśyaty acirād eva varṇāṣṭakayutaṃ kramāt
-
-16.62cd: indranīlapratīkāśaṃ śikhikaṇṭhasamadyuti
-
-16.63ab: rājāvartanibhaṃ cānyat tathā vaiḍūryasaṃnibham
-
-16.63cd: puṣparāganibhaṃ cānyat pravālakasamadyuti
-
-16.64ab: padmarāgapratīkāśam anyac candrasamadyuti
-
-16.64cd: tāṃ dṛṣṭvā paramāṃ jyotsnāṃ divyajñānaṃ pravartate
-
-16.65ab: vihārapādacārādi tataḥ sarvaṃ pravartate
-
-16.65cd: adhordhvaṃ vyāpini dhyāte na tasmāc cyavate padāt
-
-16.66ab: ity etat sarvam ākhyātaṃ lakṣyabhedavyavasthitam
-
-16.66cd: adhunā cittabhedo 'pi samāsād upadiśyate
-
-16.67ab: piśācānantaparyantaguṇāṣṭakasamīhayā
-
-16.67cd: tattadrūpaguṇaṃ kuryāt samyag īśe sthiraṃ manaḥ
-
-16.68ab: itīśvarapadāntasya mārgasyāsya pṛthak pṛthak
-
-16.68cd: yathopāsā tathākhyātā yogināṃ yogasiddhaye
+itīśvarapadāntasya mārgasyāsya pṛthak pṛthak  
+yathopāsā tathākhyātā yogināṃ yogasiddhaye // 16.68 //
 
 iti śrīmālinīvijayottare tantre dhāraṇādhikāraḥ ṣoḍaśaḥ samāptaḥ
 
 saptadaśaḥ ṣaḍaṅgayogādhikāraḥ
 
-17.1ab: athaitat sarvam uddiṣṭaṃ yadi na sphuṭatāṃ vrajet
+athaitat sarvam uddiṣṭaṃ yadi na sphuṭatāṃ vrajet  
+sphuṭīkṛte 'sthire tatra na manas tiṣṭhate sphuṭam // 17.1 //
 
-17.1cd: sphuṭīkṛte 'sthire tatra na manas tiṣṭhate sphuṭam
+gatibhaṅgaṃ tatas tasya prāṇāyāmena kārayet  
+sa ca pañcavidhaḥ proktaḥ pūrakādiprabhedataḥ // 17.2 //
 
-17.2ab: gatibhaṅgaṃ tatas tasya prāṇāyāmena kārayet
+pūrakaḥ kumbhakaś caiva recako hy apakarṣakaḥ  
+utkarṣaḥ pañcamo jñeyas tadabhyāsāya yogibhiḥ // 17.3 //
 
-17.2cd: sa ca pañcavidhaḥ proktaḥ pūrakādiprabhedataḥ
+pūrakaḥ pūraṇād vāyor dvedhā ṣoḍhā ca gīyate  
+svabhāvapūraṇād eko virecyānyaḥ prapūritaḥ // 17.4 //
 
-17.3ab: pūrakaḥ kumbhakaś caiva recako hy apakarṣakaḥ
+nāsāmukhordhvatālūnāṃ randhrabhedād vibhidyate  
+bhinnaḥ ṣoḍhātvam abhyeti punar bhedair anantatām // 17.5 //
 
-17.3cd: utkarṣaḥ pañcamo jñeyas tadabhyāsāya yogibhiḥ
+kumbhaḥ pañcavidho jñeyas tatraikaḥ pūritād anu  
+vidhṛto recakāt paścād dvitīyaḥ parikīrtitaḥ // 17.6 //
 
-17.4ab: pūrakaḥ pūraṇād vāyor dvedhā ṣoḍhā ca gīyate
+dvayor ante dvayaṃ cānyat svabhāvasthaś ca pañcamaḥ  
+sthānāntaraprabhedena gacchaty eṣo 'py anantatām // 17.7 //
 
-17.4cd: svabhāvapūraṇād eko virecyānyaḥ prapūritaḥ
+recakaḥ pūrvavaj jñeyo dvidhābhūtaḥ ṣaḍātmakaḥ  
+sthānasaṃstambhito vāyus tasmād utkṛṣya nīyate // 17.8 //
 
-17.5ab: nāsāmukhordhvatālūnāṃ randhrabhedād vibhidyate
+yo 'nyapradeśasaṃprāptyai sa utkarṣaka iṣyate  
+tasmād api punaḥ sthānaṃ yato nītas tadāhṛtaḥ // 17.9 //
 
-17.5cd: bhinnaḥ ṣoḍhātvam abhyeti punar bhedair anantatām
+apakarṣaka ity ukto dvāv apy etāv anekadhā  
+eṣām abhyasanaṃ kuryāt padmakādyāsanasthitaḥ // 17.10 //
 
-17.6ab: kumbhaḥ pañcavidho jñeyas tatraikaḥ pūritād anu
+adhamaḥ sakṛdudghāto madhyamo dviguṇo mataḥ  
+jyeṣṭhaḥ syād yas trirudghātaḥ sa ca dvādaśamātrakaḥ // 17.11 //
 
-17.6cd: vidhṛto recakāt paścād dvitīyaḥ parikīrtitaḥ
+trirjānuveṣṭanān mātrā triguṇāc choṭikātrayāt  
+ajitāṃ nākramen mātrāṃ vāyudoṣanivṛttaye // 17.12 //
 
-17.7ab: dvayor ante dvayaṃ cānyat svabhāvasthaś ca pañcamaḥ
+pratyaṅgadhāraṇād vāyuṃ na ca cakṣuṣi dhārayet  
+nābhihṛttālukāntasthe vidhṛte maruti kramāt // 17.13 //
 
-17.7cd: sthānāntaraprabhedena gacchaty eṣo 'py anantatām
+catasro dhāraṇā jñeyāḥ śikhyambvīśāmṛtātmikāḥ  
+yad yatra cintayed dravyaṃ tat tat sarvagataṃ smaret // 17.14 //
 
-17.8ab: recakaḥ pūrvavaj jñeyo dvidhābhūtaḥ ṣaḍātmakaḥ
+bindunādātmakaṃ rūpam īśānī dhāraṇā śritā  
+amṛtāyāṃ smared induṃ kālatyāgoktavartmanā // 17.15 //
 
-17.8cd: sthānasaṃstambhito vāyus tasmād utkṛṣya nīyate
+dhāraṇābhir ihaitābhir yogī yogapathe sthitaḥ  
+heyaṃ vastu parityajya yāyāt padam anāmayam // 17.16 //
 
-17.9ab: yo 'nyapradeśasaṃprāptyai sa utkarṣaka iṣyate
+trivedadvīndusaṅkhyātasamudghātās tv imā matāḥ  
+etābhir apy adho 'py uktaṃ phalaṃ prāpnoty anuttamam // 17.17 //
 
-17.9cd: tasmād api punaḥ sthānaṃ yato nītas tadāhṛtaḥ
+yogāṅgatve samāne 'pi tarko yogāṅgam uttamam  
+heyādyālocanāt tasmāt tatra yatnaḥ praśasyate // 17.18 //
 
-17.10ab: apakarṣaka ity ukto dvāv apy etāv anekadhā
+mārge cetaḥ sthirībhūtaṃ heye 'pi viṣayecchayā  
+prerya tenānayet tāvad yāvat padam anāmayam // 17.19 //
 
-17.10cd: eṣām abhyasanaṃ kuryāt padmakādyāsanasthitaḥ
+tadarthabhāvanāyuktaṃ mano dhyānam udāhṛtam  
+tad eva paramaṃ jñānaṃ bhāvanāmayam iṣyate // 17.20 //
 
-17.11ab: adhamaḥ sakṛdudghāto madhyamo dviguṇo mataḥ
+muhūrtād eva tatrasthaḥ samādhiṃ pratipadyate  
+tatrāpi ca suniṣpanne phalaṃ prāpnoty abhīpsitam // 17.21 //
 
-17.11cd: jyeṣṭhaḥ syād yas trirudghātaḥ sa ca dvādaśamātrakaḥ
+yat kiṃ cic cintayed vastu nānyatvaṃ pratipadyate  
+tena tanmayatām āpya bhavet paścād abhāvavat // 17.22 //
 
-17.12ab: trirjānuveṣṭanān mātrā triguṇāc choṭikātrayāt
+pañcatām iva saṃprāptas tīvrair api na cālyate  
+tataḥ śabdādibhir yogī yoginīkulanandanaḥ // 17.23 //
 
-17.12cd: ajitāṃ nākramen mātrāṃ vāyudoṣanivṛttaye
+ity anena vidhānena pratyāhṛtya mano muhuḥ  
+prāṇāyāmādikaṃ sarvaṃ kuryād yogaprasiddhaye // 17.24 //
 
-17.13ab: pratyaṅgadhāraṇād vāyuṃ na ca cakṣuṣi dhārayet
+sarvam apy athavā bhogaṃ manyamāno virūpakam  
+svaśarīraṃ parityajya śāśvataṃ padam ṛcchati // 17.25 //
 
-17.13cd: nābhihṛttālukāntasthe vidhṛte maruti kramāt
+tadā pūrvoditaṃ nyāsaṃ kālānalasamaprabham  
+viparītavidhānena kuryāt skṛkchindiyuggatam // 17.26 //
 
-17.14ab: catasro dhāraṇā jñeyāḥ śikhyambvīśāmṛtātmikāḥ
+āgneyīṃ dhāraṇāṃ kṛtvā sarvamarmapratāpinīm  
+pūrayed vāyunā deham aṅguṣṭhān mastakāntikam // 17.27 //
 
-17.14cd: yad yatra cintayed dravyaṃ tat tat sarvagataṃ smaret
+tam utkṛṣya tato 'ṅguṣṭhād brahmarandhrāntam ānayet  
+chedayet sarvamarmāṇi mantreṇānena yogavit // 17.28 //
 
-17.15ab: bindunādātmakaṃ rūpam īśānī dhāraṇā śritā
+jīvam ādidvijārūḍhaṃ śiromālādisaṃyutam  
+kṛtvā tadagre kurvīta dvijam ādyam ajīvakam // 17.29 //
 
-17.15cd: amṛtāyāṃ smared induṃ kālatyāgoktavartmanā
+ity eṣā kathitā kāla rātrir marmanikṛntanī  
+naināṃ samuccared devi ya icched dīrghajīvitam // 17.30 //
 
-17.16ab: dhāraṇābhir ihaitābhir yogī yogapathe sthitaḥ
+śatārdhoccārayogena jāyate mūrdhni vedanā  
+evaṃ pratyayam ālocya mṛtyujiddhyānam āśrayet // 17.31 //
 
-17.16cd: heyaṃ vastu parityajya yāyāt padam anāmayam
+nipīḍya taṃ tatas tatra bindunādādicintakaḥ  
+vegād utkṛṣya tatrasthaṃ kālarātryā visarjayet // 17.32 //
 
-17.17ab: trivedadvīndusaṅkhyātasamudghātās tv imā matāḥ
+anena kramayogena ane yojitaḥ parame pade  
+samayy api mahādevi dīkṣoktaṃ phalam aśnute // 17.33 //
 
-17.17cd: etābhir apy adho 'py uktaṃ phalaṃ prāpnoty anuttamam
+[lacuna] siddhayogeśvarīmate  
+tatsakāśād bhavet siddhiḥ sarvamantroktalakṣaṇā // 17.34 //
 
-17.18ab: yogāṅgatve samāne 'pi tarko yogāṅgam uttamam
+tad eva mantrarūpeṇa manuṣyaiḥ samupāsyate  
+eṣa te jñeyasadbhāvaḥ kathitaḥ suravandite // 17.35 //
 
-17.18cd: heyādyālocanāt tasmāt tatra yatnaḥ praśasyate
+abhaktasya guhasyāpi nākhyeyo jātucit tvayā  
+udaraṃ sarvam āpūrya brahmarandhrāntam āgatam // 17.36 //
 
-17.19ab: mārge cetaḥ sthirībhūtaṃ heye 'pi viṣayecchayā
+vāyuṃ bhramaṇayogena tatas taṃ prerayet tathā  
+yāvat prāṇapradeśāntaṃ yogināṃ manasepsitam // 17.37 //
 
-17.19cd: prerya tenānayet tāvad yāvat padam anāmayam
+prāpyate punar āvṛtya tathaiva nābhimaṇḍalam  
+evaṃ samabhyaset tāvad yāvad vāsarasaptakam // 17.38 //
 
-17.20ab: tadarthabhāvanāyuktaṃ mano dhyānam udāhṛtam
+tadāprabhṛti saṃyuktaḥ karṣayet tridaśān api  
+anenākṛṣya vijñānaṃ sarvayoginiṣevitam // 17.39 //
 
-17.20cd: tad eva paramaṃ jñānaṃ bhāvanāmayam iṣyate
+gṛhṇīyād yogayuktātmā kim anyaiḥ kṣudraśāsanaiḥ  
+prathamaṃ mahatī ghūrṇir abhyāsāt tasya jāyate // 17.40 //
 
-17.21ab: muhūrtād eva tatrasthaḥ samādhiṃ pratipadyate
-
-17.21cd: tatrāpi ca suniṣpanne phalaṃ prāpnoty abhīpsitam
-
-17.22ab: yat kiṃ cic cintayed vastu nānyatvaṃ pratipadyate
-
-17.22cd: tena tanmayatām āpya bhavet paścād abhāvavat
-
-17.23ab: pañcatām iva saṃprāptas tīvrair api na cālyate
-
-17.23cd: tataḥ śabdādibhir yogī yoginīkulanandanaḥ
-
-17.24ab: ity anena vidhānena pratyāhṛtya mano muhuḥ
-
-17.24cd: prāṇāyāmādikaṃ sarvaṃ kuryād yogaprasiddhaye
-
-17.25ab: sarvam apy athavā bhogaṃ manyamāno virūpakam
-
-17.25cd: svaśarīraṃ parityajya śāśvataṃ padam ṛcchati
-
-17.26ab: tadā pūrvoditaṃ nyāsaṃ kālānalasamaprabham
-
-17.26cd: viparītavidhānena kuryāt skṛkchindiyuggatam
-
-17.27ab: āgneyīṃ dhāraṇāṃ kṛtvā sarvamarmapratāpinīm
-
-17.27cd: pūrayed vāyunā deham aṅguṣṭhān mastakāntikam
-
-17.28ab: tam utkṛṣya tato 'ṅguṣṭhād brahmarandhrāntam ānayet
-
-17.28cd: chedayet sarvamarmāṇi mantreṇānena yogavit
-
-17.29ab: jīvam ādidvijārūḍhaṃ śiromālādisaṃyutam
-
-17.29cd: kṛtvā tadagre kurvīta dvijam ādyam ajīvakam
-
-17.30ab: ity eṣā kathitā kāla rātrir marmanikṛntanī
-
-17.30cd: naināṃ samuccared devi ya icched dīrghajīvitam
-
-17.31ab: śatārdhoccārayogena jāyate mūrdhni vedanā
-
-17.31cd: evaṃ pratyayam ālocya mṛtyujiddhyānam āśrayet
-
-17.32ab: nipīḍya taṃ tatas tatra bindunādādicintakaḥ
-
-17.32cd: vegād utkṛṣya tatrasthaṃ kālarātryā visarjayet
-
-17.33ab: anena kramayogena ane yojitaḥ parame pade
-
-17.33cd: samayy api mahādevi dīkṣoktaṃ phalam aśnute
-
-17.34ab: [lacuna] siddhayogeśvarīmate
-
-17.34cd: tatsakāśād bhavet siddhiḥ sarvamantroktalakṣaṇā
-
-17.35ab: tad eva mantrarūpeṇa manuṣyaiḥ samupāsyate
-
-17.35cd: eṣa te jñeyasadbhāvaḥ kathitaḥ suravandite
-
-17.36ab: abhaktasya guhasyāpi nākhyeyo jātucit tvayā
-
-17.36cd: udaraṃ sarvam āpūrya brahmarandhrāntam āgatam
-
-17.37ab: vāyuṃ bhramaṇayogena tatas taṃ prerayet tathā
-
-17.37cd: yāvat prāṇapradeśāntaṃ yogināṃ manasepsitam
-
-17.38ab: prāpyate punar āvṛtya tathaiva nābhimaṇḍalam
-
-17.38cd: evaṃ samabhyaset tāvad yāvad vāsarasaptakam
-
-17.39ab: tadāprabhṛti saṃyuktaḥ karṣayet tridaśān api
-
-17.39cd: anenākṛṣya vijñānaṃ sarvayoginiṣevitam
-
-17.40ab: gṛhṇīyād yogayuktātmā kim anyaiḥ kṣudraśāsanaiḥ
-
-17.40cd: prathamaṃ mahatī ghūrṇir abhyāsāt tasya jāyate
-
-17.41ab: tataḥ prakampo deveśi jvalatīva tato 'py aṇuḥ
+tataḥ prakampo deveśi jvalatīva tato 'py aṇuḥ // 17.41 //
 
 iti śrīmālinīvijayottare tantre saptadaśo yogāṅgādhikāraḥ samāptaḥ
 
 paramavidyādhikāro 'ṣṭādaśaḥ
 
-18.1ab: śṛṇu devi paraṃ guhyam aprāpyam akṛtātmanām
+śṛṇu devi paraṃ guhyam aprāpyam akṛtātmanām  
+yan na kasya cid ākhyātaṃ tad adya kathayāmi te // 18.1 //
 
-18.1cd: yan na kasya cid ākhyātaṃ tad adya kathayāmi te
+sarvam anyat parityajya cittam atra niveśayet  
+mṛcchailadhāturatnādibhavaṃ liṅgaṃ na pūjayet // 18.2 //
 
-18.2ab: sarvam anyat parityajya cittam atra niveśayet
+yajed ādhyātmikaṃ liṅgaṃ yatra līnaṃ carācaram  
+bahir liṅgasya liṅgatvam anenādhiṣṭhitaṃ yataḥ // 18.3 //
 
-18.2cd: mṛcchailadhāturatnādibhavaṃ liṅgaṃ na pūjayet
+ataḥ prapūjayed etat paramādvaitam āśritaḥ  
+anudhyānena deveśi pareṇa paramāṇunā // 18.4 //
 
-18.3ab: yajed ādhyātmikaṃ liṅgaṃ yatra līnaṃ carācaram
+yo 'nudhyātaḥ sa evaital liṅgaṃ paśyati nāparaḥ  
+yad etat spandanaṃ nāma hṛdaye samavasthitam % 5 // 18.5 //
 
-18.3cd: bahir liṅgasya liṅgatvam anenādhiṣṭhitaṃ yataḥ
+tatra cittaṃ samādhāya kampa udbhava eva ca  
+tatra praśāntim āpnoti māsenaikena yogavit // 18.6 //
 
-18.4ab: ataḥ prapūjayed etat paramādvaitam āśritaḥ
+hṛdayād utthitaṃ liṅgaṃ brahmarandhrāntam īśvari  
+svaprabhoddyotitāśeṣadehāntam amaladyuti // 18.7 //
 
-18.4cd: anudhyānena deveśi pareṇa paramāṇunā
+tatraiva paśyate sarvaṃ mantrajālaṃ mahāmatiḥ  
+tanmastakaṃ samāruhya māsamātram ananyadhīḥ // 18.8 //
 
-18.5ab: yo 'nudhyātaḥ sa evaital liṅgaṃ paśyati nāparaḥ
+tatas tatra suniṣpanne ṣaṇmāsāt sarvasiddhayaḥ  
+etal liṅgam avijñāya yo liṅgī liṅgam āśrayet // 18.9 //
 
-18.5cd: yad etat spandanaṃ nāma hṛdaye samavasthitam % 5
+vṛthāḷpariśramas tasya na liṅgaphalam aśnute  
+śaivam etan mahāliṅgam ātmaliṅge [na] siddhyati // 18.10 //
 
-18.6ab: tatra cittaṃ samādhāya kampa udbhava eva ca
+siddhe 'tra liṅgaval liṅgī liṅgastho liṅgavarjitaḥ  
+bhavatīti kim āśrayam etasmāl liṅgaliṅitaḥ // 18.11 //
 
-18.6cd: tatra praśāntim āpnoti māsenaikena yogavit
+anena liṅgaliṅgena yadā yogī bahir vrajet  
+tadā liṅgīti vijñeyaḥ purāntaṃ liṅgam iṣyate // 18.12 //
 
-18.7ab: hṛdayād utthitaṃ liṅgaṃ brahmarandhrāntam īśvari
+etasmāl liṅgavijñānād yogino liṅgitāḥ smṛtāḥ  
+anenādiṣṭhitāḥ mantrāḥ śāntaraudrādibhedataḥ // 18.13 //
 
-18.7cd: svaprabhoddyotitāśeṣadehāntam amaladyuti
+bhavantīti kimāścaryaṃ tadbhāvagatacetasaḥ  
+raudraṃ bhāvaṃ samśritya yadi yogaṃ samabhyaset // 18.14 //
 
-18.8ab: tatraiva paśyate sarvaṃ mantrajālaṃ mahāmatiḥ
+durnirīkṣyo bhavet sarvaiḥ sadevāsuramānuṣaiḥ  
+gamāgamavinirmuktaḥ sarvadṛṣṭir akātaraḥ // 18.15 //
 
-18.8cd: tanmastakaṃ samāruhya māsamātram ananyadhīḥ
+muhūrtaṃ tiṣṭhate yāvat tāvad eveśam āpnuyāt  
+āviṣṭaḥ paśyate sarvaṃ sūryakoṭisamadyuti // 18.16 //
 
-18.9ab: tatas tatra suniṣpanne ṣaṇmāsāt sarvasiddhayaḥ
+yat tad akṣaram avyaktaṃ śaivaṃ bhairavam ity api  
+taṃ dṛṣṭvā vatsarārdhena yogī sarvajñatām iyāt // 18.17 //
 
-18.9cd: etal liṅgam avijñāya yo liṅgī liṅgam āśrayet
+ya evainaṃ samāsādya yas tṛptim adhigacchati  
+na ca kṛtrimayogeṣu sa muktaḥ sarvabandhanaiḥ // 18.18 //
 
-18.10ab: vṛthāḷpariśramas tasya na liṅgaphalam aśnute
+prāṇāyāmādikair liṅgair yogāḥ syuḥ kṛtrimā matāḥ  
+tena te 'kṛtakasyāsya kalāṃ nārhanti ṣoḍaśīm // 18.19 //
 
-18.10cd: śaivam etan mahāliṅgam ātmaliṅge [na] siddhyati
+etat samabhyasan yogī divyacihnāni paśyati  
+upaviṣṭa ṛjur yogī na kiñ cid api cintayet // 18.20 //
 
-18.11ab: siddhe 'tra liṅgaval liṅgī liṅgastho liṅgavarjitaḥ
+muhūrtān nirdahet sarvaṃ dehastham akṛtaṃ kṛtam  
+dahyamānasya tasyeha prakampānubhavo bhavet // 18.21 //
 
-18.11cd: bhavatīti kim āśrayam etasmāl liṅgaliṅitaḥ
+tatas tatra sthirībhūte jyotir antaḥ prakāśate  
+tāṃ dṛṣṭvā paramāṃ dīptiṃ divyajñānaṃ pravartate // 18.22 //
 
-18.12ab: anena liṅgaliṅgena yadā yogī bahir vrajet
+svatantraśivatām eti bhuñjāno viṣayān api  
+animīlitadivyākṣo yāvad āste muhūrtakam // 18.23 //
 
-18.12cd: tadā liṅgīti vijñeyaḥ purāntaṃ liṅgam iṣyate
+tasmāt sarvagataṃ bhāvam ātmanaḥ pratipadyate  
+tam eva bhāvayed yatnāt sarvasiddhiphalepsayā // 18.24 //
 
-18.13ab: etasmāl liṅgavijñānād yogino liṅgitāḥ smṛtāḥ
+tatas taṃ bhāvayed yogī kampamāno 'tyanulbaṇam  
+tataḥ prapaśyate tejo lalāṭāgre samantataḥ // 18.25 //
 
-18.13cd: anenādiṣṭhitāḥ mantrāḥ śāntaraudrādibhedataḥ
+dṛṣṭvā tatparamaṃ tejo divyajñānam avāpnuyāt  
+ṣaḍbhir māsair anāyāsād vatsareṇa prasiddhyati // 18.26 //
 
-18.14ab: bhavantīti kimāścaryaṃ tadbhāvagatacetasaḥ
+śivatulyabalo bhūtvā yatreṣṭaṃ tatra gacchati  
+cetaḥ sarvagataṃ kṛtvā muhūrtād eva yogavit // 18.27 //
 
-18.14cd: raudraṃ bhāvaṃ samśritya yadi yogaṃ samabhyaset
+śakyāveśam avāpnoti prakampānubhavātmakam  
+tatas tatra sthirībhūte māsamātreṇa yogavit // 18.28 //
 
-18.15ab: durnirīkṣyo bhavet sarvaiḥ sadevāsuramānuṣaiḥ
+śāktaṃ prapaśyate tejaḥ sabāhyābhyantare sthiram  
+tatra samyak suniṣpanne sarvendriyajam ādarāt // 18.29 //
 
-18.15cd: gamāgamavinirmuktaḥ sarvadṛṣṭir akātaraḥ
+tatra sphuṭam avāpnoti vijñānam anivāritam  
+sarvagaṃ cātra vijñeyaṃ yad akṣarthena saṃgatam // 18.30 //
 
-18.16ab: muhūrtaṃ tiṣṭhate yāvat tāvad eveśam āpnuyāt
+evamevedam ākhyātaṃ tattvaṃ paryāyabhedataḥ  
+karmendriyāṇi buddhyantaṃ parityajya samastakam // 18.31 //
 
-18.16cd: āviṣṭaḥ paśyate sarvaṃ sūryakoṭisamadyuti
+bhāvayet paramāṃ śaktiṃ sarvatraiva vicakṣaṇaḥ  
+niścalaṃ tu manaḥ kṛtvā yāvat tanmayatāṃ gataḥ // 18.32 //
 
-18.17ab: yat tad akṣaram avyaktaṃ śaivaṃ bhairavam ity api
+tāvat sarvagata bhāvaṃ kṣaṇamātrāt prapadyate  
+nirdahya pāśajālāni yatheṣṭaṃ phalam āpnuyāt // 18.33 //
 
-18.17cd: taṃ dṛṣṭvā vatsarārdhena yogī sarvajñatām iyāt
+tasmāt samabhyased enaṃ kṛtvā niścayam ātmanaḥ  
+yatrādhāravinirmukto jīvo layam avāpsyati // 18.34 //
 
-18.18ab: ya evainaṃ samāsādya yas tṛptim adhigacchati
+tatsthānaṃ sarvamantrāṇām utpattikṣetram iṣyate  
+dvividhaṃ tatparijñeyaṃ bāhyābhyantarabhedataḥ // 18.35 //
 
-18.18cd: na ca kṛtrimayogeṣu sa muktaḥ sarvabandhanaiḥ
+prayātavādhikāḷmātrā sā jñeyā sarvasiddhidā  
+athavā gacchatas tasya svapnavṛttyā vicakṣaṇaḥ // 18.36 //
 
-18.19ab: prāṇāyāmādikair liṅgair yogāḥ syuḥ kṛtrimā matāḥ
+nirodhaṃ madhyame sthāne kurvīta kṣaṇamātrakam  
+paśyate tatra cicchaktiṃ tuṭimātrām akhaṇḍitām // 18.37 //
 
-18.19cd: tena te 'kṛtakasyāsya kalāṃ nārhanti ṣoḍaśīm
+tad eva paramaṃ tattvaṃ tasmāj jātam idaṃ jagat  
+sa eva mantradehas tu sidhhayogīśvarīmate // 18.38 //
 
-18.20ab: etat samabhyasan yogī divyacihnāni paśyati
+tenaivāliṅgitā mantrāḥ sarvasiddhiphalapradāḥ  
+īṣadvyāvṛttavarṇas tu heyopādeyavarjitaḥ // 18.39 //
 
-18.20cd: upaviṣṭa ṛjur yogī na kiñ cid api cintayet
+yāṃ saṃvittim avāpnoti śivatattvaṃ tad ucyate  
+tatra cittaṃ sthirīkurvan sarvajñatvam avāpnuyāt // 18.40 //
 
-18.21ab: muhūrtān nirdahet sarvaṃ dehastham akṛtaṃ kṛtam
+tatraiva divyacihnāni paśyate ca na saṃśayaḥ  
+yatraiva kutra cid gātre vikāra upajāyate // 18.41 //
 
-18.21cd: dahyamānasya tasyeha prakampānubhavo bhavet
+saṃkalpapūrvako devi tat tattvaṃ tattvam uttamam  
+tad abhyasen mahāyogī sarvajñatvajigīṣayā // 18.42 //
 
-18.22ab: tatas tatra sthirībhūte jyotir antaḥ prakāśate
+prāpnoti paramaṃ sthānaṃ bhuktvā siddhiṃ yathepsitām  
+gandhapuṣpādibhir yogī nityam ātmānam ādarāt // 18.43 //
 
-18.22cd: tāṃ dṛṣṭvā paramāṃ dīptiṃ divyajñānaṃ pravartate
+brahmarandhrapradeśe tu pūjayed bhāvato 'pi vā  
+dravaddravyasamāyogāt snapanaṃ tasya jāyate // 18.44 //
 
-18.23ab: svatantraśivatām eti bhuñjāno viṣayān api
+gandhapuṣpādigandhasya grahaṇaṃ yajanaṃ matam  
+ṣaḍrasāsvādanaṃ tasya naivedyāya prakalpate // 18.45 //
 
-18.23cd: animīlitadivyākṣo yāvad āste muhūrtakam
+yam evoccārayed varṇaṃ sa japaḥ parikīrtitaḥ  
+tatra cetaḥ samādhāya dahyamānasya vastunaḥ // 18.46 //
 
-18.24ab: tasmāt sarvagataṃ bhāvam ātmanaḥ pratipadyate
+jvālanatas tiṣṭhate yāvat tāvad dhomaḥ kṛto bhavet  
+yad eva paśyate rūpaṃ tad eva dhyānam iṣyate // 18.47 //
 
-18.24cd: tam eva bhāvayed yatnāt sarvasiddhiphalepsayā
+prasaṅgād idam uddiṣṭam advaitayajanaṃ mahat  
+udayārkasamābhāsam ūrdhvadvāre manaḥ sthiram // 18.48 //
 
-18.25ab: tatas taṃ bhāvayed yogī kampamāno 'tyanulbaṇam
+hṛdi vāḷtat tathā kuryād dvādaśānte 'thavāpnuyāt  
+tato māsārdhamātreṇa tadrūpam upalabhyate // 18.49 //
 
-18.25cd: tataḥ prapaśyate tejo lalāṭāgre samantataḥ
+upalabdhaṃ tad abhyasya sarvajñatvāya kalpate  
+vastreṇa mukham ācchādya yogī lakṣye niyojayet // 18.50 //
 
-18.26ab: dṛṣṭvā tatparamaṃ tejo divyajñānam avāpnuyāt
+nābhikandād adhastāt tu yāvat tattvaṃ śikhāv adhi  
+sūkṣmatārakasaṃkāśaṃ raśmijvālākarālitam // 18.51 //
 
-18.26cd: ṣaḍbhir māsair anāyāsād vatsareṇa prasiddhyati
+prāṇaśaktyavasāne tu paśyate rūpam ātmanaḥ  
+tad evābhyāsato devi vikāsam upagacchati // 18.52 //
 
-18.27ab: śivatulyabalo bhūtvā yatreṣṭaṃ tatra gacchati
+tanmukhaṃ sarvamantrāṇāṃ sarvatantreṣu paṭhyate  
+tato 'sya māsamātreṇa kā cit saṃvittir iṣyate // 18.53 //
 
-18.27cd: cetaḥ sarvagataṃ kṛtvā muhūrtād eva yogavit
+yataḥ sarvaṃ vijānāti hṛdaye saṃvyavasthitaṃ  
+tāṃ jñātvā kasya cid yogī na samyak pratipādayet // 18.54 //
 
-18.28ab: śakyāveśam avāpnoti prakampānubhavātmakam
+adhyāyāt kathanaṃ kuryān nākāle mṛtyum āpnuyāt  
+mṛto 'pi śvabhrasaṃghāte krameṇa paripacyate // 18.55 //
 
-18.28cd: tatas tatra sthirībhūte māsamātreṇa yogavit
+evaṃ jñātvāḷmahādevi svahitaṃ samupārjayet  
+śiṣyo 'py anyāyato gṛhṇan narakaṃ pratipadyate // 18.56 //
 
-18.29ab: śāktaṃ prapaśyate tejaḥ sabāhyābhyantare sthiram
+na ca tatkālam āpnoti vacas tv avitathaṃ mama  
+nyāyena jñānam āsādya paścān na pratipadyate // 18.57 //
 
-18.29cd: tatra samyak suniṣpanne sarvendriyajam ādarāt
+tadā tasya prakurvīta vijñānāpahṛtiṃ budhaḥ  
+dhyātvā tam agrataḥ sthāpya svarūpeṇaiva yogavit // 18.58 //
 
-18.30ab: tatra sphuṭam avāpnoti vijñānam anivāritam
+ṣaḍvidhaṃ vinyasen mārgaṃ tasya dehe puroktavat  
+tatas taṃ dīpam ālokya tadaṅguṣṭhāgrataḥ kramāt // 18.59 //
 
-18.30cd: sarvagaṃ cātra vijñeyaṃ yad akṣarthena saṃgatam
+nayet tejaḥ samāhṛtya dvādaśāntam ananyadhīḥ  
+tatas taṃ tatra saṃcintya śivenaikatvam āgatam // 18.60 //
 
-18.31ab: evamevedam ākhyātaṃ tattvaṃ paryāyabhedataḥ
+tatra dhyāyet tamorūpaṃ tirobhāvanaśīlanam  
+patantīṃ tena mārgeṇa hy aṅguṣṭhāgrāntam āgatām // 18.61 //
 
-18.31cd: karmendriyāṇi buddhyantaṃ parityajya samastakam
+sabāhyābhyantaraṃ dhyāyen niviḍāñjanasaprabhām  
+anena vidhinā tasya mūḍhabuddher durātmanaḥ // 18.62 //
 
-18.32ab: bhāvayet paramāṃ śaktiṃ sarvatraiva vicakṣaṇaḥ
+vijñānamantravidyādyā na kurvanty upakāritām  
+cittābhisandhimātreṇa hy adṛṣṭasyāpi jāyate // 18.63 //
 
-18.32cd: niścalaṃ tu manaḥ kṛtvā yāvat tanmayatāṃ gataḥ
+kathaṃ cid upalabdhasya nityam evāpakāriṇaḥ  
+athavā sūryabimbābhaṃ dhyātvā vicchedyam agrataḥ // 18.64 //
 
-18.33ab: tāvat sarvagata bhāvaṃ kṣaṇamātrāt prapadyate
+svarbhānurūpayā śaktyā grastaṃ tam anucintayet  
+aparādhasahasrais tu kopena mahtānvitah // 18.65 //
 
-18.33cd: nirdahya pāśajālāni yatheṣṭaṃ phalam āpnuyāt
+vidhim enaṃ prakurvīta krīḍārthaṃ na tu jātu cit  
+anena vidhinā bhraṣṭo vijñānād apareṇa ca // 18.66 //
 
-18.34ab: tasmāt samabhyased enaṃ kṛtvā niścayam ātmanaḥ
+na śakyo yojituṃ bhūyo yāvat tenaiva noddhṛtaḥ  
+karuṇākṛṣṭacittas tu tasya kṛtvā viśodhanam // 18.67 //
 
-18.34cd: yatrādhāravinirmukto jīvo layam avāpsyati
+prāṇāyāmādibhis tīvraiḥ prāyaścittaiṛ vidhiśrutaiḥ  
+tatas tasya prakurvīta dīkṣāṃ pūrvoktavartmanā // 18.68 //
 
-18.35ab: tatsthānaṃ sarvamantrāṇām utpattikṣetram iṣyate
+tataḥ sarvam avāpnoti phalaṃ tasmād ananyadhīḥ  
+evaṃ jñātvā prayatnena gurum āsādayet sudhīḥ // 18.69 //
 
-18.35cd: dvividhaṃ tatparijñeyaṃ bāhyābhyantarabhedataḥ
+yataḥ saṃtoṣa utpannaḥ śivajñānāmṛtātmakaḥ  
+na tasyānveṣayed vṛttaṃ śubhaṃ vā yadi vāśubham // 18.70 //
 
-18.36ab: prayātavādhikāḷmātrā sā jñeyā sarvasiddhidā
+sa eva tad vijānāti yuktaṃ vāyuktam eva vā  
+akāryeṣu yadā saktaḥ prāṇadvayāpahāriṣu // 18.71 //
 
-18.36cd: athavā gacchatas tasya svapnavṛttyā vicakṣaṇaḥ
+tadā nivāraṇīyo 'sau praṇatena vipaścitā  
+tenātivāryamāṇo 'pi yady asau na nivartate // 18.72 //
 
-18.37ab: nirodhaṃ madhyame sthāne kurvīta kṣaṇamātrakam
+tadānyatra kva cid gatvā śivam evānucintayet  
+eṣa yogavidhiḥ proktaḥ samāsād yogināṃ hitaḥ // 18.73 //
 
-18.37cd: paśyate tatra cicchaktiṃ tuṭimātrām akhaṇḍitām
+nātra śuddhir na cāśuddhir na bhakṣyādivicāraṇam  
+na dvaitaṃ nāpi cādvaitaṃ liṅgapūjādikaṃ na ca // 18.74 //
 
-18.38ab: tad eva paramaṃ tattvaṃ tasmāj jātam idaṃ jagat
+na cāpi tatparityāgo niṣparigrahatāpi vā  
+saparigrahatā vāpi jaṭābhasmādisaṃgrahaḥ // 18.75 //
 
-18.38cd: sa eva mantradehas tu sidhhayogīśvarīmate
+tattyāgo na vratādīnāṃ caraṇācaraṇaṃ ca yat  
+kṣetrādisaṃpraveśaś ca samayādiprapālanam // 18.76 //
 
-18.39ab: tenaivāliṅgitā mantrāḥ sarvasiddhiphalapradāḥ
+parasvarūpaliṅgādi nāmagotrādikaṃ ca yat  
+nāsmin vidhīyate kiṃ cin na cāpi pratiṣidhyate // 18.77 //
 
-18.39cd: īṣadvyāvṛttavarṇas tu heyopādeyavarjitaḥ
+vihitaṃ sarvam evātra pratiṣiddham athāpi vā  
+kiṃ tv etad atra deveśi niyamena vidhīyate // 18.78 //
 
-18.40ab: yāṃ saṃvittim avāpnoti śivatattvaṃ tad ucyate
+tattve cetaḥ sthirīkāryaṃ suprayatnena yoginā  
+tac ca yasya yathaiva syāt sa tathaiva samācaret // 18.79 //
 
-18.40cd: tatra cittaṃ sthirīkurvan sarvajñatvam avāpnuyāt
+tattve niścalacittas tu bhuñjāno viṣayān api  
+na saṃspṛśyeta doṣaiḥ sa padmapatram ivāmbhasā // 18.80 //
 
-18.41ab: tatraiva divyacihnāni paśyate ca na saṃśayaḥ
+viṣāpahārimantrādisaṃnaddho bhakṣayann api  
+viṣaṃ na muhyate tena tadvad yogī mahāmatiḥ // 18.81 //
 
-18.41cd: yatraiva kutra cid gātre vikāra upajāyate
-
-18.42ab: saṃkalpapūrvako devi tat tattvaṃ tattvam uttamam
-
-18.42cd: tad abhyasen mahāyogī sarvajñatvajigīṣayā
-
-18.43ab: prāpnoti paramaṃ sthānaṃ bhuktvā siddhiṃ yathepsitām
-
-18.43cd: gandhapuṣpādibhir yogī nityam ātmānam ādarāt
-
-18.44ab: brahmarandhrapradeśe tu pūjayed bhāvato 'pi vā
-
-18.44cd: dravaddravyasamāyogāt snapanaṃ tasya jāyate
-
-18.45ab: gandhapuṣpādigandhasya grahaṇaṃ yajanaṃ matam
-
-18.45cd: ṣaḍrasāsvādanaṃ tasya naivedyāya prakalpate
-
-18.46ab: yam evoccārayed varṇaṃ sa japaḥ parikīrtitaḥ
-
-18.46cd: tatra cetaḥ samādhāya dahyamānasya vastunaḥ
-
-18.47ab: jvālanatas tiṣṭhate yāvat tāvad dhomaḥ kṛto bhavet
-
-18.47cd: yad eva paśyate rūpaṃ tad eva dhyānam iṣyate
-
-18.48ab: prasaṅgād idam uddiṣṭam advaitayajanaṃ mahat
-
-18.48cd: udayārkasamābhāsam ūrdhvadvāre manaḥ sthiram
-
-18.49ab: hṛdi vāḷtat tathā kuryād dvādaśānte 'thavāpnuyāt
-
-18.49cd: tato māsārdhamātreṇa tadrūpam upalabhyate
-
-18.50ab: upalabdhaṃ tad abhyasya sarvajñatvāya kalpate
-
-18.50cd: vastreṇa mukham ācchādya yogī lakṣye niyojayet
-
-18.51ab: nābhikandād adhastāt tu yāvat tattvaṃ śikhāv adhi
-
-18.51cd: sūkṣmatārakasaṃkāśaṃ raśmijvālākarālitam
-
-18.52ab: prāṇaśaktyavasāne tu paśyate rūpam ātmanaḥ
-
-18.52cd: tad evābhyāsato devi vikāsam upagacchati
-
-18.53ab: tanmukhaṃ sarvamantrāṇāṃ sarvatantreṣu paṭhyate
-
-18.53cd: tato 'sya māsamātreṇa kā cit saṃvittir iṣyate
-
-18.54ab: yataḥ sarvaṃ vijānāti hṛdaye saṃvyavasthitaṃ
-
-18.54cd: tāṃ jñātvā kasya cid yogī na samyak pratipādayet
-
-18.55ab: adhyāyāt kathanaṃ kuryān nākāle mṛtyum āpnuyāt
-
-18.55cd: mṛto 'pi śvabhrasaṃghāte krameṇa paripacyate
-
-18.56ab: evaṃ jñātvāḷmahādevi svahitaṃ samupārjayet
-
-18.56cd: śiṣyo 'py anyāyato gṛhṇan narakaṃ pratipadyate
-
-18.57ab: na ca tatkālam āpnoti vacas tv avitathaṃ mama
-
-18.57cd: nyāyena jñānam āsādya paścān na pratipadyate
-
-18.58ab: tadā tasya prakurvīta vijñānāpahṛtiṃ budhaḥ
-
-18.58cd: dhyātvā tam agrataḥ sthāpya svarūpeṇaiva yogavit
-
-18.59ab: ṣaḍvidhaṃ vinyasen mārgaṃ tasya dehe puroktavat
-
-18.59cd: tatas taṃ dīpam ālokya tadaṅguṣṭhāgrataḥ kramāt
-
-18.60ab: nayet tejaḥ samāhṛtya dvādaśāntam ananyadhīḥ
-
-18.60cd: tatas taṃ tatra saṃcintya śivenaikatvam āgatam
-
-18.61ab: tatra dhyāyet tamorūpaṃ tirobhāvanaśīlanam
-
-18.61cd: patantīṃ tena mārgeṇa hy aṅguṣṭhāgrāntam āgatām
-
-18.62ab: sabāhyābhyantaraṃ dhyāyen niviḍāñjanasaprabhām
-
-18.62cd: anena vidhinā tasya mūḍhabuddher durātmanaḥ
-
-18.63ab: vijñānamantravidyādyā na kurvanty upakāritām
-
-18.63cd: cittābhisandhimātreṇa hy adṛṣṭasyāpi jāyate
-
-18.64ab: kathaṃ cid upalabdhasya nityam evāpakāriṇaḥ
-
-18.64cd: athavā sūryabimbābhaṃ dhyātvā vicchedyam agrataḥ
-
-18.65ab: svarbhānurūpayā śaktyā grastaṃ tam anucintayet
-
-18.65cd: aparādhasahasrais tu kopena mahtānvitah
-
-18.66ab: vidhim enaṃ prakurvīta krīḍārthaṃ na tu jātu cit
-
-18.66cd: anena vidhinā bhraṣṭo vijñānād apareṇa ca
-
-18.67ab: na śakyo yojituṃ bhūyo yāvat tenaiva noddhṛtaḥ
-
-18.67cd: karuṇākṛṣṭacittas tu tasya kṛtvā viśodhanam
-
-18.68ab: prāṇāyāmādibhis tīvraiḥ prāyaścittaiṛ vidhiśrutaiḥ
-
-18.68cd: tatas tasya prakurvīta dīkṣāṃ pūrvoktavartmanā
-
-18.69ab: tataḥ sarvam avāpnoti phalaṃ tasmād ananyadhīḥ
-
-18.69cd: evaṃ jñātvā prayatnena gurum āsādayet sudhīḥ
-
-18.70ab: yataḥ saṃtoṣa utpannaḥ śivajñānāmṛtātmakaḥ
-
-18.70cd: na tasyānveṣayed vṛttaṃ śubhaṃ vā yadi vāśubham
-
-18.71ab: sa eva tad vijānāti yuktaṃ vāyuktam eva vā
-
-18.71cd: akāryeṣu yadā saktaḥ prāṇadvayāpahāriṣu
-
-18.72ab: tadā nivāraṇīyo 'sau praṇatena vipaścitā
-
-18.72cd: tenātivāryamāṇo 'pi yady asau na nivartate
-
-18.73ab: tadānyatra kva cid gatvā śivam evānucintayet
-
-18.73cd: eṣa yogavidhiḥ proktaḥ samāsād yogināṃ hitaḥ
-
-18.74ab: nātra śuddhir na cāśuddhir na bhakṣyādivicāraṇam
-
-18.74cd: na dvaitaṃ nāpi cādvaitaṃ liṅgapūjādikaṃ na ca
-
-18.75ab: na cāpi tatparityāgo niṣparigrahatāpi vā
-
-18.75cd: saparigrahatā vāpi jaṭābhasmādisaṃgrahaḥ
-
-18.76ab: tattyāgo na vratādīnāṃ caraṇācaraṇaṃ ca yat
-
-18.76cd: kṣetrādisaṃpraveśaś ca samayādiprapālanam
-
-18.77ab: parasvarūpaliṅgādi nāmagotrādikaṃ ca yat
-
-18.77cd: nāsmin vidhīyate kiṃ cin na cāpi pratiṣidhyate
-
-18.78ab: vihitaṃ sarvam evātra pratiṣiddham athāpi vā
-
-18.78cd: kiṃ tv etad atra deveśi niyamena vidhīyate
-
-18.79ab: tattve cetaḥ sthirīkāryaṃ suprayatnena yoginā
-
-18.79cd: tac ca yasya yathaiva syāt sa tathaiva samācaret
-
-18.80ab: tattve niścalacittas tu bhuñjāno viṣayān api
-
-18.80cd: na saṃspṛśyeta doṣaiḥ sa padmapatram ivāmbhasā
-
-18.81ab: viṣāpahārimantrādisaṃnaddho bhakṣayann api
-
-18.81cd: viṣaṃ na muhyate tena tadvad yogī mahāmatiḥ
-
-18.82ab: ity etat kathitaṃ devi kim anyat paripṛcchasi
+ity etat kathitaṃ devi kim anyat paripṛcchasi // 18.82 //
 
 iti śrīmālinīvijayottare tantre paramavidyādhikāro 'ṣṭādaśaḥ
 
 kulacakrādhikāra ekonaviṃśaḥ
 
-19.1ab: athainaṃ paramaṃ yogavidhim ākarṇya śāṅkarī
+athainaṃ paramaṃ yogavidhim ākarṇya śāṅkarī  
+punar āha prasannāsyā praṇipatya jagadgurum // 19.1 //
 
-19.1cd: punar āha prasannāsyā praṇipatya jagadgurum
+sādhyatvena śrutā deva bhinnayonis tu mālinī  
+vidyātrayaṃ savidyāṅgaṃ vidhivac cāvadhāritam // 19.2 //
 
-19.2ab: sādhyatvena śrutā deva bhinnayonis tu mālinī
+adhunā śrotum icchāmi hy abhinnā sādhyate katham  
+hitāya sādhakendrāṇāṃ prasādād vaktum arhasi // 19.3 //
 
-19.2cd: vidyātrayaṃ savidyāṅgaṃ vidhivac cāvadhāritam
+evam ukto maheśānyā jagatāṃ patir ādarāt  
+vikasadvadanāmbhojaḥ pratyuvāca vaco 'mṛtam // 19.4 //
 
-19.3ab: adhunā śrotum icchāmi hy abhinnā sādhyate katham
+ārirādhayiṣuḥ śaṃbhuṃ kuloktavidhinā budhaḥ  
+kulacakraṃ yajed ādau budho dīkṣoktavartmanā // 19.5 //
 
-19.3cd: hitāya sādhakendrāṇāṃ prasādād vaktum arhasi
+tato japet parām śaktiṃ lakṣam ekam akhaṇḍitam  
+parābījapuṭāntaḥsthāṃ na drutāṃ na vilambitām // 19.6 //
 
-19.4ab: evam ukto maheśānyā jagatāṃ patir ādarāt
+tadvat khaṇḍāṣtakaṃ cāsyā lakṣaṃ lakṣam akhaṇḍitam  
+japet kuleśvarasyāpi lakṣaṣaṭkam ananyadhīḥ // 19.7 //
 
-19.4cd: vikasadvadanāmbhojaḥ pratyuvāca vaco 'mṛtam
+homayitvā daśāṃśena dravyaṃ pūrvoditaṃ budhaḥ  
+nityānusmṛtiśīlasya vāksiddhiḥ saṃprajāyate // 19.8 //
 
-19.5ab: ārirādhayiṣuḥ śaṃbhuṃ kuloktavidhinā budhaḥ
+svakule japayuktasya aśaktasyāpi sādhane  
+bhavanti kanyasā devi saṃsāre bhogasaṃpadaḥ // 19.9 //
 
-19.5cd: kulacakraṃ yajed ādau budho dīkṣoktavartmanā
+śaktas tu sādhayet siddhiṃ madhyamām uttamām api  
+kṛtasevāvidhiḥ pṛthvīṃ bhramed udbhrāntapantrivat // 19.10 //
 
-19.6ab: tato japet parām śaktiṃ lakṣam ekam akhaṇḍitam
+nagare pañcarātraṃ tu trirātraṃ pattane tu vai  
+grāme 'pi caikarātraṃ tu sthitvainaṃ vidhim ācaret // 19.11 //
 
-19.6cd: parābījapuṭāntaḥsthāṃ na drutāṃ na vilambitām
+yan nāmādyakṣaraṃ yatra varge tat tasya vastunaḥ  
+kulam uktaṃ vidhānajñair nagarāder na saṃśayaḥ // 19.12 //
 
-19.7ab: tadvat khaṇḍāṣtakaṃ cāsyā lakṣaṃ lakṣam akhaṇḍitam
+yā yatra devatā varge vācyatve saṃvyavasthitā  
+saiva tasya patitvena dhyeyā pūjyā ca sādhakaiḥ // 19.13 //
 
-19.7cd: japet kuleśvarasyāpi lakṣaṣaṭkam ananyadhīḥ
+tasya kiṃ cit samāsādya nagarādikam ādarāt  
+svadigvargasthito bhūtvā cakraṃ yojya nijodaye // 19.14 //
 
-19.8ab: homayitvā daśāṃśena dravyaṃ pūrvoditaṃ budhaḥ
+avā [lacuna] samekaika udite [lacuna]  
+devatā māheśvara [lacuna] // 19.15 //
 
-19.8cd: nityānusmṛtiśīlasya vāksiddhiḥ saṃprajāyate
+krameṇaiva yathā rātrau [lacuna] tathāḷdivā  
+svadiśi svodaye vargaṃ tam evānusmared budhaḥ // 19.16 //
 
-19.9ab: svakule japayuktasya aśaktasyāpi sādhane
+tiṣṭhed anyodayaṃ yāvat tataḥ svāṃ diśam āśrayet  
+svakulaṃ cintayan yāyāt taddeśakulam eva vā // 19.17 //
 
-19.9cd: bhavanti kanyasā devi saṃsāre bhogasaṃpadaḥ
+yāvad anyāṃ diśaṃ mantrī tatas tad anucintayet  
+evaṃ yāvat svakaṃ sthānaṃ kulacakroktavartmanā // 19.18 //
 
-19.10ab: śaktas tu sādhayet siddhiṃ madhyamām uttamām api
+bhramitvā punar āyāti pūrvakālakrameṇa ca  
+tāvad āgatya deveśi tadeśakulanāyikā // 19.19 //
 
-19.10cd: kṛtasevāvidhiḥ pṛthvīṃ bhramed udbhrāntapantrivat
+daded bhakṣyādikaṃ kiṃ cid dāpayed vātha kena cit  
+anena vidhinā yukto guptācāro dṛḍhavrataḥ // 19.20 //
 
-19.11ab: nagare pañcarātraṃ tu trirātraṃ pattane tu vai
+yoginīmelakaṃ prāpya ṣaṇmāsenaiva siddhyati  
+duṣkaro 'yaṃ vidhir devi sattvahīnair narādhamaiḥ // 19.21 //
 
-19.11cd: grāme 'pi caikarātraṃ tu sthitvainaṃ vidhim ācaret
+sarvasiddhikaro mukhyaḥ kulaśāstreṣu sarvataḥ  
+athaikasminn api grāme pattane nagare 'pi vā // 19.22 //
 
-19.12ab: yan nāmādyakṣaraṃ yatra varge tat tasya vastunaḥ
+tad digbhāgaṃ samāśritya tad evajapate kulam  
+tribhir abdair anāyāsāt sādhayed uttamaṃ phalam // 19.23 //
 
-19.12cd: kulam uktaṃ vidhānajñair nagarāder na saṃśayaḥ
+lokayātrāparityakto grāsamātraparigrahaḥ  
+athavā nābhicakre tu dhyānacakraṃ kulātmakam // 19.24 //
 
-19.13ab: yā yatra devatā varge vācyatve saṃvyavasthitā
+cetasā bhramaṇaṃ kuryāt sarvakālakrameṇa tu  
+tato 'sya vatsarārdhena dehāntaṃ yoginīkulam // 19.25 //
 
-19.13cd: saiva tasya patitvena dhyeyā pūjyā ca sādhakaiḥ
+āvirbhavaty asaṃdehāt svavijñānaprakāśakam  
+tenāvirbhūtamātreṇa yogī yogikule kulī // 19.26 //
 
-19.14ab: tasya kiṃ cit samāsādya nagarādikam ādarāt
+bhaved api patir devi yogināṃ parameśvari  
+athavā cintayed devi yakārādikramāṣṭakam // 19.27 //
 
-19.14cd: svadigvargasthito bhūtvā cakraṃ yojya nijodaye
+svarūpeṇa prabhākārakarālākulavigraham  
+tasya madhye kuleśānaṃ svabodhakam anusmaran // 19.28 //
 
-19.15ab: avā [lacuna] samekaika udite [lacuna]
+sarvam eva ca tatpaścāc cakraṃ dīpaśikhākṛtim  
+saṃbhūtaṃ cintayed yogī yoginīpadakāṅkṣayā // 19.29 //
 
-19.15cd: devatā māheśvara [lacuna]
+etasmin vyaktim āpanne piṇḍasthaṃ buddha ucyate  
+tato 'syākasmikī devi mahāmudropajāyate // 19.30 //
 
-19.16ab: krameṇaiva yathā rātrau [lacuna] tathāḷdivā
+śṛṅgāravīrakāruṇyaśokakopādayas tathā  
+prabuddham etad uddiṣṭaṃ piṇḍastham amarārcite // 19.31 //
 
-19.16cd: svadiśi svodaye vargaṃ tam evānusmared budhaḥ
+divasair abhiyuktasya tato 'sya bahubhir dinaiḥ  
+dharāditattvabhāvānāṃ saṃvittir upajāyate // 19.32 //
 
-19.17ab: tiṣṭhed anyodayaṃ yāvat tataḥ svāṃ diśam āśrayet
+suprabuddhaṃ tad icchanti piṇḍasthaṃ jñānam uttamam  
+cakraṃ ca triguṇāṣṭāram athavā tatra cintayet // 19.33 //
 
-19.17cd: svakulaṃ cintayan yāyāt taddeśakulam eva vā
+kādihāntākṣarākrāntaṃ pūrvarūpaṃ sabindukam  
+tatrāpi pūrvavat sarvaṃ kurvann etad phalaṃ labhet // 19.34 //
 
-19.18ab: yāvad anyāṃ diśaṃ mantrī tatas tad anucintayet
+ādivarṇānvitaṃ vātha ṣoḍaśāram anusmaran  
+madhyakrameṇa vā yogī pañcamaṃ cumbakādibhiḥ // 19.35 //
 
-19.18cd: evaṃ yāvat svakaṃ sthānaṃ kulacakroktavartmanā
+dvāsaptatisahasrāṇi nāḍīnāṃ nābhicakrake  
+yataḥ piṇḍatvam āyānti tenāsau piṇḍa ucyate // 19.36 //
 
-19.19ab: bhramitvā punar āyāti pūrvakālakrameṇa ca
+tatra sthitaṃ tu yaj jñeyaṃ piṇḍasthaṃ tad udāhṛtam  
+a [lacuna] mala [lacuna] tkeśa [lacuna] kam // 19.37 //
 
-19.19cd: tāvad āgatya deveśi tadeśakulanāyikā
+vijvaratvam avāpnoti vatsareṇa yadṛcchayā  
+cakrapañcakam etad dhi pūrvavad dhṛdaye sthitam // 19.38 //
 
-19.20ab: daded bhakṣyādikaṃ kiṃ cid dāpayed vātha kena cit
+padastham iti śaṃsanti caturvhedaṃ vicakṣaṇāḥ  
+yatrārthāvagatir devi tat sthānaṃpadam ucyante // 19.39 //
 
-19.20cd: anena vidhinā yukto guptācāro dṛḍhavrataḥ
+catuṣkam atra vijñeyaṃ bhedaṃ pañcadaśātmakam  
+sarvatobhadrasaṃsiddhau sarvatobhadratāṃ vrajet // 19.40 //
 
-19.21ab: yoginīmelakaṃ prāpya ṣaṇmāsenaiva siddhyati
+jarāmaraṇanairguṇyanirmukto yogacintakaḥ  
+vyāptāv api prasiddhāyāṃ māyādhastattvagocaraḥ // 19.41 //
 
-19.21cd: duṣkaro 'yaṃ vidhir devi sattvahīnair narādhamaiḥ
+vetti tatpatitulyatvaṃ tadīśatvaṃ ca gacchati  
+padasthe kiṃ tu candrābhaṃ pradīpābhaṃ na cintayet // 19.42 //
 
-19.22ab: sarvasiddhikaro mukhyaḥ kulaśāstreṣu sarvataḥ
+etad evāmṛtaughena deham āpūrayat svakam  
+cintitaṃ mṛtyunāśāya bhavatīti kim adbhutam // 19.43 //
 
-19.22cd: athaikasminn api grāme pattane nagare 'pi vā
+upalakṣaṇam etat te candrabimbādyudīritam  
+yena yenaiva rūpeṇa cintyate parameśvarī // 19.44 //
 
-19.23ab: tad digbhāgaṃ samāśritya tad evajapate kulam
+piṇḍasthādiprabhedeṣu tenaiveṣṭaphalapradā  
+rūpam aiśvaram icchanti śivasyāśivahāriṇaḥ // 19.45 //
 
-19.23cd: tribhir abdair anāyāsāt sādhayed uttamaṃ phalam
+yadbhrūmadhyasthitaṃ yasmāt tena tatravyavasthitam  
+pañcakaṃ sūryasaṃkāśaṃ rūpastham abhidhīyate // 19.46 //
 
-19.24ab: lokayātrāparityakto grāsamātraparigrahaḥ
+tatrāpi pūrvavat siddhir īśvarāntapadodbhavā  
+rūpātītaṃ tu deveśi prāg evoktam anekadhā // 19.47 //
 
-19.24cd: athavā nābhicakre tu dhyānacakraṃ kulātmakam
+ity eṣā kulacakrasya samāsādvyāptir uttamā  
+kathitā sarvasiddhyarthaṃ siddhayogīśvarīmate // 19.48 //
 
-19.25ab: cetasā bhramaṇaṃ kuryāt sarvakālakrameṇa tu
+sarvadātha vibhedena pṛthagvarṇavibhedataḥ  
+vidyādisarvasaṃsiddhyai yogināṃ yogam icchanti // 19.49 //
 
-19.25cd: tato 'sya vatsarārdhena dehāntaṃ yoginīkulam
+bhūyo 'pi saṃpradāyena varṇabhedaś ca kīrtyate  
+strīrūpāṃ hṛdi saṃcintya sitavastrādibhūṣitām // 19.50 //
 
-19.26ab: āvirbhavaty asaṃdehāt svavijñānaprakāśakam
+nābhicakropaviṣṭām tu candrakoṭisamaprabhām  
+bījaṃ yat sarvaśāstrāṇāṃ tat tadā syād anāratam // 19.51 //
 
-19.26cd: tenāvirbhūtamātreṇa yogī yogikule kulī
+svakīyenaiva vaktreṇa nirgacchat pravicintayet  
+tārahāralatākāraṃ visphuratkiraṇākulam // 19.52 //
 
-19.27ab: bhaved api patir devi yogināṃ parameśvari
+varṇais tārakasaṃkāśair ārabdham amitādyuti  
+māsārdhāc chāstrasaṃghātam udgiraty anivāritam // 19.53 //
 
-19.27cd: athavā cintayed devi yakārādikramāṣṭakam
+svapne māsāt samādhisthaḥ ṣaḍbhir māsair yathecchayā  
+ucchinnāny api śāstrāṇi granthataś cārthato 'pi vā // 19.54 //
 
-19.28ab: svarūpeṇa prabhākārakarālākulavigraham
+jānāti vatsarād yogī yadi tanmayatāṃ gataḥ  
+anuṣaṅgaphalaṃ caitat samāsād upavarṇitam % 19.55 // 19.55 //
 
-19.28cd: tasya madhye kuleśānaṃ svabodhakam anusmaran
+vidyeśvarasamānatvasiddhir anyāś ca siddhayaḥ  
+prativarnavibhedena yathedānīṃ tathocyate // 19.56 //
 
-19.29ab: sarvam eva ca tatpaścāc cakraṃ dīpaśikhākṛtim
+dhyātavyā yogibhir nityaṃ tattatphalabubhukṣubhiḥ  
+vinyāsakramayogena trividhenāpi vartmanā // 19.57 //
 
-19.29cd: saṃbhūtaṃ cintayed yogī yoginīpadakāṅkṣayā
-
-19.30ab: etasmin vyaktim āpanne piṇḍasthaṃ buddha ucyate
-
-19.30cd: tato 'syākasmikī devi mahāmudropajāyate
-
-19.31ab: śṛṅgāravīrakāruṇyaśokakopādayas tathā
-
-19.31cd: prabuddham etad uddiṣṭaṃ piṇḍastham amarārcite
-
-19.32ab: divasair abhiyuktasya tato 'sya bahubhir dinaiḥ
-
-19.32cd: dharāditattvabhāvānāṃ saṃvittir upajāyate
-
-19.33ab: suprabuddhaṃ tad icchanti piṇḍasthaṃ jñānam uttamam
-
-19.33cd: cakraṃ ca triguṇāṣṭāram athavā tatra cintayet
-
-19.34ab: kādihāntākṣarākrāntaṃ pūrvarūpaṃ sabindukam
-
-19.34cd: tatrāpi pūrvavat sarvaṃ kurvann etad phalaṃ labhet
-
-19.35ab: ādivarṇānvitaṃ vātha ṣoḍaśāram anusmaran
-
-19.35cd: madhyakrameṇa vā yogī pañcamaṃ cumbakādibhiḥ
-
-19.36ab: dvāsaptatisahasrāṇi nāḍīnāṃ nābhicakrake
-
-19.36cd: yataḥ piṇḍatvam āyānti tenāsau piṇḍa ucyate
-
-19.37ab: tatra sthitaṃ tu yaj jñeyaṃ piṇḍasthaṃ tad udāhṛtam
-
-19.37cd: a [lacuna] mala [lacuna] tkeśa [lacuna] kam
-
-19.38ab: vijvaratvam avāpnoti vatsareṇa yadṛcchayā
-
-19.38cd: cakrapañcakam etad dhi pūrvavad dhṛdaye sthitam
-
-19.39ab: padastham iti śaṃsanti caturvhedaṃ vicakṣaṇāḥ
-
-19.39cd: yatrārthāvagatir devi tat sthānaṃpadam ucyante
-
-19.40ab: catuṣkam atra vijñeyaṃ bhedaṃ pañcadaśātmakam
-
-19.40cd: sarvatobhadrasaṃsiddhau sarvatobhadratāṃ vrajet
-
-19.41ab: jarāmaraṇanairguṇyanirmukto yogacintakaḥ
-
-19.41cd: vyāptāv api prasiddhāyāṃ māyādhastattvagocaraḥ
-
-19.42ab: vetti tatpatitulyatvaṃ tadīśatvaṃ ca gacchati
-
-19.42cd: padasthe kiṃ tu candrābhaṃ pradīpābhaṃ na cintayet
-
-19.43ab: etad evāmṛtaughena deham āpūrayat svakam
-
-19.43cd: cintitaṃ mṛtyunāśāya bhavatīti kim adbhutam
-
-19.44ab: upalakṣaṇam etat te candrabimbādyudīritam
-
-19.44cd: yena yenaiva rūpeṇa cintyate parameśvarī
-
-19.45ab: piṇḍasthādiprabhedeṣu tenaiveṣṭaphalapradā
-
-19.45cd: rūpam aiśvaram icchanti śivasyāśivahāriṇaḥ
-
-19.46ab: yadbhrūmadhyasthitaṃ yasmāt tena tatravyavasthitam
-
-19.46cd: pañcakaṃ sūryasaṃkāśaṃ rūpastham abhidhīyate
-
-19.47ab: tatrāpi pūrvavat siddhir īśvarāntapadodbhavā
-
-19.47cd: rūpātītaṃ tu deveśi prāg evoktam anekadhā
-
-19.48ab: ity eṣā kulacakrasya samāsādvyāptir uttamā
-
-19.48cd: kathitā sarvasiddhyarthaṃ siddhayogīśvarīmate
-
-19.49ab: sarvadātha vibhedena pṛthagvarṇavibhedataḥ
-
-19.49cd: vidyādisarvasaṃsiddhyai yogināṃ yogam icchanti
-
-19.50ab: bhūyo 'pi saṃpradāyena varṇabhedaś ca kīrtyate
-
-19.50cd: strīrūpāṃ hṛdi saṃcintya sitavastrādibhūṣitām
-
-19.51ab: nābhicakropaviṣṭām tu candrakoṭisamaprabhām
-
-19.51cd: bījaṃ yat sarvaśāstrāṇāṃ tat tadā syād anāratam
-
-19.52ab: svakīyenaiva vaktreṇa nirgacchat pravicintayet
-
-19.52cd: tārahāralatākāraṃ visphuratkiraṇākulam
-
-19.53ab: varṇais tārakasaṃkāśair ārabdham amitādyuti
-
-19.53cd: māsārdhāc chāstrasaṃghātam udgiraty anivāritam
-
-19.54ab: svapne māsāt samādhisthaḥ ṣaḍbhir māsair yathecchayā
-
-19.54cd: ucchinnāny api śāstrāṇi granthataś cārthato 'pi vā
-
-19.55ab: jānāti vatsarād yogī yadi tanmayatāṃ gataḥ
-
-19.55cd: anuṣaṅgaphalaṃ caitat samāsād upavarṇitam % 19.55
-
-19.56ab: vidyeśvarasamānatvasiddhir anyāś ca siddhayaḥ
-
-19.56cd: prativarnavibhedena yathedānīṃ tathocyate
-
-19.57ab: dhyātavyā yogibhir nityaṃ tattatphalabubhukṣubhiḥ
-
-19.57cd: vinyāsakramayogena trividhenāpi vartmanā
-
-19.58ab: yo yatrāṅge sthito varṇaḥ kulaśaktisamudbhavaḥ
-
-19.58cd: taṃ tatraiva samādhāya svarūpeṇaiva yogavit
+yo yatrāṅge sthito varṇaḥ kulaśaktisamudbhavaḥ  
+taṃ tatraiva samādhāya svarūpeṇaiva yogavit // 19.58 //
 
 iti śrīmālinīvijayottare kulacakrādhikara ekonaviṃśaḥ samāptaḥ
 
 sarvamantranirṇayo viṃśo 'dhikāraḥ
 
-20.1ab: atha piṇḍādibhedena śāktaṃ vijñānam ucyate
+atha piṇḍādibhedena śāktaṃ vijñānam ucyate  
+yogināṃ yogasiddhyarthaṃ saṃkṣepān na tu vistarāt // 20.1 //
 
-20.1cd: yogināṃ yogasiddhyarthaṃ saṃkṣepān na tu vistarāt
+piṇḍaṃ śarīram ity uktaṃ tadvac chaktiśivātmanoḥ  
+brahmānando balaṃ tejo vīryam ojaś ca kīrtyate // 20.2 //
 
-20.2ab: piṇḍaṃ śarīram ity uktaṃ tadvac chaktiśivātmanoḥ
+ajñānena niruddhaṃ tad anādyeva sadātmanaḥ  
+tadāvirbhūtaye sarvam aniruddhaṃ pravartate // 20.3 //
 
-20.2cd: brahmānando balaṃ tejo vīryam ojaś ca kīrtyate
+tenāvirbhāvyamānaṃ tat pūrvāvasthāṃ parityajat  
+yāḥ saṃvittīr avāpnoti tā adhastāt prakīrtitāḥ % 4 // 20.4 //
 
-20.3ab: ajñānena niruddhaṃ tad anādyeva sadātmanaḥ
+tad eva padam icchanti sarvārthāvagatir yataḥ  
+tasmāt saṃjāyate nityaṃ nityam eva śivātmanoḥ // 20.5 //
 
-20.3cd: tadāvirbhūtaye sarvam aniruddhaṃ pravartate
+tad eva rūpam ity uktam ātmanaś ca vinaśvaram  
+rūpātītaṃ tad evāhur yatokṣāviṣayaṃ param // 20.6 //
 
-20.4ab: tenāvirbhāvyamānaṃ tat pūrvāvasthāṃ parityajat
+bhāvanāṃ tasya kurvīta namaskṛtya guruṃ budhaḥ  
+tāvad ālocayed vastu yāvat padam anāmayam // 20.7 //
 
-20.4cd: yāḥ saṃvittīr avāpnoti tā adhastāt prakīrtitāḥ % 4
+naivaṃ na caivaṃ nāpy evaṃ nāpi caivam api sphuṭam  
+cetasā yogayuktena yāvat tad idam apy alam // 20.8 //
 
-20.5ab: tad eva padam icchanti sarvārthāvagatir yataḥ
+kṛtvā tanmayam ātmānaṃ sarvākṣārthavivarjitam  
+muhūrtaṃ tiṣṭhate yāvat tāvat kampaḥ prajāyate // 20.9 //
 
-20.5cd: tasmāt saṃjāyate nityaṃ nityam eva śivātmanoḥ
+bhramaṇodbhavanidrāś ca kiṃ cid ānanda ity api  
+tatra yatnena saṃdadhyāc cetaḥ paraphalecchayā // 20.10 //
 
-20.6ab: tad eva rūpam ity uktam ātmanaś ca vinaśvaram
+tad etad ātmano rūpaṃ śivena prakaṭīkṛtam  
+yatra tu yac ca vijñeyaṃ śivātmakam api sthitam // 20.11 //
 
-20.6cd: rūpātītaṃ tad evāhur yatokṣāviṣayaṃ param
+tadrūpodbalakatvena sthitim ity avadhārayet  
+tatsamabhyasato nityaṃ sthūlapiṇḍādy upāśrayāt // 20.12 //
 
-20.7ab: bhāvanāṃ tasya kurvīta namaskṛtya guruṃ budhaḥ
+caturbhedatvam āyāti bhaktyābhinnam api svataḥ  
+sthūlapiṇḍe dvidhā proktaṃ bāhyābhyantarabhedataḥ // 20.13 //
 
-20.7cd: tāvad ālocayed vastu yāvat padam anāmayam
+bhautikaṃ bāhyam icchanti dvitīyaṃ cātivāhikam  
+tatrādyopāśrayād yogī sasaṃvittir api sphuṭān // 20.14 //
 
-20.8ab: naivaṃ na caivaṃ nāpy evaṃ nāpi caivam api sphuṭam
+bāhyārthān saṃpragṛhṇāti kiṃ cid ādhyātmikān api  
+dvitīyopāśrayāt tattvabhāvārthān saṃprapadyate // 20.15 //
 
-20.8cd: cetasā yogayuktena yāvat tad idam apy alam
+īśate ca svadehāntaḥ pīṭhakṣetrādikaṃ sphuṭam  
+svarūpālocanād asya yat kiṃ cid upajāyate // 20.16 //
 
-20.9ab: kṛtvā tanmayam ātmānaṃ sarvākṣārthavivarjitam
+tatra cetaḥ sthirīkurvaṃs tad eva sakalaṃ labhet  
+tena tatra na kurvīta caitad uttamavāñchayā // 20.17 //
 
-20.9cd: muhūrtaṃ tiṣṭhate yāvat tāvat kampaḥ prajāyate
+piṇḍadvayavinirmuktā kiṃ cit tadvāsanānvitā  
+vijñānakevalāntasthā padam ity abhidhīyate // 20.18 //
 
-20.10ab: bhramaṇodbhavanidrāś ca kiṃ cid ānanda ity api
+yata etām anuprāpto vijñānakramayogataḥ  
+rūpodayātivijñānapadatvaṃ pratipadyate // 20.19 //
 
-20.10cd: tatra yatnena saṃdadhyāc cetaḥ paraphalecchayā
+etac caturvidhaṃ jñeyaṃ caturdhārthapratiśrayāt  
+sa ca tattvādisaṃvittipūrvas tatpatitāvadhiḥ // 20.20 //
 
-20.11ab: tad etad ātmano rūpaṃ śivena prakaṭīkṛtam
+padabhāvavinirmuktā kiṃ cit tadanuvarjitā  
+avasthā svasvarūpasya prakāśakaraṇī yataḥ // 20.21 //
 
-20.11cd: yatra tu yac ca vijñeyaṃ śivātmakam api sthitam
+tena sārūpyam ity uktā rūpasthaṃ yat tadānvitam  
+uditādiprabhedena tad apy uktaṃ caturvidhaṃ // 20.22 //
 
-20.12ab: tadrūpodbalakatvena sthitim ity avadhārayet
+jñānodayā ca deveśi mamatvāt tatphalapradam  
+amunā kramayogena antarā yeṣu saṃdadhat // 20.23 //
 
-20.12cd: tatsamabhyasato nityaṃ sthūlapiṇḍādy upāśrayāt
+cetaḥ śuddham avāpnoti rūpātītaṃ paraṃ padam  
+caturvidhaṃ tad apy uktaṃ saṃvittiphalabhedataḥ // 20.24 //
 
-20.13ab: caturbhedatvam āyāti bhaktyābhinnam api svataḥ
+trividhaṃ tat samabhyasya sarvasiddhiphalecchayā  
+caturthāt tu tanuṃ vyaktvā tatkṣaṇād apavṛjyate // 20.25 //
 
-20.13cd: sthūlapiṇḍe dvidhā proktaṃ bāhyābhyantarabhedataḥ
+iti piṇḍādi bhedena śivajñānam udāhṛtam  
+yogābhyāsavidhānena mantravidyāgaṇaṃ śṛṇu // 20.26 //
 
-20.14ab: bhautikaṃ bāhyam icchanti dvitīyaṃ cātivāhikam
+pūrvoktavidhisaṃnaddhaḥ pradeśe pūrvacodite  
+nābhyādipañcadeśānāṃ parārṇaṃ kvāpi cintayet // 20.27 //
 
-20.14cd: tatrādyopāśrayād yogī sasaṃvittir api sphuṭān
+svarūpeṇa prabhābhāraprakāśitatanūdaram  
+dīptibhis tasya tīvrābhir ā brahmabhuvanaṃ tataḥ // 20.28 //
 
-20.15ab: bāhyārthān saṃpragṛhṇāti kiṃ cid ādhyātmikān api
+evaṃ saṃsmaratas tasya divasaiḥ saptabhiḥ priye  
+rudraśaktisamāveśaḥ sumahān saṃprajāyate // 20.29 //
 
-20.15cd: dvitīyopāśrayāt tattvabhāvārthān saṃprapadyate
+āviṣṭo bahuvākyāni saṃskṛtādīni jalpati  
+mahāhāsyaṃ tathā geyaṃ śivaruditam eva ca // 20.30 //
 
-20.16ab: īśate ca svadehāntaḥ pīṭhakṣetrādikaṃ sphuṭam
+karoty āviṣṭacittas tu na tu jānāti kiṃ cana  
+māsenaivaṃ yadā mukto yatra yatrāvalokayet // 20.31 //
 
-20.16cd: svarūpālocanād asya yat kiṃ cid upajāyate
+tatra tatra diśaḥ sarvā īkṣate kiraṇākulāḥ  
+yāṃ yām eva diśaṃ ṣaḍbhir māsair yuktas tu vīkṣate // 20.32 //
 
-20.17ab: tatra cetaḥ sthirīkurvaṃs tad eva sakalaṃ labhet
+nānākārāṇi rūpāṇi tasyāṃ tasyāṃ prapaśyati  
+na teṣu saṃdadhec cetaḥ na cābhyāsaṃ parityajet // 20.33 //
 
-20.17cd: tena tatra na kurvīta caitad uttamavāñchayā
+kurvann etadvidhaṃ yogī bhīrur unmattako bhavet  
+vīraḥ śaktim punar yāti pramādāt tadgato 'pi san // 20.34 //
 
-20.18ab: piṇḍadvayavinirmuktā kiṃ cit tadvāsanānvitā
+vatsarād yogasaṃsiddhiṃ prāpnoti manasepsitām  
+parāparām athaitasyā aparāṃ vā yathecchayā // 20.35 //
 
-20.18cd: vijñānakevalāntasthā padam ity abhidhīyate
+sadbhāvaṃ mātṛsaṃghasya hṛdayaṃ bhairavasya vā  
+navātmānam api dhyāyed ratiśekharam eva vā // 20.36 //
 
-20.19ab: yata etām anuprāpto vijñānakramayogataḥ
+aghoryādyaṣṭakaṃ vāpi māheśyādikam eva vā  
+amṛtādiprabhedena rudrān vā śaktayo 'pi vā // 20.37 //
 
-20.19cd: rūpodayātivijñānapadatvaṃ pratipadyate
+sarve tulyabalāḥ proktā rudraśaktisamudbhavāḥ  
+athavāmṛtapūrṇānāṃ prabhedaḥ procyate paraḥ // 20.38 //
 
-20.20ab: etac caturvidhaṃ jñeyaṃ caturdhārthapratiśrayāt
+prāṇasthaṃ parayākrāntaṃ pratyekam api dīpitam  
+vidyāṃ prakalpayen mantraṃ prāṇākrāntaṃ parāsanam // 20.39 //
 
-20.20cd: sa ca tattvādisaṃvittipūrvas tatpatitāvadhiḥ
+dvādaśārasya cakrasya ṣoḍaśārasya vā smaret  
+aṣṭārasyāthavā devi tasya tredhā śatasya vā // 20.40 //
 
-20.21ab: padabhāvavinirmuktā kiṃ cit tadanuvarjitā
+ṣaḍarasyāthavā mantrī yathā sarvaṃ tathā śṛṇu  
+saṃkṣepād idam ākhyātaṃ sārdhaṃ cakraśatadvayam // 20.41 //
 
-20.21cd: avasthā svasvarūpasya prakāśakaraṇī yataḥ
+etat triguṇātāṃ yāti strīpuṃyāmalabhedataḥ  
+śāntyādikarmabhedena pratyekaṃ dvādaśātmatām // 20.42 //
 
-20.22ab: tena sārūpyam ity uktā rūpasthaṃ yat tadānvitam
+dakṣaś caṇḍo haraḥ śauṇḍī pramatho bhīmamanmathau  
+śakuniḥ sumatir nando gopālo 'tha pitāmahaḥ // 20.43 //
 
-20.22cd: uditādiprabhedena tad apy uktaṃ caturvidhaṃ
+nandā bhadrā jayā kālī karālī vikṛtānanā  
+kroṣṭakī bhīmamudrā ca vāyuvegā hayānanā // 20.44 //
 
-20.23ab: jñānodayā ca deveśi mamatvāt tatphalapradam
+gambhīrā ghoṣaṇī caiva dvādaśaitāḥ prakīrtitāḥ  
+āgneyyādicatuṣkoṇā brahmāṇyādyā api priye // 20.45 //
 
-20.23cd: amunā kramayogena antarā yeṣu saṃdadhat
+siddhir ṛddhis tathā lakṣmīr dīptir mālā śikhā śivā  
+sumukhī vāmanī nandā harikeśī hayānanā // 20.46 //
 
-20.24ab: cetaḥ śuddham avāpnoti rūpātītaṃ paraṃ padam
+viśveśī ca sumākhyā ca etā vā dvādaśa kramāt  
+etāsāṃ vācakā jñeyāḥ svarāḥ ṣaṇṭhavivarjitāḥ // 20.47 //
 
-20.24cd: caturvidhaṃ tad apy uktaṃ saṃvittiphalabhedataḥ
+ṣoḍaśāre 'mṛtādyāś ca strīpuṃpāṭhaprabhedataḥ  
+śrīkaṇṭho 'nantasūkṣmau ca trimūrtiḥ śarvarīśvaraḥ // 20.48 //
 
-20.25ab: trividhaṃ tat samabhyasya sarvasiddhiphalecchayā
+argheśo bhārabhūtiś ca sthitiḥ sthāṇur haras tathā  
+jhiṇṭhīśo bhautikaś caiva sadyojātas tathāparaḥ // 20.49 //
 
-20.25cd: caturthāt tu tanuṃ vyaktvā tatkṣaṇād apavṛjyate
+anugraheśvaraḥ krūro mahāseno 'tha ṣoḍaśa  
+siddhir ṛddhir dyutir lakṣmī meghā kāntiḥ svadhā dhṛtiḥ // 20.50 //
 
-20.26ab: iti piṇḍādi bhedena śivajñānam udāhṛtam
+dīptiḥ puṣṭir matiḥ kīrtiḥ saṃsthitiḥ sugatiḥ smṛtiḥ  
+suprabhā ṣoḍaśī ceti śrīkaṇṭhādikaśaktayaḥ // 20.51 //
 
-20.26cd: yogābhyāsavidhānena mantravidyāgaṇaṃ śṛṇu
+ṣoḍaśāre svarā jñeyā vācakatvena sarvataḥ  
+aghorādyās tathāṣṭāre aghoryādyāś ca devatāḥ // 20.52 //
 
-20.27ab: pūrvoktavidhisaṃnaddhaḥ pradeśe pūrvacodite
+māheśyādyās tathā devi caturviṃśaty ataḥ śṛṇu  
+nandādikāḥ kramāt sarvā brahmāṇyādyās tathaiva ca // 20.53 //
 
-20.27cd: nābhyādipañcadeśānāṃ parārṇaṃ kvāpi cintayet
+saṃvarto lakulīkaś ca bhṛguḥ śveto bakas tathā  
+khaḍgī pinākī bhujago navamo balir eva ca // 20.54 //
 
-20.28ab: svarūpeṇa prabhābhāraprakāśitatanūdaram
+mahākālo dviraṇḍaś ca cchagalāṇḍaḥ śikhī tathā  
+lohito meṣamīnau ca tridaṇḍyāṣāḍhināmakau // 20.55 //
 
-20.28cd: dīptibhis tasya tīvrābhir ā brahmabhuvanaṃ tataḥ
+umākānto 'rdhanārīśo dāruko lāṅgalī tathā  
+tathā someśaśarmāṇau caturvimśaty amī matāḥ // 20.56 //
 
-20.29ab: evaṃ saṃsmaratas tasya divasaiḥ saptabhiḥ priye
+kādibhāntāḥ parijñeyā aṣṭāre yādyam aṣṭakam  
+makāro bindurūpasthaḥ sarveṣām upari sthitaḥ // 20.57 //
 
-20.29cd: rudraśaktisamāveśaḥ sumahān saṃprajāyate
+juṃkāro 'tha tathā svāhā ṣaḍare ṣaṭ krameṇa tu  
+baliś ca balinandaś ca daśagrīvo haro hayaḥ // 20.58 //
 
-20.30ab: āviṣṭo bahuvākyāni saṃskṛtādīni jalpati
+mādhavaś ca mahādevi ṣaṣṭhaḥ saṃparikīrtitaḥ  
+viśvā viśveśvarī caiva hārādrī vīranāyikā [hāraudrī?] // 20.59 //
 
-20.30cd: mahāhāsyaṃ tathā geyaṃ śivaruditam eva ca
+ambā gurveti yoginyo bījais tair eva ṣaṭ smṛtāḥ  
+anyonyavalitāḥ sarve svāmyāvaraṇabhedataḥ // 20.60 //
 
-20.31ab: karoty āviṣṭacittas tu na tu jānāti kiṃ cana
+akārādikṣakārāntāḥ sarvasiddhiphalapradāḥ  
+dhyānārādhanayuktānāṃ yogināṃ mantriṇām api // 20.61 //
 
-20.31cd: māsenaivaṃ yadā mukto yatra yatrāvalokayet
+athavā sarvacakrāṇāṃ madhye vidyāṃ yathepsitām  
+mantraṃ vā pūrvam uddiṣṭaṃ japan dhyāyan prasiddhyati // 20.62 //
 
-20.32ab: tatra tatra diśaḥ sarvā īkṣate kiraṇākulāḥ
+iti saṃkṣepataḥ proktaṃ sarvakāmaphalapradam // 20.63 //
 
-20.32cd: yāṃ yām eva diśaṃ ṣaḍbhir māsair yuktas tu vīkṣate
-
-20.33ab: nānākārāṇi rūpāṇi tasyāṃ tasyāṃ prapaśyati
-
-20.33cd: na teṣu saṃdadhec cetaḥ na cābhyāsaṃ parityajet
-
-20.34ab: kurvann etadvidhaṃ yogī bhīrur unmattako bhavet
-
-20.34cd: vīraḥ śaktim punar yāti pramādāt tadgato 'pi san
-
-20.35ab: vatsarād yogasaṃsiddhiṃ prāpnoti manasepsitām
-
-20.35cd: parāparām athaitasyā aparāṃ vā yathecchayā
-
-20.36ab: sadbhāvaṃ mātṛsaṃghasya hṛdayaṃ bhairavasya vā
-
-20.36cd: navātmānam api dhyāyed ratiśekharam eva vā
-
-20.37ab: aghoryādyaṣṭakaṃ vāpi māheśyādikam eva vā
-
-20.37cd: amṛtādiprabhedena rudrān vā śaktayo 'pi vā
-
-20.38ab: sarve tulyabalāḥ proktā rudraśaktisamudbhavāḥ
-
-20.38cd: athavāmṛtapūrṇānāṃ prabhedaḥ procyate paraḥ
-
-20.39ab: prāṇasthaṃ parayākrāntaṃ pratyekam api dīpitam
-
-20.39cd: vidyāṃ prakalpayen mantraṃ prāṇākrāntaṃ parāsanam
-
-20.40ab: dvādaśārasya cakrasya ṣoḍaśārasya vā smaret
-
-20.40cd: aṣṭārasyāthavā devi tasya tredhā śatasya vā
-
-20.41ab: ṣaḍarasyāthavā mantrī yathā sarvaṃ tathā śṛṇu
-
-20.41cd: saṃkṣepād idam ākhyātaṃ sārdhaṃ cakraśatadvayam
-
-20.42ab: etat triguṇātāṃ yāti strīpuṃyāmalabhedataḥ
-
-20.42cd: śāntyādikarmabhedena pratyekaṃ dvādaśātmatām
-
-20.43ab: dakṣaś caṇḍo haraḥ śauṇḍī pramatho bhīmamanmathau
-
-20.43cd: śakuniḥ sumatir nando gopālo 'tha pitāmahaḥ
-
-20.44ab: nandā bhadrā jayā kālī karālī vikṛtānanā
-
-20.44cd: kroṣṭakī bhīmamudrā ca vāyuvegā hayānanā
-
-20.45ab: gambhīrā ghoṣaṇī caiva dvādaśaitāḥ prakīrtitāḥ
-
-20.45cd: āgneyyādicatuṣkoṇā brahmāṇyādyā api priye
-
-20.46ab: siddhir ṛddhis tathā lakṣmīr dīptir mālā śikhā śivā
-
-20.46cd: sumukhī vāmanī nandā harikeśī hayānanā
-
-20.47ab: viśveśī ca sumākhyā ca etā vā dvādaśa kramāt
-
-20.47cd: etāsāṃ vācakā jñeyāḥ svarāḥ ṣaṇṭhavivarjitāḥ
-
-20.48ab: ṣoḍaśāre 'mṛtādyāś ca strīpuṃpāṭhaprabhedataḥ
-
-20.48cd: śrīkaṇṭho 'nantasūkṣmau ca trimūrtiḥ śarvarīśvaraḥ
-
-20.49ab: argheśo bhārabhūtiś ca sthitiḥ sthāṇur haras tathā
-
-20.49cd: jhiṇṭhīśo bhautikaś caiva sadyojātas tathāparaḥ
-
-20.50ab: anugraheśvaraḥ krūro mahāseno 'tha ṣoḍaśa
-
-20.50cd: siddhir ṛddhir dyutir lakṣmī meghā kāntiḥ svadhā dhṛtiḥ
-
-20.51ab: dīptiḥ puṣṭir matiḥ kīrtiḥ saṃsthitiḥ sugatiḥ smṛtiḥ
-
-20.51cd: suprabhā ṣoḍaśī ceti śrīkaṇṭhādikaśaktayaḥ
-
-20.52ab: ṣoḍaśāre svarā jñeyā vācakatvena sarvataḥ
-
-20.52cd: aghorādyās tathāṣṭāre aghoryādyāś ca devatāḥ
-
-20.53ab: māheśyādyās tathā devi caturviṃśaty ataḥ śṛṇu
-
-20.53cd: nandādikāḥ kramāt sarvā brahmāṇyādyās tathaiva ca
-
-20.54ab: saṃvarto lakulīkaś ca bhṛguḥ śveto bakas tathā
-
-20.54cd: khaḍgī pinākī bhujago navamo balir eva ca
-
-20.55ab: mahākālo dviraṇḍaś ca cchagalāṇḍaḥ śikhī tathā
-
-20.55cd: lohito meṣamīnau ca tridaṇḍyāṣāḍhināmakau
-
-20.56ab: umākānto 'rdhanārīśo dāruko lāṅgalī tathā
-
-20.56cd: tathā someśaśarmāṇau caturvimśaty amī matāḥ
-
-20.57ab: kādibhāntāḥ parijñeyā aṣṭāre yādyam aṣṭakam
-
-20.57cd: makāro bindurūpasthaḥ sarveṣām upari sthitaḥ
-
-20.58ab: juṃkāro 'tha tathā svāhā ṣaḍare ṣaṭ krameṇa tu
-
-20.58cd: baliś ca balinandaś ca daśagrīvo haro hayaḥ
-
-20.59ab: mādhavaś ca mahādevi ṣaṣṭhaḥ saṃparikīrtitaḥ
-
-20.59cd: viśvā viśveśvarī caiva hārādrī vīranāyikā [hāraudrī?]
-
-20.60ab: ambā gurveti yoginyo bījais tair eva ṣaṭ smṛtāḥ
-
-20.60cd: anyonyavalitāḥ sarve svāmyāvaraṇabhedataḥ
-
-20.61ab: akārādikṣakārāntāḥ sarvasiddhiphalapradāḥ
-
-20.61cd: dhyānārādhanayuktānāṃ yogināṃ mantriṇām api
-
-20.62ab: athavā sarvacakrāṇāṃ madhye vidyāṃ yathepsitām
-
-20.62cd: mantraṃ vā pūrvam uddiṣṭaṃ japan dhyāyan prasiddhyati
-
-20.63ab: iti saṃkṣepataḥ proktaṃ sarvakāmaphalapradam
-
-iti śrīmālinīvijayottare sarvamantranirṇayo nāma viṃśatitamo 'dhikāraḥ
-
+iti śrīmālinīvijayottare sarvamantranirṇayo nāma viṃśatitamo 'dhikāraḥ  
 samāptaḥ
 
 candrākṛṣṭyadhikāra ekaviṃśatitamaḥ
 
-21.1ab: athātaḥ paramaṃ guhyaṃ śivajñānāmṛtottamam
+athātaḥ paramaṃ guhyaṃ śivajñānāmṛtottamam  
+vyādhimṛtyuvināśāya yoginām upavarṇyate // 21.1 //
 
-21.1cd: vyādhimṛtyuvināśāya yoginām upavarṇyate
+ṣoḍaśāre khage cakre candrakalpitakarṇike  
+svarūpeṇa parāṃ tatra sravantīm amṛtaṃ smaret // 21.2 //
 
-21.2ab: ṣoḍaśāre khage cakre candrakalpitakarṇike
+pūrvanyāsena saṃnaddhaḥ kṣaṇam ekaṃ vicakṣaṇaḥ  
+tatas tu rasanāṃ nītvā lambake viniyojayat // 21.3 //
 
-21.2cd: svarūpeṇa parāṃ tatra sravantīm amṛtaṃ smaret
+sravantam amṛtaṃ divyaṃ candrabimbasitaṃ smaret  
+mukham āpūryate tasya kiṃ cil lavaṇavāriṇā // 21.4 //
 
-21.3ab: pūrvanyāsena saṃnaddhaḥ kṣaṇam ekaṃ vicakṣaṇaḥ
+lohagandhena tac cātra na pibet kiṃ tu nikṣipet  
+evaṃ samabhyaset tāvad yāvat tat svādu jāyate // 21.5 //
 
-21.3cd: tatas tu rasanāṃ nītvā lambake viniyojayat
+jarāvyādhivinirmukto jāyate tatpibaṃs tataḥ  
+ṣaḍbhir māsair anāyāsād vatsarān mṛtyujid bhavet // 21.6 //
 
-21.4ab: sravantam amṛtaṃ divyaṃ candrabimbasitaṃ smaret
+tatra svāduni saṃjāte tadāprabhṛti tatragam  
+yad eva cintayed dravyaṃ tenāsyāpūryate mukham // 21.7 //
 
-21.4cd: mukham āpūryate tasya kiṃ cil lavaṇavāriṇā
+rudhiraṃ madiraṃ vātha vasāṃ vā kṣīram eva vā  
+ghṛtatailādikaṃ vātha dravaddravyam ananyadhīḥ // 21.8 //
 
-21.5ab: lohagandhena tac cātra na pibet kiṃ tu nikṣipet
+athānyaṃ saṃpravakṣyāmi saṃkrāntividhim uttamam  
+mṛte jīvaccharīre tu praviśed yogavidyayā // 21.9 //
 
-21.5cd: evaṃ samabhyaset tāvad yāvat tat svādu jāyate
+nivātastho jitaprāṇo jitāsanavidhikramaḥ  
+kurvīta vāyunāveśam arkatūle śanaiḥ śanaiḥ // 21.10 //
 
-21.6ab: jarāvyādhivinirmukto jāyate tatpibaṃs tataḥ
+svādākṛṣṭividhiṃ yāvad guḍe nimbe ca kārayet  
+śrīkhaṇḍaguḍakarpūrais tataḥ kṛtvākṛtim śubhām // 21.11 //
 
-21.6cd: ṣaḍbhir māsair anāyāsād vatsarān mṛtyujid bhavet
+praguṇām aguṇa[lacuna]nyaṅgeṣu saṃdadhat  
+nyāsaṃ kṛtvāpi tatrāpi vedhaṃ kuryāc chanaiḥ śanaiḥ // 21.12 //
 
-21.7ab: tatra svāduni saṃjāte tadāprabhṛti tatragam
+nirodhaṃ tatra kurvīta ghaṭṭanaṃ tadanantaram  
+ghaṭṭanaṃ nāma vijñeyam aṅgapratyaṅgacālanam // 21.13 //
 
-21.7cd: yad eva cintayed dravyaṃ tenāsyāpūryate mukham
+evam abhyasatas tasya yogayuktasya yoginaḥ  
+calate pratimā sā tu dhāvate cāpi saṃmukhī // 21.14 //
 
-21.8ab: rudhiraṃ madiraṃ vātha vasāṃ vā kṣīram eva vā
+punas tāṃ prerayet tāvad yāvat svasthānam āgatam  
+patitāṃ cālayed bhūya uttānāṃ pārśvataḥ sthitaḥ // 21.15 //
 
-21.8cd: ghṛtatailādikaṃ vātha dravaddravyam ananyadhīḥ
+evaṃ sarvātmanas tāvad yāvat svavaśatāṃ gatām  
+tataḥ prabhṛty asau yogī praviśed yatra rocate // 21.16 //
 
-21.9ab: athānyaṃ saṃpravakṣyāmi saṃkrāntividhim uttamam
+mṛte jīvaccharīre vā saṃkrāntyākrāntibhedataḥ  
+prakṣipya jalavac chaktijālam sarvāṅgasaṃdhiṣu // 21.17 //
 
-21.9cd: mṛte jīvaccharīre tu praviśed yogavidyayā
+pratyaṅgam aṅgatas tasya śaktiṃ tenākramed budhaḥ  
+svakīyaṃ rakṣayed deham ākrāntāv anyathā tyajet // 21.18 //
 
-21.10ab: nivātastho jitaprāṇo jitāsanavidhikramaḥ
+bahūny api śarīrāṇi dṛḍhalakṣyo yadāḷbhavet  
+tadāḷgṛhṇāty asaṃdehaṃ yugapat saṃtyajann api // 21.19 //
 
-21.10cd: kurvīta vāyunāveśam arkatūle śanaiḥ śanaiḥ
+athāparaṃ pravakṣyāmi sadyaḥpratyayakārakam  
+samādhānāmṛtaṃ divyaṃ yogināṃ mṛtyunāśanam // 21.20 //
 
-21.11ab: svādākṛṣṭividhiṃ yāvad guḍe nimbe ca kārayet
+candrākṛṣṭikaraṃ nāma māsād vāḷyogabhogadam  
+śuklapakṣe dvitīyāyāṃ meṣasthe tigmarociṣi // 21.21 //
 
-21.11cd: śrīkhaṇḍaguḍakarpūrais tataḥ kṛtvākṛtim śubhām
+snātaḥ śucir nirāhāraḥ kṛtapūjāvidhir budhaḥ  
+nyasec candre kalājālaṃ parayā samadhiṣṭhitam // 21.22 //
 
-21.12ab: praguṇām aguṇa[lacuna]nyaṅgeṣu saṃdadhat
+sarvabādhāparityakte pradeśe saṃsthito budhaḥ  
+ekacittaḥ praśāntātmā śivasadbhāvabhāvitaḥ // 21.23 //
 
-21.12cd: nyāsaṃ kṛtvāpi tatrāpi vedhaṃ kuryāc chanaiḥ śanaiḥ
+tāvad ālokayec candraṃ yāvad astam upāgatam  
+tato bhuñjīta dugdhena candradhyānasamanvitaḥ // 21.24 //
 
-21.13ab: nirodhaṃ tatra kurvīta ghaṭṭanaṃ tadanantaram
+evaṃ dine dine kuryād yāvat pañcadaśī bhavet  
+śeṣāṃ rātriṃ svaped dhyāyaṃśḷcandrabimbagatāṃ parām // 21.25 //
 
-21.13cd: ghaṭṭanaṃ nāma vijñeyam aṅgapratyaṅgacālanam
+paurṇamāsīṃ tathā yogī ardharātra upasthitaḥ  
+jane niḥśabdatāṃ yāte prasupte sarvajantubhiḥ // 21.26 //
 
-21.14ab: evam abhyasatas tasya yogayuktasya yoginaḥ
+candrakoṭikaraprakhyāṃ tārahāravibhūṣaṇām  
+sitāmbaraparīdhānāṃ sitacandanacarcitām // 21.27 //
 
-21.14cd: calate pratimā sā tu dhāvate cāpi saṃmukhī
+mauktikābharaṇopetaṃ surūpāṃ navayauvanām  
+āpyāyanakarīṃ devīṃ samantād amṛtasravām // 21.28 //
 
-21.15ab: punas tāṃ prerayet tāvad yāvat svasthānam āgatam
+rājīvāsanasaṃsthāṃ ca yoganidrām avasthitām  
+candrabimbe parāṃ devīṃ īkṣate nātra saṃśayaḥ // 21.29 //
 
-21.15cd: patitāṃ cālayed bhūya uttānāṃ pārśvataḥ sthitaḥ
+tatas tāṃ cetasā vyāpya tāvad ākarṣayet sudhīḥ  
+yāvan mukhāgram āyātā tatra kuryāt sthiraṃ manaḥ // 21.30 //
 
-21.16ab: evaṃ sarvātmanas tāvad yāvat svavaśatāṃ gatām
+tataḥ prasārya vadanaṃ dhyānāsaktena cetasā  
+nigiret tāṃ samākṛṣya bhūyo hṛdi vicintayet // 21.31 //
 
-21.16cd: tataḥ prabhṛty asau yogī praviśed yatra rocate
+tayā praviṣṭayā dehaṃ yogī duḥkhavivarjitaḥ  
+śaktitulyabalo bhūtvā jīved ācandratārakam // 21.32 //
 
-21.17ab: mṛte jīvaccharīre vā saṃkrāntyākrāntibhedataḥ
+eko 'py anekadhātmānaṃ saṃvibhajya nijecchayā  
+trailokyaṃ yaugapadyena bhunakti vaśatāṃ gatam // 21.33 //
 
-21.17cd: prakṣipya jalavac chaktijālam sarvāṅgasaṃdhiṣu
+āsādya vipulān bhogān pralaye samupasthite  
+param abhyeti nirvāṇaṃ duṣprāpam akṛtātmanām // 21.34 //
 
-21.18ab: pratyaṅgam aṅgatas tasya śaktiṃ tenākramed budhaḥ
+athavā tan na śaknoti gagane paricintitum  
+pratibimbe tathā dhyāyed udakādiṣu pūrvavat // 21.35 //
 
-21.18cd: svakīyaṃ rakṣayed deham ākrāntāv anyathā tyajet
+tat pītvāḷmanasā śeṣāṃ svaped rātrim anusmaran  
+pūrvoktaṃ samavāpnoti ṣaḍbhir māsair akhaṇḍitam // 21.36 //
 
-21.19ab: bahūny api śarīrāṇi dṛḍhalakṣyo yadāḷbhavet
-
-21.19cd: tadāḷgṛhṇāty asaṃdehaṃ yugapat saṃtyajann api
-
-21.20ab: athāparaṃ pravakṣyāmi sadyaḥpratyayakārakam
-
-21.20cd: samādhānāmṛtaṃ divyaṃ yogināṃ mṛtyunāśanam
-
-21.21ab: candrākṛṣṭikaraṃ nāma māsād vāḷyogabhogadam
-
-21.21cd: śuklapakṣe dvitīyāyāṃ meṣasthe tigmarociṣi
-
-21.22ab: snātaḥ śucir nirāhāraḥ kṛtapūjāvidhir budhaḥ
-
-21.22cd: nyasec candre kalājālaṃ parayā samadhiṣṭhitam
-
-21.23ab: sarvabādhāparityakte pradeśe saṃsthito budhaḥ
-
-21.23cd: ekacittaḥ praśāntātmā śivasadbhāvabhāvitaḥ
-
-21.24ab: tāvad ālokayec candraṃ yāvad astam upāgatam
-
-21.24cd: tato bhuñjīta dugdhena candradhyānasamanvitaḥ
-
-21.25ab: evaṃ dine dine kuryād yāvat pañcadaśī bhavet
-
-21.25cd: śeṣāṃ rātriṃ svaped dhyāyaṃśḷcandrabimbagatāṃ parām
-
-21.26ab: paurṇamāsīṃ tathā yogī ardharātra upasthitaḥ
-
-21.26cd: jane niḥśabdatāṃ yāte prasupte sarvajantubhiḥ
-
-21.27ab: candrakoṭikaraprakhyāṃ tārahāravibhūṣaṇām
-
-21.27cd: sitāmbaraparīdhānāṃ sitacandanacarcitām
-
-21.28ab: mauktikābharaṇopetaṃ surūpāṃ navayauvanām
-
-21.28cd: āpyāyanakarīṃ devīṃ samantād amṛtasravām
-
-21.29ab: rājīvāsanasaṃsthāṃ ca yoganidrām avasthitām
-
-21.29cd: candrabimbe parāṃ devīṃ īkṣate nātra saṃśayaḥ
-
-21.30ab: tatas tāṃ cetasā vyāpya tāvad ākarṣayet sudhīḥ
-
-21.30cd: yāvan mukhāgram āyātā tatra kuryāt sthiraṃ manaḥ
-
-21.31ab: tataḥ prasārya vadanaṃ dhyānāsaktena cetasā
-
-21.31cd: nigiret tāṃ samākṛṣya bhūyo hṛdi vicintayet
-
-21.32ab: tayā praviṣṭayā dehaṃ yogī duḥkhavivarjitaḥ
-
-21.32cd: śaktitulyabalo bhūtvā jīved ācandratārakam
-
-21.33ab: eko 'py anekadhātmānaṃ saṃvibhajya nijecchayā
-
-21.33cd: trailokyaṃ yaugapadyena bhunakti vaśatāṃ gatam
-
-21.34ab: āsādya vipulān bhogān pralaye samupasthite
-
-21.34cd: param abhyeti nirvāṇaṃ duṣprāpam akṛtātmanām
-
-21.35ab: athavā tan na śaknoti gagane paricintitum
-
-21.35cd: pratibimbe tathā dhyāyed udakādiṣu pūrvavat
-
-21.36ab: tat pītvāḷmanasā śeṣāṃ svaped rātrim anusmaran
-
-21.36cd: pūrvoktaṃ samavāpnoti ṣaḍbhir māsair akhaṇḍitam
-
-iti śrīmālinīvijayottare tantre candrākṛṣṭyadhikāra ekaviṃśatitamaḥ
-
+iti śrīmālinīvijayottare tantre candrākṛṣṭyadhikāra ekaviṃśatitamaḥ  
 samāptaḥ
 
 sūryākṛṣṭyadhikāro dvāviṃśatitamaḥ
 
-22.1ab: athānyaṃ paramaṃ guhyaṃ kathayāmi tava priye
+athānyaṃ paramaṃ guhyaṃ kathayāmi tava priye  
+yan na kasya cid ākhyātaṃ yogāmṛtam anuttamam // 22.1 //
 
-22.1cd: yan na kasya cid ākhyātaṃ yogāmṛtam anuttamam
+sūryākṛṣṭikaraṃ nāma yogināṃ yogasiddhidam  
+samyaṅ māsacatuṣkeṇa dināṣṭābhyadhikena tu // 22.2 //
 
-22.2ab: sūryākṛṣṭikaraṃ nāma yogināṃ yogasiddhidam
+praharsyāṣṭamo bhāgo nāḍikety abhidhīyate  
+tatpādakramavṛddhyā tu prativāsaram abhyaset // 22.3 //
 
-22.2cd: samyaṅ māsacatuṣkeṇa dināṣṭābhyadhikena tu
+udayāstamayaṃ yāvad yatra sūryaḥ pradṛśyate  
+pradeśe tatra vijane sarvabādhāvivarjite // 22.4 //
 
-22.3ab: praharsyāṣṭamo bhāgo nāḍikety abhidhīyate
+ahorātroṣito yogī makarasthe divākare  
+śucir bhūtvā kṛtanyāsaḥ kṛtaśītapratikriyaḥ // 22.5 //
 
-22.3cd: tatpādakramavṛddhyā tu prativāsaram abhyaset
+bhānubimbe nyasec cakram aṣṭaṣaḍdvādaśārakam  
+śivaśaktighanopetaṃ bhairavāṣṭakasaṃyutam // 22.6 //
 
-22.4ab: udayāstamayaṃ yāvad yatra sūryaḥ pradṛśyate
+varṣādiṛtusaṃyuktaṃ māsairṛkṣādibhir yutam  
+aṣṭāraṃ cintayed bimbe śeṣaṃ raśmiṣu cintayet // 22.7 //
 
-22.4cd: pradeśe tatra vijane sarvabādhāvivarjite
+tatra cittaṃ samādhāya proktakālaṃ vicakṣaṇaḥ  
+animīlitanetras tu bhānubimbaṃ nirīkṣayet // 22.8 //
 
-22.5ab: ahorātroṣito yogī makarasthe divākare
+tataḥ kāle vyatikrānte sunimīlitalocanaḥ  
+praviśed andhakārāntarbhuvanaṃ nirupadravam // 22.9 //
 
-22.5cd: śucir bhūtvā kṛtanyāsaḥ kṛtaśītapratikriyaḥ
+tatronmīlitanetras tu bimbākāraṃ prapaśyati  
+saṃdhāya tatra caitanyaṃ tiṣṭhed yāvan na paśyati // 22.10 //
 
-22.6ab: bhānubimbe nyasec cakram aṣṭaṣaḍdvādaśārakam
+naṣṭe 'pi cetasā śeṣaṃ tiṣṭhet kālam anusmaran  
+evaṃ māsena deveśi sthiraṃ tad upajāyate // 22.11 //
 
-22.6cd: śivaśaktighanopetaṃ bhairavāṣṭakasaṃyutam
+māsadvayena sarvatra prekṣate nātra saṃśayaḥ  
+tribhiḥ samīkṣate sarvaṃ ravibimbasamākulam // 22.12 //
 
-22.7ab: varṣādiṛtusaṃyuktaṃ māsairṛkṣādibhir yutam
+proktakālāvasānena vṛṣasthe tigmarociṣi  
+prekṣate sūryabimbāntaḥ sacakraṃ parameśvaram // 22.13 //
 
-22.7cd: aṣṭāraṃ cintayed bimbe śeṣaṃ raśmiṣu cintayet
+upalabdhaṃ samākṛṣya mukhāgre sthiratāṃ nayet  
+āpīya pūrvavat paścād vṛttiṃ niścalatāṃ nayet // 22.14 //
 
-22.8ab: tatra cittaṃ samādhāya proktakālaṃ vicakṣaṇaḥ
+tatra tena sahātmānam ekīkṛtya muhūrtakam  
+yāvat tiṣṭhati deveśi tāvat saṃtyajati kṣitim // 22.15 //
 
-22.8cd: animīlitanetras tu bhānubimbaṃ nirīkṣayet
+paśyato janavṛndasya yāti sūryena caikataḥ  
+anena vidhinā devi siddhayogīśvareśvaraḥ // 22.16 //
 
-22.9ab: tataḥ kāle vyatikrānte sunimīlitalocanaḥ
+śivādyavaniparyantaṃ na kva cit pratihanyate  
+bhuktvā tu vipulān bhogān niṣkale līyate pare // 22.17 //
 
-22.9cd: praviśed andhakārāntarbhuvanaṃ nirupadravam
+tad etat khecarīcakraṃ yatra khecaratāṃ vrajet  
+siddhayogeśvarītantre sarahasyam udāhṛtam // 22.18 //
 
-22.10ab: tatronmīlitanetras tu bimbākāraṃ prapaśyati
+athavā cakrarūpeṇa sabāhyābhyantaraṃ svakam  
+dehaṃ cintayataḥ pūrvaṃ phalaṃ syān niścitātmanaḥ // 22.19 //
 
-22.10cd: saṃdhāya tatra caitanyaṃ tiṣṭhed yāvan na paśyati
+uccaran phādināntāṃ vā dhvanijyotirmaruddyutām  
+viśrāmya mastake cittaṃ kṣaṇam ekaṃ vicakṣaṇaḥ // 22.20 //
 
-22.11ab: naṣṭe 'pi cetasā śeṣaṃ tiṣṭhet kālam anusmaran
+triśūlena prayogena sadyas tyajati medinīm  
+evaṃ samabhyasan māsāc cakravad bhramati kṣitau // 22.21 //
 
-22.11cd: evaṃ māsena deveśi sthiraṃ tad upajāyate
+muhūrtaṃ spṛśate bhūmiṃ muhūrtāc ca nabhastalam  
+śivārāvādi kurute valanāsphoṭanāni ca // 22.22 //
 
-22.12ab: māsadvayena sarvatra prekṣate nātra saṃśayaḥ
+mudrābandhādikaṃ vātha bhāṣā vāḷvakty anekadhā  
+ṣaṇmāsān medinīṃ tyaktvā samādhistho dṛḍhendriyaḥ // 22.23 //
 
-22.12cd: tribhiḥ samīkṣate sarvaṃ ravibimbasamākulam
+tiṣṭhate hastamātreṇa gagane yogacintakaḥ  
+paśyate yoginīvṛndam anekākāralakṣaṇam // 22.24 //
 
-22.13ab: proktakālāvasānena vṛṣasthe tigmarociṣi
+saṃvatsareṇa yuktātmā tatsamānaḥ prajāyate  
+paśyatām eva lokānāṃ tejobhir bhāsayan diśaḥ // 22.25 //
 
-22.13cd: prekṣate sūryabimbāntaḥ sacakraṃ parameśvaram
+yāty utkṛṣya mahīpṛṣṭhāt khecarīṇāṃ patir bhavet  
+mudrā khageśvarī nāma kathitā yoginīmate // 22.26 //
 
-22.14ab: upalabdhaṃ samākṛṣya mukhāgre sthiratāṃ nayet
+jāgaritvātha vā yogī tryahorātram atandritaḥ  
+caturthe 'hni niśārambhe pūjayitvā maheśvaram // 22.27 //
 
-22.14cd: āpīya pūrvavat paścād vṛttiṃ niścalatāṃ nayet
+tato 'ndhakāre bahule kṛtarakṣāvidhir budhaḥ  
+bhruvor madhye samādhāya kṣaṇaṃ cetaḥ prapaśyati // 22.28 //
 
-22.15ab: tatra tena sahātmānam ekīkṛtya muhūrtakam
+tejo rūpapratīkāśaṃ paryaṅkāsanam āsthitaḥ  
+prayogaṃ tv eva satataṃ yogayuktaḥ samabhyaset // 22.29 //
 
-22.15cd: yāvat tiṣṭhati deveśi tāvat saṃtyajati kṣitim
+paśyate māsamatreṇa gṛhāntarvastu yat sthitam  
+dvābhyāṃ bahiḥ sthitaṃ sarvaṃ tribhiḥ pattanasaṃsthitam // 22.30 //
 
-22.16ab: paśyato janavṛndasya yāti sūryena caikataḥ
+caturbhir viṣayāntaḥsthaṃ pañcabhir maṇḍalāvadhi  
+ṣaḍbhir māsair mahāyogī cchidraṃ paśyati medinīm // 22.31 //
 
-22.16cd: anena vidhinā devi siddhayogīśvareśvaraḥ
+sarvajñatvam avāpnoti vatsarān nātra saṃśayaḥ  
+yoginīsiddhasaṅghasya sadbhāvavyāptisaṃsthitam // 22.32 //
 
-22.17ab: śivādyavaniparyantaṃ na kva cit pratihanyate
+paśyate yogayuktātmā tatsamānaś ca jāyate  
+anenaiva vidhānena svastikāsanasaṃsthitaḥ // 22.33 //
 
-22.17cd: bhuktvā tu vipulān bhogān niṣkale līyate pare
+binduṃ nānāvidhaṃ tyaktvā śuddharūpam anusmaret  
+tenāpi sarvaṃ purvoktaṃ vyāpnoti phalam uttamam // 22.34 //
 
-22.18ab: tad etat khecarīcakraṃ yatra khecaratāṃ vrajet
-
-22.18cd: siddhayogeśvarītantre sarahasyam udāhṛtam
-
-22.19ab: athavā cakrarūpeṇa sabāhyābhyantaraṃ svakam
-
-22.19cd: dehaṃ cintayataḥ pūrvaṃ phalaṃ syān niścitātmanaḥ
-
-22.20ab: uccaran phādināntāṃ vā dhvanijyotirmaruddyutām
-
-22.20cd: viśrāmya mastake cittaṃ kṣaṇam ekaṃ vicakṣaṇaḥ
-
-22.21ab: triśūlena prayogena sadyas tyajati medinīm
-
-22.21cd: evaṃ samabhyasan māsāc cakravad bhramati kṣitau
-
-22.22ab: muhūrtaṃ spṛśate bhūmiṃ muhūrtāc ca nabhastalam
-
-22.22cd: śivārāvādi kurute valanāsphoṭanāni ca
-
-22.23ab: mudrābandhādikaṃ vātha bhāṣā vāḷvakty anekadhā
-
-22.23cd: ṣaṇmāsān medinīṃ tyaktvā samādhistho dṛḍhendriyaḥ
-
-22.24ab: tiṣṭhate hastamātreṇa gagane yogacintakaḥ
-
-22.24cd: paśyate yoginīvṛndam anekākāralakṣaṇam
-
-22.25ab: saṃvatsareṇa yuktātmā tatsamānaḥ prajāyate
-
-22.25cd: paśyatām eva lokānāṃ tejobhir bhāsayan diśaḥ
-
-22.26ab: yāty utkṛṣya mahīpṛṣṭhāt khecarīṇāṃ patir bhavet
-
-22.26cd: mudrā khageśvarī nāma kathitā yoginīmate
-
-22.27ab: jāgaritvātha vā yogī tryahorātram atandritaḥ
-
-22.27cd: caturthe 'hni niśārambhe pūjayitvā maheśvaram
-
-22.28ab: tato 'ndhakāre bahule kṛtarakṣāvidhir budhaḥ
-
-22.28cd: bhruvor madhye samādhāya kṣaṇaṃ cetaḥ prapaśyati
-
-22.29ab: tejo rūpapratīkāśaṃ paryaṅkāsanam āsthitaḥ
-
-22.29cd: prayogaṃ tv eva satataṃ yogayuktaḥ samabhyaset
-
-22.30ab: paśyate māsamatreṇa gṛhāntarvastu yat sthitam
-
-22.30cd: dvābhyāṃ bahiḥ sthitaṃ sarvaṃ tribhiḥ pattanasaṃsthitam
-
-22.31ab: caturbhir viṣayāntaḥsthaṃ pañcabhir maṇḍalāvadhi
-
-22.31cd: ṣaḍbhir māsair mahāyogī cchidraṃ paśyati medinīm
-
-22.32ab: sarvajñatvam avāpnoti vatsarān nātra saṃśayaḥ
-
-22.32cd: yoginīsiddhasaṅghasya sadbhāvavyāptisaṃsthitam
-
-22.33ab: paśyate yogayuktātmā tatsamānaś ca jāyate
-
-22.33cd: anenaiva vidhānena svastikāsanasaṃsthitaḥ
-
-22.34ab: binduṃ nānāvidhaṃ tyaktvā śuddharūpam anusmaret
-
-22.34cd: tenāpi sarvaṃ purvoktaṃ vyāpnoti phalam uttamam
-
-iti śrīmālinīvijayottare tantre sūryākṛṣṭyadhikāra dvāviṃśatitamaḥ
-
+iti śrīmālinīvijayottare tantre sūryākṛṣṭyadhikāra dvāviṃśatitamaḥ  
 samāptaḥ
 
 trayoviṃśatitamo 'dhikāraḥ
 
-23.1ab: athātaḥ paramaṃ guhyaṃ kathayāmi tavādhunā
+athātaḥ paramaṃ guhyaṃ kathayāmi tavādhunā  
+sadyopalabdhijanakaṃ yogināṃ yogasiddhaye // 23.1 //
 
-23.1cd: sadyopalabdhijanakaṃ yogināṃ yogasiddhaye
+pūrvanyāsena saṃnaddhaś cittaṃ śrotre niveśayet  
+nivāte svalpavāte vā bāhyaśabdavivarjite // 23.2 //
 
-23.2ab: pūrvanyāsena saṃnaddhaś cittaṃ śrotre niveśayet
+tatas tatra śṛṇoty eṣa yogī dhvanim anāvṛtam  
+suviśuddhasya kāṃsyasya hatasyeha muhur muhuḥ // 23.3 //
 
-23.2cd: nivāte svalpavāte vā bāhyaśabdavivarjite
+yam ākrṇya mahādevi puṇyapāpaiḥ pramucyate  
+tatra saṃdhāya caitanyaṃ ṣaṇmāsād yogavittamaḥ // 23.4 //
 
-23.3ab: tatas tatra śṛṇoty eṣa yogī dhvanim anāvṛtam
+rutaṃ pakṣigaṇasyāpi prasphuṭaṃ vetty ayatnataḥ  
+dūrāc chravaṇavijñānaṃ vatsareṇāsya jāyate // 23.5 //
 
-23.3cd: suviśuddhasya kāṃsyasya hatasyeha muhur muhuḥ
+sarvakāmaphalāvāptir vatsaratritayena ca  
+siddhyatīti kim āścāryam anāyāsena siddhyati // 23.6 //
 
-23.4ab: yam ākrṇya mahādevi puṇyapāpaiḥ pramucyate
+athavā grahaṇe māsi kṛtvā sūryaṃ tu pṛṣṭhataḥ  
+pūrvanyāsena saṃnaddhaḥ kiṃ cid bhittimadāśritaḥ // 23.7 //
 
-23.4cd: tatra saṃdhāya caitanyaṃ ṣaṇmāsād yogavittamaḥ
+lakṣayed ātmanaś chāyāṃ mastakordhvam anāhatam  
+dhūmavartiviniṣkrāntāṃ tadgatenāntarātmanā // 23.8 //
 
-23.5ab: rutaṃ pakṣigaṇasyāpi prasphuṭaṃ vetty ayatnataḥ
+yāti tanmayatāṃ tatra yogayukto yathā yathā  
+tathā tathāsya mahatī sāḷvittir upajāyate // 23.9 //
 
-23.5cd: dūrāc chravaṇavijñānaṃ vatsareṇāsya jāyate
+tatas tatra mahātejah sphuratkiraṇasaṃnibham  
+paśyate yatra dṛṣṭe 'pi sarvapāpakṣayo bhavet // 23.10 //
 
-23.6ab: sarvakāmaphalāvāptir vatsaratritayena ca
+tad asyābhyāsato māsāt sarvatra pravisarpati  
+jvālāmālākulākārā diśaḥ sarvāḥ prapaśyati // 23.11 //
 
-23.6cd: siddhyatīti kim āścāryam anāyāsena siddhyati
+ṣaṇmāsam abhyasan yogī sarvajñatvam avāpnuyāt  
+abdaṃ divyatanur bhūtvā śivavan modate ciram // 23.12 //
 
-23.7ab: athavā grahaṇe māsi kṛtvā sūryaṃ tu pṛṣṭhataḥ
+atha jātyaḥ pravakṣyante sapūrvāsanaśāśvatāḥ  
+hrīṃ kṣlāṃ kṣvīṃ vaṃ tathāḷkṣaṃ ca pañcakasya yathākramam // 23.13 //
 
-23.7cd: pūrvanyāsena saṃnaddhaḥ kiṃ cid bhittimadāśritaḥ
+haṃ yaṃ raṃ laṃ tathā vaṃ ca pañcakasyāparasya ca  
+ṛṃ .Rṃ ḷṃ .Lṃ tathā oṃ auṃ haḥ aṃ ākarṇikāvadhau // 23.14 //
 
-23.8ab: lakṣayed ātmanaś chāyāṃ mastakordhvam anāhatam
+kesareṣu bhakārāntā haṃ hāṃ hiṃ hīṃ ca huṃ tathā  
+hūṃ heṃ haiṃ ca daleṣv evaṃ svasaṃjñābhiś ca śaktayaḥ // 23.15 //
 
-23.8cd: dhūmavartiviniṣkrāntāṃ tadgatenāntarātmanā
+maṇḍalatritaye śeṣaṃ sūkṣmaṃ pretasya kalpayet  
+jrakāraṃ śūlaśṛṅgāṇām ity etat parikīrtitam // 23.16 //
 
-23.9ab: yāti tanmayatāṃ tatra yogayukto yathā yathā
+anuktāsanayogeṣu sarvatraiva prakalpayet  
+namaḥ svāhā tathā vauṣaṭ huṃ vaṣaṭ phaṭ ca  
+jātayaḥ\\testim{\\svacchandatantra 1.72} // 23.17 //
 
-23.9cd: tathā tathāsya mahatī sāḷvittir upajāyate
+prāyaścitteṣu sarveṣu japen mālām akhaṇḍitām  
+bhinnāṃ vāpy athavābhinnām atikramabalābalam // 23.18 //
 
-23.10ab: tatas tatra mahātejah sphuratkiraṇasaṃnibham
+sakṛjjapāt samārabhya yāval lakṣatrayaṃ priye  
+prāṇavṛttinirodhena tataḥ parataraṃ kva cit // 23.19 //
 
-23.10cd: paśyate yatra dṛṣṭe 'pi sarvapāpakṣayo bhavet
+sadā bhramaṇaśīlānāṃ pīṭhakṣetrādikaṃ bahiḥ  
+prayogaṃ saṃpravakṣyāmi sukhasiddhiphalapradam // 23.20 //
 
-23.11ab: tad asyābhyāsato māsāt sarvatra pravisarpati
+nāsākrāntaṃ mahāprāṇaṃ daṇḍarūpaṃ sabindukam  
+tadvad guhyaṃ ca kurvīta vidyeyaṃ dvyakṣarā matā // 23.21 //
 
-23.11cd: jvālāmālākulākārā diśaḥ sarvāḥ prapaśyati
+asyāḥ pūrvoktavidhinā kṛtasevaḥ prasannadhīḥ  
+pīṭhādikaṃ bhramet siddhyai nānyathā vīravandite // 23.22 //
 
-23.12ab: ṣaṇmāsam abhyasan yogī sarvajñatvam avāpnuyāt
+tat pradeśaṃ samāsādya mantrair ātmānam ādarāt  
+vidyayā veṣtayet sthānaṃ raktasūtrasamānayā // 23.23 //
 
-23.12cd: abdaṃ divyatanur bhūtvā śivavan modate ciram
+bahudhānanyacittas tu sabāhyābhyantaraṃ budhaḥ  
+tatas tatra kva cit kṣetre yoginyo bhīmavikramāḥ // 23.24 //
 
-23.13ab: atha jātyaḥ pravakṣyante sapūrvāsanaśāśvatāḥ
+samāgatya prayacchanti saṃpradāyaṃ svakaṃ svakam  
+yenāsau labdhamātreṇa saṃpradāyena suvrate // 23.25 //
 
-23.13cd: hrīṃ kṣlāṃ kṣvīṃ vaṃ tathāḷkṣaṃ ca pañcakasya yathākramam
+tatsamānabalo bhūtvā bhuṅkte bhogān yathepsitān  
+athavā kṛtasevas tu lakṣam ekaṃ japet sudhīḥ // 23.26 //
 
-23.14ab: haṃ yaṃ raṃ laṃ tathā vaṃ ca pañcakasyāparasya ca
+tarpayitvā daśāṃśena kṣudrakarmasu yojayet  
+tatroccāritamātreyaṃ viṣakṣayakarī bhavet // 23.27 //
 
-23.14cd: ṛṃ .Rṃ ḷṃ .Lṃ tathā oṃ auṃ haḥ aṃ ākarṇikāvadhau
+cakravabhramamāṇaiṣā yonau raktāṃ vicintayet  
+gamāgamakramād vāpi vinda[lacuna]vāritā // 23.28 //
 
-23.15ab: kesareṣu bhakārāntā haṃ hāṃ hiṃ hīṃ ca huṃ tathā
+tatrasthaś cāśu saṃghātavighātākuñcanena tu  
+kṣaṇād ananyacittas tu kṣobhayed urvaśīm api // 23.29 //
 
-23.15cd: hūṃ heṃ haiṃ ca daleṣv evaṃ svasaṃjñābhiś ca śaktayaḥ
+kṛtasevavidhir vātha lakṣatrayajapena tu  
+mahatīṃ śriyam ādhatte padmaśrīphalatarpitā // 23.30 //
 
-23.16ab: maṇḍalatritaye śeṣaṃ sūkṣmaṃ pretasya kalpayet
+ṣaḍutthāsanasaṃsthānā sādhitāpy uktavartmanā  
+sarvasiddhikarī devī mantriṇām upajāyate // 23.31 //
 
-23.16cd: jrakāraṃ śūlaśṛṅgāṇām ity etat parikīrtitam
+śūlapadmavidhiṃ muktvā navātmādyaṃ ca saptakam  
+ṣaḍuttham āsanaṃ dadyāt sarvacakravidhau budhaḥ // 23.32 //
 
-23.17ab: anuktāsanayogeṣu sarvatraiva prakalpayet
+kudrā ca mahatī yojyā hṛdbījenopacārakam  
+athānyat saṃpravakṣyāmi svapnajñānam anuttamam // 23.33 //
 
-23.17cd: namaḥ svāhā tathā vauṣaṭ huṃ vaṣaṭ phaṭ ca
+hṛccakre tanmayo bhūtvā rātrau rātrāv ananyadhīḥ  
+māsād ūrdhvaṃ mahādevi svapne yat kiṃcid īkṣate // 23.34 //
 
-jātayaḥ\testim{\svacchandatantra 1.72}
+tat tathyaṃ jāyate tasya dhyānayuktasya yoginaḥ  
+tatraiva yadi kālasya niyamena rato bhavet // 23.35 //
 
-23.18ab: prāyaścitteṣu sarveṣu japen mālām akhaṇḍitām
+tadā prathamayāme tu vatsareṇa śubhāśubham  
+ṣaṭtrimāsena kramaśo dvitīyādiṣv anukramāt // 23.36 //
 
-23.18cd: bhinnāṃ vāpy athavābhinnām atikramabalābalam
+aruṇodayavelāyāṃ daśāhena phalaṃ labhet  
+saṃkalpapūrvake 'py evaṃ pareṣām ātmano 'pi vā // 23.37 //
 
-23.19ab: sakṛjjapāt samārabhya yāval lakṣatrayaṃ priye
+kva cit kārye samutpanne suptajñānam upākramet  
+ity etat kathitaṃ devi siddhayogīśvarīmatam // 23.38 //
 
-23.19cd: prāṇavṛttinirodhena tataḥ parataraṃ kva cit
+nātaḥ parataraṃ jñānaṃ śivādyavanigocare  
+ya evaṃ tattvato veda sa śivo nātra saṃśayaḥ // 23.39 //
 
-23.20ab: sadā bhramaṇaśīlānāṃ pīṭhakṣetrādikaṃ bahiḥ
+tasya pādarajaḥ mūrdhni dhṛtaṃ pāpapraśāntaye  
+etac chrutvā mahādevī paraṃ saṃtoṣam āgatā // 23.40 //
 
-23.20cd: prayogaṃ saṃpravakṣyāmi sukhasiddhiphalapradam
+evaṃ kṣamāpayām āsa praṇipatya punaḥ punaḥ  
+iti vaḥ sarvam ākhyātaṃ mālinīvijayottaram // 23.41 //
 
-23.21ab: nāsākrāntaṃ mahāprāṇaṃ daṇḍarūpaṃ sabindukam
+mamaitat kathitaṃ devyā yogāmṛtam anuttamam  
+bhavadbhir api nākhyeyam aśiṣyāṇām idaṃ mahat // 23.42 //
 
-23.21cd: tadvad guhyaṃ ca kurvīta vidyeyaṃ dvyakṣarā matā
+na cāpi paraśiṣyāṇām aparīkṣya prayatnataḥ  
+sarvathaitat samākhyātaṃ yogābhyāsaratātmanām // 23.43 //
 
-23.22ab: asyāḥ pūrvoktavidhinā kṛtasevaḥ prasannadhīḥ
+prayātānāṃ vinītānāṃ śivaikārpitacetasām  
+kārtikeyāt samāsādya jñānāmṛtam idaṃ mahat // 23.44 //
 
-23.22cd: pīṭhādikaṃ bhramet siddhyai nānyathā vīravandite
-
-23.23ab: tat pradeśaṃ samāsādya mantrair ātmānam ādarāt
-
-23.23cd: vidyayā veṣtayet sthānaṃ raktasūtrasamānayā
-
-23.24ab: bahudhānanyacittas tu sabāhyābhyantaraṃ budhaḥ
-
-23.24cd: tatas tatra kva cit kṣetre yoginyo bhīmavikramāḥ
-
-23.25ab: samāgatya prayacchanti saṃpradāyaṃ svakaṃ svakam
-
-23.25cd: yenāsau labdhamātreṇa saṃpradāyena suvrate
-
-23.26ab: tatsamānabalo bhūtvā bhuṅkte bhogān yathepsitān
-
-23.26cd: athavā kṛtasevas tu lakṣam ekaṃ japet sudhīḥ
-
-23.27ab: tarpayitvā daśāṃśena kṣudrakarmasu yojayet
-
-23.27cd: tatroccāritamātreyaṃ viṣakṣayakarī bhavet
-
-23.28ab: cakravabhramamāṇaiṣā yonau raktāṃ vicintayet
-
-23.28cd: gamāgamakramād vāpi vinda[lacuna]vāritā
-
-23.29ab: tatrasthaś cāśu saṃghātavighātākuñcanena tu
-
-23.29cd: kṣaṇād ananyacittas tu kṣobhayed urvaśīm api
-
-23.30ab: kṛtasevavidhir vātha lakṣatrayajapena tu
-
-23.30cd: mahatīṃ śriyam ādhatte padmaśrīphalatarpitā
-
-23.31ab: ṣaḍutthāsanasaṃsthānā sādhitāpy uktavartmanā
-
-23.31cd: sarvasiddhikarī devī mantriṇām upajāyate
-
-23.32ab: śūlapadmavidhiṃ muktvā navātmādyaṃ ca saptakam
-
-23.32cd: ṣaḍuttham āsanaṃ dadyāt sarvacakravidhau budhaḥ
-
-23.33ab: kudrā ca mahatī yojyā hṛdbījenopacārakam
-
-23.33cd: athānyat saṃpravakṣyāmi svapnajñānam anuttamam
-
-23.34ab: hṛccakre tanmayo bhūtvā rātrau rātrāv ananyadhīḥ
-
-23.34cd: māsād ūrdhvaṃ mahādevi svapne yat kiṃcid īkṣate
-
-23.35ab: tat tathyaṃ jāyate tasya dhyānayuktasya yoginaḥ
-
-23.35cd: tatraiva yadi kālasya niyamena rato bhavet
-
-23.36ab: tadā prathamayāme tu vatsareṇa śubhāśubham
-
-23.36cd: ṣaṭtrimāsena kramaśo dvitīyādiṣv anukramāt
-
-23.37ab: aruṇodayavelāyāṃ daśāhena phalaṃ labhet
-
-23.37cd: saṃkalpapūrvake 'py evaṃ pareṣām ātmano 'pi vā
-
-23.38ab: kva cit kārye samutpanne suptajñānam upākramet
-
-23.38cd: ity etat kathitaṃ devi siddhayogīśvarīmatam
-
-23.39ab: nātaḥ parataraṃ jñānaṃ śivādyavanigocare
-
-23.39cd: ya evaṃ tattvato veda sa śivo nātra saṃśayaḥ
-
-23.40ab: tasya pādarajaḥ mūrdhni dhṛtaṃ pāpapraśāntaye
-
-23.40cd: etac chrutvā mahādevī paraṃ saṃtoṣam āgatā
-
-23.41ab: evaṃ kṣamāpayām āsa praṇipatya punaḥ punaḥ
-
-23.41cd: iti vaḥ sarvam ākhyātaṃ mālinīvijayottaram
-
-23.42ab: mamaitat kathitaṃ devyā yogāmṛtam anuttamam
-
-23.42cd: bhavadbhir api nākhyeyam aśiṣyāṇām idaṃ mahat
-
-23.43ab: na cāpi paraśiṣyāṇām aparīkṣya prayatnataḥ
-
-23.43cd: sarvathaitat samākhyātaṃ yogābhyāsaratātmanām
-
-23.44ab: prayātānāṃ vinītānāṃ śivaikārpitacetasām
-
-23.44cd: kārtikeyāt samāsādya jñānāmṛtam idaṃ mahat
-
-23.45ab: manayo yogam abhyasya parāṃ siddhim upāgatāḥ
+manayo yogam abhyasya parāṃ siddhim upāgatāḥ // 23.45 //
 
 iti śrīmālinīvijayottare tantre trayoviṃśatitamo 'dhikāraḥ samāptaḥ
 

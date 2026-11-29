@@ -3,6 +3,7 @@ title: Bodhapañcadaśikā
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_abhinavagupta-bodhapaJcadazikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhinavagupta-bodhapaJcadazikA.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: Marino Faliero'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---
@@ -21,51 +21,53 @@ keywords:
 # Bodhapañcadaśikā
 
 anastamitabhārūpas tejasāṃ tamasām api |  
-ya eko 'ntar yadantaś ca tejāṃsi ca tamāṃsi ca ||
+ya eko 'ntar yadantaś ca tejāṃsi ca tamāṃsi ca || 1 ||
 
 sa eva sarvabhūtānāṃ svabhāvaḥ parameśvaraḥ |  
-bhāvajātaṃ hi tasyaiva śaktir īśvaratāmayī ||
+bhāvajātaṃ hi tasyaiva śaktir īśvaratāmayī || 2 ||
 
 śaktiś ca śaktimadrūpād vyatirekam na vāñchati |  
-tādātmyam anayor nityaṃ vahnidāhikayor iva ||
+tādātmyam anayor nityaṃ vahnidāhikayor iva || 3 ||
 
 sa eva bhairavo devo jagadbharaṇalakṣaṇaḥ |  
-svātmādṛṣe samagraṃ hi yacchaktyā pratibimbitam ||
+svātmādṛṣe samagraṃ hi yacchaktyā pratibimbitam || 4 ||
 
 tasyaivaiṣā parā devī svarūpāmarśanotsukā |  
-pūrṇatvaṃ sarvabhaveṣu yasyā nālpaṃ na cādhikam ||
+pūrṇatvaṃ sarvabhaveṣu yasyā nālpaṃ na cādhikam || 5 ||
 
 eṣa devo 'nayā devyā nityaṃ krīḍārasotsukaḥ |  
-vicitrān sṛṣṭisaṃhārān vidhatte yugapad vibhuḥ ||
+vicitrān sṛṣṭisaṃhārān vidhatte yugapad vibhuḥ || 6 ||
 
 atidurghaṭakāritvam asyānuttaram eva yat |  
-etad eva svatantratvam aisvaryaṃ bodharūpatā ||
+etad eva svatantratvam aisvaryaṃ bodharūpatā || 7 ||
 
 paricchinnaprakāśatvaṃ jaḍasya kila lakṣaṇam |  
-jaḍād vilakṣaṇo bodho yato na parimīyate ||
+jaḍād vilakṣaṇo bodho yato na parimīyate || 8 ||
 
 evam asya svatantrasya nijaśaktyupabhedinaḥ |  
-svātmagāḥ sṛṣṭisaṃhārāḥ svarūpatvena saṃsthitāḥ ||
+svātmagāḥ sṛṣṭisaṃhārāḥ svarūpatvena saṃsthitāḥ || 9 ||
 
 teṣu vaicitryam atyantam ūrdhvādhas tiryag eva yat |  
-bhuvanāni tadaṃśāś ca sukhaduḥkhamatiś ca yā ||
+bhuvanāni tadaṃśāś ca sukhaduḥkhamatiś ca yā || 10 ||
 
 yad etasyāparijñānaṃ tatsvātantryaṃ hi varṇitam |  
-sa eva khalu saṃsāro mūḍānāṃ yo vibhīṣakaḥ ||
+sa eva khalu saṃsāro mūḍānāṃ yo vibhīṣakaḥ || 11 ||
 
 tatprasādarasād eva gurvāgamata eva vā |  
-śāstrād vā parameśasya yasmāt kasmād upāgatam ||
+śāstrād vā parameśasya yasmāt kasmād upāgatam || 12 ||
 
 yat tattvasya parijñānaṃ sa mokṣaḥ parameśataḥ |  
-tat pūrṇatvaṃ prabuddhānāṃ jīvanmuktiś ca sā smṛtā ||
+tat pūrṇatvaṃ prabuddhānāṃ jīvanmuktiś ca sā smṛtā || 13 ||
 
 etau bandhavimokṣau ca parameśasvarūpataḥ |  
-na bhidyete na bhedo hi tattvataḥ parameśvare ||
+na bhidyete na bhedo hi tattvataḥ parameśvare || 14 ||
 
 ittham icchākalājñānaśaktiśūlāmbujāśritaḥ |  
-bhairavaḥ sarvabhāvānāṃ svabhāvaḥ pariśīlyate ||
+bhairavaḥ sarvabhāvānāṃ svabhāvaḥ pariśīlyate || 15 ||
 
-sukumāramatīn śiṣyān prabodhayitum añjasā |
+sukumāramatīn śiṣyān prabodhayitum añjasā |  
 ime 'bhinavaguptena ślokāḥ pañcadaśoditāḥ ||
 
- *(Gandharva-nagaram / DSO Sanskrit Archive)*
+[^1]
+
+[^1]: Gandharva-nagaram / DSO Sanskrit Archive

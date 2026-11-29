@@ -3,21 +3,18 @@ title: Kalpanāmaṇḍitikā
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_kumAralAta-kalpanAmaNDitikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kumAralAta-kalpanAmaNDitikA.xml
 author: Kumāralāta
-source_edition: 'Heinrich Lüders: Bruchstücke der Kalpanāmaṇḍitikā des Kumāralāta.
-  Leipzig 1926 (Kleinere Sanskrit-Texte, 2) [= repr. in: Monographien zur indischen
-  Archäologie, Kunst und Philologie, 1: Steiner Verlag Wiesbaden 1979, pp. 113-375].
-  = KalpM'
+source_edition: 'Heinrich Lüders: Bruchstücke der Kalpanāmaṇḍitikā des Kumāralāta. Leipzig 1926 (Kleinere Sanskrit-Texte, 2) [= repr. in: Monographien zur indischen Archäologie, Kunst und Philologie, 1: Steiner Verlag Wiesbaden 1979, pp. 113-375]. = KalpM'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -26,2382 +23,1277 @@ keywords:
 
 Manuscript 1: KalpM : SHT 21 (ed. KalpM pp. 137-193; the fragments IDP SHT 21/113-274 are not yet edited)
 
-KalpM : IDP SHT 21/1
+KalpM : IDP SHT 21/1 /// \_ \_ \_ \_ ^ \_ .yaṃti sarvasatvahitaiṣiṇaḥ 14 atha sa ///
 
-6r1 /// _ _ _ _ ^ _ .yaṃti sarvasatvahitaiṣiṇaḥ 14 atha sa ///
+/// + + .. ham api .. .. rvaṃ hi śāpānugraha .. ///
 
-2 /// + + .. ham api .. .. rvaṃ hi śāpānugraha .. ///
+/// + + dhyātvā tam up*ā*sakaṃ sabahumānavi ///
 
-v2 /// + + dhyātvā tam up*ā*sakaṃ sabahumānavi ///
+/// nā gāndhāraka ity avitathārthānīmāny akṣarā*ṇi* ///
 
-3 /// nā gāndhāraka ity avitathārthānīmāny akṣarā*ṇi* ///
+KalpM : IDP SHT 21/2 /// *sa*dbhiḥ proktā gāndhārak*āḥ* ///
 
-KalpM : IDP SHT 21/2
+/// hṛdayāny āviṣṭ. + + ///
 
-7r1 /// *sa*dbhiḥ proktā gāndhārak*āḥ* ///
+/// .. .. kiṃ tasyai + ///
 
-2 /// hṛdayāny āviṣṭ. + + ///
+/// \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ m śamena śi \_ ^ ^ \_ ^ \_ \_ ///
 
-3 /// .. .. kiṃ tasyai + ///
+/// \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ ti divi kṣitau vā sa ^ \_ ^ \_ \_ ///
 
-v1 /// _ _ ^ _ _ ^ ^ _ ^ _ _ m śamena śi _ ^ ^ _ ^ _ _ ///
+/// ṣau taṃ śaraṇaṃ ///
 
-2 /// _ _ ^ _ _ ^ ^ _ ^ _ ti divi kṣitau vā sa ^ _ ^ _ _ ///
+KalpM : IDP SHT 21/3 /// *pratīt*y*a*samutp*ā*dapustak*o*palabdham e ///
 
-3 /// ṣau taṃ śaraṇaṃ ///
+/// + + d evam asya kevalasya maha .. ///
 
-KalpM : IDP SHT 21/3
+/// + .. .i .o .. + + .. + .. + + + + ///
 
-10r1 /// *pratīt*y*a*samutp*ā*dapustak*o*palabdham e ///
+/// + .. .. t.+ + + .r. + + + .. + + ///
 
-2 /// + + d evam asya kevalasya maha .. ///
+/// pūrvaṃ tu tīrthyamatavipralabdham ā //
 
-3 /// + .. .i .o .. + + .. + .. + + + + ///
+/// + + + + .ā .īmā .ā .. .o .. .. ///
 
-v1 /// + .. .. t.+ + + .r. + + + .. + + ///
+KalpM : IDP SHT 21/4 /// .. ch. t. + + ///
 
-2 /// pūrvaṃ tu tīrthyamatavipralabdham ā //
+/// .ād ghaṭeṣv i .. ///
 
-3 /// + + + + .ā .īmā .ā .. .o .. .. ///
+/// *kau*śiko 'bravī*t* ///
 
-KalpM : IDP SHT 21/4
+/// + .. kathāmu .. ///
 
-13r1 /// .. ch. t. + + ///
+/// *kau*ś*i*ko 'bravīt .āṃ ///
 
-2 /// .ād ghaṭeṣv i .. ///
+KalpM : IDP SHT 21/5 /// prakṛtir ity api yad vad*aṃ*t*i* s*āṃ*khya + + + + ha .. /// ḥ prāhus tat kim idānīṃ sāṃkhyajñānād api vi .. .. .. ..ṃ /// sa eva mama prasādahetuḥ kutaḥ // ahaṃkāram ani /// mān utsahetāhaṃkāra .i + r.i + + + + + ..
 
-3 /// *kau*śiko 'bravī*t* ///
+KalpM : IDP SHT 21/6 + + n*ai*ṣa doṣo yat kadāci + .. + .. + + + ///
 
-v1 /// + .. kathāmu .. ///
+\_ syāt nirhetuke ca janmani śubhā ^ \_ \_ ^ \_ \_ \_ ///
 
-2 /// *kau*ś*i*ko 'bravīt .āṃ ///
+\+ iva .id .ā + + + + .. brāhmaṇaḥ pratī ///
 
-KalpM : IDP SHT 21/5
+\+ + śu .. .. .. + + + *vi*jñānabījam ādau gabh. ///
 
-15r1 /// prakṛtir ity api yad vad*aṃ*t*i* s*āṃ*khya + + + + ha ..
+^ karmabhiḥ kṣiptaṃ vijñānabījam anya ^ \_ \_ \_ \_ ^ \_ \_ \_ *27* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ saṃbhavati 28 a + + + + + + + + ///
 
-2 /// ḥ prāhus tat kim idānīṃ sāṃkhyajñānād api vi .. .. .. ..ṃ
+KalpM : IDP SHT 21/7 + + + + + + + + + + *śrā*m*a*ṇerair uktaḥ k*i*martha*ṃ* vayaṃ na nīyāmaha iti / vai ///
 
-v2 /// sa eva mama prasādahetuḥ kutaḥ // ahaṃkāram ani
+^ \_ ^ \_ \_ ye bhikṣavaḥ khalu jarābhihatā bh*avant*i \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *1* ///
 
-3 /// mān utsahetāhaṃkāra .i + r.i + + + + + ..
+\+ + + + + + + + + + + + + + *utthā*yāsanād abruvann apaṇḍitaḥ kha*lu* ///
 
-KalpM : IDP SHT 21/6
+\+ + + + + + + + + + + + + + *sthavir*o na tāvatā bhavati yāvatā pali*taṃ śiraḥ paripakvaṃ vayas tasya moghajīrṇaḥ sa ucyate 2 yas tu puṇyaṃ ca pāpaṃ ca prahāya brahma caryavān viśreṇayitvā carati sa* vai sthavira ucyate 3 tan naitad asmā ///
 
-17r1 + + n*ai*ṣa doṣo yat kadāci + .. + .. + + + ///
+\_ \_ ^ \_ pravādo marṣayituṃ śakyam asmābhiḥ 4 tat sa ///
 
-2 _ syāt nirhetuke ca janmani śubhā ^ _ _ ^ _ _ _ ///
+KalpM : IDP SHT 21/8 /// + .. śīghram ṛddhiprabhāvena jīrṇarūpāṇy abhinirmitāni / t*e* s*arve* palitavidyotitaśirogaṇḍapārśvabhrulomabhir avaguṇṭhitākṣi ///
 
-3 + iva .id .ā + + + + .. brāhmaṇaḥ pratī ///
+/// *dha*nurvakrapṛṣṭhīvaṃśā yaṣṭiviṣaktapāṇayaḥ pavanabalapracalitā i*va* supuṣ*p*itāḥ sindhuvāritagulmās tasya dā*napateḥ* /// *dā*napatinā satkṛtya praveśitā muhūrtopaviṣṭāś ca svarūpeṇāva .i + + + + + .. dā .. + + .. t. s. uvāca // tathā jī \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ rasāyanam iva prāśya punar bālatvam āgatāḥ 6 śrāmaṇerā + + + .. + .. na .. + *va*yam amānuṣāḥ kiṃ tu bhavā ///
 
-v1 + + śu .. .. .. + + + *vi*jñānabījam ādau gabh. ///
+/// kutaḥ // apy eva gādhaṃ varuṇālayasya svatuṇḍasūcyā maśako labheta na tv eva lokaḥ sacarācaro 'yaṃ saṃghā ^ \_ \_ ^ ^ \_ ^ \_ \_ *7* /// ṇā prabhāvite 'smiñ cchāsane vayaḥ pramāṇīkartuṃ paśyatu bhavān\* / // bālye vārdhakye vā pramāṇaṃ śarīraṃ buddhā vā \_ \_ \_ ^ \_ \_ ^
 
-2 ^ karmabhiḥ kṣiptaṃ vijñānabījam anya ^ _ _ _ _ ^ _ _ _ *27* _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ _ _ _ _ _ _ _
+KalpM : IDP SHT 21/9 tā vā śreyasy udyukto \_ ^ \_ ho 'py abālo jīrṇo 'py aśreyasy udyato bāla eva 8 + + + + + .*ā*yuṣmatā aṃgulyagreṇeva mahārṇavaṃ saṃghārṇavam avagāhamānena / kim āyuṣmatā sa śru*tapū*rvaṃ yad uktaṃ bhagavatā catvāro daharā nāvajñeyā iti / catvāraś cāmropamāḥ pudgalā iti na tvayā vicāritaṃ / kṣaṇyane pudgalaḥ pudgalasya pramāṇam udgṛhṇan*n* i + + + .. m ṛṣiṇā tad api te vismṛtaṃ / .. .. r. .. .. .. .. .. .. .. .i .. ik. tam apratyāhāryam iti k*ṛ*tvā parit*y*ajyatāṃ .. + + + + + + + .i .. .. .. niścitā buddhir avasthāpy. + .. neryāpathena na kulena na ca *ś*rut*e*na na v*idyayā* na vayas*ā* na ca vāgviśudhyā śakyaṃ pramātum iha kenacid āryasa*ṃghaḥ* \_ \_ ^ \_ guṇa .ṛ \_ ^ gaṇārṇavasya 9 yaṃ *tu*ṣṭuve padaśataiḥ svayam eva buddho yatrālpam apy upakṛtaṃ bahutām upaiti ratnaṃ tṛtīyam iti yat prathitaṃ pṛthivyām arcyaḥ sa śākyamuniśiṣyaga naḥ samagraḥ 10 bālo *'yam e*ṣa ca mahān ayam atra vidvān eṣo 'lpabuddhir iti na pra ^ \_ ^ \_ \_ eraṇḍacaṇpakataruṣv avicārya buddhiṃ yadvad vanaṃ smarasi saṃgham ana
 
-3 _ ^ saṃbhavati 28 a + + + + + + + + ///
+KalpM : IDP SHT 21/10 /// *śrāma*ṇ*e*rāḥ procuḥ nanu trī /// *dānapa*tir uvāca /// .. samāne 'pi ratnatve bhavaty eva ratnaviśeṣa ity ata /// yaḥ śrāmaṇerā /// .. ṇam ity ava /// \_ \_ \_ \_ *bhara*dvājo yāṃ dadau sarvadarśine a \_ \_ \_ ^ \_ \_ \_ *trai*lokye sarva \_ ^ \_ /// .āyaya + /// + + + + + + + + .i .. + + + r.. .i + + + + /// m etad ihāprā + + /// .. .. dāna .. /// + + + + + + + + + t. sa*ṃ*ghaḥ prat*i*grah*ī*t*ā* .. /// bharadvājasya bho /// procuḥ .aṃ /// + + + + + + + tavān / yady udakagatasya tasya /// dṛṣṭo 'bhaviṣyat ka /// ṣyat / e*va* /// ṇe / // b*u*ddhodyatam avāpyārthaṃ svasthaḥ khyātigato gaṇa*ḥ*
 
-KalpM : IDP SHT 21/7
+KalpM : IDP SHT 21/11 /// + .. .. bhaviṣyat*ī*ti dān. + ///
 
-22r1 + + + + + + + + + + *śrā*m*a*ṇerair uktaḥ k*i*martha*ṃ* vayaṃ na nīyāmaha iti / vai ///
+/// .. .. gautamīsūtrādiṣu co + ///
 
-2 ^ _ ^ _ _ ye bhikṣavaḥ khalu jarābhihatā bh*avant*i _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ *1* ///
+/// .. ratnam urupramāṇam a .. ///
 
-3 + + + + + + + + + + + + + + *utthā*yāsanād abruvann apaṇḍitaḥ kha*lu* ///
+/// .. saṃsmaraṇe 23 tasmā ///
 
-v1 + + + + + + + + + + + + + + *sthavir*o na tāvatā bhavati yāvatā pali*taṃ śiraḥ paripakvaṃ vayas tasya moghajīrṇaḥ sa ucyate 2 yas tu puṇyaṃ ca pāpaṃ ca prahāya brahma*
+/// .. ndho munīnāṃ sainyaṃ śūrā .. ///
 
-2 *caryavān viśreṇayitvā carati sa* vai sthavira ucyate 3 tan naitad asmā ///
+/// + .. .ā .. .. .. .ā .i + ///
 
-3 _ _ ^ _ pravādo marṣayituṃ śakyam asmābhiḥ 4 tat sa ///
+KalpM : IDP SHT 21/12 /// + + + + + + + + /// t. puruṣa*ṃ* sakaruṇa*ṃ* ni .. ///
 
-KalpM : IDP SHT 21/8
+/// *akā*rya*ṃ* kṛta*ṃ* sa*r*vathā /// latāvighātavi .. \_ \_ \_ \_ \_ ^ \_ ^ \_ *4* \_ \_ \_ \_ ^ \_ ^ \_ *m*ohād atyaṃta .. \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *5* + *ka*ś*c*id amātyo rājño vāk*y*aṃ + ///
 
-23r1 /// + .. śīghram ṛddhiprabhāvena jīrṇarūpāṇy abhinirmitāni / t*e* s*arve* palitavidyotitaśirogaṇḍapārśvabhrulomabhir avaguṇṭhitākṣi ///
+\_ \_ ^ \_ \_ \_ \_ \_ \_ tva ^ \_ s tv ayam \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ 6 puṣpam āropya ya \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ vāptavān\* 7 st*ū*pā ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ṣu nimagnadehaḥ .. ///
 
-2 /// *dha*nurvakrapṛṣṭhīvaṃśā yaṣṭiviṣaktapāṇayaḥ pavanabalapracalitā i*va* supuṣ*p*itāḥ sindhuvāritagulmās tasya dā*napateḥ*
+/// + + + + + + /// .. .i .i .. .. .. .. .. ///
 
-3 /// *dā*napatinā satkṛtya praveśitā muhūrtopaviṣṭāś ca svarūpeṇāva .i + + + + + .. dā .. + + .. t. s. uvāca // tathā jī _ ^ _ _ _ _ _
+KalpM : IDP SHT 21/13 /// + . *a*bhyuddhārāya tv asya prayata*s*va paśya / // / nāyam arho vadham a \_ \_ \_ \_ /// *9* \_ \_ \_ \_ ^ \_ \_ mi buddhaṃ yenārccayiṣyati na hy ṛte buddhapūjāyāḥ śān*t*i \_ \_ ^ \_ ^ \_ *10* .. .. .i .. matir ja .. .. .. tathāgata*ṃ* punar abhipūjya .. .. + + /// *bu*ddhaśāsan*ā*bhivin*ī*tena rājñā vadhārham *ā*tmānam avamuktam avekṣya .. .. .. .. /// *kāru*ṇika yat tvayā parinirvṛtenāpy aham adya prāṇair ācchāditaḥ .. .. .. .. .. .. .. /// + *du*ḥkhagharmābhi*ta*ptaṃ hi lokaṃ hlādayituṃ bhav*ān* \_ \_ \_ \_ ^
 
-v1 _ _ ^ _ ^ _ rasāyanam iva prāśya punar bālatvam āgatāḥ 6 śrāmaṇerā + + + .. + .. na .. + *va*yam amānuṣāḥ kiṃ tu bhavā ///
+KalpM : IDP SHT 21/14 /// + daṇḍānām iva pu .. ///
 
-2 /// kutaḥ // apy eva gādhaṃ varuṇālayasya svatuṇḍasūcyā maśako labheta na tv eva lokaḥ sacarācaro 'yaṃ saṃghā ^ _ _ ^ ^ _ ^
+/// .. ta sma svīkartuṃ jā + ///
 
-3 _ _ *7* /// ṇā prabhāvite 'smiñ cchāsane vayaḥ pramāṇīkartuṃ paśyatu bhavān* / // bālye vārdhakye vā pramāṇaṃ śarīraṃ buddhā vā _ _ _ ^ _ _ ^
+/// .. vitum na śakno .i + ///
 
-KalpM : IDP SHT 21/9
+/// pṛṣṭas tena coktaṃ + ///
 
-24r1 tā vā śreyasy udyukto _ ^ _ ho 'py abālo jīrṇo 'py aśreyasy udyato bāla eva 8 + + + + + .*ā*yuṣmatā aṃgulyagreṇeva mahārṇavaṃ saṃghārṇavam avagāhamānena /  
-2 kim āyuṣmatā sa śru*tapū*rvaṃ yad uktaṃ bhagavatā catvāro daharā nāvajñeyā iti / catvāraś cāmropamāḥ pudgalā iti na tvayā vicāritaṃ / kṣaṇyane pudgalaḥ pudgalasya
+/// t *k*aścin māṃsam ānaye*t* ///
 
-3 pramāṇam udgṛhṇan*n* i + + + .. m ṛṣiṇā tad api te vismṛtaṃ / .. .. r. .. .. .. .. .. .. .. .i .. ik. tam apratyāhāryam iti k*ṛ*tvā parit*y*ajyatāṃ .. + + + + + + + .i .. .. ..
+/// + kopakupitaḥ prā*ha* ///
 
-v1 niścitā buddhir avasthāpy. + .. neryāpathena na kulena na ca *ś*rut*e*na na v*idyayā* na vayas*ā* na ca vāgviśudhyā śakyaṃ pramātum iha kenacid āryasa*ṃghaḥ* _ _ ^ _ guṇa .ṛ _ ^
+KalpM : IDP SHT 21/15 /// *ya*dy ady. \_ \_ \_ n necchasi hantuṃ ghṛṇā ^ \_ \_ tvā rājā \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *3* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ *aha*ny ahani hatv*ā* sūtās tubhyaṃ dāsyanty upe*tya siṃ*hāsanaga*tāya 4* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ .y asakṛt saṃdhūkṣitakrodhaḥ 5 yadi tāvat .. \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *6* \_ ^ m iva vadhyapānaṃ vanam iva kusumojj*v*alaṃ saśā \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *7* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ doṣān aiś*varya*vahner avicārya doṣān guṇāṃ ^ \_ paśyati bā ^ \_ \_ *8* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ diduḥ \_ \_ \_ ^ \_ yan maraṇena māl*ām 9* \_ laṃbaci \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^
 
-2 gaṇārṇavasya 9 yaṃ *tu*ṣṭuve padaśataiḥ svayam eva buddho yatrālpam apy upakṛtaṃ bahutām upaiti ratnaṃ tṛtīyam iti yat prathitaṃ pṛthivyām arcyaḥ sa śākyamuniśiṣyaga
+KalpM : IDP SHT 21/16 - - - - rathāśvā ^ ^ \_ ^ \_ ṅgā bhārā ^ \_ \_ vyas. \_ ^ \_ \_ *10* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ yad yac ca rājā ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ praviśyeva garapra \_ nam 11 visraṃbhaśunye hṛdi \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ udvignabuddher viṣaye ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ *12* baḍiśam ivāmiṣasahitan dhārām iva ca kṣu*rasya* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ t sukham asukhānuba*ndh*. \_ *13* \_ \_ \_ \_ \_ \_ ^ m ātmanaḥ paśyasi tvam akṛtātman tasmā*c* cyutasya parato na ^ \_ \_ \_ ^ \_ \_ \_ *14* ^ \_ *va*hn*i*jvālāśatanicita .. \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ \_ vatsyati bhavān tadā rājyaiśvaryaṃ tava kim anu \_ \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^ m apavarge kuru matim 15 + + + + + + + + + + + + + + + + + .i .. .. .. .i .. .. .. + + .. .. .inivṛ .. .i + .. .. .. .. + + + + + + + + + + + + + + + .ām avalokay. + + + + + + + + + + + + + + + + + + + + +
 
-3 naḥ samagraḥ 10 bālo *'yam e*ṣa ca mahān ayam atra vidvān eṣo 'lpabuddhir iti na pra ^ _ ^ _ _ eraṇḍacaṇpakataruṣv avicārya buddhiṃ yadvad vanaṃ smarasi saṃgham ana
+KalpM : IDP SHT 21/17 /// *tī*rthyasaṃghānām bhūyaḥ śr. ///
 
-KalpM : IDP SHT 21/10
+/// rṣiṇā tu yat sa ..ṃ .. .. ///
 
-26r1 /// *śrāma*ṇ*e*rāḥ procuḥ nanu trī /// *dānapa*tir uvāca /// .. samāne 'pi ratnatve bhavaty eva ratnaviśeṣa ity ata
+/// ^ \_ śrameṇānaparādhi pīḍyate 8 ///
 
-2 /// yaḥ śrāmaṇerā /// .. ṇam ity ava /// _ _ _ _ *bhara*dvājo yāṃ dadau sarvadarśine a
+KalpM : IDP SHT 21/18 ^ \_ n ujjhati 9 sa \_ no mata eva śākyamuninā s. \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ m kin taiḥ kāyapariśramair apaphalai *r u*grais tapovistarair duṣputrā iva ye phalaṃ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ *10* \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ saḥ kaṇvādayas tāpasā hetus tatra da \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ .oga \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ c chete phal. \_ .ch. \_ *11* \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ *sa*tyakṣāṃtiśamapradānaniyamajñānāni saṃ *se*vate satyādes sa gaṇāt sukhāni labhate \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ nam 12 yadā hiṃsro jantur bhaya *m i*ha pareṣāṃ janayati cyutāyāṃ hiṃsāyāṃ bhavati ^ ^ \_ \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^
 
-3 _ _ _ ^ _ _ _ *trai*lokye sarva _ ^ _ /// .āyaya + /// + + + + + + + + .i .. + + + r.. .i + + + +
+KalpM : IDP SHT 21/19 ^ ^ \_ \_ ^ ^ ^ \_ ^ \_ \_ ś cādrohe bhavati vidito dhārmika iti 13 rasair iṣṭais tṛpto ^ ^ ^ ^ ^ \_ \_ ^ ^ naro na taddhetoḥ k. \_ *j* j*a*n*a*y*a*t*i* ^ \_ \_ ^ ^ ^ \_ ^ \_ \_ kṣutkṣāmo bhavati na tad apy aṇv api sukhaṃ pareṣām ādhatte na bhavati tapo 'taḥ sukhaphalam 14 bhaved etan maitrām anusarati yo \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^ phalam asyāsti vipulaṃ tapas tadvan na syāt parasukhakaraṃ syāc ca phalavan na caivaṃ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ ^ ^ \_ 15 vākkāyayor aśubhakarmanidānam ugram evaṃ ca yaḥ pratigham āpatitaṃ jahāti tān kevalaśramakarair vviphalais tapobhi \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ m amūḍhaḥ 16 tūṣṇīṃ bhavantu khalu tīrthyagaṇā jino hi svaṃ vādam apratisamaṃ bhuvi nānadīti vyālambakesarasaṭas. .. .i \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ .ā nadantīti 17 // // -
 
-v1 /// m etad ihāprā + + /// .. .. dāna .. /// + + + + + + + + + t. sa*ṃ*ghaḥ prat*i*grah*ī*t*ā* ..
+KalpM : IDP SHT 21/20 + cittādhīnatv. /// ś cittadamam evopadiśanti prājñās tadyathānuśrūyate śākale kila paṃcatapās tapyate sma bhikṣ*u*ṇī ca taṃ deśam āgatā ///
 
-2 /// bharadvājasya bho /// procuḥ .aṃ /// + + + + + + + tavān / yady udakagatasya tasya
+\+ s*v*in*na*lalā*ṭaḥ* /// kukṣivakṣaṇavakṣāḥ śuṣkakaṇṭhauṣṭhapṛṣṭhaniṣṭhīvaḥ kanakakapilābhir a.iṃ *jv*ālā*bh*i*r* i .. + + + + + + .i .. .i .. ///
 
-3 /// dṛṣṭo 'bhaviṣyat ka /// ṣyat / e*va* /// ṇe / // b*u*ddhodyatam avāpyārthaṃ svasthaḥ khyātigato gaṇa*ḥ*
+\+ + + + + + /// .. tapena .. .. .ā .. .i .. .. .. c. .ā .. *ku*tapena p*r*āvṛtaḥ kutapa + + + + + + + + + + + + + + + ///
 
-KalpM : IDP SHT 21/11
+\+ + + + + + /// .itam anyasmi*ṃ*s t*ā*pay*i*tavy*e 'n*yat tāpyata ity atha tena paṃcātapikena parama .r. + + + + + + + + + + + + + + + + + + + *bhi*kṣuṇī kathayā*māsa //* yasya kṣobhād eṣa bhrukuṭīvikṣepadāruṇatarākṣaḥ māṃ vadasi duṣṭamuṇḍety etat saṃtāpyat*āṃ ci*ttam 1 asmiṃ hi so ^ \_ \_ \_ \_ \_ te bhaviṣyati ^ \_ \_ dhūrye hi sārathir iha praharati na syandanaṃ tudati 2 yo hy apratāpya cittaṃ kāyaṃ tāpayati
 
-27r1 /// + .. .. bhaviṣyat*ī*ti dān. + ///
+KalpM : IDP SHT 21/21 \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *3* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ . caturbhir iha paṭunā ca bh. ^ \_ \_ \_ \_ tivi \_ ^ \_ \_ \_ *4* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ ddh. kliśnāsi parapraṇeyam imam 5 kṣeptā \_ \_ \_ \_ va .. i ^ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *6 sthā*nāsanaprasaraṇādiśarīrakarma ya \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ kāṣṭhanibho hi kāyaḥ 7 puṇyaṃ bhaved yadi kaḍeba*ra* \_ ^ \_ \_ \_ \_ bhave ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ h. kṛtaṃ phalaṃ syāt 8 svacchandata ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ .i \_ .i \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ lam asti
 
-2 /// .. .. gautamīsūtrādiṣu co + ///
+KalpM : IDP SHT 21/22 \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *9* \_ \_ ^ \_ ^ ^ nam ārabhate śarīraṃ saṃtāpana ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *a*ṅgāvapāṭanasamarjanavṛtt. \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *10* \_ \_ ^ \_ ^ ^ iti praparīkṣya teṣāṃ neṣ*ṭ*aṃ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ na syāt phalaṃ sa hi tapa ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *11* \_ \_ ^ \_ ^ ^ śarīrapari ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ ktāḥ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ rakasya \_ h. *12* \_ \_ ^ \_ ^ ^ ^ .y atha lobhajasya kiṃ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ jasya svargapriyasya na ^ \_ ^ ^ \_ ^ \_ .t. 13 kiṃ brāhmaṇābhrama ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ satyavacanādir udāhṛto 'nyas. \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ bodham 14 bhayā
 
-3 /// .. ratnam urupramāṇam a .. ///
+KalpM : IDP SHT 21/23 .i .. s. i .. ///
 
-v1 /// .. saṃsmaraṇe 23 tasmā ///
+nanu svā .. ///
 
-2 /// .. ndho munīnāṃ sainyaṃ śūrā .. ///
+manā .. .. .. ///
 
-3 /// + .. .ā .. .. .. .ā .i + ///
+buddhaś. vy. ///
 
-KalpM : IDP SHT 21/12
+śirasā p*r*a ///
 
-30r1 /// + + + + + + + + /// t. puruṣa*ṃ* sakaruṇa*ṃ* ni .. ///
+vākyāmṛt. ///
 
-2 /// *akā*rya*ṃ* kṛta*ṃ* sa*r*vathā /// latāvighātavi .. _ _ _ _ _ ^ _ ^ _ *4*
+KalpM : IDP SHT 21/24 \_ \_ ya iva k. ś. \_ \_ \_ \_ \_ munir ayam ekapade vasāditaḥ 17 // // māṃsapeś. .. ///
 
-3 _ _ _ _ ^ _ ^ _ *m*ohād atyaṃta .. _ _ _ _ _ _ ^ _ ^ _ *5* + *ka*ś*c*id amātyo rājño vāk*y*aṃ + ///
+*su*vastuni kila bhikṣuṇā jīrṇagṛhe kuḍyāntargato nidhir upalakṣitas tena sa ///
 
-v1 _ _ ^ _ _ _ _ _ _ tva ^ _ s tv ayam _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ 6 puṣpam āropya ya _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _
+\+ + + .. .. .o .. .. iti / sa uvāca / ya .e .i ..+ .. + + .. .. + .i .. + + ///
 
-2 _ _ _ _ ^ vāptavān* 7 st*ū*pā ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ṣu nimagnadehaḥ .. ///
+\+ + + + + + .. ha / // c*i*r*āt* pr. .ṛt. \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *1* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ te anarthenārthasaṃjñena tena me kiṃ prayojanam 2 dhāryate pūtikāyo 'y*aṃ* \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *3* dit*su*s .. n. ^ .ā \_ \_ \_ \_ nukrośa eva vā alpecchatāyāṃ yatnena mān nigṛhya ki*m* \_ ^ \_ *4* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_
 
-3 /// + + + + + + /// .. .i .i .. .. .. .. .. ///
+KalpM : IDP SHT 21/25 \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ labhat*e* vy*ā*kulendriyaḥ 5 mahecchaḥ saṃkalpavra ^ ^ ^ ^ \_ \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^ ^ paśāntiṃ na labhate janas tv alpeccho yaḥ satatam iha tasyo ^ ^ ^ \_ *6* ///
 
-KalpM : IDP SHT 21/13
+/// + sādhu sādhu satpuruṣa tvaṃ hi liṅgagrahaṇam ṛte 'pi bhikṣur ya ///
 
-31r1 /// + . *a*bhyuddhārāya tv asya prayata*s*va paśya / // / nāyam arho vadham a _ _ _ _
+/// .. pratyādiṣṭo 'smi bhavatā yas tvaṃ lobhapadasthānam api gṛham an. ///
 
-2 /// *9* _ _ _ _ ^ _ _ mi buddhaṃ yenārccayiṣyati na hy ṛte buddhapūjāyāḥ śān*t*i _ _ ^ _
+/// .. tāvirahitasya liṅgamātrakena śramaṇabhāvaṃ pratijānīyā + ///
 
-3 ^ _ *10* .. .. .i .. matir ja .. .. .. tathāgata*ṃ* punar abhipūjya .. .. + +
+/// + + + ca me bhaktena bhaktakāryam asti ca me piṇḍapā*t*o + + ///
 
-v1 /// *bu*ddhaśāsan*ā*bhivin*ī*tena rājñā vadhārham *ā*tmānam avamuktam avekṣya .. .. .. ..
+KalpM : IDP SHT 21/26; original under IDP SHT X 4181 frg. BH /// .. pya taṃ rātriṃdivaṃ kisareṇā .i ///
 
-2 /// *kāru*ṇika yat tvayā parinirvṛtenāpy aham adya prāṇair ācchāditaḥ .. .. .. .. .. .. ..
+/// \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ nāvaśeṣam ṛṣeḥ āy. \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ ///
 
-3 /// + *du*ḥkhagharmābhi*ta*ptaṃ hi lokaṃ hlādayituṃ bhav*ān* _ _ _ _ ^
+/// .. yate 'lpecchatā yogā + + ///
 
-KalpM : IDP SHT 21/14
+/// pāṇir gṛhṇīṣv eti prasārito \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *10* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ nenaitad vacanaṃ jitaṃ bhavat*i* \_ ^ \_ \_ \_ *11* /// \_ \_ \_ ^ ^ \_ ^ saṃstavatayā śīlādibhi*r* vv. ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^
 
-35r1 /// + daṇḍānām iva pu .. ///
+KalpM : IDP SHT 21/27 t khalu sukhaṃ tat sa ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ yāsyat*i* 13 ni \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ ṇadhananidhicchāda \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ .. jaṇamater g*ā*traviśrāma \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ *14* + + + + + + + + + + + + + + + + + + + + + + + + .. .i // // + + ///
 
-2 /// .. ta sma svīkartuṃ jā + ///
+/// + + + + + + /// .. s. t. c. + + + ///
 
-3 /// .. vitum na śakno .i + ///
+yad*i sa*ntuṣṭ*i*p*aramaṃ dhanaṃ* /// haṃ daridro 'bhimatas tava / .. ///
 
-v1 /// pṛṣṭas tena coktaṃ + ///
+darid*r*aṃ paṇḍitā .. /// r api lokadaridr. + + + .. ///
 
-2 /// t *k*aścin māṃsam ānaye*t* ///
+KalpM : IDP SHT 21/28; cf. Divy 384 /// nyāyyam itaḥ ś. + ///
 
-3 /// + kopakupitaḥ prā*ha* ///
+/// rāsāre .. ///
 
-KalpM : IDP SHT 21/15
+/// mbhe 'vabha ///
 
-36r1 /// *ya*dy ady. _ _ _ n necchasi hantuṃ ghṛṇā ^ _ _ tvā rājā _ _ _ _ _ _ _ _ ^ _ _ _ *3*
+/// + ty.ḥ kāya ..ṃ ///
 
-2 _ _ _ _ _ _ _ _ _ _ *aha*ny ahani hatv*ā* sūtās tubhyaṃ dāsyanty upe*tya siṃ*hāsanaga*tāya 4* _ _ _ _ _ _ _ _ _
+/// + + .. prati śr. .ṭh. ///
 
-3 _ ^ _ ^ _ _ _ _ _ _ _ _ _ .y asakṛt saṃdhūkṣitakrodhaḥ 5 yadi tāvat .. _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ _
+/// paśyati 1 + ///
 
-v1 _ _ _ _ _ _ _ ^ _ _ _ *6* _ ^ m iva vadhyapānaṃ vanam iva kusumojj*v*alaṃ saśā _ _ _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *7* _ _ ^ _ _
+/// d iman ni .i ///
 
-2 ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ doṣān aiś*varya*vahner avicārya doṣān guṇāṃ ^ _ paśyati bā ^ _ _ *8* _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _
+/// // sakleśā + + ///
 
-3 ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ diduḥ _ _ _ ^ _ yan maraṇena māl*ām 9* _ laṃbaci _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^
+KalpM : IDP SHT 21/29 /// m iva tārāṃ śriyā d. ///
 
-KalpM : IDP SHT 21/16
+/// gamya vigatāmarṣo 'py a ///
 
-37r1 - - - - rathāśvā ^ ^ _ ^ _ ṅgā bhārā ^ _ _ vyas. _ ^ _ _ *10* _ _ ^ _ _ ^ ^ _ ^ _ _ yad yac ca rājā ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ _ _
+/// kāmadhātvīśvaro 'pi māro ///
 
-2 praviśyeva garapra _ nam 11 visraṃbhaśunye hṛdi _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ udvignabuddher viṣaye ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ *12*
+/// pipīlikā mandare ///
 
-3 baḍiśam ivāmiṣasahitan dhārām iva ca kṣu*rasya* _ _ _ _ _ _ _ _ _ _ t sukham asukhānuba*ndh*. _ *13* _ _ _ _ _ _ ^
+/// . tasy. gaṇikādārikā ///
 
-v1 m ātmanaḥ paśyasi tvam akṛtātman tasmā*c* cyutasya parato na ^ _ _ _ ^ _ _ _ *14* ^ _ *va*hn*i*jvālāśatanicita .. _ ^ ^ ^ _ ^ _ _ _ _ _ ^ ^ ^ ^ ^ _
+/// // ehīti te na kathita ///
 
-2 vatsyati bhavān tadā rājyaiśvaryaṃ tava kim anu _ _ ^ ^ ^ _ ^ _ _ _ _ _ ^ ^ ^ m apavarge kuru matim 15 + + + + + + + + + + + + + + + + +
+/// 11 tatas tā gaṇikā ///
 
-3 .i .. .. .. .i .. .. .. + + .. .. .inivṛ .. .i + .. .. .. .. + + + + + + + + + + + + + + + .ām avalokay. + + + + + + + + + + + + + + + + + + + + +
+/// bisapratānasadṛ*ś*. ///
 
-KalpM : IDP SHT 21/17
+KalpM : IDP SHT 21/30 \_ svam a*pa*rīkṣakaḥ 2 as .i \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ sīdati 3 tataḥ sa citrakaro 'śvārūḍho harṣeṇa kaṭakābhy*ā*ṃ *sva laṃ*kṛtatanur gṛhaṃ gata + + /// .. tā tatas tena bhartrā procyate dehi dvāram aham karṇa iti sā *bra*vīt kutas tavāśvo 'yaṃ + + /// \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ kīryate tasyāyam aṃkuro jātaḥ phalam anyad bhaviṣyati *4* .. .. k*ṣ*etre śa .au .. + + /// + + + + + .. + + \_ \_ \_ ^ .. taṃ mahāphalam i*t*i \_ ^ \_ \_ muni*ḥ* .th. \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ .. ^ .ṣ. \_ .. \_ .. \_ \_ ^ ^ \_ ^ \_ phalam api pretyānya*d u tpa*tsyata iti / // // /// + prasādāya vyāyamitavyaṃ tadyathānuśrūyate tamasāvane ki*la paṃ*cavarṣike vartamāne /// *ma*hājanaṃ ca pradānābhim*u*kham avekṣya jātaprasādā kim ahaṃ saṃ ghāya dāsyāmīty utpannai /// taprasādā saṃgham abhigatā tatra ca saṃghasthaviraḥ +
 
-39r2 /// *tī*rthyasaṃghānām bhūyaḥ śr. ///
+KalpM : IDP SHT 21/31; cf. Divy 432 *ma*ma paścimam y*athā saṃghaga*tā me 'dya vistīrṇā dakṣiṇā bhavet ///
 
-3 /// rṣiṇā tu yat sa ..ṃ .. .. ///
+ca bhikṣuṣu aśoko rājā .i ///
 
-v1 /// ^ _ śrameṇānaparādhi pīḍyate 8 ///
+sārya tad ardhāmalaka ///
 
-KalpM : IDP SHT 21/18
+*bh*āgyacchidram avek*ṣya* ///
 
-40r1 ^ _ n ujjhati 9 sa _ no mata eva śākyamuninā s. _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ m kin taiḥ kāyapariśramair apaphalai
+*da*ttam idam ām*alakasyārdhaṃ* ///
 
-2 *r u*grais tapovistarair duṣputrā iva ye phalaṃ ^ ^ ^ _ _ _ ^ _ _ ^ _ *10* _ _ _ ^ ^ _ ^ _ ^ ^ ^ saḥ kaṇvādayas tāpasā hetus tatra da
+*eva*m uktaṃ hy etad bhagavatā ///
 
-3 _ ^ _ ^ ^ ^ _ _ _ ^ _ .oga _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _
+jaṃbudvīpeśvaro bhūtv*ā* ///
 
-v1 _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ c chete phal. _ .ch. _ *11* _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ *sa*tyakṣāṃtiśamapradānaniyamajñānāni saṃ
+tāni pratyādiś*ann* i*va manā*ṃ*s*i *pṛ*thagjanānām 13 atha te bhi*k*ṣ*avaḥ* ///
 
-2 *se*vate satyādes sa gaṇāt sukhāni labhate _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ nam 12 yadā hiṃsro jantur bhaya
+KalpM : IDP SHT 21/32 /// sya paścimaṃ dā*na*m iti / kim idam upanītam evam. + /// + asārakebhyo bhogebhyaḥ sāram āde + + + + + + + ///
 
-3 *m i*ha pareṣāṃ janayati cyutāyāṃ hiṃsāyāṃ bhavati ^ ^ _ _ ^ ^ ^ _ ^ _ _ _ _ _ ^ ^ ^
+/// .. dātā bhava*t*ī*ti* // // utsiktajanāvadhīrito .. /// c. s. ślakṣṇaḥ pratyādeśa ity ucyate / tadya*thānuśrūyate* ///
 
-KalpM : IDP SHT 21/19
+/// *u*tsave nimaṃtritas tena mālā lab*dh*ā .. + /// .ā baddhavāṃs ta .. /// + + satā kathi*ta*ṃ .. + .. vān imāṃ mālāṃ .. ///
 
-41r1 ^ ^ _ _ ^ ^ ^ _ ^ _ _ ś cādrohe bhavati vidito dhārmika iti 13 rasair iṣṭais tṛpto ^ ^ ^ ^ ^ _ _ ^ ^ naro na taddhetoḥ k. _ *j* j*a*n*a*y*a*t*i*
+/// + + + + + *upā*sakaḥ p*r*āha + + + + /// .ā .. .. + + + /// .. māṃ mālāṃ .. + + + + + + + + + + ///
 
-2 ^ _ _ ^ ^ ^ _ ^ _ _ kṣutkṣāmo bhavati na tad apy aṇv api sukhaṃ pareṣām ādhatte na bhavati tapo 'taḥ sukhaphalam 14 bhaved etan maitrām anusarati yo
+^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ ṇa sukham . ^ \_ *1* \_ .y. śc. \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ .īpsitam \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *2* \_ \_ \_ \_ ^ \_ \_ \_ \_ .y. .e .e ^ mām aham sudurlabho h*i* kr. \_ \_ s triṣu lokeṣu \_ ^ \_ *3* \_ \_ \_ \_ ^ k. so 'yam alpe*na ba*hu labhyate \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *4* mālāṃ viśuṣkīm iva rājalakṣmīm utsṛṣṭa \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ grahitāṃ ca mālāṃ yo baddhavāṃś cetasi vi ^ \_ \_ *5* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ stūpāya dās*yā*my abhigamya bhaktyā .e \_ ^ .ā \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ . daridraḥ 6 eṣa sa krayakaśre \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^
 
-3 _ ^ ^ ^ _ ^ _ _ _ _ _ ^ ^ ^ phalam asyāsti vipulaṃ tapas tadvan na syāt parasukhakaraṃ syāc ca phalavan na caivaṃ
+KalpM : IDP SHT 21/33 /// + + + + + + + + + // // māyākāravikr*ī*ḍ*itavat* skandhān*āṃ* kr*i*y*ā*m upadhārya .. + + + + + + + + + + ///
 
-v1 _ _ _ ^ ^ ^ ^ ^ _ _ ^ ^ ^ _ 15 vākkāyayor aśubhakarmanidānam ugram evaṃ ca yaḥ pratigham āpatitaṃ jahāti tān kevalaśramakarair vviphalais tapobhi
+/// + + + + + + + + saṃghabhaktam akarot sa bh. .. + .u bhikṣuṣu śevālalatām ād*āya* + + + + + + + + + ///
 
-2 _ _ ^ _ ^ ^ ^ _ ^ ^ _ m amūḍhaḥ 16 tūṣṇīṃ bhavantu khalu tīrthyagaṇā jino hi svaṃ vādam apratisamaṃ bhuvi nānadīti vyālambakesarasaṭas. .. .i _
+/// saha prāka .. + + + cacāra / tatas te bhikṣavo vigarhanti sma ko 'yam ah*r*ī .. + .i tatas tena māyā*kāreṇa* ///
 
-3 ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ .ā nadantīti 17 // // -
+/// nām / tatas te *bh*i*kṣavaḥ prā*huḥ śreyo 'smābhir viṣam *u*pa + + + + + + + .. .. .īdṛśas. + + + + ///
 
-KalpM : IDP SHT 21/20
+/// .ovāca / naiva + + + + yogena mattaḥ parituṣyanti na pratigh. .. /// *ki*m *i*dānī*ṃ* karavāṇī*ti* ///
 
-42r1 + cittādhīnatv. /// ś cittadamam evopadiśanti prājñās tadyathānuśrūyate śākale kila paṃcatapās tapyate sma bhikṣ*u*ṇī ca taṃ deśam āgatā ///
+/// + yāṃ pratisaṃ + + + + nataśirāḥ saṃghāya praṇipatya tāṃ śaivālalatām ādāyedam u /// + + + + + d. .. ///
 
-2 + s*v*in*na*lalā*ṭaḥ* /// kukṣivakṣaṇavakṣāḥ śuṣkakaṇṭhauṣṭhapṛṣṭhaniṣṭhīvaḥ kanakakapilābhir a.iṃ *jv*ālā*bh*i*r* i .. + + + + + + .i .. .i .. ///
+/// + + + + + + + + + + rśitā paśyantu bhadantā .. .. t tad āyuṣmadbhir abhīkṣṇaṃ śru /// + + + + + + + ///
 
-3 + + + + + + /// .. tapena .. .. .ā .. .i .. .. .. c. .ā .. *ku*tapena p*r*āvṛtaḥ kutapa + + + + + + + + + + + + + + + ///
+/// + + + + + + + + + + *ni*rjīveṣu skandheṣu vijā + + + .. + + + + .. .. ty apy anta /// + + + + + + + ///
 
-v1 + + + + + + /// .itam anyasmi*ṃ*s t*ā*pay*i*tavy*e 'n*yat tāpyata ity atha tena paṃcātapikena parama .r. + + + + + + + + + + + + + + + + + + +
+KalpM : IDP SHT 21/34 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ jñābhiḥ tāvad yāv*an* n*e*d*aṃ* vastu prapar*ī*kṣyate vidhivat 2 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ *ci*tram idam i \_ ^ \_ \_ \_ 3 nehāsti strī na pumān nirjīvāḥ sarva eva saṃskār*āḥ* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *4* \_ \_ \_ sarvajño māye \_ \_ ^ \_ ^ \_ \_ \_ citrataram indra*j*ālād idaṃ hi ^ ^ .a ^ \_ \_ \_ *5* \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ mapravṛttikara \_ \_ \_ ^ \_ \_ ^ \_ kurvat prekṣya kaḍeba*raṃ* bahurasaśliṣṭ*o*pacārākr. \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ *6* ^ ^ ^ ^ ^ *kaḍe*baran nāma \_ \_ ^ \_ \_ ^ \_ sthyādikānāṃ samūho gaṇaś caiṣa niścetanaḥ pava ///
 
-2 *bhi*kṣuṇī kathayā*māsa //* yasya kṣobhād eṣa bhrukuṭīvikṣepadāruṇatarākṣaḥ māṃ vadasi duṣṭamuṇḍety etat saṃtāpyat*āṃ ci*ttam 1 asmiṃ hi so ^ _ _ _ _
+\+ + + + + + + + + + + + + + + .i .ohā .. .. .ir.ā .. + + + .. + + + + .. + ceṣ*ṭ*ā .i ///
 
-3 _ te bhaviṣyati ^ _ _ dhūrye hi sārathir iha praharati na syandanaṃ tudati 2 yo hy apratāpya cittaṃ kāyaṃ tāpayati
+KalpM : IDP SHT 21/35; for additions see p. 191 /// *tadyathānuśrū*yate rājñ. + + + + + + pratilabdhāyāṃ *ś*r*ad*dh*āyā*m ahany ahan*i* + + + gṛhe pari ///
 
-KalpM : IDP SHT 21/21
+/// + + + + + ś. ke viṣayār*ā*matām *e*va str*ī*ṇā*m a*v*e*tya dānakathāṃ svargakathāṃ ca kurvanti sma / atha ka ///
 
-43r1 _ ^ _ _ _ _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *3* _ _ _ _ _ _ _ _ _ _ ^ _ . caturbhir iha paṭunā ca bh. ^ _ _ _ _
+/// + + + + + + + + + + .i + + + + + *dhā*rma*ka*thikam uvāca + + + + + + + .. .e .. .. .. .. ///
 
-2 tivi _ ^ _ _ _ *4* _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ _ _ _ ddh. kliśnāsi parapraṇeyam imam 5 kṣeptā _ _ _ _
+/// + + + + + + + + + + + + + .. + .. .. śāsan. + + + + + + + + .. m. .r. t. .. th. .. ///
 
-3 va .. i ^ _ _ ^ _ ^ _ _ _ _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *6 sthā*nāsanaprasaraṇādiśarīrakarma
+/// .. gṛhītaṃ jīvitāt sāraṃ kṛtaṃ buddhasya śāsanam 1 yadīdānīn narapatir jīvite prahari*ṣyati* ///
 
-v1 ya _ ^ _ ^ ^ ^ _ ^ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ kāṣṭhanibho hi kāyaḥ 7 puṇyaṃ bhaved yadi kaḍeba*ra* _ ^ _ _ _ _
+/// *ka*ṇṭhe baddhvā r*ājñaḥ pādayor nipa*tyovā*ca* kṛtā + + + haṃ devas. + + + + *a*dya t*v*adīy. ///
 
-2 bhave ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ h. kṛtaṃ phalaṃ syāt 8 svacchandata ^ ^ ^ _ ^ ^ _ ^ _ _
+KalpM : IDP SHT 21/36 tājña vidhūya \_ \_ m yātāsmi \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ .y. m 3 auduṃbaraṃ nṛvara puṣpam iva pra \_ \_ \_ \_ ^ \_ ^ ^ ti janma katha*ṃ*c*id*. \_ \_ tasya trilokamahitasya ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *4* \_ k*l*eśavadhyapaṭahaḥ suralokasetu \_ \_ ^ \_ ^ ^ ^ \_ cchrutivaṃcitānām saṃsārabandhanapalā ^ ^ \_ ^ \_ \_ \_ \_ ^ vas tad iha ko na bhajeta vidvā*n 5* janmāntare nanu subhāṣita \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ninā jagato .i \_ \_ \_ ṣṭaṃ śarīram iha śaila ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ taṃ .i ^ lo ^ \_ \_ *6* \_ \_ ^ piṇḍakadalītar*u* \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ kṣaṇārtham iha pūtikaḍeba \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ . mukhaḥ syāt 7 kṛtv*ā* k*uṃcanasaṃ*prasāraṇagatapra*vyāhṛtaprekṣitaṃ* \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ .. .b. \_ \_ ^ \_ ceṣṭitam kāyo 'yaṃ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ṭanājarjaro dhārāklinnaviśī*rṇa*pustaracanābiṃbākṛtiḥ svapsya*ti 8* ///
 
-3 .i _ .i _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ lam asti
+h. tā īdṛśena vy. + .. na dharmaṃ śrutvā kas tvayā guṇ. /// \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ nareśvara guṇānām śṛṇu cāva \_ ^ \_ \_ *vi*pulām utpādaya*n* prītim 9 \_ r. i ^ parapra \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ dvāraṃ paryaṃtakṛtaś ca saṃsāraḥ *10* /// + + yasmiṃ*s* .irli
 
-KalpM : IDP SHT 21/22
+KalpM : IDP SHT 21/37 /// .ṛ .. .j. + bandhanakalile ///
 
-44r1 _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ *9* _ _ ^ _ ^ ^ nam ārabhate śarīraṃ saṃtāpana ^ ^ ^ _ ^ ^ _ ^ _ _ *a*ṅgāvapāṭanasamarjanavṛtt. _ _ _ _ ^
+/// kāyaḥ sarpakaraṇḍa i .. ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ ///
 
-2 _ ^ ^ ^ _ ^ ^ _ ^ _ _ *10* _ _ ^ _ ^ ^ iti praparīkṣya teṣāṃ neṣ*ṭ*aṃ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ na syāt phalaṃ sa hi tapa ^ ^ _ ^ _ _
+/// \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ ghātopamās tṛṣṇā cogra ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ ///
 
-3 _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ *11* _ _ ^ _ ^ ^ śarīrapari ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ ktāḥ
+/// + + + .i .i śās. .. + ///
 
-v1 _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ rakasya _ h. *12* _ _ ^ _ ^ ^ ^ .y atha lobhajasya kiṃ _ ^ _ ^ ^ ^
+/// + + + + + + .. n*ir*vṛt*i*m. ///
 
-2 _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ jasya svargapriyasya na ^ _ ^ ^ _ ^ _ .t. 13 kiṃ brāhmaṇābhrama ^ _ ^ ^ _ ^
+/// + tvayā sastrībālavṛddhasya l. ///
 
-3 _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ satyavacanādir udāhṛto 'nyas. _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ bodham 14 bhayā
+\_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ ti vākyaṃ te munipuṃgava ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ /// .i + + i + svi na ca na ś. ///
 
-KalpM : IDP SHT 21/23
+KalpM : IDP SHT 21/38 ^ \_ ^ ^ ^ \_ \_ proktadharme tvayi ta \_ \_ ^ ^ ha prasanna ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ *26* \_ \_ ^ bhṛtyavihatapraṇayāḥ pra \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ *śā*kyāḥ yeṣāṃ subh*āṣitarasā*yanabṛṃhitāni strīṇā*ṃ* mahī ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ 27 tasmāt satatam eva gaṃbhīrak. + + + + + + + + + + + + ty adhigama iti .. // *saṃ*g*ra*ha*ḥ* // karṇaḥ kanyā yakṣo \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ ardhāmalakaṃ mālā śai*vāl*. ^ \_ ^ \_ \_ \_ *ity ā ryakau*māralā*tāyāṃ* .. kalpanāmaṇḍitikā*yāṃ* /// .. paṃktyāṃ tṛtīyā daśa*tī samāptā 3 // //* pūjāsahiṣṇutvād api bh. + + + + + + + + + + + + .. ma /// yate / tadyathānuśr*ūyate* ///
 
-45r1 .i .. s. i .. ///
+*ku*latila*k*. + + .. ṇi .e /// .. śrīvibhavaprabhāvaprat. + + + + + + + + + + /// + tasthe /// kasmiṃścit pradeśe vāsopaga .. /// + + + + .. bhiḥ ka + + rātma /// dadarśa ca nātidūrastham urupra + + + + + + + + + + /// .. pama .. /// + .. saṃkrāmya namas tathāgata /// + + + + + vimalaśubhapaṭṭālaṃ /// + *pra*ṇataś cābravīt // sarvā \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ *kṛ*tsnasyāsya carā*carasya* jagataḥ s*ā*dhāraṇo bāndhavaḥ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ to lokatrayān niḥsṛ \_ \_ dv. \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ tv. hite 1 atha bud*dha* + + + /// .. raṇāvarjitamanasi praṇate + /// + + + m iva kātarajanasainyam ekapa .e + + + + + /// .. pavanabalabhi .. + + + + + /// .. rāśim āga .. .o + + + + + + /// + + + + .. saṃbhramotphullacak*ṣu*ṣā + + + + + + +
 
-2 nanu svā .. ///
+KalpM : IDP SHT 21/39 n*i*gh*ā*taninadair vvikrośatīva svayam 6 yac caitye bahu*p*u*t*r*ake* ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ khalu śiro gacched itīdaṃ hi tat sarvajñasya subhāṣitaṃ svavagataś cai \_ ^ \_ \_ ^ \_ *7* ///
 
-3 manā .. .. .. ///
+ttam avekṣya prasādajanitanetramukharāgā janaughās tatra saṃ ///
 
-v1 buddhaś. vy. ///
+parapravādinaḥ śramaṇaiś ca brāhmaṇai .. .i yat p*r*atij. ///
 
-2 śirasā p*r*a ///
+\+ .i + + + + + + saṃjñinaś ca tathāgat. + + + + + + + ///
 
-3 vākyāmṛt. ///
+t*īr*thy. + .ṛ + + + + + nārghaṃti prāg eva tatrabha + + + + + + + + \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ puruṣo nigraṃthako durmatiḥ stūpo mānuṣa*mā*trakena khalu \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ *8* \_ \_ \_ \_ ^ \_ \_ \_ n nidāgha iti kathyate tathaiva niyatagranthaḥ sa nigra*nthaka* \_ ^ \_ *9* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ bhaktibhiḥ 10 buddhasya hi prathitadhīdhṛtivaṃśakīrte st*ū*pāḥ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ vindhyapādā iti 11 tas*m*āt .ā .. .. .āṃ .. .. + + + + + ///
 
-KalpM : IDP SHT 21/24
+KalpM : IDP SHT 21/40 /// *ba*huśruto bhikṣuḥ prati*vasati sma / sa* v*i*dhavāyāṃ striyām ut. ///
 
-46r1 _ _ ya iva k. ś. _ _ _ _ _ munir ayam ekapade vasāditaḥ 17 // // māṃsapeś. .. ///
+/// to bāḍham avapravrajatu *ahaṃ bhavato* bhāryā bhaviṣyāmīti ///
 
-2 *su*vastuni kila bhikṣuṇā jīrṇagṛhe kuḍyāntargato nidhir upalakṣitas tena sa ///
+/// .yutpannabuddhitvāt kin nu khalu ka*riṣyāmīti ci*ntām āpede / tad. ///
 
-3 + + + .. .. .o .. .. iti / sa uvāca / ya .e .i ..+ .. + + .. .. + .i .. + + ///
+/// m etat karma k*u*ryām iti / sa + + + + .. ra yathāpita ///
 
-v1 + + + + + + .. ha / // c*i*r*āt* pr. .ṛt. _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *1* _ _ _ _ ^ _ _ _ _ _ _ _ ^
+/// sya pūrva + + + to bhikṣur yadṛccha*yā taṃ* deśam anuprā ///
 
-2 _ ^ te anarthenārthasaṃjñena tena me kiṃ prayojanam 2 dhāryate pūtikāyo 'y*aṃ* _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^
+/// vṛtaṃ yama*rājopa*mam iva rudhirabind*ubhiḥ* siktadeham / ///
 
-3 _ *3* dit*su*s .. n. ^ .ā _ _ _ _ nukrośa eva vā alpecchatāyāṃ yatnena mān nigṛhya ki*m* _ ^ _ *4* _ _ _ _ ^ _ _ _ _ _
+/// tā proktan nāham ekadharmam api *samanupaśyā*my evaṃ laghu ///
 
-KalpM : IDP SHT 21/25
+/// śaṃkām apy asyākariṣyad im*a*m. + + bhavān yāsyatīti ///
 
-47r1 _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ labhat*e* vy*ā*kulendriyaḥ 5 mahecchaḥ saṃkalpavra ^ ^ ^ ^ _ _ ^ ^ ^ _ ^ _ _ _ _ _ ^ ^ ^ ^ ^ _ _ ^ ^ ^ _
+/// ṇālupratigataṃ sa .ā + + bahu vikurute cittat. ///
 
-2 ^ _ _ _ _ _ ^ ^ ^ ^ paśāntiṃ na labhate janas tv alpeccho yaḥ satatam iha tasyo ^ ^ ^ _ *6* ///
+/// śramaṇā vā brāhmaṇ*ā vā* + + .. m āryasatyaṃ na jānaṃti ///
 
-3 /// + sādhu sādhu satpuruṣa tvaṃ hi liṅgagrahaṇam ṛte 'pi bhikṣur ya ///
+KalpM : IDP SHT 21/41; original missing ............... m. sv. katām asya smāra ............ ............ sutulita*ṃ* kuruṣv*e*t*i* / ........... bh. v. .. k. .u ....... śramaṇo na ca māṃsaṃ krī ........... ṣyati / // nikṣiptavya ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ti kiṃcit .a .i \_ .ā ..ṃ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ dātarāt ārya \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ kāmānāṃ gurulāghavaṃ ^ ^ ^ \_ \_ \_ ^ \_ \_ ṣamām 3 ............. ryām anusmṛtya duḥkha ............. *sū*trāṇy anusmṛtya tāṃ tulām e ......... ........... bhikṣum uvāca bhadanta bhada*nta* \_ \_ \_ \_ \_ \_ \_ \_ cādīnavo .i .e .e \_ ḥ hrīkakṣyā*ṃ* buddh*i*tulā \_ \_ \_ \_ ^ \_ \_ \_ 4 ādīnavabhūya ......... .............. taṃ me yad ahaṃ te .ai .......... .ī .......
 
-v1 /// .. pratyādiṣṭo 'smi bhavatā yas tvaṃ lobhapadasthānam api gṛham an. ///
+KalpM : IDP SHT 21/42; original missing /// .y. m. ............ d rājñaḥ saci*v*. ///
 
-2 /// .. tāvirahitasya liṅgamātrakena śramaṇabhāvaṃ pratijānīyā + ///
+/// jñānaḥ krame*ṇa* ....... mānamūrtiḥ k. ///
 
-3 /// + + + ca me bhaktena bhaktakāryam asti ca me piṇḍapā*t*o + + ///
+/// māyamānauttari ...... yāmāsa / kim idā*nīṃ* ///
 
-KalpM : IDP SHT 21/26; original under IDP SHT X 4181 frg. BH
+/// ..... r. ... .i ....... bhāgyāny aho yāva ///
 
-48r1 /// .. pya taṃ rātriṃdivaṃ kisareṇā .i ///
+/// t. .. pracchanne kilbiṣe vyava ///
 
-2 /// _ _ _ _ _ _ _ _ _ _ ^ nāvaśeṣam ṛṣeḥ āy. _ _ _ _ _ _ _ _ ^ _ _ _ ///
+/// vasaktanist*r*iṅśaḥ śārdūlapo*ta* ///
 
-3 /// .. yate 'lpecchatā yogā + + ///
+/// ......... t. ........ ham ādāya prasthito ///
 
-v1 /// pāṇir gṛhṇīṣv eti prasārito _ ^ _ ^ _ _ _ _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *10*
+/// .t. kṣuttarṣaś ca ha .......... ghrāya bhasmamayā ///
 
-2 _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ nenaitad vacanaṃ jitaṃ bhavat*i* _ ^ _ _ _ *11*
+/// .. īti / sa ........... va sthāne ni*kṣ*i*p*. ///
 
-3 /// _ _ _ ^ ^ _ ^ saṃstavatayā śīlādibhi*r* vv. ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^
+/// ........ .e ......... bdham akārya .i ///
 
-KalpM : IDP SHT 21/27
+KalpM : IDP SHT 21/43 kāmaṃ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ puṣpava ^ \_ mokṣaṃ ca śālūka*vat*. + *ta* smāc chīlasahāyena mokṣ. \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ /// m atikramāya prayatitavyam / tadyathānu*śrūya t*e *k*enacid apaṇ*ḍ*ita .. + + /// + + + + .i + t / tac ca taḷākam avatīrya suci*raṃ* + + + + + + + + + + + /// + + durlabhaṃ vinipatitasya mānuṣyatvam ekā .. + + + + + + + + + + + /// + + + + .. .. .. .. .. + .. .. tyu .. .. .. + .. .. .. .. + + + + + + + + + + + + /// + + + + nātyarthadūragāmini kāṣṭhe salile ca \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *1* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ grīvā saṃprāpsyati tadyugacchidram 2 atyartha du*r*labh*o* 'y*aṃ* v*i*n*i*pat*it*. \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *3* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ virāgitā buddhāḥ yuktam idā*nī* m ājñāṃ pratigrahītuṃ daśaba*lasya 4* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ va vidvān na tat k*u*ryāt 5 aṣṭākṣaṇapatitā \_ \_ su .i \_ ^ ṇasamāgamā \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *6* \_ \_ \_ \_ \_ \_ prasaraṃ bha ^ \_ ^ \_ t samāsādya \_ \_ \_ \_
 
-49r1 t khalu sukhaṃ tat sa ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ yāsyat*i* 13 ni _ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ _ _ _ _ _ _ ^ _ _ ^ ^
+KalpM : IDP SHT 21/44 /// + + dustyajaṃ tyajasi ca dra*v*y*aṃ* .r. .. + + + + + + + + + + + + + + + + + + .. y. nm. .. + + + + + + ///
 
-2 ṇadhananidhicchāda _ _ ^ _ _ _ _ _ _ ^ _ _ ^ ^ .. jaṇamater g*ā*traviśrāma _ _ _ _ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ _ _ *14*
+/// lasya doṣo 'pi guṇāvaho bhavatīti .. + + + bahulena bhavitavyam / *tadyathā*nuśrūyate ka*ścit* + + + + ///
 
-3 + + + + + + + + + + + + + + + + + + + + + + + + .. .i // // + + ///
+/// + m abhyāgatas tena ca bhikṣuṇā dvāraṃ ba*d*dh*aṃ* / tatas tena co*r*e*ṇa* prayaccha me dv*āram i*ty abhihita*ḥ sa bhik*ṣur u*vāca* ///
 
-v1 /// + + + + + + /// .. s. t. c. + + + ///
+/// taṃ praveś*aya* yad ihāsti tat te dāsyāmīti / tena .. + + + praveśitaṃ tata*s tena bhikṣu*ṇā tac corasya .. ///
 
-2 yad*i sa*ntuṣṭ*i*p*aramaṃ dhanaṃ* /// haṃ daridro 'bhimatas tava / .. ///
+/// laṃ kāṣṭham *ā*dāya d*v*āram avamuc*y*a *sa* bhikṣus .a + + + + nān nirgamya tat kāṣṭh. + + + + pāṇibhyām atisa ///
 
-3 darid*r*aṃ paṇḍitā .. /// r api lokadaridr. + + + .. ///
+/// .. / tataḥ sa cauraḥ prāṇaparityāga*bha*yabhīta .. + + + + .inā buddhaṃ śaraṇaṃ ga*cchāmīty uvā*ca tatas tena bhik*ṣuṇā* ///
 
-KalpM : IDP SHT 21/28; cf. Divy 384
+/// *dharmaṃ śaraṇaṃ gac*chāmīti / *tataḥ sa* coraḥ prāha dharmaṃ śaraṇaṃ gacchāmīti + + + + bhikṣuṇā tṛtīyaṃ + + + tvābhihitaḥ kathay. ///
 
-71r1 /// nyāyyam itaḥ ś. + ///
+/// .. vat ko nu jānīte kati śaraṇagaman*āny a*yaṃ bhikṣur vvakṣyat*i* .. kati ca mayā *lag*uḷaprahārā .. ///
 
-2 /// rāsāre .. ///
+/// + śanaiḥ saṃghaṃ śaraṇaṃ gacchāmīty ukta + + + na bhikṣuṇā tasmād ban*dhanād vi*mucya gacchedā*nīṃ* ///
 
-3 /// mbhe 'vabha ///
+/// + .. krameṇa svasthibh*ūt*o .. .. .. + + + + + + + + .. + + + + + .. ..ṃ .o + ///
 
-4 /// + ty.ḥ kāya ..ṃ ///
+KalpM : IDP SHT 21/45 /// prahāreṇa sa coro niṣprā .. ///
 
-v1 /// + + .. prati śr. .ṭh. ///
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ ^ payā śaraṇāgamanaṃ ca ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ *1* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ samabhaviṣyam 2 etat tasya ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ bhaṃte munau sūkṣ*m*aṃ hetum a \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ *3* ///
 
-2 /// paśyati 1 + ///
+KalpM : IDP SHT 21/46 /// .. śatrur bhadantena cīva*r*. + /// + + + + + + + + ///
 
-3 /// d iman ni .i ///
+/// .. d aśanin nivārayati ghor. /// + + + .. suhṛt prā .. ///
 
-4 /// // sakleśā + + ///
+/// .. haṃti nanu priyaṃ kuru*t*e + /// .. vihate sasyaṃ kṣetre ///
 
-KalpM : IDP SHT 21/29
+/// + so hi devadattasya + + /// + .. laṃ na babhūvot. ///
 
-80r1 /// m iva tārāṃ śriyā d. ///
+/// + lābhasatkāraḥ .. + /// + .. pi sa me .. + ///
 
-2 /// gamya vigatāmarṣo 'py a ///
+/// + + + + t. yalomacchavi + + + /// + ś chinatti nṛṇ*ā*m + + ///
 
-3 /// kāmadhātvīśvaro 'pi māro ///
+/// + + + + k. padasthānaṃ saṃgaṇi + /// + darpapramādatṛṣṇ*ā* .. ///
 
-4 /// pipīlikā mandare ///
+/// + + *sa*tkārasaṃjñitaṃ śatrum ā .. + + + /// r na syād ayam iha .i + ///
 
-v1 /// . tasy. gaṇikādārikā ///
+/// + + + niramate śamatyaktaś cāy. + + /// .. + + yatir iti .. ///
 
-2 /// // ehīti te na kathita ///
+/// *tadyathānu*śrūyate sthaviramau*dgalyāyan*. /// + + + + + + + + ///
 
-3 /// 11 tatas tā gaṇikā ///
+KalpM : IDP SHT 21/47 + + /// + *s*th*a*viramaudgalyāyane + + /// + .. d anayos ta .. + + + /// + + + + + + + *ta*ta sthaviraśāradvatī*p*u*t*r*eṇā*nuy*u* ktaḥ + /// + m ekasyānāpānasmṛtir a*parasyāsthisaṃ*jñā mayopa*d*i*ṣṭā* + + /// + + + + .. .. t*ataḥ* sthaviraśāradvatīputreṇoktaḥ ko 'tra kasmā*t* /// tataḥ sthaviramaudgalyāyanenoktaṃ *yasyā*nāpānasmṛ*tir upadiṣṭā* /// + + pravrajito yasya *p*unar asthisaṃjñopadiṣṭā sa suvarṇa *kāraḥ* /// *śā*radvatīputreṇābhihitaḥ /// + + ya eṣa *ānāpānasmṛtiṃ bhāva*yati so 'sthisaṃjñāṃ bhāvayatu yaś cāsthisaṃjñāṃ bhāvayati + + /// + + + + + + + + + + .. + /// + + .. + + /// + + + .. .e + .e + + + + + + + + + + + + + + + + /// + + + + + + + + + + + /// + .. + + + ///.. .. .. + .dh. + + y. + + + + + + + + .. + .. .. .. ///
 
-4 /// bisapratānasadṛ*ś*. ///
+\+ + + + /// ^ \_ ^ \_ \_ \_ \_ *upa*d*e*śo 'yaṃ ś*ī*ghra*ṃ* s*a*phalasaṃ ^ \_ *1* svagoa*re* ^ \_ \_ \_ \_ \_ *bhāva*yati kriyām agocare tu bhramati matsyaḥ sthalagato yathā *2* śuklāni va*strāṇi* ^ \_ ^ \_ \_ \_ \_ taṭasthāny upalakṣitāni śai \_ ^ \_ \_ ṇa ca me ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ praviṣṭā 3 s. \_ .i nāḍīpavanānusārāḍ ucchvāsa niśvā*sa* ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ gato mahātmā sarvaḥ khal*u* .e ^ ^ \_ balīyān *4* \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ .. .o .o .. ..ṃ na svayaṃ dhārmyaṃ cakram anupravar*ta* ya*t*i \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ hi yoganītividu*ṣo dharmasya senā*pater vvākyai*ḥ* \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ tāv iti 5 // /
 
-KalpM : IDP SHT 21/30
+KalpM : IDP SHT 21/48 /// + + + + + *kā*ṣāyaprāvaraṇaṃ raktacandan. .. + + + /// + + .r. .. d. d. .. + .. ni / vakṣyate hi / // ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ ^ \_ ^ ^ ^ \_ ^ \_ ^ \_ ^ \_ ^ \_ \_ bhrav*i*daṣṭamaṇḍalaḥ śa*śī pra*sannāṃśur ivodi \_ ^ \_ *3* /// *bha*gavaṃtam ālo*kya* pramuditamanā d. + + + .. .. + + + + + + + + + + + /// ṇi prahlādayati kiṃ punar manuṣyabhūtānāṃ vakṣyate hi */ //* \_ \_ \_ \_ takāntan te bh*ā*janaṃ śa ^ \_ ^ \_ \_ \_ pratiniviṣṭānāṃ prahlāda \_ ^ \_ ^ \_ *4* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ paśyaṃti dehinaḥ tatra tatraiva sajjante harṣaniścala*locanāḥ 5* dīptaṃ dedīpya*te* bhūyo gātraṃ te varalakṣaṇaiḥ anupākruṣṭacāri*tra* \_ \_ \_ \_ ^ \_ ^ \_ *6* ///
 
-86r1 _ svam a*pa*rīkṣakaḥ 2 as .i _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ sīdati 3 tataḥ sa citrakaro 'śvārūḍho harṣeṇa kaṭakābhy*ā*ṃ *sva*
+\+ + + + na tam ābhara*ṇā*ny aśobhayaṃta vyapanīta ^ ^ \_ ^ .. .. .āśe \_ r. ^ \_ r hi sa lakṣaṇābhidhānaiḥ *saha*jair ābharaṇai ^ \_ ^ \_ \_ *7* ^ ^ \_ ^ ^ \_ ^ \_ ^ .. \_ ^ ^ phullai staba*kair a*śokavṛkṣaḥ bhuv*i* bhāti tath*ā* ^ \_ ^ \_ s. sa mahātmā ^ ^ lakṣaṇair jvaladbhiḥ 8 yath. + + + // maṇ*i*bhi*r* vv. + + + /// ti sugata tava gātram idaṃ varalakṣaṇaiḥ kham iva ni + + + + 9 yathā cā .. // lāvaṇṇapuṇṇapattaṃ jananayanarasāyanaṃ pa .. \_ \_ \_ \_ \_ \_ \_ taṃ vinayasamuttejitasirīraṃ 10 ko nu katatthasa \_ \_ ^ .. jjhavijjhapitadosa \_ \_ \_ ^ samāpaṇāṃkasobhā pa \_ ^ \_ \_ ^ \_ \_ \_ *11* /// + pam evāścāryasaṃmata + + tu samaṃtabhadra + + + + + vakṣyate hi / // .. + te kiṃcid vākyaṃ ya .i \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ \_ praspandas tanur api sa te \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ hānugraha \_ ^ \_ \_ *12* \_ \_ \_ \_ ^ ^ ^ ^ ^ \_
 
-2 *laṃ*kṛtatanur gṛhaṃ gata + + /// .. tā tatas tena bhartrā procyate dehi dvāram aham karṇa iti sā
+KalpM : IDP SHT 21/49 \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ a \_ \_ \_ cakṣuḥ paramanibhṛte \_ ^ \_ dhir na kiṃcit saṃ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ *13* /// + + + . *a*calendr*i*y*air* bh*i*kṣu*bhir a*nupari*vṛtam a*vekṣya prītamanā babh*ūva vakṣya*te hi // śānte*ndr*i*y*. ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_t bh*ā*ty *e*ṣa śākyavṛṣabhaḥ k*ana*kācalābhaḥ sāndhyair ghanaiḥ par*i*vṛtaḥ śaradīva sū*ryaḥ 14* ///
 
-3 *bra*vīt kutas tavāśvo 'yaṃ + + /// _ _ _ _ ^ _ _ _ _ _ _ _ ^ kīryate tasyāyam aṃkuro jātaḥ phalam anyad bhaviṣyati *4*
+/// na me saṃsargayogyo bhagavā*n* i + + .. .i + + thā prasthitas tasyedā .. + + + + + + + .igantum ayogyo 'smīty a .. ///
 
-4 .. .. k*ṣ*etre śa .au .. + + /// + + + + + .. + + _ _ _ ^ .. taṃ mahāphalam i*t*i
+/// + + ṇyaḥ pūrva*ka*rmabhir evaṃ .. + + + + + .. m anena nīcena ka + + + + + + + + + + sarvasatvābhigamanī*ya* ///
 
-v1 _ ^ _ _ muni*ḥ* .th. _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ .. ^ .ṣ. _ .. _ .. _ _ ^ ^ _ ^ _ phalam api pretyānya*d u*
+/// + + + .. dahyate me *h*ṛdayam / + /// .y. ktaṃ lokaiḥ sāmaraki + + + + + + + + + /// .. prāpya yo 'ha*m* evaṃ vim. ///
 
-2 *tpa*tsyata iti / // // /// + prasādāya vyāyamitavyaṃ tadyathānuśrūyate tamasāvane ki*la*
+/// *bha*gavān buddhaḥ sarvasatvasamapraṣṭa + /// + .. + + + thas tenaivābhiprasthito + + + + + + t. y. + /// .. kaṣ*ṭ*am ita eva bhagav*ān* . ///
 
-3 *paṃ*cavarṣike vartamāne /// *ma*hājanaṃ ca pradānābhim*u*kham avekṣya jātaprasādā kim ahaṃ saṃ
+/// *ba*bhūva hā hato 'smi mandabhāgyaḥ pū*rva*duścaritena tāvad iyam īdṛśī mam*ā*vasthā yadi punar ni .. + /// + + + + + + + + + ///
 
-4 ghāya dāsyāmīty utpannai /// taprasādā saṃgham abhigatā tatra ca saṃghasthaviraḥ +
+/// + + + + .. div*y*aiś *c*an*d*anac*ū*rṇa*puṣ*pavik. \_ .*a*bhyarcyate daivatair bhūmi \_ ^ ^ \_ praveśasa*maye* \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ṣa ^ ^ \_ \_ grāgrahastaḥ kath*am 16* tat kim idā*n*ī*m* /// + + + + + + + + + ///
 
-KalpM : IDP SHT 21/31; cf. Divy 432
+KalpM : IDP SHT 21/50 /// + + + + + + + /// \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ ..ḥ pauraiḥ kṛtāṃjalipuṭ. ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *17* /// .. tsṛjyānyāṃ rathyāṃ yāsyāmīty atha y. /// y*e*na n*ī*th*ir* gaccha + /// + + + tatas tathāgatasaṃsargaṃ /// harataḥ sasaṃbhra*m*. /// + + + + + t. khal*u* yā .. + + /// + lama + + + /// + + + + + + + + + + + /// *rath*y*ā*mukha .. .. /// + + + + + + + + + + + /// *bhaga*vān asamāptabhikṣ. /// \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ bhraṣṭam ivāmedhye \_ \_ \_ \_ ^ \_ nakaḥ 18 a \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *19* \_ \_ \_ \_ ^ \_ \_ \_ \_ ratāṃ ca parīkṣate viraca \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *20* /// atha saṃvṛtaṃ rathyāmukham ave .. .i + + + + + + + + + /// ḍavaśād bhūmim abhi + + + +
 
-103r1 *ma*ma paścimam y*athā saṃghaga*tā me 'dya vistīrṇā dakṣiṇā bhavet ///
+KalpM : IDP SHT 21/51 /// + + *vā*sukiprabhṛtīnāṃ nāgānāṃ viṣam aviṣaṃ syā*t* . /// + + + na gṛhāṇi kṣe + + + + + + + ///
 
-2 ca bhikṣuṣu aśoko rājā .i ///
+/// + + .. kuta*ḥ* // bhindyād idaṃ jaladadurdinam unnataṃ *ca mattadvipe*ndrakalilaṃ dviṣatāṃ ca sai*n*yam sa*r*va*jña* \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *8 cī*n*a*r*ā*jakumārasya tām ātmanaś cakṣur.i + /// .. pramuditamanasaḥ pūrvam eva ca sa + ///
 
-3 sārya tad ardhāmalaka ///
+/// *ca*kṣur vviśuddhaṃ / sedānīṃ māṃsacakṣuṣi prajñā + /// + ddhe / buddhavacanamāhātmyavismitaḥ prāha \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ /// .i .. ś*r*ot*r*ābh*y*āṃ yan *m*ayā sād. \_ \_ cakṣur vvai \_ \_ ^ \_ \_ ^ śuddham 9 \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ naratnā*ṃ*ja*nena* svāsthyan nītaṃ hy adya cakṣurdvaya \_ *10* \_ \_ *śā*kyamunau janaḥ *sah*ṛdayaḥ ko nāma moh. ^ \_ \_ \_ \_ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ ^ ^ \_ ^ tair mṛdupadair vvākyaiḥ kṛtānugrahaḥ m. \_ \_ ^ ^ \_ ndriyaṃ kṛśamatir mleccho 'pi saṃbudhyata iti 11 ///
 
-4 *bh*āgyacchidram avek*ṣya* ///
+/// + .ī .. bhir avetya prasādāya praya*titavyam /* tadyathānuśrūyate rājñā kila kaś*c*i .. ///
 
-v1 *da*ttam idam ām*alakasyārdhaṃ* ///
+/// + + s tad upagamya caṇḍālasyājñā dattā vadhy. /// *pu*r*u*ṣa iti / sa ca + + + .. + .. + + + ///
 
-2 *eva*m uktaṃ hy etad bhagavatā ///
+/// + + .o rājaśāsanam atikramasīti coktaḥ /// + + + .itāḥ khal. .. + + + + + + + + ///
 
-3 jaṃbudvīpeśvaro bhūtv*ā* ///
+KalpM : IDP SHT 21/52 sarvajña iti viśr*utaḥ* \_ \_ \_ \_ ^ \_ \_ mi sarvasatvānukampakam 6 yeṣāṃ ca \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ m avaiti buddhaḥ \_ \_ ^ *tīr*thakagaṇai *r a*navāptapūrvo yo \_ ^ \_ ^ ^ ^ \_ ^ gato jinena 7 sa bhagavaṃtam upasaṃkrāmya dakṣ*i*ṇajānumaṇḍala*ṃ* pṛth*ivyāṃ* + /// *pu*ṭaḥ prāha / // dīkṣā smṛtā yadi ^ varṇacatuṣṭayasya \_ \_ ^ *ni*r*vṛ*tisukhaṃ yadi madvidho 'pi sādhu prajāhitasamudyatasarvabhāva pr. \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ pamānaḥ 8 tataḥ parama*kāru* ṇiko bhagavān buddhaḥ śata /// + kāśenojvalacakrabiṃbālaṃkṛtamadhy*e*na tanutāmrav*i*malajālāvaga + /// + + + ṣu natam āśaya*ṃ* bhadrak. + + v*i*śeṣaṃ śi + .i + + .i + + ///
 
-4 tāni pratyādiś*ann* i*va manā*ṃ*s*i *pṛ*thagjanānām 13 atha te bhi*k*ṣ*avaḥ* ///
+\+ + *pravra*ja vatsa visrabdhan nāsti tathāgatasya dharmeṣv ācāryamuṣṭir na prāde .. /// + + + + + + + khyaṃ na saṃba + + + .. sanaṃ na p. .. + + + /// + + + *yo*gakṣemakaro hi mayādhigato mārgaḥ sarvapaṇyaś ca mayāyam a /// + + + + + + + śāstraṃ jāti .. + .. tra vibhavān avekṣate /// + .. hāsaraś caturṇāṃ varṇānāṃ viśuddhim āvahat*y* ayaṃ dharmavinayaḥ paśya .. /// \_ \_ ^ \_ ^ ^ ^ \_ na tṛṣā*ṃ* cchinatti keṣāṃ gṛ*he* ṣu timiran na nihaṃti *dīpaḥ sarva*jñaśāsanam upetya ca ko manuṣyo nyāyapravṛttamatir arcchati nārthasi*ddh*i*m 9* \_ \_ ^ \_ ^ ^ ^ p*i*ttaharī dvijānāṃ śūdrāṃs tu pi*tta v*ihatān na vimocye*ta* \_ \_ ^ \_ kṣayakṛto 'pi bhaved viśeṣo dṛṣṭād adṛṣṭa ^ ^ .ā ^ ^ ha kṣamaṃ hi 10 yasmāt .. vātakapha pittavighātakṛ .i \_ \_ ^ \_ ^ ^ ^ \_ k*r*iyate viśeṣaḥ rāgādidoṣam aśa \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ viśeṣaḥ 11 y. + + + + + +
 
-KalpM : IDP SHT 21/32
+KalpM : IDP SHT 21/53; frg. 4 missing (in italics) + + + + h. t. n. .. .. ṣ. + + + + + + + + + + + /// + + + + + + + + + + + .ṛ + + + + + + /// *.......... jana .......* + + + pravrajiṣyasi v. + *pra*vrajiṣyāmīty āha + + /// + + + + + + + .. sitajaladharavaragok*alaviṃ*k*apa*rabhṛtabhṛṅgarāja .. + /// *........ muravaduṃdubhibrahmasvaro .........* + + + śrotramanasī samabhiprahl*āday*. /// + + + + + + *e*hi bhikṣo cara brahmacarya*m iti* ehīti coktaḥ sa tathāga*tena muṇḍaś ca kāṣāyaparītadehaḥ sadyaḥ pra śānte*ndriya eva tasthau nipacchito buddhamanorathena 13 atha khalv ehibhikṣukadharmi*ṇy upa*saṃpanne tatrabhavaty upāli*ni* ///
 
-104r1 /// sya paścimaṃ dā*na*m iti / kim idam upanītam evam. + /// + asārakebhyo bhogebhyaḥ sāram āde + + + + + + + ///
+*..... bhadrikaprabhṛtayaḥ .......* + + karmaṇopasaṃpadya bhagavaṃtam abhigatās tato bhagavatābhihitāḥ kriya + + + + /// + + ..ṃ pādavandanam iti / /// *............. ṣmāśvaji .........* /// .. ṣv āyuṣmati copālini pratyaṃtāvasthite / bhadrikaḥ śākyarājā vṛṣabha .. + + + + /// *śāk*y*a*putrāṇām agrataḥ pray. /// *....... śākyā bhikṣū ........* /// + copāliparyāyam āgatās ta āyuṣ*m*aṃtam upālinam āsādya malayagiri /// + saṃkaṭapratihatā iva sā*garormayaḥ pratinivṛttāḥ kathaṃ n. ..........* /// + bhṛśavivṛddhayaśasīkṣvāku .. /// + + + + + + yasaṃskārābhisaṃskṛtapū .. /// svasya paricārakasya śūdra + ///
 
-2 /// .. dātā bhava*t*ī*ti* // // utsiktajanāvadhīrito .. /// c. s. ślakṣṇaḥ pratyādeśa ity ucyate / tadya*thānuśrūyate* ///
+*....ijasya nāpitakulotpannasya ........* /// + ti / bhagava*tābhi*hitāḥ k*r*iy. .. + /// + + + + + + śāk*y*āḥ prāhur bhagava*n* . + /// + .. yam iti / bha*gavān āha* /// *mānaprahāṇāyāyaṃ dharmaḥ ........* /// .. kyāḥ pā .. + + + + + + + + + /// + + + + + + + + + + + + + + + + + /// + + + + + + + + + + /// *............... .i ś. .....*
 
-3 /// *u*tsave nimaṃtritas tena mālā lab*dh*ā .. + /// .ā baddhavāṃs ta .. /// + + satā kathi*ta*ṃ .. + .. vān imāṃ mālāṃ .. ///
+KalpM : IDP SHT 21/54 /// .. vadhāraṇa + ///
 
-4 /// + + + + + *upā*sakaḥ p*r*āha + + + + /// .ā .. .. + + + /// .. māṃ mālāṃ .. + + + + + + + + + + ///
+/// .. yāmi pa*r*v*atān* ///
 
-v1 ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ ṇa sukham . ^ _ *1* _ .y. śc. _ ^ _ _ _ _ _ _ _ ^ .īpsitam _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *2* _ _ _ _
+/// .. yagrahī .. ///
 
-2 ^ _ _ _ _ .y. .e .e ^ mām aham sudurlabho h*i* kr. _ _ s triṣu lokeṣu _ ^ _ *3* _ _ _ _ ^ k. so 'yam alpe*na ba*hu labhyate _ _ _ _ ^ _ _ _ _ _ _ _
+/// py uktam / // a .. ///
 
-3 ^ _ ^ _ *4* mālāṃ viśuṣkīm iva rājalakṣmīm utsṛṣṭa _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ grahitāṃ ca mālāṃ yo baddhavāṃś cetasi vi ^ _ _ *5* _ _ ^ _ _ ^ ^
+/// r vviśīrṇaḥ 6 + ///
 
-4 _ ^ _ _ stūpāya dās*yā*my abhigamya bhaktyā .e _ ^ .ā _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ . daridraḥ 6 eṣa sa krayakaśre _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^
+/// .. viluḷitaṃ ci .. ///
 
-KalpM : IDP SHT 21/33
+/// vahayoyaṃtra + ///
 
-105r1 /// + + + + + + + + + // // māyākāravikr*ī*ḍ*itavat* skandhān*āṃ* kr*i*y*ā*m upadhārya .. + + + + + + + + + + ///
+/// .. sūryavarmā + ///
 
-2 /// + + + + + + + + saṃghabhaktam akarot sa bh. .. + .u bhikṣuṣu śevālalatām ād*āya* + + + + + + + + + ///
+/// ś cittam utpā*d*i + ///
 
-3 /// saha prāka .. + + + cacāra / tatas te bhikṣavo vigarhanti sma ko 'yam ah*r*ī .. + .i tatas tena māyā*kāreṇa* ///
+/// .. vṛddhatara .. + ///
 
-4 /// nām / tatas te *bh*i*kṣavaḥ prā*huḥ śreyo 'smābhir viṣam *u*pa + + + + + + + .. .. .īdṛśas. + + + + ///
+KalpM : IDP SHT 21/55 jayamitro ///
 
-v1 /// .ovāca / naiva + + + + yogena mattaḥ parituṣyanti na pratigh. .. /// *ki*m *i*dānī*ṃ* karavāṇī*ti* ///
+d bhaktatarpaṇ. /// .. tha vṛtte pariveṣe so 'm*āt*y. + + + ///
 
-2 /// + yāṃ pratisaṃ + + + + nataśirāḥ saṃghāya praṇipatya tāṃ śaivālalatām ādāyedam u /// + + + + + d. .. ///
+vṛttaḥ pari .. /// .. kuto 'tra prasādo ya eva teṣāṃ bhi ///
 
-3 /// + + + + + + + + + + rśitā paśyantu bhadantā .. .. t tad āyuṣmadbhir abhīkṣṇaṃ śru /// + + + + + + + ///
+stha .i + + /// + + + + .. pāṇibhyāṃ pidhāyovāca ///
 
-4 /// + + + + + + + + + + *ni*rjīveṣu skandheṣu vijā + + + .. + + + + .. .. ty apy anta /// + + + + + + + ///
+\+ + + + + /// + + + + + + .. + .. + .. .. ///
 
-KalpM : IDP SHT 21/34
+taca + + /// + + + + .. k*a*lyāṇ. .. s. v. me ///
 
-106r2 _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ jñābhiḥ tāvad yāv*an* n*e*d*aṃ* vastu prapar*ī*kṣyate vidhivat 2 _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ _
+vijñāyam. /// + .. + .. m ākhyātāḥ na ca śakya ///
 
-3 _ _ _ _ _ _ *ci*tram idam i _ ^ _ _ _ 3 nehāsti strī na pumān nirjīvāḥ sarva eva saṃskār*āḥ* _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *4*
+satpuruṣo /// \_ \_ \_ \_ garbhāḥ pracchannā nopalakṣ*y*an*t*e 4 ///
 
-4 _ _ _ sarvajño māye _ _ ^ _ ^ _ _ _ citrataram indra*j*ālād idaṃ hi ^ ^ .a ^ _ _ _ *5* _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _
+ti ca saṃ .. /// .. s. y. .. .. .i .. .. + + + + ///
 
-v1 _ _ _ ^ ^ mapravṛttikara _ _ _ ^ _ _ ^ _ kurvat prekṣya kaḍeba*raṃ* bahurasaśliṣṭ*o*pacārākr. _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ *6* ^ ^
+KalpM : IDP SHT 21/56 /// + + + samutpanno devatābhir api c*ā*vadhy*ā*t*ā*s t*ad*vṛttāntābhijñāiś ca puṣpair dhigdhigvādenāvakīrṇās teṣāṃ ///
 
-2 ^ ^ ^ *kaḍe*baran nāma _ _ ^ _ _ ^ _ sthyādikānāṃ samūho gaṇaś caiṣa niścetanaḥ pava ///
+/// .. kṛtāṃjalayaḥ praṇipatya vijñāpayema // tava vacanam atikrāmya tribhavaguro roṣarākṣasāvi*ṣṭāḥ* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *13* \_ \_ \_ \_ kṛtvā pu*na*r apy ājñāṃ prayaccha kāruṇika atyūrjitāṃ ca tāvac chṛṇu pratijñāṃ tva \_ \_ \_ *14* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ ājñāpa*yi*ṣyasi *na* te vacanāni vilomayiṣyāmaḥ 15 atha teṣāṃ bhikṣūṇāṃ ci + + + ///
 
-3 + + + + + + + + + + + + + + + .i .ohā .. .. .ir.ā .. + + + .. + + + + .. + ceṣ*ṭ*ā .i ///
+^ ^ ^ \_ \_ \_ r. i \_ \_ \_ \_ ^ ^ kārya eva satataṃ te .āṃ ^ \_ *nugra*haḥ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ t. \_ trā ^ \_ *16* + + + .. bhagavāns tṛṇasaṃstarād u*t*th*āya* + + vārāmam. .. .. + + + ///
 
-KalpM : IDP SHT 21/35; for additions see p. 191
+/// *kṛ*tāṃjalayaḥ *procu*ḥ // aho 'tikaruṇātmako 'yam ṛṣipuṃgavo yaj janaiḥ pramādam a ^ \_ ^ \_ ^ ^ ^ \_ ^ \_ \_ ^ \_ ^ \_ ^ ^ ^ \_ ^ \_ ^ ^ ^ \_ ^ \_ \_ dhanaḥ ka*daś*v*a*m api sārathir damayatīti saṃcintayan 17 tato bhagavān kauśāṃbeyā .. + + ///
 
-107r2 /// *tadyathānuśrū*yate rājñ. + + + + + + pratilabdhāyāṃ *ś*r*ad*dh*āyā*m ahany ahan*i* + + + gṛhe pari ///
+/// + m upetya bhagavataḥ pādayor nipatya kṛtāṃjalayaḥ kathayitum ārabdhā vayaṃ hi kalahabhaṇḍanābhi ///
 
-3 /// + + + + + ś. ke viṣayār*ā*matām *e*va str*ī*ṇā*m a*v*e*tya dānakathāṃ svargakathāṃ ca kurvanti sma / atha ka ///
+/// + i *saṃ*ghabhedāya ca pratipannāḥ / .. .ādh. . *bhaga*vāṃs tān dharmān upadiśatu ye dharmāḥ priyakāriṇaś ca ///
 
-4 /// + + + + + + + + + + .i + + + + + *dhā*rma*ka*thikam uvāca + + + + + + + .. .e .. .. .. .. ///
+KalpM : IDP SHT 21/57 /// t. bhavasi .. /// r iti / sa punar *e*vaṃ vijñāpayitum ārabdhaḥ evam apy ah*an* n*a* + /// rtum iti sū + /// + bhojanasya /// + + m / āyuṣm*āṃs t*u bhaddālir bhagavataḥ *sāṃ*tikād apakrāmya paraṃ vrīḍam āpanna /// yāmāsa // pr. \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ me katham iva ca mayā \_ taḥ sa bhūpradeśo 'dya na viśīrṇaḥ 3 rakṣāṃsi piśācāś *ca* \_ ^ .i .ā .o ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ haṃty ahaṃ tu pr. \_ \_ \_ *4* ^ ^ ^ ^ ^ ^ \_ \_ \_ ^ taṃ vābhaviṣyat krimibhir apahṛtaṃ vā pāṃsubhi \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ \_ damātravyapa \_ *5* + + + + + + + + + + + + + bhūtas *t*ena traimāsena na śaśāka bhaga + ///
 
-v2 /// + + + + + + + + + + + + + .. + .. .. śāsan. + + + + + + + + .. m. .r. t. .. th. .. ///
+/// + yā dahyamāna .. /// + + + + + + prāhuḥ // idaṃ cīvarakam ādaya kriyate loka \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ ca 6 tadada ^ ^ ^ \_ ^ \_ ^ ^ ^ ^ ^ ^ \_ ^ \_ ^ \_ḥ gurujanaparitoṣakāṅkṣiṇaḥ śramama ^ ^ ^ \_ ^ \_ ^ \_ *7* /// ^ \_ \_ \_ \_ \_ ^ ^ .. ṇamatitvān na gaṇitaṃ parityaktā lajjā sadasi vi*vṛ*tā me capalatā na dṛṣṭo dhik ch. \_ ^ ^ ra iti nā \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ ko vivadit*um*. \_ \_ ^ ^ ^ \_ *8* /// + + + brahmacāri*bh*ir uktaḥ prasādaya bhagavantam iti sa uvāca // mamāpi + /// *au*tsukyaṃ prasā + ///
 
-3 /// .. gṛhītaṃ jīvitāt sāraṃ kṛtaṃ buddhasya śāsanam 1 yadīdānīn narapatir jīvite prahari*ṣyati* ///
+/// .. .. mas. a .i /// cuḥ vītasarvās*r*avasyopasarpataḥ kas *t*ava viṣāda *iti sa uvā*ca / // + + ///
 
-4 /// *ka*ṇṭhe baddhvā r*ājñaḥ pādayor nipa*tyovā*ca* kṛtā + + + haṃ devas. + + + + *a*dya t*v*adīy. ///
+KalpM : IDP SHT 21/58 /// sahāmi tena yad iha pr. .. + + ///
 
-KalpM : IDP SHT 21/36
+/// va niścaya iti so 'bra*vīt* ///
 
-108r1 tājña vidhūya _ _ m yātāsmi _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ .y. m 3 auduṃbaraṃ nṛvara puṣpam iva pra _ _ _ _ ^ _ ^ ^ ti janma katha*ṃ*c*id*. _ _
+/// + sa pariṣadgataṃ bhaga*vantaṃ* ///
 
-2 tasya trilokamahitasya ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ *4* _ k*l*eśavadhyapaṭahaḥ suralokasetu _ _ ^ _ ^ ^ ^ _ cchrutivaṃcitānām
+/// .ṛśaṃ kṣāmākṣasya kṣudu .. + ///
 
-3 saṃsārabandhanapalā ^ ^ _ ^ _ _ _ _ ^ vas tad iha ko na bhajeta vidvā*n 5* janmāntare nanu subhāṣita _ ^ _ _ _ _ ^ _ ^ ^ ninā jagato .i _ _
+/// vihatam abhavi + + ///
 
-4 _ ṣṭaṃ śarīram iha śaila ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ taṃ .i ^ lo ^ _ _ *6* _ _ ^ piṇḍakadalītar*u* _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _
+/// bhaddāle iha syā .. + ///
 
-v1 _ _ kṣaṇārtham iha pūtikaḍeba _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ . mukhaḥ syāt 7 kṛtv*ā* k*uṃcanasaṃ*prasāraṇagatapra*vyāhṛtaprekṣitaṃ* _ _ _ ^ ^ _ ^ _ ^ ^ .. .b. _ _ ^ _
+/// d anyeṣāṃ bhikṣūṇām ā + ///
 
-2 ceṣṭitam kāyo 'yaṃ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ṭanājarjaro dhārāklinnaviśī*rṇa*pustaracanābiṃbākṛtiḥ svapsya*ti 8* /// h. tā īdṛśena vy. + ..
+/// ti / evam āryasatya .. ///
 
-3 na dharmaṃ śrutvā kas tvayā guṇ. /// _ _ _ _ _ _ _ _ _ _ nareśvara guṇānām śṛṇu cāva _ ^ _ _ *vi*pulām utpādaya*n*
+/// m mohapuruṣa tadā ceta ///
 
-4 prītim 9 _ r. i ^ parapra _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ _ _ dvāraṃ paryaṃtakṛtaś ca saṃsāraḥ *10* /// + + yasmiṃ*s* .irli
+/// pratyayo jātaḥ mā .. ..///
 
-KalpM : IDP SHT 21/37
+KalpM : IDP SHT 21/59 sthaviraś ca bhikṣur yadi na kṣī .. ///
 
-109r1 /// .ṛ .. .j. + bandhanakalile ///
+tasyāsravakṣayaṃ vadati .. ///
 
-2 /// kāyaḥ sarpakaraṇḍa i .. ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ ///
+to nāpaśyata iti / + + ///
 
-3 /// _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ ghātopamās tṛṣṇā cogra ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ ///
+naś ca nājānato nāpa + ///
 
-4 /// + + + .i .i śās. .. + ///
+\+ .ān iti vipratipanna + ///
 
-v1 /// + + + + + + .. n*ir*vṛt*i*m. ///
+\+ *p*rayatitavyam / tadya*thānuśrūyate* ///
 
-2 /// + tvayā sastrībālavṛddhasya l. ///
+nuyātreṇānugatas tūrya + + + + + ///
 
-3 _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ ti vākyaṃ te munipuṃgava ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _
+rāśir asthiro babhūva + + + + + + ///
 
-4 /// .i + + i + svi na ca na ś. ///
+tphulladṛṣṭiḥ kaṣṭam ida + + + + + ///
 
-KalpM : IDP SHT 21/38
+.. tam iva diśaḥ kṣipamā + + + + + ///
 
-111r1 ^ _ ^ ^ ^ _ _ proktadharme tvayi ta _ _ ^ ^ ha prasanna ^ ^ _ _ _ ^ _ _ ^ _ *26* _ _ ^ bhṛtyavihatapraṇayāḥ pra _ _ _ _ ^ _
+KalpM : IDP SHT 21/60 + + + + + /// + + + + + cana*m a*nudhāvaṃti g. /// + + + + + + .. ravivaram anu .. /// pādapalatā .ai /// .. ṅg.ḥ rājā vicārayituṃ pravṛ*ttaḥ* k. + + .. + /// .. gaṇayitvā .. *kiṃ* svit samīpa /// + + + + .. kūṭam āplutya vrajāmī*ti* /// topayā .. + + /// iṃ .āme kṛtvā sukṛtaṃ syād iti vi .. bhūto 'bhavat. /// .. rśvaḥ pavano + + + .. .. + + /// + + + + *u*llikhyamānamastaka + /// + + mya pradhāvita eva / tataḥ sa *rā* jā kaṇ*ṭh*ak. + /// + bhadrav. + + + + /// + ṣṭanaḥ parvatapāṣāṇodgha + + ///
 
-2 ^ ^ ^ _ ^ ^ _ ^ *śā*kyāḥ yeṣāṃ subh*āṣitarasā*yanabṛṃhitāni strīṇā*ṃ* mahī ^ ^ ^ _ ^ ^ _ ^ _ _ 27 tasmāt satatam eva gaṃbhīrak. + + + + +
+/// *hasti*pakam *u*vāca // pra .. + + + ///
 
-3 + + + + + + + ty adhigama iti .. // *saṃ*g*ra*ha*ḥ* // karṇaḥ kanyā yakṣo _ _ _ _ ^ _ ^ _ _ _ ardhāmalakaṃ mālā śai*vāl*. ^ _ ^ _ _ _ *ity ā*
+/// na vṛddhena śvāsenonnāmya + + + ///
 
-4 *ryakau*māralā*tāyāṃ* .. kalpanāmaṇḍitikā*yāṃ* /// .. paṃktyāṃ tṛtīyā daśa*tī samāptā 3 // //* pūjāsahiṣṇutvād api bh. + + + + + + + + + +
+.. ṇ. r uv*ā*ca .. /// + dinaṃ mu .. + + + /// maṃtrān paramarṣibhāṣitāṃ ka .. ///
 
-5 + + .. ma /// yate / tadyathānuśr*ūyate* /// *ku*latila*k*. + + .. ṇi .e /// .. śrīvibhavaprabhāvaprat. + + + + + + + + + +
+r ivauṣadhībal. /// *aṃ*kuśanigrahe .. + + /// + + + .. lam iti / tataḥ samī + /// + *s*v*ā*minn imāṃ latām ālaṃbasveti / ///
 
-v1 /// + tasthe /// kasmiṃścit pradeśe vāsopaga .. /// + + + + .. bhiḥ ka + + rātma /// dadarśa ca nātidūrastham urupra + + + + + + + + + +
+rā*ja*ha*st*i*pakau* /// .. tāṃ vṛkṣaśākha*m ā*lambya sthitau / *ha*stī tāṃ hastinīm abhi .. /// + taḥ .. .. + /// .. pr*ā*ṇaḥ śanakaiḥ skandhāvāram anup*r*ā*ptaḥ* ///
 
-2 /// .. pama .. /// + .. saṃkrāmya namas tathāgata /// + + + + + vimalaśubhapaṭṭālaṃ /// + *pra*ṇataś cābravīt // sarvā _ ^ ^ _ ^ _ ^ ^ ^ _
+\+ + + + + /// + + + + + + .. ca *ba*hubhir a .i /// + + + + + m ādāyābhigat. /// nmadhyagatasya /// + .āmayāmāsa / rājñā ca k*ru*d*dh*e*na* ///
 
-3 _ _ ^ _ _ ^ _ *kṛ*tsnasyāsya carā*carasya* jagataḥ s*ā*dhāraṇo bāndhavaḥ _ _ _ ^ ^ _ ^ _ ^ ^ ^ to lokatrayān niḥsṛ _ _ dv. _ ^ ^ _ ^ _ ^
+KalpM : IDP SHT 21/61 /// + + + + + + + + *hastipa*kaḥ kṛtāṃjalir uvāca / + + + + + ///
 
-4 ^ ^ _ _ _ ^ _ tv. hite 1 atha bud*dha* + + + /// .. raṇāvarjitamanasi praṇate + /// + + + m iva kātarajanasainyam ekapa .e + + + + +
+/// + + + + .. + + + + + *gi*lemān ayoguḷān iti + + + .. + + ///
 
-5 /// .. pavanabalabhi .. + + + + + /// .. rāśim āga .. .o + + + + + + /// + + + + .. saṃbhramotphullacak*ṣu*ṣā + + + + + + +
+/// + + evam abhivinīt*o* 'ya*ṃ* nāgas tathodbhrānta iti / tac ca vacanam u .. ///
 
-KalpM : IDP SHT 21/39
+/// yenaiṣa doṣeṇa tām avasthān nītas tasya doṣasya na vayaṃ cikitsām. ///
 
-113r1 n*i*gh*ā*taninadair vvikrośatīva svayam 6 yac caitye bahu*p*u*t*r*ake* ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _
+/// .i .. mi yenāyam abhi*vinīt*o *nā*go 'smākam avineyaḥ saṃv*ṛtta*ḥ .. ///
 
-2 khalu śiro gacched itīdaṃ hi tat sarvajñasya subhāṣitaṃ svavagataś cai _ ^ _ _ ^ _ *7* ///
+/// .. cetasaḥ 4 rāgo hy eṣa ^ \_ .. .y.ḥ katham apy upajāyate kayāpi \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *5* ///
 
-3 ttam avekṣya prasādajanitanetramukharāgā janaughās tatra saṃ ///
+/// .. bhadra kim upekṣito 'yaṃ vyādhiv*i*śeṣo lokena āho svit kaścid asya praśamā .. ///
 
-4 parapravādinaḥ śramaṇaiś ca brāhmaṇai .. .i yat p*r*atij. ///
+/// \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ gatiṃ tv asyānabhijñāya nirvartante hatodyamāḥ 6 tyajanti vi ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *7* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ tatra \_ ^ \_ \_ \_ \_ yanti mūlāni kāmarāga ^ \_ ^ .iḥ *8* \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ \_ \_ r bhavagatigahane 'smiṃś ca \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^
 
-5 + .i + + + + + + saṃjñinaś ca tathāgat. + + + + + + + ///
+KalpM : IDP SHT 21/62; cf. Divy 361-362 /// *vyavasitenottaptahemapra*bhaṃ bauddhaṃ rūpa /// + + + + kṛtam kṛtvā rūpam ahaṃ tad eva naya*na*pr*ah*l*ā*d*ikaṃ dehi*nām eṣyāmy arkka)*may*ūkh*a* + + + + + + /// atha /// *kuṇa*pam apanīya tathāgatarūpadarśanotsuko 'vasthitaḥ *mā*raś ca vanagahanam anupravi*śya* + + + + /// + + + + + /// *āra*bdho niṣkramituṃ vakṣyate hi / // tathāgataṃ vapur athottama*la*kṣaṇāḍhyam ādarśayan nayanaś*āntikaraṃ* /// + + + + + /// *a*sau tad alaṃcakāra 27 atha vyāmaprabhāmaṇḍalamaṇḍitam asecanakadarśanaṃ bhagavato rūpa /// + + + + + /// na pārśvena maudgalyāyanam āyuṣmantam ānaṃdaṃ buddhapātravyagrakaraṃ sthavirakāśyapānuruddha*subhūtiprabhṛtīnāṃ* ///
 
-v1 t*īr*thy. + .ṛ + + + + + nārghaṃti prāg eva tatrabha + + + + + + + + _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^
+\+ + + + + /// *bhi*kṣuśatair ardhacandreṇānuparivṛtaṃ buddham ādarśayitvā māraḥ sthavirasyopaguptasyāntikam upagata /// + + + + + /// .. *pramuditamanā*s tvaritam āsanād utthāya nirīkṣamāṇa uvāca // dhig astu tān *n*iṣkaruṇām anityatāṃ bhinatti rūpāṇi + /// + + + + + /// + āgatam 28 sa tathāgatālaṃbanayā budhyā tathā vyāsakta*ma*nāḥ saṃvṛtto yathā buddham evā + + /// *padma*muku*lapratimam*. /// + *a*ho rūpaśobhā bhagavataḥ kiṃ bahunā / // vaktrenābhibha*vaty* ayaṃ hi kamalan *n*īlotpalaṃ + + + /// *priyata*yā candraṃ samā*ptadyutim* . /// *mahodadhi*ṃ sthiratayā meruṃ ravin tejasā gatyā .. .. .*a*ve*kṣite*na vṛṣabhaṃ va*rṇena* + + + + +
 
-2 puruṣo nigraṃthako durmatiḥ stūpo mānuṣa*mā*trakena khalu _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ *8* _ _ _ _ ^ _ _ _
+KalpM : IDP SHT 21/63 /// + + kṣitan na cāsya kalpakoṭīsahasreṣv ap*i* ki*ṃ*c*i* ///
 
-3 n nidāgha iti kathyate tathaiva niyatagranthaḥ sa nigra*nthaka* _ ^ _ *9* _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^
+/// + .. pratyākhyāto 'nyaṃ bhikṣum abhigataḥ pravrājaya mām i*t*i ///
 
-4 bhaktibhiḥ 10 buddhasya hi prathitadhīdhṛtivaṃśakīrte st*ū*pāḥ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^
+/// *stha*viraśāradvatīputro na cāsmy anena pravrājita iti / + + ///
 
-5 vindhyapādā iti 11 tas*m*āt .ā .. .. .āṃ .. .. + + + + + ///
+/// ḥ / sa mahāvaidyapratyākhyāta ivāturo yena ye*na* + + ///
 
-KalpM : IDP SHT 21/40
+/// .. .. .. re .i .. .. .. .. .. .. .. .. .. .ī .. + + + + + ///
 
-114r1 /// *ba*huśruto bhikṣuḥ prati*vasati sma / sa* v*i*dhavāyāṃ striyām ut. ///
+/// yo 'ham evam adhanyo 'kṛtapuṇyaś ca m*ā* t*ā*vad bh*o*ḥ // + + + ///
 
-2 /// to bāḍham avapravrajatu *ahaṃ bhavato* bhāryā bhaviṣyāmīti ///
+\_ \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ sya satvādhamasya 1 etasminn aṃtare vaineyavatsalo + + ///
 
-3 /// .yutpannabuddhitvāt kin nu khalu ka*riṣyāmīti ci*ntām āpede / tad. ///
+/// + gato vakṣyate hi / // sarvajñasaṃtānanivāsinī hi \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ *2* atha bhagavān amalakamalaprakāśam ujjvala ///
 
-4 /// m etat karma k*u*ryām iti / sa + + + + .. ra yathāpita ///
+KalpM : IDP SHT 21/64 /// + + + *śā*radvatīputra ekāṃsam u .. /// + + *ta*thāgatam*ā*hātmyav*i*smayākṣ. + ///
 
-5 /// sya pūrva + + + to bhikṣur yadṛccha*yā taṃ* deśam anuprā ///
+/// + + brūhīdānīṃ jñeyanistīrṇapā*ra* \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ vṛkṣakṣiptaṃ bījaṃ yad vimokṣasya \_ \_ *9* ///
 
-v1 /// vṛtaṃ yama*rājopa*mam iva rudhirabind*ubhiḥ* siktadeham / ///
+/// + .. *va*tsa / pratyekabuddhānām api .. /// + + sa kāṣṭhārtham araṇyam anuprāpta ///
 
-2 /// tā proktan nāham ekadharmam api *samanupaśyā*my evaṃ laghu ///
+/// mayena bhagavān buddho 'nuprāpto + + + /// .. n. guṇasaṃbhāvanāṃ kṛtvā sarvāśaye ///
 
-3 /// śaṃkām apy asyākariṣyad im*a*m. + + bhavān yāsyatīti ///
+/// tan mok*ṣ*abījam aham asya ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ḥ adhyāśayena khal*u* buddhanama ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ sy. d. t. 10 tato bhagavatā + + + /// .. kavairāgyam avāptavān / kim idam up*anītam*. ///
 
-4 /// ṇālupratigataṃ sa .ā + + bahu vikurute cittat. ///
+/// *kuśa*lamūlam amṛtaphalaṃ bhavati kim. + + + /// yata iti prāmodyam utpādaya / bhikṣū + + + ///
 
-5 /// śramaṇā vā brāhmaṇ*ā vā* + + .. m āryasatyaṃ na jānaṃti ///
+/// + + bhagavaṃtaṃ pravrajitam anupravraji*tāḥ* /// + *tath*āgatasya prabhāvam avekṣya yeṣāṃ + + + ///
 
-KalpM : IDP SHT 21/41; original missing
+/// + + .. laṃ yena pratyekabuddhavi + /// + + + nvāgata iti 3 nagaropame va + + + + ///
 
-115r3 ............... m. sv. katām asya smāra ............
+/// + + + *bu*ddhir utpannā yadi bhagavān a + /// + + + yaṃti tad *v*ayam api buddhatvāyo + + + + ///
 
-4 ............ sutulita*ṃ* kuruṣv*e*t*i* / ........... bh. v. .. k. .u ....... śramaṇo na ca māṃsaṃ krī ........... ṣyati / // nikṣiptavya ^ _ ^ _
+KalpM : IDP SHT 21/65 \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ *ka*nakādrir ivāvasiktaḥ 7 aparo 'bra*vīt* + + /// + .. + + pr. + + + /// + *ū*cur ayaṃ sa hīnapratijñaḥ śā*kyaputraḥ* /// *t*yajya tad atiduṣkar. .. + + + + + + + + + bh*o*vādy. \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ t sthitair eva tu vaktavya \_ \_ \_ \_ ^ \_ ^ \_ *9* /// *pu*nar bhagavān upasasa*rpa* tathā tathā hi // uttasthus taṃ samālokya pūrṇacandrā ^ \_ ^ \_ \_ \_ \_ \_ m ivālokya sāgarasya ^ \_ ^ \_ *10* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ buddhatejasā mahāra jjubhir. \_ \_ dhvajo \_ \_ ^ \_ ^ \_ 11 ya \_ \_ \_ ^ \_ \_ \_ \_ \_ .e \_ ^ \_ ^ yā \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *12 ka*lpeṣv anekeṣu nihatya mānaṃ \_ .mā ^ \_ \_ praṇat. n. ru .y.ḥ buddha ^ \_ \_ ^ ^ \_ ^ \_ \_ *kaḥ* ś*a*knuy*ā*t sth*ā*tum agau*raveṇa 13* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ *śāk*y*ar*ṣabham āvraja*n*tam yadā natā connamate ca bhūmiḥ śailāś ca neme tṛṇava ^ \_ \_ *14* ///
 
-5 ^ ^ ^ _ _ _ ti kiṃcit .a .i _ .ā ..ṃ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ dātarāt ārya _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ kāmānāṃ gurulāghavaṃ ^ ^ ^ _
+*paṃca*kās tvaritam utthāya + + /// *ja*grāha kaścit pātram apa + + + + + + + + + + + + pā .ā .. .. .ā .o + + + /// + + pādodakapratigraham upā .. /// \_ \_ ^ \_ ^ ^ ^ m āpatitan nirīkṣya taṃ .e ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ n nirīkṣya maunavratāsina iva .. ^ \_ ^ \_ \_ *15* /// rṣīc cy*u*tā bateme .e + /// + .. tas*thu*r nāmavādena tu bhagavantaṃ /// + + + .. .i + + + +
 
-v1 _ _ ^ _ _ ṣamām 3 ............. ryām anusmṛtya duḥkha ............. *sū*trāṇy anusmṛtya tāṃ tulām e .........
+KalpM : IDP SHT 21/66 van kāruṇyād uvāca // mā kārṣur uddhṛtamale *may*i pūrvavṛttim abhyarca \_ ^ ^ ^ cāvagamaṃ labhaddhvam ni \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ya namaṃti santaḥ 16 kāmaṃ stotrair nāsti prītir na ca paruṣava*canaka*thanair bhavaty aratir mama śro \_ \_ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ \_ ^ \_ .*a* nukaṃpayā mohakrodhasnehādyeṣu vratavidhiṣu vidhivad i ^ \_ ^ \_ ṣv akhileṣu \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ \_ ^ \_ svayam udyatam 17 evam uktāḥ paṃcakā bhagavato bodhim asaṃbhāvayaṃta ūcuḥ // sthite ^ ^ ^ \_ ^ \_ ^ ^ ^ \_ ^ \_ \_ ^ \_ ^ \_ ^ ^ ^ \_ ^ lagnahṛdayaḥ kathaṃ bhotsyase plavena mahatā na śakta iha yaḥ pratartun nadīṃ sa taṃ plavam apāsya parvataśi \_ ^ \_ \_ ^ \_ *18* ///
 
-2 ........... bhikṣum uvāca bhadanta bhada*nta* _ _ _ _ _ _ _ _ cādīnavo .i .e .e _ ḥ hrīkakṣyā*ṃ* buddh*i*tulā _ _ _ _ ^ _ _ _ 4 ādīnavabhūya .........
+paṃcakā ity avetya antadvayavarjitāṃ madhyamāṃ pratipadam upadidikṣu .ai + + + + .. vekṣamāṇo 'bra*vīt* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ dhāraṇaṃ kāryaṃ jīvan hi jñānam ārcchati 19 prāyaś caivāśanādīnāṃ laṃbhā \_ \_ ^ tān vinā tasmād adhigama \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *20* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ vaṃti *śa*rīriṇā*m* tathaiva bhin*na*śīlān*āṃ* na bhav*e*j jñānasaṃbhavaḥ 2*1* \_ \_ \_ ṇāṃś. śīlaṃ \_ \_ \_ .ā śīl. \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *22*
 
-3 .............. taṃ me yad ahaṃ te .ai .......... .ī .......
+KalpM : IDP SHT 21/67 \_ \_ \_ \_ ^ \_ \_ \_ \_ .ṇ. .ṛ .dh. c. s. ^ \_ tya \_ \_ \_ śatādīnāṃ mṛ. \_ \_ \_ ^ eva ca 23 a \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ samāśritaḥ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ 24 parīkṣakānāṃ sa \_ \_ *ubha*yor ddoṣada*r*śa*nā*t \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ yāḥ 25 kāmaṃ gedh. m. \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ mārgasyāgninidāgha \_ ^ ^ yutāv aṃtau prapanno ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ s*th*itaḥ 26 athāyuṣma*taḥ kau*ṇḍinyasya jñānavadhya ///
 
-KalpM : IDP SHT 21/42; original missing
+/// + na kṛto mokṣas ta ///
 
-120r1 /// .y. m. ............ d rājñaḥ saci*v*. ///
+/// + + ciki*t*s*ak*. /// + .. cchaṃti tathā cittaci .. ///
 
-2 /// jñānaḥ krame*ṇa* ....... mānamūrtiḥ k. ///
+\_ \_ ^ \_ ^ ^ ^ \_ ^ mamadhyavāsaṃ cotsṛjya nā ^ ^ ^ roṣṇam ihopase*vya* \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ ///
 
-3 /// māyamānauttari ...... yāmāsa / kim idā*nīṃ* ///
+/// / // pānaprāvaraṇāśa*n*au*ṣadha*vidhau śayyāsane cā ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ prājño yuktivaśād ihāg*n*i ^ ^ \_ dāhakriyāṃ \_ .i \_ /// jñayābh*i*v*i*nītaś ca .. ///
 
-4 /// ..... r. ... .i ....... bhāgyāny aho yāva ///
+/// .i + .. .. + *bha*ga*va*ṃtam u*vāca* bhagavan na khal*u* + + + + /// yad amārgo .. /// + iti kin tu / bhaga ///
 
-5 /// t. .. pracchanne kilbiṣe vyava ///
+KalpM : IDP SHT 21/68 /// .. sphātīkaraṇārthaṃ śiṣyāṇāṃ nānādeśaṃ preṣayati sma kimarthan nātmanā janapadacaryāṃ gacched iti / /// ti satvebhyo dharman deśayituṃ kim aṃga punaḥ svayan na deśayed ity ataḥ satvānugrahārthaṃ bhagavā /// + .. + .. myena phalan nānveṣṭavyaṃ / tadyathānuśrūyate ka*śc*id alpaparicchadaḥ puruṣo dārid*ry*ābhi /// + + + yāsyāmy ahaṃ bhagavaṃtaṃ devaṃ dāridryanāśāya prasā + + + + + + + + + + + + + + /// + + + vāraṇaṃ gatvā kṣetrāṇi darśayiṣyāmi / ye .. + + + + + + + + + + + + + /// + + + .. kṣetrāṇi darśayitvā devakulaṃ praviśyopavāsam. .. + + + + + + + + + + + + /// + + + vaṃ dāsyāmīti /
 
-v1 /// vasaktanist*r*iṅśaḥ śārdūlapo*ta* ///
+upāyapūrvakaṃ punar evaṃ vārayi + + + + + + + + + + + + + /// + + + + na ca puruṣeṇokto yadā tvaṃ mayā karmaṇi ni*yu*ktas tat kimartham āgato 'sīt*i* + + /// \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ *dh*ānyāni tāny ayatnād bhaviṣyaṃti 1 tac ca vacanam upaśrutya sa puruṣaḥ paramakopakupitaru /// \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ nāyām yad bījam aprakīrya kṣetrāt samavāpyate dhānyam 2 tataḥ sā tasya bhrātṛrūpa
 
-2 /// ......... t. ........ ham ādāya prasthito ///
+KalpM : IDP SHT 21/69 /// .. suniścito bhavān yad bījābhāvāt phal*ābhāva* iti / sa uvāca bāḍhaṃ suniścito 'smī*ti* tataḥ sā devat*ā* svarū*paṃ* + + .. + *u*vāca // yadi svayam ima*ṃ* \_ \_ \_ \_ \_ \_ ^ \_ ^ yam ātmānam upavāsena kliśn*āsi tvam a*pārthakam 3 yathā bījād ṛte nāsti dhānyānāṃ phalasaṃbhavaḥ karmabī*jā*d ṛte tadvan naivāsti phalasaṃbha *vaḥ 4* \_ \_ \_ \_ kaḷatrāṇāṃ yadi vistaram iccha*si kā*yavākkṣetrayoḥ śuddhaṃ karmabījaṃ prakīryatām 5 śrīvṛddhī śaknuyuḥ kartuṃ devāḥ karma vinā yadi / \_ \_ \_ \_ ^ \_ \_ \_ m aviśiṣṭā bhavet prabh*ā 6* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ *śa*rīriṇām tasmāt karmātmakaḥ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *7* \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ śīlāt surendrālayaṃ śī \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ .ān mucyate \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ sadā ki*ṃ* mā*ṃ* vṛthā bādhase *8* + + + + + + + + + + + + + + + + labhya iti .. + + + + + + + + + + + + + + + + + + + + + ///
 
-3 /// .t. kṣuttarṣaś ca ha .......... ghrāya bhasmamayā ///
+\+ *bhi*kṣuḥ praviṣṭaḥ sa ca dānapa*tiḥ* + + + + + + + + + + + + + + + + .. tvā rocanābindum akārṣīd āda .. + + + + kh. + + y. + + + + /// *dāna*patin tathā kautukamaṃ*gala* .. + + + .. m av*e*kṣy*o*vāca / dānapate kim *i*daṃ kriyata iti / dānapatir uvāca bhadaṃta maṅgalāni kr*i*ya*ṃ*ta i *ti* /// tra guṇa iti / dānapatir āha / mahā + + + paśya bhadaṃta // vadhabandhanatāḍanajaṃ yad abhimukhībhavati dehināṃ vyasanam kṛtamaṃgalasya \_ \_ \_ \_ \_ \_ ^ m upayāti 1 tataḥ sa bhikṣur īṣat smi*taṃ kṛtv*ovāca / yady etad balaṃ maṃgalānāṃ sādhu tāvad ucyatāṃ k*u*taḥ khal*v* i*m*ā*n*i *maṃ*galāny utpadyaṃta iti /
 
-4 /// .. īti / sa ........... va sthāne ni*kṣ*i*p*. ///
+KalpM : IDP SHT 21/70 .. tamadṛṣṭa + + + + .. tīty avetyārya + /// + + + + + + + + + + .. yāṃ dṛṣṭi /// + ṣu ca sūtreṣūpaneya ///
 
-5 /// ........ .e ......... bdham akārya .i ///
+yuktāny a .e + + + // saṃgrahaḥ // kala*ha* ^ \_ \_ \_ \_ \_ \_ \_ \_ *suga*ndh*i*t*ā* śakraḥ vyāghrabh. .. \_ \_ \_ \_ ^ *da*ri*dr*o 'tha maṃgalikaḥ + /// *ity ā* ryakaumāralātāyāṃ kalpanālaṅk*ṛt*i*kāyāṃ* /// *ṣaṣṭhī da*śatī samāptā 6 // // .. /// + + + + + + + + + ///
 
-KalpM : IDP SHT 21/43
+.. m ity avagamo bhava*t*i prāg eva .. + + + + /// .. pasaṃkramaṇaṃ mudā .. .. .i + + + + /// + + + + + + + + + ///
 
-123r1 kāmaṃ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ puṣpava ^ _ mokṣaṃ ca śālūka*vat*. + *ta*
+\+ + + .. + + + + .. + + + + + + + /// bhagavan*t*aṃ bhikṣ. ..ṃ + + + + + + + /// + + + + + + + + + ///
 
-2 smāc chīlasahāyena mokṣ. _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ /// m atikramāya prayatitavyam / tadyathānu*śrūya*
+\+ + .. saha saṃsṛjyam*ānā*ḥ śrut. + + + + /// ṣu prakṛṣṭaśaktir .. + + + + + + + + + /// + + + + + + + + + ///
 
-3 *t*e *k*enacid apaṇ*ḍ*ita .. + + /// + + + + .i + t / tac ca taḷākam avatīrya suci*raṃ*
+sthānānāṃ nāmābhijñāḥ saṃvṛttāḥ a + + /// + + tyayena nirvṛttāyāṃ prav*āraṇāyāṃ* + + /// + + + + + + + + + ///
 
-4 + + + + + + + + + + + /// + + durlabhaṃ vinipatitasya mānuṣyatvam ekā ..
+gacchantu + .. + + + + sarvajñaṃ bhagavanta + /// + + + .eti / tatas teṣāṃ gopāla*kānāṃ* /// + .. + .. + + + + + ///
 
-5 + + + + + + + + + + + /// + + + + .. .. .. .. .. + .. .. tyu .. .. .. + .. .. .. .. +
+t sarvajñaḥ .. + + + .. tram etat sarvajña .. /// + + + + + + + + sāḥ ārāma + + /// prabhābhiś ca vyāptam. ///
 
-v1 + + + + + + + + + + + /// + + + + nātyarthadūragāmini kāṣṭhe salile ca _
+\+ + + + + + + + + + bhagavan*t*am. + /// + + + + + + + + .iṣiktavi .. /// vṛddhabṛha .. + r.i .. ///
 
-2 ^ _ _ _ _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *1* _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ _ _ grīvā saṃprāpsyati tadyugacchidram 2 atyartha
+KalpM : IDP SHT 21/71 /// *ka*nakacūrṇarāśim ivārāmamadhyotkīrṇam avekṣya vismay. /// .. manasaḥ para*s*para*m a*bhivīkṣa*māṇāḥ* ///
 
-3 du*r*labh*o* 'y*aṃ* v*i*n*i*pat*it*. _ ^ _ ^ _ _ _ _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *3* _ _ _ _ _ _ _ _ _ _ virāgitā buddhāḥ yuktam idā*nī*
+/// .. kṣyate / // kin nandanāt kanakavṛkṣa ihopanīto \_ \_ ^ \_ ^ ^ l. āt patitaḥ pṛthivyā*m* \_ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ śaśī nilīna*ḥ 1* sarpirniṣekabh*ṛ*śadīp*t*a ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ m uj*jva*l. \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ /// vṛttam 6 bahuv*is*taraṃ kim uktv*ā* sam*ā*sat*o* hy a ^ ^ \_ ^ \_ \_ \_ \_ \_ śasaś ca rū \_ \_ \_ \_ \_ ^ \_ \_ \_ *7* \_ \_ \_ \_ \_ \_ \_ \_ sas tejasā pradīptam iva pariveṣṭitam iva \_ \_ \_ \_ .y. n*ā*nuliptam iva 8 vyā \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ grasatīva sthambhayatīvekṣaṇāni nṛṇām 9 yadi saṃbhavo 'sti \_ \_ sarvaj*ñ*ā \_ ^ \_ ^ \_ \_ \_ \_ \_
 
-4 m ājñāṃ pratigrahītuṃ daśaba*lasya 4* _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ _ _ _ _ _ ^ va vidvān na tat k*u*ryāt 5 aṣṭākṣaṇapatitā _ _
+KalpM : IDP SHT 21/72 .. n. + + + + + /// teṣāṃ bhagavān uvāca / e*kādaśabhi*r aṅgaiḥ samanvāgat*o* m*ā*gadhako gopālakaḥ abhavyo gāḥ sphātīka*rtum a*bhavyo mahāṃ*ta*ṃ + + + + *samya* k sukhena pariha*r*tu /// + + + + + r a*ṃ*gaiḥ iha gopālako rūpan na jānāti / lakṣaṇan na jānāty āśātikā na śāta*yati /* vraṇaṃ na pra*ticchādayati dhūmaṃ* na kartā bhavati / *vīthiṃ na j*ānāti pīthaṃ na jānāti tīrthan na jānāti / gocaraṃ na jānāti / niravaśeṣadohī bhavati ye ca te ṛṣabhā gavāṃ .. + s tān na kāle .. + /// + + + na parihartā bhavati / atha teṣāṃ gopālakānām abhavad ye 'smākaṃ vṛddhatarakā gopālakās *t*e *'py et*āny ekādaśāṃg*āni* jānaṃti .i + + + ///
 
-5 su .i _ ^ ṇasamāgamā _ _ _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *6* _ _ _ _ _ _ prasaraṃ bha ^ _ ^ _ t samāsādya _ _ _ _
+*kaścid asm*ākam aṃgatrayaṃ jānāti kaścid aṃgapaṃcakam eṣa tu bhagavān *g*opālakajñānasya pāra + + + sarvaj*ñ*a e*vā* yam ity avetya + + + /// + + *bha*gavatā ca dhārmyā kathayā saṃharṣ*i*tāḥ śreyasā ca saṃyuktā iti / k*i*m idam upanītam evaṃ *bhagava*to 'bhigamanaṃ *gopā* lakānām apy u + + + /// *kiṃ* punar vvipakvabuddhīnām iti / tasmān medhāvino bhagavaṃtam upasaṃkramaṃtīti / // // lābhasa*tkāram a*nādṛtya pratipa*tt*i + + nurudhyante mahātm*ā*na*ḥ tadyathā pū*rṇikodāharaṇam udāharaṃti / bhagavāñ śrāvastyāṃ yathābhipretam uṣitvā prakramitukāmo 'nāthapiṇḍadena vij*ñ*āpi*t*o + + + bhagavān vasatv iti ///
 
-KalpM : IDP SHT 21/44
+\+ .i .. vatsyāmīty atha mṛgāramātṛpramukhābhir anyābhiś copāsikābhir ṛṣidattapu*raskṛtaiś cā*mātyaiḥ kāle + + + + + + + .. + + + + + + /// .. v*i*jñāpito bhagavan*n* i*h*ai*va* /// + + + + + + + + m iti / na ca *prat*i*j*ā*nā*ti sma vatsyā*m*ī*t*i */* tato buddhavini*rbandhe*na nirāśo 'nātha*piṇḍadaḥ* + + + +
 
-125r1 /// + + dustyajaṃ tyajasi ca dra*v*y*aṃ* .r. .. + + + + + + + + + + + + + + + + + + .. y. nm. .. + + + + + + ///
+KalpM : IDP SHT 21/73 nn udv*i*gno mahāmukhyo /// + + + + + + .. + + ///
 
-2 /// lasya doṣo 'pi guṇāvaho bhavatīti .. + + + bahulena bhavitavyam / *tadyathā*nuśrūyate ka*ścit* + + + + ///
+krauṃcena gīrṇo na ca /// .. paraprāṇārtham aślāghya ///
 
-3 /// + m abhyāgatas tena ca bhikṣuṇā dvāraṃ ba*d*dh*aṃ* / tatas tena co*r*e*ṇa* prayaccha me dv*āram i*ty abhihita*ḥ sa bhik*ṣur u*vāca* ///
+na + + + th. .u .. + /// + + .. taḥ 1 kaśc*i* ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ syāt svaprāṇaheto ^ ^ \_ ^ \_ \_ \_ \_ .i \_ na tv ṛṣir evam ā \_ *2* \_ \_ ^ \_ \_ ^ ^ \_ prasahya cchinda ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ *3* vāṅ nāk. \_ ^ ^ ^ \_ ^ ^ tāṃ ca vāca \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ lapsye tāj jīvi \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ mi 4 \_ \_ ^ \_ ^ ^ ^ \_ varam ūrjitena v. dh. ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ ṇaṃ me dhikcha*bda* \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ 5 tas*m*ā ///
 
-4 /// taṃ praveś*aya* yad ihāsti tat te dāsyāmīti / tena .. + + + praveśitaṃ tata*s tena bhikṣu*ṇā tac corasya .. ///
+va + + ā .. .. .. + /// + + k*r*auñco yathā ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ toyam yatnāt tathā kuśa*la* \_ ^ ^ \_ ^ \_ \_ pāsyāmi dharmam ṛṣi \_ ^ ^ \_ ^ \_ \_ *6* /// *krau*ñcaḥ kṣīragataṃ va nimnaga ///
 
-5 /// laṃ kāṣṭham *ā*dāya d*v*āram avamuc*y*a *sa* bhikṣus .a + + + + nān nirgamya tat kāṣṭh. + + + + pāṇibhyām atisa ///
+.. sukhī bhavatu pa /// + + + + + + + + + ///
 
-v1 /// .. / tataḥ sa cauraḥ prāṇaparityāga*bha*yabhīta .. + + + + .inā buddhaṃ śaraṇaṃ ga*cchāmīty uvā*ca tatas tena bhik*ṣuṇā* ///
+KalpM : IDP SHT 21/74 nanu v. r. kṣ. y. \_ *pa*riśuddhaśīlānām 20 yady ap*i* jīvitanāś. \_ \_ \_ \_ ^ \_ ^ \_ nāṃ ca prajñ. \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ *21* ///
 
-2 /// *dharmaṃ śaraṇaṃ gac*chāmīti / *tataḥ sa* coraḥ prāha dharmaṃ śaraṇaṃ gacchāmīti + + + + bhikṣuṇā tṛtīyaṃ + + + tvābhihitaḥ kathay. ///
+maṇikāram āha / *a*lam alam atinirdayaṃ mām upakrāmasy atha .. /// + .. ṇ.ḥ prāha // \_ \_ \_ \_ ^ \_ ^ titīvraduḥkh. \_ \_ \_ \_ ^ \_ ^ m upaiti bhūyaḥ svārtho māṃ karkaśīkurut*e* ^ \_ \_ \_ \_ \_ \_ ^ \_ ^ ^ \_ ^ \_ \_ *22* \_ \_ \_ \_ ^ maṃ caiva karmaṇā \_ ^ \_ ^ dṛḍhīkartuṃ tvaṃ nārha*s*i \_ \_ \_ \_ ^ \_ ^ \_ *23 bhi* kṣur īṣat smitaṃ kṛtvovā*ca* + asti mama lobho na /// + .. paśyatu bha*d*r*amukha*ḥ // lobho 's*t*i *me ya*śasi sādhujanapraśas*t*e \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ mama somya maṇau *tva*dīye 24 *bhikṣā*vṛttiḥ pāṃsukūlaṃ ca vast*r*aṃ \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ *25* /// sa maṇikāro 'rtha*va*śād dha*r*mam a .. /// .. m*ā*n*o* na n*i*rarthak*e*na vy*ā*p*āreṇa* ///
 
-3 /// .. vat ko nu jānīte kati śaraṇagaman*āny a*yaṃ bhikṣur vvakṣyat*i* .. kati ca mayā *lag*uḷaprahārā .. ///
+ca bhikṣor atyākraṃtasya *locanābhyāṃ* śrotrābhyāṃ nāsikā*bhyāṃ ca śoṇita*m āgatam / sa ca k*r*au*ñca*ḥ śoṇitam a /// + *sa*tvaraḥ samupasṛptas tena ca *maṇikāreṇa da* ṇḍenāhatya prāṇair vviyojitaḥ tataḥ sa + + + + /// bhadramukha jñāyat*āṃ* + /// + + *e*ṣa k*r*auñco jīvatīti / sa *p*r*āha* ///
 
-4 /// + śanaiḥ saṃghaṃ śaraṇaṃ gacchāmīty ukta + + + na bhikṣuṇā tasmād ban*dhanād vi*mucya gacchedā*nīṃ* ///
+sa prāha etan *t*āvan *m*ama vyāpāraṃ kuruṣveti / tena parīkṣyokta*ṃ* /// + + + atha sa bhi*kṣu* /// + + + + + + plutya sasaṃ*bhrama* /// *ta* s*y*a k*r*auñ*c*asyā*nt*i*ka*m upetyodgataprāṇo 'yam iti cājñāya .. /// + + + + hā kaṣṭaṃ .. /// + + + + + + .. .. + + + + + + ///
 
-5 /// + .. krameṇa svasthibh*ūt*o .. .. .. + + + + + + + + .. + + + + + .. ..ṃ .o + ///
+KalpM : IDP SHT 21/75 sa maṇikāraḥ prāha bha + + + + + + + + + + /// + + + + .. + + .. + + ///
 
-KalpM : IDP SHT 21/45
+maṇikāraḥ prāha / + + + + + + + + + /// .. kapotam uddiśya mah*ā* ^ \_ ^ \_ kaḍebaraṃ tyaktam iti śrutaṃ mayā ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ .. ^ \_ ^ \_ \_ ^ ^ \_ ^ mas tvayā vipā*d*ita \_ ^ m imaṃ vihiṃsatā kathaṃ nv i*hā*tmānam avekṣ*y*a vaṃ ^ \_ ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ ///
 
-126r4 /// prahāreṇa sa coro niṣprā .. ///
+.. .. bhikṣur āha .. .r. .. .. + + patām idān*ī*m a /// + + + + .. + + + + /// \_ \_ \_ *saṃka* ṭaṃ prāpya mayā śikṣānurakṣiṇā tathāpi pīḍyamā \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ .. \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ dayām akārṣīt taṃ \_ ^ \_ gurum iha vyavadiśya \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ /// *u*palabhya saṃvegam aga + ///
 
-5 _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ ^ payā śaraṇāgamanaṃ ca ^ _ _ _ _ _ ^ _ _ _ *1* _ _ _ _ _ _ _ _ _ _ ^ _ ^
+haṃ maṃdabhāgyo yo + + + + + + + + + + ///
 
-v1 _ _ _ _ _ _ _ _ _ _ _ _ _ samabhaviṣyam 2 etat tasya ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _
+.. r.ā .i .. .. .. + + + + + + + + + + + + ///
 
-2 ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ bhaṃte munau sūkṣ*m*aṃ hetum a _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ *3* ///
+KalpM : IDP SHT 21/76 /// + nā dagdhas tan muhūrtaṃ tāvat tiṣṭha pṛthivyāṃ hy avaskhalitaḥ pṛthivīm evālambyottiṣṭhatīti / bh. /// + .. y. .. + /// *nama*s te śubhacāritra namas te dṛḍhaniścayaḥ īdṛśaṃ saṃkaṭaṃ prāpya yas tvan naiva pa .i ^ \_ *3*4 svastho ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ . *avis*mayanīyakarmā prāpyāpadaṃ bhavati yas tv avikaṃpyaśīlas tasmiṃs .i \_ ^ ^ ^ *vi*smayam eti \_ \_ *35* /// + + + + .. tavān iti / // // paramakṛcchrādhigato 'yaṃ bhagavatā dharma i + + + + /// vyas tadyathā /// + + + + .i .ir anyatīrth*y*ācāryair asarvajñaiḥ sarvajñapratijñair asakṛd an. + + + + /// *nā*sti samyak*saṃ* ///
 
-KalpM : IDP SHT 21/46
+\+ + + *aparyava*sitasaṃkalp*o* vaicikitsī kathaṃkathī acarad dīrgham adhvān*am* \_ \_ \_ \_ *tathāga*tam 1 śramaṇ. \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ maṃ paryupāsitum iti vistaraḥ 2 atha śakrasya devendrasya viśvakarmaṇ. + + /// devendra viṣāda /// + + + + + .. paramaduṣkarāṇi karmāṇi karoti yathā cainam anumānato 'numinvaṃti vi + + /// m asau samyaksaṃ /// + + lavyavasāyaḥ syāt kutaḥ // matsyāṇḍāny amrapuṣpāṇi bodhisatvāni cānagha ba \_ \_ \_ ^ naśyaṃti .i \_ \_ \_ ^ \_ ^ \_ *1* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ .nāvasīdati bodhisatva iti jñeyaḥ sthirasatvaḥ sa tādṛśaḥ 2 tad āgaccha gamiṣyāva /// + camave +
 
-127r1 /// .. śatrur bhadantena cīva*r*. + /// + + + + + + + + ///
+KalpM : IDP SHT 21/77 t*aṃ* p*ā*r*ā*vatam āśvāsay. + ///
 
-2 /// .. d aśanin nivārayati ghor. /// + + + .. suhṛt prā .. ///
+nāṃ samuddiśya vay. + + ///
 
-3 /// .. haṃti nanu priyaṃ kuru*t*e + /// .. vihate sasyaṃ kṣetre ///
+muc*y*atām eṣa pārā*vataḥ* ///
 
-4 /// + so hi devadattasya + + /// + .. laṃ na babhūvot. ///
+tat ki*m i*h*a* pr*ā*ptak*ā*l. ///
 
-5 /// + lābhasatkāraḥ .. + /// + .. pi sa me .. + ///
+atha bodhisatvaḥ śye + ///
 
-v1 /// + + + + t. yalomacchavi + + + /// + ś chinatti nṛṇ*ā*m + + ///
+sa mamātulayitv*ā* ///
 
-2 /// + + + + k. padasthānaṃ saṃgaṇi + /// + darpapramādatṛṣṇ*ā* .. ///
+KalpM : IDP SHT 21/78 /// yatām asya mahātm*anaḥ* sarvasatveṣv adhyā + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + /// m. .i .. .e .. vyavasāyavaip*u*lyārthaṃ .r. + .. + .. + .th. .. .. .. .. .r. + .. t. .y. + .. + .. .. m. .. m. n. y*a*thā p*au*r*ā*ṇa /// *bo*dhisatvam u .e /// + + + + + + + + + + ..ḥ pārthiva kapotārtham ātmānaṃ parityajato na te śoko 'bhūd iti / bodhisatvaḥ prāha / // kāṣṭha \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ vā hutā \_ \_ \_ \_ \_ \_ ^ \_ ^ ti 22 tad gātraṃ prāpya yady asti pareṣāṃ hitam aṇv api kas tatra ma .i \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *ikṣukṣodavad ujjhito bhuvi yadā kāyo mama svap*syati pratyutthānanamask*ri*yāñjalipuṭaśleṣa*kr*iyāsv ak*ṣ*ama*ḥ kāyenāha m anena kiṃ nu kuśalaṃ śakṣyāmi kartuṃ tadā tasmān nyāyyam itaḥ śmaśānanidhanāt* sāraṅ grahītuṃ mayā 23 kṛtvā kuñcanasaṃprasāraṇaga*tap*r*a*vyāhṛtaprekṣi*taṃ* \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ *ceṣṭitam kā*yo 'yaṃ h. ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ṭanājarjaro dhārāklinnaviśīrṇapustaracanābiṃbākṛtiḥ svapsyati 24 ///
 
-3 /// + + *sa*tkārasaṃjñitaṃ śatrum ā .. + + + /// r na syād ayam iha .i + ///
+.. ty atyadbhutaṃ + /// + + + + + + + + + .. .. + + + ti / bodhisatvaḥ prāha / nanv aham eva tāvad avagacchāmy anye ca paracittavido maharṣayaḥ /// .. tāvad abh*i*dhātuṃ / yena satyenātmānaṃ pa .. + + + + + + + + + + + + + + + + + + + + + + + + + + + + /// *ja*rjaramāṃsam ave*kṣamā*ṇaḥ prāha / // ye + + + + + + + + + + + + + + + + + + + + + + + + + + + +
 
-4 /// + + + niramate śamatyaktaś cāy. + + /// .. + + yatir iti .. ///
+KalpM : IDP SHT 21/79 /// + + + + + dhikuryāñ jaga .. /// + + + + + + + + + + v. yathā p*au*r*ā*ṇaśar*ī* /// \_ \_ ^ \_ \_ ^ ^ \_ ^ .. bhūr bhīteva \_ \_ ^ ^ \_ *ca*kampe khāt puṣpavarṣaṃ nipapāta divyam uccaiś ca vāditra ^ \_ ^ \_ \_ *28* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ paṭahapraṇādaiḥ dī \_ ^ \_ \_ ^ ^ \_ nninādair loko babhūva kṣubhitārṇavābhaḥ 2*9* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ caṃ cārtavam eva c. \_ \_ \_ ^ \_ \_ ^ ^ \_ sya sādhoḥ 30 vṛkṣāṃtarebhyo vanadevatābhi*ḥ* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ *31* \_ \_ ^ rāgāṇi ca hemabinduvidyoti \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ *32* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ś ca bhṛśaṃ praseduḥ śivāś ca vātāḥ pra ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ *33* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ guhyakasainyamukhy*āḥ* \_ \_ ^ \_ \_ ^ ^ \_ hanādair udbhāvayaṃti sma manaḥpraharṣam *34* \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ rur uccaiḥ stutayaś ca \_ \_ \_ \_ ^ \_ \_ ^ ditair nisṛṣṭāḥ 36 siddhiṃ laghu prāpnuhi gaccha c. \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ . papāta 37 /// .. hṛṣṭamanāḥ śakro viśvakarmā ca bodhisatvam abhyarcya /// + + + + + cyata iti sa /// + + + + + + + + + + + + + + .īṃ .. .. .. haraṃ .i
 
-5 /// *tadyathānu*śrūyate sthaviramau*dgalyāyan*. /// + + + + + + + + ///
+KalpM : IDP SHT 21/80 + + + + + + + + /// + + + + + /// + + + *n*t*i*ke pravrajitaḥ sa kadāc*i*t prady*ota* + + + m anuprāptaḥ / tatra vivikta udy*āne* + + /// + + + + + /// .. ca bhadantasāraṇo bhaikṣam aṭitvā kṛtāhāras tatraivodyānalatāgulmapra viṣṭo dhyāyamānaḥ /// lalobh. + + /// īryāpatham avekṣya cakṣuṣāṃ tañ ca rūpam aho buddhaśāsanaṃ yat*r*ed*ṛ*śo 'pi yauvanasaṃpanno /// caryaṃ caratī*ti* /// + + tam avakāśam anuprāptaḥ sa taṃ bhadaṃtam avekṣya + + + + + + hi / // na śukla \_ ^ \_ \_ \_ \_ \_ \_ .. tareṇa vā \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *1* ///
 
-KalpM : IDP SHT 21/47
+sa uvāca neti / kim a .. + /// + masya dhyānasya la /// + + + t. + + + + + .. + + + + .. + .. .. + + draṣṭavya + + + + + + varṣavara nirmuṇḍa kāṃcu*k*. /// gateṣu / gṛ + /// + + + ya pratinivāsanamātraprāvaraṇaḥ kaṇṭakarkaś. + + + + + + s tāḷitas tatas tāḥ s*tr*i*yo* rudaṃtyo rā .. + + /// + *ana*parāddhaḥ śramaṇas tāḍyata iti tataḥ pradyoto 'bhiniveśāt suṣṭhutara*ṃ* tāḷita*vān* . + + + + /// + + + + + + + /// \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ patitāḥ karkaśāḥ kaśāḥ 2 tatas sa mandaprāṇāvaśeṣo muktaḥ atha + + + + + + + + + /// + + + + + + + /// *utphu*llākṣaḥ samaṃtato 'valok*y*a tā .i .ā + + .. hastenādāya
 
-128r1 + + /// + *s*th*a*viramaudgalyāyane + + /// + .. d anayos ta .. + + + /// + + + + + + + *ta*ta sthaviraśāradvatī*p*u*t*r*eṇā*nuy*u*
+KalpM : IDP SHT 21/81 *bha*gavantam abhi*sametya tasya sa*mīpe divyagandhaka*lpaṃ gan*dh*am āgh*r*ā*ya vismayotphullanayanaḥ samaṃtaḥ prekṣitum ārabdhaḥ kasyāyaṃ gandha iti sa bhagavatābh*i*h*i*t*aḥ* kim icchati mahār*ājo 'sya* gandhasya prabhavam upalabdhuṃ / paramam icchāmīty uvāca rājā / atha bhagavatā pāṇitalena dharaṇitalam abhihitam utpatitā cāsthiśaṃ*ka* lā raktacandanadatto + + + *paṃ*cāṅgulā tato bha*gava*tābhihitam asyāḥ khalv asthiśaṃkalāyāḥ surabhir ayam abhivāti gan*dh*a iti tato rājñābhitaṃ bhaga*va* n kasyeyam asthiś*aṃkalā ko* vātra hetur ya*d*ī*dṛśo* 'syā gandha iti / sa bha*gavatābh*i*hitaḥ* + + + + + + + + + *kāś*y*a*po nāma bhagavān *bu*d*dh*o babhūva sa jagati dharmāl*o*ka*ṃ* kṛ*tvā* + pariṣekābhiṣikta + .. gn. n*i*rvṛtim upajagāma ///
 
-2 ktaḥ + /// + m ekasyānāpānasmṛtir a*parasyāsthisaṃ*jñā mayopa*d*i*ṣṭā* + + /// + + + + .. .. t*ataḥ* sthaviraśāradvatīputreṇoktaḥ ko 'tra
+nāṃ ratnānāṃ sa .. t. .. .. .. *s*tū*paḥ* pratiṣṭhāpitaḥ sarva*puṣ*pasaṃgrahaś ca kṛta*s tath*āgatacaitye puṣpāropaṇaṃ kariṣyāmīti / anyataraś ca gṛhapat*i*putr*o* gaṇikāyām avabaddhacittas ta*yā* gaṇikayābhihi*t*o *ya*di matsamāgamam icchasi puṣpāṇy ānīyaṃtām iti / tataḥ sarvapuṣpāṇi rājñājñayā parigṛhītānīty avetya sa gṛhapatipu*traḥ* stūpāt pu*ṣpa* + + + /// ti vyavasita .. + .. .. r.. .ir abhavat naitan mama pratirūpaṃ syād yad aham upāsakakulaprasūto bu*ddha*guṇānām upa
 
-3 kasmā*t* /// tataḥ sthaviramaudgalyāyanenoktaṃ *yasyā*nāpānasmṛ*tir upadiṣṭā* /// + + pravrajito yasya *p*unar asthisaṃjñopadiṣṭā sa suvarṇa
+KalpM : IDP SHT 21/82 /// + + + + + + + + + .. + ///
 
-4 *kāraḥ* /// *śā*radvatīputreṇābhihitaḥ /// + + ya eṣa *ānāpānasmṛtiṃ bhāva*yati so 'sthisaṃjñāṃ bhāvayatu yaś cāsthisaṃjñāṃ bhāvayati
+/// + + + + + + n. m avekṣya jā ///
 
-5 + + /// + + + + + + + + + + .. + /// + + .. + + /// + + + .. .e + .e + + + + + + + + + + + +
+/// + + + .. kulavinayavidhi ///
 
-v1 + + + + /// + + + + + + + + + + + /// + .. + + + ///.. .. .. + .dh. + + y. + + + + + + + + .. + .. .. .. ///
+\_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ ^ \_ lokavādaḥ saṃkṣepād dharma \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ ^ \_ \_ ^ \_ \_ *1* \_ \_ \_ \_ ^ \_ bhūmau mamāyaṃ dak*ṣ*iṇo bh*u*jaḥ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *2* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ .ātalam 3 hā kaṣṭarāgaśikh*i*nā \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *4* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ kṣeṇa svena cittena vaṃci \_ *5* ///
 
-2 + + + + /// ^ _ ^ _ _ _ _ *upa*d*e*śo 'yaṃ ś*ī*ghra*ṃ* s*a*phalasaṃ ^ _ *1* svagoa*re* ^ _ _ _ _ _ *bhāva*yati kriyām agocare tu bhramati matsyaḥ sthalagato yathā *2*
+/// + + + + .. mānahṛdayaḥ pa + ///
 
-3 śuklāni va*strāṇi* ^ _ ^ _ _ _ _ taṭasthāny upalakṣitāni śai _ ^ _ _ ṇa ca me ^ _ _ _ _ ^ _ _ ^ ^ _ praviṣṭā 3 s. _ .i nāḍīpavanānusārāḍ ucchvāsa
+/// + + + + + + + .. ri .. + ///
 
-4 niśvā*sa* ^ _ ^ _ _ _ _ ^ _ _ ^ gato mahātmā sarvaḥ khal*u* .e ^ ^ _ balīyān *4* _ _ _ ^ ^ _ ^ _ ^ ^ ^ .. .o .o .. ..ṃ na svayaṃ dhārmyaṃ cakram anupravar*ta*
+/// + + + + + + + + + + + ///
 
-5 ya*t*i _ _ _ ^ _ _ ^ _ _ _ _ ^ hi yoganītividu*ṣo dharmasya senā*pater vvākyai*ḥ* _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ tāv iti 5 // /
+KalpM : IDP SHT 21/83 /// + + + + + tasy. .. lasya sarvaśarī*ra* ///
 
-KalpM : IDP SHT 21/48
+/// *bhaga*van kāśyapa samyaksaṃbuddha // tvaṃ mātā ///
 
-130r1 /// + + + + + *kā*ṣāyaprāvaraṇaṃ raktacandan. .. + + + /// + + .r. .. d. d. .. + .. ni / vakṣyate hi / // ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ^ _ ^
+/// .. n mayā pa .. + lava ayaṃ .. .. + ///
 
-2 ^ ^ _ ^ _ ^ _ ^ _ ^ _ _ bhrav*i*daṣṭamaṇḍalaḥ śa*śī pra*sannāṃśur ivodi _ ^ _ *3* /// *bha*gavaṃtam ālo*kya* pramuditamanā d. + + + .. .. + + + + + + + + + + +
+/// + + + + + + + .r. + + + + + + + ///
 
-3 /// ṇi prahlādayati kiṃ punar manuṣyabhūtānāṃ vakṣyate hi */ //* _ _ _ _ takāntan te bh*ā*janaṃ śa ^ _ ^ _ _ _ pratiniviṣṭānāṃ prahlāda _ ^ _ ^ _ *4*
+/// n*ā*ma sthāpitam atha krameṇa jātas. .. ///
 
-4 _ _ _ _ ^ _ _ _ _ _ paśyaṃti dehinaḥ tatra tatraiva sajjante harṣaniścala*locanāḥ 5* dīptaṃ dedīpya*te* bhūyo gātraṃ te varalakṣaṇaiḥ anupākruṣṭacāri*tra* _ _ _ _
+/// tuṃ parinirvṛtas tasyāṃgadasya pratyeka ///
 
-5 ^ _ ^ _ *6* /// + + + + na tam ābhara*ṇā*ny aśobhayaṃta vyapanīta ^ ^ _ ^ .. .. .āśe _ r. ^ _ r hi sa lakṣaṇābhidhānaiḥ *saha*jair ābharaṇai ^ _ ^ _ _ *7*
+/// + + + .. .. + + .. dibhiḥ pūjaviśe + ///
 
-v1 ^ ^ _ ^ ^ _ ^ _ ^ .. _ ^ ^ phullai staba*kair a*śokavṛkṣaḥ bhuv*i* bhāti tath*ā* ^ _ ^ _ s. sa mahātmā ^ ^ lakṣaṇair jvaladbhiḥ 8 yath. + + + // maṇ*i*bhi*r* vv. + + +
+KalpM : IDP SHT 21/84; originals under IDP SHT 4181 frgs. AS (italics), AW (bold), AX /// + + .. t. .. + + + + /// **tadyathā śrīguptacaritam u**​***dāharaṃ*** ///
 
-2 /// ti sugata tava gātram idaṃ varalakṣaṇaiḥ kham iva ni + + + + 9 yathā cā .. // lāvaṇṇapuṇṇapattaṃ jananayanarasāyanaṃ pa .. _ _
+/// *ti* śrīgupto + + + /// *jyotiṣkasya hi pit.* /// **nigranthaśrāvakāya duhit.** + ///
 
-3 _ _ _ _ _ taṃ vinayasamuttejitasirīraṃ 10 ko nu katatthasa _ _ ^ .. jjhavijjhapitadosa _ _ _ ^ samāpaṇāṃkasobhā pa _ ^ _ _ ^
+/// ttā dhātuśo hi satva .. + /// + *ṣkajoti jyotiṣka* ///
 
-4 _ _ _ *11* /// + pam evāścāryasaṃmata + + tu samaṃtabhadra + + + + + vakṣyate hi / // .. + te kiṃcid vākyaṃ ya .i _ _ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ _ _ _ _
+/// thānāṃ tato jyotiṣka .. ///
 
-5 _ _ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ _ _ _ praspandas tanur api sa te _ ^ _ _ ^ _ _ _ _ _ _ ^ ^ ^ ^ ^ hānugraha _ ^ _ _ *12* _ _ _ _ ^ ^ ^ ^ ^ _
+/// tataḥ sar*va*j*ñ*o .. .. ///
 
-KalpM : IDP SHT 21/49
+/// .. kaṃ vaṃcay. + k. .. .. ///
 
-131r1 _ ^ _ _ ^ _ _ _ _ _ _ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ a _ _ _ cakṣuḥ paramanibhṛte _ ^ _ dhir na kiṃcit saṃ _ _ _ ^ ^ ^ ^ ^ _ _
+/// .. parān naivāṇv api pre .. ///
 
-2 ^ _ _ ^ _ _ *13* /// + + + . *a*calendr*i*y*air* bh*i*kṣu*bhir a*nupari*vṛtam a*vekṣya prītamanā babh*ūva vakṣya*te hi // śānte*ndr*i*y*. ^ ^ ^ _ ^ ^ _ ^
+/// nāvartanyā māyayā /// *.. ṣe / pūraṇasya* ///
 
-3 _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _t bh*ā*ty *e*ṣa śākyavṛṣabhaḥ k*ana*kācalābhaḥ sāndhyair ghanaiḥ par*i*vṛtaḥ śaradīva sū*ryaḥ 14* ///
+/// .. .. darśanaṃ pra + + + /// *.y. ti pūraṇasya* + /// ***samī***​**pam upasaṃkrāmya pūraṇaṃ śvo** ///
 
-4 /// na me saṃsargayogyo bhagavā*n* i + + .. .i + + thā prasthitas tasyedā .. + + + + + + + .igantum ayogyo 'smīty a .. ///
+/// + + .. .op. + + + + + /// + **t. mayi prasannaḥ sarvathā** + ///
 
-5 /// + + ṇyaḥ pūrva*ka*rmabhir evaṃ .. + + + + + .. m anena nīcena ka + + + + + + + + + + sarvasatvābhigamanī*ya* ///
+KalpM : IDP SHT 21/85; originals under IDP SHT 4181 frgs. AR (italics), AT (bold), AV (italics/bold), AY (underlined), AZ; missing frg. (italics/underlined) /// *bu*ddhe samutpannapa*kṣa*p*ā*tā tasmāt saṃrakṣayi ///
 
-v1 /// + + + .. dahyate me *h*ṛdayam / + /// .y. ktaṃ lokaiḥ sāmaraki + + + + + + + + + /// .. prāpya yo 'ha*m* evaṃ vim. ///
+/// ***tā / pūraṇa*** /// + tāḥ āgacchaṃ*tu bha*vaṃtaḥ śatruvadham ava ///
 
-2 /// *bha*gavān buddhaḥ sarvasatvasamapraṣṭa + /// + .. + + + thas tenaivābhiprasthito + + + + + + t. y. + /// .. kaṣ*ṭ*am ita eva bhagav*ān* . ///
+/// + *tato jātyaṃjan.* /// + + + **.ū ..** + + /// + ṇaḥ paṃcatapass*e*vanān nirdagdhamūrtibhi /// *........ ḥ sudhāśvetatal.* /// *.. takuṭajataru*vi**ṭapataṭasth.** /// + gaṇapar*i*vṛtaḥ ko*k*ilaḥ pramu + + + /// *....... taṃ hi śramaṇaṃ gautam.* /// + + *bhibhūtaṃ v*ā **bhūmitale vi .o** /// hasiṣyāma iti + + + + .. .. + + ///
 
-3 /// *ba*bhūva hā hato 'smi mandabhāgyaḥ pū*rva*duścaritena tāvad iyam īdṛśī mam*ā*vasthā yadi punar ni .. + /// + + + + + + + + + ///
+/// + *gacchedānīm it*​**i / tataḥ śrīgu**​*ptaḥ paricāra*kaṃ preṣay*i*tvā ha + + + + + + + pūraṇ. + + /// /// *sam idam ārabhyate* **t trailokya** /// + ta iyam asatkri*yā* kr*i*yate / + + + /// *........ . tan nāsti kutaḥ / //* \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *ity etad utthita* ^ **.. hy ayaśo** ^ \_ \_ *tya*kṣyāmi jīvitam idan na hi jīvitena dh*i*kch*ab*d. \_ ^ ^ ^ \_ *mama kāryam asti 16* \_ \_ \_ \_ \_ \_ \_ ***yanadāraḥ*** ^ \_ ^ \_ \_ \_ \_ \_ ^ kṛpāṅ kṛtvā tasya *kathaṃ* cintyate nidhanam 17 ///
 
-4 /// + + + + .. div*y*aiś *c*an*d*anac*ū*rṇa*puṣ*pavik. _ .*a*bhyarcyate daivatair bhūmi _ ^ ^ _ praveśasa*maye* _ _ ^ _ _ ^ _ _
+/// + + + + + + + /// + + + + /// .. ptaparicārako *ve*ṇuvanam upetya bhaga ///
 
-5 _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ṣa ^ ^ _ _ grāgrahastaḥ kath*am 16* tat kim idā*n*ī*m* /// + + + + + + + + + ///
+KalpM : IDP SHT 21/86 /// bhagavān mahākaruṇāpari .. /// + + + + + + .. satvahitakāmatayā ca ha + + + + + + + + + + + + + /// + + + y. + + *catu*rṣv āryasatyeṣu dra*ṣ*ṭ*av*y. .. + + + + /// .. rāṇām upacitamokṣa + /// + + bhār*ā*ṇāṃ ca vaineyānām iyaṃ vipratipattiḥ agnipūrṇ. n. .. + + + + + + /// yitvā saviṣaṃ ca *bhoja*naṃ kṛtvā vayam āhvayitavy*ā* .. + /// + ṇam idam ā*ra*bdhaṃ mā tāvad bhoḥ // yad ahaṃ duṣkaraiḥ śuṣkaḥ sarvasatvahitaṃ prati ta*s*y*ā*yam *u*pakārasya *prati*kāro 'dya sajjitaḥ 19 dhig asty a \_ ^ \_ \_ \_ \_ \_ .ān mayi dehibhiḥ mātṛbhyo vatsalatare 'py evaṃ drohaḥ prayujyate 20 tat kim i. ///
 
-KalpM : IDP SHT 21/50
+\+ + vā / // ucitaṃ lokanāthānāṃ vai \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ mi kāruṇyenābhipīḍitaḥ 21 bhūtagrahāveśavimūḍhacetā yo hy ā ^ \_ \_ ^ ^ \_ ^ \_ ti na tatra vaidyaḥ *pra*karoti \_ \_ \_ \_ ^ \_ \_ ^ ^ \_ ^ \_ \_ *22 kleśa*grahāveś*avimū*ḍhacetās tathā jano 'ya*ṃ* prakaroti pāpam tatrātma \_ \_ ^ ^ \_ ^ *pī*ḍāṃ kleśeṣu na kleśa ^ rāj. t. \_ + . u*t*th*ā*yovāca / // ānanda cīvarakam ānaya gaccha nanda pātraṃ gṛhāṇa mama rāh*ula* \_ ^ \_ \_ bhikṣūn iha tvaraya bhadrika kiṃ sthi \_ \_ \_ \_ ^ \_ ^ ^ *vi*laṃbanadeśakālaḥ 24 vaineyānām avastheyaṃ yady asmin mayy api s*th*i*t*e \_ \_ \_ ndhā ^ \_ bhūyaḥ kāyasaṃjño mahān ariḥ *25* ///
 
-132r1 /// + + + + + + + /// _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ ..ḥ pauraiḥ kṛtāṃjalipuṭ. ^ ^
+.. lābhravivarā*d iva* divasakaraṃ veṇuvanān niṣkramaṃtaṃ bhagavaṃtam avekṣya veṇu*vana* + + + + + /// devatā divyena *cakṣu*ṣā taṃ śrīguptasya gṛhagataṃ .. + + /// kya buddhapremṇā savihvala /// + s *tva*ritam *u*petya bhagavataḥ pādayor *n*i + + + + + + + + + + + /// + + + mā .. .. + + n udyaṃmya buddha .. .o .ī + + + + + +
 
-2 _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ *17* /// .. tsṛjyānyāṃ rathyāṃ yāsyāmīty atha y.
+KalpM : IDP SHT 21/87 \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *pra*sādaviniva*r*t*ī* ca \_ \_ \_ \_ ^ \_ .y. \_ 26 \_ \_ \_ \_ ^ tisnehād e .e \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ 27 an*ā*th*ānāṃ hi tva*n nātho bhītān*āṃ* \_ ^ \_ ^ \_ viśrāmabh*ū* ^ \_ \_ \_ śaraṇaṃ śaraṇārthi*nām 28* /// \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ niveśanam sade*vāsura*gandharvaṃ \_ \_ \_ \_ ^ \_ ^ \_ *2*9 tato .. /// *bhaga*vān *u*vāca kim a + ///
 
-3 /// y*e*na n*ī*th*ir* gaccha + /// + + + tatas tathāgatasaṃsargaṃ
+/// + .. .ir.. .e + + + /// + + + + + + /// + + + + /// + + + + + + + + + ///
 
-4 /// harataḥ sasaṃbhra*m*. /// + + + + + t. khal*u* yā .. + +
+/// tv. n nāśārtham anarthalu /// + bhaktavi + + /// .. vivarja .. /// + + .ś. + + + + + + ///
 
-5 /// + lama + + + /// + + + + + + + + + + +
+/// + bhagavān uvāca / // /// r n. vāsti bh. + + /// d api viṣā .. /// *ma*hāgadena hy anuli*pt*. + ///
 
-v1 /// *rath*y*ā*mukha .. .. /// + + + + + + + + + + +
+/// + + + + + + + + /// .. kin nāma bha .. /// .. .. jinaṃ vi /// *a*tha bhagavān *v*e*ṇuvan*. ///
 
-2 /// *bhaga*vān asamāptabhikṣ. /// _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ bhraṣṭam ivāmedhye _ _
+KalpM : IDP SHT 21/88 kitāḥ parimokṣit. + + + /// + + + + + + + + + + ///
 
-3 _ _ ^ _ nakaḥ 18 a _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *19* _ _ _ _ ^ _ _ _ _ ratāṃ ca parīkṣate viraca
+yāmi śrīguptan nā .. + + /// + .. *n*u*p*r*aveṣ*ṭu*ṃ* te ca nirgra*nthā* ///
 
-4 _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *20* /// atha saṃvṛtaṃ rathyāmukham ave .. .i
+ṇaḥ praviśaty atha śrī*gupt*. /// nāny upalabdhavṛttāntā .. + + ///
 
-5 + + + + + + + + + /// ḍavaśād bhūmim abhi + + + +
+gaṇayitvā pralapi /// ḥ saṃprati dvitīyāṃ dvāram. + ///
 
-KalpM : IDP SHT 21/51
+ri tṛṇāni prapatitāni / /// \_ \_ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ nveṣī dhāvati vyākulo vā bhūmi \_ \_ \_ ^ \_ \_ ^ \_ \_ .. ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ ^ naikahaṃsā naḷinīva dahyate + ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ yanam sasaṃbhramā \_ ^ ^ \_ ^ \_ ^ \_ ^ \_ ^ \_ \_ ^ ^ \_ ^ \_ ^ \_ .. nirdhotakāṃcananibha ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ *saṃ*kocam eti niyataṃ tad ṛ. \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ .. apy ardhadagdham api \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ manasāṃ bhuvi tādṛśasya \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ .. *ta* sminn aṃtare bhaga + + + + /// + + + + + + .. + + .. ///
 
-141r1 /// + + *vā*sukiprabhṛtīnāṃ nāgānāṃ viṣam aviṣaṃ syā*t* . /// + + + na gṛhāṇi kṣe + + + + + + + ///
+KalpM : IDP SHT 21/89 /// + + + // .r. .. .c. .y. + .. yur utpa + + ///
 
-2 /// + + .. kuta*ḥ* // bhindyād idaṃ jaladadurdinam unnataṃ *ca mattadvipe*ndrakalilaṃ dviṣatāṃ ca sai*n*yam sa*r*va*jña* _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _
+/// *śrīgu*pta uvāca // bhagavann yadi te kaṃ + + ///
 
-3 ^ _ _ *8 cī*n*a*r*ā*jakumārasya tām ātmanaś cakṣur.i + /// .. pramuditamanasaḥ pūrvam eva ca sa + ///
+/// + + p*r*eṣito dūta iti / tataḥ ś*r*ī*gupta* ///
 
-4 /// *ca*kṣur vviśuddhaṃ / sedānīṃ māṃsacakṣuṣi prajñā + /// + ddhe / buddhavacanamāhātmyavismitaḥ prāha _ _ _ _ _ ^ _ _ ^ _ _ _ _ _ _ _ ^ _ _ ^ _
+/// + + .. .. kṛta iti śrīgupta uv*āca* \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ . *ā*tmavadhāya dattam 78 bhaga*vān* ///
 
-5 /// .i .. ś*r*ot*r*ābh*y*āṃ yan *m*ayā sād. _ _ cakṣur vvai _ _ ^ _ _ ^ śuddham 9 _ _ _ _ ^ _ _ ^ _ _ _ _ _ _ _ ^ _ _ ^ _ _
+/// m iti bhagavān *u*vāca // ya .. ///
 
-v1 _ _ _ _ _ naratnā*ṃ*ja*nena* svāsthyan nītaṃ hy adya cakṣurdvaya _ *10* _ _ *śā*kyamunau janaḥ *sah*ṛdayaḥ ko nāma moh. ^ _ _ _ _ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _
+KalpM : IDP SHT 21/90 \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ vā mama vibho deh. ^ \_ \_ ^ \_ /// tat*o* bhagavatā bh. ///
 
-2 _ ^ ^ _ ^ tair mṛdupadair vvākyaiḥ kṛtānugrahaḥ m. _ _ ^ ^ _ ndriyaṃ kṛśamatir mleccho 'pi saṃbudhyata iti 11 ///
+/// \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ vacaḥ bhujyatāṃ \_ ^ \_ \_ \_ *viṣa*ṃ vilayam eṣyati ///
 
-3 /// + .ī .. bhir avetya prasādāya praya*titavyam /* tadyathānuśrūyate rājñā kila kaś*c*i .. ///
+/// .. kṣitum āra .. /// + + + .. davasā ///
 
-4 /// + + s tad upagamya caṇḍālasyājñā dattā vadhy. /// *pu*r*u*ṣa iti / sa ca + + + .. + .. + + + ///
+/// + .. bhyavah. .. /// + + + + + + + ///
 
-5 /// + + .o rājaśāsanam atikramasīti coktaḥ /// + + + .itāḥ khal. .. + + + + + + + + ///
+/// praśāṃto 'tha /// + + + + + + + ///
 
-KalpM : IDP SHT 21/52
+/// 82 andh. \_ \_ ^ \_ \_ k. m aham āśri ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *83* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ ktuṃ na śakto 'smi \_ \_ \_ \_ ^ \_ ^ \_ d.m 84 viṣapā ///
 
-146r1 sarvajña iti viśr*utaḥ* _ _ _ _ ^ _ _ mi sarvasatvānukampakam 6 yeṣāṃ ca _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ m avaiti buddhaḥ _ _ ^ *tīr*thakagaṇai
+/// + + + + + /// kim i*da*m *u*pa*nītaṃ* ///
 
-2 *r a*navāptapūrvo yo _ ^ _ ^ ^ ^ _ ^ gato jinena 7 sa bhagavaṃtam upasaṃkrāmya dakṣ*i*ṇajānumaṇḍala*ṃ* pṛth*ivyāṃ* + /// *pu*ṭaḥ prāha / // dīkṣā smṛtā yadi ^
+KalpM : IDP SHT 21/91 /// + + + bahava .. + .y. + + + + ///
 
-3 varṇacatuṣṭayasya _ _ ^ *ni*r*vṛ*tisukhaṃ yadi madvidho 'pi sādhu prajāhitasamudyatasarvabhāva pr. _ ^ _ ^ ^ ^ _ ^ ^ _ pamānaḥ 8 tataḥ parama*kāru*
+/// + + .. kais tīrthyair ākīrṇā babh*ūva* ///
 
-4 ṇiko bhagavān buddhaḥ śata /// + kāśenojvalacakrabiṃbālaṃkṛtamadhy*e*na tanutāmrav*i*malajālāvaga + /// + + + ṣu natam āśaya*ṃ* bhadrak. + +
+/// .. praśna iti naiṣa dhārmakathik. ///
 
-5 v*i*śeṣaṃ śi + .i + + .i + + /// + + *pravra*ja vatsa visrabdhan nāsti tathāgatasya dharmeṣv ācāryamuṣṭir na prāde .. /// + + + + + + + khyaṃ na saṃba + + +
+/// + + + praś*n*e parihāro .. + + ///
 
-v1 .. sanaṃ na p. .. + + + /// + + + *yo*gakṣemakaro hi mayādhigato mārgaḥ sarvapaṇyaś ca mayāyam a /// + + + + + + + śāstraṃ jāti .. +
+/// + + + sy*ā*sya vin*ir*ṇayam ///
 
-2 .. tra vibhavān avekṣate /// + .. hāsaraś caturṇāṃ varṇānāṃ viśuddhim āvahat*y* ayaṃ dharmavinayaḥ paśya .. /// _ _ ^ _ ^ ^ ^ _ na tṛṣā*ṃ* cchinatti keṣāṃ gṛ*he*
+/// myata iti / rājovāca / ya ///
 
-3 ṣu timiran na nihaṃti *dīpaḥ sarva*jñaśāsanam upetya ca ko manuṣyo nyāyapravṛttamatir arcchati nārthasi*ddh*i*m 9* _ _ ^ _ ^ ^ ^ p*i*ttaharī dvijānāṃ śūdrāṃs tu pi*tta*
+/// + + bhavanto darśitā ete + ///
 
-4 *v*ihatān na vimocye*ta* _ _ ^ _ kṣayakṛto 'pi bhaved viśeṣo dṛṣṭād adṛṣṭa ^ ^ .ā ^ ^ ha kṣamaṃ hi 10 yasmāt .. vātakapha
+/// + + .. te 2 + + + + + + ///
 
-5 pittavighātakṛ .i _ _ ^ _ ^ ^ ^ _ k*r*iyate viśeṣaḥ rāgādidoṣam aśa _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ viśeṣaḥ 11 y. + + + + + +
+KalpM : IDP SHT 21/92 /// *3* \_ \_ \_ \_ ^ \_ \_ .y. \_ \_ hāryam idaṃ muneḥ ṣaṭtsa \_ \_ ^ \_ \_ \_ yac chakyaṃ n. bh. v. .t. \_ *4* \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ \_ ^ ^ ^ \_ \_ \_ \_ \_ ^ \_ dhyaḥ katham iva yad ayaṃ siddho vidhiśatai*ḥ* \_ \_ \_ . *a*gnitoyakṣitidharapata \_ \_ \_ ^ ^ ^ \_ \_ \_ \_ \_ ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ \_ ^ navidhau 5 vikrīya lavaṇaṃ naṣṭas tīrth. \_ \_ ^ \_ ^ \_ḥ yac ceṣyate ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *6* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ gāṃ dvijaḥ ṣa*ṭt*r*iṃ*śadbhiḥ paṇaiḥ kṛtsnaṃ \_ \_ \_ \_ ^ \_ ^ \_ 7 mākṣīkāsvāda \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ .ān 8 jīvo vaḥ paśavaḥ śālir abhipre \_ ^ \_ ^ \_ḥ śarīrabhakṣaṇe do \_ \_ \_ \_ \_ ^ \_ ^ \_ *9* \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ ātmaghātād adharmo .i \_ \_ \_ \_ ^ \_ ṣaṇāt *10* ///
 
-KalpM : IDP SHT 21/53; frg. 4 missing (in italics)
+KalpM : IDP SHT 21/93 /// + .. tuśaḥ pra .. + ktam evaṃ kāmānām āsvādā /// .. prasāraṇam a*va*boddhavyam / yathā tantun*ā* /// śīlataṃtur utkṣipyate / śīlataṃtunā .. /// ā*d*īnavānupaśyanā yogena gāḍham avaba /// .. man yatnenā*p*i saṃvaradaśāṃ śamathaṃ tayā /// *rā*jakule ni*rdāyā*de saṃvṛtte tapovanāt ku
 
-147r1 + + + + h. t. n. .. .. ṣ. + + + + + + + + + + + /// + + + + + + + + + + + .ṛ + + + + + + /// *.......... jana .......*
+KalpM : IDP SHT 21/94 *mā*raḥ paurair ānīya pr. + + /// *śaya*nīyapālaiḥ śayana .u .. .. /// dhiruhya tasmād eva śayanīy*ā*dh*i*kṛtāt puruṣāt snā naprāvaraṇapāna + /// + + .. viśeṣāt prārthayitum ā .. /// + + na puruṣeṇa vijñāpitaḥ pravibhaktādhikāro 'yaṃ devasya bhṛ*t*yaja*naḥ* /// + + + hi mamādhikāro na snāna + + /// + + + eṣa dṛṣṭāṃto 'yaṃ punar artho draṣ*ṭavyaḥ* yathā pravibhaktakarmāṇo r*ā* /// + + + + pakulabhogayaśaḥpriy. + /// + + + tukāni anyad eva hy ārogyajanakaṃ karma + .. .. rūpādijanakāni ya + + + /// + + *śa*yyāsanādhikṛtāḥ satpuruṣā + /// + + .. uccakulīnasaṃvartanīyaṃ karma kṛtvā vibhavā *di*saṃvartanīyāni ca ka + + + /// *uccaku*līnasaṃvartanīyāt karma*ṇ*o .. /// + + .. tam āpnoti arthalābhikayā acinaṃ tad uccakulī
 
-2 + + + pravrajiṣyasi v. + *pra*vrajiṣyāmīty āha + + /// + + + + + + + .. sitajaladharavaragok*alaviṃ*k*apa*rabhṛtabhṛṅgarāja .. + /// *........ muravaduṃdubhibrahmasvaro .........*
+KalpM : IDP SHT 21/95; original of one fragm. under IDP SHT 4181 frg. AU (in italics) yathā svadeśābhi + + + + /// + + lokābhimukha + /// *.. .i yathā vaidyasya* ///
 
-3 + + + śrotramanasī samabhiprahl*āday*. /// + + + + + + *e*hi bhikṣo cara brahmacarya*m iti* ehīti coktaḥ sa tathāga*tena muṇḍaś ca kāṣāyaparītadehaḥ sadyaḥ pra*
+\+ śrama iti evaṃ .. /// r *i*ti / yathā ca grām. /// + + + + + + + ///
 
-4 *śānte*ndriya eva tasthau nipacchito buddhamanorathena 13 atha khalv ehibhikṣukadharmi*ṇy upa*saṃpanne tatrabhavaty upāli*ni* /// *..... bhadrikaprabhṛtayaḥ .......*
+.. le .. .. ti / evam ayaṃ + /// + + nti nimittāni /// + + + + + + ///
 
-5 + + karmaṇopasaṃpadya bhagavaṃtam abhigatās tato bhagavatābhihitāḥ kriya + + + + /// + + ..ṃ pādavandanam iti / /// *............. ṣmāśvaji .........*
+.. s. .. .t. r iti / yathā vai .. /// .. + .. ni prasādama + /// + + + + + + + ///
 
-v1 /// .. ṣv āyuṣmati copālini pratyaṃtāvasthite / bhadrikaḥ śākyarājā vṛṣabha .. + + + + /// *śāk*y*a*putrāṇām agrataḥ pray. /// *....... śākyā bhikṣū ........*
+\+ .ā dayate dāna /// *ata* eva caitad ucyate */ //* \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ śayituṃ pradātā \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ bhiṣak svabhava*n*. ^ ^ \_ ^ \_ \_ ^ *// ṛ // dvābhyāṃ strībhyām.* ///
 
-2 /// + copāliparyāyam āgatās ta āyuṣ*m*aṃtam upālinam āsādya malayagiri /// + saṃkaṭapratihatā iva sā*garormayaḥ pratinivṛttāḥ kathaṃ n. ..........*
+KalpM : IDP SHT 21/96 /// + + + tayā punar dvitīyayā striyā āmrā .. ///
 
-3 /// + bhṛśavivṛddhayaśasīkṣvāku .. /// + + + + + + yasaṃskārābhisaṃskṛtapū .. /// svasya paricārakasya śūdra + /// *....ijasya nāpitakulotpannasya ........*
+/// + .. phalāḥ saṃvṛttāḥ sā punar āmraphalāni s. ///
 
-4 /// + ti / bhagava*tābhi*hitāḥ k*r*iy. .. + /// + + + + + + śāk*y*āḥ prāhur bhagava*n* . + /// + .. yam iti / bha*gavān āha* /// *mānaprahāṇāyāyaṃ dharmaḥ ........*
+/// .rāṇīti / tayā *ka*thitam evaṃ mayā tāny ā + ///
 
-5 /// .. kyāḥ pā .. + + + + + + + + + /// + + + + + + + + + + + + + + + + + /// + + + + + + + + + + ///* ............... .i ś. .....*
+/// pi nāvaśeṣīkṛtā*n*y *e*ṣa dṛṣṭāntaḥ ayaṃ pu*nar artho draṣṭavyaḥ* ///
 
-KalpM : IDP SHT 21/54
+/// + pūrvasukṛtaphalaṃ bhuktaṃ na tu bījam avaśe*ṣīkṛtam* + + ///
 
-153r1 /// .. vadhāraṇa + ///
+/// + *pha*lāny upabhuṃkte sa tena pūrvake .. + + + + + + ///
 
-2 /// .. yāmi pa*r*v*atān* ///
+KalpM : IDP SHT 21/97 kā ///
 
-3 /// .. yagrahī .. ///
+a ///
 
-4 /// py uktam / // a .. ///
+atha ///
 
-5 /// r vviśīrṇaḥ 6 + ///
+evaṃ dṛ ///
 
-v1 /// .. viluḷitaṃ ci .. ///
+KalpM : IDP SHT 21/98 /// + + + + + + + + + + + + *bha*gavato buddhir utp*an*n*ā* ///
 
-2 /// vahayoyaṃtra + ///
+/// + nmapar*i*va*r*t. v. + .y. .. + r *a*pi satvair nābhāṣṭaḥ .. + ///
 
-3 /// .. sūryavarmā + ///
+/// tvād ata eva caitad ucyate / // dṛṣṭvā natān sura ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ \_ \_ ^ \_ staraguṇān iva śaṃkhabhaṭ*ṭ*aḥ *// saṃgrahaḥ //* \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ sthā / // // bhikṣo*s* t*āk*ṣ*aśila*k*as*y*a ā*rya + + + ///
 
-4 /// ś cittam utpā*d*i + ///
+/// *samā*pta 9 // samāptā ca kalpanāmaṇḍitikā dṛṣṭā*n*t*a* ///
 
-5 /// .. vṛddhatara .. + ///
+/// + + lā ta mā .. .. .. .. .ī .ai + .. + + skandhādimātrakṛtabuddha ///
 
-KalpM : IDP SHT 21/55
+/// + + + + + + + + + + + + + .. māvagamāś. .. ///
 
-154r1 jayamitro ///
+KalpM : IDP SHT 21/99; original missing Anhang A (part of story 2) /// tyaṃ tad arhasi ///
 
-2 d bhaktatarpaṇ. /// .. tha vṛtte pariveṣe so 'm*āt*y. + + + ///
+/// ṭitacchin. .. ///
 
-3 vṛttaḥ pari .. /// .. kuto 'tra prasādo ya eva teṣāṃ bhi ///
+/// ca kauśika kri ///
 
-4 stha .i + + /// + + + + .. pāṇibhyāṃ pidhāyovāca ///
+/// d. yeya ///
 
-5 + + + + + /// + + + + + + .. + .. + .. .. ///
+KalpM : IDP SHT 21/100 Anhang B (part of story 46); cf. KalpM p. 219.19; 220.6,7) /// bhṛśam api paripīḍitāt .a ///
 
-v2 taca + + /// + + + + .. k*a*lyāṇ. .. s. v. me ///
+/// + .. bandhuviyogā .i + ///
 
-3 vijñāyam. /// + .. + .. m ākhyātāḥ na ca śakya ///
+/// + + + .. .. .i + + + ///
 
-4 satpuruṣo /// _ _ _ _ garbhāḥ pracchannā nopalakṣ*y*an*t*e 4 ///
+/// + + + .v. viśeṣe va .l. + ///
 
-5 ti ca saṃ .. /// .. s. y. .. .. .i .. .. + + + + ///
+/// . ch*a*nnakalyāṇaṃ bhasmaccha ///
 
-KalpM : IDP SHT 21/56
+KalpM : IDP SHT 21/101 Anhang C (part of story 67) /// ḥ. pūraṇaḥ ///
 
-161r1 /// + + + samutpanno devatābhir api c*ā*vadhy*ā*t*ā*s t*ad*vṛttāntābhijñāiś ca puṣpair dhigdhigvādenāvakīrṇās teṣāṃ ///
+/// tīti yad a .e ///
 
-2 /// .. kṛtāṃjalayaḥ praṇipatya vijñāpayema // tava vacanam atikrāmya tribhavaguro roṣarākṣasāvi*ṣṭāḥ* _ _ _ _ _ _ _ _ _ _ ^ _ _ _ *13*
+KalpM : IDP SHT 21/102; original missing Anhang D (part of story 67) /// thā pūraṇo ///
 
-3 _ _ _ _ kṛtvā pu*na*r apy ājñāṃ prayaccha kāruṇika atyūrjitāṃ ca tāvac chṛṇu pratijñāṃ tva _ _ _ *14* _ _ _ _ _ _ _ _ _ _ ^ _ ^
+/// yugaḷeno ///
 
-4 _ _ _ ājñāpa*yi*ṣyasi *na* te vacanāni vilomayiṣyāmaḥ 15 atha teṣāṃ bhikṣūṇāṃ ci + + + ///
+KalpM : IDP SHT 21/103 Anhang E /// bhiktiśya ///
 
-5 ^ ^ ^ _ _ _ r. i _ _ _ _ ^ ^ kārya eva satataṃ te .āṃ ^ _ *nugra*haḥ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _
+/// .a .. .e .ā ///
 
-v1 ^ ^ ^ _ _ _ t. _ trā ^ _ *16* + + + .. bhagavāns tṛṇasaṃstarād u*t*th*āya* + + vārāmam. .. .. + + + ///
+/// .. .r. t. t. .. ///
 
-2 /// *kṛ*tāṃjalayaḥ *procu*ḥ // aho 'tikaruṇātmako 'yam ṛṣipuṃgavo yaj janaiḥ pramādam a ^ _ ^ _ ^ ^ ^ _ ^ _ _ ^ _ ^ _ ^ ^ ^ _ ^ _ ^ ^ ^
+/// cīvaraṃ va + ///
 
-3 _ ^ _ _ dhanaḥ ka*daś*v*a*m api sārathir damayatīti saṃcintayan 17 tato bhagavān kauśāṃbeyā .. + + ///
+KalpM : IDP SHT 21/104 Anhang F /// .um. h. .. + ///
 
-4 /// + m upetya bhagavataḥ pādayor nipatya kṛtāṃjalayaḥ kathayitum ārabdhā vayaṃ hi kalahabhaṇḍanābhi ///
+/// .bhiktiḥ paṃca ///
 
-5 /// + i *saṃ*ghabhedāya ca pratipannāḥ / .. .ādh. . *bhaga*vāṃs tān dharmān upadiśatu ye dharmāḥ priyakāriṇaś ca ///
+/// mi caturth. .. ///
 
-KalpM : IDP SHT 21/57
+/// hitena vya .e ///
 
-163r1 /// t. bhavasi .. /// r iti / sa punar *e*vaṃ vijñāpayitum ārabdhaḥ evam apy ah*an* n*a* + /// rtum iti sū +
+KalpM : IDP SHT 21/105; original missing Anhang G /// hi ye mauṣṭikāś ca nanu ///
 
-2 /// + bhojanasya /// + + m / āyuṣm*āṃs t*u bhaddālir bhagavataḥ *sāṃ*tikād apakrāmya paraṃ vrīḍam āpanna /// yāmāsa // pr.
+/// tena divyāṃ ś*r*iyaṃ ///
 
-3 _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ me katham iva ca mayā _ taḥ sa bhūpradeśo 'dya na viśīrṇaḥ 3 rakṣāṃsi piśācāś *ca* _ ^ .i .ā .o ^
+/// janitasya ///
 
-4 _ ^ _ _ _ _ _ _ _ _ _ ^ haṃty ahaṃ tu pr. _ _ _ *4* ^ ^ ^ ^ ^ ^ _ _ _ ^ taṃ vābhaviṣyat krimibhir apahṛtaṃ vā pāṃsubhi _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ _
+/// tr*i*daśālayasya mā ///
 
-5 ^ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ _ damātravyapa _ *5* + + + + + + + + + + + + + bhūtas *t*ena traimāsena na śaśāka bhaga + ///
+/// bhād vāy*u*r i .. ///
 
-v1 /// + yā dahyamāna .. /// + + + + + + prāhuḥ // idaṃ cīvarakam ādaya kriyate loka _ ^ _ _ _
+KalpM : IDP SHT 21/106; original under IDP SHT 810 frg. 36 Anhang H /// asako brāhma ///
 
-2 _ _ ^ _ _ _ _ _ _ _ ^ _ ^ ca 6 tadada ^ ^ ^ _ ^ _ ^ ^ ^ ^ ^ ^ _ ^ _ ^ _ḥ gurujanaparitoṣakāṅkṣiṇaḥ śramama ^ ^ ^ _ ^ _ ^
+/// bhi .. + + ///
 
-3 _ *7* /// ^ _ _ _ _ _ ^ ^ .. ṇamatitvān na gaṇitaṃ parityaktā lajjā sadasi vi*vṛ*tā me capalatā na dṛṣṭo dhik ch. _ ^ ^ ra iti nā _ ^ ^ ^ _ ^ _ _
+/// .. .. + + ///
 
-4 _ _ ko vivadit*um*. _ _ ^ ^ ^ _ *8* /// + + + brahmacāri*bh*ir uktaḥ prasādaya bhagavantam iti sa uvāca // mamāpi + /// *au*tsukyaṃ prasā + ///
+/// .. cchāsa .. paro ///
 
-5 /// .. .. mas. a .i /// cuḥ vītasarvās*r*avasyopasarpataḥ kas *t*ava viṣāda *iti sa uvā*ca / // + + ///
+KalpM : IDP SHT 21/107; original missing Anhang I /// v. prāṇa .ṛ ///
 
-KalpM : IDP SHT 21/58
+/// .u devaḥ // ca ///
 
-164r1 /// sahāmi tena yad iha pr. .. + + ///
+/// āścārya ///
 
-2 /// va niścaya iti so 'bra*vīt* ///
+/// mānuṣyakatha ///
 
-3 /// + sa pariṣadgataṃ bhaga*vantaṃ* ///
+/// .ānām alpa ///
 
-4 /// .ṛśaṃ kṣāmākṣasya kṣudu .. + ///
+/// s. ton.. ///
 
-5 /// vihatam abhavi + + ///
+KalpM : IDP SHT 21/108 Anhang K /// + caraṇapraha .. ///
 
-v1 /// bhaddāle iha syā .. + ///
+/// vati niyamo ///
 
-2 /// d anyeṣāṃ bhikṣūṇām ā + ///
+/// + rma vākkā ///
 
-3 /// ti / evam āryasatya .. ///
+/// ..ḥ samuttiṣṭha + ///
 
-4 /// m mohapuruṣa tadā ceta ///
+/// ghārāme ke .. .i ///
 
-5 /// pratyayo jātaḥ mā .. ..///
+/// + sādhu sādhu .. .. ///
 
-KalpM : IDP SHT 21/59
+/// + .y. vam uktaś ca .. ///
 
-165r1 sthaviraś ca bhikṣur yadi na kṣī .. ///
+/// + .. pari ///
 
-2 tasyāsravakṣayaṃ vadati .. ///
+/// krāmya ca sa .. .. ///
 
-3 to nāpaśyata iti / + + ///
+/// .. .ā .. .i .. .. ///
 
-4 naś ca nājānato nāpa + ///
+KalpM : IDP SHT 21/109 Anhang L; fol. 100///
 
-5 + .ān iti vipratipanna + ///
+\+ + + + + + + + .. .. .. .. ///
 
-v1 + *p*rayatitavyam / tadya*thānuśrūyate* ///
+ptakālam athavā proktam etad bhaga*vatā* ///
 
-2 nuyātreṇānugatas tūrya + + + + + ///
+dharmadarśanam āhu + + + + + + ///
 
-3 rāśir asthiro babhūva + + + + + + ///
+\+ + + .i .. + .e + + + + + + ///
 
-4 tphulladṛṣṭiḥ kaṣṭam ida + + + + + ///
+paśyāmi tasmād vi + + + ///
 
-5 .. tam iva diśaḥ kṣipamā + + + + + ///
+rad*bh*ir asakṛt kāryaṃ kṛtvā gṛhṇā ///
 
-KalpM : IDP SHT 21/60
+\+ + + + + + + + āhaṃ .. ///
 
-166r1 + + + + + /// + + + + + cana*m a*nudhāvaṃti g. /// + + + + + + .. ravivaram anu .. /// pādapalatā .ai /// .. ṅg.ḥ rājā vicārayituṃ pravṛ*ttaḥ*
+KalpM : IDP SHT 21/110 Anhang M /// .. śar*ī*ravṛkṣa*ṃ* vaṭavṛkṣam ivāṇu vaṭabīja ///
 
-2 k. + + .. + /// .. gaṇayitvā .. *kiṃ* svit samīpa /// + + + + .. kūṭam āplutya vrajāmī*ti* /// topayā .. + + /// iṃ .āme kṛtvā sukṛtaṃ syād iti vi ..
+/// *tas*māc ca pūrvakarmabhir ā*kṣ*iptan navam ihotpa + ///
 
-3 bhūto 'bhavat. /// .. rśvaḥ pavano + + + .. .. + + /// + + + + *u*llikhyamānamastaka + /// + + mya pradhāvita eva / tataḥ sa *rā*
+/// .. nīmāni .. .. .. + + + + .. .i e .āṃ .. ///
 
-4 jā kaṇ*ṭh*ak. + /// + bhadrav. + + + + /// + ṣṭanaḥ parvatapāṣāṇodgha + + ///
+/// + tu k. .. .. .. + + + + .. .. .. + ///
 
-5 /// *hasti*pakam *u*vāca // pra .. + + + ///
+/// karma janitaṃ janmādy akarmajaṃ tv aparimita ///
 
-v1 /// na vṛddhena śvāsenonnāmya + + + ///
+/// .or.. .. .. .. .. .. vismitaḥ prāha / + ///
 
-2 .. ṇ. r uv*ā*ca .. /// + dinaṃ mu .. + + + /// maṃtrān paramarṣibhāṣitāṃ ka .. ///
+KalpM : IDP SHT 21/111; original under IDP SHT X 4318 Anhang N /// ete hy advayavādino bhag*avataḥ* ///
 
-3 r ivauṣadhībal. /// *aṃ*kuśanigrahe .. + + /// + + + .. lam iti / tataḥ samī + /// + *s*v*ā*minn imāṃ latām ālaṃbasveti / ///
+/// .. pareṣu tṛṇavad bhasmīkṛte + + + ///
 
-4 rā*ja*ha*st*i*pakau* /// .. tāṃ vṛkṣaśākha*m ā*lambya sthitau / *ha*stī tāṃ hastinīm abhi .. /// + taḥ .. .. + /// .. pr*ā*ṇaḥ śanakaiḥ skandhāvāram anup*r*ā*ptaḥ* ///
+/// pyam āryatvam avekṣya dṛṣṭasatyā .. ///
 
-5 + + + + + /// + + + + + + .. ca *ba*hubhir a .i /// + + + + + m ādāyābhigat. /// nmadhyagatasya /// + .āmayāmāsa / rājñā ca k*ru*d*dh*e*na* ///
+/// // .ā .o .. ..ṃ cit*t*am a + ///
 
-KalpM : IDP SHT 21/61
+KalpM : IDP SHT 21/112 Anhang O /// + + + + + .. .. + + .. .r. n. da*r*śanam. ///
 
-167r1 /// + + + + + + + + *hastipa*kaḥ kṛtāṃjalir uvāca / + + + + + ///
+/// .. tan na śāsvatam ato nocchinnam apy aṅku ///
 
-2 /// + + + + .. + + + + + *gi*lemān ayoguḷān iti + + + .. + + ///
+/// + + + + + .. rāhi ..ḥ p*r*ītisu .. ///
 
-3 /// + + evam abhivinīt*o* 'ya*ṃ* nāgas tathodbhrānta iti / tac ca vacanam u .. ///
+/// + + .y. + satyātman. ko 'yaṃ mucyat. ///
 
-4 /// yenaiṣa doṣeṇa tām avasthān nītas tasya doṣasya na vayaṃ cikitsām. ///
-
-5 /// .i .. mi yenāyam abhi*vinīt*o *nā*go 'smākam avineyaḥ saṃv*ṛtta*ḥ .. ///
-
-v1 /// .. cetasaḥ 4 rāgo hy eṣa ^ _ .. .y.ḥ katham apy upajāyate kayāpi _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *5* ///
-
-2 /// .. bhadra kim upekṣito 'yaṃ vyādhiv*i*śeṣo lokena āho svit kaścid asya praśamā .. ///
-
-3 /// _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ gatiṃ tv asyānabhijñāya nirvartante hatodyamāḥ 6 tyajanti vi ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^
-
-4 _ _ _ _ _ _ _ ^ _ ^ _ *7* _ _ _ _ ^ _ _ _ _ _ _ tatra _ ^ _ _ _ _ yanti mūlāni kāmarāga ^ _ ^ .iḥ *8* _ _ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ ^
-
-5 _ _ ^ _ _ _ _ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ _ _ _ _ _ _ ^ _ _ r bhavagatigahane 'smiṃś ca _ _ ^ _ _ _ _ _ _ ^ _ _ ^ ^ ^ ^
-
-KalpM : IDP SHT 21/62; cf. Divy 361-362
-
-172r1 /// *vyavasitenottaptahemapra*bhaṃ bauddhaṃ rūpa /// + + + + kṛtam kṛtvā rūpam ahaṃ tad eva naya*na*pr*ah*l*ā*d*ikaṃ dehi*nām eṣyāmy arkka)*may*ūkh*a* + + + + + +
-
-2 /// atha /// *kuṇa*pam apanīya tathāgatarūpadarśanotsuko 'vasthitaḥ *mā*raś ca vanagahanam anupravi*śya* + + + +
-
-3 /// + + + + + /// *āra*bdho niṣkramituṃ vakṣyate hi / // tathāgataṃ vapur athottama*la*kṣaṇāḍhyam ādarśayan nayanaś*āntikaraṃ*
-
-4 /// + + + + + /// *a*sau tad alaṃcakāra 27 atha vyāmaprabhāmaṇḍalamaṇḍitam asecanakadarśanaṃ bhagavato rūpa
-
-5 /// + + + + + /// na pārśvena maudgalyāyanam āyuṣmantam ānaṃdaṃ buddhapātravyagrakaraṃ sthavirakāśyapānuruddha*subhūtiprabhṛtīnāṃ*
-
-v1 /// + + + + + /// *bhi*kṣuśatair ardhacandreṇānuparivṛtaṃ buddham ādarśayitvā māraḥ sthavirasyopaguptasyāntikam upagata
-
-2 /// + + + + + /// .. *pramuditamanā*s tvaritam āsanād utthāya nirīkṣamāṇa uvāca // dhig astu tān *n*iṣkaruṇām anityatāṃ bhinatti rūpāṇi +
-
-3 /// + + + + + /// + āgatam 28 sa tathāgatālaṃbanayā budhyā tathā vyāsakta*ma*nāḥ saṃvṛtto yathā buddham evā + +
-
-4 /// *padma*muku*lapratimam*. /// + *a*ho rūpaśobhā bhagavataḥ kiṃ bahunā / // vaktrenābhibha*vaty* ayaṃ hi kamalan *n*īlotpalaṃ + + +
-
-5 /// *priyata*yā candraṃ samā*ptadyutim* . /// *mahodadhi*ṃ sthiratayā meruṃ ravin tejasā gatyā .. .. .*a*ve*kṣite*na vṛṣabhaṃ va*rṇena* + + + + +
-
-KalpM : IDP SHT 21/63
-
-179r1 /// + + kṣitan na cāsya kalpakoṭīsahasreṣv ap*i* ki*ṃ*c*i* ///
-
-2 /// + .. pratyākhyāto 'nyaṃ bhikṣum abhigataḥ pravrājaya mām i*t*i ///
-
-3 /// *stha*viraśāradvatīputro na cāsmy anena pravrājita iti / + + ///
-
-4 /// ḥ / sa mahāvaidyapratyākhyāta ivāturo yena ye*na* + + ///
-
-5 /// .. .. .. re .i .. .. .. .. .. .. .. .. .. .ī .. + + + + + ///
-
-v1 /// yo 'ham evam adhanyo 'kṛtapuṇyaś ca m*ā* t*ā*vad bh*o*ḥ // + + + ///
-
-2 _ _ _ _ _ _ ^ _ _ ^ _ _ _ _ _ _ _ sya satvādhamasya 1 etasminn aṃtare vaineyavatsalo + + ///
-
-3 /// + gato vakṣyate hi / // sarvajñasaṃtānanivāsinī hi _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^
-
-4 _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ *2* atha bhagavān amalakamalaprakāśam ujjvala ///
-
-KalpM : IDP SHT 21/64
-
-181r1 /// + + + *śā*radvatīputra ekāṃsam u .. /// + + *ta*thāgatam*ā*hātmyav*i*smayākṣ. + ///
-
-2 /// + + brūhīdānīṃ jñeyanistīrṇapā*ra* _ _ _ _ _ ^ _ _ ^ _ _ _ _ _ _ _ ^ _ _ ^ vṛkṣakṣiptaṃ bījaṃ yad vimokṣasya _ _ *9* ///
-
-3 /// + .. *va*tsa / pratyekabuddhānām api .. /// + + sa kāṣṭhārtham araṇyam anuprāpta ///
-
-4 /// mayena bhagavān buddho 'nuprāpto + + + /// .. n. guṇasaṃbhāvanāṃ kṛtvā sarvāśaye ///
-
-5 /// tan mok*ṣ*abījam aham asya ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ḥ adhyāśayena khal*u* buddhanama ^ _ _ _ _ ^
-
-v1 _ ^ ^ ^ _ ^ ^ _ sy. d. t. 10 tato bhagavatā + + + /// .. kavairāgyam avāptavān / kim idam up*anītam*. ///
-
-2 /// *kuśa*lamūlam amṛtaphalaṃ bhavati kim. + + + /// yata iti prāmodyam utpādaya / bhikṣū + + + ///
-
-3 /// + + bhagavaṃtaṃ pravrajitam anupravraji*tāḥ* /// + *tath*āgatasya prabhāvam avekṣya yeṣāṃ + + + ///
-
-4 /// + + .. laṃ yena pratyekabuddhavi + /// + + + nvāgata iti 3 nagaropame va + + + + ///
-
-5 /// + + + *bu*ddhir utpannā yadi bhagavān a + /// + + + yaṃti tad *v*ayam api buddhatvāyo + + + + ///
-
-KalpM : IDP SHT 21/65
-
-183r1 _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ *ka*nakādrir ivāvasiktaḥ 7 aparo 'bra*vīt* + + /// + .. + + pr. + + +
-
-2 /// + *ū*cur ayaṃ sa hīnapratijñaḥ śā*kyaputraḥ* /// *t*yajya tad atiduṣkar. ..
-
-3 + + + + + + + + + bh*o*vādy. _ ^ _ _ _ _ _ _ _ ^ _ ^ _ t sthitair eva tu vaktavya _ _ _ _ ^ _ ^ _ *9* /// *pu*nar bhagavān upasasa*rpa*
-
-4 tathā tathā hi // uttasthus taṃ samālokya pūrṇacandrā ^ _ ^ _ _ _ _ _ m ivālokya sāgarasya ^ _ ^ _ *10* _ _ _ _ ^ _ _ _ _ _ _ buddhatejasā mahāra
-
-5 jjubhir. _ _ dhvajo _ _ ^ _ ^ _ 11 ya _ _ _ ^ _ _ _ _ _ .e _ ^ _ ^ yā _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *12 ka*lpeṣv anekeṣu
-
-v1 nihatya mānaṃ _ .mā ^ _ _ praṇat. n. ru .y.ḥ buddha ^ _ _ ^ ^ _ ^ _ _ *kaḥ* ś*a*knuy*ā*t sth*ā*tum agau*raveṇa 13* _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ *śāk*y*ar*ṣabham āvraja*n*tam
-
-2 yadā natā connamate ca bhūmiḥ śailāś ca neme tṛṇava ^ _ _ *14* /// *paṃca*kās tvaritam utthāya + + /// *ja*grāha kaścit pātram apa
-
-3 + + + + + + + + + + + + pā .ā .. .. .ā .o + + + /// + + pādodakapratigraham upā .. /// _ _ ^ _ ^ ^ ^ m āpatitan nirīkṣya taṃ .e
-
-4 ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ n nirīkṣya maunavratāsina iva .. ^ _ ^ _ _ *15* /// rṣīc cy*u*tā bateme .e +
-
-5 /// + .. tas*thu*r nāmavādena tu bhagavantaṃ /// + + + .. .i + + + +
-
-KalpM : IDP SHT 21/66
-
-184r1 van kāruṇyād uvāca // mā kārṣur uddhṛtamale *may*i pūrvavṛttim abhyarca _ ^ ^ ^ cāvagamaṃ labhaddhvam ni _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _
-
-2 ya namaṃti santaḥ 16 kāmaṃ stotrair nāsti prītir na ca paruṣava*canaka*thanair bhavaty aratir mama śro _ _ _ _ _ _ _ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ _ ^ _ .*a*
-
-3 nukaṃpayā mohakrodhasnehādyeṣu vratavidhiṣu vidhivad i ^ _ ^ _ ṣv akhileṣu _ _ _ _ _ _ _ _ _ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ _ ^ _
-
-4 svayam udyatam 17 evam uktāḥ paṃcakā bhagavato bodhim asaṃbhāvayaṃta ūcuḥ // sthite ^ ^ ^ _ ^ _ ^ ^ ^ _ ^ _ _ ^ _ ^ _ ^ ^ ^ _ ^
-
-v1 lagnahṛdayaḥ kathaṃ bhotsyase plavena mahatā na śakta iha yaḥ pratartun nadīṃ sa taṃ plavam apāsya parvataśi _ ^ _ _ ^ _ *18* ///
-
-2 paṃcakā ity avetya antadvayavarjitāṃ madhyamāṃ pratipadam upadidikṣu .ai + + + + .. vekṣamāṇo 'bra*vīt* _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _
-
-3 dhāraṇaṃ kāryaṃ jīvan hi jñānam ārcchati 19 prāyaś caivāśanādīnāṃ laṃbhā _ _ ^ tān vinā tasmād adhigama _ _ _ _ _ _ ^ _ ^ _ *20* _ _ _ _ ^ _ _ _ _ _
-
-4 vaṃti *śa*rīriṇā*m* tathaiva bhin*na*śīlān*āṃ* na bhav*e*j jñānasaṃbhavaḥ 2*1* _ _ _ ṇāṃś. śīlaṃ _ _ _ .ā śīl. _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *22*
-
-KalpM : IDP SHT 21/67
-
-185r1 _ _ _ _ ^ _ _ _ _ .ṇ. .ṛ .dh. c. s. ^ _ tya _ _ _ śatādīnāṃ mṛ. _ _ _ ^ eva ca 23 a _ _ _ ^ _ _ _ _ _ _ _ samāśritaḥ _ _ _ _ ^ _ _ _
-
-2 _ _ _ _ ^ _ ^ _ 24 parīkṣakānāṃ sa _ _ *ubha*yor ddoṣada*r*śa*nā*t _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ yāḥ 25 kāmaṃ gedh. m. _ ^ _ ^ ^ ^ _ _ _
-
-3 ^ _ _ ^ _ mārgasyāgninidāgha _ ^ ^ yutāv aṃtau prapanno ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^
-
-4 _ ^ _ ^ ^ ^ _ _ _ ^ _ _ s*th*itaḥ 26 athāyuṣma*taḥ kau*ṇḍinyasya jñānavadhya ///
-
-5 /// + na kṛto mokṣas ta ///
-
-v1 /// + + ciki*t*s*ak*. /// + .. cchaṃti tathā cittaci .. ///
-
-2 _ _ ^ _ ^ ^ ^ _ ^ mamadhyavāsaṃ cotsṛjya nā ^ ^ ^ roṣṇam ihopase*vya* _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ ///
-
-3 /// / // pānaprāvaraṇāśa*n*au*ṣadha*vidhau śayyāsane cā ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _
-
-4 ^ ^ ^ _ _ _ ^ _ _ ^ _ prājño yuktivaśād ihāg*n*i ^ ^ _ dāhakriyāṃ _ .i _ /// jñayābh*i*v*i*nītaś ca .. ///
-
-5 /// .i + .. .. + *bha*ga*va*ṃtam u*vāca* bhagavan na khal*u* + + + + /// yad amārgo .. /// + iti kin tu / bhaga ///
-
-KalpM : IDP SHT 21/68
-
-187r1 /// .. sphātīkaraṇārthaṃ śiṣyāṇāṃ nānādeśaṃ preṣayati sma kimarthan nātmanā janapadacaryāṃ gacched iti /  
-2 /// ti satvebhyo dharman deśayituṃ kim aṃga punaḥ svayan na deśayed ity ataḥ satvānugrahārthaṃ bhagavā
-
-3 /// + .. + .. myena phalan nānveṣṭavyaṃ / tadyathānuśrūyate ka*śc*id alpaparicchadaḥ puruṣo dārid*ry*ābhi
-
-4 /// + + + yāsyāmy ahaṃ bhagavaṃtaṃ devaṃ dāridryanāśāya prasā + + + + + + + + + + + + + +
-
-5 /// + + + vāraṇaṃ gatvā kṣetrāṇi darśayiṣyāmi / ye .. + + + + + + + + + + + + +
-
-v1 /// + + + .. kṣetrāṇi darśayitvā devakulaṃ praviśyopavāsam. .. + + + + + + + + + + + +
-
-2 /// + + + vaṃ dāsyāmīti / upāyapūrvakaṃ punar evaṃ vārayi + + + + + + + + + + + + +
-
-3 /// + + + + na ca puruṣeṇokto yadā tvaṃ mayā karmaṇi ni*yu*ktas tat kimartham āgato 'sīt*i* + +
-
-4 /// _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ *dh*ānyāni tāny ayatnād bhaviṣyaṃti 1 tac ca vacanam upaśrutya sa puruṣaḥ paramakopakupitaru
-
-5 /// _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ nāyām yad bījam aprakīrya kṣetrāt samavāpyate dhānyam 2 tataḥ sā tasya bhrātṛrūpa
-
-KalpM : IDP SHT 21/69
-
-188r1 /// .. suniścito bhavān yad bījābhāvāt phal*ābhāva* iti / sa uvāca bāḍhaṃ suniścito 'smī*ti* tataḥ sā devat*ā* svarū*paṃ* + + .. + *u*vāca // yadi svayam ima*ṃ*
-
-2 _ _ _ _ _ _ ^ _ ^ yam ātmānam upavāsena kliśn*āsi tvam a*pārthakam 3 yathā bījād ṛte nāsti dhānyānāṃ phalasaṃbhavaḥ karmabī*jā*d ṛte tadvan naivāsti phalasaṃbha
-
-3 *vaḥ 4* _ _ _ _ kaḷatrāṇāṃ yadi vistaram iccha*si kā*yavākkṣetrayoḥ śuddhaṃ karmabījaṃ prakīryatām 5 śrīvṛddhī śaknuyuḥ kartuṃ devāḥ karma vinā yadi /  
-4 _ _ _ _ ^ _ _ _ m aviśiṣṭā bhavet prabh*ā 6* _ _ _ _ ^ _ _ _ _ _ _ _ *śa*rīriṇām tasmāt karmātmakaḥ _ _ _ _ _ _ ^ _ ^ _ *7*
-
-5 _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ śīlāt surendrālayaṃ śī _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ .ān mucyate _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _
-
-v1 _ ^ ^ _ ^ _ ^ ^ sadā ki*ṃ* mā*ṃ* vṛthā bādhase *8* + + + + + + + + + + + + + + + + labhya iti .. + + + + + + + + + + + + + + + + + + + + +
-
-2 /// + *bhi*kṣuḥ praviṣṭaḥ sa ca dānapa*tiḥ* + + + + + + + + + + + + + + + + .. tvā rocanābindum akārṣīd āda .. + + + + kh. + + y. + + + +
-
-3 /// *dāna*patin tathā kautukamaṃ*gala* .. + + + .. m av*e*kṣy*o*vāca / dānapate kim *i*daṃ kriyata iti / dānapatir uvāca bhadaṃta maṅgalāni kr*i*ya*ṃ*ta i
-
-4 *ti* /// tra guṇa iti / dānapatir āha / mahā + + + paśya bhadaṃta // vadhabandhanatāḍanajaṃ yad abhimukhībhavati dehināṃ vyasanam kṛtamaṃgalasya
-
-5 _ _ _ _ _ _ ^ m upayāti 1 tataḥ sa bhikṣur īṣat smi*taṃ kṛtv*ovāca / yady etad balaṃ maṃgalānāṃ sādhu tāvad ucyatāṃ k*u*taḥ khal*v* i*m*ā*n*i *maṃ*galāny utpadyaṃta iti /
-
-KalpM : IDP SHT 21/70
-
-192r1 .. tamadṛṣṭa + + + + .. tīty avetyārya + /// + + + + + + + + + + .. yāṃ dṛṣṭi /// + ṣu ca sūtreṣūpaneya ///
-
-2 yuktāny a .e + + + // saṃgrahaḥ // kala*ha* ^ _ _ _ _ _ _ _ _ *suga*ndh*i*t*ā* śakraḥ vyāghrabh. .. _ _ _ _ ^ *da*ri*dr*o 'tha maṃgalikaḥ + /// *ity ā*
-
-3 ryakaumāralātāyāṃ kalpanālaṅk*ṛt*i*kāyāṃ* /// *ṣaṣṭhī da*śatī samāptā 6 // // .. /// + + + + + + + + + ///
-
-4 .. m ity avagamo bhava*t*i prāg eva .. + + + + /// .. pasaṃkramaṇaṃ mudā .. .. .i + + + + /// + + + + + + + + + ///
-
-5 + + + .. + + + + .. + + + + + + + /// bhagavan*t*aṃ bhikṣ. ..ṃ + + + + + + + /// + + + + + + + + + ///
-
-v1 + + .. saha saṃsṛjyam*ānā*ḥ śrut. + + + + /// ṣu prakṛṣṭaśaktir .. + + + + + + + + + /// + + + + + + + + + ///
-
-2 sthānānāṃ nāmābhijñāḥ saṃvṛttāḥ a + + /// + + tyayena nirvṛttāyāṃ prav*āraṇāyāṃ* + + /// + + + + + + + + + ///
-
-3 gacchantu + .. + + + + sarvajñaṃ bhagavanta + /// + + + .eti / tatas teṣāṃ gopāla*kānāṃ* /// + .. + .. + + + + + ///
-
-4 t sarvajñaḥ .. + + + .. tram etat sarvajña .. /// + + + + + + + + sāḥ ārāma + + /// prabhābhiś ca vyāptam. ///
-
-5 + + + + + + + + + + bhagavan*t*am. + /// + + + + + + + + .iṣiktavi .. /// vṛddhabṛha .. + r.i .. ///
-
-KalpM : IDP SHT 21/71
-
-193r1 /// *ka*nakacūrṇarāśim ivārāmamadhyotkīrṇam avekṣya vismay. /// .. manasaḥ para*s*para*m a*bhivīkṣa*māṇāḥ* ///
-
-2 /// .. kṣyate / // kin nandanāt kanakavṛkṣa ihopanīto _ _ ^ _ ^ ^ l. āt patitaḥ pṛthivyā*m* _ _ ^ ^ ^ _ ^ ^ _ ^ _ _
-
-3 _ _ ^ _ ^ ^ ^ _ ^ śaśī nilīna*ḥ 1* sarpirniṣekabh*ṛ*śadīp*t*a ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ m uj*jva*l. _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _
-
-v3 /// vṛttam 6 bahuv*is*taraṃ kim uktv*ā* sam*ā*sat*o* hy a ^ ^ _ ^ _ _ _ _ _ śasaś ca rū _ _ _ _ _ ^ _ _ _ *7*
-
-4 _ _ _ _ _ _ _ _ sas tejasā pradīptam iva pariveṣṭitam iva _ _ _ _ .y. n*ā*nuliptam iva 8 vyā _ _ _ _ _ _ _ _ _
-
-5 ^ _ ^ _ _ _ _ _ _ grasatīva sthambhayatīvekṣaṇāni nṛṇām 9 yadi saṃbhavo 'sti _ _ sarvaj*ñ*ā _ ^ _ ^ _ _ _ _ _
-
-KalpM : IDP SHT 21/72
-
-196r1 .. n. + + + + + /// teṣāṃ bhagavān uvāca / e*kādaśabhi*r aṅgaiḥ samanvāgat*o* m*ā*gadhako gopālakaḥ abhavyo gāḥ sphātīka*rtum a*bhavyo mahāṃ*ta*ṃ + + + + *samya*
-
-2 k sukhena pariha*r*tu /// + + + + + r a*ṃ*gaiḥ iha gopālako rūpan na jānāti / lakṣaṇan na jānāty āśātikā na śāta*yati /* vraṇaṃ na pra*ticchādayati dhūmaṃ*
-
-3 na kartā bhavati / *vīthiṃ na j*ānāti pīthaṃ na jānāti tīrthan na jānāti / gocaraṃ na jānāti / niravaśeṣadohī bhavati ye ca te ṛṣabhā gavāṃ .. +
-
-4 s tān na kāle .. + /// + + + na parihartā bhavati / atha teṣāṃ gopālakānām abhavad ye 'smākaṃ vṛddhatarakā gopālakās *t*e *'py et*āny ekādaśāṃg*āni*
-
-5 jānaṃti .i + + + /// *kaścid asm*ākam aṃgatrayaṃ jānāti kaścid aṃgapaṃcakam eṣa tu bhagavān *g*opālakajñānasya pāra + + + sarvaj*ñ*a e*vā*
-
-v1 yam ity avetya + + + /// + + *bha*gavatā ca dhārmyā kathayā saṃharṣ*i*tāḥ śreyasā ca saṃyuktā iti / k*i*m idam upanītam evaṃ *bhagava*to 'bhigamanaṃ *gopā*
-
-2 lakānām apy u + + + /// *kiṃ* punar vvipakvabuddhīnām iti / tasmān medhāvino bhagavaṃtam upasaṃkramaṃtīti / // // lābhasa*tkāram a*nādṛtya pratipa*tt*i + +
-
-3 nurudhyante mahātm*ā*na*ḥ tadyathā pū*rṇikodāharaṇam udāharaṃti / bhagavāñ śrāvastyāṃ yathābhipretam uṣitvā prakramitukāmo 'nāthapiṇḍadena vij*ñ*āpi*t*o + + +
-
-4 bhagavān vasatv iti /// + .i .. vatsyāmīty atha mṛgāramātṛpramukhābhir anyābhiś copāsikābhir ṛṣidattapu*raskṛtaiś cā*mātyaiḥ kāle + + + + + + +
-
-5 .. + + + + + + /// .. v*i*jñāpito bhagavan*n* i*h*ai*va* /// + + + + + + + + m iti / na ca *prat*i*j*ā*nā*ti sma vatsyā*m*ī*t*i */* tato buddhavini*rbandhe*na nirāśo 'nātha*piṇḍadaḥ* + + + +
-
-KalpM : IDP SHT 21/73
-
-201r1 nn udv*i*gno mahāmukhyo /// + + + + + + .. + + ///
-
-2 krauṃcena gīrṇo na ca /// .. paraprāṇārtham aślāghya ///
-
-3 na + + + th. .u .. + /// + + .. taḥ 1 kaśc*i* ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ syāt svaprāṇaheto ^ ^ _ ^ _ _ _ _
-
-4 .i _ na tv ṛṣir evam ā _ *2* _ _ ^ _ _ ^ ^ _ prasahya cchinda ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ *3* vāṅ nāk. _ ^ ^ ^ _ ^ ^
-
-5 tāṃ ca vāca _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ lapsye tāj jīvi _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ mi 4 _ _ ^ _ ^ ^ ^ _
-
-v1 varam ūrjitena v. dh. ^ _ ^ ^ ^ _ ^ ^ _ ^ ṇaṃ me dhikcha*bda* _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ 5 tas*m*ā ///
-
-2 va + + ā .. .. .. + /// + + k*r*auñco yathā ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ toyam yatnāt tathā kuśa*la* _ ^ ^ _ ^ _ _
-
-3 pāsyāmi dharmam ṛṣi _ ^ ^ _ ^ _ _ *6* /// *krau*ñcaḥ kṣīragataṃ va nimnaga ///
-
-4 .. sukhī bhavatu pa /// + + + + + + + + + ///
-
-KalpM : IDP SHT 21/74
-
-204r1 nanu v. r. kṣ. y. _ *pa*riśuddhaśīlānām 20 yady ap*i* jīvitanāś. _ _ _ _ ^ _ ^ _ nāṃ ca prajñ. _ _ _ _ _ _ _ _ ^ _ _ _ *21* ///
-
-2 maṇikāram āha / *a*lam alam atinirdayaṃ mām upakrāmasy atha .. /// + .. ṇ.ḥ prāha // _ _ _ _ ^ _ ^ titīvraduḥkh. _ _ _ _ ^ _ ^
-
-3 m upaiti bhūyaḥ svārtho māṃ karkaśīkurut*e* ^ _ _ _ _ _ _ ^ _ ^ ^ _ ^ _ _ *22* _ _ _ _ ^ maṃ caiva karmaṇā _ ^ _ ^ dṛḍhīkartuṃ tvaṃ nārha*s*i _ _ _ _ ^ _ ^ _ *23 bhi*
-
-4 kṣur īṣat smitaṃ kṛtvovā*ca* + asti mama lobho na /// + .. paśyatu bha*d*r*amukha*ḥ // lobho 's*t*i *me ya*śasi sādhujanapraśas*t*e _ _ ^ _ ^ ^
-
-5 ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ mama somya maṇau *tva*dīye 24 *bhikṣā*vṛttiḥ pāṃsukūlaṃ ca vast*r*aṃ _ _ _ _ _ ^ _ _
-
-v1 ^ _ _ _ _ _ _ _ ^ _ _ ^ _ _ _ _ _ _ _ ^ _ _ ^ _ _ *25* /// sa maṇikāro 'rtha*va*śād dha*r*mam a .. /// .. m*ā*n*o* na n*i*rarthak*e*na vy*ā*p*āreṇa* ///
-
-2 ca bhikṣor atyākraṃtasya *locanābhyāṃ* śrotrābhyāṃ nāsikā*bhyāṃ ca śoṇita*m āgatam / sa ca k*r*au*ñca*ḥ śoṇitam a /// + *sa*tvaraḥ samupasṛptas tena ca *maṇikāreṇa da*
-
-3 ṇḍenāhatya prāṇair vviyojitaḥ tataḥ sa + + + + /// bhadramukha jñāyat*āṃ* + /// + + *e*ṣa k*r*auñco jīvatīti / sa *p*r*āha* ///
-
-4 sa prāha etan *t*āvan *m*ama vyāpāraṃ kuruṣveti / tena parīkṣyokta*ṃ* /// + + + atha sa bhi*kṣu* /// + + + + + + plutya sasaṃ*bhrama* /// *ta*
-
-5 s*y*a k*r*auñ*c*asyā*nt*i*ka*m upetyodgataprāṇo 'yam iti cājñāya .. /// + + + + hā kaṣṭaṃ .. /// + + + + + + .. .. + + + + + + ///
-
-KalpM : IDP SHT 21/75
-
-205r2 sa maṇikāraḥ prāha bha + + + + + + + + + + /// + + + + .. + + .. + + ///
-
-3 maṇikāraḥ prāha / + + + + + + + + + /// .. kapotam uddiśya mah*ā* ^ _ ^ _
-
-4 kaḍebaraṃ tyaktam iti śrutaṃ mayā ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ .. ^ _ ^ _ _ ^ ^ _ ^ mas tvayā vipā*d*ita _ ^
-
-5 m imaṃ vihiṃsatā kathaṃ nv i*hā*tmānam avekṣ*y*a vaṃ ^ _ ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ///
-
-v1 .. .. bhikṣur āha .. .r. .. .. + + patām idān*ī*m a /// + + + + .. + + + + /// _ _ _ *saṃka*
-
-2 ṭaṃ prāpya mayā śikṣānurakṣiṇā tathāpi pīḍyamā _ _ _ _ _ _ ^ _ ^ _ .. _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ dayām akārṣīt taṃ _ ^ _
-
-3 gurum iha vyavadiśya _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ /// *u*palabhya saṃvegam aga + ///
-
-4 haṃ maṃdabhāgyo yo + + + + + + + + + + ///
-
-5 .. r.ā .i .. .. .. + + + + + + + + + + + + ///
-
-KalpM : IDP SHT 21/76
-
-206r1 /// + nā dagdhas tan muhūrtaṃ tāvat tiṣṭha pṛthivyāṃ hy avaskhalitaḥ pṛthivīm evālambyottiṣṭhatīti / bh. /// + .. y. .. +
-
-2 /// *nama*s te śubhacāritra namas te dṛḍhaniścayaḥ īdṛśaṃ saṃkaṭaṃ prāpya yas tvan naiva pa .i ^ _ *3*4 svastho ^
-
-3 _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ . *avis*mayanīyakarmā prāpyāpadaṃ bhavati yas tv avikaṃpyaśīlas tasmiṃs .i _ ^ ^ ^ *vi*smayam eti
-
-4 _ _ *35* /// + + + + .. tavān iti / // // paramakṛcchrādhigato 'yaṃ bhagavatā dharma i + + + + /// vyas tadyathā
-
-5 /// + + + + .i .ir anyatīrth*y*ācāryair asarvajñaiḥ sarvajñapratijñair asakṛd an. + + + + /// *nā*sti samyak*saṃ*
-
-v1 /// + + + *aparyava*sitasaṃkalp*o* vaicikitsī kathaṃkathī acarad dīrgham adhvān*am* _ _ _ _ *tathāga*tam 1 śramaṇ.
-
-2 _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ maṃ paryupāsitum iti vistaraḥ 2 atha śakrasya devendrasya viśvakarmaṇ. + + /// devendra viṣāda
-
-3 /// + + + + + .. paramaduṣkarāṇi karmāṇi karoti yathā cainam anumānato 'numinvaṃti vi + + /// m asau samyaksaṃ
-
-4 /// + + lavyavasāyaḥ syāt kutaḥ // matsyāṇḍāny amrapuṣpāṇi bodhisatvāni cānagha ba _ _ _ ^ naśyaṃti .i _
-
-5 _ _ ^ _ ^ _ *1* _ _ _ _ ^ _ _ _ _ _ _ .nāvasīdati bodhisatva iti jñeyaḥ sthirasatvaḥ sa tādṛśaḥ 2 tad āgaccha gamiṣyāva /// + camave +
-
-KalpM : IDP SHT 21/77
-
-208r1 t*aṃ* p*ā*r*ā*vatam āśvāsay. + ///
-
-2 nāṃ samuddiśya vay. + + ///
-
-3 muc*y*atām eṣa pārā*vataḥ* ///
-
-v3 tat ki*m i*h*a* pr*ā*ptak*ā*l. ///
-
-4 atha bodhisatvaḥ śye + ///
-
-5 sa mamātulayitv*ā* ///
-
-KalpM : IDP SHT 21/78
-
-212r1 /// yatām asya mahātm*anaḥ* sarvasatveṣv adhyā + + + + + + + + + + + + + + + + + + + + + + + + + + + + + +
-
-2 /// m. .i .. .e .. vyavasāyavaip*u*lyārthaṃ .r. + .. + .. + .th. .. .. .. .. .r. + .. t. .y. + .. + .. .. m. .. m. n. y*a*thā p*au*r*ā*ṇa
-
-3 /// *bo*dhisatvam u .e /// + + + + + + + + + + ..ḥ pārthiva kapotārtham ātmānaṃ parityajato na te śoko 'bhūd iti / bodhisatvaḥ prāha / // kāṣṭha
-
-4 _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ vā hutā _ _ _ _ _ _ ^ _ ^ ti 22 tad gātraṃ prāpya yady asti pareṣāṃ hitam aṇv api kas tatra ma .i _ _ _
-
-5 _ _ _ _ ^ _ ^ _ *ikṣukṣodavad ujjhito bhuvi yadā kāyo mama svap*syati pratyutthānanamask*ri*yāñjalipuṭaśleṣa*kr*iyāsv ak*ṣ*ama*ḥ kāyenāha*
-
-v1 *m anena kiṃ nu kuśalaṃ śakṣyāmi kartuṃ tadā tasmān nyāyyam itaḥ śmaśānanidhanāt* sāraṅ grahītuṃ mayā 23 kṛtvā kuñcanasaṃprasāraṇaga*tap*r*a*vyāhṛtaprekṣi*taṃ* _ _
-
-2 _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ *ceṣṭitam kā*yo 'yaṃ h. ^ _ ^ _ ^ ^ ^ _ _ _ ṭanājarjaro dhārāklinnaviśīrṇapustaracanābiṃbākṛtiḥ svapsyati 24
-
-3 /// .. ty atyadbhutaṃ + /// + + + + + + + + + .. .. + + + ti / bodhisatvaḥ prāha / nanv aham eva tāvad avagacchāmy anye ca paracittavido maharṣayaḥ
-
-4 /// .. tāvad abh*i*dhātuṃ / yena satyenātmānaṃ pa .. + + + + + + + + + + + + + + + + + + + + + + + + + + + +
-
-5 /// *ja*rjaramāṃsam ave*kṣamā*ṇaḥ prāha / // ye + + + + + + + + + + + + + + + + + + + + + + + + + + + +
-
-KalpM : IDP SHT 21/79
-
-213r1 /// + + + + + dhikuryāñ jaga .. /// + + + + + + + + + + v. yathā p*au*r*ā*ṇaśar*ī*
-
-2 /// _ _ ^ _ _ ^ ^ _ ^ .. bhūr bhīteva _ _ ^ ^ _ *ca*kampe khāt puṣpavarṣaṃ nipapāta divyam uccaiś ca vāditra
-
-3 ^ _ ^ _ _ *28* _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ paṭahapraṇādaiḥ dī _ ^ _ _ ^ ^ _ nninādair loko babhūva kṣubhitārṇavābhaḥ 2*9* _
-
-4 _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ caṃ cārtavam eva c. _ _ _ ^ _ _ ^ ^ _ sya sādhoḥ 30 vṛkṣāṃtarebhyo vanadevatābhi*ḥ* _ _
-
-5 ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ *31* _ _ ^ rāgāṇi ca hemabinduvidyoti _ _ ^ ^ _
-
-v1 ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ *32* _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ś ca bhṛśaṃ praseduḥ śivāś ca vātāḥ pra ^ _ ^ _
-
-2 _ _ _ ^ _ _ ^ ^ _ ^ _ _ *33* _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ guhyakasainyamukhy*āḥ* _ _ ^ _ _ ^ ^ _ hanādair udbhāvayaṃti sma manaḥpraharṣam *34*
-
-3 _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ rur uccaiḥ stutayaś ca _ _ _ _ ^ _ _ ^ ditair nisṛṣṭāḥ 36 siddhiṃ laghu prāpnuhi gaccha c. _
-
-4 _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ _ _ ^ _ _ ^ ^ _ . papāta 37 /// .. hṛṣṭamanāḥ śakro viśvakarmā ca bodhisatvam abhyarcya
-
-5 /// + + + + + cyata iti sa /// + + + + + + + + + + + + + + .īṃ .. .. .. haraṃ .i
-
-KalpM : IDP SHT 21/80
-
-214r1 + + + + + + + + /// + + + + + /// + + + *n*t*i*ke pravrajitaḥ sa kadāc*i*t prady*ota* + + + m anuprāptaḥ / tatra
-
-2 vivikta udy*āne* + + /// + + + + + /// .. ca bhadantasāraṇo bhaikṣam aṭitvā kṛtāhāras tatraivodyānalatāgulmapra
-
-3 viṣṭo dhyāyamānaḥ /// lalobh. + + /// īryāpatham avekṣya cakṣuṣāṃ tañ ca rūpam aho buddhaśāsanaṃ yat*r*ed*ṛ*śo 'pi
-
-4 yauvanasaṃpanno /// caryaṃ caratī*ti* /// + + tam avakāśam anuprāptaḥ sa taṃ bhadaṃtam avekṣya + + + + + +
-
-5 hi / // na śukla _ ^ _ _ _ _ _ _ .. tareṇa vā _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *1* ///
-
-v1 sa uvāca neti / kim a .. + /// + masya dhyānasya la /// + + + t. + + + + + .. + + + + .. + .. .. + + draṣṭavya + + + + + +
-
-2 varṣavara nirmuṇḍa kāṃcu*k*. /// gateṣu / gṛ + /// + + + ya pratinivāsanamātraprāvaraṇaḥ kaṇṭakarkaś. + + + + + +
-
-3 s tāḷitas tatas tāḥ s*tr*i*yo* rudaṃtyo rā .. + + /// + *ana*parāddhaḥ śramaṇas tāḍyata iti tataḥ pradyoto 'bhiniveśāt suṣṭhutara*ṃ*
-
-4 tāḷita*vān* . + + + + /// + + + + + + + /// _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ patitāḥ karkaśāḥ kaśāḥ 2 tatas sa mandaprāṇāvaśeṣo muktaḥ atha
-
-5 + + + + + + + + + /// + + + + + + + /// *utphu*llākṣaḥ samaṃtato 'valok*y*a tā .i .ā + + .. hastenādāya
-
-KalpM : IDP SHT 21/81
-
-222r1 *bha*gavantam abhi*sametya tasya sa*mīpe divyagandhaka*lpaṃ gan*dh*am āgh*r*ā*ya vismayotphullanayanaḥ samaṃtaḥ prekṣitum ārabdhaḥ kasyāyaṃ gandha iti sa bhagavatābh*i*h*i*t*aḥ*
-
-2 kim icchati mahār*ājo 'sya* gandhasya prabhavam upalabdhuṃ / paramam icchāmīty uvāca rājā / atha bhagavatā pāṇitalena dharaṇitalam abhihitam utpatitā cāsthiśaṃ*ka*
-
-3 lā raktacandanadatto + + + *paṃ*cāṅgulā tato bha*gava*tābhihitam asyāḥ khalv asthiśaṃkalāyāḥ surabhir ayam abhivāti gan*dh*a iti tato rājñābhitaṃ bhaga*va*
-
-4 n kasyeyam asthiś*aṃkalā ko* vātra hetur ya*d*ī*dṛśo* 'syā gandha iti / sa bha*gavatābh*i*hitaḥ* + + + + + + + + + *kāś*y*a*po nāma bhagavān *bu*d*dh*o babhūva
-
-v1 sa jagati dharmāl*o*ka*ṃ* kṛ*tvā* + pariṣekābhiṣikta + .. gn. n*i*rvṛtim upajagāma /// nāṃ ratnānāṃ sa .. t. .. .. .. *s*tū*paḥ*
-
-2 pratiṣṭhāpitaḥ sarva*puṣ*pasaṃgrahaś ca kṛta*s tath*āgatacaitye puṣpāropaṇaṃ kariṣyāmīti / anyataraś ca gṛhapat*i*putr*o* gaṇikāyām avabaddhacittas ta*yā*
-
-3 gaṇikayābhihi*t*o *ya*di matsamāgamam icchasi puṣpāṇy ānīyaṃtām iti / tataḥ sarvapuṣpāṇi rājñājñayā parigṛhītānīty avetya sa gṛhapatipu*traḥ*
-
-4 stūpāt pu*ṣpa* + + + /// ti vyavasita .. + .. .. r.. .ir abhavat naitan mama pratirūpaṃ syād yad aham upāsakakulaprasūto bu*ddha*guṇānām upa
-
-KalpM : IDP SHT 21/82
-
-223r1 /// + + + + + + + + + .. + ///
-
-2 /// + + + + + + n. m avekṣya jā ///
-
-3 /// + + + .. kulavinayavidhi ///
-
-4 _ _ ^ _ _ ^ _ _ _ _ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ ^ _ lokavādaḥ saṃkṣepād dharma _ _ ^ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ _ _ _ _ _ _ ^ _
-
-5 _ ^ ^ ^ ^ ^ ^ _ _ ^ _ _ ^ _ _ *1* _ _ _ _ ^ _ bhūmau mamāyaṃ dak*ṣ*iṇo bh*u*jaḥ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *2* _ _ _ _ ^ _ _
-
-v1 _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ .ātalam 3 hā kaṣṭarāgaśikh*i*nā _ _ _ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _
-
-2 ^ _ *4* _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ kṣeṇa svena cittena vaṃci _ *5* ///
-
-3 /// + + + + .. mānahṛdayaḥ pa + ///
-
-4 /// + + + + + + + .. ri .. + ///
-
-5 /// + + + + + + + + + + + ///
-
-KalpM : IDP SHT 21/83
-
-226r1 /// + + + + + tasy. .. lasya sarvaśarī*ra* ///
-
-2 /// *bhaga*van kāśyapa samyaksaṃbuddha // tvaṃ mātā ///
-
-3 /// .. n mayā pa .. + lava ayaṃ .. .. + ///
-
-v2 /// + + + + + + + .r. + + + + + + + ///
-
-3 /// n*ā*ma sthāpitam atha krameṇa jātas. .. ///
-
-4 /// tuṃ parinirvṛtas tasyāṃgadasya pratyeka ///
-
-5 /// + + + .. .. + + .. dibhiḥ pūjaviśe + ///
-
-KalpM : IDP SHT 21/84; originals under IDP SHT 4181 frgs. AS (italics), AW (bold), AX
-
-227r1 /// + + .. t. .. + + + + /// **tadyathā śrīguptacaritam u*dāharaṃ*** ///
-
-2 /// *ti* śrīgupto + + + /// *jyotiṣkasya hi pit.* /// **nigranthaśrāvakāya duhit.** + ///
-
-3 /// ttā dhātuśo hi satva .. + /// + *ṣkajoti jyotiṣka* ///
-
-4 /// thānāṃ tato jyotiṣka .. ///
-
-5 /// tataḥ sar*va*j*ñ*o .. .. ///
-
-v1 /// .. kaṃ vaṃcay. + k. .. .. ///
-
-2 /// .. parān naivāṇv api pre .. ///
-
-3 /// nāvartanyā māyayā /// *.. ṣe / pūraṇasya* ///
-
-4 /// .. .. darśanaṃ pra + + + /// *.y. ti pūraṇasya* + /// ***samī*pam upasaṃkrāmya pūraṇaṃ śvo** ///
-
-5 /// + + .. .op. + + + + + /// + **t. mayi prasannaḥ sarvathā** + ///
-
-KalpM : IDP SHT 21/85; originals under IDP SHT 4181 frgs. AR (italics), AT (bold), AV (italics/bold), AY (underlined), AZ; missing frg. (italics/underlined)
-
-231r1 /// *bu*ddhe samutpannapa*kṣa*p*ā*tā tasmāt saṃrakṣayi ///
-
-2 /// ***tā / pūraṇa*** /// + tāḥ āgacchaṃ*tu bha*vaṃtaḥ śatruvadham ava ///
-
-3 /// + *tato jātyaṃjan.* /// + + + **.ū ..** + + /// + ṇaḥ paṃcatapass*e*vanān nirdagdhamūrtibhi /// *........ ḥ sudhāśvetatal.*
-
-4 /// *.. takuṭajataru*vi**ṭapataṭasth.** /// + gaṇapar*i*vṛtaḥ ko*k*ilaḥ pramu + + + /// *....... taṃ hi śramaṇaṃ gautam.*
-
-5 /// + + *bhibhūtaṃ v*ā **bhūmitale vi .o** /// hasiṣyāma iti + + + + .. .. + + ///
-
-v1 /// + *gacchedānīm it***i / tataḥ śrīgu***ptaḥ paricāra*kaṃ preṣay*i*tvā ha + + + + + + + pūraṇ. + + ///
-
-2 /// *sam idam ārabhyate* **t trailokya** /// + ta iyam asatkri*yā* kr*i*yate / + + + /// *........ . tan nāsti kutaḥ / //*
-
-3 _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ *ity etad utthita* ^ **.. hy ayaśo** ^ _ _ *tya*kṣyāmi jīvitam idan na hi jīvitena dh*i*kch*ab*d. _ ^ ^ ^ _ *mama kāryam asti 16*
-
-4 _ _ _ _ _ _ _ ***yanadāraḥ*** ^ _ ^ _ _ _ _ _ ^ kṛpāṅ kṛtvā tasya *kathaṃ* cintyate nidhanam 17 ///
-
-5 /// + + + + + + + /// + + + + /// .. ptaparicārako *ve*ṇuvanam upetya bhaga ///
-
-KalpM : IDP SHT 21/86
-
-232r1 /// bhagavān mahākaruṇāpari .. /// + + + + + + .. satvahitakāmatayā ca ha + + + + + + + + + + + + + /// + + + y. + + *catu*rṣv āryasatyeṣu dra*ṣ*ṭ*av*y. .. + + + +
-
-2 /// .. rāṇām upacitamokṣa + /// + + bhār*ā*ṇāṃ ca vaineyānām iyaṃ vipratipattiḥ agnipūrṇ. n. .. + + + + + + /// yitvā saviṣaṃ ca *bhoja*naṃ kṛtvā vayam āhvayitavy*ā* .. +
-
-3 /// + ṇam idam ā*ra*bdhaṃ mā tāvad bhoḥ // yad ahaṃ duṣkaraiḥ śuṣkaḥ sarvasatvahitaṃ prati ta*s*y*ā*yam *u*pakārasya *prati*kāro 'dya sajjitaḥ 19 dhig asty a
-
-4 _ ^ _ _ _ _ _ .ān mayi dehibhiḥ mātṛbhyo vatsalatare 'py evaṃ drohaḥ prayujyate 20 tat kim i. /// + + vā / // ucitaṃ lokanāthānāṃ vai
-
-5 _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ mi kāruṇyenābhipīḍitaḥ 21 bhūtagrahāveśavimūḍhacetā yo hy ā ^ _ _ ^ ^ _ ^ _ ti na tatra vaidyaḥ *pra*karoti
-
-v1 _ _ _ _ ^ _ _ ^ ^ _ ^ _ _ *22 kleśa*grahāveś*avimū*ḍhacetās tathā jano 'ya*ṃ* prakaroti pāpam tatrātma _ _ ^ ^ _ ^ *pī*ḍāṃ kleśeṣu na kleśa ^ rāj. t. _
-
-2 *23* + . u*t*th*ā*yovāca / // ānanda cīvarakam ānaya gaccha nanda pātraṃ gṛhāṇa mama rāh*ula* _ ^ _ _ bhikṣūn iha tvaraya bhadrika kiṃ sthi
-
-3 _ _ _ _ ^ _ ^ ^ *vi*laṃbanadeśakālaḥ 24 vaineyānām avastheyaṃ yady asmin mayy api s*th*i*t*e _ _ _ ndhā ^ _ bhūyaḥ kāyasaṃjño mahān ariḥ *25*
-
-4 /// .. lābhravivarā*d iva* divasakaraṃ veṇuvanān niṣkramaṃtaṃ bhagavaṃtam avekṣya veṇu*vana* + + + + + /// devatā divyena *cakṣu*ṣā taṃ śrīguptasya gṛhagataṃ .. + +
-
-5 /// kya buddhapremṇā savihvala /// + s *tva*ritam *u*petya bhagavataḥ pādayor *n*i + + + + + + + + + + + /// + + + mā .. .. + + n udyaṃmya buddha .. .o .ī + + + + + +
-
-KalpM : IDP SHT 21/87
-
-233r1 _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ *pra*sādaviniva*r*t*ī* ca _ _ _ _ ^ _ .y. _ 26 _ _ _ _ ^ tisnehād e .e _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _
-
-2 _ ^ _ ^ _ 27 an*ā*th*ānāṃ hi tva*n nātho bhītān*āṃ* _ ^ _ ^ _ viśrāmabh*ū* ^ _ _ _ śaraṇaṃ śaraṇārthi*nām 28* /// _ _ _ _ ^ _ _ _
-
-3 _ _ _ _ niveśanam sade*vāsura*gandharvaṃ _ _ _ _ ^ _ ^ _ *2*9 tato .. /// *bhaga*vān *u*vāca kim a + ///
-
-4 /// + .. .ir.. .e + + + /// + + + + + + /// + + + + /// + + + + + + + + + ///
-
-v3 /// tv. n nāśārtham anarthalu /// + bhaktavi + + /// .. vivarja .. /// + + .ś. + + + + + + ///
-
-4 /// + bhagavān uvāca / // /// r n. vāsti bh. + + /// d api viṣā .. /// *ma*hāgadena hy anuli*pt*. + ///
-
-5 /// + + + + + + + + /// .. kin nāma bha .. /// .. .. jinaṃ vi /// *a*tha bhagavān *v*e*ṇuvan*. ///
-
-KalpM : IDP SHT 21/88
-
-235r1 kitāḥ parimokṣit. + + + /// + + + + + + + + + + ///
-
-2 yāmi śrīguptan nā .. + + /// + .. *n*u*p*r*aveṣ*ṭu*ṃ* te ca nirgra*nthā* ///
-
-3 ṇaḥ praviśaty atha śrī*gupt*. /// nāny upalabdhavṛttāntā .. + + ///
-
-4 gaṇayitvā pralapi /// ḥ saṃprati dvitīyāṃ dvāram. + ///
-
-5 ri tṛṇāni prapatitāni / /// _ _ _ _ _ ^ _ _ ^ _ _ _ _ _ _ _ ^ _ _ _ _
-
-v1 nveṣī dhāvati vyākulo vā bhūmi _ _ _ ^ _ _ ^ _ _ .. ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ^
-
-2 naikahaṃsā naḷinīva dahyate + ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ^ _ ^ _ _ ^ ^ _ ^ _ yanam sasaṃbhramā _ ^ ^ _ ^ _ ^ _ ^ _ ^ _ _ ^ ^ _ ^ _ ^ _ ..
-
-3 nirdhotakāṃcananibha ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ *saṃ*kocam eti niyataṃ tad ṛ. _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ ..
-
-4 apy ardhadagdham api _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ manasāṃ bhuvi tādṛśasya _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ .. *ta*
-
-5 sminn aṃtare bhaga + + + + /// + + + + + + .. + + .. ///
-
-KalpM : IDP SHT 21/89
-
-240r2 /// + + + // .r. .. .c. .y. + .. yur utpa + + ///
-
-3 /// *śrīgu*pta uvāca // bhagavann yadi te kaṃ + + ///
-
-4 /// + + p*r*eṣito dūta iti / tataḥ ś*r*ī*gupta* ///
-
-v1 /// + + .. .. kṛta iti śrīgupta uv*āca* _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _
-
-2 ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ . *ā*tmavadhāya dattam 78 bhaga*vān* ///
-
-3 /// m iti bhagavān *u*vāca // ya .. ///
-
-KalpM : IDP SHT 21/90
-
-241r1 _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ vā mama vibho deh. ^ _ _ ^ _ /// tat*o* bhagavatā bh. ///
-
-2 /// _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ vacaḥ bhujyatāṃ _ ^ _ _ _ *viṣa*ṃ vilayam eṣyati ///
-
-3 /// .. kṣitum āra .. /// + + + .. davasā ///
-
-4 /// + .. bhyavah. .. /// + + + + + + + ///
-
-v1 /// praśāṃto 'tha /// + + + + + + + ///
-
-2 /// 82 andh. _ _ ^ _ _ k. m aham āśri ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _
-
-3 ^ _ ^ _ *83* _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ ktuṃ na śakto 'smi _ _ _ _ ^ _ ^ _ d.m 84 viṣapā ///
-
-4 /// + + + + + /// kim i*da*m *u*pa*nītaṃ* ///
-
-KalpM : IDP SHT 21/91
-
-283r1 /// + + + bahava .. + .y. + + + + ///
-
-2 /// + + .. kais tīrthyair ākīrṇā babh*ūva* ///
-
-3 /// .. praśna iti naiṣa dhārmakathik. ///
-
-4 /// + + + praś*n*e parihāro .. + + ///
-
-v1 /// + + + sy*ā*sya vin*ir*ṇayam ///
-
-2 /// myata iti / rājovāca / ya ///
-
-3 /// + + bhavanto darśitā ete + ///
-
-4 /// + + .. te 2 + + + + + + ///
-
-KalpM : IDP SHT 21/92
-
-284r1 /// *3* _ _ _ _ ^ _ _ .y. _ _ hāryam idaṃ muneḥ ṣaṭtsa _ _ ^ _ _ _ yac chakyaṃ n. bh. v. .t. _ *4*
-
-2 _ _ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ _ ^ ^ ^ _ _ _ _ _ ^ _ dhyaḥ katham iva yad ayaṃ siddho vidhiśatai*ḥ* _ _ _ . *a*gnitoyakṣitidharapata
-
-3 _ _ _ ^ ^ ^ _ _ _ _ _ ^ _ _ ^ ^ ^ ^ ^ ^ _ _ _ ^ navidhau 5 vikrīya lavaṇaṃ naṣṭas tīrth. _ _ ^ _ ^ _ḥ yac ceṣyate
-
-v1 ^ _ _ _ _ _ _ _ ^ _ ^ _ *6* _ _ _ _ ^ _ _ _ _ _ _ _ ^ gāṃ dvijaḥ ṣa*ṭt*r*iṃ*śadbhiḥ paṇaiḥ kṛtsnaṃ _ _ _ _ ^ _ ^ _ 7 mākṣīkāsvāda
-
-2 _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ .ān 8 jīvo vaḥ paśavaḥ śālir abhipre _ ^ _ ^ _ḥ śarīrabhakṣaṇe do
-
-3 _ _ _ _ _ ^ _ ^ _ *9* _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ ātmaghātād adharmo .i _ _ _ _ ^ _ ṣaṇāt *10* ///
-
-KalpM : IDP SHT 21/93
-
-297r1 /// + .. tuśaḥ pra .. + ktam evaṃ kāmānām āsvādā
-
-2 /// .. prasāraṇam a*va*boddhavyam / yathā tantun*ā*
-
-3 /// śīlataṃtur utkṣipyate / śīlataṃtunā ..
-
-v1 /// ā*d*īnavānupaśyanā yogena gāḍham avaba
-
-2 /// .. man yatnenā*p*i saṃvaradaśāṃ śamathaṃ tayā
-
-3 /// *rā*jakule ni*rdāyā*de saṃvṛtte tapovanāt ku
-
-KalpM : IDP SHT 21/94
-
-298r1 *mā*raḥ paurair ānīya pr. + + /// *śaya*nīyapālaiḥ śayana .u .. .. /// dhiruhya tasmād eva śayanīy*ā*dh*i*kṛtāt puruṣāt snā
-
-2 naprāvaraṇapāna + /// + + .. viśeṣāt prārthayitum ā .. /// + + na puruṣeṇa vijñāpitaḥ pravibhaktādhikāro
-
-3 'yaṃ devasya bhṛ*t*yaja*naḥ* /// + + + hi mamādhikāro na snāna + + /// + + + eṣa dṛṣṭāṃto 'yaṃ punar artho draṣ*ṭavyaḥ*
-
-v1 yathā pravibhaktakarmāṇo r*ā* /// + + + + pakulabhogayaśaḥpriy. + /// + + + tukāni anyad eva hy ārogyajanakaṃ karma + .. ..
-
-2 rūpādijanakāni ya + + + /// + + *śa*yyāsanādhikṛtāḥ satpuruṣā + /// + + .. uccakulīnasaṃvartanīyaṃ karma kṛtvā vibhavā
-
-3 *di*saṃvartanīyāni ca ka + + + /// *uccaku*līnasaṃvartanīyāt karma*ṇ*o .. /// + + .. tam āpnoti arthalābhikayā acinaṃ tad uccakulī
-
-KalpM : IDP SHT 21/95; original of one fragm. under IDP SHT 4181 frg. AU (in italics)
-
-301r1 yathā svadeśābhi + + + + /// + + lokābhimukha + /// *.. .i yathā vaidyasya* ///
-
-2 + śrama iti evaṃ .. /// r *i*ti / yathā ca grām. /// + + + + + + + ///
-
-3 .. le .. .. ti / evam ayaṃ + /// + + nti nimittāni /// + + + + + + ///
-
-v1 .. s. .. .t. r iti / yathā vai .. /// .. + .. ni prasādama + /// + + + + + + + ///
-
-2 + .ā dayate dāna /// *ata* eva caitad ucyate */ //* _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _
-
-3 śayituṃ pradātā _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ bhiṣak svabhava*n*. ^ ^ _ ^ _ _ ^ *//* *ṛ // dvābhyāṃ strībhyām.* ///
-
-KalpM : IDP SHT 21/96
-
-302r1 /// + + + tayā punar dvitīyayā striyā āmrā .. ///
-
-2 /// + .. phalāḥ saṃvṛttāḥ sā punar āmraphalāni s. ///
-
-3 /// .rāṇīti / tayā *ka*thitam evaṃ mayā tāny ā + ///
-
-v1 /// pi nāvaśeṣīkṛtā*n*y *e*ṣa dṛṣṭāntaḥ ayaṃ pu*nar artho draṣṭavyaḥ* ///
-
-2 /// + pūrvasukṛtaphalaṃ bhuktaṃ na tu bījam avaśe*ṣīkṛtam* + + ///
-
-3 /// + *pha*lāny upabhuṃkte sa tena pūrvake .. + + + + + + ///
-
-KalpM : IDP SHT 21/97
-
-303r2 kā ///
-
-3 a ///
-
-v1 atha ///
-
-2 evaṃ dṛ ///
-
-KalpM : IDP SHT 21/98
-
-308r1 /// + + + + + + + + + + + + *bha*gavato buddhir utp*an*n*ā* ///
-
-2 /// + nmapar*i*va*r*t. v. + .y. .. + r *a*pi satvair nābhāṣṭaḥ .. + ///
-
-3 /// tvād ata eva caitad ucyate / // dṛṣṭvā natān sura ^ _ ^ ^ _ ^ _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _
-
-4 _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ _ _ ^ _ staraguṇān iva śaṃkhabhaṭ*ṭ*aḥ *// saṃgrahaḥ //* _ _ _ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _
-
-v1 _ _ _ _ _ _ _ _ _ _ ^ _ _ sthā / // // bhikṣo*s* t*āk*ṣ*aśila*k*as*y*a ā*rya + + + ///
-
-2 /// *samā*pta 9 // samāptā ca kalpanāmaṇḍitikā dṛṣṭā*n*t*a* ///
-
-3 /// + + lā ta mā .. .. .. .. .ī .ai + .. + + skandhādimātrakṛtabuddha ///
-
-4 /// + + + + + + + + + + + + + .. māvagamāś. .. ///
-
-KalpM : IDP SHT 21/99; original missing
-
-Anhang A (part of story 2)
-
-a2 /// tyaṃ tad arhasi ///
-
-3 /// ṭitacchin. .. ///
-
-b1 /// ca kauśika kri ///
-
-2 /// d. yeya ///
-
-KalpM : IDP SHT 21/100
-
-Anhang B (part of story 46); cf. KalpM p. 219.19; 220.6,7)
-
-a1 /// bhṛśam api paripīḍitāt .a ///
-
-2 /// + .. bandhuviyogā .i + ///
-
-3 /// + + + .. .. .i + + + ///
-
-b4 /// + + + .v. viśeṣe va .l. + ///
-
-5 /// . ch*a*nnakalyāṇaṃ bhasmaccha ///
-
-KalpM : IDP SHT 21/101
-
-Anhang C (part of story 67)
-
-a1 /// ḥ. pūraṇaḥ ///
-
-b5 /// tīti yad a .e ///
-
-KalpM : IDP SHT 21/102; original missing
-
-Anhang D (part of story 67)
-
-a5 /// thā pūraṇo ///
-
-b1 /// yugaḷeno ///
-
-KalpM : IDP SHT 21/103
-
-Anhang E
-
-a1 /// bhiktiśya ///
-
-2 /// .a .. .e .ā ///
-
-b4 /// .. .r. t. t. .. ///
-
-5 /// cīvaraṃ va + ///
-
-KalpM : IDP SHT 21/104
-
-Anhang F
-
-a3 /// .um. h. .. + ///
-
-4 /// .bhiktiḥ paṃca ///
-
-b2 /// mi caturth. .. ///
-
-3 /// hitena vya .e ///
-
-KalpM : IDP SHT 21/105; original missing
-
-Anhang G
-
-a1 /// hi ye mauṣṭikāś ca nanu ///
-
-2 /// tena divyāṃ ś*r*iyaṃ ///
-
-b3 /// janitasya ///
-
-4 /// tr*i*daśālayasya mā ///
-
-5 /// bhād vāy*u*r i .. ///
-
-KalpM : IDP SHT 21/106; original under IDP SHT 810 frg. 36
-
-Anhang H
-
-a1 /// asako brāhma ///
-
-2 /// bhi .. + + ///
-
-b1 /// .. .. + + ///
-
-2 /// .. cchāsa .. paro ///
-
-KalpM : IDP SHT 21/107; original missing
-
-Anhang I
-
-a3 /// v. prāṇa .ṛ ///
-
-4 /// .u devaḥ // ca ///
-
-5 /// āścārya ///
-
-b1 /// mānuṣyakatha ///
-
-2 /// .ānām alpa ///
-
-3 /// s. ton.. ///
-
-KalpM : IDP SHT 21/108
-
-Anhang K
-
-a1 /// + caraṇapraha .. ///
-
-2 /// vati niyamo ///
-
-3 /// + rma vākkā ///
-
-4 /// ..ḥ samuttiṣṭha + ///
-
-5 /// ghārāme ke .. .i ///
-
-b1 /// + sādhu sādhu .. .. ///
-
-2 /// + .y. vam uktaś ca .. ///
-
-3 /// + .. pari ///
-
-4 /// krāmya ca sa .. .. ///
-
-5 /// .. .ā .. .i .. .. ///
-
-KalpM : IDP SHT 21/109
-
-Anhang L; fol. 100///
-
-r1 + + + + + + + + .. .. .. .. ///
-
-2 ptakālam athavā proktam etad bhaga*vatā* ///
-
-3 dharmadarśanam āhu + + + + + + ///
-
-4 + + + .i .. + .e + + + + + + ///
-
-v2 paśyāmi tasmād vi + + + ///
-
-3 rad*bh*ir asakṛt kāryaṃ kṛtvā gṛhṇā ///
-
-4 + + + + + + + + āhaṃ .. ///
-
-KalpM : IDP SHT 21/110
-
-Anhang M
-
-a1 /// .. śar*ī*ravṛkṣa*ṃ* vaṭavṛkṣam ivāṇu vaṭabīja ///
-
-2 /// *tas*māc ca pūrvakarmabhir ā*kṣ*iptan navam ihotpa + ///
-
-3 /// .. nīmāni .. .. .. + + + + .. .i e .āṃ .. ///
-
-b1 /// + tu k. .. .. .. + + + + .. .. .. + ///
-
-2 /// karma janitaṃ janmādy akarmajaṃ tv aparimita ///
-
-3 /// .or.. .. .. .. .. .. vismitaḥ prāha / + ///
-
-KalpM : IDP SHT 21/111; original under IDP SHT X 4318
-
-Anhang N
-
-a4 /// ete hy advayavādino bhag*avataḥ* ///
-
-5 /// .. pareṣu tṛṇavad bhasmīkṛte + + + ///
-
-b1 /// pyam āryatvam avekṣya dṛṣṭasatyā .. ///
-
-2 /// // .ā .o .. ..ṃ cit*t*am a + ///
-
-KalpM : IDP SHT 21/112
-
-Anhang O
-
-a1 /// + + + + + .. .. + + .. .r. n. da*r*śanam. ///
-
-2 /// .. tan na śāsvatam ato nocchinnam apy aṅku ///
-
-3 /// + + + + + .. rāhi ..ḥ p*r*ītisu .. ///
-
-b3 /// + + .y. + satyātman. ko 'yaṃ mucyat. ///
-
-4 /// .. .e .itt. nāṃ prasaraḥ sarāga .i ///
+/// .. .e .itt. nāṃ prasaraḥ sarāga .i ///
 
 Manuscript 2: KalpM : SHT 638 (ed. KalpM pp. 200-208)
 
-KalpM : IDP SHT 638s
+KalpM : IDP SHT 638s I ^ ne nṛpatibhiḥ prāptāny upa \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ r mudā pradāsyāmi evam ahaṃ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ padam api hi nānuvrajati saḥ ^ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ ^ ^ \_ ^ \_ \_ \_ \_ \_ ^ ^ ^ ^ ^ \_ \_ ^ ^ ^ \_ tataḥ sa rājā maṇiratnam ādā*ya* ///
 
-I
+\+ .. rūpam iva bhrājate sma sūryoda ///
 
-r1 ^ ne nṛpatibhiḥ prāptāny upa _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ _ _ _ _ _ _ _
+\+ ..ḥ s. .. .. .. .ād avataran patita ///
 
-2 r mudā pradāsyāmi evam ahaṃ _ _ _ _ _ _ _ ^ _ _ _ ^ _ _ _ _ _ ^ ^ ^ ^ ^ _ _ ^ ^ ^ _ ^ _ _ _
+\+ .. .. + + + + + .. + t. sma tataḥ ki .i ///
 
-3 _ _ padam api hi nānuvrajati saḥ ^ _ _ _ _ _ ^ ^ ^ ^ ^ _ _ ^ ^ ^ _ ^ _ _ _ _ _ ^ ^ ^ ^ ^ _ _ ^ ^
+\+ + kṣitaṃ tac ca rudhiram anusaradbhiḥ kad. ///
 
-4 ^ _ tataḥ sa rājā maṇiratnam ādā*ya* ///
+\+ + tāṃ tāvat kaścit sa maṇir anena pu ///
 
-5 + .. rūpam iva bhrājate sma sūryoda ///
+\+ .. martham iha sa kāryam īdṛśaṃ kṛtam i ///
 
-6 + ..ḥ s. .. .. .. .ād avataran patita ///
+d itivac ca vacanam upaśrutya sa rājā + + ///
 
-v1 + .. .. + + + + + .. + t. sma tataḥ ki .i ///
+nā mohād atyantadāridra + + + + + ///
 
-2 + + kṣitaṃ tac ca rudhiram anusaradbhiḥ kad. ///
+KalpM : IDP SHT 638t, Bl. 294 II śākyamuneḥ ko laṃghayet sahṛdayo jīvitahetor naravyāghra yatnaparirakṣitam api kṣayāntam eveha jīvitaṃ puṃsāṃ sa ti ca kṣaye nanu varaṃ kṣayo 'stu pariśuddhaśīlānāṃ yady api jīvitanāśaḥ samo guṇavatānāṃ ca nirguṇānāṃ ca / prajñājīvi talaṃbhe yaśasi ca sumahān viśeṣo 'sthi / śīlaṃ hy āśramavāsināṃ bhuvi mataṃ kṣetraṃ guṇānāṃ mahat sopānaṃ tridaśā layasya yaśasāṃ bījaṃ sukhasyākaraḥ śīlaṃ tīrtham ihāryadharmasarasaḥ śīlaṃ mukhaṃ śreyasām icched bhadraghaṭopama sya khalu kaḥ śīlasya tasya kṣayam iti // athāvarjitamanā sa rājā svayam evākuśavandhanān muṃca nn uvāca /
 
-3 + + tāṃ tāvat kaścit sa maṇir anena pu ///
+aho suvihitaṃ tasya śāsanaṃ śākyasiṃhasya prāṇān api parityajya yad evaṃ rakṣyate śiṣyaiḥ aham api *tam udā* raśāsanaṃ śaraṇam upaimi gatajvaraṃ jinaṃ śaraṇam anagham abhyupetya yan na bhavati śīlaviparyayo nṛṇ*ām //* // eko 'py āśayabhadrako mahājanasya kṣemam āvahatīty āśayabhadrakeṇa bhavitavyaṃ tadyathānuśrūyate sārthena *sārdhaṃ* bhikṣavaḥ samudram avatīrṇāḥ sa ca poto vyāpannas tatra vṛddho bhikṣuḥ plavavirahitaḥ paramabhayam arṇavam ananta pāram avekṣya viklavamukhaḥ proplūyate sma navataraś ca bhikṣuḥ plavam ādāya prataritum ārabdhaḥ sa tena vṛ ddhatareṇa bhikṣuṇābhihitaḥ āyuṣman nanu yathāvṛddhikayā lābha ity uktaṃ bhagavatā tad ānīyatām eṣa plava iti / a tha tasya taruṇasya bhikṣoḥ pratirūpeyaṃ vicāraṇājātir bhaved bhagavatā hi yathāvṛddhikayā lābho 'nujñāta ity ayaṃ
 
-4 + .. martham iha sa kāryam īdṛśaṃ kṛtam i ///
+KalpM : IDP SHT 638u, Bl. 297 III ṇam ivānayanānāṃ śreyase na bhavatīti viditvā satyadarśanam ihāśu ^ \_ \_ siṃhavat sadasi ye ninadantaḥ saṃśa yān bahujanasya vinīya yānti durgatim adṛṣṭapadatvāt te bhavaṃti vidu \_ ^ ^ hāsyāḥ uktvāpi kramasaṃvidhānama dhuraṃ saṃskāradīptākṣaraṃ / vākyaṃ sajjanacetasām upakaraṃ hetūpamālaṃkṛtaṃ / yady ātmānam api pramokṣya naraka pretādikād vandhanād astaṃyāti tato 'sya tena kathitenāviṣkṛtenāpi kiṃ tad etad aniyatatvaṃ pṛthagjanānām a vetya pratibodhāya vyāyamitavyaṃ yad api bhaven mama yaśaḥ khyātaṃ bhaviṣyaty amuko nāma bhikṣur bahuśruto dṛṣṭāntā bhidhyāyī veti tad apy akāraṇaṃ sarvathā adhyātmam eva cintaya parān sukathitaiḥ samārirādhayiṣu tūṣṇīṃ bhava saṃprati hi praviralatidvajjano lokaḥ yatnād api vasuvipulaṃ yaśo 'pi nirviṣṭam eṣyati vināśaṃ sarvaṃ hi saṃskṛtam anitya m ity abhihitaṃ daśabalena traividyās trimalaprahīṇamanasas traikālyanidhyāyino gaṃgātīravikīrṇasūkṣmasikatā saṃkhyā bṛhatkīrtayaḥ buddhās tāvad anityatāsvabhihatā naṣṭāḥ svayaṃ nāmabhiḥ śreyasy eva ghaṭasya niścitamanās tya ktvā yaśaḥprārthanāṃ /
 
-5 d itivac ca vacanam upaśrutya sa rājā + + ///
+tataḥ sa śrutābhirato bhikṣur uvāca eṣa eva vyāyamiṣyāmīty athācirāt prāṇoparo dhinā mahatā rogeṇākrāntaḥ / maraṇabhayasantrāsitaś cāha hā kaṣṭaṃ kim idānīṃ mayā svākhyāte dharmavinaye pravra jitvā kṛtaṃ tat śīlaśrutayuktasyāpy anadhigatatvād ihāryasatyānāṃ sva ^ \_ \_ na bhaviṣyati mama ca śunāṃ ca prativi*śeṣaḥ*
 
-6 nā mohād atyantadāridra + + + + + ///
+KalpM : IDP SHT 638v IV /// + + + + + + + + + + + + + \_ \_ \_ ^ ^ \_ tha \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ nn iva vāndhavā kar*u*ṇayā dṛṣṭyā di \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ bhiḥ karais sakaruṇaṃ dīnair naraiḥ saṃjñi \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ t. ś cito 'pi vibhavair yukto 'pi tasmin kṣaṇe / śaktaḥ pathya ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ syākṣipyamāṇāyuṣo dīpasyeva niśāvasānasamaye \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ ve tasmād yāvad anāgatas sa samayas tāvat pradānakṣaṇaḥ .. ///
 
-KalpM : IDP SHT 638t, Bl. 294
+/// + .āyo 'stīti pradānam abhyasyanti pretya vighātabhīravaḥ ta .. ///
 
-II
+/// + rthaṃ saṃkrāmayiṣyāmīti sa na kasyacid ātmābhiprāyam a + + ///
 
-r1 śākyamuneḥ ko laṃghayet sahṛdayo jīvitahetor naravyāghra yatnaparirakṣitam api kṣayāntam eveha jīvitaṃ puṃsāṃ sa
+/// m e*v*a veśe sthāpitavān yadi kaścid dhanam ādāya gaccha*t*i + + + ///
 
-2 ti ca kṣaye nanu varaṃ kṣayo 'stu pariśuddhaśīlānāṃ yady api jīvitanāśaḥ samo guṇavatānāṃ ca nirguṇānāṃ ca / prajñājīvi
+/// + .. .. jagāma vidhavāyaś ca striyā ekaputrakaḥ sa .. + + + ///
 
-3 talaṃbhe yaśasi ca sumahān viśeṣo 'sthi / śīlaṃ hy āśramavāsināṃ bhuvi mataṃ kṣetraṃ guṇānāṃ mahat sopānaṃ tridaśā
+/// + + + n\* sa mātrābhihitaḥ kuta idā*n*īṃ .. + + + ///
 
-4 layasya yaśasāṃ bījaṃ sukhasyākaraḥ śīlaṃ tīrtham ihāryadharmasarasaḥ śīlaṃ mukhaṃ śreyasām icched bhadraghaṭopama
+/// + + + .. .īṃ .. + + + + gṛhyatām i + + + + + ///
 
-5 sya khalu kaḥ śīlasya tasya kṣayam iti // athāvarjitamanā sa rājā svayam evākuśavandhanān muṃca
+KalpM : IDP SHT 638w V \_ \_ \_ \_ \_ \_ *p*ṛthagjanatvaṃ te kim idānīm iha bhūyaḥ sva ^ \_ \_ \_ ^ rān hasasi \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ smān ko jānīte bhikṣo kā nu bhaviṣyaty avasthā te tiṣṭhatsu hṛdi kleśeṣv agni \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ rṣaṃ hrīmān asmīti kaḥ kuryāt hrīmān sa yaḥ praviśatīha na dṛṣṭijālaṃ hrīm*ān*. \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ .ān *ā*cchādito 'pi vahubhir vasanaiḥ sadoṣo hrīmān iti vrajati naiva tu \_ ^ \_ \_ /// + + + + + + + lomaṃ vacanam upaśrutyānyataro bhikṣur uvāca / samyag āhātrabhav*ān*. + + /// + + + + + + + gacchati / na liṃgagrahaṇamātreṇa kutaḥ kleśaprahāṇavirahād ya ^ \_ ^ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ ^ ^ \_ ^ \_ \_ śakyaṃ naṭair api hi veṣaviśeṣa eva kartuṃ na tena tu kṛtena bhave ^ \_ \_ ///
 
-6 nn uvāca / aho suvihitaṃ tasya śāsanaṃ śākyasiṃhasya prāṇān api parityajya yad evaṃ rakṣyate śiṣyaiḥ aham api *tam udā*
+/// + + + + + + + + labhā tena caturāryasatyapratibodhāya prayatitavyaṃ evaṃ hy āha ///
 
-v1 raśāsanaṃ śaraṇam upaimi gatajvaraṃ jinaṃ śaraṇam anagham abhyupetya yan na bhavati śīlaviparyayo nṛṇ*ām //*
+/// .. .. + + + ..ḥ pudgala ito bahirdhānyaṃ śāstāraṃ paryeṣeti // // alpam a ///
 
-2 // eko 'py āśayabhadrako mahājanasya kṣemam āvahatīty āśayabhadrakeṇa bhavitavyaṃ tadyathānuśrūyate sārthena *sārdhaṃ*
+/// + tra vairāgyapadasthāma bhūtam iti na manojñadarśanād viṣīditavyaṃ tadyathāsthi ///
 
-3 bhikṣavaḥ samudram avatīrṇāḥ sa ca poto vyāpannas tatra vṛddho bhikṣuḥ plavavirahitaḥ paramabhayam arṇavam ananta
+/// + svakalpanālaṅkṛto 'smābhir evam abhidhīyamānaḥ śobheta / tadyathānuśrūyate / .. ///
 
-4 pāram avekṣya viklavamukhaḥ proplūyate sma navataraś ca bhikṣuḥ plavam ādāya prataritum ārabdhaḥ sa tena vṛ
+/// bhijño yuktamuktapratibhānaḥ svasamayaparasamayajñaḥ praśnapratip*ra*ś*na* + + + + ///
 
-5 ddhatareṇa bhikṣuṇābhihitaḥ āyuṣman nanu yathāvṛddhikayā lābha ity uktaṃ bhagavatā tad ānīyatām eṣa plava iti / a
+KalpM : IDP SHT 638x VI /// + + + + + + + .. vāsthiśaṅkalākuṭikāṃ pralambahṛdayaklomakāṃ rajjukhaṇḍāvavaddhava + ///
 
-6 tha tasya taruṇasya bhikṣoḥ pratirūpeyaṃ vicāraṇājātir bhaved bhagavatā hi yathāvṛddhikayā lābho 'nujñāta ity ayaṃ
+/// + + + + .. riṇīm iva varccaḥkuṭim avekṣya / vaktāraṃ cāsādya prāha mā tāvad bhoḥ śūnyā \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ *śa*bdaḥ naḍavanavimathana \_ \_ pravṛtta iva vāyunirghoṣaḥ neyaṃ strī nātra strī \_ ^ \_ \_ \_ \_ \_ \_ d. katham api kim api samutthāpitaṃ kapaṭaṃ / unnamati namati tiṣṭhaty ākuṃca ^ \_ ^ \_ ^ \_ \_ \_ \_ \_ \_ \_ kathayati / na cātra kartāsti kaścid api / māyeyaṃ yantram idaṃ cittabhramajo mamaiṣa sa ^ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ sya kiṃ caitat praviralaśithilās*th*isnāyunaddhaṃ karaṅkaṃ naḍamayam iva yantraṃ naikas*ūtr*. ^ \_ \_ ^ ^ ^ ^ ^ ^ \_ \_ \_ ^ \_ \_ tvam etat jvalitam iva su*varṇaṃ vā*riṇā sicyamānaṃ / tataḥ stha*v*i*raḥ* saṃve .i + + ///
 
-KalpM : IDP SHT 638u, Bl. 297
+/// *dā*rikām uvāca / brūhi putrake kas te manorathaḥ kiṃ kriyatām iti sā prāha / bhadanta im. ///
 
-III
+/// + .. // sthūlaśirasaḥ kila purā śāpād vaḍavatvaṃ āgatā rambhā śāpānubandhaha ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ \_ ga prasīda kuru mayi dayām udāramate lokeṣv adṛṣṭapūrvaḥ śāpaḥ saṃ \_ ^ \_ \_ \_ /// + + + + + uttiṣṭha bhadre nirmanyu me me hṛdayaṃ sadā ayaṃ ca veṣaḥ śāpaś ca viruddha i*t*i \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ .. te kāryākāryavimūḍhas tu tataḥ śāpaṃ prayacchati / vītarāgā jitakrodhāḥ .i \_ \_ \_ ^
 
-r1 ṇam ivānayanānāṃ śreyase na bhavatīti viditvā satyadarśanam ihāśu ^ _ _ siṃhavat sadasi ye ninadantaḥ saṃśa
+KalpM : IDP SHT 638y VII /// + + + + + + + + + + .. .. /// + + + + .. *sa*myakcchrutipratibandho /// + *tak*ṣ*a*śilāyāṃ rājā kaścid vidvatpu /// + + sa*ṃ*krāntisūtraṃ bhāṣitaṃ / bālo /// + va yathābhūtaṃ na prajānātīti vista /// baddha eva jāyate baddho mriyate va /// *rā*jñā bandhanamokṣaḥ samājñāptas tasya su /// + kā me vṛddhir na mukto 'haṃ baddha eva tu kha ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ r badhvā sarve pṛthagjanāḥ baddhā eva ca \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ p. śrotre nipatitaṃ sarvajñasya su \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ \_ tāni ca / asmād bandhanavipra \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ \_ \_ \_ ^ ^ \_ ^ \_ ^ ^ ^ \_ \_ \_ ^ ^ ^ \_ \_ \_ ^ \_ \_ ^ \_ /// + + + + + + + + + .. .. padhāyā
 
-2 yān bahujanasya vinīya yānti durgatim adṛṣṭapadatvāt te bhavaṃti vidu _ ^ ^ hāsyāḥ uktvāpi kramasaṃvidhānama
+KalpM : IDP SHT 638z VIII /// *bhagavān uvāca* \_ \_ *r nai*vāsti bhayaṃ trailokyasamā*śr*i*tād api viṣānnāt karuṇāmahāgadena hy anulipt*. me tṛ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ mūlam uddhṛtaṃ yena kiṃ nā*ma bha* \_ \_ \_ \_ \_ \_ \_ *jinaṃ vi* ^ \_ *atha bhagavā*n *ve*ṇuvanān ni /// ś ca devatāḥ .e + + /// *bhaga*vān veṇuva /// rveṇa bhagavā .. /// .. sinīva /// hā kaṣṭam ayaṃ sa bhagavā .. /// .. yāḥ mā /// .. taḥ pādayor nipatya prā*ha* /// + .. ṇi
 
-3 dhuraṃ saṃskāradīptākṣaraṃ / vākyaṃ sajjanacetasām upakaraṃ hetūpamālaṃkṛtaṃ / yady ātmānam api pramokṣya naraka
+KalpM : IDP SHT 638aa IX /// ..ḥ praruditās tāś cāśru .. + + + ///
 
-4 pretādikād vandhanād astaṃyāti tato 'sya tena kathitenāviṣkṛtenāpi kiṃ tad etad aniyatatvaṃ pṛthagjanānām a
+/// + m upasaṃkrāntāḥ mahāpraj*āpatī* ///
 
-5 vetya pratibodhāya vyāyamitavyaṃ yad api bhaven mama yaśaḥ khyātaṃ bhaviṣyaty amuko nāma bhikṣur bahuśruto dṛṣṭāntā
+/// + + + *bhi*kṣuṇyapāśrayativ. + ///
 
-6 bhidhyāyī veti tad apy akāraṇaṃ sarvathā adhyātmam eva cintaya parān sukathitaiḥ samārirādhayiṣu tūṣṇīṃ bhava saṃprati hi
+/// + *mahāpra*jāpatyā saha niṣkrā .. ///
 
-v1 praviralatidvajjano lokaḥ yatnād api vasuvipulaṃ yaśo 'pi nirviṣṭam eṣyati vināśaṃ sarvaṃ hi saṃskṛtam anitya
+/// + + + + + + m apahāya duḥkhi + ///
 
-2 m ity abhihitaṃ daśabalena traividyās trimalaprahīṇamanasas traikālyanidhyāyino gaṃgātīravikīrṇasūkṣmasikatā
+/// + + *mahāprajā*patī gautamī .i ///
 
-3 saṃkhyā bṛhatkīrtayaḥ buddhās tāvad anityatāsvabhihatā naṣṭāḥ svayaṃ nāmabhiḥ śreyasy eva ghaṭasya niścitamanās tya
+/// + + + + + + + ..bhikṣuṇyapāśr*aya* ///
 
-4 ktvā yaśaḥprārthanāṃ / tataḥ sa śrutābhirato bhikṣur uvāca eṣa eva vyāyamiṣyāmīty athācirāt prāṇoparo
+/// + + + + + + ha paścimam idaṃ me + ///
 
-5 dhinā mahatā rogeṇākrāntaḥ / maraṇabhayasantrāsitaś cāha hā kaṣṭaṃ kim idānīṃ mayā svākhyāte dharmavinaye pravra
+/// + + + + mi nirvāṇam iti // .. + ///
 
-6 jitvā kṛtaṃ tat śīlaśrutayuktasyāpy anadhigatatvād ihāryasatyānāṃ sva ^ _ _ na bhaviṣyati mama ca śunāṃ ca prativi*śeṣaḥ*
+/// + + + + ṇanaśūnyatvam āga .. + ///
 
-KalpM : IDP SHT 638v
+/// ..ḥ paṃcabhir vrajaty āryaḥ .. .. + ///
 
-IV
+/// upāsikānāṃ śatāny abhi + + + ///
 
-r1 /// + + + + + + + + + + + + + _ _ _ ^ ^ _ tha _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^
+KalpM : IDP SHT 638bb X /// + + + .. + himādrer iva /// .. ty ucchrite mahati pāṇḍa /// .. r avacchāditaśaradhanur la /// + + + to yāsyāva puru
 
-2 _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ nn iva vāndhavā kar*u*ṇayā dṛṣṭyā di _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _
+KalpM : IDP SHT 638cc, Bl. 41*9* XI ^ \_ samavāpya \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ *pa*rimocayeyam i + ///
 
-3 _ _ ^ _ _ ^ _ _ _ _ ^ ^ bhiḥ karais sakaruṇaṃ dīnair naraiḥ saṃjñi _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _
+\+ .. hi jaga .i + + /// + cittam anekeṣu ja ///
 
-4 ^ _ _ _ _ ^ ^ t. ś cito 'pi vibhavair yukto 'pi tasmin kṣaṇe / śaktaḥ pathya ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _
+.. + sāphalyā .. .. + /// + .. nārtham āha / + ///
 
-5 _ ^ ^ _ ^ _ ^ ^ ^ _ syākṣipyamāṇāyuṣo dīpasyeva niśāvasānasamaye _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _
+dānādhikāre vaktavyaṃ .. /// + h. .. + + + ///
 
-6 ^ ^ ^ _ _ _ ^ _ _ ^ ve tasmād yāvad anāgatas sa samayas tāvat pradānakṣaṇaḥ .. ///
+kārikeṣ*u* ca sūtreṣū + /// + + + + + + + + ///
 
-v1 /// + .āyo 'stīti pradānam abhyasyanti pretya vighātabhīravaḥ ta .. ///
+tmāno vo .. + + + + /// + + + + + + + + ///
 
-2 /// + rthaṃ saṃkrāmayiṣyāmīti sa na kasyacid ātmābhiprāyam a + + ///
+n bodhisatvo + + + /// + + + + + + + + + + ///
 
-3 /// m e*v*a veśe sthāpitavān yadi kaścid dhanam ādāya gaccha*t*i + + + ///
+m eva mṛgaśatānām u /// + + + + + + + + + + ///
 
-4 /// + .. .. jagāma vidhavāyaś ca striyā ekaputrakaḥ sa .. + + + ///
+nagaryāṃ brahmadatto /// + + + .. .ṛ .. + + + + ///
 
-5 /// + + + n* sa mātrābhihitaḥ kuta idā*n*īṃ .. + + + ///
+.. mṛgayūthapatīn i /// + + .. vaḥ pradeśaḥ + + ///
 
-6 /// + + + .. .īṃ .. + + + + gṛhyatām i + + + + + ///
+\+ .. s sarāṇ. + + + /// *bodhisa*tvasya matir utpann*ā* ///
 
-KalpM : IDP SHT 638w
+\+ .ā yogakṣe*m*. + /// + + m *e*va taṃ rājānam u .. ///
 
-V
+KalpM : IDP SHT 638dd, Bl. 421 XII bhūteṣu vatsalatām upadarśayantīti / tato yena bodhisatvaḥ tenopetya ubh*e* jānumaṇḍale śiraś ca .. + .. .. .. + + + anāthāyā hi me nātho bhava tvaṃ mṛgapuṅgava / suvistīrṇo 'pi loko 'yaṃ bhayāt saṃkucatīva me / prasīda vyasana \_ \_ \_ \_ janam ihoddhara āśā me tvayi nānyatra tvaṃ hi bhūtahite rataḥ tvatprasādān na tatrādya gaccheyaṃ gurviṇī satī / anta*rga* rbhapraviṣṭo 'yaṃ rakṣyatāṃ śaraṇāgataḥ atha bodhisatvas tāṃ mṛgīm uvāca kiṃ niveditas tvayāyaṃ vṛttāntaḥ svasya *yūthapa* ter iti / sā prāha nivedita iti / bodhisatvaḥ prāha kim āha tatrabhavān iti mṛgī prāha /
 
-r1 _ _ _ _ _ _ *p*ṛthagjanatvaṃ te kim idānīm iha bhūyaḥ sva ^ _ _ _ ^ rān hasasi _ _ _ _ _ _ _
+nirbhartsitāsmi khalu tena *dayā* m apāsya ga*ccha*t*va*m eva lagh*u* ceti visarjitāsmi / sāhaṃ bhavantam abhayapradam abhyupetā tasmāt tathā kuru yath*ā* ^ ^ \_ ^ \_ ḥ syāt */ bo*dhisatvaḥ *prā*ha yady evam alaṃ bhayena gaccha tvam aham atra prāptakālam anuṣṭhāsyāmīti / atha sā mṛ*gī* + + + kīrṇamukhī svaṃ yūtham abhigatā gatāyāṃ ca tasyāṃ mṛgyāṃ bodhisatvaś cintayāmāsa kam idānīm ahaṃ vakṣyāmi gaccha tvam. .. + + kāla iti / athavā svayam eva pravekṣyāmi tasya rājño mahānasam // kṛtsnaṃ hi jagad uddiśya bodhau me praṇidhiḥ *kṛtaḥ* majjīvitena yadi kuntapipīlako 'pi prāṇāṃ labheta mahati vyasane nimagnaḥ svaṃ jīvitaṃ tṛṇava*d e* kapade tyajeyam icchāmi jīvitam ahaṃ hi jagaddhitārthaṃ / atha bodhisatvaḥ svaṃ mṛgayūtham upetyāha yad asmābhir a*parāddhaṃ* syāt tat kṣantavyaṃ yāsyāmy aham anyasya janasya prāṇāvekṣayā rājño mahānasaṃ pravekṣyāīti tatas te m*ṛgā*ḥ sodvi
 
-2 _ _ _ ^ _ ^ _ _ smān ko jānīte bhikṣo kā nu bhaviṣyaty avasthā te tiṣṭhatsu hṛdi kleśeṣv agni _ _ ^ _ ^ _ _
+KalpM : IDP SHT 638ee, Bl. 4*2*2; original missing XIII huḥ tiṣṭha tvam. ///
 
-3 _ _ _ _ _ _ rṣaṃ hrīmān asmīti kaḥ kuryāt hrīmān sa yaḥ praviśatīha na dṛṣṭijālaṃ hrīm*ān*. _ ^
+na cātra mama vi ///
 
-4 ^ ^ _ ^ ^ _ ^ _ .ān *ā*cchādito 'pi vahubhir vasanaiḥ sadoṣo hrīmān iti vrajati naiva tu _ ^ _ _
+ddh*i*r dhruvaṃ rna kṣayaḥ ///
 
-5 /// + + + + + + + lomaṃ vacanam upaśrutyānyataro bhikṣur uvāca / samyag āhātrabhav*ān*. + +
+jaṃ viṣādaṃ katham a ///
 
-6 /// + + + + + + + gacchati / na liṃgagrahaṇamātreṇa kutaḥ kleśaprahāṇavirahād ya ^ _ ^
+sarva eva bodhisatv. ///
 
-v1 _ _ _ _ ^ _ ^ ^ ^ _ ^ ^ _ ^ _ _ śakyaṃ naṭair api hi veṣaviśeṣa eva kartuṃ na tena tu kṛtena bhave ^ _ _ ///
+...... nubaddhāḥ a ///
 
-2 /// + + + + + + + + labhā tena caturāryasatyapratibodhāya prayatitavyaṃ evaṃ hy āha ///
+.. *ma*hānasaṃ pravi ///
 
-3 /// .. .. + + + ..ḥ pudgala ito bahirdhānyaṃ śāstāraṃ paryeṣeti // // alpam a ///
+prāha kim etad ava ///
 
-4 /// + tra vairāgyapadasthāma bhūtam iti na manojñadarśanād viṣīditavyaṃ tadyathāsthi ///
+mṛgakulam api ///
 
-5 /// + svakalpanālaṅkṛto 'smābhir evam abhidhīyamānaḥ śobheta / tadyathānuśrūyate / .. ///
+kṣitavya iti ///
 
-6 /// bhijño yuktamuktapratibhānaḥ svasamayaparasamayajñaḥ praśnapratip*ra*ś*na* + + + + ///
+rasya śakto ///
 
-KalpM : IDP SHT 638x
-
-VI
-
-r1 /// + + + + + + + .. vāsthiśaṅkalākuṭikāṃ pralambahṛdayaklomakāṃ rajjukhaṇḍāvavaddhava + ///
-
-2 /// + + + + .. riṇīm iva varccaḥkuṭim avekṣya / vaktāraṃ cāsādya prāha mā tāvad bhoḥ śūnyā _ _
-
-3 _ _ _ _ _ _ ^ _ ^ _ *śa*bdaḥ naḍavanavimathana _ _ pravṛtta iva vāyunirghoṣaḥ neyaṃ strī nātra strī
-
-4 _ ^ _ _ _ _ _ _ d. katham api kim api samutthāpitaṃ kapaṭaṃ / unnamati namati tiṣṭhaty ākuṃca ^ _ ^
-
-5 _ ^ _ _ _ _ _ _ _ kathayati / na cātra kartāsti kaścid api / māyeyaṃ yantram idaṃ cittabhramajo mamaiṣa sa ^ _ _ _
-
-6 _ _ _ _ _ _ _ _ _ sya kiṃ caitat praviralaśithilās*th*isnāyunaddhaṃ karaṅkaṃ naḍamayam iva yantraṃ naikas*ūtr*. ^ _ _ ^ ^
-
-v1 ^ ^ ^ ^ _ _ _ ^ _ _ tvam etat jvalitam iva su*varṇaṃ vā*riṇā sicyamānaṃ / tataḥ stha*v*i*raḥ* saṃve .i + + ///
-
-2 /// *dā*rikām uvāca / brūhi putrake kas te manorathaḥ kiṃ kriyatām iti sā prāha / bhadanta im. ///
-
-3 /// + .. // sthūlaśirasaḥ kila purā śāpād vaḍavatvaṃ āgatā rambhā śāpānubandhaha ^ _ _ _
-
-4 _ _ ^ _ _ _ _ _ _ _ _ ga prasīda kuru mayi dayām udāramate lokeṣv adṛṣṭapūrvaḥ śāpaḥ saṃ _ ^ _
-
-5 _ _ /// + + + + + uttiṣṭha bhadre nirmanyu me me hṛdayaṃ sadā ayaṃ ca veṣaḥ śāpaś ca viruddha i*t*i _ ^ _
-
-6 _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ .. te kāryākāryavimūḍhas tu tataḥ śāpaṃ prayacchati / vītarāgā jitakrodhāḥ .i _ _ _ ^
-
-KalpM : IDP SHT 638y
-
-VII
-
-r1 /// + + + + + + + + + + .. ..
-
-2 /// + + + + .. *sa*myakcchrutipratibandho
-
-3 /// + *tak*ṣ*a*śilāyāṃ rājā kaścid vidvatpu
-
-4 /// + + sa*ṃ*krāntisūtraṃ bhāṣitaṃ / bālo
-
-5 /// + va yathābhūtaṃ na prajānātīti vista
-
-6 /// baddha eva jāyate baddho mriyate va
-
-v1 /// *rā*jñā bandhanamokṣaḥ samājñāptas tasya su
-
-2 /// + kā me vṛddhir na mukto 'haṃ baddha eva tu kha
-
-3 ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ r badhvā sarve pṛthagjanāḥ baddhā eva ca
-
-4 _ _ _ _ _ _ _ ^ _ ^ _ _ _ _ _ ^ _ _ _ _ _ _ _ ^ _ ^ _ _ p. śrotre nipatitaṃ sarvajñasya su
-
-5 _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ _ tāni ca / asmād bandhanavipra
-
-6 _ ^ ^ ^ _ _ _ ^ _ _ ^ _ _ _ _ ^ ^ _ ^ _ ^ ^ ^ _ _ _ ^ ^ ^ _ _ _ ^ _ _ ^ _ /// + + + + + + + + + .. .. padhāyā
-
-KalpM : IDP SHT 638z
-
-VIII
-
-r1 /// *bhagavān uvāca* _ _ *r nai*vāsti bhayaṃ trailokyasamā*śr*i*tād api viṣānnāt karuṇāmahāgadena hy anulipt*. me tṛ
-
-2 _ _ _ _ _ _ _ _ _ _ _ _ mūlam uddhṛtaṃ yena kiṃ nā*ma bha* _ _ _ _ _ _ _ *jinaṃ vi* ^ _ *atha bhagavā*n *ve*ṇuvanān ni
-
-3 /// ś ca devatāḥ .e + + /// *bhaga*vān veṇuva
-
-v4 /// rveṇa bhagavā .. /// .. sinīva
-
-5 /// hā kaṣṭam ayaṃ sa bhagavā .. /// .. yāḥ mā
-
-6 /// .. taḥ pādayor nipatya prā*ha* /// + .. ṇi
-
-KalpM : IDP SHT 638aa
-
-IX
-
-r1 /// ..ḥ praruditās tāś cāśru .. + + + ///
-
-2 /// + m upasaṃkrāntāḥ mahāpraj*āpatī* ///
-
-3 /// + + + *bhi*kṣuṇyapāśrayativ. + ///
-
-4 /// + *mahāpra*jāpatyā saha niṣkrā .. ///
-
-5 /// + + + + + + m apahāya duḥkhi + ///
-
-6 /// + + *mahāprajā*patī gautamī .i ///
-
-v1 /// + + + + + + + ..bhikṣuṇyapāśr*aya* ///
-
-2 /// + + + + + + ha paścimam idaṃ me + ///
-
-3 /// + + + + mi nirvāṇam iti // .. + ///
-
-4 /// + + + + ṇanaśūnyatvam āga .. + ///
-
-5 /// ..ḥ paṃcabhir vrajaty āryaḥ .. .. + ///
-
-6 /// upāsikānāṃ śatāny abhi + + + ///
-
-KalpM : IDP SHT 638bb
-
-X
-
-r5 /// + + + .. + himādrer iva
-
-6 /// .. ty ucchrite mahati pāṇḍa
-
-v1 /// .. r avacchāditaśaradhanur la
-
-2 /// + + + to yāsyāva puru
-
-KalpM : IDP SHT 638cc, Bl. 41*9*
-
-XI
-
-r1 ^ _ samavāpya _ _ _ _ ^ _ ^ ^ ^ _ *pa*rimocayeyam i + ///
-
-2 + .. hi jaga .i + + /// + cittam anekeṣu ja ///
-
-3 .. + sāphalyā .. .. + /// + .. nārtham āha / + ///
-
-4 dānādhikāre vaktavyaṃ .. /// + h. .. + + + ///
-
-5 kārikeṣ*u* ca sūtreṣū + /// + + + + + + + + ///
-
-6 tmāno vo .. + + + + /// + + + + + + + + ///
-
-v1 n bodhisatvo + + + /// + + + + + + + + + + ///
-
-2 m eva mṛgaśatānām u /// + + + + + + + + + + ///
-
-3 nagaryāṃ brahmadatto /// + + + .. .ṛ .. + + + + ///
-
-4 .. mṛgayūthapatīn i /// + + .. vaḥ pradeśaḥ + + ///
-
-5 + .. s sarāṇ. + + + /// *bodhisa*tvasya matir utpann*ā* ///
-
-6 + .ā yogakṣe*m*. + /// + + m *e*va taṃ rājānam u .. ///
-
-KalpM : IDP SHT 638dd, Bl. 421
-
-XII
-
-r1 bhūteṣu vatsalatām upadarśayantīti / tato yena bodhisatvaḥ tenopetya ubh*e* jānumaṇḍale śiraś ca .. + .. .. .. + + +
-
-2 anāthāyā hi me nātho bhava tvaṃ mṛgapuṅgava / suvistīrṇo 'pi loko 'yaṃ bhayāt saṃkucatīva me / prasīda vyasana _ _ _ _
-
-3 janam ihoddhara āśā me tvayi nānyatra tvaṃ hi bhūtahite rataḥ tvatprasādān na tatrādya gaccheyaṃ gurviṇī satī / anta*rga*
-
-4 rbhapraviṣṭo 'yaṃ rakṣyatāṃ śaraṇāgataḥ atha bodhisatvas tāṃ mṛgīm uvāca kiṃ niveditas tvayāyaṃ vṛttāntaḥ svasya *yūthapa*
-
-5 ter iti / sā prāha nivedita iti / bodhisatvaḥ prāha kim āha tatrabhavān iti mṛgī prāha / nirbhartsitāsmi khalu tena *dayā*
-
-6 m apāsya ga*ccha*t*va*m eva lagh*u* ceti visarjitāsmi / sāhaṃ bhavantam abhayapradam abhyupetā tasmāt tathā kuru yath*ā* ^ ^ _
-
-v1 ^ _ ḥ syāt */ bo*dhisatvaḥ *prā*ha yady evam alaṃ bhayena gaccha tvam aham atra prāptakālam anuṣṭhāsyāmīti / atha sā mṛ*gī* + + +
-
-2 kīrṇamukhī svaṃ yūtham abhigatā gatāyāṃ ca tasyāṃ mṛgyāṃ bodhisatvaś cintayāmāsa kam idānīm ahaṃ vakṣyāmi gaccha tvam. .. + +
-
-3 kāla iti / athavā svayam eva pravekṣyāmi tasya rājño mahānasam // kṛtsnaṃ hi jagad uddiśya bodhau me praṇidhiḥ *kṛtaḥ*
-
-4 majjīvitena yadi kuntapipīlako 'pi prāṇāṃ labheta mahati vyasane nimagnaḥ svaṃ jīvitaṃ tṛṇava*d e*
-
-5 kapade tyajeyam icchāmi jīvitam ahaṃ hi jagaddhitārthaṃ / atha bodhisatvaḥ svaṃ mṛgayūtham upetyāha yad asmābhir a*parāddhaṃ*
-
-6 syāt tat kṣantavyaṃ yāsyāmy aham anyasya janasya prāṇāvekṣayā rājño mahānasaṃ pravekṣyāīti tatas te m*ṛgā*ḥ sodvi
-
-KalpM : IDP SHT 638ee, Bl. 4*2*2; original missing
-
-XIII
-
-r1 huḥ tiṣṭha tvam. ///
-
-2 na cātra mama vi ///
-
-3 ddh*i*r dhruvaṃ rna kṣayaḥ ///
-
-4 jaṃ viṣādaṃ katham a ///
-
-5 sarva eva bodhisatv. ///
-
-6 ...... nubaddhāḥ a ///
-
-v1 .. *ma*hānasaṃ pravi ///
-
-2 prāha kim etad ava ///
-
-3 mṛgakulam api ///
-
-4 kṣitavya iti ///
-
-5 rasya śakto ///
-
-6 me vinaṣṭā .i ///
+me vinaṣṭā .i ///
 
 Manuscript 3: SHT 1015
 
 A1 /// t. c(e)tasi na kleśak. ///
 
-2 /// hy ayaṃ vatsa 6 ///
+/// hy ayaṃ vatsa 6 ///
 
-3 /// yayor aślā(gh). ///
+/// yayor aślā(gh). ///
 
-4 /// tīti 8 // // ///
+/// tīti 8 // // ///
 
-5 /// (pṛ)thivīśvare ///
+/// (pṛ)thivīśvare ///
 
 B1 /// .. ś. .. .. ///
 
-2 /// saṃghasthaviraḥ pro(kt). ///
+/// saṃghasthaviraḥ pro(kt). ///
 
-3 /// mitaṃ caitat pra ///
+/// mitaṃ caitat pra ///
 
-4 /// rmam avidyāndhaḥ pṛthi(vīśvare) ///
+/// rmam avidyāndhaḥ pṛthi(vīśvare) ///
 
-5 /// .. .. śīlena s. ///
+/// .. .. śīlena s. ///
 
 Manuscript 4: ed. Hori 2011
 
-4.1. SI 2Kr/9.4
+4.1. SI 2Kr/9.4 ṇa nagaram āgatāḥ anyatamaś ceśvaraḥ śrīsobhāgyavibhavarūpakāntidyutiranvito mahājanakrtā .. ///
 
-r1 ṇa nagaram āgatāḥ anyatamaś ceśvaraḥ śrīsobhāgyavibhavarūpakāntidyutiranvito mahājanakrtā .. ///
+kāntena veṣeṇā ti sma atha yas teṣāṃ grāmavāsināṃ vidvatsammataḥ puruṣaḥ sa tam īśvaram avekṣ. + ///
 
-2 kāntena veṣeṇā ti sma atha yas teṣāṃ grāmavāsināṃ vidvatsammataḥ puruṣaḥ sa tam īśvaram avekṣ. + ///
+hāyair anuyuktaḥ kim atrabhavato na sādhv iti sa prāha na khalu mayātrabhavato 'bhihitaṃ + + ///
 
-3 hāyair anuyuktaḥ kim atrabhavato na sādhv iti  sa prāha na khalu mayātrabhavato 'bhihitaṃ + + ///
+nuṣyatvam āgato na cānena vidhināgata ity ataḥ sa pumṣaḥ prāha tyaktapram. + + + ///
 
-4 nuṣyatvam āgato na cānena vidhināgata ity ataḥ sa pumṣaḥ prāha tyaktapram. + + + ///
+sādhv iti kathaṃ nv avadhūya lajjām\* ātmanam eva tu na sādhv iti codayāmi yan nāgato 'smi .. + + ///
 
-5 sādhv iti kathaṃ nv avadhūya lajjām* ātmanam eva tu na sādhv iti codayāmi yan nāgato 'smi .. + + ///
+tad ahaṃ nirīkṣya kṛpaṇaṃ pūrvapramādakṣataṃ tat kārtāsmi śamapradānaniyamair adya prabhṛty udyat. + + ///
 
-6 tad ahaṃ nirīkṣya kṛpaṇaṃ pūrvapramādakṣataṃ tat kārtāsmi śamapradānaniyamair adya prabhṛty udyat. + + ///
+punar jātasya vā me ṣato rūpārogyakulapubhāpavibhavabhraṃśo na nirbhetsyati / āhāśa .. + ///
 
-v1 punar jātasya vā me ṣato rūpārogyakulapubhāpavibhavabhraṃśo na nirbhetsyati / āhāśa .. + ///
+vanānyaḥ pumān pāpe karmavidhau sthitaś ca hi naro naṣṭaṃ ca sarvaṃ śubhaṃ śreyasy udyatacet. + ///
 
-2 vanānyaḥ pumān pāpe karmavidhau sthitaś ca hi naro naṣṭaṃ ca sarvaṃ śubhaṃ śreyasy udyatacet. + ///
+śubhaiḥ saty evaṃ nanu bhoḥ śubhāśubham iha prāpnoti lokaḥ svataḥ yadi prā + + ///
 
-3 śubhaiḥ saty evaṃ nanu bhoḥ śubhāśubham iha prāpnoti lokaḥ svataḥ yadi prā + + ///
+dṛḍhā prāyāsyāmi kṣemāṃ diśam ṛṣivaroktena vidhinā viśālaśrīlubdhā + + + ///
 
-4 dṛḍhā prāyāsyāmi kṣemāṃ diśam ṛṣivaroktena vidhinā viśālaśrīlubdhā + + + ///
+syārthe śubham iha kariṣye bahuvidhaṃ ālekhya doṣayuktaṃ puruṣa iha yathā kṛtvā madava + ///
 
-5 syārthe śubham iha kariṣye bahuvidhaṃ ālekhya doṣayuktaṃ puruṣa iha yathā kṛtvā madava + ///
+yati ca śubhaṃ citraṃ gatamadaḥ mohakṣībena tadvad yadi dahanasukṛtaṃ dehe khalu mayā tat sa ///
 
-6 yati ca śubhaṃ citraṃ gatamadaḥ mohakṣībena tadvad yadi dahanasukṛtaṃ dehe khalu mayā tat sa ///
+4.2. SI P/152.2 /// + .. .ūtātmano līnaḥ sarpa ivātr. ///
 
-4.2. SI P/152.2
+/// m apavargasukhaṃ cāhavatīti mokṣaṇ. ///
 
-r1 /// + .. .ūtātmano līnaḥ sarpa ivātr. ///
+/// + m atha saṃghasthaviraḥ kena cit\* bhikṣuṇ. ///
 
-2 /// m apavargasukhaṃ cāhavatīti mokṣaṇ. ///
+/// + + + .. sādhu sādhu dānapate + + ///
 
-3 /// + m atha saṃghasthaviraḥ kena cit* bhikṣuṇ. ///
+/// + + + + .. .r. h.+ + .ādv.+ + + ///
 
-4 /// + + + .. sādhu sādhu dānapate + + ///
+/// + kṣāya praṇe dhānena duḥkha + + ///
 
-v3 /// + + + + .. .r. h.+ + .ādv.+ + + ///
+/// .. labhate śālūkam ante ca tat\* tacc. ///
 
-4 /// + kṣāya praṇe dhānena duḥkha + + ///
-
-5 /// .. labhate śālūkam ante ca tat* tacc. ///
-
-6 /// śālūkavad iti  tasmāc chīlasah. ///
+/// śālūkavad iti tasmāc chīlasah. ///
 
 Manuscript 5: all three fragments belong to one manuscript
 
-5.1: Or.15010/130; ed. Karashima 2009
-
-ru /// + + + + + + + + + + + + + .. 9 + ///
+5.1: Or.15010/130; ed. Karashima 2009 ru /// + + + + + + + + + + + + + .. 9 + ///
 
 v /// + + + + .. bhikṣus tena maṇikārena pīḍya ///
 
 w /// + + + ś ca taṃ bhikṣum uvāca / aham api tav. ///
 
-x /// + + .. ñ caiva karmeṇa : pāpāt* lobhaṃ hi dṛ .. ///
+x /// + + .. ñ caiva karmeṇa : pāpāt\* lobhaṃ hi dṛ .. ///
 
 y /// tu bhadramukhaḥ *2*1 lobho 'sti me yaśasi sādhu*jana* praśa .. e ///
 
 z /// .. ma saumya maṇau tvadīye 23 bhaikṣavṛt*t*iḥ *pā*nsukūlaṃ ///
 
-v1 /// t* 24 atha sa maṇikāro 'rthavaśād dharma .. ///
+/// t\* 24 atha sa maṇikāro 'rthavaśād dharma .. ///
 
-2 /// s. kāyāś ca śoṇitam āgataṃ sa ca krauñca śoṇita + dyanya .. ///
+/// s. kāyāś ca śoṇitam āgataṃ sa ca krauñca śoṇita + dyanya .. ///
 
-3 /// *bhi*k*ṣu*s taṃ maṇikāram uvāca bhadramukha jñ. ///
+/// *bhi*k*ṣu*s taṃ maṇikāram uvāca bhadramukha jñ. ///
 
-4 /// + + tena parīkṣyoktam uparataprāṇo 'yam i + ///
+/// + + tena parīkṣyoktam uparataprāṇo 'yam i + ///
 
-5 + + .. .ā .. y aś*ru*p*a*r*yāku*lekṣaṇaḥ ///
+\+ + .. .ā .. y aś*ru*p*a*r*yāku*lekṣaṇaḥ ///
 
-6 /// + + + + + + + + + + + + + .. mi + ///
+/// + + + + + + + + + + + + + .. mi + ///
 
-5.2: IOL San 761; ed. Wille 2005, fragment 68
+5.2: IOL San 761; ed. Wille 2005, fragment 68 /// + .. r. .. .. cā mā bhu .. + + yā tā mi + 5 sth. n. c. pare kṣa .. + ///
 
-r1 /// + .. r. .. .. cā mā bhu .. + + yā tā mi + 5 sth. n. c. pare kṣa .. + ///
+/// .. kī puṇyavivṛddhi ne ś. .. .. + .. naimittik. n tarhi maraṇonmukho + ///
 
-2 /// .. kī puṇyavivṛddhi ne ś. .. .. + .. naimittik. n tarhi maraṇonmukho + ///
+/// + .. .i .. ..ṃ m. .. .. svastho vā sṛjati niyataṃ vindati phalam\* a ///
 
-3 /// + .. .i .. ..ṃ m. .. .. svastho vā sṛjati niyataṃ vindati phalam* a ///
+/// + + + + + + + .. .. kālātītaśmaśrur ākulavilambaveṣṭanaḥ sne*ha* ///
 
-4 /// + + + + + + + .. .. kālātītaśmaśrur ākulavilambaveṣṭanaḥ sne*ha* ///
+/// + + + + + + + + + + + d. ś. .. rdinavadanaḥ śvāsapradhvā pr. .. ///
 
-5 /// + + + + + + + + + + + d. ś. .. rdinavadanaḥ śvāsapradhvā pr. .. ///
-
-6 /// + + + + + + + + + + + + + + + .āyād asārādita .. + + ///
+/// + + + + + + + + + + + + + + + .āyād asārādita .. + + ///
 
 vu /// + + + + + + + + + + + + .. yādya prayacchāmy e + + ///
 
@@ -2415,16 +1307,10 @@ y /// rasyāśokasya rajña .. .. + .. ma vibh*a*v*a*ḥ // tathā niyujyat. ///
 
 z /// .. ṣās. .eva rājñaḥ *pratiśrut*v*ā* tad ardh*āma*l*a*k*a*m ā*d*āya ku .. ///
 
-5.3 IOL San 1242; not yet edited (transliteration K. Wille)
+5.3 IOL San 1242; not yet edited (transliteration K. Wille) rx /// .. bhadra pūrvvaguṇā ///; cf. Divy 431.17f. y /// kam idaṃ dīyataṃ .. ///
 
-rx /// .. bhadra pūrvvaguṇā ///; cf. Divy 431.17f.
+z /// yathā saṃghagatā me ///; cf. KalpM 103r1 = Divy 432.2 /// hāmut. ca tvaṃ hi .. .. ///
 
-y /// kam idaṃ dīyataṃ .. ///
+/// .. nti na vyadhitasya .. ///
 
-z /// yathā saṃghagatā me ///; cf. KalpM 103r1 = Divy 432.2
-
-v1 /// hāmut. ca tvaṃ hi .. .. ///
-
-2 /// .. nti na vyadhitasya .. ///
-
-3 /// .. viṣṇu ta bhavati ca .. .. ///
+/// .. viṣṇu ta bhavati ca .. .. ///

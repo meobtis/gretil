@@ -3,6 +3,7 @@ title: Dhvajāgrakeyūrādhāriṇī
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dhvajAgrakeyUrAdhAriNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dhvajAgrakeyUrAdhAriNI.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -31,9 +31,7 @@ jaya jaya vijaya vijaya jayavāhini-sam gari prabhañjani prabhañjani sarva śa
 
 bhagavati hana hana daha daha paca paca mātha mātha pramātha pramātha huṃ huṃ phaṭphaṭbhañja bhañja sarva śatrūṇām |
 
-dhvajāgra keyure tisṭhat tisṭhat triṭa ulkā dhāraṇi trailokyanātha vidhvaṃśaya
-
-para sainya rakṣa rakṣa māṃ cala cala cili cili culu culu kala kala kili kili kulu kulu muncaṭṭa hāsaya vidhvaṃśaya parasainya bhramaya |
+dhvajāgra keyure tisṭhat tisṭhat triṭa ulkā dhāraṇi trailokyanātha vidhvaṃśaya para sainya rakṣa rakṣa māṃ cala cala cili cili culu culu kala kala kili kili kulu kulu muncaṭṭa hāsaya vidhvaṃśaya parasainya bhramaya |
 
 buddha satyena dharma satyena saṃgha satyena satya vādināṃ satyena buddha satyāmatikrama dharma satyāṃ atikrama saṃgha satyāṃ atikrama satya vādinaṃ satyamatikrama |
 

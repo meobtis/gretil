@@ -3,21 +3,17 @@ title: Prātimokṣasūtra of the Mūlasarvāstivādins
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_prAtimokSasUtra-of-the-mUlasarvAstivAdins
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prAtimokSasUtra-of-the-mUlasarvAstivAdins.xml
-source_edition: 'Anukul Chandra Banerjee: Prātimokṣa-sūtra (Mūlasarvāstivāda), Calcutta
-  1954. [First published in IHQ 29 (1953), pp. 162-174.] Reprinted with slight modifications
-  (not indicated) as: Prātimokṣa Sūtra, in: Two Buddhist Vinaya Texts in Sanskrit,
-  Prātimokṣa Sūtra and Bhikṣukarmavākya, ed. Anukul Chandra Banerjee, Calcutta 1977,
-  pp. 1-56. Faks. in GBM 17-60'
+source_edition: 'Anukul Chandra Banerjee: Prātimokṣa-sūtra (Mūlasarvāstivāda), Calcutta 1954. [First published in IHQ 29 (1953), pp. 162-174.] Reprinted with slight modifications (not indicated) as: Prātimokṣa Sūtra, in: Two Buddhist Vinaya Texts in Sanskrit, Prātimokṣa Sūtra and Bhikṣukarmavākya, ed. Anukul Chandra Banerjee, Calcutta 1977, pp. 1-56. Faks. in GBM 17-60'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -26,11 +22,11 @@ keywords:
 
 namaḥ sarvajñāya //
 
-praṇamya pūrvaṃ jagati pradhānaṃ duḥkhālayottīrṇam anantapāram* /  
+praṇamya pūrvaṃ jagati pradhānaṃ duḥkhālayottīrṇam anantapāram\* /  
 sarvajñaśikṣāpada*ratnakośa*m udghāṭayāmy āryagaṇasya madhye // 1 //
 
-trailokyavikhyātayaśaḥpatākaṃ saddharmanādoditasiṃhanādam* /  
-sarvaṃ kaṣāsāditaratnakośaṃ brahmāṇḍacūḍāmaṇighṛṣṭapādam* // 2 //
+trailokyavikhyātayaśaḥpatākaṃ saddharmanādoditasiṃhanādam\* /  
+sarvaṃ kaṣāsāditaratnakośaṃ brahmāṇḍacūḍāmaṇighṛṣṭapādam\* // 2 //
 
 kṛtsnasyāgādhapārasya bauddhasya vinayodadheḥ /  
 pratiṣṭhāhṛdayaṃ sāraṃ prātimokṣo 'yam ucyate // 3 //
@@ -50,7 +46,7 @@ nirvṛte mayi yuṣmākam eṣa śāstety abhiṣṭutaḥ // 7 //
 svayaṃ + + + + + kṣumamakṣam caiva yatnataḥ /  
 nihatākṣaḥ samantaḥ + + + + + + + + + //
 
-+ + + + + + + + + + naibhyaty adīkṣitaiḥ /  
+\+ + + + + + + + + + naibhyaty adīkṣitaiḥ /  
 prātimokṣaḥ sadā rakṣo bhikṣubhir nirmumukṣubhiḥ //
 
 jita pravṛtte 'py ahitāya + + + + + + + /  
@@ -59,43 +55,42 @@ kṛtopakāre 'py apakartumīhate + + + + + //
 prātimokṣasya śravaṇaṃ durlabhaṃ kalpakoṭibhiḥ /  
 grahaṇaṃ dharaṇaṃ caivatipattiḥ sudurlabhā // 8 //
 
-buddhānāṃ sukham utpādaḥ sukhā dharmasya dhīṣaṇā
-
-sukhā saṃghasya sāmagrī śramaṇānāṃ tapaḥ sukham* // 9 //
+buddhānāṃ sukham utpādaḥ sukhā dharmasya dhīṣaṇā sukhā saṃghasya sāmagrī śramaṇānāṃ tapaḥ sukham\* // 9 //
 
 sukhaṃ darśanam āryāṇāṃ saṃvāso 'pi satā sukhaḥ /  
-adarśanena bālānāṃ nityam eva sukhaṃ bhavet* // 10 //
+adarśanena bālānāṃ nityam eva sukhaṃ bhavet\* // 10 //
 
 sukhaṃ dṛṣṭāḥ śīlavantaḥ sukhaṃ dṛṣṭā bahuśrutāḥ /  
 *arhantaś ca* sukhaṃ dṛṣṭā vipramuktapunarbhavāḥ // 11 //
 
 sukhā nadī sukhaṃ tīrthaṃ sukhaṃ dharmajito jataḥ /  
-sukhaṃ prajñāpratilaṃbho hy asmimānakṣayaḥ sukham* // 12 //
+sukhaṃ prajñāpratilaṃbho hy asmimānakṣayaḥ sukham\* // 12 //
 
-sukho hi vāsaḥ kṛtaniścayānāṃ jitendriyāṇāṃ ca bahuśrutānām* /  
-śānteṣv araṇyeṣu jarāṃ gatānāṃ vaneṣu nirvāpitayauvanānām* // 13 //
+sukho hi vāsaḥ kṛtaniścayānāṃ jitendriyāṇāṃ ca bahuśrutānām\* /  
+śānteṣv araṇyeṣu jarāṃ gatānāṃ vaneṣu nirvāpitayauvanānām\* // 13 //
 
-nirgatam āyuṣmanto grīṣmāṇāṃ yāvat tāvad avaśiṣṭam* / atikrāmati āyuḥ *āga*taṃ ja*rāmara*ṇam* / pralaṅghyate śāstuḥ śāsanam (**PrMoSū_Mū-Banerjee 6**) apramādena āuṣmadbhir yogaḥ *ka*raṇīyaḥ / apramādādhigatāhi tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ bodhir iti vā *a*py evaṃbhāgīyāḥ kuśalā dharmā bodhipakṣy*āḥ* / kiṃ *bhagavataḥ śrāvaka*saṃghasya pūrvakālakaraṇīyam alpo 'rtho *'lpakṛtyam** / *anā*gatānām āyuṣmantaś chandapariśuddhiṃ cārocayata ārocitāṃ ca pravedayata /
+nirgatam āyuṣmanto grīṣmāṇāṃ yāvat tāvad avaśiṣṭam\* / atikrāmati āyuḥ *āga*taṃ ja*rāmara*ṇam\* / pralaṅghyate śāstuḥ śāsanam (**PrMoSū_Mū-Banerjee 6**) apramādena āuṣmadbhir yogaḥ *ka*raṇīyaḥ / apramādādhigatāhi tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ bodhir iti vā *a*py evaṃbhāgīyāḥ kuśalā dharmā bodhipakṣy*āḥ* / kiṃ *bhagavataḥ śrāvaka*saṃghasya pūrvakālakaraṇīyam alpo 'rtho *'lpakṛtyam\** / *anā*gatānām āyuṣmantaś chandapariśuddhiṃ cārocayata ārocitāṃ ca pravedayata /
 
-*praṇamya* śākyasiṃhāya *bhūtvā hy asmai kṛtāṃjaliḥ /*
+*praṇamya* śākyasiṃhāya *bhūtvā hy asmai kṛtāṃjaliḥ /*  
 prātimokṣaṃ pravakṣyāmi vinayaṃ tac chṛṇotu naḥ // 14 //
+
 śrutvā ca *tat karotv atra yathā* proktaṃ *maharṣiṇā* /  
 aṇumātreṣv avadyeṣu bhavatā yatnakāriṇā // 15 //
 
 yatnād drutaṃ *satataṃ yaś ca cittahayaṃ mukhavacaneṣu anusārayati* /  
 prātimokṣakhalīnam api sadṛśaṃ śatakaṇṭakaṃ tīkṣṇaṃ yenāti*vidhyate* // 16 //
 
-*mahātmanaḥ ye vacanamātreṇa yathābhāgān na nivartante /  
-puruṣaturagās te khalu kleśaraṇajayino* bhaviṣyanti // 17 //
+*mahātmanaḥ ye vacanamātreṇa yathābhāgān na nivartante /*  
+*puruṣaturagās te khalu kleśaraṇajayino* bhaviṣyanti // 17 //
 
 yeṣāṃ tu khalīnam idaṃ na vidyate nāpi *antaḥkāmaṃ* /  
 *te* tu kleśaraṇavimathyatā uddāmā vibhramiṣyanti // 19 //
 
 śṛṇotu bhadantaḥ saṃghaḥ adya saṃghasya poṣadhaḥ *cāturdaśikaḥ* pāṃcadaśiko vā (**PrMoSū_Mū-Banerjee 7**) sacet saṃghasya prāptakālaṃ kṣametānujānīyāt saṃgho yat saṃghasya poṣadhaṃ kuryāt prātimokṣasūtroddeśam u*ddeśa*yed eṣā jñaptiḥ /
 
-poṣadhaṃ vayam āyuṣman kariṣyāmaḥ prātimokṣasūtroddeśam uddeśāmaḥ / yasya syā*t āpattiḥ tena āvi*ṣkartavyā / āpattyāṃ *asatyāṃ* tūṣṇīṃ bhavitavyam* / tūṣṇīṃbhāvena ca vayam āyuṣmataḥ *pari*śuddhān vedayiṣyāmaḥ / yathāpi pratyekaṃ pṛṣṭasya bhikṣor vyākaraṇaṃ bhavati evam e*vaṃ evaṃrūpā*yāṃ bhikṣu*parṣadi yā*vat trir apy anuśrāvaṇaṃ bhavati / yaḥ punar bhikṣur evaṃrūpāyāṃ bhikṣuparṣadi yāvat trir apy *anuśrāvyamāne sma*ran satīm āpattiṃ nāviṣkaroti saṃprajānan mṛṣāvādo 'sya bhavati / saṃprajānan mṛṣāvādaḥ khalv *āyuṣmantaḥ antarāyiko dharma ukto bhagavatā / tasmāt smaratā bhikṣuṇā āpannena viśuddhāpekṣeṇa satī āpattir āviṣkartavyā / āviṣkṛtenāsya phāsu bhavati nāviṣkṛtena na bhavati /*
+poṣadhaṃ vayam āyuṣman kariṣyāmaḥ prātimokṣasūtroddeśam uddeśāmaḥ / yasya syā*t āpattiḥ tena āvi*ṣkartavyā / āpattyāṃ *asatyāṃ* tūṣṇīṃ bhavitavyam\* / tūṣṇīṃbhāvena ca vayam āyuṣmataḥ *pari*śuddhān vedayiṣyāmaḥ / yathāpi pratyekaṃ pṛṣṭasya bhikṣor vyākaraṇaṃ bhavati evam e*vaṃ evaṃrūpā*yāṃ bhikṣu*parṣadi yā*vat trir apy anuśrāvaṇaṃ bhavati / yaḥ punar bhikṣur evaṃrūpāyāṃ bhikṣuparṣadi yāvat trir apy *anuśrāvyamāne sma*ran satīm āpattiṃ nāviṣkaroti saṃprajānan mṛṣāvādo 'sya bhavati / saṃprajānan mṛṣāvādaḥ khalv *āyuṣmantaḥ antarāyiko dharma ukto bhagavatā / tasmāt smaratā bhikṣuṇā āpannena viśuddhāpekṣeṇa satī āpattir āviṣkartavyā / āviṣkṛtenāsya phāsu bhavati nāviṣkṛtena na bhavati /*
 
-*uddiṣṭaṃ khalu mayāyuṣmantaḥ prātimokṣasūtroddeśanidānam* / tatrāyuṣmataḥ pṛcchāmi -- kaccit sthātra pariśuddhāḥ*
+*uddiṣṭaṃ khalu mayāyuṣmantaḥ prātimokṣasūtroddeśanidānam\* / tatrāyuṣmataḥ pṛcchāmi -- kaccit sthātra pariśuddhāḥ*
 
 *dvir api trir api pṛcchāmi -- kaccit sthātra pariśuddhāḥ*
 
@@ -105,11 +100,12 @@ poṣadhaṃ vayam āyuṣman kariṣyāmaḥ prātimokṣasūtroddeśam uddeś�
 
 *ime khalu āyuṣmantaś catvāraḥ pārājikā dharmā anvardhamāsaṃ prātimokṣasūtroddeśam āgacchanti /*
 
-**Pār.1 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣūṇāṃ śikṣāsājīvasamāpannaḥ śikṣām apratyākhyāya śikṣādaurbalyam anāviṣkṛtyābrahmacaryaṃ maithunaṃ dharmaṃ pratisevate antatas tiryagyonigatayāpi sārdhaṃ, ayam api bhikṣuḥ pārājiko bhavaty asaṃvāsyaḥ /*
-**Pār.2 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur grāmagatam araṇyagataṃ vā pareṣāṃ adattaṃ steyasaṃkhyātam ādadīta yadrūpeṇādattādānena rājā vainaṃ gṛhītvā rājamātro vā hanyād vā saṃbadhnīyād vā pravāsayed vā evaṃ cainaṃ vadet* -- tvaṃ bhoḥ puruṣa cauro 'si bālo 'si steno 'sīty evaṃrūpaṃ adattaṃ bhikṣuḥ ādadita, ayam api bhikṣuḥ pārājayiko bhavaty asaṃvāsyaḥ /*
-**Pār.3 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur manuṣyaṃ vā manuṣyavigrahaṃ vā svahastena saṃcintya jīvitād vyaparopayet* /* śastraṃ vainām ādhārayec chastradhārakaṃ vāsya paryeṣeta maraṇāya vainaṃ samādāpayen maraṇavarṇaṃ vāsyānusaṃvarṇayet* / evaṃ cainaṃ vadet* -- haṃbho puruṣa kiṃ tava pāpakenāśucinā durjīvitena *mṛtaṃ te bho puruṣa jīvitād va*ram iti cintānumataiś cittasaṃkalpair anekaparyāyeṇa maraṇāya vainaṃ samādāpayen *maraṇavarṇaṃ* vāsya anusaṃ*varṇayet* sa ca tena kālaṃ kuryād ayam api bhikṣuḥ pārājiko bhavaty asaṃvāsyaḥ /
+**Pār.1 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣūṇāṃ śikṣāsājīvasamāpannaḥ śikṣām apratyākhyāya śikṣādaurbalyam anāviṣkṛtyābrahmacaryaṃ maithunaṃ dharmaṃ pratisevate antatas tiryagyonigatayāpi sārdhaṃ, ayam api bhikṣuḥ pārājiko bhavaty asaṃvāsyaḥ /*  
+**Pār.2 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur grāmagatam araṇyagataṃ vā pareṣāṃ adattaṃ steyasaṃkhyātam ādadīta yadrūpeṇādattādānena rājā vainaṃ gṛhītvā rājamātro vā hanyād vā saṃbadhnīyād vā pravāsayed vā evaṃ cainaṃ vadet\* -- tvaṃ bhoḥ puruṣa cauro 'si bālo 'si steno 'sīty evaṃrūpaṃ adattaṃ bhikṣuḥ ādadita, ayam api bhikṣuḥ pārājayiko bhavaty asaṃvāsyaḥ /*
 
-**Pār.4 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur anabhijānann aparijānann asantam asaṃvidyamānam anuttaramanuṣyadharmam ala*mārya* viśeṣā*dhigamaṃ jñānaṃ vā* darśanaṃ sparśavihāratāṃ vā pratijānīyād idaṃ jānāmīdaṃ paśyāmīti sa pareṇa samayena samanuyujyamāno vā asamanuyujyamāno vā *āpanno* viśuddhiṃ prakṣyaivaṃ vaded ajānann evāham āyu*ṣmanto* 'vocaṃ j*ānāmīty a*paśyāmīti riktaṃ tucchaṃ mṛṣāvyapalapanam anyatrābhi*mānāt** ayam api bhikṣuḥ *pārājiko bhavaty asaṃ*vāsyaḥ /
+**Pār.3 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur manuṣyaṃ vā manuṣyavigrahaṃ vā svahastena saṃcintya jīvitād vyaparopayet\* /* śastraṃ vainām ādhārayec chastradhārakaṃ vāsya paryeṣeta maraṇāya vainaṃ samādāpayen maraṇavarṇaṃ vāsyānusaṃvarṇayet\* / evaṃ cainaṃ vadet\* -- haṃbho puruṣa kiṃ tava pāpakenāśucinā durjīvitena *mṛtaṃ te bho puruṣa jīvitād va*ram iti cintānumataiś cittasaṃkalpair anekaparyāyeṇa maraṇāya vainaṃ samādāpayen *maraṇavarṇaṃ* vāsya anusaṃ*varṇayet* sa ca tena kālaṃ kuryād ayam api bhikṣuḥ pārājiko bhavaty asaṃvāsyaḥ /
+
+**Pār.4 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur anabhijānann aparijānann asantam asaṃvidyamānam anuttaramanuṣyadharmam ala*mārya* viśeṣā*dhigamaṃ jñānaṃ vā* darśanaṃ sparśavihāratāṃ vā pratijānīyād idaṃ jānāmīdaṃ paśyāmīti sa pareṇa samayena samanuyujyamāno vā asamanuyujyamāno vā *āpanno* viśuddhiṃ prakṣyaivaṃ vaded ajānann evāham āyu*ṣmanto* 'vocaṃ j*ānāmīty a*paśyāmīti riktaṃ tucchaṃ mṛṣāvyapalapanam anyatrābhi*mānāt\** ayam api bhikṣuḥ *pārājiko bhavaty asaṃ*vāsyaḥ /
 
 uddiṣṭā mayāyuṣmantaś catvāraḥ pārājikā dharmā yeṣāṃ bhikṣur anyatamānyatamam āpattim adhyāpatya na labhate bhikṣubhiḥ sārdhaṃ saṃvāsaṃ bhogaṃ vā yathāpūrvaṃ ca tathāpaścāt pārājiko bhavaty asaṃvāsyaḥ /
 
@@ -133,22 +129,22 @@ ime khalv āyuṣmantas trayodaśa saṃghāvaśeṣā dharmā anvardhamāsaṃ 
 
 **SA.5 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ saṃca*ritraṃ samāpadyeta striyaṃ vā puruṣamatena puruṣaṃ vā strīmatena jāyātvena vā jā*ritvena vā antatas ta*tkṣaṇikāyām api saṃghāvaśeṣaḥ /
 
-**SA.6 (PrMoSū_Mū-Banerjee)** svayaṃ yācitā bhikṣuṇā kuṭiṃ kārayitvā asvā*mikām ātmoddeśikāṃ* prāmāṇikā kuṭiḥ kārayitavyā / tatredaṃ kuṭyāḥ pramāṇaṃ dairghyeṇa dvādaśa vitastayaḥ *sugatavitastyā tīryak* saptāntarataḥ / tena bhikṣuṇā bhikṣavo 'bhinetavyāḥ vāstudarśanāya / abhinītair bhikṣubhir vāstu draṣṭavyam anārambhaṃ saparikramam* / sārambhe ced bhikṣur vāstuny aparākrame svayaṃ yācitāṃ kuṭiṃ kārayed asvāmikām ātmoddeśakāṃ bhikṣūṃś ca *nābhinayed vāstu* darśanāya anabhinītair bhikṣubhiḥ adarśitavāstuni pramāṇaṃ vātikramet saṃghāvaśeṣaḥ /  
-**
-
-SA.7 (PrMoSū_Mū-Banerjee)** *mahallakaṃ punar bhikṣuḥ* vihāraṃ kāraya*mānāḥ sa*svāmikaṃ saṃghoddeśakaṃ tena bhikṣuṇā bhikṣavo 'bhihitavyā vāstudarśanāya / ataḥ *abhinī*tair bhikṣubhir vāstu draṣṭavam anāraṃbhaṃ saparikramam* / sāraṃbhe ced bhikṣur vāstuny aparikrame mahantaṃ vihāraṃ kārayitvā yat sasvāmikaṃ saṃghoddeśakaṃ *bhikṣūṃś ca nābhinayed* vāstudarśanāya *saṃghā*vaśeṣaḥ /
+**SA.6 (PrMoSū_Mū-Banerjee)** svayaṃ yācitā bhikṣuṇā kuṭiṃ kārayitvā asvā*mikām ātmoddeśikāṃ* prāmāṇikā kuṭiḥ kārayitavyā / tatredaṃ kuṭyāḥ pramāṇaṃ dairghyeṇa dvādaśa vitastayaḥ *sugatavitastyā tīryak* saptāntarataḥ / tena bhikṣuṇā bhikṣavo 'bhinetavyāḥ vāstudarśanāya / abhinītair bhikṣubhir vāstu draṣṭavyam anārambhaṃ saparikramam\* / sārambhe ced bhikṣur vāstuny aparākrame svayaṃ yācitāṃ kuṭiṃ kārayed asvāmikām ātmoddeśakāṃ bhikṣūṃś ca *nābhinayed vāstu* darśanāya anabhinītair bhikṣubhiḥ adarśitavāstuni pramāṇaṃ vātikramet saṃghāvaśeṣaḥ / **SA.7 (PrMoSū_Mū-Banerjee)** *mahallakaṃ punar bhikṣuḥ* vihāraṃ kāraya*mānāḥ sa*svāmikaṃ saṃghoddeśakaṃ tena bhikṣuṇā bhikṣavo 'bhihitavyā vāstudarśanāya / ataḥ *abhinī*tair bhikṣubhir vāstu draṣṭavam anāraṃbhaṃ saparikramam\* / sāraṃbhe ced bhikṣur vāstuny aparikrame mahantaṃ vihāraṃ kārayitvā yat sasvāmikaṃ saṃghoddeśakaṃ *bhikṣūṃś ca nābhinayed* vāstudarśanāya *saṃghā*vaśeṣaḥ /
 
 **SA.8 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur dviṣṭoddeśād apratītaḥ śuddhaṃ bhikṣuṃ *amūlakena pārājikena dharmeṇānudhvaṃsa*yed apy evainaṃ brahmacaryāc cyāvayeyam iti tasya ca apareṇa samayena *sama*nuyujyamāno *vā asamanuyujyamāno vā amūlakam eva svādhikaraṇaṃ bhaved bhikṣuś ca dveṣe pratiṣṭhed dveṣeṇāvoca*m iti saṃghāvaśeṣaḥ /
 
 **SA.9 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur dviṣṭoddeśād apratītaḥ śuddhaṃ bhikṣuṃ *anyasya vā anyathābhāgīyasya adhikaraṇasya kañcid eva leśamātraṃ dharmam upādāya* pārājikena dharmeṇa anudhvaṃsayed apy evainaṃ brahmacaryāc cyāvayeyam iti tasya ca apareṇa samayena *samanuyu*jyamānasya vā samanuyujyamānasya vā anyabhāgīyaṃ tad adhikaraṇaṃ bhavati kaścid eva leśoddeśamātro dharma upātto bhavati bhikṣuś ca *dveṣe pratiṣṭhed* dveṣād avocam iti saṃghāvaśeṣaḥ /
 
-**SA.10 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣuḥ samagrasya saṃghasya bhedāya parākramed bhedakaraṇasaṃvartanīyaṃ cādhikaraṇaṃ samādhāya pragṛhya tiṣṭhet sa bhikṣur bhikṣubhir idaṃ syād vacanīyaḥ -- mā tvam āyuṣman samagrasya saṃghasya bhedāya parākramed bhedakaraṇasaṃvartanīyaṃ cādhikaraṇaṃ samādhāya pragṛhya tiṣṭha / sametv āyuṣman sārdhaṃ saṃghena *samagro* saṃghasahitaḥ saṃmodamāno 'vivadamānaḥ ekāgradharmoddeśaḥ ekakṣīrodakībhūtaḥ śāstu darśayamānaḥ sukhaṃ sparśaṃ vihāraṃ tu niśṛja tvam āyuṣman* idam evaṃrūpaṃ saṃghabhedakaraṇaṃ vastu / evaṃ cet sa bhikṣur bhikṣubhir ucyamānas tathaiva vastu samādāya *pragṛhya tiṣṭhet** śuddhas tu prati*niḥsṛje*d ity evaṃ kuśalaṃ na ca pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyaḥ *tasya vastunaḥ* pratiniḥsargāya dvir api trir api samanuyujyamānaḥ samanuśiṣyamānas tad vastu *pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjet saṃghā*vaśeṣaḥ /
+**SA.10 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣuḥ samagrasya saṃghasya bhedāya parākramed bhedakaraṇasaṃvartanīyaṃ cādhikaraṇaṃ samādhāya pragṛhya tiṣṭhet sa bhikṣur bhikṣubhir idaṃ syād vacanīyaḥ -- mā tvam āyuṣman samagrasya saṃghasya bhedāya parākramed bhedakaraṇasaṃvartanīyaṃ cādhikaraṇaṃ samādhāya pragṛhya tiṣṭha / sametv āyuṣman sārdhaṃ saṃghena *samagro* saṃghasahitaḥ saṃmodamāno 'vivadamānaḥ ekāgradharmoddeśaḥ ekakṣīrodakībhūtaḥ śāstu darśayamānaḥ sukhaṃ sparśaṃ vihāraṃ tu niśṛja tvam āyuṣman\* idam evaṃrūpaṃ saṃghabhedakaraṇaṃ vastu / evaṃ cet sa bhikṣur bhikṣubhir ucyamānas tathaiva vastu samādāya *pragṛhya tiṣṭhet\** śuddhas tu prati*niḥsṛje*d ity evaṃ kuśalaṃ na ca pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyaḥ *tasya vastunaḥ* pratiniḥsargāya dvir api trir api samanuyujyamānaḥ samanuśiṣyamānas tad vastu *pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjet saṃghā*vaśeṣaḥ /
 
-**SA.11 (PrMoSū_Mū-Banerjee)** tasya khalu bhikṣor bhikṣavaḥ syur sahāya*kāḥ vyagravādinaḥ eko vā dvau vā saṃbahulā vā te tān bhikṣūn evaṃ* vadeyuḥ -- mā yūyam *āyuṣmantaḥ taṃ bhikṣuṃ kalyāṇaṃ vā pāpakaṃ vā kiṃcid vadata tat kasmād dhetor dharmavādī* āyuṣmanto bhikṣur vinayavādī *ca so 'smākaṃ caiṣaś chandaṃ ca ruciñ cādāya tu vyāharati | jānaṃś ca sa bhikṣur bhāṣate nājānan yac cāsya bhikṣoḥ rocate ca kṣamate ca asmākam api rocate ca kṣamate ca iti / te bhikṣavo bhikṣubhir evaṃ syur vacanīyā -- māyuṣmanta evaṃ vadantu na ca sa bhikṣur dharmavādī na vinayavādī adharmaṃ caiṣo 'vinayaṃ cāsmākaṃ chandaṃ ruciñ cādāya tu vyāharati nājānaṃś ca sa bhikṣur bhāṣate jānaṃś ca yac cāsya bikṣoḥ rocate ca kṣamate ca tavāyuṣmato 'pi saṃghabhedaḥ na rocate māyuṣmatām api saṃghabhedo rocate sametv āyuṣmantaḥ saṃghena samagro hi saṃgho saṃmodamāno avivadamāno ekāgradharmoddeśaḥ ekakṣīrodakībhūtaḥ śāstu darśayamānaḥ sukhaṃ sparśaṃ viharantu / tiṣṭha mā tvam āyuṣman saṃghabhedāya niḥsṛja imām evaṃrūpāṃ saṃghabhedakarāṃ kathām* / evaṃ te bhikṣavo bhikṣubhiḥ dvir api trir api samanuyoktavyāḥ samanuśāsitavyās tasya vastunaḥ pratiniḥsargāya dvir api trir api samanuyoktavyāḥ samanuśāsitavyāḥ pratiniḥsṛjeyuḥ ity evaṃ kuśalaṃ no cet pratiniḥsṛjeyuḥ saṃghāvaśeṣaḥ /*
-**SA.12 (PrMoSū_Mū-Banerjee)** *saṃbahulā bhikṣavaḥ anyatamaṃ grāmaṃ vā nigamaṃ vā upaniḥśritya vihareyus te ca syuḥ kuladūṣakāḥ pāpasamācārāḥ teṣāṃ ca kulāni duṣṭāni dṛśyeran vā śrūyeran vā prajñāyeran vā / te bhikṣavaḥ bhikṣubhir evaṃ syur vacanīyāḥ -- āyuṣmantaḥ kuladūṣakāḥ pāpasamācārāḥ yuṣmākaṃ kulāni duṣṭāni dṛśyante 'pi śrūyante 'pi prajñāyante 'pi yuṣmākaṃ ca te pāpasamācārā dṛśyante 'pi śrūyante 'pi prajñāyante 'pi prakramadhvaṃ āyuṣmantaḥ yūyaṃ asmād āvāsād alaṃ yuṣmākaṃ iha vāseneti / evaṃ cet te bhikṣavas tān bhikṣūn vadeyuḥ -- chandagāmina āyuṣmantaḥ bhikṣava dveṣagāmino mohagāmino bhayagāminaś ca evaṃrūpāyāḥ āpattyāḥ ekatya bhikṣūn pravāsayanty ekatya bhikṣūn na pravāsayantīti / tatra bhikṣavaḥ evaṃ syur vacanīyāḥ -- mā āyuṣmanta evaṃ vadata | ekatya bhikṣavaś chandagāmino dveṣagāmino mohagāmino bhayagāminaś ca evaṃrūpāyāḥ āpattyāḥ ekatya bhikṣūn pravāsayanty ekatya bhikṣūn na pravāsayantīti / tat kasmād dhetoḥ / neme bhikṣavaś chandagāmino dveṣagāmino mohagāmino bhayagāminaś ca āyuṣmanta khalu kuladūṣakāḥ pāpasamācārāḥ yuṣmākaṃ kulāni duṣṭāni dṛśyante 'pi śrūyante 'pi pāpakāś ca yuṣmākaṃ samācārā dṛśyante 'pi śrūyante 'pi prajñāyante 'pi / bhikṣava āyuṣmantaś chandagāmino dveṣagāmino mohagāmino bhayagāminaś ca -- niḥsṛjata imām evaṃrūpāṃ kathām* / te bhikṣavaḥ bhikṣubhir evaṃ bhāsitavyāḥ -- evaṃ cet pratiniḥsṛjeyuḥ ity evaṃ kuśalaṃ no cet pratiniḥsṛjeyuḥ dvir api trir api samanuyoktavyāḥ samanuśāsitavyās tasya pratiniḥsargāya dvir api trir api samanuyoktavyāḥ samanuśāsitavyāḥ pratiniḥsṛjeyuḥ ity evaṃ kuśalaṃ no cet pratiniḥsṛjeyuḥ saṃghāvaśeṣaḥ /*
-**SA.13 (PrMoSū_Mū-Banerjee)** *bhikṣur iha kaścid durvācyasvabhāvo bhavati uddeśyaparyāpannaiḥ śikṣāpadaiḥ sugatasūtraparyāpannaiḥ bhikṣubhiḥ sahadharmeṇa sahavinayenocyamāna ātmānam avacanīyaṃ karoti -- mā mām āyuṣmantaḥ yūyaṃ kiṃcid vadata kalyāṇam akalyāṇaṃ vā aham api āyuṣmataḥ na kiṃcid vakṣyāmi kalyāṇam akalyāṇaṃ vā viramantu āyuṣmantaḥ mama vacanād aham api viraṃsyāmi yuṣmākaṃ vacanād iti / sa bhikṣur bhikṣubhir evaṃ syād vacanīyo -- āyuṣman uddeśyaparyāpannaiḥ śikṣāpadaiḥ sugatasūtraparyāpannaiḥ bhikṣubhiḥ sahadharmeṇa sahavinayenocyamāna ātmānam tvaṃ avacanīyaṃ karoṣi āyuṣman vacanīyam eva ātmānaṃ karotu āyuṣmantam bhikṣavo sahadharmeṇa sahavinayena vadantu āyuṣmān api bhikṣūn sahadharmeṇa sahavinayena vadatu evaṃ saṃbaddhā hi tasya bhagavataḥ tathāgatasya arhato samyaksaṃbuddhasya pariṣad yad idaṃ anyonyavacanīyād anyonyāpattivyutthāpanād iti māyuṣman ātmānaṃ avacanīyaṃ karotu / sa bhikṣur bhikṣubhir evaṃ bhāsitavyaḥ -- evaṃ ced tad vastu pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyas tasya pratiniḥsargāya dvir api trir api samanuyoktavyaḥ samanuśāsitavyaḥ pratiniḥsṛjed tad vastu ity evaṃ kuśalaṃ no cet pratiniḥsṛjet saṃghāvaśeṣaḥ /*
+**SA.11 (PrMoSū_Mū-Banerjee)** tasya khalu bhikṣor bhikṣavaḥ syur sahāya*kāḥ vyagravādinaḥ eko vā dvau vā saṃbahulā vā te tān bhikṣūn evaṃ* vadeyuḥ -- mā yūyam *āyuṣmantaḥ taṃ bhikṣuṃ kalyāṇaṃ vā pāpakaṃ vā kiṃcid vadata tat kasmād dhetor dharmavādī* āyuṣmanto bhikṣur vinayavādī *ca so 'smākaṃ caiṣaś chandaṃ ca ruciñ cādāya tu vyāharati | jānaṃś ca sa bhikṣur bhāṣate nājānan yac cāsya bhikṣoḥ rocate ca kṣamate ca asmākam api rocate ca kṣamate ca iti / te bhikṣavo bhikṣubhir evaṃ syur vacanīyā -- māyuṣmanta evaṃ vadantu na ca sa bhikṣur dharmavādī na vinayavādī adharmaṃ caiṣo 'vinayaṃ cāsmākaṃ chandaṃ ruciñ cādāya tu vyāharati nājānaṃś ca sa bhikṣur bhāṣate jānaṃś ca yac cāsya bikṣoḥ rocate ca kṣamate ca tavāyuṣmato 'pi saṃghabhedaḥ na rocate māyuṣmatām api saṃghabhedo rocate sametv āyuṣmantaḥ saṃghena samagro hi saṃgho saṃmodamāno avivadamāno ekāgradharmoddeśaḥ ekakṣīrodakībhūtaḥ śāstu darśayamānaḥ sukhaṃ sparśaṃ viharantu / tiṣṭha mā tvam āyuṣman saṃghabhedāya niḥsṛja imām evaṃrūpāṃ saṃghabhedakarāṃ kathām\* / evaṃ te bhikṣavo bhikṣubhiḥ dvir api trir api samanuyoktavyāḥ samanuśāsitavyās tasya vastunaḥ pratiniḥsargāya dvir api trir api samanuyoktavyāḥ samanuśāsitavyāḥ pratiniḥsṛjeyuḥ ity evaṃ kuśalaṃ no cet pratiniḥsṛjeyuḥ saṃghāvaśeṣaḥ /*  
+**SA.12 (PrMoSū_Mū-Banerjee)** *saṃbahulā bhikṣavaḥ anyatamaṃ grāmaṃ vā nigamaṃ vā upaniḥśritya vihareyus te ca syuḥ kuladūṣakāḥ pāpasamācārāḥ teṣāṃ ca kulāni duṣṭāni dṛśyeran vā śrūyeran vā prajñāyeran vā / te bhikṣavaḥ bhikṣubhir evaṃ syur vacanīyāḥ -- āyuṣmantaḥ kuladūṣakāḥ pāpasamācārāḥ yuṣmākaṃ kulāni duṣṭāni dṛśyante 'pi śrūyante 'pi prajñāyante 'pi yuṣmākaṃ ca te pāpasamācārā dṛśyante 'pi śrūyante 'pi prajñāyante 'pi prakramadhvaṃ āyuṣmantaḥ yūyaṃ asmād āvāsād alaṃ yuṣmākaṃ iha vāseneti / evaṃ cet te bhikṣavas tān bhikṣūn vadeyuḥ -- chandagāmina āyuṣmantaḥ bhikṣava dveṣagāmino mohagāmino bhayagāminaś ca evaṃrūpāyāḥ āpattyāḥ ekatya bhikṣūn pravāsayanty ekatya bhikṣūn na pravāsayantīti / tatra bhikṣavaḥ evaṃ syur vacanīyāḥ -- mā āyuṣmanta evaṃ vadata | ekatya bhikṣavaś chandagāmino dveṣagāmino mohagāmino bhayagāminaś ca evaṃrūpāyāḥ āpattyāḥ ekatya bhikṣūn pravāsayanty ekatya bhikṣūn na pravāsayantīti / tat kasmād dhetoḥ / neme bhikṣavaś chandagāmino dveṣagāmino mohagāmino bhayagāminaś ca āyuṣmanta khalu kuladūṣakāḥ pāpasamācārāḥ yuṣmākaṃ kulāni duṣṭāni dṛśyante 'pi śrūyante 'pi pāpakāś ca yuṣmākaṃ samācārā dṛśyante 'pi śrūyante 'pi prajñāyante 'pi / bhikṣava āyuṣmantaś chandagāmino dveṣagāmino mohagāmino bhayagāminaś ca -- niḥsṛjata imām evaṃrūpāṃ kathām\* / te bhikṣavaḥ bhikṣubhir evaṃ bhāsitavyāḥ -- evaṃ cet pratiniḥsṛjeyuḥ ity evaṃ kuśalaṃ no cet pratiniḥsṛjeyuḥ dvir api trir api samanuyoktavyāḥ samanuśāsitavyās tasya pratiniḥsargāya dvir api trir api samanuyoktavyāḥ samanuśāsitavyāḥ pratiniḥsṛjeyuḥ ity evaṃ kuśalaṃ no cet pratiniḥsṛjeyuḥ saṃghāvaśeṣaḥ /*
 
-*uddiṣṭā mayāyuṣmantas trayodaśa saṃghāvaśeṣā dharmāḥ / nava prathamāpattayaś catvāro yāvattṛtīyakā yeṣāṃ bhikṣur anyatamānyatamaṃ dharmam āpanno yāvatkālaṃ jānan pratichādayati tāvatkālaṃ tena akāmataḥ paryuṣitavyam* / akāmataḥ paryuṣitaparivāsena bhikṣuṇā uttariṣaḍrātraṃ saṃghamānatvaṃ cartavyaṃ bhavati /* cīrṇamānatto bhikṣur āvarhaṇapratibaddhaḥ kṛtānudharmaḥ bhikṣusaṃghasya ārādhitacitto yatra syād viṃśatigaṇo bhikṣu*saṃghasya ta*tra ca *so* bhikṣur āvarhitavyaḥ / ekenāpi ced ūno viṃśatigaṇo bhikṣusaṃghas taṃ bhikṣum āvarhet sa ca bhikṣur anāvrīḍas te ca bhikṣavo gārhyāḥ tatra samayaḥ /
+**SA.13 (PrMoSū_Mū-Banerjee)** *bhikṣur iha kaścid durvācyasvabhāvo bhavati uddeśyaparyāpannaiḥ śikṣāpadaiḥ sugatasūtraparyāpannaiḥ bhikṣubhiḥ sahadharmeṇa sahavinayenocyamāna ātmānam avacanīyaṃ karoti -- mā mām āyuṣmantaḥ yūyaṃ kiṃcid vadata kalyāṇam akalyāṇaṃ vā aham api āyuṣmataḥ na kiṃcid vakṣyāmi kalyāṇam akalyāṇaṃ vā viramantu āyuṣmantaḥ mama vacanād aham api viraṃsyāmi yuṣmākaṃ vacanād iti / sa bhikṣur bhikṣubhir evaṃ syād vacanīyo -- āyuṣman uddeśyaparyāpannaiḥ śikṣāpadaiḥ sugatasūtraparyāpannaiḥ bhikṣubhiḥ sahadharmeṇa sahavinayenocyamāna ātmānam tvaṃ avacanīyaṃ karoṣi āyuṣman vacanīyam eva ātmānaṃ karotu āyuṣmantam bhikṣavo sahadharmeṇa sahavinayena vadantu āyuṣmān api bhikṣūn sahadharmeṇa sahavinayena vadatu evaṃ saṃbaddhā hi tasya bhagavataḥ tathāgatasya arhato samyaksaṃbuddhasya pariṣad yad idaṃ anyonyavacanīyād anyonyāpattivyutthāpanād iti māyuṣman ātmānaṃ avacanīyaṃ karotu /*
+
+*sa bhikṣur bhikṣubhir evaṃ bhāsitavyaḥ -- evaṃ ced tad vastu pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyas tasya pratiniḥsargāya dvir api trir api samanuyoktavyaḥ samanuśāsitavyaḥ pratiniḥsṛjed tad vastu ity evaṃ kuśalaṃ no cet pratiniḥsṛjet saṃghāvaśeṣaḥ /*
+
+*uddiṣṭā mayāyuṣmantas trayodaśa saṃghāvaśeṣā dharmāḥ / nava prathamāpattayaś catvāro yāvattṛtīyakā yeṣāṃ bhikṣur anyatamānyatamaṃ dharmam āpanno yāvatkālaṃ jānan pratichādayati tāvatkālaṃ tena akāmataḥ paryuṣitavyam\* / akāmataḥ paryuṣitaparivāsena bhikṣuṇā uttariṣaḍrātraṃ saṃghamānatvaṃ cartavyaṃ bhavati /* cīrṇamānatto bhikṣur āvarhaṇapratibaddhaḥ kṛtānudharmaḥ bhikṣusaṃghasya ārādhitacitto yatra syād viṃśatigaṇo bhikṣu*saṃghasya ta*tra ca *so* bhikṣur āvarhitavyaḥ / ekenāpi ced ūno viṃśatigaṇo bhikṣusaṃghas taṃ bhikṣum āvarhet sa ca bhikṣur anāvrīḍas te ca bhikṣavo gārhyāḥ tatra samayaḥ /
 
 yatrāhaṃ āyuṣmataḥ paripṛcchāmi -- kaścit sthātra pariśuddhāḥ
 
@@ -156,12 +152,13 @@ dvir api trir api paripṛcchāmi -- kaścit sthātra pariśuddhāḥ
 
 pariśuddhā atrāyuṣmanto yasmāt tūṣṇīm evaitad dhārayāmi /
 
-III. dvāv aniyatau dharmau /
+*III. dvāv aniyatau dharmau /*
+
 imau khalu āyuṣmantau dvau aniyatau dharmau anvardhamāsaṃ prātimokṣasūtroddeśam āgacchataḥ /
 
-**Aniy.1 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur mātṛgrāmeṇa sārdham eka ekikayā rahasi praticchanne āsane niṣadyāṃ kalpayed alaṃ kāmayitum* / sacec chrāddheyavacanopāsikā trayāṇāṃ dharmāṇām anyatamānyatamadharmeṇa vadet pārājikena vā saṃghādiśeṣeṇa vā pāyantikena vā niṣadyāṃ bhikṣuḥ prati*jānamānaḥ* trayāṇāṃ dharmāṇām anyatamānyatamena dharmeṇa kārayitavyaḥ pārājikena vā saṃghāvaśeṣeṇa vā pāyantikena vā yena yena vā punaḥ śrāddheyavacanopāsikā taṃ bhikṣuṃ dharmeṇa vadet tena tena dharmeṇa sa bhikṣuḥ kārayitavyo 'yaṃ dharmo 'niyataḥ /
+**Aniy.1 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur mātṛgrāmeṇa sārdham eka ekikayā rahasi praticchanne āsane niṣadyāṃ kalpayed alaṃ kāmayitum\* / sacec chrāddheyavacanopāsikā trayāṇāṃ dharmāṇām anyatamānyatamadharmeṇa vadet pārājikena vā saṃghādiśeṣeṇa vā pāyantikena vā niṣadyāṃ bhikṣuḥ prati*jānamānaḥ* trayāṇāṃ dharmāṇām anyatamānyatamena dharmeṇa kārayitavyaḥ pārājikena vā saṃghāvaśeṣeṇa vā pāyantikena vā yena yena vā punaḥ śrāddheyavacanopāsikā taṃ bhikṣuṃ dharmeṇa vadet tena tena dharmeṇa sa bhikṣuḥ kārayitavyo 'yaṃ dharmo 'niyataḥ /
 
-**Aniy.2 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur mātṛgrāmeṇa sārdham eka ekikayā rahasi praticchanne āsane niṣadyāṃ kalpayen nālaṃ kāmayitum* / sacec chrāddheyavacanopāsikā dvayor dharmayoḥ anyatamānyatamadharmeṇa vadet saṃghāvaśeṣeṇa vā pāyantikena vā niṣadyāṃ bhikṣuḥ pratijānato *dvayor dharmayoḥ* saṃghāvaśeṣeṇa vā *pāyantikena vā* yena yena vā punaḥ śrāddheyavacanopāsikā *taṃ* bhikṣuṃ dharmeṇa vadet tena tena dharmeṇa sa bhikṣuḥ kārayitavyo 'yam api dharmo 'niyataḥ /
+**Aniy.2 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur mātṛgrāmeṇa sārdham eka ekikayā rahasi praticchanne āsane niṣadyāṃ kalpayen nālaṃ kāmayitum\* / sacec chrāddheyavacanopāsikā dvayor dharmayoḥ anyatamānyatamadharmeṇa vadet saṃghāvaśeṣeṇa vā pāyantikena vā niṣadyāṃ bhikṣuḥ pratijānato *dvayor dharmayoḥ* saṃghāvaśeṣeṇa vā *pāyantikena vā* yena yena vā punaḥ śrāddheyavacanopāsikā *taṃ* bhikṣuṃ dharmeṇa vadet tena tena dharmeṇa sa bhikṣuḥ kārayitavyo 'yam api dharmo 'niyataḥ /
 
 uddiṣṭā me āyuṣmantaḥ dvāv aniyatau dharmau / tatrāham āyuṣmataḥ paripṛcchāmi -- kaścit sthātra pariśuddhāḥ
 
@@ -177,7 +174,7 @@ ime khalu āyuṣmantas triṃśan naisargikāḥ pāyantikā dharmā anvardham�
 
 **NP.2 (PrMoSū_Mū-Banerjee)** niṣṭhitacīvaro bhikṣuḥ uddhṛtakaṭhine ekarātram api cet trayāṇāṃ cīvarāṇām anyatamānyatamasya cīvarād bahiḥsīmāṃ vipravased anyatra saṃghasaṃmatyā [Hs.: saṃghasaṃvṛttyā] naisargikapāyantikā /
 
-**NP.3 (PrMoSū_Mū-Banerjee)** niṣṭhitacīvarasya bhikṣor uddhṛte kaṭhine utpatya akālacīvaram ākāṃkṣinā tena bhikṣuṇā tac cīvaraṃ pratigṛhītavyaṃ pratigṛhya sacet paripūryate kṣipram eva kṛtvā dhārayitavyam* / no cet paripūryate māsaparamaṃ tena bhikṣuṇā tac cīvaram upanikṣiptavyaṃ satyāṃ cīvarapratyāśāyām ūnasya vā paripūrayet tataḥ uttari upanikṣipen naisargika*pāyantikā* /
+**NP.3 (PrMoSū_Mū-Banerjee)** niṣṭhitacīvarasya bhikṣor uddhṛte kaṭhine utpatya akālacīvaram ākāṃkṣinā tena bhikṣuṇā tac cīvaraṃ pratigṛhītavyaṃ pratigṛhya sacet paripūryate kṣipram eva kṛtvā dhārayitavyam\* / no cet paripūryate māsaparamaṃ tena bhikṣuṇā tac cīvaram upanikṣiptavyaṃ satyāṃ cīvarapratyāśāyām ūnasya vā paripūrayet tataḥ uttari upanikṣipen naisargika*pāyantikā* /
 
 **NP.4 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur ajñātikayā bhikṣuṇyā purāṇacīvaraṃ dhāvayed raṃjayed ākoṭayed vā naisargikapāyantikā /
 
@@ -189,11 +186,15 @@ ime khalu āyuṣmantas triṃśan naisargikāḥ pāyantikā dharmā anvardham�
 
 **NP.8 (PrMoSū_Mū-Banerjee)** bhikṣuṃ khalūddiśyājñātinā gṛhapatinā gṛhapatipatnyā vā cīvaracetanakāni pratyupasthāpitāni syuḥ ebhir ahaṃ cīvaracetanakair e*vaṃrūpaṃ* caivaṃrūpaṃ ca cīvaraṃ cetayitvā evaṃnāmā bhikṣur upasaṃkramiṣyati tam ācchādayiṣyāmi cīvareṇa kāle kalpikeneti / tatra caiko bhikṣuḥ pūrvam apravāritaḥ san kaṃcid eva *vikalpaṃ* pratipadya tam ajñātiṃ gṛhapatiṃ gṛhapatipatnīṃ vopasaṃkramyaivaṃ *vaded yāni tāni āyuṣmatā mā*m uddiśya cīvaracetanakāni pratyupasthāpitāni sādhyāyuṣmaṃs te cīvaracetanakair evaṃrūpaṃ caivaṃrūpaṃ ca cīvaraṃ cetayitvā ācchādaye 'haṃ cīvareṇa kālena kalpikeneti / abhiniṣpanne cīvare naisargikā pāyantikā /
 
-**NP.9 (PrMoSū_Mū-Banerjee)** bhikṣuṃ khalūddiśyājñātinā gṛhapatinā gṛhapatipatnyā ca
+**NP.9 (PrMoSū_Mū-Banerjee)** bhikṣuṃ khalūddiśyājñātinā gṛhapatinā gṛhapatipatnyā ca pratyekapratyekāni cīvaracetanakāni pratyupasthāpitāni syuḥ / ebhir āvāṃ pratyekapratyekaiḥ cīvaracetanakair evaṃrūpaṃ caivaṃrūpaṃ ca pratyekapratyekaṃ cīvaraṃ cetayitvā evaṃnāmā bhikṣur upasaṃkramiṣyati tam ācchādayiṣyāvaḥ / pratyekapratyekābhyāṃ cīvaracetanakābhyāṃ kāle kalpikābhyām iti / tatra cet sa bhikṣuḥ pūrvam apravāritaḥ san kaṃcid eva vikalpam āpatya tam ajñātigṛhapatiṃ gṛhapatipatnīṃ vopasaṃkramyaivaṃ vaded yāni tāny āyuṣmatyātmān uddiśya pratyekapratyekāni cīvaracetanakāni pratyupasthāpitāni / sādhyāyuṣmatau tau pratyekapratyekaiś cīvaracetanakair evaṃrūpaṃ caivaṃrūpaṃ ca cīvaraṃ cetayitvā ācchādayatām ubhāv api bhūtvā ekaikena cīvareṇa kāle kalpikena kalyāṇakāmatām upādāyābhiniṣpanne cīvare naisargikā pāyantikā /
 
-pratyekapratyekāni cīvaracetanakāni pratyupasthāpitāni syuḥ / ebhir āvāṃ pratyekapratyekaiḥ cīvaracetanakair evaṃrūpaṃ caivaṃrūpaṃ ca pratyekapratyekaṃ cīvaraṃ cetayitvā evaṃnāmā bhikṣur upasaṃkramiṣyati tam ācchādayiṣyāvaḥ / pratyekapratyekābhyāṃ cīvaracetanakābhyāṃ kāle kalpikābhyām iti / tatra cet sa bhikṣuḥ pūrvam apravāritaḥ san kaṃcid eva vikalpam āpatya tam ajñātigṛhapatiṃ gṛhapatipatnīṃ vopasaṃkramyaivaṃ vaded yāni tāny āyuṣmatyātmān uddiśya pratyekapratyekāni cīvaracetanakāni pratyupasthāpitāni / sādhyāyuṣmatau tau pratyekapratyekaiś cīvaracetanakair evaṃrūpaṃ caivaṃrūpaṃ ca cīvaraṃ cetayitvā ācchādayatām ubhāv api bhūtvā ekaikena cīvareṇa kāle kalpikena kalyāṇakāmatām upādāyābhiniṣpanne cīvare naisargikā pāyantikā /
+**NP.10 (PrMoSū_Mū-Banerjee)** bhikṣuṃ khalū*ddiśya rājñā* vā rājamātreṇa vā brāhmaṇena vā gṛhapatinā vā naigamena vā jānapadena vā dhaninā vā śreṣṭhinā vā sārthavāhena vā dūtasya haste cīvaracetanakāni anupreṣitāni syuḥ / atha sa dūtas tāni cetanakāni *ādāya yena* sa bhikṣus tenopasaṃkrāmed upasaṃkramya taṃ bhikṣum evaṃ vaded yat khalv ārya jānīyāt *tvām uddiśya rājñā vā rājamātreṇa vā* brāhmaṇena vā gṛhapatinā vā naigamena vā jānapadena vā dhaninā vā śreṣṭhinā vā sārthavāhena vā cīvaracetanakena vānupreṣitāny āryaṃ pratigṛhṇātv anukampām upādāya / tena bhikṣuṇā sa dūta idaṃ syād vacanīyaḥ -- gacchāyuṣman dūta bhikṣūṇāṃ cīvaracetanakāni patyante parigṛhītuṃ /
 
-**NP.10 (PrMoSū_Mū-Banerjee)** bhikṣuṃ khalū*ddiśya rājñā* vā rājamātreṇa vā brāhmaṇena vā gṛhapatinā vā naigamena vā jānapadena vā dhaninā vā śreṣṭhinā vā sārthavāhena vā dūtasya haste cīvaracetanakāni anupreṣitāni syuḥ / atha sa dūtas tāni cetanakāni *ādāya yena* sa bhikṣus tenopasaṃkrāmed upasaṃkramya taṃ bhikṣum evaṃ vaded yat khalv ārya jānīyāt *tvām uddiśya rājñā vā rājamātreṇa vā* brāhmaṇena vā gṛhapatinā vā naigamena vā jānapadena vā dhaninā vā śreṣṭhinā vā sārthavāhena vā cīvaracetanakena vānupreṣitāny āryaṃ pratigṛhṇātv anukampām upādāya / tena bhikṣuṇā sa dūta idaṃ syād vacanīyaḥ -- gacchāyuṣman dūta bhikṣūṇāṃ cīvaracetanakāni patyante parigṛhītuṃ / cīvaraṃ tu vayaṃ labdhvā pratigṛhṇīmaḥ kāle kalpikaṃ / sa dūtas taṃ bhikṣum evaṃ vaded asti kaścid āryāṇāṃ vaiyyāvṛtyakaro ya āryāṇāṃ vaiyyāvṛtyaṃ pratyanubhavatīti / cīvarārthikena bhikṣuṇā vaiyyāvṛtyakaro vyapadeṣṭavya ārāmiko vā upāsako vā ete dūta bhikṣūṇāṃ vaiyyāvṛtyakarā ete bhikṣūṇāṃ vaiyyāvṛtyaṃ pratyanubhavantīti / atha sa dūtas tāni cīvaracetanakāny ādāya yena sa vaiyyāvṛtyakaras tenopasaṃkrāmet* / upasaṃkramya taṃ vaiyyāvṛtyakaram evaṃ vadet* / khalv āyuṣman vaiyyāvṛtyakara jānīyā ebhis taṃ cīvaracetanakair evaṃrūpam caivaṃrūpaṃ ca cīvaraṃ cetayitvā evaṃnāmā bhikṣur upasaṃkramiṣyati tam ācchādayethā cīvareṇa kāle kalpiteneti / atha sa dūtas taṃ vaiyyāvṛtyakaraṃ sādhu ca suṣṭhu ca samanuyujya samanuśiṣya yena sa bhikṣus tena saṃkrāmet* / upasaṃkramya taṃ bhikṣum evaṃ vaded yo 'sāv āryeṇa vaiyyāvṛtyakaro vyapadiṣṭaḥ samanuśiṣṭaḥ samayena tam upasaṃkrāmethā ācchādayiṣyati sa satvāṃ cīvareṇa kāle kalpiteneti / cīvarārthikena bhikṣuṇā vaiyyāvṛtyakara upasaṃkramya dvis triś codayitavyaḥ smārayitavyo 'rthiko 'smy āyuṣman vaiyyāvṛtyakara cīvareṇārthiko 'smy āyuṣman vaiyyāvṛtyakara cīvareṇeti / dvis triś codayataḥ smārayataḥ sacet tac cīvaram abhiniṣpadyate ity evaṃ kuśalaṃ no ced abhiniṣpadyeta catuṣpaṃcaṣaṭkṛtvaḥ paraṃ tūṣṇīm uddeśe sthātavyaṃ catuṣpaṃcaṣaṭkṛtvā paraṃ tūṣṇahīm uddeśe sthitasya sacet tac cīvaram abhiniṣpadyeta ity evaṃ kuśalaṃ no ced abhiniṣpadyeta na uttari dhyāyacchec cīvarasyābhinivartaye abhiṣpanne cīvare naisargikapāyantikā / no ced abhiniṣpadyeta yasyā diśas tāni cīvaracetanakāny ānītāni tatra svayaṃ vā gantavyam āpto vā dūto 'nupreṣitavyaḥ yāni tāny āyuṣmadbhir evaṃnāmānaṃ bhikṣum uddiśya cīvaracetanakāny anupreṣitāni na tāni tasya bhikṣoḥ kaṃcid arthaṃ spharanti prajānātv āyuṣmantaḥ svam arthaṃ mā vo 'rthaḥ praṇaśyatv ity ayaṃ tatra sāmayaḥ /
+cīvaraṃ tu vayaṃ labdhvā pratigṛhṇīmaḥ kāle kalpikaṃ / sa dūtas taṃ bhikṣum evaṃ vaded asti kaścid āryāṇāṃ vaiyyāvṛtyakaro ya āryāṇāṃ vaiyyāvṛtyaṃ pratyanubhavatīti / cīvarārthikena bhikṣuṇā vaiyyāvṛtyakaro vyapadeṣṭavya ārāmiko vā upāsako vā ete dūta bhikṣūṇāṃ vaiyyāvṛtyakarā ete bhikṣūṇāṃ vaiyyāvṛtyaṃ pratyanubhavantīti / atha sa dūtas tāni cīvaracetanakāny ādāya yena sa vaiyyāvṛtyakaras tenopasaṃkrāmet\* / upasaṃkramya taṃ vaiyyāvṛtyakaram evaṃ vadet\* / khalv āyuṣman vaiyyāvṛtyakara jānīyā ebhis taṃ cīvaracetanakair evaṃrūpam caivaṃrūpaṃ ca cīvaraṃ cetayitvā evaṃnāmā bhikṣur upasaṃkramiṣyati tam ācchādayethā cīvareṇa kāle kalpiteneti /
+
+atha sa dūtas taṃ vaiyyāvṛtyakaraṃ sādhu ca suṣṭhu ca samanuyujya samanuśiṣya yena sa bhikṣus tena saṃkrāmet\* / upasaṃkramya taṃ bhikṣum evaṃ vaded yo 'sāv āryeṇa vaiyyāvṛtyakaro vyapadiṣṭaḥ samanuśiṣṭaḥ samayena tam upasaṃkrāmethā ācchādayiṣyati sa satvāṃ cīvareṇa kāle kalpiteneti / cīvarārthikena bhikṣuṇā vaiyyāvṛtyakara upasaṃkramya dvis triś codayitavyaḥ smārayitavyo 'rthiko 'smy āyuṣman vaiyyāvṛtyakara cīvareṇārthiko 'smy āyuṣman vaiyyāvṛtyakara cīvareṇeti / dvis triś codayataḥ smārayataḥ sacet tac cīvaram abhiniṣpadyate ity evaṃ kuśalaṃ no ced abhiniṣpadyeta catuṣpaṃcaṣaṭkṛtvaḥ paraṃ tūṣṇīm uddeśe sthātavyaṃ catuṣpaṃcaṣaṭkṛtvā paraṃ tūṣṇahīm uddeśe sthitasya sacet tac cīvaram abhiniṣpadyeta ity evaṃ kuśalaṃ no ced abhiniṣpadyeta na uttari dhyāyacchec cīvarasyābhinivartaye abhiṣpanne cīvare naisargikapāyantikā /
+
+no ced abhiniṣpadyeta yasyā diśas tāni cīvaracetanakāny ānītāni tatra svayaṃ vā gantavyam āpto vā dūto 'nupreṣitavyaḥ yāni tāny āyuṣmadbhir evaṃnāmānaṃ bhikṣum uddiśya cīvaracetanakāny anupreṣitāni na tāni tasya bhikṣoḥ kaṃcid arthaṃ spharanti prajānātv āyuṣmantaḥ svam arthaṃ mā vo 'rthaḥ praṇaśyatv ity ayaṃ tatra sāmayaḥ /
 
 **NP.11 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur navaṃ kauśeyasaṃstaraṃ kārayen naisargikapāyantikā /
 
@@ -201,11 +202,11 @@ pratyekapratyekāni cīvaracetanakāni pratyupasthāpitāni syuḥ / ebhir āvā
 
 **NP.13 (PrMoSū_Mū-Banerjee)** navaṃ bhikṣuṇā saṃstaraṃ kārayatā dvau bhāgau śuddhakālakānām eḍakaromnām ādātavyau tṛtīyo 'vadātānāṃ caturtho gocarikāṇām anādāya ced bhikṣur dvau bhāgau śuddhakālakānām eḍakaromnāṃ tṛtīyo 'vadātānāṃ caturtho gocarikāṇāṃ navaṃ saṃstaraṃ kārayen naisargikapāyantikā /
 
-**NP.14 (PrMoSū_Mū-Banerjee)** navaṃ bhikṣuṇā saṃstaraṃ kārayatā akāmaṃ ṣaḍ varṣāṇi kṛtvā dhārayitavyam* / arvāk ced bhikṣuḥ ṣaṇṇāṃ varṣāṇāṃ taṃ purāṇasaṃstaraṃ ni*ḥ*sṛjya vā ani*ḥ*sṛjya vā anyaṃ navaṃ saṃstaraṃ kārayed anyatra saṃghasaṃmatyā [saṃghasaṃvṛtyā] naisargikapāyantikā /
+**NP.14 (PrMoSū_Mū-Banerjee)** navaṃ bhikṣuṇā saṃstaraṃ kārayatā akāmaṃ ṣaḍ varṣāṇi kṛtvā dhārayitavyam\* / arvāk ced bhikṣuḥ ṣaṇṇāṃ varṣāṇāṃ taṃ purāṇasaṃstaraṃ ni*ḥ*sṛjya vā ani*ḥ*sṛjya vā anyaṃ navaṃ saṃstaraṃ kārayed anyatra saṃghasaṃmatyā [saṃghasaṃvṛtyā] naisargikapāyantikā /
 
 **NP.15 (PrMoSū_Mū-Banerjee)** navaṃ *bhikṣu*ṇā niṣadanaṃ kārayitā purāṇaniṣadanasāmantakāt sugatavitastir ādātavyā navasya durvarṇīkaraṇāya / anādāya ced bhikṣuḥ purāṇaniṣadanasāmantakāt sugatavitastiṃ navasya durvarṇīkaraṇāya navaṃ niṣadanaṃ paribhuṃjīta naisargikapāyantikā /
 
-**NP.16 (PrMoSū_Mū-Banerjee)** bhikṣoḥ khalv adhvapratipannasyotpadyerann eḍakaromāṇy ākāṃkṣatā tena bhikṣuṇā pratigṛhītavyāni pratigṛhya yāvat triyojanaparamaṃ svayaṃ hartavyāny* asati hārake* tata uttari pāren naisargikapāyantikā /
+**NP.16 (PrMoSū_Mū-Banerjee)** bhikṣoḥ khalv adhvapratipannasyotpadyerann eḍakaromāṇy ākāṃkṣatā tena bhikṣuṇā pratigṛhītavyāni pratigṛhya yāvat triyojanaparamaṃ svayaṃ hartavyāny *asati hārake* tata uttari pāren naisargikapāyantikā /
 
 **NP.17 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur ajñātikayā bhikṣuṇyā eḍakaromāṇi dhāvayed raṃjayed vivaṭed vivaṭāpayed vā naisargikapāyantikā /
 
@@ -221,7 +222,7 @@ pratyekapratyekāni cīvaracetanakāni pratyupasthāpitāni syuḥ / ebhir āvā
 
 **NP.23 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣuḥ svayaṃ yācitena sūtreṇājñātinā tantuvāyena cīvaraṃ vāyeyam iti niṣpanne cīvare naisargikā pāyantikā /
 
-**NP.24 (PrMoSū_Mū-Banerjee)** bhikṣuṃ khalūddiśyājñātiḥ gṛhapatir vā gṛhapatipatnī vājñātitantuvāyena cīvaraṃ vāyayet tatra cet sa bhikṣuḥ pūrvam apravāritaḥ san kaṃcid eva vikalpam āpadya tam ajñātiṃ tantuvāyam upasaṃkramyaivaṃ vadet* / yat khalv āyuṣmāṃs tantuvāya jānīyā idaṃ cīvaram asmān uddiśya ūyate sādhv āyuṣmaṃs tantuvāya idaṃ cīvaraṃ su*vistṛ*taṃ ca kuru suvilikhitaṃ ca suvitakṣitaṃ ca svākoṭitaṃ cāpy eva vayam āyuṣmate tantuvāyāya kāṃcid eva mātram upasaṃhariṣyāmo yaduta piṇḍapātaṃ vā piṇḍapātamātraṃ vā piṇḍapātasaṃbalaṃ vā cīvarasyābhiniṣpattaye abhiniṣpanne cīvare naisargikā pāyantikā /
+**NP.24 (PrMoSū_Mū-Banerjee)** bhikṣuṃ khalūddiśyājñātiḥ gṛhapatir vā gṛhapatipatnī vājñātitantuvāyena cīvaraṃ vāyayet tatra cet sa bhikṣuḥ pūrvam apravāritaḥ san kaṃcid eva vikalpam āpadya tam ajñātiṃ tantuvāyam upasaṃkramyaivaṃ vadet\* / yat khalv āyuṣmāṃs tantuvāya jānīyā idaṃ cīvaram asmān uddiśya ūyate sādhv āyuṣmaṃs tantuvāya idaṃ cīvaraṃ su*vistṛ*taṃ ca kuru suvilikhitaṃ ca suvitakṣitaṃ ca svākoṭitaṃ cāpy eva vayam āyuṣmate tantuvāyāya kāṃcid eva mātram upasaṃhariṣyāmo yaduta piṇḍapātaṃ vā piṇḍapātamātraṃ vā piṇḍapātasaṃbalaṃ vā cīvarasyābhiniṣpattaye abhiniṣpanne cīvare naisargikā pāyantikā /
 
 **NP.25 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur bhikṣoś cīvaraṃ datvā tataḥ paścād abhiṣiktaḥ kupitaś caṇḍībhūto nātmamanā ācchindyād ācchedayed vā evaṃ cainaṃ *vaded ānaya* bhikṣo cīvaraṃ na te *bhūyo* dadāmīti / tena bhikṣuṇā tac cīvaraṃ tac ca śeṣam upaniḥsṛṣṭavyaṃ bhuktasya ca naisargikā pāyantikā /
 
@@ -229,17 +230,13 @@ pratyekapratyekāni cīvaracetanakāni pratyupasthāpitāni syuḥ / ebhir āvā
 
 **NP.27 (PrMoSū_Mū-Banerjee)** bhikṣavaḥ khalu saṃbahulāḥ āraṇyakeṣu śayanāsaneṣu na varṣakā bhavanti sāśaṅkasaṃmateṣu *nānābha*yasaṃmateṣu sapratibhayabhairavasaṃmateṣu ākāṃkṣatā āraṇyakena bhikṣuṇā trayāṇāṃ cīvarāṇām anyatamānyatamaṃ cīvaram antargṛhe upanikṣiptavyaṃ syāt khalv āraṇyakasya bhikṣos tadrūpapratyayo bahiḥsīmāṃ ga*ntuṃ ṣaḍrā*traparamam āraṇyakena bhikṣuṇā tasmāc cīvarād bahiḥsīmāṃ vipravastavyaṃ tata uttari vipravasen naisargikā pāyantikā /
 
-**NP.28 (PrMoSū_Mū-Banerjee)** māsyaḥ śeṣo grīṣmāṇāṃ bhikṣuṇā varṣāśāṭīcīvaraṃ paryeṣitavyam ardhamāsāvaśiṣṭā kṛtvā dhārayitavyam* / arvāk ced bhikṣuḥ śeṣo grīṣmāṇāṃ varṣāśāṭīcīvaraṃ paryeṣeta ūrdhvam ardhamāsāvaśiṣṭā varṣāḥ kṛtvā dhārayen naisargikā pāyantikā /
+**NP.28 (PrMoSū_Mū-Banerjee)** māsyaḥ śeṣo grīṣmāṇāṃ bhikṣuṇā varṣāśāṭīcīvaraṃ paryeṣitavyam ardhamāsāvaśiṣṭā kṛtvā dhārayitavyam\* / arvāk ced bhikṣuḥ śeṣo grīṣmāṇāṃ varṣāśāṭīcīvaraṃ paryeṣeta ūrdhvam ardhamāsāvaśiṣṭā varṣāḥ kṛtvā dhārayen naisargikā pāyantikā /
 
 **NP.29 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur jānan sāṃghikaṃ lābhaṃ pariṇatam ātmanaḥ paudgalikaṃ pariṇāmayen naisargikā pāyantikā /
 
 **NP.30 (PrMoSū_Mū-Banerjee)** yāni tāni bhagavatā glānānāṃ bhikṣūṇāṃ sāṃpreyāṇi pratisevanīyāni bhaiṣajyāny ākhyātāni tadyathā sarpis tailaṃ madhu phāṇitaṃ tāny ākāṃkṣatā glānena bhikṣuṇā saptāhaparamaṃ svayam adhiṣṭhāya saṃnidhikārapari*bho*gena paribhoktavyāni tata uttari paribhuṃjīta naisargikā pāyantikā /
 
-uddiṣṭā me āyuṣmantas triṃśan naisargikapāyantikā dharmāḥ / tatrāham āyuṣmantaḥ paripṛcchāmi -- kaścit sthātra pariśuddhāḥ
-
-dvir api trir api paripṛcchāmi -- kaścit sthātra pariśuddhāḥ
-
-pariśuddhā atrāyuṣmanto yasmāt tūṣṇīm evam etad dhārayāmi /
+uddiṣṭā me āyuṣmantas triṃśan naisargikapāyantikā dharmāḥ / tatrāham āyuṣmantaḥ paripṛcchāmi -- kaścit sthātra pariśuddhāḥ dvir api trir api paripṛcchāmi -- kaścit sthātra pariśuddhāḥ pariśuddhā atrāyuṣmanto yasmāt tūṣṇīm evam etad dhārayāmi /
 
 *navatiḥ pāyantikā dharmāḥ*
 
@@ -247,10 +244,7 @@ ime khalv āyuṣmantaḥ navatiḥ pāyantikā dharmā *anva*rdhamāsaṃ prāt
 
 **Pāy.1 (PrMoSū_Mū-Banerjee)** saṃprajānan mṛṣāvādāt pāyantikā /
 
-**Pāy.2 (PrMoSū_Mū-Banerjee)** ūnamanuṣyavādāt pāyantikā /  
-**
-
-Pāy.3 (PrMoSū_Mū-Banerjee)** bhikṣupaiśunyāt pāyantikā /
+**Pāy.2 (PrMoSū_Mū-Banerjee)** ūnamanuṣyavādāt pāyantikā / **Pāy.3 (PrMoSū_Mū-Banerjee)** bhikṣupaiśunyāt pāyantikā /
 
 **Pāy.4 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur jānan samagreṇa saṃghena yathādharmam adhikaraṇam upanikṣiptaṃ punaḥ karmaṇaḥ khoṭayet pāyantikā /
 
@@ -342,7 +336,7 @@ Pāy.3 (PrMoSū_Mū-Banerjee)** bhikṣupaiśunyāt pāyantikā /
 
 **Pāy.48 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ* kupitaś caṇḍībhūto 'nāttamanā bhikṣoḥ prahāraṃ dadyāt pāyantikā /
 
-**Pāy.49 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur abhiṣaktaḥ kupitaś caṇḍībhūto 'nāttamanā bhikṣoḥ prahāram upa*darśayet* antatas talaśaktik*am api pāyantikā /
+**Pāy.49 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur abhiṣaktaḥ kupitaś caṇḍībhūto 'nāttamanā bhikṣoḥ prahāram upa*darśayet\* antatas talaśaktik*am api pāyantikā /
 
 **Pāy.50 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur jānan bhikṣoḥ duṣṭhulām āpattiṃ praticchādayet pāyantikā /
 
@@ -354,42 +348,43 @@ Pāy.3 (PrMoSū_Mū-Banerjee)** bhikṣupaiśunyāt pāyantikā /
 
 **Pāy.54 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur anupasaṃpannena pudgalena sārdhaṃ dvirātrād ūrdhvaṃ sahāgāra*śayyāṃ kalpayet pāyantikā* /
 
-**Pāy.55 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur evaṃ vadet tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā ye antarāyikā dharmā uktā bhagavatā te pratisevyamānā nālam antarāyāyeti / *so bhikṣur bhikṣubhi*r idaṃ syād vacanīyo mā tvam āyuṣmann evaṃ vocas tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā ye antarāyikā dharmā uktā bhagavatā te ca pratisevyamānā *nālam antarāyāya iti* / mā bhagavantam abhyācakṣuḥ na sādhu bhavati bhagavato 'bhyākhyānaṃ na ca punar bhagavān evam āha anekaparyāyeṇa āyuṣmann antarāyikā dharmāḥ santaḥ antarāyikā evoktā bhagavatā te ca pratisevyamānā alam antarāyāyeti ni*ḥ*sṛja tvam āyuṣmann *evaṃrūpaṃ pāpakaṃ dṛṣṭigataṃ / so bhikṣur bhikṣubhir ucyamānas tad vastu pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyas tasya pratiniḥsargāya* dvir api trir api samanuyujyamānaḥ samanuśiṣyamānas tad vastu pratini*ḥ*sṛjed ity evaṃ kuśalaṃ *no cet pratiniḥsṛjet pāyantikā /*
-**Pāy.56 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur jānaṃs tathāvādinaṃ* pudgalam akṛtānudharmāṇam apratini*ḥ*sṛṣṭe tasmin pāpake dṛṣṭigate ālā*payet saṃlapet tena sārdhaṃ saṃvaset saṃbhuṃjīta sahāgāraśayyām api kalpayet pāyantikā /*
-**Pāy.57 (PrMoSū_Mū-Banerjee)** śramaṇoddeśaś cāpy evaṃ vadet tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā *ye antarāyikā dharmā uktā bhagavatā te ca pratisevyamānā nālam antarāyāyeti /* sa śramaṇoddeśo bhikṣubhir idaṃ syād vacanīyo mā tvam āyuṣman śramaṇoddeśa evaṃ vocaḥ *tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā ye antarāyikā dharmā uktā* bhagavatā te ca pratisevyamānā nālam antarāyāyeti / mā bhagavantam abhyācakṣuḥ na sādhu bhava*ti bhagavato 'bhyākhyānaṃ na ca punar bhagavān evāha anekaparyāyeṇa śra*maṇoddeśa antarāyikā dhamāḥ santaḥ antarāyikā evoktā bhagavatā te ca pratisevyamānā *alam antarāyāyeti / niḥsṛja tvam* śramaṇoddeśa evaṃrūpaṃ dṛṣṭigatam* /* sa śramaṇoddeśo bhikṣubhir ucyamānas tad vastu cet pratini*ḥ*sṛjed ity evaṃ kuśalaṃ *no cet pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyas tasya vastunaḥ pratiniḥsargāya dvir api trir api samanuyujyamānaḥ samanuśiṣyamānas tad vastu pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjet sa* śramaṇoddeśo bhikṣubhir idaṃ syād vacanīyo 'dyāgreṇāyuṣman śramaṇoddeśa nāsau bhagavāṃs tathāgataḥ *arhan samyaksaṃbuddhaḥ śāstā / evaṃrūpasyānyatamānyatmasya brahmacāriṇaḥ pṛṣṭataḥ mā samanubadhāna* yāvad apy anye śramaṇoddeśāḥ *labhante bhikṣubhiḥ sārdhaṃ dvirātraparamaṃ sahāgāraśayyāṃ sāpi te adyāgreṇa nāsti cara careṇa mohapuruṣa naśyati / yaḥ punar bhikṣur jānan tathānāśitaṃ śramaṇoddeśam upasthāpayed vā upalālayed vā tena vā sārdhaṃ sahāgāraśayyāṃ kalpayet pāyantikā /*
-**Pāy.58 (PrMoSū_Mū-Banerjee)** *navaṃ khalu bhikṣuṇā cīvaraṃ pratilabhya trayāṇāṃ durvarṇīkaraṇānām anyatamānyatamaḥ nīlo vā lohito vā pīto vā durvarṇīkaraṇāya ādātavyo 'nādāya ced bhikṣus trayāṇāṃ durvarṇīkaraṇānām anyatamānyatamaṃ durvaṇīkaraṇaṃ nīlaṃ vā lohitaṃ vā pītaṃ vā navaṃ cīvaraṃ paribhuṃjīta pāyantikā /*
-**Pāy.59 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣu ratnaṃ vā ratnasaṃmataṃ vā svahastena udgṛhṇīyād udgrāhayed vānyatrādhyārāmagatād vādhyāvāsagatād vā pāyantikā / bhikṣuṇādhyārāmagataṃ vādhyāvāsagataṃ vā ratnaṃ ratnasaṃmataṃ vā udgrahītavyaṃ yasyedaṃ bhaviṣyati so hariṣyati ity evaṃ manasikṛtvā / ayaṃ tatra samayaḥ /*
-**Pāy.60 (PrMoSū_Mū-Banerjee)** *bhagavatā deśitam anvardhamāsaṃ snāyād anyatra samayāt tadatikramāt pāyantikā / ayaṃ tatra samayaḥ -- adhyardho māsaḥ śeṣo grīṣmāṇāṃ pūrvo māso varṣāṇāṃ ity ete ardhatṛtīyamāsā uṣṇasamayo 'vaśiṣṭaṃ glānasamayaḥ karmasamayo vṛṣṭisamayo vātavṛṣṭisamayo 'yaṃ tatra samayaḥ /*
-**Pāy.61 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ saṃcintya tīryagyonigataṃ prāṇinaṃ jīvitād vyaparopayet pāyantikā /*
-**Pāy.62 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ saṃcintya kaccid asya bhikṣor muhūrtam api tāvad aphāṣaṃ sparśaṃ bhaved etad eva pratyayaṃ kṛtvā bhikṣoḥ kaukṛtyam upasaṃharet pātayantikā /*
-**Pāy.63 (PrMoSū_Mū-Banerjee)** *aṅgulipratodanāt pāyantikā /*
-**Pāy.64 (PrMoSū_Mū-Banerjee)** *udakaharṣaṇāt pāyantikā /*
-**Pāy.65 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur mātṛgrāmeṇa sārdhaṃ sahāgāraśayyāṃ kalpayet pāyantikā /*
-**Pāy.66 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣuṃ bhīṣayed bhīṣāpayed vāntato hāsyaprekṣyam api pāyantikā /*
-**Pāy.67 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣor vā bhikṣuṇyā vā śikṣamāṇāyā vā śrāmaṇerasya vā śrāmaṇerikāyā vā pātraṃ vā cīvaraṃ vā upānahaṃ vā sūcīgharaṃ vā kāyabandhanaṃ vānyatamānyatamaṃ vā jīvitapariṣkāram upanidadhyād upanidhāpayet tadrūpapratyayād anyatra pāyantikā /*
-**Pāy.68 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣoś cīvaram vikalya tataḥ paścād apratyuddhārya paribhuṃjīta pāyantikā /*
-**Pāy.69 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ kupito 'nāttamanā pariśuddhaṃ anāpattikaṃ bhikṣuṃ amūlakena saṃghāvaśeṣeṇa dharmeṇānudhvaṃsayet pāyantikā /*
-**Pāy.70 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur apuruṣayā striyā sārdhaṃ saṃvidhāyādhvamārgaṃ pratipadyetāntato grāmāntaram api pāyantikā /*
-**Pāy.71 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ steyasārthena sārdhaṃ saṃvidhāyādhvamārgaṃ pratipadyetāntato grāmāntaram api pāyantikā /*
-**Pāy.72 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur ūnaviṃśavarṣaṃ pudgalaṃ bhikṣubhāvāyopasaṃpādayeta pāyantikā / sa ca pudgalo 'nupasaṃpannas te ca bhikṣavo garhyā ayaṃ tatra samayaḥ /*
-**Pāy.73 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ svahastena pṛthivīṃ khanyāt khānayed vā pāyantikā /*
-**Pāy.74 (PrMoSū_Mū-Banerjee)** *cāturmāsikapravāraṇā bhikṣuṇā svīkartavyā tatottaraṃ pāyantikā / pratyekapravāraṇāyā punaḥ punaḥ pravāraṇāyāḥ kālikapravāraṇāyā nityapravāraṇāyā anyatra ayaṃ tatra samayaḥ /*
-**Pāy.75 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣubhir āyuṣmatā tvayā śikṣāyāṃ śikṣitavyam iti ucyamāna evaṃ vaden nāhaṃ tava bālasya mūḍhasya duṣprajñasya vacanāni śikṣiṣyāmi yāvan nāhaṃ bhikṣūn prakṣyāmi sūtradharān vinayadharān mātṛkadharān iti pāyantikā / sarvajñatākāmena bhikṣuṇā śikṣāyāṃ śikṣitavyaṃ bhikṣavaḥ praṣṭavyāḥ sūtradharā vinayadharā mātṛkadharā ayaṃ tatra samayaḥ /*
-**Pāy 76 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣūṇāṃ kalahajātānāṃ bhaṇḍanajātānāṃ bhedagṛhītānāṃ vivādam āpannānāṃ tūṣṇīm upaśrutikas tiṣṭhed yad ete bhikṣavo vakṣyanti tad ahaṃ dhārayiṣyāmīty etad eva pratyayaṃ kṛtvā pāyantikā /*
-**Pāy.77 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ saṃghe dharmikāyāṃ viniścayakathāyāṃ vartamānāyāṃ āsanāt tūṣṇīm utthāya prakrāmet santaṃ bhikṣum anavapṛcchyānyatra tadrūpapratyayāt pāyantikā /*
-**Pāy.78 (PrMoSū_Mū-Banerjee)** *anādaravṛttāt pāyantikā /*
-**Pāy.79 (PrMoSū_Mū-Banerjee)** *surāmaireyamadyapānāt pāyantikā /*
-**Pāy.80 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur akāle grāmaṃ praviśet santaṃ bhikṣum anavapṛcchya anyatra tadrūpāt pratyayāt pāyantikā /*
-**Pāy.81 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ sabhaktaḥ kule nimantritaḥ pūrvabhaktaṃ paścādbhaktaṃ kuleṣu cāritram āpadyeta santaṃ kulaṃ apratisaṃvedito 'nyatra tadrūpāt pratyayāt pāyantikā /*
-**Pāy.82 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur anirgatāyāṃ rajanyām anudgate 'ruṇe anirhṛteṣu ratneṣu ratnasaṃmateṣu vā rājñaḥ kṣatriyasya mūrdhābhiṣiktasya indrakīlaṃ vā indrakīlasāmantakaṃ vā samatikraned anyatra tadrūpāt pratyayāt pāyantikā /*
-**Pāy.83 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur anvardhamāsaṃ prātimokṣasūtre uddiśyamāne evaṃ vaded idānīm ahaṃ jānāmi āyuṣmanto 'yam api kila dharmaḥ sūtragataḥ sūtraparyāyāpannoddeśyam āgacchatīti tatrāyuṣmantaṃ ced bhikṣavo jānīyuḥ niṣaṇṇapūrvaṃ āyuṣmatā dvitrikṛtvaṃ poṣadhe kaḥ punar vādo bhūya iti āyuṣmato ajñānataḥ na muktiḥ yata āpattim āpannaḥ tato yathādharmaṃ kārayitavya uttaraṃ ca kaukṛtyam āropayitavyaṃ -- āyuṣman te alābho 'labdhaḥ durlabdho na sulabdho yat tvaṃ anvardhamāsaṃ prātimokṣasūtroddiśyamāne na satkṛtya śṛṇoṣi na gurukaroṣi nārthikaroṣi na manasikaroṣi ekāgracittenāvahitaśrotreṇa na śṛṇoṣi sarvacittasaṃkalpair api na śṛṇoṣi / āyuṣman tatra kaukṛtyāt pāyantikā /*
-**Pāy.84 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur asthimayaṃ vā viṣāṇamayaṃ vā sūcigharaṃ kārayet tad bhedanāt pāyantikā /*
-**Pāy.85 (PrMoSū_Mū-Banerjee)** *bhikṣuṇā saṃghasya pīṭhaṃ vā mañcaṃ kārayatā sugatāṣṭāṅgulipramāṇāḥ pādāḥ kārayitavyā anyatra adhastāt* aṭanyās tata uttaraṃ kārayec chedanāt pāyantikā /*
-**Pāy.86 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣus tūlasaṃstṛtaṃ pīṭhaṃ vā mañcaṃ avanahed avanāhayed vā uddalanāt pāyantikā /*
-**Pāy.87 (PrMoSū_Mū-Banerjee)** *niṣīdanaṃ bhikṣuṇā kārayatā prāmāṇikaṃ kārayitavyaṃ tatredaṃ pramāṇaṃ -- dīrghato vitastrī dve sugatavitastyās tīryak sārdhavitastir daśānāñ ca vitastis tata uttaraṃ kārayed bhedanāt pāyantikā /*
-**Pāy.88 (PrMoSū_Mū-Banerjee)** *kaṇḍupraticchādanaṃ bhikṣuṇā kārayatā prāmāṇikaṃ kārayitavyaṃ tatredaṃ pramāṇaṃ -- dīrghataś catasro vitastayaḥ sugatavitastyas tiryag dve tata uttaraṃ kārayec chedanāt pāyantikā /*
-**Pāy.89 (PrMoSū_Mū-Banerjee)** *varṣāśāṭīcīvaraṃ bhikṣuṇā kārayatā prāmāṇikaṃ kārayitavyaṃ tatredaṃ pramāṇaṃ -- dīrghataḥ ṣaṭ vitastayaḥ sugatavitastyas tiryak sārdhe dve tata uttaraṃ kārayec chedanāt pāyantikā /*
-**Pāy.90 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ sugatacīvarapramāṇaṃ cīvaraṃ kārayed uttaraṃ vā sugatacīvarāt pāyantikā / tatredaṃ sugatacīvarapramāṇaṃ dīrghato nava vitastayaḥ tiryak ṣaḍ vitastayaḥ idaṃ sugatacīvarapramāṇam* /*
+**Pāy.55 (PrMoSū_Mū-Banerjee)** yaḥ punar bhikṣur evaṃ vadet tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā ye antarāyikā dharmā uktā bhagavatā te pratisevyamānā nālam antarāyāyeti / *so bhikṣur bhikṣubhi*r idaṃ syād vacanīyo mā tvam āyuṣmann evaṃ vocas tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā ye antarāyikā dharmā uktā bhagavatā te ca pratisevyamānā *nālam antarāyāya iti* / mā bhagavantam abhyācakṣuḥ na sādhu bhavati bhagavato 'bhyākhyānaṃ na ca punar bhagavān evam āha anekaparyāyeṇa āyuṣmann antarāyikā dharmāḥ santaḥ antarāyikā evoktā bhagavatā te ca pratisevyamānā alam antarāyāyeti ni*ḥ*sṛja tvam āyuṣmann *evaṃrūpaṃ pāpakaṃ dṛṣṭigataṃ / so bhikṣur bhikṣubhir ucyamānas tad vastu pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyas tasya pratiniḥsargāya* dvir api trir api samanuyujyamānaḥ samanuśiṣyamānas tad vastu pratini*ḥ*sṛjed ity evaṃ kuśalaṃ *no cet pratiniḥsṛjet pāyantikā /*  
+**Pāy.56 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur jānaṃs tathāvādinaṃ* pudgalam akṛtānudharmāṇam apratini*ḥ*sṛṣṭe tasmin pāpake dṛṣṭigate ālā*payet saṃlapet tena sārdhaṃ saṃvaset saṃbhuṃjīta sahāgāraśayyām api kalpayet pāyantikā /*  
+**Pāy.57 (PrMoSū_Mū-Banerjee)** śramaṇoddeśaś cāpy evaṃ vadet tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā *ye antarāyikā dharmā uktā bhagavatā te ca pratisevyamānā nālam antarāyāyeti /* sa śramaṇoddeśo bhikṣubhir idaṃ syād vacanīyo mā tvam āyuṣman śramaṇoddeśa evaṃ vocaḥ *tathāhaṃ bhagavato dharmaṃ deśitam ājānāmi yathā ye antarāyikā dharmā uktā* bhagavatā te ca pratisevyamānā nālam antarāyāyeti / mā bhagavantam abhyācakṣuḥ na sādhu bhava*ti bhagavato 'bhyākhyānaṃ na ca punar bhagavān evāha anekaparyāyeṇa śra*maṇoddeśa antarāyikā dhamāḥ santaḥ antarāyikā evoktā bhagavatā te ca pratisevyamānā *alam antarāyāyeti / niḥsṛja tvam\* śramaṇoddeśa evaṃrūpaṃ dṛṣṭigatam\* /* sa śramaṇoddeśo bhikṣubhir ucyamānas tad vastu cet pratini*ḥ*sṛjed ity evaṃ kuśalaṃ *no cet pratiniḥsṛjed dvir api trir api samanuyoktavyaḥ samanuśāsitavyas tasya vastunaḥ pratiniḥsargāya dvir api trir api samanuyujyamānaḥ samanuśiṣyamānas tad vastu pratiniḥsṛjed ity evaṃ kuśalaṃ no cet pratiniḥsṛjet sa* śramaṇoddeśo bhikṣubhir idaṃ syād vacanīyo 'dyāgreṇāyuṣman śramaṇoddeśa nāsau bhagavāṃs tathāgataḥ *arhan samyaksaṃbuddhaḥ śāstā / evaṃrūpasyānyatamānyatmasya brahmacāriṇaḥ pṛṣṭataḥ mā samanubadhāna* yāvad apy anye śramaṇoddeśāḥ *labhante bhikṣubhiḥ sārdhaṃ dvirātraparamaṃ sahāgāraśayyāṃ sāpi te adyāgreṇa nāsti cara careṇa mohapuruṣa naśyati / yaḥ punar bhikṣur jānan tathānāśitaṃ śramaṇoddeśam upasthāpayed vā upalālayed vā tena vā sārdhaṃ sahāgāraśayyāṃ kalpayet pāyantikā /*  
+**Pāy.58 (PrMoSū_Mū-Banerjee)** *navaṃ khalu bhikṣuṇā cīvaraṃ pratilabhya trayāṇāṃ durvarṇīkaraṇānām anyatamānyatamaḥ nīlo vā lohito vā pīto vā durvarṇīkaraṇāya ādātavyo 'nādāya ced bhikṣus trayāṇāṃ durvarṇīkaraṇānām anyatamānyatamaṃ durvaṇīkaraṇaṃ nīlaṃ vā lohitaṃ vā pītaṃ vā navaṃ cīvaraṃ paribhuṃjīta pāyantikā /*  
+**Pāy.59 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣu ratnaṃ vā ratnasaṃmataṃ vā svahastena udgṛhṇīyād udgrāhayed vānyatrādhyārāmagatād vādhyāvāsagatād vā pāyantikā / bhikṣuṇādhyārāmagataṃ vādhyāvāsagataṃ vā ratnaṃ ratnasaṃmataṃ vā udgrahītavyaṃ yasyedaṃ bhaviṣyati so hariṣyati ity evaṃ manasikṛtvā / ayaṃ tatra samayaḥ /*  
+**Pāy.60 (PrMoSū_Mū-Banerjee)** *bhagavatā deśitam anvardhamāsaṃ snāyād anyatra samayāt tadatikramāt pāyantikā / ayaṃ tatra samayaḥ -- adhyardho māsaḥ śeṣo grīṣmāṇāṃ pūrvo māso varṣāṇāṃ ity ete ardhatṛtīyamāsā uṣṇasamayo 'vaśiṣṭaṃ glānasamayaḥ karmasamayo vṛṣṭisamayo vātavṛṣṭisamayo 'yaṃ tatra samayaḥ /*  
+**Pāy.61 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ saṃcintya tīryagyonigataṃ prāṇinaṃ jīvitād vyaparopayet pāyantikā /*  
+**Pāy.62 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ saṃcintya kaccid asya bhikṣor muhūrtam api tāvad aphāṣaṃ sparśaṃ bhaved etad eva pratyayaṃ kṛtvā bhikṣoḥ kaukṛtyam upasaṃharet pātayantikā /*  
+**Pāy.63 (PrMoSū_Mū-Banerjee)** *aṅgulipratodanāt pāyantikā /*  
+**Pāy.64 (PrMoSū_Mū-Banerjee)** *udakaharṣaṇāt pāyantikā /*  
+**Pāy.65 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur mātṛgrāmeṇa sārdhaṃ sahāgāraśayyāṃ kalpayet pāyantikā /*  
+**Pāy.66 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣuṃ bhīṣayed bhīṣāpayed vāntato hāsyaprekṣyam api pāyantikā /*  
+**Pāy.67 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣor vā bhikṣuṇyā vā śikṣamāṇāyā vā śrāmaṇerasya vā śrāmaṇerikāyā vā pātraṃ vā cīvaraṃ vā upānahaṃ vā sūcīgharaṃ vā kāyabandhanaṃ vānyatamānyatamaṃ vā jīvitapariṣkāram upanidadhyād upanidhāpayet tadrūpapratyayād anyatra pāyantikā /*  
+**Pāy.68 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣoś cīvaram vikalya tataḥ paścād apratyuddhārya paribhuṃjīta pāyantikā /*  
+**Pāy.69 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ kupito 'nāttamanā pariśuddhaṃ anāpattikaṃ bhikṣuṃ amūlakena saṃghāvaśeṣeṇa dharmeṇānudhvaṃsayet pāyantikā /*  
+**Pāy.70 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur apuruṣayā striyā sārdhaṃ saṃvidhāyādhvamārgaṃ pratipadyetāntato grāmāntaram api pāyantikā /*  
+**Pāy.71 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ steyasārthena sārdhaṃ saṃvidhāyādhvamārgaṃ pratipadyetāntato grāmāntaram api pāyantikā /*  
+**Pāy.72 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur ūnaviṃśavarṣaṃ pudgalaṃ bhikṣubhāvāyopasaṃpādayeta pāyantikā / sa ca pudgalo 'nupasaṃpannas te ca bhikṣavo garhyā ayaṃ tatra samayaḥ /*  
+**Pāy.73 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ svahastena pṛthivīṃ khanyāt khānayed vā pāyantikā /*  
+**Pāy.74 (PrMoSū_Mū-Banerjee)** *cāturmāsikapravāraṇā bhikṣuṇā svīkartavyā tatottaraṃ pāyantikā / pratyekapravāraṇāyā punaḥ punaḥ pravāraṇāyāḥ kālikapravāraṇāyā nityapravāraṇāyā anyatra ayaṃ tatra samayaḥ /*  
+**Pāy.75 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣubhir āyuṣmatā tvayā śikṣāyāṃ śikṣitavyam iti ucyamāna evaṃ vaden nāhaṃ tava bālasya mūḍhasya duṣprajñasya vacanāni śikṣiṣyāmi yāvan nāhaṃ bhikṣūn prakṣyāmi sūtradharān vinayadharān mātṛkadharān iti pāyantikā / sarvajñatākāmena bhikṣuṇā śikṣāyāṃ śikṣitavyaṃ bhikṣavaḥ praṣṭavyāḥ sūtradharā vinayadharā mātṛkadharā ayaṃ tatra samayaḥ /*  
+**Pāy 76 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur bhikṣūṇāṃ kalahajātānāṃ bhaṇḍanajātānāṃ bhedagṛhītānāṃ vivādam āpannānāṃ tūṣṇīm upaśrutikas tiṣṭhed yad ete bhikṣavo vakṣyanti tad ahaṃ dhārayiṣyāmīty etad eva pratyayaṃ kṛtvā pāyantikā /*  
+**Pāy.77 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ saṃghe dharmikāyāṃ viniścayakathāyāṃ vartamānāyāṃ āsanāt tūṣṇīm utthāya prakrāmet santaṃ bhikṣum anavapṛcchyānyatra tadrūpapratyayāt pāyantikā /*  
+**Pāy.78 (PrMoSū_Mū-Banerjee)** *anādaravṛttāt pāyantikā /*  
+**Pāy.79 (PrMoSū_Mū-Banerjee)** *surāmaireyamadyapānāt pāyantikā /*  
+**Pāy.80 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur akāle grāmaṃ praviśet santaṃ bhikṣum anavapṛcchya anyatra tadrūpāt pratyayāt pāyantikā /*  
+**Pāy.81 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ sabhaktaḥ kule nimantritaḥ pūrvabhaktaṃ paścādbhaktaṃ kuleṣu cāritram āpadyeta santaṃ kulaṃ apratisaṃvedito 'nyatra tadrūpāt pratyayāt pāyantikā /*  
+**Pāy.82 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur anirgatāyāṃ rajanyām anudgate 'ruṇe anirhṛteṣu ratneṣu ratnasaṃmateṣu vā rājñaḥ kṣatriyasya mūrdhābhiṣiktasya indrakīlaṃ vā indrakīlasāmantakaṃ vā samatikraned anyatra tadrūpāt pratyayāt pāyantikā /*  
+**Pāy.83 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur anvardhamāsaṃ prātimokṣasūtre uddiśyamāne evaṃ vaded idānīm ahaṃ jānāmi āyuṣmanto 'yam api kila dharmaḥ sūtragataḥ sūtraparyāyāpannoddeśyam āgacchatīti tatrāyuṣmantaṃ ced bhikṣavo jānīyuḥ niṣaṇṇapūrvaṃ āyuṣmatā dvitrikṛtvaṃ poṣadhe kaḥ punar vādo bhūya iti āyuṣmato ajñānataḥ na muktiḥ yata āpattim āpannaḥ tato yathādharmaṃ kārayitavya uttaraṃ ca kaukṛtyam āropayitavyaṃ -- āyuṣman te alābho 'labdhaḥ durlabdho na sulabdho yat tvaṃ anvardhamāsaṃ prātimokṣasūtroddiśyamāne na satkṛtya śṛṇoṣi na gurukaroṣi nārthikaroṣi na manasikaroṣi ekāgracittenāvahitaśrotreṇa na śṛṇoṣi sarvacittasaṃkalpair api na śṛṇoṣi / āyuṣman tatra kaukṛtyāt pāyantikā /*  
+**Pāy.84 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur asthimayaṃ vā viṣāṇamayaṃ vā sūcigharaṃ kārayet tad bhedanāt pāyantikā /*  
+**Pāy.85 (PrMoSū_Mū-Banerjee)** *bhikṣuṇā saṃghasya pīṭhaṃ vā mañcaṃ kārayatā sugatāṣṭāṅgulipramāṇāḥ pādāḥ kārayitavyā anyatra adhastāt\* aṭanyās tata uttaraṃ kārayec chedanāt pāyantikā /*  
+**Pāy.86 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣus tūlasaṃstṛtaṃ pīṭhaṃ vā mañcaṃ avanahed avanāhayed vā uddalanāt pāyantikā /*  
+**Pāy.87 (PrMoSū_Mū-Banerjee)** *niṣīdanaṃ bhikṣuṇā kārayatā prāmāṇikaṃ kārayitavyaṃ tatredaṃ pramāṇaṃ -- dīrghato vitastrī dve sugatavitastyās tīryak sārdhavitastir daśānāñ ca vitastis tata uttaraṃ kārayed bhedanāt pāyantikā /*  
+**Pāy.88 (PrMoSū_Mū-Banerjee)** *kaṇḍupraticchādanaṃ bhikṣuṇā kārayatā prāmāṇikaṃ kārayitavyaṃ tatredaṃ pramāṇaṃ -- dīrghataś catasro vitastayaḥ sugatavitastyas tiryag dve tata uttaraṃ kārayec chedanāt pāyantikā /*  
+**Pāy.89 (PrMoSū_Mū-Banerjee)** *varṣāśāṭīcīvaraṃ bhikṣuṇā kārayatā prāmāṇikaṃ kārayitavyaṃ tatredaṃ pramāṇaṃ -- dīrghataḥ ṣaṭ vitastayaḥ sugatavitastyas tiryak sārdhe dve tata uttaraṃ kārayec chedanāt pāyantikā /*  
+**Pāy.90 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣuḥ sugatacīvarapramāṇaṃ cīvaraṃ kārayed uttaraṃ vā sugatacīvarāt pāyantikā / tatredaṃ sugatacīvarapramāṇaṃ dīrghato nava vitastayaḥ tiryak ṣaḍ vitastayaḥ idaṃ sugatacīvarapramāṇam\* /*
+
 **Pay.Schl.** *uddiṣṭā mayāyuṣmanto navatiḥ pāyantikā dharmāḥ / tatrāham āyuṣmantaḥ pṛcchāmi -- kaccit sthātra pariśuddhāḥ*
 
 *pariśuddhā atrāyuṣmanto yasmāt tuṣṇīm evāhaṃ dhārayāmi /*
@@ -399,6 +394,7 @@ Pāy.3 (PrMoSū_Mū-Banerjee)** bhikṣupaiśunyāt pāyantikā /
 *ime khalv āyuṣmantaś catvāraḥ pratideśanīyā dharmā anvardhamāsaṃ prātimokṣasūtroddeśam āgacchanti /*
 
 **Pratid.1 (PrMoSū_Mū-Banerjee)** *yaḥ punar bhikṣur antagṛhaṃ piṇḍāya carantyā ajñātyā bhikṣuṇyāḥ santikāt sahastaṃ khādanīyabhojanīyaṃ pratigṛhya khāded vā bhuñjīta vā tena bhikṣuṇā bahirārāmaṃ gatvā bhikṣor antike pratideśayitavyam garhyam asmy āyuṣmantaḥ sthānam āpanno 'sātmyaṃ pratideśanīyaṃ taṃ dharmaṃ pratideśayāmīti ayam api dharmaḥ pratideśanīyaḥ /*
+
 **Pratid.2 (PrMoSū_Mū-Banerjee)** *saṃbahulā bhikṣavaḥ kuleṣu nimantritā bhuṃjīran tatra ced bhikṣuṇī vyapadeśamānā sthitā syād iha bhojanīyaṃ datta odanaṃ datta sūpaṃ datteti sā bhikṣuṇī bhikṣubhir evaṃ syād vacanīyā āgamayasva bhagini muhūrtaṃ yāvad bhikṣavo bhuṃjate / ekenāpi bhikṣuṇā cet tāṃ bhikṣuṇīm apasārayituṃ na vacanīyaṃ sarvair bhikṣubhiḥ bahirārāmaṃ gatvā bhikṣūṇām antike pratideśitavyaṃ garhya*m āyuṣmantaḥ sthānam āpannā asātmyaṃ pratideśanīyaṃ taṃ dharmaṃ pratideśayāma iti ayam api dharmaḥ pratideśanīyaḥ /
 
 **Pratid.3 (PrMoSū_Mū-Banerjee)** yāni tāni kulāni śikṣāsaṃvṛtisaṃmatāni yaḥ punar bhikṣus tadrūpeṣu saṃghasya śaikṣeṣu kuleṣu śikṣāsaṃvṛtisaṃmateṣu pūrvam apravāritasya khādanīyabhojanīyaṃ pratigṛhya khāded bhuñjīta vā tena bhikṣuṇā bahirārāmaṃ gatvā bhikṣūṇām antike pratideśanīyaṃ tat sthānam āpanno 'sātmyaṃ pratideśanīyaṃ taṃ dharmaṃ pratideśayāmīti ayam api dharmaḥ pratideśanīyaḥ /
@@ -411,7 +407,8 @@ dvir api trir api -- kaccit sthātra pariśuddhāḥ
 
 pariśuddhā āyuṣmanto yasmāt tūṣṇīm evam etad dhārayāmi /
 
-saṃbahulāḥ śaikṣā dharmāḥ /
+*saṃbahulāḥ śaikṣā dharmāḥ /*
+
 ime khalv āyuṣmantaḥ saṃbahulāḥ śaikṣā dharmā anvardhamāsaṃ prātimokṣasūtroddeśam ā*gacchanti /*
 
 **Śai.1 (PrMoSū_Mū-Banerjee)** parimaṇḍalaṃ nivāsanaṃ nivāsayiṣyāma iti śikṣā karaṇīyā /
@@ -425,12 +422,14 @@ ime khalv āyuṣmantaḥ saṃbahulāḥ śaikṣā dharmā anvardhamāsaṃ pr
 **Śai.5 (PrMoSū_Mū-Banerjee)** na tāla*patraṃ* nivāsanaṃ nivāsayiṣyāma iti śikṣā karaṇīyā /
 
 **Śai.6 (PrMoSū_Mū-Banerjee)** *na kulmāṣapiṇḍakaṃ nivāsanaṃ nivāsayiṣyāma iti śikṣā karaṇīyā /*
+
 **Śai.7 (PrMoSū_Mū-Banerjee)** na nāgaśīrṣakaṃ nivāsanaṃ nivāsayiṣyāma iti śikṣā karaṇīyā /
 
 **Śai.8 (PrMoSū_Mū-Banerjee)** parimaṇḍalaṃ cīvaraṃ nivāsayiṣyāma iti śikṣā karaṇīyā /
 
-**Śai.9 (PrMoSū_Mū-Banerjee)** *nātyutkṛṣṭaṃ cīvaraṃ nivāsayiṣyāma iti śikṣā karaṇīyā /*
+**Śai.9 (PrMoSū_Mū-Banerjee)** *nātyutkṛṣṭaṃ cīvaraṃ nivāsayiṣyāma iti śikṣā karaṇīyā /*  
 **Śai.10 (PrMoSū_Mū-Banerjee)** *nātyupakṛṣṭaṃ cīvaraṃ nivāsayiṣyāma iti śikṣā karaṇīyā /*
+
 **Śai.11 (PrMoSū_Mū-Banerjee)** susaṃvṛtā antargṛhe gamiṣyāma iti śikṣā karaṇīyā /
 
 **Śai.12 (PrMoSū_Mū-Banerjee)** supraticchannā antargṛhe gamiṣyāma iti śikṣā karaṇīyā /
@@ -493,9 +492,7 @@ ime khalv āyuṣmantaḥ saṃbahulāḥ śaikṣā dharmā anvardhamāsaṃ pr
 
 **Śai.41 (PrMoSū_Mū-Banerjee)** samatīrthikaṃ piṇḍapātaṃ pratigrahīṣyāma iti śikṣā karaṇīyā /
 
-**Śai.42 (PrMoSū_Mū-Banerjee)** samasūpikaṃ piṇḍapātaṃ pratigrahīṣyāma iti śikṣā karaṇīyā /  
-**Śai.43 (PrMoSū_Mū-Banerjee)** sāvadānaṃ piṇḍapātaṃ pratigrahīṣyāma iti śikṣā karaṇīyā /  
-**Śai.44 (PrMoSū_Mū-Banerjee)** na anāgate khādanīyabhojanīye pātram upanāmayiṣyāma iti śikṣā karaṇīyā /
+**Śai.42 (PrMoSū_Mū-Banerjee)** samasūpikaṃ piṇḍapātaṃ pratigrahīṣyāma iti śikṣā karaṇīyā / **Śai.43 (PrMoSū_Mū-Banerjee)** sāvadānaṃ piṇḍapātaṃ pratigrahīṣyāma iti śikṣā karaṇīyā / **Śai.44 (PrMoSū_Mū-Banerjee)** na anāgate khādanīyabhojanīye pātram upanāmayiṣyāma iti śikṣā karaṇīyā /
 
 **Śai.45 (PrMoSū_Mū-Banerjee)** nodanena sūpikaṃ praticchādayiṣyāma iti śikṣā karaṇīyā /
 
@@ -635,8 +632,7 @@ pariśuddhā āyuṣmanto yasmāt tūṣṇīm evam etad dhārayāmi //
 
 ime khalv āyuṣmantaḥ saptādhikaraṇaśamathāḥ dharmā anvardhamāsaṃ prātimokṣasūtroddeśam āgacchanti /
 
-saṃmukhavinayārhāya saṃmukhavinayaṃ dāsyāmaḥ / smṛtivinayārhāya smṛtivinayaṃ dāsyāmaḥ / amūḍhavinayārhāya amūḍhavinayaṃ dāsyāmaḥ / yadbhūyeṣiyārhāya yadbhūyeṣiyaṃ dāsyāmaḥ / tatsvabhāveṣiyārhāya tatsvabhāveṣiyaṃ dāsyāmaḥ / tṛṇaprastārakārhāya tṛṇaprastārakaṃ dāsyāmaḥ / pratijñākārakārhāya pratijñāṃ dāsyāmaḥ /  
-utpannotpannāny adhikaraṇāny ebhiḥ saptabhir adhikaraṇaśamathair dharmair dāpayiṣyāmaḥ śamayiṣyāmo vyupaśamayiṣyāmo dharmavinaye śāstuḥ śāsane /
+saṃmukhavinayārhāya saṃmukhavinayaṃ dāsyāmaḥ / smṛtivinayārhāya smṛtivinayaṃ dāsyāmaḥ / amūḍhavinayārhāya amūḍhavinayaṃ dāsyāmaḥ / yadbhūyeṣiyārhāya yadbhūyeṣiyaṃ dāsyāmaḥ / tatsvabhāveṣiyārhāya tatsvabhāveṣiyaṃ dāsyāmaḥ / tṛṇaprastārakārhāya tṛṇaprastārakaṃ dāsyāmaḥ / pratijñākārakārhāya pratijñāṃ dāsyāmaḥ / utpannotpannāny adhikaraṇāny ebhiḥ saptabhir adhikaraṇaśamathair dharmair dāpayiṣyāmaḥ śamayiṣyāmo vyupaśamayiṣyāmo dharmavinaye śāstuḥ śāsane /
 
 uddiṣṭā me āyuṣmantaḥ saptādhikaraṇaśamathā dharmāḥ /
 
@@ -657,13 +653,13 @@ cakṣuṣmān viṣamāṇīva vidyamāne parākrame /
 paṇḍito jīvaloke 'smin pāpāni parivarjayet // 2
 
 anopavādī nopaghātī prātimokṣe ca saṃvaraḥ {B: anupavādo 'nupaghātaḥ} /  
-mātrajñatā ca bhakte 'smin prāntaṃ ca śayanāsanam*  
-adhicitte samāyoga etad buddhānuśāsanam* // 3
+mātrajñatā ca bhakte 'smin prāntaṃ ca śayanāsanam\*  
+adhicitte samāyoga etad buddhānuśāsanam\* // 3
 
-yathāpi bhramaraḥ puṣpād varṇagandhāv aheṭhayan* [yathā hi] /  
-ḍayate rasam ādāya evaṃ grāme muniś caret* // 4
+yathāpi bhramaraḥ puṣpād varṇagandhāv aheṭhayan\* [yathā hi] /  
+ḍayate rasam ādāya evaṃ grāme muniś caret\* // 4
 
-na pareṣāṃ vilomāni na pareṣāṃ kṛtākṛtam* /  
+na pareṣāṃ vilomāni na pareṣāṃ kṛtākṛtam\* /  
 ātmanas tu samīkṣeta samāni viṣamāṇi ca // 5
 
 adhicetasi mā pramādyato munino maunapadeṣu śikṣataḥ {B:prāmodyato; maunipadeṣu} /  
@@ -673,23 +669,23 @@ dadataḥ puṇyaṃ pravardhate vairaṃ saṃyamato na cīyate /
 kuśalī prajahāti pāpakaṃ kleśānāṃ kṣayatas tu nirvṛtiḥ {B: kṣayitas} // 7
 
 sarvapāpasyākaraṇaṃ kuśalasyopasaṃpadā /  
-svacittaparidamanam etad buddhānuśāsanam* // 8
+svacittaparidamanam etad buddhānuśāsanam\* // 8
 
 kāyena saṃvaraḥ sādhu sādhu vācātha saṃvaraḥ {B: vācā ca} /  
 manasā saṃvaraḥ sādhu sādhu sarvatra saṃvaraḥ /  
 sarvatra saṃvṛto bhikṣuḥ sarvaduḥkhāt pramucyate // 9
 
-vācānurakṣī manasā susaṃvṛtaḥ kāyena caivākuśalaṃ na kuryāt* /  
-etāṃs trīn karmapathān viśodhya nārāgayen mārgam ṛṣipraveditam* // 10
+vācānurakṣī manasā susaṃvṛtaḥ kāyena caivākuśalaṃ na kuryāt\* /  
+etāṃs trīn karmapathān viśodhya nārāgayen mārgam ṛṣipraveditam\* // 10
 
 buddho vipaśyī ca śikhī ca viśvabhu krakutsundaḥ kanakamuniś ca kāśyapaḥ {B: krakutsandaḥ} /  
 anuttaraḥ śākyamuniś ca gautamo devātidevo naradamyasārathiḥ // 11
 
 saptānāṃ buddhavīrāṇāṃ lokanāthāgratāyināṃ /  
-uddiṣṭaḥ prātimokṣo 'yaṃ vistareṇa yaśasvinām* // 12
+uddiṣṭaḥ prātimokṣo 'yaṃ vistareṇa yaśasvinām\* // 12
 
 asmin sagauravā buddhā buddhānāṃ śrāvakāś ca ye /  
-asmin sagauravā bhūtvā prāpnumadhvam asaṃskṛtam* {B: prāptamadhvam} // 13
+asmin sagauravā bhūtvā prāpnumadhvam asaṃskṛtam\* {B: prāptamadhvam} // 13
 
 ārabhadhvaṃ niṣkrāmata yujyadhvaṃ buddhaśāsane /  
 dhunīta mṛtyunaḥ sainyaṃ naḍāgāram iva kuñjaraḥ // 14

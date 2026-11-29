@@ -3,6 +3,7 @@ title: Bhāvaprakāśa
 category: Sastra / Ayurveda, alchemy etc.
 section: Sastra / Ayurveda, alchemy etc.
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_bhAvamizra-bhAvaprakAza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhAvamizra-bhAvaprakAza.xml
@@ -13,8 +14,7 @@ contributors:
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Āyurveda
 ---
@@ -43,6 +43,7 @@ harītakyabhayā pathyā kāyasthā pūtanāmṛtā /
 haimavatyavyathā cāpi cetakī śreyasī śivā // 6
 
 vayaḥsthā vijayā cāpi jīvantī rohiṇīti ca // 7
+
 vijayā rohiṇī caiva pūtanā cāmṛtābhayā /  
 jīvantī cetakī ceti pathyāyāḥ sapta jātayaḥ // 8
 
@@ -95,6 +96,7 @@ svādutiktakaṣāyatvāt pittahṛt kaphahṛttu sā /
 kaṭutiktakaṣāyatvād amlatvādvātahṛcchivā // 24
 
 pittakṛt kaṭukāmlatvād vātakṛnna kathaṃ śivā // 25
+
 prabhāvād doṣahantṛtvaṃ siddhaṃ yattatprakāśyate /  
 hetubhiḥ śiṣyabodhārthaṃ nāpūrvaṃ kriyate'dhunā // 26
 
@@ -138,6 +140,7 @@ vibhītamajjā tṛṭchardikaphavātaharo laghuḥ /
 kaṣāyo madakṛccātha dhātrīmajjāpi tadguṇaḥ // 38
 
 triṣvāmalakamākhyātaṃ dhātrī tiṣyaphalāmṛtā // 39
+
 harītakīsamaṃ dhātrīphalaṃ kiṃtu viśeṣataḥ /  
 raktapittapramehaghnaṃ paraṃ vṛṣyaṃ rasāyanam // 40
 
@@ -200,6 +203,7 @@ kāsājīrṇāruciśvāsahṛtpāṇḍukṛmiroganut /
 dviguṇaḥ pippalīcūrṇād guḍo'tra bhiṣajāṃ mataḥ // 59
 
 maricaṃ vellajaṃ kṛṣṇamūṣaṇaṃ dharmapattanam // 60
+
 maricaṃ kaṭukaṃ tīkṣṇaṃ dīpanaṃ kaphavātajit /  
 uṣṇaṃ pittakaraṃ rūkṣaṃ śvāsaśūlakṛmīnharet // 61
 
@@ -247,6 +251,7 @@ pañcakolaṃ samaricaṃ ṣaḍūṣaṇamudāhṛtam /
 pañcakolaguṇaṃ tattu rūkṣamuṣṇaṃ viṣāpaham // 75
 
 yavānikogragandhā ca brahmadarbhājamodikā // 76
+
 saivoktā dīpyakā dīpyā tathā syād yavasāhvayā /  
 yavānī pācanī rucyā tīkṣṇoṣṇā kaṭukā laghuḥ // 77
 
@@ -264,6 +269,7 @@ pārasīkayavānī tu yavānīsadṛśī guṇaiḥ /
 viśeṣātpācanī rucyā grāhiṇī mādinī guruḥ // 81
 
 jīrako jaraṇo'jājī kaṇā syāddīrghajīrakaḥ // 82
+
 kṛṣṇajīraḥ sugandhaśca tathaivodgāraśodhanaḥ /  
 kālājājī tu suṣavī kālikā copakālikā // 83
 
@@ -320,6 +326,7 @@ taccūrṇaṃ bhakṣitaṃ nityaṃ nihanti pavanāmayam /
 ajīrṇaṃ śūlamādhmānaṃ pārśvaśūlaṃ kaṭivyathām // 100
 
 sahasravedhi jatukaṃ vāhlīkaṃ hiṅgu rāmaṭham // 101
+
 hiṅgūṣṇaṃ pācanaṃ rucyaṃ tīkṣṇaṃ vātabalāsanut /  
 śūlagulmodarānāhakṛmighnaṃ pittavardhanam // 102
 
@@ -337,6 +344,7 @@ sugandhāpyugragandhā ca viśeṣātkaphakāsanut /
 susvaratvakarī rucyā hṛtkaṇṭhamukhaśodhinī // 106
 
 sthūlagranthiḥ sugandhā syāttato hīnaguṇā smṛtā // 107
+
 dvīpāntaravacā kiṃcit tiktoṣṇā vahnidīptikṛt /  
 vibandhādhmānaśūlaghnī śakṛnmūtraviśodhinī // 108
 
@@ -357,6 +365,7 @@ viḍaṅgaṃ kaṭu tīkṣṇoṣṇaṃ rūkṣaṃ vahnikaraṃ laghu /
 śūlādhmānodaraśleṣmakṛmivātavibandhanut // 113
 
 tumburuḥ saurabhaḥ sauro vanajaḥ sānujo 'ndhakaḥ // 114
+
 tumburu prathitaṃ tiktaṃ kaṭupāke'pi tatkaṭu /  
 rūkṣoṣṇaṃ dīpanaṃ tīkṣṇaṃ rucyaṃ laghu vidāhi ca // 115
 
@@ -371,6 +380,7 @@ tṛṣṇākāsajvaraśvāsakṣayapittāsrakāmalāḥ /
 haretkuṣṭhaṃ vraṇaṃ pāṇḍuṃ kaṣāyā vātakṛcchrajit // 118
 
 samudraphenaḥ phenaśca ḍiṇḍīro 'bdhikaphas tathā // 119
+
 samudraphenaścakṣuṣyo lekhanaḥ śītalaśca saḥ /  
 kaṣāyo viṣapittaghnaḥ karṇarukkaphahṛt saraḥ // 120
 
@@ -391,6 +401,7 @@ jīvako madhuraḥ śṛṅgo hrasvāṅgaḥ kūrcaśīrṣakaḥ // 124
 jīvakarṣabhakau balyau śītau śukrakaphapradau // 125
 
 madhurau pittadāhāsrakārśyavātakṣayāpahau // 126
+
 mahāmedābhidhaḥ kando moraṅgādau prajāyate /  
 mahāmedā khanīmedā syād ityuktaṃ munīśvaraiḥ // 127
 
@@ -407,6 +418,7 @@ medāyugaṃ guru svādu vṛṣyaṃ stanyakaphāvaham /
 bṛṃhaṇaṃ śītalaṃ pittaraktavātajvarapraṇut // 131
 
 jāyate kṣīrakākolī mahāmedodbhavasthale // 132
+
 yatra syāt kṣīrakākolī kākolī atra jāyate /  
 pīvarīsadṛśaḥ kandaḥ sakṣīraḥ priyagandhavān // 133
 
@@ -441,8 +453,8 @@ rājñāmapyaṣṭavargastu yato'yam atidurlabhaḥ /
 tasmādasya pratinidhiṃ gṛhṇīyāttadguṇaṃ bhiṣak /  
 mukhyasadṛśaḥ pratinidhiḥ // 143
 
-medājīvakakākolyṛddhidvaṃdve 'pi cāsati /  
-varīvidāryaśvagandhāvārāhīś ca kramātkṣipet /  
+medājīvakakākolyṛddhidvaṃdve 'pi cāsati / varīvidāryaśvagandhāvārāhīś ca kramātkṣipet /
+
 medāmahāmedāsthāne śatāvarīmūlam /  
 jīvakarṣabhakasthāne vidārīmūlam /  
 kākolīkṣīrakākolīsthāne aśvagandhāmūlam /  
@@ -847,6 +859,7 @@ candanaṃ śītalaṃ rūkṣaṃ tiktam āhlādanaṃ laghu /
 śramaśoṣaviṣaśleṣmatṛṣṇāpittāsradāhanut // 13
 
 kālīyakaṃ tu kālīyaṃ pītābhaṃ haricandanam // 14
+
 haripriyaṃ kālasāraṃ tathā kālānusāryakam /  
 kālīyakaṃ raktaguṇaṃ viśeṣād vyaṅganāśanam // 15
 
@@ -930,6 +943,7 @@ mādhuryācchamayedvātaṃ kaṣāyatvācca pittahā /
 tiktatvātkaphajittena gugguluḥ sarvadoṣahā // 41
 
 sa navo bṛṃhaṇo vṛṣyaḥ purāṇas tv atilekhanaḥ // 42
+
 snigdhaḥ kāñcanasaṃkāśaḥ pakvajambūphalopamaḥ /  
 nūtano gugguluḥ proktaḥ sugandhiryastu picchilaḥ // 43
 
@@ -953,6 +967,7 @@ doṣāsrasvedavīsarpajvaravraṇavipādikāḥ /
 grahabhagnāgnidagdhāṃśca śūlātīsāranāśanaḥ // 49
 
 kundurustu mukundaḥ syātsugandhaḥ kunda ityapi // 50
+
 kundurur madhurastiktas tīkṣṇas tvacyaḥ kaṭurharet /  
 jvarasvedagrahālakṣmīmukharogakaphānilān // 51
 
@@ -970,6 +985,7 @@ nihanti mukhavairasyaṃ maladaurgandhyakṛṣṇatāḥ /
 kṛmikāsavamiśvāsaśoṣapīnasahṛdrujaḥ // 55
 
 jātīphalasya tvak proktā jātīpattrī bhiṣagvaraiḥ // 56
+
 jātīpattrī laghuḥ svāduḥ kaṭūṣṇā rucivarṇakṛt /  
 kaphakāsavamiśvāsatṛṣṇākṛmiviṣāpahā // 57
 
@@ -981,6 +997,7 @@ tṛṣṇāṃ chardiṃ tathādhmānaṃ śūlamāśu vināśayet /
 kāsaṃ śvāsaṃ ca hikkāṃ ca kṣayaṃ kṣapayati dhruvam // 59
 
 elā sthūlā ca bahulā pṛthvīkā tripuṭāpi ca // 60
+
 bhadrailā bṛhadelā ca candrabālā ca niṣkuṭiḥ /  
 sthūlailā kaṭukā pāke rase cānalakṛllaghuḥ // 61
 
@@ -998,6 +1015,7 @@ pittalaṃ kaphavātaghnaṃ kaṇḍvāmārucināśanam /
 hṛdvastirogavātārśaḥkṛmipīnasaśukrahṛt // 65
 
 tvaksvādvī tu tanutvaksyāttathā dārusitā matā // 66
+
 uktā dārusitā svādvī tiktā cānilapittahṛt /  
 surabhiḥ śukralā varṇyā mukhaśoṣatṛṣāpahā // 67
 
@@ -1009,6 +1027,7 @@ nāgapuṣpaḥ smṛto nāgaḥ kesaro nāgakesaraḥ /
 cāmpeyo nāgakiñjalkaḥ kathitaḥ kāñcanāhvayaḥ // 69
 
 nāgapuṣpaṃ kaṣāyoṣṇaṃ rūkṣaṃ laghvāmapāvanam // 70
+
 jvarakaṇḍūtṛṣāsvedacchardihṛllāsanāśanam /  
 daurgandhyakuṣṭhavīsarpakaphapittaviṣāpaham // 71
 
@@ -1038,6 +1057,7 @@ gorocanā himā tiktā varṇyā maṅgalakāntidā /
 viṣālakṣmīgrahonmādagarbhasrāvakṣatāsrahṛt // 79
 
 nakhaṃ vyāghranakhaṃ vyāghrāyudhaṃ taccakrakārakam // 80
+
 nakhaṃ svalpaṃ nakhī proktā hanuhaṭṭavilāsinī /  
 nakhadravyaṃ grahaśleṣmāvātāsrajvarakuṣṭhahṛt // 81
 
@@ -1058,6 +1078,7 @@ vīraṇasya tu mūlaṃ syāduśīraṃ naladaṃ ca tat /
 amṛṇālaṃ ca sevyaṃ ca samagandhikam ityapi // 86
 
 uśīraṃ pācanaṃ śītaṃ stambhanaṃ laghu tiktakam // 87
+
 madhuraṃ jvarahṛd vāntimadanut kaphapittahṛt /  
 tṛṣṇāsraviṣavīsarpadāhakṛcchravraṇāpaham // 88
 
@@ -1066,6 +1087,7 @@ māṃsī tiktā kaṣāyā ca medhyā kāntibalapradā /
 svādvī himā tridoṣāsradāhavīsarpakuṣṭhanut // 89
 
 śaileyaṃ tu śilāpuṣpaṃ vṛddhaṃ kālānusāryakam // 90
+
 śaileyaṃ śītalaṃ hṛdyaṃ kaphapittaharaṃ laghu /  
 kaṇḍūkuṣṭhāśmarīdāhaviṣahṛd gudaraktahṛt // 91
 
@@ -1086,6 +1108,7 @@ sugandhiḥ kaṭupākaḥ syāt kuṣṭhārśovraṇakāsanut /
 uṣṇo laghur harecchvāsaṃ gulmavātakaphakrimīn // 96
 
 murā gandhakuṭī daityā surabhiḥ śālaparṇikā // 97
+
 murā tiktā himā svādvī laghvī pittānilāpahā /  
 jvarāsṛgbhūtarakṣoghnī kuṣṭhakāsavināśinī // 98
 
@@ -1097,6 +1120,7 @@ tiktā tīkṣṇā ca kaṭukānuṣṇāsyamalanāśinī /
 śothakāsavraṇaśvāsaśūlasidhmagrahāpahā // 100
 
 priyaṅguḥ phalinī kāntā latā ca mahilāhvayā // 101
+
 gundrā gandhaphalā śyāmā viṣvaksenāṅganāpriyā /  
 priyaṅguḥ śītalā tiktā tuvarānilapittahṛt // 102
 
@@ -1123,6 +1147,7 @@ sthauṇeyakaṃ barhibarhaṃ śukabarhaṃ ca kukkuram /
 śīrṇaromaśukaṃ cāpi śukapuṣpaṃ śukacchadam // 109
 
 sthauṇeyakaṃ kaṭu svādu tiktaṃ snigdhaṃ tridoṣanut // 110
+
 medhāśukrakaraṃ rucyaṃ rakṣoghnaṃ jvarajantujit /  
 hanti kuṣṭhāsratṛḍdāhadaurgandhyatilakālakān // 111
 
@@ -1138,6 +1163,7 @@ tālīśaṃ laghu tīkṣṇoṣṇaṃ śvāsakāsakaphānilān /
 nihanty arucigulmāmavahnimāndyakṣayāmayān // 114
 
 kaṅkolaṃ kolaṃ proktaṃ cātha kośaphalaṃ smṛtam // 115
+
 kaṅkolaṃ laghu tīkṣṇoṣṇaṃ tiktaṃ hṛdyaṃ rucipradam /  
 āsyadaurgandhyahṛdrogakaphavātāmayāndhyahṛt // 116
 
@@ -1161,6 +1187,7 @@ kuṭannaṭaṃ dāsapuraṃ bāleyaṃ paripelavam /
 plavagopuragonardakaivartīmustakāni ca // 122
 
 mustāvat pelavapuṭaṃ śukābhaṃ syād vitunnakam // 123
+
 vitunnakaṃ himaṃ tiktaṃ kaṣāyaṃ kaṭu kāntidam /  
 kaphapittāsravīsarpakuṣṭhakaṇḍūviṣapraṇut // 124
 
@@ -1268,6 +1295,7 @@ dīrghavṛnto 'raluścāpi pṛthuśimbaḥ kaṭaṃbharaḥ /
 grāhī tikto'nilaśleṣmapittakāsapraṇāśanaḥ // 26
 
 ṭuṇṭukasya phalaṃ bālaṃ rūkṣaṃ vātakaphāpaham // 27
+
 hṛdyaṃ kaṣāyaṃ madhuraṃ rocanaṃ laghu dīpanam /  
 gulmārśaḥkṛmihṛtprauḍhaṃ guru vātaprakopaṇam // 28
 
@@ -1281,6 +1309,7 @@ madhuraṃ śvāsakāsaghnamuṣṇaṃ laghvagnidīpanam // 30
 vidārigandhā dīrghāṅgī dīrghapattrāṃśumatyapi // 31
 
 śāliparṇī guruśchardijvaraśvāsātisārajit // 32
+
 śoṣadoṣatrayaharī bṛṃhaṇyuktā rasāyanī /  
 tiktā viṣaharī svāduḥ kṣatakāsakrimipraṇut // 33
 
@@ -1304,6 +1333,7 @@ kaṇṭālikā kaṇṭakinī dhāvanī bṛhatī tathā // 38
 garbhadā candramā candrī candrapuṣpā priyaṃkarī // 39
 
 kaṇṭakārī sarā tiktā kaṭukā dīpanī laghuḥ // 40
+
 rūkṣoṣṇā pācanī kāsaśvāsajvarakaphānilān /  
 nihanti pīnasaṃ pārśvapīḍākṛmihṛdāmayān // 41
 
@@ -1312,6 +1342,7 @@ tayoḥ phalaṃ kaṭu rase pāke ca kaṭukaṃ bhavet /
 hanyātkaphamarutkaṇḍūkāsamedaḥkrimijvarān // 42
 
 tadvat proktā sitā kṣudrā viśeṣād garbhakāriṇī // 43
+
 gokṣuraḥ kṣurako'pi syāt trikaṇṭaḥ svādukaṇṭakaḥ /  
 gokaṇṭako gokṣurako vanaśṛṅgāṭa ityapi // 44
 
@@ -1338,6 +1369,7 @@ jīvantī śītalā svāduḥ snigdhā doṣatrayāpahā /
 rasāyanī balakarī cakṣuṣyā grāhiṇī laghuḥ // 51
 
 mudgaparṇī kākaparṇī sūryaparṇy alpikā sahā // 52
+
 kākamudgā ca sā proktā tathā mārjāragandhikā /  
 mudgaparṇī himā rūkṣā tiktā svāduśca śukralā // 53
 

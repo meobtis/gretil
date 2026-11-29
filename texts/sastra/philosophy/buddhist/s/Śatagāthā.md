@@ -3,19 +3,18 @@ title: Śatagāthā
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_vararuci-zatagAthA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vararuci-zatagAthA.xml
 author: Vararuci
-source_edition: 'Losang Norbu Shastri: Śatagāthā. Sarnath : Central Institute of Higher
-  Tibetan Studies, 2001, pp. 59-158.'
+source_edition: 'Losang Norbu Shastri: Śatagāthā. Sarnath : Central Institute of Higher Tibetan Studies, 2001, pp. 59-158.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -37,6 +36,7 @@ guṇini guṇajño ramate nāguṇaśīlasya guṇini paritoṣaḥ /
 alireti vanātkamalaṃ na dardurasya tannivāso 'pi // 4 //
 
 guṇiṣu durlabhā āḍhayā āḍhayeṣu guṇinastathā // 5 //
+
 aneke santi bhūbhāgā ratnavantastu durlabhāḥ /  
 durlabhāḥ praṇināṃ santi mātṛpitṛyutastu ca // 6 //
 
@@ -69,7 +69,8 @@ yadudeti vinā sūrya tejasvi tanna jāyate /
 sūryodayo varaṃ cāsti hyanyeṣāmudayena kim // 15 //
 
 kusumastabakasyeva dve gatī tu mahātmanām /  
-mūdhni vā sarvalokasya śīryate vana eva vā // 16 /  
+mūdhni vā sarvalokasya śīryate vana eva vā // 16 /
+
 vāṇi kaṭhorā bhaṇitā hi duṣṭairyā sarparūpā sujanān hinasti /  
 te bheṣajaṃ kṣāntimayaṃ ca prajñāṃ saṃsevya cintārahitā bhavanti // 17 //
 
@@ -139,8 +140,7 @@ kāmaṃ hi na bhavedindro himājjīvati tittariḥ // 38 //
 mayūra ! grīṣmasya tu tāpayukta āśāyutaḥ khasya jale bhavestvam /  
 kaṇṭhantu no nāmaya gauraveṇa nīre taḍāgasya tu dūṣitasya // 39 //
 
-siṃho balī hariṇaraktapāmāṃsabhojī saṃvatsareṇa kurute ratimekavāram /  
-yo gardabhaḥ khalu rajaḥkaṇamātrabhojī kāmī bhavedanudinaṃ vada ko 'tra hetuḥ // 40 // sarpāḥ pibanti pavanaṃ na ca durbalāste śuṣkaistṛṇairvanagajā balino bhavanti / kandaiḥ phalairmunivarā gamayanti kālam saṃtoṣa eva puruṣasya paraṃ nidhānam // 41 //
+siṃho balī hariṇaraktapāmāṃsabhojī saṃvatsareṇa kurute ratimekavāram / yo gardabhaḥ khalu rajaḥkaṇamātrabhojī kāmī bhavedanudinaṃ vada ko 'tra hetuḥ // 40 // sarpāḥ pibanti pavanaṃ na ca durbalāste śuṣkaistṛṇairvanagajā balino bhavanti / kandaiḥ phalairmunivarā gamayanti kālam saṃtoṣa eva puruṣasya paraṃ nidhānam // 41 //
 
 sa śobhate puṣpitapuṣpavacca sumaṇḍitaṃ yasya mukhaṃ suvarṇaiḥ /  
 anakṣaraṃ yasya mukhaṃ bhavecvet tannetravaktre bhubi chidravacca // 42 //

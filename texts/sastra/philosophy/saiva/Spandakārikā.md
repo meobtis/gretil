@@ -3,6 +3,7 @@ title: Spandakārikā
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_vasugupta-spandakArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasugupta-spandakArikA.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: Marino Faliero'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---
@@ -122,9 +122,7 @@ iyaṃ nirvāṇa-dīkṣā ca śivasadbhāvadāyini || 7 ||
 
 tṛtīyo niḥṣyandaḥ
 
-yathecchābhyarthito dhātā jāgrato 'rthān hṛdi sthitān
-
-somasūryodayaṃ kṛtvā sampādayati dehinaḥ || 1 |
+yathecchābhyarthito dhātā jāgrato 'rthān hṛdi sthitān somasūryodayaṃ kṛtvā sampādayati dehinaḥ || 1 |
 
 tathā svapne 'py abhīṣṭārthān praṇayasyānatikramāt |  
 nityaṃ sphuṭataraṃ madhye sthito 'vaśyaṃ prakāśayet || 2 ||
@@ -188,4 +186,6 @@ vande vicitrārthapadāṃ citrāṃ tāṃ gurubhāratīm || 1 ||
 labdhvāpy alabhyam etaj jñānadhanaṃ hṛdguhāntakṛtanihiteḥ |  
 vasuguptavac chivāya hi bhavati sadā sarvalokasya || 2 ||
 
- *(Gandharva-nagaram / DSO Sanskrit Archive)*
+[^1]
+
+[^1]: Gandharva-nagaram / DSO Sanskrit Archive

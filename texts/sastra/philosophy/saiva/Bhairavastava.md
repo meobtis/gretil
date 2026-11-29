@@ -3,6 +3,7 @@ title: Bhairavastava
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_abhinavagupta-bhairavastava
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhinavagupta-bhairavastava.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: Marino Faliero'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---
@@ -21,37 +21,39 @@ keywords:
 # Bhairavastava
 
 vyāptacarācarabhāvaviśeṣaṃ cinmayam ekam anantam anādim |  
-bhairavanātham anāthaśaraṇyaṃ tvanmayacittatayā hṛdi vande ||
+bhairavanātham anāthaśaraṇyaṃ tvanmayacittatayā hṛdi vande || 1 ||
 
 tvanmayam etad aśeṣam idānīṃ bhāti mama tvadanugrahaśaktyā |  
-tvaṃ ca maheśa sadaiva mamātmā svātmamayaṃ mama tena samastam ||
+tvaṃ ca maheśa sadaiva mamātmā svātmamayaṃ mama tena samastam || 2 ||
 
 svātmani viśvagaye tvayi nāthe tena na saṃsṛtibhītikathāsti |  
-satsv api durdharaduḥkhavimohatrāsavidhāyiṣu karmagaṇeṣu ||
+satsv api durdharaduḥkhavimohatrāsavidhāyiṣu karmagaṇeṣu || 3 ||
 
 antaka māṃ prati mā dṛśam enāṃ krodhakarālatamāṃ vinidhehi |  
-śaṅkarasevanacintanadhīro bhīṣaṇabhairavaśaktimayo 'smi ||
+śaṅkarasevanacintanadhīro bhīṣaṇabhairavaśaktimayo 'smi || 4 ||
 
 itthaṃ upoḍhabhavanmayasaṃviddīdhitidāritabhūritamisraḥ |  
-mṛtyuyamāntakakarmapiśācair nātha namo 'stu na jātu bibhemi ||
+mṛtyuyamāntakakarmapiśācair nātha namo 'stu na jātu bibhemi || 5 ||
 
 proditasatyavibodhamarīciprekṣitaviśvapadārthasatattvaḥ |  
-bhāvaparāmṛtanirbharapūrṇe tvayy aham ātmani nirvṛtim emi ||
+bhāvaparāmṛtanirbharapūrṇe tvayy aham ātmani nirvṛtim emi || 6 ||
 
 mānasagocaram eti yadaiva kleśadaśā 'tanutāpavidhātrī [1] |  
-nātha tadaiva mama tvadabhedastotraparāmṛtavṛṣṭir udeti ||
+nātha tadaiva mama tvadabhedastotraparāmṛtavṛṣṭir udeti || 7 ||
 
 śaṅkara satyam idaṃ vratadānasnānatapo bhavatāpavidāri |  
-tāvakaśāstraparāmṛtacintā syandati cetasi nirvṛtidhārām ||
+tāvakaśāstraparāmṛtacintā syandati cetasi nirvṛtidhārām || 8 ||
 
 nṛtyati gāyati hṛṣyati gāḍhaṃ saṃvid iyaṃ mama bhairavanātha |  
-tvāṃ priyam āpya sudarśanam ekaṃ durlabham anyajanaiḥ samayajñam ||
+tvāṃ priyam āpya sudarśanam ekaṃ durlabham anyajanaiḥ samayajñam || 9 ||
 
 vasurasapauṣe kṛṣṇadaśamyām abhinavaguptaḥ stavam imam akarot |  
 yena vibhur bhavamarusantāpaṃ śamayati janasya jhaṭiti dayāluḥ ||
 
-samāptam stavam idam abhinavākhyam padyanavakam ||
+samāptam stavam idam abhinavākhyam padyanavakam ||[^1]
 
- *([1] var. : tanutām avidhāya)* 
+[^2]
 
- *(Gandharva-nagaram / DSO Sanskrit Archive)*
+[^1]: [1] var. : tanutām avidhāya
+
+[^2]: Gandharva-nagaram / DSO Sanskrit Archive

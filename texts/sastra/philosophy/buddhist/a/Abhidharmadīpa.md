@@ -3,19 +3,18 @@ title: Abhidharmadīpa
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_vimalamitra-abhidharmadIpa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa.xml
 author: Vimalamitra
-source_edition: 'P.S. Jaini: Abhidharmadīpa with Vibhāṣāprabhāvṛtti, Patna 1959 (Tibetan
-  Sanskrit Works Series, 4).'
+source_edition: 'P.S. Jaini: Abhidharmadīpa with Vibhāṣāprabhāvṛtti, Patna 1959 (Tibetan Sanskrit Works Series, 4).'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -23,1768 +22,1780 @@ keywords:
 # Abhidharmadīpa
 
 yo duḥkhahetuvyupaśāntimārgaṃ pradarśayāmāsa narāmarebhyaḥ /  
-taṃ satpathajñaṃ praṇipatya buddhaṃ śāstraṃ kariṣyāmyabhidharmadīpam // Abhidh-d_1 //
+taṃ satpathajñaṃ praṇipatya buddhaṃ śāstraṃ kariṣyāmyabhidharmadīpam // 1 //
 
 sattvādyananyathābhāve vyaktābhāvaḥ prasajyate /  
-tadvikārādvikāritvaṃ prakṛtestadabhedataḥ // Abhidh-d_2 //
+tadvikārādvikāritvaṃ prakṛtestadabhedataḥ // 2 //
 
 na karma svakatotsargāt jñavyaktātmakatā malāḥ /  
-prākpakṣe muktyabhāvaśca dvitīye 'nye 'pyupaplavāḥ // Abhidh-d_3 //
+prākpakṣe muktyabhāvaśca dvitīye 'nye 'pyupaplavāḥ // 3 //
 
 rūpaskandho hi netrādyā daśāyatanadhātavaḥ /  
-dharmasaṃjñe trayaskandhāḥ sāvijñaptirdhruvatrayāḥ // Abhidh-d_4 //
+dharmasaṃjñe trayaskandhāḥ sāvijñaptirdhruvatrayāḥ // 4 //
 
 manaḥsaṃjñakamanyo 'pi saptavijñānadhātavaḥ /  
-āyadvāraṃ hyāyatanaṃ dhāturgotraṃ nirucyate // Abhidh-d_5 //
+āyadvāraṃ hyāyatanaṃ dhāturgotraṃ nirucyate // 5 //
 
 yogarūpyānukūlyāderdvādaśāyatanīṃ muniḥ /  
-buddhyādyekatvadhīhānyai dhātūṃścāṣṭādaśoktavān // Abhidh-d_6 //
+buddhyādyekatvadhīhānyai dhātūṃścāṣṭādaśoktavān // 6 //
 
 ṣaṇṇāmanyo nyatantratvātkāraṇaṃ yaddhi tanmanaḥ /  
-rūpyarūpāśrayāstitvātpañcānāṃ rūpyudāhṛtaḥ // Abhidh-d_7 //
+rūpyarūpāśrayāstitvātpañcānāṃ rūpyudāhṛtaḥ // 7 //
 
 skandhāyatanadhātūnāṃ svātmanā saṃgrahaḥ smṛtaḥ /  
-svātmanā nityamaviyogāt samatvaṃ cittacaitasām // Abhidh-d_8 //
+svātmanā nityamaviyogāt samatvaṃ cittacaitasām // 8 //
 
 tadākhyā ye 'nyasūtroktāsteṣāmeṣveva saṃgraham /  
-brūyācchāstranayābhijño buddhyāpekṣya svalakṣaṇam // Abhidh-d_9 //
+brūyācchāstranayābhijño buddhyāpekṣya svalakṣaṇam // 9 //
 
 anyonyasaṃgraho jñeyaḥ skandhādīnāṃ yathāyatham /  
-nādhvasvapatanādibhyo nityānāṃ skandhasaṃgrahaḥ // Abhidh-d_10 //
+nādhvasvapatanādibhyo nityānāṃ skandhasaṃgrahaḥ // 10 //
 
 dharmaskandhasahastrāṇāmaśīterapi saṃgrahaḥ /  
-jñeyo 'vataraṇeṣveva taiḥ sanmārgāvatāraṇāt // Abhidh-d_11 //
+jñeyo 'vataraṇeṣveva taiḥ sanmārgāvatāraṇāt // 11 //
 
 dharmaskandhapramāṇaṃ tu satyāderekaśaḥ kathā /  
-tatsatattvaṃ tu keṣāñcidvāṅnāmāpīṣyate paraiḥ // Abhidh-d_12 //
+tatsatattvaṃ tu keṣāñcidvāṅnāmāpīṣyate paraiḥ // 12 //
 
 sattvaprajñaptyupādānaṃ maulaṃ ṣaḍdhātavo matāḥ /  
-proktāstadbhedato yasmādasmimāno nivartate // Abhidh-d_13 //
+proktāstadbhedato yasmādasmimāno nivartate // 13 //
 
 kliṣṭameva hi vijñānaṃ draṣṭavyaṃ janmani śrayāt /  
-khadhātuḥ pṛthagākāśādrūpāyatanasaṃgrahāt // Abhidh-d_14 //
+khadhātuḥ pṛthagākāśādrūpāyatanasaṃgrahāt // 14 //
 
 nabhaḥ khalu nabho dhātorāsanno hetureṣa tu /  
-bhūtānāṃ tāni tajjasya rūpasyaitattu cetasaḥ // Abhidh-d_15 //
+bhūtānāṃ tāni tajjasya rūpasyaitattu cetasaḥ // 15 //
 
 pratyakṣavṛttiryattatprāgaprāptagrāhyato 'pi yat /  
-tato 'pi yaddavīyo 'rthaṃ paṭiṣṭhamitarādapi // Abhidh-d_16 //
+tato 'pi yaddavīyo 'rthaṃ paṭiṣṭhamitarādapi // 16 //
 
 sanidarśana ādyārthaḥ mūrtāḥ sapratighā daśa /  
-anyatra rūpaśabdābhyāṃ ta evāvyākṛtā matāḥ // Abhidh-d_17 //
+anyatra rūpaśabdābhyāṃ ta evāvyākṛtā matāḥ // 17 //
 
 śeṣāstridhā iha sarve 'pi rūpadhātau caturdaśa /  
-rasagandhau savijñānau dhātū hitvā trayontimāḥ // Abhidh-d_18 //
+rasagandhau savijñānau dhātū hitvā trayontimāḥ // 18 //
 
 sāsravānāstravā antyāstrayaḥ śeṣāstu sāsravāḥ /  
-sālambaprathamāḥ pañca sopacārāstrayastridhā // Abhidh-d_19 //
+sālambaprathamāḥ pañca sopacārāstrayastridhā // 19 //
 
 nirvikalpaguṇasvārthāḥ asmārādanirūpaṇāt /  
-manobhaumī smṛtiḥ pūrvo dvitīyo dhīrnirūpikā // Abhidh-d_20 //
+manobhaumī smṛtiḥ pūrvo dvitīyo dhīrnirūpikā // 20 //
 
 vijñānapañcakaṃ kāmeṣvekena savikalpakam /  
-tasmādanyat tribhiḥ dhyāne prathame cāsamāhitam // Abhidh-d_21 //
+tasmādanyat tribhiḥ dhyāne prathame cāsamāhitam // 21 //
 
 dvābhyāmavyagraṃ ekena cakṣuḥśrotratvagāśrayam /  
-dvābhyāṃ taduparivyagraṃ ekenaiva samāhitam // Abhidh-d_22 //
+dvābhyāṃ taduparivyagraṃ ekenaiva samāhitam // 22 //
 
 ucchinnaśubhabījasya darśanaṃ savikalpakam /  
-kuśalaṃ nāsti vijñānamanyatra pratisandhitaḥ // Abhidh-d_23 //
+kuśalaṃ nāsti vijñānamanyatra pratisandhitaḥ // 23 //
 
 kāmebhyo vītarāgasya bālasyāhānidharmiṇaḥ /  
-dvidhāpyakuśalaṃ nāsti kliṣṭaṃ cāryasya nottamam // Abhidh-d_24 //
+dvidhāpyakuśalaṃ nāsti kliṣṭaṃ cāryasya nottamam // 24 //
 
 nākliṣṭāvyākṛtaṃ kiñcidūrdhvabhūmivikalpakam /  
-kliṣṭaṃ vikalpakaṃ cāpi nāstyadhobhūmigocaram // Abhidh-d_25 //
+kliṣṭaṃ vikalpakaṃ cāpi nāstyadhobhūmigocaram // 25 //
 
 tridheha dvayamāryasya rāgiṇaḥ saśubhasya ca /  
-na śubhaṃ nāpi ca kliṣṭaṃ dvitīyādiṣu darśakam // Abhidh-d_26 //
+na śubhaṃ nāpi ca kliṣṭaṃ dvitīyādiṣu darśakam // 26 //
 
 prayogādaṅgasānnidhyātsabhāgatvācca santateḥ /  
-prāgvijñānānubhūte 'rthe cetasyutpadyate smṛtiḥ // Abhidh-d_27 //
+prāgvijñānānubhūte 'rthe cetasyutpadyate smṛtiḥ // 27 //
 
 etadviparyayāt māndyātkleśarogābhibhūtitaḥ /  
-jñātapūrveṣu vismṛtiḥ saṃprajāyate // Abhidh-d_28 //
+jñātapūrveṣu vismṛtiḥ saṃprajāyate // 28 //
 
 dṛṣṭaṃ dvitricatuḥpañcaprakāreṇāpi cetasā /  
-smaryate sattadanyaiśca nānyo 'nyaṃ vyoghadṛkkṣaye // Abhidh-d_29 //
+smaryate sattadanyaiśca nānyo 'nyaṃ vyoghadṛkkṣaye // 29 //
 
 vijñānānāṃ tu pañcānāṃ yadekenānubhūyate /  
-tatsmaryate 'pi cānyena tena khalvitarairapi // Abhidh-d_30 //
+tatsmaryate 'pi cānyena tena khalvitarairapi // 30 //
 
 dvyavyākṛtānubhūtaṃ yaccittaṃ dvādaśakādiha /  
-vyārūpyarūpanivṛteḥ smaryate 'ṣṭābhireva tat // Abhidh-d_31 //
+vyārūpyarūpanivṛteḥ smaryate 'ṣṭābhireva tat // 31 //
 
 rūpārūpyāptanivṛtaśubhābhyāṃ tu krameṇa yat /  
-kāmāptāvyākṛte hitvā smaryate daśakena tat // Abhidh-d_32 //
+kāmāptāvyākṛte hitvā smaryate daśakena tat // 32 //
 
 rūpe tvanivṛtākhyena dṛṣṭamavyākṛtena yat /  
-ārūpyāvyākṛte hitvā tadanyaiḥ smaryate punaḥ // Abhidh-d_33 //
+ārūpyāvyākṛte hitvā tadanyaiḥ smaryate punaḥ // 33 //
 
 ārūpyāvyākṛtajñātaṃ yaśceto navakena tat /  
-kāmāptāvyākṛte hitvā rūpāptānivṛtaṃ tathā // Abhidh-d_34 //
+kāmāptāvyākṛte hitvā rūpāptānivṛtaṃ tathā // 34 //
 
 cittākhyāḥ sapta sālambā dharmākhyaḥ saṃprayuktakaḥ /  
-amūrtā dhvaninā sārdhamanupāttāḥ nava dvidhā // Abhidh-d_35 //
+amūrtā dhvaninā sārdhamanupāttāḥ nava dvidhā // 35 //
 
 spṛśyaṃ dvidhā sadharmāṃśāḥ saha tā nava bhautikāḥ /  
-daśa sāvayavā mūrtāḥ ta eva daśa saṃcitāḥ // Abhidh-d_36 //
+daśa sāvayavā mūrtāḥ ta eva daśa saṃcitāḥ // 36 //
 
 rūpagandharasasparśāścchetṛcchedyātmakā matāḥ /  
-dāhakāstolakāścaite dāhyāstolyāsta eva vā // Abhidh-d_37 //
+dāhakāstolakāścaite dāhyāstolyāsta eva vā // 37 //
 
 pañca rūpīndriyātmāno vipākopacayātmakāḥ /  
-amūrtā naupacayikāḥ tridhā śeṣāḥ dhvanirdvidhā // Abhidh-d_38 //
+amūrtā naupacayikāḥ tridhā śeṣāḥ dhvanirdvidhā // 38 //
 
 cakṣustadupalabdhiśca pṛthagvā saha vāpnuyāt /  
-dvādaśādhyātmikā jñeyāḥ bāhyāṣṣaḍviṣayātmakāḥ // Abhidh-d_39 //
+dvādaśādhyātmikā jñeyāḥ bāhyāṣṣaḍviṣayātmakāḥ // 39 //
 
 trayo 'ntyāstrividhāḥ śeṣā bhāvanāpathasaṃkṣayāḥ /  
-na rūpamasti dṛggheyaṃ nākliṣṭaṃ nāvikalpakam // Abhidh-d_40 //
+na rūpamasti dṛggheyaṃ nākliṣṭaṃ nāvikalpakam // 40 //
 
 sabhāga eva dharmākhyaḥ śeṣāstūbhayathā smṛtāḥ /  
-sabhāgastatsabhāgatve svakriyābhāktu tulyate // Abhidh-d_41 //
+sabhāgastatsabhāgatve svakriyābhāktu tulyate // 41 //
 
 cakṣuḥ sadharmadhātvaṃśaṃ navadhā dṛṣṭirūcyate /  
-pāñcavijñānakī prajñā na dṛṣṭiranitīraṇāt // Abhidh-d_42 //
+pāñcavijñānakī prajñā na dṛṣṭiranitīraṇāt // 42 //
 
 sameghāmegharātryahnordṛśyaṃ cakṣuryathekṣate /  
-kliṣṭākliṣṭadṛśau tadvacchaikṣāśaiṃkṣe ca paśyataḥ // Abhidh-d_43 //
+kliṣṭākliṣṭadṛśau tadvacchaikṣāśaiṃkṣe ca paśyataḥ // 43 //
 
 cakṣuḥ paśyati vijñānaṃ vijānāti svagocaram /  
-ālocanopalabdhitvādviśeṣaḥ sumahāṃstayoḥ // Abhidh-d_44 //
+ālocanopalabdhitvādviśeṣaḥ sumahāṃstayoḥ // 44 //
 
 ekasya cakṣuṣaḥ kāryaṃ vijñānamathavā dvayoḥ /  
-aprāpyārthaṃ manaścakṣuḥ śrotraṃ ca trīṇyato 'nyathā // Abhidh-d_45 //
+aprāpyārthaṃ manaścakṣuḥ śrotraṃ ca trīṇyato 'nyathā // 45 //
 
 aprāptagrāhiṇaḥ siddhā dūrāsannasamagrahāt /  
-pradīpādiprabhāvaścet na samaṃ tatsamudbhavāt // Abhidh-d_46 //
+pradīpādiprabhāvaścet na samaṃ tatsamudbhavāt // 46 //
 
 sarvagrahaprasaṃgaścennāyaskāntādidarśanāt /  
-sarvagatvādadoṣaścennāyogāttilatailavat // Abhidh-d_47 //
+sarvagatvādadoṣaścennāyogāttilatailavat // 47 //
 
 na hyūrdhvaṃ cakṣuṣaḥ kāyo na rūpaṃ nākṣijaṃ manaḥ /  
-vijñānasya tu netrārthastau ca kāyasya savaṃtaḥ // Abhidh-d_48 //
+vijñānasya tu netrārthastau ca kāyasya savaṃtaḥ // 48 //
 
 nopariṣṭācchru teḥ kāyo na śabdo na svakaṃ manaḥ /  
-vijñānasya tu nihrādastau ca kāyasya sarvataḥ // Abhidh-d_49 //
+vijñānasya tu nihrādastau ca kāyasya sarvataḥ // 49 //
 
 trayāṇāṃ trīṇyapi svāni tanorvijñānamapyadhaḥ /  
-manastvaniyataṃ yogivaiśvarūpyaṃ pradarśitam // Abhidh-d_50 //
+manastvaniyataṃ yogivaiśvarūpyaṃ pradarśitam // 50 //
 
 sāsravānāsrāḥ skandhā ye tūpādānasaṃjñitāḥ /  
-sāsravā eva te jñeyāstatsācivyakriyādibhiḥ // Abhidh-d_51 //
+sāsravā eva te jñeyāstatsācivyakriyādibhiḥ // 51 //
 
 adhvādyāḥ skandhaparyāyāḥ dharmādyā vastunaḥ sataḥ /  
-ye tu sāsravasaṃjñāste proktā duḥkhādināmabhiḥ // Abhidh-d_52 //
+ye tu sāsravasaṃjñāste proktā duḥkhādināmabhiḥ // 52 //
 
 svātmyagocarakāryāṇāmekatvādekadhātutā /  
-cakṣurādidvibhāve 'pi dvyutpattiḥ karmatritvaśāt // Abhidh-d_53 //
+cakṣurādidvibhāve 'pi dvyutpattiḥ karmatritvaśāt // 53 //
 
 asādhāraṇavaiśiṣṭyādaiśvaryādāntaraṅgayataḥ /  
-satyapyanekahetutve vijñānaṃ tairviśeṣyate // Abhidh-d_54 //
+satyapyanekahetutve vijñānaṃ tairviśeṣyate // 54 //
 
 nityatvātkuśalatvācca nirvāṇaṃ dravyamañjasā /  
-sāradravyena tenaiko dharmākhyo dravyavānmataḥ // Abhidh-d_55 //
+sāradravyena tenaiko dharmākhyo dravyavānmataḥ // 55 //
 
 prathamaṃ nirmalaṃ cittamasābhāgyātkṣaṇaḥ smṛtaḥ /  
-tenādbhutakṣaṇenaite kṣaṇikāḥ paścimāstrayaḥ // Abhidh-d_56 //
+tenādbhutakṣaṇenaite kṣaṇikāḥ paścimāstrayaḥ // 56 //
 
 ghrāṇaṃ jihvā ca kāyaśca tulyārthagrāhyadastrayam /  
-paścimasyāśrayo 'tītaḥ pañcānāṃ taiḥ sahāpi ca // Abhidh-d_57 //
+paścimasyāśrayo 'tītaḥ pañcānāṃ taiḥ sahāpi ca // 57 //
 
 niśritya khalvanāgamyaṃ niśrayāṃścaturo 'tha vā /  
-anāsraveṇa mārgeṃṇa cakṣurdhāturnirudhyate // Abhidh-d_58 //
+anāsraveṇa mārgeṃṇa cakṣurdhāturnirudhyate // 58 //
 
 anāgamyaṃ tu niśritya gandhadhāturnirudhyate /  
-manodhāturanāgamyaṃ yadi vā saptaniśrayāt // Abhidh-d_59 //
+manodhāturanāgamyaṃ yadi vā saptaniśrayāt // 59 //
 
 anāgamyaṃ tathaivādyaṃ cakṣurvijñānasaṃjñakaḥ /  
-dharmadhātorvicitratvādyathāyogaṃ vinirdiśet // Abhidh-d_60 //
+dharmadhātorvicitratvādyathāyogaṃ vinirdiśet // 60 //
 
 cakṣurdhātuṃ hi rūpāptaṃ parijānan pṛthagjanaḥ /  
-kṛtsnādrūpamayāddhātorvairāgyamadhigacchati // Abhidh-d_61 //
+kṛtsnādrūpamayāddhātorvairāgyamadhigacchati // 61 //
 
 tasmādanuśayāndhātorekatriṃśajjahāti ca /  
-paryādatte na kiñcittu saṃyojanamasau tadā // Abhidh-d_62 //
+paryādatte na kiñcittu saṃyojanamasau tadā // 62 //
 
 rūpavairāgyamāpnoti jahātyanuśayatrayam /  
-tadā saṃyojanaṃ tvāryaḥ paryādatte na kiñcana // Abhidh-d_63 //
+tadā saṃyojanaṃ tvāryaḥ paryādatte na kiñcana // 63 //
 
 cakṣurvijñānadhātuṃ tu parijānaṃstameva ca /  
-parijānātyavaśyaṃ ca brahmalokādvirajyate // Abhidh-d_64 //
+parijānātyavaśyaṃ ca brahmalokādvirajyate // 64 //
 
 na tu saṃyojanaṃ kiñcitparyādatte tadā hyasau /  
-gandhadhātuṃ rasākhyaṃ ca parijānan pṛthagjanaḥ // Abhidh-d_65 //
+gandhadhātuṃ rasākhyaṃ ca parijānan pṛthagjanaḥ // 65 //
 
 kāmavairāgyamāpnoti dhruvaṃ hyanuśayānapi /  
-tadā jahāti ṣaṭtriṃśadvartisaṃyojanatrayam // Abhidh-d_66 //
+tadā jahāti ṣaṭtriṃśadvartisaṃyojanatrayam // 66 //
 
 āryastu kāmavairāgyaṃ karotyanuśayānapi /  
-caturaḥ parijānāti paryādatte 'pi ca trayam // Abhidh-d_67 //
+caturaḥ parijānāti paryādatte 'pi ca trayam // 67 //
 
 parijānanmanodhātumārūpyebhyo virajyate /  
-jahātyanuśayāṃstrīṃśca paryādatte trayaṃ tathā // Abhidh-d_68 //
+jahātyanuśayāṃstrīṃśca paryādatte trayaṃ tathā // 68 //
 
 parijānankhalu prīrti tāmeva prajahātyasau /  
-ābhāsvarācca vairāgyaṃ yāti hanti tu nāsravān // Abhidh-d_69 //
+ābhāsvarācca vairāgyaṃ yāti hanti tu nāsravān // 69 //
 
 parijānansukhaṃ yogī prajahāti tadeha ca /  
-śubhakṛtsnācca vairāgyaṃ yāti kleśānna hanti tu // Abhidh-d_70 //
+śubhakṛtsnācca vairāgyaṃ yāti kleśānna hanti tu // 70 //
 
 dvivijñeyāḥ guṇāḥ pañca hetuḥ sarve kṣarākṣarāḥ /  
-anyatra dharmadhātvardhācchaḍbāhyā nendriyātmakāḥ // Abhidh-d_71 //
+anyatra dharmadhātvardhācchaḍbāhyā nendriyātmakāḥ // 71 //
 
 dvāviṃśatiprakārasya kṛtsnasyendriyaparvaṇaḥ /  
-saṃkṣepeṇābhidhāsyante dharmā nirvacanādayaḥ // Abhidh-d_72 //
+saṃkṣepeṇābhidhāsyante dharmā nirvacanādayaḥ // 72 //
 
 nāmnā dvāviṃśatistāni dravyato daśa sapta ca /  
-yasmānnānyaddvayaṃ kāryātsukhādinavakatrayam // Abhidh-d_73 //
+yasmānnānyaddvayaṃ kāryātsukhādinavakatrayam // 73 //
 
 nāmasallakṣaṇābhāvāttannāmnaḥ sārthakatvataḥ /  
-trayāṇāṃ vargavṛttitve 'pyarthamabhyeṣyate paraiḥ // Abhidh-d_74 //
+trayāṇāṃ vargavṛttitve 'pyarthamabhyeṣyate paraiḥ // 74 //
 
 viśiṣṭabuddhihetutvādādhipatyaviśeṣataḥ /  
-kāyendriyādviśiṣṭatvaṃ dvayornetrendriyādivat // Abhidh-d_75 //
+kāyendriyādviśiṣṭatvaṃ dvayornetrendriyādivat // 75 //
 
 aiśvaryārtho vipaścidbhirindriyārtho 'bhidhīyate /  
-svārthavyaktiṣu pañcānāṃ caturṇāṃ tvarthayordvayoḥ // Abhidh-d_76 //
+svārthavyaktiṣu pañcānāṃ caturṇāṃ tvarthayordvayoḥ // 76 //
 
 svagocaropalabdhyādāvīśitvamapare viduḥ /  
-svārthavijñāna evānya āhuḥ paṇḍitamāninaḥ // Abhidh-d_77 //
+svārthavijñāna evānya āhuḥ paṇḍitamāninaḥ // 77 //
 
 kleśotpattau sukhādīnāṃ śraddhādīnāṃ guṇāptiṣu /  
-phalasaṃkleśasaṃbhāraviśuddhitvādanukramaḥ // Abhidh-d_78 //
+phalasaṃkleśasaṃbhāraviśuddhitvādanukramaḥ // 78 //
 
 sattvākhyā sattvavaicitryaṃ dhṛtiḥ kleśodbhavaśca yaiḥ /  
-mārgopāyaḥ phalaprāptisteṣāmindriyatā matā // Abhidh-d_79 //
+mārgopāyaḥ phalaprāptisteṣāmindriyatā matā // 79 //
 
 sparśāśrayodbhavādhārasaṃbhogatvāccaturdaśa /  
-svargāpavargahetutvāt tadanyadvendriyāṣṭakam // Abhidh-d_80 //
+svargāpavargahetutvāt tadanyadvendriyāṣṭakam // 80 //
 
 chandaṃ vīryāṅgabhūtatvāt sparśo vittyanubṛṃhaṇāt /  
-saṃjñā prajñābhibhūtatvānnendriyaṃ munirabhyadhāt // Abhidh-d_81 //
+saṃjñā prajñābhibhūtatvānnendriyaṃ munirabhyadhāt // 81 //
 
 śraddhādīnāṃ vidāṃ caiva doṣaḥ śuddhau malodaye /  
-pradhānatvānmanaskāro nendriyaṃ samudāhṛtam // Abhidh-d_82 //
+pradhānatvānmanaskāro nendriyaṃ samudāhṛtam // 82 //
 
 saṃbhāvanānukūlatvādadhimokṣo 'pi nendriyam /  
-kālāntaraphalotpādasaṃdehābhyāṃ na cetanā // Abhidh-d_83 //
+kālāntaraphalotpādasaṃdehābhyāṃ na cetanā // 83 //
 
 nāpramādo 'pyasau vīryāt, na hrīḥ prāgalbhanigrahāt /  
-nopekṣā nāpi cālobho vīryaśraddhābhibhūtitaḥ // Abhidh-d_84 //
+nopekṣā nāpi cālobho vīryaśraddhābhibhūtitaḥ // 84 //
 
 na prasrabdhirvidautkaṭyādvinindyatvācca nāsravāḥ /  
-jātyādayo na pārārthyāt niṣkriyatvānna nirvṛtiḥ // Abhidh-d_85 //
+jātyādayo na pārārthyāt niṣkriyatvānna nirvṛtiḥ // 85 //
 
 kāyasya bādhanaṃ duḥkhaṃ daurmanasyaṃ tu cetasaḥ /  
-sukhaṃ ca sumanastā ca sātaṃ śārīramānasam // Abhidh-d_86 //
+sukhaṃ ca sumanastā ca sātaṃ śārīramānasam // 86 //
 
-vaiśiṣṭyānmānasaṃ sātaṃ sukhaṃ kvacidudāhṛtam // Abhidh-d_87 //
+vaiśiṣṭyānmānasaṃ sātaṃ sukhaṃ kvacidudāhṛtam // 87 //
+
 ṣaṭsu bhūmiṣu vijñeyaṃ nīrajaskādyamindriyam /  
-tadanye nirmale tvakṣe draṣṭavye navabhūmike // Abhidh-d_88 //
+tadanye nirmale tvakṣe draṣṭavye navabhūmike // 88 //
 
 daurmanasyaṃ dvihātavyaṃ manovittitrayaṃ tridhā /  
-navābhyāsapraheyāṇi dvidhā pañca na tu trayam // Abhidh-d_89 //
+navābhyāsapraheyāṇi dvidhā pañca na tu trayam // 89 //
 
 pūrvaṃ kramodbhavaiḥ kāme vipāko labhyate dvayam /  
-anyaiḥ ṣaṭ sapta vāṣṭau vā ṣaḍ rūpe antye tu jīvitam // Abhidh-d_90 //
+anyaiḥ ṣaṭ sapta vāṣṭau vā ṣaḍ rūpe antye tu jīvitam // 90 //
 
 mriyamāṇairnirodhyante trīṇyante aṣṭau tu madhyame /  
-daśāṣṭau nava catvāri kāme pañca śubhāni vā // Abhidh-d_91 //
+daśāṣṭau nava catvāri kāme pañca śubhāni vā // 91 //
 
 ādyantalābho navabhiḥ saptāṣṭābhiśca madhyayoḥ /  
-ekādaśabhirāptistu phalasyāntyasya hānitaḥ // Abhidh-d_92 //
+ekādaśabhirāptistu phalasyāntyasya hānitaḥ // 92 //
 
-svasya dhātoḥ parijñānaṃ svavipakṣadṛśā pathā // Abhidh-d_93 //
+svasya dhātoḥ parijñānaṃ svavipakṣadṛśā pathā // 93 //
+
 kāmadhātuparijñānaṃ prāyaḥ saptabhiriṣyate /  
-samalairnirmalaistvarthairaṣṭābhirabhidhīyate // Abhidh-d_94 //
+samalairnirmalaistvarthairaṣṭābhirabhidhīyate // 94 //
 
 rūpadhātuparijñānamiṣṭaṃ daśabhirindriyaiḥ /  
-antyadhātuparijñānamekādaśabhirucyate // Abhidh-d_95 //
+antyadhātuparijñānamekādaśabhirucyate // 95 //
 
 sarvasattvāstridhātusthā upekṣāyurmano 'nvitāḥ /  
-tvakstrītvavyañjanaiḥ kāme rūpiṇaścakṣurādibhiḥ // Abhidh-d_96 //
+tvakstrītvavyañjanaiḥ kāme rūpiṇaścakṣurādibhiḥ // 96 //
 
 kāminaḥ khalu duḥkhena tadrāgī durmanastayā /  
-ūrdhvajastu sukhenāryaḥ śubhāhvādharajau tathā // Abhidh-d_97 //
+ūrdhvajastu sukhenāryaḥ śubhāhvādharajau tathā // 97 //
 
 prītyābhāhvādharodbhūtau śubhaiḥ sa śubhamūlakaḥ /  
-śaikṣābhyāṃ mokṣamārgasthau aśaikṣo 'rhan svamārgagaḥ // Abhidh-d_98 //
+śaikṣābhyāṃ mokṣamārgasthau aśaikṣo 'rhan svamārgagaḥ // 98 //
 
 upekṣāyurmanoyukto 'vaśyaṃ trayasamanvitaḥ /  
-caturbhiḥ kāyasukhavān cakṣuṣmānapi pañcabhiḥ // Abhidh-d_99 //
+caturbhiḥ kāyasukhavān cakṣuṣmānapi pañcabhiḥ // 99 //
 
 strīndriyādyanvito 'ṣṭābhiḥ duḥkhī yuktastu saptabhiḥ /  
-ekādaśabhirantyābhyāṃ sapta ṣaḍbhistadādyavān // Abhidh-d_100 //
+ekādaśabhirantyābhyāṃ sapta ṣaḍbhistadādyavān // 100 //
 
 tridvīpanarakotpannā mithyātvaniyatā api /  
-bahubhiḥ hyekānnaviṃśatyā svalpairaṣṭābhiranvitāḥ // Abhidh-d_101 //
+bahubhiḥ hyekānnaviṃśatyā svalpairaṣṭābhiranvitāḥ // 101 //
 
 antarābhavikapretatiryakśraddhānusāriṇaḥ /  
-tryadhikairdaśabhiryuktā daśabhirvā navādhikaiḥ // Abhidh-d_102 //
+tryadhikairdaśabhiryuktā daśabhirvā navādhikaiḥ // 102 //
 
 samyaktvaniyatā ye tu ye ca śraddhādhimuktikāḥ /  
-ta ekādaśabhiryuktā daśabhirvā navādhikaiḥ // Abhidh-d_103 //
+ta ekādaśabhiryuktā daśabhirvā navādhikaiḥ // 103 //
 
 prajñāvimuktanāmārhat kāyasākṣyubhayāhvayāḥ /  
-akṣaikādaśakopetā yadi vāṣṭādaśānvitāḥ // Abhidh-d_104 //
+akṣaikādaśakopetā yadi vāṣṭādaśānvitāḥ // 104 //
 
 kāmadevā mṛtāḥ svalpairdaśabhiḥ saptakādhikaiḥ /  
-ta evaikonaviṃśatyā yuktā bahubhirindriyaiḥ // Abhidh-d_105 //
+ta evaikonaviṃśatyā yuktā bahubhirindriyaiḥ // 105 //
 
 dvirdhyāna jāstu sarvālpairdaśabhiḥ pañcakādhikaiḥ /  
-daśabhiḥ sacatuṣkaistu śubhakṛtsnāḥ samanvitāḥ // Abhidh-d_106 //
+daśabhiḥ sacatuṣkaistu śubhakṛtsnāḥ samanvitāḥ // 106 //
 
 bṛhatphalā hi atyalpaistrayodaśabhiranvitāḥ /  
-yuktāḥ ṣoḍaśabhistvete sarvabhūribhindriyaiḥ // Abhidh-d_107 //
+yuktāḥ ṣoḍaśabhistvete sarvabhūribhindriyaiḥ // 107 //
 
 aṣṭābhirdaśabhiḥ saikairārūpyāḥ svalpabhūribhiḥ /  
-sadevakauravāḥ sattvāstrayodaśabhiranvitāḥ // Abhidh-d_108 //
+sadevakauravāḥ sattvāstrayodaśabhiranvitāḥ // 108 //
 
 aṣṭābhirniḥśubho yukto daśabhirvā trayādhikaiḥ /  
-dviliṅgāḥ paścimaiḥ svalpairviśatyāpyekayā param // Abhidh-d_109 //
+dviliṅgāḥ paścimaiḥ svalpairviśatyāpyekayā param // 109 //
 
 saptadravyāvinirbhāgī paramāṇurbahirgataḥ /  
-kāmeṣvekādhikaḥ kāye dvyadhikaścakṣurādiṣu // Abhidh-d_110 //
+kāmeṣvekādhikaḥ kāye dvyadhikaścakṣurādiṣu // 110 //
 
 evaṃ rūpe 'pi vijñeyo hitvā gandharasadvayam /  
-cittaṃ caitasikaiḥ sārdhaṃ saṃskṛtaṃ tu svalakṣaṇaiḥ // Abhidh-d_111 //
+cittaṃ caitasikaiḥ sārdhaṃ saṃskṛtaṃ tu svalakṣaṇaiḥ // 111 //
 
 daśadharmā mahābhaumā vitsaṃjñācetanāsmṛtiḥ /  
-chandaḥ sparśo 'dhimokṣaśca dhīḥ samādhirmanaskṛtiḥ // Abhidh-d_112 //
+chandaḥ sparśo 'dhimokṣaśca dhīḥ samādhirmanaskṛtiḥ // 112 //
 
 śraddhāpekṣāpramādaśca prasrabdhirhrīrapatrapā /  
-mūlavīryamahiṃsā ca śubhabhūkā daśasmṛtāḥ // Abhidh-d_113 //
+mūlavīryamahiṃsā ca śubhabhūkā daśasmṛtāḥ // 113 //
 
 styānaṃ pramattirāśraddhyamālasyaṃ mūḍhiruddhatiḥ /  
-kliṣṭe ṣaṭ aśubhe tu dve āhrīkyamanapatrapā // Abhidh-d_114 //
+kliṣṭe ṣaṭ aśubhe tu dve āhrīkyamanapatrapā // 114 //
 
 māyāśāṭhyamadakrodhavihiṃserṣyāpradaṣṭayaḥ /  
-sūkṣmopanāhamātsaryāṇyalpakleśabhuvo daśa // Abhidh-d_115 //
+sūkṣmopanāhamātsaryāṇyalpakleśabhuvo daśa // 115 //
 
 pṛthivyādi yathā dravyaṃ nīlādiguṇayogataḥ /  
-taistairviśeṣyate śabdaiścaittayogānmanastathā // Abhidh-d_116 //
+taistairviśeṣyate śabdaiścaittayogānmanastathā // 116 //
 
 bhūtabhautikanānātvaṃ svarūpehākṛtaṃ yathā /  
-tathaiva cittacaittānāṃ pṛthaktvamupadhāryatām // Abhidh-d_117 //
+tathaiva cittacaittānāṃ pṛthaktvamupadhāryatām // 117 //
 
 yathā saṃbandhisaṃbandhādvikāro 'mbhasi lakṣyate /  
-tathā saṃsargisaṃsargāccetovikṛtirīkṣyatām // Abhidh-d_118 //
+tathā saṃsargisaṃsargāccetovikṛtirīkṣyatām // 118 //
 
 guṇo viśeṣaṇaṃ dharmo mātrāvṛttistathāśrayī /  
-ityevamādayaḥ śabdāḥ pradhānāpekṣavṛttayaḥ // Abhidh-d_119 //
+ityevamādayaḥ śabdāḥ pradhānāpekṣavṛttayaḥ // 119 //
 
 cittaṃ pradhānameteṣāṃ vastumātragrahādibhiḥ /  
-bījaṃ caitatpravṛttīnāṃ śuddhisaṃkarayorapi // Abhidh-d_120 //
+bījaṃ caitatpravṛttīnāṃ śuddhisaṃkarayorapi // 120 //
 
 abhyudgacchati kāmāptaṃ dharmairdvādaśabhiḥ saha /  
-akliṣṭāvyākṛtaṃ cittaṃ raśmivāniva raśmibhiḥ // Abhidh-d_121 //
+akliṣṭāvyākṛtaṃ cittaṃ raśmivāniva raśmibhiḥ // 121 //
 
 tathāṣṭādaśabhiścittairnivṛtaṃ jāyate manaḥ /  
-dvāviṃśatyā sahāvaśyaṃ śubhaṃ bhavati mānasam // Abhidh-d_122 //
+dvāviṃśatyā sahāvaśyaṃ śubhaṃ bhavati mānasam // 122 //
 
 cetasossaha viṃśatyā cittamutpadyate 'śubham /  
-dṛṅmohamātrayuktaṃ yat krodhādyaistvadhikaṃ vadet // Abhidh-d_123 //
+dṛṅmohamātrayuktaṃ yat krodhādyaistvadhikaṃ vadet // 123 //
 
 sarvatra saṃbhavānmiddhaṃ yatra syāttatra nirdiśet /  
-tadvadeva ca kaukṛtyamadhikaṃ gaṇayetkvacit // Abhidh-d_124 //
+tadvadeva ca kaukṛtyamadhikaṃ gaṇayetkvacit // 124 //
 
 sāśubhaṃ middhakaukṛtyaṃ rūpadhātau na vidyate /  
-dhyānāntare vitarkaśca vicāraścāpi nopari // Abhidh-d_125 //
+dhyānāntare vitarkaśca vicāraścāpi nopari // 125 //
 
 saṃprayuktaḥ saṃskāraḥ samatā yasya pañcadhā /  
-viprayuktaśca boddhavyaḥ samatā yasya nāstyasau // Abhidh-d_126 //
+viprayuktaśca boddhavyaḥ samatā yasya nāstyasau // 126 //
 
 viśiṣṭānāmasadbhāvātprasaṃgo nāsti rūpiṇām /  
-saṃskāragrahaṇāccaiva khādīnāṃ na prasajyate // Abhidh-d_127 //
+saṃskāragrahaṇāccaiva khādīnāṃ na prasajyate // 127 //
 
 prāptyādayastu saṃskārā viprayuktāstrayodaśa /  
-āptoktisvakriyāliṅgā liṅgameṣāṃ gadiṣyate // Abhidh-d_128 //
+āptoktisvakriyāliṅgā liṅgameṣāṃ gadiṣyate // 128 //
 
-rāptiḥ samanvitirlabdhirdharmavattā vyavasthitiḥ // Abhidh-d_129 //
-śrutacintāmayānāṃ ca samāpattidvayasya ca // Abhidh-d_130 //
+rāptiḥ samanvitirlabdhirdharmavattā vyavasthitiḥ // 129 //
+
+śrutacintāmayānāṃ ca samāpattidvayasya ca // 130 //
+
 niḥkleśasaṃskṛtāpūrvaṃ śubhānāṃ tu rajasvatām /  
-ādilābhe saha prākca tadūrdhvaṃ vā tridheṣyate // Abhidh-d_131 //
+ādilābhe saha prākca tadūrdhvaṃ vā tridheṣyate // 131 //
 
 kliṣṭāṇāṃ kuśalānāṃ ca tadanyeṣāṃ tridhā matā /  
-nivṛtāvyākṛtā jñānanirmāṇamanasāṃ tathā // Abhidh-d_132 //
+nivṛtāvyākṛtā jñānanirmāṇamanasāṃ tathā // 132 //
 
 nirvāṇasyādito lābhe nityasyānyasya sarvadā /  
-ajā tavartamānā ca kadācittu tridheṣyate // Abhidh-d_133 //
+ajā tavartamānā ca kadācittu tridheṣyate // 133 //
 
 ekārtharuciheturyaḥ sattvānāṃ sa sabhāgatā /  
-āsaṃjñikaṃ vipāko yaccittopacchedyasaṃjñiṣu // Abhidh-d_134 //
+āsaṃjñikaṃ vipāko yaccittopacchedyasaṃjñiṣu // 134 //
 
 śubhāsaṃjñisamāpattirdhyāne 'ntye cittarodhinī /  
-niḥsṛtīcchāpravṛttitvāt nāryasya āpyā prayogataḥ // Abhidh-d_135 //
+niḥsṛtīcchāpravṛttitvāt nāryasya āpyā prayogataḥ // 135 //
 
 nirodhākhyā tu vijñeyā vijihīrṣorbhavāgrajā /  
-śubhāryasya prayogāpyā dvivedyāniyatā matā // Abhidh-d_136 //
+śubhāryasya prayogāpyā dvivedyāniyatā matā // 136 //
 
 cetaścatuṣṭayāyogādāgamādupapattitaḥ /  
-nirveditamanobhāvātsiddhyatīyamacittikā // Abhidh-d_137 //
+nirveditamanobhāvātsiddhyatīyamacittikā // 137 //
 
 gatiprajñaptyupādānamāyuścittoṣmaṇoḥ sthitiḥ /  
-āgamādyuktitaścaiva dravyatastatsadiṣyate // Abhidh-d_138 //
+āgamādyuktitaścaiva dravyatastatsadiṣyate // 138 //
 
 jātiḥ sthitirjarānāśaḥ saṃskṛtāṅkacaṣṭatuyī /  
-catvāri sthitināstitve hetutvādyaprasiddhitaḥ // Abhidh-d_139 //
+catvāri sthitināstitve hetutvādyaprasiddhitaḥ // 139 //
 
 śaktihānerjarāsiddhiḥ nānyatvāt pariṇāmitā /  
-ekakāritranāśābhyāṃ śaktihāniḥ prasiddhyati // Abhidh-d_140 //
+ekakāritranāśābhyāṃ śaktihāniḥ prasiddhyati // 140 //
 
 sati janmani tadbhāvād dravyakāritranāśataḥ /  
-āgamādupapatteśca vināśo 'pi sahetukaḥ // Abhidh-d_141 //
+āgamādupapatteśca vināśo 'pi sahetukaḥ // 141 //
 
 vākchabdādhīnajanmānaḥ svārthapratyāyanakriyāḥ /  
-saṃjñādyaparanāmānastrayo nāmādayaḥ smṛtāḥ // Abhidh-d_142 //
+saṃjñādyaparanāmānastrayo nāmādayaḥ smṛtāḥ // 142 //
 
 anye nāmādayaḥ śabdādaprāptārthaprakāśanāt /  
-anityāste tu vijñeyāḥ sāpekṣārthavibhāvanāt // Abhidh-d_143 //
+anityāste tu vijñeyāḥ sāpekṣārthavibhāvanāt // 143 //
 
 svarūpaṃ vedayaṃścchabdo vyañjanādīni ca dhruvam /  
-arthapratyāyakaḥ prājñarbhaktikalpanayocyate // Abhidh-d_144 //
+arthapratyāyakaḥ prājñarbhaktikalpanayocyate // 144 //
 
 paramāṇusvabhāvatvād ghoṣaikatvaṃ na yujyate /  
-tādātmyaṃ pratighātitvāt tatsiddhirvaraṇādibhiḥ // Abhidh-d_145 //
+tādātmyaṃ pratighātitvāt tatsiddhirvaraṇādibhiḥ // 145 //
 
 sphoṭākhyo nāparo ghoṣācchabdo nityaḥ prasiddhyati /  
-kramavṛtterna śabdena kaścidartho 'bhidhīyate // Abhidh-d_146 //
+kramavṛtterna śabdena kaścidartho 'bhidhīyate // 146 //
 
 na śrutyā śrūyate śabdastadanyā ca gatiḥ śruteḥ /  
-yo brūyātsa svamātmānaṃ vidvadbhirapahāsayet // Abhidh-d_147 //
+yo brūyātsa svamātmānaṃ vidvadbhirapahāsayet // 147 //
 
 pratidyotyaṃ yathāyogaṃ niyatāniyatāśca te /  
-niyatodbhāvanād buddhaḥ sarvajña iti gamyate // Abhidh-d_148 //
+niyatodbhāvanād buddhaḥ sarvajña iti gamyate // 148 //
 
 sattvākhyāḥ kāmarūpāptā niṣyandāvyākṛtāstathā /  
-tathaiva ca vipākaśca sābhāgyaṃ prāptayo dvidhā // Abhidh-d_149 //
+tathaiva ca vipākaśca sābhāgyaṃ prāptayo dvidhā // 149 //
 
 sattvākhyopadravābhāvānna caturthe 'sti sūtrataḥ /  
-vimānasya samatvasya pradhvaṃsānnityatā kutaḥ // Abhidh-d_150 //
+vimānasya samatvasya pradhvaṃsānnityatā kutaḥ // 150 //
 
 sapta tejobhirekādbhirgate 'dbhiḥ saptake punaḥ /  
-tejasā saptakāntyaikā vāyusaṃvartanī tataḥ // Abhidh-d_151 //
+tejasā saptakāntyaikā vāyusaṃvartanī tataḥ // 151 //
 
 āgneyātsaptakādekaḥ pāvanīkimanantaram /  
-āyuṣparigrahādevaṃ śubhakṛtsnāyuredhanam // Abhidh-d_152 //
+āyuṣparigrahādevaṃ śubhakṛtsnāyuredhanam // 152 //
 
 vātādidoṣasādharmyātsattvānāṃ tadvināśakāḥ /  
-ādhyātmiketi sārūpyānna bhūsaṃvartanī matā // Abhidh-d_153 //
+ādhyātmiketi sārūpyānna bhūsaṃvartanī matā // 153 //
 
 sattvopapattihetūnāṃ vipatsaṃpadvidhāyinām /  
-lokavacitryakartṛṇāṃ karma heturitīṣyate // Abhidh-d_154 //
+lokavacitryakartṛṇāṃ karma heturitīṣyate // 154 //
 
 kāyikaṃ vāṅmayaṃ caiva cetanākhyaṃ ca mānasam /  
-karmāṇyetāni lokasya kāraṇaṃ neśvarādayaḥ // Abhidh-d_155 //
+karmāṇyetāni lokasya kāraṇaṃ neśvarādayaḥ // 155 //
 
 vaiśvarūpyātkramotpādāttadvadanyatprasaṅgataḥ /  
-nānyāpekṣā tapoyogo pakṣahānyādidoṣataḥ // Abhidh-d_156 //
+nānyāpekṣā tapoyogo pakṣahānyādidoṣataḥ // 156 //
 
 karmaṇāṃ bodhyate śaktirvidhikālagrahādibhiḥ /  
-yato 'tasteṣu tācchabdyaṃ gauṇyā vṛttyā prayujyate // Abhidh-d_157 //
+yato 'tasteṣu tācchabdyaṃ gauṇyā vṛttyā prayujyate // 157 //
 
-pūrve vijñaptyavijñaptī cetanā mānasī kriyā // Abhidh-d_158 //
+pūrve vijñaptyavijñaptī cetanā mānasī kriyā // 158 //
+
 annamatyagninirdagdhaṃ yathā sthālī ca saṃskṛtā /  
-pāpadṛṣṭestathā śīlaṃ śāṭhyerṣyādikṣatātmanaḥ // Abhidh-d_159 //
+pāpadṛṣṭestathā śīlaṃ śāṭhyerṣyādikṣatātmanaḥ // 159 //
 
 saṃvṛtsaddṛṣṭyupetāto bhikṣutvaṃ paramārthataḥ /  
-ekasampattu saṃvṛtyā dvayābhāve dvidhāpi na // Abhidh-d_160 //
+ekasampattu saṃvṛtyā dvayābhāve dvidhāpi na // 160 //
 
 vigatāvaṇe jñāne buddhoktermukhyakalpanā /  
-tadāśraye phale cāpi vijñeyā guṇakalpanā // Abhidh-d_161 //
+tadāśraye phale cāpi vijñeyā guṇakalpanā // 161 //
 
 śāśvatatvaśubhatvābhyāṃ sarvānarthanivṛttitaḥ /  
-mukhyakalpanayā tadvaddharmo nirvāṇamucyate // Abhidh-d_162 //
+mukhyakalpanayā tadvaddharmo nirvāṇamucyate // 162 //
 
 āryāḥ śiṣyaguṇāḥ saṃghastathaiva paramārthataḥ /  
-etānyo yāti śaraṇaṃ sa yāti śaraṇatrayam // Abhidh-d_163 //
+etānyo yāti śaraṇaṃ sa yāti śaraṇatrayam // 163 //
 
 mithyācāraḥ satāṃ garhyātparatrākaraṇāptitaḥ /  
-pāpiṣṭhatvānmṛṣāvādo madyapānaṃ smṛtikṣayātū // Abhidh-d_164 //
+pāpiṣṭhatvānmṛṣāvādo madyapānaṃ smṛtikṣayātū // 164 //
 
 sarvebhyo vartamānebhyo dvividhebhyo 'pi kāmajaḥ /  
-trikālebhyastu maulebhyo labhyete bhāvanāmayau // Abhidh-d_165 //
+trikālebhyastu maulebhyo labhyete bhāvanāmayau // 165 //
 
 sarvebhyaḥ sattvajātibhyaḥ saṃvaro vāṅgakāraṇaiḥ /  
-sarvebhyo saṃvarāṅgebhyaḥ sattvebhyaśca na kāraṇaiḥ // Abhidh-d_166 //
+sarvebhyo saṃvarāṅgebhyaḥ sattvebhyaśca na kāraṇaiḥ // 166 //
 
 kriyayāsaṃvarapraptiḥ sa hābhyupagamena vā /  
-avijñaptirato 'nyasyāḥ kṣetrāṅgādiviśeṣataḥ // Abhidh-d_167 //
+avijñaptirato 'nyasyāḥ kṣetrāṅgādiviśeṣataḥ // 167 //
 
 kāmāptasaṃvaratyāgaḥ śikṣānikṣepaṇādibhiḥ /  
-patanīyarapītyeke tannetyanye tvayogataḥ // Abhidh-d_168 //
+patanīyarapītyeke tannetyanye tvayogataḥ // 168 //
 
 ayogo nāṃśuvidhvaṃsātpaṭadravyaṃ vinaśyati /  
-sūtre dhvaṃsoktiranyārthā yatherṣyāśaṭhanādiṣu // Abhidh-d_169 //
+sūtre dhvaṃsoktiranyārthā yatherṣyāśaṭhanādiṣu // 169 //
 
 saddharmāntarddhito 'nye 'nye nāpūrvāpratilambhataḥ /  
-bhūsaṃcāreṇa hānyā ca tyajyate dhyānajaṃ śubham // Abhidh-d_170 //
+bhūsaṃcāreṇa hānyā ca tyajyate dhyānajaṃ śubham // 170 //
 
 tathārūpyāptamāryantu phalāptyakṣavihānibhiḥ /  
-asaṃvaro damaprāptirjīvitotsarjanā dibhiḥ // Abhidh-d_171 //
+asaṃvaro damaprāptirjīvitotsarjanā dibhiḥ // 171 //
 
 cittavegādivicchedairavijñaptistu madhyamā /  
-kāmāptaṃ kuśalaṃ nāma tribhirmūlacchidādibhiḥ // Abhidh-d_172 //
+kāmāptaṃ kuśalaṃ nāma tribhirmūlacchidādibhiḥ // 172 //
 
 pratipakṣodayātkliṣṭaṃ tridhātvāptaṃ vihīyate /  
-sarve kāmeṣu rūpe dvāveko 'rūpiṣu lābhataḥ // Abhidh-d_173 //
+sarve kāmeṣu rūpe dvāveko 'rūpiṣu lābhataḥ // 173 //
 
 yadiṣṭaphaladaṃ karma kuśalaṃ tadudāhṛtam /  
-viparyayeṇākuśalamavyākṛtamato 'nyathā // Abhidh-d_174 //
+viparyayeṇākuśalamavyākṛtamato 'nyathā // 174 //
 
 kāmāptaṃ prathamaṃ puṇyamapuṇyamaśubhātmakam /  
-ūrdhvabhūmikamānejyaṃ vipākaṃ pratyanejanāt // Abhidh-d_175 //
+ūrdhvabhūmikamānejyaṃ vipākaṃ pratyanejanāt // 175 //
 
 sukhavedyaṃ śubhaṃ karma dhyānādarvākturīyakāt /  
-upekṣāvedyamanyatra duḥkhavedyantu pāpakam // Abhidh-d_176 //
+upekṣāvedyamanyatra duḥkhavedyantu pāpakam // 176 //
 
 adho 'pi madhyamaṃ karma dhyānenāntyepi nirvṛteḥ /  
-yugapattrivipākeṣṭerdhyānāntaravipākataḥ // Abhidh-d_177 //
+yugapattrivipākeṣṭerdhyānāntaravipākataḥ // 177 //
 
 punaścaturvidhaṃ karma dṛṣṭavedyādibhedataḥ /  
-janmanastribhirākṣepo dṛṣṭadharmāhvayādṛte // Abhidh-d_178 //
+janmanastribhirākṣepo dṛṣṭadharmāhvayādṛte // 178 //
 
 caturṇāmapi cākṣepaḥ sarvatra narakādṛte /  
-na tatreṣṭaphalābhāvācchubhaṃ yasmādvipacyate // Abhidh-d_179 //
+na tatreṣṭaphalābhāvācchubhaṃ yasmādvipacyate // 179 //
 
 notpadyavedyakṛttatra yadviraktaḥ pṛthagjanaḥ /  
-sthiro nāparakṛccāryaścalo 'pi bhavamūlayoḥ // Abhidh-d_180 //
+sthiro nāparakṛccāryaścalo 'pi bhavamūlayoḥ // 180 //
 
 yadārtraraudracittena karmābhīkṣṇaṃ niṣevyate /  
-satkṣetre kriyate yacca phalaṃ tasya niyamyate // Abhidh-d_181 //
+satkṣetre kriyate yacca phalaṃ tasya niyamyate // 181 //
 
 kṣetrāśayaviśeṣācca phalaṃ sadyo vipacyate /  
-nirodhavyutthitādau ca sadyaḥ kālaphalakriyā // Abhidh-d_182 //
+nirodhavyutthitādau ca sadyaḥ kālaphalakriyā // 182 //
 
 tadbhūmyapunarutpatteḥ vipākaniyataṃ ca yat /  
-tacca dṛṣṭaphalaṃ vidyāt karmādaḥ paripūrakam // Abhidh-d_183 //
+tacca dṛṣṭaphalaṃ vidyāt karmādaḥ paripūrakam // 183 //
 
 kuśalasyāvicārasya caitasikyeva vedanā /  
-vipākaḥ kāyikī tviṣṭā duḥkhavedyasya karmaṇaḥ // Abhidh-d_184 //
+vipākaḥ kāyikī tviṣṭā duḥkhavedyasya karmaṇaḥ // 184 //
 
 sapākamaśubhaṃ kṛṣṇaṃ sapākaṃ rūpajaṃ sitam /  
-śubhāśubhaṃ dvidhā kāme nirmalaṃ tatprahāṇakṛt // Abhidh-d_185 //
+śubhāśubhaṃ dvidhā kāme nirmalaṃ tatprahāṇakṛt // 185 //
 
 casasro dṛkpathā dṛṣṭau cetanābhāvanāpathāt /  
-ānantaryapathāḥ kāme karmaitatkṛṣṇanāśakṛt // Abhidh-d_186 //
+ānantaryapathāḥ kāme karmaitatkṛṣṇanāśakṛt // 186 //
 
 navame cetanā yā tu sā kṛṣṇākṛṣṇayāghātinī /  
-antānantaryamārgasthā dhyāne dhyāne sitasya tu // Abhidh-d_187 //
+antānantaryamārgasthā dhyāne dhyāne sitasya tu // 187 //
 
 kāyādyakuśalaṃ karma sarvaṃ duścaritaṃ matam /  
-abhidhyādīnyapi trīṇi manoduścaritatrayam // Abhidh-d_188 //
+abhidhyādīnyapi trīṇi manoduścaritatrayam // 188 //
 
 śubhaṃ tatsānabhidhyādi proktaṃ sucaritatrayam /  
-dvayaṃmaulamadaḥ karma mārgā daśa śubhāśubhāḥ // Abhidh-d_189 //
+dvayaṃmaulamadaḥ karma mārgā daśa śubhāśubhāḥ // 189 //
 
 kāritāḥ ṣaḍavijñaptirdvyātmaikaste 'pi ṣaṭ kṛtāḥ /  
-śubhāḥ sapta dvidhā jñeyā ekadhaite samāhitāḥ // Abhidh-d_190 //
+śubhāḥ sapta dvidhā jñeyā ekadhaite samāhitāḥ // 190 //
 
 yā sāmanteṣvavijñaptiḥ pṛṣṭheṣu tu viparyayaḥ /  
-prayogastu trimūlotthaḥ abhidhyādyāstrimūlajāḥ // Abhidh-d_191 //
+prayogastu trimūlotthaḥ abhidhyādyāstrimūlajāḥ // 191 //
 
 kuśalāḥ prayogapṛṣṭhāśca kuśalatrayamūlajāḥ /  
-dveṣeṇa vadhapāruṣyavyāpattīnāṃ samāpanam // Abhidh-d_192 //
+dveṣeṇa vadhapāruṣyavyāpattīnāṃ samāpanam // 192 //
 
 steyasyānyāṅganāyāterabhidhyāyāśca lobhataḥ /  
-mithyādṛśastu mohena tadanyeṣāṃ tribhirmatam // Abhidh-d_193 //
+mithyādṛśastu mohena tadanyeṣāṃ tribhirmatam // 193 //
 
 caturṇāmapyadhiṣṭhānaṃ jñeyameṣāṃ yathākramam /  
-prāṇinaścātha bhogāśca nāmarūpaṃ ca nāma ca // Abhidh-d_194 //
+prāṇinaścātha bhogāśca nāmarūpaṃ ca nāma ca // 194 //
 
 prāṇātipāto dhīpūrvamabhrāntyā paramāraṇam /  
-atyaktānyadhanādānamadattādānamucyate // Abhidh-d_195 //
+atyaktānyadhanādānamadattādānamucyate // 195 //
 
 parastrīgamanaṃ kāmamithyācāro vikalpavān /  
-arthajñāyānyathāvādo drohabuddhyā mṛṣāvacaḥ // Abhidh-d_196 //
+arthajñāyānyathāvādo drohabuddhyā mṛṣāvacaḥ // 196 //
 
 dṛṣṭayā śrutyādibhiścākṣairmanasā yacca gṛhyate /  
-dṛṣṭaṃ śrutaṃ mataṃ jñātamityuktaṃ tadyathākramam // Abhidh-d_197 //
+dṛṣṭaṃ śrutaṃ mataṃ jñātamityuktaṃ tadyathākramam // 197 //
 
 paiśunyaṃ bhedakṛdvākyaṃ pāruṣyaṃ tu yadapriyam /  
-kliṣṭaṃ saṃbhinnalāpitvamanye gītakathādivat // Abhidh-d_198 //
+kliṣṭaṃ saṃbhinnalāpitvamanye gītakathādivat // 198 //
 
 parasvāsatspṛhābhidhyā vyāpādaḥ sattvagocaraḥ /  
-vidveṣānānantadṛṣṭistu mithyādṛṣṭirahetukā // Abhidh-d_199 //
+vidveṣānānantadṛṣṭistu mithyādṛṣṭirahetukā // 199 //
 
 cetanā na kriyāmārgastaistu sattā pravartate /  
-yugapadyāvadaṣṭābhiraśubhaiścetanaiḥ saha // Abhidh-d_200 //
+yugapadyāvadaṣṭābhiraśubhaiścetanaiḥ saha // 200 //
 
 śubhaistu daśabhiryāvatsārdhaṃ naikāṣṭapañcabhiḥ /  
-vilāpadveṣapāruṣyāṇyuṣanti narake dvidhā // Abhidh-d_201 //
+vilāpadveṣapāruṣyāṇyuṣanti narake dvidhā // 201 //
 
 tadvadeva matābhidhyā mithyādṛṣṭistathaiva ca /  
-abhidhyāditrayaṃ tadvatkurau pralapanaṃ dvidhā // Abhidh-d_202 //
+abhidhyāditrayaṃ tadvatkurau pralapanaṃ dvidhā // 202 //
 
 aśubhāstu daśānyatra sarvatra kuśalāstrayaḥ /  
-ārūpyāryāsaṃjñināṃ ca rūpiṇaḥ sapta lābhataḥ // Abhidh-d_203 //
+ārūpyāryāsaṃjñināṃ ca rūpiṇaḥ sapta lābhataḥ // 203 //
 
 kurūnsanarakānhitvā sarvatrānyatra te dvidhā /  
-sarve vipākaniṣyandādhipatyaphaladā daśa // Abhidh-d_204 //
+sarve vipākaniṣyandādhipatyaphaladā daśa // 204 //
 
 duḥkhopasaṃhṛterduḥkhamalpāyuṣṭvantu māraṇāt /  
-tejonāśātkṛśaujastvamidaṃ tattrividhaṃ phalam // Abhidh-d_205 //
+tejonāśātkṛśaujastvamidaṃ tattrividhaṃ phalam // 205 //
 
 ānantaryapathe karma phalavatpañcabhiḥ phalaiḥ /  
-caturbhistvamalenāryaṃ tadvadanyacchabhāśubham // Abhidh-d_206 //
+caturbhistvamalenāryaṃ tadvadanyacchabhāśubham // 206 //
 
 tato 'nyannirmalaṃ jñeyaṃ tribhiravyākṛtaṃ tathā /  
-phalaṃ śubhasya catvāri dve trīṇi ca śubhādayaḥ // Abhidh-d_207 //
+phalaṃ śubhasya catvāri dve trīṇi ca śubhādayaḥ // 207 //
 
 śubhādyāstvaśubhasya dve trīṇi catvāri ca kramāt /  
-avyākṛtasya te tu dve trīṇi trīṇi śubhādayaḥ // Abhidh-d_208 //
+avyākṛtasya te tu dve trīṇi trīṇi śubhādayaḥ // 208 //
 
 sarve catvāryatītasya madhyamasya ca bhāvinaḥ /  
-madhyamā dve svakasyaiva trīṇyanāgāmijanmanaḥ // Abhidh-d_209 //
+madhyamā dve svakasyaiva trīṇyanāgāmijanmanaḥ // 209 //
 
 catvāryekabhuvo dve vā trīṇi cāparabhūmikāḥ /  
-śaikṣādyāstrīṇi śaikṣasya ta evāśaikṣakarmaṇaḥ // Abhidh-d_210 //
+śaikṣādyāstrīṇi śaikṣasya ta evāśaikṣakarmaṇaḥ // 210 //
 
 ekaṃ trīṇi dvayaṃ caiva śaikṣādyāḥ paścimasya tu /  
-dve dve pañca yathāsaṃkhyaṃ dṛggheyasya tu karmaṇaḥ // Abhidh-d_211 //
+dve dve pañca yathāsaṃkhyaṃ dṛggheyasya tu karmaṇaḥ // 211 //
 
 trīṇi catvāri caikaṃ ca dṛṣṭiheyādayaḥ smṛtāḥ /  
-te tvabhyāsapraheyasya dve catvāri tridhā matāḥ // Abhidh-d_212 //
+te tvabhyāsapraheyasya dve catvāri tridhā matāḥ // 212 //
 
 kramādekadvicatvāri te tvaheyasya karmaṇaḥ /  
-ekenākṣipyatejanma bhūribhiḥ paripūryate // Abhidh-d_213 //
+ekenākṣipyatejanma bhūribhiḥ paripūryate // 213 //
 
 kuśalaṃ vāthavā pāpaṃ yadatītaṃ dadatphalam /  
-svaṃ kāyavāṅmanaskarma sā karmasvakatā matā // Abhidh-d_214 //
+svaṃ kāyavāṅmanaskarma sā karmasvakatā matā // 214 //
 
 saṃvṛtyā skandhasantāne tatkriyāphaladarśanāt /  
-kartṛtā bhoktṛtā coktā niṣiddhā śāśvatasya tu // Abhidh-d_215 //
+kartṛtā bhoktṛtā coktā niṣiddhā śāśvatasya tu // 215 //
 
 syātkarmasvakatā nāsti tasya ceti catuṣkikā /  
-prathamā tatphalasthasya vihānāttasya karmaṇaḥ // Abhidh-d_216 //
+prathamā tatphalasthasya vihānāttasya karmaṇaḥ // 216 //
 
 dvitīyā tatphalasthasya karmaṇā tena cānvayāt /  
-tṛtīyobhayayuktasya caturthyanubhayasya tu // Abhidh-d_217 //
+tṛtīyobhayayuktasya caturthyanubhayasya tu // 217 //
 
 syātkarmasvakatā nāpi tatphalaṃ vedayiṣyati /  
-tatphalāvasthitasyādyā jñeyā taccarame phale // Abhidh-d_218 //
+tatphalāvasthitasyādyā jñeyā taccarame phale // 218 //
 
 dvitīyā dhruvapākasya tadvipākānavasthite /  
-tṛtīyā dvayasadbhāvā caturthī tūbhayaṃ vinā // Abhidh-d_219 //
+tṛtīyā dvayasadbhāvā caturthī tūbhayaṃ vinā // 219 //
 
 syātkarmaṇānvitaścaiva no ca tatphalavedanam /  
-ādyā dattavipākena niruddhānāgatādinā // Abhidh-d_220 //
+ādyā dattavipākena niruddhānāgatādinā // 220 //
 
 dvitīyā tu vihīnena dhruvapākena karmaṇā /  
-tṛtīyā dvayamuktasya caturthī tu dvayādṛte // Abhidh-d_221 //
+tṛtīyā dvayamuktasya caturthī tu dvayādṛte // 221 //
 
 ayuktavihitaṃ karma kleśopakleśadūṣitam /  
-śikṣāliṅgādyapetaṃ ca kecidāhurvipaścitaḥ // Abhidh-d_222 //
+śikṣāliṅgādyapetaṃ ca kecidāhurvipaścitaḥ // 222 //
 
 bodhisattvaḥ kuto yāvadavivartyamanā yataḥ /  
-badhnāti bodhisannāhamaṅgīkṛtvā jagaddhitam // Abhidh-d_223 //
+badhnāti bodhisannāhamaṅgīkṛtvā jagaddhitam // 223 //
 
 yadā lākṣaṇikaṃ karma prakarotyanapāyagaḥ /  
-mahākulaḥ samagrākṣaḥ svaparṣatsaṃgrahe rataḥ // Abhidh-d_224 //
+mahākulaḥ samagrākṣaḥ svaparṣatsaṃgrahe rataḥ // 224 //
 
 pumāñjātismaro vāgmī prajñāvīryakriyānvitaḥ /  
-tadā devamanuṣyāṇāmabhivyaktiṃ nigacchati // Abhidh-d_225 //
+tadā devamanuṣyāṇāmabhivyaktiṃ nigacchati // 225 //
 
 sa hi tribhirasaṃkhyeyairdharmakāyaguṇārṇavam /  
-pracinoti tadādhāraṃ kāyaṃ kalpaśatena tu // Abhidh-d_226 //
+pracinoti tadādhāraṃ kāyaṃ kalpaśatena tu // 226 //
 
 dvātriṃśallakṣaṇopetamaśītivyañja nojjvalam /  
-dviṣatāmapi yaṃ dṛṣṭvā manaḥ sadyaḥ prasīdati // Abhidh-d_227 //
+dviṣatāmapi yaṃ dṛṣṭvā manaḥ sadyaḥ prasīdati // 227 //
 
 yugāntavāyunā meruḥ vahninā varuṇālayaḥ /  
-vajreṇa dhvasyate vajramavikāri tu tanmanaḥ // Abhidh-d_228 //
+vajreṇa dhvasyate vajramavikāri tu tanmanaḥ // 228 //
 
 kāmāptaṃ ṣaṣṭhajaṃ tredhā kṛpāśraddhāparamparam /  
-buddhotpāde naraḥ strī vā tadādyaṃ cittamaśnute // Abhidh-d_229 //
+buddhotpāde naraḥ strī vā tadādyaṃ cittamaśnute // 229 //
 
 sarvebhyaḥ sarvadā sarvaṃ vadato dānapūraṇam /  
-maraṇe 'pi damātyāgaḥ śīlasyotkṛṣṭirucyate // Abhidh-d_230 //
+maraṇe 'pi damātyāgaḥ śīlasyotkṛṣṭirucyate // 230 //
 
 vīryasya tiṣyasaṃstutyā dhiyo vajropamātparam /  
-'sarvāsāṃ tu kṣayajñāne paripūrirvidhīyate' // Abhidh-d_231 //
+'sarvāsāṃ tu kṣayajñāne paripūrirvidhīyate' // 231 //
 
 tripuṇyakṛtivastvādyāstallābhopāyadeśanāḥ /  
-tathā caturadhiṣṭhānaṃ saptasaddharmaśāsanam // Abhidh-d_232 //
+tathā caturadhiṣṭhānaṃ saptasaddharmaśāsanam // 232 //
 
 saptayogāstrayaḥskandhāstriśikṣādyāśca deśitāḥ /  
-tathā pāramitāścāpi catasro vinayoditāḥ // Abhidh-d_233 //
+tathā pāramitāścāpi catasro vinayoditāḥ // 233 //
 
 bodhipakṣyāśca kaṇṭhoktāḥ saptatriṃśatsvayaṃbhuvā /  
-hetavaḥ sarvabodhināṃ trividhā mṛdutādibhiḥ // Abhidh-d_234 //
+hetavaḥ sarvabodhināṃ trividhā mṛdutādibhiḥ // 234 //
 
 tasmānna bodhimārgo 'nyaḥ sūtrādipiṭakatrayāt /  
-ato 'nyamiha yo brūyātsa bhavenmārabhāṣitaḥ // Abhidh-d_235 //
+ato 'nyamiha yo brūyātsa bhavenmārabhāṣitaḥ // 235 //
 
 kalpānāṃ mahatāmetadasaṃkhyeyatrayaṃ matam /  
-sthānāntaramasaṃkhyākhyamadaḥsaṃkhyopari sthitam // Abhidh-d_236 //
+sthānāntaramasaṃkhyākhyamadaḥsaṃkhyopari sthitam // 236 //
 
 apakarṣe jinotpattiryāvacchatasamāyuṣaḥ /  
-dvayoḥ pratyekabuddhānāmutkarṣe cakravartinām // Abhidh-d_237 //
+dvayoḥ pratyekabuddhānāmutkarṣe cakravartinām // 237 //
 
 nādho 'śītisahasrāyostatsamutpattiriṣyate /  
-te hemarūpyatāmrāyaścakrāḥ puṇyaprabhāvataḥ // Abhidh-d_238 //
+te hemarūpyatāmrāyaścakrāḥ puṇyaprabhāvataḥ // 238 //
 
 tulye 'pi sādhanopāye tadbhedo 'kṣādibhedataḥ /  
-bhavamokṣārthinormātroḥ pradānaphalabhedavat // Abhidh-d_239 //
+bhavamokṣārthinormātroḥ pradānaphalabhedavat // 239 //
 
 karuṇābhāvanodrekātsvasaṃviccittayostathā /  
-parasaṃvidgurostadvattadviśeṣo vidhīyate // Abhidh-d_240 //
+parasaṃvidgurostadvattadviśeṣo vidhīyate // 240 //
 
 hetutattvaphalodbhūtaṃ mahattvaṃ śāsitustridhā /  
-vimuktāvapi tulyāyāṃ trayāṇāṃ bodhilambhanāt // Abhidh-d_241 //
+vimuktāvapi tulyāyāṃ trayāṇāṃ bodhilambhanāt // 241 //
 
 buddhasya saṃmukhīnasya bauddhamākṣipyate vapuḥ /  
-saikapuṇyaśatodbhūtamekaikaṃ lakṣaṇaṃ muneḥ // Abhidh-d_242 //
+saikapuṇyaśatodbhūtamekaikaṃ lakṣaṇaṃ muneḥ // 242 //
 
 yathākarmapathāstadvatpuṇyāditrayamiṣyate /  
-dānaṃ hi dīyate yena svaparārthādyapekṣayā // Abhidh-d_243 //
+dānaṃ hi dīyate yena svaparārthādyapekṣayā // 243 //
 
 kāyādikarma tattattvamavijñaptiḥ kvacitpunaḥ /  
-prādhānyānmuninā proktaṃ mahābhogaphalaṃ hi tat // Abhidh-d_244 //
+prādhānyānmuninā proktaṃ mahābhogaphalaṃ hi tat // 244 //
 
 svānyobhayārthasiddhyarthaṃ dānaṃ dadati kecana /  
-sādhuvṛttyanuvṛtyarthaṃ nobhayārthāya cāpare // Abhidh-d_245 //
+sādhuvṛttyanuvṛtyarthaṃ nobhayārthāya cāpare // 245 //
 
 dātṛvastvādivaiśiṣṭyāttatphalātiśayaḥ smṛtaḥ /  
-śraddhādibhirguṇairdātā datte 'taḥ satkriyādibhiḥ // Abhidh-d_246 //
+śraddhādibhirguṇairdātā datte 'taḥ satkriyādibhiḥ // 246 //
 
 satkārādiguṇopetaṃ phalaṃ tasmādavāpnute /  
-vastu varṇādisaṃpannaṃ saurūpyādi phalapradam // Abhidh-d_247 //
+vastu varṇādisaṃpannaṃ saurūpyādi phalapradam // 247 //
 
 guṇaduḥkhopakārākhyardharmaiḥ kṣetraṃ viśiṣyate /  
-āśayādi mṛdutvādermṛdutvādīni karmaṇaḥ // Abhidh-d_248 //
+āśayādi mṛdutvādermṛdutvādīni karmaṇaḥ // 248 //
 
 dharmadātre 'pi bālāya pitre mātre 'tha rogiṇe /  
-ameyaṃ bodhisattvāya dānamanyabhavāya ca // Abhidh-d_249 //
+ameyaṃ bodhisattvāya dānamanyabhavāya ca // 249 //
 
 bodhisattvasya yaddānamanyasyāpi yadaṣṭamam /  
-vipaścidbhistadākhyātaṃ śreṣṭhaṃ yaccārhato 'rhate // Abhidh-d_250 //
+vipaścidbhistadākhyātaṃ śreṣṭhaṃ yaccārhato 'rhate // 250 //
 
 saṃpradhārya yadākṣiptaṃ pūraṇādidṛḍhīkṛtam /  
-vigatapratipakṣaṃ ca tatkarmopacitaṃ matam // Abhidh-d_251 //
+vigatapratipakṣaṃ ca tatkarmopacitaṃ matam // 251 //
 
 svasmāttyāgaguṇāpekṣāścaittāścaityārcatādiṣu /  
-vinā pratigṛhītrāpi phalaṃ maitrīvihāravat // Abhidh-d_252 //
+vinā pratigṛhītrāpi phalaṃ maitrīvihāravat // 252 //
 
 dharmadānasvabhāvo vāktattvanāmādigocaraḥ /  
-avyākṛtasvabhāvatvānna nāmādyannadānavat // Abhidh-d_253 //
+avyākṛtasvabhāvatvānna nāmādyannadānavat // 253 //
 
 śīlaṃ śubhamayaṃ rūpaṃ vyākhyātaṃ tatprabhedataḥ /  
-śāstre tu tappradhānatvātproktaṃ svargopapattaye // Abhidh-d_254 //
+śāstre tu tappradhānatvātproktaṃ svargopapattaye // 254 //
 
 dauḥśīlyāśubhamūlādyairdoṣairyanna vidūṣitam /  
-tadvipakṣaśamāṅgaṃ ca yattacchadvamihocyate // Abhidh-d_255 //
+tadvipakṣaśamāṅgaṃ ca yattacchadvamihocyate // 255 //
 
 puṇyaṃ samāhitaṃ tvatra bhāvanā cittabhāvanāt /  
-pradhānyādapavargāya taduktaṃ sarvadarśinā // Abhidh-d_256 //
+pradhānyādapavargāya taduktaṃ sarvadarśinā // 256 //
 
 puṇyanirvāṇabhāgīyaṃ nirvedhānuguṇaṃ tathā /  
-śāsane 'sminsamāsena śubhamūlaṃ tridheṣyate // Abhidh-d_257 //
+śāsane 'sminsamāsena śubhamūlaṃ tridheṣyate // 257 //
 
 lipimudrātha gaṇanā kāyavākkarmalakṣaṇā /  
-saṃkhyā khalvapi vijñeyā manaskarmasvabhāvikā // Abhidh-d_258 //
+saṃkhyā khalvapi vijñeyā manaskarmasvabhāvikā // 258 //
 
 akāryapravaṇo loko duḥkhabhāgī ca yadvaśāt /  
-rāgādīn bhavasaṃbandhānkleśānvakṣyāmi tānaham // Abhidh-d_259 //
+rāgādīn bhavasaṃbandhānkleśānvakṣyāmi tānaham // 259 //
 
 svaśaktijakriyodbhūtairviśeṣaiste tu nāmabhiḥ /  
-āttasāmānyasaṃjñākāścodyante 'nuśayādibhiḥ // Abhidh-d_260 //
+āttasāmānyasaṃjñākāścodyante 'nuśayādibhiḥ // 260 //
 
 rāgapratighasaṃmohamānakāṅkṣākudṛṣṭayaḥ /  
-ṣaḍete 'nuśayāḥ proktāḥ śreyodvāravibandhinaḥ // Abhidh-d_261 //
+ṣaḍete 'nuśayāḥ proktāḥ śreyodvāravibandhinaḥ // 261 //
 
 rāgadvedhāt matāḥ sapta dṛṣṭibhedāddaśa smṛtāḥ /  
-bhūyo 'ṣṭānavatirjñeyā dhātvākārādibhedataḥ // Abhidh-d_262 //
+bhūyo 'ṣṭānavatirjñeyā dhātvākārādibhedataḥ // 262 //
 
 kāmarāgo bhavākhyaśca dvidhāḥ rāgaḥ prabhidyate /  
-prāyo bahiṣpravṛttatvādantarvattyādibhedataḥ // Abhidh-d_263 //
+prāyo bahiṣpravṛttatvādantarvattyādibhedataḥ // 263 //
 
 satkāyāntadvayagrāhau mithyādarśanameva ca /  
-dṛṣṭiśīlavratāmarśāvityetāḥ pañca dṛṣṭayaḥ // Abhidh-d_264 //
+dṛṣṭiśīlavratāmarśāvityetāḥ pañca dṛṣṭayaḥ // 264 //
 
 daśeha duḥkhadṛggheyāḥ sapta hetvīkṣaṇakṣayāḥ /  
-saptāpavargadṛggheyāḥ aṣṭau mārgekṣaṇakṣayāḥ // Abhidh-d_265 //
+saptāpavargadṛggheyāḥ aṣṭau mārgekṣaṇakṣayāḥ // 265 //
 
 dṛṣṭiheyāvalambitvātsadākāraparigrahāt /  
-rāgādayastu catvāro jñeyā mārgadvayakṣayāḥ // Abhidh-d_266 //
+rāgādayastu catvāro jñeyā mārgadvayakṣayāḥ // 266 //
 
 pratikalpavaśotpatterdṛṣṭikāṅkṣe tu dṛkkṣaye /  
-rūpepyevaṃ tathārūpye pratighānuśayādṛte // Abhidh-d_267 //
+rūpepyevaṃ tathārūpye pratighānuśayādṛte // 267 //
 
 bhavāgre kṣāntiheyā ye dṛggheyā eva te matāḥ /  
-jñānavadhyāstu ye tasminnabhyāsenaiva tatkṣayaḥ // Abhidh-d_268 //
+jñānavadhyāstu ye tasminnabhyāsenaiva tatkṣayaḥ // 268 //
 
 ahaṃ mameti yā dṛṣṭirasau satkāyadṛk smṛtā /  
-taducchedadhruvagrāhau yau sāntargrāhadṛṅmatā // Abhidh-d_269 //
+taducchedadhruvagrāhau yau sāntargrāhadṛṅmatā // 269 //
 
 phalahetvapavādo yaḥ sā mithyādṛṣṭirucyate /  
-jñeyo dṛṣṭiparāmarśaḥ hīnavastūttamagrahaḥ // Abhidh-d_270 //
+jñeyo dṛṣṭiparāmarśaḥ hīnavastūttamagrahaḥ // 270 //
 
 ahetāvapathe caiva taddhi śīlavratāhvayaḥ /  
-duḥkhabhrāntyapathādānāttadṛṣṭyutsārya eva saḥ // Abhidh-d_271 //
+duḥkhabhrāntyapathādānāttadṛṣṭyutsārya eva saḥ // 271 //
 
 satkāyadṛṣṭyavacchedo dharmamātrekṣaṇādyataḥ /  
-duḥkhābhisamaye tacca taddṛggheyaiva so 'pyataḥ // Abhidh-d_272 //
+duḥkhābhisamaye tacca taddṛggheyaiva so 'pyataḥ // 272 //
 
 dvayaṃ dṛṣṭiparāmarśādekaḥ satkāyadṛṣṭitaḥ /  
-antargrāhārdhamanyastu viparyāsaḥ prakalpyate // Abhidh-d_273 //
+antargrāhārdhamanyastu viparyāsaḥ prakalpyate // 273 //
 
 nitīraṇasamāropaviparītapravṛttitaḥ /  
-viparyāsoktireṣveva dṛgvaśāt cittasaṃjñayoḥ // Abhidh-d_274 //
+viparyāsoktireṣveva dṛgvaśāt cittasaṃjñayoḥ // 274 //
 
 sapta mānavidhāstribhyo nava mānavidhāstridhā /  
-tridhātyunnamanādibhyaḥ svotkarṣādyasti nāstitā // Abhidh-d_275 //
+tridhātyunnamanādibhyaḥ svotkarṣādyasti nāstitā // 275 //
 
 vadhādiparyavasthānaṃ kaukṛtyamaśubhaṃ vidhāḥ /  
-vibhavecchā ca nāryasya jāyante hetvabhāvataḥ // Abhidh-d_276 //
+vibhavecchā ca nāryasya jāyante hetvabhāvataḥ // 276 //
 
 duḥkhātsamudayāccaiva sarvagānāṃ vyavasthitiḥ /  
-taddṛṣṭiheyajātīnāṃ sarvāsāṃ dvipadasthiteḥ // Abhidh-d_277 //
+taddṛṣṭiheyajātīnāṃ sarvāsāṃ dvipadasthiteḥ // 277 //
 
 kāṅkṣā pañca dṛśo 'vidyā tadvyāmiśrātha kevalāḥ /  
-sapta sarvatragā duḥkhāddhenorebhyaścatuṣṭayam // Abhidh-d_278 //
+sapta sarvatragā duḥkhāddhenorebhyaścatuṣṭayam // 278 //
 
 dravyato daśa caikaśca nāmnā sapta tu te matāḥ /  
-rāgapratighamānāstu paricchedapravartinaḥ // Abhidh-d_279 //
+rāgapratighamānāstu paricchedapravartinaḥ // 279 //
 
 prakārāntaravartitvātsakṛtsarvasvabhūgatiḥ /  
-dhātvantarāvalambitvātpūrvoktā eva sarvagāḥ // Abhidh-d_280 //
+dhātvantarāvalambitvātpūrvoktā eva sarvagāḥ // 280 //
 
 navordhvadhātukāsteṣāmādyā dṛṣṭidvayādṛte /  
-teṣāṃ sahabhuvo dharmāḥ prāptivarjyāśca sarvagāḥ // Abhidh-d_281 //
+teṣāṃ sahabhuvo dharmāḥ prāptivarjyāśca sarvagāḥ // 281 //
 
 kāṅkṣāmithyādṛgābhyāṃ ca miśrāvidyātha kevalā /  
-nirodhamārgadṛggheyāḥ ṣaḍete nirmalekṣiṇaḥ // Abhidh-d_282 //
+nirodhamārgadṛggheyāḥ ṣaḍete nirmalekṣiṇaḥ // 282 //
 
 svabhūmereva nirvāṇaṃ mārgasthannavabhūmikaḥ /  
-taddṛśyaviṣayo 'nyo 'nyo hetutvāddhetubhāvataḥ // Abhidh-d_283 //
+taddṛśyaviṣayo 'nyo 'nyo hetutvāddhetubhāvataḥ // 283 //
 
 na rāgaḥ śaktyahetutvānna dveṣo 'naparādhataḥ /  
-namāno 'tipraśāntatvānna bhāvatvād dṛśo 'parāḥ // Abhidh-d_284 //
+namāno 'tipraśāntatvānna bhāvatvād dṛśo 'parāḥ // 284 //
 
 sarvago 'nuśayaḥ kṛtsnāmanuśete svadhātugaḥ /  
-svāmālambanato bhūmiṃ svanikāyaṃ tvasarvagaḥ // Abhidh-d_285 //
+svāmālambanato bhūmiṃ svanikāyaṃ tvasarvagaḥ // 285 //
 
 asvīkārādvipakṣatvānnordhvabhūmārgagocaraḥ /  
-saṃprayogiṇi tu svasminnahīne saṃprayogataḥ // Abhidh-d_286 //
+saṃprayogiṇi tu svasminnahīne saṃprayogataḥ // 286 //
 
 dhātrīvastramalanyāyaiḥ khacarāmbucarakramaiḥ /  
-ete 'nuśerate yasmāttasmādanuśayāḥ smṛtāḥ // Abhidh-d_287 //
+ete 'nuśerate yasmāttasmādanuśayāḥ smṛtāḥ // 287 //
 
 svairiṣṭādibhirākāraiḥ paramāṇukṣaṇeṣvapi /  
-yato 'nuśerate caite tataścānuśayā matāḥ // Abhidh-d_288 //
+yato 'nuśerate caite tataścānuśayā matāḥ // 288 //
 
 ādyaṃ dṛṣṭidvayaṃ kāme nivṛtāvyākṛtaṃ matam /  
-dhātudvaye tu sarve 'pi nivṛtāvyākṛtā malāḥ // Abhidh-d_289 //
+dhātudvaye tu sarve 'pi nivṛtāvyākṛtā malāḥ // 289 //
 
 kāmeṣvakuśalāḥ śeṣāḥ rāgadveṣatamāṃsyataḥ /  
-trīṇyevāśubhamūlāni pañcakāraṇayogataḥ // Abhidh-d_290 //
+trīṇyevāśubhamūlāni pañcakāraṇayogataḥ // 290 //
 
 avyākṛtadvayasyāpi trīṇi mūlāni tatsamāḥ /  
-avidyā dhīśca tṛṣṇā ca na kāṅkṣāmānadṛṣṭayaḥ // Abhidh-d_291 //
+avidyā dhīśca tṛṣṇā ca na kāṅkṣāmānadṛṣṭayaḥ // 291 //
 
 calatvādūrdhvavṛttitvādavyāpitvādyathākramam /  
-sūtrasyārthāparijñānādaheturdhyāyicodanāt // Abhidh-d_292 //
+sūtrasyārthāparijñānādaheturdhyāyicodanāt // 292 //
 
 praśnavyākaraṇānyākhyaccatvāri vadatāṃ varaḥ /  
-śiṣyāṇāṃ vādaśikṣārthaṃ sthitīnāṃ ca catuṣṭayīm // Abhidh-d_293 //
+śiṣyāṇāṃ vādaśikṣārthaṃ sthitīnāṃ ca catuṣṭayīm // 293 //
 
 ekāṃśākhyaṃ vibhajyākhyaṃ pṛcchākhyaṃ sthāpyameva ca /  
-maraṇaprasavotkarṣajīvadravyānyatādivat // Abhidh-d_294 //
+maraṇaprasavotkarṣajīvadravyānyatādivat // 294 //
 
 sthānavāditvasaṃjñaikā parikalpāhvayā parā /  
-anyā pratipadākhyānyā jñānavāditvasaṃjñitā // Abhidh-d_295 //
+anyā pratipadākhyānyā jñānavāditvasaṃjñitā // 295 //
 
 mānapratighasaṃrāgairvartamāno 'jjhitakriyaiḥ /  
-jātā yatrāprahīṇāśca saṃyuktastatra vastuni // Abhidh-d_296 //
+jātā yatrāprahīṇāśca saṃyuktastatra vastuni // 296 //
 
 ajātairmānasairetaiḥ sarvatrānyaiḥ svakādhvikaiḥ /  
-sarvatrājaistathā śeṣaiḥ saṃyuktā skandhasantatiḥ // Abhidh-d_297 //
+sarvatrājaistathā śeṣaiḥ saṃyuktā skandhasantatiḥ // 297 //
 
 dvayamevātra niṣpannaṃ tṛtīyaṃ tūpacārataḥ /  
-sadasaddhetutā yasmānmadhyasthaiśca parigrahāt // Abhidh-d_298 //
+sadasaddhetutā yasmānmadhyasthaiśca parigrahāt // 298 //
 
 sarvamasti pradeśo 'sti sarvaṃ nāstīti cāparaḥ /  
-avyākṛtāstivādīti catvāro vādinaḥ smṛtāḥ // Abhidh-d_299 //
+avyākṛtāstivādīti catvāro vādinaḥ smṛtāḥ // 299 //
 
 ebhyo yaḥ prathamo vādī bhajate sādhutāmasau /  
-tarkābhimāninastvanyeyuktyāgamabahiṣkṛtāḥ // Abhidh-d_300 //
+tarkābhimāninastvanyeyuktyāgamabahiṣkṛtāḥ // 300 //
 
 icchatyadhvatrayaṃ yasmāt kṛtyataśca dhruvatrayam /  
-sarvāstivāda ityuktastasmādādyaścaturvidhaḥ // Abhidh-d_301 //
+sarvāstivāda ityuktastasmādādyaścaturvidhaḥ // 301 //
 
 bhāvāṅkānyathikākhyau dvāvavasthānyathiko paraḥ /  
-anyathānyathikaścānyaḥ, tṛtīyo yuktivādyataḥ // Abhidh-d_302 //
+anyathānyathikaścānyaḥ, tṛtīyo yuktivādyataḥ // 302 //
 
 kāritreṇādhvanāmepa vyavasthāmabhivāñchati /  
-tatkurvanvartamāno 'dhvā kṛte 'tīto 'kṛte paraḥ // Abhidh-d_303 //
+tatkurvanvartamāno 'dhvā kṛte 'tīto 'kṛte paraḥ // 303 //
 
 buddhyā yasyekṣyate cihnaṃ tatsaṃjñeyaṃ caturvidham /  
-paramārthena saṃvṛtyā dvayenāpekṣayāpi ca // Abhidh-d_304 //
+paramārthena saṃvṛtyā dvayenāpekṣayāpi ca // 304 //
 
 sadatītāsamutpannaṃ buddhoktervartamānavat /  
-dhīnāmagocaratvacca tatsattvaṃ vartamānavat // Abhidh-d_305 //
+dhīnāmagocaratvacca tatsattvaṃ vartamānavat // 305 //
 
 nāsadālambanā buddhirāgamādupapattitaḥ /  
-anyāpekṣye 'tha saṃbandhaprtiṣedho 'śvaśṛṅgayoḥ // Abhidh-d_306 //
+anyāpekṣye 'tha saṃbandhaprtiṣedho 'śvaśṛṅgayoḥ // 306 //
 
 rūpādau vastuni kṣīṇe satyevotpadyate matiḥ /  
-sā jñānasyāsanākārā śāstustathānyacittavat // Abhidh-d_307 //
+sā jñānasyāsanākārā śāstustathānyacittavat // 307 //
 
 harṣotpādabhayodvegasmṛtyutpattyaṅgabhāvataḥ /  
-sāṅgasya śaktyabhivyakteḥ sadīpaghaṭarūpavat // Abhidh-d_308 //
+sāṅgasya śaktyabhivyakteḥ sadīpaghaṭarūpavat // 308 //
 
 janīhākartṛ sādhyatvātpañcabhāvavikāravat /  
-sataḥ kriyāṅgatādṛṣṭervikāryaprāpyakarmavat // Abhidh-d_309 //
+sataḥ kriyāṅgatādṛṣṭervikāryaprāpyakarmavat // 309 //
 
 dvitīyaṃ janma jātasya vastuno nopapadyate /  
-mukhyasattā guṇābhāvādgauṇī sattā na vidyate // Abhidh-d_310 //
+mukhyasattā guṇābhāvādgauṇī sattā na vidyate // 310 //
 
 sādharmye sati tadvṛttervyāhāraṃ madhuroktivat /  
-āviṣṭaliṅgamukhyasya janmeṣṭaṃ dārakādivat // Abhidh-d_311 //
+āviṣṭaliṅgamukhyasya janmeṣṭaṃ dārakādivat // 311 //
 
 syātkhapuṣpaiḥ khamutphullaṃ syāñjaṭālaśca darduraḥ /  
-svabhāvo yadi bhāvanāṃ prāgabhūtvā samudbhavet // Abhidh-d_312 //
+svabhāvo yadi bhāvanāṃ prāgabhūtvā samudbhavet // 312 //
 
 sthitiśaktiparityaktāndharmānnāśānvitodayān /  
-vada somya kathaṃ yāti pratītyā vastu vastutām // Abhidh-d_313 //
+vada somya kathaṃ yāti pratītyā vastu vastutām // 313 //
 
 loke dṛṣṭaḥ satoreva parasparamanugrahaḥ /  
-tadvadevopaghāto 'pi nāśvaśṛṅgāhipādayoḥ // Abhidh-d_314 //
+tadvadevopaghāto 'pi nāśvaśṛṅgāhipādayoḥ // 314 //
 
 yatpratītyasamutpannaṃ tatsvabhāvānna vidyate /  
-na vidyate svabhāvādyadvidyate tattato 'nyathā // Abhidh-d_315 //
+na vidyate svabhāvādyadvidyate tattato 'nyathā // 315 //
 
 prakurvanti daśāmātraṃ hetavo vastunaḥ sataḥ /  
-rājatvaṃ rājaputrasya sātmakasyaiva mantriṇaḥ // Abhidh-d_316 //
+rājatvaṃ rājaputrasya sātmakasyaiva mantriṇaḥ // 316 //
 
 dharmāṇāṃ sati sāmagrye sāmarthyamupajāyate /  
-citānāṃ paramāṇūnāṃ yadvadātmopalambhane // Abhidh-d_317 //
+citānāṃ paramāṇūnāṃ yadvadātmopalambhane // 317 //
 
 karmātītamasadyasya phalaṃ bhāvi karotyasat /  
-vyaktaṃ vandhyāsutastasya jāyate vyantarātmajāt // Abhidh-d_318 //
+vyaktaṃ vandhyāsutastasya jāyate vyantarātmajāt // 318 //
 
 nāmasallakṣaṇābhāvād dravyasatyāṅkasiddhitaḥ /  
-anāgatābhyatītasya nāsti prajñaptisatyatā // Abhidh-d_319 //
+anāgatābhyatītasya nāsti prajñaptisatyatā // 319 //
 
 ko vighnaḥ aṅgavaikalyam na tatsarvāstitā sadā /  
-tatkathaṃ śrūyatāṃ sadbhyaḥ durbodhā khalu dharmatā // Abhidh-d_320 //
+tatkathaṃ śrūyatāṃ sadbhyaḥ durbodhā khalu dharmatā // 320 //
 
 vartamānādhvasaṃpātāt sāmagryāṅgaparigrahāt /  
-labdhaśakteḥ phalākṣepaḥ kāritramabhidhīyate // Abhidh-d_321 //
+labdhaśakteḥ phalākṣepaḥ kāritramabhidhīyate // 321 //
 
 na vartamānatā rūpamatītājātatā na ca /  
-yato 'to nādhvasaṃcārād rūpātmānyathateṣyate // Abhidh-d_322 //
+yato 'to nādhvasaṃcārād rūpātmānyathateṣyate // 322 //
 
 avasthā jāyate kācidvidyamānasya vastunaḥ /  
-tathā śaktistathā velā tathā sattā tathā kriyā // Abhidh-d_323 //
+tathā śaktistathā velā tathā sattā tathā kriyā // 323 //
 
 parikalpairjagadvyāptaṃ mūrkhacittānurañjibhiḥ /  
-yastu vidvanmanogrāhī parikalpaḥ sa durlabhaḥ // Abhidh-d_324 //
+yastu vidvanmanogrāhī parikalpaḥ sa durlabhaḥ // 324 //
 
 anyasarvatragairbaddhaḥ prahīṇe duḥkhadṛkkṣaye /  
-prahīṇe prākprakāre 'pi śeṣaistadavalambibhiḥ // Abhidh-d_325 //
+prahīṇe prākprakāre 'pi śeṣaistadavalambibhiḥ // 325 //
 
 dharmāḥ ṣoḍaśa vijñeyāḥ pratyekaṃ tribhavātmakāḥ /  
-pañcadhā nirmalāścaiva vijñānāni tathaiva ca // Abhidh-d_326 //
+pañcadhā nirmalāścaiva vijñānāni tathaiva ca // 326 //
 
 dhātvāyatanasatyeṣu prakāreṣu ca lakṣayet /  
-dharmasaṃgrahavijñānajñānānuśayacoditaḥ // Abhidh-d_327 //
+dharmasaṃgrahavijñānajñānānuśayacoditaḥ // 327 //
 
 saduḥkhahetudṛggheyāḥ kāmāptā bhāvanākṣayāḥ /  
-svakatrayaikarūpāptivirajāścittagocarāḥ // Abhidh-d_328 //
+svakatrayaikarūpāptivirajāścittagocarāḥ // 328 //
 
 ātmīyādhastrayaikordhvanirmalānāṃ tu rūpajāḥ /  
-ārūpyāptāstridhātvāptatrikanirmalagocarāḥ // Abhidh-d_329 //
+ārūpyāptāstridhātvāptatrikanirmalagocarāḥ // 329 //
 
 sarve svādhikavijñeyāḥ samaniryāṇadṛkkṣayāḥ /  
-niṣkleśāstribhavāptāntyatrayanirmalagocarāḥ // Abhidh-d_330 //
+niṣkleśāstribhavāptāntyatrayanirmalagocarāḥ // 330 //
 
 kāmāptaṃ pañcaviṣayo rūpāptaṃ tvaṣṭagocaraḥ /  
-ārupyāptaṃ daśānāṃ tu daśānāmeva cāmalam // Abhidh-d_331 //
+ārupyāptaṃ daśānāṃ tu daśānāmeva cāmalam // 331 //
 
 kāmāptamūrdhvadharmārthe vijñāne svabhuvastrayaḥ /  
-rūpāptā bhāvanāheyāḥ sarvagāścānuśerate // Abhidh-d_332 //
+rūpāptā bhāvanāheyāḥ sarvagāścānuśerate // 332 //
 
 catvāraḥ parivṛtte sve rūpāptāḥ khalvapi trayaḥ /  
-ārūpyāvacarāḥ sārdhaṃ sarvagairbhāvanākṣayāḥ // Abhidh-d_333 //
+ārūpyāvacarāḥ sārdhaṃ sarvagairbhāvanākṣayāḥ // 333 //
 
 tadvadeva dvitīye 'pi pañcame 'pi tathaiva ca /  
-sāsravālambanāḥ sve ca tṛtīye 'pyanuśerate // Abhidh-d_334 //
+sāsravālambanāḥ sve ca tṛtīye 'pyanuśerate // 334 //
 
 parivṛtte tu kāmāptāḥ saṃskṛtārthāvalambinaḥ /  
-śeṣaṃ pūrvavadākhyeyam caturthe 'pi tṛtīyavat // Abhidh-d_335 //
+śeṣaṃ pūrvavadākhyeyam caturthe 'pi tṛtīyavat // 335 //
 
 parivṛtte tu kāmāptāścatvāro 'nyatra pūrvavat /  
-rūpāpte prathame 'dhastāt trayaḥ sve khalvapi trayaḥ // Abhidh-d_336 //
+rūpāpte prathame 'dhastāt trayaḥ sve khalvapi trayaḥ // 336 //
 
 ārūpyāḥ sarvagāḥ sārdhaṃ bhāvanāpathasaṃkṣayaiḥ /  
-parivṛtte trayo 'dhastāt catvāraśca svadhātutaḥ // Abhidh-d_337 //
+parivṛtte trayo 'dhastāt catvāraśca svadhātutaḥ // 337 //
 
 ārūpyāptāśca catvāro nikāyā anuśerate /  
-tadvadeva dvitīye 'pi pañcame 'pi tathaiva ca // Abhidh-d_338 //
+tadvadeva dvitīye 'pi pañcame 'pi tathaiva ca // 338 //
 
 sāsravālambanāḥ sve ca tṛtīye 'pyanuśerate /  
-parivṛtte tu rūpāptāḥ saṃskṛtārthāvalambinaḥ // Abhidh-d_339 //
+parivṛtte tu rūpāptāḥ saṃskṛtārthāvalambinaḥ // 339 //
 
 anyattu pūrvavajjñeyaṃ caturthe 'pi tṛtīyavat /  
-tṛtīyavatparāvṛtte ārūpyādye nibodhayet // Abhidh-d_340 //
+tṛtīyavatparāvṛtte ārūpyādye nibodhayet // 340 //
 
 sve trayaḥ kāmadhātvāptā rūpāptāśca trayastrayaḥ /  
-rūpāptavatparāvṛtte dvitīye pañcame tathā // Abhidh-d_341 //
+rūpāptavatparāvṛtte dvitīye pañcame tathā // 341 //
 
 tṛtīye khalvapi sve ca sāsravārthāvalambinaḥ /  
-parāvṛtte svadhātvāptāḥ saṃskṛtārthāvalambinaḥ // Abhidh-d_342 //
+parāvṛtte svadhātvāptāḥ saṃskṛtārthāvalambinaḥ // 342 //
 
 anyattvādyavadākhyeyaṃ caturthe 'pi tṛtīyavat /  
-ādyavattu parāvṛtte vijñāne nirdiśed budhaḥ // Abhidh-d_343 //
+ādyavattu parāvṛtte vijñāne nirdiśed budhaḥ // 343 //
 
 bhāvanāpathahātavyo nikāyaḥ sarvagaiḥ saha /  
-anuśete dvidhātvāpto vyārūpyāścakṣurindriye // Abhidh-d_344 //
+anuśete dvidhātvāpto vyārūpyāścakṣurindriye // 344 //
 
 nikāyāḥ kāmarūpāptāścakṣurindriyagocare /  
-duḥkhahetudṛgabhyāsaprahātavyāstrayastrayaḥ // Abhidh-d_345 //
+duḥkhahetudṛgabhyāsaprahātavyāstrayastrayaḥ // 345 //
 
 ārūpyā bhāvanāheyāḥ sarvagāścānuśerate /  
-parivṛtte tu catvāraḥ samadṛkkṣayavarjitāḥ // Abhidh-d_346 //
+parivṛtte tu catvāraḥ samadṛkkṣayavarjitāḥ // 346 //
 
 duḥkhendriye tu kāmāptaḥ svaireva saha sarvagaiḥ /  
-tadgocare tu vijñāne nikāyā anuśerate // Abhidh-d_347 //
+tadgocare tu vijñāne nikāyā anuśerate // 347 //
 
 kāmāpannāstrayo rūpāḥ sarvagābhyāsasaṃkṣayāḥ /  
-paravṛtte tu catvāraḥ kāmāptā anuśerate // Abhidh-d_348 //
+paravṛtte tu catvāraḥ kāmāptā anuśerate // 348 //
 
 trayo rūpabhavādantyādbhāvanāheyasarvagāḥ /  
-sakalā dviṣparāvṛtteścatvāraścānuśerate // Abhidh-d_349 //
+sakalā dviṣparāvṛtteścatvāraścānuśerate // 349 //
 
 sukhendriye tadālambe citte tadgocare 'pi ca /  
-kāmādyāptāḥ yathāyogaṃ sarvagāścānuśerate // Abhidh-d_350 //
+kāmādyāptāḥ yathāyogaṃ sarvagāścānuśerate // 350 //
 
 tridhātusaṃgṛhītāstu sakalā manaindriye /  
-tadālambini vijñāne sarvasaṃskṛtagocarāḥ // Abhidh-d_351 //
+tadālambini vijñāne sarvasaṃskṛtagocarāḥ // 351 //
 
 saṃskṛtālambanā eva parivṛtte 'nuśerate /  
-viśeṣo dviḥparāvṛttau vidyate 'tra na kaścana // Abhidh-d_352 //
+viśeṣo dviḥparāvṛttau vidyate 'tra na kaścana // 352 //
 
 duḥkhaṃ darśanaheyādeścittāccittāni kāminaḥ /  
-bhavatyanantaraṃ ṣaḍ vā tasyorddhvaṃ pañca pañca vā // Abhidh-d_353 //
+bhavatyanantaraṃ ṣaḍ vā tasyorddhvaṃ pañca pañca vā // 353 //
 
 rūpadhātūpapannasya cittāni tu vinirdiśet /  
-ekaṃ vā pañca vā ṣaḍ vā sapta vā yadi vā daśa // Abhidh-d_354 //
+ekaṃ vā pañca vā ṣaḍ vā sapta vā yadi vā daśa // 354 //
 
 ārūpyadhātujātasya cittānīmāni lakṣayet /  
-svadhātukāni pañcaiva cyutikāle daśānyataḥ // Abhidh-d_355 //
+svadhātukāni pañcaiva cyutikāle daśānyataḥ // 355 //
 
 sācivyādanuśāyitvāccittaṃ sānuśayaṃ matam /  
-dvidhā vā kliṣṭamakliṣṭamekadhaivāpadiśyate // Abhidh-d_356 //
+dvidhā vā kliṣṭamakliṣṭamekadhaivāpadiśyate // 356 //
 
 mohātsatkāyadṛktasyā antagrāhekṣaṇaṃ tataḥ /  
-kāṅkṣāmithyekṣaṇaṃ tasyāḥ śīlāmarśastato dṛśaḥ // Abhidh-d_357 //
+kāṅkṣāmithyekṣaṇaṃ tasyāḥ śīlāmarśastato dṛśaḥ // 357 //
 
 rāgaḥ svadṛśi mānaśva dveṣo 'nyatra pratāyate /  
-jñeyaḥ pravṛttibāhulyādevameṣāmanukramaḥ // Abhidh-d_358 //
+jñeyaḥ pravṛttibāhulyādevameṣāmanukramaḥ // 358 //
 
 sadasanmitrayogāttu tadvṛttyaniyamo mataḥ /  
-kleśa utpadyate kaścitsaṃpūrṇaiḥ kāraṇaistribhiḥ // Abhidh-d_359 //
+kleśa utpadyate kaścitsaṃpūrṇaiḥ kāraṇaistribhiḥ // 359 //
 
 vyavidyāḥ sakalāḥ kleśāḥ kāme kāmāsravo mataḥ /  
-styānauddhatye ca hitvordhvaṃ samānatvādbhavāstravaḥ // Abhidh-d_360 //
+styānauddhatye ca hitvordhvaṃ samānatvādbhavāstravaḥ // 360 //
 
 avidyākhyastu mūlatvādavidyā sārvadhātukī /  
-tathaughayogā dṛgvarjjaṃ tatpṛthaktvantu pāṭavāt // Abhidh-d_361 //
+tathaughayogā dṛgvarjjaṃ tatpṛthaktvantu pāṭavāt // 361 //
 
 sāvidyā dve upādāne yathāktau dve tu dṛṅmaye /  
-catasro 'pyekamantyaikaṃ kumārgādisamāśrayāt // Abhidh-d_362 //
+catasro 'pyekamantyaikaṃ kumārgādisamāśrayāt // 362 //
 
 śeṣāstraidhātukāstvantye sātmabhāvapravṛttitaḥ /  
-saṃyojanādibhiḥ śabdairdarśitāḥ pañcadhā punaḥ // Abhidh-d_363 //
+saṃyojanādibhiḥ śabdairdarśitāḥ pañcadhā punaḥ // 363 //
 
 nava saṃyojanānyasminnīrṣyāmātsaryameva ca /  
-dravyāmarṣaṇasāmānyād dṛśaḥ saṃyojanadvayam // Abhidh-d_364 //
+dravyāmarṣaṇasāmānyād dṛśaḥ saṃyojanadvayam // 364 //
 
 śeṣāṇyanuśayāḥ pañca pañcadhā pañcadhā punaḥ /  
-jagādāvarabhāgīyamūrdhvabhāgīyameva ca // Abhidh-d_365 //
+jagādāvarabhāgīyamūrdhvabhāgīyameva ca // 365 //
 
 ādyantye dve dṛśau kāṅkṣākāmacchando dvireva yaḥ /  
-dvābhyāṃ kāmānatikrāntiḥ punarānayanaṃ tribhiḥ // Abhidh-d_366 //
+dvābhyāṃ kāmānatikrāntiḥ punarānayanaṃ tribhiḥ // 366 //
 
 dvyekadṛggheyakāryokterdṛṣṭiheyamukhagrahāt /  
-sarvadṛggheyabhāktve 'pi trayametadudāhṛtam // Abhidh-d_367 //
+sarvadṛggheyabhāktve 'pi trayametadudāhṛtam // 367 //
 
 sarvānarthanidānatvānmārgapratyarthibhāvataḥ /  
-tathyohāvidhuratvācca trisaṃyojanadeśanā // Abhidh-d_368 //
+tathyohāvidhuratvācca trisaṃyojanadeśanā // 368 //
 
 dvau rūpārūpajau rāgau mānamohoddhavāstrayaḥ /  
-trivedanānuśāyitvād dṛḍhatvādbandhanatrayam // Abhidh-d_369 //
+trivedanānuśāyitvād dṛḍhatvādbandhanatrayam // 369 //
 
 dvipakṣagranthanād granthāścatvāraḥ samudāhṛtāḥ /  
-abhidhyākhyāstathā dveṣaḥ parāmarśadvayaṃ tathā // Abhidh-d_370 //
+abhidhyākhyāstathā dveṣaḥ parāmarśadvayaṃ tathā // 370 //
 
 upakleśāstu vijñeyāḥ saṃrambhādyā yathoditāḥ /  
-sarve vā caitasāḥ kliṣṭāḥ saṃskāraskandhasaṃjñitāḥ // Abhidh-d_371 //
+sarve vā caitasāḥ kliṣṭāḥ saṃskāraskandhasaṃjñitāḥ // 371 //
 
 mūlakleśamalāstvanye ṣaḍupakleśasaṃjñitāḥ /  
-śāṭhyopanāhapradāśamāyāmadaviheṭhanāḥ // Abhidh-d_372 //
+śāṭhyopanāhapradāśamāyāmadaviheṭhanāḥ // 372 //
 
 mrarkṣyerṣyāhryanapatrāpyastyānamiddhoddhavakrudhaḥ /  
-mātsaryaṃ kukṛtatvaṃ ca daśadhā paryavasthitiḥ // Abhidh-d_373 //
+mātsaryaṃ kukṛtatvaṃ ca daśadhā paryavasthitiḥ // 373 //
 
 ebhyo 'nunayaniṣyandā āhrīkyauddhatatādayaḥ /  
-mrakṣānapatrapāstyānamiddhādyā mohasaṃbhavāḥ // Abhidh-d_374 //
+mrakṣānapatrapāstyānamiddhādyā mohasaṃbhavāḥ // 374 //
 
 kaukṛtyaṃ vicikitsotthaṃ krodhādyā dveṣasambhavāḥ /  
-pramādastambhamārdva(?)kṣya māyāśāṭhyavijṛmbhikāḥ // Abhidh-d_375 //
+pramādastambhamārdva(?)kṣya māyāśāṭhyavijṛmbhikāḥ // 375 //
 
 kāyaduṣṭhūlatādyāśca jñeyā vyāmiśrasambhavāḥ /  
-pradāśo dṛkparāmarśaniṣyandaḥ śaṭhatā dṛśaḥ // Abhidh-d_376 //
+pradāśo dṛkparāmarśaniṣyandaḥ śaṭhatā dṛśaḥ // 376 //
 
 saumanasyena rāgasya saṃprayogaḥ sukhena ca /  
-dveṣasya daurmanasyena duḥkhena ca nigadyate // Abhidh-d_377 //
+dveṣasya daurmanasyena duḥkhena ca nigadyate // 377 //
 
 sarvairmohasya vittibhyāṃ caitasībhyāmasaddṛśaḥ /  
-kāṅkṣā ca daurmanasyena śeṣāṇāṃ sumanastayā // Abhidh-d_378 //
+kāṅkṣā ca daurmanasyena śeṣāṇāṃ sumanastayā // 378 //
 
 upekṣayā tu sarveṣām kāmāptānāmayaṃ vidhiḥ /  
-ito 'nyadhātujānāṃ tu pratibhūmyantaraṃ svakaiḥ // Abhidh-d_379 //
+ito 'nyadhātujānāṃ tu pratibhūmyantaraṃ svakaiḥ // 379 //
 
 īrṣyayā daurmanasyena kaukṛtyasya tathā krudhaḥ /  
-pradaṣṭeścopanaddheśca vihiṃsāyāstathaiva ca // Abhidh-d_380 //
+pradaṣṭeścopanaddheśca vihiṃsāyāstathaiva ca // 380 //
 
 mātsaryaṃ daurmanasyena saumanasyena kasyacit /  
-dvābhyāṃ māyā tathā śāṭhyaṃ mrakṣo middhaṃ tathaiva ca // Abhidh-d_381 //
+dvābhyāṃ māyā tathā śāṭhyaṃ mrakṣo middhaṃ tathaiva ca // 381 //
 
 madastu sumanaḥskandhasukhābhyāṃ saṃprayujyate /  
-āhrīkyamanapatrāpyaṃ styānauddhatye ca pañcabhiḥ // Abhidh-d_382 //
+āhrīkyamanapatrāpyaṃ styānauddhatye ca pañcabhiḥ // 382 //
 
-āhrīkyamanapatrāpyaṃ styānamiddhaṃ tathoddhavaḥ // Abhidh-d_383 //
+āhrīkyamanapatrāpyaṃ styānamiddhaṃ tathoddhavaḥ // 383 //
+
 samastālambināntyena tānvettyadhruvatādibhiḥ /  
-kleśātyantakṣayo 'ntyena saṃbhinnālambanena vā // Abhidh-d_384 //
+kleśātyantakṣayo 'ntyena saṃbhinnālambanena vā // 384 //
 
 asaṃbhinnārtha viṣayaṃ trayametad dvidheṣyate /  
-tasyaivaṃ paśyataḥ sākṣādudayavyayadarśanam // Abhidh-d_385 //
+tasyaivaṃ paśyataḥ sākṣādudayavyayadarśanam // 385 //
 
 skandheṣu jāyate paścāccakrabhramarikādivat /  
-sa pratītyasamutpādaṃ skandhānāṃ pratyavekṣate // Abhidh-d_386 //
+sa pratītyasamutpādaṃ skandhānāṃ pratyavekṣate // 386 //
 
 satyeṣu pātayitvataṃ tadā kaścitparīkṣate /  
-tadanityatvaduḥkhatve samavetya tataḥ punaḥ // Abhidh-d_387 //
+tadanityatvaduḥkhatve samavetya tataḥ punaḥ // 387 //
 
 akartṛkānnirīhāṃśca pratyayādhīnasaṃbhavān /  
-dṛṣṭvā sarveṣvanātmeti tattvākāraṃ niṣevate // Abhidh-d_388 //
+dṛṣṭvā sarveṣvanātmeti tattvākāraṃ niṣevate // 388 //
 
 anadhiṣṭhātṛkatvaṃ ca pāratantryaṃ ca paśyataḥ /  
-sarvadharmeṣu nairātmye sthirā buddhiḥ pravartate // Abhidh-d_389 //
+sarvadharmeṣu nairātmye sthirā buddhiḥ pravartate // 389 //
 
 svabhāvenāviśūnyatvād dharmamudrā udāhṛtā /  
-taduktyā ca taduktatvācchūnyākāro na deśitaḥ // Abhidh-d_390 //
+taduktyā ca taduktatvācchūnyākāro na deśitaḥ // 390 //
 
 gotradvārasamūhādīn dhātvādīnāṃ yathāyatham /  
-svasādhāraṇacihnābhyāṃ sadatopaparīkṣate // Abhidh-d_391 //
+svasādhāraṇacihnābhyāṃ sadatopaparīkṣate // 391 //
 
 pratiskandhaṃ tatastasya svābhāvyādiṣu tattvataḥ /  
-krameṇa jāyate paścātkauśalaṃ sthānasaptake // Abhidh-d_392 //
+krameṇa jāyate paścātkauśalaṃ sthānasaptake // 392 //
 
 nirmathnataḥ krameṇāsya duḥkhasatyabhavāraṇim /  
-śraddhāvīryasahāyasya tattvajñānānalārthinaḥ // Abhidh-d_393 //
+śraddhāvīryasahāyasya tattvajñānānalārthinaḥ // 393 //
 
 ākārapatitaṃ jñānaṃ tataḥ śamaniyāmakam /  
-bhāvanāmayamūṣmākhyaṃ jāyate sānuvartakam // Abhidh-d_394 //
+bhāvanāmayamūṣmākhyaṃ jāyate sānuvartakam // 394 //
 
 tatastathaiva mūrdhāno mithyādṛṣṭyupaghātinaḥ /  
-ūṣmabhyo 'dhikasāmarthyādratnaśraddhāvivardhinaḥ // Abhidh-d_395 //
+ūṣmabhyo 'dhikasāmarthyādratnaśraddhāvivardhinaḥ // 395 //
 
-........netvasminnubhayatrāpi paścimā // Abhidh-d_396 //
+........netvasminnubhayatrāpi paścimā // 396 //
+
 bhāvyate skandhadṛktvādau na tannirvāṇadarśinaḥ /  
-ākārāṃstulyajātīyān sarvatrātra tu nirdiśet // Abhidh-d_397 //
+ākārāṃstulyajātīyān sarvatrātra tu nirdiśet // 397 //
 
 draṣṭavyānyatarā tābhyaḥ pratyutpannā vivardhane /  
-catasṛbhyastvanyatamā pratyutpannā vivardhane // Abhidh-d_398 //
+catasṛbhyastvanyatamā pratyutpannā vivardhane // 398 //
 
 anāgatāstu bhāvyante catasro 'pyatra niścayāt /  
-mokṣe 'ntye saṃmukhībhūtāḥ samagrāḥ khalvanāgatāḥ // Abhidh-d_399 //
+mokṣe 'ntye saṃmukhībhūtāḥ samagrāḥ khalvanāgatāḥ // 399 //
 
 ākārāḥ khalu sarvepi bhāvyante gotralābhataḥ /  
-gotralābhe tu vijñeyā sabhāgākārabhāvanā // Abhidh-d_400 //
+gotralābhe tu vijñeyā sabhāgākārabhāvanā // 400 //
 
 sarvatrākiraṇe mūrdhno nirodhākiraṇaidhane /  
-dharmākhyāḥ saṃmukhībhūtāścatasraḥ khalvanāgatāḥ // Abhidh-d_401 //
+dharmākhyāḥ saṃmukhībhūtāścatasraḥ khalvanāgatāḥ // 401 //
 
 ākārāḥ sakalāstatra bhāvyante gotralābhataḥ /  
-sarvābhyo 'nyatarotpannāḥ satyatrayavivardhane // Abhidh-d_402 //
+sarvābhyo 'nyatarotpannāḥ satyatrayavivardhane // 402 //
 
 anāgatāścatasrastu bhāvyante tatra niścayāt /  
-ākārāḥ sakalā jñeyāḥ kṣāntivinyasane śṛṇu // Abhidh-d_403 //
+ākārāḥ sakalā jñeyāḥ kṣāntivinyasane śṛṇu // 403 //
 
 sarvatrāntyāḥ samutpannāścatasraḥ khalvanāgatāḥ /  
-ākārāḥ sakalāstatra bhāvyante cāpyanāgatāḥ // Abhidh-d_404 //
+ākārāḥ sakalāstatra bhāvyante cāpyanāgatāḥ // 404 //
 
 pratyutpannāgryadharmeṣu dharmākhyā smṛtyupasthitiḥ /  
-anāgatāstu bhāvyante catastrasteṣu niścayāt // Abhidh-d_405 //
+anāgatāstu bhāvyante catastrasteṣu niścayāt // 405 //
 
 ākārāḥ khaluḥ catvāro dṛṅmārgasadṛśatvataḥ /  
-yathoṣmakiraṇe tadvad draṣṭavyaṃ dṛṣṭivartmani // Abhidh-d_406 //
+yathoṣmakiraṇe tadvad draṣṭavyaṃ dṛṣṭivartmani // 406 //
 
 antyāṃ mārgānvayajñāne pratyutpannāṃ vinirdiśet /  
-catasro 'nāgatāstadvat ṣoḍaśākārabhāvanāḥ // Abhidh-d_407 //
+catasro 'nāgatāstadvat ṣoḍaśākārabhāvanāḥ // 407 //
 
 tadūrdhvamapi cāryasya sarvāpūrvaguṇodaye /  
-śrutacintāmayaṃ hitvā sūkṣmasūkṣmaṃ vyapohya ca // Abhidh-d_408 //
+śrutacintāmayaṃ hitvā sūkṣmasūkṣmaṃ vyapohya ca // 408 //
 
 bālasyārambhamārge tu caturbhūmivinirjayaiḥ /  
-bhūtāmanyatarāṃ tābhyaścatasraḥ khalvanāgatāḥ // Abhidh-d_409 //
+bhūtāmanyatarāṃ tābhyaścatasraḥ khalvanāgatāḥ // 409 //
 
 ānantaryapathe muktāvantyāṃ sarvāstvanāgatāḥ /  
-antye dhyāne prayogādimārgeṣvaṣṭāsu pūrvavat // Abhidh-d_410 //
+antye dhyāne prayogādimārgeṣvaṣṭāsu pūrvavat // 410 //
 
 tisrastu navame vidyāt maulabhūmipraveśataḥ /  
-sāmantakaprayoge tu catasro 'ntyāthavā bhavet // Abhidh-d_411 //
+sāmantakaprayoge tu catasro 'ntyāthavā bhavet // 411 //
 
 divyākṣiśrutyabhijñāyāṃ vimokṣādau tathaiva ca /  
-prathamāṃ saṃmukhībhūtāṃ catasraḥ khalvanāgatāḥ // Abhidh-d_412 //
+prathamāṃ saṃmukhībhūtāṃ catasraḥ khalvanāgatāḥ // 412 //
 
 paracitte tṛtīyā tu catasraścāpyanāgatāḥ /  
-prāṅnivāsāpramāṇānāmantyāṃ sarvāstvanāgatāḥ // Abhidh-d_413 //
+prāṅnivāsāpramāṇānāmantyāṃ sarvāstvanāgatāḥ // 413 //
 
 ārūpyāṇāṃ vimokṣāṇāṃ tisṛbhyo 'nyatamāṃ vadet /  
-saṃmukhe nāma jātāstu tisra eva vinirdiśet // Abhidh-d_414 //
+saṃmukhe nāma jātāstu tisra eva vinirdiśet // 414 //
 
 ārūpyakṛtsnayostvantyāṃ pratyupannāmudāharet /  
-tisraḥ khalvasamutpannāḥ kathayanniyamena tu // Abhidh-d_415 //
+tisraḥ khalvasamutpannāḥ kathayanniyamena tu // 415 //
 
 āryasya khalu vairāgyaprayoge kṣepaṇe pi ca /  
-sarvebhyo 'nyatarābhūtāścatasraścāpyanāgatāḥ // Abhidh-d_416 //
+sarvebhyo 'nyatarābhūtāścatasraścāpyanāgatāḥ // 416 //
 
 ānantaryapathe muktāvantyāḥ sarvāstvanāgatāḥ /  
-ṛdhyādau tu guṇāḥ sarvamanāryasyaiva nirdiśet // Abhidh-d_417 //
+ṛdhyādau tu guṇāḥ sarvamanāryasyaiva nirdiśet // 417 //
 
 antyapūrvanivāsādau ca dharmapratisaṃvidi /  
-tathāparasamādhyādāvaraṇāyāṃ tathaiva ca // Abhidh-d_418 //
+tathāparasamādhyādāvaraṇāyāṃ tathaiva ca // 418 //
 
 ārūpyākhyavimokṣādau saṃjñāsūkṣmodaye tathā /  
-sarvābhyo 'nyatarābhūtāścatasraḥ khalvanāgatāḥ // Abhidh-d_419 //
+sarvābhyo 'nyatarābhūtāścatasraḥ khalvanāgatāḥ // 419 //
 
 brūyāttu sūkṣmasūkṣme 'ntyāṃ bhūtāṃ tisrastvanāgatāḥ /  
-samāseneyamākhyātā smṛtyupasthānabhāvanā // Abhidh-d_420 //
+samāseneyamākhyātā smṛtyupasthānabhāvanā // 420 //
 
 etannirvedhabhāgīyaṃ caturdhā bhāvanāmayam /  
-ṣaḍbhaumaṃ ṣoḍaśākāraṃ pañcaskandhā vināptibhiḥ // Abhidh-d_421 //
+ṣaḍbhaumaṃ ṣoḍaśākāraṃ pañcaskandhā vināptibhiḥ // 421 //
 
 paścāttu khalunirvedha āryamārgāhvayastataḥ /  
-sa yasmānniścito vedhastasmānnirvedha ucyate // Abhidh-d_422 //
+sa yasmānniścito vedhastasmānnirvedha ucyate // 422 //
 
 dharmajñānarucirduḥkhe nirmalaṃ dharmadarśanam /  
-tatastatraivāvadhṛtiḥ dharmajñānamanantaram // Abhidh-d_423 //
+tatastatraivāvadhṛtiḥ dharmajñānamanantaram // 423 //
 
 evaṃ triṣvapi satyeṣu tathaivānvayadhīrdvidhā /  
-anantyāstatra dṛṅmārgāḥ jñeyāḥ pañcadaśakṣaṇāḥ // Abhidh-d_424 //
+anantyāstatra dṛṅmārgāḥ jñeyāḥ pañcadaśakṣaṇāḥ // 424 //
 
-kṣaṇo 'ntyo bhāvanāmārgāt phalameṣo 'rthasiddhitaḥ // Abhidh-d_425 //
+kṣaṇo 'ntyo bhāvanāmārgāt phalameṣo 'rthasiddhitaḥ // 425 //
+
 dhyānāni vyavakīryātaḥ pañcamastvakaniṣṭhagaḥ /  
-caturdhārūpyagāmyanyo dṛṣṭanirvāyako 'paraḥ // Abhidh-d_426 //
+caturdhārūpyagāmyanyo dṛṣṭanirvāyako 'paraḥ // 426 //
 
 punastridhā tridhā kṛtvā trīnato rūpagā nava /  
-tadviśeṣaḥ punarjñeyaḥ karmakleśākṣabhedataḥ // Abhidh-d_427 //
+tadviśeṣaḥ punarjñeyaḥ karmakleśākṣabhedataḥ // 427 //
 
 ṣaḍdhordhvastrotasā sārdhaṃ saptadhā sadgatirmatā /  
-sati vṛtteranairyāṇāduktaiṣāmeva sadgatiḥ // Abhidh-d_428 //
+sati vṛtteranairyāṇāduktaiṣāmeva sadgatiḥ // 428 //
 
 parāvṛttabhavo hyāryo neha dhātvantaropagaḥ /  
-eṣa cordhvagatiścaiva nākṣamaṃ cārahānibhāk // Abhidh-d_429 //
+eṣa cordhvagatiścaiva nākṣamaṃ cārahānibhāk // 429 //
 
 antyakāmīryate pūrvaṃ siddhirdvikṣaṇamiśraṇāt /  
-udbhavārthaṃ sukhārthaṃ ca kleśāśaṅkārthameva ca // Abhidh-d_430 //
+udbhavārthaṃ sukhārthaṃ ca kleśāśaṅkārthameva ca // 430 //
 
 tatpāñcavidhyataḥ pañca śuddhāvāsabhuvaḥ smṛtāḥ /  
-na jātu dṛṣṭapūrvāstāḥ sarvairapi pṛthagjanaiḥ // Abhidh-d_431 //
+na jātu dṛṣṭapūrvāstāḥ sarvairapi pṛthagjanaiḥ // 431 //
 
 yo nirodhasamāpattimaśnute kāyasākṣyasau /  
-bhavāgrāṣṭāṃśahā yāvadarhattvapratipannakaḥ // Abhidh-d_432 //
+bhavāgrāṣṭāṃśahā yāvadarhattvapratipannakaḥ // 432 //
 
 yaścānantaryamārge 'ntye vajraupamyāhvayesthitaḥ /  
-tatphalārthaṃ kṣayajñānaṃ tadekālambanaṃ na vā // Abhidh-d_433 //
+tatphalārthaṃ kṣayajñānaṃ tadekālambanaṃ na vā // 433 //
 
 tadavāpteraśaikṣo 'sāvarhaṃstrailokyasatkṛtaḥ /  
-sarvakleśavisaṃyuktaḥ śikṣātritayapāragaḥ // Abhidh-d_434 //
+sarvakleśavisaṃyuktaḥ śikṣātritayapāragaḥ // 434 //
 
 bhāvanākhyo dvidhā mārgaḥ samalāmalabhedataḥ /  
-darśanākhyastu vijñeyaḥ sarvasyaiva nirāsravaḥ // Abhidh-d_435 //
+darśanākhyastu vijñeyaḥ sarvasyaiva nirāsravaḥ // 435 //
 
 ānupūrvikayadbhūyovītarāgāvītāvītarāgiṇām /  
-aśaikṣākhyopi boddhavyo nityamevāmalīmasaḥ // Abhidh-d_436 //
+aśaikṣākhyopi boddhavyo nityamevāmalīmasaḥ // 436 //
 
-bhavāgraṃ nirmalo 'tyeti........ // Abhidh-d_437 //
+bhavāgraṃ nirmalo 'tyeti........ // 437 //
+
 saviśeṣaṃ yatastyaktvā phalaṃ paramupāśnute /  
-śaikṣasya tribhirakṣādyairdvābhyāṃ saṃpūrṇaṃtārhataḥ // Abhidh-d_438 //
+śaikṣasya tribhirakṣādyairdvābhyāṃ saṃpūrṇaṃtārhataḥ // 438 //
 
 vijñātavyaḥ samāsena punamārgaścaturvidhaḥ /  
-ānantaryavimuktyākhyau prārambhotkarṣalakṣaṇau // Abhidh-d_439 //
+ānantaryavimuktyākhyau prārambhotkarṣalakṣaṇau // 439 //
 
 tīkṣṇendriyasya mauleṣu dhyāneṣu pratipatsukhā /  
-kṣiprābhijñālpabuddhestu dhandhānyatra viparyayāt // Abhidh-d_440 //
+kṣiprābhijñālpabuddhestu dhandhānyatra viparyayāt // 440 //
 
 kṣayajñānaṃ matā bodhistathānutpādadhīrapi /  
-daśa caikaśca tatpakṣyāḥ saptatriṃśattu nāmataḥ // Abhidh-d_441 //
+daśa caikaśca tatpakṣyāḥ saptatriṃśattu nāmataḥ // 441 //
 
 sopekṣāprītisaṃkalpaṃ śraddhādīndriyapañcakam /  
-saprasrabdhirdvirūpotthaṃ nāmabhedastvapekṣayā // Abhidh-d_442 //
+saprasrabdhirdvirūpotthaṃ nāmabhedastvapekṣayā // 442 //
 
 balānyatrendriyāṇyeva prajñaiva smṛtyupasthitiḥ /  
-vīryaṃ samyakpradhānākhyaṃ ṛddhipādā manasthitiḥ // Abhidh-d_443 //
+vīryaṃ samyakpradhānākhyaṃ ṛddhipādā manasthitiḥ // 443 //
 
 doṣahāṇamanutpādaṃ guṇotpādaṃ vivardhanam /  
-sakṛtkaroti yattaddhi sa prahāṇacatuṣṭayam // Abhidh-d_444 //
+sakṛtkaroti yattaddhi sa prahāṇacatuṣṭayam // 444 //
 
 chandavyāyāmamīmāṃsā cittākṛṣṭāḥ samādhayaḥ /  
-ṛddhipādāstu catvāro guṇasampattiyonayaḥ // Abhidh-d_445 //
+ṛddhipādāstu catvāro guṇasampattiyonayaḥ // 445 //
 
 proktaṃ bodhitrayeśitvācchraddhādīndriyapañcakam /  
-kathitaṃ balaśabdena tadevānabhibhūtitaḥ // Abhidh-d_446 //
+kathitaṃ balaśabdena tadevānabhibhūtitaḥ // 446 //
 
 bodhanārthena nirdiṣṭaṃ śāstrā bodhyaṅgasaptakam /  
-pratītyā paramārthena prajñetyantamanugrahāt // Abhidh-d_447 //
+pratītyā paramārthena prajñetyantamanugrahāt // 447 //
 
 prītiprasrabdhyupekṣāṇāmuktāddhetostadaṅgatā /  
-saṃkalpādeścatuṣkasya patho jñeyānukūlyataḥ // Abhidh-d_448 //
+saṃkalpādeścatuṣkasya patho jñeyānukūlyataḥ // 448 //
 
 vidyāprabhaḥ ślakṣṇavikalpabhūmiḥ śīlānuyātraḥ smṛtivīryamitraḥ /  
-samādhisarvādhisukhopabhogo mārgo vimuktidvayadhiṣṇyago 'yam // Abhidh-d_449 //
+samādhisarvādhisukhopabhogo mārgo vimuktidvayadhiṣṇyago 'yam // 449 //
 
 prādhānyaṃ saptavargasya prārambhoṣmagatādiṣu /  
-yathākramaṃ viboddhavyaṃ bhāvanādṛṣṭimārgayoḥ // Abhidh-d_450 //
+yathākramaṃ viboddhavyaṃ bhāvanādṛṣṭimārgayoḥ // 450 //
 
 na cittaṃ rājakalpatvād guṇadoṣānuvartanāt /  
-vyavahārānukūlyatvāt saṃjñā hyeteṣu neṣyate // Abhidh-d_451 //
+vyavahārānukūlyatvāt saṃjñā hyeteṣu neṣyate // 451 //
 
 vipākaphalanimnatvānmārgokteśca na cetanā /  
-nāprādhānyānmanaskāro vidyāvidyāpravartanāt // Abhidh-d_452 //
+nāprādhānyānmanaskāro vidyāvidyāpravartanāt // 452 //
 
 kriyārambhapradhānatvānna cchando vīryabṛṃhaṇāt /  
-nādhimokṣaḥ samāropānna sparśo daurvibhāvyataḥ // Abhidh-d_453 //
+nādhimokṣaḥ samāropānna sparśo daurvibhāvyataḥ // 453 //
 
 nāryavaṃśa hryapatrāpyā aviśāradavṛttitaḥ /  
-nāpramādaḥ parāṅgatvānnāvihiṃsāviheṭhanāt // Abhidh-d_454 //
+nāpramādaḥ parāṅgatvānnāvihiṃsāviheṭhanāt // 454 //
 
 sattvādhiṣṭhānavṛttitvānna maitrīkaruṇādayaḥ /  
-mārgāṅgākṣaikadeśatvānnāpyavetyaprasattayaḥ // Abhidh-d_455 //
+mārgāṅgākṣaikadeśatvānnāpyavetyaprasattayaḥ // 455 //
 
 nādveṣaḥ śubhamūlebhyaḥ sattvagocarabhāvataḥ /  
-audāsīnyānna nirvāṇaṃ daviṣṭhyānna paradhvaniḥ // Abhidh-d_456 //
+audāsīnyānna nirvāṇaṃ daviṣṭhyānna paradhvaniḥ // 456 //
 
 bodhyaṅgānyarajaskāni bodhernediṣṭabhāvataḥ /  
-tadanyānyavabodhyāni samalānyamalānyapi // Abhidh-d_457 //
+tadanyānyavabodhyāni samalānyamalānyapi // 457 //
 
 ādye dhyāne 'khilā maule 'nāgamye prītyapākṛtāḥ /  
-dvitīye 'pyapasaṃkalpā dvayoścāsmāt dvayādṛte // Abhidh-d_458 //
+dvitīye 'pyapasaṃkalpā dvayoścāsmāt dvayādṛte // 458 //
 
 śīlāṅgebhyaśca tābhyāṃ ca draṣṭavyā triṣvarūpiṣu /  
-bodhyaṅgebhyaśca sarvebhyo kāme bodhyaṅgavarjitāḥ // Abhidh-d_459 //
+bodhyaṅgebhyaśca sarvebhyo kāme bodhyaṅgavarjitāḥ // 459 //
 
 yastatprathamatāḥ proktāścatasrastatra kovidaiḥ /  
-nyāmāvakrāntivairāgyaphalāptyakṣavivṛddhiṣu // Abhidh-d_460 //
+nyāmāvakrāntivairāgyaphalāptyakṣavivṛddhiṣu // 460 //
 
 aṣṭānāṃ nīrajaskānāṃ mārgāṅgānāṃ yathāyatham /  
-tāsvekasyādhvasu jñeyau lābhālābhau navāśrayau // Abhidh-d_461 //
+tāsvekasyādhvasu jñeyau lābhālābhau navāśrayau // 461 //
 
 trisatyādhigame lābhaḥ śīladharmaprasādayoḥ /  
-mārgasatyekṣaṇe buddhasaṅghagocarayorapi // Abhidh-d_462 //
+mārgasatyekṣaṇe buddhasaṅghagocarayorapi // 462 //
 
 bauddhātsaṅghādṛte mārgādyā śraddhā satyagocarā /  
-dharmāvetyaprasādosau saṃpratītyaprabhāvataḥ // Abhidh-d_463 //
+dharmāvetyaprasādosau saṃpratītyaprabhāvataḥ // 463 //
 
 mohanidrātamonāśāddhīnetronmīlanāt svayam /  
-buddho yastadguṇe śraddhā prasādaḥ sa jine mataḥ // Abhidh-d_464 //
+buddho yastadguṇe śraddhā prasādaḥ sa jine mataḥ // 464 //
 
 śaikṣāśaikṣaguṇāḍhyānāṃ pudgalānāṃ ya ākaraḥ /  
-tadguṇālambanā śraddhā prasādaḥ saṅkhagocaraḥ // Abhidh-d_465 //
+tadguṇālambanā śraddhā prasādaḥ saṅkhagocaraḥ // 465 //
 
 śīlānāṃ yattu vaimalyaṃ tatprasādastathaiva tu /  
-dravyato dvayamevaitannāmatastu catuṣṭayam // Abhidh-d_466 //
+dravyato dvayamevaitannāmatastu catuṣṭayam // 466 //
 
 śaikṣasya bandhaśeṣatvādvimuktirnāṅgamiṣyate /  
-mokṣādhimokṣarūpatvānnityānityatvato dvidhā // Abhidh-d_467 //
+mokṣādhimokṣarūpatvānnityānityatvato dvidhā // 467 //
 
 pūrvoktaiva hi yā bodhiḥ sā samyagjñānamucyate /  
-mucyate 'nāgataṃ cittamaśaikṣaṃ kleśarodhataḥ // Abhidh-d_468 //
+mucyate 'nāgataṃ cittamaśaikṣaṃ kleśarodhataḥ // 468 //
 
 dharmavyāpārato loke dharmyapi vyāpṛto mataḥ /  
-mārgastūpāttakāritro nirasyati tadāvṛtim // Abhidh-d_469 //
+mārgastūpāttakāritro nirasyati tadāvṛtim // 469 //
 
 vimuktiḥ śāśvatī yaiva sā virāgādayastrayaḥ /  
-ākhyātā dhātavaḥ sūtre tridhā bhedo hyapekṣayā // Abhidh-d_470 //
+ākhyātā dhātavaḥ sūtre tridhā bhedo hyapekṣayā // 470 //
 
 virāgo rāganirmokṣaḥ prahāṇākhyo 'nyasaṃkṣayaḥ /  
-nirodhadhāturanyasya sopādānasya vastunaḥ // Abhidh-d_471 //
+nirodhadhāturanyasya sopādānasya vastunaḥ // 471 //
 
 duḥkhahetvavalambinyā yogī nirvidyate dhiyā /  
-virajyate tu saṃraktastataḥ koṭicatuṣṭayī // Abhidh-d_472 //
+virajyate tu saṃraktastataḥ koṭicatuṣṭayī // 472 //
 
 saṃjñā anityasaṃjñādyā daśa tābhyo 'śubhādayaḥ /  
-tisro mārgavidhirmārgaścatastro 'ntyāstrayī phalam // Abhidh-d_473 //
+tisro mārgavidhirmārgaścatastro 'ntyāstrayī phalam // 473 //
 
 tritayyaśubhasaṃjñādyā jñeyā tatkhalu sāsravāḥ /  
-samalā nirmalāstvanyā bodhyā nava bhuvo 'malāḥ // Abhidh-d_474 //
+samalā nirmalāstvanyā bodhyā nava bhuvo 'malāḥ // 474 //
 
 bhūmiṣvekādaśasvantyā dhyānādyāsūpalakṣayet /  
-caturthī pañcamī ṣaṣṭhī vidyāt saptasu bhūmiṣu // Abhidh-d_475 //
+caturthī pañcamī ṣaṣṭhī vidyāt saptasu bhūmiṣu // 475 //
 
 loko 'yaṃ tattvasaṃmugdho jñeyatattve pramuhyati /  
-tāni jñānāni vakṣyāmi svarūpādiprapañcataḥ // Abhidh-d_476 //
+tāni jñānāni vakṣyāmi svarūpādiprapañcataḥ // 476 //
 
 jātidravye nirākṛtya pratipakṣādyapekṣayā /  
-tadbhedo daśadhā prokto dharmajñānādināmabhiḥ // Abhidh-d_477 //
+tadbhedo daśadhā prokto dharmajñānādināmabhiḥ // 477 //
 
 dharmānvayaviśeṣye dve duḥkhādyaiśca catuṣṭayam /  
-dve saṃvṛtyanyacittābhyāṃ kṣayeṇājanmanā dvayam // Abhidh-d_478 //
+dve saṃvṛtyanyacittābhyāṃ kṣayeṇājanmanā dvayam // 478 //
 
 pratipakṣaprayogābhyāṃ svabhāvākāragocaraiḥ /  
-tadvyavasthā niboddhavyā kṛtyenopacayena vā // Abhidh-d_479 //
+tadvyavasthā niboddhavyā kṛtyenopacayena vā // 479 //
 
 dhātusatyārthacitteṣu jātidhvaṃsāprajanmanoḥ /  
-saṃmohasya nivṛttyarthaṃ tadbhedo daśadhaiva vā // Abhidh-d_480 //
+saṃmohasya nivṛttyarthaṃ tadbhedo daśadhaiva vā // 480 //
 
-parijñātādyavagamaḥ duḥkhādau kṣayadhī phalam // Abhidh-d_481 //
-dhīrākāraḥ sadākāryaṃ sākārāstvavalambinaḥ // Abhidh-d_482 //
+parijñātādyavagamaḥ duḥkhādau kṣayadhī phalam // 481 //
+
+dhīrākāraḥ sadākāryaṃ sākārāstvavalambinaḥ // 482 //
+
 paricittamatistrīṇi dharmasaṃjñaṃ nirodhadhīḥ /  
-catvāri smṛtyupasthānānyato 'nyajjñānamiṣyate // Abhidh-d_483 //
+catvāri smṛtyupasthānānyato 'nyajjñānamiṣyate // 483 //
 
-mārgadharmānvayajñānagocaro navaśo dhiyaḥ // Abhidh-d_484 //
+mārgadharmānvayajñānagocaro navaśo dhiyaḥ // 484 //
+
 pañcadharmāstridhātvāptān mārgarūpān sanātanān /  
-vyutpattyarthaṃ dvidhā kṛtvā darśayejjñānagocaram // Abhidh-d_485 //
+vyutpattyarthaṃ dvidhā kṛtvā darśayejjñānagocaram // 485 //
 
 dṛṅmārge prathame jñāne tribhirjñānaiḥ samanvitaḥ /  
-caturṣvekaikavṛddhyordhvaṃ virakto 'nyamano dhiyā // Abhidh-d_486 //
+caturṣvekaikavṛddhyordhvaṃ virakto 'nyamano dhiyā // 486 //
 
 tridhyānakāmavairāgye paścime muktivartmani /  
-mauladhyānaprayoge ca jñeyānāgatabhāvanā // Abhidh-d_487 //
+mauladhyānaprayoge ca jñeyānāgatabhāvanā // 487 //
 
 bālasya smṛtyupasthānadhyānādyutpādane tathā /  
-prayogamuktimārgeṣu saṃvṛtyānyamanodhiyaḥ // Abhidh-d_488 //
+prayogamuktimārgeṣu saṃvṛtyānyamanodhiyaḥ // 488 //
 
 kṣāntijñānāni bhāvyante svajātīyāni dṛkpathe /  
-sāṃvṛtaṃ cānvayajñāne duḥkhahetusamāhvaye // Abhidh-d_489 //
+sāṃvṛtaṃ cānvayajñāne duḥkhahetusamāhvaye // 489 //
 
 samānapratipakṣatvātteṣu mārgāyitatvataḥ /  
-ato 'bhisamayātyākhyaṃ tattrisatyāntalābhataḥ // Abhidh-d_490 //
+ato 'bhisamayātyākhyaṃ tattrisatyāntalābhataḥ // 490 //
 
 mārgākhye tvanvayajñāne ṣaḍ bhāvyante 'tha sapta vā /  
-ānantaryapathe corddhvaṃ bhāvyate nānyacittadhīḥ // Abhidh-d_491 //
+ānantaryapathe corddhvaṃ bhāvyate nānyacittadhīḥ // 491 //
 
 prahāṇamuktimārgeṣu vināntyāyā vimuktitaḥ /  
-bhavāgrapratipakṣatvātsaṃvṛtasya na bhāvanā // Abhidh-d_492 //
+bhavāgrapratipakṣatvātsaṃvṛtasya na bhāvanā // 492 //
 
 dhyānādīnāṃ svabhāvādāvavyāghātavisāri yat /  
-dhyānādijñānasaṃjñaṃ tannavajñānamayaṃ balam // Abhidh-d_493 //
+dhyānādijñānasaṃjñaṃ tannavajñānamayaṃ balam // 493 //
 
 yatsattvākṣamṛdutvādau paricchede pravartate /  
-akṣottamāvarajñānabalaṃ tannavadhīmayam // Abhidh-d_494 //
+akṣottamāvarajñānabalaṃ tannavadhīmayam // 494 //
 
 yatsattvādhirucitraidhe hīnādau sampravartate /  
-nānādhimuktidhīsaṃjñe balaṃ tacca navātmakam // Abhidh-d_495 //
+nānādhimuktidhīsaṃjñe balaṃ tacca navātmakam // 495 //
 
 yannānādhātvapekṣākhyaṃ sattvārthāya pravartate /  
-navajñānamayaṃ tadvattannānādhātudhībalam // Abhidh-d_496 //
+navajñānamayaṃ tadvattannānādhātudhībalam // 496 //
 
 gatidharmāryabhedaṃ yadvetti pratyayabhedataḥ /  
-taddhiyo daśa sarvatragāminīpratipadbalam // Abhidh-d_497 //
+taddhiyo daśa sarvatragāminīpratipadbalam // 497 //
 
 yat svānyātītajanmekṣisaṃvṛtijñānasaṃjñakam /  
-prāgjātyānusmṛtijñānabalaṃ tatsaphalaṃ matam // Abhidh-d_498 //
+prāgjātyānusmṛtijñānabalaṃ tatsaphalaṃ matam // 498 //
 
 sattvānāṃ cyutisambhūtyorjñānamanyādhvavṛtti yat /  
-taccyutyutpattibuddhyākhyaṃ balaṃ pūrvavaducyate // Abhidh-d_499 //
+taccyutyutpattibuddhyākhyaṃ balaṃ pūrvavaducyate // 499 //
 
 āsravakṣayadhīsaṃjñaṃ ṣaḍjñānānyathavā daśa /  
-ṣoḍaśākāramatrādyamanyaiścāpyuttaraṃ bhuvā // Abhidh-d_500 //
+ṣoḍaśākāramatrādyamanyaiścāpyuttaraṃ bhuvā // 500 //
 
 saptamaṃ ṣoḍaśākāramavibhaktākṛtidvayam /  
-aṣṭākāraṃ dvitīyaṃ tu navajñānamayaṃ tu yat // Abhidh-d_501 //
+aṣṭākāraṃ dvitīyaṃ tu navajñānamayaṃ tu yat // 501 //
 
 tathāgatabalaṃ proktaṃ tajjñeyaṃ dvādaśākṛti /  
-sarvagocaramatrādyamantyaṃ śāntyavalambi vā // Abhidh-d_502 //
+sarvagocaramatrādyamantyaṃ śāntyavalambi vā // 502 //
 
 dvidhā hetubhavālambaṃ saptamaṃ satyagocaram /  
-atītādyaddhi dhātvarthamaṣṭamaṃ samudāhṛtam // Abhidh-d_503 //
+atītādyaddhi dhātvarthamaṣṭamaṃ samudāhṛtam // 503 //
 
 navamaṃ khalu rūpārthaṃ saṃskṛtālambyate param /  
-dvyapekṣo balaśabdo 'yaṃ balaṃ tvapratighātataḥ // Abhidh-d_504 //
+dvyapekṣo balaśabdo 'yaṃ balaṃ tvapratighātataḥ // 504 //
 
 sandhau sandhau ca buddhasya kāyenārāyaṇaṃ balam /  
-spraṣṭavyamadhikaṃ tattu daśa hastyādisaptakāt // Abhidh-d_505 //
+spraṣṭavyamadhikaṃ tattu daśa hastyādisaptakāt // 505 //
 
 svaparārthāntasamprāptervaiśāradyacatuṣṭayam /  
-ādyantabalarūpe dve dve karma pratipaddhiyoḥ // Abhidh-d_506 //
+ādyantabalarūpe dve dve karma pratipaddhiyoḥ // 506 //
 
 śrotṛsampattrayāpekṣā trividhā smṛtyupasthitiḥ /  
-saṃsmārāhitasāmarthyasaṃprajanyasvalakṣaṇā // Abhidh-d_507 //
+saṃsmārāhitasāmarthyasaṃprajanyasvalakṣaṇā // 507 //
 
 saṃvṛtijñānarūpatvāddīrghakālānusārataḥ /  
-sarvatra samavṛttyāderbaddhasyaiva mahākṛpā // Abhidh-d_508 //
+sarvatra samavṛttyāderbaddhasyaiva mahākṛpā // 508 //
 
 araṇā praṇidhijñānaṃ catasraḥ pratisaṃvidaḥ /  
-arhatsāntānikā hyete pañca tu prāntakoṭikāḥ // Abhidh-d_509 //
+arhatsāntānikā hyete pañca tu prāntakoṭikāḥ // 509 //
 
 itarairapi sāmānyā apramādādayo guṇāḥ /  
-eṣāṃ yathopadiṣṭānāṃ śṛṇu vakṣyāmi lakṣaṇam // Abhidh-d_510 //
+eṣāṃ yathopadiṣṭānāṃ śṛṇu vakṣyāmi lakṣaṇam // 510 //
 
 araṇā saṃvṛtijñānaṃ nṛjāntyadhyānaniśrayāt /  
-āryasantānikā jātā savastukamalekṣiṇī // Abhidh-d_511 //
+āryasantānikā jātā savastukamalekṣiṇī // 511 //
 
 praṇidhijñānamapyevaṃ sarvadharmāvalambi tu /  
-akopyadharmaṇo khyāte tathaiva pratisaṃvidaḥ // Abhidh-d_512 //
+akopyadharmaṇo khyāte tathaiva pratisaṃvidaḥ // 512 //
 
 vivakṣitārthasambandhināmasaṃmohabhedinī /  
-ādyānyā tadabhivyaṅgyā jñeyā jñānavicāriṇī // Abhidh-d_513 //
+ādyānyā tadabhivyaṅgyā jñeyā jñānavicāriṇī // 513 //
 
 tṛtīyā śabdasaṃskārā jñānasaṃmohaghātinī /  
-turīyā tu prabandhoktirdhyānādyutpādanonmukhī // Abhidh-d_514 //
+turīyā tu prabandhoktirdhyānādyutpādanonmukhī // 514 //
 
 arthākhyā khalu sarvatra ṣaḍjñānānyathavā nava /  
-pratibhānāhvayāpyevaṃ daśajñānamayī tvasau // Abhidh-d_515 //
+pratibhānāhvayāpyevaṃ daśajñānamayī tvasau // 515 //
 
 kāme dhyāneṣu dharmākhyā tadanyā tvādyakāmayoḥ /  
-saṃvṛtijñānamayyau tu dve ete pratisaṃvidau // Abhidh-d_516 //
+saṃvṛtijñānamayyau tu dve ete pratisaṃvidau // 516 //
 
 ṛddhau śrotre 'nyacitte prāgbhāve cyutyudaye kṣaye /  
-jñānasākṣātkriyābhijñā ṣaḍvā dhīḥ muktivartmani // Abhidh-d_517 //
+jñānasākṣātkriyābhijñā ṣaḍvā dhīḥ muktivartmani // 517 //
 
 catasraḥ saṃvṛtijñānaṃ pañca jñānāni cittadhīḥ /  
-sarvāsravakṣayābhijñā ṣaḍjñānānyathavā daśa // Abhidh-d_518 //
+sarvāsravakṣayābhijñā ṣaḍjñānānyathavā daśa // 518 //
 
 ṣaṣṭhī sarvatra pañcānyā maulīṣu dhyānabhūmiṣu /  
-yatnavairāgyato labhyāḥ svabhūmyadharagocarāḥ // Abhidh-d_519 //
+yatnavairāgyato labhyāḥ svabhūmyadharagocarāḥ // 519 //
 
 smṛtyupasthitayastistraścetaḥparyāyadhīrmatā /  
-ṛddhiśrotrākṣyabhijñāsnu prathamā smṛtyupasthitiḥ // Abhidh-d_520 //
+ṛddhiśrotrākṣyabhijñāsnu prathamā smṛtyupasthitiḥ // 520 //
 
 divyamavyākṛtaṃ śrotraṃ netraṃ cānyā śubhā matāḥ /  
-abhijñāphalatābhijñā manovijñānaprajñayā // Abhidh-d_521 //
+abhijñāphalatābhijñā manovijñānaprajñayā // 521 //
 
 tisro vidyā matāstryadhvasaṃmohādivyudastaye /  
-ekā svabhāvato 'śaikṣī dve tvaśaikṣāśrayodayāt // Abhidh-d_522 //
+ekā svabhāvato 'śaikṣī dve tvaśaikṣāśrayodayāt // 522 //
 
 ṛddhicittakṣayābhijñā pratihāryatrayaṃ smṛtam /  
-harato dve kuśāstṛbhyo mārebhyo harate param // Abhidh-d_523 //
+harato dve kuśāstṛbhyo mārebhyo harate param // 523 //
 
 samādhī ṛddhirityuktā phalamaiśvaryaṣṭadhā /  
-dvidhaitadgatinirmāṇe trividhā gatiriṣyate // Abhidh-d_524 //
+dvidhaitadgatinirmāṇe trividhā gatiriṣyate // 524 //
 
 manomayī gatiḥ śāsturicchāmātrapravṛttitaḥ /  
-adhimokṣakṛtānyeṣāṃ tato dehābhivāhinī // Abhidh-d_525 //
+adhimokṣakṛtānyeṣāṃ tato dehābhivāhinī // 525 //
 
 rūpagandharasasparśāḥ kāme nirmāṇamiṣyate /  
-rūpasparśau matau rūpe sveśarīre 'tha vā bahiḥ // Abhidh-d_526 //
+rūpasparśau matau rūpe sveśarīre 'tha vā bahiḥ // 526 //
 
 abhijñāphalacittena tattāni tu caturdaśa /  
-ādyadhyānaphalaṃ dve tairūrdhvabhūmyekavṛddhitaḥ // Abhidh-d_527 //
+ādyadhyānaphalaṃ dve tairūrdhvabhūmyekavṛddhitaḥ // 527 //
 
 tallābho dhyānavat jñeyaḥ śuddhakācca svataśca tat /  
-svabhūmenaiva nirmāṇamadhareṇāpi bhāṣaṇam // Abhidh-d_528 //
+svabhūmenaiva nirmāṇamadhareṇāpi bhāṣaṇam // 528 //
 
 nirmātraiva sahaiteṣāṃ bhāṣaṇaṃ sugatādṛte /  
-ekasya bruvataḥ sarve nirmitā bruvate samam // Abhidh-d_529 //
+ekasya bruvataḥ sarve nirmitā bruvate samam // 529 //
 
 adhiṣṭhāya tu nirmāṇaṃ bhāṣante 'nyena cetasā /  
-adhiṣṭhānaṃ mṛtasyāpi sthirasyaiva tu vastunaḥ // Abhidh-d_530 //
+adhiṣṭhānaṃ mṛtasyāpi sthirasyaiva tu vastunaḥ // 530 //
 
 ajayyekamanekena jayiṇastadviparyayaḥ /  
-avyākṛtamabhijñotthaṃ upapattya tvayaṃ tridhā // Abhidh-d_531 //
+avyākṛtamabhijñotthaṃ upapattya tvayaṃ tridhā // 531 //
 
 arhatāṃ daśadhā tvetadaiśvaryamupapadyate /  
-sarvāsravakṣayajñānavimuktidvayayogataḥ // Abhidh-d_532 //
+sarvāsravakṣayajñānavimuktidvayayogataḥ // 532 //
 
 aiśvaryapi samānesminyathokte śāstṛśiṣyayoḥ /  
-antaraṃ sumahacchāsturyattatpūrvamudāhṛtam // Abhidh-d_533 //
+antaraṃ sumahacchāsturyattatpūrvamudāhṛtam // 533 //
 
 sāṅgā cittasthitirdhyānaṃ taccaturdhāṅgabhedataḥ /  
-dhyānoktirāñjasī tatra bhāktī tatsahabhūṣvapi // Abhidh-d_534 //
+dhyānoktirāñjasī tatra bhāktī tatsahabhūṣvapi // 534 //
 
 saṃkṣepādiyamākhyātā dhyānajātiścaturvidhā /  
-dravyabhedānahaṃ tasyāḥ pravakṣyāmi yathāgamam // Abhidh-d_535 //
+dravyabhedānahaṃ tasyāḥ pravakṣyāmi yathāgamam // 535 //
 
 sahārūpyacatuṣṭvena samāpattirmatāṣṭadhā /  
-catuḥ pañceṣu skandheṣu taduktervargavṛttitaḥ // Abhidh-d_536 //
+catuḥ pañceṣu skandheṣu taduktervargavṛttitaḥ // 536 //
 
 bhedena tu samāpattidravyāṇi daśa sapta ca /  
-sāmantakaiḥ sahāṣṭābhirdhyānāntarikayāpi ca // Abhidh-d_537 //
+sāmantakaiḥ sahāṣṭābhirdhyānāntarikayāpi ca // 537 //
 
 tadbhedāḥ khalvime 'nyepi vakṣyante śāstracoditāḥ /  
-buddhabuddhestu te sarve tattvenāyānti gocaram // Abhidh-d_538 //
+buddhabuddhestu te sarve tattvenāyānti gocaram // 538 //
 
 tridhā dhyānāni maulāni sāsvādādiprabhedataḥ /  
-tathaiva traya ārūpyā bhavāgraṃ tu dvidhā matam // Abhidh-d_539 //
+tathaiva traya ārūpyā bhavāgraṃ tu dvidhā matam // 539 //
 
 sāmantāni dvidhā sapta prathamaṃ tu tridhā matam /  
-dhyānāntaraṃ tridhā tadvadakliṣṭaṃ tvadharāśrayam // Abhidh-d_540 //
+dhyānāntaraṃ tridhā tadvadakliṣṭaṃ tvadharāśrayam // 540 //
 
 āsvādavatsatṛṣṇaṃ yacchaddhakaṃ laukikaṃ matam /  
-ado(dho?)dhvastaṃ tadāsvādyamatilokamanāsravam // Abhidh-d_541 //
+ado(dho?)dhvastaṃ tadāsvādyamatilokamanāsravam // 541 //
 
 aṅgānyādye śubhe pañca vitarkaścittasūkṣmatā /  
-prītiḥ sukhaṃ samādhānaṃ kliṣṭaṃ sukhavivarjitam // Abhidh-d_542 //
+prītiḥ sukhaṃ samādhānaṃ kliṣṭaṃ sukhavivarjitam // 542 //
 
 sādhyātmasaprasādāstu sukhaprītisamādhayaḥ /  
-dvitīye 'ṅgāni catvāri kliṣṭe śraddhā sukhādṛte // Abhidh-d_543 //
+dvitīye 'ṅgāni catvāri kliṣṭe śraddhā sukhādṛte // 543 //
 
 tṛtīye pañcame prajñā smṛtyupekṣā sukhaṃ sthitiḥ /  
-kliṣṭe tvaṅgadvayaṃ jñeyaṃ samādhirvedanāsukham // Abhidh-d_544 //
+kliṣṭe tvaṅgadvayaṃ jñeyaṃ samādhirvedanāsukham // 544 //
 
 antye catvāryupekṣe dve samādhiḥ smṛtireva ca /  
-kliṣṭe dhyāne caturthe tu dve aṅge vedanā sthitiḥ // Abhidh-d_545 //
+kliṣṭe dhyāne caturthe tu dve aṅge vedanā sthitiḥ // 545 //
 
 dravyātmanā daśaikaṃ ca nāmnā tvaṣṭau daśaiva ca /  
-aṅgānyetāni kathyante catuṣkoṭirataḥ smṛtaḥ // Abhidh-d_546 //
+aṅgānyetāni kathyante catuṣkoṭirataḥ smṛtaḥ // 546 //
 
 śamathasya ca /  
-dhyānasāmantakārūpyeṣvaṅgānāmavyavasthitiḥ // Abhidh-d_547 //
+dhyānasāmantakārūpyeṣvaṅgānāmavyavasthitiḥ // 547 //
 
 vitarkacāravidhvaṃsātpraśvāsāśvāsasaṃkṣayāt /  
-upekṣāveditābhāvādantyamānejyamucyate // Abhidh-d_548 //
+upekṣāveditābhāvādantyamānejyamucyate // 548 //
 
 ādye prītisukhopekṣā dvitīye tu sukhādṛte /  
-sukhopekṣe tṛtīye 'ntye upekṣaiva vidiṣyate // Abhidh-d_549 //
+sukhopekṣe tṛtīye 'ntye upekṣaiva vidiṣyate // 549 //
 
 dṛkchrotrakāyavijñānaṃ vijñaptijanakaṃ tathā /  
-yadbhūmāvavicārāyāmādyādavyākṛtaṃ tu tat // Abhidh-d_550 //
+yadbhūmāvavicārāyāmādyādavyākṛtaṃ tu tat // 550 //
 
 khanimittodgrahākṛṣṭaḥ proktānantamanaskṛtiḥ /  
-visarvarūpa ārūpya ākāśānantyasaṃjñakaḥ // Abhidh-d_551 //
+visarvarūpa ārūpya ākāśānantyasaṃjñakaḥ // 551 //
 
 tadvaccittavibhutvekṣī vijñānānantyalakṣaṇaḥ /  
-vijñānānantyadveṣī ca akiñcanyāhvayaḥ punaḥ // Abhidh-d_552 //
+vijñānānantyadveṣī ca akiñcanyāhvayaḥ punaḥ // 552 //
 
 tadvittūcchedaśaṅkī ca na saṃjñāsaṃjñasaṃjñakaḥ /  
-ādau tathā prayuktatvāt tatsaṃjñā vyapadiśyate // Abhidh-d_553 //
+ādau tathā prayuktatvāt tatsaṃjñā vyapadiśyate // 553 //
 
 savitarkavicāraṃ yatsāpekṣaṃ sānuvartakam /  
-cittamāryetarākāraṃ tadānāgamyamucyate // Abhidh-d_554 //
+cittamāryetarākāraṃ tadānāgamyamucyate // 554 //
 
 catvāro dhyāyinaḥ proktāścaturdhyānavidarśanāt /  
-sampadvipattisaṃjñāyā hānapakṣyādivedinaḥ // Abhidh-d_555 //
+sampadvipattisaṃjñāyā hānapakṣyādivedinaḥ // 555 //
 
 dhyātā proktastathā dhyeyaṃ dhyānaṃ dhyānaphalaṃ tathā /  
-asiddheruktadoṣatvānnāstyātmādicatuṣṭayam // Abhidh-d_556 //
+asiddheruktadoṣatvānnāstyātmādicatuṣṭayam // 556 //
 
 karmānuṣṭhānato mokṣo jñānānuṣṭhānatastathā /  
-vyāpāre sati sadbhāvādyāthātmyāvagamepi ca // Abhidh-d_557 //
+vyāpāre sati sadbhāvādyāthātmyāvagamepi ca // 557 //
 
 karma tvatra dvidhā jñeyaṃ puṇyāpuṇyakriyākriye /  
-puṇyakriyā tridhā proktā viratistadvidhoditā // Abhidh-d_558 //
+puṇyakriyā tridhā proktā viratistadvidhoditā // 558 //
 
 jñānaṃ tu naiṣṭhikaṃ jñeyaṃ yathāpūvaṃmudāhṛtam /  
-ato 'nyadbhajate yastu khalīnaṃ carvayatyasau // Abhidh-d_559 //
+ato 'nyadbhajate yastu khalīnaṃ carvayatyasau // 559 //
 
 parapīḍāpravṛttatvādvadhalobhānṛtādayaḥ /  
-apāyahetavo jñeyāḥ śreyodvāravibandhinaḥ // Abhidh-d_560 //
+apāyahetavo jñeyāḥ śreyodvāravibandhinaḥ // 560 //
 
 yuktārthacodanād duḥkhatrāṇāddoṣānuśāsanāt /  
-śāstramityucyate 'to 'nyajjñeyaṃ vātikabhāṣitam // Abhidh-d_561 //
+śāstramityucyate 'to 'nyajjñeyaṃ vātikabhāṣitam // 561 //
 
 pārasīkādimantrāṇāṃ viṣotsadabalaṃ kvacit /  
-dṛśyate na tu sarvasminnariṣṭādyanivartanāt // Abhidh-d_562 //
+dṛśyate na tu sarvasminnariṣṭādyanivartanāt // 562 //
 
 rāgādyairdūṣyate cittaṃ śraddhādyaiśca viśudhyate /  
-viprasyāpi yatastasmād guṇavāneva mucyate // Abhidh-d_563 //
+viprasyāpi yatastasmād guṇavāneva mucyate // 563 //
 
 śuddhaṃ caturvidhaṃ hānabhāgīyādi yathākramam /  
-nyūnatulyabalotkṛṣṭanirmalānuguṇaṃ hi tat // Abhidh-d_564 //
+nyūnatulyabalotkṛṣṭanirmalānuguṇaṃ hi tat // 564 //
 
 kleśasvoparimasthānanīrajaskānuvarti vā /  
-dve trīṇi trīṇi ca dve vā hānapakṣyādyanantaram // Abhidh-d_565 //
+dve trīṇi trīṇi ca dve vā hānapakṣyādyanantaram // 565 //
 
 vyutkrāntakasamāpattirarhato 'kopyadharmaṇaḥ /  
-tatprayogo dvidhā bhūmirgatvāgamyajigīṣayā // Abhidh-d_566 //
+tatprayogo dvidhā bhūmirgatvāgamyajigīṣayā // 566 //
 
 dharmabhūmyutkrameṇāṣṭau śuddhakākhyādanāsravam /  
-śuddhakācca tṛtīyaṃ svaṃ niṣṭhā śuddhācca nirmalam // Abhidh-d_567 //
+śuddhakācca tṛtīyaṃ svaṃ niṣṭhā śuddhācca nirmalam // 567 //
 
 svordhvā evopajanyante dhyānārūpyabhavaḥ śubhāḥ /  
-bhavāgrasthastvagatyādau nirmalāmavalambate // Abhidh-d_568 //
+bhavāgrasthastvagatyādau nirmalāmavalambate // 568 //
 
 bālādyadhyānasaṃprāptau laukikasyaiva bhāvanā /  
-ūṣmādivarjye cālabdhe dhyānāntarasamudbhave // Abhidh-d_569 //
+ūṣmādivarjye cālabdhe dhyānāntarasamudbhave // 569 //
 
 vītarāgasya cālabdhe pūrvasāmantake tathā /  
-viraktasya tu pūrvasya nirmalasyaiva bhāvanā // Abhidh-d_570 //
+viraktasya tu pūrvasya nirmalasyaiva bhāvanā // 570 //
 
 nyāmamārgānvayajñāne śaikṣasyākṣavivardhane /  
-ānantaryāhvaye mārge dṛṅmārge dvādaśakṣaṇāḥ // Abhidh-d_571 //
+ānantaryāhvaye mārge dṛṅmārge dvādaśakṣaṇāḥ // 571 //
 
 bhavāgrasya ca vairāgye kṣayajñānavivarjite /  
-ākopyā ................................ // Abhidh-d_572 //
+ākopyā ................................ // 572 //
 
 āryasya kāmavairāgye carame muktivartmani /  
-jñānatraye trayākhye ca nyāme 'nāgamyavarjite // Abhidh-d_573 //
+jñānatraye trayākhye ca nyāme 'nāgamyavarjite // 573 //
 
 śaikṣasya rāgiṇaḥ pūrvatribhūmīndriyavardhane /  
-prayogamuktimārgeṣu kāmādyadhyānajasya ca // Abhidh-d_574 //
+prayogamuktimārgeṣu kāmādyadhyānajasya ca // 574 //
 
 dvividhārhatvasaṃprāptau muktivartmani paścime /  
-viraktānāṃ ca śaikṣāṇāmavyagrānyatribhūjaye // Abhidh-d_575 //
+viraktānāṃ ca śaikṣāṇāmavyagrānyatribhūjaye // 575 //
 
 bhāvanā dvividhasyāpi nobhayasya tu bhāvanām /  
-anāgamyāśraye nyāma tadbhāgīyodbhavādiṣu // Abhidh-d_576 //
+anāgamyāśraye nyāma tadbhāgīyodbhavādiṣu // 576 //
 
 dvitīyādiṣvanenaiva vidhinābhyuhya yuktitaḥ /  
-abhidharmanayajñāne jñeyānāgatabhāvanā // Abhidh-d_577 //
+abhidharmanayajñāne jñeyānāgatabhāvanā // 577 //
 
 sāsvādaḥ svabhavālambaḥ śubhaṃ dhyānaṃ samantadṛk /  
-ārupyāḥ kuśalā maulā nādholokāvalambinaḥ // Abhidh-d_578 //
+ārupyāḥ kuśalā maulā nādholokāvalambinaḥ // 578 //
 
 dhyānārūpyaiḥ prahīyante nirmalairmānaso malāḥ /  
-adhobhūmestu labhyante sāmantairapi śuddhakaiḥ // Abhidh-d_579 //
+adhobhūmestu labhyante sāmantairapi śuddhakaiḥ // 579 //
 
 savitarkavicārādyāstrayaḥ proktāḥ samādhayaḥ /  
-dhyānāntare sa cārodhaḥ sadvayo 'nyatra nirdvayaḥ // Abhidh-d_580 //
+dhyānāntare sa cārodhaḥ sadvayo 'nyatra nirdvayaḥ // 580 //
 
 sāsravānāsravaścānya ekādaśabhuvastrayaḥ /  
-āryākāramatidyotāḥ śūnyatādyaḥ samādhayaḥ // Abhidh-d_581 //
+āryākāramatidyotāḥ śūnyatādyaḥ samādhayaḥ // 581 //
 
 daśāpraṇihitākārāḥ śūnyatāyā dvayaṃ matam /  
-animitto 'mṛtākāraiścaturbhiḥ saṃpravartate // Abhidh-d_582 //
+animitto 'mṛtākāraiścaturbhiḥ saṃpravartate // 582 //
 
 vimukterdviprakārāyāḥ prāptaye nirmalāḥ punaḥ /  
-vimokṣasu(mu ?)khaśabdena ta evāviṣkṛtāstrayaḥ // Abhidh-d_583 //
+vimokṣasu(mu ?)khaśabdena ta evāviṣkṛtāstrayaḥ // 583 //
 
 trayo 'parasamādhyākhyā śūnyatāśūnyatādayaḥ /  
-dvayamālambate 'śaikṣaṃ śūnyato 'nityatastathā // Abhidh-d_584 //
+dvayamālambate 'śaikṣaṃ śūnyato 'nityatastathā // 584 //
 
 kṣayamapratisaṃkhyākhyamantyo gṛhṇāti śāntataḥ /  
-ekādaśabhuvaḥ sarve sāsravā nṛṣvakopinaḥ // Abhidh-d_585 //
+ekādaśabhuvaḥ sarve sāsravā nṛṣvakopinaḥ // 585 //
 
 samādhibhāvanādhyānaṃ sukhāya prathamaṃ śubham /  
-darśanāyākṣyabhijñoktā prajñābhedāya yātnikāḥ // Abhidh-d_586 //
+darśanāyākṣyabhijñoktā prajñābhedāya yātnikāḥ // 586 //
 
 yo 'ntyo vajropame dhyāne sarvakleśakṣayāya sā /  
-sūtraṃ caitatsamākhyātaṃ buddhenātmopanāyikam // Abhidh-d_587 //
+sūtraṃ caitatsamākhyātaṃ buddhenātmopanāyikam // 587 //
 
 caturṇāmapramāṇānāṃ maitryadveṣastathā kṛpā /  
-muditā prītirekeṣāmupekṣālobha iṣyate // Abhidh-d_588 //
+muditā prītirekeṣāmupekṣālobha iṣyate // 588 //
 
 vyāpādasya vihiṃsāyā aratestṛḍdviṣastathā /  
-pratipakṣo 'yamākhyāto damanārthaṃ svacetasaḥ // Abhidh-d_589 //
+pratipakṣo 'yamākhyāto damanārthaṃ svacetasaḥ // 589 //
 
 sukhādhāne sukhā maitrī duḥkhanāśonmukhī kṛpā /  
-muditā modanānimnā sattvā ebhyeva paścimā // Abhidh-d_590 //
+muditā modanānimnā sattvā ebhyeva paścimā // 590 //
 
 draṣṭavyā vṛttireteṣāṃ ākāraiḥ sukhitādi bhiḥ /  
-ebhyastvanyatamenāpi brahmasāyujyamaśnute // Abhidh-d_591 //
+ebhyastvanyatamenāpi brahmasāyujyamaśnute // 591 //
 
 nṛṣu kāmāvalambīni dhyānayormuditāhvayoḥ /  
-ṣaḍbhaumāni tadanyāni kecidicchanti saptasu // Abhidh-d_592 //
+ṣaḍbhaumāni tadanyāni kecidicchanti saptasu // 592 //
 
 vimokṣāḥ kathitā aṣṭau teṣāṃ dvāvaśubhātmakau /  
-tāvādyadhyānayorantye tṛtīyo 'lobhalakṣaṇaḥ // Abhidh-d_593 //
+tāvādyadhyānayorantye tṛtīyo 'lobhalakṣaṇaḥ // 593 //
 
 catvāraḥ kuśalārūpā vimokṣākhyā samāhitāḥ /  
-nirodhākhyasamāpattirvimokṣaḥ kathito 'ṣṭamaḥ // Abhidh-d_594 //
+nirodhākhyasamāpattirvimokṣaḥ kathito 'ṣṭamaḥ // 594 //
 
 tasyāstu saṃmukhībhāvaḥ sūkṣmasūkṣmādanantaram /  
-vyutthānacittamapyasyāḥ svaṃ śuddhaṃ nirmalaṃ tvadhaḥ // Abhidh-d_595 //
+vyutthānacittamapyasyāḥ svaṃ śuddhaṃ nirmalaṃ tvadhaḥ // 595 //
 
 kāmāvacaradṛśyārthā vimokṣāḥ prathamāstrayaḥ /  
-anye tvanvayadhīpakṣasvordhvaduḥkhādyavekṣiṇāḥ // Abhidh-d_596 //
+anye tvanvayadhīpakṣasvordhvaduḥkhādyavekṣiṇāḥ // 596 //
 
 sūtre 'bhibhavasaṃjñākhyaṃ proktamāyatanāṣṭakam /  
-vimokṣādhikavṛttyetaccittaiśvaryapradarśakam // Abhidh-d_597 //
+vimokṣādhikavṛttyetaccittaiśvaryapradarśakam // 597 //

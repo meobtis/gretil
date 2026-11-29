@@ -3,19 +3,17 @@ title: Pratītyasamutpādavibhaṅgasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_pratItyasamutpAdavibhaGgasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdavibhaGgasUtra.xml
-source_edition: 'Jin-il Chung: "Pratītyasamutpādavibhaṅga-sūtra from Nālandā: A New
-  Edition of the Brick Inscription B". In: International Journal of Buddhist Thought
-  & Culture 27.1 (2017), pp. 107-136.'
+source_edition: 'Jin-il Chung: "Pratītyasamutpādavibhaṅga-sūtra from Nālandā: A New Edition of the Brick Inscription B". In: International Journal of Buddhist Thought & Culture 27.1 (2017), pp. 107-136.'
 contributors:
 - 'data entry: Jin-il Chung'
 - 'contribution to GRETIL: Jin-il Chung'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -24,12 +22,9 @@ keywords:
 
 Pratītyasamutpādavibhaṅgasūtra
 
-0a evaṃ mayā śrutam ekasmin samaye bhagavāñ cchrāvastyāṃ viharati sma | j*e*tavane anāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdham ardhatrayodaśabhir bhikṣuśataiḥ
+0a evaṃ mayā śrutam ekasmin samaye bhagavāñ cchrāvastyāṃ viharati sma | j*e*tavane anāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdham ardhatrayodaśabhir bhikṣuśataiḥ MS arddhatrayodaśabhir
 
-MS arddhatrayodaśabhir
-
-0b tatra bhagavān* bhikṣūn āmaṃtray*a*te sma |  
-MS bhikṣūṇ.
+0b tatra bhagavān\* bhikṣūn āmaṃtray*a*te sma | MS bhikṣūṇ.
 
 1a pratītyasamutpādasya vo bhikṣavaḥ ādiñ ca deśayiṣyāmi vibhaṅgaṃ ca
 
@@ -37,8 +32,7 @@ MS bhikṣūṇ.
 
 2a pratītyasamutpādasyādiḥ katamaḥ
 
-2b yad utāsmin satīdaṃ bhavaty asyotpādād idam utpadyate | yad utāvidyāpratyayāḥ saṃskārāḥ saṃskārapratyayaṃ vijñānaṃ vijñānapratyayaṃ nāmarūpaṃ nāmarūpapratyayaṃ ṣaḍāyatanaṃ | ṣaḍāyatanapratyayaḥ sparśaḥ sparśapratyayā vedanā vedanāpratyayā tṛṣṇā tṛṣṇāpratyayam upādānaṃ upādānapratyayo bhavaḥ bhavapratyayā jātiḥ jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavaṃty evam asya kevalasya mahato duḥkhaskandhasya samudayo bhavati |  
-MS saṃmbhavaṃty
+2b yad utāsmin satīdaṃ bhavaty asyotpādād idam utpadyate | yad utāvidyāpratyayāḥ saṃskārāḥ saṃskārapratyayaṃ vijñānaṃ vijñānapratyayaṃ nāmarūpaṃ nāmarūpapratyayaṃ ṣaḍāyatanaṃ | ṣaḍāyatanapratyayaḥ sparśaḥ sparśapratyayā vedanā vedanāpratyayā tṛṣṇā tṛṣṇāpratyayam upādānaṃ upādānapratyayo bhavaḥ bhavapratyayā jātiḥ jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavaṃty evam asya kevalasya mahato duḥkhaskandhasya samudayo bhavati | MS saṃmbhavaṃty
 
 2c ayam ucyate pratītyasamutpādasyādiḥ
 
@@ -46,13 +40,9 @@ MS saṃmbhavaṃty
 
 4a avidyāpratyayāḥ saṃskārā ity avidyā katamā |
 
-4bα ya*t ta*t pūrvānte ajñānaṃ aparānte ajñānaṃ pūrvāntāparāṃte ajñānaṃ
+4bα ya*t ta*t pūrvānte ajñānaṃ aparānte ajñānaṃ pūrvāntāparāṃte ajñānaṃ MS pūrvvānte; pūrvvāntāparāṃte
 
-MS pūrvvānte; pūrvvāntāparāṃte
-
-4bβ adhyātmam ajñānaṃ | bahirdhā ajñānaṃ | adhyātmabahirdhā ajñānaṃ
-
-MS bahirddhā; addhyātmabahirddhā
+4bβ adhyātmam ajñānaṃ | bahirdhā ajñānaṃ | adhyātmabahirdhā ajñānaṃ MS bahirddhā; addhyātmabahirddhā
 
 4bγ karmaṇy ajñānaṃ | vipāke ajñānaṃ karmavipāke ajñānaṃ |
 
@@ -72,33 +62,27 @@ MS bahirddhā; addhyātmabahirddhā
 
 5b trayaḥ saṃskārāḥ kāyasaṃskārāḥ vāksaṃskārāḥ manaḥsaṃskārā iti |
 
-6a saṃskārapratyayaṃ vijñānam iti | vijñānaṃ katamat*
+6a saṃskārapratyayaṃ vijñānam iti | vijñānaṃ katamat\*
 
 6b ṣaḍ vijñānakāyāḥ c*ak*ṣur*v*ijñānaṃ śrotraghrāṇajihvākāyamanovijñānaṃ
 
-7aα vijñānapratyayaṃ nāmarūpam iti | nāma katamat*
+7aα vijñānapratyayaṃ nāmarūpam iti | nāma katamat\*
 
 7aβ catvāraḥ arūpiṇaḥ skandhāḥ katame catvāraḥ vedanāskandhaḥ saṃjñāskandhaḥ saṃskāraskandhaḥ vijñānaskandhaḥ
 
-7bα rūpaṃ katamat*
+7bα rūpaṃ katamat\*
 
-7bβ yat kiñ cid rūpaṃ sarvvaṃ tac catvāri mahābhūtāni | catvāri ca mahābhūtāny upādāya
+7bβ yat kiñ cid rūpaṃ sarvvaṃ tac catvāri mahābhūtāni | catvāri ca mahābhūtāny upādāya MS sarvvaṃ
 
-MS sarvvaṃ
+7c itīdaṃ ca rūpaṃ pūrvakaṃ ca nāma tad aikadhyam abhi*saṃ*kṣipya nāmarūpam ity ucyate MS pūrvvakaṃ
 
-7c itīdaṃ ca rūpaṃ pūrvakaṃ ca nāma tad aikadhyam abhi*saṃ*kṣipya nāmarūpam ity ucyate
-
-MS pūrvvakaṃ
-
-8a nāmarūpapratyayaṃ ṣaḍāyatanam iti | ṣaḍāyatanaṃ katamat*
+8a nāmarūpapratyayaṃ ṣaḍāyatanam iti | ṣaḍāyatanaṃ katamat\*
 
 8b ṣaḍ ādhyātmikāny āyatanāni | cakṣur ādhyātmikam āyatanaṃ | śrotraṃ ghrāṇaṃ jihvā kāyo mana adhyātmikam āyatanaṃ |
 
 9a ṣaḍāyatanapratyayaḥ sparśa iti sparśaḥ katamaḥ
 
-9b ṣaṭ sparśakāyāḥ cakṣuḥsaṃsparśaḥ śrotraghrāṇajihvākāyamanaḥsaṃsparśaḥ
-
-MS śrottra°
+9b ṣaṭ sparśakāyāḥ cakṣuḥsaṃsparśaḥ śrotraghrāṇajihvākāyamanaḥsaṃsparśaḥ MS śrottra°
 
 10a sparśapratyayā vedaneti | vedanā katamā |
 
@@ -108,7 +92,7 @@ MS śrottra°
 
 11b tisra*ḥ* tṛṣṇāḥ kāmatṛṣṇā | rūpatṛṣṇā | ārūpyatṛṣṇā cā |
 
-12a tṛṣṇāpratyayam upādānam iti | upādānaṃ katamat*
+12a tṛṣṇāpratyayam upādānam iti | upādānaṃ katamat\*
 
 12b catvāry upādānāni | kāmopādānaṃ | dṛṣṭyupādānaṃ | śīlavratopādānaṃ ātmavādopādānaṃ |
 
@@ -118,9 +102,7 @@ MS śrottra°
 
 14a bhava*p*ratyayā jātir iti | jātiḥ katamā |
 
-14b yā teṣāṃ teṣāṃ satvānāṃ tasmiṃs tasmin satvanikāye jātiḥ saṃjātir avakrāṃtir abhinirvṛttiḥ prādurbhāvaḥ skandhapratilambho dhātupratilambhaḥ āy*a*tanapratilambhaḥ skandhānām abhinirvṛttiḥ jīvitendriyasya prādurbhāvaḥ
-
-MS tasmiṃs tasmiṃn
+14b yā teṣāṃ teṣāṃ satvānāṃ tasmiṃs tasmin satvanikāye jātiḥ saṃjātir avakrāṃtir abhinirvṛttiḥ prādurbhāvaḥ skandhapratilambho dhātupratilambhaḥ āy*a*tanapratilambhaḥ skandhānām abhinirvṛttiḥ jīvitendriyasya prādurbhāvaḥ MS tasmiṃs tasmiṃn
 
 15a jātipratyayaṃ jarāmaraṇaṃ iti jarā katamā |
 
@@ -128,14 +110,13 @@ MS tasmiṃs tasmiṃn
 
 15c iyam ucyate jarā ||
 
-16a maraṇaṃ katamat*
+16a maraṇaṃ katamat\*
 
-16b yā teṣāṃ teṣāṃ satvānāṃ tasmāt tasmāt satvanikāyāt* cyutiś cyavanatā bhedo 'ntarahāṇiḥ āyuṣo hāniḥ ūṣmaṇo hāniḥ jīvitendriyasya nirodhaḥ skandhānāṃ nikṣepo maraṇaṃ kālakriyā
+16b yā teṣāṃ teṣāṃ satvānāṃ tasmāt tasmāt satvanikāyāt\* cyutiś cyavanatā bhedo 'ntarahāṇiḥ āyuṣo hāniḥ ūṣmaṇo hāniḥ jīvitendriyasya nirodhaḥ skandhānāṃ nikṣepo maraṇaṃ kālakriyā
 
 16c idam ucyate maraṇam
 
-16d iti idaṃ ca maraṇaṃ pūrvikā ca jarā tad ubhayam aikadhyam abhisaṃkṣipya jarāmaraṇam ity ucyate |  
-MS pūrvvikā
+16d iti idaṃ ca maraṇaṃ pūrvikā ca jarā tad ubhayam aikadhyam abhisaṃkṣipya jarāmaraṇam ity ucyate | MS pūrvvikā
 
 17 ayam ucyate pratītyasamutpādasya vibhaṅgaḥ
 

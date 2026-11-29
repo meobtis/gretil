@@ -3,6 +3,7 @@ title: Śaraṇagamanadeśanā
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dIpaMkarazrIjJAna-zaraNagamanadezanA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarazrIjJAna-zaraNagamanadezanA.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -27,7 +27,8 @@ namo ratnatrayāya
 tryapāyapañcayonīnāṃ sarvaduḥkhavighātakam /  
 śreyo 'bhyudayasaukhyānāṃ dātāraṃ praṇamāmi tam // 1 //
 
-atra śaraṇagamanamabhidhāsye / samāsataḥ /  
+atra śaraṇagamanamabhidhāsye / samāsataḥ /
+
 adhiṣṭhānasthitī cintā kālaprakṛtimānakam /  
 nayaḥ śikṣā niruktiśca karmaupamyavibhaktayaḥ /  
 ādīnavārthaśaṃsāśca proktāḥ pañcadaśa kramāt // 2 //
@@ -40,17 +41,11 @@ atha caivaṃ- dvividho rupakāyaḥ , santānāvasthitāścatuḥsatya-saptatri
 
 punaścaivam- citrāṅkitatotkīrṇaniṣiktamṛṇmayādi (buddhapratimādi) - navāṅgapravacanamayapothīpustakādi, saṃbhāramārgīyāśca bodhisatvāḥ / hīnayānaśāstraṃ tāvat-
 
-buddhasaṃghakarāndharmān aśaikṣānubhayāṃśca saḥ /  
-nirvāṇaṃ ceti śaraṇaṃ yo yāti śaraṇatrayam // 3 // iti /  
-tatra āśayo mahāyānināntu aśeṣasattvārthacintanam / itarasya ca ātmārthameva cintanam /
+buddhasaṃghakarāndharmān aśaikṣānubhayāṃśca saḥ / nirvāṇaṃ ceti śaraṇaṃ yo yāti śaraṇatrayam // 3 // iti / tatra āśayo mahāyānināntu aśeṣasattvārthacintanam / itarasya ca ātmārthameva cintanam /
 
 tatra avadhirmahāyānināntu bodhimaṇḍaparyantam / itarasya tu yāvajjīvanaṃ pratijñā /
 
-tatra svabhāvo hrī-apatrapāyuktatā avijñaptpādaśca /  
-tatra mānaṃ tu svīkaraṇam, śaraṇakaraṇaṃ vijñaptyutpādaśca /  
-tatra nayastu śaraṇagamanavidhiḥ / sa ca guroravagantavyaḥ /  
-tatra śikṣā sādhāraṇī asādhāraṇī ca gurupādebhyo jñeyā /  
-tatra niruktistu dāsabhāvaḥ taditarasvāminamananviṣya śaraṇagamanam /
+tatra svabhāvo hrī-apatrapāyuktatā avijñaptpādaśca / tatra mānaṃ tu svīkaraṇam, śaraṇakaraṇaṃ vijñaptyutpādaśca / tatra nayastu śaraṇagamanavidhiḥ / sa ca guroravagantavyaḥ / tatra śikṣā sādhāraṇī asādhāraṇī ca gurupādebhyo jñeyā / tatra niruktistu dāsabhāvaḥ taditarasvāminamananviṣya śaraṇagamanam /
 
 tatra kāritraṃ tu bodhicittamahāvṛkṣotpādasya mūlatvam, mokṣamahānagarasya praveśadvāratvam, upavāsādisarvasaṃvarāṇām āśrayatvam /
 
@@ -60,8 +55,7 @@ tatra bhedastu sādhāraṇāsādhāraṇatvena viśiṣṭaḥ /
 
 tatra ādīnavau dvau / śaraṇacyutirajñānaṃ vā / cyavanaṃ cyutirvā yathā candrakīrtipādānām-
 
-gṛhītvā sadadhiṣṭhānaṃ punarhīnasamāśraye /  
-cyutipakṣāśrayatvāt so yāti sajjanahāsyatām // 4 // ityuktirnidarśanamātram /
+gṛhītvā sadadhiṣṭhānaṃ punarhīnasamāśraye / cyutipakṣāśrayatvāt so yāti sajjanahāsyatām // 4 // ityuktirnidarśanamātram /
 
 tatrārthastu yathoktaṃ bhagavatā-
 
@@ -77,8 +71,7 @@ catvāri cāryasatyāni paśyati prajñayā yadā // 7 //
 duḥkhaṃ duḥkhasamutpādaṃ duḥkhasya samatikramam /  
 ārya cāṣṭāṅgikaṃ mārga kṣemaṃ nirvāṇagāminam // 8 //
 
-etaddhi śaraṇaṃ śreṣṭhaṃ etaccharaṇamuttamam /  
-etaccharaṇamāgamya sarvaduḥkhāt pramucyate // 9 // iti /
+etaddhi śaraṇaṃ śreṣṭhaṃ etaccharaṇamuttamam / etaccharaṇamāgamya sarvaduḥkhāt pramucyate // 9 // iti /
 
 śaraṇagamamārthaḥ tādṛśaḥ /
 

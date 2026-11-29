@@ -3,6 +3,7 @@ title: Gurukriyākrama
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dIpaMkarazrIjJAna-gurukriyAkrama
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarazrIjJAna-gurukriyAkrama.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -28,7 +28,7 @@ prathamaṃ prāmāṇika ācāryaḥ śiṣye prasāda-sampratyayābhilāṣāt
 
 stotā sugataviśiṣṭaguṇasmaraṇadvārā sādaraṃ stutvā tattadvṛddhikarāṇyapi padāni uccaret / tataśca deśanā-anumodanā-adhyeṣaṇā-prārthanā-pariṇāmanādayaḥ karaṇīyāḥ / tataḥ śraddhāvān śiṣya ācārya praṇamet / adhyeṣaṇādibhirdvividhaṃ bodhicittaṃ samutpādya teṣāṃ svasvabhāvaṃ bhedaṃ vaiśiṣṭyañcāpi khyāpayet /
 
-tataḥ bodhicaryā (ṇāṃ_) ṣaṭpāramitānāṃ, catuḥsaṃgrahavastūnāṃ caturapramāṇādīnāṃ ca lakṣaṇaṃ, hetuṃ, phalaṃ, śikṣākramaṃ, cyutyacyutidoṣaguṇān yathāvidhiśikṣādikamapi vistareṇa nirdiśet / sā ca apramādena samprajanyena smṛtyā ca grahaṇīyeti śikṣeta /
+tataḥ bodhicaryā (ṇāṃ\_) ṣaṭpāramitānāṃ, catuḥsaṃgrahavastūnāṃ caturapramāṇādīnāṃ ca lakṣaṇaṃ, hetuṃ, phalaṃ, śikṣākramaṃ, cyutyacyutidoṣaguṇān yathāvidhiśikṣādikamapi vistareṇa nirdiśet / sā ca apramādena samprajanyena smṛtyā ca grahaṇīyeti śikṣeta /
 
 teṣāṃ lakṣaṇaṃ kramaṃ cyutyacyutidoṣaguṇādīnapi śikṣeta / tadanuṣṭhānāyāpi tīvravīryamutpādya nidhyānaduḥkhādhivāsanākṣāntim avikṣipta-samādhiṃ prajñāniḥsvabhāvatāṃ ca jñātvā triśikṣāṃ trividhaprajñāṃ vā samādhāya caryāpathavidhinā śikṣeta iti nirdiśet / ante praṇidhānena parisamāpayed ityapi vadet /
 

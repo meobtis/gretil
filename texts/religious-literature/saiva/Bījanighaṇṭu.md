@@ -3,18 +3,17 @@ title: Bījanighaṇṭu
 category: Religious Literature / Saiva
 section: Religious Literature / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_bIjanighaNTu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bIjanighaNTu.xml
-source_edition: 'Ram Kumar Rai in: Dictionaries of Tantrashastra. - Benares: Prachya
-  Prakashan, 1984.'
+source_edition: 'Ram Kumar Rai in: Dictionaries of Tantrashastra. - Benares: Prachya Prakashan, 1984.'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Śaiva
 ---
@@ -28,7 +27,9 @@ kramād bījavidhānaṃ ca śrutyarthajñānasambhavam // 1
 a vidyujjihvā ā kālavajrī i garjinī ī dhūmrabhairavī u kālarātriḥ ū vidārī ṛ mahāraudrī ṝ bhayaṃkarī ḷ saṃhāriṇī lu karālinī e ūrdhvakeśī ai ugrabhairavī o bhīmākṣī au ḍākinī aṃ rudrarākiṇī aḥ caṇḍikā ka krodhīśaḥ kha vāmanaḥ ga caṇḍaḥ gha vikārī ṅa unmattabhairavaḥ ca jvālāmukhaḥ cha raktadaṃṣṭraḥ ja asitāṅgaḥ jha vaḍavāmukhaḥ ja vidyunmukhaḥ ṭa mahājvālaḥ ṭha kapālī ḍa bhīṣaṇaḥ ḍha ruruḥ ṇa saṃhārī ta bhairavaḥ tha daṇḍī da balibhuk dha ugrasūladhṛk na siṃhanādī pa kapardī pha karālāgniḥ ba bhayaṃkaraḥ bha bahurūpī ma mahākālaḥ ya jīvātmā ra kṣatajokṣitaḥ la balabhedī va raktapaṭaḥ śa caṇḍīśaḥ ṣa jvalanadhvajaḥ sa dhūmadhvajaḥ ha vyomavaktraḥ kṣa tryailokyagrasanātmakaḥ // 2
 
 vidyujjihvā kālavaktrā mahākālair alaṃkṛtā // 3
+
 viśabījaṃ śrutimukhaṃ dhruvaṃ hālāhalaṃ priye ca tat // 4
+
 caṇḍīśaḥ kṣatajārūḍho dhūmrabhairavyalaṃkṛtaḥ /  
 nādabindusamāyukto bījaṃ viṣṇupriyā mataṃ śrīṃ // 5
 
@@ -45,8 +46,11 @@ nādabindusamāyuktāṃ samādāyograbhairavīm /
 bhautikaṃ vāgbhavaṃ bījaṃ viddhi sārasvataṃ priye ai // 9
 
 pralayāgnir mahājvālaḥ khyātaś cāstramanuḥ priye phaṭ // 10
+
 krodhīśaraktabhīmākṣyo 'ṅkuśo 'yaṃ nādabindumān kroṃ // 11
+
 dviṭhaḥ śiro vahnijāyā svāhā jvalanavallabhā svāhā // 12
+
 krodhīśo balabhid dhūmrabhairavīnādabindubhiḥ /  
 trimūrtir manmathaḥ kāmaḥ bījaṃ trailokyamohanam klīṃ // 13
 
@@ -90,6 +94,7 @@ vyomavaktro dhūmadhvajo vāraṇaḥ pralayāgnikaḥ /
 ūrdhvakeśī kṣatārūḍhā binducandrārdhasaṃgatā // 26
 
 bījam ānandabhairavyā mūkānandakaraṃ param hasakhaphreṃ // 27
+
 akāre bhīṣaṇā kīrtiṃ vidyujjihveti kīrtitā /  
 ākāre tāmasī kālavajrī ca kālabhairavī // 28
 
@@ -115,6 +120,7 @@ akrūrākhyā vidārī ca aṃkāre rudrarākiṇī /
 śeṣe kapālinī yāmyā caṇḍikā kuṇḍaladvayam // 35
 
 visargo nādaḥ sakalāḥ ṣaḍdaśoktāḥ svarā matāḥ // 36
+
 krodhīśo vāraṇaś caṇḍaḥ śaṅkā tūnmattabhairavaḥ /  
 jvālāmukho raktadaṃṣṭro 'sitāṅgo balayāmukhaḥ // 37
 
@@ -128,6 +134,7 @@ balabhedī raktapaṭaś caṇḍiśo jvalanadhvajaḥ /
 dhūmadhvajo vyomavaktras trailokyagrasanātmakaḥ // 40
 
 nayanaśrotrāsyanāsāhṛtsu nyāse daśa svarāḥ // 41
+
 dhvajinīdhūmrabhairavyāvabhāve ca dṛśoḥ smṛte /  
 mūlārṇamuramādiṣṭaṃ hṛdayaṃ svaraśaktayaḥ // 42
 
@@ -151,10 +158,15 @@ unmattabhairavī rudraḍākinyā ca vibhūṣitā /
 nādenālaṃkṛtā bījam vāgbhavaṃ buddhivardhanam // 48
 
 phaḍ ity astraṃ prasiddhaṃ syāj phaṭ // 49
+
 jvālāgnir vyāpakāṅkuśaḥ kror // 50
+
 śiraḥ svāhā dviṭho vahnijāyā jvalanavallabhā // 51
+
 dakṣajānudvayaṃ senduḥ devāsyaṃ vahnisundarī svāhā // 52
+
 indrāsanagato brahmā trimūrtīnduś ca manmathaḥ klīṃ // 53
+
 garjinīdhūmrabhairavyau dakṣavāmapayodharau /  
 vyomāsyaḥ kālavaktrāḍhyo varmabindīndusaṃyutaḥ huṃ // 54
 
@@ -192,17 +204,29 @@ caṇḍībījam iti khyātaṃ vidyunnāgāṅganāṃśukaiḥ /
 aurasādhike 'ṃśukādyā ca dhūminy asau kiṃnaraḥ smṛtaḥ // 65
 
 urvaśyālaṃkṛto haṃso haṃsendumastakoddhṛtaḥ hūṃ // 66
+
 vidyuccaṇḍā ca haṃsī ca ketur nāginyalaṃkṛtā ha // 67
+
 ḍiṇḍibhena saraktena kāminī bindubhiḥ śaśī śrīṃ // 68
+
 haṃsagrīvapārvatyā kapardīndvādyalaṃkṛtā hrīṃ // 69
+
 vigrahakalahakāminīndvādiprāṇahāriṇī krīṃ // 70
+
 vibhramo raktapārvatyai svāhā ulkāmukhī smṛtā // 71
+
 jvālaṃdharīti vikhyātā sabindvindukalā naṭī // 72
+
 haṃsaḥ sugrīvaḥ caṇḍādyaiḥ khadyotaiḥ parikīrtitā hraṃ // 73
+
 śyāmāliṅgitadeho 'sau khadyoto jyotir īritaḥ hrauṃ // 74
+
 yamaḥ sugrīvaḥ kāminīndrendvādyaiḥ kiṃnarīti ca hruṃ // 75
+
 sugrīvo 'pi yamaś caṇḍo nīlādyair vāṇa īritaḥ drāṃ // 76
+
 yamaḥ sugrīvabindvindujapādyaḥ piśitāśanaḥ druṃ // 77
+
 tyāginaṃ maṇibhadrasthaṃ pretinīndvādyalaṃkṛtam /  
 yugāntakārakaṃ bījam bhairaveṇa prakāśitam sphreṃ // 78
 
@@ -213,7 +237,9 @@ vibhramo dhūminī vidyuccaṇḍikādyas tu kākinī /
 dhvāṅkṣabījam iti khyātaṃ sarvatantreṣu gopitaṃ prīṃ // 80
 
 naṭadvayena dhūminyā ūrdhvakeśyā hy alaṃkṛtaṃ phreṃ // 81
+
 naṭo dhavānasaṃyukto naṭītīkṣṇapayodharaiḥ ṭaṃṭhaṃ // 82
+
 pārvatyāliṅgitaṃ maṇibhadrasthaṃ yoginīpriye /  
 phetkāriṇīti vikhyātā vidyuccaṇḍavibhūṣitā sphīṃ // 83
 

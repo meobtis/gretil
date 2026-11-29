@@ -3,6 +3,7 @@ title: Devīgītā (= Devībhāgavata-Purāṇa 7,31-40)
 category: Purana
 section: Purana
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_devIgItA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_devIgItA.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: Ursula Honegger'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Purāṇa
 ---
@@ -21,1679 +21,1622 @@ keywords:
 
 Devīgītā
 
-atha prathamo 'dhyāyaḥ -
-
-saptamaḥ skandhaḥ
-
-atha ekatriṃśo 'dhyāyaḥ
+atha prathamo 'dhyāyaḥ - saptamaḥ skandhaḥ atha ekatriṃśo 'dhyāyaḥ
 
 janamejaya uvāca
 
 dharādharādhīśa maulāvāvirāsītparaṃ mahaḥ /  
-yaduktaṃ bhavatā pūrvaṃ vistarāttadvadasva me // Dg_1.1 = DbhP_7,31.1 //
+yaduktaṃ bhavatā pūrvaṃ vistarāttadvadasva me // 1.1 = DbhP_7,31.1 //
 
 ko virajyeta matimānpibañchaktikathāmṛtam /  
-sudhāṃ tu pibatāṃ mṛtyuḥ sa naitacchṛṇvato bhavet // Dg_1.2 = DbhP_7,31.2 //
+sudhāṃ tu pibatāṃ mṛtyuḥ sa naitacchṛṇvato bhavet // 1.2 = DbhP_7,31.2 //
 
 vyāsa uvāca
 
 dhanyo 'si kṛtakṛtyo 'si śikṣito 'si mahātmabhiḥ /  
-bhāgyavānasi yaddevyāṃ nirvyājā bhaktirasti te // Dg_1.3 = DbhP_7,31.3 //
+bhāgyavānasi yaddevyāṃ nirvyājā bhaktirasti te // 1.3 = DbhP_7,31.3 //
 
 śṛṇu rājanpurā vṛttaṃ satīdehe 'gnibharjite /  
-bhrāntaḥ śivastu babhrāma kvaciddeśe sthiro 'bhavat // Dg_1.4 = DbhP_7,31.4 //
+bhrāntaḥ śivastu babhrāma kvaciddeśe sthiro 'bhavat // 1.4 = DbhP_7,31.4 //
 
 prapañcabhānarahitaḥ samādhigatamānasaḥ /  
-dhyāyandevīsvarūpaṃ tu kālaṃ ninye sa ātmavān // Dg_1.5 = DbhP_7,31.5 //
+dhyāyandevīsvarūpaṃ tu kālaṃ ninye sa ātmavān // 1.5 = DbhP_7,31.5 //
 
 saubhāgyarahitaṃ jātaṃ trailokyaṃ sacarācaram /  
-śaktihīnaṃ jagatsarvaṃ sābdhidvīpaṃ saparvatam // Dg_1.6 = DbhP_7,31.6 //
+śaktihīnaṃ jagatsarvaṃ sābdhidvīpaṃ saparvatam // 1.6 = DbhP_7,31.6 //
 
 ānandaḥ śuṣkatāṃ yātaḥ sarveṣāṃ hṛdayāntare /  
-udāsīnāḥ sarvalokāścintājarjaracetasaḥ // Dg_1.7 = DbhP_7,31.7 //
+udāsīnāḥ sarvalokāścintājarjaracetasaḥ // 1.7 = DbhP_7,31.7 //
 
 sadā duḥkhodadhau magnā rogagrastāstadābhavan /  
-grahāṇāṃ devatānāṃ ca vaiparītyena vartanam // Dg_1.8 = DbhP_7,31.8 //
+grahāṇāṃ devatānāṃ ca vaiparītyena vartanam // 1.8 = DbhP_7,31.8 //
 
 adhibhūtādhidaivānāṃ satyabhāvānnṛpābhavan /  
-atha 'sminneva kāle tu tārakākhyo mahasuraḥ // Dg_1.9 = DbhP_7,31.9 //
+atha 'sminneva kāle tu tārakākhyo mahasuraḥ // 1.9 = DbhP_7,31.9 //
 
 brahmadattavaro daityo 'bhavattrailokyanāyakaḥ /  
-śivaurasastu yaḥ putraḥ sa te hantā bhaviṣyati // Dg_1.10 = DbhP_7,31.10 //
+śivaurasastu yaḥ putraḥ sa te hantā bhaviṣyati // 1.10 = DbhP_7,31.10 //
 
 iti kalpitamṛtyuḥ sa devadevairmahāsuraḥ /  
-śivairasasutābhāvājjagarja ca nananda ca // Dg_1.11 = DbhP_7,31.11 //
+śivairasasutābhāvājjagarja ca nananda ca // 1.11 = DbhP_7,31.11 //
 
 tena copadrutāḥ sarve svasthānātpracyutāḥ surāḥ /  
-śivairasasutābhāvāccintāmāpurduratyayām // Dg_1.12 = DbhP_7,31.12 //
+śivairasasutābhāvāccintāmāpurduratyayām // 1.12 = DbhP_7,31.12 //
 
 nāṅganā śaṅkarasyāsti kathaṃ tatsutasambhāvaḥ /  
-asmākaṃ bhāgyahīnānāṃ kathaṃ kāryaṃ bhaviṣyati // Dg_1.13 = DbhP_7,31.13 //
+asmākaṃ bhāgyahīnānāṃ kathaṃ kāryaṃ bhaviṣyati // 1.13 = DbhP_7,31.13 //
 
 iti cintāturāḥ sarve jagmurvaikuṇṭhamaṇḍale /  
-śaśaṃsurharimekānte sa copāyaṃ jagāda ha // Dg_1.14 = DbhP_7,31.14 //
+śaśaṃsurharimekānte sa copāyaṃ jagāda ha // 1.14 = DbhP_7,31.14 //
 
 kutaścintāturāḥ sarve kāmakalpadrumā śivā /  
-jāgarti bhūvaneśānī maṇidvīpādhivāsinī // Dg_1.15 = DbhP_7,31.15 //
+jāgarti bhūvaneśānī maṇidvīpādhivāsinī // 1.15 = DbhP_7,31.15 //
 
 asmākamanayādeva tadupekṣāsti nānyathā /  
-śikṣaiveyaṃ jaganmātrā kṛtāsmacchikṣaṇāya // Dg_1.16 = DbhP_7,31.16 //
+śikṣaiveyaṃ jaganmātrā kṛtāsmacchikṣaṇāya // 1.16 = DbhP_7,31.16 //
 
 lālane tāḍane māturnā kāruṇyaṃ yathārbhake /  
-tadvadeva jaganmāturniyantrā guṇadoṣayoḥ // Dg_1.17 = DbhP_7,31.17 //
+tadvadeva jaganmāturniyantrā guṇadoṣayoḥ // 1.17 = DbhP_7,31.17 //
 
 aparādho bhavatyeva tanayasya pade pade /  
-ko 'paraḥ sahate loke kevalaṃ mātaraṃ vinā // Dg_1.18 = DbhP_7,31.18 //
+ko 'paraḥ sahate loke kevalaṃ mātaraṃ vinā // 1.18 = DbhP_7,31.18 //
 
 tasmadyūyaṃ parāmbāṃ tāṃ śaraṇaṃ yāta mā ciram /  
-nirvyājayā cittavṛttyā sā vaḥ kāryaṃ vidhāsyati // Dg_1.19 = DbhP_7,31.19 //
+nirvyājayā cittavṛttyā sā vaḥ kāryaṃ vidhāsyati // 1.19 = DbhP_7,31.19 //
 
 ityādiśya surānsarvānmahāviṣṇuḥ svajāyayā /  
-saṃyuto nirjagāmāśu devaiḥ saha surādhipaḥ // Dg_1.20 = DbhP_7,31.20 //
+saṃyuto nirjagāmāśu devaiḥ saha surādhipaḥ // 1.20 = DbhP_7,31.20 //
 
 ājagāma mahāśailaṃ himavantaṃ nagādhipam /  
-abhavaṃśca surāḥ sarve puraścaraṇakarmiṇaḥ // Dg_1.21 = DbhP_7,31.21 //
+abhavaṃśca surāḥ sarve puraścaraṇakarmiṇaḥ // 1.21 = DbhP_7,31.21 //
 
 ambāyajñavidhānajñā ambāyajñaṃ ca cakrire /  
-tṛtīyādivratānyāśu cakruḥ sarve surā nṛpa // Dg_1.22 = DbhP_7,31.22 //
+tṛtīyādivratānyāśu cakruḥ sarve surā nṛpa // 1.22 = DbhP_7,31.22 //
 
 kecitsamādhiniṣṇātāḥ kecinnāmaparāyaṇāḥ /  
-kecitsūktaparāḥ kecinnāmapārāyaṇotsukāḥ // Dg_1.23 = DbhP_7,31.23 //
+kecitsūktaparāḥ kecinnāmapārāyaṇotsukāḥ // 1.23 = DbhP_7,31.23 //
 
 mantrapārāyaṇaparaḥ kecitkṛcchrādi kāriṇaḥ /  
-antaryāgaparāḥ kecitkecinnyāsaparāyaṇāḥ // Dg_1.24 = DbhP_7,31.24 //
+antaryāgaparāḥ kecitkecinnyāsaparāyaṇāḥ // 1.24 = DbhP_7,31.24 //
 
 hṛllekhayā parāśakteḥ pūjāṃ cakruratandritāḥ /  
-ityevaṃ bahuvarṣāṇi kālo 'gājjanamejaya // Dg_1.25 = DbhP_7,31.25 //
+ityevaṃ bahuvarṣāṇi kālo 'gājjanamejaya // 1.25 = DbhP_7,31.25 //
 
 akasmāccaitramāsīyanavamyāṃ ca bhṛgordine /  
-prādurbabhūva puratastanmahaḥ śrutibodhitam // Dg_1.26 = DbhP_7,31.26 //
+prādurbabhūva puratastanmahaḥ śrutibodhitam // 1.26 = DbhP_7,31.26 //
 
 caturdikṣu caturvedairmūrtimadbhirabhiṣṭutam /  
-koṭisūrypratīkāśaṃ candrakoṭisuśītalam // Dg_1.27 = DbhP_7,31.27 //
+koṭisūrypratīkāśaṃ candrakoṭisuśītalam // 1.27 = DbhP_7,31.27 //
 
 vidyutkoṭisamānābhamaruṇaṃ tatparaṃ mahaḥ /  
-naiva cordhvaṃ na tiryakca na madhye parijagrabhat // Dg_1.28 = DbhP_7,31.28 //
+naiva cordhvaṃ na tiryakca na madhye parijagrabhat // 1.28 = DbhP_7,31.28 //
 
 ādyantarahitaṃ tattu na hastādyaṅgasaṃyutam /  
-na ca strīrūpamathavā na puṃrūpamathobhayam // Dg_1.29 = DbhP_7,31.29 //
+na ca strīrūpamathavā na puṃrūpamathobhayam // 1.29 = DbhP_7,31.29 //
 
 dīptyā pidhānaṃ netrāṇāṃ teṣāmāsīnmahīpate /  
-punaśca dhairyamālambya yāvatte dadṛśuḥ surāḥ // Dg_1.30 = DbhP_7,31.30 //
+punaśca dhairyamālambya yāvatte dadṛśuḥ surāḥ // 1.30 = DbhP_7,31.30 //
 
 tāvattadeva strīrūpeṇābhāddivyaṃ manoharam /  
-atīva ramaṇīyāṅgīṃ kumārīṃ navayauvanām // Dg_1.31 = DbhP_7,31.31 //
+atīva ramaṇīyāṅgīṃ kumārīṃ navayauvanām // 1.31 = DbhP_7,31.31 //
 
 udyatpīnakucadvandvaninditāmbhojakuḍmalām /  
-raṇatkiṅkiṇikājālasiñjanmañjīramekhalām // Dg_1.32 = DbhP_7,31.32 //
+raṇatkiṅkiṇikājālasiñjanmañjīramekhalām // 1.32 = DbhP_7,31.32 //
 
 kanakāṅgadakeyūragraiveyakavibhūṣitām /  
-anarghyamaṇisambhinnagalabandhavirājitām // Dg_1.33 = DbhP_7,31.33 //
+anarghyamaṇisambhinnagalabandhavirājitām // 1.33 = DbhP_7,31.33 //
 
 tanuketakasaṃrājannīlabhramarakuntalām /  
-nitambabimbasubhagāṃ romarājivirājitām // Dg_1.34 = DbhP_7,31.34 //
+nitambabimbasubhagāṃ romarājivirājitām // 1.34 = DbhP_7,31.34 //
 
 karpūraśakalonmiśratāmbūlapūritānanām /  
-kanatkanakatāṭaṅkaviṭaṅkavadanāmbujām // Dg_1.35 = DbhP_7,31.35 //
+kanatkanakatāṭaṅkaviṭaṅkavadanāmbujām // 1.35 = DbhP_7,31.35 //
 
 aṣṭamīcandrabimbābhalalāṭāmāyatabhruvam /  
-raktāravindanayanāmunnasāṃ madhurādharām // Dg_1.36 = DbhP_7,31.36 //
+raktāravindanayanāmunnasāṃ madhurādharām // 1.36 = DbhP_7,31.36 //
 
 kundakuḍmaladantāgrāṃ muktāhāravirājitām /  
-ratnasambhinnamukuṭāṃ candrarekhāvatāmsinīm // Dg_1.37 = DbhP_7,31.37 //
+ratnasambhinnamukuṭāṃ candrarekhāvatāmsinīm // 1.37 = DbhP_7,31.37 //
 
 mallikāmālatīmālākeśapāśavirājitām /  
-kāśmīrabinduniṭilāṃ netratrayavilāsinīm // Dg_1.38 = DbhP_7,31.38 //
+kāśmīrabinduniṭilāṃ netratrayavilāsinīm // 1.38 = DbhP_7,31.38 //
 
 pāśāṅkuśavarābhīticaturbāhuṃ trilocanām /  
-raktavastraparīdhānāṃ dāḍimīkusumaprabhām // Dg_1.39 = DbhP_7,31.39 //
+raktavastraparīdhānāṃ dāḍimīkusumaprabhām // 1.39 = DbhP_7,31.39 //
 
 sarvaśṛṅgāraveṣāḍhyāṃ sarvadevanamaskṛtām /  
-sarvāśāpūrikāṃ sarvamātaraṃ sarvamohinīm // Dg_1.40 = DbhP_7,31.40 //
+sarvāśāpūrikāṃ sarvamātaraṃ sarvamohinīm // 1.40 = DbhP_7,31.40 //
 
 prasādasumukhīmambāṃ mandasmitamukhāmbujām /  
-avyājakaruṇāmūrtiṃ dadṛśuḥ purataḥ surāḥ // Dg_1.41 = DbhP_7,31.41 //
+avyājakaruṇāmūrtiṃ dadṛśuḥ purataḥ surāḥ // 1.41 = DbhP_7,31.41 //
 
 dṛṣṭvā tāṃ karuṇāmurtiṃ praṇemuḥ sakalāḥ surāḥ /  
-vaktuṃ nāśaknuvan kiñcidvāṣpasaṃruddhaniḥsvanāḥ // Dg_1.42 = DbhP_7,31.42 //
+vaktuṃ nāśaknuvan kiñcidvāṣpasaṃruddhaniḥsvanāḥ // 1.42 = DbhP_7,31.42 //
 
 kathañcitsthairyamālambya bhaktyā cānatakandharāḥ /  
-premāśrupūrṇanayanāstuṣṭuvurjagadambikām // Dg_1.43 = DbhP_7,31.43 //
+premāśrupūrṇanayanāstuṣṭuvurjagadambikām // 1.43 = DbhP_7,31.43 //
 
 devā ūcuḥ
 
 namo devyai mahādevyai śivāyai satataṃ namaḥ /  
-namaḥ prakṛtyai bhadrāyai niyatāḥ praṇatāḥ sma tām // Dg_1.44 = DbhP_7,31.44 //
+namaḥ prakṛtyai bhadrāyai niyatāḥ praṇatāḥ sma tām // 1.44 = DbhP_7,31.44 //
 
 tām agnivarṇāṃ tapasā jvalantīṃ vairocanīṃ karmaphaleṣu juṣṭām /  
-durgāṃ devīṃ śaraṇamahaṃ prapadye sutarasi tarase namaḥ // Dg_1.45 = DbhP_7,31.45 //
+durgāṃ devīṃ śaraṇamahaṃ prapadye sutarasi tarase namaḥ // 1.45 = DbhP_7,31.45 //
 
 devīṃ vācamajanayanta devāstāṃ viśvarūpāḥ paśavo vadanti /  
-sā no mandreṣamūrjaṃ duhānā dhenur vāgasmānupasuṣṭutaitu // Dg_1.46 = DbhP_7,31.46 //
+sā no mandreṣamūrjaṃ duhānā dhenur vāgasmānupasuṣṭutaitu // 1.46 = DbhP_7,31.46 //
 
 kālarātrīṃ brahmastutāṃ vaiṣṇavīṃ skandamātaram /  
-sarasvatīmaditiṃ dakṣaduhitaraṃ namāmaḥ pāvanāṃ śivām // Dg_1.47 = DbhP_7,31.47 //
+sarasvatīmaditiṃ dakṣaduhitaraṃ namāmaḥ pāvanāṃ śivām // 1.47 = DbhP_7,31.47 //
 
 mahālakṣmyai ca vidmahe sarvaśaktyai ca dhīmahi /  
-tanno devī pracodayāt // Dg_1.48 = DbhP_7,31.48 //
+tanno devī pracodayāt // 1.48 = DbhP_7,31.48 //
 
 namo virāṭsvarūpiṇyai namaḥ sūtrātmamūrtaye /  
-namo 'vyākṛtarūpiṇyai namaḥ śrībrahma mūrtaye // Dg_1.49 = DbhP_7,31.49 //
+namo 'vyākṛtarūpiṇyai namaḥ śrībrahma mūrtaye // 1.49 = DbhP_7,31.49 //
 
 yadajñānājjagaddhāti rajjusarpasragādivat /  
-yajjñānāllayamāpnoti numastāṃ bhuvaneśvarīm // Dg_1.50 = DbhP_7,31.50 //
+yajjñānāllayamāpnoti numastāṃ bhuvaneśvarīm // 1.50 = DbhP_7,31.50 //
 
 numastatpadalakṣyārthāṃ cidekarasarūpiṇīm /  
-akhaṇḍānandarūpāṃ tāṃ vedatātparyabhūmikām // Dg_1.51 = DbhP_7,31.51 //
+akhaṇḍānandarūpāṃ tāṃ vedatātparyabhūmikām // 1.51 = DbhP_7,31.51 //
 
 pañcakośātiriktāṃ tām avasthātrayasākṣiṇīm /  
-punastvampadalakṣyārthāṃ pratyagātmasvarūpiṇīm // Dg_1.52 = DbhP_7,31.52 //
+punastvampadalakṣyārthāṃ pratyagātmasvarūpiṇīm // 1.52 = DbhP_7,31.52 //
 
 namaḥ praṇavarūpāyai namo hrīṅkāramūrtaye /  
-nānāmantrātmikāyai te karuṇāyai namo namaḥ // Dg_1.53 = DbhP_7,31.53 //
+nānāmantrātmikāyai te karuṇāyai namo namaḥ // 1.53 = DbhP_7,31.53 //
 
 iti stutā tadā devair maṇidvīpādhivāsinī /  
-prāha vācā madhurayā mattakokilaniḥsvanā // Dg_1.54 = DbhP_7,31.54 //
+prāha vācā madhurayā mattakokilaniḥsvanā // 1.54 = DbhP_7,31.54 //
 
 śrīdevyuvāca
 
 vedantu vibudhāḥ kāryaṃ yadarthamiha saṅgatāḥ /  
-varadāhaṃ sadā bhaktakāmakalpadrumāsmi ca // Dg_1.55 = DbhP_7,31.55 //
+varadāhaṃ sadā bhaktakāmakalpadrumāsmi ca // 1.55 = DbhP_7,31.55 //
 
 tiṣṭhantyāṃ mayi kā cintā yuṣmākaṃ bhaktiśālinām /  
-samuddharāmi madbhaktānduḥkhasaṃsārasāgarāt // Dg_1.56 = DbhP_7,31.56 //
+samuddharāmi madbhaktānduḥkhasaṃsārasāgarāt // 1.56 = DbhP_7,31.56 //
 
 iti pratijñāṃ me satyāṃ jānītha vibudhottamāḥ /  
-iti premākulāṃ vāṇīṃ śrutvā santuṣṭamānasāḥ // Dg_1.57 = DbhP_7,31.57 //
+iti premākulāṃ vāṇīṃ śrutvā santuṣṭamānasāḥ // 1.57 = DbhP_7,31.57 //
 
 nirbhayā nirjarā rājannūcurduḥkhaṃ svakīyakam /
 
 devā ūcuḥ
 
-nājñātaṃ kiñcidapyatra bhvatyāsti jagastraye // Dg_1.58 = DbhP_7,31.58 //
+nājñātaṃ kiñcidapyatra bhvatyāsti jagastraye // 1.58 = DbhP_7,31.58 //
+
 sarvajñayā sarvasākṣirūpiṇyā parmeśvari /  
-tārakeṇāsurendreṇa pīḍitāḥ smo divāniśam // Dg_1.59 = DbhP_7,31.59 //
+tārakeṇāsurendreṇa pīḍitāḥ smo divāniśam // 1.59 = DbhP_7,31.59 //
 
 śivāṅgajādvadhastasya nirmito brahmaṇāśive /  
-śivāṅganā tu naivāsti jānāsi tvaṃ maheśvari // Dg_1.60 = DbhP_7,31.60 //
+śivāṅganā tu naivāsti jānāsi tvaṃ maheśvari // 1.60 = DbhP_7,31.60 //
 
 sarvajñapurataḥ kiṃ vā vaktavyaṃ pāmarairjanaiḥ /  
-etaduddeśataḥ proktamaparaṃ tarkayāmbike // Dg_1.61 = DbhP_7,31.61 //
+etaduddeśataḥ proktamaparaṃ tarkayāmbike // 1.61 = DbhP_7,31.61 //
 
 sarvadā caraṇāmbhoje bhaktiḥ syāttava niścalā /  
-prārthanīyamidaṃ mukhyamaparaṃ dehahetave // Dg_1.62 = DbhP_7,31.62 //
+prārthanīyamidaṃ mukhyamaparaṃ dehahetave // 1.62 = DbhP_7,31.62 //
 
 iti teṣāṃ vacaḥ śrutvā provāca parameśvarī /  
-mama śaktistu yā gaurī bhaviṣyati himālaye // Dg_1.63 = DbhP_7,31.63 //
+mama śaktistu yā gaurī bhaviṣyati himālaye // 1.63 = DbhP_7,31.63 //
 
 śivāya sā pradeyā syāt sā vaḥ kāryaṃ vidhāsyati /  
-bhaktiryaccaraṇāmbhoje bhūyādyuṣmākamādarāt // Dg_1.64 = DbhP_7,31.64 //
+bhaktiryaccaraṇāmbhoje bhūyādyuṣmākamādarāt // 1.64 = DbhP_7,31.64 //
 
 himālayo hi manasā māmupāste 'tibhaktitaḥ /  
-tatastasya gṛhe janma mama priyakaraṃ matam // Dg_1.65 = DbhP_7,31.65 //
+tatastasya gṛhe janma mama priyakaraṃ matam // 1.65 = DbhP_7,31.65 //
 
 vyāsa uvāca
 
 himālayo 'pi tacchrutvātyanugrahakaraṃ vacaḥ /  
-bāṣpaiḥ saṃruddhakaṇṭhākṣo mahārājñīṃ vaco 'bravīt // Dg_1.66 = DbhP_7,31.66 //
+bāṣpaiḥ saṃruddhakaṇṭhākṣo mahārājñīṃ vaco 'bravīt // 1.66 = DbhP_7,31.66 //
 
 mahattaraṃ taṃ kuruṣe yasyānugrahamicchasi /  
-nocetkvāhaṃ jaḍaḥ sthāṇuḥ kva tvaṃ saccitsvarūpiṇī // Dg_1.67 = DbhP_7,31.67 //
+nocetkvāhaṃ jaḍaḥ sthāṇuḥ kva tvaṃ saccitsvarūpiṇī // 1.67 = DbhP_7,31.67 //
 
 asambhāvyaṃ janmaśataistvatpitṛtvaṃ mamānaghe /  
-aśvamedhādi puṇyairvā puṇyairvā tatsamādhijaiḥ // Dg_1.68 = DbhP_7,31.68 //
+aśvamedhādi puṇyairvā puṇyairvā tatsamādhijaiḥ // 1.68 = DbhP_7,31.68 //
 
 adya prapañce kīrtiḥ syājjaganmātā sutābhavat /  
-aho himālayasyāsya dhanyo 'sau bhāgyavāniti // Dg_1.69 = DbhP_7,31.69 //
+aho himālayasyāsya dhanyo 'sau bhāgyavāniti // 1.69 = DbhP_7,31.69 //
 
 yasyāstu jaṭhare santi brahmāṇḍānāṃ ca koṭayaḥ /  
-saiva yasya sutā jātā ko vā syāttatsamo bhuvi // Dg_1.70 = DbhP_7,31.70 //
+saiva yasya sutā jātā ko vā syāttatsamo bhuvi // 1.70 = DbhP_7,31.70 //
 
 na jāne 'smatpitṝṇāṃ kiṃ sthānaṃ syānnirmitaṃ param /  
-etādṛśānāṃ vāsāya yeṣāṃ vaṃśe 'sti mādṛśaḥ // Dg_1.71 = DbhP_7,31.71 //
+etādṛśānāṃ vāsāya yeṣāṃ vaṃśe 'sti mādṛśaḥ // 1.71 = DbhP_7,31.71 //
 
 idaṃ yathā ca dattaṃ me kṛpayā premapūrṇayā /  
-sarvavedāntasiddhaṃ ca tvadrūpaṃ brūhi me tathā // Dg_1.72 = DbhP_7,31.72 //
+sarvavedāntasiddhaṃ ca tvadrūpaṃ brūhi me tathā // 1.72 = DbhP_7,31.72 //
 
 yogaṃ ca bhaktisahitaṃ jñānaṃ ca śrutisammatam /  
-vadasva parameśāni tvamevāhaṃ yato bhaveḥ // Dg_1.73 = DbhP_7,31.73 //
+vadasva parameśāni tvamevāhaṃ yato bhaveḥ // 1.73 = DbhP_7,31.73 //
 
 vyāsa uvāca
 
 iti tasya vacaḥ prasannamukhapaṅkajā /  
-vaktumārabhatāmbā sā rahasyaṃ śrutigūhitam // Dg_1.74 = DbhP_7,31.74 //
+vaktumārabhatāmbā sā rahasyaṃ śrutigūhitam // 1.74 = DbhP_7,31.74 //
 
-iti devīgītāyāṃ prathamo 'dhyāyaḥ -
+iti devīgītāyāṃ prathamo 'dhyāyaḥ - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāmekatriṃśo 'dhyāyaḥ
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāmekatriṃśo 'dhyāyaḥ
-
-atha dvitīyo 'dhyāyaḥ -
-
-saptamaḥ skandhaḥ
-
-atha dvātriṃśo 'dhyāyaḥ
+atha dvitīyo 'dhyāyaḥ - saptamaḥ skandhaḥ atha dvātriṃśo 'dhyāyaḥ
 
 śrīdevyuvāca
 
 śṛṇvantu nirjarāḥ sarve vyāharantyā vaco mama /  
-yasya śravaṇamātreṇa madrūpatvaṃ prapadyate // Dg_2.1 = DbhP_7,32.1 //
+yasya śravaṇamātreṇa madrūpatvaṃ prapadyate // 2.1 = DbhP_7,32.1 //
 
 aham evāsa pūrvaṃ tu nānyatkiñcinnagādhipa /  
-tadātmarūpaṃ citsaṃvit parabrahmaikanāmakam // Dg_2.2 = DbhP_7,32.2 //
+tadātmarūpaṃ citsaṃvit parabrahmaikanāmakam // 2.2 = DbhP_7,32.2 //
 
 apratarkyam anirdeśyamanaupamyamanāmayam /  
-tasya kācitsvataḥ siddhā śaktirmāyeti viśrutā // Dg_2.3 = DbhP_7,32.3 //
+tasya kācitsvataḥ siddhā śaktirmāyeti viśrutā // 2.3 = DbhP_7,32.3 //
 
 na satī sā nāsatī sā nobhayātmā virodhataḥ /  
-etadvilakṣaṇā kācidvastubhūtāsti sarvadā // Dg_2.4 = DbhP_7,32.4 //
+etadvilakṣaṇā kācidvastubhūtāsti sarvadā // 2.4 = DbhP_7,32.4 //
 
 pāvakasyoṣṇateveyamuṣṇāṃśoriva dīdhitiḥ /  
-candrasya candrikeveyaṃ mameyaṃ sahajā dhruvā // Dg_2.5 = DbhP_7,32.5 //
+candrasya candrikeveyaṃ mameyaṃ sahajā dhruvā // 2.5 = DbhP_7,32.5 //
 
 tasyāṃ karmaṇi jīvānāṃ jīvāḥ kālāśca sañcare /  
-abhedena vilīnāḥ syuḥ suṣuptau vyavahāravat // Dg_2.6 = DbhP_7,32.6 //
+abhedena vilīnāḥ syuḥ suṣuptau vyavahāravat // 2.6 = DbhP_7,32.6 //
 
 svaśakteś ca samāyogādahaṃ bījātmatāṃ gatā /  
-svādhārāvaraṇāttasyā doṣatvaṃ ca samāgatam // Dg_2.7 = DbhP_7,32.7 //
+svādhārāvaraṇāttasyā doṣatvaṃ ca samāgatam // 2.7 = DbhP_7,32.7 //
 
 caitanyasya samāyogānnimittatvaṃ ca kathyate /  
-prapañcapariṇāmācca samavāyitvamucyate // Dg_2.8 = DbhP_7,32.8 //
+prapañcapariṇāmācca samavāyitvamucyate // 2.8 = DbhP_7,32.8 //
 
 kecittāṃ tapa ityāhustamaḥ kecijjaḍaṃ pare /  
-jñānaṃ māyāṃ pradhānaṃ ca prakṛtiṃ śaktimapyajām // Dg_2.9 = DbhP_7,32.9 //
+jñānaṃ māyāṃ pradhānaṃ ca prakṛtiṃ śaktimapyajām // 2.9 = DbhP_7,32.9 //
 
 vimarśa iti tāṃ prāhuḥ śaivaśāstraviśāradāḥ /  
-avidyāmitare prāhurvedatattvārthacintakāḥ // Dg_2.10 = DbhP_7,32.10 //
+avidyāmitare prāhurvedatattvārthacintakāḥ // 2.10 = DbhP_7,32.10 //
 
 evaṃ nānāvidhāni syurnāmāni nigamādiṣu /  
-tasyā jaḍatvaṃ dṛśyatvājjñānanāśāttato 'satī // Dg_2.11 = DbhP_7,32.11 //
+tasyā jaḍatvaṃ dṛśyatvājjñānanāśāttato 'satī // 2.11 = DbhP_7,32.11 //
 
 caitanyasya na dṛśyatvam dṛśyatve jaḍameva tat /  
-svaprakāśaṃ ca caitanyaṃ na pareṇa prakāśitam // Dg_2.12 = DbhP_7,32.12 //
+svaprakāśaṃ ca caitanyaṃ na pareṇa prakāśitam // 2.12 = DbhP_7,32.12 //
 
 anavasthādoṣasattvānna svenāpi prakāśitam /  
-karmakartrīvirodhaḥ syāttasmāttaddīpavatsvayam // Dg_2.13 = DbhP_7,32.13 //
+karmakartrīvirodhaḥ syāttasmāttaddīpavatsvayam // 2.13 = DbhP_7,32.13 //
 
 prakāśamānamanyeṣāṃ bhāsakaṃ viddhi parvata /  
-ata eva ca nityatvaṃ siddhasaṃvittanormama // Dg_2.14 = DbhP_7,32.14 //
+ata eva ca nityatvaṃ siddhasaṃvittanormama // 2.14 = DbhP_7,32.14 //
 
 jāgratsvapnasuṣuptyādau dṛśyasya vyabhicārataḥ /  
-saṃvido vyabhicāraśca nānubhūto 'sti karhicit // Dg_2.15 = DbhP_7,32.15 //
+saṃvido vyabhicāraśca nānubhūto 'sti karhicit // 2.15 = DbhP_7,32.15 //
 
 yadi tasyāpyanubhavastarhyayaṃ yena sākṣiṇā /  
-anubhūtaḥ sa evātra śiṣṭaḥ saṃvidvapuḥ purā // Dg_2.16 = DbhP_7,32.16 //
+anubhūtaḥ sa evātra śiṣṭaḥ saṃvidvapuḥ purā // 2.16 = DbhP_7,32.16 //
 
 ata eva ca nityatvaṃ proktaṃ sacchāstrakovidaiḥ /  
-ānandarūpatā cāsyāḥ parapremāspadatvataḥ // Dg_2.17 = DbhP_7,32.17 //
+ānandarūpatā cāsyāḥ parapremāspadatvataḥ // 2.17 = DbhP_7,32.17 //
 
 mā na bhūvaṃ hi bhūyāsamiti premātmani sthitam /  
-sarvasyānyasya mithyātvādasaṅgatvaṃ sphuṭaṃ mama // Dg_2.18 = DbhP_7,32.18 //
+sarvasyānyasya mithyātvādasaṅgatvaṃ sphuṭaṃ mama // 2.18 = DbhP_7,32.18 //
 
 aparicchinnatāpyevamata eva matā mama /  
-tacca jñānaṃ nātmadharmā dharmatve jaḍatātmanaḥ // Dg_2.19 = DbhP_7,32.19 //
+tacca jñānaṃ nātmadharmā dharmatve jaḍatātmanaḥ // 2.19 = DbhP_7,32.19 //
 
 jñānasya jaḍaśeṣatvaṃ na dṛṣṭaṃ na ca saṃbhavi /  
-ciddharmatvaṃ tathā nāsti citaścinna hi bhidyate // Dg_2.20 = DbhP_7,32.20 //
+ciddharmatvaṃ tathā nāsti citaścinna hi bhidyate // 2.20 = DbhP_7,32.20 //
 
 tasmādātmā jñānarūpaḥ sukharūpaśca sarvadā /  
-satyaḥ pūrṇo 'py asaṅgaśca dvaitajālavivarjitaḥ // Dg_2.21 = DbhP_7,32.21 //
+satyaḥ pūrṇo 'py asaṅgaśca dvaitajālavivarjitaḥ // 2.21 = DbhP_7,32.21 //
 
 sa punaḥ kāmakarmādiyuktayā svīyamāyayā /  
-pūrvānubhūtasaṃskārātkālakarmavipākataḥ // Dg_2.22 = DbhP_7,32.22 //
+pūrvānubhūtasaṃskārātkālakarmavipākataḥ // 2.22 = DbhP_7,32.22 //
 
 avivekācca tattvasya sisṛkṣāvānprajāyate /  
-abuddhipūrvaḥ sargo 'yaṃ kathitaste nagādhipa // Dg_2.23 = DbhP_7,32.23 //
+abuddhipūrvaḥ sargo 'yaṃ kathitaste nagādhipa // 2.23 = DbhP_7,32.23 //
 
 etaddhi yanmayā proktaṃ mama rūpamalaukikam /  
-avyākṛtaṃ tadavyaktaṃ māyāśabalamityapi // Dg_2.24 = DbhP_7,32.24 //
+avyākṛtaṃ tadavyaktaṃ māyāśabalamityapi // 2.24 = DbhP_7,32.24 //
 
 procyate sarvaśāstreṣu sarvakāraṇakāraṇam /  
-tattvānāmādibhūtaṃ ca saccidānandavigraham // Dg_2.25 = DbhP_7,32.25 //
+tattvānāmādibhūtaṃ ca saccidānandavigraham // 2.25 = DbhP_7,32.25 //
 
 sarvakarmaghanībhūtamicchājñānakriyāśrayam /  
-hrīṅkāramantravācyaṃ tadāditattvaṃ taducyate // Dg_2.26 = DbhP_7,32.26 //
+hrīṅkāramantravācyaṃ tadāditattvaṃ taducyate // 2.26 = DbhP_7,32.26 //
 
 tasmādākāśa utpannaḥ śabdatanmātrarūpakaḥ /  
-bhavetsparśātmako vāyustejorūpātmakaṃ punaḥ // Dg_2.27 = DbhP_7,32.27 //
+bhavetsparśātmako vāyustejorūpātmakaṃ punaḥ // 2.27 = DbhP_7,32.27 //
 
 jalaṃ rasātmakaṃ paścāttato gandhātmikā dharā /  
-śabdaikaguṇa ākāśo vāyuḥ sparśaravānvitaḥ // Dg_2.28 = DbhP_7,32.28 //
+śabdaikaguṇa ākāśo vāyuḥ sparśaravānvitaḥ // 2.28 = DbhP_7,32.28 //
 
 śabdasparśarūpaguṇaṃ teja ityucyate budhaiḥ /  
-śabdasparśarūparasairāpo vedaguṇāḥ smṛtāḥ // Dg_2.29 = DbhP_7,32.29 //
+śabdasparśarūparasairāpo vedaguṇāḥ smṛtāḥ // 2.29 = DbhP_7,32.29 //
 
 śabdasparśarūparasagandhaiḥ pañcaguṇā dharā /  
-tebhyo 'bhavanmahatsūtraṃ yalliṅgaṃ paricakṣate // Dg_2.30 = DbhP_7,32.30 //
+tebhyo 'bhavanmahatsūtraṃ yalliṅgaṃ paricakṣate // 2.30 = DbhP_7,32.30 //
 
 sarvātmakam tatsamproktaṃ sūkṣmadeho 'yamātmanaḥ /  
-avyaktaṃ kāraṇo dehaḥ sa coktaḥ pūrvam eva hi // Dg_2.31 = DbhP_7,32.31 //
+avyaktaṃ kāraṇo dehaḥ sa coktaḥ pūrvam eva hi // 2.31 = DbhP_7,32.31 //
 
 yasmiñjagadbījarūpaṃ sthitaṃ liṅgodbhavo yataḥ /  
-tataḥ sthūlāni bhūtāni pañcīkaraṇamārgataḥ // Dg_2.32 = DbhP_7,32.32 //
+tataḥ sthūlāni bhūtāni pañcīkaraṇamārgataḥ // 2.32 = DbhP_7,32.32 //
 
 pañcasaṃkhyāni jāyante tatprakārastvathocyate /  
-pūrvoktāni ca bhūtāni pratyekaṃ vibhajed dvidhā // Dg_2.33 = DbhP_7,32.33 //
+pūrvoktāni ca bhūtāni pratyekaṃ vibhajed dvidhā // 2.33 = DbhP_7,32.33 //
 
 ekaikaṃ bhāgamekasya caturdhā vibhajedgire /  
-svasvetaradvitīyāṃśe yojanātpañca pañca te // Dg_2.34 = DbhP_7,32.34 //
+svasvetaradvitīyāṃśe yojanātpañca pañca te // 2.34 = DbhP_7,32.34 //
 
 tatkāryam ca virāḍdehaḥ sthūladeho 'yamātmanaḥ /  
-pañcabhūtasthasattvāṃśaiḥ śrotrādīnāṃ samudbhavaḥ // Dg_2.35 = DbhP_7,32.35 //
+pañcabhūtasthasattvāṃśaiḥ śrotrādīnāṃ samudbhavaḥ // 2.35 = DbhP_7,32.35 //
 
 jñānendriyāṇāṃ rājendra pratyekaṃ militaistu taiḥ /  
-antaḥkaraṇamekaṃ syād vṛttibhedāccaturvidham // Dg_2.36 = DbhP_7,32.36 //
+antaḥkaraṇamekaṃ syād vṛttibhedāccaturvidham // 2.36 = DbhP_7,32.36 //
 
 yadā tu saṅkalpavikalpakṛtyaṃ tadā bhavettanmana ityabhikhyam /  
-syād buddhisaṃjñaṃ ca yadā pravetti suniścitaṃ saṃśayahīnarūpam // Dg_2.37 = DbhP_7,32.37 //
+syād buddhisaṃjñaṃ ca yadā pravetti suniścitaṃ saṃśayahīnarūpam // 2.37 = DbhP_7,32.37 //
 
 anusandhānarūpaṃ taccittam ca parikīrtitam /  
-ahaṅkṛtyātmavṛttyā tu tadahaṅkāratāṃ gatam // Dg_2.38 = DbhP_7,32.38 //
+ahaṅkṛtyātmavṛttyā tu tadahaṅkāratāṃ gatam // 2.38 = DbhP_7,32.38 //
 
 teṣāṃ rajoṃśairjñātāni kramātkarmendriyāṇi ca /  
-pratyekaṃ militairtairtu prāṇo bhavati pañcadhā // Dg_2.39 = DbhP_7,32.39 //
+pratyekaṃ militairtairtu prāṇo bhavati pañcadhā // 2.39 = DbhP_7,32.39 //
 
 hṛdi prāṇo gude 'pāno nābhisthastu samānakaḥ /  
-kaṇṭhadeśe 'pyudānaḥ syādvyānaḥ sarvaśarīragaḥ // Dg_2.40 = DbhP_7,32.40 //
+kaṇṭhadeśe 'pyudānaḥ syādvyānaḥ sarvaśarīragaḥ // 2.40 = DbhP_7,32.40 //
 
 jānendriyāṇi pañcaiva pañca karmendriyāṇi ca /  
-prāṇādipañcakaṃ caiva dhiyāca sahitaṃ manaḥ // Dg_2.41 = DbhP_7,32.41 //
+prāṇādipañcakaṃ caiva dhiyāca sahitaṃ manaḥ // 2.41 = DbhP_7,32.41 //
 
 etatsūkṣmaśarīraṃ syānmama liṇgaṃ yaducyate /  
-tatra yā prakṛtiḥ proktā sā rājandvididhā smṛtā // Dg_2.42 = DbhP_7,32.42 //
+tatra yā prakṛtiḥ proktā sā rājandvididhā smṛtā // 2.42 = DbhP_7,32.42 //
 
 sattvātmikā tu māyā syādavidyā guṇamiśritā /  
-svāśrayaṃ yā tu saṃrakṣetsā māyeti nigadyate // Dg_2.43 = DbhP_7,32.43 //
+svāśrayaṃ yā tu saṃrakṣetsā māyeti nigadyate // 2.43 = DbhP_7,32.43 //
 
 tasyāṃ yatpratibimbaṃ syādbimbabhūtasya ceśituḥ /  
-sa īśvaraḥ samākhyātaḥ svāśrayajñānavānparaḥ // Dg_2.44 = DbhP_7,32.44 //
+sa īśvaraḥ samākhyātaḥ svāśrayajñānavānparaḥ // 2.44 = DbhP_7,32.44 //
 
 sarvajñaḥ sarvakartā ca sarvānugrahakārakaḥ /  
-avidyāyāṃ tu yatkiñcitpratibimbaṃ nagādhipa // Dg_2.45 = DbhP_7,32.45 //
+avidyāyāṃ tu yatkiñcitpratibimbaṃ nagādhipa // 2.45 = DbhP_7,32.45 //
 
 tadeva jīvasaṃjñaṃ syātsarvaduḥkhāśrayaṃ punaḥ /  
-dvayorapīha samproktaṃ dehatrayamavidyayā // Dg_2.46 = DbhP_7,32.46 //
+dvayorapīha samproktaṃ dehatrayamavidyayā // 2.46 = DbhP_7,32.46 //
 
 dehatrayābhimānāccāpyabhūnnāmatrayaṃ punaḥ /  
-prājñastu kāraṇātmā syātsūkṣmadehī tu taijasaḥ // Dg_2.47 = DbhP_7,32.47 //
+prājñastu kāraṇātmā syātsūkṣmadehī tu taijasaḥ // 2.47 = DbhP_7,32.47 //
 
 sthūladehī tu viśvākhyastrividhaḥ parikīrtitaḥ /  
-evamīśo 'pi samprokta īśasūtravirāṭpadaiḥ // Dg_2.48 = DbhP_7,32.48 //
+evamīśo 'pi samprokta īśasūtravirāṭpadaiḥ // 2.48 = DbhP_7,32.48 //
 
 prathamo vyaṣṭirūpastu samaṣṭyātmā paraḥ smṛtaḥ /  
-sa hi sarveśvaraḥ sākṣājjīvānugrahakāmyayā // Dg_2.49 = DbhP_7,32.49 //
+sa hi sarveśvaraḥ sākṣājjīvānugrahakāmyayā // 2.49 = DbhP_7,32.49 //
 
 karoti vividhaṃ viśvaṃ nānābhogāśrayaṃ punaḥ /  
-macchaktiprerito nityaṃ mayi rājanprakalpitaḥ // Dg_2.50 = DbhP_7,32.50 //
+macchaktiprerito nityaṃ mayi rājanprakalpitaḥ // 2.50 = DbhP_7,32.50 //
 
-iti devīgītāyāṃ dvitīyo 'dhyāyaḥ -
+iti devīgītāyāṃ dvitīyo 'dhyāyaḥ - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ dvātriṃśo 'dhyāyaḥ
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ dvātriṃśo 'dhyāyaḥ
-
-atha tṛtīyo 'dhyāyaḥ -
-
-saptamaḥ skandhaḥ
-
-atha trayastriṃśo 'dhyāyaḥ
+atha tṛtīyo 'dhyāyaḥ - saptamaḥ skandhaḥ atha trayastriṃśo 'dhyāyaḥ
 
 devyuvāca
 
 manmāyāśaktisaṃklṛptaṃ jagatsarvaṃ carācaram /  
-sāpi mattaḥ pṛthaṅmāyā nāstyeva paramārthataḥ // Dg_3.1 = DbhP_7,33.1 //
+sāpi mattaḥ pṛthaṅmāyā nāstyeva paramārthataḥ // 3.1 = DbhP_7,33.1 //
 
 vyavahāradṛśā seyaṃ vidyā māyeti viśrutā /  
-tattvadṛṣṭyā tu nāstyeva tattvamevāsti kevalam // Dg_3.2 = DbhP_7,33.2 //
+tattvadṛṣṭyā tu nāstyeva tattvamevāsti kevalam // 3.2 = DbhP_7,33.2 //
 
 sāhaṃ sarvaṃ jagatsṛṣṭvā tadantaḥ praviśāmyaham /  
-māyākarmādisahitā gire prāṇapuraḥsarā // Dg_3.3 = DbhP_7,33.3 //
+māyākarmādisahitā gire prāṇapuraḥsarā // 3.3 = DbhP_7,33.3 //
 
 lokāntaragatirno cetkathaṃ syāditi hetunā /  
-yathā yathā bhavantyeva māyābhedāstathā tathā // Dg_3.4 = DbhP_7,33.4 //
+yathā yathā bhavantyeva māyābhedāstathā tathā // 3.4 = DbhP_7,33.4 //
 
 upādhibhedādbhinnāhaṃ ghaṭākāśādayo yathā /  
-uccanīcādivastūni bhāsayanbhāskaraḥ sadā // Dg_3.5 = DbhP_7,33.5 //
+uccanīcādivastūni bhāsayanbhāskaraḥ sadā // 3.5 = DbhP_7,33.5 //
 
 na duṣyati tathaivāhaṃ doṣairliptā kadāpi na /  
-mayi buddhyādikartṛtvamadhyasyaivāpare janāḥ // Dg_3.6 = DbhP_7,33.6 //
+mayi buddhyādikartṛtvamadhyasyaivāpare janāḥ // 3.6 = DbhP_7,33.6 //
 
 vadanti cātmā karmeti vimūḍhā na subuddhayaḥ /  
-ajñānabhedatastadvanmāyāyā bhedatastathā // Dg_3.7 = DbhP_7,33.7 //
+ajñānabhedatastadvanmāyāyā bhedatastathā // 3.7 = DbhP_7,33.7 //
 
 jīveśvaravibhāgaśca kalpito māyayaiva tu /  
-ghaṭākāśamahākāśavibhāgaḥ kalpito yathā // Dg_3.8 = DbhP_7,33.8 //
+ghaṭākāśamahākāśavibhāgaḥ kalpito yathā // 3.8 = DbhP_7,33.8 //
 
 tathaiva kalpito bhedo jīvātmaparamātmanoḥ /  
-yathā jīvabahūtvaṃ ca māyayaiva na ca svataḥ // Dg_3.9 = DbhP_7,33.9 //
+yathā jīvabahūtvaṃ ca māyayaiva na ca svataḥ // 3.9 = DbhP_7,33.9 //
 
 tatheśvarabahūtvaṃ ca māyayā na svabhāvataḥ /  
-dehendriyādisaṅghātavāsanābhedabheditā // Dg_3.10 = DbhP_7,33.10 //
+dehendriyādisaṅghātavāsanābhedabheditā // 3.10 = DbhP_7,33.10 //
 
 avidyā jīvabhedasya heturnānyaḥ prakīrtitaḥ /  
-guṇānāṃ vāsanābhedabheditā yā dharādhara // Dg_3.11 = DbhP_7,33.11 //
+guṇānāṃ vāsanābhedabheditā yā dharādhara // 3.11 = DbhP_7,33.11 //
 
 māyā sā parabhedasya heturnānyaḥ kadācana /  
-mayi sarvamidaṃ protamotaṃ ca dharaṇīdhara // Dg_3.12 = DbhP_7,33.12 //
+mayi sarvamidaṃ protamotaṃ ca dharaṇīdhara // 3.12 = DbhP_7,33.12 //
 
 īśvaro 'haṃ ca sūtrātmā virāḍātmāhamasmi ca /  
-brahmāhaṃ viṣṇurudrau ca gaurī brāhmī ca vaiṣṇāvī // Dg_3.13 = DbhP_7,33.13 //
+brahmāhaṃ viṣṇurudrau ca gaurī brāhmī ca vaiṣṇāvī // 3.13 = DbhP_7,33.13 //
 
 sūryo 'haṃ tārakāścāhaṃ tārakeśastathāsmyaham /  
-paśupakṣisvarūpāhaṃ cāṇḍālo 'haṃ ca taskaraḥ // Dg_3.14 = DbhP_7,33.14 //
+paśupakṣisvarūpāhaṃ cāṇḍālo 'haṃ ca taskaraḥ // 3.14 = DbhP_7,33.14 //
 
 vyādho 'haṃ krūrakarmāhaṃ satkarmāhaṃ mahājanaḥ /  
-strīpunnapuṃsakākāro 'pyahameva na saṃśayaḥ // Dg_3.15 = DbhP_7,33.15 //
+strīpunnapuṃsakākāro 'pyahameva na saṃśayaḥ // 3.15 = DbhP_7,33.15 //
 
 yacca kiñcitkvacidvastu dṛśyate śrūyate 'pi vā /  
-antarbahiśca tatsarvaṃ vyāpyāhaṃ sarvadā sthitā // Dg_3.16 = DbhP_7,33.16 //
+antarbahiśca tatsarvaṃ vyāpyāhaṃ sarvadā sthitā // 3.16 = DbhP_7,33.16 //
 
 na tadasti mayā tyaktaṃ vastu kiñciccarācaram /  
-yadyasti cettacchūnyaṃ syādvandhyāputropamaṃ hi tat // Dg_3.17 = DbhP_7,33.17 //
+yadyasti cettacchūnyaṃ syādvandhyāputropamaṃ hi tat // 3.17 = DbhP_7,33.17 //
 
 rajjuryathā sarpamālābhedairekā vibhāti hi /  
-tathaiveśādirūpeṇa bhāmyahaṃ nātra saṃśayaḥ // Dg_3.18 = DbhP_7,33.18 //
+tathaiveśādirūpeṇa bhāmyahaṃ nātra saṃśayaḥ // 3.18 = DbhP_7,33.18 //
 
 adhiṣṭhānātirekeṇa kalpitaṃ tanna bhāsate /  
-tasmānmatsattayaivaitat sattāvannānyathā bhavet // Dg_3.19 = DbhP_7,33.19 //
+tasmānmatsattayaivaitat sattāvannānyathā bhavet // 3.19 = DbhP_7,33.19 //
 
 himālaya uvāca
 
 yathā vadasi deveśi samaṣṭyātmavapustvidam /  
-tathaiva draṣṭumicchāmi yadi devi kṛpā mayi // Dg_3.20 = DbhP_7,33.20 //
+tathaiva draṣṭumicchāmi yadi devi kṛpā mayi // 3.20 = DbhP_7,33.20 //
 
 vyāsa uvāca
 
 iti tasya vacaḥ śrutvā sarve devāḥ saviṣṇavaḥ /  
-nanandurmuditātmānaḥ pūjayantaśca tadvacaḥ // Dg_3.21 = DbhP_7,33.21 //
+nanandurmuditātmānaḥ pūjayantaśca tadvacaḥ // 3.21 = DbhP_7,33.21 //
 
 atha devamataṃ jñātvā bhaktakāmadughā śivā /  
-adarśayannijaṃ rūpaṃ bhaktakāmaprapūriṇī // Dg_3.22 = DbhP_7,33.22 //
+adarśayannijaṃ rūpaṃ bhaktakāmaprapūriṇī // 3.22 = DbhP_7,33.22 //
 
 apaśyaṃste mahādevyā virāḍrūpaṃ parātparam /  
-dyaurmastakaṃ bhavedyasya candramūryau ca cakṣuṣī // Dg_3.23 = DbhP_7,33.23 //
+dyaurmastakaṃ bhavedyasya candramūryau ca cakṣuṣī // 3.23 = DbhP_7,33.23 //
 
 diśaḥ śrotre vaco devāḥ prāṇo vāyuḥ prakīrtitaḥ /  
-viśvaṃ hṛdayamityāhuḥ pṛthivī jaghanaṃ smṛtam // Dg_3.24 = DbhP_7,33.24 //
+viśvaṃ hṛdayamityāhuḥ pṛthivī jaghanaṃ smṛtam // 3.24 = DbhP_7,33.24 //
 
 nabhastalaṃ nābhisaro jyotiścakramuraḥ sthalam /  
-maharlokastu grīvā syājjanoloko mukhaṃ smṛtam // Dg_3.25 = DbhP_7,33.25 //
+maharlokastu grīvā syājjanoloko mukhaṃ smṛtam // 3.25 = DbhP_7,33.25 //
 
 tapoloko rarāṭistu satyalokādadhaḥ sthitaḥ /  
-indrādayo bāhavaḥ syuḥ śabdaḥ śrotraṃ maheśituḥ // Dg_3.26 = DbhP_7,33.26 //
+indrādayo bāhavaḥ syuḥ śabdaḥ śrotraṃ maheśituḥ // 3.26 = DbhP_7,33.26 //
 
 nāsatyadasrau nāse sto gandho ghrāṇaṃ smṛtitaḥ /  
-mukhamagniḥ samākhyāto divārātrī ca pakṣmaṇī // Dg_3.27 = DbhP_7,33.27 //
+mukhamagniḥ samākhyāto divārātrī ca pakṣmaṇī // 3.27 = DbhP_7,33.27 //
 
 brahmasthānaṃ bhrūvijṛmbho 'pyāpastāluḥ prkīrtitāḥ /  
-raso jihvā samākhyātā yamo daṃṣṭrāḥ prakīrtitāḥ // Dg_3.28 = DbhP_7,33.28 //
+raso jihvā samākhyātā yamo daṃṣṭrāḥ prakīrtitāḥ // 3.28 = DbhP_7,33.28 //
 
 dantāḥ snehakalā yasya hāso māyā prakīrtitā /  
-sargastvapāṅgamokṣaḥ syādvīḍordhvoṣṭho maheśituḥ // Dg_3.29 = DbhP_7,33.29 //
+sargastvapāṅgamokṣaḥ syādvīḍordhvoṣṭho maheśituḥ // 3.29 = DbhP_7,33.29 //
 
 lobhaḥ syādadharoṣṭho 'syā dharmamārgastu pṛṣṭhabhūḥ /  
-prajāpatiśca meḍhraṃ syādyaḥ sraṣṭā jagatītale // Dg_3.30 = DbhP_7,33.30 //
+prajāpatiśca meḍhraṃ syādyaḥ sraṣṭā jagatītale // 3.30 = DbhP_7,33.30 //
 
 kukṣiḥ samudrā girayo 'sthīni devyā maheśituḥ /  
-nadyo nāḍyaḥ samākhyātā vṛkṣāḥ keśaḥ prakīrtitāḥ // Dg_3.31 = DbhP_7,33.31 //
+nadyo nāḍyaḥ samākhyātā vṛkṣāḥ keśaḥ prakīrtitāḥ // 3.31 = DbhP_7,33.31 //
 
 kaumārayauvanajarāvayo 'sya gatiruttamā /  
-balāhakāstu keśāḥ syuḥ sandhye te vāsasī vibho // Dg_3.32 = DbhP_7,33.32 //
+balāhakāstu keśāḥ syuḥ sandhye te vāsasī vibho // 3.32 = DbhP_7,33.32 //
 
 rājañchrījagadambāyāścandramāstu manaḥ smṛtaḥ /  
-vijñānaśaktistu harī rudro 'ntaḥkaraṇaṃ smṛtam // Dg_3.33 = DbhP_7,33.33 //
+vijñānaśaktistu harī rudro 'ntaḥkaraṇaṃ smṛtam // 3.33 = DbhP_7,33.33 //
 
 aśvā hi jātayaḥ sarvāḥ śroṇideśe sthitā vibhoḥ /  
-atalādimahālokāḥ kaṭyadhobhāgatām gatāḥ // Dg_3.34 = DbhP_7,33.34 //
+atalādimahālokāḥ kaṭyadhobhāgatām gatāḥ // 3.34 = DbhP_7,33.34 //
 
 etādṛśaṃ mahārūpaṃ dadṛśuḥ surapuṅgavāḥ /  
-jvālāmālāsahasrāḍhyaṃ lelihānaṃ ca jihvayā // Dg_3.35 = DbhP_7,33.35 //
+jvālāmālāsahasrāḍhyaṃ lelihānaṃ ca jihvayā // 3.35 = DbhP_7,33.35 //
 
 daṃṣṭrākaṭakaṭārāvaṃ vamantaṃ vahnimakṣibhiḥ /  
-nānāyudhadharaṃ vīraṃ brahmakṣatraudanaṃ ca yat // Dg_3.36 = DbhP_7,33.36 //
+nānāyudhadharaṃ vīraṃ brahmakṣatraudanaṃ ca yat // 3.36 = DbhP_7,33.36 //
 
 sahasraśīrṣanayanaṃ sahasracaraṇaṃ tathā /  
-koṭisūryapratīkāśaṃ vidyutkoṭisamaprabham // Dg_3.37 = DbhP_7,33.37 //
+koṭisūryapratīkāśaṃ vidyutkoṭisamaprabham // 3.37 = DbhP_7,33.37 //
 
 bhayaṅkaraṃ mahāghoraṃ hṛdakṣṇostrāsakārakam /  
-dadṛśuste surāḥ sarve hāhākāraṃ ca cakrire // Dg_3.38 = DbhP_7,33.38 //
+dadṛśuste surāḥ sarve hāhākāraṃ ca cakrire // 3.38 = DbhP_7,33.38 //
 
 vikampamānahṛdayā mūrcchāmāpurduratyayām /  
-smaraṇaṃ ca gataṃ teṣāṃ jagadambeyamityapi // Dg_3.39 = DbhP_7,33.39 //
+smaraṇaṃ ca gataṃ teṣāṃ jagadambeyamityapi // 3.39 = DbhP_7,33.39 //
 
 atha te ye sthitā vedāścaturdikṣu mahāvibhoḥ /  
-bodhayāmāsuratyugraṃ mūrchāto mūrcchitānsurān // Dg_3.40 = DbhP_7,33.40 //
+bodhayāmāsuratyugraṃ mūrchāto mūrcchitānsurān // 3.40 = DbhP_7,33.40 //
 
 atha te dhairyamālambya labdhvā ca śrutimuttamām /  
-premāśrupūrṇanayanā ruddhakaṇṭhāstu nirjarāḥ // Dg_3.41 = DbhP_7,33.41 //
+premāśrupūrṇanayanā ruddhakaṇṭhāstu nirjarāḥ // 3.41 = DbhP_7,33.41 //
 
 bāṣpagadnadayā vācā stotuṃ samupacakrire /
 
 devā ūcuḥ
 
-uparādhaṃ kṣamasvāmba pāhi dīnāṃstvadudbhavān // Dg_3.42 = DbhP_7,33.42 //
+uparādhaṃ kṣamasvāmba pāhi dīnāṃstvadudbhavān // 3.42 = DbhP_7,33.42 //
+
 kopaṃ saṃhara deveśi sabhayā rūpadarśanāt /  
-kā te stutiḥ prakartavyā pāmarairnirjarairiha // Dg_3.43 = DbhP_7,33.43 //
+kā te stutiḥ prakartavyā pāmarairnirjarairiha // 3.43 = DbhP_7,33.43 //
 
 svasyāpyajñeya evāsau yāvānyaśca svavikramaḥ /  
-tadarvāgjāyamānānāṃ kathaṃ sa viṣayo bhavet // Dg_3.44 = DbhP_7,33.44 //
+tadarvāgjāyamānānāṃ kathaṃ sa viṣayo bhavet // 3.44 = DbhP_7,33.44 //
 
 namaste bhuvaneśāni namaste praṇavātmike /  
-sarvavedāntasaṃsiddhe namo hrīṅkāramūrtaye // Dg_3.45 = DbhP_7,33.45 //
+sarvavedāntasaṃsiddhe namo hrīṅkāramūrtaye // 3.45 = DbhP_7,33.45 //
 
 yasmādagniḥ samutpanno yasmātsūryaśca candramāḥ /  
-yasmādoṣadhayaḥ sarvāstasmai sarvātmane namaḥ // Dg_3.46 = DbhP_7,33.46 //
+yasmādoṣadhayaḥ sarvāstasmai sarvātmane namaḥ // 3.46 = DbhP_7,33.46 //
 
 yasmācca devāḥ sambhūtāḥ sādhyāḥpakṣiṇa eva ca /  
-paśavaśca manuṣyāśca tasmai sarvātmane namaḥ // Dg_3.47 = DbhP_7,33.47 //
+paśavaśca manuṣyāśca tasmai sarvātmane namaḥ // 3.47 = DbhP_7,33.47 //
 
 prāṇāpānau vrīhiyavau tapaḥ śraddhā ṛtaṃ tathā /  
-brahmacaryaṃ vidhiścaiva yasmāttasmai namo namaḥ // Dg_3.48 = DbhP_7,33.48 //
+brahmacaryaṃ vidhiścaiva yasmāttasmai namo namaḥ // 3.48 = DbhP_7,33.48 //
 
 sapta prāṇārciṣo yasmātsamidhaḥ sapta eva ca /  
-homāḥ sapta tathā lokāstasmai sarvātmane namaḥ // Dg_3.49 = DbhP_7,33.49 //
+homāḥ sapta tathā lokāstasmai sarvātmane namaḥ // 3.49 = DbhP_7,33.49 //
 
 yasmātsamudrā girayaḥ sindhavaḥ pracaranti ca /  
-yasmādoṣadhayaḥ sarvā rasāstasmai namo namaḥ // Dg_3.50 = DbhP_7,33.50 //
+yasmādoṣadhayaḥ sarvā rasāstasmai namo namaḥ // 3.50 = DbhP_7,33.50 //
 
 yasmātyajñaḥ samudbhūto dīkṣā yūpaśca dakṣiṇāḥ /  
-ṛco yajūṃṣi sāmāni tasmai sarvātmane namaḥ // Dg_3.51 = DbhP_7,33.51 //
+ṛco yajūṃṣi sāmāni tasmai sarvātmane namaḥ // 3.51 = DbhP_7,33.51 //
 
 namaḥ purastātpṛṣṭhe ca namaste pārśvayordvayoḥ /  
-adha ūrdhvaṃ caturdikṣu mātarbhūyo namo namaḥ // Dg_3.52 = DbhP_7,33.52 //
+adha ūrdhvaṃ caturdikṣu mātarbhūyo namo namaḥ // 3.52 = DbhP_7,33.52 //
 
 upasaṃhara deveśi rūpametadalaukikam /  
-tadeva darśayāsmākaṃ rūpaṃ sundarasundaram // Dg_3.53 = DbhP_7,33.53 //
+tadeva darśayāsmākaṃ rūpaṃ sundarasundaram // 3.53 = DbhP_7,33.53 //
 
 vyāsa uvāca
 
 iti bhītānsurāndṛṣṭvā jagadambā kṛpārṇavā /  
-saṃhṛtya rūpaṃ ghoraṃ taddarśayāmāsa sundaram // Dg_3.54 = DbhP_7,33.54 //
+saṃhṛtya rūpaṃ ghoraṃ taddarśayāmāsa sundaram // 3.54 = DbhP_7,33.54 //
 
 pāśāḍkuśavarābhītidharaṃ sarvaṅgakomalam /  
-karuṇāpūrṇanayanaṃ mandasmitamukhāmbujam // Dg_3.55 = DbhP_7,33.55 //
+karuṇāpūrṇanayanaṃ mandasmitamukhāmbujam // 3.55 = DbhP_7,33.55 //
 
 dṛṣṭvā tatsundaraṃ rūpaṃ tadā bhītivivarjitāḥ /  
-śāntacittāḥ praṇemuste harṣagadnadaniḥsvanāḥ // Dg_3.56 = DbhP_7,33.56 //
+śāntacittāḥ praṇemuste harṣagadnadaniḥsvanāḥ // 3.56 = DbhP_7,33.56 //
 
-iti devīgītāyāṃ tṛtīyo 'dhyāyaḥ -
+iti devīgītāyāṃ tṛtīyo 'dhyāyaḥ - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ trayastriṃśo 'dhyāyaḥ
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ trayastriṃśo 'dhyāyaḥ
-
-atha caturtho 'dhyāyaḥ -
-
-saptamaḥ skandhaḥ
-
-atha catustriṃśo 'dhyāyaḥ
+atha caturtho 'dhyāyaḥ - saptamaḥ skandhaḥ atha catustriṃśo 'dhyāyaḥ
 
 śrī devyuvāca
 
 kva yūyaṃ mandabhāgyā vai kvedaṃ rūpaṃ mahādbhutam /  
-tathāpi bhaktavātsalyādīdṛśaṃ darśitaṃ mayā // Dg_4.1 = DbhP_7,34.1 //
+tathāpi bhaktavātsalyādīdṛśaṃ darśitaṃ mayā // 4.1 = DbhP_7,34.1 //
 
 na vedādhyayanairyogair na dānaistapasejyayā /  
-rūpaṃ draṣṭum idaṃ śakyaṃ kevalaṃ matkṛpāṃ vinā // Dg_4.2 = DbhP_7,34.2 //
+rūpaṃ draṣṭum idaṃ śakyaṃ kevalaṃ matkṛpāṃ vinā // 4.2 = DbhP_7,34.2 //
 
 prakṛtaṃ śṛṇu rājendra paramātmātra jīvatām /  
-upādhiyogāt samprāptaḥ kartṛtvādikam apyuta // Dg_4.3 = DbhP_7,34.3 //
+upādhiyogāt samprāptaḥ kartṛtvādikam apyuta // 4.3 = DbhP_7,34.3 //
 
 kriyāḥ karoti vividhā dharmādharmaika hetavaḥ /  
-nānā yonīstataḥ prāpya sukhaduḥkhaiśca yujyate // Dg_4.4 = DbhP_7,34.4 //
+nānā yonīstataḥ prāpya sukhaduḥkhaiśca yujyate // 4.4 = DbhP_7,34.4 //
 
 punastatsaṃskṛtivaśānnānā karmarataḥ sadā /  
-nānā dehān samāpnoti sukhaduḥkhaiśca yujyate // Dg_4.5 = DbhP_7,34.5 //
+nānā dehān samāpnoti sukhaduḥkhaiśca yujyate // 4.5 = DbhP_7,34.5 //
 
 ghaṭīyantravadetasya na virāmaḥ kadāpi hi /  
-ajñānam eva mūlaṃ syāt tataḥ kāmaḥ kriyāstataḥ // Dg_4.6 = DbhP_7,34.6 //
+ajñānam eva mūlaṃ syāt tataḥ kāmaḥ kriyāstataḥ // 4.6 = DbhP_7,34.6 //
 
 tasmād ajñānanāśāya yateta niyataṃ naraḥ /  
-etaddhi janmasāphalyaṃ yadajñānasya nāśanam // Dg_4.7 = DbhP_7,34.7 //
+etaddhi janmasāphalyaṃ yadajñānasya nāśanam // 4.7 = DbhP_7,34.7 //
 
 puruṣārthasamāptiśca jīvanmuktadaśāpi ca /  
-ajñānanāśane śaktā vidyaiva tu paṭīyasī // Dg_4.8 = DbhP_7,34.8 //
+ajñānanāśane śaktā vidyaiva tu paṭīyasī // 4.8 = DbhP_7,34.8 //
 
 na karma tajjannopāstirvirodhābhāvato gire /  
-pratyutāśājñānanāśe karmaṇā naiva bhāvyatām // Dg_4.9 = DbhP_7,34.9 //
+pratyutāśājñānanāśe karmaṇā naiva bhāvyatām // 4.9 = DbhP_7,34.9 //
 
 anarthadāni karmāṇi punaḥ punaruśanti hi /  
-tato rāgastato doṣastato 'nartho mahānbhavet // Dg_4.10 = DbhP_7,34.10 //
+tato rāgastato doṣastato 'nartho mahānbhavet // 4.10 = DbhP_7,34.10 //
 
 tasmāt sarva prayatnena jñānaṃ sampādayennaraḥ /  
-kurvanneveha karmāṇītyataḥ karmāpyavaśyakam // Dg_4.11 = DbhP_7,34.11 //
+kurvanneveha karmāṇītyataḥ karmāpyavaśyakam // 4.11 = DbhP_7,34.11 //
 
 jñānādeva hi kaivalyam ataḥ syāt tatsamuccayaḥ /  
-sahāyatāṃ vrajet karma jñānasya hitakāri ca // Dg_4.12 = DbhP_7,34.12 //
+sahāyatāṃ vrajet karma jñānasya hitakāri ca // 4.12 = DbhP_7,34.12 //
 
 iti kecidvadantyatra tadvirodhānna sambhavet /  
-jñānādhṛdgranthibhedaḥ syādhṛdgranthau karmasambhavaḥ // Dg_4.13 = DbhP_7,34.13 //
+jñānādhṛdgranthibhedaḥ syādhṛdgranthau karmasambhavaḥ // 4.13 = DbhP_7,34.13 //
 
 yaugapadyaṃ na sambhāvyaṃ virodhāt tu tatastayoḥ /  
-tamaḥ prakāśayoryadvadyaugapadyaṃ na sambhavi // Dg_4.14 = DbhP_7,34.14 //
+tamaḥ prakāśayoryadvadyaugapadyaṃ na sambhavi // 4.14 = DbhP_7,34.14 //
 
 tasmāt sarvāṇi karmāṇi vaidikāni mahāmate /  
-cittaśuddhyantam eva syustāni kuryāt prayatnataḥ // Dg_4.15 = DbhP_7,34.15 //
+cittaśuddhyantam eva syustāni kuryāt prayatnataḥ // 4.15 = DbhP_7,34.15 //
 
 śamo damastitikṣā ca vairāgyaṃ sattvasambhavaḥ /  
-tāvat paryantam eva syuḥ karmāṇi na tataḥ param // Dg_4.16 = DbhP_7,34.16 //
+tāvat paryantam eva syuḥ karmāṇi na tataḥ param // 4.16 = DbhP_7,34.16 //
 
 tadante caiva saṃnyasya saṃśrayedgurum ātmavān /  
-śrotriyaṃ brahmaniṣṭhaṃ ca bhaktyā nirvyājayā punaḥ // Dg_4.17 = DbhP_7,34.17 //
+śrotriyaṃ brahmaniṣṭhaṃ ca bhaktyā nirvyājayā punaḥ // 4.17 = DbhP_7,34.17 //
 
 vedāntaśravaṇaṃ kuryānnityam evam atandritaḥ /  
-tat tvam asyādi vākyasya nityam arthaṃ vicārayet // Dg_4.18 = DbhP_7,34.18 //
+tat tvam asyādi vākyasya nityam arthaṃ vicārayet // 4.18 = DbhP_7,34.18 //
 
 tat tvam asyādi vākyaṃ tu jīvabrahmaikyabodhakam /  
-aikye jñāte nirbhayastu madrūpo hi prajāyate // Dg_4.19 = DbhP_7,34.19 //
+aikye jñāte nirbhayastu madrūpo hi prajāyate // 4.19 = DbhP_7,34.19 //
 
 padārthāvagatiḥ pūrvaṃ vākyārthāvagatistataḥ /  
-tat padasya ca vākyārtho gire 'haṃ parikīrtitaḥ // Dg_4.20 = DbhP_7,34.20 //
+tat padasya ca vākyārtho gire 'haṃ parikīrtitaḥ // 4.20 = DbhP_7,34.20 //
 
 tvaṃ padasya ca vākyārtho jīva eva na saṃśayaḥ /  
-ubhayor aikyam asinā padena procyate budhaiḥ // Dg_4.21 = DbhP_7,34.21 //
+ubhayor aikyam asinā padena procyate budhaiḥ // 4.21 = DbhP_7,34.21 //
 
 vācyārthayorviruddhatvāt aikyaṃ naiva ghaṭeta ha /  
-lakṣaṇātaḥ prakartavyā tattvamoḥ śrutisaṃsthayoḥ // Dg_4.22 = DbhP_7,34.22 //
+lakṣaṇātaḥ prakartavyā tattvamoḥ śrutisaṃsthayoḥ // 4.22 = DbhP_7,34.22 //
 
 cinmātraṃ tu tayorlakṣyaṃ tayoraikyasya sambhavaḥ /  
-tayoraikyaṃ tathā jñātvā svābhedenādvayo bhavet // Dg_4.23 = DbhP_7,34.23 //
+tayoraikyaṃ tathā jñātvā svābhedenādvayo bhavet // 4.23 = DbhP_7,34.23 //
 
 devadattaḥ sa evāyam iti vallakṣaṇā smṛtā /  
-sthūlādi deharahito brahma sampadyate naraḥ // Dg_4.24 = DbhP_7,34.24 //
+sthūlādi deharahito brahma sampadyate naraḥ // 4.24 = DbhP_7,34.24 //
 
 pañcīkṛtamahābhūtasambhūtaḥ sthūladehakaḥ /  
-bhogālayo jarāvyādhisaṃyutaḥ sarvakarmaṇām // Dg_4.25 = DbhP_7,34.25 //
+bhogālayo jarāvyādhisaṃyutaḥ sarvakarmaṇām // 4.25 = DbhP_7,34.25 //
 
 mithyā bhūto 'yam ābhāti sphuṭaṃ māyāmayatvataḥ /  
-so 'yaṃ sthūla upādhiḥ syādātmano me nageśvara // Dg_4.26 = DbhP_7,34.26 //
+so 'yaṃ sthūla upādhiḥ syādātmano me nageśvara // 4.26 = DbhP_7,34.26 //
 
 jñānakarmendriyayutaṃ prāṇapañcakasaṃyutam /  
-manobuddhiyutaṃ caitat sūkṣmaṃ tatkavayo viduḥ // Dg_4.27 = DbhP_7,34.27 //
+manobuddhiyutaṃ caitat sūkṣmaṃ tatkavayo viduḥ // 4.27 = DbhP_7,34.27 //
 
 apañcīkṛtabhūtotthaṃ sūkṣmadeho 'yam ātmanaḥ /  
-dvitīyo 'yam upādhiḥ syāt sukhāderavabodhakaḥ // Dg_4.28 = DbhP_7,34.28 //
+dvitīyo 'yam upādhiḥ syāt sukhāderavabodhakaḥ // 4.28 = DbhP_7,34.28 //
 
 anādyanirvācyam idam ajñānaṃ tu tṛtīyakaḥ /  
-deho 'yam ātmano bhāti kāraṇātmā nageśvara // Dg_4.29 = DbhP_7,34.29 //
+deho 'yam ātmano bhāti kāraṇātmā nageśvara // 4.29 = DbhP_7,34.29 //
 
 upādhivilaye jāte kevalātmāvaśiṣyate /  
-dehatraye pañcakośā antaḥsthāḥ santi sarvadā // Dg_4.30 = DbhP_7,34.30 //
+dehatraye pañcakośā antaḥsthāḥ santi sarvadā // 4.30 = DbhP_7,34.30 //
 
 pañcakośaparityāge brahma pucchaṃ hi labhyate /  
-neti neti iti ādivākyair mama rūpaṃ yaducyate // Dg_4.31 = DbhP_7,34.31 //
+neti neti iti ādivākyair mama rūpaṃ yaducyate // 4.31 = DbhP_7,34.31 //
 
 na jāyate mriyate tat kadācinnāyaṃ bhūtvā na babhūva kaścit /  
-ajo nityaḥ śāśvato 'yaṃ purāṇo na hanyate hanyamāne śarīre // Dg_4.32 = DbhP_7,34.32 //
+ajo nityaḥ śāśvato 'yaṃ purāṇo na hanyate hanyamāne śarīre // 4.32 = DbhP_7,34.32 //
 
 hataṃ cenmanyate hantuṃ hataścenmanyate hatam /  
-ubhau tau na vijānītau nāyaṃ hanti na hanyate // Dg_4.33 = DbhP_7,34.33 //
+ubhau tau na vijānītau nāyaṃ hanti na hanyate // 4.33 = DbhP_7,34.33 //
 
 aṇoraṇīyān mahato mahīyān ātmāsya jantornihito guhāyām /  
-tam akratuḥ paśyati vītaśoko dhātuḥ prasādān mahimānam asya // Dg_4.34 = DbhP_7,34.34 //
+tam akratuḥ paśyati vītaśoko dhātuḥ prasādān mahimānam asya // 4.34 = DbhP_7,34.34 //
 
 ātmānaṃ rathinaṃ viddhi śarīraṃ ratham eva tu /  
-buddhiṃ tu sārathiṃ viddhi manaḥ pragraham eva ca // Dg_4.35 = DbhP_7,34.35 //
+buddhiṃ tu sārathiṃ viddhi manaḥ pragraham eva ca // 4.35 = DbhP_7,34.35 //
 
 indriyāṇi hayān āhur viṣayāṃs teṣu gocarān /  
-ātmendriyamanoyuktaṃ bhoktetyāhurmanīṣiṇaḥ // Dg_4.36 = DbhP_7,34.36 //
+ātmendriyamanoyuktaṃ bhoktetyāhurmanīṣiṇaḥ // 4.36 = DbhP_7,34.36 //
 
 yastvavidvān bhavati cāmanaskaśca sadāśuciḥ /  
-na tatpadam avāpnoti saṃsāraṃ cādhigacchati // Dg_4.37 = DbhP_7,34.37 //
+na tatpadam avāpnoti saṃsāraṃ cādhigacchati // 4.37 = DbhP_7,34.37 //
 
 yastu vijñānavān bhavati samanaskaḥ sadā śuciḥ /  
-sa tu tatpadam āpnoti yasmād bhūyo na jāyate // Dg_4.38 = DbhP_7,34.38 //
+sa tu tatpadam āpnoti yasmād bhūyo na jāyate // 4.38 = DbhP_7,34.38 //
 
 vijñānasārathiryastu manaḥ pragrahavān naraḥ /  
-so 'dhvanaḥ pāram āpnoti madīyaṃ yatparaṃ padam // Dg_4.39 = DbhP_7,34.39 //
+so 'dhvanaḥ pāram āpnoti madīyaṃ yatparaṃ padam // 4.39 = DbhP_7,34.39 //
 
 itthaṃ śrutyā ca matyā ca niścityātmānam ātmanā /  
-bhāvayenmām ātmarūpāṃ nididhyāsanato 'pi // Dg_4.40 = DbhP_7,34.40 //
+bhāvayenmām ātmarūpāṃ nididhyāsanato 'pi // 4.40 = DbhP_7,34.40 //
 
 yogavṛtteḥ purā svasmin bhāvayedakṣaratrayam /  
-devīpraṇavasañjñasya dhyānārthaṃ mantravācyayoḥ // Dg_4.41 = DbhP_7,34.41 //
+devīpraṇavasañjñasya dhyānārthaṃ mantravācyayoḥ // 4.41 = DbhP_7,34.41 //
 
 hakāraḥ sthūladehaḥ syād rakāraḥ sūkṣmadehakaḥ /  
-īkāraḥ kāraṇātmāsau hrīṅkāro 'haṃ turīyakam // Dg_4.42 = DbhP_7,34.42 //
+īkāraḥ kāraṇātmāsau hrīṅkāro 'haṃ turīyakam // 4.42 = DbhP_7,34.42 //
 
 evaṃ samaṣṭidehe 'pi jñātvā bījatrayam kramāt /  
-samaṣṭivyaṣṭyorekatvaṃ bhāvayenmatimān naraḥ // Dg_4.43 = DbhP_7,34.43 //
+samaṣṭivyaṣṭyorekatvaṃ bhāvayenmatimān naraḥ // 4.43 = DbhP_7,34.43 //
 
 samādhikālātpūrvaṃ tu bhāvayitvaivam ādṛtaḥ /  
-tato dhyāyennilīnākṣo devīṃ māṃ jagadīśvarīm // Dg_4.44 = DbhP_7,34.44 //
+tato dhyāyennilīnākṣo devīṃ māṃ jagadīśvarīm // 4.44 = DbhP_7,34.44 //
 
 prāṇāpānau samau kṛtvā nāsābhyantaracāriṇau /  
-nivṛttaviṣayākāṅkṣo vītadoṣo vimatsaraḥ // Dg_4.45 = DbhP_7,34.45 //
+nivṛttaviṣayākāṅkṣo vītadoṣo vimatsaraḥ // 4.45 = DbhP_7,34.45 //
 
 bhaktyā nirvyājayā yukto guhāyāṃ niḥsvane sthale /  
-hakāram viśvam ātmānaṃ rakāre pravilāpayet // Dg_4.46 = DbhP_7,34.46 //
+hakāram viśvam ātmānaṃ rakāre pravilāpayet // 4.46 = DbhP_7,34.46 //
 
 rakāraṃ taijasaṃ devam īkāre pravilāpayet /  
-īkāraṃ prājñam ātmānaṃ hrīṅkāre pravilāpayet // Dg_4.47 = DbhP_7,34.47 //
+īkāraṃ prājñam ātmānaṃ hrīṅkāre pravilāpayet // 4.47 = DbhP_7,34.47 //
 
 vācyavācakatāhīnaṃ dvaitabhāvavivarjitam /  
-akhaṇḍaṃ saccidānandaṃ bhāvayet tacchikhāntare // Dg_4.48 = DbhP_7,34.48 //
+akhaṇḍaṃ saccidānandaṃ bhāvayet tacchikhāntare // 4.48 = DbhP_7,34.48 //
 
 iti dhyānena māṃ rājan sākṣātkṛtya narottamaḥ /  
-madrūpa eva bhavati dvayorapyekatā yataḥ // Dg_4.49 = DbhP_7,34.49 //
+madrūpa eva bhavati dvayorapyekatā yataḥ // 4.49 = DbhP_7,34.49 //
 
 yogayuktyānayā dṛṣṭvā mām ātmānaṃ parātparam /  
-ajñānasya sakāryasya tat kṣaṇo nāśako bhavet // Dg_4.50 = DbhP_7,34.50 //
+ajñānasya sakāryasya tat kṣaṇo nāśako bhavet // 4.50 = DbhP_7,34.50 //
 
-iti devīgītāyāṃ caturtho 'dhyāyaḥ -
+iti devīgītāyāṃ caturtho 'dhyāyaḥ - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ catustriṃśo 'dhyāyaḥ
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ catustriṃśo 'dhyāyaḥ
-
-atha pañcamo 'dhyāyaḥ -
-
-saptamaḥ skandhaḥ
-
-atha pañcatriṃśo 'dhyāyaḥ
+atha pañcamo 'dhyāyaḥ - saptamaḥ skandhaḥ atha pañcatriṃśo 'dhyāyaḥ
 
 himālaya uvāca
 
 yogaṃ veda maheśāni sāṅgaṃ saṃvitpradāyakam /  
-kṛtena yena yogyo 'haṃ bhaveyaṃ tattvadarśane // Dg_5.1 = DbhP_7,35.1 //
+kṛtena yena yogyo 'haṃ bhaveyaṃ tattvadarśane // 5.1 = DbhP_7,35.1 //
 
 śrīdevyuvāca
 
 na yogo nabhasaḥ pṛṣṭhe na bhūmau na rasātale /  
-aikyaṃ jīvātmanor āhur yogaṃ yogaviśāradāḥ // Dg_5.2 = DbhP_7,35.2 //
+aikyaṃ jīvātmanor āhur yogaṃ yogaviśāradāḥ // 5.2 = DbhP_7,35.2 //
 
 tatpratyūhāḥ ṣaḍākhyātā yogavighnakarānagha /  
-kāmakrodhau lobhamohau madamātsaryasañjñakau // Dg_5.3 = DbhP_7,35.3 //
+kāmakrodhau lobhamohau madamātsaryasañjñakau // 5.3 = DbhP_7,35.3 //
 
 yogāṅgaireva bhittvā tānyogino yogamāpnuyuḥ /  
-yamaṃ niyamamāsanaprāṇāyāmau tataḥ param // Dg_5.4 = DbhP_7,35.4 //
+yamaṃ niyamamāsanaprāṇāyāmau tataḥ param // 5.4 = DbhP_7,35.4 //
 
 pratyāhāraṃ dhāraṇākhyaṃ dhyānaṃ sārdhaṃ samādhinā /  
-aṣṭāṅgānyāhuretāni yogināṃ yogasādhane // Dg_5.5 = DbhP_7,35.5 //
+aṣṭāṅgānyāhuretāni yogināṃ yogasādhane // 5.5 = DbhP_7,35.5 //
 
 ahiṃsā satyamasteyaṃ brahmacaryaṃ dayārjavam /  
-kṣamā dhṛtirmitāhāraḥ śaucaṃ ceti yamā daśa // Dg_5.6 = DbhP_7,35.6 //
+kṣamā dhṛtirmitāhāraḥ śaucaṃ ceti yamā daśa // 5.6 = DbhP_7,35.6 //
 
 tapaḥ santoṣa āstikyaṃ dānaṃ devasya pūjanam /  
-siddhāntaśravaṇaṃ caiva hrīrmatiśca japo hutam // Dg_5.7 = DbhP_7,35.7 //
+siddhāntaśravaṇaṃ caiva hrīrmatiśca japo hutam // 5.7 = DbhP_7,35.7 //
 
 daśaite niyamāḥ proktā mayā parvatanāyaka /  
-padmāsanaṃ svastikaṃ ca bhadraṃ vajrāsanaṃ tathā // Dg_5.8 = DbhP_7,35.8 //
+padmāsanaṃ svastikaṃ ca bhadraṃ vajrāsanaṃ tathā // 5.8 = DbhP_7,35.8 //
 
 vīrāsanamiti proktaṃ kramādāsanapañcakam /  
-ūrvorupari vinyasya samyakpādatale śubhe // Dg_5.9 = DbhP_7,35.9 //
+ūrvorupari vinyasya samyakpādatale śubhe // 5.9 = DbhP_7,35.9 //
 
 aṅguṣṭhau ca nibadhnīyāddhastābhyāṃ vyutkramāt tataḥ /  
-padmāsanamiti proktaṃ yogināṃ hṛdayaṅgamam // Dg_5.10 = DbhP_7,35.10 //
+padmāsanamiti proktaṃ yogināṃ hṛdayaṅgamam // 5.10 = DbhP_7,35.10 //
 
 jānūrvorantare samyak kṛtvā pādatale śubhe /  
-kṛjukāyo viśedyogī svastikaṃ tatpracakṣate // Dg_5.11 = DbhP_7,35.11 //
+kṛjukāyo viśedyogī svastikaṃ tatpracakṣate // 5.11 = DbhP_7,35.11 //
 
 sīvanyāḥ pārśvayornyasya gulphayugmaṃ suniścitam /  
-vṛṣaṇādhaḥ pādapārṣṇī pārṣṇibhyāṃ paribandhayet // Dg_5.12 = DbhP_7,35.12 //
+vṛṣaṇādhaḥ pādapārṣṇī pārṣṇibhyāṃ paribandhayet // 5.12 = DbhP_7,35.12 //
 
 bhadrāsanamiti proktaṃ yogibhiḥ paripūjitam /  
-urvoḥ pādau kramānnyasya jānvoḥ pratyaṅmukhāṅgulī // Dg_5.13 = DbhP_7,35.13 //
+urvoḥ pādau kramānnyasya jānvoḥ pratyaṅmukhāṅgulī // 5.13 = DbhP_7,35.13 //
 
 karau vidadhyādākhyātaṃ vajrāsanamanuttamam /  
-ekaṃ pādamadhaḥ kṛtvā vinyasyoruṃ tathottare // Dg_5.14 = DbhP_7,35.14 //
+ekaṃ pādamadhaḥ kṛtvā vinyasyoruṃ tathottare // 5.14 = DbhP_7,35.14 //
 
 kṛjukāyo viśedyogī vīrāsanamitīritam /  
-iḍayākarṣayet vāyuṃ bāhyaṃ ṣoḍaśamātrayā // Dg_5.15 = DbhP_7,35.15 //
+iḍayākarṣayet vāyuṃ bāhyaṃ ṣoḍaśamātrayā // 5.15 = DbhP_7,35.15 //
 
 dhārayetpūritaṃ yogī catuḥṣaṣṭyā tu mātrayā /  
-suṣumnāmadhyagaṃ samyagdvātriṃśanmātrayā śanaiḥ // Dg_5.16 = DbhP_7,35.16 //
+suṣumnāmadhyagaṃ samyagdvātriṃśanmātrayā śanaiḥ // 5.16 = DbhP_7,35.16 //
 
 nāḍyā piṅgalayā caiva recayedyogavittamaḥ /  
-prāṇāyāmamimaṃ prāhūryogaśāstraviśāradāḥ // Dg_5.17 = DbhP_7,35.17 //
+prāṇāyāmamimaṃ prāhūryogaśāstraviśāradāḥ // 5.17 = DbhP_7,35.17 //
 
 bhūyobhūyaḥ kramāt tasya bāhyamevaṃ samācaret /  
-mātrāvṛddhiḥ krameṇaiva samyagdvādaśa ṣoḍaśa // Dg_5.18 = DbhP_7,35.18 //
+mātrāvṛddhiḥ krameṇaiva samyagdvādaśa ṣoḍaśa // 5.18 = DbhP_7,35.18 //
 
 japadhyānādibhiḥ sārdhaṃ sagarbhaṃ taṃ vidurbudhāḥ /  
-tadapetaṃ vigarbhaṃ ca prāṇāyāmaṃ pare viduḥ // Dg_5.19 = DbhP_7,35.19 //
+tadapetaṃ vigarbhaṃ ca prāṇāyāmaṃ pare viduḥ // 5.19 = DbhP_7,35.19 //
 
 kramādabhyasyataḥ puṃso dehe svedodgamo 'dhamaḥ /  
-madhyamaḥ kampasaṃyukto bhūmityāgaḥ paro mataḥ // Dg_5.20 = DbhP_7,35.20 //
+madhyamaḥ kampasaṃyukto bhūmityāgaḥ paro mataḥ // 5.20 = DbhP_7,35.20 //
 
 uttamasya guṇāvāptiryāvacchīlanam iṣyate /  
-indriyāṇāṃ vicaratāṃ viṣayeṣu nirargalam // Dg_5.21 = DbhP_7,35.21 //
+indriyāṇāṃ vicaratāṃ viṣayeṣu nirargalam // 5.21 = DbhP_7,35.21 //
 
 balādāharaṇaṃ tebhyaḥ pratyāhāro 'bhidhīyate /  
-aṅguṣṭhagulphajānūrumūlādhāraliṅganābhiṣu // Dg_5.22 = DbhP_7,35.22 //
+aṅguṣṭhagulphajānūrumūlādhāraliṅganābhiṣu // 5.22 = DbhP_7,35.22 //
 
 hṛdgrīvākaṇṭhadeśeṣu lambikāyāṃ tato nasi /  
-bhrūmadhye mastake mūrdhni dvādaśānte yathāvidhi // Dg_5.23 = DbhP_7,35.23 //
+bhrūmadhye mastake mūrdhni dvādaśānte yathāvidhi // 5.23 = DbhP_7,35.23 //
 
 dhāraṇaṃ prāṇamaruto dhāraṇeti nigadyate /  
-samāhitena manasā caitanyāntaravartinā // Dg_5.24 = DbhP_7,35.24 //
+samāhitena manasā caitanyāntaravartinā // 5.24 = DbhP_7,35.24 //
 
 ātmanyabhīṣṭadevānāṃ dhyānaṃ dhyānamihocyate /  
-samatvabhāvanā nityaṃ jīvātmaparamātmanoḥ // Dg_5.25 = DbhP_7,35.25 //
+samatvabhāvanā nityaṃ jīvātmaparamātmanoḥ // 5.25 = DbhP_7,35.25 //
 
 samādhimāhurmunayaḥ proktam aṣṭāṅgalakṣaṇam /  
-idānīṃ kathaye te 'haṃ mantrayogamanuttamam // Dg_5.26 = DbhP_7,35.26 //
+idānīṃ kathaye te 'haṃ mantrayogamanuttamam // 5.26 = DbhP_7,35.26 //
 
 viśvaṃ śarīramityuktaṃ pañcabhūtātmakaṃ naga /  
-candrasūryāgnitejobhirjīvabrahmaikyarūpakam // Dg_5.27 = DbhP_7,35.27 //
+candrasūryāgnitejobhirjīvabrahmaikyarūpakam // 5.27 = DbhP_7,35.27 //
 
 tisraḥ koṭyastadardhena śarīre nāḍayo matāḥ /  
-tāsu mukhyā daśa proktāstābhyastisro vyavasthitāḥ // Dg_5.28 = DbhP_7,35.28 //
+tāsu mukhyā daśa proktāstābhyastisro vyavasthitāḥ // 5.28 = DbhP_7,35.28 //
 
-pradhānā merudaṇḍe 'tra candrasūryāgrarūpiṇī
-
-iḍā vāme sthitā nāḍī śubhrā tu candrarūpiṇī // Dg_5.29 = DbhP_7,35.29 //
+pradhānā merudaṇḍe 'tra candrasūryāgrarūpiṇī iḍā vāme sthitā nāḍī śubhrā tu candrarūpiṇī // 5.29 = DbhP_7,35.29 //
 
 śaktirūpā tu sā nāḍī sākṣādamṛtavigrahā /  
-dakṣiṇe yā piṅgalākhyā puṃrūpā sūryavigrahā // Dg_5.30 = DbhP_7,35.30 //
+dakṣiṇe yā piṅgalākhyā puṃrūpā sūryavigrahā // 5.30 = DbhP_7,35.30 //
 
 sarvatejomayī sā tu suṣumnā vahnirūpiṇī /  
-tasyā madhye vicitrākhye icchājñānakriyātmakam // Dg_5.31 = DbhP_7,35.31 //
+tasyā madhye vicitrākhye icchājñānakriyātmakam // 5.31 = DbhP_7,35.31 //
 
 madhye svayaṃbhūliṅgaṃ tu koṭisūryasamaprabham /  
-tadūrdhvaṃ māyābījaṃ tu harātmā bindunādakam // Dg_5.32 = DbhP_7,35.32 //
+tadūrdhvaṃ māyābījaṃ tu harātmā bindunādakam // 5.32 = DbhP_7,35.32 //
 
 tadūrdhvaṃ tu śikhākārā kuṇḍalī raktavigrahā /  
-devyātmikā tu sā proktā madabhinnā nagādhipa // Dg_5.33 = DbhP_7,35.33 //
+devyātmikā tu sā proktā madabhinnā nagādhipa // 5.33 = DbhP_7,35.33 //
 
 tadbāhye hemarūpābhaṃ vādisāntacaturdalam /  
-drutahemasamaprakhyaṃ padmaṃ tatra vicintayet // Dg_5.34 = DbhP_7,35.34 //
+drutahemasamaprakhyaṃ padmaṃ tatra vicintayet // 5.34 = DbhP_7,35.34 //
 
 tadūrdhvaṃ tvanalaprakhyaṃ ṣaḍdalaṃ hīrakaprabham /  
-bādilāntaṣaḍvarṇena svādhiṣṭhānamanuttamam // Dg_5.35 = DbhP_7,35.35 //
+bādilāntaṣaḍvarṇena svādhiṣṭhānamanuttamam // 5.35 = DbhP_7,35.35 //
 
 mūlamādhāraṣaṭkoṇaṃ mūlādhāraṃ tato viduḥ /  
-svaśabdena paraṃ liṅgaṃ svādhiṣṭhānaṃ tato viduḥ // Dg_5.36 = DbhP_7,35.36 //
+svaśabdena paraṃ liṅgaṃ svādhiṣṭhānaṃ tato viduḥ // 5.36 = DbhP_7,35.36 //
 
 tadūrdhvaṃ nābhideśe tu maṇipūraṃ mahāprabham /  
-meghābhaṃ vidyudābhaṃ ca bahutejomayaṃ tataḥ // Dg_5.37 = DbhP_7,35.37 //
+meghābhaṃ vidyudābhaṃ ca bahutejomayaṃ tataḥ // 5.37 = DbhP_7,35.37 //
 
 maṇivadbhinnaṃ tatpadmaṃ maṇipadmaṃ tathocyate /  
-daśabhiśca dalairyuktaṃ ḍādiphāntākṣarānvitam // Dg_5.38 = DbhP_7,35.38 //
+daśabhiśca dalairyuktaṃ ḍādiphāntākṣarānvitam // 5.38 = DbhP_7,35.38 //
 
 viṣṇunādhiṣṭhitaṃ padmaṃ viṣṇvālokanakāraṇam /  
-tadūrdhve 'nāhataṃ padmamudyadādityasannibham // Dg_5.39 = DbhP_7,35.39 //
+tadūrdhve 'nāhataṃ padmamudyadādityasannibham // 5.39 = DbhP_7,35.39 //
 
 kādiṭhāntadalairekaṃ patraiśca samadhiṣṭhitam /  
-tanmadhye bāṇaliṅgaṃ tu sūryāyutasamaprabham // Dg_5.40 = DbhP_7,35.40 //
+tanmadhye bāṇaliṅgaṃ tu sūryāyutasamaprabham // 5.40 = DbhP_7,35.40 //
 
 śabdabrahmamayaṃ śabdānāhataṃ tatra dṛśyate /  
-anāhatākhyaṃ tatpadmaṃ munibhiḥ parikīrtitam // Dg_5.41 = DbhP_7,35.41 //
+anāhatākhyaṃ tatpadmaṃ munibhiḥ parikīrtitam // 5.41 = DbhP_7,35.41 //
 
 ānandasadanaṃ tattu puruṣādhiṣṭhitaṃ param /  
-tadūrdhvaṃ tu viśuddhākhyaṃ dalaṃ ṣoḍaśapaṅkajam // Dg_5.42 = DbhP_7,35.42 //
+tadūrdhvaṃ tu viśuddhākhyaṃ dalaṃ ṣoḍaśapaṅkajam // 5.42 = DbhP_7,35.42 //
 
 svaraiḥ ṣoḍaśabhiryuktaṃ dhūmravarṇam mahāprabham /  
-viśuddhaṃ tanute yasmājjīvasya haṃsalokanāt // Dg_5.43 = DbhP_7,35.43 //
+viśuddhaṃ tanute yasmājjīvasya haṃsalokanāt // 5.43 = DbhP_7,35.43 //
 
 viśuddhaṃ padmamākhyātamākāśākhyaṃ mahādbhutam /  
-ājñācakraṃ tadūrdhve tu ātmanādhiṣṭhitaṃ param // Dg_5.44 = DbhP_7,35.44 //
+ājñācakraṃ tadūrdhve tu ātmanādhiṣṭhitaṃ param // 5.44 = DbhP_7,35.44 //
 
 ājñāsaṃkramaṇaṃ tatra tenājñeti prakīrtitam /  
-dvidalaṃ hakṣasaṃyuktaṃ padmaṃ tatsumanoharam // Dg_5.45 = DbhP_7,35.45 //
+dvidalaṃ hakṣasaṃyuktaṃ padmaṃ tatsumanoharam // 5.45 = DbhP_7,35.45 //
 
 kailāsākhyaṃ tadūrdhvaṃ tu rodhinī tu tadūrdhvataḥ /  
-evaṃ tvādhāracakrāṇi proktāni tava suvrata // Dg_5.46 = DbhP_7,35.46 //
+evaṃ tvādhāracakrāṇi proktāni tava suvrata // 5.46 = DbhP_7,35.46 //
 
 sahasrārayutaṃ bindusthānaṃ tadūrdhvamīritam /  
-ityetatkathitaṃ sarvam yogamārgamanuttamam // Dg_5.47 = DbhP_7,35.47 //
+ityetatkathitaṃ sarvam yogamārgamanuttamam // 5.47 = DbhP_7,35.47 //
 
 ādau pūrakayogenāpyādhāre yojayenmanaḥ /  
-gudameḍhrāntare śaktistāmākuñcya prabodhayet // Dg_5.48 = DbhP_7,35.48 //
+gudameḍhrāntare śaktistāmākuñcya prabodhayet // 5.48 = DbhP_7,35.48 //
 
 liṅgabhedakrameṇaiva binducakraṃ ca prāpayet /  
-śambhunā tāṃ parāṃ śaktimekībhūtāṃ vicintayet // Dg_5.49 = DbhP_7,35.49 //
+śambhunā tāṃ parāṃ śaktimekībhūtāṃ vicintayet // 5.49 = DbhP_7,35.49 //
 
 tatrotthitāmṛtam yattu drutalākṣārasopamam /  
-pāyayitvā tu tāṃ śaktiṃ māyākhyāṃ yogasiddhidam // Dg_5.50 = DbhP_7,35.50 //
+pāyayitvā tu tāṃ śaktiṃ māyākhyāṃ yogasiddhidam // 5.50 = DbhP_7,35.50 //
 
 ṣaḍcakradevatāstatra santarpyāmṛtadhārayā /  
-ānayettena mārgeṇa mūlādhāraṃ tataḥ sudhī // Dg_5.51 = DbhP_7,35.51 //
+ānayettena mārgeṇa mūlādhāraṃ tataḥ sudhī // 5.51 = DbhP_7,35.51 //
 
 evamabhyasyamānasyāpyahanyahani niścitam /  
-pūrvoktadūṣitā mantrāḥ sarve sidhyanti nānyathā // Dg_5.52 = DbhP_7,35.52 //
+pūrvoktadūṣitā mantrāḥ sarve sidhyanti nānyathā // 5.52 = DbhP_7,35.52 //
 
 jarāmaraṇaduḥkhādyairmucyate bhavabandhanāt /  
-ye guṇāḥ santi devyā me jaganmāturyathā tathā // Dg_5.53 = DbhP_7,35.53 //
+ye guṇāḥ santi devyā me jaganmāturyathā tathā // 5.53 = DbhP_7,35.53 //
 
 te guṇāḥ sādhakavare bhavantyeva na cānyathā /  
-ityevaṃ kathitaṃ tāta vāyudhāraṇamuttamam // Dg_5.54 = DbhP_7,35.54 //
+ityevaṃ kathitaṃ tāta vāyudhāraṇamuttamam // 5.54 = DbhP_7,35.54 //
 
 idānīṃ dhāraṇākhyaṃ tu śṛṇuṣvāvahito mama /  
-dikkālādyanavacchinnadevyāṃ ceto vidhāya ca // Dg_5.55 = DbhP_7,35.55 //
+dikkālādyanavacchinnadevyāṃ ceto vidhāya ca // 5.55 = DbhP_7,35.55 //
 
 tanmayo bhavati kṣipraṃ jīvabrahmaikyayojanāt /  
-athavā samalaṃ ceto yadi kṣipraṃ na siddhyati // Dg_5.56 = DbhP_7,35.56 //
+athavā samalaṃ ceto yadi kṣipraṃ na siddhyati // 5.56 = DbhP_7,35.56 //
 
 tadāvayavayogena yogī yogānsamabhyaset /  
-madīyahastapādādāvaṅge tu madhure naga // Dg_5.57 = DbhP_7,35.57 //
+madīyahastapādādāvaṅge tu madhure naga // 5.57 = DbhP_7,35.57 //
 
 cittaṃ saṃsthāpayenmantrī sthānasthānajayātpunaḥ /  
-viśuddhacittaḥ sarvasminrūpe samsthāpayenmanaḥ // Dg_5.58 = DbhP_7,35.58 //
+viśuddhacittaḥ sarvasminrūpe samsthāpayenmanaḥ // 5.58 = DbhP_7,35.58 //
 
 yāvanmano layaṃ yāti devyāṃ saṃvidi parvata /  
-tāvadiṣṭamanuṃ mantrī japahomaiḥ samabhyaset // Dg_5.59 = DbhP_7,35.59 //
+tāvadiṣṭamanuṃ mantrī japahomaiḥ samabhyaset // 5.59 = DbhP_7,35.59 //
 
 mantrābhyāsena yogena jñeyajñānāya kalpate /  
-na yogena vinā mantro na mantreṇa vinā hi saḥ // Dg_5.60 = DbhP_7,35.60 //
+na yogena vinā mantro na mantreṇa vinā hi saḥ // 5.60 = DbhP_7,35.60 //
 
 dvayorabhyāsayogo hi brahmasaṃsiddhikāraṇam /  
-tamaḥ parivṛte gehe ghaṭo dīpena dṛśyate // Dg_5.61 = DbhP_7,35.61 //
+tamaḥ parivṛte gehe ghaṭo dīpena dṛśyate // 5.61 = DbhP_7,35.61 //
 
 evaṃ māyāvṛto hyātmā manunā gocarīkṛtaḥ /  
-iti yogavidhiḥ kṛtsnaḥ sāṅgaḥ prokto mayā 'dhunā // Dg_5.62 = DbhP_7,35.62 //
+iti yogavidhiḥ kṛtsnaḥ sāṅgaḥ prokto mayā 'dhunā // 5.62 = DbhP_7,35.62 //
 
-gurūpadeśato jñeyo nānyathā śāstrakoṭibhiḥ // Dg_5.63 = DbhP_7,35.63 //
-iti devīgītāyāṃ pañcamo 'dhyāyaḥ -
+gurūpadeśato jñeyo nānyathā śāstrakoṭibhiḥ // 5.63 = DbhP_7,35.63 //
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ pañcatriṃśo 'dhyāyaḥ
+iti devīgītāyāṃ pañcamo 'dhyāyaḥ - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ pañcatriṃśo 'dhyāyaḥ
 
-atha ṣaṣṭho 'dhyāyaḥ -
-
-saptamaḥ skandhaḥ
-
-atha ṣaṭtriṃśo 'dhyāyaḥ
+atha ṣaṣṭho 'dhyāyaḥ - saptamaḥ skandhaḥ atha ṣaṭtriṃśo 'dhyāyaḥ
 
 devyuvāca
 
 ityādiyogayuktātmā dhyāyenmāṃ brahmarūpiṇīm /  
-bhaktyā nirvyājayā rājannāsane samupasthitaḥ // Dg_6.1 = DbhP_7,36.1 //
+bhaktyā nirvyājayā rājannāsane samupasthitaḥ // 6.1 = DbhP_7,36.1 //
 
 āviḥ sannihitaṃ guhācaraṃ nāma mahatpadam /  
-atraitat sarvam arpitam ejat prāṇannimiṣacca yat // Dg_6.2 = DbhP_7,36.2 //
+atraitat sarvam arpitam ejat prāṇannimiṣacca yat // 6.2 = DbhP_7,36.2 //
 
 etajjānatha sadasadvareṇyaṃ paraṃ vijñānādyadvariṣṭhaṃ prajānām /  
-yadarcimadyadaṇubhyo 'ṇu ca yasmiṃllokā nihitā lokinaśca // Dg_6.3 = DbhP_7,36.3 //
+yadarcimadyadaṇubhyo 'ṇu ca yasmiṃllokā nihitā lokinaśca // 6.3 = DbhP_7,36.3 //
 
 tadetadakṣaraṃ brahma sa prāṇastadu vāṅmanaḥ /  
-tadetat satyam amṛtaṃ tadveddhavyaṃ saumya viddhi // Dg_6.4 = DbhP_7,36.4 //
+tadetat satyam amṛtaṃ tadveddhavyaṃ saumya viddhi // 6.4 = DbhP_7,36.4 //
 
 dhanurgṛhītvaupaniṣadaṃ mahāstraṃ śaraṃ hyupāsāniśitaṃ sandhayīta /  
-āyamya tadbhāvagatena cetasā lakṣyaṃ tadevākṣaraṃ saumya viddhi // Dg_6.5 = DbhP_7,36.5 //
+āyamya tadbhāvagatena cetasā lakṣyaṃ tadevākṣaraṃ saumya viddhi // 6.5 = DbhP_7,36.5 //
 
 praṇavo dhanuḥ śaro hyātmā brahma tallakṣyam ucyate /  
-apramattena veddhavyaṃ śaravattanmayo bhavet // Dg_6.6 = DbhP_7,36.6 //
+apramattena veddhavyaṃ śaravattanmayo bhavet // 6.6 = DbhP_7,36.6 //
 
 yasmin dyauśca pṛthivī cāntarikṣam otaṃ manaḥ saha prāṇaiśca sarvaiḥ /  
-tam evaikaṃ jānathātmānam anyā vāco vimuñcathāmṛtasyaiṣa setuḥ // Dg_6.7 = DbhP_7,36.7 //
+tam evaikaṃ jānathātmānam anyā vāco vimuñcathāmṛtasyaiṣa setuḥ // 6.7 = DbhP_7,36.7 //
 
 arā iva rathanābhau saṃhatā yatra nāḍyaḥ /  
-sa eṣo 'ntaścarate bahudhā jāyamānaḥ // Dg_6.8 = DbhP_7,36.8 //
+sa eṣo 'ntaścarate bahudhā jāyamānaḥ // 6.8 = DbhP_7,36.8 //
 
 Omityevaṃ dhyāyathātmānaṃ svasti vaḥ pārāya tamasaḥ parastāt /  
-divye brahmapure vyomni ātmā sampratiṣṭhitaḥ // Dg_6.9 = DbhP_7,36.9 //
+divye brahmapure vyomni ātmā sampratiṣṭhitaḥ // 6.9 = DbhP_7,36.9 //
 
 manomayaḥ prāṇaśarīranetā pratiṣṭhito 'nne hṛdayaṃ sannidhāya /  
-tadvijñānena paripaśyanti dhīrā ānandarūpam amṛtaṃ yadvibhāti // Dg_6.10 = DbhP_7,36.10 //
+tadvijñānena paripaśyanti dhīrā ānandarūpam amṛtaṃ yadvibhāti // 6.10 = DbhP_7,36.10 //
 
 bhidyate hṛdayagranthiśchidyante sarvasaṃśayāḥ /  
-kṣīyante cāsya karmāṇi tasmin dṛṣṭe parāvare // Dg_6.11 = DbhP_7,36.11 //
+kṣīyante cāsya karmāṇi tasmin dṛṣṭe parāvare // 6.11 = DbhP_7,36.11 //
 
 hiraṇmaye pare kośe virājaṃ brahma niṣkalam /  
-tacchubhraṃ jyotiṣāṃ jyotis tadyadātmavido viduḥ // Dg_6.12 = DbhP_7,36.12 //
+tacchubhraṃ jyotiṣāṃ jyotis tadyadātmavido viduḥ // 6.12 = DbhP_7,36.12 //
 
 na tatra sūryo bhāti na candratārakaṃ nemā vidyuto bhānti kuto 'yam agniḥ /  
-tameva bhāntam anubhāti sarvaṃ tasya bhāsā sarvam idaṃ vibhāti // Dg_6.13 = DbhP_7,36.13 //
+tameva bhāntam anubhāti sarvaṃ tasya bhāsā sarvam idaṃ vibhāti // 6.13 = DbhP_7,36.13 //
 
 brahmaivedam amṛtaṃ purastādbrahma paścādbrahma dakṣiṇataścottareṇa /  
-adhaścordhvaṃ ca prasṛtaṃ brahmaivedaṃ viśvaṃ variṣṭham // Dg_6.14 = DbhP_7,36.14 //
+adhaścordhvaṃ ca prasṛtaṃ brahmaivedaṃ viśvaṃ variṣṭham // 6.14 = DbhP_7,36.14 //
 
 etādṛganubhavo yasya sa kṛtārtho narottamaḥ /  
-brahmabhūtaḥ prasannātmā na śocati na kāṅkṣati // Dg_6.15 = DbhP_7,36.15 //
+brahmabhūtaḥ prasannātmā na śocati na kāṅkṣati // 6.15 = DbhP_7,36.15 //
 
 dvitīyādvai bhayaṃ rājaṃstadabhāvādbibheti na /  
-na tadviyogo me 'pyasti madviyogo 'pi tasya na // Dg_6.16 = DbhP_7,36.16 //
+na tadviyogo me 'pyasti madviyogo 'pi tasya na // 6.16 = DbhP_7,36.16 //
 
 aham eva sa so 'haṃ vai niścitaṃ viddhi parvata /  
-maddarśanaṃ tu tatra syādyatra jñānī sthito mama // Dg_6.17 = DbhP_7,36.17 //
+maddarśanaṃ tu tatra syādyatra jñānī sthito mama // 6.17 = DbhP_7,36.17 //
 
 nāhaṃ tīrthe na kailāse vaikuṇṭhe vā na karhicit /  
-vasāmi kintu majjñānihṛdayāmbhojamadhyame // Dg_6.18 = DbhP_7,36.18 //
+vasāmi kintu majjñānihṛdayāmbhojamadhyame // 6.18 = DbhP_7,36.18 //
 
 matpūjākoṭiphaladaṃ sakṛnmajjñānino 'rcanam /  
-kulaṃ pavitraṃ tasyāsti jananī kṛtakṛtyakā // Dg_6.19 = DbhP_7,36.19 //
+kulaṃ pavitraṃ tasyāsti jananī kṛtakṛtyakā // 6.19 = DbhP_7,36.19 //
 
 viśvambharā puṇyavatī cillayo yasya cetasaḥ /  
-brahmajñānaṃ tu yatpṛṣṭaṃ tvayā parvata sattama // Dg_6.20 = DbhP_7,36.20 //
+brahmajñānaṃ tu yatpṛṣṭaṃ tvayā parvata sattama // 6.20 = DbhP_7,36.20 //
 
 kathitaṃ tanmayā sarvaṃ nāto vaktavyam asti hi /  
-idaṃ jyeṣṭhāya putrāya bhaktiyuktāya śīline // Dg_6.21 = DbhP_7,36.21 //
+idaṃ jyeṣṭhāya putrāya bhaktiyuktāya śīline // 6.21 = DbhP_7,36.21 //
 
 śiṣyāya ca yathoktāya vaktavyaṃ nānyathā kvacit /  
-yasya deve parā bhaktiryathā deve tathā gurau // Dg_6.22 = DbhP_7,36.22 //
+yasya deve parā bhaktiryathā deve tathā gurau // 6.22 = DbhP_7,36.22 //
 
 tasyaite kathitā hyarthāḥ prakāśante mahātmanaḥ /  
-yenopadiṣṭāvidyeyaṃ sa eva parameśvaraḥ // Dg_6.23 = DbhP_7,36.23 //
+yenopadiṣṭāvidyeyaṃ sa eva parameśvaraḥ // 6.23 = DbhP_7,36.23 //
 
 yasyāyaṃ sukṛtaṃ kartum asamarthastato ṛṇī /  
-pitrorapyadhikaḥ prokto brahmajanmapradāyakaḥ // Dg_6.24 = DbhP_7,36.24 //
+pitrorapyadhikaḥ prokto brahmajanmapradāyakaḥ // 6.24 = DbhP_7,36.24 //
 
 pitṛjātaṃ janma naṣṭaṃ netthaṃ jātaṃ kadācana /  
-tasmai na druhyedityādi nigamo 'pyavadannaga // Dg_6.25 = DbhP_7,36.25 //
+tasmai na druhyedityādi nigamo 'pyavadannaga // 6.25 = DbhP_7,36.25 //
 
 tasmācchāstrasya siddhānto brahmadātā guruḥ paraḥ /  
-śive ruṣṭe gurustrātā gurau ruṣṭe na śaṅkaraḥ // Dg_6.26 = DbhP_7,36.26 //
+śive ruṣṭe gurustrātā gurau ruṣṭe na śaṅkaraḥ // 6.26 = DbhP_7,36.26 //
 
 tasmāt sarvaprayatnena śrīguruṃ toṣayennaga /  
-kāyena manasā vācā sarvadā tatparo bhavet // Dg_6.27 = DbhP_7,36.27 //
+kāyena manasā vācā sarvadā tatparo bhavet // 6.27 = DbhP_7,36.27 //
 
 anyathā tu kṛtaghnaḥ syāt kṛtaghne nāsti niṣkṛtiḥ /  
-indreṇātharvaṇāyoktā śiraścheda pratijñayā // Dg_6.28 = DbhP_7,36.28 //
+indreṇātharvaṇāyoktā śiraścheda pratijñayā // 6.28 = DbhP_7,36.28 //
 
 aśvibhyāṃ kathane tasya śiraśchinnaṃ ca vajriṇā /  
-aśvīyaṃ tacchiro naṣṭaṃ dṛṣṭvā vaidyau surottamau // Dg_6.29 = DbhP_7,36.29 //
+aśvīyaṃ tacchiro naṣṭaṃ dṛṣṭvā vaidyau surottamau // 6.29 = DbhP_7,36.29 //
 
 punaḥ saṃyojitaṃ svīyaṃ tābhyāṃ muniśirastadā /  
-iti saṅkaṭasampādyā brahmavidyā nagādhipa // Dg_6.30 = DbhP_7,36.30 //
+iti saṅkaṭasampādyā brahmavidyā nagādhipa // 6.30 = DbhP_7,36.30 //
 
 lābdhā yena sa dhanyaḥ syāt kṛtakṛtyaśca bhūdhara
 
-iti devīgītāyāṃ ṣaṣṭo 'dhyāyaḥ
+iti devīgītāyāṃ ṣaṣṭo 'dhyāyaḥ iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ ṣaṭtriṃśo 'dhyāyaḥ
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ ṣaṭtriṃśo 'dhyāyaḥ
-
-atha saptamo 'dhyāyaḥ -
-
-saptamaḥ skandhaḥ
-
-atha saptatriṃśo 'dhyāyaḥ
+atha saptamo 'dhyāyaḥ - saptamaḥ skandhaḥ atha saptatriṃśo 'dhyāyaḥ
 
 himālaya uvāca
 
 svīyāṃ bhaktiṃ vadasvāmba yena jñānaṃ sukhena hi /  
-jāyeta manujasyāsya madhyamasyāvirāgiṇaḥ // Dg_7.1 = DbhP_7,37.1 //
+jāyeta manujasyāsya madhyamasyāvirāgiṇaḥ // 7.1 = DbhP_7,37.1 //
 
 devyuvāca
 
 mārgāstrayo me vikhyātā mokṣaprāptau nagādhipa /  
-karmayogo jñānayogo bhaktiyogaśca sattama // Dg_7.2 = DbhP_7,37.2 //
+karmayogo jñānayogo bhaktiyogaśca sattama // 7.2 = DbhP_7,37.2 //
 
 trayāṇāmapyayaṃ yogyaḥ kartuṃ śakyo 'sti sarvathā /  
-sulabhatvānmānasatvāt kāyacittādyapīḍanāt // Dg_7.3 = DbhP_7,37.3 //
+sulabhatvānmānasatvāt kāyacittādyapīḍanāt // 7.3 = DbhP_7,37.3 //
 
 guṇabhedānmanuṣyāṇāṃ sā bhaktistrividhā matā /  
-parapīḍāṃ samuddiśya dambhaṃ kṛtvā puraḥsaram // Dg_7.4 = DbhP_7,37.4 //
+parapīḍāṃ samuddiśya dambhaṃ kṛtvā puraḥsaram // 7.4 = DbhP_7,37.4 //
 
 mātsaryakrodhayukto yastasya bhaktis tu tāmasī /  
-parapīḍādirahitaḥ svakalyāṇārtham eva ca // Dg_7.5 = DbhP_7,37.5 //
+parapīḍādirahitaḥ svakalyāṇārtham eva ca // 7.5 = DbhP_7,37.5 //
 
 nityaṃ sakāmo hṛdayaṃ yaśorthī bhogalolupaḥ /  
-tattatphalasamāvāptyai māmupāste 'tibhaktitaḥ // Dg_7.6 = DbhP_7,37.6 //
+tattatphalasamāvāptyai māmupāste 'tibhaktitaḥ // 7.6 = DbhP_7,37.6 //
 
 bhedabuddhyā tu māṃ svasmādanyāṃ jānāti pāmaraḥ /  
-tasya bhaktiḥ samākhyātā nagādhipa tu rājasī // Dg_7.7 = DbhP_7,37.7 //
+tasya bhaktiḥ samākhyātā nagādhipa tu rājasī // 7.7 = DbhP_7,37.7 //
 
 parameśārpaṇaṃ karma pāpasaṅkṣālanāya ca /  
-vedoktatvādavaśyaṃ tatkartavyaṃ tu mayāniśam // Dg_7.8 = DbhP_7,37.8 //
+vedoktatvādavaśyaṃ tatkartavyaṃ tu mayāniśam // 7.8 = DbhP_7,37.8 //
 
 iti niścitabuddhistu bhedabuddhim upāśritaḥ /  
-karoti prītaye karma bhaktiḥ sā naga sattvikī // Dg_7.9 = DbhP_7,37.9 //
+karoti prītaye karma bhaktiḥ sā naga sattvikī // 7.9 = DbhP_7,37.9 //
 
 parabhakteḥ prāpikeyaṃ bhedabuddhyavalambanāt /  
-pūrvaprokte hyubhe bhaktī na paraprāpike mate // Dg_7.10 = DbhP_7,37.10 //
+pūrvaprokte hyubhe bhaktī na paraprāpike mate // 7.10 = DbhP_7,37.10 //
 
 adhunā parabhaktiṃ tu procyamānāṃ nibodha me /  
-madguṇaśravaṇaṃ nityaṃ mama nāmānukīrtanam // Dg_7.11 = DbhP_7,37.11 //
+madguṇaśravaṇaṃ nityaṃ mama nāmānukīrtanam // 7.11 = DbhP_7,37.11 //
 
 kalyāṇaguṇaratnānāmākarāyāṃ mayi sthiram /  
-cetaso vartanaṃ caiva tailadhārāsamaṃ sadā // Dg_7.12 = DbhP_7,37.12 //
+cetaso vartanaṃ caiva tailadhārāsamaṃ sadā // 7.12 = DbhP_7,37.12 //
 
 hetustu tatra ko vāpi na kadācidbhavedapi /  
-sāmīpyasārṣṭisāyujyasālokyānāṃ na caiṣaṇā // Dg_7.13 = DbhP_7,37.13 //
+sāmīpyasārṣṭisāyujyasālokyānāṃ na caiṣaṇā // 7.13 = DbhP_7,37.13 //
 
 matsevāto 'dhikaṃ kiñcinnaiva jānāti karhicit /  
-sevyasevakatābhāvāt tatra mokṣaṃ na vāñchati // Dg_7.14 = DbhP_7,37.14 //
+sevyasevakatābhāvāt tatra mokṣaṃ na vāñchati // 7.14 = DbhP_7,37.14 //
 
 parānuraktyā mām eva cintayedyo hyatandritaḥ /  
-svābhedenaiva māṃ nityaṃ jānāti na vibhedataḥ // Dg_7.15 = DbhP_7,37.15 //
+svābhedenaiva māṃ nityaṃ jānāti na vibhedataḥ // 7.15 = DbhP_7,37.15 //
 
 madrūpatvena jīvānāṃ cintanaṃ kurute tu yaḥ /  
-yathā svasyātmani prītistathaiva ca parātmani // Dg_7.16 = DbhP_7,37.16 //
+yathā svasyātmani prītistathaiva ca parātmani // 7.16 = DbhP_7,37.16 //
 
 caitanyasya samānatvānna bhedaṃ kurute tu yaḥ /  
-sarvatra vartamānānāṃ sarvarūpāṃ ca sarvadā // Dg_7.17 = DbhP_7,37.17 //
+sarvatra vartamānānāṃ sarvarūpāṃ ca sarvadā // 7.17 = DbhP_7,37.17 //
 
 namate yajate caivāpyācāṇḍālāntam īśvara /  
-na kutrāpi drohabuddhiṃ kurute bhedavarjanāt // Dg_7.18 = DbhP_7,37.18 //
+na kutrāpi drohabuddhiṃ kurute bhedavarjanāt // 7.18 = DbhP_7,37.18 //
 
 matsthānadarśane śraddhā madbhaktadarśane tathā /  
-macchāstraśravaṇe śraddhā mantratantrādiṣu prabho // Dg_7.19 = DbhP_7,37.19 //
+macchāstraśravaṇe śraddhā mantratantrādiṣu prabho // 7.19 = DbhP_7,37.19 //
 
 māyi premākulamatī romāñcitatanuḥ sadā /  
-premāśrujalapūrṇākṣaḥ kaṇṭhagadnadanisvanaḥ // Dg_7.20 = DbhP_7,37.20 //
+premāśrujalapūrṇākṣaḥ kaṇṭhagadnadanisvanaḥ // 7.20 = DbhP_7,37.20 //
 
 ananyenaiva bhāvena pūjayedyo nagādhipa /  
-māmīśvarīṃ jagadyoniṃ sarvakāraṇakāraṇam // Dg_7.21 = DbhP_7,37.21 //
+māmīśvarīṃ jagadyoniṃ sarvakāraṇakāraṇam // 7.21 = DbhP_7,37.21 //
 
 vratāni mama divyāni nityanaimittikānyapi /  
-nityaṃ yaḥ kurute bhaktyā vittaśāṭhyavivarjitaḥ // Dg_7.22 = DbhP_7,37.22 //
+nityaṃ yaḥ kurute bhaktyā vittaśāṭhyavivarjitaḥ // 7.22 = DbhP_7,37.22 //
 
 madutsavadidṛkṣā ca madutsavakṛtistathā /  
-jāyate yasya niyataṃ svabhāvadeva bhūdhara // Dg_7.23 = DbhP_7,37.23 //
+jāyate yasya niyataṃ svabhāvadeva bhūdhara // 7.23 = DbhP_7,37.23 //
 
 uccairgāyaṃśca nāmāni mamaiva khalu nṛtyati /  
-ahaṅkārādirahito dehatādātmyavarjitaḥ // Dg_7.24 = DbhP_7,37.24 //
+ahaṅkārādirahito dehatādātmyavarjitaḥ // 7.24 = DbhP_7,37.24 //
 
 prārabdhena yathā yacca kriyate tattathā bahvet /  
-na me cintāsti tatrāpi dehasaṃrakṣaṇādiṣu // Dg_7.25 = DbhP_7,37.25 //
+na me cintāsti tatrāpi dehasaṃrakṣaṇādiṣu // 7.25 = DbhP_7,37.25 //
 
 iti bhaktistu yā proktā parabhaktistu sā smṛtā /  
-yasyāṃ devyatiriktaṃ tu na kiñcidapi bhāvyate // Dg_7.26 = DbhP_7,37.26 //
+yasyāṃ devyatiriktaṃ tu na kiñcidapi bhāvyate // 7.26 = DbhP_7,37.26 //
 
 itthaṃ jātā parā bhaktiryasya bhūdhara tattvataḥ /  
-tadaiva tasya cinmātre madrūpe vilayo bhavet // Dg_7.27 = DbhP_7,37.27 //
+tadaiva tasya cinmātre madrūpe vilayo bhavet // 7.27 = DbhP_7,37.27 //
 
 bhaktestu yā parā kāṣṭhā saiva jñānaṃ prakīrtitam /  
-vairāgyasya ca sīmā sā jñāne tadubhayaṃ yataḥ // Dg_7.28 = DbhP_7,37.28 //
+vairāgyasya ca sīmā sā jñāne tadubhayaṃ yataḥ // 7.28 = DbhP_7,37.28 //
 
 bhaktau kṛtāyāṃ yasyāpi prārabdhavaśato naga /  
-na jāyate mama jñānaṃ maṇidvīpaṃ sa gacchati // Dg_7.29 = DbhP_7,37.29 //
+na jāyate mama jñānaṃ maṇidvīpaṃ sa gacchati // 7.29 = DbhP_7,37.29 //
 
 tatra gatvākhilānbhogānanicchannapi carcchati /  
-tadante mama cidrūpajñānaṃ samyagbhavennaga // Dg_7.30 = DbhP_7,37.30 //
+tadante mama cidrūpajñānaṃ samyagbhavennaga // 7.30 = DbhP_7,37.30 //
 
 tena muktaḥ sadaiva syājjñānānmuktirna cānyathā /  
-ihaiva yasya jñānaṃ syāddhṛdgatapratyagātmanaḥ // Dg_7.31 = DbhP_7,37.31 //
+ihaiva yasya jñānaṃ syāddhṛdgatapratyagātmanaḥ // 7.31 = DbhP_7,37.31 //
 
 mama saṃvitparatanostasya prāṇā vrajanti na /  
-brahmaiva saṃstadāpnoti brahmaiva brahma veda yaḥ // Dg_7.32 = DbhP_7,37.32 //
+brahmaiva saṃstadāpnoti brahmaiva brahma veda yaḥ // 7.32 = DbhP_7,37.32 //
 
 kaṇṭhacāmīkarasamam ajñānāttu tirohitam /  
-jñānādajñānanāśena labdhameva hi labhyate // Dg_7.33 = DbhP_7,37.33 //
+jñānādajñānanāśena labdhameva hi labhyate // 7.33 = DbhP_7,37.33 //
 
 viditāviditādanyannagottama vapurmama /  
-yathādarśe tathātmani yathā jale tathā pitṛloke // Dg_7.34 = DbhP_7,37.34 //
+yathādarśe tathātmani yathā jale tathā pitṛloke // 7.34 = DbhP_7,37.34 //
 
 chāyātapau yathā svacchau viviktau tadvadeva hi /  
-mama loke bhavejjñānaṃ dvaitabhāvavivarjitam // Dg_7.35 = DbhP_7,37.35 //
+mama loke bhavejjñānaṃ dvaitabhāvavivarjitam // 7.35 = DbhP_7,37.35 //
 
 yastu vairāgyavāneva jñānahīno mriyeta cet /  
-brahmaloke vasennityaṃ yāvatkalpaṃ tataḥ param // Dg_7.36 = DbhP_7,37.36 //
+brahmaloke vasennityaṃ yāvatkalpaṃ tataḥ param // 7.36 = DbhP_7,37.36 //
 
 śucīnāṃ śrīmatāṃ gehe bhavettasya janiḥ punaḥ /  
-karoti sādhanaṃ paścāttato jñānaṃ hi jāyate // Dg_7.37 = DbhP_7,37.37 //
+karoti sādhanaṃ paścāttato jñānaṃ hi jāyate // 7.37 = DbhP_7,37.37 //
 
 anekajanmabhī rājañjñānaṃ syānnaikajanmanā /  
-tataḥ sarvaprayatnena jñānārthaṃ yatnamāśrayet // Dg_7.38 = DbhP_7,37.38 //
+tataḥ sarvaprayatnena jñānārthaṃ yatnamāśrayet // 7.38 = DbhP_7,37.38 //
 
 nocenmahānvināśaḥ syājjanmaitaddurlabhaṃ punaḥ /  
-tatrāpi prathame varṇe vedaprāptiśca durlabhā // Dg_7.39 = DbhP_7,37.39 //
+tatrāpi prathame varṇe vedaprāptiśca durlabhā // 7.39 = DbhP_7,37.39 //
 
 śamādiṣaṭkasampattiryogasiddhistathaiva ca /  
-tathottamaguruprāptiḥ sarvamevātra durlabham // Dg_7.40 = DbhP_7,37.40 //
+tathottamaguruprāptiḥ sarvamevātra durlabham // 7.40 = DbhP_7,37.40 //
 
 tathendriyāṇāṃ paṭutā saṃskṛtatvaṃ tanostathā /  
-anekajanmapuṇyaistu mokṣecchā jāyate tataḥ // Dg_7.41 = DbhP_7,37.41 //
+anekajanmapuṇyaistu mokṣecchā jāyate tataḥ // 7.41 = DbhP_7,37.41 //
 
 sādhane saphale 'pyevaṃ jāyamāne 'pi yo naraḥ /  
-jñānārthaṃ naiva yatate tasya janma nirarthakam // Dg_7.42 = DbhP_7,37.42 //
+jñānārthaṃ naiva yatate tasya janma nirarthakam // 7.42 = DbhP_7,37.42 //
 
 tasmādrājanyathāśaktyā jñānārthaṃ yatnamāśrayet /  
-padepade 'śvamedhasya phalamāpnoti niścitam // Dg_7.43 = DbhP_7,37.43 //
+padepade 'śvamedhasya phalamāpnoti niścitam // 7.43 = DbhP_7,37.43 //
 
 ghṛtamiva payasi nigūḍhaṃ bhūte bhūte ca vasati vijñānam /  
-satataṃ manthayitavyaṃ manasā manthānabhūtena // Dg_7.44 = DbhP_7,37.44 //
+satataṃ manthayitavyaṃ manasā manthānabhūtena // 7.44 = DbhP_7,37.44 //
 
 jñānaṃ labdhvā kṛtārthaḥ syāditi vedāntaḍiṇḍimaḥ /  
-sarvamuktaṃ samāsena kiṃ bhūyaḥ śrotumicchasi // Dg_7.45 = DbhP_7,37.45 //
+sarvamuktaṃ samāsena kiṃ bhūyaḥ śrotumicchasi // 7.45 = DbhP_7,37.45 //
 
-iti devīgītāyāṃ saptamo 'dhyāyaḥ -
+iti devīgītāyāṃ saptamo 'dhyāyaḥ - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ saptatriṃśo 'dhyāyaḥ
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ saptatriṃśo 'dhyāyaḥ
-
-aṣṭamo 'dhyāyaḥ
-
-saptamaḥ skandhaḥ
-
-athāṣṭatriṃśo 'dhyāyaḥ
+aṣṭamo 'dhyāyaḥ saptamaḥ skandhaḥ athāṣṭatriṃśo 'dhyāyaḥ
 
 himālaya uvāca
 
 kati sthānāni deveśi draṣṭavyāni mahītale /  
-mukhyāni ca pavitrāṇi devīpriyatamāni ca // Dg_8.1 = DbhP_7,38.1 //
+mukhyāni ca pavitrāṇi devīpriyatamāni ca // 8.1 = DbhP_7,38.1 //
 
 vratānyapi tathā yāni tuṣṭidānyutsavā api /  
-tatsarvaṃ deva me mātaḥ kṛtakṛtyo yato naraḥ // Dg_8.2 = DbhP_7,38.2 //
+tatsarvaṃ deva me mātaḥ kṛtakṛtyo yato naraḥ // 8.2 = DbhP_7,38.2 //
 
 śrīdevyuvāca
 
 sarvaṃ dṛśyaṃ mama sthānaṃ sarve kālā vratātmakāḥ /  
-utsavāḥ sarvakāleṣu yato 'haṃ sarvarūpiṇī // Dg_8.3 = DbhP_7,38.3 //
+utsavāḥ sarvakāleṣu yato 'haṃ sarvarūpiṇī // 8.3 = DbhP_7,38.3 //
 
 tathāpi bhaktavātsalyāt kiñcitkiñcidathocyate /  
-śṛṇuṣvāvahito bhūtvā nagarāja vaco mama // Dg_8.4 = DbhP_7,38.4 //
+śṛṇuṣvāvahito bhūtvā nagarāja vaco mama // 8.4 = DbhP_7,38.4 //
 
 kolāpuraṃ mahāsthānaṃ yatra lakṣmīḥ sadā sthitā /  
-mātuḥ puraṃ dvitīyaṃ ca reṇukādhiṣṭhitaṃ param // Dg_8.5 = DbhP_7,38.5 //
+mātuḥ puraṃ dvitīyaṃ ca reṇukādhiṣṭhitaṃ param // 8.5 = DbhP_7,38.5 //
 
 tulajāpuraṃ tṛtīyaṃ syātsaptaśṛṅgaṃ tathaiva ca /  
-hiṅgulāyā mahāsthānaṃ jvālāmukhyāstathaiva ca // Dg_8.6 = DbhP_7,38.6 //
+hiṅgulāyā mahāsthānaṃ jvālāmukhyāstathaiva ca // 8.6 = DbhP_7,38.6 //
 
 śakambharyāḥ paraṃ sthānaṃ bhrāmaryāḥ sthānamuttamam /  
-śrīraktadantikāsthānaṃ durgāsthānaṃ tathaiva ca // Dg_8.7 = DbhP_7,38.7 //
+śrīraktadantikāsthānaṃ durgāsthānaṃ tathaiva ca // 8.7 = DbhP_7,38.7 //
 
 vindhyācalanivāsinyāḥ sthānaṃ sarvottamottamam /  
-annapūrṇamahāsthānaṃ kāñcīpuramanuttamam // Dg_8.8 = DbhP_7,38.8 //
+annapūrṇamahāsthānaṃ kāñcīpuramanuttamam // 8.8 = DbhP_7,38.8 //
 
 bhīmādevyāḥ paraṃ sthānaṃ vimalāsthānameva ca /  
-śrīcandralāmahāsthānaṃ kauśikīsthānameva // Dg_8.9 = DbhP_7,38.9 //
+śrīcandralāmahāsthānaṃ kauśikīsthānameva // 8.9 = DbhP_7,38.9 //
 
 nīlāmbāyāḥ paraṃ sthānaṃ nīlaparvatamastake /  
-jāmbūnadeśvarīsthānaṃ tathā śrīnagaraṃ śubham // Dg_8.10 = DbhP_7,38.10 //
+jāmbūnadeśvarīsthānaṃ tathā śrīnagaraṃ śubham // 8.10 = DbhP_7,38.10 //
 
 guhyakālyā mahāsthānaṃ nepāle yatpratiṣṭhitam /  
-mīnākṣyāḥ paraṃ sthānaṃ yacca proktaṃ cidambare // Dg_8.11 = DbhP_7,38.11 //
+mīnākṣyāḥ paraṃ sthānaṃ yacca proktaṃ cidambare // 8.11 = DbhP_7,38.11 //
 
 vedāraṇyaṃ mahāsthānaṃ sundaryāḥ samadhiṣṭhitam /  
-ekāmbaraṃ mahāsthānaṃ paraśaktyā pratiṣṭhitam // Dg_8.12 = DbhP_7,38.12 //
+ekāmbaraṃ mahāsthānaṃ paraśaktyā pratiṣṭhitam // 8.12 = DbhP_7,38.12 //
 
 mahālasāparaṃ sthānaṃ yogeśvaryāstathaiva ca /  
-tathā nīlasarasvatyāḥ sthānaṃ cīneṣu viśrutam // Dg_8.13 = DbhP_7,38.13 //
+tathā nīlasarasvatyāḥ sthānaṃ cīneṣu viśrutam // 8.13 = DbhP_7,38.13 //
 
 vaidyanāthe tu bagalāsthānaṃ sarvottamaṃ matam /  
-śrīmacchrībhuvaneśvaryā maṇidvīpaṃ mama smṛtam // Dg_8.14 = DbhP_7,38.14 //
+śrīmacchrībhuvaneśvaryā maṇidvīpaṃ mama smṛtam // 8.14 = DbhP_7,38.14 //
 
 śrīmattripurabhairavyāḥ kāmākhyāyonimaṇḍalam /  
-bhūmaṇḍale kṣetraratnaṃ mahāmāyādhivāsitam // Dg_8.15 = DbhP_7,38.15 //
+bhūmaṇḍale kṣetraratnaṃ mahāmāyādhivāsitam // 8.15 = DbhP_7,38.15 //
 
 nātaḥ parataraṃ sthānaṃ kvacidasti dharātale /  
-pratimāsaṃ bhaveddevī yatra sākṣādrajasvalā // Dg_8.16 = DbhP_7,38.16 //
+pratimāsaṃ bhaveddevī yatra sākṣādrajasvalā // 8.16 = DbhP_7,38.16 //
 
 tatratyā devatāḥ sarvāḥ parvatātmakatāṃ gatāḥ /  
-parvateṣu vasantyeva mahatyo devatā api // Dg_8.17 = DbhP_7,38.17 //
+parvateṣu vasantyeva mahatyo devatā api // 8.17 = DbhP_7,38.17 //
 
 tatratyā pṛthivī sarvā devīrūpā smṛtā budhaiḥ /  
-nātaḥ parataraṃ sthānaṃ kāmākhyāyonimaṇḍalāt // Dg_8.18 = DbhP_7,38.18 //
+nātaḥ parataraṃ sthānaṃ kāmākhyāyonimaṇḍalāt // 8.18 = DbhP_7,38.18 //
 
 gāyatryāśca paraṃ sthānam srīmatpuṣkaramīritam /  
-amareśe caṇḍikā syātprabhāse puṣkarekṣiṇī // Dg_8.19 = DbhP_7,38.19 //
+amareśe caṇḍikā syātprabhāse puṣkarekṣiṇī // 8.19 = DbhP_7,38.19 //
 
 naimiṣe tu mahāsthāne devī sā liṅgadhāriṇī /  
-puruhūtā puṣkarākṣe aṣāḍhai ca ratistathā // Dg_8.20 = DbhP_7,38.20 //
+puruhūtā puṣkarākṣe aṣāḍhai ca ratistathā // 8.20 = DbhP_7,38.20 //
 
 caṇḍamuṇḍīmahāsthāne daṇḍinī parameśvarī /  
-bhārabhūtau bhavedbhūtirnākule nakuleśvarī // Dg_8.21 = DbhP_7,38.21 //
+bhārabhūtau bhavedbhūtirnākule nakuleśvarī // 8.21 = DbhP_7,38.21 //
 
 candrikā tu hariścandre śrīgirau śāṅkarī smṛtā /  
-japyeśvare triśūlā syātsūkṣmā cāmrātakeśvare // Dg_8.22 = DbhP_7,38.22 //
+japyeśvare triśūlā syātsūkṣmā cāmrātakeśvare // 8.22 = DbhP_7,38.22 //
 
 śāṅkarī tu mahākāle śarvāṇī madhyamābhidhe /  
-kedārākhye mahākṣetre devī sā mārgadāyinī // Dg_8.23 = DbhP_7,38.23 //
+kedārākhye mahākṣetre devī sā mārgadāyinī // 8.23 = DbhP_7,38.23 //
 
 bhairavākhye bhairavī sā gayāyāṃ maṅgalā smṛtā /  
-sthāṇupriyā kurukṣetre svāyambhuvyapi nākule // Dg_8.24 = DbhP_7,38.24 //
+sthāṇupriyā kurukṣetre svāyambhuvyapi nākule // 8.24 = DbhP_7,38.24 //
 
 kanakhale bhavedugrā viśveśā vimaleśvare /  
-aṭṭahāse mahānandā mahendre tu mahāntakā // Dg_8.25 = DbhP_7,38.25 //
+aṭṭahāse mahānandā mahendre tu mahāntakā // 8.25 = DbhP_7,38.25 //
 
 bhīme bhīmeśvarī proktā sthāne vastrāpathe punaḥ /  
-bhavānī śāṅkarī proktā rudrāṇī tvardhakoṭike // Dg_8.26 = DbhP_7,38.26 //
+bhavānī śāṅkarī proktā rudrāṇī tvardhakoṭike // 8.26 = DbhP_7,38.26 //
 
 avimukte viśālākṣī mahābhāgā mahālaye /  
-gokarṇe bhadrakarṇī syādbhadrā syādbhadrakarṇake // Dg_8.27 = DbhP_7,38.27 //
+gokarṇe bhadrakarṇī syādbhadrā syādbhadrakarṇake // 8.27 = DbhP_7,38.27 //
 
 utpalākṣī suvarṇākṣe sthāṇvīśā sthāṇusañjñike /  
-kamalālaye tu kamalā pracaṇḍā chagalaṇḍake // Dg_8.28 = DbhP_7,38.28 //
+kamalālaye tu kamalā pracaṇḍā chagalaṇḍake // 8.28 = DbhP_7,38.28 //
 
 kuraṇḍale trisandhyā syānmākoṭe mukuṭeśvarī /  
-maṇḍaleśe śāṇḍakī syātkālī kālañjare punaḥ // Dg_8.29 = DbhP_7,38.29 //
+maṇḍaleśe śāṇḍakī syātkālī kālañjare punaḥ // 8.29 = DbhP_7,38.29 //
 
 śaṅkukarṇe dhvaniḥ proktā sthūlā syātsthūlakeśvare /  
-jñānināṃ hṛdayāmbhoje hṛllekhā parameśvarī // Dg_8.30 = DbhP_7,38.30 //
+jñānināṃ hṛdayāmbhoje hṛllekhā parameśvarī // 8.30 = DbhP_7,38.30 //
 
 proktānīmāni sthānāni devyāḥ priyatamāni ca /  
-tattatkṣetrasya māhātmyaṃ śrutvā pūrvaṃ nagottama // Dg_8.31 = DbhP_7,38.31 //
+tattatkṣetrasya māhātmyaṃ śrutvā pūrvaṃ nagottama // 8.31 = DbhP_7,38.31 //
 
 taduktena vidhānena paścāddevīṃ prapūjayet /  
-athavā sarvakṣetrāṇi kāśyāṃ santi nagottama // Dg_8.32 = DbhP_7,38.32 //
+athavā sarvakṣetrāṇi kāśyāṃ santi nagottama // 8.32 = DbhP_7,38.32 //
 
 tatra nityaṃ vasennityaṃ devībhaktiparāyaṇaḥ /  
-tāni sthānāni sampaśyañjapandevīṃ nirantaram // Dg_8.33 = DbhP_7,38.33 //
+tāni sthānāni sampaśyañjapandevīṃ nirantaram // 8.33 = DbhP_7,38.33 //
 
 dhyāyaṃstaccaraṇāmbhojaṃ mukto bhavati bandhanāt /  
-imāni devīnāmāni prātarutthāya yaḥ paṭhet // Dg_8.34 = DbhP_7,38.34 //
+imāni devīnāmāni prātarutthāya yaḥ paṭhet // 8.34 = DbhP_7,38.34 //
 
 bhasmībhavanti pāpāni tatkṣaṇānnaga satvaram /  
-śrāddhakāle paṭhedetānyamalāni dvijāgrataḥ // Dg_8.35 = DbhP_7,38.35 //
+śrāddhakāle paṭhedetānyamalāni dvijāgrataḥ // 8.35 = DbhP_7,38.35 //
 
 muktāstatpitaraḥ sarve prayānti paramāṃ gatim /  
-adhunā kathayiṣyāmi vratāni tava suvrata // Dg_8.36 = DbhP_7,38.36 //
+adhunā kathayiṣyāmi vratāni tava suvrata // 8.36 = DbhP_7,38.36 //
 
 nārībhiśca naraiścaiva kartavyāni prayatnataḥ /  
-vratamanantatṛtīyākhyaṃ rasakalyāṇinīvratam // Dg_8.37 = DbhP_7,38.37 //
+vratamanantatṛtīyākhyaṃ rasakalyāṇinīvratam // 8.37 = DbhP_7,38.37 //
 
 ārdrānandakaraṃ nāmnā tṛtīyāyā vratam ca yat /  
-śukravāravrataṃ caiva tathā kṛṣṇacaturdaśī // Dg_8.38 = DbhP_7,38.38 //
+śukravāravrataṃ caiva tathā kṛṣṇacaturdaśī // 8.38 = DbhP_7,38.38 //
 
 bhaumavāravrataṃ caiva pradoṣavratameva ca /  
-yatra devo mahādevo devīṃ saṃsthāpya viṣṭare // Dg_8.39 = DbhP_7,38.39 //
+yatra devo mahādevo devīṃ saṃsthāpya viṣṭare // 8.39 = DbhP_7,38.39 //
 
 nṛtyaṃ karoti purataḥ sārdhaṃ devairniśāmukhe /  
-tatropoṣya rajanyādau pradoṣe pūjayecchivām // Dg_8.40 = DbhP_7,38.40 //
+tatropoṣya rajanyādau pradoṣe pūjayecchivām // 8.40 = DbhP_7,38.40 //
 
 pratipakṣaṃ viśeṣeṇa taddevīprītikārakam /  
-somavāravrataṃ caiva mamātipriyakṛnnaga // Dg_8.41 = DbhP_7,38.41 //
+somavāravrataṃ caiva mamātipriyakṛnnaga // 8.41 = DbhP_7,38.41 //
 
 tatrāpi devīṃ sampūjya rātrau bhojanamācaret /  
-navarātradvayaṃ caiva vrataṃ prītikaraṃ // Dg_8.42 = DbhP_7,38.42 //
+navarātradvayaṃ caiva vrataṃ prītikaraṃ // 8.42 = DbhP_7,38.42 //
 
 evamanyānyapi vibho nityanaimittikāni ca /  
-vratāni kurute yo vai matprītyarthaṃ vimatsaraḥ // Dg_8.43 = DbhP_7,38.43 //
+vratāni kurute yo vai matprītyarthaṃ vimatsaraḥ // 8.43 = DbhP_7,38.43 //
 
 prāpnoti mama sāyujyaṃ sa me bhaktaḥ sa me priyaḥ /  
-utsavānapi kurvīt dolotsavasukhānvibho // Dg_8.44 = DbhP_7,38.44 //
+utsavānapi kurvīt dolotsavasukhānvibho // 8.44 = DbhP_7,38.44 //
 
 śayanotsavaṃ yathā kuryāttathā jāgaraṇotsavam /  
-rathotsavaṃ ca me kuryāddamanotsavameva ca // Dg_8.45 = DbhP_7,38.45 //
+rathotsavaṃ ca me kuryāddamanotsavameva ca // 8.45 = DbhP_7,38.45 //
 
 pavitrotsavamevāpi śrāvaṇo prītikārakam /  
-mama bhaktaḥ sadā kuryādevamanyānmahotsavān // Dg_8.46 = DbhP_7,38.46 //
+mama bhaktaḥ sadā kuryādevamanyānmahotsavān // 8.46 = DbhP_7,38.46 //
 
 madbhaktānbhojayetprītyā tathā caiva suvāsinīḥ /  
-kumārīrbaṭukāṃścāpi madbuddhyā tadgatāntaraḥ // Dg_8.47 = DbhP_7,38.47 //
+kumārīrbaṭukāṃścāpi madbuddhyā tadgatāntaraḥ // 8.47 = DbhP_7,38.47 //
 
 vittaśāṭhyena rahito yajedetānsumādibhiḥ /  
-ya evaṃ kurute bhaktyā prativarṣamatandritaḥ // Dg_8.48 = DbhP_7,38.48 //
+ya evaṃ kurute bhaktyā prativarṣamatandritaḥ // 8.48 = DbhP_7,38.48 //
 
 sa dhanyaḥ kṛtakṛtyo 'sau matprīteḥ pātramañjasā /  
-sarvamuktaṃ samāsena mama prītipradāyakam // Dg_8.49 = DbhP_7,38.49 //
+sarvamuktaṃ samāsena mama prītipradāyakam // 8.49 = DbhP_7,38.49 //
 
-nāśiṣyāya pradātavyaṃ nābaktāya kadācana // Dg_8.50 = DbhP_7,38.50 //
-iti devīgītāyāmaṣṭamo 'dhyāya -
+nāśiṣyāya pradātavyaṃ nābaktāya kadācana // 8.50 = DbhP_7,38.50 //
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāmaṣṭatriṃśo 'dhyāyaḥ
+iti devīgītāyāmaṣṭamo 'dhyāya - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāmaṣṭatriṃśo 'dhyāyaḥ
 
-navamo 'dhyāyaḥ
-
-saptamaḥ skandhaḥ
-
-athaikonacatvāriṃśo 'dhyāyaḥ
+navamo 'dhyāyaḥ saptamaḥ skandhaḥ athaikonacatvāriṃśo 'dhyāyaḥ
 
 himālaya uvāca
 
 devadevi maheśāni karuṇāsāgare 'mbike /  
-brūhi pūjāvidhiṃ samyagyathāvadadhunā nijam // Dg_9.1 = DbhP_7,39.1 //
+brūhi pūjāvidhiṃ samyagyathāvadadhunā nijam // 9.1 = DbhP_7,39.1 //
 
 śrīdevyuvāca
 
 vakṣye pūjāvidhiṃ rājannambikāyā yathā priyam /  
-atyantaśraddhayā sārdhaṃ śṛṇu parvatapuṅgava // Dg_9.2 = DbhP_7,39.2 //
+atyantaśraddhayā sārdhaṃ śṛṇu parvatapuṅgava // 9.2 = DbhP_7,39.2 //
 
 dvividhā mama pūjā syād vāhyā cābhyantarāpi ca /  
-bāhyāpi dvividhā proktā vaidikī tāntrikī tathā // Dg_9.3 = DbhP_7,39.3 //
+bāhyāpi dvividhā proktā vaidikī tāntrikī tathā // 9.3 = DbhP_7,39.3 //
 
 vaidikyar cāpi dvividhā mūrtibhedena bhūdhara /  
-vaidikī vaidikaiḥ kāryā vedadīkṣāsamanvitaiḥ // Dg_9.4 = DbhP_7,39.4 //
+vaidikī vaidikaiḥ kāryā vedadīkṣāsamanvitaiḥ // 9.4 = DbhP_7,39.4 //
 
 tantroktadīkṣāvadbhistu tāntrikī saṃśritā bhavet /  
-itthaṃ pūjārahasyaṃ ca na jñātvā viparītakam // Dg_9.5 = DbhP_7,39.5 //
+itthaṃ pūjārahasyaṃ ca na jñātvā viparītakam // 9.5 = DbhP_7,39.5 //
 
 karoti yo naro mūḍhaḥ sa patatyeva sarvathā /  
-tatra yā vaidikī proktā prathamā tāṃ vadāmyaham // Dg_9.6 = DbhP_7,39.6 //
+tatra yā vaidikī proktā prathamā tāṃ vadāmyaham // 9.6 = DbhP_7,39.6 //
 
 yanme sākṣātparaṃ rūpaṃ dṛṣṭavānasi bhūdhara /  
-anantasīrṣanayanamanantacaraṇaṃ mahat // Dg_9.7 = DbhP_7,39.7 //
+anantasīrṣanayanamanantacaraṇaṃ mahat // 9.7 = DbhP_7,39.7 //
 
 sarvaśaktisamāyuktaṃ prerakaṃ yatparātparam /  
-tadeva pūjayennityaṃ nameddhyāyetsmaredapi // Dg_9.8 = DbhP_7,39.8 //
+tadeva pūjayennityaṃ nameddhyāyetsmaredapi // 9.8 = DbhP_7,39.8 //
 
 ityetatprathamārcāyāḥ svarūpaṃ kathitaṃ naga /  
-śāntaḥ samāhitamanā dambhāhaṅkāravarjitaḥ // Dg_9.9 = DbhP_7,39.9 //
+śāntaḥ samāhitamanā dambhāhaṅkāravarjitaḥ // 9.9 = DbhP_7,39.9 //
 
 tatparo bhava tadyājī tadeva śaraṇaṃ vraja /  
-tadeva cetasā paśya japa dhyāyasva sarvadā // Dg_9.10 = DbhP_7,39.10 //
+tadeva cetasā paśya japa dhyāyasva sarvadā // 9.10 = DbhP_7,39.10 //
 
 ananyayā premayuktabhaktyā madbhāvam āśritaḥ /  
-yajñairyaja tapodānairmāmeva paritoṣaya // Dg_9.11 = DbhP_7,39.11 //
+yajñairyaja tapodānairmāmeva paritoṣaya // 9.11 = DbhP_7,39.11 //
 
 itthaṃ mamānugrahato mokṣyase bhavabandhanāt /  
-matparā ye madāsaktacittā bhaktavarā matāḥ // Dg_9.12 = DbhP_7,39.12 //
+matparā ye madāsaktacittā bhaktavarā matāḥ // 9.12 = DbhP_7,39.12 //
 
 pratijāne bhavādasmāduddharāmyacireṇa tu /  
-dhyānena karmayuktena bhaktijñānena vā punaḥ // Dg_9.13 = DbhP_7,39.13 //
+dhyānena karmayuktena bhaktijñānena vā punaḥ // 9.13 = DbhP_7,39.13 //
 
 prāpyāhaṃ sarvathā rājanna tu kevalakarmabhiḥ /  
-dharmātsañjāyate bhaktirbhaktyā sañjāyate param // Dg_9.14 = DbhP_7,39.14 //
+dharmātsañjāyate bhaktirbhaktyā sañjāyate param // 9.14 = DbhP_7,39.14 //
 
 śrutismṛtibhyāmuditaṃ yatsa dharmaḥ prakīrtitaḥ /  
-anyaśāstreṇa yaḥ prokto dharmābhāsaḥ sa ucyate // Dg_9.15 = DbhP_7,39.15 //
+anyaśāstreṇa yaḥ prokto dharmābhāsaḥ sa ucyate // 9.15 = DbhP_7,39.15 //
 
 sarvajñātsarvaśakteśca matto vedaḥ samutthitaḥ /  
-ajñānasya mamābhāvādapramāṇā na ca śrutiḥ // Dg_9.16 = DbhP_7,39.16 //
+ajñānasya mamābhāvādapramāṇā na ca śrutiḥ // 9.16 = DbhP_7,39.16 //
 
 smṛtayaśca śruterarthaṃ gṛhītvaiva ca nirgatāḥ /  
-manvādīnāṃ śrutīnāṃ ca tataḥ prāmāṇyamiṣyate // Dg_9.17 = DbhP_7,39.17 //
+manvādīnāṃ śrutīnāṃ ca tataḥ prāmāṇyamiṣyate // 9.17 = DbhP_7,39.17 //
 
 kvacitkadācittantrārthakaṭākṣeṇa paroditam /  
-dharmaṃ vadanti soṃśastu naivagrāhyo 'sti vaidikaiḥ // Dg_9.18 = DbhP_7,39.18 //
+dharmaṃ vadanti soṃśastu naivagrāhyo 'sti vaidikaiḥ // 9.18 = DbhP_7,39.18 //
 
 anyeṣāṃ śāstrakartṛṇāmajñānaprabhavatvataḥ /  
-ajñānadoṣaduṣṭatvāttadukterna pramāṇatā // Dg_9.19 = DbhP_7,39.19 //
+ajñānadoṣaduṣṭatvāttadukterna pramāṇatā // 9.19 = DbhP_7,39.19 //
 
 tasmānmumukṣurdharmārthaṃ sarvathā vedamāśrayet /  
-rājājñā ca yathā loke hanyate na kadācana // Dg_9.20 = DbhP_7,39.20 //
+rājājñā ca yathā loke hanyate na kadācana // 9.20 = DbhP_7,39.20 //
 
 sarveśānyā mamājñā sā śrutistyājyā kathaṃ nṛbhiḥ /  
-madājñārakṣaṇārthaṃ tu brahmakṣatriyajātayaḥ // Dg_9.21 = DbhP_7,39.21 //
+madājñārakṣaṇārthaṃ tu brahmakṣatriyajātayaḥ // 9.21 = DbhP_7,39.21 //
 
 mayā sṛṣṭāstato jñeyaṃ rahasyaṃ me śrutervacaḥ /  
-yadā yadā hi dharmasya glānirbhavati bhūdhara // Dg_9.22 = DbhP_7,39.22 //
+yadā yadā hi dharmasya glānirbhavati bhūdhara // 9.22 = DbhP_7,39.22 //
 
 abhyutthānamadharmasya tadā veṣānbibharmyaham /  
-devadaityavibhāgaścāpyata evābhavannṛpa // Dg_9.23 = DbhP_7,39.23 //
+devadaityavibhāgaścāpyata evābhavannṛpa // 9.23 = DbhP_7,39.23 //
 
 ye na kurvanti taddharmaṃ tacchikṣārthaṃ mayā sadā /  
-sampāditāstu narakāstrāso yacchravaṇādbhavet // Dg_9.24 = DbhP_7,39.24 //
+sampāditāstu narakāstrāso yacchravaṇādbhavet // 9.24 = DbhP_7,39.24 //
 
 yo vedadharmam ujjhitya dharmamanyaṃ samāśrayet /  
-rājā pravāsayeddeśānnijādetānadharmiṇaḥ // Dg_9.25 = DbhP_7,39.25 //
+rājā pravāsayeddeśānnijādetānadharmiṇaḥ // 9.25 = DbhP_7,39.25 //
 
 brāhmaṇairna ca sambhāṣyāḥ paṅktigrāhyā na ca dvijaiḥ /  
-anyāni yāni śāstrāṇi loke 'sminvividhāni ca // Dg_9.26 = DbhP_7,39.26 //
+anyāni yāni śāstrāṇi loke 'sminvividhāni ca // 9.26 = DbhP_7,39.26 //
 
 śrutismṛtiviruddhāni tāmasānyeva sarvaśaḥ /  
-vāmaṃ kāpālakaṃ caiva kaulakaṃ bhairavāgamaḥ // Dg_9.27 = DbhP_7,39.27 //
+vāmaṃ kāpālakaṃ caiva kaulakaṃ bhairavāgamaḥ // 9.27 = DbhP_7,39.27 //
 
 śivena mohanārthāya praṇīto nānyahetukaḥ /  
-dakṣaśāpādbhṛgoḥ śāpāddadhīcasya ca śāpataḥ // Dg_9.28 = DbhP_7,39.28 //
+dakṣaśāpādbhṛgoḥ śāpāddadhīcasya ca śāpataḥ // 9.28 = DbhP_7,39.28 //
 
 dagdhā ye brāhmaṇavarā vedamārgabahiṣkṛtāḥ /  
-teṣāmuddharaṇārthāya sopānakramataḥ sadā // Dg_9.29 = DbhP_7,39.29 //
+teṣāmuddharaṇārthāya sopānakramataḥ sadā // 9.29 = DbhP_7,39.29 //
 
 śaivāśca vaiṣṇavāśścaiva saurāḥ śāktāstathaiva ca /  
-gāṇapatyā āgamāśca praṇītāḥ śaṅkareṇa tu // Dg_9.30 = DbhP_7,39.30 //
+gāṇapatyā āgamāśca praṇītāḥ śaṅkareṇa tu // 9.30 = DbhP_7,39.30 //
 
 tatra vedāviruddhāṃśo 'pyukta eva kvacitkvacit /  
-vaidikaistadgrahe deṣo na bhavatyeva karhicit // Dg_9.31 = DbhP_7,39.31 //
+vaidikaistadgrahe deṣo na bhavatyeva karhicit // 9.31 = DbhP_7,39.31 //
 
 sarvathā vedabhinnārthe nādhikārī dvijo bhavet /  
-vedādhikārahīnastu bhavettatrādhikāravān // Dg_9.32 = DbhP_7,39.32 //
+vedādhikārahīnastu bhavettatrādhikāravān // 9.32 = DbhP_7,39.32 //
 
 tasmātsarvaprayatnena vaidiko vedamāśrayet /  
-dharmeṇa sahitaṃ jñānaṃ paraṃ brahma prakāśayet // Dg_9.33 = DbhP_7,39.33 //
+dharmeṇa sahitaṃ jñānaṃ paraṃ brahma prakāśayet // 9.33 = DbhP_7,39.33 //
 
 sarvaiṣaṇāḥ parityajya māmeva śaraṇaṃ gatāḥ /  
-sarvabhūtadayāvanto mānāhaṅkāravarjitāḥ // Dg_9.34 = DbhP_7,39.34 //
+sarvabhūtadayāvanto mānāhaṅkāravarjitāḥ // 9.34 = DbhP_7,39.34 //
 
 maccittā madgataprāṇā matsthānakathane ratāḥ /  
-saṃnyāsino vanasthāśca gṛhasthā brahmacāriṇaḥ // Dg_9.35 = DbhP_7,39.35 //
+saṃnyāsino vanasthāśca gṛhasthā brahmacāriṇaḥ // 9.35 = DbhP_7,39.35 //
 
 upāsante sadā bhaktyā yogamaiśvarasañjñitam /  
-teṣāṃ nityāviyuktānāmahamajñānajaṃ tamaḥ // Dg_9.36 = DbhP_7,39.36 //
+teṣāṃ nityāviyuktānāmahamajñānajaṃ tamaḥ // 9.36 = DbhP_7,39.36 //
 
 jñānasūryaprakāśena nāśayāmi na saṃśayaḥ /  
-itthaṃ vaidikapūjāyāḥ prathamāyā nagādhipa // Dg_9.37 = DbhP_7,39.37 //
+itthaṃ vaidikapūjāyāḥ prathamāyā nagādhipa // 9.37 = DbhP_7,39.37 //
 
 svarūpamuktaṃ samkṣepād dvitīyāyā atho bruve /  
-mūrtau vā sthaṇḍile vāpi tathā sūryendumaṇḍale // Dg_9.38 = DbhP_7,39.38 //
+mūrtau vā sthaṇḍile vāpi tathā sūryendumaṇḍale // 9.38 = DbhP_7,39.38 //
 
 jale 'thavā bāṇaliṅge yantre vāpi mahāpaṭe /  
-tathā śrīhṛdayāmbhoje dhyātvā devīṃ parātparām // Dg_9.39 = DbhP_7,39.39 //
+tathā śrīhṛdayāmbhoje dhyātvā devīṃ parātparām // 9.39 = DbhP_7,39.39 //
 
 saguṇāṃ karuṇāpūrṇāṃ taruṇīmaruṇāruṇām /  
-saundaryasārasīmāntāṃ sarvāvayavasundarām // Dg_9.40 = DbhP_7,39.40 //
+saundaryasārasīmāntāṃ sarvāvayavasundarām // 9.40 = DbhP_7,39.40 //
 
 śṛṅgārarasasampūrṇāṃ sadā bhaktārtikātarām /  
-prasādasumukhīmambāṃ candrakhaṇḍaśikhaṇḍinīm // Dg_9.41 = DbhP_7,39.41 //
+prasādasumukhīmambāṃ candrakhaṇḍaśikhaṇḍinīm // 9.41 = DbhP_7,39.41 //
 
 pāśāṅkuśavarābhītidharāmānandarūpiṇīm /  
-pūjayedupacāraiśca yathāvittānusārataḥ // Dg_9.42 = DbhP_7,39.42 //
+pūjayedupacāraiśca yathāvittānusārataḥ // 9.42 = DbhP_7,39.42 //
 
 yāvadāntarapūjāyāmadhikāro bhavenna hi /  
-tāvadbāhyāmimāṃ pūjāṃ śrayejjāte tu tāṃ tyajet // Dg_9.43 = DbhP_7,39.43 //
+tāvadbāhyāmimāṃ pūjāṃ śrayejjāte tu tāṃ tyajet // 9.43 = DbhP_7,39.43 //
 
 ābhyantarā tu yā pūjā sā tu saṃvillayaḥ smṛtaḥ /  
-saṃvideva paraṃ rūpamupādhirahitaṃ mama // Dg_9.44 = DbhP_7,39.44 //
+saṃvideva paraṃ rūpamupādhirahitaṃ mama // 9.44 = DbhP_7,39.44 //
 
 ataḥ saṃvidi madrūpe cetaḥ sthāpyaṃ nirāśrayam /  
-saṃvidrūpātiriktaṃ tu mithyā māyāmayaṃ jagat // Dg_9.45 = DbhP_7,39.45 //
+saṃvidrūpātiriktaṃ tu mithyā māyāmayaṃ jagat // 9.45 = DbhP_7,39.45 //
 
 ataḥ saṃsāranāśāya sākṣiṇīmātmarūpiṇīm /  
-bhāvayennirmanaskena yogayuktena cetasā // Dg_9.46 = DbhP_7,39.46 //
+bhāvayennirmanaskena yogayuktena cetasā // 9.46 = DbhP_7,39.46 //
 
 ataḥ paraṃ bāhyapūjāvistāraḥ kathyate mayā /  
-sāvadhānena manasā śṛṇu parvatasattama // Dg_9.47 = DbhP_7,39.47 //
+sāvadhānena manasā śṛṇu parvatasattama // 9.47 = DbhP_7,39.47 //
 
-iti devīgītāyāṃ navamo 'dhyāyaḥ -
+iti devīgītāyāṃ navamo 'dhyāyaḥ - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāmekonacatvāriṃśo 'dhyāyaḥ
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāmekonacatvāriṃśo 'dhyāyaḥ
-
-daśamo 'dhyāyaḥ
-
-saptamaḥ skandhaḥ
-
-atha catvāriṃśo 'dhyāyaḥ
+daśamo 'dhyāyaḥ saptamaḥ skandhaḥ atha catvāriṃśo 'dhyāyaḥ
 
 śrī devyuvāca
 
 prātarutthāya śirasi saṃsmaretpadmamujjvalam /  
-karpūrābhaṃ smarettatra śrīguruṃ nijarūpiṇam // Dg_10.1 = DbhP_7,40.1 //
+karpūrābhaṃ smarettatra śrīguruṃ nijarūpiṇam // 10.1 = DbhP_7,40.1 //
 
 suprasann aṃ lasadbhūṣābhūṣitaṃ śaktisaṃyutam /  
-namaskṛtya tato devīṃ kuṇḍalīṃ saṃsmaredbudhaḥ // Dg_10.2 = DbhP_7,40.2 //
+namaskṛtya tato devīṃ kuṇḍalīṃ saṃsmaredbudhaḥ // 10.2 = DbhP_7,40.2 //
 
 prakāśamānāṃ prathame prayāṇe pratiprayāṇe 'pyamṛtāyamānām /  
-antaḥ padavyāmanusañcarantīmānandarūpāmabalāṃ prapadye // Dg_10.3 = DbhP_7,40.3 //
+antaḥ padavyāmanusañcarantīmānandarūpāmabalāṃ prapadye // 10.3 = DbhP_7,40.3 //
 
 dhyātvaivaṃ tacchikhāmadhye saccidānandarūpiṇīm /  
-māṃ dhyāyedatha śaucāditriyāḥ sarvāḥ samāpayet // Dg_10.4 = DbhP_7,40.4 //
+māṃ dhyāyedatha śaucāditriyāḥ sarvāḥ samāpayet // 10.4 = DbhP_7,40.4 //
 
 agnihotraṃ tato hūtvā matprītyarthaṃ dvijottamaḥ /  
-homānte svāsane sthitvā pūjāsaṅkalpamācaret // Dg_10.5 = DbhP_7,40.5 //
+homānte svāsane sthitvā pūjāsaṅkalpamācaret // 10.5 = DbhP_7,40.5 //
 
 bhūtaśuddhiṃ purā kṛtvā mātṛkānyāsameva ca /  
-hṛllekhāmātṛkānyāsaṃ nityameva samācaret // Dg_10.6 = DbhP_7,40.6 //
+hṛllekhāmātṛkānyāsaṃ nityameva samācaret // 10.6 = DbhP_7,40.6 //
 
 mūlādhāre hakāraṃ ca hṛdaye ca rakārakam /  
-bhrūmadhye tadvadīkāraṃ hrīṅkāraṃ mastake nyaset // Dg_10.7 = DbhP_7,40.7 //
+bhrūmadhye tadvadīkāraṃ hrīṅkāraṃ mastake nyaset // 10.7 = DbhP_7,40.7 //
 
 tattanmantroditānanyānnyāsānsarvānsamācaret /  
-kalpayetsvātmano dehe pīṭhaṃ dharmādibhiḥ punaḥ // Dg_10.8 = DbhP_7,40.8 //
+kalpayetsvātmano dehe pīṭhaṃ dharmādibhiḥ punaḥ // 10.8 = DbhP_7,40.8 //
 
 tato dhyāyenmahādevīṃ prāṇāyāmairvijṛmbhite /  
-hṛdambhoje mama sthāne pañcapretāsane budhaḥ // Dg_10.9 = DbhP_7,40.9 //
+hṛdambhoje mama sthāne pañcapretāsane budhaḥ // 10.9 = DbhP_7,40.9 //
 
 brahmā viṣṇuśca rudraśca īśvaraśca sadāśivaḥ /  
-ete pañca mahāpretāḥ pādamūle mama sthitāḥ // Dg_10.10 = DbhP_7,40.10 //
+ete pañca mahāpretāḥ pādamūle mama sthitāḥ // 10.10 = DbhP_7,40.10 //
 
 pañcabhūtātmakā hyete pañcāvasthātmakā api /  
-ahaṃ tvavyaktacidrūpā tadatītāsti sarvathā // Dg_10.11 = DbhP_7,40.11 //
+ahaṃ tvavyaktacidrūpā tadatītāsti sarvathā // 10.11 = DbhP_7,40.11 //
 
 tato viṣṭaratāṃ yātāḥ śaktitantreṣu sarvadā /  
-dhyātvaivaṃ mānasairbhogaiḥ pūjayenmāṃ japedapi // Dg_10.12 = DbhP_7,40.12 //
+dhyātvaivaṃ mānasairbhogaiḥ pūjayenmāṃ japedapi // 10.12 = DbhP_7,40.12 //
 
 japaṃ samarpya śrīdevyai tato 'rghyasthāpanaṃ caret /  
-pātrāsādanakaṃ kṛtvā pūjādravyāṇi śodhayet // Dg_10.13 = DbhP_7,40.13 //
+pātrāsādanakaṃ kṛtvā pūjādravyāṇi śodhayet // 10.13 = DbhP_7,40.13 //
 
 jalena tena manunā cāstramantreṇa deśikaḥ /  
-digbandhaṃ ca purā kṛtvā gurūn natvā tataḥ param // Dg_10.14 = DbhP_7,40.14 //
+digbandhaṃ ca purā kṛtvā gurūn natvā tataḥ param // 10.14 = DbhP_7,40.14 //
 
 tadanujñāṃ samādāya bāhyapīṭhe tataḥ param /  
-hṛdisthāṃ bhavitāṃ mūrtiṃ mama divyāṃ manoharām // Dg_10.15 = DbhP_7,40.15 //
+hṛdisthāṃ bhavitāṃ mūrtiṃ mama divyāṃ manoharām // 10.15 = DbhP_7,40.15 //
 
 āvāhayettataḥ pīṭhe prāṇasthāpanavidyayā /  
-asanāvāhane cārghyaṃ pādyādyācamanaṃ tathā // Dg_10.16 = DbhP_7,40.16 //
+asanāvāhane cārghyaṃ pādyādyācamanaṃ tathā // 10.16 = DbhP_7,40.16 //
 
 snānaṃ vāsodvayaṃ caiva bhūṣaṇāni ca sarvaśaḥ /  
-gandhapuṣpaṃ yathāyogyaṃ dattvā devyai svabhaktitaḥ // Dg_10.17 = DbhP_7,40.17 //
+gandhapuṣpaṃ yathāyogyaṃ dattvā devyai svabhaktitaḥ // 10.17 = DbhP_7,40.17 //
 
 yantrasthānāmāvṛtīnīṃ pūjanaṃ samyagācaret /  
-prativāramaśaktānāṃ śukravāro niyamyate // Dg_10.18 = DbhP_7,40.18 //
+prativāramaśaktānāṃ śukravāro niyamyate // 10.18 = DbhP_7,40.18 //
 
 mūladevīprabhārūpāḥ smartavyā aṅgadevatāḥ /  
-tatprabhāpaṭalavyāptaṃ trailokyaṃ ca vicintayet // Dg_10.19 = DbhP_7,40.19 //
+tatprabhāpaṭalavyāptaṃ trailokyaṃ ca vicintayet // 10.19 = DbhP_7,40.19 //
 
 punarāvṛttisahitāṃ mūladevīṃ ca pūjayet /  
-gandhādibhiḥ sugandhaistu tathā puṣpaiḥ suvāsitaiḥ // Dg_10.20 = DbhP_7,40.20 //
+gandhādibhiḥ sugandhaistu tathā puṣpaiḥ suvāsitaiḥ // 10.20 = DbhP_7,40.20 //
 
 naivedyaistarpaṇaiścaiva tāmbūlairdakṣiṇādibhiḥ /  
-toṣayenmāṃ tvatkṛtena nāmnāṃ sāhasrakeṇa ca // Dg_10.21 = DbhP_7,40.21 //
+toṣayenmāṃ tvatkṛtena nāmnāṃ sāhasrakeṇa ca // 10.21 = DbhP_7,40.21 //
 
 kavacena ca sūktenāhaṃ rudrebhiriti prabho /  
-devyatharvaśiromantrairhṛllekhopaniṣadbhavaiḥ // Dg_10.22 = DbhP_7,40.22 //
+devyatharvaśiromantrairhṛllekhopaniṣadbhavaiḥ // 10.22 = DbhP_7,40.22 //
 
 mahāvidyāmahāmantraistoṣayenmāṃ muhurmuhuḥ /  
-kṣamāpayejjagaddhātrīṃ premārdrahṛdayo naraḥ // Dg_10.23 = DbhP_7,40.23 //
+kṣamāpayejjagaddhātrīṃ premārdrahṛdayo naraḥ // 10.23 = DbhP_7,40.23 //
 
 pulakāṅkitasarvāṅgairbāṣparuddhākṣiniḥsvanaḥ /  
-nṛtyagītādighoṣeṇa toṣayenmāṃ muhurmuhuḥ // Dg_10.24 = DbhP_7,40.24 //
+nṛtyagītādighoṣeṇa toṣayenmāṃ muhurmuhuḥ // 10.24 = DbhP_7,40.24 //
 
 vedapārāyanaiścaiva purāṇaiḥ sakalairapi /  
-pratipādyā yato 'haṃ vai tasmāttaistoṣayettu mām // Dg_10.25 = DbhP_7,40.25 //
+pratipādyā yato 'haṃ vai tasmāttaistoṣayettu mām // 10.25 = DbhP_7,40.25 //
 
 nijaṃ sarvasvamapi me sadehaṃ nityaśo 'rpayet /  
-nityahomaṃ tataḥ kuryādbrāhmaṇāṃśca suvāsinīḥ // Dg_10.26 = DbhP_7,40.26 //
+nityahomaṃ tataḥ kuryādbrāhmaṇāṃśca suvāsinīḥ // 10.26 = DbhP_7,40.26 //
 
 baṭukānpāmarānanyāndevībuddhyā tu bhojayet /  
-natvā punaḥ svahṛdaye vyutkrameṇa visarjayet // Dg_10.27 = DbhP_7,40.27 //
+natvā punaḥ svahṛdaye vyutkrameṇa visarjayet // 10.27 = DbhP_7,40.27 //
 
 sarvaṃ hṛllekhayā kuryāt pūjanaṃ mama subrata /  
-hṛllekhā sarvamantrāṇāṃ nāyikā paramā smṛtā // Dg_10.28 = DbhP_7,40.28 //
+hṛllekhā sarvamantrāṇāṃ nāyikā paramā smṛtā // 10.28 = DbhP_7,40.28 //
 
 hṛllekhādarpaṇe nityamahaṃ tatpratibimbitā /  
-tasmād hṛllekhayā dattaṃ sarvamantraiḥ samarpitam // Dg_10.29 = DbhP_7,40.29 //
+tasmād hṛllekhayā dattaṃ sarvamantraiḥ samarpitam // 10.29 = DbhP_7,40.29 //
 
 guruṃ sampūjya bhūṣādyaiḥ kṛtakṛtyatvamāvahet /  
-ya evaṃ pūjayeddevīṃ śrīmadbhuvanasundarīm // Dg_10.30 = DbhP_7,40.30 //
+ya evaṃ pūjayeddevīṃ śrīmadbhuvanasundarīm // 10.30 = DbhP_7,40.30 //
 
 na tasya durlabhaṃ kiñcit kadācit kvacidasti hi /  
-dehānte tu maṇidvīpaṃ mama yātyeva sarvathā // Dg_10.31 = DbhP_7,40.31 //
+dehānte tu maṇidvīpaṃ mama yātyeva sarvathā // 10.31 = DbhP_7,40.31 //
 
 jñeyo devīsvarūpo 'sau devā nityaṃ namanti tam /  
-iti te kathitaṃ rājan mahādevyāḥ prapūjanam // Dg_10.32 = DbhP_7,40.32 //
+iti te kathitaṃ rājan mahādevyāḥ prapūjanam // 10.32 = DbhP_7,40.32 //
 
 vimṛśyaitadaśeṣeṇāpyadhikārānurūpataḥ /  
-kuru me pūjanaṃ tena kṛtārthastvaṃ baviṣyasi // Dg_10.33 = DbhP_7,40.33 //
+kuru me pūjanaṃ tena kṛtārthastvaṃ baviṣyasi // 10.33 = DbhP_7,40.33 //
 
 idaṃ tu gītāśāstraṃ me nāśiṣyāya vadet kvacit /  
-nābhaktāya pradātavyaṃ na dhūrtāya ca durhṛde // Dg_10.34 = DbhP_7,40.34 //
+nābhaktāya pradātavyaṃ na dhūrtāya ca durhṛde // 10.34 = DbhP_7,40.34 //
 
 etatprakāśanaṃ māturuddhāṭanamurojayoḥ /  
-tasmādavaśyaṃ yatnena gopanīyamidaṃ sadā // Dg_10.35 = DbhP_7,40.35 //
+tasmādavaśyaṃ yatnena gopanīyamidaṃ sadā // 10.35 = DbhP_7,40.35 //
 
 deyaṃ bhaktāya śiṣyāya jyeṣṭhaputrāya caiva hi /  
-suśīlāya suveṣāya devībhaktiyutāya ca // Dg_10.36 = DbhP_7,40.36 //
+suśīlāya suveṣāya devībhaktiyutāya ca // 10.36 = DbhP_7,40.36 //
 
 śrāddhakāle paṭhedetad brāhmaṇānām samīpataḥ /  
-tṛptāstatpitaraḥ sarve prayānti paramaṃ padam // Dg_10.37 = DbhP_7,40.37 //
+tṛptāstatpitaraḥ sarve prayānti paramaṃ padam // 10.37 = DbhP_7,40.37 //
 
 vyāsa uvāca
 
 ityuktvā sā bhagavatī tatraivāntaradhīyata /  
-devāśca muditāḥ sarve devīdarśanato 'bhavan // Dg_10.38 = DbhP_7,40.38 //
+devāśca muditāḥ sarve devīdarśanato 'bhavan // 10.38 = DbhP_7,40.38 //
 
 tato himālaye jajñe devī haimavatī tu sā /  
-yā gaurīti prasiddhāsīddattā sā śaṅkarāya ca // Dg_10.39 = DbhP_7,40.39 //
+yā gaurīti prasiddhāsīddattā sā śaṅkarāya ca // 10.39 = DbhP_7,40.39 //
 
 tataḥ skandaḥ samudbhūtastārakastena pātitaḥ /  
-samudramanthane pūrvaṃ ratnānyāsurnarādhipa // Dg_10.40 = DbhP_7,40.40 //
+samudramanthane pūrvaṃ ratnānyāsurnarādhipa // 10.40 = DbhP_7,40.40 //
 
 tatra devaiḥ stutā devī lakṣmīprāptyarthamādarāt /  
-teṣāmanugrahārthāya nirgatā tu ramā tataḥ // Dg_10.41 = DbhP_7,40.41 //
+teṣāmanugrahārthāya nirgatā tu ramā tataḥ // 10.41 = DbhP_7,40.41 //
 
 vaikuṇṭhāya surairdattā tena tasya śamo 'bhavat /  
-iti te kathitaṃ rājan devīmāhātmyamuttamam // Dg_10.42 = DbhP_7,40.42 //
+iti te kathitaṃ rājan devīmāhātmyamuttamam // 10.42 = DbhP_7,40.42 //
 
 gaurīlakṣmyoḥ samudbhūtiviṣayaṃ sarvakāmadam /  
-na vācyaṃ tvetadanyasmai rahasyaṃ kathitaṃ yataḥ // Dg_10.43 = DbhP_7,40.43 //
+na vācyaṃ tvetadanyasmai rahasyaṃ kathitaṃ yataḥ // 10.43 = DbhP_7,40.43 //
 
 gītā rahasyabhūteyaṃ gopanīyā prayatnataḥ /  
-sarvamuktaṃ smasena yatpṛṣṭaṃ tattvayānagha // Dg_10.44 = DbhP_7,40.44 //
+sarvamuktaṃ smasena yatpṛṣṭaṃ tattvayānagha // 10.44 = DbhP_7,40.44 //
 
-pavitraṃ pāvanaṃ divyaṃ kiṃ bhūyaḥ śrotumicchasi // Dg_10.45 = DbhP_7,40.45 //
-iti devīgītāyāṃ daśamo 'dhyāyaḥ devīgītā samāptā -
+pavitraṃ pāvanaṃ divyaṃ kiṃ bhūyaḥ śrotumicchasi // 10.45 = DbhP_7,40.45 //
 
-iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ catvāriṃśo 'dhyāyaḥ
+iti devīgītāyāṃ daśamo 'dhyāyaḥ devīgītā samāptā - iti śrīdevībhāgavate mahāpurāṇe saptamaskandhe devīgītāyāṃ catvāriṃśo 'dhyāyaḥ

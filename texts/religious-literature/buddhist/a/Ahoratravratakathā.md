@@ -3,19 +3,17 @@ title: Ahoratravratakathā
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_ahoratravratakathA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ahoratravratakathA.xml
-source_edition: R. Handurukande, Three Sanskrit Texts on Caitya Worship ḥ In Relation
-  to the Ahorātravrata, Tokyo 2000 (Studia Philologica Buddhica, Monograph Series,
-  16).
+source_edition: R. Handurukande, Three Sanskrit Texts on Caitya Worship ḥ In Relation to the Ahorātravrata, Tokyo 2000 (Studia Philologica Buddhica, Monograph Series, 16).
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -27,463 +25,453 @@ Ahorātravratakathā
 Oṃ namaḥ śrīdharmadhātave /
 
 ākāśanirmalo bhūto niṣprapañcaguṇāśrayaḥ /  
-pañcaskandhātmakaḥ śāntas tasmai stūpātmane namaḥ // Avk_1 //
+pañcaskandhātmakaḥ śāntas tasmai stūpātmane namaḥ // 1 //
 
 evaṃ mayā śrutam ekasmin samaye buddho bhagavāñ chrāvastyāṃ viharati sma jetavane 'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdham anekair devanāgayakṣagandharvāsuragaruḍakinnaramahoragaiḥ sthavirabhikṣuvītarāgasaṃghair bodhisattvaśatasahasraiḥ saṃbahulaiś ca śrāvakair daśabhir lokapālaiś caturmahārājakāyikair anekaiś caturvarṇakair manuṣyair anekaśatasahasraiḥ parivāraiḥ parivṛtaiḥ / tasmin sabhāmaṇḍale sarve dharmaśravaṇikā lokā bhagavantam abhivīkṣya caityavratakathām anudhyāyantaḥ samāsthitāḥ / atha khalu subhūtiḥ sthaviraḥ svāsanāt samutthāyaikāṃsam uttarāsaṅgaṃ kṛtvā triḥ pradakṣiṇīkṛtya savyajānubimbaṃ bhuvi sthāpya bhagavantaṃ praṇamyaitad avocat /
 
 ahorātravrataṃ nātha kasmin kāle pravartate /  
-tadvidhiṃ ca kathaṃ brūhi tat sarvaṃ jagatāṃ prabho // Avk_2 //
+tadvidhiṃ ca kathaṃ brūhi tat sarvaṃ jagatāṃ prabho // 2 //
 
 bhagavān āha /
 
 sādhu sādhu subhūte tvaṃ śṛṇu sattvānukampaka /  
-ahorātravrataṃ nityaṃ tadvidhiṃ kathitaṃ mayā // Avk_3 //
+ahorātravrataṃ nityaṃ tadvidhiṃ kathitaṃ mayā // 3 //
 
 āsīt pūrvavideheṣu nāmnā gandhavatī purī /  
-tasyāṃ rājā mahātejā indrapṛṣṭo mahāprabhuḥ // Avk_4 //
+tasyāṃ rājā mahātejā indrapṛṣṭo mahāprabhuḥ // 4 //
 
 so 'ntaḥpure sabhāṃ kṛtvā vasubandhuṃ jagadgurum /  
-praṇamya sahasotthāya papraccha vidhivan mudā // Avk_5 //
+praṇamya sahasotthāya papraccha vidhivan mudā // 5 //
 
 śrotum icchāmi tat sarvaṃ yad vratānāṃ samuttamam /  
-yasya puṇyaprabhāvena sattvā yānti sunirvṛtim // Avk_6 //
+yasya puṇyaprabhāvena sattvā yānti sunirvṛtim // 6 //
 
 tat sarvaṃ gadatāṃ dhīra sarvasattvānukampaka /  
-bhavatā cānupālyo 'yaṃ lokaś ca duṣkṛtākulaḥ // Avk_7 //
+bhavatā cānupālyo 'yaṃ lokaś ca duṣkṛtākulaḥ // 7 //
 
 vasubandhur uvāca /
 
 śṛṇu rājan mayā khyātaṃ vratānāṃ vratam uttamam /  
-ahorātravrataṃ pūrvaṃ vipaśyinā prabhāṣitam // Avk_8 //
+ahorātravrataṃ pūrvaṃ vipaśyinā prabhāṣitam // 8 //
 
 aśvinīpūrṇamāsyāṃ tu vrataṃ kuryād mahodayam /  
-caityaṃ saṃpūjayec chuddhaḥ ṣoḍaśair vidhibhis tathā // Avk_9 //
+caityaṃ saṃpūjayec chuddhaḥ ṣoḍaśair vidhibhis tathā // 9 //
 
 bhojanānte trayodaśyāṃ kuryād dantādiśodhanam /  
-caturdaśyāṃ viśeṣeṇa kṣurakarmāṇi kārayet // Avk_10 //
+caturdaśyāṃ viśeṣeṇa kṣurakarmāṇi kārayet // 10 //
 
 snānaṃ kṛtvā ca tīrtheṣu śucivastrāvṛtaḥ sudhīḥ /  
-madhyāhne pūjayec caityaṃ pradīpaṃ ca pradāpayet // Avk_11 //
+madhyāhne pūjayec caityaṃ pradīpaṃ ca pradāpayet // 11 //
 
 sūrye ṣaṣṭhagate bhāge prāśayec ca kṣīrodanam /  
-punar śaucādikaṃ kṛtvā dharmaṃ ca śruṇuyān mudā // Avk_12 //
+punar śaucādikaṃ kṛtvā dharmaṃ ca śruṇuyān mudā // 12 //
 
 pratyūṣe pūrṇamāsyāṃ tu snātvā vrataṃ samārabhet /  
-ādau bhūmitalaṃ śodhya dharmaśālāṃ prakārayet // Avk_13 //
+ādau bhūmitalaṃ śodhya dharmaśālāṃ prakārayet // 13 //
 
 gandhodakaiḥ suśītaiś ca caityapuṃgavaṃ snāpayet /  
-gokṣīraiḥ pañcaratnaiś ca śilābhasmābhilepayet // Avk_14 //
+gokṣīraiḥ pañcaratnaiś ca śilābhasmābhilepayet // 14 //
 
 catvāraś ca dhvajāḥ sthāpyā vitānaṃ saha cāmaraiḥ /  
-digmālā vividhaiḥ puṣpair lambayec ca jinālaye // Avk_15 //
+digmālā vividhaiḥ puṣpair lambayec ca jinālaye // 15 //
 
 tadanu vratam ārabhya guruṃ vajradharaṃ namet /  
-triratnaśaraṇaṃ kṛtvā dhyāpayed dharmadhātukam // Avk_16 //
+triratnaśaraṇaṃ kṛtvā dhyāpayed dharmadhātukam // 16 //
 
 dharmadhātumayaṃ caityaṃ jinānāṃ gṛham uttamam /  
 anādibuddha-m-ākhyātaṃ sarvatathāgatālayam /  
-sarvadevālayaṃ caityam ārādhya vratam ācaret // Avk_17 //
+sarvadevālayaṃ caityam ārādhya vratam ācaret // 17 //
 
 sahasradalapadmasthaṃ candrabimbaprabhāsvaram /  
-raktaṃ bhoḥkārasaṃbhūtaṃ caturmukhaṃ virājitam // Avk_18 //
+raktaṃ bhoḥkārasaṃbhūtaṃ caturmukhaṃ virājitam // 18 //
 
 raktagauramukhaṃ mūlaṃ dakṣiṇe kuṅkumāruṇam /  
-paścime padmaraktaṃ ca [!] uttare pītaraktakam // Avk_19 //
+paścime padmaraktaṃ ca [!] uttare pītaraktakam // 19 //
 
 aṣṭabhujaṃ virājantaṃ vāgīśvaraṃ jagadgurum /  
 dhanurbāṇadharaṃ dvābhyāṃ pāśāṅkuśadharaṃ tathā /  
-prajñāpustaṃ tathā khaḍgaṃ vajraghaṇṭāṃ tathāparaiḥ // Avk_20 //
+prajñāpustaṃ tathā khaḍgaṃ vajraghaṇṭāṃ tathāparaiḥ // 20 //
 
 sarvarasasamāyuktaṃ lalitāsanasaṃsthitam /  
-divyābharaṇabhūṣāṅgaṃ pañcabuddhamukūṭinam // Avk_21 //
+divyābharaṇabhūṣāṅgaṃ pañcabuddhamukūṭinam // 21 //
 
 vāgīśvaraṃ mahāśuklaṃ sarvadharmapratiṣṭhitam /  
-evaṃ svahṛdi saṃbhāvya puraḥ sthāpya prapūjayet // Avk_22 //
+evaṃ svahṛdi saṃbhāvya puraḥ sthāpya prapūjayet // 22 //
 
 pādyācamanam arghaṃ ca dattvā bhaktisamanvitaḥ /  
-jalajaiḥ sthalajaiḥ puṣpaiḥ sugandhaiḥ pañcagandhakaiḥ // Avk_23 //
+jalajaiḥ sthalajaiḥ puṣpaiḥ sugandhaiḥ pañcagandhakaiḥ // 23 //
 
 sāṃyojikaiḥ sugandhaiś ca sudhūpair dhūpanais tathā /  
-ghṛtaprayuktadīpaiś ca naivedyair divyabhojanaiḥ // Avk_24 //
+ghṛtaprayuktadīpaiś ca naivedyair divyabhojanaiḥ // 24 //
 
 chattradhvajapatākābhir nṛtyagītasuvādanaiḥ /  
-phalamūlādibhiḥ pattraiḥ pūgatāmbūlakais tathā // Avk_25 //
+phalamūlādibhiḥ pattraiḥ pūgatāmbūlakais tathā // 25 //
 
 nānauṣadhisamāyuktair divyair mānuṣyakais tathā /  
-kundapuṣpākṣatair dūrvair lājayā pañcaratnakaiḥ // Avk_26 //
+kundapuṣpākṣatair dūrvair lājayā pañcaratnakaiḥ // 26 //
 
 kṣīraiḥ śaṃkhasupuṣpārghaṃ pradadyāc caityapuṃgave /  
-dhāraṇīṃ caiva stotraṃ ca paṭhed gītaṃ ca gāyayet // Avk_27 //
+dhāraṇīṃ caiva stotraṃ ca paṭhed gītaṃ ca gāyayet // 27 //
 
 pradakṣiṇāsahasraṃ ca yāvat kuryāt pramoditaḥ /  
-rātriṃ divā susaṃpūrṇaṃ pracarec ca pradakṣiṇām // Avk_28 //
+rātriṃ divā susaṃpūrṇaṃ pracarec ca pradakṣiṇām // 28 //
 
 yatra devālaye tīrthe sarvān devān prapūjayet /  
-hīnajātiprasaṅgaṃ ca sparśanaṃ naiva kārayet // Avk_29 /  
+hīnajātiprasaṅgaṃ ca sparśanaṃ naiva kārayet // 29 //
+
 sparśite saṃcaret snātvā pañcagavyena śodhayet /  
-asparśe 'pi caret snānaṃ trisaṃdhyaṃ saṃcared vratī // Avk_30 //
+asparśe 'pi caret snānaṃ trisaṃdhyaṃ saṃcared vratī // 30 //
 
-{CD add the following after 'śodhayet' :
-
-śucikrama tathā dharmam uttamam ahorātravrataṃ //
+{CD add the following after 'śodhayet' : śucikrama tathā dharmam uttamam ahorātravrataṃ //
 
 vāravṛddhau na kartavyaṃ samarthenāpi kārayet //
 
-nidrāsevitaṃ nidrāṃ kṛtvā viśrāmasevitaṃ viśrāmaṃ kṛtvā rājan
-
-tathā vrataṃ kārayed doṣakam 'sti tasmān na kārayet // Avk_30* //}
+nidrāsevitaṃ nidrāṃ kṛtvā viśrāmasevitaṃ viśrāmaṃ kṛtvā rājan tathā vrataṃ kārayed doṣakam 'sti tasmān na kārayet // 30\* //}
 
 ahorātraṃ susaṃpūrṇaṃ na nidrāṃ kārayed vratī /  
-caityadhyānasamāyuktaḥ japan stotraṃ paṭhaṃś caret // Avk_31 //
+caityadhyānasamāyuktaḥ japan stotraṃ paṭhaṃś caret // 31 //
 
 nānāgītamahotsāhair nṛtyair vādyaiḥ sughoṣakaiḥ /  
-hāhākāraiḥ samullāsaiḥ kārayet saṃpradakṣiṇām // Avk_32 //
+hāhākāraiḥ samullāsaiḥ kārayet saṃpradakṣiṇām // 32 //
 
 viśrāmaṃ vā na kuryāc ca khedaṃ vā vratamānasaḥ /  
-ahorātre susaṃpūrṇe prātaḥ snātvā vrataṃ caret // Avk_33 //
+ahorātre susaṃpūrṇe prātaḥ snātvā vrataṃ caret // 33 //
 
 caityapūjāṃ yathā kṛtvā gurupūjāṃ samācaret /  
-annaṃ vastraṃ suvarṇaṃ ca vrīhiratnāni bhūṣitān // Avk_34 //
+annaṃ vastraṃ suvarṇaṃ ca vrīhiratnāni bhūṣitān // 34 //
 
 ācāryāya pradātavyā yathāśakti subhaktitaḥ /  
-yajñaṃ kuryāt tato vajrī vrataṃ pūrṇaṃ prapūrayet // Avk_35 //
+yajñaṃ kuryāt tato vajrī vrataṃ pūrṇaṃ prapūrayet // 35 //
 
 abhiṣekaṃ tato dattvā pañcasūtraṃ ghaṭaṃ tathā /  
-pratyekaṃ vratināṃ dattvā āśīrvādyaṃ pradāpayet // Avk_36 //
+pratyekaṃ vratināṃ dattvā āśīrvādyaṃ pradāpayet // 36 //
 
 kaumārīpūjanaṃ kṛtvā śeṣānnaṃ ca prabhuñjayet /  
-dadhiśarkarasaṃyuktaṃ pañcāmṛtaṃ subhojanam // Avk_37 //
+dadhiśarkarasaṃyuktaṃ pañcāmṛtaṃ subhojanam // 37 //
 
 gaṇacakraṃ tataḥ kuryād vidhijñas tadvidhiṃ yathā /  
-ity evaṃ vratarājaṃ tad yaḥ kuryāc chuddhamānasaḥ // Avk_38 //
+ity evaṃ vratarājaṃ tad yaḥ kuryāc chuddhamānasaḥ // 38 //
 
 vipulaṃ bhogam ābhujya sarvasukhasamanvitaḥ /  
-paratra sukham āpnoti dharmaloke mahīpate // Avk_39 //
+paratra sukham āpnoti dharmaloke mahīpate // 39 //
 
 indrapṛṣṭa uvāca /
 
 bhagavan sarvavin nātha punar vaktuṃ tvam arhasi /  
-saṃsāre bahudhā jātis teṣāṃ pracāraṇaṃ katham // Avk_40 //
+saṃsāre bahudhā jātis teṣāṃ pracāraṇaṃ katham // 40 //
 
 vratapūjāphalaṃ sarvaṃ kālaṃ ca samayaṃ dinam /  
-kutra sthāne vrataṃ kāryaṃ tat sarvaṃ vada sāṃpratam // Avk_41 //
+kutra sthāne vrataṃ kāryaṃ tat sarvaṃ vada sāṃpratam // 41 //
 
 vasubandhur uvāca /
 
 śṛṇu rājan mahābhāga saṃkṣepād gaditaṃ mayā /  
-svayaṃbhuvo viśeṣeṇa sthāne puṇyaṃ mahottamam // Avk_42 //
+svayaṃbhuvo viśeṣeṇa sthāne puṇyaṃ mahottamam // 42 //
 
 tadabhāve svadeśeṣu sthāvare caityapuṃgave /  
-tadabhāve svayaṃ kṛtvā kārayitvāparais tathā // Avk_43 //
+tadabhāve svayaṃ kṛtvā kārayitvāparais tathā // 43 //
 
 suvarṇena kṛte vāpi ratnaiś cānyaiś ca dhātubhiḥ /  
-pāṣāṇena tathā kāṣṭhair iṣṭikāmṛnmayais tathā // Avk_44 //
+pāṣāṇena tathā kāṣṭhair iṣṭikāmṛnmayais tathā // 44 //
 
 vālukaudanapiṇḍena kṛte paṭṭe ca citrite /  
-devālaye nadītīre tīrthe puṇye mahītale // Avk_45 //
+devālaye nadītīre tīrthe puṇye mahītale // 45 //
 
 dharmaśālāṃ viśodhyādau yathāvidhi vrataṃ caret /  
-puṣpākṣatasugandhaiś ca vāriṇā caityapuṃgave // Avk_46 //
+puṣpākṣatasugandhaiś ca vāriṇā caityapuṃgave // 46 //
 
 arghaṃ dadyād raveḥ pūrvaṃ puṣpaṃ kṣipet salājakam /  
-maṇḍalaṃ pañcadevānāṃ likhed gomayavāriṇā // Avk_47 //
+maṇḍalaṃ pañcadevānāṃ likhed gomayavāriṇā // 47 //
 
 avandhyākṣarayuktena adbhir vratīn susiñcayet /  
-havargāntākṣarair mantrair vratimūrdhni pratiṣṭhitam // Avk_48 //
+havargāntākṣarair mantrair vratimūrdhni pratiṣṭhitam // 48 //
 
 oṃ āḥ hūm iti mantreṇa diśobandhaṃ satarjitam /  
-aṅganyāsaṃ karanyāsaṃ kṛtvā guruṃ ca vandayet // Avk_49 //
+aṅganyāsaṃ karanyāsaṃ kṛtvā guruṃ ca vandayet // 49 //
 
 puṣpākṣataṃ kare dhṛtvā kṣipet puṣpāñjalitrayam /  
-pañcabhūtasamutpannaṃ padmakarṇikasaṃsthitam // Avk_50 //
+pañcabhūtasamutpannaṃ padmakarṇikasaṃsthitam // 50 //
 
 āvāhayed dharmadhātuṃ vāgīśvaraṃ samujjvalam /  
-jñānarūpaṃ samākṛṣya saṃsthāpya samaye 'rcayet // Avk_51 //
+jñānarūpaṃ samākṛṣya saṃsthāpya samaye 'rcayet // 51 //
 
 āvāhayāmi tvaṃ nātha tiṣṭha tatra manohare /  
-sthiro bhava sadā mā gāḥ sāṃnidhyaṃ kuru sthāvare // Avk_52 //
+sthiro bhava sadā mā gāḥ sāṃnidhyaṃ kuru sthāvare // 52 //
 
 dugdhākṣatāmbusaṃyuktaṃ navaratnāni hāṭakaiḥ /  
-śaṅkhasthaṃ pratigṛhṇātu arghaṃ dattaṃ mayā mudā // Avk_53 //
+śaṅkhasthaṃ pratigṛhṇātu arghaṃ dattaṃ mayā mudā // 53 //
 
 paṭṭavastrāṇi divyāni cīvarāṇi mahāprabho /  
-nānāraṅgavicitrāṇi pratigṛhṇātu modatām // Avk_54 //
+nānāraṅgavicitrāṇi pratigṛhṇātu modatām // 54 //
 
 candanaṃ malayodbhūtaṃ kastūrikuṅkumādikam /  
-śaileyaṃ ghanasāraṃ ca gṛhyatām anumodatām // Avk_55 //
+śaileyaṃ ghanasāraṃ ca gṛhyatām anumodatām // 55 //
 
 jalajān sthalajān divyān pañcavarṇena granthitān /  
-sumodavāsanāyuktān puṣpān gṛhya pramodatām // Avk_56 //
+sumodavāsanāyuktān puṣpān gṛhya pramodatām // 56 //
 
 dhūpo 'yaṃ ghrāṇasaṃtarpo divyagandhasuyojitaḥ /  
-pradattas tava toṣārthaṃ gṛhyatāṃ bhaktavatsala // Avk_57 //
+pradattas tava toṣārthaṃ gṛhyatāṃ bhaktavatsala // 57 //
 
 dīpo 'yaṃ harati dhvāntaṃ sarvatimiranāśakaḥ /  
-ghṛtatailasamujjvālo mayā dattaḥ pragṛhyatām // Avk_58 //
+ghṛtatailasamujjvālo mayā dattaḥ pragṛhyatām // 58 //
 
 annaṃ caturvidhaṃ nātha rasānāṃ ṣaḍvidhaṃ tathā /  
-ghṛtādyān śarkarāhārān bhuñjatāṃ ca sukhaṃ mama // Avk_59 //
+ghṛtādyān śarkarāhārān bhuñjatāṃ ca sukhaṃ mama // 59 //
 
 nānāphalasumodyaṃ ca koṣakāraṇḍavādikam /  
-skandhamūlādikaṃ pattraṃ gṛhāṇa pratimodatām // Avk_60 //
+skandhamūlādikaṃ pattraṃ gṛhāṇa pratimodatām // 60 //
 
 tāmbūlapūgasaṃyuktaṃ karpūranirmalāni ca /  
-divyauṣadhigaṇādīni gṛhyatāṃ hitakāṅkṣayā // Avk_61 //
+divyauṣadhigaṇādīni gṛhyatāṃ hitakāṅkṣayā // 61 //
 
 lājākṣataphalārcaiva dūrvākundāni bhaktitaḥ /  
-prakṣiptāni mayā tubhyaṃ gṛhāṇa hitamānasaḥ // Avk_62 //
+prakṣiptāni mayā tubhyaṃ gṛhāṇa hitamānasaḥ // 62 //
 
 sauvarṇādikṛtaṃ chattraṃ dhvajāni vividhāni ca /  
-patākādīni sarvāṇi pragṛhya jina modatām // Avk_63 //
+patākādīni sarvāṇi pragṛhya jina modatām // 63 //
 
 dhīmān pujāṃ tathā kṛtva stotram evaṃ ca kārayet /  
-jinendratoṣaṇārthāya kārayec ca pradakṣiṇām // Avk_64 //
+jinendratoṣaṇārthāya kārayec ca pradakṣiṇām // 64 //
 
 dharmadhātumayaṃ caityaṃ sarvalokasvarūpiṇam /  
-ālayaṃ sarvabuddhānāṃ jinadhātuṃ namāmy aham // Avk_65 //
+ālayaṃ sarvabuddhānāṃ jinadhātuṃ namāmy aham // 65 //
 
 namas te jinadhātūnāṃ pratyakṣaṃ samalīlayā /  
-triyānasamayānandaṃ satataṃ tvāṃ samāśraye // Avk_66 //
+triyānasamayānandaṃ satataṃ tvāṃ samāśraye // 66 //
 
 jinajaṃ sakalasthaṃ ca puṇyakṣetraṃ namāmy aham /  
-pavitrajanasukhārthaṃ sevitārthapradāyakam // Avk_67 //
+pavitrajanasukhārthaṃ sevitārthapradāyakam // 67 //
 
 praṇamāmi muniśreṣṭhaṃ maṅgalārthapradāyakam /  
-janānāṃ bhayahantāraṃ lokanāthaṃ maheśvaram // Avk_68 //
+janānāṃ bhayahantāraṃ lokanāthaṃ maheśvaram // 68 //
 
 devatāḥ sarvalokasthāḥ saṃbhūtā jinamaṇḍale /  
-dadyāt tebhyo baliṃ tuṣṭyā pūjābhaktyarcanair ataḥ // Avk_69 //
+dadyāt tebhyo baliṃ tuṣṭyā pūjābhaktyarcanair ataḥ // 69 //
 
-{CD add the following after vs. 69
-
-śaucasobhanādikaṃ kṛtvā vratinaḥ
-
-maurikuṇḍalasarvābharaṇagāṃgopayādivastra śobhayen mālāpuṣpa
-
-lohayen maṇḍalī prajvālayen vistareṇopaḍoṣita
-
-gandhāya te 'grata dhūpayet sarvapāpaprasamanaṃ bhavati}
+{CD add the following after vs. 69 śaucasobhanādikaṃ kṛtvā vratinaḥ maurikuṇḍalasarvābharaṇagāṃgopayādivastra śobhayen mālāpuṣpa lohayen maṇḍalī prajvālayen vistareṇopaḍoṣita gandhāya te 'grata dhūpayet sarvapāpaprasamanaṃ bhavati}
 
 bahumaṅgalavādyais ca chattrasindūrapātrayā /  
-ācāryaḥ svastivākyaiś ca kārayec ca mahotsavam // Avk_70 //
+ācāryaḥ svastivākyaiś ca kārayec ca mahotsavam // 70 //
 
 aśvinīpūrṇamāsyāṃ tu (...) ravivāsare /  
-āyuṣmatīyute yoge praśastaś ca viśeṣataḥ // Avk_71 //
+āyuṣmatīyute yoge praśastaś ca viśeṣataḥ // 71 //
 
 yaḥ prakuryād vrataṃ tasmin vipulaṃ bhogam āpnuyāt /  
-paratra sukhasaṃprāpto jinaloke mahīpate // Avk_72 //
+paratra sukhasaṃprāpto jinaloke mahīpate // 72 //
 
 śṛṇu rājan mahābhāga vakṣye pūjāphalaṃ punaḥ /  
 yena saṃsthāpitaṃ caityaṃ vītaśoko bhaved asau /  
-māyāmohavinirmuktas trimalenāviliptitaḥ // Avk_73 //
+māyāmohavinirmuktas trimalenāviliptitaḥ // 73 //
 
 pañcāmṛtaiś candanagandhagarbhair ye snāpayantī jinacaityabimbam /  
-mandākinītoyasugandhagandhais te cāpsarobhī ratim āvahanti // Avk_74 //
+mandākinītoyasugandhagandhais te cāpsarobhī ratim āvahanti // 74 //
 
 ye dhūpayanti kṣaṇam atra lokāḥ śokā na teṣāṃ prabhavanti jātu /  
-surāsuraiḥ pūjitapādapadmāḥ sugandhamālyāmbarabhūṣitāṅgāḥ // Avk_75 //
+surāsuraiḥ pūjitapādapadmāḥ sugandhamālyāmbarabhūṣitāṅgāḥ // 75 //
 
 sugandham asmā upaḍhaukayanti prasannacittā manujā ajasram /  
-sugandhidehā ravibhānudīptā bhavanti lokāḥ paramārthalokāḥ // Avk_76 //
+sugandhidehā ravibhānudīptā bhavanti lokāḥ paramārthalokāḥ // 76 //
 
 ye kuṅkumādyai racitaṃ suvastraṃ dadanti ye caityatathāgatebhyaḥ /  
-śītārtiduḥkhaṃ na hi jātu teṣāṃ taddhetutaḥ koṣaviśālasāram // Avk_77 //
+śītārtiduḥkhaṃ na hi jātu teṣāṃ taddhetutaḥ koṣaviśālasāram // 77 //
 
 aśeṣapuṣpaṃ jalajaṃ bhavantaṃ śvetāruṇaśyāmasupītakṛṣṇam /  
-samantabhadrāya viśālavaṃśam ārogyasaukhyaṃ prabhavanti dānāt // Avk_78 //
+samantabhadrāya viśālavaṃśam ārogyasaukhyaṃ prabhavanti dānāt // 78 //
 
 śraddhāratā ye manujā udārair mālāsugandhair bahupuṣpayuktaiḥ /  
-caranti pūjāṃ bahubhaktitas te samastasaukhyāni labhanti loke // Avk_79 //
+caranti pūjāṃ bahubhaktitas te samastasaukhyāni labhanti loke // 79 //
 
 netrābhirāmā bahuratnakoṣā narādhipair arcitapādapadmāḥ /  
-jñānapradīpāhatamohajālā ye dīpamālā racayanti buddhe // Avk_80 //
+jñānapradīpāhatamohajālā ye dīpamālā racayanti buddhe // 80 //
 
 naivedyam asmai pradadāti loke yo bhaktiyuktaḥ surasaṃ sugandhim /  
-balī viśiṣṭo naracakracūḍāmaṇyarcitāṅghrī nṛpasevyamānaḥ // Avk_81 //
+balī viśiṣṭo naracakracūḍāmaṇyarcitāṅghrī nṛpasevyamānaḥ // 81 //
 
 phalamūlādikaṃ dattvā caityeṣu bhaktimānasaḥ /  
-yatheṣṭaṃ phalam āpnoti nirogī sukhavān sadā // Avk_82 //
+yatheṣṭaṃ phalam āpnoti nirogī sukhavān sadā // 82 //
 
 rogādibhiḥ prabaladuḥkhakarair vimuktāḥ snigdhānanāḥ kanakatulyamanojñavarṇāḥ /  
-rājyaṃ hi yad vigatakaṇṭakam āpnuvanti bhaiṣajyadānavidhinā tad uśanti caitye // Avk_83 //
+rājyaṃ hi yad vigatakaṇṭakam āpnuvanti bhaiṣajyadānavidhinā tad uśanti caitye // 83 //
 
 tāmbūlādigaṇaṃ dattvā rūpavān sukhavāñ chuciḥ /  
-divyāṅganā manohārī rājalakṣmīm avāpnuyāt // Avk_84 //
+divyāṅganā manohārī rājalakṣmīm avāpnuyāt // 84 //
 
 vitānam uccair vitanoti caitye dhanyas triloke paripūjanīyaḥ /  
-viśālavaṃśo guṇarakṣaṇīyo jāto mahādīptaśarīrabhāsaḥ // Avk_85 //
+viśālavaṃśo guṇarakṣaṇīyo jāto mahādīptaśarīrabhāsaḥ // 85 //
 
 dhvajān patākān abhiropayanti ye caityabimbe khalu bhaktiyuktāḥ /  
-mahīśvarās te jitaduṣṭasaṃghā bhavanti nāthā divi bhūtale ca // Avk_86 //
+mahīśvarās te jitaduṣṭasaṃghā bhavanti nāthā divi bhūtale ca // 86 //
 
 chattrāṇi nānāmaṇibhir mahārhaiḥ saṃpādayanty āttamanā dadanti /  
-caityeṣu bhūmīśvaravṛndavandyāḥ śrīsaṃyutā dharmaratā bhavanti // Avk_87 //
+caityeṣu bhūmīśvaravṛndavandyāḥ śrīsaṃyutā dharmaratā bhavanti // 87 //
 
 vīṇādibhir ghaṇṭamṛdaṅgavādyaiḥ śṛṅgaiś ca śaṅkhādisudivyaghoṣaiḥ /  
-saṃghoṣaṇāṃ ye vitaranti caitye te 'bhijñayā pañcabhir āśrayante // Avk_88 //
+saṃghoṣaṇāṃ ye vitaranti caitye te 'bhijñayā pañcabhir āśrayante // 88 //
 
 mahotsāhakarair gītaiḥ sumanojñasvarair jine /  
-nṛtyaṃ ca kārayen nityaṃ kuryāc ca divyaghoṣaṇām // Avk_89 //
+nṛtyaṃ ca kārayen nityaṃ kuryāc ca divyaghoṣaṇām // 89 //
 
 te narāḥ susvarā bhonti sundarā divi bhūtale /  
-divyaśrotrā mahāvijñāḥ suśabdaṃ śṛṇuyuḥ sadā // Avk_90 //
+divyaśrotrā mahāvijñāḥ suśabdaṃ śṛṇuyuḥ sadā // 90 //
 
 nṛtyagītādikaṃ kṛtvā caityabimbe jinālaye /  
-vandyamānāḥ sugotrāś ca niṣpāpāś ca bahuśrutāḥ // Avk_91 //
+vandyamānāḥ sugotrāś ca niṣpāpāś ca bahuśrutāḥ // 91 //
 
 dīrghāyuṣkāḥ sahasrākṣā nirāpadāḥ guṇāśrayāḥ /  
-grahavyādhivimuktāṅgā bhavanti te śubhākarāḥ // Avk_92 //
+grahavyādhivimuktāṅgā bhavanti te śubhākarāḥ // 92 //
 
 trāsāya duṣṭasattvānāṃ rakṣārthaṃ ca jinālaye /  
-śastrahastāḥ sthitā ye ca jinabhaktisamanvitāḥ // Avk_93 //
+śastrahastāḥ sthitā ye ca jinabhaktisamanvitāḥ // 93 //
 
 āyuṣmanto nirogāś ca putrapautrīsamanvitāḥ /  
-bhāgyavanto dhanāḍhyāś ca gacchanty ante jinālayam // Avk_94 //
+bhāgyavanto dhanāḍhyāś ca gacchanty ante jinālayam // 94 //
 
 dūrvākundākṣatān puṣpān lājayā saha bhaktimān /  
-prakṣipej jinacaityeṣu svastivākyam udāharan // Avk_95 //
+prakṣipej jinacaityeṣu svastivākyam udāharan // 95 //
 
 durgatiṃ nābhijānāti sukulī lokanandanaḥ /  
-sarvavidyāgurur vandyaś cānte mokṣam avāpnuyāt // Avk_96 //
+sarvavidyāgurur vandyaś cānte mokṣam avāpnuyāt // 96 //
 
 ye ramamuktāmaṇivajrahemaṃ rūpyaṃ suvarṇādikadhātudānāt /  
-vinaṣṭaśokāḥ subhagāḥ suvaṃśāḥ pūrṇendriyāḥ pūrṇamanorathāḥ syuḥ // Avk_97 //
+vinaṣṭaśokāḥ subhagāḥ suvaṃśāḥ pūrṇendriyāḥ pūrṇamanorathāḥ syuḥ // 97 //
 
 ye śuddhacittāḥ stutim ācaranti gadyātmikāṃ padyamayīṃ vicitrām /  
-te śabdasaṃghān bahuvādyajātān śṛṇvanti gītān surabhāminīnām // Avk_98 //
+te śabdasaṃghān bahuvādyajātān śṛṇvanti gītān surabhāminīnām // 98 //
 
 yāvatī bhūmir ākrāntā hy adhaḥ kāñcanacakrataḥ /  
-yojanānāṃ sahasrāṇi rāśibhyaḥ parikīrtitāḥ // Avk_99 //
+yojanānāṃ sahasrāṇi rāśibhyaḥ parikīrtitāḥ // 99 //
 
 yāvatyo vālukās tatra tāvatyaḥ parisaṃkhyayā /  
-rājā bhavati vīreśaś cakravartī mahītale // Avk_100 //
+rājā bhavati vīreśaś cakravartī mahītale // 100 //
 
 ye jātamātrāḥ prabhutāṃ prayānti śreṣṭhīkule janma sadaiva yeṣām /  
-hastyaśvayānaiś ca paribhramanti kṛtvātra te caityavarapraṇāmam // Avk_101 //
+hastyaśvayānaiś ca paribhramanti kṛtvātra te caityavarapraṇāmam // 101 //
 
 akāra-m-ādyakṣaramantrarājair balyūpahāraṃ khalu yo hi dadyāt /  
-tasmai sudevāḥ sagaṇāḥ sutṛptā dāsyanti satkarmaphalābhilāṣam // Avk_102 //
+tasmai sudevāḥ sagaṇāḥ sutṛptā dāsyanti satkarmaphalābhilāṣam // 102 //
 
 yasmin sudhālepam udācaranti te rogaśokādivimuktadehāḥ /  
-dhaneśvarā dīrghatarāyuṣas te narāmarāṇāṃ subhagā bhavanti // Avk_103 //
+dhaneśvarā dīrghatarāyuṣas te narāmarāṇāṃ subhagā bhavanti // 103 //
 
 ye buddham uddiśya mahānti nityaṃ kurvanti mṛdgomayalepanāni /  
-bhaktyā suśuddhā jalamaṇḍalaṃ vā labhanti te rājabalaṃ subhāgyāḥ // Avk_104 //
+bhaktyā suśuddhā jalamaṇḍalaṃ vā labhanti te rājabalaṃ subhāgyāḥ // 104 //
 
 stūpāṅgaṇaṃ dhātuvaraṃ vihāraṃ ye śodhayantīha narāḥ prayatnaiḥ /  
-nirmālyam ebhyaś ca samuddharanti te hemavarṇāḥ sudṛśo bhavanti // Avk_105 //
+nirmālyam ebhyaś ca samuddharanti te hemavarṇāḥ sudṛśo bhavanti // 105 //
 
 pradakṣiṇāṃ ye vitaranti tasmin bhavanti jātismaralābhinas te /  
-suvarṇavarṇā bahuputrapautrāḥ pūjyā manuṣyāmaranāthasaṃgḥaiḥ // Avk_106
+suvarṇavarṇā bahuputrapautrāḥ pūjyā manuṣyāmaranāthasaṃgḥaiḥ // 106 //
 
 ālasyenāpi yaḥ kuryāj jinālayapradakṣiṇām /  
-pade pade suvarṇaikakarṣadānaphalaṃ labhet // Avk_107 //
+pade pade suvarṇaikakarṣadānaphalaṃ labhet // 107 //
 
 brahmakṣatriyavaiśyānāṃ sacchūdrāṇāṃ prapūjanam /  
-tebhyo vihīnajātīnām adhikāro na pūjane // Avk_108 //
+tebhyo vihīnajātīnām adhikāro na pūjane // 108 //
 
 gandhapuṣpadvijātīnāṃ ... ca pūjayet /  
-gandhapuṣpadvijātīnāṃ viśeṣeṇa prakathyate // Avk_109 //
+gandhapuṣpadvijātīnāṃ viśeṣeṇa prakathyate // 109 //
 
 chattrāvarohaṇaṃ rājñāṃ vaiśyānāṃ tv annaḍhaukane /  
-dhvajapātākavastreṣu śudrāṇāṃ ca pracakṣyate // Avk_110 //
+dhvajapātākavastreṣu śudrāṇāṃ ca pracakṣyate // 110 //
 
 svarṇakārā lohakārāḥ kāṃsyakṛtkṛṣikādayaḥ /  
-eteṣāṃ ceha hastena caityapuṃgavapūjanam // Avk_111 //
+eteṣāṃ ceha hastena caityapuṃgavapūjanam // 111 //
 
 taṇḍulī vyañjanī cāpi krayavikrayakāriṇaḥ /  
-etaiḥ svavṛttivastūni ḍhaukanīyāni bhaktitaḥ // Avk_112 //
+etaiḥ svavṛttivastūni ḍhaukanīyāni bhaktitaḥ // 112 //
 
 śaulinī dhvananavartī māṃsavartī tathā surī /  
-etair dīpaḥ pradātavyaḥ kuladharmapramāṇataḥ // Avk_113 //
+etair dīpaḥ pradātavyaḥ kuladharmapramāṇataḥ // 113 //
 
 carmakāraś ca mātaṅgo niyogī rajako dhvajī /  
-etaiś ca dūrataḥ sthitvā vandanīyo jinālayaḥ // Avk_114 //
+etaiś ca dūrataḥ sthitvā vandanīyo jinālayaḥ // 114 //
 
 ṣaṭtriṃśajjātibhir evaṃ svakulavṛtticāraṇaiḥ /  
-anyaiś ca vividhair nityaṃ pūjyo mānyo jinālayaḥ // Avk_115 //
+anyaiś ca vividhair nityaṃ pūjyo mānyo jinālayaḥ // 115 //
 
 yeṣāṃ vratavikāro na pūjane jinapuṃgave /  
-etaiḥ pradakṣiṇāṃ kṛtvā vandanīyaḥ svabhaktitaḥ // Avk_116 //
+etaiḥ pradakṣiṇāṃ kṛtvā vandanīyaḥ svabhaktitaḥ // 116 //
 
 evaṃ bhūyaś cared dharmī vratarājam aharniśam /  
-tasya puṇyaṃ yathā proktaṃ kuṣṭhavyādhikṣayaṃ vrajet // Avk_117 //
+tasya puṇyaṃ yathā proktaṃ kuṣṭhavyādhikṣayaṃ vrajet // 117 //
 
 pañcānantaryapāpāni yāsyanty api na saṃśayaḥ /  
-kiṃ punaś cānyapāpāni janmāntarakṛtāny api // Avk_118 //
+kiṃ punaś cānyapāpāni janmāntarakṛtāny api // 118 //
 
 na hī sa vidyate rājan sarvatra bhuvaneṣv api /  
-ahorātravrataṃ puṇyaṃ yo 'nyathātvaṃ kariṣyati // Avk_119 //
+ahorātravrataṃ puṇyaṃ yo 'nyathātvaṃ kariṣyati // 119 //
 
 śravād api haret pāpaṃ darśanāt puṇyam āpnuyāt /  
-anumodāt tathā caivaṃ vratināṃ tu kim ucyate // Avk_120 //
+anumodāt tathā caivaṃ vratināṃ tu kim ucyate // 120 //
 
 vratināṃ saptabhāgāni kṛtvā puṇyaṃ viśāradaḥ /  
 ekabhāgaṃ labhed rājā caikaṃ tu sārathījanaḥ /  
-sarvasattvasya caikaṃ hi tac cheṣaṃ labhate vratī // Avk_121 //
+sarvasattvasya caikaṃ hi tac cheṣaṃ labhate vratī // 121 //
 
 iti śrutvā guror vākyam indrapṛṣṭo mahāprabhuḥ //
 
-tataḥ sattvahitārthāya vrataṃ kartuṃ samudyataḥ // Avk_122 //
+tataḥ sattvahitārthāya vrataṃ kartuṃ samudyataḥ // 122 //
+
 vārāṇasīpuraṃ gatvā vasubandhuvaco yathā /  
 vihāraṃ ca pratiṣṭhāpya caityarājaṃ jinālayam /  
-saṃghabhojyaṃ tataḥ kṛtvā yayau svargaṃ janaiḥ sudhīḥ // Avk_123 //
+saṃghabhojyaṃ tataḥ kṛtvā yayau svargaṃ janaiḥ sudhīḥ // 123 //
 
 tato bhikṣavo bhagavantam etad ūcuḥ /
 
 bhagavan muniśārdūla punar vaktuṃ tvam arhasi /  
-kena kena purā nātha vratarājam idaṃ kṛtam // Avk_124 //
+kena kena purā nātha vratarājam idaṃ kṛtam // 124 //
 
 bhagavān āha /
 
 purā svargeṣu śakreṇa ahorātravrataṃ kṛtam /  
 sa ṣaṭpāramitāṃ dhārya caityarājam apūjayat /  
-pradakṣiṇāṃ sadā kṛtvā yathāvidhi mahotsavaiḥ // Avk_125 //
+pradakṣiṇāṃ sadā kṛtvā yathāvidhi mahotsavaiḥ // 125 //
 
 pātāle ca purā vīro daityendro balavān abhūt /  
-nirghoṣadamano nāma devāsurapramardakaḥ // Avk_126 //
+nirghoṣadamano nāma devāsurapramardakaḥ // 126 //
 
 indraṃ svarge nirākṛtya pṛthivīm avadhāritam /  
-tenāsurasahāyena trailokyaṃ svavaśe kṛtam // Avk_127 //
+tenāsurasahāyena trailokyaṃ svavaśe kṛtam // 127 //
 
 pṛthivīmaṇḍalaṃ gatvā gato 'sau maghavatpurim /  
 indrapṛṣṭamahāsthāne devatāpratimāṃ sthitām /  
-pañcapradakṣiṇāṃ kṛtvā prajñāpārasthito 'bhavat // Avk_128 //
+pañcapradakṣiṇāṃ kṛtvā prajñāpārasthito 'bhavat // 128 //
 
 pātāleṣu punar gatvā so 'carat tad vratottamam /  
-nāginyo nāgarājāś ca pātāleṣv acaraṃs tathā // Avk_129 //
+nāginyo nāgarājāś ca pātāleṣv acaraṃs tathā // 129 //
 
 nāgaiḥ phaṇavibhūṣābhir devanāgendrakalpitam /  
-pūjitaṃ satataṃ bhaktyā caityarājaṃ vidhānataḥ // Avk_130 //
+pūjitaṃ satataṃ bhaktyā caityarājaṃ vidhānataḥ // 130 //
 
 ṛṣayaś ca purā sapta jalāśrayapratiṣṭhitam /  
-pupūjuḥ jinadhātusthaṃ vidhibhiś ca viśāradāḥ // Avk_131 //
+pupūjuḥ jinadhātusthaṃ vidhibhiś ca viśāradāḥ // 131 //
 
 nāginyo viṣadarpāndhāḥ pūjyamānāñ jinālayam /  
-tāpitān kārayām āsur viṣāṅgāraiḥ pradāhanaiḥ // Avk_132 //
+tāpitān kārayām āsur viṣāṅgāraiḥ pradāhanaiḥ // 132 //
 
 tatas taiḥ śāpitā evaṃ nāginyaḥ śambukāḥ khalu /  
-bhavadhvaṃ saptajanmāni punaś caityasya sevakāḥ // Avk_133 //
+bhavadhvaṃ saptajanmāni punaś caityasya sevakāḥ // 133 //
 
 tataś cānte punaḥ prāpya mānuṣyaṃ puṇyabhāvataḥ /  
-eṣā sā nāyakā yā tu dharmadakṣaṃ patiṃ labhet // Avk_134 //
+eṣā sā nāyakā yā tu dharmadakṣaṃ patiṃ labhet // 134 //
 
 tatas ta vañcitāḥ sarvāḥ śambukā dharmamānasāḥ /  
-dhānyāṃ pradakṣiṇāṃ cakrur bhāvayantyo jinālayam // Avk_135 //
+dhānyāṃ pradakṣiṇāṃ cakrur bhāvayantyo jinālayam // 135 //
 
 tataḥ puṇyānubhāvena devyaḥ saptakumārikāḥ /  
-bhūtā rājasutā dhanyāḥ prālabhan paramaṃ padam // Avk_136 //
+bhūtā rājasutā dhanyāḥ prālabhan paramaṃ padam // 136 //
 
 tāsām ekā vratī nāmnā dharmadakṣapativratā /  
-tasyāḥ puṇyaprabhāvena dharmadakṣo 'labhad vratam // Avk_137 //
+tasyāḥ puṇyaprabhāvena dharmadakṣo 'labhad vratam // 137 //
 
 dharmadakṣo mahārājā yathāvidhi vrataṃ caran /  
-bhāryayā saha dharmātmā sukhāvatyāṃ mahīpatiḥ // Avk_138 //
+bhāryayā saha dharmātmā sukhāvatyāṃ mahīpatiḥ // 138 //
 
 ity evaṃ bhikṣavo jñātvā vratānāṃ vratam uttamam /  
-caityasevā sadā kāryā vratapuṇyapracāraṇaiḥ // Avk_139 //
+caityasevā sadā kāryā vratapuṇyapracāraṇaiḥ // 139 //
 
 caityavratasamaṃ puṇyaṃ nāsti satyaṃ tribhūvane /  
-tasmāc caityaḥ sadā vandyaḥ pūjanīyaḥ prayatnataḥ // Avk_140 //
+tasmāc caityaḥ sadā vandyaḥ pūjanīyaḥ prayatnataḥ // 140 //
 
 ity ahoratravratakathā

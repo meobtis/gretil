@@ -3,6 +3,7 @@ title: Siddhārthacaritrakāvya
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_buddhaghoSa-siddhArthacaritrakAvya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_buddhaghoSa-siddhArthacaritrakAvya.xml
@@ -13,23 +14,16 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Siddhārthacaritrakāvya
 
-Siddhārthacaritraṃ Kāvyam
+Siddhārthacaritraṃ Kāvyam ācāryabuddhaghoṣaviracitaṃ padyacūḍāmaṇimahākāvyam
 
-ācāryabuddhaghoṣaviracitaṃ
-
-padyacūḍāmaṇimahākāvyam
-
-prathamaḥ sargaḥ
-
-maṅgalam
+prathamaḥ sargaḥ maṅgalam
 
 kāruṇyakallolitadṛṣṭipātaṃ kandarpadarpānalakālamegham /  
 kaivalyakalpadrumamūlakandaṃ vande mahākandalamarkabandhum // 1.1 //
@@ -259,6 +253,7 @@ dhūmodgamairdhūsaritāgrabhāgā mānyodayā maṅgaladīpikeva // 1.75 //
 ardhāsikāṃ bharturananyalabhyāṃ bhadrāsane saiva paraṃ prapede //
 
 anyāḥ kimarhantyapahāya lakṣmīṃ vakṣonivāsaṃ madhusūdanasya // 1.76 //
+
 mahīpatirmānyaguṇojjvalāyāṃ tasyāṃ mahiṣyāṃ tanayābhilāṣī /  
 pradīpadhūpapramukhaiḥ padārthaiḥ sa devatārādhanatatparo 'bhūt // 1.77 //
 
@@ -270,9 +265,7 @@ tadapi ca vavṛdhe tatprārthanā tasya puṃsāṃ viramati na hi yatnaḥ kā
 
 iti buddhaghoṣācāryaviracite padyacūḍāmaṇināmni mahākāvye siddhārthacarite prathamaḥ sargaḥ //
 
-dvitīyaḥ sargaḥ
-
-devānāṃ tuṣitapurīgamanam
+dvitīyaḥ sargaḥ devānāṃ tuṣitapurīgamanam
 
 tatrāntare jagati pūrvanimittamāsīd dṛṣṭvā tadadbhutamamartyagaṇāḥ sametāḥ /  
 sarvajñatāvasara eṣa taveti vaktuṃ jagmuḥ purīṃ suragurostuṣitāabhidhānam // 2.1 //
@@ -441,9 +434,7 @@ vidadhe vividhavratojjvalāyāṃ pratisandhiṃ pṛthivīpatermahiṣyām // 2
 
 iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye dvitīyaḥ sargaḥ //
 
-tṛtīyaḥ sargaḥ
-
-dauhṛdaliṅgādhānam
+tṛtīyaḥ sargaḥ dauhṛdaliṅgādhānam
 
 athodayaṃ śākyamahīpatīnāmānandamālījanalocanānām /  
 āśvāsanaṃ sajjanamānasānāmādhatta sā dauhṛdaliṅgamāryā // 3.1 //
@@ -493,6 +484,7 @@ apārayantīva bhṛśaṃ cakampe viśvambharā viślathaśailabandhā // 3.15 
 tālapramāṇāḥ sahasā dharitrīṃ bhittvā samuttasthurudapravāhāḥ //
 
 puṇyātmanastasya namaskriyārthaṃ bhujaṅgalokā iva śeṣavaśyāḥ // 3.16 //
+
 amuṣya sarvatra vitāyamānairākāśaṅgāsalilāvadātaiḥ /  
 yaśaḥpravāhairiva lipyamānā diśaḥ samastāḥ viśadībabhūvuḥ // 3.17 //
 
@@ -639,9 +631,7 @@ māṇikyakumbhabharitairmaṇimantrapūtaistīrthaiścakāra yuvarājapadābhi�
 
 iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye tṛtīyaḥ sargaḥ //
 
-caturthaḥ sargaḥ
-
-siddhārthavivāhaprastāvaḥ
+caturthaḥ sargaḥ siddhārthavivāhaprastāvaḥ
 
 atho kumārasya kulodvahasya karagrahaṃ kārayituṃ narendraḥ /  
 kā sāsya yogyā bhuvi kanyaketi cintayāmāsa sametabandhuḥ // 4.1 //
@@ -906,9 +896,7 @@ narapatiravalokya prīyamāṇaḥ sa mene nijakulamatituṅgaṃ nihanutārāti
 
 iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye caturthaḥ sargaḥ //
 
-pañcamaḥ sargaḥ
-
-trayo mahāprāsādāḥ
+pañcamaḥ sargaḥ trayo mahāprāsādāḥ
 
 tataḥ kumārasya samagravaibhavo narādhinātho navayauvanaśriyaḥ /  
 ṛtūtsavānāmupasevanakṣamānakārayat trīnatulān mahālayān // 5.1 //
@@ -1088,6 +1076,7 @@ ekena bāṇāsanamātatajyam, anyena hastāmburuheṇa bāṇam /
 samādadānaḥ sa pinaddhamūrtiragre gurorāvirabhūt kumāraḥ // 5.59 //
 
 kiṃ puṣpadhanvā pratimabdhamūrtiḥ, kiṃ vāvatīrṇo madhavān sadhanvā! evaṃvidhā prādurabhūt prajānāṃ vikalpanā vismitamānasānām // 5.60 //
+
 adṛṣṭapūrvāmatilokaśilpām atyadbhutāmapratimaprabhāvaḥ /  
 bahuprakārāṃ piturastraśikṣāṃ sandarśayāmāsa sa vīravaryaḥ // 5.61 //
 
@@ -1102,9 +1091,7 @@ krīḍāgṛheṣu viharan kṣitipālasūnurvarṣāṇi kānicidasau kṣapay
 
 iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye pañcamaḥ sargaḥ //
 
-ṣaṣṭhaḥ sargaḥ
-
-vasantasamayavarṇanam
+ṣaṣṭhaḥ sargaḥ vasantasamayavarṇanam
 
 prādurbabhūva samayaḥ subhago vasantaḥ prastāvanālikulakokilakūjitānām /  
 bāṇāśayo makaraketanasāyakānām mauhūrtiko malayamārutanirgamānām // 6.1 //
@@ -1243,9 +1230,7 @@ santuṣṭāntarmānaso rājasūnurbhūyo 'pyaicchat kartumudyānalīlām // 6.
 
 iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye ṣaṣṭhaḥ sargaḥ //
 
-saptamaḥ sargaḥ
-
-siddhārthasyodyānapraveśaḥ
+saptamaḥ sargaḥ siddhārthasyodyānapraveśaḥ
 
 pracoditāśvaḥ punareva sūtaiḥ pratodahastairnaralokavīraḥ /  
 ākhaṇḍalodayānamano 'bhirāmamārāmamatyadbhutamāviveśa // 7.1 //
@@ -1427,9 +1412,7 @@ vīṇānādaiḥ śravaṇasubhagairveṇunādaiśca hṛdyaiḥ
 
 iti buddhaghoṣacarite padyacuḍāmaṇināmni mahākāvye saptamaḥ sargaḥ //
 
-aṣṭamaḥ sargaḥ
-
-sūryāstakālavarṇanam
+aṣṭamaḥ sargaḥ sūryāstakālavarṇanam
 
 tatrāntare bimbamamandarāgaṃ papāta bhānodiśi paścimāyām /  
 ākāśakośād galitasya nīlād ākṛṣṭalīlaṃ maṇidarpaṇasya // 8.1 //
@@ -1574,9 +1557,7 @@ vārāṅganābhirabhito maṇidīpikābhirāsevitaḥ svabhavanaṃ punarājag�
 
 iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye aṣṭamaḥ sargaḥ //
 
-navamaḥ sargaḥ
-
-kumārasya nīrājanam
+navamaḥ sargaḥ kumārasya nīrājanam
 
 āgatya gehamadhyāsya kumāro bhadrapīṭhikām /  
 ārabdhaṃ mātṛdhātrībhirārātrikamupādade // 9.1 //
@@ -1827,11 +1808,10 @@ bodhimūlatalārūḍhaṃ buddhaṃ śuśrāva manmathaḥ // 9.82 //
 śrutvā manobhūḥ kṣubhitāntarātmā viraktabuddhāpaśadaṃ vijetum //
 
 ko vābhyupāyo bhuvane mama syādityāśu cintājvaranirduto 'bhūt // 9.83 //
+
 iti śrībuddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye navamaḥ sargaḥ //
 
-daśamaḥ sargaḥ
-
-mārasannaddhatāvarṇanam
+daśamaḥ sargaḥ mārasannaddhatāvarṇanam
 
 atrāntare niviḍamāsthitabodhimūlamāvegavānabhiṣiṣeṇayiṣurmunīndram /  
 adhyāsya mattakariṇaṃ girimekhalākhyamāhūtasainyanivaho niragādanaṅgaḥ // 10.1 //

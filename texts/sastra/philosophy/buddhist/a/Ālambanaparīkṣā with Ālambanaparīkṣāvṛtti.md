@@ -3,6 +3,7 @@ title: Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_AlambanaparIkSA-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AlambanaparIkSA-comm.xml
@@ -12,24 +13,21 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
 
 # Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti
 
-Ālambanaparīkṣāvṛttiḥ (Āpv)
-
-ācāryadiṅnāgakṛtā
+Ālambanaparīkṣāvṛttiḥ (Āpv) ācāryadiṅnāgakṛtā
 
 namaḥ sarvabuddhabodhisattvebhyaḥ
 
 ye cakṣurādijñānasyālambanaṃ bāhyārtho 'stītīcchanti / nanu te kalpayanti paramāṇun; tatkāraṇātvāt[jñānasya] / saṃghātaṃ vā tadābhajñānasya jāyamānatvāt / tatra tāvat
 
 yadyapīndriyavijñaptergrāhyāṃśaḥ(=aṇavaḥ) kāraṇaṃ bhavet /  
-atadābhatayā tasyā nākṣavadviṣayaḥ sa tu(aṇavaḥ) // Āv_1 //
+atadābhatayā tasyā nākṣavadviṣayaḥ sa tu(aṇavaḥ) // 1 //
 
 viṣaya iti / jñānena svarūpa meva nirdhāryate / tadākāratayā jāyamānatvāt / yadyapyaṇavaḥ tatkāraṇam / tathāpi na tādṛśāḥ akṣavat / evañca nāṇavastāvadālambanam / saṃghātastu tadābhatve 'pi[jñānamya nālambanam / yataḥ]
 
@@ -41,13 +39,14 @@ dravyābhāvād dvicandravat /
 
 indriyavaikalyāt dvicandradarśanasya tadābhatve 'pi na tasya viṣayo 'sti / tadvat saṃghātaḥ dravyato 'sattvena akāraṇātvāt nālambanam /
 
-evaṃ bāhyadūyañcaiva na yuktaṃ matigocaraḥ // Āv_2 //
+evaṃ bāhyadūyañcaiva na yuktaṃ matigocaraḥ // 2 //
+
 aṇuḥ kalāpaśceti bāhyo 'rthaḥ nālambanam, ekāṅgavaikalyāt // tatra sādhanaṃ sañcitākāramicchanti kila kecana /
 
-sarvo 'rtho bahvākāraḥ ataḥ tatra kenacidākāreṇa pratyakṣa ipyate /  
-paramāṇuṣvapyasti sañcitābhajñānotpattikāraṇabhāvaḥ /
+sarvo 'rtho bahvākāraḥ ataḥ tatra kenacidākāreṇa pratyakṣa ipyate / paramāṇuṣvapyasti sañcitābhajñānotpattikāraṇabhāvaḥ /
 
-aṇvākāro na vijñapterarthaḥ kaṭhinatādivat // Āv_3 //
+aṇvākāro na vijñapterarthaḥ kaṭhinatādivat // 3 //
+
 yathā kaṭhinatādi vidyamānamapi na cākṣuṣabuddhiviṣayaḥ / evamanutvamapi //
 
 bhaveddhaṭaśarāvādestathā sati samā matiḥ /
@@ -58,7 +57,8 @@ ghaṭaśarāvādiparamāṇuṣu bahuṣvapi na ko 'pi viśeṣo 'sti /
 
 yadi manyase grīvādyākāraḥ viśeṣakriyā yena buddherviśeṣaṇamupādhirbhavet / iti / ayamupādhirdhaṭādāvasti /
 
-nāsti tu dravyasatyaṇau // Āv_4 //
+nāsti tu dravyasatyaṇau // 4 //
+
 pramāṇabhedābhāvāt saḥ
 
 paramāṇuṣu dravyāntareṣvapi pārimaṇḍalye bhedo nāsti /
@@ -67,7 +67,8 @@ adravye 'sti tataḥ sa hi /
 
 ākārabhedaḥ saṃvṛtisatsvevāsti na tu paramāṇuṣu / ghaṭādayaśca saṃvṛtisanta eva //
 
-aṇunāṃ parihāre hi tadābhajñānaviplavāt // Āv_5 //
+aṇunāṃ parihāre hi tadābhajñānaviplavāt // 5 //
+
 dravyasatsu apanītasambandhiṣvapi[nīla-] varṇādivat svabuddhirna tyajyate / tathā sati indriyabuddhīnāṃ viṣayo bahirnāstītyupapadyate //
 
 yadantarheyarūpaṃ tu bahirvadavabhāsate /
@@ -76,7 +77,8 @@ so 'rthaḥ
 
 vāhyārthe 'vidyamāne antassadeva vahirvadavabhāsanamālambanapratyayaḥ /
 
-vijñānarūpatvāttatpratyayatayāpi ca // Āv_6 //
+vijñānarūpatvāttatpratyayatayāpi ca // 6 //
+
 antarvijñāna marthatayāvabhāsate tato utpadyate ceti dharmatādvayaviśiṣṭamityataḥ antassadevālambanapratyayaḥ //
 
 yadi tāvadevamavabhāsa eva vedyate / kathaṃ tadekadeśaḥ sahajātaḥ pratyayaḥ /
@@ -89,7 +91,8 @@ sahabhūto 'pi avyabhicārāt anyajātasya pratyayo bhavatī // naiyāyikāstu e
 
 krameṇāpi so 'rthāvabhāsaḥ svānurūpakāryotpattaye śaktiṃ vijñānadhārāṃ karotītyavirodhaḥ // yadi tarhi svarūpamevālambanapratyayaḥ / kathaṃ tat[rūpaṃ] cakṣuścopādāya cakṣurvijñānamutpadyate // [iti] /
 
-sahakārivaśādyaddhi śaktirūpaṃ [tat] indriyam // Āv_7 //
+sahakārivaśādyaddhi śaktirūpaṃ [tat] indriyam // 7 //
+
 indriyaṃ svakāryāt śaktirūpamevānumīyate na tu bhautikam /
 
 sā cāviruddhā vijñapteḥ
@@ -98,7 +101,8 @@ sā cāviruddhā vijñapteḥ
 
 evaṃ viṣayarūpakam /
 
-pravartete 'nādikālaṃ śaktiścānyonyahetuke // Āv_8 //
+pravartete 'nādikālaṃ śaktiścānyonyahetuke // 8 //
+
 cakṣurākhyāṃ śaktimantaḥ rūpañcopādāya vijñānamarthāvabhāsi ālambanādavibhaktamutpadyate / idaṃ dvayamapi anādikālamanyonyahetukam / kadācit vijñānasya śaktiparipākāt viṣayākāratā bhavati / kadācicca tadākāraśaktiḥ / vijñānaṃ sā ca ubhayamanyatvenānanyatvena ca yatheṣṭamucyatām / evamantarālambanaṃ dharmatādvayaviśiṣṭatvāt viṣayatayā upapadyate //
 
 ityācāryadiṅnāgakṛtā ālambanaparīkṣāvṛttiḥ samāptā

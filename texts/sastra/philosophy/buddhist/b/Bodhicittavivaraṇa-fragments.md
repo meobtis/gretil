@@ -3,6 +3,7 @@ title: Bodhicittavivaraṇa-fragments
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nAgArjuna-bodhicittavivaraNa-fragments
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-bodhicittavivaraNa-fragments.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: Richard Mahoney'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -23,48 +23,49 @@ keywords:
 ...
 
 phenapiṇḍopamaṃ rūpaṃ vedanā budbudopamā |  
-marīcisadṛśī saṃjñā saṃskārāḥ kadalīnibhāḥ || NagBhc_12
+marīcisadṛśī saṃjñā saṃskārāḥ kadalīnibhāḥ // 12 //
 
-māyopamaṃ ca vijñānaṃ ... NagBhc_13
+māyopamaṃ ca vijñānaṃ ... // 13 //
 
 ...
 
 parivrāṭkāmukaśunām ekasyāṃ pramadātanau |  
-kuṇapaḥ kāminī bhakṣya iti tisro vikalpanāḥ || NagBhc_20
+kuṇapaḥ kāminī bhakṣya iti tisro vikalpanāḥ // 20 //
 
 ...
 
 ātmagrahanivṛttyarthaṃ skandhadhātvādideśenā |  
-sāpi dhvastā mahābhāgaiś cittamātravyavasthayā || NagBhc_25
+sāpi dhvastā mahābhāgaiś cittamātravyavasthayā // 25 //
 
 ...
 
 cittamātram idaṃ sarvam iti yā deśanā muneḥ |  
-uttrāsaparihārārthaṃ bālānāṃ sā na 'tattvataḥ || NagBhc_27
+uttrāsaparihārārthaṃ bālānāṃ sā na 'tattvataḥ // 27 //
 
 ...
 
 na bodhyabodhakākāraṃ cittaṃ dṛṣṭaṃ tathāgataiḥ |  
-yatra boddhā ca bodhyaṃ ca tatra bodhir na vidyate || NagBhc_45
+yatra boddhā ca bodhyaṃ ca tatra bodhir na vidyate // 45 //
 
 alakṣaṇam anutpādam asaṃsthitam avāṅmayam |  
-ākāśaṃ bodhicittaṃ ca bodhir advayalakṣaṇā || NagBhc_46
+ākāśaṃ bodhicittaṃ ca bodhir advayalakṣaṇā // 46 //
 
 ...
 
-śūnyatāsiṃhanādena trasitāḥ sarvavādinaḥ | NagBhc_52
+śūnyatāsiṃhanādena trasitāḥ sarvavādinaḥ // 52 //
+
 ...
 
 guḍe madhuratā cāgner uṣṇatvaṃ prakṛtir yathā |  
-śūnyatā sarvadharmāṇāṃ tathā prakṛtir iṣyate || NagBhc_57
+śūnyatā sarvadharmāṇāṃ tathā prakṛtir iṣyate // 57 //
 
 ...
 
 deśanā lokanāthānāṃ sattvāśayavaśānugāḥ |  
-bhidyante bahudhā loka upāyair bahubhiḥ punaḥ || NagBhc_98
+bhidyante bahudhā loka upāyair bahubhiḥ punaḥ // 98 //
 
 gambhīrottānabhedena kva cid vobhayalakṣaṇā |  
-binnāpi deśanābhinnā śūnyatādvayalakṣanā || NagBhc_99
+binnāpi deśanābhinnā śūnyatādvayalakṣanā // 99 //
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 

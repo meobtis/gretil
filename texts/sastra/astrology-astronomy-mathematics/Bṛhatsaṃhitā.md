@@ -3,25 +3,29 @@ title: Bṛhatsaṃhitā
 category: Sastra / Astrology, astronomy, mathematics
 section: Sastra / Astrology, astronomy, mathematics
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_varAhamihira-bRhatsaMhitA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_varAhamihira-bRhatsaMhitA.xml
 author: Varāhamihira
-source_edition: of A.V.Tripathi (Sarasvati Bhavan Granthamala Edition) with reference
-  to H.Kern's text and his translation [variants marked by K. & K's tr.] and Utpala's
-  commentary [marked by U.]
+source_edition: of A.V.Tripathi (Sarasvati Bhavan Granthamala Edition) with reference to H.Kern's text and his translation [variants marked by K. & K's tr.] and Utpala's commentary [marked by U.]
 contributors:
 - 'data entry: Michio Yano'
 - 'contribution to GRETIL: Michio Yano'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Jyotiḥśāstra
 ---
 
 # Bṛhatsaṃhitā
+
+(2) Sandhi For the convenience of word search, internal and external vowel Sandhis are decomposed by^. eg. vizeSa^ukti < vizeSokti ca^iti < ceti horA^anyo < horAnyo ko +api < ko'pi Consonantal sandhis are retained.
+
+(3) Compounds Members of compound words are sometimes separated by^, but not consistent.
+
+(4) Others Varitants for the part beginning with \* are supplied in [ ] .
 
 1 upanayanādhyāyaḥ
 
@@ -39,7 +43,7 @@ keywords:
 
 1.04ab/ kṣititanaya^divasa^vāro na śubhakṛd iti yadi pitāmaha^prokte/
 
-1.04cd/ kuja^dinam aniṣṭam iti vā ko +atra viśeṣo nṛ^divya^*kṛteḥ[K.kṛte]//
+1.04cd/ kuja^dinam aniṣṭam iti vā ko +atra viśeṣo nṛ^divya^\*kṛteḥ[K.kṛte]//
 
 1.05ab/ ābrahma^ādi^viniḥsṛtam ālokya grantha^vistaraṃ kramaśaḥ/
 
@@ -77,23 +81,23 @@ keywords:
 
 atha^ataḥ sāṃvatsara^sūtraṃ vyākhyāsyāmaḥ
 
-2.(1) tatra sāṃvatsaro +abhijātaḥ priya^darśano vinītaveṣaḥ satyavāg anasūyakaḥ samaḥ susaṃhitā^upacita^gātra^sandhir avikalaś cāru^kara^caraṇa^nakha^nayana^cibuka^daśana^śravaṇa^lalāṭa^bhrū^uttama^aṅgo vapuṣmān gambhīra^udātta^ghoṣaḥ/ prāyaḥ śarīra^ākāra^*anuvarttino[K.anuvartino] hi guṇā doṣāś ca bhavanti/
+2.(1) tatra sāṃvatsaro +abhijātaḥ priya^darśano vinītaveṣaḥ satyavāg anasūyakaḥ samaḥ susaṃhitā^upacita^gātra^sandhir avikalaś cāru^kara^caraṇa^nakha^nayana^cibuka^daśana^śravaṇa^lalāṭa^bhrū^uttama^aṅgo vapuṣmān gambhīra^udātta^ghoṣaḥ/ prāyaḥ śarīra^ākāra^\*anuvarttino[K.anuvartino] hi guṇā doṣāś ca bhavanti/
 
-2.(2) tatra guṇāḥ---śucir dakṣaḥ pragalbho *vāggmī[K.vāgmī] pratibhānavān deśa^kāla^vit sāttviko na parṣad^bhīruḥ sahādhyāyibhir anabhibhavanīyaḥ kuśalo +avyasanī śāntika^pauṣṭika^abhicāra^snāna^vidyā^abhijño vibudha^arcana^vrata^upavāsa^nirataḥ svatantra^āścarya^utpādita^prabhāvaḥ pṛṣṭābhidhāyy anyatra daivāt yayād grahagaṇita^saṃhitā^horā^grantha^artha^vettā^iti/
+2.(2) tatra guṇāḥ---śucir dakṣaḥ pragalbho \*vāggmī[K.vāgmī] pratibhānavān deśa^kāla^vit sāttviko na parṣad^bhīruḥ sahādhyāyibhir anabhibhavanīyaḥ kuśalo +avyasanī śāntika^pauṣṭika^abhicāra^snāna^vidyā^abhijño vibudha^arcana^vrata^upavāsa^nirataḥ svatantra^āścarya^utpādita^prabhāvaḥ pṛṣṭābhidhāyy anyatra daivāt yayād grahagaṇita^saṃhitā^horā^grantha^artha^vettā^iti/
 
-2.(3) tatra grahagaṇite pauliśa^romaka^vāsiṣṭha^saura^paitāmaheṣu pañcasv eteṣu siddhānteṣu yuga^varṣa^ayana^ṛtu^māsa^pakṣa^ahorātra^yāma^muhūrta^*nāḍī[U.nāḍī^vināḍī]prāṇa^truṭi^truṭy^ādy^avayava^*ādikasya[K.ādyasya] kālasya kṣetrasya ca vettā/
+2.(3) tatra grahagaṇite pauliśa^romaka^vāsiṣṭha^saura^paitāmaheṣu pañcasv eteṣu siddhānteṣu yuga^varṣa^ayana^ṛtu^māsa^pakṣa^ahorātra^yāma^muhūrta^\*nāḍī[U.nāḍī^vināḍī]prāṇa^truṭi^truṭy^ādy^avayava^\*ādikasya[K.ādyasya] kālasya kṣetrasya ca vettā/
 
 2.(4) caturṇāṃ ca mānānāṃ saura^sāvana^nākṣatra^cāndrāṇām adhimāsaka^avama^sambhavasya ca kāraṇa^abhijñaḥ/
 
-2.(5) ṣaṣṭy^abda^yuga^varṣa^māsa^dina^horā^adhipatīnāṃ *pratipatti[K.pratipattivi]^cchedavit/
+2.(5) ṣaṣṭy^abda^yuga^varṣa^māsa^dina^horā^adhipatīnāṃ \*pratipatti[K.pratipattivi]^cchedavit/
 
-2.(6) saura^ādīnāṃ ca mānānām *asadṛśa^sadṛśa[K.sadṛśa^asadṛśa]yogya^ayogyatva^pratipādana^paṭuḥ/
+2.(6) saura^ādīnāṃ ca mānānām \*asadṛśa^sadṛśa[K.sadṛśa^asadṛśa]yogya^ayogyatva^pratipādana^paṭuḥ/
 
 2.(7) siddhānta^bhede +apy ayana^nivṛttau pratyakṣaṃ sama^maṇḍala^lekhā^samprayoga^abhyudita^aṃśakānāṃ [K.ca] chāyā^jala^yantra^dṛg^gaṇita^sāmyena pratipādana^kuśalaḥ/
 
 2.(8) sūrya^ādīnāṃ ca grahāṇām śīghra^manda^yāmya^uttara^nīca^uccagati^kāraṇa^abhijñaḥ/
 
-2.(9) sūrya^candramasoś ca grahaṇe grahaṇa^ādi^mokṣa^kāla^dik^pramāṇa^sthiti^vimarda^varṇa^*ādeśānām[K.deśānām] anāgata^graha^samāgama^yuddhānām ādeṣṭā/
+2.(9) sūrya^candramasoś ca grahaṇe grahaṇa^ādi^mokṣa^kāla^dik^pramāṇa^sthiti^vimarda^varṇa^\*ādeśānām[K.deśānām] anāgata^graha^samāgama^yuddhānām ādeṣṭā/
 
 2.(10) pratyeka^graha^bhramaṇa^yojana^kakṣyā^pramāṇa^prativiṣaya^yojana^pariccheda^kuśalaḥ[K.kuśalo]/
 
@@ -105,7 +109,7 @@ atha^ataḥ sāṃvatsara^sūtraṃ vyākhyāsyāmaḥ
 
 2.01cd/ nigadati na ca śiṣyebhyaḥ sa kathaṃ śāstra^arthavij jñeyaḥ//
 
-2.02ab/ grantho +anyathā^anyathā^*arthaṃ[K.arthaḥ] karaṇaṃ yaś ca^anyathā karoty abudhaḥ/
+2.02ab/ grantho +anyathā^anyathā^\*arthaṃ[K.arthaḥ] karaṇaṃ yaś ca^anyathā karoty abudhaḥ/
 
 2.02cd/ sa pitāmaham upagamya stauti naro vaiśikena^āryām//
 
@@ -123,33 +127,21 @@ uktan cārya^viṣṇu^guptena
 
 2.04d gacchet kadā cid anṛṣir manasā^api pāram//
 
-2.(13) horāśāstre +api [K.ca] rāśi^horā^dreṣkāṇa^navāṃśaka^dvādaśabhāga^triṃśadbhāga^bala^abala^parigraho grahāṇāṃ dik^sthāna^kāla^ceṣṭābhir aneka^prakāra^bala^nirdhāraṇaṃ prakṛti^dhātu^dravya^jāti^ceṣṭā^ādi^parigraho niṣeka^janma^kāla^vismāpana^pratyaya^ādeśa^sadyomaraṇa^āyurdāya^daśā^antardaśā^aṣṭaka^varga^rājayoga^candrayoga^dvigraha^ādiyogānāṃ nābhasa^ādīnām
-
-ca yogānām phalāny āśraya^bhāva^avalokana^niryāṇa^gaty^anūkāni *tatkāla[K.tātkālika]praśna^śubha^aśubha^nimittāni vivāha^ādīnām ca karmanāṃ karaṇam/
+2.(13) horāśāstre +api [K.ca] rāśi^horā^dreṣkāṇa^navāṃśaka^dvādaśabhāga^triṃśadbhāga^bala^abala^parigraho grahāṇāṃ dik^sthāna^kāla^ceṣṭābhir aneka^prakāra^bala^nirdhāraṇaṃ prakṛti^dhātu^dravya^jāti^ceṣṭā^ādi^parigraho niṣeka^janma^kāla^vismāpana^pratyaya^ādeśa^sadyomaraṇa^āyurdāya^daśā^antardaśā^aṣṭaka^varga^rājayoga^candrayoga^dvigraha^ādiyogānāṃ nābhasa^ādīnām ca yogānām phalāny āśraya^bhāva^avalokana^niryāṇa^gaty^anūkāni \*tatkāla[K.tātkālika]praśna^śubha^aśubha^nimittāni vivāha^ādīnām ca karmanāṃ karaṇam/
 
 2.(14) yātrāyāṃ tu [K.ca] tithi^divasa^karaṇa^nakṣatra^muhūrta^vilagna^yoga^deha^spandana^svapna^vijaya^snāna^grahayajña^gaṇa^yāga^agniliṅga^hasty^aśva^iṅgita^senā^pravāda^ceṣṭā^ādi^graha^ṣāḍguṇya^upāya^maṅgala^amaṅgala^śakuna^sainya^niveśa^bhūmayo +agnivarṇā mantri^cara^dūta^āṭavikānāṃ yathākālaṃ prayogāḥ paradurga^upalambha^upāyaś ca^ity uktaṃ ca^ācāryaiḥ/
 
 2.05ab/ jagati prasāritam iva^ālikhitam iva matau niṣiktam iva hṛdaye/
 
-2.05cd/ śāstraṃ yasya sabhagaṇaṃ na^ādeśā *niṣphalās[K.niḥphalās] tasya//
+2.05cd/ śāstraṃ yasya sabhagaṇaṃ na^ādeśā \*niṣphalās[K.niḥphalās] tasya//
 
 2.(15) saṃhitā^pāragaś ca daiva^cintako bhavati/
 
 2.(16) yatra +ete saṃhitā^padārthāḥ/
 
-2.(17.1) dina^kara^ādīnām grahāṇāṃ cārās teṣu ca teṣāṃ prakṛti^vikṛti^pramāṇa^varṇa^kiraṇa^dyuti^saṃsthāna^astamana^udaya^mārga^mārgāntara^vakra^anuvakra^ṛkṣa^graha^samāgama^cāra^ādibhiḥ phalāni nakṣatra^kūrma^vibhāgena deśeṣv *agastya^cāraḥ[K.agasticāraḥ]/ saptarṣi^cāraḥ /graha^bhaktayo
+2.(17.1) dina^kara^ādīnām grahāṇāṃ cārās teṣu ca teṣāṃ prakṛti^vikṛti^pramāṇa^varṇa^kiraṇa^dyuti^saṃsthāna^astamana^udaya^mārga^mārgāntara^vakra^anuvakra^ṛkṣa^graha^samāgama^cāra^ādibhiḥ phalāni nakṣatra^kūrma^vibhāgena deśeṣv \*agastya^cāraḥ[K.agasticāraḥ]/ saptarṣi^cāraḥ /graha^bhaktayo nakṣatra^vyūha^graha^śṛṅgāṭaka^graha^yuddha^graha^samāgama^graha^varṣa^phala^garbha^lakṣaṇa^rohiṇī^svāty^āṣāḍhīyogāḥ sadyovarṣa^kusumalatā^paridhi^pariveṣa^parigha^pavana^ulkā^digdāha^kṣiticalana^sandhyā^rāga^gandharvanagara^rajo^nirghāta^argha^kāṇḍa^sasyajanma^indradhvaja^indracāpa^vāstuvidyā^aṅgavidyā^vāyasavidyā^antaracakra^mṛgacakra^śvacakra^vātacakra^prāsādalakṣaṇa^pratimālakṣaṇa^pratiṣṭhāpana^vṛkṣāyurveda^udagārgala^nīrājana^\*khañjanaka[K.khañjana]^utpātaśānti^ mayūracitraka^ghṛta^kambala^khaḍga^paṭṭa^kṛkavāku^kūrma^go^aja^aśva^ibha^purūṣa[K.ū.puruṣa]^strī^lakṣaṇāny
 
-nakṣatra^vyūha^graha^śṛṅgāṭaka^graha^yuddha^graha^samāgama^graha^varṣa^phala^garbha^lakṣaṇa^rohiṇī^svāty^āṣāḍhīyogāḥ
-
-sadyovarṣa^kusumalatā^paridhi^pariveṣa^parigha^pavana^ulkā^digdāha^kṣiticalana^sandhyā^rāga^gandharvanagara^rajo^nirghāta^argha^kāṇḍa^sasyajanma^indradhvaja^indracāpa^vāstuvidyā^aṅgavidyā^vāyasavidyā^antaracakra^mṛgacakra^śvacakra^vātacakra^prāsādalakṣaṇa^pratimālakṣaṇa^pratiṣṭhāpana^vṛkṣāyurveda^udagārgala^nīrājana^*khañjanaka[K.khañjana]^utpātaśānti^
-
-mayūracitraka^ghṛta^kambala^khaḍga^paṭṭa^kṛkavāku^kūrma^go^aja^aśva^ibha^purūṣa[K.ū.puruṣa]^strī^lakṣaṇāny
-
-2.(17.2) antaḥpura^cintā^piṭakalakṣaṇa^upānaccheda^vastraccheda^cāmara^daṇḍa^*śayana[K.śayyā]^āsanalakṣaṇa^ratnaparīkṣā dīpalakṣaṇaṃ dantakāṣṭha^ādy^āśritāni śubha^aśubhāni nimittāni sāmānyāni ca jagataḥ pratipuruṣaṃ pārthive ca pratikṣaṇam ananyakarma^abhiyuktena daivajñena cintayitavyāni/ na ca^ekākinā śakyante +aharniśam avadhārayituṃ nimittāni/ tasmāt
-
-subhṛtena^eva daivajñena anye *+api[K.omitted] tadvidaś catvāraḥ *kartavyāḥ[K.bhartavyāḥ]/tatra^ekena^aindrī ca^āgneyī ca dig avalokayitavyā/ yāmyā nairṛtī ca^anyena^evaṃ vāruṇī vāyavyā ca^uttarā ca^aiśāni ca^iti/ yasmād *ulkā^pāta^ādīni[K.nimittāni] śīghram *apagacchati[K.upagacchati]^iti/ *tasyāś[K.teṣāṃ]
-
-ca^ākāra^varṇa^sneha^pramāna^ādi^graha^ṛkṣa^upaghāta^ādibhiḥ phalāni bhavanti/
+2.(17.2) antaḥpura^cintā^piṭakalakṣaṇa^upānaccheda^vastraccheda^cāmara^daṇḍa^\*śayana[K.śayyā]^āsanalakṣaṇa^ratnaparīkṣā dīpalakṣaṇaṃ dantakāṣṭha^ādy^āśritāni śubha^aśubhāni nimittāni sāmānyāni ca jagataḥ pratipuruṣaṃ pārthive ca pratikṣaṇam ananyakarma^abhiyuktena daivajñena cintayitavyāni/ na ca^ekākinā śakyante +aharniśam avadhārayituṃ nimittāni/ tasmāt subhṛtena^eva daivajñena anye \*+api[K.omitted] tadvidaś catvāraḥ \*kartavyāḥ[K.bhartavyāḥ]/tatra^ekena^aindrī ca^āgneyī ca dig avalokayitavyā/ yāmyā nairṛtī ca^anyena^evaṃ vāruṇī vāyavyā ca^uttarā ca^aiśāni ca^iti/ yasmād \*ulkā^pāta^ādīni[K.nimittāni] śīghram \*apagacchati[K.upagacchati]^iti/ \*tasyāś[K.teṣāṃ] ca^ākāra^varṇa^sneha^pramāna^ādi^graha^ṛkṣa^upaghāta^ādibhiḥ phalāni bhavanti/
 
 uktaṃ ca gargeṇa maharṣiṇā
 
@@ -165,7 +157,7 @@ uktaṃ ca gargeṇa maharṣiṇā
 
 2.08cd/ tathā^asāṃvatsaro rājā bhramyaty andha iva^adhvani//
 
-2.09ab/ *muhūrta[K.muhūrtaṃ]^tithi^nakṣatram ṛtavaś ca^ayane tathā/
+2.09ab/ \*muhūrta[K.muhūrtaṃ]^tithi^nakṣatram ṛtavaś ca^ayane tathā/
 
 2.09cd/ sarvāṇy eva^akulāni syur na syāt sāṃvatsaro yadi//
 
@@ -193,7 +185,7 @@ uktaṃ ca gargeṇa maharṣiṇā
 
 2.15cd/ kṛta^ādeśo na sarvatra praṣṭavyo na sa daivavit//
 
-2.16ab/ aviditvā^eva *yat[K.yaḥ]^śāstraṃ daivajñatvaṃ prapadyate/
+2.16ab/ aviditvā^eva \*yat[K.yaḥ]^śāstraṃ daivajñatvaṃ prapadyate/
 
 2.16cd/ sa paṅkti^dūṣakaḥ pāpo jñeyo nakṣatra^sūcakaḥ//
 
@@ -215,7 +207,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 2.20ab/ na tat sahasraṃ kariṇāṃ vājināṃ ca caturguṇam/
 
-2.20cd/ karoti deśa^kālajño *yathā^eko[K.yad eko]^daivacintakaḥ//
+2.20cd/ karoti deśa^kālajño \*yathā^eko[K.yad eko]^daivacintakaḥ//
 
 2.21ab/ duḥsvapna^durvicintita^duṣprekṣita^duṣkṛtāni karmāṇi/
 
@@ -227,7 +219,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 3 ādityacārādhyāyaḥ
 
-3.01ab/ āśleṣā^ardhād dakṣiṇam uttaram ayanaṃ *raver[K.omitted] dhaniṣṭhā^adyam/
+3.01ab/ āśleṣā^ardhād dakṣiṇam uttaram ayanaṃ \*raver[K.omitted] dhaniṣṭhā^adyam/
 
 3.01cd/ nūnaṃ kadā cid āsīd yena^uktam pūrva^śāstreṣu//
 
@@ -261,7 +253,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 3.09ab/ teṣām udaye rūpāṇy ambhaḥ kaluṣaṃ rajo^vṛtaṃ vyoma/
 
-3.09cd/ naga^taru^śikhara^*āmardī[K.vimardī] saśarkaro mārutaś caṇḍaḥ//
+3.09cd/ naga^taru^śikhara^\*āmardī[K.vimardī] saśarkaro mārutaś caṇḍaḥ//
 
 3.10ab/ ṛtu^viparītās taravo dīptā mṛga^pakṣiṇo diśāṃ dāhāḥ/
 
@@ -277,21 +269,21 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 3.13ab/ kṣut^pramlāna^śarīrā munayo +apy utsṛṣṭa^dharma^sac^caritāḥ/
 
-3.13cd/ nirmāṃsa^bāla^hastāḥ kṛcchreṇa +āyānti *para^deśam[K.paradeśān]//
+3.13cd/ nirmāṃsa^bāla^hastāḥ kṛcchreṇa +āyānti \*para^deśam[K.paradeśān]//
 
 3.14ab/ taskara^vilupta^vittāḥ pradīrgha^niḥśvāsa^mukulita^akṣi^puṭāḥ/
 
-3.14cd/ santaḥ sanna^śarīrāḥ śoka^udbhava^*vāṣpa[K's tr. bāṣpa]ruddha^dṛśaḥ//
+3.14cd/ santaḥ sanna^śarīrāḥ śoka^udbhava^\*vāṣpa[K's tr. bāṣpa]ruddha^dṛśaḥ//
 
 3.15ab/ kṣāmā jugupsamānāḥ svanṛpati^paracakra^pīḍitā manujāḥ/
 
-3.15cd/ svanṛpati^caritaṃ karma *na[K.ca] *purā kṛtaṃ[K.parākṛtaṃ, K's tr. purākṛtaṃ] prabruvanty anye//
+3.15cd/ svanṛpati^caritaṃ karma \*na[K.ca] \*purā kṛtaṃ[K.parākṛtaṃ, K's tr. purākṛtaṃ] prabruvanty anye//
 
 3.16ab/ garbheṣv api niṣpannā vārimuco na prabhūta^vārimucaḥ/
 
 3.16cd/ sarito yānti tanutvaṃ kva cit kvacij jāyate sasyam//
 
-3.17ab/ daṇḍe narendra^mṛtyur vyādhi^bhayaṃ syāt *kabandha^saṃsthāne[K.kavandhasaṃsthāne]/
+3.17ab/ daṇḍe narendra^mṛtyur vyādhi^bhayaṃ syāt \*kabandha^saṃsthāne[K.kavandhasaṃsthāne]/
 
 3.17cd/ dhvāṅkṣe ca taskara^bhayaṃ durbhikṣaṃ kīlake +arkasthe//
 
@@ -303,7 +295,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 3.19cd/ sita^rakta^pīta^kṛṣṇais tair viddho +arko +anuvarṇaghnaḥ//
 
-3.20ab/ *dvaśyante[K.& ū.dṛśyante] ca yatas te ravi^bimbasya^utthitā mahā^utpātāḥ/
+3.20ab/ \*dvaśyante[K.& ū.dṛśyante] ca yatas te ravi^bimbasya^utthitā mahā^utpātāḥ/
 
 3.20cd/ āgacchati lokānāṃ tena^eva bhayaṃ pradeśena//
 
@@ -311,7 +303,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 3.21cd/ pīto narendra^putraṃ śvetas tu purohitaṃ hanti//
 
-3.22ab/ citro +atha vā^api dhūmro raviraśmir *vyākulām[K.vyākulāṃ] karoty *ūrdham[K.mahīm]/
+3.22ab/ citro +atha vā^api dhūmro raviraśmir \*vyākulām[K.vyākulāṃ] karoty \*ūrdham[K.mahīm]/
 
 3.22cd/ taskara^śastra^nipātair yadi salilaṃ na^āśu pātayati//
 
@@ -329,7 +321,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 3.26ab/ grīṣme rakto bhayakṛd varṣāsv asitaḥ karoty anāvṛṣṭim/
 
-3.26cd/ hemante pīto +arkaḥ karoti *na cireṇa[K.acireṇa] roga^bhayam//
+3.26cd/ hemante pīto +arkaḥ karoti \*na cireṇa[K.acireṇa] roga^bhayam//
 
 3.27ab/ suracāpa^pāṭita^tanur nṛpati^virodha^pradaḥ sahasrāṃśuḥ/
 
@@ -345,19 +337,19 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 3.30ab/ śaśa^rudhira^nibhe bhānau nabhas^tala^sthe bhavanti saṅgrāmāḥ/
 
-3.30cd/ śaśi^sadṛśe *nṛpati^badhaḥ[K.nṛpati^vaddhaḥ] kṣipraṃ ca^anyo nṛpo bhavati//
+3.30cd/ śaśi^sadṛśe \*nṛpati^badhaḥ[K.nṛpati^vaddhaḥ] kṣipraṃ ca^anyo nṛpo bhavati//
 
-3.31ab/ kṣut^mārakṛt ghaṭa^nibhaḥ khaṇḍo *janahā[K.nṛpahā] vidīdhitir bhayadaḥ/
+3.31ab/ kṣut^mārakṛt ghaṭa^nibhaḥ khaṇḍo \*janahā[K.nṛpahā] vidīdhitir bhayadaḥ/
 
 3.31cd/ toraṇa^rūpaḥ purahā chatra^nibho deśa^nāśāya//
 
 3.32ab/ dhvaja^cāpa^nibhe yuddhāni bhāskare vepane ca rūkṣe ca/
 
-3.32cd/ kṛṣṇā rekhā savitari yadi hanti tato *nṛpaṃ[K.nṛpaṃ tataḥ] sacivaḥ//
+3.32cd/ kṛṣṇā rekhā savitari yadi hanti tato \*nṛpaṃ[K.nṛpaṃ tataḥ] sacivaḥ//
 
-3.33ab/ *dina^karam[K.divasakaram] *udaya^asta^saṃsthitam[K.udayasaṃsthitam] ulkā^aśani^vidyuto yadā hanyuḥ/
+3.33ab/ \*dina^karam[K.divasakaram] \*udaya^asta^saṃsthitam[K.udayasaṃsthitam] ulkā^aśani^vidyuto yadā hanyuḥ/
 
-3.33cd/ narapati^maraṇaṃ vindyāt tadā^anyarāja^*pratiṣṭhā[K.pratiṣṭhāṃ] ca//
+3.33cd/ narapati^maraṇaṃ vindyāt tadā^anyarāja^\*pratiṣṭhā[K.pratiṣṭhāṃ] ca//
 
 3.34ab/ pratidivasam ahima^kiraṇaḥ pariveṣī sandhyayor dvayor atha vā/
 
@@ -395,7 +387,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 4.02ab/ salila^maye śaśini raver dīdhitayo mūrchitās tamo naiśam/
 
-4.02cd/ kṣapayanti darpaṇa^udara*nihitā[K.nihatā] iva mandirasya^antaḥ//
+4.02cd/ kṣapayanti darpaṇa^udara\*nihitā[K.nihatā] iva mandirasya^antaḥ//
 
 4.03ab/ tyajato +arka^talaṃ śaśinaḥ paścād avalambate yathā śauklyam/
 
@@ -405,13 +397,13 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 4.04cd/ bhavati śaśino +aparāhṇe paścād bhāge ghaṭasya^iva
 
-4.05ab/ aindrasya śīta^kiraṇo mūla^āṣāḍhā^dvayasya *ca^āyātaḥ[K.vā yātaḥ]/
+4.05ab/ aindrasya śīta^kiraṇo mūla^āṣāḍhā^dvayasya \*ca^āyātaḥ[K.vā yātaḥ]/
 
-4.05cd/ yāmyena *vīja[K.ū.bīja]^jalacara^kānanahā vahni^bhayadaś ca//
+4.05cd/ yāmyena \*vīja[K.ū.bīja]^jalacara^kānanahā vahni^bhayadaś ca//
 
 4.06ab/ dakṣiṇa^pārśvena gataḥ śaśī viśākhā^anurādhayoḥ pāpaḥ/
 
-4.06cd/ madhyena tu praśastaḥ *pitṛdeva[K.pitryasya]^viśākhayoś ca^api//
+4.06cd/ madhyena tu praśastaḥ \*pitṛdeva[K.pitryasya]^viśākhayoś ca^api//
 
 4.07ab/ ṣaḍ anāgatāni pauṣṇād dvādaśa raudrāc ca madhya^yogīni/
 
@@ -453,7 +445,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 4.16cd/ dakṣiṇa^tuṅgaś candro durbhikṣa^bhayāya nirdiṣṭaḥ//
 
-4.17ab/ śṛṅgeṇa^ekena^*indur[K.induṃ] vilīnam atha vā^apy avāṅmukhaṃ *śṛṅgam[K.aśṛṅgam]/
+4.17ab/ śṛṅgeṇa^ekena^\*indur[K.induṃ] vilīnam atha vā^apy avāṅmukhaṃ \*śṛṅgam[K.aśṛṅgam]/
 
 4.17cd/ sampūrṇaṃ ca^abhinavaṃ dṛṣṭvā^eko jīvitād bhraśyet//
 
@@ -479,7 +471,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 4.22a bhinnaḥ sitena magadhān yavanān pulindān
 
-4.22b nepāla^bhṛṅgi^*marukaccha[K's tr. marukucca]^surāṣṭra^madrān/
+4.22b nepāla^bhṛṅgi^\*marukaccha[K's tr. marukucca]^surāṣṭra^madrān/
 
 4.22c pāñcāla^kaikaya^kulūtaka^puruṣādān
 
@@ -515,7 +507,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 4.29ab/ bhasma^nibhaḥ paruṣo +aruṇa^mūrtiḥ śīta^karaḥ kiraṇaiḥ parihīṇaḥ/
 
-4.29cd/ śyāva^tanuḥ sphuṭitaḥ sphuraṇo vā *kṣuḍ^ḍamara[K.kṣutsamarā]^āmaya^caura^bhayāya//
+4.29cd/ śyāva^tanuḥ sphuṭitaḥ sphuraṇo vā \*kṣuḍ^ḍamara[K.kṣutsamarā]^āmaya^caura^bhayāya//
 
 4.30ab/ prāleya^kunda^kumuda^sphaṭika^avadāto yatnād iva^adrisutayā parimṛjya candraḥ/
 
@@ -545,7 +537,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.04ab/ yadi mūrto bhavicārī śiro +atha vā bhavati maṇḍalī rāhuḥ/
 
-5.04cd/ bhagaṇa^ardhena^*antaritau[K.antarito] gṛhṇāti kathaṃ niyata^cāraḥ//
+5.04cd/ bhagaṇa^ardhena^\*antaritau[K.antarito] gṛhṇāti kathaṃ niyata^cāraḥ//
 
 5.05ab/ aniyata^cāraḥ khalu ced upalabdhiḥ saṃkhyayā kathaṃ tasya/
 
@@ -563,7 +555,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.08cd/ pragrahaṇam ataḥ paścān na^indor bhānoś ca pūrva^ardhāt//
 
-5.09ab/ vṛkṣasya svacchāyā yathā^*ekapārśve[K.ekapārśvena] bhavati *dīrghacayā[K.dīrghā ca]/
+5.09ab/ vṛkṣasya svacchāyā yathā^\*ekapārśve[K.ekapārśvena] bhavati \*dīrghacayā[K.dīrghā ca]/
 
 5.09cd/ niśi niśi tadvad bhūmer āvaraṇa^vaśād dineśasya//
 
@@ -607,7 +599,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.19cd/ brahma^śaśi^indra^kuberā varuṇa^agni^yamāś ca vijñeyāḥ//
 
-5.20ab/ brāhme dvija^paśu^*vṛddhiḥ kṣema^ārogyāṇi[K.vṛddhikṣemārogyāṇi] sasya^sampat^ca/
+5.20ab/ brāhme dvija^paśu^\*vṛddhiḥ kṣema^ārogyāṇi[K.vṛddhikṣemārogyāṇi] sasya^sampat^ca/
 
 5.20cd/ tadvat saumye tasmin pīḍā viduṣām avṛṣṭiś ca//
 
@@ -641,9 +633,9 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.28ab/ ardha^udita^uparakto naikṛtikān hanti sarvayajñāṃś ca/
 
-5.28cd/ agny^upajīvi^guṇa^adhika^vipra^āśramiṇo *yuge +abhyuditaḥ[K.ayugābhyuditaḥ]//
+5.28cd/ agny^upajīvi^guṇa^adhika^vipra^āśramiṇo \*yuge +abhyuditaḥ[K.ayugābhyuditaḥ]//
 
-5.29ab/ karṣaka^*pākhaṇḍi[K.pāṣaṇḍi]^vaṇik^kṣatriya^bala^nāyakān *dvitīyāṃśe[K.dvitīye +aṃśe]/
+5.29ab/ karṣaka^\*pākhaṇḍi[K.pāṣaṇḍi]^vaṇik^kṣatriya^bala^nāyakān \*dvitīyāṃśe[K.dvitīye +aṃśe]/
 
 5.29cd/ kāruka^śūdra^mlecchān kha^tṛtīyāmśe samantrijanān//
 
@@ -687,7 +679,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.39cd/ ṣaṣṭhe tu sasya^kavi^lekhaka^geya^saktān hanty aśmaka^tripura^śāli^yutāṃś ca deśān//
 
-5.40ab/ tulādhare +avanty^aparāntya^sādhūn vaṇig^daśārṇān *marukacchapāṃś[K.bharukacchapāṃś] ca/
+5.40ab/ tulādhare +avanty^aparāntya^sādhūn vaṇig^daśārṇān \*marukacchapāṃś[K.bharukacchapāṃś] ca/
 
 5.40cd/ aliny atha^udumbara^madra^colān drumān sayaudheya^viṣa^āyudhīyān//
 
@@ -697,7 +689,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.42ab/ kumbhe +antargirijān sapaścima^janān bhāra^udvahāṃs taskarān ābhīrān darada^ārya^siṃha^purakān hanyāt tathā barbarān/(checked)
 
-5.42cd/ mīne sāgarakūla^sāgara^jala^dravyāṇi *vanyān[K.mānyān] janān prājñān vāryupajīvinaś ca bhaphalaṃ kūrma^upadeśād vadet//
+5.42cd/ mīne sāgarakūla^sāgara^jala^dravyāṇi \*vanyān[K.mānyān] janān prājñān vāryupajīvinaś ca bhaphalaṃ kūrma^upadeśād vadet//
 
 5.43ab/ savya^apasavya^leha^grasana^nirodha^avamardana^ārohāḥ/
 
@@ -707,7 +699,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.44cd/ apasavye narapati^taskara^avamardaiḥ prajānāśaḥ//
 
-5.45ab/ *jihva^upaleḍhi[K.jihvevaleḍhi] paritas timira^nudo maṇḍalaṃ yadi sa lehaḥ/
+5.45ab/ \*jihva^upaleḍhi[K.jihvevaleḍhi] paritas timira^nudo maṇḍalaṃ yadi sa lehaḥ/
 
 5.45cd/ pramudita^samasta^bhūtā prabhūta^toyā ca tatra mahī//
 
@@ -721,13 +713,13 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.48ab/ avamardanam iti niḥśeṣam eva sañchādya yadi ciraṃ tiṣṭhet/
 
-5.48cd/ hanyāt pradhāna^bhūpān *pradhāna^deśāṃś[K.pradhānadeśān pradhānabhūpāṃś] ca timira^mayaḥ//
+5.48cd/ hanyāt pradhāna^bhūpān \*pradhāna^deśāṃś[K.pradhānadeśān pradhānabhūpāṃś] ca timira^mayaḥ//
 
 5.49ab/ vṛtte grahe yadi tamas tatkṣaṇam āvṛtya dṛśyate bhūyaḥ/
 
 5.49cd/ ārohaṇam ity anyonya^mardanair bhaya^karaṃ rājñām//
 
-5.50ab/ darpaṇa iva^ekadeśe *sabāṣpa[K.savāṣpa]^niḥśvāsa^māruta^upahataḥ/
+5.50ab/ darpaṇa iva^ekadeśe \*sabāṣpa[K.savāṣpa]^niḥśvāsa^māruta^upahataḥ/
 
 5.50cd/ dṛśyeta^āghrātaṃ tat suvṛṣṭi^vṛddhy^āvahaṃ jagataḥ//
 
@@ -743,7 +735,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.53cd/ agni^bhayam anala^varṇe pīḍā ca hutāśavṛttīnām//
 
-5.54ab/ harite roga^*ulbaṇatā[K.ulvaṇatā] sasyānām ītibhiś ca vidhvaṃsaḥ/
+5.54ab/ harite roga^\*ulbaṇatā[K.ulvaṇatā] sasyānām ītibhiś ca vidhvaṃsaḥ/
 
 5.54cd/ kapile śīghraga^sattva^mleccha^dhvaṃso +atha durbhikṣam//
 
@@ -761,7 +753,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.58ab/ dūrvākāṇḍa^śyāme hāridre vā^api nirdiśet marakam/
 
-5.58cd/ aśani^bhaya^sampradāyī *pāṭala[K.pāṭali]^kusuma^upamo rāhuḥ//
+5.58cd/ aśani^bhaya^sampradāyī \*pāṭala[K.pāṭali]^kusuma^upamo rāhuḥ//
 
 5.59ab/ pāṃśu^vilohita^rūpaḥ kṣatra^dhvaṃsāya bhavati vṛṣṭeś ca/
 
@@ -795,11 +787,11 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.66cd/ sindhu^taṭa^vāsinām apy udag^diśaṃ saṃśritānāṃ ca//
 
-5.67ab/ bhṛgutanaye rāhugate *dāśeraka[K.daserakāḥ]kaikayāḥ sayaudheyāḥ/
+5.67ab/ bhṛgutanaye rāhugate \*dāśeraka[K.daserakāḥ]kaikayāḥ sayaudheyāḥ/
 
 5.67cd/ āryāvarttāḥ śibayaḥ strī^saciva^gaṇāś ca pīḍyante//
 
-5.68ab/ saure maru^bhava^puṣkara*saurāṣṭrika[K.saurāṣṭrā]^dhātavo +arbuda^antyajanāḥ/
+5.68ab/ saure maru^bhava^puṣkara\*saurāṣṭrika[K.saurāṣṭrā]^dhātavo +arbuda^antyajanāḥ/
 
 5.68cd/ gomanta^pāriyātra^āśritāś[K's tr. gomantaḥ pāriyātrā] ca nāśaṃ vrajanty āśu//
 
@@ -807,7 +799,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.69b kalmāṣān atha śūrasena^sahitān kāśīś ca santāpayet/
 
-5.69c *hanyād[K.hanyād ca] āśu kaliṅgadeśa^nṛpatiṃ sa^amātya^bhṛtyaṃ tamo
+5.69c \*hanyād[K.hanyād ca] āśu kaliṅgadeśa^nṛpatiṃ sa^amātya^bhṛtyaṃ tamo
 
 5.69d dṛṣṭaṃ kṣatriya^tāpadaṃ janayati kṣemaṃ subhikṣa^anvitam//
 
@@ -825,13 +817,13 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.72c vaṅga^aṅga^kāśi^manujāṃś ca dunoti rāhur
 
-5.72d vṛṣṭiṃ ca karṣakajana^*abhimatāṃ[K.anumatāṃ] karoti//
+5.72d vṛṣṭiṃ ca karṣakajana^\*abhimatāṃ[K.anumatāṃ] karoti//
 
-5.73ab/ pīḍā^karaṃ phālgunamāsi parva *vaṅga^aśmaka^avantika[K.vantaka]^mekalānām/
+5.73ab/ pīḍā^karaṃ phālgunamāsi parva \*vaṅga^aśmaka^avantika[K.vantaka]^mekalānām/
 
-5.73cd/ *nṛtyajña[K.nṛttajña]^sasya^pravara^aṅganānāṃ dhanuṣkara^kṣatra^tapasvināṃ ca//
+5.73cd/ \*nṛtyajña[K.nṛttajña]^sasya^pravara^aṅganānāṃ dhanuṣkara^kṣatra^tapasvināṃ ca//
 
-5.74a *caitryāṃ[K.caitre] tu citrakara^lekha^geya^saktān
+5.74a \*caitryāṃ[K.caitre] tu citrakara^lekha^geya^saktān
 
 5.74b rūpopajīvi^nigamajña^hiraṇya^paṇyān/
 
@@ -839,9 +831,9 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.74d tāpaḥ spṛśaty amarapo +atra vicitra^varṣī//
 
-5.75ab/ vaiśākha^*māse[K.māsi] grahaṇe vināśam āyānti karpāsa^tilāḥ sa^mudgāḥ/
+5.75ab/ vaiśākha^\*māse[K.māsi] grahaṇe vināśam āyānti karpāsa^tilāḥ sa^mudgāḥ/
 
-5.75cd/ ikṣvāku^yaudheya^śakāḥ kaliṅgāḥ *sopa^plavāḥ[K.sopadravāḥ] kintu subhikṣam asmin//
+5.75cd/ ikṣvāku^yaudheya^śakāḥ kaliṅgāḥ \*sopa^plavāḥ[K.sopadravāḥ] kintu subhikṣam asmin//
 
 5.76ab/ jyeṣṭhe[K.jyaiṣṭhe] narendra^dvija^rājapatnyaḥ sasyāni vṛṣṭiś ca mahāgaṇāś ca/
 
@@ -861,7 +853,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.79a kaliṅga^vaṅgān magadhān surāṣṭrān
 
-5.79b mlecchān suvīrān *darada^aśmakāṃś[K.daradāñ chakāṃś] ca/
+5.79b mlecchān suvīrān \*darada^aśmakāṃś[K.daradāñ chakāṃś] ca/
 
 5.79c strīṇāṃ ca garbhān asuro nihanti
 
@@ -869,9 +861,9 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.80a kāmboja^cīna^yavanān saha śalyahṛdbhir
 
-5.80b *bāhlīka[K.vālhīka]^sindhutaṭa^vāsijanāṃś ca hanyāt/
+5.80b \*bāhlīka[K.vālhīka]^sindhutaṭa^vāsijanāṃś ca hanyāt/
 
-5.80c *ānartta[K.ānarta]^pauṇḍra^bhiṣajaś ca tathā kirātān
+5.80c \*ānartta[K.ānarta]^pauṇḍra^bhiṣajaś ca tathā kirātān
 
 5.80d dṛṣṭo +asuro +aśvayuji bhūri^subhikṣa^kṛc ca//
 
@@ -905,13 +897,13 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.88ab/ prāk pragrahaṇaṃ yasmin paścād apasarpaṇaṃ tu taj jaraṇam/
 
-5.88cd/ kṣut^śastra^bhaya^*udvignā na[K.udvignāḥ kva] śaraṇam upayānti tatra janāḥ//
+5.88cd/ kṣut^śastra^bhaya^\*udvignā na[K.udvignāḥ kva] śaraṇam upayānti tatra janāḥ//
 
 5.89ab/ madhye yadi prakāśaḥ prathamaṃ tan madhya^vidaraṇaṃ nāma/
 
 5.89cd/ antaḥkopa^karaṃ syāt subhikṣadaṃ na^ativṛṣṭi^karam//
 
-5.90ab/ paryanteṣu vimalatā bahulaṃ madhye tamo *+antya[K.anta]^daraṇa^ākhyaḥ/
+5.90ab/ paryanteṣu vimalatā bahulaṃ madhye tamo \*+antya[K.anta]^daraṇa^ākhyaḥ/
 
 5.90cd/ madhyākhyadeśa^nāśaḥ śārada^sasya^kṣayaś ca^asmin//
 
@@ -933,9 +925,9 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 5.95ab/ nirghātaḥ suracāpaṃ daṇḍaś ca kṣud^bhayaṃ sa^paracakram/
 
-5.95cd/ *grahayuddhe[K.grahayuddhaṃ] nṛpa^yuddhaṃ ketuś ca tad eva sandṛṣṭaḥ//
+5.95cd/ \*grahayuddhe[K.grahayuddhaṃ] nṛpa^yuddhaṃ ketuś ca tad eva sandṛṣṭaḥ//
 
-5.96ab/ avikṛtasalila*nipātaiḥ[K.nipāte] saptāha^antaḥ subhikṣam ādeśyam/
+5.96ab/ avikṛtasalila\*nipātaiḥ[K.nipāte] saptāha^antaḥ subhikṣam ādeśyam/
 
 5.96cd/ yac ca^aśubhaṃ grahaṇajaṃ tat sarvaṃ nāśan upayāti//
 
@@ -951,7 +943,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 6.01ab/ yady udaya^ṛkṣād vakraṃ karoti navama^aṣṭa^saptama^ṛkṣeṣu/
 
-6.01cd/ tad*vaktrām[K.vakram ū.vaktram] uṣṇam udaye pīḍā^karam agnivārttānām//
+6.01cd/ tad\*vaktrām[K.vakram ū.vaktram] uṣṇam udaye pīḍā^karam agnivārttānām//
 
 6.02ab/ dvādaśa^daśama^ekādaśa^nakṣatrād vakrite kuje +aśru^mukham/
 
@@ -981,7 +973,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 6.08cd/ pāṇḍyo nṛpo vinaśyati śastra^udyogād bhayam avṛṣṭiṃ//
 
-6.09ab/ bhittvā *maghā[K.maghāṃ] viśākhāṃ bhindan bhaumaḥ karoti durbhikṣam/
+6.09ab/ bhittvā \*maghā[K.maghāṃ] viśākhāṃ bhindan bhaumaḥ karoti durbhikṣam/
 
 6.09cd/ marakaṃ karoti ghoraṃ yadi bhittvā rohiṇīṃ yāti//
 
@@ -989,11 +981,11 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 6.10cd/ dhūmāyan sa^śikho vā vinihanyāt pāriyātra^sthān//
 
-6.11ab/ prājāpatye śravaṇe mūle *triṣu ca^uttareṣu[K.tisṛṣūttarāsu] śākre ca/
+6.11ab/ prājāpatye śravaṇe mūle \*triṣu ca^uttareṣu[K.tisṛṣūttarāsu] śākre ca/
 
 6.11cd/ vicaran ghana^nivahānām upaghāta^karaḥ kṣamā^tanayaḥ//
 
-6.12ab/ cāra^udayāḥ praśastāḥ śravaṇa^maghā^āditya*hasta^mūleṣu[K.mūlahasteṣu]/
+6.12ab/ cāra^udayāḥ praśastāḥ śravaṇa^maghā^āditya\*hasta^mūleṣu[K.mūlahasteṣu]/
 
 6.12cd/ ekapadā^aśvi^viśākhā^prājāpatyeṣu ca kujasya//
 
@@ -1011,7 +1003,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 7.01cd/ jala^dahana^pavana^bhaya^kṛd dhānya^argha^kṣaya^vivṛddhau vā//
 
-7.02ab/ vicaran śravaṇa^dhaniṣṭhā^prajāpatya[U.prājāpatya]^indu*vaiśvadevāni[K.viśvadaivāni]/
+7.02ab/ vicaran śravaṇa^dhaniṣṭhā^prajāpatya[U.prājāpatya]^indu\*vaiśvadevāni[K.viśvadaivāni]/
 
 7.02cd/ mṛdnan hima^kara^tanayaḥ karoty avṛṣṭiṃ sa^roga^bhayām//
 
@@ -1019,7 +1011,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 7.03cd/ śastra^nipāta^kṣud^bhaya^roga^anāvṛṣṭi^santāpaiḥ//
 
-7.04ab/ hasta^ādīni *caran[K.vicaran] ṣaḍṛkṣāṇy upapīḍayan gavām aśubhaḥ/
+7.04ab/ hasta^ādīni \*caran[K.vicaran] ṣaḍṛkṣāṇy upapīḍayan gavām aśubhaḥ/
 
 7.04cd/ sneha^rasa^argha^vivṛddhiṃ karoti ca^urvīṃ prabhūta^annām//
 
@@ -1041,7 +1033,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 7.09ab/ prākṛta^saṃjñā vāyavya^yāmya^paitāmahāni bahulāś ca/
 
-7.09cd/ miśrā gatiḥ pradiṣṭā śaśi^śiva^pitṛ^*bhujagadevāni[K.bhujagadaivāni]/
+7.09cd/ miśrā gatiḥ pradiṣṭā śaśi^śiva^pitṛ^\*bhujagadevāni[K.bhujagadaivāni]/
 
 7.10ab/ saṃkṣiptāyāṃ puṣyaḥ punarvasuḥ phalgunī^dvayaṃ ca^iti/
 
@@ -1049,7 +1041,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 7.11ab/ yogāntikā^iti mūlaṃ dve ca^āṣāḍhe gatiḥ sutasya^indoḥ//
 
-7.11cd/ ghorā śravaṇas tvāṣṭraṃ *vasudaivaṃ[K.vasudevaṃ] vāruṇaṃ ca^eva//
+7.11cd/ ghorā śravaṇas tvāṣṭraṃ \*vasudaivaṃ[K.vasudevaṃ] vāruṇaṃ ca^eva//
 
 7.12ab/ pāpa^ākhyā sāvitraṃ maitraṃ śakrāgni^daivataṃ ca^iti/
 
@@ -1067,7 +1059,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 7.15cd/ pañca^catur^dvy^ekāhā ṛjvyādīnāṃ ṣaḍabhyastāḥ//
 
-7.16ab/ ṛjvī hitā prajānām *ativakrā +arghaṃ[K.ativakrārthaṃ] gatir vināśayati/
+7.16ab/ ṛjvī hitā prajānām \*ativakrā +arghaṃ[K.ativakrārthaṃ] gatir vināśayati/
 
 7.16cd/ śastra^bhayadā ca vakrā vikalā bhaya^roga^saṃjananī//
 
@@ -1075,11 +1067,11 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 7.17cd/ vṛṣṭo bhayāya jagataḥ śubha^phala^kṛt proṣitas teṣu//
 
-7.18ab/ *kārtike[K.kārttike] +aśvayuji vā yadi māse dṛśyate tanu^bhavaḥ śiśirāṃśoḥ/
+7.18ab/ \*kārtike[K.kārttike] +aśvayuji vā yadi māse dṛśyate tanu^bhavaḥ śiśirāṃśoḥ/
 
 7.18cd/ śastra^caura^hutabhug^gada^toya^kṣud^bhayāni ca tadā vidadhāti
 
-7.19ab/ ruddhāni saumye *+astagate[K.astamite] purāṇi yāny udgate tāny upayānti mokṣam/
+7.19ab/ ruddhāni saumye \*+astagate[K.astamite] purāṇi yāny udgate tāny upayānti mokṣam/
 
 7.19cd/ anye tu paścād udite vadanti lābhaḥ purāṇāṃ bhavati tajjñāḥ//
 
@@ -1121,7 +1113,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 8.08cd/ vṛddhiś ca kośa^dhānyasya bhavati pīḍā ca rūpavatām//
 
-8.09ab/ vaiśākhe *dharma^ratā[K.dharmaparā] vigata^bhayāḥ pramuditāḥ prajāḥ sanṛpāḥ/
+8.09ab/ vaiśākhe \*dharma^ratā[K.dharmaparā] vigata^bhayāḥ pramuditāḥ prajāḥ sanṛpāḥ/
 
 8.09cd/ yajña^kriyā^prāvṛttir niṣpattiḥ sarva^sasyānām//
 
@@ -1135,7 +1127,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 8.12ab/ śrāvaṇa^varṣe kṣemaṃ samyak sasyāni pākam upayānti/
 
-8.12cd/ kṣudrā ye *pākhaṇḍāḥ[K.pāṣaṇḍāḥ] pīḍyante ye ca tad^bhaktāḥ//
+8.12cd/ kṣudrā ye \*pākhaṇḍāḥ[K.pāṣaṇḍāḥ] pīḍyante ye ca tad^bhaktāḥ//
 
 8.13ab/ bhādrapade vallījaṃ niṣpattiṃ yāti pūrvasasyaṃ ca/
 
@@ -1177,7 +1169,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 8.20d vibhājayec^śūnya^śarā^garāmaiḥ(3750)//
 
-8.21a *labdhena[K.phalena] yuktaṃ śaka^bhūpakālaṃ
+8.21a \*labdhena[K.phalena] yuktaṃ śaka^bhūpakālaṃ
 
 8.21b saṃśodhya ṣaṣṭyā viṣayair vibhajya/
 
@@ -1191,7 +1183,7 @@ K.2.18c/ sa vrajaty andhatā^misraṃ sārdham ṛkṣaviḍambinā//]
 
 8.23ab/ viṣṇuḥ surejyo balabhid dhutāśas tvaṣṭa^uttaraproṣṭhapadā^adhipaś ca/
 
-8.23cd/ kramād yugeśāḥ pitṛ^viśva^*soma[K.somāḥ]^śakrānala^ākhya^aśvi^bhagāḥ pradiṣṭāḥ//
+8.23cd/ kramād yugeśāḥ pitṛ^viśva^\*soma[K.somāḥ]^śakrānala^ākhya^aśvi^bhagāḥ pradiṣṭāḥ//
 
 8.24ab/ saṃvatsaro +agniḥ parivatsaro +arka idā^ādikaḥ śīta^mayūkha^mālī/
 
@@ -1209,7 +1201,7 @@ vindyāt//
 
 8.27ab/ ādyaṃ dhaniṣṭāṃśam abhiprapanno māghe yadā yāty udayaṃ surejyaḥ/
 
-8.27cd/ ṣaṣṭy^abda^pūrvaḥ prabhavaḥ sa nāmnā *prapadyate[K.pravartate] bhūta^hitas tadābdaḥ//
+8.27cd/ ṣaṣṭy^abda^pūrvaḥ prabhavaḥ sa nāmnā \*prapadyate[K.pravartate] bhūta^hitas tadābdaḥ//
 
 8.28ab/ kva cit tv avṛṣṭiḥ pavana^agni^kopaḥ santi^ītayaḥ śleṣma^kṛtāś ca rogāḥ/
 
@@ -1217,23 +1209,23 @@ vindyāt//
 
 8.29ab/ tasmād dvitīyo vibhavaḥ pradiṣṭaḥ śuklas tṛtīyaḥ parataḥ pramodaḥ/
 
-8.29cd/ prajāpatiś ca^iti yathottarāṇi śastāni varṣāṇi phalāny *atha^eṣām[K.caiṣām]//
+8.29cd/ prajāpatiś ca^iti yathottarāṇi śastāni varṣāṇi phalāny \*atha^eṣām[K.caiṣām]//
 
 8.30ab/ niṣpanna^śāli^ikṣu^yava^ādi^sasyāṃ bhayair vimuktām upaśānta^vairām//
 
 8.30cd/ saṃhṛṣṭa^lokāṃ kali^doṣa^muktāṃ kṣatraṃ tadā śāsti ca bhūtadhātrīm//
 
-8.31ab/ ādyo +aṅgirāḥ śrīmukha^bhāvasā^āhvau *yuvā sudhāteti[K.yuvātha dhāteti] yuge dvitīye/
+8.31ab/ ādyo +aṅgirāḥ śrīmukha^bhāvasā^āhvau \*yuvā sudhāteti[K.yuvātha dhāteti] yuge dvitīye/
 
 8.31cd/ varṣāṇi pañca^eva yathākrameṇa trīṇy atra śastāni same pare dve//
 
-8.32ab/ triṣv *ādya^varṣeṣu[K.aṅgirādyeṣu, K's tr. ādyavarṣeṣu] nikāma^varṣī devī nirātaṅka^*bhayaś[K.bhayāś] ca lokaḥ/
+8.32ab/ triṣv \*ādya^varṣeṣu[K.aṅgirādyeṣu, K's tr. ādyavarṣeṣu] nikāma^varṣī devī nirātaṅka^\*bhayaś[K.bhayāś] ca lokaḥ/
 
 8.32cd/ abda^dvaye +antye +api samā suvṛṣṭiḥ kintv atra rogāḥ samara^āgamaś ca//
 
 8.33ab/ śākre yuge pūrvam atha^īśvara^ākhyaṃ varṣaṃ dvitīyaṃ bahudhānyam āhuḥ/
 
-8.33cd/ pramāthinaṃ vikramam apy *atha^anyad[K.ato +anyad] vṛṣaṃ ca vindyād gurucāra^yogāt//
+8.33cd/ pramāthinaṃ vikramam apy \*atha^anyad[K.ato +anyad] vṛṣaṃ ca vindyād gurucāra^yogāt//
 
 8.34ab/ ādyaṃ dvitīyaṃ ca śubhe tu varṣe kṛta^anukāraṃ kurutaḥ prajānām/
 
@@ -1241,9 +1233,9 @@ vindyāt//
 
 8.35ab/ śreṣṭhaṃ ca caturthasya yugasya pūrvaṃ yac citrabhānuṃ kathayanti varṣam/
 
-8.35cd/ madhyaṃ dvitīyaṃ tu subhānu^sañjñaṃ roga^pradaṃ mṛtyu^karaṃ *na taṃ ca[K.na tac ca]//
+8.35cd/ madhyaṃ dvitīyaṃ tu subhānu^sañjñaṃ roga^pradaṃ mṛtyu^karaṃ \*na taṃ ca[K.na tac ca]//
 
-8.36ab/ tāraṇaṃ tad^anu bhūri^vāridaṃ sasya^vṛddhi^*muditāti[K.muditaṃ ca]^pārthivam/
+8.36ab/ tāraṇaṃ tad^anu bhūri^vāridaṃ sasya^vṛddhi^\*muditāti[K.muditaṃ ca]^pārthivam/
 
 8.36cd/ pañcamaṃ vyayam uśanti śobhanaṃ manmatha^prabalam utsava^ākulam//
 
@@ -1259,7 +1251,7 @@ vindyāt//
 
 8.39cd/ śarvarīti tad^anu plavaḥ smṛto vatsaro guru^vaśena pañcamaḥ//
 
-8.40a *īti^prāyā[K.itiprāyaḥ] pracura^pavanā vṛṣṭir abde tu pūrve
+8.40a \*īti^prāyā[K.itiprāyaḥ] pracura^pavanā vṛṣṭir abde tu pūrve
 
 8.40b mandaṃ sasyaṃ na bahu^salilaṃ vatsare +ato dvitīye/
 
@@ -1267,7 +1259,7 @@ vindyāt//
 
 8.40d durbhikṣāya plava iti tataḥ śobhano bhūri^toyaḥ//
 
-8.41ab/ vaiśve yuge *śokahṛd[K.śobhakṛd] ity atha^ādyaḥ saṃvatsaro +ataḥ śubhakṛd dvitīyaḥ/
+8.41ab/ vaiśve yuge \*śokahṛd[K.śobhakṛd] ity atha^ādyaḥ saṃvatsaro +ataḥ śubhakṛd dvitīyaḥ/
 
 8.41cd/ krodhī tṛtīyaḥ parataḥ krameṇa viśvāvasuś ca^iti parābhavaś ca//
 
@@ -1277,21 +1269,21 @@ vindyāt//
 
 8.43ab/ ādyaḥ plavaṅgo navame yuge +abdaḥ syāt kīlako +anyaḥ parataś ca saumyaḥ/
 
-8.43cd/ sādhāraṇo rodhakṛd ity *atha^evaṃ[K.athābdaḥ] śubhapradau kīlaka^saumyasaṃjñau//
+8.43cd/ sādhāraṇo rodhakṛd ity \*atha^evaṃ[K.athābdaḥ] śubhapradau kīlaka^saumyasaṃjñau//
 
 8.44ab/ kaṣṭaḥ plavaṅgo bahuśaḥ prajānāṃ sādhāraṇe +alpaṃ jalam ītayaś ca/
 
 8.44cd/ yaḥ pañcamo rodhakṛd ity atha^abdaś citram jalam tatra ca sasyasampat//
 
-8.45ab/ indrāgnidaivaṃ daśamaṃ yugaṃ yat *tatra^ādya^varṣaṃ[K.tarādyamabdaṃ] paridhāvisaṃjñam/
+8.45ab/ indrāgnidaivaṃ daśamaṃ yugaṃ yat \*tatra^ādya^varṣaṃ[K.tarādyamabdaṃ] paridhāvisaṃjñam/
 
-8.45cd/ *pramādinaṃ vikramam apy ato +anyat[K.pramādyathānandamataḥ paraṃ yat] syād rākṣasaṃ ca^anala^saṃjñitam ca//
+8.45cd/ \*pramādinaṃ vikramam apy ato +anyat[K.pramādyathānandamataḥ paraṃ yat] syād rākṣasaṃ ca^anala^saṃjñitam ca//
 
 8.46ab/ paridhāvini madhyadeśa^nāśo nṛpa^hānir jalam alpam agni^kopaḥ/
 
 8.46cd/ alasas tu janaḥ pramādi^saṃjñe ḍamaraṃ raktaka^puṣpa^bīja^nāśaḥ//
 
-8.47ab/ *vikramaḥ[K.tatparaḥ] sakala^loka^nandano rākṣasaḥ kṣaya^karo +analas tathā/
+8.47ab/ \*vikramaḥ[K.tatparaḥ] sakala^loka^nandano rākṣasaḥ kṣaya^karo +analas tathā/
 
 8.47cd/ grīṣma^dhānya^janano +atra rākṣaso vahni^kopa^maraka^prado +analaḥ//
 
@@ -1305,7 +1297,7 @@ vindyāt//
 
 8.50ab/ bhāgye yuge dundubhi^saṃjñam ādyaṃ sasyasya vṛddhiṃ mahatīṃ karoti/
 
-8.50cd/ *aṅgāra^saṃjñaṃ[K.udgārisaṃjñaṃ] tad^anu kṣayāya nareśvarāṇāṃ viṣamā ca vṛṣṭiḥ//
+8.50cd/ \*aṅgāra^saṃjñaṃ[K.udgārisaṃjñaṃ] tad^anu kṣayāya nareśvarāṇāṃ viṣamā ca vṛṣṭiḥ//
 
 8.51ab/ raktākṣam abdaṃ kathitaṃ tṛtīyaṃ tasmin bhayaṃ daṃṣṭri^kṛtaṃ gadāś ca/
 
@@ -1321,7 +1313,7 @@ vindyāt//
 
 8.53ab/ akaluṣāṃśu^jaṭilaḥ pṛthu^mūrtiḥ kumuda^kunda^kusuma^sphaṭika^ābhaḥ/
 
-8.53cd/ graha^hato na yadi sat^patha^vartī *hita^karo[K.hatakiro] +amara^gurur manujānām//
+8.53cd/ graha^hato na yadi sat^patha^vartī \*hita^karo[K.hatakiro] +amara^gurur manujānām//
 
 9 śukracārādhyāyaḥ
 
@@ -1339,7 +1331,7 @@ vindyāt//
 
 9.04ab/ tisras tisras tāsāṃ kramād udaṅ^madhya^yāmya^mārga^sthāḥ/
 
-9.04cd/ tāsām apy uttara^madhya^*dakṣiṇena sthita^ekaikā[K.dakṣiṇāvasthitaikaikā]//
+9.04cd/ tāsām apy uttara^madhya^\*dakṣiṇena sthita^ekaikā[K.dakṣiṇāvasthitaikaikā]//
 
 9.05ab/ vīthī^mārgān apare kathayanti yathāsthitān bha^mārgasya/
 
@@ -1349,21 +1341,21 @@ vindyāt//
 
 9.06cd/ dakṣiṇa^mārgo^āṣāḍhā^ādi kaiś cid evaṃ kṛtā mārgāḥ//
 
-9.07ab/ *jyautiṣam[K.jyotisam] āgama^śāstraṃ vipratipattau na yogyam asmākam/
+9.07ab/ \*jyautiṣam[K.jyotisam] āgama^śāstraṃ vipratipattau na yogyam asmākam/
 
 9.07cd/ svayam evā vikalpayituṃ kintu bahūnāṃ mataṃ vakṣye//
 
-9.08ab/ uttaravīthiṣu śukraḥ subhikṣa^śiva^kṛd gato +astam udayam *ca[K.vā]/
+9.08ab/ uttaravīthiṣu śukraḥ subhikṣa^śiva^kṛd gato +astam udayam \*ca[K.vā]/
 
 9.08cd/ madhyāsu madhya^phaladaḥ kaṣṭa^phalo dakṣiṇa^sthāsu//
 
 9.09ab/ atyuttama^uttamonaṃ sama^madhya^nyūnam adhama^kaṣṭa^phalam/
 
-9.09cd/ *kaṣṭataraṃ[K.kaṣṭatamaṃ] saumya^ādyāsu vīthiṣu yathākramaṃ brūyāt//
+9.09cd/ \*kaṣṭataraṃ[K.kaṣṭatamaṃ] saumya^ādyāsu vīthiṣu yathākramaṃ brūyāt//
 
 9.10ab/ bharaṇī^pūrvaṃ maṇḍalam ṛkṣa^catuṣkaṃ subhikṣa^karam ādyam/
 
-9.10cd/ vaṅga^aṅga^mahiṣa^*bāhlika[K.vāhlika]^kaliṅga^deśeṣu bhaya^jananam//
+9.10cd/ vaṅga^aṅga^mahiṣa^\*bāhlika[K.vāhlika]^kaliṅga^deśeṣu bhaya^jananam//
 
 9.11ab/ atra^uditam ārohed graho +aparo yadi sitaṃ tato hanyāt/
 
@@ -1373,7 +1365,7 @@ vindyāt//
 
 9.12cd/ viprāṇām aśubha^karaṃ viśeṣataḥ krūra^ceṣṭānām//
 
-9.13ab/ anyena^atra^ākrānte mlecchā^*āṭavika[K.& ū.ātavikā]^śvajīvi^gomantān/
+9.13ab/ anyena^atra^ākrānte mlecchā^\*āṭavika[K.& ū.ātavikā]^śvajīvi^gomantān/
 
 9.13cd/ gonarda^nīca^śūdrān vaidehāṃś ca^anayaḥ spṛśati//
 
@@ -1397,14 +1389,14 @@ vindyāt//
 
 9.18cd/ kāśmīra^aśmaka^matsyān sa^cārudevīn avantīṃś ca//
 
-9.19ab/ *atra^arohed draviḍa^ābhīra^ambaṣṭha[K.ārohe +atrābhīrān draviḍāmbaṣṭha]^trigarta^saurāṣṭrān/  
+9.19ab/ \*atra^arohed draviḍa^ābhīra^ambaṣṭha[K.ārohe +atrābhīrān draviḍāmbaṣṭha]^trigarta^saurāṣṭrān/  
 9.19cd/ nāśayanti sindhu^sauvīrakāṃś ca kāśi^īśvarasya vadhaḥ//
 
 9.20ab/ ṣaṣṭhaṃ ṣaṇnakṣatraṃ śubham etan maṇḍalaṃ dhaniṣṭhā^ādyam/
 
 9.20cd/ bhūri^dhana^gokula^ākulam analpa^dhānyaṃ kva cit sabhayam//
 
-9.21ab/ atra^*ārohec[K.ārohe]^śūlika^gāndhāra^avantayaḥ prapīḍyante/
+9.21ab/ atra^\*ārohec[K.ārohe]^śūlika^gāndhāra^avantayaḥ prapīḍyante/
 
 9.21cd/ vaideha^vadhaḥ pratyanta^yavana^śaka^dāsa^parivṛddhiḥ//
 
@@ -1412,9 +1404,9 @@ vindyāt//
 
 9.22cd/ pitrya^ādyaṃ pūrvasyāṃ śeṣāṇi yathokta^phaladāni//
 
-9.23ab/ dṛṣṭo *+anastamite[K.+anastagate +arke] bhaya^kṛt kṣud^roga^kṛt samastam ahaḥ/
+9.23ab/ dṛṣṭo \*+anastamite[K.+anastagate +arke] bhaya^kṛt kṣud^roga^kṛt samastam ahaḥ/
 
-9.23cd/ *ardha^divase[K.arthadivasaṃ] ca sa^indur nṛpa^bala^pura^bhedakṛt^śukraḥ//
+9.23cd/ \*ardha^divase[K.arthadivasaṃ] ca sa^indur nṛpa^bala^pura^bhedakṛt^śukraḥ//
 
 9.24ab/ bhindan gato +anala^ṛkṣaṃ kūlātikrānta^vāri^vāhābhiḥ/
 
@@ -1430,7 +1422,7 @@ vindyāt//
 
 9.27ab/ aśmaka^vaidarbhāṇāṃ punarvasusthe site mahān anayaḥ/
 
-9.27cd/ puṣye puṣṭā vṛṣṭir *vidyādhararaṇa[U.vidyādhara]^vimardaś ca//
+9.27cd/ puṣye puṣṭā vṛṣṭir \*vidyādhararaṇa[U.vidyādhara]^vimardaś ca//
 
 9.28ab/ āśleṣāsu bhujaṅgama^dāruṇa^pīḍā^vahaś caran śukraḥ/
 
@@ -1454,9 +1446,9 @@ vindyāt//
 
 9.33ab/ āpye salilaja^pīḍā viśveśe vyādhayaḥ prakupyanti/
 
-9.33cd/ śravaṇe śravaṇa^vyādhiḥ *pākhaṇḍi[K.pāṣaṇḍi]^bhayaṃ dhaniṣṭhāsu//
+9.33cd/ śravaṇe śravaṇa^vyādhiḥ \*pākhaṇḍi[K.pāṣaṇḍi]^bhayaṃ dhaniṣṭhāsu//
 
-9.34ab/ śatabhiṣaji śauṇḍikānām *ajaikabhe[K.ajaikape] dyūtajīvināṃ *pīḍāṃ[K.pīḍā]/
+9.34ab/ śatabhiṣaji śauṇḍikānām \*ajaikabhe[K.ajaikape] dyūtajīvināṃ \*pīḍāṃ[K.pīḍā]/
 
 9.34cd/ kuru^pāñcālānām api karoti ca^asmin sitaḥ salilam//
 
@@ -1464,7 +1456,7 @@ vindyāt//
 
 9.35cd/ aśvinyāṃ hayapānāṃ yāmye tu kirāta^yavanānām//
 
-9.36ab/ *caturdaśīṃ pañcadaśīṃ tathā^aṣṭamīṃ[K.caturdaśe pañcadaśe tathāṣṭame] tamisrapakṣasya *tithiṃ[K.tithau] bhṛgoḥ sutaḥ/
+9.36ab/ \*caturdaśīṃ pañcadaśīṃ tathā^aṣṭamīṃ[K.caturdaśe pañcadaśe tathāṣṭame] tamisrapakṣasya \*tithiṃ[K.tithau] bhṛgoḥ sutaḥ/
 
 9.36cd/ yadā vrajed darśanam astam eti vā tadā mahī vārimayīva lakṣyate//
 
@@ -1484,7 +1476,7 @@ vindyāt//
 
 9.40cd/ pulinda^śūdrāś ca sadakṣiṇāpathāḥ kṣayaṃ vrajanty akṣi^marud^gada^udbhavaiḥ//
 
-9.41ab/ nihanti śukraḥ kṣitije +agrataḥ *prajāṃ[K.prajā] hutāśa^śastra^kṣud^avṛṣṭi^taskaraiḥ/
+9.41ab/ nihanti śukraḥ kṣitije +agrataḥ \*prajāṃ[K.prajā] hutāśa^śastra^kṣud^avṛṣṭi^taskaraiḥ/
 
 9.41cd/ cara^acaraṃ vyaktam atha^uttarāpathaṃ diśo +agni^vidyud^rajasā ca pīḍyet//
 
@@ -1494,7 +1486,7 @@ vindyāt//
 
 9.43a saumyo +asta^udayoḥ puro bhṛgusutasya^avasthitas toya^kṛd
 
-9.43b rogān pittaja^*kāmalāṃś[K.kāmalāṃ K's tr. kāmalāmś or kāmalāś] ca kurute puṣṇāti ca *graiṣmikān[K.graiṣmikam]/
+9.43b rogān pittaja^\*kāmalāṃś[K.kāmalāṃ K's tr. kāmalāmś or kāmalāś] ca kurute puṣṇāti ca \*graiṣmikān[K.graiṣmikam]/
 
 9.43c hanyāt pravrajita^āgnihotrika^bhiṣag^raṅgopajīvyān hayān
 
@@ -1532,7 +1524,7 @@ vindyāt//
 
 10.05ab/ mṛgaśirasi vatsa^yājaka^yajamāna^āryajana^madhyadeśās ca/
 
-10.05cd/ raudra^sthe *pārata^ramaṭhās tailika^rajaka[K.pāratarātailikarajaka]^caurāś ca//
+10.05cd/ raudra^sthe \*pārata^ramaṭhās tailika^rajaka[K.pāratarātailikarajaka]^caurāś ca//
 
 10.06ab/ āditye pāñcanada^pratyanta^surāṣṭra^sindhu^sauvīrāḥ/
 
@@ -1578,7 +1570,7 @@ vindyāt//
 
 10.16cd/ vasubhe magadheśa^jayo vṛddhiś ca dhaneṣv adhikṛtānām//
 
-10.17ab/ sāje śatabhiṣaji bhiṣak^kavi^śauṇḍika^paṇya^nīti*vṛttīnām[K.varttānām]/
+10.17ab/ sāje śatabhiṣaji bhiṣak^kavi^śauṇḍika^paṇya^nīti\*vṛttīnām[K.varttānām]/
 
 10.17cd/ āhirbudhnye nadyo yānakarāḥ strī^hiraṇyaṃ ca//
 
@@ -1598,7 +1590,7 @@ vindyāt//
 
 10.21b bāṇa^atasīkusuma^varṇa^nibhaś ca śastaḥ/
 
-10.21c *yaṃ ca^api[K.pañca^api] varṇam upagacchati tatsavarṇān
+10.21c \*yaṃ ca^api[K.pañca^api] varṇam upagacchati tatsavarṇān
 
 10.21d sūryātmajaḥ kṣayatīti muni^pravādaḥ//
 
@@ -1634,7 +1626,7 @@ vindyāt//
 
 11.08ab/ hrasvas tanuḥ prasannaḥ snigdhas tv ṛjur acira^saṃsthitaḥ śuklaḥ/
 
-11.08cd/ udito *+atha vā^abhivṛṣṭaḥ[K.vā^apy abhidṛṣṭaḥ] subhikṣa^saukhyāvahaḥ ketuḥ//
+11.08cd/ udito \*+atha vā^abhivṛṣṭaḥ[K.vā^apy abhidṛṣṭaḥ] subhikṣa^saukhyāvahaḥ ketuḥ//
 
 11.09ab/ ukta^viparīta^rūpo na śubhakaro dhūmaketur utpannaḥ/
 
@@ -1702,7 +1694,7 @@ vindyāt//
 
 11.25ab/ tārāpuñjanikāśā gaṇakā nāma prajāpater aṣṭau/
 
-11.25cd/ dve ca śate caturadhike *caturasrā[K.caturaśrā] brahmasantānāḥ//
+11.25cd/ dve ca śate caturadhike \*caturasrā[K.caturaśrā] brahmasantānāḥ//
 
 11.26ab/ kaṅkā nāma varuṇajā dvātriṃśad^vaṃśa^gulma^saṃsthānāḥ/
 
@@ -1710,7 +1702,7 @@ vindyāt//
 
 11.27ab/ ṣaṇṇavatiḥ kālasutāḥ kabandha^saṃjñāḥ kabandha^saṃsthānāḥ/
 
-11.27cd/ *puṇḍra[K.caṇḍa]^abhaya^pradāḥ syur virūpa^tārāś ca te śikhinaḥ//
+11.27cd/ \*puṇḍra[K.caṇḍa]^abhaya^pradāḥ syur virūpa^tārāś ca te śikhinaḥ//
 
 11.28ab/ śukla^vipula^ekatārā nava vidiśāṃ ketavaḥ samutpannāḥ/
 
@@ -1728,7 +1720,7 @@ vindyāt//
 
 11.31cd/ prāṅ nabhaso +ardhavicārī kṣut^maraka^avṛṣṭi^roga^karaḥ//
 
-11.32ab/ prāg *vaiśvānara[K.vaśvānara, K's tr. vaiśvānara]mārge śūlāgraḥ śyāva^rūkṣa^tāmra^arciḥ/
+11.32ab/ prāg \*vaiśvānara[K.vaśvānara, K's tr. vaiśvānara]mārge śūlāgraḥ śyāva^rūkṣa^tāmra^arciḥ/
 
 11.32cd/ nabhasastribhāgagāmī raudra iti kapālatulyaphalaḥ//
 
@@ -1740,7 +1732,7 @@ vindyāt//
 
 11.34cd/ nabhaso +ardhamātram itvā yāmyena^astam samupayāti//
 
-11.35ab/ hanyāt prayāgakūlād yāvad avantīṃ ca *puṣkarāraṇyam[K.puṣkarāṇyam]/
+11.35ab/ hanyāt prayāgakūlād yāvad avantīṃ ca \*puṣkarāraṇyam[K.puṣkarāṇyam]/
 
 11.35cd/ udag api ca devikām api bhūyiṣṭhaṃ madhyadeśākhyam//
 
@@ -1811,7 +1803,7 @@ vindyāt//
 
 11.52cd/ bhūpān śastra^nipātair udaya^ṛkṣaṃ ca^api pīḍayati//
 
-11.53ab/ ye śastās tān hitvā ketubhir *ādhūpite[K.ādhūmite] +atha vā spṛṣṭe/
+11.53ab/ ye śastās tān hitvā ketubhir \*ādhūpite[K.ādhūmite] +atha vā spṛṣṭe/
 
 11.53cd/ nakṣatre bhavati vadho yeṣāṃ rājñāṃ pravakṣye tān//
 
@@ -1821,19 +1813,19 @@ vindyāt//
 
 11.55ab/ auśīnaram api saumye jalajājīvādhipaṃ tathārdrāsu/
 
-11.55cd/ āditye +aśmaka*nāthān[K.nāthaṃ] puṣye maghadhādhipaṃ hanti//
+11.55cd/ āditye +aśmaka\*nāthān[K.nāthaṃ] puṣye maghadhādhipaṃ hanti//
 
 11.56ab/ asikeśaṃ bhaujaṅge pitrye +aṅgaṃ pāṇḍyanātham api bhāgye/
 
-11.56cd/ *aujjayinikam[K.aujjayanikam] āryamṇe sāvitre daṇḍakādhipatim//
+11.56cd/ \*aujjayinikam[K.aujjayanikam] āryamṇe sāvitre daṇḍakādhipatim//
 
 11.57ab/ citrāsu kurukṣetrādhipasya maraṇaṃ samādiśet tajjñaḥ/
 
 11.57cd/ kāśmīraka^kāmbojau nṛpatī prābhañjane na staḥ//
 
-11.58ab/ ikṣvākur alaka*nāthaś[K.nāthau, K's tr. nātho] ca hanyate yadi bhaved viśākhāsu/
+11.58ab/ ikṣvākur alaka\*nāthaś[K.nāthau, K's tr. nātho] ca hanyate yadi bhaved viśākhāsu/
 
-11.58cd/ maitre puṇḍrādhipatir *jyeṣṭhāsu ca[K.jyeṣṭhāsvatha] sārvabhaumavadhaḥ//
+11.58cd/ maitre puṇḍrādhipatir \*jyeṣṭhāsu ca[K.jyeṣṭhāsvatha] sārvabhaumavadhaḥ//
 
 11.59ab/ mūle +andhra^madraka^patī jaladeve kāśipo maraṇam eti/
 
@@ -1843,7 +1835,7 @@ vindyāt//
 
 11.60cd/ naimiṣanṛpaṃ kirātaṃ śravaṇādiṣu ṣaṭsv imān kramaśaḥ//
 
-11.61ab/ ulkābhitāḍitaśikhaḥ śikhī śivaḥ śivataro *+atidṛṣṭo[K.abhivṛṣṭo] yaḥ/
+11.61ab/ ulkābhitāḍitaśikhaḥ śikhī śivaḥ śivataro \*+atidṛṣṭo[K.abhivṛṣṭo] yaḥ/
 
 11.61cd/ aśubhaḥ sa eva cola^avagāṇa^sitahūṇa^cīnānām//
 
@@ -1863,7 +1855,7 @@ vindyāt//
 
 12.01c patan muktāmiśraiḥ pravara^maṇiratna^ambunivahaiḥ
 
-12.01d surān pratyādeṣṭuṃ *mita[K.sita]^mukuṭa^ratnān iva purā//
+12.01d surān pratyādeṣṭuṃ \*mita[K.sita]^mukuṭa^ratnān iva purā//
 
 12.02ab/ yena ca^ambuharaṇe +api vidrumair bhūdharaiḥ sa^maṇiratna^vidrumaiḥ/
 
@@ -1875,17 +1867,17 @@ vindyāt//
 
 12.04ab/ pracalat^timi^śuktija^śaṅkha^citaḥ salile +apahṛte +api patiḥ saritām/
 
-12.04cd/ sa^taraṅga^sitotpala^haṃsa^bhṛtaḥ sarasaḥ śaradi^iva vibharti *rucim[K.rucam]//
+12.04cd/ sa^taraṅga^sitotpala^haṃsa^bhṛtaḥ sarasaḥ śaradi^iva vibharti \*rucim[K.rucam]//
 
 12.05ab/ timi^sitāmbudharaṃ maṇi^tārakaṃ sphaṭika^candram anambu^śarad^dyutiḥ/
 
 12.05cd/ phaṇi^phaṇa^upala^raśmi^śikhigrahaṃ kuṭilageśa^viyac ca cakāra yaḥ//
 
-12.06a dinakara^ratha^mārga^vicchittaye +abhyudyataṃ yac calat^śṛṅgam udbhrānta^vidyādhara^aṃsa^avasakta^priyā^vyagra^datta^aṅka^deha^avalamba^ambara^*aty[K.abhy]ucchrita^uddhūyamāna^dhvajaiḥ śobhitam/
+12.06a dinakara^ratha^mārga^vicchittaye +abhyudyataṃ yac calat^śṛṅgam udbhrānta^vidyādhara^aṃsa^avasakta^priyā^vyagra^datta^aṅka^deha^avalamba^ambara^\*aty[K.abhy]ucchrita^uddhūyamāna^dhvajaiḥ śobhitam/
 
 12.06b karikaṭa^mada^miśra^rakta^avaleha^anuvāsa^anusāri^dvirepha^avalīna^uttamāṅgaiḥ kṛtān bāṇapuṣpair iva^uttaṃsakān dhārayadbhir mṛgendraiḥ sanāthīkṛta^antar^darī^nirjharam/
 
-12.06c gagana^talam iva^ullikhantaṃ pravṛddhair gaja^ākṛṣṭa^phulla^druma^trāsa^vibhrānta^matta^dvirepha^āvalī^*hṛṣṭa[K.gīta]^mandra^svanaiḥ śailakūṭais tarakṣa^ṛkṣa^śārdūla^śākhāmṛga^adhyāsitaiḥ/
+12.06c gagana^talam iva^ullikhantaṃ pravṛddhair gaja^ākṛṣṭa^phulla^druma^trāsa^vibhrānta^matta^dvirepha^āvalī^\*hṛṣṭa[K.gīta]^mandra^svanaiḥ śailakūṭais tarakṣa^ṛkṣa^śārdūla^śākhāmṛga^adhyāsitaiḥ/
 
 12.06d rahasi madanasaktayā revayā kāntayā^iva^upagūḍhaṃ sura^adhyāsita^udyānam ambhośana^anna^mūla^anilāhāra^vipra^anvitaṃ vindhyam astambhayad yaś ca tasya^udayaḥ śrūyatām//
 
@@ -1895,9 +1887,9 @@ vindyāt//
 
 12.08ab/ pārśvadvaya^adhiṣṭhita^cakravākāmāpuṣṇatī sasvana^haṃsa^paṅktim/
 
-12.08cd/ tāmbūla^rakta^utkaṣita^agradantī vibhāti yoṣā^iva *śarat[K.sarit] sahāsā//
+12.08cd/ tāmbūla^rakta^utkaṣita^agradantī vibhāti yoṣā^iva \*śarat[K.sarit] sahāsā//
 
-12.09ab/ indīvara^āsanna^sitotpala^anvitā *śarad[K.sarit] bhramatṣaṭpadapaṅktibhūṣitā/
+12.09ab/ indīvara^āsanna^sitotpala^anvitā \*śarad[K.sarit] bhramatṣaṭpadapaṅktibhūṣitā/
 
 12.09cd/ sabhrūlatākṣepakaṭākṣavīkṣaṇā vidagdhayoṣā^iva vibhāti sasmarā//
 
@@ -1923,7 +1915,7 @@ vindyāt//
 
 12.14ab/ saṃkhyāvidhānāt pratideśam asya vijñāya sandarśanam ādiśej jñaḥ/
 
-12.14cd/ tac ca^*ujjayinyām[K.ujjayanyām] agatasya kanyāṃ bhāgaiḥ svarākhyaiḥ sphuṭa^bhāskarasya//
+12.14cd/ tac ca^\*ujjayinyām[K.ujjayanyām] agatasya kanyāṃ bhāgaiḥ svarākhyaiḥ sphuṭa^bhāskarasya//
 
 12.15ab/ īṣatprabhinne +aruṇaraśmijālair naiśe +andhakāre diśi dakṣiṇasyām/
 
@@ -1943,7 +1935,7 @@ vindyāt//
 
 12.17c bhavati yadi ca dadyāt sapta varṣāṇi samyag
 
-12.17d jalanidhi*raśanāyāḥ[K.rasanāyāḥ] svāmitāṃ yāti bhūmeḥ//
+12.17d jalanidhi\*raśanāyāḥ[K.rasanāyāḥ] svāmitāṃ yāti bhūmeḥ//
 
 12.18ab/ dvijo yathālābham upāhṛtārghaḥ prāpnoti vedān pramadāś ca putrān/
 
@@ -1957,11 +1949,11 @@ vindyāt//
 
 12.19d kuryād aṇuś ca purarodham agastyanāmā//
 
-12.20ab/ śātakumbhasadṛśaḥ sphaṭikābhas tarpayann iva mahīṃ *kiraṇāgraiḥ[K.kiraṇaughaiḥ]/
+12.20ab/ śātakumbhasadṛśaḥ sphaṭikābhas tarpayann iva mahīṃ \*kiraṇāgraiḥ[K.kiraṇaughaiḥ]/
 
-12.20cd/ dṛśyate yadi *tadā[K.tataḥ] pracurānnā bhūr bhavaty abhaya^roga^jana^āḍhyā//
+12.20cd/ dṛśyate yadi \*tadā[K.tataḥ] pracurānnā bhūr bhavaty abhaya^roga^jana^āḍhyā//
 
-12.21ab/ ulkayā vinihataḥ śikhinā vā kṣudbhayaṃ marakam eva *vidhatte[K.dhatte]/
+12.21ab/ ulkayā vinihataḥ śikhinā vā kṣudbhayaṃ marakam eva \*vidhatte[K.dhatte]/
 
 12.21cd/ dṛśyate sa kila hastagate +arke rohiṇīm upagate +astam upaiti//
 
@@ -1971,7 +1963,7 @@ vindyāt//
 
 13.01cd/ nāthavatīva ca dig yaiḥ kauverī saptabhir munibhiḥ//
 
-13.02ab/ dhruvanāyakopadeśān *narinartī[K.narinarttī]^iva^uttarā bhramadbhiś ca/
+13.02ab/ dhruvanāyakopadeśān \*narinartī[K.narinarttī]^iva^uttarā bhramadbhiś ca/
 
 13.02cd/ yaiś cāram ahaṃ teṣāṃ kathayiṣye vṛddhagarga^matāt//
 
@@ -1981,13 +1973,13 @@ vindyāt//
 
 13.04ab/ ekaikasminn ṛkṣe śataṃ śataṃ te caranti varṣāṇām/
 
-13.04cd/ *prāgudayato +apy avivarād rjūn nayati tatra saṃyuktāḥ[K.prāguttarataś ca ete sadā udayante sasādhvīkāḥ]//
+13.04cd/ \*prāgudayato +apy avivarād rjūn nayati tatra saṃyuktāḥ[K.prāguttarataś ca ete sadā udayante sasādhvīkāḥ]//
 
 13.05ab/ pūrve bhāge bhagavān marīcir apare sthito vasiṣṭho +asmāt/
 
 13.05cd/ tasyāṅgirās tato +atris tasyāsannaḥ pulastyaś ca//
 
-13.06ab/ pulahaḥ kratur iti bhagān āsannā anukrameṇa *pūrvādyāt[K.pūrvādyāḥ]/
+13.06ab/ pulahaḥ kratur iti bhagān āsannā anukrameṇa \*pūrvādyāt[K.pūrvādyāḥ]/
 
 13.06cd/ tatra vasiṣṭhaṃ munivaram upāśritārundhatī sādhvī//
 
@@ -2015,7 +2007,7 @@ vindyāt//
 
 14.01ab/ nakṣatratraya^vargair āgneyādyair vyavasthitair navadhā/
 
-14.01cd/ bhāratavarṣe *madhya[K.madhyāt]^prāgādi^vibhājitā deśāḥ//
+14.01cd/ bhāratavarṣe \*madhya[K.madhyāt]^prāgādi^vibhājitā deśāḥ//
 
 14.02ab/ bhadra^arimeda^māṇḍavya^sālva^nīpa^ujjihāna^saṃkhyātāḥ/
 
@@ -2039,7 +2031,7 @@ vindyāt//
 
 14.07ab/ udayagiri^bhadra^gauḍaka^pauṇḍra^utkala^kāśi^mekala^ambaṣṭhāḥ/
 
-14.07cd/ ekapada^*tāmraliptaka[K.tāmalipitaka]^kośalakā vardhamānāś ca//
+14.07cd/ ekapada^\*tāmraliptaka[K.tāmalipitaka]^kośalakā vardhamānāś ca//
 
 14.08ab/ āgneyyāṃ diśi kośala^kaliṅga^vaṅga^upavaṅga^jaṭharāṅgāḥ/
 
@@ -2047,7 +2039,7 @@ vindyāt//
 
 14.09ab/ vṛṣa^nālikera^carmadvīpā vindhyāntavāsinas tripurī/
 
-14.09cd/ śmaśrudhara^*hemakuḍya[K.hemakūṭya]^vyālagrīvā mahāgrīvāḥ//
+14.09cd/ śmaśrudhara^\*hemakuḍya[K.hemakūṭya]^vyālagrīvā mahāgrīvāḥ//
 
 14.10ab/ kiṣkindha^kaṇṭakasthala^niṣādarāṣṭrāṇi purika^dāśārṇāḥ/
 
@@ -2057,9 +2049,9 @@ vindyāt//
 
 14.11cd/ girinagara^malaya^dardura^mahendra^mālindya^bharukacchāḥ//
 
-14.12ab/ kaṅkaṭa^*kaṅkaṇa[K.ṭaṅkaṇa]^vanavāsi^śibika^phaṇikāra^koṅkaṇa^ābhīrāḥ/
+14.12ab/ kaṅkaṭa^\*kaṅkaṇa[K.ṭaṅkaṇa]^vanavāsi^śibika^phaṇikāra^koṅkaṇa^ābhīrāḥ/
 
-14.12cd/ ākara^veṇā^*āvartaka[K.āvantaka]^daśapura^gonarda^keralakāḥ//
+14.12cd/ ākara^veṇā^\*āvartaka[K.āvantaka]^daśapura^gonarda^keralakāḥ//
 
 14.13ab/ karṇāṭa^mahāṭavi^citrakūṭa^nāsikya^kollagiri^colāḥ/
 
@@ -2069,7 +2061,7 @@ vindyāt//
 
 14.14cd/ gaṇarājya^kṛṣṇa^vellūra^piśika^śūrpādri^kusumanagāḥ//
 
-14.15ab/ tumbavana^*kārmaṇayaka[K.ū.kārmaṇeyaka]^yāmyodadhi^tāpasāśramā ṛṣikāḥ/
+14.15ab/ tumbavana^\*kārmaṇayaka[K.ū.kārmaṇeyaka]^yāmyodadhi^tāpasāśramā ṛṣikāḥ/
 
 14.15cd/ kāñcī^marucīpaṭṭana^cery^āryaka^siṃhalā ṛṣabhāḥ//
 
@@ -2081,9 +2073,9 @@ vindyāt//
 
 14.17cd/ vaḍavāmukha^arava^ambaṣṭha^kapila^nārīmukha^ānartāḥ//
 
-14.18ab/ pheṇagiri^yavana^*mārgara[K.mākara]^karṇaprāveya^pāraśava^śūdrāḥ/
+14.18ab/ pheṇagiri^yavana^\*mārgara[K.mākara]^karṇaprāveya^pāraśava^śūdrāḥ/
 
-14.18cd/ barbara^kirāta^khaṇḍa^*kravyāda[K.kravyāśyā]^ābhīra^cañcūkāḥ//
+14.18cd/ barbara^kirāta^khaṇḍa^\*kravyāda[K.kravyāśyā]^ābhīra^cañcūkāḥ//
 
 14.19ab/ hemagiri^sindhu^kālaka^raivataka^surāṣṭra^bādara^draviḍāḥ/
 
@@ -2097,9 +2089,9 @@ vindyāt//
 
 14.21cd/ nirmaryādā mlecchā ye paścima^dik^sthitās te ca//
 
-14.22ab/ diśi paścimottarasyāṃ māṇḍavya^*tuṣāra[K.tukhāra]^tāla^hala^madrāḥ/
+14.22ab/ diśi paścimottarasyāṃ māṇḍavya^\*tuṣāra[K.tukhāra]^tāla^hala^madrāḥ/
 
-14.22cd/ aśmaka^kulūta^*halaḍāḥ[K.haḍa]^strīrājya^nṛsiṃhavana^khasthāḥ//
+14.22cd/ aśmaka^kulūta^\*halaḍāḥ[K.haḍa]^strīrājya^nṛsiṃhavana^khasthāḥ//
 
 14.23ab/ veṇumatī phalgulukā guluhā marukucca^carmaraṅgākhyāḥ/
 
@@ -2111,7 +2103,7 @@ vindyāt//
 
 14.25ab/ kaikaya^vasāti^yāmuna^bhogaprastha^arjunāyana^agnīdhrāḥ/
 
-14.25cd/ *ādarāntardvīpi[K.ū.ādarśāntadvīpi]^trigarta^*turagānanāḥ śvamukhāḥ[K.turagānanāśvamukhāḥ]//
+14.25cd/ \*ādarāntardvīpi[K.ū.ādarśāntadvīpi]^trigarta^\*turagānanāḥ śvamukhāḥ[K.turagānanāśvamukhāḥ]//
 
 14.26ab/ keśadhara^cipiṭanāsika^dāseraka^vāṭadhāna^śaradhānāḥ/
 
@@ -2127,15 +2119,15 @@ vindyāt//
 
 14.29ab/ aiśānyāṃ meruka^naṣṭarājya^paśupāla^kīra^kāśmīrāḥ/
 
-14.29cd/ abhisāra^darada^taṅgaṇa^kulūta^*sairindhra[K.sairindha]^vanarāṣṭrāḥ//
+14.29cd/ abhisāra^darada^taṅgaṇa^kulūta^\*sairindhra[K.sairindha]^vanarāṣṭrāḥ//
 
 14.30ab/ brahmapura^dārva^ḍāmara^vanarājya^kirāta^cīna^kauṇindāḥ/
 
-14.30cd/ *bhallāḥ paṭola[K.bhallāpalola]^jaṭāsura^*kunaṭakhasa[K.kunaṭhakhaṣa]^ghoṣa^kucikākhyāḥ//
+14.30cd/ \*bhallāḥ paṭola[K.bhallāpalola]^jaṭāsura^\*kunaṭakhasa[K.kunaṭhakhaṣa]^ghoṣa^kucikākhyāḥ//
 
-14.31ab/ ekacaraṇa^*anuviddhāḥ[K.anuviśvāḥ] suvarṇabhūr *vasudhanaṃ[K.vasuvanaṃ] diviṣṭhāś ca/
+14.31ab/ ekacaraṇa^\*anuviddhāḥ[K.anuviśvāḥ] suvarṇabhūr \*vasudhanaṃ[K.vasuvanaṃ] diviṣṭhāś ca/
 
-14.31cd/ paurava^*cīranivāsi[K.cīranivāsana]^trinetra^muñjādri^*gāndharvāḥ[K.gandharvāḥ]//
+14.31cd/ paurava^\*cīranivāsi[K.cīranivāsana]^trinetra^muñjādri^\*gāndharvāḥ[K.gandharvāḥ]//
 
 14.32ab/ vargair āgneyādyaiḥ krūragraha^pīḍitaiḥ krameṇa nṛpāḥ/
 
@@ -2181,9 +2173,9 @@ vindyāt//
 
 15.09ab/ prākphalgunīṣu naṭa^yuvati^subhaga^gāndharva^śilpi^paṇyāni/
 
-15.09cd/ karpāsa^lavaṇa^*makṣika[K.ū.mākṣika]^tailāni kumārakāś ca^api//
+15.09cd/ karpāsa^lavaṇa^\*makṣika[K.ū.mākṣika]^tailāni kumārakāś ca^api//
 
-15.10ab/ āryamṇe mārdava^śauca^vinaya^*pākhaṇḍi[K.pāṣaṇḍi]^dāna^śāstra^ratāḥ/
+15.10ab/ āryamṇe mārdava^śauca^vinaya^\*pākhaṇḍi[K.pāṣaṇḍi]^dāna^śāstra^ratāḥ/
 
 15.10cd/ śobhana^dhānya^mahādhana^karmānuratāḥ samanujendrāḥ//
 
@@ -2211,7 +2203,7 @@ vindyāt//
 
 15.16cd/ vijigīṣavo narendrāḥ senānāṃ ca^api netāraḥ//
 
-15.17ab/ mūle bheṣaja^bhiṣajo gaṇamukhyāḥ kusuma^mūla^phala^*vārtāḥ[K.vārttāḥ]/
+15.17ab/ mūle bheṣaja^bhiṣajo gaṇamukhyāḥ kusuma^mūla^phala^\*vārtāḥ[K.vārttāḥ]/
 
 15.17cd/ bījāny atidhanayuktāḥ phalamūlair ye ca vartante//
 
@@ -2219,15 +2211,15 @@ vindyāt//
 
 15.18cd/ setukara^vāri^jīvaka^phala^kusumāny ambujātāni//
 
-15.19ab/ viśveśvare mahāmātra^malla^kari^turaga^devatā^*saktāḥ[K.bhaktāḥ]/
+15.19ab/ viśveśvare mahāmātra^malla^kari^turaga^devatā^\*saktāḥ[K.bhaktāḥ]/
 
-15.19cd/ sthāvara^yodhā bhogānvitāś ca ye *tejasā[K.caujasā] yuktāḥ//
+15.19cd/ sthāvara^yodhā bhogānvitāś ca ye \*tejasā[K.caujasā] yuktāḥ//
 
 15.20ab/ śravaṇe māyāpaṭavo nityodyuktāś ca karmasu samarthāḥ/
 
 15.20cd/ utsāhinaḥ sadharmā bhāgavatāḥ satyavacanāś ca//
 
-15.21ab/ vasubhe mānonmuktāḥ *klība[K.klībāś]^acalasauhṛdāḥ striyāṃ *dveṣyāḥ[K.dvaṣyāḥ, K's tr. dveṣyāḥ]/
+15.21ab/ vasubhe mānonmuktāḥ \*klība[K.klībāś]^acalasauhṛdāḥ striyāṃ \*dveṣyāḥ[K.dvaṣyāḥ, K's tr. dveṣyāḥ]/
 
 15.21cd/ dānābhiratā bahuvittasaṃyutāḥ śamaparāś ca narāḥ//
 
@@ -2239,9 +2231,9 @@ vindyāt//
 
 15.23cd/ dharma^vratair virahitā niyuddha^kuśalāś ca ye manujāḥ//
 
-15.24ab/ *āhirbudhnye[K.āhirbudhnyu] viprāḥ kratu^dāna^tapo^yutā mahāvibhavāḥ/
+15.24ab/ \*āhirbudhnye[K.āhirbudhnyu] viprāḥ kratu^dāna^tapo^yutā mahāvibhavāḥ/
 
-15.24cd/ āśramiṇaḥ *pākhaṇḍā[K.pāṣaṇḍā] nareśvarāḥ sāradhānyaṃ ca//
+15.24cd/ āśramiṇaḥ \*pākhaṇḍā[K.pāṣaṇḍā] nareśvarāḥ sāradhānyaṃ ca//
 
 15.25ab/ pauṣṇe salilaja^phala^kusuma^lavaṇa^maṇi^śaṅkha^mauktika^abjāni/
 
@@ -2249,7 +2241,7 @@ vindyāt//
 
 15.26ab/ aśvinyām aśvaharāḥ senāpati^vaidya^sevakās turagāḥ/
 
-15.26cd/ *turagārohā vaṇijo[K.turagārohāś ca vanig] rūpopetās turagarakṣāḥ//
+15.26cd/ \*turagārohā vaṇijo[K.turagārohāś ca vanig] rūpopetās turagarakṣāḥ//
 
 15.27ab/ yāmye +asṛk^piśita^bhujaḥ krūrā vadha^bandha^tāḍana^āsaktāḥ/
 
@@ -2259,12 +2251,12 @@ vindyāt//
 
 15.28cd/ sapauṣṇa^maitraṃ pitṛdaivataṃ ca prajāpater bhaṃ ca kṛṣīvalānām//
 
-15.29ab/ āditya^hasta^abhijid^āśvināni vaṇigjanānāṃ pravadanti *tāni[K.bhāni]/
+15.29ab/ āditya^hasta^abhijid^āśvināni vaṇigjanānāṃ pravadanti \*tāni[K.bhāni]/
 
-15.29cd/ mūla^trinetra^anila^vāruṇāni bhāny ugrajāteḥ *prabhaviṣṇutāyāḥ[K.prabhaviṣṇutāyām]//
+15.29cd/ mūla^trinetra^anila^vāruṇāni bhāny ugrajāteḥ \*prabhaviṣṇutāyāḥ[K.prabhaviṣṇutāyām]//
 
 15.30ab/ saumya^aindra^citrā^vasudaivatāni sevājana^svāmyam upāgatāni/  
-15.30cd/ sārpaṃ viśākhā śravaṇo bharaṇyaś caṇḍālajāter *abhinirdiśanti[K.iti nirdaśanti]//
+15.30cd/ sārpaṃ viśākhā śravaṇo bharaṇyaś caṇḍālajāter \*abhinirdiśanti[K.iti nirdaśanti]//
 
 15.31ab/ ravi^ravisuta^bhogam āgataṃ kṣitisuta^bhedana^vakra^dūṣitam/
 
@@ -2286,7 +2278,7 @@ vindyāt//
 
 16.03ab/ campa^udumbara^kauśāmbi^cedi^vindhyāṭavī^kaliṅgāś ca/
 
-16.03cd/ puṇḍrā golāṅgūla^śrīparvata^*vardhamānāni[K.vardhamānāś ca]//
+16.03cd/ puṇḍrā golāṅgūla^śrīparvata^\*vardhamānāni[K.vardhamānāś ca]//
 
 16.04ab/ ikṣumatī^ity atha taskara^pārata^kāntāra^gopa^bījānām/
 
@@ -2296,7 +2288,7 @@ vindyāt//
 
 16.05cd/ vyāla^araṇya^yaśoyuta^tīkṣṇāṇāṃ bhāskaraḥ svāmī//
 
-16.06ab/ giri^salila^durga^kośala^bharukaccha^samudra^romaka^*tuṣārāḥ[K.tukhārāḥ]/
+16.06ab/ giri^salila^durga^kośala^bharukaccha^samudra^romaka^\*tuṣārāḥ[K.tukhārāḥ]/
 
 16.06cd/ vanavāsi^taṅgaṇa^hala^strīrājya^mahārṇavadvīpāḥ//
 
@@ -2316,17 +2308,17 @@ vindyāt//
 
 16.10cd/ uttarapāṇḍya^mahendrādri^vindhya^malaya^upagāś colāḥ//
 
-16.11ab/ draviḍa^videha^andhra^aśmaka^*bhāsāpara[K.bhāsāpura]^kauṅkaṇāḥ samantriṣikāḥ/
+16.11ab/ draviḍa^videha^andhra^aśmaka^\*bhāsāpara[K.bhāsāpura]^kauṅkaṇāḥ samantriṣikāḥ/
 
-16.11cd/ kuntala^kerala^daṇḍaka^kāntipura^mleccha^*saṅkariṇaḥ[K.saṅkarajāḥ]//
+16.11cd/ kuntala^kerala^daṇḍaka^kāntipura^mleccha^\*saṅkariṇaḥ[K.saṅkarajāḥ]//
 
 [K.16.12ab/ nāsikyabhogavardhanavirāṭavindhyādripārśvagā deśāḥ/
 
 K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
-16.12ab/ nāgara^kṛṣikara^pārata^hutāśanājīvi^*śastra^vārtānām[K.śastra^vārttānām]/
+16.12ab/ nāgara^kṛṣikara^pārata^hutāśanājīvi^\*śastra^vārtānām[K.śastra^vārttānām]/
 
-16.12cd/ āṭavika^durga^karvaṭa^*vadhika[K.vadhaka]^nṛśaṃsa^avaliptānām//
+16.12cd/ āṭavika^durga^karvaṭa^\*vadhika[K.vadhaka]^nṛśaṃsa^avaliptānām//
 
 16.13ab/ narapati^kumāra^kuñjara^dāmbhika^ḍimbhābhighāta^paśupānām/
 
@@ -2358,9 +2350,9 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 16.20ab/ sindhunada^pūrvabhāgo mathurā^paścārdha^bharata^sauvīrāḥ/
 
-16.20cd/ srughna^*audīcya[K.udīcya]^vipāśā^sarit^śatadrū ramaṭha^*śālvāḥ[K.sālvāḥ]//
+16.20cd/ srughna^\*audīcya[K.udīcya]^vipāśā^sarit^śatadrū ramaṭha^\*śālvāḥ[K.sālvāḥ]//
 
-16.21ab/ traigarta^*paurava[K.pauraba]^ambaṣṭha^pāratā vāṭadhāna^yaudheyāḥ/
+16.21ab/ traigarta^\*paurava[K.pauraba]^ambaṣṭha^pāratā vāṭadhāna^yaudheyāḥ/
 
 16.21cd/ sārasvata^arjunāyana^matsyārdha^grāmarāṣṭrāṇi//
 
@@ -2376,7 +2368,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 16.24cd/ madhura^rasa^madhūcchiṣṭāni corakaś ca^iti jīvasya//
 
-16.25ab/ takṣaśila^*martikāvata[K.ū.mārtikāvata]^bahugiri^gāndhāra^puṣkalāvatakāḥ/
+16.25ab/ takṣaśila^\*martikāvata[K.ū.mārtikāvata]^bahugiri^gāndhāra^puṣkalāvatakāḥ/
 
 16.25cd/ prasthala^mālava^kaikaya^dāśārṇa^uśīnarāḥ śibayaḥ//
 
@@ -2404,13 +2396,13 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 16.31cd/ khala^malina^nīca^tailika^vihīnasattva^upahata^puṃstvāḥ//
 
-16.32ab/ *bāndhana[K.bandhana]^śākunika^aśuci^kaivarta^virūpa^vṛddha^saukarikāḥ/
+16.32ab/ \*bāndhana[K.bandhana]^śākunika^aśuci^kaivarta^virūpa^vṛddha^saukarikāḥ/
 
 16.32cd/ gaṇapūjya^skhalita^vrata^śabara^pulinda^arthaparihīnāḥ/
 
 16.33ab/ kaṭu^tikta^rasāyana^vidhavayoṣito bhujaga^taskara^mahiṣyaḥ/
 
-16.33cd/ khara^karabha^caṇaka^*vātala[K.vātula]^niṣpāvāś ca^arkaputrasya//
+16.33cd/ khara^karabha^caṇaka^\*vātala[K.vātula]^niṣpāvāś ca^arkaputrasya//
 
 16.34ab/ giriśikhara^kandara^darī^viniviṣṭā mlecchajātayaḥ śūdrāḥ/
 
@@ -2418,7 +2410,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 16.35ab/ kulapāṃsana^hiṃsra^kṛtaghna^caura^niḥsatya^śauca^dānāś ca/
 
-16.35cd/ khara^cara^niyuddhavit^tīvraroṣa^*garttāśrayā[K.garbhāśayā] nīcāḥ//
+16.35cd/ khara^cara^niyuddhavit^tīvraroṣa^\*garttāśrayā[K.garbhāśayā] nīcāḥ//
 
 16.36ab/ upahata^dāmbhika^rākṣasa^nidrābahulāś ca jantavaḥ sarve/
 
@@ -2440,7 +2432,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 16.39d sa bhavati śivas teṣāṃ yeṣāṃ prabhuḥ parikīrtitaḥ//
 
-16.40ab/ abhihita^viparīta^*lakṣaṇe[K.lakṣanaiḥ] kṣayam upagacchati tatparigrahaḥ/
+16.40ab/ abhihita^viparīta^\*lakṣaṇe[K.lakṣanaiḥ] kṣayam upagacchati tatparigrahaḥ/
 
 16.40cd/ ḍamara^bhaya^gada^āturā janā narapatayaś ca bhavanti duḥkhitāḥ//
 
@@ -2450,15 +2442,15 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 17 grahayuddhādhyāyaḥ/
 
-17.01ab/ yuddhaṃ yathā yadā vā *bhaviṣyam[K.bhaviṣyad] ādiśyate trikālajñaiḥ/
+17.01ab/ yuddhaṃ yathā yadā vā \*bhaviṣyam[K.bhaviṣyad] ādiśyate trikālajñaiḥ/
 
-17.01cd/ tadvijñānaṃ karaṇe mayā kṛtaṃ sūrya^*siddhānte[K.siddhāntāt]//
+17.01cd/ tadvijñānaṃ karaṇe mayā kṛtaṃ sūrya^\*siddhānte[K.siddhāntāt]//
 
 17.02ab/ viyati caratāṃ grahāṇām uparyupary ātmamārgasaṃsthānām/
 
 17.02cd/ atidūrād dṛgviṣaye samatām iva samprayātānām//
 
-17.03ab/ āsanna^krama^yogād bheda^ullekha^aṃśu^mardana^*asavyaiḥ[K.asavyaḥ]/
+17.03ab/ āsanna^krama^yogād bheda^ullekha^aṃśu^mardana^\*asavyaiḥ[K.asavyaḥ]/
 
 17.03cd/ yuddhaṃ catuṣprakāraṃ parāśara^ādyair munibhir uktam//
 
@@ -2471,45 +2463,45 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 17.06ab/ ravir ākrando madhye pauraḥ pūrve +apare sthito yāyī/
 
-17.06cd/ paurā budha^guru^ravijā nityaṃ śītāṃśur *ākrandaḥ[K.ākrandraḥ]//
+17.06cd/ paurā budha^guru^ravijā nityaṃ śītāṃśur \*ākrandaḥ[K.ākrandraḥ]//
 
-17.07ab/ ketu^kuja^rāhu^śukrā yāyina ete hatā *ghnanti[K.grahā hanyuḥ]/
+17.07ab/ ketu^kuja^rāhu^śukrā yāyina ete hatā \*ghnanti[K.grahā hanyuḥ]/
 
-17.07cd/ ākranda^yāyi^paurān jayino *jayadāḥ[K.jayadā] sva^vargasya//
+17.07cd/ ākranda^yāyi^paurān jayino \*jayadāḥ[K.jayadā] sva^vargasya//
 
 17.08ab/ paure paureṇa hate paurāḥ paurān nṛpān vinighnanti/
 
-17.08cd/ evaṃ *yāyyākrandā[K.yāyyākrandau] nāgara^yāyi^grahāś ca^eva//
+17.08cd/ evaṃ \*yāyyākrandā[K.yāyyākrandau] nāgara^yāyi^grahāś ca^eva//
 
 17.09ab/ dakṣiṇadiksthaḥ paruṣo vepathur aprāpya sannivṛtto +aṇuḥ/
 
 17.09cd/ adhirūḍho vikṛto niṣprabho vivarṇaś ca yaḥ sa jitaḥ//
 
-17.10ab/ uktaviparītalakṣaṇasampanno jayagato *vinirdeśyaḥ[K.vinirdiṣṭaḥ]/
+17.10ab/ uktaviparītalakṣaṇasampanno jayagato \*vinirdeśyaḥ[K.vinirdiṣṭaḥ]/
 
 17.10cd/ vipulaḥ snigdho dyutimān dakṣiṇadikstho +api jayayuktaḥ//
 
 17.11ab/ dvāv api mayūkhayuktau vipulau snigdhau samāgame bhavataḥ/
 
-17.11cd/ tatra *anyonyaṃ prītir[K.anyonyaprītir] viparītāv ātmapakṣaghnau//
+17.11cd/ tatra \*anyonyaṃ prītir[K.anyonyaprītir] viparītāv ātmapakṣaghnau//
 
-17.12ab/ yuddhaṃ samāgamo vā yady avyaktau *svalakṣaṇair[K.tu lakṣaṇair] bhavataḥ/
+17.12ab/ yuddhaṃ samāgamo vā yady avyaktau \*svalakṣaṇair[K.tu lakṣaṇair] bhavataḥ/
 
 17.12cd/ bhuvi bhūbhṛtām api tathā phalam avyaktaṃ vinirdeśyam//
 
-17.13ab/ guruṇā jite +avanisute bāhlīkā yāyino *+agnivārtāś ca[K.agnivārttāś ca]/
+17.13ab/ guruṇā jite +avanisute bāhlīkā yāyino \*+agnivārtāś ca[K.agnivārttāś ca]/
 
-17.13cd/ śaśijena śūrasenāḥ kaliṅga^*śālvāś[K.sālvāś] ca pīḍyante//
+17.13cd/ śaśijena śūrasenāḥ kaliṅga^\*śālvāś[K.sālvāś] ca pīḍyante//
 
 17.14ab/ saureṇa^are vijite jayanti paurāḥ prajāś ca sīdanti/
 
-17.14cd/ *koṣṭhāgāra[K.koṣṭhāgāra]^mleccha^kṣatriya^tāpaś ca śukrajite//
+17.14cd/ \*koṣṭhāgāra[K.koṣṭhāgāra]^mleccha^kṣatriya^tāpaś ca śukrajite//
 
 17.15ab/ bhaumena hate śaśije vṛkṣa^sarit^tāpasa^aśmaka^narendrāḥ/
 
 17.15cd/ uttaradiksthāḥ kratu^dīkṣitāś ca santāpam āyānti//
 
-17.16ab/ guruṇā *jite budhe[K.budhe jite] mleccha^śūdra^caura^arthayukta^paurajanāḥ/
+17.16ab/ guruṇā \*jite budhe[K.budhe jite] mleccha^śūdra^caura^arthayukta^paurajanāḥ/
 
 17.16cd/ traigartapārvatīyāḥ pīḍyante kampate ca mahī//
 
@@ -2519,7 +2511,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 17.18ab/ jīve śukra^abhihate kulūta^gāndhāra^kaikayā madrāḥ/
 
-17.18cd/ *śālvā[K.sālvā] vatsā vaṅgā gāvaḥ sasyāni *pīḍyante[K.naśyanti]//
+17.18cd/ \*śālvā[K.sālvā] vatsā vaṅgā gāvaḥ sasyāni \*pīḍyante[K.naśyanti]//
 
 17.19ab/ bhaumena hate jīve madhyo deśo nareśvarā gāvaḥ/
 
@@ -2529,7 +2521,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 17.20cd/ upayānti madhyadeśaś ca saṃkṣayaṃ yac ca bhaktiphalam//
 
-17.21ab/ śukre bṛhaspati^*jite[K.hate] yāyī śreṣṭho vināśam upayāti/
+17.21ab/ śukre bṛhaspati^\*jite[K.hate] yāyī śreṣṭho vināśam upayāti/
 
 17.21cd/ brahmakṣatravirodhaḥ salilaṃ ca na vāsavas tyajati//
 
@@ -2541,7 +2533,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 17.23cd/ saumyena pārvatīyāḥ kṣīravināśo +alpavṛṣṭiś ca//
 
-17.24ab/ ravijena site vijite *guṇamukhyāḥ[U.gaṇamukhyāḥ] śastra^jīvinaḥ kṣatram/
+17.24ab/ ravijena site vijite \*guṇamukhyāḥ[U.gaṇamukhyāḥ] śastra^jīvinaḥ kṣatram/
 
 17.24cd/ jalajāś ca nipīḍyante sāmānyaṃ bhaktiphalam anyat//
 
@@ -2561,7 +2553,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 18.01ab/ bhānāṃ yathāsambhavam uttareṇa yāto grahāṇāṃ yadi vā śaśāṅkaḥ/
 
-18.01cd/ pradakṣiṇaṃ tat^*śubhadaṃ nṛpāṇāṃ[K.śubhakṛnnarāṇāṃ] yāmyena yāto na śivaḥ śaśāṅkaḥ//
+18.01cd/ pradakṣiṇaṃ tat^\*śubhadaṃ nṛpāṇāṃ[K.śubhakṛnnarāṇāṃ] yāmyena yāto na śivaḥ śaśāṅkaḥ//
 
 18.02ab/ candramā yadi kujasya yāty udak pārvatīya^balaśālināṃ jayaḥ/
 
@@ -2581,17 +2573,17 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 18.06ab/ ravijasya śaśī pradakṣiṇaṃ kuryāc cet purabhūbhṛtāṃ jayaḥ/
 
-18.06cd/ śaka^bāhlika^sindhu^pahlavā *mudabhājo[K.mudbhājo] yavanaiḥ samanvitāḥ//
+18.06cd/ śaka^bāhlika^sindhu^pahlavā \*mudabhājo[K.mudbhājo] yavanaiḥ samanvitāḥ//
 
 18.07ab/ yeṣām udag gaccchati bhagrahāṇāṃ prāleyaraśmir nirupadravaś ca/
 
 18.07cd/ tad^dravya^paura^itara^bhakti^deśān puṣṇāti yāmyena nihanti tāni//
 
-18.08a śaśini phalam *udaksthe[K.udakasthe] yad grahasya^upadiṣṭaṃ
+18.08a śaśini phalam \*udaksthe[K.udakasthe] yad grahasya^upadiṣṭaṃ
 
 18.08b bhavati tad apasavye sarvam eva pratīpam/
 
-18.08c iti śaśisamavāyāḥ *kīrtitā[K.kīrttitā] bhagrahāṇāṃ
+18.08c iti śaśisamavāyāḥ \*kīrtitā[K.kīrttitā] bhagrahāṇāṃ
 
 18.08d na khalu bhavati yuddhaṃ sākam indor graha^ṛkṣaiḥ//
 
@@ -2601,7 +2593,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.01b daivād bibhakṣayiṣudaṃṣṭrisamāvṛtāni/
 
-19.01c *nadyaś[K.syandanti] ca naiva *hi[K.ca] payaḥ pracuraṃ *sravanti[K.sravantyo]
+19.01c \*nadyaś[K.syandanti] ca naiva \*hi[K.ca] payaḥ pracuraṃ \*sravanti[K.sravantyo]
 
 19.01d rugbheṣajāni na tathātibalānvitāni//
 
@@ -2627,7 +2619,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.04c gāṃ pūrayadbhir akhilām amalābhir adbhir
 
-19.04d *utkaṇṭhitena[K.utkaṇṭhakena] guruṇā dhvanitena cāśāḥ//
+19.04d \*utkaṇṭhitena[K.utkaṇṭhakena] guruṇā dhvanitena cāśāḥ//
 
 19.05a toyāni padma^kumuda^utpalavanty atīva
 
@@ -2655,7 +2647,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.08a abhyunnatā viyati saṃhatamūrtayo +api
 
-19.08b muñcanti *kutra cid[K.na kva cid] apaḥ pracuraṃ payodāḥ/
+19.08b muñcanti \*kutra cid[K.na kva cid] apaḥ pracuraṃ payodāḥ/
 
 19.08c sīmni prajātam api śoṣam upaiti sasyaṃ
 
@@ -2665,7 +2657,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.09b pittottharukpracuratā bhujagaprakopaḥ/
 
-19.09c evaṃvidhair *upahṛtā[K.ū.upahatā] bhavati prajā^iyaṃ
+19.09c evaṃvidhair \*upahṛtā[K.ū.upahatā] bhavati prajā^iyaṃ
 
 19.09d saṃvatsare +avanisutasya vipannasasyā//
 
@@ -2677,11 +2669,11 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.10d ditsanti tuṣṭijananāni parasparebhyaḥ//
 
-19.11a *vārtā[K.vārttā] jagaty avitathā vikalā trayī ca
+19.11a \*vārtā[K.vārttā] jagaty avitathā vikalā trayī ca
 
 19.11b samyak caraty api manor iva daṇḍanītiḥ/
 
-19.11c *adhyakṣara[K.adhyakṣaraṃ]svabhiniviṣṭadhiyo *+api[K.atra] ke cid
+19.11c \*adhyakṣara[K.adhyakṣaraṃ]svabhiniviṣṭadhiyo \*+api[K.atra] ke cid
 
 19.11d ānvīkṣikīṣu ca paraṃ padamīhamānāḥ//
 
@@ -2691,7 +2683,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.12c hārdiṃ karoti mṛgalāñchanajaḥ svake +abde
 
-19.12d māse +atha vā *pracuratā[K.pracuratāṃ] bhuvi ca^auṣadhīnām//
+19.12d māse +atha vā \*pracuratā[K.pracuratāṃ] bhuvi ca^auṣadhīnām//
 
 19.13a dhvanir uccarito +adhvare dyugāmī
 
@@ -2707,7 +2699,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.15ab/ vividhair viyad unnataiḥ payodair vṛtam urvīṃ payasābhitarpayadbhiḥ/
 
-19.15cd/ surarājaguroḥ śubhe *tu[K.atra] varṣe bahusasyā kṣitir uttama^ṛddhiyuktā//
+19.15cd/ surarājaguroḥ śubhe \*tu[K.atra] varṣe bahusasyā kṣitir uttama^ṛddhiyuktā//
 
 19.16a śāli^ikṣumaty api dharā dharaṇīdhara^ābha^
 
@@ -2733,7 +2725,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.18d abde sitasya madanasya jayāvaghoṣaḥ//
 
-19.19a *udvṛtta[U.uddhata]^dasyugaṇabhūriraṇākulāni
+19.19a \*udvṛtta[U.uddhata]^dasyugaṇabhūriraṇākulāni
 
 19.19b rāṣṭrāṇy anekapaśuvittavinākṛtāni/
 
@@ -2753,7 +2745,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 19.21b ṛcchanti puṣṭim aparāṇi jalokṣitāni/
 
-19.21c sasyāni mandam abhivarṣati *vṛtra^śatrur[K.vṛtraśatrau]
+19.21c sasyāni mandam abhivarṣati \*vṛtra^śatrur[K.vṛtraśatrau]
 
 19.21d varṣe divākarasutasya sadā pravṛtte//
 
@@ -2779,9 +2771,9 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 20.03cd/ tatra +anyo bhavati nṛpaḥ paracakra^upadravaś ca mahān//
 
-20.04ab/ *tasminn[K.yasminn] ṛkṣe kuryuḥ samāgamaṃ tajjanān grahā hanyuḥ/
+20.04ab/ \*tasminn[K.yasminn] ṛkṣe kuryuḥ samāgamaṃ tajjanān grahā hanyuḥ/
 
-20.04cd/ *avibhedinaḥ[K.avibhedanāḥ] parasparam amalamayūkhāḥ śivās teṣām//
+20.04cd/ \*avibhedinaḥ[K.avibhedanāḥ] parasparam amalamayūkhāḥ śivās teṣām//
 
 20.05ab/ graha^saṃvarta^samāgama^sammoha^samāja^sannipāta^ākhyāḥ/
 
@@ -2801,7 +2793,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 20.09ab/ samau tu saṃvartasamāgamākhyau sammoha^kośau bhayadau prajānām/
 
-20.09cd/ *samājasaṃjño susamā pradiṣṭā[K.samājñaḥ susamaḥ pradiṣṭo] vairaprakopaḥ khalu sannipāte//
+20.09cd/ \*samājasaṃjño susamā pradiṣṭā[K.samājñaḥ susamaḥ pradiṣṭo] vairaprakopaḥ khalu sannipāte//
 
 21 garbhalakṣaṇādhyāyaḥ
 
@@ -2811,20 +2803,20 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 21.02ab/ tallakṣaṇāni munibhir yāni nibaddhāni tāni dṛṣṭvā^idam/
 
-21.02cd/ kriyate garga^parāśara^kāśyapa^*vajra^ādi[K.vātsyādi]racitāni//
+21.02cd/ kriyate garga^parāśara^kāśyapa^\*vajra^ādi[K.vātsyādi]racitāni//
 
 21.03ab/ daivavid avihitacitto[K.avahitacitto] dyuniśaṃ yo garbhalakṣaṇe bhavati/
 
 21.03cd/ tasya muner iva vāṇī na bhavati mithyāmbunirdeśe//
 
-21.04ab/ kiṃ vātaḥ param anyat^*śāstrajyāyo[K.śāstraṃ jyāyo] +asti yad viditvā^eva/  
+21.04ab/ kiṃ vātaḥ param anyat^\*śāstrajyāyo[K.śāstraṃ jyāyo] +asti yad viditvā^eva/  
 21.04cd/ pradhvaṃsiny api kāle trikāladarśī kalau bhavati//
 
-21.05ab/ ke cid vadanti *kārtika[K.kārttika]śuklāntam atītya garbhadivasāḥ syuḥ/
+21.05ab/ ke cid vadanti \*kārtika[K.kārttika]śuklāntam atītya garbhadivasāḥ syuḥ/
 
-21.05cd/ na *ca[K.tu] tanmataṃ bahūnāṃ garga^ādīnāṃ mataṃ vakṣye//
+21.05cd/ na \*ca[K.tu] tanmataṃ bahūnāṃ garga^ādīnāṃ mataṃ vakṣye//
 
-21.06ab/ *mārgaśiraḥsita[K.mārgaśiraśukla]pakṣa^pratipat^prabhṛti kṣapākare +aṣāḍhām/
+21.06ab/ \*mārgaśiraḥsita[K.mārgaśiraśukla]pakṣa^pratipat^prabhṛti kṣapākare +aṣāḍhām/
 
 21.06cd/ pūrvāṃ vā samupagate garbhāṇāṃ lakṣaṇam jñeyam//
 
@@ -2850,7 +2842,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 21.12ab/ caitra^sita^pakṣa^jātāḥ kṛṣṇe +aśvayujasya vāridā garbhāḥ/
 
-21.12cd/ caitra^asita^sambhūtāḥ *kārtika^śukle[K.kārttikaśukle] +abhivarṣanti//
+21.12cd/ caitra^asita^sambhūtāḥ \*kārtika^śukle[K.kārttikaśukle] +abhivarṣanti//
 
 21.13ab/ pūrva^udbhūtāḥ paścād aparotthāḥ prāg bhavanti jīmūtāḥ/
 
@@ -2858,13 +2850,13 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 21.14ab/ hlādi^mṛdu^udak^śiva^śakra^dig^bhavo māruto viyad^vimalam/
 
-21.14cd/ snigdha^sita^bahula^pariveṣa^parivṛtau hima^*mayakhārkau[K.ū.mayūkhārkau]//
+21.14cd/ snigdha^sita^bahula^pariveṣa^parivṛtau hima^\*mayakhārkau[K.ū.mayūkhārkau]//
 
 21.15ab/ pṛthu^bahula^snigdha^ghanaṃ ghana^sūcī^kṣuraka^lohita^abhra^yutam/
 
 21.15cd/ kākāṇḍa^mecaka^ābhaṃ viyad^viśuddha^indu^nakṣatram//
 
-21.16ab/ suracāpa^mandra^garjita^vidyut^*pratisūryakā[K.pratisūryakāḥ] śubhā sandhyā/
+21.16ab/ suracāpa^mandra^garjita^vidyut^\*pratisūryakā[K.pratisūryakāḥ] śubhā sandhyā/
 
 21.16cd/ śaśi^śiva^śakra^āśāsthāḥ śāntaravāḥ pakṣi^mṛga^saṅghāḥ//
 
@@ -2874,7 +2866,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 21.18ab/ garbhāṇāṃ puṣṭikarāḥ sarveṣām eva yo +atra tu viśeṣaḥ/
 
-21.18cd/ svartu^svabhāva^janito garbha^*vivṛddhyai[K.vivṛddhau] tam abhidhāsye//
+21.18cd/ svartu^svabhāva^janito garbha^\*vivṛddhyai[K.vivṛddhau] tam abhidhāsye//
 
 21.19ab/ pauṣe samārgaśīrṣe sandhyārāgo +ambudāḥ sapariveṣāḥ/
 
@@ -2912,7 +2904,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 21.27cd/ garbhāṇām viparītais tair eva viparyayo bhavati//
 
-21.28ab/ bhadrapadā^dvaya^viśvāmbu*deva[K.daiva]paitāmaheṣv atha ṛkṣeṣu/
+21.28ab/ bhadrapadā^dvaya^viśvāmbu\*deva[K.daiva]paitāmaheṣv atha ṛkṣeṣu/
 
 21.28cd/ sarveṣv ṛtuṣu vivṛddho garbho bahutoyado bhavati//
 
@@ -2926,7 +2918,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 21.31ab[K.21.35ab]/ pañca^nimittaiḥ śata^yojanaṃ tad^ardha^ardham ekahānyā +ataḥ/
 
-21.31cd[K.21.35cd]/ varṣati *pañcanimittād[K.pañcasamantād] rūpeṇa^ekena yo garbhaḥ//
+21.31cd[K.21.35cd]/ varṣati \*pañcanimittād[K.pañcasamantād] rūpeṇa^ekena yo garbhaḥ//
 
 21.32ab[K.21.36ab]/ droṇaḥ pañcanimitte garbhe trīṇy āḍhakāni pavanena/
 
@@ -2967,13 +2959,13 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 22.03ab/ yadi tā syur ekarūpāḥ śubhās tataḥ sāntarās tu na śivāya/
 
-22.03cd/ taskara^bhayadāś *ca^uktāḥ[K.proktāḥ] ślokāś ca^apy atra vāsiṣṭhāḥ//
+22.03cd/ taskara^bhayadāś \*ca^uktāḥ[K.proktāḥ] ślokāś ca^apy atra vāsiṣṭhāḥ//
 
 22.04ab/ savidyutaḥ sapṛṣataḥ sa^pāṃśu^utkara^mārutāḥ/
 
 22.04cd/ sa^arka^candra^paricchannā dhāraṇāḥ śubha^dhāraṇāḥ//
 
-22.05ab/ yadā tu vidyutaḥ śreṣṭhāḥ *śubhāśāḥ[K.śubhāśā] pratyupasthitāḥ/
+22.05ab/ yadā tu vidyutaḥ śreṣṭhāḥ \*śubhāśāḥ[K.śubhāśā] pratyupasthitāḥ/
 
 22.05cd/ tadāpi sarvasasyānāṃ vṛddhiṃ brūyād vicakṣaṇaḥ//
 
@@ -2983,11 +2975,11 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 22.07ab/ ravicandraparīveṣāḥ snigdhā nātyantadūṣitāḥ/
 
-22.07cd/ vṛṣṭis tadāpi vijñeyā sarvasasya^*arthasādhikā[K.abhivṛddhaye]//
+22.07cd/ vṛṣṭis tadāpi vijñeyā sarvasasya^\*arthasādhikā[K.abhivṛddhaye]//
 
 22.08ab/ meghāḥ snigdhāḥ saṃhatāś ca pradakṣiṇagatikriyāḥ/
 
-22.08cd/ tadā syān mahatī vṛṣṭiḥ sarvasasya^*abhivṛddhaye[K.arthasādhikā]//
+22.08cd/ tadā syān mahatī vṛṣṭiḥ sarvasasya^\*abhivṛddhaye[K.arthasādhikā]//
 
 23 pravarṣaṇādhyāyaḥ
 
@@ -3019,17 +3011,17 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 23.07cd/ phalgunyāṃ pañcakṛtiḥ punarvasau viṃśatir droṇāḥ//
 
-23.08ab/ *aindrāgny^ākhye[K.aindrāgnākhye] vaiśve ca viṃśatiḥ sārpabhe daśa tryadhikāḥ/
+23.08ab/ \*aindrāgny^ākhye[K.aindrāgnākhye] vaiśve ca viṃśatiḥ sārpabhe daśa tryadhikāḥ/
 
 23.08cd/ āhirbudhnya^āryamṇa^prājāpatyeṣu pañcakṛtiḥ/
 
 23.09ab/ pañcadaśa^āje puṣye ca kīrtitā vājibhe daśa dvau ca/
 
-23.09cd/ raudre +aṣṭādaśa kathitā droṇā nirupadraveṣv *ete[K.eṣu]//
+23.09cd/ raudre +aṣṭādaśa kathitā droṇā nirupadraveṣv \*ete[K.eṣu]//
 
 23.10ab/ ravi^ravisuta^ketu^pīḍite bhe kṣititanaya^trividha^adbhuta^āhate ca/
 
-23.10cd/ bhavati *ca[K.hi] na śivaṃ na ca^api vṛṣṭiḥ śubhasahite nirupadrave śivaṃ ca//
+23.10cd/ bhavati \*ca[K.hi] na śivaṃ na ca^api vṛṣṭiḥ śubhasahite nirupadrave śivaṃ ca//
 
 24 rohiṇīyogādhyāyaḥ
 
@@ -3043,7 +3035,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.03ab/ tān avalokya yathāvat prājāpatya^indusamprayogārthān/
 
-24.03cd/ *alpa[K.svalpa]granthenāhaṃ tān evābhyudyato vaktum//
+24.03cd/ \*alpa[K.svalpa]granthenāhaṃ tān evābhyudyato vaktum//
 
 24.04ab/ prājeśam āṣāḍhatamisrapakṣe kṣapākareṇa^upagataṃ samīkṣya/
 
@@ -3051,9 +3043,9 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.05ab/ yogo yathānāgata eva vācyaḥ sa dhiṣṇyayogaḥ karaṇe mayoktaḥ/
 
-24.05cd/ candrapramāṇadyutivarṇamārgair utpātavātaiś ca phalaṃ *nigadyam[K.nigādyam]//
+24.05cd/ candrapramāṇadyutivarṇamārgair utpātavātaiś ca phalaṃ \*nigadyam[K.nigādyam]//
 
-24.06a purād udag *yat[K.yat] purato +api vā sthalaṃ
+24.06a purād udag \*yat[K.yat] purato +api vā sthalaṃ
 
 24.06b tryahoṣitas tatra hutāśatatparaḥ/
 
@@ -3075,7 +3067,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.08c plāvyāni cāmīkara^darbha^toyair
 
-24.08d homo marudvāruṇa^*soma[K.saumya]mantraiḥ//
+24.08d homo marudvāruṇa^\*soma[K.saumya]mantraiḥ//
 
 24.09a ślakṣṇāṃ patākām asitāṃ vidadhyād
 
@@ -3103,7 +3095,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.12ab/ śānta^pakṣi^mṛga^rāvitā diśo nirmalaṃ viyadanindito +anilaḥ/
 
-24.12cd/ śasyate śaśini *rohiṇīgate[K.rohiṇīyate] meghamārutaphalāni vacmy ataḥ//
+24.12cd/ śasyate śaśini \*rohiṇīgate[K.rohiṇīyate] meghamārutaphalāni vacmy ataḥ//
 
 24.13a kva cid asitasitaiḥ sitaiḥ kvacic ca
 
@@ -3169,7 +3161,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.21b uṣṭra^dhvāṅkṣa^preta^śākhāmṛga^ābhaiḥ/
 
-24.21c anyeṣāṃ vā ninditānāṃ *svarūpair[K.sarūpair]
+24.21c anyeṣāṃ vā ninditānāṃ \*svarūpair[K.sarūpair]
 
 24.21d mūkaiś cābdair no śivaṃ nāpi vṛṣṭiḥ//
 
@@ -3185,7 +3177,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.23b āgneyāśāsambhavair agnikopaḥ/
 
-24.23c yāmye sasyaṃ kṣīyate nairṛte *+ardhaṃ[K.arghaṃ K's tr. ardhaṃ]
+24.23c yāmye sasyaṃ kṣīyate nairṛte \*+ardhaṃ[K.arghaṃ K's tr. ardhaṃ]
 
 24.23d paścāj jātaiḥ śobhanā vṛṣṭir abdaiḥ//
 
@@ -3211,7 +3203,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.26c pūrṇaiḥ sa māsaḥ salilasya dātā
 
-24.26d *srutair[K.srutar] avṛṣṭiḥ parikalpyam ūnaiḥ//
+24.26d \*srutair[K.srutar] avṛṣṭiḥ parikalpyam ūnaiḥ//
 
 24.27a anyaiś ca kumbhair nṛpa^nāmacihnair
 
@@ -3251,11 +3243,11 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.31c śubham eva tadā smarāturāḥ
 
-24.31d pramadāḥ *kāmavaśena[K.kāmivaśe ca] saṃsthitāḥ//
+24.31d pramadāḥ \*kāmavaśena[K.kāmivaśe ca] saṃsthitāḥ//
 
 24.32a anugacchati pṛṣṭataḥ śaśī
 
-24.32b *yadi[K.omitted] kāmī vanitām iva priyām/
+24.32b \*yadi[K.omitted] kāmī vanitām iva priyām/
 
 24.32c makara^dhvaja^bāṇa^kheditāḥ
 
@@ -3267,11 +3259,11 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 24.33c prājeśāniladiksthite hima^kare sasyasya madhyaś cayo
 
-24.33d yāte sthāṇudiśaṃ guṇāḥ subahavaḥ sasyārgha^*vṛṣṭyādayaḥ[K.vṛddhyādayaḥ]//
+24.33d yāte sthāṇudiśaṃ guṇāḥ subahavaḥ sasyārgha^\*vṛṣṭyādayaḥ[K.vṛddhyādayaḥ]//
 
 24.34ab/ tāḍayed yadi ca yogatārakām āvṛṇoti vapuṣā yadāpi vā/
 
-24.34cd/ tāḍane bhayam uśanti dāruṇaṃ chādane *nṛpa^badho[K.nṛpa^vadho] +aṅganākṛtaḥ//
+24.34cd/ tāḍane bhayam uśanti dāruṇaṃ chādane \*nṛpa^badho[K.nṛpa^vadho] +aṅganākṛtaḥ//
 
 24.35ab/ gopraveśasamaye +agrato vṛṣo yāti kṛṣṇapaśur eva vā puraḥ/
 
@@ -3347,13 +3339,13 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 26.06c sūtrapramāṇam ca daśāṅgulāni
 
-26.06d ṣaḍ eva *kakṣya[K.kakṣa]^ubhayaśikyamadhye//
+26.06d ṣaḍ eva \*kakṣya[K.kakṣa]^ubhayaśikyamadhye//
 
 26.07a yāmye śikye kāñcanaṃ sanniveśyaṃ
 
-26.07b śeṣadravyāṇy uttare +ambūni *ca^eva[K.ca^evam]/
+26.07b śeṣadravyāṇy uttare +ambūni \*ca^eva[K.ca^evam]/
 
-26.07c toyaiḥ kaupyaiḥ *saindhavaiḥ[K.syandibhiḥ] sārasaiś ca
+26.07c toyaiḥ kaupyaiḥ \*saindhavaiḥ[K.syandibhiḥ] sārasaiś ca
 
 26.07d vṛṣṭir[var.vṛddhir] hīnā madhyamā cottamā ca//
 
@@ -3381,9 +3373,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 26.11d yadādhimāso dviguṇīkaroti//
 
-26.12a trayo +api yogāḥ sadṛśāḥ phalena
-
-26.12b yadā tadā vācyam asaṃśayena/
+26.12a trayo +api yogāḥ sadṛśāḥ phalena 26.12b yadā tadā vācyam asaṃśayena/
 
 26.12c viparyaye yattv iha rohiṇījaṃ
 
@@ -3409,13 +3399,13 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 27.02a pūrvaḥ pūrvasamudra^vīci^śikhara^prasphālanā^ghūrṇitaś
 
-27.02b candrārka^aṃśu^saṭā^*kalāpa[K.abhighāta]^kalito vāyur yadā^ākāśataḥ/
+27.02b candrārka^aṃśu^saṭā^\*kalāpa[K.abhighāta]^kalito vāyur yadā^ākāśataḥ/
 
-27.02c naikānta^sthita^nīlamegha^*paṭalā[K.paṭalāṃ] śāradya^*saṃvardhitā[K. saṃvardhitāṃ]/
+27.02c naikānta^sthita^nīlamegha^\*paṭalā[K.paṭalāṃ] śāradya^\*saṃvardhitā[K. saṃvardhitāṃ]/
 
-27.02d vāsanta^utkaṭa^sasya^maṇḍita^*talā sarvā mahī śobhate[K.talāṃ vidyāt tadā medinīm]//
+27.02d vāsanta^utkaṭa^sasya^maṇḍita^\*talā sarvā mahī śobhate[K.talāṃ vidyāt tadā medinīm]//
 
-27.03a yadā *vahnau[K.agneyo] vāyur *vahati gagane +akhaṇḍita^tanuḥ[K.malaya^śikhara^āsphālanapaṭuḥ]
+27.03a yadā \*vahnau[K.agneyo] vāyur \*vahati gagane +akhaṇḍita^tanuḥ[K.malaya^śikhara^āsphālanapaṭuḥ]
 
 27.03b plavaty asmin yoge bhagavati pataṅge pravasati/
 
@@ -3425,33 +3415,33 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 27.04a tālī^patra^latā^vitāna^tarubhiḥ śākhāmṛgān nartayan
 
-27.04b yoge +asmin plavati *dhvaniḥ saparuṣo[K.dhvanansuparuṣo] vāyur yadā dakṣiṇaḥ/
+27.04b yoge +asmin plavati \*dhvaniḥ saparuṣo[K.dhvanansuparuṣo] vāyur yadā dakṣiṇaḥ/
 
-27.04c *tadvad yogasamutthitas tu[K.sarvodyogasamunnatāś ca] gajavat tāla^aṅkuśair ghaṭṭitāḥ
+27.04c \*tadvad yogasamutthitas tu[K.sarvodyogasamunnatāś ca] gajavat tāla^aṅkuśair ghaṭṭitāḥ
 
-27.04d kīnāśā iva manda^vāri^*kaṇikā[K.kaṇikān] muñcanti meghās tadā//
+27.04d kīnāśā iva manda^vāri^\*kaṇikā[K.kaṇikān] muñcanti meghās tadā//
 
 27.05a sūkṣmailā^lavalī^lavaṅga^nicayān vyāghūrṇayan sāgare
 
 27.05b bhānor astamaye plavaty avirato vāyur yadā nairṛtaḥ/
 
-27.05c kṣut^*tṛṣṇa^āvṛta[K.tṛṣṇāmṛta]^mānuṣa^asthi^śakala^prastāra^bhāra^cchadā
+27.05c kṣut^\*tṛṣṇa^āvṛta[K.tṛṣṇāmṛta]^mānuṣa^asthi^śakala^prastāra^bhāra^cchadā
 
 27.05d mattā pretavadhūr iva^ugra^capalā bhūmis tadā lakṣyate//
 
-27.06a yadā reṇu^utpātaiḥ *pravicala^saṭāṭopa^capalaḥ[K.pravikaṭasaṭāṭopacapalaḥ]
+27.06a yadā reṇu^utpātaiḥ \*pravicala^saṭāṭopa^capalaḥ[K.pravikaṭasaṭāṭopacapalaḥ]
 
-27.06b pravātaḥ *paścāc ced[K.paścārdhe] dinakara^kara^āpāta^samaye/
+27.06b pravātaḥ \*paścāc ced[K.paścārdhe] dinakara^kara^āpāta^samaye/
 
-27.06c tadā sasyopetā *pravara^nikara^ābaddha^samarā[K.pravaranṛvrābaddhasamarā]
+27.06c tadā sasyopetā \*pravara^nikara^ābaddha^samarā[K.pravaranṛvrābaddhasamarā]
 
-27.06d *kṣitiḥ sthānasthāneṣv[K.dharā sthāne sthāneṣv] avirata^vasā^māṃsa^rudhirā//
+27.06d \*kṣitiḥ sthānasthāneṣv[K.dharā sthāne sthāneṣv] avirata^vasā^māṃsa^rudhirā//
 
 27.07a āṣāḍhī^parva^kāle yadi kiraṇapater astakāla^upapattau
 
-27.07b vāyavyo vṛddhavegaḥ *pavana^ghana^vapuḥ pannaga^arddha^anukāri[K.plavati dhanaripuḥ pannagādānukārī]/
+27.07b vāyavyo vṛddhavegaḥ \*pavana^ghana^vapuḥ pannaga^arddha^anukāri[K.plavati dhanaripuḥ pannagādānukārī]/
 
-27.07c jānīyād vāri^dhārā^pramudita^*mudita^āmukta[K.muditāṃ mukta]^maṇḍūka^kaṇṭhāṃ
+27.07c jānīyād vāri^dhārā^pramudita^\*mudita^āmukta[K.muditāṃ mukta]^maṇḍūka^kaṇṭhāṃ
 
 27.07d sasya^udbhāsa^ekacihnāṃ sukha^bahulatayā bhāgyasenām iva^urvīm//
 
@@ -3463,13 +3453,13 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 27.08d unmattā iva naṣṭa^candra^kiraṇāṃ gāṃ pūrayanty ambubhiḥ//
 
-27.09ab/ *vṛttāyām āṣāḍhyāṃ kṛṣṇa^caturthyām ajaikapāda^ṛkṣe[K.aiśāno yadi śītalo +amaragaṇaiḥ saṃsevyamāno bhavet]/
+27.09ab/ \*vṛttāyām āṣāḍhyāṃ kṛṣṇa^caturthyām ajaikapāda^ṛkṣe[K.aiśāno yadi śītalo +amaragaṇaiḥ saṃsevyamāno bhavet]/
 
-27.09cd/ *yadi varṣati parjanyaḥ prāvṛt śastā na cen na tadā[K.punnāgāgurupārijātasurabhirvāyuḥ pracaṇḍadhvaniḥ]//
+27.09cd/ \*yadi varṣati parjanyaḥ prāvṛt śastā na cen na tadā[K.punnāgāgurupārijātasurabhirvāyuḥ pracaṇḍadhvaniḥ]//
 
-27.10ab/ *naṣṭacandrārkakiranaṃ naṣṭatāraṃ na cen nabhaḥ[K.āpūrṇodakayauvanā vasumatī sampannasasyākulā]/
+27.10ab/ \*naṣṭacandrārkakiranaṃ naṣṭatāraṃ na cen nabhaḥ[K.āpūrṇodakayauvanā vasumatī sampannasasyākulā]/
 
-27.10cd/ *na tāṃ bhadrapadāṃ manye yatra devo na varṣati[K.dharmiṣṭhāḥ praṇatārayo nṛpatayo rakṣanti varṇāṃs tadā]//
+27.10cd/ \*na tāṃ bhadrapadāṃ manye yatra devo na varṣati[K.dharmiṣṭhāḥ praṇatārayo nṛpatayo rakṣanti varṇāṃs tadā]//
 
 28 sadyovarṣaṇādhyāyaḥ
 
@@ -3509,11 +3499,11 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 28.05b lohānāṃ malanicayaḥ savisragandhaḥ/
 
-28.05c rathyāyāṃ *śiśuracitāś[K.śiśunicitāś] ca setubandhāḥ
+28.05c rathyāyāṃ \*śiśuracitāś[K.śiśunicitāś] ca setubandhāḥ
 
 28.05d samprāptaṃ jalam acirāt^nivedayanti//
 
-28.06ab/ girayo *+añjanacūrṇasannibhā[K.añjanapuñjasannibhā] yadi vā bāṣpaniruddhakandarāḥ/
+28.06ab/ girayo \*+añjanacūrṇasannibhā[K.añjanapuñjasannibhā] yadi vā bāṣpaniruddhakandarāḥ/
 
 28.06cd/ kṛkavākuvilocana^upamāḥ pariveṣāḥ śaśinaś ca vṛṣṭidāḥ//
 
@@ -3521,7 +3511,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 28.07b aṇḍa^upasaṃkrāntir ahivyavāyaḥ/
 
-28.07c *drumāvarohaś[K.drumādhirohaś] ca bhujaṅgamānāṃ
+28.07c \*drumāvarohaś[K.drumādhirohaś] ca bhujaṅgamānāṃ
 
 28.07d vṛṣṭer nimittāni gavāṃ plutaṃ ca//
 
@@ -3535,15 +3525,15 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 28.09ab/ na^icchanti vinirgamaṃ gṛhād dhunvanti śravaṇān khurān api/
 
-28.09cd/ paśavaḥ paśuvac ca *kukkurā[K.kurkurā] yady ambhaḥ patatīti nirdiśet//
+28.09cd/ paśavaḥ paśuvac ca \*kukkurā[K.kurkurā] yady ambhaḥ patatīti nirdiśet//
 
-28.10a yadā sthitā gṛhapaṭaleṣu *kukkurā[K.kurkurā]
+28.10a yadā sthitā gṛhapaṭaleṣu \*kukkurā[K.kurkurā]
 
-28.10b *rudanti[K.bhavanti] vā yadi vitataṃ *viyat^mukhāḥ[K.divonmukhāḥ]/
+28.10b \*rudanti[K.bhavanti] vā yadi vitataṃ \*viyat^mukhāḥ[K.divonmukhāḥ]/
 
 28.10c divā taḍid yadi ca pinākidigbhavā
 
-28.10d tadā kṣamā bhavati *samaiva vāriṇā[K.sa,ātovāroṃā]//
+28.10d tadā kṣamā bhavati \*samaiva vāriṇā[K.sa,ātovāroṃā]//
 
 28.11a śuka^kapota^vilocana^sannibho
 
@@ -3551,7 +3541,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 28.11c pratiśaśī ca yadā divi rājate
 
-28.11d patati vāri tadā na *cireṇa ca[K.cirād divaḥ]//
+28.11d patati vāri tadā na \*cireṇa ca[K.cirād divaḥ]//
 
 28.12a stanitaṃ niśi vidyuto divā
 
@@ -3649,11 +3639,11 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 29.05ab/ atimuktaka^kundābhyāṃ karpāsaṃ sarṣapān vaded aśanaiḥ/
 
-29.05cd/ badarībhiś ca kulatthāṃś *ciravilvena[K.ū.cirabilvena]^ādiśet^mudgān//
+29.05cd/ badarībhiś ca kulatthāṃś \*ciravilvena[K.ū.cirabilvena]^ādiśet^mudgān//
 
 29.06ab/ atasī vetasa^puṣpaiḥ palāśa^kusumaiś ca kodravā jñeyāḥ/
 
-29.06cd/ tilakena śaṅkha^mauktika^rajatāny atha ca^iṅgudena *śaṇāḥ[K.śaṇaḥ]//
+29.06cd/ tilakena śaṅkha^mauktika^rajatāny atha ca^iṅgudena \*śaṇāḥ[K.śaṇaḥ]//
 
 29.07ab/ kariṇaś ca hastikarṇair ādeśyā vājino +aśvakarṇena/
 
@@ -3661,13 +3651,13 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 29.08ab/ campaka^kusumaiḥ kanakaṃ vidruma^sampac ca bandhujīvena/
 
-29.08cd/ *kuravaka[K.kuruvaka]^vṛddhyā vajraṃ vaidūryaṃ nandikāvartaiḥ//
+29.08cd/ \*kuravaka[K.kuruvaka]^vṛddhyā vajraṃ vaidūryaṃ nandikāvartaiḥ//
 
-29.09ab/ vindyāc ca sindhuvāreṇa mauktikaṃ *kārukāḥ[K.kuṅkumaṃ] kusumbhena/
+29.09ab/ vindyāc ca sindhuvāreṇa mauktikaṃ \*kārukāḥ[K.kuṅkumaṃ] kusumbhena/
 
 29.09cd/ raktotpalena rājā mantrī nīlotpalenoktaḥ//
 
-29.10ab/ śreṣṭhī *suvarṇapuṣpāt[K.suvarṇapuṣpaiḥ] padmair viprāḥ purohitāḥ kumudaiḥ/
+29.10ab/ śreṣṭhī \*suvarṇapuṣpāt[K.suvarṇapuṣpaiḥ] padmair viprāḥ purohitāḥ kumudaiḥ/
 
 29.10cd/ saugandhikena balapatir arkeṇa hiraṇya^parivṛddhiḥ//
 
@@ -3683,7 +3673,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 29.13cd/ śyāmālatā^abhivṛddhyā bandhakyo vṛddhim āyānti//
 
-29.14a yasmin *kāle[K.deśe] snigdha^niśchidra^patrāḥ
+29.14a yasmin \*kāle[K.deśe] snigdha^niśchidra^patrāḥ
 
 29.14b saṃdṛśyante vṛkṣagulmā latāś ca/
 
@@ -3697,7 +3687,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 30.01cd/ tāvat sandhyākālaś cihnair etaiḥ phalaṃ ca^asmin//
 
-30.02ab/ mṛga^*śakuni[K.śakuna]^pavana^pariveṣa^paridhi^parigha^abhravṛkṣa^suracāpaiḥ/
+30.02ab/ mṛga^\*śakuni[K.śakuna]^pavana^pariveṣa^paridhi^parigha^abhravṛkṣa^suracāpaiḥ/
 
 30.02cd/ gandharvanagara^ravikara^daṇḍa^rajaḥ snehavarṇaiś ca//
 
@@ -3735,7 +3725,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 30.11ab/ śuklāḥ karā dinakṛto diva^ādi^madhya^anta^gāminaḥ snigdhāḥ/
 
-30.11cd/ avyucchinnā ṛjavo vṛṣṭikarās te *tv[K.hy] amoghākhyāḥ//
+30.11cd/ avyucchinnā ṛjavo vṛṣṭikarās te \*tv[K.hy] amoghākhyāḥ//
 
 30.12ab/ kalmāṣa^babhru^kapilā vicitra^māñjiṣṭha^harita^śabalābhāḥ/
 
@@ -3759,7 +3749,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 30.16ab/ ravikiraṇa^jalada^marutāṃ saṅghāto daṇḍavat sthito daṇḍaḥ/
 
-30.16cd/ sa vidik^sthito nṛpāṇām aśubho dikṣu *dvijādīnām[K's tr. dvijātīnām]//
+30.16cd/ sa vidik^sthito nṛpāṇām aśubho dikṣu \*dvijādīnām[K's tr. dvijātīnām]//
 
 30.17ab/ śastra^bhaya^ātaṅka^karo dṛṣṭaḥ prāṅ^madhya^sandhiṣu dinasya/
 
@@ -3777,7 +3767,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 30.20cd/ sandhyā karoti vṛṣṭiṃ ravikiraṇa^udbhāsitā sadyaḥ//
 
-30.21ab/ aśubha^ākṛti^ghana^gandharvanagara^nīhāra^*dhūma^pāṃśuyutā[K.pāṃśudhūmayutā]/
+30.21ab/ aśubha^ākṛti^ghana^gandharvanagara^nīhāra^\*dhūma^pāṃśuyutā[K.pāṃśudhūmayutā]/
 
 30.21cd/ prāvṛṣi karoty avagraham anyartau śastra^kopakarī//
 
@@ -3803,7 +3793,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 30.26a ubhayapārśvagatau paridhī raveḥ
 
-30.26b pracuratoya^*karau[K.kṛtau] vapuṣā^anvitau/
+30.26b pracuratoya^\*karau[K.kṛtau] vapuṣā^anvitau/
 
 30.26c atha samasta^kakup^paricāriṇaḥ
 
@@ -3839,11 +3829,11 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 30.32c pañca^abdānāṃ garjitaṃ yāti śabdo
 
-30.32d nāstīyattā *ke cid[K.kā cid] ulkānipāte//
+30.32d nāstīyattā \*ke cid[K.kā cid] ulkānipāte//
 
 30.33a pratyarkasaṃjñaḥ paridhis tu tasya
 
-30.33b *triyojanābhaḥ[K.triyojanā bhā] parighasya pañca/
+30.33b \*triyojanābhaḥ[K.triyojanā bhā] parighasya pañca/
 
 30.33c ṣaṭpañcadṛśyaṃ pariveṣacakraṃ
 
@@ -3877,11 +3867,9 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 31.04c pīḍāṃ vrajanty uttarataś ca viprāḥ
 
-31.04d *pākhaṇḍino[K.pāṣaṇḍino] vāṇijakāś ca śārvyām//
+31.04d \*pākhaṇḍino[K.pāṣaṇḍino] vāṇijakāś ca śārvyām//
 
-31.05a nabhaḥ prasannaṃ vimalāni bhāni
-
-31.05b pradakṣiṇaṃ vāti sadāgatiś ca/
+31.05a nabhaḥ prasannaṃ vimalāni bhāni 31.05b pradakṣiṇaṃ vāti sadāgatiś ca/
 
 31.05c diśāṃ ca dāhaḥ kanaka^avadāto
 
@@ -3893,7 +3881,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 32.01cd/ bhūbhāra^khinna^diggaja^viśrāma^samudbhavaṃ ca^anye//
 
-32.02ab/ anilo +anilena nihataḥ kṣitau patan sasvanaṃ karoty *anye[K.eke]/
+32.02ab/ anilo +anilena nihataḥ kṣitau patan sasvanaṃ karoty \*anye[K.eke]/
 
 32.02cd/ ke cit tv adṛṣṭa^kāritam idam anye prāhur ācāryāḥ//
 
@@ -3905,7 +3893,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 32.04cd/ kriyate +acalaiś caladbhiḥ śaktāhaṃ nāsya khedasya//
 
-32.05ab/ tasyāḥ *sagadgada^giraṃ[K.sagaḍgadagiraṃ] kiṃ cit sphuritādharaṃ vinatam īṣat/
+32.05ab/ tasyāḥ \*sagadgada^giraṃ[K.sagaḍgadagiraṃ] kiṃ cit sphuritādharaṃ vinatam īṣat/
 
 32.05cd/ sāśruvilocanam ānanam ālokya pitāmahaḥ prāha//
 
@@ -3927,7 +3915,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 32.10ab/ vāyavye bhūkampe sasya^ambu^vana^auṣadhī^kṣayo +abhihitaḥ/
 
-32.10cd/ śvayathu^śvāsa^unmāda^jvara^kāsa^*bhavo[K.bhavā] vaṇik^pīḍā//
+32.10cd/ śvayathu^śvāsa^unmāda^jvara^kāsa^\*bhavo[K.bhavā] vaṇik^pīḍā//
 
 32.11ab/ rūpa^āyudha^bhṛd^vaidyā^strī^kavi^gāndharva^paṇya^śilpijanāḥ/
 
@@ -3947,23 +3935,23 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 32.15ab/ dīptaujasaḥ pracaṇḍāḥ pīḍyante ca^aśmaka^aṅga^bāhlīkāḥ/
 
-32.15cd/ taṅgaṇa^kaliṅga^vaṅga^*draviḍāḥ[U.draviṇāḥ] *śabarā anekavidhāḥ[K.śabarāś ca naikavidhāḥ]//
+32.15cd/ taṅgaṇa^kaliṅga^vaṅga^\*draviḍāḥ[U.draviṇāḥ] \*śabarā anekavidhāḥ[K.śabarāś ca naikavidhāḥ]//
 
 32.16ab/ abhijit^śravaṇa^dhaniṣṭhā^prājāpatya^aindra^vaiśva^maitrāṇi/
 
-32.16cd/ surapati^maṇḍalam etad bhavanti *ca^apy asya rūpāṇi[K.ca asya svarūpāṇi]//
+32.16cd/ surapati^maṇḍalam etad bhavanti \*ca^apy asya rūpāṇi[K.ca asya svarūpāṇi]//
 
-32.17ab/ calita^acala^varṣmāṇo gambhīra^virāviṇas *taḍidvantaḥ[K.taḍitvantaḥ]/
+32.17ab/ calita^acala^varṣmāṇo gambhīra^virāviṇas \*taḍidvantaḥ[K.taḍitvantaḥ]/
 
 32.17cd/ gavala^alikula^ahinibhā visṛjanti payaḥ payovāhāḥ//
 
-32.18ab/ aindraṃ *stuta[K.śruti]^kulajāti^khyāta^avanipāla^gaṇapa^vidhvaṃsi/
+32.18ab/ aindraṃ \*stuta[K.śruti]^kulajāti^khyāta^avanipāla^gaṇapa^vidhvaṃsi/
 
 32.18cd/ atisāra^galagraha^vadanaroga^kṛc chardikopāya//
 
 32.19ab/ kāśi^yugandhara^paurava^kirāta^kīra^abhisāra^hala^madrāḥ/
 
-32.19cd/ arbuda^*surāṣṭra[K.suvāstu]^mālava^pīḍākaram iṣṭavṛṣṭikaram//
+32.19cd/ arbuda^\*surāṣṭra[K.suvāstu]^mālava^pīḍākaram iṣṭavṛṣṭikaram//
 
 32.20ab/ pauṣṇa^āpya^ārdrā^āśleṣā^mūla^ahirbudhnya^varuṇadevāni/
 
@@ -3971,7 +3959,7 @@ K.16.12cd/ ye ca pibanti sutoyāṃ tāpīṃ ye ca api gomatīsalilam //]
 
 32.21ab/ nīlotpala^ali^bhinna^añjana^tviṣo madhura^rāviṇo bahulāḥ/
 
-32.21cd/ taḍid^udbhāsita^dehā *dhārā^aṅkura[K.dhārāṅkuśa]varṣiṇo jaladāḥ//
+32.21cd/ taḍid^udbhāsita^dehā \*dhārā^aṅkura[K.dhārāṅkuśa]varṣiṇo jaladāḥ//
 
 32.22ab/ vāruṇam arṇava^sarid^āśrita^ghnam ativṛṣṭidaṃ vigata^vairam/
 
@@ -4013,7 +4001,7 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 32.28ab/ calayati pavanaḥ śatadvayaṃ śatam analo daśayojana^anvitam/
 
-32.28cd/ salilapatir aśītisaṃyutaṃ kuliśadharo +abhyadhikaṃ ca *ṣaṣṭitaḥ[K.ṣaṣṭikam]//
+32.28cd/ salilapatir aśītisaṃyutaṃ kuliśadharo +abhyadhikaṃ ca \*ṣaṣṭitaḥ[K.ṣaṣṭikam]//
 
 32.29ab/ tricatruthasaptamadine māse pakṣe tathā tripakṣe ce/
 
@@ -4051,14 +4039,14 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 33.08ab/ ulkā śirasi viśālā nipatantī vardhate pratanu^pucchā//
 
-33.08cd/ dīrghā *ca bhavati[K.bhavati ca] puruṣaṃ bhedā bahavo bhavaty asyāḥ//
+33.08cd/ dīrghā \*ca bhavati[K.bhavati ca] puruṣaṃ bhedā bahavo bhavaty asyāḥ//
 
 33.09ab/ preta^praharaṇa^khara^karabha^nakra^kapi^daṃṣṭri^lāṅgala^mṛgābhāḥ/  
 33.09cd/ godhā^ahi^dhūma^rūpāḥ pāpā yā ca^ubhayaśiraskā//
 
-33.10ab/ dhvaja^jhaṣa^*giri^kari[K.karigiri]^kamala^indu^turaga^santapta^rajata^haṃsābhāḥ/
+33.10ab/ dhvaja^jhaṣa^\*giri^kari[K.karigiri]^kamala^indu^turaga^santapta^rajata^haṃsābhāḥ/
 
-33.10cd/ *śrīvṛkṣa[K.śrīvatsa, K's tr. śrīvṛkṣa]^vajra^śaṅkha^svastika^rūpāḥ śiva^subhikṣāḥ//
+33.10cd/ \*śrīvṛkṣa[K.śrīvatsa, K's tr. śrīvṛkṣa]^vajra^śaṅkha^svastika^rūpāḥ śiva^subhikṣāḥ//
 
 33.11ab/ ambara^madhyād bahvyo nipatantyo rāja^rāṣṭra^nāśāya/
 
@@ -4080,11 +4068,11 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 33.15cd/ ṛjvī snigdha^akhaṇḍā nīca^upagatā ca tad^vṛddhyai//
 
-33.16ab/ *śyāva^aruṇa[K.śyāmā vāruṇa]^nīla^asṛg^dahana^asita^bhasma^sannibhā rūkṣā/
+33.16ab/ \*śyāva^aruṇa[K.śyāmā vāruṇa]^nīla^asṛg^dahana^asita^bhasma^sannibhā rūkṣā/
 
 33.16cd/ sandhyā^dina^jā vakrā dalitā ca para^āgama^bhayāya//
 
-33.17ab/ nakṣatra^graha^*ghātais[K.ghāte] tadbhaktīnāṃ kṣayāya nirdiṣṭā/
+33.17ab/ nakṣatra^graha^\*ghātais[K.ghāte] tadbhaktīnāṃ kṣayāya nirdiṣṭā/
 
 33.17cd/ udaye ghnatī ravīndū paura^itara^mṛtyave +aste vā//
 
@@ -4120,13 +4108,13 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 33.24d yā vā mahendra^dhvaja^tulya^rūpā//
 
-33.25ab/ śreṣṭhinaḥ pratīpagā tiryagā *nṛpāṅganānām[K.nṛpāṅganāḥ]/
+33.25ab/ śreṣṭhinaḥ pratīpagā tiryagā \*nṛpāṅganānām[K.nṛpāṅganāḥ]/
 
 33.25cd/ hanty adhomukhī nṛpān brāhmaṇān atha^ūrdhvagā//
 
-33.26ab/ *barhi[K.varhi]^puccha^rūpiṇī loka^saṃkṣaya^āvahā/
+33.26ab/ \*barhi[K.varhi]^puccha^rūpiṇī loka^saṃkṣaya^āvahā/
 
-33.26cd/ sarpavat *prasarpatī[K.prasarpiṇī] yoṣitām aniṣṭadā//
+33.26cd/ sarpavat \*prasarpatī[K.prasarpiṇī] yoṣitām aniṣṭadā//
 
 33.27ab/ hanti maṇḍalā puraṃ chatravat purohitam/
 
@@ -4150,9 +4138,9 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 34.01cd/ nānāvarṇa^ākṛtayas tanv abhre vyomni pariveṣāḥ//
 
-34.02ab/ te rakta^nīla^pāṇḍura^kāpota^abhrābha^śabala^*harita[K.hari]^śuklāḥ/
+34.02ab/ te rakta^nīla^pāṇḍura^kāpota^abhrābha^śabala^\*harita[K.hari]^śuklāḥ/
 
-34.02cd/ indra^yama^varuṇa^nirṛti^śvasana^īśa^pitāmaha^*ambu[K.agni]kṛtāḥ//
+34.02cd/ indra^yama^varuṇa^nirṛti^śvasana^īśa^pitāmaha^\*ambu[K.agni]kṛtāḥ//
 
 34.03ab/ dhanadaḥ karoti mecakam anyonya^guṇa^āśrayeṇa ca^apy anye/
 
@@ -4174,13 +4162,13 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 34.07cd/ sva^ṛtau sadyo varṣaṃ karoti pītaś ca dīptārkaḥ//
 
-34.08ab/ dīpta^*mṛga^vihaṅga[K.vihaṅgamṛga]^rutaḥ kaluṣaḥ sandhyā^traya^utthito +atimahān/
+34.08ab/ dīpta^\*mṛga^vihaṅga[K.vihaṅgamṛga]^rutaḥ kaluṣaḥ sandhyā^traya^utthito +atimahān/
 
 34.08cd/ bhayakṛt taḍid^ulkā^ādyair hato nṛpaṃ hanti śastreṇa//
 
 34.09ab/ pratidinam arka^himāṃśvor aharniśaṃ raktayor narendra^vadhaḥ/
 
-34.09cd/ pariviṣṭayor abhīkṣaṇaṃ lagna^*astamaya[K.astanabhaḥ]sthayos tadvat//
+34.09cd/ pariviṣṭayor abhīkṣaṇaṃ lagna^\*astamaya[K.astanabhaḥ]sthayos tadvat//
 
 34.10ab/ senāpater bhayakaro dvimaṇḍalo na^atiśastra^kopakaraḥ/
 
@@ -4188,7 +4176,7 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 34.11ab/ vṛṣṭis tryaheṇa māsena vigraho vā grahendubhanirodhe/
 
-34.11cd/ horājanmādhipayor janma^ṛkṣe vāṃ *+aśubho[K.vāśubho ū.ca aśubho] rājñaḥ//
+34.11cd/ horājanmādhipayor janma^ṛkṣe vāṃ \*+aśubho[K.vāśubho ū.ca aśubho] rājñaḥ//
 
 34.12ab/ pariveṣamaṇḍalagato ravitanayaḥ kṣudradhānya^nāśa^karaḥ/
 
@@ -4200,7 +4188,7 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 34.14ab/ mantri^sthāvara^lekhaka^parivṛddhiś candraje suvṛṣṭiś ca/
 
-34.14cd/ śukre yāyi^kṣatriya^*rājñī[K.rājñāṃ]pīḍā priyaṃ cānnam//
+34.14cd/ śukre yāyi^kṣatriya^\*rājñī[K.rājñāṃ]pīḍā priyaṃ cānnam//
 
 34.15ab/ kṣud^anala^mṛtyu^narādhipa^śastrebhyo jāyate bhayaṃ ketau/
 
@@ -4257,7 +4245,7 @@ K.32.26ab/ anyac ca yatsyāt prakṛteḥ pratīpaṃ tanmaṇḍalair eva phala
 
 35.05ab/ jalamadhye +anāvṛṣṭir bhuvi sasya^vadhas tarau sthite vyādhiḥ/
 
-35.05cd/ *vālmīke[K.valmīke] śastra^bhayaṃ niśi saciva^vadhāya dhanur aindram//
+35.05cd/ \*vālmīke[K.valmīke] śastra^bhayaṃ niśi saciva^vadhāya dhanur aindram//
 
 35.06ab/ vṛṣṭiṃ karoty avṛṣṭyāṃ vṛṣṭiṃ vṛṣṭyāṃ nivārayaty aindryām/
 
@@ -4375,9 +4363,9 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 39.02ab/ bhānor alipraveśe kendrais tasmāt^śubhagraha^ākrāntaiḥ/
 
-39.02cd/ balavadbhiḥ saumyair vā *nirīkṣite[K.nirīkṣitair] graiṣmika^vivṛddhiḥ//
+39.02cd/ balavadbhiḥ saumyair vā \*nirīkṣite[K.nirīkṣitair] graiṣmika^vivṛddhiḥ//
 
-39.03ab/ aṣṭamarāśigate +arke guruśaśinoḥ kumbha^siṃha^*saṃsthitayoḥ[K.sthitayoḥ]/
+39.03ab/ aṣṭamarāśigate +arke guruśaśinoḥ kumbha^siṃha^\*saṃsthitayoḥ[K.sthitayoḥ]/
 
 39.03cd/ siṃha^ghaṭa^saṃsthayor vā niṣpattir grīṣma^sasyasya//
 
@@ -4419,11 +4407,11 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 39.13ab/ triṣu meṣa^ādiṣu sūryaḥ saumyayuto vīkṣito +api vā vicaran/
 
-39.13cd/ *graiṣmika[K.graṣmika]dhānyaṃ kurute *samargham[K.samartham] abhaya^upayogyaṃ ca//
+39.13cd/ \*graiṣmika[K.graṣmika]dhānyaṃ kurute \*samargham[K.samartham] abhaya^upayogyaṃ ca//
 
-39.14ab/ kārmuka^mṛga^ghaṭa^saṃsthaḥ *śārada^sasyasya[K.śāradasya] tadvad eva raviḥ/
+39.14ab/ kārmuka^mṛga^ghaṭa^saṃsthaḥ \*śārada^sasyasya[K.śāradasya] tadvad eva raviḥ/
 
-39.14cd/ saṃgrahakāle jñeyo viparyayaḥ krūradṛg^*yogāt[K.yāgāt]//
+39.14cd/ saṃgrahakāle jñeyo viparyayaḥ krūradṛg^\*yogāt[K.yāgāt]//
 
 40 dravyaniścayādhyāyaḥ
 
@@ -4445,7 +4433,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 40.05ab/ ṣaṣṭhe +atasī^kalāyāḥ kulattha^godhūma^mudga^niṣpāvāḥ/
 
-40.05cd/ saptamarāśau māṣā *yava^godhūmāḥ sasarṣapāś ca^eva[K.godhūmāḥ sarṣapāḥ sayavāḥ]//
+40.05cd/ saptamarāśau māṣā \*yava^godhūmāḥ sasarṣapāś ca^eva[K.godhūmāḥ sarṣapāḥ sayavāḥ]//
 
 40.06ab/ aṣṭamarāśāv ikṣuḥ saikyaṃ lohāny aja^āvikaṃ ca^api/
 
@@ -4473,7 +4461,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 40.12ab/ iṣṭasthāne saumyā balino yeṣāṃ bhavanti rāśīnām/
 
-40.12cd/ taddravyāṇāṃ vṛddhiḥ *sāmarghyaṃ vallabhatvaṃ ca[K.sāmarthayamadurlabhatvaṃ ca]//
+40.12cd/ taddravyāṇāṃ vṛddhiḥ \*sāmarghyaṃ vallabhatvaṃ ca[K.sāmarthayamadurlabhatvaṃ ca]//
 
 40.13ab/ gocara^pīḍāyām api rāśir balibhiḥ śubhagrahair dṛṣṭaḥ/
 
@@ -4483,19 +4471,19 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 41.01ab/ ativṛṣṭy^ulkā^daṇḍān pariveṣa^grahaṇa^paridhi^pūrvāṃś ca/
 
-41.01cd/ dṛṣṭvā^amāvāsyāyām utpātān *paurṇamāsyāṃ[K.pūrṇamāsyāṃ] ca//
+41.01cd/ dṛṣṭvā^amāvāsyāyām utpātān \*paurṇamāsyāṃ[K.pūrṇamāsyāṃ] ca//
 
 41.02ab/ brūyād arghaviśeṣān pratimāsaṃ rāśiṣu kramāt sūrye/
 
 41.02cd/ anyatithāv utpātā ye te ḍamarārtaye rājñām//
 
-41.03ab/ meṣa^upagate sūrye grīṣmaja^dhānyasya saṃgrahaṃ *kṛtvā[K.kuryāt]/
+41.03ab/ meṣa^upagate sūrye grīṣmaja^dhānyasya saṃgrahaṃ \*kṛtvā[K.kuryāt]/
 
 41.03cd/ vana^mūla^phalasya vṛṣe caturthamāse tayor lābhaḥ//
 
 41.04ab/ mithunasthe sarvarasān dhānyāni ca saṃgrahaṃ samupanīya/
 
-41.04cd/ ṣaṣṭhe māse vipulaṃ *vikretā[K.vikrīṇan] prāpnuyāl lābham//
+41.04cd/ ṣaṣṭhe māse vipulaṃ \*vikretā[K.vikrīṇan] prāpnuyāl lābham//
 
 41.05ab/ karkiṇy arke madhu^gandha^taila^ghṛta^phāṇitāni vinidhāya/
 
@@ -4511,17 +4499,17 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 41.08ab/ taulini tāntava^bhāṇḍaṃ maṇi^kambala^kāca^pītakusumāni/
 
-41.08cd/ ādadyād dhānyāni ca *varṣārdhād[K.ṣaṇmāsād] dviguṇitā vṛddhiḥ//
+41.08cd/ ādadyād dhānyāni ca \*varṣārdhād[K.ṣaṇmāsād] dviguṇitā vṛddhiḥ//
 
 41.09ab/ vṛścika^saṃsthe savitari phala^kandaka^mūla^vividha^ratnāni/
 
 41.09cd/ varṣadvayam uṣitāni dviguṇaṃ lābhaṃ prayacchanti//
 
-41.10ab/ cāpagate gṛhṇīyāt *kuṅkuma[K.kuṅkama]^śaṅkha^pravāla^kācāni/
+41.10ab/ cāpagate gṛhṇīyāt \*kuṅkuma[K.kuṅkama]^śaṅkha^pravāla^kācāni/
 
 41.10cd/ muktāphalāni ca tato varṣārdhād dviguṇatāṃ yānti//
 
-41.11ab/ *mṛga^ghaṭa^saṃsthe savitari gṛhṇīyāl[K.mṛgadhaṭage gṛhṇīyād divākare] lohabhāṇḍa^dhānyāni/
+41.11ab/ \*mṛga^ghaṭa^saṃsthe savitari gṛhṇīyāl[K.mṛgadhaṭage gṛhṇīyād divākare] lohabhāṇḍa^dhānyāni/
 
 41.11cd/ sthitvā māsaṃ dadyāl lābhārthī dviguṇam āpnoti//
 
@@ -4555,7 +4543,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.03cd/ śrīvatsa^aṅkaṃ kaustubha^maṇi^kirana^udbhāsita^uraskam//
 
-42.04ab/ śrīpatim acintyam asamaṃ *samaṃ tataḥ[K.samantataḥ] sarvadehināṃ sūkṣmam/
+42.04ab/ śrīpatim acintyam asamaṃ \*samaṃ tataḥ[K.samantataḥ] sarvadehināṃ sūkṣmam/
 
 42.04cd/ paramātmānam anādiṃ viṣṇum avijñāta^paryantam//
 
@@ -4567,7 +4555,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.06cd/ dedīpyamānaṃ śaradi^iva sūryaṃ dhvajaṃ samāsādya mumoda śakraḥ//
 
-42.07ab/ sa kiṅkiṇī^jāla^*pariṣkṛtena[K.pariskṛtena] srak^chatra^ghaṇṭā^piṭakā^anvitena/
+42.07ab/ sa kiṅkiṇī^jāla^\*pariṣkṛtena[K.pariskṛtena] srak^chatra^ghaṇṭā^piṭakā^anvitena/
 
 42.07cd/ samucchritena^amararāḍ^dhvajena ninye vināśaṃ samare +arisainyam//
 
@@ -4575,7 +4563,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.08cd/ yaṣṭiṃ tāṃ sa narendro vidhivat sampūjayām āsa//
 
-42.09ab/ prīto mahena *maghavā[K.maghavān] prāha^evaṃ ye nṛpāḥ kariṣyanti/
+42.09ab/ prīto mahena \*maghavā[K.maghavān] prāha^evaṃ ye nṛpāḥ kariṣyanti/
 
 42.09cd/ vasuvad^vasumantas te bhuvi siddhājñā bhaviṣyanti//
 
@@ -4599,9 +4587,9 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.14cd/ ye ca syuḥ strīsaṃjñā na te śubhāḥ śakraketvarthe//
 
-42.15ab/ śreṣṭho +arjuno *+ajakarṇaḥ[K.aśvakamaḥ] priyaka^dhava^udumbarāś ca pañcaite/
+42.15ab/ śreṣṭho +arjuno \*+ajakarṇaḥ[K.aśvakamaḥ] priyaka^dhava^udumbarāś ca pañcaite/
 
-42.15cd/ eteṣām *ekatamaṃ[K.anyatamaṃ] praśastam atha vā^aparaṃ vṛkṣam//
+42.15cd/ eteṣām \*ekatamaṃ[K.anyatamaṃ] praśastam atha vā^aparaṃ vṛkṣam//
 
 42.16ab/ gaura^asita^kṣiti^bhavaṃ sampūjya yathāvidhi dvijaḥ pūrvam/
 
@@ -4647,7 +4635,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.26cd/ naṭa^nartaka^geyajñair ākīrṇa^catuṣpathaṃ nagaram//
 
-42.27ab/ tatra patākāḥ śvetā *bhavanti vijayāya[K.vijayāya bhavanti] rogadāḥ pītāḥ/
+42.27ab/ tatra patākāḥ śvetā \*bhavanti vijayāya[K.vijayāya bhavanti] rogadāḥ pītāḥ/
 
 42.27cd/ jayadāś ca citrarūpā raktāḥ śastra^prakopāya//
 
@@ -4665,7 +4653,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.31ab/ iṣṭa^dravya^ākāraḥ surabhiḥ snigdho ghano +analo +arciṣmān/
 
-42.31cd/ śubhakṛd ato +anyo *+aniṣṭo[K.neṣṭo] yātrāyāṃ vistaro +abhihitaḥ//
+42.31cd/ śubhakṛd ato +anyo \*+aniṣṭo[K.neṣṭo] yātrāyāṃ vistaro +abhihitaḥ//
 
 42.32a svāhāvasānasamaye svayam ujjvalārciḥ
 
@@ -4673,7 +4661,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.32c gaṅgā^divākarasutā^jala^cāruhārāṃ
 
-42.32d dhātrīṃ *samudra^raśanāṃ[K.samudrarasanāṃ] vaśagāṃ karoti//
+42.32d dhātrīṃ \*samudra^raśanāṃ[K.samudrarasanāṃ] vaśagāṃ karoti//
 
 42.33a cāmīkara^aśoka^kuraṇṭaka^abja^
 
@@ -4709,7 +4697,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.39ab/ śakra^kumāryaḥ kāryāḥ prāha manuḥ sapta pañca vā tajjñaiḥ/
 
-42.39cd/ nanda^upananda^saṃjñe *pāda^ūna^ardhe dhvaja^ucchrāyāt[K.pādenārdhena cocchrāyāt]//
+42.39cd/ nanda^upananda^saṃjñe \*pāda^ūna^ardhe dhvaja^ucchrāyāt[K.pādenārdhena cocchrāyāt]//
 
 42.40ab/ ṣoḍaśabhāga^abhyadhike jayavijaye dve vasundhare ca^anye/  
 42.40cd/ adhikā śakrajanitrī madhye +aṣṭāṃśena ca^etāsām//
@@ -4718,9 +4706,9 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.41cd/ tāni krameṇa dadyāt piṭakāni vicitrarūpāṇi//
 
-42.42ab/ rakta^aśoka^nikāśaṃ *caturasraṃ[K.caturaśram] viśvakarmaṇā prathamam/
+42.42ab/ rakta^aśoka^nikāśaṃ \*caturasraṃ[K.caturaśram] viśvakarmaṇā prathamam/
 
-42.42cd/ *raśanā[K.rasanā] svayambhuvā śaṅkareṇa *ca^anekavarṇagā dattā[K.cānekavarṇadharī]//
+42.42cd/ \*raśanā[K.rasanā] svayambhuvā śaṅkareṇa \*ca^anekavarṇagā dattā[K.cānekavarṇadharī]//
 
 42.43ab/ aṣṭāśri nīlaraktaṃ tṛtīyam indreṇa bhūṣaṇaṃ dattam/
 
@@ -4732,21 +4720,21 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.45ab/ skandhaḥ svaṃ keyūraṃ saptamam adadad dhvajāya bahucitram/
 
-42.45cd/ aṣṭamam anala^jvālā^saṅkāśaṃ havyabhug^*vṛttam[K.dattam]//
+42.45cd/ aṣṭamam anala^jvālā^saṅkāśaṃ havyabhug^\*vṛttam[K.dattam]//
 
-42.46ab/ vaidūrya^sadṛśam *indro[K.indur] navamaṃ graiveyakaṃ dadāv anyat/
+42.46ab/ vaidūrya^sadṛśam \*indro[K.indur] navamaṃ graiveyakaṃ dadāv anyat/
 
 42.46cd/ rathacakrābhaṃ daśamaṃ sūryas tvaṣṭā prabhāyuktam//
 
 42.47ab/ ekādaśam udvaṃśaṃ viśvedevāḥ sarojasaṅkāśam/
 
-42.47cd/ dvādaśam api ca *niveśam ṛṣayo[K.nivaṃśaṃ munayo] nīlotpalābhāsam//
+42.47cd/ dvādaśam api ca \*niveśam ṛṣayo[K.nivaṃśaṃ munayo] nīlotpalābhāsam//
 
-42.48ab/ kiñ cid adhaūrdhva^*nirmitam[K.nirnatam] upari viśālaṃ trayodaśaṃ ketoḥ/
+42.48ab/ kiñ cid adhaūrdhva^\*nirmitam[K.nirnatam] upari viśālaṃ trayodaśaṃ ketoḥ/
 
 42.48cd/ śirasi bṛhaspati^śukrau lākṣārasasannibhaṃ dadatuḥ//
 
-42.49ab/ yady yad yena *vibhūṣaṇam[K.vinirmitam] amareṇa vinirmitaṃ[K.vibhūṣaṇam] dhvajasya^arthe/
+42.49ab/ yady yad yena \*vibhūṣaṇam[K.vinirmitam] amareṇa vinirmitaṃ[K.vibhūṣaṇam] dhvajasya^arthe/
 
 42.49cd/ tattat taddaivatyaṃ vijñātavyaṃ vipaścidbhiḥ//
 
@@ -4764,15 +4752,15 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.53ab/ yathā tvam ūrjaskaraṇa^ekarūpaiḥ samarcitas tv ābharaṇair udāraiḥ/
 
-42.53cd/ tatheha tāny ābharaṇāni *yāge[K.deva] śubhāni samprītamanā gṛhāṇa//
+42.53cd/ tatheha tāny ābharaṇāni \*yāge[K.deva] śubhāni samprītamanā gṛhāṇa//
 
 42.54ab/ ajo +avyayaḥ śāśvata ekarūpo viṣṇur varāhaḥ puruṣaḥ purāṇaḥ/
 
-42.54cd/ tvam antakaḥ sarvaharaḥ kṛśānuḥ *sahasraśīrṣaḥ[K.sahasraśīrśā] śatamanyur īḍyaḥ//
+42.54cd/ tvam antakaḥ sarvaharaḥ kṛśānuḥ \*sahasraśīrṣaḥ[K.sahasraśīrśā] śatamanyur īḍyaḥ//
 
-42.55ab/ kaviṃ saptajihvaṃ trātāram indraṃ *svavitāraṃ[K.avitāraṃ] sureśam/
+42.55ab/ kaviṃ saptajihvaṃ trātāram indraṃ \*svavitāraṃ[K.avitāraṃ] sureśam/
 
-42.55cd/ hvayāmi śakraṃ vṛtrahaṇaṃ suṣeṇam asmākaṃ vīrā *uttarā[K.uttare] bhavantu//
+42.55cd/ hvayāmi śakraṃ vṛtrahaṇaṃ suṣeṇam asmākaṃ vīrā \*uttarā[K.uttare] bhavantu//
 
 42.56ab/ prapūraṇe ca^ucchrayaṇe praveśe snāne tathā mālyavidhau visarge/
 
@@ -4796,15 +4784,15 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.59c śruti^vihita^vacobhiḥ pāpaṭhadbhiś ca viprair
 
-42.59d aśubha^*vihata[K.rahita]^śabdaṃ ketum *utthāpayec[K.utthāpayīta] ca//
+42.59d aśubha^\*vihata[K.rahita]^śabdaṃ ketum \*utthāpayec[K.utthāpayīta] ca//
 
 42.60a phala^dadhi^ghṛta^lājā^kṣaudra^puṣpa^agrahastaiḥ
 
-42.60b praṇipatita^śirobhis *tuṣṭavadbhiś[K.tuṣṭuvadbhiś] ca pauraiḥ/
+42.60b praṇipatita^śirobhis \*tuṣṭavadbhiś[K.tuṣṭuvadbhiś] ca pauraiḥ/
 
-42.60c *vṛtam[K.dhṛtam] animiṣa^bhartuḥ ketum īśaḥ prajānām
+42.60c \*vṛtam[K.dhṛtam] animiṣa^bhartuḥ ketum īśaḥ prajānām
 
-42.60d arinagara^nata^agraṃ kārayed dviḍ^*badhāya[K.vadhāya]//
+42.60d arinagara^nata^agraṃ kārayed dviḍ^\*badhāya[K.vadhāya]//
 
 42.61a na^atidrutaṃ na ca vilambitam aprakampam
 
@@ -4842,15 +4830,15 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 42.65b vyālaiś ca bhagna^patitair na bhavaty amātyāḥ/
 
-42.65c glāyanty udakprabhṛti ca kramaśo *dvijādyān[K.dvijādyā]
+42.65c glāyanty udakprabhṛti ca kramaśo \*dvijādyān[K.dvijādyā]
 
-42.65d bhaṅge tu bandhaki^*badhaḥ[K.vadhaḥ] kathitaḥ kumāryāḥ//
+42.65d bhaṅge tu bandhaki^\*badhaḥ[K.vadhaḥ] kathitaḥ kumāryāḥ//
 
 42.66a rajju^utsaṅga^cchedane bāla^pīḍā
 
 42.66b rājño mātuḥ pīḍanaṃ mātṛkāyāḥ/
 
-42.66c yadyat kuryuś *cāraṇā bālakā[K.bālakāś cāraṇā] vā
+42.66c yadyat kuryuś \*cāraṇā bālakā[K.bālakāś cāraṇā] vā
 
 42.66d tattat tādṛg bhāvi pāpaṃ śubhaṃ vā//
 
@@ -4870,9 +4858,9 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 43.01ab/ bhagavati jaladhara^pakṣma^kṣapākara^arka^īkṣaṇe kamalanābhe/
 
-43.01cd/ unmīlayati *turaṅga[K.turaṅgana]kari^nara^nīrājanaṃ kuryāt//
+43.01cd/ unmīlayati \*turaṅga[K.turaṅgana]kari^nara^nīrājanaṃ kuryāt//
 
-43.02ab/ dvādaśyām aṣṭamyāṃ *kārtika[K.kārttika]śuklasya pañcadaśyāṃ vā/
+43.02ab/ dvādaśyām aṣṭamyāṃ \*kārtika[K.kārttika]śuklasya pañcadaśyāṃ vā/
 
 43.02cd/ āśvayuje vā kuryān nīrājana^saṃjñitāṃ śāntim//
 
@@ -4880,7 +4868,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 43.03cd/ ṣoḍaśahasta^ucchrāyaṃ daśavipulaṃ toraṇaṃ kāryam///
 
-43.04ab/ sarja^udumbara^*kakubha^śākhāmaya[K.śākhākakubhamayaṃ]^śāntisadma kuśabahulam/
+43.04ab/ sarja^udumbara^\*kakubha^śākhāmaya[K.śākhākakubhamayaṃ]^śāntisadma kuśabahulam/
 
 43.04cd/ vaṃśa^vinirmita^matsya^dhvaja^cakra^alaṅkṛta^dvāram//
 
@@ -4908,7 +4896,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 43.10cd/ nāgakusumaṃ svaguptāṃ śatāvarīṃ somarājīṃ ca//
 
-43.11ab/ kalaśeṣv *etāḥ[K.etān] kṛtvā sambhārān upahared *valiṃ[K.ū.baliṃ] samyak//
+43.11ab/ kalaśeṣv \*etāḥ[K.etān] kṛtvā sambhārān upahared \*valiṃ[K.ū.baliṃ] samyak//
 
 43.11cd/ bhakṣyair nānākārair madhu^pāyasa^yāvaka^pracuraiḥ//
 
@@ -4926,14 +4914,14 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 43.15ab/ lakṣaṇayuktaṃ turagaṃ dviradavaraṃ ca^eva dīkṣitaṃ snātam/
 
-43.15cd/ ahata^sita^ambara^gandha^srag^*dhūma[K.ū.dhūpā]^abhyarcitaṃ kṛtvā/
+43.15cd/ ahata^sita^ambara^gandha^srag^\*dhūma[K.ū.dhūpā]^abhyarcitaṃ kṛtvā/
 
 43.16ab/ āśrama^toraṇa^mūlaṃ samupanayet sāntvayan śanair vācā/  
 43.16cd/ vāditra^śaṅkha^puṇyāha^niḥsvana^āpūrita^digantam//
 
 43.17ab/ yady ānītas tiṣṭhed dakṣiṇacaraṇaṃ hayaḥ samutkṣipya/
 
-43.17cd/ sa jayati tadā narendraḥ śatrūn *nacirād[K.acirād] vinā yatnāt//
+43.17cd/ sa jayati tadā narendraḥ śatrūn \*nacirād[K.acirād] vinā yatnāt//
 
 43.18ab/ trasyan na^iṣṭo rājñaḥ pariśeṣaṃ ceṣṭitaṃ dvipa^hayānām/
 
@@ -4956,7 +4944,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 43.23ab/ mṛdaṅga^śaṅkha^dhvani^hṛṣṭa^kuñjara^sravanmada^āmoda^sugandha^mārutaḥ/
 
-43.23cd/ śiromaṇi^*prānta[K.vrāta]calat prabhācayair jvalan vivasvān iva toyada^atyaye//
+43.23cd/ śiromaṇi^\*prānta[K.vrāta]calat prabhācayair jvalan vivasvān iva toyada^atyaye//
 
 43.24ab/ haṃsa^paṅktibhir itas tato +adrirāṭ sampatadbhir iva śuklacāmaraiḥ//
 
@@ -4964,7 +4952,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 43.25ab/ naikavarṇa^maṇi^vajra^bhūṣitair bhūṣito mukuṭa^kuṇḍala^aṅgadaiḥ/
 
-43.25cd/ bhūri^ratna^kiraṇa^anurañjitaḥ śakrakārmuka^*ruciṃ[K.rucaṃ] samudvahan//
+43.25cd/ bhūri^ratna^kiraṇa^anurañjitaḥ śakrakārmuka^\*ruciṃ[K.rucaṃ] samudvahan//
 
 43.26ab/ utpatadbhir iva khaṃ turaṅgamair dārayadbhir iva dantibhir dharām/
 
@@ -5008,17 +4996,17 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 44.07cd/ śādvalage vastra^āptiḥ śakaṭasthe deśa^vibhraṃśaḥ//
 
-44.08ab/ gṛhapaṭale +arthabhraṃśo *badhre[K.vadhre] bandho +aśucau bhavati rogaḥ/
+44.08ab/ gṛhapaṭale +arthabhraṃśo \*badhre[K.vadhre] bandho +aśucau bhavati rogaḥ/
 
 44.08cd/ pṛṣṭhe tv aja^āvikānāṃ priya^saṅgamam āvahaty āśu//
 
-44.09ab/ mahiṣa^uṣṭra^gardabha^asthiśmaśāna^gṛhakoṇa^śarkara^*aṭṭa[K.adri]sthaḥ/
+44.09ab/ mahiṣa^uṣṭra^gardabha^asthiśmaśāna^gṛhakoṇa^śarkara^\*aṭṭa[K.adri]sthaḥ/
 
 44.09cd/ prākāra^bhasma^keśeṣu ca^aśubho maraṇa^rug^bhayadaḥ//
 
 44.10ab/ pakṣau dhunvan na śubhaḥ śubhaḥ piban vāri nimnagā^saṃsthaḥ/
 
-44.10cd/ sūryodaye *praśasto[K.+atha śasto] na^iṣṭaphalaḥ khañjano +astamaye//
+44.10cd/ sūryodaye \*praśasto[K.+atha śasto] na^iṣṭaphalaḥ khañjano +astamaye//
 
 44.11ab/ nīrājane nivṛtte yayā diśā khañjanaṃ nṛpo yāntam/
 
@@ -5038,13 +5026,13 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 44.14ab/ nṛpatir api śubhaṃ śubhapradeśe khagam avalokya mahītale vidadhyāt/
 
-44.14cd/ surabhi^kusuma^dhūpa^yuktam arghaṃ śubham *abhinandim[K.ū.abhinanditam] evam eti vṛddhim//
+44.14cd/ surabhi^kusuma^dhūpa^yuktam arghaṃ śubham \*abhinandim[K.ū.abhinanditam] evam eti vṛddhim//
 
 44.15ab/ aśubham api vilokya khañjanaṃ dvija^guru^sādhu^sura^arcane rataḥ/
 
-44.15cd/ na nṛpatir aśubhaṃ *samāpnuyāt[K.samāpnuyān] na yadi dināni ca sapta māṃsabhuk//
+44.15cd/ na nṛpatir aśubhaṃ \*samāpnuyāt[K.samāpnuyān] na yadi dināni ca sapta māṃsabhuk//
 
-44.16ab/ āvarṣāt prathame darśane phalaṃ pratidinaṃ tu *dinaśeṣāt[K.dinaśeṣe]/
+44.16ab/ āvarṣāt prathame darśane phalaṃ pratidinaṃ tu \*dinaśeṣāt[K.dinaśeṣe]/
 
 44.16cd/ dik^sthāna^mūrti^lagna^ṛkṣa^śānta^dīpta^ādibhiś ca^ūhyam//
 
@@ -5056,7 +5044,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.02ab/ apacāreṇa narāṇām upasargaḥ pāpasañcayād bhavati/
 
-45.02cd/ saṃsūcayanti divya^āntarikṣa^bhaumās *ta utpātāḥ[K.tadutpātāḥ]//
+45.02cd/ saṃsūcayanti divya^āntarikṣa^bhaumās \*ta utpātāḥ[K.tadutpātāḥ]//
 
 45.03ab/ manujānām apacārād aparaktā devatāḥ sṛjanty etān/
 
@@ -5074,7 +5062,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.06cd/ rudra^āyatane bhūmau godohāt koṭihomāc ca//
 
-45.07ab/ ātma^suta^kośa^vāhana^pura^dāra^purohiteṣu *loke ca[K.lokeṣu]/
+45.07ab/ ātma^suta^kośa^vāhana^pura^dāra^purohiteṣu \*loke ca[K.lokeṣu]/
 
 45.07cd/ pākam upayāti daivaṃ parikalpitam aṣṭadhā nṛpateḥ//
 
@@ -5084,7 +5072,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.09ab/ daivatayātrā^śakaṭākṣa^cakra^yuga^ketu^bhaṅga^patanāni/
 
-45.09cd/ samparyāsana^sādana^*saṅgaś[K.saṅgāś] ca na deśa^nṛpa^śubhadāḥ//
+45.09cd/ samparyāsana^sādana^\*saṅgaś[K.saṅgāś] ca na deśa^nṛpa^śubhadāḥ//
 
 45.10ab/ ṛṣi^dharma^pitṛ^brahma^prodbhūtaṃ vaikṛtaṃ dvijātīnām/
 
@@ -5102,7 +5090,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.13cd/ tan narapateḥ kumāraka^kumārikā^strī^parijanānām//
 
-45.14ab/ rakṣaḥ^piśāca^*gṛhyaka[U.guhyaka]^nāgānām *evam[K.etad] eva *nirdiṣṭam[K.nirdeśyam]/
+45.14ab/ rakṣaḥ^piśāca^\*gṛhyaka[U.guhyaka]^nāgānām \*evam[K.etad] eva \*nirdiṣṭam[K.nirdeśyam]/
 
 45.14cd/ māsaiś ca^apy aṣṭābhiḥ sarveṣām eva phalapākaḥ//
 
@@ -5110,7 +5098,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.15cd/ snāna^kusuma^anulepana^vastrair abhyarcayet pratimām//
 
-45.16ab/ madhuparkeṇa purodhā *bhakṣyair[K.bakṣair] balibhiś ca vidhivad upatiṣṭhet/
+45.16ab/ madhuparkeṇa purodhā \*bhakṣyair[K.bakṣair] balibhiś ca vidhivad upatiṣṭhet/
 
 45.16cd/ sthālīpākaṃ juhuyād vidhivan mantraiś ca tal^liṅgaiḥ//
 
@@ -5124,7 +5112,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.18ab/ rāṣṭre yasya^anagniḥ pradīpyate dīpyate ca na^indhanavān/
 
-45.18cd/ manujeśvarasya pīḍā tasya *ca[K.omitted] rāṣṭrasya vijñeyā//
+45.18cd/ manujeśvarasya pīḍā tasya \*ca[K.omitted] rāṣṭrasya vijñeyā//
 
 45.19ab/ jala^māṃsa^ārdra^jvalane nṛpati^vadhaḥ praharaṇe raṇo raudraḥ/
 
@@ -5138,7 +5126,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.21cd/ vyabhre niśy uḍunāśo darśanam api ca^ahni doṣakaram//
 
-45.22ab/ nagara^*catuṣpād^aṇḍaja[K.catuṣpāda^aṇḍaja]^manujānāṃ bhayakaraṃ jvalanam āhuḥ/
+45.22ab/ nagara^\*catuṣpād^aṇḍaja[K.catuṣpāda^aṇḍaja]^manujānāṃ bhayakaraṃ jvalanam āhuḥ/
 
 45.22cd/ dhūma^agni^visphuliṅgaiḥ śayyā^ambara^keśagair mṛtyuḥ//
 
@@ -5146,7 +5134,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.23cd/ vaikṛtāni yadi vā^āyudhe +aparāṇy āśu raudra^raṇa^saṅkulaṃ vadet//
 
-45.24a mantrair *āgneyaiḥ[K.vāhnaiḥ] kṣīravṛkṣāt samidbhir
+45.24a mantrair \*āgneyaiḥ[K.vāhnaiḥ] kṣīravṛkṣāt samidbhir
 
 45.24b hotavyo +agniḥ sarṣapaiḥ sarpiṣā ca/
 
@@ -5164,7 +5152,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.27ab/ madye vāhana^nāśaḥ saṃgrāmaḥ śoṇite madhuni rogaḥ/
 
-45.27cd/ snehe durbhikṣa^bhayaṃ mahadbhayaṃ *niḥsrute[K.niḥsṛte] salile//
+45.27cd/ snehe durbhikṣa^bhayaṃ mahadbhayaṃ \*niḥsrute[K.niḥsṛte] salile//
 
 45.28ab/ śuṣka^virohe vīrya^anna^saṃkṣayaḥ śoṣaṇe ca virujānām/
 
@@ -5180,9 +5168,9 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.31ab/ srag^gandha^dhūpa^ambara^pūjitasya chatraṃ vidhāya^upari pādapasya/
 
-45.31cd/ kṛtvā śivaṃ rudrajapo +atra kāryo rudrebhya ity atra *ṣaḍ eva homāḥ[K.ṣaḍaṅgahomaḥ]//
+45.31cd/ kṛtvā śivaṃ rudrajapo +atra kāryo rudrebhya ity atra \*ṣaḍ eva homāḥ[K.ṣaḍaṅgahomaḥ]//
 
-45.32ab/ pāyasena *madhunāpi[K.madhunā ca] bhojayed brāhmaṇān ghṛtayutena bhūpatiḥ/
+45.32ab/ pāyasena \*madhunāpi[K.madhunā ca] bhojayed brāhmaṇān ghṛtayutena bhūpatiḥ/
 
 45.32cd/ medinī nigaditā^atra dakṣiṇā vaikṛte tarukṛte hitārthibhiḥ//
 
@@ -5190,7 +5178,7 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.33cd/ kathayati tadadhipatīnāṃ yamalaṃ jātaṃ ca kusumaphalam//
 
-45.34ab/ ativṛddhiḥ sasyānāṃ nānā^phala^kusuma^*sambhavo[K.bhavo] vṛkṣe/
+45.34ab/ ativṛddhiḥ sasyānāṃ nānā^phala^kusuma^\*sambhavo[K.bhavo] vṛkṣe/
 
 45.34cd/ bhavati hi yady ekasmin paracakrasya^āgamo niyamāt//
 
@@ -5208,13 +5196,13 @@ K.38.08cd/ śiśirād anyatrartau phalam avikalam āhu ācāryāḥ//]
 
 45.37c tasya^eva madhye carum atra bhaumaṃ
 
-45.37d kṛtvā na doṣaṃ samupaiti *tajjam[K.tajjān]//
+45.37d kṛtvā na doṣaṃ samupaiti \*tajjam[K.tajjān]//
 
-45.38ab/ durbhikṣam *anāvṛṣṭāv ativṛṣṭau[K.anāvṛṣṭyām ativṛṣṭyām] kṣudbhayaṃ *parabhayaṃ ca[K.saparacakram]/
+45.38ab/ durbhikṣam \*anāvṛṣṭāv ativṛṣṭau[K.anāvṛṣṭyām ativṛṣṭyām] kṣudbhayaṃ \*parabhayaṃ ca[K.saparacakram]/
 
-45.38cd/ rogo hy anṛtu^bhavāyāṃ *nṛpati^vadho[K.nṛpa^vadho] +anabhrajātāyām//
+45.38cd/ rogo hy anṛtu^bhavāyāṃ \*nṛpati^vadho[K.nṛpa^vadho] +anabhrajātāyām//
 
-45.39ab/ śīta^uṣṇa^*viparyāso[K.viparyāse] no samyagṛtuṣu ca sampravṛtteṣu/
+45.39ab/ śīta^uṣṇa^\*viparyāso[K.viparyāse] no samyagṛtuṣu ca sampravṛtteṣu/
 
 45.39cd/ ṣaṇmāsād rāṣṭra^bhayaṃ roga^bhayaṃ daiva^janitaṃ ca//
 
@@ -5244,7 +5232,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.44cd/ prācyām aparasyāṃ vā tadā bhavet kṣudbhyaṃ sumahat//
 
-45.45ab/ sūrya^indu^parjanya^samīraṇānāṃ *yāgaḥ[K.yogaḥ] smṛto vṛṣṭi^vikāra^kāle/
+45.45ab/ sūrya^indu^parjanya^samīraṇānāṃ \*yāgaḥ[K.yogaḥ] smṛto vṛṣṭi^vikāra^kāle/
 
 45.45cd/ dhānya^anna^go^kāñcana^dakṣiṇāś ca deyās tataḥ śāntim upaiti pāpam//
 
@@ -5258,11 +5246,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.48ab/ jvālā^dhūma^kvātha^ārudita^utkruṣṭāni ca^eva kūpānām/
 
-45.48cd/ gīta^prajalpitāni ca jana^marakāya^*upadiṣṭāni[K.pradiṣṭāni]//
+45.48cd/ gīta^prajalpitāni ca jana^marakāya^\*upadiṣṭāni[K.pradiṣṭāni]//
 
-45.49ab/ *salila[K.toya]^utpattir akhāte gandha^rasa^viparyaye ca toyānām/
+45.49ab/ \*salila[K.toya]^utpattir akhāte gandha^rasa^viparyaye ca toyānām/
 
-45.49cd/ salilāśaya^vikṛtau vā mahadbhayaṃ tatra śantim *imām[K.iyam]//
+45.49cd/ salilāśaya^vikṛtau vā mahadbhayaṃ tatra śantim \*imām[K.iyam]//
 
 45.50ab/ salila^vikāre kuryāt pūjāṃ varuṇasya vāruṇair mantraiḥ/
 
@@ -5272,7 +5260,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.51cd/ hīna^atirikta^kāle ca deśa^kula^saṃkṣayo bhavati//
 
-45.52ab/ vaḍavā^uṣṭra^mahiṣa^go^hastinīṣu yamala^udbhave *raṇa^maraṇam[K.maraṇam] eṣām/
+45.52ab/ vaḍavā^uṣṭra^mahiṣa^go^hastinīṣu yamala^udbhave \*raṇa^maraṇam[K.maraṇam] eṣām/
 
 45.52cd/ ṣaṇmāsāt sūtiphalaṃ śāntau ślokau ca garga^uktau//
 
@@ -5306,7 +5294,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.60ab[K.46.61ab]/ gītarava^tūryaśabdā nabhasi yadā vā cara^sthira^anyatvam/
 
-45.60cd[K.46.61cd]/ mṛtyus tadā gadā vā *visvatūrye[K.ū.visvaratārye] para^abhibhavaḥ//
+45.60cd[K.46.61cd]/ mṛtyus tadā gadā vā \*visvatūrye[K.ū.visvaratārye] para^abhibhavaḥ//
 
 45.61ab[K.46.62ab]/ anabhihata^tūrya^nādaḥ śabdo vā tāḍiteṣu yadi na syāt/
 
@@ -5318,7 +5306,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.63ab/ vāyavyeṣv eṣu nṛpatir vāyuṃ śaktubhir arcayet/
 
-45.63cd/ āvāyor iti pañcarco *japtavyāḥ[K.jāpyāś ca] prayatair dvijaiḥ//
+45.63cd/ āvāyor iti pañcarco \*japtavyāḥ[K.jāpyāś ca] prayatair dvijaiḥ//
 
 45.64ab/ brāhmaṇān parama^annena dakṣiṇābhiś ca tarpayet/
 
@@ -5332,7 +5320,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.66cd/ dīptāyāṃ diśy atha vā krośantaḥ saṃhatā bhayadāḥ//
 
-45.67ab/ *śyenāḥ[K.śvānaḥ] prarudanta iva dvāre krośanti jambukā dīptāḥ/
+45.67ab/ \*śyenāḥ[K.śvānaḥ] prarudanta iva dvāre krośanti jambukā dīptāḥ/
 
 45.67cd/ praviśen narendra^bhavane kapotakaḥ kauśiko yadi vā//
 
@@ -5340,19 +5328,19 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.68cd/ pratiloma^maṇḍala^carāḥ śyena^ādyāś ca^ambare bhayadāḥ//
 
-45.69ab/ gṛha^caitya^toraṇeṣu dvāreṣu ca pakṣi^saṅgha^*sampātaḥ[K.sampātāḥ]/
+45.69ab/ gṛha^caitya^toraṇeṣu dvāreṣu ca pakṣi^saṅgha^\*sampātaḥ[K.sampātāḥ]/
 
-45.69cd/ madhu^valmīka^ambhoruha^*samudbhavaś[K.samudbhavāś] ca^api nāśāya//
+45.69cd/ madhu^valmīka^ambhoruha^\*samudbhavaś[K.samudbhavāś] ca^api nāśāya//
 
 45.70ab/ śvabhir asthi^śava^avayava^praveśanaṃ mandireṣu marakāya/
 
 45.70cd/ paśu^śastra^vyāhāre nṛpa^mṛtyur munivacaś ca^idam//
 
-45.71ab/ mṛga^pakṣi^vikāreṣu kuryād *dhīmān[K.ū.dhomān] sadakṣiṇān/
+45.71ab/ mṛga^pakṣi^vikāreṣu kuryād \*dhīmān[K.ū.dhomān] sadakṣiṇān/
 
 45.71cd/ devāḥ kapota iti ca japtavyāḥ pañcabhir dvijaiḥ//
 
-45.72ab/ sudevā iti ca^ekena deyā gāvaḥ *sadakṣiṇāḥ[K.ca dakṣiṇā]/
+45.72ab/ sudevā iti ca^ekena deyā gāvaḥ \*sadakṣiṇāḥ[K.ca dakṣiṇā]/
 
 45.72cd/ japet^śākuna^sūktaṃ vā mano vedaśirāṃśi ca//
 
@@ -5364,7 +5352,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.74cd/ chidra^abhāve bhūmer daraṇaṃ kampaś ca bhayakārī//
 
-45.75a *pākhaṇḍāṇāṃ[K.pāṣaṇḍāṇāṃ] nāstikānāṃ ca bhaktaḥ
+45.75a \*pākhaṇḍāṇāṃ[K.pāṣaṇḍāṇāṃ] nāstikānāṃ ca bhaktaḥ
 
 45.75b sādhv^ācāra^projjhitaḥ krodha^śīlaḥ/
 
@@ -5390,7 +5378,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.80ab/ mahāśāntyo +atha balayo bhojyāni sumahānti ca/
 
-45.80cd/ kārayeta mahendraṃ ca *māhendrīṃ[K.mahendrībhiḥ] ca samarcayet//
+45.80cd/ kārayeta mahendraṃ ca \*māhendrīṃ[K.mahendrībhiḥ] ca samarcayet//
 
 45.81ab/ narapati^deśa^vināśe ketor udaye +atha vā grahe +arkendvoḥ/
 
@@ -5401,7 +5389,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.83ab/ vajra^aśani^mahī^kampa^sandhyā^nirghāta^niḥsvanāḥ/
 
-45.83cd/ pariveṣa^rajo^dhūma^rakta^arka^*astamaya[K.astamana]^udayāḥ//
+45.83cd/ pariveṣa^rajo^dhūma^rakta^arka^\*astamaya[K.astamana]^udayāḥ//
 
 45.84ab/ drumebhyo +anna^rasa^sneha^bahu^puṣpa^phala^udgamāḥ/
 
@@ -5411,7 +5399,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.85cd/ anagni^jvalana^sphoṭa^dhūma^reṇv^anila^āhatam//
 
-45.86ab/ rakta^padma^*aruṇā[K.aruṇam] *sandhyā[K.sandhyaṃ] nabhaḥ kṣubdha^arṇava^upamam/
+45.86ab/ rakta^padma^\*aruṇā[K.aruṇam] \*sandhyā[K.sandhyaṃ] nabhaḥ kṣubdha^arṇava^upamam/
 
 45.86cd/ saritāṃ ca^ambu^saṃśoṣaṃ dṛṣṭvā grīṣme śubhaṃ vadet//
 
@@ -5449,13 +5437,13 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 45.95ab/ ṛtu^svabhāva^jā hy ete dṛṣṭāḥ sva^ṛtau śubha^pradāḥ/
 
-45.95cd/ ṛtor anyatra ca^utpātā dṛṣṭās te *ca^atidāruṇāḥ[K.bṛśadārunāḥ]//
+45.95cd/ ṛtor anyatra ca^utpātā dṛṣṭās te \*ca^atidāruṇāḥ[K.bṛśadārunāḥ]//
 
-45.96ab/ unmattānāṃ ca yā gāthāḥ śiśūnāṃ *yac ca bhāṣitam[K.bhāṣitaṃ ca yat]/
+45.96ab/ unmattānāṃ ca yā gāthāḥ śiśūnāṃ \*yac ca bhāṣitam[K.bhāṣitaṃ ca yat]/
 
 45.96cd/ striyo yac ca prabhāṣante tasya nāsti vyatikramaḥ//
 
-45.97ab/ pūrvaṃ carati deveṣu paścāc *carati[K.gacchati] mānuṣān/
+45.97ab/ pūrvaṃ carati deveṣu paścāc \*carati[K.gacchati] mānuṣān/
 
 45.97cd/ na^acoditā vāg vadati satyā hy eṣā sarasvatī//
 
@@ -5479,13 +5467,13 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 46.02c tajjñair na vācyam idam uktaphala^anugīti
 
-46.02d yad *barhi[K.varhi]citrakam iti prathitaṃ varāṅgam//
+46.02d yad \*barhi[K.varhi]citrakam iti prathitaṃ varāṅgam//
 
 46.03ab/ svarūpam eva tasya tat^prakīrtita^anukīrtanam/
 
 46.03cd/ bravīmy ahaṃ na ced idaṃ tathā +api me +atra vācyatā//
 
-46.04ab/ uttaravīthi^gatā dyutimantaḥ kṣema^*śubhikṣa[U.subhikṣa]^śivāya samastāḥ/
+46.04ab/ uttaravīthi^gatā dyutimantaḥ kṣema^\*śubhikṣa[U.subhikṣa]^śivāya samastāḥ/
 
 46.04cd/ dakṣiṇa^mārga^gatā dyutihīnāḥ kṣudbhaya^taskara^mṛtyu^karās te//
 
@@ -5501,11 +5489,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 46.07b prācyānāṃ bhavati hi vigraho nṛpāṇām/
 
-46.07c madhye ced bhavati hi madhyadeśa^*pīṭhā[K.ū.pīḍā]
+46.07c madhye ced bhavati hi madhyadeśa^\*pīṭhā[K.ū.pīḍā]
 
-46.07d rūkṣais tair na tu *ruciman[K.rucirair] mayūkhavadbhiḥ//
+46.07d rūkṣais tair na tu \*ruciman[K.rucirair] mayūkhavadbhiḥ//
 
-46.08ab/ dakṣiṇāṃ kakubham *āśritas[K.āśritais] tu tair dakṣiṇāpathapayomucāṃ kṣayaḥ/
+46.08ab/ dakṣiṇāṃ kakubham \*āśritas[K.āśritais] tu tair dakṣiṇāpathapayomucāṃ kṣayaḥ/
 
 46.08cd/ hīna^rūkṣa^tanubhiś ca vigrahaḥ sthūla^deha^kiraṇa^anvitaiḥ śubham//
 
@@ -5533,13 +5521,13 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 46.12b śikhī ghanavināśakṛt kuśalakarmahā śokadaḥ/
 
-46.12c *bhujaṅgam[K.bhujaṅgabham] atha saṃspṛśed bhavati vṛṣṭināśo dhruvaṃ
+46.12c \*bhujaṅgam[K.bhujaṅgabham] atha saṃspṛśed bhavati vṛṣṭināśo dhruvaṃ
 
 46.12d kṣayaṃ vrajati vidruto janapadaś ca bālākulaḥ//
 
 46.13ab/ prāgdvāreṣu caran raviputro nakṣatreṣu karoti ca vakram/
 
-46.13cd/ durbhikṣaṃ kurute *mahadugraṃ[K.bhayam ugraṃ] mitrāṇāṃ ca virodham avṛṣṭim//
+46.13cd/ durbhikṣaṃ kurute \*mahadugraṃ[K.bhayam ugraṃ] mitrāṇāṃ ca virodham avṛṣṭim//
 
 46.14ab/ rohiṇīśakaṭam arkanandano yadi bhinatti rudhiro +atha vā śikhī/
 
@@ -5551,7 +5539,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 46.16a dhanuḥsthāyī rūkṣo rudhirasadṛśaḥ kṣudbhayakaro
 
-46.16b balodyogaṃ *candraḥ[K.cenduḥ] kathayati jayaṃ jyā +asya ca yataḥ/
+46.16b balodyogaṃ \*candraḥ[K.cenduḥ] kathayati jayaṃ jyā +asya ca yataḥ/
 
 46.16c gavāṃ{avāk] śṛṅgo goghno nidhanam api sasyasya kurute
 
@@ -5563,7 +5551,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 46.18ab/ pitrya^maitra^puruhūta^viśākhā^tvāṣṭram etya ca yunakti śaśāṅkaḥ/
 
-46.18cd/ dakṣiṇena na *śubhaḥ śubhakṛt[K.śubho hitakṛt] syād yady udak carati madhyagato vā//
+46.18cd/ dakṣiṇena na \*śubhaḥ śubhakṛt[K.śubho hitakṛt] syād yady udak carati madhyagato vā//
 
 46.19ab/ parigha iti megharekhā yā tiryagbhāskarodaye +aste vā/
 
@@ -5583,7 +5571,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 46.23a acchinnaḥ parigho viyac ca vimalaṃ śyāmā mayūkhā raveḥ
 
-46.23b snigdhā dīdhitayaḥ *mitaṃ[K.ū.sitaṃ] suradhanurvidyuc ca pūrvottarā/
+46.23b snigdhā dīdhitayaḥ \*mitaṃ[K.ū.sitaṃ] suradhanurvidyuc ca pūrvottarā/
 
 46.23c snigdho meghatarur divākarakarair āliṅgato vā yadā
 
@@ -5631,7 +5619,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.04cd/ kauśika^gṛdhraprabhṛtibhir aniṣṭa^vihagaiḥ parityakte//
 
-47.05ab/ taruṇa^taru^gulma^vallī^latā^pratāna^*anvite[K.āvṛte] vanoddeśe/
+47.05ab/ taruṇa^taru^gulma^vallī^latā^pratāna^\*anvite[K.āvṛte] vanoddeśe/
 
 47.05cd/ nirupahata^patra^pallava^manojña^madhuradrumaprāye//
 
@@ -5643,7 +5631,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.07cd/ virute vanopakaṇṭhe kṣetra^āgāre śucāv atha vā//
 
-47.08ab/ *hṛdinī[K.ū.hradinī]^vilāsinīnāṃ jalakhaga^nakhavikṣateṣu ramyeṣu/
+47.08ab/ \*hṛdinī[K.ū.hradinī]^vilāsinīnāṃ jalakhaga^nakhavikṣateṣu ramyeṣu/
 
 47.08cd/ pulina^jaghaneṣu kuryād dṛk^manasoḥ prītijananeṣu//
 
@@ -5651,7 +5639,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.09cd/ phulla^indīvara^nayane sarasi sahasrākṣa^kānti^dhare//
 
-47.10ab/ protphulla^kamala^vadanāḥ kalahaṃsa^*kala[K.kalasvana]^prabhāṣiṇyaḥ/
+47.10ab/ protphulla^kamala^vadanāḥ kalahaṃsa^\*kala[K.kalasvana]^prabhāṣiṇyaḥ/
 
 47.10cd/ prottuṅga^kuḍmala^kucā yasmin nalinī^vilāsinyaḥ//
 
@@ -5659,11 +5647,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.11cd/ acira^prasūta^huṅkṛta^valgita^vatsa^utsave goṣṭhe//
 
-47.12ab/ atha vā samudratīre kuśala^āgata^*ratna^pota[K.potaratna]^sambādhe/
+47.12ab/ atha vā samudratīre kuśala^āgata^\*ratna^pota[K.potaratna]^sambādhe/
 
 47.12cd/ ghana^nicula^līna^jalacara^sitakhaga^śabalīkṛta^upānte//
 
-47.13ab/ kṣamayā krodha iva jitaḥ siṃho mṛgya^abhibhūyate *yeṣu[K.yatra]/
+47.13ab/ kṣamayā krodha iva jitaḥ siṃho mṛgya^abhibhūyate \*yeṣu[K.yatra]/
 
 47.13cd/ datta^abhaya^khaga^mṛga^śāvakeṣu teṣv āśrameṣv atha vā//
 
@@ -5677,7 +5665,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.16ab/ bhasma^aṅgāra^asthy^ūṣara^tuṣa^keśa^śvabhra^karkaṭa^āvāsaiḥ/
 
-47.16cd/ *śvāvidha[K.śvāvin]^mūṣaka^vivarair valmīkair yā ca santyaktā//
+47.16cd/ \*śvāvidha[K.śvāvin]^mūṣaka^vivarair valmīkair yā ca santyaktā//
 
 47.17ab/ dhātrī ghanā sugandhā snigdhā madhurā samā ca vijayāya/
 
@@ -5693,7 +5681,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.20ab/ āgacchantu surāḥ sarve ye +atra pūjā^abhilāṣiṇaḥ/
 
-47.20cd/ diśo nāgā dvijāś ca^eva ye *ca^apy anye[K.cāney apy] +aṃśabhāginaḥ//
+47.20cd/ diśo nāgā dvijāś ca^eva ye \*ca^apy anye[K.cāney apy] +aṃśabhāginaḥ//
 
 47.21ab/ āvāhya^evam tataḥ sarvān evaṃ brūyāt purohitaḥ/
 
@@ -5715,7 +5703,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.25cd/ gandharva^apsarasaś ca^eva munīn siddhāṃś ca vinyaset//
 
-47.26ab/ grahāṃś ca *sarva[K.saha]nakṣatrai rudrāṃś ca saha mātṛbhiḥ/
+47.26ab/ grahāṃś ca \*sarva[K.saha]nakṣatrai rudrāṃś ca saha mātṛbhiḥ/
 
 47.26cd/ skandaṃ viṣṇuṃ viśākhaṃ ca lokapālān surastriyaḥ//
 
@@ -5725,7 +5713,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.28ab/ bhakṣyair annaiś ca vividhaiḥ phala^mūla^āmiṣais tathā/
 
-47.28cd/ *pānaiś ca[K.pānakair] vividhair hṛdyaiḥ surā^kṣīra^āsava^ādibhiḥ//
+47.28cd/ \*pānaiś ca[K.pānakair] vividhair hṛdyaiḥ surā^kṣīra^āsava^ādibhiḥ//
 
 47.29ab/ kathayāmy ataḥ param ahaṃ pūjām asmin yathābhilikhitānām/
 
@@ -5739,7 +5727,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.31cd/ aśleṣakavarṇais trimadhureṇa ca^abhyarcayed nāgān//
 
-47.32ab/ dhūpa^ājya^āhuti^mālyair vibudhān *ratnaḥ[U.ratnaiḥ] stuti^praṇāmaiś ca/
+47.32ab/ dhūpa^ājya^āhuti^mālyair vibudhān \*ratnaḥ[U.ratnaiḥ] stuti^praṇāmaiś ca/
 
 47.32cd/ gandharvān apsaraso gandhair mālyaiś ca susugandhaiḥ//
 
@@ -5751,13 +5739,13 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.34cd/ ādadyāt sambhārān darbhān dīrghān agarbhāṃś ca//
 
-47.35ab/ lājā^ājya^akṣata^dadhi^madhu^siddhārthaka^gandha^sumanaso *dhūpaḥ[K.dhupān]/
+47.35ab/ lājā^ājya^akṣata^dadhi^madhu^siddhārthaka^gandha^sumanaso \*dhūpaḥ[K.dhupān]/
 
-47.35cd/ gorocana^añjana^*tilāḥ[K.tilān] svartuja^madhurāṇi ca phalāni//
+47.35cd/ gorocana^añjana^\*tilāḥ[K.tilān] svartuja^madhurāṇi ca phalāni//
 
 47.36ab/ saghṛtasya pāyasasya ca tatra śarāvāṇi taiś ca sambhāraiḥ/
 
-47.36cd/ paścimavedyāṃ pūjāṃ kuryāt *snānasya[U.snātasya] sā vedī//
+47.36cd/ paścimavedyāṃ pūjāṃ kuryāt \*snānasya[U.snātasya] sā vedī//
 
 47.37ab/ tasyāḥ koṇeṣu dṛḍhān kalaśān sita^sūtra^veṣṭita^grīvān/
 
@@ -5775,11 +5763,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.40cd/ ariṣṭikāṃ śivāṃ bhadrāṃ teṣu kumbheṣu vinyaset//
 
-47.41ab/ brāhmīṃ kṣemām ajāṃ ca^eva sarvabījāni *kāñcanīm[K.kāñcanam]/
+47.41ab/ brāhmīṃ kṣemām ajāṃ ca^eva sarvabījāni \*kāñcanīm[K.kāñcanam]/
 
-47.41cd/ maṅgalyāni yathālābhaṃ sarvauṣadhyo *rasās[K.rasāṃs] tathā//
+47.41cd/ maṅgalyāni yathālābhaṃ sarvauṣadhyo \*rasās[K.rasāṃs] tathā//
 
-47.42ab/ ratnāni *sarvagandhāś[K.sarvagandhāṃś] ca bilvaṃ ca savikaṅkatam/
+47.42ab/ ratnāni \*sarvagandhāś[K.sarvagandhāṃś] ca bilvaṃ ca savikaṅkatam/
 
 47.42cd/ praśasta^nāmnyaś ca^oṣadhyo hiraṇyaṃ maṅgalāni ca//
 
@@ -5807,7 +5795,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.48cd/ saciva^āpta^purohita^daiva^paura^kalyāṇa^nāmavṛtaḥ//
 
-47.49ab/ vandijana^paura^*vipraiḥ praghuṣṭa[K.viprapraghuṣṭa]^puṇyāha^veda^nirghoṣaiḥ/
+47.49ab/ vandijana^paura^\*vipraiḥ praghuṣṭa[K.viprapraghuṣṭa]^puṇyāha^veda^nirghoṣaiḥ/
 
 47.49cd/ samṛdaṅga^śaṅkha^tūryair maṅgala^śabdair hatāniṣṭaḥ//
 
@@ -5823,7 +5811,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.52cd/ ājyaṃ surāṇām āhāra ājye lokāḥ pratiṣṭhitāḥ//
 
-47.53ab/ bhauma^āntarikṣaṃ divyaṃ vā yat te *kalmaṣam[K.kalviṣaṃ] āgatam/
+47.53ab/ bhauma^āntarikṣaṃ divyaṃ vā yat te \*kalmaṣam[K.kalviṣaṃ] āgatam/
 
 47.53cd/ sarvaṃ tadājyasaṃsparśāt praṇāśam upagacchatu//
 
@@ -5833,7 +5821,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.55ab/ surās tvām abhiṣiñcantu ye ca siddhāḥ purātanāḥ/
 
-47.55cd/ brahmā viṣṇuś ca *rudraś[K.śambhuś] ca sādhyāś ca samarudgaṇāḥ//
+47.55cd/ brahmā viṣṇuś ca \*rudraś[K.śambhuś] ca sādhyāś ca samarudgaṇāḥ//
 
 47.56ab/ ādityā vasavo rudrā aśvinau ca bhiṣagvarau/
 
@@ -5889,13 +5877,13 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.69ab/ agnayaḥ pitaras tārā jīmūtāḥ khaṃ diśo jalam/
 
-47.69cd/ ete ca^anye ca bahavaḥ puṇya^saṅkīrtanāḥ *śubhaiḥ[K.śubhāḥ]//
+47.69cd/ ete ca^anye ca bahavaḥ puṇya^saṅkīrtanāḥ \*śubhaiḥ[K.śubhāḥ]//
 
 47.70ab/ toyais tvām abhiṣiñcantu sarva^utpāta^nibarhaṇaiḥ/
 
-47.70cd/ *yathābhiṣikto maghavān etair mudita^manasaiḥ[K.kalyāṇam te prakurvantu āyurārogyam eva ca]//
+47.70cd/ \*yathābhiṣikto maghavān etair mudita^manasaiḥ[K.kalyāṇam te prakurvantu āyurārogyam eva ca]//
 
-47.71ab/ ity etaiś cānyaiś ca^apy atharvakalpa^*āhitaiḥ[K.vihitaiḥ] sarudragaṇaiḥ/
+47.71ab/ ity etaiś cānyaiś ca^apy atharvakalpa^\*āhitaiḥ[K.vihitaiḥ] sarudragaṇaiḥ/
 
 47.71cd/ kauṣmāṇḍa^mahārauhiṇa^kuberahṛdyaiḥ samṛddhyā ca//
 
@@ -5929,11 +5917,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.79ab/ yāntu devagaṇāḥ sarve pūjām ādāya pārthivāt/
 
-47.79cd/ siddhiṃ dattvā *tu vipulāṃ[K.suvipulām] punar āgamanāya *ca[K.vai]//
+47.79cd/ siddhiṃ dattvā \*tu vipulāṃ[K.suvipulām] punar āgamanāya \*ca[K.vai]//
 
 47.80ab/ nṛpatir ato daivajñaṃ purohitaṃ ca^arcayed dhanair bahubhiḥ/
 
-47.80cd/ anyāṃś ca dakṣiṇīyān *yathocitaṃ[K.yathārhataḥ] śrotriyaprabhṛtīn//
+47.80cd/ anyāṃś ca dakṣiṇīyān \*yathocitaṃ[K.yathārhataḥ] śrotriyaprabhṛtīn//
 
 47.81ab/ dattvā +abhayaṃ prajānām āghātasthānagān visṛjya paśūn/
 
@@ -5941,7 +5929,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.82ab/ etat prayujyamānaṃ pratipuṣyaṃ sukha^yaśo^artha^vṛddhikaram/
 
-47.82cd/ *puṣyād[K.puṣyam] vinā^ardhaphaladā pauṣī śāntiḥ *parā[K.purā] proktā//
+47.82cd/ \*puṣyād[K.puṣyam] vinā^ardhaphaladā pauṣī śāntiḥ \*parā[K.purā] proktā//
 
 47.83ab/ rāṣṭra^utpāta^upasargeṣu rāhoḥ ketoś ca darśane/
 
@@ -5959,7 +5947,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 47.86cd/ snānam āyuṣ^prajā^vṛddhi^saubhāgya^karaṇaṃ param//
 
-47.87ab/ anenaiva vidhānena hasty^aśvaṃ *snāpayet tataḥ[K.snāpayīta yaḥ]/
+47.87ab/ anenaiva vidhānena hasty^aśvaṃ \*snāpayet tataḥ[K.snāpayīta yaḥ]/
 
 47.87cd/ tasya^āmaya^vinirmuktaṃ parāṃ siddhim avāpnuyāt//
 
@@ -5999,7 +5987,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 49 khaḍgalakṣaṇādhyāyaḥ
 
-49.01ab/ aṅgula^śatārdham uttama ūnaḥ syāt *pañcaviṃśatiḥ[K.pañcaviṃśatiṃ] khaḍgaḥ/
+49.01ab/ aṅgula^śatārdham uttama ūnaḥ syāt \*pañcaviṃśatiḥ[K.pañcaviṃśatiṃ] khaḍgaḥ/
 
 49.01cd/ aṅgulamānāj jñeyo vraṇo +aśubho viṣama^parvasthaḥ//
 
@@ -6047,11 +6035,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 49.11cd/ bhrūmadhye ca tṛtīye netre spṛṣṭe catruthe ca//
 
-49.12ab/ *nāsa^auṣṭha[K.nāsoṣṭha]^kapola^hanu^śravaṇa^grīva^*aṃsake ca[K.aṃsakeṣu] pañcādyāḥ/
+49.12ab/ \*nāsa^auṣṭha[K.nāsoṣṭha]^kapola^hanu^śravaṇa^grīva^\*aṃsake ca[K.aṃsakeṣu] pañcādyāḥ/
 
 49.12cd/ urasi dvādaśasaṃsthas trayodaśe kakṣayor jñeyaḥ//
 
-49.13ab/ stana^hṛdaya^udara^*kukṣi^nābhau[K.kukṣinābhīṣu] tu caturdaśādayo jñeyāḥ/
+49.13ab/ stana^hṛdaya^udara^\*kukṣi^nābhau[K.kukṣinābhīṣu] tu caturdaśādayo jñeyāḥ/
 
 49.13cd/ nābhimūle kaṭyāṃ guhye ca^ekonaviṃśatitaḥ//
 
@@ -6071,7 +6059,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 49.17cd/ kramaśo vināśa^vanitāpti^cittaduḥkhāni ṣaṭprabhṛti//
 
-49.18ab/ labdhir *hāniḥ strīlabdhayo[K.hānistrīlabdhayo] badho vṛddhi^maraṇa^paritoṣāḥ/
+49.18ab/ labdhir \*hāniḥ strīlabdhayo[K.hānistrīlabdhayo] badho vṛddhi^maraṇa^paritoṣāḥ/
 
 49.18cd/ jñeyāś caturdaśādiṣu dhanahāniś caikaviṃśe syāt//
 
@@ -6108,7 +6096,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 49.25a ārkaṃ payo huḍuviṣāṇa^maṣī^sametaṃ
 
-49.25b pārāvata^ākhu^śakṛtā ca *yutaḥ[K.yutaṃ] pralepaḥ/
+49.25b pārāvata^ākhu^śakṛtā ca \*yutaḥ[K.yutaṃ] pralepaḥ/
 
 49.25c śastrasya tailamathitasya tato +asya pānaṃ
 
@@ -6138,11 +6126,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.02c deva^ṛṣi^dvija^sādhu^siddha^nilayaṃ satpuṣpa^sasya^ukṣitam
 
-50.02d satsvādu^udaka^nirmalatva^janita^āhlādaṃ ca *sacchādvalam[K.sacchāḍvalam]//
+50.02d satsvādu^udaka^nirmalatva^janita^āhlādaṃ ca \*sacchādvalam[K.sacchāḍvalam]//
 
 50.03ab/ chinna^bhinna^kṛmi^khāta^kaṇṭaki^pluṣṭa^rūkṣa^kuṭilair na sat kujaiḥ/
 
-50.03cd/ krūra^pakṣi^yuta^nindyanāmabhiḥ śuṣka^śīrṇa^bahu^parṇa^*carmabhiḥ[K.varmabhiḥ]//
+50.03cd/ krūra^pakṣi^yuta^nindyanāmabhiḥ śuṣka^śīrṇa^bahu^parṇa^\*carmabhiḥ[K.varmabhiḥ]//
 
 50.04a śmaśāna^śūnyāyatanaṃ catuṣpathaṃ
 
@@ -6152,7 +6140,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.04d citaṃ tuṣaiḥ śuṣkatṛṇair naśobhanam//
 
-50.05ab/ pravrajita^nagna^nāpita^ripu^bandhana^*saunikais[K.sūnikais] tathā śvapacaiḥ/
+50.05ab/ pravrajita^nagna^nāpita^ripu^bandhana^\*saunikais[K.sūnikais] tathā śvapacaiḥ/
 
 50.05cd/ kitava^yati^pīḍitair yutam āyudha^mādhvīka^vikrayair na śubham//
 
@@ -6176,7 +6164,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.08b bhujau hastau gaṇḍau kaca^gala^nakha^aṅguṣṭham api yat/
 
-50.08c sa^śaṅkhaṃ *kakṣa^aṃsaṃ śravaṇa[K.kaṣāṃsaśravaṇa]^guda^sandhi^iti puruṣe
+50.08c sa^śaṅkhaṃ \*kakṣa^aṃsaṃ śravaṇa[K.kaṣāṃsaśravaṇa]^guda^sandhi^iti puruṣe
 
 50.08d striyāṃ bhrū^nāsā^sphig^vali^kaṭi^sulekhā^aṅgulicayam//
 
@@ -6202,7 +6190,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.13ab/ pāda^aṅguṣṭhena vilikhed bhūmiṃ kṣetra^utthacintayā/
 
-50.13cd/ hastena pādau kaṇḍūyet tasya *dāsīmayī[K.dāsīmayā] ca sā//
+50.13cd/ hastena pādau kaṇḍūyet tasya \*dāsīmayī[K.dāsīmayā] ca sā//
 
 50.14ab/ tāla^bhūrja^paṭa^darśane +aṃśukaṃ cintayet kaca^tuṣa^asthi^bhasmagam/
 
@@ -6210,15 +6198,15 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.15ab/ pippalī^marica^śuṇṭhi^vāridai rodhra^kuṣṭha^vasana^ambu^jīrakaiḥ/
 
-50.15cd/ gandha^māṃsi^śatapuṣpayā vadet pṛcchatas tagarakeṇa *cintayet[K.cintanam]//
+50.15cd/ gandha^māṃsi^śatapuṣpayā vadet pṛcchatas tagarakeṇa \*cintayet[K.cintanam]//
 
-50.16ab/ strī^puruṣa^doṣa^pīḍita^sarva^*artha[K.adhva]^suta^artha^dhānya^tanayānām/
+50.16ab/ strī^puruṣa^doṣa^pīḍita^sarva^\*artha[K.adhva]^suta^artha^dhānya^tanayānām/
 
 50.16cd/ dvicatuṣpada^kṣitīnāṃ vināśataḥ kīrtitair dṛṣṭaiḥ//
 
-50.17ab/ nyagrodha^madhuka^tinduka^jambū^plakṣa^āmra^*badara[K.badari]^jātiphalaiḥ/
+50.17ab/ nyagrodha^madhuka^tinduka^jambū^plakṣa^āmra^\*badara[K.badari]^jātiphalaiḥ/
 
-50.17cd/ dhana^kanaka^puruṣa^loha^aṃśuka^rūpya^*audumbara^āptir[K.udumbarāptir] api karagaiḥ//
+50.17cd/ dhana^kanaka^puruṣa^loha^aṃśuka^rūpya^\*audumbara^āptir[K.udumbarāptir] api karagaiḥ//
 
 50.18ab/ dhānya^paripūrṇa^pātraṃ kumbhaḥ pūrṇaḥ kuṭumba^vṛddhikarau/
 
@@ -6232,19 +6220,19 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.20cd/ mitra^dyūtārtha^bhavā gaṇikā^nṛpa^sūtikā^arthakṛtā//
 
-50.21ab/ śākya^upādhyāya^*arhat[K.ārhata]^*nirgranthi[K.nirgrantha]^nimitta^nigama^kaivartaiḥ/
+50.21ab/ śākya^upādhyāya^\*arhat[K.ārhata]^\*nirgranthi[K.nirgrantha]^nimitta^nigama^kaivartaiḥ/
 
 50.21cd/ caura^camūpati^vaṇijāṃ dāsī^yodha^āpaṇastha^vadhyānām//
 
 50.22ab/ tāpase śauṇḍike dṛṣṭe proṣitaṃ paśupālanam/
 
-50.22cd/ hṛdgataṃ *pracchakasya[K.pṛcchakasya] syād uñchavṛṭau vipannatā//
+50.22cd/ hṛdgataṃ \*pracchakasya[K.pṛcchakasya] syād uñchavṛṭau vipannatā//
 
 50.23ab/ icchāmi praṣṭuṃ bhaṇa paśyatv āryaḥ samādiśa^ity ukte//
 
 50.23cd/ saṃyoga^kuṭumba^utthā lābha^aiśvarya^udgatā cintā//
 
-50.24a nirdiśa^iti gadite *jaya^adhvajā[K.jayādhvagā]
+50.24a nirdiśa^iti gadite \*jaya^adhvajā[K.jayādhvagā]
 
 50.24b pratyavekṣya mama cintitaṃ vada/
 
@@ -6252,7 +6240,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.24d dṛśyatām iti ca bandhu^caurajā//
 
-50.25a antaḥsthe +aṅge svajana udito bāhyaje bāhya *eva[K.evam]
+50.25a antaḥsthe +aṅge svajana udito bāhyaje bāhya \*eva[K.evam]
 
 50.25b pāda^aṅguṣṭha^aṅgulikalanayā dāsadāsījanaḥ syāt/
 
@@ -6266,7 +6254,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.27ab/ antar^aṅgam avamucya bāhya^ga^sparśanaṃ yadi karoti pṛcchakaḥ/
 
-50.27cd/ śleṣma^mūtra^śakṛtas *tyajanty atho[K.tyajannadhaḥ] pātayet kara^tala^stha^vastu cet//
+50.27cd/ śleṣma^mūtra^śakṛtas \*tyajanty atho[K.tyajannadhaḥ] pātayet kara^tala^stha^vastu cet//
 
 50.28a bhṛśam avanāmita^aṅga^parimoṭanato +apy atha vā
 
@@ -6278,7 +6266,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.29a nigaditam idaṃ yat^tat sarvaṃ tuṣa^asthi^viṣa^ādikaiḥ
 
-50.29b saha mṛtikaraṃ pīḍā^artānāṃ samaṃ rudita^*kṣataiḥ[K.kṣutaiḥ]/
+50.29b saha mṛtikaraṃ pīḍā^artānāṃ samaṃ rudita^\*kṣataiḥ[K.kṣutaiḥ]/
 
 50.29c avayavam api spṛṣṭvā^antaḥsthaṃ dṛḍhaṃ marud āhared
 
@@ -6286,15 +6274,15 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.30ab/ lalāṭasparśanāt^śūkadarśanāt^śālijaudanam/
 
-50.30cd/ uraḥsparśāt ṣaṣṭika^*ākhyaṃ[K.annam] grīvā^sparśe ca yāvakam//
+50.30cd/ uraḥsparśāt ṣaṣṭika^\*ākhyaṃ[K.annam] grīvā^sparśe ca yāvakam//
 
 50.31ab/ kukṣi^kuca^jaṭhara^jānu^sparśe māṣāḥ payas^tila^yavāgvaḥ/
 
-50.31cd/ *āsvādayate[K.āsvādayataś] ca^oṣṭhau lihate madhuraṃ rasaṃ jñeyam//
+50.31cd/ \*āsvādayate[K.āsvādayataś] ca^oṣṭhau lihate madhuraṃ rasaṃ jñeyam//
 
-50.32ab/ *visṛkke[K.vispṛkke] sphoṭayej jihvām āmle vaktraṃ vikūṇayet/
+50.32ab/ \*visṛkke[K.vispṛkke] sphoṭayej jihvām āmle vaktraṃ vikūṇayet/
 
-50.32cd/ *kaṭuke +atha kaṣāye +atha[K.kaṭutiktakaṣāyoṣṇair] hikket ṣṭhīvec ca saindhave//
+50.32cd/ \*kaṭuke +atha kaṣāye +atha[K.kaṭutiktakaṣāyoṣṇair] hikket ṣṭhīvec ca saindhave//
 
 50.33a śleṣmatyāge śuṣka^tiktaṃ tad alpaṃ
 
@@ -6306,7 +6294,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.34ab/ mūrdha^gala^keśa^hanu^śaṅkha^karṇa^jaṅghaṃ vastiṃ ca spṛṣṭvā/
 
-50.34cd/ gaja^mahiṣa^meṣa^śūkara^go^śaśa^mṛga^*mahiṣa[K.omitted]^māṃsayug bhuktam//
+50.34cd/ gaja^mahiṣa^meṣa^śūkara^go^śaśa^mṛga^\*mahiṣa[K.omitted]^māṃsayug bhuktam//
 
 50.35ab/ dṛṣṭe śrute +apy aśakune godhā^matsya^āmiṣaṃ vaded bhuktam/
 
@@ -6334,7 +6322,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 50.39ab/ ghrāṇāyā dakṣiṇe dvāre spṛṣṭe māsottaraṃ vadet/
 
-50.39cd/ vāme *+abdau[K.dvau] karṇa evaṃ mā dvicaturghnaḥ śrutistane//
+50.39cd/ vāme \*+abdau[K.dvau] karṇa evaṃ mā dvicaturghnaḥ śrutistane//
 
 50.40a veṇīmūle trīn sutān kanyake dve
 
@@ -6372,7 +6360,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 51.01ab/ sita^rakta^pīta^kṛṣṇā viprādīnāṃ krameṇa piṭakā ye/
 
-51.01cd/ te kramaśaḥ proktaphalā varṇānāṃ *na^agrajātānām[K.agrajādīnām]//
+51.01cd/ te kramaśaḥ proktaphalā varṇānāṃ \*na^agrajātānām[K.agrajādīnām]//
 
 51.02a susnigdha^vyakta^śobhāḥ śirasi dhanacayaṃ mūrdhni saubhāgyam ārād
 
@@ -6380,7 +6368,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 51.02c tanmadhyotthāś ca śokaṃ nayanapuṭagatā netrayor iṣṭadṛṣṭiṃ
 
-51.02d pravrajyāṃ śaṅkhadeśe +aśrujalanipatana^*sthānagā rānti cintām[K.sthānagāś ca aticintām]//
+51.02d pravrajyāṃ śaṅkhadeśe +aśrujalanipatana^\*sthānagā rānti cintām[K.sthānagāś ca aticintām]//
 
 51.03a ghrāṇā^gaṇḍe vasanasutadāś ca^oṣṭhayor annalābhaṃ
 
@@ -6388,7 +6376,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 51.03c hanvor evaṃ galakṛtapadā bhūṣaṇāny annapāne
 
-51.03d śrotre *ṣaḍbhūtaṇa[K.ū.tadbhūṣaṇa]gaṇam api jñānam ātmasvarūpam//
+51.03d śrotre \*ṣaḍbhūtaṇa[K.ū.tadbhūṣaṇa]gaṇam api jñānam ātmasvarūpam//
 
 51.04a śiraḥ^sandhi^grīvā^hṛdaya^kuca^pārśva^urasi gatā
 
@@ -6396,9 +6384,9 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 51.04c priyaprāptiṃ skandhe +apy aṭanam atha bhikṣārtham asakṛd
 
-51.04d vināśaṃ kakṣotthā vidadhati dhanānāṃ *bahumukham[K.bahusukham]//
+51.04d vināśaṃ kakṣotthā vidadhati dhanānāṃ \*bahumukham[K.bahusukham]//
 
-51.05ab/ duḥkha^śatrunicayasya *vināśaṃ[K.vighātaṃ] pṛṣṭha^bāhu^yugajā racayanti/
+51.05ab/ duḥkha^śatrunicayasya \*vināśaṃ[K.vighātaṃ] pṛṣṭha^bāhu^yugajā racayanti/
 
 51.05cd/ saṃyamaṃ ca maṇibandhana^jātā bhūṣaṇa^ādyam upabāhu^yug^utthāḥ//
 
@@ -6420,7 +6408,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 51.09ab/ utpāta^gaṇḍa^piṭakā dakṣiṇato vāmatas tv abhīghātāḥ/
 
-51.09cd/ dhanyā bhavanti puṃsāṃ tad^viparītāś *ca[K.tu] nārīṇām//
+51.09cd/ dhanyā bhavanti puṃsāṃ tad^viparītāś \*ca[K.tu] nārīṇām//
 
 51.10a iti piṭakavibhāgaḥ prokta āmūrdhato +ayaṃ
 
@@ -6450,9 +6438,9 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.05ab/ ṣaḍbhiḥ ṣaḍbhir hīnā senāpati^sadmanāṃ catuḥṣaṣṭiḥ/
 
-52.05cd/ *evaṃ pañca gṛhāṇi[K.pañca evaṃ vistārāt] ṣaḍbhāga^samanvitā dairghyam//
+52.05cd/ \*evaṃ pañca gṛhāṇi[K.pañca evaṃ vistārāt] ṣaḍbhāga^samanvitā dairghyam//
 
-52.06ab/ ṣaṣṭiś *caturbhir hīnā[K.caturvihīnā] veśmāni pañca sacivasya/
+52.06ab/ ṣaṣṭiś \*caturbhir hīnā[K.caturvihīnā] veśmāni pañca sacivasya/
 
 52.06cd/ sva^aṣṭāṃśa^yuto dairghyaṃ tadardhato rāja^mahiṣīṇām//
 
@@ -6464,7 +6452,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.08cd/ nṛpa^yuvarāja^viśeṣaḥ kañcuki^veśyā^kalājñānām//
 
-52.09ab/ adhyakṣa^adhikṛtānāṃ *sarveṣāṃ[K.sarveṣām eva] kośa^rati^tulyam/
+52.09ab/ adhyakṣa^adhikṛtānāṃ \*sarveṣāṃ[K.sarveṣām eva] kośa^rati^tulyam/
 
 52.09cd/ yuvarāja^mantri^vivaraṃ karmānta^adhyakṣa^dūtānām//
 
@@ -6476,7 +6464,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.11cd/ śālā^ekeṣu gṛheṣv api vistārād dviguṇitaṃ dairghyam//
 
-52.12ab/ cāturvarṇya^vyāso dvātriṃśat *sā[K.syāt] catuścaturhīnā/
+52.12ab/ cāturvarṇya^vyāso dvātriṃśat \*sā[K.syāt] catuścaturhīnā/
 
 52.12cd/ āṣoḍaśād iti paraṃ nyūnataram atīva hīnānām//
 
@@ -6488,7 +6476,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.14cd/ senāpati^cāturvarṇya^vivarato rājapuruṣāṇām//
 
-52.15ab/ atha *pāraśava[K.pārasava]^ādīnāṃ svamāna^saṃyoga^dala^samaṃ bhavanam/
+52.15ab/ atha \*pāraśava[K.pārasava]^ādīnāṃ svamāna^saṃyoga^dala^samaṃ bhavanam/
 
 52.15cd/ hīna^adhikaṃ svamānād aśubhakaraṃ vāstu sarveṣām//
 
@@ -6522,7 +6510,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.23ab/ vyāsāt ṣoḍaśabhāgaḥ sarveṣāṃ sadmanāṃ bhavati bhittiḥ/
 
-52.23cd/ pakva^iṣṭakā^ākṛtānāṃ dārukṛtānāṃ tu *na vikalpaḥ[K.savikalpaḥ, K's tr. na vikalpaḥ]//
+52.23cd/ pakva^iṣṭakā^ākṛtānāṃ dārukṛtānāṃ tu \*na vikalpaḥ[K.savikalpaḥ, K's tr. na vikalpaḥ]//
 
 52.24ab/ ekādaśa^bhāga^yutaḥ sasaptatir nṛpa^baleśayor vyāsaḥ/
 
@@ -6539,7 +6527,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.27cd/ navaguṇite +aśītyaṃśaḥ stambhasya daśāṃśahīno +agre//
 
-52.28ab/ *samacaturasro[K.samacaturaśro] rucako vajro *+aṣṭāsrir[K.aṣṭāśris] dvivajrako dviguṇaḥ/
+52.28ab/ \*samacaturasro[K.samacaturaśro] rucako vajro \*+aṣṭāsrir[K.aṣṭāśris] dvivajrako dviguṇaḥ/
 
 52.28cd/ dvātriṃśatā tu madhye pralīnako vṛtta iti vṛttaḥ//
 
@@ -6561,11 +6549,11 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.33ab/ dvārālindo +antagataḥ pradakṣiṇo +anyaḥ śubhas tataś cānyaḥ/
 
-52.33cd/ *tasmiṃś[K.tadvad] ca vardhamāne dvāraṃ tu na dakṣiṇaṃ kāryam//
+52.33cd/ \*tasmiṃś[K.tadvad] ca vardhamāne dvāraṃ tu na dakṣiṇaṃ kāryam//
 
 52.34ab/ aparo +antagato +alindaḥ prāgantagatau tadutthitau cānyau/
 
-52.34cd/ tadavadhi^*vidhṛtaś[K.vivṛtaś, K's tr. vidhṛta] cānyaḥ prāgdvāraṃ svastike *śubhadam[K.+aśubhadam, K's tr. śubham]//
+52.34cd/ tadavadhi^\*vidhṛtaś[K.vivṛtaś, K's tr. vidhṛta] cānyaḥ prāgdvāraṃ svastike \*śubhadam[K.+aśubhadam, K's tr. śubham]//
 
 52.35ab/ prāk^paścima^avalindāv antagatau tad avadhisthitau śeṣau/
 
@@ -6601,7 +6589,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.43ab/ śikhi^parjanya^jayanta^indra^sūrya^satyā bhṛśo +antarikṣaś ca/
 
-52.43cd/ *aiśānyādi[K.aiśānyādyāḥ]^kramaśo dakṣiṇapūrve +anilaḥ koṇe//
+52.43cd/ \*aiśānyādi[K.aiśānyādyāḥ]^kramaśo dakṣiṇapūrve +anilaḥ koṇe//
 
 52.44ab/ pūṣā vitatha^bṛhatkṣata^yama^gandharva^ākhya^bhṛṅgarāja^mṛgāḥ/
 
@@ -6617,7 +6605,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.47ab/ vibudha^adhipatis tasmān mitro +anyo rāja^yakṣma^nāmā ca/
 
-52.47cd/ *pṛthivī[K.pṛthvī]dharāpavatsāv ity ete brahmaṇaḥ paridhau//
+52.47cd/ \*pṛthivī[K.pṛthvī]dharāpavatsāv ity ete brahmaṇaḥ paridhau//
 
 52.48ab/ āpo nāma^aiśāne koṇe hautāśane ca sāvitraḥ/
 
@@ -6637,7 +6625,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.52ab/ parjanyādyā bāhyā dṛkśravaṇa^uraḥsthalāṃsagā devāḥ/
 
-52.52cd/ satyādyāḥ pañca bhuje haste savitā *ca sāvitraḥ[K.sasāvitraḥ]//
+52.52cd/ satyādyāḥ pañca bhuje haste savitā \*ca sāvitraḥ[K.sasāvitraḥ]//
 
 52.53ab/ vitatho bṛhatkṣatayutaḥ pārśve jaṭhare sthito vivasvāṃś ca/
 
@@ -6645,7 +6633,7 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.54ab/ ete dakṣiṇapārśve sthāneṣv evaṃ ca vāmapārśvasthāḥ/
 
-52.54cd/ meḍhre śakra^jayantau hṛdaye brahmā pitā^*aṅghrigataḥ[K.aṅgrigataḥ]//
+52.54cd/ meḍhre śakra^jayantau hṛdaye brahmā pitā^\*aṅghrigataḥ[K.aṅgrigataḥ]//
 
 52.55ab/ aṣṭa^aṣṭakapadam atha vā kṛtvā rekhāś ca koṇagās tiryak/
 
@@ -6653,17 +6641,17 @@ K. 46.43cd/ deśavināśo jñeyo +asṛgvarṣe ca api nṛpa^yuddham//]
 
 52.56ab/ aṣṭau ca bahiṣkoṇeṣv ardhapadās tad^ubhaya^sthitāḥ sa^ardhāḥ/
 
-52.56cd/ uktebhyo ye śeṣās te dvipadā viṃśatis te *hi[K.ca]//
+52.56cd/ uktebhyo ye śeṣās te dvipadā viṃśatis te \*hi[K.ca]//
 
 52.57ab/ sampātā vaṃśānāṃ madhyāni samāni yāni ca padānām/
 
-52.57cd/ marmāṇi tāni *vindyān na tāni paripīḍayet[K.vindyānn aparipīḍayet] prājñaḥ//
+52.57cd/ marmāṇi tāni \*vindyān na tāni paripīḍayet[K.vindyānn aparipīḍayet] prājñaḥ//
 
 52.58ab/ tāny aśucibhāṇḍa^kīla^stambha^ādyaiḥ pīḍitāni śalyaiś ca/
 
 52.58cd/ gṛhabhartus tattulye pīḍām aṅge prayacchanti//
 
-52.59ab/ kaṇḍūyate yad aṅgaṃ *gṛhabhartur[K.gṛhapatinā] yatra vā^amarāhutyām/
+52.59ab/ kaṇḍūyate yad aṅgaṃ \*gṛhabhartur[K.gṛhapatinā] yatra vā^amarāhutyām/
 
 52.59cd/ aśubhaṃ bhaven nimittaṃ vikṛter vā agneḥ saśalyaṃ tat//
 
@@ -6693,11 +6681,11 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 52.63cd/ vaṃśavyāso +adhyardhaḥ śirāpramāṇaṃ vinirdiṣṭam//
 
-52.64ab/ sukham icchan brahmāṇaṃ yatnād rakṣed gṛhī *gṛhāntaḥstham[K.gṛtāntastham]/
+52.64ab/ sukham icchan brahmāṇaṃ yatnād rakṣed gṛhī \*gṛhāntaḥstham[K.gṛtāntastham]/
 
 52.64cd/ ucchiṣṭa^ādy^upaghātād gṛhapatir upatapyate tasmin//
 
-52.65ab/ dakṣiṇabhujena hīne vāstunare +arthakṣayo *+aṅganādādoṣāḥ[K.aṅganādoṣāḥ]/
+52.65ab/ dakṣiṇabhujena hīne vāstunare +arthakṣayo \*+aṅganādādoṣāḥ[K.aṅganādoṣāḥ]/
 
 52.65cd/ vāme +arthadhānyahāniḥ śirasi guṇair hīyate sarvaiḥ//
 
@@ -6717,7 +6705,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 52.69cd/ dvārāṇi yāni teṣām anala^ādīnāṃ phala^upanayaḥ//
 
-52.70ab/ *anilabhayaṃ[K.analabhayaṃ] *strījananaṃ[K.strījanma] prabhūtadhanatā narendra^vāllabhyam/
+52.70ab/ \*anilabhayaṃ[K.analabhayaṃ] \*strījananaṃ[K.strījanma] prabhūtadhanatā narendra^vāllabhyam/
 
 52.70cd/ krodhaparatā^anṛtatvaṃ krauryaṃ cauryaṃ ca pūrveṇa//
 
@@ -6747,7 +6735,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 52.77ab/ unmādaḥ svayam udghāṭite +atha pihite svayaṃ kulavināśaḥ/
 
-52.77cd/ mānādhike nṛpa^bhayaṃ dasyubhayaṃ *vyasanam eva nīce ca[K.vyasanadaṃ nīcam]//
+52.77cd/ mānādhike nṛpa^bhayaṃ dasyubhayaṃ \*vyasanam eva nīce ca[K.vyasanadaṃ nīcam]//
 
 52.78ab/ dvāraṃ dvārasya^upari yat tan na śivāya saṅkaṭaṃ yac ca/
 
@@ -6822,7 +6810,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 52.95ab/ kuśa^yuktā śara^bahulā dūrvā^kāśa^āvṛtā kremeṇa mahī/
 
-52.95cd/ *hy anuvarṇaṃ[K.anuvarṇam] vṛddhikarī madhura^kaṣāya^amla^kaṭukā ca//
+52.95cd/ \*hy anuvarṇaṃ[K.anuvarṇam] vṛddhikarī madhura^kaṣāya^amla^kaṭukā ca//
 
 52.96ab/ kṛṣṭāṃ prarūḍhabījāṃ go +adhyuṣitāṃ brāhmaṇaiḥ praśastāṃ ca/
 
@@ -6890,7 +6878,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 52.112ab/ vihaga^ādibhir avalīnair ākampita^patita^duḥsthitaiś ca tathā[K.phalam]/
 
-52.112cd/ śakradhvaja^*sadṛśaphalaṃ tad eva tasmin[K.sadṛśaṃ tasmiṃś ca śubhaṃ] vinirdiṣṭam//
+52.112cd/ śakradhvaja^\*sadṛśaphalaṃ tad eva tasmin[K.sadṛśaṃ tasmiṃś ca śubhaṃ] vinirdiṣṭam//
 
 52.113ab/ prāguttara^unnate dhanasutakṣayaḥ sutavadhaś ca durgandhe/
 
@@ -6914,7 +6902,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 52.118ab/ khaga^nilaya^bhagna^saṃśuṣka^dagdha^devālaya^śmaśāna^sthān/
 
-52.118cd/ kṣīrataru^dhava^vibhītaka^nimba^araṇi^*varjitān chindyāt[K.varjitāṃś cchindyāt]//
+52.118cd/ kṣīrataru^dhava^vibhītaka^nimba^araṇi^\*varjitān chindyāt[K.varjitāṃś cchindyāt]//
 
 52.119ab/ rātrau kṛtabalipūjaṃ pradakṣiṇaṃ chedayed divā vṛkṣam/
 
@@ -6954,7 +6942,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.04cd/ etābhyo +anyāḥ śataśo viniḥsṛtā nāmabhiḥ prathitāḥ//
 
-53.05ab/ pātālād *ūrdhvaśirā śubhā[K.ūrdhvaśirāḥ śubhāś] caturdikṣu saṃsthitā yāś ca/
+53.05ab/ pātālād \*ūrdhvaśirā śubhā[K.ūrdhvaśirāḥ śubhāś] caturdikṣu saṃsthitā yāś ca/
 
 53.05cd/ koṇadigutthā na śubhāḥ śirānimittāny ato vakṣye//
 
@@ -7022,9 +7010,9 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.21cd/ prācyāṃ hastatritaye vahati śirā dakṣiṇā prathamam//
 
-53.22ab/ mṛn^nīlotpala^varṇā kāpotā *dṛśyate tatas[K.ca^eva dṛśyate] tasmin/
+53.22ab/ mṛn^nīlotpala^varṇā kāpotā \*dṛśyate tatas[K.ca^eva dṛśyate] tasmin/
 
-53.22cd/ haste *+ajagandhako matsyakaḥ[K.+ajagandhimatsyo bhavati] payo +alpaṃ ca sakṣāram//
+53.22cd/ haste \*+ajagandhako matsyakaḥ[K.+ajagandhimatsyo bhavati] payo +alpaṃ ca sakṣāram//
 
 53.23ab/ śoṇākataror aparottare śirā dvau karāv atikramya/
 
@@ -7042,7 +7030,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.26cd/ aparasyāṃ diśi ca śirā naśyati varṣatraye +atīte//
 
-53.27ab/ *sakuśaḥ sita[K.sakuśāsita] aiśānyāṃ valmīko yatra kovidārasya/
+53.27ab/ \*sakuśaḥ sita[K.sakuśāsita] aiśānyāṃ valmīko yatra kovidārasya/
 
 53.27cd/ madhye tayor narair ardhapañcamais toyam akṣobhyam//
 
@@ -7111,17 +7099,17 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.44ab/ kūrmaḥ prathame puruṣe pāṣāṇo dhūsaraḥ sasikatā mṛt/
 
-53.44cd/ ādau *ca śirā[K.śirā ca] yāmyā pūrvottarato dvitīyā ca//
+53.44cd/ ādau \*ca śirā[K.śirā ca] yāmyā pūrvottarato dvitīyā ca//
 
-53.45ab/ vāmena haridrataror valmīkaś *cej jalaṃ bhavati pūrve[K.cet tato jalaṃ]/
+53.45ab/ vāmena haridrataror valmīkaś \*cej jalaṃ bhavati pūrve[K.cet tato jalaṃ]/
 
-53.45cd/ hastatritaye *satryaṃśaiḥ pumbhiḥ[K.puruṣaiḥ satryaṃśaiḥ] pañcabhir bhavati//
+53.45cd/ hastatritaye \*satryaṃśaiḥ pumbhiḥ[K.puruṣaiḥ satryaṃśaiḥ] pañcabhir bhavati//
 
 53.46ab/ nīlo bhujagaḥ puruṣe mṛt pītā marakata^upamaś ca^aśmā/
 
 53.46cd/ kṛṣṇā bhūḥ prathamaṃ vāruṇī śirā dakṣiṇena^anyā//
 
-53.47ab/ jalaparihīne deśe dṛśyante +anūpajāni *cen nimitāni[K.cihnāni]/
+53.47ab/ jalaparihīne deśe dṛśyante +anūpajāni \*cen nimitāni[K.cihnāni]/
 
 53.47cd/ vīraṇa^dūrvā mṛdavaś ca yatra tasmin jalaṃ puruṣe//
 
@@ -7135,7 +7123,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.50ab/ tilaka^āmrātaka^varuṇaka^bhallātaka^vilva[K.bilva]^tinduka^aṅkolāḥ[K.aṅkollāḥ]/
 
-53.50cd/ piṇḍāra^śirīṣa^añjana^parūṣakā *vañjulo +atibalā[K.vañjurātibalā]//
+53.50cd/ piṇḍāra^śirīṣa^añjana^parūṣakā \*vañjulo +atibalā[K.vañjurātibalā]//
 
 53.51ab/ ete yadi susnigdhā valmīkaiḥ parivṛtās tatas toyam/
 
@@ -7173,7 +7161,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.59cd/ savyena tatra hastadvaye +ambu puruṣadvaye[K.puruṣatraye] bhavati//
 
-53.60ab/ *yasyām ūṣmā[K.ūṣmā yasyām] dhātryāṃ dhūmo vā tatra vāri narayugale[K.narayugme]/
+53.60ab/ \*yasyām ūṣmā[K.ūṣmā yasyām] dhātryāṃ dhūmo vā tatra vāri narayugale[K.narayugme]/
 
 53.60cd/ nirdeṣṭavyā ca śirā mahatā toya^pravāheṇa//
 
@@ -7189,9 +7177,9 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.63cd/ uttaragamanā ca śirā vijñeyā pañcabhiḥ puruṣaiḥ//
 
-53.64ab/ cihnaṃ dardura ādau *mṛt kapilā tatparaṃ[K.mṛtkapilātaḥ paraṃ] bhaved dharitā/
+53.64ab/ cihnaṃ dardura ādau \*mṛt kapilā tatparaṃ[K.mṛtkapilātaḥ paraṃ] bhaved dharitā/
 
-53.64cd/ bhavati ca puruṣe adho +aśmā tasya tale *+ambho vinirdeṣyam[K.vāri nirdecyam]//
+53.64cd/ bhavati ca puruṣe adho +aśmā tasya tale \*+ambho vinirdeṣyam[K.vāri nirdecyam]//
 
 53.65ab/ pīlor eva prācyāṃ valmīko +ato +ardhapañcamair hastaiḥ/
 
@@ -7254,7 +7242,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.80ab/ hasta^catuṣke madhyāt ṣoḍaśabhiś ca^aṅgulair udag vāri/
 
-53.80cd/ catvāriṃśat puruṣān khātvā *+aśmā +adhaḥ[K.aśmātaḥ] śirā bhavati//
+53.80cd/ catvāriṃśat puruṣān khātvā \*+aśmā +adhaḥ[K.aśmātaḥ] śirā bhavati//
 
 53.81ab/ granthi^pracurā yasmin śamī bhaved uttareṇa valmīkaḥ/
 
@@ -7278,11 +7266,11 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.86ab/ marudeśe yac cihnaṃ na jāṅgale tair jalaṃ vinirdeśyam/
 
-53.86cd/ jambū^vetasa^*pūrvair[K.pūrve] ye puruṣās te marau dviguṇāḥ//
+53.86cd/ jambū^vetasa^\*pūrvair[K.pūrve] ye puruṣās te marau dviguṇāḥ//
 
 53.87ab/ jambūs trivṛtā maurvī[K.mūrvā] śiśumārī sārivā śivā śyāmā/
 
-53.87cd/ vīrudhayo vārāhī jyotiṣmatī *garuḍavegā ca[K.ca garuḍavegā]//
+53.87cd/ vīrudhayo vārāhī jyotiṣmatī \*garuḍavegā ca[K.ca garuḍavegā]//
 
 53.88ab/ sūkarika^māṣaparṇī^vyāghrapadāś ca^iti yady aher nilaye/
 
@@ -7324,7 +7312,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.97cd/ nityaṃ sa karoti bhayaṃ dāhaṃ ca samānuṣaṃ prāyaḥ//
 
-53.98ab/ nairṛta^koṇe bāla^kṣayaṃ *ca vanitā^bhayaṃ[K.vanitābhayaṃ] ca vāyavye/
+53.98ab/ nairṛta^koṇe bāla^kṣayaṃ \*ca vanitā^bhayaṃ[K.vanitābhayaṃ] ca vāyavye/
 
 53.98cd/ dik^trayam etat tyaktvā śeṣāsu śubha^āvahāḥ kūpāḥ//
 
@@ -7456,9 +7444,7 @@ K. 53.62ab/ marmaṇyamarmago vā ruṇaddhy arthāgamaṃ tuṣasamūhaḥ]/
 
 53.115b sa^apāmārgaṃ tindukaṃ syād guḍūcī/
 
-53.115c gomūtreṇa srāvitaḥ kṣāra eṣāṃ
-
-53.115d ṣaṭ^kṛtvo +atas tāpito bhidyate +aśmā//
+53.115c gomūtreṇa srāvitaḥ kṣāra eṣāṃ 53.115d ṣaṭ^kṛtvo +atas tāpito bhidyate +aśmā//
 
 53.116a ārkaṃ payo huḍu^viṣāṇa^maṣī^sametaṃ
 
@@ -7540,11 +7526,11 @@ K.54.125cd/ bhaumaṃ dagārgalam idaṃ kathitaṃ dvitīyaṃ samyag varāhami
 
 54.05ab/ ete drumāḥ kāṇḍaropyā[K.kāṇḍāropyā] gomayena pralepitāḥ/
 
-54.05cd/ mūlocchede +atha vā skandhe ropaṇīyāḥ *paraṃ tataḥ[K.prayatnataḥ]//
+54.05cd/ mūlocchede +atha vā skandhe ropaṇīyāḥ \*paraṃ tataḥ[K.prayatnataḥ]//
 
 54.06ab/ ajātaśākhān śiśire jātaśākhān himāgame/
 
-54.06cd/ varṣāgame ca suskandhān *yathādiksthān praropayet[K.yathādik pratiropayet]//
+54.06cd/ varṣāgame ca suskandhān \*yathādiksthān praropayet[K.yathādik pratiropayet]//
 
 54.07ab/ ghṛta^uśīra^tila^kṣaudra^viḍaṅga^kṣīra^gomayaiḥ/
 
@@ -7714,7 +7700,7 @@ K.54.125cd/ bhaumaṃ dagārgalam idaṃ kathitaṃ dvitīyaṃ samyag varāhami
 
 55.11ab/ yo vistāro bhaved yasya dviguṇā tatsamunnatiḥ/
 
-55.11cd/ ucchrāyād yas tṛtīyāṃśas tena tulyā *kaṭiḥ smṛtā[K.kaṭir bhavet]//
+55.11cd/ ucchrāyād yas tṛtīyāṃśas tena tulyā \*kaṭiḥ smṛtā[K.kaṭir bhavet]//
 
 55.12ab/ vistāra^ardhaṃ bhaved garbho bhittayo +anyāḥ samantataḥ/
 
@@ -7728,7 +7714,7 @@ K.54.125cd/ bhaumaṃ dagārgalam idaṃ kathitaṃ dvitīyaṃ samyag varāhami
 
 55.14cd/ adhaḥ śākhā^caturbhāge pratīhārau niveśayet///
 
-55.15ab/ śeṣaṃ maṅgalya^vihagaiḥ *śrīvṛkṣaiḥ svastikair[K.śrīvṛkṣasvastikair] ghaṭaiḥ/
+55.15ab/ śeṣaṃ maṅgalya^vihagaiḥ \*śrīvṛkṣaiḥ svastikair[K.śrīvṛkṣasvastikair] ghaṭaiḥ/
 
 55.15cd/ mithunaiḥ patra^vallībhiḥ pramathaiś ca^upaśobhayet//
 
@@ -7820,7 +7806,7 @@ K.54.125cd/ bhaumaṃ dagārgalam idaṃ kathitaṃ dvitīyaṃ samyag varāhami
 
 56.05ab/ lākṣā^kunduru^guggulu^gṛhadhūma^kapittha^bilva^madhyāni/
 
-56.05cd/ nāga*phala^nimba[K.balāphala]^tinduka^madana^phala^madhūka^mañjiṣṭhāḥ//
+56.05cd/ nāga\*phala^nimba[K.balāphala]^tinduka^madana^phala^madhūka^mañjiṣṭhāḥ//
 
 56.06ab/ sarjarasa^rasa^āmalakāni ca^iti kalkaḥ kṛto dvitīyo +ayam/
 
@@ -7870,7 +7856,7 @@ K.54.125cd/ bhaumaṃ dagārgalam idaṃ kathitaṃ dvitīyaṃ samyag varāhami
 
 57.09ab/ ardha^aṅgulā tu gocchā vaktraṃ catur^aṅgula^āyataṃ kāryam/
 
-57.09cd/ vipulaṃ tu sa^ardham aṅgulam *avyāttaṃ try^aṅgulaṃ[K.adhyāttattryaṅgulaṃ] vyāttam//
+57.09cd/ vipulaṃ tu sa^ardham aṅgulam \*avyāttaṃ try^aṅgulaṃ[K.adhyāttattryaṅgulaṃ] vyāttam//
 
 57.10ab/ dvy^aṅgula^tulyau nāsāpuṭau ca nāsā puṭā^agrato jñeyā/
 
@@ -7931,7 +7917,7 @@ K.54.125cd/ bhaumaṃ dagārgalam idaṃ kathitaṃ dvitīyaṃ samyag varāhami
 
 57.24cd/ stanayoḥ ṣoḍaśa ca^antaram ūrdhvaṃ kakṣye[K.kakṣe] ṣaḍ^aṅgulike//
 
-57.25ab/ *aṣṭāv aṃsau dvādaśa bāhū kāryau[K.kāryāv aṣṭāv aṃsau dvādaśa bāhū] tathā prabāhū ca/
+57.25ab/ \*aṣṭāv aṃsau dvādaśa bāhū kāryau[K.kāryāv aṣṭāv aṃsau dvādaśa bāhū] tathā prabāhū ca/
 
 57.25cd/ bāhū ṣaḍ^vistīrṇau[K.ṣaḍvistirṇau] pratibāhū tv aṅgula^catuṣkam//
 
@@ -7987,7 +7973,7 @@ K.54.125cd/ bhaumaṃ dagārgalam idaṃ kathitaṃ dvitīyaṃ samyag varāhami
 
 57.38cd/ dvābhyāṃ dakṣiṇa^pārśve varam arthiṣv akṣa^sūtraṃ ca//
 
-57.39ab/ *vāmo +atha vā^aṣṭa^bhujāyāḥ[K.vāmeṣv aṣṭabhujāyāḥ] kamaṇḍaluś cāpam ambujaṃ śāstram/
+57.39ab/ \*vāmo +atha vā^aṣṭa^bhujāyāḥ[K.vāmeṣv aṣṭabhujāyāḥ] kamaṇḍaluś cāpam ambujaṃ śāstram/
 
 57.39cd/ vara^śara^darpaṇa^yuktāḥ savya^bhujāḥ sa^akṣa^sūtrāś ca//
 
@@ -8198,7 +8184,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 59.14cd/ pratimāṃ sv^āstīrṇāyām śayyāyām sthāpakaḥ kuryāt//
 
-59.15ab/ suptāṃ *sa^gīta^nṛtyair jāgaraṇaiḥ[K.sunṛtyagītair jāgarakaiḥ] samyag evam adhivāsya/
+59.15ab/ suptāṃ \*sa^gīta^nṛtyair jāgaraṇaiḥ[K.sunṛtyagītair jāgarakaiḥ] samyag evam adhivāsya/
 
 59.15cd/ daivajña^sampradiṣṭe kāle saṃsthāpanaṃ kuryāt//
 
@@ -8466,7 +8452,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 66.01a madhv^ābha^dantāḥ suvibhakta^dehā
 
-66.01b na ca^*upadigdhā na[K.digdhāś ca] kṛśāḥ kṣamāś ca/
+66.01b na ca^\*upadigdhā na[K.digdhāś ca] kṛśāḥ kṣamāś ca/
 
 66.01c gātraiḥ samaiś cāpa^samāna^vaṃśā
 
@@ -8496,7 +8482,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 66.04d saṅkīrna^nāgo +aniyata^pramāṇaḥ//
 
-66.05a bhadrasya varṇo harito *madaś ca[K.madasya]
+66.05a bhadrasya varṇo harito \*madaś ca[K.madasya]
 
 66.05b mandasya hāridraka^sannikāśaḥ/
 
@@ -8506,8 +8492,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 66.06a tāmra^oṣṭha^tālu^vadanāḥ kalaviṅka^netrāḥ
 
-66.06b snigdha^unnata^agra^daśanāḥ pṛthula^āyata^āsyāḥ/  
-66.06c cāpa^unnata^āyata^nigūḍha^nimagna^vaṃśās
+66.06b snigdha^unnata^agra^daśanāḥ pṛthula^āyata^āsyāḥ/ 66.06c cāpa^unnata^āyata^nigūḍha^nimagna^vaṃśās
 
 66.06d tanv^eka^roma^cita^kūrma^samāna^kumbhāḥ//
 
@@ -8563,11 +8548,9 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.03c mārgāya^utkaṭakau kaṣāya^sadṛśau vaṃśasya vicchedadau[K.vicchittidau]
 
-67.03d brahmaghnau paripakva^mṛd^dyuti^talau pītāv *agamyā^ratau[K.agamyaratau]//
+67.03d brahmaghnau paripakva^mṛd^dyuti^talau pītāv \*agamyā^ratau[K.agamyaratau]//
 
-67.04a pravirala^tanu^roma^vṛtta^jaṅghā
-
-67.04b dvirada^kara^pratimair vara^ūrubhiś ca/
+67.04a pravirala^tanu^roma^vṛtta^jaṅghā 67.04b dvirada^kara^pratimair vara^ūrubhiś ca/
 
 67.04c upacita^sama^jānavaś ca bhūpā
 
@@ -8589,7 +8572,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.06d rājyaṃ samāṃsaiś ca mahadbhir āyuḥ//
 
-67.07a liṅge +alpe dhanavān apatya^rahitaḥ sthūle *+api hīno[K.vihīno] dhanair
+67.07a liṅge +alpe dhanavān apatya^rahitaḥ sthūle \*+api hīno[K.vihīno] dhanair
 
 67.07b meḍhre vāmanate suta^artha^rahito vakre +anyathā putravān/
 
@@ -8613,7 +8596,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.11cd/ pṛthivī^patayo jñeyā vikīrṇa^mūtrāś ca dhana^hīnāḥ//
 
-67.12ab/ eka^eva mūtra^dhārā valitā *rūpa^pradā na suta^dātrī[K.rūpapradhānasutadātrī]/
+67.12ab/ eka^eva mūtra^dhārā valitā \*rūpa^pradā na suta^dātrī[K.rūpapradhānasutadātrī]/
 
 67.12cd/ snigdha^unnata^sama^maṇayo dhana^vanitā^ratna^bhoktāraḥ/
 
@@ -8653,7 +8636,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.21cd/ alpā[K.svalpā] tv adṛśya^nimnā nābhiḥ kleśa^āvahā bhavati//
 
-67.22ab/ vali^madhya^gatā viṣamā *śūlād bādhāṃ[K.śūlābādhaṃ] karoti naisvyaṃ[K.naiḥsvyaṃ] ca/
+67.22ab/ vali^madhya^gatā viṣamā \*śūlād bādhāṃ[K.śūlābādhaṃ] karoti naisvyaṃ[K.naiḥsvyaṃ] ca/
 
 67.22cd/ śāṭhyaṃ vāma^āvartā karoti medhāṃ pradakṣiṇataḥ//
 
@@ -8681,7 +8664,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.28cd/ adhanānāṃ viparītaṃ khara^roma^citaṃ śirālaṃ ca//
 
-67.29ab/ sama^vakṣaso +arthavantaḥ pīnaiḥ *śūrā hy[K.śūrās tv] akiñcanās tanubhiḥ/
+67.29ab/ sama^vakṣaso +arthavantaḥ pīnaiḥ \*śūrā hy[K.śūrās tv] akiñcanās tanubhiḥ/
 
 67.29cd/ viṣamaṃ vakṣo yeṣāṃ te niḥsvāḥ śastra^nidhanāś ca//
 
@@ -8733,7 +8716,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.41cd/ ku^nakha^vivarṇaiḥ para^tarkukāś ca tāmraiś camūpatayaḥ//
 
-67.42ab/ aṅguṣṭha^yavair āḍhyāḥ sutavanto +aṅguṣṭha^*mūlajaiś ca yavaiḥ[K.mūlagaiś ca yavaḥ]/
+67.42ab/ aṅguṣṭha^yavair āḍhyāḥ sutavanto +aṅguṣṭha^\*mūlajaiś ca yavaiḥ[K.mūlagaiś ca yavaḥ]/
 
 67.42cd/ dīrgha^aṅguli^parvāṇaḥ subhagā dīrgha^āyuṣaś ca^eva//
 
@@ -8827,13 +8810,13 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.65ab/ hariṇa^akṣā maṇḍala^locanāś ca jihmaiś ca locanaiś caurāḥ/
 
-67.65cd/ krūrāḥ kekara^netrā gaja^sadṛśa^*vilocanāś camūpatayaḥ[K.dṛśaś ca bhūpatayaḥ]//
+67.65cd/ krūrāḥ kekara^netrā gaja^sadṛśa^\*vilocanāś camūpatayaḥ[K.dṛśaś ca bhūpatayaḥ]//
 
 67.66ab/ aiśvaryam gambhīrair nīlotpala^kāntibhiś ca vidvāṃsaḥ/
 
 67.66cd/ atikṛṣṇa^tārakāṇām akṣṇām utpāṭanaṃ bhavati//
 
-67.67ab/ mantritvaṃ sthūla^dṛśāṃ *śyāva^akṣāṇāṃ [K.śyāvākṣāṇāṃ ca]^bhavati saubhāgyam/
+67.67ab/ mantritvaṃ sthūla^dṛśāṃ \*śyāva^akṣāṇāṃ [K.śyāvākṣāṇāṃ ca]^bhavati saubhāgyam/
 
 67.67cd/ dīnā dṛg niḥsvānāṃ snigdhā vipula^artha^bhogavatām//
 
@@ -8876,7 +8859,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.77cd/ bahu^rekheṇa śata^ardhaṃ catvāriṃśac ca vakrābhiḥ//
 
-67.78ab/ *bhrū^lagnābhis triṃśad[K.trimśabhrūlagnābhir]^viṃśatikaś ca^eva vāma^vakrābhiḥ/
+67.78ab/ \*bhrū^lagnābhis triṃśad[K.trimśabhrūlagnābhir]^viṃśatikaś ca^eva vāma^vakrābhiḥ/
 
 67.78cd/ kṣudrābhiḥ sv^alpa^āyur nyūnābhiś ca^antare kalpyam//
 
@@ -8926,7 +8909,7 @@ K.58.58cd/ ekaviṣāṇo bibhran mūlakakandaṃ sunīladalakandam//]
 
 67.87c sūkṣmāṇi pañca daśana^aṅguli^parva^keśāḥ
 
-67.87d sākaṃ tvacā *kararuhā na ca[K.kararuhāś ca na] duḥkhitānām//
+67.87d sākaṃ tvacā \*kararuhā na ca[K.kararuhāś ca na] duḥkhitānām//
 
 67.88ab/ hanu^locana^bāhu^nāsikāḥ stanayor antaram atra pañcamam/
 
@@ -9146,7 +9129,7 @@ K.68.117cd/ idam adhītya naro nṛpa^sammato bhavati sarva^janasya ca vallabha�
 
 68.09d miśrās tu te sapta saha prabhedaiḥ//
 
-68.10a mālavyo *nāga^nāsaḥ sama^bhuja[K.nāganāsasamabhuja]^yugalo jānu^samprāpta^hasto
+68.10a mālavyo \*nāga^nāsaḥ sama^bhuja[K.nāganāsasamabhuja]^yugalo jānu^samprāpta^hasto
 
 68.10b māṃsaiḥ pūrṇa^aṅga^sandhiḥ sama^rucira^tanur madhya^bhāge kṛśaś ca/
 
@@ -9284,7 +9267,7 @@ K.68.117cd/ idam adhītya naro nṛpa^sammato bhavati sarva^janasya ca vallabha�
 
 68.29c bhakto guru^brāhmaṇa^devatānāṃ
 
-68.29d śata^aṅgulaḥ syāt *tu sahasra^mānaḥ[K.tulayā sahasram]//
+68.29d śata^aṅgulaḥ syāt \*tu sahasra^mānaḥ[K.tulayā sahasram]//
 
 68.30a mantra^abhicāra^kuśalaḥ kṛśa^jānu^jaṅgho
 
@@ -9324,7 +9307,7 @@ K.68.117cd/ idam adhītya naro nṛpa^sammato bhavati sarva^janasya ca vallabha�
 
 68.34c uro^aṅghri[K.anhri]^hasteṣv asi^śakti^pāśa^
 
-68.34d paraśvadha^*aṅkaḥ sa[K.aṅkaś ca] jaghanya^nāmā//
+68.34d paraśvadha^\*aṅkaḥ sa[K.aṅkaś ca] jaghanya^nāmā//
 
 68.35a kubjo nāmnā yaḥ sa śuddho hy adhastāt
 
@@ -9342,11 +9325,11 @@ K.68.117cd/ idam adhītya naro nṛpa^sammato bhavati sarva^janasya ca vallabha�
 
 68.36d kubjo +ayam uktaḥ satata^udyataś ca//
 
-68.37ab/ *maṇḍalakakṣaṇam ato[K.maṇḍalakanāmadheyo. ū.maṇḍalakalakṣaṇam ato] rucaka^anucaro +abhicāravit kuśalaḥ/
+68.37ab/ \*maṇḍalakakṣaṇam ato[K.maṇḍalakanāmadheyo. ū.maṇḍalakalakṣaṇam ato] rucaka^anucaro +abhicāravit kuśalaḥ/
 
 68.37cd/ kṛtyā^vetāla[K.vaitāla]^ādiṣu karmasu vidyāsu ca^anurataḥ//
 
-68.38ab/ vṛddha^ākāraḥ khara^*paruṣa^mūrdhajaś[K.rūkṣamūrdhajaś] ca śatru^nāśane kuśalaḥ/
+68.38ab/ vṛddha^ākāraḥ khara^\*paruṣa^mūrdhajaś[K.rūkṣamūrdhajaś] ca śatru^nāśane kuśalaḥ/
 
 68.38cd/ dvija^deva^yajña^yoga^prasakta^dhīḥ strī^jito matimān//
 
@@ -9398,7 +9381,7 @@ K.68.117cd/ idam adhītya naro nṛpa^sammato bhavati sarva^janasya ca vallabha�
 
 69.04c nābhir gabhīrā[K.gambhīrā] vipula^aṅgānāṃ
 
-69.04d pradakṣiṇa^āvarta^gatā *ca śastā[K.praśastā]//
+69.04d pradakṣiṇa^āvarta^gatā \*ca śastā[K.praśastā]//
 
 69.05a madhyaṃ striyās tri^vali^nātham aromaśaṃ ca
 
@@ -9428,7 +9411,7 @@ K.68.117cd/ idam adhītya naro nṛpa^sammato bhavati sarva^janasya ca vallabha�
 
 69.08cd/ ardhendu^saṃsthānam aromaśaṃ ca śastaṃ lalāṭaṃ na nataṃ na tuṅgam//
 
-69.09ab/ karṇa^yugmam api yukta^māṃsalaṃ śasyate mrdu *samāhitam samam[K.samaṃ samāhitam]/
+69.09ab/ karṇa^yugmam api yukta^māṃsalaṃ śasyate mrdu \*samāhitam samam[K.samaṃ samāhitam]/
 
 69.09cd/ snigdha^nīla^mṛdu^kuñcita^ekajā mūrdhajāḥ sukha^karāḥ samaṃ śiraḥ//
 
@@ -9442,7 +9425,7 @@ K.68.117cd/ idam adhītya naro nṛpa^sammato bhavati sarva^janasya ca vallabha�
 
 69.11a nigūḍha^maṇibandhanau taruṇa^padma^garbha^upamau
 
-69.11b karau nṛpati^*yoṣitas[K.yoṣitāṃ] tanu^vikṛṣṭa^parva^aṅgulī/
+69.11b karau nṛpati^\*yoṣitas[K.yoṣitāṃ] tanu^vikṛṣṭa^parva^aṅgulī/
 
 69.11c na nimnam ati na^unnataṃ kara^talaṃ su^rekhā^anvitaṃ
 
@@ -9638,7 +9621,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 71.03c kāṣṭhāt^śubhāt kāñcana^rūpya^guptād
 
-71.03d ratnaiś *ca sarvaiś[K.vicitraiś] ca hitāya rājñām//
+71.03d ratnaiś \*ca sarvaiś[K.vicitraiś] ca hitāya rājñām//
 
 71.04ab/ yaṣṭy^ātapatra^aṅkuśa^vetra^cāpa^vitāna^kunta^dhvaja^cāmarāṇām/
 
@@ -9676,7 +9659,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 72.04ab/ yuvarāja^nṛpati^patnyoḥ senāpati^daṇḍanāyakānāṃ ca/
 
-72.04cd/ daṇḍo +ardha^pañca^hastaḥ samapañca^*kṛto +ardha[K.kṛtārdha]vistāraḥ//
+72.04cd/ daṇḍo +ardha^pañca^hastaḥ samapañca^\*kṛto +ardha[K.kṛtārdha]vistāraḥ//
 
 72.05ab/ anyeṣām uṣṇaghnaṃ prasādapaṭṭair vibhūṣita^śiraskam/
 
@@ -9778,7 +9761,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 73.17a strīratna^bhogo +asti narasya yasya
 
-73.17b niḥsvo +api *sāmpraty avanīsvaro[K.svaṃ pratyavanīsvaro, K's tr. māṃ pratyava] +asau/
+73.17b niḥsvo +api \*sāmpraty avanīsvaro[K.svaṃ pratyavanīsvaro, K's tr. māṃ pratyava] +asau/
 
 73.17c rājyasya sāro +aśanam aṅganāś ca
 
@@ -9878,7 +9861,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 75.03a mākṣīkadhātu^madhu^pārada^lohacūrṇa^
 
-75.03b pathyā^śilājatu^*ghṛtāni samāni[K.viḍaṅgaghṛtāni] yo +adyāt/
+75.03b pathyā^śilājatu^\*ghṛtāni samāni[K.viḍaṅgaghṛtāni] yo +adyāt/
 
 75.03c saikāni viṃśatir ahāni jarānvito +api
 
@@ -9908,7 +9891,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 75.07b samplāvya kāmī bahuśas tilān yaḥ/
 
-75.07c suśoṣitān atti *payaḥ pibec[K.pibet payaś] ca
+75.07c suśoṣitān atti \*payaḥ pibec[K.pibet payaś] ca
 
 75.07d tasya^agrataḥ kiṃ caṭakaḥ karoti//
 
@@ -9938,11 +9921,9 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 75.12a atyamla^tikta^lavaṇāni kaṭūni vā+atti
 
-75.12b *yaḥ kṣāraśāka^bahulāni[K.kṣāraśākabahulāni] ca bhojanāni/
+75.12b \*yaḥ kṣāraśāka^bahulāni[K.kṣāraśākabahulāni] ca bhojanāni/
 
-75.12c dṛk^śukra^vīrya^rahitaḥ sa karoty anekān
-
-75.12d vyājān jarann iva yuvā +apy abalām avāpya//
+75.12c dṛk^śukra^vīrya^rahitaḥ sa karoty anekān 75.12d vyājān jarann iva yuvā +apy abalām avāpya//
 
 76 gandhayuktyadhyāyaḥ
 
@@ -9992,7 +9973,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 76.08ab/ śatapuṣpā^kundurukau pādena^ardhena nakha^turuṣkau ca/
 
-76.08cd/ malaya^priyaṅgu^*bhāgau[K's tr. bhāgo] gandho dhūpyo guḍa^nakhena//
+76.08cd/ malaya^priyaṅgu^\*bhāgau[K's tr. bhāgo] gandho dhūpyo guḍa^nakhena//
 
 76.09ab/ guggulu^bālaka[K.vālaka]^lākṣā^mustā^nakha^śarkarāḥ kramād dhūpaḥ/
 
@@ -10020,7 +10001,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 76.13ab/ ghana^bālaka^śaileyaka^karpūra^uśīra^nāgapuṣpāṇi/
 
-76.13cd/ vyāghranakha^spṛkkā^aguru^*damanaka[U.madanaka]^nakha^tagara^dhānyāni//
+76.13cd/ vyāghranakha^spṛkkā^aguru^\*damanaka[U.madanaka]^nakha^tagara^dhānyāni//
 
 76.14ab/ karpūra[k's tr. karcūra]^cola[K.cora]^malayaiḥ svecchāparivartitaiś caturbhir ataḥ/
 
@@ -10070,7 +10051,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 76.24cd/ sapta^ṛtu^veda^candrair malaya^nakha^śrīka^kundurukāḥ//
 
-76.25ab/ ṣoḍaśake kacchapuṭe yathā tathā *miśrite caturdravye[K.miśritaiś caturdravyaiḥ]/
+76.25ab/ ṣoḍaśake kacchapuṭe yathā tathā \*miśrite caturdravye[K.miśritaiś caturdravyaiḥ]/
 
 76.25cd/ ye +atra^aṣṭādaśa bhāgās te +asmin gandhādayo yogāḥ//
 
@@ -10086,7 +10067,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 76.28cd/ śrī^sarja^rasa^viyuktaiḥ snānāni sabālaka[K.savālaka]tvagbhiḥ//
 
-76.29ab/ rodhra^uśīra^nata^aguru^*mustā^patra[K.mustā]^priyaṅgu^vana^pathyāḥ/
+76.29ab/ rodhra^uśīra^nata^aguru^\*mustā^patra[K.mustā]^priyaṅgu^vana^pathyāḥ/
 
 76.29cd/ navakoṣṭhāt kacchapuṭād dravyatritayaṃ samuddhṛtya//
 
@@ -10156,9 +10137,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 77.03b nābhī^bhuja^stana^vibhūṣaṇa^darśanāni/
 
-77.03c vastra^abhisaṃyamana^keśa^vimokṣaṇāni
-
-77.03d bhrūkṣepa^kampita^kaṭākṣa^nirīkṣaṇāni//
+77.03c vastra^abhisaṃyamana^keśa^vimokṣaṇāni 77.03d bhrūkṣepa^kampita^kaṭākṣa^nirīkṣaṇāni//
 
 77.04a uccaiḥ ṣṭhīvanam utkaṭa^prahasitaṃ śayyā^āsana^utsarpaṇaṃ
 
@@ -10264,7 +10243,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 77.20cd/ tat puruṣa^samprayogād avicāraṃ garbhatāṃ yāti//
 
-77.21ab/ na dinatrayaṃ niṣevyaṃ[K.niṣevet] snānaṃ mālya^anulepanaṃ *strībhiḥ[K.ca strī]/
+77.21ab/ na dinatrayaṃ niṣevyaṃ[K.niṣevet] snānaṃ mālya^anulepanaṃ \*strībhiḥ[K.ca strī]/
 
 77.21cd/ snāyāc caturtha^divase śāstra^uktena^upadeśena//
 
@@ -10310,7 +10289,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 78.03cd/ caitya^śmaśāna^pathija^ūrdhvaśuṣka^vallī^nibaddhāś ca//
 
-78.04ab/ kaṇṭakino *ye ca[K.vā ye] syur mahānadī^saṅgama^udbhavā ye ca/
+78.04ab/ kaṇṭakino \*ye ca[K.vā ye] syur mahānadī^saṅgama^udbhavā ye ca/
 
 78.04cd/ surabhavanajāś ca na śubhā ye ca^apara^yāmya^dik^patitāḥ//
 
@@ -10356,7 +10335,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 78.15ab/ anyena samāyuktā na tindukī śiṃśapā ca śubhaphaladā/
 
-78.15cd/ na *śrīparṇena[K.śrīparṇī na] ca devadāruvṛkṣo na ca^apy asanaḥ//
+78.15cd/ na \*śrīparṇena[K.śrīparṇī na] ca devadāruvṛkṣo na ca^apy asanaḥ//
 
 78.16ab/ śubhadau tu śāla^śākau[K.śākaśālau] parasparaṃ saṃyutau pṛthak ca^eva/
 
@@ -10378,7 +10357,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 78.20cd/ adhikam anūpacarāṇāṃ nyūnaṃ giricāriṇāṃ kiñ cit//
 
-78.21ab/ *śrīvṛkṣa[K.śrīvatsa]^vardhamāna^cchatra^dhvaja^cāmara^anurūpeṣu/
+78.21ab/ \*śrīvṛkṣa[K.śrīvatsa]^vardhamāna^cchatra^dhvaja^cāmara^anurūpeṣu/
 
 78.21cd/ chede dṛṣṭeṣv ārogya[K.arogya]^vijaya^dhana^vṛddhi^saukhyāni//
 
@@ -10389,7 +10368,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 78.23ab/ strīrūpe dhananāśo[K.svavināśo] bhṛṅgāre +abhyutthite suta^utpattiḥ/  
 78.23cd/ kumbhena nidhiprāptir yātrāvighnaṃ ca daṇḍena//
 
-78.24ab/ kṛkalāsa^kapi^bhujaṅgeṣv asubhikṣa^vyādhayo ripu^*vaśitvam[K.vaśatvam]/
+78.24ab/ kṛkalāsa^kapi^bhujaṅgeṣv asubhikṣa^vyādhayo ripu^\*vaśitvam[K.vaśatvam]/
 
 78.24cd/ gṛdhra^ulūka^dhvāṅkṣa^śyena^ākāreṣu janamarakaḥ//
 
@@ -10475,7 +10454,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 79.05cd/ brahmamaṇi^jyotīrasa^sasyaka^muktā^pravālāni//
 
-79.06ab/ veṇā^taṭe viśuddhaṃ śirīṣakusuma*prabhaṃ[K.upamaṃ] ca kauśalakam/
+79.06ab/ veṇā^taṭe viśuddhaṃ śirīṣakusuma\*prabhaṃ[K.upamaṃ] ca kauśalakam/
 
 79.06cd/ saurāṣṭrakam ātāmraṃ kṛṣṇaṃ saurpārakaṃ vajram//
 
@@ -10551,7 +10530,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 80.05ab/ jyotiṣmatyaḥ[K.mantaḥ] śubhrā guravo +atimahāguṇāś ca pāraśavāḥ/
 
-80.05cd/ laghu jarjaraṃ dadhinibhaṃ *bṛhad dvisaṃsthānam[K.bṛhadvisaṃsthānam] api haimam//
+80.05cd/ laghu jarjaraṃ dadhinibhaṃ \*bṛhad dvisaṃsthānam[K.bṛhadvisaṃsthānam] api haimam//
 
 80.06ab/ viṣamam kṛṣṇa^śvetaṃ[K.kṛṣṇam śvetam] laghu kauberaṃ pramāṇa^tejovat/
 
@@ -10583,7 +10562,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 80.13ab/ paladaśabhāgo dharaṇaṃ tad yadi muktās trayodaśa surūpāḥ/
 
-80.13cd/ *triśatī[U.triṃśatī] sapañcaviṃśā rūpakasaṅkhyā kṛtaṃ mūlyam//
+80.13cd/ \*triśatī[U.triṃśatī] sapañcaviṃśā rūpakasaṅkhyā kṛtaṃ mūlyam//
 
 80.14ab/ ṣoḍaśakasya dviśatī viṃśatirūpasya saptatiḥ saśatā/
 
@@ -10645,7 +10624,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 80.28cd/ śaṅkha^udbhavaṃ śaśinibhaṃ vṛttaṃ bhrājiṣṇu ruciraṃ ca//
 
-80.29ab/ śaṅkha^timi^veṇu^vāraṇa^varāha^bhujaga^abhrajāny *avaidyāni[K.avaidhyāni ū.avedyāni]/
+80.29ab/ śaṅkha^timi^veṇu^vāraṇa^varāha^bhujaga^abhrajāny \*avaidyāni[K.avaidhyāni ū.avedyāni]/
 
 80.29cd/ amitaguṇatvāc ca^eṣām arghaḥ śāstre na nirdiṣṭaḥ//
 
@@ -10803,7 +10782,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 84.06a nīpe[K.nimbe] +arthāptiḥ karavīre +annalabdhir
 
-84.06b bhāṇḍīre syād *annam evaṃ[K.idam eva] prabhūtam/
+84.06b bhāṇḍīre syād \*annam evaṃ[K.idam eva] prabhūtam/
 
 84.06c śamyāṃ śatrūn apahanty arjune ca
 
@@ -10827,8 +10806,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 84.09a abhimukha^patitaṃ praśānta^dik^sthaṃ
 
-84.09b śubham atiśobhanam ūrdhvasaṃsthitaṃ yat/  
-84.09c aśubhakaram ato +anyathā pradiṣṭaṃ
+84.09b śubham atiśobhanam ūrdhvasaṃsthitaṃ yat/ 84.09c aśubhakaram ato +anyathā pradiṣṭaṃ
 
 84.09d sthita^patitaṃ ca karoti mṛṣṭam annam//
 
@@ -10904,7 +10882,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.18ab/ svakāle giri^toya^sthā balino dyuniśācarāḥ/
 
-85.18cd/ klība^strī^*puruṣā jñeyā[K.puruśāś ca eṣāṃ] balinaḥ syur yathottaram//
+85.18cd/ klība^strī^\*puruṣā jñeyā[K.puruśāś ca eṣāṃ] balinaḥ syur yathottaram//
 
 85.19ab/ java^jāti^bala^sthāna^harṣa^sattva^svara^anvitāḥ/
 
@@ -10934,7 +10912,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.25cd/ āpaga^antaritā mattā na grāhyāḥ śakunāḥ kva cit//
 
-85.26ab/ rohita^aśva^aja^*vāleyāḥ kuraṅga[K.vāleyakuraṅga]^uṣṭra^mṛgāḥ śaśaḥ/
+85.26ab/ rohita^aśva^aja^\*vāleyāḥ kuraṅga[K.vāleyakuraṅga]^uṣṭra^mṛgāḥ śaśaḥ/
 
 85.26cd/ niṣphalāḥ śiśire jñeyā vasante kāka^kokilau//
 
@@ -10964,7 +10942,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.33ab/ vaiṣṇavaś carakaś ca^eva vājināṃ rakṣaṇe rataḥ/
 
-85.33cd/ *dvātriṃśad evaṃ[K.evaṃ dvātriṃśato] bhedāḥ syuḥ pūrvadigbhiḥ saha^uditāḥ//
+85.33cd/ \*dvātriṃśad evaṃ[K.evaṃ dvātriṃśato] bhedāḥ syuḥ pūrvadigbhiḥ saha^uditāḥ//
 
 85.34ab/ rājā kumāro netā ca dūtaḥ śreṣṭhī caro dvijaḥ/
 
@@ -10982,7 +10960,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.37cd/ sūkarī parapuṣṭā ca punnāmānaś ca vāmataḥ//
 
-85.38ab/ strīsaṃjñā bhāsa^bhaṣaka^kapi^śrīkarṇa^*dhikkarāḥ[K.chikkarāḥ]/
+85.38ab/ strīsaṃjñā bhāsa^bhaṣaka^kapi^śrīkarṇa^\*dhikkarāḥ[K.chikkarāḥ]/
 
 85.38cd/ śikhi^śrīkaṇṭha^pippīka^ruru^śyenāś ca dakṣiṇāḥ//
 
@@ -11000,7 +10978,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.42ab/ jāhaka^ahi^śaśa^kroḍa^godhānāṃ kīrtanaṃ śubham/
 
-85.42cd/ *rutaṃ sandarśanaṃ[K.ratasandarśanaṃ] na^iṣṭaṃ pratīpaṃ vānara^ṛkṣayoḥ//
+85.42cd/ \*rutaṃ sandarśanaṃ[K.ratasandarśanaṃ] na^iṣṭaṃ pratīpaṃ vānara^ṛkṣayoḥ//
 
 85.43ab/ ojāḥ pradakṣiṇaṃ śastā mṛgāḥ sanakula^aṇḍajāḥ/  
 85.43cd/ cāṣaḥ sanakulo vāmo bhṛgur āha^aparāhṇataḥ//
@@ -11031,7 +11009,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.50ab/ nṛpa^sandarśane grāhyaḥ praveśe +api prayāṇavat/
 
-85.50cd/ giry^araṇya^*praveśeṣu[K.praveśe ca] nadīnāṃ ca^avagāhane//
+85.50cd/ giry^araṇya^\*praveśeṣu[K.praveśe ca] nadīnāṃ ca^avagāhane//
 
 85.51ab/ vāma^dakṣiṇagau śastau yau tu tāv agra^pṛṣṭhagau/
 
@@ -11091,7 +11069,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.65ab/ sarve durbhikṣa^kartāraḥ svajātipiśita^aśinaḥ[K.aśanāḥ]//
 
-85.65cd/ sarpa^mūṣaka^mārjāra^*pṛthuloma[K.pṛthuroma]^vivarjitāḥ//
+85.65cd/ sarpa^mūṣaka^mārjāra^\*pṛthuloma[K.pṛthuroma]^vivarjitāḥ//
 
 85.66ab/ parayoniṣu gacchanto maithunaṃ deśanāśanāḥ/
 
@@ -11099,7 +11077,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.67ab/ bandha^ghāta^bhayāni syuḥ pāda^ūrū^mastaka^antigaiḥ/
 
-85.67cd/ śaṣpa^apaḥ[K.apaśaṣpa]^piśita^anna^adair *doṣa^varṣa^kṣaya[K.varṣamoṣakṣata ū.doṣavarṣakṣata]^grahāḥ//
+85.67cd/ śaṣpa^apaḥ[K.apaśaṣpa]^piśita^anna^adair \*doṣa^varṣa^kṣaya[K.varṣamoṣakṣata ū.doṣavarṣakṣata]^grahāḥ//
 
 85.68ab/ krūra^ugra^doṣa^duṣṭaiś ca pradhāna^nṛpa^vṛttakaiḥ/
 
@@ -11129,7 +11107,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 85.74cd/ eka^tri^pañca^saptāhāt pūrva^ādyāsv antarāsu ca//
 
-85.75ab/ surapati^hutavaha^yama^nirṛti^varuṇa^pavana^indu^saṅkarāḥ *kramaśaḥ[K.omitted]/
+85.75ab/ surapati^hutavaha^yama^nirṛti^varuṇa^pavana^indu^saṅkarāḥ \*kramaśaḥ[K.omitted]/
 
 85.75cd/ prācyādyānāṃ patayo diśaḥ pumāṃso +aṅganā vidiśaḥ//
 
@@ -11225,7 +11203,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 86.15ab/ veśyā^vaṭu^dāsa^samāgamaḥ pare śukla[K.śuṣka]^puṣpa^phala^labdhiḥ/
 
-86.15cd/ *ata ūrdhvaṃ[K.ataḥ paraṃ] citrakarasya darśanaṃ citra^vastra^āptiḥ[K.vastrasamprāptiḥ]//
+86.15cd/ \*ata ūrdhvaṃ[K.ataḥ paraṃ] citrakarasya darśanaṃ citra^vastra^āptiḥ[K.vastrasamprāptiḥ]//
 
 86.16ab/ aiśānyāṃ devalaka^upasaṅgamo dhānya^ratna^paśu^labdhiḥ/
 
@@ -11235,7 +11213,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 86.17cd/ hasty^upajīvi^samājaś ca^asmād dhana^hasti^labdhiś ca//
 
-86.18ab/ dvātriṃśat^pravibhaktaṃ dikcakraṃ *vāstuvat sanemy uktam[K.vāstubandhane apy uktam]/
+86.18ab/ dvātriṃśat^pravibhaktaṃ dikcakraṃ \*vāstuvat sanemy uktam[K.vāstubandhane apy uktam]/
 
 86.18cd/ ara^nābhi^sthair antaḥ phalāni navadhā vikalpyāni//
 
@@ -11263,7 +11241,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 86.24cd/ tilaka^kusumasya labdhiḥ sanāga^punnāga^kusumasya//
 
-86.25ab/ kauberyāṃ diśi *yo +aras tatrastho[K.śakunaḥ śāntāyāṃ] vitta^lābham ākhyāti/
+86.25ab/ kauberyāṃ diśi \*yo +aras tatrastho[K.śakunaḥ śāntāyāṃ] vitta^lābham ākhyāti/
 
 86.25cd/ bhāgavatena samāgamanam[K.ū.samāgamam] ācaṣṭe pīta^vastraiś ca//
 
@@ -11311,7 +11289,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 86.36cd/ vṛṣṭibhayaṃ vāruṇye śva^taskarāṇāṃ bhayaṃ parataḥ//
 
-86.37ab/ vāyu^grasta^vināśaḥ pare pare śastra^pusta^*vārtānām[K.vārttānām]/
+86.37ab/ vāyu^grasta^vināśaḥ pare pare śastra^pusta^\*vārtānām[K.vārttānām]/
 
 86.37cd/ koṇe pustakanāśaḥ pare viṣa^stena^vāyu^bhayam//
 
@@ -11337,7 +11315,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 86.43ab/ śastra^anala^prakopa^āgneye vāji^maraṇa^śilpi^bhayam/
 
-86.43cd/ yāmye dharma^*vināśo +apare[K.vināśaḥ pare] +agny^avaskanda^cokṣa^vadhāḥ//
+86.43cd/ yāmye dharma^\*vināśo +apare[K.vināśaḥ pare] +agny^avaskanda^cokṣa^vadhāḥ//
 
 86.44ab/ apare tu karmiṇāṃ bhayam atha koṇe ca^anile khara^uṣṭra^vadhaḥ/
 
@@ -11355,15 +11333,13 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 87.01c bhāradvāja^kulālakukkuṭa^kharā hārīta^gṛdhrau kapiḥ
 
-87.01d pheṇṭaḥ kukkuṭa^pūrṇakūṭa^*caṭakāḥ proktā[K.caṭakāś ca uktā] divāsañcarāḥ//
+87.01d pheṇṭaḥ kukkuṭa^pūrṇakūṭa^\*caṭakāḥ proktā[K.caṭakāś ca uktā] divāsañcarāḥ//
 
 87.02a lomāśikā piṅgala^cchippikā^ākhyau
 
 87.02b valgulī^ulūkau śaśakaś ca rātrau/
 
-87.02c sarve svakāla^utkrama^cāriṇaḥ syur
-
-87.02d deśasya nāśāya nṛpa^antadā vā//
+87.02c sarve svakāla^utkrama^cāriṇaḥ syur 87.02d deśasya nāśāya nṛpa^antadā vā//
 
 87.03a haya^nara^bhujaga^uṣṭra^dvīpi^siṃha^ṛkṣa^godhā
 
@@ -11381,7 +11357,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 87.05cd/ chucchundarī nṛpa^sutā vāleyo gardabhaḥ proktaḥ//
 
-87.06ab/ srotas^*taḍāgabhedya[K.taḍāgabhedyeka]^ekaputrakaḥ kalahakārikā ca ralā/
+87.06ab/ srotas^\*taḍāgabhedya[K.taḍāgabhedyeka]^ekaputrakaḥ kalahakārikā ca ralā/
 
 87.06cd/ bhṛṅgāravac ca viruvati[K.vāśati] niśi bhūmau dvy^aṅgula^śarīrā//
 
@@ -11513,9 +11489,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 87.28b proktam iṣṭaphaladaṃ hi vāmataḥ/
 
-87.28c vāmataś ca yadi dakṣiṇaṃ vrajet
-
-87.28d kārya^siddhim acireṇa yacchati//
+87.28c vāmataś ca yadi dakṣiṇaṃ vrajet 87.28d kārya^siddhim acireṇa yacchati//
 
 87.29a cikciki^vāśitam eva tu kṛtvā
 
@@ -11537,7 +11511,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 87.32b oṃ^kāra^śabdena hitaṃ ca yātuḥ/
 
-87.32c *ato +aparaṃ[K.ataḥ paraṃ] gardabha^nāditaṃ yat
+87.32c \*ato +aparaṃ[K.ataḥ paraṃ] gardabha^nāditaṃ yat
 
 87.32d sarva^āśrayaṃ tat pravadanti dīptam//
 
@@ -11625,7 +11599,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 87.45d kucākucā^ity evam udāhṛte vā//
 
-87.46a avāk^pradāne *+api hita[K.vihita]^artha^siddhiḥ
+87.46a avāk^pradāne \*+api hita[K.vihita]^artha^siddhiḥ
 
 87.46b pūrva^ukta^dikcakra^phalair ato +anyat/
 
@@ -11705,7 +11679,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 88.08c roga^pradaḥ syād atha mandira^antar^
 
-88.08d bahir^mukho *vakti ca[K.śaṃsati] bandhakīṃ tām//
+88.08d bahir^mukho \*vakti ca[K.śaṃsati] bandhakīṃ tām//
 
 88.09ab/ kuḍyam utkirati veśmano yadā tatra khānaka^bhayaṃ bhavet tadā/
 
@@ -11743,15 +11717,13 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 88.13d māṃsa^asthīni ca[K.vā ca] śīghram agnikopaḥ//
 
-88.14a grāme bhaṣitvā ca bahiḥ śmaśāne
-
-88.14b bhaṣanti ced uttama^puṃ^vināśaḥ/
+88.14a grāme bhaṣitvā ca bahiḥ śmaśāne 88.14b bhaṣanti ced uttama^puṃ^vināśaḥ/
 
 88.14c yiyāsataś ca^abhimukho virauti
 
 88.14d yadā tadā śvā niruṇaddhi yātrām//
 
-88.15a ukāra^*varṇe virute[K.varṇena rute] +artha^siddhir
+88.15a ukāra^\*varṇe virute[K.varṇena rute] +artha^siddhir
 
 88.15b okāra^varṇena ca vāma^pārśve/
 
@@ -11759,7 +11731,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 88.15d niṣedhakṛt sarvarutaiś ca paścāt//
 
-88.16a *khaṃkha^iti[K.saṅkheti] ca^uccaiś ca muhurmuhur ye
+88.16a \*khaṃkha^iti[K.saṅkheti] ca^uccaiś ca muhurmuhur ye
 
 88.16b ruvanti daṇḍair iva tāḍyamānāḥ/
 
@@ -11771,7 +11743,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 88.17b tadā^aśanaṃ mṛṣṭam[K.miṣṭam] uśanti tadvidaḥ/
 
-88.17c yadā^ānanaṃ *leḍhi punar[K.ca avalihen] na sṛkviṇī
+88.17c yadā^ānanaṃ \*leḍhi punar[K.ca avalihen] na sṛkviṇī
 
 88.17d pravṛtta^bhojye +api tadā^anna^vighna^kṛt//
 
@@ -11853,7 +11825,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 89.11cd/ rāvāt trāsaṃ ca janayet sā śivā na śiva^pradā//
 
-89.12ab/ maunaṃ gatā pratirute nara^dvirada^*vājibhiḥ[K.vājinām]/
+89.12ab/ maunaṃ gatā pratirute nara^dvirada^\*vājibhiḥ[K.vājinām]/
 
 89.12cd/ yā śivā sā śivaṃ sainye pure vā samprayacchati//
 
@@ -11861,7 +11833,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 89.13cd/ mṛti^bandha^nivedinī phiphe[K.phipha] hūhū ca^ātmahitā śivā svare//
 
-89.14a śāntā tv a^varṇāt *param ā^ruvantī[K.pavanau ruvantī]
+89.14a śāntā tv a^varṇāt \*param ā^ruvantī[K.pavanau ruvantī]
 
 89.14b ṭāṭām udīrṇām iti vāśyamānā/
 
@@ -11893,7 +11865,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 90.02c dvābhyām api pratyanuvāśitās te
 
-90.02d vandi^*grahāyai ca[K.grahāyaiva] mṛgā ruvanti[K.bhavanti]//
+90.02d vandi^\*grahāyai ca[K.grahāyaiva] mṛgā ruvanti[K.bhavanti]//
 
 90.03a vanye sattve dvāra^saṃsthe purasya
 
@@ -11927,7 +11899,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 92 aśveṅgitādhyāyaḥ
 
-92.01a utsargān na śubhadam *āsanāt parasthaṃ[K.ū.āsanāparasthaṃ]
+92.01a utsargān na śubhadam \*āsanāt parasthaṃ[K.ū.āsanāparasthaṃ]
 
 92.01b vāme ca jvalanam ato +aparaṃ praśastam/
 
@@ -11947,13 +11919,13 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 92.03b bandhāya pāda^jvalanaṃ pradiṣṭam/
 
-92.03c lalāṭa^vakṣo *+akṣi^bhuje ca[K.akṣibhujeṣu] dhūmaḥ
+92.03c lalāṭa^vakṣo \*+akṣi^bhuje ca[K.akṣibhujeṣu] dhūmaḥ
 
 92.03d parābhavāya jvalanaṃ jayāya//
 
 92.04a nāsāpuṭa^protha^śiro +aśrupāta^
 
-92.04b *netre ca[K.netreṣu] rātrau jvalanaṃ jayāya/
+92.04b \*netre ca[K.netreṣu] rātrau jvalanaṃ jayāya/
 
 92.04c palāśa^tāmra^asita^karburāṇāṃ
 
@@ -12057,7 +12029,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 93.04cd/ kumbhena nidhi^prāptir yātrā^vighnaṃ ca daṇḍena//
 
-93.05ab/ kṛkalāsa^kapi^bhujaṅgeṣv asubhikṣa^vyādhayo ripu^*vaśitvam[K.vaśatvam]/
+93.05ab/ kṛkalāsa^kapi^bhujaṅgeṣv asubhikṣa^vyādhayo ripu^\*vaśitvam[K.vaśatvam]/
 
 93.05cd/ gṛdhra^ulūka^dhvāṅkṣa^śyena^ākāreṣu janamarakaḥ//
 
@@ -12073,9 +12045,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 93.08b deva^daitya^manujāḥ kramāt tataḥ/
 
-93.08c sphīta^madhya^paripelavaṃ phalaṃ
-
-93.08d śīghra^madhya^cirakāla^sambhavam//
+93.08c sphīta^madhya^paripelavaṃ phalaṃ 93.08d śīghra^madhya^cirakāla^sambhavam//
 
 93.09ab/ danta^bhaṅga^phalam atra dakṣiṇe bhūpa^deśa^bala^vidrava^pradam/
 
@@ -12095,7 +12065,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 93.12c druta^mukulita^dṛṣṭiḥ svapna^śīlo vilomo
 
-93.12d bhayakṛd ahita^bhakṣī naikaśo *+asṛk^śakṛt^kṛt[K.+asṛk chakṛt ca]//
+93.12d bhayakṛd ahita^bhakṣī naikaśo \*+asṛk^śakṛt^kṛt[K.+asṛk chakṛt ca]//
 
 93.13a valmīka^sthāṇu^gulma^kṣupa^taru^mathanaḥ sva^icchayā hṛṣṭa^dṛṣṭir
 
@@ -12129,7 +12099,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 94.04ab/ śikhi^diśi maṇḍala^vṛṣṭir nairṛtyāṃ śāradasya niṣpattiḥ/
 
-94.04cd/ pariśeṣayoḥ subhikṣaṃ mūṣaka^*sampac ca[K.sampat tu] vāyavye//
+94.04cd/ pariśeṣayoḥ subhikṣaṃ mūṣaka^\*sampac ca[K.sampat tu] vāyavye//
 
 94.05ab/ śara^darbha^gulma^vallī^dhānya^prāsāda^geha^nimneṣu/
 
@@ -12161,7 +12131,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 94.12ab/ bhasma^asthi^keśa^patrāṇi vinyasan pati^vadhāya śayyāyām/
 
-94.12cd/ maṇi^kusuma^ādy^avahanane[K.avahanena] sutasya *janmāpyathā^aṅganāyāś[K.janmāṅganāyāś ca][U.janma^anyathā^aṅganāyāś] ca//
+94.12cd/ maṇi^kusuma^ādy^avahanane[K.avahanena] sutasya \*janmāpyathā^aṅganāyāś[K.janmāṅganāyāś ca][U.janma^anyathā^aṅganāyāś] ca//
 
 94.13ab/ pūrṇānane +artha^lābhaḥ sikatā^dhānya^ārdramṛt^kusuma^pūrvaiḥ/
 
@@ -12173,7 +12143,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 94.15ab/ yad dravyam upanayet tasya labdhir apaharati cet praṇāśaḥ syāt/
 
-94.15cd/ pīta^dravyaiḥ[K.pītadravye] kanakaṃ vastraṃ *kārpāsikaiḥ sitaiḥ[K.kārpāsike site] rūpyam//
+94.15cd/ pīta^dravyaiḥ[K.pītadravye] kanakaṃ vastraṃ \*kārpāsikaiḥ sitaiḥ[K.kārpāsike site] rūpyam//
 
 94.16ab/ sakṣīra^arjuna^vañjula^kūladvaya^pulina^gā ruvantaś ca/
 
@@ -12229,7 +12199,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 94.29ab/ dakṣiṇa^virutaṃ kṛtvā vāme viruyād yathā^īpsita^avāptiḥ/
 
-94.29cd/ prativāśya puro yāyād drutam *atyarthāgamo bhavati[K.agre +arthāgamo +atimahān]//
+94.29cd/ prativāśya puro yāyād drutam \*atyarthāgamo bhavati[K.agre +arthāgamo +atimahān]//
 
 94.30ab/ prativāśya pṛṣṭḥato dakṣiṇena yāyād drutaṃ kṣataja^kārī[K.kṣatajakartā]/
 
@@ -12277,7 +12247,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 94.41ab/ sitakusuma^aśuci^māṃsa^ānane +artha^siddhir yathā^īpsitā yātuḥ/
 
-94.41cd/ *pakṣau dhunvann[K.dhunvan pakṣāv] ūrdhva^ānane ca vighnaṃ muhuḥ kvaṇati//
+94.41cd/ \*pakṣau dhunvann[K.dhunvan pakṣāv] ūrdhva^ānane ca vighnaṃ muhuḥ kvaṇati//
 
 94.42ab/ yadi śṛṅkhalāṃ varatrāṃ vallīṃ vā^ādāya vāśate bandhaḥ/
 
@@ -12357,13 +12327,13 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 94.58c madhu bhavana^nilīnaṃ tat karoty āśu śūnyaṃ
 
-94.58d maraṇam api *ca nīlā[K.nilīnā] makṣikā mūrdhni līnā//
+94.58d maraṇam api \*ca nīlā[K.nilīnā] makṣikā mūrdhni līnā//
 
 94.59a vinikṣipantyaḥ salile +aṇḍakāni
 
 94.59b pipīlikā vṛṣṭi^nirodham āhuḥ/
 
-94.59c *taruṃ sthalaṃ[K.tarusthalaṃ, K's tr.taruṃ sthalaṃ] vā^api nayanti nimnād
+94.59c \*taruṃ sthalaṃ[K.tarusthalaṃ, K's tr.taruṃ sthalaṃ] vā^api nayanti nimnād
 
 94.59d yadā tadā tāḥ kathayanti vṛṣṭim//
 
@@ -12433,9 +12403,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 95.06d niṣpatra^vallīṣu ca doṣakṛt[K.moṣakṛt] syāt//
 
-95.07a grāmyaḥ pradīptaḥ svara^ceṣṭitābhyām
-
-95.07b ugro ruvan kaṇṭakini sthitaś ca/
+95.07a grāmyaḥ pradīptaḥ svara^ceṣṭitābhyām 95.07b ugro ruvan kaṇṭakini sthitaś ca/
 
 95.07c bhauma^ṛkṣalagne yadi nairṛtīṃ ca
 
@@ -12547,7 +12515,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 95.ṝ8c nabho^baleṣu^ūrdhvam adho +ambujeṣu
 
-95.ṝ8d jñeyo *visargas tu bala[U.visargo^astabala]^anviteṣu//
+95.ṝ8d jñeyo \*visargas tu bala[U.visargo^astabala]^anviteṣu//
 
 95.ṝ9a śīrṣa^udayeṣu^ūrdhvam uśanti mātrām
 
@@ -12647,8 +12615,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 95.ṝ21a lagne bakāro hibuke jakāra
 
-95.ṝ21b īkāram aste +ambarage gakāraḥ/  
-95.ṝ21c vṛṣe thakāro hibuke ṭakāraḥ
+95.ṝ21b īkāram aste +ambarage gakāraḥ/ 95.ṝ21c vṛṣe thakāro hibuke ṭakāraḥ
 
 95.ṝ21d kīṭe ḍakāro nṛghaṭe dakāraḥ//
 
@@ -12903,7 +12870,7 @@ K.71.13cd/ teṣu guṇai rahiteṣv api bhoktuṃ nūtanam ambaramiṣṭaphala
 
 97.13b abhyakta^bhukta^raṇakāla^nirāsanānām/
 
-97.13c sandhyā^*niśā^śani^kuja^arka^tithau[K.niśoḥ kujayamārkadine] ca rikte
+97.13c sandhyā^\*niśā^śani^kuja^arka^tithau[K.niśoḥ kujayamārkadine] ca rikte
 
 97.13d kṣauraṃ hitaṃ na navame +ahni na ca^api viṣṭyām//
 
@@ -13011,7 +12978,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 100.02ab/ bahubhuk paradāraratas tejasvī kṛttikāsu vikhyātaḥ/
 
-100.02cd/ rohiṇyāṃ satya^śuciḥ priyaṃvadaḥ *sthiraḥ svarūpaś ca[K.sthirasurūpaś ca]//
+100.02cd/ rohiṇyāṃ satya^śuciḥ priyaṃvadaḥ \*sthiraḥ svarūpaś ca[K.sthirasurūpaś ca]//
 
 100.03ab/ capalaś caturo bhīruḥ paṭur utsāhī dhanī mṛge bhogī/
 
@@ -13069,7 +13036,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 101.02ab/ mṛgaśiro +ardhaṃ raudraṃ punarvasor[K.punarvasor ca] aṃśakatrayaṃ mithunaḥ[K.mithunam]/
 
-101.02cd/ pādaś ca *punarvasutas tiṣyaḥ śleṣā[K.punarvasoḥ satiṣyo +aśleṣā] ca karkaṭakaḥ//
+101.02cd/ pādaś ca \*punarvasutas tiṣyaḥ śleṣā[K.punarvasoḥ satiṣyo +aśleṣā] ca karkaṭakaḥ//
 
 101.03ab/ siṃho +atha maghā pūrvā ca phalgunī pāda uttarāyāś ca/
 
@@ -13131,7 +13098,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 102.05c rāhur dadāti maraṇaṃ śanir ugrarogaṃ
 
-102.05d kanyā^*vināśam[K.prasūtim] acirāt kurute śaśāṅkaḥ//
+102.05d kanyā^\*vināśam[K.prasūtim] acirāt kurute śaśāṅkaḥ//
 
 102.06a ṣaṣṭha^āśritāḥ śani^divākara^rāhu^jīvāḥ
 
@@ -13205,7 +13172,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.02ab/ prāyeṇa gocaro vyavahāryo +atas tatphalāni vakṣyāmi/
 
-103.02cd/ nānāvṛttair āryā[K.tanno] mukhacapalatvaṃ *kṣamadhvaṃ naḥ [K.kṣamantv āryāḥ]//
+103.02cd/ nānāvṛttair āryā[K.tanno] mukhacapalatvaṃ \*kṣamadhvaṃ naḥ [K.kṣamantv āryāḥ]//
 
 103.03ab/ māṇḍavya^giraṃ śrutvā na madīyā rocate +atha vā naivam/
 
@@ -13223,7 +13190,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.05b vitta^bhraṃśaṃ dvitīye diśati ca na sukhaṃ vañcanāṃ dṛgrujaṃ ca/
 
-103.05c sthānaprāptiṃ tṛtīye *dhana^nicaya^mudā kalya^kṛc[K.dhananicayamudākalyakṛc] ca^ari^hartā[K.hantā]
+103.05c sthānaprāptiṃ tṛtīye \*dhana^nicaya^mudā kalya^kṛc[K.dhananicayamudākalyakṛc] ca^ari^hartā[K.hantā]
 
 103.05d rogān datte[K.dhatte] caturthe janayati ca muhuḥ sragdharā^bhoga^vighnam//
 
@@ -13261,7 +13228,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.10a navama^gṛhago bandha^udvega^śrama^udararogakṛd
 
-103.10b daśama^bhavane ca ājñā^karma^prasiddhi^karaḥ *śaśī[K.omitted]/
+103.10b daśama^bhavane ca ājñā^karma^prasiddhi^karaḥ \*śaśī[K.omitted]/
 
 103.10c upacaya^suhṛtsaṃyoga^arthapramodam upāntyago
 
@@ -13269,7 +13236,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.11ab/ kuje +abhighātaḥ prathame dvitīye narendrapīḍā kalahāridoṣaiḥ/
 
-103.11cd/ bhṛśaṃ ca pitta^anala^*caura^rogair[K.rogacaurair] upendravajra^pratimo +api yaḥ syāt//
+103.11cd/ bhṛśaṃ ca pitta^anala^\*caura^rogair[K.rogacaurair] upendravajra^pratimo +api yaḥ syāt//
 
 103.12a tṛtīyagaś caura^kumārakebhyo
 
@@ -13291,7 +13258,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.14d śirasi kaper iva mālatī yathā[K.kṛtā]//
 
-103.15ab/ ripu^bhaya^kalahair vivarjitaḥ sakanaka^vidruma^tāmra^*kāmagaḥ[K.kāgamaḥ ū.cāgama]/
+103.15ab/ ripu^bhaya^kalahair vivarjitaḥ sakanaka^vidruma^tāmra^\*kāmagaḥ[K.kāgamaḥ ū.cāgama]/
 
 103.15cd/ ripubhavana^gate mahīsute kim aparavaktra^vikāram īkṣate//
 
@@ -13321,7 +13288,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.20ab/ paribhavo dhanagate dhanalabdhiḥ sahajage śaśisute hṛdaya^āptiḥ[K.ū.suhṛdāptiḥ]/
 
-103.20cd/ nṛpati^śatru^bhaya^śaṅkita^*cito[K.citto] drutapadaṃ vrajati duścaritaiḥ svaiḥ//
+103.20cd/ nṛpati^śatru^bhaya^śaṅkita^\*cito[K.citto] drutapadaṃ vrajati duścaritaiḥ svaiḥ//
 
 103.21a caturthage svajana^kuṭumba^vṛddhayo
 
@@ -13341,9 +13308,9 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.23ab/ vighnakaro navamaḥ śaśiputraḥ karmagato ripuhā dhanadaś ca/
 
-103.23cd/ sapramadaṃ śayanaṃ ca vidhatte tadgṛhado +atha *kathāṃ staraṇaṃ ca[K.kathāstaraṇaṃ]//
+103.23cd/ sapramadaṃ śayanaṃ ca vidhatte tadgṛhado +atha \*kathāṃ staraṇaṃ ca[K.kathāstaraṇaṃ]//
 
-103.24a dhana^*suta^sukha[K.sukhasuta]^yoṣin^mitra^*vāha[K.vāhya]^āpti^tuṣṭis
+103.24a dhana^\*suta^sukha[K.sukhasuta]^yoṣin^mitra^\*vāha[K.vāhya]^āpti^tuṣṭis
 
 103.24b tuhinakiraṇa^putre lābhage mṛṣṭa^vākyaḥ/
 
@@ -13377,7 +13344,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.28a na sakhī^vadanaṃ tilakojjvalaṃ
 
-103.28b na *ca vanaṃ[K.bhavanaṃ] śikhi^kokila^nāditam/
+103.28b na \*ca vanaṃ[K.bhavanaṃ] śikhi^kokila^nāditam/
 
 103.28c hariṇa^pluta^śāva^vicitritaṃ
 
@@ -13393,7 +13360,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.30a bandhaṃ vyādhim ca^aṣṭame śokam ugraṃ
 
-103.30b mārga^*kleśān[K.kleśaṃ] mṛtyu^tulyāṃś ca rogān/
+103.30b mārga^\*kleśān[K.kleśaṃ] mṛtyu^tulyāṃś ca rogān/
 
 103.30c naipuṇyā^ājñā^putra^karma^artha^siddhiṃ
 
@@ -13417,7 +13384,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.33a śukre dvitīyagṛhage prasava^artha^dhānya^
 
-103.33b bhūpāla^*sannata[K.sannati]^kuṭumba^hitāny avāpya/
+103.33b bhūpāla^\*sannata[K.sannati]^kuṭumba^hitāny avāpya/
 
 103.33c saṃsevate kusuma^ratna^vibhūṣitaś ca
 
@@ -13499,7 +13466,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.45b vidyā^kīrtyoḥ parihāniś ca saure/
 
-103.45c taikṣṇyaṃ lābhe parayoṣārtha^*lābhaś[K.lābhā]
+103.45c taikṣṇyaṃ lābhe parayoṣārtha^\*lābhaś[K.lābhā]
 
 103.45d ca antye[K.ante] prāpnoty api śoka^ūrmimālām//
 
@@ -13538,7 +13505,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.52d idam api gītakaṃ ca khalu narkuṭakaṃ ca yathā//
 
-103.53ab/ nīce +aribhe +aste *ca aridṛṣṭasya[K's tr. aridṛṣṭasya] sarvaṃ vṛthā yat[K's tr. yathā] parikīrtitam/
+103.53ab/ nīce +aribhe +aste \*ca aridṛṣṭasya[K's tr. aridṛṣṭasya] sarvaṃ vṛthā yat[K's tr. yathā] parikīrtitam/
 
 103.53cd/ purato +andhasya iva kāminyāḥ savilāsa^kaṭākṣa^nirīkṣaṇam//
 
@@ -13546,14 +13513,14 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.54cd/ skandhakam āryāgītir vaitālīyaṃ ca māgadhī gāthā^āryām//
 
-103.55ab/ sauro +arkaraśmi^*yogāt[K.rāgāt] savikāro labdha^vṛddhir adhikataram/  
+103.55ab/ sauro +arkaraśmi^\*yogāt[K.rāgāt] savikāro labdha^vṛddhir adhikataram/  
 103.55cd/ pittavad ācarati nṛṇāṃ pathyakṛtāṃ na tu tathā^āryāṇām//
 
 103.56ab/ yādṛśena graheṇa^indur yuktas tādṛg bhavet so +api/
 
 103.56cd/ mano^vṛtti^samāyogād vikāra iva vaktrasya//
 
-103.57ab/ pañcamaṃ *laghu sarveṣu[K.sarvapādeṣu] saptamaṃ dvi^caturthayoḥ/
+103.57ab/ pañcamaṃ \*laghu sarveṣu[K.sarvapādeṣu] saptamaṃ dvi^caturthayoḥ/
 
 103.57cd/ yadvat^śloka^akṣaraṃ tadval laghutāṃ yāti duḥsthitaiḥ//
 
@@ -13569,9 +13536,9 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 103.60cd/ aṇunā api sa pauruṣeṇa vṛttasya^aupacchandasikasya yāti pāram//
 
-103.61a upacaya^bhavana^upayātasya bhānor dine kārayed dhema^tāmra^aśva^kāṣṭha^asthi^carma^aurṇika^adri^druma^tvag^nakha^vyāla^caura^āyudhīya^aṭavī^krūra^rājopaseva^abhiṣeka^auṣadha^kṣauma^paṇyādi^gopāla^kāntāra^vaidya^aśma^kūṭa^avadāta^abhivikhyāta^śūra^āhavaślāghya^*yāyy[K.yājya]^*agnikarmāṇi[K.^agnikāryāṇi] siddhyanti lagnasthite vā ravau/
+103.61a upacaya^bhavana^upayātasya bhānor dine kārayed dhema^tāmra^aśva^kāṣṭha^asthi^carma^aurṇika^adri^druma^tvag^nakha^vyāla^caura^āyudhīya^aṭavī^krūra^rājopaseva^abhiṣeka^auṣadha^kṣauma^paṇyādi^gopāla^kāntāra^vaidya^aśma^kūṭa^avadāta^abhivikhyāta^śūra^āhavaślāghya^\*yāyy[K.yājya]^\*agnikarmāṇi[K.^agnikāryāṇi] siddhyanti lagnasthite vā ravau/
 
-103.61b śiśirakiraṇa^vāsare tasya va apy udgame kendrasaṃsthe +atha vā bhūṣaṇaṃ śaṅkha^muktā^abja^rūpya^ambu^yajña^ikṣu^bhojya^aṅganā^kṣīra^susnigdhavṛkṣa^kṣupa^anūpa^dhānya^dravadravya^*vipra^adhva^gīta[K.viprāśvaśīta]kriyā^śṛṅgi^kṛṣyādi^senādhipa^ākranda^bhūpāla^saubhāgya^naktañcara^ślaiṣmika^dravya^mātulya[K.mātuṅga]puṣpa^ambara^ārambha^siddhir bhavet//
+103.61b śiśirakiraṇa^vāsare tasya va apy udgame kendrasaṃsthe +atha vā bhūṣaṇaṃ śaṅkha^muktā^abja^rūpya^ambu^yajña^ikṣu^bhojya^aṅganā^kṣīra^susnigdhavṛkṣa^kṣupa^anūpa^dhānya^dravadravya^\*vipra^adhva^gīta[K.viprāśvaśīta]kriyā^śṛṅgi^kṛṣyādi^senādhipa^ākranda^bhūpāla^saubhāgya^naktañcara^ślaiṣmika^dravya^mātulya[K.mātuṅga]puṣpa^ambara^ārambha^siddhir bhavet//
 
 103.61c kṣititanaya^dine prasiddhyanti[K.prasidhyanti] dhātvākarādīni sarvāṇi kāryāṇi cāmīkara^agni^pravāla^āyudha^kraurya^caurya^abhighāta^aṭavī^durga^senādhikārās tathā rakta^puṣpa^drumā raktam anyac ca tiktaṃ kaṭu^dravya^kūṭa^ahi^pāśa^arjita^svāḥ kumārā bhiṣak^śākyabhikṣu^kṣapāvṛtti^kośeśa[K.kauśeya]^śāṭhyāni siddhyanti[K.sidhyanti] dambhās tathā//
 
@@ -13601,7 +13568,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 104.01ab/ pādau mūlaṃ jaṅghe ca rohiṇī jānunī[K.omitted] tathāśvinyaḥ/
 
-104.01cd/ ūrū ca āṣāḍhadvayam atha guhyaṃ phalgunī^*dvitayam[K.yugmam]//
+104.01cd/ ūrū ca āṣāḍhadvayam atha guhyaṃ phalgunī^\*dvitayam[K.yugmam]//
 
 104.02ab/ kaṭir api ca kṛttikā pārśvayoś ca yamalā bhavanti bhadrapadāḥ/
 
@@ -13611,7 +13578,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 104.03cd/ aṅgulyaś ca punarvasur āśleṣāsaṃjñitāś ca nakhāḥ//
 
-104.04ab/ grīvā jyeṣṭhā *śravaṇaṃ śravaṇau[K.śravaṇau śravanaḥ] puṣyo mukhaṃ dvijāḥ svātiḥ/
+104.04ab/ grīvā jyeṣṭhā \*śravaṇaṃ śravaṇau[K.śravaṇau śravanaḥ] puṣyo mukhaṃ dvijāḥ svātiḥ/
 
 104.04cd/ hasitaṃ śatabhiṣag atha nāsikā maghā mṛgaśiro netre//
 
@@ -13649,7 +13616,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 104.12ab/ kadalī^kāṇḍa^nibha^ūruḥ[K.ū.ūrūḥ] suśroṇī vara^kukundarā subhagā/
 
-104.12cd/ suśliṣṭa^aṅguli^pādā bhavati pramadā *manuṣyaś ca[K.manuṣyo vā]//
+104.12cd/ suśliṣṭa^aṅguli^pādā bhavati pramadā \*manuṣyaś ca[K.manuṣyo vā]//
 
 104.13a yāvan nakṣatramālā vicarati gagane bhūṣayantī iha bhāsā
 
@@ -13749,7 +13716,7 @@ K.98.17cd/ vedhyau tu karṇau tridaśejyalagne tiṣyenducitrāharirevatīṣu/
 
 106.12ab/ pāko nakṣatra^guṇās tithi^karaṇa^guṇāḥ sadhiṣṇya^janma^guṇāḥ/
 
-106.12cd/ *gocaram atha[K.gocaras tathā] grahāṇāṃ kathito nakṣatrapuruṣaś ca//
+106.12cd/ \*gocaram atha[K.gocaras tathā] grahāṇāṃ kathito nakṣatrapuruṣaś ca//
 
 106.13ab/ śatam idam adhyāyānām anuparipāṭikramād anukrāntam/
 

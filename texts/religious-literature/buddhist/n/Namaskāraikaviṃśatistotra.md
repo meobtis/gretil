@@ -3,18 +3,17 @@ title: Namaskāraikaviṃśatistotra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_namaskAraikaviMzatistotra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_namaskAraikaviMzatistotra.xml
-source_edition: 'Godefroy de Blonay: Matériaux pour servir à l''histoire de la déesse
-  Tāra,'
+source_edition: 'Godefroy de Blonay: Matériaux pour servir à l''histoire de la déesse Tāra,'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -24,67 +23,67 @@ keywords:
 Ekaviṃśatistotra
 
 namas tāre ture vīre kṣaṇadyutinibhekṣaṇe /  
-trailokyanāthavaktrābjavikasatkesarodbhave // Nevs_1
+trailokyanāthavaktrābjavikasatkesarodbhave // 1 //
 
 namas śāntasaraccandrasaṃpūrṇapaṭalānane /  
-tāre sahasravikalpaprahasatkiraṇojjvale // Nevs_2
+tāre sahasravikalpaprahasatkiraṇojjvale // 2 //
 
 namaḥ kanakanīlābjapāṇipadmavibhūṣite /  
-dānavīryatapaḥkṣāntititikṣādhyānagocare // Nevs_3
+dānavīryatapaḥkṣāntititikṣādhyānagocare // 3 //
 
 namas tathāgatoṣṇīṣavijayānantacāriṇi /  
-aśeṣapāramitāprāptajinaputraniṣevite // Nevs_4
+aśeṣapāramitāprāptajinaputraniṣevite // 4 //
 
 namas tuttārahūṃkārapūritāśādigantare /  
-saptalokakramākrāntā aśeṣākarṣaṇakṣaṇe // Nevs_5
+saptalokakramākrāntā aśeṣākarṣaṇakṣaṇe // 5 //
 
 namaḥ śakranarabrahmamarudviśveśvarārcite /  
-bhūtavetālagandharvagaṇapuraskṛte // Nevs_6
+bhūtavetālagandharvagaṇapuraskṛte // 6 //
 
 namas tratritriphaṭkāre paramantrapramardani /  
-pratyālīḍhapādanyāse śikhijvālākulojjvale // Nevs_7
+pratyālīḍhapādanyāse śikhijvālākulojjvale // 7 //
 
 namas ture mahāghore māravīravināśani /  
-bhṛkuṭīkṛtavaktrābjasarvaduṣṭanisūdani // Nevs_8
+bhṛkuṭīkṛtavaktrābjasarvaduṣṭanisūdani // 8 //
 
 namas triratnamudrāṅke hṛdyāṅgulivibhūṣite /  
-bhūṣitāśeṣadikcakranikare sukulākule // Nevs_9
+bhūṣitāśeṣadikcakranikare sukulākule // 9 //
 
 namaḥ pramuditāṭopamukuṭākṣiptasāriṇi /  
-hasatprahasattuttāre māralokabhayaṃkari // Nevs_10
+hasatprahasattuttāre māralokabhayaṃkari // 10 //
 
 namaḥ samantabhūpālāpātālākarṣaṇakṣaṇe /  
-bhṛkuṭikṛtahūṃkāre sarvāpadavimocani // Nevs_11
+bhṛkuṭikṛtahūṃkāre sarvāpadavimocani // 11 //
 
 namaḥ śikhaṇḍakhaṇḍendumukuṭābharaṇojjvale /  
-amitābhatathābhāre bhāsvare kiraṇadhruve // Nevs_12
+amitābhatathābhāre bhāsvare kiraṇadhruve // 12 //
 
 namaḥ karatalāghātacaraṇāhatabhūtale /  
-bhṛkuṭikṛtahūṃkārasaptapātālanāśini // Nevs_13
+bhṛkuṭikṛtahūṃkārasaptapātālanāśini // 13 //
 
 namaḥ kalpāntahutabhugjvālāmālāntare sthite /  
-ālīḍhamuditābaddharipucakravināśini // Nevs_14
+ālīḍhamuditābaddharipucakravināśini // 14 //
 
 namaḥ śive śubhe śānte śāntanirvāṇagocare /  
-svāhā praṇamya saṃyukte mahāpātakanāśini // Nevs_15
+svāhā praṇamya saṃyukte mahāpātakanāśini // 15 //
 
 namaḥ pramuditābaddharipugātraprabhedani /  
-daśākṣarapādanyāse vidyāhuṃkāradīpite // Nevs_16
+daśākṣarapādanyāse vidyāhuṃkāradīpite // 16 //
 
 namas ture pādāghāte huṃkārakārajīvite /  
-merumaṇḍalakailāśabhūvanatrayacāraṇi // Nevs_17
+merumaṇḍalakailāśabhūvanatrayacāraṇi // 17 //
 
 namaḥ surāsarākārahariṇīkakare sthite /  
-haradviruktaphaṭkāra aśeṣaviśanāśini // Nevs_18
+haradviruktaphaṭkāra aśeṣaviśanāśini // 18 //
 
 namaḥ suragaṇayakṣāsurakinnarasevite /  
-ābaddhamuditābhogakari duḥsvapnanāśini // Nevs_19
+ābaddhamuditābhogakari duḥsvapnanāśini // 19 //
 
 namaś candrārkasaṃpūrṇa nayanadyutisvabhāsvare /  
-tāra dviruktottāre viṣamajvalanāśini // Nevs_20
+tāra dviruktottāre viṣamajvalanāśini // 20 //
 
 namas tritalavinyāse śivaśaktisamanvite /  
-grahavetālayakṣādyanāśani pravare ture // Nevs_21
+grahavetālayakṣādyanāśani pravare ture // 21 //
 
 mantramūlam idaṃ stotraṃ namaskāraikaviṃśati /  
 yaḥ paṭhet prāyaśo dhīmān devyā bhaktisamanvitaḥ // 1

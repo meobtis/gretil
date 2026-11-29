@@ -3,6 +3,7 @@ title: Vāsiṣṭhadharmasūtra
 category: Sastra / Dharmasastra / Sutra
 section: Sastra / Dharmasastra / Sutra
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_vAsiSThadharmasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: M. Fushimi'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Dharmaśāstra -- Sūtra
 ---
@@ -138,9 +138,7 @@ Va.2.4 veda.pradānāt pitā^iti^ācāryam ācākṣate(ā-cakṣ-) //
 
 Va.2.5 tathā^api^udāharanti(ud-ā-hṛ-) /
 
-Va.2.5 dvayam u ha vai puruṣasya retas^brāhmaṇasya^ūrdhvam^nābhes^adhastāt^avācīnam anyat tat^yat^ūrdhvam^nābhes tena ha^etat prajā jāyate(jan-) yat^brāhmaṇān upanayati(upa-nī-) yat^adhyāpayati(adhi-i-) yat^yājayati(yaj-) yat sādhukaroti(sādhu-kṛ-) / atha yat^avācīnam^nābhes tena^iha^asya^aurasī prajā jāyate(jan-) / tasmāt^śrotriyam anūcānam a.prajas^asi(as-)^iti
-
-na vadanti(vad-)^iti //
+Va.2.5 dvayam u ha vai puruṣasya retas^brāhmaṇasya^ūrdhvam^nābhes^adhastāt^avācīnam anyat tat^yat^ūrdhvam^nābhes tena ha^etat prajā jāyate(jan-) yat^brāhmaṇān upanayati(upa-nī-) yat^adhyāpayati(adhi-i-) yat^yājayati(yaj-) yat sādhukaroti(sādhu-kṛ-) / atha yat^avācīnam^nābhes tena^iha^asya^aurasī prajā jāyate(jan-) / tasmāt^śrotriyam anūcānam a.prajas^asi(as-)^iti na vadanti(vad-)^iti //
 
 Va.2.6 hārītas^api^udāharati(ud-ā-hṛ-) /
 
@@ -224,9 +222,7 @@ Va.2.34 lāṅgalam^pavīravat.su.śeva& soma.pitsaru /
 
 Va.2.34 tad ud vapati(vap-) gām avim^prapharvyam^ca pīvarīm^prasthāvat^ratha.vāhanam iti //
 
-[(2.35) lāṅgalam^pavīravat^vīravat sumanuṣyavat^anaḍudvat su.śevam^kalyāṇa.nāsikam^kalyāṇī hi^asya nāsikā nāsikathā^udvapati(ud-vap-) dūre^apavidhyati(apa-vyadh-) soma.pitsaru somas^hi^asya prāpnoti(pra-āp-) tat saru tat^udvapati(ud-vap-) gām^ca^avim^ca^ajān aśvān aśvatara.kharoṣṭān^ca prapharvyam^ca pīvarīm^darśanīyām^kalyāṇīm^ca prathama.yuvatīm //]
-
-Va.2.36 katham^hi laṅgalam udvapet(ud-vap-)^anyatra dhānya.vikrayāt //
+[(2.35) lāṅgalam^pavīravat^vīravat sumanuṣyavat^anaḍudvat su.śevam^kalyāṇa.nāsikam^kalyāṇī hi^asya nāsikā nāsikathā^udvapati(ud-vap-) dūre^apavidhyati(apa-vyadh-) soma.pitsaru somas^hi^asya prāpnoti(pra-āp-) tat saru tat^udvapati(ud-vap-) gām^ca^avim^ca^ajān aśvān aśvatara.kharoṣṭān^ca prapharvyam^ca pīvarīm^darśanīyām^kalyāṇīm^ca prathama.yuvatīm //] Va.2.36 katham^hi laṅgalam udvapet(ud-vap-)^anyatra dhānya.vikrayāt //
 
 Va.2.37 rasās^rasais^mahatas^hīnatas^vā vibhātavyās(vi-bhā-)^//
 
@@ -578,13 +574,9 @@ Va.5.5 māsi māsi rajas^hi^āsām^duṣkṛtāni^apakarṣati(apa-kṛṣ-) //
 
 Va.5.6 tri.rātram^rajasvalā^aśucis^bhavati(bhū-) //
 
-Va.5.7 sā na^añjyāt(añj-)^na^abhyañjyāt(abhi-añj-)^na^apsu snāyāt(snā-)^adhas^śayīta(śī-) na divā svapyāt(svap-)^na^agnim^spṛśet(spṛś-)^na rañjum^sṛjet(sṛj-)^na dantān dhāvayet(dhāv-)^na māṃsam aśnīyāt(aś-)^na grahān nirīkṣeta(nir-īkṣ-) na haset(has-)^na kiṃcetad ācaret(ā-car-)^na dhāvetad akharveṇa pātreṇa pibet(pā-)^añjalinā vā pibet(pā-)^lohita.ayasena
+Va.5.7 sā na^añjyāt(añj-)^na^abhyañjyāt(abhi-añj-)^na^apsu snāyāt(snā-)^adhas^śayīta(śī-) na divā svapyāt(svap-)^na^agnim^spṛśet(spṛś-)^na rañjum^sṛjet(sṛj-)^na dantān dhāvayet(dhāv-)^na māṃsam aśnīyāt(aś-)^na grahān nirīkṣeta(nir-īkṣ-) na haset(has-)^na kiṃcetad ācaret(ā-car-)^na dhāvetad akharveṇa pātreṇa pibet(pā-)^añjalinā vā pibet(pā-)^lohita.ayasena vā //{BṣPṣ kiṃcetad}{F kiṃcid}{BṣPṣ dhāvetad}{F dhāved(dhāv-)}
 
-vā //{BṣPṣ kiṃcetad}{F kiṃcid}{BṣPṣ dhāvetad}{F dhāved(dhāv-)}
-
-Va.5.8 vijñāyate(vi-jñā-) hi / indras triśīrṣāṇam^tvāṣṭram^hatvā(han-) pāpma.gṛhītas^mahattama.adharma.saṃbaddhas^aham iti^evam ātmānam amanyata(man-) / tam^sarvāṇi bhūtāni^abhyakrośan(abhi-kruś-) bhrūṇahan bhrūṇahan^iti / sa striyas^upādhāvat^asyai me bhrūṇahatyāyai tṛtīyam^bhāgam^pratigṛhṇīta(prati-gṛh-)^iti / tā abravan(brū-) kim^no bhūyāt(bhū-)^iti
-
-/ sas^abravīt(brū-)^varam^vṛṇīdhvam(vṛ-) iti / tās^abruvan(brū-)^ṛtau prajām^vindāmahe(vid-)^iti kāmam ā vijanitos^saṃbhavāma(sam-bhū-)^iti / tathā^iti tās^pratijagṛhus^sā^eṣā bhrūṇahatyā māsi-māsi^āvis^bhavati(bhū-) tasmāt^rajasvalāyā annam^na^aśnīyāt(aś-)^bhrūṇahatyāyā eva^eṣā rūpam^pratimucya(prati-muc-)^āste //
+Va.5.8 vijñāyate(vi-jñā-) hi / indras triśīrṣāṇam^tvāṣṭram^hatvā(han-) pāpma.gṛhītas^mahattama.adharma.saṃbaddhas^aham iti^evam ātmānam amanyata(man-) / tam^sarvāṇi bhūtāni^abhyakrośan(abhi-kruś-) bhrūṇahan bhrūṇahan^iti / sa striyas^upādhāvat^asyai me bhrūṇahatyāyai tṛtīyam^bhāgam^pratigṛhṇīta(prati-gṛh-)^iti / tā abravan(brū-) kim^no bhūyāt(bhū-)^iti / sas^abravīt(brū-)^varam^vṛṇīdhvam(vṛ-) iti / tās^abruvan(brū-)^ṛtau prajām^vindāmahe(vid-)^iti kāmam ā vijanitos^saṃbhavāma(sam-bhū-)^iti / tathā^iti tās^pratijagṛhus^sā^eṣā bhrūṇahatyā māsi-māsi^āvis^bhavati(bhū-) tasmāt^rajasvalāyā annam^na^aśnīyāt(aś-)^bhrūṇahatyāyā eva^eṣā rūpam^pratimucya(prati-muc-)^āste //
 
 Va.5.9 tat^āhur(ah-)^/ añjana.abhyañjanam eva^asyās^na pratigrāhyam^tat^hi striyās^annam iti / tasmāt tasyai ca tatra ca bībhatsante(bhī-) mā^iyam upāgāt(upa-ā-gā-)^iti //
 
@@ -908,9 +900,7 @@ Va.10.19 an.unmattas^unmatta.veṣas^//
 
 Va.10.20 atha^api^udāharanti(ud-ā-hṛ-) /
 
-Va.10.20 na śabda.śāstrabhiratasya mokṣas^na ca^api loka.grahaṇe ratasya (c)/{BṣPṣ śāstrabhiratasya}{F śāstra.abhiratasya}
-
-Va.10.20 na bhojana.ācchādana.tatparasya na ca^api ramya.āvasatha.priyasya (c)//
+Va.10.20 na śabda.śāstrabhiratasya mokṣas^na ca^api loka.grahaṇe ratasya (c)/{BṣPṣ śāstrabhiratasya}{F śāstra.abhiratasya} Va.10.20 na bhojana.ācchādana.tatparasya na ca^api ramya.āvasatha.priyasya (c)//
 
 Va.10.21 na ca^utpāta.nimittābhyām na nakṣatra.aṅga.vidyayā (c)/
 
@@ -2095,8 +2085,7 @@ Va.20.24 a.vijñātās^hi garbhās^pumāṃsas^bhavati(bhū-) tatmāt puṃs.k�
 
 Va.20.25 bhrūṇahā^agnim upasamādhāya(upa-sam-ā-dhā-) juhuyāt(hu-)^etās^//
 
-Va.20.26 lomāni mṛtyos^juhomi(hu-) lomabhis^mṛtyum^vāsaye(vas-)^iti prathamām^/ tvacam^mṛtyos^juhomi(hu-) tvacā mṛtyum^vāsaye(vas-)^iti dvitīyām^/ lohitam^mṛtyos^juhomi(hu-) lohitena mṛtyum^vāsaye(vas-)^iti tṛtīyām^/ māṃsam^mṛtyos^juhomi(hu-) māṃsena mṛtyum^vāsaye(vas-)^iti caturthīm^/ snāvāni mṛtyos^juhomi(hu-) snāvabhis^mṛtyum^vāsaye(vas-)^iti pañcamīm^/  
-medas^mṛtyos^juhomi(hu-) medasā ṛtyum^vāsaye(vas-)^iti ṣaṣṭhīm^/ asthīni mṛtyos^juhomi(hu-)^asthibhis^mṛtyum^vāsaye(vas-)^iti saptamīm^/ majjānam^mṛtyos^juhomi(hu-) majjābhis^mṛtyum^vāsaye(vas-)^iti^aṣṭamīm iti //
+Va.20.26 lomāni mṛtyos^juhomi(hu-) lomabhis^mṛtyum^vāsaye(vas-)^iti prathamām^/ tvacam^mṛtyos^juhomi(hu-) tvacā mṛtyum^vāsaye(vas-)^iti dvitīyām^/ lohitam^mṛtyos^juhomi(hu-) lohitena mṛtyum^vāsaye(vas-)^iti tṛtīyām^/ māṃsam^mṛtyos^juhomi(hu-) māṃsena mṛtyum^vāsaye(vas-)^iti caturthīm^/ snāvāni mṛtyos^juhomi(hu-) snāvabhis^mṛtyum^vāsaye(vas-)^iti pañcamīm^/ medas^mṛtyos^juhomi(hu-) medasā ṛtyum^vāsaye(vas-)^iti ṣaṣṭhīm^/ asthīni mṛtyos^juhomi(hu-)^asthibhis^mṛtyum^vāsaye(vas-)^iti saptamīm^/ majjānam^mṛtyos^juhomi(hu-) majjābhis^mṛtyum^vāsaye(vas-)^iti^aṣṭamīm iti //
 
 Va.20.27 rāja.arthe brāhmaṇa.arthe vā saṃgrāme^abhimukham ātmānam^ghātayet(han-) //
 

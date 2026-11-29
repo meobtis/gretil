@@ -3,6 +3,7 @@ title: Haṃsadūta
 category: Poetry / Kavya
 section: Poetry / Kavya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_rUpagosvAmin-haMsadUta
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rUpagosvAmin-haMsadUta.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: n.n.'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Kāvya
 ---

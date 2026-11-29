@@ -3,19 +3,18 @@ title: Śatapañcāśatka
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_mAtRceTa-zatapaJcAzatka
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mAtRceTa-zatapaJcAzatka.xml
 author: Mātṛceṭa
-source_edition: of D. R. Shackleton Bailey, The Śatapañcāśatka of Mātṛceṭa, Cambridge
-  1951.
+source_edition: of D. R. Shackleton Bailey, The Śatapañcāśatka of Mātṛceṭa, Cambridge 1951.
 contributors:
 - 'data entry: Jens-Uwe Hartmann'
 - 'contribution to GRETIL: Jens-Uwe Hartmann'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---

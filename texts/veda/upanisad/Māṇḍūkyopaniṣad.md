@@ -3,6 +3,7 @@ title: Māṇḍūkyopaniṣad
 category: Veda / Upanisad
 section: Veda / Upanisad
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_mANDUkyopaniSad-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: Jeff Samuels'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Veda -- Upaniṣad
 ---
@@ -39,14 +39,11 @@ Māṇḍūkya Upaniṣad
 
 Verse 1
 
-omityetadakṣaramidaṃ sarvaṃ tasyopavyākhyānaṃ bhūtaṃ
-
+omityetadakṣaramidaṃ sarvaṃ tasyopavyākhyānaṃ bhūtaṃ  
 bhavadbhaviṣyaditi sarvamoṅkāra eva |  
 yaccānyattrikālātītaṃ tadapyoṅkāra eva ||
 
-Verse 2
-
-sarvaṃ hyetad brahmāyamātmā brahma so 'yamātmā catuṣpāt ||
+Verse 2 sarvaṃ hyetad brahmāyamātmā brahma so 'yamātmā catuṣpāt ||
 
 Verse 3  
 jāgaritasthāno bahiḥ prajñaḥ saptāṅgaḥ  
@@ -58,18 +55,12 @@ praviviktabhuktaijaso dvitīyaḥ pādaḥ ||
 
 Verse 5
 
-yatra supto na kañcana kāmaṃ kāmayate na
-
+yatra supto na kañcana kāmaṃ kāmayate na  
 kañcana svapnaṃ paśyati tatsuṣuptam |  
-suṣuptasthāna ekībhūtaḥ prajñānaghana evānandamayo
-
+suṣuptasthāna ekībhūtaḥ prajñānaghana evānandamayo  
 hyānandabhukcetomukhaḥ prājñastṛtīyaḥ pādah ||
 
-Verse 6
-
-eṣa sarveśvara eṣa sarvajña eṣo 'ntaryāmyeṣa
-
-yoniḥ sarvasya prabhavāpyayau hi bhūtānām
+Verse 6 eṣa sarveśvara eṣa sarvajña eṣo 'ntaryāmyeṣa yoniḥ sarvasya prabhavāpyayau hi bhūtānām
 
 Māṇḍūkya Kārikā
 
@@ -112,15 +103,10 @@ devasyaiṣa svābhāvo 'yamāptakāmasya kā spṛhā ||
 
 Māṇḍūkya Upaniṣad
 
-Verse 7
+Verse 7 nāntaḥ prajñaṃ na bahiḥ prajñaṃ nobhayataḥ prajñaṃ na prajñānaghanaṃ na prajñaṃ nāprajñam |
 
-nāntaḥ prajñaṃ na bahiḥ prajñaṃ nobhayataḥ prajñaṃ
-
-na prajñānaghanaṃ na prajñaṃ nāprajñam |  
-adṛśyamavyavahāryamagrāhyamalakṣaṇamacintyamavyapa
-
-deśyamekātmapratyayasāraṃ prapañcopaśamaṃ śāntaṃ
-
+adṛśyamavyavahāryamagrāhyamalakṣaṇamacintyamavyapa  
+deśyamekātmapratyayasāraṃ prapañcopaśamaṃ śāntaṃ  
 śivamadvaitaṃ caturthaṃ manyante sa ātmā sa vijñeyaḥ ||
 
 Māṇḍūkya Kārikā
@@ -169,18 +155,14 @@ pādā mātrā mātrāśca pādā akāra ukāro makāra iti ||
 
 Verse 9
 
-jāgaritasthāno vaiśvānaro 'kāraḥ prathamā
-
-mātrāpterādimattvādvāpnoti ha vai sarvān
-
+jāgaritasthāno vaiśvānaro 'kāraḥ prathamā  
+mātrāpterādimattvādvāpnoti ha vai sarvān  
 kāmānādiśca bhavati ya evaṃ veda ||
 
 Verse 10
 
-svapnasthānastaijasa ukāro dvitīyā mātrotkarṣād
-
-ubhayatvādvotkarṣati ha vai jñānasantatiṃ samānaśca
-
+svapnasthānastaijasa ukāro dvitīyā mātrotkarṣād  
+ubhayatvādvotkarṣati ha vai jñānasantatiṃ samānaśca  
 bhavati nāsyābrahmavitkule bhavati ya evaṃ veda ||
 
 Verse 11  
@@ -213,8 +195,7 @@ Māṇḍūkya Upaniṣad
 
 Verse 12
 
-amātraścaturtho 'vyavahāryaḥ prapañcopaśamaḥ śivo 'dvaita
-
+amātraścaturtho 'vyavahāryaḥ prapañcopaśamaḥ śivo 'dvaita  
 evamoṅkāra ātmaiva saṃviśatyātmanātmānaṃ ya evaṃ veda |  
 ya evaṃ veda ||
 

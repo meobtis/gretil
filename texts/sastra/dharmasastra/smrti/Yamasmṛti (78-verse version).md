@@ -3,6 +3,7 @@ title: Yamasmṛti (78-verse version)
 category: Sastra / Dharmasastra / Smrti
 section: Sastra / Dharmasastra / Smrti
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_yamasmRti-78v
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yamasmRti-78v.xml
@@ -12,15 +13,14 @@ contributors:
 - 'proof-reading: Jürgen Neuß'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Dharma -- Smṛti
 ---
 
 # Yamasmṛti (78-verse version)
 
-### atha yamasmṛtiḥ ||
+## atha yamasmṛtiḥ ||
 
 śrīgaṇeśāya namaḥ ||
 

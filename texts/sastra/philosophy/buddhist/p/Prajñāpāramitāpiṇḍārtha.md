@@ -3,6 +3,7 @@ title: Prajñāpāramitāpiṇḍārtha
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dignAga-prajJApAramitApiNDArtha
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dignAga-prajJApAramitApiNDArtha.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -27,178 +27,178 @@ Prajñāpāramitāpiṇḍārthaḥ (Pppa)
 / namaḥ prajñāpāramitāyai //
 
 prajñāparamitā jñānamadvayaṃ sā tathāgataḥ /  
-sādhyā tādarthyayogena tācchabdyaṃ granthamārgayoḥ // Pppa_1 //
+sādhyā tādarthyayogena tācchabdyaṃ granthamārgayoḥ // 1 //
 
 āśrayaścādhikāraśca karma bhāvanayā saha /  
-prabhedo liṅgamāpacca sānuśaṃsamudāhṛtam // Pppa_2 //
+prabhedo liṅgamāpacca sānuśaṃsamudāhṛtam // 2 //
 
 śradvāvatāṃ pravṛtyaṅgaṃ śāstā parṣacca sākṣiṇī /  
-deśakālau ca nirdiṣṭau svaprāmāṇyaprasiddhaye // Pppa_3 //
+deśakālau ca nirdiṣṭau svaprāmāṇyaprasiddhaye // 3 //
 
 saṅgītikartā loke hi deśakālopalakṣitam /  
-sasākṣikaṃ vadan vaktā prāmāṇyamadhigacchati // Pppa_4 //
+sasākṣikaṃ vadan vaktā prāmāṇyamadhigacchati // 4 //
 
 sarvaṃ caitannipātātmaśravaṇādeḥ prakīrtanam /  
-prāsaṅgikaṃ tu evārthā mukhyā dvātriṃśadeva hi // Pppa_5 //
+prāsaṅgikaṃ tu evārthā mukhyā dvātriṃśadeva hi // 5 //
 
 prabhedaḥ ṣoḍaśākāraḥ śūnyatāyā yathākramam /  
-nirdiṣṭo 'ṣṭāsahastrayā sa vijñeyo 'nyāpadeśataḥ // Pppa_6 //
+nirdiṣṭo 'ṣṭāsahastrayā sa vijñeyo 'nyāpadeśataḥ // 6 //
 
 itthamaṣṭasahasrīyamanyūnārthairyathoditaiḥ /  
-granthasaṅkṣepa iṣṭo 'tra ta evārthā yathoditāḥ // Pppa_7 //
+granthasaṅkṣepa iṣṭo 'tra ta evārthā yathoditāḥ // 7 //
 
 bodhisattvaṃ na paśyāmītyuktavāṃstattvato muniḥ /  
-bhoktādhyātmikavastūnāṃ kathitā tena śūnyatā // Pppa_8 //
+bhoktādhyātmikavastūnāṃ kathitā tena śūnyatā // 8 //
 
 rūpaṃ rūpasvabhāvena śūnyamityuktitaḥ punaḥ /  
-bāhyānyāyatanānīha bhojyāni pratiṣiddhavān // Pppa_9 //
+bāhyānyāyatanānīha bhojyāni pratiṣiddhavān // 9 //
 
 rūpādyabhāve taddehapratiṣṭhālakṣaṇakṣatiḥ /  
-gatārthā yena taddṛṣṭaṃ tadādhyātmikamityasat // Pppa_10 //
+gatārthā yena taddṛṣṭaṃ tadādhyātmikamityasat // 10 //
 
 ādhyātmikānāṃ śūnyatve prakṛterapi śūnyatā /  
-vijñānarūpaṃ gotraṃ hi kṛpāprajñātmakaṃ matam // Pppa_11 //
+vijñānarūpaṃ gotraṃ hi kṛpāprajñātmakaṃ matam // 11 //
 
 notpanno na niruddho vā sattva ityādinā sphuṭam /  
-sattvasaṃsārayoḥ kāmaṃ darśitā tena śūnyatā // Pppa_12 //
+sattvasaṃsārayoḥ kāmaṃ darśitā tena śūnyatā // 12 //
 
 buddhadharmāṃstathā bodhisattvadharmānna paśyati /  
-ityādinā vinirdiṣṭā śūnyā daśabalādayaḥ // Pppa_13 //
+ityādinā vinirdiṣṭā śūnyā daśabalādayaḥ // 13 //
 
 prati prati yato dharmāḥ kalpitā iti kīrtitam /  
-tato na paramārtho 'sti dharmāṇāmiti coktavān // Pppa_14 //
+tato na paramārtho 'sti dharmāṇāmiti coktavān // 14 //
 
 ātmādidṛṣṭerucchedaṃ mahatyā prakaroti yat /  
-tataḥ pudgalanairātmyaṃ bhagavān sarvathā jagau // Pppa_15 //
+tataḥ pudgalanairātmyaṃ bhagavān sarvathā jagau // 15 //
 
 sarvadharmā anutpannā iti kīrtayatā tathā /  
-kathitaṃ dharmanairātmyaṃ sarvathā tattvavedinā // Pppa_16 //
+kathitaṃ dharmanairātmyaṃ sarvathā tattvavedinā // 16 //
 
 sāvadyaniravadyānāmavṛddhiparihāṇitaḥ /  
-saṃskṛtāsaṃskṛtānāṃ ca kuśalānāṃ nirākṛtiḥ // Pppa_17 //
+saṃskṛtāsaṃskṛtānāṃ ca kuśalānāṃ nirākṛtiḥ // 17 //
 
 kuśalānāṃ ca śūnyatve tadgatā akṣatā tathā /  
-kalpitaiveti bhedānāṃ śūnyatāyāḥ sa saṅgrahaḥ // Pppa_18 //
+kalpitaiveti bhedānāṃ śūnyatāyāḥ sa saṅgrahaḥ // 18 //
 
 daśabhiścittavikṣepaiścittaṃ vikṣiptamanyataḥ /  
-yogyaṃ bhavati bālānāṃ nādvayajñānasādhane // Pppa_19 //
+yogyaṃ bhavati bālānāṃ nādvayajñānasādhane // 19 //
 
 tānapākartumanyonyaṃ vipakṣapratipakṣataḥ /  
-prajñāpāramitāgranthaste ca sampiṇḍaya darśitāḥ // Pppa_20 //
+prajñāpāramitāgranthaste ca sampiṇḍaya darśitāḥ // 20 //
 
 yadāha bodhisattvaḥ sannityabhāvaprakalpanā /  
-vikṣepaṃ vikṣipan śāstā sāṃvṛtaskandhadarśanāt // Pppa_21 //
+vikṣepaṃ vikṣipan śāstā sāṃvṛtaskandhadarśanāt // 21 //
 
 etenāṣṭasahasryādāvādivākyātprabhṛtyapi /  
-ā samāpterniṣeddhavyā vidhinābhāvakalpanā // Pppa_22 //
+ā samāpterniṣeddhavyā vidhinābhāvakalpanā // 22 //
 
 hetuvākyāni naitāni kṛtyamātraṃ tu sūcyate /  
-brahmajālādisūtreṣu jñeyāḥ sarvatra yuktayaḥ // Pppa_23 //
+brahmajālādisūtreṣu jñeyāḥ sarvatra yuktayaḥ // 23 //
 
 bodhisattvaṃ na paśyāmi ahamityādi vistaraiḥ /  
-nirākaroti bhagavān bhāvasaṅkalpavibhramam // Pppa_24 //
+nirākaroti bhagavān bhāvasaṅkalpavibhramam // 24 //
 
 yanna paśyati nāmāpi gocaraṃ[na] kriyāṃ tathā /  
-skandhāṃśca sarvatastena bodhisattvaṃ na paśyati // Pppa_25 //
+skandhāṃśca sarvatastena bodhisattvaṃ na paśyati // 25 //
 
 kalpitasya niṣedho 'yamiti saṅgrahadarśanam /  
-sarvo jñeyatayārūḍha ākāraḥ kalpito matau // Pppa_26 //
+sarvo jñeyatayārūḍha ākāraḥ kalpito matau // 26 //
 
 prajñāpāramitāyāṃ hi trīn samāśritya deśanā /  
-kalpitaṃ paratantraṃ ca pariniṣpannameva ca // Pppa_27 //
+kalpitaṃ paratantraṃ ca pariniṣpannameva ca // 27 //
 
 nāstītyādipadaiḥ sarvaṃ kalpitaṃ vinivāryate /  
-māyopamādidṛṣṭāntaiḥ paratantrasya deśanā // Pppa_28 //
+māyopamādidṛṣṭāntaiḥ paratantrasya deśanā // 28 //
 
 caturdhā vyavadānena pariniṣpannakīrtanam /  
-prajñāpāramitāyāṃ hi nānyā buddhasya deśanā // Pppa_29 //
+prajñāpāramitāyāṃ hi nānyā buddhasya deśanā // 29 //
 
 daśasaṅkalpavikṣepavipakṣe deśanākrame /  
-trayāṇāmiha boddhavyaṃ samastavyastakīrtanam // Pppa_30 //
+trayāṇāmiha boddhavyaṃ samastavyastakīrtanam // 30 //
 
 yathādivākye niṣpannaparatantraparikalpitaiḥ /  
-abhāvakalpanārūpavikṣepavinivāraṇam // Pppa_31 //
+abhāvakalpanārūpavikṣepavinivāraṇam // 31 //
 
 tena buddhaṃ tathā bodhiṃ na paśyāmīti vācakaiḥ /  
-ā samāpteriha jñeyā kalpitānāṃ nirākṛtiḥ // Pppa_32 //
+ā samāpteriha jñeyā kalpitānāṃ nirākṛtiḥ // 32 //
 
 śūnye rūpe svabhāvena samāropaḥ kva kena vā /  
-ityanyeṣvapi vākyeṣu boddhavyaṃ tannivāraṇam // Pppa_33 //
+ityanyeṣvapi vākyeṣu boddhavyaṃ tannivāraṇam // 33 //
 
 na hi śūnyatayā śūnyamiti vākyaṃ vinirdiśan /  
-apavādavikalpānāṃ nirāsaṃ sarvathoktavān // Pppa_34 //
+apavādavikalpānāṃ nirāsaṃ sarvathoktavān // 34 //
 
 māyopamastathā buddhaḥ sa svapnopama ityapi /  
-ayameva kramo jñeyo vijñairvākyāntareṣvapi // Pppa_35 //
+ayameva kramo jñeyo vijñairvākyāntareṣvapi // 35 //
 
 sāmānādhikaraṇyena prokto māyopamo jinaḥ /  
-māyopamādiśabdaiśca paratantro nigadyate // Pppa_36 //
+māyopamādiśabdaiśca paratantro nigadyate // 36 //
 
 pṛthagjanānāṃ yajjñānaṃ prakṛtivyavadānikam /  
-uktaṃ tadbuddhaśabdena bodhisattvo yathā jinaḥ // Pppa_37 //
+uktaṃ tadbuddhaśabdena bodhisattvo yathā jinaḥ // 37 //
 
 nijaṃ svarūpaṃ pracchādya tadavidyāvaśīkṛtam /  
-māyāvadanyathā bhāti phalaṃ svapnam ivojhati // Pppa_38 //
+māyāvadanyathā bhāti phalaṃ svapnam ivojhati // 38 //
 
 advayasyānyathākhyātau phale vāpyapavādinām /  
-apavādavikalpānāmapavādo 'yamucyate // Pppa_39 //
+apavādavikalpānāmapavādo 'yamucyate // 39 //
 
 na rūpaṃ śūnyatā yuktā parasparavirodhataḥ /  
-nīrūpā śūnyatā nāmarūpamākārasaṅgatam // Pppa_40 //
+nīrūpā śūnyatā nāmarūpamākārasaṅgatam // 40 //
 
 ityekatvavikalpasya bāddhā(dhyā?)nānātvakalpanam(nā?) /  
-ruṇāddhi nānyattadrūpaṃ śūnyatāyāṃ kathañcana // Pppa_41 //
+ruṇāddhi nānyattadrūpaṃ śūnyatāyāṃ kathañcana // 41 //
 
 asadeva yataḥ khyāti tadavidyāvinirmitam /  
-asatkhyāpanaśaktyaiva sāvidyeti nigadyate // Pppa_42 //
+asatkhyāpanaśaktyaiva sāvidyeti nigadyate // 42 //
 
 idamevocyate rūpaṃ prajñāpāramiteti ca /  
-advayaṃ dvayamevaitadvikalpadvayabādhanam // Pppa_43 //
+advayaṃ dvayamevaitadvikalpadvayabādhanam // 43 //
 
 yuktiṃ cāha viśuddhatvāttathā cānupalambhataḥ /  
-bhāvābhāvavirodhācca nānātvamapi paśyati // Pppa_44 //
+bhāvābhāvavirodhācca nānātvamapi paśyati // 44 //
 
 nāmamātramidaṃ rūpaṃ tattvato hyasvabhāvakam /  
-tatsvabhāvavikalpānāmavakāśaṃ nirasyati // Pppa_45 //
+tatsvabhāvavikalpānāmavakāśaṃ nirasyati // 45 //
 
 rūpaṃ rūpasvabhāvena śūnyaṃ yatprathamoditam /  
-tatsvabhāvasamāropasaṅkalpapratiṣedhanam // Pppa_46 //
+tatsvabhāvasamāropasaṅkalpapratiṣedhanam // 46 //
 
 notpādaṃ na nirodhaṃ ca dharmāṇāṃ paśyatīti yat /  
-bhagavānāha, tadvayastā tadviśeṣasya kalpanā // Pppa_47 //
+bhagavānāha, tadvayastā tadviśeṣasya kalpanā // 47 //
 
 kṛtrimaṃ nāma vācyāśca dharmāste kalpitā yataḥ /  
-śabdārthayorna sambandhastena svābhāviko mataḥ // Pppa_48 //
+śabdārthayorna sambandhastena svābhāviko mataḥ // 48 //
 
 bāhyārthābhiniveśastu bhrāntyā bālasya jṛmbhate /  
-tathaiva vyavahāro 'yaṃ tvatrārtho 'sti kaścana // Pppa_49 //
+tathaiva vyavahāro 'yaṃ tvatrārtho 'sti kaścana // 49 //
 
 atra tena yathā nāma kalpyate na tathāsti tat /  
-vācyaṃ vastu tato niṣṭhā yathānāmārthakalpanā // Pppa_50 //
+vācyaṃ vastu tato niṣṭhā yathānāmārthakalpanā // 50 //
 
 prajñāpāramitā buddho bodhisattvo 'pi vā tathā /  
-nāmamātramiti prāha vyasan satyārthakalpanam // Pppa_51 //
+nāmamātramiti prāha vyasan satyārthakalpanam // 51 //
 
 śabdārthapratiṣedho 'yaṃ na vastu vinivāryate /  
-evamanyeṣvapi jñeyo vākyeṣvarthaviniścayaḥ // Pppa_52 //
+evamanyeṣvapi jñeyo vākyeṣvarthaviniścayaḥ // 52 //
 
 naivopalabhate samyak sarvanāmāni tattvavit /  
-yathārthatvena tenedaṃ na dhvanervinivāraṇam // Pppa_53 //
+yathārthatvena tenedaṃ na dhvanervinivāraṇam // 53 //
 
 subhūtistu dvayaṃ vyasan śabdaṃ śabdārthameva ca /  
-bodhisattvasya no nāma paśyāmīti sa uktavān // Pppa_54 //
+bodhisattvasya no nāma paśyāmīti sa uktavān // 54 //
 
 prajñāpāramitāvākyaṃ nāsti yanneyatā gatam /  
-ūhyāstu kevalaṃ te 'rthā[stadevaṃ]sūkṣmayā dhiyā // Pppa_55 //
+ūhyāstu kevalaṃ te 'rthā[stadevaṃ]sūkṣmayā dhiyā // 55 //
 
 prakrāntārthatiraskāro yā cārthāntarakalpanā /  
-prajñāpāramitāyāṃ hi proktā sā prativarṇikā // Pppa_56 //
+prajñāpāramitāyāṃ hi proktā sā prativarṇikā // 56 //
 
 etāvānarthasaṅkṣepaḥ prajñāpāramitāśrayaḥ /  
-āvartya(rta?)te sa evārthaḥ punararthāntarāśritaḥ // Pppa_57 //
+āvartya(rta?)te sa evārthaḥ punararthāntarāśritaḥ // 57 //
 
 prajñāpāramitāṃ samyak saṅgṛhyāṣṭasahasrikām /  
-yatpuṇyamāptaṃ tenāstu prajñāpāramito janaḥ // Pppa_58 //
+yatpuṇyamāptaṃ tenāstu prajñāpāramito janaḥ // 58 //
 
 prajñāpāramitāpiṇḍārthasaṅgrahaḥ samāptaḥ /
 

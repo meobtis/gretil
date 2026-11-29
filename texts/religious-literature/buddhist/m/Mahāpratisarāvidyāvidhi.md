@@ -3,19 +3,17 @@ title: Mahāpratisarāvidyāvidhi
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_mahApratisarAvidyAvidhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahApratisarAvidyAvidhi.xml
-source_edition: 'Gergely Hidas: "Mahāpratisarāvidyāvidhi. The spell-manual of the
-  great amulet". IN: Acta Orientalia Academiae Scientiarum Hungaricae 63.4 (2010),
-  pp. 473-484.'
+source_edition: 'Gergely Hidas: "Mahāpratisarāvidyāvidhi. The spell-manual of the great amulet". IN: Acta Orientalia Academiae Scientiarum Hungaricae 63.4 (2010), pp. 473-484.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -41,9 +39,7 @@ dakṣiṇe //
 
 oṃ amṛtavilokini garbhasaṃrakṣaṇi ākarṣaṇi dhārakasya rakṣāṃ śāntipuṣṭiṃ kuru hūṃ 2 phaṭ 2 svāhā /
 
-[Mpvv, Page 477]
-
-paścime //
+[Mpvv, Page 477] paścime //
 
 oṃ bhara 2 saṃbhara 2 indriyabalaviśodhani dhārakasya rakṣāṃ kuru hūṃ 2 phaṭ 2 ruru cale svāhā //
 
@@ -75,9 +71,7 @@ iti mantradvayam ekāntaritaṃ likhet // tato bāhye 'rdhāṅgulapramāṇapu�
 
 dvitīye /
 
-[Mpvv, Page 478]
-
-oṃ aparājite mahādevi traṭ / oṃ kālakarṇi kṛt / oṃ padmakuṇḍali paṃ / oṃ puṣpadantini hūṃ // oṃ maṇyaṅkuśi hūṃ // oṃ vajraśṛṅkhale phuṃ / oṃ śvete vaṃ / oṃ mahāśvete phaṃ / oṃ mahākāli hrīḥ / oṃ vajrarati kṛt / oṃ vajrakāli hrīḥ / oṃ vajrapāśi pheḥ / oṃ vajrapāśi bhṛt // oṃ vajrapāṇi mahābale dhīḥ / oṃ vajramāle māṃ / oṃ amṛtakuṇḍali svāhā / oṃ jvala 2 hūṃ phaṭ svaḥ / oṃ ṭakki hūm jaḥ svāhā // //
+[Mpvv, Page 478] oṃ aparājite mahādevi traṭ / oṃ kālakarṇi kṛt / oṃ padmakuṇḍali paṃ / oṃ puṣpadantini hūṃ // oṃ maṇyaṅkuśi hūṃ // oṃ vajraśṛṅkhale phuṃ / oṃ śvete vaṃ / oṃ mahāśvete phaṃ / oṃ mahākāli hrīḥ / oṃ vajrarati kṛt / oṃ vajrakāli hrīḥ / oṃ vajrapāśi pheḥ / oṃ vajrapāśi bhṛt // oṃ vajrapāṇi mahābale dhīḥ / oṃ vajramāle māṃ / oṃ amṛtakuṇḍali svāhā / oṃ jvala 2 hūṃ phaṭ svaḥ / oṃ ṭakki hūm jaḥ svāhā // //
 
 tṛtīye /
 

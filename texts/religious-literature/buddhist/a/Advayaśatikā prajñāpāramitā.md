@@ -3,18 +3,17 @@ title: Advayaśatikā prajñāpāramitā
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_advayazatikA-prajJApAramitA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_advayazatikA-prajJApAramitA.xml
-source_edition: 'M.B. Shakya: Buddhist Himalaya 1.2, Nepal : Nagarjuna Institute of
-  Exact Methods, 1988, 82-84.'
+source_edition: 'M.B. Shakya: Buddhist Himalaya 1.2, Nepal : Nagarjuna Institute of Exact Methods, 1988, 82-84.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -27,7 +26,11 @@ namo bhagavatyai āryaprajñāpāramitāyai //
 
 evaṃ mayā śrutam / ekasmin samaye bhagavān rājagṛhe viharatisma gṛdhrakūṭe parvate mahatā bhikṣusaṃghena sārdhamardhatrayodaśabhirbhikṣuśatairanekairbrahmaśakralokapālairdevanāgayakṣagandharvāsuragarūḍakinnaramahoragairūpāsakopāsikābhiḥ sārdham /
 
-tatra khalu bhagavān āyuṣmantaṃ subhūtiṃmāmantrayate sma / ye kecit subhūte śrāvakamārgaḥ śikṣitukāmena prajñāpāramitā śrotavyā udgṛhītavyā dhārayitavyā vācayitavyādeśayitavyā paryavāptavyā / ihaiva prajñāpāramitāyāmupāyakauśalya samanvāgatena bodhisattvena mahāsattvena sarvabuddhadharmasamudāgamāya yogaḥ karaṇīyaḥ / tatkasya hetoḥ? iha prajñāpāramitāyāṃ vistareṇa sarvabuddhadharmā nirdiṣṭāḥ / yatra bodhisattvena śikṣitavyam, ye kecit subhūte kuśaladharmā bodhipakṣāḥ śrāvakadharmā vā pratyeka buddhadharmā vā bodhisatvadharmā vā buddhadharmā vā / bodhipakṣāḥ śrāvakadharmāḥ pratyekabuddhadharmā bodhisatvadharmāstvaṃ te prajñāpāramitāyāmantargatāmanupraviṣṭāḥ saṃgrahasamavasaraṇaṃ gacchanti / bhagavānāha - tadyathā subhūte dānapāramiutā śīlapāramitā kṣāntipāramitā vīryapāramitā dhyānapāramitā prajñāpāramitā / adhyātmaśūnyatā vahirdhāśūnyatā adhyātmavahirdhāśūnyatā śūnyatā śūnyatā mahāśūnyatā paramārthaśūnyatā saṃskṛtaśūnyatā asaṃskṛtaśūnyatā atyanta śūnyatā anavarāgraśūnyatā anavakāraśūnyatā prakṛtiśūnyatā sarvadharmaśūnyatā svalakṣaṇaśūnyatā anupalambhaśūnyatā abhāvaśūnyatā svabhāvaśūnyatā abhāvasvabhāvaśūnyatā / catvāri smṛutyupasthānāni / catvāri samyakprahāṇāni / catvāri ṛddhipādāni / pañcendriyāṇi / pañcabalāni / saptabodhyaṅgāni / āryāṣṭāṅgikamārgāḥ // catvāri dhyānāni / catvāri pramāṇāni / catasra ārūpyasamāpattayaḥ / aṣṭau vimokṣāḥ / navānupūrvavihārasamāpattayaḥ / sarvadhāraṇīmukhāni / daśatathāgatabalāni / catvāri vaiśāradyāni / catasraḥ pratisaṃvidaḥ / mahamaitrī mahākarūṇā / aṣṭādaśāveṇikabuddhadharmāḥ śrotāpattiphalaṃ sakṛdāgāmiphalaṃ anāgāmiphalaṃ sarvajñatā ca //
+tatra khalu bhagavān āyuṣmantaṃ subhūtiṃmāmantrayate sma / ye kecit subhūte śrāvakamārgaḥ śikṣitukāmena prajñāpāramitā śrotavyā udgṛhītavyā dhārayitavyā vācayitavyādeśayitavyā paryavāptavyā / ihaiva prajñāpāramitāyāmupāyakauśalya samanvāgatena bodhisattvena mahāsattvena sarvabuddhadharmasamudāgamāya yogaḥ karaṇīyaḥ / tatkasya hetoḥ? iha prajñāpāramitāyāṃ vistareṇa sarvabuddhadharmā nirdiṣṭāḥ / yatra bodhisattvena śikṣitavyam, ye kecit subhūte kuśaladharmā bodhipakṣāḥ śrāvakadharmā vā pratyeka buddhadharmā vā bodhisatvadharmā vā buddhadharmā vā / bodhipakṣāḥ śrāvakadharmāḥ pratyekabuddhadharmā bodhisatvadharmāstvaṃ te prajñāpāramitāyāmantargatāmanupraviṣṭāḥ saṃgrahasamavasaraṇaṃ gacchanti /
+
+bhagavānāha - tadyathā subhūte dānapāramiutā śīlapāramitā kṣāntipāramitā vīryapāramitā dhyānapāramitā prajñāpāramitā / adhyātmaśūnyatā vahirdhāśūnyatā adhyātmavahirdhāśūnyatā śūnyatā śūnyatā mahāśūnyatā paramārthaśūnyatā saṃskṛtaśūnyatā asaṃskṛtaśūnyatā atyanta śūnyatā anavarāgraśūnyatā anavakāraśūnyatā prakṛtiśūnyatā sarvadharmaśūnyatā svalakṣaṇaśūnyatā anupalambhaśūnyatā abhāvaśūnyatā svabhāvaśūnyatā abhāvasvabhāvaśūnyatā / catvāri smṛutyupasthānāni / catvāri samyakprahāṇāni / catvāri ṛddhipādāni / pañcendriyāṇi / pañcabalāni / saptabodhyaṅgāni / āryāṣṭāṅgikamārgāḥ // catvāri dhyānāni / catvāri pramāṇāni /
+
+catasra ārūpyasamāpattayaḥ / aṣṭau vimokṣāḥ / navānupūrvavihārasamāpattayaḥ / sarvadhāraṇīmukhāni / daśatathāgatabalāni / catvāri vaiśāradyāni / catasraḥ pratisaṃvidaḥ / mahamaitrī mahākarūṇā / aṣṭādaśāveṇikabuddhadharmāḥ śrotāpattiphalaṃ sakṛdāgāmiphalaṃ anāgāmiphalaṃ sarvajñatā ca //
 
 iyameva subhūte kuśaladharmā bodhipakṣāḥ śrāvakadharmāḥ pratyekabuddhadharmāḥ / yatra prajñāpāramitāyāmantargatā anupraviṣṭāḥ sagrahasamavasaraṇaṃ gacchanti /
 

@@ -3,40 +3,27 @@ title: Buddhist stotras
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_buddhist-stotras
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_buddhist-stotras.xml
-source_edition: (1) Hartmann 1988 (Anaparāddhastotra of Mātṛceṭa and unknown Stotra,
-  ed. Jens-Uwe Hartmann, "Neue Aśvaghośa- und Mātṛceṭa-Fragmente aus Ostturkistan",
-  Nachrichten der Akademie der Wissenschaften in Göttingen, 55-92); (2) Hartmann 1997
-  (Praṇāmastava, ed. Jens-Uwe Hartmann, "Der Praṇāmastava. Ein Buddhastotra aus den
-  Gilgit-Funden", Bauddhavidyāsudhākaraḥ. Studies in Honour of Heinz Bechert on the
-  Occasion of His 65th Birthday, ed. Petra Kieffer-Pülz u. J.-U. Hartmann, Swisttal-Odendorf
-  (Indica et Tibetica, 30), 285-296); (3) Lévi 1929 (Sattvārādhanastava, ed. Sylvain
-  Lévi, "Autour d'Aśvaghoṣa", JA 1929, 264-266); (4) Schlingloff 1955 (Munayastava,
-  Rāhulastava, Saṅghastotrastava, and other hymns, ed. Dieter Schlingloff, Buddhistische
-  Stotras aus ostturkistanischen Sanskrittexten, Berlin 195 [Sanskrittexte aus den
-  Turfanfunden, 1], 82-116)
+source_edition: (1) Hartmann 1988 (Anaparāddhastotra of Mātṛceṭa and unknown Stotra, ed. Jens-Uwe Hartmann, "Neue Aśvaghośa- und Mātṛceṭa-Fragmente aus Ostturkistan", Nachrichten der Akademie der Wissenschaften in Göttingen, 55-92); (2) Hartmann 1997 (Praṇāmastava, ed. Jens-Uwe Hartmann, "Der Praṇāmastava. Ein Buddhastotra aus den Gilgit-Funden", Bauddhavidyāsudhākaraḥ. Studies in Honour of Heinz Bechert on the Occasion of His 65th Birthday, ed. Petra Kieffer-Pülz u. J.-U. Hartmann, Swisttal-Odendorf (Indica et Tibetica, 30), 285-296); (3) Lévi 1929 (Sattvārādhanastava, ed. Sylvain Lévi, "Autour d'Aśvaghoṣa", JA 1929, 264-266); (4) Schlingloff 1955 (Munayastava, Rāhulastava, Saṅghastotrastava, and other hymns, ed. Dieter Schlingloff, Buddhistische Stotras aus ostturkistanischen Sanskrittexten, Berlin 195 [Sanskrittexte aus den Turfanfunden, 1], 82-116)
 contributors:
 - 'data entry: Jens-Uwe Hartmann'
 - 'contribution to GRETIL: Jens-Uwe Hartmann'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Buddhist stotras
 
-Anaparāddhastotra of Mātṛceṭa (metre: Śārdūlavikrīḍita, incomplete;
-
-Hartmann 1988: p. 74 ff.; text reconstruction here includes the
-
-fragment Hoernle 149/250 (=British Library, Or. 15009/149) not yet available for the original edition)
+Anaparāddhastotra of Mātṛceṭa (metre: Śārdūlavikrīḍita, incomplete; Hartmann 1988: p. 74 ff.; text reconstruction here includes the fragment Hoernle 149/250 (=British Library, Or. 15009/149) not yet available for the original edition)
 
 x x x x x x x x x x x x t karmaṇyatām āhṛtāḥ || 10
+
 kaḥ kasyānuśayasya bhe x x x x x x ryavaiśeṣiko  
 yo yasmiṃ pravibhajya vi x x x x x x kabhedas tvayā |  
 ko vā tatra tathā tathā k. x dadhat siddhiṃ na saṃprāptavāṃ  
@@ -119,8 +106,7 @@ mā ratnatraya[sa]ṃ[ś]rayakṣaṇam ṛte janmā[ni] teṣāṃ tv x x || 26
 
 anaparāddhastotraṃ samāptaṃ kṛtir ācāryasthaviramātṛceṭasya ||
 
-Unknown Stotra (ms. found in Charkhlik at the southern route of the Silk Road,  
-script of the 4th/5th centuries; incomplete; Hartmann 1988: 90)
+Unknown Stotra (ms. found in Charkhlik at the southern route of the Silk Road, script of the 4th/5th centuries; incomplete; Hartmann 1988: 90)
 
 x ... [a]dbhutaguṇe tvayi kalyāṇacetasi |  
 vikkriyāṃ nāspadaṃ lebhe yathā dh. ... ||
@@ -221,8 +207,7 @@ sarve sattvā dharmasatattvāmṛtabhājaḥ ||
 
 || praṇāmastavaḥ ||
 
-Sattvārādhanastava (metre: Vasantatilakā, Śārdūlavikrīḍita,  
-Mandākrāntā; Lévi 1929)
+Sattvārādhanastava (metre: Vasantatilakā, Śārdūlavikrīḍita, Mandākrāntā; Lévi 1929)
 
 3 [sattvopa]kāram adhikṛtya gato 'smi siddhiṃ  
 sattvārtham eva tanum eṣa samudvahāmi |  
@@ -239,7 +224,7 @@ māṃsāni śoṇitavaśe nayane śarīram |
 yeṣāṃ priyatvam adhikṛtya mayojjhitāni  
 yas tān viheṭhayati tena viheṭhito 'ham ||
 
-6. sattvopakāraparamā hi mamāgrapūjā  
+6\. sattvopakāraparamā hi mamāgrapūjā  
 sattvāpakāraparamaś ca parābhavaḥ syāt |  
 x x x x x x x x x x x x x x  
 x x x x x x x x x x x x x x ||
@@ -293,14 +278,9 @@ vinītacitto x x x x x [pada]vidāṃ varaḥ || 11
 
 [sarvabhūt]ānukampakaḥ (16b)
 
-x x x x x x x x x x x x śivaḥ sukhī |  
-tīrṇa x x x x x x x x x x [ma]noratha[ḥ] 17
+x x x x x x x x x x x x śivaḥ sukhī | tīrṇa x x x x x x x x x x [ma]noratha[ḥ] 17
 
-Munayastava (Schlingloff 1955: 85-88, including the additions of Pauly
-
-in JA 1957: 304 and 1959: 227 and the unpublished fragment
-
-Pelliot Skt. bleu 164)
+Munayastava (Schlingloff 1955: 85-88, including the additions of Pauly in JA 1957: 304 and 1959: 227 and the unpublished fragment Pelliot Skt. bleu 164)
 
 munaye lokanāthāya naravīrāya dhīmate |  
 sarvasattvāśayajñāya namas tasmai maharṣaye || 1
@@ -420,9 +400,7 @@ kṛtsnaṃ jagad idaṃ nātha kaḍatratvam upāgatam || 14
 sarvalokena sarvajña yad duḥkham anubhūyate |  
 tad ātmani samāveśya tvaṃ cakartha ciraṃ śramam || 15
 
-karuṇaikarasaṃ vīraṃ dīrghakālahitaiṣiṇam r̥̄́
-
-svaṃ nāthaṃ tvāṃ na jānīte mohena kṛpaṇaṃ jagat ō 16
+karuṇaikarasaṃ vīraṃ dīrghakālahitaiṣiṇam r̥̄́ svaṃ nāthaṃ tvāṃ na jānīte mohena kṛpaṇaṃ jagat ō 16
 
 bahudoṣo 'py ayaṃ lokaḥ sabhāgya iti me matiḥ |  
 tvaṃ yasyaivaṃvidho nātha cirāt prabhṛticintakaḥ || 17
@@ -438,9 +416,7 @@ tvām avāpya va x x x x x si x sunirvṛtaḥ || 20
 
 [rā]hulas[t]avaḥ sa[māptaḥ] ||
 
-Saṅghastotrastava (Schlingloff 1955: 92-94, including the additions
-
-of Pauly in JA 1957: 292 ff.)
+Saṅghastotrastava (Schlingloff 1955: 92-94, including the additions of Pauly in JA 1957: 292 ff.)
 
 vasan veṇuvane śāstā saṃbuddho [dvipado]tt[a]m[a]ḥ |  
 purato bhikṣusaṃghasya [bhi]kṣasaṃgham avarṇayat || 1
@@ -493,38 +469,27 @@ mahānubhāvā ye 'rhantaḥ iha saṃghe vasanti te || 16
 kampayanti mahīṃ x x sasamudrasaparvatām |  
 lābhinaḥ pra x x x x iha saṃghe vasanti te || 17
 
-maharddhikā ṛddhimantaḥ svacittavaśavartinaḥ |  
-spṛśantaḥ śaśinaṃ sūryam iha saṃghe vasanti te || 17/18
+maharddhikā ṛddhimantaḥ svacittavaśavartinaḥ | spṛśantaḥ śaśinaṃ sūryam iha saṃghe vasanti te || 17/18
 
-dānaṃ śīlaṃ mahākṣāntiṃ vīryam dhyānaṃ tathaiva ca |  
-prajñāpāramitāḥ prāptā iha saṃghe vasanti te || 18/19
+dānaṃ śīlaṃ mahākṣāntiṃ vīryam dhyānaṃ tathaiva ca | prajñāpāramitāḥ prāptā iha saṃghe vasanti te || 18/19
 
-bodhipākṣikadharmā ye saptatriṃśad udāhṛtāḥ |  
-ye samānaya vartanta iha saṃghe vasanti te || 19/20
+bodhipākṣikadharmā ye saptatriṃśad udāhṛtāḥ | ye samānaya vartanta iha saṃghe vasanti te || 19/20
 
-Pauly: bodhipakṣikadharmā ye saptatriṃśad subhāvitāḥ |  
-ye samādāya vartanta iha saṃghe vasanti te || 19/20
+Pauly: bodhipakṣikadharmā ye saptatriṃśad subhāvitāḥ | ye samādāya vartanta iha saṃghe vasanti te || 19/20
 
-prajñāvimuktās traividyāḥ ṣaḍabhijñā maharddhikāḥ |  
-tribodhiprasthitāś cāryā iha saṃghe vasanti te || 20/21
+prajñāvimuktās traividyāḥ ṣaḍabhijñā maharddhikāḥ | tribodhiprasthitāś cāryā iha saṃghe vasanti te || 20/21
 
-stutva stutiśataiḥ stotraḥ saṃgharatnaṃ maharṣiṇā |  
-atha sarvajagannāthaḥ punar attamano 'bravīt || 21/22
+stutva stutiśataiḥ stotraḥ saṃgharatnaṃ maharṣiṇā | atha sarvajagannāthaḥ punar attamano 'bravīt || 21/22 Pauly in d: punar uttaram abravīt
 
-Pauly in d: punar uttaram abravīt
-
-nāsti buddhasamo śāstā nāsti dharmasamo dhvajaḥ |  
-nāsti saṃghasamaṃ kṣetraṃ tasmāt saṃghe prasīdata || 22/23
+nāsti buddhasamo śāstā nāsti dharmasamo dhvajaḥ | nāsti saṃghasamaṃ kṣetraṃ tasmāt saṃghe prasīdata || 22/23
 
 saṃghastotrastavaḥ samāptaḥ ||
 
 "Udgatastotra" (Schlingloff 1955: 94-100)
 
-tvam anāyakasya jagato 'sya
-
+tvam anāyakasya jagato 'sya  
 para x x x kād vinayakaḥ |  
-naikabhayaparivṛtasya mahac
-
+naikabhayaparivṛtasya mahac  
 ch. x x x x x x x x x x x raḥ || 5
 
 tvam anīkṣaṇe jagati cakṣur  
@@ -543,15 +508,12 @@ prā[pa]yasi kim u śubhair vacanaiḥ
 samabhiṣt[u]vantam akhilena cetasā || 9
 
 pratigṛhyatām tad anukampayā mama || 10
-sacarācare jagati nāsti
 
-tava guṇasamaḥ kuto 'dhi[kaḥ] | (12a-b)
+sacarācare jagati nāsti tava guṇasamaḥ kuto 'dhi[kaḥ] | (12a-b)
 
-x x x x x x x x x x
-
+x x x x x x x x x x  
 x x x x x x x x x x |  
-pūrṇam iva śaśinam abhyuditaṃ
-
+pūrṇam iva śaśinam abhyuditaṃ  
 na hi x x sti tava paśyatāṃ mukham || 15
 
 savitṛprabhābhir iva m[erur]  
@@ -565,7 +527,9 @@ x x x x x x [u]petya varaṃ
 jalavat prasādam upayān[ti] x x x || 19
 
 [sa]mupaśritaṃ tviḍ iva paṅkajākaram || 27
+
 paripiṇḍitaṃ karatal[e] yathā sthitam || 28
+
 x x x x x x x bhābaddham  
 anupaśa[ma] x x x x x |  
 x x x x x x x x x x x  
@@ -606,9 +570,7 @@ x x x x x x x x x x x |
 x x x x x x x x x x x x  
 x x x x x x x x x x x x x x || 39
 
-(For the reworking of verses 32-39 in another ms see below
-
-at the end of the stotra)
+(For the reworking of verses 32-39 in another ms see below at the end of the stotra)
 
 pra x x x x x cakṛṣe tvam  
 iha parahitāya niścitam |  
@@ -659,11 +621,9 @@ tava vākṣ[u] bhābhir i x x x (62a)
 
 Reworking of the verses 32-39 in another ms (Schlingloff 1955: 98 ff.)
 
-atṛpas svayaṃ tvam amṛtasya
-
+atṛpas svayaṃ tvam amṛtasya  
 x x x x x x x x x x |  
-x x x x x x [ti]tarpayiṣur
-
+x x x x x x [ti]tarpayiṣur  
 nikhilena taj jagati samvyabībhajaḥ || 31
 
 ataras tvam ārtijalapūrṇa[m]  
@@ -738,9 +698,7 @@ mātṛvādhaya drugdhamanasko mṛgagaṇapa x x x x x gaṇarabhasaḥ |
 aṅgulimālo yena vinīto gaja iva daśaśatanara x x ma x x ḥ  
 sārathimukhyaṃ taṃ bata vande bhuvi divi nabhasi ca x x x x x x x || 10
 
-"Preis der Erleuchtung Buddhas"
-
-(metre: Vasantatilakā; Schlingloff 1955: 104-108)
+"Preis der Erleuchtung Buddhas" (metre: Vasantatilakā; Schlingloff 1955: 104-108)
 
 tṛṣṇājalaṃ x x x x x x x x x x  
 x x x x x x x x x x x x x x |  
@@ -784,10 +742,8 @@ x x x x x x x x x x x x x s tvam || 36
 
 dṛṣṭvā jagaj jananarogajarāntakārtaṃ
 
-ba x x x x x x x x x x x x x
-
-x x x x x x x x x x x x x x m
-
+ba x x x x x x x x x x x x x  
+x x x x x x x x x x x x x x m  
 āvīvṛtas tvam iha nāyaka dharmacakram || 37
 
 "Preis des Körpers Buddhas (1)" (metre: Āryagīti; Schlingloff 1955: 108-111)
@@ -834,9 +790,7 @@ vaktre rarāja vimale svavapur vahantī || 11
 
 "Brāhmaṇakṛtastava" (metre: Vaṃśastha; Schlingloff 1955: 33-34, 114-115)
 
-[pṛ]thaggaṇair apratigarjitaṃ kva cin
-
-mṛgendravad garjasi siṃhagarjitam || 48
+[pṛ]thaggaṇair apratigarjitaṃ kva cin mṛgendravad garjasi siṃhagarjitam || 48
 
 alaṃkṛtā samyag avandhy. x x x  
 x x x x x x x x x x x x |  
@@ -875,9 +829,7 @@ yasyāṃ manasaḥ pariplavā iti || 55
 
 brāhmaṇakrtastava samāptaḥ ||
 
-"Versteile des auf den Brāhmaṇakrtastava folgenden Stotra"
-
-(metre: Indravajrā; Schlingloff 1955: 34, 115)
+"Versteile des auf den Brāhmaṇakrtastava folgenden Stotra" (metre: Indravajrā; Schlingloff 1955: 34, 115)
 
 x x x x x x x x x x x  
 x x x x x x x x x x x |  
@@ -915,12 +867,7 @@ Unknown stotra (metre: Bhujaṅgavijṛṃbhita; Schlingloff 1955: 49, 115)
 
 nnāthaṃ lokasyāsya prayata iha tam ṛṣivṛṣabhaṃ nato 'smi ta x x tam || 2
 
-yaḥ saṃsāre x x x x viṣayasukhavimu x x x x x x bhavakātaro
-
-x x x x x x matvā yuvati x x x t[a]va x x yāñ jahau vi x x x yam |  
-yaś cāraṇyaṃ puṇyaṃ prāpya svayam ajaram amaram abhayaṃ padaṃ samāptavā[n]
-
-...
+yaḥ saṃsāre x x x x viṣayasukhavimu x x x x x x bhavakātaro x x x x x x matvā yuvati x x x t[a]va x x yāñ jahau vi x x x yam | yaś cāraṇyaṃ puṇyaṃ prāpya svayam ajaram amaram abhayaṃ padaṃ samāptavā[n] ...
 
 "Einzelner Vers" (Schlingloff 1955: 115)
 
@@ -960,12 +907,7 @@ tvā vismito narapatiḥ satato x x x || 24
 
 Unknown stotra (metre: Śikhariṇī; Schlingloff 1955: 67, 115)
 
-vicitrair vyāsaṅgair urasi śatavarś[ai]r iva x x
-
-x x x x x x x x x x x x x x x x taḥ |  
-janas tvā saṃprāpya vyasanaśatatapto daśapa x
-
-x x x x x x x x x x x vigāhyoṣṇavihataḥ | 7
+vicitrair vyāsaṅgair urasi śatavarś[ai]r iva x x x x x x x x x x x x x x x x x x taḥ | janas tvā saṃprāpya vyasanaśatatapto daśapa x x x x x x x x x x x x vigāhyoṣṇavihataḥ | 7
 
 madakrodhatrāsapra x x x x x x x x x x  
 [vimu]kto nirdvandvaś carasi satataṃ śītalamanā[ḥ] |  
@@ -978,23 +920,17 @@ Vasantatilakāstava (Schlingloff 1955: 116)
 x x x x x x x x x x x rabhās[ā]n  
 puṣpānvit[ā]n daśaguṇān varabodhisattvān || 35
 
-stutvāvalokiteśa[ṃ] yat [p]u[ṇ]y[a]m ārjitaṃ mayā tena
-
-jananamaraṇārṇavagataṃ lokam imaṃ tārayeyam aham iti || 36
+stutvāvalokiteśa[ṃ] yat [p]u[ṇ]y[a]m ārjitaṃ mayā tena jananamaraṇārṇavagataṃ lokam imaṃ tārayeyam aham iti || 36
 
 va[sa]ntatilak[ā]stavaḥ samāptaḥ ||
 
-"Lehrgedichte aus Sammelhandschriften der Gruppe Buddhastotras"
+"Lehrgedichte aus Sammelhandschriften der Gruppe Buddhastotras" (Schlingloff, p. 118)
 
-(Schlingloff, p. 118)
+1\. metre: Upajāti
 
-1. metre: Upajāti
-
-prakāśitaṃ dharmavaraṃ praṇītaṃ
-
+prakāśitaṃ dharmavaraṃ praṇītaṃ  
 sudurdṛśaṃ śāntikaraṃ prajāyai |  
-niryāṇikaṃ sarvaduḥkhakṣayāya
-
+niryāṇikaṃ sarvaduḥkhakṣayāya  
 svayambhuvijñānabalair upetam || 1
 
 taṃ dharmaṃ śrutvā vyapanītakāṃkṣāś  
@@ -1017,11 +953,11 @@ dharmo yaḥ svākhyāto jinapraśataḥ |
 taṃ prāpya dharmaṃ hy amṛtaṃ variṣṭhaṃ  
 careta vidvā satatāpramattāḥ || 5
 
-2. metre: Śloka  
+2\. metre: Śloka  
 putramāṃsāni bhuñjanta ātmamāṃsaṃ tathāpare |  
 bahupretasahasrāṇām annpānaṃ na vidyate ||
 
-3. metre: Śloka  
+3\. metre: Śloka  
 ye buddhaṃ śaraṇaṃ yānti na te gacchanti durgatim  
 prahāya mānuṣān kāyān divyān kāyān upāsate ||
 

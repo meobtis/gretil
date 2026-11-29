@@ -3,6 +3,7 @@ title: Vijñānabhairava
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_vijJAnabhairava
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vijJAnabhairava.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: Marino Faliero'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---
@@ -44,6 +44,7 @@ prasādaṃ kuru me nātha niḥśeṣaṃ chinddhi saṃśayam |
 bhairava uvāca |
 
 sādhu sādhu tvayā pṛṣṭaṃ tantrasāram idam priye || 7 ||
+
 gūhanīyatamam bhadre tathāpi kathayāmi te |  
 yatkiṃcit sakalaṃ rūpaṃ bhairavasya prakīrtitam || 8 ||
 
@@ -181,6 +182,7 @@ dṛḍhabuddher dṛḍhībhūtaṃ tattvalakṣyam pravartate || 50 ||
 yathā tathā yatra tatra dvādaśānte manaḥ kṣipet ||
 
 pratikṣaṇaṃ kṣīṇavṛtter vailakṣaṇyaṃ dinair bhavet || 51 ||
+
 kālāgninā kālapadād utthitena svakam puram |  
 pluṣṭam vicintayed ante śāntābhāsas tadā bhavet || 52 ||
 
@@ -403,6 +405,7 @@ na ca tadvyatirekteṇa paro 'stīty advayā gatiḥ || 124 ||
 samaḥ śatrau ca mitre ca samo mānāvamānayoḥ ||
 
 brahmaṇaḥ paripūrṇatvāt iti jñātvā sukhī bhavet || 125 ||
+
 na dveṣam bhāvayet kvāpi na rāgam bhāvayet kvacit |  
 rāgadveṣavinirmuktau madhye brahma prasarpati || 126 ||
 
@@ -456,6 +459,7 @@ jīvann api vimukto 'sau kurvann api na lipyate |
 śrī devī uvāca |
 
 idaṃ yadi vapur deva parāyāś ca maheśvara || 142 ||
+
 evamuktavyavasthāyāṃ japyate ko japaś ca kaḥ |  
 dhyāyate ko mahānātha pūjyate kaś ca tṛpyati || 143 ||
 
@@ -464,6 +468,7 @@ hūyate kasya vā homo yāgaḥ kasya ca kiṃ katham |
 śrī bhairava uvāca |
 
 eṣātra prakriyā bāhyā sthūleṣv eva mṛgekṣaṇe || 144 ||
+
 bhūyo bhūyaḥ pare bhāve bhāvanā bhāvyate hi yā |  
 japaḥ so 'tra svayaṃ nādo mantrātmā japya īdṛśaḥ || 145 ||
 
@@ -519,6 +524,6 @@ devadeva māhadeva paritṛptāsmi śaṅkara |
 rudrayāmalatantrasya sāram adyāvadhāritam || 161 ||
 
 sarvaśaktiprabhedānāṃ hṛdayaṃ jñātam adya ca |  
-ity uktvānanditā devi ka.ṅthe lagnā śivasya tu || 162 ||
+ity uktvānanditā devi ka.ṅthe lagnā śivasya tu || 162 ||[^1]
 
- *(Gandharva-nagaram / DSO Sanskrit Archive)*
+[^1]: Gandharva-nagaram / DSO Sanskrit Archive

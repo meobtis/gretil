@@ -3,6 +3,7 @@ title: Ṛgvedavedāṅgajyotiṣa
 category: Sastra / Astrology, astronomy, mathematics
 section: Sastra / Astrology, astronomy, mathematics
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_lagadha-RgvedavedAGgajyotiSa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_lagadha-RgvedavedAGgajyotiSa.xml
@@ -13,8 +14,7 @@ contributors:
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Jyotiḥśāstra
 ---

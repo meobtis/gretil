@@ -3,6 +3,7 @@ title: Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 
 category: Sastra / Philosophy / Samkhya
 section: Sastra / Philosophy / Samkhya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_tattvasamAsa-4versions
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_tattvasamAsa-4versions.xml
@@ -12,133 +13,186 @@ contributors:
 - 'contribution to GRETIL: Dhaval Patel'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Sāṃkhya
 ---
 
 # Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras,
 
-aṣṭau prakṛtayaḥ || Tats_1 ||
-ṣoḍaśa vikārāḥ || Tats_2 ||
-puruṣaḥ || Tats_3 ||
-traiguṇyam || Tats_4 ||
-saṃcaraḥ || Tats_5 ||
-pratisaṃcaraḥ || Tats_6 ||
-adhyātmam adhibhūtam adhidaivataṃ ca || Tats_7 ||
-pañcābhibuddhayaḥ || Tats_8 ||
-pañca karmayonayaḥ || Tats_9 ||
-pañca vāyavaḥ || Tats_10 ||
-pañca karmātmānaḥ || Tats_11 ||
-pañcaparvāvidyā || Tats_12 ||
-aṣṭāviṃśatidhāśaktiḥ || Tats_13 ||
-navadhā tuṣṭiḥ || Tats_14 ||
-aṣṭadhā siddhiḥ || Tats_15 ||
-daśa mūlikārthāḥ || Tats_16 ||
-anugrahasargaḥ || Tats_17 ||
-caturdaśavidho bhūtasargaḥ || Tats_18 ||
-trividho bandhaḥ || Tats_19 ||
-trividho mokṣaḥ || Tats_20 ||
-trividhaṃ pramāṇam || Tats_21 ||
-trividhaṃ duḥkham || Tats_22 ||
-etat paramparayā yāthātathyam || Tats_23 ||
-etat sarvaṃ jñātvā kṛtakṛtyaḥ syāt || Tats_24 ||
-na punastrividhena duḥkhenābhibhūyate || Tats_25 ||
+aṣṭau prakṛtayaḥ || 1 ||
 
-ALTERNATIVE DIVISION OF THE ABOVE TEXT
+ṣoḍaśa vikārāḥ || 2 ||
 
-according to Bhāvāgaṇeśa's Tattvayāthārthyadīpana comm.
+puruṣaḥ || 3 ||
 
-(cf. separate file)
+traiguṇyam || 4 ||
 
-aṣṭau prakṛtayaḥ || Tats_1 ||
-ṣoḍaśa vikārāḥ || Tats_2 ||
-puruṣaḥ || Tats_3 ||
-traiguṇyam || Tats_4 ||
-saṃcaraḥ || Tats_5 ||
-pratisaṃcaraḥ || Tats_6 ||
-adhyātmam || Tats_7 ||
-adhibhūtam || Tats_8 ||
-adhidaivam || Tats_9 ||
-pañcābhibuddhayaḥ || Tats_10 ||
-pañca karmayonayaḥ || Tats_11 ||
-pañca vāyavaḥ || Tats_12 ||
-pañca karmātmānaḥ || Tats_13 ||
-pañcaparvāvidyā || Tats_14 ||
-aṣṭaviṃśatidhāśaktiḥ || Tats_15 ||
-navadhā tuṣṭiḥ || Tats_16 ||
-aṣṭadhā siddhiḥ || Tats_17 ||
-daśa mūlikārthāḥ || Tats_18 ||
-anugrahasargaḥ || Tats_19 ||
-caturdaśavidho bhūtasargaḥ || Tats_20 ||
-trividho bandhaḥ || Tats_21 ||
-trividho mokṣaḥ || Tats_22 ||
-trividhaṃ pramāṇam || Tats_23 ||
-trividhaṃ duḥkham || Tats_24 ||
-etatparaṃ yāthārthyaṃ etajjñātvā kṛtakṛtyaḥ syānna punastrividhaduḥkhenābhibhūyate || Tats_25 ||
+saṃcaraḥ || 5 ||
 
-ALTERNATIVE DIVISION OF THE ABOVE TEXT
+pratisaṃcaraḥ || 6 ||
 
-according to the Sāṃkhyasūtravivaraṇa comm.
+adhyātmam adhibhūtam adhidaivataṃ ca || 7 ||
 
-(cf. separate file)
+pañcābhibuddhayaḥ || 8 ||
 
-aṣṭau prakṛtayaḥ || Tats_1 ||
-ṣoḍaśa vikārāḥ || Tats_2 ||
-puruṣaḥ || Tats_3 ||
-traiguṇyam || Tats_4 ||
-saṃcaraḥ || Tats_5 || pratisaṃcaraḥ || Tats_6 ||
+pañca karmayonayaḥ || 9 ||
 
-adhyātmam || Tats_7 || adhibhūtam || Tats_8 || adhidaivam || Tats_9 ||
+pañca vāyavaḥ || 10 ||
 
-pañcābhibuddhayaḥ || Tats_10 ||
-pañca karmayonayaḥ || Tats_11 ||
-pañca vāyavaḥ || Tats_12 ||
-pañca karmātmānaḥ || Tats_13 ||
-pañcaparvāvidyā || Tats_14 ||
-aṣṭaviṃśatidhāśaktiḥ || Tats_15 ||
-navadhā tuṣṭiḥ || Tats_16 || aṣṭadhā siddhiḥ || Tats_17 ||
+pañca karmātmānaḥ || 11 ||
 
-daśa mūlikārthāḥ || Tats_18 ||
-anugrahasargaḥ || Tats_19 ||
-caturdaśavidho bhūtasargaḥ || Tats_20 ||
-trividho bandhaḥ || Tats_21 ||
-trividho mokṣaḥ || Tats_22 ||
-trividhaṃ pramāṇam || Tats_23 ||
+pañcaparvāvidyā || 12 ||
 
-ALTERNATIVE VERSION EXTRACTED FROM A SANSKNET FILE
+aṣṭāviṃśatidhāśaktiḥ || 13 ||
 
-of the Sāṃkhyasūtras (cf. separate file)
+navadhā tuṣṭiḥ || 14 ||
 
-1. Tattvapādaḥ
+aṣṭadhā siddhiḥ || 15 ||
 
-aṣṭau prakṛtayaḥ | Tats_1.1 |
-ṣoḍaśa vikārāḥ | Tats_1.2 |
-puruṣaḥ | Tats_1.3 |
-traiguṇyaṃ | Tats_1.4 |
-saṃcaraḥ | Tats_1.5 |
-pratisaṃcaraḥ | Tats_1.6 |
-adhyātmam | Tats_1.7 |
-adhibhūtam | Tats_1.8 |
-adhidaivatam | Tats_1.9 |
-2. Prakīrṇapādaḥ
+daśa mūlikārthāḥ || 16 ||
 
-pañcābhibuddhayaḥ | Tats_2.1 |
-pañca karmayonayaḥ | Tats_2.2 |
-pañca vāyavaḥ | Tats_2.3 |
-pañca karmātmānaḥ | Tats_2.4 |
-pañcaparvāvidyā | Tats_2.5 |
-aṣṭāviṃśatidhāśaktiḥ | Tats_2.6 |
-navadhā tuṣṭiḥ | Tats_2.7 |
-aṣṭadhā siddhiḥ | Tats_2.8 |
-daśa mūlikārthāḥ | Tats_2.9 |
-anugrahaḥ sargaḥ | Tats_2.10 |
-caturdaśavidho bhūtasargaḥ | Tats_2.11 |
-trividho bandhaḥ | Tats_2.12 |
-trividho mokṣaḥ | Tats_2.13 |
-trividhaṃ pramāṇaṃ | Tats_2.14 |
-trividhaṃ duḥkhaṃ | Tats_2.15 |
-etatparaṃ yāthātathyaṃ | Tats_2.16 |
-etatjñātvā kṛtakṛtyaḥ syāt | Tats_2.17 |
-nāsau punaḥ trividhena duḥkhenābhibhūyate nābhibhīyate | Tats_2.18 |
+anugrahasargaḥ || 17 ||
+
+caturdaśavidho bhūtasargaḥ || 18 ||
+
+trividho bandhaḥ || 19 ||
+
+trividho mokṣaḥ || 20 ||
+
+trividhaṃ pramāṇam || 21 ||
+
+trividhaṃ duḥkham || 22 ||
+
+etat paramparayā yāthātathyam || 23 ||
+
+etat sarvaṃ jñātvā kṛtakṛtyaḥ syāt || 24 ||
+
+na punastrividhena duḥkhenābhibhūyate || 25 ||
+
+ALTERNATIVE DIVISION OF THE ABOVE TEXT according to Bhāvāgaṇeśa's Tattvayāthārthyadīpana comm. (cf. separate file)
+
+aṣṭau prakṛtayaḥ || 1 ||
+
+ṣoḍaśa vikārāḥ || 2 ||
+
+puruṣaḥ || 3 ||
+
+traiguṇyam || 4 ||
+
+saṃcaraḥ || 5 ||
+
+pratisaṃcaraḥ || 6 ||
+
+adhyātmam || 7 ||
+
+adhibhūtam || 8 ||
+
+adhidaivam || 9 ||
+
+pañcābhibuddhayaḥ || 10 ||
+
+pañca karmayonayaḥ || 11 ||
+
+pañca vāyavaḥ || 12 ||
+
+pañca karmātmānaḥ || 13 ||
+
+pañcaparvāvidyā || 14 ||
+
+aṣṭaviṃśatidhāśaktiḥ || 15 ||
+
+navadhā tuṣṭiḥ || 16 ||
+
+aṣṭadhā siddhiḥ || 17 ||
+
+daśa mūlikārthāḥ || 18 ||
+
+anugrahasargaḥ || 19 ||
+
+caturdaśavidho bhūtasargaḥ || 20 ||
+
+trividho bandhaḥ || 21 ||
+
+trividho mokṣaḥ || 22 ||
+
+trividhaṃ pramāṇam || 23 ||
+
+trividhaṃ duḥkham || 24 ||
+
+etatparaṃ yāthārthyaṃ etajjñātvā kṛtakṛtyaḥ syānna punastrividhaduḥkhenābhibhūyate || 25 ||
+
+ALTERNATIVE DIVISION OF THE ABOVE TEXT according to the Sāṃkhyasūtravivaraṇa comm. (cf. separate file)
+
+aṣṭau prakṛtayaḥ || 1 ||
+
+ṣoḍaśa vikārāḥ || 2 ||
+
+puruṣaḥ || 3 ||
+
+traiguṇyam || 4 ||
+
+saṃcaraḥ || 5 || pratisaṃcaraḥ || 6 ||
+
+adhyātmam || 7 || adhibhūtam || 8 || adhidaivam || 9 ||
+
+pañcābhibuddhayaḥ || 10 ||
+
+pañca karmayonayaḥ || 11 ||
+
+pañca vāyavaḥ || 12 ||
+
+pañca karmātmānaḥ || 13 ||
+
+pañcaparvāvidyā || 14 ||
+
+aṣṭaviṃśatidhāśaktiḥ || 15 ||
+
+navadhā tuṣṭiḥ || 16 || aṣṭadhā siddhiḥ || 17 ||
+
+daśa mūlikārthāḥ || 18 ||
+
+anugrahasargaḥ || 19 ||
+
+caturdaśavidho bhūtasargaḥ || 20 ||
+
+trividho bandhaḥ || 21 ||
+
+trividho mokṣaḥ || 22 ||
+
+trividhaṃ pramāṇam || 23 ||
+
+ALTERNATIVE VERSION EXTRACTED FROM A SANSKNET FILE of the Sāṃkhyasūtras (cf. separate file)
+
+1\. Tattvapādaḥ
+
+aṣṭau prakṛtayaḥ | 1.1 |  
+ṣoḍaśa vikārāḥ | 1.2 |  
+puruṣaḥ | 1.3 |  
+traiguṇyaṃ | 1.4 |  
+saṃcaraḥ | 1.5 |  
+pratisaṃcaraḥ | 1.6 |  
+adhyātmam | 1.7 |  
+adhibhūtam | 1.8 |  
+adhidaivatam | 1.9 |
+
+2\. Prakīrṇapādaḥ
+
+pañcābhibuddhayaḥ | 2.1 |  
+pañca karmayonayaḥ | 2.2 |  
+pañca vāyavaḥ | 2.3 |  
+pañca karmātmānaḥ | 2.4 |  
+pañcaparvāvidyā | 2.5 |  
+aṣṭāviṃśatidhāśaktiḥ | 2.6 |  
+navadhā tuṣṭiḥ | 2.7 |  
+aṣṭadhā siddhiḥ | 2.8 |  
+daśa mūlikārthāḥ | 2.9 |  
+anugrahaḥ sargaḥ | 2.10 |  
+caturdaśavidho bhūtasargaḥ | 2.11 |  
+trividho bandhaḥ | 2.12 |  
+trividho mokṣaḥ | 2.13 |  
+trividhaṃ pramāṇaṃ | 2.14 |  
+trividhaṃ duḥkhaṃ | 2.15 |  
+etatparaṃ yāthātathyaṃ | 2.16 |  
+etatjñātvā kṛtakṛtyaḥ syāt | 2.17 |  
+nāsau punaḥ trividhena duḥkhenābhibhūyate nābhibhīyate | 2.18 |

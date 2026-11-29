@@ -3,19 +3,17 @@ title: Daśasāhasrikā prajñāpāramitā, 1 and 2 translated from Tibetan
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dazasAhasrikA-prajJApAramitA1-and-2-translated-from-tibetan
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dazasAhasrikA-prajJApAramitA1-and-2-translated-from-tibetan.xml
-source_edition: 'Sten Konow: The Two First Chapters of the Daśasāhasrikā Prajñāpāramitā.
-  Restoration of the Sanskrit Text, Analysis and Index. Oslo : 1941 (Avhandlinger
-  utgitt av det Norske Videnskaps-Akademi i Oslo II. Hist.-Filos. klasse 1941, no.1).'
+source_edition: 'Sten Konow: The Two First Chapters of the Daśasāhasrikā Prajñāpāramitā. Restoration of the Sanskrit Text, Analysis and Index. Oslo : 1941 (Avhandlinger utgitt av det Norske Videnskaps-Akademi i Oslo II. Hist.-Filos. klasse 1941, no.1).'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -46,25 +44,25 @@ bhagavān āha: sarvadharmāḥ śāradvatīputrocyante yaduta pañca skandhā, 
 
 tata āyuṣmān śāradvatīputro bhagavantam etad avocat: katame bhadanta bhagavan pañca skandhāḥ, peyālaṃ yāvat katamāni dvādaśa pratītyasamutpādāṅgāni, katamāni catvāri smṛtyupasthānāni, peyālaṃ yāvat katama āryāṣṭāṅgamārgaḥ, katamaṃ śūnyatāvimokṣamukhaṃ, peyālaṃ yāvat sarvākārajñatā, katamāḥ ṣaṭ pāramitāḥ, peyālaṃ yāvad aśītir anuvyañjanāni?
 
-[DsP_1] evam ukte bhagavān āyuṣmantaṃ śāradvatīputram etad avocat: pañca skandhā iti, śāradvatīputra, ucyante yaduta rūpaṃ, vedanā, saṃjñā, saṃskārā, vijñānam.
+[1] evam ukte bhagavān āyuṣmantaṃ śāradvatīputram etad avocat: pañca skandhā iti, śāradvatīputra, ucyante yaduta rūpaṃ, vedanā, saṃjñā, saṃskārā, vijñānam.
 
-[DsP_2] tatra katamāni dvādaśāyatanāni? ṣaḍ ādhyātmikāni, ṣaḍ bāhyāni. etāny ucyante dvādaśāyatanāni.
+[2] tatra katamāni dvādaśāyatanāni? ṣaḍ ādhyātmikāni, ṣaḍ bāhyāni. etāny ucyante dvādaśāyatanāni.
 
 tatra katamāni ṣaḍ ādhyātmikāny āyatanāni? yaduta cakṣurāyatanaṃ, śrotrāyatanaṃ, ghrāṇāyatanaṃ, jihvāyatanaṃ, kāyāyatanaṃ, manaāyatanam. etāny ucyante ṣaḍ ādhyātmikāny āyatanāni.
 
 tatra katamāni ṣaḍ bāhyāny āyatanāni? yaduta rūpāyatanaṃ, śabdāyatanaṃ, gandhāyatanaṃ, rasāyatanaṃ, spraṣṭavyāyatanaṃ, dharmāyatanam. etāny ucyante ṣaḍ bāhyāny āyatanāni.
 
-[DsP_3] tatra katama aṣṭādaśa dhātavaḥ? yaduta cakṣurdhātū, rūpadhātuś, cakṣurvījñānadhātuḥ; śrotradhātuḥ, śabdadhātuḥ, śrotravijñānadhātuḥ; ghrānadhātur, gandhadhātur, ghrāṇavijñānadhātuḥ; jihvādhātū, rasadhātur, jihvāvijñānadhātuḥ; kāyadhātuḥ, spraṣṭavyadhātuḥ, kāyavijñānadhātuḥ; manodhātur, dharmadhātur, manovijñānadhātuḥ. eta ucyanta aṣṭādaśa dhātavaḥ.
+[3] tatra katama aṣṭādaśa dhātavaḥ? yaduta cakṣurdhātū, rūpadhātuś, cakṣurvījñānadhātuḥ; śrotradhātuḥ, śabdadhātuḥ, śrotravijñānadhātuḥ; ghrānadhātur, gandhadhātur, ghrāṇavijñānadhātuḥ; jihvādhātū, rasadhātur, jihvāvijñānadhātuḥ; kāyadhātuḥ, spraṣṭavyadhātuḥ, kāyavijñānadhātuḥ; manodhātur, dharmadhātur, manovijñānadhātuḥ. eta ucyanta aṣṭādaśa dhātavaḥ.
 
-[DsP_4] tatra katamāni catvāry āryasatyāni? yaduta duḥkham āryasatyaṃ, samudaya āryasatyaṃ, nirodha āryasatyaṃ, mārga āryasatyam. etāny ucyante catvāry āryasatyāni.
+[4] tatra katamāni catvāry āryasatyāni? yaduta duḥkham āryasatyaṃ, samudaya āryasatyaṃ, nirodha āryasatyaṃ, mārga āryasatyam. etāny ucyante catvāry āryasatyāni.
 
-[DsP_5] tatra katamāni dvādaśa pratītyasamutpādāṅgāni? yadutāvidyāpratyayāḥ saṃskārāḥ, saṃskārapratyayaṃ vijñānaṃ, vijñānapratyayaṃ nāmarūpaṃ, nāmarūpapratyayāni ṣaḍ āyatanāni, ṣaḍāyatanapratyayaḥ sparśaḥ, sparśapratyayā vedanā, vedanāpratyayā tṛṣṇā, tṛṣṇāpratyayam upādānam, upādānapratyayo bhavo, bhavapratyayā jātir, jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopayāsāḥ. evam asya kevalasya mahato duḥkhaskandhasya samudayo bhavati.
+[5] tatra katamāni dvādaśa pratītyasamutpādāṅgāni? yadutāvidyāpratyayāḥ saṃskārāḥ, saṃskārapratyayaṃ vijñānaṃ, vijñānapratyayaṃ nāmarūpaṃ, nāmarūpapratyayāni ṣaḍ āyatanāni, ṣaḍāyatanapratyayaḥ sparśaḥ, sparśapratyayā vedanā, vedanāpratyayā tṛṣṇā, tṛṣṇāpratyayam upādānam, upādānapratyayo bhavo, bhavapratyayā jātir, jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopayāsāḥ. evam asya kevalasya mahato duḥkhaskandhasya samudayo bhavati.
 
 avidyānirodhāt saṃskāranirodhaḥ, saṃskāranirodhād vijñānanirodho, vijñānanirodhān nāmarūpanirodho, nāmarūpanirodhāt ṣaḍāyatananirodhaḥ, ṣaḍāyatananirodhāt sparśanirodhaḥ, sparśanirodhād vedanānirodho, vedanānirodhāt tṛṣṇānirodhas, tṛṣṇānirodhād upādānanirodha, upādānanirodhād bhavanirodho, bhavanirodhāj jātinirodho, jātinirodhāj jarāmaraṇaśokaparidevaduḥkhadaurmanasyopayāsanirodhaḥ. evam asya kevalasya duḥkhaskandhasya nirodho bhavati. eṣa ucyate pratītyasamutpādo 'nulomaś ca pratilomaś ca.
 
-[DsP_6] tatra katamāni catvāri smṛtyupasthānāni? yaduta kāye kāyānupaśyanāsmṛtyupasthānaṃ, vedanāsu vedanānupaśyanāsmṛtyupasthānaṃ, citte cittānupaśyanāsmṛtyupasthānaṃ, dharmeṣu dharmānupaśyanāsmṛtyupasthānam. etāny ucyante catvāri smṛtyupasthānāni.
+[6] tatra katamāni catvāri smṛtyupasthānāni? yaduta kāye kāyānupaśyanāsmṛtyupasthānaṃ, vedanāsu vedanānupaśyanāsmṛtyupasthānaṃ, citte cittānupaśyanāsmṛtyupasthānaṃ, dharmeṣu dharmānupaśyanāsmṛtyupasthānam. etāny ucyante catvāri smṛtyupasthānāni.
 
-[DsP_7] tatra katamāni catvāri samyakprahāṇāni? iha bodhisattvo mahāsattvo 'nutpannānāṃ pāpakānām akuśalānāṃ dharmāṇām anutpādāya chandaṃ janayati vyāyacchate vīryam ārabhati cittaṃ pragrhṇāti samyak pradadhāti;
+[7] tatra katamāni catvāri samyakprahāṇāni? iha bodhisattvo mahāsattvo 'nutpannānāṃ pāpakānām akuśalānāṃ dharmāṇām anutpādāya chandaṃ janayati vyāyacchate vīryam ārabhati cittaṃ pragrhṇāti samyak pradadhāti;
 
 utpannānāṃ pāpakānām akuśalānāṃ dharmāṇāṃ prahāṇāya chandaṃ janayati vyāyacchate vīryam ārabhati cittaṃ pragṛhṇāti samyak pradadhāti;
 
@@ -72,23 +70,23 @@ anutpannānāṃ kuśalānāṃ dharmāṇām utpādāya chandaṃ janayati vyā
 
 utpannānāṃ kuśalānāṃ dharmāṇāṃ sthitaye 'saṃpramoṣāya bhūyobhāvanāyai paripūraṇāya chandaṃ janayati vyāyacchate vīryam ārabhati cittaṃ pragṛhṇāti samyak pradadhāti. etāny ucyante catvāri samyakprahāṇāni.
 
-[DsP_8] tatra katame catvāra ṛddhipādāh? yaduta chandasamādhiprahāṇasaṃskārasamanvāgata ṛddhipādo, vīryasamādhiprahāṇasaṃskārasamanvāgata ṛddhipādaś, cittasamādhiprahāṇasaṃskārasamanvāgata ṛddhīpādo, mīmāṃsāsamādhiprahāṇasaṃskārasamanvāgata ṛddhipādaḥ. eta ucyante catvāra ṛddhipādāḥ.
+[8] tatra katame catvāra ṛddhipādāh? yaduta chandasamādhiprahāṇasaṃskārasamanvāgata ṛddhipādo, vīryasamādhiprahāṇasaṃskārasamanvāgata ṛddhipādaś, cittasamādhiprahāṇasaṃskārasamanvāgata ṛddhīpādo, mīmāṃsāsamādhiprahāṇasaṃskārasamanvāgata ṛddhipādaḥ. eta ucyante catvāra ṛddhipādāḥ.
 
-[DsP_9] tatra katamāni pañcendriyāṇi? śraddhendriyaṃ, vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ, prajñendriyam. etāny ucyante pañcendriyāṇi.
+[9] tatra katamāni pañcendriyāṇi? śraddhendriyaṃ, vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ, prajñendriyam. etāny ucyante pañcendriyāṇi.
 
-[DsP_10] tatra katamāni pañca balāni? śraddhābalaṃ, vīryabalaṃ, smṛtibalaṃ, samādhibalaṃ, prajñābalam. etāny ucyante pañca balāni.
+[10] tatra katamāni pañca balāni? śraddhābalaṃ, vīryabalaṃ, smṛtibalaṃ, samādhibalaṃ, prajñābalam. etāny ucyante pañca balāni.
 
-[DsP_11] tatra katamāni sapta bodhyaṅgāni? yaduta smṛtisaṃbodhyaṅgaṃ, dharmapravicayasaṃbodhyaṅgaṃ, vīryasaṃbodhyaṅgaṃ, prītisaṃbodhyaṅgaṃ, prasrabdhisaṃbodhyaṅgaṃ, samādhisaṃbodhyaṅgam, upekṣāsaṃbodhyaṅgam. etāny ucyante sapta bodhyaṅgāni.
+[11] tatra katamāni sapta bodhyaṅgāni? yaduta smṛtisaṃbodhyaṅgaṃ, dharmapravicayasaṃbodhyaṅgaṃ, vīryasaṃbodhyaṅgaṃ, prītisaṃbodhyaṅgaṃ, prasrabdhisaṃbodhyaṅgaṃ, samādhisaṃbodhyaṅgam, upekṣāsaṃbodhyaṅgam. etāny ucyante sapta bodhyaṅgāni.
 
-[DsP_12] tatra katama āryāṣṭāṅgamārgaḥ? yaduta samyagdṛṣṭiḥ, samyaksaṃkalpaḥ, samyagvāk, samyakkarmāntaḥ, samyagājīvaḥ, samyagvyāyāmaḥ, samyaksmṛtiḥ, samyaksamādhiḥ. eṣa ucyata āryāṣṭāngamārgaḥ.
+[12] tatra katama āryāṣṭāṅgamārgaḥ? yaduta samyagdṛṣṭiḥ, samyaksaṃkalpaḥ, samyagvāk, samyakkarmāntaḥ, samyagājīvaḥ, samyagvyāyāmaḥ, samyaksmṛtiḥ, samyaksamādhiḥ. eṣa ucyata āryāṣṭāngamārgaḥ.
 
-[DsP_13] tatra katamac chūnyatāvimokṣamukham? yaduta sarvadharmasvalakṣaṇatāśūnyapratyavekṣaṇacittasthitir vimokṣamukham. etad ucyate śūnyatāvimokṣamukham.
+[13] tatra katamac chūnyatāvimokṣamukham? yaduta sarvadharmasvalakṣaṇatāśūnyapratyavekṣaṇacittasthitir vimokṣamukham. etad ucyate śūnyatāvimokṣamukham.
 
-[DsP_14] tatra katamad animittaṃ vimokṣamukham? yaduta sarvadharmasvalakṣaṇatānimittapratyavekṣaṇacittasthitir animittavimokṣamukham. etad ucyate 'nimittaṃ vimokṣamukham.
+[14] tatra katamad animittaṃ vimokṣamukham? yaduta sarvadharmasvalakṣaṇatānimittapratyavekṣaṇacittasthitir animittavimokṣamukham. etad ucyate 'nimittaṃ vimokṣamukham.
 
-[DsP_15] tatra katamad apraṇihitaṃ vimokṣamukham? yaduta sarvadharmānabhisaṃskāre 'nabhisaṃskāracittasthitir apraṇihitavimokṣamukham. etad ucyate 'praṇihitaṃ vimokṣamukham.
+[15] tatra katamad apraṇihitaṃ vimokṣamukham? yaduta sarvadharmānabhisaṃskāre 'nabhisaṃskāracittasthitir apraṇihitavimokṣamukham. etad ucyate 'praṇihitaṃ vimokṣamukham.
 
-[DsP_16] tatra katamāni catvāri dhyānāni? yaduta viviktaṃ kāmair viviktaṃ pāpakair akuśalair dharmaiḥ savitarkaṃ savicāraṃ vivekajaṃ prītisukhaṃ prathamaṃ dhyānam upasaṃpadya viharati;
+[16] tatra katamāni catvāri dhyānāni? yaduta viviktaṃ kāmair viviktaṃ pāpakair akuśalair dharmaiḥ savitarkaṃ savicāraṃ vivekajaṃ prītisukhaṃ prathamaṃ dhyānam upasaṃpadya viharati;
 
 sa vitarkavicārāṇām upaśamād adhyātmaṃ saṃprasādāc cetasa ekotībhāvad avitarkam avicāraṃ samādhijaṃ prītisukhaṃ dvitīyaṃ dhyānam upasaṃpadya viharati;
 
@@ -96,11 +94,11 @@ sa prīter virāgād upekṣako viharati smṛtimān saṃprajānan, sukhaṃ ca
 
 sa sukhasya ca prahāṇād duḥkhasya ca prahāṇāt pūrvam eva saumanasyadaurmanasyayor astaṃgamād aduḥkhāsukham upekṣāsmṛtipariśuddhaṃ caturthaṃ dhyānam upasaṃpadya viharati. etāny ucyante catvāri dhyānāni.
 
-[DsP_17] tatra katamāni catvāry apramāṇāni? yaduta maitrī, karuṇā, muditā, upekṣā. etāny ucyante catvāry apramāṇāni.
+[17] tatra katamāni catvāry apramāṇāni? yaduta maitrī, karuṇā, muditā, upekṣā. etāny ucyante catvāry apramāṇāni.
 
-[DsP_18] tatra katamāś catasra ārūpyasamāpattayaḥ? yadutākāśānantyāyatanaṃ, vijñānānantyāyatanam, ākiñcanyāyatanaṃ, naivasaṃjñānāsaṃjñāyatanam. etā ucyante catasra ārūpyasamāpattayaḥ.
+[18] tatra katamāś catasra ārūpyasamāpattayaḥ? yadutākāśānantyāyatanaṃ, vijñānānantyāyatanam, ākiñcanyāyatanaṃ, naivasaṃjñānāsaṃjñāyatanam. etā ucyante catasra ārūpyasamāpattayaḥ.
 
-[DsP_19] tatra katame 'ṣṭau vimokṣāḥ? yaduta rūpī rūpāṇi pasyaty, ayaṃ prathamo vimokṣaḥ;
+[19] tatra katame 'ṣṭau vimokṣāḥ? yaduta rūpī rūpāṇi pasyaty, ayaṃ prathamo vimokṣaḥ;
 
 adhyātmam arūpasaṃjñī bahirdhā rūpāṇi paśyaty, ayaṃ dvitīyo vimokṣaḥ;
 
@@ -116,7 +114,7 @@ sa sarvaśa ākiñcanyāyatanaṃ samatikramya naivasaṃjñānāsaṃjñāyatan
 
 sa sarvaśo naivasaṃjñānāsaṃjñāyatanaṃ samatikramya saṃjñāvedayitanirodham upasaṃpadya viharaty, ayam aṣṭamo vimokṣaḥ. eta ucyante 'ṣṭau vimokṣāḥ.
 
-[DsP_20] tatra katamā navānupūrvavihārasamāpattayaḥ? yaduta
+[20] tatra katamā navānupūrvavihārasamāpattayaḥ? yaduta
 
 viviktaṃ kāmair viviktaṃ pāpakair akuśalair dharmaiḥ savitarkaṃ savicāraṃ vivekajaṃ prītisukhaṃ prathamaṃ dhyānam upasaṃpadya viharatīyaṃ prathamā samāpattiḥ;
 
@@ -136,47 +134,47 @@ sa sarvaśa ākiñcanyāyatanaṃ samatikramya naivasaṃjñānāsaṃjñāyatan
 
 sa sarvaśo naivasaṃjñānāsaṃjñāyatanaṃ samatikramya saṃjñāvedayitanirodham upasaṃpadya viharatīyaṃ navamī samāpattiḥ. etā ucyante navānupūrvasamāpattayaḥ.
 
-[DsP_21] tatra katamā nava saṃjñāḥ? yaduta vidhmātakasaṃjñā, vipaḍumakasaṃjñā, vilohitakasaṃjñā, vipūyakasaṃjñā, vinīlakasaṃjñā, vikhāditakasaṃjñā, vikṣiptakasaṃjñā, asthikasaṃjñā, vidagdhakasaṃjñā. etā ucyante nava saṃjñāḥ.
+[21] tatra katamā nava saṃjñāḥ? yaduta vidhmātakasaṃjñā, vipaḍumakasaṃjñā, vilohitakasaṃjñā, vipūyakasaṃjñā, vinīlakasaṃjñā, vikhāditakasaṃjñā, vikṣiptakasaṃjñā, asthikasaṃjñā, vidagdhakasaṃjñā. etā ucyante nava saṃjñāḥ.
 
-[DsP_22] tatra katamā daśānusmṛtayaḥ? yaduta buddhānusmṛtir, dharmānusmṛtiḥ, saṃghānusmṛtiḥ, śīlānusmṛtis, tyāgānusmṛtir, devatānusmṛtir, upaśamānusmṛtir, ānāpānānusmṛtiḥ, kāyagatānusmṛtir, maraṇānusmṛtiḥ. etā ucyante daśānusmṛtayaḥ.
+[22] tatra katamā daśānusmṛtayaḥ? yaduta buddhānusmṛtir, dharmānusmṛtiḥ, saṃghānusmṛtiḥ, śīlānusmṛtis, tyāgānusmṛtir, devatānusmṛtir, upaśamānusmṛtir, ānāpānānusmṛtiḥ, kāyagatānusmṛtir, maraṇānusmṛtiḥ. etā ucyante daśānusmṛtayaḥ.
 
-[DsP_23] tatra katame ṣaṭ saṃjñākārāḥ? yadutānityasaṃjñā, duḥkhasaṃjñā, anātmasaṃjñā, aśubhasaṃjñā, maraṇasaṃjñā, sarvaloke 'nabhiratisaṃjñā. eta ucyante ṣaṭ saṃjñākārāḥ.
+[23] tatra katame ṣaṭ saṃjñākārāḥ? yadutānityasaṃjñā, duḥkhasaṃjñā, anātmasaṃjñā, aśubhasaṃjñā, maraṇasaṃjñā, sarvaloke 'nabhiratisaṃjñā. eta ucyante ṣaṭ saṃjñākārāḥ.
 
-[DsP_24] tatra katamad dharmajñānam? yat pañcānāṃ skandhānāṃ parikarmitatve paricchedajñānam idam ucyate dharmajñānam.
+[24] tatra katamad dharmajñānam? yat pañcānāṃ skandhānāṃ parikarmitatve paricchedajñānam idam ucyate dharmajñānam.
 
-[DsP_25] tatra katamad anvayajñānam? yac chakṣur anityam iti jñānam, evam eva śrotraṃ, ghrāṇaṃ, jihvā, kāyo, mano, rūpaṃ, śabdo, gandho, rasaḥ, spraṣṭavyaṃ, dharmā anityā iti yaj jñānam idam ucyate 'nvayajñānam.
+[25] tatra katamad anvayajñānam? yac chakṣur anityam iti jñānam, evam eva śrotraṃ, ghrāṇaṃ, jihvā, kāyo, mano, rūpaṃ, śabdo, gandho, rasaḥ, spraṣṭavyaṃ, dharmā anityā iti yaj jñānam idam ucyate 'nvayajñānam.
 
-[DsP_26] tatra katamat paracittajñānam? yat parasattvānaṃ parapudgalānāṃ cetasaiva cetasi cetasikeṣu ca dharmeṣv avicikitsitaṃ jñānam idam ucyate paracittajñānam.
+[26] tatra katamat paracittajñānam? yat parasattvānaṃ parapudgalānāṃ cetasaiva cetasi cetasikeṣu ca dharmeṣv avicikitsitaṃ jñānam idam ucyate paracittajñānam.
 
-[DsP_27] tatra katamat saṃvṛtijñānam? yat pratipajjñānam idam ucyate saṃvṛtijñānam.
+[27] tatra katamat saṃvṛtijñānam? yat pratipajjñānam idam ucyate saṃvṛtijñānam.
 
-[DsP_28] tatra katamad duḥkhajñānam? yad duḥkhasyotpādasthitijñānam idam ucyate duḥkhajñānam.
+[28] tatra katamad duḥkhajñānam? yad duḥkhasyotpādasthitijñānam idam ucyate duḥkhajñānam.
 
-[DsP_29] tatra katamat samudayajñānam? yat samudayasya prahāṇajñānam idam ucyate samudayajñānam.
+[29] tatra katamat samudayajñānam? yat samudayasya prahāṇajñānam idam ucyate samudayajñānam.
 
-[DsP_30] tatra kataman nirodhajñanam? yad duḥkhanirodhajñānam idam ucyate nirodhajñānam.
+[30] tatra kataman nirodhajñanam? yad duḥkhanirodhajñānam idam ucyate nirodhajñānam.
 
-[DsP_31] tatra kataman mārgajñānam? yad āryāṣṭāṅgamārgajñānam idam ucyate mārgajñānam.
+[31] tatra kataman mārgajñānam? yad āryāṣṭāṅgamārgajñānam idam ucyate mārgajñānam.
 
-[DsP_32] tatra katamat kṣayajñānam? yad rāgadveṣamohakṣayajñānam idam ucyate kṣayajñānam.
+[32] tatra katamat kṣayajñānam? yad rāgadveṣamohakṣayajñānam idam ucyate kṣayajñānam.
 
-[DsP_33] tatra katamad anutpādajñānam? yad bhavagatyanutpadajñānam idam ucyate 'nutpādajñānam.
+[33] tatra katamad anutpādajñānam? yad bhavagatyanutpadajñānam idam ucyate 'nutpādajñānam.
 
-[DsP_34] tatra katamad yathābhūtajñānam? yat tathāgatasya sarvajñatājñānam idam ucyate yathābhūtajñānam.
+[34] tatra katamad yathābhūtajñānam? yat tathāgatasya sarvajñatājñānam idam ucyate yathābhūtajñānam.
 
-[DsP_35] tatra katamad anājñātamājñāsyāmīndriyam? yac chaikṣāṇāṃ pudgalānām anabhisamitānāṃ śraddhendriyaṃ, vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ, prajñendriyaṃ idam ucyate 'nājñātamājñāsyāmīndriyam.
+[35] tatra katamad anājñātamājñāsyāmīndriyam? yac chaikṣāṇāṃ pudgalānām anabhisamitānāṃ śraddhendriyaṃ, vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ, prajñendriyaṃ idam ucyate 'nājñātamājñāsyāmīndriyam.
 
-[DsP_36] tatra katamad ājñendriyam? yac chaikṣāṇāṃ pudgalānām abhisamitānāṃ śraddhendriyaṃ vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ, prajñendriyam idam ucyate ājñendriyam.
+[36] tatra katamad ājñendriyam? yac chaikṣāṇāṃ pudgalānām abhisamitānāṃ śraddhendriyaṃ vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ, prajñendriyam idam ucyate ājñendriyam.
 
-[DsP_37] tatra katamad ājñātāvīndriyam? yad aśaikṣāṇāṃ pudgalānāṃ tadyathārhatāṃ, pratyekabuddhānāṃ, daśabhūmisthitānāṃ bodhisattvānāṃ, tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ śraddhendriyaṃ, vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ prajñendriyam idam ucyata ājñātāvīndriyam.
+[37] tatra katamad ājñātāvīndriyam? yad aśaikṣāṇāṃ pudgalānāṃ tadyathārhatāṃ, pratyekabuddhānāṃ, daśabhūmisthitānāṃ bodhisattvānāṃ, tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ śraddhendriyaṃ, vīryendriyaṃ, smṛtīndriyaṃ, samādhīndriyaṃ prajñendriyam idam ucyata ājñātāvīndriyam.
 
-[DsP_38] tatra katamaḥ savitarkaḥ savicāraḥ samādhiḥ? viviktaṃ kāmair viviktaṃ pāpakair akuśalair dharmaiḥ prītisukhaṃ prathamaṃ dhyānam upasaṃpadya viharaty ayam ucyate savitarkaḥ savicāraḥ samādhiḥ.
+[38] tatra katamaḥ savitarkaḥ savicāraḥ samādhiḥ? viviktaṃ kāmair viviktaṃ pāpakair akuśalair dharmaiḥ prītisukhaṃ prathamaṃ dhyānam upasaṃpadya viharaty ayam ucyate savitarkaḥ savicāraḥ samādhiḥ.
 
-[DsP_39] tatra katamo vitarko vicāramātraḥ samādhiḥ? yā prathamadhyānasya dvitīyadhyānasya cāntarikāyam ucyate 'vitarko vicāramātraḥ samādhiḥ.
+[39] tatra katamo vitarko vicāramātraḥ samādhiḥ? yā prathamadhyānasya dvitīyadhyānasya cāntarikāyam ucyate 'vitarko vicāramātraḥ samādhiḥ.
 
-[DsP_40] tatra katamo 'vitarko 'vicāraḥ samādhiḥ? prathamaṃ dhyānam upādāya yāvan naivasaṃjñānāsaṃjñāyatanasamāpattir eṣa ucyate 'vitarko 'vicāraḥ samādhiḥ.
+[40] tatra katamo 'vitarko 'vicāraḥ samādhiḥ? prathamaṃ dhyānam upādāya yāvan naivasaṃjñānāsaṃjñāyatanasamāpattir eṣa ucyate 'vitarko 'vicāraḥ samādhiḥ.
 
-[DsP_41] tatra katamāny aṣṭāv abhibhvāyatanāni? yadutādhyātmaṃ rūpasaṃjñī bahirdhā rūpāṇi paśyati parīttāni suvarṇadurvarṇāni, tāni rūpāṇy abhibhūya jānāty abhibhūya paśyaty, evaṃsaṃjñī bhavatīdaṃ prathamam abhibhvāyatanam;
+[41] tatra katamāny aṣṭāv abhibhvāyatanāni? yadutādhyātmaṃ rūpasaṃjñī bahirdhā rūpāṇi paśyati parīttāni suvarṇadurvarṇāni, tāni rūpāṇy abhibhūya jānāty abhibhūya paśyaty, evaṃsaṃjñī bhavatīdaṃ prathamam abhibhvāyatanam;
 
 adhyātmam arūpasaṃjñī bahirdhā rūpāṇi paśyati mahadgatāni suvarṇadurvarṇāni, tāni rūpaṇy abhibhūya jānāty abhibhūya paśyaty, evaṃsaṃjñī bhavatīdaṃ dvitīyam abhibhvāyatanam;
 
@@ -192,7 +190,7 @@ sa sarvaśo rūpasaṃjñānaṃ samatikramat pratighasaṃjñānām astaṃgam�
 
 sa sarvaśa ākāśānantyāyatanaṃ samatikramyānantaṃ vijñānam itī vijñānānantyāyatanam upasaṃpadya viharatīdam aṣṭamam abhibhvāyatanam. etāny ucyante 'ṣṭāv abhibhvāyatanāni.
 
-[DsP_42] tatra katamāni daśa kṛtsnāyatanāni? yaduta pṛthivīkṛtsnam, apkṛtsnaṃ, tejaḥkṛtsnaṃ, vāyukṛtsnam, ākāśakṛtsnaṃ, nīlakṛtsnaṃ, pītakṛtsnaṃ, lohitakṛtsnam, avadātakṛtsnaṃ, vijñānakṛtsnam. etāny ucyante daśa kṛtsnāyatanāni:
+[42] tatra katamāni daśa kṛtsnāyatanāni? yaduta pṛthivīkṛtsnam, apkṛtsnaṃ, tejaḥkṛtsnaṃ, vāyukṛtsnam, ākāśakṛtsnaṃ, nīlakṛtsnaṃ, pītakṛtsnaṃ, lohitakṛtsnam, avadātakṛtsnaṃ, vijñānakṛtsnam. etāny ucyante daśa kṛtsnāyatanāni:
 
 sarvadhātūn pṛthivīdhātāv adhimucya sarvam api pṛthivīdhātur evaikadhātur bhavati;
 
@@ -218,7 +216,7 @@ pṛthivyaptejovāyvākāśanīlapītalohitāvadātavijñānaṃ sarvam apy ekam
 
 nirantarakṛtsnaspharaṇād etāny ucyante kṛtsnāyatanāni. ekaikaṃ cāyatanaṃ sarvaṃ bhavati, tasmād ucyante kṛtsnāyatanānīti.
 
-[DsP_43] tatra katamā aṣṭādaśa śūnyatāḥ? yadutādhyātmaśūnyatā, bahirdhāśūnyatā, adhyātmabahirdhāśūnyatā, śūnyatāśūnyatā, mahāśūnyatā, paramārthaśūnyatā, saṃskṛtaśūnyatā, asaṃskṛtaśūnyatā, atyantaśūnyatā, anavarāgraśūnyatā, anavakāraśūnyatā, prakṛtiśūnyatā, sarvadharmaśūnyatā, svalakṣaṇaśūnyatā, anupalambhaśūnyatā, abhāvaśūnyatā, svabhāvaśūnyatā, abhāvasvabhāvaśūnyatā.
+[43] tatra katamā aṣṭādaśa śūnyatāḥ? yadutādhyātmaśūnyatā, bahirdhāśūnyatā, adhyātmabahirdhāśūnyatā, śūnyatāśūnyatā, mahāśūnyatā, paramārthaśūnyatā, saṃskṛtaśūnyatā, asaṃskṛtaśūnyatā, atyantaśūnyatā, anavarāgraśūnyatā, anavakāraśūnyatā, prakṛtiśūnyatā, sarvadharmaśūnyatā, svalakṣaṇaśūnyatā, anupalambhaśūnyatā, abhāvaśūnyatā, svabhāvaśūnyatā, abhāvasvabhāvaśūnyatā.
 
 tatra katamādhyātmaśūnyatā? ādhyātmikā dharmā ucyante, yaduta cakṣuḥ, śrotraṃ, ghrāṇaṃ, jihvā, kāyo, manaḥ. tatra cakṣuś cakṣuṣā śūnyam akūṭasthāvināśitām upādāya; tat kasmād dhetoḥ? prakṛtir asyaiṣā. evam eva śrotraṃ, ghrāṇaṃ, jihvā, kāyo, mano manasā śūnyam akūṭasthāvināśitām upādāya; tat kasmād dhetoḥ? prakṛtir asyaiṣā. iyam ucyate 'dhyātmaśūnyatā.
 
@@ -272,7 +270,7 @@ daśasāhasrikāyāḥ prajñāpāramitāyā nidānaparivarto nāma prathamaḥ.
 
 daśasāhasrikā prajñāpāramitā, dvitīyo 'dhyāyaḥ.
 
-[DsP_44] tato bhagavān āyuṣmantaṃ śāradvatīputram avocat: tatra katamāni śāradvatīputra tathāgatasya daśa balāni? yaduta
+[44] tato bhagavān āyuṣmantaṃ śāradvatīputram avocat: tatra katamāni śāradvatīputra tathāgatasya daśa balāni? yaduta
 
 sthānaṃ sthānato yathābhūtaṃ prajānāty asthānam asthānato yathābhūtaṃ prajānāti;
 
@@ -294,7 +292,7 @@ sattvānāṃ cyutyupapattiṃ yathābhūtaṃ prajānāti;
 
 āsravāṇāṃ kṣayād anāsravāṃ cetovimuktiṃ prajñāvimuktiṃ dṛṣṭa eva dharme svayam abhijñāya sākṣātkṛtyopasaṃpadya viharati: kṣīnā me jātir, uṣitaṃ brahmacaryaṃ, kṛtaṃ karaṇīyaṃ, nāparam asmād bhavaṃ prajānāmīti. imāni śāradvatīputra tathāgatasya daśa balāni.
 
-[DsP_45] tatra katamāni śāradvatīputra catvāri vaiśāradyāni?
+[45] tatra katamāni śāradvatīputra catvāri vaiśāradyāni?
 
 samyaksaṃbuddhasya me pratijānata ime dharmā anabhisaṃbuddhā ity atra vata māṃ śramaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā kaścid vā punar loke saha dharmeṇa codayed iti nimittam etan na samanupaśyāmi, nimittam etad aham asamanupaśyan kṣemaprāpto viharāmy abhayaprāpto vaiśāradyaprāpto viharāmy, udāram ārṣabhaṃ sthānāṃ pratijānāmi, parṣadi samyak siṃhanādaṃ nadāmi, brāhmaṃ cakraṃ pravartayāmy apravartitapūrvaṃ śramaṇena vā brāhmaṇena vā devena vā māreṇa vā brahmaṇā vā kenacid vā loke saha dharmeṇeti;
 
@@ -304,31 +302,31 @@ ye ca mayāntarāyikā dharmā ākhyātās te pratisevato nālam antarāyāyeti,
 
 yā tena śrāvakebhyaḥ pratipad ākhyātāryanairyāṇikā nairvedhikā tatkarasya samyag duḥkhakṣayāya tāṃ pratipadyamāno na niryāyād samyag duḥkhakṣayāyeti, nedaṃ sthānaṃ vidyata ity atra vata māṃ śramaṇo va brāhmaṇo vā devo vā māro vā brahmā vā kaścid vā punar loke saha dharmeṇa codayed iti nimittam etan na samanupaśyāmi, nimittam etad aham asamanupaśyan kṣemaprāpto viharāmy abhayaprāpto vaiśāradyaprāpto viharāmy, udāram ārṣabhaṃ sthānaṃ pratijānāmi, parṣadi samyak siṃhanādaṃ nadāmi, brāhmaṃ cakraṃ pravartayāmy apravartitapūrvaṃ śramaṇena vā devena vā māreṇa vā brahmaṇā vā kenacid vā loke saha dharmeṇeti. etāny ucyante catvāri vaiśāradyāni.
 
-[DsP_46] tatra katamāś catasraḥ pratisaṃvidaḥ? yaduta arthapratisaṃvid, dharmapratisaṃvin, niruktipratisaṃvit, pratibhānapratisaṃvit. etā ucyante catasraḥ pratisaṃvidaḥ.
+[46] tatra katamāś catasraḥ pratisaṃvidaḥ? yaduta arthapratisaṃvid, dharmapratisaṃvin, niruktipratisaṃvit, pratibhānapratisaṃvit. etā ucyante catasraḥ pratisaṃvidaḥ.
 
-[DsP_47] tatra katamā mahāmaitrī? yā tathāgatasya sarvasattveṣu śatrau ca mitre ca samavṛtiteyam ucyate mahāmaitrī.
+[47] tatra katamā mahāmaitrī? yā tathāgatasya sarvasattveṣu śatrau ca mitre ca samavṛtiteyam ucyate mahāmaitrī.
 
-[DsP_48] tatra katamā mahākarunā? niḥsattveṣu sattveṣu yo maitryatyāga iyam ucyate mahākaruṇā.
+[48] tatra katamā mahākarunā? niḥsattveṣu sattveṣu yo maitryatyāga iyam ucyate mahākaruṇā.
 
-[DsP_49] tatra katame 'ṣṭādaśāvenikā buddhadharmāḥ? yaduta
+[49] tatra katame 'ṣṭādaśāvenikā buddhadharmāḥ? yaduta
 
 nāsti tathāgatasya skhalitaṃ; nāsti ravitaṃ; nāsti muṣitasmṛtitā; nāsti nānātvasaṃjñā; nāsty asamāhitacittam; nāsty apratisaṃkhyāyopekṣā; nāsti chandasya hānir; nāsti vīryasya hānir; nāsti smṛter hānir; nāsti samādher hānir; nāsti prajñāyā hānir; nāsti vimukter hānir nāsti vimuktijñānadarśanasya hāniḥ; sarvaṃ kāyakarma jñānapūrvaṃgamaṃ jñānānuparivarti; sarvaṃ vākkarma jñānapūrvaṃgamaṃ jñānānuparivarti; sarvaṃ manaḥkarma jñānapūrvaṃgamaṃ jñānānuparivarti; atīte 'dhvany asaṅgam apratihataṃ jñānadarśanaṃ pravartate; anāgate 'dhvany asaṅgam apratihataṃ jñānadarśanaṃ pravartate; pratyutpanne 'dhvany asaṅgam apratihataṃ jñānadarśanaṃ pravartate. ima ucyante 'ṣṭādaśāveṇikā buddhadharmāḥ.
 
-[DsP_50] tatrā katamā sarvajñatā? yad dvādaśasu śrāvakapratyekabuddhāyataneṣv ekāntikaṃ pudgalanairātmyajñānam iyam ucyate sarvajñatā.
+[50] tatrā katamā sarvajñatā? yad dvādaśasu śrāvakapratyekabuddhāyataneṣv ekāntikaṃ pudgalanairātmyajñānam iyam ucyate sarvajñatā.
 
-[DsP_51] tatra katamā mārgākārajñatā? yad bodhisattvasya triyānamārgajñasya śrāvakapratyekabuddhayānāsaṃtuṣṭasya bodhisattvayānena niṣkramaṇam iyam ucyate mārgākārajñatā.
+[51] tatra katamā mārgākārajñatā? yad bodhisattvasya triyānamārgajñasya śrāvakapratyekabuddhayānāsaṃtuṣṭasya bodhisattvayānena niṣkramaṇam iyam ucyate mārgākārajñatā.
 
-[DsP_52] tatra katamā sarvākārajñatā? yat tathāgatasya sarvadharmāṇāṃ sarveṣu traikālikākāreṣv avicikitsitaṃ jñānam iyam ucyate sarvākārajñatā.
+[52] tatra katamā sarvākārajñatā? yat tathāgatasya sarvadharmāṇāṃ sarveṣu traikālikākāreṣv avicikitsitaṃ jñānam iyam ucyate sarvākārajñatā.
 
-[DsP_53] tatra katamaḥ ṣaṭ paramitāḥ? yaduta dānapāramitā, śīlapāramitā, kṣāntipāramitā, vīryapāramitā, dhyānapāramitā, prajñāpāramitā. imā ucyante ṣaṭ pāramitāh.
+[53] tatra katamaḥ ṣaṭ paramitāḥ? yaduta dānapāramitā, śīlapāramitā, kṣāntipāramitā, vīryapāramitā, dhyānapāramitā, prajñāpāramitā. imā ucyante ṣaṭ pāramitāh.
 
-[DsP_54] tatra katamā ṣaḍ abhijñāḥ? yaduta
+[54] tatra katamā ṣaḍ abhijñāḥ? yaduta
 
 ṛddhividhijñānasākṣātkartavyajñānābhijñā; divyacakṣurjñānasākṣātkartavyajñānābhijñā; divyaśrotrajñānasākṣātkartavyajñānābhijñā; paracittajñānasākṣātkartavyajñānābhijñā; pūrvanivāsānusmṛtijñānasākṣātkartavyajñānābhijñā; āsravakṣayajñānasākṣātkartavyajñānābhijñā. imā ucyante ṣaḍ abhijñā.
 
-[DsP_55] tatra katamāni pañca cakṣūṃṣi? yaduta māṃsacakṣur, divyacakṣuḥ, prajñācakṣur, dharmacakṣur, buddhacakṣuḥ. imāny ucyante pañca cakṣūṃṣi.
+[55] tatra katamāni pañca cakṣūṃṣi? yaduta māṃsacakṣur, divyacakṣuḥ, prajñācakṣur, dharmacakṣur, buddhacakṣuḥ. imāny ucyante pañca cakṣūṃṣi.
 
-[DsP_56] tatra katamāni tathāgatasya dvātriṃśan mahāpuruṣalakṣaṇāni? yaduta
+[56] tatra katamāni tathāgatasya dvātriṃśan mahāpuruṣalakṣaṇāni? yaduta
 
 bhagavān supratiṣṭhitapādaḥ. tatrāyaṃ supratiṣṭhitapādaḥ: sakalābhyāṃ pādatalābhyāṃ bhūmiṃ saṃspṛśati tadyathā karaṇḍatalaṃ samatalāvalambanāt susama ādhāre 'vasthāpitaṃ sakalenādhastalena bhūmiṃ saṃspṛśaty evam eva bhagavān supratiṣṭhitapādaḥ;
 
@@ -398,7 +396,7 @@ bhagavān uṣṇīsaśīrṣaḥ.
 
 etāny ucyante dvātriṃśan mahāpuruṣalakṣaṇāni.
 
-[DsP_57] tatra katamāny aśītir anuvyañjanāni? yaduta:
+[57] tatra katamāny aśītir anuvyañjanāni? yaduta:
 
 buddhā bhagavanta ātāmranakhā, nārāyaṇavat susaṃhatagatrāś, cāruniṣpannajānumaṇḍalāḥ, śucigātrā, mṛdugātrāḥ, komalagātrāḥ, snigdhagātrā, ajihmagātrā, dīrghānupūrvāṅgulayaḥ;
 
@@ -414,32 +412,36 @@ buddhā bhagavanto 'valitakukṣayaḥ, śubhasandhayaś, citasandhayaḥ, pari�
 
 buddhānāṃ bhagavatāṃ hiṅgulamanaḥśilācīnapiṣṭavaiḍūryatāmrakiṭṭavarṇair likhitānīva lakṣaṇāni. etany ucyante 'śītir anuvyañjanāni.
 
-[DsP_58] tata āyuṣmān śāradvatīputro bhagavantam etad avocat: saced bhadanta bhagavan bodhisattvā mahāsattvāḥ sarvadharmeṣv anabhiniviṣṭās, tena bodhisattvāḥ sarvadharmān pṛthaṅ na samanupaśyanti yaduteme dharmāḥ kuśalā ime dharmā akuśalā, ime dharmā vyākṛtā ime dharmā avyākṛtā, ime dharmā laukikā ime dharmā lokottarā, ime dharmāḥ sāsravā ime dharmā anāsravā, ime dharmāḥ saṃskṛtā ime dharmā asaṃskṛtā, ime dharmāḥ sādhāraṇā ime dharmā asādhāraṇā ity, asaṃpaśyamānāś ca kathaṃ bodhimārgaṃ pratipadyante, 'pratipadyamānāś ca kathaṃ sarvajñatām anuprāpnuvanti?
+[58] tata āyuṣmān śāradvatīputro bhagavantam etad avocat: saced bhadanta bhagavan bodhisattvā mahāsattvāḥ sarvadharmeṣv anabhiniviṣṭās, tena bodhisattvāḥ sarvadharmān pṛthaṅ na samanupaśyanti yaduteme dharmāḥ kuśalā ime dharmā akuśalā, ime dharmā vyākṛtā ime dharmā avyākṛtā, ime dharmā laukikā ime dharmā lokottarā, ime dharmāḥ sāsravā ime dharmā anāsravā, ime dharmāḥ saṃskṛtā ime dharmā asaṃskṛtā, ime dharmāḥ sādhāraṇā ime dharmā asādhāraṇā ity, asaṃpaśyamānāś ca kathaṃ bodhimārgaṃ pratipadyante, 'pratipadyamānāś ca kathaṃ sarvajñatām anuprāpnuvanti?
 
 evam ukte bhagavān ayuṣmantaṃ śāradvatīputram etad avocat: yad api śāradvatīputra bodhisattvāḥ sarvadharmān pṛthak paśyanti tat saṃvṛtitaḥ, paramārthatas tu nāsti.
 
 āha: kathaṃ bhagavan saṃvṛtitaḥ sat paramārthato nāsti?
 
-[DsP_59] bhagavān avocat: yasmin kāle śāradvatīputra bodhisattva evaṃ cintayati: tatra katame kuśalā laukikā dharmā iti, sa evaṃ cintayati: ete kuśalā laukikā dharmā yaduta pitṛjñatā, mātṛjñatā, śramaṇyatā, brāhmaṇyatā, kulajyeṣṭhāpacāyitā, dānamayaṃ puṇyakriyāvastu, śīlamayaṃ puṇyakriyāvastu, bhāvanāmayaṃ puṇyakriyāvastu, vaiyāvṛtyasahagatam upāyakauśalyapuṇyaṃ, daśa kuśalakarmapathā, laukikā vidhmātakasaṃjñā, vipaḍumakasaṃjñā, vilohitakasaṃjñā, vipūyakasamjñā, vinīlakasaṃjñā, vikhāditakasaṃjñā, vikṣiptakasaṃjñā, asthikasaṃjñā, vidagdhakasaṃjñā; evam eva catvāri dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattayo, buddhānusmṛtir, dharmānusmṛtiḥ, saṃghānusmṛtiḥ, śīlānusmṛtis, tyāgānusmṛtir, devatānusmṛtir, upaśamānusmṛtir, ānāpānānusmṛtiḥ, kāyagatānusmṛtir, maraṇānusmṛtir iti.
+[59] bhagavān avocat: yasmin kāle śāradvatīputra bodhisattva evaṃ cintayati: tatra katame kuśalā laukikā dharmā iti, sa evaṃ cintayati: ete kuśalā laukikā dharmā yaduta pitṛjñatā, mātṛjñatā, śramaṇyatā, brāhmaṇyatā, kulajyeṣṭhāpacāyitā, dānamayaṃ puṇyakriyāvastu, śīlamayaṃ puṇyakriyāvastu, bhāvanāmayaṃ puṇyakriyāvastu, vaiyāvṛtyasahagatam upāyakauśalyapuṇyaṃ, daśa kuśalakarmapathā, laukikā vidhmātakasaṃjñā, vipaḍumakasaṃjñā, vilohitakasaṃjñā, vipūyakasamjñā, vinīlakasaṃjñā, vikhāditakasaṃjñā, vikṣiptakasaṃjñā, asthikasaṃjñā, vidagdhakasaṃjñā; evam eva catvāri dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattayo, buddhānusmṛtir, dharmānusmṛtiḥ, saṃghānusmṛtiḥ, śīlānusmṛtis, tyāgānusmṛtir, devatānusmṛtir, upaśamānusmṛtir, ānāpānānusmṛtiḥ, kāyagatānusmṛtir, maraṇānusmṛtir iti.
 
-[DsP_60] tatra katame 'kuśalā dharmā iti cintayitvā sa evaṃ cintayati: ete 'kuśalā dharmā yaduta prāṇātipāto, 'dattādānaṃ, kāmamithyācāro, mṛṣāvādaḥ, paiśunyaṃ, pāruṣyaṃ, saṃbhinnapralāpo, 'bhidhyā, vyāpādo, mithyādṛṣṭiḥ, krodha, upanāho, mrakṣaḥ, pradāso, vihiṃserṣyā, mātsaryaṃ, māna iti.
+[60] tatra katame 'kuśalā dharmā iti cintayitvā sa evaṃ cintayati: ete 'kuśalā dharmā yaduta prāṇātipāto, 'dattādānaṃ, kāmamithyācāro, mṛṣāvādaḥ, paiśunyaṃ, pāruṣyaṃ, saṃbhinnapralāpo, 'bhidhyā, vyāpādo, mithyādṛṣṭiḥ, krodha, upanāho, mrakṣaḥ, pradāso, vihiṃserṣyā, mātsaryaṃ, māna iti.
 
-[DsP_61] tatra katame 'vyākṛtā dharmā iti cintayitvā sa evaṃ cintayati: ete 'vyākṛtā dharmā yadutāvyākṛtāni kāyakarmāṇy, avyākṛtāni vākkarmāṇy, avyākṛtāni manaḥkarmāṇy, avyākṛtāni catvāri mahābhūtāny, avyākṛtāni pañcendriyāṇy, avyākṛtāḥ pañca skandhā, dvādaśāyatanāny, aṣṭādaśa dhātavo, vipākaś ceti.
+[61] tatra katame 'vyākṛtā dharmā iti cintayitvā sa evaṃ cintayati: ete 'vyākṛtā dharmā yadutāvyākṛtāni kāyakarmāṇy, avyākṛtāni vākkarmāṇy, avyākṛtāni manaḥkarmāṇy, avyākṛtāni catvāri mahābhūtāny, avyākṛtāni pañcendriyāṇy, avyākṛtāḥ pañca skandhā, dvādaśāyatanāny, aṣṭādaśa dhātavo, vipākaś ceti.
 
-[DsP_62] tatra katame lokottarā dharmā iti cintayitvā sa evaṃ cintayati: ete lokottarā dharmā yaduta catvāri smṛtyupasthānāni, catvāri samyakprahāṇāni, catvāra ṛddhipādāḥ, pañcendriyāṇi, pañca balāni, sapta bodhyaṅgāny, āryāṣṭāṅgamārgas, trīṇi vimokṣamukhāny, anājñātamājñāsyāmīndriyam, ājñendriyam, ājñātāvīndriyaṃ, savitarkaḥ savicāraḥ samādhir, avitarko vicāramātraḥ samādhir, avitarko 'vicāraḥ samādhir, adhyātmaśūnyatā yāvad abhāvasvabhāvaśūnyatā, tathāgatasya daśa balāni, catvāri vaiśāradyāni, catasraḥ pratisaṃvido, mahāmaitrī, mahākaruṇā, aṣṭādaśāveṇikā buddhadharmā iti.
+[62] tatra katame lokottarā dharmā iti cintayitvā sa evaṃ cintayati: ete lokottarā dharmā yaduta catvāri smṛtyupasthānāni, catvāri samyakprahāṇāni, catvāra ṛddhipādāḥ, pañcendriyāṇi, pañca balāni, sapta bodhyaṅgāny, āryāṣṭāṅgamārgas, trīṇi vimokṣamukhāny, anājñātamājñāsyāmīndriyam, ājñendriyam, ājñātāvīndriyaṃ, savitarkaḥ savicāraḥ samādhir, avitarko vicāramātraḥ samādhir, avitarko 'vicāraḥ samādhir, adhyātmaśūnyatā yāvad abhāvasvabhāvaśūnyatā, tathāgatasya daśa balāni, catvāri vaiśāradyāni, catasraḥ pratisaṃvido, mahāmaitrī, mahākaruṇā, aṣṭādaśāveṇikā buddhadharmā iti.
 
-[DsP_63] tatra katame sāsravā dharmāḥ? traidhatukaparyāpannāḥ pañca skandhā, dvādaśāyatanāny, aṣṭādaśa dhātavaś, catvari dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattaya ete ucyante sāsravā dharmāḥ.
+[63] tatra katame sāsravā dharmāḥ? traidhatukaparyāpannāḥ pañca skandhā, dvādaśāyatanāny, aṣṭādaśa dhātavaś, catvari dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattaya ete ucyante sāsravā dharmāḥ.
 
-[DsP_64] tatra katame 'nāsravā dharmāḥ? catvāri smṛtyupasthānāni peyālaṃ yāvad aṣṭādaśāveṇikā buddhadharmā ete 'nāsravā dharmāḥ.
+[64] tatra katame 'nāsravā dharmāḥ? catvāri smṛtyupasthānāni peyālaṃ yāvad aṣṭādaśāveṇikā buddhadharmā ete 'nāsravā dharmāḥ.
 
-[DsP_65] tatra katame saṃskṛtā dharmāḥ? yaduta kāmadhātū, rūpadhātur, arūpadhātur, evam eva pañca skandhāś, catvāri dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattayaś, catvāri smṛtyupasthānāni peyālaṃ yāvad aṣṭādaśāveṇikā buddhadharmā, ete saṃskṛtā dharmāḥ.
+[65] tatra katame saṃskṛtā dharmāḥ? yaduta kāmadhātū, rūpadhātur, arūpadhātur, evam eva pañca skandhāś, catvāri dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattayaś, catvāri smṛtyupasthānāni peyālaṃ yāvad aṣṭādaśāveṇikā buddhadharmā, ete saṃskṛtā dharmāḥ.
 
-[DsP_66] tatra katame 'saṃskṛtā dharmāḥ? yeṣāṃ dharmāṇāṃ notpādo, na sthitir, na nirodho, nānyathātvam, evam eva rāgakṣayo, dveṣakṣayo, mohakṣaya, evam eva dharmasthitir, dharmatā, dharmadhātur, dharmānavadyatā, tathatābhrāntatathatānanyatathatā, bhūtakoṭir eta ucyante 'saṃskṛtā dharmāḥ.
+[66] tatra katame 'saṃskṛtā dharmāḥ? yeṣāṃ dharmāṇāṃ notpādo, na sthitir, na nirodho, nānyathātvam, evam eva rāgakṣayo, dveṣakṣayo, mohakṣaya, evam eva dharmasthitir, dharmatā, dharmadhātur, dharmānavadyatā, tathatābhrāntatathatānanyatathatā, bhūtakoṭir eta ucyante 'saṃskṛtā dharmāḥ.
 
-[DsP_67] tatra katame sādhāraṇā dharmāḥ? yaduta catvāri dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattayaḥ, pañcābhijñā, ete pṛthagjanaiḥ saha sādhāraṇā dharmaḥ.
+[67] tatra katame sādhāraṇā dharmāḥ? yaduta catvāri dhyānāni, catvāry apramāṇāni, catasra ārūpyasamāpattayaḥ, pañcābhijñā, ete pṛthagjanaiḥ saha sādhāraṇā dharmaḥ.
 
-[DsP_68] tatra katame pṛthagjanaiḥ sahāsādhāraṇā dharmāḥ? saptatriṃśad bodhipakṣikā dharmā, daśa balāni, catvāri vaiśāradyāni, catasraḥ pratisaṃvidas, trīṇi vimokṣamukhāni yāvad aṣṭādaśāveṇikā buddhadharmā eta ucyante 'sādhāraṇā dharmāḥ.
+[68] tatra katame pṛthagjanaiḥ sahāsādhāraṇā dharmāḥ? saptatriṃśad bodhipakṣikā dharmā, daśa balāni, catvāri vaiśāradyāni, catasraḥ pratisaṃvidas, trīṇi vimokṣamukhāni yāvad aṣṭādaśāveṇikā buddhadharmā eta ucyante 'sādhāraṇā dharmāḥ.
 
-[DsP_69] yad api śāradvatīputra bodhisattvāḥ saṃvṛtitaḥ sarvadharmān evaṃ pṛthak paśyamānāḥ paramārthato nābhiniviśanti, katham anabhiniviṣṭāḥ? tadyathā śāradvatīputra kaścit puruṣo māyānirmitāṃ caturaṅginīṃ senāṃ dṛṣṭvā, yaduta hastikāyam aśvakāyaṃ rathakāyaṃ pattikāyaṃ, tatra senāstīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣo gharmārto nānāvidhāṃ marīcikām ūrmivac calantīṃ dṛṣṭvedaṃ jalam iti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣaḥ svapne nānāvidhāni rūpāṇi dṛṣṭvā vibuddhaḥ san teṣām rūpam astīti nābhiniviśaty, evam eva śaradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣa udake candraṃ dṛṣṭvā tatra candro 'stīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣa indrajālaṃ dṛṣṭvā tatra vastutve nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api sarvadharmāṇāṃ vastutve nābhiniviśanti; tadyathā śāradvatīputra kaścit pūruṣo māyayākāśe carann api tatrākāśo 'stīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣaḥ pratiśrutkāṃ śrutvā tatra śabdo 'stīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvā sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣo gandharvanagaraṃ dṛṣṭvā tatra nagaram astīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣa ādarśe mukhapratibimbaṃ dṛṣṭvaitan mukham astīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti, dharmeṣv anabhiniviṣṭāḥ prajñāpāramitāyāṃ pāraṃ gatāḥ kṣipram anuttarāṃ samyaksaṃbodhim abhisaṃbudhyante.
+[69] yad api śāradvatīputra bodhisattvāḥ saṃvṛtitaḥ sarvadharmān evaṃ pṛthak paśyamānāḥ paramārthato nābhiniviśanti, katham anabhiniviṣṭāḥ? tadyathā śāradvatīputra kaścit puruṣo māyānirmitāṃ caturaṅginīṃ senāṃ dṛṣṭvā, yaduta hastikāyam aśvakāyaṃ rathakāyaṃ pattikāyaṃ, tatra senāstīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣo gharmārto nānāvidhāṃ marīcikām ūrmivac calantīṃ dṛṣṭvedaṃ jalam iti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti;
+
+tadyathā śāradvatīputra kaścit puruṣaḥ svapne nānāvidhāni rūpāṇi dṛṣṭvā vibuddhaḥ san teṣām rūpam astīti nābhiniviśaty, evam eva śaradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣa udake candraṃ dṛṣṭvā tatra candro 'stīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣa indrajālaṃ dṛṣṭvā tatra vastutve nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api sarvadharmāṇāṃ vastutve nābhiniviśanti;
+
+tadyathā śāradvatīputra kaścit pūruṣo māyayākāśe carann api tatrākāśo 'stīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣaḥ pratiśrutkāṃ śrutvā tatra śabdo 'stīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvā sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣo gandharvanagaraṃ dṛṣṭvā tatra nagaram astīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti; tadyathā śāradvatīputra kaścit puruṣa ādarśe mukhapratibimbaṃ dṛṣṭvaitan mukham astīti nābhiniviśaty, evam eva śāradvatīputra bodhisattvā mahāsattvāḥ sarvadharmān pṛthak paśyamānā api nābhiniviśanti, dharmeṣv anabhiniviṣṭāḥ prajñāpāramitāyāṃ pāraṃ gatāḥ kṣipram anuttarāṃ samyaksaṃbodhim abhisaṃbudhyante.
 
 daśasāhasrikāyāḥ prajñāpāramitāyāḥ sarvadharmaparivarto nāma dvitīyaḥ.

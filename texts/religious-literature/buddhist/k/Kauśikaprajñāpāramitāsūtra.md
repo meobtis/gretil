@@ -3,33 +3,34 @@ title: Kauśikaprajñāpāramitāsūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_kauzikaprajJApAramitAsUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauzikaprajJApAramitAsUtra.xml
-source_edition: 'P.L. Vaidya in: Mahayana-sutra-samgrahah, Part 1. Darbhanga: The
-  Mithila Institute 1961 (Buddhist Sanskrit Texts, 17)'
+source_edition: 'P.L. Vaidya in: Mahayana-sutra-samgrahah, Part 1. Darbhanga: The Mithila Institute 1961 (Buddhist Sanskrit Texts, 17)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Kauśikaprajñāpāramitāsūtra
 
-*(**Vaidya 95**)* 
-Kauśikaprajñāpāramitāsūtram |
+[^1]**Kauśikaprajñāpāramitāsūtram |**
+
 namo sarvabuddhabodhisattvebhyaḥ ||
 
 evaṃ mayā śrutam | ekasmin samaye bhagavān rājagṛhe viharati sma gṛdhrakūṭe parvate mahatā bhikṣusaṃghena sārdhamanekaiśca bodhisattvaśatasahasraiḥ sarvaiḥ kumārabhūtaiḥ | tatra khalu bhagavān śakraṃ devānāmindramāmantrayate sma ||
 
 ayaṃ kauśika prajñāpāramitāyāḥ arthaḥ - prajñāpāramitā na dvayena draṣṭavyā na advayena | na nimittato na animittataḥ | na āyūhato na nirāyūhataḥ | notkṣepato na prakṣepataḥ | na saṃkleśato na asaṃkleśataḥ | na vyavadānato na avyavadānataḥ | notsargato na anutsargataḥ | na sthānato na asthānataḥ | na yogato na ayogataḥ | na saṃbandhato na asaṃbandhataḥ | na pratyayato na apratyayataḥ | na dharmato na adharmataḥ | na tathata(yā) na atathata(yā) na bhūtakoṭyā na abhūtakoṭyā(vedi)tavyā ||
 
-evamevāyaṃ sa kauśika prajñāpāramitāyāḥ arthaḥ | tadyathā sarvadharmasamatvāt prajñāpāramitā samā | sarvadharmaviviktatvāt prajñāpāramitā viviktā | sarvadharmācalatvāt prajñāpāramitā acalā | sarvadharmāmanyatvāt prajñāpāramitā amanyatā | sarvadharmābhīrutvāt prajñāpāramitā abhīru | sarvadharmācchambhitatayā prajñāpāramitā acchambhī | sarvadharmaikarasatvāt prajñāpāramitā ekarasā | sarvadharmānutpādatvāt prajñāpāramitā anutpādā | sarvadharmānirodhatvāt prajñāpāramitā anirodhā | gaganakalpatvāt sarvadharmāṇāṃ prajñāpāramitā gaganakalpā | rūpāparyantatvāt prajñāpāramitā aparyantā | evaṃ vedanāsaṃjñāsaṃskāravijñānāparyantatvāt prajñāpāramitā aparyantā | pṛthivīdhātvaparyantatvāt prajñāpāramitā aparyantā | evamabdhātu - tejodhātu - vāyudhātu - ākāśadhātu - vijñānadhātvaparyantatvāt prajñāpāramitā aparyantā | sumervaparyantatvāt prajñāpāramitā aparyantā | samudrāparyantatvāt prajñāpāramitā aparyantā | vajrasamatvāt prajñāpāramitā samā | sarvadharmābhedatvāt prajñāpāramitā abhedā | sarvadharma(svabhāvā)nupalabdhitvāt prajñāpāramitā anupalabdhiḥ | sarvadharmavibhāva(nā) - samatvāt prajñāpāramitā(a)vibhāva(nā) - samā | sarvadharmaniśceṣṭatvāt prajñāpāramitā niśceṣṭā | sarvadharmācintyatvāt prajñāpāramitā acintyeti ||
+evamevāyaṃ sa kauśika prajñāpāramitāyāḥ arthaḥ | tadyathā sarvadharmasamatvāt prajñāpāramitā samā | sarvadharmaviviktatvāt prajñāpāramitā viviktā | sarvadharmācalatvāt prajñāpāramitā acalā | sarvadharmāmanyatvāt prajñāpāramitā amanyatā | sarvadharmābhīrutvāt prajñāpāramitā abhīru | sarvadharmācchambhitatayā prajñāpāramitā acchambhī | sarvadharmaikarasatvāt prajñāpāramitā ekarasā | sarvadharmānutpādatvāt prajñāpāramitā anutpādā | sarvadharmānirodhatvāt prajñāpāramitā anirodhā | gaganakalpatvāt sarvadharmāṇāṃ prajñāpāramitā gaganakalpā | rūpāparyantatvāt prajñāpāramitā aparyantā | evaṃ vedanāsaṃjñāsaṃskāravijñānāparyantatvāt prajñāpāramitā aparyantā |
+
+pṛthivīdhātvaparyantatvāt prajñāpāramitā aparyantā | evamabdhātu - tejodhātu - vāyudhātu - ākāśadhātu - vijñānadhātvaparyantatvāt prajñāpāramitā aparyantā | sumervaparyantatvāt prajñāpāramitā aparyantā | samudrāparyantatvāt prajñāpāramitā aparyantā | vajrasamatvāt prajñāpāramitā samā | sarvadharmābhedatvāt prajñāpāramitā abhedā | sarvadharma(svabhāvā)nupalabdhitvāt prajñāpāramitā anupalabdhiḥ | sarvadharmavibhāva(nā) - samatvāt prajñāpāramitā(a)vibhāva(nā) - samā | sarvadharmaniśceṣṭatvāt prajñāpāramitā niśceṣṭā | sarvadharmācintyatvāt prajñāpāramitā acintyeti ||
 
 evaṃ dānapāramitā - śīlapāramitā - kṣāntipāramitā - vīryapāramitā - dhyānapāramitā - prajñāpāramitātrimaṇḍalapariśuddhyaparyantatvāt prajñāpāramitā aparyantā iti ||
 
@@ -73,3 +74,5 @@ namaḥ prajñāpāramitāyai | tadyathā - gate gate pāragate pārasaṃgate b
 idamavocadbhagavān | āttamanā āyuṣmān sāriputraḥ śakro devānāmindraste ca bodhisattvā mahāsattvāḥ sā ca sarvāvatī parṣad sadevagandharvamānuṣāsuraśca loko bhagavato bhāṣitamabhyanandan ||
 
 kauśikanāma prajñāpāramitā samāptā ||
+
+[^1]: **Vaidya 95**

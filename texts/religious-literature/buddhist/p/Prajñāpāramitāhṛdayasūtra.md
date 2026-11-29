@@ -3,6 +3,7 @@ title: Prajñāpāramitāhṛdayasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_prajJApAramitAhRdayasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prajJApAramitAhRdayasUtra.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: n.n.'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -23,60 +23,14 @@ Prajñāpāramitā-hṛdaya-sūtra
 
 Oṃ Namo Bhagavatyai Ārya-prajāpāramitāyai!
 
-Ārya Āvalokiteśvaro bodhisattvo gambhīraṃ
+Ārya Āvalokiteśvaro bodhisattvo gambhīraṃ prajñāpāramitā-cāryāṃ caramāṇo vyavalokayati sma, pañca-skandhās tāṃś ca svabhāva-śūnyān paśyati sma.
 
-prajñāpāramitā-cāryāṃ caramāṇo
+Iha Śāriputra rūpaṃ śūnyatā, śūnyat'aiva rūpaṃ, rūpān na pṛthak śūnyatā, śūnyatāyā na pṛthag rūpaṃ, yad rūpaṃ sā śūnyatā, yā śūnyatā tad rūpaṃ. Evam eva vedanā-saṃjñā-saṃskārā-vijñānam.
 
-vyavalokayati sma, pañca-skandhās tāṃś ca
+Iha Śāriputra sarva-dharmāḥ śūnyatā-lakṣaṇā anutpannā aniruddhā amalā avimalā anūnā aparipūrṇāḥ. Tasmāc Chāriputra śūnyatāyāṃ na rūpaṃ na vedanā na saṃjñā na saṃskārāḥ na vijñānaṃ, na cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi, na rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ, na cakṣur-dhātur yāvan na mano-vijñāna-dhātuḥ, n'āvidyā n'āvidyā-kṣayo yāvan na jarā-maraṇaṃ na jarā-maraṇa-kṣayo na duḥkha-samudaya-nirodha-mārgā na jñānaṃ na prāptir n'āprāptiḥ.
 
-svabhāva-śūnyān paśyati sma.
+Tasmāc Chāriputra aprāptitvād bodhisattvo prajñā-pāramitām āśritya viharaty acitt'āvaraṇaḥ. Citt'āvaraṇa-nāstitvād atrasto viparyās'ātikrānto niṣṭhā-nirvāṇaḥ. Tradhva-vyavasthitāḥ sarva-buddhāḥ prajñāpāramitām āśritya anuttarāṃ samyak-sambodhim abhisambuddhāḥ.
 
-Iha Śāriputra rūpaṃ śūnyatā, śūnyat'aiva rūpaṃ,  
-rūpān na pṛthak śūnyatā,  
-śūnyatāyā na pṛthag rūpaṃ,  
-yad rūpaṃ sā śūnyatā,  
-yā śūnyatā tad rūpaṃ.
-
-Evam eva vedanā-saṃjñā-saṃskārā-vijñānam.
-
-Iha Śāriputra sarva-dharmāḥ śūnyatā-lakṣaṇā
-
-anutpannā aniruddhā amalā avimalā anūnā aparipūrṇāḥ.
-
-Tasmāc Chāriputra śūnyatāyāṃ na rūpaṃ
-
-na vedanā na saṃjñā na saṃskārāḥ na vijñānaṃ,  
-na cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi,  
-na rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ,  
-na cakṣur-dhātur yāvan na mano-vijñāna-dhātuḥ,  
-n'āvidyā n'āvidyā-kṣayo yāvan na jarā-maraṇaṃ
-
-na jarā-maraṇa-kṣayo na duḥkha-samudaya-nirodha-mārgā
-
-na jñānaṃ na prāptir n'āprāptiḥ.
-
-Tasmāc Chāriputra aprāptitvād bodhisattvo
-
-prajñā-pāramitām āśritya viharaty acitt'āvaraṇaḥ.
-
-Citt'āvaraṇa-nāstitvād atrasto
-
-viparyās'ātikrānto niṣṭhā-nirvāṇaḥ.
-
-Tradhva-vyavasthitāḥ sarva-buddhāḥ
-
-prajñāpāramitām āśritya anuttarāṃ
-
-samyak-sambodhim abhisambuddhāḥ.
-
-Tasmāj jñātavyaṃ prajñāpāramitā mahā-mantro
-
-mahā-vidyā-mantro'nuttara-mantro
-
-samasama-mantraḥ sarva-duḥkha-praśamanaḥ satyam amithyatvāt.
-
-Prajñāpāramitāyām ukto mantraḥ, tadyathā -
-
-Oṃ gate gate pāragate pārasaṃgate bodhi svāhā.
+Tasmāj jñātavyaṃ prajñāpāramitā mahā-mantro mahā-vidyā-mantro'nuttara-mantro samasama-mantraḥ sarva-duḥkha-praśamanaḥ satyam amithyatvāt. Prajñāpāramitāyām ukto mantraḥ, tadyathā - Oṃ gate gate pāragate pārasaṃgate bodhi svāhā.
 
 Ity ārya-prajñāpāramitā-hṛdayaṃ samāptam.

@@ -3,27 +3,24 @@ title: Nairātmyaparipṛcchāmahāyānasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nairAtmyaparipRcchAmahAyAnasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nairAtmyaparipRcchAmahAyAnasUtra.xml
-source_edition: 'P.L. Vaidya in: Mahayana-sutra-samgrahah, Part 1. Darbhanga: The
-  Mithila Institute 1961 (Buddhist Sanskrit Texts, 17)'
+source_edition: 'P.L. Vaidya in: Mahayana-sutra-samgrahah, Part 1. Darbhanga: The Mithila Institute 1961 (Buddhist Sanskrit Texts, 17)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Nairātmyaparipṛcchāmahāyānasūtra
 
-(#Vaidya 174#)
-
-#Nairātmyaparipṛcchā nāma mahāyānasūtram |#
+(#Vaidya 174#) #Nairātmyaparipṛcchā nāma mahāyānasūtram |#
 
 atha te tīrthikā upalambhadṛṣṭayaḥ savikalpāḥ savitarkā mahāyānikamupasṛtya sādarakṛtāñjalipuṭā nairātmyapraśnaṃ paripṛcchanti sma - nairātmakaṃ śarīramiti kulaputra sarvajñena nirdiśyate | yadi śarīraṃ nairātmakam, paramātmā na vidyate | tat kasmātsakāśādete hasitaruditakrīḍitakrodhamānerṣyāṃpaiśunyādayaḥ samutpadyante? tadasmākaṃ saṃdehaṃ mocayitumarhati bhagavān - kimasti śarīre paramātmā, kiṃ vā nāsti?
 
@@ -94,9 +91,8 @@ na kāṭhinyaṃ na ca mṛdutvaṃ na coṣṇaṃ naiva śītalam |
 na saṃsparśaṃ na ca grāhyaṃ bodhicittasya lakṣaṇam || 13 ||
 
 na dīrghaṃ nāpi vā hrasvaṃ na piṇḍaṃ na trikoṇakam |  
-na kṛśaṃ nāpi na sthūlaṃ bodhicittasya lakṣaṇam || 14 ||
+na kṛśaṃ nāpi na sthūlaṃ bodhicittasya lakṣaṇam || 14 ||[^1]
 
- *(#Nparipṛ, Vaidya 176#))* 
 na śveta nāpi raktaṃ ca na kṛṣṇaṃ na ca pītakam |  
 avarṇaṃ ca nirākāraṃ bodhicittasya lakṣaṇam || 15 ||
 
@@ -136,3 +132,5 @@ nirvṛtiḥ syādanutpattiḥ sarvadoṣairna lipyate || 26 ||
 atha te tīrthikāstuṣṭā vikalparahitāstadā bhāvanāṃ samādhāya mahāyānayajñalābhino 'bhūvanniti ||
 
 mahāyānanirdeśe nairātmyaparipṛcchā samāptā ||
+
+[^1]: #Nparipṛ, Vaidya 176#)

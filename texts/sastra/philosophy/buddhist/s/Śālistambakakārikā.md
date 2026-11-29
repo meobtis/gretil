@@ -3,19 +3,18 @@ title: Śālistambakakārikā
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nAgArjuna-zAlistambakakArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-zAlistambakakArikA.xml
 author: Nāgārjuna
-source_edition: 'Sonam Rabten: Aryasalistambhakarika. Sarnath : Central Institute
-  of Higher Tibetan Studies, 2004, 255-261.'
+source_edition: 'Sonam Rabten: Aryasalistambhakarika. Sarnath : Central Institute of Higher Tibetan Studies, 2004, 255-261.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -83,6 +82,7 @@ na svato parato nāpi na dvayoḥ kartṛkālataḥ /
 hetupratyayayorvṛttirbhāsate 'nādikālataḥ //
 
 pañcabhirhetubhirbāhyaḥ pratītyotpāda iṣyate // 19 //
+
 śāśvatato na coccedān na saṃkranteḥ parīttataḥ /  
 hertormahāphalāvāptiḥ sadṛśānuprabodhataḥ // 20 //
 

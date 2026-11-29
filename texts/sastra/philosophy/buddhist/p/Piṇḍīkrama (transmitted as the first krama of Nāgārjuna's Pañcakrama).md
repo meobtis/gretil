@@ -3,19 +3,18 @@ title: Piṇḍīkrama (transmitted as the first krama of Nāgārjuna's Pañcakr
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nAgArjuna-piNDIkrama
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-piNDIkrama.xml
 author: Nāgārjuna
-source_edition: 'Ram Ram Shankar Tripathi: Piṇḍīkramaḥ Pañcakramaś ca, Varanasi/Sarnath
-  2001'
+source_edition: 'Ram Ram Shankar Tripathi: Piṇḍīkramaḥ Pañcakramaś ca, Varanasi/Sarnath 2001'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -33,709 +32,695 @@ namaḥ sarvajñāya
 trailokyācāramuktaṃ gaganasamagataṃ sarvabhāvasvabhāvam,  
 śuddhaṃ śāntaṃ viviktaṃ paramaśivamayaṃ yogināmeva gamyam |  
 durbodhaṃ durvicāraṃ svaparahitatamaṃ vyāpinaṃ nirnimittam,  
-vande kāyaṃ jinānāṃ sukhamasamasamaṃ nirvikalpaikamūrtim || Pik_1 ||
+vande kāyaṃ jinānāṃ sukhamasamasamaṃ nirvikalpaikamūrtim || 1 ||
 
 śrīmatsamājatantrasya ṣaṭkoṭyarthāvabodhataḥ |  
-piṇḍīkramamahaṃ vakṣye sarvasattvahitodayam || Pik_2 ||
+piṇḍīkramamahaṃ vakṣye sarvasattvahitodayam || 2 ||
 
 vikalpavāsanādoṣān jagattrayavimohakān |  
-samabhivīkṣya tān dhīmān yogatantreṇa śodhayet || Pik_3 ||
+samabhivīkṣya tān dhīmān yogatantreṇa śodhayet || 3 ||
 
-pañca kāmān parityajya tapobhirna ca pīḍayet | Pik_
-
-sukhena dhārayed vodhiṃ yogatantrānusārataḥ || Pik_4 ||
+pañca kāmān parityajya tapobhirna ca pīḍayet | Pik\_ sukhena dhārayed vodhiṃ yogatantrānusārataḥ || 4 ||
 
 teneha saṃvarastho 'yamabhedastu sadā vratī |  
-kāyavākcittavajrasya sādhanaṃ tu samārabhet || Pik_5 ||
+kāyavākcittavajrasya sādhanaṃ tu samārabhet || 5 ||
 
 mahāṭavīpradeśeṣu phalapuṣpādyalaṅkṛte |  
-parvate vijate sādhyaṃ sarvasiddhisamuccayam || Pik_6 ||
+parvate vijate sādhyaṃ sarvasiddhisamuccayam || 6 ||
 
 mṛdvāsanasamāsīnaḥ sattvaparyaṅkasaṃsthitaḥ |  
-dveṣavajrasamādhisthaḥ sthānarakṣāṃ vicintayet || Pik_7 ||
+dveṣavajrasamādhisthaḥ sthānarakṣāṃ vicintayet || 7 ||
 
 daśakrodhān samutsṛjya jvālābhāsurabhīṣaṇān |  
-hūṃkārodbhūtabhānusthān pratyālīḍhapade sthitān || Pik_8 ||
+hūṃkārodbhūtabhānusthān pratyālīḍhapade sthitān || 8 ||
 
 daśadigmaṇḍalāgre tu sañcintyaivaṃ yathākramam |  
-sarvavidhnavināśārthaṃ sumbhamājñāya kīlayet || Pik_9 ||
+sarvavidhnavināśārthaṃ sumbhamājñāya kīlayet || 9 ||
 
 aṃ sumbha nisumbha hūṃ gṛhṇa gṛhṇa hūṃ gṛhṇāpaya gṛhṇāpaya hūṃ ānaya ho bhagavan vidyārāja hūṃ phaṭ |
 
 anena krodharūpeṇa ākṛṣyaivaṃ vināyakān |  
-kīlayed vidhivat sarvān prayogeṇa tu buddhimān || Pik_10 ||
+kīlayed vidhivat sarvān prayogeṇa tu buddhimān || 10 ||
 
 vajrāmṛtamahārājaṃ vrajakīlaṃ vibhāvayet |  
-nīlotpaladalaśyāmaṃ jvālāmālākulapratham || Pik_11 ||
+nīlotpaladalaśyāmaṃ jvālāmālākulapratham || 11 ||
 
 nābhideśādadhoobhāgaṃ śūlākāraṃ vibhāvayet |  
-ūrdhvaṃ krodhākṛtiṃ caiva trimukhākāraṣaḍbhujam || Pik_12 ||
+ūrdhvaṃ krodhākṛtiṃ caiva trimukhākāraṣaḍbhujam || 12 ||
 
 adho vighnagaṇān vīkṣya tān mantraṃ samudāharan |  
-nikhanet vajrakīlaṃ tu vighnadeheṣu niścalam || Pik_13 ||
+nikhanet vajrakīlaṃ tu vighnadeheṣu niścalam || 13 ||
 
 oṃ gha gha ghātaya ghātaya sarvaduṣṭān phaṭ phaṭ kīlaya kīlaya sarvapāpān phaṭ phaṭ hūṃ hūṃ hūṃ vajrakīla vajradhara ājñāpayati sarvavighnānāṃ kāyavākcittavajraṃ kīlaya hūṃ hūṃ hūṃ phaṭ |
 
 vajramudgarahastaṃ ca sumbharājaṃ vibhāvayet |  
 vajravahniṃ samantācca vispharantaṃ vicintya vai |  
-duṣṭān pralapitāṃścinted dahyamānānitastataḥ || Pik_14 ||
+duṣṭān pralapitāṃścinted dahyamānānitastataḥ || 14 ||
 
 daśadik kīlayitvā tu adha ūrdhvamadhiṣya ca |  
-bhāvayet paramārthena niḥsvabhāvabhavatrayam || Pik_15 |  
+bhāvayet paramārthena niḥsvabhāvabhavatrayam || 15 ||
+
 abhāve bhāvanābhāvo bhāvanā naiva bhāvanā |  
-iti bhāvo na bhāvaḥ syād bhāvanā nopalabhyate || Pik_16 ||
+iti bhāvo na bhāvaḥ syād bhāvanā nopalabhyate || 16 ||
 
 anayā gāthayā śūnyaṃ dhyātvā sthiracarātmakam |  
-anena vidhiyogena jñānabhūmiradhiṣyate || Pik_17 ||
+anena vidhiyogena jñānabhūmiradhiṣyate || 17 ||
 
 ākāśadhātumadhyasthaṃ bhāvayed vāyumaṇḍalam |  
-dvi-hūṃ yaṃ bījaniṣpannaṃ vajradvayasamāyutam || Pik_18 ||
+dvi-hūṃ yaṃ bījaniṣpannaṃ vajradvayasamāyutam || 18 ||
 
 agnimaṇḍalakaṃ cāpi tasyopari vibhāvayet |  
-dvi-hūṃ raṃ bījaniṣpannaṃ vajradvayasamāṅkitam || Pik_19 ||
+dvi-hūṃ raṃ bījaniṣpannaṃ vajradvayasamāṅkitam || 19 ||
 
 vārimaṇḍalakaṃ cāpi tasyopari vibhāvayet |  
-dvi-hūṃ vaṃ bījaniṣpannaṃ vajradvayasamāyutam || Pik_20 ||
+dvi-hūṃ vaṃ bījaniṣpannaṃ vajradvayasamāyutam || 20 ||
 
 pṛthvīmaṇḍalakaṃ cāpi tasmopari vibhāvayet |  
-dvi-hūṃ laṃ bījaniṣpannaṃ vajradvayasamanvitam || Pik_29 ||
+dvi-hūṃ laṃ bījaniṣpannaṃ vajradvayasamanvitam || 29 ||
 
 caturmaṇḍalasaṃhāre vajrabhūbhāgamaṇḍalam |  
-tatra bhrūṃkāraniṣpatraṃ kūṭāgāraṃ vibhāvayet || Pik_22 ||
+tatra bhrūṃkāraniṣpatraṃ kūṭāgāraṃ vibhāvayet || 22 ||
 
 caturastraṃ caturdvāraṃ catustoraṇaśobhitam |  
-catuḥsūtrasamāyuktamaṣṭambhopaśobhitam || Pik_23 ||
+catuḥsūtrasamāyuktamaṣṭambhopaśobhitam || 23 ||
 
 hārārddhahāraracitaṃ maṇivajrārdhacandrakam |  
-khacitaṃ vajraratnaistu dvāraniryūhasandhiṣu || Pik_24 ||
+khacitaṃ vajraratnaistu dvāraniryūhasandhiṣu || 24 ||
 
 kumbhastambhamahāvajraṃ kramaśīrṣastu pakṣiṇī |  
-ghaṇṭāpatākasaṃśobhaṃ cāmarādivibhūṣitam || Pik_25 ||
+ghaṇṭāpatākasaṃśobhaṃ cāmarādivibhūṣitam || 25 ||
 
 madhyamaṇḍalake dhyāyādātmānaṃ mudrayā yutam |  
-trimukhaṃ ṣaḍbhujākāramindranīlasamapratham || Pik_26 ||
+trimukhaṃ ṣaḍbhujākāramindranīlasamapratham || 26 ||
 
 śrīvairocana-ratnau ca amitābhaśca karmarāṭ |  
-pūrvādidikṣu sañcintyāstrimukhākāraṣaḍbhujāḥ || Pik_27 ||
+pūrvādidikṣu sañcintyāstrimukhākāraṣaḍbhujāḥ || 27 ||
 
 moharatyādikā devyastrimukhākāraṣaḍbhujāḥ |  
-āgneyīṃ diśāmārabhya sanniveśyā yathākramam || Pik_28 ||
+āgneyīṃ diśāmārabhya sanniveśyā yathākramam || 28 ||
 
 rūpavajrādikāstadvad bāhyakoṇacatuṣṭaye |  
-sthitaiva sparśavajrā tu vajrasattvasamāyutā || Pik_29 ||
+sthitaiva sparśavajrā tu vajrasattvasamāyutā || 29 ||
 
 paṭṭikāyāṃ nyaset pūrve maitreyaṃ kṣitigarbhakam |  
-vajrapāṇiṃ khagarbhaṃ ca nyased dakṣiṇato vratī || Pik_30 ||
+vajrapāṇiṃ khagarbhaṃ ca nyased dakṣiṇato vratī || 30 ||
 
 lokeśaṃ mañcughoṣaṃ ca paścimāyāṃ nyaset punaḥ |  
-sarvāvaraṇaviṣkambhiṃ samantabhadrañcottare || Pik_31 ||
+sarvāvaraṇaviṣkambhiṃ samantabhadrañcottare || 31 ||
 
 yamāntakaśca prāgdvāre dakṣiṇe tvaparājitaḥ |  
-paścime tu hayagrīva uttare 'mṛtakuṇḍaliḥ || Pik_32 ||
+paścime tu hayagrīva uttare 'mṛtakuṇḍaliḥ || 32 ||
 
 acalaṣṭakkirājaśca nīladaṇḍo mahābalaḥ |  
-pūrvādikoṇamārabhya pravicintyā yathāyatham || Pik_33 ||
+pūrvādikoṇamārabhya pravicintyā yathāyatham || 33 ||
 
 sumbharājamahākrodhamadhastāt pravicintayet |  
-uṣṇīṣacakravartī ca pravicintyastathopari || Pik_34 ||
+uṣṇīṣacakravartī ca pravicintyastathopari || 34 ||
 
 dhyātvaivamadhimuktayā vai māṇḍaleyān yathāvidhi |  
-punaḥ sampuṭayogena svakāye tān praveśayet || Pik_35 ||
+punaḥ sampuṭayogena svakāye tān praveśayet || 35 ||
 
 kāyacakragatān buddhān sañcintyaivaṃ yathāyatham |  
-pāramārthikacakreṇa tathatāyāṃ praveśayet || Pik_36 ||
+pāramārthikacakreṇa tathatāyāṃ praveśayet || 36 ||
 
 mārayet tvāgataṃ vyūhaṃ sutarāṃ siddhimāpnuyāt |  
-asyārtho vajramālāyāṃ vistṛto visphuṭaṃ yathā || Pik_37 ||
+asyārtho vajramālāyāṃ vistṛto visphuṭaṃ yathā || 37 ||
 
 rūpaskandhagatādarśo bhūdhāturnayanendriyam |  
-rūpaṃ ca pañcamaṃ yāti krodhamaitreyasaṃyutam || Pik_38 ||
+rūpaṃ ca pañcamaṃ yāti krodhamaitreyasaṃyutam || 38 ||
 
 vedanā skandhasamatā abdhātuḥ śravaṇendriyam |  
-śabdaśca pañcamaṃ yāti krodhadvayasamanvitam || Pik_39 ||
+śabdaśca pañcamaṃ yāti krodhadvayasamanvitam || 39 ||
 
 saṃjñā ca pratyavaikṣaṇyaṃ hutabhug nāsikendriyam |  
-gandhaśca pañcaṃ yāti krodhadvayasamanvitam || Pik_40 ||
+gandhaśca pañcaṃ yāti krodhadvayasamanvitam || 40 ||
 
 saṃskāraḥ kṛtyānuṣṭānaṃ māruto rasanendriyam |  
-rasaśca pañcamaṃ yāti krodhadvayasamanvitam || Pik_41 ||
+rasaśca pañcamaṃ yāti krodhadvayasamanvitam || 41 ||
 
 urdhvādhaḥ krodhasaṃyuktaṃ prakṛtyābhāsameva ca |  
-vijñānaskandhamāyāti vijñānaṃ ca prabhāsvaram || Pik_42 ||
+vijñānaskandhamāyāti vijñānaṃ ca prabhāsvaram || 42 ||
 
 nirvāṇaṃ sarvaśūnyaṃ ca dharmakāyaśca gadyate |  
-dṛḍhīkaraṇahetutvān mantrametadudāharet || Pik_43 ||
+dṛḍhīkaraṇahetutvān mantrametadudāharet || 43 ||
 
 oṃ śūnyatājñānavajrasvabhāvātmako 'ham |
 
 paramārthamaṇḍalaṃ hyetannirābhāsamalakṣaṇam |  
-paramārthasatyanāmāpi sarvatāthāgatālayaḥ || Pik_44 ||
+paramārthasatyanāmāpi sarvatāthāgatālayaḥ || 44 ||
 
 prabhāsvarapraviṣṭasya vyutthānaṃ ca pradarśate |  
-mantramūrtiprayogeṇa devatālambanaṃ prati || Pik_45 ||
+mantramūrtiprayogeṇa devatālambanaṃ prati || 45 ||
 
 ākāśadhātumadhyasthaṃ bhāvayet sūryamaṇḍalam |  
-tasyopari punarmantrī candrabimbaṃ vibhāvayet || Pik_46 ||
+tasyopari punarmantrī candrabimbaṃ vibhāvayet || 46 ||
 
 tatra cāṣṭadalaṃ padmaṃ raktavarṇaṃ vibhāvayet |  
-padmopari mahāmantraṃ tryakṣaraṃ bhāvayet punaḥ || Pik_47 ||
+padmopari mahāmantraṃ tryakṣaraṃ bhāvayet punaḥ || 47 ||
 
 mantraṃ padmaṃ tathā sūryaṃ praviṣṭaṃ candramaṇḍale |  
-candramaṇḍalamāpūrṇaṃ bodhicittaṃ vibhāvayet || Pik_48 ||
+candramaṇḍalamāpūrṇaṃ bodhicittaṃ vibhāvayet || 48 ||
 
 sthāvaraṃ jaṅgamaṃ sarvaṃ tatraiva pravicintayet |  
-dṛḍhīkaraṇahetutvānmantrametadudāharet || Pik_49 ||
+dṛḍhīkaraṇahetutvānmantrametadudāharet || 49 ||
 
 oṃ dharmadhātusvabhāvātmako 'ham |
 
 yogamevaṃ samālambya anuyogaṃ samācaret |  
-punaśca tryakṣaraṃ yogī candramadhye vicintayet || Pik_50 ||
+punaśca tryakṣaraṃ yogī candramadhye vicintayet || 50 ||
 
 tatastryakṣarasambhūtaṃ sitakundendusannibham |  
-ādināthaṃ vicintyātha atiyogaṃ samārabhet || Pik_51 ||
+ādināthaṃ vicintyātha atiyogaṃ samārabhet || 51 ||
 
 akṣobhyānupraveśena trimukhaṃ ṣaḍbhujojjvalam |  
-indranīlaprabhaṃ dīptaṃ vajrasattvaṃ vibhāvayet || Pik_52 ||
+indranīlaprabhaṃ dīptaṃ vajrasattvaṃ vibhāvayet || 52 ||
 
 vajraṃ cakraṃ tathā padmaṃ savyahasteṣu bhāvayet |  
-ghaṇṭāṃ ratnaṃ tathā khaṅgaṃ vāmahasteṣu bhāvayet || Pik_53 ||
+ghaṇṭāṃ ratnaṃ tathā khaṅgaṃ vāmahasteṣu bhāvayet || 53 ||
 
 tato nyāsaṃ prakurvīta skandhādīnāṃ vibhāgavit |  
-vairocanādisumbhāntaṃ bījanyāsena tattvataḥ || Pik_54 ||
+vairocanādisumbhāntaṃ bījanyāsena tattvataḥ || 54 ||
 
 vairocanīyabījaṃ tu oṃkāraṃ śuklavarṇakam |  
-rūpaskandhasvabhāvena nyasen mūrdhani mantravit || Pik_55 ||
+rūpaskandhasvabhāvena nyasen mūrdhani mantravit || 55 ||
 
 āḥkāramamittābhasya saṃjñāskandhasvabhāvakam |  
-raktavarṇaṃ mukhe dhyātvā vāgaiśvaryamavāpnuyāt || Pik_56 ||
+raktavarṇaṃ mukhe dhyātvā vāgaiśvaryamavāpnuyāt || 56 ||
 
 akṣobhyasya tu hūkāraṃ rājāvartakasuprabham |  
-vinyaseddhṛdaye mantrī vijñānaskandharūpataḥ || Pik_57 ||
+vinyaseddhṛdaye mantrī vijñānaskandharūpataḥ || 57 ||
 
 svākāraṃ ratnanāthasya vedanāskandharūpataḥ |  
-pītavarṇaṃ nyasennābhau vedanāśuddhihetukam || Pik_58 ||
+pītavarṇaṃ nyasennābhau vedanāśuddhihetukam || 58 ||
 
 pādadvaye tu hāḥkāraṃ saṃskāaskandhabhāvataḥ |  
-haritābhaṃ nyasenmantrī karmanāthasya tattvataḥ || Pik_59 ||
+haritābhaṃ nyasenmantrī karmanāthasya tattvataḥ || 59 ||
 
 moharatyādikairmantrī pṛthivyādīn praveśayet |  
-kharatvaṃ dravatā auṣṇyamīraṇatvaṃ ca te kramāt || Pik_60 ||
+kharatvaṃ dravatā auṣṇyamīraṇatvaṃ ca te kramāt || 60 ||
 
 thlīṃkāraṃ cakṣuṣi nyasya kṣitigarbhaṃ vibhāvayet |  
-oṃkāraṃ karṇayornyasya vajrapāṇiṃ vibhāvayet || Pik_61 ||
+oṃkāraṃ karṇayornyasya vajrapāṇiṃ vibhāvayet || 61 ||
 
 oṃkāraṃ vinyased ghrāṇe khagarbhaṃ tu vibhāvayet |  
-oṃkāraṃ rasane dhyātvā lokeśaṃ ca vikalpayet || Pik_62 ||
+oṃkāraṃ rasane dhyātvā lokeśaṃ ca vikalpayet || 62 ||
 
 hūṃkāraṃ manasi dhyātvā mañjughoṣaṃ prabhāvayet |  
-oṃkāraṃ sarvakāye ca dhyātvā viṣkambhiṇaṃ smaret || Pik_63 ||
+oṃkāraṃ sarvakāye ca dhyātvā viṣkambhiṇaṃ smaret || 63 ||
 
 maiṃ-kāreṇa śiraḥsaṃsthaṃ maitreyaṃ parikalpayet |  
-bhadraṃ samantato dhyātvā sarvasandhiṣu sannyaset || Pik_64 ||
+bhadraṃ samantato dhyātvā sarvasandhiṣu sannyaset || 64 ||
 
 yamāntakaḥ savyabhuje apasavye 'parājitaḥ |  
-hayagrīvo mukhe bhāvyo vajre cāmṛtakuṇḍaliḥ || Pik_65 ||
+hayagrīvo mukhe bhāvyo vajre cāmṛtakuṇḍaliḥ || 65 ||
 
 acalaṃ dakṣiṇe bhāge vāme ca ṭakkirājakam |  
-jānau ca dakṣiṇe cintennīladaṇḍaṃ mahojjavalam || Pik_66 ||
+jānau ca dakṣiṇe cintennīladaṇḍaṃ mahojjavalam || 66 ||
 
 vāmajānau mahābalaṃ mūrdhni coṣṇīṣajriṇam |  
-pādāntadvayavinyastaṃ sumbharājaṃ vicintayet || Pik_67 ||
+pādāntadvayavinyastaṃ sumbharājaṃ vicintayet || 67 ||
 
 nyāsaṃ kṛtvā tato mantrī skandhādīnāṃ yathāvidhi |  
-kāyamaṇḍalamāpanno mahāyogaṃ samārabhet || Pik_68 ||
+kāyamaṇḍalamāpanno mahāyogaṃ samārabhet || 68 ||
 
 mūrdhni madhyagataṃ cintet sampūrṇaṃ candramaṇḍalam |  
-tatra oṃkāraṃ śuklābhaṃ prasphurat-pañcaraśmikam || Pik_69 ||
+tatra oṃkāraṃ śuklābhaṃ prasphurat-pañcaraśmikam || 69 ||
 
 tato devīṃ viniścārya ādhipatyaprayogataḥ |  
-locanāṃ vividhāṃ cintet sarvavyomni prapūritām || Pik_70 ||
+locanāṃ vividhāṃ cintet sarvavyomni prapūritām || 70 ||
 
 kāyavajraṃ vicintyātha vyomāpūrya vyavasthitam |  
-tanmadhye 'dhipatiṃ cintedātmanaśca puraḥsthitam || Pik_71 ||
+tanmadhye 'dhipatiṃ cintedātmanaśca puraḥsthitam || 71 ||
 
 dvātriṃśallakṣaṇadharaṃ vyañcanāśītibhūṣitam |  
-prārthayet tu tato mantrī gāthādvayamudāharan || Pik_72 ||
+prārthayet tu tato mantrī gāthādvayamudāharan || 72 ||
 
 buddhakāyadharaḥ śrīmāṃstrivajrābhedyabhāvitaḥ |  
-adhiṣṭhānapadaṃ me 'dya karotu kāyavajriṇaḥ || Pik_73 ||
+adhiṣṭhānapadaṃ me 'dya karotu kāyavajriṇaḥ || 73 ||
 
 daśadiksaṃsthitā buddhāstrivajrābhedyabhāvitāḥ |  
-adhiṣṭhānapadaṃ me 'dya kurvantu kāyavajriṇaḥ || Pik_74 ||
+adhiṣṭhānapadaṃ me 'dya kurvantu kāyavajriṇaḥ || 74 ||
 
 locanāsahasaṃyuktaṃ śāścataṃ ca vibhāvayet |  
-tatpraveśyādhitiṣṭheta pañcuskandhaprapūritam || Pik_75 ||
+tatpraveśyādhitiṣṭheta pañcuskandhaprapūritam || 75 ||
 
 yatkāyaṃ sarvabuddhānāṃ pañcaskandhaprapūritam |  
-buddhākāyasvabhāvena mamāpi tādṛśaṃ bhavet || Pik_76 ||
+buddhākāyasvabhāvena mamāpi tādṛśaṃ bhavet || 76 ||
 
 oṃ sarvatathāgatakāyavajrasvabhāvātmako 'ham |
 
 jihvābjamadhyagataṃ cinted āḥkāraṃ raktavarṇakam |  
-pāṇḍarākhyāṃ ca sagaṇāṃ saṃspharet vyomapūritām || Pik_77 ||
+pāṇḍarākhyāṃ ca sagaṇāṃ saṃspharet vyomapūritām || 77 ||
 
 vāgvajraṃ ca tathā mantrī vyomāpūrya vyavasthitam |  
-prārthayet tu tato mantrī gāthādvayamudāharan || Pik_78 ||
+prārthayet tu tato mantrī gāthādvayamudāharan || 78 ||
 
 dharmo vai vākpathaḥ śrīmāṃstrivajrābhedyabhāvitaḥ |  
-adhiṣṭhānapadaṃ me 'dya karotu vāgvajriṇaḥ || Pik_79 ||
+adhiṣṭhānapadaṃ me 'dya karotu vāgvajriṇaḥ || 79 ||
 
 daśadiksaṃsthitā buddhāstrivajrābhedyabhāvitāḥ |  
-adhiṣṭhānapadaṃ me 'dya kurvantu vāgvajriṇaḥ || Pik_80 ||
+adhiṣṭhānapadaṃ me 'dya kurvantu vāgvajriṇaḥ || 80 ||
 
 svanāyakena saṃyuktāṃ pāṇḍarāṃ sahasaiva tu |  
-jihvāpraviṣṭāṃ sañcintya vāgadhiṣṭhānamārabhet || Pik_81 ||
+jihvāpraviṣṭāṃ sañcintya vāgadhiṣṭhānamārabhet || 81 ||
 
 yadeva vajradharmasya vācā niruktisampadā |  
-mamāpi tādṛśī vācā bhaved dharmadharopamā || Pik_82 ||
+mamāpi tādṛśī vācā bhaved dharmadharopamā || 82 ||
 
 oṃ sarvatathāgatavāgvajrasvabhāvātmako 'ham |
 
 vinyasya hṛdaye mantrī śaśibimbaṃ samujjvalam |  
-rājāvartanibhaṃ tatra hūṃkāraṃ pañcaraśmikam || Pik_83 ||
+rājāvartanibhaṃ tatra hūṃkāraṃ pañcaraśmikam || 83 ||
 
 tato niścārayed devīṃ māmakīṃ sagaṇāṃ tataḥ |  
-cittavajraṃ tathā dhyātvā prārthayeta yathā puraḥ || Pik_84 ||
+cittavajraṃ tathā dhyātvā prārthayeta yathā puraḥ || 84 ||
 
 cittavajradharaḥ śrīmāṃstrivajrābhedyabhāvitaḥ |  
-adhiṣṭhānapadaṃ me 'dya karotu cittavajriṇaḥ || Pik_84 ||
+adhiṣṭhānapadaṃ me 'dya karotu cittavajriṇaḥ || 84 ||
 
 daśadiksaṃsthitā buddhāstrivajrābhedyabhāvitāḥ |  
-adhiṣṭhānapadaṃ me 'dya kurvantu cittavajriṇaḥ || Pik_84 ||
+adhiṣṭhānapadaṃ me 'dya kurvantu cittavajriṇaḥ || 84 ||
 
 cittavajrasamāyuktaṃ hṛdaye sampraveśya ca |  
-māmakīvyūhamakhilaṃ cittādhiṣṭhānamārabhet || Pik_87 ||
+māmakīvyūhamakhilaṃ cittādhiṣṭhānamārabhet || 87 ||
 
-yaccittaṃ samantabhadrasya guhyakendrasya dhīmataḥ |  
-mamāpi tādṛśaṃ cittaṃ bhaved vajradharopamam || Pik_88 || Pik_
+yaccittaṃ samantabhadrasya guhyakendrasya dhīmataḥ | mamāpi tādṛśaṃ cittaṃ bhaved vajradharopamam || 88 || Pik\_
 
 oṃ sarvatathāgatacittavajrasvabhāvātmako 'ham |
 
 evaṃ pṛthagadhiṣṭhāya kulatrayavibhāgataḥ |  
-punaḥ sarvātmakaṃ kuryānmantreṇānena buddhimān || Pik_89 ||
+punaḥ sarvātmakaṃ kuryānmantreṇānena buddhimān || 89 ||
 
 oṃ sarvatathāgatakāyavākcittavajrasvabhāvātmako 'ham |
 
 adhiṣṭhāyaivamātmānaṃ śaśimaṇḍalamadhyagam |  
-ṣaḍbhiścihnaiḥ samāyuktaṃ cintet samayasattvakam || Pik_90 ||
+ṣaḍbhiścihnaiḥ samāyuktaṃ cintet samayasattvakam || 90 ||
 
 hṛnmadhyasaṃsthitaṃ sūkṣmaṃ jñānasattvaṃ vibhāvayet |  
-samādhisattvasaṃjñaṃ ca hūṃkāraṃ taddṛḍhī nyaset || Pik_91 ||
+samādhisattvasaṃjñaṃ ca hūṃkāraṃ taddṛḍhī nyaset || 91 ||
 
 niṣpādyaivaṃ mahāyogaṃ trisattvātmakamātmavān |  
-anena vidhiyogena mahāsādhānamārabhet || Pik_92 ||
+anena vidhiyogena mahāsādhānamārabhet || 92 ||
 
 prāpya kanyāṃ viśālākṣīṃ rūpayauvanamaṇḍitām |  
-nīlotpaladalaśyāmāṃ rajakasya mahātmanaḥ || Pik_93 ||
+nīlotpaladalaśyāmāṃ rajakasya mahātmanaḥ || 93 ||
 
 suśikṣitāṃ samādāya sādhake bhaktivatsalām |  
-oṃkāraṃ śirasi dhyātvā āḥkāraṃ vākyathe nyaset || Pik_94 ||
+oṃkāraṃ śirasi dhyātvā āḥkāraṃ vākyathe nyaset || 94 ||
 
 hūṃkāraṃ hṛdaye dhyātvā svā nābhau hā dvipādayoḥ |  
-locanāṃ māmakīṃ cāpi tathā pāṇḍaravāsinīm || Pik_15 ||
+locanāṃ māmakīṃ cāpi tathā pāṇḍaravāsinīm || 15 ||
 
 tārāṃ cāpi tathā mantrī pṛthivyādiṣu sannyaset |  
-rūpavajrādikā devīstasyāmeva vibhāvayet || Pik_ 96 ||
+rūpavajrādikā devīstasyāmeva vibhāvayet || Pik\_ 96 ||
 
 kṣitigarbhādibhistāsāṃ samāpattiṃ vibhāvayet |  
-dakṣiṇe vajravetālīṃ bhuje vāme 'parājitām || Pik_97 ||
+dakṣiṇe vajravetālīṃ bhuje vāme 'parājitām || 97 ||
 
 bhṛkuṭiṃ ca mukhe tasyā ekajaṭāṃ ca guhyake |  
-bhūyo dakṣiṇapārśvasthāṃ viśvavajrīṃ tathāgatīm || Pik_98 ||
+bhūyo dakṣiṇapārśvasthāṃ viśvavajrīṃ tathāgatīm || 98 ||
 
 viśvaratnāṃ ca vāme tu mudrāyāḥ pravibhāvayet |  
-purnadakṣiṇajānusthāṃ viśvapadmāṃ tathāgatīm || Pik_99 ||
+purnadakṣiṇajānusthāṃ viśvapadmāṃ tathāgatīm || 99 ||
 
-viśvakarmāṃ ca vāme tu mūrdhni gaganavajriṇīm | Pik_
-
-pādāntadvayavinyastāṃ dharaṇīndharadevatīm || Pik_100 ||
+viśvakarmāṃ ca vāme tu mūrdhni gaganavajriṇīm | Pik\_ pādāntadvayavinyastāṃ dharaṇīndharadevatīm || 100 ||
 
 evaṃ saṃskṛtya tāṃ yogī vajrapadmathārabhet |  
-mantrī hūṃkārajaṃ vajraṃ dhyāyād vai pañcasūcikam || Pik_101 ||
+mantrī hūṃkārajaṃ vajraṃ dhyāyād vai pañcasūcikam || 101 ||
 
 madhyasūcau tathā tasya praṇavaṃ va vibhāvayet |  
 tathaivāṣṭadalaṃ padmam āḥkāreṇa tu bhāvayet |  
-pañcaraśmisamākīrṇaṃ tataḥ sādhanamārabhet || Pik_102 ||
+pañcaraśmisamākīrṇaṃ tataḥ sādhanamārabhet || 102 ||
 
 oṃ sarvatathāgatānurāgaṇavajrasvabhāvātmako 'ham |
 
 hūṃkāragītena tu cālayeta samudvahan vajradharasya garvam |  
-svabodhicittodayakāla eva phaṭkāramantraṃ samudīrayet saḥ || Pik_103 ||
+svabodhicittodayakāla eva phaṭkāramantraṃ samudīrayet saḥ || 103 ||
 
 visargānte punarmantrī bodhicittena pūjayet |  
-daśadiksaṃsthitān buddhān mantrametadudīrayet || Pik_104 ||
+daśadiksaṃsthitān buddhān mantrametadudīrayet || 104 ||
 
 oṃ sarvatathāgatapūjājrasvabhāvātmako 'ham |
 
 svamantrākṣaraniṣpannaṃ trivajrādhiṣṭhitasvakam |  
-padmamadhye tu niṣpādya dveṣavajro bhavet punaḥ || Pik_105 ||
+padmamadhye tu niṣpādya dveṣavajro bhavet punaḥ || 105 ||
 
 vajradhṛg-mantraniṣpannaṃ paśyedakṣobhyavajriṇam |  
-jaṭāmukuṭadharaṃ nātham akṣobhyakṛtaśekharam || Pik_106 ||
+jaṭāmukuṭadharaṃ nātham akṣobhyakṛtaśekharam || 106 ||
 
-nṛpāvartakasaṅkāśaṃ kṛṣṇaraktasitānanam | Pik_
-
-sarvālaṅkārasampūrṇaṃ ṣaḍbhujaṃ tu vibhāvayet || Pik_107 ||
+nṛpāvartakasaṅkāśaṃ kṛṣṇaraktasitānanam | Pik\_ sarvālaṅkārasampūrṇaṃ ṣaḍbhujaṃ tu vibhāvayet || 107 ||
 
 vajraṃ cakraṃ tathā padmaṃ savyahasteṣu dhārayet |  
-ghaṇṭāṃ cintāmaṇiṃ khaḍgaṃ tasya vāmeṣu bhāvayet || Pik_108 ||
+ghaṇṭāṃ cintāmaṇiṃ khaḍgaṃ tasya vāmeṣu bhāvayet || 108 ||
 
 niṣkramya hṛdayādeṣa vyavalokya diśo daśa |  
-buddharddhimakhilāṃ kṛtvā dharmacakraṃ pravartya ca || Pik_109 ||
+buddharddhimakhilāṃ kṛtvā dharmacakraṃ pravartya ca || 109 ||
 
 saṃśodhya nikhilān sattvān dveṣavajrapade sthitān |  
-āgatya vajranāthasya purato 'bhiniṣīdati || Pik_110 ||
+āgatya vajranāthasya purato 'bhiniṣīdati || 110 ||
 
 anupraveśya tanmantrī hṛdyātmānaṃ vibhāvayet |  
-pūrvarūpaṃ parāvṛttya dveṣavajrapade sthitaḥ || Pik_111 ||
+pūrvarūpaṃ parāvṛttya dveṣavajrapade sthitaḥ || 111 ||
 
 indranīlaprabhaṃ dīptaṃ sūryamaṇḍalamadhyagam |  
-svamudrāliṅgitaṃ vīraṃ sarvālaṅkārabhūṣitam || Pik_112 ||
+svamudrāliṅgitaṃ vīraṃ sarvālaṅkārabhūṣitam || 112 ||
 
 raudraśāntamahārāgaṃ mukhatrayavirājitam |  
-dveṣavajrasamādhisthaḥ protsṛjet sarvamaṇḍalam || Pik_113 ||
+dveṣavajrasamādhisthaḥ protsṛjet sarvamaṇḍalam || 113 ||
 
 jinajig-mantraniṣpannaṃ sṛjed vairocanaṃ vibhum |  
-śaraccandrāṃśusaṅkāśaṃ jaṭāmukuṭamaṇḍitam || Pik_114 ||
+śaraccandrāṃśusaṅkāśaṃ jaṭāmukuṭamaṇḍitam || 114 ||
 
 sitaraktakṛṣṇavadanaṃ ṣaḍbhujaṃ śāntarūpiṇam |  
-cakravajrasitāmbhojaṃ dakṣiṇeṣu vicintayet || Pik_115 ||
+cakravajrasitāmbhojaṃ dakṣiṇeṣu vicintayet || 115 ||
 
 ghaṇṭāṃ cintāmaṇiṃ khaḍgaṃ vāmeṣvasya vibhāvayet |  
-hṛdayāt tathaiva nirgatya mohacaryāsthitāḥ prajāḥ || Pik_116 ||
+hṛdayāt tathaiva nirgatya mohacaryāsthitāḥ prajāḥ || 116 ||
 
 saṃśodhya punarāgatya punaścake niṣīdati |  
-ratnadhṛg-mantraniṣpannaṃ ratnaketuṃ sṛjed budhaḥ || Pik_117 ||
+ratnadhṛg-mantraniṣpannaṃ ratnaketuṃ sṛjed budhaḥ || 117 ||
 
 jaṭājūṭadharaṃ saumyamakṣobhyakṛtaśekharam |  
-pītakṛṣṇasitāsyaṃ ca ṣaḍbhujaṃ cāpi cintayet || Pik_118 ||
+pītakṛṣṇasitāsyaṃ ca ṣaḍbhujaṃ cāpi cintayet || 118 ||
 
 tasya cintāmaṇiṃ vajraṃ cakraṃ savyeṣu bhāvayet |  
-ghaṇṭāṃ ca pītakamalaṃ khaḍgaṃ vāmeṣu bhāvayet || Pik_119 ||
+ghaṇṭāṃ ca pītakamalaṃ khaḍgaṃ vāmeṣu bhāvayet || 119 ||
 
 hṛdayāt tathaiva nirgatya ahaṅkārapade sthitān |  
-saṃśodhya dakṣiṇe bhāge ratnamadhye niṣīdati || Pik_120 ||
+saṃśodhya dakṣiṇe bhāge ratnamadhye niṣīdati || 120 ||
 
 ārolig-mantraniṣpannaṃ sṛjedamitavajriṇam |  
-padmarāgaprabhaṃ saumyamakṣobhyakṛtaśekharam || Pik_121 ||
+padmarāgaprabhaṃ saumyamakṣobhyakṛtaśekharam || 121 ||
 
 jaṭāmukuṭadharaṃ nāthaṃ raktakṛṣṇasitānanam |  
-śṛṅgārarasasaṃyuktaṃ ṣaḍbhujaṃ tu vibhāvayet || Pik_122 ||
+śṛṅgārarasasaṃyuktaṃ ṣaḍbhujaṃ tu vibhāvayet || 122 ||
 
 padmanālaṃ gṛhītvā tu vāmena saha ghaṇṭayā |  
-hṛtpradeśasthitaṃ padmaṃ dakṣiṇena vikāśayet || Pik_123 ||
+hṛtpradeśasthitaṃ padmaṃ dakṣiṇena vikāśayet || 123 ||
 
-savyayorvajracakre tu vāmayoḥ ratnakhaḍgakau | Pik_
-
-pūrvavad rāgiṇaḥ śodhya pṛṣṭhato 'bje niṣīdatī || Pik_124 ||
+savyayorvajracakre tu vāmayoḥ ratnakhaḍgakau | Pik\_ pūrvavad rāgiṇaḥ śodhya pṛṣṭhato 'bje niṣīdatī || 124 ||
 
 amoghavajriṇaṃ mantrī prajñādhṛg-mantranirmitam |  
-haritābhaṃ sṛjennāthaṃ jaṭāmukuṭamaṇḍitam || Pik_125 ||
+haritābhaṃ sṛjennāthaṃ jaṭāmukuṭamaṇḍitam || 125 ||
 
 haritakṛṣṇasitāsyaṃ ca ṣaḍbhujaṃ raśmibhāsuram |  
-khaḍgaṃ ca viśvavajraṃ ca cakraṃ savyeṣu bhāvayet || Pik_126 ||
+khaḍgaṃ ca viśvavajraṃ ca cakraṃ savyeṣu bhāvayet || 126 ||
 
 ghaṇṭāmapasavyahasteṣu haritapadmaṃ maṇiṃ tathā |  
-abhūtavacasaḥ sattvān viśodhya punarāgataḥ || Pik_127 ||
+abhūtavacasaḥ sattvān viśodhya punarāgataḥ || 127 ||
 
 uttarasyāṃ diśi tathā viśvavajre niṣīdati |  
-dveṣo mohastathā rāgaścintāmaṇiḥ samayastathā || Pik_128 ||
+dveṣo mohastathā rāgaścintāmaṇiḥ samayastathā || 128 ||
 
 kulā hyete tu vai pañca kāmamokṣaprasādhakāḥ |  
-mantrānmoharaterjātāṃ sṛjed devīṃ tu locanām || Pik_129 ||
+mantrānmoharaterjātāṃ sṛjed devīṃ tu locanām || 129 ||
 
 śvetāṃ śāntarasopetāṃ mūrdhni vairocanāṅkitām |  
-sitaraktakṛṣṇavadanāṃ ṣaḍbhujāṃ tu vibhāvayet || Pik_130 ||
+sitaraktakṛṣṇavadanāṃ ṣaḍbhujāṃ tu vibhāvayet || 130 ||
 
 savye cakraṃ va vajraṃ ca tathaiva sitamutpalam |  
-vāme ghaṇṭāṃ tathā ratnaṃ khaḍgaṃ cāpi vibhāvayet || Pik_139 ||
+vāme ghaṇṭāṃ tathā ratnaṃ khaḍgaṃ cāpi vibhāvayet || 139 ||
 
 hṛdayāt tu vinirgatya vyavalokya diśo daśa |  
-grahavyādhyāture loke śāntiṃ kṛtvā mahākṛpā || Pik_132 ||
+grahavyādhyāture loke śāntiṃ kṛtvā mahākṛpā || 132 ||
 
-āgatya cakramadhye tu pūrvakoṇe niṣīdati |  
-mantrād dveṣaraterjātā sṛjed devīṃ tu māmakīm |  
-nīlotpaladalaśyāmāṃ cāruvaktrāṃ manoramām | Pik_
-
-kṛṣṇaraktasitāsyāṃ ca akṣobhyakṛtaśekharām || Pik_134 ||
+āgatya cakramadhye tu pūrvakoṇe niṣīdati | mantrād dveṣaraterjātā sṛjed devīṃ tu māmakīm | nīlotpaladalaśyāmāṃ cāruvaktrāṃ manoramām | Pik\_ kṛṣṇaraktasitāsyāṃ ca akṣobhyakṛtaśekharām || 134 ||
 
 savyeṣu vajraṃ cakraṃ ca nīlaraktotpalaṃ tathā |  
-ghaṇṭāṃ ratnaṃ ca khaḍgaṃ ca vāhasteṣu dhārayet || Pik_135 ||
+ghaṇṭāṃ ratnaṃ ca khaḍgaṃ ca vāhasteṣu dhārayet || 135 ||
 
 mahāvighnabhayārtānāṃ rakṣāṃ kṛtvā mahākṛpā |  
-niṣkramya punarāgatya nairṛtyāṃ sā niṣīdati || Pik_136 ||
+niṣkramya punarāgatya nairṛtyāṃ sā niṣīdati || 136 ||
 
 mantrād rāgaraterjātā sṛjet pāṇḍaravāsinīm |  
-raktakṛsṇasitāsyāṃ vai padmarāgamaṇiprabhām || Pik_137 ||
+raktakṛsṇasitāsyāṃ vai padmarāgamaṇiprabhām || 137 ||
 
 sāmitābhajaṭājūṭāṃ ṣaḍbhujāṃ tu vibhāvayet |  
-gṛhītvolpalanālaṃ tu vāmena saha ghaṇṭayā || Pik_138 ||
+gṛhītvolpalanālaṃ tu vāmena saha ghaṇṭayā || 138 ||
 
 utpalaṃ hṛtpradeśasthaṃ rakta savyena bodhayet |  
-vajraṃ cakraṃ ca savyābhyāṃ maṇiṃ khaḍgaṃ ca vāmataḥ || Pik_139 ||
+vajraṃ cakraṃ ca savyābhyāṃ maṇiṃ khaḍgaṃ ca vāmataḥ || 139 ||
 
 dhārayantī vinirgatya śāntiṃ kṛtvā mahāture |  
-āgatya padmamadhye vai vāyukoṇe niṣīdati || Pik_140 ||
+āgatya padmamadhye vai vāyukoṇe niṣīdati || 140 ||
 
 mantrād vajraraterjātāṃ sṛjet tārāṃ manoramām |  
-haritakṛṣṇasitāsyāṃ ca dūrvāpatrasamaprabhām || Pik_141 ||
+haritakṛṣṇasitāsyāṃ ca dūrvāpatrasamaprabhām || 141 ||
 
 amoghena kṛtosṇīṣāṃ ṣaḍbhujāṃ tu vibhāvayet |  
-viśvavajraṃ ca cakraṃ ca savyato 'sitamutpalam || Pik_142 ||
+viśvavajraṃ ca cakraṃ ca savyato 'sitamutpalam || 142 ||
 
 vāmeṣu vinyased ghaṇṭāṃ ratnaṃ khaḍgaṃ tathā vratī |  
-sarvasattvān vaśīkṛtya viśvavajrāsanā punaḥ || Pik_143 ||
+sarvasattvān vaśīkṛtya viśvavajrāsanā punaḥ || 143 ||
 
 nirgatāsau samāgamya śivasthāne niṣīdati |  
-dvitīye tu puṭe yogī rūpavajrādikaṃ sṛjet || Pik_144 ||
+dvitīye tu puṭe yogī rūpavajrādikaṃ sṛjet || 144 ||
 
 agnikoṇe sṛjed devīṃ rūpavajrāṃ manoramām |  
-trimukhāṃ ṣaḍbhujāṃ śvetāṃ śrīvairocanamaulikām || Pik_145 ||
+trimukhāṃ ṣaḍbhujāṃ śvetāṃ śrīvairocanamaulikām || 145 ||
 
 gṛhītadarpaṇāṃ dvābhyāṃ śeṣaṃ moharateriva |  
-nairṛtyāṃ vinyased devīṃ śabdavajrāṃ tu ṣaḍbhujām || Pik_146 ||
+nairṛtyāṃ vinyased devīṃ śabdavajrāṃ tu ṣaḍbhujām || 146 ||
 
 pītavarṇāṃ trivaktrāṃ ca ratnasambhavamaulikām |  
-vīṇāvyagradvihastāṃ ca śeṣaṃ māmakīvad bhavet || Pik_147 ||
+vīṇāvyagradvihastāṃ ca śeṣaṃ māmakīvad bhavet || 147 ||
 
 vāyusthāne nyased devīṃ gandhavajrāṃ tu ṣaḍbhujām |  
-raktavarṇāṃ trivaktrāṃ ca amitābhajaṭādharām || Pik_148 ||
+raktavarṇāṃ trivaktrāṃ ca amitābhajaṭādharām || 148 ||
 
 śaṅkhavyagradvihastāṃ ca śeṣaiḥ pāṇḍaravāsinīm |  
-aiśānyāṃ vinyased devīṃ rasavajrāṃ tu ṣaḍbhujām || Pik_149 ||
+aiśānyāṃ vinyased devīṃ rasavajrāṃ tu ṣaḍbhujām || 149 ||
 
 trimukhāṃ śyāmavarṇā ca dandubhisvaramaulikām |  
-hastastharasabhāṇḍāṃ ca śeṣaistārāsamākṛtim || Pik_150 ||
+hastastharasabhāṇḍāṃ ca śeṣaistārāsamākṛtim || 150 ||
 
 vajrasattvaṃ samāliṅgya cakramadhye vyavasthitām |  
-cintayet sparśavajrāṃ tu patitulyāṃ mukhādibhiḥ || Pik_151 ||
+cintayet sparśavajrāṃ tu patitulyāṃ mukhādibhiḥ || 151 ||
 
 tṛtīye tu puṭe pūrve paṭṭikāyāṃ sṛjed vratī |  
-maiṃ-thlīṃ bījaviniṣpanau maitreyakṣitigarbhakau || Pik_152 ||
+maiṃ-thlīṃ bījaviniṣpanau maitreyakṣitigarbhakau || 152 ||
 
 praṇavena samutpannau vajrapāṇikhagarbhakau |  
-paṭṭikāyāṃ sṛjenmantrīṃ dakṣiṇāyāṃ yathākramam || Pik_153 ||
+paṭṭikāyāṃ sṛjenmantrīṃ dakṣiṇāyāṃ yathākramam || 153 ||
 
 o-hūṃkāraviniṣpannaṃ lokeśaṃ mañcughoṣakam |  
-paścimāyāṃ sṛjedetāvuttarasyāṃ punaḥ sṛjet || Pik_154 ||
+paścimāyāṃ sṛjedetāvuttarasyāṃ punaḥ sṛjet || 154 ||
 
 oṃ-saṃ-bījaviniṣpannaṃ saviṣkambhisamantakam |  
-ete svanāthamukuṭā varnādyaistatsamāḥ punaḥ || Pik_155 ||
+ete svanāthamukuṭā varnādyaistatsamāḥ punaḥ || 155 ||
 
 bhujaiḥ praharaṇaiścāpi svasvādhipatibhiḥ samāḥ |  
-maitreyaḥ kevalaṃ savye nāgapuṣpaṃ bibharti ca || Pik_156 ||
+maitreyaḥ kevalaṃ savye nāgapuṣpaṃ bibharti ca || 156 ||
 
 saṃśodhyāyatanānyete divyanetrādidāyakāḥ |  
-sattvānāṃ punarāgatya niṣīdantyāsaneṣu vai || Pik_157 ||
+sattvānāṃ punarāgatya niṣīdantyāsaneṣu vai || 157 ||
 
 yamāntakṛnmantrabhavaṃ kṛṣṇaraktasitānanam |  
-yamāntakaṃ sṛjenmantrī suliṅgagahanākulam || Pik_158 ||
+yamāntakaṃ sṛjenmantrī suliṅgagahanākulam || 158 ||
 
 daṇḍaṃ cakraṃ tathā vajraṃ savyahasteṣu dhārayan |  
-hṛddeśe tarjanīpāśaṃ ghaṇṭā paraśuṃ ca vāmataḥ || Pik_159 ||
+hṛddeśe tarjanīpāśaṃ ghaṇṭā paraśuṃ ca vāmataḥ || 159 ||
 
 vighnān santrāsayan ghorān indrādīn sagaṇānapi |  
-padmasūryaṃ samākramya pūrvasyāṃ diśi tiṣṭhati || Pik_160 ||
+padmasūryaṃ samākramya pūrvasyāṃ diśi tiṣṭhati || 160 ||
 
 prajñāntakṛnmantrabhavaṃ ratnasambhavamaulikam |  
-aparājitaṃ sṛjenmantrī śvetābhamahibhūṣaṇam || Pik_161 ||
+aparājitaṃ sṛjenmantrī śvetābhamahibhūṣaṇam || 161 ||
 
 sitakṛṣṇaraktavadanaṃ bṛhatkukṣiṃ trilocanam |  
-daṃṣṭrākarālavikaṭaṃ sphuliṅgagahanākulam || Pik_162 ||
+daṃṣṭrākarālavikaṭaṃ sphuliṅgagahanākulam || 162 ||
 
 vajraṃ daṇḍaṃ tathā khaḍgaṃ savyahasteṣu dhārayan |  
-hṛddeśe tarjanīpāśaṃ ghaṇṭāṃ paraśuṃ ca vāmataḥ || Pik_163 ||
+hṛddeśe tarjanīpāśaṃ ghaṇṭāṃ paraśuṃ ca vāmataḥ || 163 ||
 
 vighnān santrāsayan ghorān pratyālīḍhapadena tu |  
-padmasūryaṃ samākramya yāmyāṃ diśi sa tiṣṭhatio || Pik_164 ||
+padmasūryaṃ samākramya yāmyāṃ diśi sa tiṣṭhatio || 164 ||
 
 yamāntakṛnmantrabhavaṃ hayagrīvaṃ sṛjed vratī |  
-padmarāganibhaṃ tryakṣaṃ raktakṛṣṇasitānanam || Pik_165 ||
+padmarāganibhaṃ tryakṣaṃ raktakṛṣṇasitānanam || 165 ||
 
 karālāsyaṃ bṛhatkukṣimamitābhakirīṭinam |  
-pratyālīḍhapadaṃ vīraṃ sphuliṅgagahanākulam || Pik_166 ||
+pratyālīḍhapadaṃ vīraṃ sphuliṅgagahanākulam || 166 ||
 
 padmaṃ khaṅgaṃ ca musalaṃ savyahasteṣu bhāvayet |  
-ghaṇṭāṃ sagarvaparaśuṃ pāśaṃ savyetareṣu ca || Pik_167 ||
+ghaṇṭāṃ sagarvaparaśuṃ pāśaṃ savyetareṣu ca || 167 ||
 
 padmasūryaṃ samāruhya vyavalokya diśo daśa |  
-vidhnasantrāsanaṃ kṛtvā vāruṇyāṃ diśi tiṣṭhati || Pik_168 ||
+vidhnasantrāsanaṃ kṛtvā vāruṇyāṃ diśi tiṣṭhati || 168 ||
 
 vidhnāntakṛnmantrabhavaṃ dundubhisvaramaulikam |  
-nīlotpaladalaśyāmaṃ sṛjedamṛtakuṇḍalim || Pik_169 ||
+nīlotpaladalaśyāmaṃ sṛjedamṛtakuṇḍalim || 169 ||
 
 nīlaraktasitāsyaṃ ca karālamukhavibhramam |  
-bṛhatkukṣiṃ trinayanaṃ raktajvālāvibhūṣitam || Pik_170 ||
+bṛhatkukṣiṃ trinayanaṃ raktajvālāvibhūṣitam || 170 ||
 
 viśvavajraṃ tathā vakraṃ musalaṃ cāpi savyataḥ |  
-dhārayaṃstarjanīpāśaṃ ghaṇṭāṃ paraśuṃ ca vāmataḥ || Pik_171 ||
+dhārayaṃstarjanīpāśaṃ ghaṇṭāṃ paraśuṃ ca vāmataḥ || 171 ||
 
 vidhnasantrāsanaṃ kṛtvā pratyālīḍhapadena tu |  
-padmasūryaṃ samāruhya kauberyāṃ diśi tiṣṭhati || Pik_172 ||
+padmasūryaṃ samāruhya kauberyāṃ diśi tiṣṭhati || 172 ||
 
 svamantrākṣaraniṣpannamacalaṃ ca sṛjet punaḥ |  
-indranīlaprabhaṃ tryakṣaṃ śrīvairocanamaulikam || Pik_173 ||
+indranīlaprabhaṃ tryakṣaṃ śrīvairocanamaulikam || 173 ||
 
 daṃṣṭrākarālavadanaṃ kṛṣṇaraktasitānanam |  
-aṭṭahāsaravaṃ ghoraṃ bṛhatkukṣiṃ mahābalam || Pik_174 ||
+aṭṭahāsaravaṃ ghoraṃ bṛhatkukṣiṃ mahābalam || 174 ||
 
 khaṅkaṃ vajraṃ tathā cakraṃ savyahasteṣu dhārayet |  
-tarjanīṃ cāpi paraśuṃ pāśaṃ vāmeṣu pāṇiṣu || Pik_178 ||
+tarjanīṃ cāpi paraśuṃ pāśaṃ vāmeṣu pāṇiṣu || 178 ||
 
 vighnān jvarādikān hatvā pratyālīḍhapadena tu |  
-padmasūryaṃ samāruhya vahnisthāne sa tiṣṭhati || Pik_176 ||
+padmasūryaṃ samāruhya vahnisthāne sa tiṣṭhati || 176 ||
 
 svamantrākṣaraniṣpannaṃ ṭakkirājaṃ sṛjed vratī |  
-indranīlaprabhaṃ vīraṃ ratnasambhamaulikam || Pik_177 ||
+indranīlaprabhaṃ vīraṃ ratnasambhamaulikam || 177 ||
 
-kṛṣṇaraktasitāsyaṃ ca bṛhatkukṣiṃ bhayānakam | Pik_
-
-dadhānaṃ vajraṃ hūṃkāramudrāṃ paṇidvayena tu || Pik_178 ||
+kṛṣṇaraktasitāsyaṃ ca bṛhatkukṣiṃ bhayānakam | Pik\_ dadhānaṃ vajraṃ hūṃkāramudrāṃ paṇidvayena tu || 178 ||
 
 vajraṃ khaḍgaṃ ca savyābhyāṃ vāmataḥ pāśamaṅkuśam |  
-pratyālīḍhena sūryastho nairṛtyāṃ vidhnanāśakaḥ || Pik_179 ||
+pratyālīḍhena sūryastho nairṛtyāṃ vidhnanāśakaḥ || 179 ||
 
 svamantrākṣaranispannaṃ nīladṇḍaṃ sṛjed vratī |  
-nīlameghanibhaṃ tryakṣamamitābhakirīṭinam || Pik_180 ||
+nīlameghanibhaṃ tryakṣamamitābhakirīṭinam || 180 ||
 
 nīlaraktasitāsyaṃ ca bṛhatkukṣiṃ bhayāvaham |  
-daṇḍaṃ khaṅgaṃ tathā savyahasteṣu dhārayan || Pik_181 ||
+daṇḍaṃ khaṅgaṃ tathā savyahasteṣu dhārayan || 181 ||
 
 hṛdeśe tarjanīpāśaṃ padmaṃ paraśuṃ ca vāmataḥ |  
-hatvetyupadravabhayaṃ pratyālīḍhapade sthitaḥ || Pik_182 ||
+hatvetyupadravabhayaṃ pratyālīḍhapade sthitaḥ || 182 ||
 
 padmasūryaṃ samāruhya vāyavyāṃ diśi tiṣṭhati |  
-svamantrākṣaraniṣpannaṃ dundubhisvaramaulikam || Pik_183 ||
+svamantrākṣaraniṣpannaṃ dundubhisvaramaulikam || 183 ||
 
 mahābalaṃ sṛjenmantrī nīlotpaladalaprabham |  
-kṛṇṇaraktasitāsyaṃ ca tryakṣaṃ bhairavanāditam || Pik_184 ||
+kṛṇṇaraktasitāsyaṃ ca tryakṣaṃ bhairavanāditam || 184 ||
 
 nāgabhūṣitasarvāṅgaṃ bṛhatkukṣiṃ bhayānakam |  
-daṇḍaṃ khaḍgaṃ tathā cakraṃ savyahasteṣu dhārayan || Pik_185 ||
+daṇḍaṃ khaḍgaṃ tathā cakraṃ savyahasteṣu dhārayan || 185 ||
 
 hṛddeśe tarjanīpāśaṃ padmaṃ paraśuṃ ca vāmataḥ |  
-ḍākinyādibhayadhvaṃsī pratyālīḍhapadena saḥ || Pik_186 ||
+ḍākinyādibhayadhvaṃsī pratyālīḍhapadena saḥ || 186 ||
 
 padmasūryaṃ samāruhya aiśānyāṃ diśi tiṣṭhati |  
-svamantrākṣaraniṣpannaṃ sṛjeduṣṇīṣacakriṇam || Pik_187 ||
+svamantrākṣaraniṣpannaṃ sṛjeduṣṇīṣacakriṇam || 187 ||
 
 ākāśaśyāmakaṃ ghoramakṣobhyakṛtaśekharam |  
-kṛṣṇaraktasitāsyaṃ ca tryakṣaṃ lambodaraṃ vibhum || Pik_188 ||
+kṛṣṇaraktasitāsyaṃ ca tryakṣaṃ lambodaraṃ vibhum || 188 ||
 
 vāmadakṣiṇahastābhyāmuṣṇīṣaṃ mūrdhniṃ dhārayan |  
-vajraṃ padmaṃ ca savyābhyāṃ tarjanīkhaḍgamanyataḥ || Pik_189 ||
+vajraṃ padmaṃ ca savyābhyāṃ tarjanīkhaḍgamanyataḥ || 189 ||
 
 sarvopadravavidhvaṃsī pratyālīḍhapadodyataḥ |  
-padmasūryaṃ samāruhya brahmasthāne sa tiṣṭhati || Pik_190 ||
+padmasūryaṃ samāruhya brahmasthāne sa tiṣṭhati || 190 ||
 
 svamantrākṣaraniṣpannaṃ sumbharājaṃ sṛjed vratī |  
-ākāśasuprabhaṃ tryakṣaṃ kṛṣnaraktasitānanam || Pik_191 ||
+ākāśasuprabhaṃ tryakṣaṃ kṛṣnaraktasitānanam || 191 ||
 
 bṛhatkukṣiṃ karālāsyamakṣobhyakṛtaśekharam |  
-vajraṃ cakraṃ tathā ratnaṃ savyahasteṣu dhārayan || Pik_192 ||
+vajraṃ cakraṃ tathā ratnaṃ savyahasteṣu dhārayan || 192 ||
 
 hṛddeśe tarjanīpāśaṃ padmakhaḍgaṃ ca vāmataḥ |  
-kālakūṭādikaṃ sarvaviṣaṃ sthāvarajaṅgamam || Pik_193 ||
+kālakūṭādikaṃ sarvaviṣaṃ sthāvarajaṅgamam || 193 ||
 
 hatvā vināyakān sarvān śāntiṃ kṛtvā tu sarvataḥ |  
 ājñāṃ sampādya nikhilāṃ pratyālīḍhapade sthitaḥ |  
-padmasūryaṃ samāruhya bhuvo 'dhastāt sa tiṣṭhati || Pik_194 ||
+padmasūryaṃ samāruhya bhuvo 'dhastāt sa tiṣṭhati || 194 ||
 
 utsṛjya maṇḍalaṃ sarvaṃ dvātriṃśaddevatāmayam |  
-cakramadhyasthito bhūtvā sūkṣmayogamathārabhet || Pik_194 ||
+cakramadhyasthito bhūtvā sūkṣmayogamathārabhet || 194 ||
 
 nāsagre sarṣapaṃ cintet sarṣape sacarācaram |  
-bhāvayejjñānapadaṃ ramyaṃ rahasyaṃ jñānakalpitam || Pik_196 ||
+bhāvayejjñānapadaṃ ramyaṃ rahasyaṃ jñānakalpitam || 196 ||
 
 sthiraṃ tu sphārayed ratnamasthiraṃ naiva sphārayet |  
-sphārayet pravarairmeghaibuddhajvālāsamaprabhaiḥ || Pik_197 ||
+sphārayet pravarairmeghaibuddhajvālāsamaprabhaiḥ || 197 ||
 
 bhikṣāśinā na japtapyaṃ na ca bhaikṣarato bhavet |  
-japenmantramabhinnāṅgaṃ sarvakāmopabhogakṛt || Pik_198 ||
+japenmantramabhinnāṅgaṃ sarvakāmopabhogakṛt || 198 ||
 
 uccārya saṃsphared vajraṃ samāptau saṃhāramādiśet |  
-idaṃ tat sarvabuddhānāṃ japoktaṃ paramārthataḥ || Pik_iti | Pik_ 199 ||
+idaṃ tat sarvabuddhānāṃ japoktaṃ paramārthataḥ || Pik_iti | Pik\_ 199 ||
 
 sūkṣmayogajapaṃ cāpi dvidhā kṛtvā yathāruci |  
-ātmānaṃ ca punarmantrī tathatāyāṃ praveśayet || Pik_200 ||
+ātmānaṃ ca punarmantrī tathatāyāṃ praveśayet || 200 ||
 
 maṇḍalasthāścaturdevyo na paśyantyastataḥ patim |  
-gāthācatuṣṭayenetthaṃ bodhayanti mahāsukham || Pik_201 ||
+gāthācatuṣṭayenetthaṃ bodhayanti mahāsukham || 201 ||
 
 tvaṃ vajrasattva bhuvaneśvara sattvadhāto trāyāhi māṃ ratinojñamahārthakāmaiḥ |  
-kāmāhi māṃ janaka sattvamahāgrabandho yadīcchase jīvatu mahya nātha || Pik_202 ||
+kāmāhi māṃ janaka sattvamahāgrabandho yadīcchase jīvatu mahya nātha || 202 ||
 
 tvaṃ vajrakāya bahusattvapriyāgracakra buddhārthabodhiparamārthahitānudarśīṃ |  
-rāgeṇa rāgasamayāṃ mama kāmayasva yadīcchase jīvatu mahya nātha || Pik_203 ||
+rāgeṇa rāgasamayāṃ mama kāmayasva yadīcchase jīvatu mahya nātha || 203 ||
 
 tvaṃ vajravāca sakalasya hitānukampī lokārthakāryakaraṇe sada sampravṛttaḥ |  
-kāmāhi māṃ sugatacarya samantabhadra yadīcchase jīvatu mahya nātha || Pik_204 ||
+kāmāhi māṃ sugatacarya samantabhadra yadīcchase jīvatu mahya nātha || 204 ||
 
 tvaṃ vajrakāma samayāgra mahāhitārtha saṃbuddhavaṃśatilakaḥ samatānukampī |  
-kāmāhi mām guṇanidhiṃ bahuratnabhūtāṃ yadīcchase jīvatu mahya nātha || Pik_205 ||
+kāmāhi mām guṇanidhiṃ bahuratnabhūtāṃ yadīcchase jīvatu mahya nātha || 205 ||
 
 evamutthāpitaṃ nāthaṃ sadbhūtaguṇakīrtanaiḥ |  
-akṣobhyādisvabhāvena saṃstuvanti tathāgatāḥ || Pik_206 ||
+akṣobhyādisvabhāvena saṃstuvanti tathāgatāḥ || 206 ||
 
 akṣobhyavajra mahājñāna vajradhātu mahābudha |  
-trimaṇḍala trivajrāgra bhāṣa guhyaṃ namo 'stu te || Pik_207 ||
+trimaṇḍala trivajrāgra bhāṣa guhyaṃ namo 'stu te || 207 ||
 
 vairocana mahāśuddha vajraśānta mahārate |  
-prakṛtiprabhāsvarān dharmān deśa vajra namo 'stu te || Pik_208 ||
+prakṛtiprabhāsvarān dharmān deśa vajra namo 'stu te || 208 ||
 
 ratnarāja sugambhīra khavajrākāśanirmala |  
-svabhāvaśuddha nirlepa bhāṣa guhyaṃ namo 'stu te || Pik_209 ||
+svabhāvaśuddha nirlepa bhāṣa guhyaṃ namo 'stu te || 209 ||
 
 vajrāmitamahārāja nirvikalpa khavajriṇa |  
-rājapāramitāprāpta bhāṣa vajra namo 'stu te || Pik_210 ||
+rājapāramitāprāpta bhāṣa vajra namo 'stu te || 210 ||
 
 amoghavajra saṃbuddha sarvāśāparipūraka |  
-śuddhasvabhāvasambhūta vajrasattva namo 'stu te || Pik_211 ||
+śuddhasvabhāvasambhūta vajrasattva namo 'stu te || 211 ||
 
 nutvātha buddhaiaranurāgya cakram prakāśya guhyaṃ paramaṃ yathāyatham |  
-svakāyacakre viniveśya cakram mahāsukhastiṣṭhati nātha ekaḥ || Pik_212 ||
+svakāyacakre viniveśya cakram mahāsukhastiṣṭhati nātha ekaḥ || 212 ||
 
 evaṃ caturyogakarastu yogī hūṃkāragarbhaṃ pravicintya lokam |  
-dṛṣṭvā japat tadbhavavajrasattvaṃ vyutthāya taddhīrvicared yathāvad || iti | Pik_213 ||
+dṛṣṭvā japat tadbhavavajrasattvaṃ vyutthāya taddhīrvicared yathāvad || iti || 213 ||
 
 samādhimālambayan mantrī śuṣkamūrtiryadā bhavet |  
-vicintayedimaṃ yogaṃ kāyavākcittaprīṇanam || Pik_214 ||
+vicintayedimaṃ yogaṃ kāyavākcittaprīṇanam || 214 ||
 
 vitastimātramākramya mūrdhni maṇḍalakalpanā |  
-oṃkāraṃ tatragaṃ dhvātvā pañcāmṛtanipātanam || Pik_215 ||
+oṃkāraṃ tatragaṃ dhvātvā pañcāmṛtanipātanam || 215 ||
 
 anena vajrayogena tejasvī bhavati kṣaṇāt |  
-kāyavākcittasausthityaṃ labhate nātra saṃśayaḥ || Pik_216 ||
+kāyavākcittasausthityaṃ labhate nātra saṃśayaḥ || 216 ||
 
 evamabhyāsato mantrī śodhayed bodhayet yathā |  
-hṛtkaṇṭhaṃ caiva saṃśodhyaṃ prīṇayecca tathāgatān || Pik_217 ||
+hṛtkaṇṭhaṃ caiva saṃśodhyaṃ prīṇayecca tathāgatān || 217 ||
 
 hūṃkāreṇa ca saṃśodhya āḥkāreṇa tu bodhayet |  
-jvālayet praṇavākrāntam iyamāhāraśodhanā || Pik_218 ||
+jvālayet praṇavākrāntam iyamāhāraśodhanā || 218 ||
 
 kaṇṭhe śaṅkhaṃ vicintyādau tasmin hrīḥkārasambhavam |  
-padmamaṣṭadalaṃ cinted hūṃkāraṃ karṇikopari || Pik_219 ||
+padmamaṣṭadalaṃ cinted hūṃkāraṃ karṇikopari || 219 ||
 
 hūṃkārajaṃ mahāvajraṃ pañcaśūkaṃ vibhāvayet |  
-madhyaśūkāgre sañcinted oṃkāraṃ kaṇṭhaśodhanam || Pik_220 ||
+madhyaśūkāgre sañcinted oṃkāraṃ kaṇṭhaśodhanam || 220 ||
 
 meghanādaṃ hṛdi dhyātvā triśikhāgniṃ tataḥ spharet |  
-tatrāhāraṃ ca juhuyād homamādhyātmikaṃ tvidam || Pik_221 ||
+tatrāhāraṃ ca juhuyād homamādhyātmikaṃ tvidam || 221 ||
 
 vāyavyaṃ dīpayed agniṃ vāruṇaṃ pacate tu saḥ |  
-māhendramaṇḍalaṃ sthānaṃ yatra sañcarate haviḥ || Pik_222 ||
+māhendramaṇḍalaṃ sthānaṃ yatra sañcarate haviḥ || 222 ||
 
 annaṃ pānaṃ ca yat kiñcit tat sarvaṃ vāruṇena tu |  
-aśanaṃ mukhapadmena hṛtpadyaṃ sampraveśayet || Pik_223 ||
+aśanaṃ mukhapadmena hṛtpadyaṃ sampraveśayet || 223 ||
 
 nābhipadmagataṃ paścāt sampuṭīkaraṇayogataḥ |  
-gudapadmād vinirgatya bhaśmāntaṃ ca vinirdiśet || Pik_224 ||
+gudapadmād vinirgatya bhaśmāntaṃ ca vinirdiśet || 224 ||
 
 na jarā nāpi rogaśca na mṛtyurna viṣādikam |  
-nākālamaraṇaṃ tasya sarvopadravanāśanam || Pik_iti | Pik_ 225 ||
+nākālamaraṇaṃ tasya sarvopadravanāśanam || Pik_iti | Pik\_ 225 ||
 
 śrīvajramālāvaramanthanena gūḍhaṃ samājāmbunidhiṃ mathitvā |  
-yat sādanāṅgāmṛtamāpi tena lokaḥ samasto 'maratāmupaitu || Pik_226 ||
+yat sādanāṅgāmṛtamāpi tena lokaḥ samasto 'maratāmupaitu || 226 ||
 
 || piṇḍīkramasādhanaṃ samāptam ||
 

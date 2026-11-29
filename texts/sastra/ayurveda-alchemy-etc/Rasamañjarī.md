@@ -3,6 +3,7 @@ title: Rasamañjarī
 category: Sastra / Ayurveda, alchemy etc.
 section: Sastra / Ayurveda, alchemy etc.
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_zAlinAtha-rasamaJjarI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zAlinAtha-rasamaJjarI.xml
@@ -13,8 +14,7 @@ contributors:
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Āyurveda
 ---
@@ -23,2844 +23,2820 @@ keywords:
 
 Rmañj, 1  
 yadgaṇḍamaṇḍalagalanmadhuvāri binduḥ pānālasāti nibhṛtāṃ lalitālimālā /  
-yadguñjitena vinihanti navendranīla śaṅkāṃ sa vo gaṇapatiḥ śivamātanotu // Rmañj_1.1 //
+yadguñjitena vinihanti navendranīla śaṅkāṃ sa vo gaṇapatiḥ śivamātanotu // 1.1 //
 
 indīvarī bhavati yacca caraṇāravindadvandve purandarapuraḥsaradevatānām /  
-vandārutā kalayatāṃ sukirīṭakoṭiḥ śrī śāradā bhavatu sā bhavapāradāya // Rmañj_1.2 //
+vandārutā kalayatāṃ sukirīṭakoṭiḥ śrī śāradā bhavatu sā bhavapāradāya // 1.2 //
 
 he bhasmāṅgaviraktirūpaguṇadaṃ taṃ preraṇādaṃ śivaṃ gaṅgābhūṣitaśekharaṃ smaraharaṃ śaktisvarūpaṃ prabho /  
 tvāmīśaṃ karuṇārṇavaṃ śaraṇadaṃ vidyānidhiṃ nirguṇaṃ sūtendraṃ girijāpatiṃ śaśidharaṃ māṅgalyadevaṃ namaḥ /  
 śrīvaidyanāthatanayaḥ sunayaḥ suśīlaḥ śrīśālinātha iti viśrutanāmadheyaḥ /  
-tenāvalokya vidhivad vividhaprabandhān ārambhate sukṛtinā rasamañjarīyam // Rmañj_1.3 //
+tenāvalokya vidhivad vividhaprabandhān ārambhate sukṛtinā rasamañjarīyam // 1.3 //
 
 sanmadhuvrataṃ vṛndānāṃ satataṃ cittahāriṇī /  
-anekarasapūrṇeyaṃ kriyate rasamañjarī // Rmañj_1.4 //
+anekarasapūrṇeyaṃ kriyate rasamañjarī // 1.4 //
 
 harati sakalarogānmūrchito yo narāṇāṃ vitarati kila baddhaḥ khecaratvaṃ javena /  
-sakalasuramunīndrair vanditaṃ śambhubījaṃ sa jayati bhavasindhuḥ pāradaḥ pārado'yam // Rmañj_1.5 //
+sakalasuramunīndrair vanditaṃ śambhubījaṃ sa jayati bhavasindhuḥ pāradaḥ pārado'yam // 1.5 //
 
 śuṣkendhanamahārāśiṃ yadvaddahati pāvakaḥ /  
-tadvaddahati sūto'yaṃ rogān doṣatrayodbhavān // Rmañj_1.6 //
+tadvaddahati sūto'yaṃ rogān doṣatrayodbhavān // 1.6 //
 
 tejo mṛgāṅkamaule soḍhuṃ yannaiva tejasāṃ puñjaiḥ /  
-ajarāmaratāṃ vitarati kalpataruṃ ca raseśvaraṃ vande // Rmañj_1.7 //
+ajarāmaratāṃ vitarati kalpataruṃ ca raseśvaraṃ vande // 1.7 //
 
 yo na vetti kṛpārāśiṃ rasahariharātmakam /  
-vṛthā cikitsāṃ kurute sa vaidyo hāsyatāṃ vrajet // Rmañj_1.8 //
+vṛthā cikitsāṃ kurute sa vaidyo hāsyatāṃ vrajet // 1.8 //
 
 gurusevāṃ vinā karma yaḥ kuryānmūḍhacetasaḥ /  
-sa yāti niṣphalatvaṃ hi svapnalabdhadhanaṃ yathā // Rmañj_1.9 //
+sa yāti niṣphalatvaṃ hi svapnalabdhadhanaṃ yathā // 1.9 //
 
 vidyāṃ gṛhītumicchanti cauryacchadmabalādinā /  
-na teṣāṃ sidhyate kiṃcinmaṇimantrauṣadhādikam // Rmañj_1.10 //
+na teṣāṃ sidhyate kiṃcinmaṇimantrauṣadhādikam // 1.10 //
 
 mantrasiddho mahāvīro niścalaḥ śivavatsalaḥ /  
-devībhaktaḥ sadā dhīro devatāyāgatatparaḥ // Rmañj_1.11 //
+devībhaktaḥ sadā dhīro devatāyāgatatparaḥ // 1.11 //
 
 sarvaśāstrārthatattvajñaḥ kuśalo rasakarmaṇi /  
-etallakṣaṇasaṃyukto rasavidyāgururbhavet // Rmañj_1.12 //
+etallakṣaṇasaṃyukto rasavidyāgururbhavet // 1.12 //
 
 śiṣyo nijagurorbhaktaḥ satyavaktā dṛḍhavrataḥ /  
-nirālasyaḥ svadharmajño devyārādhanatatparaḥ // Rmañj_1.13 //
+nirālasyaḥ svadharmajño devyārādhanatatparaḥ // 1.13 //
 
-<pāradanāmāni>  
+\<pāradanāmāni>  
 śivabījaṃ sūtarājaḥ pāradaśca rasendrakaḥ /  
-etāni rasanāmāni tathānyāni śive yathā // Rmañj_1.14 //
+etāni rasanāmāni tathānyāni śive yathā // 1.14 //
 
 antaḥsunīlo bahirujjvalo vā madhyāhṇasūryapratimaprakāśaḥ /  
-śasto'tha dhūmraḥ paripāṇḍuraśca citro na yojyo rasakarmasiddhaye // Rmañj_1.15 //
+śasto'tha dhūmraḥ paripāṇḍuraśca citro na yojyo rasakarmasiddhaye // 1.15 //
 
 doṣamukto yadā sūtastadā mṛtyurujāpahaḥ /  
-sākṣādamṛtam evaiṣa doṣayukto raso viṣam // Rmañj_1.16 //
+sākṣādamṛtam evaiṣa doṣayukto raso viṣam // 1.16 //
 
-<pāradadoṣāḥ>  
+\<pāradadoṣāḥ>  
 nāgo vaṅgo'gnicāpalyam asahyatvaṃ viṣaṃ giriḥ /  
-malā hyete ca vijñeyā doṣāḥ pāradasaṃsthitāḥ // Rmañj_1.17 //
+malā hyete ca vijñeyā doṣāḥ pāradasaṃsthitāḥ // 1.17 //
 
 jāḍyaṃ kuṣṭhaṃ mahādāhaṃ vīryanāśaṃ ca mūrcchanām /  
-mṛtyuṃ sphoṭaṃ rogapuñjaṃ kurvantyete kramānnṛṇām // Rmañj_1.18 //
+mṛtyuṃ sphoṭaṃ rogapuñjaṃ kurvantyete kramānnṛṇām // 1.18 //
 
-<pāradaśodhana>  
+\<pāradaśodhana>  
 athātaḥ sampravakṣyāmi pāradasya ca śodhanam /  
-raso grāhyaḥ sunakṣatre palānāṃ śatamātrakam // Rmañj_1.19 //
+raso grāhyaḥ sunakṣatre palānāṃ śatamātrakam // 1.19 //
 
 pañcāśat pañcaviṃśadvā daśa pañcaikameva vā /  
-palād ūnaṃ na kartavyaṃ rasasaṃskāramuttamam // Rmañj_1.20 //
+palād ūnaṃ na kartavyaṃ rasasaṃskāramuttamam // 1.20 //
 
-<pāradaśodhana (1)>  
+\<pāradaśodhana (1)>  
 palatrayaṃ citrakasarṣapāṇāṃ kumārīkanyābṛhatīkaṣāyaiḥ /  
-dinatrayaṃ marditasūtakastu vimucyate pañcamalādidoṣaiḥ // Rmañj_1.21 //
+dinatrayaṃ marditasūtakastu vimucyate pañcamalādidoṣaiḥ // 1.21 //
 
-<pāradaśodhana (2)>  
+\<pāradaśodhana (2)>  
 iṣṭikārajanīcūrṇaiḥ ṣoḍaśāṃśaṃ rasasya ca /  
-mardayettaṃ tathā khalve jambīrotthadravairdinam // Rmañj_1.22 //
+mardayettaṃ tathā khalve jambīrotthadravairdinam // 1.22 //
 
-<sāmānyadoṣaśodhanam>  
+\<sāmānyadoṣaśodhanam>  
 kāñjikaiḥ kṣālayetsūtaṃ nāgadoṣaṃ vimuñcati /  
-viśālāṅkolacūrṇena vaṅgadoṣaṃ vimuñcati // Rmañj_1.23 //
+viśālāṅkolacūrṇena vaṅgadoṣaṃ vimuñcati // 1.23 //
 
 rājavṛkṣo malaṃ hanti pāvako hanti pāvakam /  
-cāpalyaṃ kṛṣṇadhattūras triphalā viṣanāśinī // Rmañj_1.24 //
+cāpalyaṃ kṛṣṇadhattūras triphalā viṣanāśinī // 1.24 //
 
 kaṭutrayaṃ giriṃ hanti asahyatvaṃ trikaṇṭakaḥ /  
-pratidoṣaṃ palāṃśena tatra sūtaṃ sakāñjikam // Rmañj_1.25 //
+pratidoṣaṃ palāṃśena tatra sūtaṃ sakāñjikam // 1.25 //
 
 sarvadoṣavinirmuktaḥ saptakañcukavarjitaḥ /  
-jāyate śuddhasūto'yaṃ yojayet sarvakarmasu // Rmañj_1.26 //
+jāyate śuddhasūto'yaṃ yojayet sarvakarmasu // 1.26 //
 
-<pāradaśodhanam (2)>  
+\<pāradaśodhanam (2)>  
 suvastragālitaṃ khalve sūtaṃ kṣiptvā vimardayet /  
-uddhṛtya cāranālena mṛdbhāṇḍe kṣālayet sudhīḥ // Rmañj_1.27 //
+uddhṛtya cāranālena mṛdbhāṇḍe kṣālayet sudhīḥ // 1.27 //
 
 rasasya daśamāṃśaṃ tu gandhaṃ dattvā vimardayet /  
-jambīrotthadravair yāmaṃ pātyaṃ pātanayantrake // Rmañj_1.28 //
+jambīrotthadravair yāmaṃ pātyaṃ pātanayantrake // 1.28 //
 
 punar mardyaṃ punaḥ pātyaṃ saptavāraṃ viśuddhaye /  
-yuktaṃ sarvasya sūtasya taptakhalve vimardanam // Rmañj_1.29 //
+yuktaṃ sarvasya sūtasya taptakhalve vimardanam // 1.29 //
 
-<taptakhalva>  
+\<taptakhalva>  
 ajāśakṛttuṣāgniṃ tu bhūgarbhe tritayaṃ kṣipet /  
-tasyoparisthitaṃ khalvaṃ taptakhalvamidaṃ smṛtam // Rmañj_1.30 //
+tasyoparisthitaṃ khalvaṃ taptakhalvamidaṃ smṛtam // 1.30 //
 
-<pāradaśodhanam>  
+\<pāradaśodhanam>  
 kumāryāśca niśācūrṇair dinaṃ sūtaṃ vimardayet /  
-pātayetpātanāyantre samyak śuddho bhavedrasaḥ // Rmañj_1.31 //
+pātayetpātanāyantre samyak śuddho bhavedrasaḥ // 1.31 //
 
-<pāradaśodhana>  
+\<pāradaśodhana>  
 śrīkhaṇḍadevadāruśca kākatuṇḍī jayādravaiḥ /  
-karkoṭīmusalīkanyādravaṃ dattvā vimardayet // Rmañj_1.32 //
+karkoṭīmusalīkanyādravaṃ dattvā vimardayet // 1.32 //
 
 dinaikaṃ mardayetpaścācchuddhaṃ ca viniyojayet /  
-<pāradaśodhana>  
-athavā hiṅgulāt sūtaṃ grāhayet tannigadyate // Rmañj_1.33 //
+\<pāradaśodhana>  
+athavā hiṅgulāt sūtaṃ grāhayet tannigadyate // 1.33 //
 
 jambīranimbunīreṇa marditaṃ hiṅgulaṃ dinam /  
-ūrdhvapātanayantreṇa grāhyaḥ syānnirmalo rasaḥ // Rmañj_1.34 //
+ūrdhvapātanayantreṇa grāhyaḥ syānnirmalo rasaḥ // 1.34 //
 
 kañcukairnāgavaṅgādyair nirmukto rasakarmaṇi /  
-vinā karmāṣṭakenaiva sūto'yaṃ sarvakarmakṛt // Rmañj_1.35 //
+vinā karmāṣṭakenaiva sūto'yaṃ sarvakarmakṛt // 1.35 //
 
 sarvasiddhamatam etad īritaṃ sūtaśuddhikaram adbhutaṃ param /  
-alpakarmavidhibhūrisiddhidaṃ dehalohakaraṇe hi śasyate // Rmañj_1.36 //
+alpakarmavidhibhūrisiddhidaṃ dehalohakaraṇe hi śasyate // 1.36 //
 
 saṃskārahīnaṃ khalu sūtarājaṃ yaḥ sevate tasya karoti bādhām /  
-dehasya nāśaṃ vividhaṃ ca kuṣṭhaṃ kaṣṭaṃ ca rogāñjanayennarāṇām // Rmañj_1.37 //
+dehasya nāśaṃ vividhaṃ ca kuṣṭhaṃ kaṣṭaṃ ca rogāñjanayennarāṇām // 1.37 //
 
 Rmañj, 2  
 athātaḥ sampravakṣyāmi rasajāraṇamuttamam /  
-athājīrṇam abījaṃ ca sūtakaṃ yastu ghātayet // Rmañj_2.1 //
+athājīrṇam abījaṃ ca sūtakaṃ yastu ghātayet // 2.1 //
 
 brahmahā sa durācārī mama drohī maheśvari /  
-tasmātsarvaprayatnena jāritaṃ mārayedrasam // Rmañj_2.2 //
+tasmātsarvaprayatnena jāritaṃ mārayedrasam // 2.2 //
 
-<pāradabalijāraṇaṃ>  
+\<pāradabalijāraṇaṃ>  
 prakṣipya toyaṃ mṛtkuṇḍe tasyopari śarāvakam /  
-saṃcūrṇamekhalāyuktaṃ sthāpayettasya cāntare // Rmañj_2.3 //
+saṃcūrṇamekhalāyuktaṃ sthāpayettasya cāntare // 2.3 //
 
 rasaṃ kṣiptvā gandhakasya rajastasyopari kṣipet /  
-samaṃ bhāgaṃ tato dadyāccharāveṇa pidhāpayet // Rmañj_2.4 //
+samaṃ bhāgaṃ tato dadyāccharāveṇa pidhāpayet // 2.4 //
 
 laghvīyasīṃ bhasmamudrāṃ tataḥ kuryād bhiṣagvaraḥ /  
-āraṇyopalakaiḥ samyak caturbhiḥ puṭamācaret // Rmañj_2.5 //
+āraṇyopalakaiḥ samyak caturbhiḥ puṭamācaret // 2.5 //
 
 evaṃ punaḥ punar gandhaṃ dattvā dattvā bhiṣagvaraḥ /  
-samyak kurvīta sūtasya devi ṣaḍguṇajāraṇam // Rmañj_2.6 //
+samyak kurvīta sūtasya devi ṣaḍguṇajāraṇam // 2.6 //
 
-<pāradasuvarṇajāraṇaṃ>  
+\<pāradasuvarṇajāraṇaṃ>  
 rasaḥ syāt paṭuśigrututthaiḥ sarājikairvyoṣaṇakais trirātram /  
-piṣṭastataḥ svinnatanu suvarṇamukhyānayaṃ khādati sarvadhātūn // Rmañj_2.7 //
+piṣṭastataḥ svinnatanu suvarṇamukhyānayaṃ khādati sarvadhātūn // 2.7 //
 
-<pāradajāraṇa>  
+\<pāradajāraṇa>  
 athavā biḍayogena śikhipittena lepitam /  
-caret suvarṇaṃ rasarāṭ taptakhalve yathāsukham // Rmañj_2.8 //
+caret suvarṇaṃ rasarāṭ taptakhalve yathāsukham // 2.8 //
 
 nirdagdhaśaṃkhacūrṇaṃ ca ravikṣīreṇa saṃplutam /  
-puṭitaṃ śataśo devi praśastaṃ jāraṇaṃ viduḥ // Rmañj_2.9 //
+puṭitaṃ śataśo devi praśastaṃ jāraṇaṃ viduḥ // 2.9 //
 
 svarṇābhrasarvalohāni yatheṣṭāni ca jārayet /  
 anekavidhinā sūtaṃ catuḥṣaṣṭyaṃśakādinā /  
-dvātriṃśat ṣoḍaśāṃśena jārayet kanakaṃ budhaḥ // Rmañj_2.10 //
+dvātriṃśat ṣoḍaśāṃśena jārayet kanakaṃ budhaḥ // 2.10 //
 
-<rasamāraṇaṃ>  
+\<rasamāraṇaṃ>  
 dvipalaṃ śuddhasūtaṃ ca sūtārdhaṃ śuddhagandhakam /  
-kanyānīreṇa saṃmardya dinamekaṃ nirantaram // Rmañj_2.11 //
+kanyānīreṇa saṃmardya dinamekaṃ nirantaram // 2.11 //
 
 ruddhvā tadbhūdhare yantre dinaikaṃ mārayet puṭān /  
-<rasamāraṇa (2)>  
-bhujaṅgavallīnīreṇa marditaṃ pāradaṃ dṛḍham // Rmañj_2.12 //
+\<rasamāraṇa (2)>  
+bhujaṅgavallīnīreṇa marditaṃ pāradaṃ dṛḍham // 2.12 //
 
 karkoṭīkandamṛnmūṣāsampuṭasthaṃ puṭe gaje /  
-bhasma tadyogavāhi syātsarvakarmasu yojayet // Rmañj_2.13 //
+bhasma tadyogavāhi syātsarvakarmasu yojayet // 2.13 //
 
-<rasamāraṇa (3)>  
+\<rasamāraṇa (3)>  
 śvetāṅkolajaṭāvāri mardyaḥ sūto dinatrayam /  
-puṭitaścāndhamūṣāyāṃ sūto bhasmatvamāpnuyāt // Rmañj_2.14 //
+puṭitaścāndhamūṣāyāṃ sūto bhasmatvamāpnuyāt // 2.14 //
 
 pratyahaṃ raktikāpañca bhakṣayenmadhu sarpiṣā /  
-ko vā tasya guṇān vaktuṃ bhuvi śaknoti mānavaḥ // Rmañj_2.15 //
+ko vā tasya guṇān vaktuṃ bhuvi śaknoti mānavaḥ // 2.15 //
 
-<rasasindūranirmāṇa (1)>  
+\<rasasindūranirmāṇa (1)>  
 palamatra rasaṃ śuddhaṃ tāvanmātraṃ sugandhakam /  
-vidhivat kajjalīṃ kṛtvā nyagrodhāṅkuravāribhiḥ // Rmañj_2.16 //
+vidhivat kajjalīṃ kṛtvā nyagrodhāṅkuravāribhiḥ // 2.16 //
 
 bhāvanātritayaṃ dattvā sthālīmadhye nidhāpayet /  
-viracya kavacīyantraṃ vālukābhiḥ prapūrayet // Rmañj_2.17 //
+viracya kavacīyantraṃ vālukābhiḥ prapūrayet // 2.17 //
 
 jāyate rasasindūraṃ taruṇāruṇasannibham /  
-anupānaviśeṣeṇa karoti vividhān guṇān // Rmañj_2.18 //
+anupānaviśeṣeṇa karoti vividhān guṇān // 2.18 //
 
-<rasasindūra (2)>  
+\<rasasindūra (2)>  
 gandhakena samaḥ sūto nirguṇḍīrasamarditaḥ /  
-pācito vālukāyantre raktaṃ bhasma prajāyate // Rmañj_2.19 //
+pācito vālukāyantre raktaṃ bhasma prajāyate // 2.19 //
 
-<rasasindūra>  
+\<rasasindūra>  
 sūtārddhaṃ gandhakaṃ śuddhaṃ mākṣikodbhūtasattvakam /  
-gandhatulyaṃ vimardyātha dinaṃ nirguṇḍikādravaiḥ // Rmañj_2.20 //
+gandhatulyaṃ vimardyātha dinaṃ nirguṇḍikādravaiḥ // 2.20 //
 
 sthāpayedvālukāyantre kācakūpyāṃ vipācayet /  
-andhamūṣāgataṃ vātha vālukāyantrake dinam // Rmañj_2.21 //
+andhamūṣāgataṃ vātha vālukāyantrake dinam // 2.21 //
 
 pakvaṃ saṃjāyate bhasma dāḍimīkusumopamam /  
-<rasasindūra>  
-pṛthak samaṃ samaṃ kṛtvā pāradaṃ gandhakaṃ tathā // Rmañj_2.22 //
+\<rasasindūra>  
+pṛthak samaṃ samaṃ kṛtvā pāradaṃ gandhakaṃ tathā // 2.22 //
 
 navasāraṃ dhūmasāraṃ sphaṭikīṃ yāmamātrake /  
-nimbunīreṇa saṃmardya kācakupyāṃ vipācayet // Rmañj_2.23 //
+nimbunīreṇa saṃmardya kācakupyāṃ vipācayet // 2.23 //
 
 mukhe pāṣāṇavaṭikāṃ dattvā mudrāṃ pralepayet /  
-saptabhir mṛttikāvastraiḥ pṛthak saṃśoṣya veṣṭayet // Rmañj_2.24 //
+saptabhir mṛttikāvastraiḥ pṛthak saṃśoṣya veṣṭayet // 2.24 //
 
 sacchidrāyāṃ mṛdaḥ sthālyāṃ kūpikāṃ saṃniveśayet /  
-pūrayet sikatāpurair ā galaṃ matimān bhiṣak // Rmañj_2.25 //
+pūrayet sikatāpurair ā galaṃ matimān bhiṣak // 2.25 //
 
 niveśya cullyāṃ dahanaṃ mandamadhyakharaṃ kramāt /  
-prajvālya dvādaśaṃ yāmaṃ svāṅgaśītalam uddharet // Rmañj_2.26 //
+prajvālya dvādaśaṃ yāmaṃ svāṅgaśītalam uddharet // 2.26 //
 
 sphoṭayitvā punaḥ sthālīmūrdhvagaṃ gandhakaṃ tyajet /  
-adhasthaṃ rasasindūraṃ sarvakarmasu yojayet // Rmañj_2.27 //
+adhasthaṃ rasasindūraṃ sarvakarmasu yojayet // 2.27 //
 
-<rasasindūra>  
+\<rasasindūra>  
 gandhakaṃ dhūma [... au1 Zeichenjh] raṃ ca śuddhasūtaṃ samaṃ samam /  
-yāmaikaṃ mardayetkhalve kācakupyāṃ niveśayet // Rmañj_2.28 //
+yāmaikaṃ mardayetkhalve kācakupyāṃ niveśayet // 2.28 //
 
 ruddhvā dvādaśayāmaṃ tu vālukāyantragaṃ pacet /  
 sphoṭayet svāṅgaśītaṃ tamūrdhvalagnaṃ tu taṃ tyajet /  
-adhasthaṃ mṛtasūtaṃ ca sarvayogeṣu yojayet // Rmañj_2.29 //
+adhasthaṃ mṛtasūtaṃ ca sarvayogeṣu yojayet // 2.29 //
 
-<rasasindūra>  
+\<rasasindūra>  
 bhāgau rasasya traya eva bhāgā gandhasya bhāgaṃ pavanāsanasya /  
-saṃmardya gāḍhaṃ sakalaṃ subhāṇḍe tāṃ kajjalīṃ kācakṛte vidadhyāt // Rmañj_2.30 //
+saṃmardya gāḍhaṃ sakalaṃ subhāṇḍe tāṃ kajjalīṃ kācakṛte vidadhyāt // 2.30 //
 
 saṃveṣṭya mṛtkarpaṭakaiḥ svayaṃ tāṃ mukhe sucūrṇāṃ khaṭikāṃ ca kṛtvā /  
-kramāgninā trīṇi dināni paktvā tāṃ vālukāyantragatāṃ tataḥ syāt // Rmañj_2.31 //
+kramāgninā trīṇi dināni paktvā tāṃ vālukāyantragatāṃ tataḥ syāt // 2.31 //
 
 bandhūkapuṣpāruṇam īśajasya bhasma prayojyaṃ sakalāmayeṣu /  
-nijānupānair maraṇaṃ jarāṃ ca nihanti vallakramasevanena // Rmañj_2.32 //
+nijānupānair maraṇaṃ jarāṃ ca nihanti vallakramasevanena // 2.32 //
 
-<rasasindūra>  
+\<rasasindūra>  
 pakvamūṣāgataṃ sūtaṃ gandhakaṃ cādharottaram /  
-tulyaṃ sucūrṇitaṃ kṛtvā kākamācīdravaṃ punaḥ // Rmañj_2.33 //
+tulyaṃ sucūrṇitaṃ kṛtvā kākamācīdravaṃ punaḥ // 2.33 //
 
 dvābhyāṃ caturguṇaṃ deyaṃ dravaṃ mūṣāṃ nirudhya ca /  
 pācayed vālukāyantre kramavṛddhāgninā dinam /  
-āraktaṃ jāyate bhasma sarvayogeṣu yojayet // Rmañj_2.34 //
+āraktaṃ jāyate bhasma sarvayogeṣu yojayet // 2.34 //
 
-<rasasindūra>  
+\<rasasindūra>  
 aśvagandhādivargeṇa rasaṃ svedyaṃ prayatnataḥ /  
-rasatulyaṃ gandhakaṃ ca mardayet kuśalo bhiṣak // Rmañj_2.35 //
+rasatulyaṃ gandhakaṃ ca mardayet kuśalo bhiṣak // 2.35 //
 
 pācayedrasasindūraṃ jāyate'ruṇasannibham /  
-śreṣṭhaṃ sarvarasānāṃ hi puṣṭikāmabalapradam // Rmañj_2.36 //
+śreṣṭhaṃ sarvarasānāṃ hi puṣṭikāmabalapradam // 2.36 //
 
 idamevāyuṣo vṛddhiṃ kartuṃ nānyadalaṃ bhavet /  
-vināpi svarṇarājena munibhiḥ parikīrtitam // Rmañj_2.37 //
+vināpi svarṇarājena munibhiḥ parikīrtitam // 2.37 //
 
-<rasakarpūra>  
+\<rasakarpūra>  
 ṭaṅkaṇaṃ madhu lākṣātha ūrṇā guñjāyuto rasaḥ /  
-mardayed bhṛṅgajairdrāvairdinaikaṃ vā dhamet punaḥ // Rmañj_2.38 //
+mardayed bhṛṅgajairdrāvairdinaikaṃ vā dhamet punaḥ // 2.38 //
 
 dhmāto bhasmatvamāyāti śuddhaḥ karpūrasannibhaḥ /  
-<rasakarpūra>  
-khaṭīṣṭigairikāvalmīmṛttikā saindhavaṃ samam // Rmañj_2.39 //
+\<rasakarpūra>  
+khaṭīṣṭigairikāvalmīmṛttikā saindhavaṃ samam // 2.39 //
 
 bhāgadvayamito gandho rasabhāgadvayaṃ smṛtam /  
-haṇḍikāyāṃ viniḥkṣipya pārśve pārśve ca kharpaṭān // Rmañj_2.40 //
+haṇḍikāyāṃ viniḥkṣipya pārśve pārśve ca kharpaṭān // 2.40 //
 
 dagdhvātha haṇḍikāṃ dattvā dviraṣṭapraharaṃ pacet /  
-mṛtasūtaṃ tu gṛhṇīyācchuddhaḥ karpūrasannibham // Rmañj_2.41 //
+mṛtasūtaṃ tu gṛhṇīyācchuddhaḥ karpūrasannibham // 2.41 //
 
-kalkādiveṣṭitaṃ kṛtvā nirgiled upadaṃśake /  
-<rasakarpūra>
+kalkādiveṣṭitaṃ kṛtvā nirgiled upadaṃśake /
 
+\<rasakarpūra>  
 piṣṭaṃ pāṃśupaṭupragāḍhamamalaṃ vajryambunānekaśaḥ sūtaṃ dhātuyutaṃ khaṭīkavalitaṃ taṃ sampuṭe rodhayet /  
-antaḥsthaṃ lavaṇasya tasya ca tale prajvālya vahṇiṃ haṭhāt bhasma grāhyamathendukundadhavalaṃ bhasmoparisthaṃ śanaiḥ // Rmañj_2.42 //
+antaḥsthaṃ lavaṇasya tasya ca tale prajvālya vahṇiṃ haṭhāt bhasma grāhyamathendukundadhavalaṃ bhasmoparisthaṃ śanaiḥ // 2.42 //
 
 tadvalladvitayaṃ lavaṅgasahitaṃ prātaḥ prabhuktaṃ nṛṇām ūrdhvaṃ recayati dviyāmamasakṛtpeyaṃ jalaṃ śītalam /  
-etaddhanti ca vatsarāvadhi viṣaṃ ṣāṇmāsikaṃ māsikaṃ śailotthaṃ garalaṃ mṛgendrakuṭilodbhūtaṃ ca tātkālikam // Rmañj_2.43 //
+etaddhanti ca vatsarāvadhi viṣaṃ ṣāṇmāsikaṃ māsikaṃ śailotthaṃ garalaṃ mṛgendrakuṭilodbhūtaṃ ca tātkālikam // 2.43 //
 
-<rasamūrchana>  
+\<rasamūrchana>  
 meghanādavacāhiṅgulaśunair mardayed rasam /  
-naṣṭapiṣṭaṃ tu tadgolaṃ hiṅgunā veṣṭayedbahiḥ // Rmañj_2.44 //
+naṣṭapiṣṭaṃ tu tadgolaṃ hiṅgunā veṣṭayedbahiḥ // 2.44 //
 
 pacellavaṇayantrasthaṃ dinaikaṃ caṇḍavahṇinā /  
-ūrdhvalagnaṃ samādāya dṛḍhaṃ vastreṇa veṣṭayet // Rmañj_2.45 //
+ūrdhvalagnaṃ samādāya dṛḍhaṃ vastreṇa veṣṭayet // 2.45 //
 
 ūrdhvādho gandhakaṃ tulyaṃ dattvā saumyānale pacet /  
-jīrṇe gandhe punardeyaṃ ṣaḍbhir vāraiḥ samaṃ samam // Rmañj_2.46 //
+jīrṇe gandhe punardeyaṃ ṣaḍbhir vāraiḥ samaṃ samam // 2.46 //
 
 ṣaḍguṇe gandhake jīrṇe mūrchito rogahā bhavet /  
-<rasamūrchana>  
-lohapātre'thavā tāmre palaikaṃ śuddhagandhakam // Rmañj_2.47 //
+\<rasamūrchana>  
+lohapātre'thavā tāmre palaikaṃ śuddhagandhakam // 2.47 //
 
 mṛdvagninā drute tasmiñchuddhaṃ sūtapalatrayam /  
-kṣiptvātha cālayet kiṃcillohadarvyā punaḥ punaḥ // Rmañj_2.48 //
+kṣiptvātha cālayet kiṃcillohadarvyā punaḥ punaḥ // 2.48 //
 
 gomayaṃ kadalīpatraṃ tasyopari ca ḍhālayet /  
-ityevaṃ gandhabaddhaṃ ca sarvarogeṣu yojayet // Rmañj_2.49 //
+ityevaṃ gandhabaddhaṃ ca sarvarogeṣu yojayet // 2.49 //
 
 mārito dehasiddhyarthaṃ mūrchito vyādhighātane /  
 rasabhasma kvacidroge dehārthaṃ mūrchitaṃ kvacit /  
-baddho dvābhyāṃ prayuñjīta śāstradṛṣṭena karmaṇā // Rmañj_2.50 //
+baddho dvābhyāṃ prayuñjīta śāstradṛṣṭena karmaṇā // 2.50 //
 
-<baddhapāradalakṣaṇāni>  
+\<baddhapāradalakṣaṇāni>  
 akṣayī ca laghurdrāvī tejasvī nirmalo guruḥ /  
-sphuṭanaṃ punarāvṛttirbaddhasūtasya lakṣaṇam // Rmañj_2.51 //
+sphuṭanaṃ punarāvṛttirbaddhasūtasya lakṣaṇam // 2.51 //
 
-<mūrchitapāradalakṣaṇāni>  
+\<mūrchitapāradalakṣaṇāni>  
 kajjalābho yadā sūto vihāya ghanacāpalam /  
-dṛśyate'sau tadā jñeyo mūrchitaḥ sutarāṃ budhaiḥ // Rmañj_2.52 //
+dṛśyate'sau tadā jñeyo mūrchitaḥ sutarāṃ budhaiḥ // 2.52 //
 
-<mṛtapāradalakṣaṇāni>  
+\<mṛtapāradalakṣaṇāni>  
 ārdratvaṃ ca ghanatvaṃ ca cāpalyaṃ gurutaijasam /  
-yasyaitāni na dṛśyante taṃ vidyānmṛtasūtakam // Rmañj_2.53 //
+yasyaitāni na dṛśyante taṃ vidyānmṛtasūtakam // 2.53 //
 
-<nirbījabaddhapāradaḥ>  
+\<nirbījabaddhapāradaḥ>  
 rasastu pādāṃśasuvarṇajīrṇaḥ piṣṭīkṛto gandhakayogataśca /  
-tulyāṃśagandhaiḥ puṭitaṃ krameṇa nirbījanāmākhilarogahantā // Rmañj_2.54 //
+tulyāṃśagandhaiḥ puṭitaṃ krameṇa nirbījanāmākhilarogahantā // 2.54 //
 
-<sabījabaddhapāradaḥ>  
+\<sabījabaddhapāradaḥ>  
 bījīkṛtair abhrakasattvahematārārkakāntaiḥ saha sādhito'yam /  
-punastataḥ ṣaḍguṇagandhacūrṇaiḥ sabījabaddho 'pyadhikaprabhāvaḥ // Rmañj_2.55 //
+punastataḥ ṣaḍguṇagandhacūrṇaiḥ sabījabaddho 'pyadhikaprabhāvaḥ // 2.55 //
 
 rasavīryavipākeṣu vidyātsūtaṃ sudhāmayam /  
-sevito'sau sadā dehe roganāśāya kalpate // Rmañj_2.56 //
+sevito'sau sadā dehe roganāśāya kalpate // 2.56 //
 
-<kakārāṣṭaka>  
+\<kakārāṣṭaka>  
 kūṣmāṇḍaṃ karkaṭīṃ caiva kaliṅgaṃ kāravellakam /  
-kusumbhikaṃ ca karkoṭīṃ kadalīṃ kākamācikām // Rmañj_2.57 //
+kusumbhikaṃ ca karkoṭīṃ kadalīṃ kākamācikām // 2.57 //
 
 kakārāṣṭakametaddhi varjayedrasabhakṣakaḥ /  
-hitaṃ mudgāmbudugdhājyaṃ śālyannaṃ ca viśeṣataḥ // Rmañj_2.58 //
+hitaṃ mudgāmbudugdhājyaṃ śālyannaṃ ca viśeṣataḥ // 2.58 //
 
 śākaṃ punarnavāyāstu meghanādaṃ ca cillikām /  
-saindhavaṃ nāgaraṃ mustaṃ padmamūlāni bhakṣayet // Rmañj_2.59 //
+saindhavaṃ nāgaraṃ mustaṃ padmamūlāni bhakṣayet // 2.59 //
 
 abhyaṅgaṃ maithunaṃ snānaṃ yatheṣṭaṃ ca sukhāmbunā /  
-rūpayauvanasampannāṃ sānukūlāṃ priyāṃ bhajet // Rmañj_2.60 //
+rūpayauvanasampannāṃ sānukūlāṃ priyāṃ bhajet // 2.60 //
 
 buddhiḥ prajñā balaṃ kāntiḥ prabhā caivaṃ vayastathā /  
-vardhante sarva evaite rasasevāvidhau nṛṇām // Rmañj_2.61 //
+vardhante sarva evaite rasasevāvidhau nṛṇām // 2.61 //
 
 yasya rogasya yo yogastenaiva saha yojayet /  
-rasendro harate rogānnarakuñjaravājinām // Rmañj_2.62 //
+rasendro harate rogānnarakuñjaravājinām // 2.62 //
 
 Rmañj, 3
 
-<uparasāḥ>
-
+\<uparasāḥ>  
 gandhakaṃ vajravaikrāntaṃ gaganaṃ tālakaṃ śilām /  
-kharparaṃ śikhitutthaṃ ca vimalā hemamākṣikam // Rmañj_3.1 //
+kharparaṃ śikhitutthaṃ ca vimalā hemamākṣikam // 3.1 //
 
 kāsīsaṃ kāntapāṣāṇaṃ varāṭāñjanahiṅgulam /  
-kaṅkuṣṭhaṃ śaṃkhabhūnāgaṃ ṭaṅkaṇaṃ tu śilājatu // Rmañj_3.2 //
+kaṅkuṣṭhaṃ śaṃkhabhūnāgaṃ ṭaṅkaṇaṃ tu śilājatu // 3.2 //
 
 ete uparasāḥ proktāḥ śodhyā drāvyāśca mārayet /  
-<gandhaka>  
-tatrādau gandhakotpattiṃ śodhanaṃ tvatha kathyate // Rmañj_3.3 //
+\<gandhaka>  
+tatrādau gandhakotpattiṃ śodhanaṃ tvatha kathyate // 3.3 //
 
 śvetadvīpe purā devyāḥ krīḍantyāḥ prasṛtaṃ rajaḥ /  
-kṣīrārṇave tu snātāyā dukūlaṃ rajasānvitam // Rmañj_3.4 //
+kṣīrārṇave tu snātāyā dukūlaṃ rajasānvitam // 3.4 //
 
 dhautaṃ yat salile tasmin gandhavadgandhakaṃ smṛtam /  
-caturdhā gandhakaḥ prokto raktapītasitāsitaiḥ // Rmañj_3.5 //
+caturdhā gandhakaḥ prokto raktapītasitāsitaiḥ // 3.5 //
 
 rakto hemakriyāsūktaḥ pītaścaiva rasāyane /  
-vraṇādilepane śvetaḥ śreṣṭhaḥ kṛṣṇastu durlabhaḥ // Rmañj_3.6 //
+vraṇādilepane śvetaḥ śreṣṭhaḥ kṛṣṇastu durlabhaḥ // 3.6 //
 
 aśuddhagandhaḥ kurute'tikuṣṭhaṃ tāpaṃ bhramaṃ pittarujaṃ karoti /  
-rūpaṃ sukhaṃ vīryabalaṃ nihanti tasmāt suśuddhaṃ viniyojanīyam // Rmañj_3.7 //
+rūpaṃ sukhaṃ vīryabalaṃ nihanti tasmāt suśuddhaṃ viniyojanīyam // 3.7 //
 
-<gandhakaśodhanam (1)>  
+\<gandhakaśodhanam (1)>  
 sājyabhāṇḍe payaḥ kṣiptvā mukhaṃ vastreṇa bandhayet /  
-tatpṛṣṭhe gandhakaṃ kṣiptvā śarāveṇāvarodhayet // Rmañj_3.8 //
+tatpṛṣṭhe gandhakaṃ kṣiptvā śarāveṇāvarodhayet // 3.8 //
 
 bhāṇḍaṃ nikṣipya bhūmyāṃ tadūrdhvaṃ deyaṃ puṭaṃ laghu /  
-tataḥ kṣīreṇa gandhaṃ ca śuddhaṃ yogeṣu yojayet // Rmañj_3.9 //
+tataḥ kṣīreṇa gandhaṃ ca śuddhaṃ yogeṣu yojayet // 3.9 //
 
-<gandhakaśodhanam (2)>  
+\<gandhakaśodhanam (2)>  
 gandhakaṃ śodhayed dugdhe dolāyantreṇa tattvavit /  
-tena śuddho bhavatyeṣa dhātūṇāṃ prāṇamūrchakaḥ // Rmañj_3.10 //
+tena śuddho bhavatyeṣa dhātūṇāṃ prāṇamūrchakaḥ // 3.10 //
 
-<gandhakaśodhanam (3)>  
+\<gandhakaśodhanam (3)>  
 ghṛtayuktam ayodarvyā gandhaṃ vahṇau pragālayet /  
-ekībhūtaṃ tato gandhaṃ dugdhamadhye parikṣipet // Rmañj_3.11 //
+ekībhūtaṃ tato gandhaṃ dugdhamadhye parikṣipet // 3.11 //
 
 tena śuddho bhavedgandhaḥ sarvayogeṣu yojayet /  
 śodhito rasarājaḥ syājjarāmṛtyurujāpahaḥ /  
-agnisaṃdīpanaṃ śreṣṭhaṃ vīryavṛddhiṃ karoti ca // Rmañj_3.12 //
+agnisaṃdīpanaṃ śreṣṭhaṃ vīryavṛddhiṃ karoti ca // 3.12 //
 
-<gandhakataila>  
+\<gandhakataila>  
 arkakṣīraiḥ snuhīkṣīrairvastraṃ lepyaṃ tu saptadhā /  
-gandhakaṃ navanītena piṣṭvā vastraṃ lipettu tat // Rmañj_3.13 //
+gandhakaṃ navanītena piṣṭvā vastraṃ lipettu tat // 3.13 //
 
-tadvartirjvalitā vaṃśairdhṛtā dhāryā tvadhomukhī // Rmañj_3.14 //
+tadvartirjvalitā vaṃśairdhṛtā dhāryā tvadhomukhī // 3.14 //
+
 tailaṃ patatyadho bhāṇḍe grāhyaṃ yogeṣu yojayet /  
-agnisaṃdīpanaṃ śreṣṭhaṃ vīryavṛddhiṃ karoti ca // Rmañj_3.15 //
+agnisaṃdīpanaṃ śreṣṭhaṃ vīryavṛddhiṃ karoti ca // 3.15 //
 
-<hīraka>  
+\<hīraka>  
 śvetapītā raktakṛṣṇā dvijādyā vajrajātayaḥ /  
-puṃstrīnapuṃsakaṃ ceti lakṣaṇena tu lakṣayet // Rmañj_3.16 //
+puṃstrīnapuṃsakaṃ ceti lakṣaṇena tu lakṣayet // 3.16 //
 
 vṛttāḥ phalakasampūrṇās tejovanto bṛhattarāḥ /  
-puruṣāste samākhyātā rekhābinduvivarjitāḥ // Rmañj_3.17 //
+puruṣāste samākhyātā rekhābinduvivarjitāḥ // 3.17 //
 
 rekhābindusamāyuktāḥ ṣaṭkoṇāstāḥ striyaḥ smṛtāḥ /  
-trikoṇāḥ patravaddīrghā vijñeyāste napuṃsakāḥ // Rmañj_3.18 //
+trikoṇāḥ patravaddīrghā vijñeyāste napuṃsakāḥ // 3.18 //
 
 sarveṣāṃ puruṣāḥ śreṣṭhā vedhakā rasabandhakāḥ /  
-strīvajraṃ dehasiddhyarthaṃ krāmaṇaṃ syānnapuṃsakam // Rmañj_3.19 //
+strīvajraṃ dehasiddhyarthaṃ krāmaṇaṃ syānnapuṃsakam // 3.19 //
 
 vipro rasāyane proktaḥ kṣatriyo roganāśane /  
-vādādau vaiśyajātīyo vayaḥstambhe turīyakaḥ // Rmañj_3.20 //
+vādādau vaiśyajātīyo vayaḥstambhe turīyakaḥ // 3.20 //
 
 strī tu striye pradātavyā klībe klībaṃ tathaiva ca /  
-sarveṣāṃ sarvadā yojyāḥ puruṣā balavattarāḥ // Rmañj_3.21 //
+sarveṣāṃ sarvadā yojyāḥ puruṣā balavattarāḥ // 3.21 //
 
 pāṇḍurogaṃ pārśvapīḍāṃ kilāsaṃ dāhasantatim /  
-rogānīkaṃ gurutvaṃ ca dhatte vajram aśodhitam // Rmañj_3.22 //
+rogānīkaṃ gurutvaṃ ca dhatte vajram aśodhitam // 3.22 //
 
-<vajraśodhanam (1)>  
+\<vajraśodhanam (1)>  
 vyāghrīkandagataṃ vajraṃ dolāyantre vipācitam /  
-saptāhaṃ kodravakvāthe kaulatthe vimalaṃ bhavet // Rmañj_3.23 //
+saptāhaṃ kodravakvāthe kaulatthe vimalaṃ bhavet // 3.23 //
 
-<vajraśodhanam (2)>  
+\<vajraśodhanam (2)>  
 vyāghrīkandagataṃ vajraṃ mṛdā liptaṃ puṭe pacet /  
 ahorātrātsamuddhṛtya hayamūtreṇa secayet /  
-vajrīkṣīreṇa vā siñcet kuliśaṃ vimalaṃ bhavet // Rmañj_3.24 //
+vajrīkṣīreṇa vā siñcet kuliśaṃ vimalaṃ bhavet // 3.24 //
 
-<vajramāraṇaṃ (1)>  
+\<vajramāraṇaṃ (1)>  
 trivarṣārūḍhakārpāsamūlam ādāya peṣayet /  
-trivarṣanāgavallyāśca drāveṇa taṃ prapeṣayet // Rmañj_3.25 //
+trivarṣanāgavallyāśca drāveṇa taṃ prapeṣayet // 3.25 //
 
 tadgolake kṣipedvajraṃ ruddhvā gajapuṭe pacet /  
-evaṃ saptapuṭaṃ kṛtvā kuliśaṃ mriyate dhruvam // Rmañj_3.26 //
+evaṃ saptapuṭaṃ kṛtvā kuliśaṃ mriyate dhruvam // 3.26 //
 
-<vajramāraṇa (2)>  
+\<vajramāraṇa (2)>  
 kāṃsyapātre tu bhekasya mūtre vajraṃ subhāvayet /  
-triḥ saptakṛtvaḥ saṃtaptaṃ vajrameva mṛtaṃ bhavet // Rmañj_3.27 //
+triḥ saptakṛtvaḥ saṃtaptaṃ vajrameva mṛtaṃ bhavet // 3.27 //
 
-<vajramāraṇa (3)>  
+\<vajramāraṇa (3)>  
 triḥ saptakṛtvaḥ saṃtaptaṃ kharamūtreṇa secayet /  
-matkuṇaistālakaṃ piṣṭvā tadgole kuliśaṃ kṣipet // Rmañj_3.28 //
+matkuṇaistālakaṃ piṣṭvā tadgole kuliśaṃ kṣipet // 3.28 //
 
 pradhmātaṃ vājimūtreṇa siktaṃ pūrvakrameṇa vai /  
-bhasmībhavati tadbhuktaṃ vajravatkurute tanum // Rmañj_3.29 //
+bhasmībhavati tadbhuktaṃ vajravatkurute tanum // 3.29 //
 
 āyuṣyaṃ saukhyajanakaṃ baladaṃ rūpadaṃ tathā /  
-rogaghnaṃ mṛtyuharaṇaṃ vajrabhasma bhavatyalam // Rmañj_3.30 //
+rogaghnaṃ mṛtyuharaṇaṃ vajrabhasma bhavatyalam // 3.30 //
 
-<vaikrānta>  
+\<vaikrānta>  
 aṣṭāsraś cāṣṭaphalakaḥ ṣaṭkoṇo masṛṇo guruḥ /  
-śuddhamiśritavarṇaiśca yukto vaikrānta ucyate // Rmañj_3.31 //
+śuddhamiśritavarṇaiśca yukto vaikrānta ucyate // 3.31 //
 
 śveto raktaśca pītaśca nīlaḥ pārāvatacchaviḥ /  
-śyāmalaḥ kṛṣṇavarṇaśca karburaścāṣṭadhā hi saḥ // Rmañj_3.32 //
+śyāmalaḥ kṛṣṇavarṇaśca karburaścāṣṭadhā hi saḥ // 3.32 //
 
-<vaikrāntaśodhanam>  
+\<vaikrāntaśodhanam>  
 vaikrāntaṃ vajravacchuddhaṃ dhmātaṃ taṃ hayamūtrake /  
-hitaṃ tadbhasma saṃyojyaṃ vajrasthāne vicakṣaṇaiḥ // Rmañj_3.33 //
+hitaṃ tadbhasma saṃyojyaṃ vajrasthāne vicakṣaṇaiḥ // 3.33 //
 
 āyuḥpradaḥ sakalabandhakaro 'tivṛṣyaḥ prajñāpradaḥ sakalarogasamūlahārī /  
-dīptāgnikṛt pavisamānaguṇas tarasvī vaikrāntakaḥ khalu vapurbalalohakārī // Rmañj_3.34 //
+dīptāgnikṛt pavisamānaguṇas tarasvī vaikrāntakaḥ khalu vapurbalalohakārī // 3.34 //
 
-<vaikrāntasattvapātanam>  
+\<vaikrāntasattvapātanam>  
 vaikrāntaṃ vajrakande ca peṣayed vajravāriṇā /  
-māhiṣaṃ navanītaṃ ca sakṣaudraṃ piṇḍitaṃ tataḥ // Rmañj_3.35 //
+māhiṣaṃ navanītaṃ ca sakṣaudraṃ piṇḍitaṃ tataḥ // 3.35 //
 
-śoṣayitvā dhamet sattvaṃ indragopasamaṃ bhavet /  
-<abhraka>
+śoṣayitvā dhamet sattvaṃ indragopasamaṃ bhavet /
 
+\<abhraka>  
 pinākaṃ darduraṃ nāgaṃ vajramabhraṃ caturvidham /  
-dhmātaṃ vahṇau dalacayaṃ pinākaṃ visṛjatyalam // Rmañj_3.36 //
+dhmātaṃ vahṇau dalacayaṃ pinākaṃ visṛjatyalam // 3.36 //
 
 phūtkāraṃ nāgavat kuryāt darduraṃ bhekaśabdavat /  
-caturthaṃ ca varaṃ jñeyaṃ na cāgnau vikṛtiṃ vrajet // Rmañj_3.37 //
+caturthaṃ ca varaṃ jñeyaṃ na cāgnau vikṛtiṃ vrajet // 3.37 //
 
 tasmādvajrābhrakaṃ grāhyaṃ vyādhivārdhakyamṛtyujit /  
-aśuddhābhraṃ nihantyāyurvardhayenmārutaṃ kapham // Rmañj_3.38 //
+aśuddhābhraṃ nihantyāyurvardhayenmārutaṃ kapham // 3.38 //
 
 ahataṃ chedayedgātraṃ mandāgnikṛmivardhanam /  
-ataḥ śuddhābhrakaṃ grāhyaṃ mandāgnikṛmināśanam // Rmañj_3.39 //
+ataḥ śuddhābhrakaṃ grāhyaṃ mandāgnikṛmināśanam // 3.39 //
 
-<dhānyābhraka>  
+\<dhānyābhraka>  
 pādāṃśaśālisaṃyuktam abhraṃ baddhvātha kambale /  
-trirātraṃ sthāpayennīre tat klinnaṃ mardayed dṛḍham // Rmañj_3.40 //
+trirātraṃ sthāpayennīre tat klinnaṃ mardayed dṛḍham // 3.40 //
 
 kambalādgalitaṃ ślakṣṇaṃ vālukārahitaṃ ca yat /  
-taddhānyābhramiti proktaṃ sadbhirdehasya siddhaye // Rmañj_3.41 //
+taddhānyābhramiti proktaṃ sadbhirdehasya siddhaye // 3.41 //
 
-<dhānyābhrakakaraṇa>  
+\<dhānyābhrakakaraṇa>  
 dhamedvajrābhrakaṃ vahṇau tataḥ kṣīreṇa secayet /  
 bhinnapatraṃ tu tatkṛtvā meghanādāmlayordravaiḥ /  
-bhāvayedaṣṭayāmaṃ taddhānyābhraṃ kārayet sudhīḥ // Rmañj_3.42 //
+bhāvayedaṣṭayāmaṃ taddhānyābhraṃ kārayet sudhīḥ // 3.42 //
 
-<dhānyābhra (3)>  
+\<dhānyābhra (3)>  
 athavā badarīkvāthe dhmātamabhraṃ vinikṣipet /  
-marditaṃ pāṇinā śuṣkaṃ dhānyābhrād atiricyate // Rmañj_3.43 //
+marditaṃ pāṇinā śuṣkaṃ dhānyābhrād atiricyate // 3.43 //
 
-<abhrakabhasma>
-
-dhānyābhrakasya bhāgaikaṃ dvau bhāgau ṭaṃkaṇasya ca // Rmañj_3.44 //
+\<abhrakabhasma> dhānyābhrakasya bhāgaikaṃ dvau bhāgau ṭaṃkaṇasya ca // 3.44 //
 
 piṣṭvā tadandhamūṣāyāṃ ruddhvā tīvrāgninā pacet /  
-svabhāvaśītalaṃ cūrṇaṃ sarvarogeṣu yojayet // Rmañj_3.45 //
+svabhāvaśītalaṃ cūrṇaṃ sarvarogeṣu yojayet // 3.45 //
 
-<abhramāraṇa (1)>  
+\<abhramāraṇa (1)>  
 dhānyābhrakaṃ dṛḍhaṃ mardyam arkakṣīre dināvadhi /  
-veṣṭayed bhānupatraiśca cakrākāraṃ tu kārayet // Rmañj_3.46 //
+veṣṭayed bhānupatraiśca cakrākāraṃ tu kārayet // 3.46 //
 
 kuñjarākhye puṭe pācyaṃ saptavāraṃ punaḥ punaḥ /  
-tato vaṭajaṭākvāthaistadvaddeyaṃ puṭatrayam // Rmañj_3.47 //
+tato vaṭajaṭākvāthaistadvaddeyaṃ puṭatrayam // 3.47 //
 
 mriyate nāma sandehaḥ sarvarogeṣu yojayet /  
-<abhramāraṇa (2)>  
-dhānyābhrakaṃ samādāya mustakvāthaiḥ puṭatraye // Rmañj_3.48 //
+\<abhramāraṇa (2)>  
+dhānyābhrakaṃ samādāya mustakvāthaiḥ puṭatraye // 3.48 //
 
 tadvatpunarnavānīraiḥ kāsamardarasais tathā /  
-nāgavallīrasairyuktaṃ sūryakṣīraiḥ pṛthakpṛthak // Rmañj_3.49 //
+nāgavallīrasairyuktaṃ sūryakṣīraiḥ pṛthakpṛthak // 3.49 //
 
 dine dine mardayitvā kvāthairvaṭajaṭodbhavaiḥ /  
-dattvā puṭatrayaṃ paścāt tripuṭaṃ muśalījalaiḥ // Rmañj_3.50 //
+dattvā puṭatrayaṃ paścāt tripuṭaṃ muśalījalaiḥ // 3.50 //
 
 trir gokṣurakaṣāyeṇa triḥ puṭedvānarīrasaiḥ /  
-mocākandarasaiḥ pācyaṃ trivāraṃ kokilākṣakaiḥ // Rmañj_3.51 //
+mocākandarasaiḥ pācyaṃ trivāraṃ kokilākṣakaiḥ // 3.51 //
 
 rasaiḥ puṭettato dhenuḥ kṣārodakaṃ puṭaṃ muhuḥ /  
-dadhnā ghṛtena madhunā svacchayā sitayā tathā // Rmañj_3.52 //
+dadhnā ghṛtena madhunā svacchayā sitayā tathā // 3.52 //
 
 ekamekaṃ puṭaṃ dadyād abhrasyaivaṃ mṛtirbhavet /  
-sarvarogaharaṃ vyoma jāyate yogavāhakam // Rmañj_3.53 //
+sarvarogaharaṃ vyoma jāyate yogavāhakam // 3.53 //
 
 kāminīmadadarpaghnaṃ śastaṃ puṃstvopavāhinām /  
-vṛṣyamāyuṣkaraṃ śukravṛddhisantānakārakam // Rmañj_3.54 //
+vṛṣyamāyuṣkaraṃ śukravṛddhisantānakārakam // 3.54 //
 
-<abhramāraṇa (3)>  
+\<abhramāraṇa (3)>  
 dugdhatrayaṃ kumāryambu gaṃgāpatraṃ nṛmūtrakam /  
-vaṭāṅkuram ajāraktam ebhirabhraṃ sumarditam // Rmañj_3.55 //
+vaṭāṅkuram ajāraktam ebhirabhraṃ sumarditam // 3.55 //
 
 śatadhā puṭitaṃ bhasma jāyate padmarāgavat /  
-niścandrakaṃ bhaved vyoma śuddhadeho rasāyanam // Rmañj_3.56 //
+niścandrakaṃ bhaved vyoma śuddhadeho rasāyanam // 3.56 //
 
 niścandramāritaṃ vyoma rūpaṃ vīryaṃ dṛḍhāṃ tanum /  
-kurute nāśayenmṛtyuṃ jarārogakadambakam // Rmañj_3.57 //
+kurute nāśayenmṛtyuṃ jarārogakadambakam // 3.57 //
 
-<abhrakasattvapātanam>  
+\<abhrakasattvapātanam>  
 bhāvitaṃ cūrṇitaṃ tvabhraṃ dinaikaṃ kāñjikena ca /  
-rambhāsūraṇajair nīrair mūlakotthaiśca melayet // Rmañj_3.58 //
+rambhāsūraṇajair nīrair mūlakotthaiśca melayet // 3.58 //
 
 turyāṃśaṃ ṭaṃkaṇenedaṃ kṣudramatsyaiḥ samaṃ punaḥ /  
-mahiṣīmalasammiśraṃ vidhāyāsyātha golakam // Rmañj_3.59 //
+mahiṣīmalasammiśraṃ vidhāyāsyātha golakam // 3.59 //
 
 kharāgninā dhamedgāḍhaṃ sattvaṃ muñcanti kāntimat /  
-sattvasevī vayaḥstambhaṃ kṛtaśuddhirlabhetsudhīḥ // Rmañj_3.60 //
+sattvasevī vayaḥstambhaṃ kṛtaśuddhirlabhetsudhīḥ // 3.60 //
 
-<abhrakadrāvaṇa>  
+\<abhrakadrāvaṇa>  
 agastipuṣpaniryāsamarditaṃ sūraṇodare /  
-goṣṭhabhūsthaṃ nabhobhāsaṃ jāyate jalasannibham // Rmañj_3.61 //
+goṣṭhabhūsthaṃ nabhobhāsaṃ jāyate jalasannibham // 3.61 //
 
-<sattvapātana (allgem.)>  
+\<sattvapātana (allgem.)>  
 guḍapurastathā lākṣā piṇyākaṃ ṭaṃkaṇaṃ tathā /  
-ūrṇā sarjarasaṃ caiva kṣudramīnasamanvitam // Rmañj_3.62 //
+ūrṇā sarjarasaṃ caiva kṣudramīnasamanvitam // 3.62 //
 
 etat sarvaṃ tu saṃcūrṇaṃ chāgīdugdhena piṇḍikām /  
-kṛtvā dhmātā kharāṅgāraiḥ sarvasattvāni pātayet // Rmañj_3.63 //
+kṛtvā dhmātā kharāṅgāraiḥ sarvasattvāni pātayet // 3.63 //
 
 pāṣāṇamṛttikādīni sarvalohagatāni ca /  
-anyāni yānyasādhyāni vyomasattvasya kā kathā // Rmañj_3.64 //
+anyāni yānyasādhyāni vyomasattvasya kā kathā // 3.64 //
 
 yadoparasabhāvo'sti rase tatsattvayojanam /  
-kartavyaṃ tadguṇādhikyaṃ rasajñatvaṃ yadīcchasi // Rmañj_3.65 //
+kartavyaṃ tadguṇādhikyaṃ rasajñatvaṃ yadīcchasi // 3.65 //
 
-<bhūnāgasattvapātana>  
+\<bhūnāgasattvapātana>  
 sadyo bhūnāgamādāya cārayecchikhinaṃ budhaḥ /  
-athavā kukkuṭaṃ vīraṃ kṛtvā mandiramāśritam // Rmañj_3.66 //
+athavā kukkuṭaṃ vīraṃ kṛtvā mandiramāśritam // 3.66 //
 
 malaṃ mūtraṃ gṛhītvā ca saṃtyajya prathamāṃśakam /  
-āloḍya kṣīramadhvājyaṃ dhametsattvārthamādarāt // Rmañj_3.67 //
+āloḍya kṣīramadhvājyaṃ dhametsattvārthamādarāt // 3.67 //
 
 muñcanti tāmravat sattvaṃ tanmudrājalapānajaḥ /  
-naśyanti jaṅgamaviṣāṇyaśeṣāṇi na saṃśayaḥ // Rmañj_3.68 //
+naśyanti jaṅgamaviṣāṇyaśeṣāṇi na saṃśayaḥ // 3.68 //
 
-<aśuddhaharitāladoṣāḥ>  
+\<aśuddhaharitāladoṣāḥ>  
 aśuddhaṃ tālamāyurghnaṃ kaphamārutamehakṛt /  
-vāntisphoṭāṅgasaṃkocaṃ kurute tena śodhayet // Rmañj_3.69 //
+vāntisphoṭāṅgasaṃkocaṃ kurute tena śodhayet // 3.69 //
 
-<haritāla>  
+\<haritāla>  
 śuddhaḥsyāttālakaḥ svinnaḥ kūṣmāṇḍasalile tataḥ /  
-cūrṇodake pṛthaktaile bhasmībhūto na doṣakṛt // Rmañj_3.70 //
+cūrṇodake pṛthaktaile bhasmībhūto na doṣakṛt // 3.70 //
 
 tālako harate rogānkuṣṭhaṃ mṛtyurujādikān /  
-saṃśuddhaḥ kāntivīryaṃ ca kurute hyāyurvardhanam // Rmañj_3.71 //
+saṃśuddhaḥ kāntivīryaṃ ca kurute hyāyurvardhanam // 3.71 //
 
-<haritālamāraṇaṃ>  
+\<haritālamāraṇaṃ>  
 palamekaṃ śuddhatālaṃ kaumārīrasamarditam /  
-śarāvasampuṭe kṣiptvā yāmāndvādaśakaṃ pacet // Rmañj_3.72 //
+śarāvasampuṭe kṣiptvā yāmāndvādaśakaṃ pacet // 3.72 //
 
 svāṅgaśītaṃ samādāya tālakaṃ tu mṛtaṃ bhavet /  
-galatkuṣṭhaṃ hareccaiva tālakaṃ ca na saṃśayaḥ // Rmañj_3.73 //
+galatkuṣṭhaṃ hareccaiva tālakaṃ ca na saṃśayaḥ // 3.73 //
 
-<manaḥśilāśodhana>  
+\<manaḥśilāśodhana>  
 agastipatratoyena bhāvitā saptavārakam /  
-śṛṅgaverarasair vāpi viśudhyati manaḥśilā // Rmañj_3.74 //
+śṛṅgaverarasair vāpi viśudhyati manaḥśilā // 3.74 //
 
-<manaḥśilāguṇāḥ>  
+\<manaḥśilāguṇāḥ>  
 kaṭuḥ snigdhā śilā tiktā kaphaghnī lekhanī parā /  
-bhūtāveśāmayaṃ hanti kāsaśvāsaharā śubhā // Rmañj_3.75 //
+bhūtāveśāmayaṃ hanti kāsaśvāsaharā śubhā // 3.75 //
 
-<rasakaśodhanam>  
+\<rasakaśodhanam>  
 nṛmūtraiḥ kharamūtraiśca saptāhaṃ rasakaṃ pacet /  
-dolāyantrena saṃśodhya tataḥ kāryeṣu yojayet // Rmañj_3.76 //
+dolāyantrena saṃśodhya tataḥ kāryeṣu yojayet // 3.76 //
 
-<tutthaśodhana>  
+\<tutthaśodhana>  
 otorviṣṭhāsamaṃ tutthaṃ sakṣaudraṃ ṭaṃkaṇādbhiṣak /  
-trividhaṃ puṭitaṃ śuddhaṃ vāntibhrāntivivarjitam // Rmañj_3.77 //
+trividhaṃ puṭitaṃ śuddhaṃ vāntibhrāntivivarjitam // 3.77 //
 
-<tutthaguṇāḥ>  
+\<tutthaguṇāḥ>  
 tutthakaṃ kaṭu sakṣāraṃ kaṣāyaṃ viśadaṃ laghu /  
-lekhanaṃ bhedī cakṣuṣyaṃ kaṇḍūkṛmiviṣāpaham // Rmañj_3.78 //
+lekhanaṃ bhedī cakṣuṣyaṃ kaṇḍūkṛmiviṣāpaham // 3.78 //
 
-<vimala>  
+\<vimala>  
 jambīrasya rase svinnā meṣaśṛṅgīrase'thavā /  
-rambhātoyena vā pācyaṃ ghasraṃ vimalaśuddhaye // Rmañj_3.79 //
+rambhātoyena vā pācyaṃ ghasraṃ vimalaśuddhaye // 3.79 //
 
-<mākṣikaśodhana (?)>  
+\<mākṣikaśodhana (?)>  
 sindhūdbhavasya bhāgaikaṃ tribhāgaṃ mākṣikasya ca /  
-kṛtvā tadāyase pātre lohadarvyātha cālayet // Rmañj_3.80 //
+kṛtvā tadāyase pātre lohadarvyātha cālayet // 3.80 //
 
 sindūrābhaṃ bhaved yāvat tāvanmṛdvagninā pacet /  
-subhadraṃ mākṣikaṃ vidyāt sarvayogeṣu yojayet // Rmañj_3.81 //
+subhadraṃ mākṣikaṃ vidyāt sarvayogeṣu yojayet // 3.81 //
 
-<mākṣikamāraṇam>  
+\<mākṣikamāraṇam>  
 mākṣikasya caturthāṃśaṃ dattvā gandhaṃ vimardayet /  
-ūrubūkasya tailena tataḥ kāryā sucakrikā // Rmañj_3.82 //
+ūrubūkasya tailena tataḥ kāryā sucakrikā // 3.82 //
 
 śarāvasampuṭe kṛtvā puṭed gajapuṭena ca /  
-sindūrābhaṃ bhaved bhasma mākṣikasya na saṃśayaḥ // Rmañj_3.83 //
+sindūrābhaṃ bhaved bhasma mākṣikasya na saṃśayaḥ // 3.83 //
 
-<mākṣikaguṇāḥ>  
+\<mākṣikaguṇāḥ>  
 mākṣikaṃ tiktamadhuraṃ mehārśaḥkṣayakuṣṭhanut /  
-kaphapittaharaṃ balyaṃ yogavāhi rasāyanam // Rmañj_3.84 //
+kaphapittaharaṃ balyaṃ yogavāhi rasāyanam // 3.84 //
 
-<kāsīsaśodhanam>
+\<kāsīsaśodhanam> sakṛd bhṛṅgāmbunā svinnaṃ kāsīsaṃ nirmalaṃ bhavet // 3.85 //
 
-sakṛd bhṛṅgāmbunā svinnaṃ kāsīsaṃ nirmalaṃ bhavet // Rmañj_3.85 //
-
-<kāsīsaguṇāḥ>  
+\<kāsīsaguṇāḥ>  
 kāsīsaṃ śītalaṃ snigdhaṃ svinnaṃ netrarujāpaham /  
-pittāpasmāraśamanaṃ rasavad guṇakārakam // Rmañj_3.86 //
+pittāpasmāraśamanaṃ rasavad guṇakārakam // 3.86 //
 
-<kāntapāṣāṇa>  
+\<kāntapāṣāṇa>  
 lavaṇāni tathā kṣārau śobhāñjanarase kṣipet /  
-amlavargayute cādau dinam ardhaṃ vibhāvayet // Rmañj_3.87 //
+amlavargayute cādau dinam ardhaṃ vibhāvayet // 3.87 //
 
 taddravair dolakāyantre divasaṃ pācayet sudhīḥ /  
-kāntapāṣāṇaśuddhau tu rasakarma samācaret // Rmañj_3.88 //
+kāntapāṣāṇaśuddhau tu rasakarma samācaret // 3.88 //
 
-<varāṭikāḥ>  
+\<varāṭikāḥ>  
 pītābhā granthilāḥ pṛṣṭhe dīrghavṛttā varāṭikāḥ /  
-sārdhaniṣkabharāḥ śreṣṭhā niṣkabhārāśca madhyamāḥ // Rmañj_3.89 //
+sārdhaniṣkabharāḥ śreṣṭhā niṣkabhārāśca madhyamāḥ // 3.89 //
 
 pādonaniṣkabhārāśca kaniṣṭhāḥ parikīrtitāḥ /  
-rasavaidyavinirdiṣṭās tāś carācarasaṃjñakāḥ // Rmañj_3.90 //
+rasavaidyavinirdiṣṭās tāś carācarasaṃjñakāḥ // 3.90 //
 
-<varāṭāśodhanam>  
+\<varāṭāśodhanam>  
 varāṭā kāñjike svinnā yāmācchuddhim avāpnuyāt /  
-<varāṭaguṇāḥ>  
-pariṇāmādiśūlaghnī grahaṇīkṣayanāśinī // Rmañj_3.91 //
+\<varāṭaguṇāḥ>  
+pariṇāmādiśūlaghnī grahaṇīkṣayanāśinī // 3.91 //
 
 kaṭūṣṇā dīpanī vṛṣyā netryā vātakaphāpahā /  
-rasendrajāraṇe proktā viḍadravyeṣu śasyate // Rmañj_3.92 //
+rasendrajāraṇe proktā viḍadravyeṣu śasyate // 3.92 //
 
-<hiṅgulaśodhana>  
+\<hiṅgulaśodhana>  
 meṣīkṣīreṇa daradamamlavargaiśca bhāvitam /  
-saptavāraṃ prayatnena śuddhimāyāti niścitam // Rmañj_3.93 //
+saptavāraṃ prayatnena śuddhimāyāti niścitam // 3.93 //
 
-<hiṅgulaguṇāḥ>  
+\<hiṅgulaguṇāḥ>  
 tiktoṣṇaṃ hiṅgulaṃ divyaṃ rasagandhakasambhavam /  
-mehakuṣṭhaharaṃ rucyaṃ balyaṃ medhāgnidīpanam // Rmañj_3.94 //
+mehakuṣṭhaharaṃ rucyaṃ balyaṃ medhāgnidīpanam // 3.94 //
 
 <śilājatuśodhana>  
 godugdhatriphalābhṛṅgadravaiḥ piṣṭaṃ śilājatu /  
-dinaikaṃ lohaje pātre śuddhimāyātyasaṃśayaḥ // Rmañj_3.95 //
+dinaikaṃ lohaje pātre śuddhimāyātyasaṃśayaḥ // 3.95 //
 
 <śilājatuguṇāḥ>  
 śilājatu bhavettiktaṃ kaṭūṣṇaṃ ca rasāyanam /  
-kṣayaśoṣodarārśāṃsi hanti bastirujo jayet // Rmañj_3.96 //
+kṣayaśoṣodarārśāṃsi hanti bastirujo jayet // 3.96 //
 
 sauvīraṃ ṭaṃkaṇaṃ śaṃkhaṃ kaṅkuṣṭhaṃ gairikaṃ tathā /  
-ete varāṭavacchodhyā bhaveyurdoṣavarjitāḥ // Rmañj_3.97 //
+ete varāṭavacchodhyā bhaveyurdoṣavarjitāḥ // 3.97 //
 
-<ratnaśodhanam>  
+\<ratnaśodhanam>  
 śudhyatyamlena māṇikyaṃ jayantyā mauktikaṃ tathā /  
-vidrumaṃ kṣāravargeṇa tārkṣyaṃ godugdhakaistathā // Rmañj_3.98 //
+vidrumaṃ kṣāravargeṇa tārkṣyaṃ godugdhakaistathā // 3.98 //
 
 puṣparāgaṃ ca sandhānaiḥ kulatthakvāthasaṃyutaiḥ /  
-taṇḍulīyajalair vajraṃ nīlaṃ nīlīrasena ca // Rmañj_3.99 //
+taṇḍulīyajalair vajraṃ nīlaṃ nīlīrasena ca // 3.99 //
 
 rocanābhiśca gomedaṃ vaidūryaṃ triphalājalaiḥ /  
 lakucadrāvasampiṣṭaiḥ śilāgandhakatālakaiḥ /  
-<ratnamāraṇa>  
-vajraṃ vinānyaratnāni mriyante 'ṣṭapuṭaiḥ khalu // Rmañj_3.100 //
+\<ratnamāraṇa>  
+vajraṃ vinānyaratnāni mriyante 'ṣṭapuṭaiḥ khalu // 3.100 //
 
-<maṇiguṇāḥ>
-
-muktāvidrumavajrendravaidūryasphaṭikādikam // Rmañj_3.101 //
+\<maṇiguṇāḥ> muktāvidrumavajrendravaidūryasphaṭikādikam // 3.101 //
 
 maṇiratnaṃ kharaṃ śītaṃ kaṣāyaṃ svādu lekhanam /  
-cakṣuṣyaṃ dhāraṇāttaṃ tu pāpālakṣmīviṣāpaham // Rmañj_3.102 //
+cakṣuṣyaṃ dhāraṇāttaṃ tu pāpālakṣmīviṣāpaham // 3.102 //
 
 Rmañj, 4
 
-<18 viṣāni>
-
+<18 viṣāni>  
 aṣṭādaśavidhaṃ jñeyaṃ kandajaṃ parikīrtitam /  
-kālakūṭaṃ mayūrākhyaṃ bindukaṃ saktukaṃ tathā // Rmañj_4.1 //
+kālakūṭaṃ mayūrākhyaṃ bindukaṃ saktukaṃ tathā // 4.1 //
 
 vālukaṃ vatsanābhaṃ ca śaṅkhanābhaṃ sumaṅgalam /  
-śṛṅgīṃ markaṭakaṃ mustaṃ kardamaṃ puṣkaraṃ śikhī // Rmañj_4.2 //
+śṛṅgīṃ markaṭakaṃ mustaṃ kardamaṃ puṣkaraṃ śikhī // 4.2 //
 
 hāridraṃ haritaṃ cakraṃ viṣaṃ hālāhalāhvayam /  
-<Aussehen der Gifte>  
-ghanaṃ rūkṣaṃ ca kaṭhinaṃ bhinnāñjanasamaprabham // Rmañj_4.3 //
+\<Aussehen der Gifte>  
+ghanaṃ rūkṣaṃ ca kaṭhinaṃ bhinnāñjanasamaprabham // 4.3 //
 
 kandākāraṃ samākhyātaṃ kālakūṭaṃ mahāviṣam /  
-mayūrābhaṃ mayūrākhyaṃ binduvad bindukaḥ smṛtaḥ // Rmañj_4.4 //
+mayūrābhaṃ mayūrākhyaṃ binduvad bindukaḥ smṛtaḥ // 4.4 //
 
 citram utpalakandābhaṃ śaktukaṃ śaktuvad bhavet /  
-vālukaṃ vālukākāraṃ vatsanābhaṃ tu pāṇḍuram // Rmañj_4.5 //
+vālukaṃ vālukākāraṃ vatsanābhaṃ tu pāṇḍuram // 4.5 //
 
 śaṃkhanābhaṃ śaṃkhavarṇaṃ śubhravarṇaṃ sumaṅgalam /  
-ghanaṃ guruṃ ca niviḍaṃ śṛṅgākāraṃ tu śṛṅgikam // Rmañj_4.6 //
+ghanaṃ guruṃ ca niviḍaṃ śṛṅgākāraṃ tu śṛṅgikam // 4.6 //
 
 markaṭaṃ kapivarṇābhaṃ mustākāraṃ tu mustakam /  
-kardamaṃ kardamākāraṃ sitaṃ pītaṃ ca kardamam // Rmañj_4.7 //
+kardamaṃ kardamākāraṃ sitaṃ pītaṃ ca kardamam // 4.7 //
 
 puṣkaraṃ puṣkarākāraṃ śikhi śikhiśikhāprabham /  
-hāridrakaṃ haridrābhaṃ haritaṃ haritaṃ smṛtam // Rmañj_4.8 //
+hāridrakaṃ haridrābhaṃ haritaṃ haritaṃ smṛtam // 4.8 //
 
 cakrākāraṃ bhaveccakraṃ nīlavarṇaṃ halāhalam /  
-brāhmaṇaḥ pāṇḍurastatra kṣatriyo raktavarṇakaḥ // Rmañj_4.9 //
+brāhmaṇaḥ pāṇḍurastatra kṣatriyo raktavarṇakaḥ // 4.9 //
 
 vaiśyaḥ pītaprabhaḥ śūdraḥ kṛṣṇābho ninditaḥ smṛtaḥ /  
 brāhmaṇo dīyate roge kṣatriyo viṣabhakṣaṇe /  
-vaiśyo vyādhiṣu sarveṣu sarpadaṣṭāya śūdrakam // Rmañj_4.10 //
+vaiśyo vyādhiṣu sarveṣu sarpadaṣṭāya śūdrakam // 4.10 //
 
-<viṣamāraṇa>  
+\<viṣamāraṇa>  
 samaṭaṅkaṇakaṃ piṣṭaṃ tadviṣaṃ mṛtamucyate /  
-yojayet sarvarogeṣu na vikāraṃ karoti hi // Rmañj_4.11 //
+yojayet sarvarogeṣu na vikāraṃ karoti hi // 4.11 //
 
-<viṣaśodhana (?)>  
+\<viṣaśodhana (?)>  
 viṣabhāgāṃśca kaṇavat sthūlān kṛtvā tu bhājane /  
-tataḥ gomūtrakaṃ kṣiptvā pratyahaṃ nityanūtanam // Rmañj_4.12 //
+tataḥ gomūtrakaṃ kṣiptvā pratyahaṃ nityanūtanam // 4.12 //
 
 śoṣayet tridinādūrdhvaṃ kṛtvā tīvrātape tataḥ /  
-prayogeṣu prayuñjīta bhāgamānena tadviṣam // Rmañj_4.13 //
+prayogeṣu prayuñjīta bhāgamānena tadviṣam // 4.13 //
 
-<viṣasevana>
-
-viṣasya māraṇaṃ proktamatha sevāṃ pravacmyaham // Rmañj_4.14 //
+\<viṣasevana> viṣasya māraṇaṃ proktamatha sevāṃ pravacmyaham // 4.14 //
 
 śaradgrīṣmavasanteṣu varṣāsu ca pradāpayet /  
-cāturmāsye hared rogān kuṣṭhalūtādikānapi // Rmañj_4.15 //
+cāturmāsye hared rogān kuṣṭhalūtādikānapi // 4.15 //
 
 prathame sarṣapī mātrā dvitīye sarṣapadvayam /  
-tṛtīye ca caturthe ca pañcame divase tathā // Rmañj_4.16 //
+tṛtīye ca caturthe ca pañcame divase tathā // 4.16 //
 
 ṣaṣṭhe ca saptame caiva kramavṛddhyā vivardhayet /  
-saptasarṣapamātreṇa prathamaṃ saptakaṃ bhavet // Rmañj_4.17 //
+saptasarṣapamātreṇa prathamaṃ saptakaṃ bhavet // 4.17 //
 
 kramahāniṃ tathā pakṣe dvitīyaṃ saptakaṃ viṣam /  
-yavamātraṃ viṣaṃ deyaṃ tṛtīye saptake kramāt // Rmañj_4.18 //
+yavamātraṃ viṣaṃ deyaṃ tṛtīye saptake kramāt // 4.18 //
 
 vṛddhyāṃ hānyāṃ ca dātavyaṃ caturthasaptake tathā /  
-yavamātraṃ graset svastho guñjāmātraṃ tu kuṣṭhavān // Rmañj_4.19 //
+yavamātraṃ graset svastho guñjāmātraṃ tu kuṣṭhavān // 4.19 //
 
 aśītiryasya varṣāṇi vasuvarṣāṇi yasya vā /  
-viṣaṃ tasmai na dātavyaṃ dattaṃ ced doṣakārakam // Rmañj_4.20 //
+viṣaṃ tasmai na dātavyaṃ dattaṃ ced doṣakārakam // 4.20 //
 
 dadedvai sarvarogeṣu mṛtāśini hitāśini /  
-kṣīrāśanaṃ prayoktavyaṃ rasāyanarate nare // Rmañj_4.21 //
+kṣīrāśanaṃ prayoktavyaṃ rasāyanarate nare // 4.21 //
 
 brahmacaryaṃ pradhānaṃ hi viṣakalpe tadācaret /  
-pathye svasthamanā bhūtvātadā siddhirna saṃśayaḥ // Rmañj_4.22 //
+pathye svasthamanā bhūtvātadā siddhirna saṃśayaḥ // 4.22 //
 
 mātrādhikaṃ yadā martyaḥ pramādādbhakṣayedviṣam /  
-aṣṭau vegāstadā tasya jāyante nātra saṃśayaḥ // Rmañj_4.23 //
+aṣṭau vegāstadā tasya jāyante nātra saṃśayaḥ // 4.23 //
 
 prathame vega udvego dvitīye vepathurbhavet /  
-tṛtīye ghoradāhaḥ syāccaturthe patanaṃ bhuvi // Rmañj_4.24 //
+tṛtīye ghoradāhaḥ syāccaturthe patanaṃ bhuvi // 4.24 //
 
 phenaṃ tu pañcame vege ṣaṣṭhe vikalatā bhavet /  
-jaḍatā saptame vege maraṇaṃ cāṣṭame bhavet // Rmañj_4.25 //
+jaḍatā saptame vege maraṇaṃ cāṣṭame bhavet // 4.25 //
 
 viṣavegāṃśca vijñāya mantratantrair vināśayet /  
-sādhakānāṃ hitārthāya sadāśivamukhodgataḥ // Rmañj_4.26 //
+sādhakānāṃ hitārthāya sadāśivamukhodgataḥ // 4.26 //
 
-sarvaviṣavināśārthaṃ procyate mantra uttamaḥ // Rmañj_4.27 //
-oṃ namo bhagavate ghoṇeyan hara hara dara dara para para tara tara bara bara vadha vadha vaḥ vaḥ laḥ laḥ raṃ raṃ lāṃ lāṃ lāṃ haralāṃ hara hara bhava sara rāṃ rāṃ kṣīṃ kṣīṃ hīṃ hīṃ bhagavati śrīghoṇeyan saṃ saṃ saṃ vara vara rasaḥ dha vara vara khaṇḍa ca rūpa hrīṃ vara vihaṃgama mānuṣa yogakṣemaṃ vada śeṣāre śeṣāre ṣaṣaḥ svāhā // Rmañj_4.28 //
+sarvaviṣavināśārthaṃ procyate mantra uttamaḥ // 4.27 //
+
+oṃ namo bhagavate ghoṇeyan hara hara dara dara para para tara tara bara bara vadha vadha vaḥ vaḥ laḥ laḥ raṃ raṃ lāṃ lāṃ lāṃ haralāṃ hara hara bhava sara rāṃ rāṃ kṣīṃ kṣīṃ hīṃ hīṃ bhagavati śrīghoṇeyan saṃ saṃ saṃ vara vara rasaḥ dha vara vara khaṇḍa ca rūpa hrīṃ vara vihaṃgama mānuṣa yogakṣemaṃ vada śeṣāre śeṣāre ṣaṣaḥ svāhā // 4.28 //
+
 vidyaiṣā smṛtimātreṇa naśyante gutthakādayaḥ /  
-sapta japtena toyena prokṣayet kālacoditam // Rmañj_4.29 //
+sapta japtena toyena prokṣayet kālacoditam // 4.29 //
 
 uttiṣṭhati savegena śikhābandhena dhārayet /  
-trimantritena śaṃkhena dundubhir vādayed yadi // Rmañj_4.30 //
+trimantritena śaṃkhena dundubhir vādayed yadi // 4.30 //
 
 deśāntare śarīre'pi nirviṣaṃ kurute kṣaṇāt /  
 viṣaṃ dṛṣṭvā yadā mantrī mantramāvartayetsakṛt /  
-dṛṣṭvā nirviṣatāṃ yāti api māraśatāni ca // Rmañj_4.31 //
+dṛṣṭvā nirviṣatāṃ yāti api māraśatāni ca // 4.31 //
 
 goghṛtapānāddharate vividhaṃ garalaṃ ca vandhyakarkoṭī /  
-sakalaviṣadoṣaśamanī triśūlikā surabhijihvā ca // Rmañj_4.32 //
+sakalaviṣadoṣaśamanī triśūlikā surabhijihvā ca // 4.32 //
 
-<viṣamāraṇa>  
+\<viṣamāraṇa>  
 tutthena ṭaṅkaṇenaiva mriyate peṣaṇādviṣam /  
-atimātraṃ tadā bhuṅkte tadājyaṃ ṭaṅkaṇaṃ pibet // Rmañj_4.33 //
+atimātraṃ tadā bhuṅkte tadājyaṃ ṭaṅkaṇaṃ pibet // 4.33 //
 
 na dātavyaṃ na bhoktavyaṃ viṣaṃ vāde kadācana /  
-ācāryeṇa tu bhoktavyaṃ śiṣyapratyayakāraṇam // Rmañj_4.34 //
+ācāryeṇa tu bhoktavyaṃ śiṣyapratyayakāraṇam // 4.34 //
 
 Rmañj, 5  
 hemādilohakiṭṭāntaṃ śodhanaṃ māraṇaṃ guṇam /  
-vakṣye sapratyayaṃ yogaṃ yathāgurumukhoditam // Rmañj_5.1 //
+vakṣye sapratyayaṃ yogaṃ yathāgurumukhoditam // 5.1 //
 
-<metals:: śodhana>  
+\<metals:: śodhana>  
 taile takre gavāṃ mūtre kvāthe kaulatthakāñjike /  
-taptaṃ taptaṃ niṣecettu tattaddrāve tu saptadhā // Rmañj_5.2 //
+taptaṃ taptaṃ niṣecettu tattaddrāve tu saptadhā // 5.2 //
 
 svarṇādilohaparyantaṃ śuddhirbhavati niścitam /  
-śodhanaṃ māraṇaṃ caiva kathyate ca mayādhunā // Rmañj_5.3 //
+śodhanaṃ māraṇaṃ caiva kathyate ca mayādhunā // 5.3 //
 
-<gold:: śodhana>  
+\<gold:: śodhana>  
 mṛttikāmātuluṅgāmlaiḥ pañcavāsarabhāvitā /  
-sabhasmalavaṇaṃ hema śodhayet puṭapākataḥ // Rmañj_5.4 //
+sabhasmalavaṇaṃ hema śodhayet puṭapākataḥ // 5.4 //
 
-<svarṇabhasma>  
+\<svarṇabhasma>  
 śuddhasūtasamaṃ hema khalve kuryācca golakam /  
-adhordhvaṃ gandhakaṃ dattvā sarvaṃ tulyaṃ nirudhya ca // Rmañj_5.5 //
+adhordhvaṃ gandhakaṃ dattvā sarvaṃ tulyaṃ nirudhya ca // 5.5 //
 
 triṃśadvanopalairdeyaṃ puṭānyevaṃ caturdaśa /  
-nirutthaṃ jāyate bhasma gandho deyaḥ punaḥ punaḥ // Rmañj_5.6 //
+nirutthaṃ jāyate bhasma gandho deyaḥ punaḥ punaḥ // 5.6 //
 
-<svarṇabhasma>  
+\<svarṇabhasma>  
 kṛtvā kaṇṭakavedhyāni svarṇapatrāṇi lepayet /  
-luṅgāmbubhasmasūtena mriyate daśabhiḥ puṭaiḥ // Rmañj_5.7 //
+luṅgāmbubhasmasūtena mriyate daśabhiḥ puṭaiḥ // 5.7 //
 
-<svarṇabhasma>  
+\<svarṇabhasma>  
 rasasya bhasmanā vātha rasairvā lepayeddalam /  
-hiṅguhiṅgulasindūraiḥ śilāsāmyena lepayet // Rmañj_5.8 //
+hiṅguhiṅgulasindūraiḥ śilāsāmyena lepayet // 5.8 //
 
 saṃmardya kāñcanadrāvairdinaṃ kṛtvātha golakam /  
-taṃ bhāṇḍasya tale dhṛtvā bhasmanā pūrayeddṛḍham // Rmañj_5.9 //
+taṃ bhāṇḍasya tale dhṛtvā bhasmanā pūrayeddṛḍham // 5.9 //
 
 agniṃ prajvālayedgāḍhaṃ dviniśaṃ svāṅgaśītalam /  
-uddhṛtya sāvaśeṣaṃ ca punardeyaṃ puṭatrayam // Rmañj_5.10 //
+uddhṛtya sāvaśeṣaṃ ca punardeyaṃ puṭatrayam // 5.10 //
 
 anena vidhinā svarṇaṃ nirutthaṃ jāyate'mitam /  
-etadrasāyanaṃ balyaṃ vṛṣyaṃ śītaṃ kṣayādihṛt // Rmañj_5.11 //
+etadrasāyanaṃ balyaṃ vṛṣyaṃ śītaṃ kṣayādihṛt // 5.11 //
 
-<svarṇabhasma>  
+\<svarṇabhasma>  
 galitasya suvarṇasya ṣoḍaśāṃśena sīsakam /  
-yojayitvā samuddhṛtya nimbunīreṇa mardayet // Rmañj_5.12 //
+yojayitvā samuddhṛtya nimbunīreṇa mardayet // 5.12 //
 
 tadgolakasamaṃ gandhaṃ cūrṇaṃ dadyādadhopari /  
-śarāvasampuṭe dhṛtvā puṭedviṃśadvanopalaiḥ // Rmañj_5.13 //
+śarāvasampuṭe dhṛtvā puṭedviṃśadvanopalaiḥ // 5.13 //
 
 evaṃ munipuṭairhema notthānaṃ labhate punaḥ /  
-<svarṇabhasma>  
-mākṣikaṃ nāgacūrṇaṃ ca piṣṭamarkarase punaḥ // Rmañj_5.14 //
+\<svarṇabhasma>  
+mākṣikaṃ nāgacūrṇaṃ ca piṣṭamarkarase punaḥ // 5.14 //
 
 hemapatraṃ ca tenaiva mriyate kṣaṇamātrataḥ /  
-<gold:: med. properties>  
-kaṣāyatiktamadhuraṃ suvarṇaṃ guru lekhanam // Rmañj_5.15 //
+\<gold:: med. properties>  
+kaṣāyatiktamadhuraṃ suvarṇaṃ guru lekhanam // 5.15 //
 
 vṛṣyaṃ rasāyanaṃ balyaṃ cakṣuṣyaṃ kāntidaṃ śuci /  
-āyurmedovayaḥsthairyavāgviśuddhismṛtipradam // Rmañj_5.16 //
+āyurmedovayaḥsthairyavāgviśuddhismṛtipradam // 5.16 //
 
 kṣayonmādagadārtānāṃ śamanaṃ paramucyate /  
-<rajataśodhanam>  
-bhāgena kṣārarājena drāvitaṃ śuddhimicchatā // Rmañj_5.17 //
+\<rajataśodhanam>  
+bhāgena kṣārarājena drāvitaṃ śuddhimicchatā // 5.17 //
 
-<rajatabhasma>  
+\<rajatabhasma>  
 tārapatraṃ caturbhāgaṃ bhāgaikaṃ śuddhatālakam /  
-mardyaṃ jambīrajairdrāvaistārapatrāṇi lepayet // Rmañj_5.18 //
+mardyaṃ jambīrajairdrāvaistārapatrāṇi lepayet // 5.18 //
 
 ruddhvā tribhiḥ puṭaiḥ pācyaṃ pañcaviṃśadvanopalaiḥ /  
-mriyate nātra sandeho gandho deyaḥ punaḥ punaḥ // Rmañj_5.19 //
+mriyate nātra sandeho gandho deyaḥ punaḥ punaḥ // 5.19 //
 
-<rajatabhasma>  
+\<rajatabhasma>  
 svarṇamākṣikagandhasya samaṃ bhāgaṃ tu kārayet /  
-arkakṣīreṇa sampiṣṭaṃ tārapatraṃ pralipya ca // Rmañj_5.20 //
+arkakṣīreṇa sampiṣṭaṃ tārapatraṃ pralipya ca // 5.20 //
 
 puṭena jārayettāraṃ mṛtaṃ bhavati niścitam /  
-<silver:: māraṇa (3)>  
-vidhāya piṣṭiṃ sūtena rajatasyātha melayet // Rmañj_5.21 //
+\<silver:: māraṇa (3)>  
+vidhāya piṣṭiṃ sūtena rajatasyātha melayet // 5.21 //
 
 tālaṃ gandhaṃ samaṃ paścānmardayennimbukadravaiḥ /  
-dvitraiḥ puṭaiḥ bhavedbhasma yojyameva rasādiṣu // Rmañj_5.22 //
+dvitraiḥ puṭaiḥ bhavedbhasma yojyameva rasādiṣu // 5.22 //
 
-<silver:: med. properties>  
+\<silver:: med. properties>  
 śītaṃ kaṣāyaṃ madhuramamlaṃ vātaprakopajit /  
 dīpanaṃ balakṛt snigdhaṃ gāḍhājīrṇavināśanam /  
-āyuṣyaṃ dīrgharogaghnaṃ rajataṃ lekhanaṃ param // Rmañj_5.23 //
+āyuṣyaṃ dīrgharogaghnaṃ rajataṃ lekhanaṃ param // 5.23 //
 
-<tāmra>  
+\<tāmra>  
 na viṣaṃ viṣamityāhustāmraṃ tu viṣamucyate /  
-<copper:: 8 doṣas>  
-eko doṣo viṣe tāmre tvaṣṭau doṣāḥ prakīrtitāḥ // Rmañj_5.24 //
+\<copper:: 8 doṣas>  
+eko doṣo viṣe tāmre tvaṣṭau doṣāḥ prakīrtitāḥ // 5.24 //
 
 bhramo mūrcchā vidāhaśca svedakledanavāntayaḥ /  
-aruciścittasantāpa ete doṣā viṣopamāḥ // Rmañj_5.25 //
+aruciścittasantāpa ete doṣā viṣopamāḥ // 5.25 //
 
 tasmādviśuddhaṃ saṃgrāhyaṃ tāmraṃ rogapraśāntaye /  
-<copper:: śodhana>  
-lavaṇair vajradugdhena tāmrapatraṃ vilepayet // Rmañj_5.26 //
+\<copper:: śodhana>  
+lavaṇair vajradugdhena tāmrapatraṃ vilepayet // 5.26 //
 
 agnau saṃtāpya nirguṇḍīrasaiḥ siktaṃ ca saptadhā /  
-snuhyarkasvarase'pyevaṃ śulbaśuddhirbhaviṣyati // Rmañj_5.27 //
+snuhyarkasvarase'pyevaṃ śulbaśuddhirbhaviṣyati // 5.27 //
 
-<copper:: śodhana>  
+\<copper:: śodhana>  
 gomūtreṇa pacedyāmaṃ tāmrapatraṃ dṛḍhāgninā /  
-śudhyate nātra sandeho māraṇaṃ vāpyathocyate // Rmañj_5.28 //
+śudhyate nātra sandeho māraṇaṃ vāpyathocyate // 5.28 //
 
-<tāmrabhasma>  
+\<tāmrabhasma>  
 sūtamekaṃ dvidhā gandhaṃ yāmaṃ kanyāṃ vimardayet /  
-dvayostulyaṃ tāmrapatraṃ sthālyā garbhaṃ nirodhayet // Rmañj_5.29 //
+dvayostulyaṃ tāmrapatraṃ sthālyā garbhaṃ nirodhayet // 5.29 //
 
 samyaṅ mṛllavaṇaiḥ sārddhaṃ pārśve bhasma nidhāya ca /  
-caturyāmaṃ paceccullyāṃ pātrapṛṣṭhe sagomaye // Rmañj_5.30 //
+caturyāmaṃ paceccullyāṃ pātrapṛṣṭhe sagomaye // 5.30 //
 
 jalaṃ punaḥ punardeyaṃ svāṅgaśītaṃ vicūrṇayet /  
-mriyate nātra sandehaḥ sarvayogeṣu yojayet // Rmañj_5.31 //
+mriyate nātra sandehaḥ sarvayogeṣu yojayet // 5.31 //
 
-<tāmrabhasma>  
+\<tāmrabhasma>  
 caturthāṃśena sūtena tāmrapatrāṇi lepayet /  
-amlapiṣṭaṃ dviguṇitamadhordhvaṃ dāpayed balim // Rmañj_5.32 //
+amlapiṣṭaṃ dviguṇitamadhordhvaṃ dāpayed balim // 5.32 //
 
 cāṅgerīkalkagarbhe tadbhāṇḍe yāmaṃ paceddṛḍham /  
-bhasmībhūtaṃ tāmrapatraṃ sarvayogeṣu yojayet // Rmañj_5.33 //
+bhasmībhūtaṃ tāmrapatraṃ sarvayogeṣu yojayet // 5.33 //
 
-<tāmrabhasma>  
+\<tāmrabhasma>  
 jambīrarasasampiṣṭaṃ rasagandhakalepitam /  
-śulbapatraṃ śarāvasthaṃ tripuṭairyāti pañcatām // Rmañj_5.34 //
+śulbapatraṃ śarāvasthaṃ tripuṭairyāti pañcatām // 5.34 //
 
-<tāmrabhasmaguṇāḥ>
-
-tāmraṃ tiktāmlamadhuraṃ kaṣāyaṃ śītalaṃ param // Rmañj_5.35 //
+\<tāmrabhasmaguṇāḥ> tāmraṃ tiktāmlamadhuraṃ kaṣāyaṃ śītalaṃ param // 5.35 //
 
 kaphapittakṣayaṃ dhātukuṣṭhaghnaṃ ca rasāyanam /  
-nāśayecchūlam arśāṃsi vṛkṣamindrāśaniryathā // Rmañj_5.36 //
+nāśayecchūlam arśāṃsi vṛkṣamindrāśaniryathā // 5.36 //
 
-<rājarīti-, ghoṣaśodhana, -māraṇa>  
+\<rājarīti-, ghoṣaśodhana, -māraṇa>  
 rājarītistathā ghoṣaṃ tāmravanmārayet pṛthak /  
-tāmravacchodhanaṃ teṣāṃ tāmravad guṇakārakam // Rmañj_5.37 //
+tāmravacchodhanaṃ teṣāṃ tāmravad guṇakārakam // 5.37 //
 
-<nāgavaṅgaśodhanam>  
+\<nāgavaṅgaśodhanam>  
 nāgavaṅgau ca galitau ravidugdhena secayet /  
-trivāraṃ śuddhimāyāti sacchidre haṇḍikāntare // Rmañj_5.38 //
+trivāraṃ śuddhimāyāti sacchidre haṇḍikāntare // 5.38 //
 
-<lead:: māraṇa (1)>  
+\<lead:: māraṇa (1)>  
 tribhiḥ kumbhapuṭairnāgo vāsāsvarasamarditaḥ /  
-sā śilā bhasmatāmeti tadrajaḥ sarvamehahṛt // Rmañj_5.39 //
+sā śilā bhasmatāmeti tadrajaḥ sarvamehahṛt // 5.39 //
 
-<nāgabhasma>  
+\<nāgabhasma>  
 bhūbhujaṅgam agastiṃ ca piṣṭvā pātraṃ vilepayet /  
-tadrasaṃ vidrute nāge vāsāpāmārgasambhavam // Rmañj_5.40 //
+tadrasaṃ vidrute nāge vāsāpāmārgasambhavam // 5.40 //
 
 kṣāraṃ vimiśrayettatra caturthāṃśaṃ gurūktitaḥ /  
-praharaṃ pācayeccullyāṃ vāsādarvyā ca ghaṭṭitā // Rmañj_5.41 //
+praharaṃ pācayeccullyāṃ vāsādarvyā ca ghaṭṭitā // 5.41 //
 
 tata uddhṛtya taccūrṇaṃ vāsānīre vimardayet /  
-puṭet punaḥ samuddhṛtya tenaiva parimardayet // Rmañj_5.42 //
+puṭet punaḥ samuddhṛtya tenaiva parimardayet // 5.42 //
 
 evaṃ sapta puṭaṃ nāgaṃ sindūraṃ jāyate dhruvam /  
-<nāgabhasmaguṇāḥ>  
-tārastho rañjano nāgo vātapittakaphāpahaḥ // Rmañj_5.43 //
+\<nāgabhasmaguṇāḥ>  
+tārastho rañjano nāgo vātapittakaphāpahaḥ // 5.43 //
 
 grahaṇīkuṣṭhamehārśaḥprāṇaśoṣaviṣāpahaḥ /  
-<tin:: māraṇa (1)>  
-ābhīraṃ śodhayedādau drāvayeddhaṇḍikāntare // Rmañj_5.44 //
+\<tin:: māraṇa (1)>  
+ābhīraṃ śodhayedādau drāvayeddhaṇḍikāntare // 5.44 //
 
 apāmārgacaturthāṃśaṃ cūrṇitaṃ melayettataḥ /  
-sthūlāgrayā lohadarvyā śanaistad avacālayet // Rmañj_5.45 //
+sthūlāgrayā lohadarvyā śanaistad avacālayet // 5.45 //
 
 yāvadbhasmatvamāyāti tāvanmardyaṃ ca pūrvavat /  
-tata ekīkṛtaṃ sarvaṃ bhavedaṅgāravarṇakam // Rmañj_5.46 //
+tata ekīkṛtaṃ sarvaṃ bhavedaṅgāravarṇakam // 5.46 //
 
 nūtanena śarāveṇa rodhayedantare bhiṣak /  
-paścāttīvrāgninā pakvaṃ vaṅgabhasma bhaveddhruvam // Rmañj_5.47 //
+paścāttīvrāgninā pakvaṃ vaṅgabhasma bhaveddhruvam // 5.47 //
 
-<tin:: māraṇa (2)>  
+\<tin:: māraṇa (2)>  
 vaṅgaṃ satālamarkasya piṣṭvā dugdhena taṃ puṭet /  
-śuṣkāśvatthabhavairvalkaiḥ saptadhā bhasmatāṃ vrajet // Rmañj_5.48 //
+śuṣkāśvatthabhavairvalkaiḥ saptadhā bhasmatāṃ vrajet // 5.48 //
 
-<vaṅgabhasmaguṇāḥ>  
+\<vaṅgabhasmaguṇāḥ>  
 vaṅgaṃ tiktoṣṇakaṃ rūkṣamīṣadvātaprakopanam /  
-mehaśleṣmāmayaghnaṃ ca kṛmighnaṃ mohanāśanam // Rmañj_5.49 //
+mehaśleṣmāmayaghnaṃ ca kṛmighnaṃ mohanāśanam // 5.49 //
 
-<iron:: śodhana:: adri>  
+\<iron:: śodhana:: adri>  
 triphalādaṣṭaguṇe toye triphalā ṣoḍaśaṃ palam /  
-tatkvāthe pādaśeṣe tu lohasya palapañcakam // Rmañj_5.50 //
+tatkvāthe pādaśeṣe tu lohasya palapañcakam // 5.50 //
 
 kṛtvā patrāṇi taptāni saptavāraṃ niṣecayet /  
-evaṃ pralīyate doṣo girijo lohasambhavaḥ // Rmañj_5.51 //
+evaṃ pralīyate doṣo girijo lohasambhavaḥ // 5.51 //
 
-<lohabhasma>  
+\<lohabhasma>  
 śuddhasya sūtarājasya bhāgo bhāgadvayaṃ baleḥ /  
-dvayoḥ samaṃ sāracūrṇaṃ mardayet kanyakāmbunā // Rmañj_5.52 //
+dvayoḥ samaṃ sāracūrṇaṃ mardayet kanyakāmbunā // 5.52 //
 
 yāmadvayaṃ tato golaṃ sthāpayettāmrabhājane /  
-ācchādyairaṇḍajaiḥ patrairuṣṇo yāmadvayaṃ bhavet // Rmañj_5.53 //
+ācchādyairaṇḍajaiḥ patrairuṣṇo yāmadvayaṃ bhavet // 5.53 //
 
 tridinaṃ dhānyarāśisthaṃ taṃ tato mardayed dṛḍham /  
-rajastadvastragalitaṃ nīre tarati haṃsavat // Rmañj_5.54 //
+rajastadvastragalitaṃ nīre tarati haṃsavat // 5.54 //
 
 tīkṣṇaṃ muṇḍaṃ kāntalohaṃ nirutthaṃ jāyate mṛtam /  
-triphalāmadhusaṃyuktam etatsevyaṃ rasāyanam // Rmañj_5.55 //
+triphalāmadhusaṃyuktam etatsevyaṃ rasāyanam // 5.55 //
 
-<lohabhasma>  
+\<lohabhasma>  
 dvādaśāṃśena daradaṃ tīkṣṇacūrṇasya melayet /  
 kanyānīreṇa saṃmardya yāmayugmaṃ tu tatpuṭet /  
-puṭedevaṃ lohacūrṇaṃ saptadhā maraṇaṃ vrajet // Rmañj_5.56 //
+puṭedevaṃ lohacūrṇaṃ saptadhā maraṇaṃ vrajet // 5.56 //
 
-<lohabhasma>  
+\<lohabhasma>  
 kākodumbarikānīre lohapatrāṇi secayet /  
-taptataptāni ṣaḍvāraṃ kuṭṭayettad udūkhale // Rmañj_5.57 //
+taptataptāni ṣaḍvāraṃ kuṭṭayettad udūkhale // 5.57 //
 
 tatpañcamāṃśaṃ daradaṃ kṣiptvā sarvaṃ vimardayet /  
-kumārīnīratas tīkṣṇaṃ puṭe gajapuṭe tathā // Rmañj_5.58 //
+kumārīnīratas tīkṣṇaṃ puṭe gajapuṭe tathā // 5.58 //
 
 trivāraṃ triphalākvāthaistatsaṃkhyākairatandritaḥ /  
-evaṃ caturdaśapuṭairlohaṃ vāritaraṃ bhavet // Rmañj_5.59 //
+evaṃ caturdaśapuṭairlohaṃ vāritaraṃ bhavet // 5.59 //
 
-<lohabhasma>  
+\<lohabhasma>  
 tindūphalasya majjāyāṃ khaḍgaṃ liptvātape khare /  
-dhārayet kāṃsyapātreṇa dinaikena puṭatyalam // Rmañj_5.60 //
+dhārayet kāṃsyapātreṇa dinaikena puṭatyalam // 5.60 //
 
 lepaṃ punaḥ punaḥ kuryād dinānte tatprapeṣayet /  
-triphalākvāthasaṃyuktaṃ dinaikena mṛtirbhavet // Rmañj_5.61 //
+triphalākvāthasaṃyuktaṃ dinaikena mṛtirbhavet // 5.61 //
 
-<lohabhasma>  
+\<lohabhasma>  
 lohaṃ patramatīva taptamasakṛtkvāthe kṣipettraiphale cūrṇībhūtamato bhavet triphalaje kvāthe pacet gojale /  
-matsyākṣītriphalārasena puṭayedyāvannirutthaṃ bhavet paścādājyamadhuplutaṃ supuṭitaṃ bhasma bhaved āyasam // Rmañj_5.62 //
+matsyākṣītriphalārasena puṭayedyāvannirutthaṃ bhavet paścādājyamadhuplutaṃ supuṭitaṃ bhasma bhaved āyasam // 5.62 //
 
-<iron:: checking the vāritara state>  
+\<iron:: checking the vāritara state>  
 sarvametanmṛtaṃ lohaṃ dhmātavyaṃ mṛtapañcake /  
-yadyeva syānnirutthānaṃ satyaṃ vāritaraṃ bhavet // Rmañj_5.63 //
+yadyeva syānnirutthānaṃ satyaṃ vāritaraṃ bhavet // 5.63 //
 
-<lohanirutthabhasma>  
+\<lohanirutthabhasma>  
 gandhakaṃ tutthakaṃ lohaṃ tulyaṃ khalve vimardayet /  
 dinaikaṃ kanyakādrāvai ruddhvā gajapuṭe pacet /  
-ityevaṃ sarvalohānāṃ kartavyetthaṃ nirutthitiḥ // Rmañj_5.64 //
+ityevaṃ sarvalohānāṃ kartavyetthaṃ nirutthitiḥ // 5.64 //
 
-<lohabhasmaguṇāḥ>  
+\<lohabhasmaguṇāḥ>  
 kṛṣṇāyaso'tha śūlārśaḥkuṣṭhapāṇḍutvamehanut /  
-vayaḥsthaṃ guru cakṣuṣyaṃ saraṃ medogadāpaham // Rmañj_5.65 //
+vayaḥsthaṃ guru cakṣuṣyaṃ saraṃ medogadāpaham // 5.65 //
 
 āyuḥpradātā balavīryakartā rogasya hartā madanasya kartā /  
-ayaḥsamānaṃ nahi kiṃcid anyad rasāyanaṃ śreṣṭhatamaṃ hi janto // Rmañj_5.66 //
+ayaḥsamānaṃ nahi kiṃcid anyad rasāyanaṃ śreṣṭhatamaṃ hi janto // 5.66 //
 
 kūṣmāṇḍaṃ tilatailaṃ ca māṣānnaṃ rājakaṃ tathā /  
-madyamamlarasaṃ caiva tyajellohasya sevakaḥ // Rmañj_5.67 //
+madyamamlarasaṃ caiva tyajellohasya sevakaḥ // 5.67 //
 
-<muṇḍa>  
+\<muṇḍa>  
 ye guṇā mārite muṇḍe te guṇā muṇḍakiṭṭake /  
-tasmāt sarvatra maṇḍūraṃ rogaśāntyai niyojayet // Rmañj_5.68 //
+tasmāt sarvatra maṇḍūraṃ rogaśāntyai niyojayet // 5.68 //
 
 śatotthamuttamaṃ kiṭṭaṃ madhyamāśītivārṣikam /  
-adhamaṃ ṣaṣṭivarṣīyaṃ tato hīnaṃ viṣopamam // Rmañj_5.69 //
+adhamaṃ ṣaṣṭivarṣīyaṃ tato hīnaṃ viṣopamam // 5.69 //
 
 dagdhākṣakāṣṭhair malam āyasaṃ tu gomūtranirvāpitamaṣṭavārān /  
-vicūrṇya līḍhaṃ madhunācireṇa nṛṇāṃ kṣayaṃ pāṇḍugadaṃ nihanti // Rmañj_5.70 //
+vicūrṇya līḍhaṃ madhunācireṇa nṛṇāṃ kṣayaṃ pāṇḍugadaṃ nihanti // 5.70 //
 
 kiṭṭāddaśaguṇaṃ muṇḍaṃ muṇḍāttīkṣṇaṃ śatādhikam /  
-tīkṣṇāllakṣaguṇaṃ kāntaṃ bhakṣaṇāt kurute guṇam // Rmañj_5.71 //
+tīkṣṇāllakṣaguṇaṃ kāntaṃ bhakṣaṇāt kurute guṇam // 5.71 //
 
 Rmañj, 6  
 kṣīrābdherutthitaṃ devaṃ pītavastraṃ caturbhujam /  
-vande dhanvantariṃ nityaṃ nānāgadaniṣūdanam // Rmañj_6.1 //
+vande dhanvantariṃ nityaṃ nānāgadaniṣūdanam // 6.1 //
 
 yathā gurumukhaṃ śrutvā sānubhūtaṃ ca tadrasam /  
-sa rasaḥ procyate hyatra vyādhināśanahetave // Rmañj_6.2 //
+sa rasaḥ procyate hyatra vyādhināśanahetave // 6.2 //
 
 muktvaikaṃ rasavaidyaṃ ca lābhapūjāyaśasvinam /  
-tṛṇakāṣṭhauṣadhair vaidyaḥ ko labheta varāṭikām // Rmañj_6.3 //
+tṛṇakāṣṭhauṣadhair vaidyaḥ ko labheta varāṭikām // 6.3 //
 
 yasya rogasya yo yogo munibhiḥ parikīrtitaḥ /  
-tattadyogasamāyuktaṃ bhiṣak sūtaṃ prayojayet // Rmañj_6.4 //
+tattadyogasamāyuktaṃ bhiṣak sūtaṃ prayojayet // 6.4 //
 
 mātrādhikaṃ na seveta rasaṃ vā viṣam auṣadham /  
-tryādhibaddhaṃ ca koṣṭhaṃ ca vīkṣya mātrāṃ prayojayet // Rmañj_6.5 //
+tryādhibaddhaṃ ca koṣṭhaṃ ca vīkṣya mātrāṃ prayojayet // 6.5 //
 
-<ratnagarbhapaṭolī>  
+\<ratnagarbhapaṭolī>  
 rasaṃ vajraṃ hema tāraṃ nāgaṃ lohaṃ ca tāmrakam /  
-tulyāṃśamārite yojyaṃ muktāmākṣikavidrumam // Rmañj_6.6 //
+tulyāṃśamārite yojyaṃ muktāmākṣikavidrumam // 6.6 //
 
 śaṃkhaṃ ca tulyatulyāṃśaṃ saptāhaṃ citrakadravaiḥ /  
-mardayitvā vicūrṇyātha tenāpūrya varāṭikām // Rmañj_6.7 //
+mardayitvā vicūrṇyātha tenāpūrya varāṭikām // 6.7 //
 
 ṭaṅkaṇaṃ ravidugdhena piṣṭvā mūṣāṃ ca bandhayet /  
-mṛdbhāṇḍe ca nirudhyātha samyaggajapuṭe pacet // Rmañj_6.8 //
+mṛdbhāṇḍe ca nirudhyātha samyaggajapuṭe pacet // 6.8 //
 
 svāṅgaśītaṃ samuddhṛtya sūkṣmacūrṇāni kārayet /  
-ādāya cūrṇayetsarvaṃ nirguṇḍyāḥ saptabhāvanāḥ // Rmañj_6.9 //
+ādāya cūrṇayetsarvaṃ nirguṇḍyāḥ saptabhāvanāḥ // 6.9 //
 
 ārdrakasya rasaiḥ sapta citrakasyaikaviṃśatiḥ /  
-dravairbhāvyaṃ tataḥ śoṣyaṃ deyaṃ guñjācatuṣṭayam // Rmañj_6.10 //
+dravairbhāvyaṃ tataḥ śoṣyaṃ deyaṃ guñjācatuṣṭayam // 6.10 //
 
 kṣayarogaṃ nihantyāśu sādhyāsādhyaṃ na saṃśayaḥ /  
-yojayet pippalīkṣaudraiḥ saghṛtairmaricena ca // Rmañj_6.11 //
+yojayet pippalīkṣaudraiḥ saghṛtairmaricena ca // 6.11 //
 
 mahārogāṣṭake kāse jvare śvāse'tisārake /  
-poṭalīratnagarbho'yaṃ yogavāheṣu yojayet // Rmañj_6.12 //
+poṭalīratnagarbho'yaṃ yogavāheṣu yojayet // 6.12 //
 
-<mṛgāṅkarasaḥ>  
+\<mṛgāṅkarasaḥ>  
 syādrasena samaṃ hema mauktikaṃ dviguṇaṃ bhavet /  
-gandhakaṃ ca samaṃ tena rasapādastu ṭaṃkaṇam // Rmañj_6.13 //
+gandhakaṃ ca samaṃ tena rasapādastu ṭaṃkaṇam // 6.13 //
 
 sarvaṃ tadgolakaṃ kṛtvā kāñjikenāvaśoṣayet /  
-bhāṇḍe lavaṇapūrṇe ca pacedyāmacatuṣṭayam // Rmañj_6.14 //
+bhāṇḍe lavaṇapūrṇe ca pacedyāmacatuṣṭayam // 6.14 //
 
 mṛgāṅkasaṃjñako jñeyo rājayoganikṛntanaḥ /  
-guñjācatuṣṭayaṃ cāsya maricairbhakṣayedbhiṣak // Rmañj_6.15 //
+guñjācatuṣṭayaṃ cāsya maricairbhakṣayedbhiṣak // 6.15 //
 
 pippalīdaśakairvāpi madhunā lehayed budhaḥ /  
-pathyaṃ sulaghumāṃsena prāyeṇāsya prayojayet // Rmañj_6.16 //
+pathyaṃ sulaghumāṃsena prāyeṇāsya prayojayet // 6.16 //
 
 dadhyājyagavyaṃ takraṃ vā kṣīraṃ vājaṃ prayojayet /  
-vyañjanair mṛtapakvaiśca nātikṣārair ahiṅgukaiḥ // Rmañj_6.17 //
+vyañjanair mṛtapakvaiśca nātikṣārair ahiṅgukaiḥ // 6.17 //
 
 elājambīramaricaiḥ saṃskṛtairavidāhibhiḥ /  
-vṛntākatailabilvāni kāravellaṃ ca varjayet // Rmañj_6.18 //
+vṛntākatailabilvāni kāravellaṃ ca varjayet // 6.18 //
 
 striyaṃ parihared dūrāt kopaṃ cāpi parityajet /  
-vallī tumbarikānāma tanmūlaṃ kvāthayetpalam // Rmañj_6.19 //
+vallī tumbarikānāma tanmūlaṃ kvāthayetpalam // 6.19 //
 
 kaṭukatrayasaṃyuktaṃ pāyayetkāsaśāntaye /  
-triśūlī yā samākhyātā tanmūlaṃ kvāthayed valam // Rmañj_6.20 //
+triśūlī yā samākhyātā tanmūlaṃ kvāthayed valam // 6.20 //
 
 īṣaddhiṅgusamāyuktaṃ kākiṇī citrakaṃ vacā /  
-bhakṣayetpathyabhojyaṃ ca sarvarogapraśāntaye // Rmañj_6.21 //
+bhakṣayetpathyabhojyaṃ ca sarvarogapraśāntaye // 6.21 //
 
 markaṭīpatracūrṇasya guṭikāṃ madhunā kṛtām /  
-dhārayet satataṃ vaktre kāsaviṣṭambhanāśinīm // Rmañj_6.22 //
+dhārayet satataṃ vaktre kāsaviṣṭambhanāśinīm // 6.22 //
 
 chāgamāṃsaṃ payaśchāgaṃ chāgaṃ sarpiḥ sanāgaram /  
-chāgopasevāsahanaṃ chāgamadhye tu yakṣmanut // Rmañj_6.23 //
+chāgopasevāsahanaṃ chāgamadhye tu yakṣmanut // 6.23 //
 
 malāyattaṃ balaṃ puṃsāṃ śukrāyattaṃ ca jīvitam /  
-ato viśeṣato rakṣedyakṣmiṇo malaretasī // Rmañj_6.24 //
+ato viśeṣato rakṣedyakṣmiṇo malaretasī // 6.24 //
 
-<lokanātharasaḥ>  
+\<lokanātharasaḥ>  
 palaṃ kapardacūrṇasya palaṃ pāradagandhayoḥ /  
-māṣo'pi ṭaṃkaṇasyaiko jambīreṇa vimardayet // Rmañj_6.25 //
+māṣo'pi ṭaṃkaṇasyaiko jambīreṇa vimardayet // 6.25 //
 
 puṭellokeśvaro nāma lokanātho'yamuttamaḥ /  
-jayetkuṣṭhaṃ raktapittamanyarogaṃ kṣayaṃ nayet // Rmañj_6.26 //
+jayetkuṣṭhaṃ raktapittamanyarogaṃ kṣayaṃ nayet // 6.26 //
 
 puṣṭavīryapradātā ca kāntilāvaṇyadaḥ paraḥ /  
-ko'sti lokeśvarād anyo nṛṇāṃ śambhumukhodgatāt // Rmañj_6.27 //
+ko'sti lokeśvarād anyo nṛṇāṃ śambhumukhodgatāt // 6.27 //
 
-<lokeśvarapaṭolīrasaḥ>  
+\<lokeśvarapaṭolīrasaḥ>  
 rasasya bhasmanā hema pādāṃśena prakalpayet /  
-dviguṇaṃ gandhakaṃ dattvā mardayeccitrakāmbunā // Rmañj_6.28 //
+dviguṇaṃ gandhakaṃ dattvā mardayeccitrakāmbunā // 6.28 //
 
 varāṭakāṃśca sampūrya ṭaṅkaṇena nirudhya ca /  
-bhāṇḍe cūrṇaṃ pratilikhetkṣiptvā rundhīta mṛnmaye // Rmañj_6.29 //
+bhāṇḍe cūrṇaṃ pratilikhetkṣiptvā rundhīta mṛnmaye // 6.29 //
 
 śoṣayitvā puṭedgarbhe vahniṃ dattvā parāhnike /  
-svāṃgaśītaṃ samuddhṛtya cūrṇayitvātha vinyaset // Rmañj_6.30 //
+svāṃgaśītaṃ samuddhṛtya cūrṇayitvātha vinyaset // 6.30 //
 
 eṣa lokeśvaro nāma vīryapuṣṭivivarddhanaḥ /  
-guñjācatuṣṭayaṃ cāsya pippalīmadhusaṃyutam // Rmañj_6.31 //
+guñjācatuṣṭayaṃ cāsya pippalīmadhusaṃyutam // 6.31 //
 
 khādayetparayā bhaktyā lokeśaḥ sarvasiddhidaḥ /  
-aṅgakārśye'gnimāndye ca kāsapitte rasastvayam // Rmañj_6.32 //
+aṅgakārśye'gnimāndye ca kāsapitte rasastvayam // 6.32 //
 
 maricairghṛtasaṃyuktaiḥ pradātavyo dinatrayam /  
-lavaṇaṃ varjayettatra śayītottānapādataḥ // Rmañj_6.33 //
+lavaṇaṃ varjayettatra śayītottānapādataḥ // 6.33 //
 
 ekaviṃśaddinaṃ yāvanmaricaṃ saghṛtaṃ pibet /  
-pathyaṃ mṛgāṅkavaddeyaṃ śayītottānapādataḥ // Rmañj_6.34 //
+pathyaṃ mṛgāṅkavaddeyaṃ śayītottānapādataḥ // 6.34 //
 
 ye śuṣkā viṣamānilaiḥ kṣayarujā vyāptāśca ye kuṣṭhino ye pāṇḍutvahatāḥ kuvaidyavidhinā ye śoṣiṇo durbhagāḥ /  
-ye taptā vividhair jvarair bhramamadonmādaiḥ pramādaṃ gatāste sarve vigatāmayā hatarujaḥ syuḥ poṭalīsevayā // Rmañj_6.35 //
+ye taptā vividhair jvarair bhramamadonmādaiḥ pramādaṃ gatāste sarve vigatāmayā hatarujaḥ syuḥ poṭalīsevayā // 6.35 //
 
-<rājamṛgāṅkarasaḥ>  
+\<rājamṛgāṅkarasaḥ>  
 rasabhasma trayo bhāgā bhāgaikaṃ hemabhasmakam /  
-mṛtatāmrasya bhāgaikaṃ śilāgandhakatālakam // Rmañj_6.36 //
+mṛtatāmrasya bhāgaikaṃ śilāgandhakatālakam // 6.36 //
 
 pratibhāgadvayaṃ śuddhamekīkṛtya vicūrṇayet /  
-varāṭīḥ pūrayettena hyajākṣīreṇa ṭaṃkaṇam // Rmañj_6.37 //
+varāṭīḥ pūrayettena hyajākṣīreṇa ṭaṃkaṇam // 6.37 //
 
 piṣṭvā tena mukhaṃ ruddhvā mṛdbhāṇḍe ca nirodhayet /  
-śuṣkaṃ gajapuṭe pācyaṃ cūrṇayetsvāṅgaśītalam // Rmañj_6.38 //
+śuṣkaṃ gajapuṭe pācyaṃ cūrṇayetsvāṅgaśītalam // 6.38 //
 
 raso rājamṛgāṅko'yaṃ caturguñjaḥ kaphāpahaḥ /  
 daśabhiḥ pippalīkṣaudrairmaricaikonaviṃśatiḥ /  
-saghṛtairdāpayetkvāthaṃ vātaśleṣmodbhave kṣaye // Rmañj_6.39 //
+saghṛtairdāpayetkvāthaṃ vātaśleṣmodbhave kṣaye // 6.39 //
 
-<ratnagirirasaḥ>  
+\<ratnagirirasaḥ>  
 śuddhaṃ sūtaṃ samaṃ gandhaṃ mṛtaṃ svarṇābhratāmrakam /  
-pratyekaṃ sūtatulyaṃ syātsūtārddhaṃ mṛtalohakam // Rmañj_6.40 //
+pratyekaṃ sūtatulyaṃ syātsūtārddhaṃ mṛtalohakam // 6.40 //
 
 lohārddhaṃ mṛtavaikrāntaṃ mardayedbhṛṅgajairdravaiḥ /  
-parpaṭīrasavatpācyaṃ cūrṇitaṃ bhāvayetpṛthak // Rmañj_6.41 //
+parpaṭīrasavatpācyaṃ cūrṇitaṃ bhāvayetpṛthak // 6.41 //
 
 śigruvāsakanirguṇḍīvacāsomāgnibhṛṅgajaiḥ /  
-kṣudrāmṛtājayantībhir munibrāhmīsutiktakaiḥ // Rmañj_6.42 //
+kṣudrāmṛtājayantībhir munibrāhmīsutiktakaiḥ // 6.42 //
 
 kanyādrāvaiśca saṃbhāvya pratidrāvaistridhā tridhā /  
-ruddhvā laghupuṭe pācyaṃ bhūdhare taṃ samuddharet // Rmañj_6.43 //
+ruddhvā laghupuṭe pācyaṃ bhūdhare taṃ samuddharet // 6.43 //
 
-imaṃ navajvare dadyānmāṣamātraṃ rasasya tu // Rmañj_6.44 //
+imaṃ navajvare dadyānmāṣamātraṃ rasasya tu // 6.44 //
+
 kṛṣṇādhānyakasammiśraṃ muhūrtādvijvaro bhavet /  
-ayaṃ ratnagirirnāma raso yogasya vāhakaḥ // Rmañj_6.45 //
+ayaṃ ratnagirirnāma raso yogasya vāhakaḥ // 6.45 //
 
-<hiṅguleśvararasaḥ (?)>  
+\<hiṅguleśvararasaḥ (?)>  
 tulyāṃśaṃ cūrṇayet khalve pippalīṃ hiṅgulaṃ viṣam /  
-dviguṃjaṃ madhunā deyaṃ vātajvaranivṛttaye // Rmañj_6.46 //
+dviguṃjaṃ madhunā deyaṃ vātajvaranivṛttaye // 6.46 //
 
 <śītabhañjīrasaḥ>  
 pāradaṃ rasakaṃ tālaṃ tutthaṃ ṭaṅkaṇagandhakam /  
-sarvametatsamaṃ śuddhaṃ kāravellyā dravairdinam // Rmañj_6.47 //
+sarvametatsamaṃ śuddhaṃ kāravellyā dravairdinam // 6.47 //
 
 mardayettena kalkena tāmrapātrodaraṃ lipet /  
-aṅgulyardhapramāṇena pacettatsikatāhvaye // Rmañj_6.48 //
+aṅgulyardhapramāṇena pacettatsikatāhvaye // 6.48 //
 
 yantre yāvatsphuṭantyevaṃ vrīhayastasya pṛṣṭhataḥ /  
-tataḥ suśītalaṃ grāhyaṃ tāmrapātrodarādbhiṣak // Rmañj_6.49 //
+tataḥ suśītalaṃ grāhyaṃ tāmrapātrodarādbhiṣak // 6.49 //
 
 śītabhañjīraso nāma cūrṇayenmaricaiḥ samam /  
 māṣaikaṃ parṇakhaṇḍena bhakṣayennāśayejjvaram /  
-tridinair viṣamaṃ tīvramekadvitricaturthakam // Rmañj_6.50 //
+tridinair viṣamaṃ tīvramekadvitricaturthakam // 6.50 //
 
 <śītabhañjīrasaḥ>  
 rasahiṅgulagandhaṃ ca jaipālaṃ ca tribhiḥ samam /  
-dantīkvāthena saṃmardya raso jvaraharaḥ smṛtaḥ // Rmañj_6.51 //
+dantīkvāthena saṃmardya raso jvaraharaḥ smṛtaḥ // 6.51 //
 
 ārdrakasya rasenātha dāpayedraktikādvayam /  
-navajvaraṃ mahāghoraṃ nāśayedyāmamātrataḥ // Rmañj_6.52 //
+navajvaraṃ mahāghoraṃ nāśayedyāmamātrataḥ // 6.52 //
 
 śarkarā dadhibhaktaṃ ca pathyaṃ deyaṃ prayatnataḥ /  
 śītatoyaṃ pibeccānu ikṣumudgaraso hitaḥ /  
-śītabhañjīraso nāma sarvajvaravināśakaḥ // Rmañj_6.53 //
+śītabhañjīraso nāma sarvajvaravināśakaḥ // 6.53 //
 
 <śītārirasaḥ>  
 sūtakaṃ ṭaṅkaṇaṃ gandhaṃ śulbacūrṇaṃ samaṃ samam /  
-sūtāddviguṇitaṃ deyaṃ jaipālaṃ tuṣavarjitam // Rmañj_6.54 //
+sūtāddviguṇitaṃ deyaṃ jaipālaṃ tuṣavarjitam // 6.54 //
 
 saindhavaṃ maricaṃ ciñcātvagbhasmāpi ca śarkarāḥ /  
-pratyekaṃ sūtatulyaṃ syājjambīrair mardayed dinam // Rmañj_6.55 //
+pratyekaṃ sūtatulyaṃ syājjambīrair mardayed dinam // 6.55 //
 
 dviguñjaṃ taptatoyena vātaśleṣmajvarāpaham /  
-rasaḥ śītārināmāyaṃ śītajvaraharaḥ paraḥ // Rmañj_6.56 //
+rasaḥ śītārināmāyaṃ śītajvaraharaḥ paraḥ // 6.56 //
 
-<jvararājarasaḥ>
-
-bhāgaikaṃ rasarājasya bhāgasyārdhena mākṣikā // Rmañj_6.57 //
+\<jvararājarasaḥ> bhāgaikaṃ rasarājasya bhāgasyārdhena mākṣikā // 6.57 //
 
 bhāgadvayaṃ śilāyāśca gandhakasya trayo matāḥ /  
-tālakāṣṭādaśa bhāgāḥ śulbasya bhāgapañcakam // Rmañj_6.58 //
+tālakāṣṭādaśa bhāgāḥ śulbasya bhāgapañcakam // 6.58 //
 
 bhallātakatrayo bhāgāḥ sarvamekatra cūrṇayet /  
-vajrīkṣīraplutaṃ kṛtvā dṛḍhe mṛnmayabhājane // Rmañj_6.59 //
+vajrīkṣīraplutaṃ kṛtvā dṛḍhe mṛnmayabhājane // 6.59 //
 
 vidhāya sudṛḍhaṃ mudrāṃ pacedyāmacatuṣṭayam /  
-svāṅgaśītaṃ samuddhṛtya mardayetsudṛḍhaṃ punaḥ // Rmañj_6.60 //
+svāṅgaśītaṃ samuddhṛtya mardayetsudṛḍhaṃ punaḥ // 6.60 //
 
 guñjācatuṣṭayaṃ cāsya parṇakhaṇḍena dāpayet /  
-jvararājaḥ prasiddho'yamaṣṭajvaravināśakaḥ // Rmañj_6.61 //
+jvararājaḥ prasiddho'yamaṣṭajvaravināśakaḥ // 6.61 //
 
 prātaḥkāle prabhujyainaṃ pathyaṃ takraudanaṃ hitam /  
-bhāgena tutthasaṃyuktaṃ cāturthikanivāraṇam // Rmañj_6.62 //
+bhāgena tutthasaṃyuktaṃ cāturthikanivāraṇam // 6.62 //
 
-<mahājvarāṅkuśarasaḥ>  
+\<mahājvarāṅkuśarasaḥ>  
 sūtaṃ gandhaṃ viṣaṃ tulyaṃ dhūrtabījaṃ tribhiḥ samam /  
-taccūrṇāddviguṇaṃ vyoṣacūrṇaṃ guñjādvayaṃ hitam // Rmañj_6.63 //
+taccūrṇāddviguṇaṃ vyoṣacūrṇaṃ guñjādvayaṃ hitam // 6.63 //
 
 jambīrakasya majjābhirārdrakasya rasairyutaḥ /  
-mahājvarāṅkuśo nāma jvarāṣṭakanikṛntanaḥ // Rmañj_6.64 //
+mahājvarāṅkuśo nāma jvarāṣṭakanikṛntanaḥ // 6.64 //
 
 aikāhikaṃ dvyāhikaṃ ca tryāhikaṃ ca caturthakam /  
-viṣamaṃ ca tridoṣotthaṃ hanti sarvaṃ na saṃśayaḥ // Rmañj_6.65 //
+viṣamaṃ ca tridoṣotthaṃ hanti sarvaṃ na saṃśayaḥ // 6.65 //
 
 vyāyāmaṃ ca vyavāyaṃ ca snānaṃ caṅkramaṇaṃ tathā /  
-jvaramukto na seveta yāvanno balavānbhavet // Rmañj_6.66 //
+jvaramukto na seveta yāvanno balavānbhavet // 6.66 //
 
-<prāṇeśvararasaḥ>
-
-śuddhasūtaṃ tathā gandhaṃ mṛtābhraṃ viṣasaṃyutam // Rmañj_6.67 //
+\<prāṇeśvararasaḥ> śuddhasūtaṃ tathā gandhaṃ mṛtābhraṃ viṣasaṃyutam // 6.67 //
 
 samaṃ tanmardayettālamūlīnīrais tryahaṃ budhaḥ /  
-pūrayetkupikāṃ tena mudrayitvā viśoṣayet // Rmañj_6.68 //
+pūrayetkupikāṃ tena mudrayitvā viśoṣayet // 6.68 //
 
 saptabhirmṛttikāvastrairveṣṭayitvātha śoṣayet /  
-puṭet kumbhapramāṇena svāṅgaśītaṃ samuddharet // Rmañj_6.69 //
+puṭet kumbhapramāṇena svāṅgaśītaṃ samuddharet // 6.69 //
 
 gṛhītvā kupikāmadhyānmardayecca dinaṃ tataḥ /  
-ajājīcitrakaṃ hiṅgu svarjikā ṭaṅkaṇaṃ ca yat // Rmañj_6.70 //
+ajājīcitrakaṃ hiṅgu svarjikā ṭaṅkaṇaṃ ca yat // 6.70 //
 
 gugguluḥ pañcalavaṇaṃ yavakṣāro yavānikā /  
-maricaṃ pippalī caiva pratyekaṃ ca samānataḥ // Rmañj_6.71 //
+maricaṃ pippalī caiva pratyekaṃ ca samānataḥ // 6.71 //
 
 eṣāṃ kaṣāyeṇa punarbhāvayetsaptadhātape /  
-nāgavallīdalayutaḥ pañcaguñjo raseśvaraḥ // Rmañj_6.72 //
+nāgavallīdalayutaḥ pañcaguñjo raseśvaraḥ // 6.72 //
 
 dadyānnavajvare tīvre soṣṇaṃ vāri pibedanu /  
-prāṇeśvaro raso nāma sannipātaprakopanut // Rmañj_6.73 //
+prāṇeśvaro raso nāma sannipātaprakopanut // 6.73 //
 
 śītajvare dāhapūrve gulme śūle tridoṣaje /  
-vāñchitaṃ bhojanaṃ dadyāt kuryāccandanalepanam // Rmañj_6.74 //
+vāñchitaṃ bhojanaṃ dadyāt kuryāccandanalepanam // 6.74 //
 
 tāpodrekasya śamanaṃ bālābhāṣaṇagāyanaiḥ /  
-prabhavennātra sandehaḥ svāsthyaṃ ca labhate naraḥ // Rmañj_6.75 //
+prabhavennātra sandehaḥ svāsthyaṃ ca labhate naraḥ // 6.75 //
 
-<navajvarebhasiṃharasaḥ>  
+\<navajvarebhasiṃharasaḥ>  
 śuddhaṃ sūtaṃ tathā gandhaṃ lohaṃ tāmraṃ ca sīsakam /  
-maricaṃ pippalīṃ viśvaṃ samabhāgāni cūrṇayet // Rmañj_6.76 //
+maricaṃ pippalīṃ viśvaṃ samabhāgāni cūrṇayet // 6.76 //
 
 arddhabhāgaṃ viṣaṃ dattvā mardayedvāsaradvayam /  
-śṛṅgaverānupānena dadyād guñjādvayaṃ bhiṣak // Rmañj_6.77 //
+śṛṅgaverānupānena dadyād guñjādvayaṃ bhiṣak // 6.77 //
 
 navajvare mahāghore vāte saṃgrahaṇīgade /  
-navajvarebhasiṃho'yaṃ sarvarogeṣu yojayet // Rmañj_6.78 //
+navajvarebhasiṃho'yaṃ sarvarogeṣu yojayet // 6.78 //
 
-<pañcānanajvarāṅkuśarasaḥ>  
+\<pañcānanajvarāṅkuśarasaḥ>  
 śambhoḥ kaṇṭhavibhūṣaṇaṃ samaricaṃ mārāriraktaṃ raviḥ pakṣau sāgaralocanaṃ śaśiyutaṃ bhāgo'rkasaṃkhyānvitam /  
-khalve taṃ khalu marditaṃ ravijalair guñjaikamātraṃ tataḥ siddho'yaṃ jvaradantadarpadalanaḥ pañcānanākhyo rasaḥ // Rmañj_6.79 //
+khalve taṃ khalu marditaṃ ravijalair guñjaikamātraṃ tataḥ siddho'yaṃ jvaradantadarpadalanaḥ pañcānanākhyo rasaḥ // 6.79 //
 
 pathyaṃ ca deyaṃ dadhitakrabhaktaṃ sindhūtthayuktaṃ sitayā sametam /  
-gandhānulepo himatoyapānaṃ dugdhaṃ ca deyaṃ śubhadāḍimaṃ ca // Rmañj_6.80 //
+gandhānulepo himatoyapānaṃ dugdhaṃ ca deyaṃ śubhadāḍimaṃ ca // 6.80 //
 
-<pañcānanarasaḥ>  
+\<pañcānanarasaḥ>  
 sūtaṃ gandhakacitrakaṃ trikaṭukaṃ mustā viṣaṃ traiphalam etebhyo dviguṇāṃ guḍena guṭikāṃ guṃjāpramāṇāṃ haret /  
-kuṣṭhāṣṭādaśa vāyuśūlamudaraṃ śoṣapramehādikaṃ rogānīkakarīndradarpadalane khyāto hi pañcānanaḥ // Rmañj_6.81 //
+kuṣṭhāṣṭādaśa vāyuśūlamudaraṃ śoṣapramehādikaṃ rogānīkakarīndradarpadalane khyāto hi pañcānanaḥ // 6.81 //
 
-<mṛtasaṃjīvanīrasaḥ>  
+\<mṛtasaṃjīvanīrasaḥ>  
 mlecchasya bhāgāścatvāro jaipālasya trayo matāḥ /  
-dvau bhāgau ṭaṅkaṇasyaiva bhāgaikamamṛtasya ca // Rmañj_6.82 //
+dvau bhāgau ṭaṅkaṇasyaiva bhāgaikamamṛtasya ca // 6.82 //
 
 tatsarvaṃ mardayet sūkṣmaṃ śuṣkaṃ yāmaṃ bhiṣagvaraḥ /  
 śṛṅgaverāmbunā deyo vyoṣacitrakasaindhavaiḥ /  
-guñjādvayamitastāpaṃ haratyeṣa viniścayaḥ // Rmañj_6.83 //
+guñjādvayamitastāpaṃ haratyeṣa viniścayaḥ // 6.83 //
 
-ghanasāreṇa yuktena candanena vilepayet // Rmañj_6.84 //
+ghanasāreṇa yuktena candanena vilepayet // 6.84 //
+
 vidadhyātkāṃsyapātreṇa jīvayedrogiṇaṃ bhiṣak /  
-śālyannaṃ takrasahitaṃ bhojayed bilvasaṃyutam // Rmañj_6.85 //
+śālyannaṃ takrasahitaṃ bhojayed bilvasaṃyutam // 6.85 //
 
 sannipāte mahāghore tridoṣe viṣamajvare /  
-āmavāte vātaśūle gulme plīhni jalodare // Rmañj_6.86 //
+āmavāte vātaśūle gulme plīhni jalodare // 6.86 //
 
 śītapūrve dāhapūrve viṣame satatajvare /  
-agnimāṃdye ca vāte ca prayojyo'yaṃ raseśvaraḥ // Rmañj_6.87 //
+agnimāṃdye ca vāte ca prayojyo'yaṃ raseśvaraḥ // 6.87 //
 
-mṛtasaṃjīvanaṃ nāma khyāto'yaṃ rasasāgare // Rmañj_6.88 //
-<ravisundararasaḥ>  
+mṛtasaṃjīvanaṃ nāma khyāto'yaṃ rasasāgare // 6.88 //
+
+\<ravisundararasaḥ>  
 dvibhāgatālena hataṃ ca tāmraṃ rasaṃ ca gandhaṃ ca viṣaṃ samaṃ syāt /  
-jayapālabījaṃ dviguṇaṃ ca dadyāt trisaptavāreṇa divākarāṃśau // Rmañj_6.89 //
+jayapālabījaṃ dviguṇaṃ ca dadyāt trisaptavāreṇa divākarāṃśau // 6.89 //
 
 vimardya nimbasvarasena cūrṇaṃ guñjaikamānaṃ sitayā sametam /  
-jvarāṅkuśo'yaṃ ravisundarākhyo jvarānnihantyaṣṭavidhān samagrān // Rmañj_6.90 //
+jvarāṅkuśo'yaṃ ravisundarākhyo jvarānnihantyaṣṭavidhān samagrān // 6.90 //
 
-<sannipātabhairavarasaḥ>  
+\<sannipātabhairavarasaḥ>  
 tāmragandharasaśvetaspandāmaricapūtanāḥ /  
-samīnapittajaipālāstulyā ekatra marditāḥ // Rmañj_6.91 //
+samīnapittajaipālāstulyā ekatra marditāḥ // 6.91 //
 
 guñjācatuṣṭayaṃ cāsyā navajvaraharaḥ paraḥ /  
-jvarāṅkuśaḥ saṃnipātabhairavo'yaṃ prakāśitaḥ // Rmañj_6.92 //
+jvarāṅkuśaḥ saṃnipātabhairavo'yaṃ prakāśitaḥ // 6.92 //
 
-<bhasmeśvararasaḥ>  
+\<bhasmeśvararasaḥ>  
 bhasmaṣoḍaśaniṣkaṃ syādāraṇyopalakodbhavam /  
-niṣkatrayaṃ ca maricaṃ viṣaṃ niṣkaṃ ca cūrṇayet // Rmañj_6.93 //
+niṣkatrayaṃ ca maricaṃ viṣaṃ niṣkaṃ ca cūrṇayet // 6.93 //
 
 ayaṃ bhasmeśvaro nāma sannipātanikṛntanaḥ /  
-pañcaguñjāmito bhakṣedārdrakasya rasena ca // Rmañj_6.94 //
+pañcaguñjāmito bhakṣedārdrakasya rasena ca // 6.94 //
 
-<pratāpalaṅkeśvararasaḥ>  
+\<pratāpalaṅkeśvararasaḥ>  
 apāmārgasya mūlasya cūrṇaṃ citrakamūlajaiḥ /  
-valkalairmardayitvā ca rasaṃ vastreṇa gālayet // Rmañj_6.95 //
+valkalairmardayitvā ca rasaṃ vastreṇa gālayet // 6.95 //
 
 tena sūtasamaṃ gandhamabhrakaṃ daradaṃ viṣam /  
-ṭaṅkaṇaṃ tālakaṃ caiva mardayed dinasaptakam // Rmañj_6.96 //
+ṭaṅkaṇaṃ tālakaṃ caiva mardayed dinasaptakam // 6.96 //
 
 tridinaṃ muśalīkandairbhāvayed gharmarakṣitam /  
-mūṣāṃ ca gostanākārāmāpūrya pariḍhakkayet // Rmañj_6.97 //
+mūṣāṃ ca gostanākārāmāpūrya pariḍhakkayet // 6.97 //
 
 saptabhir mṛttikāvastrair veṣṭayitvā puṭellaghu /  
-rasatulyaṃ lohavaṅgau rajataṃ tāmrakaṃ tathā // Rmañj_6.98 //
+rasatulyaṃ lohavaṅgau rajataṃ tāmrakaṃ tathā // 6.98 //
 
 madhūkasārajaladau reṇukā gugguluḥ śilā /  
-cavyakaṃ ca samāṃśaṃ syādbhāgārddhaṃ śodhitaṃ viṣam // Rmañj_6.99 //
+cavyakaṃ ca samāṃśaṃ syādbhāgārddhaṃ śodhitaṃ viṣam // 6.99 //
 
 tatsarvaṃ mardayetkhalve bhāvayedviṣanīrataḥ /  
-ātape saptadhā tīvre mardayed ghaṭikādvayam // Rmañj_6.100 //
+ātape saptadhā tīvre mardayed ghaṭikādvayam // 6.100 //
 
 kaṭutrayakaṣāyeṇa kanakasya rasena ca /  
-phalatrayakaṣāyeṇa munipuṣparasena ca // Rmañj_6.101 //
+phalatrayakaṣāyeṇa munipuṣparasena ca // 6.101 //
 
 samudraphalanīreṇa vijayāvāriṇā tathā /  
-citrakasya kaṣāyeṇa jvālāmukhyā rasena ca // Rmañj_6.102 //
+citrakasya kaṣāyeṇa jvālāmukhyā rasena ca // 6.102 //
 
 pratyekaṃ saptadhā bhāvyaṃ tadvatpiṣṭaṃ ca bhāvayet /  
-sarvasya samabhāgena viṣeṇa paridhūpayet // Rmañj_6.103 //
+sarvasya samabhāgena viṣeṇa paridhūpayet // 6.103 //
 
 dinaṃ vimardayitvātha rakṣayetkūpikāntare /  
-guñjaikaṃ vahṇinīreṇa śṛṅgaverarasena vā // Rmañj_6.104 //
+guñjaikaṃ vahṇinīreṇa śṛṅgaverarasena vā // 6.104 //
 
 pradadyādrogiṇe tīvramohavismṛtiśāntaye /  
-śastreṇa tālumāhatya mardayedārdranīrataḥ // Rmañj_6.105 //
+śastreṇa tālumāhatya mardayedārdranīrataḥ // 6.105 //
 
 nodghaṭante yadā dantāstadā kuryādamuṃ vidhim /  
-secayenmantrayitvātha vārāṃ kumbhaśatair muhuḥ // Rmañj_6.106 //
+secayenmantrayitvātha vārāṃ kumbhaśatair muhuḥ // 6.106 //
 
 bhojanecchā yadā tasya jāyate rogiṇastadā /  
-dadhyodanaṃ sitāyuktaṃ dadyāttakraṃ sajīrakam // Rmañj_6.107 //
+dadhyodanaṃ sitāyuktaṃ dadyāttakraṃ sajīrakam // 6.107 //
 
 pāne pānaṃ sitāyuktaṃ yadīcchati tadā dadet /  
-evaṃ kṛte na śāntiḥ syāttāpasya rasajasya ca // Rmañj_6.108 //
+evaṃ kṛte na śāntiḥ syāttāpasya rasajasya ca // 6.108 //
 
 sacandracandanarasollepanaṃ kuru śītalam /  
-tūlikāmallikājātīpunnāgabakulāvṛtām // Rmañj_6.109 //
+tūlikāmallikājātīpunnāgabakulāvṛtām // 6.109 //
 
 vidhāya śayyāṃ tatrasthaṃ lepayeccandanair muhuḥ /  
-hāvabhāvavilāsoktikaṭākṣacañcalekṣaṇaiḥ // Rmañj_6.110 //
+hāvabhāvavilāsoktikaṭākṣacañcalekṣaṇaiḥ // 6.110 //
 
 pīnottuṅgakucotpīḍaiḥ kāminīparirambhaṇaiḥ /  
-ramyavīṇāninādādyair gāyanaiḥ śravaṇāmṛtaiḥ // Rmañj_6.111 //
+ramyavīṇāninādādyair gāyanaiḥ śravaṇāmṛtaiḥ // 6.111 //
 
 puṇyaślokapurāṇānāṃ kathāsambhāṣaṇaiḥ śubhaiḥ /  
-ebhiḥ prakāraistāpasya jāyate śamanaṃ param // Rmañj_6.112 //
+ebhiḥ prakāraistāpasya jāyate śamanaṃ param // 6.112 //
 
 varjayenmaithunaṃ tāvadyāvanno balavān bhavet /  
-dadyādvātādirogeṣu sindhuguggulavahṇibhiḥ // Rmañj_6.113 //
+dadyādvātādirogeṣu sindhuguggulavahṇibhiḥ // 6.113 //
 
 dadyātkaṇāmākṣikābhyāṃ kāmalākṣayapāṇḍuṣu /  
-tattadrogānupānena sarvarogeṣu yojayet // Rmañj_6.114 //
+tattadrogānupānena sarvarogeṣu yojayet // 6.114 //
 
-ayaṃ pratāpalaṅkeśaḥ sannipātanikṛntanaḥ // Rmañj_6.115 //
-<mahodadhirasaḥ>  
+ayaṃ pratāpalaṅkeśaḥ sannipātanikṛntanaḥ // 6.115 //
+
+\<mahodadhirasaḥ>  
 sūtakaṃ gandhakaṃ lohaṃ viṣaṃ cāpi varāṭakam /  
-tāmrakaṃ vaṅgabhasmātha abhrakaṃ ca samāṃśakam // Rmañj_6.116 //
+tāmrakaṃ vaṅgabhasmātha abhrakaṃ ca samāṃśakam // 6.116 //
 
 trikaṭu patramustaṃ ca viḍaṅgaṃ nāgakeśaram /  
-reṇukāmalakaṃ caiva pippalīmūlameva ca // Rmañj_6.117 //
+reṇukāmalakaṃ caiva pippalīmūlameva ca // 6.117 //
 
 eṣāṃ ca dviguṇaṃ bhāgaṃ mardayitvā prayatnataḥ /  
-bhāvanā tatra dātavyā gajapippalikāmbunā // Rmañj_6.118 //
+bhāvanā tatra dātavyā gajapippalikāmbunā // 6.118 //
 
 mātrā caṇakamānā tu vaṭikeyaṃ prakīrtitā /  
-śvāsaṃ hanti tathā kāsam arśāṃsi ca bhagandaram // Rmañj_6.119 //
+śvāsaṃ hanti tathā kāsam arśāṃsi ca bhagandaram // 6.119 //
 
 hṛcchūlaṃ pārśvaśūlaṃ ca karṇarogaṃ kapālikam /  
 haretsaṃgrahaṇīrogamaṣṭau ca jāṭharāṇi ca /  
-pramehaviṃśatiṃ caiva aśmarīṃ ca caturvidhām // Rmañj_6.120 //
+pramehaviṃśatiṃ caiva aśmarīṃ ca caturvidhām // 6.120 //
 
 na cānnapāne parihāramasti na śītavātādhvani maithune ca /  
-yatheṣṭaceṣṭābhirataḥ prayoge naro bhavetkāñcanarāśigauraḥ // Rmañj_6.121 //
+yatheṣṭaceṣṭābhirataḥ prayoge naro bhavetkāñcanarāśigauraḥ // 6.121 //
 
-<madodadhivaṭī>  
+\<madodadhivaṭī>  
 ekaikaṃ viṣasūtaṃ ca jātī ṭaṅkaṃ dvikaṃ dvikam /  
-kṛṣṇātrikaṃ viśvaṣaṭkaṃ dagdhaṃ kapardikādvikam // Rmañj_6.122 //
+kṛṣṇātrikaṃ viśvaṣaṭkaṃ dagdhaṃ kapardikādvikam // 6.122 //
 
 devapuṣpaṃ bāṇamitaṃ sarvaṃ saṃmardya yatnataḥ /  
-mahodadhyākhyavaṭikā naṣṭasyāgneśca dīpanī // Rmañj_6.123 //
+mahodadhyākhyavaṭikā naṣṭasyāgneśca dīpanī // 6.123 //
 
-<unmattarasaḥ>  
+\<unmattarasaḥ>  
 rasaṃ ca gandhakaṃ caiva dhattūraphalajair dravaiḥ /  
-mardayed dinamekaṃ ca tulyaṃ trikaṭukaṃ kṣipet // Rmañj_6.124 //
+mardayed dinamekaṃ ca tulyaṃ trikaṭukaṃ kṣipet // 6.124 //
 
 unmattākhyaraso nāma sannipātanikṛntanaḥ /  
 kastena na kṛto dharmaḥ kāṃ ca pūjāṃ na so'rhati /  
-sannipātārṇave magnaṃ yo'bhyuddharati dehinam // Rmañj_6.125 //
+sannipātārṇave magnaṃ yo'bhyuddharati dehinam // 6.125 //
 
-<saṃjñākaraṇarasaḥ>  
+\<saṃjñākaraṇarasaḥ>  
 vacā rasonakaṭukaṃ saindhavaṃ bṛhatīphalam /  
-rudrākṣaṃ madhusāraṃ ca phalaṃ sāmudrakāmṛtam // Rmañj_6.126 //
+rudrākṣaṃ madhusāraṃ ca phalaṃ sāmudrakāmṛtam // 6.126 //
 
 samabhāgāni caitāni hyarkakṣīreṇa bhāvayet /  
-bhāvayenmatsyapittena trivāraṃ cūrṇayettataḥ // Rmañj_6.127 //
+bhāvayenmatsyapittena trivāraṃ cūrṇayettataḥ // 6.127 //
 
 dhamanaṃ kathitaṃ śreṣṭhaṃ sannipāte sudāruṇe /  
-kapholvaṇe'tivāte ca apasmāre halīmake // Rmañj_6.128 //
+kapholvaṇe'tivāte ca apasmāre halīmake // 6.128 //
 
 śiroroge karṇaroge netraroge vidhānataḥ /  
-dāpayedghrāṇachidrābhyāṃ saṃjñākaraṇam uttamam // Rmañj_6.129 //
+dāpayedghrāṇachidrābhyāṃ saṃjñākaraṇam uttamam // 6.129 //
 
-<candraśekhararasaḥ>
-
-śuddhaṃ sūtaṃ samaṃ gandhaṃ maricaṃ ṭaṅkaṇaṃ tathā // Rmañj_6.130 //
+\<candraśekhararasaḥ> śuddhaṃ sūtaṃ samaṃ gandhaṃ maricaṃ ṭaṅkaṇaṃ tathā // 6.130 //
 
 catustulyā sitā yojyā matsyapittena bhāvayet /  
-tridinaṃ mardayettena raso'yaṃ candraśekharaḥ // Rmañj_6.131 //
+tridinaṃ mardayettena raso'yaṃ candraśekharaḥ // 6.131 //
 
 dviguñjamārdrakadrāvairdeyaṃ śītodakaṃ punaḥ /  
-takrabhaktaṃ ca vṛntākaṃ pathyaṃ tatra nidhāpayet // Rmañj_6.132 //
+takrabhaktaṃ ca vṛntākaṃ pathyaṃ tatra nidhāpayet // 6.132 //
 
-<kanakasundararasaḥ>
-
-hiṅgulaṃ maricaṃ gandhaṃ pippalīṃ ṭaṅkaṇaṃ viṣam // Rmañj_6.133 //
+\<kanakasundararasaḥ> hiṅgulaṃ maricaṃ gandhaṃ pippalīṃ ṭaṅkaṇaṃ viṣam // 6.133 //
 
 kanakasya ca bījāni samāṃśaṃ vijayārasaiḥ /  
-mardayedyāmamātraṃ tu caṇamātrā vaṭī kṛtā // Rmañj_6.134 //
+mardayedyāmamātraṃ tu caṇamātrā vaṭī kṛtā // 6.134 //
 
 bhakṣaṇādgrahaṇīṃ hanyādrasaḥ kanakasundaraḥ /  
-agnimāṃdyaṃ jvaraṃ tīvramatisāraṃ ca nāśayet // Rmañj_6.135 //
+agnimāṃdyaṃ jvaraṃ tīvramatisāraṃ ca nāśayet // 6.135 //
 
 grahaṇīdoṣiṇāṃ takraṃ dīpanaṃ grāhilāghavam /  
-pathyaṃ madhurapākitvānna ca pittaprakopanam // Rmañj_6.136 //
+pathyaṃ madhurapākitvānna ca pittaprakopanam // 6.136 //
 
-<rāvavāṇarasaḥ>
-
-sūtakaṃ gandhakaṃ caiva śāṇaṃ śāṇaṃ ca gṛhyate // Rmañj_6.137 //
+\<rāvavāṇarasaḥ> sūtakaṃ gandhakaṃ caiva śāṇaṃ śāṇaṃ ca gṛhyate // 6.137 //
 
 daradaṃ ṭaṅkaṇaṃ caiva maricaṃ ca viṣaṃ tathā /  
-catvāra auṣadhayaḥ sarve dvidviṭaṅkaṃ ca kathyate // Rmañj_6.138 //
+catvāra auṣadhayaḥ sarve dvidviṭaṅkaṃ ca kathyate // 6.138 //
 
 jaipālabījaṃ saṃyojyaṃ ṭaṅkaṃ ca dikpramāṇataḥ /  
-tintiḍīrasasaṃmardyaṃ guñjāmātravaṭī kṛtā // Rmañj_6.139 //
+tintiḍīrasasaṃmardyaṃ guñjāmātravaṭī kṛtā // 6.139 //
 
 tulasīpatrasaṃyuktā sarve ca viṣamajvarāḥ /  
-aikāhikaṃ dvyāhikaṃ ca tryāhikaṃ ca caturthakam // Rmañj_6.140 //
+aikāhikaṃ dvyāhikaṃ ca tryāhikaṃ ca caturthakam // 6.140 //
 
 śītadāhyādikaṃ sarvaṃ nāśayati ca vegataḥ /  
-pathyaṃ dugdhaudanaṃ deyaṃ dadhibhaktaṃ ca bhojanam // Rmañj_6.141 //
+pathyaṃ dugdhaudanaṃ deyaṃ dadhibhaktaṃ ca bhojanam // 6.141 //
 
-rāmavāṇaraso nāma sarvarogapraṇāśakaḥ // Rmañj_6.142 //
-<candraprabhāvaṭī>  
+rāmavāṇaraso nāma sarvarogapraṇāśakaḥ // 6.142 //
+
+\<candraprabhāvaṭī>  
 mṛtaṃ sūtaṃ mṛtaṃ tāmraṃ mṛtaṃ svarṇaṃ samaṃ samam /  
-tulyaṃ ca khādiraṃ sāraṃ tathā mocarasaṃ kṣipet // Rmañj_6.143 //
+tulyaṃ ca khādiraṃ sāraṃ tathā mocarasaṃ kṣipet // 6.143 //
 
 dravaiḥ śālmalimūlotthair mardayet praharadvayam /  
 caṇamātrāṃ vaṭīṃ bhakṣenniṣkaikaṃ jīrakaiḥ saha /  
-tridoṣotthamatīsāraṃ sajvaraṃ nāśayeddhruvam // Rmañj_6.144 //
+tridoṣotthamatīsāraṃ sajvaraṃ nāśayeddhruvam // 6.144 //
 
-<citrāmbararasaḥ>  
+\<citrāmbararasaḥ>  
 śuddhasūtaṃ mṛtaṃ cābhraṃ gandhakaṃ mardayetsamam /  
-lohapātre ghṛtābhyakte yāmaṃ mṛdvagninā pacet // Rmañj_6.145 //
+lohapātre ghṛtābhyakte yāmaṃ mṛdvagninā pacet // 6.145 //
 
 cālayellohadaṇḍena hyavatārya vibhāvayet /  
-tridinaṃ jīrakaiḥ kvāthair māsaikaṃ bhakṣayennaraḥ // Rmañj_6.146 //
+tridinaṃ jīrakaiḥ kvāthair māsaikaṃ bhakṣayennaraḥ // 6.146 //
 
 rasaś citrāmbaro nāma grahaṇīṃ raktasaṃyutām /  
-śamayedanupānena āmaśūlaṃ pravāhikām // Rmañj_6.147 //
+śamayedanupānena āmaśūlaṃ pravāhikām // 6.147 //
 
-<grahaṇīkapāṭarasaḥ>  
+\<grahaṇīkapāṭarasaḥ>  
 tāramauktikahemāyaḥ sāraś caikaikabhāgikāḥ /  
-dvibhāgo gandhakaḥ sūtastribhāgo mardayeddinam // Rmañj_6.148 //
+dvibhāgo gandhakaḥ sūtastribhāgo mardayeddinam // 6.148 //
 
 kapitthasvarasairgāḍhaṃ mṛgaśṛṅge tataḥ kṣipet /  
-puṭenmadhyapuṭenaiva tata uddhṛtya mardayet // Rmañj_6.149 //
+puṭenmadhyapuṭenaiva tata uddhṛtya mardayet // 6.149 //
 
 balārasaiḥ saptadhaivam apāmārgarasais tridhā /  
-lodhraprativiṣāmustādhātakīndrayavāmṛtāḥ // Rmañj_6.150 //
+lodhraprativiṣāmustādhātakīndrayavāmṛtāḥ // 6.150 //
 
 pratyekameṣāṃ svarasairbhāvanā syāttridhā tridhā /  
-māṣamātraraso deyo madhunā maricaiḥ saha // Rmañj_6.151 //
+māṣamātraraso deyo madhunā maricaiḥ saha // 6.151 //
 
 hanyātsarvānatīsārāngrahaṇīṃ pañcadhāpi ca /  
-kapāṭo grahaṇīnāma raso'yaṃ cāgnidīpanaḥ // Rmañj_6.152 //
+kapāṭo grahaṇīnāma raso'yaṃ cāgnidīpanaḥ // 6.152 //
 
-<grahaṇīkapāṭarasaḥ>  
+\<grahaṇīkapāṭarasaḥ>  
 muktāsuvarṇaṃ rasagandhaṭaṅkaṇaṃ ghanaṃ kapardo'mṛtatulyabhāgam /  
-sarvaiḥ samaṃ śaṅkhakacūrṇayuktaṃ khalve ca bhāvyo'tiviṣādraveṇa // Rmañj_6.153 //
+sarvaiḥ samaṃ śaṅkhakacūrṇayuktaṃ khalve ca bhāvyo'tiviṣādraveṇa // 6.153 //
 
 golaṃ ca kṛtvā mṛtkarpaṭasthaṃ saṃrudhya bhāṇḍe hi paced dinārdham /  
-susvāṅgaśīto rasa eṣa bhāvyo dhattūravahṇimuśalīdravaiśca // Rmañj_6.154 //
+susvāṅgaśīto rasa eṣa bhāvyo dhattūravahṇimuśalīdravaiśca // 6.154 //
 
 lohasya pātre paripācitaśca siddho bhavet saṃgrahaṇīkapāṭaḥ /  
-vātottarāyāṃ maricājyayuktaḥ pittottarāyāṃ madhupippalībhiḥ // Rmañj_6.155 //
+vātottarāyāṃ maricājyayuktaḥ pittottarāyāṃ madhupippalībhiḥ // 6.155 //
 
-śleṣmottarāyāṃ vijayārasena kaṭutrayeṇāpi yuto grahaṇyām // Rmañj_6.156 //
+śleṣmottarāyāṃ vijayārasena kaṭutrayeṇāpi yuto grahaṇyām // 6.156 //
+
 kṣaye jvare'pyarśasi viḍvikāre sāmātisāre'rucipīnase ca /  
-mohe ca kṛcchre gatadhātuvṛddhau guñjādvayaṃ cāpi mahāmayaghnam // Rmañj_6.157 //
+mohe ca kṛcchre gatadhātuvṛddhau guñjādvayaṃ cāpi mahāmayaghnam // 6.157 //
 
-<vajrakapāṭarasaḥ>
-
-mṛtasūtābhrakaṃ gandhaṃ yavakṣāraṃ saṭaṅkaṇam // Rmañj_6.158 //
+\<vajrakapāṭarasaḥ> mṛtasūtābhrakaṃ gandhaṃ yavakṣāraṃ saṭaṅkaṇam // 6.158 //
 
 agnimanthaṃ vacāṃ kuryāt sūtatulyām imāṃ sudhīḥ /  
-tato jayantījambīrabhṛṅgadrāvair vimardayet // Rmañj_6.159 //
+tato jayantījambīrabhṛṅgadrāvair vimardayet // 6.159 //
 
 trivāsaraṃ tato golaṃ kṛtvā saṃśoṣya dhārayet /  
-lohapātre ca lavaṇaṃ athopari nidhāpayet // Rmañj_6.160 //
+lohapātre ca lavaṇaṃ athopari nidhāpayet // 6.160 //
 
 adhovahniṃ śanaiḥ kuryād yāmārdhaṃ ca tad uddharet /  
-rasatulyāmativiṣāṃ dadyānmocarasaṃ tathā // Rmañj_6.161 //
+rasatulyāmativiṣāṃ dadyānmocarasaṃ tathā // 6.161 //
 
 kapitthavijayādrāvairbhāvayet saptadhā bhiṣak /  
-dhātakīndrayavamustālodhrabilvaguḍūcikāḥ // Rmañj_6.162 //
+dhātakīndrayavamustālodhrabilvaguḍūcikāḥ // 6.162 //
 
 etadrasairbhāvayitvā vāraikaṃ ca viśoṣayet /  
-rasavajraṃ kapāṭākhyaṃ māṣaikaṃ madhunā lihet // Rmañj_6.163 //
+rasavajraṃ kapāṭākhyaṃ māṣaikaṃ madhunā lihet // 6.163 //
 
 vahniḥ śuṇṭhī viḍaṅgāpi bilvaṃ ca lavaṇaṃ samam /  
-pibed uṣṇāmbunā cānu sarvajāṃ grahaṇīṃ jayet // Rmañj_6.164 //
+pibed uṣṇāmbunā cānu sarvajāṃ grahaṇīṃ jayet // 6.164 //
 
-<vijayabhairavarasaḥ>  
+\<vijayabhairavarasaḥ>  
 sūtakaṃ gandhakaṃ lohaṃ viṣaṃ citrakamabhrakam /  
 viḍaṅgaṃ reṇukā mustā elā keśarapatrakam /  
-phalatrayaṃ trikaṭukaṃ śulbabhasma tathaiva ca // Rmañj_6.165 //
+phalatrayaṃ trikaṭukaṃ śulbabhasma tathaiva ca // 6.165 //
 
 etāni samabhāgāni dviguṇo dīyate guḍaḥ /  
-kāse śvāse kṣaye gulme pramehe viṣamajvare // Rmañj_6.166 //
+kāse śvāse kṣaye gulme pramehe viṣamajvare // 6.166 //
 
 sūtāyāṃ grahaṇīmāṃdye śūle pāṇḍvāmaye tathā /  
-hastapādādirogeṣu guṭikeyaṃ praśasyate // Rmañj_6.167 //
+hastapādādirogeṣu guṭikeyaṃ praśasyate // 6.167 //
 
-<ānandabhairavarasaḥ>
-
-daradaṃ vatsanābhaṃ ca maricaṃ ṭaṅkaṇaṃ kaṇā // Rmañj_6.168 //
+<ānandabhairavarasaḥ> daradaṃ vatsanābhaṃ ca maricaṃ ṭaṅkaṇaṃ kaṇā // 6.168 //
 
 cūrṇayetsamabhāgena raso hyānandabhairavaḥ /  
-guñjaikaṃ tu dviguñjaṃ vā balaṃ jñātvā prayojayet // Rmañj_6.169 //
+guñjaikaṃ tu dviguñjaṃ vā balaṃ jñātvā prayojayet // 6.169 //
 
 madhunā lehayeccānu kuṭajasya phalatvacam /  
-cūrṇitaṃ karṣamātraṃ tu tridoṣasyātisārajit // Rmañj_6.170 //
+cūrṇitaṃ karṣamātraṃ tu tridoṣasyātisārajit // 6.170 //
 
 dadhyannaṃ dāpayetpathyaṃ gavyājaṃ takrameva ca /  
-pipāsāyāṃ jalaṃ śītaṃ hitā ca vijayā niśi // Rmañj_6.171 //
+pipāsāyāṃ jalaṃ śītaṃ hitā ca vijayā niśi // 6.171 //
 
-<meghaḍambararasaḥ>  
+\<meghaḍambararasaḥ>  
 taṇḍulīyajalaiḥ piṣṭaṃ sūtatulyaṃ ca gandhakam /  
-andhamūṣāgataṃ paktvā bhūdhare bhasmatāṃ nayet // Rmañj_6.172 //
+andhamūṣāgataṃ paktvā bhūdhare bhasmatāṃ nayet // 6.172 //
 
 daśamūlakaṣāyeṇa bhāvayetpraharadvayam /  
 guñjādvayaṃ haratyāśu hikkāṃ kāsaṃ jvaraṃ tathā /  
-anupānena dātavyo raso'yaṃ meghaḍambaraḥ // Rmañj_6.173 //
+anupānena dātavyo raso'yaṃ meghaḍambaraḥ // 6.173 //
 
-<triguṇākhyarasaḥ>
-
-gandhakād dviguṇaṃ sūtaṃ śuddhaṃ mṛdvagninā kṣaṇam // Rmañj_6.174 //
+\<triguṇākhyarasaḥ> gandhakād dviguṇaṃ sūtaṃ śuddhaṃ mṛdvagninā kṣaṇam // 6.174 //
 
 paktvāvatārya saṃcūrṇya cūrṇatulyābhayāyutam /  
-saptaguñjāmitaṃ khādedvardhayecca dine dine // Rmañj_6.175 //
+saptaguñjāmitaṃ khādedvardhayecca dine dine // 6.175 //
 
 guñjaikaṃ ca krameṇaiva yāvatsyād ekaviṃśatiḥ /  
-kṣīrājyaśarkarāmiśraṃ śālyannaṃ pathyamācaret // Rmañj_6.176 //
+kṣīrājyaśarkarāmiśraṃ śālyannaṃ pathyamācaret // 6.176 //
 
 kampavātapraśāntyarthaṃ nirvāte nivasetsadā /  
-triguṇākhyo raso nāma tripakṣātkampavātanut // Rmañj_6.177 //
+triguṇākhyo raso nāma tripakṣātkampavātanut // 6.177 //
 
-<vātaripurasaḥ>  
+\<vātaripurasaḥ>  
 sūtahāṭakavajrāṇi tāraṃ lohaṃ ca mākṣikam /  
-tālaṃ nīlāñjanaṃ tutthamabdhiphenaṃ samāṃśakam // Rmañj_6.178 //
+tālaṃ nīlāñjanaṃ tutthamabdhiphenaṃ samāṃśakam // 6.178 //
 
 pañcānāṃ lavaṇānāṃ ca bhāgamekaṃ vimardayet /  
-vajrakṣīrair dinaikaṃ tu ruddhvā taṃ bhūdhare puṭet // Rmañj_6.179 //
+vajrakṣīrair dinaikaṃ tu ruddhvā taṃ bhūdhare puṭet // 6.179 //
 
 māṣaikamārdrakadrāvair lehayed vātanāśanam /  
-pippalīmūlajaṃ kvāthaṃ sakṛṣṇamanupāyayet // Rmañj_6.180 //
+pippalīmūlajaṃ kvāthaṃ sakṛṣṇamanupāyayet // 6.180 //
 
 sarvavātavikārāṃstu nihantyākṣepakādikān /  
-rasaḥ sarvatra vikhyāto nāma vātaripuḥ smṛtaḥ // Rmañj_6.181 //
+rasaḥ sarvatra vikhyāto nāma vātaripuḥ smṛtaḥ // 6.181 //
 
-<vātagajāṅkuśarasaḥ>  
+\<vātagajāṅkuśarasaḥ>  
 mṛtaṃ lohaṃ sūtagandhaṃ tāmratālakamākṣikam /  
-pathyāṃ śṛṅgīviṣaṃ tryūṣam agnimanthaṃ ca ṭaṅkaṇam // Rmañj_6.182 //
+pathyāṃ śṛṅgīviṣaṃ tryūṣam agnimanthaṃ ca ṭaṅkaṇam // 6.182 //
 
 tulyaṃ khalve dinaṃ mardya muṇḍīnirguṇḍijair dravaiḥ /  
 dviguñjāṃ vaṭikāṃ khādetsarvavātapraśāntaye /  
-sādhyāsādhyaṃ nihantyāśu raso vātagajāṅkuśaḥ // Rmañj_6.183 //
+sādhyāsādhyaṃ nihantyāśu raso vātagajāṅkuśaḥ // 6.183 //
 
-<amlapittāntakarasaḥ>  
+\<amlapittāntakarasaḥ>  
 mṛtasūtābhralohānāṃ tulyāṃ pathyāṃ vicūrṇayet /  
-māṣatrayaṃ lihetkṣaudrairamlapittapraśāntaye // Rmañj_6.184 //
+māṣatrayaṃ lihetkṣaudrairamlapittapraśāntaye // 6.184 //
 
-<agnikumārarasaḥ>  
+\<agnikumārarasaḥ>  
 sūtaṃ gandhaṃ ca nāgānāṃ cūrṇaṃ haṃsāṅghrivāriṇā /  
-dinaṃ gharme vimardyātha golikāṃ tasya yojayet // Rmañj_6.185 //
+dinaṃ gharme vimardyātha golikāṃ tasya yojayet // 6.185 //
 
 kācakupyāṃ ca saṃveṣṭya tāṃ tribhir mṛtpuṭair dṛḍham /  
-mukhaṃ saṃrudhya saṃśoṣya sthāpayetsikatāhvaye // Rmañj_6.186 //
+mukhaṃ saṃrudhya saṃśoṣya sthāpayetsikatāhvaye // 6.186 //
 
 sārdhaṃ dinaṃ krameṇāgniṃ jvālayet tadadhastataḥ /  
-svāṃgaśītaṃ samuddhṛtya ṣaḍaṃśenāmṛtaṃ kṣipet // Rmañj_6.187 //
+svāṃgaśītaṃ samuddhṛtya ṣaḍaṃśenāmṛtaṃ kṣipet // 6.187 //
 
 maricānyarddhabhāgena samaṃ vāsyātha mardayet /  
-ayamagnikumārākhyo raso mātrāsya raktikā // Rmañj_6.188 //
+ayamagnikumārākhyo raso mātrāsya raktikā // 6.188 //
 
 tāmbūlīrasasaṃyukto hanti rogānamūn ayam /  
-vātarogān kṣayaṃ śvāsaṃ kāsaṃ pāṇḍukapholbaṇam // Rmañj_6.189 //
+vātarogān kṣayaṃ śvāsaṃ kāsaṃ pāṇḍukapholbaṇam // 6.189 //
 
 agnimāṃdyaṃ sannipātaṃ pathyaṃ śālyādikaṃ laghu /  
-jalayogaprayogo'pi śastastāpapraśāntaye // Rmañj_6.190 //
+jalayogaprayogo'pi śastastāpapraśāntaye // 6.190 //
 
-<agnikumārarasaḥ>  
+\<agnikumārarasaḥ>  
 ṭaṅkaṇaṃ rasagandhau ca samabhāgaṃ trayo viṣam /  
-kapardisarjikākṣāramāgadhīviśvabheṣajam // Rmañj_6.191 //
+kapardisarjikākṣāramāgadhīviśvabheṣajam // 6.191 //
 
 pṛthakpṛthak karṣamātraṃ tvaṣṭabhāgaṃ marīcakam /  
 jambīrāmlairdinaṃ piṣṭaṃ bhavedagnikumārakaḥ /  
-viṣūciśūlavātādivahṇimāṃdyapraśāntaye // Rmañj_6.192 //
+viṣūciśūlavātādivahṇimāṃdyapraśāntaye // 6.192 //
 
-<līlāvilāsarasaḥ>  
+\<līlāvilāsarasaḥ>  
 raso ravirvyoma baliḥ sulohaṃ dhātryakṣanīraistridinaṃ vimardya /  
-tadalpaghṛṣṭaṃ mṛdumārkaveṇa saṃmardayed asya ca vallayugmam // Rmañj_6.193 //
+tadalpaghṛṣṭaṃ mṛdumārkaveṇa saṃmardayed asya ca vallayugmam // 6.193 //
 
 hantyamlapittaṃ madhunāvalīḍhaṃ līlāvilāso rasarāja eṣaḥ /  
-dugdhaṃ sakūṣmāṇḍarasaṃ sadhātrīphalaṃ śanaistatsahitaṃ bhajedvā // Rmañj_6.194 //
+dugdhaṃ sakūṣmāṇḍarasaṃ sadhātrīphalaṃ śanaistatsahitaṃ bhajedvā // 6.194 //
 
-<manthānabhairavarasaḥ>  
+\<manthānabhairavarasaḥ>  
 mṛtaṃ sūtaṃ mṛtaṃ tāmraṃ hiṅgupuṣkaramūlakam /  
-saindhavaṃ gandhakaṃ tālaṃ ṭaṅkaṇaṃ cūrṇayetsamam // Rmañj_6.195 //
+saindhavaṃ gandhakaṃ tālaṃ ṭaṅkaṇaṃ cūrṇayetsamam // 6.195 //
 
 punarnavādevadārunirguṇḍītaṇḍulīyakaiḥ /  
-tiktakośātakīdrāvairdinaikaṃ mardayed dṛḍham // Rmañj_6.196 //
+tiktakośātakīdrāvairdinaikaṃ mardayed dṛḍham // 6.196 //
 
 māṣamātraṃ lihetkṣaudrai raso manthānabhairavaḥ /  
-kapharogapraśāntyarthaṃ nimbakvāthaṃ pibedanu // Rmañj_6.197 //
+kapharogapraśāntyarthaṃ nimbakvāthaṃ pibedanu // 6.197 //
 
-<kravyādarasaḥ>  
+\<kravyādarasaḥ>  
 palaṃ rasasya dvipalaṃ baleḥ syācchulvāyasī cārdhapalapramāṇe /  
-saṃcūrṇya sarvaṃ drutam agniyogād eraṇḍapatreṣu niveśanīyam // Rmañj_6.198 //
+saṃcūrṇya sarvaṃ drutam agniyogād eraṇḍapatreṣu niveśanīyam // 6.198 //
 
 piṣṭvātha tāṃ parpaṭikāṃ nidadhyāllohasya pātre varapūtam asmin /  
-jambīrajaṃ pakvarasaṃ palānāṃ śataṃ niyojyāgnimathāmlamātram // Rmañj_6.199 //
+jambīrajaṃ pakvarasaṃ palānāṃ śataṃ niyojyāgnimathāmlamātram // 6.199 //
 
 jīrṇe rase bhāvitametadetaiḥ sapañcakolodbhavavāripūraiḥ /  
-savetasāmlaiḥ śatamatra yojyaṃ samaṃ rajaṣ ṭaṃkaṇajaṃ subhṛṣṭam // Rmañj_6.200 //
+savetasāmlaiḥ śatamatra yojyaṃ samaṃ rajaṣ ṭaṃkaṇajaṃ subhṛṣṭam // 6.200 //
 
 viḍaṃ dadardhaṃ maricaṃ samaṃ ca tatsaptadhārdraṃ caṇakāmlavāri /  
 kravyādanāmā bhavati prasiddho rasaḥ sumanthānakabhairavoktaḥ /  
-māṣadvayaṃ saindhavatakrapītam etasudhanyaṃ khalu bhojanānte // Rmañj_6.201 //
+māṣadvayaṃ saindhavatakrapītam etasudhanyaṃ khalu bhojanānte // 6.201 //
 
 gurūṇi māṃsāni payāṃsi piṣṭīghṛtāni khādyāni phalāni vegāt /  
-mātrātiriktānyapi sevitāni yāmadvayājjārayati prasiddhaḥ // Rmañj_6.202 //
+mātrātiriktānyapi sevitāni yāmadvayājjārayati prasiddhaḥ // 6.202 //
 
-<agnituṇḍīvaṭī>  
+\<agnituṇḍīvaṭī>  
 śuddhaṃ sūtaṃ viṣaṃ gandhamajamodāphalatrayam /  
-sarjikṣāraṃ yavakṣāraṃ vahṇisaindhavajīrakam // Rmañj_6.203 //
+sarjikṣāraṃ yavakṣāraṃ vahṇisaindhavajīrakam // 6.203 //
 
 sauvarcalaṃ viḍaṅgāni sāmudraṃ ṭaṅkaṇaṃ samam /  
-viṣamuṣṭiṃ sarvatulyaṃ jambīrāmlena mardayet // Rmañj_6.204 //
+viṣamuṣṭiṃ sarvatulyaṃ jambīrāmlena mardayet // 6.204 //
 
-maricābhāṃ vaṭīṃ khādedvahṇimāṃdyapraśāntaye // Rmañj_6.205 //
+maricābhāṃ vaṭīṃ khādedvahṇimāṃdyapraśāntaye // 6.205 //
+
 <ānandodayarasaḥ>  
 pāradaṃ gandhakaṃ lohamabhrakaṃ viṣameva ca /  
-samāṃśaṃ maricaṃ cāṣṭau ṭaṅkaṇaṃ ca caturguṇam // Rmañj_6.206 //
+samāṃśaṃ maricaṃ cāṣṭau ṭaṅkaṇaṃ ca caturguṇam // 6.206 //
 
 bhṛṅgarājarasaiḥ sapta bhāvanāścāmladāḍimaiḥ /  
-guñjādvayaṃ parṇakhaṇḍairhanti sāyaṃ tu bhakṣitaḥ // Rmañj_6.207 //
+guñjādvayaṃ parṇakhaṇḍairhanti sāyaṃ tu bhakṣitaḥ // 6.207 //
 
 vātaśleṣmodbhavānrogānmandāgnigrahaṇījvarān /  
-aruciṃ pāṇḍutāṃ caiva jayedacirasevanāt // Rmañj_6.208 //
+aruciṃ pāṇḍutāṃ caiva jayedacirasevanāt // 6.208 //
 
-<cintāmaṇirasaḥ>  
+\<cintāmaṇirasaḥ>  
 rasaṃ gandhaṃ mṛtaṃ śulbaṃ mṛtamabhraṃ phalatrikam /  
-tryūṣaṇaṃ bījajaipālaṃ samaṃ khalve vimardayet // Rmañj_6.209 //
+tryūṣaṇaṃ bījajaipālaṃ samaṃ khalve vimardayet // 6.209 //
 
 droṇapuṣpīrasairbhāvyaṃ śuṣkaṃ tadvastragālitam /  
-cintāmaṇiraso'pyeṣa ajīrṇānāṃ praśasyate // Rmañj_6.210 //
+cintāmaṇiraso'pyeṣa ajīrṇānāṃ praśasyate // 6.210 //
 
 jvaram aṣṭavidhaṃ hanti sarvaśūleṣu śasyate /  
-guñjaiko vā dviguṃjo vā āmarogaharaḥ paraḥ // Rmañj_6.211 //
+guñjaiko vā dviguṃjo vā āmarogaharaḥ paraḥ // 6.211 //
 
-<rājavallabharasaḥ>
-
-rasaniṣkaikagandhaikaṃ niṣkamātraḥ pradīpanaḥ // Rmañj_6.212 //
+\<rājavallabharasaḥ> rasaniṣkaikagandhaikaṃ niṣkamātraḥ pradīpanaḥ // 6.212 //
 
 sārdhaṃ palaṃ pradātavyaṃ cūlikālavaṇaṃ bhiṣak /  
-khalve saṃmardayettattu śuṣkavastreṇa gālayet // Rmañj_6.213 //
+khalve saṃmardayettattu śuṣkavastreṇa gālayet // 6.213 //
 
 māṣamātraṃ pradātavyo muktamāṃsādijārakaḥ /  
-ajīrṇeṣu tridoṣeṣu deyo'yaṃ rājavallabhaḥ // Rmañj_6.214 //
+ajīrṇeṣu tridoṣeṣu deyo'yaṃ rājavallabhaḥ // 6.214 //
 
-<trinetrākhyarasaḥ>  
+\<trinetrākhyarasaḥ>  
 ṭaṅkaṇaṃ hāriṇaṃ śṛṅgaṃ svarṇaṃ śulbaṃ mṛtaṃ rasam /  
-dinaikamārdrakadrāvairmardya ruddhvā puṭe pacet // Rmañj_6.215 //
+dinaikamārdrakadrāvairmardya ruddhvā puṭe pacet // 6.215 //
 
 trinetrākhyo raso nāmnā māṣaikaṃ madhusarpiṣā /  
 saindhavaṃ jīrakaṃ hiṅgumadhvājyābhyāṃ lihedanu /  
-paktiśūlaharaṃ khyātaṃ yāmamātrānna saṃśayaḥ // Rmañj_6.216 //
+paktiśūlaharaṃ khyātaṃ yāmamātrānna saṃśayaḥ // 6.216 //
 
-<mehavajrarasaḥ>  
+\<mehavajrarasaḥ>  
 bhasma sūtaṃ mṛtaṃ kāntaṃ śulbabhasma śilājatu /  
-śuddhatāpyaṃ śilā vyoṣaṃ triphalāṅkolabījakam // Rmañj_6.217 //
+śuddhatāpyaṃ śilā vyoṣaṃ triphalāṅkolabījakam // 6.217 //
 
 kapittharajanīcūrṇaṃ bhṛṅgarājena bhāvayet /  
-viṃśadvāraṃ viśoṣyātha madhuyuktaṃ lihetsadā // Rmañj_6.218 //
+viṃśadvāraṃ viśoṣyātha madhuyuktaṃ lihetsadā // 6.218 //
 
 niṣkamātraṃ lihenmehī mehavajro mahārasaḥ /  
-mahānimbasya bījāni piṣṭvā karṣamitāni ca // Rmañj_6.219 //
+mahānimbasya bījāni piṣṭvā karṣamitāni ca // 6.219 //
 
 palaṃ taṇḍulatoyena ghṛtaniṣkadvayena ca /  
-ekīkṛtya pibettoyaṃ hanti mehaṃ cirotthitam // Rmañj_6.220 //
+ekīkṛtya pibettoyaṃ hanti mehaṃ cirotthitam // 6.220 //
 
-<indravaṭīrasaḥ>  
+\<indravaṭīrasaḥ>  
 mṛtaṃ sūtaṃ mṛtaṃ vaṃgamarjunasya tvacānvitam /  
-tulyāṃśaṃ mardayet khalve śālmalyā mūlajair dravaiḥ // Rmañj_6.221 //
+tulyāṃśaṃ mardayet khalve śālmalyā mūlajair dravaiḥ // 6.221 //
 
 dinānte vaṭikā kāryā māṣamātrā pramehahā /  
-eṣā indravaṭī nāmnā madhumehapraśāntaye // Rmañj_6.222 //
+eṣā indravaṭī nāmnā madhumehapraśāntaye // 6.222 //
 
-<rasendramaṅgalarasaḥ>  
+\<rasendramaṅgalarasaḥ>  
 tālasattvaṃ mṛtaṃ tāmraṃ mṛtaṃ lohaṃ mṛtaṃ rasam /  
-hatamabhraṃ hataṃ tāraṃ gandhaṃ tutthaṃ manaḥśilā // Rmañj_6.223 //
+hatamabhraṃ hataṃ tāraṃ gandhaṃ tutthaṃ manaḥśilā // 6.223 //
 
 sauvīrāñjanakāsīsaṃ nīlībhallātakāni ca /  
-śilājatvarkamūlaṃ tu kadalīkandacitrakam // Rmañj_6.224 //
+śilājatvarkamūlaṃ tu kadalīkandacitrakam // 6.224 //
 
 tvacam aṅkolajāṃ kṛṣṇāṃ kṛṣṇadhattūramūlakam /  
-avalgujāni bījāni gaurīmādhvīphalāni ca // Rmañj_6.225 //
+avalgujāni bījāni gaurīmādhvīphalāni ca // 6.225 //
 
 hemāhvāṃ phenajātyāṃ ca phalinīṃ viṣatindukam /  
-tailinyo lohakiṭṭaṃ ca purāṇamamṛtaṃ ca tat // Rmañj_6.226 //
+tailinyo lohakiṭṭaṃ ca purāṇamamṛtaṃ ca tat // 6.226 //
 
 tvacā ca mīnakākṣasya punaruktaṃ palaṃ pṛthak /  
-tailinyo vaṭakāstāsu sarvamekatra cūrṇayet // Rmañj_6.227 //
+tailinyo vaṭakāstāsu sarvamekatra cūrṇayet // 6.227 //
 
 khalve nidhāya dātavyā punareṣāṃ ca bhāvanā /  
-brahmadaṇḍī śikhāpuṅkhā devadālī ca nīlikā // Rmañj_6.228 //
+brahmadaṇḍī śikhāpuṅkhā devadālī ca nīlikā // 6.228 //
 
 vāṇaśonā nṛpataru nimbasāro vibhītakaḥ /  
-karañjo bhṛṅgarājaśca gāyatrī tintaḍīphalam // Rmañj_6.229 //
+karañjo bhṛṅgarājaśca gāyatrī tintaḍīphalam // 6.229 //
 
 malayūmūlameteṣāṃ tisrastisrastu bhāvanāḥ /  
-dātavyā kuppikāṃ kṛtvā samyak saṃśoṣya cātape // Rmañj_6.230 //
+dātavyā kuppikāṃ kṛtvā samyak saṃśoṣya cātape // 6.230 //
 
 bhāṇḍe taddhārayedbhāṇḍaṃ mudritaṃ cātha kārayet /  
-yāmaṃ mandāgninā pacyāt puṭamadhye hyasau rasaḥ // Rmañj_6.231 //
+yāmaṃ mandāgninā pacyāt puṭamadhye hyasau rasaḥ // 6.231 //
 
 puṇḍarīkaṃ nihantyeva nātra kāryā vicāraṇā /  
-dvimāsābhyantare puṃsāmapathyaṃ na tu bhojayet // Rmañj_6.232 //
+dvimāsābhyantare puṃsāmapathyaṃ na tu bhojayet // 6.232 //
 
 rogāḥ sarve vilīyante kuṣṭhāni sakalāni ca /  
-bhānubhaktipravṛttānāṃ gurubhaktikṛtāṃ sadā // Rmañj_6.233 //
+bhānubhaktipravṛttānāṃ gurubhaktikṛtāṃ sadā // 6.233 //
 
 rasendramaṃgalo nāmnā raso'yaṃ prakaṭīkṛtaḥ /  
-anugrahāya bhaktānāṃ śivena karuṇātmanā // Rmañj_6.234 //
+anugrahāya bhaktānāṃ śivena karuṇātmanā // 6.234 //
 
-<sarveśvararasaḥ>  
+\<sarveśvararasaḥ>  
 mṛtatāmrābhralohānāṃ hiṅgulaṃ ca palaṃ palam /  
-jambīronmattabhārgībhiḥ snuhyarkaviṣamuṣṭibhiḥ // Rmañj_6.235 //
+jambīronmattabhārgībhiḥ snuhyarkaviṣamuṣṭibhiḥ // 6.235 //
 
 mardyaṃ hayārijair drāvaiḥ pratyekaṃ ca dinaṃ dinam /  
-evaṃ saptadinaṃ mardyaṃ tadgolaṃ vastraveṣṭitam // Rmañj_6.236 //
+evaṃ saptadinaṃ mardyaṃ tadgolaṃ vastraveṣṭitam // 6.236 //
 
 vālukāyantragaṃ svedyaṃ tridinaṃ laghuvahṇinā /  
-ādāya cūrṇayet sarvaṃ palaikaṃ yojayedviṣam // Rmañj_6.237 //
+ādāya cūrṇayet sarvaṃ palaikaṃ yojayedviṣam // 6.237 //
 
 dvipalaṃ pippalīcūrṇamiśraṃ sarveśvaraṃ rasam /  
-dviguñjaṃ lehayet kṣaudrair munimaṇḍalakuṣṭhanut // Rmañj_6.238 //
+dviguñjaṃ lehayet kṣaudrair munimaṇḍalakuṣṭhanut // 6.238 //
 
 vākucī caiva dārū ca karṣamātraṃ vicūrṇitam /  
-lihed eraṇḍatailena hyanupānaṃ sukhāvaham // Rmañj_6.239 //
+lihed eraṇḍatailena hyanupānaṃ sukhāvaham // 6.239 //
 
 raktādhikye sirāmokṣaḥ pāde bāhau lalāṭake /  
-kartavyo dṛṣṭirogeṣu kuṣṭhināṃ ca viśeṣataḥ // Rmañj_6.240 //
+kartavyo dṛṣṭirogeṣu kuṣṭhināṃ ca viśeṣataḥ // 6.240 //
 
 balino bahudoṣasya vayaḥsthasya śarīriṇaḥ /  
-etatpramāṇamicchanti prasthaṃ śoṇitamokṣaṇe // Rmañj_6.241 //
+etatpramāṇamicchanti prasthaṃ śoṇitamokṣaṇe // 6.241 //
 
 vyabhre varṣāsu vidyāttu grīṣmakāle tu śītale /  
-hemantakāle madhyāhne śastrakālāstrayaḥ smṛtāḥ // Rmañj_6.242 //
+hemantakāle madhyāhne śastrakālāstrayaḥ smṛtāḥ // 6.242 //
 
-<taleśvararasaḥ (1)>  
+\<taleśvararasaḥ (1)>  
 karṣā dvādaśa tālasya kūṣmāṇḍarasasaṃbhṛte /  
-svedayed dolikāyantre yāvattoyaṃ na vidyate // Rmañj_6.243 //
+svedayed dolikāyantre yāvattoyaṃ na vidyate // 6.243 //
 
 paścāttaṃ śoṣayetkhalve sūtaṃ karṣadvayaṃ kṣipet /  
-gharṣayed bahudhā tattu yāvatkajjalikā bhavet // Rmañj_6.244 //
+gharṣayed bahudhā tattu yāvatkajjalikā bhavet // 6.244 //
 
 snuhīkṣīraṃ ravikṣīraṃ chāgī gokṣuravākucī /  
-pātālagaruḍāṅkolacakramardakahijjalāḥ // Rmañj_6.245 //
+pātālagaruḍāṅkolacakramardakahijjalāḥ // 6.245 //
 
 kumāryunmattabhallātatriphalāmbupunarnavāḥ /  
-nimbatvag ebhir bhaiṣajyaiḥ puṭanācca trayaṃ trayam // Rmañj_6.246 //
+nimbatvag ebhir bhaiṣajyaiḥ puṭanācca trayaṃ trayam // 6.246 //
 
 ṣaṭkarṣaṃ kalikācūrṇaṃ haṇḍikāyāṃ tu dhārayet /  
-caturthāṃśamadhaḥ sthāpyaṃ madhye sthāpyaṃ tu tālakam // Rmañj_6.247 //
+caturthāṃśamadhaḥ sthāpyaṃ madhye sthāpyaṃ tu tālakam // 6.247 //
 
 paścāduparicūrṇaṃ tu sarvaṃ sthāpyaṃ prayatnataḥ /  
-haṇḍikāṃ kaṇṭhaparyantāṃ kumārīrasayogataḥ // Rmañj_6.248 //
+haṇḍikāṃ kaṇṭhaparyantāṃ kumārīrasayogataḥ // 6.248 //
 
 pūrayecca tato mudrāṃ dṛḍhāṃ kuryātprayatnataḥ /  
-tasyopari śilāṃ dattvā dṛḍhā na ca caledyathā // Rmañj_6.249 //
+tasyopari śilāṃ dattvā dṛḍhā na ca caledyathā // 6.249 //
 
 dīpāgnā caturyāmaṃ viṃśadyāmaṃ haṭhāgninā /  
-svāṅgaśītalamuddhṛtya kuṣṭhe tāleśvaro rasaḥ // Rmañj_6.250 //
+svāṅgaśītalamuddhṛtya kuṣṭhe tāleśvaro rasaḥ // 6.250 //
 
 kuṣṭhanāśaḥ paraḥ khyāto bhairavānandayoginā /  
-pathyaṃ mudgāmbuśālyannaṃ bhiṣagatra prayojayet // Rmañj_6.251 //
+pathyaṃ mudgāmbuśālyannaṃ bhiṣagatra prayojayet // 6.251 //
 
-<tāleśvararasaḥ (2)>
-
-sūto dvau valgujā trīṇi kaṇā viśvā trikaṃ trikam // Rmañj_6.252 //
+\<tāleśvararasaḥ (2)> sūto dvau valgujā trīṇi kaṇā viśvā trikaṃ trikam // 6.252 //
 
 sārdhaikaṃ brahmaputrasya maricasya catuṣṭayam /  
-ekaikaṃ nimbadhattūrabījato gandhakatrayam // Rmañj_6.253 //
+ekaikaṃ nimbadhattūrabījato gandhakatrayam // 6.253 //
 
 jātīṭaṅkaṇatālāyā bhāgā daśa daśa smṛtāḥ /  
-yuktyā sarvaṃ vimardyāthāmṛtāsvarasabhāvitāḥ // Rmañj_6.254 //
+yuktyā sarvaṃ vimardyāthāmṛtāsvarasabhāvitāḥ // 6.254 //
 
 saptadhā śoṣayitvātha dhattūrasyaiva dāpayet /  
-saṃmardya golakaṃ sārdraṃ dhattūrair veṣṭayeddalaiḥ // Rmañj_6.255 //
+saṃmardya golakaṃ sārdraṃ dhattūrair veṣṭayeddalaiḥ // 6.255 //
 
 gomaye veṣṭayettacca kukkuṭākhyapuṭe pacet /  
-rasaḥ kuṣṭhaharaḥ sevyaḥ sarvadā bhojanapriyaiḥ // Rmañj_6.256 //
+rasaḥ kuṣṭhaharaḥ sevyaḥ sarvadā bhojanapriyaiḥ // 6.256 //
 
-<svarṇakṣīrīrasaḥ>  
+\<svarṇakṣīrīrasaḥ>  
 hemāhvāṃ pañcapalikāṃ kṣiptvā takraghaṭe pacet /  
-takre jīrṇe samuddhṛtya punaḥ kṣīraghaṭe pacet // Rmañj_6.257 //
+takre jīrṇe samuddhṛtya punaḥ kṣīraghaṭe pacet // 6.257 //
 
 kṣīre jīrṇe samuddhṛtya kṣālayitvā viśoṣayet /  
-cūrṇitaṃ tatpañcapalaṃ maricānāṃ paladvayam // Rmañj_6.258 //
+cūrṇitaṃ tatpañcapalaṃ maricānāṃ paladvayam // 6.258 //
 
 palaikaṃ mūrchitaṃ sūtam ekīkṛtvā ca bhakṣayet /  
-niṣkaikaṃ suptikuṣṭhārtaḥ svarṇakṣīrīraso hyayam // Rmañj_6.259 //
+niṣkaikaṃ suptikuṣṭhārtaḥ svarṇakṣīrīraso hyayam // 6.259 //
 
 <śūlagajakesarīrasaḥ>  
 śuddhasūtaṃ dvidhā gandhaṃ yāmaikaṃ mardayed dṛḍham /  
-tāmrabhasma dvayostulyaṃ sampuṭe taṃ nirodhayet // Rmañj_6.260 //
+tāmrabhasma dvayostulyaṃ sampuṭe taṃ nirodhayet // 6.260 //
 
 ūrdhvādholavaṇaṃ dattvā mṛdbhāṇḍe dhārayedbhiṣak /  
-tato gajapuṭe paktvā svāṅgaśītaṃ samuddharet // Rmañj_6.261 //
+tato gajapuṭe paktvā svāṅgaśītaṃ samuddharet // 6.261 //
 
 sampuṭaṃ cūrṇayet sūkṣmaṃ parṇakhaṇḍe dviguñjake /  
-bhakṣayecchūlapīḍārthe hiṅguśuṇṭhīsajīrakam // Rmañj_6.262 //
+bhakṣayecchūlapīḍārthe hiṅguśuṇṭhīsajīrakam // 6.262 //
 
 vacāmaricajaṃ cūrṇaṃ karṣamuṣṇajalaiḥ pibet /  
-asādhyaṃ sādhayecchūlaṃ rasaḥ syācchūlakesarī // Rmañj_6.263 //
+asādhyaṃ sādhayecchūlaṃ rasaḥ syācchūlakesarī // 6.263 //
 
 vyāyāmaṃ maithunaṃ madyaṃ lavaṇaṃ kaṭukāni ca /  
-vegarodhaṃ śukrarodhaṃ varjayecchūlavānnaraḥ // Rmañj_6.264 //
+vegarodhaṃ śukrarodhaṃ varjayecchūlavānnaraḥ // 6.264 //
 
-<brahmarasaḥ>  
+\<brahmarasaḥ>  
 bhāgaikaṃ mūrchitaṃ sūtaṃ gandhāvalgujacitrakān /  
-cūrṇaṃ tu brahmabījānāṃ pratidvādaśabhāgikam // Rmañj_6.265 //
+cūrṇaṃ tu brahmabījānāṃ pratidvādaśabhāgikam // 6.265 //
 
 bhāgāṃstriṃśadguḍasyāpi kṣaudreṇa guṭikā kṛtā /  
-ayaṃ brahmaraso nāmnā brahmahatyāvināśanaḥ // Rmañj_6.266 //
+ayaṃ brahmaraso nāmnā brahmahatyāvināśanaḥ // 6.266 //
 
 dviniṣkabhakṣaṇāddhanti prasuptiṃ kuṣṭhamaṇḍalam /  
-pātālagaruḍīmūlaṃ jale piṣṭvā pibedanu // Rmañj_6.267 //
+pātālagaruḍīmūlaṃ jale piṣṭvā pibedanu // 6.267 //
 
-<indudhararasaḥ>  
+\<indudhararasaḥ>  
 śuddhaṃ sūtaṃ samaṃ gandhaṃ tutthaṃ ca mṛtatāmrakam /  
-marditaṃ vākucīkvāthairdinaikaṃ vaṭakīkṛtam // Rmañj_6.268 //
+marditaṃ vākucīkvāthairdinaikaṃ vaṭakīkṛtam // 6.268 //
 
 niṣkamātraṃ sadā khādecchvetaghnendudharo rasaḥ /  
-vākucītailakarṣaikaṃ sakṣaudramanupāyayet // Rmañj_6.269 //
+vākucītailakarṣaikaṃ sakṣaudramanupāyayet // 6.269 //
 
-<pāribhadrarasaḥ>  
+\<pāribhadrarasaḥ>  
 mūrchitaṃ sūtakaṃ dhātrīphalaṃ nimbasya cāharet /  
 tulyāṃśaṃ khādirakvāthairdinaṃ mardyaṃ ca bhakṣayet /  
-niṣkaikaṃ dadrukuṣṭhaghnaḥ pāribhadrāhvayo rasaḥ // Rmañj_6.270 //
+niṣkaikaṃ dadrukuṣṭhaghnaḥ pāribhadrāhvayo rasaḥ // 6.270 //
 
 <śvetārirasaḥ>  
 śuddhaṃ sūtaṃ samaṃ gandhaṃ triphalābhraṃ ca vākucī /  
-bhallātaṃ ca śilā kṛṣṇā nimbabījaṃ samaṃ samam // Rmañj_6.271 //
+bhallātaṃ ca śilā kṛṣṇā nimbabījaṃ samaṃ samam // 6.271 //
 
 mardayedbhṛṅgajadrāvaiḥ peṣyaṃ śoṣyaṃ punaḥ punaḥ /  
-itthaṃ kuryāt trisaptāhaṃ rasaṃ śvetāriko bhavet // Rmañj_6.272 //
+itthaṃ kuryāt trisaptāhaṃ rasaṃ śvetāriko bhavet // 6.272 //
 
-madhvājyaiḥ khādayenniṣkaṃ śvetakuṣṭhaṃ vināśayet // Rmañj_6.273 //
-<kālāgnirudrarasaḥ>  
+madhvājyaiḥ khādayenniṣkaṃ śvetakuṣṭhaṃ vināśayet // 6.273 //
+
+\<kālāgnirudrarasaḥ>  
 sūtābhraṃ tāmratīkṣṇānāṃ bhasma mākṣikagandhakam /  
-vandhyākarkoṭakīdrāvai raso mardyo dināvadhi // Rmañj_6.274 //
+vandhyākarkoṭakīdrāvai raso mardyo dināvadhi // 6.274 //
 
 vandhyākarkoṭakīkande kṣiptvā liptvā mṛdā bahiḥ /  
-bhūdharākhye puṭe pācyaṃ dinaikaṃ tu vicūrṇayet // Rmañj_6.275 //
+bhūdharākhye puṭe pācyaṃ dinaikaṃ tu vicūrṇayet // 6.275 //
 
 daśamāṃśaṃ viṣaṃ yojyaṃ māṣamātraṃ ca bhakṣayet /  
-rasaḥ kālāgnirudro'yaṃ daśāhena visarpanut // Rmañj_6.276 //
+rasaḥ kālāgnirudro'yaṃ daśāhena visarpanut // 6.276 //
 
 pippalīmadhusaṃyuktaṃ hyanupānaṃ prakalpayet /  
-<makaradhvajarasaḥ>  
-svarṇādaṣṭaguṇaṃ sūtaṃ mardayed dvitvagandhakam // Rmañj_6.277 //
+\<makaradhvajarasaḥ>  
+svarṇādaṣṭaguṇaṃ sūtaṃ mardayed dvitvagandhakam // 6.277 //
 
 raktakārpāsakusumaiḥ kumāryāstridinaṃ tataḥ /  
-śuṣkaṃ kācaghaṭe ruddhvā vālukāyantragaṃ haṭhāt // Rmañj_6.278 //
+śuṣkaṃ kācaghaṭe ruddhvā vālukāyantragaṃ haṭhāt // 6.278 //
 
 bhasma kuryādrasendrasya navārkakiraṇopamam /  
-bhāgo'sya bhāgāścatvāraḥ karpūrasya suśobhanāḥ // Rmañj_6.279 //
+bhāgo'sya bhāgāścatvāraḥ karpūrasya suśobhanāḥ // 6.279 //
 
 lavaṅgaṃ maricaṃ jātīphalaṃ karpūramātrayā /  
-melayenmṛganābhiṃ ca gadyāṇakamitāṃ tataḥ // Rmañj_6.280 //
+melayenmṛganābhiṃ ca gadyāṇakamitāṃ tataḥ // 6.280 //
 
 ślakṣṇapiṣṭo rasaḥ śrīmāñjāyate makaradhvajaḥ /  
-vallaṃ valladvayaṃ vāsya tāmbūladalasaṃyutam // Rmañj_6.281 //
+vallaṃ valladvayaṃ vāsya tāmbūladalasaṃyutam // 6.281 //
 
 bhakṣayenmadhuraṃ snigdhaṃ laghumāṃsamavātulam /  
-śṛtaṃ śītaṃ sitāyuktaṃ dugdhaṃ godhūmam ājyakam // Rmañj_6.282 //
+śṛtaṃ śītaṃ sitāyuktaṃ dugdhaṃ godhūmam ājyakam // 6.282 //
 
 māṣāśca piṣṭamaparaṃ madyāni vividhāni ca /  
-karotyagnibalaṃ puṃsāṃ valīpalitanāśanaḥ // Rmañj_6.283 //
+karotyagnibalaṃ puṃsāṃ valīpalitanāśanaḥ // 6.283 //
 
 medhāyuḥkāntijanakaḥ kāmoddīpanakṛnmahān /  
-abhyāsāt sādhakaḥ strīṇāṃ śataṃ jayati nityaśaḥ // Rmañj_6.284 //
+abhyāsāt sādhakaḥ strīṇāṃ śataṃ jayati nityaśaḥ // 6.284 //
 
 ratikāle ratānte vā punaḥ sevyo rasottamaḥ /  
-madahāniṃ karotyeṣa pramadānāṃ suniścitam // Rmañj_6.285 //
+madahāniṃ karotyeṣa pramadānāṃ suniścitam // 6.285 //
 
 kṛtrimaṃ sthāvaraviṣaṃ jaṃgamaṃ viṣavārijam /  
-na vikārāya bhavati sādhakānāṃ ca vatsarāt // Rmañj_6.286 //
+na vikārāya bhavati sādhakānāṃ ca vatsarāt // 6.286 //
 
 mṛtyuñjayo yathābhyāsānmṛtyuṃ jayati dehinām /  
-tathāyaṃ sādhakendrasya jarāmaraṇanāśanaḥ // Rmañj_6.287 //
+tathāyaṃ sādhakendrasya jarāmaraṇanāśanaḥ // 6.287 //
 
-<madanakāmadevarasaḥ>  
+\<madanakāmadevarasaḥ>  
 tāraṃ vajraṃ suvarṇaṃ ca tāmraṃ ca sūtagandhakam /  
-lohaṃ ca kramavṛddhāni kuryādetāni mātrayā // Rmañj_6.288 //
+lohaṃ ca kramavṛddhāni kuryādetāni mātrayā // 6.288 //
 
 vimardya kanyakādrāvairnyasetkācamaye ghaṭe /  
-mudritaṃ piṭharīmadhye dhārayetsaindhavairbhṛte // Rmañj_6.289 //
+mudritaṃ piṭharīmadhye dhārayetsaindhavairbhṛte // 6.289 //
 
 piṭharīṃ mudrayetsamyak tataś cullyāṃ niveśayet /  
-vahniṃ śanaiḥ śanaiḥ kuryāddinaikaṃ tata uddharet // Rmañj_6.290 //
+vahniṃ śanaiḥ śanaiḥ kuryāddinaikaṃ tata uddharet // 6.290 //
 
 svāṅgaśītaṃ ca saṃcūrṇya bhāvayedarkadugdhakaiḥ /  
-aśvagandhā ca kaṅkolī vānarī muśalīkṣuraḥ // Rmañj_6.291 //
+aśvagandhā ca kaṅkolī vānarī muśalīkṣuraḥ // 6.291 //
 
 trivāraṃ svarasaṃ bhāvyaṃ śatāvaryā vibhāvayet /  
-padmakandakaserūṇāṃ rasair bhāvyaṃ tu ekadhā // Rmañj_6.292 //
+padmakandakaserūṇāṃ rasair bhāvyaṃ tu ekadhā // 6.292 //
 
 kastūrīvyoṣakapūraiḥ kaṅkolailālavaṃgakam /  
-pūrvacūrṇādaṣṭamāṃśamitacūrṇaṃ vimiśrayet // Rmañj_6.293 //
+pūrvacūrṇādaṣṭamāṃśamitacūrṇaṃ vimiśrayet // 6.293 //
 
 sarvaiḥ samāṃ śarkarāṃ ca dattvā śāṇonmitaṃ dadet /  
-godugdhadvipalenaiva madhurāhārasevinaḥ // Rmañj_6.294 //
+godugdhadvipalenaiva madhurāhārasevinaḥ // 6.294 //
 
 asya prabhāvāt saundaryyaṃ balaṃ tejo vivardhate /  
-taruṇī ramate bahvīrvīryahānirna jāyate // Rmañj_6.295 //
+taruṇī ramate bahvīrvīryahānirna jāyate // 6.295 //
 
-<pūrṇendurasaḥ>  
+\<pūrṇendurasaḥ>  
 śālmalyutthair dravair mardya pakṣaikaṃ śuddhasūtakam /  
-yāmadvayaṃ pacedājye vastre baddhvātha mardayet // Rmañj_6.296 //
+yāmadvayaṃ pacedājye vastre baddhvātha mardayet // 6.296 //
 
 dinaikaṃ śālmalidrāvair mardayitvā vaṭīṃ kṛtām /  
-veṣṭayennāgavallyā ca niḥkṣipet kācabhājane // Rmañj_6.297 //
+veṣṭayennāgavallyā ca niḥkṣipet kācabhājane // 6.297 //
 
 bhājanaṃ śālmalīdrāvaiḥ pūrṇaṃ yāmadvayaṃ pacet /  
-vālukāyaṃtramadhye tu drave jīrṇe samuddharet // Rmañj_6.298 //
+vālukāyaṃtramadhye tu drave jīrṇe samuddharet // 6.298 //
 
 dviguñjaṃ bhakṣayetprātarnāgavallīdalāntare /  
-muśalīṃ sasitāṃ kṣīraiḥ palaikaṃ pāyayedanu // Rmañj_6.299 //
+muśalīṃ sasitāṃ kṣīraiḥ palaikaṃ pāyayedanu // 6.299 //
 
 rasaḥ pūrṇendunāmāyaṃ samyag vīryakaro bhavet /  
-kāminīnāṃ sahasraikaṃ naraḥ kāmayate dhruvam // Rmañj_6.300 //
+kāminīnāṃ sahasraikaṃ naraḥ kāmayate dhruvam // 6.300 //
 
-<kāminīmadabhañjanarasaḥ>  
+\<kāminīmadabhañjanarasaḥ>  
 śuddhaṃ sūtaṃ samaṃ gandhaṃ tryahaṃ kahlārajadravaiḥ /  
-marditaṃ vālukāyantre yāmaiḥ kūpīgataṃ pacet // Rmañj_6.301 //
+marditaṃ vālukāyantre yāmaiḥ kūpīgataṃ pacet // 6.301 //
 
 raktāṅgasya dravairbhāvyaṃ dinaikaṃ tu sitāyutam /  
-yatheṣṭaṃ bhakṣayeccānu kāmayetkāminīśatam // Rmañj_6.302 //
+yatheṣṭaṃ bhakṣayeccānu kāmayetkāminīśatam // 6.302 //
 
-<madanodayarasa>  
+\<madanodayarasa>  
 śuddhaṃ sūtaṃ samaṃ gandhaṃ raktotpaladaladravaiḥ /  
-yāmaṃ mardyaṃ punargandhaṃ pūrvād ardhaṃ viniṣkṣipet // Rmañj_6.303 //
+yāmaṃ mardyaṃ punargandhaṃ pūrvād ardhaṃ viniṣkṣipet // 6.303 //
 
 dinaikaṃ mardayettattu punargandhaṃ ca mardayet /  
-pūrvadrāvairdinaikaṃ tu kācakupyāṃ nirudhya ca // Rmañj_6.304 //
+pūrvadrāvairdinaikaṃ tu kācakupyāṃ nirudhya ca // 6.304 //
 
 dinaikaṃ vālukāyantre pakvam uddhṛtya bhakṣayet /  
-pañcaguñjā sitā sārddhaṃ raso'yaṃ madanodayaḥ // Rmañj_6.305 //
+pañcaguñjā sitā sārddhaṃ raso'yaṃ madanodayaḥ // 6.305 //
 
 samūlaṃ vānarībījaṃ muśalī śarkarāsamam /  
-gavāṃ kṣīreṇa tatpeyaṃ palārddhamanupānakam // Rmañj_6.306 //
+gavāṃ kṣīreṇa tatpeyaṃ palārddhamanupānakam // 6.306 //
 
-<anaṅgasundararasaḥ>  
+\<anaṅgasundararasaḥ>  
 paladvayaṃ dvayaṃ śuddhaṃ pāradaṃ gandhakaṃ tathā /  
-mṛtahemnastu karṣaikaṃ palaikaṃ mṛtatāmrakam // Rmañj_6.307 //
+mṛtahemnastu karṣaikaṃ palaikaṃ mṛtatāmrakam // 6.307 //
 
 mṛtatāraṃ caturniṣkaṃ mardyaṃ pañcāmṛtairdinam /  
-ruddhvā tu vai puṭe paścāddinaikaṃ tu samuddharet // Rmañj_6.308 //
+ruddhvā tu vai puṭe paścāddinaikaṃ tu samuddharet // 6.308 //
 
 piṣṭvā pañcāmṛtaiḥ kuryādvaṭikāṃ badarākṛtim /  
-anaṅgasundaro nāma paraṃ puṣṭipradāyakaḥ // Rmañj_6.309 //
+anaṅgasundaro nāma paraṃ puṣṭipradāyakaḥ // 6.309 //
 
-<kāmeśvararasaḥ>  
+\<kāmeśvararasaḥ>  
 samyaṅmāritamabhrakaṃ kaṭphalaṃ kuṣṭhāśvagandhāmṛtā methī mocaraso vidārimuśalī gokṣūrakaṃ kṣūrakam /  
-rambhākandaśatāvarī hyajamudā māṣāstilā dhānyakaṃ yaṣṭī nāgabalā kacūramadanaṃ jātīphalaṃ saindhavam // Rmañj_6.310 //
+rambhākandaśatāvarī hyajamudā māṣāstilā dhānyakaṃ yaṣṭī nāgabalā kacūramadanaṃ jātīphalaṃ saindhavam // 6.310 //
 
 bhārṅgī karkaṭaśṛṅgikā trikaṭukaṃ jīradvayaṃ citrakaṃ cāturjātapunarnavā gajakaṇā drākṣā śaṭī vāsakam /  
-śālmalyandhriphalatrikaṃ kapibhavaṃ bījaṃ samaṃ cūrṇayeccūrṇāṃśā vijayā sitā dviguṇitā madhvājyayoḥ piṇḍitam // Rmañj_6.311 //
+śālmalyandhriphalatrikaṃ kapibhavaṃ bījaṃ samaṃ cūrṇayeccūrṇāṃśā vijayā sitā dviguṇitā madhvājyayoḥ piṇḍitam // 6.311 //
 
 karṣārddhā guṭikāvaleham athavā sevyaṃ sadā sarvathā peyaṃ kṣīrasitā tu vīryakaraṇaṃ stambho'pyayaṃ kāminī /  
-rāmāvaśyakaraṃ sukhātisukhadaṃ prauḍhāṅganādrāvakam kṣīṇe puṣṭikaraṃ kṣaye kṣayaharaṃ sarvāmayadhvaṃsanam // Rmañj_6.312 //
+rāmāvaśyakaraṃ sukhātisukhadaṃ prauḍhāṅganādrāvakam kṣīṇe puṣṭikaraṃ kṣaye kṣayaharaṃ sarvāmayadhvaṃsanam // 6.312 //
 
 kāsaśvāsamahātisāraśamanaṃ mandāgnisaṃdīpanaṃ dhātorvṛddhikaraṃ rasāyanavaraṃ nāstyanyadasmātparam /  
-arśāṃsi grahaṇīpramehanicayaśleṣmātiraktapraṇun nityānandakaraṃ viśeṣaviduṣāṃ vācāṃ vilāsodbhavam // Rmañj_6.313 //
+arśāṃsi grahaṇīpramehanicayaśleṣmātiraktapraṇun nityānandakaraṃ viśeṣaviduṣāṃ vācāṃ vilāsodbhavam // 6.313 //
 
 abhyāsena nihanti mṛtyupalitaṃ kāmeśvaro vatsarāt sarveṣāṃ hitakārako nigaditaḥ śrīvaidyanāthena yaḥ /  
-vṛddhānāṃ madanodayodayakaraḥ prauḍhāṅganāsaṅgame siṃho'yaṃ samadṛṣṭiḥ pratyayakaro bhūpaiḥ sadā sevyatām // Rmañj_6.314 //
+vṛddhānāṃ madanodayodayakaraḥ prauḍhāṅganāsaṅgame siṃho'yaṃ samadṛṣṭiḥ pratyayakaro bhūpaiḥ sadā sevyatām // 6.314 //
 
-<ajīrṇakaṇṭakarasaḥ>  
+\<ajīrṇakaṇṭakarasaḥ>  
 śuddhaṃ sūtaṃ viṣaṃ gandhaṃ samacūrṇaṃ vicūrṇayet /  
-maricaṃ sarvatulyāṃśaṃ kaṇṭakāryāḥ phaladravaiḥ // Rmañj_6.315 //
+maricaṃ sarvatulyāṃśaṃ kaṇṭakāryāḥ phaladravaiḥ // 6.315 //
 
 mardayedbhāvayetsarvānekaviṃśativārakān /  
-vaṭīṃ guñjātrayāṃ khādetsarvājīrṇapraśāntaye // Rmañj_6.316 //
+vaṭīṃ guñjātrayāṃ khādetsarvājīrṇapraśāntaye // 6.316 //
 
-<udayabhāskararasaḥ>  
+\<udayabhāskararasaḥ>  
 gandhakena mṛtaṃ tāmraṃ daśabhāgaṃ samuddharet /  
-ūṣaṇaṃ pañcabhāgaṃ syādamṛtaṃ ca dvibhāgakam // Rmañj_6.317 //
+ūṣaṇaṃ pañcabhāgaṃ syādamṛtaṃ ca dvibhāgakam // 6.317 //
 
 ślakṣṇacūrṇīkṛtaṃ sarvaṃ raktikaikapramāṇataḥ /  
-dātavyaṃ kuṣṭhine samyaganupānasya yogataḥ // Rmañj_6.318 //
+dātavyaṃ kuṣṭhine samyaganupānasya yogataḥ // 6.318 //
 
 galite sphuṭite caiva viṣūcyāṃ maṇḍale tathā /  
-vicarcikādadrupāmākuṣṭhāṣṭakapraśāntaye // Rmañj_6.319 //
+vicarcikādadrupāmākuṣṭhāṣṭakapraśāntaye // 6.319 //
 
-<raudrarasaḥ>  
+\<raudrarasaḥ>  
 śuddhaṃ sūtaṃ samaṃ gandhaṃ mardyaṃ yāmacatuṣṭayam /  
-nāgavallīrasairyuktaṃ meghanādapunarnavaiḥ // Rmañj_6.320 //
+nāgavallīrasairyuktaṃ meghanādapunarnavaiḥ // 6.320 //
 
 gomūtre pippalīyukte mardyaṃ ruddhvā puṭellaghu /  
-lihetkṣaudre raso raudro guñjāmātro'rbudaṃ jayet // Rmañj_6.321 //
+lihetkṣaudre raso raudro guñjāmātro'rbudaṃ jayet // 6.321 //
 
-<nityoditarasaḥ>  
+\<nityoditarasaḥ>  
 mṛtasūtārkalohābhraviṣagandhaṃ samaṃ samam /  
-sarvatulyāṃśabhallātaphalamekatra cūrṇayet // Rmañj_6.322 //
+sarvatulyāṃśabhallātaphalamekatra cūrṇayet // 6.322 //
 
 dravaiḥ sūraṇakandotthaiḥ khalve mardyaṃ dinatrayam /  
-māṣamātraṃ lihedājye rasaścārśāṃsi nāśayet // Rmañj_6.323 //
+māṣamātraṃ lihedājye rasaścārśāṃsi nāśayet // 6.323 //
 
 raso nityodito nāmnā gudodbhavakulāntakaḥ /  
-haste pāde mukhe nābhyāṃ gudavṛṣaṇayostathā // Rmañj_6.324 //
+haste pāde mukhe nābhyāṃ gudavṛṣaṇayostathā // 6.324 //
 
 śotho hṛtpārśvaśūlaṃ ca yasyāsādhyārśasāṃ hitaḥ /  
-asādhyasyāpi kartavyā cikitsā śaṅkaroditā // Rmañj_6.325 //
+asādhyasyāpi kartavyā cikitsā śaṅkaroditā // 6.325 //
 
-<arśakuṭhārarasaḥ>  
+\<arśakuṭhārarasaḥ>  
 śuddhasūtaṃ palaikaṃ tu dvipalaṃ śuddhagandhakam /  
-mṛtaṃ tāmraṃ mṛtaṃ lohaṃ pratyekaṃ tu palatrayam // Rmañj_6.326 //
+mṛtaṃ tāmraṃ mṛtaṃ lohaṃ pratyekaṃ tu palatrayam // 6.326 //
 
 tryūṣaṇaṃ lāṅgalī dantī pīlukaṃ citrakaṃ tathā /  
-pratyekaṃ dvipalaṃ yojyaṃ yavakṣāraṃ ca ṭaṅkaṇam // Rmañj_6.327 //
+pratyekaṃ dvipalaṃ yojyaṃ yavakṣāraṃ ca ṭaṅkaṇam // 6.327 //
 
 ubhau pañcapalau yojyau saindhavaṃ palapañcakam /  
-dvāviṃśatpalagomūtraṃ snuhīkṣīraṃ ca tatsamam // Rmañj_6.328 //
+dvāviṃśatpalagomūtraṃ snuhīkṣīraṃ ca tatsamam // 6.328 //
 
 mṛdvagninā pacetsarvaṃ sthālyāṃ yāvatsupiṇḍitam /  
-māṣadvayaṃ sadā khādedraso'pyarśaḥkuṭhārakaḥ // Rmañj_6.329 //
+māṣadvayaṃ sadā khādedraso'pyarśaḥkuṭhārakaḥ // 6.329 //
 
-<vidyādhararasaḥ>  
+\<vidyādhararasaḥ>  
 gandhakaṃ tālakaṃ tāpyaṃ mṛtaṃ tāmraṃ manaḥśilā /  
-śuddhaṃ sūtaṃ ca tulyāṃśaṃ mardayedbhāvayeddinam // Rmañj_6.330 //
+śuddhaṃ sūtaṃ ca tulyāṃśaṃ mardayedbhāvayeddinam // 6.330 //
 
 pippalyāśca kaṣāyeṇa vajrīkṣīreṇa bhāvayet /  
-vallaṃ ca bhakṣayet kṣaudraiḥ plīhagulmādikaṃ jayet // Rmañj_6.331 //
+vallaṃ ca bhakṣayet kṣaudraiḥ plīhagulmādikaṃ jayet // 6.331 //
 
 raso vidyādharo nāma godugdhaṃ ca pibedanu /  
-<vaṅgeśvararasaḥ>  
-bhasmasūtaṃ bhasmavaṅgaṃ bhāgaikaikaṃ prakalpayet // Rmañj_6.332 //
+\<vaṅgeśvararasaḥ>  
+bhasmasūtaṃ bhasmavaṅgaṃ bhāgaikaikaṃ prakalpayet // 6.332 //
 
 gandhakaṃ mṛtatāmraṃ ca pratyekaṃ ca caturguṇam /  
-arkakṣīrairdinaṃ mardyaṃ sarvaṃ tadgolakīkṛtam // Rmañj_6.333 //
+arkakṣīrairdinaṃ mardyaṃ sarvaṃ tadgolakīkṛtam // 6.333 //
 
 ruddhvā tadbhūdhare pācyaṃ puṭaikena samuddharet /  
-evaṃ vaṅgeśvaro nāmnā plīhagulmodaraṃ jayet // Rmañj_6.334 //
+evaṃ vaṅgeśvaro nāmnā plīhagulmodaraṃ jayet // 6.334 //
 
 ghṛtair guñjādvayaṃ lihyānniṣkaṃ śvetapunarnavām /  
-gavāṃ mūtraiḥ pibeccānu rajanī vā gavāṃ jalaiḥ // Rmañj_6.335 //
+gavāṃ mūtraiḥ pibeccānu rajanī vā gavāṃ jalaiḥ // 6.335 //
 
-<udarārirasaḥ>  
+\<udarārirasaḥ>  
 pāradaṃ śikhitutthaṃ ca jaipālaṃ pippalīsamam /  
-āragvadhaphalānmajjā vajrīdugdhena mardayet // Rmañj_6.336 //
+āragvadhaphalānmajjā vajrīdugdhena mardayet // 6.336 //
 
 māṣamātrāṃ vaṭīṃ khādeddharetstrīṇāṃ jalodaram /  
 ciñcāphalarasaṃ cānu pathyaṃ dadhyodanaṃ hitam /  
-jalodaraharaṃ caiva tīvreṇa recanena tu // Rmañj_6.337 //
+jalodaraharaṃ caiva tīvreṇa recanena tu // 6.337 //
 
-<jalodarārirasaḥ>
-
-pippalīmaricaṃ tāmraṃ kāñcanīcūrṇasaṃyutam // Rmañj_6.338 //
+\<jalodarārirasaḥ> pippalīmaricaṃ tāmraṃ kāñcanīcūrṇasaṃyutam // 6.338 //
 
 snuhīkṣīrairdinaṃ mardyaṃ tutthaṃ jaipālabījakam /  
-niṣkaṃ khāded virekaṃ syāt sadyo hanti jalodaram // Rmañj_6.339 //
+niṣkaṃ khāded virekaṃ syāt sadyo hanti jalodaram // 6.339 //
 
 recanānāṃ ca sarveṣāṃ dadhyannaṃ stambhanaṃ hitam /  
-dinānte ca pradātavyamannaṃ vā mudgayūṣakam // Rmañj_6.340 //
+dinānte ca pradātavyamannaṃ vā mudgayūṣakam // 6.340 //
 
-<nārācarasaḥ>  
+\<nārācarasaḥ>  
 sūtaṭaṅkaṇatulyāṃśaṃ maricaṃ sūtatulyakam /  
-gandhakaṃ pippalī śuṇṭhī dvau dvau bhāgau vicūrṇayet // Rmañj_6.341 //
+gandhakaṃ pippalī śuṇṭhī dvau dvau bhāgau vicūrṇayet // 6.341 //
 
 sarvatulyaṃ kṣipeddantībījāni nistuṣāṇi ca /  
 dviguñjaṃ recane siddhaṃ nārāco'yaṃ mahārasaḥ /  
-gulmaplīhodaraṃ hanti pibettamuṣṇavāriṇā // Rmañj_6.342 //
+gulmaplīhodaraṃ hanti pibettamuṣṇavāriṇā // 6.342 //
 
-<icchābhedīrasaḥ>  
+\<icchābhedīrasaḥ>  
 śuṇṭhīmaricasaṃyuktaṃ rasagandhakaṭaṅkaṇam /  
-jaipālastriguṇaḥ proktaḥ sarvamekatra cūrṇayet // Rmañj_6.343 //
+jaipālastriguṇaḥ proktaḥ sarvamekatra cūrṇayet // 6.343 //
 
 icchābhedī dviguñjaḥ syātsitayā saha dāpayet /  
-pibecca cullikān yāvat tāvadvārānvirecayet // Rmañj_6.344 //
+pibecca cullikān yāvat tāvadvārānvirecayet // 6.344 //
 
 takraudanaṃ pradātavyamicchābhedī yathecchayā /  
-doṣāḥ kadācitkupyanti jitā laṅghanapācanaiḥ // Rmañj_6.345 //
+doṣāḥ kadācitkupyanti jitā laṅghanapācanaiḥ // 6.345 //
 
 Rmañj, 7  
 praṇamya nirbhayaṃ nāthaṃ khendradevaṃ jagatpatim /  
-digambaraṃ trinetraṃ ca jarāmṛtyuvināśanam // Rmañj_7.1 //
+digambaraṃ trinetraṃ ca jarāmṛtyuvināśanam // 7.1 //
 
 amṛtaṃ ca viṣaṃ caiva śivenoktaṃ rasāyanam /  
-amṛtaṃ vidhisaṃyuktaṃ vidhihīnaṃ tu tadviṣam // Rmañj_7.2 //
+amṛtaṃ vidhisaṃyuktaṃ vidhihīnaṃ tu tadviṣam // 7.2 //
 
 recanānte idaṃ sevyaṃ sarvadoṣāpanuttaye /  
-mṛtābhraṃ bhakṣayedādau māsamekaṃ vicakṣaṇaḥ // Rmañj_7.3 //
+mṛtābhraṃ bhakṣayedādau māsamekaṃ vicakṣaṇaḥ // 7.3 //
 
 paścāttu yojayed dehe kṣetrīkaraṇamicchataḥ /  
-yatkṣetrīkaraṇe sūtastvamṛto'pi viṣaṃ bhavet // Rmañj_7.4 //
+yatkṣetrīkaraṇe sūtastvamṛto'pi viṣaṃ bhavet // 7.4 //
 
 phalasiddhiḥ kutastasya subījasyoṣare yathā /  
 na kṣetrakaraṇāddevi kiṃcit kuryādrasāyanam /  
-kartavyaṃ kṣetrakaraṇaṃ sarvasmiṃśca rasāyane // Rmañj_7.5 //
+kartavyaṃ kṣetrakaraṇaṃ sarvasmiṃśca rasāyane // 7.5 //
 
 bhasmasūtaṃ dvidhā gandhaṃ kṣaṇaṃ kanyāvimarditam /  
-ruddhvā laghupuṭe pacyād uddhṛtya madhusarpiṣā // Rmañj_7.6 //
+ruddhvā laghupuṭe pacyād uddhṛtya madhusarpiṣā // 7.6 //
 
 niṣkaṃ khādejjarāmṛtyuṃ hanti gandhāmṛto rasaḥ /  
-samūlaṃ bhṛṅgarājaṃ tu chāyāśuṣkaṃ vicūrṇayet // Rmañj_7.7 //
+samūlaṃ bhṛṅgarājaṃ tu chāyāśuṣkaṃ vicūrṇayet // 7.7 //
 
 tatsamaṃ triphalācūrṇaṃ sarvatulyā sitā bhavet /  
-palaikaṃ bhakṣayeccānu tacca mṛtyurujāpaham // Rmañj_7.8 //
+palaikaṃ bhakṣayeccānu tacca mṛtyurujāpaham // 7.8 //
 
-<hemasundararasaḥ>
-
-mṛtasūtasya pādāṃśaṃ hemabhasma prakalpayet // Rmañj_7.9 //
+\<hemasundararasaḥ> mṛtasūtasya pādāṃśaṃ hemabhasma prakalpayet // 7.9 //
 
 kṣīrājyaṃ madhunā yuktaṃ māṣaikaṃ kāṃsyapātrake /  
-lehayenmāsaṣaṭkaṃ tu jarāmṛtyuvināśanam // Rmañj_7.10 //
+lehayenmāsaṣaṭkaṃ tu jarāmṛtyuvināśanam // 7.10 //
 
 vākucīcūrṇakarṣaikaṃ dhātrīrasapariplutam /  
-anupānaṃ lihennityaṃ syādraso hemasundaraḥ // Rmañj_7.11 //
+anupānaṃ lihennityaṃ syādraso hemasundaraḥ // 7.11 //
 
-<mṛtasaṃjīvanī guṭīkā>  
+\<mṛtasaṃjīvanī guṭīkā>  
 śuddhasūtaṃ vajrabhasma sattvamabhrakatāpyayoḥ /  
-kāntalohasamaṃ hema jambīre mardayed dṛḍham // Rmañj_7.12 //
+kāntalohasamaṃ hema jambīre mardayed dṛḍham // 7.12 //
 
 saptāhaṃ sarvatulyāṃśaṃ golaṃ kṛtvā samuddharet /  
-gojihvāvāyasīvandhyānirguṇḍīmadhusaindhavaiḥ // Rmañj_7.13 //
+gojihvāvāyasīvandhyānirguṇḍīmadhusaindhavaiḥ // 7.13 //
 
 lepayedvajramūṣānte golakaṃ tatra nikṣipet /  
-tatkalkaiśchāditaṃ kṛtvā pakṣaikaṃ bhūdhare pacet // Rmañj_7.14 //
+tatkalkaiśchāditaṃ kṛtvā pakṣaikaṃ bhūdhare pacet // 7.14 //
 
 yāmaṃ yāmaṃ samuddhṛtya liptvāmūṣāṃ punaḥ punaḥ /  
-ruddhvātha pūrvavatpācyamenaṃ pakṣātsamuddharet // Rmañj_7.15 //
+ruddhvātha pūrvavatpācyamenaṃ pakṣātsamuddharet // 7.15 //
 
 yavaciñcāpalāśākhyarājīkārpāsataṇḍulaiḥ /  
-etaiḥ pralepayenmūṣāṃ guṭikāṃ tatra nikṣipet // Rmañj_7.16 //
+etaiḥ pralepayenmūṣāṃ guṭikāṃ tatra nikṣipet // 7.16 //
 
 ṭaṅkaṇaṃ śvetakācaṃ ca dattvā yāme dṛḍhaṃ dṛḍham /  
-khadirāṅgārayogena druto 'yaṃ jāyate rasaḥ // Rmañj_7.17 //
+khadirāṅgārayogena druto 'yaṃ jāyate rasaḥ // 7.17 //
 
 mūṣāyāṃ biḍayogena samaṃ hema ca jārayet /  
-tatastriyāmakairmardyaṃ sagomūtraṃ dinaikataḥ // Rmañj_7.18 //
+tatastriyāmakairmardyaṃ sagomūtraṃ dinaikataḥ // 7.18 //
 
 andhamūṣāgato dhmāto baddho bhavati vajravat /  
-mṛtasaṃjīvanī nāma guṭikā vakramadhyagā // Rmañj_7.19 //
+mṛtasaṃjīvanī nāma guṭikā vakramadhyagā // 7.19 //
 
 karṣamātrā jarāṃ mṛtyuṃ hanti satyaṃ śivoditam /  
-śastrastambhaṃ ca kurute brahmāyurbhavate naraḥ // Rmañj_7.20 //
+śastrastambhaṃ ca kurute brahmāyurbhavate naraḥ // 7.20 //
 
-<vīryarodhinīguṭikā>  
+\<vīryarodhinīguṭikā>  
 nāgavallīdaladrāvaiḥ saptāhaṃ śuddhasūtakam /  
-mardayet kṣālayed amlaiścaturniṣkapramāṇakam // Rmañj_7.21 //
+mardayet kṣālayed amlaiścaturniṣkapramāṇakam // 7.21 //
 
 viṣakandagataṃ kṛtvā viṣeṇaiva nirodhayet /  
-tataḥ śūkaramāṃsasya garbhe kṛtvātha siñcayet // Rmañj_7.22 //
+tataḥ śūkaramāṃsasya garbhe kṛtvātha siñcayet // 7.22 //
 
 saṃdhyākāle baliṃ dattvā kukkuṭīvāruṇīyutam /  
-tataścullyāṃ lohapātre taile dhattūrasaṃyute // Rmañj_7.23 //
+tataścullyāṃ lohapātre taile dhattūrasaṃyute // 7.23 //
 
 kṣiptvā triṃśatpale pācyaṃ tadrasaṃ māṃsapiṇḍakam /  
-saṃdhyām ārabhya mandāgnau yāvatsūryodayaṃ pacet // Rmañj_7.24 //
+saṃdhyām ārabhya mandāgnau yāvatsūryodayaṃ pacet // 7.24 //
 
 haṭhājjāgaraṇaṃ kuryādanyathā tannasiddhibhāk /  
-prātaruddhṛtya guṭikāṃ kṣīrabhāṇḍe vinikṣipet // Rmañj_7.25 //
+prātaruddhṛtya guṭikāṃ kṣīrabhāṇḍe vinikṣipet // 7.25 //
 
 tatkṣīraṃ śuṣyati kṣiprametatpratyayakārakam /  
-ratikāle mukhe dhāryā guṭikā vīryarodhinī // Rmañj_7.26 //
+ratikāle mukhe dhāryā guṭikā vīryarodhinī // 7.26 //
 
 kṣīraṃ pītvā ramedrāmāṃ kāmākulakulānvitām /  
-svamukhāddhārayeddhaste tadā vīryaṃ vimuñcati // Rmañj_7.27 //
+svamukhāddhārayeddhaste tadā vīryaṃ vimuñcati // 7.27 //
 
 Rmañj, 8  
 atha sampakvadoṣasya proktamañjanamācaret /  
-hemante śiśire caiva madhyāhne'ñjanamiṣyate // Rmañj_8.1 //
+hemante śiśire caiva madhyāhne'ñjanamiṣyate // 8.1 //
 
 pūrvāhne cāparāhṇe ca grīṣme śaradi ceṣyate /  
-varṣāsu kuryādatyuṣṇe vā vasante sadaiva hi // Rmañj_8.2 //
+varṣāsu kuryādatyuṣṇe vā vasante sadaiva hi // 8.2 //
 
 śrānte prarudite bhīte pītamadye navajvare /  
-ajīrṇe vegaghāte ca añjanaṃ na praśasyate // Rmañj_8.3 //
+ajīrṇe vegaghāte ca añjanaṃ na praśasyate // 8.3 //
 
 hareṇumātrāṃ kurvīta vartiṃ tīkṣṇāñjane bhiṣak /  
-pramāṇaṃ madhyamaṃ sārdhaṃ dviguṇaṃ ca mṛdau bhavet // Rmañj_8.4 //
+pramāṇaṃ madhyamaṃ sārdhaṃ dviguṇaṃ ca mṛdau bhavet // 8.4 //
 
 sūtakaṃ gandhakaḥ petaṃ cāṅgerīrasasaṃmūrchitam /  
-añjanaṃ dṛṣṭidaṃ nṛṇāṃ netrāmayavināśanam // Rmañj_8.5 //
+añjanaṃ dṛṣṭidaṃ nṛṇāṃ netrāmayavināśanam // 8.5 //
 
 rasendrabhujagau tulyau tābhyāṃ dviguṇamañjanam /  
-sūtaturyāṃśaṃ karpūramañjanaṃ nayanāmṛtam // Rmañj_8.6 //
+sūtaturyāṃśaṃ karpūramañjanaṃ nayanāmṛtam // 8.6 //
 
 kṛṣṇasarpavasā śaṃkhaḥ katakaṃ kaṭphalamañjanam /  
-rasa eva marīcena andhānāṃ darśanaṃ param // Rmañj_8.7 //
+rasa eva marīcena andhānāṃ darśanaṃ param // 8.7 //
 
 śaṃkhasya bhāgāścatvāras tadardhena manaḥśilā /  
-manaḥśilārdhaṃ maricaṃ maricārddhena pippalī // Rmañj_8.8 //
+manaḥśilārdhaṃ maricaṃ maricārddhena pippalī // 8.8 //
 
 vāriṇā timiraṃ hanti arbudaṃ hanti mastunā /  
-cipiṭaṃ madhunā hanti strīkṣīreṇa ca puṣpakam // Rmañj_8.9 //
+cipiṭaṃ madhunā hanti strīkṣīreṇa ca puṣpakam // 8.9 //
 
 apāmārgaśikhāṃ ghṛṣṭvā madhunā saindhavena ca /  
-tāmrapātre kṛtā netre hanti pīḍāṃ suvistarāt // Rmañj_8.10 //
+tāmrapātre kṛtā netre hanti pīḍāṃ suvistarāt // 8.10 //
 
 dantairdantivarāhoṣṭragohayājakharodbhavaiḥ /  
 śaṅkhamuktāmbhodhiphenayutaiḥ sarvair vicūrṇayet /  
-hanti vartiḥ kṛtā ślakṣṇaṃ śukrāṇāṃ nāśinī param // Rmañj_8.11 //
+hanti vartiḥ kṛtā ślakṣṇaṃ śukrāṇāṃ nāśinī param // 8.11 //
 
 tutthamākṣikasindhūtthaśivāśaṃkhamanaḥśilā /  
-gairikodakaphenaṃ ca maricaṃ ceti cūrṇayet // Rmañj_8.12 //
+gairikodakaphenaṃ ca maricaṃ ceti cūrṇayet // 8.12 //
 
 saṃyojya madhunā kuryādandhānāṃ sā rasakriyā /  
-vartmarogaṃ ca timiraṃ kācaśukraharaṃ param // Rmañj_8.13 //
+vartmarogaṃ ca timiraṃ kācaśukraharaṃ param // 8.13 //
 
 śaṅkhanābhivibhītasya majjā pathyā manaḥśilā /  
-pippalī maricaṃ kuṣṭhaṃ vacā ceti samāṃśakam // Rmañj_8.14 //
+pippalī maricaṃ kuṣṭhaṃ vacā ceti samāṃśakam // 8.14 //
 
 chāgīkṣīreṇa saṃpiṣṭvā vartiṃ kṛtvā yathonmitām /  
-hareṇumātrāṃ saṃghṛṣya jalaiḥ kuryādathāñjanam // Rmañj_8.15 //
+hareṇumātrāṃ saṃghṛṣya jalaiḥ kuryādathāñjanam // 8.15 //
 
 timiraṃ māṃsavṛddhiṃ ca kācaṃ paṭalam arbudam /  
-rājyandhaṃ vārṣikaṃ puṣpaṃ varticandrodayā jayet // Rmañj_8.16 //
+rājyandhaṃ vārṣikaṃ puṣpaṃ varticandrodayā jayet // 8.16 //
 
 śuddhe nāge drute tulyaṃ śuddhasūtaṃ vinikṣipet /  
-kṛṣṇāñjanaṃ tayostulyaṃ sarvamekatra cūrṇayet // Rmañj_8.17 //
+kṛṣṇāñjanaṃ tayostulyaṃ sarvamekatra cūrṇayet // 8.17 //
 
 daśamāṃśena karpūramasmiṃścūrṇe pradāpayet /  
-etat pratyañjanaṃ netragadajinnayanāmṛtam // Rmañj_8.18 //
+etat pratyañjanaṃ netragadajinnayanāmṛtam // 8.18 //
 
 bhuktvā pāṇitalaṃ ghṛṣṭvā cakṣuṣor yadi dīyate /  
-jātā rogāḥ praṇaśyanti na bhavanti kadācana // Rmañj_8.19 //
+jātā rogāḥ praṇaśyanti na bhavanti kadācana // 8.19 //
 
 triphalāyāḥ kaṣāyeṇa prātarnayanadhāvanāt /  
-acireṇaiva tadvāri timirāṇi vyapohati // Rmañj_8.20 //
+acireṇaiva tadvāri timirāṇi vyapohati // 8.20 //
 
 triphalā lauhacūrṇaṃ tu vāriṇā peṣayet samam /  
-dvayostulyena tailena pacenmṛdvagninā kṣaṇam // Rmañj_8.21 //
+dvayostulyena tailena pacenmṛdvagninā kṣaṇam // 8.21 //
 
 tailatulye bhṛṅgarase tattailaṃ tu vipācayet /  
-snigdhabhāṇḍagataṃ bhūmau sthitvā māsātsamuddharet // Rmañj_8.22 //
+snigdhabhāṇḍagataṃ bhūmau sthitvā māsātsamuddharet // 8.22 //
 
 saptāhaṃ lepayedveṣṭya kadalyāśca dalaiḥ śiraḥ /  
-nirvāte kṣīrabhojī syāt chālayet triphalājalaiḥ // Rmañj_8.23 //
+nirvāte kṣīrabhojī syāt chālayet triphalājalaiḥ // 8.23 //
 
 nityameva prakartavyaṃ saptāhaṃ rañjanaṃ bhavet /  
-yāvajjīvaṃ na sandehaḥ kacāḥ syurbhramaropamāḥ // Rmañj_8.24 //
+yāvajjīvaṃ na sandehaḥ kacāḥ syurbhramaropamāḥ // 8.24 //
 
 kākamācī yavā jātī samaṃ kṛṣṇatilaṃ tataḥ /  
-tattailaṃ grāhayedyantre tena syāt keśarañjanam // Rmañj_8.25 //
+tattailaṃ grāhayedyantre tena syāt keśarañjanam // 8.25 //
 
 lohamalāmalakalkaḥ sajapā kusumairnaraḥ sadā snāyī /  
-palitānīha nihanyād gaṅgāsnāyīva narakaugham // Rmañj_8.26 //
+palitānīha nihanyād gaṅgāsnāyīva narakaugham // 8.26 //
 
 kāśmaryā mūlamādau sahacarakusumaṃ ketakīnāṃ ca mūlaṃ lauhaṃ cūrṇaṃ sabhṛṅgaṃ triphalajalayutaṃ tailamebhir vipakvam /  
-kṛtvā vai lohabhāṇḍe kṣititalanihitaṃ māsam ekaṃ nidhāya keśāḥ kāśaprakāśā bhramarakulanibhā lepanād eva kṛṣṇāḥ // Rmañj_8.27 //
+kṛtvā vai lohabhāṇḍe kṣititalanihitaṃ māsam ekaṃ nidhāya keśāḥ kāśaprakāśā bhramarakulanibhā lepanād eva kṛṣṇāḥ // 8.27 //
 
 vajrīkṣīreṇa saptāhaṃ suśvetān bhāvayettilān /  
-tailena liptāḥ keśāḥ syuḥ śuklā vai nātra saṃśayaḥ // Rmañj_8.28 //
+tailena liptāḥ keśāḥ syuḥ śuklā vai nātra saṃśayaḥ // 8.28 //
 
 Rmañj, 9  
 karpūraṃ ṭaṅkaṇaṃ sūtaṃ tulyaṃ munirasaṃ madhu /  
-mardayitvā lipelliṅgaṃ sthitvā yāmaṃ tathaiva ca // Rmañj_9.1 //
+mardayitvā lipelliṅgaṃ sthitvā yāmaṃ tathaiva ca // 9.1 //
 
 tataḥ prakṣālayelliṅgaṃ ramedrāmāṃ yathocitām /  
-vīryastambhakaraṃ puṃsāṃ samyaṅ nāgārjunoditam // Rmañj_9.2 //
+vīryastambhakaraṃ puṃsāṃ samyaṅ nāgārjunoditam // 9.2 //
 
 kṛkalāsasya pucchāgraṃ mudrikā protatantubhiḥ /  
-veṣṭyā kaniṣṭhikā dhāryā naro vīryaṃ na muñcati // Rmañj_9.3 //
+veṣṭyā kaniṣṭhikā dhāryā naro vīryaṃ na muñcati // 9.3 //
 
 madhunā padmabījāni piṣṭvā nābhiṃ pralepayet /  
-yāvattiṣṭhatyasau lepastāvadvīryaṃ na muñcati // Rmañj_9.4 //
+yāvattiṣṭhatyasau lepastāvadvīryaṃ na muñcati // 9.4 //
 
 caṭakāṇḍaṃ tu saṃgrāhya navanītena peṣayet /  
 tena pralepayet pādau śukrastambhaḥ prajāyate /  
-yāvanna spṛśate bhūmiṃ tāvadvīryaṃ na muñcati // Rmañj_9.5 //
+yāvanna spṛśate bhūmiṃ tāvadvīryaṃ na muñcati // 9.5 //
 
 vanakroḍasya daṃṣṭrāgraṃ dakṣiṇaṃ ca samāharet /  
-kaṭyāmupari yad baddhvā śukrastambhaḥ prajāyate // Rmañj_9.6 //
+kaṭyāmupari yad baddhvā śukrastambhaḥ prajāyate // 9.6 //
 
-ḍuṇḍubho nāmataḥ sarpaḥ kṛṣṇavarṇastamāharet // Rmañj_9.7 //
+ḍuṇḍubho nāmataḥ sarpaḥ kṛṣṇavarṇastamāharet // 9.7 //
+
 tasyāsthi dhārayet kaṭyāṃ naro vīryaṃ na muñcati /  
-vimuñcati vimuktena siddhayoga udāhṛtaḥ // Rmañj_9.8 //
+vimuñcati vimuktena siddhayoga udāhṛtaḥ // 9.8 //
 
 raktāpāmārgamūlaṃ tu somavārābhimantritam /  
-bhaume prātaḥ samuddhṛtya kaṭyāṃ baddhvā na vīryamuk // Rmañj_9.9 //
+bhaume prātaḥ samuddhṛtya kaṭyāṃ baddhvā na vīryamuk // 9.9 //
 
 khasapalaṃ śuṇṭhīkvāthaḥ ṣoḍaśāṃśena guḍena niśi pītaḥ /  
-kurute ratau na puṃso retaḥ patanaṃ vināmlena // Rmañj_9.10 //
+kurute ratau na puṃso retaḥ patanaṃ vināmlena // 9.10 //
 
 sūraṇaṃ tulasīmūlaṃ tāmbūlena tu bhakṣayet /  
-na muñcati naro vīryamekaikena na saṃśayaḥ // Rmañj_9.11 //
+na muñcati naro vīryamekaikena na saṃśayaḥ // 9.11 //
 
 varāhavasayā liṅgaṃ madhunā saha lepayet /  
-sthūlaṃ dṛḍhaṃ ca dīrghaṃ ca puṃso liṅgaṃ prajāyate // Rmañj_9.12 //
+sthūlaṃ dṛḍhaṃ ca dīrghaṃ ca puṃso liṅgaṃ prajāyate // 9.12 //
 
 kṣaudreṇa ca samaṃ pṛṣṭaṃ puṇḍarīkasya keśaram /  
-dhvastaṃ kuryāttato meḍhraṃ ratyanyatrāpyasaṃśayaḥ // Rmañj_9.13 //
+dhvastaṃ kuryāttato meḍhraṃ ratyanyatrāpyasaṃśayaḥ // 9.13 //
 
 anurādhāsunakṣatre lāṅgalīmūlikā dhruvam /  
-nikhātā maithunasthāne puṃsattvakhaṇḍakāriṇī // Rmañj_9.14 //
+nikhātā maithunasthāne puṃsattvakhaṇḍakāriṇī // 9.14 //
 
 niśā ṣaṭtinducūrṇena bhāvitenājavāriṇā /  
-pānāśanaṃ prayuktena ṣaṇḍhatvaṃ jāyate nṛṇām // Rmañj_9.15 //
+pānāśanaṃ prayuktena ṣaṇḍhatvaṃ jāyate nṛṇām // 9.15 //
 
 tilagokṣurayoścūrṇaṃ chāgīdugdhena pācitam /  
-śītalaṃ madhunā yuktaṃ bhuktaṃ ṣaṇḍhatvanāśanam // Rmañj_9.16 //
+śītalaṃ madhunā yuktaṃ bhuktaṃ ṣaṇḍhatvanāśanam // 9.16 //
 
 ūrṇanābhistu yo jīvo madhunā saha lepayet /  
-tena lepayato nābhiṃ baddhaṣaṇḍhyaṃ vimucyate // Rmañj_9.17 //
+tena lepayato nābhiṃ baddhaṣaṇḍhyaṃ vimucyate // 9.17 //
 
 eka eva mahādrāvī mālatīsambhavo rasaḥ /  
-kiṃ punaryadi yujyate madhukarpūrapāradaiḥ // Rmañj_9.18 //
+kiṃ punaryadi yujyate madhukarpūrapāradaiḥ // 9.18 //
 
 ārdrakaṃ gandhakaṃ caiva rājikaṃ cātha ṭaṅkaṇam /  
-sampiṣṭā samamātrāṇi kṣepayennimbuje jale // Rmañj_9.19 //
+sampiṣṭā samamātrāṇi kṣepayennimbuje jale // 9.19 //
 
 sthāpayedghaṭikāṃ tisro haste vā dhārayettataḥ /  
-yāvantyo lalanāḥ pañca ājighranti dravanti vai // Rmañj_9.20 //
+yāvantyo lalanāḥ pañca ājighranti dravanti vai // 9.20 //
 
 cūrṇite madhusaṃyukte mahāriṣṭaphalachadaiḥ /  
-liṅgalepena surate dravo bhavati yoṣitām // Rmañj_9.21 //
+liṅgalepena surate dravo bhavati yoṣitām // 9.21 //
 
 madhusaindhavasaṃyuktaṃ pārāvatamalānvitam /  
-etalliptendriyo rāmāṃ dāsīvat kurute ratau // Rmañj_9.22 //
+etalliptendriyo rāmāṃ dāsīvat kurute ratau // 9.22 //
 
 kapīndriyaṃ śaśī sūtaṃ kuṅkumaṃ kanakaṃ madhu /  
-etalliptendriyo rāmāṃ dāsīvat kurute ratau // Rmañj_9.23 //
+etalliptendriyo rāmāṃ dāsīvat kurute ratau // 9.23 //
 
 vṛttamadhyasthitaṃ nāma tadbāhye hrīṃ catuṣṭayam /  
-tadbahiḥ klīṃ catuṣkaṃ ca likhitvā śilayākhilam // Rmañj_9.24 //
+tadbahiḥ klīṃ catuṣkaṃ ca likhitvā śilayākhilam // 9.24 //
 
 śubhanakṣatrasaṃyoge sthāpitaṃ madhuni dhruvam /  
-striyam ākarṣati kṣipraṃ yantrametanna saṃśayaḥ // Rmañj_9.25 //
+striyam ākarṣati kṣipraṃ yantrametanna saṃśayaḥ // 9.25 //
 
 candanaṃ tagaraṃ kuṣṭhaṃ priyaṅguṃ nāgakeśaram /  
-kṛṣṇāṃ tintiḍikaṃ caiva samabhāgāni kārayet // Rmañj_9.26 //
+kṛṣṇāṃ tintiḍikaṃ caiva samabhāgāni kārayet // 9.26 //
 
 dāpayeccaiva saptāhamātmapañcamalena tu /  
-khāne pāne pradātavyaṃ striyaṃ vā puruṣaṃ tathā // Rmañj_9.27 //
+khāne pāne pradātavyaṃ striyaṃ vā puruṣaṃ tathā // 9.27 //
 
 śaṃkhapuṣpī madhupuṣpī tathā kuñcikipatrikā /  
-śvetagirisamāyuktā samabhāgāni kārayet // Rmañj_9.28 //
+śvetagirisamāyuktā samabhāgāni kārayet // 9.28 //
 
 saptāhaṃ dāpayedyuktā hyātmapañcamalena ca /  
-khāne pāne pradātavyaṃ vaśīkaraṇamuttamam // Rmañj_9.29 //
+khāne pāne pradātavyaṃ vaśīkaraṇamuttamam // 9.29 //
 
 pūrvoktamantreṇa saptabhiḥkṛtvā mantritadāpayet /  
 gardabhasya rajo gṛhya lulitaṃ gātrasambhavam /  
-mṛtakasya tathā bhasma nārīrajaḥsamanvitam // Rmañj_9.30 //
+mṛtakasya tathā bhasma nārīrajaḥsamanvitam // 9.30 //
 
 ekīkṛtya kṣipedrātrau śayyāyāmāsane'pi vā /  
-nūnaṃ saṃjāyate dveṣaḥ kathito mālatīmate // Rmañj_9.31 //
+nūnaṃ saṃjāyate dveṣaḥ kathito mālatīmate // 9.31 //
 
 anyad yogavaraṃ vakṣye vidveṣakaraṇaṃ param /  
-yudhyamānāvubhau śvānau parasparavirodhinau // Rmañj_9.32 //
+yudhyamānāvubhau śvānau parasparavirodhinau // 9.32 //
 
 tayor dhūliṃ samādāya hanyate yoṣitāṃ ratiḥ /  
-satyaṃ bhavati vidveṣaṃ nātra kāryā vicāraṇā // Rmañj_9.33 //
+satyaṃ bhavati vidveṣaṃ nātra kāryā vicāraṇā // 9.33 //
 
 prakṣālane bhage nityaṃ kṛte cāmalavalkalaiḥ /  
-vṛddhāpi kāminī kāmaṃ bāleva kurute ratim // Rmañj_9.34 //
+vṛddhāpi kāminī kāmaṃ bāleva kurute ratim // 9.34 //
 
 sapadmabījaṃ sitayā bhakṣitaṃ padmavāriṇā /  
-dṛḍhaṃ strīṇāṃ stanadvandvaṃ māsena kurute bhṛśam // Rmañj_9.35 //
+dṛḍhaṃ strīṇāṃ stanadvandvaṃ māsena kurute bhṛśam // 9.35 //
 
 muṇḍīcūrṇakaṣāyeṇa yutaṃ tailaṃ vipācitam /  
-patitaṃ yauvanaṃ yasyāstasyāḥ stanonnatirbhavet // Rmañj_9.36 //
+patitaṃ yauvanaṃ yasyāstasyāḥ stanonnatirbhavet // 9.36 //
 
 haritālacūrṇakalikā lepāt tenaiva vāriṇā sadyaḥ /  
-nipatanti keśanicayāḥ kautukamidam adbhutaṃ kurute // Rmañj_9.37 //
+nipatanti keśanicayāḥ kautukamidam adbhutaṃ kurute // 9.37 //
 
 palāśaciñcātilamāṣaśaṃkhaṃ dahedapāmārgasapippalo'pi /  
-manaḥśilātālakacūrṇalepāt karoti nirlomaśiraḥ kṣaṇāt // Rmañj_9.38 //
+manaḥśilātālakacūrṇalepāt karoti nirlomaśiraḥ kṣaṇāt // 9.38 //
 
 taṇḍulīyakamūlāni piṣṭvā taṇḍulavāriṇā /  
-ṛtvante tryahapītāni vandhyāṃ kurvanti yoṣitam // Rmañj_9.39 //
+ṛtvante tryahapītāni vandhyāṃ kurvanti yoṣitam // 9.39 //
 
 kāñjikena japāpuṣpaṃ piṣṭvā pibati yāṅganā /  
-ṛtau tryahaṃ nipītāni vandhyāṃ kurvanti yoṣitam // Rmañj_9.40 //
+ṛtau tryahaṃ nipītāni vandhyāṃ kurvanti yoṣitam // 9.40 //
 
 dhūpite yonirandhre tu nimbakāṣṭhena yuktitaḥ /  
-ṛtvante ramate sā strī garbhaduḥkhavivarjitā // Rmañj_9.41 //
+ṛtvante ramate sā strī garbhaduḥkhavivarjitā // 9.41 //
 
 dhattūraṃ mallikāpuṣpaṃ gṛhītvā kaṭisaṃsthitam /  
-garbhaṃ nivārayatyeva raṇḍāveśyādiyoṣitām // Rmañj_9.42 //
+garbhaṃ nivārayatyeva raṇḍāveśyādiyoṣitām // 9.42 //
 
 nāgakeśarapuṣpāṇāṃ cūrṇaṃ gosarpiṣā saha /  
-sevanāllabhate putramṛtau dugdhānnabhojinī // Rmañj_9.43 //
+sevanāllabhate putramṛtau dugdhānnabhojinī // 9.43 //
 
 bījāni mātuluṅgasya dugdhasvinnā sasarpiṣā /  
-sagarbhāmiti kurvanti pānādvandhyāmapi striyam // Rmañj_9.44 //
+sagarbhāmiti kurvanti pānādvandhyāmapi striyam // 9.44 //
 
 mātuluṅgasya bījāni kumāryā saha peṣayet /  
-kṣīreṇa saha dātavyaṃ garbhamāpnotyasaṃśayam // Rmañj_9.45 //
+kṣīreṇa saha dātavyaṃ garbhamāpnotyasaṃśayam // 9.45 //
 
 pippalī śṛṅgaveraṃ ca maricaṃ keśaraṃ tathā /  
-ghṛtena saha pātavyaṃ vandhyāgarbhapradaṃ param // Rmañj_9.46 //
+ghṛtena saha pātavyaṃ vandhyāgarbhapradaṃ param // 9.46 //
 
 puṣyoddhṛtaṃ lakṣmaṇāyā mūlaṃ piṣṭaṃ ca kanyakā /  
-ṛtvante ghṛtadugdhābhyāṃ pītvā garbhamavāpnuyāt // Rmañj_9.47 //
+ṛtvante ghṛtadugdhābhyāṃ pītvā garbhamavāpnuyāt // 9.47 //
 
 anyad yogavaraṃ vakṣye yena sā saphalā bhavet /  
-uśīramadhuyaṣṭī ca lodhramindrayavānapi // Rmañj_9.48 //
+uśīramadhuyaṣṭī ca lodhramindrayavānapi // 9.48 //
 
 ghṛtaṃ sarjarasaṃ caiva mākṣikaṃ trāyamāṇakam /  
-śobhāñjanakamūlāni samabhāgāni kārayet // Rmañj_9.49 //
+śobhāñjanakamūlāni samabhāgāni kārayet // 9.49 //
 
 peṣayitvā tato dravyamajākṣīreṇa pācayet /  
-saptarātraṃ pibennārī yāvattiṣṭhati śoṇitam // Rmañj_9.50 //
+saptarātraṃ pibennārī yāvattiṣṭhati śoṇitam // 9.50 //
 
 tato yonau viśuddhāyāṃ paścāddadyānmahauṣadham /  
-kumārīkṣīrasaṃyuktaṃ nasye pāne pradāpayet // Rmañj_9.51 //
+kumārīkṣīrasaṃyuktaṃ nasye pāne pradāpayet // 9.51 //
 
 tena sā labhate putraṃ satyaṃ caiva surārcitam /  
-laśunaṃ kṣīrasaṃyuktaṃ nasye pāne pradāpayet // Rmañj_9.52 //
+laśunaṃ kṣīrasaṃyuktaṃ nasye pāne pradāpayet // 9.52 //
 
 aśvagandhākṛtaṃ cūrṇamajākṣīreṇa dāpayet /  
-yavakṣāraṃ viḍaṅgaṃ ca guḍūcī ca hareṇukā // Rmañj_9.53 //
+yavakṣāraṃ viḍaṅgaṃ ca guḍūcī ca hareṇukā // 9.53 //
 
 sarvāṇi samabhāgāni kṛtvā ca varacūrṇitān /  
-etatpītvā labhet putraṃ sā nārī nātra saṃśayaḥ // Rmañj_9.54 //
+etatpītvā labhet putraṃ sā nārī nātra saṃśayaḥ // 9.54 //
 
 hiṅguṃ ca śatavīryā ca dāḍimaṃ saindhavaṃ tathā /  
-trikaṭuḥ śatapuṣpā ca nāgapuṣpaṃ śatāvarī // Rmañj_9.55 //
+trikaṭuḥ śatapuṣpā ca nāgapuṣpaṃ śatāvarī // 9.55 //
 
 madhukaṃ sumanā caiva kārṣakāṇi pradāpayet /  
-kṣīreṇa saha dātavyā nāryāśca puruṣasya ca // Rmañj_9.56 //
+kṣīreṇa saha dātavyā nāryāśca puruṣasya ca // 9.56 //
 
 dinatrayaṃ tu bhuñjīta śālitaṇḍuladugdhakam /  
-bhuktaṃ tu labhate garbhaṃ nārīṇāṃ nātra saṃśayaḥ // Rmañj_9.57 //
+bhuktaṃ tu labhate garbhaṃ nārīṇāṃ nātra saṃśayaḥ // 9.57 //
 
 arkamūlaṃ priyaṅguṃ ca kusumbhaṃ nāgakeśaram /  
-balā cātibalā chāgīkṣīraṃ pītaṃ dinatrayam // Rmañj_9.58 //
+balā cātibalā chāgīkṣīraṃ pītaṃ dinatrayam // 9.58 //
 
 viśodhayanti yoniṃ ca tato dadyānmahauṣadham /  
-utpalaṃ tagaraṃ kuṣṭhaṃ yaṣṭīmadhu sacandanam // Rmañj_9.59 //
+utpalaṃ tagaraṃ kuṣṭhaṃ yaṣṭīmadhu sacandanam // 9.59 //
 
 ajākṣīreṇa piṣṭāni dāpayet pañcavāsaram /  
-lakṣmaṇāgopayoyuktā tasyai pāne pradāpayet // Rmañj_9.60 //
+lakṣmaṇāgopayoyuktā tasyai pāne pradāpayet // 9.60 //
 
 tena sā labhate putraṃ lakṣaṇāḍhyaṃ supaṇḍitam /  
-gate rakte bhage śuddhe sakṣīrā lakṣmaṇā tathā // Rmañj_9.61 //
+gate rakte bhage śuddhe sakṣīrā lakṣmaṇā tathā // 9.61 //
 
 nasye pāne pradātavyā labhate sutamaṅganā /  
-śvetārkakṣudraṇīśvetā śvetā ca girikarṇikā // Rmañj_9.62 //
+śvetārkakṣudraṇīśvetā śvetā ca girikarṇikā // 9.62 //
 
 lakṣmaṇā vandhyakarkoṭī deyaṃ gokṣīrasaṃyutam /  
-nasye pāne kṛte garbhaṃ labhate ratisaṃgamāt // Rmañj_9.63 //
+nasye pāne kṛte garbhaṃ labhate ratisaṃgamāt // 9.63 //
 
 patantaṃ stambhayed garbhaṃ kulālakaramṛttikā /  
-madhucchāgīpayaḥ pītvā kiṃvā śvetādrikarṇikā // Rmañj_9.64 //
+madhucchāgīpayaḥ pītvā kiṃvā śvetādrikarṇikā // 9.64 //
 
 lalanā śarkarā pāṭhā kandaśca madhunānvitaḥ /  
-bhakṣito vārayatyeva patantaṃ garbhasaṃsthitam // Rmañj_9.65 //
+bhakṣito vārayatyeva patantaṃ garbhasaṃsthitam // 9.65 //
 
 samabhāgaṃ sitāyuktaṃ śālitaṇḍulacūrṇakam /  
-udumbaraśiphākvāthe pītaṃ garbhaṃ surakṣati // Rmañj_9.66 //
+udumbaraśiphākvāthe pītaṃ garbhaṃ surakṣati // 9.66 //
 
 mātuluṅgasya mūlāni madhukaṃ madhusaṃyutam /  
-ghṛtena saha pātavyaṃ sukhaṃ nārī prasūyate // Rmañj_9.67 //
+ghṛtena saha pātavyaṃ sukhaṃ nārī prasūyate // 9.67 //
 
 tuṣāmbuparighṛṣṭena kandena parilepayet /  
-lāṅgalyāścaraṇau sūtiṃ kṣipramāpnoti garbhiṇī // Rmañj_9.68 //
+lāṅgalyāścaraṇau sūtiṃ kṣipramāpnoti garbhiṇī // 9.68 //
 
 yāsāṃ puṣpāgamo nāsti ṛtukāle ca yoṣitām /  
-tāsāṃ kuryāccikitseyaṃ punaḥ puṣpāgamo bhavet // Rmañj_9.69 //
+tāsāṃ kuryāccikitseyaṃ punaḥ puṣpāgamo bhavet // 9.69 //
 
 pippalīṃ ca yavakṣāraṃ viḍaṅgaṃ manmathaphalam /  
-tiktaṃ tu tumbinībījaṃ guṭikāṃ kārayedbhiṣak // Rmañj_9.70 //
+tiktaṃ tu tumbinībījaṃ guṭikāṃ kārayedbhiṣak // 9.70 //
 
 muṇḍī ca kṣīrasaṃyuktā yonidvāre'ṅganā śubhā /  
-tripañcasaptarātreṇa puṣpaṃ bhavati nānyathā // Rmañj_9.71 //
+tripañcasaptarātreṇa puṣpaṃ bhavati nānyathā // 9.71 //
 
 bālatantraṃ pravakṣyāmi samāsād rāvaṇoditam /  
-pūjādravyaṃ diśo bhāgaṃ mantraṃ tadgrāhyalakṣaṇam // Rmañj_9.72 //
+pūjādravyaṃ diśo bhāgaṃ mantraṃ tadgrāhyalakṣaṇam // 9.72 //
 
 prathame divase māse varṣe gṛhṇāti bālakam /  
-mandānāmnī samākhyātā yogiṇī tasya lakṣaṇam // Rmañj_9.73 //
+mandānāmnī samākhyātā yogiṇī tasya lakṣaṇam // 9.73 //
 
 dvitīye divase māse varṣe gṛhṇāti bālakam /  
-sunandā yoginī nāma prathamaṃ jāyate jvaraḥ // Rmañj_9.74 //
+sunandā yoginī nāma prathamaṃ jāyate jvaraḥ // 9.74 //
 
 saṃkoco hastapādānāmakṣirogo'tichardanam /  
-sabhayatvaṃ kṛśatvaṃ ca tadgrasta iti lakṣaṇam // Rmañj_9.75 //
+sabhayatvaṃ kṛśatvaṃ ca tadgrasta iti lakṣaṇam // 9.75 //
 
 tṛtīye divase māse varṣe gṛhṇāti bālakam /  
-pūtanā yoginī nāma gātrabhaṅgo jvaro'ruciḥ // Rmañj_9.76 //
+pūtanā yoginī nāma gātrabhaṅgo jvaro'ruciḥ // 9.76 //
 
 pralāpaṃ kandharāśothacchardirityādilakṣaṇam /  
-aparāhne ca vāruṇyāṃ pañcarātraṃ baliṃ kṣipet // Rmañj_9.77 //
+aparāhne ca vāruṇyāṃ pañcarātraṃ baliṃ kṣipet // 9.77 //
 
 caturthe divase māse varṣe gṛhṇāti bālakam /  
-biḍālī nāma tadgraste cakṣuḥśūlaṃ jvaro'ruciḥ // Rmañj_9.78 //
+biḍālī nāma tadgraste cakṣuḥśūlaṃ jvaro'ruciḥ // 9.78 //
 
 gātramāṭenam ityādi vivarṇena baliṃ kṣipet /  
-pañcame divase māse varṣe gṛhṇāti bālakam // Rmañj_9.79 //
+pañcame divase māse varṣe gṛhṇāti bālakam // 9.79 //
 
 nartakīti samākhyātā yoginī tasya lakṣaṇam /  
-atha ṣaṣṭhadine māse varṣe gṛhṇāti bālakam // Rmañj_9.80 //
+atha ṣaṣṭhadine māse varṣe gṛhṇāti bālakam // 9.80 //
 
 yoginī śakunī nāma kāsaśvāso'rucirjvaraḥ /  
-hastapādādisaṃkocaś cakṣuḥpīḍeti lakṣaṇam // Rmañj_9.81 //
+hastapādādisaṃkocaś cakṣuḥpīḍeti lakṣaṇam // 9.81 //
 
 pañcarātraṃ baliṃ tasyai vāruṇyāṃ diśi nikṣipet /  
-saptame divase māse varṣe śuṣkāśivā śiśum // Rmañj_9.82 //
+saptame divase māse varṣe śuṣkāśivā śiśum // 9.82 //
 
 gṛhṇāti rodanaṃ kampo jvaraśoṣādilakṣaṇam /  
-paścimāyāṃ diśi pañca balau datte śiśuḥ sukhī // Rmañj_9.83 //
+paścimāyāṃ diśi pañca balau datte śiśuḥ sukhī // 9.83 //
 
 aṣṭame divase māse varṣe gṛhṇāti jṛmbhakā /  
-tayā gṛhītamātrasya prathamaṃ jāyate jvaraḥ // Rmañj_9.84 //
+tayā gṛhītamātrasya prathamaṃ jāyate jvaraḥ // 9.84 //
 
 śiraḥpīḍākṣirogaśca cakṣurutpāṭaceṣṭitam /  
-dakṣiṇāṃ diśim āśritya baliṃ tasyai pradāpayet // Rmañj_9.85 //
+dakṣiṇāṃ diśim āśritya baliṃ tasyai pradāpayet // 9.85 //
 
 navame divase māse varṣe gṛhṇāti bālakam /  
-acintā yoginī nāma gātrabhaṅgaḥ śiro'kṣiruk // Rmañj_9.86 //
+acintā yoginī nāma gātrabhaṅgaḥ śiro'kṣiruk // 9.86 //
 
 chardiḥ pralāpa ityādi tadgṛhītasya lakṣaṇam /  
-uttarāṃ diśim āśritya baliṃ tasyai pradāpayet // Rmañj_9.87 //
+uttarāṃ diśim āśritya baliṃ tasyai pradāpayet // 9.87 //
 
 daśame divase māse varṣe gṛhṇāti bālakam /  
-nāmnā kāpālikā khyātā yoginī tasya lakṣaṇam // Rmañj_9.88 //
+nāmnā kāpālikā khyātā yoginī tasya lakṣaṇam // 9.88 //
 
 rodanaṃ kampanaṃ chardirjvaro durbalatākṣiruk /  
-pūrvāṃ diśaṃ samāśritya pañcarātraṃ baliṃ kṣipet // Rmañj_9.89 //
+pūrvāṃ diśaṃ samāśritya pañcarātraṃ baliṃ kṣipet // 9.89 //
 
 ekādaśe dine māse varṣe gṛhṇāti lipsitā /  
-gātrakampo jvarastīvrastadgṛhītasya lakṣaṇam // Rmañj_9.90 //
+gātrakampo jvarastīvrastadgṛhītasya lakṣaṇam // 9.90 //
 
 bhānusaṃkhye dine māse varṣe gṛhṇāti bālakam /  
-pītalī yoginī nāma rodanaṃ vedanā jvaraḥ // Rmañj_9.91 //
+pītalī yoginī nāma rodanaṃ vedanā jvaraḥ // 9.91 //
 
 nidrā kṣīṇasvaraḥ pīto vamanāhāraśūnyatā /  
-uttarāṃ diśimāśritya saptarātraṃ baliṃ kṣipet // Rmañj_9.92 //
+uttarāṃ diśimāśritya saptarātraṃ baliṃ kṣipet // 9.92 //
 
 kāmasaṃkhye dine māse varṣe gṛhṇati bālakam /  
-bhadrakālī jvaro nāma vāmahastasya kampam // Rmañj_9.93 //
+bhadrakālī jvaro nāma vāmahastasya kampam // 9.93 //
 
 vedanāruciniḥśvāsāḥ kāyaḥ pīto viceṣṭitam /  
-pūrvāṃ diśaḥ samāśritya baliṃ tasyai pradāpayet // Rmañj_9.94 //
+pūrvāṃ diśaḥ samāśritya baliṃ tasyai pradāpayet // 9.94 //
 
 purandaradine māse varṣe gṛhṇāti bālakam /  
-tārā hi yoginī nāma jvaraḥ śoṣo'rucirbhṛśam // Rmañj_9.95 //
+tārā hi yoginī nāma jvaraḥ śoṣo'rucirbhṛśam // 9.95 //
 
 cakṣuḥpīḍeṅgitaṃ tasyai paścime balimāharet /  
-pakṣe ca divase māse varṣe gṛhṇāti bālakam // Rmañj_9.96 //
+pakṣe ca divase māse varṣe gṛhṇāti bālakam // 9.96 //
 
 yoginī śarvarī nāma śvāsaḥ kāso'rucirjvaraḥ /  
-tadgraste cihnam ityādi dakṣiṇasyāṃ baliṃ kṣipet // Rmañj_9.97 //
+tadgraste cihnam ityādi dakṣiṇasyāṃ baliṃ kṣipet // 9.97 //
 
 vikāradivase māse varṣe gṛhṇati yoginī /  
-kumārī nayanodvego jvaraśoṣādiceṣṭitam // Rmañj_9.98 //
+kumārī nayanodvego jvaraśoṣādiceṣṭitam // 9.98 //
 
 nairṛtīṃ diśimāśritya saptarātraṃ baliṃ kṣipet /  
-bālaṃ ca snapayetpaścācchāntitoyena mantravit // Rmañj_9.99 //
+bālaṃ ca snapayetpaścācchāntitoyena mantravit // 9.99 //
 
 nadītīradvayākṛṣṭamṛdā devīsvarūpakam /  
-kṛtvā pūjā ca kartavyā bhūpapuṣpākṣatādibhiḥ // Rmañj_9.100 //
+kṛtvā pūjā ca kartavyā bhūpapuṣpākṣatādibhiḥ // 9.100 //
 
 vaṭakā laḍḍukāpūpā agrabhaktaṃ guḍaṃ dadhi /  
-cāturvarṇyapatākāśca pradīptāḥ puṣpacandanam // Rmañj_9.101 //
+cāturvarṇyapatākāśca pradīptāḥ puṣpacandanam // 9.101 //
 
 pūjayetsarvarogāṇāmaparāhne yathābali /  
-sarvatra nāmabhedena balidānaṃ prajāyate // Rmañj_9.102 //
+sarvatra nāmabhedena balidānaṃ prajāyate // 9.102 //
 
 Rmañj, 10  
 atha kālasya vijñānaṃ pravakṣyāmi yathāsukham /  
-jīvitaṃ maraṇaṃ yogī yato jānāti niścayāt // Rmañj_10.1 //
+jīvitaṃ maraṇaṃ yogī yato jānāti niścayāt // 10.1 //
 
 kālagrahasya yasyedaṃ daṃṣṭrāsampuṭake jagat /  
-adyaiva vā prabhāte vā so'vaśyaṃ bhaviṣyati // Rmañj_10.2 //
+adyaiva vā prabhāte vā so'vaśyaṃ bhaviṣyati // 10.2 //
 
 rasaṃ rasāyanaṃ yogaṃ kālaṃ jñātvā samācaret /  
-yasmājjñānaṃ vinā vyarthaṃ tattasmātprocyate'dhunā // Rmañj_10.3 //
+yasmājjñānaṃ vinā vyarthaṃ tattasmātprocyate'dhunā // 10.3 //
 
 dūto raktakaṣāyakṛṣṇavasano dantī jarāmarditas tailābhyaktaśarīrakāyudhakaro dīnāśrupūrṇānanaḥ /  
-bhasmāṅgārakapālapāṃśumuśalaḥ sūryāstasūryodaye yaḥ sūryasvarasaṃsthito gadavatāṃ kālāya sa syādasau // Rmañj_10.4 //
+bhasmāṅgārakapālapāṃśumuśalaḥ sūryāstasūryodaye yaḥ sūryasvarasaṃsthito gadavatāṃ kālāya sa syādasau // 10.4 //
 
 akasmāccittavikṛtirakasmātpuruṣottamaḥ /  
-akasmādindriyotpattiḥ sannipātasya lakṣaṇam // Rmañj_10.5 //
+akasmādindriyotpattiḥ sannipātasya lakṣaṇam // 10.5 //
 
 śarīraṃ śītalaṃ yasya prakṛter vikṛtir bhavet /  
-tatrāriṣṭaṃ samāsena vyāptaṃ tatra nibodha me // Rmañj_10.6 //
+tatrāriṣṭaṃ samāsena vyāptaṃ tatra nibodha me // 10.6 //
 
 duṣṭaśabdena ramate sādhuśabdena kupyati /  
-yaścākasmānna śṛṇute taṃ gatāyuṣamādiśet // Rmañj_10.7 //
+yaścākasmānna śṛṇute taṃ gatāyuṣamādiśet // 10.7 //
 
 yo vā gandhaṃ na gṛhṇāti dīpe śānte ca mānavaḥ /  
-divājyotīṃṣi yaścāpi jvalitāni ca paśyati // Rmañj_10.8 //
+divājyotīṃṣi yaścāpi jvalitāni ca paśyati // 10.8 //
 
 candraṃ sūryaprabhaṃ paśyet sūryaṃ vā candravarcasam /  
-taḍidvātoṣitān meghān nirmale gagane carān // Rmañj_10.9 //
+taḍidvātoṣitān meghān nirmale gagane carān // 10.9 //
 
 vimānayānaprāsādairyaśca saṃkulamambaram /  
-yaśca nīlaṃ mūrtimantam antarikṣaṃ ca paśyati // Rmañj_10.10 //
+yaśca nīlaṃ mūrtimantam antarikṣaṃ ca paśyati // 10.10 //
 
 yastūṣṇam iva gṛhṇāti śītamuṣṇaṃ ca śītavat /  
-saṃjātaḥ saṃśayo yasya taṃ vadanti gatāyuṣam // Rmañj_10.11 //
+saṃjātaḥ saṃśayo yasya taṃ vadanti gatāyuṣam // 10.11 //
 
 viparītena gṛhṇāti bhāvānanyāṃśca yo naraḥ /  
-dhūmanīhāravāsobhirāvṛtāmiva medinīm // Rmañj_10.12 //
+dhūmanīhāravāsobhirāvṛtāmiva medinīm // 10.12 //
 
 pradīptamiva lokaṃ ca yo'valuptamivāmbhasā /  
-bhūmim aṣṭādaśākārāṃ lekhābhiryastu paśyati // Rmañj_10.13 //
+bhūmim aṣṭādaśākārāṃ lekhābhiryastu paśyati // 10.13 //
 
 jyotsnādarśe hi toyeṣu chāyāṃ yaśca na paśyati /  
-paśyatyekāṅgahīnāṃ ca vaikṛtaṃ cāpi paśyati // Rmañj_10.14 //
+paśyatyekāṅgahīnāṃ ca vaikṛtaṃ cāpi paśyati // 10.14 //
 
 śvakākakaṅkagṛdhrāṇāṃ prayātaṃ yakṣarākṣasām /  
-piśācoraganāgānāṃ vikṛtāmapi yo naraḥ // Rmañj_10.15 //
+piśācoraganāgānāṃ vikṛtāmapi yo naraḥ // 10.15 //
 
 hrīśriyau yasya naśyetāṃ teja ojaḥ smṛtis tathā /  
-akasmājjṛmbhate yaśca sa parāsurasaṃśayam // Rmañj_10.16 //
+akasmājjṛmbhate yaśca sa parāsurasaṃśayam // 10.16 //
 
 yasyādharoṣṭhaḥ patati sthitaścordhvaṃ tathottaram /  
-pāśaśaṅkā bhavedyasya durlabhaṃ tasya jīvitam // Rmañj_10.17 //
+pāśaśaṅkā bhavedyasya durlabhaṃ tasya jīvitam // 10.17 //
 
 kuṭilā sphuṭitā vāpi suptā yasya ca nāsikā /  
-avasphūryati magnā vā sa parāsurasaṃśayam // Rmañj_10.18 //
+avasphūryati magnā vā sa parāsurasaṃśayam // 10.18 //
 
 svarūpaṃ paranetreṣu puttikāṃ yo na paśyati /  
-yadā hi paṭudṛṣṭiśca tadā mṛtyur adūrataḥ // Rmañj_10.19 //
+yadā hi paṭudṛṣṭiśca tadā mṛtyur adūrataḥ // 10.19 //
 
 karṇahīnaṃ yadātmānaṃ paśyatyātmā kathaṃcana /  
-na sa jīvati loke'smin kālena kavalīkṛtaḥ // Rmañj_10.20 //
+na sa jīvati loke'smin kālena kavalīkṛtaḥ // 10.20 //
 
 rātrau dāho bhavedyasya divā śītaṃ ca jāyate /  
-kaphapūritakaṇṭhasya mṛtyuścaiva na saṃśayaḥ // Rmañj_10.21 //
+kaphapūritakaṇṭhasya mṛtyuścaiva na saṃśayaḥ // 10.21 //
 
 caraṇau śītalau yasya śītalaṃ nābhimaṇḍalam /  
-śirastāpo bhavedyasya tasya mṛtyurna saṃśayaḥ // Rmañj_10.22 //
+śirastāpo bhavedyasya tasya mṛtyurna saṃśayaḥ // 10.22 //
 
 huṅkāraḥ śītalo yasya phutkāro vahṇisannibhaḥ /  
-sadā dāho bhavedyasya tasya mṛtyurna saṃśayaḥ // Rmañj_10.23 //
+sadā dāho bhavedyasya tasya mṛtyurna saṃśayaḥ // 10.23 //
 
 arundhatīṃ dhruvaṃ caiva viṣṇostrīṇi padāni ca /  
-hīnāyudho na paśyanti caturthaṃ mātṛmaṇḍalam // Rmañj_10.24 //
+hīnāyudho na paśyanti caturthaṃ mātṛmaṇḍalam // 10.24 //
 
 araśmibimbaṃ sūryasya vahneścaivāṃśuvarjitam /  
-dṛṣṭvaikādaśamāsāstu naraścordhvaṃ na jīvati // Rmañj_10.25 //
+dṛṣṭvaikādaśamāsāstu naraścordhvaṃ na jīvati // 10.25 //
 
 vātaṃ mūtraṃ purīṣaṃ yaḥ suvarṇaṃ rajataṃ tathā /  
-pratyakṣamathavā svapne daśamāsaṃ na jīvati // Rmañj_10.26 //
+pratyakṣamathavā svapne daśamāsaṃ na jīvati // 10.26 //
 
 kvacit paśyati yo dīptaṃ svarṇavat kānanaṃ naraḥ /  
-virūpāṇi ca bhūtāni navamāsaṃ na jīvati // Rmañj_10.27 //
+virūpāṇi ca bhūtāni navamāsaṃ na jīvati // 10.27 //
 
 sthūlāṅgo'pi kṛśaḥ kṛśo'pi sahasā sthūlatvamālambate śyāmo vā kanakaprabho yadi bhavedgauro'pi kṛṣṇacchaviḥ /  
-dhīro dhīratayārthadharmanipuṇaḥ śāntopakārī pumān ityevaṃ prakṛte tu śāntacalanaṃ māsyaṣṭame mṛtyudam // Rmañj_10.28 //
+dhīro dhīratayārthadharmanipuṇaḥ śāntopakārī pumān ityevaṃ prakṛte tu śāntacalanaṃ māsyaṣṭame mṛtyudam // 10.28 //
 
 pīḍā bhavetpāṇitale ca jihvāmūlaṃ samūlaṃ rudhiraṃ ca kṛṣṇam /  
-vṛddhiṃ naraḥ kāmapi yanna dṛṣṭvā jīvenmanuṣyaḥ sa hi saptamāsān // Rmañj_10.29 //
+vṛddhiṃ naraḥ kāmapi yanna dṛṣṭvā jīvenmanuṣyaḥ sa hi saptamāsān // 10.29 //
 
 madhyāṅgulīnāṃ tritayaṃ viraktaṃ rogaṃ vinā śuṣyati yasya kaṇṭhaḥ /  
-muhurmuhuḥ prasravaṇaṃ ca jāḍyaṃ ṣaṣṭhe ca māse pralayaṃ prayāti // Rmañj_10.30 //
+muhurmuhuḥ prasravaṇaṃ ca jāḍyaṃ ṣaṣṭhe ca māse pralayaṃ prayāti // 10.30 //
 
 yasya na sphuraṇaṃ kiṃcid vidyate yasya karmaṇi /  
-so'vaśyaṃ pañcame māsi skandhārūḍho gamiṣyati // Rmañj_10.31 //
+so'vaśyaṃ pañcame māsi skandhārūḍho gamiṣyati // 10.31 //
 
 yasya na sphurate jyotiḥ pīḍite nayanadvaye /  
-maraṇaṃ tasya nirdiṣṭaṃ caturthe māsi niścitam // Rmañj_10.32 //
+maraṇaṃ tasya nirdiṣṭaṃ caturthe māsi niścitam // 10.32 //
 
 spandate vṛṣaṇo yasya na kiṃcidapi pīḍitaḥ /  
-tṛtīye māsi so'vaśyaṃ yamaloke gamiṣyati // Rmañj_10.33 //
+tṛtīye māsi so'vaśyaṃ yamaloke gamiṣyati // 10.33 //
 
 tārā divā candraprabhaṃ niśānte yo vidyutaṃ paśyati caiva śvabhre /  
-indrāyudhaṃ vā svayameva rātrau māsadvaye tasya vadanti nāśam // Rmañj_10.34 //
+indrāyudhaṃ vā svayameva rātrau māsadvaye tasya vadanti nāśam // 10.34 //
 
 yasya jānugataṃ marma na kiṃcidapi ceṣṭitam /  
-māsānte maraṇaṃ tasya na kenāpi vilambyate // Rmañj_10.35 //
+māsānte maraṇaṃ tasya na kenāpi vilambyate // 10.35 //
 
 kaniṣṭhāṅguliparva syāt kṛṣṇaṃ ca madhyamaṃ yadā /  
-gatāyuḥ procyate puṃsām aṣṭādaśadināvadhiḥ // Rmañj_10.36 //
+gatāyuḥ procyate puṃsām aṣṭādaśadināvadhiḥ // 10.36 //
 
 ghṛte taile jale vāpi darpaṇe yasya dṛśyate /  
-śirorahitamātmānaṃ pakṣamekaṃ sa jīvati // Rmañj_10.37 //
+śirorahitamātmānaṃ pakṣamekaṃ sa jīvati // 10.37 //
 
 śaityaṃ dadhyannapānāni yasya tāpakarāṇi ca /  
-śītaraśmi bhaveccāruhāsaṃ cātha sunirmalam // Rmañj_10.38 //
+śītaraśmi bhaveccāruhāsaṃ cātha sunirmalam // 10.38 //
 
 na vetti vai cāruhitaṃ na coṣṇaṃ vetti yo naraḥ /  
-kālajñānena samproktaṃ pakṣamekaṃ sa jīvati // Rmañj_10.39 //
+kālajñānena samproktaṃ pakṣamekaṃ sa jīvati // 10.39 //
 
 snātamātrasya yasyaite trayaḥ śuṣyanti tatkṣaṇāt /  
-hṛdayaṃ hastapādau ca daśarātraṃ sa jīvati // Rmañj_10.40 //
+hṛdayaṃ hastapādau ca daśarātraṃ sa jīvati // 10.40 //
 
 nāsāgraṃ rasanāgraṃ ca cakṣuścaivauṣṭhasampuṭam /  
-yo na paśyetpurādṛṣṭaṃ saptarātraṃ sa jīvati // Rmañj_10.41 //
+yo na paśyetpurādṛṣṭaṃ saptarātraṃ sa jīvati // 10.41 //
 
 dhārā bindusamā yasya patate ca mahītale /  
-saptāhājjāyate mṛtyuḥ kālajñānena kathyate // Rmañj_10.42 //
+saptāhājjāyate mṛtyuḥ kālajñānena kathyate // 10.42 //
 
 athātaḥ sampravakṣyāmi chāyāpuruṣalakṣaṇam /  
-yasya vijñānamātreṇa trikālajño bhavennaraḥ // Rmañj_10.43 //
+yasya vijñānamātreṇa trikālajño bhavennaraḥ // 10.43 //
 
 kālo dūrasthito'syāpi yenopāyena lakṣyate /  
-taṃ vadanti samāsena yathoddiṣṭaṃ śivāgame // Rmañj_10.44 //
+taṃ vadanti samāsena yathoddiṣṭaṃ śivāgame // 10.44 //
 
 ekānte vijane gatvā kṛtvādityaṃ svapṛṣṭhataḥ /  
-saṃnirīkṣya nijacchāyāṃ kaṇṭhadeśasamāhitām // Rmañj_10.45 //
+saṃnirīkṣya nijacchāyāṃ kaṇṭhadeśasamāhitām // 10.45 //
 
 tataścākāśamīkṣeta tataḥ paśyati śaṃkaram /  
-aṣṭottaraśataṃ japtvā tato vai dṛśyate śubham // Rmañj_10.46 //
+aṣṭottaraśataṃ japtvā tato vai dṛśyate śubham // 10.46 //
 
 śuddhasphaṭikasaṃkāśaṃ nānārūpadharo haram /  
-ṣaṇmāsābhyāsayogena bhūcarāṇāṃ patirbhavet // Rmañj_10.47 //
+ṣaṇmāsābhyāsayogena bhūcarāṇāṃ patirbhavet // 10.47 //
 
 varṣadvayena he nātha kartā hartā svayaṃ prabhuḥ /  
-trikālajñatvam āpnoti sa yogī nātra saṃśayaḥ // Rmañj_10.48 //
+trikālajñatvam āpnoti sa yogī nātra saṃśayaḥ // 10.48 //
 
 yatkṛtābhyāsayogena nāsti kiṃcit sudurlabham /  
-tadrūpaṃ kṛṣṇavarṇaṃ ca paśyati vyomni nirmale // Rmañj_10.49 //
+tadrūpaṃ kṛṣṇavarṇaṃ ca paśyati vyomni nirmale // 10.49 //
 
 ṣaṇmāsān mṛtyumāpnoti sa yogī nātra saṃśayaḥ /  
-pīto vyādhibhayaṃ rakto nīlo hatyāṃ vinirdiśet // Rmañj_10.50 //
+pīto vyādhibhayaṃ rakto nīlo hatyāṃ vinirdiśet // 10.50 //
 
 nānāvarṇe svarūpe'sminudvego jāyate mahān /  
-pādau gulphaṃ ca jaṭharaṃ vināśakṛśatā bhavet // Rmañj_10.51 //
+pādau gulphaṃ ca jaṭharaṃ vināśakṛśatā bhavet // 10.51 //
 
 ardhavarṣeṇa varṣe vā jīvanvarṣadvayena na vā /  
-vināśo dakṣiṇe bāhau svabandhur mriyate dhruvam // Rmañj_10.52 //
+vināśo dakṣiṇe bāhau svabandhur mriyate dhruvam // 10.52 //
 
 vāmabāhau tathā bhāryā vinaśyati na saṃśayaḥ /  
-śiro dakṣiṇabāhubhyāṃ vināśo mṛtyumādiśet // Rmañj_10.53 //
+śiro dakṣiṇabāhubhyāṃ vināśo mṛtyumādiśet // 10.53 //
 
 aśiro māsamaraṇaṃ vinā jaṅghe divā nava /  
-aṣṭabhiḥ skandhanāśena chāyāluptena tatkṣaṇāt // Rmañj_10.54 //
+aṣṭabhiḥ skandhanāśena chāyāluptena tatkṣaṇāt // 10.54 //
 
 tīrthasnānena dānena tapasā sukṛtena vā /  
-japena jñānayogena jāyate kālabandhanam // Rmañj_10.55 //
+japena jñānayogena jāyate kālabandhanam // 10.55 //
 
 rasāyanaṃ ca pūrvoktaṃ guṭikā mṛtajīvanī /  
-naraiḥ sevyā yathoktaṃ ca paraṃ kālasya bandhanam // Rmañj_10.56 //
+naraiḥ sevyā yathoktaṃ ca paraṃ kālasya bandhanam // 10.56 //
 
 rakṣaṇīyamato dehaṃ yato dharmādisādhanam /  
-śarīraṃ nāśayantyete doṣā dhātumalāśrayāḥ // Rmañj_10.57 //
+śarīraṃ nāśayantyete doṣā dhātumalāśrayāḥ // 10.57 //
 
 vaidyanāthatanūjena śālināthena dhīmatā /  
-śāstramālokya cākṛṣya racitā rasamañjarī // Rmañj_10.58 //
+śāstramālokya cākṛṣya racitā rasamañjarī // 10.58 //

@@ -3,18 +3,17 @@ title: Samyaksaṃbuddhabhāṣitaṃ pratimālakṣaṇam
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_samyaksaMbuddhabhASitaM-pratimAlakSaNam
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_samyaksaMbuddhabhASitaM-pratimAlakSaNam.xml
-source_edition: 'Ngawang Samten and Janardan Pandey in: Dhih Journal, 35 (2003), 117-136.
-  Sarnath: Central Institute of Higher Tibetan Studies.'
+source_edition: 'Ngawang Samten and Janardan Pandey in: Dhih Journal, 35 (2003), 117-136. Sarnath: Central Institute of Higher Tibetan Studies.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -25,7 +24,6 @@ Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam
 
 namo buddhāya /
 
- *(**p. 126**)* 
 evaṃ mayā śrutamekasmin samaye buddho bhagavān jetavane viharati sma / tuṣitavarabhavanāt māturdharmadeśanāgamanakālasamaye śāriputro bhagavantametadavocat / bhagavan bhagavatā gate parinirvṛte vā śrāddhaiḥ kulaputraiḥkuladuhitṛbhiśca kathaṃ pratipattavyam / bhagavānāha - śāriputra! mayi gate parinirvṛte vā nyagrodhaparimaṇḍalaṃ kāyaṃ kartavyam / yāvatkāyaṃ tāvadvyāmaṃ yāvadvyāmaṃ tāvatkāyaṃ pūjāsatkārārthaṃ pratimā kartavyā / sarvāṅgopāṅgāvayavasthaulyalāvaṇyalālityasalīlatvaṃ chatrākāraṃ śiraḥskandhāṃ(dhasu)saṃsthitoṣṇīṣatvādisusaṃsthānāt / tatrāyāmavistāroccheda(tsedha)sandhibandhanirgamaiḥ pramāṇaṃ bodhisattvānāṃ sugatānāñca pravakṣyāmi tacchṛṇu / tatra tāvat pramāṇaṃ bodhisattvānāṃ svenāṅgulīpramāṇenaśataṃ viṃśatyuttaram, buddhānāṃ pañcaviṃśatyuttaram /
 
 caturaṅgulamuṣṇīṣaṃ keśasthānaṃ tathaiva ca /  
@@ -43,7 +41,6 @@ hanuḥ syāttryaṅgulocchedo(tsedho)vistāre dvayaṅgulaśca saḥ // 4 //
 sā 'dhikaḥ paripūrṇṇaḥ syānmahāsiṃhahanuryathā /  
 adharo dvayaṅgulāyāmo nirgamoccheda(tsedha)mātrikaḥ // 5 //
 
- *(**p. 127**)* 
 madhye syācchobhanā rekhā sṛkkaṇī mātṛke smṛtau /  
 caturaṅgulamāyāmaṃ vaktraṃ kuryādvicakṣaṇaḥ // 6 //
 
@@ -74,7 +71,6 @@ nāsikāvatsa(vaṃśa)sūtrorṇā tathā mūrdhva(rdha)jasaṃsthitam // 14 //
 śiromaṇīḥ sa vijñeyaḥ suprabho vimalastathā /  
 caturaṅgulamucchedāllalāṭopari mastakam // 15 //
 
- *(**p. 128**)* 
 chatrākāraṃ śubhannīlaṃ dakṣiṇāvarttastūrdhvajam /  
 bhrurekhā syāccaturmātrā karṇāgraṃ cāpi tatsamam // 16 //
 
@@ -108,7 +104,6 @@ bāhau madhyaparikṣepa iṣṭo viṃśatimātṛkaḥ // 25 //
 prabāhuḥ ṣoḍaśaḥśca syāddviṣaṭko maṇibandhane /  
 āyāmaṃ saptakaṃ pāṇau talavistārapañcakam // 26 //
 
- *(**p. 129**)* 
 śaṅkhañcakraṃ tale nyastaṃ padma cākuliśāṅkuśam /  
 sarvalakṣaṇarūpiṇyo le(re)khāḥ kāryyāḥ pṛthagvidhāḥ // 27 //
 
@@ -142,7 +137,6 @@ avedhaḥ sandhirandhrābhyāṃ nābhimaṇḍalamaṅgulam // 36 //
 nābhimadhyāt parikṣepaḥ ṣaṭcatvāriṃśadaṅgulaḥ /  
 aṣṭādaśāṅgulaṃ caiva vistāreṇa kaṭirbhavet // 37 //
 
- *(**p. 130**)* 
 nābhimeḍhrontarañca syāt sārddhadvādaśamātrikaḥ /  
 tadarddhena tu meḍhraḥ syādapānapariṇāhataḥ // 38 //
 
@@ -158,6 +152,7 @@ madhye................caturaṅgulaṃ tu jānutaḥ // 41 //
 sandhibandhaścaturmātrā tridvikaṃ jānugulphakam /
 
 guḍhagulphaṃ sirāsthitvaṃ sukumārau stayau(?) śubhau // 42 //
+
 ṛjuvṛttāyate jaṃghā(ghe) pañcaviṃśatimātrike /  
 tayormadhye pariṇāha ekaviṃśatimātrikaḥ // 43 //
 
@@ -176,7 +171,6 @@ aṅguṣṭhakasamā caiva āyāmena pradeśinī /
 aṅgulyo mātrikocchre(tse)dhādaṅguṣṭhaḥ sārddhamātrikaḥ /  
 tatra tāmranakhāḥ sārddhāṃ aṅgulāḥ komalāyatāḥ // 48 //
 
- *(**p. 131**)* 
 kūrmapṛṣṭhasamau pūrṇau pādau bahiralaṃkṛtau /  
 samaśliṣṭānatācchidrau supratiṣṭhataḥ(ṣṭhita) lakṣaṇaiḥ // 49 //
 

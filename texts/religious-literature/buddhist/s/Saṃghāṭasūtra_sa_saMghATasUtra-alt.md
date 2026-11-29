@@ -3,18 +3,17 @@ title: Saṃghāṭasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_saMghATasUtra-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saMghATasUtra-alt.xml
-source_edition: 'Giotto Canevascini: The Khotanese Saṅghāṭasūtra. Wiesbaden: Dr. Ludwig
-  Reichert Verlag, 1993 (Beiträge zur Iranistik, 14)'
+source_edition: 'Giotto Canevascini: The Khotanese Saṅghāṭasūtra. Wiesbaden: Dr. Ludwig Reichert Verlag, 1993 (Beiträge zur Iranistik, 14)'
 contributors:
 - 'data entry: Anne Peters und Klaus Wille'
 - 'contribution to GRETIL: Anne Peters und Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -268,9 +267,7 @@ kuruṣva hitam asmākaṃ trāyasva kṛpaṇaṃ jagat //
 
 [SaSū(C) 95] 1. śṛṇu sarvaśūra, ye bodhisatvā mahāsatvā asmāt saṃghāṭād dharmaparyāyād antaśaś catuṣpadikām api gāthāṃ śroṣyanti. 2. tadyathā sarvaśūra kaścit satvo bhaved yaḥ paṃcānantaryāṇi karmāṇi kuryāt, kārayed vā, kriyamāṇāni vānumodet, sa itaḥ saṃghāṭād dharmaparyāyāc catuṣpadikām api gāthāṃ śṛṇuyāt, tasya tāni paṃcānantaryāṇi karmāṇi parikṣayaṃ gaccheyuḥ.
 
-[SaSū(C) 96] 1. śṛṇu sarvaśūra, punar aparaṃ guṇam āmantrayāmi: 2. tadyathāpināma kaścit satvo bhaved yaḥ stūpabhedaṃ kārayet, saṃghabhedaṃ ca, 3. bodhisatvaṃ samādher uccālayet, 4. buddhajñānasyāntarāyaṃ kuryāt, 5. mātāpitaraṃ jīvitād vyavaropayed
-
-6. atha sa satvaḥ paścāt paridevati, śocati: naṣṭo 'ham anena kāyena, naṣṭaṃ me paralokam iti, kalpam evāhaṃ naṣṭaḥ. 7. tato 'sya mahācintāyāsaṃ bhaveta, duḥkhāṃ vedanāṃ vedayeta, kaṭukāṃ vedanāṃ vedayeta; 8. tasya sarvaśūra satvasya sarvasatvāḥ parivarjayanti, jugupsanti ca: 9. dagdho naṣṭa eṣa satva, laukikalokottarād dharmā naṣṭo 'nekāni kalpāni, yathā dagdhasthūṇā.
+[SaSū(C) 96] 1. śṛṇu sarvaśūra, punar aparaṃ guṇam āmantrayāmi: 2. tadyathāpināma kaścit satvo bhaved yaḥ stūpabhedaṃ kārayet, saṃghabhedaṃ ca, 3. bodhisatvaṃ samādher uccālayet, 4. buddhajñānasyāntarāyaṃ kuryāt, 5. mātāpitaraṃ jīvitād vyavaropayed 6. atha sa satvaḥ paścāt paridevati, śocati: naṣṭo 'ham anena kāyena, naṣṭaṃ me paralokam iti, kalpam evāhaṃ naṣṭaḥ. 7. tato 'sya mahācintāyāsaṃ bhaveta, duḥkhāṃ vedanāṃ vedayeta, kaṭukāṃ vedanāṃ vedayeta; 8. tasya sarvaśūra satvasya sarvasatvāḥ parivarjayanti, jugupsanti ca: 9. dagdho naṣṭa eṣa satva, laukikalokottarād dharmā naṣṭo 'nekāni kalpāni, yathā dagdhasthūṇā.
 
 [SaSū(C) 97] 1. evam evāyaṃ puruṣaḥ: yathā sucitraṃ gṛhaṃ dagdhasthūṇaṃ na śobhate, evam evāyaṃ sa puruṣa iha loke na śobhate; 2. yatra yatra ca gacchati tatra tatra satvaiḥ paribhāṣyate, praharanti ca; 3. kṣutpipāsārdito 'pi na kiṃcil labhate; 4. tato duḥkhāṃ vedanāṃ vedayati.
 
@@ -288,7 +285,7 @@ paratra duḥkhitaḥ kutra vasiṣyāmi ha durgatau //
 (3) śṛṇvanti devatā vācam aśrukaṇṭhaṃ prarodati /  
 nirāśaḥ paraloke prayāsyāmīha durgatiṃ //
 
-2. taṃ devatā āhuḥ:
+2\. taṃ devatā āhuḥ:
 
 (4) mūḍho 'si gaccha puruṣa maivaṃ cintaya duḥkhitaḥ /  
 śaraṇo na ca me trāṇaṃ duḥkhāṃ vindāmi vedanām //
@@ -315,7 +312,7 @@ vanditva pādau śirasā ca tasya trāṇaṃ bhavāhī mama agrasatva //
 (11) bhītaḥ sa trasto atiduḥkhapīḍitas tato niṣaṇṇaḥ kṣaṇiko muhūrtam /  
 deśemi pāpaṃ kṛta yan mayā bahū ṛṣir hi vācam idam abravīti //
 
-4. ṛṣir āha:
+4\. ṛṣir āha:
 
 (12) bhuṃjāhi taṃ bhojanu yad dadāmi duḥkhena ca krandasi śokapīḍitaḥ /  
 kṣudhā pipāsāya ca pīḍitas tvaṃ nirāśakaś ca tribhavād bhaviṣyasi //
@@ -336,12 +333,12 @@ bodhisatvasya buddhatve antarāyaṃ kṛtaṃ mayā //
 asādhus tava bho puruṣa yat kṛtaṃ pāpakaṃ tvayā /  
 deśehi pāpakaṃ karma kṛtaṃ kārāpitaṃ ca yat //
 
-5. atha khalu tasmin kāle sa puruṣaḥ śokaśalyasamarpito, bhītas, trasta, udvignaḥ: ko me trātā bhaviṣyati?
+5\. atha khalu tasmin kāle sa puruṣaḥ śokaśalyasamarpito, bhītas, trasta, udvignaḥ: ko me trātā bhaviṣyati?
 
 (18) kṛtaṃ me pāpakaṃ karma duḥkhāṃ vetsyāmi vedanāṃ /  
 ko me syāt trāyako nātho yo me duḥkhāt pramocayet //
 
-6. atha khalu sa puruṣas tasya ṛṣer jānudvayaṃ bhūmau nipātyāha ca:
+6\. atha khalu sa puruṣas tasya ṛṣer jānudvayaṃ bhūmau nipātyāha ca:
 
 (19) deśeyaṃ pāpakaṃ karma yat kṛtaṃ kāritaṃ mayā /  
 mā phalaṃ pāpakaṃ bhotu mā me syād duḥkhavedanā //
@@ -573,9 +570,7 @@ buddhas tatra bhaven nityaṃ saṃghāṭaṃ yatra tiṣṭhati //
 
 [SaSū(C) 196] 1. atha sa puruṣaś cintāyāsam āpannaḥ, śokaśalyenāviddhahṛdayaḥ; sahrīr apatrāpyena ca svagṛhaṃ na paraviśeta. 2. tasya tau mātāpitarau śṛṇuyātāṃ: evaṃ yuvābhyāṃ putreṇa tat suvarṇaṃ sarvaṃ vināśitam. iti śrutvā nirāśībhūtau; śokaśalyenābhyāhatahṛdayau, vastrāṇi pāṭayataḥ, śocataḥ krandataḥ. 3. evaṃ ca paridevataḥ: duṣputro 'smākaṃ gṛhe putrarūpeṇotpannaḥ. sakalaṃ eva gṛhaṃ vināśītavān. asmākam anāthaṃ kṛtvā, dāsau karmakarau kṛtau. 4. tasya tau mātāpitarau, cintāparigatahṛdayau, nirāśau, kālagatau. 5. tatas tena putreṇa śrutaṃ: matāpitarau me, nirāśau kālagatau. so 'pi putro, nirāśa eva, kālagataḥ.
 
-[SaSū(C) 197] 1. evam eva bhaiṣajyasena tathāgato 'py etam arthaṃ bhāṣate: 2. ye satvā mama śāsane na prasīdanti te nirāśībhūtā maraṇakālasamaye, śokaśalyābhyāhatahṛdayā, mahādharmaratnabahiṣkṛtāḥ kālaṃ kurvanti, 3. yathā tau mātāpitarau nirāśau śocataḥ, paridevataḥ, suvarṇahetoḥ śokaśalyābhyāhatahṛdayau, parakyasvakena suvarṇena śokaśalyaparigatau, cintām āpadya kālagatau.
-
-[SaSū(C) 198] 1. evam eva bhaiṣajyasena, ye mama śasane na prasīdanti, paścān maraṇakālasamaye, paritapyamānāḥ paridevanto duḥkhāṃ vedanāṃ vedayanti, 2. pūrvakṛtāni ca puṇyāni paribhuktvā, na bhūyo 'nyāni puṇyāni kurvanti sukṣetragatāni. 3. teṣāṃ śokaśalyaparigatahṛdayānāṃ, tena kālena tena samayena, narakatiryagyoniyamalokopapattiṃ ghorāṃ dāruṇān dṛṣṭvā maraṇakālasamaye evaṃ bhavati: 4. ko me trātā bhaved? yad ahaṃ narakatiryakpretayamalokaṃ na paśyeyan, na ca tāṃ duḥkhāṃ vedanāṃ vedayeyaṃ!
+[SaSū(C) 197] 1. evam eva bhaiṣajyasena tathāgato 'py etam arthaṃ bhāṣate: 2. ye satvā mama śāsane na prasīdanti te nirāśībhūtā maraṇakālasamaye, śokaśalyābhyāhatahṛdayā, mahādharmaratnabahiṣkṛtāḥ kālaṃ kurvanti, 3. yathā tau mātāpitarau nirāśau śocataḥ, paridevataḥ, suvarṇahetoḥ śokaśalyābhyāhatahṛdayau, parakyasvakena suvarṇena śokaśalyaparigatau, cintām āpadya kālagatau. [SaSū(C) 198] 1. evam eva bhaiṣajyasena, ye mama śasane na prasīdanti, paścān maraṇakālasamaye, paritapyamānāḥ paridevanto duḥkhāṃ vedanāṃ vedayanti, 2. pūrvakṛtāni ca puṇyāni paribhuktvā, na bhūyo 'nyāni puṇyāni kurvanti sukṣetragatāni. 3. teṣāṃ śokaśalyaparigatahṛdayānāṃ, tena kālena tena samayena, narakatiryagyoniyamalokopapattiṃ ghorāṃ dāruṇān dṛṣṭvā maraṇakālasamaye evaṃ bhavati: 4. ko me trātā bhaved? yad ahaṃ narakatiryakpretayamalokaṃ na paśyeyan, na ca tāṃ duḥkhāṃ vedanāṃ vedayeyaṃ!
 
 [SaSū(C) 199] 1. tasya mātāpitarāv evam āhatuḥ: kiṃ kariṣyāma putraka? gāthābhiś cāddhyābhāṣataḥ:  
 (1) grahītuṃ śakyate naiva vyādhir duḥkhaṃ mahābhayaṃ /  
@@ -583,7 +578,7 @@ nāsti te maraṇaṃ putra glānasya maraṇād bhayaṃ //
 
 mokṣo bhaviṣyate tubhyaṃ vyādhibhyo bhayabhairavāt /
 
-2. putra āha:  
+2\. putra āha:  
 (2) niruddhyate me vijñānaṃ kāyo me pīḍyate bhṛśam /  
 sarve aṅgāni duḥkhanti mṛtyuṃ paśyāmi ātmanaḥ //
 
@@ -593,11 +588,11 @@ sarve aṅgāni duḥkhanti mṛtyuṃ paśyāmi ātmanaḥ //
 (4) aṅgamaṃgāni mucyaṃti kāṣṭhā iva acetanāḥ /  
 visvādayasi me amba nāgataṃ maraṇaṃ tava //
 
-3. mātā āha:  
+3\. mātā āha:  
 (5) vaktuṃ nārhasi putraivaṃ mā me trāsaparāṃ kuru /  
 kāyaṃ tava jvarākrāntaṃ viprakārāṇi paśyasi //
 
-4. putra āha:  
+4\. putra āha:  
 (6) na paśyāmi jvaraṃ kāye na ca vyādhir na duḥkhati /  
 paśyāmi maranaṃ ghoraṃ hataṃ kāyaṃ ca me bhṛśam //
 
@@ -666,19 +661,13 @@ koṭīśatāni vṛkṣāṇāṃ caturviṃśat sthitāḥ punaḥ //
 (2) pāpena karmaṇānena aniṣṭhaṃ bhokṣyase phalam /  
 na jānīṣe kīdṛśaḥ satvo yenāyaṃ vāpito drumaḥ //
 
-6. rājāha:
+6\. rājāha: (3) na jānāmi imam arthaṃ vyākurudhavaṃ mahātapā /
 
-(3) na jānāmi imam arthaṃ vyākurudhavaṃ mahātapā /
+7\. pakṣiṇa āhuḥ: (4) eṣo hi lokapradyoto utpatsyati vināyakaḥ /
 
-7. pakṣiṇa āhuḥ:
+8\. rājāha: (5) katamo dvitīyaḥ puroṣo yasya vṛkṣaṃ na rūhati /
 
-(4) eṣo hi lokapradyoto utpatsyati vināyakaḥ /
-
-8. rājāha:
-
-(5) katamo dvitīyaḥ puroṣo yasya vṛkṣaṃ na rūhati /
-
-9. pakṣiṇa āhuḥ:  
+9\. pakṣiṇa āhuḥ:  
 (6) devadatto hi mūḍho 'sau yasya vṛkṣaṃ na rūhati /  
 na kṛtaṃ kuśalaṃ kiṃcid ruhyate 'sya kathaṃ druma //
 
@@ -688,9 +677,7 @@ na kṛtaṃ kuśalaṃ kiṃcid ruhyate 'sya kathaṃ druma //
 
 [SaSū(C) 216] 1. atha khalu bhaiṣajyaseno bodhisatvo mahāsatvaḥ utthāyāsanād, ekāṃsaṃ cīvaraṃ prāvṛtya, dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya, yena bhagavāṃs tenāṃjaliṃ praṇamaya, bhagavantam etad avocat: 2. ko bhagavan hetuḥ kaḥ pratyayaḥ smitasya prāduṣkaraṇāya? nāhetukaṃ nāpratyayaṃ tathāgatā arhantaḥ samyaksaṃbuddhāḥ smitaṃ prāduṣkurvanti. 3. bhagavān āha: paśyasi tvaṃ bhaiṣajyasena caturdiśaṃ lokadhātau samantāj janakāyam āgacchantaṃ mamāntike? 4. āha: nohīdaṃ bhagavan na paśyāmi. 5. bhagavān āha: tena hi bhaiṣajyasena vyavalokaya, paśya janakāyaṃ!
 
-[SaSū(C) 217] 1. atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo vyavalokyādrākṣīt. 2. pūrvasyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatraikānte paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te ca na bhāṣante, na jalpanti, nālapanti, na bhuṃjanti, nottiṣṭhanti; nottiṣṭhanti; tūṣṇīṃbhāvenādhivāsayanti. 3. dakṣiṇasyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣante, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsyanti. 4. paścimāyāṃ diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣanti, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsayanti. 5. uttarasyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣaṃte, na bhāṣaṃte, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsayanti. 6. ūrdhvāyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, na bhāṣanti, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsyanti. 7. adhastāddiśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra ca paṃcaviṃśati
-
-koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣanti, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsayanti.
+[SaSū(C) 217] 1. atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo vyavalokyādrākṣīt. 2. pūrvasyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatraikānte paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te ca na bhāṣante, na jalpanti, nālapanti, na bhuṃjanti, nottiṣṭhanti; nottiṣṭhanti; tūṣṇīṃbhāvenādhivāsayanti. 3. dakṣiṇasyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣante, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsyanti. 4. paścimāyāṃ diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣanti, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsayanti. 5. uttarasyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣaṃte, na bhāṣaṃte, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsayanti. 6. ūrdhvāyān diśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, na bhāṣanti, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsyanti. 7. adhastāddiśy eko vṛkṣaḥ prādurbhūtaḥ, saptayojanasahasrapramāṇaḥ; tatra ca paṃcaviṃśati koṭīsahasrāṇi janakāyasya sannipatitāni; te na jalpanti, nālapanti, na bhāṣanti, nottiṣṭhanti, na caṃkramanti; tūṣṇībhāvenādhivāsayanti.
 
 [SaSū(C) 218] 1. atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avocat: pṛccheyam ahaṃ bhagavantaṃ tathāgatam arhantaṃ samyaksaṃbuddhaṃ kaṃcid eva pradeśaṃ, sacen me bhagavān avakāśaṃ kuryāt pṛṣṭapraśnavyākaraṇāya. 2. evam ukte bhagavān bhaiṣajyasenaṃ bodhisatvaṃ mahāsatvam etad avocat: pṛccha tvaṃ bhaiṣajyasena yad yad evākāṃkṣasy; ahan te tasya tasyaiva praśnasya paripṛṣṭasya vyākaraṇena cittam ārādhayiṣye.
 
@@ -987,7 +974,7 @@ yatra yatropapadyema syād asmād buddhadarśanam //
 (1) bhūṃjadhvaṃ bhojanaṃ yūyaṃ pivadhvaṃ rasam adbhutam /  
 paścād viśāradā bhūtvā dharmaṃ śroṣyatha nirbhayaṃ //
 
-2. ta āhuḥ:  
+2\. ta āhuḥ:  
 (2) bhadanta sthavira kas tvaṃ na jānīmo vayaṃ tava /  
 prāsādikaṃ tvāṃ paśyāmaḥ śāntarūpaṃ mahāyaśaḥ //
 
@@ -1092,19 +1079,13 @@ vandanāya vayaṃ yāmaḥ satvānāṃ priyadarśanam //
 
 (36) nāmaṃ tava na jānīmo nāmam ācakṣva śobhanaṃ /
 
-3. bhaiṣajyaseno bodhisatva āha:
-
-(36) yūyaṃ hi śrotum icchadhvaṃ nāmaṃ sarvajanasya ca //
+3\. bhaiṣajyaseno bodhisatva āha: (36) yūyaṃ hi śrotum icchadhvaṃ nāmaṃ sarvajanasya ca //
 
 (37) vṛtaḥ koṭīśatasahasrair navakaiḥ satvais tathāgataḥ /
 
-4. ta āhuḥ:
+4\. ta āhuḥ: (37) tava tu śrotum icchāmo nāmaṃ sarvaguṇodbhavaṃ //
 
-(37) tava tu śrotum icchāmo nāmaṃ sarvaguṇodbhavaṃ //
-
-(38) gaṃbhīraṃ śrūyate nāma yas tvaṃ buddhānā śrāvakaḥ 5. āha:
-
-(38) bhaiṣajyaseno nāmnāhaṃ satvānāṃ bhaiṣajyo hy ahaṃ //
+(38) gaṃbhīraṃ śrūyate nāma yas tvaṃ buddhānā śrāvakaḥ 5. āha: (38) bhaiṣajyaseno nāmnāhaṃ satvānāṃ bhaiṣajyo hy ahaṃ //
 
 (39) yuṣmākaṃ deśayaiṣyāmi sarveṣām auṣadhaṃ varaṃ /  
 sarvavyādhipraśamanaṃ sarvavyādhihate jane //
@@ -1115,7 +1096,7 @@ moho vyādhir mahāghoro yena bhrāmyanty abuddhayaḥ //
 (41) vrajanti narakaṃ satvās tiryakpreteṣu vai tathā /  
 dveṣagrastā ime bālās teṣāṃ śāntiḥ kathaṃ bhavet //
 
-6. ta āhuḥ:  
+6\. ta āhuḥ:  
 (42) mucyema sarvaduḥkhātaḥ śrutvā dharmam imaṃ śubhaṃ /  
 muktāś ca sarvaduḥkhebhyo bālabuddhim ajānakāḥ //
 
@@ -1224,7 +1205,7 @@ gacchasva śīghraṃ sthavira asmākaṃ hitakāraṇāt //
 (77) nottarāmo vayaṃ yāvan na paśyāmas tathāgataṃ /  
 dvātṛṃśalakṣaṇadharaṃ sthitā sarve sagauravāḥ //
 
-7. bhaiṣajyaseno bodhisatva āha:  
+7\. bhaiṣajyaseno bodhisatva āha:  
 (88) ūrdhvaṃ tāvan nirīkṣadhvaṃ kiṃ paśyadhvaṃ hi sāṃprataṃ /  
 (79) avalokayanti te ūrdhvaṃ sthitāḥ paṃca anūnakāḥ /  
 śatās trayaḥ sahasrāṇi kūṭāgārāḥ samantataḥ //
@@ -1235,15 +1216,15 @@ padmaṃ praphullaṃ madhye ca divyagandhapramuñcanaṃ //
 (81) pṛcchanti sthaviraṃ tatra kim etad iha dṛśyate /  
 kūṭāgārā ratnajālāḥ padmakesarasaṃsthitāḥ //
 
-8. bhaiṣajayasena āha:  
+8\. bhaiṣajayasena āha:  
 (82) sthānāny etāni yuṣmākaṃ gacchadhvaṃ buddhadarśanaṃ /  
 vandadhvaṃ lokapradyotaṃ yo 'sau lokottaro guruḥ //
 
-9. ta āhuḥ:  
+9\. ta āhuḥ:  
 (83) tatra mārgaṃ na jānīmo na paśyāmas tathāgataṃ /  
 yatra mārgaṃ na jānīmaḥ kutra gacchāma vanditum //
 
-10. bhaiṣajyasena āha:  
+10\. bhaiṣajyasena āha:  
 (84) vandanāya ca gantavyaṃ śāstāram amṛtaprabhaṃ /  
 anantam ākāśam iva parāmārṣṭuṃ na śakyate //
 
@@ -1253,12 +1234,12 @@ sumeror upamā syāt tu gādhaṃ caiva mahodadheḥ //
 (86) trsāhasrāc ca rajaso na jñānād buddhasaṃbhavāt /  
 vandito lokapradyoto bodhisatvair daśaddiśaḥ //
 
-11. ta āhuḥ:
+11\. ta āhuḥ:
 
 (87) vilokaya lokanātha pūrayāsmakam āśayaṃ /  
 cittena vandito 'smābhiḥ śāstā labdhās tataḥ phalaṃ //
 
-12. bhaiṣajyaseno bodhisatva āha:  
+12\. bhaiṣajyaseno bodhisatva āha:  
 (88) na gandhai rajyate śāstā na mālyair na /  
 vilepanaiḥ hetuṃ gṛhṇāti satvānāṃ yena mucyanti saṃskṛtāt //
 
@@ -1272,9 +1253,7 @@ cittaprasādaṃ kṛtvāsau śāstāraṃ paśyate tataḥ //
 
 [SaSū(C) 255] 1. atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avocat: pṛccheyam ahaṃ bhagavantaṃ tathāgatam arhantaṃ samyaksaṃbuddhaṃ kañcid eva pradeśaṃ, sacen me bhagavān avakāśaṃ kuryāt pṛṣṭapraśnavyākaraṇāya. 2. evam ukte bhagavāṃ bhaiṣajyasenaṃ bodhisatvaṃ mahāsatvam etad avocat: pṛccha tvaṃ bhaiṣajyasena yad yad evākāṃkṣasy; ahaṃ te tasya tasyaiva praśnasya vyākaraṇena cittam āradhayiṣyāmi.
 
-[SaSū(C) 256] 1. evam ukte bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avocat: tṛṃśat koṭīsahasrāṇi bhagavan navakānāṃ satvānāṃ prādurbhūtāni. 2. te tathāgatasya sūkṣmān dharmadeśanām avagāhanti. 3. sūkṣmaṃ (dharmaṃ) bhagavan vṛddhāḥ satvā paribhāṣanti, parivadanti, paripīḍayanti. 4. na yūyaṃ vṛddhāḥ satvā dharmaṃ jānītha, nityaṃ yūyam adharme cākuśale ca rajyatha. 5. tad bhagavan mṛṣṭāṃ manāpāṃ vācaṃ bhāṣante. tat kena kāraṇena bhagavan vāvaṃ bhāṣante? 6. bhagavān āha: na vijānāsi bhaiṣajyasena kena kāraṇenaite satvā evaṃ vācaṃ bhāṣante? 7. tathāgatasyaibhir mṛdukaṃ sukumāraṃ bhāṣitaṃ dharmaṃ śrutvā tenaite bhaiṣajyasena sarvadharmāṇāṃ artham avabhotsyante, 8. sarvaguṇasamanvāgatāś ca bhaviṣyanti, 9. sarve ca dhāraṇīm avagāhiṣyanti. 10. adyadagreṇa daśabhūmipratiṣṭhitā bhaviṣyanti, 11. adya mahādharmadundubhiśabdaṃ prakariṣyanti, 12. adya mahādharmaprakārasamanvāgatā bhaviṣyanti. 13. paśyasi tvaṃ bhaiṣajyasena imāni kūṭāgārāṇi? 14. bhaiṣajyasena āha: paśyāmi bhagavan, paśyāmi sugata. 15. bhagavān āha: adyeme bhaiṣajyasena daharāḥ satvāḥ, eṣu kūṭāgāreṣv abhiruhya, dharmābhisamayam anuprāpsyanti, 16. adyeme sarvakuśaladharmaparipūriṃ kariṣyanti, 17. adya mahādharmadundubhiṃ parāhaniṣyanti, 18. anekeṣāṃ ca devanikāyānām adya dharmābhisamayo bhaviṣyati, 19. bahūnāñ ca nairayikānāṃ satvānāṃ vinipātasaṃprasthitānāṃ, tathāgatajñānanirdeśaṃ śrutvā, sarvasaṃsāraparāṅmukhaparājayo bhaviṣyati.
-
-[SaSū(C) 257] 1. tasyām ca velāyāṃ vṛddhasatvair navānavatibhiḥ koṭīśasraiḥ srotaāpattiphalaṃ prāptaṃ. 2. te ca sarvadharmasamanvāgatā bhaviṣyanti, 3. sarve te bhaiṣajyasena sarvaduḥkhaparivarjitā bhaviṣyanti, 4. sarve te bhaiṣajyasena sarvatathāgatadarśanaṃ niṣpādayiṣyanti, 5. sarve te bhaiṣajyasena mahādharmasamanvāgatā bhaviṣyanti. 6. avalokaya bhaiṣajyasena caturdiśaṃ!
+[SaSū(C) 256] 1. evam ukte bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avocat: tṛṃśat koṭīsahasrāṇi bhagavan navakānāṃ satvānāṃ prādurbhūtāni. 2. te tathāgatasya sūkṣmān dharmadeśanām avagāhanti. 3. sūkṣmaṃ (dharmaṃ) bhagavan vṛddhāḥ satvā paribhāṣanti, parivadanti, paripīḍayanti. 4. na yūyaṃ vṛddhāḥ satvā dharmaṃ jānītha, nityaṃ yūyam adharme cākuśale ca rajyatha. 5. tad bhagavan mṛṣṭāṃ manāpāṃ vācaṃ bhāṣante. tat kena kāraṇena bhagavan vāvaṃ bhāṣante? 6. bhagavān āha: na vijānāsi bhaiṣajyasena kena kāraṇenaite satvā evaṃ vācaṃ bhāṣante? 7. tathāgatasyaibhir mṛdukaṃ sukumāraṃ bhāṣitaṃ dharmaṃ śrutvā tenaite bhaiṣajyasena sarvadharmāṇāṃ artham avabhotsyante, 8. sarvaguṇasamanvāgatāś ca bhaviṣyanti, 9. sarve ca dhāraṇīm avagāhiṣyanti. 10. adyadagreṇa daśabhūmipratiṣṭhitā bhaviṣyanti, 11. adya mahādharmadundubhiśabdaṃ prakariṣyanti, 12. adya mahādharmaprakārasamanvāgatā bhaviṣyanti. 13. paśyasi tvaṃ bhaiṣajyasena imāni kūṭāgārāṇi? 14. bhaiṣajyasena āha: paśyāmi bhagavan, paśyāmi sugata. 15. bhagavān āha: adyeme bhaiṣajyasena daharāḥ satvāḥ, eṣu kūṭāgāreṣv abhiruhya, dharmābhisamayam anuprāpsyanti, 16. adyeme sarvakuśaladharmaparipūriṃ kariṣyanti, 17. adya mahādharmadundubhiṃ parāhaniṣyanti, 18. anekeṣāṃ ca devanikāyānām adya dharmābhisamayo bhaviṣyati, 19. bahūnāñ ca nairayikānāṃ satvānāṃ vinipātasaṃprasthitānāṃ, tathāgatajñānanirdeśaṃ śrutvā, sarvasaṃsāraparāṅmukhaparājayo bhaviṣyati. [SaSū(C) 257] 1. tasyām ca velāyāṃ vṛddhasatvair navānavatibhiḥ koṭīśasraiḥ srotaāpattiphalaṃ prāptaṃ. 2. te ca sarvadharmasamanvāgatā bhaviṣyanti, 3. sarve te bhaiṣajyasena sarvaduḥkhaparivarjitā bhaviṣyanti, 4. sarve te bhaiṣajyasena sarvatathāgatadarśanaṃ niṣpādayiṣyanti, 5. sarve te bhaiṣajyasena mahādharmasamanvāgatā bhaviṣyanti. 6. avalokaya bhaiṣajyasena caturdiśaṃ!
 
 [SaSū(C) 258] 1. avalokayati bhaiṣajyaseno bodhisatvo mahāsatvaḥ samantāc caturdiśaṃ: 2. pūrvasyān diśi paṃcāśatkoṭīgaṃgānadībālikāsamā bodhisatvā āgacchanti; 3. dakṣiṇasyān diśi ṣaṣṭikoṭīgaṃgānadībālikāsamā bodhisatvā āgacchanti; 4. paścimasyāṃ diśi saptatikoṭīgaṃgānadībālikāsamā bodhisatvā āgacchanti; 5. uttarasyān diśy aśītikoṭīgaṃgānadībālikāsamā bodhisatvā āgacchanti; 6. adhastāddiśi navatikoṭīsahasragaṃgānadībālikāsamā bodhisatvā āgacchanti; 7. ūrdhvāyāṃ diśi koṭīśatasahasragaṃgānadībālikāsamā bodhisatvā āgacchanti; 8. te cāgatāgatā bodhisatvā mahāsatvā, mahābhagavataḥ pādau śiraśābhivandya, ekānte tasthuḥ.
 

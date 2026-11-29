@@ -3,18 +3,17 @@ title: Viṃśatikākārikā
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_viMzatikAkArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viMzatikAkArikA.xml
-source_edition: 'Ramshankar Tripathi: Vijnaptimatratasiddhi prakarana dvayam. Varanasi
-  : Sampurnananda Sanskrit University, 1992.'
+source_edition: 'Ramshankar Tripathi: Vijnaptimatratasiddhi prakarana dvayam. Varanasi : Sampurnananda Sanskrit University, 1992.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -26,69 +25,69 @@ keywords:
 Viṃśatikākārikā (Vk)
 
 vijñaptimātramevaitadasadarthāvabhāsanāt /  
-yathā taimirikasyāsatkeśacandrādidarśanam // Vk_1 //
+yathā taimirikasyāsatkeśacandrādidarśanam // 1 //
 
 yadi vijñaptiranarthā niyamo deśakālayoḥ /  
-santānasyāniyamaśca yuktā kṛtyakriyā na ca // Vk_2 //
+santānasyāniyamaśca yuktā kṛtyakriyā na ca // 2 //
 
 deśādiuniyamaḥ siddhaḥ svapnavat pretavat punaḥ /  
-santānāniyamaḥ sarvaiḥ pūyanadyādidarśane // Vk_3 //
+santānāniyamaḥ sarvaiḥ pūyanadyādidarśane // 3 //
 
 svapnopaghātavat kṛtyakriyā narakavat punaḥ /  
-sarvaṃ narakapālādidarśane taiśca bādhane // Vk_4 //
+sarvaṃ narakapālādidarśane taiśca bādhane // 4 //
 
 tiraścāṃ sambhavaḥ svarge yathā na narake tathā /  
-na pretānāṃ yatastajjaṃ duḥkhaṃ nānubhavanti te // Vk_5 //
+na pretānāṃ yatastajjaṃ duḥkhaṃ nānubhavanti te // 5 //
 
 yadi tatkarmabhistatra bhūtānāṃ sambhavastathā /  
-iṣyate pariṇāmaśca kiṃ vijñānasya neṣyate // Vk_6 //
+iṣyate pariṇāmaśca kiṃ vijñānasya neṣyate // 6 //
 
 karmaṇo vāsanānyatra phalamanyatra kalpyate /  
-tatraiva neṣyate yatra vāsanā kiṃ nu kāraṇam // Vk_7 //
+tatraiva neṣyate yatra vāsanā kiṃ nu kāraṇam // 7 //
 
 rūpādyāyatanāstitvaṃ tadvineyajanaṃ prati /  
-abhiprāyavaśāduktamupapādukasattvavat // Vk_8 //
+abhiprāyavaśāduktamupapādukasattvavat // 8 //
 
 yataḥ svabījād vijñaptiryadābhāsā pravartate /  
-dvividhāyatanatvena te tasyā munirabravīt // Vk_9 //
+dvividhāyatanatvena te tasyā munirabravīt // 9 //
 
 tathā pudgalanairātmyapraveśo hi hyanyathā punaḥ /  
-deśanā dharmanairātmyapraveśaḥ kalpitātmanā // Vk_10 //
+deśanā dharmanairātmyapraveśaḥ kalpitātmanā // 10 //
 
 na tadekaṃ na cānekaṃ viṣayaḥ paramāṇuśaḥ /  
-na ca te saṃhatā yasmāt paramāṇurna sidhyati // Vk_11 //
+na ca te saṃhatā yasmāt paramāṇurna sidhyati // 11 //
 
 ṣaṭkena yugapadyogāt paramāṇoḥ ṣaḍaṃśatā /  
-ṣaṇṇāṃ samānadeśatvāt piṇḍaḥ syādaṇumātrakaḥ // Vk_12 //
+ṣaṇṇāṃ samānadeśatvāt piṇḍaḥ syādaṇumātrakaḥ // 12 //
 
 paramāṇorasaṃyoge tatsaṅghāte 'sti kasya saḥ /  
-na cānavayavatvena tatsaṃyogo na sidhyati // Vk_13 //
+na cānavayavatvena tatsaṃyogo na sidhyati // 13 //
 
 digbhāgabhedo yasyāsti tasyaikatvaṃ na yujyate /  
-chāyāvṛtī kathaṃ vānyo na piṇḍaścenna tasya te // Vk_14 //
+chāyāvṛtī kathaṃ vānyo na piṇḍaścenna tasya te // 14 //
 
 ekatve na krameṇetiryugapanna grahāgrahau /  
-vicchinnānekavṛttiśca sūkṣmānīkṣā ca no bhavet // Vk_15 //
+vicchinnānekavṛttiśca sūkṣmānīkṣā ca no bhavet // 15 //
 
 pratyakṣabuddhiḥ svapnādau yathā sā ca yadā tadā /  
-na so 'rtho dṛśyate tasya pratyakṣatvaṃ kathaṃ matam // Vk_16 //
+na so 'rtho dṛśyate tasya pratyakṣatvaṃ kathaṃ matam // 16 //
 
 uktaṃ yathā tadābhāsā vijñaptiḥ smaraṇaṃ tataḥ /  
-svapne dṛgviṣayābhāvaṃ nāprabuddho 'vagacchati // Vk_17 //
+svapne dṛgviṣayābhāvaṃ nāprabuddho 'vagacchati // 17 //
 
 anyonyādhipatitvena vijñaptiniyamo mithaḥ /  
-middhenopahataṃ cittaṃ svapne tenāsamaṃ phalam // Vk_18 //
+middhenopahataṃ cittaṃ svapne tenāsamaṃ phalam // 18 //
 
 maraṇaṃ paravijñaptiviśeṣād vikriyā yathā /  
-smṛtilopādikānyeṣāṃ piśācādimanovaśāt // Vk_19 //
+smṛtilopādikānyeṣāṃ piśācādimanovaśāt // 19 //
 
 kathaṃ vā daṇḍakāraṇyaśūnyatvamṛṣikopataḥ /  
-manodaṇḍo mahāvadyaḥ kathaṃ vā tena sidhyati // Vk_20 //
+manodaṇḍo mahāvadyaḥ kathaṃ vā tena sidhyati // 20 //
 
 paracittavidāṃ jñānamayathārthaṃ kathaṃ yathā /  
-svacittajñānamajñānād yathā buddhasya gocaraḥ // Vk_21 //
+svacittajñānamajñānād yathā buddhasya gocaraḥ // 21 //
 
 vijñaptimātratāsiddhiḥ svaśaktisadṛśī mayā /  
-kṛteyaṃ sarvathā sā tu na cintyā buddhagocaraḥ // Vk_22 //
+kṛteyaṃ sarvathā sā tu na cintyā buddhagocaraḥ // 22 //
 
 // viṃśatikākārikāḥ samāptāḥ //

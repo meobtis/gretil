@@ -3,6 +3,7 @@ title: Mahāyānapathasādhanasaṃgraha
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dIpaMkarazrIjJAna-mahAyAnapathasAdhanasaMgraha
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarazrIjJAna-mahAyAnapathasAdhanasaMgraha.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -52,6 +52,7 @@ cittaṃ sudhālavaiḥ raktaṃ buddhayśuddhau ca duḥspṛśam /
 etatsaṅgrahapuṇyena jagad yātu mahāpatham // 9 //
 
 buddhabhūmimahaṃ cāptvā bhaveyaṃ lokanāyakaḥ // 10 a ba //
+
 'atisaṃkṣiptamahāyānapathasādhanaṃ' mahācāryadīpaṅkaraśrījñānaviracitaṃ samāptam //
 
 bhāratasya tenaiva upādhyāya-paṇḍitena lokacakṣuṣā bhikṣuṇā kalyāṇamatinā (dge vahi blo gros) ca anūdya nirṇītam //

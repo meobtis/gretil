@@ -3,39 +3,34 @@ title: Dharmadhātugarbhavivaraṇa
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nAgArjuna-dharmadhAtugarbhavivaraNa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-dharmadhAtugarbhavivaraNa.xml
 author: Nāgārjuna
-source_edition: 'Gyaltsen Namdrol: Pratityasamutpada hrdaya and Dharmadhatugarbhavivarana,
-  Sarnath : Central Institute of Higher Tibetan Studies 1997'
+source_edition: 'Gyaltsen Namdrol: Pratityasamutpada hrdaya and Dharmadhatugarbhavivarana, Sarnath : Central Institute of Higher Tibetan Studies 1997'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
 
 # Dharmadhātugarbhavivaraṇa
 
-ācārya nāgārjunapādaviracitam
+ācārya nāgārjunapādaviracitam āryadharmadhātugarbhavivaraṇam
 
-āryadharmadhātugarbhavivaraṇam
-
-bhāratīyabhāṣāyām- āryadharmadhātugarbhavivaraṇam|  
-bhoṭabhāṣāyām- phag-pā-chos-kyi-yiṅ-kyi-ñiṅ-poī-nama-para-ḍela-pā|
+bhāratīyabhāṣāyām- āryadharmadhātugarbhavivaraṇam| bhoṭabhāṣāyām- phag-pā-chos-kyi-yiṅ-kyi-ñiṅ-poī-nama-para-ḍela-pā|
 
 namo ratnatrayāya
 
 ye dharmā hetuprabhavā hetuṃ teṣāṃ tathāgato hyavadat |  
 teṣāṃ ca yo nirodha evaṃvādī mahāśramaṇaḥ ||
 
-ityuktam |  
-atra 'ye dharmā' iti saptabhiḥ prakārairavagantavyāḥ | tadyathā- vijñānaṃ nāmarūpaṃ ṣaḍāyatanaṃ sparśaḥ vedanā jātirjarāmaraṇamiti | ime dharmāḥ api pañcabhyaḥ prakārebhya utpadyanta iti 'hetuprabhavāḥ' ityuktam | ke te pañca hetavaḥ? avidyā tṛṣṇā upādānaṃ saṃskārā bhavaśceti |
+ityuktam | atra 'ye dharmā' iti saptabhiḥ prakārairavagantavyāḥ | tadyathā- vijñānaṃ nāmarūpaṃ ṣaḍāyatanaṃ sparśaḥ vedanā jātirjarāmaraṇamiti | ime dharmāḥ api pañcabhyaḥ prakārebhya utpadyanta iti 'hetuprabhavāḥ' ityuktam | ke te pañca hetavaḥ? avidyā tṛṣṇā upādānaṃ saṃskārā bhavaśceti |
 
 saptavidhānāṃ dharmāṇāṃ pañcaprakārāṇāṃ ca teṣāṃ hetūnāṃ nirodhastāvad 'hetuṃ teṣāṃ ca yo nirodhaḥ' ityādinābhihitaḥ | sa evopaśamaḥ mokṣo nirvāṇamiti | sa ca kenoktaḥ? 'tathāgato hyavadat | iti | tenopadiṣṭa ityabhiprāyeṇa tathā kathitam |
 

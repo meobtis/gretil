@@ -3,19 +3,17 @@ title: Dantyoṣṭhavidhi
 category: Veda / Vedanga / Parisistas
 section: Veda / Vedanga / Parisistas
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_dantyoSThavidhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dantyoSThavidhi.xml
-source_edition: 'Pandita Ramagopala Sastri: The Dantosthavidhih or the Fourth Kahsna
-  Treatise of the Atharvaveda edited with an introduction, translation and an index.
-  Lahore, 1921.'
+source_edition: 'Pandita Ramagopala Sastri: The Dantosthavidhih or the Fourth Kahsna Treatise of the Atharvaveda edited with an introduction, translation and an index. Lahore, 1921.'
 contributors:
 - 'data entry: Arlo Griffiths'
 - 'contribution to GRETIL: Arlo Griffiths'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Veda -- Vedāṅga -- Pariśiṣṭa
 ---

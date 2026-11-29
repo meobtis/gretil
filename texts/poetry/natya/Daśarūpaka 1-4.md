@@ -3,20 +3,18 @@ title: Daśarūpaka 1-4
 category: Poetry / Natya
 section: Poetry / Natya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_dhanaMjaya-dazarUpaka-1-4
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dhanaMjaya-dazarUpaka-1-4.xml
 author: Dhanaṃjaya
-source_edition: 'Fitz-Edward Hall: The Daśa-rūpa, or Hindu canons of dramaturgy, by
-  Dhanañjaya ; with the exposition of Dhanika, the Avaloka. Calcutta : Baptist Mission
-  Press 1865 (Bibliotheca Indica, 36)'
+source_edition: 'Fitz-Edward Hall: The Daśa-rūpa, or Hindu canons of dramaturgy, by Dhanañjaya ; with the exposition of Dhanika, the Avaloka. Calcutta : Baptist Mission Press 1865 (Bibliotheca Indica, 36)'
 contributors:
 - 'data entry: Masahiro Takano'
 - 'contribution to GRETIL: Masahiro Takano'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Nāṭya
 ---
@@ -28,922 +26,919 @@ daśarūpakam /
 [pariccheda 1]
 
 namastasmai gaṇeśāya yatkaṇṭhaḥ puṣkarāyate /  
-madābhegaghanadhvāno nīlakaṇṭhasya tāṇd.ave // DhDaś_1.1 //
+madābhegaghanadhvāno nīlakaṇṭhasya tāṇd.ave // 1.1 //
 
 daśarūpānukāreṇa mādyanti bhāvakaḥ /  
-namaḥ sarvavide tasmai viṣṇave bharatāya ca // DhDaś_1.2 //
+namaḥ sarvavide tasmai viṣṇave bharatāya ca // 1.2 //
 
 kasyacideva kadācid dayayā viṣayaṃ sarasvatī viduṣaḥ /  
-ghaṭayati kamapi tamanyo jajati jano yena vaidagdhīm // DhDaś_1.3 //
+ghaṭayati kamapi tamanyo jajati jano yena vaidagdhīm // 1.3 //
 
 uddhṛtyoddhṛtya sāraṃ yamakhilanigamān nāṭyavedaṃ viriñciś  
 cakre yasya prayogaṃ munirapi bharatastāṇḍavaṃ nīlakaṇṭhaḥ /  
 śarvāṇī lāsyamasya pratipadamaparaṃ lakṣma kaḥ kartumīṣṭe  
-nāṭyānāṃ kintu kiñcit praguṇaracanayā lakṣaṇaṃ saṅkṣipāmi // DhDaś_1.4 //
+nāṭyānāṃ kintu kiñcit praguṇaracanayā lakṣaṇaṃ saṅkṣipāmi // 1.4 //
 
 vyākīrṇe mandabuddhīnāṃ jāyate mativibhramaḥ /  
-tasyārthastatpadaistena saṅkṣipya kriyate 'ñjasā // DhDaś_1.5 //
+tasyārthastatpadaistena saṅkṣipya kriyate 'ñjasā // 1.5 //
 
 ānandanisyandiṣu rūpakeṣu  
 vyutpattimātraṃ phalamalpabuddhiḥ /  
 yo'pītihāsādivadāha sādhus  
-tasmai namaḥ svāduparāṅmukhāya // DhDaś_1.6 //
+tasmai namaḥ svāduparāṅmukhāya // 1.6 //
 
 avasthānukṛtirnāṭyaṃ rūpaṃ dṛśyatayocyate /  
-rūpakaṃ tat samāropād daśadhaiva rasāśrayam // DhDaś_1.7 //
+rūpakaṃ tat samāropād daśadhaiva rasāśrayam // 1.7 //
 
 nāṭakaṃ saprakaraṇaṃ bhāṇaḥ prahasanaṃ ḍimaḥ /  
-vyāyogasamavakārau vīthyaṅkehāmṛgā iti // DhDaś_1.8 //
+vyāyogasamavakārau vīthyaṅkehāmṛgā iti // 1.8 //
 
 anyada bhāvāśrayaṃ nṛtyaṃ nṛttaṃ tālalayāśrayam /  
-ādyaṃ padārthābhinayo mārgo deśo tathā param // DhDaś_1.9 //
+ādyaṃ padārthābhinayo mārgo deśo tathā param // 1.9 //
 
 madhuroddhatabhedena tad dvayaṃ dvividhaṃ punaḥ /  
-lāsyatāṇḍavarūpeṇa nāṭakādyupakārakam // DhDaś_1.10 //
+lāsyatāṇḍavarūpeṇa nāṭakādyupakārakam // 1.10 //
 
 vastu netā rasasteṣāṃ bhedako vastu ca dvidhā /  
-tatrādhikārikaṃ mukhyamaṅgaṃ prāsaṅgikaṃ viduḥ // DhDaś_1.11 //
+tatrādhikārikaṃ mukhyamaṅgaṃ prāsaṅgikaṃ viduḥ // 1.11 //
 
 adhikāraḥ phalasvāmyamadhikāro ca tatprabhuḥ /  
-tanniravartyamabhivyāpi vṛttaṃ syādādhikārikam // DhDaś_1.12 //
+tanniravartyamabhivyāpi vṛttaṃ syādādhikārikam // 1.12 //
 
 prāsaṅgikaṃ parārthasya svārtho yasya prasaṅgataḥ /  
-sānubandhaṃ patākākhyaṃ prakarī ca pradeśabhāk // DhDaś_1.13 //
+sānubandhaṃ patākākhyaṃ prakarī ca pradeśabhāk // 1.13 //
 
 prāsaṅgikaṃ parārthasya svārtho yasya prasaṅgataḥ /  
-sānubandhaṃ tulyasaṃvidhānaviśeṣaṇam // DhDaś_1.14 //
+sānubandhaṃ tulyasaṃvidhānaviśeṣaṇam // 1.14 //
 
 prakhyātotpādyamiśratvabhedāt tredhāpi tat tridhā /  
 prakhyātamitihāsāderutpādyaṃ kavikalpitam /  
-miśraṃ ca saṅkarāt tābhyāṃ divyanartyādibhedataḥ // DhDaś_1.15 //
+miśraṃ ca saṅkarāt tābhyāṃ divyanartyādibhedataḥ // 1.15 //
 
 kāryaṃ trivargastat śuddhamekānekānubandhi ca /  
 svalpoddiṣṭastu taddheturbījaṃ vistāryanekadhā /  
-avāntarārthavicchede binduracchedakāraṇam // DhDaś_1.16 //
+avāntarārthavicchede binduracchedakāraṇam // 1.16 //
 
 bījabindupatākākhyaprakarokāryalakṣaṇāḥ /  
-arthaprakṛtayaḥ pañca tā etāḥ parikīrtitāḥ // DhDaś_1.17 //
+arthaprakṛtayaḥ pañca tā etāḥ parikīrtitāḥ // 1.17 //
 
 avasthāḥ pañca kāryasya prārabdhasya phalārthibhiḥ /  
-ārambhayatnaprāptyāśāniyatāptiphalāgamāḥ // DhDaś_1.18 //
+ārambhayatnaprāptyāśāniyatāptiphalāgamāḥ // 1.18 //
 
 autsukyamātramārambhaḥ phalalābhāya bhūyase /  
-prayatnastu tadaprāptau vyāpāro'titvarānvitaḥ // DhDaś_1.19 //
+prayatnastu tadaprāptau vyāpāro'titvarānvitaḥ // 1.19 //
 
 upāyāpāyaśaṅkābhyāṃ prāptyāśā prāptisambhavaḥ /  
 apāyābhāvataḥ prāptirniyatāptiḥ suniścitā /  
-samagraphalasampattiḥ phalayogo yathoditaḥ // DhDaś_1.20 //
+samagraphalasampattiḥ phalayogo yathoditaḥ // 1.20 //
 
 arthaprakṛtayaḥ pañca pañcāvasthāsamanvitāḥ /  
-yathāsaṅkhyena jāyante mukhādyāḥ pañca sandhayaḥ // DhDaś_1.21 //
+yathāsaṅkhyena jāyante mukhādyāḥ pañca sandhayaḥ // 1.21 //
 
 antaraikārthasambandhaḥ sandhirekānvaye sati /  
-mukhapratimukhe garbhaḥ sāvamarśopasaṃhṛtiḥ // DhDaś_1.22 //
+mukhapratimukhe garbhaḥ sāvamarśopasaṃhṛtiḥ // 1.22 //
 
 mukhaṃ bījasamutpattirnānārtharasasambhavā /  
-aṅgāni dvādaśaitasya bījārambhasamanvayāt // DhDaś_1.23 //
+aṅgāni dvādaśaitasya bījārambhasamanvayāt // 1.23 //
 
 upakṣepaḥ parikaraḥ parinyāso vilobhanam /  
 yuktiḥ prāptiḥ samādhānaṃ vidhānaṃ paribhāvanā /  
-udbhedabhedakaraṇānyanvarthānyatha lakṣaṇam // DhDaś_1.24 //
+udbhedabhedakaraṇānyanvarthānyatha lakṣaṇam // 1.24 //
 
 bījanyāsas upakṣepaḥ tadbāhulyaṃ parikriyā /  
-tannniṣpattiḥ parinyāso guṇākhyānād vilobhanam // DhDaś_1.25 //
+tannniṣpattiḥ parinyāso guṇākhyānād vilobhanam // 1.25 //
 
 sampradhāraṇamarthānāṃ yuktiḥ prāptiḥ sukhāgamaḥ /  
-bījāgamaḥ samādhānaṃ vidhānaṃ sukhaduḥkhakṛt // DhDaś_1.26 //
+bījāgamaḥ samādhānaṃ vidhānaṃ sukhaduḥkhakṛt // 1.26 //
 
 paribhāvodbhutāveśa udbhedo gūḍhabhedanam /  
-karaṇaṃ prakṛtārambho bhedaḥ protsāhanā matā // DhDaś_1.27 //
+karaṇaṃ prakṛtārambho bhedaḥ protsāhanā matā // 1.27 //
 
 lakṣyālakṣya ivodbhedastasya pratimukhaṃ bhavet /  
-binduprayatnānugamādaṅgānyasya trayodaśa // DhDaś_1.28 //
+binduprayatnānugamādaṅgānyasya trayodaśa // 1.28 //
 
 vilāsaḥ parisarpaśca vidhūtaṃ śamanarmaṇo /  
-narmadyutiḥ pragayaṇaṃ nirodhaḥ paryupāsanam // DhDaś_1.29 //
+narmadyutiḥ pragayaṇaṃ nirodhaḥ paryupāsanam // 1.29 //
 
 vajraṃ puṣpamupanyāpto varṇa saṃhāra ityapi /  
 ratyarthehā vilāsaḥ syād dṛṣṭanaṣṭānusarpaṇam /  
-parisarpā vidhūtaṃ syādaratistacchamaḥ śamaḥ // DhDaś_1.30 //
+parisarpā vidhūtaṃ syādaratistacchamaḥ śamaḥ // 1.30 //
 
 parihāsavatto narma dhṛtistajjā dyutirmatā /  
-uttarā vāk pragayaṇaṃ hitarodho nirodhanam // DhDaś_1.31 //
+uttarā vāk pragayaṇaṃ hitarodho nirodhanam // 1.31 //
 
 paryupāstiranunayaḥ puṣpaṃ vākyaṃ viśeṣavat /  
 upanyāsastu sopāyaṃ vajraṃ pratyakṣaniṣṭhuram /  
-cāturvarṇopagamanaṃ varṇasaṃhāra iṣyate // DhDaś_1.32 //
+cāturvarṇopagamanaṃ varṇasaṃhāra iṣyate // 1.32 //
 
 garbhastu dṛṣṭanaṣṭasya bījasyānveṣaṇaṃ muhuḥ /  
-dvādaśāṅgaḥ patākā syān na vā syāt prāptisambhavaḥ // DhDaś_1.33 //
+dvādaśāṅgaḥ patākā syān na vā syāt prāptisambhavaḥ // 1.33 //
 
 abhūtāharaṇaṃ mārgā rūpodāharaṇe kramaḥ /  
-saṅgahaścānumānaṃ ca toṭakādhivale tathā // DhDaś_1.34 //
+saṅgahaścānumānaṃ ca toṭakādhivale tathā // 1.34 //
 
 udvegasambhramākṣepā lakṣaṇaṃ ca praṇīyate /  
-abhūtāharaṇaṃ chadma mārgastattvārthakīrtanam // DhDaś_1.35 //
+abhūtāharaṇaṃ chadma mārgastattvārthakīrtanam // 1.35 //
 
 rūpaṃ vitarkavad vākyaṃ sotkarṣaṃ syādudāhṛtiḥ /  
-kramaḥ sañcintyamānāptir bhāvajñānamathāpare // DhDaś_1.36 //
+kramaḥ sañcintyamānāptir bhāvajñānamathāpare // 1.36 //
 
 saṅgrahaḥ sāmadānoktir abhyūho liṅgato'numā /  
-adhivalamabhisandhiḥ saṃrabdhaṃ toṭakaṃ vacaḥ // DhDaś_1.37 //
+adhivalamabhisandhiḥ saṃrabdhaṃ toṭakaṃ vacaḥ // 1.37 //
 
 udvego'richa(?)tā bhītiḥ śaṅkātrāsau ca sambhramaḥ /  
-garbhabījasamudbhedādākṣepaḥ parikīrtitaḥ // DhDaś_1.38 //
+garbhabījasamudbhedādākṣepaḥ parikīrtitaḥ // 1.38 //
 
 krodhenāvamṛśed yatra vyasanād yā vilobhanāt /  
-garbhanirbhinnabījārthaḥ so'vamarśo'ṅgasaṅgahaḥ // DhDaś_1.39 //
+garbhanirbhinnabījārthaḥ so'vamarśo'ṅgasaṅgahaḥ // 1.39 //
 
 tatrāpavādasampheṭau vidravadravaśaktayaḥ /  
 dyutiḥ prasaṅgaśchalanaṃ vyavasāyo virodhanam /  
-prayocanā vicalanamādānaṃ ca taryodaśa // DhDaś_1.40 //
+prayocanā vicalanamādānaṃ ca taryodaśa // 1.40 //
 
 doṣaprakhyāpavādaḥ syāt sampheṭo roṣabhāṣaṇam /  
-vidravo vadhabandhādir dravo gurutiraskṛtiḥ // DhDaś_1.41 //
+vidravo vadhabandhādir dravo gurutiraskṛtiḥ // 1.41 //
 
 virodhaśamanaṃ śaktistarjanodvejane dyutiḥ /  
-gurukīrtanaṃ prasaṅgaśchalanaṃ cāvamānanam // DhDaś_1.42 //
+gurukīrtanaṃ prasaṅgaśchalanaṃ cāvamānanam // 1.42 //
 
 vyavasāyaḥ khaśaktyuktiḥ saṃrabdhānāṃ virodhanam /  
 siddhāmantraṇato bhāvidarśikā syāt prayocanā /  
-vikatthanā vicalanam ādānaṃ kāryasaṅgrahaḥ // DhDaś_1.43 //
+vikatthanā vicalanam ādānaṃ kāryasaṅgrahaḥ // 1.43 //
 
 bījavanto mukhādyarthā viprakīrṇā yathāyatham /  
-aikārthyamupanīyante yatra nirvahaṇaṃ hi tat // DhDaś_1.44 //
+aikārthyamupanīyante yatra nirvahaṇaṃ hi tat // 1.44 //
 
 sandhirvibodho grathanaṃ nirṇayaḥ paribhāṣaṇam /  
 prasādānandasamayāḥ kṛtibhāṣopagūhanāḥ /  
-pūrvabhāvopasaṃhārau praśastiśca caturdaśa // DhDaś_1.45 //
+pūrvabhāvopasaṃhārau praśastiśca caturdaśa // 1.45 //
 
 sandhirbījopagamanaṃ vibodhaḥ kāryamārgaṇam /  
-grathanaṃ tadupakṣepo 'nubhūtākhyā tu nirṇayaḥ // DhDaś_1.46 //
+grathanaṃ tadupakṣepo 'nubhūtākhyā tu nirṇayaḥ // 1.46 //
 
 paribhāṣā mitho jalpaḥ prasādaḥ paryupāsanam /  
-ānando vāñchitāvāptiḥ samayo duḥkhanirgamaḥ // DhDaś_1.47 //
+ānando vāñchitāvāptiḥ samayo duḥkhanirgamaḥ // 1.47 //
 
 kṛtirlabdhārthaśamanaṃ mānādyāptiśca bhāṣaṇam /  
 kāryadṛṣṭyadbhutaprāpto pūrvabhāvopagūhane /  
-varāptiḥ kāvyasaṃhāraḥ praśastiḥ śubhaśaṃsanam // DhDaś_1.48 //
+varāptiḥ kāvyasaṃhāraḥ praśastiḥ śubhaśaṃsanam // 1.48 //
 
 iṣṭasyārthasya racanā gopyaguptiḥ prakāśanam /  
-rāgaḥ prayogasyāścaryaṃ vṛttāntasyānupakṣayaḥ // DhDaś_1.49 //
+rāgaḥ prayogasyāścaryaṃ vṛttāntasyānupakṣayaḥ // 1.49 //
 
 dvedhā vibhāgaḥ kartavyaḥ sarvasyāpoha vastunaḥ /  
-sūcyameva bhavet kiñcid dṛśyaśravyamathāparam // DhDaś_1.50 //
+sūcyameva bhavet kiñcid dṛśyaśravyamathāparam // 1.50 //
 
 nīraso'nucitastatra saṃsūcyo vastuvistaraḥ /  
-dṛśyastu madhurodāttarasabhāvanirantaraḥ // DhDaś_1.51 //
+dṛśyastu madhurodāttarasabhāvanirantaraḥ // 1.51 //
 
 arthopakṣepakaiḥ sūcyaṃ pañcabhiḥ pratipādayet /  
-viṣkambhacūlikāṅgāsyāṅkāvatārapraveśakaiḥ // DhDaś_1.52 //
+viṣkambhacūlikāṅgāsyāṅkāvatārapraveśakaiḥ // 1.52 //
 
 vṛttavartiṣyamāṇānāṃ kathāṃśānāṃ nidarśakaḥ /  
 saṅkṣepārthastu viṣkambho madhyapātraprayojitaḥ /  
-ekānekakṛtaḥ śuddhaḥ saṅkīrṇo nīcamadhyamaiḥ // DhDaś_1.53 //
+ekānekakṛtaḥ śuddhaḥ saṅkīrṇo nīcamadhyamaiḥ // 1.53 //
 
 tadvadevānudāttoktyā nīcapātraprayojitaḥ /  
-praveśo'ṅkadvayasyāntaḥ śeṣārthasyopasūcakaḥ // DhDaś_1.54 //
+praveśo'ṅkadvayasyāntaḥ śeṣārthasyopasūcakaḥ // 1.54 //
 
 antaryavanikāsaṃsthaiścūlikārthasya sūcanā /  
-aṅkāntapātrairaṅkāsyaṃ chinnāṅkasyārthasūcanāt // DhDaś_1.55 //
+aṅkāntapātrairaṅkāsyaṃ chinnāṅkasyārthasūcanāt // 1.55 //
 
 aṅkāvatārastvaṅkānte pāto'ṅkasyāvibhāgataḥ /  
-ebhiḥ saṃsūcayet sūcyaṃ dṛśyamaṅkaiḥ pradarśayet // DhDaś_1.56 //
+ebhiḥ saṃsūcayet sūcyaṃ dṛśyamaṅkaiḥ pradarśayet // 1.56 //
 
 nāṭyadharmamapekṣyaitat punarvastu tridheṣyate /  
-sarveṣāṃ niyatasyaiva śrāvyamaśrāvyameva ca // DhDaś_1.57 //
+sarveṣāṃ niyatasyaiva śrāvyamaśrāvyameva ca // 1.57 //
 
 sarvaśrāvyaṃ prakāśaṃ syādaśrāvyaṃ svagataṃ matam /  
-dvidhānyan nāṭyadharmākhyaṃ janāntamapavāritam // DhDaś_1.58 //
+dvidhānyan nāṭyadharmākhyaṃ janāntamapavāritam // 1.58 //
 
 tripatākākareṇānyānapavāryāntarā kathām /  
 anyonyāmantraṇaṃ yat syāj janānte taj janāntikam /  
-rahasyaṃ kathyate 'nyasya parāvṛttyāpavāritam // DhDaś_1.59 //
+rahasyaṃ kathyate 'nyasya parāvṛttyāpavāritam // 1.59 //
 
 kiṃ bravīṣyevamityādi vinā pātraṃ bravīti yat /  
-śrutvevānaktamapyekastat syādākāśamāpitam // DhDaś_1.60 //
+śrutvevānaktamapyekastat syādākāśamāpitam // 1.60 //
 
 ityādyaśeṣamiha vastuvibhedajātaṃ  
 rāmāyaṇādi ca vibhāvya bṛhatkathāṃ ca /  
 āsūtrayet tadanu netṛrasānuguṇyāc  
-citrāṃ kathāmucitacāruvacaḥprapañcaiḥ // DhDaś_1.61 //
+citrāṃ kathāmucitacāruvacaḥprapañcaiḥ // 1.61 //
 
 [pariccheda 2]
 
 netā vinīto madhurastyāgī dakṣaḥ priyagvadaḥ /  
-raktalokaḥ śucirvāṅmī rūḍhavaṃśaḥ sthiro yuvā // DhDaś_2.1 //
+raktalokaḥ śucirvāṅmī rūḍhavaṃśaḥ sthiro yuvā // 2.1 //
 
 buddhyutsāhasmṛtiprajñākalāmānasamanvitaḥ /  
 śūro dṛḍhaśca tejasvī śāstracakṣuśca dhārmikaḥ /  
-bhedaiścaturdhā lalitaśāntodāttoddhatairayam // DhDaś_2.2 //
+bhedaiścaturdhā lalitaśāntodāttoddhatairayam // 2.2 //
 
 niścinto dhīralalitaḥ kalāsaktaḥ sukhī mṛduḥ /  
-sāmānyagu.ayuktastu dhīraśānto dvijādikaḥ // DhDaś_2.3 //
+sāmānyagu.ayuktastu dhīraśānto dvijādikaḥ // 2.3 //
 
 mahāsattvo'tigambhīraḥ kṣamāvānavikatthanaḥ /  
-sthiro nigūḍhāhaṅkāro dhīrodātto dṛḍhavrataḥ // DhDaś_2.4 //
+sthiro nigūḍhāhaṅkāro dhīrodātto dṛḍhavrataḥ // 2.4 //
 
 darpamātsaryabhūyiṣṭho māyāchadmaparāyaṇaḥ /  
-dhīroddhatastvahaṅkāro calaścaṇḍo vikattthanaḥ // DhDaś_2.5 //
+dhīroddhatastvahaṅkāro calaścaṇḍo vikattthanaḥ // 2.5 //
 
 sa dakṣiṇaḥ śaṭho dhṛṣṭaḥ pūrvāṃ pratyanyayā hṛtaḥ /  
 dakṣiṇo'syāṃ sahṛdayaḥ gūḍhavipriyakṛt śaṭhaḥ /  
-vyaktāṅgavaikṛto dhṛṣṭo'nukūlastvekanāyikaḥ // DhDaś_2.6 //
+vyaktāṅgavaikṛto dhṛṣṭo'nukūlastvekanāyikaḥ // 2.6 //
 
 patākānāyakastvanyaḥ pīṭhamardo vicakṣaṇaḥ /  
-tasyaivānucaro bhaktaḥ kiñcidūnaśca tadguṇaiḥ // DhDaś_2.7 //
+tasyaivānucaro bhaktaḥ kiñcidūnaśca tadguṇaiḥ // 2.7 //
 
 ekavidyo viṭaścānyo hāsyakṛc ca vidūṣakaḥ /  
-lubdho dhīroddhatastabdhaḥ(?) pāpakṛd vyasanī ripuḥ // DhDaś_2.8 //
+lubdho dhīroddhatastabdhaḥ(?) pāpakṛd vyasanī ripuḥ // 2.8 //
 
 śobhā vilāso mādhuryaṃ gāmbhīryaṃ dhairyatejasī /  
-lalitaudāryamityaṣṭau sattvajāḥ pauruṣā guṇāḥ // DhDaś_2.9 //
+lalitaudāryamityaṣṭau sattvajāḥ pauruṣā guṇāḥ // 2.9 //
 
 nīce dhṛṇādhike spardhā śobhāyāṃ śauryadakṣate /  
-gatiḥ sadhairyā dṛṣṭiśca vilāse sammitaṃ vacaḥ // DhDaś_2.10 //
+gatiḥ sadhairyā dṛṣṭiśca vilāse sammitaṃ vacaḥ // 2.10 //
 
 ślakṣṇo vikāro mādhuryaṃ saṅkṣobhe sumahatyapi /  
-gāmbhīryaṃ yatprabhāvena vikāro nopalakṣyate // DhDaś_2.11 //
+gāmbhīryaṃ yatprabhāvena vikāro nopalakṣyate // 2.11 //
 
 vyavasāyādacalanaṃ sthairyaṃ vighnakulādapi /  
-adhikṣepādyasahanaṃ tejaḥ prāṇātyayeṣvapi // DhDaś_2.12 //
+adhikṣepādyasahanaṃ tejaḥ prāṇātyayeṣvapi // 2.12 //
 
 śṛṅgārākāraceṣṭātvaṃ sahajaṃ lalitaṃ mṛdu /  
-priyoktyājīvitād dānamaudāryaṃ sadupagrahaḥ // DhDaś_2.13 //
+priyoktyājīvitād dānamaudāryaṃ sadupagrahaḥ // 2.13 //
 
 svānyā sādhāraṇastrīti tadguṇā nāyikā tridhā /  
-mugdhā madhyā pragalbheti svīyā śīlārjavādiyuk // DhDaś_2.14 //
+mugdhā madhyā pragalbheti svīyā śīlārjavādiyuk // 2.14 //
 
 mugdhā navavayaḥkāmā ratau vāmā mṛduḥ krudhi /  
-madhyodyadyāvanānaṅgā mohāntasuratakṣamā // DhDaś_2.15 //
+madhyodyadyāvanānaṅgā mohāntasuratakṣamā // 2.15 //
 
 dhīrā sotprāsavakroktyā madhyā sāśru kṛtāgamam /  
-khedayed dayitaṃ kopādadhīrā paruṣākṣaram // DhDaś_2.16 //
+khedayed dayitaṃ kopādadhīrā paruṣākṣaram // 2.16 //
 
 yauvanāndhā smaronmattā pragalbhā dayitāṅgake /  
-vilīyamānevānandād ratārambhe'pyacetanā // DhDaś_2.17 //
+vilīyamānevānandād ratārambhe'pyacetanā // 2.17 //
 
 sāvahitthādarodāste ratau dhīretarā krudhā /  
 santarjya tāḍayen madhyā madhyādhīreva taṃ vadet /  
-dvedhā jyeṣṭhā kaniṣṭā cetyamugdhā dvādaśoditāḥ // DhDaś_2.18 //
+dvedhā jyeṣṭhā kaniṣṭā cetyamugdhā dvādaśoditāḥ // 2.18 //
 
 anyastrī kanyakoḍhā ca nānyoḍhāṅgirase kvacit /  
-kanyānurāgamicchātaḥ kuryādaṅgāṅgisaṃśrayam // DhDaś_2.19 //
+kanyānurāgamicchātaḥ kuryādaṅgāṅgisaṃśrayam // 2.19 //
 
 sādhāraṇastrī gaṇikā kalāprāgalbhyadhaurtyayuk /  
-channakāmasukhārthājñasvatantrāhaṃyupaṇḍakān // DhDaś_2.20 //
+channakāmasukhārthājñasvatantrāhaṃyupaṇḍakān // 2.20 //
 
 rakteva rañjayedāḍhyān niḥsvān mātrā vivāsayet /  
-raktaiva tvaprahasane naiṣā divyanṛpāśraye // DhDaś_2.21 //
+raktaiva tvaprahasane naiṣā divyanṛpāśraye // 2.21 //
 
 āsāmaṣṭāvavasthāḥ syuḥ svādhīnapatikādikāḥ /  
-āsannāyattaramaṇā hṛṣṭā svādhīnabhartṛkā // DhDaś_2.22 //
+āsannāyattaramaṇā hṛṣṭā svādhīnabhartṛkā // 2.22 //
 
 mudā vāsakasajjā svaṃ maṇḍayatyeṣyati priye /  
-cirayatyavyalīke tu virahotkaṇṭhitonmanāḥ // DhDaś_2.23 //
+cirayatyavyalīke tu virahotkaṇṭhitonmanāḥ // 2.23 //
 
 jñāte'nyāsaṅgavivṛte khaṇḍterṣyākaṣāyitā /  
-kalahāntaritāmarṣād vidhūte'nuśayārtiyuk // DhDaś_2.24 //
+kalahāntaritāmarṣād vidhūte'nuśayārtiyuk // 2.24 //
 
 vipralabdhoktasamayamaprāpte'tivimānitā /  
 dūradeśābtarasthe tu kāryataḥ proṣitapriyā /  
-kāmārtābhisaret kāntaṃ sārayed vābhisārikā // DhDaś_2.25 //
+kāmārtābhisaret kāntaṃ sārayed vābhisārikā // 2.25 //
 
 cintāniḥśvāsakhedāśruvaivarṇyaglānyabhūṣaṇaiḥ /  
-yuktāḥ ṣaḍantyā dve cādye kroḍaujjvalyapraharṣitaiḥ // DhDaś_2.26 //
+yuktāḥ ṣaḍantyā dve cādye kroḍaujjvalyapraharṣitaiḥ // 2.26 //
 
 dūtyo dāsī sakhī kārūrdhātreyī prativeśikā /  
-liṅginī śilpinī svaṃ ca netṛmitraguṇānvitāḥ // DhDaś_2.27 //
+liṅginī śilpinī svaṃ ca netṛmitraguṇānvitāḥ // 2.27 //
 
 yauvane sattvajāḥ strīṇāmalaṅkārāstu viṃśatiḥ /  
-bhāvo hāvaśca helā ca trayastatra śarīrajāḥ // DhDaś_2.28 //
+bhāvo hāvaśca helā ca trayastatra śarīrajāḥ // 2.28 //
 
 śobhā kāntiśca dīptiśca mādhuryaṃ ca pragalbhatā /  
-audāryaṃ dhairyamityete sapta bhāvā ayatnajāḥ // DhDaś_2.29 //
+audāryaṃ dhairyamityete sapta bhāvā ayatnajāḥ // 2.29 //
 
 līlā vilāso vicchittirvibhramaḥ kilakiñcitam /  
 moṭṭāyitaṃ kuṭṭamitaṃ bibboko lalitaṃ tathā /  
-vihṛtaṃ ceti vijñeyā daśa bhāvāḥ svabhāvajāḥ // DhDaś_2.30 //
+vihṛtaṃ ceti vijñeyā daśa bhāvāḥ svabhāvajāḥ // 2.30 //
 
 nirvikārātmakāt sattvād bhāvastatrādyavikriyā /  
-hevākasastu śṛṅgāro hāvo'kṣibhrūvikārakṛt // DhDaś_2.31 //
+hevākasastu śṛṅgāro hāvo'kṣibhrūvikārakṛt // 2.31 //
 
 sa eva helā suvyaktaśṛṅgārarasasūcikā /  
-rūpopabhogatāruṇyaiḥ śobhāṅgānāṃ vibhūṣaṇam // DhDaś_2.32 //
+rūpopabhogatāruṇyaiḥ śobhāṅgānāṃ vibhūṣaṇam // 2.32 //
 
 manmathāvāpitacchāyā saiva kāntiriti smṛtā /  
-anulabaṇatvaṃ mādhuryaṃ dīptiḥ kāntestu vistaraḥ // DhDaś_2.33 //
+anulabaṇatvaṃ mādhuryaṃ dīptiḥ kāntestu vistaraḥ // 2.33 //
 
 niḥsādhvasatvaṃ prāgalbhyaṃ audāryaṃ praśrayaḥ sadā /  
-cāpalāvihatā dhairyaṃ cidvṛttiravikatthanā // DhDaś_2.34 //
+cāpalāvihatā dhairyaṃ cidvṛttiravikatthanā // 2.34 //
 
 priyānukaraṇaṃ līlā madhurāṅgaviceṣṭitaiḥ /  
-tātkāliko viśeṣastu vilāso'ṅgakriyādiṣu // DhDaś_2.35 //
+tātkāliko viśeṣastu vilāso'ṅgakriyādiṣu // 2.35 //
 
 ākalparacanālpāpi vicchittiḥ kāntipopa(?)kṛt /  
-vibhramastvarayā kāle bhūṣāsthānaviparyayaḥ // DhDaś_2.36 //
+vibhramastvarayā kāle bhūṣāsthānaviparyayaḥ // 2.36 //
 
 krodhāśruharṣabhītyādeḥ saṅkaraḥ kilakiñcitam /  
-moṭṭāyitaṃ tu tadbhāvabhāvaneṣṭakathādiṣu // DhDaś_2.37 //
+moṭṭāyitaṃ tu tadbhāvabhāvaneṣṭakathādiṣu // 2.37 //
 
 sānandāntaḥ kuṭṭamitaṃ kupyet keśādharagrahe /  
-garvābhimānādiṣṭe'pi bibboko'nādarakriyā // DhDaś_2.38 //
+garvābhimānādiṣṭe'pi bibboko'nādarakriyā // 2.38 //
 
 sukumārāṅgavinyāso masṛṇo lalitaṃ bhavet /  
-prāptakālaṃ na yad brūyād vrīḍayā vihṛtaṃ hi tat // DhDaś_2.39 //
+prāptakālaṃ na yad brūyād vrīḍayā vihṛtaṃ hi tat // 2.39 //
 
 mantrī svaṃ vobhayaṃ vāpi sakhā tasyārthacintane /  
-mantriṇā lalitaḥ śeṣāḥ mantrisvāyattasiddhayaḥ // DhDaś_2.40 //
+mantriṇā lalitaḥ śeṣāḥ mantrisvāyattasiddhayaḥ // 2.40 //
 
 ṛtvikpurohitau dharme tapasvibrahmavādinaḥ /  
-suhṛtkumārāṭavikā daṇḍe sāmantasainikāḥ // DhDaś_2.41 //
+suhṛtkumārāṭavikā daṇḍe sāmantasainikāḥ // 2.41 //
 
 antaḥpure varṣavarāḥ kirātā mūkavāmanāḥ /  
-mlecchābhīraśakārādyāḥ svasvakāryopayoginaḥ // DhDaś_2.42 //
+mlecchābhīraśakārādyāḥ svasvakāryopayoginaḥ // 2.42 //
 
 jyeṣṭhamadhyādhamatvena sarveṣāṃ ca trirūpatā /  
 tāratamyād yathoktānāṃ guṇānāṃ cottamāditā /  
-evaṃ nāṭye vidhātavyo nāyakaḥ saparicchadaḥ // DhDaś_2.43 //
+evaṃ nāṭye vidhātavyo nāyakaḥ saparicchadaḥ // 2.43 //
 
 tadvyāpārātmikā vṛttiścaturdhā tatra kaiśikī /  
 gatinṛtyavilāsādyairmṛduḥ śṛṅgāraceṣṭitaiḥ /  
-narmataisphiñjatatsphoṭatadgaibhaiścaturaṅgikā // DhDaś_2.44 //
+narmataisphiñjatatsphoṭatadgaibhaiścaturaṅgikā // 2.44 //
 
 vaidagdhyakrīḍitaṃ narma priyopacchandanātmakam /  
-hāsyenaiva saśṛṅgārabhayena vihitaṃ tridhā // DhDaś_2.45 //
+hāsyenaiva saśṛṅgārabhayena vihitaṃ tridhā // 2.45 //
 
 ātmopakṣepasambhogamānaiḥ śṛṅgāryapi tridhā /  
 śuddhamaṅgaṃ bhayaṃ dvedhā vāgveṣaceṣṭitaiḥ /  
-sarvaṃ sahāsyamityevaṃ narmāsṭādaśadhoditam // DhDaś_2.46 //
+sarvaṃ sahāsyamityevaṃ narmāsṭādaśadhoditam // 2.46 //
 
 narmasphiñjaḥ sukhārambho bhayānto navasaṅgame /  
-narmasphoṭastu bhāvānāṃ sūcito'lparaso lavaiḥ // DhDaś_2.47 //
+narmasphoṭastu bhāvānāṃ sūcito'lparaso lavaiḥ // 2.47 //
 
 channanetrapratīcāro narmagarbho'rthahetave /  
-aṅgaiḥ sahāsyanirhāsyairebhireṣātra kaiśikī // DhDaś_2.48 //
+aṅgaiḥ sahāsyanirhāsyairebhireṣātra kaiśikī // 2.48 //
 
 viśokā sāttvatī sattvaśauryatyāgadayājavaiḥ /  
-saṃlāpotthāpakāvasyāṃ sāṅghātyaḥ parivartakaḥ // DhDaś_2.49 //
+saṃlāpotthāpakāvasyāṃ sāṅghātyaḥ parivartakaḥ // 2.49 //
 
 saṃlāpako gabhīroktirnānābhāvarasā mithaḥ /  
-utthāpakastu yatrādau yuddhāyotthāpayet param // DhDaś_2.50 //
+utthāpakastu yatrādau yuddhāyotthāpayet param // 2.50 //
 
 mantrārthadaivaśaktyādeḥ sāṅghātyaḥ saṅghabhedanam /  
-prārabdhotthānakāryānyakaraṇāt parivartakaḥ // DhDaś_2.51 //
+prārabdhotthānakāryānyakaraṇāt parivartakaḥ // 2.51 //
 
 ebhiraṅgaiścaturdheyaṃ sāttvatyārabhaṭī punaḥ /  
 māyendrajālasaṅgrāmakrodhodbhrāntādiceṣṭitaiḥ /  
-saṅkṣiptikā syāt sampheṭo vastūtthānāvapātane // DhDaś_2.52 //
+saṅkṣiptikā syāt sampheṭo vastūtthānāvapātane // 2.52 //
 
 saṅkṣiptavasturacanā saṅkṣiptiḥ śilpayogataḥ /  
-pūrvanetṛnivṛttyānye netrantaraparigrahaḥ // DhDaś_2.53 //
+pūrvanetṛnivṛttyānye netrantaraparigrahaḥ // 2.53 //
 
 sampheṭastu samāghātaḥ kruddhasaṃrabdhayordvayoḥ /  
 māyādyutthāpitaṃ vastu vastūtthāpanamiṣyate /  
-avapātastu niṣkrāmapraveśatrāsavidravaiḥ // DhDaś_2.54 //
+avapātastu niṣkrāmapraveśatrāsavidravaiḥ // 2.54 //
 
 ebhiraṅgaiścaturdheyaṃ nārthavṛttirataḥ parā /  
-caturthī bhāratī sāpi vācyā nāṭakalakṣaṇe // DhDaś_2.55 //
+caturthī bhāratī sāpi vācyā nāṭakalakṣaṇe // 2.55 //
 
 kaiśikīṃ sāttvatīṃ cārthavṛttimārabhaṭīmiti /  
-paṭhantaḥ pañcamīṃ vṛttimaudbhaṭāḥ pratijānate // DhDaś_2.56 //
+paṭhantaḥ pañcamīṃ vṛttimaudbhaṭāḥ pratijānate // 2.56 //
 
 śṛṅgāre kauśikī vīre sāttvatyārabhaṭī punaḥ /  
-rase raudre ca bībhatse vṛttiḥ sarvatra bhāratī // DhDaś_2.57 //
+rase raudre ca bībhatse vṛttiḥ sarvatra bhāratī // 2.57 //
 
 deśabhāṣākriyāveṣalakṣaṇāḥ syuḥ pravṛttayaḥ /  
-lokādevāvagamyaitā yathaucityaṃ prayojayet // DhDaś_2.58 //
+lokādevāvagamyaitā yathaucityaṃ prayojayet // 2.58 //
 
 pādyaṃ tu saṃskṛtaṃ nṝṇāmanīcānāṃ kṛtātmanām /  
-liṅginīnāṃ mahādevyā mantrijāveśyayoḥ kvacit // DhDaś_2.59 //
+liṅginīnāṃ mahādevyā mantrijāveśyayoḥ kvacit // 2.59 //
 
 strīṇāṃ tu prākṛtaṃ prāyaḥ śūrasenyadhameṣu ca /  
-piśācātyantanīcādau paiśācaṃ māgadhaṃ tathā // DhDaś_2.60 //
+piśācātyantanīcādau paiśācaṃ māgadhaṃ tathā // 2.60 //
 
 yaddeśaṃ nīcapātraṃ yat taddeśaṃ tasya bhāṣitam /  
-kāryataścottamādīnāṃ kāryo bhāṣāvyatikramaḥ // DhDaś_2.61 //
+kāryataścottamādīnāṃ kāryo bhāṣāvyatikramaḥ // 2.61 //
 
 bhagavanto varairvācyā vidvaddevarṣiliṅginaḥ /  
-viprāmātyāgrajāścāryā naṭīsūtramṛtau mithaḥ // DhDaś_2.62 //
+viprāmātyāgrajāścāryā naṭīsūtramṛtau mithaḥ // 2.62 //
 
 rathī sūtena cāyuṣmān pūjyaiḥ śiṣyātmajānujāḥ /  
-vatseti tātaḥ pūjyo'pi sugṛhītābhidhastu taiḥ // DhDaś_2.63 //
+vatseti tātaḥ pūjyo'pi sugṛhītābhidhastu taiḥ // 2.63 //
 
 bhāvo'nugena sūtrī ca mārṣetyetena so'pi ca /  
-devaḥ svāmīti nṛpatirbhṛtyairbhaṭṭeti cādhamaiḥ // DhDaś_2.64 //
+devaḥ svāmīti nṛpatirbhṛtyairbhaṭṭeti cādhamaiḥ // 2.64 //
 
 āmantraṇīyāḥ pativaj jyeṣṭhamadhyādhamaiḥ striyaḥ /  
-samā haleti praṣyā ca hañje veśyājjukā tathā // DhDaś_2.65 //
+samā haleti praṣyā ca hañje veśyājjukā tathā // 2.65 //
 
 kuṭṭinyamvetyanugataiḥ pūjyā vā jaratī janaiḥ /  
-vidūṣakeṇa bhavatī rājñī ceṭīti śabdyate // DhDaś_2.66 //
+vidūṣakeṇa bhavatī rājñī ceṭīti śabdyate // 2.66 //
 
 ceṣṭāguṇodāhṛtisattvabhāvān  
 aśeṣato netṛdaśāvibhinnān /  
 ko vaktumīśo bharato na yo vā  
-yo vā na devaḥ śaśikhaṇḍamauliḥ // DhDaś_2.67 //
+yo vā na devaḥ śaśikhaṇḍamauliḥ // 2.67 //
 
-==============================
+\==============================
 
 [pariccheda 3]
 
 prakṛtitvādathānyeṣāṃ bhūyorasaparigrahāt /  
-sampūrṇalakṣaṇatvāc ca pūrvaṃ nāṭakamucyate // DhDaś_3.1 //
+sampūrṇalakṣaṇatvāc ca pūrvaṃ nāṭakamucyate // 3.1 //
 
 pūrvaraṅgaṃ vidhāyādau sūtradhāre vinirgate /  
-praviśya tadvadaparaḥ kāvyamāsthāpayen naṭaḥ // DhDaś_3.2 //
+praviśya tadvadaparaḥ kāvyamāsthāpayen naṭaḥ // 3.2 //
 
 divyamartye sa tadrūpo miśramanyatarastayoḥ /  
-sūcayed vastu bījaṃ vā mukhaṃ pātramathāpi vā // DhDaś_3.3 //
+sūcayed vastu bījaṃ vā mukhaṃ pātramathāpi vā // 3.3 //
 
 raṅgaṃ prasādya madhuraiḥ ślokaiḥ kāvyārthasūcakaiḥ /  
-ṛtuṃ kañcidupādāya bhāratīṃ vṛttimāśrayet // DhDaś_3.4 //
+ṛtuṃ kañcidupādāya bhāratīṃ vṛttimāśrayet // 3.4 //
 
 bhāratī saṃskṛtaprāyo vāgvyāpāro naṭāśrayaḥ /  
-bhedaiḥ prarocanāyuktairvīrthīprahasanāmukhaiḥ // DhDaś_3.5 //
+bhedaiḥ prarocanāyuktairvīrthīprahasanāmukhaiḥ // 3.5 //
 
 unmukhīkaraṇaṃ tatra praśaṃsātaḥ prarocanā /  
 vīthī prahasanaṃ cāpi svaprasaṅge'bhidhāsyate /  
-vīthyaṅgāvyāmukhāṅgatvāducyante'traiva tat punaḥ // DhDaś_3.6 //
+vīthyaṅgāvyāmukhāṅgatvāducyante'traiva tat punaḥ // 3.6 //
 
 sūtradhāro naṭīṃ brūte mārṣaṃ vātha vidūṣakam /  
-svakāryaṃ prastutākṣepi citroktyā yat tadāmukham // DhDaś_3.7 //
+svakāryaṃ prastutākṣepi citroktyā yat tadāmukham // 3.7 //
 
 prastāvanā vā tatra syuḥ kathādghātaḥ pravṛttakam /  
-prayogātiśayaścātha vīthyaṅgāni trayodaśa // DhDaś_3.8 //
+prayogātiśayaścātha vīthyaṅgāni trayodaśa // 3.8 //
 
 svetivṛttasamaṃ vākyamarthaṃ vā yatra sūtriṇaḥ /  
-gṛhītvā praviśet pātraṃ kathodghāto dvidhaiva saḥ // DhDaś_3.9 //
+gṛhītvā praviśet pātraṃ kathodghāto dvidhaiva saḥ // 3.9 //
 
 kālasāmyasamākṣiptapraveśaḥ syāt pravṛttakam /  
 eṣo'yamityupakṣepāt sūtradhāraprayogataḥ /  
-pātrapraveśo yatraiṣa prayogātiśayo mataḥ // DhDaś_3.10 //
+pātrapraveśo yatraiṣa prayogātiśayo mataḥ // 3.10 //
 
 udghātyakāvalagite prapañcatrigate chalam /  
 vākkelyadhivale gaṇḍamavasyanditanālike /  
-asatpralāpavyāhāramṛdavāni trayodaśa // DhDaś_3.11 //
+asatpralāpavyāhāramṛdavāni trayodaśa // 3.11 //
 
 gūḍhārthapadaparyāyamālā praśnottarasya vā /  
-yatrānyonyaṃ samālāpo dvedhodghātyaṃ taducyate // DhDaś_3.12 //
+yatrānyonyaṃ samālāpo dvedhodghātyaṃ taducyate // 3.12 //
 
 yatraikatra samāveśāt kāryamanyat prasādhyate /  
-prastute'nyatra vānyat syāt ta(?) cāvalagitaṃ dvidhā // DhDaś_3.13 //
+prastute'nyatra vānyat syāt ta(?) cāvalagitaṃ dvidhā // 3.13 //
 
 asadbhūtamithaḥstotraṃ prapañco hāsyakṛn mataḥ /  
 śrutisāmyādanekārthayojanaṃ trigataṃ tviha /  
-naṭāditritayālāpaḥ pūrvaraṅge tadiṣyate // DhDaś_3.14 //
+naṭāditritayālāpaḥ pūrvaraṅge tadiṣyate // 3.14 //
 
 priyābhairapriyairvākyairvilobhya chalanā chalam /  
-vinivṛttyāsya vākkelī dvistriḥ pratyuktito'pi vā // DhDaś_3.15 //
+vinivṛttyāsya vākkelī dvistriḥ pratyuktito'pi vā // 3.15 //
 
 anyonyavākyādhikyoktiḥ spardhayādhivalaṃ bhavet /  
-gaṇḍaḥ prastutasambandhibhinnārthaṃ sahasoditam // DhDaś_3.16 //
+gaṇḍaḥ prastutasambandhibhinnārthaṃ sahasoditam // 3.16 //
 
 rasoktasyānyathā vyākhyā yatrāvasyandita hi tat /  
-sopahāsā nigūḍhārthā nālikaiva prahelikā // DhDaś_3.17 //
+sopahāsā nigūḍhārthā nālikaiva prahelikā // 3.17 //
 
 asambaddhakathāprāyo'satpralāpo yathottaraḥ /  
 anyārthameva vyāhāro hāsyalāsyakaraṃ vacaḥ /  
-doṣā guṇā guṇā doṣā yatra syurmṛdavaṃ hi tat // DhDaś_3.18 //
+doṣā guṇā guṇā doṣā yatra syurmṛdavaṃ hi tat // 3.18 //
 
 eṣāmanyatamenārthaṃ pātraṃ cākṣipya sūtrabhṛt /  
-prastāvanānte nirgacchet tato vastu prapañcayet // DhDaś_3.19 //
+prastāvanānte nirgacchet tato vastu prapañcayet // 3.19 //
 
 abhigamyaguṇairyukto dhīrodāttaḥ pratāpavān /  
-kīrtikāmo mahotsāhastrayyāstrātā mahīpatiḥ // DhDaś_3.20 //
+kīrtikāmo mahotsāhastrayyāstrātā mahīpatiḥ // 3.20 //
 
 prakhyātavaṃśo rājarṣirdivyo vā yatra nāyakaḥ /  
-tatprakhyātaṃ vidhātavyaṃ vṛttamatrādhikārikam // DhDaś_3.21 //
+tatprakhyātaṃ vidhātavyaṃ vṛttamatrādhikārikam // 3.21 //
 
 yat tatrānucitaṃ kiñcin nāyakasya rasasya vā /  
-viruddhaṃ tat parityājyamanyathā vā prakalpayet // DhDaś_3.22 //
+viruddhaṃ tat parityājyamanyathā vā prakalpayet // 3.22 //
 
 ādyantamevaṃ niścitya pañcadhā tad vibhajya ca /  
-khaṇḍaśaḥ sandhisañjñāṃśca vibhāgānapi khaṇḍayet // DhDaś_3.23 //
+khaṇḍaśaḥ sandhisañjñāṃśca vibhāgānapi khaṇḍayet // 3.23 //
 
 catuḥṣaṣṭistu tāni syuraṅgānītyaparaṃ tathā /  
 patākāvṛttamapyūnamekādyairanusandhibhiḥ /  
-aṅgānyatra yathālābhamasandhiṃ prakarīṃ nyaset // DhDaś_3.24 //
+aṅgānyatra yathālābhamasandhiṃ prakarīṃ nyaset // 3.24 //
 
 ādau viṣkambhakaṃ kuryādaṅkaṃ vā kāryayuktitaḥ /  
 apekṣitaṃ parityajya nīrasaṃ vastuvistaram /  
-yadā sandarśayet śeṣaṃ kuryād viṣkambhakaṃ tadā // DhDaś_3.25 //
+yadā sandarśayet śeṣaṃ kuryād viṣkambhakaṃ tadā // 3.25 //
 
 yadā tu sarasaṃ vastu mūlādeva pravartate /  
-ādāveva tadāṅkaḥ syādāmukhākṣepasaṃśrayaḥ // DhDaś_3.26 //
+ādāveva tadāṅkaḥ syādāmukhākṣepasaṃśrayaḥ // 3.26 //
 
 pratyakṣanetṛcarito binduvyāptipuraskṛtaḥ /  
-aṅko nānāprakārārthasaṃvidhānarasāśrayaḥ // DhDaś_3.27 //
+aṅko nānāprakārārthasaṃvidhānarasāśrayaḥ // 3.27 //
 
 anubhāvavibhāvābhyāṃ sthāyinā vyabhicāribhiḥ /  
-gṛhītamuktaiḥ kartavyamaṅginaḥ paripoṣaṇaṃ // DhDaś_3.28 //
+gṛhītamuktaiḥ kartavyamaṅginaḥ paripoṣaṇaṃ // 3.28 //
 
 na cātirasato vastu dūraṃ vicchinnatāṃ nayet /  
-rasaṃ vā na tirodadhyād vastvalaṅkāralakṣaṇaiḥ // DhDaś_3.29 //
+rasaṃ vā na tirodadhyād vastvalaṅkāralakṣaṇaiḥ // 3.29 //
 
 eko raso'ṅgīkartavyo vīraḥ śṛṅgāra eva vā /  
-aṅgamanye rasāḥ sarve kuryān nirvahaṇe'dbhutam // DhDaś_3.30 //
+aṅgamanye rasāḥ sarve kuryān nirvahaṇe'dbhutam // 3.30 //
 
 dūrādhvānaṃ vadhaṃ yuddhaṃ rājyadeśādiviplavam /  
-saṃrodhaṃ bhojanaṃ snānaṃ surataṃ cānulepanam // DhDaś_3.31 //
+saṃrodhaṃ bhojanaṃ snānaṃ surataṃ cānulepanam // 3.31 //
 
 ambaragrahaṇādīni pratyakṣāṇi na nirdiśet /  
-nādhikārivadhaṃ kvāpi tyājyamāvaśyakaṃ na ca // DhDaś_3.32 //
+nādhikārivadhaṃ kvāpi tyājyamāvaśyakaṃ na ca // 3.32 //
 
 ekāhācaritaikārthamitthamāsannanāyakam /  
-pātraistricaturairaṅkaṃ teṣāmante'sya nirgamaḥ // DhDaś_3.33 //
+pātraistricaturairaṅkaṃ teṣāmante'sya nirgamaḥ // 3.33 //
 
 patākāsthānakānyatra bindurante ca bījavat /  
 evamaṅkāḥ prakartavyāḥ praveśādipuraskṛtāḥ /  
-pañcāṅkametadavaraṃ daśāṅkaṃ nāṭakaṃ param // DhDaś_3.34 //
+pañcāṅkametadavaraṃ daśāṅkaṃ nāṭakaṃ param // 3.34 //
 
 atha prakaraṇe vṛttamutpādyaṃ lokasaṃśrayam /  
-amātyavipravaṇijāmekaṃ kuryāc ca nāyakam // DhDaś_3.35 //
+amātyavipravaṇijāmekaṃ kuryāc ca nāyakam // 3.35 //
 
 dhīrapraśāntaṃ sāpāyaṃ dharmakāmārthatatparam /  
-śepaṃ nāṭakavat sandhipraveśakarasādikam // DhDaś_3.36 //
+śepaṃ nāṭakavat sandhipraveśakarasādikam // 3.36 //
 
 nāyikā tu dvidhā netuḥ kulastrī gaṇikā tathā /  
-kvacidekaiva kulajā kvāpi dvayaṃ kvacit // DhDaś_3.37 //
+kvacidekaiva kulajā kvāpi dvayaṃ kvacit // 3.37 //
 
 kulajābhyantarā bāhyā veśyā nātikramo'nayoḥ /  
-ābhiḥ prakaraṇaṃ tredhā saṅkīrṇaṃ dhūrtasaṅkulam // DhDaś_3.38 //
+ābhiḥ prakaraṇaṃ tredhā saṅkīrṇaṃ dhūrtasaṅkulam // 3.38 //
 
 lakṣyate nāṭikāpyatra saṅkīrṇānyanivṛttaye /  
 tatra vastu prakaraṇān nāṭakān nāyako nṛpaḥ /  
-prakhyāto dhīralalitaḥ śṛṅgāro'ṅgī salakṣaṇaḥ // DhDaś_3.39 //
+prakhyāto dhīralalitaḥ śṛṅgāro'ṅgī salakṣaṇaḥ // 3.39 //
 
 strīprāyacaturaṅkādibhedakaṃ yadi ceṣyate /  
-ekadvitryaṅkapātrādibhedenānantarūpatā // DhDaś_3.40 //
+ekadvitryaṅkapātrādibhedenānantarūpatā // 3.40 //
 
 devī tatra bhavej jyeṣṭhā pragalbhā nṛpavaṃśajā /  
-gambhīrā māninī kṛcchāt tadvaśān netṛsaṅgamaḥ // DhDaś_3.41 //
+gambhīrā māninī kṛcchāt tadvaśān netṛsaṅgamaḥ // 3.41 //
 
 nāyikā tādṛśī mugdhā divyā cātimanoharā /  
-antaḥpurādisambandhādāsannā śrutidarśanaiḥ // DhDaś_3.42 //
+antaḥpurādisambandhādāsannā śrutidarśanaiḥ // 3.42 //
 
 anurāgo navāvastho netustasyāṃ yathottaram /  
 netā tatra pravarteta devītrāsena śaṅkitaḥ /  
-kaiśikyaṅgaiścaturbhiśca yaktāṅkairiva nāṭikā // DhDaś_3.43 //
+kaiśikyaṅgaiścaturbhiśca yaktāṅkairiva nāṭikā // 3.43 //
 
 bhāṇastu dhūrtacaritaṃ svānubhūtaṃ pareṇa vā /  
-yatropavarṇayedeko nipuṇaḥ paṇḍito viṭaḥ // DhDaś_3.44 //
+yatropavarṇayedeko nipuṇaḥ paṇḍito viṭaḥ // 3.44 //
 
 sambodhanoktipratyuktī kuryādākāśabhāpitaiḥ /  
-sūcayed vīraśṛṅgārau śauryasaubhāgyasaṃstavaiḥ // DhDaś_3.45 //
+sūcayed vīraśṛṅgārau śauryasaubhāgyasaṃstavaiḥ // 3.45 //
 
 bhūyasā bhāratī vṛttirekāṅkaṃ vastu kalpitam /  
-mukhanirvahaṇe sāṅge lāsyāṅgāni daśāpi ca // DhDaś_3.46 //
+mukhanirvahaṇe sāṅge lāsyāṅgāni daśāpi ca // 3.46 //
 
 geyaṃ padaṃ sthitaṃ pādyamāsīnaṃ puṣpagaṇḍikā /  
-pracchedakastrigūḍhaṃ ca saindhavākhyaṃ dvigūḍhakam // DhDaś_3.47 //
+pracchedakastrigūḍhaṃ ca saindhavākhyaṃ dvigūḍhakam // 3.47 //
 
 uttamottamakaṃ caiva uktapratyuktameva ca /  
-lāsye daśavidhaṃ hyetadaṅganirdeśakalpanam // DhDaś_3.48 //
+lāsye daśavidhaṃ hyetadaṅganirdeśakalpanam // 3.48 //
 
 tadvat prahasanaṃ tredhā śuddhavaikṛtasaṅkaraiḥ /  
 pākhaṇḍivipraprabhṛticeṭaceṭīviṭākulam /  
-ceṣṭitaṃ vepabhāṣābhiḥ śuddhaṃ hāsyavaconvitam // DhDaś_3.49 //
+ceṣṭitaṃ vepabhāṣābhiḥ śuddhaṃ hāsyavaconvitam // 3.49 //
 
 kāmukādivaciveṣaiḥ ṣaṇḍhakañcukitāpasaiḥ /  
 vikṛtaṃ saṅkarād vīthyā saṅkīrṇaṃ dhūrtasaṅkulam /  
-rasastu bhūyasā kāryaḥ ṣaḍvidho hāsya eva tu // DhDaś_3.50 //
+rasastu bhūyasā kāryaḥ ṣaḍvidho hāsya eva tu // 3.50 //
 
 ḍime vastu prasiddhaṃ syād vṛttayaḥ kaiśikīṃ vinā /  
 netāro devagandharvayakṣarakṣomahoragāḥ /  
-bhūtapretapiśācādyāḥ ṣoḍaśātyantamuddhatāḥ // DhDaś_3.51 //
+bhūtapretapiśācādyāḥ ṣoḍaśātyantamuddhatāḥ // 3.51 //
 
 rasairahāsyaśṛṅgāraiḥ ṣaḍbhirdīptaiḥ samanvitaḥ /  
-māyendrajālasaṅgrāmakrodhodbhrāntādiceṣṭitaiḥ // DhDaś_3.52 //
+māyendrajālasaṅgrāmakrodhodbhrāntādiceṣṭitaiḥ // 3.52 //
 
 candrasūryoparāgaiśca nyāyye raudrarase'ṅgini /  
-caturaṅkaścatuḥsandhirnirvimarśo ḍimaḥ smṛtaḥ // DhDaś_3.53 //
+caturaṅkaścatuḥsandhirnirvimarśo ḍimaḥ smṛtaḥ // 3.53 //
 
 khyātetivṛtto vyāyogaḥ khyātoddhatanarāśrayaḥ /  
-hīno garbhavimarśābhyāṃ dīptāḥ syurḍimavad rasāḥ // DhDaś_3.54 //
+hīno garbhavimarśābhyāṃ dīptāḥ syurḍimavad rasāḥ // 3.54 //
 
 astrīnimittasaṅgrāmo jāmadagnyajaye yathā /  
-ekāhācaritaikāṅko vyāyogo bahubhirnaraiḥ // DhDaś_3.55 //
+ekāhācaritaikāṅko vyāyogo bahubhirnaraiḥ // 3.55 //
 
 kāryaṃ samavakāre'pi āmukhaṃ nāṭakādivat /  
-khyātaṃ devāsuraṃ vastu nirvimarśāstu sandhayaḥ // DhDaś_3.56 //
+khyātaṃ devāsuraṃ vastu nirvimarśāstu sandhayaḥ // 3.56 //
 
 vṛttayo mandakaiśikyo netāro devadānavāḥ /  
-dvādaśodāttavikhyātāḥ phalaṃ teṣāṃ pṛthak pṛthak // DhDaś_3.57 //
+dvādaśodāttavikhyātāḥ phalaṃ teṣāṃ pṛthak pṛthak // 3.57 //
 
 bahuvīrarasāḥ sarve yadvadambhodhimanthane /  
-aṅkaiḥstribhistrikapaṭastriśṛṅgārastrividravaḥ // DhDaś_3.58 //
+aṅkaiḥstribhistrikapaṭastriśṛṅgārastrividravaḥ // 3.58 //
 
 dvisandhiraṅkaḥ prathamaḥ kāryo dvādaśanālikaḥ /  
-caturdvinālikāvantyau nālikā ghaṭikādvayam // DhDaś_3.59 //
+caturdvinālikāvantyau nālikā ghaṭikādvayam // 3.59 //
 
 vastusvabhāvadaivārikṛtāḥ syuḥ kapaṭāstrayaḥ /  
-nagaroparodhayuddhe vātāgnyādikavidravāḥ // DhDaś_3.60 //
+nagaroparodhayuddhe vātāgnyādikavidravāḥ // 3.60 //
 
 dharmārthakāmaiḥ śṛṅgāro nātra vindupraveśakau /  
-vīthyaṅgāni yathālābhaṃ kuryāt prahasane yathā // DhDaś_3.61 //
+vīthyaṅgāni yathālābhaṃ kuryāt prahasane yathā // 3.61 //
 
 vīthī tu kaiśikīvṛttau sandhyaṅgāṅkaistu bhāṇavat /  
-rasaḥ sūcyastu śṛṅgāraḥ spṛśedapi rasāntaram // DhDaś_3.62 //
+rasaḥ sūcyastu śṛṅgāraḥ spṛśedapi rasāntaram // 3.62 //
 
 yuktā prastāvanākhyātairaṅgairudghātyakādibhiḥ /  
-evaṃ vīthī vidhātavyā dvyekapātraprayojitā // DhDaś_3.63 //
+evaṃ vīthī vidhātavyā dvyekapātraprayojitā // 3.63 //
 
 utsṛṣṭikāṅke prakhyātaṃ vṛttaṃ buddhyā prapañcayet /  
-rasastu karuṇaḥ sthāyī netāraḥ prākṛtā narāḥ // DhDaś_3.64 //
+rasastu karuṇaḥ sthāyī netāraḥ prākṛtā narāḥ // 3.64 //
 
 bhāṇavat sandhivṛttyaṅgairyuktaḥ strīparidevitaiḥ /  
-vācā yuddhaṃ vidhātavyaṃ tathā jayaparājayau // DhDaś_3.65 //
+vācā yuddhaṃ vidhātavyaṃ tathā jayaparājayau // 3.65 //
 
 miśramohāmṛge vṛttaṃ caturaṅkaṃ trisandhimat /  
-naradivyāvaniyamān nāyakapratināyakau // DhDaś_3.66 //
+naradivyāvaniyamān nāyakapratināyakau // 3.66 //
 
 khyātau dhīroddhatāvantyo viparyāsādayuktakṛt /  
-divyastriyamanicchantīmapahārādinecchataḥ // DhDaś_3.67 //
+divyastriyamanicchantīmapahārādinecchataḥ // 3.67 //
 
 śṛṅgārābhāsamapyasya kiñcit kiñcit pradarśayet /  
 saṃrambhaṃ paramānīya yuddhaṃ vyājān nivārayet /  
-vadhaprāptasya kurvīta vadhaṃ naiva mahātmanaḥ // DhDaś_3.68 //
+vadhaprāptasya kurvīta vadhaṃ naiva mahātmanaḥ // 3.68 //
 
 itthaṃ vicintya daśarūpakalakṣmamārgam  
 ālokya vastu paribhāvya kaviprabandhān /  
 kuryādayatnavadalaṅkṛtibhiḥ prabandhaṃ  
-vākyairudāramadhuraiḥ sphuṭamandavṛttaiḥ // DhDaś_3.69 //
+vākyairudāramadhuraiḥ sphuṭamandavṛttaiḥ // 3.69 //
 
-================================
+\================================
 
 [pariccheda 4]
 
 vibhāvairanubhāvaiśca sāttvikairvyabhicāribhiḥ /  
-ānīyamānaḥ svādyatvaṃ sthāyī bhāvo rasaḥ smṛtaḥ // DhDaś_4.1 //
+ānīyamānaḥ svādyatvaṃ sthāyī bhāvo rasaḥ smṛtaḥ // 4.1 //
 
 jñāyamānatayā tatra vibhāvo bhāvapoṣakṛt /  
-ālambanoddīpanatvaprabhedena sa ca dvidhā // DhDaś_4.2 //
+ālambanoddīpanatvaprabhedena sa ca dvidhā // 4.2 //
 
 anubhāvo vikārastu bhāvasaṃsūcanātmakaḥ /  
-hetukāryātmanoḥ siddhistayoḥ saṃvyavahārataḥ // DhDaś_4.3 //
+hetukāryātmanoḥ siddhistayoḥ saṃvyavahārataḥ // 4.3 //
 
 sukhaduḥkhādikairbhāvairbhāvastadbhāvabhāvanam /  
 pṛthag bhāvā bhavantyanye'nubhāvatve'pi sāttvikāḥ /  
-sattvādeva samutpattestac ca tadbhāvabhāvanam // DhDaś_4.4 //
+sattvādeva samutpattestac ca tadbhāvabhāvanam // 4.4 //
 
 stambhapralayaromāñcāḥ svedo vaivarṇyavepathū /  
 aśruvaisvaryamityaṣṭau stambho'smin niṣkriyāṅgatā /  
-pralayo naṣṭasañjñatvaṃ śeṣāḥ suvyaktalakṣaṇāḥ // DhDaś_4.5 //
+pralayo naṣṭasañjñatvaṃ śeṣāḥ suvyaktalakṣaṇāḥ // 4.5 //
 
 viśeṣādābhimukhyena caranto vyabhicāriṇaḥ /  
-sthāyinyunmagnanirmagnāḥ kallolā iva vāridhau // DhDaś_4.6 //
+sthāyinyunmagnanirmagnāḥ kallolā iva vāridhau // 4.6 //
 
 nirvedaglāniśaṅkāśramadhṛtijaḍatāharṣadainyaugryacintās  
 trāserṣyāmarṣagarvāḥ smṛtimaraṇamadāḥ suptanidrāvibodhāḥ /  
 vrīḍāpasmāramohāḥ samatiralasatāvegatarkāvahitthā  
-vyādhyunmādau vipādotsukacapalayutāstriṃśadete trayaśca // DhDaś_4.7 //
+vyādhyunmādau vipādotsukacapalayutāstriṃśadete trayaśca // 4.7 //
 
 tattvajñānāpadīrṣyādernirvedaḥ svāvamānanam /  
-tatra cintāśruniḥśvāsavaiavarṇyocchvāsadīnatāḥ // DhDaś_4.8 //
+tatra cintāśruniḥśvāsavaiavarṇyocchvāsadīnatāḥ // 4.8 //
 
 ratyādyāyāsatṛṭkṣudbhirglānirniṣprāṇateha ca /  
-vaivarṇyakampānutsāhakṣāmāṅgavacanakriyāḥ // DhDaś_4.9 //
+vaivarṇyakampānutsāhakṣāmāṅgavacanakriyāḥ // 4.9 //
 
 anarthapratibhā śaṅkā parakrauryāt svadurnayāt /  
-kampaśoṣābhivīkṣādiratra varṇasvarānyatā // DhDaś_4.10 //
+kampaśoṣābhivīkṣādiratra varṇasvarānyatā // 4.10 //
 
 śramaḥ khedo'dhvaratyādeḥ svedo'smin mardanādayaḥ /  
-santoṣo jñānaśaktyāderdhṛtiravyagrabhogakṛt // DhDaś_4.11 //
+santoṣo jñānaśaktyāderdhṛtiravyagrabhogakṛt // 4.11 //
 
 apratipattirjaḍatā syādiṣṭāniṣṭadarśanaśrutibhiḥ /  
-animiṣanayananirīkṣaṇatūṣṇīmbhāvādayastatra // DhDaś_4.12 //
+animiṣanayananirīkṣaṇatūṣṇīmbhāvādayastatra // 4.12 //
 
 prasattirutsavādibhyo harṣo'śrusvedagadgadāḥ /  
-daurgatyādyairanaujasyaṃ dainyaṃ kārṣṇyābhṛjādimat // DhDaś_4.13 //
+daurgatyādyairanaujasyaṃ dainyaṃ kārṣṇyābhṛjādimat // 4.13 //
 
 duṣṭe'parādhadaurmukhyakrauryaiścaṇḍatvamugratā /  
-tatra svedaśiraḥkampatarjanātāḍanādayaḥ // DhDaś_4.14 //
+tatra svedaśiraḥkampatarjanātāḍanādayaḥ // 4.14 //
 
 dhyānaṃ cintehitānāpteḥ śūnyatāśvāsatāpakṛt /  
-garjitādermanaḥkṣobhastrāso'trotkampitādayaḥ // DhDaś_4.15 //
+garjitādermanaḥkṣobhastrāso'trotkampitādayaḥ // 4.15 //
 
 parotkarṣākṣamāsūyā garvadaurjanyamanyujā /  
-doṣoktyavajñe srukuṭimanyukrodheṅgitāni ca // DhDaś_4.16 //
+doṣoktyavajñe srukuṭimanyukrodheṅgitāni ca // 4.16 //
 
 adhikṣepāpamānāderamarṣo'bhiniviṣṭatā /  
-tatra khedaśiraḥkampatarjanātāḍanādayaḥ // DhDaś_4.17 //
+tatra khedaśiraḥkampatarjanātāḍanādayaḥ // 4.17 //
 
 garvo'bhijanalāvaṇyabalaiśvaryādibhirmadaḥ /  
-karmāṇyādharpaṇāvajñā savilāsāṅgavīkṣaṇam // DhDaś_4.18 //
+karmāṇyādharpaṇāvajñā savilāsāṅgavīkṣaṇam // 4.18 //
 
 sadṛśajñānacintādyaiḥ saṃskārāt smṛtiratra ca /  
 jñātatvenārthabhāsinyāṃ bhrūsamunnayanādayaḥ /  
-maraṇaṃ suprasiddhatvādanarthatvāc ca nocyate // DhDaś_4.19 //
+maraṇaṃ suprasiddhatvādanarthatvāc ca nocyate // 4.19 //
 
 harṣotkarṣo madaḥ pānāt skhaladaṅgavacogatiḥ /  
 nidrā hāso'tra ruditaṃ jyeṣṭhamadhyādhamādiṣu /  
-suptaṃ nidrodbhavaṃ tatra śvāsocchāsakriyā param // DhDaś_4.20 //
+suptaṃ nidrodbhavaṃ tatra śvāsocchāsakriyā param // 4.20 //
 
 manaḥsammīlanaṃ nidrā cintālasyaklamādibhiḥ /  
 tatra jṛmbhāṅgabhaṅgākṣimīlanotsvapnatādayaḥ /  
-vivodhaḥ pariṇāmādestatra jṛmbhākṣimardane // DhDaś_4.21 //
+vivodhaḥ pariṇāmādestatra jṛmbhākṣimardane // 4.21 //
 
 durācārādibhirvrīḍā dhārṣṭyābhāvastamunnayet /  
-sācīkṛtāṅgāvaraṇavaivarṇyādhomukhādibhiḥ // DhDaś_4.22 //
+sācīkṛtāṅgāvaraṇavaivarṇyādhomukhādibhiḥ // 4.22 //
 
 āveśo grahaduḥkhādyairapasmāro yathāvidhiḥ /  
-bhūpātakampaprakhedalālāphenodgamādayaḥ // DhDaś_4.23 //
+bhūpātakampaprakhedalālāphenodgamādayaḥ // 4.23 //
 
 moho vicittatā bhītiduḥkhāveśānucintanaiḥ /  
-tatrājñānabhramāghātaghūrṇanādarśanādayaḥ // DhDaś_4.24 //
+tatrājñānabhramāghātaghūrṇanādarśanādayaḥ // 4.24 //
 
 bhrānticchedopadeśābhyāṃ śāstrādestattvadhīrmatiḥ /  
-ālasyaṃ śramagarbhādejahyajṛmbhāsitādimat // DhDaś_4.25 //
+ālasyaṃ śramagarbhādejahyajṛmbhāsitādimat // 4.25 //
 
 āvegaḥ samgramo'sminnabhisarajanite śastranāgābhiyogo  
 vātāt pāṃsūpadigdhastvaritapadagatirvarṣaje piṇḍitāṅgaḥ /  
 utpātāt srastatāṅgeṣvahitahitakṛte śokaharṣānubhāvā  
-vahnerdhūmākulāsyaḥ karijamanubhayastammakampāpasārāḥ // DhDaś_4.26 //
+vahnerdhūmākulāsyaḥ karijamanubhayastammakampāpasārāḥ // 4.26 //
 
 tarko vicāraḥ sandehād bhrūśiroṅgulinartakaḥ /  
 lajjādyairvikriyāguptāvavahitthāṅgavikriyā /  
-vyādhayaḥ sannipātādyāsteṣāmanyatra vistaraḥ // DhDaś_4.27 //
+vyādhayaḥ sannipātādyāsteṣāmanyatra vistaraḥ // 4.27 //
 
 aprekṣākāritonmādaḥ sannipātagrahādibhiḥ /  
-assminnavasthā ruditagītahāsāsitādayaḥ // DhDaś_4.28 //
+assminnavasthā ruditagītahāsāsitādayaḥ // 4.28 //
 
 prārabdhakāryāsiddhyāderviṣādaḥ sattvasaṅkṣayaḥ /  
-niḥśvāsocchvāsahṛttāpasahāyānveṣaṇādikṛt // DhDaś_4.29 //
+niḥśvāsocchvāsahṛttāpasahāyānveṣaṇādikṛt // 4.29 //
 
 kālākṣamatvamautmukyaṃ ramyecchāratisamgramaiḥ /  
-tatrocchvāsatvaniḥśvāsahṛttāpasvedavibhramāḥ // DhDaś_4.30 //
+tatrocchvāsatvaniḥśvāsahṛttāpasvedavibhramāḥ // 4.30 //
 
 mātsaryadveṣarāgādeścāpalaṃ tvanavasthitiḥ /  
-tatra bhartsanapāruṣyasvacchandācaraṇādayaḥ // DhDaś_4.31 //
+tatra bhartsanapāruṣyasvacchandācaraṇādayaḥ // 4.31 //
 
 viruddhairaviruddhairvā bhāvairvicchidyate /  
-ātmabhāvaṃ nayatyanyān sa sthāyī lavaṇākaraḥ // DhDaś_4.32 //
+ātmabhāvaṃ nayatyanyān sa sthāyī lavaṇākaraḥ // 4.32 //
 
 ratyutsāhajgupsāḥ krodho hāsaḥ smayo bhayaṃ śokaḥ /  
-śamamapi kecit prāhuḥ puṣṭirnāṭyeṣu naitasya // DhDaś_4.33 //
+śamamapi kecit prāhuḥ puṣṭirnāṭyeṣu naitasya // 4.33 //
 
 nirvedādiratādrūpyādasthāyī svadate katham /  
-vairasyāyaiva tatpoṣastenāṣṭau sthāyino matāḥ // DhDaś_4.34 //
+vairasyāyaiva tatpoṣastenāṣṭau sthāyino matāḥ // 4.34 //
 
 vācyā prakaraṇādibhyo buddhisthā vā yathā kriyā /  
-vākyārthaḥ kārakairyuktā sthāyī bhāvastathetaraiḥ // DhDaś_4.35 //
+vākyārthaḥ kārakairyuktā sthāyī bhāvastathetaraiḥ // 4.35 //
 
 rasaḥ sa eva svādvyatvād rasikasyaiva vartanāt /  
-nānukāryasya vṛttatvāt kāvyasyātatparatvataḥ // DhDaś_4.36 //
+nānukāryasya vṛttatvāt kāvyasyātatparatvataḥ // 4.36 //
 
 draṣṭuḥ pratītirvrīḍerṣyārāgadveṣaprasaṅgataḥ /  
-laukikasya svaramaṇīsaṃyuktasyeva darśanāt // DhDaś_4.37 //
+laukikasya svaramaṇīsaṃyuktasyeva darśanāt // 4.37 //
 
 dhīrodāttādyavasthānāṃ rāmādiḥ pratipādakaḥ /  
-vibhāvayati ratyādīn svadante rasikasya te // DhDaś_4.38 //
+vibhāvayati ratyādīn svadante rasikasya te // 4.38 //
 
 krīḍatāṃ mṛnmayairyadvad bālānāṃ dviradādibhiḥ /  
-svotsāhaḥ svadate tadvacchrotṛṇāmarjunādibhiḥ // DhDaś_4.39 //
+svotsāhaḥ svadate tadvacchrotṛṇāmarjunādibhiḥ // 4.39 //
 
 kāvyārthabhāvanāsvādo nartakasya na vāryate /  
-svādaḥ kāvyārthasambhedānātmānandasamudbhavaḥ // DhDaś_4.40 //
+svādaḥ kāvyārthasambhedānātmānandasamudbhavaḥ // 4.40 //
 
 vikāśavistarakṣobhavikṣepaiḥ sa caturbidhaḥ /  
-śṛṅgāravīrabībhatsaraudreṣu manasaḥ kramāt // DhDaś_4.41 //
+śṛṅgāravīrabībhatsaraudreṣu manasaḥ kramāt // 4.41 //
 
 hāsyādbhutabhayotkarṣakaruṇānāṃ ta eva hi /  
-atastajjanyatā teṣāmata evāvadhāraṇam // DhDaś_4.42 //
+atastajjanyatā teṣāmata evāvadhāraṇam // 4.42 //
 
 śamaprakarṣo nirvācyo muditādestadātmatā /  
 padārthairindunirvedaromāñcādisvarūpakaiḥ /  
-kāvyād vibhāvasañcāryanubhāvaprakhyatāṃ gataiḥ // DhDaś_4.43 //
+kāvyād vibhāvasañcāryanubhāvaprakhyatāṃ gataiḥ // 4.43 //
 
 bhāvitaḥ svadate sthāyī rasaḥ sa parikīrtitaḥ /  
-lakṣaṇaikyaṃ vibhāvaikyādabhedād rasabhāvayoḥ // DhDaś_4.44 //
+lakṣaṇaikyaṃ vibhāvaikyādabhedād rasabhāvayoḥ // 4.44 //
 
 ramyadeśakalākālaveṣabhogādisevanaiḥ /  
 pramodātmā ratiḥ saiva yūnoranyonyaraktayoḥ /  
-prahṛṣyamāṇā śṛṅgāro madhurāṅgaviceṣṭitaiḥ // DhDaś_4.45 //
+prahṛṣyamāṇā śṛṅgāro madhurāṅgaviceṣṭitaiḥ // 4.45 //
 
-ye sattvajāḥ sthāyin eva cāṣṭau
+ye sattvajāḥ sthāyin eva cāṣṭau triṃśat trayo ye vyabhicāriṇaśca /
 
-triṃśat trayo ye vyabhicāriṇaśca /  
-ekonapañcāśadamī hi bhāvāḥ
-
+ekonapañcāśadamī hi bhāvāḥ  
 yuktyā nibaddhāḥ paripoṣayanti /  
-ālasyamaugryaṃ maraṇaṃ jugupsā
-
-tasyāśrayādvaitaviruddhamiṣṭam // DhDaś_4.46 //
+ālasyamaugryaṃ maraṇaṃ jugupsā  
+tasyāśrayādvaitaviruddhamiṣṭam // 4.46 //
 
 tatrāyogo'nurāge'pi navayorekacittayoḥ /  
-pāratantryeṇa daivād vā viprakarṣādasaṅgamaḥ // DhDaś_4.47 //
+pāratantryeṇa daivād vā viprakarṣādasaṅgamaḥ // 4.47 //
 
 daśāvasthaḥ sa tatrādāvabhilāṣo'tha cintanam /  
 smṛtirguṇakathodvegapralāponmādasañjvarāḥ /  
-jaḍatā maraṇaṃ ceti duravasthaṃ yathottaram // DhDaś_4.48 //
+jaḍatā maraṇaṃ ceti duravasthaṃ yathottaram // 4.48 //
 
 abhilāpaḥ spṛhā tatra kānte sarvāṅgasundare /  
-dṛṣṭe śrute vā tatrāpi vismayānandasādhvasāḥ // DhDaś_4.49 //
+dṛṣṭe śrute vā tatrāpi vismayānandasādhvasāḥ // 4.49 //
 
 sākṣāt pratikṛtisvapnacchāyāmāyāsu darśanam /  
-śrutirvyājāt sakhīgītamāgadhādiguṇastuteḥ // DhDaś_4.50 //
+śrutirvyājāt sakhīgītamāgadhādiguṇastuteḥ // 4.50 //
 
 sānubhāvavibhāvāstu cintādyāḥ pūrvadarśitāḥ /  
 daśāvasthatvamācāryaiḥ prāyo vṛtyā nidarśitam /  
-mahākaviprabandheṣu dṛśyate tadanantatā // DhDaś_4.51 //
+mahākaviprabandheṣu dṛśyate tadanantatā // 4.51 //
 
 dṛṣṭe śrute'bhilāṣāc ca kiṃ nautsukyaṃ prajāyate /  
-aprāptau kiṃ na nirvedo glāniḥ kiṃ nāticintanāt // DhDaś_4.52 //
+aprāptau kiṃ na nirvedo glāniḥ kiṃ nāticintanāt // 4.52 //
 
 viprayogastu viśleṣo rūḍhavibhrambhayordvidhā /  
-mānapravāsabhedena māno'pi praṇayerṣyayoḥ // DhDaś_4.53 //
+mānapravāsabhedena māno'pi praṇayerṣyayoḥ // 4.53 //
 
 tatra praṇayamānaḥ syāt kopāvasitayordvayoḥ /  
 strīṇāmīrṣyākṛto mānaḥ kopo'nyāsaṅgini priye /  
-śrute vānumite dṛṣṭe śrutistatra sakhīmukhāt // DhDaś_4.54 //
+śrute vānumite dṛṣṭe śrutistatra sakhīmukhāt // 4.54 //
 
 utsvapnāyitabhogāṅkagotraskhalanakalpitaḥ /  
-tridhānumāniko dṛṣṭaḥ sākṣādindriyagocaraḥ // DhDaś_4.55 //
+tridhānumāniko dṛṣṭaḥ sākṣādindriyagocaraḥ // 4.55 //
 
 yathottaraṃ guruḥ ṣaḍbhirupāyaistamupācaret /  
-sāmnā bhedena dānena natyupekṣārasāntaraiḥ // DhDaś_4.56 //
+sāmnā bhedena dānena natyupekṣārasāntaraiḥ // 4.56 //
 
 tatra oriyavacaḥ sāma bhedastatsakhyupārjanam /  
-dānaṃ vyājena bhūṣādeḥ pādayoḥ patanaṃ natiḥ // DhDaś_4.57 //
+dānaṃ vyājena bhūṣādeḥ pādayoḥ patanaṃ natiḥ // 4.57 //
 
 sāmādau tu parikṣīṇe syādupekṣāvadhīraṇam /  
 rabhasatrāsaharṣādeḥ kopabhraṃśo rasāntaram /  
-kopaceṣṭāśca nārīṇāṃ prāgeva pratipāditāḥ // DhDaś_4.58 //
+kopaceṣṭāśca nārīṇāṃ prāgeva pratipāditāḥ // 4.58 //
 
 kāryataḥ sambhramācchāpāt pravāso bhinnadeśatā /  
-dvayostatrāśruniḥśvāsakārśyalambālakāditā // DhDaś_4.59 //
+dvayostatrāśruniḥśvāsakārśyalambālakāditā // 4.59 //
 
 dvitīyaḥ sahasotpanno divyamānupaviplavāt /  
-svarūpānyatvakaraṇācchāpajaḥ sannidhāvapi // DhDaś_4.60 //
+svarūpānyatvakaraṇācchāpajaḥ sannidhāvapi // 4.60 //
 
 mṛte tvekatra yatrānyaḥ pralapecchoka eva saḥ /  
-vyāśrayatvān na śṛṅgāraḥ pratyāpanne tu netaraḥ // DhDaś_4.61 //
+vyāśrayatvān na śṛṅgāraḥ pratyāpanne tu netaraḥ // 4.61 //
 
 praṇayāyogayorutkā pravāse proṣitapriyā /  
-kalahāntariterṣyāyāṃ vipralavdhā ca khaṇḍitā // DhDaś_4.62 //
+kalahāntariterṣyāyāṃ vipralavdhā ca khaṇḍitā // 4.62 //
 
 anukūlau niṣevete yatrānyonyaṃ vilāsinau /  
-darśanasparśanādīni sa sambhogo mudānvitaḥ // DhDaś_4.63 //
+darśanasparśanādīni sa sambhogo mudānvitaḥ // 4.63 //
 
 ceṣṭāstatra pravartante līlādyā daśa yoṣitām /  
-dākṣiṇyamārdavapremṇāmanurūpāḥ priyaṃ prati // DhDaś_4.64 //
+dākṣiṇyamārdavapremṇāmanurūpāḥ priyaṃ prati // 4.64 //
 
 ramayec cāṭukṛt kāntaḥ kalākrīḍādibhiśca tām /  
-na grāmyamācaret kiñcin narmabhraṃśakaraṃ na ca // DhDaś_4.65 //
+na grāmyamācaret kiñcin narmabhraṃśakaraṃ na ca // 4.65 //
 
 vīraḥ pratāpavinayādhyavasāyasattva-  
 mohāviṣādanayavismayavikramādyaiḥ /  
 utsāhabhūḥ sa ca dayāraṇadānayogāt  
-tredhā kilātra matigarvadhṛtipraharṣāḥ // DhDaś_4.66 //
+tredhā kilātra matigarvadhṛtipraharṣāḥ // 4.66 //
 
 bībhatsaḥ kṛmipūtigandhivamathuprāyairjugupsaikabhūr  
 udvego rudhirāntrakīkasavasāmāṃsādibhiḥ kṣobhaṇaḥ /  
 vairāgyāj jaghanastanādiṣu ghṛṇāśuddho'nubhāvairvṛto  
-nāsāvaktravikūṇanādibhirihāvegārtiśaṅkādayaḥ // DhDaś_4.67 //
+nāsāvaktravikūṇanādibhirihāvegārtiśaṅkādayaḥ // 4.67 //
 
 krodho matsaravairivaikṛtamayaiḥ poṣo'sya raudro'nujaḥ  
 kṣobhaḥ khādharadaṃśakampabhrukuṭisvedāsyarāgairyutaḥ /  
 śatrollāsavikatthamāṃsadharaṇīghātapratijñāgrahair  
-atrāmarṣamadau smṛtiścapalatāsūyāgryavegādayaḥ // DhDaś_4.68 //
+atrāmarṣamadau smṛtiścapalatāsūyāgryavegādayaḥ // 4.68 //
 
 vikṛtākṛtivāgveṣairātmano'tha parasya vā /  
-hāsaḥ syāt paripoṣo'sya hāsyastriprakṛtiḥ smṛtaḥ // DhDaś_4.69 //
+hāsaḥ syāt paripoṣo'sya hāsyastriprakṛtiḥ smṛtaḥ // 4.69 //
 
 smitamiha vikāsinayanaṃ kiñcillakṣyadvijaṃ tu hasitaṃ syāt /  
-madhurasvaraṃ vihasitaṃ saśiraḥkampamidamupahasitam // DhDaś_4.70 //
+madhurasvaraṃ vihasitaṃ saśiraḥkampamidamupahasitam // 4.70 //
 
 apahasitaṃ sāsrākṣaṃ vikṣiptāṅgaṃ bhavatyatihasitam /  
-dve dve hasite caiṣāṃ jyeṣṭhe madhye'dhame kramaśaḥ // DhDaś_4.71 //
+dve dve hasite caiṣāṃ jyeṣṭhe madhye'dhame kramaśaḥ // 4.71 //
 
 nidrālasyaśramaglānimūrchāśca sahacāriṇaḥ /  
-atilokaiḥ padārthaiḥ syād vismayātmā raso'dbhutaḥ // DhDaś_4.72 //
+atilokaiḥ padārthaiḥ syād vismayātmā raso'dbhutaḥ // 4.72 //
 
 karmāsya sādhuvādāśruvepathusvedagadgadāḥ /  
-harṣāvegadhṛtiprāyā bhavanti vyabhicāriṇaḥ // DhDaś_4.73 //
+harṣāvegadhṛtiprāyā bhavanti vyabhicāriṇaḥ // 4.73 //
 
 vikṛtasvarasattvāderbhayabhāvo bhayānakaḥ /  
 sarvāṅgavepathusvedaśoṣavaicittyalakṣaṇaḥ /  
-dainyasambhramasammohatrāsādistatsahodaraḥ // DhDaś_4.74 //
+dainyasambhramasammohatrāsādistatsahodaraḥ // 4.74 //
 
 iṣṭanāśādaniṣṭāptau śokātmā karuṇo'nu tam /  
-niḥśvāsocchvāsaruditastambhapralapitādayaḥ // DhDaś_4.75 //
+niḥśvāsocchvāsaruditastambhapralapitādayaḥ // 4.75 //
 
 svāpāpasmāradainyādhimaraṇālasyasambhramāḥ /  
-viṣādajaḍayonmādacintādyā vyabhicāriṇaḥ // DhDaś_4.76 //
+viṣādajaḍayonmādacintādyā vyabhicāriṇaḥ // 4.76 //
 
 prītibhaktyādayo bhāvā mṛgayākṣādayo rasāḥ /  
-harṣotsāhādiṣu spaṣṭamantarbhāvān na kīrtitāḥ // DhDaś_4.77 //
+harṣotsāhādiṣu spaṣṭamantarbhāvān na kīrtitāḥ // 4.77 //
 
 ṣaṭtriṃśadbhūṣaṇādīni sāmādīnyekaviṃśatiḥ /  
-lakṣyasandhyantarāṅgāni sālaṅkāreṣu teṣu ca // DhDaś_4.78 //
+lakṣyasandhyantarāṅgāni sālaṅkāreṣu teṣu ca // 4.78 //
 
 ramyaṃ jugupsitamudāramathāpi nīcam  
 ugraṃ prasādi gahanaṃ vikṛtaṃ ca vastu /  
 yadvāpyavastu kavibhāvakabhāvyamānaṃ  
-tan nāsti yan na rasabhāvamupaiti loke // DhDaś_4.79 //
+tan nāsti yan na rasabhāvamupaiti loke // 4.79 //
 
 viṣṇoḥ sutenāpi dhanañjayena  
 vidvanmanorāganibandhahetuḥ /  
 āviṣkṛṭaṃ muñjamahīśagoṣṭhī-  
-vaidagdhyabhājā daśarūpametat // DhDaś_4.80 //
+vaidagdhyabhājā daśarūpametat // 4.80 //

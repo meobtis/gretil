@@ -3,18 +3,17 @@ title: Patna Dharmapada
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_patna-dharmapada
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_patna-dharmapada.xml
-source_edition: 'Margaret Cone: "Patna Dharmapada, Part I: Text", JPTS 13 (1989),
-  pp. 101-217.'
+source_edition: 'Margaret Cone: "Patna Dharmapada, Part I: Text", JPTS 13 (1989), pp. 101-217.'
 contributors:
 - 'data entry: Tatsushi Tamai'
 - 'contribution to GRETIL: Tatsushi Tamai'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -79,16 +78,9 @@ atra ye nopanahyanti vairaṃ teṣāṃ praśāmyati ||
 śubhā 'nupaśśiṃ viharantaṃ indriyesu asaṃvṛtaṃ |  
 [bhojana]mhi amāttaṃñū kuśīdaṃ hīnavīriyaṃ ||
 
-taṃ ve prasahate māro vāto rukkhaṃ va dubbalaṃ |  
-Uv29:15
+taṃ ve prasahate māro vāto rukkhaṃ va dubbalaṃ | Uv29:15 śubhānudarśinaṃ nityam idriyaiś cāpy asaṃvṛtaṃ | bhojane cāpy amātrajñaṃ hīnaṃ jāgarikāsu ca | taṃ vai prasahate rāgo vāto vṛkṣam ivābalaṃ |
 
-śubhānudarśinaṃ nityam idriyaiś cāpy asaṃvṛtaṃ |  
-bhojane cāpy amātrajñaṃ hīnaṃ jāgarikāsu ca |  
-taṃ vai prasahate rāgo vāto vṛkṣam ivābalaṃ |
-
-8 Dhp8
-
-aśubhānupaśśiṃ viharantaṃ indriyeṣu susaṃvṛtaṃ ||
+8 Dhp8 aśubhānupaśśiṃ viharantaṃ indriyeṣu susaṃvṛtaṃ ||
 
 bhojanamhi ca mā[ ]ddhaṃ āraddhavīriyaṃ |  
 taṃ ve na prasahate māro vāto śelaṃ va parvvataṃ ||
@@ -204,36 +196,19 @@ Uv4:32
 apramādarato bhikṣuḥ pramāde bhayadarśakaḥ |  
 abhavyaḥ parihāṇāya nirvāṇasyaiva so 'ntike ||
 
-23 Dhp31
+23 Dhp31 apramādagaru bhikkhū pramāde bhayadaṃśino saṃyojanam aṇutthūlaṃ daham aggīva gacchati | Uv4:29 apramādarato bhikṣuḥ pramāde bhayadarśakaḥ | saṃyojanam aṇusthūlaṃ dahann agnir iva gacchati |
 
-apramādagaru bhikkhū pramāde bhayadaṃśino
+24 Dhp327 apramādaratā hotha saṃ cittam anurakkhatha ||
 
-saṃyojanam aṇutthūlaṃ daham aggīva gacchati |  
-Uv4:29
-
-apramādarato bhikṣuḥ pramāde bhayadarśakaḥ |  
-saṃyojanam aṇusthūlaṃ dahann agnir iva gacchati |
-
-24 Dhp327
-
-apramādaratā hotha saṃ cittam anurakkhatha ||
-
-duggā uddharathāttānaṃ pake sanno va kuñjaro |  
-Uv4:36/4:27
-
-apramādaratā bhavata svacittam anurakṣata ||
+duggā uddharathāttānaṃ pake sanno va kuñjaro | Uv4:36/4:27 apramādaratā bhavata svacittam anurakṣata ||
 
 durgād uddharate tmānaṃ paṅkasan naiva kuñjaraḥ |
 
-25
-
-pramāde pramudino nipakā śīlasaṃvṛtā ||
+25 pramāde pramudino nipakā śīlasaṃvṛtā ||
 
 te ve kāle prācchanti yattha prātto na śocati |
 
-26
-
-pramāde pramodetha na kāmaratisandhave ||
+26 pramāde pramodetha na kāmaratisandhave ||
 
 evaṃ viharan ātāpī śāntacitto 'nuddhato |  
 cetośamatham anuyutto dukkhassantakaro siyā ||
@@ -298,7 +273,7 @@ mā lohaguḍāṃ gileḥ pramattaḥ krandaṃ vai narakeṣu pacyamānaḥ ||
 
 apramādavaggaḥ
 
-***** Brāhmaṇa *****
+\*\*\*\*\* Brāhmaṇa \*\*\*\*\*
 
 34 Dhp383  
 chinna sūtraṃ parākrāmma bhavaṃ praṇuda brāhmaṇa |  
@@ -328,26 +303,22 @@ satkṛtyainaṃ namasyeta hy agnihotram iva dvijaḥ ||
 na jaṭāhi na gotreṇa na jāccā hoti brāhmaṇo |  
 yo tu bāhati pāpāni aṇutthūlāni sabbaśo ||
 
-bāhanā eva pāpānāṃ brāhmaṇo ti pravuccati |  
-Uv33:8
+bāhanā eva pāpānāṃ brāhmaṇo ti pravuccati |
 
+Uv33:8  
 na jaṭābhir na gotreṇa na jātyā brāhmaṇaḥ smṛtaḥ |  
 yas tu vāhayate pāpāny aṇusthūlāni sarvaśaḥ |  
 vāhitatvāt tu pāpānāṃ brāhmaṇo vai nirucyate ||
 
-38 Dhp401
+38 Dhp401 vārī pukkharapatte vā ārāgre-r-iva sāsavo ||
 
-vārī pukkharapatte vā ārāgre-r-iva sāsavo ||
+yo na lippati kāmesu tam ahaṃ brūmi brāhmaṇaṃ |
 
-yo na lippati kāmesu tam ahaṃ brūmi brāhmaṇaṃ |  
-Uv33:30
-
+Uv33:30  
 vārī puṣkarapatreṇev ārāgreṇeva sarṣapaḥ |  
 na lipyate yo hi kāmair bravīmi brāhmaṇaṃ hi tam ||
 
-39 Dhp387
-
-udayaṃ tapati ādicco rātrim ābhāti candramā ||
+39 Dhp387 udayaṃ tapati ādicco rātrim ābhāti candramā ||
 
 sannaddho khattiyo tapati jhāyiṃ tapati brāhmaṇo ||
 
@@ -436,7 +407,7 @@ kṣīṇāsravaṃ visaṃyuktaṃ bravīmi brāhmaṇaṃ hi tam ||
 
 brāhmaṇavarggaḥ
 
-***** Bhikṣu *****
+\*\*\*\*\* Bhikṣu \*\*\*\*\*
 
 50  
 sabbattha saṃvaro sādhu sādhu sabbattha saṃvaro |  
@@ -452,49 +423,39 @@ kāyena saṃvaraḥ sādhu sādhu vācā ca saṃvaraḥ |
 manasā saṃvaraḥ sādhu sādhu sarvatra saṃvaraḥ |  
 sarvatra saṃvṛto bhikṣuḥ sarvaduḥkhāt pramucyate ||
 
-52 Dhp362
+52 Dhp362 hastasaṃyyato pādasaṃyyato vācāsaṃyyato saṃvṛtendriyo ||
 
-hastasaṃyyato pādasaṃyyato vācāsaṃyyato saṃvṛtendriyo ||
+ajjhattarato samāhito eko saṃtuṣito tam āhu bhikkhuṃ |
 
-ajjhattarato samāhito eko saṃtuṣito tam āhu bhikkhuṃ |  
-Uv32:7
-
+Uv32:7  
 hastasaṃyataḥ pādasaṃyato vācāsaṃyataḥ sarvasaṃyataḥ |  
 ādhyātmarataḥ samāhito hy ekaḥ saṃtuṣito hi yaḥ sa bhikṣuḥ ||
 
-53 Dhp378
+53 Dhp378 śāntakāyo śāntacitto śāntavā susamāhito ||
 
-śāntakāyo śāntacitto śāntavā susamāhito ||
+vāntalokāmiṣo bhikkhū upaśānto ti vuccati |
 
-vāntalokāmiṣo bhikkhū upaśānto ti vuccati |  
-Uv32:24
-
+Uv32:24  
 śāntakāyaḥ (śāntacittaḥ) śāntavāk susamāhitaḥ |  
 vāntalokāmiṣo bhikṣur upaśānto nirucyate ||
 
-54 Dhp363
+54 Dhp363 yo mukhe saṃyyato bhikkhū mantābhāṣī anuddhato ||
 
-yo mukhe saṃyyato bhikkhū mantābhāṣī anuddhato ||
+atthaṃ dhammañ ca deśeti madhuraṃ tassa bhāṣitaṃ |
 
-atthaṃ dhammañ ca deśeti madhuraṃ tassa bhāṣitaṃ |  
-Uv8:10
-
+Uv8:10  
 mukhena saṃyato bhikṣur mandābhāṣī hy anuddhataḥ |  
 arthaṃ dharmaṃ ca deśayati madhuraṃ tasya bhāṣitam ||
 
-55 Dhp365
+55 Dhp365 saṃ lābhaṃ nātimaṃñeyā nā 'ṃñesaṃ prihayaṃ care ||
 
-saṃ lābhaṃ nātimaṃñeyā nā 'ṃñesaṃ prihayaṃ care ||
+aṃñesaṃ prihayaṃ bhikkhū samādhin nādhigacchati |
 
-aṃñesaṃ prihayaṃ bhikkhū samādhin nādhigacchati |  
-Uv13:8
-
+Uv13:8  
 svalābhaṃ nāvamanyeta nānyeṣāṃ spṛhako bhavet |  
 anyeṣāṃ spṛhako bhikṣuḥ samādhiṃ nādhigacchati ||
 
-56 Dhp366
-
-appalābho pi ce bhikkhū saṃ lābhaṃ nātimaṃñati ||
+56 Dhp366 appalābho pi ce bhikkhū saṃ lābhaṃ nātimaṃñati ||
 
 taṃ ve devā praśaṃsanti śuddhājīviṃ atandritaṃ ||
 
@@ -510,9 +471,7 @@ Uv26:12
 siñca bhikṣor imāṃ nāvaṃ siktā laghvī bhaviṣyati |  
 hitvā rāgaṃ ca doṣaṃ ca tato nirvāṇam eṣyasi ||
 
-58
-
-udāggracitto sumano adhibhūya priyā 'priyaṃ ||
+58 udāggracitto sumano adhibhūya priyā 'priyaṃ ||
 
 tato prāmojjabahulo sato bhikkhū parivraje |  
 Uv32:23  
@@ -520,9 +479,7 @@ udagracittaḥ sumanā hy adhibhūya priyāpriyam ||
 
 prāmodyabahulo bhikṣur duḥkhakṣayam avāpnuyāt |
 
-59 Dhp368
-
-mettāvihārī bhikkhū prasanno buddhaśāsane ||
+59 Dhp368 mettāvihārī bhikkhū prasanno buddhaśāsane ||
 
 paṭivijjhi padaṃ śāntaṃ saṃkhāropaśamaṃ sukhaṃ |  
 dṛṣṭe va dhamme nibbāṇaṃ yogacchemaṃ anuttaraṃ ||
@@ -739,7 +696,7 @@ Uv5:3
 priyaṃ pratītyeha tad asti sarvaṃ priye 'sati syān na kathaṃ cid etat ||
 
 85  
-tassā hi te sukhi<khi>no vītaśokā yesaṃ priyaṃ nāsti like |  
+tassā hi te sukhi\<khi>no vītaśokā yesaṃ priyaṃ nāsti like |  
 tassā aśokaṃ virajaṃ prātthayānā priyaṃ na kayirātha kahiṃci loke ||
 
 Uv5:4  
@@ -828,7 +785,7 @@ upetadamasauratyaḥ sa vai kāṣāyam arhati ||
 
 śokavarggaḥ
 
-***** Kalyāṇī *****
+\*\*\*\*\* Kalyāṇī \*\*\*\*\*
 
 96 Dhp116  
 abhittaretha kallāṇe pāpā cittaṃ nivāraye |  
@@ -1012,7 +969,7 @@ jātijarāmaraṇabhayāddittā dukkhāṭṭā vyāyamanti api prāpuṇema ś�
 
 kalyāṇivaggaḥ
 
-***** Puṣpa *****
+\*\*\*\*\* Puṣpa \*\*\*\*\*
 
 121 Dhp54  
 na puṣpagandho paṭivātam eti na candanaṃ tagaraṃ vāhlikaṃ vā |  
@@ -1086,14 +1043,7 @@ Uv18:15
 puṣpāṇy eva pracinvantaṃ vyāsaktamanasaṃ naram |  
 atṛptam eva kāmeṣu tv antakaḥ kurute vaśam ||
 
-130 Dhp53
-
-yathā pi puṣparāśimhā kayirā mālāguṇe bahū |  
-evaṃ jātena māccena kātavvaṃ kuśalaṃ bahuṃ |  
-Uv18:10
-
-yathāpi puṣparāśibhyaḥ kuryān mālāguṇāṃ bahūn |  
-evaṃ jātena martyena kartavyaṃ kuśalaṃ bahu |
+130 Dhp53 yathā pi puṣparāśimhā kayirā mālāguṇe bahū | evaṃ jātena māccena kātavvaṃ kuśalaṃ bahuṃ | Uv18:10 yathāpi puṣparāśibhyaḥ kuryān mālāguṇāṃ bahūn | evaṃ jātena martyena kartavyaṃ kuśalaṃ bahu |
 
 131 Dhp44  
 ko imaṃ paṭhaviṃ vijehiti yamalokaṃ va imaṃ sadevakaṃ |  
@@ -1145,7 +1095,7 @@ prajñayā vyatirocante samyaksaṃbuddhaśrāvakāḥ ||
 
 puṣpavarggaḥ
 
-***** Tahna *****
+\*\*\*\*\* Tahna \*\*\*\*\*
 
 137 Dhp334  
 manujassa pramattacāriṇo tahnā vaddhati mālutā iva |  
@@ -1213,22 +1163,13 @@ Uv2:6
 etad dṛḍhaṃ bandhanam āhur āryāḥ samantataḥ susthiraṃ duṣpramokṣam |  
 etad api cchitvā tu parivrajanti hy anapekṣinaḥ kāmasukhaṃ prahāya ||
 
-145 Dhp186
+145 Dhp186 na kāhāpaṇavāsena ttrettī kāmesu vijjati | Uv2:17 na karṣāpaṇavarṣeṇa tṛptiḥ kāmair hi vidyate |
 
-na kāhāpaṇavāsena ttrettī kāmesu vijjati |  
-Uv2:17
-
-na karṣāpaṇavarṣeṇa tṛptiḥ kāmair hi vidyate |
-
-146 Dhp187
-
-api divvesu kāmesu ratiṃ so nādhigacchati ||
+146 Dhp187 api divvesu kāmesu ratiṃ so nādhigacchati ||
 
 tahnakkhayarato hoti saṃmasaṃbuddhsāvako ||
 
-Uv2:18
-
-api divyeṣu kāmeṣu sa ratiṃ nādhigacchati ||
+Uv2:18 api divyeṣu kāmeṣu sa ratiṃ nādhigacchati ||
 
 tṛṣṇākṣayarato bhavati buddhānāṃ śrāvakaḥ sadā ||
 
@@ -1311,7 +1252,7 @@ evaṃ hi tṛṣṇānuśayair anuddhṛtair nirvartate duḥkham idaṃ puna�
 
 tahnavarggaḥ
 
-***** Mala *****
+\*\*\*\*\* Mala \*\*\*\*\*
 
 157 Dhp241  
 asajjihāyamalā vedā anuṭṭhāṇamalā gharā |  
@@ -1337,9 +1278,7 @@ evam hy aniśāmyacāriṇaṃ svāni karmāṇi nayanti durgatim ||
 pāṇḍupalāśo ca dāni si yamapuruṣā pi ca te upaṭṭhitā |  
 uyyogamukhe ca tiṣṭhasi pātheyaṃ pi ca te na vijjati ||
 
-162 cf. Dhp236
-
-uyyamassa ghaṭassa āttanā kaṃmāro rajataṃ va niddhame ||
+162 cf. Dhp236 uyyamassa ghaṭassa āttanā kaṃmāro rajataṃ va niddhame ||
 
 niddhāntamalo anaṅgano bitiyaṃ (vitiyaṃ) ayirabhūmim esi ||
 
@@ -1429,7 +1368,7 @@ arthaṃ hitvā priyagrāhī spṛhayaty arthayogine ||
 
 malavaggaḥ
 
-***** Bāla *****
+\*\*\*\*\* Bāla \*\*\*\*\*
 
 174 Dhp66  
 caranti bālā dummedhā amitteṇa-r-iva āttanā |  
@@ -1589,30 +1528,26 @@ sa vai dharmaṃ vijānāti jihvā sūparasān iva ||
 nāppaṃ pāpassa maṃñeyā na me taṃ āgamiṣyati |  
 udabindunipātena udakuṃbho pi pūrati ||
 
-pūrate bālo pāpassa thokathokaṃ pi ācinaṃ |  
-Uv17:5
+pūrate bālo pāpassa thokathokaṃ pi ācinaṃ |
 
+Uv17:5  
 nālpaṃ manyeta pāpasya naitaṃ mām āgamiṣyati |  
 udabindunipātena mahākumbho 'pi pūryate |  
 pūryanti bālaḥ pāpair hi stokastokaṃ kṛtair api ||
 
-194 Dhp121
-
-nāppaṃ pāpassa maṃñeyā na me taṃ āgamiṣyati ||
+194 Dhp121 nāppaṃ pāpassa maṃñeyā na me taṃ āgamiṣyati ||
 
 udabindunipātena udakumbho pi pūrati |  
 pūrate praṃño puṃñassa thokathokaṃ pi ācinaṃ ||
 
-Uv17:5
-
-nālpaṃ manyeta pāpasya naitaṃ mām āgamiṣyati ||
+Uv17:5 nālpaṃ manyeta pāpasya naitaṃ mām āgamiṣyati ||
 
 udabindunipātena mahākumbho 'pi pūryate |  
 pūryanti bālāḥ pāpair hi stokastokaṃ kṛtair api ||
 
 bālavarggaḥ
 
-***** Daṇḍa *****
+\*\*\*\*\* Daṇḍa \*\*\*\*\*
 
 195 Dhp141  
 na naggacariyā na jaṭā na paṃko nānāśanaṃ tthaṇḍīlaśāyikā vā |  
@@ -1667,9 +1602,7 @@ yathā daṇḍena gopālo gāvo rakṣati sāmināṃ |
 evaṃ rakkhatha āttānaṃ khaṇo vo mā upaccagū |  
 khaṇātītā hi śocanti nirayamhi samappitā ||
 
-Uv5:17c-f
-
-(yathā daṇḍena gopālo gāvo rakṣati sāmināṃ |)
+Uv5:17c-f (yathā daṇḍena gopālo gāvo rakṣati sāmināṃ |)
 
 evaṃ gopayatātmānaṃ kṣaṇo vo mā upatyagāt |  
 kṣaṇātītā hi śocante narakeṣu samarpitāḥ ||
@@ -1750,7 +1683,8 @@ apunyalābhaṃ hy anikāmaśayyaṃ nindāṃ tṛtīyaṃ narakaṃ caturtham 
 apuṃñalābho ca gatī ca pāpiko bhītassa bhītāya ratī pi appikā |  
 rājā pi daṇḍaṃ garukaṃ praṇeti kāyassa bhedā nirayaṃ upeti ||
 
-Uv4:/15/  
+Uv4:/15/
+
 apuṇyalābhaṃ ca gatiṃ ca pāpikāṃ bhītasya bhītābhir athālpikāṃ ratim |  
 rājā ca daṇḍaṃ garukaṃ dadāti kāyasya bhedād narakeṣu pacyate ||
 
@@ -1776,7 +1710,7 @@ atīvākyaṃ titīkṣāmi duḥśīlo hi mahājanaḥ ||
 
 daṇḍavarggaḥ
 
-***** śaraṇa *****
+\*\*\*\*\* śaraṇa \*\*\*\*\*
 
 216 Dhp188  
 bahū ve śaraṇaṃ yānti parvvate ca vanāni ca |  
@@ -1856,7 +1790,7 @@ eṣānuśaṃso dharme sucīrne na durgatiṃ gacchati dharmacārī ||
 
 228  
 dhammo have rakkhati dhammacārī dhammo sucinno sukhāya dahāti |  
-esā 'nuśaṃso dhamme sucinne na doggatiṃ gaccha<ccha>ti brahmacārī ||
+esā 'nuśaṃso dhamme sucinne na doggatiṃ gaccha\<ccha>ti brahmacārī ||
 
 229 Dhp155  
 acarittā brahmaceraṃ aladdhā yovvane dhanaṃ |  
@@ -1940,9 +1874,7 @@ Uv20:1
 krodhaṃ jahet viprajahec ca mānaṃ saṃyojanaṃ sarvam atikrameta |  
 taṃ nāmne rūpe ca asajyamānam akiñcanaṃ nānupatanti saṅgāḥ ||
 
-śaraṇavarggaḥ
-
-***** Khānti *****
+śaraṇavarggaḥ \*\*\*\*\* Khānti \*\*\*\*\*
 
 239 Dhp184  
 khāntī paramaṃ tapo titikkhā nibbāṇaṃ paramaṃ vadanti buddhā |  
@@ -2089,7 +2021,7 @@ evaṃ lokaṃ avekṣaṃ vai mṛtyurājaṃ na paśyati ||
 
 259 Dhp148  
 parijinnam idaṃ rūpaṃ roganīḍaṃ prabhaṃguraṃ |  
-bhijjīhiti<ti> pūtisaṃdeho maraṇāttaṃ hi jīvitaṃ ||
+bhijjīhiti\<ti> pūtisaṃdeho maraṇāttaṃ hi jīvitaṃ ||
 
 Uv1:34  
 parijīrṇam idaṃ rūpaṃ roganīḍaṃ prabhaṅguram |  
@@ -2105,7 +2037,7 @@ jahau sa dhīro gṛhabandhanāni kāmā hi lokasya na supraheyāḥ ||
 
 khāntivarggaḥ
 
-***** āsava *****
+\*\*\*\*\* āsava \*\*\*\*\*
 
 261 Dhp85  
 appakā te manuṣyesu ye janā pāragāmino |  
@@ -2150,7 +2082,7 @@ saṃbodhyaṅgeṣu yeṣāṃs tu samyak cittaṃ subhāvitam |
 kṣīṇāsavā vāntadoṣās te loke parinirvṛtāḥ ||
 
 266 Dhp292  
-yad<a>hi kiccaṃ tad apaviddhaṃ akiccaṃ puna kīrati |  
+yad\<a>hi kiccaṃ tad apaviddhaṃ akiccaṃ puna kīrati |  
 unnaddhānāṃ pramattānāṃ tesaṃ vaddhaṃti āsavā ||
 
 Uv4:19a-d  
@@ -2183,16 +2115,7 @@ Uv15:8
 jāgaryam anuyuktānām ahorātrānuśikṣiṇām |  
 amṛtaṃ cādhimuktānām astaṃ gacchanti āsravāḥ ||
 
-270 Dhp93
-
-yesā 'savā parikkhīṇā āhāre ca aniśśitā |  
-śuṃñatā ānimitto ca vimogho yesa gocaro |  
-ākāśe va śakuntānāṃ padaṃ tesaṃ durannayaṃ |  
-Uv29:31
-
-yeṣāṃ bhavaḥ parikṣīṇo hy aparāntaṃ ca nāśritāḥ |  
-śunyatā cānimittaṃ ca samādhiś caiva gocaraḥ |  
-ākāśaiva śakuntānāṃ padaṃ teṣaṃ duranvayam |
+270 Dhp93 yesā 'savā parikkhīṇā āhāre ca aniśśitā | śuṃñatā ānimitto ca vimogho yesa gocaro | ākāśe va śakuntānāṃ padaṃ tesaṃ durannayaṃ | Uv29:31 yeṣāṃ bhavaḥ parikṣīṇo hy aparāntaṃ ca nāśritāḥ | śunyatā cānimittaṃ ca samādhiś caiva gocaraḥ | ākāśaiva śakuntānāṃ padaṃ teṣaṃ duranvayam |
 
 271 Dhp271  
 na hi śīlavrateneva bāhuśoccena vā puna |  
@@ -2204,7 +2127,7 @@ tathā samādhilābhena viviktaśayanena vā ||
 
 272 Dhp272  
 phusāma nekkhaṃmasukhaṃ apṛthujjanasevitaṃ |  
-bhikkhū vi<ssa>śśāsamāpādi aprāpyāsavakkhayaṃ ||
+bhikkhū vi\<ssa>śśāsamāpādi aprāpyāsavakkhayaṃ ||
 
 Uv32:32  
 bhikṣur viśvāsam āpadyet aprāpte hy āsavakṣaye |  
@@ -2248,7 +2171,7 @@ taṃ buddham anantagocaraṃ hy apadaṃ kena padena neṣyasi ||
 
 āsavavarggaḥ
 
-***** Vācā *****
+\*\*\*\*\* Vācā \*\*\*\*\*
 
 278 Dhp281  
 vācānurakkhī manasā susaṃvṛto kāyena yo akuśalaṃ na sevati |  
@@ -2295,9 +2218,7 @@ porāṇaṃ etaṃ ādhora na etaṃ ahunā-r-iva |
 nindanti tohnim āsīnaṃ nindanti mitabhāṇikaṃ |  
 bahubhāṇikaṃ pi nindanti nāsti loke anindito ||
 
-Uv29:45c-f
-
-(porāṇaṃ etaṃ ādhora na etaṃ ahunā-r-iva |)
+Uv29:45c-f (porāṇaṃ etaṃ ādhora na etaṃ ahunā-r-iva |)
 
 nindanti tuṣṇim āsīnaṃ nindanti bahubhāṣiṇaṃ |  
 alpabhāṇiṃ ca nindanti nāsti lokeṣu aninditaḥ ||
@@ -2306,9 +2227,7 @@ alpabhāṇiṃ ca nindanti nāsti lokeṣu aninditaḥ ||
 na cābhu na bhaviṣyati na cetarahi vijjati |  
 ekāntanindito poṣo ekāntaṃ vā praśaṃsito ||
 
-Uv29:46
-
-ekāntaninditaḥ puruṣaḥ ekāntaṃ vā praśaṃsitaḥ ||
+Uv29:46 ekāntaninditaḥ puruṣaḥ ekāntaṃ vā praśaṃsitaḥ ||
 
 nābhūd bhaviṣyati ca no na cāpi etarahi vidyate |
 
@@ -2434,8 +2353,7 @@ sabbassaṃ pi sahāpi āttanā yaṃ eva mahat(t)aro kalī ||
 
 yo sugatesu manaṃ pradūṣaye
 
-Uv8:4
-
+Uv8:4  
 alpāmātro hy ayaṃ kalir ya ihākṣeṇa dhanaṃ parājayet |  
 ayam atra mahattaraḥ kalir yaḥ sugateṣu manaḥ pradūṣayet ||
 
@@ -2463,15 +2381,9 @@ mokkho kallāṇiye śreyo muttā tapati pāpikaṃ ||
 vācaṃ bhāṣeya kallāṇiṃ nā 'ssa mucceya pāpika(ṃ) |  
 jātaṃ krodhaṃ nivāreyā so biṣabbhi nirujjhati ||
 
-Uv20:2c
+Uv20:2c (vācaṃ bhāṣeya kallāṇiṃ nā 'ssa mucceya pāpika(ṃ) |) avidyāṃ prajahed dhīraḥ (so biṣabbhi nirujjhati ||)
 
-(vācaṃ bhāṣeya kallāṇiṃ nā 'ssa mucceya pāpika(ṃ) |)
-
-avidyāṃ prajahed dhīraḥ (so biṣabbhi nirujjhati ||)
-
-vācāvarggaḥ
-
-***** ātta *****
+vācāvarggaḥ \*\*\*\*\* ātta \*\*\*\*\*
 
 306 Dhp162  
 yassa accantadośśillaṃ malutā sālam ivo 'tatā |  
@@ -2485,11 +2397,7 @@ karoty asau tathātmānaṃ yathainaṃ dviṣ-d icchati ||
 āttanā hi kataṃ pāpaṃ āttajaṃ āttasaṃbhavaṃ |  
 anumaṃdhati dummedhaṃ vayitaṃ vā ahmamayaṃ maṇiṃ ||
 
-Uv28:12cd
-
-(āttanā hi kataṃ pāpaṃ āttajaṃ āttasaṃbhavaṃ |)
-
-abhimathnāti taṃ pāpaṃ vajraṃ aśmamaṇiṃ yathā ||
+Uv28:12cd (āttanā hi kataṃ pāpaṃ āttajaṃ āttasaṃbhavaṃ |) abhimathnāti taṃ pāpaṃ vajraṃ aśmamaṇiṃ yathā ||
 
 308 Dhp165  
 āttanā hi kataṃ pāpaṃ āttanā saṃkiliśśati |  
@@ -2584,12 +2492,9 @@ Uv23:4
 ātmā hy asya jitaḥ śreyāṃ yac ceyam itarāḥ prajāḥ |  
 ātmadāntasya puruṣasya nityaṃ saṃvṛtacāriṇaḥ ||
 
-320 Dhp105
+320 Dhp105 neva devā na gandhabbā na māro saha brahmuṇā | jitaṃ apajitaṃ kayirā tatharūpassa jantuno |
 
-neva devā na gandhabbā na māro saha brahmuṇā |  
-jitaṃ apajitaṃ kayirā tatharūpassa jantuno |  
-Uv23:5
-
+Uv23:5  
 na devā nāpi gandharvā na māro brāhmuṇā saha |  
 jitasyāpajitaṃ kuryus tathā prājñasya bhikṣuṇaḥ ||
 
@@ -2613,18 +2518,15 @@ tasmāt saṃyamayātmānaṃ bhadrām iva sārathiḥ ||
 āttānam eva damaye aśśasugatiyā sadā |  
 daṃma śaṃma ujjuṃ hohi(hoti) tato akuṭilo bhava ||
 
-tato dānto sukhī hohi(hoti) anupādāya nivṛto |  
-Uv19:13ab
+tato dānto sukhī hohi(hoti) anupādāya nivṛto |
 
+Uv19:13ab  
 ātmānam eva damayed bhadrāśvam iva sārathiḥ |  
 (daṃma śaṃma ujjuṃ hohi(hoti) tato akuṭilo bhava ||
 
 tato dānto sukhī hohi(hoti) anupādāya nivṛto |)
 
-324 Dhp379
-
-āttanā codayā 'ttānaṃ parimaśāttānam āttanā |  
-so āttagutto satimā sukhaṃ bhikkhū vihāhisi |
+324 Dhp379 āttanā codayā 'ttānaṃ parimaśāttānam āttanā | so āttagutto satimā sukhaṃ bhikkhū vihāhisi |
 
 325 Dhp166  
 āttadātthaṃ parātthena bahunā pi na hāpaye |  
@@ -2640,7 +2542,7 @@ necche adhammeṇa samṛddhim āttano so śīlavā praṃñavā dhāṃmiko siy
 
 āttavarggaḥ
 
-***** Dadantī *****
+\*\*\*\*\* Dadantī \*\*\*\*\*
 
 327 Dhp249  
 dadanti ve yathāśraddhaṃ yathāprasadanaṃ janā |  
@@ -2744,7 +2646,7 @@ anuyuñjeya medhāvī saraṃ buddhāna śāsanaṃ ||
 
 dadantīvarggaḥ
 
-***** Citta *****
+\*\*\*\*\* Citta \*\*\*\*\*
 
 342 Dhp33  
 phandanaṃ capalaṃ cittaṃ durakkhaṃ dunnivārayaṃ |  
@@ -2776,7 +2678,7 @@ cittasya damanaṃ sādhu cittaṃ dāntaṃ sukhāvaham ||
 
 346 Dhp36  
 sududdaśaṃ sunipuṇaṃ yathakāmanipātinaṃ |  
-cittaṃ rakkheya medhāvī tad<a>hi guttaṃ sukhāvahaṃ ||
+cittaṃ rakkheya medhāvī tad\<a>hi guttaṃ sukhāvahaṃ ||
 
 347 Dhp39  
 anapāśrayamāṇassa ananvāhatacetaso |  
@@ -2868,7 +2770,7 @@ svacittaparyavadanam etad buddhasya śāsanam ||
 
 cittavarggaḥ
 
-***** Māgga *****
+\*\*\*\*\* Māgga \*\*\*\*\*
 
 358 Dhp273  
 māggānaṣṭaṃgiko śreṣṭho saccānāṃ caturo padā |  
@@ -2950,12 +2852,9 @@ antakenābhibhūtasya na hi trāṇā bhavanti te ||
 krandatām eva ñātīnaṃ vilapatāṃ cevam ekato |  
 janā antarahīyaṃti asakāmā jahaṃti naṃ ||
 
-368 Dhp289
+368 Dhp289 etaṃ vidiya medhāvī praṃñavā vītamaccharī | taṃ saggagamanaṃ māggaṃ niccam eva viśodhaye |
 
-etaṃ vidiya medhāvī praṃñavā vītamaccharī |  
-taṃ saggagamanaṃ māggaṃ niccam eva viśodhaye |  
-Uv6:15
-
+Uv6:15  
 etad dhi dṛṣṭvā śikṣeta sadā śīleṣu paṇḍitaḥ |  
 nirvāṇagamanaṃ mārgaṃ kṣipram eva viśodhayet ||
 
@@ -2976,9 +2875,7 @@ ramate māggam āsevaṃ ajjhattopasame rato ||
 saṃyojanam aṇutthūlaṃ daham aggī va gacchati |  
 mānamakkhe va pāpake ||
 
-Uv4:29cd
-
-(śraddho śīlena saṃpanno praṃñāvāgarato sadā |)
+Uv4:29cd (śraddho śīlena saṃpanno praṃñāvāgarato sadā |)
 
 saṃyojanam aṇusthūlaṃ dahann agnir iva gacchati |  
 (mānamakkhe va pāpake ||)
@@ -3011,7 +2908,7 @@ tatra śikṣeta medhāvī yatra yogān atikramet ||
 
 māggavaggaḥ
 
-***** Sahasra *****
+\*\*\*\*\* Sahasra \*\*\*\*\*
 
 376 Dhp100  
 sahasram api ce vācā anatthapadasāhitā |  
@@ -3035,12 +2932,10 @@ yaś cātmānaṃ jayet ekaṃ saṃgrāmo durjayaḥ sa vai ||
 
 379 Dhp106c-f  
 māse māse sahasreṇa yo yajeya śataṃ samā |  
-ekaṃ ca bhāvi<tta>tāttānaṃ muhuttam api pūjaye |  
+ekaṃ ca bhāvi\<tta>tāttānaṃ muhuttam api pūjaye |  
 sā eva paujanā śreyo yac cha vaśśaśataṃ hutaṃ ||
 
-Uv24:16c-f
-
-(māse māse sahasreṇa yo yajeya śataṃ samā |)
+Uv24:16c-f (māse māse sahasreṇa yo yajeya śataṃ samā |)
 
 yac vaikaṃ bhāvitātmānaṃ muhūrtam api pūjayet |  
 sā tasya pūjanā śreṣṭatā na tad varṣaśataṃ hutam ||
@@ -3181,7 +3076,7 @@ ekāhaṃ jīvitaṃ śreyaḥ paśyato hy āsavakṣayam ||
 
 sahasravarggaḥ
 
-***** [Uraga] *****
+\*\*\*\*\* [Uraga] \*\*\*\*\*
 
 398  
 yo nā 'jjhagamī bhavesu sāraṃ vicinaṃ puṣpaṃ iva udumbaresu |  

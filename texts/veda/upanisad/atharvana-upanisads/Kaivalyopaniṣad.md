@@ -3,29 +3,24 @@ title: Kaivalyopaniṣad
 category: Veda / Upanisad / Atharvana-Upanisads
 section: Veda / Upanisad / Atharvana-Upanisads
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_kaivalyopaniSad
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kaivalyopaniSad.xml
-source_edition: 'Ramamaya Tarkaratna: The Arthavana Upanisads, Calucutta 1872, pp.
-  456-464. (Bibliotheca Indica, 76)'
+source_edition: 'Ramamaya Tarkaratna: The Arthavana Upanisads, Calucutta 1872, pp. 456-464. (Bibliotheca Indica, 76)'
 contributors:
 - 'data entry: Jost Gippert'
 - 'contribution to GRETIL: Jost Gippert'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Veda -- Upaniṣad
 ---
 
 # Kaivalyopaniṣad
 
-[Oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ bhadraṃ paśyemākṣabhir yajatrāḥ |  
-sthirair aṅgais tuṣṭuvāṃsas tanūbhir vyaśema devahitaṃ yadāyuḥ |  
-svasti na indro vṛddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ |  
-svasti nas tārkṣyo 'riṣṭanemiḥ svasti no bṛhaspatir dadhātu |  
-Oṃ śāntiḥ śāntiḥ śāntiḥ |]
+[Oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ bhadraṃ paśyemākṣabhir yajatrāḥ | sthirair aṅgais tuṣṭuvāṃsas tanūbhir vyaśema devahitaṃ yadāyuḥ | svasti na indro vṛddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ | svasti nas tārkṣyo 'riṣṭanemiḥ svasti no bṛhaspatir dadhātu | Oṃ śāntiḥ śāntiḥ śāntiḥ |]
 
 oṃ
 
@@ -72,7 +67,8 @@ suṣuptikāle sakale vilīne tamo 'bhibhūtaḥ sukharūpam eti ||13||
 punaśca janmāntarakarmayogāt sa eva jīvaḥ svapiti prabuddhaḥ |  
 puratraye krīḍati yaśca jīvas tatas tu jātaṃ sakalaṃ vicitram ||14||
 
-dhāramānandam akhaṇḍabodhaṃ yasmiṃl layaṃ yāti puratrayaṃ ca ||14*||
+dhāramānandam akhaṇḍabodhaṃ yasmiṃl layaṃ yāti puratrayaṃ ca ||14\*||
+
 etasmāj jāyate prāṇo manaḥ sarvendriyāṇi ca |  
 khaṃ vāyur jyotir āpaḥ pṛthivī viśvasya dhāriṇī ||15||
 
@@ -102,7 +98,8 @@ na puṇyapāpe mama nāsti nāśo na janma dehendriyabuddhir asti ||22||
 na bhūmir āpo na ca vahnir asti na cānilo me 'sti na cāmbaraṃ ca |  
 evaṃ viditvā paramātmarūpaṃ guhāśayaṃ niṣkalam advitīyam ||23||
 
-samastasākṣiṃ sadasadvihīnaṃ prayāti śuddhaṃ paramātmarūpam ||23*||
+samastasākṣiṃ sadasadvihīnaṃ prayāti śuddhaṃ paramātmarūpam ||23\*||
+
 yaḥ śatarūdrīyam adhīte so 'gnipūto bhavati sa vāyupūto bhavati, sa ātmapūto bhavati sa surāpānāt pūto bhavati sa brahmahatyātpūto bhavati sa suvarṇasteyāt pūto bhavati sa kṛtyākṛtyāt pūto bhavati tasmād avimuktam āśrito bhavaty āśramī sarvadā sakṛd vā japet |
 
 anena jñānam āpnoti saṃsārārṇavanāśanam |  

@@ -3,19 +3,18 @@ title: Abhidharmadīpa 1-383
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_vimalamitra-abhidharmadIpa-1-383
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa-1-383.xml
 author: Vimalamitra
-source_edition: 'P.S. Jaini: Abhidharmadīpa with Vibhāṣāprabhāvṛtti, Patna 1959 (Tibetan
-  Sanskrit Works Series, 4).'
+source_edition: 'P.S. Jaini: Abhidharmadīpa with Vibhāṣāprabhāvṛtti, Patna 1959 (Tibetan Sanskrit Works Series, 4).'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -67,7 +66,7 @@ tatsatattvaṃ tu keṣāñcidvāṅnāmāpīṣyate paraiḥ // [12] //
 sattvaprajñaptyupādānaṃ maulaṃ ṣaḍdhātavo matāḥ /  
 proktāstadbhedato yasmādasminmāro(smimāno) nivartate // [13] //
 
-`satkāyadṛṣṭipuṣṭatvāt'
+\`satkāyadṛṣṭipuṣṭatvāt'
 
 kliṣṭameva hi vijñānaṃ [draṣṭavyaṃ] janmaṇi (ni) śrayāt /  
 khadhātuḥ pṛthagākāśādrūpāyatanasaṃgrahāt / [14] //
@@ -154,9 +153,11 @@ dvādaśādhyātmikā jñeyāḥ bāhyāṣṣaḍviṣayātmakāḥ // [39] //
 trayo 'ntyāstrividhāḥ śeṣā bhāvanāpathasaṃkṣayāḥ //
 
 na rūpamasti dṛgdheyaṃ nākliṣṭaṃ nāvikalpakam // [40] //
+
 sabhāga eva dharmākhyaḥ śeṣāstūbhayathā smṛtāḥ //
 
 sabhāgastatsabhāgatve svakriyābhāktu tulyate // [41] //
+
 cakṣuḥ sadharmadhātvaṃśaṃ navadhā dṛṣṭirūcyate /  
 pāñcavijñānakī prajñā na dṛṣṭiraṇi (ti) tīraṇāt // [42] //
 
@@ -301,6 +302,7 @@ kāyasya bādhanaṃ duḥkhaṃ daurmanasyaṃ tu cetasaḥ /
 sukhaṃ ca sumanastā ca sātaṃ śārīramānasam // [86] //
 
 vaiśiṣṭyānmānasaṃ sātaṃ sukhaṃ kvacidudāhṛtam // [87ab] //
+
 ṣaṭsu bhūmiṣu vijñeyaṃ nīrajaskādyamindriyam /  
 tadanye nirmale tvakṣe draṣṭavye navabhūmike // [88] //
 
@@ -321,6 +323,7 @@ dvitīyādhyāye dvitīyapādaḥ /
 ekādaśabhirāptistu phalasyāntya[sya] hānitaḥ // [92] //
 
 svasya dhātoḥ parijñānaṃ svavipakṣadṛśā pathā // [93ab] //
+
 kāmadhātuparijñānaṃ prāyaḥ saptabhiriṣyate /  
 samalairnirmalaistvarthairaṣṭābhirabhidhīyate // [94] //
 
@@ -431,7 +434,9 @@ prāptyādayastu saṃskārā viprayuktāstrayodaśa /
 āptoktisvakriyāliṅgā liṅgameṣāṃ gadiṣyate // [128] //
 
 prāptiḥ samanvitirlabdhirdharmavattā vyavasthitiḥ // [129ab] //
+
 śrutacintāmayānāṃ ca samāpattidvayasya ca // [130cd] //
+
 ni[:]kleśasaṃskṛtāpūrva(rvaṃ) śubhānāṃ tu rajasvatām /  
 ādilābhe saha prākca tadūrdhvaṃ vā tridheṣyate // [131] //
 
@@ -450,6 +455,7 @@ niḥsṛtīcchāpravṛttitvāt nāryasya āpyā prayogataḥ // [135] //
 nirodhākhyā tu vijñeyā vijihīrṣorbhavāgrajā //
 
 śubhāryaṃsya prayogāpyā dvivedyāniyatā matā // [136] //
+
 cetaścatuṣṭayāyogādāgamādupapattitaḥ /  
 nirveditamanobhāvātsiddhyatīyamacittikā // [137] //
 
@@ -526,6 +532,7 @@ karmaṇāṃ bodhyate śaktirvidhikālagrahādibhiḥ /
 yato 'tasteṣu tācchabdyaṃ gaunyā(ṇyā) vṛttyā prayujyate // [157] //
 
 pūrve vijñaptyavijñaptī cetanā mānasī kriyā // [158] //
+
 [abhidharmadīpe vibhāṣāprabhāyāṃ vṛttau caturthādhyāyasya prathamaḥ pādaḥ]
 
 caturthādhyāye dvitīyapādaḥ /
@@ -755,7 +762,7 @@ sarvebhyaḥ sarvadā sarvaṃ vadato dānapūraṇam /
 maraṇe 'pi damātyāgaḥ śīlasyotkṛṣṭirucyate // [230] //
 
 vīryasya tiṣyasaṃstutyā dhiyo vajropamātparam /  
-`sarvāsāṃ tu kṣayajñāne paripūrirvidhīyate' // [231] //
+\`sarvāsāṃ tu kṣayajñāne paripūrirvidhīyate' // [231] //
 
 tripuṇyakṛtivastvādyāstallābhopāyadeśanāḥ /  
 tathā caturadhiṣṭhānaṃ saptasaddharmaśāsanam // [232] //
@@ -1002,6 +1009,7 @@ sataḥ kṛ(kri)yāṅgatādṛṣṭervikārya prāpyakarmavat // [309] //
 dvitīyaṃ janma jātasya vastuno nopapadyate //
 
 mukhyasattā guṇābhāvādgaunī(ṇī)sattā na vidyate // [310] //
+
 sādharmye sati tadvṛttervyāhāraṃ madhuroktivat /  
 āviṣṭaliṅgamukhyasya janmeṣṭaṃ dārakādivat / [311] //
 
@@ -1193,6 +1201,7 @@ sarve vā caitasāḥ kliṣṭāḥ saṃskāraskandhasaṃjñitāḥ // [371] 
 mūlakleśamalāstvanye ṣaḍupakleśasaṃjñitāḥ //
 
 śāṭhyopanāhapradāśamāyāmadaviheṭhanāḥ // [372] //
+
 mrarkṣyerṣyāhryanapatrāpyastyānamiddhoddhavakrudhaḥ /  
 mātsarya kukṛtatvaṃ ca daśadhā paryavasthitiḥ // [373] //
 
@@ -1205,6 +1214,7 @@ pra[mā]dastambhamārdva (?)kṣya māyāśāṭhyavijṛmbhikāḥ // [375] //
 kāyaduṣṭhūlatādyāśca jñeyā vyāmiśrasambhavāḥ //
 
 pradāśo dṛkparāmarśaniṣyandaḥ śaṭhatā dṛśaḥ // [376] //
+
 saumanasyena rāgasya saṃprayogaḥ sukhena ca /  
 dveṣasya daurmaṇa(na)syena duḥkhena ca nigadyate // [377] //
 
@@ -1224,6 +1234,7 @@ madastu sumana[:]skandhasukhābhyāṃ saṃprayujyate /
 āhrīkyamanapatrāpya(pyaṃ) styānauddhatye ca pañcabhiḥ // [382] //
 
 āhrīkyamanapatrāpyaṃ styānamiddhaṃ tathoddhavaḥ // [383] //
+
 ..........[abhidharmadīpe vibhāṣāprabhāyāṃ vṛttau pañcamādhyāyasya tṛtīyaḥ pādaḥ //
 
 ] ..........[pañcamodhyāyaḥ samāptaḥ //]

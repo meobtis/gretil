@@ -3,6 +3,7 @@ title: Parātriṃśikā
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_parAtriMzikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_parAtriMzikA.xml
@@ -11,8 +12,7 @@ contributors:
 - 'contribution to GRETIL: Marino Faliero'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---
@@ -32,6 +32,7 @@ tām me kathaya deveśa yena tṛptiṃ vrajāmy aham |
 śrībhairava uvāca |
 
 śṛṇu devi mahābhage uttarasyāpy anuttaram || 3 ||
+
 kathayāmi na saṃdehaḥ sadyaḥ kaulikasiddhidam |  
 kauliko 'yaṃ vidhir devi mama hṛdvyomny avasthitaḥ || 4 ||
 
@@ -73,6 +74,7 @@ vīrā vīresvarāḥ siddhā balavān śākinīgaṇaḥ || 15 ||
 yacchanti paramāṃ siddhiṃ phalaṃ yad vā samīhitam || 16 ||
 
 anena siddhāḥ setsyanti sādhayanti ca mantriṇaḥ || 17 ||
+
 yatkiṃcid bhairave tantre sarvam asmāt prasidhyati |  
 mantravīryasamāveśaprabhāvān na niyantriṇā || 18 ||
 
@@ -128,6 +130,6 @@ yān yān kāmayate kāmāṃs tān tāñ cchīghram avāpnuyāt |
 ajñaḥ pratyakṣatām eti sarvajñatvaṃ na saṃśayaḥ || 35 ||
 
 evaṃ mantraphalāvaptir ity etad rudrayāmalam |  
-etad abhyāsataḥ siddhiḥ sarvajñatvam avāpyate || 36 ||
+etad abhyāsataḥ siddhiḥ sarvajñatvam avāpyate || 36 ||[^1]
 
- *(Gandharva-nagaram / DSO Sanskrit Archive)*
+[^1]: Gandharva-nagaram / DSO Sanskrit Archive

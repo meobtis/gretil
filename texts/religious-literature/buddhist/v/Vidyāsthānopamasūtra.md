@@ -3,20 +3,17 @@ title: Vidyāsthānopamasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_vidyAsthAnopamasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vidyAsthAnopamasUtra.xml
-source_edition: 'E. Waldschmidt: "Kleine Brāhmī-Schriftrolle". In: Nachrichten der
-  Akademie der Wissenschaften in Göttingen 1959, pp. 3-7 [reprint in: E. Waldschmidt.
-  Von Ceylon bis Turfan, Schriften zur Geschichte, Literatur, Religion und Kunst des
-  indischen Kulturraumes (Festgabe zum 70. Geburtstag). Göttingen 1967, pp. 373-378].'
+source_edition: 'E. Waldschmidt: "Kleine Brāhmī-Schriftrolle". In: Nachrichten der Akademie der Wissenschaften in Göttingen 1959, pp. 3-7 [reprint in: E. Waldschmidt. Von Ceylon bis Turfan, Schriften zur Geschichte, Literatur, Religion und Kunst des indischen Kulturraumes (Festgabe zum 70. Geburtstag). Göttingen 1967, pp. 373-378].'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -29,10 +26,7 @@ Vidyāsthānopamasūtra
 
 2 tatra bhagavāṃ bhikṣūn āmaṃtrayate sma /
 
-3 *utpādā*d vā bhikṣavaḥ tathāgatānām anutpādād vā saṃvartate ca loko vivartate ca /  
-different beginning for paragraphs 1-3 in Or.15009/83v; ed. in: The British Library Sanskrit Fragments, vol. II, ed. S. Karashima and K. Wille, Tokyo 2009 (Buddhist Manuscripts from Central Asia), pp. 153f.:
-
-1 /// .. ye bhagavāṃ śrāvastyāṃ viharati sma je[tava]ne a .. .. + + ///
+3 *utpādā*d vā bhikṣavaḥ tathāgatānām anutpādād vā saṃvartate ca loko vivartate ca / different beginning for paragraphs 1-3 in Or.15009/83v; ed. in: The British Library Sanskrit Fragments, vol. II, ed. S. Karashima and K. Wille, Tokyo 2009 (Buddhist Manuscripts from Central Asia), pp. 153f.: 1 /// .. ye bhagavāṃ śrāvastyāṃ viharati sma je[tava]ne a .. .. + + ///
 
 2 /// .. .y. dau kalyāṇaṃ madhye kalyāṇaṃ pa[rya]vasāne kaly[āṇaṃ] + ///
 
@@ -66,40 +60,23 @@ yac chreṣṭhaṃ sarvavidyānāṃ tad deśayaṃti tathāgatāḥ /
 
 10 yad uta idaṃ duḥkham āryasatyaṃ ayaṃ du*ḥ*khanirodhagāminī pratipad āryasatyam i*ti /*
 
-cf. Pelliot Sanskrit bleu 375rw: /// (ārya)satyaṃ ayaṃ duḥkha[s](amuday). ///
-11
+cf. Pelliot Sanskrit bleu 375rw: /// (ārya)satyaṃ ayaṃ duḥkha[s]\(amuday). ///
 
-tac chreṣṭhaṃ sarvavidyānāṃ yad deśayaṃti tathāgatāḥ /  
-sarvam eke prajānaṃti śramaṇabrāhmaṇā*ḥ* pṛthak /
+11 tac chreṣṭhaṃ sarvavidyānāṃ yad deśayaṃti tathāgatāḥ / sarvam eke prajānaṃti śramaṇabrāhmaṇā*ḥ* pṛthak /
 
-12
+12 mantrā japā auṣadhay*o* māyākarma cikitsi*taṃ / divyaṃ* ca cakṣu ṛddhiś ca uditaṃ jñ*ānadarśa*nam / d: cf. Pelliot Sanskrit bleu 375ry: /// ṛddhiś ca uditaṃ jñānada ///
 
-mantrā japā auṣadhay*o* māyākarma cikitsi*taṃ /  
-divyaṃ* ca cakṣu ṛddhiś ca uditaṃ jñ*ānadarśa*nam /  
-d: cf. Pelliot Sanskrit bleu 375ry: /// ṛddhiś ca uditaṃ jñānada ///
-
-13
-
-mārgaṃ tu na prajānaṃti duḥkhopaśamagāminam /  
-te mārgam aprajānanto duḥkhop*aśa*ma*gāminam /  
-unmā*rge *na vihanya*n*t*aś ca*ranti amarā* yathā /  
-*anissa*raṇadarśina*ḥ* //
+13 mārgaṃ tu na prajānaṃti duḥkhopaśamagāminam / te mārgam aprajānanto duḥkhop*aśa*ma*gāminam / unmā*rge *na vihanya*n*t*aś ca*ranti amarā* yathā / *anissa*raṇadarśina*ḥ* //
 
 e: cf. Pelliot Sanskrit bleu 375rz: /// .. vihanyaś caranti amarā ///; read *unmā*rge*ṇa*
 
-14
+14 yadā tu loke saṃbuddhā *utpadyante karu*ṇikāḥ / prakāśayaṃti sa*ddha*rmaṃ sarvaduḥkhavinodanam //
 
-yadā tu loke saṃbuddhā *utpadyante karu*ṇikāḥ /  
-prakāśayaṃti sa*ddha*rmaṃ sarvaduḥkhavinodanam //
+bc: cf. Pelliot Sanskrit bleu 375v1: /// + [g]ā · prakāśayaṃti ye [dh]\(armaṃ) ///; cf. also next paragraph
 
-bc: cf. Pelliot Sanskrit bleu 375v1: /// + [g]ā · prakāśayaṃti ye [dh](armaṃ) ///; cf. also next paragraph
+15 duḥkhaṃ duḥkhasamutpādaṃ duḥkha*sya* samatikramaṃ / āry*aṃ cāṣṭāṅgi*kaṃ mārgaṃ kṣemaṃ nirvāṇagāminam //
 
-15
-
-duḥkhaṃ duḥkhasamutpādaṃ duḥkha*sya* samatikramaṃ /  
-āry*aṃ cāṣṭāṅgi*kaṃ mārgaṃ kṣemaṃ nirvāṇagāminam //
-
-for the two verses in paragraph 14 and 15 cf. Suvarṇavarṇāvadāna [57]; for the actual input cf. THESAURUS LITERATURAE BUDDHICAE (TLB): https://www2.hf.uio.no/polyglotta/index.php?page=library&bid=2):
+for the two verses in paragraph 14 and 15 cf. Suvarṇavarṇāvadāna [57]; for the actual input cf. THESAURUS LITERATURAE BUDDHICAE (TLB): https\://www2.hf.uio.no/polyglotta/index.php?page=library&bid=2):
 
 kadācit karhicit loke utpadyante tathāgatāḥ /  
 śāstāro naradevānāñ cakṣuṣmanto raṇātigāḥ // 1 //

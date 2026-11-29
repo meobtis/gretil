@@ -3,19 +3,18 @@ title: Bodhavilāsa
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_kSemarAja-bodhavilAsa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemarAja-bodhavilAsa.xml
 author: Kṣemarāja
-source_edition: 'Pensa, Corrado: Il Bodhavilāsa di Kṣemarāja. Rivista di Studi Orientali
-  36 (1961): 125-134.'
+source_edition: 'Pensa, Corrado: Il Bodhavilāsa di Kṣemarāja. Rivista di Studi Orientali 36 (1961): 125-134.'
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---

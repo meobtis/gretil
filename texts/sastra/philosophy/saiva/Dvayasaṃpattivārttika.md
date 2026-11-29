@@ -3,6 +3,7 @@ title: Dvayasaṃpattivārttika
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_vAmanadatta-dvayasaMpattivArttika
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmanadatta-dvayasaMpattivArttika.xml
@@ -11,8 +12,7 @@ contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---
@@ -22,70 +22,70 @@ keywords:
 oṃ namaḥ śivāya |
 
 namaḥ paramanāthāya gaṇanāthāya śūline |  
-cidpadmāsanasaṃsthāya caturdhābhinnamūrtaye ||
+cidpadmāsanasaṃsthāya caturdhābhinnamūrtaye || 1 ||
 
 avarṇam asvaraṃ dhyātvā vyāpakaṃ parameśvaram |  
-vyutthāne yoginām itthaṃ śivatvaṃ jāyate sphuṭam ||
+vyutthāne yoginām itthaṃ śivatvaṃ jāyate sphuṭam || 2 ||
 
 tataḥ śaktimayo yogī nādabindvātmavigrahaḥ |  
-dvayasampattim āpnoti nirādhārapade sthitaḥ ||
+dvayasampattim āpnoti nirādhārapade sthitaḥ || 3 ||
 
 ślokadvayam idaṃ yasmāc chivavaktrāgamoditam |  
-śuddhaiṣā yogikoṣasya vivṛtyeha pravartate ||
+śuddhaiṣā yogikoṣasya vivṛtyeha pravartate || 4 ||
 
 ahaṃkāramayī bhūmir buddhibhūmeḥ parā hi sā |  
-tayā vyāptam idaṃ sarvaṃ saiva jñātā vimuktidā ||
+tayā vyāptam idaṃ sarvaṃ saiva jñātā vimuktidā || 5 ||
 
 saṃvidrūpā parā śaktir abhinnā pārameśvarī |  
-jñānaśaktiḥ punaḥ saiva mantrarūpā prakāśate ||
+jñānaśaktiḥ punaḥ saiva mantrarūpā prakāśate || 6 ||
 
 ahaṃkāraḥ smṛto mantraḥ śivaśaktyātmarūpakaḥ |  
-yad atrādyam avarṇākyaṃ sa śivaḥ parameśvaraḥ ||
+yad atrādyam avarṇākyaṃ sa śivaḥ parameśvaraḥ || 7 ||
 
 nādabindvātmakaṃ yat tu dvitīyā śaktir aiśvarī |  
-dvayam etat samākhyātaṃ bījabhūtaṃ carācare ||
+dvayam etat samākhyātaṃ bījabhūtaṃ carācare || 8 ||
 
 anena mudritāḥ sarve varṇā aṅgārarūpiṇā |  
-śabdabrahma tataḥ prāhur yoginas tattvacintakāḥ ||
+śabdabrahma tataḥ prāhur yoginas tattvacintakāḥ || 9 ||
 
 aprāṇam asvaraṃ dhyātvā paśyantyā nirvibhāgayā |  
-cinmātrāmarśayogena vilīnaḥ syāt pare pade ||
+cinmātrāmarśayogena vilīnaḥ syāt pare pade || 10 ||
 
 tathā hi siddhair ādiṣṭaṃ kvacit siddhāntasaṃgrahe |  
-nābher ūrdhvaṃ vitastis tu kaṇṭhādhastāt ṣaḍaṅgulam ||
+nābher ūrdhvaṃ vitastis tu kaṇṭhādhastāt ṣaḍaṅgulam || 11 ||
 
 hṛdayaṃ madhyadeśe tu padmaṃ tu hṛdi madhyataḥ |  
-tatra madhye sthitā sūkṣmā karṇikā tripathopagā ||
+tatra madhye sthitā sūkṣmā karṇikā tripathopagā || 12 ||
 
 tatra madhye hy akāraṃ tu svātmatattvaṃ vyavasthitam |  
-akārāntaḥ paraṃ sūkṣmaṃ cinmātratattvalakṣaṇam ||
+akārāntaḥ paraṃ sūkṣmaṃ cinmātratattvalakṣaṇam || 13 ||
 
 tasyāpy upāsā kathitā vijñāne bhairavena tu |  
-abindum avisargaṃ ca akāraṃ japato mahān ||
+abindum avisargaṃ ca akāraṃ japato mahān || 14 ||
 
 udeti devi sahasāj jñānaughaḥ parameśvaraḥ |  
-karṇasthāne nirādhārā dvitiyā śaktir aiśvarī ||
+karṇasthāne nirādhārā dvitiyā śaktir aiśvarī || 15 ||
 
 bījabhūtā kuṇḍalinī nādabindusvarūpiṇī |  
-prāṇaśaktir iyaṃ dehe hakārākhyā nadaty alam ||
+prāṇaśaktir iyaṃ dehe hakārākhyā nadaty alam || 16 ||
 
 karṇāntaravivare yogī sthagitvā lakṣayet sphuṭam |  
-bindurūpā bhruvor madhye viśvasya jananī dhruvā ||
+bindurūpā bhruvor madhye viśvasya jananī dhruvā || 17 ||
 
 lakṣyate yogibhir nityaṃ bhrājamāna svatejasā |  
-tasya bimbau tu candrārkau vāmadakṣinanetrayoḥ ||
+tasya bimbau tu candrārkau vāmadakṣinanetrayoḥ || 18 ||
 
 nirāśrayau tu tau kṛtvā viṣed brahma sanātanam |  
-vijñānabhairave 'py uktaṃ śastre siddhaniṣevite ||
+vijñānabhairave 'py uktaṃ śastre siddhaniṣevite || 19 ||
 
 sampradāyam imaṃ samyak śṛṇu devi vadāmy aham |  
-kaivalyaṃ jāyate sadyo netrayoḥ stabdhamātrayoḥ ||
+kaivalyaṃ jāyate sadyo netrayoḥ stabdhamātrayoḥ || 20 ||
 
 saṃkocaṃ karṇayoḥ kṛtvā hy adhodvāre tathaiva ca |  
-an-ac-kam a-hal-aṃ dhyāyan viṣed brahmabilaṃ kṣaṇāt ||
+an-ac-kam a-hal-aṃ dhyāyan viṣed brahmabilaṃ kṣaṇāt || 21 ||
 
 iti siddhamukhodgītaṃ svayam eva udāhṛtam |  
-mārgenānena saṃsiddhā labhante yoginīpadam ||
+mārgenānena saṃsiddhā labhante yoginīpadam || 22 ||
 
 jākadeśasamudbhūto mīmāṃsāvanakesarī |  
-harṣadattetināmā yas tasya sūnor iyaṃ kṛtiḥ ||
+harṣadattetināmā yas tasya sūnor iyaṃ kṛtiḥ || 23 ||

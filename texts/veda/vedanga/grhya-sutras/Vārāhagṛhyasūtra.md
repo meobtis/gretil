@@ -3,18 +3,17 @@ title: Vārāhagṛhyasūtra
 category: Veda / Vedanga / Grhya-Sutras
 section: Veda / Vedanga / Grhya-Sutras
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_vArAhagRhyasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vArAhagRhyasUtra.xml
-source_edition: 'Raghu Vira. New Delhi: Meharchand Lachhmandas, 1982 (Panini Vaidika
-  Granthamala 2)'
+source_edition: 'Raghu Vira. New Delhi: Meharchand Lachhmandas, 1982 (Panini Vaidika Granthamala 2)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Veda -- Vedāṅga -- Gṛhyasūtra
 ---
@@ -23,1065 +22,1069 @@ keywords:
 
 Vārāhagṛhyasūtra, 1  
 ataḥ paraṃ pariśiṣṭā maitrāyaṇīyasūtrasya /  
-gṛhyapuruṣaḥ prāyaścittam anugrahikahautṛkaśulvikottareṣṭakavaiṣṇavādhvaryavikacāturhotṛkagonāmikākulapādarahasyapratigrahayamakavṛṣotsargapraśnadraviṇaṣaṭkāraṇapradhānasāṃdehikapravarādhyāyarudravidhānachando'nukramaṇyantarkyakalpapravāsavidhiprātarupasthānabhūtotpattir iti dvāviṃśatiḥ pariśiṣṭasaṃkhyānām // VGrs_1.1
+gṛhyapuruṣaḥ prāyaścittam anugrahikahautṛkaśulvikottareṣṭakavaiṣṇavādhvaryavikacāturhotṛkagonāmikākulapādarahasyapratigrahayamakavṛṣotsargapraśnadraviṇaṣaṭkāraṇapradhānasāṃdehikapravarādhyāyarudravidhānachando'nukramaṇyantarkyakalpapravāsavidhiprātarupasthānabhūtotpattir iti dvāviṃśatiḥ pariśiṣṭasaṃkhyānām // 1.1 //
 
-gṛhye 'gnau pākayajñān viharet // VGrs_1.2
+gṛhye 'gnau pākayajñān viharet // 1.2 //
+
 hrasvatvāt pākayajñaḥ /  
-hrasvaṃ hi pāka ityācakṣate // VGrs_1.3
+hrasvaṃ hi pāka ityācakṣate // 1.3 //
 
-darśapūrṇamāsaprakṛtiḥ pākayajñavidhir aprayājo 'nanuyājo 'sāmidhenīkaḥ // VGrs_1.4
-svāhākārāntaṃ nigadya homāḥ // VGrs_1.5
-paratantrotpattir dakṣiṇāgnāv āhitāgniḥ kurvīta śālāgnāv anāhitāgniḥ // VGrs_1.6
-gomayena gocarmamātraṃ caturasraṃ sthaṇḍilam upalipyeṣumātraṃ tasmin lakṣaṇaṃ kurvīta satyasadasīti paścārdhād udīcīṃ lekhāṃ likhati /  
-ṛtasadasīti dakṣiṇārdhāt prācīm /  
-gharmasadasīty uttarārdhāt prācīm /  
-madhye dve tisro vā prācīḥ /  
+darśapūrṇamāsaprakṛtiḥ pākayajñavidhir aprayājo 'nanuyājo 'sāmidhenīkaḥ // 1.4 //
+
+svāhākārāntaṃ nigadya homāḥ // 1.5 //
+
+paratantrotpattir dakṣiṇāgnāv āhitāgniḥ kurvīta śālāgnāv anāhitāgniḥ // 1.6 //
+
+gomayena gocarmamātraṃ caturasraṃ sthaṇḍilam upalipyeṣumātraṃ tasmin lakṣaṇaṃ kurvīta satyasadasīti paścārdhād udīcīṃ lekhāṃ likhati / ṛtasadasīti dakṣiṇārdhāt prācīm / gharmasadasīty uttarārdhāt prācīm / madhye dve tisro vā prācīḥ /
+
 ūrjasvatīti dakṣiṇām /  
 payasvatīty uttarām /  
 indrāya tveti madhyād vā /  
-sarvāḥ prādeśamātryo darbheṇāvalikhet // VGrs_1.7
+sarvāḥ prādeśamātryo darbheṇāvalikhet // 1.7 //
 
-adbhiḥ prokṣyāgniṃ sādayati // VGrs_1.8
+adbhiḥ prokṣyāgniṃ sādayati // 1.8 //
 
-parisamuhya paristīrya paryukṣya tūṣṇīm idhmābarhiḥ saṃnahya grāgagrair dakṣiṇārambhair udaksaṃsthairayugmair dhātubhiḥ stṛṇāti // VGrs_1.9
+parisamuhya paristīrya paryukṣya tūṣṇīm idhmābarhiḥ saṃnahya grāgagrair dakṣiṇārambhair udaksaṃsthairayugmair dhātubhiḥ stṛṇāti // 1.9 //
 
-dakṣiṇato 'gner brahmāṇam upaveśyottarata udapātram // VGrs_1.10
+dakṣiṇato 'gner brahmāṇam upaveśyottarata udapātram // 1.10 //
 
-barhiṣaḥ pavitre kurute // VGrs_1.11
+barhiṣaḥ pavitre kurute // 1.11 //
 
-samāv apracchinnaprāntau darbhau prādeśamātrau pavitre stho vaiṣṇavye ityoṣadhyā chittvā viṣṇormanasā pūte stha ity adbhis trir unmṛjya prokṣaṇīr dharmaiḥ saṃskṛtya praṇītāṃ praṇīya nirvapaṇaprokṣaṇasaṃvapanam iti yathādevataṃ carum adhiśritya sruksruvaṃ pramṛjyābhyukṣyāgnau pratāpyāditir asi nācchinnapattrety ājyam agnāv adhiśrayati // VGrs_1.12
+samāv apracchinnaprāntau darbhau prādeśamātrau pavitre stho vaiṣṇavye ityoṣadhyā chittvā viṣṇormanasā pūte stha ity adbhis trir unmṛjya prokṣaṇīr dharmaiḥ saṃskṛtya praṇītāṃ praṇīya nirvapaṇaprokṣaṇasaṃvapanam iti yathādevataṃ carum adhiśritya sruksruvaṃ pramṛjyābhyukṣyāgnau pratāpyāditir asi nācchinnapattrety ājyam agnāv adhiśrayati // 1.12 //
 
-pṛśneḥ payo 'sīty ājyaṃ nirvapati // VGrs_1.13
+pṛśneḥ payo 'sīty ājyaṃ nirvapati // 1.13 //
 
-pari vājapatir ityājyahaviś ca triḥ paryagnikaroti // VGrs_1.14
+pari vājapatir ityājyahaviś ca triḥ paryagnikaroti // 1.14 //
 
-devas tvā savitotpunātv ityājyaṃ śrapayati // VGrs_1.15
+devas tvā savitotpunātv ityājyaṃ śrapayati // 1.15 //
 
-tūṣṇīm idhmābarhir viprokṣya yathā mnātam abhiparistṛṇāti // VGrs_1.16
+tūṣṇīm idhmābarhir viprokṣya yathā mnātam abhiparistṛṇāti // 1.16 //
 
-paridhīn paridadhāti // VGrs_1.17
+paridhīn paridadhāti // 1.17 //
 
-tejo 'sītyājyamavekṣya paścādagnerdarbheṣvāsādayati // VGrs_1.18
+tejo 'sītyājyamavekṣya paścādagnerdarbheṣvāsādayati // 1.18 //
 
-abhighārya sthālīpākamuttarata udvāsayati // VGrs_1.19
+abhighārya sthālīpākamuttarata udvāsayati // 1.19 //
 
-sakṛdevedhmamādhāya vairūpākṣaḥ prathamo homānām // VGrs_1.20
+sakṛdevedhmamādhāya vairūpākṣaḥ prathamo homānām // 1.20 //
 
-brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvā yunajmi tveti ca yojayitvā // VGrs_1.21
+brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvā yunajmi tveti ca yojayitvā // 1.21 //
 
-nahy ayukto havyaṃ vahata iti ha vijñāyate // VGrs_1.22
+nahy ayukto havyaṃ vahata iti ha vijñāyate // 1.22 //
 
-kāmaṃ purastāddhuro juhoti /  
+kāmaṃ purastāddhuro juhoti /
+
 yukto vaha jātavedaḥ purastādidaṃ viddhi kriyamāṇaṃ yatheha /  
 tvaṃ bhiṣagbheṣajasyāsi goptā tvayā prasūtā gāmaśvaṃ pūruṣaṃ sanema /  
 svāhā /  
-iti // VGrs_1.23
+iti // 1.23 //
 
 viśvā agne tvayā vayaṃ dhārā udanyā iva /  
-atigāhemahi dviṣam // VGrs_1.24
+atigāhemahi dviṣam // 1.24 //
 
 iti /  
 nakṣatramiṣṭvā devatāṃ yajeta /  
-ahorātramṛtuṃ tithiṃ ca // VGrs_1.25
+ahorātramṛtuṃ tithiṃ ca // 1.25 //
 
-abhighārya yaddevataṃ haviḥ syāttac ca juhuyād yathādevataṃ yathādevatayā carcā // VGrs_1.26
+abhighārya yaddevataṃ haviḥ syāttac ca juhuyād yathādevataṃ yathādevatayā carcā // 1.26 //
 
 ākūtāya svāhā /  
-ākūtaye svāheti jayān juhuyāt // VGrs_1.27
+ākūtaye svāheti jayān juhuyāt // 1.27 //
 
 prajāpatiḥ prāyacchat /  
-iḍām agna iti sviṣṭakṛtam uttarārdhapūrvārdhe juhuyāt // VGrs_1.28
+iḍām agna iti sviṣṭakṛtam uttarārdhapūrvārdhe juhuyāt // 1.28 //
 
-mekṣaṇam upayāmaṃ pavitre cānvādadhyāt // VGrs_1.29
+mekṣaṇam upayāmaṃ pavitre cānvādadhyāt // 1.29 //
 
 anv adya no 'numatiḥ /  
 anv id anumate tvam iti /  
-bhūḥ svāheti prāyaścittāhutīśca // VGrs_1.30
+bhūḥ svāheti prāyaścittāhutīśca // 1.30 //
 
-tvan no 'gne /  
+tvan no 'gne /
+
 sa tvan no 'gne /  
 mano jyotiḥ /  
 trayastriṃśattantavaḥ /  
-ayāścāgne 'sīti ca // VGrs_1.31
+ayāścāgne 'sīti ca // 1.31 //
 
 imaṃ stanaṃ madhumantaṃ dhayāpāṃ prapīnamagne salilasya madhye /  
 utsaṃ juṣasva madhumantam ūrmiṃ samudryaṃ sadanam āviśasva /  
 svāhā /  
-iti paridhivimokam abhijuhoti // VGrs_1.32
+iti paridhivimokam abhijuhoti // 1.32 //
 
-annapata ityannasya juhuyāt // VGrs_1.33
+annapata ityannasya juhuyāt // 1.33 //
 
 edho 'syedhīṣīmahi svāheti samidham ādadhāti /  
-samidasi samedhiṣīmahīti dvitīyām // VGrs_1.34
+samidasi samedhiṣīmahīti dvitīyām // 1.34 //
 
-barhiṣi pūrṇapātraṃ ninayet // VGrs_1.35
+barhiṣi pūrṇapātraṃ ninayet // 1.35 //
 
-eṣo 'vabhṛthaḥ // VGrs_1.36
+eṣo 'vabhṛthaḥ // 1.36 //
 
-pākayajñānām etattantram // VGrs_1.37
+pākayajñānām etattantram // 1.37 //
 
-āpohiṣṭhīyābhir mārjayitvā paryukṣeta // VGrs_1.38
+āpohiṣṭhīyābhir mārjayitvā paryukṣeta // 1.38 //
 
 varo dakṣiṇā /  
 aśvaṃ varaṃ vidyāt /  
-gāmityeke // VGrs_1.39
+gāmityeke // 1.39 //
 
 Vārāhagṛhyasūtra, 2
 
-prāṅmukham udaṅmukhaṃ vā sūtikālayaṃ kalpayitvā dhruvaṃ prapadye śubhaṃ prapadya āśāṃ prapadya iti kāle prapādayet // VGrs_2.1
+prāṅmukham udaṅmukhaṃ vā sūtikālayaṃ kalpayitvā dhruvaṃ prapadye śubhaṃ prapadya āśāṃ prapadya iti kāle prapādayet // 2.1 //
 
 reto mūtramiti cyāvanībhyāṃ dakṣiṇaṃ kukṣim abhimṛśet /  
-śrāvayedvā // VGrs_2.2
+śrāvayedvā // 2.2 //
 
-putraṃ jātam anvakṣaṃ snātaṃ na mātopahanyād ā mantraprayogāt // VGrs_2.3
+putraṃ jātam anvakṣaṃ snātaṃ na mātopahanyād ā mantraprayogāt // 2.3 //
 
 agner abhyāhitasya parisamūḍhasya paristīrṇasya paścād ahate vāsasi kumāraṃ prākśirasam uttānaṃ saṃveśya palāśasya madhyamaṃ parṇaṃ praveṣṭya tenāsya karṇāv ājapet bhūs tvayi dadhānīti dakṣiṇe /  
 bhuvas tvayi dadhānīti savye /  
 svas tvayi dadhānīti dakṣiṇe /  
-bhūr bhuvaḥ svas tvayi dadhānīti savye // VGrs_2.4
+bhūr bhuvaḥ svas tvayi dadhānīti savye // 2.4 //
 
-athainam abhimantrayete /  
+athainam abhimantrayete /
+
 aśmā bhava paraśur bhava hiraṇyam astṛtaṃ bhava /  
 aṅgād aṅgāt sambhavasi hṛdayād adhijāyase /  
 ātmā vai putranāmāsi sa jīva śaradaḥ śatam /  
-iti // VGrs_2.5
+iti // 2.5 //
 
 yatra śete tadabhimṛśet veda te bhūmi hṛdayaṃ divi candramasi śritam /  
 vedāmṛtasya devā māhaṃ putryam aghaṃ rudam /  
-iti // VGrs_2.6
+iti // 2.6 //
 
 ājyaṃ saṃskṛtya brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvā vyāhṛtibhiś catasra ājyāhutīr juhuyāt /  
-jayābhyātānānāṃ rāṣṭrabhṛtaś caike // VGrs_2.7
+jayābhyātānānāṃ rāṣṭrabhṛtaś caike // 2.7 //
 
 kāṃsye camase vāhūtisampātān avanīya tasmin suvarṇaṃ saṃnighṛṣya vyāhṛtibhiḥ kumāraṃ catuḥ prāśayet /  
-atyantam eke suvarṇaprāśanam udake nighṛṣyā dvādaśavarṣatāyāḥ // VGrs_2.8
+atyantam eke suvarṇaprāśanam udake nighṛṣyā dvādaśavarṣatāyāḥ // 2.8 //
 
 iṣaṃ pinva /  
 ūrjaṃ pinveti stanau prakṣālya pradhāpayet /  
-dakṣiṇaṃ pūrvaṃ savyaṃ paścāt // VGrs_2.9
+dakṣiṇaṃ pūrvaṃ savyaṃ paścāt // 2.9 //
 
-sviṣṭakṛte hutvā prāyaścittāhutīśca samidhamādhāya paryukṣati // VGrs_2.10
+sviṣṭakṛte hutvā prāyaścittāhutīśca samidhamādhāya paryukṣati // 2.10 //
 
 eṣa karmānto bahirdvāre 'gnir nityaḥ /  
 kaṇasarṣapayavānāṃ homaḥ /  
-vyāhṛtibhir juhuyāt // VGrs_2.11
+vyāhṛtibhir juhuyāt // 2.11 //
 
 apratirathaṃ japet /  
-indro bhūtasyeti ṣaḍarcaṃ ca // VGrs_2.12
+indro bhūtasyeti ṣaḍarcaṃ ca // 2.12 //
 
-sūtikālayaṃ yathākālaṃ samantād udakena pariṣiñcet // VGrs_2.13
+sūtikālayaṃ yathākālaṃ samantād udakena pariṣiñcet // 2.13 //
 
 Vārāhagṛhyasūtra, 3
 
-evam eva daśamyāṃ kṛtvā pitā mātā ca putrasya nāma dadhyatām ghoṣavadādyantarantasthaṃ dīrghābhiniṣṭānāntaṃ kṛtaṃ na taddhitaṃ dvyakṣaraṃ caturakṣaraṃ vā tyaktvā pitur nāmadheyāt nakṣatradevateṣṭanāmāno vā // VGrs_3.1
+evam eva daśamyāṃ kṛtvā pitā mātā ca putrasya nāma dadhyatām ghoṣavadādyantarantasthaṃ dīrghābhiniṣṭānāntaṃ kṛtaṃ na taddhitaṃ dvyakṣaraṃ caturakṣaraṃ vā tyaktvā pitur nāmadheyāt nakṣatradevateṣṭanāmāno vā // 3.1 //
 
-dvināmā tu brāhmaṇaḥ // VGrs_3.2
+dvināmā tu brāhmaṇaḥ // 3.2 //
 
-nāmaiva kanyāyāḥ akāravyavadhānam ākārāntam ayugmākṣaraṃ nadīnakṣatracandrasūryapūṣadevadattarakṣitāvarjam // VGrs_3.3
+nāmaiva kanyāyāḥ akāravyavadhānam ākārāntam ayugmākṣaraṃ nadīnakṣatracandrasūryapūṣadevadattarakṣitāvarjam // 3.3 //
 
-navanītena pāṇī pralipya somasya tvā dyumnenety enamabhimṛśet // VGrs_3.4
+navanītena pāṇī pralipya somasya tvā dyumnenety enamabhimṛśet // 3.4 //
 
-sarveṣu kumārakarmasv āgneyaḥ sthālīpākaḥ prājāpatyo vā // VGrs_3.5
+sarveṣu kumārakarmasv āgneyaḥ sthālīpākaḥ prājāpatyo vā // 3.5 //
 
-sarvatrānādeśe 'gniḥ puṃsām aryamā strīṇām // VGrs_3.6
+sarvatrānādeśe 'gniḥ puṃsām aryamā strīṇām // 3.6 //
 
-saṃvatsaraṃ mātāpitarau na māṃsam aśnīyātām // VGrs_3.7
+saṃvatsaraṃ mātāpitarau na māṃsam aśnīyātām // 3.7 //
 
-putrasya jātadante yajetāgniṃ gavā paśunā vā // VGrs_3.8
+putrasya jātadante yajetāgniṃ gavā paśunā vā // 3.8 //
 
-viproṣitaḥ pratyetya putrasya mūrdhānaṃ trir ājighret paśūnāṃ tvā hiṃkāreṇābhijighrāmīti // VGrs_3.9
+viproṣitaḥ pratyetya putrasya mūrdhānaṃ trir ājighret paśūnāṃ tvā hiṃkāreṇābhijighrāmīti // 3.9 //
 
-jātakarmavaddhastāṅguliṃ praveṣṭya tenāsya karṇāv ājapet // VGrs_3.10
+jātakarmavaddhastāṅguliṃ praveṣṭya tenāsya karṇāv ājapet // 3.10 //
 
-athainamabhimantrayate aśmā bhaveti // VGrs_3.11
+athainamabhimantrayate aśmā bhaveti // 3.11 //
 
 agnidhanvantarī putravratī chāgameṣābhyām iṣṭvā dīrghāṇāṃ vyāhṛtibhiḥ kumāraṃ catuḥ prāśayet /  
-āyurdā deveti ca // VGrs_3.12
+āyurdā deveti ca // 3.12 //
 
 kumārakarmāṇi śukla udagayane puṇye nakṣatre navamīvarjam /  
-sarva ṛtavo vivāhe 'māghacaitrau māsau parihāpyottaraṃ ca naidāgham // VGrs_3.13
+sarva ṛtavo vivāhe 'māghacaitrau māsau parihāpyottaraṃ ca naidāgham // 3.13 //
 
-anvārambhayitvā havanam // VGrs_3.14
+anvārambhayitvā havanam // 3.14 //
 
 Vārāhagṛhyasūtra, 4  
 tṛtīyavarṣasya jaṭāḥ kurvanti /  
-yathā vā kulakalpaḥ // VGrs_4.1
+yathā vā kulakalpaḥ // 4.1 //
 
-agnim upasamādhāya parisamuhya paristīrya paryukṣya dakṣiṇato 'gner brahmāṇam upaveśyottarata udapātraṃ śamīśamakavat // VGrs_4.2
-athainam abhimantrayate hiraṇyavarṇāḥ śucaya iti catasṛbhiḥ /  
-yā oṣadhaya ityanuvākena /  
-śaṃ no devīr abhiṣṭaya āpo bhavantu pītaye /  
-śaṃ yor abhisravantu naḥ /  
-priyāḥ śaṃ na āpo dhanvanyāḥ śaṃ naḥ santu nūpyāḥ /  
-śaṃ naḥ samudryā āpaḥ śam u naḥ santu kūpyāḥ /  
+agnim upasamādhāya parisamuhya paristīrya paryukṣya dakṣiṇato 'gner brahmāṇam upaveśyottarata udapātraṃ śamīśamakavat // 4.2 //
+
+athainam abhimantrayate hiraṇyavarṇāḥ śucaya iti catasṛbhiḥ / yā oṣadhaya ityanuvākena / śaṃ no devīr abhiṣṭaya āpo bhavantu pītaye / śaṃ yor abhisravantu naḥ / priyāḥ śaṃ na āpo dhanvanyāḥ śaṃ naḥ santu nūpyāḥ / śaṃ naḥ samudryā āpaḥ śam u naḥ santu kūpyāḥ /
+
 śaṃ no mitraḥ śaṃ varuṇaḥ śaṃ no bhavatv aryamā /  
 śaṃ na indraś cāgniś ca śaṃ no viṣṇur urukramaḥ /  
 iti /  
-tāsām udakārthān kurvīta paryukṣaṇe 'bhyundane snāpane ca // VGrs_4.3
+tāsām udakārthān kurvīta paryukṣaṇe 'bhyundane snāpane ca // 4.3 //
 
-ājyaṃ saṃskṛtya brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvā agnā āyūṃṣi pavasa iti saptabhiḥ sapta hutvā // VGrs_4.4
+ājyaṃ saṃskṛtya brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvā agnā āyūṃṣi pavasa iti saptabhiḥ sapta hutvā // 4.4 //
 
 āyurdā deveti ca /  
 ye keśinaḥ prathame sattram āsata yebhir āvṛtaṃ yadidaṃ virājati /  
 tebhyo juhomy āyuṣe dīrghāyutvāya svastaye /  
-iti // VGrs_4.5
+iti // 4.5 //
 
-vyāhṛtibhiśca // VGrs_4.6
+vyāhṛtibhiśca // 4.6 //
 
-uktaḥ karmāntaḥ pūrveṇa // VGrs_4.7
+uktaḥ karmāntaḥ pūrveṇa // 4.7 //
 
-śītena vāya udakenedhi /  
+śītena vāya udakenedhi /
+
 uṣṇena vāya udakenedhīti taptā itarābhiḥ saṃsṛjya ārdradānava stha jīvadān avasthondatīriṣamāvadety apo 'bhimantrya dakṣiṇaṃ keśāntam abhyundyāt /  
 aditiḥ keśān vapatvāpa undantu jīvase /  
 dīrghāyutvāya svastaye /  
-iti // VGrs_4.8
+iti // 4.8 //
 
-dakṣiṇasmin keśānte darbham ūrdhvāgraṃ nidadhāti // VGrs_4.9
+dakṣiṇasmin keśānte darbham ūrdhvāgraṃ nidadhāti // 4.9 //
 
-oṣadhe trāyasvainam iti darbhamantardadhāti // VGrs_4.10
+oṣadhe trāyasvainam iti darbhamantardadhāti // 4.10 //
 
-svadhite mainaṃ hiṃsīr iti kṣureṇābhinidadhāti // VGrs_4.11
+svadhite mainaṃ hiṃsīr iti kṣureṇābhinidadhāti // 4.11 //
 
 yenāvapatsavitā kṣureṇa somasya rājño varuṇasya vidvān /  
 tena brahmāṇo vapatedam asyāyuṣmān ayaṃ jaradaṣṭir yathāsat /  
 ahamasau /  
-iti pravapati // VGrs_4.12
+iti pravapati // 4.12 //
 
-dakṣiṇato mātānyā vāvidhavānaḍuhena gomayenābhūmigatān keśān parigṛhṇīyāt // VGrs_4.13
+dakṣiṇato mātānyā vāvidhavānaḍuhena gomayenābhūmigatān keśān parigṛhṇīyāt // 4.13 //
 
 mā te keśān anugād varca etattathā dhātā dadhātu te /  
 tubhyamindro varuṇo bṛhaspatiḥ savitā varca ādadhuḥ /  
-iti prapatato 'numantrayate // VGrs_4.14
+iti prapatato 'numantrayate // 4.14 //
 
-tena dharmeṇa punar apo 'bhimantryāparaṃ keśāntam abhyundyād uttaraṃ ca // VGrs_4.15
+tena dharmeṇa punar apo 'bhimantryāparaṃ keśāntam abhyundyād uttaraṃ ca // 4.15 //
 
-anyau tu pravapanau yena pūṣā bṛhaspater agner indrasya cāyuṣe 'vapat /  
-tena te vapāmyāyuṣe dīrghāyutvāya svastaye /  
+anyau tu pravapanau yena pūṣā bṛhaspater agner indrasya cāyuṣe 'vapat / tena te vapāmyāyuṣe dīrghāyutvāya svastaye /
+
 iti paścāt /  
 yena bhūyaś caratyayaṃ jyok ca paśyasi sūryam /  
 tena te vapāmy āyuṣe dīrghāyutvāya suślokyāya suvarcase /  
-ityuttarataḥ // VGrs_4.16
+ityuttarataḥ // 4.16 //
 
 yat kṣureṇa parcayatā supeśasā vaptar vapasi keśān /  
 śundha śiro māsyāyuḥ pramoṣīḥ /  
-iti lohāyasaṃ kṣuraṃ keśavāpāya prayacchati // VGrs_4.17
+iti lohāyasaṃ kṣuraṃ keśavāpāya prayacchati // 4.17 //
 
-yathārthaṃ keśayatnān kurvanti dakṣiṇataḥ kapardā vasiṣṭhānām ubhayato 'tribhārgavakāśyapānāṃ pañcacūḍā āṅgirasaḥ śikhino 'nye // VGrs_4.18
+yathārthaṃ keśayatnān kurvanti dakṣiṇataḥ kapardā vasiṣṭhānām ubhayato 'tribhārgavakāśyapānāṃ pañcacūḍā āṅgirasaḥ śikhino 'nye // 4.18 //
 
-vājim eke maṅgalārtham // VGrs_4.19
+vājim eke maṅgalārtham // 4.19 //
 
 tryāyuṣaṃ kaśyapasya jamadagnes tryāyuṣam agastyasya tryāyuṣam /  
 yad devānāṃ tryāyuṣaṃ tan me astu śatāyuṣam /  
-iti śiraḥ saṃmṛśati // VGrs_4.20
+iti śiraḥ saṃmṛśati // 4.20 //
 
 parigṛhya gomayena keśān uttarapūrvasyāṃ gṛhasya mūṣyām antarā gehāt paladaṃ ca nidadhyāt /  
 arikte vā vapane /  
 uptvāya keśāntān varuṇāya rājño bṛhaspatiḥ savitā viṣṇurindraḥ /  
-tebhyo nidhānaṃ mahad anvavindann antarā dyāvāpṛthivī apa svaḥ // VGrs_4.21
+tebhyo nidhānaṃ mahad anvavindann antarā dyāvāpṛthivī apa svaḥ // 4.21 //
 
 iti /  
-kartre varaṃ dadāti // VGrs_4.22
+kartre varaṃ dadāti // 4.22 //
 
-pakṣmaguṇaṃ tilapiśitaṃ ca keśavāpāya prayacchati // VGrs_4.23
+pakṣmaguṇaṃ tilapiśitaṃ ca keśavāpāya prayacchati // 4.23 //
 
 saṃvatsaraṃ mātā nāmlāya dhārayet /  
 roṣāya nāśnīyāt /  
-lavaṇavarjaṃ tūṣṇīm // VGrs_4.24
+lavaṇavarjaṃ tūṣṇīm // 4.24 //
 
-kanyāyā āhutivarjam // VGrs_4.25
+kanyāyā āhutivarjam // 4.25 //
 
-viduṣo brāhmaṇān arthasiddhiṃ vācayet // VGrs_4.26
+viduṣo brāhmaṇān arthasiddhiṃ vācayet // 4.26 //
 
-evam uttareṣu // VGrs_4.27
+evam uttareṣu // 4.27 //
 
 Vārāhagṛhyasūtra, 5  
 garbhāṣṭameṣu brāhmaṇamupanayet /  
-ṣaṣṭhe saptame pañcame vā // VGrs_5.1
+ṣaṣṭhe saptame pañcame vā // 5.1 //
 
-tato garbhaikādaśeṣu kṣatriyaṃ garbhadvādaśeṣu vaiśyam // VGrs_5.2
+tato garbhaikādaśeṣu kṣatriyaṃ garbhadvādaśeṣu vaiśyam // 5.2 //
+
 prākṣoḍaśād varṣād brāhmaṇasyāpatitā sāvitrī dvāviṃśāt kṣatriyasya caturviṃśād vaiśyasya /  
 ata ūrdhvaṃ patitasāvitrikā bhavanti /  
-nainān yājayeyur nādhyāpayeyur na vivaheyur na vivāhayeyuḥ // VGrs_5.3
+nainān yājayeyur nādhyāpayeyur na vivaheyur na vivāhayeyuḥ // 5.3 //
 
-abhyantaraṃ jaṭākaraṇaṃ bahir upanayanam // VGrs_5.4
-ukto 'gnisaṃskāro brahmaṇaśca // VGrs_5.5
-kumāraṃ paryuptinaṃ snātam abhyaktaśirasam upasparśanakalpe nopaspṛṣṭam agnerdakṣiṇato 'vasthāpya dadhikrāvṇo akāriṣam iti dadhnaḥ kumāraṃ triḥ prāśayet // VGrs_5.6
-iyaṃ duruktāt paribādhamānā varṇaṃ pavitraṃ punatī na āgāt /  
-prāṇāpānābhyāṃ balam ābhajantī śivā devī subhagā mekhaleyam /  
+abhyantaraṃ jaṭākaraṇaṃ bahir upanayanam // 5.4 //
+
+ukto 'gnisaṃskāro brahmaṇaśca // 5.5 //
+
+kumāraṃ paryuptinaṃ snātam abhyaktaśirasam upasparśanakalpe nopaspṛṣṭam agnerdakṣiṇato 'vasthāpya dadhikrāvṇo akāriṣam iti dadhnaḥ kumāraṃ triḥ prāśayet // 5.6 //
+
+iyaṃ duruktāt paribādhamānā varṇaṃ pavitraṃ punatī na āgāt / prāṇāpānābhyāṃ balam ābhajantī śivā devī subhagā mekhaleyam /
+
 ṛtasya goptrī tapasas tarutrī ghnatī rakṣaḥ sahamānā arātīḥ /  
 sā mā samantam anuparyehi bhadre dhartāras te subhage mekhale mā riṣāma /  
 iti mauñjīṃ triguṇāṃ triḥ parivītāṃ mekhalām ābadhnīte /  
-maurvīṃ dhanurjyāṃ kṣatriyasya śāṇīṃ vaiśyasya // VGrs_5.7
+maurvīṃ dhanurjyāṃ kṣatriyasya śāṇīṃ vaiśyasya // 5.7 //
 
-upavītam asi yajñasya tvopavītenopavyayāmīti yajñopavītam // VGrs_5.8
+upavītam asi yajñasya tvopavītenopavyayāmīti yajñopavītam // 5.8 //
 
-yā akṛtan yā atanvan yā avāyan yā avāharan /  
-yāś cāgnā devīr antān abhito 'tanvata tāstvā devīr jarase saṃvyayantām /  
-āyuṣmān ayaṃ paridhatta vāsaḥ paridhatta varcaḥ /  
-śatāyuṣaṃ kṛṇuhi dīrghamāyuḥ /  
+yā akṛtan yā atanvan yā avāyan yā avāharan / yāś cāgnā devīr antān abhito 'tanvata tāstvā devīr jarase saṃvyayantām / āyuṣmān ayaṃ paridhatta vāsaḥ paridhatta varcaḥ / śatāyuṣaṃ kṛṇuhi dīrghamāyuḥ /
+
 śataṃ ca jīva śaradaḥ purūcīr vasūni cāyyo vibhajāya jīyān /  
 ity ahataṃ vāsa ācchādya mitrasya cakṣurdharaṇaṃ balīyastejo yaśasvi sthaviraṃ ca dhṛṣṇu /  
 anāhanasyaṃ vasanaṃ cariṣṇu parīdaṃ vājyaṃ vājinaṃ dadhe 'ham /  
-iti kṛṣṇājinaṃ ca // VGrs_5.9
+iti kṛṣṇājinaṃ ca // 5.9 //
 
-ājyaṃ saṃskṛtya brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvāṣṭau jaṭākaraṇīyān juhuyāt // VGrs_5.10
+ājyaṃ saṃskṛtya brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvāṣṭau jaṭākaraṇīyān juhuyāt // 5.10 //
 
-vyāhṛtibhiśca // VGrs_5.11
+vyāhṛtibhiśca // 5.11 //
 
-uktaḥ karmāntaḥ pūrveṇa // VGrs_5.12
+uktaḥ karmāntaḥ pūrveṇa // 5.12 //
 
-kālāya vāṃ gotrāya vāṃ jaitrāya vām audbhetrāya vām annādyāya vām avanenijed ity udakenāñjaliṃ pūrayitvā sukṛtāya vāmiti pāṇī prakṣālya idamahaṃ duryamanyā niṣplāvayāmīty ācamya niṣṭhīvati // VGrs_5.13
+kālāya vāṃ gotrāya vāṃ jaitrāya vām audbhetrāya vām annādyāya vām avanenijed ity udakenāñjaliṃ pūrayitvā sukṛtāya vāmiti pāṇī prakṣālya idamahaṃ duryamanyā niṣplāvayāmīty ācamya niṣṭhīvati // 5.13 //
 
-bhrātṛvyāṇāṃ sapatnānām ahaṃ bhūyāsam uttama iti dvitīyam // VGrs_5.14
+bhrātṛvyāṇāṃ sapatnānām ahaṃ bhūyāsam uttama iti dvitīyam // 5.14 //
 
 prātar jitaṃ bhagamugraṃ huvema vayaṃ putram aditeryo vidhartā /  
 ādhraś cidyaṃ mantamānasturaś cidrājā cidyaṃ bhagaṃ bhakṣīmahīty āha /  
-ity ādityam upatiṣṭheta // VGrs_5.15
+ity ādityam upatiṣṭheta // 5.15 //
 
-brahmacaryam upāgāmupa mā hvayasveti brūyāt // VGrs_5.16
+brahmacaryam upāgāmupa mā hvayasveti brūyāt // 5.16 //
 
-ehi brahmopehi brahma brahma tvā sa brahmasantam upanayāmy aham asāv iti // VGrs_5.17
+ehi brahmopehi brahma brahma tvā sa brahmasantam upanayāmy aham asāv iti // 5.17 //
 
-athāsyābhivādanīyaṃ nāma gṛhṇāti // VGrs_5.18
+athāsyābhivādanīyaṃ nāma gṛhṇāti // 5.18 //
 
-devasya te savituḥ prasave 'śvinorbāhubhyāṃ pūṣṇo hastābhyāṃ hastaṃ gṛhṇāmy aham asāv ity asya hastaṃ dakṣiṇena dakṣiṇam uttānam abhīvāṅguṣṭham abhīva lomāni gṛhṇīyāt // VGrs_5.19
+devasya te savituḥ prasave 'śvinorbāhubhyāṃ pūṣṇo hastābhyāṃ hastaṃ gṛhṇāmy aham asāv ity asya hastaṃ dakṣiṇena dakṣiṇam uttānam abhīvāṅguṣṭham abhīva lomāni gṛhṇīyāt // 5.19 //
 
 mām evānvetu te mano māmevāpi tvam anvihi /  
 agnau dhṛtamiva dīpyatāṃ hṛdayaṃ tava yan mayi /  
-ityenaṃ prekṣamāṇaṃ samīkṣate // VGrs_5.20
+ityenaṃ prekṣamāṇaṃ samīkṣate // 5.20 //
 
 pṛṣṭhato 'sya pāṇim anvavahṛtya hṛdayadeśam anvārabhya japet prāṇānāṃ granthir asi sa mā visrasad iti /  
-brahmaṇo granthirasīti nābhideśam // VGrs_5.21
+brahmaṇo granthirasīti nābhideśam // 5.21 //
 
 gaṇānāṃ tvā gaṇapatiṃ havāmahe kaviṃ kavīnām upamaśravastamam /  
 jyeṣṭharājaṃ brahmāṇaṃ brahmaṇaspata ā naḥ kṛṇvann ūtibhiḥ sīda sādanam /  
-iti pradakṣiṇamagniṃ pariṇayet // VGrs_5.22
+iti pradakṣiṇamagniṃ pariṇayet // 5.22 //
 
-paścādagner darbheṣūpaviśati dakṣiṇataśca brahmacārī // VGrs_5.23
+paścādagner darbheṣūpaviśati dakṣiṇataśca brahmacārī // 5.23 //
 
-adhīhi bho ity upaviśya japati // VGrs_5.24
+adhīhi bho ity upaviśya japati // 5.24 //
 
 prabhujya dakṣiṇaṃ jānuṃ pāṇī saṃdhāya darbhahastāv oṃ ity uktvā vyāhṛtīḥ sāvitrīṃ cānubrūyāt /  
-evaṃ kāṇḍānuvacaneṣu // VGrs_5.25
+evaṃ kāṇḍānuvacaneṣu // 5.25 //
 
 tatsaviturvareṇyam iti gāyatrīṃ brāhmaṇāya /  
 ā devo yātu savitā suratna iti triṣṭubhaṃ kṣatriyāya /  
 yuñjate mana iti jagatīṃ vaiśyāya /  
-paccho 'rdharcaśaḥ sarvām antataḥ // VGrs_5.26
+paccho 'rdharcaśaḥ sarvām antataḥ // 5.26 //
 
 pālāśaṃ daṇḍaṃ brāhmaṇāya prayacchati naiyagrodhaṃ kṣatriyāyāśvatthaṃ vaiśyāya /  
 suśravaḥ suśravasaṃ māṃ kuru /  
 yathā tvaṃ suśravaḥ suśravā asy evam ahaṃ suśravaḥ suśravā bhūyāsam /  
-yathā tvaṃ devānāṃ vedasya nidhigopo 'syevamahaṃ manuṣyāṇāṃ brahmaṇo nidhigopo bhūyāsamiti pratigṛhṇāti // VGrs_5.27
+yathā tvaṃ devānāṃ vedasya nidhigopo 'syevamahaṃ manuṣyāṇāṃ brahmaṇo nidhigopo bhūyāsamiti pratigṛhṇāti // 5.27 //
 
-ūrdhvakapālo brāhmaṇasya kamaṇḍaluḥ parimaṇḍalaḥ kṣatriyasya nicalkalo vaiśyasya /  
-imā āpaḥ prabharāmy ayakṣmā yakṣmacātanīḥ /  
+ūrdhvakapālo brāhmaṇasya kamaṇḍaluḥ parimaṇḍalaḥ kṣatriyasya nicalkalo vaiśyasya / imā āpaḥ prabharāmy ayakṣmā yakṣmacātanīḥ /
+
 ṛtenāpaḥ prabharāmy amṛtena sahāyuṣā /  
 iti pratigṛhṇāmīti pratigṛhya bhaikṣyacaryaṃ caret bhavati bhikṣāṃ dehīti brāhmaṇaḥ bhavati madhyāṃ kṣatriyaḥ bhavaty antyāṃ vaiśyaḥ /  
 catasraḥ ṣaḍaṣṭau vāvidhavā apratyākhyāyinyaḥ /  
-mātaraṃ prathamameke // VGrs_5.28
+mātaraṃ prathamameke // 5.28 //
 
-gurave nivedya // VGrs_5.29
+gurave nivedya // 5.29 //
 
-vāgyataḥ prāg grāmāt saṃdhyām āset /  
-tiṣṭhanpūrvām /  
+vāgyataḥ prāg grāmāt saṃdhyām āset / tiṣṭhanpūrvām /
+
 sāvitrīṃ trir adhītya adhvanām adhvapate svastyasyādhvanaḥ pāramaśīya /  
 yā medhā apsaraḥsu gandharveṣu ca yanmanaḥ /  
 yā medhā daivī mānuṣī sā mām āviśatām iha /  
-iti // VGrs_5.30
+iti // 5.30 //
 
 pratyetyāgniṃ paricaret /  
 imaṃ stomamarhata iti parisamūhet /  
 edho 'sy edhiṣīmahīti samidham ādadhāti /  
-samid asi samedhiṣīmahīti dvitīyām // VGrs_5.31
+samid asi samedhiṣīmahīti dvitīyām // 5.31 //
 
-apo 'dyānvacāriṣam ityupatiṣṭhate // VGrs_5.32
+apo 'dyānvacāriṣam ityupatiṣṭhate // 5.32 //
 
-taṃ mā saṃsṛja varcaseti mukhaṃ parimṛjīta // VGrs_5.33
+taṃ mā saṃsṛja varcaseti mukhaṃ parimṛjīta // 5.33 //
 
-yadagne tapasā tapo brahmacaryam upemasi /  
-priyāḥ śrutasya bhūyasmāyuṣmantaḥ sumedhasaḥ /  
+yadagne tapasā tapo brahmacaryam upemasi / priyāḥ śrutasya bhūyasmāyuṣmantaḥ sumedhasaḥ /
+
 agne samidham ahāriṣaṃ bṛhate jātavedase /  
 sa me śraddhāṃ ca medhāṃ ca jātavedāḥ prayacchatu /  
 svāhā /  
-iti samidham ādadhāti // VGrs_5.34
+iti samidham ādadhāti // 5.34 //
 
-tejasā mā samaṅgdhi varcasā mā samaṅgdhi brahmavarcasena mā samaṅgdhīti mukhaṃ parimṛjīta // VGrs_5.35
+tejasā mā samaṅgdhi varcasā mā samaṅgdhi brahmavarcasena mā samaṅgdhīti mukhaṃ parimṛjīta // 5.35 //
 
-āyurdhā agne 'sīti yathārūpaṃ gātrāṇi saṃmṛśati // VGrs_5.36
+āyurdhā agne 'sīti yathārūpaṃ gātrāṇi saṃmṛśati // 5.36 //
 
-iha dhṛtiriti paryāyair aṃsaṃ grīvāścārcirālabhya rucaṃ no dhehīti lalāṭam abhimṛśet // VGrs_5.37
+iha dhṛtiriti paryāyair aṃsaṃ grīvāścārcirālabhya rucaṃ no dhehīti lalāṭam abhimṛśet // 5.37 //
 
-ādyantayoḥ paryukṣaṇam // VGrs_5.38
+ādyantayoḥ paryukṣaṇam // 5.38 //
 
-gurave brahmaṇe ca varam uttarāsaṅgaṃ ca dadāti // VGrs_5.39
+gurave brahmaṇe ca varam uttarāsaṅgaṃ ca dadāti // 5.39 //
 
-dvādaśarātram akṣāralavaṇam āśet // VGrs_5.40
+dvādaśarātram akṣāralavaṇam āśet // 5.40 //
 
-akṣārameke // VGrs_5.41
+akṣārameke // 5.41 //
 
-vyuṣṭe dvādaśarātre ṣaḍrātre vā grāmāt prācīṃ vodīcīṃ vā diśam upaniṣkramya paścāt palāśasya yajñīyasya vā vṛkṣasya sāvitreṇa sthālīpākeneṣṭvā jayaprabhṛtibhiścājyasya purastāt sviṣṭakṛto mekhalāṃ daṇḍaṃ cāpsu prāsyet // VGrs_5.42
+vyuṣṭe dvādaśarātre ṣaḍrātre vā grāmāt prācīṃ vodīcīṃ vā diśam upaniṣkramya paścāt palāśasya yajñīyasya vā vṛkṣasya sāvitreṇa sthālīpākeneṣṭvā jayaprabhṛtibhiścājyasya purastāt sviṣṭakṛto mekhalāṃ daṇḍaṃ cāpsu prāsyet // 5.42 //
 
-tatraiva haviḥśeṣaṃ bhuñjīteti śrutiḥ // VGrs_5.43
+tatraiva haviḥśeṣaṃ bhuñjīteti śrutiḥ // 5.43 //
 
 Vārāhagṛhyasūtra, 6
 
-upanayanaprabhṛti vratacārī syāt // VGrs_6.1
+upanayanaprabhṛti vratacārī syāt // 6.1 //
 
-upanayanena vratādeśā vyākhyātāḥ // VGrs_6.2
+upanayanena vratādeśā vyākhyātāḥ // 6.2 //
 
-mārgavāsāḥ saṃhatakeśaḥ bhaikṣācaryavṛttiḥ saśalkadaṇḍaḥ saptamauñjīṃ mekhalāṃ dhārayed ācāryasyāpratikūlaḥ sarvakārī // VGrs_6.3
+mārgavāsāḥ saṃhatakeśaḥ bhaikṣācaryavṛttiḥ saśalkadaṇḍaḥ saptamauñjīṃ mekhalāṃ dhārayed ācāryasyāpratikūlaḥ sarvakārī // 6.3 //
 
 yadenam upeyāt tad asmai dadyāt /  
-bahūnāṃ yena saṃyuktaḥ // VGrs_6.4
+bahūnāṃ yena saṃyuktaḥ // 6.4 //
 
-nāsya śayyāmāviśet // VGrs_6.5
+nāsya śayyāmāviśet // 6.5 //
 
-na rathamārohet // VGrs_6.6
+na rathamārohet // 6.6 //
 
-na saṃvaset // VGrs_6.7
+na saṃvaset // 6.7 //
 
-na vihārārtho jalpet // VGrs_6.8
+na vihārārtho jalpet // 6.8 //
 
-na rucyarthaḥ kaṃcanaṃ dhārayet // VGrs_6.9
+na rucyarthaḥ kaṃcanaṃ dhārayet // 6.9 //
 
-sarvāṇi sāṃsparśakāni strībhyo varjayet // VGrs_6.10
+sarvāṇi sāṃsparśakāni strībhyo varjayet // 6.10 //
 
-na snāyād daṇḍavat // VGrs_6.11
+na snāyād daṇḍavat // 6.11 //
 
-nodakamabhyupeyāt // VGrs_6.12
+nodakamabhyupeyāt // 6.12 //
 
-na divā svapet // VGrs_6.13
+na divā svapet // 6.13 //
 
-traividyakaṃ brahmacaryaṃ caret // VGrs_6.14
+traividyakaṃ brahmacaryaṃ caret // 6.14 //
 
-indriyasaṃyataḥ sāyaṃ prātar bhaikṣyavṛttiḥ // VGrs_6.15
+indriyasaṃyataḥ sāyaṃ prātar bhaikṣyavṛttiḥ // 6.15 //
 
-sāyaṃ prātar agniṃ paricaret // VGrs_6.16
+sāyaṃ prātar agniṃ paricaret // 6.16 //
 
-adhaḥśāyī ācāryādhīnavṛttiḥ tannisargād aśanam ayācitaṃ lavaṇam // VGrs_6.17
+adhaḥśāyī ācāryādhīnavṛttiḥ tannisargād aśanam ayācitaṃ lavaṇam // 6.17 //
 
-vāgyato 'śnīyāt // VGrs_6.18
+vāgyato 'śnīyāt // 6.18 //
 
-madhumāṃse varjayet // VGrs_6.19
+madhumāṃse varjayet // 6.19 //
 
-acchannavastrāṃ vivṛtāṃ striyaṃ na paśyet // VGrs_6.20
+acchannavastrāṃ vivṛtāṃ striyaṃ na paśyet // 6.20 //
 
-yaupyasya vṛkṣasya daṇḍī syāt // VGrs_6.21
+yaupyasya vṛkṣasya daṇḍī syāt // 6.21 //
 
-nānena praharedgave na brāhmaṇāya // VGrs_6.22
+nānena praharedgave na brāhmaṇāya // 6.22 //
 
-na nṛtyagīte gacchet // VGrs_6.23
+na nṛtyagīte gacchet // 6.23 //
 
-na caine kuryāt // VGrs_6.24
+na caine kuryāt // 6.24 //
 
-nāvalikhet // VGrs_6.25
+nāvalikhet // 6.25 //
 
-śikhājaṭaḥ sarvajaṭo vā syāt // VGrs_6.26
+śikhājaṭaḥ sarvajaṭo vā syāt // 6.26 //
 
-śāṇīkṣaumājinavāsāḥ // VGrs_6.27
+śāṇīkṣaumājinavāsāḥ // 6.27 //
 
-raktaṃ vasanakambalam aiṇeyaṃ brāhmaṇasya rauravaṃ kṣatriyasya ājaṃ vaiśyasya // VGrs_6.28
+raktaṃ vasanakambalam aiṇeyaṃ brāhmaṇasya rauravaṃ kṣatriyasya ājaṃ vaiśyasya // 6.28 //
 
 etena dharmeṇa dvādaśavarṣāṇy ekavede brahmacaryaṃ caret /  
 caturviṃśati dvayoḥ ṣaṭtriṃśati trayāṇām aṣṭācatvāriṃśati sarveṣām /  
-yāvad grahaṇaṃ vā // VGrs_6.29
+yāvad grahaṇaṃ vā // 6.29 //
 
-malajñurabalaḥ kṛśaḥ snātvā sa sarvaṃ labhate yat kiṃcin manasepsitamiti // VGrs_6.30
+malajñurabalaḥ kṛśaḥ snātvā sa sarvaṃ labhate yat kiṃcin manasepsitamiti // 6.30 //
 
-etena dharmeṇa sādhv adhīte // VGrs_6.31
+etena dharmeṇa sādhv adhīte // 6.31 //
 
-mantrabrāhmaṇānyadhītya kalpaṃ mīmāṃsāṃ ca yājñiko 'dhītya vaktraṃ padaṃ smṛtiṃ caicchikaḥ // VGrs_6.32
+mantrabrāhmaṇānyadhītya kalpaṃ mīmāṃsāṃ ca yājñiko 'dhītya vaktraṃ padaṃ smṛtiṃ caicchikaḥ // 6.32 //
 
-tau snātakau // VGrs_6.33
+tau snātakau // 6.33 //
 
 śrotriyo 'nyo vedapāṭhī /  
-na tasya snānam // VGrs_6.34
+na tasya snānam // 6.34 //
 
 upaviśyācamanaṃ vidhīyate /  
-antarjānu bāhū kṛtvā trir ācāmet // VGrs_6.35
+antarjānu bāhū kṛtvā trir ācāmet // 6.35 //
 
 dviḥ parimṛjet /  
-khāni copaspṛśecchīrṣaṇyāni // VGrs_6.36
+khāni copaspṛśecchīrṣaṇyāni // 6.36 //
 
 Vārāhagṛhyasūtra, 7
 
-atha cāturhotṛkī dīkṣā saṃvatsaram // VGrs_7.1
+atha cāturhotṛkī dīkṣā saṃvatsaram // 7.1 //
 
 āghārāv āghāryājyabhāgau hutvā caturhot n svakarmaṇo juhuyāt /  
-saha pañcahotrā ṣaḍḍhotrā ca saptahotāram antataḥ // VGrs_7.2
+saha pañcahotrā ṣaḍḍhotrā ca saptahotāram antataḥ // 7.2 //
 
-hutvā vrataṃ pradāyādito dvāv anuvākāv anuvācayet // VGrs_7.3
+hutvā vrataṃ pradāyādito dvāv anuvākāv anuvācayet // 7.3 //
 
-athāgnivratāśvamedhikī dīkṣā saṃvatsaraṃ dvādaśarātraṃ vā // VGrs_7.4
+athāgnivratāśvamedhikī dīkṣā saṃvatsaraṃ dvādaśarātraṃ vā // 7.4 //
 
-ākūtamagnimiti ṣaḍḍhutvā vrataṃ pradāyādito 'ṣṭāv anuvākān anuvācayet // VGrs_7.5
+ākūtamagnimiti ṣaḍḍhutvā vrataṃ pradāyādito 'ṣṭāv anuvākān anuvācayet // 7.5 //
 
-triṣavaṇam udakam āharet trīṃs trīn kumbhān // VGrs_7.6
+triṣavaṇam udakam āharet trīṃs trīn kumbhān // 7.6 //
 
-trīṃśca samitpulān // VGrs_7.7
+trīṃśca samitpulān // 7.7 //
 
-bhasmani śayīta karīṣe sikatāsu bhūmau vā // VGrs_7.8
+bhasmani śayīta karīṣe sikatāsu bhūmau vā // 7.8 //
 
-nodakam abhyupeyāt // VGrs_7.9
+nodakam abhyupeyāt // 7.9 //
 
-saṃvatsare samāpte ghṛtavatāpūpenāgnim iṣṭvā vātsapraṃ vācayet // VGrs_7.10
+saṃvatsare samāpte ghṛtavatāpūpenāgnim iṣṭvā vātsapraṃ vācayet // 7.10 //
 
-smārtena yāvad adhyayanaṃ kāṇḍavrataviśeṣā homārthaś cādyantayor juhuyāt // VGrs_7.11
+smārtena yāvad adhyayanaṃ kāṇḍavrataviśeṣā homārthaś cādyantayor juhuyāt // 7.11 //
 
 athainaṃ paridadīta agnaye tvā paridadāni /  
 vāyave tvā paridadāni /  
 sūryāya tvā paridadāni /  
-prajāpataye tvā paridadānīti // VGrs_7.12
+prajāpataye tvā paridadānīti // 7.12 //
 
-etenaivāśvamedho vyākhyātaḥ // VGrs_7.13
+etenaivāśvamedho vyākhyātaḥ // 7.13 //
 
-navamenānuvākena hutvā daśamenopatiṣṭheta // VGrs_7.14
+navamenānuvākena hutvā daśamenopatiṣṭheta // 7.14 //
 
-aśvāya ghāsamudakasthānam udakaṃ cābhyupeyāt // VGrs_7.15
+aśvāya ghāsamudakasthānam udakaṃ cābhyupeyāt // 7.15 //
 
-etābhyām evamantrābhyāṃ traividyakaṃ vratamupeyāt // VGrs_7.16
+etābhyām evamantrābhyāṃ traividyakaṃ vratamupeyāt // 7.16 //
 
-rahasyamadhyeṣyatā pravargyaḥ // VGrs_7.17
+rahasyamadhyeṣyatā pravargyaḥ // 7.17 //
 
-tasya rahasye vratopāyanaṃ saminmantraśca // VGrs_7.18
+tasya rahasye vratopāyanaṃ saminmantraśca // 7.18 //
 
-tiṣṭhed ahani rātrāv āsīta vāgyataḥ // VGrs_7.19
+tiṣṭhed ahani rātrāv āsīta vāgyataḥ // 7.19 //
 
-parvasu caivaṃ syāt // VGrs_7.20
+parvasu caivaṃ syāt // 7.20 //
 
-sarvajaṭaśca syāt // VGrs_7.21
+sarvajaṭaśca syāt // 7.21 //
 
-saṃvatsarāvaraḥ pravargyo bhavati // VGrs_7.22
+saṃvatsarāvaraḥ pravargyo bhavati // 7.22 //
 
 Vārāhagṛhyasūtra, 8  
 varṣāsu śravaṇenādhyāyān upākaroti /  
 hastena vā /  
-prauṣṭhapadīm ityeke // VGrs_8.1
+prauṣṭhapadīm ityeke // 8.1 //
 
-atha juhoti /  
-apvā nāmāsi tasyāste joṣṭrīṃ gameyam /  
+atha juhoti / apvā nāmāsi tasyāste joṣṭrīṃ gameyam / aham iddhi pituḥ pari medhā amṛtasya jagrabha / ahaṃ sūrya ivājani / svāhā / apvo nāmāsi tasya te joṣṭraṃ gameyam /
+
 aham iddhi pituḥ pari medhā amṛtasya jagrabha /  
 ahaṃ sūrya ivājani /  
 svāhā /  
-apvo nāmāsi tasya te joṣṭraṃ gameyam /  
-aham iddhi pituḥ pari medhā amṛtasya jagrabha /  
-ahaṃ sūrya ivājani /  
-svāhā /  
-iti // VGrs_8.2
+iti // 8.2 //
 
-yuktirnāmāsi /  
-yogo nāmāsi /  
-matir nāmāsi /  
+yuktirnāmāsi / yogo nāmāsi / matir nāmāsi /
+
 sumatirnāmāsi /  
 sarasvatī nāmāsi /  
 sarasvān nāmāsi /  
-tasyāste tasya te ity anuṣajet // VGrs_8.3
+tasyāste tasya te ity anuṣajet // 8.3 //
 
-yuje svāhā /  
-prayuje svāhā /  
-saṃyuje svāhā /  
-udyuje svāhā /  
+yuje svāhā / prayuje svāhā / saṃyuje svāhā / udyuje svāhā /
+
 udyujyamānāya svāheti jayaprabhṛtibhiś cājyasya purastāt sviṣṭakṛto 'ntevāsināṃ yogam icchann atha japati ṛtaṃ vadiṣyāmi satyaṃ vadiṣyāmi brahma vadiṣyāmi tan mām avatu tadvaktāram avatv avatu māmavatu vaktāram /  
 vāṅ me manasi pratiṣṭhitā mano me vāci pratiṣṭhitam āvir āyur mayi dhehi /  
 vedasya vāṇī stha /  
-upatiṣṭhantu chandāṃsy upākurmahe 'dhyāyān // VGrs_8.4
+upatiṣṭhantu chandāṃsy upākurmahe 'dhyāyān // 8.4 //
 
 oṃ bhūr bhuvaḥ svariti darbhapāṇis triḥ sāvitrīm adhītyāditaś ca trīn anuvākāṃs tathāṅgānām ekaikam /  
-ko vo yunaktīti ca // VGrs_8.5
+ko vo yunaktīti ca // 8.5 //
 
 tasyānadhyāyāḥ /  
-sataḥ valīkakṣāraprabhṛti varṣaṃ na vidyotamāne na stanayatīti śrutiḥ ākālikaṃ devatu mūlaṃ vidyuddhanvolkātyakṣarāḥ śabdāḥ ācāreṇānye // VGrs_8.6
+sataḥ valīkakṣāraprabhṛti varṣaṃ na vidyotamāne na stanayatīti śrutiḥ ākālikaṃ devatu mūlaṃ vidyuddhanvolkātyakṣarāḥ śabdāḥ ācāreṇānye // 8.6 //
 
 ardhapañcamān māsān adhītya pañcārdhaṣaṣṭhān vā dīkṣaṇāyanaṃ vādhītyāthotsṛjanty etena dharmeṇa ṛtam avādiṣaṃ satyam avādiṣaṃ brahmāvādiṣaṃ tan mām āvīt tadvaktāram āvīd āvīn mām āvīd vaktāram /  
 vāṅ me manasi pratiṣṭhitā mano me vāci pratiṣṭhitam āvir āyur mayi dhehi /  
 vedasya vāṇī stha /  
-pratiśvasantu chandāṃsy utsṛjāmahe 'dhyāyān // VGrs_8.7
+pratiśvasantu chandāṃsy utsṛjāmahe 'dhyāyān // 8.7 //
 
-oṃ bhūr bhuvaḥ svar ity antam adhītya ko vo vimuñcatīti ca // VGrs_8.8
+oṃ bhūr bhuvaḥ svar ity antam adhītya ko vo vimuñcatīti ca // 8.8 //
 
 pakṣiṇīṃ rātrīṃ nādhīyīta /  
-ubhayataḥ pakṣāṃ vā // VGrs_8.9
+ubhayataḥ pakṣāṃ vā // 8.9 //
 
-nāta ūrdhvamabhreṣu // VGrs_8.10
+nāta ūrdhvamabhreṣu // 8.10 //
 
-ākālikavidyutstanayitnuvarṣaṃ varṣaṃ ca // VGrs_8.11
+ākālikavidyutstanayitnuvarṣaṃ varṣaṃ ca // 8.11 //
 
 athopaniṣadarhāḥ /  
-brahmacārī sucaritī medhāvī karmakṛd dhanadaḥ priyaḥ vidyayā vā vidyām anvicchan // VGrs_8.12
+brahmacārī sucaritī medhāvī karmakṛd dhanadaḥ priyaḥ vidyayā vā vidyām anvicchan // 8.12 //
 
-tāni tīrthāni brahmaṇaḥ // VGrs_8.13
+tāni tīrthāni brahmaṇaḥ // 8.13 //
 
 Vārāhagṛhyasūtra, 9  
 ṣoḍaśavarṣasya godānam /  
 agniṃ vādhyeṣyamāṇasya /  
-agnigodāno maitrāyaṇiḥ // VGrs_9.1
+agnigodāno maitrāyaṇiḥ // 9.1 //
 
-jaṭākaraṇenokto mantravidhiḥ // VGrs_9.2
+jaṭākaraṇenokto mantravidhiḥ // 9.2 //
+
 upastha upakakṣayoś cādhiko mantraprayogaḥ /  
 yat kṣureṇa parcayatā supeśasā vaptar vapasi keśaśmaśrūn /  
 śundha śiro mukhaṃ māsyāyuḥ pramoṣīḥ /  
-iti // VGrs_9.3
+iti // 9.3 //
 
-bhūmau keśān nikhanet // VGrs_9.4
-ante gāṃ dadyāt // VGrs_9.5
-vede guruṇānujñātaḥ snāyāt // VGrs_9.6
-chandasy arthān buddhvā snāsyan gāṃ kārayet // VGrs_9.7
-ācāryamarhayet // VGrs_9.8
-āpo hi ṣṭheti tisṛbhiḥ hiraṇyavarṇāḥ śucaya iti catasṛbhiḥ snātvāhate vāsasī paridadhīta vasvasi vasumantaṃ māṃ kuru sauvarcasāya vāṃ tejase brahmavarcasāya paridadhānīti // VGrs_9.9
-viśvajanasya chāyāsīti chattraṃ dhārayate // VGrs_9.10
+bhūmau keśān nikhanet // 9.4 //
+
+ante gāṃ dadyāt // 9.5 //
+
+vede guruṇānujñātaḥ snāyāt // 9.6 //
+
+chandasy arthān buddhvā snāsyan gāṃ kārayet // 9.7 //
+
+ācāryamarhayet // 9.8 //
+
+āpo hi ṣṭheti tisṛbhiḥ hiraṇyavarṇāḥ śucaya iti catasṛbhiḥ snātvāhate vāsasī paridadhīta vasvasi vasumantaṃ māṃ kuru sauvarcasāya vāṃ tejase brahmavarcasāya paridadhānīti // 9.9 //
+
+viśvajanasya chāyāsīti chattraṃ dhārayate // 9.10 //
+
 mālāmābadhnīte yām aśvinau dhārayetāṃ bṛhatīṃ puṣkarasrajam /  
 tāṃ viśvair devair anumatāṃ mālāmāropayāmi /  
-iti // VGrs_9.11
+iti // 9.11 //
 
-tejo 'sīti hiraṇyaṃ bibhṛyāt // VGrs_9.12
-pratiṣṭhe stho devate mā mā saṃtāptam ityupānahau // VGrs_9.13
-viṣṭambho 'sīti dhārayedvaiṇavīṃ yaṣṭim // VGrs_9.14
-sodakaṃ ca kamaṇḍalum // VGrs_9.15
-nityavratāny āhur ācāryāḥ // VGrs_9.16
+tejo 'sīti hiraṇyaṃ bibhṛyāt // 9.12 //
+
+pratiṣṭhe stho devate mā mā saṃtāptam ityupānahau // 9.13 //
+
+viṣṭambho 'sīti dhārayedvaiṇavīṃ yaṣṭim // 9.14 //
+
+sodakaṃ ca kamaṇḍalum // 9.15 //
+
+nityavratāny āhur ācāryāḥ // 9.16 //
+
 dvivastro 'ta ūrdhvam /  
-śobhanaṃ vāso bhartavyamiti śrutiḥ // VGrs_9.17
+śobhanaṃ vāso bhartavyamiti śrutiḥ // 9.17 //
 
-āmantrya gurūn gurvadhīnāṃśca svān gṛhānvrajet // VGrs_9.18
+āmantrya gurūn gurvadhīnāṃśca svān gṛhānvrajet // 9.18 //
+
 pratiṣiddham aparayā dvārā niḥsaraṇaṃ malavadvāsasā saha sambhāṣā rajasvadvāsasā saha śayyā gor guror duruktavacanam asthāne śayanaṃ sthānaṃ smayanaṃ yānaṃ gānaṃ smaraṇamiti /  
-tāni varjayet // VGrs_9.19
+tāni varjayet // 9.19 //
 
 yājanaṃ vṛttiḥ /  
 uñchaṃ śilamayācitapratigrahaḥ sādhubhyo vā yācitam /  
-asaṃsidhyamānāyāṃ vā vaiśyavṛttiḥ // VGrs_9.20
+asaṃsidhyamānāyāṃ vā vaiśyavṛttiḥ // 9.20 //
 
-svādhyāyavirodhino 'rthān utsṛjet // VGrs_9.21
+svādhyāyavirodhino 'rthān utsṛjet // 9.21 //
+
 Vārāhagṛhyasūtra, 10
 
-vinītakrodhaḥ saharṣaḥ saharṣīṃ bhāryāṃ vindetānanyapūrvāṃ yavīyasīm // VGrs_10.1
+vinītakrodhaḥ saharṣaḥ saharṣīṃ bhāryāṃ vindetānanyapūrvāṃ yavīyasīm // 10.1 //
 
 asamānapravarair vivāhaḥ /  
-ūrdhvaṃ saptamāt pitṛbandhubhyaḥ pañcamān mātṛbandhubhyo bījinaśca // VGrs_10.2
+ūrdhvaṃ saptamāt pitṛbandhubhyaḥ pañcamān mātṛbandhubhyo bījinaśca // 10.2 //
 
-kṛttikāsvātipūrvair iti varayet // VGrs_10.3
+kṛttikāsvātipūrvair iti varayet // 10.3 //
 
-mṛgaśiraḥśraviṣṭhottarāṇīty upayamet // VGrs_10.4
+mṛgaśiraḥśraviṣṭhottarāṇīty upayamet // 10.4 //
 
-pañca vivāhakārakāṇi bhavanti vittaṃ rūpaṃ vidyā prajñā bāndhavamiti // VGrs_10.5
+pañca vivāhakārakāṇi bhavanti vittaṃ rūpaṃ vidyā prajñā bāndhavamiti // 10.5 //
 
 ekālābhe vittaṃ visṛjet /  
 dvitīyālābhe rūpam /  
 tṛtīyālābhe vidyām /  
-prajñāyāṃ tu bāndhave ca vivadante // VGrs_10.6
+prajñāyāṃ tu bāndhave ca vivadante // 10.6 //
 
 anṛkṣarā ṛjavaḥ santu panthā yebhiḥ sakhāyo yantu no vareyam /  
 samaryamā saṃ bhago no 'nunīyāt saṃ jāspatyaṃ suyamamastu devāḥ /  
-iti varakān vrajato 'numantrayate // VGrs_10.7
+iti varakān vrajato 'numantrayate // 10.7 //
 
-bandhumatīṃ kanyām aspṛṣṭamaithunām upayacchetānagnikāṃ śreṣṭhām // VGrs_10.8
+bandhumatīṃ kanyām aspṛṣṭamaithunām upayacchetānagnikāṃ śreṣṭhām // 10.8 //
 
 vijñānamasyai kuryāt /  
-caturo loṣṭān āharet sītāloṣṭaṃ vediloṣṭaṃ gomayaloṣṭaṃ śmaśānaloṣṭaṃ ca // VGrs_10.9
+caturo loṣṭān āharet sītāloṣṭaṃ vediloṣṭaṃ gomayaloṣṭaṃ śmaśānaloṣṭaṃ ca // 10.9 //
 
 teṣāmekaṃ gṛhṇīṣveti brūyāt /  
-śmaśānaloṣṭaṃ ced gṛhṇīyān nopayaccheta // VGrs_10.10
+śmaśānaloṣṭaṃ ced gṛhṇīyān nopayaccheta // 10.10 //
 
-asaṃspṛṣṭāṃ dharmeṇopayaccheta brāhmeṇa śaulkena vā // VGrs_10.11
+asaṃspṛṣṭāṃ dharmeṇopayaccheta brāhmeṇa śaulkena vā // 10.11 //
 
-śatamitirathaṃ dadyād gomithunaṃ vā // VGrs_10.12
+śatamitirathaṃ dadyād gomithunaṃ vā // 10.12 //
 
 ubhayāṃs tejanīṣv āsej janyān kaumārikāṃś ca /  
-pūrve janyāḥ syur apare kaumārikāḥ // VGrs_10.13
+pūrve janyāḥ syur apare kaumārikāḥ // 10.13 //
 
-caturo gomayapiṇḍān kṛtvā dvāv anyebhyas tathānyebhya iti prayacchet // VGrs_10.14
+caturo gomayapiṇḍān kṛtvā dvāv anyebhyas tathānyebhya iti prayacchet // 10.14 //
 
 dhanaṃ na iti brūyuḥ /  
-putrapaśavo na iti janyāḥ // VGrs_10.15
+putrapaśavo na iti janyāḥ // 10.15 //
 
 dadāni /  
-pratigṛhṇānīti trir brahmadeyām // VGrs_10.16
+pratigṛhṇānīti trir brahmadeyām // 10.16 //
 
-kṛtenāṃsena visaṃkaseyuḥ // VGrs_10.17
+kṛtenāṃsena visaṃkaseyuḥ // 10.17 //
 
-trir ānandaṃ māgadho hvayet // VGrs_10.18
+trir ānandaṃ māgadho hvayet // 10.18 //
 
 Vārāhagṛhyasūtra, 11
 
-ṣaḍarghyārhā bhavanti ṛtvigācāryo vivāhyo rājā snātakaḥ priyaśceti // VGrs_11.1
+ṣaḍarghyārhā bhavanti ṛtvigācāryo vivāhyo rājā snātakaḥ priyaśceti // 11.1 //
 
 aprākaraṇikānnā parisaṃvatsarād arhayanti /  
-anyatra yājyāt karmaṇo vivāhāc ca // VGrs_11.2
+anyatra yājyāt karmaṇo vivāhāc ca // 11.2 //
 
-na jīvapitṛko 'rghyaṃ pratigṛhṇīyāt // VGrs_11.3
+na jīvapitṛko 'rghyaṃ pratigṛhṇīyāt // 11.3 //
 
-athainam arhayanti // VGrs_11.4
+athainam arhayanti // 11.4 //
 
-kāṃsye camase vā dadhani madhvāsicya varṣīyasāpidhāya virājo doho 'si virājo doho 'si virājo doham aśīya mayi dohaḥ padyāyai virāja iti madhuparkarmāhiyamāṇaṃ pratīkṣate // VGrs_11.5
+kāṃsye camase vā dadhani madhvāsicya varṣīyasāpidhāya virājo doho 'si virājo doho 'si virājo doham aśīya mayi dohaḥ padyāyai virāja iti madhuparkarmāhiyamāṇaṃ pratīkṣate // 11.5 //
 
-sāvitreṇa viṣṭarau pratigṛhya rāṣṭrabhṛd asīty āsaṃdyām udagagram āstṛṇāti // VGrs_11.6
+sāvitreṇa viṣṭarau pratigṛhya rāṣṭrabhṛd asīty āsaṃdyām udagagram āstṛṇāti // 11.6 //
 
 ahaṃ varṣma sadṛśānām udyatānām iva sūryaḥ /  
 idam ahaṃ tam adharaṃ karomi yo mā kaścābhidāsati /  
-ity ekasminn upaviśati // VGrs_11.7
+ity ekasminn upaviśati // 11.7 //
 
-mā tvadyoṣam ity anyataram adhastāt pādayor upakarṣati // VGrs_11.8
+mā tvadyoṣam ity anyataram adhastāt pādayor upakarṣati // 11.8 //
 
-viṣṭara āsīnāyaikaikaṃ triḥ prāha // VGrs_11.9
+viṣṭara āsīnāyaikaikaṃ triḥ prāha // 11.9 //
 
 naiva bho ityāha /  
-na mā riṣāmeti // VGrs_11.10
+na mā riṣāmeti // 11.10 //
 
-ācamanīyāḥ prathamāḥ pratipadyante // VGrs_11.11
+ācamanīyāḥ prathamāḥ pratipadyante // 11.11 //
 
-amṛtopastaraṇam asīty ācāmati // VGrs_11.12
+amṛtopastaraṇam asīty ācāmati // 11.12 //
 
-padyena pādau prakṣālayati // VGrs_11.13
+padyena pādau prakṣālayati // 11.13 //
 
-spṛśaty argham // VGrs_11.14
+spṛśaty argham // 11.14 //
 
-tataḥ praṇayati // VGrs_11.15
+tataḥ praṇayati // 11.15 //
 
-sāvitreṇobhayato viṣṭaraṃ madhuparkaṃ pratigṛhya adityās tvā pṛṣṭhe sādayāmīti bhūmau pratiṣṭhāpyāvasāyya suparṇasya tvā garutmataś cakṣuṣāvekṣa ityavekṣya namo rudrāya pātrasada iti prādeśena pratidiśaṃ vyuddiśyāṅguṣṭhenopamadhyamayā ca madhu vātā ṛtāyata iti tisṛbhiḥ saṃsṛjati // VGrs_11.16
+sāvitreṇobhayato viṣṭaraṃ madhuparkaṃ pratigṛhya adityās tvā pṛṣṭhe sādayāmīti bhūmau pratiṣṭhāpyāvasāyya suparṇasya tvā garutmataś cakṣuṣāvekṣa ityavekṣya namo rudrāya pātrasada iti prādeśena pratidiśaṃ vyuddiśyāṅguṣṭhenopamadhyamayā ca madhu vātā ṛtāyata iti tisṛbhiḥ saṃsṛjati // 11.16 //
 
-satyaṃ yaśaḥ śrīḥ śrayatāmiti triḥ prāśnāti bhūyiṣṭham // VGrs_11.17
+satyaṃ yaśaḥ śrīḥ śrayatāmiti triḥ prāśnāti bhūyiṣṭham // 11.17 //
 
-suhṛde 'vaśiṣṭaṃ prayacchati // VGrs_11.18
+suhṛde 'vaśiṣṭaṃ prayacchati // 11.18 //
 
-amṛtapidhānam asīty ācāmati // VGrs_11.19
+amṛtapidhānam asīty ācāmati // 11.19 //
 
-asiviṣṭarapāṇir gāṃ prāha // VGrs_11.20
+asiviṣṭarapāṇir gāṃ prāha // 11.20 //
 
 hato me pāpmā pāpmānaṃ me hata /  
 yāṃ tvā devā vasavo 'nvajīviṣur ādityānāṃ svasāraṃ rudramātaram /  
 daivīṃ gāmaditiṃ janānām ārabhantām arhatām arhaṇāya /  
-oṃ kuruteti sampreṣyati // VGrs_11.21
+oṃ kuruteti sampreṣyati // 11.21 //
 
-catur avarān brāhmaṇān nānāgotrān ityekaikaṃ paśvaṅgaṃ pāyasaṃ vā bhojayet // VGrs_11.22
+catur avarān brāhmaṇān nānāgotrān ityekaikaṃ paśvaṅgaṃ pāyasaṃ vā bhojayet // 11.22 //
 
 yadyutsṛjet mātā rudrāṇāṃ duhitā vasūnāṃ svasādityānām amṛtasya nābhiḥ /  
-pra nu vocaṃ cikituṣe janāya mā gāmanāgāmaditiṃ vadhiṣṭa // VGrs_11.23
+pra nu vocaṃ cikituṣe janāya mā gāmanāgāmaditiṃ vadhiṣṭa // 11.23 //
 
-om utsṛjata tṛṇānyat tūdakaṃ pibatu // VGrs_11.24
+om utsṛjata tṛṇānyat tūdakaṃ pibatu // 11.24 //
 
-ityukte paśum ālabhante // VGrs_11.25
+ityukte paśum ālabhante // 11.25 //
 
-śaṃ no mitra iti pāṇī prakṣālya yathārtham // VGrs_11.26
+śaṃ no mitra iti pāṇī prakṣālya yathārtham // 11.26 //
 
 Vārāhagṛhyasūtra, 12
 
-athālaṃkaraṇam alaṃkaraṇam asi sarvasmā alaṃ bhūyāsam // VGrs_12.1
+athālaṃkaraṇam alaṃkaraṇam asi sarvasmā alaṃ bhūyāsam // 12.1 //
 
-prāṇāpānau me tarpayāmi samānavyānau me tarpayāmy udānarūpe me tarpayāmi cakṣuḥśrotre me tarpayāmi sucakṣā aham akṣibhyāṃ bhūyāsaṃ suvarcā mukhena suśrutkarṇābhyām iti gandhācchādane // VGrs_12.2
+prāṇāpānau me tarpayāmi samānavyānau me tarpayāmy udānarūpe me tarpayāmi cakṣuḥśrotre me tarpayāmi sucakṣā aham akṣibhyāṃ bhūyāsaṃ suvarcā mukhena suśrutkarṇābhyām iti gandhācchādane // 12.2 //
 
 paridhāsye yaśo dhāsye dīrghāyutvāya jaradaṣṭir asmi /  
 śataṃ ca jīva śaradaḥ purūcīrvasūni cāyyo vibhajāya jīyām /  
-ityahataṃ vāsa ācchādyāgniṃ prajvālya vyāhṛtibhir vrīhiyavān hutvā maṅgalāny āśāset // VGrs_12.3
+ityahataṃ vāsa ācchādyāgniṃ prajvālya vyāhṛtibhir vrīhiyavān hutvā maṅgalāny āśāset // 12.3 //
 
 Vārāhagṛhyasūtra, 13
 
-atha pravadane kanyāmupavasitāṃ snātāṃ saśiraskām ahatenācchinnadaśena vāsasā saṃvītāṃ saṃstīrṇasya purastād vihitāni vāditrāṇi vidhivadupakalpya purastāt sviṣṭakṛto vāce pathyāyai pūṣṇe pṛthivyā agnaye senāyai dhenāyai gāyatryai triṣṭubhe jagatyā anuṣṭubhe paṅktaye virāje rākāyai sinīvālyai kuhvai tvaṣṭra āśāyai sampattyai bhūtyai nirṛtyā anumatyai parjanyāyāgnaye sviṣṭakṛte ca juhuyāt // VGrs_13.1
+atha pravadane kanyāmupavasitāṃ snātāṃ saśiraskām ahatenācchinnadaśena vāsasā saṃvītāṃ saṃstīrṇasya purastād vihitāni vāditrāṇi vidhivadupakalpya purastāt sviṣṭakṛto vāce pathyāyai pūṣṇe pṛthivyā agnaye senāyai dhenāyai gāyatryai triṣṭubhe jagatyā anuṣṭubhe paṅktaye virāje rākāyai sinīvālyai kuhvai tvaṣṭra āśāyai sampattyai bhūtyai nirṛtyā anumatyai parjanyāyāgnaye sviṣṭakṛte ca juhuyāt // 13.1 //
 
-ājyaśeṣeṇa pāṇī pralipya kanyāyā mukhaṃ saṃmārṣṭi priyāṃ karomi pataye devarāṇāṃ śvaśurāya ca /  
+ājyaśeṣeṇa pāṇī pralipya kanyāyā mukhaṃ saṃmārṣṭi priyāṃ karomi pataye devarāṇāṃ śvaśurāya ca /
+
 rucyai tvāgniḥ saṃsṛjatu ruciṣyā pataye bhava /  
 saubhāgyena tvā saṃsṛjatv ilā devī ghṛtapadīndrāṇy agnāyyaśvinī rāṭ /  
 vāgilā dyaur arundhatī /  
-iti ca // VGrs_13.2
+iti ca // 13.2 //
 
 sarvāṇi vāditrāṇy abhimantrayate yā caturdhā pravadaty agnau yā vāte yā bṛhatyuta /  
 paśūnāṃ yāṃ brāhmaṇe nyadadhuḥ śivā sā pravadatv iha /  
-iti // VGrs_13.3
+iti // 13.3 //
 
-sarvāṇi vāditrāṇy alaṃkṛtya kanyā pravādayate śubhaṃ vada dundubhe suprajāstvāya gomukha /  
+sarvāṇi vāditrāṇy alaṃkṛtya kanyā pravādayate śubhaṃ vada dundubhe suprajāstvāya gomukha /
+
 prakrīḍantu kanyāḥ sumanasyamānāḥ sahendrāṇyā savayasaḥ sanīḍāḥ /  
 prajāpatiryo vasati prajāsu prajās tanvate sumanasyamānāḥ /  
 sa imāḥ prajā ramayatu prajātyai svayaṃ ca no ramatāṃ śaṃ dadhānaḥ /  
-iti // VGrs_13.4
+iti // 13.4 //
 
-pravadanti kārālikāni // VGrs_13.5
+pravadanti kārālikāni // 13.5 //
 
-kanyām udakenābhiṣiñcet // VGrs_13.6
+kanyām udakenābhiṣiñcet // 13.6 //
 
 Vārāhagṛhyasūtra, 14  
 khe rathasya khe 'nasaḥ khe yugasya śatakratoḥ /  
 abālām indrastriḥ pūrtty akṛṇot sūryavarcasaḥ /  
-ityathāsyā ahataṃ vāsaḥ prayacchati // VGrs_14.1
+ityathāsyā ahataṃ vāsaḥ prayacchati // 14.1 //
 
 athaināṃ darbhaśulvena saṃnahyati saṃ tvā nahyāmi payasā pṛthivyāḥ saṃ tvā nahyāmy adbhiroṣadhībhiḥ /  
 saṃ tvā nahyāmi prajayā dhanena saha saṃnaddhā sunuhi bhāgadheyam /  
-iti // VGrs_14.2
+iti // 14.2 //
 
 athaināṃ vāsaso 'ntaṃ grāhayitvābhyudānayati aghoracakṣur apatighny edhi /  
 ehi śivā paśubhyaḥ sumanāḥ suvarcāḥ /  
 dīrghāyupatnī prajayā svarvid indrapraṇayīr upa no vastum ehi /  
-iti // VGrs_14.3
+iti // 14.3 //
 
-samūhanollepanoddhananāvekṣaṇam ity agnikāle bhūmisaṃskārān sarvatra yathānimittam // VGrs_14.4
-paścādagneḥ kaṭe tejanyāṃ vā darbheṣv āsanam // VGrs_14.5
+samūhanollepanoddhananāvekṣaṇam ity agnikāle bhūmisaṃskārān sarvatra yathānimittam // 14.4 //
+
+paścādagneḥ kaṭe tejanyāṃ vā darbheṣv āsanam // 14.5 //
+
 śucau bhūmipradeśe śamīśamakaśyāmākānāṃ priyaṅgudūrvāgaurasarṣapāṇāṃ yathālābhagandhasakṣīraphalavadbhyo vanaspatibhyo haritparṇakuśayavādibhiś cānnair yā oṣadhayaḥ /  
-samanyā yantīty anuvākena śaṃ no devīriti ca sahiraṇyāpo 'bhimantrya praṇītodakumbhaṃ praṇayet // VGrs_14.6
+samanyā yantīty anuvākena śaṃ no devīriti ca sahiraṇyāpo 'bhimantrya praṇītodakumbhaṃ praṇayet // 14.6 //
 
-taṃ lājāhutīṣu hūyamānāsu bhrātā brahmacārī vodgṛhya dhārayed dakṣiṇataśca // VGrs_14.7
-lājān saṃskṛtān śamīparṇamiśrān śūrpeṇa dakṣiṇato mātānyā vāvidhavā // VGrs_14.8
-ājyaṃ saṃskṛtya brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvā // VGrs_14.9
-atha juhoti /  
-agnaye janavide svāhā /  
-somāya janavide svāhā /  
-gandharvāya janavide svāhā /  
-somaḥ prathamo vivide gandharvo vivida uttaraḥ /  
-tṛtīyo 'gniṣṭe patisturyo 'haṃ manuṣyajāḥ /  
+taṃ lājāhutīṣu hūyamānāsu bhrātā brahmacārī vodgṛhya dhārayed dakṣiṇataśca // 14.7 //
+
+lājān saṃskṛtān śamīparṇamiśrān śūrpeṇa dakṣiṇato mātānyā vāvidhavā // 14.8 //
+
+ājyaṃ saṃskṛtya brahmāṇam āmantrya samidham ādhāyāghārāv āghāryājyabhāgau hutvā // 14.9 //
+
+atha juhoti / agnaye janavide svāhā / somāya janavide svāhā / gandharvāya janavide svāhā / somaḥ prathamo vivide gandharvo vivida uttaraḥ / tṛtīyo 'gniṣṭe patisturyo 'haṃ manuṣyajāḥ /
+
 svāhā /  
 somo 'dadad gandharvāya gandharvo 'dadad agnaye /  
 rayiṃ ca putrāṃś cādād agnir mahyamatho imām /  
-iti // VGrs_14.10
+iti // 14.10 //
 
-hiraṇyagarbha ityaṣṭābhiḥ pratyṛcam ājyāhutīr juhuyāt // VGrs_14.11
+hiraṇyagarbha ityaṣṭābhiḥ pratyṛcam ājyāhutīr juhuyāt // 14.11 //
 
-yena karmaṇertset tatra jayāñ juhuyāditi jayānāṃ śrutiḥ /  
-tvā yathoktam /  
-ākūtyai tvā svāhā /  
-bhūtyai tvā svāhā /  
-kāmāyai tvā svāhā /  
-rakṣāyai tvā svāhā /  
-samṛdhe tvā svāhā /  
-samṛddhyai tvā svāhā /  
+yena karmaṇertset tatra jayāñ juhuyāditi jayānāṃ śrutiḥ / tvā yathoktam / ākūtyai tvā svāhā / bhūtyai tvā svāhā / kāmāyai tvā svāhā / rakṣāyai tvā svāhā / samṛdhe tvā svāhā / samṛddhyai tvā svāhā /
+
 ṛcā stomam /  
 prajāpataye /  
 bhūḥ svāhā /  
-ayāś cāgne 'sīti ca // VGrs_14.12
+ayāś cāgne 'sīti ca // 14.12 //
 
-uttarato 'gner darbheṣu prācīṃ kanyām avasthāpya purastāt pratyaṅmukha upayantā devasya te savituḥ prasave 'śvinor bāhubhyāṃ pūṣṇo hastābhyāṃ hastaṃ gṛhṇāmy aham asāv ity athāsyā upanayanavaddhastaṃ gṛhṇāti nīcāriktam ariktena /  
-gṛhṇāmi te saubhagatvāya hastaṃ mayā patyā jaradaṣṭir yathāsat /  
-bhago 'ryamā savitā puraṃdhir mahyaṃ tvādurgāharpatyāya devāḥ /  
-ūrdhvā vāk samabhavat purā devāsurebhyaḥ /  
-yāṃ tvā viśvasya bhūtasya prāg āyāmy asyā agrataḥ /  
-sarasvati predam ava subhage vājinīvati /  
-yena bhūtaṃ samabhavad yena viśvamidaṃ jagat tāmadya gāthāṃ gāsyāmo yā strīṇām uttamaṃ manaḥ /  
-sā tvam asy amo 'ham amo 'hamasmi sā tvam /  
-dyaur ahaṃ pṛthivī tvaṃ bṛhad ahaṃ rathaṃtaraṃ tvam /  
-reto 'ham asmi retodhṛk tvam /  
-sāmāham asmi ṛktvaṃ mano 'hamasmi vāktvam /  
+uttarato 'gner darbheṣu prācīṃ kanyām avasthāpya purastāt pratyaṅmukha upayantā devasya te savituḥ prasave 'śvinor bāhubhyāṃ pūṣṇo hastābhyāṃ hastaṃ gṛhṇāmy aham asāv ity athāsyā upanayanavaddhastaṃ gṛhṇāti nīcāriktam ariktena / gṛhṇāmi te saubhagatvāya hastaṃ mayā patyā jaradaṣṭir yathāsat / bhago 'ryamā savitā puraṃdhir mahyaṃ tvādurgāharpatyāya devāḥ / ūrdhvā vāk samabhavat purā devāsurebhyaḥ / yāṃ tvā viśvasya bhūtasya prāg āyāmy asyā agrataḥ / sarasvati predam ava subhage vājinīvati / yena bhūtaṃ samabhavad yena viśvamidaṃ jagat tāmadya gāthāṃ gāsyāmo yā strīṇām uttamaṃ manaḥ / sā tvam asy amo 'ham amo 'hamasmi sā tvam / dyaur ahaṃ pṛthivī tvaṃ bṛhad ahaṃ rathaṃtaraṃ tvam / reto 'ham asmi retodhṛk tvam / sāmāham asmi ṛktvaṃ mano 'hamasmi vāktvam /
+
 sā mām anuvratā bhava sā mām anuprajāyasva /  
 prajāṃ sṛjāvahā ubhau puṃse putrāya kartave /  
 śriyai putrāya vethaveha sūnṛte /  
-iti // VGrs_14.13
+iti // 14.13 //
 
-pradakṣiṇamagniṃ pariṇayet // VGrs_14.14
+pradakṣiṇamagniṃ pariṇayet // 14.14 //
 
 paścād agner darbheṣvaśmānamavasthāpayati ātiṣṭhemam aśmānamaśmeva tvaṃ sthirā bhava /  
 kṛṇvantu viśve devā āyuṣṭe śaradaḥ śatam /  
-iti // VGrs_14.15
+iti // 14.15 //
 
-atraivāsyā dvitīyaṃ vāsaḥ prayacchati // VGrs_14.16
+atraivāsyā dvitīyaṃ vāsaḥ prayacchati // 14.16 //
 
-uparyagnāv añjalau lājān bhrātā brahmacārī vopastīrṇa āvapet // VGrs_14.17
+uparyagnāv añjalau lājān bhrātā brahmacārī vopastīrṇa āvapet // 14.17 //
 
-tān abhighāritān avicchindatī juhuyāt /  
-kartānumantrayeta /  
-iyaṃ nāry upabrūte lājān āvapantikā /  
-dīrghāyurastu me patir edhantāṃ jñātayo mama /  
+tān abhighāritān avicchindatī juhuyāt / kartānumantrayeta / iyaṃ nāry upabrūte lājān āvapantikā / dīrghāyurastu me patir edhantāṃ jñātayo mama /
+
 aryamaṇaṃ nu devaṃ kanyāgnim ayakṣata /  
 so 'smāndevo 'ryamā preto muñcātu māmuta /  
 svāhā /  
-iti // VGrs_14.18
+iti // 14.18 //
 
-vīrasūr jīvapatnīr bhūyāsam iti sarvatra vācayet // VGrs_14.19
+vīrasūr jīvapatnīr bhūyāsam iti sarvatra vācayet // 14.19 //
 
 tubhyamagre paryaṇayaṃ sūryāṃ vahatunā saha /  
 punaḥ patibhyo jāyāṃ dā agne prajayā saha /  
-iti dvitīyaṃ pariṇayet // VGrs_14.20
+iti dvitīyaṃ pariṇayet // 14.20 //
 
-evameva tṛtīyam /  
+evameva tṛtīyam /
+
 avasthāpanaprabhṛti samānam /  
 pūṣaṇaṃ nu devam /  
 varuṇaṃ nu devamiti homau /  
-kanyāgnim ayakṣateti samānam // VGrs_14.21
+kanyāgnim ayakṣateti samānam // 14.21 //
 
-kāmena caturthī pūrayitvā dvir abhighāryottarārdhapūrvārdhe juhuyāt // VGrs_14.22
+kāmena caturthī pūrayitvā dvir abhighāryottarārdhapūrvārdhe juhuyāt // 14.22 //
 
-athaināṃ prācīṃ sapta padāni prakramayati ekam iṣe viṣṇustvāṃ nayatu /  
-dve ūrje /  
-trīṇi rāyaspoṣāya /  
-catvāri māyobhavāya /  
-pañca prajābhyaḥ /  
+athaināṃ prācīṃ sapta padāni prakramayati ekam iṣe viṣṇustvāṃ nayatu / dve ūrje / trīṇi rāyaspoṣāya / catvāri māyobhavāya / pañca prajābhyaḥ /
+
 ṣaḍ ṛtubhyaḥ /  
 sapta saptabhyo hotrābhyaḥ /  
 viṣṇus tvāṃ nayatv iti dvitīyaprabhṛtyanuṣajet /  
-sakhī saptapadī bhava sakhyaṃ te gameyaṃ sakhyātte mā riṣam iti saptama enāṃ prekṣamāṇāṃ samīkṣate // VGrs_14.23
+sakhī saptapadī bhava sakhyaṃ te gameyaṃ sakhyātte mā riṣam iti saptama enāṃ prekṣamāṇāṃ samīkṣate // 14.23 //
 
 pra tvā muñcātu varuṇasya pāśād yena tvābadhnāt savitā suśevaḥ /  
 dhātuśca yonau sukṛtasya loke hṛṣṭā saṃ saha patyā bhūyāsam /  
 iti śulvaṃ visraṃsyodakumbhena mārjayante punantu mā pitara ityanuvākena /  
-āpohiṣṭhīyenety eke // VGrs_14.24
+āpohiṣṭhīyenety eke // 14.24 //
 
 sumaṅgalīr iyaṃ vadhur imāṃ sametya paśyata /  
 saubhāgyamasyai dattvā yathārthaṃ viparetana /  
-iti // VGrs_14.25
+iti // 14.25 //
 
-sthālīpākena śeṣo vyākhyātaḥ // VGrs_14.26
+sthālīpākena śeṣo vyākhyātaḥ // 14.26 //
 
 pṛthaktvet /  
 yena dyaur ugrety evaṃprabhṛtaya udvāhe homāḥ syuḥ /  
 nāpāṇigrahaṇe lājāḥ /  
-samānaṃ prakramaṇaṃ mārjanaṃ ca // VGrs_14.27
+samānaṃ prakramaṇaṃ mārjanaṃ ca // 14.27 //
 
 Vārāhagṛhyasūtra, 15  
 aṅkau nyaṅkāv abhito rathaṃ ye dhvāntā vātā agram abhi ye saṃpatanti /  
 dūrehetiḥ patatrī vājinīvāṃs te no 'gnayaḥ paprayaḥ pārayantu /  
-iti cakram abhimantrayate // VGrs_15.1
+iti cakram abhimantrayate // 15.1 //
 
 sukiṃśukaṃ śalmaliṃ viśvarūpaṃ hiraṇyavarṇaṃ sudhuraṃ sucakram /  
 āroha sūrye amṛtasya panthāṃs tena yāhi gṛhān svasti /  
-ityāropayet // VGrs_15.2
+ityāropayet // 15.2 //
 
 upa māyantu devatā upa brahma suvīryam /  
 upa kṣatraṃ ca yadbalamupa māmaitu yadbalam /  
-iti prayāsyan japati // VGrs_15.3
+iti prayāsyan japati // 15.3 //
 
 anu māyantu devatā anu brahma suvīryam /  
 anu kṣatraṃ ca yad yaśamanu māmaitu yadyaśam /  
-iti prāñcaṃ prayāpya pradakṣiṇamāvṛtya yathārthalakṣaṇyavṛkṣaṃ caityaṃ vopatiṣṭheta // VGrs_15.4
+iti prāñcaṃ prayāpya pradakṣiṇamāvṛtya yathārthalakṣaṇyavṛkṣaṃ caityaṃ vopatiṣṭheta // 15.4 //
 
 namo rudrāyaikavṛkṣasada ityekavṛkṣe japati /  
-ye vṛkṣeṣu śaṣpiñjarā iti ca // VGrs_15.5
+ye vṛkṣeṣu śaṣpiñjarā iti ca // 15.5 //
 
 namo rudrāya catuṣpathasada iti catuṣpathe /  
-ye pathāṃ pathirakṣaya iti ca // VGrs_15.6
+ye pathāṃ pathirakṣaya iti ca // 15.6 //
 
 namo rudrāya śmaśānasada iti śmaśāne /  
-ye bhūtānām adhipataya iti ca // VGrs_15.7
+ye bhūtānām adhipataya iti ca // 15.7 //
 
 namo rudrāya pātrasada iti piban /  
-ye anneṣu vividhyantīti ca // VGrs_15.8
+ye anneṣu vividhyantīti ca // 15.8 //
 
-ye tīrthānīti tīrthe // VGrs_15.9
+ye tīrthānīti tīrthe // 15.9 //
+
 yatrāpas taritavyā āsīd ati samudrāya vayunāya sindhūnāṃ pataye namaḥ /  
 nadīnāṃ sarvāsāṃ pitve juhutā viśvakarmaṇe /  
 viśvahādābhyaṃ haviḥ /  
-ity apsūdakāñjalīr juhuyāt // VGrs_15.10
+ity apsūdakāñjalīr juhuyāt // 15.10 //
 
 yāvatāṃ sakhāyānaṃ svastimicchet tāvata udakāñjalīr juhuyāt amṛtam āsye juhomyāyuḥ prāṇe pratidadhāmi amṛtaṃ brahmaṇā saha mṛtyuṃ tarema /  
-prāsahād itīṣṭir asyaditir eva mṛtyuṃdhayamiti trir ācāmet // VGrs_15.11
+prāsahād itīṣṭir asyaditir eva mṛtyuṃdhayamiti trir ācāmet // 15.11 //
 
-dviḥ parimṛjet // VGrs_15.12
-yadyakṣā śamyāṇir vā riṣyeta tatraivāgnim upasamādhāyāgneyena sthālīpākeneṣṭvā jayaprabhṛtibhiś cājyasya pustāt sviṣṭakṛtaḥ // VGrs_15.13
-aparasyāhnaḥ saṃdhikāle gṛhān prapādayet // VGrs_15.14
-rathādyaupāsanāt saṃtatāmulaparājīṃ stṛṇāti // VGrs_15.15
-tayābhyupaiti // VGrs_15.16
+dviḥ parimṛjet // 15.12 //
+
+yadyakṣā śamyāṇir vā riṣyeta tatraivāgnim upasamādhāyāgneyena sthālīpākeneṣṭvā jayaprabhṛtibhiś cājyasya pustāt sviṣṭakṛtaḥ // 15.13 //
+
+aparasyāhnaḥ saṃdhikāle gṛhān prapādayet // 15.14 //
+
+rathādyaupāsanāt saṃtatāmulaparājīṃ stṛṇāti // 15.15 //
+
+tayābhyupaiti // 15.16 //
+
 gṛhānahaṃ sumanasaḥ prapadye 'vīraghnī vīravataḥ suśevā /  
 irāṃ vahantī ghṛtam ukṣamāṇāṃs teṣv ahaṃ sumanāḥ saṃviśāmi /  
 ity abhyāhitāgniṃ sodakaṃ sauṣadhamāvasathaṃ prapadye /  
-revatyā rohiṇyā yadvā puṇyoktam // VGrs_15.17
+revatyā rohiṇyā yadvā puṇyoktam // 15.17 //
 
-ānaḍuhe carmaṇyupaviśya // VGrs_15.18
-athāsyā brahmacāriṇaṃ jīvapitṛkaṃ jīvamātṛkam utsaṅgamupaveśayet // VGrs_15.19
-phalānāmañjaliṃ pūrayet tilataṇḍulānāṃ vā // VGrs_15.20
-acyutā dhruvā dhruvapatnī dhruvaṃ paśyema viśvata iti dhruvaṃ jīvantīṃ saptarṣīn arundhatīmiti darśayitvā prājāpatyena sthālīpākeneṣṭvā jayaprabhṛtibhiś cājyasya purastāt sviṣṭakṛta ājyaśeṣe dadhyāsicya dadhikrāvṇo akāriṣam iti dadhnaḥ pumāṃstriḥ prāśnāti // VGrs_15.21
+ānaḍuhe carmaṇyupaviśya // 15.18 //
+
+athāsyā brahmacāriṇaṃ jīvapitṛkaṃ jīvamātṛkam utsaṅgamupaveśayet // 15.19 //
+
+phalānāmañjaliṃ pūrayet tilataṇḍulānāṃ vā // 15.20 //
+
+acyutā dhruvā dhruvapatnī dhruvaṃ paśyema viśvata iti dhruvaṃ jīvantīṃ saptarṣīn arundhatīmiti darśayitvā prājāpatyena sthālīpākeneṣṭvā jayaprabhṛtibhiś cājyasya purastāt sviṣṭakṛta ājyaśeṣe dadhyāsicya dadhikrāvṇo akāriṣam iti dadhnaḥ pumāṃstriḥ prāśnāti // 15.21 //
+
 cakram ivānaḍuhaḥ padaṃ māmevānvetu te manaḥ /  
 māṃ ca paśyasi sūryaṃ ca mā cānyeṣu manaskṛthāḥ /  
 cākravākaṃ saṃvasanaṃ tan nau saṃvananaṃ kṛtam /  
-ityavaśiṣṭaṃ jāyāyai prayacchati // VGrs_15.22
+ityavaśiṣṭaṃ jāyāyai prayacchati // 15.22 //
 
-tūṣṇīṃ sā prāśnāti // VGrs_15.23
+tūṣṇīṃ sā prāśnāti // 15.23 //
+
 saṃvatsaraṃ mudā tau brahmacaryaṃ carataḥ /  
-dvādaśarātraṃ trirātram ekarātraṃ vā // VGrs_15.24
+dvādaśarātraṃ trirātram ekarātraṃ vā // 15.24 //
 
-evameva caturthyāṃ kṛtvā hiraṇyagarbha ityaṣṭābhiḥ sthālīpākasya hutvā jayaprabhṛtibhiścājyasya purastātsviṣṭakṛtaḥ // VGrs_15.25
-athāsyāḥ savye 'ṃse pūṣā te granthiṃ grathnātv iti vāsaso granthiṃ kriyamāṇam anumantrayate // VGrs_15.26
+evameva caturthyāṃ kṛtvā hiraṇyagarbha ityaṣṭābhiḥ sthālīpākasya hutvā jayaprabhṛtibhiścājyasya purastātsviṣṭakṛtaḥ // 15.25 //
+
+athāsyāḥ savye 'ṃse pūṣā te granthiṃ grathnātv iti vāsaso granthiṃ kriyamāṇam anumantrayate // 15.26 //
+
 catasro 'vidhavāḥ kurvanti /  
-tābhyo hiraṇyaṃ dadāti // VGrs_15.27
+tābhyo hiraṇyaṃ dadāti // 15.27 //
 
 saṃvatsaraṃ na pravaset /  
-dvādaśarātraṃ trirātram ekarātraṃ vā // VGrs_15.28
+dvādaśarātraṃ trirātram ekarātraṃ vā // 15.28 //
 
-Vārāhagṛhyasūtra, 16
+Vārāhagṛhyasūtra, 16 tau saṃnipātayataḥ / apaśyaṃ tvā manasā cekitānaṃ tapaso jātaṃ tapaso 'bhibhūtam / iha prajāmiha rayiṃ rarāṇaḥ prajāyasva prajayā putrakāma / apaśyaṃ tvā manasā dīdhyānāṃ svāyāṃ tanūm ṛtviye nādhamānām / upa mām uccā yuvatir babhūyāt prajāyasva prajayā putrakāme / prajāpate tanvaṃ me juṣasva tvaṣṭā vīraiḥ sahasāham indraḥ /
 
-tau saṃnipātayataḥ /  
-apaśyaṃ tvā manasā cekitānaṃ tapaso jātaṃ tapaso 'bhibhūtam /  
-iha prajāmiha rayiṃ rarāṇaḥ prajāyasva prajayā putrakāma /  
-apaśyaṃ tvā manasā dīdhyānāṃ svāyāṃ tanūm ṛtviye nādhamānām /  
-upa mām uccā yuvatir babhūyāt prajāyasva prajayā putrakāme /  
-prajāpate tanvaṃ me juṣasva tvaṣṭā vīraiḥ sahasāham indraḥ /  
 indreṇa devairvīrudhaḥ saṃvyayantāṃ bahūnāṃ puṃsāṃ pitarau syāva /  
 ahaṃ prajā ajanayaṃ pṛthivyām ahaṃ garbham adadhāmoṣadhīṣu /  
 ahaṃ viśveṣu bhuvaneṣvantar ahaṃ prajābhyo bibharṣi putrān /  
-iti stryādivyatyāsaṃ japataḥ // VGrs_16.1
+iti stryādivyatyāsaṃ japataḥ // 16.1 //
 
-karad iti bhasadabhimṛśet // VGrs_16.2
+karad iti bhasadabhimṛśet // 16.2 //
 
-janad ity uparijananam // VGrs_16.3
+janad ity uparijananam // 16.3 //
 
-bṛhad iti jātaḥ pratiṣṭhitam // VGrs_16.4
+bṛhad iti jātaḥ pratiṣṭhitam // 16.4 //
 
 athāsyāstṛtīye garbhamāse puṃsā nakṣatreṇa yad ahaścandramā na dṛśyeta tadahar vopoṣyāplāvyāhataṃ vāsa ācchādya nyagrodhāvarohaśuṅgānyudapeṣaṃ piṣṭvā dakṣiṇāsminnāsikāchidra āsiñcet hiraṇyagarbhaḥ /  
-adbhyaḥ saṃbhṛta ityetābhyām // VGrs_16.5
+adbhyaḥ saṃbhṛta ityetābhyām // 16.5 //
 
-athāsyā dakṣiṇaṃ kukṣim abhimṛśet pumān agniḥ pumānindraḥ pumāndevo bṛhaspatiḥ /  
+athāsyā dakṣiṇaṃ kukṣim abhimṛśet pumān agniḥ pumānindraḥ pumāndevo bṛhaspatiḥ /
+
 pumānagniśca vāyuśca pumāngarbhas tavodare /  
 pumāṃsau mitrāvaruṇau pumāṃsāv aśvināv ubhau /  
 pumāṃsaṃ garbhaṃ jāyasva tvaṃ pumān anujāyatām /  
-ityetābhyām // VGrs_16.6
+ityetābhyām // 16.6 //
 
 athāsyāḥ pañcame ṣaṣṭhe saptame vā garbhamāse maṅgalyaiḥ snāpayitvā prājāpatyena sthālīpākeneṣṭvā jayaprabhṛtibhiścājyasya purastātsviṣṭakṛtaḥ /  
 paścādagnerdarbheṣv āsīnāyāḥ sarvān keśān vipramucya tvamaryamā bhavasi yatkanīnāṃ devaḥ svadhāvo guhyaṃ bibharṣi /  
 añjanti vipraṃ sukṛtaṃ na gobhir yad dampatī sumanasā kṛṇoṣi /  
-iti navanītena pāṇī pralipya sarvān keśān saṃprayauti // VGrs_16.7
+iti navanītena pāṇī pralipya sarvān keśān saṃprayauti // 16.7 //
 
-indrāṇī cakre kaṅkataṃ sa sīmantaṃ visarpatu iti kaṅkataṃ gṛhṇāti // VGrs_16.8
+indrāṇī cakre kaṅkataṃ sa sīmantaṃ visarpatu iti kaṅkataṃ gṛhṇāti // 16.8 //
 
-punaḥ patnīmagniriti keśaprasādhanaṃ kuryāt // VGrs_16.9
+punaḥ patnīmagniriti keśaprasādhanaṃ kuryāt // 16.9 //
 
 śalalyā śamīśākhayā sapalāśayā /  
 antarvatī pumāṃsaṃ dīrghaṃ jīvantaṃ śatāyuṣam /  
 dīrghāyur asyā yaḥ patir jīvātu śaradaḥ śatam /  
-iti triśvetayā sīmantaṃ karoti // VGrs_16.10
+iti triśvetayā sīmantaṃ karoti // 16.10 //
 
-athāsyāḥ patir dvedhā keśān badhnāti nīlalohitena sūtreṇa jīvorṇayā vā // VGrs_16.11
+athāsyāḥ patir dvedhā keśān badhnāti nīlalohitena sūtreṇa jīvorṇayā vā // 16.11 //
 
 Vārāhagṛhyasūtra, 17
 
-atha vaiśvadevaṃ vyākhyāsyāmaḥ // VGrs_17.1
+atha vaiśvadevaṃ vyākhyāsyāmaḥ // 17.1 //
 
-tatra sāyaṃprātaḥprabhṛtīnām agnihotravat parisamuhya paristīrya paryukṣya sāyaṃ prātaḥ syādityeke // VGrs_17.2
+tatra sāyaṃprātaḥprabhṛtīnām agnihotravat parisamuhya paristīrya paryukṣya sāyaṃ prātaḥ syādityeke // 17.2 //
 
-haviṣyasya vā siddhasya vaiśvadevaḥ // VGrs_17.3
+haviṣyasya vā siddhasya vaiśvadevaḥ // 17.3 //
 
-agnaye somāya prajāpataye dhanvantaraye vāstoṣpataye viśvebhyo devebhyo 'gnaye sviṣṭakṛte ca juhuyāt // VGrs_17.4
+agnaye somāya prajāpataye dhanvantaraye vāstoṣpataye viśvebhyo devebhyo 'gnaye sviṣṭakṛte ca juhuyāt // 17.4 //
 
-avaśiṣṭasya baliṃ haret // VGrs_17.5
+avaśiṣṭasya baliṃ haret // 17.5 //
 
 dadhimadhumiśrasyāgnaye purastāt yamāya dakṣiṇataḥ somāya paścāt varuṇāyottarataḥ madhye varuṇāryamabhyāṃ brahmaṇe ca /  
-agnaye pṛthivyai vāyave 'ntarikṣāya sūryāya dive candramase nakṣatrebhya iti // VGrs_17.6
+agnaye pṛthivyai vāyave 'ntarikṣāya sūryāya dive candramase nakṣatrebhya iti // 17.6 //
 
-adbhyaḥ kumbhadeśe // VGrs_17.7
+adbhyaḥ kumbhadeśe // 17.7 //
 
-oṣadhivanaspatibhyo madhyadeśe // VGrs_17.8
+oṣadhivanaspatibhyo madhyadeśe // 17.8 //
 
 kāmāya /  
-gṛhapataya iti śayyādeśe // VGrs_17.9
+gṛhapataya iti śayyādeśe // 17.9 //
 
-śriyai ca // VGrs_17.10
+śriyai ca // 17.10 //
 
-rakṣojanebhyo 'ntaḥ śaraṇe // VGrs_17.11
+rakṣojanebhyo 'ntaḥ śaraṇe // 17.11 //
 
-ākāśāyeti sthalikāṇḍābhyām // VGrs_17.12
+ākāśāyeti sthalikāṇḍābhyām // 17.12 //
 
-tūṣṇīṃ niṣkramyopari śaraṇe // VGrs_17.13
+tūṣṇīṃ niṣkramyopari śaraṇe // 17.13 //
 
-kavyaṃ prācyām // VGrs_17.14
+kavyaṃ prācyām // 17.14 //
 
-pitṛbhyaḥ svadhetyanuṣajet // VGrs_17.15
+pitṛbhyaḥ svadhetyanuṣajet // 17.15 //
 
-nama ityante ca // VGrs_17.16
+nama ityante ca // 17.16 //
 
-ye brāhmaṇāḥ prācyāṃ diśyarhantu /  
-ye devā yāni bhūtāni prapadye tāni me svastyayanaṃ kurvantviti /  
-dakṣiṇasyām /  
+ye brāhmaṇāḥ prācyāṃ diśyarhantu / ye devā yāni bhūtāni prapadye tāni me svastyayanaṃ kurvantviti / dakṣiṇasyām /
+
 pratīcyām /  
 uttarasyām /  
 ūrdhvāyām /  
-ye brāhmaṇā iti sarvatrānuṣajet // VGrs_17.17
+ye brāhmaṇā iti sarvatrānuṣajet // 17.17 //
 
-snehavad amāṃsam annaṃ bhojayitvā viduṣo brāhmaṇān arthasiddhiṃ vācayet // VGrs_17.18
+snehavad amāṃsam annaṃ bhojayitvā viduṣo brāhmaṇān arthasiddhiṃ vācayet // 17.18 //
 
-baliharaṇasyānte yāmāśiṣam icchet tām āśāsīta // VGrs_17.19
+baliharaṇasyānte yāmāśiṣam icchet tām āśāsīta // 17.19 //
 
-gṛhapatiḥ oṃ akṣayam annam astv ity āha // VGrs_17.20
+gṛhapatiḥ oṃ akṣayam annam astv ity āha // 17.20 //
 
-bhikṣāṃ pradāya sāyaṃ bhojanameva prātar āśet // VGrs_17.21
+bhikṣāṃ pradāya sāyaṃ bhojanameva prātar āśet // 17.21 //
 
-viproṣya gṛhānupatiṣṭhet // VGrs_17.22
+viproṣya gṛhānupatiṣṭhet // 17.22 //

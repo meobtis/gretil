@@ -3,19 +3,18 @@ title: Guhyasamājamaṇḍalavidhi
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dIpaMkarabhadra-guhyasamAjamaNDalavidhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarabhadra-guhyasamAjamaNDalavidhi.xml
 author: Dīpaṃkarabhadra
-source_edition: ': MS Niedersäsische Staats- und Universitätsbibliothek Göttingen,
-  Cod. ms. sanscr. 257 Additional References: Dhīḥ 42 (2006:109-154)'
+source_edition: ': MS Niedersäsische Staats- und Universitätsbibliothek Göttingen, Cod. ms. sanscr. 257 Additional References: Dhīḥ 42 (2006:109-154)'
 contributors:
 - 'data entry: S. Klein-Schwind'
 - 'contribution to GRETIL: S. Klein-Schwind'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -65,8 +64,7 @@ niḥśeṣam anumodyāhaṃ saṃbodhau nāmayāmy anu || 12
 yāce 'haṃ sarvabuddhānāṃ sarvāśāśvāsadāyikā |  
 deśanākāśasaṃsthānāṃ bhātu loke 'khile 'naghā || 13
 
-śuddhaniḥśeṣasaṃkalpān pratyātmānandavedinaḥ |  
-sambuddhān śaraṇaṃ yāmi svaparārthaphalapradān 14
+śuddhaniḥśeṣasaṃkalpān pratyātmānandavedinaḥ | sambuddhān śaraṇaṃ yāmi svaparārthaphalapradān 14
 
 satsattvāśeṣasaddharmam āgamādhigamātmakam |  
 satsampadāśrayācintyaṃ śaraṇaṃ samupaimy aham || 15
@@ -88,6 +86,7 @@ oṃ śūnyatājñānavajrasvabhāvātmako 'ham |
 hūṅkāraṃ cāpy athoṣṇīṣān śāśvatādikam eva ca ||
 
 rakṣārthaṃ krodhacakrastho dhyāyād vighnān pramardayan || 20
+
 dharmadhātuṃ tato dhyāyāt tryaśraṃ śuklordhvasaṃsthita |  
 dikcakravarticitrābhaṃ antaḥkhādho'bjavajragam || 21
 
@@ -478,7 +477,8 @@ khānayet kṣmāṃ sunirvighnāṃ gartāpūre 'pi ayaṃ kramaḥ || 145
 ācīrṇapūrvasaṃsevo mañjuvajrātmayogavān |  
 saṃskṛtya maṇḍalasthānaṃ saṃhāryaiḥ pūjayānvitaḥ || 146
 
-vighnāricakrayogasthaḥ svābhiṣekaṃ samādadhet |  
+vighnāricakrayogasthaḥ svābhiṣekaṃ samādadhet |
+
 duṣṭān nikṛntayed evaṃ yogād vā svādhidaivatāt | 147
 
 oṃ bhūḥ kham iti mantreṇa viyadbhūtāṃ vasundharām |  
@@ -525,8 +525,9 @@ protsārayet praduṣṭaughān devādyān vighnamaṇḍalān |
 ahaṃ mañjuravaḥ śrīmān rakṣācakraprayojakaḥ |  
 vajreṇādīptavapuṣā sphālayāmi trikāyajān || 161
 
-laṅghayed me viśīryetātra nānyathā |93
+laṅghayed me viśīryetātra nānyathā |93  
 bhūmeḥ parigrahaṃ kṛtvā nirvighnāya prakīlayet | 162
+
 oṃ gha gha ghātaya 2 sarvaduṣṭān phaṭ kīlaya 2 sarvapāpān phaṭ hūṃ hūṃ hūṃ vajrakīla vajradharo ājñāpayati sarvaduṣṭakāyavākcittavajraṃ kīlaya hūṃ phaṭ ||
 
 adhaḥśūlordhvavighnāriṃ dhiyā madhye prakīlayet |  
@@ -607,14 +608,9 @@ paralokārthinaḥ puṃsaḥ puṣkalaṃ tv aihikaṃ phalam || 187
 evam uktvā tu tān śiṣyān dhiyā svāntar niveśitān |  
 prāgvad vajrābjasaṃśuddhān iha dvāre tu yācayet || 188
 
-tvam me śāstā mahārata
+tvam me śāstā mahārata icchāmy ahaṃ mahānātha mahābodhinayaṃ dṛḍham || 189
 
-icchāmy ahaṃ mahānātha mahābodhinayaṃ dṛḍham || 189
-
-dehi me samayaṃ tattvaṃ bodhicittaṃ ca dehi me |  
-buddhaṃ dharmaṃ ca saṃghaṃ ca dehi me śaraṇatrayam
-
-praveśayasva māṃ nātha mahāmokṣapuraṃ varam | 190
+dehi me samayaṃ tattvaṃ bodhicittaṃ ca dehi me | buddhaṃ dharmaṃ ca saṃghaṃ ca dehi me śaraṇatrayam praveśayasva māṃ nātha mahāmokṣapuraṃ varam | 190
 
 trir uccārya ca tān śiṣyān jñātvā sadbhaktivatsalān |  
 pradhānaṃ śiṣyam ekaṃ tu kṛtvā brūyād idaṃ vacaḥ || 191
@@ -895,6 +891,7 @@ oṃ apratihatavajrāya svāhā || kuśānām ||
 puṣṭiśāntivaśākarṣe dveṣoccāṭābhicāruke ||
 
 oṃ svāhā hoḥ jaḥ huṃ hūṃ phaṭ mantrānte cāpi codanā ||275
+
 hṛtsattvāt svādhipāt sarvāḥ prīṇyante devatā iti |  
 dhyāyaṃś candrādikair anyair dravyaiḥ saṃtarpya pūrvavat || 276
 
@@ -958,7 +955,8 @@ pañcākṣarair athāpy evaṃ vācyaṃ satsaṃvaragrahe || 293
 
 adya tvaṃ sarvatathāgatakule praviṣṭaḥ | tad ahaṃ te vajrajñānam utpādayāmi yena jñānena tvaṃ sarvatathāgatasiddhīr api prāpsyasi kim utānyāḥ siddhīḥ | na ca tvayādṛṣṭamaṇḍalasya purato vaktavyaṃ | mā te samayo vyathed iti tad dhṛdi vajram āsthāpya |
 
-oṃ vajrasattvaḥ svayaṃ te 'dya hṛdaye samavasthitaḥ |  
+oṃ vajrasattvaḥ svayaṃ te 'dya hṛdaye samavasthitaḥ |
+
 nirbhidya tatkṣaṇaṃ yāyād yadi brūyā imaṃ nayam | 294
 
 padmasthaṃ tryakṣarojjvalaṃ pāyayed amṛtaṃ pañca ||
@@ -970,10 +968,7 @@ oṃ vajrodaka ṭhaḥ ||
 
 dṛḍhapratijñam idaṃ vadet ||
 
-adya prabhṛti tavāhaṃ vajrapāṇir yad ahaṃ brūyām idaṃ kuru tat tvayā kartavyaṃ na cāham avamantavyo mā te viṣamāparihāreṇa kālakriyāṃ kṛtvā narakapatanaṃ syāt |  
-brūyād brūhi tataḥ śiṣyān
-
-sarvatathāgatāś cādhitiṣṭhantām vajrasattvo me āviśatu |
+adya prabhṛti tavāhaṃ vajrapāṇir yad ahaṃ brūyām idaṃ kuru tat tvayā kartavyaṃ na cāham avamantavyo mā te viṣamāparihāreṇa kālakriyāṃ kṛtvā narakapatanaṃ syāt | brūyād brūhi tataḥ śiṣyān sarvatathāgatāś cādhitiṣṭhantām vajrasattvo me āviśatu |
 
 vācayitvā ca tad dhṛdi |
 
@@ -984,17 +979,18 @@ nīladhvajāṅkadhanvābhaṃ vāyavyaṃ yaṃ-bhavaṃ calam |
 kāye vāci tayor haḥ āḥ pādādho jhaiḥ samujjvalaṃ || 297
 
 vāyavye raṃ-bhava tryasreṇoddīpya śiṣyam āviśet || 298
+
 āveśaya stobhaya ra ra ra ra cālaya 2 hūṃ haḥ āḥ jhaiḥ ||
 
 jihvāyāṃ raktam āḥ-kāraṃ dhyātvāviṣṭaṃ punar vadet |  
 rāgavajraṃ tam ābhujya brūhi vajra śubhāśubham || 299
 
-tam āveśaṃ dṛdhīkurvan tiṣṭha vajreti taṃ lapet |  
-prakṣepayet srajaṃ cakre
+tam āveśaṃ dṛdhīkurvan tiṣṭha vajreti taṃ lapet | prakṣepayet srajaṃ cakre
 
 pratīccha vajra hoḥ ||
 
 tāṃ śirasi bandhayet || 300
+
 pratighṛhṇa tvam imaṃ sattvaṃ mahābala ||
 
 cihne cihnasamīpe vā srakprapannāprapannayoḥ |  
@@ -1041,16 +1037,17 @@ tvayāpi hi sadā dhāryaṃ vajrpāṇidṛḍhavratam || 310
 
 oṃ sarvatathāgatasiddhivajrasamaye tiṣṭha eṣa tvāṃ dhārayāmi hīḥ hi hi hi hi hūṃ ||
 
-sarvān vajravrataṃ dattvā vajraṃ tattvena grāhayet |  
-anādinidhanaḥ sattvo vajrasattvo mahārataḥ |  
+sarvān vajravrataṃ dattvā vajraṃ tattvena grāhayet | anādinidhanaḥ sattvo vajrasattvo mahārataḥ |
+
 samantabhadra sarvātmā vajragarvāpatiḥ patiḥ | 311
 
 ghaṇṭāṃ tattvena saṃgrāhya
 
-iyaṃ sā sarvabuddhānāṃ prajñāghoṣānugā smṛtā |  
-tvayāpi hi sadā dhāryā bodhir agrā jinair matā | 312
+iyaṃ sā sarvabuddhānāṃ prajñāghoṣānugā smṛtā |
 
+tvayāpi hi sadā dhāryā bodhir agrā jinair matā | 312  
 tāṃ taddharmeṇa vādayet || 313
+
 svabhāvaśuddho hi bhavaḥ svabhāvair vibhavīkṛtaḥ |  
 svabhāvaśuddhaiḥ satsattvaiḥ kriyate paramo bhavaḥ || 314
 
@@ -1292,12 +1289,14 @@ tato jvarādayas tāpā na bhūyaḥ prabhavanti hi || 389
 nityaṃ svasamayaḥ sādhyo nityaṃ pūjyās tathāgatāḥ |  
 nityaṃ ca gurave deyaṃ sarvabuddhasamo hy asau || 390
 
-taddānāt puṇyasaṃbhāraḥ saṃbhārād bodhir uttamā |286
+taddānāt puṇyasaṃbhāraḥ saṃbhārād bodhir uttamā |286  
 datte 'smai sarvabuddhebhyo dattaṃ bhavati śāśvatam || 391
+
 adya vaḥ saphalaṃ janma yad asmin supratiṣṭhitāḥ |  
 samāḥ samayadevānāṃ bhavitā stha na saṃśayaḥ || 392
 
-adyābhiṣiktā āyuṣmantaḥ sarvabuddhaiḥ savajribhiḥ |  
+adyābhiṣiktā āyuṣmantaḥ sarvabuddhaiḥ savajribhiḥ |
+
 traidhātukamahārājyaṃ rājādhipatayaḥ sthirāḥ | 393
 
 adya mārān vinirjitya praviṣṭāḥ paramaṃ puram |  
@@ -1373,5 +1372,4 @@ yad uktam ||
 yat phalaṃ bodhicittaṃ tad buddhajñānam anuttaram |  
 vajrasattvamayaṃ tasya dharmasaṃbhoganirmitam || 415
 
-prākṛtakalpanāvṛtter nānyad duḥkhaṃ bhavātmakam |  
-sākṣād asya virodhy evaṃ prajñopāyātma [...] 416
+prākṛtakalpanāvṛtter nānyad duḥkhaṃ bhavātmakam | sākṣād asya virodhy evaṃ prajñopāyātma [...] 416

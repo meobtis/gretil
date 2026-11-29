@@ -3,19 +3,18 @@ title: Mukundamālā
 category: Poetry / Kavya
 section: Poetry / Kavya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_kulazekhara-mukundamAlA-eddurgaprasad
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kulazekhara-mukundamAlA-eddurgaprasad.xml
 author: Kulaśekhara
-source_edition: Pdt. Durgaprasad and Kasinath Pandurang Parab, Kavyamala [old, cumulative
-  series], vol. 1, 1886 (3rd ed., 1929), pp. 11-16.
+source_edition: Pdt. Durgaprasad and Kasinath Pandurang Parab, Kavyamala [old, cumulative series], vol. 1, 1886 (3rd ed., 1929), pp. 11-16.
 contributors:
 - 'data entry: Dhaval Patel'
 - 'contribution to GRETIL: Dhaval Patel'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Kāvya
 ---
@@ -25,105 +24,105 @@ keywords:
 śrīkulaśekharanṛpativiracitā mukundamālā
 
 vande mukundamaravindadalāyatākṣaṃ kundenduśaṅkhadaśanaṃ śiśugopaveṣam /  
-indrādidevagaṇavanditapādapīṭhaṃ vṛndāvanālayamahaṃ vasudevasūnum // KMuk_1 //
+indrādidevagaṇavanditapādapīṭhaṃ vṛndāvanālayamahaṃ vasudevasūnum // 1 //
 
 jayatu jayatu devo devakīnandano 'yaṃ jayatu jayatu kṛṣṇo vṛṣṇivaṃśapradīpaḥ /  
-jayatu jayatu meghaśyāmalaḥ komalāṅgo jayatu jayatu pṛthvībhāranāśo mukundaḥ // KMuk_2 //
+jayatu jayatu meghaśyāmalaḥ komalāṅgo jayatu jayatu pṛthvībhāranāśo mukundaḥ // 2 //
 
 mukunda mūrdhnā praṇipatya yāce bhavantamekāntamiyantamartham /  
-avismṛtistvaccaraṇāravinde bhave bhave me 'sti bhavatprasādāt // KMuk_3 //
+avismṛtistvaccaraṇāravinde bhave bhave me 'sti bhavatprasādāt // 3 //
 
 śrīmukundapadāmbhojamadhunaḥ paramādbhutam /  
-yatpāyino na muhyanti muhyanti yadapāyinaḥ // KMuk_4 //
+yatpāyino na muhyanti muhyanti yadapāyinaḥ // 4 //
 
 nāhaṃ vande tava caraṇayordvandvamadvandvahetoḥ kumbhīpākaṃ gurumapi hare nārakaṃ nāpanetum /  
-ramyā rāmā mṛdutanulatā nandane nāpi rantuṃ bhāve bhāve hṛdayabhavane bhāvaye 'haṃ bhavantam // KMuk_5 //
+ramyā rāmā mṛdutanulatā nandane nāpi rantuṃ bhāve bhāve hṛdayabhavane bhāvaye 'haṃ bhavantam // 5 //
 
 nāsthā dharme na vasunicaye naiva kāmopabhoge yadbhāvyaṃ tadbhavatu bhagavanpūrvakarmānurūpam /  
-etatprārthyaṃ mama bahumataṃ janmajanmāntare 'pi tvatpādāmbhoruhayugagatā niścalā bhaktirastu // KMuk_6 //
+etatprārthyaṃ mama bahumataṃ janmajanmāntare 'pi tvatpādāmbhoruhayugagatā niścalā bhaktirastu // 6 //
 
 divi vā bhuvi vā mamāstu vāso narake vā narakāntake prakāmam /  
-avadhīritaśāradāravindau caraṇau te maraṇe 'pi cintayāmi // KMuk_7 //
+avadhīritaśāradāravindau caraṇau te maraṇe 'pi cintayāmi // 7 //
 
 sarasijanayane saśaṅkhacakre murabhidi mā virameha citta rantum /  
-sukhakaramaparaṃ na jātu jāne haricaraṇasmaraṇāmṛtena tulyam // KMuk_8 //
+sukhakaramaparaṃ na jātu jāne haricaraṇasmaraṇāmṛtena tulyam // 8 //
 
 mā bhairmandamano vicintya bahudhā yāmīściraṃ yātanā nāmī naḥ prabhavanti pāparipavaḥ svāmī nanu śrīdharaḥ /  
-ālasyaṃ vyapanīya bhaktisulabhaṃ dhyāyasva nārāyaṇaṃ lokasya vyasanāpanodanakaro dāsasya kiṃ na kṣamaḥ // KMuk_9 //
+ālasyaṃ vyapanīya bhaktisulabhaṃ dhyāyasva nārāyaṇaṃ lokasya vyasanāpanodanakaro dāsasya kiṃ na kṣamaḥ // 9 //
 
 bhavajaladhimagādhaṃ dustaraṃ nistareyaṃ kathamahamiti ceto mā sma gāḥ kātaratvam /  
-sarasijadṛśi deve tāvakī bhaktirekā narakabhidi niṣaṇṇā tārayiṣyatyavaśyam // KMuk_10 //
+sarasijadṛśi deve tāvakī bhaktirekā narakabhidi niṣaṇṇā tārayiṣyatyavaśyam // 10 //
 
 tṛṣṇātoye madanapavanoddhūtamohormimāle dārāvarte sahajatanayagrāhasaṃghākule ca /  
-saṃsārākhye mahati jaladhau majjatāṃ nastridhāmanpādāmbhoje varada bhavato bhaktināve prasīda // KMuk_11 //
+saṃsārākhye mahati jaladhau majjatāṃ nastridhāmanpādāmbhoje varada bhavato bhaktināve prasīda // 11 //
 
 pṛthvīreṇuraṇuḥ payāṃsi kaṇikāḥ phalguḥ sphuliṅgo laghustejo niḥśvasanaṃ maruttanutaraṃ randhraṃ susūkṣmaṃ nabhaḥ /  
-kṣudrā rudrapitāmahaprabhṛtayaḥ kīṭāḥ samastāḥ surā dṛṣṭe yatra sa tāvako vijayate bhūmāvadhūtāvadhiḥ // KMuk_12 //
+kṣudrā rudrapitāmahaprabhṛtayaḥ kīṭāḥ samastāḥ surā dṛṣṭe yatra sa tāvako vijayate bhūmāvadhūtāvadhiḥ // 12 //
 
 āmnāyābhyasanānyaraṇyaruditaṃ kṛcchravratānyanvahaṃ medaśchedapadāni pūrtavidhayaḥ sarve hutaṃ bhasmani /  
-tīrthānāmavagāhanāni ca gajasnānaṃ vinā yatpadadvandvāmbhoruhasaṃstutiṃ vijayate devaḥ sa nārāyaṇaḥ // KMuk_13 //
+tīrthānāmavagāhanāni ca gajasnānaṃ vinā yatpadadvandvāmbhoruhasaṃstutiṃ vijayate devaḥ sa nārāyaṇaḥ // 13 //
 
 ānanda govinda mukunda rāma nārāyaṇānanta nirāmayeti /  
-vaktuṃ samartho 'pi na vakti kaścidaho janānāṃ vyasanāni mokṣe // KMuk_14 //
+vaktuṃ samartho 'pi na vakti kaścidaho janānāṃ vyasanāni mokṣe // 14 //
 
 kṣīrasāgarataraṅgaśīkarāsāratārakitacārumūrtaye /  
-bhogibhogaśayanīyaśāyine mādhavāya madhuvidviṣe namaḥ // KMuk_15 //
+bhogibhogaśayanīyaśāyine mādhavāya madhuvidviṣe namaḥ // 15 //
 
 vātsalyādabhayapradānasamayādārtārtinirvāpaṇādaudāryādaghaśoṣaṇādagaṇitaśreyaḥpadaprāpaṇāt /  
-sevyaḥ śrīpatireva sarvajagatāmekāntataḥ sākṣiṇaḥ prahlādaśca vibhīṣaṇaśca karirāṭ pāñcālyahalyā dhruvaḥ // KMuk_16 //
+sevyaḥ śrīpatireva sarvajagatāmekāntataḥ sākṣiṇaḥ prahlādaśca vibhīṣaṇaśca karirāṭ pāñcālyahalyā dhruvaḥ // 16 //
 
 nāthe śrīpuruṣottame trijagatāmekādhipe cetasā sevye svasya padasya dātari pare nārāyaṇe tiṣṭhati /  
-yaṃ kaṃcitpuruṣādhamaṃ katipayagrāmeśamalpādarthadaṃ sevāyai mṛgayāmahe naramaho mūḍhā varākā vayam // KMuk_17 //
+yaṃ kaṃcitpuruṣādhamaṃ katipayagrāmeśamalpādarthadaṃ sevāyai mṛgayāmahe naramaho mūḍhā varākā vayam // 17 //
 
 bho lokāḥ śṛṇuta prasūtimaraṇavyādheścikitsāmimāṃ yogajñāḥ samudāharanti munayo yāṃ yājñavalkyādayaḥ /  
-antarjyotirameyamekamamṛtaṃ kṛṣṇākhyamāpīyatāṃ yatpītaṃ paramauṣadhaṃ vitanute nirvāṇamātyantikam // KMuk_18 //
+antarjyotirameyamekamamṛtaṃ kṛṣṇākhyamāpīyatāṃ yatpītaṃ paramauṣadhaṃ vitanute nirvāṇamātyantikam // 18 //
 
 baddhenāñjalinā natena śirasā gātraiḥ saromodgamaiḥ kaṇṭhena savaragadgadena nayanenodgīrṇabāṣpāmbunā /  
-nityaṃ tvaccaraṇāravindayugaladhyānāmṛtāsvādināmasmākaṃ sarasīruhākṣa satataṃ saṃpadyatāṃ jīvitam // KMuk_19 //
+nityaṃ tvaccaraṇāravindayugaladhyānāmṛtāsvādināmasmākaṃ sarasīruhākṣa satataṃ saṃpadyatāṃ jīvitam // 19 //
 
 tattvaṃ bruvāṇāni paraṃ parasmādaho kṣarantīva sudhāṃ padāni /  
-āvartaya prāñjalirasmi jihve nāmāni nārāyaṇagocarāṇi // KMuk_20 //
+āvartaya prāñjalirasmi jihve nāmāni nārāyaṇagocarāṇi // 20 //
 
 idaṃ śarīraṃ pariṇāmapeśalaṃ patatyavaśyaṃ ślathasaṃdhi jarjaram /  
-kimauṣadhaiḥ kliśyasi mūḍha durmate nirāmayaṃ kṛṣṇarasāyanaṃ piba // KMuk_21 //
+kimauṣadhaiḥ kliśyasi mūḍha durmate nirāmayaṃ kṛṣṇarasāyanaṃ piba // 21 //
 
 śrīmannāma procya nārāyaṇākhyaṃ yena prāptā vāñchitaṃ pāpino 'pi /  
-hā naḥ pūrvaṃ vākpravṛttā na tasmiṃstena prāptaṃ garbhavāsādiduḥkham // KMuk_22 //
+hā naḥ pūrvaṃ vākpravṛttā na tasmiṃstena prāptaṃ garbhavāsādiduḥkham // 22 //
 
 mā drākṣaṃ kṣīṇapuṇyānkṣaṇamapi bhavato bhaktihīnānpadābje mā śrauṣaṃ śravyabaddhaṃ tava caritamapāsyānyadākhyānajātam /  
-mā sprākṣaṃ mādhava tvāmapi bhuvanapate cetasāpahnuvānaṃ mā bhūvaṃ tvatsaparyāvyatikararahito janmajanmāntare 'pi // KMuk_23 //
+mā sprākṣaṃ mādhava tvāmapi bhuvanapate cetasāpahnuvānaṃ mā bhūvaṃ tvatsaparyāvyatikararahito janmajanmāntare 'pi // 23 //
 
 madana parihara sthitiṃ madīye manasi mukundapadāravindadhāmni /  
-haranayanakṛśānunā kṛśo 'si smarasi na cakraparākramaṃ murāreḥ // KMuk_24 //
+haranayanakṛśānunā kṛśo 'si smarasi na cakraparākramaṃ murāreḥ // 24 //
 
 dārā vārākaravarasutā te 'ṅgajo 'yaṃ viriñcaḥ stotā vedastava suragaṇo bhṛtyavargaḥ prasādaḥ /  
-muktirmadhye jagadavikalaṃ tāvake devakī te mātā mittraṃ balaripusutastattvato 'nyanna jāne // KMuk_25 //
+muktirmadhye jagadavikalaṃ tāvake devakī te mātā mittraṃ balaripusutastattvato 'nyanna jāne // 25 //
 
 jihve kīrtaya keśavaṃ muraripuṃ ceto bhaja śrīdharaṃ pāṇidvandva samarcayācyutakathāṃ śrotradvaya tvaṃ śruṇu /  
-kṛṣṇaṃ lokaya locanadvaya harergacchāṅghriyugmālayaṃ jighra ghrāṇa mukundapādatulasīṃ murdhannamādhokṣajam // KMuk_26 //
+kṛṣṇaṃ lokaya locanadvaya harergacchāṅghriyugmālayaṃ jighra ghrāṇa mukundapādatulasīṃ murdhannamādhokṣajam // 26 //
 
 yatkṛṣṇapraṇipātadhūlidhavalaṃ tadvai śiraḥ syācchubhaṃ te netre tamasojjhite surucire yābhyāṃ harirdṛśyate /  
-sā buddhirniyamairyamaiśca vimalā yā mādhavadhyāyinī sā jihvāmṛtavarṣiṇī pratipadaṃ yā stauti nārāyaṇam // KMuk_27 //
+sā buddhirniyamairyamaiśca vimalā yā mādhavadhyāyinī sā jihvāmṛtavarṣiṇī pratipadaṃ yā stauti nārāyaṇam // 27 //
 
 bhaktadveṣibhujaṃgagāruḍamaṇistrailokyarakṣāmaṇirgopīlocanacātakāmbudamaṇiḥ saundaryamudrāmaṇiḥ /  
-śrīkāntāmaṇirukmiṇīghanakucadvandvaikabhūṣāmaṇiḥ śreyo dhyeyaśikhāmṇirdiśatu no gopālacūḍāmaṇiḥ // KMuk_28 //
+śrīkāntāmaṇirukmiṇīghanakucadvandvaikabhūṣāmaṇiḥ śreyo dhyeyaśikhāmṇirdiśatu no gopālacūḍāmaṇiḥ // 28 //
 
 śatrucchedaikamantraṃ sakalamupaniṣadvākyasaṃpūjyamantraṃ saṃsārottāramantraṃ samuditamanasāṃ saṅganiryāṇamantram /  
-sarvaiśvaryaikamantraṃ vyasanabhujagasaṃdaṣṭasaṃtrāṇamantraṃ jihve śrīkṛṣṇamantraṃ japa japa satataṃ janmasāphalyamantram // KMuk_29 //
+sarvaiśvaryaikamantraṃ vyasanabhujagasaṃdaṣṭasaṃtrāṇamantraṃ jihve śrīkṛṣṇamantraṃ japa japa satataṃ janmasāphalyamantram // 29 //
 
 vyāmohoddalanauṣadhaṃ munimanovṛttipravṛttyauṣadhaṃ daityānarthakarauṣadhaṃ trijagatāṃ saṃjīvanaikauṣadham /  
-bhaktārtipraśamauṣadhaṃ bhavabhayapradhvaṃsi divyauṣadhaṃ śreyaḥprāptikarauṣadhaṃ piba manaḥ śrīkṛṣṇanāmauṣadham // KMuk_30 //
+bhaktārtipraśamauṣadhaṃ bhavabhayapradhvaṃsi divyauṣadhaṃ śreyaḥprāptikarauṣadhaṃ piba manaḥ śrīkṛṣṇanāmauṣadham // 30 //
 
 āścaryametaddhi manuṣyaloke sudhāṃ parityajya viṣaṃ pibanti /  
-nāmāni nārāyaṇagocarāṇi tyaktvānyavācaḥ kuhakāḥ paṭhanti // KMuk_31 //
+nāmāni nārāyaṇagocarāṇi tyaktvānyavācaḥ kuhakāḥ paṭhanti // 31 //
 
 lāṭīnetrapuṭīpayodharaghaṭīrevātaṭīduṣkuṭīpāṭīradrumavarṇanena kavibhirmūḍhairdinaṃ nīyate /  
-govindeti janārdaneti jagatāṃ nātheti kṛṣṇeti ca vyāhāraiḥ samayastadekamanasāṃ puṃsāmatikrāmati // KMuk_32 //
+govindeti janārdaneti jagatāṃ nātheti kṛṣṇeti ca vyāhāraiḥ samayastadekamanasāṃ puṃsāmatikrāmati // 32 //
 
 ayācyamakreyamayātayāmamapācyamakṣayyamadurbharaṃ me /  
-astyeva pātheyamitaḥ prayāṇe śrīkṛṣṇanāmamṛtabhāgadheyam // KMuk_33 //
+astyeva pātheyamitaḥ prayāṇe śrīkṛṣṇanāmamṛtabhāgadheyam // 33 //
 
 yasya priyau śrutadharau kavilokagītau mittre dvijanmaparivāraśivāvabhūtām /  
-tenāmbujākṣacaraṇāmbujaṣaṭpadena rājñā kṛtā stutiriyaṃ kulaśekhareṇa // KMuk_34 //
+tenāmbujākṣacaraṇāmbujaṣaṭpadena rājñā kṛtā stutiriyaṃ kulaśekhareṇa // 34 //
 
 iti śrīkulaśekharanṛpativiracitā mukundamālā samāptā /

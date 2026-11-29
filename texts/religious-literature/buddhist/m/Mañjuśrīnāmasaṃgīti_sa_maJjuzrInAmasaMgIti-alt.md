@@ -3,19 +3,17 @@ title: Mañjuśrīnāmasaṃgīti
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_maJjuzrInAmasaMgIti-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maJjuzrInAmasaMgIti-alt.xml
-source_edition: 'Davidson, Ronald M.: "The Litany of Names of Manjusri. Text and Translation
-  of the Manjusrinamasamgiti", Tantric and Taoist Studies in Honour of R. A. Stein,
-  Mélanges Chinois et Bouddhique, vol. XX, (Brüssel 1981), pp. 1-69.'
+source_edition: 'Davidson, Ronald M.: "The Litany of Names of Manjusri. Text and Translation of the Manjusrinamasamgiti", Tantric and Taoist Studies in Honour of R. A. Stein, Mélanges Chinois et Bouddhique, vol. XX, (Brüssel 1981), pp. 1-69.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -27,536 +25,548 @@ keywords:
 namo mañjuśrīkumārabhūtāya
 
 atha vajradharaḥ śrīmān durdāntadamakaḥ paraḥ  
-trilokavijayī vīro guhyarāṭ kuliśeśvaraḥ //
+trilokavijayī vīro guhyarāṭ kuliśeśvaraḥ // 1 //
 
 vibuddhapuṇḍarīkākṣaḥ protphullakamalānanaḥ  
-prollālayan vajravaraṃ svakareṇa muhur muhuḥ //
+prollālayan vajravaraṃ svakareṇa muhur muhuḥ // 2 //
 
 bhṛkuṭītaraṅgapramukhair anantair vajrapāṇibhiḥ  
-durdāntadamakair vīrair vīrabībhatsarūpibhiḥ //
+durdāntadamakair vīrair vīrabībhatsarūpibhiḥ // 3 //
 
 ullālayadbhiḥ svakaraiḥ prasphuradvajrakoṭibhiḥ  
-prajñopāyamahākaruṇājagadarthakaraiḥ paraiḥ //
+prajñopāyamahākaruṇājagadarthakaraiḥ paraiḥ // 4 //
 
 hṛṣṭatuṣṭāśayair muditaiḥ krodhavigraharūpibhiḥ  
-buddhakṛtyakarair nāthaiḥ sārdhaṃ praṇatavigrahaiḥ //
+buddhakṛtyakarair nāthaiḥ sārdhaṃ praṇatavigrahaiḥ // 5 //
 
 praṇamya nāthaṃ saṃbuddhaṃ bhagavantaṃ tathāgatam  
-kṛtāñjalipuṭo bhūtvā idam āha sthito 'grataḥ //
+kṛtāñjalipuṭo bhūtvā idam āha sthito 'grataḥ // 6 //
 
 maddhitāya mamārthāya anukampāya me vibho  
-māyājālābhisaṃbodher yathā lābhī bhavāmy ahaṃ //
+māyājālābhisaṃbodher yathā lābhī bhavāmy ahaṃ // 7 //
 
 ajñānapaṅkamagnānāṃ kleśavyākulacetasāṃ  
-hitāya sarvasatvānām anuttaraphalāptaye //
+hitāya sarvasatvānām anuttaraphalāptaye // 8 //
 
 prakāśayatu saṃbuddho bhagavāṃ śāstā jagadguruḥ  
-mahāsamayatatvajña indriyāśayavit paraḥ //
+mahāsamayatatvajña indriyāśayavit paraḥ // 9 //
 
 bhagavajjñānakāyasya mahoṣṇīṣasya gīṣpateḥ  
-mañjuśrījñānasatvasya jñānamūrteḥ svayaṃbhuvaḥ //
+mañjuśrījñānasatvasya jñānamūrteḥ svayaṃbhuvaḥ // 10 //
 
 gambhīrārthām udārārthāṃ mahārthām asamāṃ śivāṃ  
-ādimadhyāntakalyāṇīṃ nāmasaṃgītim uttamāṃ //
+ādimadhyāntakalyāṇīṃ nāmasaṃgītim uttamāṃ // 11 //
 
 yātītair bhāṣitā buddhair bhāṣiṣyante hy anāgatāḥ  
-pratyutpannāś ca saṃbuddhā yāṃ bhāṣante punaḥ punaḥ //
+pratyutpannāś ca saṃbuddhā yāṃ bhāṣante punaḥ punaḥ // 12 //
 
 māyājālamahātantre yā cāsmiṃ saṃpragīyate  
-mahāvajradharair hṛṣṭair ameyair mantradhāribhiḥ //
+mahāvajradharair hṛṣṭair ameyair mantradhāribhiḥ // 13 //
 
 ahaṃ caināṃ dhārayiṣyāmy ā niryāṇād dṛḍhāśayaḥ  
-yathā bhavāmy ahaṃ nātha sarvasaṃbuddhaguhyadhṛk //
+yathā bhavāmy ahaṃ nātha sarvasaṃbuddhaguhyadhṛk // 14 //
 
 prakāśayiṣye satvānāṃ yathāśayaviśeṣataḥ  
-aśeṣakleśanāśāya aśeṣājñānahānaye //
+aśeṣakleśanāśāya aśeṣājñānahānaye // 15 //
 
 evam adhyeṣya guhyendro vajrapāṇis tathāgataṃ  
-kṛtāñjalipuṭo bhūtvā prahvakāyasthito 'grataḥ //
+kṛtāñjalipuṭo bhūtvā prahvakāyasthito 'grataḥ // 16 //
 
 adhyeṣaṇāgāthāḥ ṣoḍaśa
 
 atha śākyamunir bhagavāṃ saṃbuddho dvipadottamaḥ  
-nirṇamayyāyatāṃ sphītāṃ svajihvāṃ svamukhāc chubhāṃ //
+nirṇamayyāyatāṃ sphītāṃ svajihvāṃ svamukhāc chubhāṃ // 17 //
 
 smitaṃ saṃdarśya lokānām apāyatrayaśodhanaṃ  
-trailokyābhāsakaraṇaṃ caturmārāriśāsanaṃ //
+trailokyābhāsakaraṇaṃ caturmārāriśāsanaṃ // 18 //
 
 trilokam āpūrayantyā brāhmyā madhurayā girā  
-pratyabhāṣata guhyendraṃ vajrapāṇiṃ mahābalaṃ //
+pratyabhāṣata guhyendraṃ vajrapāṇiṃ mahābalaṃ // 19 //
 
 sādhu vajradharaḥ śrīmāṃ sādhu te vajrapāṇaye  
-yas tvaṃ jagaddhitārthāya mahākaruṇayānvitaḥ //
+yas tvaṃ jagaddhitārthāya mahākaruṇayānvitaḥ // 20 //
 
 mahārthāṃ nāmasaṃgītiṃ pavitrām aghanāśanīṃ  
-mañjuśrījñānakāyasya mattaḥ śrotuṃ samudyataḥ //
+mañjuśrījñānakāyasya mattaḥ śrotuṃ samudyataḥ // 21 //
 
 tat sādhu deśayāmy eṣa ahaṃ te guhyakādhipaḥ  
-śṛṇu tvam ekāgramanās tat sādhu bhagavann iti //
+śṛṇu tvam ekāgramanās tat sādhu bhagavann iti // 22 //
 
 prativacanagāthāḥ ṣaṭ
 
 atha śākyamunir bhagavāṃ savakalaṃ mantrakulaṃ mahat  
-mantravidyādharakulaṃ vyavalokya kulatrayaṃ //
+mantravidyādharakulaṃ vyavalokya kulatrayaṃ // 23 //
 
 lokalokottarakulaṃ lokālokakulaṃ mahat  
-mahāmudrākulaṃ cāgryaṃ mahoṣṇīṣakulaṃ mahat //
+mahāmudrākulaṃ cāgryaṃ mahoṣṇīṣakulaṃ mahat // 24 //
 
 ṣaṭkulāvalokanagāthe dve
 
 imāṃ ṣaḍmantrarājānaṃ saṃyuktām advayodayāṃ  
-anutpādadharmiṇīṃ gāthāṃ bhāṣate sma girāṃ pateḥ //
+anutpādadharmiṇīṃ gāthāṃ bhāṣate sma girāṃ pateḥ // 25 //
 
 a ā i ī u ū e ai o au aṃ aḥ sthito hṛdi  
-jñānamūrtir ahaṃ buddho buddhānāṃ tryadhvavartināṃ //
+jñānamūrtir ahaṃ buddho buddhānāṃ tryadhvavartināṃ // 26 //
 
 oṃ vajratīkṣṇaduḥkhacchedaprajñājñānamūrtaye |  
-jñānakāyavāgīśvaraarapacanāye te namaḥ ||
+jñānakāyavāgīśvaraarapacanāye te namaḥ || 27 ||
 
 māyājālābhisaṃbodhikramagāthās tisraḥ ||
 
 tadyathā bhagavāṃ buddhaḥ saṃbuddho 'kārasaṃbhavaḥ  
-akāraḥ sarvavarṇāgryo mahārthaḥ paramākṣaraḥ //
+akāraḥ sarvavarṇāgryo mahārthaḥ paramākṣaraḥ // 28 //
 
 mahāprāṇo hy anutpādo vāgudāhāravarjitaḥ  
-sarvābhilāpahetvagryaḥ sarvavāksuprabhāsvaraḥ //
+sarvābhilāpahetvagryaḥ sarvavāksuprabhāsvaraḥ // 29 //
 
 mahāmahamahārāgaḥ sarvasatvaratiṃkaraḥ  
-mahāmahamahādveṣaḥ sarvakleśamahāripuḥ //
+mahāmahamahādveṣaḥ sarvakleśamahāripuḥ // 30 //
 
 mahāmahamahāmoho mūḍhadhīmohasūdanaḥ  
-mahāmahamahākrodho mahākrodharipur mahān //
+mahāmahamahākrodho mahākrodharipur mahān // 31 //
 
 mahāmahamahālobhaḥ sarvalobhanisūdanaḥ  
-mahākāmo mahāsaukhyo mahāmodo mahāratiḥ //
+mahākāmo mahāsaukhyo mahāmodo mahāratiḥ // 32 //
 
 mahārūpo mahākāyo mahāvarṇo mahāvapuḥ  
-mahānāma mahodāro mahāvipulamaṇḍalaḥ //
+mahānāma mahodāro mahāvipulamaṇḍalaḥ // 33 //
 
 mahāprajñāyudhadharo mahākleśāṅkuśo 'graṇīḥ  
-mahāyaśā mahākīrtir mahājyotir mahādyutiḥ //
+mahāyaśā mahākīrtir mahājyotir mahādyutiḥ // 34 //
 
 mahāmāyādharo vidvān mahāmāyārthasādhakaḥ  
-mahāmāyāratirato mahāmāyendrajālikaḥ //
+mahāmāyāratirato mahāmāyendrajālikaḥ // 35 //
 
 mahādānapatiḥ śreṣṭho mahāśīladharo 'graṇīḥ  
-mahākṣāntidharo dhīro mahāvīryaparākramaḥ //
+mahākṣāntidharo dhīro mahāvīryaparākramaḥ // 36 //
 
 mahādhyānasamādhistho mahāprajñāśarīradhṛk  
-mahābalo mahopāyaḥ praṇidhijñānasāgaraḥ //
+mahābalo mahopāyaḥ praṇidhijñānasāgaraḥ // 37 //
 
 mahāmaitrīmayo 'meyo mahākāruṇiko 'gradhīḥ  
-mahāprajño mahādhīmāṃ mahopāyo mahākṛtiḥ //
+mahāprajño mahādhīmāṃ mahopāyo mahākṛtiḥ // 38 //
 
 mahāṛddhibalopeto mahāvego mahājavaḥ  
-maharddhiko maheśākhyo mahābalaparākramaḥ //
+maharddhiko maheśākhyo mahābalaparākramaḥ // 39 //
 
 mahābhavādrisaṃbhettā mahāvajradharo ghanaḥ  
-mahākrūro mahāraudro mahābhayabhayaṃkaraḥ //
+mahākrūro mahāraudro mahābhayabhayaṃkaraḥ // 40 //
 
 mahāvidyottamo nātho mahāmantrottamo guruḥ  
-mahāyānanayārūḍho mahāyānanayottamaḥ //
+mahāyānanayārūḍho mahāyānanayottamaḥ // 41 //
 
 vajradhātumahāmaṇḍalagāthāś caturdaśa ||
 
 mahāvairocano buddho mahāmaunī mahāmuniḥ  
-mahāmantranayodbhūto mahāmantranayātmakaḥ //
+mahāmantranayodbhūto mahāmantranayātmakaḥ // 42 //
 
 daśapāramitāprāpto daśapāramitāśrayaḥ  
-daśapāramitāśuddhir daśapāramitānayaḥ //
+daśapāramitāśuddhir daśapāramitānayaḥ // 43 //
 
 daśabhūmīśvaro nātho daśabhūmipratiṣṭhitaḥ  
-daśajñānaviśuddhātmā daśajñānaviśuddhadhṛk //
+daśajñānaviśuddhātmā daśajñānaviśuddhadhṛk // 44 //
 
 daśākāro daśārthārtho munīndro daśabalo vibhuḥ  
-aśeṣaviśvārthakaro daśākāravaśī mahān //
+aśeṣaviśvārthakaro daśākāravaśī mahān // 45 //
 
 anādhir niṣprapañcātmā śuddhātmā tathatātmakaḥ  
-bhūtavādī yathāvādī tathākārī ananyavāk //
+bhūtavādī yathāvādī tathākārī ananyavāk // 46 //
 
 advayo 'dvayavādī ca bhūtakoṭivyavasthitaḥ  
-nairātmyasiṃhanirnāda kutīrthyamṛgabhīkaraḥ //
+nairātmyasiṃhanirnāda kutīrthyamṛgabhīkaraḥ // 47 //
 
 sarvatrago 'moghagatis tathāgatamanojavaḥ  
-jino jitārir vijayī cakravartī mahābalaḥ //
+jino jitārir vijayī cakravartī mahābalaḥ // 48 //
 
 gaṇamukhyo gaṇācāryo gaṇeśo gaṇapatir vaśī  
-mahānubhāvo dhaureyo 'nanyaneyo mahānayaḥ //
+mahānubhāvo dhaureyo 'nanyaneyo mahānayaḥ // 49 //
 
 vāgīśo vākpatir vāgmī vācaspatir anantagīḥ  
-satyavāk satyavādī ca catuḥsatyopadeśakaḥ //
+satyavāk satyavādī ca catuḥsatyopadeśakaḥ // 50 //
 
 avaivartiko hy anāgāmī khaḍgaḥ pratyekanāyakaḥ  
-nānāniryāṇaniryāto mahābhūtaikakāraṇaḥ //
+nānāniryāṇaniryāto mahābhūtaikakāraṇaḥ // 51 //
 
 arhan kṣīṇāsravo bhikṣur vītarāgo jitendriyaḥ  
-kṣemaprāpto 'bhayaprāptaḥ śītībhūto hy anāvilaḥ //
+kṣemaprāpto 'bhayaprāptaḥ śītībhūto hy anāvilaḥ // 52 //
 
 vidyācaraṇasaṃpannaḥ sugato lokavit paraḥ  
-nirmamo nirahaṃkāraḥ satyadvayanaye sthitaḥ //
+nirmamo nirahaṃkāraḥ satyadvayanaye sthitaḥ // 53 //
 
 saṃsārapārakoṭisthaḥ kṛtakṛtyaḥ sthale sthitaḥ  
-kaivalyajñānaniṣṭhyūtaḥ prajñāśastro vidāraṇaḥ //
+kaivalyajñānaniṣṭhyūtaḥ prajñāśastro vidāraṇaḥ // 54 //
 
 saddharmo dharmarāḍ bhāsvāṃ lokālokakaraḥ paraḥ  
-dharmeśvaro dharmarājā śreyomārgopadeśakaḥ //
+dharmeśvaro dharmarājā śreyomārgopadeśakaḥ // 55 //
 
 siddhārthaḥ siddhasaṃkalpaḥ sarvasaṃkalpavarjitaḥ  
-nirvikalpo 'kṣayo dhātur dharmadhātuḥ paro 'vyayaḥ //
+nirvikalpo 'kṣayo dhātur dharmadhātuḥ paro 'vyayaḥ // 56 //
 
 puṇyavān puṇyasaṃbhāro jñānaṃ jñānākaraṃ mahat  
-jñānavān sadasajjñānī saṃbhāradvayasaṃbhṛtaḥ //
+jñānavān sadasajjñānī saṃbhāradvayasaṃbhṛtaḥ // 57 //
 
 śāśvato viśvarāḍ yogī dhyānaṃ dhyeyo dhiyāṃ patiḥ  
-pratyātmavedyo hy acalaḥ paramādyas trikāyadhṛk //
+pratyātmavedyo hy acalaḥ paramādyas trikāyadhṛk // 58 //
 
 pañcakāyātmako buddhaḥ pañcajñānātmako vibhuḥ  
-pañcabuddhātmamakuṭaḥ pañcacakṣur asaṅgadhṛk //
+pañcabuddhātmamakuṭaḥ pañcacakṣur asaṅgadhṛk // 59 //
 
 janakaḥ sarvabuddhānāṃ buddhaputraḥ paro varaḥ  
-prajñābhavodbhavo 'yonir dharmayonir bhavāntakṛt //
+prajñābhavodbhavo 'yonir dharmayonir bhavāntakṛt // 60 //
 
 ghanaikasāro vajrātmā sadyojāto jagatpatiḥ  
-gaganodbhavaḥ svayaṃbhūḥ prajñājñānānalo mahān //
+gaganodbhavaḥ svayaṃbhūḥ prajñājñānānalo mahān // 61 //
 
 vairocano mahādīptir jñānajyotir virocanaḥ  
-jagatpradīpo jñānolko mahātejāḥ prabhāsvaraḥ //
+jagatpradīpo jñānolko mahātejāḥ prabhāsvaraḥ // 62 //
 
 vidyārājo 'gramantreśo mantrarājā mahārthakṛt  
-mahoṣṇīṣo 'dbhutoṣṇīṣo viśvadarśī viyatpatiḥ //
+mahoṣṇīṣo 'dbhutoṣṇīṣo viśvadarśī viyatpatiḥ // 63 //
 
 sarvabuddhātmabhāvāgryo jagadānandalocanaḥ  
-viśvarūpī vidhātā ca pūjyo mānyo mahāṛṣiḥ //
+viśvarūpī vidhātā ca pūjyo mānyo mahāṛṣiḥ // 64 //
 
 kulatrayadharo mantrī mahāsamayamantradhṛk  
-ratnatrayadharaḥ śreṣṭhas triyānottamadeśakaḥ //
+ratnatrayadharaḥ śreṣṭhas triyānottamadeśakaḥ // 65 //
 
 amoghapāśo vijayī vajrapāśo mahāgrahaḥ  
-vajrāṅkuśo mahāpāśo vajrabhairavabhīkaraḥ //
+vajrāṅkuśo mahāpāśo vajrabhairavabhīkaraḥ // 66 //
 
 suviśuddhadharmadhātujñānagāthāḥ pādonapañcaviṃśatiḥ ||
 
 krodharāṭ ṣaṇmukho bhīmaḥ ṣaḍnetraḥ ṣaḍbhujo balī  
-daṃṣṭrākarālakaṅkālo halāhalaśatānanaḥ //
+daṃṣṭrākarālakaṅkālo halāhalaśatānanaḥ // 67 //
 
 yamāntako vighnarāḍ vajravego bhayaṃkaraḥ  
-vighuṣṭavajro hṛdvajro māyāvajro mahodaraḥ //
+vighuṣṭavajro hṛdvajro māyāvajro mahodaraḥ // 68 //
 
 kuliśeśo vajrayonir vajramaṇḍo nabhopamaḥ  
-acalaikajaṭāṭopo gajacarmapaṭārdradhṛk //
+acalaikajaṭāṭopo gajacarmapaṭārdradhṛk // 69 //
 
 hāhākāro mahāghoro hīhīkāro bhayānakaḥ  
-aṭṭahāso mahāhāso vajrahāso mahāravaḥ //
+aṭṭahāso mahāhāso vajrahāso mahāravaḥ // 70 //
 
 vajrasatvo mahāsatvo vajrarājo mahāsukhaḥ  
-vajracaṇḍo mahāmodo vajrahūṃkārahūṃkṛtiḥ //
+vajracaṇḍo mahāmodo vajrahūṃkārahūṃkṛtiḥ // 71 //
 
 vajrabāṇāyudhadharo vajrakhaḍgo nikṛntanaḥ  
-viśvavajradharo vajrī ekavajrī raṇaṃjahaḥ //
+viśvavajradharo vajrī ekavajrī raṇaṃjahaḥ // 72 //
 
 vajrajvālākarālākṣo vajrajvālāśiroruhaḥ  
-vajrāveśo mahāveśaḥ śatākṣo vajralocanaḥ //
+vajrāveśo mahāveśaḥ śatākṣo vajralocanaḥ // 73 //
 
 vajraromāṅkuratanur vajraromaikavigrahaḥ  
-vajrakoṭinakhārambho vajrasāraghanacchaviḥ //
+vajrakoṭinakhārambho vajrasāraghanacchaviḥ // 74 //
 
 vajramālādharaḥ śrīmāṃ vajrābharaṇabhūṣitaḥ  
-hāhāṭṭahāsa nirghoṣo vajraghoṣaḥ ṣaḍakṣaraḥ //
+hāhāṭṭahāsa nirghoṣo vajraghoṣaḥ ṣaḍakṣaraḥ // 75 //
 
 mañjughoṣo mahānādas trailokyaikavaro mahān  
-ākāśadhātuparyanto ghoṣo ghoṣavatāṃ varaḥ //
+ākāśadhātuparyanto ghoṣo ghoṣavatāṃ varaḥ // 76 //
 
 ādarśajñānagāthāḥ pādonasārdhadaśa ||
 
 tathātābhūtanairātmyaṃ bhūtakoṭir anakṣaraḥ  
-śūnyatāvādivṛṣabho gambhīrodāragarjanaḥ //
+śūnyatāvādivṛṣabho gambhīrodāragarjanaḥ // 77 //
 
 dharmaśaṅkho mahāśabdo dharmagaṇḍī mahāraṇaḥ  
-apratiṣṭhitanirvāṇo daśadigdharmadundubhiḥ //
+apratiṣṭhitanirvāṇo daśadigdharmadundubhiḥ // 78 //
 
 arūpo rūpavān agryo nānārūpo manomayaḥ  
-sarvarūpāvabhāsaśrīr aśeṣapratibimbadhṛk //
+sarvarūpāvabhāsaśrīr aśeṣapratibimbadhṛk // 79 //
 
 apradhṛṣyo maheśākhyas traidhātukamaheśvaraḥ  
-samucchritāryamārgastho dharmaketur mahodayaḥ //
+samucchritāryamārgastho dharmaketur mahodayaḥ // 80 //
 
 trailokyaikakumārāṅgaḥ sthaviro vṛddhaḥ prajāpatiḥ  
-dvātriṃśallakṣaṇadharaḥ kāntas trailokyasundaraḥ //
+dvātriṃśallakṣaṇadharaḥ kāntas trailokyasundaraḥ // 81 //
 
 lokajñānaguṇācāryo lokācāryo viśāradaḥ  
-nāthas trātā trilokāptaḥ śaraṇaṃ tāyī niruttaraḥ //
+nāthas trātā trilokāptaḥ śaraṇaṃ tāyī niruttaraḥ // 82 //
 
 gaganābhogasaṃbhogaḥ sarvajñajñānasāgaraḥ  
-avidyāṇḍakośasaṃbhettā bhavapañjaradāraṇaḥ //
+avidyāṇḍakośasaṃbhettā bhavapañjaradāraṇaḥ // 83 //
 
 śamitāśeṣasaṃkleśaḥ saṃsārārṇavapāragaḥ  
-jñānābhiṣekamakuṭaḥ samyaksaṃbuddhabhūṣaṇaḥ //
+jñānābhiṣekamakuṭaḥ samyaksaṃbuddhabhūṣaṇaḥ // 84 //
 
 triduḥkhaduḥkhaśamanas tryanto 'nantas trimuktigaḥ  
-sarvāvaraṇanirmukta ākāśasamatāṃgataḥ //
+sarvāvaraṇanirmukta ākāśasamatāṃgataḥ // 85 //
 
 sarvakleśamalātītas tryadhvānadhvagatiṃgataḥ  
-sarvasatvamahānāgo guṇaśekharaśekharaḥ //
+sarvasatvamahānāgo guṇaśekharaśekharaḥ // 86 //
 
 sarvopadhivinirmukto vyomavartmani susthitaḥ  
-mahācintāmaṇidharaḥ sarvaratnottamo vibhuḥ //
+mahācintāmaṇidharaḥ sarvaratnottamo vibhuḥ // 87 //
 
 mahākalpataruḥ sphīto mahābhadraghaṭottamaḥ  
-sarvasatvārthakṛt kartā hitaiṣī satvavatsalaḥ //
+sarvasatvārthakṛt kartā hitaiṣī satvavatsalaḥ // 88 //
 
 śubhāśubhajñaḥ kālajñaḥ samayajñaḥ samayī vibhuḥ  
-satvendriyajño velajño vimuktitrayakovidaḥ //
+satvendriyajño velajño vimuktitrayakovidaḥ // 89 //
 
 guṇī guṇajño dharmajñaḥ praśasto maṅgalodayaḥ  
-sarvamaṅgalamāṅgalyaḥ kīrtir lakṣmīr yaśaḥ śubhaḥ //
+sarvamaṅgalamāṅgalyaḥ kīrtir lakṣmīr yaśaḥ śubhaḥ // 90 //
 
 mahotsavo mahāśvāso mahānando mahāratiḥ  
-satkāraḥ satkṛtir bhūtiḥ pramodaḥ śrīr yaśaspatiḥ //
+satkāraḥ satkṛtir bhūtiḥ pramodaḥ śrīr yaśaspatiḥ // 91 //
 
 vareṇyo varadaḥ śreṣṭhaḥ śaraṇyaḥ śaraṇottamaḥ  
-mahābhayāriḥ pravaro niḥśeṣabhayanāśanaḥ //
+mahābhayāriḥ pravaro niḥśeṣabhayanāśanaḥ // 92 //
 
 śikhī śikhaṇḍī jaṭilo jaṭī mauṇḍī kirīṭimān  
-pañcānanaḥ pañcaśikhaḥ pañcacīrakaśekharaḥ //
+pañcānanaḥ pañcaśikhaḥ pañcacīrakaśekharaḥ // 93 //
 
 mahāvratadharo mauñjī brahmacārī vratottamaḥ  
-mahātapās taponiṣṭhaḥ snātako gautamo 'graṇīḥ //
+mahātapās taponiṣṭhaḥ snātako gautamo 'graṇīḥ // 94 //
 
 brahmavid brāhmaṇo brahmā brahmanirvāṇam āptavān  
-muktir mokṣo vimokṣāṅgo vimuktiḥ śāntatā śivaḥ //
+muktir mokṣo vimokṣāṅgo vimuktiḥ śāntatā śivaḥ // 95 //
 
 nirvāṇaṃ nirvṛtiḥ śāntiḥ śreyo niryāṇam antakaḥ  
-sukhaduḥkhāntakṛn niṣṭhā vairāgyam upadhikṣayaḥ //
+sukhaduḥkhāntakṛn niṣṭhā vairāgyam upadhikṣayaḥ // 96 //
 
 ajayo 'nupamo 'vyakto nirābhāso nirañjanaḥ  
-niṣkalaḥ sarvago vyāpī sūkṣmo bījam anāsravaḥ //
+niṣkalaḥ sarvago vyāpī sūkṣmo bījam anāsravaḥ // 97 //
 
 arajo virajo vimalo vāntadoṣo nirāmayaḥ  
-suprabuddho vibuddhātmā sarvajñaḥ sarvavit paraḥ //
+suprabuddho vibuddhātmā sarvajñaḥ sarvavit paraḥ // 98 //
 
 vijñānadharmatātīto jñānam advayarūpadhṛk  
-nirvikalpo nirābhogas tryadhvasaṃbuddhakāryakṛt //
+nirvikalpo nirābhogas tryadhvasaṃbuddhakāryakṛt // 99 //
 
 anādinidhano buddha ādibuddho niranyvayaḥ  
-jñānaikacakṣur amalo jñānamūrtis tathāgataḥ //
+jñānaikacakṣur amalo jñānamūrtis tathāgataḥ // 100 //
 
 vāgīśvaro mahāvādī vādirāḍ vādipuṃgavaḥ  
-vadatāṃ varo variṣṭho vādisiṃho 'parājitaḥ //
+vadatāṃ varo variṣṭho vādisiṃho 'parājitaḥ // 101 //
 
 samantadarśī prāmodyas tejomālī sudarśanaḥ  
-śrīvatsaḥ suprabho dīptir bhā bhāsurakaradyutiḥ //
+śrīvatsaḥ suprabho dīptir bhā bhāsurakaradyutiḥ // 102 //
 
 mahābhiṣagvaraḥ śreṣṭhaḥ śalyahartā niruttaraḥ  
-aśeṣabhaiṣajyataruḥ kleśavyādhimahāripuḥ //
+aśeṣabhaiṣajyataruḥ kleśavyādhimahāripuḥ // 103 //
 
 trailokyatilakaḥ kāntaḥ śrīmāṃ nakṣatramaṇḍalaḥ  
-daśadigvyomaparyanto dharmadhvajamahocchrayaḥ //
+daśadigvyomaparyanto dharmadhvajamahocchrayaḥ // 104 //
 
 jagacchatraikavipulo maitrīkaruṇāmaṇḍalaḥ  
-padmanarteśvaraḥ śrīmāṃ ratnacchatro mahāvibhuḥ //
+padmanarteśvaraḥ śrīmāṃ ratnacchatro mahāvibhuḥ // 105 //
 
 sarvabuddhamahārājā sarvabuddhātmabhāvadhṛk  
-sarvabuddhamahāyogaḥ sarvabuddhaikaśāsanaḥ //
+sarvabuddhamahāyogaḥ sarvabuddhaikaśāsanaḥ // 106 //
 
 vajraratnābhiṣekaśrīḥ sarvaratnādhipeśvaraḥ  
-sarvalokeśvarapatiḥ sarvavajradharādhipaḥ //
+sarvalokeśvarapatiḥ sarvavajradharādhipaḥ // 107 //
 
 sarvabuddhamahācittaḥ sarvabuddhamanogatiḥ  
-sarvabuddhamahākāyaḥ sarvabuddhasarasvatiḥ //
+sarvabuddhamahākāyaḥ sarvabuddhasarasvatiḥ // 108 //
 
 vajrasūryo mahāloko vajrendruvimalaprabhaḥ  
-virāgādimahārāgo viśvavarṇojjvalaprabhaḥ //
+virāgādimahārāgo viśvavarṇojjvalaprabhaḥ // 109 //
 
 saṃbuddhavajraparyaṅko buddhasaṃgītidharmadhṛk  
-buddhapadmodbhavaḥ śrīmāṃ sarvajñajñānakośadhṛk //
+buddhapadmodbhavaḥ śrīmāṃ sarvajñajñānakośadhṛk // 110 //
 
 viśvamāyādharo rājā buddhavidyādharo mahān  
-vajratīkṣṇo mahākhaḍgo viśuddhaḥ paramākṣaraḥ //
+vajratīkṣṇo mahākhaḍgo viśuddhaḥ paramākṣaraḥ // 111 //
 
 duḥkhacchedamahāyāno vajradharmamahāyudhaḥ  
-jinajig vajragāmbhīryo vajrabuddhir yathārthavit //
+jinajig vajragāmbhīryo vajrabuddhir yathārthavit // 112 //
 
 sarvapāramitāpūrī sarvabhūmivibhūṣaṇaḥ  
-viśuddhadharmanairātmyaṃ samyagjñānenduhṛtprabhaḥ //
+viśuddhadharmanairātmyaṃ samyagjñānenduhṛtprabhaḥ // 113 //
 
 māyājālamahodyogaḥ sarvatantrādhipaḥ paraḥ  
-aśeṣavajraparyaṅko niḥśeṣajñānakāyadhṛk //
+aśeṣavajraparyaṅko niḥśeṣajñānakāyadhṛk // 114 //
 
 samantabhadraḥ sumatiḥ kṣitigarbho jagaddhṛtiḥ  
-sarvabuddhamahāgarbho viśvanirmāṇacakradhṛk //
+sarvabuddhamahāgarbho viśvanirmāṇacakradhṛk // 115 //
 
 sarvabhāvasvabhāvāgryaḥ sarvabhāvasvabhāvadhṛk  
-anutpādadharmā viśvārthaḥ sarvadharmasvabhāvadhṛk //
+anutpādadharmā viśvārthaḥ sarvadharmasvabhāvadhṛk // 116 //
 
 ekakṣaṇamahāprājñaḥ sarvadharmāvabodhadhṛk  
-sarvadharmābhisamayo bhūtāntamunir agradhīḥ //
+sarvadharmābhisamayo bhūtāntamunir agradhīḥ // 117 //
 
 stimitaḥ suprasannātmā samyaksaṃbuddhabodhidhṛk  
-pratyakṣaḥ sarvabuddhānāṃ jñānārciḥ suprabhāsvaraḥ //
+pratyakṣaḥ sarvabuddhānāṃ jñānārciḥ suprabhāsvaraḥ // 118 //
 
 pratyavekṣaṇājñānagāthā dvācatvāriṃśat
 
 iṣṭārthasādhakaḥ paraḥ sarvāpāyaviśodhakaḥ  
-sarvasatvottamo nāthaḥ sarvasatvapramocakaḥ //
+sarvasatvottamo nāthaḥ sarvasatvapramocakaḥ // 119 //
 
 kleśasaṃgrāmaśūraikaḥ ajñānaripudarpahā  
-dhīḥ śṛṅgāradharaḥ śrīmān vīrabībhatsarūpadhṛk //
+dhīḥ śṛṅgāradharaḥ śrīmān vīrabībhatsarūpadhṛk // 120 //
 
 bāhudaṇḍaśatākṣepaḥ padanikṣepanartanaḥ  
-śrīmacchatabhujābhogo gaganābhoganartanaḥ //
+śrīmacchatabhujābhogo gaganābhoganartanaḥ // 121 //
 
 ekapādatalākrāntamahīmaṇḍatale sthitaḥ  
-brahmāṇḍaśikharākrāntapādāṅguṣṭhanakhe sthitaḥ //
+brahmāṇḍaśikharākrāntapādāṅguṣṭhanakhe sthitaḥ // 122 //
 
 ekārtho 'dvayadharmārthaḥ paramārtho 'vinaśvaraḥ  
-nānāvijñaptirūpārthaś cittavijñānasantati //
+nānāvijñaptirūpārthaś cittavijñānasantati // 123 //
 
 aśeṣabhāvārtharatiḥ śūnyatāratir agradhīḥ  
-bhavarāgādyatītaś ca bhavatrayamahāratiḥ //
+bhavarāgādyatītaś ca bhavatrayamahāratiḥ // 124 //
 
 śuddhaśubhrābhradhavalaḥ śaraccandrāṃśusuprabhaḥ  
-bālārkamaṇḍalacchāyo mahārāganakhaprabhaḥ //
+bālārkamaṇḍalacchāyo mahārāganakhaprabhaḥ // 125 //
 
 indranīlāgrasaccīro mahānīlakacāgradhṛk  
-mahāmaṇimayūkhaśrīr buddhanirmāṇabhūṣaṇaḥ //
+mahāmaṇimayūkhaśrīr buddhanirmāṇabhūṣaṇaḥ // 126 //
 
 lokadhātuśatākampī ṛddhipādamahākramaḥ  
-mahāsmṛtidharas tattvaś catuḥsmṛtisamādhirāṭ //
+mahāsmṛtidharas tattvaś catuḥsmṛtisamādhirāṭ // 127 //
 
 bodhyaṃgakusumāmodas tathāgataguṇodadhiḥ  
-aṣṭāṅgamārganayavit samyaksaṃbuddhamārgavit //
+aṣṭāṅgamārganayavit samyaksaṃbuddhamārgavit // 128 //
 
 sarvasatvamahāsaṅgo niḥsaṅgo gaganopamaḥ  
-sarvasatvamanojātaḥ sarvasatvamanojavaḥ //
+sarvasatvamanojātaḥ sarvasatvamanojavaḥ // 129 //
 
 sarvasatvendriyārthajñaḥ sarvasatvamanoharaḥ  
-pañcaskandhārthatatvajñaḥ pañcaskandhaviśuddhadhṛk //
+pañcaskandhārthatatvajñaḥ pañcaskandhaviśuddhadhṛk // 130 //
 
 sarvaniryāṇakoṭisthaḥ sarvaniryāṇakovidaḥ  
-sarvaniryāṇamārgasthaḥ sarvaniryāṇadeśakaḥ //
+sarvaniryāṇamārgasthaḥ sarvaniryāṇadeśakaḥ // 131 //
 
 dvādaśāṅgabhavotkhāto dvādaśākāraśuddhadhṛk  
-catuḥsatyanayākāro aṣṭajñānāvabodhadhṛk //
+catuḥsatyanayākāro aṣṭajñānāvabodhadhṛk // 132 //
 
 dvādaśākārasatyārthaḥ ṣoḍaśākāratattvavit  
-viṃśatyākārasaṃbodhir vibuddhaḥ sarvavit paraḥ //
+viṃśatyākārasaṃbodhir vibuddhaḥ sarvavit paraḥ // 133 //
 
 ameyabuddhanirmāṇakāyakoṭivibhāvakaḥ  
-sarvakṣaṇābhisamayaḥ sarvacittakṣaṇārthavit //
+sarvakṣaṇābhisamayaḥ sarvacittakṣaṇārthavit // 134 //
 
 nānāyānanayopāyajagadarthavibhāvakaḥ  
-yānatritayaniryāta ekayānaphale sthitaḥ //
+yānatritayaniryāta ekayānaphale sthitaḥ // 135 //
 
 kleśadhātuviśuddhātmā karmadhātukṣayaṃkaraḥ  
-oghodadhisamuttīrṇo yogakāntāraniḥsṛtaḥ //
+oghodadhisamuttīrṇo yogakāntāraniḥsṛtaḥ // 136 //
 
 kleśopakleśasaṃkleśasuprahīṇasavāsanaḥ  
-prajñopāyamahākaruṇā amoghajagadarthakṛt //
+prajñopāyamahākaruṇā amoghajagadarthakṛt // 137 //
 
 sarvasaṃjñāprahīṇārtho vijñānārtho nirodhadhṛk  
-sarvasatvamanoviṣayaḥ sarvasatvamanogatiḥ //
+sarvasatvamanoviṣayaḥ sarvasatvamanogatiḥ // 138 //
 
 sarvasatvamano 'ntasthas taccittasamatāṃgataḥ  
-sarvasatvamanohlādī sarvasatvamanoratiḥ //
+sarvasatvamanohlādī sarvasatvamanoratiḥ // 139 //
 
 siddhānto vibhramāpetaḥ sarvabhrāntivivarjitaḥ  
-niḥsandigdhamatis tryarthaḥ sarvārthas triguṇātmakaḥ //
+niḥsandigdhamatis tryarthaḥ sarvārthas triguṇātmakaḥ // 140 //
 
 pañcaskandhārthas triṣkālaḥ sarvakṣaṇavibhāvakaḥ  
-ekakṣaṇābhisaṃbuddhaḥ sarvabuddhasvabhāvadhṛk //
+ekakṣaṇābhisaṃbuddhaḥ sarvabuddhasvabhāvadhṛk // 141 //
 
 anaṅgakāyaḥ kāyāgryaḥ kāyakoṭivibhāvakaḥ  
-aśeṣarūpasaṃdarśī ratnaketur mahāmaṇiḥ //
+aśeṣarūpasaṃdarśī ratnaketur mahāmaṇiḥ // 142 //
 
 samatājñānagāthāś caturviṃśatiḥ
 
 sarvasaṃbuddhaboddhavyo buddhabodhir anuttaraḥ  
-anakṣaro mantrayonir mahāmantrakulatrayaḥ //
+anakṣaro mantrayonir mahāmantrakulatrayaḥ // 143 //
 
 sarvamantrārthajanako mahābindur anakṣaraḥ  
-pañcākṣaro mahāśūnyo binduśūnyaḥ śatākṣaraḥ //
+pañcākṣaro mahāśūnyo binduśūnyaḥ śatākṣaraḥ // 144 //
 
 sarvākāro nirākāraḥ ṣoḍaśārdhārdhabindudhṛk  
-akalaḥ kalanātītaś caturthadhyānakoṭidhṛk //
+akalaḥ kalanātītaś caturthadhyānakoṭidhṛk // 145 //
 
 sarvadhyānakalābhijñaḥ samādhikulagotravit  
-samādhikāyo kāyāgryaḥ sarvasaṃbhogakāyarāṭ //
+samādhikāyo kāyāgryaḥ sarvasaṃbhogakāyarāṭ // 146 //
 
 nirmāṇakāyo kāyāgryo buddhanirmāṇavaṃśadhṛk  
-daśadigviśvanirmāṇo yathāvajjagadarthakṛt //
+daśadigviśvanirmāṇo yathāvajjagadarthakṛt // 147 //
 
 devātidevo devendraḥ surendro dānavādhipaḥ  
-amarendraḥ suraguruḥ pramathaḥ pramatheśvaraḥ //
+amarendraḥ suraguruḥ pramathaḥ pramatheśvaraḥ // 148 //
 
 uttīrṇabhavakāntāra ekaḥ śāstā jagadguruḥ  
-prakhyāto daśadiglokadharmadānapatir mahān //
+prakhyāto daśadiglokadharmadānapatir mahān // 149 //
 
 maitrīsaṃnāhasaṃnaddhaḥ karuṇāvarmavarmitaḥ  
-prajñākhaḍgadhanurbāṇaḥ kleśājñānaraṇaṃjahaḥ //
+prajñākhaḍgadhanurbāṇaḥ kleśājñānaraṇaṃjahaḥ // 150 //
 
 mārārir mārajid vīraś caturmārabhayāntakṛt  
-sarvamāracamūjetā saṃbuddho lokanāyakaḥ //
+sarvamāracamūjetā saṃbuddho lokanāyakaḥ // 151 //
 
 vandyaḥ pūjyo 'bhivādyaś ca mānanīyaś ca nityaśaḥ  
-arcanīyatamo mānyo namasyaḥ paramo guruḥ //
+arcanīyatamo mānyo namasyaḥ paramo guruḥ // 152 //
 
 trailokyaikakramagatir vyomaparyantavikramaḥ  
-traividyaḥ śrotriyaḥ pūtaḥ ṣaḍabhijñaḥ ṣaḍanusmrtiḥ //
+traividyaḥ śrotriyaḥ pūtaḥ ṣaḍabhijñaḥ ṣaḍanusmrtiḥ // 153 //
 
 bodhisatvo mahāsatvo lokātīto maharddhikaḥ  
-prajñāpāramitāniṣṭhaḥ prajñātattvatvam āgataḥ //
+prajñāpāramitāniṣṭhaḥ prajñātattvatvam āgataḥ // 154 //
 
 ātmavit paravit sarvaḥ sarvīyo hy agrapudgalaḥ  
-sarvopamām atikrānto jñeyo jñānādhipaḥ paraḥ //
+sarvopamām atikrānto jñeyo jñānādhipaḥ paraḥ // 155 //
 
 dharmadānapatiḥ śreṣṭhaś caturmudrārthadeśakaḥ  
-paryupāsyatamo jagatāṃ niryāṇatrayayāyinām //
+paryupāsyatamo jagatāṃ niryāṇatrayayāyinām // 156 //
 
 paramārthaviśuddhaśrīś trailokyasubhago mahān  
-sarvasaṃpatkaraḥ śrīmān mañjuśrīḥ śrīmatāṃ varaḥ //
+sarvasaṃpatkaraḥ śrīmān mañjuśrīḥ śrīmatāṃ varaḥ // 157 //
 
 kṛtyānuṣṭhānajñānagāthāḥ pañcadaśa
 
 namas te varada vajrāgrya bhūtakoṭi namo 'stu te  
-namas te śūnyatāgarbha buddhabodhi namo 'stu te //
+namas te śūnyatāgarbha buddhabodhi namo 'stu te // 158 //
 
 buddharāga namas te 'stu buddhakāma namo namaḥ  
-buddhaprīti namas tubhyaṃ buddhamoda namo namaḥ //
+buddhaprīti namas tubhyaṃ buddhamoda namo namaḥ // 159 //
 
 buddhasmita namas tubhyaṃ buddhahāsa namo namaḥ  
-buddhavāca namas te 'stu buddhabhāva namo namaḥ //
+buddhavāca namas te 'stu buddhabhāva namo namaḥ // 160 //
 
 abhavodbhava namas te ḥstu namas te buddhasaṃbhava  
-gaganodbhava namas tubhyaṃ namas te jñānasaṃbhava //
+gaganodbhava namas tubhyaṃ namas te jñānasaṃbhava // 161 //
 
 māyājāla namas tubhyaṃ namas te buddhanāṭaka  
-namas te sarva sarvebhyo jñānakāya namo 'stu te //
+namas te sarva sarvebhyo jñānakāya namo 'stu te // 162 //
 
 iti pañcatathāgatajñānastutigāthāḥ pañca |
 
-iyam asau vajrapāṇe vajradhara bhagavato jñānamūrteḥ sarvatathāgatajñānakāyasya mañjuśrījñānasatvasyāveṇikapariśuddhā nāmasaṃgītiḥ | tavānuttaraprītiprasādamahaudbilyasaṃjananārthaṃ kāyavāṅmanoguhyapariśuddhyai | aparipūrṇāpariśuddhabhūmipāramitāpuṇyajñānasaṃbhāraparipūripariśuddhyai | anadhigatānuttarārthasyādhigamāya | aprāptasya prāptyai | yāvat sarvatathāgatasaddharmanetrīsaṃdhāraṇārthaṃ ca mayā deśitā saṃprakāśitā ca vivṛttā vibhajitottānīkṛtā adhiṣṭhitā ceyaṃ mayā vajrapāṇe vajradhara tava saṃtāne sarvamantradharmatādhiṣṭhāneneti ||
+iyam asau vajrapāṇe vajradhara bhagavato jñānamūrteḥ sarvatathāgatajñānakāyasya mañjuśrījñānasatvasyāveṇikapariśuddhā nāmasaṃgītiḥ | tavānuttaraprītiprasādamahaudbilyasaṃjananārthaṃ kāyavāṅmanoguhyapariśuddhyai | aparipūrṇāpariśuddhabhūmipāramitāpuṇyajñānasaṃbhāraparipūripariśuddhyai | anadhigatānuttarārthasyādhigamāya | aprāptasya prāptyai | yāvat sarvatathāgatasaddharmanetrīsaṃdhāraṇārthaṃ ca mayā deśitā saṃprakāśitā ca vivṛttā vibhajitottānīkṛtā adhiṣṭhitā ceyaṃ mayā vajrapāṇe vajradhara tava saṃtāne sarvamantradharmatādhiṣṭhāneneti || punar aparaṃ vajrapāṇe vajradhara iyaṃ nāmasaṃgītiḥ suviśuddhaparyavadātasarvajñajñānakāyavāṅmanoguhyabhūtā |
 
-punar aparaṃ vajrapāṇe vajradhara iyaṃ nāmasaṃgītiḥ suviśuddhaparyavadātasarvajñajñānakāyavāṅmanoguhyabhūtā | sarvatathāgatānāṃ buddhabodhiḥ | samyaksaṃbuddhānām abhismayaḥ | sarvatathāgatānām anuttaraḥ | dharmadhātugatiḥ sarvasugatānāṃ | sarvamārabalaparājayo jinānāṃ | daśabalabalitā sarvadaśabalānāṃ | sarvajñatā sarvajñasya jñānānāṃ | āgamaḥ sarvabuddhadharmāṇāṃ | samudāgamaḥ sarvabuddhānāṃ | vimalasupariśuddhapuṇyajñānasaṃbhāraparipūriḥ sarvamahābodhisatvānāṃ | prasūtiḥ sarvaśrāvakapratyekabuddhānāṃ | kṣetraṃ sarvadevamanuṣyasaṃpatteḥ | pratiṣṭhā mahāyānasya | saṃbhavo bodhisatvacaryāyāḥ | niṣṭhā samyagāryamārgasya | nikaṣo vimuktīnāṃ | utpattir niryāṇamārgasya | anucchedas tathāgatavaṃśasya | pravṛddhir mahābodhisatvakulagotrasya | nigrahaḥ sarvaparapravādināṃ | vidhvaṃsanaṃ sarvatīrthikānāṃ | parājayaś caturmārabalacamūsenānāṃ | saṃgrahaḥ sarvasatvānāṃ | āryamārgaparipākaḥ sarvaniryāṇayāyināṃ | samādhiś caturbrahmavihāravihāriṇāṃ | dhyānam ekāgracittānāṃ | yogaḥ kāyavāṅmano 'bhiyuktānāṃ | visaṃyogaḥ sarvasaṃyojanānāṃ | prahāṇaṃ sarvakleśopakleśānāṃ | upaśamaḥ sarvāvaraṇānāṃ | vimuktiḥ sarvabandhanānāṃ | mokṣaḥ sarvopadhīnāṃ | śāntiḥ sarvacittopaplavānāṃ | ākaraḥ sarvasaṃpattīnāṃ | parihāṇiḥ sarvavipattīnāṃ | pithanaṃ sarvāpāyadvārāṇāṃ | satpatho vimuktipurasya | apravṛttiḥ saṃsāracakrasya | pravartanaṃ dharmacakrasya | ucchritacchatradhvajapatākās tathāgataśāsanasya | adhiṣṭhānaṃ sarvadharmadeśanāyāḥ | kṣiprasiddhir mantramukhacaryācāriṇāṃ bodhisatvānām | bhāvanādhigamaḥ prajñāpāramitābhiyuktānāṃ | śūnyatāprativedhaḥ advayaprativedhabhāvanābhiyuktānāṃ | niṣpattiḥ sarvapāramitāsaṃbhārasya | pariśuddhiḥ
+sarvatathāgatānāṃ buddhabodhiḥ | samyaksaṃbuddhānām abhismayaḥ | sarvatathāgatānām anuttaraḥ | dharmadhātugatiḥ sarvasugatānāṃ | sarvamārabalaparājayo jinānāṃ | daśabalabalitā sarvadaśabalānāṃ | sarvajñatā sarvajñasya jñānānāṃ | āgamaḥ sarvabuddhadharmāṇāṃ | samudāgamaḥ sarvabuddhānāṃ | vimalasupariśuddhapuṇyajñānasaṃbhāraparipūriḥ sarvamahābodhisatvānāṃ | prasūtiḥ sarvaśrāvakapratyekabuddhānāṃ | kṣetraṃ sarvadevamanuṣyasaṃpatteḥ | pratiṣṭhā mahāyānasya | saṃbhavo bodhisatvacaryāyāḥ | niṣṭhā samyagāryamārgasya | nikaṣo vimuktīnāṃ | utpattir niryāṇamārgasya | anucchedas tathāgatavaṃśasya | pravṛddhir mahābodhisatvakulagotrasya |
 
-sarvabhūmipāramitāparipūryai | prativedhaḥ samyakcaturāryasatyānāṃ | sarvadharmaikacittaprativedhaś catuḥsmṛtyupasthānānāṃ | yāvat parisamāptiḥ sarvabuddhaguṇānām iyaṃ nāmasaṃgītiḥ ||
+nigrahaḥ sarvaparapravādināṃ | vidhvaṃsanaṃ sarvatīrthikānāṃ | parājayaś caturmārabalacamūsenānāṃ | saṃgrahaḥ sarvasatvānāṃ | āryamārgaparipākaḥ sarvaniryāṇayāyināṃ | samādhiś caturbrahmavihāravihāriṇāṃ | dhyānam ekāgracittānāṃ | yogaḥ kāyavāṅmano 'bhiyuktānāṃ | visaṃyogaḥ sarvasaṃyojanānāṃ | prahāṇaṃ sarvakleśopakleśānāṃ | upaśamaḥ sarvāvaraṇānāṃ | vimuktiḥ sarvabandhanānāṃ | mokṣaḥ sarvopadhīnāṃ | śāntiḥ sarvacittopaplavānāṃ | ākaraḥ sarvasaṃpattīnāṃ | parihāṇiḥ sarvavipattīnāṃ | pithanaṃ sarvāpāyadvārāṇāṃ | satpatho vimuktipurasya | apravṛttiḥ saṃsāracakrasya | pravartanaṃ dharmacakrasya | ucchritacchatradhvajapatākās tathāgataśāsanasya |
+
+adhiṣṭhānaṃ sarvadharmadeśanāyāḥ | kṣiprasiddhir mantramukhacaryācāriṇāṃ bodhisatvānām | bhāvanādhigamaḥ prajñāpāramitābhiyuktānāṃ | śūnyatāprativedhaḥ advayaprativedhabhāvanābhiyuktānāṃ | niṣpattiḥ sarvapāramitāsaṃbhārasya | pariśuddhiḥ sarvabhūmipāramitāparipūryai | prativedhaḥ samyakcaturāryasatyānāṃ | sarvadharmaikacittaprativedhaś catuḥsmṛtyupasthānānāṃ | yāvat parisamāptiḥ sarvabuddhaguṇānām iyaṃ nāmasaṃgītiḥ ||
 
 dvitīyacakrasyeyam anuśaṃsā tatpadāni dvāpañcāśat ||
 
-punar aparaṃ vajrapāṇe vajradhara iyaṃ nāmasaṃgītiḥ sarvasatvānāṃ aśeṣakāyavāṅmanaḥsamudācārapāpapraśamanī | sarvasatvānāṃ sarvāpāyānāṃ viśodhanī | sarvadurgatinivāraṇī | sarvakarmāvaraṇānāṃ samucchedanī | sarvāṣṭākṣaṇasamutpādasyānutpādakarī | aṣṭamahābhayavyupaśamanakarī | sarvaduḥsvapnanirnāśanī | sarvadurnimittavyapohanakarī | sarvaduḥśakunavighnavyupaśamanakarī | sarvamārārikarmadūrīkaraṇī | sarvakuśalamūlapuṇyasyopacayakarī | sarvāyoniśomanaskārasyānutpādanakarī | sarvamadamānadarpāhaṃkāranirghātanakarī | sarvaduḥkhadaurmanasyānutpādanakarī | sarvatathāgatānāṃ hṛdayabhūtā | sarvabodhisatvānāṃ guhyabhūtā | sarvaśrāvakapratyekabuddhānāṃ rahasyabhūtā | sarvamudrāmantrabhūtā | sarvadharmānabhilāpyavādināṃ smṛtisaṃprajanyasaṃjananī | anuttaraprajñāmedhākarī | ārogyabalaiśvaryasaṃpatkarī | śrīśubhaśāntikalyāṇapravardhanakarī | yaśaḥślokakīrtistutisaṃprakāśanakarī | sarvavyādhimahābhayapraśamanakarī | pūtatarā pūtatarāṇāṃ | pavitratarā pavitratarāṇāṃ | dhanyatamā dhanyatamānāṃ | māṅgalyatamā sarvamāṅgalyatamānāṃ | śaraṇaṃ śaraṇārthināṃ | layanaṃ layanārthināṃ | trāṇaṃ trāṇārthināṃ | parāyaṇam aparāyaṇānāṃ | dvīpabhūtā dvīpārthināṃ | agatikānām anuttaragatikabhūtā | yānapātrabhūtā bhavasamudrapāragāmināṃ | mahābhaiṣajyarājabhūtā sarvavyādhinirghātanāya | prajñābhūtā heyopādeyabhāvavibhāvanāyai | jñānālokabhūtā sarvatamondhakārakudṛṣṭyapanayanāya | cintāmaṇibhūtā sarvasatvayathāśayābhiprāyaparipūraṇāya | sarvajñajñānabhūtā mañjuśrījñānakāyapratilambhāya | pariśuddhajñānadarśanabhūtā pañcacakṣuḥpratilambhāya | ṣaṭpāramitāparipūribhūtā āmiṣābhayadharmadānotsarjanatayā | daśabhūmipratilambhabhūtā
+punar aparaṃ vajrapāṇe vajradhara iyaṃ nāmasaṃgītiḥ sarvasatvānāṃ aśeṣakāyavāṅmanaḥsamudācārapāpapraśamanī | sarvasatvānāṃ sarvāpāyānāṃ viśodhanī | sarvadurgatinivāraṇī | sarvakarmāvaraṇānāṃ samucchedanī | sarvāṣṭākṣaṇasamutpādasyānutpādakarī | aṣṭamahābhayavyupaśamanakarī | sarvaduḥsvapnanirnāśanī | sarvadurnimittavyapohanakarī | sarvaduḥśakunavighnavyupaśamanakarī | sarvamārārikarmadūrīkaraṇī | sarvakuśalamūlapuṇyasyopacayakarī | sarvāyoniśomanaskārasyānutpādanakarī | sarvamadamānadarpāhaṃkāranirghātanakarī | sarvaduḥkhadaurmanasyānutpādanakarī | sarvatathāgatānāṃ hṛdayabhūtā | sarvabodhisatvānāṃ guhyabhūtā |
 
-puṇyajñānasaṃbhārasamādhiparipūraṇatayā | advayadharmatā dvayadharmavigatatvāt | tathatārūpatānanyadharmatādhyāropavigatatvāt | bhūtakoṭirūpatā pariśuddhatathāgatajñānakāyasvabhāvatayā | sarvākāramahāśūnyatārūpatā aśeṣakudṛṣṭigahanagatinirghātanatayā | sarvadharmānabhilāpyarūpeyaṃ nāmasaṃgītir yadutādvayadharmatārthaṃ nāmasaṃdhāraṇaprakāśanatayeti ||
+sarvaśrāvakapratyekabuddhānāṃ rahasyabhūtā | sarvamudrāmantrabhūtā | sarvadharmānabhilāpyavādināṃ smṛtisaṃprajanyasaṃjananī | anuttaraprajñāmedhākarī | ārogyabalaiśvaryasaṃpatkarī | śrīśubhaśāntikalyāṇapravardhanakarī | yaśaḥślokakīrtistutisaṃprakāśanakarī | sarvavyādhimahābhayapraśamanakarī | pūtatarā pūtatarāṇāṃ | pavitratarā pavitratarāṇāṃ | dhanyatamā dhanyatamānāṃ | māṅgalyatamā sarvamāṅgalyatamānāṃ | śaraṇaṃ śaraṇārthināṃ | layanaṃ layanārthināṃ | trāṇaṃ trāṇārthināṃ | parāyaṇam aparāyaṇānāṃ | dvīpabhūtā dvīpārthināṃ | agatikānām anuttaragatikabhūtā | yānapātrabhūtā bhavasamudrapāragāmināṃ |
+
+mahābhaiṣajyarājabhūtā sarvavyādhinirghātanāya | prajñābhūtā heyopādeyabhāvavibhāvanāyai | jñānālokabhūtā sarvatamondhakārakudṛṣṭyapanayanāya | cintāmaṇibhūtā sarvasatvayathāśayābhiprāyaparipūraṇāya | sarvajñajñānabhūtā mañjuśrījñānakāyapratilambhāya | pariśuddhajñānadarśanabhūtā pañcacakṣuḥpratilambhāya | ṣaṭpāramitāparipūribhūtā āmiṣābhayadharmadānotsarjanatayā | daśabhūmipratilambhabhūtā puṇyajñānasaṃbhārasamādhiparipūraṇatayā | advayadharmatā dvayadharmavigatatvāt | tathatārūpatānanyadharmatādhyāropavigatatvāt | bhūtakoṭirūpatā pariśuddhatathāgatajñānakāyasvabhāvatayā | sarvākāramahāśūnyatārūpatā aśeṣakudṛṣṭigahanagatinirghātanatayā | sarvadharmānabhilāpyarūpeyaṃ nāmasaṃgītir yadutādvayadharmatārthaṃ nāmasaṃdhāraṇaprakāśanatayeti ||
 
 tṛtīyacakrasyeyam anuśaṃsā tatpadāni dvāpañcāśat ||
 
-punar aparaṃ vajrapāṇe vajradhara yaḥ kaścit kulaputro vā kuladuhitā vā mantramukhacaryācārī imāṃ bhagavato mañjuśrījñānasatvasya sarvatathāgatajñānakāyasya jñānamūrter advayaparamārthāṃ nāmasaṃgītiṃ nāmacūḍāmaṇiṃ sakalaparisamāptam anyūnām akhaṇḍām ebhir eva gāthāpadavyañjanaiḥ pratyaham akhaṇḍaṃ triṣkālaṃ dhārayiṣyati vācayiṣyati paryavāpsyati yoniśaś ca manasikariṣyati | parebhyaś ca vistareṇa yathāsamayaṃ yathāyogyato yāvat saṃprakāśayiṣyati pratyekaṃ cānyatamānyatamanāmārthaṃ | mañjuśrījñānakāyam ālambanīkṛtya ekāgramānaso bhāvayiṣyati | adhimuktitatvamanaskārābhyāṃ samantamukhavihāravihārī sarvadharmaprativedhikayā paramayā anāvilayā prajñānuviddhayā śraddhayā samanvāgataḥ saṃstasya tryadhvānadhvasamaṅginaḥ sarvabuddhabodhisatvāḥ samāgamya saṃgamya sarvadharmamukhāny upadarśayiṣyanti | ātmabhāvaṃ copadarśayiṣyati | durdāntadamakāś ca mahākrodharājāno mahāvajradharādayo jagatparitrāṇabhūtā nānānirmāṇarūpakāyair ojobalaṃ tejo 'pradhṛṣyatāṃ sarvamudrāmantrābhisamayamaṇḍalāny upadarśayiṣyanti | aśeṣāś ca mantravidyārājñyaḥ sarvavighnavināyakamārārimahāpratyaṅgirāmahāparājitāḥ sarātriṃdivaṃ pratikṣaṇaṃ sarveryāpatheṣu rakṣāvaraṇaguptiṃ kariṣyanti | sarvabuddhabodhisatvādhiṣṭhānaṃ kariṣyanti | sarvakāyavāṅmanobhis tasya saṃtāne samyag adhiṣṭhāsyanti | sarvabuddhabodhisatvānugraheṇa cānugrahīṣyanti | sarvadharmavaiśāradyapratibhānaṃ copasaṃhariṣyanti | sarvārhacchrāvakapratyekabuddhāryadharmapremāśayatayā ātmabhāvaṃ copadarśayiṣyanti | ye ca brahmendropendrarudranārāyaṇasanatkumāramaheśvarakārtikeyamahākālanandikeśvarayamavaruṇakuverahārītīdaśadiglokapālāś ca satatasamitaṃ sarātriṃdivaṃ gacchatas tiṣṭhataḥ śayānasya niṣaṇṇasya svapato
+punar aparaṃ vajrapāṇe vajradhara yaḥ kaścit kulaputro vā kuladuhitā vā mantramukhacaryācārī imāṃ bhagavato mañjuśrījñānasatvasya sarvatathāgatajñānakāyasya jñānamūrter advayaparamārthāṃ nāmasaṃgītiṃ nāmacūḍāmaṇiṃ sakalaparisamāptam anyūnām akhaṇḍām ebhir eva gāthāpadavyañjanaiḥ pratyaham akhaṇḍaṃ triṣkālaṃ dhārayiṣyati vācayiṣyati paryavāpsyati yoniśaś ca manasikariṣyati | parebhyaś ca vistareṇa yathāsamayaṃ yathāyogyato yāvat saṃprakāśayiṣyati pratyekaṃ cānyatamānyatamanāmārthaṃ | mañjuśrījñānakāyam ālambanīkṛtya ekāgramānaso bhāvayiṣyati | adhimuktitatvamanaskārābhyāṃ samantamukhavihāravihārī sarvadharmaprativedhikayā paramayā anāvilayā prajñānuviddhayā śraddhayā samanvāgataḥ saṃstasya tryadhvānadhvasamaṅginaḥ sarvabuddhabodhisatvāḥ samāgamya saṃgamya sarvadharmamukhāny upadarśayiṣyanti |
 
-jāgrataḥ samāhitasyāsamāhitasya ca ekākino bahujanamadhyagatasya ca yāvad grāmanagaranigamajanapadarāṣṭrarājadhānīmadhyagatasyendrakīlarathyāpratolīnagaradvāravīthīcatvaraśṛṅgāṭakanagarāntarāpaṇapaṇyaśālāmadhyagatasya yāvac chūnyāgaragirikandaranadīvanagahanopagatasya ucchiṣṭasyānucchiṣṭasya mattasy pramattasya sarvadā sarvathā sarvaprakāraṃ ca parāṃ rakṣāvaraṇaguptiṃ kariṣyanti | ratriṃdivaṃ paraṃ svastyayanaṃ kariṣyanti | ye cānye devanāgayakṣagandharvāsuragaruḍakinnaramahoragā manuṣyāmanuṣyāś ca ye cānye grahanakṣatramātṛgaṇapatayo yāś ca sapta mātaro yāś ca yakṣiṇīrākṣasīpiścācyas tāḥ sarvāḥ sahitāḥ samagrāḥ sasainyaḥ saparivārāḥ sarve te rakṣāvaraṇaguptiṃ kariṣyanti | paraṃ ca tasya kāye ojobalaṃ prakṣepsyanti | ārogyabalam āyurvṛddhiṃś copasaṃhariṣyanti ||
+ātmabhāvaṃ copadarśayiṣyati | durdāntadamakāś ca mahākrodharājāno mahāvajradharādayo jagatparitrāṇabhūtā nānānirmāṇarūpakāyair ojobalaṃ tejo 'pradhṛṣyatāṃ sarvamudrāmantrābhisamayamaṇḍalāny upadarśayiṣyanti | aśeṣāś ca mantravidyārājñyaḥ sarvavighnavināyakamārārimahāpratyaṅgirāmahāparājitāḥ sarātriṃdivaṃ pratikṣaṇaṃ sarveryāpatheṣu rakṣāvaraṇaguptiṃ kariṣyanti | sarvabuddhabodhisatvādhiṣṭhānaṃ kariṣyanti | sarvakāyavāṅmanobhis tasya saṃtāne samyag adhiṣṭhāsyanti | sarvabuddhabodhisatvānugraheṇa cānugrahīṣyanti | sarvadharmavaiśāradyapratibhānaṃ copasaṃhariṣyanti | sarvārhacchrāvakapratyekabuddhāryadharmapremāśayatayā ātmabhāvaṃ copadarśayiṣyanti |
+
+ye ca brahmendropendrarudranārāyaṇasanatkumāramaheśvarakārtikeyamahākālanandikeśvarayamavaruṇakuverahārītīdaśadiglokapālāś ca satatasamitaṃ sarātriṃdivaṃ gacchatas tiṣṭhataḥ śayānasya niṣaṇṇasya svapato jāgrataḥ samāhitasyāsamāhitasya ca ekākino bahujanamadhyagatasya ca yāvad grāmanagaranigamajanapadarāṣṭrarājadhānīmadhyagatasyendrakīlarathyāpratolīnagaradvāravīthīcatvaraśṛṅgāṭakanagarāntarāpaṇapaṇyaśālāmadhyagatasya yāvac chūnyāgaragirikandaranadīvanagahanopagatasya ucchiṣṭasyānucchiṣṭasya mattasy pramattasya sarvadā sarvathā sarvaprakāraṃ ca parāṃ rakṣāvaraṇaguptiṃ kariṣyanti | ratriṃdivaṃ paraṃ svastyayanaṃ kariṣyanti |
+
+ye cānye devanāgayakṣagandharvāsuragaruḍakinnaramahoragā manuṣyāmanuṣyāś ca ye cānye grahanakṣatramātṛgaṇapatayo yāś ca sapta mātaro yāś ca yakṣiṇīrākṣasīpiścācyas tāḥ sarvāḥ sahitāḥ samagrāḥ sasainyaḥ saparivārāḥ sarve te rakṣāvaraṇaguptiṃ kariṣyanti | paraṃ ca tasya kāye ojobalaṃ prakṣepsyanti | ārogyabalam āyurvṛddhiṃś copasaṃhariṣyanti ||
 
 caturthacakrasyeyam anuśaṃsā tatpadāny ekonaviṃśati ||
 
-punar aparaṃ vajrapāṇe vajradhara ya imāṃ nāmasaṃgītiṃ nāmacūḍāmaṇiṃ pratyaham akhaṇḍasamādānatas triḥkṛtvā kaṇṭhagatām āvartayiṣyati | pustakagatāṃ vā paṭhamānaḥ pravartayiṣyati | bhagavato mañjuśrījñānasatvasya rūpam ālambayann anuvicintayaṃs tadrūpam anudhyāyan | tam eva rūpakāyenācirād eva dharmavinayam upādāya drakṣyati | gaganatalagatāṃś ca sarvabuddhabodhisatvān nānānirmāṇarūpakāyaiḥ sahagatān drakṣyati | na tasya mahāsatvasya jātu kadācit kathamapi durgatyapāyapatanaṃ ca bhaviṣyati | nīcakulopapattir na bhaviṣyati | pratyantajanapadopapattir na bhaviṣyati | na hīnendriyo bhaviṣyati | na vikalendriyo bhaviṣyati | na mithyādṛṣṭikulopapattir bhaviṣyati | nābuddheṣu buddhakṣetreṣūpapatsyate | na buddhotpādataddeśitadharmavimukhaparokṣatā bhaviṣyati | na ca dīrghāyuṣkeṣu deveṣūpapatsyate | na ca durbhikṣarogaśastrāntarakalpeṣūpapatsyate | na ca pañcakaṣāyakāleṣūpapatsyate | na ca rājaśatrucaurabhayaṃ bhaviṣyati | na ca sarvavaikalyadāridrabhayaṃ | na cāślokābhyākhyānanindāyaśo'kīrtibhayaṃ bhaviṣyati | sujātikulagotrasaṃpannaś ca bhaviṣyati | samantaprāsādikarūpavarṇasamanvāgato bhaviṣyati | priyo manaāpasukhasaṃvāsapriyadarśanaś ca lokānāṃ bhaviṣyati | śubhasaubhāgyādeyavākyaś ca satvānāṃ bhaviṣyati | sa yatra yatropapatsyate tatra tatra jātau jātau jātismaro bhaviṣyati | mahābhogo mahāparivāro 'kṣayabhogo 'kṣayaparivāro bhaviṣyati | agraṇīḥ sarvasatvānām agraguṇasamanvāgato bhaviṣyati | prakṛtyā ca ṣaṭpāramitāguṇaiḥ samanvāgato bhaviṣyati | caturbrahmavihāravihārī ca bhaviṣyati | smṛtisaṃprajanyopāyabalapraṇidhijñānaiḥ samanvāgataś ca bhaviṣyati | sarvaśāstraviśārado vāgmī ca bhaviṣyati | spaṣṭavāgajaḍapaṭumatir bhaviṣyati | dakṣo 'nalasaḥ saṃtuṣṭo mahārtho vitṛṣṇaś ca bhaviṣyati | paramaviśvāsī ca sarvasatvānāṃ
+punar aparaṃ vajrapāṇe vajradhara ya imāṃ nāmasaṃgītiṃ nāmacūḍāmaṇiṃ pratyaham akhaṇḍasamādānatas triḥkṛtvā kaṇṭhagatām āvartayiṣyati | pustakagatāṃ vā paṭhamānaḥ pravartayiṣyati | bhagavato mañjuśrījñānasatvasya rūpam ālambayann anuvicintayaṃs tadrūpam anudhyāyan | tam eva rūpakāyenācirād eva dharmavinayam upādāya drakṣyati | gaganatalagatāṃś ca sarvabuddhabodhisatvān nānānirmāṇarūpakāyaiḥ sahagatān drakṣyati | na tasya mahāsatvasya jātu kadācit kathamapi durgatyapāyapatanaṃ ca bhaviṣyati | nīcakulopapattir na bhaviṣyati | pratyantajanapadopapattir na bhaviṣyati | na hīnendriyo bhaviṣyati | na vikalendriyo bhaviṣyati |
 
-bhaviṣyati | ācāryopādhyāyagurūṇāṃ ca saṃmato bhaviṣyati | aśrutapūrvāṇi ca tasya śilpakalābhijñājñānaśāstrāṇi cārthato granthataś ca pratibhāsam āgamiṣyati | supariśuddhaśīlājīvasamudācāracārī ca bhaviṣyati | supravrajitaḥ sūpasaṃpannaś ca bhaviṣyati | apramuṣitasarvajñatāmahābodhicittaś ca bhaviṣyati | na jātu śrāvakārhatpratyekabuddhaniyāmāvakrāntigataś ca bhaviṣyati ||
+na mithyādṛṣṭikulopapattir bhaviṣyati | nābuddheṣu buddhakṣetreṣūpapatsyate | na buddhotpādataddeśitadharmavimukhaparokṣatā bhaviṣyati | na ca dīrghāyuṣkeṣu deveṣūpapatsyate | na ca durbhikṣarogaśastrāntarakalpeṣūpapatsyate | na ca pañcakaṣāyakāleṣūpapatsyate | na ca rājaśatrucaurabhayaṃ bhaviṣyati | na ca sarvavaikalyadāridrabhayaṃ | na cāślokābhyākhyānanindāyaśo'kīrtibhayaṃ bhaviṣyati | sujātikulagotrasaṃpannaś ca bhaviṣyati | samantaprāsādikarūpavarṇasamanvāgato bhaviṣyati | priyo manaāpasukhasaṃvāsapriyadarśanaś ca lokānāṃ bhaviṣyati | śubhasaubhāgyādeyavākyaś ca satvānāṃ bhaviṣyati | sa yatra yatropapatsyate tatra tatra jātau jātau jātismaro bhaviṣyati |
+
+mahābhogo mahāparivāro 'kṣayabhogo 'kṣayaparivāro bhaviṣyati | agraṇīḥ sarvasatvānām agraguṇasamanvāgato bhaviṣyati | prakṛtyā ca ṣaṭpāramitāguṇaiḥ samanvāgato bhaviṣyati | caturbrahmavihāravihārī ca bhaviṣyati | smṛtisaṃprajanyopāyabalapraṇidhijñānaiḥ samanvāgataś ca bhaviṣyati | sarvaśāstraviśārado vāgmī ca bhaviṣyati | spaṣṭavāgajaḍapaṭumatir bhaviṣyati | dakṣo 'nalasaḥ saṃtuṣṭo mahārtho vitṛṣṇaś ca bhaviṣyati | paramaviśvāsī ca sarvasatvānāṃ bhaviṣyati | ācāryopādhyāyagurūṇāṃ ca saṃmato bhaviṣyati | aśrutapūrvāṇi ca tasya śilpakalābhijñājñānaśāstrāṇi cārthato granthataś ca pratibhāsam āgamiṣyati |
+
+supariśuddhaśīlājīvasamudācāracārī ca bhaviṣyati | supravrajitaḥ sūpasaṃpannaś ca bhaviṣyati | apramuṣitasarvajñatāmahābodhicittaś ca bhaviṣyati | na jātu śrāvakārhatpratyekabuddhaniyāmāvakrāntigataś ca bhaviṣyati ||
 
 pañcamacakrasyeyam anuśaṃsā tatpadāny ekapañcāśat ||
 
@@ -569,19 +579,19 @@ oṃ sarvadharmābhāvasvabhāvaviśuddhavajra a ā aṃ aḥ | prakṛtipariśu
 mantravinyāsaḥ ||
 
 atha vajradharaḥ śrīmāṃ hṛṣṭatuṣṭaḥ kṛtāñjaliḥ  
-praṇamya nāthaṃ saṃbuddhaṃ bhagavantaṃ tathāgataṃ //
+praṇamya nāthaṃ saṃbuddhaṃ bhagavantaṃ tathāgataṃ // 163 //
 
 anyaiś ca bahuvidhair nāthair guhyendrair vajrapāṇibhiḥ  
-sa sārdhaṃ krodharājānaiḥ provācoccair idaṃ vacaḥ //
+sa sārdhaṃ krodharājānaiḥ provācoccair idaṃ vacaḥ // 164 //
 
 anumodāmahe nātha sādhu sādhu subhāṣitaṃ  
-kṛto 'smākaṃ mahān arthaḥ samyaksaṃbodhiprāpakaḥ //
+kṛto 'smākaṃ mahān arthaḥ samyaksaṃbodhiprāpakaḥ // 165 //
 
 jagataś cāpy anāthasya vimuktiphalakāṃkṣiṇaḥ  
-śreyomārgo viśuddho 'yaṃ māyājālanayoditaḥ //
+śreyomārgo viśuddho 'yaṃ māyājālanayoditaḥ // 166 //
 
 gambhīrodāravaipulyo mahārtho jagadarthakṛt  
-buddhānāṃ viṣayo hy eṣa samyaksaṃbuddhadeśitaḥ //
+buddhānāṃ viṣayo hy eṣa samyaksaṃbuddhadeśitaḥ // 167 //
 
 ity upasaṃhāragāthāḥ pañca ||
 

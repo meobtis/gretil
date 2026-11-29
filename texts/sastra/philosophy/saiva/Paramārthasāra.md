@@ -3,6 +3,7 @@ title: Paramārthasāra
 category: Sastra / Philosophy / Saiva
 section: Sastra / Philosophy / Saiva
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_abhinavagupta-paramArthasAra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhinavagupta-paramArthasAra.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: Marino Faliero'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Śaiva
 ---
@@ -333,6 +333,6 @@ idam abhinavaguptoditasaṃkṣepaṃ dhyāyataḥ paraṃ brahma |
 acirād eva śivatvaṃ nijahṛdayāveśam abhyeti || 104 ||
 
 āryāśatena tad idaṃ saṃkṣiptaṃ śāstrasāram atigūḍham |  
-abhinavaguptena mayā śivacaraṇasmaraṇadīptena || 105 ||
+abhinavaguptena mayā śivacaraṇasmaraṇadīptena || 105 ||[^1]
 
- *(Gandharva-nagaram / DSO Sanskrit Archive)*
+[^1]: Gandharva-nagaram / DSO Sanskrit Archive

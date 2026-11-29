@@ -3,18 +3,17 @@ title: Mahāmantrānusāriṇī
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_mahAmantrAnusAriNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAmantrAnusAriNI.xml
-source_edition: 'Peter Skilling: Mahāsūtras : Great Discourses of the Buddha, Vol.
-  I: Texts, Oxford 1994 (PTS), pp. 608-622.'
+source_edition: 'Peter Skilling: Mahāsūtras : Great Discourses of the Buddha, Vol. I: Texts, Oxford 1994 (PTS), pp. 608-622.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -25,21 +24,14 @@ Mahāmantrānusāriṇī
 
 C.0.1. oṃ namo bhagavatyai āryamahāmantrānusāriṇyai / namo vidyārājāya / namaḥ samantabuddhānāṃ //
 
-C.1.1.a. evaṃ mayā śrutam ekasmin samaye bhagavān rājagṛhe viharati sma / veṇuvane karandakanivāpe /  
-C.1.1.b. evaṃ mayā śrutam ekasmin samaye bhagavān vaiśālyṃ viharati sma / markaṭahradatīrekū ṭāgāraśālāyaṃ
+C.1.1.a. evaṃ mayā śrutam ekasmin samaye bhagavān rājagṛhe viharati sma / veṇuvane karandakanivāpe / C.1.1.b. evaṃ mayā śrutam ekasmin samaye bhagavān vaiśālyṃ viharati sma / markaṭahradatīrekū ṭāgāraśālāyaṃ C.1.2. tatra bhagavān āyuṣmantam ānandam āmantrayate sma / āgamayānanda yena vaiśālīti / evaṃ bhadante ty āyuṣmān ānando bhagavataḥ pratyaśrauṣīt / atha bhagavān vṛjiṣu janapadeṣu janapadacārikāñ caran vaiśālīm anuprāpto vaiśālyāṃ viharaty āmrapālīvane / C.1.3. tatra bhagavān āyuṣmantam ānandam āmantrayate sma / gacchānanda vaiśālīṃ gatvā indrakīle pādaṃ sthāpayitvā imāni mahāmantrānusāriṇī mantrapadāni bhāṣasva /
 
-C.1.2. tatra bhagavān āyuṣmantam ānandam āmantrayate sma / āgamayānanda yena vaiśālīti / evaṃ bhadante ty āyuṣmān ānando bhagavataḥ pratyaśrauṣīt / atha bhagavān vṛjiṣu janapadeṣu janapadacārikāñ caran vaiśālīm anuprāpto vaiśālyāṃ viharaty āmrapālīvane /  
-C.1.3. tatra bhagavān āyuṣmantam ānandam āmantrayate sma / gacchānanda vaiśālīṃ gatvā indrakīle pādaṃ sthāpayitvā imāni mahāmantrānusāriṇī mantrapadāni bhāṣasva / imāś ca gāthāḥ /  
-C.2.1. visarata visarata visarata visarata visarata /  
-C.2.2. buddho lokānukampaka ājñāpayati / sarvabuddhānumatena / sarvapratyekabuddhānumatena / sarvārhadānumatena (AFGH: sarvabhūtānumatena) sarvaśaikṣānumatena / sarvaśrāvakānumatena / sarvasatyavākyānumatena / pratyekabrahmānumatena / brahmānumatena / kāmeśvarānumatena / indrānumatena / devānumatena / asurendrānumatena / sarvāsurānumatena / asurapreṣyānumatena / sarvabhūtānumatena /  
-C.2.3. visarata visarata visarata visarata visarata /  
-C.2.4. buddho lokānukampaka ājñāpayati / mūmcata mūmcata mūmcata mūmcata / mā tiṣṭhantu / ītir vyupaśāmyatu / nirgacchata nirgacchata nirgacchata /  
-C.2.5. buddhaḥ praviśati mahādevo devātidevo devaguruḥ sendrakāś ca devāḥ sabrahmakāḥ saprajāpatikāś catvāraś ca lokapālāḥ praviśanti anekāni ca devatāsahasrāṇy asurendrāś ca / anekāni ca asurasahasrāṇi prativasanti / bahūni ca bhūtasahasrāṇi bhagavato 'bhiprasannāni pravekṣyanti sarvasatvānām arthe /  
-C.2.6. te vo mānarthaṃ kariṣyanti / nirgacchata nirgacchata nirgacchata nirgacchata / kṣiptaṃ palāyata / yadi yūyaṃ duṣṭacittā na palāyeta naśyeta / ye maitracittā nāparādhukāmā rakṣāṃ cānuvartayitukāmās te tiṣṭhantu mataṃ ca praviśantu /  
-C.2.7. buddho lokānukampaka evam ājñāpayati /  
-C.2.8. sumuru 4 suru 4 huru 4 mu 4 praviśati / muru 8 miri 6 muru miri 13 muru mirīti 6 ri 6 rī 6 miri 6 tiri hasa miri ti mirī ri miri kartā karaṃ kartā kaṃkarā karakacā / kaṃkarā 8 kaṃkaro caṃkariti kurīśe / kaṃkari 3 ṣeti / ri 6 rephasāri / phuri 7 pharā anāthānāthā siri thi phuri ruri prāsturi anāthānāthā nirgacchata ripūṃ nirgacchata yadi yūyaṃ duṣṭacittā na palāyeta naśyeta
+imāś ca gāthāḥ / C.2.1. visarata visarata visarata visarata visarata / C.2.2. buddho lokānukampaka ājñāpayati / sarvabuddhānumatena / sarvapratyekabuddhānumatena / sarvārhadānumatena (AFGH: sarvabhūtānumatena) sarvaśaikṣānumatena / sarvaśrāvakānumatena / sarvasatyavākyānumatena / pratyekabrahmānumatena / brahmānumatena / kāmeśvarānumatena / indrānumatena / devānumatena / asurendrānumatena / sarvāsurānumatena / asurapreṣyānumatena / sarvabhūtānumatena / C.2.3. visarata visarata visarata visarata visarata / C.2.4. buddho lokānukampaka ājñāpayati / mūmcata mūmcata mūmcata mūmcata / mā tiṣṭhantu /
 
-C.2.9. buddho lokānukampaka evam ājñāpayati / praviśati sarvasatvahitādhyāśayo maitrīvihārī kāruṇiko muditāvihārī upekṣāvihārī /  
+ītir vyupaśāmyatu / nirgacchata nirgacchata nirgacchata / C.2.5. buddhaḥ praviśati mahādevo devātidevo devaguruḥ sendrakāś ca devāḥ sabrahmakāḥ saprajāpatikāś catvāraś ca lokapālāḥ praviśanti anekāni ca devatāsahasrāṇy asurendrāś ca / anekāni ca asurasahasrāṇi prativasanti / bahūni ca bhūtasahasrāṇi bhagavato 'bhiprasannāni pravekṣyanti sarvasatvānām arthe / C.2.6. te vo mānarthaṃ kariṣyanti / nirgacchata nirgacchata nirgacchata nirgacchata / kṣiptaṃ palāyata / yadi yūyaṃ duṣṭacittā na palāyeta naśyeta / ye maitracittā nāparādhukāmā rakṣāṃ cānuvartayitukāmās te tiṣṭhantu mataṃ ca praviśantu / C.2.7. buddho lokānukampaka evam ājñāpayati /
+
+C.2.8. sumuru 4 suru 4 huru 4 mu 4 praviśati / muru 8 miri 6 muru miri 13 muru mirīti 6 ri 6 rī 6 miri 6 tiri hasa miri ti mirī ri miri kartā karaṃ kartā kaṃkarā karakacā / kaṃkarā 8 kaṃkaro caṃkariti kurīśe / kaṃkari 3 ṣeti / ri 6 rephasāri / phuri 7 pharā anāthānāthā siri thi phuri ruri prāsturi anāthānāthā nirgacchata ripūṃ nirgacchata yadi yūyaṃ duṣṭacittā na palāyeta naśyeta C.2.9. buddho lokānukampaka evam ājñāpayati / praviśati sarvasatvahitādhyāśayo maitrīvihārī kāruṇiko muditāvihārī upekṣāvihārī /
+
 C.2.10. ete mantrapadāḥ siddhāḥ siddhagāthā jinoditāḥ /  
 sarveṣāṃ devatānāṃ hi bhūtānāṃ ca hitaiṣiṇāṃ //
 
@@ -97,17 +89,12 @@ sarve bhadrāṇi paśyantu mā kaścit pāpam āgamat //
 C.3.17. yānīha bhūtāni samāgatāni sthitāni bhūmāv athavāntarīkṣe /  
 kurvantu maitrīṃ satataṃ prajāsu divā ca rātrau ca carantu dharmaṃ //
 
-C.4. ity evaṃ bhadantety āyuṣmān ānando bhagavataḥ pratiśrutya indrakīle pādaṃ sthāpayitvā imāni mahāmantrānusāriṇīmantrapadāni bhāṣate sma / imāś ca gāthāḥ /  
-C.5.1. visarata visarata visarata visarata visarata /  
-C.5.2. buddho lokānukampaka ājñāpayati / sarvabuddhānumatena / sarvapratyekabuddhānumatena / sarvārhadānumatena / sarvaśaikṣānumatena / sarvaśrāvakānumatena / sarvasatyavākyānumatena / pratyekabrahmānumatena / brahmānumatena / kāmeśvarānumatena / indrānumatena / devānumatena / asurendrānumatena / sarvāsurānumatena / asurapreṣyānumatena / sarvabhūtānumatena /  
-C.5.3. visarata visarata visarata visarata visarata /  
-C.5.4. buddho lokānukampaka ājñāpayati / mūmcata mūmcata mūmcata mūmcata / mā tiṣṭhantu / ītir vyupaśāmyatu / nirgacchata nirgacchata nirgacchata nirgacchata /  
-C.5.5. buddhaḥ praviśati mahādevo devātidevo devaguruḥ sendrakāś ca devāḥ sabrahmakāḥ saprajāpatikāś catvāraś ca lokapālāḥ praviśanti / anekāni ca devatāsahasrāṇi asurendrāś ca / anekāni cāsurasahasrāṇi praviśanti / bahūni ca bhūtasahasrāṇi bhagavato 'bhiprasannāni pravekṣyanti sarvasatvānām arthe /  
-C.5.6. te vo mānarthaṃ kariṣyanti / nirgacchata nirgacchata nirgacchata nirgacchata / kṣipraṃ palāyata / yadi yūyaṃ duṣṭacittā na palāyeta naśyeta / ye maitracittā na cāparādhukāmā rakṣāṃ cānuvartayitukāmās te tiṣṭhantu mataṃ ca praviśantu /  
-C.5.7. buddho lokānukampa evam ājñāpayati /  
-C.5.8 sumuru 4 suru 4 huru 4 mu 4 praviśati / muru 8 miri 6 muru miri 13 muru mirīti 6 ri 6 rī 6 miri 6 tiri hasa miri ti mirī ri miri kartā karaṃ kartā kaṃkarā karakacā / kaṃkarā 8 kaṃkaro caṃkariti kurīśe / kaṃkari 3 ṣeti / ri 6 rephasāri / phuri 7 pharā anāthānāthā siri thi phuri ruri prāsturi anāthānāthā nirgacchata ripūṃ nirgacchata yadi yūyaṃ duṣṭacittā na palāyeta naśyeta
+C.4. ity evaṃ bhadantety āyuṣmān ānando bhagavataḥ pratiśrutya indrakīle pādaṃ sthāpayitvā imāni mahāmantrānusāriṇīmantrapadāni bhāṣate sma / imāś ca gāthāḥ / C.5.1. visarata visarata visarata visarata visarata / C.5.2. buddho lokānukampaka ājñāpayati / sarvabuddhānumatena / sarvapratyekabuddhānumatena / sarvārhadānumatena / sarvaśaikṣānumatena / sarvaśrāvakānumatena / sarvasatyavākyānumatena / pratyekabrahmānumatena / brahmānumatena / kāmeśvarānumatena / indrānumatena / devānumatena / asurendrānumatena / sarvāsurānumatena / asurapreṣyānumatena / sarvabhūtānumatena / C.5.3. visarata visarata visarata visarata visarata /
 
-C.5.9. buddho lokānukampaka evam ājñāpayati / praviśati sarvasatvahitādhyāśayo maitrīvihārī kāruṇiko muditāvihārī upekṣāvihārī /  
+C.5.4. buddho lokānukampaka ājñāpayati / mūmcata mūmcata mūmcata mūmcata / mā tiṣṭhantu / ītir vyupaśāmyatu / nirgacchata nirgacchata nirgacchata nirgacchata / C.5.5. buddhaḥ praviśati mahādevo devātidevo devaguruḥ sendrakāś ca devāḥ sabrahmakāḥ saprajāpatikāś catvāraś ca lokapālāḥ praviśanti / anekāni ca devatāsahasrāṇi asurendrāś ca / anekāni cāsurasahasrāṇi praviśanti / bahūni ca bhūtasahasrāṇi bhagavato 'bhiprasannāni pravekṣyanti sarvasatvānām arthe / C.5.6. te vo mānarthaṃ kariṣyanti / nirgacchata nirgacchata nirgacchata nirgacchata / kṣipraṃ palāyata / yadi yūyaṃ duṣṭacittā na palāyeta naśyeta /
+
+ye maitracittā na cāparādhukāmā rakṣāṃ cānuvartayitukāmās te tiṣṭhantu mataṃ ca praviśantu / C.5.7. buddho lokānukampa evam ājñāpayati / C.5.8 sumuru 4 suru 4 huru 4 mu 4 praviśati / muru 8 miri 6 muru miri 13 muru mirīti 6 ri 6 rī 6 miri 6 tiri hasa miri ti mirī ri miri kartā karaṃ kartā kaṃkarā karakacā / kaṃkarā 8 kaṃkaro caṃkariti kurīśe / kaṃkari 3 ṣeti / ri 6 rephasāri / phuri 7 pharā anāthānāthā siri thi phuri ruri prāsturi anāthānāthā nirgacchata ripūṃ nirgacchata yadi yūyaṃ duṣṭacittā na palāyeta naśyeta C.5.9. buddho lokānukampaka evam ājñāpayati / praviśati sarvasatvahitādhyāśayo maitrīvihārī kāruṇiko muditāvihārī upekṣāvihārī /
+
 C.5.10. ete mantrapadāḥ siddhāh siddhagāthā jinoditāḥ /  
 sarveṣāṃ devatānāṃ hi bhūtānāṃ ca hitaiṣiṇāṃ //
 
@@ -165,14 +152,4 @@ sarve bhadrāṇi paśyantu mā kaścit pāpam āgamat //
 C.3.17. yānīha bhūtāni samāgatāni sthitāni bhūmāv athavāntarīkṣe /  
 kurvantu maitrīṃ satataṃ prajāsu divā ca rātrau ca carantu dharmaṃ //
 
-C.7.1. iti tatra buddhānāṃ buddhānubhāvena devatānāṃ devatānubhāvena mahatītir vyupaśānte ti /  
-C.7.2. idam avocad bhagavān āttamanās te ca bhikṣavas te ca bodhisatvā sā ca sarvāvatī parṣat sadevamānuṣāsuragandharvaś ca loko bhagavato bhāṣitam abhyanandann iti /  
-C.8. (A) āryamahārakṣāmantrānusāriṇīnāmamahāyānasūtraṃ samāptam iti /  
-(B) āryamahārakṣāmantrānusāriṇī samaptā /  
-(C) iti mantrānusārīnīparīsamāpta /  
-(E) āryamahāmantrānusāriṇīmahāvidyārajñī samāpta ti /  
-(F) āryamahārakṣāmahāmantrānusāraṇīnāmamahāyānasūtraṃ rakṣākalpaṃ samāptaḥ
-
-C.9. (A) śubham astu sarvajagatāṃ /  
-(B) ye dharmā hetuprabhavā hetus teṣāṃ tathāgataḥ /  
-hy avadat teṣāṃ yo nirodha evaṃvādī mahāśramaṇaḥ / śubhaṃ /
+C.7.1. iti tatra buddhānāṃ buddhānubhāvena devatānāṃ devatānubhāvena mahatītir vyupaśānte ti / C.7.2. idam avocad bhagavān āttamanās te ca bhikṣavas te ca bodhisatvā sā ca sarvāvatī parṣat sadevamānuṣāsuragandharvaś ca loko bhagavato bhāṣitam abhyanandann iti / C.8. (A) āryamahārakṣāmantrānusāriṇīnāmamahāyānasūtraṃ samāptam iti / (B) āryamahārakṣāmantrānusāriṇī samaptā / (C) iti mantrānusārīnīparīsamāpta / (E) āryamahāmantrānusāriṇīmahāvidyārajñī samāpta ti / (F) āryamahārakṣāmahāmantrānusāraṇīnāmamahāyānasūtraṃ rakṣākalpaṃ samāptaḥ C.9. (A) śubham astu sarvajagatāṃ / (B) ye dharmā hetuprabhavā hetus teṣāṃ tathāgataḥ / hy avadat teṣāṃ yo nirodha evaṃvādī mahāśramaṇaḥ / śubhaṃ /

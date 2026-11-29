@@ -3,42 +3,40 @@ title: Adhyardhaśatikā prajñāpāramitā
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_adhyardhazatikA-prajJApAramitA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_adhyardhazatikA-prajJApAramitA.xml
-source_edition: 'P.L. Vaidya in: Mahayana-sutra-samgrahah, Part 1. Darbhanga: The
-  Mithila Institute 1961 (Buddhist Sanskrit Texts, 17)'
+source_edition: 'P.L. Vaidya in: Mahayana-sutra-samgrahah, Part 1. Darbhanga: The Mithila Institute 1961 (Buddhist Sanskrit Texts, 17)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Adhyardhaśatikā prajñāpāramitā
 
-*(**Vaidya 90**)* 
-naya - dvyardhaśatikā - ardhaśatikādyaparaparyāyā
-
-Adhyardhaśatikā prajñāpāramitā |
+naya[^1] - dvyardhaśatikā - ardhaśatikādyaparaparyāyā **Adhyardhaśatikā prajñāpāramitā |**
 
 om namo bhagavatyai prajñāpāramitāyai namaḥ |
 
-evaṃ mayā śrutam | ekasmin samaye bhagavān* * * * * * * vajrapāṇinā bodhisattvena mahāsattvena, avalokiteśvareṇa ca bodhisattvena mahāsattvena, ākāśagarbheṇa ca, vajramuṣṭinā ca, mañjuśriyā, ca sacittotpādadharmacakrapravarta(rti)nā(?) ca, gaganagañjena ca, sarvamārapramardinā ca bodhisattvena mahāsattvena | evaṃpramukhairaṣṭābhirbodhisattvakoṭibhiḥ* * * ādau kalyāṇaṃ madhye kalyāṇaṃ paryavasāne kalyāṇaṃ sadarthaṃ supadākṣaraṃ paryavadātam, sarvadharmaviśuddhinirhāraṃ deśayati sma - kāmaviśuddhipadametat yaduta bodhisattvapadam | dṛṣṭiviśuddhipadametat yaduta bodhisattvapadam | rativiśuddhipadametat yaduta bodhisattvapadam | tṛṣṇāviśuddhipadametat yaduta bodhisattvapadam | bhūṣaṇaviśuddhipadametat yaduta bodhisattvapadam | āhlādanaviśuddhipadametat yaduta bodhisattvapadam | ālokaviśuddhipadametat yaduta bodhisattvapadam | kāyasukhaviśuddhipadematat yaduta bodhisattvapadam |[vāksukha] viśuddhipadametat yaduta bodhisattvapadam | manoviśuddhipadametat yaduta bodhisattvapadam | śabdaviśuddhipadametat yaduta bodhisattvapadam | gandhaviśuddhipadametat yaduta bodhisattvapadam | rasaviśuddhipadametat yaduta bodhisattvapadam | sparśaviśuddhipadametat yaduta bodhisattvapadam | tatkasya hetoḥ? tadyathā sarvadharmāḥ svabhāvaviśuddhāḥ | sarvadharmāḥ [svabhāvaśūnyāḥ] | svabhāvaśūnyatayā prajñāpāramitāviśuddhirbhavati ||
+evaṃ mayā śrutam | ekasmin samaye bhagavān\* \* \* \* \* \* \* vajrapāṇinā bodhisattvena mahāsattvena, avalokiteśvareṇa ca bodhisattvena mahāsattvena, ākāśagarbheṇa ca, vajramuṣṭinā ca, mañjuśriyā, ca sacittotpādadharmacakrapravarta(rti)nā(?) ca, gaganagañjena ca, sarvamārapramardinā ca bodhisattvena mahāsattvena | evaṃpramukhairaṣṭābhirbodhisattvakoṭibhiḥ\* \* \* ādau kalyāṇaṃ madhye kalyāṇaṃ paryavasāne kalyāṇaṃ sadarthaṃ supadākṣaraṃ paryavadātam, sarvadharmaviśuddhinirhāraṃ deśayati sma - kāmaviśuddhipadametat yaduta bodhisattvapadam | dṛṣṭiviśuddhipadametat yaduta bodhisattvapadam | rativiśuddhipadametat yaduta bodhisattvapadam |
+
+tṛṣṇāviśuddhipadametat yaduta bodhisattvapadam | bhūṣaṇaviśuddhipadametat yaduta bodhisattvapadam | āhlādanaviśuddhipadametat yaduta bodhisattvapadam | ālokaviśuddhipadametat yaduta bodhisattvapadam | kāyasukhaviśuddhipadematat yaduta bodhisattvapadam |[vāksukha] viśuddhipadametat yaduta bodhisattvapadam | manoviśuddhipadametat yaduta bodhisattvapadam | śabdaviśuddhipadametat yaduta bodhisattvapadam | gandhaviśuddhipadametat yaduta bodhisattvapadam | rasaviśuddhipadametat yaduta bodhisattvapadam | sparśaviśuddhipadametat yaduta bodhisattvapadam | tatkasya hetoḥ? tadyathā sarvadharmāḥ svabhāvaviśuddhāḥ | sarvadharmāḥ [svabhāvaśūnyāḥ] | svabhāvaśūnyatayā prajñāpāramitāviśuddhirbhavati ||
 
 atha bhagavān vairocanastathāgataḥ punarapīdaṃ prajñāpāramitānayaṃ sarvatathāgataśāntadharmatābhisaṃbodhinirhāraṃ deśayati sma - vajrasamatābhisaṃbodhi(dhau?) mahābodhivajradṛḍhatayā | arthasamatābhisaṃbodhau mahābodhirekārthatayā | dharmasamatābhisaṃbodhau mahābodhiḥ svabhāvaśuddhatayā(?) | sarvasamatābhisaṃbodhau mahābodhiḥ sarvāvikalpanatayeti ||
 
-atha bhagavān sarvaduṣṭavinayaśākyamunistathāgataḥ punarapi sarvadharmasamatāvijayasaṃgrahaṃ nāma prajñāpāramitānirhāraṃ deśayāmāsa - rāgāprapañcatayā* * * | dveṣāprapañcatayā* * * mohāprapañcatā, mohāprapañcatayā sarvadharmāprapañcatā, sarvadharmāprapañcatayā prajñāpāramitāprapañcatā veditavyā iti ||
+atha bhagavān sarvaduṣṭavinayaśākyamunistathāgataḥ punarapi sarvadharmasamatāvijayasaṃgrahaṃ nāma prajñāpāramitānirhāraṃ deśayāmāsa - rāgāprapañcatayā\* \* \* | dveṣāprapañcatayā\* \* \* mohāprapañcatā, mohāprapañcatayā sarvadharmāprapañcatā, sarvadharmāprapañcatayā prajñāpāramitāprapañcatā veditavyā iti ||
 
 (**Adhś, Vaidya 91**) atha bhagavān svabhāvaśuddhastathāgataḥ punarapīdaṃ sarvadharmasamatāvalokiteśvarajñānamudraṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvarāgaviśuddhitā loke dveṣaviśuddhitāyai saṃvartate | sarvamalaviśuddhitā loke dveṣavi[śu]ddhitāyai saṃvartate | sarvamalaviśuddhitā loke sarvapāpaviśuddhitāyai saṃvartate | sarvadharmaviśuddhitā loke sarvasattvaviśuddhitāyai saṃvartate | sarvajñānaviśuddhitā loke prajñāpāramitāviśuddhyai saṃvartate iti ||
 
 atha bhagavān sarvatraidhātukādhipatistathāgataḥ punarapi sarvatathāgatābhiṣekasaṃbhavajñānagarbhaṃ nāma prajñāpāramitānayaṃ deśayāmāsa - abhiṣekadānaṃ sarvatraidhātukarājyapratilambhāya saṃvartate | arthadānaṃ sarvāśāparipūraye saṃvartate | dharmadānaṃ sarvadharmatāprāptaye saṃvartate | āmiṣadānaṃ sarvakāyavākcittasukhapratilambhāya saṃvartate iti ||
 
-atha bhagavān sarvatathāgatajñānamudrāprāptasarvatathāgatamuṣṭidharastathāgataḥ [śāśvata](?) punarapi sarvatathāgatajñānamudrādhiṣṭhānavajraṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvatathāgatakāyamudrāparigrahaḥ sarvatathāgatatvāya saṃvartate | vāgmudrāparigrahaḥ sarvadharmapratilambhāya saṃvartate | cittamudrāparigrahaḥ sarvasamādhipratilambhāya saṃvartate | vajramudrāpratigrahaḥ sarvakāyavākcittavajrasattvasarvottamasiddhaye saṃvartate iti ||
+atha bhagavān sarvatathāgatajñānamudrāprāptasarvatathāgatamuṣṭidharastathāgataḥ [śāśvata]\(?) punarapi sarvatathāgatajñānamudrādhiṣṭhānavajraṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvatathāgatakāyamudrāparigrahaḥ sarvatathāgatatvāya saṃvartate | vāgmudrāparigrahaḥ sarvadharmapratilambhāya saṃvartate | cittamudrāparigrahaḥ sarvasamādhipratilambhāya saṃvartate | vajramudrāpratigrahaḥ sarvakāyavākcittavajrasattvasarvottamasiddhaye saṃvartate iti ||
 
 atha bhagavān sarvadharmāprapañcastathāgataḥ punarapi cakrākṣaraparivartaṃ nāma prajñāpāramitānayaṃ deśayāmāsa - śūnyāḥ sarvadharmā niḥsvabhāvayogena, nirnimittāḥ sarvadharmā nirnimittatāmupādāya, apraṇihitāḥ sarvadharmā apraṇidhānayogena, prakṛtiprabhāsvarāḥ prajñāpāramitāpariśuddhyā iti ||
 
@@ -54,7 +52,7 @@ atha bhagavāṃstathāgato vairocanaḥ punarapi sarvasattvādhiṣṭhānaṃ 
 
 atha bhagavānanantāparyantāniṣṭhastathāgato 'nantāparyantāniṣṭhadharmā punarapyasya kalpasya pariniṣṭhādhiṣṭhānārthamidaṃ sarvadharmasamatāparininadhiṣṭhānavajraṃ nāma prajñāpāramitānayaṃ deśayāmāsaprajñāpāramitānantatayā sarvatathāgatānantatā, prajñāpāramitāparyantatayā sarvatathāgatāparyantatā, prajñāpāramitānaikatayā sarvadharmānaikatā, prajñāpāramitāpariniṣṭhatayā sarvadharmāpariniṣṭhatā bhavati ||
 
-atha bhagavān vairocanaḥ sarvatathāgataguhyadharmatāprāptasarvadharmāprapañcaḥ punarapi idaṃ mahāsukhavajrāmogha* * * nāma vajrāmoghadharmatāprajñāpāramitāmukhaṃ paramamanādinidhanamadhyaṃ deśayāmāsa - mahārogottamasiddhirmahābodhisattvānāṃ mahāsukhottamasiddhyai saṃvartate | mahāsukhottamasiddhirmahābodhisattvānāṃ sarvatathāgatamahābodhyuttamasiddhyai saṃvartate | sarvatathāgatamahābodhyuttamasiddhirmahābodhisattvānāṃ sarvamahāmārapramardanottamasiddhyai saṃvartate | sarvamahāmārapramardanottamasiddhirmahābodhisattvānāṃ sakalamahātraidhātukaiśvaryottamasiddhyai saṃvartate | sakalamahātraidhātukaiśvaryottamasiddhirmahābodhisattvānāmaśeṣānavaśeṣasarvasattvadhātuparitrāṇasarvasattvahita - sukhaparamātyantamahāsukhottamasiddhyai saṃvartate iti || tatkasya hetoḥ?
+atha bhagavān vairocanaḥ sarvatathāgataguhyadharmatāprāptasarvadharmāprapañcaḥ punarapi idaṃ mahāsukhavajrāmogha\* \* \* nāma vajrāmoghadharmatāprajñāpāramitāmukhaṃ paramamanādinidhanamadhyaṃ deśayāmāsa - mahārogottamasiddhirmahābodhisattvānāṃ mahāsukhottamasiddhyai saṃvartate | mahāsukhottamasiddhirmahābodhisattvānāṃ sarvatathāgatamahābodhyuttamasiddhyai saṃvartate | sarvatathāgatamahābodhyuttamasiddhirmahābodhisattvānāṃ sarvamahāmārapramardanottamasiddhyai saṃvartate | sarvamahāmārapramardanottamasiddhirmahābodhisattvānāṃ sakalamahātraidhātukaiśvaryottamasiddhyai saṃvartate | sakalamahātraidhātukaiśvaryottamasiddhirmahābodhisattvānāmaśeṣānavaśeṣasarvasattvadhātuparitrāṇasarvasattvahita - sukhaparamātyantamahāsukhottamasiddhyai saṃvartate iti || tatkasya hetoḥ?
 
 yāvadbhavādhiṣṭhāne 'tra bhavanti varasūrayaḥ |  
 tāvatsattvārthamatulaṃ śakyā kartumanirvṛtāḥ || 1 ||
@@ -72,3 +70,5 @@ mahārāgaviśuddhāstu mahāsaukhyā mahādhanāḥ |
 tridhātvīśvaratāṃ prāptā arthaṃ kurvantu taṃ dṛḍham || 5 ||iti ||
 
 adhyardhaśatikā prajñāpāramitā samāptā ||
+
+[^1]: **Vaidya 90**

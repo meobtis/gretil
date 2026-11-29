@@ -3,19 +3,18 @@ title: Bodhipathapradīpa
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_atiza-bodhipathapradIpa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_atiza-bodhipathapradIpa.xml
 author: Atiśa
-source_edition: 'Shastri, Losang Norbu: Bodhipathpradipa of Atisha. Sarnath: Central
-  Institute of Higher Tibetan Studies, 1984, 1-70.'
+source_edition: 'Shastri, Losang Norbu: Bodhipathpradipa of Atisha. Sarnath: Central Institute of Higher Tibetan Studies, 1984, 1-70.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -25,214 +24,214 @@ keywords:
 namo bodhisattvāya mañjuśriye kumārabhūtāya /
 
 kālatrayākhilajināṃśca tadīyadharmān saṅghān mahādaratayā praṇipatya cāpi /  
-bodhiprabheṇa kathito viśadīkaromi śiṣyottamena khalu bodhipathapradipam // Bpp_1 //
+bodhiprabheṇa kathito viśadīkaromi śiṣyottamena khalu bodhipathapradipam // 1 //
 
 puruṣāstrividhā jñeyā uttamādhamamadhmāḥ /  
-likhyate lakṣaṇaṃ teṣāṃ sphuṭaṃ pratyekabhedataḥ // Bpp_2 //
+likhyate lakṣaṇaṃ teṣāṃ sphuṭaṃ pratyekabhedataḥ // 2 //
 
 upāyena tu kenāpi kevalaṃ saṃsṛteḥ sukham /  
-svasyaivārthe ya īheta jñeyaḥ so puruṣo 'dhamaḥ // Bpp_3 //
+svasyaivārthe ya īheta jñeyaḥ so puruṣo 'dhamaḥ // 3 //
 
 pāpakarmanivṛttātmā bhavasukhāt parāṅmukhaḥ /  
-ātmanirvāṇamātrārthī yo naro madhyamastu saḥ // Bpp_4 //
+ātmanirvāṇamātrārthī yo naro madhyamastu saḥ // 4 //
 
 svasantānagatairduḥkhairduḥkhasyānyasya sarvathā /  
-sarvasya yaḥ kṣayaṃ kāṅkṣeduttamaḥ puruṣastu saḥ // Bpp_5 //
+sarvasya yaḥ kṣayaṃ kāṅkṣeduttamaḥ puruṣastu saḥ // 5 //
 
 kāṅkṣanto hi varāṃ bodhiṃ sattvānāmuttamāstathā /  
-darśitān gurubhistebhyaḥ sadupāyāṃ pracakṣmahe // Bpp_6 //
+darśitān gurubhistebhyaḥ sadupāyāṃ pracakṣmahe // 6 //
 
 sambuddhacitramūrtyādistūpasaddharmasammukhaḥ /  
-puṣpaidhupaiḥ padārthaiśca yathāprāptaiḥ supūjayet // Bpp_7 //
+puṣpaidhupaiḥ padārthaiśca yathāprāptaiḥ supūjayet // 7 //
 
 samantabhadracaryoktā pūjā saptavidhāpi ca /  
-bodhisārasya paryantam avaivartikacittataḥ // Bpp_8 //
+bodhisārasya paryantam avaivartikacittataḥ // 8 //
 
 suśraddhayā triratneyaḥ bhumau saṃsthāpya jānunī /  
-bhūtvā kṛtāñjaliścāpi triścādau śaraṇaṃ vrajet // Bpp_9 //
+bhūtvā kṛtāñjaliścāpi triścādau śaraṇaṃ vrajet // 9 //
 
 tataḥ samastasattveṣu maitrīcitta puraskṛtaḥ /  
-durgatitrayājanmādisaṅkrāntimaraṇādibhiḥ // Bpp_10 //
+durgatitrayājanmādisaṅkrāntimaraṇādibhiḥ // 10 //
 
 dṛṣṭvāśeṣaṃ jagaddukhaṃ duḥkhena dukhitāyāśca /  
-duḥkhahetostathā duḥkhāt jagatāṃ muktikāṅkṣayā // Bpp_11 //
+duḥkhahetostathā duḥkhāt jagatāṃ muktikāṅkṣayā // 11 //
 
 bodhicittaṃ samutpādyamanāpāyipratijñayā /  
-evaṃ praṇidhicittānām utpādetu guṇāśca ye // Bpp_12 //
+evaṃ praṇidhicittānām utpādetu guṇāśca ye // 12 //
 
 te gaṇḍavyūhasūtreṣu maitreyeṇa prabhāṣitāḥ /  
 sūtrasya tasya paṭhanācchravaṇād gurorvā  
-sambodhicittaguṇakāni nirantakāni // Bpp_13 //
+sambodhicittaguṇakāni nirantakāni // 13 //
 
 vijñāya tasya khalu saṃsthitārarṇāna /  
 cittaṃ tathā samudayeta muhurmuhaśca /  
-vīradattaparīpṛcchāsūtre puṇyaṃ pradarśitam // Bpp_14 //
+vīradattaparīpṛcchāsūtre puṇyaṃ pradarśitam // 14 //
 
 yattacślokatrayeṇaiva samāsenātralikhyate /  
-bodhicittāddhi yatpuṇyaṃ tacca rupi bhavedyadi // Bpp_15 //
+bodhicittāddhi yatpuṇyaṃ tacca rupi bhavedyadi // 15 //
 
 ākāśadhātuṃ sampūrya bhuyaścottari tadbhavet /  
-gaṅgāvālikasaṅkhyāni buddhakṣetrāṇi yo naraḥ // Bpp_16 //
+gaṅgāvālikasaṅkhyāni buddhakṣetrāṇi yo naraḥ // 16 //
 
 dadyātsadratna pūrṇāni lokanāthebhya eva hi /  
-yaścaikaḥ prāñjalirbhūtvā cittaṃ bodhāya nāmayet // Bpp_17 //
+yaścaikaḥ prāñjalirbhūtvā cittaṃ bodhāya nāmayet // 17 //
 
 iyaṃ viśeṣyate pūjā yasyānto 'pi na vidyate /  
-utpādyabodhipraṇidhānacittaṃ naikaprayatnaiḥ parivardhitavyam // Bpp_18 //
+utpādyabodhipraṇidhānacittaṃ naikaprayatnaiḥ parivardhitavyam // 18 //
 
 janmāntare 'pi smaraṇārthamasya śikṣā yathoktā paripālanīyā /  
-prasthānacitte svayamātiriktaṃ samyagbhavenna praṇidhānavṛddhiḥ // Bpp_19 //
+prasthānacitte svayamātiriktaṃ samyagbhavenna praṇidhānavṛddhiḥ // 19 //
 
 sambodhisaṃvāra vivṛddhikāmaḥ tasmād dhruvaṃ cainamavāpnuyāta /  
-saptadhāprātimokṣaiśca sadānyasaṃvarānvitaḥ // Bpp_20 //
+saptadhāprātimokṣaiśca sadānyasaṃvarānvitaḥ // 20 //
 
 bhāgyaṃ bodhisattvānāṃ saṃvarasya na cānyathā /  
-saptadhā prātimokṣeṣu bhāṣiteṣu tathāgataiḥ // Bpp_21 //
+saptadhā prātimokṣeṣu bhāṣiteṣu tathāgataiḥ // 21 //
 
 brahmacaryaśriyaḥ śreṣṭhāḥ bhikṣusaṃvara iṣyate /  
-śīlādhyāyoktavidhinā bodhisattvasya bhumiṣu // Bpp_22 //
+śīlādhyāyoktavidhinā bodhisattvasya bhumiṣu // 22 //
 
 saṃvaraḥ sadgurorgrāhyaḥ samyaglakṣaṇayuktataḥ /  
-yaḥ saṃvaravidhau dakṣaḥ svayaṃ ca saṃvare sthitaḥ // Bpp_23 //
+yaḥ saṃvaravidhau dakṣaḥ svayaṃ ca saṃvare sthitaḥ // 23 //
 
 kṛpāluḥ saṃvare śaktaḥ jñātavyaḥ sadgurustu saḥ /  
-tatra yatnena na prāpto guruścaitādṛśo yadi // Bpp_24 //
+tatra yatnena na prāpto guruścaitādṛśo yadi // 24 //
 
 saṃvaragrahaṇasyānyo vidhiḥ tasmāt samuyacte /  
-ambararājabhutena pūrvaṃ mañjuśriyā yathā // Bpp_25 //
+ambararājabhutena pūrvaṃ mañjuśriyā yathā // 25 //
 
 bodhicittaṃ samutpādi suspaṣṭaṃ cātra likhyate /  
-mañjuśribuddhakṣetrālaṅkārasūtroktivat tathā // Bpp_26 //
+mañjuśribuddhakṣetrālaṅkārasūtroktivat tathā // 26 //
 
 utpādayāmi sambodhau cittaṃ nāthasya sammukham /  
-nimantraye jagatsarvaṃ dāridyānmocitāsmi tat // Bpp_27 //
+nimantraye jagatsarvaṃ dāridyānmocitāsmi tat // 27 //
 
 vyāpādakhilacittaṃ vā īrṣyāmātsaryameva va /  
-adhyāgre na kariṣyāmi bodhiṃ prāpsyāmi yāvatā // Bpp_28 //
+adhyāgre na kariṣyāmi bodhiṃ prāpsyāmi yāvatā // 28 //
 
 brahmacaryaṃ cariṣyāmi kāmāṃstyakṣyāmi pāpakān /  
-buddhānāmānuśikṣiṣye śīlasaṃvara saṃyame // Bpp_29 //
+buddhānāmānuśikṣiṣye śīlasaṃvara saṃyame // 29 //
 
 nāhaṃ tvaritarupeṇa bodhiṃ prāptumihotsahe /  
-parāntakoṭiṃ sthāsyāmi sattvasyaikasya kāraṇāt // Bpp_30 //
+parāntakoṭiṃ sthāsyāmi sattvasyaikasya kāraṇāt // 30 //
 
 kṣetraṃ viśodhiṣyāmi aprameyamacintim /  
-nāmadheyaṃ kariṣyāmi daśadikṣu ca viśrutam // Bpp_31 //
+nāmadheyaṃ kariṣyāmi daśadikṣu ca viśrutam // 31 //
 
 kāyavākkarmaṇī cāhaṃ śodhayiṣyāmi sarvaśaḥ /  
-śodhayiṣye manaskarma kartāsmi nāśabham // Bpp_32 //
+śodhayiṣye manaskarma kartāsmi nāśabham // 32 //
 
 svakāyavākacittaviśuddhihetu, prasthānacittātmayamasthitena /  
-triśīlaśikṣāpariśiyeta cet, triśīlaśikṣāsu mahādarasyāt // Bpp_33 //
+triśīlaśikṣāpariśiyeta cet, triśīlaśikṣāsu mahādarasyāt // 33 //
 
 śuddhasambodhisattvānāṃ tasmāt saṃvarasaṃvṛtau /  
-yatnāt sambodhisambhāraḥ paripūrṇo bhaviṣyati // Bpp_34 //
+yatnāt sambodhisambhāraḥ paripūrṇo bhaviṣyati // 34 //
 
 puṇyajñānasvabhāvasya sambhārasya tu pūrtaye /  
-sarvabuddhamatoheturabhijñotpāda eva hi // Bpp_35 //
+sarvabuddhamatoheturabhijñotpāda eva hi // 35 //
 
 pakṣavṛddhiṃ vinā pakṣī khe noḍaḍetuṃ yathā kṣamaḥ /  
-tathābhijñābalairhīnaḥ sattvārthakaraṇe 'kṣamaḥ // Bpp_36 //
+tathābhijñābalairhīnaḥ sattvārthakaraṇe 'kṣamaḥ // 36 //
 
 abhijñasya divārātrau yāni puṇyāni santi vai /  
-abhijñāyāśca rāhitye naiva janmaśateṣu ca // Bpp_37 //
+abhijñāyāśca rāhitye naiva janmaśateṣu ca // 37 //
 
 śīghraṃ sambodhisambhāraṃ sampūrayitumicchati /  
-nirālasyena yatnenābhijñāṃ saṃsādhayettu saṃ // Bpp_38 //
+nirālasyena yatnenābhijñāṃ saṃsādhayettu saṃ // 38 //
 
 śamathasiddhayabhāve 'bhijñānaṃ na jāyate /  
-ataḥ śamathasiddhayarthaṃ yatitavyaṃ punaḥ punaḥ // Bpp_39 //
+ataḥ śamathasiddhayarthaṃ yatitavyaṃ punaḥ punaḥ // 39 //
 
 śamathaṅgaprahīṇatve tadyatnairbhāvite 'pi ca /  
-saṃvatsarasahasraiśca samādhirnaiva setsyati // Bpp_40 //
+saṃvatsarasahasraiśca samādhirnaiva setsyati // 40 //
 
 ataḥ samādhisambhārādhyāyoktāṅgasamāśritaḥ /  
-kasmiṃścit alambane 'pi puṇye saṃsthāpayenmanaḥ // Bpp_41 //
+kasmiṃścit alambane 'pi puṇye saṃsthāpayenmanaḥ // 41 //
 
 yoginaḥ śamathe siddhe 'bhijñānaṃ cāpi setsyati /  
-prajñāpāramitāyogaṃ vinā nāvaraṇakṣayaḥ // Bpp_42 //
+prajñāpāramitāyogaṃ vinā nāvaraṇakṣayaḥ // 42 //
 
 kleśajñeyāvṛtestasmāt prahāṇārthamaśeṣataḥ /  
-prajñāpāramitāṃ yogī sopāyaṃ bhāvayet sadā // Bpp_43 //
+prajñāpāramitāṃ yogī sopāyaṃ bhāvayet sadā // 43 //
 
 upāyarahitā prajñāpyupāyaḥ prajñayā vinā /  
-yato bandha iti proktau praheyaṃ nobhayaṃ tataḥ // Bpp_44 //
+yato bandha iti proktau praheyaṃ nobhayaṃ tataḥ // 44 //
 
 kā prajñā ka upāyaśca śaṅkāmiti nirāsitum /  
-upāyasya ca prajñāyāḥ bhedaḥ samyak prakāśyate // Bpp_45 //
+upāyasya ca prajñāyāḥ bhedaḥ samyak prakāśyate // 45 //
 
 prajñāpāramitāṃ tyaktvā dānapāramitādayaḥ /  
-sarve hi kuśalāḥ dharmāḥ upāyāḥ jinabhāṣitāḥ // Bpp_46 //
+sarve hi kuśalāḥ dharmāḥ upāyāḥ jinabhāṣitāḥ // 46 //
 
 upāyābhyāsavaśyātmā yo hi prajñāṃ vibhāvayet /  
-śīghraṃ sa labhate bodhiṃ na nairātmyaikabhāvanāt // Bpp_47 //
+śīghraṃ sa labhate bodhiṃ na nairātmyaikabhāvanāt // 47 //
 
 skandhāyatanadhātūnāmanutpādāvabodhinām /  
-svabhāvaśūnyatājñānaṃ prajñeti parikīrtitā // Bpp_48 //
+svabhāvaśūnyatājñānaṃ prajñeti parikīrtitā // 48 //
 
 sadutpattirayuktāsti asaccāpi khapuṣpavat /  
-dvayordoṣaprasaṅgatvāt udbhāvo na dvayorapi // Bpp_49 //
+dvayordoṣaprasaṅgatvāt udbhāvo na dvayorapi // 49 //
 
 anutpannaḥ svato bhāvo parato nobhayorapi /  
-ahetuteśca no tasmāt niḥsvabhāvaḥ svarupataḥ // Bpp_50 //
+ahetuteśca no tasmāt niḥsvabhāvaḥ svarupataḥ // 50 //
 
 athavā sarvadharmāṇāṃ caikānekavicāraṇe /  
-svarupāprāpyamāṇatvāt niḥsvabhāvatvaniścayaḥ // Bpp_51 //
+svarupāprāpyamāṇatvāt niḥsvabhāvatvaniścayaḥ // 51 //
 
 śunyatāsaptau yuktau mūlamadhyamakādiṣu /  
-siddho bhāvasvabhāvastu śunyatāyāṃ bhāṣitaḥ // Bpp_52 //
+siddho bhāvasvabhāvastu śunyatāyāṃ bhāṣitaḥ // 52 //
 
 granthasya gauravo yasmāt atra tasmānna vistaraḥ /  
-siddhasiddhāntamātraikaṃ bhāvanārthaṃ prabhāṣitam // Bpp_53 //
+siddhasiddhāntamātraikaṃ bhāvanārthaṃ prabhāṣitam // 53 //
 
 tasmādaśeṣadharmāṇāṃ svabhāvanāmalābhataḥ /  
-nairātmyabhāvanā yā hi sā prajñāyāstu bhāvanā // Bpp_54 //
+nairātmyabhāvanā yā hi sā prajñāyāstu bhāvanā // 54 //
 
 prajñayā sarvadharmaṇāṃ yatsvabhāvo na dṛṣṭavat /  
-yuktayā parīkṣya tāṃ prajñāṃ so 'vikalpena bhāvayet // Bpp_55 //
+yuktayā parīkṣya tāṃ prajñāṃ so 'vikalpena bhāvayet // 55 //
 
 bhavo vikalpobhūto 'yaṃ tadvikalpātmakastataḥ /  
-sarvakalpaparityāgaḥ nivārṇaḥ paramo 'sti hi // Bpp_56 //
+sarvakalpaparityāgaḥ nivārṇaḥ paramo 'sti hi // 56 //
 
 evamapyuktaṃ bhagavatā - -
 
 mahāvidyā vikalpo hi saṃsārārṇavapātakaḥ /  
-nirvikalpasamādhisthe 'vikalpo bhāsate khavat // Bpp_57 //
+nirvikalpasamādhisthe 'vikalpo bhāsate khavat // 57 //
 
 avikalpapraveśadhāraṇyāmapi uktam - -
 
 cintitenirvikalpe 'smin saddharme jinaputrakaiḥ /  
-vikalpaṃ durgamaṃ tīrtvāvikalpo prāpsyate kramāt // Bpp_58 //
+vikalpaṃ durgamaṃ tīrtvāvikalpo prāpsyate kramāt // 58 //
 
 niścayīyāgamayuktibhyāṃ svabhāva rahitān tathā /  
-sarvān dharmānutpannānavikalpaṃ bhāvayet // Bpp_59 //
+sarvān dharmānutpannānavikalpaṃ bhāvayet // 59 //
 
 bhāvayannidamevetthaṃ prāpyoṣṇatvādikaṃ kramāt /  
-labhate pramuditvādiṃ buddhabodhirna lambitā // Bpp_60 //
+labhate pramuditvādiṃ buddhabodhirna lambitā // 60 //
 
 sādhitairmantraśaktayā hi śāntivistarakarmabhiḥ /  
-bhadrakumbhādisiddhāṣṭamahāsiddhibalena ca // Bpp_61 //
+bhadrakumbhādisiddhāṣṭamahāsiddhibalena ca // 61 //
 
 abhīṣṭā bodhisambhāraparipūrtiḥ sukhena cet /  
-kriyācaryādi tantrokam guhyācaraṇabhiṣyate // Bpp_62 //
+kriyācaryādi tantrokam guhyācaraṇabhiṣyate // 62 //
 
 tadācāryabhiṣekārthaṃ mahāratnādidānataḥ /  
-sadguruṃ prīṇayed bhaktayā sarvāñjñādipālanaiḥ // Bpp_63 //
+sadguruṃ prīṇayed bhaktayā sarvāñjñādipālanaiḥ // 63 //
 
 prasanne ca gurau bhūte pūrṇācāryābhiṣekataḥ /  
-sarvapāpaviśuddhātmā siddhibhāgī bhaviṣyati // Bpp_64 //
+sarvapāpaviśuddhātmā siddhibhāgī bhaviṣyati // 64 //
 
 ādibuddhamahātantre prayatnena niṣedhataḥ /  
-guhyaprajñābhiṣekastu na grahyā brahmacārariṇā // Bpp_65 //
+guhyaprajñābhiṣekastu na grahyā brahmacārariṇā // 65 //
 
 so 'bhiṣeko gṛhītaścet brahyacaryatapaḥ sthitaiḥ /  
-niṣiddhācaraṇatvāt tattapaḥ samvarakṣayaḥ // Bpp_66 //
+niṣiddhācaraṇatvāt tattapaḥ samvarakṣayaḥ // 66 //
 
 jāyante vratinastasya pārājikavipattayaḥ /  
-saḥ pateddurgatau nūnaṃ siddhirnaiva kadācana // Bpp_67 //
+saḥ pateddurgatau nūnaṃ siddhirnaiva kadācana // 67 //
 
 sarvatantraśrutau bhāṣye homayajñādikarmāsu /  
-labdhācāryābhiṣekaśca tattvavida naiva duṣyati // Bpp_68 //
+labdhācāryābhiṣekaśca tattvavida naiva duṣyati // 68 //
 
 dīpaṅkaraśriyā bodhipathaḥ proktaḥ samāsataḥ /  
-dṛaṣṭvā sūtrādidharmoktiṃ bodhiprabhanivedanāt // Bpp_69 //
+dṛaṣṭvā sūtrādidharmoktiṃ bodhiprabhanivedanāt // 69 //

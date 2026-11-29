@@ -3,18 +3,17 @@ title: Prātimokṣasūtra, fragments
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_prAtimokSasUtrafragments
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prAtimokSasUtrafragments.xml
-source_edition: ': Lokesh Chandra, "Unpublished Fragment of the Prātimokṣa-Sūtra",
-  Wiener Zeitschrift für die Kunde des Morgenlandes 4 (1960), pp. 1-13. = GBM 1-16'
+source_edition: ': Lokesh Chandra, "Unpublished Fragment of the Prātimokṣa-Sūtra", Wiener Zeitschrift für die Kunde des Morgenlandes 4 (1960), pp. 1-13. = GBM 1-16'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -117,7 +116,7 @@ uddānaṃ sparśo jyotiś chando 'nupasaṃpādanena dharmavādī ca śramaṇo
 
 (PrMoSū-LCh)Pāy.70 yaḥ punar bhikṣur apuruṣayā striyā sārdham adhvānamārgaṃ pratipadyetāntato grāmāntaram api pāyantikā // //
 
-uddānam* // steyonaviṃśati khanet pravāraṇā śikṣitavyaṃ kalahānāṃ tūṣṇīṃ viprakrāmed anādarāt surāpānam akāle ca // //
+uddānam\* // steyonaviṃśati khanet pravāraṇā śikṣitavyaṃ kalahānāṃ tūṣṇīṃ viprakrāmed anādarāt surāpānam akāle ca // //
 
 (PrMoSū-LCh)Pāy.71 yaḥ punar bhikṣu*ḥ* steyasārthena sārdham adhvamārgaṃ pratipadyetāntato grāmāntaram api pāyantikā //
 
@@ -139,7 +138,7 @@ uddānam* // steyonaviṃśati khanet pravāraṇā śikṣitavyaṃ kalahānā�
 
 (PrMoSū-LCh)Pāy.80 yaḥ punar bhikṣur akāle grāmaṃ praviśet santaṃ bhikṣum anavalokyānyatra tadrūpāt pratyayāt pāyantikā // ṛ //
 
-uddānam* sabhojane 'ruṇe dānīṃ sūcīgṛhakapādakāḥ nahyān niṣadanaṃ kaṇḍū śāṭī sugatacīvaraṃ // ṛ //
+uddānam\* sabhojane 'ruṇe dānīṃ sūcīgṛhakapādakāḥ nahyān niṣadanaṃ kaṇḍū śāṭī sugatacīvaraṃ // ṛ //
 
 (PrMoSū-LCh)Pāy.81 yaḥ punar bhikṣuḥ sabhojane kule upanimantritaḥ pūrvabhakta*ṃ* paścādbhaktaṃ kuleṣu cāritram āpadyeta santaṃ gṛhiṇam anavalokyānyatra tadrūpāt pratyayāt pāyantikā //
 

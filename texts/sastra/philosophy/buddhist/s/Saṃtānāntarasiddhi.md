@@ -3,19 +3,18 @@ title: Saṃtānāntarasiddhi
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_dharmakIrti-saMtAnAntarasiddhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-saMtAnAntarasiddhi.xml
 author: Dharmakīrti
-source_edition: 'J.S. Negi. Santānāntarasiddhi kārikā ṭīkā. Sarnath : Central Institute
-  of Higher Tibetan Studies, 1997, pp. 1-30. (Reconstructed)'
+source_edition: 'J.S. Negi. Santānāntarasiddhi kārikā ṭīkā. Sarnath : Central Institute of Higher Tibetan Studies, 1997, pp. 1-30. (Reconstructed)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -30,6 +29,7 @@ jñāyate yadi dhīścittamātre 'pyeṣa nayaḥ samaḥ //
 ātmani cittaspandanapūrvau kriyābhilāpau dṛṣṭvānyatra tayordarśanādyadi spandanamanumīyeta, cittamātre 'pyaṣa nayaḥ samaḥ / ataḥ cittamātratāvādī api paracittamanumātuṃ śaknoti / tacca kāyavāgvijñaptipratibhāsi jñānaṃ jñānāntaraspandanaveśeṣeṇa vinā bhavatyevaṃ na matam / [1-3]
 
 atha parajñānasya kriyānupalambhāt paradhīranumātuṃ na yujyata iti cet? na; tulyatvāt paro 'pi parajñānapūrvau tau kadāpi na paśyati 'taḥ tenāpi tanna jñāyate / [4-5]
+
 ātmanaścittasya paravartinornimittatvānupapatteḥ paracittaṃ jñāyata iti cet / kiṃ na yujyate? svasamutthāpakacittasya pratisaṃvedanābhāvāt, ātmacittaśrayiṇoścātmani darśanāt / tāvapi yadi yathā syātāṃ tādṛśāvupalabhyeyātām / anyathā darśanādanyanimittaṃ sidhyatīti cet? aparasminnapi samānameva, svasamutthāpakacittasya saṃvedanābhāvāt / svacittaspandananimittake vijñaptipratibhāsinī jñāne cāntarmukhapratibhāsinī pratīteḥ bahirmukhapratibhāsinī anyanimittadutpadyete / [6-12]
 
 animitte eva bahirmukhapratibhāsinīti kinneṣyate cet? animittatve sarvasyānimittatvaṃ prasajyeta / vicchinnāvicchinnapratibhāsakṛto bhedo na jñānayoḥ spandanatvanimittabhedavibhāgakṛt / tenāvicchinnapratibhāsinorapyanimittatvaṃ bhavet, viśeṣābhāvāt / tathā sati, avicchinnatvaviśiṣṭaḥ pratibhāsabheda eva spandanapūrvako na bhavati / kintarhi? vicchinnasyāpi kriyāviśeṣasya pratibhāsa eva / śaropalaprakṣepaṇayantranirmāṇaparapracālanādikriyāviśeṣapratibhāsināṃ vicchinnasyāpi pratibhāsasya spandanapūrvakatvāt / parakṛtacālanādināṃ cāvicchinnasyāpyatadpūrvakatvāt / [13-19]

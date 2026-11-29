@@ -3,6 +3,7 @@ title: Yogasūtra with Bhāṣya
 category: Sastra / Philosophy / Yoga
 section: Sastra / Philosophy / Yoga
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_pataJjali-yogasUtra-with-bhASya-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pataJjali-yogasUtra-with-bhASya-alt.xml
@@ -13,41 +14,40 @@ contributors:
 - 'contribution to GRETIL: Muneo Tokunaga'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Yoga
 ---
 
 # Yogasūtra with Bhāṣya
 
-yas..tyaj-tvā..rūpam..ādyam..(prabhavati..jagat6..+anekadhā-anugrahāya...[tyaj,..pra-bhū]
+yas..tyaj-tvā..rūpam..ādyam..(prabhavati..jagat6..+anekadhā-anugrahāya...[tyaj,..pra-bhū] // S1 //
 
-prakṣīṇa-kleśa-rāśir..viṣam..aviṣadhara1..+anekavaktraḥ..subhogī...[pra-kṣi2,..aviṣadhara,..subhoga],..
+prakṣīṇa-kleśa-rāśir..viṣam..aviṣadhara1..+anekavaktraḥ..subhogī...[pra-kṣi2,..aviṣadhara,..subhoga],.. // S2 //
 
-sarva-jñāna-prasūtir..bhujaga-parikaraḥ..prīti4..yasya..nityam...
+sarva-jñāna-prasūtir..bhujaga-parikaraḥ..prīti4..yasya..nityam... // S3 //
 
-deva1..+ahi-īśaḥ..sa..vaḥ..+..avyāt..sita-vimala-tanur..yogada1..yoga-yuktaḥ...
+deva1..+ahi-īśaḥ..sa..vaḥ..+..avyāt..sita-vimala-tanur..yogada1..yoga-yuktaḥ... // S4 //
 
 atha..yoga-anuśāsanam.....
 
-atha..+..iti..+....ayam..adhikāra-arthaḥ...
+atha..+..iti..+....ayam..adhikāra-arthaḥ... // 1.1-1 //
 
 yoga-anuśāsanam..śāstram..adhikṛtam..veditavyam...[adhi-kṛ,..vid1]
 
 yogaḥ..samādhiḥ...
 
-sa..ca..sārva-bhaumaś..cittasya..dharmaḥ...
+sa..ca..sārva-bhaumaś..cittasya..dharmaḥ... // 1.1-2 //
 
 kṣiptam..mūḍham..vikṣiptam..ekāgram..niruddham..iti..citta-bhūmi1P.....
 
-tatra..vikṣipta7..cetasi..vikṣepa-upasarjanī-bhūtaḥ..samādhir..na..yoga-pakṣa7..(vartate...[upasarjana]
+tatra..vikṣipta7..cetasi..vikṣepa-upasarjanī-bhūtaḥ..samādhir..na..yoga-pakṣa7..(vartate...[upasarjana] // 1.1-3 //
 
-yas..tu+..ekāgra7..cetasi..sad-bhūtam..artham..(pradyotayati..(kṣiṇoti..ca;..kleśān..karma-bandhanāni..(ślathayati;..nirodham..abhimukham..(karoti...sa..samprajñāta1..yoga..iti+..(ākhyāyate...[pra-dyut,..kṣi2,..ślath,..kṛ1,..ā-khyā]
+yas..tu+..ekāgra7..cetasi..sad-bhūtam..artham..(pradyotayati..(kṣiṇoti..ca;..kleśān..karma-bandhanāni..(ślathayati;..nirodham..abhimukham..(karoti...sa..samprajñāta1..yoga..iti+..(ākhyāyate...[pra-dyut,..kṣi2,..ślath,..kṛ1,..ā-khyā] // 1.1-3-4 //
 
 sa..ca..vitarka-anugata1..vicāra-anugata..ānanda-anugata1..+asmitā-anugata..iti..+..upariṣṭād..(nivedayiṣyāmaḥ...[anu-gam,..asmitānugata,..ni-vid]
 
-sarva-vṛtti-nirodha7..tu+..asamprajñātaḥ..samādhiḥ...
+sarva-vṛtti-nirodha7..tu+..asamprajñātaḥ..samādhiḥ... // 1.1-4 //
 
 tasya..lakṣaṇa-abhidhitsā3..+..idam..sūtram..(pravavṛte...[lakṣaṇa-abhidhitsā,..pra-vṛt]
 
@@ -55,17 +55,17 @@ yogaś..citta-vṛtti-nirodhaḥ.
 
 sarvaśabdānugrahaṇāt..samprajñāta1..+api..yoga..iti+..ākhyāyate...[ā-khyā]
 
-cittam..hi..prakhyāpravṛttisthitiśīlatvāt..triguṇam...
+cittam..hi..prakhyāpravṛttisthitiśīlatvāt..triguṇam... // 1.2-4 //
 
-prakhyārūpam..hi..cittasattvam..rajastamas3ḍu..saṃsṛṣṭam..aiśvaryaviṣayapriyam..bhavati...
+prakhyārūpam..hi..cittasattvam..rajastamas3ḍu..saṃsṛṣṭam..aiśvaryaviṣayapriyam..bhavati... // 1.2-4-5 //
 
 tad..eva..tamasā..+..anuviddham..adharmājñānāvairāgyānaiśvarya-upagam..bhavati...[anu-vyadh]
 
 tad..eva..prakṣīṇamohāvaraṇam..sarvataḥ..pradyotamānam..anuviddham..rajas-mātrā3..dharmajñānavairāgyaiśvarya-upagam..bhavati...[pra-kṣi,..pra-dyut,..anu-vyadh]
 
-tad..eva..rajas-leśamalāpetam..svarūpapratiṣṭham..sattvapuruṣānyatākhyātimātram..dharmameghadhyāna-upagam..bhavati...[prati-sthā]
+tad..eva..rajas-leśamalāpetam..svarūpapratiṣṭham..sattvapuruṣānyatākhyātimātram..dharmameghadhyāna-upagam..bhavati...[prati-sthā] // 1.2-5 //
 
-tat..param..prasaṃkhyānam..ity..ācakṣate..dhyāyinaḥ...[ā-cakṣ]
+tat..param..prasaṃkhyānam..ity..ācakṣate..dhyāyinaḥ...[ā-cakṣ] // 1.2-5-6 //
 
 citiśaktir..apariṇāminī+..apratisaṃkramā..darśitaviṣayā..śuddhā..ca..+..anantā..ca..sattvaguṇātmikā..ca..+..iyam..ataḥ+..viparītā..vivekakhyātir..iti...[pariṇāma,..pari-nam,..vipari-i]
 
@@ -77,7 +77,7 @@ sa..nirbījaḥ..samādhiḥ.
 
 na..tatra..kiṃcit..samprajñāyata..iti+..asamprajñātaḥ...
 
-dvividhaḥ..sa..yogaś..cittavṛttinirodha..iti.
+dvividhaḥ..sa..yogaś..cittavṛttinirodha..iti. // 1.2-6 //
 
 tadavastha7..cetasi..viṣayābhāvād..buddhibodhātman1..puruṣaḥ..kiṃsvabhāva..iti..
 
@@ -85,19 +85,19 @@ tadā..draṣṭṛ6..svarūpa7..+avasthānam..
 
 svarūpapratiṣṭhā..tadānīm..citiśaktir..yathā..kaivalya7...
 
-vyutthānacitta7..tu..sati..tathāpi..bhavantī..na..tathā.
+vyutthānacitta7..tu..sati..tathāpi..bhavantī..na..tathā. // 1.3-7 //
 
 katham..tarhi,..darśitaviṣayatvāt..
 
-vṛttisārūpyam..itaratra....
+vṛttisārūpyam..itaratra.... // 1.4-7 //
 
 vyutthāna7..yāś..cittavṛtt1P..tadaviśiṣṭavṛttiḥ..puruṣaḥ...[vi-śiṣ]
 
-tathā..ca..sūtram..--.."ekam..eva..darśanam..khyātir..eva..darśanam"..iti...
+tathā..ca..sūtram..--.."ekam..eva..darśanam..khyātir..eva..darśanam"..iti... // 1.4-8 //
 
-cittam..ayaskāntamaṇikalpam..samnidhimātra-upakāri..dṛśyatvena..svam..bhavati..puruṣasya..svāminaḥ...
+cittam..ayaskāntamaṇikalpam..samnidhimātra-upakāri..dṛśyatvena..svam..bhavati..puruṣasya..svāminaḥ... // 1.4-4-9 //
 
-tasmāt+..cittavṛttibodha7..puruṣasya..+..anādiḥ..sambandhaḥ+..hetuḥ...
+tasmāt+..cittavṛttibodha7..puruṣasya..+..anādiḥ..sambandhaḥ+..hetuḥ... // 1.4-9 //
 
 tāḥ..punaḥ+..niroddhavyā..bahutva7..sati..cittasya..
 
@@ -105,7 +105,7 @@ vṛtti1P..pañcatayī1P..kliṣṭākliṣṭāḥ..: [ni-rudh]
 
 kleśahetukāḥ..karmāśaya-racaya7..kṣetrībhūtāḥ..kliṣṭāḥ...[kṣetra]..
 
-khyātiviṣayā..guṇādhikāravirodhin1PF..+..akliṣṭāḥ...
+khyātiviṣayā..guṇādhikāravirodhin1PF..+..akliṣṭāḥ... // 1.5-9 //
 
 kliṣṭapravāhapatitā..api+..akliṣṭāḥ.
 
@@ -121,11 +121,11 @@ evam..vṛttisaṃskāracakram..aniśam..āvartate...[ā-vṛt]
 
 tad..evambhūtam..cittam..avasitādhikāram..ātmakalpena..vyavatiṣṭhate..pralayam..vā..gacchatīti...[ava-so,..vyava-sthā]
 
-tāḥ..kliṣṭāś..ca..+..akliṣṭāś..ca..pañcadhā..vṛtti1P...
+tāḥ..kliṣṭāś..ca..+..akliṣṭāś..ca..pañcadhā..vṛtti1P... // 1.5-10 //
 
-pramāṇaviparyayavikalpanidrāsmṛti1P.
+pramāṇaviparyayavikalpanidrāsmṛti1P. // 1.6-10 //
 
-pratyakṣānumānāgamāḥ..pramāṇāni.
+pratyakṣānumānāgamāḥ..pramāṇāni. // 1.7-10 //
 
 indriyapraṇālikā3..cittasya..bāhyavastūparāgāt..tadviṣayā..sāmānyaviśeṣātmanaḥ..+..arthasya..viśeṣāvadhāraṇapradhānā..vṛttiḥ..pratyakṣam..pramāṇam...
 
@@ -133,7 +133,7 @@ phalam..aviśiṣṭaḥ..pauruṣeyaś..cittavṛttibodhaḥ...[vi-śiṣ]
 
 pratisaṃvedī..puruṣa..iti+..upariṣṭād..upapādayiṣyāmaḥ...[pratisaṃveda,..upa-pad]
 
-anumeyasya..tulyajātīya7P..anuvṛtta1..bhinnajātīya5P..vyāvṛttaḥ..sambandha1..yas..tadviṣayā..sāmānyāvadhāraṇapradhānā..vṛttir..anumānam...[anu-vṛt,..vyā-vṛt]
+anumeyasya..tulyajātīya7P..anuvṛtta1..bhinnajātīya5P..vyāvṛttaḥ..sambandha1..yas..tadviṣayā..sāmānyāvadhāraṇapradhānā..vṛttir..anumānam...[anu-vṛt,..vyā-vṛt] // 1.7-11 //
 
 yathā..deśāntaraprāpti5..gatimat+..candratārakam..caitravat,..vindhyaś..ca..+..aprāptir..agatiḥ...
 
@@ -141,9 +141,9 @@ yathā..deśāntaraprāpti5..gatimat+..candratārakam..caitravat,..vindhyaś..ca
 
 yasya..+..aśraddheyārthaḥ..vaktṛ1..na..dṛṣṭānumitārthaḥ..sa..āgamaḥ..plavate...[śrad-dhā,..plu]
 
-mūlavaktṛ7..tu..dṛṣṭānumitārtha7..nirviplavaḥ..syāt...[vi-plu..]
+mūlavaktṛ7..tu..dṛṣṭānumitārtha7..nirviplavaḥ..syāt...[vi-plu..] // 1.7-12 //
 
-viparyaya1..mithyājñānam..atadrūpapratiṣṭham...
+viparyaya1..mithyājñānam..atadrūpapratiṣṭham... // 1.8-12 //
 
 sa..kasmād..na..pramāṇam...
 
@@ -151,23 +151,23 @@ yataḥ..pramāṇa3..bādhyate...
 
 bhūtārthaviṣayatvāt..pramāṇasya...
 
-tatra..pramāṇa3..bādhanam..apramāṇasya..dṛṣṭam...
+tatra..pramāṇa3..bādhanam..apramāṇasya..dṛṣṭam... // 1.8-13 //
 
-tadyathā..--..dvicandradarśanam..sadviṣaya3..+..ekacandradarśana3..bādhyata..iti...
+tadyathā..--..dvicandradarśanam..sadviṣaya3..+..ekacandradarśana3..bādhyata..iti... // 1..8-13 //
 
 sā..+..iyam..pañcaparvan1..[parva1F?]..bhavaty..avidyā,..avidyāsmitārāgadveṣābhiniveśāḥ..kleśā..iti...
 
 eta..eva..svasaṃjñābhis..tamas..+..mohaḥ..+..mahāmohas..tāmisraḥ..+..andhatāmisra..iti...
 
-ete..cittamalaprasaṅga3..abhidhāsyante...[abhi-dhā]
+ete..cittamalaprasaṅga3..abhidhāsyante...[abhi-dhā] // 1.8-13 //
 
 śabdajñānānupātī..vastuśūnyo..vikalpaḥ...[anupāta]
 
 sa..na..pramāṇa-upārohī...[upāroha]
 
-na..viparyaya-upārohī...[upāroha]..
+na..viparyaya-upārohī...[upāroha].. // 1.9-13 //
 
-vastuśūnyatva7..api..śabdajñānamāhātmyanibandhana1..vyavahāraḥ..dṛśyate...[dṛś]
+vastuśūnyatva7..api..śabdajñānamāhātmyanibandhana1..vyavahāraḥ..dṛśyate...[dṛś] // 1.9-13-14 //
 
 tadyathā..--caitanyam..puruṣasya..svarūpam..iti.
 
@@ -183,7 +183,7 @@ gatinivṛtti7..dhātu-arthamātram..gamyate...[gam]....
 
 tathā..anutpattidharmā..puruṣa..iti,..utpattidharmasya..+..abhāvamātram..avagamyate..na..puruṣānvayī..dharmaḥ...[ava-gam,..anvaya]
 
-tasmād..vikalpita1..sa..dharmas..tena..ca..+..asti..vyavahāra..iti...[vi-klp]
+tasmād..vikalpita1..sa..dharmas..tena..ca..+..asti..vyavahāra..iti...[vi-klp] // 1.9-14 //
 
 abhāvapratyayālambanā..vṛttir..nidrā...
 
@@ -207,7 +207,7 @@ sa..khalu+..ayam..prabuddhasya..pratyavamarśa1..na..syād..asati..pratyayānubh
 
 tasmāt..pratyayaviśeṣa1....nidrā.
 
-sā..ca..samādhi7..itarapratyayavad..niroddhavyā..+..iti...[ni-rudh]
+sā..ca..samādhi7..itarapratyayavad..niroddhavyā..+..iti...[ni-rudh] // 1.10-15 //
 
 anubhūtaviṣayāsampramoṣaḥ..smṛtiḥ...[anu-bhū]
 
@@ -221,7 +221,7 @@ tatra..grahaṇākārapūrvā..buddhiḥ.
 
 grāhyākārapūrvā..smṛtiḥ.
 
-sā..ca..dvayī..--..bhāvitasmartavyā..ca..+..abhāvitasmartavyā..ca...
+sā..ca..dvayī..--..bhāvitasmartavyā..ca..+..abhāvitasmartavyā..ca... // 1.11-16 //
 
 svapna7..bhāvitasmartavyā...
 
@@ -241,7 +241,7 @@ mohaḥ..punar..avidyā..+..iti.
 
 etāḥ..sarvā..vṛtt1P..niroddhavyāḥ...[ni-rudh]........
 
-āsām..nirodha7..samprajñātā..vā..samādhir..bhavaty..asamprajñāta1..vā..+..iti...[bhū]..
+āsām..nirodha7..samprajñātā..vā..samādhir..bhavaty..asamprajñāta1..vā..+..iti...[bhū].. // 1.11-17 //
 
 atha..+..āsām..nirodha7..ka..upāya..iti,....
 
@@ -255,15 +255,15 @@ saṃsāraprāgbhāra..+..avivekaviṣayanimnā..pāpavahā.
 
 tatra..vairāgya3..viṣayasrotas1..khilī-kriyate...[khila]
 
-vivekadarśanābhyāsa3..vivekasrotas1..udghāṭyata..iti+..ubhayādhīnaś..cittavṛttinirodhaḥ...[ut-han]..
+vivekadarśanābhyāsa3..vivekasrotas1..udghāṭyata..iti+..ubhayādhīnaś..cittavṛttinirodhaḥ...[ut-han].. // 1.12-17 //
 
 tatra..sthiti7..yatnaḥ..+..abhyāsaḥ...
 
-cittasya..+..avṛttikasya..praśāntavāhitā..sthitiḥ...[pra-śam]
+cittasya..+..avṛttikasya..praśāntavāhitā..sthitiḥ...[pra-śam] // 1.13-17 //
 
 tadarthaḥ..prayatna1..vīryam..utsāhaḥ.
 
-tat..sampipādayiṣā3..tat..sādhanānuṣṭhānam..abhyāsaḥ...[sam-pad]
+tat..sampipādayiṣā3..tat..sādhanānuṣṭhānam..abhyāsaḥ...[sam-pad] // 1.13-18 //
 
 sa..tu..dīrghakālanairantaryasatkārāsevita1..dṛḍhabhūmiḥ...[nirantara]
 
@@ -271,15 +271,15 @@ dīrghakālāsevita1..nirantarāsevitaḥ..satkārāsevitaḥ.
 
 tapasā..brahmacarya3..vidyā3..śraddhā3..ca..sampāditaḥ..satkāravān..dṛḍhabhūmir..bhavati...[sam-pad]
 
-vyutthānasaṃskāra3..drāk+..iti+..eva..+..anabhibhūtaviṣaya..ity..arthaḥ.
+vyutthānasaṃskāra3..drāk+..iti+..eva..+..anabhibhūtaviṣaya..ity..arthaḥ. // 1.14-18 //
 
-dṛṣṭānuśravikaviṣayavitṛṣṇasya..vaśīkārasaṃjñā..vairāgyam.
+dṛṣṭānuśravikaviṣayavitṛṣṇasya..vaśīkārasaṃjñā..vairāgyam. // 1.15-18 //
 
-strī1P..+..annapānam..aiśvaryam..iti..dṛṣṭaviṣaya7..vitṛṣṇasya..svargavaidehyaprakṛtilayatvaprāpti7..ānuśravikaviṣaya7..vitṛṣṇasya..divyādivyaviṣayasamprayoga7..+api..cittasya..viṣayadoṣadarśinaḥ..prasaṃkhyānabalād..anābhogātmikā..heya-upādeyaśūnyā..vaśīkārasaṃjñā..vairāgyam...
+strī1P..+..annapānam..aiśvaryam..iti..dṛṣṭaviṣaya7..vitṛṣṇasya..svargavaidehyaprakṛtilayatvaprāpti7..ānuśravikaviṣaya7..vitṛṣṇasya..divyādivyaviṣayasamprayoga7..+api..cittasya..viṣayadoṣadarśinaḥ..prasaṃkhyānabalād..anābhogātmikā..heya-upādeyaśūnyā..vaśīkārasaṃjñā..vairāgyam... // 1.15-19 //
 
-tat..param..puruṣakhyāti5..guṇavaitṛṣṇyam.
+tat..param..puruṣakhyāti5..guṇavaitṛṣṇyam. // 1.16-19 //
 
-dṛṣṭānuśravikaviṣayadoṣadarśin1..viraktaḥ..puruṣadarśanābhyāsāt..tat..+..śhuddhipravivekāpyāyitabuddhir..guṇa5P+..vyaktāvyaktadharmaka5P..virakta..iti...[vi-rañj,..ā-pyai]
+dṛṣṭānuśravikaviṣayadoṣadarśin1..viraktaḥ..puruṣadarśanābhyāsāt..tat..+..śhuddhipravivekāpyāyitabuddhir..guṇa5P+..vyaktāvyaktadharmaka5P..virakta..iti...[vi-rañj,..ā-pyai] // 1.16-19-20 //
 
 tad..dvayam..vairāgyam.
 
@@ -289,11 +289,11 @@ yasya..+..udaya7..sati..yogin1..pratyuditakhyātir..evam..manyate..--..prāptam.
 
 jñānasya..+..eva..parā..kāṣṭhā..vairāgyam.
 
-etasya..+..eva..hi..na..+..antarīyakam..kaivalyam..iti.
+etasya..+..eva..hi..na..+..antarīyakam..kaivalyam..iti. // 1.16-20 //
 
 atha..+..upāyadvaya3..niruddhacittavṛtti5..katham..ucyate..samprajñātaḥ..samādhir..iti..
 
-vitarkavicārānandāsmitārūpānugamāt..samprajñātaḥ...
+vitarkavicārānandāsmitārūpānugamāt..samprajñātaḥ... // 1.17-20 //
 
 vitarkaś..cittasya..+..ālambana7..sthūla..ābhogaḥ.
 
@@ -311,7 +311,7 @@ tṛtīya1..vicāravikalaḥ..sānandaḥ.
 
 caturthas..tadvikalaḥ..+..asmitāmātra..iti...
 
-sarva..ete..sālambanāḥ..samādhayaḥ.
+sarva..ete..sālambanāḥ..samādhayaḥ. // 1.17-21 //
 
 atha..+..asamprajñātaḥ..samādhiḥ..kimupāyaḥ..kiṃsvabhāvo..vā..+..iti..
 
@@ -319,13 +319,13 @@ virāmapratyayābhyāsapūrvaḥ..saṃskāraśeṣa1..anyaḥ...
 
 sarvavṛttipratyastamaya7..saṃskāraśeṣa1..nirodhaś..cittasya..samādhir..asamprajñātaḥ.
 
-tasya..param..vairāgyam..upāyaḥ.
+tasya..param..vairāgyam..upāyaḥ. // 1.18-21 //
 
-sālambana1..hy..abhyāsas..tatsādhanāya..na..kalpata..iti..virāmapratyaya1..nirvastuka..ālambanīkriyate...[klp,..ālambana]
+sālambana1..hy..abhyāsas..tatsādhanāya..na..kalpata..iti..virāmapratyaya1..nirvastuka..ālambanīkriyate...[klp,..ālambana] // 1.18-21-22 //
 
 sa..ca..+..arthaśūnyaḥ.
 
-tadabhyāsapūrvakam..hi..cittam..nirālambanam..abhāvaprāptam..iva..bhavatīty..eṣa..nirbījaḥ..samādhir..asamprajñātaḥ.
+tadabhyāsapūrvakam..hi..cittam..nirālambanam..abhāvaprāptam..iva..bhavatīty..eṣa..nirbījaḥ..samādhir..asamprajñātaḥ. // 1.18-22 //
 
 sa..khalu+..ayam..dvividhaḥ..--..upāyapratyaya1..bhavapratyayaś..ca.
 
@@ -333,17 +333,17 @@ tatra..+..upāyapratyaya1..yoginām..bhavati..
 
 bhavapratyaya1..videhaprakṛtilayānām..
 
-videhānām..devānām..bhavapratyayaḥ.
+videhānām..devānām..bhavapratyayaḥ. // 1.19-22 //
 
-te..hi..svasaṃskāramātra-upayoga3..citta3..kaivalyapadam..iva..+..anubhavantaḥ..svasaṃskāravipākam..tathājātīyakam..ativāhayanti...[ati-vah]
+te..hi..svasaṃskāramātra-upayoga3..citta3..kaivalyapadam..iva..+..anubhavantaḥ..svasaṃskāravipākam..tathājātīyakam..ativāhayanti...[ati-vah] // 1.19-22-23 //
 
-tathā..prakṛtilayāḥ..sādhikāra7..cetasi..prakṛtilīne..kaivalyapadam..iva..+..anubhavanti,..yāvan..na..punar..āvartate..+adhikāravaśāc..cittam..iti...[ā-vṛt]
+tathā..prakṛtilayāḥ..sādhikāra7..cetasi..prakṛtilīne..kaivalyapadam..iva..+..anubhavanti,..yāvan..na..punar..āvartate..+adhikāravaśāc..cittam..iti...[ā-vṛt] // 1.19-23 //
 
 śraddhāvīryasmṛtisamādhiprajñāpūrvaka..itareṣām.
 
 upāyapratyaya1..yoginām..bhavati.
 
-śraddhā..cetasaḥ..samprasādaḥ.
+śraddhā..cetasaḥ..samprasādaḥ. // 1.20-23 //
 
 sā..hi..jananīva..kalyāṇī..yoginam..pāti...
 
@@ -357,7 +357,7 @@ samāhitacittasya..prajñāviveka..upāvartate...[samā-dhā,..upā-vṛt]
 
 yena..yathārtham..vastu..jānāti...[jñā]
 
-tadabhyāsāt..tattadviṣayāc..ca..vairāgyād..asamprajñātaḥ..samādhir..bhavati.
+tadabhyāsāt..tattadviṣayāc..ca..vairāgyād..asamprajñātaḥ..samādhir..bhavati. // 1.20-24 //
 
 te..khalu..nava..yogino..mṛdumadhyādhimātra-upāyā..bhavanti.
 
@@ -371,7 +371,7 @@ tatra..+..adhimātra-upāyānām..
 
 tīvrasaṃvegānām..āsannaḥ...[ā-sad]
 
-samādhilābhaḥ..samādhiphalam..ca..bhavatīti.
+samādhilābhaḥ..samādhiphalam..ca..bhavatīti. // 1.21-24 //
 
 mṛdumadhyādhimātratvāt..tataḥ..+..api..viśeṣaḥ.
 
@@ -379,7 +379,7 @@ mṛdutīvra1..madhyatīvra1..adhikātratīvra..iti...
 
 tataḥ..+..api..viśeṣaḥ.
 
-tadviśeṣād..api..mṛdutīvrasaṃvegasya..+..āsannaḥ...tataḥ+..madhyatīvrasaṃvegasya..+..āsannatarah,..tasmād..adhimātratīvrasaṃvegasya..+..adhimātra-upāyasya..+..apy..āsannatamaḥ..samādhilābhaḥ..samādhiphalam..ca..+..iti...[ā-sad]
+tadviśeṣād..api..mṛdutīvrasaṃvegasya..+..āsannaḥ...tataḥ+..madhyatīvrasaṃvegasya..+..āsannatarah,..tasmād..adhimātratīvrasaṃvegasya..+..adhimātra-upāyasya..+..apy..āsannatamaḥ..samādhilābhaḥ..samādhiphalam..ca..+..iti...[ā-sad] // 1.22-25 //
 
 kim..etasmād..eva..+..āsannatamaḥ..samādhir..bhavati.
 
@@ -389,17 +389,17 @@ atha..+..asya..lābha7..bhavati+..anyaḥ..+..api..kaścid..upāyo..na..vā..+..
 
 praṇidhānād..bhaktiviśeṣād..āvarjita..īśvaras..tam..anugṛhṇāty..abhidhyānamātreṇa...[ā-vṛj,..anu-grah]
 
-tadabhidhyānamātrād..api..yogina..āsannatamaḥ..samādhilābhaḥ..samādhiphalam..ca..bhavatīti.
+tadabhidhyānamātrād..api..yogina..āsannatamaḥ..samādhilābhaḥ..samādhiphalam..ca..bhavatīti. // 1.23-25 //
 
 atha..pradhānapuruṣavyatiriktaḥ..kaḥ..+..ayam..īśvara1..nāma..+..iti..
 
-kleśakarmavipākāśayair..aparāmṛṣṭaḥ..puruṣaviśesa..īśvaraḥ..[vyati-ric,..parā-mṛś]
+kleśakarmavipākāśayair..aparāmṛṣṭaḥ..puruṣaviśesa..īśvaraḥ..[vyati-ric,..parā-mṛś] // 1.24-25 //
 
 avidyādayaḥ..kleśāḥ.
 
-kuśalākuśalāni..karmāṇi.
+kuśalākuśalāni..karmāṇi. // 1.24-26 //
 
-tatphalam..vipākaḥ.
+tatphalam..vipākaḥ. // 1.24.26 //
 
 tadanuguṇā..vāsanā..āśayāḥ.
 
@@ -417,13 +417,13 @@ yathā..muktasya..pūrvā..bandhakoṭiḥ..prajñāyate..na..+..evam..īśvaras
 
 yathā..vā..prakṛtilīnasya..+..uttarā..bandhakoṭiḥ..sambhāvyate..naivam..īśravasya.
 
-sa..tu..sadā..+..eva..muktaḥ..sadā..+..eva..+..īśvara..iti...
+sa..tu..sadā..+..eva..muktaḥ..sadā..+..eva..+..īśvara..iti... // 1.24-26 //
 
 yo..+asau..prakṛṣṭasattva-upādānād..īśvarasya..śāśvatika..utkarṣaḥ..sa..kim..sanimitta..āhosvin..nirnimitta..iti.
 
 tasya..śāstram..nimittam.
 
-śāstram..punaḥ..kimnimittam,..prakṛṣṭasattvanimittam.
+śāstram..punaḥ..kimnimittam,..prakṛṣṭasattvanimittam. // 1.24-27 //
 
 etayoḥ..śāstra-utkarṣayor..īśvarasattva7..vartamānayor..anādiḥ..sambandhaḥ.
 
@@ -435,7 +435,7 @@ na..tāvad..aiśvaryāntara3..tad..atiśayyate...[ati-śī,..atiśaya]
 
 yad..eva..+..atiśayi..syāt..tad..eva..tat..syāt...[atiśaya]
 
-tasmād..yatra..kāṣṭhāprāptir..aiśvaryasya..sa..īśvara..iti.
+tasmād..yatra..kāṣṭhāprāptir..aiśvaryasya..sa..īśvara..iti. // 1.24-28 //
 
 na..ca..tat..samānam..aiśvaryam..asti.
 
@@ -447,7 +447,7 @@ arthasya..viruddhatvāt.
 
 tasmād..yasya..sāmyātiśayair..vinirmuktam..aiśvaryam..sa..eva..+īśvaraḥ...
 
-sa..ca..puruṣaviśeṣa..iti.
+sa..ca..puruṣaviśeṣa..iti. // 1.24-29 //
 
 kiṃca..
 
@@ -455,7 +455,7 @@ tatra..niratiśayam..sarvajñabījam....
 
 yad..idam..atītānāgatapratyutpannapratyekasamuccayātīndriyagrahaṇam..alpam..bahu+..iti..sarvajñabījam..etad..vivardhamānam..yatra..niratiśayam..sa..sarvajñaḥ.
 
-asti..kāṣṭhāprāptiḥ..sarvajñabījasya..sātiśayatvāt..parimāṇavad..iti.
+asti..kāṣṭhāprāptiḥ..sarvajñabījasya..sātiśayatvāt..parimāṇavad..iti. // 1.25-29 //
 
 yatra..kāṣṭhāprāptir..jñānasya..sa..sarvajñaḥ.
 
@@ -465,11 +465,11 @@ sāmānyamātra-upasaṃhāra7..ca..kṛta-upakṣayam..anumānam..na..viśeṣa
 
 tasya..saṃjñādiviśeṣapratipattir..āgamataḥ..paryanveṣyā...[paryanu-iṣ]
 
-tasya..+..ātmānugrahābhāva7..api..bhūtānugrahaḥ..prayojanam.
+tasya..+..ātmānugrahābhāva7..api..bhūtānugrahaḥ..prayojanam. // 1.25-30 //
 
 jñānadharma-upadeśa3..kalpapralayamahāpralaya7P..saṃsāriṇaḥ..puruṣān..uddhariṣyāmīti...[upadeśa,..ud-dhṛ]
 
-tathā..ca..+..uktam..--..ādividvān..nirmāṇacittam..adhiṣṭhāya..kāruṇyād..bhagavān..para-ṛṣir..āsuri4..jijñāsamānāya..tantram..pra-uvāca..+..iti...[pra-vac]
+tathā..ca..+..uktam..--..ādividvān..nirmāṇacittam..adhiṣṭhāya..kāruṇyād..bhagavān..para-ṛṣir..āsuri4..jijñāsamānāya..tantram..pra-uvāca..+..iti...[pra-vac] // 1.25-31 //
 
 sa..eṣaḥ..
 
@@ -479,7 +479,7 @@ pūrva1P..hi..guru1P..kāla3..avacchidyante...[ava-chid]
 
 yatra..+..avacchedārtha3..kāla1..na..+..upāvartate..sa..eṣa..pūrva6P..api..guruḥ...[upā-vṛt]
 
-yathāsya..sargasya..+..ādi7..prakarṣagati3..siddhas..tathā..+..atikrāntasargādi7P..api..pratyetavyaḥ...[ati-kram,..prati-i]
+yathāsya..sargasya..+..ādi7..prakarṣagati3..siddhas..tathā..+..atikrāntasargādi7P..api..pratyetavyaḥ...[ati-kram,..prati-i] // 1.26-31 //
 
 tasya..vācakaḥ..praṇavaḥ.
 
@@ -495,7 +495,7 @@ yatha..+..avasthitaḥ..pitṛ-putrayoḥ..sambandhaḥ..saṃkata3..avadyotyate
 
 sargāntara7P..api..vācyavācakaśaktiapekṣas..tathaiva..saṃketaḥ..kriyate.
 
-sampratipattinityatā3..nityaḥ..śabdārthasambandha..ity..āgaminaḥ..pratijānate...[prati-jñā]
+sampratipattinityatā3..nityaḥ..śabdārthasambandha..ity..āgaminaḥ..pratijānate...[prati-jñā] // 1.27-32 //
 
 vijñātavācyavācakatvasya..yoginaḥ..
 
@@ -505,7 +505,7 @@ praṇavasya..japaḥ..praṇavābhidheyasya..ca..+..īśvarasya..bhāvanam...[a
 
 tad..asya..yoginaḥ..praṇavam..japataḥ..praṇavārtham..ca..bhāvayataś..cittam..ekāgram..sampadyate.
 
-tathā..ca..+..uktam.."svādhyāyād..yogam..āsīta..yogāt..svādhyāyam..óāsateú;..svādhyāyayogasampatti3..paramātman1..prakāśate"..iti...
+tathā..ca..+..uktam.."svādhyāyād..yogam..āsīta..yogāt..svādhyāyam..óāsateú;..svādhyāyayogasampatti3..paramātman1..prakāśate"..iti... // 1.28-33 //
 
 kiṃca..+..asya..bhavati..
 
@@ -515,7 +515,7 @@ ye..tāvad..antarāyā..vyādhiprabhṛti1P..te..tāvad..īśvarapraṇidhānān
 
 svarūpadarśanam..api+..asya..bhavati.
 
-yathā..+..eva..+..īśvaraḥ..puruṣaḥ..śuddhaḥ..prasannaḥ..kevala1..anupasargas..tathāyam..api..buddhi6..pratisaṃvedin1..yaḥ..puruṣas..tam..adhigacchati...[pratisaṃveda,..adhi-gam]
+yathā..+..eva..+..īśvaraḥ..puruṣaḥ..śuddhaḥ..prasannaḥ..kevala1..anupasargas..tathāyam..api..buddhi6..pratisaṃvedin1..yaḥ..puruṣas..tam..adhigacchati...[pratisaṃveda,..adhi-gam] // 1.29-33 //
 
 atha..ke..+antarāyā..ye..cittasya..vikṣepāḥ.
 
@@ -549,7 +549,7 @@ anavasthitatvam..yal..labdhāyām..bhūmi7..cittasyāpratiṣṭhā.
 
 samādhipratilambha7..hi..sati..tadavasthitam..syād..iti.
 
-ete..cittavikṣepā..nava..yogamalā..yogapratipakṣā..yogāntarāyā..iti+..abhidhīyante...[abhi-dhā]
+ete..cittavikṣepā..nava..yogamalā..yogapratipakṣā..yogāntarāyā..iti+..abhidhīyante...[abhi-dhā] // 1.30-34 //
 
 duhkhadaurmanasyāṅgamejayatvaśvāsapraśvāsā..vikṣepasahabhū1P...
 
@@ -567,13 +567,13 @@ yat..kauṣṭhyam..vāyum..nihsārayati..sa..praśvāsaḥ...[koṣṭhā]
 
 ete..vikṣepasahabhū1P..vikṣiptacittasya..+..ete..bhavanti...[sahabhū]
 
-samāhitacittasya..+..ete..na..bhavanti...[samā-dhā]
+samāhitacittasya..+..ete..na..bhavanti...[samā-dhā] // 1.31-35 //
 
 atha..+..ete..vikṣepāḥ..samādhipratipakṣās..tābhyām..eva..+..abhyāsavairāgyābhyām..niroddhavyāḥ...[ni-rudh]
 
 tatra..+..abhyāsasya..viṣayam..upasaṃharann..idam..āha..
 
-tatpratiṣedhārtham..ekatattvābhyāsaḥ..
+tatpratiṣedhārtham..ekatattvābhyāsaḥ.. // 1.32-35 //
 
 vikṣepapratiṣedhārtham..ekatattvāvalambanam..cittam..abhyaset...[abhi-as]
 
@@ -585,7 +585,7 @@ yo..+api..sadṛśapratyayapravāha3..cittam..ekāgram..manyate..tasya..+..ekāg
 
 atha..pravāhāṃśasya..+..eva..pratyayasya..dharmah,..sa..sarvaḥ..sadṛśapratyayapravāhin1..vā..visadṛśapratyayapravāhin1..vā..pratyarthaniyatatvād..ekāgra..eva..+..iti..vikṣiptacittānupapattiḥ...[pravāha]
 
-tasmād..ekam..anekārtham..avasthitam..cittam..iti...[ava-sthā]
+tasmād..ekam..anekārtham..avasthitam..cittam..iti...[ava-sthā] // 1.32-36 //
 
 yadi..ca..citta3..eka3..ananvitāḥ..svabhāvabhinnāḥ..pratyayā..jāyerann..atha..katham..anyapratyayadṛṣṭasya..+..anyaḥ..smartṛ1..bhavet.
 
@@ -593,9 +593,9 @@ anyapratyaya-upacitasya..ca..karma-āśayasya..+..anyaḥ..ópratyayaú..upabhok
 
 kathaṃcit..samādhīyamānam..api+..etad..gomayapāyasīyanyāyam..ākṣipati...[ā-kṣip]
 
-kiṃca..svātmānubhavāpahnavaś..cittasyānyatva7..prāpnoti...[pra-āp]
+kiṃca..svātmānubhavāpahnavaś..cittasyānyatva7..prāpnoti...[pra-āp] // 1.32-37 //
 
-katham,..yad..aham..adrākṣam..tat..spṛśāmi..yac..cāsprākṣam..tat..paśyāmīty..aham..iti..pratyayaḥ..sarvasya..pratyayasya..bheda7..sati..pratyayiny..abheda3..+..upasthitaḥ...
+katham,..yad..aham..adrākṣam..tat..spṛśāmi..yac..cāsprākṣam..tat..paśyāmīty..aham..iti..pratyayaḥ..sarvasya..pratyayasya..bheda7..sati..pratyayiny..abheda3..+..upasthitaḥ... // 1.32-37-38 //
 
 ekapratyayaviṣaya1..ayam..abhedātman1..aham..iti..pratyayaḥ..katham..atyantabhinna7P..citta7P..vartamānaḥ..sāmānyam..ekam..pratyayinam..āśrayet...[ā-śri]
 
@@ -605,7 +605,7 @@ na..ca..pratyakṣasya..māhātmyam..pramāṇāntara7..abhibhūyate...[abhi-bh�
 
 pramāṇāntaram..ca..pratyakṣabala3..eva..vyavahāram..labhate.
 
-tasmād..ekam..anekārtham..avasthitam..ca..cittam.
+tasmād..ekam..anekārtham..avasthitam..ca..cittam. // 1.32-38 //
 
 yasya..cittasyāvasthitasya..+..idam..śāstra3..parikarma..nirdiśyate...tat..katham..
 
@@ -617,17 +617,17 @@ duhkhita7P..karuṇām.
 
 puṇyātmaka7P..muditām.
 
-apuṇyaśīla7P..upekṣām.
+apuṇyaśīla7P..upekṣām. // 1.33-38 //
 
 evam..asya..bhāvayataḥ..śukla1..dharma..upajāyate.
 
 tataś..ca..cittam..prasīdati...[pra-sad]
 
-prasannam..ekāgram..sthitipadam..labhate.
+prasannam..ekāgram..sthitipadam..labhate. // 1.33-39 //
 
 pracchardanavidhāraṇābhyām..vā..prāṇasya.
 
-kauṣṭhyasya..vāyu6..nāsikāpuṭābhyām..prayatnaviśeṣād..vamanam..pracchardanam,..vidhāraṇam..prāṇāyāmas..tābhyām..vā..manasaḥ..sthitim..sampādayet.
+kauṣṭhyasya..vāyu6..nāsikāpuṭābhyām..prayatnaviśeṣād..vamanam..pracchardanam,..vidhāraṇam..prāṇāyāmas..tābhyām..vā..manasaḥ..sthitim..sampādayet. // 1.34-39 //
 
 viṣayavatī..vā..pravṛttir..utpannā..manasaḥ..sthitinibandhanī...[nibandhana]
 
@@ -637,9 +637,9 @@ jihvāgra7..rasasaṃvit.
 
 tāluni..rūpasaṃvit.
 
-jihvāmadhya7..sparśasaṃvit.
+jihvāmadhya7..sparśasaṃvit. // 1.35-39 //
 
-jihvāmūla7..śabdasaṃvid..iti+..etā..vṛtti1P..utpannāś..cittam..sthiti7..nibadhnanti,..saṃśayam..vidhamanti,..samādhiprajñāyām..ca..dvārībhavantīti...[ni-bandh,..vi-dham,..dvāra]..
+jihvāmūla7..śabdasaṃvid..iti+..etā..vṛtti1P..utpannāś..cittam..sthiti7..nibadhnanti,..saṃśayam..vidhamanti,..samādhiprajñāyām..ca..dvārībhavantīti...[ni-bandh,..vi-dham,..dvāra].. // 1.35-39-40 //
 
 etena..candrādityagrahamaṇipradīparaśmi-ādiṣu..pravṛttir..utpannā..viṣayavaty..eva..veditavyā...yady..api..hi..tattat-śāstrānumānācārya-upadeśair..avagatam..arthatattvam..sadbhūtam..eva..bhavati...
 
@@ -653,13 +653,13 @@ etadartham..eva..+..idam..cittaparikarma..nirdiśyate.
 
 aniyatāsu..vṛttiṣu..tadviṣayāyām..vaśīkārasaṃjñāyām..upajātāyām..samartham..syāt..tasya..tasyārthasya..pratyakṣīkaraṇāya..+..iti...[pratyakṣa]
 
-tathā..ca..sati..śraddhāvīryasmṛtisamādhi1P..asyāpratibandha3..bhaviṣyantīti.
+tathā..ca..sati..śraddhāvīryasmṛtisamādhi1P..asyāpratibandha3..bhaviṣyantīti. // 1.35-40 //
 
 viśokā..vā..jyotiṣmatī.
 
-pravṛttir..utpannā..manasaḥ..sthitinibandhanīti+..anuvartate...[nibandhana,..anu-vṛt]
+pravṛttir..utpannā..manasaḥ..sthitinibandhanīti+..anuvartate...[nibandhana,..anu-vṛt] // 1.36-40 //
 
-hṛdayapuṇḍarīka7..dhārayato..yā..buddhisaṃvit,..buddhisattvam..hi..bhāsvaram..ākāśakalpam,..tatra..sthitivaiśāradyāt..pravṛttiḥ..sūrya-indugrahamaṇiprabhārūpākār3..vikalpate...[vi-klp]
+hṛdayapuṇḍarīka7..dhārayato..yā..buddhisaṃvit,..buddhisattvam..hi..bhāsvaram..ākāśakalpam,..tatra..sthitivaiśāradyāt..pravṛttiḥ..sūrya-indugrahamaṇiprabhārūpākār3..vikalpate...[vi-klp] // 1.36-40-41 //
 
 tathāsmitāyām..samāpannam..cittam..nistaraṅgamahodadhikalpam..śāntam..anantam..asmitāmātram..bhavati...[udadhi]
 
@@ -667,23 +667,23 @@ yatra..idam..uktam..--.."tam..aṇumātram..ātmānam..anuvidyāsmīti+..evam..t
 
 eṣā..dvayī..viśokā..viṣayavatī,..asmitāmātrā..ca..pravṛttir..jyotiṣmatīti+..ucyate.
 
-yayā..yoginaś..cittam..sthitipadam..labhata..iti.
+yayā..yoginaś..cittam..sthitipadam..labhata..iti. // 1.36-41 //
 
 vītarāgaviṣayam..vā..cittam.
 
-vītarāgacittālambana-uparaktam..vā..yoginaś..cittam..sthitipadam..labhata..iti...[upa-rañj]
+vītarāgacittālambana-uparaktam..vā..yoginaś..cittam..sthitipadam..labhata..iti...[upa-rañj] // 1.37-41 //
 
 svapnanidrājñānālambanam..vā.
 
-svapnajñānālambanam..vā..nidrājñānālambanam..vā..tadākāram..yoginaś..cittam..sthitipadam..labhata..iti.
+svapnajñānālambanam..vā..nidrājñānālambanam..vā..tadākāram..yoginaś..cittam..sthitipadam..labhata..iti. // 1.38-41 //
 
 yathābhimatadhyānād..vā.
 
 yad..evābhimatam..tad..eva..dhyāyet.
 
-tatra..labdhasthitikam..anyatrāpi..sthitipadam..labhata..iti.
+tatra..labdhasthitikam..anyatrāpi..sthitipadam..labhata..iti. // 1.39-42 //
 
-paramāṇuparamamahattvānta1..asya..vaśīkāraḥ.
+paramāṇuparamamahattvānta1..asya..vaśīkāraḥ. // 1.40.42 //
 
 sūkṣma7..niviśamānasya..paramāṇu-antam..sthitipadam..labhata..iti.
 
@@ -691,9 +691,9 @@ sthūla7..niviśamānasya..paramamahattvāntam..sthitipadam..cittasya.
 
 evam..tām..ubhayīm..koṭim..anudhāvato..yo..+syāpratīghātaḥ..sa..para1..vaśīkāraḥ.
 
-tadvaśīkārāt..paripūrṇam..yoginaś..cittam..na..punar..abhyāsakṛtam..parikarma..+..apekṣata..iti...
+tadvaśīkārāt..paripūrṇam..yoginaś..cittam..na..punar..abhyāsakṛtam..parikarma..+..apekṣata..iti... // 1.40-42 //
 
-atha..labdhasthitikasya..cetasaḥ..kiṃsvarūpā..kiṃviṣayā..vā..samāpattir..iti,..tad..ucyate..--...
+atha..labdhasthitikasya..cetasaḥ..kiṃsvarūpā..kiṃviṣayā..vā..samāpattir..iti,..tad..ucyate..--... // 1.41-42 //
 
 kṣīṇavṛtter..abhijātasya..+..iva..maṇi6..grahītṛgrahaṇagrāhya7P..tatsthatadañjanatā..samāpattiḥ...
 
@@ -711,21 +711,21 @@ tathā..viśvabheda-uparaktam..viśvabhedasamāpannam..viśvarūpābhāsam..bhav
 
 tathā..grahaṇa7P..apīndriya7P..api..draṣṭavyam...[dṛś]
 
-grahaṇālambana-uparaktam..grahaṇasamāpannam..grahaṇasvarūpākāra3..nirbhāsate...
+grahaṇālambana-uparaktam..grahaṇasamāpannam..grahaṇasvarūpākāra3..nirbhāsate... // 1.41-43 //
 
-tathā..grahītṛpuruṣālambana-uparaktam..grahītṛpuruṣasamāpannam..grahītṛpuruṣasvarūpākāra3..nirbhāsate...
+tathā..grahītṛpuruṣālambana-uparaktam..grahītṛpuruṣasamāpannam..grahītṛpuruṣasvarūpākāra3..nirbhāsate... // 1.41-43-44 //
 
 tathā..muktapuruṣālambana-uparaktam..muktapuruṣasamāpannam..muktapuruṣasvarūpākāra3..nirbhāsata..iti...
 
-tad..evam..abhijātam..aṇikalpasya..cetaso..grahītṛgrahaṇagrāhya7P..puruṣa-indriyabhūta7P..yā..tatsthatadañjanatā..teṣu..sthitasya..tadākārāpattiḥ..sā..samāpattir..ity..ucyate...
+tad..evam..abhijātam..aṇikalpasya..cetaso..grahītṛgrahaṇagrāhya7P..puruṣa-indriyabhūta7P..yā..tatsthatadañjanatā..teṣu..sthitasya..tadākārāpattiḥ..sā..samāpattir..ity..ucyate... // 1.41-44 //
 
 tatra..śabdārthajñānavikalpaiḥ..saṃkīrṇā..savitarkā..samāpattiḥ...[sam-kṛ]
 
-tadyathā..gaur..iti..śabda1..gaur..ity..artha1..gaur..iti..jñānam..ity..avibhāga3..vibhaktānām..api..grahaṇam..dṛṣṭam...
+tadyathā..gaur..iti..śabda1..gaur..ity..artha1..gaur..iti..jñānam..ity..avibhāga3..vibhaktānām..api..grahaṇam..dṛṣṭam... // 1.42-44 //
 
-vibhajyamānāś..cānye..śabdadharmā..anye..+arthadharmā..anye..vijñānadharmā..iti+..eteṣām..vibhaktaḥ..panthāḥ...[path]
+vibhajyamānāś..cānye..śabdadharmā..anye..+arthadharmā..anye..vijñānadharmā..iti+..eteṣām..vibhaktaḥ..panthāḥ...[path] // 1.42-44-45 //
 
-tatra..samāpannasya..yogino..yo..gavādyarthaḥ..[gauh]..samādhiprajñāyām..samārūḍhaḥ..sa..cet..+..śabdārthajñānavikalpānuviddha..upāvartate..sā..saṃkīrṇā..samāpattiḥ..savitarkā..+..ity..ucyate...[anu-vyadh,..upā-vṛt,..sam-kṛ]
+tatra..samāpannasya..yogino..yo..gavādyarthaḥ..[gauh]..samādhiprajñāyām..samārūḍhaḥ..sa..cet..+..śabdārthajñānavikalpānuviddha..upāvartate..sā..saṃkīrṇā..samāpattiḥ..savitarkā..+..ity..ucyate...[anu-vyadh,..upā-vṛt,..sam-kṛ] // 1.42-45 //
 
 yadā..punaḥ..śabdasaṃketasmṛtipariśuddh17..śrutānumānajñānavikalpaśūnyāyām..samādhiprajñāyām..svarūpamātra3..avasthitaḥ..+..arthas..tatsvarūpākāramātratā3..eva..+..avacchidyate...[ava-chid]
 
@@ -739,7 +739,7 @@ tataḥ..śrutānumāna1ḍu..prabhavataḥ...[śruti,..pra-bhū]
 
 na..ca..śrutānumānajñānasahabhūtam..taddarśanam...[śruti]
 
-tasmād..asaṃkīrṇam..prammāṇāntara3..yogino..nirvitarkasamādhijam..darśanam..iti...
+tasmād..asaṃkīrṇam..prammāṇāntara3..yogino..nirvitarkasamādhijam..darśanam..iti... // 1.43-45 //
 
 nirvitarkāyāḥ..samāpatti6..asyāḥ..sūtra3..lakṣaṇam..dyotyate..--...
 
@@ -747,9 +747,9 @@ smṛtipariśuddhai7..svarūpaśūnyā..+..iva..+..arthamātranirbhāsā..nirvit
 
 yā..śabdasaṃketaśrutānumānajñānavikalpasmṛtipariśuddhi7..grāhyasvarūpa.uparaktā..prajñā..svam..iva..prajñāsvarūpam..grahaṇātmakam..tyaj-tvā..padārthamātrasvarūpā..grāhyasvarūpāpannā..+..iva..bhavati..sā..tadā..nirvitarkā..samāpattiḥ...[śruti]
 
-tathā..ca..vyākyātam..tasyā..ekabuddhi-upakrama1..hy..arthātman1..aṇupracayaviśeṣātman1..gavādir..ghaṭādir..vā..lokaḥ.
+tathā..ca..vyākyātam..tasyā..ekabuddhi-upakrama1..hy..arthātman1..aṇupracayaviśeṣātman1..gavādir..ghaṭādir..vā..lokaḥ. // 1.43-46 //
 
-sa..ca..saṃsthānaviśeṣa1..bhūtasūkṣmāṇām..sādhāraṇa1..dharma..ātmabhūtaḥ..phala3..vyakta3..anumitaḥ..svavyañjakāñjanaḥ..prādurbhavati...
+sa..ca..saṃsthānaviśeṣa1..bhūtasūkṣmāṇām..sādhāraṇa1..dharma..ātmabhūtaḥ..phala3..vyakta3..anumitaḥ..svavyañjakāñjanaḥ..prādurbhavati... // 1.43-46-47 //
 
 dharmāntarasya..kapālādi6..udaya7..ca..tirobhavati.
 
@@ -757,7 +757,7 @@ sa..eṣa..dharma1..avayavīti+..ucyate...[avayavin]
 
 yo..+asāv..ekaś..ca..mahat1..ca..+..aṇīyas1..ca..sparśavat1..ca..kriyādharmakaś..ca..+..anityaś..ca..tenāvayavinā..vyavahārāḥ..kriyante...
 
-yasya..punar..avastukaḥ..sa..pracayaviśeṣaḥ.
+yasya..punar..avastukaḥ..sa..pracayaviśeṣaḥ. // 1.43-47 //
 
 sūkṣmam..ca..kāraṇam..anupalabhyam..avikalpasya..tasyāvayavi-abhāvād..[avayavin]..atadrūpapratiṣṭham..mithyājñānam..iti..prāya3..sarvam..eva..prāptam..mithyājñānam..iti...[upalabh]
 
@@ -765,11 +765,11 @@ tadā..ca..samyagjñānam..api..kim..syād..viṣayābhāvāt.
 
 yad..yad..upalabhyate..tat..tad..avayavitva3..āmnātam.
 
-tasmād..asty..avayavin1..yo..mahattvādivyavahārāpannaḥ..samāpatti6..nirvitarkāyā..viṣayin1..bhavati...[viṣaya]
+tasmād..asty..avayavin1..yo..mahattvādivyavahārāpannaḥ..samāpatti6..nirvitarkāyā..viṣayin1..bhavati...[viṣaya] // 1.43-48 //
 
-..etayaiva..savicārā..nirvicārā..ca..sūkṣmaviṣayā..vyākhyātā.
+..etayaiva..savicārā..nirvicārā..ca..sūkṣmaviṣayā..vyākhyātā. // 1.44-48 //
 
-tatra..bhūtasūkṣmaka7P..abhivyaktadharmaka7P..deśakālanimittānubhavāvacchinna7P..yā..samāpattiḥ..sā..savicārā..+..ity..ucyate...[ava-chid]
+tatra..bhūtasūkṣmaka7P..abhivyaktadharmaka7P..deśakālanimittānubhavāvacchinna7P..yā..samāpattiḥ..sā..savicārā..+..ity..ucyate...[ava-chid] // 1.44-48-49 //
 
 tatrāpi+..ekabuddhinirgrāhyam..eva..+..uditadharmaviśiṣṭam..bhūtasūkṣmālambanībhūtam..samādhiprajñāyām..upatiṣṭhate...[vi-śiṣ,..ālambana,..upa-sthā]
 
@@ -781,7 +781,7 @@ prajñā..ca..svarūpaśūnyā..+..iva..+..arthamātrā..yadā..bhavati..tadā..
 
 tatra..mahadvastuviṣayā..savitarkā..nirvitarkā..ca,..sūkṣmavastuviṣayā..savicārā..nirvicārā..ca.
 
-evam..ubhayor..etayā..+..eva..nirvitarkayā..vikalpahānir..vyākhyātā..+..iti.
+evam..ubhayor..etayā..+..eva..nirvitarkayā..vikalpahānir..vyākhyātā..+..iti. // 1.44-49 //
 
 sūkṣmaviṣayatvam..ca..+..aliṅgaparyavasānam.
 
@@ -809,13 +809,13 @@ yathā..liṅgāt..paramaliṅgasya..saukṣmyam..na..ca..+..evam..puruṣasya.
 
 kiṃtu,..liṅgasyānvayikāraṇam..puruṣa1..na..bhavati,..hetus..tu..bhavatīti.
 
-ataḥ..pradhāna7..saukṣmyam..niratiśayam..vyākhyātam.
+ataḥ..pradhāna7..saukṣmyam..niratiśayam..vyākhyātam. // 1.45-50 //
 
 tā..eva..sabījaḥ..samādhiḥ.
 
 tāś..catasṛ1..samāpatti1P..bahirvastubījā..iti..samādhir..api..sabījaḥ.
 
-tatra..sthūla7..artha7..savitarka1..nirvitarkah,..sūkṣma7..arth7..savicāra1..nirvicāra..iti..caturdhā..+..upasaṃkhyātaḥ..samādhir..iti...[upasam-khyā]
+tatra..sthūla7..artha7..savitarka1..nirvitarkah,..sūkṣma7..arth7..savicāra1..nirvicāra..iti..caturdhā..+..upasaṃkhyātaḥ..samādhir..iti...[upasam-khyā] // 1.46-50 //
 
 nirvicāravaiśāradya7..adhyātmaprasādaḥ...
 
@@ -823,7 +823,7 @@ aśuddhi-āvaraṇamalāpetasya..prakāśātmano..buddhisattvasya..rajastamas-bh
 
 yadā..nirvicārasya..samādhi6..vaiśāradyam..idam..jāyate..tadā..yogino..bhavaty..adhyātmaprasāda1..bhūtārthaviṣayaḥ..kramānanurodhin1..sphuṭaḥ..prajñālokaḥ...[anurodha]
 
-tathā..ca..+..uktam..--.."prajñāprasādam..āruhya..aśocyaḥ..śocato..[śuc]..janān../..bhūmiṣṭhān..iva..śailasthaḥ..sarvān..prājña1..anupaśyati"...
+tathā..ca..+..uktam..--.."prajñāprasādam..āruhya..aśocyaḥ..śocato..[śuc]..janān../..bhūmiṣṭhān..iva..śailasthaḥ..sarvān..prājña1..anupaśyati"... // 1.47-51 //
 
 ṛtambharā..tatra..prajñā.
 
@@ -831,7 +831,7 @@ tasmin..samāhitacittasya..yā..prajñā..jāyate..tasyā..ṛtambharā..+..iti.
 
 anvarthā..ca..sā,..satyam..eva..bibharti..na..ca..tatra..viparyāsajñānagandha1..apy..astīti...[bhṛ]
 
-tathā..ca..+..uktam..--.."āgama3..anumāna3..dhyānābhyāsarasa3..ca../..tridhā..prakalpayan..prajñām..labhate..yogam..uttamam"..iti...[pra-klp]
+tathā..ca..+..uktam..--.."āgama3..anumāna3..dhyānābhyāsarasa3..ca../..tridhā..prakalpayan..prajñām..labhate..yogam..uttamam"..iti...[pra-klp] // 1.48-51 //
 
 sā..punaḥ..
 
@@ -849,11 +849,11 @@ anumāna3..ca..sāmānya3..upasaṃhāraḥ.
 
 tasmāt..+..śrutānumānaviṣaya1..na..viśeṣaḥ..kaścid..astīti...
 
-na..cāsya..sūkṣmavyavahitaviprakṛṣṭasya..vastuno..lokapratyakṣa3..grahaṇam..asti...[vyava-dhā]
+na..cāsya..sūkṣmavyavahitaviprakṛṣṭasya..vastuno..lokapratyakṣa3..grahaṇam..asti...[vyava-dhā] // 1.49-52 //
 
 na..cāsya..viśeṣasya..+..apramāṇakasya..+..abhāva1..+astīti..samādhiprajñānirgrāhya..eva..sa..viśeṣa1..bhavati..bhūtasūkṣmagata1..vā..puruṣagata1..vā.
 
-..tasmāt..+..śrutānumānaprajñābhyām..anyaviṣayā..sā..prajñā..viśeṣārthatvād..iti...
+..tasmāt..+..śrutānumānaprajñābhyām..anyaviṣayā..sā..prajñā..viśeṣārthatvād..iti... // 1.49-53 //
 
 samādhiprajñāpratilambha7..yoginaḥ..prajñākṛtaḥ..saṃskāra1..nava1..nava1..jāyate..--.....
 
@@ -865,9 +865,9 @@ vyutthānasaṃskārābhibhavāt..tatprabhavāḥ..pratyayā..na..bhavanti.
 
 pratyayanirodha7..samādhir..upatiṣṭhate...[upa-sthā]
 
-tataḥ..samādhijā..prajñā,..tataḥ..prajñākṛtāḥ..saṃskārā..iti..nava1..navaḥ..saṃskārāśaya1..jāyate...
+tataḥ..samādhijā..prajñā,..tataḥ..prajñākṛtāḥ..saṃskārā..iti..nava1..navaḥ..saṃskārāśaya1..jāyate... // 1.50-53 //
 
-tataś..ca..prajñā,..tataś..ca..saṃskārā..iti.
+tataś..ca..prajñā,..tataś..ca..saṃskārā..iti. // 1.50-53-54 //
 
 katham..asau..saṃskārātiśayaś..cittam..sādhikāram..na..kariṣyatīti.
 
@@ -875,9 +875,9 @@ na..te..prajñākṛtāḥ..saṃskārāḥ..kleśakṣayahetutvāc..cittam..adh
 
 cittam..hi..te..svakāryād..avasādayanti...[ava-sad]
 
-khyātiparyavasānam..hi..cittaceṣṭitam..iti.
+khyātiparyavasānam..hi..cittaceṣṭitam..iti. // 1.50-54 //
 
-tasyāpi..nirodha7..sarvanirodhāt+..nirbījaḥ..samādhiḥ.
+tasyāpi..nirodha7..sarvanirodhāt+..nirbījaḥ..samādhiḥ. // 1.51-54 //
 
 sa..na..kevalam..samādhiprajñāvirodhin1..prajñākṛtānām..api..saṃskārāṇām..pratibandhin1..bhavati...[virodha,..pratibandha]
 
@@ -887,9 +887,9 @@ nirodhasthitikālakramānubhava3..nirodhacittakṛtasaṃskārāstitvam..anumeya
 
 vyutthānanirodhasamādhiprabhavaiḥ..saha..kaivalyabhāgīyaiḥ..saṃskāraiś..cittam..svasyām..prakṛti7..avasthitāyām..pravilīyate...[pravi-lī]
 
-tasmāt..te..saṃskārāś..cittasyādhikāravirodhino..na..sthitihetu1P..bhavantīti...[virodha,..hetu]..
+tasmāt..te..saṃskārāś..cittasyādhikāravirodhino..na..sthitihetu1P..bhavantīti...[virodha,..hetu].. // 1.end-55 //
 
-yasmād..avasitādhikāram..[ava-so]..saha..kaivalyabhāgīyaiḥ..saṃskāraiś..cittam..nivartate..[ni-vṛt],..tasmin..nivṛtta7..puruṣaḥ..svarūpamātrapratiṣṭha1..ataḥ..śuddhaḥ..kevala1..mukta..iti+..ucyata..iti...
+yasmād..avasitādhikāram..[ava-so]..saha..kaivalyabhāgīyaiḥ..saṃskāraiś..cittam..nivartate..[ni-vṛt],..tasmin..nivṛtta7..puruṣaḥ..svarūpamātrapratiṣṭha1..ataḥ..śuddhaḥ..kevala1..mukta..iti+..ucyata..iti... // 1.end-56 //
 
 uddiṣṭhaḥ..samāhitacittasya..yogaḥ...[samā-dhā]
 
@@ -901,11 +901,11 @@ na..+..atapasvino..yogaḥ..sidhyati.
 
 anādikarmakleśavāsanācitrā..pratyupasthitaviṣayajālā..cāśuddhir..na..+..antara3..tapas+..sambhedam..āpadyata..iti..tapasa..upādānam...
 
-tac..ca..cittaprasādanam..abādhamānam..anenāsevyam..iti..manyate.
+tac..ca..cittaprasādanam..abādhamānam..anenāsevyam..iti..manyate. // 2.1-57 //
 
 svādhyāyaḥ..praṇavādipavitrāṇām..japaḥ+..mokṣaśāstrādhyayana..vā.
 
-īśvarapraṇidhānam..sarvakriyāṇām..paramaguru7..arpaṇam..tatphalasamnyāsa1..vā.
+īśvarapraṇidhānam..sarvakriyāṇām..paramaguru7..arpaṇam..tatphalasamnyāsa1..vā. // 2.1-58 //
 
 sa..hi..kriyāyogaḥ..
 
@@ -915,7 +915,7 @@ sa..hi+..āsevyamānaḥ..samādhim..bhāvayati..kleśāṃś..ca..pratanūkarot
 
 pratanūkṛtān..kleśān..prasaṃkhyānāgninā..dagdhabījakalpān..aprasavadharmiṇaḥ..kariṣyatīti...[dah]
 
-teṣām..tanūkaraṇāt..punaḥ..kleśair..aparāmṛṣṭā..sattvapuruṣānyatāmātrakhyātiḥ..sūkṣmā..prajñā..samāptādhikārā..pratiprasavāya..kalpiṣyata..iti...[klp]
+teṣām..tanūkaraṇāt..punaḥ..kleśair..aparāmṛṣṭā..sattvapuruṣānyatāmātrakhyātiḥ..sūkṣmā..prajñā..samāptādhikārā..pratiprasavāya..kalpiṣyata..iti...[klp] // 2.2-58 //
 
 atha..ke..kleśāḥ..kiyanto..vā..+..iti..
 
@@ -923,7 +923,7 @@ avidyāsmitārāgadveṣābhiniveśāḥ..kleśāḥ....
 
 kleśā..iti..pañca..viparyayā..ity..arthaḥ.
 
-te..spandamānā..guṇādhikāram..draḍhayanti,..pariṇāmam..avasthāpayanti,..kāryakāraṇasrotas1..unnamayanti..[ut-nam],..parasparānugrahatantrin1..bhūtvā..karmavipākam..cābhinirharantīti...[tantra,..abhinir-hṛ]
+te..spandamānā..guṇādhikāram..draḍhayanti,..pariṇāmam..avasthāpayanti,..kāryakāraṇasrotas1..unnamayanti..[ut-nam],..parasparānugrahatantrin1..bhūtvā..karmavipākam..cābhinirharantīti...[tantra,..abhinir-hṛ] // 2.3-59 //
 
 avidyā..kṣetram..uttara6P..prasuptatanuvicchinna-udārāṇām...[vi-chid]
 
@@ -931,9 +931,9 @@ atrāvidyā..kṣetram..prasavabhūmir..uttara6P..asmitādīnām..caturvidhavika
 
 tatra..kā..prasuptiḥ.
 
-cetasi..śaktimātrapratiṣṭhānām..bījabhāva-upagamaḥ...
+cetasi..śaktimātrapratiṣṭhānām..bījabhāva-upagamaḥ... // 2.4-59 //
 
-tasya..prabodha..ālambana7..sammukhībhāvaḥ.
+tasya..prabodha..ālambana7..sammukhībhāvaḥ. // 2.4-59-60 //
 
 prasaṃkhyānavato..dagdhakleśabījasya..sammukhībhūta7..apy..ālambana7..nāsau..punar..asti,..dagdhabījasya..kutaḥ..praroha..iti...[dah]
 
@@ -951,9 +951,9 @@ katham,..rāgakāla7..krodhasyādarśanāt.
 
 na..hi..rāgakāla7..krodhaḥ..samudācarati.
 
-rāgaś..ca..kvacid..dṛśyamāna1..na..viṣayāntara7..nāsti.
+rāgaś..ca..kvacid..dṛśyamāna1..na..viṣayāntara7..nāsti. // 2.4-60 //
 
-na..+..ekasyām..striyām..caitra1..rakta..ity..anyāsu..strīṣu..viraktah,..kiṃtu..rāga1..labdhavṛttir..anyatra..tu..bhaviṣyadvṛttir..iti.
+na..+..ekasyām..striyām..caitra1..rakta..ity..anyāsu..strīṣu..viraktah,..kiṃtu..rāga1..labdhavṛttir..anyatra..tu..bhaviṣyadvṛttir..iti. // 2.4-60-61 //
 
 sa..hi..tadā..prasuptatanuvicchinna1..bhavati...[vi-chid]
 
@@ -969,15 +969,15 @@ sarva..evāmī..kleśā..avidyābhedāḥ.
 
 kasmāt,..sarva7P..avidyā..+..eva..+..abhiplavate...[abhi-plu]
 
-yad..avidyayā..vastu+..ākāryate..tad..evānuśerate..kleśā..viparyāsapratyayakāla..upalabhyante..kṣīyamāṇām..cāvidyām..anukṣīyanta..iti...[ā-kṛ,..anu-śī]............
+yad..avidyayā..vastu+..ākāryate..tad..evānuśerate..kleśā..viparyāsapratyayakāla..upalabhyante..kṣīyamāṇām..cāvidyām..anukṣīyanta..iti...[ā-kṛ,..anu-śī]............ // 2.4-61 //
 
 tatrāvidyāsvarūpam..ucyate..
 
 anityāśuciduhkhān..ātman7P..nityaśucisukhātmakhyātir..avidyā..
 
-anitya7..kārya7..nityakhyātiḥ.
+anitya7..kārya7..nityakhyātiḥ. // 2.5-61 //
 
-tadyathā..--..dhruvā..pṛthivī,..dhruvā..sacandratārakā..dyauh,..amṛtā..divaukasa..iti.
+tadyathā..--..dhruvā..pṛthivī,..dhruvā..sacandratārakā..dyauh,..amṛtā..divaukasa..iti. // 2.5-61-62 //
 
 tathā..+..aśuci7..paramabībhatsa7..kāya7,..--...
 
@@ -995,9 +995,9 @@ tathā..duhkha7..sukhakhyātim..vakṣyati..--.."pariṇāmatāpasaṃskāraduhk
 
 tatra..sukhakhyātir..avidyā.
 
-tathānātmany..ātmakhyātir..bāhya-upakaraṇa7P..cetanācetana7P..bhogādhiṣṭhāna7..vā..śarīra7..puruṣa-upakaraṇa7..vā..manasy..anātmany..ātmakhyātir..iti...[$]
+tathānātmany..ātmakhyātir..bāhya-upakaraṇa7P..cetanācetana7P..bhogādhiṣṭhāna7..vā..śarīra7..puruṣa-upakaraṇa7..vā..manasy..anātmany..ātmakhyātir..iti...[$] // 2.5-62 //
 
-tathā..+..etad..atra..+..uktam..--.."vyaktam..avyaktam..vā..sattvam..ātmatva3..abhipratītya..tasya..sampadam..anunandaty..ātmasampadam..manvānas..tasya..vyāpadam..anuśocaty..[śuc]..ātmavyāpadam..manvānaḥ..sa..sarva1..apratibuddhaḥ.
+tathā..+..etad..atra..+..uktam..--.."vyaktam..avyaktam..vā..sattvam..ātmatva3..abhipratītya..tasya..sampadam..anunandaty..ātmasampadam..manvānas..tasya..vyāpadam..anuśocaty..[śuc]..ātmavyāpadam..manvānaḥ..sa..sarva1..apratibuddhaḥ. // 2.5-62-63 //
 
 eṣā..catuṣpadā..bhavaty..avidyā..mūlam..asya..kleśasaṃtānasya..karmāśayasya..ca..savipākasya..+..iti.
 
@@ -1007,7 +1007,7 @@ yathā..nāmitra1..mitrābhāva1..na..mitramātram..kiṃtu..tadviruddhaḥ..sap
 
 yathā..vā..+..agoṣpadam..na..goṣpadābhāva1..na..goṣpadamātram..kiṃtu..deśa..eva..tābhyām..anyad..vastu-antaram...
 
-evam..avidyā..na..pramāṇam..na..pramāṇābhāvaḥ..kiṃtu..vidyāviparītam..jñānāntaram..avidyā..+..iti...
+evam..avidyā..na..pramāṇam..na..pramāṇābhāvaḥ..kiṃtu..vidyāviparītam..jñānāntaram..avidyā..+..iti... // 2.5-63 //
 
 dṛgdarśanaśakti6ḍu..ekātmatā..+..iva..+..asmitā.
 
@@ -1017,15 +1017,15 @@ bhoktṛbhogyaśakti6ḍu..atyantavibhaktayor..atyantāsaṃkīrṇayor..avibhā
 
 svarūpapratilambha7..tu..tayoḥ..kaivalyam..eva..bhavati..kuto..bhoga..iti.
 
-tathā..ca..+..uktam..--.."buddhitaḥ..param..puruṣam..ākāraśīlavidyādibhir..vibhaktam..apaśyan..kuryāt..tatrātmabuddhim..moha3"..iti.
+tathā..ca..+..uktam..--.."buddhitaḥ..param..puruṣam..ākāraśīlavidyādibhir..vibhaktam..apaśyan..kuryāt..tatrātmabuddhim..moha3"..iti. // 2.6-64 //
 
-sukhānuśayin1..rāgaḥ...[anuśaya]
+sukhānuśayin1..rāgaḥ...[anuśaya] // 2.7-64 //
 
-sukhābhijñasya..sukhānusmṛtipūrvaḥ..sukha7..tatsādhana7..vā..yo..gardhas..tṛṣṇā..lobhaḥ..sa..rāga..iti.
+sukhābhijñasya..sukhānusmṛtipūrvaḥ..sukha7..tatsādhana7..vā..yo..gardhas..tṛṣṇā..lobhaḥ..sa..rāga..iti. // 2.7-65 //
 
 duhkhānuśayin1..dveśaḥ...[anuśaya]
 
-duhkhābhijñasya..duhkhānusmṛtipūrva1..duhkha7..tatsādhana7..vā..yaḥ..pratigha1..manyur..jighāṃsā..krodhaḥ..sa..dveṣaḥ.
+duhkhābhijñasya..duhkhānusmṛtipūrva1..duhkha7..tatsādhana7..vā..yaḥ..pratigha1..manyur..jighāṃsā..krodhaḥ..sa..dveṣaḥ. // 2.8-65 //
 
 svarasavāhin1..viduṣo..+api..tathā..rūḍha1..abhiniveśaḥ...[vidvān]
 
@@ -1035,27 +1035,27 @@ na..cānanubhūtamaraṇadharmakasya..+..eṣā..bhavaty..ātmāśīḥ.
 
 etayā..ca..pūrvajanmānubhavaḥ..pratīyate.
 
-sa..cāyam..abhiniveśaḥ..kleśaḥ..svarasavāhin1..kṛmi6..api..jātamātrasya..pratyakṣānumānāgamair..asambhāvita1..maraṇatrāsa..ucchedadṛṣṭi-ātmakaḥ..[dṛṣṭi]..pūrvajanmānubhūtam..maraṇaduhkham..anumāpayati.
+sa..cāyam..abhiniveśaḥ..kleśaḥ..svarasavāhin1..kṛmi6..api..jātamātrasya..pratyakṣānumānāgamair..asambhāvita1..maraṇatrāsa..ucchedadṛṣṭi-ātmakaḥ..[dṛṣṭi]..pūrvajanmānubhūtam..maraṇaduhkham..anumāpayati. // 2.9-65 //
 
 yathā..cāyam..atyantamūḍha7P..dṛśyate..kleśas..tathā..viduṣo..+api..vijñātapūrvāparāntasya..rūḍhaḥ...[vidvān]
 
-kasmāt...samānā..hi..tayoḥ..kuśalākuśalayor..maraṇaduhkhānubhavād..iyam..vāsanā..+..iti.
+kasmāt...samānā..hi..tayoḥ..kuśalākuśalayor..maraṇaduhkhānubhavād..iyam..vāsanā..+..iti. // 2.9-66 //
 
 te..pratiprasavaheyāḥ..sūkṣmāḥ.
 
-te..pañca..kleśā..dagdhabījakalpā..yoginaś..caritādhikāra7..cetasi..pralīna7..saha..tena..+..evāstam..gacchanti...[dah]
+te..pañca..kleśā..dagdhabījakalpā..yoginaś..caritādhikāra7..cetasi..pralīna7..saha..tena..+..evāstam..gacchanti...[dah] // 2.10-66 //
 
-sthitānām..tu..bījabhāva-upagatānām..
+sthitānām..tu..bījabhāva-upagatānām.. // 2.11-66-67 //
 
 dhyānaheyās..tadvṛtti1P..
 
 kleśānām..yā..vṛtti1P..sthūlās..tāḥ..kriyāyoga3..tanūkṛtāḥ..satyaḥ..prasaṃkhyāna3..dhyāna3..hātavyā..yāvat..sūkṣmīkṛtā..yāvad..dagdhabījakalpā..iti...[dah]
 
-yathā..vastrāṇām..sthūla1..malaḥ..pūrvam..nirdhūyate..paścāt..sūkṣma1..yatna3..upāya3..ca..+..apanīyate..tathā..svalpapratipakṣāḥ..sthūlā..vṛtti1P..kleśānām,..sūkṣmās..tu..mahāpratipakṣā..iti...
+yathā..vastrāṇām..sthūla1..malaḥ..pūrvam..nirdhūyate..paścāt..sūkṣma1..yatna3..upāya3..ca..+..apanīyate..tathā..svalpapratipakṣāḥ..sthūlā..vṛtti1P..kleśānām,..sūkṣmās..tu..mahāpratipakṣā..iti... // 2.11-67 //
 
 kleśamūlaḥ..karmāśaya1..dṛṣṭādṛṣṭajanmavedanīyaḥ.
 
-tatra..puṇyāpuṇyakarmāśayaḥ..kāmalobhamohakrodhabhavaḥ.
+tatra..puṇyāpuṇyakarmāśayaḥ..kāmalobhamohakrodhabhavaḥ. // 2.12-67 //
 
 sa..dṛṣṭajanmavedanīyaś..cādṛṣṭajanmavedanīyaś..ca.
 
@@ -1067,11 +1067,11 @@ yathā..nandīśvaraḥ..kumāra1..manuṣyapariṇāmam..hā-tvā..tiryañc-tva
 
 tatra..nārakāṇām..nāsti..dṛṣṭajanmavedanīyaḥ..karmāśayaḥ.
 
-kṣīṇakleśānām..api..nāsty..adṛṣṭajanmavedanīyaḥ..karmāśaya..iti.
+kṣīṇakleśānām..api..nāsty..adṛṣṭajanmavedanīyaḥ..karmāśaya..iti. // 2.12-68 //
 
-sati..mūla7..tadvipāka1..jāti-āyurbhogaḥ...
+sati..mūla7..tadvipāka1..jāti-āyurbhogaḥ... // 2.13-68 //
 
-satsu..kleśa7P..karmāśaya1..vipākārambhin1..bhavati..na..+..ucchinnakleśamūlaḥ...[ārambha,..ut-chid]
+satsu..kleśa7P..karmāśaya1..vipākārambhin1..bhavati..na..+..ucchinnakleśamūlaḥ...[ārambha,..ut-chid] // 2.13-68-69 //
 
 yathā..tuṣāvanaddhāḥ..śālitaṇḍulā..adagdhabījabhāvāḥ..prarohasamarthā..bhavanti,..na..+..apanītatuṣā..dagdhabījabhāvā..vā...tathā..kleśāvanaddhaḥ..karmāśaya1..vipākaprarohin1..bhavati,..na..+..apanītakleśa1..na..prasaṃkhyānadagdhakleśabījabhāva1..vā..+..iti.
 
@@ -1087,7 +1087,7 @@ kasmāt,..anādikālapracitasyāsaṃkhyeyasyāvaśiṣṭasya..karmaṇaḥ..s�
 
 na..ca..+..ekam..karmānekasya..janmanaḥ..kāraṇam.
 
-kasmāt,..anekeṣu..karma7P..ekaikam..eva..karmānekasya..janmanaḥ..kāraṇam..iti+..avaśiṣṭasya..vipākakālābhāvaḥ..prasaktah,..sa..cāpy..aniṣṭa..iti...
+kasmāt,..anekeṣu..karma7P..ekaikam..eva..karmānekasya..janmanaḥ..kāraṇam..iti+..avaśiṣṭasya..vipākakālābhāvaḥ..prasaktah,..sa..cāpy..aniṣṭa..iti... // 2.13-69 //
 
 na..cānekam..karmānekasya..janmanaḥ..kāraṇam.
 
@@ -1103,9 +1103,9 @@ tasminn..āyuṣi..tena..+..eva..karmaṇā..bhogaḥ..sampadyata..iti.
 
 asau..karmāśaya1..janmāyuṣ-bhogahetutvāt..trivipāka1..abhidhīyata..iti...[abhi-dhā]
 
-ata..ekabhavikaḥ..karmāśaya..ukta..iti.
+ata..ekabhavikaḥ..karmāśaya..ukta..iti. // 2.13-70 //
 
-dṛṣṭajanmavedanīyas..tu+..ekavipākārambhin1..[ārambha]..bhogahetutvād..dvivipākārambhin1..[ārambha]..vā..+..āyuṣ+..bhogahetutvān..nandīśvaravan..nahuṣavad..vā..+..iti...
+dṛṣṭajanmavedanīyas..tu+..ekavipākārambhin1..[ārambha]..bhogahetutvād..dvivipākārambhin1..[ārambha]..vā..+..āyuṣ+..bhogahetutvān..nandīśvaravan..nahuṣavad..vā..+..iti... // 2.13-70-71 //
 
 kleśakarmavipākānubhavanirvartitābhis..tu..vāsanābhir..anādikālasammūrcchitam..idam..cittam..vicitrīkṛtam..iva..sarvato..matsyajālam..granthibhir..ivātatam..ity..etā..anekabhavapūrvikā..vāsanāḥ...
 
@@ -1119,15 +1119,15 @@ tatra..dṛṣṭajanmavedanīyasya..niyatavipākasya..+..eva..+..ayam..niyama1.
 
 yo..hy..adṛṣṭajanmavedanīya1..aniyatavipākas..tasya..traī..gatiḥ..--.....
 
-kṛtasyāvipakvasya..nāśah,..pradhānakarman7..āvāpagamanam..vā,..niyatavipākapradhānakarman3..abhibūtasya..vā..ciram..avasthānam..iti.
+kṛtasyāvipakvasya..nāśah,..pradhānakarman7..āvāpagamanam..vā,..niyatavipākapradhānakarman3..abhibūtasya..vā..ciram..avasthānam..iti. // 2.13-71 //
 
-tatra..kṛtasyāvipakvasya..nāśa1..yathā..śuklakarma-udayād..iha..+..eva..nāśaḥ..kṛṣṇasya...
+tatra..kṛtasyāvipakvasya..nāśa1..yathā..śuklakarma-udayād..iha..+..eva..nāśaḥ..kṛṣṇasya... // 2.13-71-72 //
 
 yatra..+..idam..uktam..--.."dve..dve..ha..vai..karman1ḍu..veditavya1ḍuṇ..pāpakasya..+..eka1..rāśiḥ..puṇyakṛta1..apahanti..tad..icchasva..karman1P..sukṛtāni..kartum..iha..+..eva..te..karma..kavi1P..vedayante"...[apa-han]
 
 pradhānakarman7..āvāpāpagamanam.
 
-yatra..+..idam..uktam..--.."syāt..svalpaḥ..saṃkaraḥ..saparihāraḥ..sapratyavamarṣaḥ..kuśalasya..na..+..apakarṣāya..+..alam.
+yatra..+..idam..uktam..--.."syāt..svalpaḥ..saṃkaraḥ..saparihāraḥ..sapratyavamarṣaḥ..kuśalasya..na..+..apakarṣāya..+..alam. // 2.13-72 //
 
 kasmāt,..kuśalam..hi..me..bahu+..anyad..asti..yatrāyam..āvāpam..gataḥ..svarga7..apy..apakarṣam..alpam..kariṣyati"..iti.
 
@@ -1141,13 +1141,13 @@ yat..tv..adṛṣṭajanmavedanīyam..karmāniyatavipākam..tan..naśyed..āvāp
 
 tadvipākasyaiva..deśakālanimittānavadhāraṇād..iyam..karmagatiś..citrā..durvijñānā..ca..+..iti.
 
-na..ca..+..utsargasyāpavādān..nivṛttir..ity..ekabhavikaḥ..karmāśaya1..anujñāyata..iti...
+na..ca..+..utsargasyāpavādān..nivṛttir..ity..ekabhavikaḥ..karmāśaya1..anujñāyata..iti... // 2.13-73 //
 
-te..hlādaparitāpaphalāḥ..puṇyāpuṇyahetutvāt.
+te..hlādaparitāpaphalāḥ..puṇyāpuṇyahetutvāt. // 2.14-73 //
 
-te..janmāyuṣ-bhogāḥ..puṇyahetukāḥ..sukhaphalā..apuṇyahetukā..duhkhaphalā..iti...
+te..janmāyuṣ-bhogāḥ..puṇyahetukāḥ..sukhaphalā..apuṇyahetukā..duhkhaphalā..iti... // 2.14.73-74 //
 
-yathā..ca..+..idam..duhkham..pratikūlātmakam..evam..viṣayasukhakāla7..api..duhkham..asty..eva..pratikūlātmakam..yoginaḥ.
+yathā..ca..+..idam..duhkham..pratikūlātmakam..evam..viṣayasukhakāla7..api..duhkham..asty..eva..pratikūlātmakam..yoginaḥ. // 2.14-74 //
 
 katham,..tad..upapādyate..
 
@@ -1155,9 +1155,9 @@ pariṇāmatāpasaṃskāraduhkhair..guṇavṛttivirodhāc..ca..duhkham..eva..s
 
 sarvasyāyam..rāgānuviddhaś..cetanācetanasādhanādhīnaḥ..sukhānubhava..iti..tatrāsti..rāgajaḥ..karmāśayaḥ...[anu-vyadh]
 
-tathā..ca..dveṣṭi..duhkhasādhanāni..muhyati..ca..+..iti..dveṣamohakṛta1..apy..asti..karmāśayaḥ.
+tathā..ca..dveṣṭi..duhkhasādhanāni..muhyati..ca..+..iti..dveṣamohakṛta1..apy..asti..karmāśayaḥ. // 2.15-74 //
 
-tathā..ca..+..uktam..--.."nānupahatya..bhūtāny..upabhogaḥ..sambhavatīti..hiṃsākṛta1..apy..asti..śarīraḥ..karmāśayah"..iti...
+tathā..ca..+..uktam..--.."nānupahatya..bhūtāny..upabhogaḥ..sambhavatīti..hiṃsākṛta1..apy..asti..śarīraḥ..karmāśayah"..iti... // 2.15-74-75 //
 
 viṣayasukham..cāvidyā..+..ity..uktam.
 
@@ -1173,7 +1173,7 @@ tasmād..anupāyaḥ..sukhasya..bhogābhyāsa..iti.
 
 sa..khalu+..ayam..vṛścikaviṣabhīta..ivāśīviṣa3..daṣṭa1..yaḥ..sukhārthin1..viṣayānuvāsita1..mahati..duhkhapaṅka7..nimagna..iti.
 
-eṣā..pariṇāmaduhkhatā..nāma..pratikūlā..sukhāvasthāyām..api..yoginam..eva..kliśnāti.
+eṣā..pariṇāmaduhkhatā..nāma..pratikūlā..sukhāvasthāyām..api..yoginam..eva..kliśnāti. // 2.15-75 //
 
 atha..kā..tāpaduhkhatā,..sarvasya..dvesānuviddhaś..cetanācetanasādhanādhīnas..tāpānubhava..iti..tatrāsti..dveṣajaḥ..karmāśayaḥ.
 
@@ -1193,7 +1193,7 @@ yathā..+..ūrṇātantur..akṣipātra7..nyastaḥ..sparśa3..duhkhayati..na..c
 
 itaram..tu..svakarma-upahṛtam..duhkham..upāttam..upāttam..tyajantam..tyaj-tam..tyaj-tam..upādadānam..anādivāsanāvicitrā3..cittavṛti3..samantataḥ..+..anuviddham..ivāvidyā3..hātavya..evāhaṃkāramamakārānupātinam..jātam..jātam..bāhyādyātmika-ubhayanimittas..triparvan1P..tāpā..anuplavante...[udā-dā,..anupāta,..anu-plu]
 
-tad..evam..anādinā..duhkhasrotasā..vyuhyamānam..ātman2..bhūtagrāmam..ca..dṛś-vā..yogin1..sarvaduhkhakṣayakāraṇam..samyagdarśanam..śaraṇam..prapadyata..iti.
+tad..evam..anādinā..duhkhasrotasā..vyuhyamānam..ātman2..bhūtagrāmam..ca..dṛś-vā..yogin1..sarvaduhkhakṣayakāraṇam..samyagdarśanam..śaraṇam..prapadyata..iti. // 2.15-76 //
 
 guṇavṛttivirodhāc..ca..duhkham..eva..sarvam..vivekinaḥ.
 
@@ -1207,9 +1207,9 @@ evam..ete..guṇā..itaretarāśraya3..upārjitasukhaduhkhamohapratyayāḥ..sar
 
 tasmād..duhkham..eva..sarvam..vivekina..iti.
 
-tad..asya..mahato..duhkhasamudāyasya..prabhavabījam..avidyā.
+tad..asya..mahato..duhkhasamudāyasya..prabhavabījam..avidyā. // 2.15-77 //
 
-tasyāś..ca..samyagdarśanam..abhāvahetuḥ.
+tasyāś..ca..samyagdarśanam..abhāvahetuḥ. // 2.15-77-78 //
 
 yathā..cikitsāśāstram..caturvyūham..--..roga1..rogahetur..ārogyam..bhaiṣajyam..iti.
 
@@ -1225,11 +1225,11 @@ hāna-upāyaḥ..samyagdarśanam.
 
 tatra..hātṛ6..svarūpam..upādeyam..vā..heyam..vā..na..bhavitum..arhatīti..hāna7..tasya..+..ucchedavādaprasaṅga..upādāna7..ca..hetuvādaḥ.
 
-ubhayapratyākhyāna7..śāśvatavāda..ity..etat..samyagdarśanam.
+ubhayapratyākhyāna7..śāśvatavāda..ity..etat..samyagdarśanam. // 2.15-78 //
 
 tad..etat-śāstram..caturvyūham..ity..abhidhīyate..
 
-heyam..duhkham..anāgatam..
+heyam..duhkham..anāgatam.. // 2.16-78 //
 
 duhkham..atītam..upabhoga3..ativāhitam..na..heyapakṣa7..vartate.
 
@@ -1237,7 +1237,7 @@ vartamānam..ca..svakṣaṇa7..bhogārūḍham..iti..na..tat..kṣaṇāntara7.
 
 tasmād..yad..evānāgatam..duhkham..tad..evākṣipātrakalpam..yoginam..kliśnāti..na..+..itaram..pratipattṛ2.
 
-tad..eva..heyatām..āpadyate.
+tad..eva..heyatām..āpadyate. // 2.16-79 //
 
 tasmād..yad..eva..heyam..ity..ucyate..tasyaiva..kāraṇam..pratinirdiśyate..
 
@@ -1247,9 +1247,9 @@ draṣṭṛ1..buddhi6..pratisaṃvedin1..puruṣaḥ.
 
 dṛśyā..buddhisattva-upārūḍhāḥ..sarve..dharmāḥ.
 
-tad..etad..dṛsyam..ayaskāntamaṇikalpam..samnidhimātra-upakāri..dṛśyatva3..svam..bhavati..puruṣasya..dṛśirūpasya..svāminah,..anubhavakarmaviṣayatām..āpannam..yataḥ...[upakāra]
+tad..etad..dṛsyam..ayaskāntamaṇikalpam..samnidhimātra-upakāri..dṛśyatva3..svam..bhavati..puruṣasya..dṛśirūpasya..svāminah,..anubhavakarmaviṣayatām..āpannam..yataḥ...[upakāra] // 2.17-79 //
 
-anyasvarūpa3..pratilabdhātmakam..svatantram..api..parārthatvāt..paratantram.
+anyasvarūpa3..pratilabdhātmakam..svatantram..api..parārthatvāt..paratantram. // 2.17-79-80 //
 
 tayor..dṛgdarśanaśakti6ḍu..anādir..arthakṛtaḥ..samyoga1..heyahetur..duhkhasya..kāraṇam..ity..arthaḥ.
 
@@ -1257,15 +1257,15 @@ tathā..ca..+..uktam..--..tatsamyogahetuvivarjanāt..syād..ayam..ātyantika1..d
 
 kasmāt,..duhkhahetu6..parihāryasya..pratīkāradarśanāt.
 
-tadyathā..--..pādatalasya..bhedyatā,..kaṇṭakasya..bhettṛtvam,..parihāraḥ..kaṇṭakasya..pā[pa]dānadhiṣṭhānam..pādatrāṇavyavahita3..vādhiṣṭhānam,..etat..trayam..yo..veda..loka7..sa..tatra..pratīkāram..ārabhamāṇa1..bhedajam..duhkham..nāpnoti...[pāpa?,..pāda?,..ā-rabh]
+tadyathā..--..pādatalasya..bhedyatā,..kaṇṭakasya..bhettṛtvam,..parihāraḥ..kaṇṭakasya..pā[pa]dānadhiṣṭhānam..pādatrāṇavyavahita3..vādhiṣṭhānam,..etat..trayam..yo..veda..loka7..sa..tatra..pratīkāram..ārabhamāṇa1..bhedajam..duhkham..nāpnoti...[pāpa?,..pāda?,..ā-rabh] // 2.17-80 //
 
-kasmāt,..tritva-upalabdhisāmarthyād..iti.
+kasmāt,..tritva-upalabdhisāmarthyād..iti. // 2.17-80-81 //
 
 atrāpi..tāpakasya..rajasaḥ..sattvam..eva..tapyam.
 
 kasmāt,..tapikriyāyāḥ..karmasthatvāt,..sattva7..karman7..tapikriyā..nāpariṇāmin7..niṣkriya7..kṣetrajña7,..darśitaviṣayatvāt...[pari-nam]
 
-sattva7..tu..tapyamāna7..tadākārānurodhin1..puruṣa1..apy..anutapyata..iti...[anurodha]
+sattva7..tu..tapyamāna7..tadākārānurodhin1..puruṣa1..apy..anutapyata..iti...[anurodha] // 2.17-81 //
 
 dṛśyasvarūpam..ucyate..
 
@@ -1275,9 +1275,9 @@ prakāśaśīlam..sattvam.
 
 kriyāśīlam..rajas+.
 
-śitiśīlam..tamas+..iti.
+śitiśīlam..tamas+..iti. // 2.18-81 //
 
-ete..guṇāḥ..paraspara-uparaktapravibhāgāḥ..pariṇāminaḥ..samyogaviyogadharman1P..itaretara-upāśraya3..upārjitamūrti1P..parasparāṅgāṅgitva7..apy..asambhinnaśaktipravibhāgās..tulyajātīyātulyajātīyaśaktibhedānupātinaḥ..[anupāta]..pradhānavelāyām..upadarśitasamnidhānā..guṇatva7..api..ca..vyāpāramātra3..pradhānāntarṇītānumitāstitāḥ..puruṣārthakartavyatā3..prayuktasāmarthyāḥ..samnidhimātra-upakārin1P..ayaskāntamaṇikalpāḥ..pratyayam..antara3..ekatamasya..vṛttim..anuvartamānāḥ..pradhānaśabdavācyā..bhavanti...
+ete..guṇāḥ..paraspara-uparaktapravibhāgāḥ..pariṇāminaḥ..samyogaviyogadharman1P..itaretara-upāśraya3..upārjitamūrti1P..parasparāṅgāṅgitva7..apy..asambhinnaśaktipravibhāgās..tulyajātīyātulyajātīyaśaktibhedānupātinaḥ..[anupāta]..pradhānavelāyām..upadarśitasamnidhānā..guṇatva7..api..ca..vyāpāramātra3..pradhānāntarṇītānumitāstitāḥ..puruṣārthakartavyatā3..prayuktasāmarthyāḥ..samnidhimātra-upakārin1P..ayaskāntamaṇikalpāḥ..pratyayam..antara3..ekatamasya..vṛttim..anuvartamānāḥ..pradhānaśabdavācyā..bhavanti... // 2.18-81-83 //
 
 etad..dṛśyam..ity..ucyate.
 
@@ -1293,17 +1293,17 @@ dvayor..atiriktam..anyad..darśanam..nāsti.
 
 tathā..ca..+..uktam..--..ayam..tu..khalu..triṣu..guṇa7P..kartṛṣv..akartṛ7..ca..puruṣa7..tulyātulyajātīya7..caturtha7..tat..kriyāsākṣin7..upanīyamānān..sarvabhāvān..upapannān..anupaśyann..adarśanam..anyat..+..śaṅkata..iti.
 
-tāv..etau..bhogāpavargau..buddhikṛtau..buddhi7..eva..vartamānau..katham..puruṣa7..vyapadiśyete..iti.
+tāv..etau..bhogāpavargau..buddhikṛtau..buddhi7..eva..vartamānau..katham..puruṣa7..vyapadiśyete..iti. // 2.18-83 //
 
-yathā..vijayaḥ..parājaya1..vā..yoddhṛṣu..vartamānaḥ..svāmini..vyapadiśyate,..sa..hi..tatphalasya..bhoktṛ1..iti,..evam..bandhamokṣau..buddhi7..eva..vartamānau..puruṣa7..vyapadiśyete,..sa..hi..tatphalasya..bhoktṛ1..iti.
+yathā..vijayaḥ..parājaya1..vā..yoddhṛṣu..vartamānaḥ..svāmini..vyapadiśyate,..sa..hi..tatphalasya..bhoktṛ1..iti,..evam..bandhamokṣau..buddhi7..eva..vartamānau..puruṣa7..vyapadiśyete,..sa..hi..tatphalasya..bhoktṛ1..iti. // 2.18-83-84 //
 
 buddhi6..eva..puruṣārthāparisamāptir..bandhas..tadarthāvasāya1..mokṣa..iti.
 
 etena..grahaṇadhāraṇa-ūhāpohatattvajñānābhiniveśā..buddhi7..vartamānāḥ..puruṣa7..adhyāropitasadbhāvāḥ...[adhyā-ruh]
 
-sa..hi..tatphalasya..bhoktṛ1..iti.
+sa..hi..tatphalasya..bhoktṛ1..iti. // 2.18-84 //
 
-dṛśyānām..guṇānām..svarūpabhedāvadhāraṇārtham..idam..ārabhyate..
+dṛśyānām..guṇānām..svarūpabhedāvadhāraṇārtham..idam..ārabhyate.. // 2-19-84 //
 
 viśeṣāviśeṣaliṅgamātrāliṅgāni..guṇaparvan1Pṇ..
 
@@ -1311,13 +1311,13 @@ tatrākāśavāyu-agni-udakabhūmi1P..bhūtāni..śabdasparśarūparasagandhatan
 
 tathā..śrotratvac-cakṣurjihvāghrāṇāni..buddhhīndriyāṇi,..vāc-pāṇipādapāyūpasthāḥ..karmendriyāṇi,..ekādaśam..manas+..sarvārtham,..ity..etāny..asmitālakṣaṇasyāviśeṣasya..viśeṣāḥ...
 
-guṇānām..eṣa..ṣoḍaśaka1..viśeṣapariṇāmaḥ.
+guṇānām..eṣa..ṣoḍaśaka1..viśeṣapariṇāmaḥ. // 2.19-84 //
 
-ṣaḍ..aviśeṣāḥ...tadyathā..--..śabdatanmātram..sparśatanmātram..rūpatanmātram..rasatanmātram..gandhatanmātram..ca..+..iti..ekadvitricatuhpañcalakṣaṇāḥ..śabdādi1P..pañcāviśeṣāh,..ṣaṣṭhas..cāviśeṣa1..asmitāmātra..iti.
+ṣaḍ..aviśeṣāḥ...tadyathā..--..śabdatanmātram..sparśatanmātram..rūpatanmātram..rasatanmātram..gandhatanmātram..ca..+..iti..ekadvitricatuhpañcalakṣaṇāḥ..śabdādi1P..pañcāviśeṣāh,..ṣaṣṭhas..cāviśeṣa1..asmitāmātra..iti. // 2.19-84-85 //
 
-yat..tat..paramaviśeṣa-bhyo..liṅgamātram..mahattattvam..tasminn..ete..sattāmātra7..mahaty..ātmany..avasthāya..vivṛddhikāṣṭhām..anubhavanti.
+yat..tat..paramaviśeṣa-bhyo..liṅgamātram..mahattattvam..tasminn..ete..sattāmātra7..mahaty..ātmany..avasthāya..vivṛddhikāṣṭhām..anubhavanti. // 2.19-85 //
 
-pratisaṃsṛjyamānāś..ca..tasminn..eva..sattāmātra7..mahaty..ātmany..avasthāya..yat..tan..nihsattāsattam..nihsadasat..+?..nirasad..avyaktam..aliṅgam..pradhānam..tat..pratiyanti...[prati-i]
+pratisaṃsṛjyamānāś..ca..tasminn..eva..sattāmātra7..mahaty..ātmany..avasthāya..yat..tan..nihsattāsattam..nihsadasat..+?..nirasad..avyaktam..aliṅgam..pradhānam..tat..pratiyanti...[prati-i] // 2.19-85-86 //
 
 eṣa..teṣām..liṅgamātraḥ..pariṇāma1..nihsattāsattam..cāliṅgapariṇāma..iti.
 
@@ -1339,9 +1339,9 @@ yathā..devadatta1..daridrāti..{daridreti?}.
 
 kasmāt...yato..+asya..ṃriyante..go1P..iti,..go6P..eva..maraṇāt..tasya..daridrāṇam..na..svarūpahānād..iti..samaḥ..samādhiḥ.
 
-liṅgamātram..aliṅgasya..pratyāsannam,..tatra..tat..saṃsṛṣṭam..vivicyate..kramān..ativṛtti5.
+liṅgamātram..aliṅgasya..pratyāsannam,..tatra..tat..saṃsṛṣṭam..vivicyate..kramān..ativṛtti5. // 2.19-86 //
 
-tathā..ṣaḍ..aviśeṣā..liṅgamātra7..saṃsṛṣṭā..vivicyante..pariṇāmakramaniyamāt...[pari-nam]
+tathā..ṣaḍ..aviśeṣā..liṅgamātra7..saṃsṛṣṭā..vivicyante..pariṇāmakramaniyamāt...[pari-nam] // 2.19-86-87 //
 
 tathā..teṣv..aviśeṣa7P..bhūtendriyāṇi..saṃsṛṣṭāni..vivicyante.......
 
@@ -1349,7 +1349,7 @@ tathā..ca..+..uktam..purastāt.
 
 na..viśeṣa-bhyaḥ..param..tattvāntaram..astīti..viśeṣāṇām..nāsti..tattvāntarapariṇāmaḥ.
 
-teṣām..tu..dharmalakṣaṇāvasthāpariṇāmā..vyākhyāyiṣyante.
+teṣām..tu..dharmalakṣaṇāvasthāpariṇāmā..vyākhyāyiṣyante. // 2.19-87 //
 
 vyākhyātam..dṛśyam..atha..draṣṭṛ6..svarūpāvadhāraṇārtham..idam..ārabhyate..
 
@@ -1359,9 +1359,9 @@ dṛśimātra..iti..dṛkśaktir..eva..viśeṣaṇāparāmṛṣṭā..+..ity..
 
 sa..puruṣa1..buddhi6..na..sarūpa1..nātyantam..virūpa..iti...
 
-na..tāvat..sarūpaḥ...kasmāt.
+na..tāvat..sarūpaḥ...kasmāt. // 2.20-87 //
 
-jñātājñātaviṣayatvāt..pariṇāminī..hi..buddhiḥ...
+jñātājñātaviṣayatvāt..pariṇāminī..hi..buddhiḥ... // 2.20-87-88 //
 
 tasyāś..ca..viṣaya1..go-ādir..ghaṭādir..vā..jñātaś..cājñātaś..ca..+..iti..pariṇāmitvam..darśayati.
 
@@ -1375,33 +1375,33 @@ guṇānām..tūpadraṣṭṛ1..puruṣa..ity..ato..na..sarūpaḥ.
 
 astu..tarhi..virūpa..iti.
 
-nātyantam..virūpaḥ...kasmāt.
+nātyantam..virūpaḥ...kasmāt. // 2.20-88 //
 
-śudddha1..api..asau..pratyayānupaśya1..yataḥ.
+śudddha1..api..asau..pratyayānupaśya1..yataḥ. // 2.20-88-89 //
 
 pratyayam..bauddham..anupaśyati,..tam..anupaśyann..atadātman1..api..tadātmaka..iva..pratyavabhāsate.
 
-tathā..ca..+..uktam..--..apariṇāminī..hi..bhoktṛśaktir..apratisaṃkramā..ca..pariṇāminy..artha7..pratisaṃkrāntā..+..iva..tadvṛttim..anupatati,..tasyāś..ca..prāptacaitanya-upagraharūpāyā..buddhivṛtti6..anukāramātratā3..buddhivṛtti-aviśiṣṭā..hi..jñānavṛttir..ity..ākhyāyate.
+tathā..ca..+..uktam..--..apariṇāminī..hi..bhoktṛśaktir..apratisaṃkramā..ca..pariṇāminy..artha7..pratisaṃkrāntā..+..iva..tadvṛttim..anupatati,..tasyāś..ca..prāptacaitanya-upagraharūpāyā..buddhivṛtti6..anukāramātratā3..buddhivṛtti-aviśiṣṭā..hi..jñānavṛttir..ity..ākhyāyate. // 2.20-89 //
 
 tadartha..eva..dṛśyasyātman1.
 
 dṛsyasyātman1..bhavati.
 
-svarūpam..bhavatīty..arthaḥ.
+svarūpam..bhavatīty..arthaḥ. // 2.21-89 //
 
-svarūpam..tu..pararūpa3..pratilabdhātmakam..bhogāpavargārthatāyām..kṛtāyām..puruṣa3..na..dṛśyata..iti...
+svarūpam..tu..pararūpa3..pratilabdhātmakam..bhogāpavargārthatāyām..kṛtāyām..puruṣa3..na..dṛśyata..iti... // 2.21-89-90 //
 
-svarūpahānād..asya..nāśaḥ..prāpta1..na..tu..vinaśyati.
+svarūpahānād..asya..nāśaḥ..prāpta1..na..tu..vinaśyati. // 2.21-90 //
 
 kṛtārtham..prati..naṣṭam..apy..anaṣṭam..tadanyasādhāraṇatvāt.
 
 kṛtārtham..ekam..puruṣam..prati..dṛśyam..naṣṭam..api..nāśam..prāptam..apy..anaṣṭam..tadanyapuruṣasādhāraṇatvāt.
 
-kuśalam..puruṣam..prati..nāśam..prāptam..apy..akuśalān..puruṣān..prati..na..kṛtārtham..iti..teṣām..dṛśi6..karmaviṣayatām..āpannam..labhata..eva..pararūpa3..ātmarūpam..iti.
+kuśalam..puruṣam..prati..nāśam..prāptam..apy..akuśalān..puruṣān..prati..na..kṛtārtham..iti..teṣām..dṛśi6..karmaviṣayatām..āpannam..labhata..eva..pararūpa3..ātmarūpam..iti. // 2.22-90 //
 
-ataś..ca..dṛgdarśanaśakti6ḍu..nityatvād..anādiḥ..samyoga1..vyākhyāta..iti.
+ataś..ca..dṛgdarśanaśakti6ḍu..nityatvād..anādiḥ..samyoga1..vyākhyāta..iti. // 2.22-90-91 //
 
-tathā..ca..+..uktam..--..dharmiṇām..anādisamyogād..dharmamātrāṇām..apy..anādiḥ..samyoga..iti.
+tathā..ca..+..uktam..--..dharmiṇām..anādisamyogād..dharmamātrāṇām..apy..anādiḥ..samyoga..iti. // 2.22-91 //
 
 samyogasvarūpābhidhitsayā..+..idam..sūtram..pravavṛte..
 
@@ -1411,9 +1411,9 @@ puruṣaḥ..svāmī..dṛśya3..svena..darśanārtham..samyuktaḥ.
 
 tasmāt..samyogād..dṛśyasya..+..upalabdhir..yā..sa..bhogaḥ.
 
-yā..tu..draṣṭṛ6..svarūpa-upalabdhiḥ..so..+apavargaḥ.
+yā..tu..draṣṭṛ6..svarūpa-upalabdhiḥ..so..+apavargaḥ. // 2.23-91 //
 
-darśanakāryāvasānaḥ..samyoga..iti..darśanam..viyogasya..kāraṇam..uktam.
+darśanakāryāvasānaḥ..samyoga..iti..darśanam..viyogasya..kāraṇam..uktam. // 2.23-91-92 //
 
 darśanam..adharśanasya..pratidvandvī..[dvandra]..+..ity..adarśanam..samyoganimittam..uktam.
 
@@ -1427,9 +1427,9 @@ svasmin..dṛśya7..vidyamāna7..yo..darśanābhāvaḥ.
 
 kim..arthavattā..guṇānām.
 
-athāvidyā..svacitta3..saha..niruddhā..svacittasya..+..utpattibījam.
+athāvidyā..svacitta3..saha..niruddhā..svacittasya..+..utpattibījam. // 2.23-92 //
 
-kim..sthitisaṃskārakṣaya7..gatisaṃskārābhivyaktiḥ.
+kim..sthitisaṃskārakṣaya7..gatisaṃskārābhivyaktiḥ. // 2.23-92-93 //
 
 yatra..+..idam..uktam..pradhānam..sthiti3..eva..vartamānam..vikārākaraṇād..apradhānam..syāt.
 
@@ -1443,7 +1443,7 @@ darśanaśaktir..evādarśanam..ity..eke,.."pradhānasyātmakhyāpanārthā..pra
 
 sarvabodhyabodhasamarthaḥ..prākpravṛtti6..puruṣa1..na..paśyati..sarvakāryakaraṇasamartham..dṛśyam..tadā..na..dṛśyata..iti.
 
-ubhayasyāpy..adarśanam..dharma..ity..eke.
+ubhayasyāpy..adarśanam..dharma..ity..eke. // 2.23-93 //
 
 tatra..+..idam..dṛśyasya..svātmabhūtam..api..puruṣapratyayāpekṣam..darśanam..dṛśyadharmatva3..bhavati.
 
@@ -1453,13 +1453,13 @@ darśanam..jñānam..evādarśanam..iti..kecid..abhidadhati...[abhi-dhā]
 
 ity..ete..śāstragatā..vikalpāḥ.
 
-tatra..vikalpabahutvam..etat..sarvapuruṣāṇām..guṇānām..samyoga7..sādhāraṇaviṣayam.
+tatra..vikalpabahutvam..etat..sarvapuruṣāṇām..guṇānām..samyoga7..sādhāraṇaviṣayam. // 2.23-94 //
 
 yas..tu..pratyakcetanasya..svabuddhisamyogaḥ..
 
-tasya..hetur..avidyā..
+tasya..hetur..avidyā.. // 2.24-94 //
 
-*viparyayajñānavāsanā..+..ity..arthaḥ...
+\*viparyayajñānavāsanā..+..ity..arthaḥ...
 
 viparyayajñānavāsanāvāsitā..ca..na..kāryaniṣṭhām..puruṣakhyātim..buddhiḥ..prāpnoti..sādhikārā..punar..āvartate...[ava-so,..ā-vṛt]
 
@@ -1467,13 +1467,13 @@ sā..tu..puruṣakhyātiparyavasānām..kāryaniṣṭhām..prāpnoti,..caritād
 
 atra..kaścit..paṇḍaka-upākhyāna3..udghātayati..--..mugdhā3..bhāryā3..abhidhīyate..--..paṇḍakāryaputra,..apatyavatī..me..bhaginī..kimartham..nāma..nāham..iti,..sa..tām..āha..--..mṛtas..te..+aham..apatyam..utpādayiṣyāmīti.
 
-tathā..+..idam..vidyamānam..jñānam..cittanivṛttim..na..karoti,..vinaṣṭam..kariṣyatīti..kā..pratyāśā.
+tathā..+..idam..vidyamānam..jñānam..cittanivṛttim..na..karoti,..vinaṣṭam..kariṣyatīti..kā..pratyāśā. // 2.24-95 //
 
-tatrācāryadeśīya1..vakti..--..nanu..buddhinivṛttir..eva..mokṣa1..adarśanakāraṇābhāvād..buddhinivṛttiḥ.
+tatrācāryadeśīya1..vakti..--..nanu..buddhinivṛttir..eva..mokṣa1..adarśanakāraṇābhāvād..buddhinivṛttiḥ. // 2-24-95 //
 
-tac..cādarśanam..bandhakāraṇam..darśanān..nivartate...[ni-vṛt]
+tac..cādarśanam..bandhakāraṇam..darśanān..nivartate...[ni-vṛt] // 2.24-95-96 //
 
-tatra..cittanivṛttir..eva..mokṣah,..kimartham..asthāna..evāsya..mativibhramaḥ.
+tatra..cittanivṛttir..eva..mokṣah,..kimartham..asthāna..evāsya..mativibhramaḥ. // 2.24-96 //
 
 heyam..duhkham..heyakāranam..ca..samyogākhyam..sanimittam..uktam...ataḥ..param..hānam..vaktavyam..
 
@@ -1485,11 +1485,11 @@ etadd..hānam.
 
 taddṛśi6..kaivalyam..puruṣasyāmiśrībhāvaḥ..punar..asamyoga1..guṇair..ity..arthaḥ.
 
-duhkhakāraṇanivṛtti7..duhkha-uparamo..hānam,..tadā..svarūpapratiṣṭhaḥ..puruṣa..ity..uktam.
+duhkhakāraṇanivṛtti7..duhkha-uparamo..hānam,..tadā..svarūpapratiṣṭhaḥ..puruṣa..ity..uktam. // 2.25-96 //
 
 atha..hānasya..kaḥ..prāpti-upāya..iti..
 
-vivekakhyātir..aviplavā..hāna-upāyaḥ..
+vivekakhyātir..aviplavā..hāna-upāyaḥ.. // 2.26-96 //
 
 sattvapuruṣānyatāpratyaya1..vivekakhyātiḥ.
 
@@ -1497,9 +1497,9 @@ sā..tv..anivṛttamithyājñānā..plavate...[plu]
 
 yadā..mithyājñānam..dagdhabījabhāvam..bandhyaprasavam..sampadyate..tadā..vidhūtakleśarajasaḥ..sattvasya..para7..vaiśāradya7..parasyām..vaśīkārasaṃjñāyām..vartamānasya..vivekapratyayapravāha1..nirmala1..bhavati.
 
-sā..vivekakhyātir..aviplavā..hāna-upāyaḥ.
+sā..vivekakhyātir..aviplavā..hāna-upāyaḥ. // 2.26-97 //
 
-tato..mithyājñānasya..dagdhabījabhāva-upagamaḥ..punaś..cāprasava..ity..eṣa..mokṣasya..mārga1..hānasya..+..upāya..iti.
+tato..mithyājñānasya..dagdhabījabhāva-upagamaḥ..punaś..cāprasava..ity..eṣa..mokṣasya..mārga1..hānasya..+..upāya..iti. // 2..26-97 //
 
 tasya..saptadhā..prāntabhūmiḥ..prajñā.
 
@@ -1509,9 +1509,9 @@ saptadhā..+..iti..aśuddhi-āvaraṇamalāpagamāc..cittasya..pratyayāntarānu
 
 tadyathā..--..parijñātam..heyam..nāsya..punaḥ..parijñeyam..asti.
 
-kṣīṇā..heyahetu1P..na..punar..eteṣām..kṣetavyam..asti.
+kṣīṇā..heyahetu1P..na..punar..eteṣām..kṣetavyam..asti. // 2.27-97 //
 
-sākṣātkṛtam..nirodhasamādhinā..hānam.
+sākṣātkṛtam..nirodhasamādhinā..hānam. // 2.27-97-98 //
 
 bhāvita1..vivekakhyātirūpa1..hāna-upāya..iti.
 
@@ -1527,11 +1527,11 @@ etasyām..avasthāyām..guṇasambandhātītaḥ..svarūpamātrajyotir..amalaḥ
 
 etām..saptadhām..prāntabhūmiprajñānam..anupaśyan..puruṣaḥ..kuśala..ity..ākhyāyate.
 
-pratiprasava7..api..cittasya..muktaḥ..kuśala..ity..eva..bhavati..guṇātītatvād..iti.
+pratiprasava7..api..cittasya..muktaḥ..kuśala..ity..eva..bhavati..guṇātītatvād..iti. // 2.27-98 //
 
 siddhā..bhavati..vivekakhyātir..hāna-upāya..iti,..na..ca..siddhir..antara3..sādhanam..ity..etad..ārabhyate..
 
-yogāṅgānuṣṭhānād..aśuddhikṣaya7..jñānadīptir..ā..vivekakhyāti6..
+yogāṅgānuṣṭhānād..aśuddhikṣaya7..jñānadīptir..ā..vivekakhyāti6.. // 2.28-98 //
 
 yogāṅgāny..aṣṭāv..abhidhāyiṣyamāṇāni.
 
@@ -1555,13 +1555,13 @@ kati..caitāni..kāraṇāni..śāstra7..bhavanti.
 
 nava..+..eva..+..ity..āha.
 
-tadyathā..
+tadyathā.. // 2.28-99 //
 
-"utpattisthiti-abhivyaktivikārapratyayāpti1P../..viyogānyatvadhṛti1P..kāraṇam..navadhā..smṛtam"..iti...[sthiti,..āpti]..
+"utpattisthiti-abhivyaktivikārapratyayāpti1P../..viyogānyatvadhṛti1P..kāraṇam..navadhā..smṛtam"..iti...[sthiti,..āpti].. // 2.28-101 //
 
-tatra..+..utpattikāraṇam..manas+..bhavati..vijñānasya,..sthitikāraṇam..manasaḥ..puruṣārthatā,..śarīrasya..+..ivāhāra..iti.
+tatra..+..utpattikāraṇam..manas+..bhavati..vijñānasya,..sthitikāraṇam..manasaḥ..puruṣārthatā,..śarīrasya..+..ivāhāra..iti. // 2.28-99 //
 
-abhivyaktikāraṇam..yathā..rūpasyālokas..tathā..rūpajñānam,..vikārakāraṇam..manaso..viṣayāntaram.
+abhivyaktikāraṇam..yathā..rūpasyālokas..tathā..rūpajñānam,..vikārakāraṇam..manaso..viṣayāntaram. // 2.28-99-100 //
 
 yathāgniḥ..pākyasya.
 
@@ -1571,9 +1571,9 @@ prāptikāraṇam..yogāṅgānuṣṭhānam..vivekakhyāti6.
 
 viyogakāraṇam..tad..evāśuddhi6...
 
-anyatvakāraṇam..yathā..suvarṇasya..suvarṇakāraḥ.
+anyatvakāraṇam..yathā..suvarṇasya..suvarṇakāraḥ. // 2.28-100 //
 
-evam..ekasya..strīpratyayasyāvidyā..mūḍhatva7..dveṣa1..duhkhatva7..rāgaḥ..sukhatva7..tattvajñānam..mādhyasthya7.....
+evam..ekasya..strīpratyayasyāvidyā..mūḍhatva7..dveṣa1..duhkhatva7..rāgaḥ..sukhatva7..tattvajñānam..mādhyasthya7..... // 2.28.100-101 //
 
 dhṛtikāraṇam..śarīram..indriyāṇām.
 
@@ -1583,13 +1583,13 @@ mahābhūtāni..śarīrāṇām,..tāni..ca..parasparam..sarveṣām..tairyagyau
 
 tāni..ca..yathāsambhavam..padārthāntara7P..api..yojyāni.
 
-yogāṅgānuṣṭhānam..tu..dvidhā..+..eva..kāraṇatvam..labhata..iti.
+yogāṅgānuṣṭhānam..tu..dvidhā..+..eva..kāraṇatvam..labhata..iti. // 2.28-101 //
 
 tatra..yogāṅgāyavadhāryante..
 
-yamaniyamāsanaprāṇāyāmapratyāharadhāraṇādhyānasamādhi1P..aṣṭāv..aṅgāni..
+yamaniyamāsanaprāṇāyāmapratyāharadhāraṇādhyānasamādhi1P..aṣṭāv..aṅgāni.. // 2.29-101 //
 
-yathākramam..eṣām..anuṣṭhānam..svarūpam..ca..vakṣyāmaḥ.
+yathākramam..eṣām..anuṣṭhānam..svarūpam..ca..vakṣyāmaḥ. // 2.29-102 //
 
 tatra..
 
@@ -1605,9 +1605,9 @@ tathā..ca..+..uktam..--..sa..khalv..ayam..brāhmaṇo..yathā..yathā..vratāni
 
 satyam..yathārtha1ḍu..vāc-manas1ḍu.
 
-yathā..dṛṣṭam..yathānumitam..tathā..vāc+..manaś..ca..+..iti.
+yathā..dṛṣṭam..yathānumitam..tathā..vāc+..manaś..ca..+..iti. // 2.30-102 //
 
-paratra..svabodhasaṃkrānti4..vāc+..uktā,..sā..yadi..na..vañcitā..bhrāntā..vā..pratipattivandhyā..vā..bhaved..iti.
+paratra..svabodhasaṃkrānti4..vāc+..uktā,..sā..yadi..na..vañcitā..bhrāntā..vā..pratipattivandhyā..vā..bhaved..iti. // 2.30-102-103 //
 
 eṣā..sarvabhūta-upakārārtham..pravṛtta..na..bhūta-upaghātāya.
 
@@ -1619,7 +1619,7 @@ steyam..aśāstrapūrvakam..dravyāṇām..parataḥ..svīkaraṇam,..tatprati�
 
 brahmacaryam..gupta-indriyasya..+..upasthasya..samyamaḥ.
 
-viṣayāṇām..arjanarakṣaṇakṣayasaṅgahiṃsādoṣadarśanād..asvīkaraṇam..aparigraha..ity..ete..yamāḥ.
+viṣayāṇām..arjanarakṣaṇakṣayasaṅgahiṃsādoṣadarśanād..asvīkaraṇam..aparigraha..ity..ete..yamāḥ. // 2.30-103 //
 
 te..tu..
 
@@ -1637,7 +1637,7 @@ yathā..kṣatriyāṇām..yuddha..eva..hiṃsā..nānyatra..+..iti.
 
 ebhir..jātideśakālasamayair..anavacchinnā..ahiṃsādi1P..sarvathā..+..eva..paripālanīyāḥ.
 
-sarvabhūmiṣu..sarvaviṣaya7P..sarvathā..+..evāviditavyabhicārāḥ..sārvabhaumā..mahāvratam..ity..ucyante.
+sarvabhūmiṣu..sarvaviṣaya7P..sarvathā..+..evāviditavyabhicārāḥ..sārvabhaumā..mahāvratam..ity..ucyante. // 2.31-104 //
 
 śaucasaṃtoṣatapas-svādhyāya-īśvarapraṇidhānāni..niyamāḥ.
 
@@ -1647,9 +1647,9 @@ tatra..śaucam..mṛd-jalādijanitam..medhyābhyavaharaṇādi..ca..bāhyam.
 
 saṃtoṣaḥ..samnihitasādhanād..adhikasyānupāditsā.
 
-tapas+..dvandvasahanam.
+tapas+..dvandvasahanam. // 2.32-104 //
 
-dvandvāś..ca..jighatsāpipāse..śīta-uṣṇa1ḍu..sthānāsana1ḍu..kāṣṭhamaunākāramauna1ḍu..ca.
+dvandvāś..ca..jighatsāpipāse..śīta-uṣṇa1ḍu..sthānāsana1ḍu..kāṣṭhamaunākāramauna1ḍu..ca. // 2.32-104-105 //
 
 vratāni..ca..+..eṣām..yathāyogam..kṛcchracāndrāyaṇasāṃtapanādīni.
 
@@ -1659,7 +1659,7 @@ svādhyāya1..mokṣaśāstrāṇām..adhyayanam..praṇavajapaḥ+..vā.
 
 śayyāsanastha1..atha..pathin7..vrajan..vā..svasthaḥ..parikṣīṇavitarkajālaḥ../..saṃsārabījakṣayam..īkṣamāṇaḥ..syān..nityayukta1..amṛtabhogabhāgī.
 
-yatra..+..idam..uktam..tataḥ..pratyakcetanādhigama1..apy..antarāyābhāvaś..ca..+..iti.
+yatra..+..idam..uktam..tataḥ..pratyakcetanādhigama1..apy..antarāyābhāvaś..ca..+..iti. // 2.32-105 //
 
 vitarkabādhana7..pratipakṣabhāvanam.
 
@@ -1669,11 +1669,11 @@ evam..unmārgapravaṇavitarkajvara3..atidīpta3..bādhyamānas..tatpratipakṣ�
 
 ghora7P..saṃsārāṅgāra7P..pacyamāna3..mayā..śaraṇam..upāgataḥ..sarvabhūtābhayapradāna3..yogadharmaḥ.
 
-sa..khalv..aham..tyaj-tvā..vitarkān..punas..tān..ādadānas..tulyaḥ..śvavṛtta3..iti..bhāvayet...[śavan,..tyaj,..ā-dā]
+sa..khalv..aham..tyaj-tvā..vitarkān..punas..tān..ādadānas..tulyaḥ..śvavṛtta3..iti..bhāvayet...[śavan,..tyaj,..ā-dā] // 2.33-105 //
 
 yathā..śvan1..vāntāvalehin1..tathā..punar..ādadāna..iti...[avaleha,..ā-dā]
 
-evamādi..sūtrāntara7P..api..yojyam.
+evamādi..sūtrāntara7P..api..yojyam. // 2.33-106 //
 
 vitarkā..hiṃsādi1P..kṛtakāritānumoditā..lobhakrodhamohapūrvakā..mṛdumadhyādhimātrā..duhkhājñānānantaphalā..iti..pratipakṣabhāvanam.
 
@@ -1705,17 +1705,17 @@ tathā..ca..hiṃsakas..tāvat..prathamam..vadhyasya..vīryam..ākṣipati.
 
 tataś..ca..śastrādinipāta3..duhkhayati.
 
-tato..jīvitād..api..mocayati.
+tato..jīvitād..api..mocayati. // 2.34-106 //
 
-tato..vīryākṣepād..asya..cetanācetanam..upakaraṇam..kṣīṇavīryam..bhavati.
+tato..vīryākṣepād..asya..cetanācetanam..upakaraṇam..kṣīṇavīryam..bhavati. // 2.34.106 //
 
-duhkha-utpādanān..narakatiryakpretādiṣu..duhkham..anubhavati..[anu-bhū],..jīvitavyaparopaṇāt..pratikṣaṇam..ca..jīvitātyaya7..vartamāna1..maraṇam..icchann..api..duhkhavipākasya..niyatavipākavedanīyatvāt..kathaṃcid..eva..+..ucchvasiti..[ut-śvas].
+duhkha-utpādanān..narakatiryakpretādiṣu..duhkham..anubhavati..[anu-bhū],..jīvitavyaparopaṇāt..pratikṣaṇam..ca..jīvitātyaya7..vartamāna1..maraṇam..icchann..api..duhkhavipākasya..niyatavipākavedanīyatvāt..kathaṃcid..eva..+..ucchvasiti..[ut-śvas]. // 2.34-106-107 //
 
 yadi..ca..kathaṃcit..puṇyāvāpagatā..hiṃsā..bhavet..tatra..sukhaprāpti7..bhaved..alpāyuṣ+..iti.
 
 evam..anṛtādiṣv..api..yojyam..yathāsambhavam.
 
-evam..vitarkāṇām..cāmum..evānugatam..vipākam..aniṣṭam..bhāvayan..na..vitarka7P..manas+..praṇidadhīta..[praṇi-dhā].
+evam..vitarkāṇām..cāmum..evānugatam..vipākam..aniṣṭam..bhāvayan..na..vitarka7P..manas+..praṇidadhīta..[praṇi-dhā]. // 2.34-107 //
 
 pratipakṣabhāvanād..dhetu5..heyā..vitarkā..yadāsya..syur..aprasavadharmāṇas..tadā..tatkṛtam..aiśvaryam..yoginaḥ..siddhisūcakam..bhavati.
 
@@ -1723,27 +1723,27 @@ tadyathā..
 
 ahiṃsāpratiṣṭhāyām..tatsamnidhi7..vairatyāgaḥ..
 
-sarvaprāṇināṃ..bhavati..
+sarvaprāṇināṃ..bhavati.. // 2.35-107 //
 
 satyapratiṣṭhāyām..kriyāphalāśrayatvam.
 
-dhārmika1..bhūyās1..iti..bhavati..dhārmikah,..svargam..prapnuhīti..svargam..prāpnoti...amoghāsya..vāc+..bhavati.
+dhārmika1..bhūyās1..iti..bhavati..dhārmikah,..svargam..prapnuhīti..svargam..prāpnoti...amoghāsya..vāc+..bhavati. // 2.36-107 //
 
 asteyapratiṣṭhāyām..sarvaratna-upasthānam.
 
-sarvadiś-sthāny..asya-upatiṣṭhante..ratnāni...[diś]
+sarvadiś-sthāny..asya-upatiṣṭhante..ratnāni...[diś] // 2.37-108 //
 
-brahmacaryapratiṣṭhāyām..vīryalābhaḥ.
+brahmacaryapratiṣṭhāyām..vīryalābhaḥ. // 2.38.108 //
 
 yasya..lābhād..apratighān..guṇān..utkarṣayati...[ut-kṛś]
 
-siddhaś..ca..vineya7P..jñānam..ādhātum..samartha1..bhavatīti.
+siddhaś..ca..vineya7P..jñānam..ādhātum..samartha1..bhavatīti. // 2.38-108 //
 
 aparigrahasthair..ye..janmakathaṃtāsambodhaḥ.
 
 asya..bhavati...ko..+..aham..āsam..katham..aham..āsam..kiṃsvid..idam..katham..svid..idam..ke..vā..bhaviṣyāmaḥ..katham..vā..bhaviṣyāma..iti+..evam..asya..pūrvāntaparāntamadhya7P..ātmabhāvajijāsā..svarūpa3..upāvartate...[upā-vṛt]
 
-etā..yamasthair..ye..siddhi1P.
+etā..yamasthair..ye..siddhi1P. // 2.39-108 //
 
 niyama7P..vakṣyāmaḥ..
 
@@ -1751,55 +1751,55 @@ niyama7P..vakṣyāmaḥ..
 
 svāṅga7..jupupsāyām..śaucam..ārabhamāṇaḥ..kāyāvadyadarśī..kāyānabhiṣvaṅgī..yatir..bhavati.
 
-kiṃca..parair..asaṃsargaḥ..kāyasvabhāvāvalokī..svam..api..kāyam..jihāsur..[hā]..mṛd-jalādibhir..ākṣālayann..[ā-kṣal]..api..kāyaśudhim..apaśyan..katham..parakāyair..atyantam..evāprayataiḥ..saṃsṛjyeta...
+kiṃca..parair..asaṃsargaḥ..kāyasvabhāvāvalokī..svam..api..kāyam..jihāsur..[hā]..mṛd-jalādibhir..ākṣālayann..[ā-kṣal]..api..kāyaśudhim..apaśyan..katham..parakāyair..atyantam..evāprayataiḥ..saṃsṛjyeta... // 2.40-109 //
 
-kiṃca..
+kiṃca.. // 2.41.109 //
 
 sattvaśuddhisaumanasya-aikāgṛya-indriyajayātmadarśanayogyatvāni..ca.
 
 bhavatīti..vākyaśeṣaḥ.
 
-śuci6..sattvaśuddhis..tataḥ..saumanasyam..tata..aikāgṛyam..tata..indriyajayas..tataś..cātmadarśanayogyatvam..buddhisattvasya..bhavatīti+..etat..+..śaucasthairyād..adhigamyata..iti.
+śuci6..sattvaśuddhis..tataḥ..saumanasyam..tata..aikāgṛyam..tata..indriyajayas..tataś..cātmadarśanayogyatvam..buddhisattvasya..bhavatīti+..etat..+..śaucasthairyād..adhigamyata..iti. // 2.41-109 //
 
 saṃtoṣād..anuttamaḥ..sukhalābhaḥ.
 
-tathā..ca..+..uktam..--.."yat+..ca..kāmasukham..loka7..yat+..ca..divyam..mahat..sukham../..tṛṣṇākṣayasukhasya..+..ete..nārhataḥ..ṣoḍaśīm..kalām"..iti.
+tathā..ca..+..uktam..--.."yat+..ca..kāmasukham..loka7..yat+..ca..divyam..mahat..sukham../..tṛṣṇākṣayasukhasya..+..ete..nārhataḥ..ṣoḍaśīm..kalām"..iti. // 2.42-109 //
 
 kāya-indriyasiddhir..aśuddhikṣayāt..tapasaḥ.
 
 nirvartyamānam..eva..tapas+..hinasty..aśuddhi-āvaraṇamalam..tadāvaraṇamalāpagamāt..kāyasiddhir..aṇimādi3.
 
-tathā..+..indriyasiddhir..dūrāt..+..śravaṇadarśanādi3..iti.
+tathā..+..indriyasiddhir..dūrāt..+..śravaṇadarśanādi3..iti. // 2.43-109 //
 
-svādhyāyādiṣṭadevatāsamprayogaḥ.
+svādhyāyādiṣṭadevatāsamprayogaḥ. // 2.44-109 //
 
-devā..ṛṣi1P..siddhāś..ca..svādhyāyaśīlasya..darśanam..gacchanti,..kārya7..cāsya..vartanta..iti.
+devā..ṛṣi1P..siddhāś..ca..svādhyāyaśīlasya..darśanam..gacchanti,..kārya7..cāsya..vartanta..iti. // 2.44-110 //
 
 samādhisiddhir..īśvarapraṇidhānāt.
 
 īśvarārpitasarvabhāvasya..samādhisiddhir..yayā..sarvam..īpsitam..avitatham..jānāti..deśāntara7..dehāntara7..kālāntara7..ca.
 
-tato..+..asya..prajñā..yathābhūtam..prajānātīti.
+tato..+..asya..prajñā..yathābhūtam..prajānātīti. // 2.45-110 //
 
 uktāḥ..saha..siddhibhir..yamaniyamāḥ...āsanādīni..vakṣyāmaḥ...tatra..
 
-sthirasukham..āsanam....
+sthirasukham..āsanam.... // 2.46-110 //
 
-tadyathā..padmāsanam..bhadrāsanam..svastikam..daṇḍāsanam..sa-upāśrayam..paryaṅkam..krauñcaniṣadanam..hastiniṣadanam..uṣṭraniṣadanam..samasaṃsthānam..sthirasukham..yathāsukham..ca..+..iti+..evamādīni.
+tadyathā..padmāsanam..bhadrāsanam..svastikam..daṇḍāsanam..sa-upāśrayam..paryaṅkam..krauñcaniṣadanam..hastiniṣadanam..uṣṭraniṣadanam..samasaṃsthānam..sthirasukham..yathāsukham..ca..+..iti+..evamādīni. // 2.46-111 //
 
 prayatnaśaithilyānantasamāpattibhyām.
 
 bhavatīti..vākyaśeṣaḥ...prayatna-uparamāt..sidhyaty..āsanam..yena..nāṅgamejaya1..bhavati.
 
-ananta7..vā..samāpannam..cittam..āsanam..nirvartayatīti.
+ananta7..vā..samāpannam..cittam..āsanam..nirvartayatīti. // 2.47-111 //
 
 tataḥ+..dvandvānabhighātaḥ.
 
-śīta-uṣṇādibhir..dvandvair..āsanajayāt+..nābhibhūyate.
+śīta-uṣṇādibhir..dvandvair..āsanajayāt+..nābhibhūyate. // 2.48-111 //
 
-tasmin..sati..śvāsapraśvāsayor..gativicchedaḥ..prāṇāyāmaḥ.
+tasmin..sati..śvāsapraśvāsayor..gativicchedaḥ..prāṇāyāmaḥ. // 2.49-111 //
 
-satyāsanajaya7..bāhyasya..vāyu6..ācamanam..śvāsah,..kauṣṭhyasya..vāyu6..nihsāraṇam..praśvāsah,..tayor..gativiccheda..ubhayābhāvaḥ..prāṇāyāmaḥ...
+satyāsanajaya7..bāhyasya..vāyu6..ācamanam..śvāsah,..kauṣṭhyasya..vāyu6..nihsāraṇam..praśvāsah,..tayor..gativiccheda..ubhayābhāvaḥ..prāṇāyāmaḥ... // 2.49-112 //
 
 sa..tu..
 
@@ -1811,9 +1811,9 @@ yatra..śvāsapūrvaka1..gati-abhāvaḥ..sa..ābhyantaraḥ.
 
 tṛtīyaḥ..stambhavṛttir..yatra..+..ubhayābhāvaḥ..sakṛṭ..prayatnād..bhavati.
 
-yathā..tapta7..nyastam..upala7..jalam..sarvataḥ..saṃkocam..āpadyate..tathā..dvayor..yugapad..gati-abhāva..iti.
+yathā..tapta7..nyastam..upala7..jalam..sarvataḥ..saṃkocam..āpadyate..tathā..dvayor..yugapad..gati-abhāva..iti. // 2.50-112 //
 
-trayaḥ..+..api..+..ete..deśa3..paridṛṣṭā..iyānasya..viṣaya1..deśa..iti.
+trayaḥ..+..api..+..ete..deśa3..paridṛṣṭā..iyānasya..viṣaya1..deśa..iti. // 2.50-112-113 //
 
 kāla3..paridṛṣṭāḥ..kṣaṇānām..iyattāvadhāra3..avacchinnā..iti+..arthaḥ.
 
@@ -1821,7 +1821,7 @@ saṃkhyābhiḥ..paridṛṣṭā..etāvadbhiḥ..śvāsapraśvāsaiḥ..pratha
 
 evam..mṛdur..evam..madhya..evam..tīvra..iti..saṃkhyāparidṛṣṭaḥ.
 
-sa..khalv..ayam..evam..abhyasta1..dīrghasūkṣmaḥ...[abhyāsa]
+sa..khalv..ayam..evam..abhyasta1..dīrghasūkṣmaḥ...[abhyāsa] // 2.50-113 //
 
 bāhyābhyantaraviṣayākṣepin1..caturthaḥ...[ākṣepa]
 
@@ -1831,11 +1831,11 @@ tathābhyantaraviṣayaparidṛṣṭa..ākṣiptaḥ...
 
 ubhayathā..dīrghasūkṣmaḥ.
 
-tatpūrvaka1..bhūmijayāt..krama3..ubhayor..gati-abhāvaś..caturthaḥ..prāṇāyāmaḥ.
+tatpūrvaka1..bhūmijayāt..krama3..ubhayor..gati-abhāvaś..caturthaḥ..prāṇāyāmaḥ. // 2.51-113 //
 
-tṛtīyas..tu..viṣayānālocita1..gati-abhāvaḥ..sakṛt+..ārabdha..eva..deśakālasaṃkhyābhiḥ..paridṛṣṭa1..dīrghasūkṣmaḥ.
+tṛtīyas..tu..viṣayānālocita1..gati-abhāvaḥ..sakṛt+..ārabdha..eva..deśakālasaṃkhyābhiḥ..paridṛṣṭa1..dīrghasūkṣmaḥ. // 2.51-113-114 //
 
-caturthas..tu..śvāsapraśvāsayor..viṣayāvadhāraṇāt..krama3..bhūmijayād..ubhayākṣepapūrvaka1..gati-abhāvaś..caturthaḥ..prāṇāyāma..iti+..ayam..viśeṣa..iti.
+caturthas..tu..śvāsapraśvāsayor..viṣayāvadhāraṇāt..krama3..bhūmijayād..ubhayākṣepapūrvaka1..gati-abhāvaś..caturthaḥ..prāṇāyāma..iti+..ayam..viśeṣa..iti. // 2.51-114 //
 
 tataḥ..kṣīyate..prakāśāvaraṇam.
 
@@ -1849,13 +1849,13 @@ tad..asya..prakāśāvaraṇam..karma..saṃsāranibandhanam..prāṇāyāmābhy
 
 tathā..ca..+..uktam..
 
-"tapas+..na..param..prāṇāyāmāt..tato..viśuddhir..malānām..dīptiś..ca..jñānasya"..iti.
+"tapas+..na..param..prāṇāyāmāt..tato..viśuddhir..malānām..dīptiś..ca..jñānasya"..iti. // 2.52-114 //
 
 kiṃca..
 
 dhāraṇāsu..ca..yogyatā..manasaḥ....
 
-prāṇāyāmābhyāsād..eva..."pracchardanavidhāraṇābhyām..vā..prāṇasya"..iti..vacanāt.
+prāṇāyāmābhyāsād..eva..."pracchardanavidhāraṇābhyām..vā..prāṇasya"..iti..vacanāt. // 2.53-115 //
 
 atha..kaḥ..pratyāhāraḥ..
 
@@ -1863,7 +1863,7 @@ svaviṣayāsamprayoga7..cittasvarūpānukāra..iva..+..indriyāṇām..pratyāh
 
 svaviṣayasamprayogābhāva7..cittasvarūpānukāra..iva..+..iti,..cittanirodha7..cittavan..niruddhānīndriyāṇi..na..+..itara-indriyajayavad..upāyāntaram..apekṣante.
 
-yathā..madhukararājam..makṣikā..utpatantam..anūtpatanti..niviśamānam..anuniviśante..tathā..+..indriyāṇi..cittanirodha7..niruddhānīti+..eṣa..pratyāhāraḥ.
+yathā..madhukararājam..makṣikā..utpatantam..anūtpatanti..niviśamānam..anuniviśante..tathā..+..indriyāṇi..cittanirodha7..niruddhānīti+..eṣa..pratyāhāraḥ. // 2.54-115 //
 
 tataḥ..paramā..vaśyatā..+..indriyāṇām.
 
@@ -1873,25 +1873,25 @@ saktir..vyasanam..vyasyaty..enam..śreyasa..iti.
 
 aviruddhā..sukhaduhkhaśūnyam..śabdādijñānam..indriyajaya..iti..kecit.
 
-citta-aikāgṛyād..apratipattir..eva..+..iti..jaigīṣavyaḥ.
+citta-aikāgṛyād..apratipattir..eva..+..iti..jaigīṣavyaḥ. // 2.55-116 //
 
-tataś..ca..paramā..tv..iyam..vaśyatā..yac..cittanirodha7..niruddhānīndriyāṇi..na..+..itara-indriyajayavat..prayatnakṛtam..upāyāntaram..apekṣante..yogina..iti.
+tataś..ca..paramā..tv..iyam..vaśyatā..yac..cittanirodha7..niruddhānīndriyāṇi..na..+..itara-indriyajayavat..prayatnakṛtam..upāyāntaram..apekṣante..yogina..iti. // 2.55-116-117 //
 
 uktāni..pañca..bahiraṅgāni(ṇi):sādhanāni.
 
-dhāraṇā..vaktavyā..
+dhāraṇā..vaktavyā.. // 3.1-118 //
 
-deśabandhaś..cittasya..dhāraṇā..
+deśabandhaś..cittasya..dhāraṇā.. // 3.1-119 //
 
-nābhicakra7..hṛdayapuṇḍarīka7..mūrdhan7..jyotis7..nāsikāgra7..jihvāgra..iti+..evamādiṣu..deśa7P..bāhya7..vā..viṣaya7..cittasya..vṛttimātra3..bandha..iti..dhāraṇā.
+nābhicakra7..hṛdayapuṇḍarīka7..mūrdhan7..jyotis7..nāsikāgra7..jihvāgra..iti+..evamādiṣu..deśa7P..bāhya7..vā..viṣaya7..cittasya..vṛttimātra3..bandha..iti..dhāraṇā. // 3.1-118 //
 
-tatra..pratyaya-ekatānatā..dhyānam.
+tatra..pratyaya-ekatānatā..dhyānam. // 3.2-119 //
 
-..tasmin..deśa7..dhyeyālambanasya..pratyayasya..+..ekatānatā..sadṛśaḥ..pravāhaḥ..pratyayāntara3..aparāmṛṣṭa1..dhyānam.
+..tasmin..deśa7..dhyeyālambanasya..pratyayasya..+..ekatānatā..sadṛśaḥ..pravāhaḥ..pratyayāntara3..aparāmṛṣṭa1..dhyānam. // 3.1-119 //
 
 tad..evārthamātranirbhāsam..svarūpaśūnyam..iva..samādhiḥ.
 
-dhyānam..eva..dhyeyākārānirbhāsam..pratyayātmaka3..svarūpa3..śūnyam..iva..yadā..bhavati..dhyeyasvabhāvāveśāt..tadā..samādhir..ity..ucyate.
+dhyānam..eva..dhyeyākārānirbhāsam..pratyayātmaka3..svarūpa3..śūnyam..iva..yadā..bhavati..dhyeyasvabhāvāveśāt..tadā..samādhir..ity..ucyate. // 3.3-119 //
 
 trayam..ekatra..samyamaḥ.
 
@@ -1899,15 +1899,15 @@ tad..etad..dhāraṇādhyānasamādhitrayam..ekatra..samyamaḥ.
 
 ekaviṣayāṇi..trīṇi..sādhanāni..samyayama..iti+..ucyate.
 
-tad..asya..trayasya..tāntrikī..paribhāṣā..samyama..iti.
+tad..asya..trayasya..tāntrikī..paribhāṣā..samyama..iti. // 3.4-120 //
 
 tat-jayāt..prajñālokaḥ.
 
-tasya..samyamasya..jayāt..samādhiprajñāyā..bhavaty..āloka1..yathā..yathā..samyamaḥ..sthirapada1..bhavati..tathā..tathā..samādhiprajñā..viśāradībhavanti...
+tasya..samyamasya..jayāt..samādhiprajñāyā..bhavaty..āloka1..yathā..yathā..samyamaḥ..sthirapada1..bhavati..tathā..tathā..samādhiprajñā..viśāradībhavanti... // 3.5-120 //
 
 tasya..bhūmiṣu..viniyogaḥ.
 
-tasya..samyamasya..jitabhūmi6..yā..+..anantarā..bhūmis..tatra..viniyogaḥ.
+tasya..samyamasya..jitabhūmi6..yā..+..anantarā..bhūmis..tatra..viniyogaḥ. // 3.6-120 //
 
 na..hi+..ajitādharabhūmir..anantarabhūmim..vilaṅghya..prāntabhūmiṣu..samyamam..labhate.
 
@@ -1921,31 +1921,31 @@ bhūmi6..asyā..iyam..anantarā..bhūmir..ity..atra..yoga..eva..+..upādhyāya�
 
 katham...evam..hi+..uktam..
 
-"yoga3..yoga1..jñātavya1..yoga1..yogāt..pravartate../..yo..+aprapattas..tu..yoga3..sa..yoga7..ramate..ciram"..iti.
+"yoga3..yoga1..jñātavya1..yoga1..yogāt..pravartate../..yo..+aprapattas..tu..yoga3..sa..yoga7..ramate..ciram"..iti. // 3.6-121 //
 
 trayam..antaraṅgam..pūrva-bhyaḥ.
 
-tad..etad..dhāraṇādhyānasamādhitrayam..antaraṅgam..samprajñātasya..samādhi5..pūrva-bhyo..yamādibhyaḥ..pañcabhyaḥ..sādhana-bhya..iti.
+tad..etad..dhāraṇādhyānasamādhitrayam..antaraṅgam..samprajñātasya..samādhi5..pūrva-bhyo..yamādibhyaḥ..pañcabhyaḥ..sādhana-bhya..iti. // 3.7-121 //
 
 tad..api..bahiraṅgam..nirbījasya.
 
-tad..apy..antaraṅgam..sādhanatrayam..nirbījasya..yogasya..bahiraṅgam..bhavati...kasmāt,..tadabhāva7..bhāvād..iti.
+tad..apy..antaraṅgam..sādhanatrayam..nirbījasya..yogasya..bahiraṅgam..bhavati...kasmāt,..tadabhāva7..bhāvād..iti. // 3.8-122 //
 
 atha..nirodhacittakṣaṇa7P..calam..guṇavṛttam..iti..kīdṛśas..tadā..cittapariṇāmaḥ..
 
-vyutthānanirodhasaṃskārayor..abhibhāvaprādurbhāvau..nirodhakṣaṇacittānvaya1..nirodhapariṇāmaḥ....
+vyutthānanirodhasaṃskārayor..abhibhāvaprādurbhāvau..nirodhakṣaṇacittānvaya1..nirodhapariṇāmaḥ.... // 3.9-122 //
 
 vyutthānasaṃskārāś..cittadharmā..na..te..pratyayātmakā..iti..pratyayanirodha7..na..niruddhā..nirodhasaṃskārā..api..cittadharmās..tayor..abhibhavaprādurbhāvau..vyutthānasaṃskārā..hīyante..nirodhasaṃskāra..ādhīyante.
 
 nirodhakṣaṇam..cittam..anveti..[anu-i]..tad..ekasya..cittasya..pratikṣaṇam..idam..saṃskārānyathātvam..nirodhapariṇāmaḥ.
 
-tadā..saṃskāraśeṣam..cittam..iti..nirodhasamādhi7..vyākhyātam.
+tadā..saṃskāraśeṣam..cittam..iti..nirodhasamādhi7..vyākhyātam. // 3.9-123 //
 
 tasya..praśāntavāhitā..saṃskārāt.
 
 nirodhasaṃskārābhyāsapāṭavāpekṣā..praśāntavāhitā..cittasya..bhavati.
 
-tatsaṃskāramāndya7..vyutthānadharmiṇā..saṃskāra3..nirodhadharmasaṃskāra1..abhibhūyata..iti.
+tatsaṃskāramāndya7..vyutthānadharmiṇā..saṃskāra3..nirodhadharmasaṃskāra1..abhibhūyata..iti. // 3.10-123 //
 
 sarvārthatā-ekāgratā6ḍu..kṣaya-udayau..cittasya..samādhipariṇāmaḥ.
 
@@ -1953,23 +1953,23 @@ sarvārthatā..cittadharmaḥ.
 
 ekāgratāpi..cittadharmaḥ.
 
-sarvārthatāyāḥ..kṣayas..tirobhāva..iti+..arthaḥ.
+sarvārthatāyāḥ..kṣayas..tirobhāva..iti+..arthaḥ. // 3.11-123 //
 
-ekāgratāyā..udaya..ābhirbhāva..iti+..arthaḥ...
+ekāgratāyā..udaya..ābhirbhāva..iti+..arthaḥ... // 3.11-123-124 //
 
-tayor..dharmitva3..anugatam..cittam,..tad..idam..cittam..apāya-upajanayoḥ..svātmabhūtayor..dharmayor..anugatam..samādhīyate..sa..cittasya..smādhipariṇāmaḥ.
+tayor..dharmitva3..anugatam..cittam,..tad..idam..cittam..apāya-upajanayoḥ..svātmabhūtayor..dharmayor..anugatam..samādhīyate..sa..cittasya..smādhipariṇāmaḥ. // 3.11-124 //
 
 tataḥ..punaḥ..śānta-uditau..tulyapratyayau..cittasya..+..ekāgratāpariṇāmaḥ.
 
 samāhitacittasya..pūrvapratyayaḥ..śānta..uttaras..tatsadṛśa..uditah,samādhicittam..ubhayor..anugatam..punas..tathā..+..evāsamādhibhreṣād..iti.
 
-sa..khalv..ayam..dharmiṇaś..cittasya..+..ekāgratāpariṇāmaḥ.
+sa..khalv..ayam..dharmiṇaś..cittasya..+..ekāgratāpariṇāmaḥ. // 3.12-124 //
 
 etena..bhūteindriya7P..dharmalakṣaṇāvasthāpariṇāmā..vyākhyātāḥ.
 
-etena..pūrva-uktena..cittapariṇāma3..dharmalakṣaṇāvasthārūpa3..bhūtaendriya7P..dharmapariṇāma1..lakṣaṇapariṇāma1..avasthāpariṇāmaś..ca..+..ukto..veditavyaḥ.
+etena..pūrva-uktena..cittapariṇāma3..dharmalakṣaṇāvasthārūpa3..bhūtaendriya7P..dharmapariṇāma1..lakṣaṇapariṇāma1..avasthāpariṇāmaś..ca..+..ukto..veditavyaḥ. // 3.13-124 //
 
-tatra..vyutthānanirodhayor..abhibhavaprādurbhāvau..dharmiṇi..dharmapariṇāmaḥ.
+tatra..vyutthānanirodhayor..abhibhavaprādurbhāvau..dharmiṇi..dharmapariṇāmaḥ. // 3.13-124-125 //
 
 lakṣaṇapariṇāmaś..ca...nirodhas..trilakṣaṇas..tribhir..adhvan-bhir..yuktaḥ.
 
@@ -1993,7 +1993,7 @@ yatrāsya..svarūpābhivyakti7..satyām..vyāpāraḥ...eṣo..+asya..dvitīya1.
 
 na..cātītānāgatābhyām..lakṣaṇābhyām..viyuktam..iti.
 
-evam..punar..nirodha..evam..punar..vyutthānam..iti.
+evam..punar..nirodha..evam..punar..vyutthānam..iti. // 3.13-125 //
 
 tathāvasthāpariṇāmaḥ...tatra..nirodhakṣaṇa7P..nirodhasaṃskārā..bavalanto..bhavanti..durbalā..vyutthānasaṃskārā..iti.
 
@@ -2009,9 +2009,9 @@ guṇasvābhāvyam..tu..pravṛttikāraṇam..uktam..guṇānām..iti.
 
 etena..bhūtendriya7P..dharmadharmibhedāt..trividhaḥ..pariṇāma1..veditavyaḥ.
 
-paramārthatas..tv..eka..eva..pariṇāmaḥ.
+paramārthatas..tv..eka..eva..pariṇāmaḥ. // 3.13-126 //
 
-dharmisvarūpamātra1..hi..dharma1..dharmivikriyā..+..eva..+..eṣā..dharmadvārā..prapañcyata..iti.
+dharmisvarūpamātra1..hi..dharma1..dharmivikriyā..+..eva..+..eṣā..dharmadvārā..prapañcyata..iti. // 3.13-126-127 //
 
 tatra..dharmasya..dharmiṇi..vartamānasya..+..eva..+..adhvan-sv..atītānāgatavartamāna7P..bhāvānyathātvam..bhavati..na..tu..dravyānyathātvam.
 
@@ -2021,9 +2021,9 @@ apara..āha..--dharmānabhyadhika1..dharmī..pūrvatattvānatikramāt.
 
 pūrvāparāvasthābhedam..anupatitaḥ..kauṭasthya3..eva..parivarteta..[pari-vṛt]..yady..anvayī..syād..iti.
 
-ayam..doṣaḥ...kasmāt...ekāntatānabhyupagamāt.
+ayam..doṣaḥ...kasmāt...ekāntatānabhyupagamāt. // 3.13-127 //
 
-tad..etat..trailokyam..vyakti6..apaiti..nityatvapratiṣedhāt.
+tad..etat..trailokyam..vyakti6..apaiti..nityatvapratiṣedhāt. // 3.13-127-128 //
 
 apetam..api+..asti..vināśapratiṣedhāt.
 
@@ -2035,9 +2035,9 @@ tathānāgata1..anāgatalakṣaṇayukta1..vartamānātītābhyām..lakṣaṇā
 
 tathā..vartamāna1..vartamānalakṣaṇayukta1..atītānāgatābhyām..lakṣaṇābhyām..aviyukta..iti.
 
-yathā..puruṣa..ekasyām..striyām..rakta1..na..śeṣāsu..virakta1..bhavatīti.
+yathā..puruṣa..ekasyām..striyām..rakta1..na..śeṣāsu..virakta1..bhavatīti. // 3.13-128 //
 
-atra..lakṣaṇapariṇāma1..sarvasya..sarvalakṣaṇayogād..adhvasaṃkaraḥ..[adhvan]..prāpnotīti..parair..doṣaś..codyata..iti.
+atra..lakṣaṇapariṇāma1..sarvasya..sarvalakṣaṇayogād..adhvasaṃkaraḥ..[adhvan]..prāpnotīti..parair..doṣaś..codyata..iti. // 3.13-128-129 //
 
 tasya..parihāraḥ..--dharmāṇām..dharmatvam..aprasādhyam.
 
@@ -2051,7 +2051,7 @@ krama3..tu..svavyañjakāñjanasya..bhāva1..bhaved..iti.
 
 uktam..ca..rūpātiśayā..vṛtti-atiśayāś..ca..virudhyante,..sāmānyāni..tv..atiśayaiḥ..saha..pravartante...[pra-vṛt]
 
-tasmād..asaṃkaraḥ...yathā..rāgasya..+..eva..kvacit..samudācāra..iti..na..tadānīm..anyatrābhāvah,..kiṃtu..kevalam..sāmānya3..samanvāgata..iti+..asti..tadā..tatra..tasya..bhāvaḥ...tathā..lakṣaṇasya..+..iti.
+tasmād..asaṃkaraḥ...yathā..rāgasya..+..eva..kvacit..samudācāra..iti..na..tadānīm..anyatrābhāvah,..kiṃtu..kevalam..sāmānya3..samanvāgata..iti+..asti..tadā..tatra..tasya..bhāvaḥ...tathā..lakṣaṇasya..+..iti. // 3.13-129 //
 
 na..dharmī..tri-adhvā..[adhvan]..dharmās..tu..tri-adhvan1P..te..lakṣitā..alakṣitās..tatra..lakṣitās..tām..tām..avasthām..prāpnuvanto..+anyatva3..pratinirdiśyante..+avasthāntarato..na..dravyāntarataḥ.
 
@@ -2061,7 +2061,7 @@ avasthāpariṇāma1..kauṭasthyaprasaṅgadoṣaḥ..kaiścid..uktaḥ.
 
 katham...adhvano..vyāpāra3..vyavahitatvāt.
 
-yadā..dharmaḥ..svavyāpāram..na..karoti..tadānāgata1..yadā..karoti..tadā..vartamāna1..yadā..kṛtvā..nivṛttas..tadātīta..iti+..evam..dharmadharmiṇor..lakṣaṇānām..avasthānām..ca..kauṭasthyam..prāpnotīti..parair..dosa..ucyate.
+yadā..dharmaḥ..svavyāpāram..na..karoti..tadānāgata1..yadā..karoti..tadā..vartamāna1..yadā..kṛtvā..nivṛttas..tadātīta..iti+..evam..dharmadharmiṇor..lakṣaṇānām..avasthānām..ca..kauṭasthyam..prāpnotīti..parair..dosa..ucyate. // 3.13-130 //
 
 nāsau..doṣaḥ...kasmāt...guṇinityatva7..api..guṇānām..vimardavaicitṛyāt.
 
@@ -2071,15 +2071,15 @@ tatra..+..idam..udāharaṇam..mṛddharmī..piṇḍākārād..dharmād..dharm�
 
 ghaṭākāra1..anāgatam..lakṣaṇam..hā-tvā..vartamānalakṣaṇam..pratipadyata..iti..lakṣaṇataḥ..pariṇamate.
 
-ghaṭa1..navapurānatām..pratikṣaṇam..anubhavann..avasthāpariṇāmam..pratipadyata..iti.
+ghaṭa1..navapurānatām..pratikṣaṇam..anubhavann..avasthāpariṇāmam..pratipadyata..iti. // 3.13-131 //
 
-dharmiṇo..+api..dharmāntaram..avasthā..dharmasyāpi..lakṣaṇāntaram..avasthā..+..iti+..eka..eva..dravyapariṇāma1..bheda3..upadarśita..iti.
+dharmiṇo..+api..dharmāntaram..avasthā..dharmasyāpi..lakṣaṇāntaram..avasthā..+..iti+..eka..eva..dravyapariṇāma1..bheda3..upadarśita..iti. // 3.13-131-132 //
 
 evam..padārthāntara7P..api..yojyam..iti.
 
 ta..ete..dharmalakṣaṇāvasthāpariṇāmā..dharmisvarūpam..anatikrāntā..ity..eka..eva..pariṇāmaḥ..sarvān..amūn..viśeṣān..abhiplavate...[abhi-plu]
 
-avasthitasya..dravyasya..pūrvadharmanivṛtti7..dharmāntara-utpattiḥ..pariṇāma..iti.
+avasthitasya..dravyasya..pūrvadharmanivṛtti7..dharmāntara-utpattiḥ..pariṇāma..iti. // 3.13-132 //
 
 tatra..
 
@@ -2091,7 +2091,7 @@ sa..ca..phalaprasavabhedānumita..ekasyānya1..anyaś..ca..paridṛṣṭaḥ.
 
 tatra..vartamānaḥ..svavyāpāram..anubhavan..dharmī..dharmāntara-bhyaḥ..śānta-bhyaś..cāvyapadeśya-bhyaś..ca..bhidyate.
 
-yadā..tu..sāmānya3..samanvāgata1..[samanvā-gam]..bhavati..tadā..dharmisvarūpamātratvāt..ko..+asau..kena..bhidyeta.
+yadā..tu..sāmānya3..samanvāgata1..[samanvā-gam]..bhavati..tadā..dharmisvarūpamātratvāt..ko..+asau..kena..bhidyeta. // 3.14-132 //
 
 tatra..ye..khalu..dharmiṇo..dharmāḥ..śāntā..uditā..avyapadeśyāś..ca..+..iti,..tatra..śāntā..ye..kṛtvā..vyāpārānuparatāḥ..savyāpārā..uditās..te..cānāgatasya..lakṣaṇasya..samanantarā..vartamānasyānantarā..atītāḥ..kimartham..atītasyānantarā..na..bhavanti..vartamānāh,..pūrvapaścimatā..na..+..evam..atītasya.
 
@@ -2099,9 +2099,9 @@ tasmān..nātītasyāsti..samanantaraḥ...tadanāgata..eva..samantara1..bhavati
 
 athāvyapadeśyāḥ..ke...sarvam..sarvātmakam..iti.
 
-yatra..+..uktam..--..jalabhūmi-oḥ..pāriṇāmikam..rasādivaiśvarūpyam..sthāvara-ṣu..dṛṣṭam.
+yatra..+..uktam..--..jalabhūmi-oḥ..pāriṇāmikam..rasādivaiśvarūpyam..sthāvara-ṣu..dṛṣṭam. // 3.14-133 //
 
-tathā..sthāvarāṇām..jaṅgama-ṣu..jaṅgamānām..sthāvara-ṣv..iti+..evam..jāti-anuccheda3..sarvam..sarvātmakam..iti.
+tathā..sthāvarāṇām..jaṅgama-ṣu..jaṅgamānām..sthāvara-ṣv..iti+..evam..jāti-anuccheda3..sarvam..sarvātmakam..iti. // 3.14-133-134 //
 
 deśakālākāranimitāpabandhān..na..khalu..samānakālam..ātmanām..abhivyaktir..iti.
 
@@ -2113,9 +2113,9 @@ kasmāt,..anya3..vijñāna3..kṛtasya..karman6..anyat..katham..bhoktṛtva3..ad
 
 tatsmṛti-abhāvaś..ca..nānyadṛṣṭasya..smaraṇam..anyasyāstīti.
 
-vastupratyabhijñānāc..ca..sthita1..anvayī..dharmī..yo..dharmānyathātvam..abhyupagataḥ..pratyabhijñāyate...tasmān..na..+..idam..dharmamātram..niranvayam..iti.
+vastupratyabhijñānāc..ca..sthita1..anvayī..dharmī..yo..dharmānyathātvam..abhyupagataḥ..pratyabhijñāyate...tasmān..na..+..idam..dharmamātram..niranvayam..iti. // 3.14-134 //
 
-kramānyatvam..pariṇāmānyatva7..hetuḥ.
+kramānyatvam..pariṇāmānyatva7..hetuḥ. // 3.15-134 //
 
 ekasya..dharmiṇa..eka..eva..pariṇāma..iti..prasakta7..kramānyatvam..pariṇāmānyatva7..hetur..bhavatīti.
 
@@ -2147,9 +2147,9 @@ tatra..pratyayātmakāḥ..paridṛṣṭā..vastumātrātmakā..aparidṛṣṭ
 
 te..ca..saptaiva..bhavanty..anumāna3..prāpitavastumātrasadbhāvāḥ.
 
-"nirodhadharmasaṃskārāḥ..pariṇāma1..atha..jīvanam../..ceṣṭā..śaktiś..ca..cittasya..dharmā..dharśanavarjitāh"..iti.
+"nirodhadharmasaṃskārāḥ..pariṇāma1..atha..jīvanam../..ceṣṭā..śaktiś..ca..cittasya..dharmā..dharśanavarjitāh"..iti. // 3.15-135 //
 
-ato..yogina..upāttasarvasādhanasya..bubhutsitārthapratipatti4..samyamasya..viṣaya..upakṣipyate..--...
+ato..yogina..upāttasarvasādhanasya..bubhutsitārthapratipatti4..samyamasya..viṣaya..upakṣipyate..--... // 3.16-136 //
 
 pariṇāmatrayasamyamād..atītānāgatajñānam.
 
@@ -2157,27 +2157,27 @@ dharmalakṣaṇāvasthāpariṇāma-ṣu..samyamād..yoginām..bhavaty..atītā
 
 dhāraṇādhyānasamādhitrayam..ekatra..samyama..uktaḥ.
 
-tena..pariṇāmatrayam..sākṣātkriyamāṇam..atītānāgatajñānam..teṣu..sampādayati...
+tena..pariṇāmatrayam..sākṣātkriyamāṇam..atītānāgatajñānam..teṣu..sampādayati... // 3.16-137 //
 
 śabdārthapratyayānām..itaretarādhyāsāt..saṃkaras..tatpravibhāgasamyamāt..sarvabhūtarutajñānam.
 
-tatra..vāc-varṇa7P..evārthavatī...
+tatra..vāc-varṇa7P..evārthavatī... // 3.17-137 //
 
-śrotram..ca..dhvanipariṇāmamātraviṣayam.
+śrotram..ca..dhvanipariṇāmamātraviṣayam. // 3.17-137-138 //
 
 padam..punar..nādānusaṃhārabuddhinirgrāhyam..iti.
 
-varṇā..ekasamayāsambhavitvāt..parasparaniranugrahātmānas..te..padam..asaṃspṛśyānupasthāpyāvirbhūtās..tirobhūtāś..ca..+..iti..pratyekam..apadasvarūpā..ucyante.
+varṇā..ekasamayāsambhavitvāt..parasparaniranugrahātmānas..te..padam..asaṃspṛśyānupasthāpyāvirbhūtās..tirobhūtāś..ca..+..iti..pratyekam..apadasvarūpā..ucyante. // 3.17-138 //
 
-varṇaḥ..punar..ekaikaḥ..padātmā..sarvābhidhānaśaktipracitaḥ..sahakārivarṇāntarapratiyogitvād..vaiśvarūpyam..ivāpannaḥ..pūrvaś..ca..+..uttara3..+..uttaraś..ca..pūrva3..viśeṣa7..avasthāpita..ity..evam..bahu1P..varṇāḥ..kramānurodhino..+arthasaṃketa3..avacchinnā..iyanta..ete..sarvābhidhānaśaktiparivṛtā..gakāraukāravisarjanīyāḥ..sāsnādimantam..artham..dyotayantīti...
+varṇaḥ..punar..ekaikaḥ..padātmā..sarvābhidhānaśaktipracitaḥ..sahakārivarṇāntarapratiyogitvād..vaiśvarūpyam..ivāpannaḥ..pūrvaś..ca..+..uttara3..+..uttaraś..ca..pūrva3..viśeṣa7..avasthāpita..ity..evam..bahu1P..varṇāḥ..kramānurodhino..+arthasaṃketa3..avacchinnā..iyanta..ete..sarvābhidhānaśaktiparivṛtā..gakāraukāravisarjanīyāḥ..sāsnādimantam..artham..dyotayantīti... // 3.17-138-139 //
 
-tad..eteṣām..arthasaṃketa3..avacchinnānām..upasaṃhṛtadhvanikramāṇām..ya..eka1..buddhinirbhāsas..tatpadam..vācakam..vācyasya..saṃketyate.
+tad..eteṣām..arthasaṃketa3..avacchinnānām..upasaṃhṛtadhvanikramāṇām..ya..eka1..buddhinirbhāsas..tatpadam..vācakam..vācyasya..saṃketyate. // 3.17-140 //
 
-tad..ekam..padam..ekabuddhiviṣaya..ekaprayatnākṣiptam..abhāgam..akramam..avarṇam..bauddham..antyavarṇapratyayavyāpāra-upasthāpitam..paratra..pratipipādayiṣā3..varṇair..evābhidhīyamānaiḥ..śrūyamāṇaiś..ca..śrotṛbhir..anādivāc+..vyavahāravāsanānuviddhā3..lokabuddhi3..siddhavatsampratipatti3..pratīyate.
+tad..ekam..padam..ekabuddhiviṣaya..ekaprayatnākṣiptam..abhāgam..akramam..avarṇam..bauddham..antyavarṇapratyayavyāpāra-upasthāpitam..paratra..pratipipādayiṣā3..varṇair..evābhidhīyamānaiḥ..śrūyamāṇaiś..ca..śrotṛbhir..anādivāc+..vyavahāravāsanānuviddhā3..lokabuddhi3..siddhavatsampratipatti3..pratīyate. // 3.17-140-141 //
 
-tasya..saṃketabuddhitaḥ..pravibhāga..etāvatām..evaṃjātīyaka1..anusaṃhāra..ekasyārthasya..vācaka..iti.
+tasya..saṃketabuddhitaḥ..pravibhāga..etāvatām..evaṃjātīyaka1..anusaṃhāra..ekasyārthasya..vācaka..iti. // 3.17-141 //
 
-saṃketas..tu..padapadārthayor..itaretarādhyāsarūpaḥ..smṛti-ātmaka1..yo..+ayam..śabdaḥ..so..+ayam..artha1..yo..+ayam..arthaḥ..so..+ayam..śabda..iti.
+saṃketas..tu..padapadārthayor..itaretarādhyāsarūpaḥ..smṛti-ātmaka1..yo..+ayam..śabdaḥ..so..+ayam..artha1..yo..+ayam..arthaḥ..so..+ayam..śabda..iti. // 3.17-141-142 //
 
 evam..itaretarādhyāsarūpaḥ..saṃketa1..bhavatīti.
 
@@ -2189,9 +2189,9 @@ sarvapada7P..cāsti..vākyaśaktivṛkṣa..ity..ukta7..astīti..gamyate.
 
 na..sattām..padārtha1..vyabhicaratīti.
 
-tathā..na..hy..asādhanā..kriyāstīti.
+tathā..na..hy..asādhanā..kriyāstīti. // 3.17-142 //
 
-tathā..ca..pacatīti+..ukta7..sarvakārakāṇām..ākṣepa1..niyamārtha1..anuvādaḥ..kartṛkaraṇakarmaṇām..caitrāgnitaṇḍulānām..iti.
+tathā..ca..pacatīti+..ukta7..sarvakārakāṇām..ākṣepa1..niyamārtha1..anuvādaḥ..kartṛkaraṇakarmaṇām..caitrāgnitaṇḍulānām..iti. // 3.17-142-143 //
 
 dṛṣṭam..ca..vākyārtha7..padaracanam..śrotriyaś..+śabda1..adhīte,..jīvati..prāṇān..dhārayati...
 
@@ -2199,11 +2199,11 @@ tatra..vākya7..padārthābhivyaktis..tataḥ..padam..pravibhajya..vyākaraṇī
 
 anyathā..bhavaty..aśva1..ajāpaya..ity..evamādiṣu..nāmākhyātasārūpyād..anirjñātam..katham..kriyāyām..kāraka7..vā..vyākriyeta..+..iti.
 
-teṣām..śabdārthapratyayānām..pravibhāgaḥ.
+teṣām..śabdārthapratyayānām..pravibhāgaḥ. // 3.17-143 //
 
-tadyathā..śvetate..prāsāda..iti..kriyārthah,..śvetaḥ..prāsāda..iti..kārakārthaḥ..śabdah,..kriyākarakātmā..tadarthaḥ..pratyayaś..ca.
+tadyathā..śvetate..prāsāda..iti..kriyārthah,..śvetaḥ..prāsāda..iti..kārakārthaḥ..śabdah,..kriyākarakātmā..tadarthaḥ..pratyayaś..ca. // 3.17-143-144 //
 
-kasmāt...so..+ayam..ity..abhisambandhād..ekākāra..eva..pratyayaḥ..saṃketa..iti.
+kasmāt...so..+ayam..ity..abhisambandhād..ekākāra..eva..pratyayaḥ..saṃketa..iti. // 4.17-144 //
 
 yas..tu..śveta1..arthaḥ..sa..śabdapratyayayor..ālambanībhūtaḥ...[ālambana]
 
@@ -2211,15 +2211,15 @@ sa..hi..svābhir..avasthābhir..vikriyamāṇa1..na..śabdasahagata1..na..buddhi
 
 evam..śabda..evam..pratyaya1..na..+..itaretarasahagata..ity..anyathā..śabda1..anyathā..+artha1..anyathā..pratyaya..iti..vibhāgaḥ.
 
-evam..tatpravibhāgasamyamād..yoginaḥ..sarvabhūtarutajñānam..sampadyata..iti.
+evam..tatpravibhāgasamyamād..yoginaḥ..sarvabhūtarutajñānam..sampadyata..iti. // 3.17-144 //
 
 saṃskārasākṣātkaraṇāt..pūrvajātijñānam.
 
 dvaya1ḍu..khalu+..amī..saṃskārāḥ..smṛtikleśahetu1P..vānasārūpā..vipākahetu1P..dharmādharmarūpāḥ.
 
-te..pūrvabhavābhisaṃskṛtāḥ..pariṇāmaceṣṭānirodhaśaktijīvanadharmavad..aparidṛṣṭāś..cittadharmāḥ.
+te..pūrvabhavābhisaṃskṛtāḥ..pariṇāmaceṣṭānirodhaśaktijīvanadharmavad..aparidṛṣṭāś..cittadharmāḥ. // 3.18-144 //
 
-teṣu..samyamaḥ..saṃskārasākṣātkriyāyai..samarthaḥ.
+teṣu..samyamaḥ..saṃskārasākṣātkriyāyai..samarthaḥ. // 3.18-144-145 //
 
 na..ca..deśakālanimittanubhavair..vinā..teṣām..asti..sākṣātkaraṇam.
 
@@ -2249,25 +2249,25 @@ kaivalyasukhāpekṣā3..duhkham..eva.
 
 buddhisattvasyāyam..dharmas..triguṇas..triguṇaś..ca..pratyaya1..heyapakṣe..nyasta..iti..duhsvarūpas..tṛṣṇātantuḥ.
 
-tṛṣṇāduhkhasaṃtāpāpagamāt..tu..prasannam..abādham..sarvānukūlam..sukham..idam..uktam..iti.
+tṛṣṇāduhkhasaṃtāpāpagamāt..tu..prasannam..abādham..sarvānukūlam..sukham..idam..uktam..iti. // 3.18-145 //
 
 pratyayasya..paracittajñānam.
 
-pratyaya7..samyamāt..pratyayasya..sākṣātkaraṇāt..tataH..paracittajñānam.
+pratyaya7..samyamāt..pratyayasya..sākṣātkaraṇāt..tataH..paracittajñānam. // 3.19-146 //
 
-na..ca..tatsālambanam..tasyāviṣayībhūtatvāt.
+na..ca..tatsālambanam..tasyāviṣayībhūtatvāt. // 3.20-146 //
 
 raktam..pratyayam..jānāti+..amuṣminn..ālambana7..raktam..iti..na..jānāti...[jñā]
 
-parapratyayasya..yad..ālambanam..tad..yogicitta3..nālambanīkṛtam..parapratyayamātram..tu..yogicittasyālambanībhūtam..iti...[ālambana]
+parapratyayasya..yad..ālambanam..tad..yogicitta3..nālambanīkṛtam..parapratyayamātram..tu..yogicittasyālambanībhūtam..iti...[ālambana] // 3.19-146 //
 
-kāyarūpasamyamāt..tadgrāhyaśaktistambha7..cakṣus-prakāśāsamprayoga7..antardhānam.
+kāyarūpasamyamāt..tadgrāhyaśaktistambha7..cakṣus-prakāśāsamprayoga7..antardhānam. // 3.21-146 //
 
 kāyasya..rūpa7..samyamād..rūpasya..yā..grāhyā..śaktis..tām..pratiṣṭabhnāti...[prat-stambh]
 
 grāhyaśaktistambha7..sati..cakṣuṣprakāśāsamprayoga7..antardhānam..utpadyate..yoginaḥ.
 
-etena..śabdādi-antardhānam..uktam..veditavyam.
+etena..śabdādi-antardhānam..uktam..veditavyam. // 3.19-146 //
 
 sa-upakramam..nirupakramam..ca..karma..tatsamyamād..aparāntajñānam..ariṣṭa-bhyo..vā.
 
@@ -2293,9 +2293,9 @@ tathā..+..ādhibautikam..yamapuruṣān..paśyati,..pitṝn..atītān..akasmāt
 
 tathā..+..ādhidaivikam..svargam..akasmāt..siddhān..vā..paśyati.
 
-viparītam..vā..sarvam..iti...anena..vā..jānāty..aparāntam..upasthitam..iti.
+viparītam..vā..sarvam..iti...anena..vā..jānāty..aparāntam..upasthitam..iti. // 3.22-147 //
 
-maitrī-ādiṣu..balāni.
+maitrī-ādiṣu..balāni. // 3.23-147 //
 
 maitrī..karuṇā..muditā..+..iti..tisro..bhāvanās..tatra..bhūta7P..sukhita7P..maitrīm..bhāvayitvā..maitrībalam..labhate.
 
@@ -2307,17 +2307,17 @@ bhāvanātaḥ..samādhir..yaḥ..sa..samyamas..tato..balāny..avandhyavīryā�
 
 pāpaśīla7P..upekṣā..na..tu..bhāvanā.
 
-tataś..ca..tasyām..nāsti..samādhir..ity..ato..na..balam..upekṣātas..tatra..samyamābhāvād..iti.
+tataś..ca..tasyām..nāsti..samādhir..ity..ato..na..balam..upekṣātas..tatra..samyamābhāvād..iti. // 3.23-148 //
 
 bala7P..hastibalādīni.
 
 hastibala7..samyamād..dhastibala1..bhavati.
 
-vāyubala7..samyamād..vāyubala1..bhavatīty..evamādi.
+vāyubala7..samyamād..vāyubala1..bhavatīty..evamādi. // 3.24-148 //
 
 pravṛtti-ālokanyāsāt..sūkṣmavyavahitaviprakṛṣṭajñānam.
 
-jyotis-matī..pravṛttir..uktā..manasas..tasyā..ya..ālokas..tam..yogī..sūkṣma7..vā..vyavahita7..vā..viprakṛṣṭa7..vā..+..artha7..vyasya..tam..artham..adhigacchati...[adhi-gam]
+jyotis-matī..pravṛttir..uktā..manasas..tasyā..ya..ālokas..tam..yogī..sūkṣma7..vā..vyavahita7..vā..viprakṛṣṭa7..vā..+..artha7..vyasya..tam..artham..adhigacchati...[adhi-gam] // 3.25-148 //
 
 bhuvanajñānam..sūrya7..samyamāt.
 
@@ -2343,7 +2343,7 @@ yatra..svakarma-upārjitaduhkhavedanāḥ..prāṇinaḥ..kaṣṭam..āyus+..d�
 
 tato..mahātalarasātalātalasutalavitalatalātalapātālākhyāni..sapta..pātālāni.
 
-bhūmir..iyam..aṣṭamī..saptadvīpā..vasumatī,..yasyāḥ..sumerur..madhya7..parvatarājaḥ..kāñcanaḥ.
+bhūmir..iyam..aṣṭamī..saptadvīpā..vasumatī,..yasyāḥ..sumerur..madhya7..parvatarājaḥ..kāñcanaḥ. // 3.26-149 //
 
 tasya..rājatavaidūryasphaṭikahemamaṇimayāni..śṛṅgāṇi.
 
@@ -2359,7 +2359,7 @@ tadantara7P..trīṇi..varṣāṇi..nava..nava..yojanasāhasrāṇi..ramaṇaka
 
 niṣedhahemakūṭahimaśailā..dakṣiṇato..dvisāhasrāyāmāḥ.
 
-tadantara7P..trīṇi..varṣāṇi..nava..nava..yojanasāhasrāṇi..harivarṣam..kimpuruṣam..bhāratam..iti.
+tadantara7P..trīṇi..varṣāṇi..nava..nava..yojanasāhasrāṇi..harivarṣam..kimpuruṣam..bhāratam..iti. // 3.26-146 //
 
 sumeru6..prācīnā..bhadrāśvamālyavatsīmānaḥ..pratīcīnāḥ..ketumālā..gandhamādanasīmānaḥ.
 
@@ -2383,7 +2383,7 @@ sumerus..tridaśānām..udyānabhūmiḥ...tatra..miśravanam..nandanam..caitrar
 
 sudharmā..devasabhā...sudarśanam..puram...vaijayantaḥ..prāsādaḥ.
 
-grahanakṣatratārakās..tu..dhruva7..nibaddhā..vāyuvikṣepaniyama3..upalakṣitapracārāḥ..sumeru6..uparyupari..samniviṣṭā..dyu7..viparivartante.
+grahanakṣatratārakās..tu..dhruva7..nibaddhā..vāyuvikṣepaniyama3..upalakṣitapracārāḥ..sumeru6..uparyupari..samniviṣṭā..dyu7..viparivartante. // 3.26-147 //
 
 māhendranivāsinaḥ..ṣaḍdevanikāyāḥ..--..tridaśā..agniṣvāttā..yāmyās..tuṣitā..aparinirmitavaśavartinaḥ..parinirmitavaśavartinaś..ca..+..iti.
 
@@ -2397,9 +2397,9 @@ prathama7..brahmaṇo..janaloka7..caturvidha1..devanikāya1..brahmapurohitā..br
 
 te..bhūtendriyavaśino..dviguṇadviguṇa-uttarāyus6.
 
-dvitīya7..tajpasi..loka7..trividha1..devanikāyaḥ..--..ābhāsvarā..mahābhāsvarāḥ..satyamahābhāsvarā..iti.
+dvitīya7..tajpasi..loka7..trividha1..devanikāyaḥ..--..ābhāsvarā..mahābhāsvarāḥ..satyamahābhāsvarā..iti. // 3.26-148 //
 
-te..bhūtendriyaprakṛtivaśino..dviguṇadviguṇa-uttarāyus6..dhyānāhārā..ūrdhvaretasa..ūrdhvam..apratihatajñānā..adharabhūmi7P..anāvṛtajñānaviṣayāḥ.
+te..bhūtendriyaprakṛtivaśino..dviguṇadviguṇa-uttarāyus6..dhyānāhārā..ūrdhvaretasa..ūrdhvam..apratihatajñānā..adharabhūmi7P..anāvṛtajñānaviṣayāḥ. // 3.26-147-148 //
 
 tṛtīya7..brahmaṇaH..satyaloka7..catvāra1..devanikāyā..akṛtabhavananyāsāḥ..svapratiṣṭhā..uparyuparisthitāḥ..pradhānavaśino..yāvat..sargāyus6.
 
@@ -2411,45 +2411,45 @@ ta..ete..sapta..lokāḥ..sarva..eva..brahmalokāḥ.
 
 videhaprakṛtilayās..tu..mokṣapadam..vartanta..iti..na..lokamadhya7..nyastā..iti.
 
-etad..yoginā..sākṣātkaraṇīyam..sūryadvāra7..samayam..kṛtvā,..tato..+..anyatrāpi..evam..tāvad..abhyased..yāvad..idam..sarvam..dṛṣṭam..iti.....
+etad..yoginā..sākṣātkaraṇīyam..sūryadvāra7..samayam..kṛtvā,..tato..+..anyatrāpi..evam..tāvad..abhyased..yāvad..idam..sarvam..dṛṣṭam..iti..... // 3.26-152 //
 
 candra7..tārāvyūhajñānam.
 
-candra7..samyamam..kṛtvā..tārāṇām..vyūham..vijānīyāt...[vi-jñā]
+candra7..samyamam..kṛtvā..tārāṇām..vyūham..vijānīyāt...[vi-jñā] // 3.27-153 //
 
 dhruva7..tadgatijñānam.
 
-tato..dhruva7..samyamam..kṛtvā..tārāṇām..gatim..vijānīyāt...ūrdhvavimāna7P..kṛtasamyamas..tāni..vijānīyāt.
+tato..dhruva7..samyamam..kṛtvā..tārāṇām..gatim..vijānīyāt...ūrdhvavimāna7P..kṛtasamyamas..tāni..vijānīyāt. // 3.28-153 //
 
 nābhicakra7..kāyavyūhajñānam.
 
 nābhicakra7..samyamam..kṛtvā..kāyavyūham..vijānīyāt...vātapittaśleṣmāṇas..trayaḥ+..doṣāḥ.
 
-dhātu1P..sapta..tvac-lohitamāṃsasnāyu-asthimajjāśukrāṇi...pūrvam..pūrvam..eṣām..bāhyam..ity..eṣa..vinyāsaḥ.
+dhātu1P..sapta..tvac-lohitamāṃsasnāyu-asthimajjāśukrāṇi...pūrvam..pūrvam..eṣām..bāhyam..ity..eṣa..vinyāsaḥ. // 3.29-153 //
 
-kaṇṭhakūpa7..kṣutpipāsanivṛttiḥ.
+kaṇṭhakūpa7..kṣutpipāsanivṛttiḥ. // 3.30-153 //
 
-jihvāyā..adhastāt..tantus..tantu6..adhastāt..kaṇṭhas..tato..+adhastāt..kūpas..tatra..samyamāt..kṣutpipāsa1ḍu..na..bādhete.
+jihvāyā..adhastāt..tantus..tantu6..adhastāt..kaṇṭhas..tato..+adhastāt..kūpas..tatra..samyamāt..kṣutpipāsa1ḍu..na..bādhete. // 3.29-153 //
 
 kūrmanāḍī7..sthairyam.
 
-kūpād..adha..urasi..kūrmākārā..nāḍī,..tasyām..kṛtasamyamaḥ..sthirapadam..labhate...yathā..sarpa1..godhā..vā..+..iti.
+kūpād..adha..urasi..kūrmākārā..nāḍī,..tasyām..kṛtasamyamaḥ..sthirapadam..labhate...yathā..sarpa1..godhā..vā..+..iti. // 3.31-153 //
 
 mūrdhan-jyotis7..siddhadarśanam.
 
-śiras-kakpāla7..antaśchidram..prabhāsvaram..jyotis..tatra..samyamam..kṛtvā..siddhānām..dyāvāpṛthivī6ḍu..antarālacāriṇām..darśanam.
+śiras-kakpāla7..antaśchidram..prabhāsvaram..jyotis..tatra..samyamam..kṛtvā..siddhānām..dyāvāpṛthivī6ḍu..antarālacāriṇām..darśanam. // 3.32-153 //
 
 prātibhād..vā..sarvam.
 
-prātibham..nāma..tārakam..tadvivekajasya..jñānasya..pūrvarūpam...yathā..+..udaya7..prabhā..bhāskarasya...tena..vā..sarvam..eva..jānāti..yogin1..prātibhasya..jñānasya..+..utpatti7..iti.
+prātibham..nāma..tārakam..tadvivekajasya..jñānasya..pūrvarūpam...yathā..+..udaya7..prabhā..bhāskarasya...tena..vā..sarvam..eva..jānāti..yogin1..prātibhasya..jñānasya..+..utpatti7..iti. // 3.33-154 //
 
 hṛdaya7..cittasaṃvit.
 
-yad..idam..asmin..brahmapura7..daharam..puṇḍarīkkam..veśma..tatra..vijñānam..tasmin..samyamāc..cittasaṃvit.
+yad..idam..asmin..brahmapura7..daharam..puṇḍarīkkam..veśma..tatra..vijñānam..tasmin..samyamāc..cittasaṃvit. // 3.34-154 //
 
-sattvapuruṣa6ḍu..atyantāsaṃkīrṇayoH..pratyayāviśeṣo..bhogaḥ..parārthāt..svārthasamyamāt..puruṣajñānam.
+sattvapuruṣa6ḍu..atyantāsaṃkīrṇayoH..pratyayāviśeṣo..bhogaḥ..parārthāt..svārthasamyamāt..puruṣajñānam. // 3.35-154 //
 
-buddhisātvam..prakhyāśīlam..samānasattva-upanibandhana7..rajastamasī..vaśīkṛtya..sattvapuruṣānyatāpratyaya3..pariṇatam.
+buddhisātvam..prakhyāśīlam..samānasattva-upanibandhana7..rajastamasī..vaśīkṛtya..sattvapuruṣānyatāpratyaya3..pariṇatam. // 3.35-154-155 //
 
 tasmāc..ca..sattvāt..pariṇāmin6..atyantavidharmā..viśuddha1..anyaś..citimātrarūpaḥ..puruṣaḥ.
 
@@ -2457,7 +2457,7 @@ tayor..atyantāsaṃkīrṇayoḥ..pratyayāviśeṣa1..bhogaḥ..puruṣasya..d
 
 yas..tu..tasmād..viśiṣṭaś..citimātrarūpa1..anyaḥ..pauruṣeyaḥ..pratyayas..tatra..samyamāt..puruṣaviṣayā..prajñā..jāyate..(BAU..2.4.14)
 
-na..ca..puruṣapratyaya3..buddhisattvātmanā..puruṣa1..dṛśyate...puruṣa..eva..tam..pratyayam..svātmāvalambanam..paśyati...tathā..hy..uktam..--.."vijñātṛ2..are..kena..vijānīyāt".:iti.
+na..ca..puruṣapratyaya3..buddhisattvātmanā..puruṣa1..dṛśyate...puruṣa..eva..tam..pratyayam..svātmāvalambanam..paśyati...tathā..hy..uktam..--.."vijñātṛ2..are..kena..vijānīyāt".:iti. // 3.35-155 //
 
 tataḥ..prātibhaśrāvaṇavedanādarśāsvādavārtā..jāyante.
 
@@ -2465,13 +2465,13 @@ prātibhāt..sūkṣmavyavahitaviprakṛṣṭātītānāgatajñānam.
 
 śrāvaṇād..divyaśabdaśravaṇam...vedanād..divyasparśādhigamaḥ.
 
-ādarśād..divyarūpasaṃvit...āsvādād..divyarasasaṃvit...vārtāto..divyagandhavijñānam..ity..etāni..nityam..jāyante.
+ādarśād..divyarūpasaṃvit...āsvādād..divyarasasaṃvit...vārtāto..divyagandhavijñānam..ity..etāni..nityam..jāyante. // 3.36-156 //
 
 te..samādhi7..upasargā..vyutthāna7..siddhi1P.
 
-te..prātibhādayaḥ..samāhitacittasya..+..utpadyamānā..upasargās..taddarśanapratyanīkatvāt...vyutthitacittasya..+..utpadyamānāḥ..siddhi1P.
+te..prātibhādayaḥ..samāhitacittasya..+..utpadyamānā..upasargās..taddarśanapratyanīkatvāt...vyutthitacittasya..+..utpadyamānāḥ..siddhi1P. // 3.37-156 //
 
-bandhakāraṇaśaithilyāt..pracārasaṃvedanāc..ca..cittasya..paraśarīrāveśaḥ.
+bandhakāraṇaśaithilyāt..pracārasaṃvedanāc..ca..cittasya..paraśarīrāveśaḥ. // 3.38-156 //
 
 lokībhūtasya..manaso..+apratiṣṭhasya..śarīra7..karmāśayavaśād..bandhaḥ..pratiṣṭhā..+..ity..arthaḥ...tasya..karmaṇo..bandhakāraṇasya..śaithilyam..samādhibalād..bhavati.
 
@@ -2479,37 +2479,37 @@ pracārasaṃvedanam..ca..cittasya..samādhijam..eva...karmabandhakṣayāt..sva
 
 nikṣiptam..cittam..ca..+..indriyāṇy..anupatanti.
 
-yathā..madhukararājan2..makṣikā..utpatantam..anūtpatanti..niviśamānam..anuniviśante..tathā..+..indriyāṇi..paraśarīrāveśa7..cittam..anuvidhīyanta..iti...
+yathā..madhukararājan2..makṣikā..utpatantam..anūtpatanti..niviśamānam..anuniviśante..tathā..+..indriyāṇi..paraśarīrāveśa7..cittam..anuvidhīyanta..iti... // 3.38-157 //
 
 uddānajayāj..jalapaṅkakaṇṭakādiṣv..asaṅga..utkrāntiś..ca.
 
 samasta-indriyavṛttiḥ..prāṇādilakṣaṇā..jīvanam,..tasya..kriyā..pañcatayī..prāṇo..mukhanāsikāgatir..āhṛdayavṛttiḥ.
 
-samam..nayanāt..samānaś..cānābhivṛttiḥ.
+samam..nayanāt..samānaś..cānābhivṛttiḥ. // 3.39-157 //
 
-apanayanād..apāna..āpādatalavṛttiḥ...unnayanād..udāna..āśiras-vṛttiḥ...vyāpin1..vyāna..iti.
+apanayanād..apāna..āpādatalavṛttiḥ...unnayanād..udāna..āśiras-vṛttiḥ...vyāpin1..vyāna..iti. // 3.39-157-158 //
 
-eṣām..pradhānam..prāṇaḥ...udānajayāj..jalapaṅkakaṇṭakādiṣv..asaṅga..utkrāntiś..ca..prāyaṇakāle..bhavati...tām..vaśitvena..pratipadyate.
+eṣām..pradhānam..prāṇaḥ...udānajayāj..jalapaṅkakaṇṭakādiṣv..asaṅga..utkrāntiś..ca..prāyaṇakāle..bhavati...tām..vaśitvena..pratipadyate. // 3.39-158 //
 
 samānajayāj..javalanam.
 
-jitasamānas..tejasa..upadhmānam..kṛtvā..jvalayati.
+jitasamānas..tejasa..upadhmānam..kṛtvā..jvalayati. // 3.40-158 //
 
-śrotrākāśayoḥ..sambandhasamyamād..divyam..śrotram.
+śrotrākāśayoḥ..sambandhasamyamād..divyam..śrotram. // 3.41-158 //
 
-sarvaśrotrāṇām..ākāśam..pratiṣṭhā..sarvaśabdānām..ca...yathā..+..uktam..--..tulyadeśaśravaṇānām..ekakdeśaśrutitvam..sarveṣām..bhavatīti...tac..caitad..ākāśasya..liṅgam.
+sarvaśrotrāṇām..ākāśam..pratiṣṭhā..sarvaśabdānām..ca...yathā..+..uktam..--..tulyadeśaśravaṇānām..ekakdeśaśrutitvam..sarveṣām..bhavatīti...tac..caitad..ākāśasya..liṅgam. // 3.41-158-159 //
 
 anāvaraṇam..ca..+..uktam...tathāmūrtasyānāvaraṇadarśanād..vibhutvam..api..prakhyātam..ākāśasya.
 
-śabdagrahaṇānumitam..śrotram...[anu-mā]
+śabdagrahaṇānumitam..śrotram...[anu-mā] // 3.41-159 //
 
-badhirābadhirayor..ekaḥ..śabdam..gṛhṇāty..aparo..na..gṛhṇātīti...tasmāc..+śrotram..eva..śabdaviṣayam...śrotrākāśayoḥ..sambandha7..kṛtasamyamasya..yogino..divyam..śrotram..pravartate.
+badhirābadhirayor..ekaḥ..śabdam..gṛhṇāty..aparo..na..gṛhṇātīti...tasmāc..+śrotram..eva..śabdaviṣayam...śrotrākāśayoḥ..sambandha7..kṛtasamyamasya..yogino..divyam..śrotram..pravartate. // 3.41.159 //
 
 kāyākāśayoḥ..sambandhasamyamāl..labhutūlasamāpatti5..cākāśagamanam.
 
 yatra..kāyas..tatrākaśam..tasyāvakāśadānāt..kāyasya..tena..sambandhaḥ..prāptis..tatra..kṛtasamyama1..jitvā..tatsambandham..laghuṣu..vā..tūlādiṣv..ā..paramāṇubhyaḥ..samāpattim..labdhvā..jitasambandha1..laghur..bhavati.
 
-laghutvāc..ca..jale..pādābhyām..viharati...tatas..sūrṇanābhitantumātra7..vihṛtya..raśmiṣu..viharati...tato..yatheṣṭam..ākāśagatir..asya..bhavatīti.
+laghutvāc..ca..jale..pādābhyām..viharati...tatas..sūrṇanābhitantumātra7..vihṛtya..raśmiṣu..viharati...tato..yatheṣṭam..ākāśagatir..asya..bhavatīti. // 3.42-160 //
 
 bahirakalpitā..vṛttir..mahāvidehā..tataḥ..prakāśāvaraṇakṣayaḥ.
 
@@ -2517,17 +2517,17 @@ bahirakalpitā..vṛttir..mahāvidehā..tataḥ..prakāśāvaraṇakṣayaḥ.
 
 yā..tu..śarīranirapekṣā..bahirbhūtasyaiva..manaso..bahirvṛttiḥ..sā..khalv..akalpitā...tatra..kalpitayā..sādhayanty..akalpitām..mahāvidehām..iti.
 
-yayā..paraśarīrāṇy..āviśanti..yoginah,..tataś..ca..dhāraṇātaḥ..prakāśātmano..buddhisattvasya..yadāvaraṇam..kleśakarmavipākatrayam..rajastamas-mūlam..tasya..ca..kṣaya1..bhavati.
+yayā..paraśarīrāṇy..āviśanti..yoginah,..tataś..ca..dhāraṇātaḥ..prakāśātmano..buddhisattvasya..yadāvaraṇam..kleśakarmavipākatrayam..rajastamas-mūlam..tasya..ca..kṣaya1..bhavati. // 3.43-160 //
 
 sthūlasvarūpasūkṣmānvayārthavattvasamyamād..bhūtajayaḥ.
 
-tatra..pārthivādyāḥ..śabdāyado..viśeṣāḥ..sahākārādibhir..dharmaiḥ..sthūlaśabda3..paribhāṣitāḥ...etad..bhūtānām..prathamam..rūpam.
+tatra..pārthivādyāḥ..śabdāyado..viśeṣāḥ..sahākārādibhir..dharmaiḥ..sthūlaśabda3..paribhāṣitāḥ...etad..bhūtānām..prathamam..rūpam. // 3.44-161 //
 
-dvitīyam..rūpam..svasāmānyam..mūrtir..bhūmiḥ..sneha1..jalam..vahnir..uṣṇatā..vāyuḥ..praṇāmin1..sarvatogatir..ākāśa..ity..etat..svarūpaśabda3..ucyate.
+dvitīyam..rūpam..svasāmānyam..mūrtir..bhūmiḥ..sneha1..jalam..vahnir..uṣṇatā..vāyuḥ..praṇāmin1..sarvatogatir..ākāśa..ity..etat..svarūpaśabda3..ucyate. // 3.44-161-162 //
 
 asya..sāmānyasya..śabdādayo..viśeṣāḥ...tathā..ca..+..uktam..--..ekajātisamanvitānām..eṣām..dharmamātravyāvṛttir..iti.
 
-sāmānyaviśeṣasamudāya1..atra..dravyam...dviṣṭha1..hi..samūhaḥ..pratyastamitabhedāvayavānugataḥ..śarīram..vṛkṣa1..yūtham..vanam..iti.
+sāmānyaviśeṣasamudāya1..atra..dravyam...dviṣṭha1..hi..samūhaḥ..pratyastamitabhedāvayavānugataḥ..śarīram..vṛkṣa1..yūtham..vanam..iti. // 3.44-162 //
 
 śabda3..upāttabhedāvayavānugataḥ..samūha..ubhaya1ḍu..devamanuṣyāḥ...samūhasya..devā..eka1..bhāga1..manuṣyā..dvitīya1..bhāgas..tābhyām..evābhidhīyate..samūhaḥ.
 
@@ -2537,9 +2537,9 @@ sa..punar..dvividha1..yutasiddhāvayava1..ayutasiddhāvayavaś..ca.
 
 yutasiddhāvayavaḥ..samūha1..vanam..saṃgha..iti...ayutasidhāvayavaḥ..saṃghātaḥ..śarīram..vṛkṣaḥ..paramāṇur..iti.
 
-ayutasiddhāvayavabhedānugataḥ..samūha1..dravyam..iti..patañjaliḥ...etat..svarūpam..ity..uktam.
+ayutasiddhāvayavabhedānugataḥ..samūha1..dravyam..iti..patañjaliḥ...etat..svarūpam..ity..uktam. // 3.44-163 //
 
-atha..kim..eṣām..sūkṣmarūpam,..tanmātram..bhūtakāranam,..tasya..+..eka1..avayavaḥ..paramāṇuḥ..sāmānyaviśeṣātmāyutasiddhāvayavabhedānugataḥ..samudāya..ity..evam..sarvatanmātrāṇy..etat..tṛtīyam...
+atha..kim..eṣām..sūkṣmarūpam,..tanmātram..bhūtakāranam,..tasya..+..eka1..avayavaḥ..paramāṇuḥ..sāmānyaviśeṣātmāyutasiddhāvayavabhedānugataḥ..samudāya..ity..evam..sarvatanmātrāṇy..etat..tṛtīyam... // 3.44-163-164 //
 
 atha..bhūtānām..caturtham..rūpam..khyātikriyāsthitiśīlā..guṇāḥ..kāryasvabhāvānupātino..+..anvayaśabda3..uktāḥ.
 
@@ -2547,13 +2547,13 @@ atha..+..eṣām..pañcamam..rūpam..arthavattvam,..bhogāpavargārthatā..guṇ
 
 teṣv..idānīm..bhūta7P..pañcasu..pañcarūpa7P..samyamāt..tasya..tasya..rūpasya..svarūpadarśanam..jayaś..ca..prādurbhavati...
 
-tatra..pañca..bhūtasvarūpāṇi..jitvā..bhūtajayī..bhavati...tajjayād..vatsānusāriṇya..iva..go1P..asya..saṃkalpānuvidhāyinyo..bhūtaprakṛti1P..bhavanti.
+tatra..pañca..bhūtasvarūpāṇi..jitvā..bhūtajayī..bhavati...tajjayād..vatsānusāriṇya..iva..go1P..asya..saṃkalpānuvidhāyinyo..bhūtaprakṛti1P..bhavanti. // 3.44-164 //
 
 tato..+..aṇimādiprādurbhāvaḥ..kāyasampat..taddharmānabhighātaś..ca.
 
 tatrāṇimā..bhavaty..aṇuḥ...laghimā..laghur..bhavati...mahimā..mahān..bhavati.
 
-prāptir..aṅgulī-agra3..api..spṛśati..candramasam...prākāmyam..icchānabhighātaḥ...bhūmi7..unmajjati..nimajjati..yathā..+..udake.
+prāptir..aṅgulī-agra3..api..spṛśati..candramasam...prākāmyam..icchānabhighātaḥ...bhūmi7..unmajjati..nimajjati..yathā..+..udake. // 3.45-164 //
 
 vaśitvam..bhūtabhautika7P..vaśī..bhavaty..avaśyaś..cānyeṣām...īśitṛtvam..teṣām..prabhavāpyayavyūhānām..īṣṭe.
 
@@ -2561,11 +2561,11 @@ yatra..kāmāvasāyitvam..satyasaṃkalpatā..yathā..saṃkalpas..tathā..bhūt
 
 kāyasampad..vakṣyamāṇā...taddharmānabhighātaś..ca..pṛthvī..mūrti3..na..niruṇaddhi..yoginaḥ..śarīrādikriyām,..śilām..apy..anuviśatīti.
 
-nāpaḥ..snigdhāḥ..kledayanti...nāgnir..uṣṇa1..dahati...na..vāyuḥ..praṇāmin1..vahati...anāvaraṇātmaka7..apy..ākāśa7..bhavaty..āvṛtakāyaḥ..siddhānām..apy..adṛśya1..bhavati.
+nāpaḥ..snigdhāḥ..kledayanti...nāgnir..uṣṇa1..dahati...na..vāyuḥ..praṇāmin1..vahati...anāvaraṇātmaka7..apy..ākāśa7..bhavaty..āvṛtakāyaḥ..siddhānām..apy..adṛśya1..bhavati. // 3.45-165 //
 
 rūpalāvaṇyabalavajrasaṃhananatvāni..kāyasampat.
 
-darśanīyaḥ..kāntimān..atiśayabala1..vajrasaṃhananaś..ca..+..iti.
+darśanīyaḥ..kāntimān..atiśayabala1..vajrasaṃhananaś..ca..+..iti. // 3.46-165 //
 
 grahaṇasvarūpāsmitānvayārthavattvasamyamād..indriyajayaḥ.
 
@@ -2579,23 +2579,23 @@ tasya..sāmānyasya..+..indriyāṇi..viśeṣāḥ...caturtham..rūpam..vyavas�
 
 pañcamam..rūpam..guṇa7P..yad..anugatam..puruṣārthavattvam..iti.
 
-pañcasv..eteṣv..indriyarūpeṣu..yathākramam..samyamas..tatra..tatra..jayam..kṛtvā..pañcarūpajayād..indriyajayaḥ..prādurbhavati..yoginaḥ.
+pañcasv..eteṣv..indriyarūpeṣu..yathākramam..samyamas..tatra..tatra..jayam..kṛtvā..pañcarūpajayād..indriyajayaḥ..prādurbhavati..yoginaḥ. // 3.47-166 //
 
 tato..manojavitvam..vikaraṇabhāvaḥ..pradhānajayaś..ca.
 
 kāyasyānuttama1..gatilābha1..manojavitvam...videhānām..indriyāṇām..abhipretadeśakālaviṣayāpekṣa1..vṛttilābha1..vikaraṇabhāvaḥ.
 
-sarvaprakṛtivikāravaśitvam..pradhānajaya..ity..etās..tisraḥ..siddhi1P..madhupratīkā..ucyante...etāś..ca..karaṇapañcarūpajayād..adhigamyante.
+sarvaprakṛtivikāravaśitvam..pradhānajaya..ity..etās..tisraḥ..siddhi1P..madhupratīkā..ucyante...etāś..ca..karaṇapañcarūpajayād..adhigamyante. // 3.48-167 //
 
 sattvapuruṣānyatākhyātimātrasya..sarvabhāvādhiṣṭhātṛtvam..sarvajñātṛtvam..ca.
 
-nirdhūtarajastamas-malasya..buddhisattvasya..pare..vaiśāradha7..parasyām..vaśīkārasaṃjñāyām..vartamānasya..sattvapuruṣānyatākhyātimātrarūpapratiṣṭhasya..sarvabhāvādhiṣṭhātṛtvam...
+nirdhūtarajastamas-malasya..buddhisattvasya..pare..vaiśāradha7..parasyām..vaśīkārasaṃjñāyām..vartamānasya..sattvapuruṣānyatākhyātimātrarūpapratiṣṭhasya..sarvabhāvādhiṣṭhātṛtvam... // 3.49-167 //
 
-sarvātman1P..guṇā..vyavasāyavyaseyātmakāḥ..svāminam..kṣetrajñam..pratyaśeṣadṛśyātmatva3..upasthitā..ity..arthaḥ.
+sarvātman1P..guṇā..vyavasāyavyaseyātmakāḥ..svāminam..kṣetrajñam..pratyaśeṣadṛśyātmatva3..upasthitā..ity..arthaḥ. // 3.49-167-168 //
 
 sarvajñātṛtvam..sarvātmanām..guṇānām..śānta-uditāvyapadeśyadharmatva3..vyavasthitānām..akrama-upārūḍham..vivekajam..jñānam..ity..arthaḥ.
 
-ity..eṣā..viśokā..nāma..siddhir..yām..prāpya..yogin1..sarvajñaḥ..kṣīṇakleśabandhana1..vaśī..viharati.
+ity..eṣā..viśokā..nāma..siddhir..yām..prāpya..yogin1..sarvajñaḥ..kṣīṇakleśabandhana1..vaśī..viharati. // 3.49-168 //
 
 tadvairāgyād..api..doṣabījakṣaya7..kaivalyam.
 
@@ -2605,9 +2605,9 @@ evam..asya..tato..virajyamānasya..yāni..kleśabījāni..dagdhaśālibījakalp�
 
 teṣu..pralīna7P..puruṣaḥ..punar..idam..tāpatrayam..na..bhuṅkte.
 
-tad..eteṣām..guṇānām..manasi..karmakleśavipākasvarūpa3..abhivyaktānām..caritārthānām..pratiprasava7..puruṣasyātyantika1..guṇaviyogaḥ..kaivalyam...tadā..svarūpapratiṣṭhā..citihaktir..eva..puruṣa..iti.
+tad..eteṣām..guṇānām..manasi..karmakleśavipākasvarūpa3..abhivyaktānām..caritārthānām..pratiprasava7..puruṣasyātyantika1..guṇaviyogaḥ..kaivalyam...tadā..svarūpapratiṣṭhā..citihaktir..eva..puruṣa..iti. // 3.50-168 //
 
-sthāni-upanimantraṇa1ḍu..saṅgasmayākaraṇam..punar..aniṣṭaprasaṅgāt.
+sthāni-upanimantraṇa1ḍu..saṅgasmayākaraṇam..punar..aniṣṭaprasaṅgāt. // 3.51-168 //
 
 catvāraḥ..khalv..amī..yoginaḥ..prāthamakalpika1..madhubhūmikaḥ..prajñājyotis+..atikrāntabhāvanīyaś..ca..+..iti.
 
@@ -2615,9 +2615,9 @@ tatrābhyāsī..[abhyāsa]..pravṛttamātrajyotis+..prathamaḥ...ṛtambharapr
 
 caturtha1..yas..tv..atikrāntabhāṣaṇīyas..tasya..cittapratisarga..eko..+arthaḥ...saptavidhāsya..prāntabhūmiprajñā.
 
-tatra..madhumatīm..bhūmim..sākṣātkurvato..brāhmaṇasya..sthānino..devāḥ..sattvaviśuddhim..anupaśyantaḥ..sthānair..upanimantrayante..bho..ihāsyatām..iha..ramyatām..kamanīya1..ayam..bhogaḥ..kamanīyā..+..iyam..kanyā..rasāyanam..idam..jarāmṛtyum..bādhate..vaihāyasam..idam..yānam..amī..kalpadrumāḥ..puṇyā..mandākinī..siddhā..maharṣaya..uttamā..anukūlā..apsaraso..divya1ḍu..śrotracakṣus1ḍu..vajra-upamaha..kāyaḥ..svaguṇa3P..sarvam..idam..upārjitam..āyus-matā..pratipadyatām..idam..akṣayam..ajaram..amarasthānam..devānām..priyam..iti.
+tatra..madhumatīm..bhūmim..sākṣātkurvato..brāhmaṇasya..sthānino..devāḥ..sattvaviśuddhim..anupaśyantaḥ..sthānair..upanimantrayante..bho..ihāsyatām..iha..ramyatām..kamanīya1..ayam..bhogaḥ..kamanīyā..+..iyam..kanyā..rasāyanam..idam..jarāmṛtyum..bādhate..vaihāyasam..idam..yānam..amī..kalpadrumāḥ..puṇyā..mandākinī..siddhā..maharṣaya..uttamā..anukūlā..apsaraso..divya1ḍu..śrotracakṣus1ḍu..vajra-upamaha..kāyaḥ..svaguṇa3P..sarvam..idam..upārjitam..āyus-matā..pratipadyatām..idam..akṣayam..ajaram..amarasthānam..devānām..priyam..iti. // 3.51-169 //
 
-evam..abhidhīyamānaḥ..saṅgadoṣān..bhāvayed..ghora7P..saṃsārāṅgāra7P..pacyamāna3..mayā..jananamaraṇāndhakāra7..viparivartamāna3..kathaṃcid..āsāditaḥ..kleśatimiravināśin1..yogapradīpas..tasya..caite..tṛṣṇāyoni1P..viṣayavāyu1P..pratipakṣāḥ.
+evam..abhidhīyamānaḥ..saṅgadoṣān..bhāvayed..ghora7P..saṃsārāṅgāra7P..pacyamāna3..mayā..jananamaraṇāndhakāra7..viparivartamāna3..kathaṃcid..āsāditaḥ..kleśatimiravināśin1..yogapradīpas..tasya..caite..tṛṣṇāyoni1P..viṣayavāyu1P..pratipakṣāḥ. // 3.51-169-170 //
 
 sa..khalv..aham..labdhālokaḥ..katham..anayā..viṣayamṛgatṛṣṇā3..vañcitas..tasyaiva..punaḥ..pradīptasya..saṃsārāgni6..ātman2..indhanīkuryām..iti.
 
@@ -2627,13 +2627,13 @@ saṅgam..akṛtvā..smayam..api..na..kuryād..evam..aham..devānām..api..prār
 
 tathā..cāsya..chidrāntaraprekṣī..[prekṣā]..nityam..yatna-upacaryaḥ..pramāda1..labdhavivaraḥ..kleśān..uttambhayiṣyati..tataḥ..punar..aniṣṭaprasaṅgaḥ...
 
-evam..asya..saṅgasmayāv..akurvato..bhāvita1..artha1..dṛḍhībhaviṣyati...bhāvanīyaś..cārtha1..abhimukhībhaviṣyatīti.
+evam..asya..saṅgasmayāv..akurvato..bhāvita1..artha1..dṛḍhībhaviṣyati...bhāvanīyaś..cārtha1..abhimukhībhaviṣyatīti. // 3.51-170 //
 
 kṣaṇatatkramayoḥ..samyamād..vivekajam..jñānam.
 
-yathāpakarṣaparyantam..dravyam..paramāṇur..evam..paramāpakarṣaparyantaḥ..kālaḥ..kṣāna1..yāvatā..vā..samana3..calitaḥ..paramāṇuḥ..pūrvadeśam..jahyād..uttaradeśam..upasampadyeta..sa..kālaḥ..kṣaṇaḥ.
+yathāpakarṣaparyantam..dravyam..paramāṇur..evam..paramāpakarṣaparyantaḥ..kālaḥ..kṣāna1..yāvatā..vā..samana3..calitaḥ..paramāṇuḥ..pūrvadeśam..jahyād..uttaradeśam..upasampadyeta..sa..kālaḥ..kṣaṇaḥ. // 3.52-170 //
 
-tatpravāhāvicchedas..tu..kramaḥ...kṣaṇatatkramayor..nāsti..vastusamāhāra..iti..buddhisamāhāra1..muhūrtāhorātri1P.....
+tatpravāhāvicchedas..tu..kramaḥ...kṣaṇatatkramayor..nāsti..vastusamāhāra..iti..buddhisamāhāra1..muhūrtāhorātri1P..... // 3.52-170-171 //
 
 sa..khalv..ayam..kāla1..vastuśūnya1..api..buddhinirmāṇaḥ..śabdajñānānupātin1..[anupāta]..laukikānām..vyutthitadarśanānām..vastusvarūpa..ivāvabhāsate.
 
@@ -2645,13 +2645,13 @@ pūrvasmād..uttarabhāvino..yadānantaryam..kṣaṇasya..sa..kramaḥ...tasmā
 
 tasmān..nāsti..tatsamāhāraḥ...ye..tu..bhūtabhāvinaḥ..kṣaṇās..te..pariṇāmānvitā..vyākhyeyāḥ...tenaikena..kṣaṇa3..kṛtsna1..lokaḥ..pariṇāmam..anubhavati.
 
-tatkṣaṇa-upārūḍhāḥ..khalv..amī..sarve..dharmāḥ...tayoḥ..kṣaṇatatkramayoḥ..samyamāt..tayoḥ..sākṣātkaraṇam...tataś..ca..vivekajam..jñānam..prādurbhavati.
+tatkṣaṇa-upārūḍhāḥ..khalv..amī..sarve..dharmāḥ...tayoḥ..kṣaṇatatkramayoḥ..samyamāt..tayoḥ..sākṣātkaraṇam...tataś..ca..vivekajam..jñānam..prādurbhavati. // 3.52-171 //
 
 tasya..viṣayaviśeṣa..upakṣipyate..
 
-jātilakṣaṇadeśa3P..anyatānavacchedāt..tulyayos..tataḥ..pratipattiḥ..
+jātilakṣaṇadeśa3P..anyatānavacchedāt..tulyayos..tataḥ..pratipattiḥ.. // 3.53-171 //
 
-tulyayor..deśalakṣaṇasārūpya7..jātibheda1..anyatāyā..hetuh,..go1..iyam..baḍavā..+..iyam..iti.
+tulyayor..deśalakṣaṇasārūpya7..jātibheda1..anyatāyā..hetuh,..go1..iyam..baḍavā..+..iyam..iti. // 3.53-172 //
 
 tulyadeśajātīyatva7..lakṣaṇam..anyatvakaram..kālākṣī..go1..svastimatī..go1..iti.
 
@@ -2661,7 +2661,7 @@ yadā..tu..pūrvam..āmalakam..anyavyagrasya..jñātṛ6..uttaradeśa..upāvarty
 
 asaṃdigdh3..ca..tattvajñāna3..bhavitavyam..ity..ata..idam..uktam..tataḥ..pratipattir..vivekajajñānād..iti.
 
-katham,..pūrvāmalakasahakṣaṇa1..deśa..uttarāmalakasahakṣaṇād..deśād..bhinnaḥ...te..cāmalaka1ḍu..svadeśakṣaṇānubhavabhinna1ḍu.
+katham,..pūrvāmalakasahakṣaṇa1..deśa..uttarāmalakasahakṣaṇād..deśād..bhinnaḥ...te..cāmalaka1ḍu..svadeśakṣaṇānubhavabhinna1ḍu. // 3.53-171 //
 
 anyadeśakṣaṇānubhavas..tu..tayor..anyatva7..hetur..iti.
 
@@ -2669,7 +2669,7 @@ etena..dṛṣṭānta3..paramāṇu6..tulyajātilakṣaṇadeśasya..pūrvapara
 
 apare..tu..varṇayanti..--..ye..+antyā..viśeṣās..te..+..anyatāpratyayam..kurvantīti...tatrāpi..deśalakṣaṇabheda1..mūrtivyavadhijātibhedaś..cānyatva7..hetuḥ.
 
-kṣaṇabhedas..tu..yogibuddhigamya..eva..+..iti...ata..uktam..mūrtivyavadhijātibhedābhāvān..nāsti..mūlapṛthaktvam..iti..vārṣagaṇyaḥ.
+kṣaṇabhedas..tu..yogibuddhigamya..eva..+..iti...ata..uktam..mūrtivyavadhijātibhedābhāvān..nāsti..mūlapṛthaktvam..iti..vārṣagaṇyaḥ. // 3.53-173 //
 
 tārakam..sarvaviṣayam..sarvathāviṣayam..akramam..ca..+..iti..vivekajam..jñānam.
 
@@ -2681,7 +2681,7 @@ akramam..ity..ekakṣaṇa-upārūḍham..savam..sarvathā..gṛhṇātīty..art
 
 prāptavivekajajñānasyāprāptavivekajajñānasya..vā..
 
-sattvapuruṣayoḥ..śuddhisāmya7..kaivalyam..iti..
+sattvapuruṣayoḥ..śuddhisāmya7..kaivalyam..iti.. // 3.55-174 //
 
 yadā..nirdhūtarajastamas-malam..buddhisattvam..puruṣasyānyatāpratītimātrādhikāram..dagdhakleśabījam..bhavati..tadā..puruṣasya..buddhisārūpyam..ivāpannam..bhavati,..tadā..puruṣasya..+..upacaritabhogābhāvaḥ..śuddhiḥ.
 
@@ -2691,7 +2691,7 @@ na..hi..dagdhakleśabījasya..jñāna7..punar..apekṣā..kācid..asti...sattva�
 
 kleśābhāvāt..karmavipākābhāvaḥ...caritādhikārāś..caitasyām..avasthāyām..guṇā..na..puruṣasya..punar..dṛśyatva3..upatiṣṭhante.
 
-tatpuruṣasya..kaivalyam,..tadā..puruṣaḥ..svarūpamātrajyotis+..amalaḥ..kevalin1..bhavati.
+tatpuruṣasya..kaivalyam,..tadā..puruṣaḥ..svarūpamātrajyotis+..amalaḥ..kevalin1..bhavati. // 3.55-175 //
 
 janma-oṣadhimantratapas-samādhijāḥ..siddhi1P.
 
@@ -2699,7 +2699,7 @@ dehāntaritā..janmanā..siddhiḥ...oṣadhibhir..asurabhavana7P..rasāyana3..i
 
 mantra3P..ākāśagamanāṇimādilābhaḥ.
 
-tapasā..saṃkalpasiddhih,..kāmarūpin1..yatra..tatra..kāmaga..ity..evamādi...samādhijāḥ..siddhi1P..vyākhyātāḥ.
+tapasā..saṃkalpasiddhih,..kāmarūpin1..yatra..tatra..kāmaga..ity..evamādi...samādhijāḥ..siddhi1P..vyākhyātāḥ. // 4.1-176 //
 
 tatra..kāya-indriyāṇām..anyajātīyapariṇatānām..
 
@@ -2707,35 +2707,35 @@ jāti-antarapariṇāmaḥ..prakṛti-āpūrāt..
 
 pūrvapariṇāmāpāya..uttarapariṇāma-upajanas..teṣām..apūrvāvayavānupraveśād..bhavati.
 
-kāya-indriyaprakṛti1P..ca..svam..svam..vikāram..anugṛhṇanty..āpūra3..dharmādinimittam..apekṣamāṇā..iti.
+kāya-indriyaprakṛti1P..ca..svam..svam..vikāram..anugṛhṇanty..āpūra3..dharmādinimittam..apekṣamāṇā..iti. // 4.2-177 //
 
 nimittam..aprayojakam..prakṛtīnām..varaṇabhedas..tu..tatāḥ..kṣetrikavat.
 
-na..hi..dharmādi..nimittam..tatprayojakam..prakṛtīnām..bhavati...na..kārya3..kāraṇam..pravartyata..iti...katham..tarhi,..varaṇabhedas..tutataḥ..kṣetrikavat.
+na..hi..dharmādi..nimittam..tatprayojakam..prakṛtīnām..bhavati...na..kārya3..kāraṇam..pravartyata..iti...katham..tarhi,..varaṇabhedas..tutataḥ..kṣetrikavat. // 4.3-177 //
 
-yathā..kṣetrikaḥ..kedārād..apām..pūrṇāt..kedārāntaram..piplāvayiṣuḥ..samam..nimnam..nimnataram..vā..nāpaḥ..pāṇināpakarṣati+..āvaraṇam..tv..āsām..bhinatti..tasmin..bhinna7..svayam..evāpaḥ..kedārāntaram..āplāvayanti..tathā..dharmaḥ..prakṛtīnām..āvaraṇadharmam..bhinatti..tasmin..bhinna7..svayam..eva..prakṛti1P..svam..svam..vikāram..āplāvayanti.
+yathā..kṣetrikaḥ..kedārād..apām..pūrṇāt..kedārāntaram..piplāvayiṣuḥ..samam..nimnam..nimnataram..vā..nāpaḥ..pāṇināpakarṣati+..āvaraṇam..tv..āsām..bhinatti..tasmin..bhinna7..svayam..evāpaḥ..kedārāntaram..āplāvayanti..tathā..dharmaḥ..prakṛtīnām..āvaraṇadharmam..bhinatti..tasmin..bhinna7..svayam..eva..prakṛti1P..svam..svam..vikāram..āplāvayanti. // 4.3-177-178 //
 
 yathā..vā..sa..eva..kṣetrikas..tasminn..eva..kedāre..na..prabhavati+..audakān..bhaumān..vā..rasān..dhānyamūlāni+..anupraveśayitum,..kim..tarhi..mudgagavedhukaśyāmākādīṃs..tato..+apakarṣati.
 
 apakṛṣṭeṣu..teṣu..svayam..eva..rasā..dhānyamūlāni+..anupraviśanti,..tathā..dharma1..nivṛttimātra7..kāraṇam..adharmasya,..śuddhi-aśuddi-yor..atyantavirodhāt,..na..tu..prakṛtipravṛtti7..dharma1..hetur..bhavatīti.
 
-atra..nandīśvarādaya..udāhāryāḥ...viparyaya3..apy..adharma1..bādhate...tataś..cāśuddhipariṇāma..iti...tatra..nahuṣājagarādaya..udāhāryāḥ.
+atra..nandīśvarādaya..udāhāryāḥ...viparyaya3..apy..adharma1..bādhate...tataś..cāśuddhipariṇāma..iti...tatra..nahuṣājagarādaya..udāhāryāḥ. // 4.3-178 //
 
 yadā..tu..yogin1..bahūn..kāyān..nirmimīte..tadā..kim..ekamanaskās..te..bhavanti+..athānekamanaskā..iti..
 
 nirmāṇacittāny..asmitāmātrāt..
 
-asmitāmātram..cittakāraṇam..upādāya..nirmāṇacittāni..karoti,..tataḥ..sacittāni..bhavantīti.
+asmitāmātram..cittakāraṇam..upādāya..nirmāṇacittāni..karoti,..tataḥ..sacittāni..bhavantīti. // 4.4-178 //
 
 pravṛttibhede..prayojakaṃ..cittam..ekam..anekeṣām
 
-bahūnām..cittānām..katham..ekacittābhiprāyapurahsarā..pravṛttir..iti..sarvacittānām..prayojakam..cittam..ekam..nirmimīte,..tataḥ..pravṛttibhedaḥ.
+bahūnām..cittānām..katham..ekacittābhiprāyapurahsarā..pravṛttir..iti..sarvacittānām..prayojakam..cittam..ekam..nirmimīte,..tataḥ..pravṛttibhedaḥ. // 4.5-179 //
 
 tatra..dhyānajam..anāśayam.
 
 pañcavidham..nirmāṇacittam..janma-oṣadhimantratapas-samādhijāḥ..siddhi1P..iti.
 
-tatra..yad..eva..dhyānajam..cittam..tad..evānāśayam..tasyaiva..nāsty..āśaya1..rāgādipravṛttir..nātaḥ..puṇyapāpābhisambandhaḥ..kṣīṇakleśatvād..yogina..iti...itareṣām..tu..vidyate..karmāśayaḥ.
+tatra..yad..eva..dhyānajam..cittam..tad..evānāśayam..tasyaiva..nāsty..āśaya1..rāgādipravṛttir..nātaḥ..puṇyapāpābhisambandhaḥ..kṣīṇakleśatvād..yogina..iti...itareṣām..tu..vidyate..karmāśayaḥ. // 4.6-179 //
 
 yataḥ..
 
@@ -2749,13 +2749,13 @@ tatra..parapīḍānugrahadvārenaiva..karmāśayapracayaḥ...śuklā..tapas-sv
 
 sā..hi..kevala7..manasi+..āyattatvād..abahir.sādhanādhīnā..na..parān..pīḍayitvā..bhavati.
 
-aśuklākṛṣṇā..samnyāsinām..kṣīṇakleśānām..carmadehānām..iti...tatrāśuklam..yogina..eva..phalasamnyāsad..akṛṣṇam..cānupādānāt...itareṣām..tu..bhūtānām..pūrvam..eva..trividham..iti.
+aśuklākṛṣṇā..samnyāsinām..kṣīṇakleśānām..carmadehānām..iti...tatrāśuklam..yogina..eva..phalasamnyāsad..akṛṣṇam..cānupādānāt...itareṣām..tu..bhūtānām..pūrvam..eva..trividham..iti. // 4.7-180 //
 
-tatas..tadvipākānuguṇānām..evābhivyaktir..vāsanānām.
+tatas..tadvipākānuguṇānām..evābhivyaktir..vāsanānām. // 4.8-180 //
 
 tata..iti..trividhāt..karmanah,..tadvipākānuguṇānām..eveti..yajjātīyasya..karmaṇo..yo..vipākas..tasyānuguṇā..yā..vāsanāḥ..karmavipākam..anuśerate..tāsām..evābhivyaktiḥ.
 
-na..hi..daivam..karma..vipacyamānam..nārakatiryañc-manuṣyavāsanābhivyaktinimittam..sambhavati...kiṃtu..daivānuguṇā..evāsya..vāsanā..vyajyante...nārakatiryañc-manuṣya7P..caivam..samānaś..carcaḥ.
+na..hi..daivam..karma..vipacyamānam..nārakatiryañc-manuṣyavāsanābhivyaktinimittam..sambhavati...kiṃtu..daivānuguṇā..evāsya..vāsanā..vyajyante...nārakatiryañc-manuṣya7P..caivam..samānaś..carcaḥ. // 4.8-181 //
 
 jātideśakālavyavahitānām..apy..ānantaryam..smṛtisaṃskārayor..ekarūpatvāt.
 
@@ -2765,33 +2765,33 @@ sa..yadi..jātiśata3..vā..dūradeśatā3..vā..kalpaśata3..vā..vyavahitaḥ.
 
 kasmāt,..yato..vyavahitānām..apy..āsām..sadṛśam..karmābhivyajñakam..nimittībhūtam..[nimitta]..ity..ānantaryam..eva...
 
-kutaś..ca,..smṛtisaṃskārayor..ekarūpatvāt...yathānubhavās..tathā..saṃskārāḥ.
+kutaś..ca,..smṛtisaṃskārayor..ekarūpatvāt...yathānubhavās..tathā..saṃskārāḥ. // 4.9-181 //
 
 te..ca..karmavāsanānurūpāḥ...yathā..ca..vāsanās..tathā..smṛtir..iti..jātideśakālavyavahita-bhyaḥ..saṃskāra-bhyaḥ..smṛtiḥ.
 
-smṛti6..ca..punaḥ..saṃskārā..ityevam..ete..smṛtisaṃskārāḥ..karmāśayavṛttilābhavaśād..vyajyante...ataś..ca..vyavahitānām..api..nimittanaimittikabhāvānucchedād..ānantaryam..eva..siddham..iti.
+smṛti6..ca..punaḥ..saṃskārā..ityevam..ete..smṛtisaṃskārāḥ..karmāśayavṛttilābhavaśād..vyajyante...ataś..ca..vyavahitānām..api..nimittanaimittikabhāvānucchedād..ānantaryam..eva..siddham..iti. // 4.9-182 //
 
 tāsām..anāditvam..cāśiṣo..nityatvāt.
 
 tāsām..vbāsanānām..āśiṣo..nityatvād..anāditvam...yeyam..ātmāśīr..mā..na..bhūvam..bhūyāsam..iti....sarvasya..dṛśyate..sā..na..svābhāvikī.
 
-kasmāt...jātamātrasya..jantu6..ananubhūtamaraṇadharmakasya..dveṣaduhkhānusmṛtinimitta1..maraṇatrāsaḥ..katham..bhavet...na..ca..svābhāvikam..vastu..nimittam..upādatte.
+kasmāt...jātamātrasya..jantu6..ananubhūtamaraṇadharmakasya..dveṣaduhkhānusmṛtinimitta1..maraṇatrāsaḥ..katham..bhavet...na..ca..svābhāvikam..vastu..nimittam..upādatte. // 4.10-182 //
 
 tasmād..anādivāsanānuviddham..idam..cittam..nimittavaśāt..kāścid..eva..vāsanāḥ..pratilabhya..puruṣasya..bhogāya..+..upāvartata..iti.
 
-ghaṭaprāsādapradīpakalpam..saṃkocavikāsi..cittam..śarīraparimāṇākāramātram..ity..apare..pratipannāḥ...tathā..cāntarābhāvaḥ..saṃsāraś..ca..yukta..iti.
+ghaṭaprāsādapradīpakalpam..saṃkocavikāsi..cittam..śarīraparimāṇākāramātram..ity..apare..pratipannāḥ...tathā..cāntarābhāvaḥ..saṃsāraś..ca..yukta..iti. // 4.10-183 //
 
 vṛttir..evāsya..vibhunaś..cittasya..saṃkocavikāsinīty..ācāryaḥ.
 
 tac..ca..dharmādinimittāpekṣam...nimittam..ca..dvividham..--..bāhyam..ādhyātmikam..ca.
 
-śarīrādisādhanāpekṣam..bāhyam..stutidānābhivādanādi,..cittamātrādhīnam..śraddhādi+..adhyātmikam.
+śarīrādisādhanāpekṣam..bāhyam..stutidānābhivādanādi,..cittamātrādhīnam..śraddhādi+..adhyātmikam. // 4.10-184 //
 
-tathā..coktam..--..ye..caite..maitrī-ādayo..dhyāyinām..vihārās..te..bāhyasādhananiranugrahātman1P..prakṛṣṭam..dharmam..abhinirvartayanti.
+tathā..coktam..--..ye..caite..maitrī-ādayo..dhyāyinām..vihārās..te..bāhyasādhananiranugrahātman1P..prakṛṣṭam..dharmam..abhinirvartayanti. // 4.10-184-185 //
 
 tayor..mānasam..balīyas+...
 
-katham,..jñānavairāgya1ḍu..kenātisśayyete,..daṇḍakāraṇyam..ca..cittabalavyatireka3..śārīra3..karman3..śūnyam..kaḥ..kartum..utsaheta..samudram..agastyavad..vā..pibet.
+katham,..jñānavairāgya1ḍu..kenātisśayyete,..daṇḍakāraṇyam..ca..cittabalavyatireka3..śārīra3..karman3..śūnyam..kaḥ..kartum..utsaheta..samudram..agastyavad..vā..pibet. // 4.10-185 //
 
 hetuphalāśrayālambanaiḥ..saṃgṛhītatvād..eṣām..abhāva7..tadabhāvaḥ.
 
@@ -2805,7 +2805,7 @@ manas..tu..sādhikāram..āśrayo....vāsanānām...na..hy..avasitādhikāra7..m
 
 yad..abhimukhībhūtam..vastu..yām..vāsanām..vyanakti..tasyās..tadālambanam.
 
-evam..hetuphalāśrayālambanair..etaiḥ..saṃgṛhītāḥ..sarvā..vāsanāḥ...eṣām..abhāve..tatsaṃśrayāṇām..api..vāsanānām..abhāvaḥ.
+evam..hetuphalāśrayālambanair..etaiḥ..saṃgṛhītāḥ..sarvā..vāsanāḥ...eṣām..abhāve..tatsaṃśrayāṇām..api..vāsanānām..abhāvaḥ. // 4.11-185 //
 
 nāsty..asataḥ..sambhavah,..na..cāsti..sato..vināśa..iti..dravyatvena..sambhavantyaḥ..katham..nivartiṣyante..vāsanā..iti..
 
@@ -2819,31 +2819,31 @@ tasmād..atītānāgatam..svarūpatas+..astīti.....
 
 kiṃca..bhogabhāgīyasya..vāpavargabhāgīyasya..vā..karmaṇaḥ..phalam..utpitsu..yadi..nirupākhyam..iti..taduddeśa3..tena..nimitta3..kuśalānuṣṭhānam..na..yujyeta.
 
-sataś..ca..phalasya..nimittam..vartamānīkaraṇa7..samartham..nāpūrva-upajanana7...siddham..nimittam..naimittikasya..viśeṣānugrahaṇam..kurute..nāpūrvam..utpādayatīti.
+sataś..ca..phalasya..nimittam..vartamānīkaraṇa7..samartham..nāpūrva-upajanana7...siddham..nimittam..naimittikasya..viśeṣānugrahaṇam..kurute..nāpūrvam..utpādayatīti. // 4.12-186 //
 
 dharmin1..cānekadharmasvabhāvas..tasya..cādhvabheda3..dharmāḥ..pratyavasthitāḥ...na..ca..yathā..vartamānam..vyaktiviśeṣāpannam..dravyatas+..asty..evam..atītam..anāgatam..ca.
 
 svena..cānubhūtavyaktika3..svarūpa3..atītam..iti...vartamānasyaivādhvanaḥ..svarūpavyaktir..iti..na..sā..bhavati+..atītānāgatayor..adhvanoḥ.
 
-ekasya..cādhvanaḥ..samaye..dvāv..adhvan1ḍu..dharmisamanvāgatau..bhavata..eva..+..iti..nābhūtvā..bhāvas..trayāṇām..adhvanām..iti.
+ekasya..cādhvanaḥ..samaye..dvāv..adhvan1ḍu..dharmisamanvāgatau..bhavata..eva..+..iti..nābhūtvā..bhāvas..trayāṇām..adhvanām..iti. // 4.12-187 //
 
 te..vyaktasūkṣmā..guṇātman1P.
 
 te..khalv..amī..tṛyadhvan1P..dharmā..vartamānā..vyaktātman1P..atītānāgatāḥ..sūkṣmātman1P..ṣaḍaviśeṣarūpāḥ.
 
-sarvam..idam..guṇānām..samniveśaviśeṣamātram..iti..paramārthatas+..guṇātman1P...tathā..ca..śāstrānuśāsanam..--.."guṇānām..paramam..rūpam..na..dṛṣṭipatham..ṛcchati../..yat..tu..dṛṣṭipatham..prāptam..tan..māyā..+..iva..sutucchakam"..iti.
+sarvam..idam..guṇānām..samniveśaviśeṣamātram..iti..paramārthatas+..guṇātman1P...tathā..ca..śāstrānuśāsanam..--.."guṇānām..paramam..rūpam..na..dṛṣṭipatham..ṛcchati../..yat..tu..dṛṣṭipatham..prāptam..tan..māyā..+..iva..sutucchakam"..iti. // 4.13-187 //
 
 yadā..tu..sarve..guṇāḥ..katham..ekaḥ..śabda..ekam..indriyam..iti..
 
 pariṇāma-ekatvād..vastutattvam..
 
-prakhyākriyāsthitiśīlānām..guṇānām..grahaṇātmakānām..karaṇabhāva3..ekaḥ..pariṇāmaḥ..śrotram..indriyam,..grāhyātmakānām..śabdatanmātrabhāva3..ekaḥ..pariṇāmaḥ..śabda1..viṣaya..iti,..śabdādīnām..mūrtisamānajātīyānām..ekaḥ..pariṇāmaḥ..pṛthivīparamāṇus..tanmātrāvayavas..teṣām..ca..+..ekaḥ..pariṇāmaḥ..pṛthivī..go1..vṛkṣaḥ..parvata..ityevamādir..bhūtāntara7P..api..śenauṣṇyapranāmitvāvakāśadānāny..upādāya..sāmānyam..ekavikārārambhaḥ..samādhyeyaḥ.
+prakhyākriyāsthitiśīlānām..guṇānām..grahaṇātmakānām..karaṇabhāva3..ekaḥ..pariṇāmaḥ..śrotram..indriyam,..grāhyātmakānām..śabdatanmātrabhāva3..ekaḥ..pariṇāmaḥ..śabda1..viṣaya..iti,..śabdādīnām..mūrtisamānajātīyānām..ekaḥ..pariṇāmaḥ..pṛthivīparamāṇus..tanmātrāvayavas..teṣām..ca..+..ekaḥ..pariṇāmaḥ..pṛthivī..go1..vṛkṣaḥ..parvata..ityevamādir..bhūtāntara7P..api..śenauṣṇyapranāmitvāvakāśadānāny..upādāya..sāmānyam..ekavikārārambhaḥ..samādhyeyaḥ. // 4.14-188 //
 
-nāsty..artha1..vijñānavisahacarah,..asti..tu..jñānam..arthavisahacaram..svapnādi7..kalpitam..ity..anayā..diśā..ye..vastusvarūpam..apahnuvate..jñānaparikalpanāmātram..vastu..svapnaviṣaya-upamam..na..paramārthatas+..astīti..ya..āhus..te..tathā..+..iti..pratyupasthitam..idam..svamāhātmya3..vastu..katham..apramāṇātmaka3..vikalpajñānabala3..vastusvarūpam..utsṛjya..tad..evāpalapantaḥ..śraddheyavacanāḥ..syuḥ.
+nāsty..artha1..vijñānavisahacarah,..asti..tu..jñānam..arthavisahacaram..svapnādi7..kalpitam..ity..anayā..diśā..ye..vastusvarūpam..apahnuvate..jñānaparikalpanāmātram..vastu..svapnaviṣaya-upamam..na..paramārthatas+..astīti..ya..āhus..te..tathā..+..iti..pratyupasthitam..idam..svamāhātmya3..vastu..katham..apramāṇātmaka3..vikalpajñānabala3..vastusvarūpam..utsṛjya..tad..evāpalapantaḥ..śraddheyavacanāḥ..syuḥ. // 4.14-188-189 //
 
 kutaś..caitad..anyāyyam..
 
-vastumāmya7..cittabhedāt..tayor..vibhaktaḥ..pathin1..
+vastumāmya7..cittabhedāt..tayor..vibhaktaḥ..pathin1.. // 4.15-190 //
 
 bahucaittālambanībhūtam..[ālambana]..ekam..vastu..sādhāranam,..tat..khalu..naikacittaparikalpitam..nāpy..anekacittaparikalpitam..kiṃtu..svapratiṣṭham.
 
@@ -2857,9 +2857,9 @@ sāṃkhyapakṣa3..punar..vastu..triguṇam..calam..ca..guṇavṛttam..iti..dh
 
 nimitānurūpasya..ca..pratyayasya..+..utpadyamānasya..tena..tenātmanā..hetur..bhavati.
 
-kecid..āhuḥ..
+kecid..āhuḥ.. // 4.15-191 //
 
-jñānasahabhūr..evārtha1..bhogyatvāt..sukhādivad..iti...ta..etayā..dvārā..sādhāraṇatvam..bādhamānāḥ..pūra-uttarakṣaṇa7P..vasturūpam..evāpahnuvate...
+jñānasahabhūr..evārtha1..bhogyatvāt..sukhādivad..iti...ta..etayā..dvārā..sādhāraṇatvam..bādhamānāḥ..pūra-uttarakṣaṇa7P..vasturūpam..evāpahnuvate... // 4.15-192 //
 
 na..ca..+..ekacittatantram..vastu..tadapramāṇakam..tadā..kim..syāt..
 
@@ -2867,37 +2867,37 @@ ekacittatantram..ced..vastu..syāt..tadā..citta7..vyagra7..niruddha7..vāsvarū
 
 sambadhyamānam..ca..punaś..citta3..kuta..utpadyeta...ye..cāsyānupasthitā..bhāgās..te..cāsya..na..syur..evam..nāsti..pṛṣṭham..ity..udaram..api..na..gṛhyeta.
 
-tasmāt..svatantra1..arthaḥ..sarvapuruṣasādhāraṇaḥ..svatantrāṇi..ca..cittāni..pratipuruṣam..pravartante...tayoḥ..sambandhād..upalabdhiḥ..puruṣasya..bhoga..iti.
+tasmāt..svatantra1..arthaḥ..sarvapuruṣasādhāraṇaḥ..svatantrāṇi..ca..cittāni..pratipuruṣam..pravartante...tayoḥ..sambandhād..upalabdhiḥ..puruṣasya..bhoga..iti. // 4.16-192 //
 
 taduparāgāpekṣitvāc..cittasya..vastu..jñātājñātam.
 
 ayaskāntamaṇikalpā..viṣayā..ayas..+..sadharmakam..cittam..abhisambandhya(?):+..uparañjanti.
 
-yena..ca..viṣaya3..uparaktam..cittam..sa..viṣayo..jñātas..tato..+anyaḥ..punar..ajñātaḥ...vastuno..jñātājñātasvarūpatvāt..pariṇāmi..cittam.
+yena..ca..viṣaya3..uparaktam..cittam..sa..viṣayo..jñātas..tato..+anyaḥ..punar..ajñātaḥ...vastuno..jñātājñātasvarūpatvāt..pariṇāmi..cittam. // 4.17-193 //
 
 yasya..tu..tad..eva..cittam..viṣayas..tasya..
 
-sadā..jñātāś..cittavṛttayas..tat..prabhu6..puruṣasyāpariṇāmitvāt..
+sadā..jñātāś..cittavṛttayas..tat..prabhu6..puruṣasyāpariṇāmitvāt.. // 4.18-193 //
 
-yadi..cittavat..prabhur..api..puruṣaḥ..pariṇamet..tatas..tadviṣayāś..cittavṛtti1P..śabdādiviṣayavaj..jñātājñātāḥ..syuḥ...sadājñātatvam..tu..manasas..tat..prabhu6..puruṣasyāpariṇāmitvam..anumāpayati.
+yadi..cittavat..prabhur..api..puruṣaḥ..pariṇamet..tatas..tadviṣayāś..cittavṛtti1P..śabdādiviṣayavaj..jñātājñātāḥ..syuḥ...sadājñātatvam..tu..manasas..tat..prabhu6..puruṣasyāpariṇāmitvam..anumāpayati. // 4.18-194 //
 
 syād..āśaṅkā..cittam..eva..svābhāsam..viṣayābhāsam..ca..bhaviṣyatīty..agnivat..--..
 
 na..tat..svābhāsam..dṛśyatvāt...
 
-yathā..+..itarāṇīndriyāṇi..śabdādayaś..ca..dṛśyatvān..na..svābhāsāni..tathā..manas..+..api..pratyetavyam.
+yathā..+..itarāṇīndriyāṇi..śabdādayaś..ca..dṛśyatvān..na..svābhāsāni..tathā..manas..+..api..pratyetavyam. // 4.19-194 //
 
-na..cāgnir..atra..dṛṣṭāntaḥ...na..hy..agnir..ātmasvarūpam..aprakāśam..prakāśayati...prakāśaś..cāyam..prakāśyaprakāśakasamyoga7..dṛṣṭaḥ.
+na..cāgnir..atra..dṛṣṭāntaḥ...na..hy..agnir..ātmasvarūpam..aprakāśam..prakāśayati...prakāśaś..cāyam..prakāśyaprakāśakasamyoga7..dṛṣṭaḥ. // 4.19-194-195 //
 
 na..ca..svarūpamātra7..asti..samyogaḥ...kiṃca..svābhāsam..cittam..ity..agrāhyam..eva..kasyacid..iti..śabdārthaḥ.
 
-tadyathā..svātmapratiṣṭham..ākāśam..na..parapratiṣṭham..ity..arthaḥ...svabuddhipracārapratisaṃvedanāt..sattvānām..pravṛttir..dṛśyate..--..kruddha1..aham..bhīta1..aham..amutra..me..rāga1..amutra..me..krodha..iti...etat..svabuddhi6..agrahaṇa7..na..yuktam..iti.
+tadyathā..svātmapratiṣṭham..ākāśam..na..parapratiṣṭham..ity..arthaḥ...svabuddhipracārapratisaṃvedanāt..sattvānām..pravṛttir..dṛśyate..--..kruddha1..aham..bhīta1..aham..amutra..me..rāga1..amutra..me..krodha..iti...etat..svabuddhi6..agrahaṇa7..na..yuktam..iti. // 4.19-195 //
 
 ekasamaya'..ca..+..ubhayānavadhāraṇam.
 
-na..ca..+..ekasmin..kṣaṇa7..svapararūpāvadhāraṇam..yuktam,..kṣaṇikavādino..yad..bhavanam..saiva..kriyā..tad..eva..ca..kārakam..ity..abhyupagamaḥ.
+na..ca..+..ekasmin..kṣaṇa7..svapararūpāvadhāraṇam..yuktam,..kṣaṇikavādino..yad..bhavanam..saiva..kriyā..tad..eva..ca..kārakam..ity..abhyupagamaḥ. // 4.20-195 //
 
-syān..matiḥ..svarasaniruddham..cittam..cittāntara3..samanantara3..gṛhyata..iti..
+syān..matiḥ..svarasaniruddham..cittam..cittāntara3..samanantara3..gṛhyata..iti.. // 4.21.196 //
 
 cittāntaradṛśye..buddhibuddhi6..atiprasaṅgaḥ..smṛtisaṃkaraś..ca..
 
@@ -2911,7 +2911,7 @@ te..tu..bhoktṛsvarūpam..yatra..kvacana..kalpayantaḥ+..na..nyāya3..saṃgac
 
 tathā..skandhānām..mahat-nirvedāya..virāgāyānutpādāya..praśānti4..guru6..antika7..brahmacaryam..cariṣyāmīty..uktvā..sattvasya..punaḥ..sattvam..evāpahnuvate.
 
-sāṃkhyayogādayas..tu..pravādāḥ..svaśabda3..puruṣam..eva..svāminam..cittasya..bhoktṛ2..upayantīti.
+sāṃkhyayogādayas..tu..pravādāḥ..svaśabda3..puruṣam..eva..svāminam..cittasya..bhoktṛ2..upayantīti. // 4.21-196 //
 
 katham..
 
@@ -2923,11 +2923,11 @@ tasyāś..ca..prāptacaitanya-upagrahasvarūpāyā..buddhivṛtti6..anukārimāt
 
 tathā..ca..+..uktam..
 
-"na..pātālam..na..ca..vivaram..girīṇām..na..+..evāndhakāram..kukṣi1P..na..+..udadhīnām../..guhā..yasyām..nihitam..brahma..śāśvatam..buddhivṛttim..aviśiṣṭām..kavi1P..vedayante"..iti.
+"na..pātālam..na..ca..vivaram..girīṇām..na..+..evāndhakāram..kukṣi1P..na..+..udadhīnām../..guhā..yasyām..nihitam..brahma..śāśvatam..buddhivṛttim..aviśiṣṭām..kavi1P..vedayante"..iti. // 4.22-197 //
 
 ataś..caitad..abhyupagamyate..
 
-dṛṣṭṛdṛśya-uparaktam..cittam..sarvārtham....
+dṛṣṭṛdṛśya-uparaktam..cittam..sarvārtham.... // 4.23-197 //
 
 manas+..hi..mantavya3..artha3..uparaktam,..tatsvayam..ca..viṣayatvād..viṣayin3..puruṣa3..ātmīyā3..vṛtti3..abhisambaddham,..tad..etac..cittam..eva..draṣṭṛdṛśya-uparaktam..viṣayaviṣayinirbhāsam..cetanācetanasvarūpāpannam..viṣayātmakam..apy..aviṣayātmakam..ivācetanam..cetanam..iva..sphaṭikamaṇikalpam..sarvārtham..ity..ucyate.
 
@@ -2935,11 +2935,11 @@ tad..anena..cittasārūpya3..bhrāntāḥ..kecit..tad..eva..cetanam..ity..āhu�
 
 anupampanīyās..te...kasmāt,..asti..hi..teṣām..bhrāntibījam..sarvarūpākāranirbhāsam..cittam..iti.
 
-samādhiprajñāyām..prajñeya1..arthaḥ..pratibimbībhūtas..[pratibimba]..tasyālambanībhūtatvād..[ālambana]..anyaḥ.
+samādhiprajñāyām..prajñeya1..arthaḥ..pratibimbībhūtas..[pratibimba]..tasyālambanībhūtatvād..[ālambana]..anyaḥ. // 4.23-198 //
 
 sa..ced..arthaś..cittamātram..syāt..katham..prajñā3..eva..prajñārūpam..avadhāryeta...tasmāt..pratibimbībhūta1..[pratibimba]..arthaḥ..prajñāyām..yenāvadhāryate..sa..puruṣa..iti.
 
-evam..grahītṛgrahaṇagrāhyasvarūpacittabhedāt..trayam..apy..etaj..jātitaḥ..pravibhajante..te..samyagdarśinas..tair..adhigataḥ..puruṣaḥ.
+evam..grahītṛgrahaṇagrāhyasvarūpacittabhedāt..trayam..apy..etaj..jātitaḥ..pravibhajante..te..samyagdarśinas..tair..adhigataḥ..puruṣaḥ. // 4.23-199 //
 
 kutaś..ca..
 
@@ -2947,11 +2947,11 @@ tadasaṃkhyeyavāsanābhiś..citram..api..parārtham..saṃhati-kāritvāt....
 
 tad..etac..cittam..asaṃkhyeyābhir..vāsanābhir..eva..citrīkṛtam..api..parārtham..parasya..bhogāpavargārtha7..(-pavargārtham?):na..svārtham..saṃhati-akāritvād..gṛhavat.
 
-saṃhati-akārin3..citta3..na..svārtha3..bhavitavyam,..na..sukhacittam..sukhārtham..na..jñānam..jñānārtham..ubhayam..apy..etat..parārtham.
+saṃhati-akārin3..citta3..na..svārtha3..bhavitavyam,..na..sukhacittam..sukhārtham..na..jñānam..jñānārtham..ubhayam..apy..etat..parārtham. // 4.24-199 //
 
-yaś..ca..bhoga3..apavarga3..cārtha7..nārthvat1..puruṣaḥ..sa..eva..para1..sāmānyamātram.
+yaś..ca..bhoga3..apavarga3..cārtha7..nārthvat1..puruṣaḥ..sa..eva..para1..sāmānyamātram. // 4.24-199-200 //
 
-yat..tu..kiṃcit..param..sāmānyamātram..svarūpa3..udāhared..[udā-hṛ]..vaināśikas..tat..sarvam..saṃhati-akāritvāt..parārtham..eva..syāt...yas..tv..asau..para1..viśeṣaḥ..sa..na..saṃhati-akārin1..puruṣa..iti.
+yat..tu..kiṃcit..param..sāmānyamātram..svarūpa3..udāhared..[udā-hṛ]..vaināśikas..tat..sarvam..saṃhati-akāritvāt..parārtham..eva..syāt...yas..tv..asau..para1..viśeṣaḥ..sa..na..saṃhati-akārin1..puruṣa..iti. // 4.24-200 //
 
 viśeṣadharśina..ātmabhāvabhāvanānivṛttiḥ...(-vinivṛttih?): (ḥ4.25,200)..
 
@@ -2959,37 +2959,37 @@ yathā..prāvṛṣi..tṛṇāṅkurasya..+..udbheda3..tadbījasattā..+..anum�
 
 tasyātmabhāvabhāvanā..svābhāvikī..pravartate...[svabhāva]..yasyābhāvād..idam..uktam..svabhāvam..muktvā..doṣādyeṣām..pūrvapakṣa7..rucir..bhavati+..aruciś..ca..nirṇaya7..bhavati...tatrātmabhāvabhāvanā..ka1..aham..āsam..katham..aham..āsam..kiṃsvid..idam..kathaṃsvid..idam..ke..bhaviṣyāmaḥ..katham..vā..bhaviṣyāma..iti.
 
-sā..tu..viśeṣadarśino..nivartate...kutaḥ...cittasya..+..eva..+..eṣa..vicitraḥ..pariṇāmah,..puruṣas..tv..asatyām..avidyāyām..śuddhaś..cittadharmair..aparāmṛṣṭa..iti.
+sā..tu..viśeṣadarśino..nivartate...kutaḥ...cittasya..+..eva..+..eṣa..vicitraḥ..pariṇāmah,..puruṣas..tv..asatyām..avidyāyām..śuddhaś..cittadharmair..aparāmṛṣṭa..iti. // 4.25-200-201 //
 
-tato..+..asyātmabhāvabhāvanā..kuśalasya..nivartata..iti.
+tato..+..asyātmabhāvabhāvanā..kuśalasya..nivartata..iti. // 4.25-201 //
 
 tadā..vivekanimnam..kaivalyaprāgbhāram..cittam...
 
-tadānīm..yad..asya..cittam..viṣayaprāgbhāram..ajñānanimnam..āsīt..tad..asyānyathā..bhavati..kaivalyaprāgbhāram..vivekajajñānanimnam..iti.
+tadānīm..yad..asya..cittam..viṣayaprāgbhāram..ajñānanimnam..āsīt..tad..asyānyathā..bhavati..kaivalyaprāgbhāram..vivekajajñānanimnam..iti. // 4.26-201 //
 
 tat-chidra7P..pratyayāntarāṇi..saṃskāra5P.
 
 pratyayavivekanimnasya..sattvapuruṣānyatākhyātimātrapravāhiṇaś..cittasya..tat-chidra7P..pratyayāntarāṇi+..asmīti..vā..māma..+..iti..vā..jānāmīti..vā..na..jānāmīti..vā...
 
-kutah,..kṣīyamāṇabīja5P..pūrvasaṃskāra5P..iti.
+kutah,..kṣīyamāṇabīja5P..pūrvasaṃskāra5P..iti. // 4.27-201 //
 
-hānam..eṣām..kleśavad..uktam.
+hānam..eṣām..kleśavad..uktam. // 4.28-201 //
 
 yathā..kleśā..dagdhabījabhāvā..na..prarohasamarthā..bhavanti..tathā..jñānāgninā..dagdhabījabhāvaḥ..pūrvasaṃskāra1..na..pratyayaprasūtir..bhavati.
 
-jñānasaṃskārās..tu..cittādhikārasamāptim..anuśerate..[anu-śī]..iti..an..cintyante.
+jñānasaṃskārās..tu..cittādhikārasamāptim..anuśerate..[anu-śī]..iti..an..cintyante. // 4.28-202 //
 
-prasaṃkhyāna7..api+..akusīdasya..sarvathā..vivekaskhyāti6..dharmameghaḥ..samādhiḥ.
+prasaṃkhyāna7..api+..akusīdasya..sarvathā..vivekaskhyāti6..dharmameghaḥ..samādhiḥ. // 2.29-202 //
 
 yadāyam..brāhmaṇaḥ..prasaṃkhyāna7..api+..akusīdas..tato..+api..na..kiṃcit..prārthayate...
 
-tatrāpi..viraktasya..sarvathā..vivekakhyātir..eva..bhavatīti..saṃskārabījakṣayāt+..nāsya..pratyayāntarāṇi+..utpadyante...tadāsya..dharmamegha1..nāma..samādhir..bhavati.
+tatrāpi..viraktasya..sarvathā..vivekakhyātir..eva..bhavatīti..saṃskārabījakṣayāt+..nāsya..pratyayāntarāṇi+..utpadyante...tadāsya..dharmamegha1..nāma..samādhir..bhavati. // 4.29-202 //
 
 tataḥ..kleśakarmanivṛttiḥ.
 
-tallābhād..avidyādayaḥ..kleśāḥ..samūlakāṣam..kaṣitā..bhavanti...kuśalākuśalāś..ca..karmāśayāḥ..samūlaghātam..hatā..bhavanti.
+tallābhād..avidyādayaḥ..kleśāḥ..samūlakāṣam..kaṣitā..bhavanti...kuśalākuśalāś..ca..karmāśayāḥ..samūlaghātam..hatā..bhavanti. // 4.30-202 //
 
-kleśakarmanivṛtti7..jīvann..eva..vidvān..vimukta1..bhavati...kasmāt,..yasmād..viparyaya1..bhavasya..kāraṇam...na..hi..kṣīṇaviparyayaḥ..kaścit..kenacit..kvacit+..jāta1..dṛśyata..iti.
+kleśakarmanivṛtti7..jīvann..eva..vidvān..vimukta1..bhavati...kasmāt,..yasmād..viparyaya1..bhavasya..kāraṇam...na..hi..kṣīṇaviparyayaḥ..kaścit..kenacit..kvacit+..jāta1..dṛśyata..iti. // 4.30-202-203 //
 
 tadā..sarvāvaraṇamalāpetasya..jñānasyānantyāt+..jñeyam..alpam.
 
@@ -2999,15 +2999,15 @@ sarvaiḥ..kleśakarmāvaraṇair..vimuktasya..jñānasyānantyam..bhavati.
 
 tatra..yadā..sarvair..āvaraṇamalair..apagatam..bhavati..tadā..bhavati+..asyānantyam.
 
-jñānasyānantyāt+..jñeyam..alpam..sampadyate...yathākāśa7..khadyotaḥ.
+jñānasyānantyāt+..jñeyam..alpam..sampadyate...yathākāśa7..khadyotaḥ. // 4.31-203 //
 
 yatra..+..idam..uktam..
 
-"andha1..maṇim..avidhyat..tam..anaṅgulir..āvayat../..agrīvas..tam..pratyamuñcat..cittam..ajihva1..abhyapūjayat"..iti.
+"andha1..maṇim..avidhyat..tam..anaṅgulir..āvayat../..agrīvas..tam..pratyamuñcat..cittam..ajihva1..abhyapūjayat"..iti. // 4.31-203-204 //
 
 tataḥ..kṛtārthānām..pariṇāmakramasamāptir..guṇānām.
 
-tasya..dharmameghasya..+..udayāt..kṛtārthānām..guṇānām..pariṇāmakramaḥ..parisamāpyate...na..hi..kṛtabhogāpavargāḥ..parisamāptakramāḥ..kṣaṇam..apy..avasthātum..utsahante.
+tasya..dharmameghasya..+..udayāt..kṛtārthānām..guṇānām..pariṇāmakramaḥ..parisamāpyate...na..hi..kṛtabhogāpavargāḥ..parisamāptakramāḥ..kṣaṇam..apy..avasthātum..utsahante. // 4.32-204 //
 
 atha..ko..+ayam..krama1..nāma..+..iti..
 
@@ -3023,9 +3023,9 @@ yasmin..pariṇamyamāna7..tattvam..na..vihanyate..tan..nityam...ubhayasya..ca..
 
 tatra..guṇadharma7P..buddhi-ādiṣu..pariṇāmāparāntanirgrāhyaḥ..krama1..labdhaparyavasāna1..nitya7P..dharmin7P..guṇa7P..alabdhaparyavasānaḥ.
 
-kūṭasthanitya7P..svarūpamātrapratiṣṭha7P..muktapuruṣa7P..svarūpāstitā..krama3..evānubhūyata..iti..tatrāpy..alabdhaparyavasānaḥ..śabdapṛṣṭha3..astikriyām..upādāya..kalpita..iti.
+kūṭasthanitya7P..svarūpamātrapratiṣṭha7P..muktapuruṣa7P..svarūpāstitā..krama3..evānubhūyata..iti..tatrāpy..alabdhaparyavasānaḥ..śabdapṛṣṭha3..astikriyām..upādāya..kalpita..iti. // 4.33-204 //
 
-athāsya..saṃsārasya..sthiti3..gati3..ca..guṇa7P..vartamānasyāsti..kramasamāptir..na..vā..+..iti.
+athāsya..saṃsārasya..sthiti3..gati3..ca..guṇa7P..vartamānasyāsti..kramasamāptir..na..vā..+..iti. // 4.33-205-206 //
 
 avacanīyam..etat...katham...asti..praśna..ekāntavacanīyaḥ..sarva1..jāta1..mariṣyatīti...om..bhoḥ+..iti.
 
@@ -3037,10 +3037,10 @@ tathā..manuṣyajātiḥ..śreyasī..na..vā..śreyasīty..evam..paripṛṣṭ
 
 ayam..tv..avacanīyaḥ..praśnaḥ..saṃsāra1..ayam..antavān..athānanta..iti.
 
-kuśalasyāsti..saṃsārakramasamāptir..na..+..itarasya..+..iti..anyatarāvadhāraṇa7..doṣaḥ...tasmād..vbyākaraṇīya..evāyam..praśna..iti.
+kuśalasyāsti..saṃsārakramasamāptir..na..+..itarasya..+..iti..anyatarāvadhāraṇa7..doṣaḥ...tasmād..vbyākaraṇīya..evāyam..praśna..iti. // 4.33-206 //
 
 guṇādhikārakramasamāpti7..kaivalyam..uktam..tatsvarūpam..avadhāryate..
 
 puruṣārthaśūnyānām..guṇānām..pratiprasavaḥ..kaivalyam..svarūpapratiṣṭhā..vā..citiśaktir..iti.
 
-kṛtabhogāpavargāṇām..puruṣārthaśūnyānām..yaḥ..pratiprasavaḥ..kāryakāraṇātmakānām..guṇānām..tat..kaivalyam,..svarūpapratiṣṭhā..punar..buddhisattvānabhisambandhāt..puruṣasya..citiśaktir..eva..kevalā,..tasyāḥ..sadā..tathā..+..eva..+..avasthānam..kaivalyam..iti.
+kṛtabhogāpavargāṇām..puruṣārthaśūnyānām..yaḥ..pratiprasavaḥ..kāryakāraṇātmakānām..guṇānām..tat..kaivalyam,..svarūpapratiṣṭhā..punar..buddhisattvānabhisambandhāt..puruṣasya..citiśaktir..eva..kevalā,..tasyāḥ..sadā..tathā..+..eva..+..avasthānam..kaivalyam..iti. // 4.34-207 //

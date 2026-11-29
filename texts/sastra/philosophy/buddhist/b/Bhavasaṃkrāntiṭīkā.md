@@ -3,19 +3,18 @@ title: Bhavasaṃkrāntiṭīkā
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_maitreyanAtha-bhavasaMkrAntiTIkA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maitreyanAtha-bhavasaMkrAntiTIkA.xml
 author: Maitreyanātha
-source_edition: 'Aiswami Shastri, Bhavasaṅkrānti Śāstra, Madras: Adyar Library, 1938,
-  pp. 1-46.'
+source_edition: 'Aiswami Shastri, Bhavasaṅkrānti Śāstra, Madras: Adyar Library, 1938, pp. 1-46.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -46,8 +45,7 @@ yathā māyāmarīcisvapnapratiśrutkendradhanurudakacandrabimbanirmitamāyānag
 sadasacca mṛtaṃ jātaṃ tannirūddha yadasti na /  
 bhāvotpādakameveti lakṣaṇaṃ bhāvadarśinām //
 
-bhāvadṛṣṭyā khalu bhrāntaṃ yathā khapuṣpacintanam /  
-dharmatā hi nabhastulyā / iti /
+bhāvadṛṣṭyā khalu bhrāntaṃ yathā khapuṣpacintanam / dharmatā hi nabhastulyā / iti /
 
 ākāśasamabhāvasya śūnyatvena utpattibhaṅgadoṣamalālepāt dharmatāmātraṃ rūpavedanādayaḥ / te gaganasamāḥ / jananāntare pratītyasamāgamenotpadyante / tacca sāṃvṛt loke / paramārthasya na virodhi / acintyā māyādharmalakṣaṇatā / śālistambasūtre /
 
@@ -119,10 +117,7 @@ anarthabhrāntaloko hi ityādyuktam /
 
 kārakavedayitrādi na kiñcidasti / mokṣārthākārake paramārthabhrāntaḥ / athavā anarthaṃ bhraman bhavasindhurmāyānagarasadṛśaḥ /
 
-uktamāryadevapādaiḥ /  
-bhāvo 'bhāvo na dvitayaṃ sadasanmiśrito na saḥ /  
-nāpi tattadabhāvādi vicāre 'pi ciraṃ kṛte /  
-tatpadamatidurbhāṣam /
+uktamāryadevapādaiḥ / bhāvo 'bhāvo na dvitayaṃ sadasanmiśrito na saḥ / nāpi tattadabhāvādi vicāre 'pi ciraṃ kṛte / tatpadamatidurbhāṣam /
 
 sadasadutpannavinaṣṭayat kiñcidbhāvavarjanadharmanairātmyadeśanā parivartaḥ prathamaḥ //
 
@@ -139,17 +134,14 @@ ahaṅkāre sati punaḥ karma janma tataḥ punaḥ //
 trivartmaitadanādyantamadhyaṃ saṃsāramaṇḍalam /  
 alātamaṇḍalaprakhyaṃ bhramatyanyonyahetukam //
 
-cittātkāyo 'pi jāyate / iti /  
-ātmani sati parasaṃjñā svaparavibhāgātparigrahadveṣau /  
-anayoḥ saṃpratibaddhāḥ sarve doṣāḥ prajāyante /  
-kāye kṛtaparīkṣamātre cittamātramataṃ parīkṣitapūrvavat vidyat /  
-bāhyaḥ skandhaḥ parīkṣyate / rūpavedanāsaṃjñāśca iti /
+cittātkāyo 'pi jāyate / iti / ātmani sati parasaṃjñā svaparavibhāgātparigrahadveṣau / anayoḥ saṃpratibaddhāḥ sarve doṣāḥ prajāyante / kāye kṛtaparīkṣamātre cittamātramataṃ parīkṣitapūrvavat vidyat / bāhyaḥ skandhaḥ parīkṣyate / rūpavedanāsaṃjñāśca iti /
 
 rūpaṃ bhautikaṃ / rūpaṃ varṇādyātmakaṃ sadasadubhayānubhayaṃ hetujanitaṃ prajñaptimātram / asatyatayā tarkākṣamatvāt phenasadṛśaṃ śūnyatā / vedanā sukhaduḥkhātmikā / sā ca pratītyasamutpannā asatkāraṇā budbudopamā / saṃjñā hi na sadvastu / sā hi nāmamātram / marīcikāsadṛśī asatī / saṃskāro 'pi asadvastu, bhojanapānatṛṣṇāsukhajanitaḥ / tacca pṛthivyādibhūtapratyayena / sa ca nirvikalpo bhāvaḥ kadalīsamaḥ / tadvijñānaṃ cittamasvatantrotpannalakṣaṇam / cittaṃ vikalpamātraṃ māyopamaṃ, paramārthato nāsti / [prajñā] pāramitāyāmapyuktam / cittaṃ sadasadanyasvabhāvarahitaṃ śūnyam / citena citte dṛṣṭamātre na kiñciddṛśyate, śūnyam //
 
 evaṃ sati tathāgataḥ jaḍaḥ syāt / maivam / citavijñānavikalpanivṛttikālamātre dharmakāyo labhyate / buddhapadalābha eva jñānakāyaḥ / sa ca nāsti sa īdṛśo bhāva iti / na ca evaṃ sa jñeya iti / na ca sthātā / nāpi sthitiḥ / śavabhūtānaṃ pramāṇakṛtāṃ bālānāṃ vikalpaḥ / tathāgato hyatītānāgatapratyutpannajñaḥ abhijñācakṣuṣā sarvaṃ paśyati //
 
-caittaṃ cittavikalpaḥ / parīkṣā tu pūrvavat /  
+caittaṃ cittavikalpaḥ / parīkṣā tu pūrvavat /
+
 phenapiṇḍopamaṃ rūpaṃ vedanā budbudopamā /  
 marīcisadṛśī saṃjñā saṃskārāḥ kadalīsamāḥ /  
 māyopamaṃ tu vijñāna [muktamādityabandhunā] //
@@ -195,8 +187,7 @@ prajñādeśanāparivartastṛtīyaḥ
 
 evaṃ prajñāṃ deśayitvā adhunā saṃvṛtāvupāyo deśyate /
 
-dānaśīlakṣametyādi /  
-sūrye uditamatre chāyotpattivadupāya uktaḥ / prathamaṃ dānaṃ mūlamidhīyate / uktamanyatra /
+dānaśīlakṣametyādi / sūrye uditamatre chāyotpattivadupāya uktaḥ / prathamaṃ dānaṃ mūlamidhīyate / uktamanyatra /
 
 ayaṃ hi sakalo lokaḥ sukhamekamabhīpsati /  
 nṝṇāṃ bhogavihīnānāṃ sukhāśā labhyate kutaḥ //
@@ -205,8 +196,7 @@ dānotsargeṇa hi bhoga utpadyate / tena dānaṃ mūlamuktam / dānāni catvā
 
 śīlopāyaḥ / śīlābhidhā ca caryāsti daśākuśalavarjitā / prātimokṣasaṃvararakṣaṇam, sarvaprāṇyupakāramaitracittavattvam, svabhoge alaṃbuddhiḥ, abrahmacaryavarjanam, satyavacanamevaṃ karomīti, apāruṣyavacanam, parārādhanam, dharmaśo vinayacaryābhāṇakasya sagauravabhāṣaṇam, pareṇātmagrahaṇe alobhaḥ, kāmacittānāmanutpādanam, yātrādya dbhuta [darśana]varjanam, ākarṣaṇaśāṭhyavirahaḥ, triṣu buddhadharmasaṅgheṣu adhimukticittatvam, sarveṣāṃ sattvānāṃ buddhakaraṇe mahotsāhaḥ //
 
-dānaśīlādinā ciramarjite 'pi puṇye yadi kṣāntirnāsti / tadā sadya eva puṇyaṃ naśyet /  
-uktañca śāntidevena /
+dānaśīlādinā ciramarjite 'pi puṇye yadi kṣāntirnāsti / tadā sadya eva puṇyaṃ naśyet / uktañca śāntidevena /
 
 sarvametatsucaritaṃ dānaṃ sugatapūjanam /  
 kṛtaṃ kalpasahasrairyat pratighaḥ pratihanti tat //
@@ -216,7 +206,9 @@ tasmātkṣāntiṃ prayatnena bhāvayedvividhairnayaiḥ //
 
 iti /
 
-tisraḥ kṣāntayaḥ / duḥkhādhivāsanākṣāntiḥ parābhavamarṣaṇakṣāntiḥ dharmanidhyānakṣāntiśceti / tatra prathamā kasyādhivacanam / evaṃ- ahaṃ te anuttaradharma samyaksaṃbuddhalābhaṃ karomi bodhisattvacaryaviśuddhiñca karomi / [ityukte kaścidāha]mayoktaṃ śṛṇu / no cet jvalanmahāvanhau praviśya prajvala / duḥkhamutpannaṃ kāyo vahatu / tasyaivamuttaraṃ vadāmi / evaṃ satyapi atyantamutsahe / ahamanuttaradharma [samyak] saṃbuddha[lābha]āya bodhisattvacaryāśodhanāya ca trisāhasramahāsāhasralokadhātau agnijvālā bhūtvā brahmabhavana[paryantaṃ] svataḥ paripācayāmi / kaḥpunarvādastvaduktavanhiḥ // parābhibhavamarṣaṇakṣāntiḥ, parīkṣayā [apakāriṣu] apradarśitakopaḥ āyudhena māṃse chinne 'pi adhyadhikāṃ kṣāntiṃ janayitvā ahaṃ śata[dhā] hastacchedakamapi śirasi vahāmi taduparyapi maitracittayuktaḥ / iti // dharmanidhyānakṣāntiḥ atigambhīre yāne atiśobhane munidharme prathamato labdhe kṣaṇamapi kiñcidasandigdhacittatvam / dharmanidhyānakṣāntividhistu parābhibhavamarṣaṇakṣāntivat / dharmābhāvaścādharo 'tra viśeṣaḥ // vīryaṃ śāntidevenoktam /
+tisraḥ kṣāntayaḥ / duḥkhādhivāsanākṣāntiḥ parābhavamarṣaṇakṣāntiḥ dharmanidhyānakṣāntiśceti / tatra prathamā kasyādhivacanam / evaṃ- ahaṃ te anuttaradharma samyaksaṃbuddhalābhaṃ karomi bodhisattvacaryaviśuddhiñca karomi / [ityukte kaścidāha]mayoktaṃ śṛṇu / no cet jvalanmahāvanhau praviśya prajvala / duḥkhamutpannaṃ kāyo vahatu / tasyaivamuttaraṃ vadāmi / evaṃ satyapi atyantamutsahe / ahamanuttaradharma [samyak] saṃbuddha[lābha]āya bodhisattvacaryāśodhanāya ca trisāhasramahāsāhasralokadhātau agnijvālā bhūtvā brahmabhavana[paryantaṃ] svataḥ paripācayāmi / kaḥpunarvādastvaduktavanhiḥ // parābhibhavamarṣaṇakṣāntiḥ, parīkṣayā [apakāriṣu] apradarśitakopaḥ āyudhena māṃse chinne 'pi adhyadhikāṃ kṣāntiṃ janayitvā ahaṃ śata[dhā] hastacchedakamapi śirasi vahāmi taduparyapi maitracittayuktaḥ /
+
+iti // dharmanidhyānakṣāntiḥ atigambhīre yāne atiśobhane munidharme prathamato labdhe kṣaṇamapi kiñcidasandigdhacittatvam / dharmanidhyānakṣāntividhistu parābhibhavamarṣaṇakṣāntivat / dharmābhāvaścādharo 'tra viśeṣaḥ // vīryaṃ śāntidevenoktam /
 
 [evaṃ kṣamo bhajedvīryaṃ] vīrye bodhiryataḥ sthitā /  
 na hi vīryaṃ vinā puṇyaṃ yathā vāyuṃ vinā gatiḥ //
@@ -235,45 +227,28 @@ upāyaprajñayostiṣṭham / iti /
 
 prajñā yathā pūrvoktā / katham, pratītyasamutpādena vastuprajñaptilakṣaṇatā / upāyaḥ pūrvoktavaddānādikriyā / tāvubhāvekīkṛtya deśako gururnāsti cet, svapne 'pi [na] utpadyate / evaṃ sati upāyaprajñe dve, tadbhedādvaye jāte punardānādibhede bahavo dāṣāḥ syuriti cet / nāmamātramidaṃ sarvam / upāyaprajñānidarśanaṃ saṃvṛtimātramāśritya siddhyati / [prajñā]pāramitāyāmapyuktam / danapāramitā nāmamātram / prajñāpāramitā nāmamātram / traidhātukamapi nāmamātram // iti /
 
-tadubhayaṃ nirākartumāha /  
-yato 'bhūdyacca nāma tat / ityādi /  
-pūrvaṃ parīkṣitavat dharmo nāmamātramucyate / na paramārthato bhāvo 'sti /  
-dharmatā na sa dharmo 'stīti / iti /  
-nāmamātratayā siddhaḥ, vastuśūnyatā / pratītyasamutpannaḥ saṃvṛtimātram /  
-abhūtaṃ nāma śūnyatā / ityādi /  
-saṃvṛtau nāma nimittamātram / śabdavida āhuḥ / śabdātsarvamutpannamiti / sa svayameva saṃvṛtau nāmamātraṃ siddhaḥ /
+tadubhayaṃ nirākartumāha / yato 'bhūdyacca nāma tat / ityādi / pūrvaṃ parīkṣitavat dharmo nāmamātramucyate / na paramārthato bhāvo 'sti / dharmatā na sa dharmo 'stīti / iti / nāmamātratayā siddhaḥ, vastuśūnyatā / pratītyasamutpannaḥ saṃvṛtimātram / abhūtaṃ nāma śūnyatā / ityādi / saṃvṛtau nāma nimittamātram / śabdavida āhuḥ / śabdātsarvamutpannamiti / sa svayameva saṃvṛtau nāmamātraṃ siddhaḥ /
 
-vikalpo yastathoditaḥ / ityādi /  
-nāmamātram śūnyatā, parīkṣā pūrvavatsugamā /  
-rūpaṃ taccakṣuṣekṣitam / ityādi /  
-cakṣū rūpaṃ paśyatītyādi vyākaraṇaṃ bhagavatā saṃvṛtāvuktam /
+vikalpo yastathoditaḥ / ityādi / nāmamātram śūnyatā, parīkṣā pūrvavatsugamā / rūpaṃ taccakṣuṣekṣitam / ityādi / cakṣū rūpaṃ paśyatītyādi vyākaraṇaṃ bhagavatā saṃvṛtāvuktam /
 
-mithyābhimānalokataḥ / ityādi /  
-abhimānena sattvaṃ deśakālamātrāṃ vāśritya bhagavatā varākisadṛśamuktam / paramārthastvavacanaḥ / paramārthaniścayopāyo mṛṣoktaḥ / duḥkhasatyaṃ duḥkhasamudayasatyaṃ nirodhasatyaṃ mārgasatyamityādyāryasatyāni catvāri saṃvṛtau deśitāni /
+mithyābhimānalokataḥ / ityādi / abhimānena sattvaṃ deśakālamātrāṃ vāśritya bhagavatā varākisadṛśamuktam / paramārthastvavacanaḥ / paramārthaniścayopāyo mṛṣoktaḥ / duḥkhasatyaṃ duḥkhasamudayasatyaṃ nirodhasatyaṃ mārgasatyamityādyāryasatyāni catvāri saṃvṛtau deśitāni /
 
-darśanaṃ yatpratītyajam / ityādi /  
-nāyako bhagavato vacanam / rūpaśabdādisamāgamakāmānāṃ sattvānāṃ prakāśayati / yena yān vividhairūpāyaiḥ sattvān vineyān vinayati, tān mocayitvā nayati; tena bhagavān [nāyakaḥ] /
+darśanaṃ yatpratītyajam / ityādi / nāyako bhagavato vacanam / rūpaśabdādisamāgamakāmānāṃ sattvānāṃ prakāśayati / yena yān vividhairūpāyaiḥ sattvān vineyān vinayati, tān mocayitvā nayati; tena bhagavān [nāyakaḥ] /
 
-upacārāvaniṃ satīm / ityādi /  
-saṃvṛtimāśritya prathabhūmyādyucyate / paramārthabhūmistu sūkṣmabuddhyaparyantā / kalpanāvikalaśūnyatāvediprajñā yasyāsti sa buddhimān / sa ca bhagavān /
+upacārāvaniṃ satīm / ityādi / saṃvṛtimāśritya prathabhūmyādyucyate / paramārthabhūmistu sūkṣmabuddhyaparyantā / kalpanāvikalaśūnyatāvediprajñā yasyāsti sa buddhimān / sa ca bhagavān /
 
-na cakṣū rūpamīkṣate / ityādi /  
-taimirika iva cakṣuḥ svayaṃ cakṣū rūpañca na paśyati / sa cittadharmaśca,- cittena citte dṛṣṭamātre cittaṃ na dṛśyate / tena na bhavet / samādhirājasūtre 'pyuktam /
+na cakṣū rūpamīkṣate / ityādi / taimirika iva cakṣuḥ svayaṃ cakṣū rūpañca na paśyati / sa cittadharmaśca,- cittena citte dṛṣṭamātre cittaṃ na dṛśyate / tena na bhavet / samādhirājasūtre 'pyuktam /
 
-cakṣuḥśrotraghrāṇajivhākāyamanorūpaśabdagandharasaspraṣṭavyadharmā na santi / iti /  
-tannigamayannāha /
+cakṣuḥśrotraghrāṇajivhākāyamanorūpaśabdagandharasaspraṣṭavyadharmā na santi / iti / tannigamayannāha /
 
-sarvaṃ dṛśyaṃ yat / ityādi /  
-pūrvoktamupāyaprajñobhayaikīkaraṇajñānādikamanṛtamucyate /
+sarvaṃ dṛśyaṃ yat / ityādi / pūrvoktamupāyaprajñobhayaikīkaraṇajñānādikamanṛtamucyate /
 
-lokaśca vijahāti yat / iti /  
-tadaviparītaṃ tattvam / lokaḥ prākṛtaḥ yadajānānaḥ yat- cintāpadmabhūtaṃ manasā acintyamindriyāviṣayabhūtamajñānapaṭalāndhakārapratiruddhamadṛṣṭaṃ- tyajati / [sa] paramārthaḥ atitīkṣnendriyaryajñāndṛṣṭigocaraḥ / āryaghanavyūhasūtre /
+lokaśca vijahāti yat / iti / tadaviparītaṃ tattvam / lokaḥ prākṛtaḥ yadajānānaḥ yat- cintāpadmabhūtaṃ manasā acintyamindriyāviṣayabhūtamajñānapaṭalāndhakārapratiruddhamadṛṣṭaṃ- tyajati / [sa] paramārthaḥ atitīkṣnendriyaryajñāndṛṣṭigocaraḥ / āryaghanavyūhasūtre /
 
 tattvamatyantamāścaryaṃ gambhīraṃ tadanantavat /  
 taddhi durlabhamityasmāllokasya kila buddhinā //
 
-jñānaṃ tadgocaraṃ nāsti /  
-saṃvṛtiparamārthasatya [deśanā] parivartaḥ pañcamaḥ
+jñānaṃ tadgocaraṃ nāsti / saṃvṛtiparamārthasatya [deśanā] parivartaḥ pañcamaḥ
 
 ṣaṭsu jagadgatiṣu bhavasaṅkrāntyupāyo buddhalābhakaropāyaḥ samāptaḥ //
 

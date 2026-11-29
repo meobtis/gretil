@@ -3,18 +3,17 @@ title: Tattvaratnāvaloka
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_tattvaratnAvaloka
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_tattvaratnAvaloka.xml
-source_edition: 'Janardan Pandey: Tattvaratnavaloka. Sarnath : Central Institute of
-  High Tibetan Studies (CIHTS), 1997.'
+source_edition: 'Janardan Pandey: Tattvaratnavaloka. Sarnath : Central Institute of High Tibetan Studies (CIHTS), 1997.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -26,64 +25,64 @@ Tattvaratnāvalokaḥ (Tra)
 om namaḥ śrīsadgurupādebhyaḥ /
 
 anupamasukharūpī śrīnivāso 'nivāso nirupamadaśadevīrūpavidyaḥ savidyaḥ /  
-tribhuvanahitasaukhyaprāptikāro 'vikāro jayati kamalapāṇiryāvadāśāvikāsāḥ // Tra_1 //
+tribhuvanahitasaukhyaprāptikāro 'vikāro jayati kamalapāṇiryāvadāśāvikāsāḥ // 1 //
 
 śrīmantranītigatacārucaturthasekarūpaṃ vidanti nahi ye sphuṭaśabdaśūnyam /  
-nānopadeśagaṇasaṃkulasaptabhedais teṣāṃ sphuṭāvagataye kriyate prayatnaḥ // Tra_2 //
+nānopadeśagaṇasaṃkulasaptabhedais teṣāṃ sphuṭāvagataye kriyate prayatnaḥ // 2 //
 
 saṃbhrāntabodhā nikhilā hi tīrthyās tattvasya sādhyasya ca rūpavittau /  
-tebhyaḥ prakṛṣṭaḥ kila tattvavettā vedāntavādīti[jana] pravādaḥ // Tra_3 //
+tebhyaḥ prakṛṣṭaḥ kila tattvavettā vedāntavādīti[jana] pravādaḥ // 3 //
 
 ānandarūpaṃ svavidaprakampyaṃ vedāntinaḥ sādhyamuṣanti sāntam /  
-saśrāvakākhaḍgajināśca sādhyam icchanti rūpādyupadhervirāmam // Tra_4 //
+saśrāvakākhaḍgajināśca sādhyam icchanti rūpādyupadhervirāmam // 4 //
 
 ākāraśūnyaṃ gaganendurūpaṃ pratyātmavedyaṃ karuṇārasaṃ ca /  
-sallakṣaṇairbhūṣitamarthakāri dānādiniṣyandamapetasaukhyam // Tra_5 //
+sallakṣaṇairbhūṣitamarthakāri dānādiniṣyandamapetasaukhyam // 5 //
 
 sānandasallakṣaṇamaṇḍitāṅgaṃ saṃbhujyamānaṃ daśabhūmisaṃsthaiḥ /  
-sattvārthakāri pravadanti sādhyaṃ dānadiṣaṭpāramitānayasthā // Tra_6 //
+sattvārthakāri pravadanti sādhyaṃ dānadiṣaṭpāramitānayasthā // 6 //
 
 saṃpūrya dānādiguṇānaśeṣān saṃbuddhya kṛtyaṃ sakalaṃ ca kṛtvā /  
-yabhdūtakoṭeḥ karaṇaṃ ca sākṣāt sādhyaṃ tadapyasti nirodharūpam // Tra_7 //
+yabhdūtakoṭeḥ karaṇaṃ ca sākṣāt sādhyaṃ tadapyasti nirodharūpam // 7 //
 
 svābhāṅgaṇā(nā)śleṣi tadarthakāri duḥkhaiḥ sukhaiścaiva vimuktirūpam /  
-aśītyanuvyañjanabhūṣitāṅgam apetakalpaṃ pravadanti sādhyam // Tra_8 //
+aśītyanuvyañjanabhūṣitāṅgam apetakalpaṃ pravadanti sādhyam // 8 //
 
 svadevatākāraviśeṣaśūnyaṃ prāgeva saṃbhāvya sukhaṃ sphuṭaṃ sat /  
-mahāsukhākhyaṃ jagadarthakāri cintāmaṇiprakhyamuvāca kaścit // Tra_9 //
+mahāsukhākhyaṃ jagadarthakāri cintāmaṇiprakhyamuvāca kaścit // 9 //
 
 kṛtvā sākṣāt svādhipaṃ sātarūpaṃ paścāt tyaktvā sātamātraṃ phalaṃ syāt /  
-śuddhaṃ sākṣācchakyate naiva kartuṃ tenākāro bhāvitaḥ svādhipasya // Tra_10 //
+śuddhaṃ sākṣācchakyate naiva kartuṃ tenākāro bhāvitaḥ svādhipasya // 10 //
 
 gagaṇasamaśarīraṃ lakṣaṇairbhūṣitāṅgaṃ nirupamasukhapūrṇaṃ svābhayā saṃgataṃ ca /  
-sphuradamitamunīndraḥ sarvasattvārthakāri pravadati punaranyaḥ sādhyamucchedaśūnyam // Tra_11 //
+sphuradamitamunīndraḥ sarvasattvārthakāri pravadati punaranyaḥ sādhyamucchedaśūnyam // 11 //
 
 kṛtvā sākṣāt svādhipaṃ sātarūpaṃ bhāvopekṣājñānamātraṃ phalaṃ syāt /  
-āsaṃsārasthāyi sattvārthakāri cintāratnaprakhyamekāntaśāntam // Tra_12 //
+āsaṃsārasthāyi sattvārthakāri cintāratnaprakhyamekāntaśāntam // 12 //
 
 kṛtvā sākṣānmaṇḍalaṃ sātarūpaṃ paścāttasya svecchayā nirvṛtiṃ ca /  
-sattvārthasyāpyastyabhāvo na vāsmin prādurbhāvo nirvṛtādasti yasmāt // Tra_13 //
+sattvārthasyāpyastyabhāvo na vāsmin prādurbhāvo nirvṛtādasti yasmāt // 13 //
 
 kṛtvā sphuṭaṃ rūpamabhīṣṭameṣāṃ paścānnirodhaṃ phalamāha kaścit /  
-abhinnarūpaśca yato nirodho na pakṣabhede 'pi tato 'sti bhedaḥ // Tra_14 //
+abhinnarūpaśca yato nirodho na pakṣabhede 'pi tato 'sti bhedaḥ // 14 //
 
 prajñājñānāduttaraṃ bodhicittāsvādasturyaṃ seṣa(ka)māhāvaraṃ tat /  
-yasmāt sarvo bhāvanāsu prayāso vyarthaḥ prāptastatphalasya prasiddheḥ // Tra_15 //
+yasmāt sarvo bhāvanāsu prayāso vyarthaḥ prāptastatphalasya prasiddheḥ // 15 //
 
 prajñājñānāduttaraṃ prāptarāmāsvādasturyaṃ sekamāhādhamaṃ tat /  
-yasmāt sarvo bhāvanādau prayatno buddhoddiṣṭo niṣphalaḥ saṃprasaktaḥ // Tra_16 //
+yasmāt sarvo bhāvanādau prayatno buddhoddiṣṭo niṣphalaḥ saṃprasaktaḥ // 16 //
 
 dambholibījaśrutidhautaśuddhapāthojña(ja)bhūtāṅkurabhūtapuṣṭi /  
-turīyaśasyaṃ paripākameta(ti) sphuṭaṃ caturthaṃ viduṣo 'pi gūḍham // Tra_17 //
+turīyaśasyaṃ paripākameta(ti) sphuṭaṃ caturthaṃ viduṣo 'pi gūḍham // 17 //
 
 pañcapradīpāmṛtabinducandrabhrūmadhyabindudbhavamaṇḍalāni /  
-vāyoḥ svarūpaṃ galaśuṇḍikādyam atattvarūpaṃ svayamūhanīyam // Tra_18 //
+vāyoḥ svarūpaṃ galaśuṇḍikādyam atattvarūpaṃ svayamūhanīyam // 18 //
 
 svapnendrajālapratibimbamāyāmarīcigandharvapurāmbucandraiḥ /  
-anyaiśca sarvairupamābhidheyair naivāsti sādhyaṃ kathitādihānyat // Tra_19 //
+anyaiśca sarvairupamābhidheyair naivāsti sādhyaṃ kathitādihānyat // 19 //
 
 gambhīraśūnyapratibhāsamātraśāntātisūkṣmānabhilāpyaśabdaiḥ /  
-nirlepanī[rū]panirañjanādyair bhrāntirna kāryāparasādhyasattve // Tra_20 //
+nirlepanī[rū]panirañjanādyair bhrāntirna kāryāparasādhyasattve // 20 //
 
 // tattvaratnāvalokaḥ samāptaḥ //
 

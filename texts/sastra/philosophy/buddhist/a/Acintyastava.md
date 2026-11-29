@@ -3,6 +3,7 @@ title: Acintyastava
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nAgArjuna-acintyastava
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-acintyastava.xml
@@ -12,8 +13,7 @@ contributors:
 - 'contribution to GRETIL: Richard Mahoney'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -21,181 +21,181 @@ keywords:
 # Acintyastava
 
 pratītyajānāṃ bhāvānāṃ naiḥsvābhāvyaṃ jagāda yaḥ |  
-taṃ namāmy asamajñānam acintyam anidarśanam || NagAst_01
+taṃ namāmy asamajñānam acintyam anidarśanam || 01 ||
 
 yathā tvayā mahāyāne dharmanairātmyam ātmanā |  
-viditaṃ deśitaṃ tadvad dhīmadbhyaḥ karuṇāvaśāt || NagAst_02
+viditaṃ deśitaṃ tadvad dhīmadbhyaḥ karuṇāvaśāt || 02 ||
 
 pratyayebhyaḥ samutpannam anutpannaṃ tvayoditam |  
-svabhāvena na taj jātam iti śūnyaṃ prakāśitam || NagAst_03
+svabhāvena na taj jātam iti śūnyaṃ prakāśitam || 03 ||
 
 yadvac chabdaṃ pratītyeha pratiśabdasamudbhavaḥ |  
-māyāmarīcivac cāpi tathā bhavasamudbhavaḥ || NagAst_04
+māyāmarīcivac cāpi tathā bhavasamudbhavaḥ || 04 ||
 
 māyāmarīcigandharvanagarapratibimbakāḥ |  
-yady ajātāḥ saha svapnair na syāt taddarśanādikam || NagAst_05
+yady ajātāḥ saha svapnair na syāt taddarśanādikam || 05 ||
 
 hetupratyayasaṃbhūtā yathaite kṛtakāḥ smṛtāḥ |  
-tadvat pratyayajaṃ viśvaṃ tvayoktaṃ nātha sāṃvṛtam || NagAst_06
+tadvat pratyayajaṃ viśvaṃ tvayoktaṃ nātha sāṃvṛtam || 06 ||
 
 asty etat kṛtakaṃ sarvaṃ yat kiṃcid bālalāpanam |  
-riktamuṣṭipratīkāśam ayathārthaprakāśitam || NagAst_07
+riktamuṣṭipratīkāśam ayathārthaprakāśitam || 07 ||
 
 kṛtakaṃ vastu no jātaṃ tadā kiṃ vārtamānikam |  
-kasya nāśād atītaṃ syād utpitsuḥ kim apekṣate || NagAst_08
+kasya nāśād atītaṃ syād utpitsuḥ kim apekṣate || 08 ||
 
 svasmān na jāyate bhāvaḥ parasmān nobhayād api |  
-na san nāsan na sadasan kutaḥ kasyodayas tadā || NagAst_09
+na san nāsan na sadasan kutaḥ kasyodayas tadā || 09 ||
 
 ajāte na svabhāvo 'sti kutaḥ svasmāt samudbhavaḥ |  
-svabhāvābhāvasiddhyaiva parasmād apy asaṃbhavah || NagAst_10
+svabhāvābhāvasiddhyaiva parasmād apy asaṃbhavah || 10 ||
 
 svatve sati paratvaṃ syāt paratve svatvam iṣyate |  
-āpekṣikī tayoḥ siddhiḥ pārāvāram ivoditā || NagAst_11
+āpekṣikī tayoḥ siddhiḥ pārāvāram ivoditā || 11 ||
 
 yadā nāpekṣate kiṃ cit kutaḥ kiṃ cit tadā bhavet |  
-yadā nāpekṣate dīrghaṃ kuto hrasvādikaṃ tadā || NagAst_12
+yadā nāpekṣate dīrghaṃ kuto hrasvādikaṃ tadā || 12 ||
 
 astitve sati nāstitvaṃ dīrghe hrasvaṃ tathā sati |  
-nāstitve sati cāstitvaṃ yat tasmād ubhayaṃ na sat || NagAst_13
+nāstitve sati cāstitvaṃ yat tasmād ubhayaṃ na sat || 13 ||
 
 ekatvaṃ ca tathānekam atītānāgatādi ca |  
-saṃkleśo vyavadānaṃ ca samyaṅmithyā svataḥ kutaḥ || NagAst_14
+saṃkleśo vyavadānaṃ ca samyaṅmithyā svataḥ kutaḥ || 14 ||
 
 svata eva hi yo nāsti bhāvaḥ sarvo 'sti kas tadā |  
-para ity ucyate yo 'yaṃ na vinā svasvabhāvataḥ || NagAst_15
+para ity ucyate yo 'yaṃ na vinā svasvabhāvataḥ || 15 ||
 
 na svabhāvo 'sti bhāvānāṃ parabhāvo 'sti no yadā |  
-bhāvagrahagrahāveśaḥ paratantro 'sti kas tadā || NagAst_16
+bhāvagrahagrahāveśaḥ paratantro 'sti kas tadā || 16 ||
 
 ādāv eva samaṃ jātāḥ svabhāvena ca nirvṛtāḥ |  
-anutpannāś ca tattvena tasmād dharmās tvayoditāḥ || NagAst_17
+anutpannāś ca tattvena tasmād dharmās tvayoditāḥ || 17 ||
 
 niḥsvabhāvās tvayā dhīman rūpādyāḥ saṃprakāśitāḥ |  
-phenabudbudamāyābhramarīcikadalīsamāḥ || NagAst_18
+phenabudbudamāyābhramarīcikadalīsamāḥ || 18 ||
 
 indriyair upalabdhaṃ yat tat tattvena bhaved yadi |  
-jātās tattvavido bālās tattvajñānena kiṃ tadā || NagAst_19
+jātās tattvavido bālās tattvajñānena kiṃ tadā || 19 ||
 
 jaḍatvam apramāṇatvam athāvyākṛtatām api |  
-viparītaparijñānam indriyānāṃ tvam ūcivān || NagAst_20
+viparītaparijñānam indriyānāṃ tvam ūcivān || 20 ||
 
 ajñānenāvṛto yena yathāvan na prapadyate |  
-lokas tena yathābhūtam iti matvā tvayoditam || NagAst_21
+lokas tena yathābhūtam iti matvā tvayoditam || 21 ||
 
 astīti śāśvatī dṛṣtir nāstīty ucchedadarśanam |  
-tenāntadvayanirmukto dharmo 'yaṃ deśitas tvayā || NagAst_22
+tenāntadvayanirmukto dharmo 'yaṃ deśitas tvayā || 22 ||
 
 catuṣkoṭivinirmuktās tena dharmās tvayoditāḥ |  
-vijñānasyāpy avijñeyā vācāṃ kim uta gocarāḥ || NagAst_23
+vijñānasyāpy avijñeyā vācāṃ kim uta gocarāḥ || 23 ||
 
 svapnendrajālikodbhūtaṃ dvicandrodvīkṣaṇaṃ yathā |  
-bhūtaṃ tadvastu no bhūtaṃ tathā dṛṣṭaṃ jagat tvayā || NagAst_24
+bhūtaṃ tadvastu no bhūtaṃ tathā dṛṣṭaṃ jagat tvayā || 24 ||
 
 utpannaś ca sthito naṣṭaḥ svapne yadvat sutas tathā |  
-na cotpannaḥ sthito naṣṭa ukto loko 'rthatas tvayā || NagAst_25
+na cotpannaḥ sthito naṣṭa ukto loko 'rthatas tvayā || 25 ||
 
 kāraṇāt saṃbhavo dṛṣṭo yathā svapne tathetaraḥ |  
-saṃbhavaḥ sarvabhāvānāṃ vibhavo 'pi matas tathā || NagAst_26
+saṃbhavaḥ sarvabhāvānāṃ vibhavo 'pi matas tathā || 26 ||
 
 rāgādijaṃ yathā duḥkhaṃ saṃkleśasaṃsṛtī tathā |  
-saṃbhārapūraṇān muktiḥ svapnavad bhāṣitā tvayā || NagAst_27
+saṃbhārapūraṇān muktiḥ svapnavad bhāṣitā tvayā || 27 ||
 
 jātaṃ tathaiva no jātam āgataṃ gatam ity api |  
-baddho muktas tathā jñānī dvayam icchen na tattvavit || NagAst_28
+baddho muktas tathā jñānī dvayam icchen na tattvavit || 28 ||
 
 utpattir yasya naivāsti tasya kā nirvṛtir bhavet |  
-māyāgajaprakāśatvād ādiśāntatvam arthataḥ || NagAst_29
+māyāgajaprakāśatvād ādiśāntatvam arthataḥ || 29 ||
 
 utpanno 'pi na cotpanno yadvan māyāgajo mataḥ |  
-utpannaṃ ca tathā viśvam anutpannaṃ ca tattvataḥ || NagAst_30
+utpannaṃ ca tathā viśvam anutpannaṃ ca tattvataḥ || 30 ||
 
 ameyair aprameyānāṃ pratyekaṃ nirvṛtiḥ kṛtā |  
-lokanāthair hi sattvānāṃ na kaś cin mocitaś ca taiḥ || NagAst_31
+lokanāthair hi sattvānāṃ na kaś cin mocitaś ca taiḥ || 31 ||
 
 te ca sattvāś ca no jātā ye nirvānti na te sphuṭam |  
-na kaś cin mocitaḥ kaiś cid iti proktaṃ mahāmune || NagAst_32
+na kaś cin mocitaḥ kaiś cid iti proktaṃ mahāmune || 32 ||
 
 māyākārakṛtaṃ yadvad vastuśūnyaṃ tathetarat |  
-vastuśūnyaṃ jagat sarvaṃ tvayoktaṃ kārakas tathā || NagAst_33
+vastuśūnyaṃ jagat sarvaṃ tvayoktaṃ kārakas tathā || 33 ||
 
 kārako 'pi kṛto 'nyena kṛtatvaṃ nātivartate |  
-atha vā tatkriyākartṛ kārakasya prasajyate || NagAst_34
+atha vā tatkriyākartṛ kārakasya prasajyate || 34 ||
 
 nāmamātraṃ jagat sarvam ity uccair bhāṣitaṃ tvayā |  
-abhidhānāt pṛthagbhūtam abhidheyaṃ na vidyate || NagAst_35
+abhidhānāt pṛthagbhūtam abhidheyaṃ na vidyate || 35 ||
 
 kalpanāmātram ity asmāt sarvadharmāḥ prakāśitāḥ |  
-kalpanāpy asatī proktā yayā śūnyaṃ vikalpyate || NagAst_36
+kalpanāpy asatī proktā yayā śūnyaṃ vikalpyate || 36 ||
 
 bhāvābhāvadvayātītam anatītaṃ ca kutra cit |  
-na ca jñānaṃ na ca jñeyaṃ na cāsti na ca nāsti yat || NagAst_37
+na ca jñānaṃ na ca jñeyaṃ na cāsti na ca nāsti yat || 37 ||
 
 yan na caikaṃ na cānekaṃ nobhayaṃ na ca nobhayam |  
-anālayam athāvyaktam acintyam anidarśanam || NagAst_38
+anālayam athāvyaktam acintyam anidarśanam || 38 ||
 
 yan nodeti na ca vyeti nocchedi na ca śāśvatam |  
-tad ākāśapratīkāśaṃ nākṣarajñānagocaram || NagAst_39
+tad ākāśapratīkāśaṃ nākṣarajñānagocaram || 39 ||
 
 yaḥ pratītyasamutpādaḥ śūnyatā saiva te matā |  
-tathāvidhaś ca saddharmas tatsamaś ca tathāgataḥ || NagAst_40
+tathāvidhaś ca saddharmas tatsamaś ca tathāgataḥ || 40 ||
 
 tat tattvaṃ paramārtho 'pi tathatā dravyam iṣyate |  
-bhūtaṃ tad avisaṃvādi tadbodhād buddha ucyate || NagAst_41
+bhūtaṃ tad avisaṃvādi tadbodhād buddha ucyate || 41 ||
 
 buddhānāṃ sattvadhātoś ca tenābhinnatvam arthataḥ |  
-ātmanaś ca pareṣāṃ ca samatā tena te matā || NagAst_42
+ātmanaś ca pareṣāṃ ca samatā tena te matā || 42 ||
 
 bhāvebhyaḥ śūnyatā nānyā na ca bhāvo 'sti tāṃ vinā |  
-tasmāt pratītyajā bhāvās tvayā śūnyāḥ prakāśitāḥ || NagAst_43
+tasmāt pratītyajā bhāvās tvayā śūnyāḥ prakāśitāḥ || 43 ||
 
 hetupratyayasaṃbhūtā paratantrā ca saṃvṛtiḥ |  
-paratantra iti proktaḥ paramārthas tv akṛtrimaḥ || NagAst_44
+paratantra iti proktaḥ paramārthas tv akṛtrimaḥ || 44 ||
 
 svabhāvaḥ prakṛtis tattvaṃ dravyaṃ vastu sad ity api |  
-nāsti vai kapito bhāvo paratantras tu vidyate || NagAst_45
+nāsti vai kapito bhāvo paratantras tu vidyate || 45 ||
 
 astīti kalpite bhāve samāropas tvayoditaḥ |  
-nāstīti kṛtakocchedād ucchedaś ca prakāśitaḥ || NagAst_46
+nāstīti kṛtakocchedād ucchedaś ca prakāśitaḥ || 46 ||
 
 tattvajñānena nocchedo na ca śāśvatatā matā |  
-vastuśūnyaṃ jagat sarvaṃ marīcipratimaṃ matam || NagAst_47
+vastuśūnyaṃ jagat sarvaṃ marīcipratimaṃ matam || 47 ||
 
 mṛgatṛṣṇājalaṃ yadvan nocchedi na ca śāśvatam |  
-tadvat sarvaṃ jagat proktaṃ nocchedi na ca śāśvatam || NagAst_48
+tadvat sarvaṃ jagat proktaṃ nocchedi na ca śāśvatam || 48 ||
 
 dravyam utpadyate yasya tasyocchedādikaṃ bhavet |  
-antavān nāntavāṃś cāpi lokas tasya prasajyate || NagAst_49
+antavān nāntavāṃś cāpi lokas tasya prasajyate || 49 ||
 
 jñāne sati yathā jñeyaṃ jñeye jñānaṃ tathā sati |  
-yatrobhayam anutpannam iti buddhaṃ tadāsti kim || NagAst_50
+yatrobhayam anutpannam iti buddhaṃ tadāsti kim || 50 ||
 
 iti māyādidṛṣtāntaiḥ sphuṭam uktvā bhiṣagvaraḥ |  
-deśayām āsa saddharmaṃ sarvadṛṣṭicikitsakam || NagAst_51
+deśayām āsa saddharmaṃ sarvadṛṣṭicikitsakam || 51 ||
 
 etat tat paramaṃ tattvaṃ niḥsvabhāvārthadeśanā |  
-bhāvagrahagṛhītānāṃ cikitseyam anuttarā || NagAst_52
+bhāvagrahagṛhītānāṃ cikitseyam anuttarā || 52 ||
 
 dharmayājñika tenaiva dharmayajño niruttaraḥ |  
-abhīkṣṇam iṣṭas trailokye niṣkapāṭo nirargalaḥ || NagAst_53
+abhīkṣṇam iṣṭas trailokye niṣkapāṭo nirargalaḥ || 53 ||
 
 vastugrāhabhayocchedī kutīrthyamṛgabhīkaraḥ |  
-nairātmyasiṃhanādo 'yam adbhuto naditas tvayā || NagAst_54
+nairātmyasiṃhanādo 'yam adbhuto naditas tvayā || 54 ||
 
 śūnyatādharmagambhīrā dharmabherī parāhatā |  
-naiḥsvābhāvyamahānādo dharmaśaṅkhaḥ prapūritaḥ || NagAst_55
+naiḥsvābhāvyamahānādo dharmaśaṅkhaḥ prapūritaḥ || 55 ||
 
 dharmayautukam ākhyātaṃ buddhānāṃ śāsanāmṛtam |  
-nītārtham iti nirdiṣṭaṃ dharmāṇāṃ śūnyataiva hi || NagAst_56
+nītārtham iti nirdiṣṭaṃ dharmāṇāṃ śūnyataiva hi || 56 ||
 
 yā tūtpādanirodhādisattvajīvādideśanā |  
-neyārthā ca tvayā nātha bhāṣitā saṃvṛtiś ca sā || NagAst_57
+neyārthā ca tvayā nātha bhāṣitā saṃvṛtiś ca sā || 57 ||
 
 prajñāpāramitāmbhodher yo 'tyantam pāram āgataḥ |  
-sa puṇyaguṇaratnāḍhyas tvadguṇārṇavapāragaḥ || NagAst_58
+sa puṇyaguṇaratnāḍhyas tvadguṇārṇavapāragaḥ || 58 ||
 
 iti stutvā jagannātham acintyam anidarśanam |  
-yad avāptaṃ mayā puṇyaṃ tenāstu tvatsamaṃ jagat || NagAst_59
+yad avāptaṃ mayā puṇyaṃ tenāstu tvatsamaṃ jagat || 59 ||
 
 || ity acintyastavaḥ samāptaḥ ||
 

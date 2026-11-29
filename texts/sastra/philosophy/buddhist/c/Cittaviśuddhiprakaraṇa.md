@@ -3,6 +3,7 @@ title: Cittaviśuddhiprakaraṇa
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_Aryadeva-cittavizuddhiprakaraNa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Aryadeva-cittavizuddhiprakaraNa.xml
@@ -13,8 +14,7 @@ contributors:
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -24,406 +24,406 @@ keywords:
 Cittaviśuddhiprakaraṇa (Cvp)
 
 [anādinidhanaṃ śāntaṃ bhāvābhāvavivarjitam /  
-nirvikalpaṃ nirālambamanavasthitamadvayam // Cvp_1 //
+nirvikalpaṃ nirālambamanavasthitamadvayam // 1 //
 
 adṛṣṭāntamanākhyānamacintyamanidarśanam /  
-anāśrayāpratiṣṭhānaṃ nirvikāramasaṃskṛtam // Cvp_2 //
+anāśrayāpratiṣṭhānaṃ nirvikāramasaṃskṛtam // 2 //
 
 sarveṣāmāśrayaṃ buddhaṃ karuṇāmayavigraham /  
-nānādhimuktasattvānāṃ nānopāyapradarśakam // Cvp_3 //
+nānādhimuktasattvānāṃ nānopāyapradarśakam // 3 //
 
 mahārāgaṃ namaskṛtya padmanarteśvaraṃ prabhum /  
-iha stokaṃ pravakṣyāmi svacittapratyavekṣaṇāt // Cvp_4 //
+iha stokaṃ pravakṣyāmi svacittapratyavekṣaṇāt // 4 //
 
 yogācārasya nayataḥ sarvameva suniścitam /  
-tatsarvamiha vaktavyaṃ tasmādevatsamācaret] // Cvp_5 //
+tatsarvamiha vaktavyaṃ tasmādevatsamācaret] // 5 //
 
 yena yena hi bandhyante jantavo raudrakarmaṇā /  
-sopāyena tu tenaiva mucyante bhavabandhanāt // Cvp_6 //
+sopāyena tu tenaiva mucyante bhavabandhanāt // 6 //
 
 [viśuddhereva sattvasya viśuddhaṃ jāyate phalam] /  
-mahāyāne suvispaṣṭamuktametatsuvistaram // Cvp_7 //
+mahāyāne suvispaṣṭamuktametatsuvistaram // 7 //
 
 dharmapudgalanairātmyaṃ cittamātraṃ jagau muniḥ /  
-tato 'pi sarvamutpannamāgamātyanukūlakam // Cvp_8 //
+tato 'pi sarvamutpannamāgamātyanukūlakam // 8 //
 
 bhāvagrāhagrahāveśagṛhītānpraticoditaḥ /  
-āgame 'pi hi suvyakto vistaraḥ karuṇātmanā // Cvp_9 //
+āgame 'pi hi suvyakto vistaraḥ karuṇātmanā // 9 //
 
 manaḥpūrvaṅgamā dharmā manaḥśreṣṭhā manojavāḥ /  
-manasā hi prasannena bhāṣate vā karoti vā // Cvp_10 //
+manasā hi prasannena bhāṣate vā karoti vā // 10 //
 
 svapitā bhikṣuṇā vṛddhaḥ śīghraṃ gaccheti preritaḥ /  
-patanācca mṛte tasminnānantaryeṇa yujyate // Cvp_11 //
+patanācca mṛte tasminnānantaryeṇa yujyate // 11 //
 
 sumlānenārhatādioṣṭo maṅgalaṃ paripīḍaya /  
-upasthāyakabhikṣuḥ sa mṛte tasminna doṣabhāk // Cvp_12 //
+upasthāyakabhikṣuḥ sa mṛte tasminna doṣabhāk // 12 //
 
 andhasaṃjñayā nāndhāṃstu mārayandoṣamaśrute /  
-ityuktaṃ vinaye vyaktaṃ na doṣo 'duṣṭacetasām // Cvp_13 //
+ityuktaṃ vinaye vyaktaṃ na doṣo 'duṣṭacetasām // 13 //
 
 na stūpakhanane doṣastatsaṃskāradhiyā yataḥ /  
-kevalaṃ puṇyarāśiḥ syādupānantaryakāraṇāt // Cvp_14 //
+kevalaṃ puṇyarāśiḥ syādupānantaryakāraṇāt // 14 //
 
 upānadyugalaṃ dattvā munermūrdhni śubhāśayāt /  
-apanīya tathā cāndho rājyaṃ phalamavāpnutaḥ // Cvp_15 //
+apanīya tathā cāndho rājyaṃ phalamavāpnutaḥ // 15 //
 
 tasmādāśayamūlā hi pāpapuṇyavyavasthitiḥ /  
-ityuktamāgame yasmānnāpattiḥ śubhacetasām // Cvp_16 //
+ityuktamāgame yasmānnāpattiḥ śubhacetasām // 16 //
 
 svādhidaivatayogātmā jagadarthakvatodyamaḥ /  
-bhuñjāno viṣayān yogī mucyate na ca lipyate // Cvp_17 //
+bhuñjāno viṣayān yogī mucyate na ca lipyate // 17 //
 
 yathaiva viṣatattvajño viṣamālokya bhakṣayan /  
-kevalaṃ muhyate nāsau rogamuktaśca jāyate // Cvp_18 //
+kevalaṃ muhyate nāsau rogamuktaśca jāyate // 18 //
 
 māyāmarīcigandharvanagarasvaprasannibham /  
-jagatsarvaṃ samālokya kiṃ kathaṃ kena bhujyate // Cvp_19 //
+jagatsarvaṃ samālokya kiṃ kathaṃ kena bhujyate // 19 //
 
 bālā rajyanti rūpeṣu vairāgyaṃ yānti madhyamāḥ /  
-svabhāvajñā vimucyante rūpasyottamabuddhayaḥ // Cvp_20 //
+svabhāvajñā vimucyante rūpasyottamabuddhayaḥ // 20 //
 
 vicintya samayaṃ sarvaṃ devatāpūjanāvidhim /  
-śuddhamālokya niḥśaṅkaṃ bhoktavyaṃ mantracoditam // Cvp_21 //
+śuddhamālokya niḥśaṅkaṃ bhoktavyaṃ mantracoditam // 21 //
 
 śodhyaṃ bodhyaṃ tathā dīpyamakṣaratrayayogataḥ /  
-aṅguṣṭhānāmikāgrābhyāṃ prīṇayecca tathāgatān // Cvp_22 //
+aṅguṣṭhānāmikāgrābhyāṃ prīṇayecca tathāgatān // 22 //
 
 yatsatyamiti bālānāṃ tanmithyā khalu yoginām /  
-gacchannantamanenaiva na baddho na ca mucyate // Cvp_23 //
+gacchannantamanenaiva na baddho na ca mucyate // 23 //
 
 saṃsāraṃ caiva nirvāṇaṃ manyante 'tattvadarśinaḥ /  
-na saṃsāraṃ na nirvāṇaṃ manyante 'tattvadarśinaḥ // Cvp_24 //
+na saṃsāraṃ na nirvāṇaṃ manyante 'tattvadarśinaḥ // 24 //
 
 vikalpo hi mahāgrāhaḥ saṃsārodadhipātakaḥ /  
-avikalpā mahātmāno mucyante bhavabandhanāt // Cvp_25 //
+avikalpā mahātmāno mucyante bhavabandhanāt // 25 //
 
 śaṅkāviṣeṇa bādhyante viṣeṇeva pṛthagjanāḥ /  
-tāmevotkhātya nirmūlaṃ vicaretkaruṇātmakaḥ // Cvp_26 //
+tāmevotkhātya nirmūlaṃ vicaretkaruṇātmakaḥ // 26 //
 
 yathaiva sphaṭikaḥ svacchaḥ pararāgeṇa rajyate /  
-tathaiva cittaratnaṃ tu kalpanārāgarañjitam // Cvp_27 //
+tathaiva cittaratnaṃ tu kalpanārāgarañjitam // 27 //
 
 prakṛtyā kalpanārāgairviviktaṃ cittaratnakam /  
-ādiśuddhamanutpannaṃ niḥsvabhāvamanāvilam // Cvp_28 //
+ādiśuddhamanutpannaṃ niḥsvabhāvamanāvilam // 28 //
 
 tattadyatnena kartavyaṃ yadyadbālairvigarhitam /  
-svādhidaivatayogena cittanirmalakāraṇāt // Cvp_29 //
+svādhidaivatayogena cittanirmalakāraṇāt // 29 //
 
 rāgāgniviṣasaṃmugdhā yogināṃ śubhacetasā /  
-kāmitāḥ khalu kāminyaḥ kāmamokṣaphalāvahāḥ // Cvp_30 //
+kāmitāḥ khalu kāminyaḥ kāmamokṣaphalāvahāḥ // 30 //
 
 yathā svagarūḍaṃ dhyātvā viṣamākṛṣya saṃpiban /  
-karoti nirviṣaṃ sādhyaṃ na viṣeṇābhibhūyate // Cvp_31 //
+karoti nirviṣaṃ sādhyaṃ na viṣeṇābhibhūyate // 31 //
 
 dvādaśayojanavyāsaṃ cakraṃ vai śirasi bhramat /  
-bodhicittaṃ samutpādya apanītamiti śrutiḥ // Cvp_32 //
+bodhicittaṃ samutpādya apanītamiti śrutiḥ // 32 //
 
 bodhicittaṃ samutpādya sambodhau kṛtacetasā /  
-tatrāsti yanna kartavyaṃ jagadudvaraṇāśayā // Cvp_33 //
+tatrāsti yanna kartavyaṃ jagadudvaraṇāśayā // 33 //
 
 ādiśuddhamanutpannaṃ niḥsvabhāvamanāvilam /  
-jagadbhāvena sampaśyanna baddho na ca mucyate // Cvp_34 //
+jagadbhāvena sampaśyanna baddho na ca mucyate // 34 //
 
 vicintya vidhivadyogī devatāguṇavistaram /  
-rajyate rāgacittena rāgabhogeṇa mucyate // Cvp_35 //
+rajyate rāgacittena rāgabhogeṇa mucyate // 35 //
 
 kiṃ kurmaḥ kutra vai labhyā vicitrā bhāvaśaktayaḥ /  
-viṣākrānto yathā kaścidviṣeṇaiva tu nirviṣaḥ // Cvp_36 //
+viṣākrānto yathā kaścidviṣeṇaiva tu nirviṣaḥ // 36 //
 
 karṇājjalaṃ jalenaiva kaṇṭakenaiva kaṇṭakam /  
-rāgeṇaiva tathārāgamudvaranti maṇīṣiṇaḥ // Cvp_37 //
+rāgeṇaiva tathārāgamudvaranti maṇīṣiṇaḥ // 37 //
 
 yathaiva rajako vastraṃ malenaiva tu nirmalam /  
-kuryādvijñastathātmānaṃ malenaiva tu nirmalam // Cvp_38 //
+kuryādvijñastathātmānaṃ malenaiva tu nirmalam // 38 //
 
 yathā bhavati saṃśuddho rajonirghṛṣṭadarpaṇaḥ /  
-sevitastu tathā vijñairdoṣo doṣavināśanaḥ // Cvp_39 //
+sevitastu tathā vijñairdoṣo doṣavināśanaḥ // 39 //
 
 lohapiṇḍo jale kṣipto majjatyeva tu kevalam /  
-pātrīkṛto sa evāndhaṃ tārayettarati svayam // Cvp_40 //
+pātrīkṛto sa evāndhaṃ tārayettarati svayam // 40 //
 
 tavdatpātrīkṛtaṃ cittaṃ prajñopāyavidhānataḥ /  
-bhuñjāno mucyate kāmo mocayatyaparānapi // Cvp_41 //
+bhuñjāno mucyate kāmo mocayatyaparānapi // 41 //
 
 durvijñaiḥ sevitaḥ kāmaḥ kāmo bhavati bandhanam /  
-sa eva sevito vijñaiḥ kāmo mokṣaprasādhakaḥ // Cvp_42 //
+sa eva sevito vijñaiḥ kāmo mokṣaprasādhakaḥ // 42 //
 
 prasiddhaṃ sakale loke kṣīraṃ viṣavināśanam /  
-tadeva phaṇibhiḥ pītaṃ sutarāṃ viṣavardhanam // Cvp_43 //
+tadeva phaṇibhiḥ pītaṃ sutarāṃ viṣavardhanam // 43 //
 
 jale kṣīraṃ yathāviṣṭaṃ haṃso pibati paṇḍitaḥ /  
-saviṣān viṣāyāṃstadvad bhuktvā muktaśca paṇḍitaḥ // Cvp_44 //
+saviṣān viṣāyāṃstadvad bhuktvā muktaśca paṇḍitaḥ // 44 //
 
 yathaiva vidhivadbhuktaṃ viṣamapyamṛtāyate /  
-durbhuktaṃ ghṛtapūrādi bālānāntu viṣāyate // Cvp_45 //
+durbhuktaṃ ghṛtapūrādi bālānāntu viṣāyate // 45 //
 
 idameva hi yaccittaṃ śodhitaṃ hetubhiḥ śubhaiḥ /  
-nirvikalpaṃ nirālambaṃ bhāti prakṛtinirmalam // Cvp_46 //
+nirvikalpaṃ nirālambaṃ bhāti prakṛtinirmalam // 46 //
 
 yathā vahniḥ kṛśopyeṣa tailavartyādisaṃskṛtaḥ /  
-dīpo nirmalaniṣkampaḥ sthirastimiranāśanaḥ // Cvp_47 //
+dīpo nirmalaniṣkampaḥ sthirastimiranāśanaḥ // 47 //
 
 vaṭabījaṃ yathā sūkṣmaṃ sahakārasamanvitam /  
-śākhāmūlaphalopetaṃ mahāvṛkṣavidhāyakam // Cvp_48 //
+śākhāmūlaphalopetaṃ mahāvṛkṣavidhāyakam // 48 //
 
 haridrācūrṇasaṃyogādvarṇāntaramiti smṛtam /  
-prajñopāyasamāyogāddharmadhātuṃ tathā viduḥ // Cvp_49 //
+prajñopāyasamāyogāddharmadhātuṃ tathā viduḥ // 49 //
 
 ghṛtaṃ ca madhusaṃyuktaṃ samāṃśaṃ viṣatāṃ vrajet /  
-tadeva vidhivadbhuiktamutkṛṣṭaṃ tu rasāyanam // Cvp_50 //
+tadeva vidhivadbhuiktamutkṛṣṭaṃ tu rasāyanam // 50 //
 
 rasaghṛṣṭaṃ yathā tāmraṃ nirdoṣaṃ kāñcanaṃ bhavet /  
-jñānaśuddhyā tathā kleśāḥ samyak kalyāṇakārakāḥ // Cvp_51 //
+jñānaśuddhyā tathā kleśāḥ samyak kalyāṇakārakāḥ // 51 //
 
 hīnayānābhirūḍhānāṃ mṛtyuśaṅkā pade pade /  
-saṃgrāmajayacittastu dūra eva vyavasthitaḥ // Cvp_52 //
+saṃgrāmajayacittastu dūra eva vyavasthitaḥ // 52 //
 
 mahāyānābhirūḍhastu karuṇādharmavarmitaḥ /  
-prajñātantudhanurbāṇo jagaduḍvaraṇāśayaḥ // Cvp_53 //
+prajñātantudhanurbāṇo jagaduḍvaraṇāśayaḥ // 53 //
 
 mahāsattvo mahopāyaḥ sthirabudviratandritaḥ /  
-jitvā dustarasaṅgrāmaṃ tārayedaparānapi // Cvp_54 //
+jitvā dustarasaṅgrāmaṃ tārayedaparānapi // 54 //
 
 paśavo 'pi hi kliśyante svārthamātraparāyaṇāḥ /  
-jagadarthavidhātāro dhanyāste viralā janāḥ // Cvp_55 //
+jagadarthavidhātāro dhanyāste viralā janāḥ // 55 //
 
 śītavātādiduḥkhāni sahante svārthalampaṭāḥ /  
-jagadarthapravṛttāste na sahante kathaṃ nu te // Cvp_56 //
+jagadarthapravṛttāste na sahante kathaṃ nu te // 56 //
 
 nārakāṇyapi duḥkhāni soḍhavyāni kṛpālubhiḥ /  
-śītavātādiduḥkhāni kastānyapi vicārayet // Cvp_57 //
+śītavātādiduḥkhāni kastānyapi vicārayet // 57 //
 
 na kaṣṭakalpanāṃ kuryānnopavāsena ca kriyām /  
-snānaṃ śaucaṃ na caivātra grāmadharmaṃ vivarjayet // Cvp_58 //
+snānaṃ śaucaṃ na caivātra grāmadharmaṃ vivarjayet // 58 //
 
 nakhadantāsthimajjānaḥ pituḥ śukravikārajāḥ /  
-māṃsaśoṇitakeśādi mātṛśoṇitasambhavam // Cvp_59 //
+māṃsaśoṇitakeśādi mātṛśoṇitasambhavam // 59 //
 
 itthamaśucisambhūtaḥ piṇḍo yo 'śucipūritaḥ /  
-kathaṃ saṃstādṛśaḥ kāyo gaṅgāsnānena śudhyati // Cvp_60 //
+kathaṃ saṃstādṛśaḥ kāyo gaṅgāsnānena śudhyati // 60 //
 
 na hyaśucirghaṭastoyaiḥ kṣālito 'pi punaḥ punaḥ /  
-tadvadaśucisampūrṇaḥ piṇḍo 'pi na viśudhyati // Cvp_61 //
+tadvadaśucisampūrṇaḥ piṇḍo 'pi na viśudhyati // 61 //
 
 pratarannapi gaṅgāyāṃ naiva śvā śuddhimarhati /  
-taddadvarmadhiyāṃ puṃsāṃ tīrthasnānaṃ tu niṣphalam // Cvp_62 //
+taddadvarmadhiyāṃ puṃsāṃ tīrthasnānaṃ tu niṣphalam // 62 //
 
 dharmo yadi bhavetsnānātkaivartānāṃ kṛtārthatā /  
-naktandivaṃ jalasthānāṃ matsyādīnāṃ tu kā kathā // Cvp_63 //
+naktandivaṃ jalasthānāṃ matsyādīnāṃ tu kā kathā // 63 //
 
 pāpakṣayo 'pi snānena naiva syāditi niścayaḥ /  
-yato rāgādivṛddhistu dṛśyate tīrthasevinām // Cvp_64 //
+yato rāgādivṛddhistu dṛśyate tīrthasevinām // 64 //
 
 rāgo dveṣaśca mohaśca īrṣyā tṛṣṇā ca sarvadā /  
-pāpānāṃ mūlamākhyātaṃ naiṣāṃ snānena śodhanam // Cvp_65 //
+pāpānāṃ mūlamākhyātaṃ naiṣāṃ snānena śodhanam // 65 //
 
 ātmātmīyagrahādete sambhavantīha janminaḥ /  
-avidyāhetukaḥ so 'pi sāvidyā bhrāntiriṣyate // Cvp_66 //
+avidyāhetukaḥ so 'pi sāvidyā bhrāntiriṣyate // 66 //
 
 raupyabuddhiryathā śuktau śuktidṛṣṭau nivartate /  
-nairātmyadarśanātsāpi nirmūlamavasīdati // Cvp_67 //
+nairātmyadarśanātsāpi nirmūlamavasīdati // 67 //
 
 sarpabuddhiryathā rajjau rajjudṛṣṭau nivartate /  
-sarpabuddhiḥ punastatra naiva syādiha janmani // Cvp_68 //
+sarpabuddhiḥ punastatra naiva syādiha janmani // 68 //
 
 sattvabuddhistathātrāpi vajrajñānānnivartate /  
-na bhāvaḥ sambhavettatra dagdhabīja ivāṅkuraḥ // Cvp_69 //
+na bhāvaḥ sambhavettatra dagdhabīja ivāṅkuraḥ // 69 //
 
 nairātmyaśucisaṅgātaḥ piṇḍaḥ prakṛtinirmalaḥ /  
-tasya santāpane dharmaḥ kaṣṭaṃ bālairvikalpitaḥ // Cvp_70 //
+tasya santāpane dharmaḥ kaṣṭaṃ bālairvikalpitaḥ // 70 //
 
 candrodayavyayañjāpi apekṣya tithikalpanā /  
-sūryodayavyayenāpi divārātrivyavasthitiḥ // Cvp_71 //
+sūryodayavyayenāpi divārātrivyavasthitiḥ // 71 //
 
 pūrvādivyavahāro 'pi kalpanāpekṣayā kṛtaḥ /  
-grahanakṣatrarāśyādi sarvalokairvikalpitam // Cvp_72 //
+grahanakṣatrarāśyādi sarvalokairvikalpitam // 72 //
 
 śītoṣṇavarṣaṇāpekṣā tathaiva ṛtukalpanā /  
-svakarmaphalabhogo 'yaṃ śubhāśubhagrahoditaḥ // Cvp_73 //
+svakarmaphalabhogo 'yaṃ śubhāśubhagrahoditaḥ // 73 //
 
 avidyākardamāliptaṃ cittacintāmaṇiṃ pumān /  
-pravṛttaḥ kṣālituṃ vidvān ko 'vidyāṃ vṛṃhayetpunaḥ // Cvp_74 //
+pravṛttaḥ kṣālituṃ vidvān ko 'vidyāṃ vṛṃhayetpunaḥ // 74 //
 
 na grahatithinakṣatradeśakālādyapekṣaṇam /  
-viharennirvikalpastu nirnimittamaśaṅkitaḥ // Cvp_75 //
+viharennirvikalpastu nirnimittamaśaṅkitaḥ // 75 //
 
 yadyadindriyamārgatvaṃ yāyāttattatsvabhāvataḥ /  
-susamāhitayogena sarvaṃ buddhamayaṃ vadet // Cvp_76 //
+susamāhitayogena sarvaṃ buddhamayaṃ vadet // 76 //
 
 cakṣurvairocano buddhaḥ śravaṇaṃ vajrasūryakaḥ /  
-ghrāṇaṃ ca paramāśvastu padmanarteśvaro mukham // Cvp_77 //
+ghrāṇaṃ ca paramāśvastu padmanarteśvaro mukham // 77 //
 
 kāyaḥ śrīheruko rājā vajrasattvaśca mānasam /  
-evaṃ samyak sadā yogī vicaretkaruṇātmakaḥ // Cvp_78 //
+evaṃ samyak sadā yogī vicaretkaruṇātmakaḥ // 78 //
 
 siddhāntī nirvikalpo 'sau sthirakalpastu dhīdhanaḥ /  
-yatheṣṭaceṣṭāvyāpāraḥ sarvabhuk sarvakṛttathā // Cvp_79 //
+yatheṣṭaceṣṭāvyāpāraḥ sarvabhuk sarvakṛttathā // 79 //
 
 sarvakāmakriyākārī yathārucitaceṣṭitaḥ /  
-utthito vā niṣaṇo vā caṅkramanvā svapaṃstathā // Cvp_80 //
+utthito vā niṣaṇo vā caṅkramanvā svapaṃstathā // 80 //
 
 amaṇḍalapraviṣṭo vā sarvāvaraṇavānapi /  
-svādhidaivatayogātmā mandapuṇyo 'pi sidhyati // Cvp_81 //
+svādhidaivatayogātmā mandapuṇyo 'pi sidhyati // 81 //
 
 anena sarvasauritvaṃ sarvabuddhatvameva vā /  
-janmanīhaiva tattvajñaḥ samprāpnoti na saṃśayaḥ // Cvp_82 //
+janmanīhaiva tattvajñaḥ samprāpnoti na saṃśayaḥ // 82 //
 
 yathā prākṛtalokena yogiloko na bādhyate /  
-bādhyante dhīviśeṣeṇa yogino 'pyuttarottaraiḥ // Cvp_83 //
+bādhyante dhīviśeṣeṇa yogino 'pyuttarottaraiḥ // 83 //
 
 mahāprajñāmahopāyamahākṛpādhimokṣataḥ /  
-mahāyānasamuddiṣṭaṃ mahāsattvasya gocaram // Cvp_84 //
+mahāyānasamuddiṣṭaṃ mahāsattvasya gocaram // 84 //
 
 yatkalpānāmasaṃkhyeyairna prāptaṃ bahubhirmatam /  
-janmanyatraiva buddhatvaṃ prāpyate nātra saṃśayaḥ // Cvp_85 //
+janmanyatraiva buddhatvaṃ prāpyate nātra saṃśayaḥ // 85 //
 
 mahāyānasya māhātmyaṃ puṇyajñānena sambhṛtam /  
-sarvajñatvaṃ padaṃ ramyaṃ sadyo janmani labhyate // Cvp_86 //
+sarvajñatvaṃ padaṃ ramyaṃ sadyo janmani labhyate // 86 //
 
 āgamaśruticintā tu mahāyāne na gṛhyate /  
-āśayānuśayābhedād yānābhedaḥ prakāśyate // Cvp_87 //
+āśayānuśayābhedād yānābhedaḥ prakāśyate // 87 //
 
 anya evādhimokṣo 'yaṃ tathānyā bodhicārikā /  
-anyā cittaviśuddhiśca phalamandhadihocyate // Cvp_88 //
+anyā cittaviśuddhiśca phalamandhadihocyate // 88 //
 
 samīpe nirmalādarśe rūpaṃ nirmalacakṣuṣaḥ /  
-yathā bhāti suvispaṣṭaṃ svacchaprakṛtinirmalam // Cvp_89 //
+yathā bhāti suvispaṣṭaṃ svacchaprakṛtinirmalam // 89 //
 
 vidhūtakalpanājālaviṣpraṣṭaśuddhacetasāṃ /  
-yogināñca tathā jñānaṃ prajñānirmaladarpaṇaiḥ // Cvp_90 //
+yogināñca tathā jñānaṃ prajñānirmaladarpaṇaiḥ // 90 //
 
 sūryakāntisamāśliṣṭasūryakāntamaṇau yathā /  
-sahasā prajvalatyagniḥ samathaḥ svārthasādhane // Cvp_91 //
+sahasā prajvalatyagniḥ samathaḥ svārthasādhane // 91 //
 
 apāstakalpanājālaṃ sūryakāntanibhaṃ manaḥ /  
-prajñāsūryāṃ śusaṃśliṣṭaṃ tadvajjvalati yoginām // Cvp_92 //
+prajñāsūryāṃ śusaṃśliṣṭaṃ tadvajjvalati yoginām // 92 //
 
 kāṣṭhadvayanigharṣeṇa yathā jvalati pāvakaḥ /  
 ādimadhyāntasaṃśuddhaḥ sarvavastuprakāśakaḥ /  
-prajñopāyasamāyogādyogijñānaṃ tathā viduḥ // Cvp_93 //
+prajñopāyasamāyogādyogijñānaṃ tathā viduḥ // 93 //
 
 yathaivaikaḥ pradīpo 'yaṃ varttyantarasamāśritaḥ /  
-yathāsvārthaṃ yathāsthānaṃ karotyuccaiḥ prakāśanam // Cvp_94 //
+yathāsvārthaṃ yathāsthānaṃ karotyuccaiḥ prakāśanam // 94 //
 
 sphuraṇānantamūrtistu prajñopāyavibhāvanaiḥ /  
-nānādhimuktasattvānāṃ yathākṛtyamanuṣṭhayet // Cvp_95 //
+nānādhimuktasattvānāṃ yathākṛtyamanuṣṭhayet // 95 //
 
 vidhi jñohi yathā kaścitkṣīrādamṛtamuddharet /  
-nirdoṣaṃ śītalaṃ hṛdyaṃ sarvavyādhivināśanam // Cvp_96 //
+nirdoṣaṃ śītalaṃ hṛdyaṃ sarvavyādhivināśanam // 96 //
 
 prajñākṣīramahopāyādvidhivanmathanotthitaḥ /  
-viśuddhadharmadhātuḥ sa sukhāsukhavināśanaḥ // Cvp_97 //
+viśuddhadharmadhātuḥ sa sukhāsukhavināśanaḥ // 97 //
 
 yathā latā samudbhūtā phalapuṣpasamanvitā /  
-tathaikakṣaṇasambodhiḥ sambhāradvayasaṃyutā // Cvp_98 //
+tathaikakṣaṇasambodhiḥ sambhāradvayasaṃyutā // 98 //
 
 [vaśadveṣagatistambha] varṣaṇākarṣaṇādikam /  
-madyamāṃsarato yogī kurvannāpyupalipyate // Cvp_99 //
+madyamāṃsarato yogī kurvannāpyupalipyate // 99 //
 
 [hastakaṅkaṇabimbāya ki]mādarśaḥ samīkṣyate /  
-mahāyāne yato 'dyāpi mantrasāmarthyadarśanam // Cvp_100 //
+mahāyāne yato 'dyāpi mantrasāmarthyadarśanam // 100 //
 
 mātṛduhitṛsambandha[stattvato 'tra na kalpyate /  
-bhagnāyodhūpavarttīva] jagadāha tathāgataḥ // Cvp_101 //
+bhagnāyodhūpavarttīva] jagadāha tathāgataḥ // 101 //
 
 pañcabhūtātmakaṃ śukraṃ śoṇitañcāpi tādṛśam /  
-tanmayaḥ khalu piṇḍo 'yaṃ ko vipraḥ kaśca vāntyajaḥ // Cvp_102 //
+tanmayaḥ khalu piṇḍo 'yaṃ ko vipraḥ kaśca vāntyajaḥ // 102 //
 
 [pañcaskandhātmakaṃ sarvaṃ]śarīraṃ khalu bhikṣavaḥ /  
-anityaṃ duḥkhaśūnyañca na jātirna ca jātimān // Cvp_103 //
+anityaṃ duḥkhaśūnyañca na jātirna ca jātimān // 103 //
 
 kaivarttīgarbhambhūtaḥ kaściñcā[ṇḍālajātimān /  
-tapasā brāhmaṇo jātastasmājjātirakāraṇam // Cvp_104 //
+tapasā brāhmaṇo jātastasmājjātirakāraṇam // 104 //
 
 svasāraṃ mātaraṃ śvaśrūṃ svaputrīṃ bhāgineyikām /  
-brāhmaṇīṃ kṣatriyāṃ vaiśyāṃ vidhijñānena śūdrikām] // Cvp_105 //
+brāhmaṇīṃ kṣatriyāṃ vaiśyāṃ vidhijñānena śūdrikām] // 105 //
 
 ekāṅgavikalāṃ hīnāṃ garhītāmantyajāmapi /  
-yoṣitaṃ pūjayennityaṃ jñānavajraprabhāvanaiḥ // Cvp_106 //
+yoṣitaṃ pūjayennityaṃ jñānavajraprabhāvanaiḥ // 106 //
 
 [sarvadā smitavakreṇa mantravistṛtacakṣuṣā /  
-sambodhau cittamutpādyasvādhidaivatabhāvataḥ // Cvp_107 //
+sambodhau cittamutpādyasvādhidaivatabhāvataḥ // 107 //
 
 paśyeddṛśyaṃ kṣaṇaṃkiñcicchotavyaṃ śṛṇuyāttathā /  
-satyāsatyaviyuktaṃ tuvadedvākyamatandritaḥ] // Cvp_108 //
+satyāsatyaviyuktaṃ tuvadedvākyamatandritaḥ] // 108 //
 
 snānābhyañjanavastrādikhānapānādiyantataḥ /  
-svādhidaivatayogenacintayetpūjanāvidhim // Cvp_109 //
+svādhidaivatayogenacintayetpūjanāvidhim // 109 //
 
 [gītaṃvādyaṃ tathā nṛtyaṃ sopāyena vratī bhajet /  
-akurvanniha bhāveṣusarveṣvabhiniveśanam // Cvp_110 //
+akurvanniha bhāveṣusarveṣvabhiniveśanam // 110 //
 
 svātmabhāvaprahāṇenatāpayenna tapasyayā] /  
-sukhādyathā sukhaṃdhyāyetsambuddho 'yamanāgataḥ // Cvp_111 //
+sukhādyathā sukhaṃdhyāyetsambuddho 'yamanāgataḥ // 111 //
 
 sarvakāmopabhogaistu ramathamuktito 'bhayāt /  
-mā bhaiṣṭa nāsti vaḥ pāpaṃsamayo duratikramaḥ // Cvp_112 //
+mā bhaiṣṭa nāsti vaḥ pāpaṃsamayo duratikramaḥ // 112 //
 
 mantrasaṃskṛtakāṣṭhādidevatvamadhigacchati /  
-kiṃ punaḥ jñānavān kāyaḥkaṣṭaṃ mohaviceṣṭitam // Cvp_113 //
+kiṃ punaḥ jñānavān kāyaḥkaṣṭaṃ mohaviceṣṭitam // 113 //
 
 prākṛtatvamahaṅkāraṃparityajya samāhitaḥ /  
-prajñopāyavidhānenakriyāmimāṃ samācaret // Cvp_114 //
+prajñopāyavidhānenakriyāmimāṃ samācaret // 114 //
 
 paṅkajātaṃ yathā padmaṃpaṅkadoṣairna lipyate /  
-vikalpavāsanādoṣaistathāyogī na lipyate // Cvp_115 //
+vikalpavāsanādoṣaistathāyogī na lipyate // 115 //
 
 [vikalpovimbasaṅkāśo dṛṣṭidoṣairna lipyate /  
-anbhasā lipyate naivayadvadudakacandramāḥ] // Cvp_116 //
+anbhasā lipyate naivayadvadudakacandramāḥ] // 116 //
 
 anādivāsanāpaṅkairviliptaṃcittaratnakam /  
-prajñopāyajalenaiva[kṣālitaṃsamprakāśate] // Cvp_117 //
+prajñopāyajalenaiva[kṣālitaṃsamprakāśate] // 117 //
 
 svādhidevatayogasyasthiracittasya dhīmataḥ /  
-muktaḥ kudṛṣṭimeghaiścabhāsate cittabhāskaraḥ // Cvp_118 //
+muktaḥ kudṛṣṭimeghaiścabhāsate cittabhāskaraḥ // 118 //
 
 [prajñālakṣmaparicchedebhūtārthasya viniścayāt /  
-dharmadhāturupādeyo 'vidyāvyatyayavarjanāt // Cvp_119 //
+dharmadhāturupādeyo 'vidyāvyatyayavarjanāt // 119 //
 
 prajñāmudgaravidhvaste]sahasā kalpanāghaṭe /  
-prakṛtyā nirmalaḥ svacchojñānadīpaḥ prakāśate // Cvp_120 //
+prakṛtyā nirmalaḥ svacchojñānadīpaḥ prakāśate // 120 //
 
 suprasiddhāni bhūtānikṣityagnijalavāyavaḥ /  
-kriyante hyanyathāvijñairmantrasāmarthyayogataḥ // Cvp_121 //
+kriyante hyanyathāvijñairmantrasāmarthyayogataḥ // 121 //
 
 sarvavādaṃ parityajyamantravādaṃ samācaret /  
-yasya mantrasyasāmarthyātsaukhyabhāvo 'pi sidhyati // Cvp_122 //
+yasya mantrasyasāmarthyātsaukhyabhāvo 'pi sidhyati // 122 //
 
 triratnaṃ na parityājyaṃbodhicittaṃ tathā guruḥ /  
-na vadhyāḥ prāṇinaḥ ke 'pisamayānyapyadhiṣṭhayet // Cvp_123 //
+na vadhyāḥ prāṇinaḥ ke 'pisamayānyapyadhiṣṭhayet // 123 //
 
 madhu raktaṃ sakarpūraṃraktacandanayojitam /  
-munivajrodakaṃ caivapañcaitānyapyadhiṣṭhayet // Cvp_124 //
+munivajrodakaṃ caivapañcaitānyapyadhiṣṭhayet // 124 //
 
 anyaiścasamayairdivyaiścittasyotkarṣakārakaiḥ /  
-mārutakṣobhaśāntyarthaṃprīṇayeccittavajrakam // Cvp_125 //
+mārutakṣobhaśāntyarthaṃprīṇayeccittavajrakam // 125 //
 
 [nāśucibhāvaāśaṅkyo 'vikalpyayogalīlayā /  
-samāyuktena cittena mantrīsarvaṃ samācaret] // Cvp_126 //
+samāyuktena cittena mantrīsarvaṃ samācaret] // 126 //
 
 makṣikāpadamātreṇaviṣeṇāpyabhibhūyate /  
-aṇumātrā ghṛṇā śaṅkāmṛtyukaṣṭena saṃyutā // Cvp_127 //
+aṇumātrā ghṛṇā śaṅkāmṛtyukaṣṭena saṃyutā // 127 //
 
 suyuddhaṃ vācaredvijñaḥsupalāyanameva vā /  
-āntarālikabhāvastu vyarthovai patanaṃ bhavet // Cvp_128 //
+āntarālikabhāvastu vyarthovai patanaṃ bhavet // 128 //
 
 gurorājñāñca mudrāñcachāyāmapi na laṅghayet /  
-guṇāstasya paraṃ grāhyā doṣānaiva kadācana // Cvp_129 //
+guṇāstasya paraṃ grāhyā doṣānaiva kadācana // 129 //
 
 ācāryaḥ paramo devaḥpūjanīyaḥ prayatnataḥ /  
-svayaṃ vajradharo rājāsākṣādrūpeṇa saṃsthitaḥ // Cvp_130 //
+svayaṃ vajradharo rājāsākṣādrūpeṇa saṃsthitaḥ // 130 //
 
 yathodakamaṇiḥ śuddhaḥkaluṣodakaśodhakaḥ /  
-śraddhāmaṇistathāproktaścittaratnaviśodhakaḥ // Cvp_131 //
+śraddhāmaṇistathāproktaścittaratnaviśodhakaḥ // 131 //
 
 śraddhāvānmuhyate ko 'piprajñācakṣurvivarjitaḥ /  
-utpādayedataḥprajñāmāgamādhigamātmikām // Cvp_132 //
+utpādayedataḥprajñāmāgamādhigamātmikām // 132 //
 
 śrāddho bahuśrutaḥ prājñaḥprakṛtyā karuṇātmakaḥ /  
-jagadduḥkhavināśāyasukhopāyaṃ sa vindati // Cvp_133 //
+jagadduḥkhavināśāyasukhopāyaṃ sa vindati // 133 //
 
 cittaviśuddhimādhāyayanmayopārjitaṃ sukham /  
-cittaviśuddhimādhāya tenāstusukhito janaḥ // Cvp_134 //
+cittaviśuddhimādhāya tenāstusukhito janaḥ // 134 //
 
 // kṛtiriyamāryadevapādānāmiti //

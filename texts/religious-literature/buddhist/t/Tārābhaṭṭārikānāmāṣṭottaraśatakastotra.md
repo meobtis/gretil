@@ -3,19 +3,17 @@ title: Tārābhaṭṭārikānāmāṣṭottaraśatakastotra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_tArAbhaTTArikAnAmASTottarazatakastotra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_tArAbhaTTArikAnAmASTottarazatakastotra.xml
-source_edition: 'Godefroy de Blonay: Matériaux pour servir à l''histoire de la déesse
-  buddhique Tārā, Paris 1895 (Bibliothèque de l''École des Hautes Études, 107), pp.
-  48-53.'
+source_edition: 'Godefroy de Blonay: Matériaux pour servir à l''histoire de la déesse buddhique Tārā, Paris 1895 (Bibliothèque de l''École des Hautes Études, 107), pp. 48-53.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -27,177 +25,172 @@ keywords:
 oṃ namaḥ śrīmadāryatārāyai
 
 śrīmatpotalake ramye nānādhātuvirājite /  
-nānādrumalatākīrṇe nānāpakṣinikūjite // Tbh_1
+nānādrumalatākīrṇe nānāpakṣinikūjite // 1 //
 
 nānānirjharajhaṃkāre nānāmṛgasamākule /  
-nānākusumajātībhiḥ samantād adhivāsite // Tbh_2
+nānākusumajātībhiḥ samantād adhivāsite // 2 //
 
 nānāhṛdayaphalopete ṣaṭpadodgītanisvane /  
-kinnarair madhurair gītair mattavāraṇasaṃkule // Tbh_3
+kinnarair madhurair gītair mattavāraṇasaṃkule // 3 //
 
 siddhavidyādhāragaṇaiḥ gandharvaiś ca ninādite /  
-munibhir vītarāgaiś ca satataṃ saṃniṣevite // Tbh_4
+munibhir vītarāgaiś ca satataṃ saṃniṣevite // 4 //
 
 bodhisatvagaṇaiś cānyaiḥ daśabhūmīśvarair api /  
-āyatārādibhir devīvidyārājñīsahasrakaiḥ // Tbh_5
+āyatārādibhir devīvidyārājñīsahasrakaiḥ // 5 //
 
 krodharājagaṇaiś cānyaiḥ hayagrīvādibhir vṛte /  
-sarvasatvahitodyukto bhagavān avalokitaḥ // Tbh_6
+sarvasatvahitodyukto bhagavān avalokitaḥ // 6 //
 
 vijahāra tataḥ śrīmān padmagarbhāsane sthitaḥ /  
-mahatā tapasā yukto maitryā ca kṛpayānvitaḥ // Tbh_7
+mahatā tapasā yukto maitryā ca kṛpayānvitaḥ // 7 //
 
 dharmaṃ dideśa tasyāṃ sa mahatyāṃ devaparṣadi /  
-tatropaviṣṭam āgamya vajrapāṇir mahābalaḥ // Tbh_8
+tatropaviṣṭam āgamya vajrapāṇir mahābalaḥ // 8 //
 
 paramakṛpayā yuktaḥ papracchety avalokitam /  
-taskaroragasiṃhāgnigajavyāghrāmbusaṃkaṭe // Tbh_9
+taskaroragasiṃhāgnigajavyāghrāmbusaṃkaṭe // 9 //
 
 sīdanty amī mune satvā magnāḥ saṃsārasāgare /  
-baddhāḥ saṃsārakaiḥ pāśai rāgadveṣatamopahaiḥ // Tbh_10
+baddhāḥ saṃsārakaiḥ pāśai rāgadveṣatamopahaiḥ // 10 //
 
 mucyante yena saṃsārāt tan me brūhi mahāmune /  
-evam ukte jagannāthaḥ sa śrīmān avalokitaḥ // Tbh_10bis
+evam ukte jagannāthaḥ sa śrīmān avalokitaḥ // 10bis
 
 uvāca madhurāṃ vāṇīṃ vajrapāṇiṃ prabodhinam /  
-śṛṇu guhyakarājendra amitābhasya tāyinaḥ // Tbh_11
+śṛṇu guhyakarājendra amitābhasya tāyinaḥ // 11 //
 
 praṇidhānavaśotpannā mamājñā lokamātaraḥ /  
-mahākaruṇayopetā jagaduddharaṇoddhṛtāḥ // Tbh_12
+mahākaruṇayopetā jagaduddharaṇoddhṛtāḥ // 12 //
 
 uditādityasaṃkāśāḥ pūrṇenduvadanaprabhāḥ /  
-bhāsayanti drumāṃs tārāḥ sadevāsuramānuṣān // Tbh_13
+bhāsayanti drumāṃs tārāḥ sadevāsuramānuṣān // 13 //
 
 kampayanti trayo lokān trāsyantī yakṣarākṣasān /  
-nīlotpalakarā devī mā bhair mā bhair iti bruvan // Tbh_14
+nīlotpalakarā devī mā bhair mā bhair iti bruvan // 14 //
 
 jagatsaṃrakṣaṇārthāya aham utpāditā jinaiḥ /  
-kāntāre śastrasaṃparke nānābhayasamākule // Tbh_15
+kāntāre śastrasaṃparke nānābhayasamākule // 15 //
 
 smaraṇād eva nāmāni satvān rakṣāmy ahaṃ sadā /  
-tārayiṣyāmy ahaṃ nātha nānābhayamahārṇavāt // Tbh_16
+tārayiṣyāmy ahaṃ nātha nānābhayamahārṇavāt // 16 //
 
 tena tāreti maṃ loke gāyanti munipuṃgavāḥ /  
-kṛtāñjalipuṭā bhūtvā tataḥ sādarasādhvasāḥ // Tbh_17
+kṛtāñjalipuṭā bhūtvā tataḥ sādarasādhvasāḥ // 17 //
 
 jvalatīryantarīkṣestha idaṃ vacanam abravīt /  
-nāmāṣṭaśatakaṃ brūhi yat purā kīrtitaṃ jinaiḥ // Tbh_18
+nāmāṣṭaśatakaṃ brūhi yat purā kīrtitaṃ jinaiḥ // 18 //
 
 dāśabhūmīśvarair nāthair bodhisatvair maharddhikaiḥ /  
-sarvapāpaharaṃ puṇyaṃ māṅgalyaṃ kīrtivardhanam // Tbh_19
+sarvapāpaharaṃ puṇyaṃ māṅgalyaṃ kīrtivardhanam // 19 //
 
 dhanahānyakaraṃ caiva ārogyapuṣṭivardhanam /  
-maitrīm ālambya satvānāṃ tat kīrtaya mahāmune // Tbh_20
+maitrīm ālambya satvānāṃ tat kīrtaya mahāmune // 20 //
 
 evam ukte 'tha bhagavān prahasann avalokitaḥ /  
-vyavalokya diśaḥ sarvā maitryā sphuraṇayā dṛśā // Tbh_21
+vyavalokya diśaḥ sarvā maitryā sphuraṇayā dṛśā // 21 //
 
 dakṣiṇakaram uddhṛtya puṇyalakṣaṇamaṇḍitam /  
-tam uvāca mahāprājñaḥ sādhu sādhu mahātapaḥ // Tbh_22
+tam uvāca mahāprājñaḥ sādhu sādhu mahātapaḥ // 22 //
 
 nāmāni śṛṇu mahābhāga sarvasatvaikavatsalaḥ /  
-yāni saṃkīrtya manujāḥ samyak te syur dhaneśvarāḥ // Tbh_23
+yāni saṃkīrtya manujāḥ samyak te syur dhaneśvarāḥ // 23 //
 
 sarvavyādhivinirmuktāḥ sarvaiśvaryaguṇānvitāḥ /  
-akālamṛtyunirdagdhāś cyutā yānti sukhāvatīm // Tbh_24
+akālamṛtyunirdagdhāś cyutā yānti sukhāvatīm // 24 //
 
-tāny ahaṃ saṃpravakṣyāmi devasaṃghāḥ śṛṇudhva me
-
-anumodeta saddharme bhaviṣyadhvaṃ sunirvṛtāḥ // Tbh_25
+tāny ahaṃ saṃpravakṣyāmi devasaṃghāḥ śṛṇudhva me anumodeta saddharme bhaviṣyadhvaṃ sunirvṛtāḥ // 25 //
 
 oṃ locane sulocane tāre tārotsave sarvasatvānukampini /  
-sarvasatvottāriṇi sahasrabhuje sahasranetre // Tbh_26
+sarvasatvottāriṇi sahasrabhuje sahasranetre // 26 //
 
 oṃ namo bhagavate 'valokya āvalokyā /  
-sarvasatvānāṃ cāhaṃ phuṭ svāhā // Tbh_27
+sarvasatvānāṃ cāhaṃ phuṭ svāhā // 27 //
 
 oṃ śuddhe viśuddhe śodhanaviśodhani /  
-sugatātmaje maitrīhṛdaye nirmale śyāme śyāmarūpiṇi // Tbh_28
+sugatātmaje maitrīhṛdaye nirmale śyāme śyāmarūpiṇi // 28 //
 
 mahāprājñe pravare pravarabhūṣite parājite /  
-mahāraudri viśvarūpi mahāyaśa // Tbh_29
+mahāraudri viśvarūpi mahāyaśa // 29 //
 
 kalpāgnimahātejā lokadhātrīmahāyaśā /  
-sarasvatī viśālākṣī prajñāśrībuddhivardhanī // Tbh_30
+sarasvatī viśālākṣī prajñāśrībuddhivardhanī // 30 //
 
 oṃ dhṛtidā puṣṭidā svāhā oṃkārā kāmarūpiṇī /  
-sarvasatvahitodyuktā saṃgrāme tāraṇī jayā // Tbh_31
+sarvasatvahitodyuktā saṃgrāme tāraṇī jayā // 31 //
 
 prajñāpāramitādevī āryātārā manoramā /  
-dundubhisakhinī pūrṇavidyārājñī priyaṃvadā // Tbh_32
+dundubhisakhinī pūrṇavidyārājñī priyaṃvadā // 32 //
 
 candrānanā mahāgaurī ajitā pītavāsasā /  
-mahāmāyā mahāśvetā mahābalaparākramā // Tbh_33
+mahāmāyā mahāśvetā mahābalaparākramā // 33 //
 
 mahāraudrī mahācaṇḍī duṣṭasatvanisūdanī /  
-praśāntā śāntarūpā ca vijayā jvalanaprabhā // Tbh_34
+praśāntā śāntarūpā ca vijayā jvalanaprabhā // 34 //
 
 vidyunmālī dhvajī khaḍgī cakrī cāpayutāyudhā /  
-jambhanī stambhanī kālī kālarātrī niśācarī // Tbh_35
+jambhanī stambhanī kālī kālarātrī niśācarī // 35 //
 
 rakṣaṇī mohinī śāntā kāntā vibhāvinī śubhā /  
-brāhmaṇī vedamātā ca guhā ca guhavāsinī // Tbh_36
+brāhmaṇī vedamātā ca guhā ca guhavāsinī // 36 //
 
 māṅgalyā śaṅkarī saumyā jātavedā manojavā /  
-kāpālinī mahābhāgā saṃdhyā satyāparājitā // Tbh_37
+kāpālinī mahābhāgā saṃdhyā satyāparājitā // 37 //
 
 sārthavāhā kṛpadṛṣṭī naṣṭamārgapradarśanī /  
-varadā śāsanī śāstrī strīrūpāmitavikramā // Tbh_38
+varadā śāsanī śāstrī strīrūpāmitavikramā // 38 //
 
 śavalī yoginī siddhā cāṇḍālī cāmṛtā dhruvā /  
-dhanyā puṇyā mahābhāgā subhāgā priyadarśanī // Tbh_39
+dhanyā puṇyā mahābhāgā subhāgā priyadarśanī // 39 //
 
 kṛtāntatrāsanī bhīmā ugrā ugramahātapā /  
-jagadekahitodyuktā śaraṇya bhaktivatsalā // Tbh_40
+jagadekahitodyuktā śaraṇya bhaktivatsalā // 40 //
 
 vāgīśvarī śivā sūkṣmā nityā sarvārthamātṛkā /  
-sarvārthasādhanī bhadrā goptrī dhātrī dhanaṃjayā // Tbh_41
+sarvārthasādhanī bhadrā goptrī dhātrī dhanaṃjayā // 41 //
 
 abhayā gautamī puṇyā śrīmallokeśvarātmajā /  
-tārā nāmaguṇānantā sarvāśāparipūraṇī // Tbh_42
+tārā nāmaguṇānantā sarvāśāparipūraṇī // 42 //
 
-nāmāṣṭottaraśatakaṃ tat kīrtitaṃ hitena vaḥ /  
-rahasyam adbhutaṃ guhyaṃ devānām api durlabham / 43
+nāmāṣṭottaraśatakaṃ tat kīrtitaṃ hitena vaḥ / rahasyam adbhutaṃ guhyaṃ devānām api durlabham / 43
 
 saubhāgyaṃ bhāgyakaraṇaṃ sarvakīlbiṣanāśanam /  
-sarvavyādhipraśamanaṃ sarvasatvasukhāvaham // Tbh_44
+sarvavyādhipraśamanaṃ sarvasatvasukhāvaham // 44 //
 
 trikāraṃ yaḥ paṭhed dhīmān śuciḥ snānasamāhitaḥ /  
-acireṇaiva kālena rājyaśriyam avāpnuyāt // Tbh_45
+acireṇaiva kālena rājyaśriyam avāpnuyāt // 45 //
 
 duḥkhitaḥ syāt sukhī nityadaridro dhanavān bhavet /  
-jaḍo bhaven mahāprājño medhāvī ca na saṃśayaḥ // Tbh_46
+jaḍo bhaven mahāprājño medhāvī ca na saṃśayaḥ // 46 //
 
 bandhanān mucyate baddho vyavahāre jayo bhavet /  
-śatravo mitratāṃ yānti śṛṅgiṇaś cātha daṃṣṭriṇaḥ // Tbh_47
+śatravo mitratāṃ yānti śṛṅgiṇaś cātha daṃṣṭriṇaḥ // 47 //
 
 saṃgrāme saṃkaṭe durge nānābhayasamākule /  
-smaraṇād eva nāmāni sarvapāpāny apohati // Tbh_48
+smaraṇād eva nāmāni sarvapāpāny apohati // 48 //
 
 nākālamṛtyur bhavati prāpnoti vipulāṃ śriyam /  
-mānuśyaṃ saphalaṃ janma yasya kasya mahātmanaḥ // Tbh_49
+mānuśyaṃ saphalaṃ janma yasya kasya mahātmanaḥ // 49 //
 
 yaś cedaṃ prātar utthāya mānavaḥ kīrtayiṣyati /  
-sa dīrghakālam āyuṣmān śriyaṃ ca labhate naraḥ // Tbh_50
+sa dīrghakālam āyuṣmān śriyaṃ ca labhate naraḥ // 50 //
 
 devā nāgās tathā yakṣā gandharvāḥ kaṭapūtanāḥ /  
-piśācarākṣasā bhūtā mātaro raudratejasaḥ // Tbh_51
+piśācarākṣasā bhūtā mātaro raudratejasaḥ // 51 //
 
 kṣayāpasmārakārakaś caiva kṣatakākhorḍakādayaḥ /  
-ḍākinyās tārakā pretāḥ skandā mārā mahāgrahāḥ // Tbh_52
+ḍākinyās tārakā pretāḥ skandā mārā mahāgrahāḥ // 52 //
 
 chāyām api na laṅghante kiṃ punas tasya vigrahaḥ /  
-duṣṭasatvā na vādhante vyādhayo nākramanti ca // Tbh_53
+duṣṭasatvā na vādhante vyādhayo nākramanti ca // 53 //
 
 devāsuram api saṃgrāmam anubhavanti maharddhikāḥ /  
-sarvaiśvaryaguṇair yuktaḥ putrapautraiś ca vardhate // Tbh_54
+sarvaiśvaryaguṇair yuktaḥ putrapautraiś ca vardhate // 54 //
 
-jātismaro bhaved dhīmān kulīnaḥ priyadarśanaḥ // Tbh_55
-
-prītimāṃś ca mahāvāgmī sarvaśāstraviśāradaḥ // Tbh_56
+jātismaro bhaved dhīmān kulīnaḥ priyadarśanaḥ // 55 // prītimāṃś ca mahāvāgmī sarvaśāstraviśāradaḥ // 56 //
 
 kalyāṇamitrasaṃsevī bodhicittavibhūṣitaḥ /  
-sadāvirahito buddhair yatra yatropapadyate // Tbh_57
+sadāvirahito buddhair yatra yatropapadyate // 57 //
 
 ity āryatārābhaṭṭārikāyā nāmāṣṭottaraśatakaṃ buddhabhāṣitaṃ samāptam /
 

@@ -3,20 +3,17 @@ title: Adbhutadharmaparyāya
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_adbhutadharmaparyAya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_adbhutadharmaparyAya.xml
-source_edition: 'Yael Bentor, "The Redactions of the Adbhutadharmaparyāya from Gilgit",
-  Journal of the International Association of Buddhist Studies 11.2 (1988), pp. 21-52.
-  [Nach drei teilweise unvollständigen Hss. aus Gilgit (Hs. A: GBM 1507.8, 1576-1581.4;
-  Hs. B: 1588-1592.4; Hs. C: 1691.2ff.)]'
+source_edition: 'Yael Bentor, "The Redactions of the Adbhutadharmaparyāya from Gilgit", Journal of the International Association of Buddhist Studies 11.2 (1988), pp. 21-52. [Nach drei teilweise unvollständigen Hss. aus Gilgit (Hs. A: GBM 1507.8, 1576-1581.4; Hs. B: 1588-1592.4; Hs. C: 1691.2ff.)]'
 contributors:
 - 'data entry: Jens-Uwe Hartmann'
 - 'contribution to GRETIL: Jens-Uwe Hartmann'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---

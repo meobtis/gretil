@@ -3,6 +3,7 @@ title: Rasahṛdayatantra with Caturbhujamiśra's Mugdhāvabodhinī (comm.)
 category: Sastra / Ayurveda, alchemy etc.
 section: Sastra / Ayurveda, alchemy etc.
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_govindabhagavatpAda-rasahRdayatantra-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_govindabhagavatpAda-rasahRdayatantra-comm.xml
@@ -13,6187 +14,7630 @@ contributors:
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Āyurveda
 ---
 
 # Rasahṛdayatantra with Caturbhujamiśra's Mugdhāvabodhinī (comm.)
 
-START GRht 1.1
+### 1.1
 
 jayati sa dainyagadākulam akhilam idaṃ paśyato jagad yasya /  
-hṛdayasthaiva galitvā jātā rasarūpiṇī karuṇā // GRht_1.1 //
+hṛdayasthaiva galitvā jātā rasarūpiṇī karuṇā // 1.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 śrīmanmahāgaṇādhipataye namaḥ /  
 bhavabhayarakṣaṇadakṣaṃ natvā mugdhāvabodhinīṃ tanute /  
-rasahṛdayasuprayuktāṃ ṭīkāmṛjubhāvagāmāptaḥ // GRhtCM_1.1:1 //
+rasahṛdayasuprayuktāṃ ṭīkāmṛjubhāvagāmāptaḥ // 1.1:1 //
 
 guṇavāridhikuralakule hariharamiśraḥ pratītamahimākhyaḥ /  
-tatputro bhuvi mahito maheśa iti nāmavikhyātaḥ // GRhtCM_1.1:2 //
+tatputro bhuvi mahito maheśa iti nāmavikhyātaḥ // 1.1:2 //
 
 tadanvaye bhāratībhāvasaṃyutas tadātmajaḥ prastutavāgbhirīśvaraḥ /  
-caturbhujo bhāvitabhāvamānasaḥ svalokajātasya kulānubhāvataḥ // GRhtCM_1.1:3 //
+caturbhujo bhāvitabhāvamānasaḥ svalokajātasya kulānubhāvataḥ // 1.1:3 //
 
 jyeṣṭho'bhūd bhuvi pārijātakataruḥ khaṇḍelavālānvaye tatputraḥ kila nāthaballavasudaḥ prāṇair yaśo'rthānvitaḥ /  
-tatputreṇa ca sāvareṇa patinā bandhasya dharmārthinā gīrvāṇāśu rugoñcajena satataṃ tenātra yatnaḥ kṛtaḥ // GRhtCM_1.1:4 //
+tatputreṇa ca sāvareṇa patinā bandhasya dharmārthinā gīrvāṇāśu rugoñcajena satataṃ tenātra yatnaḥ kṛtaḥ // 1.1:4 //
 
-iha śāstrārambhe ācāryaśrīmadgovindapādāḥ śiṣṭasamayaparipālanārthe śāstrasya deśayato gurupādasya bhagavato vastunirdeśarūpaṃ maṅgalam ācaranti jayatītyādi // GRhtCM_1.1:5 //
-maṅgalalakṣaṇaṃ yathā āśīr namaskriyā vastunirdeśo maṅgala iti // GRhtCM_1.1:6 //
-vastunirdeśaḥ pañcadhā yathāsti bhāti priyaṃ rūpaṃ nāma cetyaṃśapañcakam // GRhtCM_1.1:7 //
-ādyaṃ trayaṃ brahmarūpaṃ śaktirūpaṃ tato dvayam iti // GRhtCM_1.1:8 //
-sa haro jayati sarvotkarṣeṇa vartate // GRhtCM_1.1:9 //
-akhilaṃ jagat paśyata iti vastunirdeśābjayaddraṣṭā // GRhtCM_1.1:10 //
-tathā ca śrutiḥ apāṇipādo javano grahītā // GRhtCM_1.1:11 //
+iha śāstrārambhe ācāryaśrīmadgovindapādāḥ śiṣṭasamayaparipālanārthe śāstrasya deśayato gurupādasya bhagavato vastunirdeśarūpaṃ maṅgalam ācaranti jayatītyādi // 1.1:5 //
+
+maṅgalalakṣaṇaṃ yathā āśīr namaskriyā vastunirdeśo maṅgala iti // 1.1:6 //
+
+vastunirdeśaḥ pañcadhā yathāsti bhāti priyaṃ rūpaṃ nāma cetyaṃśapañcakam // 1.1:7 //
+
+ādyaṃ trayaṃ brahmarūpaṃ śaktirūpaṃ tato dvayam iti // 1.1:8 //
+
+sa haro jayati sarvotkarṣeṇa vartate // 1.1:9 //
+
+akhilaṃ jagat paśyata iti vastunirdeśābjayaddraṣṭā // 1.1:10 //
+
+tathā ca śrutiḥ apāṇipādo javano grahītā // 1.1:11 //
+
 paśyatyacakṣuḥ sa śṛṇotyakarṇaḥ /  
-sa vetti vedyaṃ na ca tasya vettā tamāhur agryaṃ puruṣaṃ purāṇam iti // GRhtCM_1.1:12 //
+sa vetti vedyaṃ na ca tasya vettā tamāhur agryaṃ puruṣaṃ purāṇam iti // 1.1:12 //
 
-yasya hṛdayasyaiva rasarūpiṇī karuṇā ghṛṇā jātā prādurbhūtā // GRhtCM_1.1:13 //
-kiṃbhūtvā galitvādravitvā galitasya sthānāccyutir iti yuktam // GRhtCM_1.1:14 //
-eṣā hṛdayasthaiva // GRhtCM_1.1:15 //
-evāvyayam anyasthānaniṣedhavāci // GRhtCM_1.1:16 //
-rasarūpiṇīti rasaḥ pāradastatsvarūpaṃ yasyāḥ sā // GRhtCM_1.1:17 //
+yasya hṛdayasyaiva rasarūpiṇī karuṇā ghṛṇā jātā prādurbhūtā // 1.1:13 //
+
+kiṃbhūtvā galitvādravitvā galitasya sthānāccyutir iti yuktam // 1.1:14 //
+
+eṣā hṛdayasthaiva // 1.1:15 //
+
+evāvyayam anyasthānaniṣedhavāci // 1.1:16 //
+
+rasarūpiṇīti rasaḥ pāradastatsvarūpaṃ yasyāḥ sā // 1.1:17 //
+
 tathā ca vākyam /  
 raso jalaṃ raso harṣo rasaḥ śṛṅgārapūrvakaḥ /  
 svādvādiṣu ca niryāse pārade'pi raso viṣe /  
-ityanekārthaḥ // GRhtCM_1.1:18 //
+ityanekārthaḥ // 1.1:18 //
 
-sāmānyatastadrūpaṃ dravatvaṃ viśeṣato rasarūpaṃ sarvopakāritvam // GRhtCM_1.1:19 //
+sāmānyatastadrūpaṃ dravatvaṃ viśeṣato rasarūpaṃ sarvopakāritvam // 1.1:19 //
+
 tathā ca vākyaṃ rasaratnākare /  
-ājanmapāpakṛtanirdahanaikavahnir dāridryaduḥkhagajavāraṇasiṃharūpaḥ iti // GRhtCM_1.1:20 //
+ājanmapāpakṛtanirdahanaikavahnir dāridryaduḥkhagajavāraṇasiṃharūpaḥ iti // 1.1:20 //
 
-kiṃbhūtasya harasya dainyagadākulaṃ jagat saṃsāraṃ paśyataḥ dainyayaṃ ca gadāśca tair ākulaṃ vyāptaṃ dainyaṃ dīnabhāvo dāridryaṃ gadā vyādhaya iti // GRhtCM_1.1:21 //
-akhilamiti sarvavyāpipadam // GRhtCM_1.1:22 //
+kiṃbhūtasya harasya dainyagadākulaṃ jagat saṃsāraṃ paśyataḥ dainyayaṃ ca gadāśca tair ākulaṃ vyāptaṃ dainyaṃ dīnabhāvo dāridryaṃ gadā vyādhaya iti // 1.1:21 //
+
+akhilamiti sarvavyāpipadam // 1.1:22 //
+
 yathā mañjaryā /  
 yasya rogasya yo yogastenaiva saha dāpayet /  
-rasendro haro rogānnarakuñjaravājinām // GRhtCM_1.1:23 //
+rasendro haro rogānnarakuñjaravājinām // 1.1:23 //
 
-iti // GRhtCM_1.1:24 //
+iti // 1.1:24 //
+
 anyanmataṃ ca /  
 rasabhasma vinā tatra kathyate saṃhitākramaḥ /  
-anuktamapi vijñeyaṃ tatra tatrāṅgaśāntaye // GRhtCM_1.1:25 //
+anuktamapi vijñeyaṃ tatra tatrāṅgaśāntaye // 1.1:25 //
 
-iti // GRhtCM_1.1:26 //
+iti // 1.1:26 //
 
-START GRht 1.2
+### 1.2
 
 pītāmbaro'tha balijinnāgakṣayabahalarāgagaruḍacaraḥ /  
-jayati sa haririva harajo vidalitabhavadainyaduḥkhabharaḥ // GRht_1.2 //
+jayati sa haririva harajo vidalitabhavadainyaduḥkhabharaḥ // 1.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pītetyādi // GRhtCM_1.2:1 //
-anena padyena kavirharajasya hareśca samatvaṃ sūcayati // GRhtCM_1.2:2 //
-sa purāṇakavivarṇito harajo jayati sarvotkarṣeṇa vartate harādīśvarājjāto harajaḥ // GRhtCM_1.2:3 //
-sa utprekṣyate haririva viṣṇur iva // GRhtCM_1.2:4 //
-kiṃbhūto hariḥ pītāmbaraḥ pīte ambare vastre yasya saḥ dukūlayugmatvāt // GRhtCM_1.2:5 //
-punaḥ kimbhūto balijit baliṃ balināmānaṃ daityaviśeṣaṃ jayatīti tathoktaḥ // GRhtCM_1.2:6 //
-punaḥ kiṃbhūtaḥ nāgakṣayetyādi nāgānāṃ śeṣādīnāṃ kṣayāya nāśāya bahalarāgo bahuprīto yo 'sau garuḍaḥ khageśvaraḥ tatra carati gacchati tathoktaḥ // GRhtCM_1.2:7 //
-punaḥ kiṃviśiṣṭaḥ vidalitetyādiḥ viśeṣaṇena dalito dūrīkṛto bhavasya saṃsārasya duḥkhabharo yena saḥ dainyaṃ dāridryaṃ duḥkhaṃ vyādhirūpaṃ tayorbharo bāhulyam iti // GRhtCM_1.2:8 //
-adhunā harajaṃ viśeṣayati kiṃviśiṣṭaḥ pītāmbaraḥ pītāmbaraḥ pūrvārthaḥ // GRhtCM_1.2:9 //
-kathaṃ yuktaḥ tamarthe spaṣṭayatyanena sūtarājenāpi catvāri vāsāṃsi dhṛtāni viprādivarṇabhedāt // GRhtCM_1.2:10 //
+pītetyādi // 1.2:1 //
+
+anena padyena kavirharajasya hareśca samatvaṃ sūcayati // 1.2:2 //
+
+sa purāṇakavivarṇito harajo jayati sarvotkarṣeṇa vartate harādīśvarājjāto harajaḥ // 1.2:3 //
+
+sa utprekṣyate haririva viṣṇur iva // 1.2:4 //
+
+kiṃbhūto hariḥ pītāmbaraḥ pīte ambare vastre yasya saḥ dukūlayugmatvāt // 1.2:5 //
+
+punaḥ kimbhūto balijit baliṃ balināmānaṃ daityaviśeṣaṃ jayatīti tathoktaḥ // 1.2:6 //
+
+punaḥ kiṃbhūtaḥ nāgakṣayetyādi nāgānāṃ śeṣādīnāṃ kṣayāya nāśāya bahalarāgo bahuprīto yo 'sau garuḍaḥ khageśvaraḥ tatra carati gacchati tathoktaḥ // 1.2:7 //
+
+punaḥ kiṃviśiṣṭaḥ vidalitetyādiḥ viśeṣaṇena dalito dūrīkṛto bhavasya saṃsārasya duḥkhabharo yena saḥ dainyaṃ dāridryaṃ duḥkhaṃ vyādhirūpaṃ tayorbharo bāhulyam iti // 1.2:8 //
+
+adhunā harajaṃ viśeṣayati kiṃviśiṣṭaḥ pītāmbaraḥ pītāmbaraḥ pūrvārthaḥ // 1.2:9 //
+
+kathaṃ yuktaḥ tamarthe spaṣṭayatyanena sūtarājenāpi catvāri vāsāṃsi dhṛtāni viprādivarṇabhedāt // 1.2:10 //
+
 rasaratnākare yathā /  
-śvetāruṇaharidrābhakṛṣṇā viprādipāradāḥ iti // GRhtCM_1.2:11 //
+śvetāruṇaharidrābhakṛṣṇā viprādipāradāḥ iti // 1.2:11 //
 
-brāhmaṇakṣatriyavaiśyaśūdrāḥ śvetaraktapītakṛṣṇavastradhāriṇo jñātavyāḥ na tv eṣāṃ svarūpam iti // GRhtCM_1.2:12 //
+brāhmaṇakṣatriyavaiśyaśūdrāḥ śvetaraktapītakṛṣṇavastradhāriṇo jñātavyāḥ na tv eṣāṃ svarūpam iti // 1.2:12 //
+
 rasamañjaryā yathā /  
-antaḥ sunīlo bahirujjvalo yo madhyāhnasūryapratimaprakāśaḥ iti // GRhtCM_1.2:13 //
+antaḥ sunīlo bahirujjvalo yo madhyāhnasūryapratimaprakāśaḥ iti // 1.2:13 //
 
-antaḥ svarūpaṃ bahirvāsāṃsīti kiṃvadantī // GRhtCM_1.2:14 //
-atheti samuccaye prasādaḥ // GRhtCM_1.2:15 //
-atheti maṅgalānantarārambhapraśnakālasvādhikārapratijñāsamuccayeṣv iti // GRhtCM_1.2:16 //
-punaḥ kiṃviśiṣṭaḥ balijit balīn jayatīti baliścarma jarākṛtam // GRhtCM_1.2:17 //
-ityanekārthaḥ // GRhtCM_1.2:18 //
-punaḥ kiṃviśiṣṭaḥ nāgakṣayetyādi nā puṃsvarūpaḥ punaḥ kiṃviśiṣṭaḥ gamyate 'neneti gaḥ pakṣayor gaḥ gakṣaye pakṣanāśe sati bahalarāgo bahurāgavān yaḥ sa rasaḥ tena garuḍa iva cāryate iti // GRhtCM_1.2:19 //
-kiṃ pāradaḥ pakṣanāśe sati ākāśagamanaṃ dadātīti tātparyārthaḥ // GRhtCM_1.2:20 //
+antaḥ svarūpaṃ bahirvāsāṃsīti kiṃvadantī // 1.2:14 //
+
+atheti samuccaye prasādaḥ // 1.2:15 //
+
+atheti maṅgalānantarārambhapraśnakālasvādhikārapratijñāsamuccayeṣv iti // 1.2:16 //
+
+punaḥ kiṃviśiṣṭaḥ balijit balīn jayatīti baliścarma jarākṛtam // 1.2:17 //
+
+ityanekārthaḥ // 1.2:18 //
+
+punaḥ kiṃviśiṣṭaḥ nāgakṣayetyādi nā puṃsvarūpaḥ punaḥ kiṃviśiṣṭaḥ gamyate 'neneti gaḥ pakṣayor gaḥ gakṣaye pakṣanāśe sati bahalarāgo bahurāgavān yaḥ sa rasaḥ tena garuḍa iva cāryate iti // 1.2:19 //
+
+kiṃ pāradaḥ pakṣanāśe sati ākāśagamanaṃ dadātīti tātparyārthaḥ // 1.2:20 //
+
 rasaratnākare yathā /  
 hato hanti jarāmṛtyuṃ mūrchito vyādhighātakaḥ /  
-datte ca khe gatiṃ baddhaḥ ko 'nyaḥ sūtāt kriyākaraḥ // GRhtCM_1.2:21 //
+datte ca khe gatiṃ baddhaḥ ko 'nyaḥ sūtāt kriyākaraḥ // 1.2:21 //
 
-iti // GRhtCM_1.2:22 //
-punaḥ kiṃviśiṣṭaḥ vidalitetyādiḥ pūrvārthaḥ karuṇāparatvena dainyaduḥkhahāritvaṃ sūcayati // GRhtCM_1.2:23 //
+iti // 1.2:22 //
 
-START GRht 1.3
+punaḥ kiṃviśiṣṭaḥ vidalitetyādiḥ pūrvārthaḥ karuṇāparatvena dainyaduḥkhahāritvaṃ sūcayati // 1.2:23 //
+
+### 1.3
 
 mūrchitvā harati rujaṃ bandhanamanubhūya muktido bhavati /  
-amarīkaroti sumṛtaḥ ko 'nyaḥ karuṇākaraḥ sūtāt // GRht_1.3 //
+amarīkaroti sumṛtaḥ ko 'nyaḥ karuṇākaraḥ sūtāt // 1.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-yaḥ pūrvaviśiṣṭo harajas tasmādanyaḥ karuṇāparo dayāvān kaḥ na ko 'pi yato rujaṃ śarīravyathāṃ harati // GRhtCM_1.3:1 //
-kiṃbhūtvā mūrchitvā mūrchito bhūtvā // GRhtCM_1.3:2 //
+yaḥ pūrvaviśiṣṭo harajas tasmādanyaḥ karuṇāparo dayāvān kaḥ na ko 'pi yato rujaṃ śarīravyathāṃ harati // 1.3:1 //
+
+kiṃbhūtvā mūrchitvā mūrchito bhūtvā // 1.3:2 //
+
 mūrchitalakṣaṇaṃ rasaratnākare /  
 kajjalābho yadā sūto vihāya ghanacāpalam /  
-dṛśyate 'sau tadā jñeyo mūrchitaḥ sūtarāḍbudhaiḥ // GRhtCM_1.3:3 //
+dṛśyate 'sau tadā jñeyo mūrchitaḥ sūtarāḍbudhaiḥ // 1.3:3 //
 
-iti // GRhtCM_1.3:4 //
-punarbandhanamanubhūya dhṛtvā muktido bhavati muktiṃ dadātīti // GRhtCM_1.3:5 //
-muktiścaturdhā varṇitā sālokyasārūpyasāmīpyasāyujyabhedāt // GRhtCM_1.3:6 //
-bandhanaṃ ca mukhyatayā dvividham avāntaravyāpāreṇa ca caturvidham // GRhtCM_1.3:7 //
-adhunā dvividhabandhanoddeśaḥ nirbījabaddho bījabaddhaśca // GRhtCM_1.3:8 //
+iti // 1.3:4 //
+
+punarbandhanamanubhūya dhṛtvā muktido bhavati muktiṃ dadātīti // 1.3:5 //
+
+muktiścaturdhā varṇitā sālokyasārūpyasāmīpyasāyujyabhedāt // 1.3:6 //
+
+bandhanaṃ ca mukhyatayā dvividham avāntaravyāpāreṇa ca caturvidham // 1.3:7 //
+
+adhunā dvividhabandhanoddeśaḥ nirbījabaddho bījabaddhaśca // 1.3:8 //
+
 nirbījabaddho yathā rasamañjaryām /  
 rasastu pādāṃśasuvarṇajīrṇaḥ piṣṭīkṛto gandhakayogataśca /  
-tulyāṃśagandhaiḥ puṭitaḥ krameṇa nirbījanāmākhilarogahartā // GRhtCM_1.3:9 //
+tulyāṃśagandhaiḥ puṭitaḥ krameṇa nirbījanāmākhilarogahartā // 1.3:9 //
 
-iti // GRhtCM_1.3:10 //
+iti // 1.3:10 //
+
 punar bījabaddho yathā /  
 bījīkṛtair abhrasattvahematārārkakāntaiḥ saha sādhito yaḥ /  
-yutastataḥ ṣaḍguṇagandhacūrṇaiḥ sa bījabaddhe 'pyadhikaprabhāvaḥ // GRhtCM_1.3:11 //
+yutastataḥ ṣaḍguṇagandhacūrṇaiḥ sa bījabaddhe 'pyadhikaprabhāvaḥ // 1.3:11 //
 
-iti // GRhtCM_1.3:12 //
+iti // 1.3:12 //
+
 avāntaracaturvidhabandhoddeśo yathā /  
 poṭaḥ khoṭo jalaukā ca bhasmatvaṃ ca caturvidham /  
-bandhaścaturvidhaḥ sūte vijñeyo bhiṣaguttamaiḥ // GRhtCM_1.3:13 //
+bandhaścaturvidhaḥ sūte vijñeyo bhiṣaguttamaiḥ // 1.3:13 //
 
-iti // GRhtCM_1.3:14 //
+iti // 1.3:14 //
+
 tallakṣaṇaṃ saṃketakalikāyām /  
 poṭaḥ parpaṭībandhaḥ piṣṭīstambhastu khoṭakaḥ /  
-dhmāto druto bhavetkhoṭas tv āhataścūrṇatāṃ vrajet // GRhtCM_1.3:15 //
+dhmāto druto bhavetkhoṭas tv āhataścūrṇatāṃ vrajet // 1.3:15 //
 
 punardhmāto drutaḥ khoṭa iti khoṭasya lakṣaṇam /  
-jalaukā pāṭabandhaśca bhasma bhasmanibhaṃ bhavet // GRhtCM_1.3:16 //
+jalaukā pāṭabandhaśca bhasma bhasmanibhaṃ bhavet // 1.3:16 //
 
-iti // GRhtCM_1.3:17 //
-punaḥ sumṛtaḥ san amarīkarotīti // GRhtCM_1.3:18 //
+iti // 1.3:17 //
+
+punaḥ sumṛtaḥ san amarīkarotīti // 1.3:18 //
+
 sumṛta iti suḥ iti pūjāyāṃ yathā vidagdhamukhamaṇḍanabahirlāpikāyām /  
 pūjāyāṃ kiṃ padaṃ proktam astanaṃ ko bibhartyuraḥ /  
-ka āyudhatayā khyātaḥ pralambāsuravidviṣaḥ // GRhtCM_1.3:19 //
+ka āyudhatayā khyātaḥ pralambāsuravidviṣaḥ // 1.3:19 //
 
-sunāsīraḥ iti pūjyaḥ // GRhtCM_1.3:20 //
-mṛta iti viśeṣārthaḥ // GRhtCM_1.3:21 //
+sunāsīraḥ iti pūjyaḥ // 1.3:20 //
+
+mṛta iti viśeṣārthaḥ // 1.3:21 //
+
 mṛto yathā /  
 ārdratvaṃ ca ghanatvaṃ ca cāpalyaṃ gurutaijasam /  
-yasyaitāni na vidyante taṃ vidyānmṛtasūtakam // GRhtCM_1.3:22 //
+yasyaitāni na vidyante taṃ vidyānmṛtasūtakam // 1.3:22 //
 
-iti // GRhtCM_1.3:23 //
+iti // 1.3:23 //
+
 pūjya iti rasendramaṅgale yathā /  
-abaddhasūtaṃ tu hataṃ pramādāt karoti kaṣṭaṃ prabalaṃ rasendraḥ // GRhtCM_1.3:24 //
+abaddhasūtaṃ tu hataṃ pramādāt karoti kaṣṭaṃ prabalaṃ rasendraḥ // 1.3:24 //
 
-iti // GRhtCM_1.3:25 //
-mūrchanādibandhanaparamparayā yo mṛtaḥ sa pūjyo nānyathā // GRhtCM_1.3:26 //
+iti // 1.3:25 //
+
+mūrchanādibandhanaparamparayā yo mṛtaḥ sa pūjyo nānyathā // 1.3:26 //
+
 yathā ca rasamañjaryām /  
 ajīrṇaṃ cāpyabījaṃ ca sūtakaṃ yastu ghātayet /  
-brahmahā sa durācārī mama drohī maheśvari // GRhtCM_1.3:27 //
+brahmahā sa durācārī mama drohī maheśvari // 1.3:27 //
 
-iti yukto'yam arthaḥ // GRhtCM_1.3:28 //
-karuṇāparatvaṃ satāṃ svabhāva iti // GRhtCM_1.3:29 //
+iti yukto'yam arthaḥ // 1.3:28 //
+
+karuṇāparatvaṃ satāṃ svabhāva iti // 1.3:29 //
+
 yathā /  
-chede'pi candanataruḥ surabhayati mukhaṃ kuṭhārasya iti // GRhtCM_1.3:30 //
+chede'pi candanataruḥ surabhayati mukhaṃ kuṭhārasya iti // 1.3:30 //
 
-START GRht 1.4
+### 1.4
 
 suragurugodvijahiṃsāpāpakalāpodbhavaṃ kilāsādhyam /  
-tadapi ca śamayati yasmāt ko 'nyas tasmāt pavitrataraḥ // GRht_1.4 //
+tadapi ca śamayati yasmāt ko 'nyas tasmāt pavitrataraḥ // 1.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-suretyādi // GRhtCM_1.4:1 //
-tasmāt sūtarājāt anyo dvitīya pavitratara atiśayena pavitraḥ kaḥ kila śrūyate na ko 'pi // GRhtCM_1.4:2 //
-yasmāddhetoḥ apīti niścayena asādhyaṃ rujaṃ śamayati sarvarūpānvitamasādhyaṃ divyauṣadhibhir api karmavipākenāpi sādhyate tacca kiṃviśiṣṭam asādhyaṃ suretyādiḥ surāś ca guravaś ca gāvaś ca dvijāś ca teṣāṃ yā hiṃsā hananam avamānanaṃ vātād utpanno yaḥ pāpakalāpo duṣkṛtapaṭala etasmād udbhavatīti // GRhtCM_1.4:3 //
+suretyādi // 1.4:1 //
 
-START GRht 1.5
+tasmāt sūtarājāt anyo dvitīya pavitratara atiśayena pavitraḥ kaḥ kila śrūyate na ko 'pi // 1.4:2 //
+
+yasmāddhetoḥ apīti niścayena asādhyaṃ rujaṃ śamayati sarvarūpānvitamasādhyaṃ divyauṣadhibhir api karmavipākenāpi sādhyate tacca kiṃviśiṣṭam asādhyaṃ suretyādiḥ surāś ca guravaś ca gāvaś ca dvijāś ca teṣāṃ yā hiṃsā hananam avamānanaṃ vātād utpanno yaḥ pāpakalāpo duṣkṛtapaṭala etasmād udbhavatīti // 1.4:3 //
+
+### 1.5
 
 tasya svayaṃ hi sphurati prādurbhāvaḥ sa śāṃkaraḥ ko 'pi /  
-kathamanyathā hi śamayati vilasanmātrācca pāparujam // GRht_1.5 //
+kathamanyathā hi śamayati vilasanmātrācca pāparujam // 1.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tasyetyādi // GRhtCM_1.5:1 //
-kavinānenānumānena lokapratītaḥ kriyate // GRhtCM_1.5:2 //
-yaḥ pūrvoktaḥ sūtarājas tasya ko 'pyanirvacanīyaḥ sa sarvadeśīyatvena śāṃkaraḥ prādurbhāvaḥ śamayatīti duḥkhamupaśamayatīti śaṃ prasādaḥ śaṃ karotīti śaṃkaraḥ tasyāyaṃ śāṃkaraḥ duḥkhopaśamāyāyaṃ prādurbhavatīti tātparyārthaḥ // GRhtCM_1.5:3 //
-duḥkhamādhivyādhyātmakena dvividhaṃ punar ādhibhautikādhidaivikādhyātmikabhedācca trividham // GRhtCM_1.5:4 //
-sa punarasya sūtarājasya svayaṃ sphurati prakāśata iti // GRhtCM_1.5:5 //
-anyathā anyaprakāreṇa śāṃkaraprādurbhāvaṃ vinā pāparujaṃ kuṣṭhaṃ suragurugodvijahiṃsāpāpakalāpodbhavaṃ kathaṃ śamayati // GRhtCM_1.5:6 //
-kutaḥ vilasanmātrāt dṛṣṭigocaratvāt // GRhtCM_1.5:7 //
+tasyetyādi // 1.5:1 //
+
+kavinānenānumānena lokapratītaḥ kriyate // 1.5:2 //
+
+yaḥ pūrvoktaḥ sūtarājas tasya ko 'pyanirvacanīyaḥ sa sarvadeśīyatvena śāṃkaraḥ prādurbhāvaḥ śamayatīti duḥkhamupaśamayatīti śaṃ prasādaḥ śaṃ karotīti śaṃkaraḥ tasyāyaṃ śāṃkaraḥ duḥkhopaśamāyāyaṃ prādurbhavatīti tātparyārthaḥ // 1.5:3 //
+
+duḥkhamādhivyādhyātmakena dvividhaṃ punar ādhibhautikādhidaivikādhyātmikabhedācca trividham // 1.5:4 //
+
+sa punarasya sūtarājasya svayaṃ sphurati prakāśata iti // 1.5:5 //
+
+anyathā anyaprakāreṇa śāṃkaraprādurbhāvaṃ vinā pāparujaṃ kuṣṭhaṃ suragurugodvijahiṃsāpāpakalāpodbhavaṃ kathaṃ śamayati // 1.5:6 //
+
+kutaḥ vilasanmātrāt dṛṣṭigocaratvāt // 1.5:7 //
+
 rasendramaṅgale yathā /  
 śatāśvamedhena kṛtena puṇyaṃ gokoṭidānena gajendrakoṭibhiḥ /  
-suvarṇabhūdānasamānadharme naro labhet sūtakadarśanena iti // GRhtCM_1.5:8 //
+suvarṇabhūdānasamānadharme naro labhet sūtakadarśanena iti // 1.5:8 //
 
-START GRht 1.6
+### 1.6
 
 rasabandhaśca sa dhanyaḥ prārambhe yasya satatamiva karuṇā /  
-siddhe rase kariṣye mahīmahaṃ nirjarāmaraṇam // GRht_1.6 //
+siddhe rase kariṣye mahīmahaṃ nirjarāmaraṇam // 1.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mūrchitabaddhamṛtasyāvasthayā trividhaṃ sūtarājasya bandhanaṃ praśaṃsati kaviḥ rasa ityādi // GRhtCM_1.6:1 //
-bho janāḥ rasabandhaḥ pāradabandhanaṃ dhanyaḥ yasya prārambhe satataṃ nirantaraṃ karuṇā jāyata iti śeṣaḥ // GRhtCM_1.6:2 //
-kiṃrūpā ahaṃ govindanāmā rase siddhe sati samyagbandhanatvaṃ prāpte sati mahīṃ medinīṃ nirjarāmaraṇaṃ yathā tathā kariṣye // GRhtCM_1.6:3 //
-atisāmīpyādvartamāna eva ḷṭ // GRhtCM_1.6:4 //
-nirjarāmaraṇamiti kriyāviśeṣaṇam // GRhtCM_1.6:5 //
-jarā pālityaṃ maraṇaṃ prāṇatyāga ābhyāṃ rahitaṃ yathā mahyāṃ jarāmaraṇaṃ na yuktam // GRhtCM_1.6:6 //
-atra mahīpadena mahīmadhikṛtya nivasanti ye manujādayas ta eva lakṣaṇāvṛttitvāt // GRhtCM_1.6:7 //
-punā rasāyanavaśājjarāniṣedho bhaved iti yuktam // GRhtCM_1.6:8 //
+mūrchitabaddhamṛtasyāvasthayā trividhaṃ sūtarājasya bandhanaṃ praśaṃsati kaviḥ rasa ityādi // 1.6:1 //
+
+bho janāḥ rasabandhaḥ pāradabandhanaṃ dhanyaḥ yasya prārambhe satataṃ nirantaraṃ karuṇā jāyata iti śeṣaḥ // 1.6:2 //
+
+kiṃrūpā ahaṃ govindanāmā rase siddhe sati samyagbandhanatvaṃ prāpte sati mahīṃ medinīṃ nirjarāmaraṇaṃ yathā tathā kariṣye // 1.6:3 //
+
+atisāmīpyādvartamāna eva ḷṭ // 1.6:4 //
+
+nirjarāmaraṇamiti kriyāviśeṣaṇam // 1.6:5 //
+
+jarā pālityaṃ maraṇaṃ prāṇatyāga ābhyāṃ rahitaṃ yathā mahyāṃ jarāmaraṇaṃ na yuktam // 1.6:6 //
+
+atra mahīpadena mahīmadhikṛtya nivasanti ye manujādayas ta eva lakṣaṇāvṛttitvāt // 1.6:7 //
+
+punā rasāyanavaśājjarāniṣedho bhaved iti yuktam // 1.6:8 //
+
 hitopadeśe yathā /  
 yajjarāvyādhividhvaṃsi bheṣajaṃ tad rasāyanam /  
 ādye vayasi madhye vā śuddhakāyaḥ samācared /  
-iti // GRhtCM_1.6:9 //
+iti // 1.6:9 //
 
-maraṇaniṣedhaḥ kathamauṣadhena anyauṣadhiśaktihrāsato na yuktaḥ raseśvaraśaktyādhikyād yuktaḥ // GRhtCM_1.6:10 //
+maraṇaniṣedhaḥ kathamauṣadhena anyauṣadhiśaktihrāsato na yuktaḥ raseśvaraśaktyādhikyād yuktaḥ // 1.6:10 //
+
 rasaratnākare yathā /  
 mṛtyorjarāviṣadharasya ca vainateya tubhyaṃ namāmi suravanditasūtarāja /  
-iti // GRhtCM_1.6:11 //
+iti // 1.6:11 //
 
-START GRht 1.7
+### 1.7
 
 ye cātyaktaśarīrā haragaurīsṛṣṭijāṃ tanuṃ prāptāḥ /  
-vandyāste rasasiddhā mantragaṇāḥ kiṃkarā yeṣām // GRht_1.7 //
+vandyāste rasasiddhā mantragaṇāḥ kiṃkarā yeṣām // 1.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jarāmaraṇaniṣedhatvena kimādhikyaṃ tadāha ya ityādi // GRhtCM_1.7:1 //
-ye evaṃvidharasasiddhāste vandyā abhivādanayogyāḥ stutyāśca // GRhtCM_1.7:2 //
-vadi abhivādanastutyoḥ // GRhtCM_1.7:3 //
-kiṃviśiṣṭā atyaktaśarīrāḥ na tyaktaṃ śarīraṃ yaiste jīvanmuktā ityarthaḥ // GRhtCM_1.7:4 //
-śarīraṃ dvividhaṃ sthūlasūkṣmabhedāt pṛthivyaptejovāyvākāśātmakaṃ sthūlaṃ kośatrayātmakaṃ sūkṣmam // GRhtCM_1.7:5 //
+jarāmaraṇaniṣedhatvena kimādhikyaṃ tadāha ya ityādi // 1.7:1 //
+
+ye evaṃvidharasasiddhāste vandyā abhivādanayogyāḥ stutyāśca // 1.7:2 //
+
+vadi abhivādanastutyoḥ // 1.7:3 //
+
+kiṃviśiṣṭā atyaktaśarīrāḥ na tyaktaṃ śarīraṃ yaiste jīvanmuktā ityarthaḥ // 1.7:4 //
+
+śarīraṃ dvividhaṃ sthūlasūkṣmabhedāt pṛthivyaptejovāyvākāśātmakaṃ sthūlaṃ kośatrayātmakaṃ sūkṣmam // 1.7:5 //
+
 yathā sūtram /  
-vijñānamayaṃ manomayaṃ prāṇamayam etat kośatrayaṃ militaṃ sūkṣmaśarīramutpadyate // GRhtCM_1.7:6 //
+vijñānamayaṃ manomayaṃ prāṇamayam etat kośatrayaṃ militaṃ sūkṣmaśarīramutpadyate // 1.7:6 //
 
-anye eva sūkṣmaśarīram // GRhtCM_1.7:7 //
+anye eva sūkṣmaśarīram // 1.7:7 //
+
 atyaktaśarīrarasasiddhāśca ucyante /  
 manthānabhairavo yogī siddhabuddhaśca kanthaḍī /  
-koraṇṭakaḥ surānandaḥ siddhapādaśca carpaṭī // GRhtCM_1.7:8 //
+koraṇṭakaḥ surānandaḥ siddhapādaśca carpaṭī // 1.7:8 //
 
 kaṇerī pūjyapādaśca nityanātho nirañjanaḥ /  
-kapālī bindunāthaśca kākacaṇḍīśvaro gajaḥ // GRhtCM_1.7:9 //
+kapālī bindunāthaśca kākacaṇḍīśvaro gajaḥ // 1.7:9 //
 
 āllamaḥ prabhudevaśca ghoḍācolī ca ṭhiṇṭhinī /  
-bhālukir nāgadevaśca khaṇḍī kāpālikas tathā // GRhtCM_1.7:10 //
+bhālukir nāgadevaśca khaṇḍī kāpālikas tathā // 1.7:10 //
 
 ityādayo mahāsiddhā rasabhogaprasādataḥ /  
-khaṇḍayitvā kāladaṇḍaṃ trilokyāṃ vicaranti te // GRhtCM_1.7:11 //
+khaṇḍayitvā kāladaṇḍaṃ trilokyāṃ vicaranti te // 1.7:11 //
 
-iti // GRhtCM_1.7:12 //
-punaḥ kiṃviśiṣṭāḥ tanuṃ prāptāḥ śarīraṃ grahītāraḥ // GRhtCM_1.7:13 //
-kiṃviśiṣṭāṃ tanuṃ haragaurīsṛṣṭijāṃ haro mahādevaḥ gaurī pārvatī tayoḥ sṛṣṭiḥ sarjanaṃ maithunasaṃyogas tajjātā putrā evetyarthaḥ // GRhtCM_1.7:14 //
-punaryeṣāṃ mantragaṇāḥ kiṃkarāḥ mantrasamūhā ājñākarā ityarthaḥ // GRhtCM_1.7:15 //
+iti // 1.7:12 //
 
-START GRht 1.8-9
+punaḥ kiṃviśiṣṭāḥ tanuṃ prāptāḥ śarīraṃ grahītāraḥ // 1.7:13 //
+
+kiṃviśiṣṭāṃ tanuṃ haragaurīsṛṣṭijāṃ haro mahādevaḥ gaurī pārvatī tayoḥ sṛṣṭiḥ sarjanaṃ maithunasaṃyogas tajjātā putrā evetyarthaḥ // 1.7:14 //
+
+punaryeṣāṃ mantragaṇāḥ kiṃkarāḥ mantrasamūhā ājñākarā ityarthaḥ // 1.7:15 //
+
+### 1.8-9
 
 sukṛtaphalaṃ tāvadidaṃ sukule yajjanma dhīśca tatrāpi /  
-sāpi ca sakalamahītalatulanaphalā bhūtalaṃ ca suvidheyam // GRht_1.8 //
+sāpi ca sakalamahītalatulanaphalā bhūtalaṃ ca suvidheyam // 1.8 //
 
 bhūtalavidheyatāyāḥ phalamarthāste ca vividhabhogaphalāḥ /  
-bhogāḥ santi śarīre tadanityamaho vṛthā sakalam // GRht_1.9 //
+bhogāḥ santi śarīre tadanityamaho vṛthā sakalam // 1.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tāvaditi sākalye yāvattāvad ityetau sākalyāvadhimānavadhāraṇeṣv iti prasādataḥ // GRhtCM_1.8-9:1 //
-idaṃ sukṛtaphalaṃ suvihitakarmaphalam idaṃ kiyat sukṛte śubhānvaye janma svatantrā dhīḥ svādhīnabuddhir ityarthaḥ // GRhtCM_1.8-9:2 //
-apīti niścayena // GRhtCM_1.8-9:3 //
-sā buddhiḥ sakalamahītalatulanaphalā sakalasya niravaśeṣasya mahītalasya tulanaṃ phalaṃ yasyāḥ sā tathoktā // GRhtCM_1.8-9:4 //
-tulanam iti tulayā svatantrabuddhirūpayā sakalamahītalasya tulanaṃ bhavatyeveti yuktaṃ kimākārā kiyanmānā kaiḥ śritā kair dhṛtā ca bhūr iti jyotiṣasiddhāntavidhānād adṛṣṭāntā bhūr buddhyopalakṣyate // GRhtCM_1.8-9:5 //
-punaḥ sukulajanmasvatantrabuddhibhyāṃ bhūtalaṃ suvidheyaṃ pūjyaṃ jñātavyam // GRhtCM_1.8-9:6 //
-ekadeśagrahaṇāt sarvaṃ grāhyaṃ mahāntastokā bhūtalaṃ bahu īdṛśā mahānto yatra tiṣṭhanti tatsthānaṃ pūjyaṃ vettumaśakyatvāt sarvamiti // GRhtCM_1.8-9:7 //
-sukulajanmasambandho vyākhyāyate bhūtaletyādi // GRhtCM_1.8-9:8 //
-bhūtalavidheyatāyāḥ bhūtale pṛthivīmaṇḍale yā vidheyatā sarvakarmapravīṇatā tasyā arthāḥ kāryāṇi kathaṃbhūtāḥ vividhabhogaphalāḥ vividhāśca te bhogāśca vividhabhogāḥ nānābhogāḥ phalaṃ yeṣāṃ te tathoktāḥ // GRhtCM_1.8-9:9 //
-te phalaṃ phalarūpāḥ // GRhtCM_1.8-9:10 //
-bhogāḥ śarīre santi bhavanti // GRhtCM_1.8-9:11 //
-kutaḥ yato vedāntasūtraṃ prārabdhakarmaphalabhogāyatanaṃ śarīram iti // GRhtCM_1.8-9:12 //
-ata eva bhogānām āśrayāḥ śarīram // GRhtCM_1.8-9:13 //
-aho iti kaṣṭe āścarye vā // GRhtCM_1.8-9:14 //
-etaccharīraṃ tu sarvotkṛṣṭamiti tātparyārthaḥ // GRhtCM_1.8-9:15 //
-sā muktiḥ piṇḍapātane iti vacanāt // GRhtCM_1.8-9:16 //
+tāvaditi sākalye yāvattāvad ityetau sākalyāvadhimānavadhāraṇeṣv iti prasādataḥ // 1.8-9:1 //
 
-START GRht 1.10
+idaṃ sukṛtaphalaṃ suvihitakarmaphalam idaṃ kiyat sukṛte śubhānvaye janma svatantrā dhīḥ svādhīnabuddhir ityarthaḥ // 1.8-9:2 //
+
+apīti niścayena // 1.8-9:3 //
+
+sā buddhiḥ sakalamahītalatulanaphalā sakalasya niravaśeṣasya mahītalasya tulanaṃ phalaṃ yasyāḥ sā tathoktā // 1.8-9:4 //
+
+tulanam iti tulayā svatantrabuddhirūpayā sakalamahītalasya tulanaṃ bhavatyeveti yuktaṃ kimākārā kiyanmānā kaiḥ śritā kair dhṛtā ca bhūr iti jyotiṣasiddhāntavidhānād adṛṣṭāntā bhūr buddhyopalakṣyate // 1.8-9:5 //
+
+punaḥ sukulajanmasvatantrabuddhibhyāṃ bhūtalaṃ suvidheyaṃ pūjyaṃ jñātavyam // 1.8-9:6 //
+
+ekadeśagrahaṇāt sarvaṃ grāhyaṃ mahāntastokā bhūtalaṃ bahu īdṛśā mahānto yatra tiṣṭhanti tatsthānaṃ pūjyaṃ vettumaśakyatvāt sarvamiti // 1.8-9:7 //
+
+sukulajanmasambandho vyākhyāyate bhūtaletyādi // 1.8-9:8 //
+
+bhūtalavidheyatāyāḥ bhūtale pṛthivīmaṇḍale yā vidheyatā sarvakarmapravīṇatā tasyā arthāḥ kāryāṇi kathaṃbhūtāḥ vividhabhogaphalāḥ vividhāśca te bhogāśca vividhabhogāḥ nānābhogāḥ phalaṃ yeṣāṃ te tathoktāḥ // 1.8-9:9 //
+
+te phalaṃ phalarūpāḥ // 1.8-9:10 //
+
+bhogāḥ śarīre santi bhavanti // 1.8-9:11 //
+
+kutaḥ yato vedāntasūtraṃ prārabdhakarmaphalabhogāyatanaṃ śarīram iti // 1.8-9:12 //
+
+ata eva bhogānām āśrayāḥ śarīram // 1.8-9:13 //
+
+aho iti kaṣṭe āścarye vā // 1.8-9:14 //
+
+etaccharīraṃ tu sarvotkṛṣṭamiti tātparyārthaḥ // 1.8-9:15 //
+
+sā muktiḥ piṇḍapātane iti vacanāt // 1.8-9:16 //
+
+### 1.10
 
 iti dhanaśarīrabhogān matvānityān sadaiva yatanīyam /  
-muktau sā ca jñānāt taccābhyāsāt sa ca sthire dehe // GRht_1.10 //
+muktau sā ca jñānāt taccābhyāsāt sa ca sthire dehe // 1.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sarvasādhanaṃ śarīraṃ matvābhimataṃ diśati bho janāḥ sadā sarvasmin kāle aharniśaṃ yatanīyam kiṃ kṛtvā dhanaśarīrabhogān anityān naśvarān matvā yatanīyam iti // GRhtCM_1.10:1 //
-kiṃ yathā śarīraṃ nityasthāyi bhavati śarīre nitye sarvaṃ nityam ityarthaḥ // GRhtCM_1.10:2 //
-tasya śarīrasya nityasya jñānāt sarvotkṛṣṭenānenaiva śarīraṃ nityaṃ bhaved ityavabodhāt tasyaivābhyāsācca muktir bhavati // GRhtCM_1.10:3 //
-kva sati sthire dehe sati // GRhtCM_1.10:4 //
-manaso dharmaiḥ śarīrāśritaiḥ ṣaṅkikāraś ca dehāsthiratvam etanniṣedhatvaṃ dehasthiratvaṃ mokṣaḥ // GRhtCM_1.10:5 //
+sarvasādhanaṃ śarīraṃ matvābhimataṃ diśati bho janāḥ sadā sarvasmin kāle aharniśaṃ yatanīyam kiṃ kṛtvā dhanaśarīrabhogān anityān naśvarān matvā yatanīyam iti // 1.10:1 //
+
+kiṃ yathā śarīraṃ nityasthāyi bhavati śarīre nitye sarvaṃ nityam ityarthaḥ // 1.10:2 //
+
+tasya śarīrasya nityasya jñānāt sarvotkṛṣṭenānenaiva śarīraṃ nityaṃ bhaved ityavabodhāt tasyaivābhyāsācca muktir bhavati // 1.10:3 //
+
+kva sati sthire dehe sati // 1.10:4 //
+
+manaso dharmaiḥ śarīrāśritaiḥ ṣaṅkikāraś ca dehāsthiratvam etanniṣedhatvaṃ dehasthiratvaṃ mokṣaḥ // 1.10:5 //
+
 tadevāha rāmaṃ prati gurorvacanam /  
 na mokṣo nabhasaḥ pṛṣṭhe na pātāle na bhūtale /  
-sarvāśāsaṃkṣayaś cetaḥ śamo mokṣam itīkṣate iti // GRhtCM_1.10:6 //
+sarvāśāsaṃkṣayaś cetaḥ śamo mokṣam itīkṣate iti // 1.10:6 //
 
-START GRht 1.11
+### 1.11
 
 tatsthairyaṃ na samarthaṃ rasāyanaṃ kimapi mūlalohādi /  
-svayamasthirasvabhāvaṃ dāhyaṃ kledyaṃ ca śoṣyaṃ ca // GRht_1.11 //
+svayamasthirasvabhāvaṃ dāhyaṃ kledyaṃ ca śoṣyaṃ ca // 1.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tasya dehasya sthairyeṇa sthirabhāvena kṛtvā rasāyanaṃ jarāvyādhināśanaṃ prati samarthaṃ kārakataram // GRhtCM_1.11:1 //
-apīti niścayena // GRhtCM_1.11:2 //
-kiṃ sūtalohādiḥ sūtaḥ pāradaḥ lohāḥ svarṇādayo navakāḥ kṛtrimākṛtrimabhedayuktāḥ rājarītikharparīghoṣāḥ kṛtrimāḥ svarṇatāratāmranāgavaṅgalohā akṛtrimāḥ ādiśabdānmahārasā uparasāśca jñātavyāḥ // GRhtCM_1.11:3 //
+tasya dehasya sthairyeṇa sthirabhāvena kṛtvā rasāyanaṃ jarāvyādhināśanaṃ prati samarthaṃ kārakataram // 1.11:1 //
+
+apīti niścayena // 1.11:2 //
+
+kiṃ sūtalohādiḥ sūtaḥ pāradaḥ lohāḥ svarṇādayo navakāḥ kṛtrimākṛtrimabhedayuktāḥ rājarītikharparīghoṣāḥ kṛtrimāḥ svarṇatāratāmranāgavaṅgalohā akṛtrimāḥ ādiśabdānmahārasā uparasāśca jñātavyāḥ // 1.11:3 //
+
 ke ta ime rasāvatāre yathā /  
 hiṅgūlatāpyavimalācalasasyakāntavaikrāntapakṣipatayaś ca mahārasāḥ syuḥ /  
-sauvīragandhakaśilālaviraṅgadhātukāsīsakāṃkṣy uparasāḥ kathitā rasajñaiḥ iti // GRhtCM_1.11:4 //
+sauvīragandhakaśilālaviraṅgadhātukāsīsakāṃkṣy uparasāḥ kathitā rasajñaiḥ iti // 1.11:4 //
 
-athavā sthairyeṇa samarthe tat dehaṃ prati rasāyanaṃ kiṃ sūtalohādi // GRhtCM_1.11:5 //
-sūte yadabhivyāptaṃ grāsamānena lohādi tattathoktaṃ sūte iti abhivyāpake // GRhtCM_1.11:6 //
-adhikaraṇe saptamī // GRhtCM_1.11:7 //
-taddehaṃ svayamasthiram asthirībhāvatvabhāvaṃ punar dāhyaṃ dagdhuṃ śakyaṃ punaḥ kledyam ārdrībhāvena śīrṇayituṃ śakyaṃ punaḥ śodhyaṃ śoṣayitum agnijalānilaiḥ dāhyaṃ kledyaṃ śoṣyaṃ ca śarīramityarthaḥ // GRhtCM_1.11:8 //
-sūtalohādinā dehamanityaṃ nityaṃ bhavet ayameva yatna iti tātparyārthaḥ // GRhtCM_1.11:9 //
+athavā sthairyeṇa samarthe tat dehaṃ prati rasāyanaṃ kiṃ sūtalohādi // 1.11:5 //
 
-START GRht 1.12-13
+sūte yadabhivyāptaṃ grāsamānena lohādi tattathoktaṃ sūte iti abhivyāpake // 1.11:6 //
 
-<Auflösung Pflanzen -> amaratva>  
+adhikaraṇe saptamī // 1.11:7 //
+
+taddehaṃ svayamasthiram asthirībhāvatvabhāvaṃ punar dāhyaṃ dagdhuṃ śakyaṃ punaḥ kledyam ārdrībhāvena śīrṇayituṃ śakyaṃ punaḥ śodhyaṃ śoṣayitum agnijalānilaiḥ dāhyaṃ kledyaṃ śoṣyaṃ ca śarīramityarthaḥ // 1.11:8 //
+
+sūtalohādinā dehamanityaṃ nityaṃ bhavet ayameva yatna iti tātparyārthaḥ // 1.11:9 //
+
+### 1.12-13
+
+\<Auflösung Pflanzen -> amaratva>  
 kāṣṭhauṣadhyo nāge nāgaṃ vaṅge vaṅgamapi līyate śulve /  
-śulvaṃ tāre tāraṃ kanake kanakaṃ ca līyate sūte // GRht_1.12 //
+śulvaṃ tāre tāraṃ kanake kanakaṃ ca līyate sūte // 1.12 //
 
 paramātmanīva niyataṃ layo yatra sarvasattvānām /  
-eko'sau rasarājaḥ śarīramajarāmaraṃ kurute // GRht_1.13 //
+eko'sau rasarājaḥ śarīramajarāmaraṃ kurute // 1.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvaśloke sūtalohādikamuktaṃ tatrādhivyāpakādhikaraṇasya kramaṃ darśayati kāṣṭhauṣadhya ityādi // GRhtCM_1.12-13:1 //
-kāṣṭhauṣadhyaḥ kumārikādayaḥ nāge līyante tannāgaṃ vaṅge līyate tadvaṅgamapi śulbe tāmre līyate tacchulbaṃ tāre līyate tattāraṃ rūpyaṃ kanake suvarṇe līyate tatkanakaṃ sūte pārade līyate iti // GRhtCM_1.12-13:2 //
-kathaṃ līyate vidhānata ekaikena yuktaṃ samudāyenāpi ca // GRhtCM_1.12-13:3 //
-dhātūnām arivargatvān mahārasoparasānām api yogam apiśabdāśca // GRhtCM_1.12-13:4 //
-samudāyatvenopavarṇayati paramātmanītyādi // GRhtCM_1.12-13:5 //
-asau eko dhātvādyantarbhūto rasarājaḥ śarīramajarāmaraṃ jarāmaraṇavarjitaṃ kurute // GRhtCM_1.12-13:6 //
-rasair mahārasoparasair antarbhūto rājate śobhate vā prakāśate iti rasarājaḥ athavā raseṣu mahārasoparaseṣu anādarībhūteṣu satsu rājata iti viśeṣārthaḥ // GRhtCM_1.12-13:7 //
-tathā ca sūtraṃ ṣaṣṭhīsaptamyau cānādare iti athavā rasānāṃ mahārasoparasadhātūnāṃ rājā teṣu mukhyatvenopadiṣṭaḥ mukhyatvenāsya grahaṇamityupalakṣaṇam // GRhtCM_1.12-13:8 //
-anenaiva sarvasaṃgrahaṇaṃ jñātavyam // GRhtCM_1.12-13:9 //
-iveti sādṛśye // GRhtCM_1.12-13:10 //
-ātmani brahmaṇi niyataṃ niścitaṃ sarvasattvānāṃ sakalajīvānāṃ layo bhavati layo'ntarbhāvaḥ vā tasminsarve // GRhtCM_1.12-13:11 //
-sattvā līnā eva tiṣṭhantītyātmānaḥ taṭasthasvarūpataitallakṣaṇadvayam uktam // GRhtCM_1.12-13:12 //
-tathā rasarāje'pi darśayati kāṣṭhauṣadhīdhātumahārasoparasādīnāṃ layo jñeyaḥ taṭasthalakṣaṇena layasya krama upadiṣṭaḥ // GRhtCM_1.12-13:13 //
-svarūpalakṣaṇenauṣadhīdhātumahārasoparasādayaḥ pṛthaktvena sthitā api guṇairantarbhūtā eva jñātavyāḥ yataḥ sarveṣāṃ guṇāntarbhūtaḥ sūtas tato 'nantaguṇa ācāryair upavarṇitaḥ // GRhtCM_1.12-13:14 //
-layaviśeṣādubhayoḥ sāmyamiti rahasyam // GRhtCM_1.12-13:15 //
+pūrvaśloke sūtalohādikamuktaṃ tatrādhivyāpakādhikaraṇasya kramaṃ darśayati kāṣṭhauṣadhya ityādi // 1.12-13:1 //
 
-START GRht 1.14
+kāṣṭhauṣadhyaḥ kumārikādayaḥ nāge līyante tannāgaṃ vaṅge līyate tadvaṅgamapi śulbe tāmre līyate tacchulbaṃ tāre līyate tattāraṃ rūpyaṃ kanake suvarṇe līyate tatkanakaṃ sūte pārade līyate iti // 1.12-13:2 //
+
+kathaṃ līyate vidhānata ekaikena yuktaṃ samudāyenāpi ca // 1.12-13:3 //
+
+dhātūnām arivargatvān mahārasoparasānām api yogam apiśabdāśca // 1.12-13:4 //
+
+samudāyatvenopavarṇayati paramātmanītyādi // 1.12-13:5 //
+
+asau eko dhātvādyantarbhūto rasarājaḥ śarīramajarāmaraṃ jarāmaraṇavarjitaṃ kurute // 1.12-13:6 //
+
+rasair mahārasoparasair antarbhūto rājate śobhate vā prakāśate iti rasarājaḥ athavā raseṣu mahārasoparaseṣu anādarībhūteṣu satsu rājata iti viśeṣārthaḥ // 1.12-13:7 //
+
+tathā ca sūtraṃ ṣaṣṭhīsaptamyau cānādare iti athavā rasānāṃ mahārasoparasadhātūnāṃ rājā teṣu mukhyatvenopadiṣṭaḥ mukhyatvenāsya grahaṇamityupalakṣaṇam // 1.12-13:8 //
+
+anenaiva sarvasaṃgrahaṇaṃ jñātavyam // 1.12-13:9 //
+
+iveti sādṛśye // 1.12-13:10 //
+
+ātmani brahmaṇi niyataṃ niścitaṃ sarvasattvānāṃ sakalajīvānāṃ layo bhavati layo'ntarbhāvaḥ vā tasminsarve // 1.12-13:11 //
+
+sattvā līnā eva tiṣṭhantītyātmānaḥ taṭasthasvarūpataitallakṣaṇadvayam uktam // 1.12-13:12 //
+
+tathā rasarāje'pi darśayati kāṣṭhauṣadhīdhātumahārasoparasādīnāṃ layo jñeyaḥ taṭasthalakṣaṇena layasya krama upadiṣṭaḥ // 1.12-13:13 //
+
+svarūpalakṣaṇenauṣadhīdhātumahārasoparasādayaḥ pṛthaktvena sthitā api guṇairantarbhūtā eva jñātavyāḥ yataḥ sarveṣāṃ guṇāntarbhūtaḥ sūtas tato 'nantaguṇa ācāryair upavarṇitaḥ // 1.12-13:14 //
+
+layaviśeṣādubhayoḥ sāmyamiti rahasyam // 1.12-13:15 //
+
+### 1.14
 
 amṛtatvaṃ hi bhajante haramūrtau yogino yathā līnāḥ /  
-tadvatkavalitagagane rasarāje hemalohādyāḥ // GRht_1.14 //
+tadvatkavalitagagane rasarāje hemalohādyāḥ // 1.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sarvaṃ samīkartumāha amṛtatvamityādi // GRhtCM_1.14:1 //
-te svātmanā ātmanā saha yogakartṛkā yogino yathā haramūrtau mahādevaśarīre līnāḥ santaḥ amṛtatvaṃ bhajante muktatvaṃ prāpnuvanti // GRhtCM_1.14:2 //
-muktiḥ kaivalyanirvāṇaśreyoniḥśreyasāmṛtam ityamaraḥ // GRhtCM_1.14:3 //
-tadvattenaiva prakāreṇa rasarāje pārade kavalitagagane grāsīkṛtābhrake sati hemalohādyā līnāḥ santa amṛtatvaṃ pīyūṣabhāvaṃ bhajante amarīkaraṇayogyā bhavanti // GRhtCM_1.14:4 //
-hema ca lohaśca hemalohau ādyau yeṣāṃ vā hemasaṃjñako loha ādyo yeṣāṃ te tathoktāḥ // GRhtCM_1.14:5 //
-abhrake kavalite sati cāraṇā syānnānyatheti // GRhtCM_1.14:6 //
+sarvaṃ samīkartumāha amṛtatvamityādi // 1.14:1 //
 
-START GRht 1.15
+te svātmanā ātmanā saha yogakartṛkā yogino yathā haramūrtau mahādevaśarīre līnāḥ santaḥ amṛtatvaṃ bhajante muktatvaṃ prāpnuvanti // 1.14:2 //
+
+muktiḥ kaivalyanirvāṇaśreyoniḥśreyasāmṛtam ityamaraḥ // 1.14:3 //
+
+tadvattenaiva prakāreṇa rasarāje pārade kavalitagagane grāsīkṛtābhrake sati hemalohādyā līnāḥ santa amṛtatvaṃ pīyūṣabhāvaṃ bhajante amarīkaraṇayogyā bhavanti // 1.14:4 //
+
+hema ca lohaśca hemalohau ādyau yeṣāṃ vā hemasaṃjñako loha ādyo yeṣāṃ te tathoktāḥ // 1.14:5 //
+
+abhrake kavalite sati cāraṇā syānnānyatheti // 1.14:6 //
+
+### 1.15
 
 sthiradeho'bhyāsavaśātprāpya jñānaṃ guṇāṣṭakopetam /  
-prāpnoti brahmapadaṃ na punarbhavāvāsaduḥkhena // GRht_1.15 //
+prāpnoti brahmapadaṃ na punarbhavāvāsaduḥkhena // 1.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhunā sthiradehasya phalaṃ vyanakti sthiretyādi // GRhtCM_1.15:1 //
-pūrvoktasyaiva rasarājasyābhyāsāt sevanāddhetoḥ sthiradehaḥ pumān brahmapadaṃ prāpnoti // GRhtCM_1.15:2 //
-brahmapadaṃ paramānandasvarūpam // GRhtCM_1.15:3 //
-kiṃkṛtvā jñānaṃ prāpya // GRhtCM_1.15:4 //
-kīdṛśaṃ jñānaṃ guṇāṣṭakopetam aṇimādyaṣṭasiddhyupetam // GRhtCM_1.15:5 //
-kathaṃ brahmapadaṃ prāpnoti // GRhtCM_1.15:6 //
-yathā punaraprathamaṃ bhavāvāsaduḥkhe saṃsāranivāsanatāpatrayātmakakaṣṭe na patatītyarthaḥ // GRhtCM_1.15:7 //
-jñānaṃ prāpya brahmapadaṃ prāpnoti // GRhtCM_1.15:8 //
-katham ṛte jñānānna muktiriti // GRhtCM_1.15:9 //
-anyacca kiṃ mokṣatarorbījaṃ samyagjñānaṃ kriyāsahitam iti praśnottararatnamālāyām // GRhtCM_1.15:10 //
+adhunā sthiradehasya phalaṃ vyanakti sthiretyādi // 1.15:1 //
 
-START GRht 1.16
+pūrvoktasyaiva rasarājasyābhyāsāt sevanāddhetoḥ sthiradehaḥ pumān brahmapadaṃ prāpnoti // 1.15:2 //
+
+brahmapadaṃ paramānandasvarūpam // 1.15:3 //
+
+kiṃkṛtvā jñānaṃ prāpya // 1.15:4 //
+
+kīdṛśaṃ jñānaṃ guṇāṣṭakopetam aṇimādyaṣṭasiddhyupetam // 1.15:5 //
+
+kathaṃ brahmapadaṃ prāpnoti // 1.15:6 //
+
+yathā punaraprathamaṃ bhavāvāsaduḥkhe saṃsāranivāsanatāpatrayātmakakaṣṭe na patatītyarthaḥ // 1.15:7 //
+
+jñānaṃ prāpya brahmapadaṃ prāpnoti // 1.15:8 //
+
+katham ṛte jñānānna muktiriti // 1.15:9 //
+
+anyacca kiṃ mokṣatarorbījaṃ samyagjñānaṃ kriyāsahitam iti praśnottararatnamālāyām // 1.15:10 //
+
+### 1.16
 
 ekāṃśena jaganti ca viṣṭabhyāvasthitaṃ paraṃ jyotiḥ /  
-pādaistribhistadamṛtaṃ sulabhaṃ na viraktimātreṇa // GRht_1.16 //
+pādaistribhistadamṛtaṃ sulabhaṃ na viraktimātreṇa // 1.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jñānagamyaṃ brahmopavarṇayatyekāṃśenetyādi // GRhtCM_1.16:1 //
-kiṃviśiṣṭaṃ brahma paraṃ jyotiḥ prakāśasvarūpaṃ tatparaṃ jyotir jaganti saṃsārāṇi svargamṛtyupātālādīni viṣṭabhya vyāpya sthitaṃ kena ekāṃśena anekabrahmāṇḍanāyakatvāt ekaikasmin brahmāṇḍe bahūni saṃsārāṇi vartante ata ekāṃśenetyuktaṃ punas tatparaṃ jyotīrūpam amṛtaṃ tribhiḥ pādair abhyāsasthiradehajñānasaṃjñakaiḥ sulabhaṃ sukhena labhyam ityarthaḥ // GRhtCM_1.16:2 //
-prathamam abhyāso'mṛtasulabhatve // GRhtCM_1.16:3 //
-heturekaḥ sthiradehaś ca dvitīyo hetur jñānaṃ tṛtīyaheturmokṣe yathāvākyaṃ na viraktimātram // GRhtCM_1.16:4 //
+jñānagamyaṃ brahmopavarṇayatyekāṃśenetyādi // 1.16:1 //
 
-START GRht 1.17
+kiṃviśiṣṭaṃ brahma paraṃ jyotiḥ prakāśasvarūpaṃ tatparaṃ jyotir jaganti saṃsārāṇi svargamṛtyupātālādīni viṣṭabhya vyāpya sthitaṃ kena ekāṃśena anekabrahmāṇḍanāyakatvāt ekaikasmin brahmāṇḍe bahūni saṃsārāṇi vartante ata ekāṃśenetyuktaṃ punas tatparaṃ jyotīrūpam amṛtaṃ tribhiḥ pādair abhyāsasthiradehajñānasaṃjñakaiḥ sulabhaṃ sukhena labhyam ityarthaḥ // 1.16:2 //
+
+prathamam abhyāso'mṛtasulabhatve // 1.16:3 //
+
+heturekaḥ sthiradehaś ca dvitīyo hetur jñānaṃ tṛtīyaheturmokṣe yathāvākyaṃ na viraktimātram // 1.16:4 //
+
+### 1.17
 
 na hi dehena kathaṃcid vyādhijarāmaraṇaduḥkhavidhureṇa /  
-kṣaṇabhaṅgureṇa sūkṣmaṃ tadbrahmopāsituṃ śakyam // GRht_1.17 //
+kṣaṇabhaṅgureṇa sūkṣmaṃ tadbrahmopāsituṃ śakyam // 1.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvāparābhyāmabhyāsajñānābhyāṃ sthiradeho heturgarīyāniti sūcayannāha netyādi // GRhtCM_1.17:1 //
-ubhayoḥ sādhakatvāt tādṛśadehavyatiriktaṃ kathaṃcidapi kiṃcin na sidhyatītyarthaḥ // GRhtCM_1.17:2 //
-kiṃviśiṣṭena vyādhijarāmaraṇaduḥkhavidhureṇa vyādhirāmayaḥ jarā pālityaṃ maraṇaṃ prāṇatyāgaḥ duḥkhaṃ mohaśokādikam etair vidhuraṃ tāḍitaṃ vyadha tāḍane ityasya ghāto rūpaṃ vidhuram urapratyayāntam // GRhtCM_1.17:3 //
-punaḥ kiṃviśiṣṭena kṣaṇabhaṅgureṇa kṣaṇavināśinā dehena tadbrahma cidghanānandasvarūpam upāsituṃ sevituṃ kathaṃ kena prakāreṇa śakyaṃ kuto yataḥ sūkṣmam indriyāgrāhyatvāt // GRhtCM_1.17:4 //
+pūrvāparābhyāmabhyāsajñānābhyāṃ sthiradeho heturgarīyāniti sūcayannāha netyādi // 1.17:1 //
 
-START GRht 1.18
+ubhayoḥ sādhakatvāt tādṛśadehavyatiriktaṃ kathaṃcidapi kiṃcin na sidhyatītyarthaḥ // 1.17:2 //
+
+kiṃviśiṣṭena vyādhijarāmaraṇaduḥkhavidhureṇa vyādhirāmayaḥ jarā pālityaṃ maraṇaṃ prāṇatyāgaḥ duḥkhaṃ mohaśokādikam etair vidhuraṃ tāḍitaṃ vyadha tāḍane ityasya ghāto rūpaṃ vidhuram urapratyayāntam // 1.17:3 //
+
+punaḥ kiṃviśiṣṭena kṣaṇabhaṅgureṇa kṣaṇavināśinā dehena tadbrahma cidghanānandasvarūpam upāsituṃ sevituṃ kathaṃ kena prakāreṇa śakyaṃ kuto yataḥ sūkṣmam indriyāgrāhyatvāt // 1.17:4 //
+
+### 1.18
 
 nāmāpi yogasiddheḥ ko gṛhṇīyādvinā śarīreṇa /  
-yadyogagamyamamalaṃ manaso'pi na gocaraṃ tattvam // GRht_1.18 //
+yadyogagamyamamalaṃ manaso'pi na gocaraṃ tattvam // 1.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sarvopāyena śarīraṃ sthiraṃ kāryam ityāha nāmetyādi // GRhtCM_1.18:1 //
-dehasiddheḥ śarīravibhūteḥ nāmāpyabhidhānamapi ko gṛhṇīyānna ko 'pītyarthaḥ // GRhtCM_1.18:2 //
-kena vinā śarīreṇa śarīramantareṇa siddhirastu paraṃ tannāma kenāpi na gṛhyate śarīranāmagrahaṇamiti tātparyārthaḥ // GRhtCM_1.18:3 //
-anaśvaraṃ śarīraṃ bhavatu cet tad amalaṃ nirañjanaṃ tattvaṃ brahmāvaśyaṃ prāpyate // GRhtCM_1.18:4 //
-tattattvaṃ manaso'pi na gocaraṃ cittenāpi na gamyam ityarthaḥ // GRhtCM_1.18:5 //
-tarhi kena gamyam ubhayor melanam ekīkaraṇaṃ yogastenaiva prakṛtipuruṣayor ekīkaraṇenetyarthaḥ // GRhtCM_1.18:6 //
+sarvopāyena śarīraṃ sthiraṃ kāryam ityāha nāmetyādi // 1.18:1 //
 
-START GRht 1.19
+dehasiddheḥ śarīravibhūteḥ nāmāpyabhidhānamapi ko gṛhṇīyānna ko 'pītyarthaḥ // 1.18:2 //
+
+kena vinā śarīreṇa śarīramantareṇa siddhirastu paraṃ tannāma kenāpi na gṛhyate śarīranāmagrahaṇamiti tātparyārthaḥ // 1.18:3 //
+
+anaśvaraṃ śarīraṃ bhavatu cet tad amalaṃ nirañjanaṃ tattvaṃ brahmāvaśyaṃ prāpyate // 1.18:4 //
+
+tattattvaṃ manaso'pi na gocaraṃ cittenāpi na gamyam ityarthaḥ // 1.18:5 //
+
+tarhi kena gamyam ubhayor melanam ekīkaraṇaṃ yogastenaiva prakṛtipuruṣayor ekīkaraṇenetyarthaḥ // 1.18:6 //
+
+### 1.19
 
 yajñāddānāttapaso vedādhyayanāddamātsadācārāt /  
-atyantaṃ śreyaḥ kila yogavaśādātmasaṃvittiḥ // GRht_1.19 //
+atyantaṃ śreyaḥ kila yogavaśādātmasaṃvittiḥ // 1.19 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhunā yogasya sarvakarmabhya utkṛṣṭatvaṃ darśayati yajñād ityādi // GRhtCM_1.19:1 //
-atyantaṃ śreya iti adhikatarakalyāṇaṃ sarvopadravanivāraṇātmakaṃ bhaved ityadhyāhāraḥ // GRhtCM_1.19:2 //
-kutaḥ yajñādaśvamedhādeḥ na kevalaṃ yajñāt punardānāt dhanasyārpaṇāt pātreṣu punastapasaḥ kṛcchrātikṛcchracāndrāyapasaṃcāgnitapanādeḥ punarvedādhyayanāt vedānām ṛgyajuḥsāmātharvaṇāṃ adhyayanaṃ pāṭhākramastataḥ punardamāt vedāntānusāreṇa damastāvat bāhyendriyāṇāṃ tadvyatiriktaviṣayebhyo manasā nirvartanaṃ tadvyatiriktaṃ śravaṇādivyatiriktaṃ tataḥ punaḥ sadācārāt brāhmamuhūrtam ārabhya prātaḥsaṃgavamadhyāhnāparāhṇasāyāhnādiṣu śayanaparyantaṃ vedabodhito vidhiḥ sadācārastata iti samudāyaḥ śreyaskaro nātmasaṃvittikaraḥ punarātmasaṃvittiḥ brahmavedanaṃ yogavaśādeva syāt yogaḥ pūrvamuktaḥ // GRhtCM_1.19:3 //
+adhunā yogasya sarvakarmabhya utkṛṣṭatvaṃ darśayati yajñād ityādi // 1.19:1 //
 
-START GRht 1.20
+atyantaṃ śreya iti adhikatarakalyāṇaṃ sarvopadravanivāraṇātmakaṃ bhaved ityadhyāhāraḥ // 1.19:2 //
+
+kutaḥ yajñādaśvamedhādeḥ na kevalaṃ yajñāt punardānāt dhanasyārpaṇāt pātreṣu punastapasaḥ kṛcchrātikṛcchracāndrāyapasaṃcāgnitapanādeḥ punarvedādhyayanāt vedānām ṛgyajuḥsāmātharvaṇāṃ adhyayanaṃ pāṭhākramastataḥ punardamāt vedāntānusāreṇa damastāvat bāhyendriyāṇāṃ tadvyatiriktaviṣayebhyo manasā nirvartanaṃ tadvyatiriktaṃ śravaṇādivyatiriktaṃ tataḥ punaḥ sadācārāt brāhmamuhūrtam ārabhya prātaḥsaṃgavamadhyāhnāparāhṇasāyāhnādiṣu śayanaparyantaṃ vedabodhito vidhiḥ sadācārastata iti samudāyaḥ śreyaskaro nātmasaṃvittikaraḥ punarātmasaṃvittiḥ brahmavedanaṃ yogavaśādeva syāt yogaḥ pūrvamuktaḥ // 1.19:3 //
+
+### 1.20
 
 galitānalpavikalpasarvārthavivarjitaś cidānandaḥ /  
-sphurito'pyasphuritatanoḥ karoti kiṃ jantuvargasya // GRht_1.20 //
+sphurito'pyasphuritatanoḥ karoti kiṃ jantuvargasya // 1.20 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-yasya jīvasya yogavaśātsaṃvittirjātā sa kīdṛśa ityāha galitetyādi // GRhtCM_1.20:1 //
-galitānalpavikalpa iti galito dūrībhūto 'nalpo bahutaro vikalpo mithyājñānaṃ yasya īdṛk syāt // GRhtCM_1.20:2 //
-punaḥ kīdṛk sarvārthavivarjitaḥ sarve ca te arthāśca tair vivarjitāḥ samyagrahito bhavati kāryāṇāṃ smaraṇakaraṇayorabhāva ityarthaḥ // GRhtCM_1.20:3 //
-punaḥ kathaṃbhūtaḥ cidānandaś cidā prakāśena ānandaḥ sukhasampattir yasya sa tathoktaḥ // GRhtCM_1.20:4 //
-prakāśahetunā ānandatā bhavet jaḍahetunā tadviparyayaḥ // GRhtCM_1.20:5 //
-īdṛk saḥ sphurito'pi prakāśamāno'pi asphuritatanorjantuvargasya aprakāśaśarīrasya jīvasamūhasya kiṃ karoti pṛcchāṃ karoti // GRhtCM_1.20:6 //
-kimiti pṛcchājugupsayoḥ iti prasādaḥ // GRhtCM_1.20:7 //
-pṛcchati ca hasati ca roditi pramattavan mānavo'pi tallīna iti // GRhtCM_1.20:8 //
+yasya jīvasya yogavaśātsaṃvittirjātā sa kīdṛśa ityāha galitetyādi // 1.20:1 //
 
-START GRht 1.21
+galitānalpavikalpa iti galito dūrībhūto 'nalpo bahutaro vikalpo mithyājñānaṃ yasya īdṛk syāt // 1.20:2 //
+
+punaḥ kīdṛk sarvārthavivarjitaḥ sarve ca te arthāśca tair vivarjitāḥ samyagrahito bhavati kāryāṇāṃ smaraṇakaraṇayorabhāva ityarthaḥ // 1.20:3 //
+
+punaḥ kathaṃbhūtaḥ cidānandaś cidā prakāśena ānandaḥ sukhasampattir yasya sa tathoktaḥ // 1.20:4 //
+
+prakāśahetunā ānandatā bhavet jaḍahetunā tadviparyayaḥ // 1.20:5 //
+
+īdṛk saḥ sphurito'pi prakāśamāno'pi asphuritatanorjantuvargasya aprakāśaśarīrasya jīvasamūhasya kiṃ karoti pṛcchāṃ karoti // 1.20:6 //
+
+kimiti pṛcchājugupsayoḥ iti prasādaḥ // 1.20:7 //
+
+pṛcchati ca hasati ca roditi pramattavan mānavo'pi tallīna iti // 1.20:8 //
+
+### 1.21
 
 bhrūyugamadhyagataṃ yacchikhividyunnirmalaṃ jagadbhāsi /  
-keṣāṃcit puṇyakṛtām unmīlati cinmayaṃ jyotiḥ // GRht_1.21 //
+keṣāṃcit puṇyakṛtām unmīlati cinmayaṃ jyotiḥ // 1.21 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ātmasaṃvitter viralatvaṃ sūcayann āha bhrūyugetyādi // GRhtCM_1.21:1 //
+ātmasaṃvitter viralatvaṃ sūcayann āha bhrūyugetyādi // 1.21:1 //
+
 yat bhrūyugamadhyagataṃ bhrūdvayāntargataṃ sat prakāśate tatra dṛṣṭiṃ nidhāya yoginaḥ paśyanti khecaryā mudrayā haṭhapradīpikāyāṃ padyam /  
 kapālakuhare jihvā praviṣṭā viparītagā /  
-bhruvor antargatā dṛṣṭirmudrā bhavati khecarī // GRhtCM_1.21:2 //
+bhruvor antargatā dṛṣṭirmudrā bhavati khecarī // 1.21:2 //
 
-iti // GRhtCM_1.21:3 //
-punaḥ śikhividyutsu vahnisaudāminīṣu nirmalaṃ sat yatprakāśate punaryat jagadbhāsi jagat saṃsāraṃ prakāśate tat cinmayaṃ prakāśapracuraṃ jyotiḥ keṣāṃcit puṇyakṛtāṃ suvihitakarmakartḥṇām unmīlati prādurbhavati na tu sarveṣāṃ yato nirmalaṃ prakāśaṃ dhyātvā vipulapuṇyena nirmalatvāya jāyate ataḥ prakāśo yuktaḥ // GRhtCM_1.21:4 //
+iti // 1.21:3 //
 
-START GRht 1.22  
+punaḥ śikhividyutsu vahnisaudāminīṣu nirmalaṃ sat yatprakāśate punaryat jagadbhāsi jagat saṃsāraṃ prakāśate tat cinmayaṃ prakāśapracuraṃ jyotiḥ keṣāṃcit puṇyakṛtāṃ suvihitakarmakartḥṇām unmīlati prādurbhavati na tu sarveṣāṃ yato nirmalaṃ prakāśaṃ dhyātvā vipulapuṇyena nirmalatvāya jāyate ataḥ prakāśo yuktaḥ // 1.21:4 //
+
+### 1.22
+
 paramānandaikamayaṃ paramaṃ jyotiḥsvabhāvamavikalpam /  
-vigalitasarvakleśaṃ jñeyaṃ śāntaṃ svayaṃsaṃvedyam // GRht_1.22 //
+vigalitasarvakleśaṃ jñeyaṃ śāntaṃ svayaṃsaṃvedyam // 1.22 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvavarṇitaṃ cinmayaṃ viśeṣayannāha paramānandaikamayam ityādi // GRhtCM_1.22:1 //
-tadbrahma īdṛśaṃ jñeyaṃ paramānandaikamayamiti parama utkṛṣṭo 'sāv ānandaḥ paramānandaḥ sa eva eko 'dvitīyas tātprācuryaṃ yasmiṃs tathoktaṃ punaḥ kiṃviśiṣṭaṃ paramaṃ jyotiḥsvabhāvaṃ paramaṃ yajjyotiḥ tatsvabhāvaḥ svarūpaṃ yasya tad aśarīratvātsvaprakāśitvācca punaḥ avikalpaṃ mithyājñānaśūnyaṃ punarvigalitasarvakleśaṃ vigalitā viśeṣeṇa dūrīkṛtāḥ sarvakleśāḥ duḥkhāni yasmāt tat svarūpatvāt punaḥ śāntaṃ śamamayaṃ punaḥ svayaṃvedyam anyena veditum aśakyam ātmanaiva vedyaṃ tasmānnāparo'stīti bhāvāt // GRhtCM_1.22:2 //
+pūrvavarṇitaṃ cinmayaṃ viśeṣayannāha paramānandaikamayam ityādi // 1.22:1 //
 
-START GRht 1.23
+tadbrahma īdṛśaṃ jñeyaṃ paramānandaikamayamiti parama utkṛṣṭo 'sāv ānandaḥ paramānandaḥ sa eva eko 'dvitīyas tātprācuryaṃ yasmiṃs tathoktaṃ punaḥ kiṃviśiṣṭaṃ paramaṃ jyotiḥsvabhāvaṃ paramaṃ yajjyotiḥ tatsvabhāvaḥ svarūpaṃ yasya tad aśarīratvātsvaprakāśitvācca punaḥ avikalpaṃ mithyājñānaśūnyaṃ punarvigalitasarvakleśaṃ vigalitā viśeṣeṇa dūrīkṛtāḥ sarvakleśāḥ duḥkhāni yasmāt tat svarūpatvāt punaḥ śāntaṃ śamamayaṃ punaḥ svayaṃvedyam anyena veditum aśakyam ātmanaiva vedyaṃ tasmānnāparo'stīti bhāvāt // 1.22:2 //
+
+### 1.23
 
 tasminnādhāya manaḥ sphuradakhilaṃ jagatpaśyan /  
-utsannakarmabandho brahmatvamihaiva cāpnoti // GRht_1.23 //
+utsannakarmabandho brahmatvamihaiva cāpnoti // 1.23 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jñeyopadeśamāha tasminnityādi // GRhtCM_1.23:1 //
-tasminnādhāyeti pūrvanirūpite tasminnevātmani mana ādhāya saṃsthāpya pumān utsannakarmabandho bhavet tyaktakarmapāśaḥ syāt // GRhtCM_1.23:2 //
-sa ihaiva janmani brahmatvaṃ prāpnotīti viśeṣaḥ brahmavid brahmaiva bhavati iti śruteḥ // GRhtCM_1.23:3 //
-sa pumān mana ādadhāti // GRhtCM_1.23:4 //
-kiṃ kurvan san akhilaṃ jagat sarvasaṃsāraṃ cinmayaṃ prakāśasvarūpaṃ cidvikāraṃ paśyan avalokamāno manaścakṣuṣā kiṃviśiṣṭaṃ jagat sphurat adhyāropāpadeśena dedīpyamānam // GRhtCM_1.23:5 //
+jñeyopadeśamāha tasminnityādi // 1.23:1 //
+
+tasminnādhāyeti pūrvanirūpite tasminnevātmani mana ādhāya saṃsthāpya pumān utsannakarmabandho bhavet tyaktakarmapāśaḥ syāt // 1.23:2 //
+
+sa ihaiva janmani brahmatvaṃ prāpnotīti viśeṣaḥ brahmavid brahmaiva bhavati iti śruteḥ // 1.23:3 //
+
+sa pumān mana ādadhāti // 1.23:4 //
+
+kiṃ kurvan san akhilaṃ jagat sarvasaṃsāraṃ cinmayaṃ prakāśasvarūpaṃ cidvikāraṃ paśyan avalokamāno manaścakṣuṣā kiṃviśiṣṭaṃ jagat sphurat adhyāropāpadeśena dedīpyamānam // 1.23:5 //
+
 tathā ca bhagavadvacanam /  
 karmaṇyakarma yaḥ paśyedakarmaṇi ca karma yaḥ /  
-sa buddhimānmanuṣyeṣu sa yuktaḥ kṛtsnakarmakṛt // GRhtCM_1.23:6 //
+sa buddhimānmanuṣyeṣu sa yuktaḥ kṛtsnakarmakṛt // 1.23:6 //
 
-iti // GRhtCM_1.23:7 //
-he pārtha sa pumān manuṣyeṣu buddhimān // GRhtCM_1.23:8 //
-anena sāmānyatvamuktam // GRhtCM_1.23:9 //
-viśeṣaśca yathā rajjau sarpabhramo yathā śuktau rajatajñānaṃ yathā gandharvanagaraṃ yathā marusthale vāri tathaiva saṃsāro nāsīt nāsti na bhaviṣyatīti advaitavādānmithyaiva // GRhtCM_1.23:10 //
+iti // 1.23:7 //
 
-START GRht 1.24
+he pārtha sa pumān manuṣyeṣu buddhimān // 1.23:8 //
+
+anena sāmānyatvamuktam // 1.23:9 //
+
+viśeṣaśca yathā rajjau sarpabhramo yathā śuktau rajatajñānaṃ yathā gandharvanagaraṃ yathā marusthale vāri tathaiva saṃsāro nāsīt nāsti na bhaviṣyatīti advaitavādānmithyaiva // 1.23:10 //
+
+### 1.24
 
 astaṃ hi yānti viṣayāḥ prāṇāntaḥkaraṇasaṃyogāt /  
-sphuraṇaṃ nendriyatamasāṃ nātaḥ sphurataśca duḥkhasukhe // GRht_1.24 //
+sphuraṇaṃ nendriyatamasāṃ nātaḥ sphurataśca duḥkhasukhe // 1.24 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-utsannakarmabandhasya viṣayā astaṃ yānti // GRhtCM_1.24:1 //
-prāṇāntaḥkaraṇasaṃyogāt na indriyāṇāṃ sphuraṇaṃ bhavet // GRhtCM_1.24:2 //
-tathā ca nyāyaśāstre ātmā manasā saṃyujyate mana indriyeṇa indriyamarthenetīndriyāṇāṃ vastuprāpyaprakāśakāritvaniyamād iti // GRhtCM_1.24:3 //
-ato hetośca duḥkhasukhe na sphurataḥ // GRhtCM_1.24:4 //
-ātmanaḥ prakāśāt prāṇāntaḥkaraṇānāṃ prakāśaḥ prāṇāntaḥkaraṇāni tameva prakāśaṃ prāpyendriyāṇi prakāśayanti // GRhtCM_1.24:5 //
-ata ubhayoḥ paraprakāśaḥ // GRhtCM_1.24:6 //
-tadvad gahanatama agrāhyamandhakāraṃ cidbhinnaṃ prakāśena prakāśitaṃ syāditi // GRhtCM_1.24:7 //
-abhāvapadārthatvād indriyatamasorjaḍatvāt sāmyam // GRhtCM_1.24:8 //
+utsannakarmabandhasya viṣayā astaṃ yānti // 1.24:1 //
 
-START GRht 1.25
+prāṇāntaḥkaraṇasaṃyogāt na indriyāṇāṃ sphuraṇaṃ bhavet // 1.24:2 //
+
+tathā ca nyāyaśāstre ātmā manasā saṃyujyate mana indriyeṇa indriyamarthenetīndriyāṇāṃ vastuprāpyaprakāśakāritvaniyamād iti // 1.24:3 //
+
+ato hetośca duḥkhasukhe na sphurataḥ // 1.24:4 //
+
+ātmanaḥ prakāśāt prāṇāntaḥkaraṇānāṃ prakāśaḥ prāṇāntaḥkaraṇāni tameva prakāśaṃ prāpyendriyāṇi prakāśayanti // 1.24:5 //
+
+ata ubhayoḥ paraprakāśaḥ // 1.24:6 //
+
+tadvad gahanatama agrāhyamandhakāraṃ cidbhinnaṃ prakāśena prakāśitaṃ syāditi // 1.24:7 //
+
+abhāvapadārthatvād indriyatamasorjaḍatvāt sāmyam // 1.24:8 //
+
+### 1.25
 
 rāgadveṣavimuktāḥ satyācārā narā mṛṣārahitāḥ /  
-sarvatra nirviśeṣā bhavanti cidbrahmasaṃsparśāt // GRht_1.25 //
+sarvatra nirviśeṣā bhavanti cidbrahmasaṃsparśāt // 1.25 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhunā antaḥkaraṇānāṃ pravṛttiṃ darśayati rāgetyādi cidbrahmasaṃsparśāditi cidbrahmaṇi prakāśasvarūpe ātmani yaḥ sparśaḥ tanniṣṭhā tato hetoḥ puruṣā rāgadveṣaviyuktāḥ snehaśatrutvavirahitāḥ syuḥ // GRhtCM_1.25:1 //
+adhunā antaḥkaraṇānāṃ pravṛttiṃ darśayati rāgetyādi cidbrahmasaṃsparśāditi cidbrahmaṇi prakāśasvarūpe ātmani yaḥ sparśaḥ tanniṣṭhā tato hetoḥ puruṣā rāgadveṣaviyuktāḥ snehaśatrutvavirahitāḥ syuḥ // 1.25:1 //
+
 punaḥ satyaḥ ācāraḥ pravṛttidharmo yeṣāṃ te punarmṛṣārahitāḥ atyācārādyasatyavarjitā ityarthaḥ punaḥ sarvatra nirviśeṣāḥ sarvasmin mānāpamānayoḥ samāḥ tathā ca bhagavadvacanam /  
-samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ // GRhtCM_1.25:2 //
+samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ // 1.25:2 //
 
-ityādi // GRhtCM_1.25:3 //
+ityādi // 1.25:3 //
 
-START GRht 1.26
+### 1.26
 
 tiṣṭhantyaṇimādiyutā vilasaddehā mudā sadānandāḥ /  
-ye brahmabhāvamamṛtaṃ samprāptāścaiva kṛtakṛtyāḥ // GRht_1.26 //
+ye brahmabhāvamamṛtaṃ samprāptāścaiva kṛtakṛtyāḥ // 1.26 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ātmani sparśatvamuktiprāptiṃ darśayannāha tiṣṭhantītyādi // GRhtCM_1.26:1 //
+ātmani sparśatvamuktiprāptiṃ darśayannāha tiṣṭhantītyādi // 1.26:1 //
+
 ye brahmabhāvamamṛtaṃ muktisārūpyatvaṃ prāptāste kṛtakṛtyāḥ kṛtasarvakāryāḥ pūrṇatāṃ prāptā ityarthaḥ punaste aṇimādiyutā aṇimādibhiryutā iha jagati tiṣṭhantīti aṇimādayo yathā /  
 aṇimā mahimā cātha laghimā garimā tathā /  
-prāptiḥ prākāmyamīśitvaṃ vaśitvaṃ cāṣṭabhūtayaḥ // GRhtCM_1.26:2 //
+prāptiḥ prākāmyamīśitvaṃ vaśitvaṃ cāṣṭabhūtayaḥ // 1.26:2 //
 
-iti // GRhtCM_1.26:3 //
-punarvilasaddehāḥ tejaḥprāyaśarīrāḥ punaḥ sadānandāḥ kena mudā harṣeṇa sadā sarvasminkāle ānando yeṣāṃ te tathoktāḥ paramānande magnatvāt // GRhtCM_1.26:4 //
+iti // 1.26:3 //
 
-START GRht 1.27
+punarvilasaddehāḥ tejaḥprāyaśarīrāḥ punaḥ sadānandāḥ kena mudā harṣeṇa sadā sarvasminkāle ānando yeṣāṃ te tathoktāḥ paramānande magnatvāt // 1.26:4 //
+
+### 1.27
 
 āyatanaṃ vidyānāṃ mūlaṃ dharmārthakāmamokṣāṇām /  
-śreyaḥ paraṃ kimanyat śarīramajarāmaraṃ vihāyaikam // GRht_1.27 //
+śreyaḥ paraṃ kimanyat śarīramajarāmaraṃ vihāyaikam // 1.27 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-śarīramūlaṃ sarve jñātavyamityāhāyatanam ityādi // GRhtCM_1.27:1 //
-ekam ajarāmaraṃ jarāmaraṇavarjitaṃ śarīraṃ vihāya tyaktvā anyat paramutkṛṣṭaṃ śreyaḥ kalyāṇasvarūpaṃ kiṃ na kim apītyarthaḥ // GRhtCM_1.27:2 //
-kiṃviśiṣṭaṃ śarīram āyatanaṃ vidyānāṃ vyākaraṇādicaturdaśasaṃkhyākāṅgānāṃ nivāsasthānaṃ punaḥ kiṃviśiṣṭaṃ mūlaṃ dharmārthakāmamokṣāṇāṃ caturṇāṃ padārthānāṃ mūlaṃ hetuḥ dharmādayaś catvāraḥ pratītā eva // GRhtCM_1.27:3 //
+śarīramūlaṃ sarve jñātavyamityāhāyatanam ityādi // 1.27:1 //
 
-START GRht 1.28
+ekam ajarāmaraṃ jarāmaraṇavarjitaṃ śarīraṃ vihāya tyaktvā anyat paramutkṛṣṭaṃ śreyaḥ kalyāṇasvarūpaṃ kiṃ na kim apītyarthaḥ // 1.27:2 //
+
+kiṃviśiṣṭaṃ śarīram āyatanaṃ vidyānāṃ vyākaraṇādicaturdaśasaṃkhyākāṅgānāṃ nivāsasthānaṃ punaḥ kiṃviśiṣṭaṃ mūlaṃ dharmārthakāmamokṣāṇāṃ caturṇāṃ padārthānāṃ mūlaṃ hetuḥ dharmādayaś catvāraḥ pratītā eva // 1.27:3 //
+
+### 1.28
 
 pramāṇato'pi pratyakṣādyo na jānāti sūtakam /  
-adṛṣṭavigrahaṃ devaṃ kathaṃ jñāsyati cinmayam // GRht_1.28 //
+adṛṣṭavigrahaṃ devaṃ kathaṃ jñāsyati cinmayam // 1.28 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ātmano 'vekṣayā sūte sugamatvaṃ sūcayannāha pramāṇata ityādi // GRhtCM_1.28:1 //
-yaḥ puruṣaḥ sūtakaṃ rasendraṃ na jānāti kutaḥ pramāṇataḥ pramākaraṇaṃ pramāṇaṃ pramitisādhanaṃ vā tataḥ kimbhūtāt pramāṇataḥ pratyakṣāc cakṣurindriyagrāhyarūpāt sa pumān cinmayam atisūkṣmam ātmānaṃ kathaṃ jñāsyati na katham apītyarthaḥ indriyāgocaratvāt // GRhtCM_1.28:2 //
-kiṃviśiṣṭam anādivigraham ādiśca vigrahaṃ ca ādivigrahe te na vidyete yatra saḥ taṃ utpattiśarīrayorabhāvāt sthūlajñānābhāva iti tātparyārthaḥ // GRhtCM_1.28:3 //
+ātmano 'vekṣayā sūte sugamatvaṃ sūcayannāha pramāṇata ityādi // 1.28:1 //
 
-START GRht 1.29-30
+yaḥ puruṣaḥ sūtakaṃ rasendraṃ na jānāti kutaḥ pramāṇataḥ pramākaraṇaṃ pramāṇaṃ pramitisādhanaṃ vā tataḥ kimbhūtāt pramāṇataḥ pratyakṣāc cakṣurindriyagrāhyarūpāt sa pumān cinmayam atisūkṣmam ātmānaṃ kathaṃ jñāsyati na katham apītyarthaḥ indriyāgocaratvāt // 1.28:2 //
+
+kiṃviśiṣṭam anādivigraham ādiśca vigrahaṃ ca ādivigrahe te na vidyete yatra saḥ taṃ utpattiśarīrayorabhāvāt sthūlajñānābhāva iti tātparyārthaḥ // 1.28:3 //
+
+### 1.29-30
 
 yajjarayā jarjaritaṃ kāsaśvāsādiduḥkhavaśamāptam /  
-yogyaṃ tanna samādhau pratihatabuddhīndriyaprasaram // GRht_1.29 //
+yogyaṃ tanna samādhau pratihatabuddhīndriyaprasaram // 1.29 //
 
 bālaḥ ṣoḍaśavarṣo viṣayarasāsvādalampaṭaḥ parataḥ /  
-jātaviveko vṛddho martyaḥ kathamāpnuyānmuktim // GRht_1.30 //
+jātaviveko vṛddho martyaḥ kathamāpnuyānmuktim // 1.30 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-śarīrasya vayovibhāgenāsthiratvaṃ darśayannāha bāla ityādi // GRhtCM_1.29-30:1 //
-ṣoḍaśavarṣa iti ṣoḍaśa varṣāṇi yasya vayasi sa ṣoḍaśābdo bāla ityarthaḥ // GRhtCM_1.29-30:2 //
-granthāntare bālatve'pi vayobhedā vartante // GRhtCM_1.29-30:3 //
+śarīrasya vayovibhāgenāsthiratvaṃ darśayannāha bāla ityādi // 1.29-30:1 //
+
+ṣoḍaśavarṣa iti ṣoḍaśa varṣāṇi yasya vayasi sa ṣoḍaśābdo bāla ityarthaḥ // 1.29-30:2 //
+
+granthāntare bālatve'pi vayobhedā vartante // 1.29-30:3 //
+
 yathā padyam /  
 ā pañcamācca kaumāraḥ paugaṇḍo navahāyanaḥ /  
-ā ṣoḍaśācca kiśoro yauvanaṃ ca tataḥ param // GRhtCM_1.29-30:4 //
+ā ṣoḍaśācca kiśoro yauvanaṃ ca tataḥ param // 1.29-30:4 //
 
-iti // GRhtCM_1.29-30:5 //
-bālo vastujñāne aśaktaḥ // GRhtCM_1.29-30:6 //
-punaḥ ṣoḍaśavarṣebhyaḥ paraḥ viṣayarasāsvādalampaṭo bhavati viṣayāḥ śabdasparśarūparasagandhā rasāḥ śṛṅgārahāsyakaruṇaraudravīrabhayānakabībhatsādbhutaśāntāḥ // GRhtCM_1.29-30:7 //
-kecit śāntaṃ rasaṃ na bruvanti nirvikāratvāt eteṣām āsvādaḥ svādas tatra lampaṭo vyāsaktaḥ atha vā viṣayānantaraṃ snehastatreti // GRhtCM_1.29-30:8 //
-ataḥ parato jātaviveko bhavati utpannavicāro bhavati // GRhtCM_1.29-30:9 //
-tadā vṛddho'kṣamaḥ paraṃ manuṣyaḥ muktiṃ kaivalyaṃ katham āpnuyāt na kathamapītyartho vayasyupaplavabhāvāt // GRhtCM_1.29-30:10 //
+iti // 1.29-30:5 //
 
-START GRht 1.31
+bālo vastujñāne aśaktaḥ // 1.29-30:6 //
+
+punaḥ ṣoḍaśavarṣebhyaḥ paraḥ viṣayarasāsvādalampaṭo bhavati viṣayāḥ śabdasparśarūparasagandhā rasāḥ śṛṅgārahāsyakaruṇaraudravīrabhayānakabībhatsādbhutaśāntāḥ // 1.29-30:7 //
+
+kecit śāntaṃ rasaṃ na bruvanti nirvikāratvāt eteṣām āsvādaḥ svādas tatra lampaṭo vyāsaktaḥ atha vā viṣayānantaraṃ snehastatreti // 1.29-30:8 //
+
+ataḥ parato jātaviveko bhavati utpannavicāro bhavati // 1.29-30:9 //
+
+tadā vṛddho'kṣamaḥ paraṃ manuṣyaḥ muktiṃ kaivalyaṃ katham āpnuyāt na kathamapītyartho vayasyupaplavabhāvāt // 1.29-30:10 //
+
+### 1.31
 
 asminn eva śarīre yeṣāṃ paramātmano na saṃvedaḥ /  
-dehatyāgādūrdhvaṃ teṣāṃ tadbrahma dūrataram // GRht_1.31 //
+dehatyāgādūrdhvaṃ teṣāṃ tadbrahma dūrataram // 1.31 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvapadyābhiprāyaṃ vicārya muktiprāptau praśaṅkitaḥ prāhāsminn ityādi // GRhtCM_1.31:1 //
-asmin śarīre vartamāne kṣetrarūpe yeṣāṃ puṃsām ātmasaṃvedo na jātaḥ brahmajñānaṃ na jātaṃ teṣāṃ puṃsāmeva dehatyāgād ūrdhvaṃ śarīrotsargataḥ paścāt tadbrahma dūrataraṃ dūrāddūrataram ityarthaḥ // GRhtCM_1.31:2 //
+pūrvapadyābhiprāyaṃ vicārya muktiprāptau praśaṅkitaḥ prāhāsminn ityādi // 1.31:1 //
 
-START GRht 1.32
+asmin śarīre vartamāne kṣetrarūpe yeṣāṃ puṃsām ātmasaṃvedo na jātaḥ brahmajñānaṃ na jātaṃ teṣāṃ puṃsāmeva dehatyāgād ūrdhvaṃ śarīrotsargataḥ paścāt tadbrahma dūrataraṃ dūrāddūrataram ityarthaḥ // 1.31:2 //
+
+### 1.32
 
 brahmādayo yajante yasmin divyāṃ tanuṃ samāśritya /  
-jīvanmuktāścānye kalpāntasthāyino munayaḥ // GRht_1.32 //
+jīvanmuktāścānye kalpāntasthāyino munayaḥ // 1.32 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhunā pūrvamataṃ draḍhayati brahmādaya ityādi // GRhtCM_1.32:1 //
-yasmin brahmādayo viṣṇurudrendrādayo brahmavido yajante saṃgatiṃ kurvanti samāpnuvantītyarthaḥ yaja devapūjāsaṃgatikaraṇadāneṣu atra saṃgatikaraṇam artho darśitaḥ // GRhtCM_1.32:2 //
-kiṃ kṛtvā prāpnuvanti divyāṃ tanuṃ paramāṃ samāśritya samprāpya tebhyo brahmādibhyo 'pyanye apare munayo nāradādayo jīvanmuktā yajante saṃgatiṃ kurvanti // GRhtCM_1.32:3 //
-te 'pi kiṃviśiṣṭāḥ kalpāntasthāyinaḥ pralayānte'pi tiṣṭhantīti bhāvaḥ // GRhtCM_1.32:4 //
-brahmādayas tiṣṭhanta eva // GRhtCM_1.32:5 //
+adhunā pūrvamataṃ draḍhayati brahmādaya ityādi // 1.32:1 //
 
-START GRht 1.33
+yasmin brahmādayo viṣṇurudrendrādayo brahmavido yajante saṃgatiṃ kurvanti samāpnuvantītyarthaḥ yaja devapūjāsaṃgatikaraṇadāneṣu atra saṃgatikaraṇam artho darśitaḥ // 1.32:2 //
+
+kiṃ kṛtvā prāpnuvanti divyāṃ tanuṃ paramāṃ samāśritya samprāpya tebhyo brahmādibhyo 'pyanye apare munayo nāradādayo jīvanmuktā yajante saṃgatiṃ kurvanti // 1.32:3 //
+
+te 'pi kiṃviśiṣṭāḥ kalpāntasthāyinaḥ pralayānte'pi tiṣṭhantīti bhāvaḥ // 1.32:4 //
+
+brahmādayas tiṣṭhanta eva // 1.32:5 //
+
+### 1.33
 
 tasmājjīvanmuktiṃ samīhamānena yoginā prathamam /  
-divyā tanurvidheyā haragaurīsṛṣṭisaṃyogāt // GRht_1.33 //
+divyā tanurvidheyā haragaurīsṛṣṭisaṃyogāt // 1.33 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-iti bahudhā vicāryeṣṭavastustutim āha tasmād ityādi // GRhtCM_1.33:1 //
-yato brahmādayo jīvanmuktāś cānye divyāṃ tanuṃ vidhāya muktiṃ prāptās tasmāddhetor yoginā yogayuktena prathamaṃ divyā tanur vidheyā dṛḍhaśarīraṃ kāryam ityarthaḥ // GRhtCM_1.33:2 //
-kiṃviśiṣṭena yoginā jīvanmuktiṃ samīhamānena yoginā divyā tanur vidheyā // GRhtCM_1.33:3 //
-kutaḥ haragaurīsṛṣṭisaṃyogāt // GRhtCM_1.33:4 //
-umeśvarasṛṣṭo rasendras tasya sevanād ityarthaḥ // GRhtCM_1.33:5 //
-dṛḍhaśarīreṇa vāñchitaṃ sādhyate na tv anyathā // GRhtCM_1.33:6 //
+iti bahudhā vicāryeṣṭavastustutim āha tasmād ityādi // 1.33:1 //
 
-START GRht 1.34
+yato brahmādayo jīvanmuktāś cānye divyāṃ tanuṃ vidhāya muktiṃ prāptās tasmāddhetor yoginā yogayuktena prathamaṃ divyā tanur vidheyā dṛḍhaśarīraṃ kāryam ityarthaḥ // 1.33:2 //
+
+kiṃviśiṣṭena yoginā jīvanmuktiṃ samīhamānena yoginā divyā tanur vidheyā // 1.33:3 //
+
+kutaḥ haragaurīsṛṣṭisaṃyogāt // 1.33:4 //
+
+umeśvarasṛṣṭo rasendras tasya sevanād ityarthaḥ // 1.33:5 //
+
+dṛḍhaśarīreṇa vāñchitaṃ sādhyate na tv anyathā // 1.33:6 //
+
+### 1.34
 
 tasyāpi sādhanavidhau sudhiyā pratikarmanirmalāḥ prathamam /  
-aṣṭādaśasaṃskārā vijñātavyāḥ prayatnena // GRht_1.34 //
+aṣṭādaśasaṃskārā vijñātavyāḥ prayatnena // 1.34 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-divyatanorhetutvād rasendrasya sādhanavidhau sādhanopadeśe sudhiyā pūjyamatinā puṃsā prathamam aṣṭādaśasaṃskārāḥ prayatnena jñātavyāḥ // GRhtCM_1.34:1 //
-saṃskriyanta iti saṃskārāḥ // GRhtCM_1.34:2 //
-puṃsyapi garbhādhānādayaḥ ṣoḍaśa saṃskārā vartante ata eva saṃskārair ubhayoḥ sāmyaṃ doṣābhāvatvaṃ guṇavattvaṃ ca syāt // GRhtCM_1.34:3 //
-ato brāhmaṇakṣatriyavaiśyaśūdrāḥ syuḥ // GRhtCM_1.34:4 //
-kiṃviśiṣṭāḥ saṃskārāḥ pratikarmanirmalāḥ karma karma prati nirdoṣāḥ // GRhtCM_1.34:5 //
+divyatanorhetutvād rasendrasya sādhanavidhau sādhanopadeśe sudhiyā pūjyamatinā puṃsā prathamam aṣṭādaśasaṃskārāḥ prayatnena jñātavyāḥ // 1.34:1 //
 
-START GRht 2.1-2
+saṃskriyanta iti saṃskārāḥ // 1.34:2 //
+
+puṃsyapi garbhādhānādayaḥ ṣoḍaśa saṃskārā vartante ata eva saṃskārair ubhayoḥ sāmyaṃ doṣābhāvatvaṃ guṇavattvaṃ ca syāt // 1.34:3 //
+
+ato brāhmaṇakṣatriyavaiśyaśūdrāḥ syuḥ // 1.34:4 //
+
+kiṃviśiṣṭāḥ saṃskārāḥ pratikarmanirmalāḥ karma karma prati nirdoṣāḥ // 1.34:5 //
+
+### 2.1-2
 
 <18 saṃskāras>
 
 svedanamardanamūrchotthāpanapātananirodhaniyamāśca /  
-dīpanagaganagrāsapramāṇamatha cāraṇavidhānaṃ ca // GRht_2.1 //
+dīpanagaganagrāsapramāṇamatha cāraṇavidhānaṃ ca // 2.1 //
 
 garbhadrutibāhyadrutijāraṇarasarāgasāraṇaṃ caiva /  
-krāmaṇavedhau bhakṣaṇamaṣṭādaśadheti rasakarma // GRht_2.2 //
+krāmaṇavedhau bhakṣaṇamaṣṭādaśadheti rasakarma // 2.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 yasyopajīvyate kīrtiḥ saṅgameva sudhābhujām /  
-sa śrīmān kārayāmāsa vṛttiṃ mugdhāvabodhinīm // GRhtCM_2.1-2:1 //
+sa śrīmān kārayāmāsa vṛttiṃ mugdhāvabodhinīm // 2.1-2:1 //
 
-āryādvayena rasāṣṭādaśasaṃskāroddeśaḥ kṛtaḥ // GRhtCM_2.1-2:2 //
+āryādvayena rasāṣṭādaśasaṃskāroddeśaḥ kṛtaḥ // 2.1-2:2 //
 
-START GRht 2.3
+### 2.3
 
 <1. svedana>  
 āsurīpaṭukaṭukatrayacitrārdrakamūlakaiḥ kalāṃśaistu /  
-sūtasya kāñjikena tridinaṃ mṛduvahninā svedaḥ // GRht_2.3 //
+sūtasya kāñjikena tridinaṃ mṛduvahninā svedaḥ // 2.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhunā saṃskārāṇāṃ sādhane lakṣaṇam āha // GRhtCM_2.3:1 //
-tatra prathamoddiṣṭasya svedanasaṃskārasya sādhanaṃ spaṣṭayannāha āsurītyādi // GRhtCM_2.3:2 //
-sūtasya pāradasya tridinaṃ dinatrayaparimāṇaṃ yathā syāttathā mṛduvahninā svalpāgninā svedaḥ svedanaṃ kāryam // GRhtCM_2.3:3 //
-kena kāñjikena sauvīreṇa // GRhtCM_2.3:4 //
-kaiḥ saha āsurīpaṭukaṭukatrayacitrārdrakamūlakaiḥ saha // GRhtCM_2.3:5 //
-āsurī rājikā paṭu saindhavaṃ lavaṇaviśeṣaḥ kecitpaṭuśabdena kṣāramapi vyācakṣate kaṭukatrayaṃ śuṇṭhīmaricapippalyaḥ citrakaṃ pratītam ārdrakaṃ kandaviśeṣo nāgarahetuḥ mūlakaṃ kandaviśeṣaḥ prasiddhaḥ // GRhtCM_2.3:6 //
-kiṃviśiṣṭairetaiḥ kalāṃśaiḥ ṣoḍaśāṃśaiḥ ṣoḍaśāṃśaḥ pratyekaṃ saṃyujyate // GRhtCM_2.3:7 //
-sarvasaṃmatamidaṃ vyākhyānām // GRhtCM_2.3:8 //
-atra viśeṣaḥ kāñjike sarvadhānyāmlasaṃdhānaṃ tuṣavarjye tu kārayet // GRhtCM_2.3:9 //
-uragā triphalā krāntā laghuparṇī śatāvarī // GRhtCM_2.3:10 //
-tena yuktaṃ rasasvinnaṃ tridinaṃ mṛduvahninā // GRhtCM_2.3:11 //
+adhunā saṃskārāṇāṃ sādhane lakṣaṇam āha // 2.3:1 //
+
+tatra prathamoddiṣṭasya svedanasaṃskārasya sādhanaṃ spaṣṭayannāha āsurītyādi // 2.3:2 //
+
+sūtasya pāradasya tridinaṃ dinatrayaparimāṇaṃ yathā syāttathā mṛduvahninā svalpāgninā svedaḥ svedanaṃ kāryam // 2.3:3 //
+
+kena kāñjikena sauvīreṇa // 2.3:4 //
+
+kaiḥ saha āsurīpaṭukaṭukatrayacitrārdrakamūlakaiḥ saha // 2.3:5 //
+
+āsurī rājikā paṭu saindhavaṃ lavaṇaviśeṣaḥ kecitpaṭuśabdena kṣāramapi vyācakṣate kaṭukatrayaṃ śuṇṭhīmaricapippalyaḥ citrakaṃ pratītam ārdrakaṃ kandaviśeṣo nāgarahetuḥ mūlakaṃ kandaviśeṣaḥ prasiddhaḥ // 2.3:6 //
+
+kiṃviśiṣṭairetaiḥ kalāṃśaiḥ ṣoḍaśāṃśaiḥ ṣoḍaśāṃśaḥ pratyekaṃ saṃyujyate // 2.3:7 //
+
+sarvasaṃmatamidaṃ vyākhyānām // 2.3:8 //
+
+atra viśeṣaḥ kāñjike sarvadhānyāmlasaṃdhānaṃ tuṣavarjye tu kārayet // 2.3:9 //
+
+uragā triphalā krāntā laghuparṇī śatāvarī // 2.3:10 //
+
+tena yuktaṃ rasasvinnaṃ tridinaṃ mṛduvahninā // 2.3:11 //
+
 dolāyantreṇa tīvreṇa mardayitvā punaḥ punaḥ /  
-iti rasendramaṅgalāt // GRhtCM_2.3:12 //
+iti rasendramaṅgalāt // 2.3:12 //
 
 kṣārāmlair oṣadhair vāpi dolāyantre sthitasya hi /  
 pācanaṃ svedanākhyaṃ syānmalaśaithilyakārakam /  
-iti paribhāṣā // GRhtCM_2.3:13 //
+iti paribhāṣā // 2.3:13 //
 
 dravadravyeṇa bhāṇḍasya pūritārdhodarasya ca /  
-mukhasyobhayato dvāradvayaṃ kṛtvā prayatnataḥ // GRhtCM_2.3:14 //
+mukhasyobhayato dvāradvayaṃ kṛtvā prayatnataḥ // 2.3:14 //
 
 tasyopari kṣipeddaṇḍaṃ tanmadhye rasapoṭalīm /  
 baddhvā tu svedayedetaddolāyantramiti smṛtam /  
-iti dolāyantralakṣaṇam // GRhtCM_2.3:15 //
+iti dolāyantralakṣaṇam // 2.3:15 //
 
-START GRht 2.4
+### 2.4
 
 <2. mardana>  
 guḍadagdhorṇālavaṇair mandiradhūmeṣṭakāsurīsahitaiḥ /  
-rasaṣoḍaśāṃśamānaiḥ sakāñjikairmardanaṃ tridinam // GRht_2.4 //
+rasaṣoḍaśāṃśamānaiḥ sakāñjikairmardanaṃ tridinam // 2.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-dvitīyoddiṣṭasya mardanasya sādhanaṃ spaṣṭayannāha guḍetyādi // GRhtCM_2.4:1 //
-etair auṣadhair dinatrayaṃ parimāṇaṃ rasasya mardanaṃ kāryam // GRhtCM_2.4:2 //
-etaiḥ kaiḥ guḍadagdhorṇālavaṇaiḥ guḍa ikṣuvikāraḥ prasiddhaḥ dagdhorṇā dagdhā cāsau ūrṇā ceti samāsaḥ ūrṇā pratītā meṣaromanicayam ityarthaḥ lavaṇaṃ saindhavamekaṃ guḍadagdhorṇārajanī iti vā pāṭhaḥ tatra haridrā grāhyā na saindhavam // GRhtCM_2.4:3 //
-rasaṣoḍaśāṃśamānaiḥ rasātṣoḍaśāṃśapramāṇaiḥ // GRhtCM_2.4:4 //
-aṃśa ityasya pratyekaṃ sambandhaḥ // GRhtCM_2.4:5 //
-viśeṣaścātra vastraiścaturguṇair baddhaḥ sūtaḥ sthāpyaḥ śubhe 'hani // GRhtCM_2.4:6 //
-lohārkāśmajakhalve tu tapteṣveva tu mardayet // GRhtCM_2.4:7 //
+dvitīyoddiṣṭasya mardanasya sādhanaṃ spaṣṭayannāha guḍetyādi // 2.4:1 //
+
+etair auṣadhair dinatrayaṃ parimāṇaṃ rasasya mardanaṃ kāryam // 2.4:2 //
+
+etaiḥ kaiḥ guḍadagdhorṇālavaṇaiḥ guḍa ikṣuvikāraḥ prasiddhaḥ dagdhorṇā dagdhā cāsau ūrṇā ceti samāsaḥ ūrṇā pratītā meṣaromanicayam ityarthaḥ lavaṇaṃ saindhavamekaṃ guḍadagdhorṇārajanī iti vā pāṭhaḥ tatra haridrā grāhyā na saindhavam // 2.4:3 //
+
+rasaṣoḍaśāṃśamānaiḥ rasātṣoḍaśāṃśapramāṇaiḥ // 2.4:4 //
+
+aṃśa ityasya pratyekaṃ sambandhaḥ // 2.4:5 //
+
+viśeṣaścātra vastraiścaturguṇair baddhaḥ sūtaḥ sthāpyaḥ śubhe 'hani // 2.4:6 //
+
+lohārkāśmajakhalve tu tapteṣveva tu mardayet // 2.4:7 //
+
 uddiṣṭair oṣadhaiḥ sārdhaṃ sarvāmlaiḥ kāñjikairapi /  
-peṣaṇaṃ mardanākhyaṃ syāttadbahirmalanāśanam iti paribhāṣā // GRhtCM_2.4:8 //
+peṣaṇaṃ mardanākhyaṃ syāttadbahirmalanāśanam iti paribhāṣā // 2.4:8 //
 
-atra yantraṃ tu khalvākhyaṃ jñeyam // GRhtCM_2.4:9 //
-tallakṣaṇaṃ tu khalvayogyā śilā nīlā śyāmā snigdhā dṛḍhā guruḥ // GRhtCM_2.4:10 //
-ṣoḍaśāṅgulikotsedhā navāṅgulikavistarā iti // GRhtCM_2.4:11 //
-khalvayogyaśilālakṣaṇaṃ prasaṅgād uktam // GRhtCM_2.4:12 //
-utsedhena navāṅgulaḥ khalu kalātulyāṅgulāyāmavān vistāreṇa daśāṅgulo 'tha munibhir nimnas tathaivāṅgulaiḥ // GRhtCM_2.4:13 //
-pālyāṃ hy aṅgulavistaraśca masṛṇo 'tīvārdhacandropamo gharṣo dvādaśakāṅgulaśca tadayaṃ khalvo mato mardane iti // GRhtCM_2.4:14 //
+atra yantraṃ tu khalvākhyaṃ jñeyam // 2.4:9 //
 
-START GRht 2.5-6
+tallakṣaṇaṃ tu khalvayogyā śilā nīlā śyāmā snigdhā dṛḍhā guruḥ // 2.4:10 //
+
+ṣoḍaśāṅgulikotsedhā navāṅgulikavistarā iti // 2.4:11 //
+
+khalvayogyaśilālakṣaṇaṃ prasaṅgād uktam // 2.4:12 //
+
+utsedhena navāṅgulaḥ khalu kalātulyāṅgulāyāmavān vistāreṇa daśāṅgulo 'tha munibhir nimnas tathaivāṅgulaiḥ // 2.4:13 //
+
+pālyāṃ hy aṅgulavistaraśca masṛṇo 'tīvārdhacandropamo gharṣo dvādaśakāṅgulaśca tadayaṃ khalvo mato mardane iti // 2.4:14 //
+
+### 2.5-6
 
 <3. mūrchana>  
 malaśikhiviṣābhidhānā rasasya naisargikās trayo doṣāḥ /  
-mūrchāṃ malena kurute śikhinā dāhaṃ viṣeṇa mṛtyuṃ ca // GRht_2.5 //
+mūrchāṃ malena kurute śikhinā dāhaṃ viṣeṇa mṛtyuṃ ca // 2.5 //
 
 gṛhakanyā harati malaṃ triphalāgniṃ citrakaśca viṣam /  
-tasmād ebhir miśrair vārān saṃmūrchayetsapta // GRht_2.6 //
+tasmād ebhir miśrair vārān saṃmūrchayetsapta // 2.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasasya pāradasya doṣās trayo vartante // GRhtCM_2.5-6:1 //
-kiṃviśiṣṭāḥ malaśikhiviṣābhidhānāḥ malaśca śikhī ca viṣaṃ ca tānyevābhidhānaṃ nāma yeṣāṃ te tathoktāḥ // GRhtCM_2.5-6:2 //
-punaḥ kiṃviśiṣṭāḥ naisargikāḥ nisarga utpattis tatsambandhinaḥ sahajā ityarthaḥ // GRhtCM_2.5-6:3 //
-viśeṣaścātra malādyāḥ pañcadoṣāḥ syur bhūjādyāḥ saptakañcukāḥ // GRhtCM_2.5-6:4 //
-kuṣṭānaṣṭau rasāntaḥsthā rase te 'nantadoṣadāḥ iti rasasaṃketakalikāyām // GRhtCM_2.5-6:5 //
-yadyapi rasendramaṅgale pañca malādayo naisargikā doṣāḥ kathitās tathāpyatra traya eva anye dve gurutvacapalatve naisargikadoṣarūpe kuto na staḥ tribhiḥ svedanamardanamūrchanātmakaiḥ saṃskārair anivṛtteḥ // GRhtCM_2.5-6:6 //
-naisargikagrahaṇād vaikārikāṇām api grahaṇaṃ syāt // GRhtCM_2.5-6:7 //
-atra naisargikā uktā vaikārikāḥ kuto noktāḥ vaikārikāṇāṃ bhāvābhāvāt // GRhtCM_2.5-6:8 //
-raso doṣatrayāvṛtaḥ prāśyamānaḥ kiṃ karoti malena maladoṣeṇa mūrchām indriyamohaṃ kurute śikhinā vahninā dāhaṃ viṣeṇa mṛtyuṃ maraṇaṃ ceti samuccaye // GRhtCM_2.5-6:9 //
-eṣāmapaharaṇaṃ kāryamiti bhāvaḥ // GRhtCM_2.5-6:10 //
+rasasya pāradasya doṣās trayo vartante // 2.5-6:1 //
+
+kiṃviśiṣṭāḥ malaśikhiviṣābhidhānāḥ malaśca śikhī ca viṣaṃ ca tānyevābhidhānaṃ nāma yeṣāṃ te tathoktāḥ // 2.5-6:2 //
+
+punaḥ kiṃviśiṣṭāḥ naisargikāḥ nisarga utpattis tatsambandhinaḥ sahajā ityarthaḥ // 2.5-6:3 //
+
+viśeṣaścātra malādyāḥ pañcadoṣāḥ syur bhūjādyāḥ saptakañcukāḥ // 2.5-6:4 //
+
+kuṣṭānaṣṭau rasāntaḥsthā rase te 'nantadoṣadāḥ iti rasasaṃketakalikāyām // 2.5-6:5 //
+
+yadyapi rasendramaṅgale pañca malādayo naisargikā doṣāḥ kathitās tathāpyatra traya eva anye dve gurutvacapalatve naisargikadoṣarūpe kuto na staḥ tribhiḥ svedanamardanamūrchanātmakaiḥ saṃskārair anivṛtteḥ // 2.5-6:6 //
+
+naisargikagrahaṇād vaikārikāṇām api grahaṇaṃ syāt // 2.5-6:7 //
+
+atra naisargikā uktā vaikārikāḥ kuto noktāḥ vaikārikāṇāṃ bhāvābhāvāt // 2.5-6:8 //
+
+raso doṣatrayāvṛtaḥ prāśyamānaḥ kiṃ karoti malena maladoṣeṇa mūrchām indriyamohaṃ kurute śikhinā vahninā dāhaṃ viṣeṇa mṛtyuṃ maraṇaṃ ceti samuccaye // 2.5-6:9 //
+
+eṣāmapaharaṇaṃ kāryamiti bhāvaḥ // 2.5-6:10 //
+
 svarūpasya vināśena piṣṭitvāpādanaṃ hi yat /  
-vidvadbhir jitasūto 'sau naṣṭapiṣṭaḥ sa ucyate // GRhtCM_2.5-6:11 //
+vidvadbhir jitasūto 'sau naṣṭapiṣṭaḥ sa ucyate // 2.5-6:11 //
 
 mardanoddiṣṭabhaiṣajyair naṣṭapiṣṭatvakārakam /  
-tanmūrchanam iti proktaṃ doṣatrayavināśanam iti // GRhtCM_2.5-6:12 //
+tanmūrchanam iti proktaṃ doṣatrayavināśanam iti // 2.5-6:12 //
 
-yantram atra khalvam eva pūrvoktaṃ yat // GRhtCM_2.5-6:13 //
-tridoṣāpaharaṇaṃ mūrchanaṃ cāha gṛhakanyetyādi // GRhtCM_2.5-6:14 //
-gṛhakanyā gṛhakumārikā malaṃ prathamaṃ doṣaṃ harati // GRhtCM_2.5-6:15 //
+yantram atra khalvam eva pūrvoktaṃ yat // 2.5-6:13 //
+
+tridoṣāpaharaṇaṃ mūrchanaṃ cāha gṛhakanyetyādi // 2.5-6:14 //
+
+gṛhakanyā gṛhakumārikā malaṃ prathamaṃ doṣaṃ harati // 2.5-6:15 //
+
 punastriphalā trayāṇāṃ phalānāṃ samāhāraḥ triphalā agniṃ dvitīyaṃ doṣaṃ harati samāhāro yathā ekā harītakī yojyā dvau ca yojyau vibhītakau /  
 catvāryāmalakānyeva triphaleyaṃ prakīrtitā /  
-iti // GRhtCM_2.5-6:16 //
+iti // 2.5-6:16 //
 
-punaścitrako'gniḥ viṣaṃ tṛtīyaṃ doṣaṃ harati dūrīkarotītyarthaḥ // GRhtCM_2.5-6:17 //
-tasmāddhetor ebhis tribhir gṛhakanyātriphalācitrakair miśritair ekīkṛtai rasaṃ sapta vārānmūrchayet vidhivanmūrchanaṃ kuryāt // GRhtCM_2.5-6:18 //
+punaścitrako'gniḥ viṣaṃ tṛtīyaṃ doṣaṃ harati dūrīkarotītyarthaḥ // 2.5-6:17 //
+
+tasmāddhetor ebhis tribhir gṛhakanyātriphalācitrakair miśritair ekīkṛtai rasaṃ sapta vārānmūrchayet vidhivanmūrchanaṃ kuryāt // 2.5-6:18 //
+
 viśeṣaścātra /  
 mūrchanaṃ rasarājasya kartavyaṃ vādibhiḥ sadā /  
-viṣais triphalayā pūrvaṃ bṛhatyopaviṣastathā // GRhtCM_2.5-6:19 //
+viṣais triphalayā pūrvaṃ bṛhatyopaviṣastathā // 2.5-6:19 //
 
 karkoṭī kṣārakandābhyāṃ citreṇa gṛhakanyayā /  
-ekenāpyatha saṃmardyo yāmamekaṃ tu pāradaḥ // GRhtCM_2.5-6:20 //
+ekenāpyatha saṃmardyo yāmamekaṃ tu pāradaḥ // 2.5-6:20 //
 
 kiṃnarayantram ādāya hy oṣadhyā lepayettalam /  
-navatārayutaṃ sūtaṃ yantramadhyagataṃ nyaset // GRhtCM_2.5-6:21 //
+navatārayutaṃ sūtaṃ yantramadhyagataṃ nyaset // 2.5-6:21 //
 
 dadyād rasopari śarāvaṃ saṃdhilepaṃ dṛḍhaṃ mṛdā /  
-lavaṇena ca sampūrya dvāraṃ saṃrudhya yatnataḥ // GRhtCM_2.5-6:22 //
+lavaṇena ca sampūrya dvāraṃ saṃrudhya yatnataḥ // 2.5-6:22 //
 
 cuhlikopari saṃsthāpya dīptāgniṃ jvālayet sudhīḥ /  
-yāmaikena taduttārya kartavyaḥ śītalo rasaḥ // GRhtCM_2.5-6:23 //
+yāmaikena taduttārya kartavyaḥ śītalo rasaḥ // 2.5-6:23 //
 
 yantrāduddhṛtya yatnena sūtamutthāpya mūrchitam /  
-amūrchitas tadā deyaḥ kalāṃśaṃ mūrchite rasaḥ // GRhtCM_2.5-6:24 //
+amūrchitas tadā deyaḥ kalāṃśaṃ mūrchite rasaḥ // 2.5-6:24 //
 
 sindhūtthaṭaṅkaṇābhyāṃ ca mardayen madhusaṃyutaṃ dolāyantre tataḥ svedyaḥ kṣārāmlalavaṇaiḥ saha /  
 utthāpya mūrchayetpaścāt vāraṃvāraṃ raseśvaram /  
-punarutthāpitaṃ kuryād ekaviṃśativārakam // GRhtCM_2.5-6:25 //
+punarutthāpitaṃ kuryād ekaviṃśativārakam // 2.5-6:25 //
 
-iti rasasāre // GRhtCM_2.5-6:26 //
+iti rasasāre // 2.5-6:26 //
 
-START GRht 2.7
+### 2.7
 
-<saṃskāra:: utthāpana>  
+\<saṃskāra:: utthāpana>  
 amunā vimardanena hi suviśuddho nāgavaṅgaparimuktaḥ /  
-sūtaḥ pātanayantre samutthitaḥ kāñjikakvāthāt // GRht_2.7 //
+sūtaḥ pātanayantre samutthitaḥ kāñjikakvāthāt // 2.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sūto nāgavaṅgaparimukto bhavati nāgavaṅgābhyāṃ doṣābhyāṃ virahitaḥ pārado bhavatītyarthaḥ kiṃviśiṣṭaḥ san samutthitaḥ san // GRhtCM_2.7:1 //
-pātanayantre sthālīdvayasampuṭe samyagvidhānenotthitaḥ san // GRhtCM_2.7:2 //
-kasmāt kāñjikaṃ sauvīraṃ pūrvavarṇitaṃ tatkvāthasaṃyogād ityarthaḥ // GRhtCM_2.7:3 //
-hi niścitam // GRhtCM_2.7:4 //
-amunā virecanena uktaśodhanena sūtaḥ suviśuddho bhavet viśeṣaśuddho bhaved ityutthāpanam // GRhtCM_2.7:5 //
-anena vidhinā hiṅgulasthasya sūtasyāpi utthāpanaṃ bhavati // GRhtCM_2.7:6 //
-svedanādikayogena svarūpāpādanaṃ punaḥ // GRhtCM_2.7:7 //
-tadutthāpanamityuktaṃ mūrchāvyāpattināśanam iti // GRhtCM_2.7:8 //
-ut ūrdhvaṃ sthāpanam utthāpanam // GRhtCM_2.7:9 //
+sūto nāgavaṅgaparimukto bhavati nāgavaṅgābhyāṃ doṣābhyāṃ virahitaḥ pārado bhavatītyarthaḥ kiṃviśiṣṭaḥ san samutthitaḥ san // 2.7:1 //
+
+pātanayantre sthālīdvayasampuṭe samyagvidhānenotthitaḥ san // 2.7:2 //
+
+kasmāt kāñjikaṃ sauvīraṃ pūrvavarṇitaṃ tatkvāthasaṃyogād ityarthaḥ // 2.7:3 //
+
+hi niścitam // 2.7:4 //
+
+amunā virecanena uktaśodhanena sūtaḥ suviśuddho bhavet viśeṣaśuddho bhaved ityutthāpanam // 2.7:5 //
+
+anena vidhinā hiṅgulasthasya sūtasyāpi utthāpanaṃ bhavati // 2.7:6 //
+
+svedanādikayogena svarūpāpādanaṃ punaḥ // 2.7:7 //
+
+tadutthāpanamityuktaṃ mūrchāvyāpattināśanam iti // 2.7:8 //
+
+ut ūrdhvaṃ sthāpanam utthāpanam // 2.7:9 //
+
 atra yantraṃ tu /  
 aṣṭāṅgulaparīṇāhamānāhena daśāṅgulam /  
-caturaṅgulakotsedhaṃ toyādhāro 'ṅgulādadhaḥ // GRhtCM_2.7:10 //
+caturaṅgulakotsedhaṃ toyādhāro 'ṅgulādadhaḥ // 2.7:10 //
 
 adhobhāṇḍe mukhaṃ ca tasya bhāṇḍasyoparivartinaḥ /  
-ṣoḍaśāṅgulavistīrṇapṛṣṭhasyāsye praveśayet // GRhtCM_2.7:11 //
+ṣoḍaśāṅgulavistīrṇapṛṣṭhasyāsye praveśayet // 2.7:11 //
 
-pārśvayor mahiṣīkṣīracūrṇamaṇḍūraphāṇitaiḥ // GRhtCM_2.7:12 //
+pārśvayor mahiṣīkṣīracūrṇamaṇḍūraphāṇitaiḥ // 2.7:12 //
+
 vilipya śoṣayet saṃdhiṃ jalādhāre jalaṃ kṣipet /  
-cullyām āropayedetat pātanāyantram īritam // GRhtCM_2.7:13 //
+cullyām āropayedetat pātanāyantram īritam // 2.7:13 //
 
-iti // GRhtCM_2.7:14 //
+iti // 2.7:14 //
 
-START GRht 2.8
+### 2.8
 
-<saṃskāra:: pātana:: ūrdhvapātana>  
+\<saṃskāra:: pātana:: ūrdhvapātana>  
 kṛtvā tu śulbapiṣṭiṃ nipātyate nāgavaṅgaśaṅkātaḥ /  
-tasmindoṣān muktvā nipatati śuddhas tathā sūtaḥ // GRht_2.8 //
+tasmindoṣān muktvā nipatati śuddhas tathā sūtaḥ // 2.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pañcamoddiṣṭaṃ pātanasaṃskāraṃ spaṣṭayannāha kṛtvetyādi // GRhtCM_2.8:1 //
-tu punaḥ utthitaṃ sūtaṃ śulbapiṣṭiṃ kṛtvā śulbena tāmreṇa saha tayormelanaṃ yathā syāttathā peṣaṇaṃ vidhāya tasmin pātanayantre nipātyate karmavideti śeṣaḥ // GRhtCM_2.8:2 //
-kutaḥ nāgavaṅgaśaṅkātaḥ nāgavaṅgadoṣaglānitaḥ // GRhtCM_2.8:3 //
-tathā uktavidhānena nipatati sati pātanakarmaṇi kṛte sati śuddhaḥ sūto bhavet // GRhtCM_2.8:4 //
-vāramityanukte granthāntare trisaptaikaviṃśativāraṃ pātanakarmaṇi kṛte sati samyak nāgavaṅgaśaṅkā naśyatīti bhāvaḥ // GRhtCM_2.8:5 //
+pañcamoddiṣṭaṃ pātanasaṃskāraṃ spaṣṭayannāha kṛtvetyādi // 2.8:1 //
+
+tu punaḥ utthitaṃ sūtaṃ śulbapiṣṭiṃ kṛtvā śulbena tāmreṇa saha tayormelanaṃ yathā syāttathā peṣaṇaṃ vidhāya tasmin pātanayantre nipātyate karmavideti śeṣaḥ // 2.8:2 //
+
+kutaḥ nāgavaṅgaśaṅkātaḥ nāgavaṅgadoṣaglānitaḥ // 2.8:3 //
+
+tathā uktavidhānena nipatati sati pātanakarmaṇi kṛte sati śuddhaḥ sūto bhavet // 2.8:4 //
+
+vāramityanukte granthāntare trisaptaikaviṃśativāraṃ pātanakarmaṇi kṛte sati samyak nāgavaṅgaśaṅkā naśyatīti bhāvaḥ // 2.8:5 //
+
 viśeṣaścātra pātanayantre /  
 dvau bhāgau śuddhasūtasya śulbabhāgaikasaṃyutau /  
-viṃśāṃśaṃ lavaṇaṃ dattvā piṣṭīkuryācca sundaram // GRhtCM_2.8:6 //
+viṃśāṃśaṃ lavaṇaṃ dattvā piṣṭīkuryācca sundaram // 2.8:6 //
 
 aṣṭāṅgulavistīrṇaṃ dairghyeṇa daśāṅgulaṃ tv adhobhāṇḍam /  
-kaṇṭhādadhaḥ samantāccaturaṅgulīkṛtajalādhāram // GRhtCM_2.8:7 //
+kaṇṭhādadhaḥ samantāccaturaṅgulīkṛtajalādhāram // 2.8:7 //
 
 antaḥ praviṣṭatalabhāṇḍavadanaṃ jalamagnanijamukhaprāntam /  
-upariṣṭāc ciṇṭighaṭī deyodaraṣoḍaśāṅgulaviśālā // GRhtCM_2.8:8 //
+upariṣṭāc ciṇṭighaṭī deyodaraṣoḍaśāṅgulaviśālā // 2.8:8 //
 
 tasminnadhordhvabhāṇḍe nipātitaḥ sakaladoṣanirmuktaḥ /  
-sutarāṃ bhavati rasendro jīrṇagrāso'pi pātyo'sau // GRhtCM_2.8:9 //
+sutarāṃ bhavati rasendro jīrṇagrāso'pi pātyo'sau // 2.8:9 //
 
 adha ūrdhvaṃ tathā tiryak pātastrividha ucyate /  
-yatra tiṣṭhati sūtendro vahnis tatrānyathā jalam // GRhtCM_2.8:10 //
+yatra tiṣṭhati sūtendro vahnis tatrānyathā jalam // 2.8:10 //
 
 uktauṣadhairmarditapāradasya yantrasthitasyordhvamadhaśca tiryak /  
-niryāpanaṃ pātanasaṃjñamuktaṃ vaṅgāhisamparkajakañcukaghnam // GRhtCM_2.8:11 //
+niryāpanaṃ pātanasaṃjñamuktaṃ vaṅgāhisamparkajakañcukaghnam // 2.8:11 //
 
-iti // GRhtCM_2.8:12 //
-ūrdhvapāte rasasyordhvagamanaṃ tatrādhaḥpātre vahniḥ jalamūrdhvapātre adhaḥpāte tu rasasyādhastādgamanaṃ bhavati yantraṃ tadeva paraṃ tu agnijalayorvyatyāsaḥ jalam atrādhaḥpātre agnirūrdhvapātre tiryakpāte tu rasastiryak patati tatraikapātrapṛṣṭhe jalam anyapātrādho vahniḥ // GRhtCM_2.8:13 //
+iti // 2.8:12 //
 
-START GRht 2.9-16
+ūrdhvapāte rasasyordhvagamanaṃ tatrādhaḥpātre vahniḥ jalamūrdhvapātre adhaḥpāte tu rasasyādhastādgamanaṃ bhavati yantraṃ tadeva paraṃ tu agnijalayorvyatyāsaḥ jalam atrādhaḥpātre agnirūrdhvapātre tiryakpāte tu rasastiryak patati tatraikapātrapṛṣṭhe jalam anyapātrādho vahniḥ // 2.8:13 //
 
-<pātanayantra>  
+### 2.9-16
+
+\<pātanayantra>  
 aṣṭāṅgulavistāraṃ dairghyeṇa daśāṅgulaṃ tv adhobhāṇḍam /  
-kaṇṭhādadhaḥ samucchritaṃ caturaṅgulaṃ kṛtajalādhāram // GRht_2.9 //
+kaṇṭhādadhaḥ samucchritaṃ caturaṅgulaṃ kṛtajalādhāram // 2.9 //
 
 antaḥpraviṣṭatalabhāṇḍavadanaṃ jalamagnanijamukhaprāntā /  
-upariṣṭāccipiṭaghaṭī deyodaraṣoḍaśāṅgulaviśālā // GRht_2.10 //
+upariṣṭāccipiṭaghaṭī deyodaraṣoḍaśāṅgulaviśālā // 2.10 //
 
 tasminn ūrdhvabhāṇḍe nipātitaḥ sakaladoṣanirmuktaḥ /  
-sutarāṃ bhavati rasendro dravye ca rasāyane yogyaḥ // GRht_2.11 //
+sutarāṃ bhavati rasendro dravye ca rasāyane yogyaḥ // 2.11 //
 
-<adhaḥpātana>  
+\<adhaḥpātana>  
 kṛtvā ca naṣṭapiṣṭiṃ triphalāśikhiśigrurājikāpaṭubhiḥ /  
-saṃlepya cordhvabhāṇḍe dīptaikapalairadhaḥpātyaḥ // GRht_2.12 //
+saṃlepya cordhvabhāṇḍe dīptaikapalairadhaḥpātyaḥ // 2.12 //
 
 athavā dīpakayantre nipātitaḥ sakaladoṣanirmuktaḥ /  
-<tiryakpātana>  
-tiryakpātanavidhinā nipātyaḥ sūtarājastu // GRht_2.13 //
+\<tiryakpātana>  
+tiryakpātanavidhinā nipātyaḥ sūtarājastu // 2.13 //
 
 ślakṣṇīkṛtamabhradalaṃ rasendrayuktaṃ tathāranālena /  
-khalve dattvā mṛditaṃ yāvat tannaṣṭapiṣṭatām eti // GRht_2.14 //
+khalve dattvā mṛditaṃ yāvat tannaṣṭapiṣṭatām eti // 2.14 //
 
 kuryāt tiryakpātanapātitasūtaṃ krameṇa dṛḍhavahnau /  
-saṃsvedya pātyate'sau na patati yāvaddṛḍhaścāgniḥ // GRht_2.15 //
+saṃsvedya pātyate'sau na patati yāvaddṛḍhaścāgniḥ // 2.15 //
 
-<nirodhana>  
+\<nirodhana>  
 mardanamūrchanapātaiḥ kadarthito bhajati mandavīryatvāt /  
-sṛṣṭyambujair nirodhāllabdhāpyāyo na ṣaṇḍhaḥ syāt // GRht_2.16 //
+sṛṣṭyambujair nirodhāllabdhāpyāyo na ṣaṇḍhaḥ syāt // 2.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ṣaṣṭhoddiṣṭaṃ nirodhanasaṃskāraṃ spaṣṭayannāha mardanetyādi // GRhtCM_2.9-16:1 //
-etair mardanamūrchanapātaiḥ saṃskāraviśeṣaṃ kṛtvā mandavīryatvāt kadarthito bhavati // GRhtCM_2.9-16:2 //
-kutsitavidhānena kadarthito bhavatītyarthaḥ punaḥ sūtaḥ sṛṣṭyambujaiḥ saha mardanānantaraṃ nirodhāt mūṣādvayasampuṭe kūpikāyāṃ vā nirodhāt rundhanāt labdhāpyāyaḥ prāptabalaḥ san na ṣaṇḍhaḥ syāt na śukrarahito bhavati // GRhtCM_2.9-16:3 //
-sṛṣṭiḥ mūtraśukraśoṇitarūpā ambujaṃ lavaṇaṃ saindhavaṃ kamalam iti mandāḥ // GRhtCM_2.9-16:4 //
+ṣaṣṭhoddiṣṭaṃ nirodhanasaṃskāraṃ spaṣṭayannāha mardanetyādi // 2.9-16:1 //
+
+etair mardanamūrchanapātaiḥ saṃskāraviśeṣaṃ kṛtvā mandavīryatvāt kadarthito bhavati // 2.9-16:2 //
+
+kutsitavidhānena kadarthito bhavatītyarthaḥ punaḥ sūtaḥ sṛṣṭyambujaiḥ saha mardanānantaraṃ nirodhāt mūṣādvayasampuṭe kūpikāyāṃ vā nirodhāt rundhanāt labdhāpyāyaḥ prāptabalaḥ san na ṣaṇḍhaḥ syāt na śukrarahito bhavati // 2.9-16:3 //
+
+sṛṣṭiḥ mūtraśukraśoṇitarūpā ambujaṃ lavaṇaṃ saindhavaṃ kamalam iti mandāḥ // 2.9-16:4 //
+
 sṛṣṭiryathā /  
 go'jāvinaranārīṇāṃ mūtraṃ śukraṃ ca śoṇitam /  
 sṛṣṭireṣā samākhyātā ṣaṇḍhadoṣavināśinī /  
-iti śaktyavatārāt // GRhtCM_2.9-16:5 //
+iti śaktyavatārāt // 2.9-16:5 //
 
 yantraṃ yathā /  
 raktasaindhavakhoṭena mūṣādvaṃdvaṃ prakalpayet /  
-tatsampuṭe rasaṃ kṣiptvā navasāraṃ sanimbukam // GRhtCM_2.9-16:6 //
+tatsampuṭe rasaṃ kṣiptvā navasāraṃ sanimbukam // 2.9-16:6 //
 
 sampuṭasya prayatnena lepayet saṃdhimuttamam /  
-vajramṛtsnāṃ samādāya veṣṭayettatprayatnataḥ // GRhtCM_2.9-16:7 //
+vajramṛtsnāṃ samādāya veṣṭayettatprayatnataḥ // 2.9-16:7 //
 
 chāyāśuṣkaṃ ca tatkṛtvā bhūgarte sthāpayettataḥ /  
-aṣṭāṅgulapramāṇena mūṣordhvaṃ tatra pūraṇam // GRhtCM_2.9-16:8 //
+aṣṭāṅgulapramāṇena mūṣordhvaṃ tatra pūraṇam // 2.9-16:8 //
 
 trisaptadinaparyantaṃ karīṣāgniṃ ca kārayet /  
-dine dine prakartavyā mūṣā saindhavanūtanā // GRhtCM_2.9-16:9 //
+dine dine prakartavyā mūṣā saindhavanūtanā // 2.9-16:9 //
 
 svedayet tat prayatnena bhūgarbhe sthāpayettataḥ /  
-athavā kūpikāmadhye sūtaṃ saindhavasaṃyutam // GRhtCM_2.9-16:10 //
+athavā kūpikāmadhye sūtaṃ saindhavasaṃyutam // 2.9-16:10 //
 
 bhūgarbhe ca tataḥ sthāpyam ekaviṃśaddināvadhi /  
-ayaṃ nirodhako nāmnā mahāmukhakaro rase // GRhtCM_2.9-16:11 //
+ayaṃ nirodhako nāmnā mahāmukhakaro rase // 2.9-16:11 //
 
-iti // GRhtCM_2.9-16:12 //
+iti // 2.9-16:12 //
 
-START GRht 2.17
+### 2.17
 
 <7. niyamana>  
 iti labdhavīryaḥ samyak capalo'sau saṃniyamyate tadanu /  
-phaṇinayanāmbujamārkavakarkoṭīciñcikāsvedāt // GRht_2.17 //
+phaṇinayanāmbujamārkavakarkoṭīciñcikāsvedāt // 2.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-saptamoddiṣṭasaṃskāraṃ spaṣṭayannāha itītyādi // GRhtCM_2.17:1 //
-iti pūrvoktavidhānena yantraṇādinā tadanu rodhanānantaram asau capalaścañcalo raso niyamyate karmavidā saṃniyamanaṃ kriyate // GRhtCM_2.17:2 //
-kasmāt phaṇīlaśunāmbujamārkavakarkoṭīciñcikāsvedāt phaṇī tāmbūlaṃ laśunaṃ rasonaḥ ambujaṃ lavaṇaṃ mārkavaḥ bhṛṅgarājaḥ karkoṭīti pratītā vandhyā ciñcikā amlikā etābhiḥ saha yaḥ svedaḥ yantre agnitāpaḥ tasmāt // GRhtCM_2.17:3 //
-kiṃviśiṣṭaḥ samyak labdhavīryaḥ prāptabalo vīryavān rasaḥ capalatvanivṛttaye niyamyata ityarthaḥ // GRhtCM_2.17:4 //
+saptamoddiṣṭasaṃskāraṃ spaṣṭayannāha itītyādi // 2.17:1 //
+
+iti pūrvoktavidhānena yantraṇādinā tadanu rodhanānantaram asau capalaścañcalo raso niyamyate karmavidā saṃniyamanaṃ kriyate // 2.17:2 //
+
+kasmāt phaṇīlaśunāmbujamārkavakarkoṭīciñcikāsvedāt phaṇī tāmbūlaṃ laśunaṃ rasonaḥ ambujaṃ lavaṇaṃ mārkavaḥ bhṛṅgarājaḥ karkoṭīti pratītā vandhyā ciñcikā amlikā etābhiḥ saha yaḥ svedaḥ yantre agnitāpaḥ tasmāt // 2.17:3 //
+
+kiṃviśiṣṭaḥ samyak labdhavīryaḥ prāptabalo vīryavān rasaḥ capalatvanivṛttaye niyamyata ityarthaḥ // 2.17:4 //
+
 viśeṣaścātra kācakūpīṃ mṛdā lipya raso madhye vimucyate /  
-kalāṃśaṃ ṭaṅkaṇaṃ dattvā madhye kiṃcit pradīyate // GRhtCM_2.17:5 //
+kalāṃśaṃ ṭaṅkaṇaṃ dattvā madhye kiṃcit pradīyate // 2.17:5 //
 
 dvāramudrā prakartavyā vajramṛttikayā dṛḍhā /  
-bhūgarbhe kūpikāṃ sthāpya sitayā garbhapūraṇam // GRhtCM_2.17:6 //
+bhūgarbhe kūpikāṃ sthāpya sitayā garbhapūraṇam // 2.17:6 //
 
 karīṣāgniḥ prakartavya ekaviṃśaddināvadhi /  
-ayaṃ niyāmako nāma vahnipratyantakārakaḥ // GRhtCM_2.17:7 //
+ayaṃ niyāmako nāma vahnipratyantakārakaḥ // 2.17:7 //
 
 rodhanāllabdhavīryasya capalatvanivṛttaye /  
-kriyate yo rasasvedaḥ proktaṃ niyamanaṃ hi tat // GRhtCM_2.17:8 //
+kriyate yo rasasvedaḥ proktaṃ niyamanaṃ hi tat // 2.17:8 //
 
-iti // GRhtCM_2.17:9 //
+iti // 2.17:9 //
+
 yantralakṣaṇaṃ tu /  
 catuḥprasthajalādhāraṃ caturaṅgulakānanam /  
-ghaṭayantramidaṃ proktaṃ tadāpyāyanakaṃ smṛtam iti // GRhtCM_2.17:10 //
+ghaṭayantramidaṃ proktaṃ tadāpyāyanakaṃ smṛtam iti // 2.17:10 //
 
-START GRht 2.18
+### 2.18
 
 <8. dīpana>  
 bhūkhagaṭaṅkaṇamaricair lavaṇāsurīśigrukāñjikais tridinam /  
-svedena dīpito'sau grāsārthī jāyate sūtaḥ // GRht_2.18 //
+svedena dīpito'sau grāsārthī jāyate sūtaḥ // 2.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-aṣṭamoddiṣṭasya dīpanasaṃskārasya vidhiṃ spaṣṭayannāha bhūkhagetyādi // GRhtCM_2.18:1 //
-asau pūrvasaṃskṛtarasa etair auṣadhais tridinaṃ nirantaraṃ yathā syāt tathā svedena dīpitaḥ kṣutpīḍitaḥ san grāsārthī kavalābhilāṣī jāyate // GRhtCM_2.18:2 //
-etair oṣadhaiḥ bhūkhagaṭaṅkaṇamaricaiḥ na kevalam etaiḥ punar lavaṇāsurīśigrukāñjikaiḥ // GRhtCM_2.18:3 //
-bhūḥ tuvarī khagaḥ kāsīsaṃ ṭaṅkaṇaṃ saubhāgyaṃ maricam ūṣaṇam etaiḥ // GRhtCM_2.18:4 //
-punaḥ lavaṇaṃ saindhavam āsurī rājikā śigruḥ saubhāñjanaṃ vṛkṣaviśeṣaḥ kāñjikaṃ pūrvoktam amlībhūtam etaiśceti // GRhtCM_2.18:5 //
+aṣṭamoddiṣṭasya dīpanasaṃskārasya vidhiṃ spaṣṭayannāha bhūkhagetyādi // 2.18:1 //
+
+asau pūrvasaṃskṛtarasa etair auṣadhais tridinaṃ nirantaraṃ yathā syāt tathā svedena dīpitaḥ kṣutpīḍitaḥ san grāsārthī kavalābhilāṣī jāyate // 2.18:2 //
+
+etair oṣadhaiḥ bhūkhagaṭaṅkaṇamaricaiḥ na kevalam etaiḥ punar lavaṇāsurīśigrukāñjikaiḥ // 2.18:3 //
+
+bhūḥ tuvarī khagaḥ kāsīsaṃ ṭaṅkaṇaṃ saubhāgyaṃ maricam ūṣaṇam etaiḥ // 2.18:4 //
+
+punaḥ lavaṇaṃ saindhavam āsurī rājikā śigruḥ saubhāñjanaṃ vṛkṣaviśeṣaḥ kāñjikaṃ pūrvoktam amlībhūtam etaiśceti // 2.18:5 //
+
 viśeṣaścātra /  
 svedanaṃ rasarājasya kṣārāmlaviṣamadyakaiḥ /  
-bījapūraṃ samādāya vṛntamutsṛjya kārayet // GRhtCM_2.18:6 //
+bījapūraṃ samādāya vṛntamutsṛjya kārayet // 2.18:6 //
 
 tasya madhye kṣipetsūtaṃ kalāṃśakṣārasaṃyutaṃ /  
-dvāraṃ nirudhya yatnena vastramadhye nibandhayet // GRhtCM_2.18:7 //
+dvāraṃ nirudhya yatnena vastramadhye nibandhayet // 2.18:7 //
 
 dolāsvedaḥ prakartavya ekaviṃśaddināvadhi /  
-dine dine prakartavyaṃ nūtanaṃ bījapūrakam // GRhtCM_2.18:8 //
+dine dine prakartavyaṃ nūtanaṃ bījapūrakam // 2.18:8 //
 
 lelihāno hi dhātūṃśca pīḍyamāno bubhukṣayā /  
-amunaiva prakartavyaṃ rasarājasya dīpanam // GRhtCM_2.18:9 //
+amunaiva prakartavyaṃ rasarājasya dīpanam // 2.18:9 //
 
 tryahaṃ saptadinaṃ vātha caturdaśaikaviṃśatim /  
-saṃskāraḥ sūtarāje tu kramāt kramataraṃ varam // GRhtCM_2.18:10 //
+saṃskāraḥ sūtarāje tu kramāt kramataraṃ varam // 2.18:10 //
 
-iti // GRhtCM_2.18:11 //
+iti // 2.18:11 //
 
-START GRht 2.19
+### 2.19
 
-<cāraṇa>  
+\<cāraṇa>  
 iti dīpito viśuddhaḥ pracalitavidyullatāsahasrābhaḥ /  
-bhavati yadā rasarājaś cāryo satvādi tadā bījam // GRht_2.19 //
+bhavati yadā rasarājaś cāryo satvādi tadā bījam // 2.19 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kṛtāṣṭasaṃskārasya pāradasya saṃskārāntarasiddhāṃ parīkṣām āha itītyādi // GRhtCM_2.19:1 //
-iti pūrvoktaprakāreṇa rasarājo dīpitaḥ san kṣudutpīḍitaḥ san viśuddho bhavati // GRhtCM_2.19:2 //
-yadīdṛśo bhavati rasarājastadā cāryaḥ cāraṇakarma kāryam // GRhtCM_2.19:3 //
-kīdṛk pracalitavidyullatāsahasrābhaḥ prakarṣeṇa calatyaś calanaśīlā yā vidyutastāsāṃ sahasrasyeva bhā dīptir yasya sa tathoktaḥ // GRhtCM_2.19:4 //
-kiṃ kṛtvā cāryaḥ idamagre vakṣyamāṇaṃ kiṃcit dhātūparasamahārasaratnasaṃjñakaṃ dvitīyaṃ rasarājasambandhinaṃ dattvā saṃyojyetyarthaḥ // GRhtCM_2.19:5 //
+kṛtāṣṭasaṃskārasya pāradasya saṃskārāntarasiddhāṃ parīkṣām āha itītyādi // 2.19:1 //
 
-START GRht 2.20
+iti pūrvoktaprakāreṇa rasarājo dīpitaḥ san kṣudutpīḍitaḥ san viśuddho bhavati // 2.19:2 //
 
-<cāraṇa:: samukha, nirmukha>  
+yadīdṛśo bhavati rasarājastadā cāryaḥ cāraṇakarma kāryam // 2.19:3 //
+
+kīdṛk pracalitavidyullatāsahasrābhaḥ prakarṣeṇa calatyaś calanaśīlā yā vidyutastāsāṃ sahasrasyeva bhā dīptir yasya sa tathoktaḥ // 2.19:4 //
+
+kiṃ kṛtvā cāryaḥ idamagre vakṣyamāṇaṃ kiṃcit dhātūparasamahārasaratnasaṃjñakaṃ dvitīyaṃ rasarājasambandhinaṃ dattvā saṃyojyetyarthaḥ // 2.19:5 //
+
+### 2.20
+
+\<cāraṇa:: samukha, nirmukha>  
 pītakriyāsu pītaṃ śvetaṃ tārakriyāsu mukham ādau /  
-deyaṃ khalve ghṛṣṭo divyauṣadhibhiḥ sa nirmukhaś carati // GRht_2.20 //
+deyaṃ khalve ghṛṣṭo divyauṣadhibhiḥ sa nirmukhaś carati // 2.20 //
 
 iti paramahaṃsaparivrājakācāryaśrīmadgovindabhagavatpādaviracite rasahṛdayatantre rasaśodhanātmako dvitīyo'vabodhaḥ //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kiṃ dvitīyamityāśaṅkya taṃ spaṣṭayannāha pītetyādi // GRhtCM_2.20:1 //
-ādau prathamaṃ mukhaṃ vidheyam ityadhyāhāraḥ pāradasya mukhaṃ kāryamityarthaḥ // GRhtCM_2.20:2 //
-tataścetpītakriyā bhavanti svarṇasambandhīni kāryāṇi bhavanti tadā pītaṃ svarṇaṃ deyam // GRhtCM_2.20:3 //
-śvetakriyāsu śvetaṃ deyaṃ śvetaṃ tāram ityarthaḥ // GRhtCM_2.20:4 //
-svarṇatārādikaṃ khalve dattaṃ kṛtamukho rasaścarati // GRhtCM_2.20:5 //
-punarnirmukho rasaḥ akṛtamukho rasaḥ khalve ghṛṣṭo gharṣitaḥ san pūrvoktaṃ carati bhakṣayati // GRhtCM_2.20:6 //
-kābhiḥ saha divyauṣadhībhir vakṣyamāṇābhiḥ saha // GRhtCM_2.20:7 //
+kiṃ dvitīyamityāśaṅkya taṃ spaṣṭayannāha pītetyādi // 2.20:1 //
+
+ādau prathamaṃ mukhaṃ vidheyam ityadhyāhāraḥ pāradasya mukhaṃ kāryamityarthaḥ // 2.20:2 //
+
+tataścetpītakriyā bhavanti svarṇasambandhīni kāryāṇi bhavanti tadā pītaṃ svarṇaṃ deyam // 2.20:3 //
+
+śvetakriyāsu śvetaṃ deyaṃ śvetaṃ tāram ityarthaḥ // 2.20:4 //
+
+svarṇatārādikaṃ khalve dattaṃ kṛtamukho rasaścarati // 2.20:5 //
+
+punarnirmukho rasaḥ akṛtamukho rasaḥ khalve ghṛṣṭo gharṣitaḥ san pūrvoktaṃ carati bhakṣayati // 2.20:6 //
+
+kābhiḥ saha divyauṣadhībhir vakṣyamāṇābhiḥ saha // 2.20:7 //
+
 yathā padyam /  
 sāsyo rasaḥ syātpaṭuśigrututthaiḥ sarājikair vyoṣaṇakais trirātram /  
-piṣṭastataḥ svinnatanuḥ suvarṇamukhānayaṃ khādati sarvadhātūn // GRhtCM_2.20:8 //
+piṣṭastataḥ svinnatanuḥ suvarṇamukhānayaṃ khādati sarvadhātūn // 2.20:8 //
 
-iti // GRhtCM_2.20:9 //
+iti // 2.20:9 //
+
 nirmukhaśca amlavargeṇa saṃyuktaṃ yathālābhena mardayet /  
-abhrakādīṃśca carate sūtako vāsanāmukhaḥ // GRhtCM_2.20:10 //
+abhrakādīṃśca carate sūtako vāsanāmukhaḥ // 2.20:10 //
 
 iyanmānasya sūtasya bhojyadravyātmikā mitiḥ /  
-iyatītyucyate yāsau grāsamānamitīritam // GRhtCM_2.20:11 //
+iyatītyucyate yāsau grāsamānamitīritam // 2.20:11 //
 
-iti paribhāṣā // GRhtCM_2.20:12 //
-iti śrīmatkuralakulapayodhisudhākaramiśramaheśātmajacaturbhujamiśraviracitāyāṃ mugdhāvabodhinyāṃ rasahṛdayaṭīkāyāṃ rasaśodhanātmako dvitīyo'vabodhaḥ // GRhtCM_2.20:13 //
+iti paribhāṣā // 2.20:12 //
 
-START GRht 3.1
+iti śrīmatkuralakulapayodhisudhākaramiśramaheśātmajacaturbhujamiśraviracitāyāṃ mugdhāvabodhinyāṃ rasahṛdayaṭīkāyāṃ rasaśodhanātmako dvitīyo'vabodhaḥ // 2.20:13 //
+
+### 3.1
 
 ghanarahitabījacāraṇasamprāptadalādilābhakṛtakṛtyāḥ /  
-kṛpaṇāḥ prāpya samudraṃ varāṭikālābhasaṃtuṣṭāḥ // GRht_3.1 //
+kṛpaṇāḥ prāpya samudraṃ varāṭikālābhasaṃtuṣṭāḥ // 3.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 sudhākaragrāsasattvaṃ padmākarasukhāvaham /  
-tathā vibhūtayaścāsya sajjanānandakārakāḥ // GRhtCM_3.1:1 //
+tathā vibhūtayaścāsya sajjanānandakārakāḥ // 3.1:1 //
 
-anena padyena granthasya guṇādhikyaṃ saṃmatatvaṃ ca varṇayannāha ghanetyādi // GRhtCM_3.1:2 //
-ye evaṃvidhāḥ puruṣāste kṛpaṇā eva // GRhtCM_3.1:3 //
-kiṃviśiṣṭāḥ ghanarahitabījacāraṇasamprāptadalādidravyakṛtakṛtyāḥ ghanenābhrakeṇa rahitaṃ varjitaṃ yad bījacāraṇam anyadhātvādīnāṃ bījakavalanaṃ tena yatprāptaṃ dalādidravyaṃ pattrarañjanavarṇavṛddhitārakṛṣṭī melāpakādikaṃ vastu tena ye kṛtakṛtyāḥ pūrṇāḥ ātmānaṃ manyante ityadhyāhāraḥ // GRhtCM_3.1:4 //
-kiṃviśiṣṭāḥ kṛpaṇāḥ samudraṃ prāpya ratnākaraṃ labdhvā varāṭikālābhasaṃtuṣṭāḥ kapardikālābhena saṃtuṣṭiṃ prāptaḥ daridrabhāvāditi bhāvaḥ // GRhtCM_3.1:5 //
-tathā evaṃvidhāḥ kṛpaṇā idaṃ śāstraṃ ratnākararūpaṃ bahuratnaṃ prāpya dalādidravyeṇa kṛtakṛtyāḥ // GRhtCM_3.1:6 //
-śāstrasamudrayor guṇaratnaiḥ sāmyaṃ varāṭikādalādirdravyayoḥ sāmyaṃ tucchatayā yata ubhāv api nikṛṣṭāv eva // GRhtCM_3.1:7 //
-yata etacchāstraṃ bahupradaṃ mudrikāvedhasparśavedhadhūmavedhaśabdavedhadhāmyavedhādhāmyadhātuvedhapradatvāt // GRhtCM_3.1:8 //
+anena padyena granthasya guṇādhikyaṃ saṃmatatvaṃ ca varṇayannāha ghanetyādi // 3.1:2 //
 
-START GRht 3.2
+ye evaṃvidhāḥ puruṣāste kṛpaṇā eva // 3.1:3 //
+
+kiṃviśiṣṭāḥ ghanarahitabījacāraṇasamprāptadalādidravyakṛtakṛtyāḥ ghanenābhrakeṇa rahitaṃ varjitaṃ yad bījacāraṇam anyadhātvādīnāṃ bījakavalanaṃ tena yatprāptaṃ dalādidravyaṃ pattrarañjanavarṇavṛddhitārakṛṣṭī melāpakādikaṃ vastu tena ye kṛtakṛtyāḥ pūrṇāḥ ātmānaṃ manyante ityadhyāhāraḥ // 3.1:4 //
+
+kiṃviśiṣṭāḥ kṛpaṇāḥ samudraṃ prāpya ratnākaraṃ labdhvā varāṭikālābhasaṃtuṣṭāḥ kapardikālābhena saṃtuṣṭiṃ prāptaḥ daridrabhāvāditi bhāvaḥ // 3.1:5 //
+
+tathā evaṃvidhāḥ kṛpaṇā idaṃ śāstraṃ ratnākararūpaṃ bahuratnaṃ prāpya dalādidravyeṇa kṛtakṛtyāḥ // 3.1:6 //
+
+śāstrasamudrayor guṇaratnaiḥ sāmyaṃ varāṭikādalādirdravyayoḥ sāmyaṃ tucchatayā yata ubhāv api nikṛṣṭāv eva // 3.1:7 //
+
+yata etacchāstraṃ bahupradaṃ mudrikāvedhasparśavedhadhūmavedhaśabdavedhadhāmyavedhādhāmyadhātuvedhapradatvāt // 3.1:8 //
+
+### 3.2
 
 anye punarmahānto lakṣmīkarirājakaustubhādīni /  
-avadhīrya labdhavantaḥ parāmṛtaṃ cāmarā jātāḥ // GRht_3.2 //
+avadhīrya labdhavantaḥ parāmṛtaṃ cāmarā jātāḥ // 3.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-punaratra granthe guṇādhikyaśataṃ ca varṇayannāhānye ityādi // GRhtCM_3.2:1 //
-punar ity aprathamaviśeṣaṇayor iti prasādaḥ // GRhtCM_3.2:2 //
-atra punarviśeṣaṇe // GRhtCM_3.2:3 //
-anye pūrvebhyo mahānto vartante // GRhtCM_3.2:4 //
-kiṃ kurvantaḥ parāmṛtaṃ labdhavantaḥ santa amarā jātā maraṇarahitā jīvanmuktā jātā ityarthaḥ // GRhtCM_3.2:5 //
-paraṃ ca tadamṛtaṃ ceti samāsaḥ mokṣam ityarthaḥ // GRhtCM_3.2:6 //
-kiṃ kṛtvā lakṣmīkarirājakaustubhādīni avadhīrya avahelanaṃ vidhāya lakṣmīrharipriyā karirāja airāvata indravāraṇaḥ kaustubho harermaṇiḥ ityādīni caturdaśaratnāni // GRhtCM_3.2:7 //
-satām ayameva svabhāvaḥ daridrāṇāṃ kṛpaṇānāṃ pūrvavat // GRhtCM_3.2:8 //
-ata evaitacchāstraṃ kṛpaṇamahatāṃ nikaṣarūpam // GRhtCM_3.2:9 //
+punaratra granthe guṇādhikyaśataṃ ca varṇayannāhānye ityādi // 3.2:1 //
 
-START GRht 3.3
+punar ity aprathamaviśeṣaṇayor iti prasādaḥ // 3.2:2 //
+
+atra punarviśeṣaṇe // 3.2:3 //
+
+anye pūrvebhyo mahānto vartante // 3.2:4 //
+
+kiṃ kurvantaḥ parāmṛtaṃ labdhavantaḥ santa amarā jātā maraṇarahitā jīvanmuktā jātā ityarthaḥ // 3.2:5 //
+
+paraṃ ca tadamṛtaṃ ceti samāsaḥ mokṣam ityarthaḥ // 3.2:6 //
+
+kiṃ kṛtvā lakṣmīkarirājakaustubhādīni avadhīrya avahelanaṃ vidhāya lakṣmīrharipriyā karirāja airāvata indravāraṇaḥ kaustubho harermaṇiḥ ityādīni caturdaśaratnāni // 3.2:7 //
+
+satām ayameva svabhāvaḥ daridrāṇāṃ kṛpaṇānāṃ pūrvavat // 3.2:8 //
+
+ata evaitacchāstraṃ kṛpaṇamahatāṃ nikaṣarūpam // 3.2:9 //
+
+### 3.3
 
 kṣārauṣadhipaṭvamlaiḥ kṣudbodho rāgabandhane svedāt /  
-na punaḥ pakṣacchedo dravatvaṃ vā vinā gaganam // GRht_3.3 //
+na punaḥ pakṣacchedo dravatvaṃ vā vinā gaganam // 3.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sarvotkṛṣṭatvena gaganagrāsasādhanam āha kṣāretyādi // GRhtCM_3.3:1 //
-kṣudbodho rasarājasya jāyate iti śeṣaḥ // GRhtCM_3.3:2 //
-kaiḥ kṛtvā kṣārauṣadhipaṭvamlaiḥ kṣārauṣadhayo 'himārādayaḥ paṭu saindhavam amlam amlavetasādi etaiḥ kṣudutpattir bhaved ityarthaḥ // GRhtCM_3.3:3 //
+sarvotkṛṣṭatvena gaganagrāsasādhanam āha kṣāretyādi // 3.3:1 //
+
+kṣudbodho rasarājasya jāyate iti śeṣaḥ // 3.3:2 //
+
+kaiḥ kṛtvā kṣārauṣadhipaṭvamlaiḥ kṣārauṣadhayo 'himārādayaḥ paṭu saindhavam amlam amlavetasādi etaiḥ kṣudutpattir bhaved ityarthaḥ // 3.3:3 //
+
 kṣārauṣadhayo yathā /  
 ahimāramapāmārge taṇḍulīyakasaṃyutam /  
-snuhyarkakaravīraṃ ca lāṅgalīkṣīrakandau // GRhtCM_3.3:4 //
+snuhyarkakaravīraṃ ca lāṅgalīkṣīrakandau // 3.3:4 //
 
 karkoṭīṃ kañcukīṃ tumbāṃ palāśaṃ cāgnimanthakam /  
-karīraṃ citrakaṃ śigruṃ varuṇaṃ vetasaṃ vaṭam // GRhtCM_3.3:5 //
+karīraṃ citrakaṃ śigruṃ varuṇaṃ vetasaṃ vaṭam // 3.3:5 //
 
 paṭolyarjunakūṣmāṇḍakadalīvajrakandakam /  
-aśvatthaṃ sūraṇaṃ jālīṃ dahet kandān anekaśaḥ // GRhtCM_3.3:6 //
+aśvatthaṃ sūraṇaṃ jālīṃ dahet kandān anekaśaḥ // 3.3:6 //
 
 antardhūmena sarvāṃśca devadālīṃ dahettathā /  
-auṣadhikṣāranāmāsau gaṇastu parikīrtitaḥ // GRhtCM_3.3:7 //
+auṣadhikṣāranāmāsau gaṇastu parikīrtitaḥ // 3.3:7 //
 
-iti // GRhtCM_3.3:8 //
+iti // 3.3:8 //
+
 amlaṃ yathā /  
 amlavetasajambīraṃ lakucaṃ bījapūrakam /  
-cāṅgerī caṇakāmlaṃ ca nāraṅgaṃ tittiḍī tathā // GRhtCM_3.3:9 //
+cāṅgerī caṇakāmlaṃ ca nāraṅgaṃ tittiḍī tathā // 3.3:9 //
 
 ambaṣṭhā karamardaśca kapitthaḥ karaṇādikaḥ /  
-pañcāmlasaṃyuto vā syādamlavargaḥ prakīrtitaḥ // GRhtCM_3.3:10 //
+pañcāmlasaṃyuto vā syādamlavargaḥ prakīrtitaḥ // 3.3:10 //
 
 caṇakāmlaṃ ca sarveṣām ekameva praśasyate /  
-amlavetasamekaṃ vā sarveṣāmuttamottamam // GRhtCM_3.3:11 //
+amlavetasamekaṃ vā sarveṣāmuttamottamam // 3.3:11 //
 
-iti // GRhtCM_3.3:12 //
-ityetaiḥ kṣārauṣadhipaṭvamlaiḥ kṣudbodho bhavet rāgabandhane ca bhavetāṃ rāgo rañjanaṃ bandhanaṃ pūrvam upavarṇitam // GRhtCM_3.3:13 //
-kuto hetoḥ etaiḥ pūrvoktaiḥ karaṇarūpaiḥ svedāt // GRhtCM_3.3:14 //
-punariti viśeṣaṇe // GRhtCM_3.3:15 //
-pakṣacchedaḥ rasapakṣāpakartanaṃ yathā sthiro bhavati dravyatvaṃ guṇavattvaṃ vā gaganamabhrakaṃ vinā na bhavatītyarthaḥ // GRhtCM_3.3:16 //
+iti // 3.3:12 //
 
-START GRht 3.4
+ityetaiḥ kṣārauṣadhipaṭvamlaiḥ kṣudbodho bhavet rāgabandhane ca bhavetāṃ rāgo rañjanaṃ bandhanaṃ pūrvam upavarṇitam // 3.3:13 //
+
+kuto hetoḥ etaiḥ pūrvoktaiḥ karaṇarūpaiḥ svedāt // 3.3:14 //
+
+punariti viśeṣaṇe // 3.3:15 //
+
+pakṣacchedaḥ rasapakṣāpakartanaṃ yathā sthiro bhavati dravyatvaṃ guṇavattvaṃ vā gaganamabhrakaṃ vinā na bhavatītyarthaḥ // 3.3:16 //
+
+### 3.4
 
 abhrakajīrṇo balavān bhavati rasastasya cāraṇe proktāḥ /  
-saṃdhānavāsanauṣadhinirmukhasamukhā mahāyogāḥ // GRht_3.4 //
+saṃdhānavāsanauṣadhinirmukhasamukhā mahāyogāḥ // 3.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-dravyatvam abhrakeṇāhābhrakajīrṇa ityādi // GRhtCM_3.4:1 //
-balarahite atikṣudbodhe ṣaṇḍhatā bhavet // GRhtCM_3.4:2 //
+dravyatvam abhrakeṇāhābhrakajīrṇa ityādi // 3.4:1 //
+
+balarahite atikṣudbodhe ṣaṇḍhatā bhavet // 3.4:2 //
+
 yathā /  
 śītatvānmardanābhāvāl lohāśuddhasya jāraṇāt /  
-viḍaprabhūtadānād vā bhuṅkte jīrṇādajīrṇagaḥ // GRhtCM_3.4:3 //
+viḍaprabhūtadānād vā bhuṅkte jīrṇādajīrṇagaḥ // 3.4:3 //
 
 atyagnito nirāhārāt krāmaṇārahitasya ca /  
-ityetā vikriyā jñeyā aṣṭabhiḥ ṣaṇḍhatāṃ vrajet // GRhtCM_3.4:4 //
+ityetā vikriyā jñeyā aṣṭabhiḥ ṣaṇḍhatāṃ vrajet // 3.4:4 //
 
-iti // GRhtCM_3.4:5 //
-ato raso'ṣṭasaṃskārānantaram abhrakajīrṇaḥ kartavyaḥ yato'bhrakajīrṇaṃ balavān bhavati // GRhtCM_3.4:6 //
-abhrakajīrṇe grāsanyāye na jāritaṃ yasmin sa tathoktaḥ // GRhtCM_3.4:7 //
-tasyābhrajāraṇāyogyasya rasasya cāraṇe kevalakavalane ete proktāḥ // GRhtCM_3.4:8 //
-ete ke saṃdhānavāsanauṣadhinirmukhasamukhā eva mahāyogāḥ mahaddravyatvakārakāḥ saṃdhānaṃ sarvadhānyānām aṣṭauṣadhyādīnāṃ ca saṃdhānaṃ yathā sarvadhānyāni nikṣipya āranālaṃ tu kārayet // GRhtCM_3.4:9 //
-sapattramūlasaṃyuktā auṣadhīstatra niḥkṣipet // GRhtCM_3.4:10 //
+iti // 3.4:5 //
+
+ato raso'ṣṭasaṃskārānantaram abhrakajīrṇaḥ kartavyaḥ yato'bhrakajīrṇaṃ balavān bhavati // 3.4:6 //
+
+abhrakajīrṇe grāsanyāye na jāritaṃ yasmin sa tathoktaḥ // 3.4:7 //
+
+tasyābhrajāraṇāyogyasya rasasya cāraṇe kevalakavalane ete proktāḥ // 3.4:8 //
+
+ete ke saṃdhānavāsanauṣadhinirmukhasamukhā eva mahāyogāḥ mahaddravyatvakārakāḥ saṃdhānaṃ sarvadhānyānām aṣṭauṣadhyādīnāṃ ca saṃdhānaṃ yathā sarvadhānyāni nikṣipya āranālaṃ tu kārayet // 3.4:9 //
+
+sapattramūlasaṃyuktā auṣadhīstatra niḥkṣipet // 3.4:10 //
+
 kṣitikāsīsasāmudrasindhutryuṣaṇarājikaiḥ /  
-saṃyuktaṃ kārayettattu soṣme saptāhasaṃsthitam // GRhtCM_3.4:11 //
+saṃyuktaṃ kārayettattu soṣme saptāhasaṃsthitam // 3.4:11 //
 
 taccāranālasaṃyuktaṃ tāmrabhāṇḍe tu saṃdhayet /  
-ityabhrakacāraṇārthaṃ saṃdhānam // GRhtCM_3.4:12 //
+ityabhrakacāraṇārthaṃ saṃdhānam // 3.4:12 //
 
 vāsanauṣadhyo yathā /  
 vijñeyamauṣadhīvargaṃ yathā śāstrairudāhṛtam /  
-jalajaṃ sthalajaṃ caiva samyak jñātvā tu kārayet // GRhtCM_3.4:13 //
+jalajaṃ sthalajaṃ caiva samyak jñātvā tu kārayet // 3.4:13 //
 
 jalajā utpalī padmā sthalajā ca prasāriṇī /  
 jālinī abhracandrā ca citraparṇī triparṇikā /  
 rasacandraukasaś caiva tathā ca jalamūlakaḥ /  
-samaṅgā vāribhūtā ca apāmārgo jalodbhavā // GRhtCM_3.4:14 //
+samaṅgā vāribhūtā ca apāmārgo jalodbhavā // 3.4:14 //
 
 ajamārī upāmbuśca kumbhikā jalapippalī /  
-jalapūrvāmbusītā ca kumārī nāginī tathā // GRhtCM_3.4:15 //
+jalapūrvāmbusītā ca kumārī nāginī tathā // 3.4:15 //
 
 sitajaṅghā svaraścaiva tathā sarpaḥ sugandhikā /  
-vṛddhā ca bṛhatī tadvanmūrtir mārjārapādikā // GRhtCM_3.4:16 //
+vṛddhā ca bṛhatī tadvanmūrtir mārjārapādikā // 3.4:16 //
 
 tathā jalacakorī ca mīnākṣī ahilocanā /  
-jayāṃvica varāhī ca apattrā īśvarī tathā // GRhtCM_3.4:17 //
+jayāṃvica varāhī ca apattrā īśvarī tathā // 3.4:17 //
 
 kurkurī halinī caiva bṛhatī vajrakandakam /  
-musalī vanamālā ca vidārī mohinī tathā // GRhtCM_3.4:18 //
+musalī vanamālā ca vidārī mohinī tathā // 3.4:18 //
 
 māṇḍūkī lavaṇā caiva ugrā ca uttamā tathā /  
 śikhipādī kapotī ca nandinī vṛścikālikā /  
 haṃsapādī śikhā caiva sārivā vāyasī tathā /  
-dantī gojihvikā caiva garuḍī hemapuṣpikā // GRhtCM_3.4:19 //
+dantī gojihvikā caiva garuḍī hemapuṣpikā // 3.4:19 //
 
 samaṅgā jalajā caiva māṃsī pāṣāṇabhedikā /  
-alambuṣā meghanādā śukanādā kapotikī // GRhtCM_3.4:20 //
+alambuṣā meghanādā śukanādā kapotikī // 3.4:20 //
 
 kṣīrikā tulasī dhānyā meṣikā ca vanārjakā /  
-vārāhī caṇakāyāsī tathā ca aparājitā // GRhtCM_3.4:21 //
+vārāhī caṇakāyāsī tathā ca aparājitā // 3.4:21 //
 
 catuḥṣaṣṭigaṇo hy eṣa auṣadhīnāṃ prakīrtitaḥ /  
-ṣaṣṭhāṣṭakaprayogena avasthāṃ naiva kārayet // GRhtCM_3.4:22 //
+ṣaṣṭhāṣṭakaprayogena avasthāṃ naiva kārayet // 3.4:22 //
 
-iti // GRhtCM_3.4:23 //
-ayamoṣadhīgaṇaḥ saṃdhāne 'pi yojyaḥ // GRhtCM_3.4:24 //
-saṃdhānaṃ ca vāsanauṣadhayaśca tābhiḥ kṛtvā ye nirmukhasamukhā eva yogāḥ akṛtamukhakṛtamukhā ityarthaḥ // GRhtCM_3.4:25 //
+iti // 3.4:23 //
 
-START GRht 3.5
+ayamoṣadhīgaṇaḥ saṃdhāne 'pi yojyaḥ // 3.4:24 //
 
-<abhra:: preparation for cāraṇa>  
+saṃdhānaṃ ca vāsanauṣadhayaśca tābhiḥ kṛtvā ye nirmukhasamukhā eva yogāḥ akṛtamukhakṛtamukhā ityarthaḥ // 3.4:25 //
+
+### 3.5
+
+\<abhra:: preparation for cāraṇa>  
 niścandrikaṃ hi gaganaṃ kṣārāmlairbhāvitaṃ tathā rudhiraiḥ /  
-sṛṣṭitrayanīrakaṇātumbarurasamarditaṃ carati // GRht_3.5 //
+sṛṣṭitrayanīrakaṇātumbarurasamarditaṃ carati // 3.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nirmukhatvenābhrakacāraṇopāyamāha niścandrikam ityādi // GRhtCM_3.5:1 //
-hi niścitaṃ yadgaganamabhrakaṃ niścandrikaṃ candrarahitaṃ bhavati vajrasaṃjñakam ityarthaḥ tadgaganaṃ rucirair nirdoṣair manoramair vividhaiḥ kṣārāmlair bhāvitaṃ plāvitaṃ kāryaṃ kṣārā yavakṣārasvarjikṣāraṭaṅkaṇakṣārādayo 'mlā amlavetasajambīrādyāḥ pūrvoktāḥ // GRhtCM_3.5:2 //
-nanu kṣārā rucirāḥ kathaṃ bhavanti ucyate yathā sarjikācūrṇabhāgaikaṃ viṃśadbhāgaṃ jalasya ca // GRhtCM_3.5:3 //
-tāvatkvāthyaṃ kṣiped bhāṇḍe yāvatphenaṃ sitaṃ bhavet // GRhtCM_3.5:4 //
-kṣīṇe kṣīṇe jalaṃ dattvā śvetaphenaṃ ca gṛhyate // GRhtCM_3.5:5 //
-tadā tu ḍekayantreṇa drāvayedagniyogataḥ // GRhtCM_3.5:6 //
-triḥsaptavāraṃ kartavyaṃ drāvaṇaṃ mūtrasaṃyutam // GRhtCM_3.5:7 //
-svarjikākṣāranāmāyaṃ drāvaṇe paramo mataḥ // GRhtCM_3.5:8 //
-iti viśeṣavidhiḥ // GRhtCM_3.5:9 //
-evamatyuttamāḥ kṣārāḥ syuḥ sampakvāḥ himāḥ // GRhtCM_3.5:10 //
-punaḥ sṛṣṭitrayanīrakaṇātumbarurasamarditaṃ go'jāvinārīṇāṃ mūtraṃ śukraṃ ca śoṇitaṃ sṛṣṭitrayaṃ nīrakaṇā jalapippalī paṭuriti loke tumburu pratītaṃ jalakaṇā ca tumbaruśca anayo rasaḥ sṛṣṭitrayaṃ ca jalakaṇātumbarurasaśca tābhyāṃ mardanaṃ kāryam // GRhtCM_3.5:11 //
-rasaḥ pāradaḥ nirmukho'pi evaṃvidhaṃ gaganaṃ carati grāsīkaroti // GRhtCM_3.5:12 //
+nirmukhatvenābhrakacāraṇopāyamāha niścandrikam ityādi // 3.5:1 //
+
+hi niścitaṃ yadgaganamabhrakaṃ niścandrikaṃ candrarahitaṃ bhavati vajrasaṃjñakam ityarthaḥ tadgaganaṃ rucirair nirdoṣair manoramair vividhaiḥ kṣārāmlair bhāvitaṃ plāvitaṃ kāryaṃ kṣārā yavakṣārasvarjikṣāraṭaṅkaṇakṣārādayo 'mlā amlavetasajambīrādyāḥ pūrvoktāḥ // 3.5:2 //
+
+nanu kṣārā rucirāḥ kathaṃ bhavanti ucyate yathā sarjikācūrṇabhāgaikaṃ viṃśadbhāgaṃ jalasya ca // 3.5:3 //
+
+tāvatkvāthyaṃ kṣiped bhāṇḍe yāvatphenaṃ sitaṃ bhavet // 3.5:4 //
+
+kṣīṇe kṣīṇe jalaṃ dattvā śvetaphenaṃ ca gṛhyate // 3.5:5 //
+
+tadā tu ḍekayantreṇa drāvayedagniyogataḥ // 3.5:6 //
+
+triḥsaptavāraṃ kartavyaṃ drāvaṇaṃ mūtrasaṃyutam // 3.5:7 //
+
+svarjikākṣāranāmāyaṃ drāvaṇe paramo mataḥ // 3.5:8 //
+
+iti viśeṣavidhiḥ // 3.5:9 //
+
+evamatyuttamāḥ kṣārāḥ syuḥ sampakvāḥ himāḥ // 3.5:10 //
+
+punaḥ sṛṣṭitrayanīrakaṇātumbarurasamarditaṃ go'jāvinārīṇāṃ mūtraṃ śukraṃ ca śoṇitaṃ sṛṣṭitrayaṃ nīrakaṇā jalapippalī paṭuriti loke tumburu pratītaṃ jalakaṇā ca tumbaruśca anayo rasaḥ sṛṣṭitrayaṃ ca jalakaṇātumbarurasaśca tābhyāṃ mardanaṃ kāryam // 3.5:11 //
+
+rasaḥ pāradaḥ nirmukho'pi evaṃvidhaṃ gaganaṃ carati grāsīkaroti // 3.5:12 //
+
 karaṇaṃ granthāntare'sti /  
 dugdhatrayaṃ kumāryambu gaṅgāputraṃ trimūtrakam /  
-vaṭaśuṅgamajāraktam ebhir abhraṃ sumarditam // GRhtCM_3.5:13 //
+vaṭaśuṅgamajāraktam ebhir abhraṃ sumarditam // 3.5:13 //
 
 śatadhā puṭitaṃ cāpi jāyate padmarāgavat /  
-niścandrikaṃ mṛtaṃ tv abhraṃ vṛddhadehe rasāyanam // GRhtCM_3.5:14 //
+niścandrikaṃ mṛtaṃ tv abhraṃ vṛddhadehe rasāyanam // 3.5:14 //
 
 kāminīmadadarpaghnaṃ śastaṃ puṃstvopaghātinām /  
-iti // GRhtCM_3.5:15 //
+iti // 3.5:15 //
 
-START GRht 3.6
+### 3.6
 
-<mercury:: abhracāraṇa>  
+\<mercury:: abhracāraṇa>  
 yavaciñcikāmbupuṭitaṃ tanmūlaśatāvarīgadākulitam /  
-ghanaravaśigrupunarnavarasabhāvitamabhrakaṃ carati // GRht_3.6 //
+ghanaravaśigrupunarnavarasabhāvitamabhrakaṃ carati // 3.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhānāntaramāha yavetyādi // GRhtCM_3.6:1 //
-punarabhrakaṃ yavaciñcikāmbupuṭitaṃ kāryaṃ yavaciñcikā pratītā yavaciñciketi loke tasyā ambudravaḥ tena puṭitam ātapayogena bhāvitam // GRhtCM_3.6:2 //
-punastanmūlaśatāvarīgadākulitaṃ kāryaṃ tasyā yavaciñcikāyā mūlaṃ tanmūlaṃ śatāvarī śatapād gadaḥ kuṣṭhaḥ etair ākulaṃ vyāptaṃ pariplutam // GRhtCM_3.6:3 //
+vidhānāntaramāha yavetyādi // 3.6:1 //
+
+punarabhrakaṃ yavaciñcikāmbupuṭitaṃ kāryaṃ yavaciñcikā pratītā yavaciñciketi loke tasyā ambudravaḥ tena puṭitam ātapayogena bhāvitam // 3.6:2 //
+
+punastanmūlaśatāvarīgadākulitaṃ kāryaṃ tasyā yavaciñcikāyā mūlaṃ tanmūlaṃ śatāvarī śatapād gadaḥ kuṣṭhaḥ etair ākulaṃ vyāptaṃ pariplutam // 3.6:3 //
+
 yadā sarasauṣadhābhāvas tadāyaṃ vidhiḥ yathā /  
 śuṣkadravyam upādāya svarasānām asaṃbhave /  
-vāriṇyaṣṭaguṇe sādhyaṃ grāhyaṃ pādāvaśeṣitam // GRhtCM_3.6:4 //
+vāriṇyaṣṭaguṇe sādhyaṃ grāhyaṃ pādāvaśeṣitam // 3.6:4 //
 
-iti // GRhtCM_3.6:5 //
-punar ghanaravaśigrupunarnavarasabhāvitaṃ kāryaṃ ghanaravas taṇḍulīyakaḥ śigru saubhāñjanaṃ suhijanā iti loke punarnavā varṣābhūḥ pratītā eteṣāṃ rasena bhāvitaṃ pariplutam ātapayogena śoṣyam ityarthaḥ // GRhtCM_3.6:6 //
-evaṃvidham abhraṃ rasaś carati // GRhtCM_3.6:7 //
-nirmukhena bhāvanāśabdena śatavāraṃ jñātavyaṃ granthāntarasāmyāt // GRhtCM_3.6:8 //
-atra viśeṣaḥ // GRhtCM_3.6:9 //
+iti // 3.6:5 //
+
+punar ghanaravaśigrupunarnavarasabhāvitaṃ kāryaṃ ghanaravas taṇḍulīyakaḥ śigru saubhāñjanaṃ suhijanā iti loke punarnavā varṣābhūḥ pratītā eteṣāṃ rasena bhāvitaṃ pariplutam ātapayogena śoṣyam ityarthaḥ // 3.6:6 //
+
+evaṃvidham abhraṃ rasaś carati // 3.6:7 //
+
+nirmukhena bhāvanāśabdena śatavāraṃ jñātavyaṃ granthāntarasāmyāt // 3.6:8 //
+
+atra viśeṣaḥ // 3.6:9 //
+
 somavallīrase piṣṭvā dāpayecca puṭatrayam /  
-somavallīrasenaiva sapta vārāṃśca bhāvayet // GRhtCM_3.6:10 //
+somavallīrasenaiva sapta vārāṃśca bhāvayet // 3.6:10 //
 
 dāpayenmṛnmaye bhāṇḍe rasena saṃyutam /  
 mūlaṃ tu śarapuṅkhāyā gavyakṣīreṇa gharṣayet /  
-kalkena melayet sūtaṃ gaganaṃ tadadhaūrdhvagam // GRhtCM_3.6:11 //
+kalkena melayet sūtaṃ gaganaṃ tadadhaūrdhvagam // 3.6:11 //
 
 sthāpayedravitāpe tu nirmukho grasate kṣaṇāt /  
-jāyate piṣṭikā śīghraṃ nātra kāryā vicāraṇā // GRhtCM_3.6:12 //
+jāyate piṣṭikā śīghraṃ nātra kāryā vicāraṇā // 3.6:12 //
 
-iti // GRhtCM_3.6:13 //
+iti // 3.6:13 //
+
 anyacca /  
 tilaparṇīrasaṃ nītvā gaganaṃ tena bhāvayet /  
-mardanājjāyate piṣṭī nātra kāryā vicāraṇā // GRhtCM_3.6:14 //
+mardanājjāyate piṣṭī nātra kāryā vicāraṇā // 3.6:14 //
 
-iti // GRhtCM_3.6:15 //
+iti // 3.6:15 //
+
 anyacca /  
 muṇḍīniryāsake nāgaṃ bahuśastu niṣecayet /  
-tenābhrakaṃ tu saṃyojya bhūyo bhūyaḥ paṭe dahet // GRhtCM_3.6:16 //
+tenābhrakaṃ tu saṃyojya bhūyo bhūyaḥ paṭe dahet // 3.6:16 //
 
 citrakārdrakamūlānām ekaikena tu saptadhā /  
-plāvitavyaṃ prayatnena gandhakābhrakacūrṇakam // GRhtCM_3.6:17 //
+plāvitavyaṃ prayatnena gandhakābhrakacūrṇakam // 3.6:17 //
 
 nāgamuṇḍīrasākṣiptaṃ rasaluṅgāmlabhāvitam /  
-ṣoḍaśāṃśena dātavyaṃ dolāyantre caredrasaḥ // GRhtCM_3.6:18 //
+ṣoḍaśāṃśena dātavyaṃ dolāyantre caredrasaḥ // 3.6:18 //
 
-iti nirmukhacāraṇam // GRhtCM_3.6:19 //
+iti nirmukhacāraṇam // 3.6:19 //
 
-START GRht 3.7-9
+### 3.7-9
 
 <āranāla for jāraṇa>  
 sarjīkṣitikhagaṭaṅkaṇalavaṇānvitam arkabhājane tridinam /  
-paryuṣitamāranālaṃ gaganādiṣu bhāvane śastam // GRht_3.7 //
+paryuṣitamāranālaṃ gaganādiṣu bhāvane śastam // 3.7 //
 
 tasminnāgaṃ śuddhaṃ pradrāvya niṣecayecchataṃ vārān /  
-vaṅgaṃ vā tāravidhau rasāyane naiva tadyojyam // GRht_3.8 //
+vaṅgaṃ vā tāravidhau rasāyane naiva tadyojyam // 3.8 //
 
 gaganarasoparasāmṛtaloharasāyasādicūrṇāni /  
-sarvamanena ha bhāvyaṃ yatkiṃcit cāraṇāvastu // GRht_3.9 //
+sarvamanena ha bhāvyaṃ yatkiṃcit cāraṇāvastu // 3.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-samukhacāraṇamāha sarjītyādi // GRhtCM_3.7-9:1 //
-āranālaṃ svedanasaṃskāre yaduktaṃ kāñjikaṃ tat // GRhtCM_3.7-9:2 //
-arkabhājane tāmrapātre // GRhtCM_3.7-9:3 //
-tridinaṃ yāvattāvatparyuṣitaṃ saṃdhānīkaraṇaṃ kuryāt // GRhtCM_3.7-9:4 //
+samukhacāraṇamāha sarjītyādi // 3.7-9:1 //
+
+āranālaṃ svedanasaṃskāre yaduktaṃ kāñjikaṃ tat // 3.7-9:2 //
+
+arkabhājane tāmrapātre // 3.7-9:3 //
+
+tridinaṃ yāvattāvatparyuṣitaṃ saṃdhānīkaraṇaṃ kuryāt // 3.7-9:4 //
+
 kīdṛgvidham āranālaṃ sarjīkṣitikhagaṭaṅkaṇalavaṇānvitaṃ sarjī pratītā sājīti loke kṣitiḥ sphaṭikā khagaḥ kāsīsaṃ ṭaṅkaṇaṃ saubhāgyaṃ sohāgā iti loke lavaṇaṃ saindhavaṃ tadabhāve lavaṇāṣṭakeṣu yatra yallabhyaṃ tadeva yojyaṃ lavaṇoddeśaḥ /  
 saindhavaṃ rucakaṃ kṛṣṇaṃ viḍaṃ sāmudram audbhidam /  
-romakaṃ pāṃśujaṃ ceti lavaṇāṣṭakam ucyate // GRhtCM_3.7-9:5 //
+romakaṃ pāṃśujaṃ ceti lavaṇāṣṭakam ucyate // 3.7-9:5 //
 
-iti etair anvitaṃ militaṃ kuryāt // GRhtCM_3.7-9:6 //
-tadāranālaṃ gaganādikabhāvane abhrakādiplāvane śastaṃ pradhānam abhrakādikā agre vakṣyamāṇāḥ // GRhtCM_3.7-9:7 //
-nirmukhā samukhā ceti dvividhā cāraṇā matā nirmukhā cāraṇā proktā bījādhānena bhāgataḥ // GRhtCM_3.7-9:8 //
-śuddhaṃ svarṇaṃ ca rūpyaṃ ca bījam ityabhidhīyate // GRhtCM_3.7-9:9 //
-catuḥṣaṣṭyaṃśato bījaprakṣepo mukham ucyate // GRhtCM_3.7-9:10 //
+iti etair anvitaṃ militaṃ kuryāt // 3.7-9:6 //
+
+tadāranālaṃ gaganādikabhāvane abhrakādiplāvane śastaṃ pradhānam abhrakādikā agre vakṣyamāṇāḥ // 3.7-9:7 //
+
+nirmukhā samukhā ceti dvividhā cāraṇā matā nirmukhā cāraṇā proktā bījādhānena bhāgataḥ // 3.7-9:8 //
+
+śuddhaṃ svarṇaṃ ca rūpyaṃ ca bījam ityabhidhīyate // 3.7-9:9 //
+
+catuḥṣaṣṭyaṃśato bījaprakṣepo mukham ucyate // 3.7-9:10 //
+
 evaṃ kṛte raso grāsalolupo mukhavān bhavet /  
-kaṭhinānyapi lohāni kṣamo bhavati bhakṣaṇe // GRhtCM_3.7-9:11 //
+kaṭhinānyapi lohāni kṣamo bhavati bhakṣaṇe // 3.7-9:11 //
 
 iyaṃ hi samukhā proktā cāraṇā varavārttikaiḥ /  
-iti // GRhtCM_3.7-9:12 //
+iti // 3.7-9:12 //
 
-abhrakādyapadhātūnāṃ nirmukhacāraṇaṃ hemādidhātūnāṃ samukhacāraṇam iti viveko jñeyaḥ // GRhtCM_3.7-9:13 //
-rasāyane śarīrakārye nāgavaṅgau na cāraṇīyau kiṃtu svarṇādikaṃ bījaṃ cāraṇīyam iti bhāvaḥ // GRhtCM_3.7-9:14 //
-ādiśabdena nāgavaṅgayor adhikāraviśeṣam āha tasminnityādi // GRhtCM_3.7-9:15 //
-tasmin pūrvoktasaṃdhāne śuddhaṃ nirmalīkṛtaṃ nāgaṃ sīsakaṃ pradrāvya jalarūpaṃ vidhāya vahniyogāt iti śeṣaḥ niṣecayet niṣekaḥ kartavyaḥ vā tatraiva saṃdhāne vaṅgaṃ raṅgaṃ pradrāvya niṣecayet // GRhtCM_3.7-9:16 //
-kativārān śataṃ vārān pratiśatam ityarthaḥ // GRhtCM_3.7-9:17 //
-tadvaṅgaṃ tāravidhau rūpyavidhāne yojyaṃ rasena saha militaṃ kāryam ityarthaḥ // GRhtCM_3.7-9:18 //
-āsyām āryāyāṃ svarṇādhikāre'nuktamapi nāgaṃ granthāntarāt samāyojyam iti viśeṣārthaḥ // GRhtCM_3.7-9:19 //
-tannāgaṃ vaṅgaṃ ca rasāyane śarīrasiddhinimittaṃ na yojyamiti yato nāgavaṅgaprabhavāv aupādhikau doṣau galabandhagulmadau kathitau etannāgaṃ vaṅgaṃ ca grāsārthe yojyamiti yuktaṃ yata etenāntargatenānyadapi grāhyaṃ dravyaṃ grasatīti bhāvaḥ // GRhtCM_3.7-9:20 //
+abhrakādyapadhātūnāṃ nirmukhacāraṇaṃ hemādidhātūnāṃ samukhacāraṇam iti viveko jñeyaḥ // 3.7-9:13 //
+
+rasāyane śarīrakārye nāgavaṅgau na cāraṇīyau kiṃtu svarṇādikaṃ bījaṃ cāraṇīyam iti bhāvaḥ // 3.7-9:14 //
+
+ādiśabdena nāgavaṅgayor adhikāraviśeṣam āha tasminnityādi // 3.7-9:15 //
+
+tasmin pūrvoktasaṃdhāne śuddhaṃ nirmalīkṛtaṃ nāgaṃ sīsakaṃ pradrāvya jalarūpaṃ vidhāya vahniyogāt iti śeṣaḥ niṣecayet niṣekaḥ kartavyaḥ vā tatraiva saṃdhāne vaṅgaṃ raṅgaṃ pradrāvya niṣecayet // 3.7-9:16 //
+
+kativārān śataṃ vārān pratiśatam ityarthaḥ // 3.7-9:17 //
+
+tadvaṅgaṃ tāravidhau rūpyavidhāne yojyaṃ rasena saha militaṃ kāryam ityarthaḥ // 3.7-9:18 //
+
+āsyām āryāyāṃ svarṇādhikāre'nuktamapi nāgaṃ granthāntarāt samāyojyam iti viśeṣārthaḥ // 3.7-9:19 //
+
+tannāgaṃ vaṅgaṃ ca rasāyane śarīrasiddhinimittaṃ na yojyamiti yato nāgavaṅgaprabhavāv aupādhikau doṣau galabandhagulmadau kathitau etannāgaṃ vaṅgaṃ ca grāsārthe yojyamiti yuktaṃ yata etenāntargatenānyadapi grāhyaṃ dravyaṃ grasatīti bhāvaḥ // 3.7-9:20 //
+
 vaṅge viśeṣaḥ /  
 khurakaṃ miśrakaṃ ceti dvividhaṃ vaṅgam ucyate /  
-khurakaṃ guṇataḥ śreṣṭhaṃ miśrakaṃ na rase hitam // GRhtCM_3.7-9:21 //
+khurakaṃ guṇataḥ śreṣṭhaṃ miśrakaṃ na rase hitam // 3.7-9:21 //
 
-iti rajatakarmaṇi yogyaṃ grāhyam // GRhtCM_3.7-9:22 //
-gaganādikramaṃ spaṣṭayann āha gaganetyādi // GRhtCM_3.7-9:23 //
-anena pūrvoktasaṃdhānena sarvaṃ sakalaṃ bhāvyaṃ bhāvitaṃ kuryāt // GRhtCM_3.7-9:24 //
-sarvamiti kiṃ gaganarasoparasāmṛtaloharasāyasādicūrṇāni // GRhtCM_3.7-9:25 //
-gaganamabhrakaṃ vajrasaṃjñikaṃ rasā mahārasā hiṅgulasvarṇamākṣikarūpyamākṣikaśilājatucapalacumbakavaikrāntakharparagairikasphaṭikakāsīsasaṃjñakā amṛtaṃ viṣaṃ vā amṛtalohā na mṛtā amṛtā amṛtāśca te lohāś ca dhāvata iti rasāḥ pūrvoktāḥ āyasā lohās teṣāṃ saṃyogajāni yāni cūrṇāni kalkāni śulbābhrādīni // GRhtCM_3.7-9:26 //
-ādiśabdād uparasānām api grahaṇam // GRhtCM_3.7-9:27 //
-na kevalametānyeva saṃdhānena bhāvyāni kiṃtvanyad api yat kiṃcic cāraṇāvastu cāraṇayogyaṃ dravyaratnādikaṃ tadapyetena saṃdhānena bhāvyaṃ cāraṇārtham // GRhtCM_3.7-9:28 //
+iti rajatakarmaṇi yogyaṃ grāhyam // 3.7-9:22 //
 
-START GRht 3.10
+gaganādikramaṃ spaṣṭayann āha gaganetyādi // 3.7-9:23 //
+
+anena pūrvoktasaṃdhānena sarvaṃ sakalaṃ bhāvyaṃ bhāvitaṃ kuryāt // 3.7-9:24 //
+
+sarvamiti kiṃ gaganarasoparasāmṛtaloharasāyasādicūrṇāni // 3.7-9:25 //
+
+gaganamabhrakaṃ vajrasaṃjñikaṃ rasā mahārasā hiṅgulasvarṇamākṣikarūpyamākṣikaśilājatucapalacumbakavaikrāntakharparagairikasphaṭikakāsīsasaṃjñakā amṛtaṃ viṣaṃ vā amṛtalohā na mṛtā amṛtā amṛtāśca te lohāś ca dhāvata iti rasāḥ pūrvoktāḥ āyasā lohās teṣāṃ saṃyogajāni yāni cūrṇāni kalkāni śulbābhrādīni // 3.7-9:26 //
+
+ādiśabdād uparasānām api grahaṇam // 3.7-9:27 //
+
+na kevalametānyeva saṃdhānena bhāvyāni kiṃtvanyad api yat kiṃcic cāraṇāvastu cāraṇayogyaṃ dravyaratnādikaṃ tadapyetena saṃdhānena bhāvyaṃ cāraṇārtham // 3.7-9:28 //
+
+### 3.10
 
 ādau khalve mṛditāṃ piṣṭīṃ hemnaśca tāṃ rasaścarati /  
-tārasya tārakarmaṇi dattvā sūte tato gaganam // GRht_3.10 //
+tārasya tārakarmaṇi dattvā sūte tato gaganam // 3.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-svarṇarūpyayoradhikāraviśeṣam āhādāv ityādi // GRhtCM_3.10:1 //
-tato'nantaraṃ hemnaḥ svarṇasya piṣṭīṃ khalve mṛditāṃ vakṣyamāṇena iti śeṣaḥ // GRhtCM_3.10:2 //
-tāṃ piṣṭīṃ rasaścarati // GRhtCM_3.10:3 //
-kiṃ kṛtvā piṣṭīṃ dadyāt ādau prathamataḥ sūteśvare gaganamabhrakaṃ dattvā // GRhtCM_3.10:4 //
-hemno'dhikāro darśitaḥ // GRhtCM_3.10:5 //
-hemakarmaṇi hemaiva tārakarmaṇi tārameva dadyāt // GRhtCM_3.10:6 //
+svarṇarūpyayoradhikāraviśeṣam āhādāv ityādi // 3.10:1 //
+
+tato'nantaraṃ hemnaḥ svarṇasya piṣṭīṃ khalve mṛditāṃ vakṣyamāṇena iti śeṣaḥ // 3.10:2 //
+
+tāṃ piṣṭīṃ rasaścarati // 3.10:3 //
+
+kiṃ kṛtvā piṣṭīṃ dadyāt ādau prathamataḥ sūteśvare gaganamabhrakaṃ dattvā // 3.10:4 //
+
+hemno'dhikāro darśitaḥ // 3.10:5 //
+
+hemakarmaṇi hemaiva tārakarmaṇi tārameva dadyāt // 3.10:6 //
+
 hemni viśeṣaḥ /  
 svarṇaṃ pañcavidhaṃ proktaṃ prākṛtaṃ sahajāgnijam /  
-etatsvarṇatrayaṃ caiva yojyaṃ ṣoḍaśavarṇakam // GRhtCM_3.10:7 //
+etatsvarṇatrayaṃ caiva yojyaṃ ṣoḍaśavarṇakam // 3.10:7 //
 
 khanijaṃ rasavādotthaṃ supattrīkṛtaśodhitam /  
-taccaturdaśavarṇāḍhyaṃ manujānāṃ rujāpaham // GRhtCM_3.10:8 //
+taccaturdaśavarṇāḍhyaṃ manujānāṃ rujāpaham // 3.10:8 //
 
-iti // GRhtCM_3.10:9 //
+iti // 3.10:9 //
+
 tāre'pi viśeṣaḥ /  
 kailāse sahajaṃ rūpyaṃ khanijaṃ kṛtrimaṃ tathā /  
-vyutkrameṇa guṇaiḥ śreṣṭhaṃ nāgottīrṇe rase hitam // GRhtCM_3.10:10 //
+vyutkrameṇa guṇaiḥ śreṣṭhaṃ nāgottīrṇe rase hitam // 3.10:10 //
 
-iti // GRhtCM_3.10:11 //
-tāramapi pūrvavarṇaṃ cāryam // GRhtCM_3.10:12 //
+iti // 3.10:11 //
 
-START GRht 3.11
+tāramapi pūrvavarṇaṃ cāryam // 3.10:12 //
+
+### 3.11
 
 truṭiśo dattvā mṛditaṃ sāre khalve 'bhrahemalohādi /  
-carati rasendraḥ kṣitikhagavetasabījapūrāmlaiḥ // GRht_3.11 //
+carati rasendraḥ kṣitikhagavetasabījapūrāmlaiḥ // 3.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-piṣṭīmardane pātrauṣadhānyāha truṭiśa ityādi // GRhtCM_3.11:1 //
-abhrahemalohādīni abhramabhrakaṃ pratītaṃ hema kanakaṃ tadeva lohaḥ abhrakaṃ ca hemalohaśca tāv ādī yasya tat // GRhtCM_3.11:2 //
-evaṃvidhaṃ dravyaṃ kṣitikhagavetasabījapūrāmlaiḥ kṣitiśca khagaś ca vetasaṃ ca bījapūraś ca kṣitikhagabījapūrāḥ bījapūro mātuluṅgaḥ teṣāṃ trayāṇāmamlāḥ tair mṛditaṃ gharṣitaṃ sat rasendraś carati // GRhtCM_3.11:3 //
-kiṃ kṛtvā mṛditaṃ truṭiśo 'lpamātraṃ dattvā // GRhtCM_3.11:4 //
-kasmin sāre khalve // GRhtCM_3.11:5 //
-sārasya tīkṣṇajātasyāyaṃ sārastasminnevaṃvidhe // GRhtCM_3.11:6 //
+piṣṭīmardane pātrauṣadhānyāha truṭiśa ityādi // 3.11:1 //
+
+abhrahemalohādīni abhramabhrakaṃ pratītaṃ hema kanakaṃ tadeva lohaḥ abhrakaṃ ca hemalohaśca tāv ādī yasya tat // 3.11:2 //
+
+evaṃvidhaṃ dravyaṃ kṣitikhagavetasabījapūrāmlaiḥ kṣitiśca khagaś ca vetasaṃ ca bījapūraś ca kṣitikhagabījapūrāḥ bījapūro mātuluṅgaḥ teṣāṃ trayāṇāmamlāḥ tair mṛditaṃ gharṣitaṃ sat rasendraś carati // 3.11:3 //
+
+kiṃ kṛtvā mṛditaṃ truṭiśo 'lpamātraṃ dattvā // 3.11:4 //
+
+kasmin sāre khalve // 3.11:5 //
+
+sārasya tīkṣṇajātasyāyaṃ sārastasminnevaṃvidhe // 3.11:6 //
+
 sāre viśeṣaḥ /  
 muṇḍaṃ tīkṣṇaṃ tathā kāntaṃ bhedāstasya trayodaśa /  
-mṛdu kuṇṭhaṃ ca kaḍāraṃ trividhaṃ muṇḍamucyate // GRhtCM_3.11:7 //
+mṛdu kuṇṭhaṃ ca kaḍāraṃ trividhaṃ muṇḍamucyate // 3.11:7 //
 
 kharasāraṃ ca hannālaṃ tārāvartaṃ viḍaṃ tathā /  
-kālalohaṃ gajākhyaṃ ca ṣaḍvidhaṃ tīkṣṇamucyate // GRhtCM_3.11:8 //
+kālalohaṃ gajākhyaṃ ca ṣaḍvidhaṃ tīkṣṇamucyate // 3.11:8 //
 
 kāntaṃ lohaṃ caturdhoktaṃ romakaṃ bhrāmakaṃ tathā /  
-cumbakaṃ drāvakaṃ ceti guṇās tasyottarottarāḥ // GRhtCM_3.11:9 //
+cumbakaṃ drāvakaṃ ceti guṇās tasyottarottarāḥ // 3.11:9 //
 
-iti // GRhtCM_3.11:10 //
+iti // 3.11:10 //
+
 khalvo yathā /  
 khalvo'śmādyo nirudgāro dvir aṅgulakaṭāhakaḥ /  
-aṣṭāṅgulāvaṭī kāryā dīrghā vā vartulā tathā // GRhtCM_3.11:11 //
+aṣṭāṅgulāvaṭī kāryā dīrghā vā vartulā tathā // 3.11:11 //
 
 dvādaśāṅguladīrgheṇa mardakaś caturaṅgulaḥ /  
-mukhaṃ vṛttaṃ tu kartavyaṃ darpaṇodarasaṃnibham // GRhtCM_3.11:12 //
+mukhaṃ vṛttaṃ tu kartavyaṃ darpaṇodarasaṃnibham // 3.11:12 //
 
-iti // GRhtCM_3.11:13 //
-aśmādya iti aśmalohārkāṇāṃ jñātavyaḥ // GRhtCM_3.11:14 //
+iti // 3.11:13 //
 
-START GRht 3.12-13
+aśmādya iti aśmalohārkāṇāṃ jñātavyaḥ // 3.11:14 //
+
+### 3.12-13
 
 samukhaṃ nirmukhamathavā tulyaṃ dviguṇaṃ caturguṇaṃ vāpi /  
-aṣṭaguṇaṃ ṣoḍaśaguṇamathavā dvātriṃśatāguṇitam // GRht_3.12 //
+aṣṭaguṇaṃ ṣoḍaśaguṇamathavā dvātriṃśatāguṇitam // 3.12 //
 
 iti pattrābhrakam uktaṃ tena vidhānena cārayetsūtam /  
-<cāraṇa>  
-grāsaḥ piṣṭī garbhastrilakṣaṇā cāraṇā bhavati // GRht_3.13 //
+\<cāraṇa>  
+grāsaḥ piṣṭī garbhastrilakṣaṇā cāraṇā bhavati // 3.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-dhātvādīnāṃ cāraṇāyāṃ parimāṇamāha samukham ityādi // GRhtCM_3.12-13:1 //
-iti pūrvoktaṃ pattrābhrakam uktaṃ pattrābhrakacāraṇam ityarthaḥ // GRhtCM_3.12-13:2 //
-samukhaṃ mukhasahitaṃ cāraṇaṃ bhavatu vātha nirmukhaṃ mukhavarjitaṃ cāraṇaṃ bhavatu ubhayatrāpi tulyaṃ samānaṃ sūtaṃ cārayet dhātvādīniti śeṣaḥ // GRhtCM_3.12-13:3 //
-atra vikalpo dviguṇaṃ sūtād dviguṇitaṃ cārayed vā caturguṇitaṃ sūtāccaturguṇitaṃ vā aṣṭaguṇaṃ sūtādaṣṭaguṇitaṃ vā ṣoḍaśaguṇaṃ sūtāt ṣoḍaśaguṇitaṃ vā dvātriṃśatāguṇitaṃ sūtād dvātriṃśadguṇitaṃ cārayet // GRhtCM_3.12-13:4 //
-tena vidhānena pūrvoktena vidhānena truṭiśo dattvetyādinā // GRhtCM_3.12-13:5 //
-cāraṇā trilakṣaṇā bhavati trīṇi lakṣaṇāni cihnāni yasyāṃ sā tathoktā // GRhtCM_3.12-13:6 //
-kathaṃ grāsaḥ abhrakasya grāsanaṃ nirmukhatvena samukhatvena vāparā piṣṭī rasenābhrāder melanaṃ punargarbho rasasya garbhe rasarūpaṃ gaganaṃ tiṣṭhatīti // GRhtCM_3.12-13:7 //
-ślokadvayānvayasambandhād yugmam // GRhtCM_3.12-13:8 //
+dhātvādīnāṃ cāraṇāyāṃ parimāṇamāha samukham ityādi // 3.12-13:1 //
 
-START GRht 3.14-15
+iti pūrvoktaṃ pattrābhrakam uktaṃ pattrābhrakacāraṇam ityarthaḥ // 3.12-13:2 //
 
-<wrong ideas about jāraṇa>  
+samukhaṃ mukhasahitaṃ cāraṇaṃ bhavatu vātha nirmukhaṃ mukhavarjitaṃ cāraṇaṃ bhavatu ubhayatrāpi tulyaṃ samānaṃ sūtaṃ cārayet dhātvādīniti śeṣaḥ // 3.12-13:3 //
+
+atra vikalpo dviguṇaṃ sūtād dviguṇitaṃ cārayed vā caturguṇitaṃ sūtāccaturguṇitaṃ vā aṣṭaguṇaṃ sūtādaṣṭaguṇitaṃ vā ṣoḍaśaguṇaṃ sūtāt ṣoḍaśaguṇitaṃ vā dvātriṃśatāguṇitaṃ sūtād dvātriṃśadguṇitaṃ cārayet // 3.12-13:4 //
+
+tena vidhānena pūrvoktena vidhānena truṭiśo dattvetyādinā // 3.12-13:5 //
+
+cāraṇā trilakṣaṇā bhavati trīṇi lakṣaṇāni cihnāni yasyāṃ sā tathoktā // 3.12-13:6 //
+
+kathaṃ grāsaḥ abhrakasya grāsanaṃ nirmukhatvena samukhatvena vāparā piṣṭī rasenābhrāder melanaṃ punargarbho rasasya garbhe rasarūpaṃ gaganaṃ tiṣṭhatīti // 3.12-13:7 //
+
+ślokadvayānvayasambandhād yugmam // 3.12-13:8 //
+
+### 3.14-15
+
+\<wrong ideas about jāraṇa>  
 dolanavidhinā yair api nānāvidhabhaṅgasaṃskṛtaṃ gaganam /  
-cāraṇavidhau pradiṣṭaṃ dṛṣṭaṃ noddhūyamānaṃ taiḥ // GRht_3.14 //
+cāraṇavidhau pradiṣṭaṃ dṛṣṭaṃ noddhūyamānaṃ taiḥ // 3.14 //
 
 anye 'pi tucchamatayo gandhakaniṣpiṣṭiśulbapiṣṭirajaḥ /  
-dolanavidhinoddhūtaṃ rasajīrṇaṃ taditi manyante // GRht_3.15 //
+dolanavidhinoddhūtaṃ rasajīrṇaṃ taditi manyante // 3.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-iti gaganādigrāsapramāṇaṃ kathitam atha cāraṇāvidhānamāha dolanavidhinetyādi // GRhtCM_3.14-15:1 //
-gaganamabhrakaṃ yair auṣadhaiḥ piṣṭaṃ peṣitaṃ bhavati tair evauṣadhair nālpamānair bahumānair nānāvidhabhaṅgasaṃskṛtaṃ kuryāditi śeṣaḥ // GRhtCM_3.14-15:2 //
-nānāvidhā anekaprakārā ye bhaṅgās taraṃgā āgamābdhijātās taiḥ saṃskṛtam upaskṛtam // GRhtCM_3.14-15:3 //
+iti gaganādigrāsapramāṇaṃ kathitam atha cāraṇāvidhānamāha dolanavidhinetyādi // 3.14-15:1 //
+
+gaganamabhrakaṃ yair auṣadhaiḥ piṣṭaṃ peṣitaṃ bhavati tair evauṣadhair nālpamānair bahumānair nānāvidhabhaṅgasaṃskṛtaṃ kuryāditi śeṣaḥ // 3.14-15:2 //
+
+nānāvidhā anekaprakārā ye bhaṅgās taraṃgā āgamābdhijātās taiḥ saṃskṛtam upaskṛtam // 3.14-15:3 //
+
 kiṃviśiṣṭaṃ gaganaṃ māraṇavidhinā pañcatvavidhānena uddiṣṭam uddeśitam /  
-evaṃvidham api gaganaṃ dolanavidhinā cāraṇāyāṃ yojyamiti bhāvaḥ // GRhtCM_3.14-15:4 //
+evaṃvidham api gaganaṃ dolanavidhinā cāraṇāyāṃ yojyamiti bhāvaḥ // 3.14-15:4 //
 
 adhunālpamatīnāṃ matam āhānya ityādi /  
-anye mahadbhyo 'pare tucchamatayas tucchā stokā matirbuddhiryeṣāṃ te tathoktāḥ alpabuddhaya iti yāvat // GRhtCM_3.14-15:5 //
+anye mahadbhyo 'pare tucchamatayas tucchā stokā matirbuddhiryeṣāṃ te tathoktāḥ alpabuddhaya iti yāvat // 3.14-15:5 //
 
-rasaṃ jīrṇaṃ jāraṇasaṃskāropapannaṃ rasaṃ manyante iti // GRhtCM_3.14-15:6 //
+rasaṃ jīrṇaṃ jāraṇasaṃskāropapannaṃ rasaṃ manyante iti // 3.14-15:6 //
+
 kiṃ gandhakaniṣpiṣṭiśulbapiṣṭirajo gandhakena yā niṣpiṣṭiḥ piṣṭībhūtā śulbena yā piṣṭiḥ piṣṭībhūtā tāmrapiṣṭītyarthaḥ gandhakaniṣpiṣṭiśca śulbapiṣṭiśca tayoryadrajaḥ pāṃśuḥ gandhakapiṣṭī yathā /  
 gandhapāṣāṇacūrṇaṃ ca caṇakasya rasena tu /  
-bhāvayetsaptavāraṃ tu strīraktena ca saptadhā // GRhtCM_3.14-15:7 //
+bhāvayetsaptavāraṃ tu strīraktena ca saptadhā // 3.14-15:7 //
 
 śuddhasūtaṃ palaikaṃ tu kharpare dāpayettataḥ /  
-bhāvitaṃ gandhakaṃ dadyānnarapiṇḍena saṃyutam // GRhtCM_3.14-15:8 //
+bhāvitaṃ gandhakaṃ dadyānnarapiṇḍena saṃyutam // 3.14-15:8 //
 
-dolāyantre'pi tāpena piṣṭikā bhavati kṣaṇāt // GRhtCM_3.14-15:9 //
-iti // GRhtCM_3.14-15:10 //
-eva śulbapiṣṭyapi jāyate // GRhtCM_3.14-15:11 //
-kimbhūtaṃ gandhakaniṣpiṣṭiśulbapiṣṭirajaḥ dolanavidhinodbhūtaṃ dolikāyantravidhānenotpannam // GRhtCM_3.14-15:12 //
-iti yaduktaṃ tadasamañjasamiti bhāvaḥ // GRhtCM_3.14-15:13 //
+dolāyantre'pi tāpena piṣṭikā bhavati kṣaṇāt // 3.14-15:9 //
 
-START GRht 3.16
+iti // 3.14-15:10 //
 
-<golakamukha>  
+eva śulbapiṣṭyapi jāyate // 3.14-15:11 //
+
+kimbhūtaṃ gandhakaniṣpiṣṭiśulbapiṣṭirajaḥ dolanavidhinodbhūtaṃ dolikāyantravidhānenotpannam // 3.14-15:12 //
+
+iti yaduktaṃ tadasamañjasamiti bhāvaḥ // 3.14-15:13 //
+
+### 3.16
+
+\<golakamukha>  
 tailādikataptarase hāṭakatārādigolakamukhena /  
-carati ghanaṃ rasarājo hemādibhir eti piṇḍatvam // GRht_3.16 //
+carati ghanaṃ rasarājo hemādibhir eti piṇḍatvam // 3.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-samukhacāraṇāntarbhūtaṃ vāsanāmukhacāraṇaṃ darśayannāha tailetyādi // GRhtCM_3.16:1 //
-rasarājaḥ pārado hāṭakatārādi svarṇarūpyādi dhātudravyaṃ kṛtrimākṛtrimātmakanavasaṃkhyākaṃ pūrvamuktaṃ carati bhakṣati // GRhtCM_3.16:2 //
-kena golakamukhena // GRhtCM_3.16:3 //
-golakaśca mukhaviśeṣaḥ tena viḍasya golakenetyarthaḥ // GRhtCM_3.16:4 //
-kva sati tailādikataptarase sati // GRhtCM_3.16:5 //
-tailam ādiḥ yeṣāṃ te tailādikās tailavasāmūtraśukrapuṣpāḥ etaistapto yo rasa uṣṇatvaṃ nīto yo 'sau pāradastasmin satyevaṃ ghanamabhrakaṃ carati rasendraḥ // GRhtCM_3.16:6 //
-punarhemādibhirnavakairgrāsīkṛtaiḥ piṇḍatvameti nibiḍatvaṃ prāpnoti // GRhtCM_3.16:7 //
+samukhacāraṇāntarbhūtaṃ vāsanāmukhacāraṇaṃ darśayannāha tailetyādi // 3.16:1 //
+
+rasarājaḥ pārado hāṭakatārādi svarṇarūpyādi dhātudravyaṃ kṛtrimākṛtrimātmakanavasaṃkhyākaṃ pūrvamuktaṃ carati bhakṣati // 3.16:2 //
+
+kena golakamukhena // 3.16:3 //
+
+golakaśca mukhaviśeṣaḥ tena viḍasya golakenetyarthaḥ // 3.16:4 //
+
+kva sati tailādikataptarase sati // 3.16:5 //
+
+tailam ādiḥ yeṣāṃ te tailādikās tailavasāmūtraśukrapuṣpāḥ etaistapto yo rasa uṣṇatvaṃ nīto yo 'sau pāradastasmin satyevaṃ ghanamabhrakaṃ carati rasendraḥ // 3.16:6 //
+
+punarhemādibhirnavakairgrāsīkṛtaiḥ piṇḍatvameti nibiḍatvaṃ prāpnoti // 3.16:7 //
+
 tailāni yathā /  
 kaṅguṇītumbinīghoṣākarañjaśrīphalodbhavam /  
-kaṭuvātārisiddhārthasomarājīvibhītajam // GRhtCM_3.16:8 //
+kaṭuvātārisiddhārthasomarājīvibhītajam // 3.16:8 //
 
 atasījaṃ mahākālīnimbajaṃ tilajaṃ tathā /  
-apāmārgo devadālī dantītumbaruvigrahāḥ // GRhtCM_3.16:9 //
+apāmārgo devadālī dantītumbaruvigrahāḥ // 3.16:9 //
 
 aṅkolonmattabhallātaphalebhyas tailasambhavaḥ /  
-iti // GRhtCM_3.16:10 //
+iti // 3.16:10 //
 
 vasā yathā /  
 ajoṣṭrakharameṣāṇāṃ mahiṣasya vasā tathā /  
-iti // GRhtCM_3.16:11 //
+iti // 3.16:11 //
 
 mūtrapuṣpaśukrāṇi yathā /  
 mūtrāṇi hastikarabhamahiṣīkharavājinām /  
 striyaḥ puṃsas tathā mūtraṃ puṣpaṃ vīryaṃ ca yojayet /  
-iti // GRhtCM_3.16:12 //
+iti // 3.16:12 //
 
-START GRht 3.17
+### 3.17
 
-<mukha:: śukapicchamukha>  
+\<mukha:: śukapicchamukha>  
 anye svacchaṃ kṛtvā śukapicchamukhena cārayanti ghanam /  
-siddhopadeśavidhinā āśitagrāse na śuṣkeṇa // GRht_3.17 //
+siddhopadeśavidhinā āśitagrāse na śuṣkeṇa // 3.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tasminnabhiprāye 'nyamatam āhānya ityādi // GRhtCM_3.17:1 //
-eke uktavidhānena cāraṇāṃ kurvanti anye apare rasaṃ pāradaṃ svacchaṃ kṛtvā svedanādyaṣṭasaṃskāropasaṃskṛtaṃ vidhāya vā hiṅgulotthaṃ ghanam abhrakaṃ cārayanti abhrakasya cāraṇāṃ kurvanti // GRhtCM_3.17:2 //
-kena śukapicchamukhena śukapicchaṃ saṃdhānaviśeṣaḥ mukhaṃ viśeṣo yeṣāṃ saṃdhānānāṃ tena // GRhtCM_3.17:3 //
-kva sati cārayanti āśitagrāse sati bhuktakavale sati punaś cāryam ityarthaḥ // GRhtCM_3.17:4 //
-kena siddhopadeśavidhinā siddhā rasasiddhā nityanāthavīranāthādayaḥ pūrvoktāḥ teṣāṃ ya upadeśavidhis tena // GRhtCM_3.17:5 //
-na śuṣkeṇa saṃdhānenārdrībhāvāt nīrasatāṃ prāptena punaścāraṇā na syāt // GRhtCM_3.17:6 //
+tasminnabhiprāye 'nyamatam āhānya ityādi // 3.17:1 //
+
+eke uktavidhānena cāraṇāṃ kurvanti anye apare rasaṃ pāradaṃ svacchaṃ kṛtvā svedanādyaṣṭasaṃskāropasaṃskṛtaṃ vidhāya vā hiṅgulotthaṃ ghanam abhrakaṃ cārayanti abhrakasya cāraṇāṃ kurvanti // 3.17:2 //
+
+kena śukapicchamukhena śukapicchaṃ saṃdhānaviśeṣaḥ mukhaṃ viśeṣo yeṣāṃ saṃdhānānāṃ tena // 3.17:3 //
+
+kva sati cārayanti āśitagrāse sati bhuktakavale sati punaś cāryam ityarthaḥ // 3.17:4 //
+
+kena siddhopadeśavidhinā siddhā rasasiddhā nityanāthavīranāthādayaḥ pūrvoktāḥ teṣāṃ ya upadeśavidhis tena // 3.17:5 //
+
+na śuṣkeṇa saṃdhānenārdrībhāvāt nīrasatāṃ prāptena punaścāraṇā na syāt // 3.17:6 //
+
 śukapicchaṃ yathā /  
 bhasmakṣārān suśuṣkāṃstu kṣārāṃśca lavaṇāni ca /  
-āloḍya hy amlavargeṇa śulbabhāṇḍe nidhāpayet // GRhtCM_3.17:7 //
+āloḍya hy amlavargeṇa śulbabhāṇḍe nidhāpayet // 3.17:7 //
 
 yāvacca śukapicchābhamabhrakaṃ tena bhāvayet /  
-grasate tatkṣaṇātsūto golakastu vidhīyate // GRhtCM_3.17:8 //
+grasate tatkṣaṇātsūto golakastu vidhīyate // 3.17:8 //
 
-iti // GRhtCM_3.17:9 //
+iti // 3.17:9 //
 
-START GRht 3.18
+### 3.18
 
-<mercury:: cāraṇa>  
+\<mercury:: cāraṇa>  
 athavā mākṣikagaganaṃ samabhāgaṃ paṭuyutaṃ pakvam /  
-prakṣipya lohapātre svedāntaścarati kṛṣṇābhram // GRht_3.18 //
+prakṣipya lohapātre svedāntaścarati kṛṣṇābhram // 3.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyamatābhiprāye prakārāntaram āhāthavetyādi // GRhtCM_3.18:1 //
-pūrvoktaṃ vidhānaṃ kuryāt athavā pakṣāntare idaṃ vakṣyamāṇaṃ kuryāt // GRhtCM_3.18:2 //
-mākṣikagaganamiti mākṣikena yuktaṃ gaganam abhrakaṃ samabhāgaṃ dvayaṃ tulyabhāgaṃ puṭitaṃ bhāvitaṃ yat paṭu saindhavaṃ lavaṇaṃ śāstrāntarasāmyād amlavargeṇa puṭitaṃ tena yutaṃ militaṃ sat pakvaṃ vahnipuṭitaṃ kuryāt iti śeṣaḥ // GRhtCM_3.18:3 //
-kiṃ kṛtvā lohapātre muṇḍādibhājane prakṣipya madhye sthāpya // GRhtCM_3.18:4 //
-evaṃvidhaṃ kṛṣṇābhraṃ svedāntarvahnitāpamadhye rasaḥ pāradaś carati grasati mākṣikasaṃyogāt kṣipram iti bhāvaḥ // GRhtCM_3.18:5 //
+anyamatābhiprāye prakārāntaram āhāthavetyādi // 3.18:1 //
 
-START GRht 3.19
+pūrvoktaṃ vidhānaṃ kuryāt athavā pakṣāntare idaṃ vakṣyamāṇaṃ kuryāt // 3.18:2 //
+
+mākṣikagaganamiti mākṣikena yuktaṃ gaganam abhrakaṃ samabhāgaṃ dvayaṃ tulyabhāgaṃ puṭitaṃ bhāvitaṃ yat paṭu saindhavaṃ lavaṇaṃ śāstrāntarasāmyād amlavargeṇa puṭitaṃ tena yutaṃ militaṃ sat pakvaṃ vahnipuṭitaṃ kuryāt iti śeṣaḥ // 3.18:3 //
+
+kiṃ kṛtvā lohapātre muṇḍādibhājane prakṣipya madhye sthāpya // 3.18:4 //
+
+evaṃvidhaṃ kṛṣṇābhraṃ svedāntarvahnitāpamadhye rasaḥ pāradaś carati grasati mākṣikasaṃyogāt kṣipram iti bhāvaḥ // 3.18:5 //
+
+### 3.19
 
 taṃ pravakṣyāmyupadeśaṃ gandhābhrakasaṃpraveśanaṃ yena /  
-pakṣachinnaś ca raso yogyaḥ syād rasarasāyanayoḥ // GRht_3.19 //
+pakṣachinnaś ca raso yogyaḥ syād rasarasāyanayoḥ // 3.19 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 upadeśavidhānamāha tam ityādi /  
-yenopadeśena gandhābhrakapraveśanaṃ gandhapāṣāṇasaṃyogād yadabhrapraveśena bhavati abhrasya pāradāntaḥpraveśo bhavati tamupadeśamahaṃ kavir vakṣyāmi kathayiṣye // GRhtCM_3.19:1 //
+yenopadeśena gandhābhrakapraveśanaṃ gandhapāṣāṇasaṃyogād yadabhrapraveśena bhavati abhrasya pāradāntaḥpraveśo bhavati tamupadeśamahaṃ kavir vakṣyāmi kathayiṣye // 3.19:1 //
 
-atisāmīpyād vartamāna eva ḷṭ // GRhtCM_3.19:2 //
-tu punaḥ // GRhtCM_3.19:3 //
-pakṣachinnaśca raso rasarasāyanayor yogyaḥ rase jvarādiroganāśake jvarāṅkuśādau rasāyane ca jarāvyādhināśane prayoge yogyaḥ samarthaḥ // GRhtCM_3.19:4 //
+atisāmīpyād vartamāna eva ḷṭ // 3.19:2 //
+
+tu punaḥ // 3.19:3 //
+
+pakṣachinnaśca raso rasarasāyanayor yogyaḥ rase jvarādiroganāśake jvarāṅkuśādau rasāyane ca jarāvyādhināśane prayoge yogyaḥ samarthaḥ // 3.19:4 //
+
 yathā mañjaryām /  
 mārito dehaśuddhyarthaṃ mūrchito vyādhināśanaḥ /  
-rasabhasma kvacidroge dehārthe mūrchitaṃ kvacit // GRhtCM_3.19:5 //
+rasabhasma kvacidroge dehārthe mūrchitaṃ kvacit // 3.19:5 //
 
-baddhaṃ dvābhyāṃ prayuñjīta śāstradṛṣṭena karmaṇā // GRhtCM_3.19:6 //
-iti // GRhtCM_3.19:7 //
-gandhābhrakapraveśena pakṣachinno 'calo bhaved iti bhāvaḥ // GRhtCM_3.19:8 //
+baddhaṃ dvābhyāṃ prayuñjīta śāstradṛṣṭena karmaṇā // 3.19:6 //
 
-START GRht 3.20
+iti // 3.19:7 //
 
-<sulfur:: special role in alchemy>  
+gandhābhrakapraveśena pakṣachinno 'calo bhaved iti bhāvaḥ // 3.19:8 //
+
+### 3.20
+
+\<sulfur:: special role in alchemy>  
 rasarājarāgadāyī bījānāṃ pākajāraṇasamarthaḥ /  
-sūtakapakṣacchedī rasabandhe gandhako 'bhihitaḥ // GRht_3.20 //
+sūtakapakṣacchedī rasabandhe gandhako 'bhihitaḥ // 3.20 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-gandhakaṃ viśeṣayannāha rasarājetyādi // GRhtCM_3.20:1 //
-rasabandhane pāradabandhane gandhako 'bhitaḥ lelinakaḥ sarvotkṛṣṭaḥ // GRhtCM_3.20:2 //
-kuto yataḥ sūtakapakṣacchedī gandhakaḥ sūtasya pāradasya pakṣau chinatti // GRhtCM_3.20:3 //
-punaḥ kuto rasarājarāgadāyī rasarājaḥ pāradaḥ tasya rāgaṃ rañjanaṃ dadātīti // GRhtCM_3.20:4 //
-punaḥ kuto bījānāṃ pākajāraṇasamarthaḥ pākaśca jāraṇaṃ ca pākajāraṇe // GRhtCM_3.20:5 //
+gandhakaṃ viśeṣayannāha rasarājetyādi // 3.20:1 //
 
-START GRht 3.21-25
+rasabandhane pāradabandhane gandhako 'bhitaḥ lelinakaḥ sarvotkṛṣṭaḥ // 3.20:2 //
 
-<mercury:: māraṇa, pakṣacheda>  
+kuto yataḥ sūtakapakṣacchedī gandhakaḥ sūtasya pāradasya pakṣau chinatti // 3.20:3 //
+
+punaḥ kuto rasarājarāgadāyī rasarājaḥ pāradaḥ tasya rāgaṃ rañjanaṃ dadātīti // 3.20:4 //
+
+punaḥ kuto bījānāṃ pākajāraṇasamarthaḥ pākaśca jāraṇaṃ ca pākajāraṇe // 3.20:5 //
+
+### 3.21-25
+
+\<mercury:: māraṇa, pakṣacheda>  
 dattvā khalve truṭiśo gandhakam ādau rasaṃ ca truṭiśo'pi /  
-tāvacca mardanīyaṃ yāvatsā piṣṭikā bhavati // GRht_3.21 //
+tāvacca mardanīyaṃ yāvatsā piṣṭikā bhavati // 3.21 //
 
 tadanu ca drutabalivasayā samabhāganiyojitaṃ tathā gaganam /  
-truṭiśo rasaṃ ca dattvā kurvīta yathepsitāṃ piṣṭim // GRht_3.22 //
+truṭiśo rasaṃ ca dattvā kurvīta yathepsitāṃ piṣṭim // 3.22 //
 
 sāpi ca dīptairupalairnipātyate 'dho 'tha dīpikāyantre /  
-tadanu ca nirmuktamalo nikṛntapakṣo 'bhragandhābhyām // GRht_3.23 //
+tadanu ca nirmuktamalo nikṛntapakṣo 'bhragandhābhyām // 3.23 //
 
 bhasmākāraś ca raso hemnā saha yujyate sa ca dvaṃdve /  
-gandhakābhrakābhyāṃ rasapakṣāpakartanaṃ yathā syāttathāha dattvetyādi // GRhtCM_3.21-23:1 //
+gandhakābhrakābhyāṃ rasapakṣāpakartanaṃ yathā syāttathāha dattvetyādi // 3.21-23:1 //
 
-ādau prathamaṃ khalve lohārkāśmamaye gandhakaṃ truṭiśo dattvā alpamātraṃ vāraṃ vāraṃ gandharasau dattvā tāvanmardanīyaṃ yāvat sā piṣṭikā ekaśarīratā bhavati kajjaliketi vyaktārthaḥ // GRhtCM_3.21-23:2 //
-tadanu tatpaścāt rasagandhakapiṣṭīkaraṇānantaraṃ tatra rasagandhakapiṣṭyā gaganam abhrakaṃ samabhāganiyojitaṃ gandharasābhyāṃ tulyāṃśaṃ militaṃ kāryam ityarthaḥ // GRhtCM_3.21-23:3 //
-kayā kṛtvā drutabalivasayā drutā dravībhūtā yā balivasā bhekamatsyakarkaṭaśiśumārāṇāṃ tailarūpā śarīrajātā tayā // GRhtCM_3.21-23:4 //
-samabhāgābhrakaniyojanānantaraṃ balivasayā mardanaṃ kāryamiti tātparyārthaḥ // GRhtCM_3.21-23:5 //
+ādau prathamaṃ khalve lohārkāśmamaye gandhakaṃ truṭiśo dattvā alpamātraṃ vāraṃ vāraṃ gandharasau dattvā tāvanmardanīyaṃ yāvat sā piṣṭikā ekaśarīratā bhavati kajjaliketi vyaktārthaḥ // 3.21-23:2 //
+
+tadanu tatpaścāt rasagandhakapiṣṭīkaraṇānantaraṃ tatra rasagandhakapiṣṭyā gaganam abhrakaṃ samabhāganiyojitaṃ gandharasābhyāṃ tulyāṃśaṃ militaṃ kāryam ityarthaḥ // 3.21-23:3 //
+
+kayā kṛtvā drutabalivasayā drutā dravībhūtā yā balivasā bhekamatsyakarkaṭaśiśumārāṇāṃ tailarūpā śarīrajātā tayā // 3.21-23:4 //
+
+samabhāgābhrakaniyojanānantaraṃ balivasayā mardanaṃ kāryamiti tātparyārthaḥ // 3.21-23:5 //
+
 balivasā yathā /  
 bhekamatsyabhavā yā tu karkaṭasya vasāthavā /  
-bhāvyam ebhiḥ kramādgandhaṃ śiśumāravasāpi vā // GRhtCM_3.21-23:6 //
+bhāvyam ebhiḥ kramādgandhaṃ śiśumāravasāpi vā // 3.21-23:6 //
 
 etāsvekā balivasā samyak sūtasya bandhinī /  
-rañjanaṃ caiva kurute maṇimūṣavidhikramāt // GRhtCM_3.21-23:7 //
+rañjanaṃ caiva kurute maṇimūṣavidhikramāt // 3.21-23:7 //
 
 eṣā balivasā nāma kṣaṇādbadhnāti sūtakam /  
-iti // GRhtCM_3.21-23:8 //
+iti // 3.21-23:8 //
 
-rasagandhābhrapiṣṭiṃ kurvītetyarthaḥ // GRhtCM_3.21-23:9 //
-sā pūrvoktā rasagandhābhrapiṣṭir athetyanantaraṃ dīpikāyantre 'dhaḥpātane raso nirmuktamalas tyaktadoṣo bhavati // GRhtCM_3.21-23:10 //
-tasminnirmuktamale sati nikṛntapakṣaḥ chinnapakṣo bhavati // GRhtCM_3.21-23:11 //
-kābhyām abhragandhābhyām abhraṃ ca gandhaśca abhragandhau tābhyāṃ gandhakāntaḥ saṃyogāt sukhaṃ rasābhrapiṣṭirbhavet yato gandhako dvaṃdvamelanasamarthaḥ kiṃ punarbalivasayeti tṛtīyaślokārthaḥ // GRhtCM_3.21-23:12 //
-kulakam iti // GRhtCM_3.21-23:13 //
-pūrvasaṃskṛtarasasyākāraṃ kāryāntarasampattiṃ cāha bhasmetyādi // GRhtCM_3.21-23:14 //
-ca punaḥ // GRhtCM_3.21-23:15 //
-tato'dhaḥpātanād raso bhasmākāro bhasmasadṛśo bhavet // GRhtCM_3.21-23:16 //
-sa ca bhasmākāro rasaḥ hemnā svarṇena sārdham ubhayamelane yujyate karmavidā iti śeṣaḥ // GRhtCM_3.21-23:17 //
-athavā samuccaye avyayo rekārthasambandhāt pakṣāntare ca // GRhtCM_3.21-23:18 //
+rasagandhābhrapiṣṭiṃ kurvītetyarthaḥ // 3.21-23:9 //
 
-START GRht 3.24-25
+sā pūrvoktā rasagandhābhrapiṣṭir athetyanantaraṃ dīpikāyantre 'dhaḥpātane raso nirmuktamalas tyaktadoṣo bhavati // 3.21-23:10 //
 
-<mercury:: māraṇa, compound with gold>
+tasminnirmuktamale sati nikṛntapakṣaḥ chinnapakṣo bhavati // 3.21-23:11 //
 
-athavā gandhakapiṣṭiṃ paktvā drutagandhakasya madhye tu // GRht_3.24 //
+kābhyām abhragandhābhyām abhraṃ ca gandhaśca abhragandhau tābhyāṃ gandhakāntaḥ saṃyogāt sukhaṃ rasābhrapiṣṭirbhavet yato gandhako dvaṃdvamelanasamarthaḥ kiṃ punarbalivasayeti tṛtīyaślokārthaḥ // 3.21-23:12 //
+
+kulakam iti // 3.21-23:13 //
+
+pūrvasaṃskṛtarasasyākāraṃ kāryāntarasampattiṃ cāha bhasmetyādi // 3.21-23:14 //
+
+ca punaḥ // 3.21-23:15 //
+
+tato'dhaḥpātanād raso bhasmākāro bhasmasadṛśo bhavet // 3.21-23:16 //
+
+sa ca bhasmākāro rasaḥ hemnā svarṇena sārdham ubhayamelane yujyate karmavidā iti śeṣaḥ // 3.21-23:17 //
+
+athavā samuccaye avyayo rekārthasambandhāt pakṣāntare ca // 3.21-23:18 //
+
+### 3.24-25
+
+\<mercury:: māraṇa, compound with gold> athavā gandhakapiṣṭiṃ paktvā drutagandhakasya madhye tu // 3.24 //
 
 sā cāpi hemapiṣṭirvipacyate gandhake bhūyaḥ /  
-itthaṃ hemnā sūto milati dvaṃdve tathā kṣaṇānmriyate // GRht_3.25 //
+itthaṃ hemnā sūto milati dvaṃdve tathā kṣaṇānmriyate // 3.25 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-athavā hemnā saha pūrvarasavidhānena gandhapiṣṭiṃ kuryāt athavā drutagandhakasya dravībhūtagandhakasya madhye paktvā vahniyogena supakvaṃ kṛtvā rasaṃ piṣṭivat rasahemagandhapiṣṭiṃ kuryādityarthaḥ // GRhtCM_3.24-25:1 //
-pūrvoddiṣṭasya dvaṃdvamelanasya vidhānamāha setyādi // GRhtCM_3.24-25:2 //
-ca punaḥ // GRhtCM_3.24-25:3 //
-sā pūrvoktā hemapiṣṭiḥ rasahemagandhakṛtaretasoḥ sambandhaḥ sadātanaḥ // GRhtCM_3.24-25:4 //
-hemnā militā yā piṣṭimelanaviśet sā hemapiṣṭī bhūyaḥ punaḥ gandhake vipacyate yuktyā pākaḥ kāryaḥ pūrvavad gandhake // GRhtCM_3.24-25:5 //
-ittham uktavidhānena hemnā saha sūtaḥ pārado milati granthimeti kva sati dvaṃdve sati ubhayasaṃyoge sati // GRhtCM_3.24-25:6 //
-tathoktavidhānena dvaṃdve milati sati tatkālād alpakālato mriyate pañcatvamupayāti // GRhtCM_3.24-25:7 //
-alpakriyāntarakaraṇānmṛto bhavatīti bhāvaḥ // GRhtCM_3.24-25:8 //
-iti pakṣacchedavidhiḥ // GRhtCM_3.24-25:9 //
+athavā hemnā saha pūrvarasavidhānena gandhapiṣṭiṃ kuryāt athavā drutagandhakasya dravībhūtagandhakasya madhye paktvā vahniyogena supakvaṃ kṛtvā rasaṃ piṣṭivat rasahemagandhapiṣṭiṃ kuryādityarthaḥ // 3.24-25:1 //
 
-START GRht 3.26
+pūrvoddiṣṭasya dvaṃdvamelanasya vidhānamāha setyādi // 3.24-25:2 //
+
+ca punaḥ // 3.24-25:3 //
+
+sā pūrvoktā hemapiṣṭiḥ rasahemagandhakṛtaretasoḥ sambandhaḥ sadātanaḥ // 3.24-25:4 //
+
+hemnā militā yā piṣṭimelanaviśet sā hemapiṣṭī bhūyaḥ punaḥ gandhake vipacyate yuktyā pākaḥ kāryaḥ pūrvavad gandhake // 3.24-25:5 //
+
+ittham uktavidhānena hemnā saha sūtaḥ pārado milati granthimeti kva sati dvaṃdve sati ubhayasaṃyoge sati // 3.24-25:6 //
+
+tathoktavidhānena dvaṃdve milati sati tatkālād alpakālato mriyate pañcatvamupayāti // 3.24-25:7 //
+
+alpakriyāntarakaraṇānmṛto bhavatīti bhāvaḥ // 3.24-25:8 //
+
+iti pakṣacchedavidhiḥ // 3.24-25:9 //
+
+### 3.26
 
 itare pakṣacchedaṃ dvaṃdve rasamāraṇaṃ na vāñchanti /  
-bījānāmapi pākaṃ hṛṣyanti ca tadanu tapyanti // GRht_3.26 //
+bījānāmapi pākaṃ hṛṣyanti ca tadanu tapyanti // 3.26 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-etāvatā rasapakṣakartanena nālaṃ bhavitavyamityāha itare ityādi // GRhtCM_3.26:1 //
-ye puruṣā iti uktavidhānena pakṣacchedaṃ rasapakṣāpakartanaṃ vāñchanti punaḥ dvaṃdve rasamāraṇaṃ dvaṃdvena pūrvoktena rasahemagandhakena kṛtvā yadrasamāraṇaṃ tanna vāñchanti punarbījānāmapi raktābhrahemarasakādīnāmapi pākaṃ vahniyogena supakvakaraṇaṃ na vāñchanti te puruṣāḥ pūrvaṃ pakṣacchedaṃ jñātvā hṛṣyanti harṣayuktā bhavanti pakṣacchedaṃ vinānyakāryasiddhiṃ jñātvetyarthas tadanu ca kāryāsiddhau tapyanti paritāpayuktā bhavanti // GRhtCM_3.26:2 //
+etāvatā rasapakṣakartanena nālaṃ bhavitavyamityāha itare ityādi // 3.26:1 //
 
-START GRht 3.27
+ye puruṣā iti uktavidhānena pakṣacchedaṃ rasapakṣāpakartanaṃ vāñchanti punaḥ dvaṃdve rasamāraṇaṃ dvaṃdvena pūrvoktena rasahemagandhakena kṛtvā yadrasamāraṇaṃ tanna vāñchanti punarbījānāmapi raktābhrahemarasakādīnāmapi pākaṃ vahniyogena supakvakaraṇaṃ na vāñchanti te puruṣāḥ pūrvaṃ pakṣacchedaṃ jñātvā hṛṣyanti harṣayuktā bhavanti pakṣacchedaṃ vinānyakāryasiddhiṃ jñātvetyarthas tadanu ca kāryāsiddhau tapyanti paritāpayuktā bhavanti // 3.26:2 //
+
+### 3.27
 
 itthamanekadoṣairbahuśramairgaganacāraṇaṃ matvā /  
-nirdiśyate prakāraḥ karmaṇi śāstre'pi saṃvādī // GRht_3.27 //
+nirdiśyate prakāraḥ karmaṇi śāstre'pi saṃvādī // 3.27 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-gaganacāraṇaṃ nirdiśyānyasaṃskāraṃ stuvannāha itthamityādi // GRhtCM_3.27:1 //
-mayā granthakartrā asmin śāstre karmaṇyati saṃvādī prakāraḥ agrimaprakaraṇe sattvaniṣkāsanarūpaḥ nirdiśyate nirdeśaḥ kriyate // GRhtCM_3.27:2 //
-saṃvedyate saṃskriyate saṃskāravidbhiriti saṃvādī // GRhtCM_3.27:3 //
-kiṃ kṛtvā itthamuktaprakāreṇa anekairdoṣaiḥ anekakaṣṭaiḥ bahuśramairbahvāyāsairgaganacāraṇaṃ matvā abhrakacāraṇaṃ jñātvā // GRhtCM_3.27:4 //
-gaganacāraṇānantaramanyotkṛṣṭaprakāro nirdiśyate iti bhāvaḥ // GRhtCM_3.27:5 //
+gaganacāraṇaṃ nirdiśyānyasaṃskāraṃ stuvannāha itthamityādi // 3.27:1 //
 
-START GRht 3.28
+mayā granthakartrā asmin śāstre karmaṇyati saṃvādī prakāraḥ agrimaprakaraṇe sattvaniṣkāsanarūpaḥ nirdiśyate nirdeśaḥ kriyate // 3.27:2 //
+
+saṃvedyate saṃskriyate saṃskāravidbhiriti saṃvādī // 3.27:3 //
+
+kiṃ kṛtvā itthamuktaprakāreṇa anekairdoṣaiḥ anekakaṣṭaiḥ bahuśramairbahvāyāsairgaganacāraṇaṃ matvā abhrakacāraṇaṃ jñātvā // 3.27:4 //
+
+gaganacāraṇānantaramanyotkṛṣṭaprakāro nirdiśyate iti bhāvaḥ // 3.27:5 //
+
+### 3.28
 
 agrāhyo nirlepaḥ sūkṣmagatirvyāpako'kṣayo jīvaḥ /  
-yāvadviśati na yonau tāvadbandhaṃ kuto bhajate // GRht_3.28 //
+yāvadviśati na yonau tāvadbandhaṃ kuto bhajate // 3.28 //
 
 iti paramahaṃsaparivrājakācāryaśrīmadgovindabhagavatpādaviracite rasahṛdayākhye tantre nirmukhavāsanāmukhāntarbhūtasamukhapattrābhrakacaraṇātmakas tṛtīyo 'vabodhaḥ //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-prakārāntaraṃ darśayannāha agrāhya ityādi // GRhtCM_3.28:1 //
-evaṃvidho harajo yāvadyonau abhrake na viśati na milati yāvadbandhaṃ bandhanaṃ kuto bhajate prāpnoti na kuto'pi yonāv apraviśati sati na bandhanamāpnotītyarthaḥ // GRhtCM_3.28:2 //
+prakārāntaraṃ darśayannāha agrāhya ityādi // 3.28:1 //
+
+evaṃvidho harajo yāvadyonau abhrake na viśati na milati yāvadbandhaṃ bandhanaṃ kuto bhajate prāpnoti na kuto'pi yonāv apraviśati sati na bandhanamāpnotītyarthaḥ // 3.28:2 //
+
 kiṃviśiṣṭo harajaḥ agrāhyaḥ haraḥ kathamapi na gṛhyate 'navayavatvāt harajastadguṇa eva kāraṇānurūpaṃ kāryamiti nyāyāt /  
-punaḥ kiṃviśiṣṭo nirlepaḥ vaikārikair doṣaguṇairna lipyata iti doṣaguṇanivṛtteḥ // GRhtCM_3.28:3 //
+punaḥ kiṃviśiṣṭo nirlepaḥ vaikārikair doṣaguṇairna lipyata iti doṣaguṇanivṛtteḥ // 3.28:3 //
 
-punaḥ sūkṣmagatiḥ sūkṣmā gatir gamanaṃ pravartanaṃ vā yasya saḥ dhūmarūpāvalokanatvāt // GRhtCM_3.28:4 //
-punarvyāpakaḥ dehalohādervyāpakatvāt // GRhtCM_3.28:5 //
-punarakṣayaḥ na kṣayo yasyetyakṣayaḥ sarvadā bhāvarūpatvāt // GRhtCM_3.28:6 //
-punarjīvaḥ ajīve prakāśatvābhāvaḥ svatvaṃ vihāya malinopādhikatvānnirupādhāv upādhisampattiriti tātparyārthaḥ // GRhtCM_3.28:7 //
-tadāśrayā tadviṣayā anādyavidyeti vedāntavacanāt // GRhtCM_3.28:8 //
-iti śrīmatkuralavaṃśapayodhisudhāramiśramaheśātmajacaturbhujaviracitāyāṃ mugdhāvabodhinyāṃ rasahṛdayaṭīkāyāṃ nirmukhavāsanāmukhāntarbhūtasamukhapattrādhrakacāraṇātmakas tṛtīyo 'vabodhaḥ // GRhtCM_3.28:9 //
+punaḥ sūkṣmagatiḥ sūkṣmā gatir gamanaṃ pravartanaṃ vā yasya saḥ dhūmarūpāvalokanatvāt // 3.28:4 //
 
-START GRht 4.1
+punarvyāpakaḥ dehalohādervyāpakatvāt // 3.28:5 //
+
+punarakṣayaḥ na kṣayo yasyetyakṣayaḥ sarvadā bhāvarūpatvāt // 3.28:6 //
+
+punarjīvaḥ ajīve prakāśatvābhāvaḥ svatvaṃ vihāya malinopādhikatvānnirupādhāv upādhisampattiriti tātparyārthaḥ // 3.28:7 //
+
+tadāśrayā tadviṣayā anādyavidyeti vedāntavacanāt // 3.28:8 //
+
+iti śrīmatkuralavaṃśapayodhisudhāramiśramaheśātmajacaturbhujaviracitāyāṃ mugdhāvabodhinyāṃ rasahṛdayaṭīkāyāṃ nirmukhavāsanāmukhāntarbhūtasamukhapattrādhrakacāraṇātmakas tṛtīyo 'vabodhaḥ // 3.28:9 //
+
+### 4.1
 
 kṛṣṇo raktaḥ pīto yo 'bhraḥ syāt sthūlatārakārahitaḥ /  
-vajrī sa pītakarmaṇi pātitasattvo ghano yojyaḥ // GRht_4.1 //
+vajrī sa pītakarmaṇi pātitasattvo ghano yojyaḥ // 4.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhunābhrasattvacāraṇaṃ tatra pītakarmaṇi gaganavarṇabhedānāha kṛṣṇa ityādi // GRhtCM_4.1:1 //
-kṛṣṇo ghano rakto ghanaḥ pīto ghanaśceti trividhaḥ pātitasattvaḥ pātitaṃ sattvaṃ yasyeti samāsaḥ // GRhtCM_4.1:2 //
-evaṃvidho vajrī pītakarmaṇi suvarṇakārye yojyaḥ // GRhtCM_4.1:3 //
-vajriṇo lakṣaṇaṃ dhmāto'pi haṭhāgnau saṃyojito 'pi yaḥ sthūlatārakārahito bhavati sthūlāśca tāstārakāśca tābhī rahitaḥ dalasamuccayarūpāḥ sthūlatārakāḥ // GRhtCM_4.1:4 //
-anukto'pi śvetavarṇo ghanaḥ śvetakarmaṇi yojyaḥ granthāntarasāmyād ayam abhiprāyaḥ // GRhtCM_4.1:5 //
-yathā granthāntare raktaṃ pītaṃ kṛṣṇaṃ śastaṃ hemakriyāsu gaganaṃ hi // GRhtCM_4.1:6 //
-tārakriyāsu śuklaṃ rasāyane sarvameva tu śreṣṭham iti // GRhtCM_4.1:7 //
-abhre 'pi vṛttikṛdviśeṣamāha kadācid girijā devī haraṃ dṛṣṭvā manoharam // GRhtCM_4.1:8 //
-amocayat tadā vīryaṃ tajjātaṃ śvetamabhrakam // GRhtCM_4.1:9 //
+adhunābhrasattvacāraṇaṃ tatra pītakarmaṇi gaganavarṇabhedānāha kṛṣṇa ityādi // 4.1:1 //
+
+kṛṣṇo ghano rakto ghanaḥ pīto ghanaśceti trividhaḥ pātitasattvaḥ pātitaṃ sattvaṃ yasyeti samāsaḥ // 4.1:2 //
+
+evaṃvidho vajrī pītakarmaṇi suvarṇakārye yojyaḥ // 4.1:3 //
+
+vajriṇo lakṣaṇaṃ dhmāto'pi haṭhāgnau saṃyojito 'pi yaḥ sthūlatārakārahito bhavati sthūlāśca tāstārakāśca tābhī rahitaḥ dalasamuccayarūpāḥ sthūlatārakāḥ // 4.1:4 //
+
+anukto'pi śvetavarṇo ghanaḥ śvetakarmaṇi yojyaḥ granthāntarasāmyād ayam abhiprāyaḥ // 4.1:5 //
+
+yathā granthāntare raktaṃ pītaṃ kṛṣṇaṃ śastaṃ hemakriyāsu gaganaṃ hi // 4.1:6 //
+
+tārakriyāsu śuklaṃ rasāyane sarvameva tu śreṣṭham iti // 4.1:7 //
+
+abhre 'pi vṛttikṛdviśeṣamāha kadācid girijā devī haraṃ dṛṣṭvā manoharam // 4.1:8 //
+
+amocayat tadā vīryaṃ tajjātaṃ śvetamabhrakam // 4.1:9 //
+
 śvetaṃ raktaṃ tathā pītaṃ kṛṣṇaṃ tadbhūmisaṃgamāt /  
-pinākaṃ darduraṃ nāgaṃ vajrābhraṃ ca caturvidham // GRhtCM_4.1:10 //
+pinākaṃ darduraṃ nāgaṃ vajrābhraṃ ca caturvidham // 4.1:10 //
 
 dhmātaṃ vahnau dalacayaṃ pinākaṃ visṛjatyalam /  
-phūtkāraṃ bhujagaḥ kuryād darduraṃ bhekaśabdavat // GRhtCM_4.1:11 //
+phūtkāraṃ bhujagaḥ kuryād darduraṃ bhekaśabdavat // 4.1:11 //
 
 caturthaṃ khecaraṃ vajraṃ naivāgnau vikṛtiṃ bhajet /  
-tasmād vajrābhrakaṃ śreṣṭhaṃ vyādhivārdhakyamṛtyujit iti // GRhtCM_4.1:12 //
+tasmād vajrābhrakaṃ śreṣṭhaṃ vyādhivārdhakyamṛtyujit iti // 4.1:12 //
 
-START GRht 4.2
+### 4.2
 
 niścandrikaṃ hi gaganaṃ vāsitamapi vāsanābhir iha śatadhā /  
-tadapi na carati rasendraḥ sattvaṃ kathamatra yatnataḥ prabhavet // GRht_4.2 //
+tadapi na carati rasendraḥ sattvaṃ kathamatra yatnataḥ prabhavet // 4.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-cāraṇāyām abhrapattre vaiṣamyaṃ sattve ca sugamatvaṃ sūcayannāha niścandrikam ityādi // GRhtCM_4.2:1 //
-ihāsmin cāraṇāsaṃskāre niścandrikaṃ gaganaṃ tārakārahitam abhraṃ vāsanābhiḥ pūrvoktābhir vāsanauṣadhibhiḥ śatadhā śataprakāraṃ vāsitaṃ mathitam api rasendraḥ pāradas tadapi bahuśramaiḥ saṃskṛtamapyabhraṃ na carati grāsīkaroti // GRhtCM_4.2:2 //
-atra cāraṇe sattvaṃ yatnataḥ prayatnāt kathaṃ prabhavet kathamapi samarthībhavet sattvaṃ yatnataḥ samarthībhavedityarthaḥ // GRhtCM_4.2:3 //
+cāraṇāyām abhrapattre vaiṣamyaṃ sattve ca sugamatvaṃ sūcayannāha niścandrikam ityādi // 4.2:1 //
 
-START GRht 4.3
+ihāsmin cāraṇāsaṃskāre niścandrikaṃ gaganaṃ tārakārahitam abhraṃ vāsanābhiḥ pūrvoktābhir vāsanauṣadhibhiḥ śatadhā śataprakāraṃ vāsitaṃ mathitam api rasendraḥ pāradas tadapi bahuśramaiḥ saṃskṛtamapyabhraṃ na carati grāsīkaroti // 4.2:2 //
+
+atra cāraṇe sattvaṃ yatnataḥ prayatnāt kathaṃ prabhavet kathamapi samarthībhavet sattvaṃ yatnataḥ samarthībhavedityarthaḥ // 4.2:3 //
+
+### 4.3
 
 muktvaikamabhrasattvaṃ nānyaḥ pakṣāpakartanasamarthaḥ /  
-tena niruddhaprasaro niyamyate badhyate ca sukham // GRht_4.3 //
+tena niruddhaprasaro niyamyate badhyate ca sukham // 4.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sugamatvādguṇādhikatvācca sattvaṃ praśaṃsati muktvetyādi // GRhtCM_4.3:1 //
-abhrasattvamekaṃ muktvā tyaktvā anyo 'paro rasapakṣāpakartanasamartho na pāradapakṣacchettā na tena sattvena sukhaṃ yathā syāttathā rasaḥ pārado niyamyate pāradasya niyamanaṃ bhavedityarthaḥ badhyate ca bandhanaṃ prāpyate raso baddho bhavatītyarthaḥ // GRhtCM_4.3:2 //
-kimbhūtaḥ san niyamanaṃ bandhanaṃ ca pnoti niruddhaprasaraḥ san niruddha ārundhittaḥ prasaraḥ prasaraṇaṃ prakṛṣṭena gamanaṃ yasya tādṛśaḥ san // GRhtCM_4.3:3 //
+sugamatvādguṇādhikatvācca sattvaṃ praśaṃsati muktvetyādi // 4.3:1 //
 
-START GRht 4.4
+abhrasattvamekaṃ muktvā tyaktvā anyo 'paro rasapakṣāpakartanasamartho na pāradapakṣacchettā na tena sattvena sukhaṃ yathā syāttathā rasaḥ pārado niyamyate pāradasya niyamanaṃ bhavedityarthaḥ badhyate ca bandhanaṃ prāpyate raso baddho bhavatītyarthaḥ // 4.3:2 //
 
-<pakṣaccheda>  
+kimbhūtaḥ san niyamanaṃ bandhanaṃ ca pnoti niruddhaprasaraḥ san niruddha ārundhittaḥ prasaraḥ prasaraṇaṃ prakṛṣṭena gamanaṃ yasya tādṛśaḥ san // 4.3:3 //
+
+### 4.4
+
+\<pakṣaccheda>  
 pakṣacchedamakṛtvā rasabandhaṃ kartum īhate yastu /  
-bījaireva hi sa jaḍo vāñchatyajitendriyo mokṣam // GRht_4.4 //
+bījaireva hi sa jaḍo vāñchatyajitendriyo mokṣam // 4.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasabandhane 'dhikāritvaṃ darśayannāha pakṣacchedam ityādi // GRhtCM_4.4:1 //
-yo vādī abhrasattvagrasanena vinā pakṣacchedam kṛtvā pakṣāpakartanamavidhāya rasabandhaṃ kartuṃ pāradabandhanaṃ vidhātum īhate ceṣṭate sa vādī na kiṃtu jaḍa evam apaṇḍita iti bhāvaḥ // GRhtCM_4.4:2 //
-kaḥ kṛtvā rasabandhanaṃ kartumīhate bījaiḥ raktābhrahemarasakair ityādibhiḥ // GRhtCM_4.4:3 //
-evāvyayam anyadravyavyavacchedī // GRhtCM_4.4:4 //
-pakṣacchedanaṃ kṛtvā bandhanaṃ kāryamayaṃ vidhiḥ anyathā tv avidhiḥ // GRhtCM_4.4:5 //
-avidher dṛṣṭāntamāha yathā ajitendriyo lampaṭaḥ pumān mokṣaṃ vāñchati // GRhtCM_4.4:6 //
-ajitendriyajaḍayoḥ sāmyamiti // GRhtCM_4.4:7 //
+rasabandhane 'dhikāritvaṃ darśayannāha pakṣacchedam ityādi // 4.4:1 //
 
-START GRht 4.5
+yo vādī abhrasattvagrasanena vinā pakṣacchedam kṛtvā pakṣāpakartanamavidhāya rasabandhaṃ kartuṃ pāradabandhanaṃ vidhātum īhate ceṣṭate sa vādī na kiṃtu jaḍa evam apaṇḍita iti bhāvaḥ // 4.4:2 //
+
+kaḥ kṛtvā rasabandhanaṃ kartumīhate bījaiḥ raktābhrahemarasakair ityādibhiḥ // 4.4:3 //
+
+evāvyayam anyadravyavyavacchedī // 4.4:4 //
+
+pakṣacchedanaṃ kṛtvā bandhanaṃ kāryamayaṃ vidhiḥ anyathā tv avidhiḥ // 4.4:5 //
+
+avidher dṛṣṭāntamāha yathā ajitendriyo lampaṭaḥ pumān mokṣaṃ vāñchati // 4.4:6 //
+
+ajitendriyajaḍayoḥ sāmyamiti // 4.4:7 //
+
+### 4.5
 
 nādhaḥ patati na cordhvaṃ tiṣṭhati yantre bhaved anudgārī /  
-abhrakajīrṇaḥ sūtaḥ pakṣacchinnaḥ sa vijñeyaḥ // GRht_4.5 //
+abhrakajīrṇaḥ sūtaḥ pakṣacchinnaḥ sa vijñeyaḥ // 4.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pakṣacchinnapāradasya lakṣaṇamāha netyādi // GRhtCM_4.5:1 //
-evaṃvidhaḥ pāradaḥ sūto yaḥ sa pakṣacchinnaḥ pakṣau chinnau cheditau yasyeti samāsaḥ // GRhtCM_4.5:2 //
-sa kaḥ yo nādhaḥ patati adhaḥpātane kṛte ūrdhvato 'dhobhāgo na patati punaradhobhāgata ūrdhvapātane kṛte ūrdhvaṃ na yāti anudgārī acañcalo bhavet yantre svastha eva tiṣṭhatītyarthaḥ // GRhtCM_4.5:3 //
-punaḥ kiṃviśiṣṭaḥ abhrajīrṇaḥ abhrakaṃ jīrṇaṃ niḥśeṣatām āptaṃ yasmin rasa iti samāsaḥ // GRhtCM_4.5:4 //
-grāsamātreṇa pakṣacchedo na jāyate yāvanna cāritamabhrakaṃ jaratīti dhvanyarthaḥ // GRhtCM_4.5:5 //
-sa pakṣacchinnaḥ sūta iti // GRhtCM_4.5:6 //
+pakṣacchinnapāradasya lakṣaṇamāha netyādi // 4.5:1 //
 
-START GRht 4.6
+evaṃvidhaḥ pāradaḥ sūto yaḥ sa pakṣacchinnaḥ pakṣau chinnau cheditau yasyeti samāsaḥ // 4.5:2 //
 
-<abhra:: subtypes>  
+sa kaḥ yo nādhaḥ patati adhaḥpātane kṛte ūrdhvato 'dhobhāgo na patati punaradhobhāgata ūrdhvapātane kṛte ūrdhvaṃ na yāti anudgārī acañcalo bhavet yantre svastha eva tiṣṭhatītyarthaḥ // 4.5:3 //
+
+punaḥ kiṃviśiṣṭaḥ abhrajīrṇaḥ abhrakaṃ jīrṇaṃ niḥśeṣatām āptaṃ yasmin rasa iti samāsaḥ // 4.5:4 //
+
+grāsamātreṇa pakṣacchedo na jāyate yāvanna cāritamabhrakaṃ jaratīti dhvanyarthaḥ // 4.5:5 //
+
+sa pakṣacchinnaḥ sūta iti // 4.5:6 //
+
+### 4.6
+
+\<abhra:: subtypes>  
 śvetādicaturvarṇāḥ kathitāste sthūlatārakārahitāḥ /  
-<abhra:: subtypes:: reaction to heating>  
-vajrī satvaṃ muñcatyapare dhmātāśca kācatāṃ yānti // GRht_4.6 //
+\<abhra:: subtypes:: reaction to heating>  
+vajrī satvaṃ muñcatyapare dhmātāśca kācatāṃ yānti // 4.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vajrābhraṃ vihāya pinākanāgabhekāḥ satvamocane'samarthā iti darśayannāha śvetetyādi // GRhtCM_4.6:1 //
-ye dhmātāḥ sthūlatārakārahitāḥ pattracayena varjitā raktapītakṛṣṇāḥ kathitāḥ pūrvaṃ varṇitāste śvetādicaturvarṇā bhavanti // GRhtCM_4.6:2 //
-trayāṇāṃ raktapītakṛṣṇavarṇābhrāṇāṃ cet śvetavarṇa ādau yujyate tadā caturvarṇā bhavantītyarthaḥ // GRhtCM_4.6:3 //
-teṣāṃ caturvarṇānāṃ madhye yo vajrī vajrasaṃjñako ghanaḥ sa satvaṃ muñcati dhmātaḥ san satvaṃ tyajati nānye // GRhtCM_4.6:4 //
-apare pinākanāgabhekāhvayāḥ dhmātāḥ santaḥ kācatāṃ yānti kācākāratvam āpnuvanti na ca sattvanirgama iti // GRhtCM_4.6:5 //
+vajrābhraṃ vihāya pinākanāgabhekāḥ satvamocane'samarthā iti darśayannāha śvetetyādi // 4.6:1 //
 
-START GRht 4.7
+ye dhmātāḥ sthūlatārakārahitāḥ pattracayena varjitā raktapītakṛṣṇāḥ kathitāḥ pūrvaṃ varṇitāste śvetādicaturvarṇā bhavanti // 4.6:2 //
 
-<abhra:: subtypes:: potency>  
+trayāṇāṃ raktapītakṛṣṇavarṇābhrāṇāṃ cet śvetavarṇa ādau yujyate tadā caturvarṇā bhavantītyarthaḥ // 4.6:3 //
+
+teṣāṃ caturvarṇānāṃ madhye yo vajrī vajrasaṃjñako ghanaḥ sa satvaṃ muñcati dhmātaḥ san satvaṃ tyajati nānye // 4.6:4 //
+
+apare pinākanāgabhekāhvayāḥ dhmātāḥ santaḥ kācatāṃ yānti kācākāratvam āpnuvanti na ca sattvanirgama iti // 4.6:5 //
+
+### 4.7
+
+\<abhra:: subtypes:: potency>  
 sitaraktāsitapītā ye kecidudāhṛtā ghanā loke /  
-alpabalā niḥsattvā vajrī śreṣṭhastu sarveṣām // GRht_4.7 //
+alpabalā niḥsattvā vajrī śreṣṭhastu sarveṣām // 4.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sasattvabalavatvābhyām utkṛṣṭatvād vajrābhraṃ punaḥ praśaṃsati sitetyādi // GRhtCM_4.7:1 //
-loke saṃsāre ye kecit ghanā udāhṛtāḥ kathitāste alpabalāḥ alpaṃ balaṃ yeṣu te tathoktāḥ // GRhtCM_4.7:2 //
-niḥsattvāḥ satvavarjitāḥ dhmāteṣu teṣu satvābhāva ityarthaḥ // GRhtCM_4.7:3 //
-te ke ghanāḥ sitaraktāsitapītāḥ śvetaraktakṛṣṇapītavarṇāḥ nānye varṇāḥ santīti bhāvaḥ // GRhtCM_4.7:4 //
-sarveṣāṃ caturvarṇānāṃ madhye vajrī vajrasaṃjñakaḥ śreṣṭhaḥ pradhānaḥ // GRhtCM_4.7:5 //
+sasattvabalavatvābhyām utkṛṣṭatvād vajrābhraṃ punaḥ praśaṃsati sitetyādi // 4.7:1 //
 
-START GRht 4.8
+loke saṃsāre ye kecit ghanā udāhṛtāḥ kathitāste alpabalāḥ alpaṃ balaṃ yeṣu te tathoktāḥ // 4.7:2 //
 
-<abhra:: inedible variants>  
+niḥsattvāḥ satvavarjitāḥ dhmāteṣu teṣu satvābhāva ityarthaḥ // 4.7:3 //
+
+te ke ghanāḥ sitaraktāsitapītāḥ śvetaraktakṛṣṇapītavarṇāḥ nānye varṇāḥ santīti bhāvaḥ // 4.7:4 //
+
+sarveṣāṃ caturvarṇānāṃ madhye vajrī vajrasaṃjñakaḥ śreṣṭhaḥ pradhānaḥ // 4.7:5 //
+
+### 4.8
+
+\<abhra:: inedible variants>  
 sūte'pi rasāyanināṃ yojyaṃ parikīrtitaṃ paraṃ satvam /  
-trividhaṃ gaganamabhakṣyaṃ kācaṃ kiṭṭaṃ ca pattrarajaḥ // GRht_4.8 //
+trividhaṃ gaganamabhakṣyaṃ kācaṃ kiṭṭaṃ ca pattrarajaḥ // 4.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-deyamabhramāha sūte'pītyādi // GRhtCM_4.8:1 //
+deyamabhramāha sūte'pītyādi // 4.8:1 //
+
 rasāyanināṃ rasāyanaṃ jarāvyādhividhvaṃsibheṣajaṃ vidyate yeṣāṃ yeṣu vā te rasāyaninaḥ teṣāṃ paraṃ pradhānaṃ satvamabhrasatvaṃ parikīrtitaṃ saṃkathitaṃ yathā granthāntare /  
 satvasevī vayaḥstambhaṃ kṛtaśuddhirlabhetsudhīḥ /  
-iti // GRhtCM_4.8:2 //
+iti // 4.8:2 //
 
-abhrasatvaṃ sūte'pi pārade'pi paramamutkṛṣṭaṃ pakṣacchedanasamarthaṃ baladaṃ ca // GRhtCM_4.8:3 //
-punastrividhaṃ gaganam abhakṣyam abhojyaṃ rasāyanināṃ sūte'pi // GRhtCM_4.8:4 //
-kiṃ tattrividham ekaṃ kācaṃ vahnau dhamanātkācākāratāṃ nītaṃ dvitīyaṃ kiṭṭaṃ yaddhamanātkiṭṭasvarūpaṃ prāptaṃ tṛtīyaṃ pattrarajaḥ patrāṇāṃ samāhitaṃ yadrajas tadevaṃ trividham abhakṣyaṃ sadoṣatvāt // GRhtCM_4.8:5 //
+abhrasatvaṃ sūte'pi pārade'pi paramamutkṛṣṭaṃ pakṣacchedanasamarthaṃ baladaṃ ca // 4.8:3 //
 
-START GRht 4.9
+punastrividhaṃ gaganam abhakṣyam abhojyaṃ rasāyanināṃ sūte'pi // 4.8:4 //
 
-<abhra:: sattva>  
+kiṃ tattrividham ekaṃ kācaṃ vahnau dhamanātkācākāratāṃ nītaṃ dvitīyaṃ kiṭṭaṃ yaddhamanātkiṭṭasvarūpaṃ prāptaṃ tṛtīyaṃ pattrarajaḥ patrāṇāṃ samāhitaṃ yadrajas tadevaṃ trividham abhakṣyaṃ sadoṣatvāt // 4.8:5 //
+
+### 4.9
+
+\<abhra:: sattva>  
 muñcati satvaṃ dhmātas tṛṇasāravikārakair ghanaḥ svinnaḥ /  
-parihṛtya kācakiṭṭaṃ grāhyaṃ sāraṃ prayatnena // GRht_4.9 //
+parihṛtya kācakiṭṭaṃ grāhyaṃ sāraṃ prayatnena // 4.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-satvapātanavidhānaṃ darśayannāha muñcatītyādi // GRhtCM_4.9:1 //
-ghanas tṛṇasāravikārakaiḥ svinnaḥ tṛṇameva sāro yeṣāṃ te tṛṇasārāḥ teṣāṃ ye vikārakā viśeṣās tair auṣadhaiḥ sūryāvartakādibhiḥ kṛtvā svinnau vahnau dhmāto ghanaḥ satvaṃ muñcati sattvapātaṃ vidadhāti // GRhtCM_4.9:2 //
-punaḥ kācaṃ kiṭṭaṃ ca parihṛtya sattvaṃ patitakācakiṭṭayuktaṃ yadā bhavati tadā prayatnena grāhyam ityarthaḥ // GRhtCM_4.9:3 //
+satvapātanavidhānaṃ darśayannāha muñcatītyādi // 4.9:1 //
 
-START GRht 4.10
+ghanas tṛṇasāravikārakaiḥ svinnaḥ tṛṇameva sāro yeṣāṃ te tṛṇasārāḥ teṣāṃ ye vikārakā viśeṣās tair auṣadhaiḥ sūryāvartakādibhiḥ kṛtvā svinnau vahnau dhmāto ghanaḥ satvaṃ muñcati sattvapātaṃ vidadhāti // 4.9:2 //
 
-<abhra:: sattva:: pātana>  
+punaḥ kācaṃ kiṭṭaṃ ca parihṛtya sattvaṃ patitakācakiṭṭayuktaṃ yadā bhavati tadā prayatnena grāhyam ityarthaḥ // 4.9:3 //
+
+### 4.10
+
+\<abhra:: sattva:: pātana>  
 svedya baddhvā piṇḍaṃ māhiṣadadhidugdhamūtraśakṛdājyaiḥ /  
-atha paṃcagavyayuktaḥ satvaṃ pātayati lohanibham // GRht_4.10 //
+atha paṃcagavyayuktaḥ satvaṃ pātayati lohanibham // 4.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 adhunā viśeṣaprakārāntaram āha svedya ityādi /  
-svedyo ghanaḥ pūrvoktaistṛṇasāravikāraiḥ sveditamabhraṃ svedavidhiruktaḥ punarghanasya piṇḍaṃ baddhvā kaiḥ saha māhiṣadadhidugdhamūtraśakṛdājyaiḥ kṛtvā mahiṣyā idaṃ māhiṣaṃ evaṃbhūtaṃ yaddadhi dugdhaṃ mūtraṃ śakṛdviṣṭhā ājyaṃ ghṛtaṃ caitaiḥ piṇḍaṃ baddhvā // GRhtCM_4.10:1 //
+svedyo ghanaḥ pūrvoktaistṛṇasāravikāraiḥ sveditamabhraṃ svedavidhiruktaḥ punarghanasya piṇḍaṃ baddhvā kaiḥ saha māhiṣadadhidugdhamūtraśakṛdājyaiḥ kṛtvā mahiṣyā idaṃ māhiṣaṃ evaṃbhūtaṃ yaddadhi dugdhaṃ mūtraṃ śakṛdviṣṭhā ājyaṃ ghṛtaṃ caitaiḥ piṇḍaṃ baddhvā // 4.10:1 //
 
-atheti samuccaye // GRhtCM_4.10:2 //
-pañcagavyaiḥ gavāṃ dugdhadadhimūtraśakṛdājyaiḥ saṃyuktaḥ kāryaḥ piṇḍaṃ baddhvetyarthaḥ // GRhtCM_4.10:3 //
-etatpiṇḍaṃ lohanibhaṃ muṇḍaprabhaṃ sattvaṃ pātayati pūrvasaṃbadhāt ghanasya ityadhyāhāraḥ // GRhtCM_4.10:4 //
+atheti samuccaye // 4.10:2 //
 
-START GRht 4.11
+pañcagavyaiḥ gavāṃ dugdhadadhimūtraśakṛdājyaiḥ saṃyuktaḥ kāryaḥ piṇḍaṃ baddhvetyarthaḥ // 4.10:3 //
 
-<sattva:: extract from cool minerals>  
+etatpiṇḍaṃ lohanibhaṃ muṇḍaprabhaṃ sattvaṃ pātayati pūrvasaṃbadhāt ghanasya ityadhyāhāraḥ // 4.10:4 //
+
+### 4.11
+
+\<sattva:: extract from cool minerals>  
 sūryātapapītarasāḥ svalpaṃ muñcanti dhātavaḥ satvam /  
-svasthānasthāḥ santo muñcanti ta eva bhūyiṣṭham // GRht_4.11 //
+svasthānasthāḥ santo muñcanti ta eva bhūyiṣṭham // 4.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sūryātapapītarasā iti sūryātape savitṛgharme pītāḥ śoṣitā rasā dravā yaiḥ evaṃvidhā dhātavo dhmātāḥ santaḥ svalpaṃ īṣanmātraṃ sattvaṃ muñcanti tyajanti // GRhtCM_4.11:1 //
-punasta eva sūryātapapītarasā dhātavaḥ svasthānasthāḥ svakīyaṃ yatsthānaṃ draveṇa sthānapiṇḍaṃ rūpaṃ tasmin tiṣṭhantīti evaṃvidhāḥ santo bahalaṃ bhūyiṣṭhaṃ satvaṃ muñcanti dravantītyarthaḥ // GRhtCM_4.11:2 //
-sūryātapapītarasā iti keṣāṃ sūryāvartakadalīvandhyākarkoṭakyādīnāṃ drāvakauṣadhīnām // GRhtCM_4.11:3 //
+sūryātapapītarasā iti sūryātape savitṛgharme pītāḥ śoṣitā rasā dravā yaiḥ evaṃvidhā dhātavo dhmātāḥ santaḥ svalpaṃ īṣanmātraṃ sattvaṃ muñcanti tyajanti // 4.11:1 //
 
-START GRht 4.12
+punasta eva sūryātapapītarasā dhātavaḥ svasthānasthāḥ svakīyaṃ yatsthānaṃ draveṇa sthānapiṇḍaṃ rūpaṃ tasmin tiṣṭhantīti evaṃvidhāḥ santo bahalaṃ bhūyiṣṭhaṃ satvaṃ muñcanti dravantītyarthaḥ // 4.11:2 //
+
+sūryātapapītarasā iti keṣāṃ sūryāvartakadalīvandhyākarkoṭakyādīnāṃ drāvakauṣadhīnām // 4.11:3 //
+
+### 4.12
 
 bahugambhīraṃ dhmāto varṣati meghaḥ suvarṇadhārābhiḥ /  
-devamukhatulyamamalaṃ patitaṃ satvaṃ tathā vindyāt // GRht_4.12 //
+devamukhatulyamamalaṃ patitaṃ satvaṃ tathā vindyāt // 4.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-patitasattvalakṣaṇam āha bahugambhīram ityādi // GRhtCM_4.12:1 //
-megho ghano bahugambhīraṃ yathā syāttathā dhmātaḥ san suvarṇadhārābhiḥ śobhanavarṇadhārābhiḥ vā suvarṇavat kanakavat varṇo yāsāṃ tābhiḥ nirmalatvāt prakāśakatvācca varṣati dhārāpātaṃ vidadhāti // GRhtCM_4.12:2 //
-kathaṃbhūtaṃ devamukhatulyaṃ vahninā tulyaṃ samaṃ amalaṃ nirmalaṃ haritapītaraktādidhūmarahitatvāt patitaṃ satvaṃ tathā vindyāt ghanasyetyarthaḥ // GRhtCM_4.12:3 //
+patitasattvalakṣaṇam āha bahugambhīram ityādi // 4.12:1 //
+
+megho ghano bahugambhīraṃ yathā syāttathā dhmātaḥ san suvarṇadhārābhiḥ śobhanavarṇadhārābhiḥ vā suvarṇavat kanakavat varṇo yāsāṃ tābhiḥ nirmalatvāt prakāśakatvācca varṣati dhārāpātaṃ vidadhāti // 4.12:2 //
+
+kathaṃbhūtaṃ devamukhatulyaṃ vahninā tulyaṃ samaṃ amalaṃ nirmalaṃ haritapītaraktādidhūmarahitatvāt patitaṃ satvaṃ tathā vindyāt ghanasyetyarthaḥ // 4.12:3 //
+
 tathā granthāntare /  
 bhastrānalena tīvreṇa mahājvāle hutāśane /  
-atidīpte bhavedbuddhā aṅgārāḥ kṣayamāgatāḥ // GRhtCM_4.12:4 //
+atidīpte bhavedbuddhā aṅgārāḥ kṣayamāgatāḥ // 4.12:4 //
 
 punaranyā na cenmūrdhni dvistrirvārāṇi buddhimān /  
-yadā dīpto bhavedvahniḥ śuddhajvālo mahābalaḥ // GRhtCM_4.12:5 //
+yadā dīpto bhavedvahniḥ śuddhajvālo mahābalaḥ // 4.12:5 //
 
 patitaṃ tu tadā vindyāt tatsattvaṃ nātra saṃśayaḥ /  
-patitaṃ tu pṛthakkāryaṃ kiṭṭāṅgāravivarjitam // GRhtCM_4.12:6 //
+patitaṃ tu pṛthakkāryaṃ kiṭṭāṅgāravivarjitam // 4.12:6 //
 
 nirguṇaṃ lakṣayitvā tu punar dhāmyo yathāvatā /  
-dvistrirevamaśeṣaṃ tu dhmātaḥ sattvaṃ vimuñcati // GRhtCM_4.12:7 //
+dvistrirevamaśeṣaṃ tu dhmātaḥ sattvaṃ vimuñcati // 4.12:7 //
 
-START GRht 4.13-14
+### 4.13-14
 
-<abhra:: sattva:: "eaten" without a mukha>  
+\<abhra:: sattva:: "eaten" without a mukha>  
 yadi lohanibhaṃ patitaṃ jātaṃ gaganasya tadrasaścarati /  
-milati ca sarvadvandve hyauṣadhibhiścarati vināpi mukhaiḥ // GRht_4.13 //
+milati ca sarvadvandve hyauṣadhibhiścarati vināpi mukhaiḥ // 4.13 //
 
-<abhra:: sattva:: produces a mukha>  
+\<abhra:: sattva:: produces a mukha>  
 mākṣikasahitaṃ gaganaṃ dhmātaṃ satvaṃ mukhapradaṃ bhavati /  
-tadanu ca nāgairvaṅgaiḥ sahitaṃ ca mukhapradaṃ satvam // GRht_4.14 //
+tadanu ca nāgairvaṅgaiḥ sahitaṃ ca mukhapradaṃ satvam // 4.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mākṣikasatvāntarasaṃyogāt sattvasya guṇādhikyaṃ darśayannāha mākṣiketyādi // GRhtCM_4.13-14:1 //
-gagane bhavaṃ gaganaṃ aṇpratyayāntaṃ ṇito vā iti sūtreṇa na vṛddhiḥ gaganaṃ abhrasatvam // GRhtCM_4.13-14:2 //
-mākṣike bhavaṃ mākṣikaṃ mākṣikasatvaṃ tena sahitaṃ pūrvasatvaṃ cet dhmātaṃ tadubhayasatvaṃ mukhapradaṃ bhavati rasasya iti śeṣaḥ // GRhtCM_4.13-14:3 //
-mukhaṃ prakṛṣṭena dadātīti samāsaḥ // GRhtCM_4.13-14:4 //
-tadanu ca tatpaścācca nāgair vaṅgaiḥ sahitaṃ pūrvaṃ yadgaganaṃ abhrasatvaṃ mukhapradamityarthaḥ // GRhtCM_4.13-14:5 //
-vā sukhapradaṃ iti pāṭhaḥ asmin yoge bahukleśaṃ vihāya sukhena cāraṇaṃ bhavatīti vikalpārthaḥ // GRhtCM_4.13-14:6 //
+mākṣikasatvāntarasaṃyogāt sattvasya guṇādhikyaṃ darśayannāha mākṣiketyādi // 4.13-14:1 //
 
-START GRht 4.15
+gagane bhavaṃ gaganaṃ aṇpratyayāntaṃ ṇito vā iti sūtreṇa na vṛddhiḥ gaganaṃ abhrasatvam // 4.13-14:2 //
 
-<abhra:: sattva:: induction of garbhadruti, rañjana and bandhana>
+mākṣike bhavaṃ mākṣikaṃ mākṣikasatvaṃ tena sahitaṃ pūrvasatvaṃ cet dhmātaṃ tadubhayasatvaṃ mukhapradaṃ bhavati rasasya iti śeṣaḥ // 4.13-14:3 //
 
+mukhaṃ prakṛṣṭena dadātīti samāsaḥ // 4.13-14:4 //
+
+tadanu ca tatpaścācca nāgair vaṅgaiḥ sahitaṃ pūrvaṃ yadgaganaṃ abhrasatvaṃ mukhapradamityarthaḥ // 4.13-14:5 //
+
+vā sukhapradaṃ iti pāṭhaḥ asmin yoge bahukleśaṃ vihāya sukhena cāraṇaṃ bhavatīti vikalpārthaḥ // 4.13-14:6 //
+
+### 4.15
+
+\<abhra:: sattva:: induction of garbhadruti, rañjana and bandhana>  
 mākṣikasatve yogādghanasatvaṃ carati sūtako nikhilam /  
-niyataṃ garbhadrāvī sa rajyate badhyate caivam // GRht_4.15 //
+niyataṃ garbhadrāvī sa rajyate badhyate caivam // 4.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mākṣikasatvaṃ mukhyatvenāha mākṣiketyādi // GRhtCM_4.15:1 //
-sūtakaḥ pārado ghanasatvaṃ abhrasatvaṃ nikhilaṃ samastaṃ carati // GRhtCM_4.15:2 //
-kasmāt mākṣikasatve yogāt mākṣikaṃ svarṇamākṣikaṃ tatsatve yo yogastasmāt // GRhtCM_4.15:3 //
-niyataṃ niścitam // GRhtCM_4.15:4 //
-mākṣikasattvayogād ghanasattvaṃ carati raso garbhadrāvī garbhe drāvayati sattvaṃ dravarūpaṃ vidhatte yaḥ sa tathoktaḥ // GRhtCM_4.15:5 //
-sūtasyodare mākṣikābhrasatvaṃ drutirūpaṃ tiṣṭhatītyarthaḥ // GRhtCM_4.15:6 //
-evamamunā vidhānena saha sūtakaḥ pārado rajyate rāgavān bhavati badhyate baddhaśca bhavatītyarthaḥ // GRhtCM_4.15:7 //
+mākṣikasatvaṃ mukhyatvenāha mākṣiketyādi // 4.15:1 //
 
-START GRht 4.16
+sūtakaḥ pārado ghanasatvaṃ abhrasatvaṃ nikhilaṃ samastaṃ carati // 4.15:2 //
 
-<abhra:: sattva:: for bandhana of mercury>  
+kasmāt mākṣikasatve yogāt mākṣikaṃ svarṇamākṣikaṃ tatsatve yo yogastasmāt // 4.15:3 //
+
+niyataṃ niścitam // 4.15:4 //
+
+mākṣikasattvayogād ghanasattvaṃ carati raso garbhadrāvī garbhe drāvayati sattvaṃ dravarūpaṃ vidhatte yaḥ sa tathoktaḥ // 4.15:5 //
+
+sūtasyodare mākṣikābhrasatvaṃ drutirūpaṃ tiṣṭhatītyarthaḥ // 4.15:6 //
+
+evamamunā vidhānena saha sūtakaḥ pārado rajyate rāgavān bhavati badhyate baddhaśca bhavatītyarthaḥ // 4.15:7 //
+
+### 4.16
+
+\<abhra:: sattva:: for bandhana of mercury>  
 satvaṃ ghanasya kāntaṃ tālakayuktaṃ surundhitaṃ dhmātam /  
-vāraistribhiriha satvaṃ bhavati rasendrabandhakāri param // GRht_4.16 //
+vāraistribhiriha satvaṃ bhavati rasendrabandhakāri param // 4.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mākṣikayogānantaram aparo'bhidhīyate sattvam ityādi // GRhtCM_4.16:1 //
-ghanasyābhrasya satvaṃ tathā kāntaṃ lohaviśeṣaṃ tālakayuktaṃ tālakena haritālena yuktaṃ surundhitaṃ dhmātaṃ sat trayamapi satvarūpaṃ bhavati yadaikavāradhamanena satvaṃ na milati tathā punardvistrivelābhir dhamanaṃ kāryam // GRhtCM_4.16:2 //
-samabhāgatālakayojanaṃ ghanasatvamākṣikasatvayogadrāvaṇāddhamitādatyarthaṃ tatsatvaṃ rakhe pārade bandhakāri bhavati paramamutkṛṣṭaṃ bandhanapradaṃ bhavati // GRhtCM_4.16:3 //
-tatsattvasya cāraṇato raso bandhanamavāpnotīti bhāvaḥ // GRhtCM_4.16:4 //
+mākṣikayogānantaram aparo'bhidhīyate sattvam ityādi // 4.16:1 //
+
+ghanasyābhrasya satvaṃ tathā kāntaṃ lohaviśeṣaṃ tālakayuktaṃ tālakena haritālena yuktaṃ surundhitaṃ dhmātaṃ sat trayamapi satvarūpaṃ bhavati yadaikavāradhamanena satvaṃ na milati tathā punardvistrivelābhir dhamanaṃ kāryam // 4.16:2 //
+
+samabhāgatālakayojanaṃ ghanasatvamākṣikasatvayogadrāvaṇāddhamitādatyarthaṃ tatsatvaṃ rakhe pārade bandhakāri bhavati paramamutkṛṣṭaṃ bandhanapradaṃ bhavati // 4.16:3 //
+
+tatsattvasya cāraṇato raso bandhanamavāpnotīti bhāvaḥ // 4.16:4 //
+
 kāntalakṣaṇaṃ /  
 pātre yasmin praviśati jale tailabindurna sarpet hiṅgurgandhaṃ visṛjati nijaṃ tiktatāṃ nimbakalkaḥ /  
 pāke dugdhaṃ bhavati śikharākāratāṃ naiva bhūmau kāntaṃ lohaṃ viduriti ca tallakṣaṇoktaṃ na cānyat /  
-iti // GRhtCM_4.16:5 //
+iti // 4.16:5 //
 
-START GRht 4.17
+### 4.17
 
-<abhra:: sattva:: induction of garbhadruti>  
+\<abhra:: sattva:: induction of garbhadruti>  
 lohaṃ cābhrakasatvaṃ tālakasamabhāgasāritaṃ carati /  
-abhiṣavayogāccāṅgulimṛditaṃ garbhe ca taddravati // GRht_4.17 //
+abhiṣavayogāccāṅgulimṛditaṃ garbhe ca taddravati // 4.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kāntābhrasatvālayogakaraṇam āha lohamityādi // GRhtCM_4.17:1 //
-ceti samuccaye // GRhtCM_4.17:2 //
-lohaṃ pūrvoktalakṣaṇaṃ muṇḍādikaṃ abhrasatvaṃ ca tālakasamabhāgasāritaṃ tālakasya samabhāgena pūrvavidhānena mukhādinā yatsāritaṃ ekaśarīratāṃ nītaṃ sṛ gatāvityasya dhāto rūpaṃ sāritaṃ pramilitam ityarthaḥ evaṃvidhaṃ kāntābhrasatvālaṃ rasaścarati // GRhtCM_4.17:3 //
-ca punaḥ aṅgulimṛditaṃ aṅgulinā marditaṃ tat kāntābhrasatvālaṃ garbhe rasodare dravati tatsvarūpatvena milati // GRhtCM_4.17:4 //
-kasmāt abhiṣavayogāt abhiṣavaḥ saṃmardanaṃ tadyogāt // GRhtCM_4.17:5 //
-lohasya trayo daśabhedānāṃ madhyāt kenāpi bhedena sahayogaḥ kārya iti lohaśabdena dhvanitam // GRhtCM_4.17:6 //
+kāntābhrasatvālayogakaraṇam āha lohamityādi // 4.17:1 //
 
-START GRht 4.18
+ceti samuccaye // 4.17:2 //
 
-<abhra:: sattva:: induction of cāraṇa>  
+lohaṃ pūrvoktalakṣaṇaṃ muṇḍādikaṃ abhrasatvaṃ ca tālakasamabhāgasāritaṃ tālakasya samabhāgena pūrvavidhānena mukhādinā yatsāritaṃ ekaśarīratāṃ nītaṃ sṛ gatāvityasya dhāto rūpaṃ sāritaṃ pramilitam ityarthaḥ evaṃvidhaṃ kāntābhrasatvālaṃ rasaścarati // 4.17:3 //
+
+ca punaḥ aṅgulimṛditaṃ aṅgulinā marditaṃ tat kāntābhrasatvālaṃ garbhe rasodare dravati tatsvarūpatvena milati // 4.17:4 //
+
+kasmāt abhiṣavayogāt abhiṣavaḥ saṃmardanaṃ tadyogāt // 4.17:5 //
+
+lohasya trayo daśabhedānāṃ madhyāt kenāpi bhedena sahayogaḥ kārya iti lohaśabdena dhvanitam // 4.17:6 //
+
+### 4.18
+
+\<abhra:: sattva:: induction of cāraṇa>  
 vaṃgamatho ghanasatvaṃ tālakaṣaḍbhāgasāritaṃ carati /  
-abhiṣavayogāccarati vrajati raso nātra sandehaḥ // GRht_4.18 //
+abhiṣavayogāccarati vrajati raso nātra sandehaḥ // 4.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-lohayogamuktvā vaṅgayogamāha vaṅgamityādi // GRhtCM_4.18:1 //
-atha lohakathanānantaraṃ vaṅgaṃ khurasaṃjñakaṃ abhrakaṃ ca etaddvayaṃ tālakaṣaḍbhāgasāritaṃ tālakasya ṣaḍaṃśena ekaśarīratāṃ nītaṃ tatsvarūpaṃ rasaścarati // GRhtCM_4.18:2 //
-kasmāt abhiṣavayogāt abhiṣavaḥ saṃmardanaṃ tadyogāt ṣuñ abhiṣave ityasya dhāto rūpaṃ abhiṣavaḥ // GRhtCM_4.18:3 //
-punaḥ rasaścarati milati // GRhtCM_4.18:4 //
-cāritaṃ yat taddravati taddrutaṃ rase vrajati pṛthaktvāt saṃ milati nātrasandehaḥ niḥ saṃdigdhamiva // GRhtCM_4.18:5 //
-vaṅgasya laghudravitvāt ṣaḍaṃśayogastālakasya yuktaḥ lohajāteḥ kāṭhiṇyāt samabhāgatvaṃ uditam // GRhtCM_4.18:6 //
+lohayogamuktvā vaṅgayogamāha vaṅgamityādi // 4.18:1 //
 
-START GRht 4.19-20
+atha lohakathanānantaraṃ vaṅgaṃ khurasaṃjñakaṃ abhrakaṃ ca etaddvayaṃ tālakaṣaḍbhāgasāritaṃ tālakasya ṣaḍaṃśena ekaśarīratāṃ nītaṃ tatsvarūpaṃ rasaścarati // 4.18:2 //
 
-<abhra:: sattva:: induction of cāraṇa>  
+kasmāt abhiṣavayogāt abhiṣavaḥ saṃmardanaṃ tadyogāt ṣuñ abhiṣave ityasya dhāto rūpaṃ abhiṣavaḥ // 4.18:3 //
+
+punaḥ rasaścarati milati // 4.18:4 //
+
+cāritaṃ yat taddravati taddrutaṃ rase vrajati pṛthaktvāt saṃ milati nātrasandehaḥ niḥ saṃdigdhamiva // 4.18:5 //
+
+vaṅgasya laghudravitvāt ṣaḍaṃśayogastālakasya yuktaḥ lohajāteḥ kāṭhiṇyāt samabhāgatvaṃ uditam // 4.18:6 //
+
+### 4.19-20
+
+\<abhra:: sattva:: induction of cāraṇa>  
 bahalaṃ suvarṇavarṇaṃ niculapuṭaiḥ patati pañcabhiḥ satvam /  
-vaṭakīkṛtamṛtagaganaṃ nirañjanaṃ kiṭṭarahitaṃ ca // GRht_4.19 //
+vaṭakīkṛtamṛtagaganaṃ nirañjanaṃ kiṭṭarahitaṃ ca // 4.19 //
 
 taccūrṇīkṛtya tataḥ kṣārāmlairbhāvitaṃ ghanaṃ bahuśaḥ /  
-sṛṣṭitrayanīrakaṇātumbururasamarditaṃ carati // GRht_4.20 //
+sṛṣṭitrayanīrakaṇātumbururasamarditaṃ carati // 4.20 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrasatvavidhānamāha bahalamityādi // GRhtCM_4.19-20:1 //
-vaṭakīkṛtaṃ ca tanmṛtaṃ ca gaganaṃ tathoktaṃ na vaṭako vaṭakaḥ kriyata iti vaṭakīkṛtaṃ atra abhūtatadbhāve cviḥpratyayaḥ // GRhtCM_4.19-20:2 //
-pañcabhirniculapuṭaiḥ pañcasaṃkhyābhirvetasavṛkṣadravabhāvanābhir bhāvitaṃ yanmṛtagaganaṃ mṛtābhraṃ vaṭakīkṛtaṃ satsatvaṃ patati taddrāvakauṣadhayogaṃ vidhāya vahninā vidhamanāditi śeṣaḥ // GRhtCM_4.19-20:3 //
-kiyanmānaṃ satvaṃ patati bahalaṃ bahu anyavidheradhikam // GRhtCM_4.19-20:4 //
-kīdṛśaṃ svarṇavarṇaṃ pītaśvetaṃ prakāśākhyaṃ punarnirañjanaṃ nirmalaṃ kiṭṭarahitaṃ ca // GRhtCM_4.19-20:5 //
-asmin satve kācakiṭṭābhāvaḥ // GRhtCM_4.19-20:6 //
-sarvotkṛṣṭavidhirayaṃ pūrvamuditāt bahalasatvapātādityarthaḥ // GRhtCM_4.19-20:7 //
-kevalasatvacāraṇavidhānamāha tadityādi // GRhtCM_4.19-20:8 //
-tatastadabhrasatvapātanavidheranantaraṃ tadevābhrasatvaṃ cūrṇīkṛtya kalkaṃ vidhāya kṣārāmlairbhāvitaṃ kuryāt kṣārāḥ svarjikādayaḥ amlā jambīrādayaḥ tairbahuśo bahuvāraṃ gharmapuṭitaṃ kuryādityarthaḥ // GRhtCM_4.19-20:9 //
-punaḥ sṛṣṭitrayanīrakaṇātumbururasamarditaṃ sṛṣṭiḥ pūrvoktā tattrayaṃ mūtraśukraśoṇitamiti nīrakaṇā jalapippalī tumbaru pratītaṃ eteṣāṃ rasena marditaṃ kuryāt // GRhtCM_4.19-20:10 //
-abhrasattvamevaṃ kṛtaṃ sat carati grasati rasaḥ ityadhyāhāraḥ // GRhtCM_4.19-20:11 //
+abhrasatvavidhānamāha bahalamityādi // 4.19-20:1 //
 
-START GRht 4.21-22
+vaṭakīkṛtaṃ ca tanmṛtaṃ ca gaganaṃ tathoktaṃ na vaṭako vaṭakaḥ kriyata iti vaṭakīkṛtaṃ atra abhūtatadbhāve cviḥpratyayaḥ // 4.19-20:2 //
+
+pañcabhirniculapuṭaiḥ pañcasaṃkhyābhirvetasavṛkṣadravabhāvanābhir bhāvitaṃ yanmṛtagaganaṃ mṛtābhraṃ vaṭakīkṛtaṃ satsatvaṃ patati taddrāvakauṣadhayogaṃ vidhāya vahninā vidhamanāditi śeṣaḥ // 4.19-20:3 //
+
+kiyanmānaṃ satvaṃ patati bahalaṃ bahu anyavidheradhikam // 4.19-20:4 //
+
+kīdṛśaṃ svarṇavarṇaṃ pītaśvetaṃ prakāśākhyaṃ punarnirañjanaṃ nirmalaṃ kiṭṭarahitaṃ ca // 4.19-20:5 //
+
+asmin satve kācakiṭṭābhāvaḥ // 4.19-20:6 //
+
+sarvotkṛṣṭavidhirayaṃ pūrvamuditāt bahalasatvapātādityarthaḥ // 4.19-20:7 //
+
+kevalasatvacāraṇavidhānamāha tadityādi // 4.19-20:8 //
+
+tatastadabhrasatvapātanavidheranantaraṃ tadevābhrasatvaṃ cūrṇīkṛtya kalkaṃ vidhāya kṣārāmlairbhāvitaṃ kuryāt kṣārāḥ svarjikādayaḥ amlā jambīrādayaḥ tairbahuśo bahuvāraṃ gharmapuṭitaṃ kuryādityarthaḥ // 4.19-20:9 //
+
+punaḥ sṛṣṭitrayanīrakaṇātumbururasamarditaṃ sṛṣṭiḥ pūrvoktā tattrayaṃ mūtraśukraśoṇitamiti nīrakaṇā jalapippalī tumbaru pratītaṃ eteṣāṃ rasena marditaṃ kuryāt // 4.19-20:10 //
+
+abhrasattvamevaṃ kṛtaṃ sat carati grasati rasaḥ ityadhyāhāraḥ // 4.19-20:11 //
+
+### 4.21-22
 
 <śulvābhra:: production>  
 ghanasatvaśulbamākṣikasamabhāganiyojitaṃ tathā militam /  
-tacchulbābhraṃ kathitaṃ carati raso jīryati kṣipram // GRht_4.21 //
+tacchulbābhraṃ kathitaṃ carati raso jīryati kṣipram // 4.21 //
 
 iti tāpyaśulbasahitaṃ ghanasatvaṃ lohakhalvake mṛditam /  
-carati rasendraḥ kāñjikavetasajambīrabījapūrāmlaiḥ // GRht_4.22 //
+carati rasendraḥ kāñjikavetasajambīrabījapūrāmlaiḥ // 4.22 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha śulbābhramāha ghanetyādi // GRhtCM_4.21-22:1 //
-ghanasatvaśulbamākṣikasamabhāganiyojitaṃ ghanasatvam abhrasatvaṃ śulbaṃ tāmraṃ mākṣikaṃ svarṇamākṣikaṃ samabhāgena tulyabhāgena niyojitaṃ prayuktaṃ tanmilitaṃ sat śulbābhraṃ kathitam // GRhtCM_4.21-22:2 //
+atha śulbābhramāha ghanetyādi // 4.21-22:1 //
+
+ghanasatvaśulbamākṣikasamabhāganiyojitaṃ ghanasatvam abhrasatvaṃ śulbaṃ tāmraṃ mākṣikaṃ svarṇamākṣikaṃ samabhāgena tulyabhāgena niyojitaṃ prayuktaṃ tanmilitaṃ sat śulbābhraṃ kathitam // 4.21-22:2 //
+
 atra śulbaṃ kīdṛśaṃ prayojyaṃ tadāha /  
 dvāvarkau mlecchanepālau rase nepāla uttamaḥ /  
-ghanaghātasahaḥ snigdho raktapatro'malo mṛduḥ // GRhtCM_4.21-22:3 //
+ghanaghātasahaḥ snigdho raktapatro'malo mṛduḥ // 4.21-22:3 //
 
 mlecchastu kṣālitaḥ kṛṣṇo rūkṣasnigdho ghanāsahaḥ /  
 miśrito nāgalohābhyāṃ na śreṣṭho rasakarmaṇi /  
-iti ato nepālakaṃ grāhyamityarthaḥ // GRhtCM_4.21-22:4 //
+iti ato nepālakaṃ grāhyamityarthaḥ // 4.21-22:4 //
 
-tacchulvābhraṃ rasaḥ kṣipraṃ carati punaḥ kṣipraṃ śīghraṃ tacchulbaṃ jīryati jāraṇamāpnoti // GRhtCM_4.21-22:5 //
-atra mākṣikayogaḥ śulbābhrasatvamelanārthaṃ rasaprītyeti bhāvaḥ // GRhtCM_4.21-22:6 //
-śulbābhracāraṇavidhānamāha itītyādi // GRhtCM_4.21-22:7 //
-iti pūrvoktaṃ tāpyaśulbasahitaṃ tāpyaṃ svarṇamākṣikaṃ śulbaṃ tāmraṃ nepālasaṃjñakaṃ tābhyāṃ sahitaṃ miśritaṃ ghanasatvaṃ taptalohakhalvake mṛditaṃ kāryaṃ mardanīyaṃ kaiḥ kṛtvā kāñjikavetasajambīrabījapūrāmlaiḥ kāñjikamuktavidhānaṃ sauvīraṃ vetasaṃ cukraṃ jambīraṃ prasiddhaṃ bījapūro mātuluṅgaḥ eteṣāmamlaiḥ dravarūpaiḥ // GRhtCM_4.21-22:8 //
-tataḥ śulvābhraṃ rasendraḥ pāradaścarati grasati // GRhtCM_4.21-22:9 //
-lohakhalvasya kathanāt taptakhalvake mardanaṃ kuryāditi tātparyārthaḥ // GRhtCM_4.21-22:10 //
+tacchulvābhraṃ rasaḥ kṣipraṃ carati punaḥ kṣipraṃ śīghraṃ tacchulbaṃ jīryati jāraṇamāpnoti // 4.21-22:5 //
 
-START GRht 4.23
+atra mākṣikayogaḥ śulbābhrasatvamelanārthaṃ rasaprītyeti bhāvaḥ // 4.21-22:6 //
 
-<bhasman (of diff. metals):: rañjana>  
+śulbābhracāraṇavidhānamāha itītyādi // 4.21-22:7 //
+
+iti pūrvoktaṃ tāpyaśulbasahitaṃ tāpyaṃ svarṇamākṣikaṃ śulbaṃ tāmraṃ nepālasaṃjñakaṃ tābhyāṃ sahitaṃ miśritaṃ ghanasatvaṃ taptalohakhalvake mṛditaṃ kāryaṃ mardanīyaṃ kaiḥ kṛtvā kāñjikavetasajambīrabījapūrāmlaiḥ kāñjikamuktavidhānaṃ sauvīraṃ vetasaṃ cukraṃ jambīraṃ prasiddhaṃ bījapūro mātuluṅgaḥ eteṣāmamlaiḥ dravarūpaiḥ // 4.21-22:8 //
+
+tataḥ śulvābhraṃ rasendraḥ pāradaścarati grasati // 4.21-22:9 //
+
+lohakhalvasya kathanāt taptakhalvake mardanaṃ kuryāditi tātparyārthaḥ // 4.21-22:10 //
+
+### 4.23
+
+\<bhasman (of diff. metals):: rañjana>  
 iti tīkṣṇaśulbanāgaṃ mākṣikayuktaṃ ca tatkṛtaṃ khoṭam /  
-tadbhasma ca puṭavidhinā nirvyūḍhaṃ satvarañjakaṃ bhavati // GRht_4.23 //
+tadbhasma ca puṭavidhinā nirvyūḍhaṃ satvarañjakaṃ bhavati // 4.23 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-prakārāntaramāha itītyādi // GRhtCM_4.23:1 //
-iti pūrvoktalakṣaṇaṃ tīkṣṇaśulbanāgaṃ tīkṣṇaṃ tāmraṃ nāgaṃ ca etattrayaṃ mākṣikayuktaṃ svarṇamākṣikayutaṃ samaṃ tulyabhāgaṃ kuryāt // GRhtCM_4.23:2 //
-tatkṛtaṃ khoṭaṃ taiḥ sarvaiḥ piṣṭīstambhena khoṭabhasma kāryam // GRhtCM_4.23:3 //
-puṭavidhinā vahnipuṭavidhānena tatkṛtaṃ khoṭaṃ bhasma kāryaṃ punaḥ tadbhasma satve nirvyūḍhaṃ nirvāhitaṃ sat satvarañjakaṃ bhavati khasatve abhrasatve rāgadāyi bhavati rañjitaṃ tatsatvaṃ rasarañjakaṃ bhavediti // GRhtCM_4.23:4 //
+prakārāntaramāha itītyādi // 4.23:1 //
 
-START GRht 4.24
+iti pūrvoktalakṣaṇaṃ tīkṣṇaśulbanāgaṃ tīkṣṇaṃ tāmraṃ nāgaṃ ca etattrayaṃ mākṣikayuktaṃ svarṇamākṣikayutaṃ samaṃ tulyabhāgaṃ kuryāt // 4.23:2 //
+
+tatkṛtaṃ khoṭaṃ taiḥ sarvaiḥ piṣṭīstambhena khoṭabhasma kāryam // 4.23:3 //
+
+puṭavidhinā vahnipuṭavidhānena tatkṛtaṃ khoṭaṃ bhasma kāryaṃ punaḥ tadbhasma satve nirvyūḍhaṃ nirvāhitaṃ sat satvarañjakaṃ bhavati khasatve abhrasatve rāgadāyi bhavati rañjitaṃ tatsatvaṃ rasarañjakaṃ bhavediti // 4.23:4 //
+
+### 4.24
 
 cāryaṃ yatnena rase ghanasatvaṃ tadvidhaṃ ghanaṃ tasya /  
-saṃyojya sarvabījaṃ nirvāhya dvandvasaṃkarataḥ // GRht_4.24 //
+saṃyojya sarvabījaṃ nirvāhya dvandvasaṃkarataḥ // 4.24 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rañjitaghanasatvasya cāraṇamāha cāryamityādi // GRhtCM_4.24:1 //
-tadvidhaṃ pūrvarañjitaṃ ghanasatvam abhrasatvaṃ ca ghanaṃ kevalaghanodbhavaṃ satvaṃ arañjitaṃ rase pārade cāryaṃ grāsagrasanamānenaitad abhrasatvaṃ rase saṃyojyam // GRhtCM_4.24:2 //
-vā satve sarvabījaṃ sarvaṃ rāgadāyi dravyaṃ saṃyojya nirvāhyaṃ nirvāhitaṃ kuryāt // GRhtCM_4.24:3 //
-kutaḥ dvandvasaṃkarataḥ dvandvānāṃ saṃkaro melāpaḥ saṅkaro'vakara ityamaraḥ // GRhtCM_4.24:4 //
-nirvāhyaṃ iti vaha prāpaṇe ityasya rūpaṃ pūrvavat // GRhtCM_4.24:5 //
-niravyayaṃ niścayārthaṃ nirniścayaniṣedhayoḥ ityamaraḥ // GRhtCM_4.24:6 //
+rañjitaghanasatvasya cāraṇamāha cāryamityādi // 4.24:1 //
 
-START GRht 4.25
+tadvidhaṃ pūrvarañjitaṃ ghanasatvam abhrasatvaṃ ca ghanaṃ kevalaghanodbhavaṃ satvaṃ arañjitaṃ rase pārade cāryaṃ grāsagrasanamānenaitad abhrasatvaṃ rase saṃyojyam // 4.24:2 //
+
+vā satve sarvabījaṃ sarvaṃ rāgadāyi dravyaṃ saṃyojya nirvāhyaṃ nirvāhitaṃ kuryāt // 4.24:3 //
+
+kutaḥ dvandvasaṃkarataḥ dvandvānāṃ saṃkaro melāpaḥ saṅkaro'vakara ityamaraḥ // 4.24:4 //
+
+nirvāhyaṃ iti vaha prāpaṇe ityasya rūpaṃ pūrvavat // 4.24:5 //
+
+niravyayaṃ niścayārthaṃ nirniścayaniṣedhayoḥ ityamaraḥ // 4.24:6 //
+
+### 4.25
 
 abhrakacāraṇamādau garbhadruticāraṇaṃ ca hemno'nte /  
-yo jānāti na vādī vṛthaiva so'rthakṣayaṃ kurute // GRht_4.25 //
+yo jānāti na vādī vṛthaiva so'rthakṣayaṃ kurute // 4.25 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha rasacāraṇe jñeyamāha abhraketyādi // GRhtCM_4.25:1 //
-yo vādī rasakartā ādau prathamaṃ abhracāraṇaṃ na jānāti yathā raso'bhrakaṃ carati grasati punaḥ tatpaścāt garbhadruticāraṇaṃ yadrasagarbhe drutaṃ dravarūpaṃ tiṣṭhatyabhrādikaṃ tasya cāraṇaṃ grasanaṃ punarante hemnaḥ svarṇasya cāraṇaṃ grasanaṃ na jānāti sa vṛthaiva mithyaiva arthakṣayaṃ dhananāśaṃ kurute kāryasiddherabhāvāt // GRhtCM_4.25:2 //
-sarvajña eva rasakriyāyāṃ pravarteteti bhāvaḥ // GRhtCM_4.25:3 //
+atha rasacāraṇe jñeyamāha abhraketyādi // 4.25:1 //
 
-START GRht 4.26
+yo vādī rasakartā ādau prathamaṃ abhracāraṇaṃ na jānāti yathā raso'bhrakaṃ carati grasati punaḥ tatpaścāt garbhadruticāraṇaṃ yadrasagarbhe drutaṃ dravarūpaṃ tiṣṭhatyabhrādikaṃ tasya cāraṇaṃ grasanaṃ punarante hemnaḥ svarṇasya cāraṇaṃ grasanaṃ na jānāti sa vṛthaiva mithyaiva arthakṣayaṃ dhananāśaṃ kurute kāryasiddherabhāvāt // 4.25:2 //
 
-<abhra:: sattva:: grāsa:: only abhra part is "eaten">  
+sarvajña eva rasakriyāyāṃ pravarteteti bhāvaḥ // 4.25:3 //
+
+### 4.26
+
+\<abhra:: sattva:: grāsa:: only abhra part is "eaten">  
 gaganagrāsarahasyaṃ vakṣyāmyekaṃ ghanārkasaṃyogāt /  
-kevalamabhrakasatvaṃ grasate yatnānna sarvāṅgam // GRht_4.26 //
+kevalamabhrakasatvaṃ grasate yatnānna sarvāṅgam // 4.26 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-grāsarahasyamāha gaganetyādi // GRhtCM_4.26:1 //
-ahaṃ śrīmadgovindabhagavatpūjyapādācāryaḥ ekamadvitīyaṃ gaganagrāsarahasyaṃ abhrakakavalane grāsakautukaṃ vakṣyāmi kathayāmi // GRhtCM_4.26:2 //
-kasmāt ghanārkasaṃyogāt ghanaṃ abhrakasatvaṃ arkastāmraṃ etayoḥ saṃyogaḥ tasmāt ubhayasatvakṛtakhoṭaṃ cāryam // GRhtCM_4.26:3 //
-athaśabdaḥ pakṣāntarasūcakaḥ // GRhtCM_4.26:4 //
-abhrasatvasya yasya dhāto rūpaṃ tena saha yasya dhātorvā saṃyogo bhavati dvandvabhāvāt saṅkarataḥ tatsaṃyuktamabhidhānaṃ bhavati yathā śulvābhraṃ nāgābhraṃ vaṅgābhraṃ mākṣikābhraṃ hemābhram iti evaṃ sarvatra saṃyogānnāmaniṣpattiḥ // GRhtCM_4.26:5 //
+grāsarahasyamāha gaganetyādi // 4.26:1 //
+
+ahaṃ śrīmadgovindabhagavatpūjyapādācāryaḥ ekamadvitīyaṃ gaganagrāsarahasyaṃ abhrakakavalane grāsakautukaṃ vakṣyāmi kathayāmi // 4.26:2 //
+
+kasmāt ghanārkasaṃyogāt ghanaṃ abhrakasatvaṃ arkastāmraṃ etayoḥ saṃyogaḥ tasmāt ubhayasatvakṛtakhoṭaṃ cāryam // 4.26:3 //
+
+athaśabdaḥ pakṣāntarasūcakaḥ // 4.26:4 //
+
+abhrasatvasya yasya dhāto rūpaṃ tena saha yasya dhātorvā saṃyogo bhavati dvandvabhāvāt saṅkarataḥ tatsaṃyuktamabhidhānaṃ bhavati yathā śulvābhraṃ nāgābhraṃ vaṅgābhraṃ mākṣikābhraṃ hemābhram iti evaṃ sarvatra saṃyogānnāmaniṣpattiḥ // 4.26:5 //
+
 grastasya drāvaṇaṃ garbhe garbhadrutirudāhṛtā bahireva dravīkṛtya ghanasatvādikaṃ khalu /  
-jāraṇāya rasendrasya sā bāhyadrutirucyate // GRhtCM_4.26:6 //
+jāraṇāya rasendrasya sā bāhyadrutirucyate // 4.26:6 //
 
-START GRht 5.1
+### 5.1
 
 yadi ghanasatvaṃ garbhe na patati no vā dravanti bījāni /  
-na ca bāhyadrutiyogastatkathamiha badhyate sūtaḥ // GRht_5.1 //
+na ca bāhyadrutiyogastatkathamiha badhyate sūtaḥ // 5.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 vāco marīcibhistaptaṃ toṣaya janakairavam /  
-kumudāni ca kāsārodvartīni cirabhāsayā // GRhtCM_5.1:1 //
+kumudāni ca kāsārodvartīni cirabhāsayā // 5.1:1 //
 
-atha garbhadrutibāhyadrutipraśaṃsanamāha yadītyādi // GRhtCM_5.1:2 //
-yadi ced ghanasatvam abhrasatvaṃ garbhe pāradasyāntarna patati dravatvaṃ nāpnoti vā bījāni śulbābhrādīni pāradasyodare no dravanti na rasarūpā bhavanti ca punaḥ bāhyadrutir na yujyate cedevaṃ na syāttarhi iha asyāṃ kriyāyāṃ prāptāyāṃ satyāṃ sūto rasaḥ kathaṃ badhyate anyathā na ko'pyupāyaḥ // GRhtCM_5.1:3 //
+atha garbhadrutibāhyadrutipraśaṃsanamāha yadītyādi // 5.1:2 //
 
-START GRht 5.2
+yadi ced ghanasatvam abhrasatvaṃ garbhe pāradasyāntarna patati dravatvaṃ nāpnoti vā bījāni śulbābhrādīni pāradasyodare no dravanti na rasarūpā bhavanti ca punaḥ bāhyadrutir na yujyate cedevaṃ na syāttarhi iha asyāṃ kriyāyāṃ prāptāyāṃ satyāṃ sūto rasaḥ kathaṃ badhyate anyathā na ko'pyupāyaḥ // 5.1:3 //
+
+### 5.2
 
 garbhadrutyā rahito grāsaścīrṇo'pi naikatāṃ yāti /  
-ekībhāvena vinā na jīryate tena sā kāryā // GRht_5.2 //
+ekībhāvena vinā na jīryate tena sā kāryā // 5.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-garbhadruterādhikyaṃ darśayannāha garbhetyādi // GRhtCM_5.2:1 //
-cīrṇo 'pi grāsaḥ cāraṇatāṃ prāpto 'pi kavalaḥ yadi garbhadrutyā rahito bhavet rasasyodare rasarūpakaraṇavarjito bhavet tadā ekatāṃ na yāti rasarūpo na bhavati // GRhtCM_5.2:2 //
-punarekībhāvena vinā grāso na jīryate jāraṇatvaṃ nāpnoti // GRhtCM_5.2:3 //
-tena hetunā garbhadrutipūrvikā jāraṇā kāryā rasabandhe jāraṇaṃ heturiti bhāvaḥ // GRhtCM_5.2:4 //
+garbhadruterādhikyaṃ darśayannāha garbhetyādi // 5.2:1 //
 
-START GRht 5.3
+cīrṇo 'pi grāsaḥ cāraṇatāṃ prāpto 'pi kavalaḥ yadi garbhadrutyā rahito bhavet rasasyodare rasarūpakaraṇavarjito bhavet tadā ekatāṃ na yāti rasarūpo na bhavati // 5.2:2 //
+
+punarekībhāvena vinā grāso na jīryate jāraṇatvaṃ nāpnoti // 5.2:3 //
+
+tena hetunā garbhadrutipūrvikā jāraṇā kāryā rasabandhe jāraṇaṃ heturiti bhāvaḥ // 5.2:4 //
+
+### 5.3
 
 bījānāṃ saṃskāraḥ kartavyaḥ ko'pi tādṛśaḥ prathamam /  
-yena dravanti garbhe rasarājasyāmlavargeṇa // GRht_5.3 //
+yena dravanti garbhe rasarājasyāmlavargeṇa // 5.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jāraṇāyāṃ prathamaṃ kartavyamāha bījānāmityādi // GRhtCM_5.3:1 //
-bījānāṃ śulbābhrādīnāṃ ko'pyanirvacanīyaḥ saṃskāro garbhe drutikārakaḥ prathamaṃ kartavyaḥ saṃskriyata iti saṃskāraḥ // GRhtCM_5.3:2 //
-kiṃviśiṣṭaḥ tādṛśaḥ taiḥ bījaiḥ sadṛśaḥ yathā bījāni śaktimanti santi tathā saṃskāro 'pi śaktimān kartavya ityarthaḥ // GRhtCM_5.3:3 //
-saṃskāraḥ kena kartavyaḥ amlavargeṇa jambīrādinā // GRhtCM_5.3:4 //
-yena saṃskāreṇa rasarājasya garbhe rasodare bījāni dhātūpadhātujātāni śulbābhrādīni dravantītyarthaḥ // GRhtCM_5.3:5 //
+jāraṇāyāṃ prathamaṃ kartavyamāha bījānāmityādi // 5.3:1 //
 
-START GRht 5.4
+bījānāṃ śulbābhrādīnāṃ ko'pyanirvacanīyaḥ saṃskāro garbhe drutikārakaḥ prathamaṃ kartavyaḥ saṃskriyata iti saṃskāraḥ // 5.3:2 //
 
-<garbhadrutiyogyabīja (1)>  
+kiṃviśiṣṭaḥ tādṛśaḥ taiḥ bījaiḥ sadṛśaḥ yathā bījāni śaktimanti santi tathā saṃskāro 'pi śaktimān kartavya ityarthaḥ // 5.3:3 //
+
+saṃskāraḥ kena kartavyaḥ amlavargeṇa jambīrādinā // 5.3:4 //
+
+yena saṃskāreṇa rasarājasya garbhe rasodare bījāni dhātūpadhātujātāni śulbābhrādīni dravantītyarthaḥ // 5.3:5 //
+
+### 5.4
+
+\<garbhadrutiyogyabīja (1)>  
 samamākṣikakṛtavāpaṃ samamākṣikasatvasaṃyutaṃ hema /  
-garbhe dravati ca jarati ca jaritaṃ badhnāti nānyathā sūtam // GRht_5.4 //
+garbhe dravati ca jarati ca jaritaṃ badhnāti nānyathā sūtam // 5.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-hemabījapraśaṃsanamāha sametyādi // GRhtCM_5.4:1 //
-samamākṣikakṛtavāpaṃ samabhāgaṃ tulyāṃśaṃ hemnā yanmākṣikaṃ tasya kṛtvā vāpo vāraṃ vāram ākṣepo 'gniyogād yasmin tathoktaṃ punastaddhema samamākṣikasatvasaṃyutaṃ hemnā samaṃ tulyaṃ yanmākṣikasatvaṃ tena saṃyutaṃ kṛtakhoṭaṃ kuryāt // GRhtCM_5.4:2 //
-tatkhoṭarūpaṃ hema garbhe pāradāntardravati // GRhtCM_5.4:3 //
-punastaddrāvitaṃ hema jarati jīrṇatām āpnoti // GRhtCM_5.4:4 //
-taddhema jaritaṃ sat sūtaṃ raseśvaraṃ badhnāti // GRhtCM_5.4:5 //
-anyathā anyaprakāreṇa sūto bandhanaṃ nāpnoti // GRhtCM_5.4:6 //
-mākṣikasya vāpo hemno varṇotkarṣaprada iti bhāvaḥ // GRhtCM_5.4:7 //
+hemabījapraśaṃsanamāha sametyādi // 5.4:1 //
 
-START GRht 5.5
+samamākṣikakṛtavāpaṃ samabhāgaṃ tulyāṃśaṃ hemnā yanmākṣikaṃ tasya kṛtvā vāpo vāraṃ vāram ākṣepo 'gniyogād yasmin tathoktaṃ punastaddhema samamākṣikasatvasaṃyutaṃ hemnā samaṃ tulyaṃ yanmākṣikasatvaṃ tena saṃyutaṃ kṛtakhoṭaṃ kuryāt // 5.4:2 //
 
-<tārāriṣṭa>  
+tatkhoṭarūpaṃ hema garbhe pāradāntardravati // 5.4:3 //
+
+punastaddrāvitaṃ hema jarati jīrṇatām āpnoti // 5.4:4 //
+
+taddhema jaritaṃ sat sūtaṃ raseśvaraṃ badhnāti // 5.4:5 //
+
+anyathā anyaprakāreṇa sūto bandhanaṃ nāpnoti // 5.4:6 //
+
+mākṣikasya vāpo hemno varṇotkarṣaprada iti bhāvaḥ // 5.4:7 //
+
+### 5.5
+
+\<tārāriṣṭa>  
 mākṣikasatvaṃ hemnā pādādikajāritaṃ drutaṃ sūte /  
-tārāriṣṭaṃ kurute varakanakaṃ pattralepena // GRht_5.5 //
+tārāriṣṭaṃ kurute varakanakaṃ pattralepena // 5.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mākṣikasatvacāraṇādrase guṇotkarṣam āha mākṣikasatvamityādi // GRhtCM_5.5:1 //
-mākṣikasatvaṃ vahnyauṣadhayogadrutaṃ yaddhemamākṣikasāraṃ hemnā kanakena saha sūte pārade pūrvaṃ yadgutaṃ punaḥ pādādikajāritaṃ pādādikavibhāgena pādārdhasatvena niḥśeṣatāmāptaṃ sat ayaṃ sūtaḥ tārāriṣṭaṃ tāraṃ rūpyādi ariṣṭaṃ śubhaṃ varakanakaṃ kurute pūrṇavarṇamityarthaḥ // GRhtCM_5.5:2 //
-kena vidhānena pattralepanena patraṃ kaṇṭakabhedi tatra yo'sau lepaḥ vahniyogāditi śeṣaḥ tena // GRhtCM_5.5:3 //
-hemamākṣikasatvajāritasya rūpyapatralepena kanakaṃ syāditi vyaktārthaḥ // GRhtCM_5.5:4 //
+mākṣikasatvacāraṇādrase guṇotkarṣam āha mākṣikasatvamityādi // 5.5:1 //
 
-START GRht 5.6
+mākṣikasatvaṃ vahnyauṣadhayogadrutaṃ yaddhemamākṣikasāraṃ hemnā kanakena saha sūte pārade pūrvaṃ yadgutaṃ punaḥ pādādikajāritaṃ pādādikavibhāgena pādārdhasatvena niḥśeṣatāmāptaṃ sat ayaṃ sūtaḥ tārāriṣṭaṃ tāraṃ rūpyādi ariṣṭaṃ śubhaṃ varakanakaṃ kurute pūrṇavarṇamityarthaḥ // 5.5:2 //
 
-<garbhadruti:: test for ~>  
+kena vidhānena pattralepanena patraṃ kaṇṭakabhedi tatra yo'sau lepaḥ vahniyogāditi śeṣaḥ tena // 5.5:3 //
+
+hemamākṣikasatvajāritasya rūpyapatralepena kanakaṃ syāditi vyaktārthaḥ // 5.5:4 //
+
+### 5.6
+
+\<garbhadruti:: test for \~>  
 samarasatāṃ yadi yāto vastrādgalito'dhikaśca tulanāyām /  
-grāso drutaḥ sa garbhe drutvāsau jīryate kṣipram // GRht_5.6 //
+grāso drutaḥ sa garbhe drutvāsau jīryate kṣipram // 5.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-garbhadruter lakṣaṇamāha sametyādi // GRhtCM_5.6:1 //
-yadi grāsaḥ samarasatāṃ yāto bhavedrasatulyarūpatāṃ prāpto bhavet punarvastrādgalito bhavet caturguṇaśvetavastrānniḥsṛto bhavet punastulanāyāṃ tulākarmaṇi yadādhiko'pi syāttadā garbhe pāradasyāntar druto grāso jñātavyaḥ garbhadruto raso veditavya iti vyaktārthaḥ // GRhtCM_5.6:2 //
-punarasau raso drutvā dravarūpaṃ śīghraṃ prāpto jīryati dhātūnapi vidhāneneti śeṣaḥ // GRhtCM_5.6:3 //
+garbhadruter lakṣaṇamāha sametyādi // 5.6:1 //
 
-START GRht 5.7
+yadi grāsaḥ samarasatāṃ yāto bhavedrasatulyarūpatāṃ prāpto bhavet punarvastrādgalito bhavet caturguṇaśvetavastrānniḥsṛto bhavet punastulanāyāṃ tulākarmaṇi yadādhiko'pi syāttadā garbhe pāradasyāntar druto grāso jñātavyaḥ garbhadruto raso veditavya iti vyaktārthaḥ // 5.6:2 //
 
-<Rolle von tāpyasattva>  
+punarasau raso drutvā dravarūpaṃ śīghraṃ prāpto jīryati dhātūnapi vidhāneneti śeṣaḥ // 5.6:3 //
+
+### 5.7
+
+\<Rolle von tāpyasattva>  
 na biḍairnāpi kṣārairna snehairdravati hemaṃ tāraṃ vā /  
-mākṣikasatvena vinā tridinaṃ nihitena raktena // GRht_5.7 //
+mākṣikasatvena vinā tridinaṃ nihitena raktena // 5.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mākṣikasatvotkarṣamāha netyādi // GRhtCM_5.7:1 //
-mākṣikasatvena vinā svarṇamākṣikasāram antareṇa hema kanakaṃ vā tāraṃ rūpyaṃ na dravati // GRhtCM_5.7:2 //
+mākṣikasatvotkarṣamāha netyādi // 5.7:1 //
+
+mākṣikasatvena vinā svarṇamākṣikasāram antareṇa hema kanakaṃ vā tāraṃ rūpyaṃ na dravati // 5.7:2 //
+
 kaiḥ kṛtvā viḍaiḥ kṛtvā śaṅkhacūrṇārkakṣārādikṛtapiṇḍaiḥ kṛtvā granthāntare ca /  
 lavaṇakṣāroparasair ebhir amlairbiḍo mataḥ /  
 same garbhe tu saṃsthāpyo hyanenaiva dravībhavet /  
-iti // GRhtCM_5.7:3 //
+iti // 5.7:3 //
 
-na kevalaṃ biḍaiḥ kiṃtu kṣārairapi na kṣāraiḥ svarjikāyavakṣāraṭaṅkaṇādyaiḥ // GRhtCM_5.7:4 //
-na kevalaṃ kṣāraiḥ kiṃtu snehairapi na snehāni yathā /  
-kaṅguṇikaṃ vinādoṣākarañjaśrīphalodbhavam /  
-kaṭuvātārisiddhārthasomarājīvibhītajam /  
+na kevalaṃ biḍaiḥ kiṃtu kṣārairapi na kṣāraiḥ svarjikāyavakṣāraṭaṅkaṇādyaiḥ // 5.7:4 //
+
+na kevalaṃ kṣāraiḥ kiṃtu snehairapi na snehāni yathā / kaṅguṇikaṃ vinādoṣākarañjaśrīphalodbhavam / kaṭuvātārisiddhārthasomarājīvibhītajam /
+
 atasījaṃ mahākālanimbajaṃ tilajaṃ tathā /  
 apāmārgadevadālīdantītumbaravigrahā /  
 aṅkolonmattabhallātaphalebhyastailasaṃbhavaḥ /  
-iti // GRhtCM_5.7:5 //
+iti // 5.7:5 //
 
 tailairapi na dravati /  
-punarmākṣikasatvena garbhe drutirjāyate // GRhtCM_5.7:6 //
+punarmākṣikasatvena garbhe drutirjāyate // 5.7:6 //
 
-kiṃviśeṣeṇa mākṣikasatvena raktena raktavargeṇa // GRhtCM_5.7:7 //
-tridinaṃ dinatrayaṃ nihitena raktavargāntaḥsthāpitena // GRhtCM_5.7:8 //
-raktavargo yathā /  
+kiṃviśeṣeṇa mākṣikasatvena raktena raktavargeṇa // 5.7:7 //
+
+tridinaṃ dinatrayaṃ nihitena raktavargāntaḥsthāpitena // 5.7:8 //
+
+raktavargo yathā /
+
 dāḍimaṃ kiṃśukaṃ caiva bandhūkaṃ ca kusumbhakam /  
 samāñjiṣṭho haridrādyo lākṣārasasamanvitaḥ /  
 raktacandanasaṃyukto raktavargaḥ prakīrtitaḥ /  
-iti // GRhtCM_5.7:9 //
+iti // 5.7:9 //
 
-START GRht 5.8-12
+### 5.8-12
 
-<mercury:: cāraṇa, garbhadruti>  
+\<mercury:: cāraṇa, garbhadruti>  
 lavaṇaṃ devīsvarasaplutam ahipatraṃ vicūrṇitaṃ śilayā /  
-etat puṭanatritayāt sumṛtaṃ saṃsthāpayedayaḥpātre // GRht_5.8 //
+etat puṭanatritayāt sumṛtaṃ saṃsthāpayedayaḥpātre // 5.8 //
 
 vihitārdhāṃgulanimnā sphuṭavikaṭakaṭorikā mukhādhārā /  
-tasyoparyādeyā kaṭorikā cāṅgulotsedhā // GRht_5.9 //
+tasyoparyādeyā kaṭorikā cāṅgulotsedhā // 5.9 //
 
 vihitacchidratritayā śastā caturaṃgulordhvachidreṣu /  
-lohaśalākā yojyāstatrāpi ca hemapatrāṇi // GRht_5.10 //
+lohaśalākā yojyāstatrāpi ca hemapatrāṇi // 5.10 //
 
 saṃsthāpya vidhūpyante yantrādhastāt pradīpayedagnim /  
-dhūmopalepamātrādbhavanti kṛṣṇāni hemapatrāṇi // GRht_5.11 //
+dhūmopalepamātrādbhavanti kṛṣṇāni hemapatrāṇi // 5.11 //
 
 tānyagnitāpitāni ca paścādyantre mṛtāni dhūmena /  
-pācitahemavidhānāccarati rasendro dravati garbhe ca // GRht_5.12 //
+pācitahemavidhānāccarati rasendro dravati garbhe ca // 5.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-svarṇajāraṇayantravidhānamāha lavaṇamityādi // GRhtCM_5.8-12:1 //
-prathamaṃ lavaṇaṃ saindhavaṃ devīsvarasaplutaṃ kuryāt brāhmīsvakīyarasena saṃmiśraṃ kuryāt // GRhtCM_5.8-12:2 //
-punar brāhmīrasaplutaṃ lavaṇaṃ ca ahipatraṃ tāmbūlidalaṃ tacca dvayaṃ śilayā vitatagrāveṇa cūrṇitaṃ peṣitaṃ kuryāt // GRhtCM_5.8-12:3 //
-punaretad ayaḥpātre lohabhājane saṃsthāpayet // GRhtCM_5.8-12:4 //
-etat sthāpitaṃ dravyaṃ puṭatritayāt tripuṭakaraṇādagnisaṃyogena sumṛtaṃ syāt // GRhtCM_5.8-12:5 //
-tasya devīsvarasaplutasya sumṛtasaindhavasya mukhādhārā sphuṭavikaṭakaṭorikā pātrī kāryā mukhameva ādhāro yasyāḥ sā evaṃvidhā sphuṭā prakaṭā vikaṭā viparītā adhomukhetyarthaḥ sā kaṭorikā vihitā kāryā ayaḥpātrasya // GRhtCM_5.8-12:6 //
-tasyāḥ kaṭorikāyā upari ūrdhvabhāge eṣā kaṭorikā ādeyā sthāpyā // GRhtCM_5.8-12:7 //
-kiṃviśiṣṭā aṅgulotsedhā aṅgula utsedhaḥ parimāṇaṃ yasyāḥ sā tathoktā // GRhtCM_5.8-12:8 //
-punaḥ kiṃviśiṣṭā ardhāṅgulanimnā ardhāṅgulaparimāṇanimnā madhyagā // GRhtCM_5.8-12:9 //
-punaḥ kiṃviśiṣṭā vihitachidratritayā vihitāni kṛtāni chidratritayāni yasyāṃ sā evaṃvidhā śastā ca saṃtulavihitachidratritayā // GRhtCM_5.8-12:10 //
-caturaṅgulordhvā taduparibhāge kaṭorikā caturaṅgulipramāṇonnateti bhāvaḥ // GRhtCM_5.8-12:11 //
-punaśchidreṣu triṣu śalākā yojyā lohaśalākāḥ kṣepyāḥ punastatrāpi chidreṣu hemapatrāṇi kaṇṭakavedhīni kanakapatrāṇi yojyānīti // GRhtCM_5.8-12:12 //
-evaṃvidhe pūrvaṃ nirmite yantre hemapatrāṇi sthāpya vidhūpyante // GRhtCM_5.8-12:13 //
-tato'gniṃ pradīpayet yantrādhastād yantrādhobhāge vahniṃ prajvālayet tadā tāni hemapatrāṇi kṛṣṇāni śyāmavarṇāni bhavanti // GRhtCM_5.8-12:14 //
-kasmāt dhūmopalepamātrāt dhūmaścāsāvupalepaśca dhūmopalepas tanmātrāt tatpramāṇāt // GRhtCM_5.8-12:15 //
-yenauṣadhena dhūpo niruktastenauṣadhenopalepaḥ kāryaḥ patreṣviti // GRhtCM_5.8-12:16 //
-punaḥ kiṃbhūtāni hemapatrāṇi rasendro jarati agnitāpitāni santi vahniyogāttaptāni kṛtāni // GRhtCM_5.8-12:17 //
-svarṇajāraṇamidaṃ gaditam // GRhtCM_5.8-12:18 //
-iti pañcabhiḥ ślokaiḥ kulakam // GRhtCM_5.8-12:19 //
+svarṇajāraṇayantravidhānamāha lavaṇamityādi // 5.8-12:1 //
 
-START GRht 5.13
+prathamaṃ lavaṇaṃ saindhavaṃ devīsvarasaplutaṃ kuryāt brāhmīsvakīyarasena saṃmiśraṃ kuryāt // 5.8-12:2 //
 
-<silver:: garbhadruti (in mercury)>  
+punar brāhmīrasaplutaṃ lavaṇaṃ ca ahipatraṃ tāmbūlidalaṃ tacca dvayaṃ śilayā vitatagrāveṇa cūrṇitaṃ peṣitaṃ kuryāt // 5.8-12:3 //
+
+punaretad ayaḥpātre lohabhājane saṃsthāpayet // 5.8-12:4 //
+
+etat sthāpitaṃ dravyaṃ puṭatritayāt tripuṭakaraṇādagnisaṃyogena sumṛtaṃ syāt // 5.8-12:5 //
+
+tasya devīsvarasaplutasya sumṛtasaindhavasya mukhādhārā sphuṭavikaṭakaṭorikā pātrī kāryā mukhameva ādhāro yasyāḥ sā evaṃvidhā sphuṭā prakaṭā vikaṭā viparītā adhomukhetyarthaḥ sā kaṭorikā vihitā kāryā ayaḥpātrasya // 5.8-12:6 //
+
+tasyāḥ kaṭorikāyā upari ūrdhvabhāge eṣā kaṭorikā ādeyā sthāpyā // 5.8-12:7 //
+
+kiṃviśiṣṭā aṅgulotsedhā aṅgula utsedhaḥ parimāṇaṃ yasyāḥ sā tathoktā // 5.8-12:8 //
+
+punaḥ kiṃviśiṣṭā ardhāṅgulanimnā ardhāṅgulaparimāṇanimnā madhyagā // 5.8-12:9 //
+
+punaḥ kiṃviśiṣṭā vihitachidratritayā vihitāni kṛtāni chidratritayāni yasyāṃ sā evaṃvidhā śastā ca saṃtulavihitachidratritayā // 5.8-12:10 //
+
+caturaṅgulordhvā taduparibhāge kaṭorikā caturaṅgulipramāṇonnateti bhāvaḥ // 5.8-12:11 //
+
+punaśchidreṣu triṣu śalākā yojyā lohaśalākāḥ kṣepyāḥ punastatrāpi chidreṣu hemapatrāṇi kaṇṭakavedhīni kanakapatrāṇi yojyānīti // 5.8-12:12 //
+
+evaṃvidhe pūrvaṃ nirmite yantre hemapatrāṇi sthāpya vidhūpyante // 5.8-12:13 //
+
+tato'gniṃ pradīpayet yantrādhastād yantrādhobhāge vahniṃ prajvālayet tadā tāni hemapatrāṇi kṛṣṇāni śyāmavarṇāni bhavanti // 5.8-12:14 //
+
+kasmāt dhūmopalepamātrāt dhūmaścāsāvupalepaśca dhūmopalepas tanmātrāt tatpramāṇāt // 5.8-12:15 //
+
+yenauṣadhena dhūpo niruktastenauṣadhenopalepaḥ kāryaḥ patreṣviti // 5.8-12:16 //
+
+punaḥ kiṃbhūtāni hemapatrāṇi rasendro jarati agnitāpitāni santi vahniyogāttaptāni kṛtāni // 5.8-12:17 //
+
+svarṇajāraṇamidaṃ gaditam // 5.8-12:18 //
+
+iti pañcabhiḥ ślokaiḥ kulakam // 5.8-12:19 //
+
+### 5.13
+
+\<silver:: garbhadruti (in mercury)>  
 tenaiva tārapatraṃ vidhinā saṃsvedya yantrayogena /  
-jāyeta kṛṣṇavarṇaṃ tattāraṃ dravati garbhe ca // GRht_5.13 //
+jāyeta kṛṣṇavarṇaṃ tattāraṃ dravati garbhe ca // 5.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha rūpyajāraṇamāha tenetyādi // GRhtCM_5.13:1 //
-tenaiva vidhinā pūrvapidhānena tārapatraṃ rūpyadalaṃ kṛṣṇavarṇaṃ śyāmalaprabhaṃ jāyate // GRhtCM_5.13:2 //
-kena saṃsvedya yantrayogena saṃsvedaḥ prabalāgnis tasyedaṃ sambandhi yadyantraṃ yasya yo yogastena // GRhtCM_5.13:3 //
-tattārapatraṃ punaḥ garbhe rasodare dravati jalatvamāpnoti // GRhtCM_5.13:4 //
-punastasmin yantre dravati caśabdāt rasendrastatpatraṃ jarati tārakṛṣṇīti // GRhtCM_5.13:5 //
+atha rūpyajāraṇamāha tenetyādi // 5.13:1 //
 
-START GRht 5.14
+tenaiva vidhinā pūrvapidhānena tārapatraṃ rūpyadalaṃ kṛṣṇavarṇaṃ śyāmalaprabhaṃ jāyate // 5.13:2 //
 
-<gold, silver:: garbhadruti (~)>  
+kena saṃsvedya yantrayogena saṃsvedaḥ prabalāgnis tasyedaṃ sambandhi yadyantraṃ yasya yo yogastena // 5.13:3 //
+
+tattārapatraṃ punaḥ garbhe rasodare dravati jalatvamāpnoti // 5.13:4 //
+
+punastasmin yantre dravati caśabdāt rasendrastatpatraṃ jarati tārakṛṣṇīti // 5.13:5 //
+
+### 5.14
+
+\<gold, silver:: garbhadruti (\~)>  
 athavā balinā vaṅgaṃ nāgābhidhānena yantrayogena /  
-hemāhvaṃ tāraṃ vā dravati ca garbhe na sandehaḥ // GRht_5.14 //
+hemāhvaṃ tāraṃ vā dravati ca garbhe na sandehaḥ // 5.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha yogāntaraṃ āha athavetyādi // GRhtCM_5.14:1 //
-athaveti samuccaye ekārthaniṣṭhatvāt // GRhtCM_5.14:2 //
-balinā gandhena saha vaṅgaṃ yantrayogena kṛṣṇaṃ jāyeta // GRhtCM_5.14:3 //
-kevalaṃ vaṅgaṃ punarnāgābhidhānena saha nāgavidhānamapyevaṃ syāditi vyaktiḥ // GRhtCM_5.14:4 //
-nāgābhidhāneneti nāganāmnā ākhyāhve abhidhānaṃ ca nāmadheyaṃ ca nāma ca ityamaraḥ // GRhtCM_5.14:5 //
-evaṃvidhaṃ vaṅgaṃ vā nāgaṃ vā hemāhvaṃ hemapatraṃ vā tāraṃ tārapatraṃ vā etatsarvaṃ balinā kṛṣṇaṃ jāyeta mṛtaṃ ca sarvaṃ garbhe rasāntare dravati nātra saṃdehaḥ asaṃdigdhamidamuktam // GRhtCM_5.14:6 //
-caśabdājjarati niḥśeṣatvamāpnoti // GRhtCM_5.14:7 //
+atha yogāntaraṃ āha athavetyādi // 5.14:1 //
 
-START GRht 5.15
+athaveti samuccaye ekārthaniṣṭhatvāt // 5.14:2 //
 
-<rasaka:: garbhadruti (~)>  
+balinā gandhena saha vaṅgaṃ yantrayogena kṛṣṇaṃ jāyeta // 5.14:3 //
+
+kevalaṃ vaṅgaṃ punarnāgābhidhānena saha nāgavidhānamapyevaṃ syāditi vyaktiḥ // 5.14:4 //
+
+nāgābhidhāneneti nāganāmnā ākhyāhve abhidhānaṃ ca nāmadheyaṃ ca nāma ca ityamaraḥ // 5.14:5 //
+
+evaṃvidhaṃ vaṅgaṃ vā nāgaṃ vā hemāhvaṃ hemapatraṃ vā tāraṃ tārapatraṃ vā etatsarvaṃ balinā kṛṣṇaṃ jāyeta mṛtaṃ ca sarvaṃ garbhe rasāntare dravati nātra saṃdehaḥ asaṃdigdhamidamuktam // 5.14:6 //
+
+caśabdājjarati niḥśeṣatvamāpnoti // 5.14:7 //
+
+### 5.15
+
+\<rasaka:: garbhadruti (\~)>  
 rasakaṃ balinā yuktaṃ pūrvoktavidhānayogena /  
-pakvaṃ cūrṇaṃ yāvadbhavati bhṛśaṃ dravati garbhe ca // GRht_5.15 //
+pakvaṃ cūrṇaṃ yāvadbhavati bhṛśaṃ dravati garbhe ca // 5.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-prayogāntaramāha rasakamityādi // GRhtCM_5.15:1 //
-rasakaṃ kharparikaṃ balinā gandhena saha yuktaṃ sat militaṃ sat samabhāgena iti śeṣaḥ kena kṛtvā pūrvoktavidhānayogena pūrvoktaṃ yadvidhānaṃ yantrādikaṃ tasya yo'sau yogastena kṛtvā tāvadbhṛśamatyarthaṃ pakvaṃ kāryaṃ yāvadaśarīratāṃ yāti taccūrṇaṃ garbhe rasodare dravati garbhadrutirbhavati caśabdājjarati ca // GRhtCM_5.15:2 //
+prayogāntaramāha rasakamityādi // 5.15:1 //
 
-START GRht 5.16
+rasakaṃ kharparikaṃ balinā gandhena saha yuktaṃ sat militaṃ sat samabhāgena iti śeṣaḥ kena kṛtvā pūrvoktavidhānayogena pūrvoktaṃ yadvidhānaṃ yantrādikaṃ tasya yo'sau yogastena kṛtvā tāvadbhṛśamatyarthaṃ pakvaṃ kāryaṃ yāvadaśarīratāṃ yāti taccūrṇaṃ garbhe rasodare dravati garbhadrutirbhavati caśabdājjarati ca // 5.15:2 //
 
-<gold:: garbhadruti>  
+### 5.16
+
+\<gold:: garbhadruti>  
 vyūḍho'tha gandhakāśmā śataguṇasaṃkhyaṃ tathottame hemni /  
-sūte ca bhavati piṣṭirdravati hi garbhe na vismayaḥ kāryaḥ // GRht_5.16 //
+sūte ca bhavati piṣṭirdravati hi garbhe na vismayaḥ kāryaḥ // 5.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha vyūḍha ityādi // GRhtCM_5.16:1 //
-athetyanantaram // GRhtCM_5.16:2 //
-gandhakāśmā gandhapāṣāṇaḥ śataguṇasaṃkhyaṃ yathā syāttathā uttame hemni pūrṇavarṇe vyūḍho nirvāhyaḥ tadgandhavyūḍhaṃ hema sūte pārade piṣṭirbhavati hi niścitaṃ garbhe rasāntardravati garbhadrutir bhavatītyatravismayo // GRhtCM_5.16:3 //
+vidhyantaramāha vyūḍha ityādi // 5.16:1 //
 
-START GRht 5.17
+athetyanantaram // 5.16:2 //
 
-<gold:: bīja for garbhadruti>  
+gandhakāśmā gandhapāṣāṇaḥ śataguṇasaṃkhyaṃ yathā syāttathā uttame hemni pūrṇavarṇe vyūḍho nirvāhyaḥ tadgandhavyūḍhaṃ hema sūte pārade piṣṭirbhavati hi niścitaṃ garbhe rasāntardravati garbhadrutir bhavatītyatravismayo // 5.16:3 //
+
+### 5.17
+
+\<gold:: bīja for garbhadruti>  
 athavā śatanirvyūḍhaṃ rasakavaraṃ śuddhahemni varabījam /  
-bījaṃ jarati rasendre dravati ca garbhe na sandehaḥ // GRht_5.17 //
+bījaṃ jarati rasendre dravati ca garbhe na sandehaḥ // 5.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha athavetyādi // GRhtCM_5.17:1 //
-athaveti samuccaye rasakavaraṃ śreṣṭhaṃ kharparikaṃ śuddhahemni pūrṇavarṇe śatanirvyūḍhaṃ kuryāt śataguṇanirvāhaḥ kāryaḥ ekaguṇasvarṇe śataguṇanirvāha iti yuktaṃ evaṃ kṛte sati varabījaṃ śreṣṭhabījaṃ bhavati tadbījaṃ garbhe rasodare dravati garbhe drutirbhavati rasendre pārade śīghraṃ avilambitaṃ jarati ca niḥśeṣatām āpnoti vidhānena iti śeṣaḥ atra dravaṇe jaraṇe ca na sandehaḥ // GRhtCM_5.17:2 //
+vidhyantaramāha athavetyādi // 5.17:1 //
 
-START GRht 5.18
+athaveti samuccaye rasakavaraṃ śreṣṭhaṃ kharparikaṃ śuddhahemni pūrṇavarṇe śatanirvyūḍhaṃ kuryāt śataguṇanirvāhaḥ kāryaḥ ekaguṇasvarṇe śataguṇanirvāha iti yuktaṃ evaṃ kṛte sati varabījaṃ śreṣṭhabījaṃ bhavati tadbījaṃ garbhe rasodare dravati garbhe drutirbhavati rasendre pārade śīghraṃ avilambitaṃ jarati ca niḥśeṣatām āpnoti vidhānena iti śeṣaḥ atra dravaṇe jaraṇe ca na sandehaḥ // 5.17:2 //
 
-<gold:: bīja for garbhadruti>  
+### 5.18
+
+\<gold:: bīja for garbhadruti>  
 athavā tālakasatvaṃ śilayā vā tacca hemni nirvyūḍham /  
-śataguṇamatha mūṣāyāṃ jarati rasendro dravati garbhe ca // GRht_5.18 //
+śataguṇamatha mūṣāyāṃ jarati rasendro dravati garbhe ca // 5.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvārthe vidhyantaramāha athavetyādi // GRhtCM_5.18:1 //
-tālakasatvaṃ haritālasāraṃ śataguṇaṃ śataguṇitaṃ hemni kanake nirvyūḍhaṃ andhamūṣāyāṃ vā prakāśamūṣāyāṃ vahniyogena iti śeṣaḥ tālakasatvasya hemni nirvāhaḥ kārya iti vyaktiḥ tacca tat sattvaṃ kevalaṃ vā śilayā manaḥśilayā sārdhaṃ nirvyūḍhaṃ kāryaṃ taddhema garbhe rasodare dravati atha rasendro rasarājaḥ drutaṃ jarati vidhāneneti // GRhtCM_5.18:2 //
+pūrvārthe vidhyantaramāha athavetyādi // 5.18:1 //
 
-START GRht 5.19-21
+tālakasatvaṃ haritālasāraṃ śataguṇaṃ śataguṇitaṃ hemni kanake nirvyūḍhaṃ andhamūṣāyāṃ vā prakāśamūṣāyāṃ vahniyogena iti śeṣaḥ tālakasatvasya hemni nirvāhaḥ kārya iti vyaktiḥ tacca tat sattvaṃ kevalaṃ vā śilayā manaḥśilayā sārdhaṃ nirvyūḍhaṃ kāryaṃ taddhema garbhe rasodare dravati atha rasendro rasarājaḥ drutaṃ jarati vidhāneneti // 5.18:2 //
 
-<lead, tin:: combined māraṇa>  
+### 5.19-21
+
+\<lead, tin:: combined māraṇa>  
 rasadaradābhrakatāpyavimalāmṛtaśulbalohaparpaṭikā /  
-snuhyarkadugdhapiṣṭaṃ kaṃkuṣṭhaśilāyutaṃ nāgam // GRht_5.19 //
+snuhyarkadugdhapiṣṭaṃ kaṃkuṣṭhaśilāyutaṃ nāgam // 5.19 //
 
 abhrakatālakaśaṅkharasasahitaṃ tatpunaḥ punaḥ puṭitam /  
-ciñcākṣāravimiśraṃ vaṅgaṃ nirjīvatāṃ yāti // GRht_5.20 //
+ciñcākṣāravimiśraṃ vaṅgaṃ nirjīvatāṃ yāti // 5.20 //
 
 vidhinānena ca puṭitaṃ mriyate nāgaṃ nirutthatāṃ ca gatam /  
-vaṅgaṃ ca sarvakarmasu niyujyate tadapi gatajīvam // GRht_5.21 //
+vaṅgaṃ ca sarvakarmasu niyujyate tadapi gatajīvam // 5.21 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha vidhyantaramāha rasetyādi // GRhtCM_5.19-21:1 //
-rasadaradābhrakatāpyamiti rasaḥ pāradaḥ darado hiṅgulaḥ abhrakaṃ pratītaṃ tāpyaṃ svarṇamākṣikaṃ vimalā rukmamākṣikaṃ mṛtaṃ yacchulbaṃ tāmraṃ loho muṇḍādiśca eteṣāṃ rasādīnāṃ rasaparpaṭīvat parpaṭikā kāryā // GRhtCM_5.19-21:2 //
-tayā yutaṃ nāgaṃ punaḥ kaṅkuṣṭhaśilāyutaṃ kaṅkuṣṭhaṃ haritapītavarṇo viṣaharapāṣāṇajātiḥ śilā manohvā tābhyāṃ yutaṃ miśritaṃ yannāgaṃ sīsakaḥ snuhyarkadugdhapiṣṭaṃ kāryaṃ snuhī sehuṇḍaḥ arkaḥ prasiddho viṭapī tayordugdhena piṣṭaṃ pāṃśubhūtaṃ mṛtaṃ yannāgaṃ kukkuṭapuṭavidhāneneti śeṣaḥ etadapi bījaṃ siddhaṃ garbhe dravati ca pūrvasaṃbandhāt // GRhtCM_5.19-21:3 //
-atha vaṅgabījavidhānamāha abhraketyādi // GRhtCM_5.19-21:4 //
-ciñcākṣāravimiśraṃ yadvaṅgaṃ amlikākṣārayuktaṃ vaṅgaṃ abhrakatālakaśaṅkharasasahitaṃ abhrakaṃ pratītaṃ tālakaṃ haritālaṃ śaṅkhaṃ kambugrīvaṃ rasaḥ pāradaḥ etaiścaturbhiḥ sahitaṃ yathā syāttathā punaḥ punaḥ vāraṃ vāraṃ nirutthaṃ yāvat tāvatpuṭitaṃ kuryāt // GRhtCM_5.19-21:5 //
-etadauṣadhasyāṃśabhāgena saha puṭanādvaṅgaṃ nirjīvatāṃ yāti pañcatvamāpnoti etadapi bījaṃ siddhaṃ garbhadrāvaṇe jāraṇārthe ca pūrvasaṃbandhāt // GRhtCM_5.19-21:6 //
-nāgavaṅgayor etad auṣadhaṃ kāraṇamityāha vidhinetyādi // GRhtCM_5.19-21:7 //
-anena vidhinā uktavidhānena nāgaṃ sīsakaṃ puṭitaṃ sat mriyate mṛtaṃ bhavatīti vāmunā vidhānenaiva nirutthatāṃ gataṃ aśarīratāṃ prāptaṃ vaṅgaṃ sarvakarmasu cāraṇajāraṇabhakṣaṇādikāryeṣu niyujyate rasajñairiti śeṣaḥ // GRhtCM_5.19-21:8 //
-nāgavaṅgamāraṇam ekavidham evoktam atas tadbhakṣaṇādiṣu parasparaṃ guṇādhikayogyaṃ natu jāraṇādiṣu // GRhtCM_5.19-21:9 //
+atha vidhyantaramāha rasetyādi // 5.19-21:1 //
 
-START GRht 5.22
+rasadaradābhrakatāpyamiti rasaḥ pāradaḥ darado hiṅgulaḥ abhrakaṃ pratītaṃ tāpyaṃ svarṇamākṣikaṃ vimalā rukmamākṣikaṃ mṛtaṃ yacchulbaṃ tāmraṃ loho muṇḍādiśca eteṣāṃ rasādīnāṃ rasaparpaṭīvat parpaṭikā kāryā // 5.19-21:2 //
 
-<gold:: bīja for garbhadruti>  
+tayā yutaṃ nāgaṃ punaḥ kaṅkuṣṭhaśilāyutaṃ kaṅkuṣṭhaṃ haritapītavarṇo viṣaharapāṣāṇajātiḥ śilā manohvā tābhyāṃ yutaṃ miśritaṃ yannāgaṃ sīsakaḥ snuhyarkadugdhapiṣṭaṃ kāryaṃ snuhī sehuṇḍaḥ arkaḥ prasiddho viṭapī tayordugdhena piṣṭaṃ pāṃśubhūtaṃ mṛtaṃ yannāgaṃ kukkuṭapuṭavidhāneneti śeṣaḥ etadapi bījaṃ siddhaṃ garbhe dravati ca pūrvasaṃbandhāt // 5.19-21:3 //
+
+atha vaṅgabījavidhānamāha abhraketyādi // 5.19-21:4 //
+
+ciñcākṣāravimiśraṃ yadvaṅgaṃ amlikākṣārayuktaṃ vaṅgaṃ abhrakatālakaśaṅkharasasahitaṃ abhrakaṃ pratītaṃ tālakaṃ haritālaṃ śaṅkhaṃ kambugrīvaṃ rasaḥ pāradaḥ etaiścaturbhiḥ sahitaṃ yathā syāttathā punaḥ punaḥ vāraṃ vāraṃ nirutthaṃ yāvat tāvatpuṭitaṃ kuryāt // 5.19-21:5 //
+
+etadauṣadhasyāṃśabhāgena saha puṭanādvaṅgaṃ nirjīvatāṃ yāti pañcatvamāpnoti etadapi bījaṃ siddhaṃ garbhadrāvaṇe jāraṇārthe ca pūrvasaṃbandhāt // 5.19-21:6 //
+
+nāgavaṅgayor etad auṣadhaṃ kāraṇamityāha vidhinetyādi // 5.19-21:7 //
+
+anena vidhinā uktavidhānena nāgaṃ sīsakaṃ puṭitaṃ sat mriyate mṛtaṃ bhavatīti vāmunā vidhānenaiva nirutthatāṃ gataṃ aśarīratāṃ prāptaṃ vaṅgaṃ sarvakarmasu cāraṇajāraṇabhakṣaṇādikāryeṣu niyujyate rasajñairiti śeṣaḥ // 5.19-21:8 //
+
+nāgavaṅgamāraṇam ekavidham evoktam atas tadbhakṣaṇādiṣu parasparaṃ guṇādhikayogyaṃ natu jāraṇādiṣu // 5.19-21:9 //
+
+### 5.22
+
+\<gold:: bīja for garbhadruti>  
 mṛtanāgaṃ mṛtavaṅgaṃ mṛtavaraśulvaṃ mṛtaṃ tathā tīkṣṇam /  
-ekaikaṃ hemavare śatanirvyūḍhaṃ dravati garbhe ca // GRht_5.22 //
+ekaikaṃ hemavare śatanirvyūḍhaṃ dravati garbhe ca // 5.22 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nāgavaṅgaśulvatīkṣṇānāṃ jāraṇavidhānamāha mṛtanāgamityādi // GRhtCM_5.22:1 //
-mṛtanāgamiti mṛtaṃ nirjīvatāṃ gataṃ yannāgaṃ sīsakaṃ tathānena vidhānena mṛtaṃ vaṅgaṃ tathā mṛtaṃ nirutthatāṃ gataṃ varaśulbaṃ tāmraṃ tathā ca mṛtaṃ tīkṣṇam arivargeṇeti śeṣaḥ eṣāṃ madhye ekaikaṃ nāgaṃ vā vaṅgaṃ vā śulbaṃ vā tīkṣṇaṃ vā pṛthaktvena hemavare pūrṇavarṇe svarṇe śatanirvyūḍhaṃ hemnaḥ śataguṇanirvāhitaṃ kuryāt tatsiddhaṃ garbhe rasodare dravati caśabdājjarati ca // GRhtCM_5.22:2 //
+nāgavaṅgaśulvatīkṣṇānāṃ jāraṇavidhānamāha mṛtanāgamityādi // 5.22:1 //
 
-START GRht 5.23
+mṛtanāgamiti mṛtaṃ nirjīvatāṃ gataṃ yannāgaṃ sīsakaṃ tathānena vidhānena mṛtaṃ vaṅgaṃ tathā mṛtaṃ nirutthatāṃ gataṃ varaśulbaṃ tāmraṃ tathā ca mṛtaṃ tīkṣṇam arivargeṇeti śeṣaḥ eṣāṃ madhye ekaikaṃ nāgaṃ vā vaṅgaṃ vā śulbaṃ vā tīkṣṇaṃ vā pṛthaktvena hemavare pūrṇavarṇe svarṇe śatanirvyūḍhaṃ hemnaḥ śataguṇanirvāhitaṃ kuryāt tatsiddhaṃ garbhe rasodare dravati caśabdājjarati ca // 5.22:2 //
 
-<gold:: mahābīja>  
+### 5.23
+
+\<gold:: mahābīja>  
 samagarbhe drutikaraṇaṃ hemno vakṣyāmyahaṃ paraṃ yogam /  
-bhrāmakasasyakacūrṇaṃ śatanirvyūḍhaṃ mahābījam // GRht_5.23 //
+bhrāmakasasyakacūrṇaṃ śatanirvyūḍhaṃ mahābījam // 5.23 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mahābījaprabhāvaṃ darśayannāha samagarbha ityādi // GRhtCM_5.23:1 //
-ihāsmiñśāstre vidhinā śāstroktarītyā yāni bījānyuktāni tāni kartavyāni sāmānyeneti bhāvaḥ paraṃ garbhadrutyarthaṃ ayaṃ vārttikendro yogaḥ vārttāsu kuśalā vārtikāḥ śāstropadeśarahitā ityarthaḥ atra bhāvādyarthe ikpratyayaḥ teṣu vārtikeṣu indraḥ pravaro yogaḥ tathānenaiva prakāreṇa ekamataścāyaṃ śāstropadeśikānāṃ śāstropadeśarahitānāṃ ca abhimata ityarthaḥ // GRhtCM_5.23:2 //
+mahābījaprabhāvaṃ darśayannāha samagarbha ityādi // 5.23:1 //
 
-START GRht 5.24-26
+ihāsmiñśāstre vidhinā śāstroktarītyā yāni bījānyuktāni tāni kartavyāni sāmānyeneti bhāvaḥ paraṃ garbhadrutyarthaṃ ayaṃ vārttikendro yogaḥ vārttāsu kuśalā vārtikāḥ śāstropadeśarahitā ityarthaḥ atra bhāvādyarthe ikpratyayaḥ teṣu vārtikeṣu indraḥ pravaro yogaḥ tathānenaiva prakāreṇa ekamataścāyaṃ śāstropadeśikānāṃ śāstropadeśarahitānāṃ ca abhimata ityarthaḥ // 5.23:2 //
 
-<garbhadruti>  
+### 5.24-26
+
+\<garbhadruti>  
 athavā gandhakadhūmaṃ tālakadhūmaṃ śilāhvarasakasya /  
-dattvādhomukhamūṣāṃ dīrghatamāṃ kharparasyārdhe // GRht_5.24 //
+dattvādhomukhamūṣāṃ dīrghatamāṃ kharparasyārdhe // 5.24 //
 
 ūrdhvaṃ lagnā piṣṭī sudṛḍhā ca yathā tathā ca kartavyā /  
-dattvā kharparapṛṣṭhe daityendraṃ dāhayettadanu // GRht_5.25 //
+dattvā kharparapṛṣṭhe daityendraṃ dāhayettadanu // 5.25 //
 
 stokaṃ stokaṃ dattvā karṣāgnau dhmāpayenmṛdā liptām /  
-garbhe dravati hi bījaṃ mriyate tathādhike dāhe // GRht_5.26 //
+garbhe dravati hi bījaṃ mriyate tathādhike dāhe // 5.26 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasodare bījadrāvaṇavidhānamāha athavetyādi // GRhtCM_5.24-26:1 //
-athaveti samuccaye // GRhtCM_5.24-26:2 //
-ūrdhvaṃ dīrghatamamūṣāyantrasya talabhāge piṣṭī rasendrabījayor nirmitā piṣṭikā ca punaḥ sudṛḍhā yathā syāttathā lagnā kartavyā // GRhtCM_5.24-26:3 //
-kiṃ kṛtvā kharparasyārdhe mṛnmayapātrasya khaṇḍārdhe khaṇḍaikadeśa ityarthaḥ dīrghatamāṃ adhobhāgamukhīṃ adhobhāge mukhaṃ yasyāḥ sā tathoktā tāṃ dattvā // GRhtCM_5.24-26:4 //
-punaḥ kiṃ kṛtvā gandhakadhūmaṃ dattvā vā stokaṃ stokaṃ alpamalpaṃ tālakadhūmaṃ dattvā vā śilāhvarasakasya śilāhvā manaḥśilā rasakaḥ kharparaḥ cakavad bhāvasamāsaḥ tasya dhūmaṃ dattvā // GRhtCM_5.24-26:5 //
-punastatkharparaṃ adhomukhamukhāṃ ca mṛdā liptāṃ mṛdveṣṭitāṃ karīṣāgnau dhmāpayet karīṣavahnāvityarthaḥ // GRhtCM_5.24-26:6 //
-evaṃ adhomukhāṃ kharparaṃ ca dattvā daityendraṃ balināmānaṃ prastāvādgandhakaṃ tadanu tatkaraṇapaścād dāhayet // GRhtCM_5.24-26:7 //
-evaṃ kṛte sati rasendramilitaṃ yadbījaṃ tadgarbhe rasendrāntardravati // GRhtCM_5.24-26:8 //
-punarbījasahito rasendro 'dhike dāhe sati mriyata ityarthaḥ // GRhtCM_5.24-26:9 //
-ślokatrayasaṃbandhādviśeṣakam // GRhtCM_5.24-26:10 //
+rasodare bījadrāvaṇavidhānamāha athavetyādi // 5.24-26:1 //
 
-START GRht 5.27
+athaveti samuccaye // 5.24-26:2 //
 
-<viḍa:: production>  
+ūrdhvaṃ dīrghatamamūṣāyantrasya talabhāge piṣṭī rasendrabījayor nirmitā piṣṭikā ca punaḥ sudṛḍhā yathā syāttathā lagnā kartavyā // 5.24-26:3 //
+
+kiṃ kṛtvā kharparasyārdhe mṛnmayapātrasya khaṇḍārdhe khaṇḍaikadeśa ityarthaḥ dīrghatamāṃ adhobhāgamukhīṃ adhobhāge mukhaṃ yasyāḥ sā tathoktā tāṃ dattvā // 5.24-26:4 //
+
+punaḥ kiṃ kṛtvā gandhakadhūmaṃ dattvā vā stokaṃ stokaṃ alpamalpaṃ tālakadhūmaṃ dattvā vā śilāhvarasakasya śilāhvā manaḥśilā rasakaḥ kharparaḥ cakavad bhāvasamāsaḥ tasya dhūmaṃ dattvā // 5.24-26:5 //
+
+punastatkharparaṃ adhomukhamukhāṃ ca mṛdā liptāṃ mṛdveṣṭitāṃ karīṣāgnau dhmāpayet karīṣavahnāvityarthaḥ // 5.24-26:6 //
+
+evaṃ adhomukhāṃ kharparaṃ ca dattvā daityendraṃ balināmānaṃ prastāvādgandhakaṃ tadanu tatkaraṇapaścād dāhayet // 5.24-26:7 //
+
+evaṃ kṛte sati rasendramilitaṃ yadbījaṃ tadgarbhe rasendrāntardravati // 5.24-26:8 //
+
+punarbījasahito rasendro 'dhike dāhe sati mriyata ityarthaḥ // 5.24-26:9 //
+
+ślokatrayasaṃbandhādviśeṣakam // 5.24-26:10 //
+
+### 5.27
+
+\<viḍa:: production>  
 gandhakatālakaśailāḥ sauvīrakarasakagairikaṃ daradam /  
-kṣārāmlalavaṇāni viḍo mākṣikavaikrāntavimalasamabhāgaiḥ // GRht_5.27 //
+kṣārāmlalavaṇāni viḍo mākṣikavaikrāntavimalasamabhāgaiḥ // 5.27 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha suvarṇajāraṇārthaṃ biḍamāha gandhaketyādi // GRhtCM_5.27:1 //
-gandhakatālakaśailā iti gandhakaṃ pratītaṃ tālakaṃ haritālaṃ śailaḥ śilājatuḥ dvaṃdvaḥ samāsaḥ tena tathoktāḥ samabhāgāḥ kāryāḥ // GRhtCM_5.27:2 //
-punaḥ sauvīrakaṃ śuklāñjanaṃ rasakaṃ kharparikaṃ gairikaṃ dhātugairikaṃ daradaṃ hiṅgulaṃ atraikavadbhāvasamāsaḥ tattathoktaṃ samabhāgaṃ kāryam // GRhtCM_5.27:3 //
-punaḥ kṣārāmlalavaṇāni kṣārā yavakṣārādayaḥ amlaṃ jambīrādi lavaṇāni saindhavādīni etānyapi samabhāgāni // GRhtCM_5.27:4 //
-kaiḥ saha mākṣikavaikrāntavimalasamabhāgaiḥ saha mākṣikaṃ svarṇamākṣikaṃ vaikrāntaṃ vajrabhūmijaṃ rajaḥ vimalaṃ rukmamākṣikaṃ etāni samabhāgāni tairbiḍa ucyate sarvaiḥ samabhāgaiḥ sumarditair biḍaḥ kārya ityarthaḥ // GRhtCM_5.27:5 //
+atha suvarṇajāraṇārthaṃ biḍamāha gandhaketyādi // 5.27:1 //
 
-START GRht 5.28
+gandhakatālakaśailā iti gandhakaṃ pratītaṃ tālakaṃ haritālaṃ śailaḥ śilājatuḥ dvaṃdvaḥ samāsaḥ tena tathoktāḥ samabhāgāḥ kāryāḥ // 5.27:2 //
 
-<viḍa:: for garbhadruti>  
+punaḥ sauvīrakaṃ śuklāñjanaṃ rasakaṃ kharparikaṃ gairikaṃ dhātugairikaṃ daradaṃ hiṅgulaṃ atraikavadbhāvasamāsaḥ tattathoktaṃ samabhāgaṃ kāryam // 5.27:3 //
+
+punaḥ kṣārāmlalavaṇāni kṣārā yavakṣārādayaḥ amlaṃ jambīrādi lavaṇāni saindhavādīni etānyapi samabhāgāni // 5.27:4 //
+
+kaiḥ saha mākṣikavaikrāntavimalasamabhāgaiḥ saha mākṣikaṃ svarṇamākṣikaṃ vaikrāntaṃ vajrabhūmijaṃ rajaḥ vimalaṃ rukmamākṣikaṃ etāni samabhāgāni tairbiḍa ucyate sarvaiḥ samabhāgaiḥ sumarditair biḍaḥ kārya ityarthaḥ // 5.27:5 //
+
+### 5.28
+
+\<viḍa:: for garbhadruti>  
 kṛtvā suvarṇapiṣṭīṃ mṛditāṃ ca suveṣṭitāmanenaiva /  
-tripuṭaistapte khalve mṛditā garbhe tathā dravati // GRht_5.28 //
+tripuṭaistapte khalve mṛditā garbhe tathā dravati // 5.28 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-biḍayogādyathā bījaṃ garbhe dravati tathāha kṛtvetyādi // GRhtCM_5.28:1 //
-pūrvoktā yā piṣṭī tāmanenaivoktabiḍayogena tapte khalve taptasaṃbandhāllohamaye tripuṭaiḥ karīṣāgnyātmakair mṛditā gharṣitā sati anenaiva ca veṣṭitā kāryā // GRhtCM_5.28:2 //
-kiṃ kṛtvā suvarṇapiṣṭīṃ kanakapiṣṭīṃ vā anyasyāpi dhātoḥ suvarṇapiṣṭīṃ śobhanavarṇāṃ piṣṭīṃ kṛtvā // GRhtCM_5.28:3 //
-khalve mṛditā satī tathā tenaiva prakāreṇa natvanyaprakāreṇa garbhe rasodare dravati salilarūpā tiṣṭhati // GRhtCM_5.28:4 //
+biḍayogādyathā bījaṃ garbhe dravati tathāha kṛtvetyādi // 5.28:1 //
 
-START GRht 5.29
+pūrvoktā yā piṣṭī tāmanenaivoktabiḍayogena tapte khalve taptasaṃbandhāllohamaye tripuṭaiḥ karīṣāgnyātmakair mṛditā gharṣitā sati anenaiva ca veṣṭitā kāryā // 5.28:2 //
 
-<viḍa:: for garbhadruti>  
+kiṃ kṛtvā suvarṇapiṣṭīṃ kanakapiṣṭīṃ vā anyasyāpi dhātoḥ suvarṇapiṣṭīṃ śobhanavarṇāṃ piṣṭīṃ kṛtvā // 5.28:3 //
+
+khalve mṛditā satī tathā tenaiva prakāreṇa natvanyaprakāreṇa garbhe rasodare dravati salilarūpā tiṣṭhati // 5.28:4 //
+
+### 5.29
+
+\<viḍa:: for garbhadruti>  
 rakte śatanirvyūḍhaṃ netrahitaṃ bhasma vaikrāntakaṃ cātha /  
-vimalaṃ śatanirvyūḍhaṃ grasati samaṃ dravati garbhe ca // GRht_5.29 //
+vimalaṃ śatanirvyūḍhaṃ grasati samaṃ dravati garbhe ca // 5.29 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha vaikrāntagarbhadrutimāha rakta ityādi // GRhtCM_5.29:1 //
-vaikrāntabhasma vajrabhūmijaṃ rajas tadudbhavaṃ bhasma rakte raktagaṇe śatanirvyūḍhaṃ śatavāraṃ nirvāhitaṃ kuryāt // GRhtCM_5.29:2 //
-kiṃviśiṣṭaṃ netrahitaṃ netrahitaśabdena maṇitvaṃ darśitaṃ maṇayo netrahitā iti // GRhtCM_5.29:3 //
-vimalaṃ rūpyamākṣikaṃ śvetavarṇaṃ yanmākṣikaṃ raktagaṇe śatanirvyūḍhaṃ kuryāt // GRhtCM_5.29:4 //
-tadubhayaṃ vaikrāntaṃ vimalaṃ ca raktaśatanirvyūḍhaṃ sat raso grāsavidhānaṃ vihāya samaṃ grasati kavalayati stadgrasitaṃ garbhe rasāntardravati jarati ca iti caśabdārthaḥ // GRhtCM_5.29:5 //
+atha vaikrāntagarbhadrutimāha rakta ityādi // 5.29:1 //
 
-START GRht 5.30
+vaikrāntabhasma vajrabhūmijaṃ rajas tadudbhavaṃ bhasma rakte raktagaṇe śatanirvyūḍhaṃ śatavāraṃ nirvāhitaṃ kuryāt // 5.29:2 //
 
-<viḍa:: for garbhadruti:: immer mit śatanirvāhaṇa>  
+kiṃviśiṣṭaṃ netrahitaṃ netrahitaśabdena maṇitvaṃ darśitaṃ maṇayo netrahitā iti // 5.29:3 //
+
+vimalaṃ rūpyamākṣikaṃ śvetavarṇaṃ yanmākṣikaṃ raktagaṇe śatanirvyūḍhaṃ kuryāt // 5.29:4 //
+
+tadubhayaṃ vaikrāntaṃ vimalaṃ ca raktaśatanirvyūḍhaṃ sat raso grāsavidhānaṃ vihāya samaṃ grasati kavalayati stadgrasitaṃ garbhe rasāntardravati jarati ca iti caśabdārthaḥ // 5.29:5 //
+
+### 5.30
+
+\<viḍa:: for garbhadruti:: immer mit śatanirvāhaṇa>  
 ye kecidviḍayogāḥ kṣārāmlalavaṇāni dīptavargāśca /  
-sarve śatanirvyūḍhā garbhadrutikārakāḥ kathitāḥ // GRht_5.30 //
+sarve śatanirvyūḍhā garbhadrutikārakāḥ kathitāḥ // 5.30 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-raktagaṇādhikyaṃ darśayannāha ya ityādi // GRhtCM_5.30:1 //
-ye kecidviḍayogā atra granthāntareṣvapi ca kathitāḥ tathā kṣārāmlalavaṇāni kathitāni kṣārā yavakṣārādayaḥ atha ca vṛkṣauṣadhisamudbhavāḥ amlā jambīrādayaḥ amlavṛkṣaśākasamudbhavāśca yānyetāni kathitāni ca punarye dīptavargāḥ kathitā dīptikarā yogā abhihitāḥ te sarve biḍakṣārāmlalavaṇadīptavargāḥ śatanirvyūḍhā garbhadrutikārakāḥ garbhe rasodare drutaṃ dravarūpaṃ kurvanti dhātumaṇiratnādīnīti śeṣaḥ // GRhtCM_5.30:2 //
+raktagaṇādhikyaṃ darśayannāha ya ityādi // 5.30:1 //
 
-START GRht 5.31-32
+ye kecidviḍayogā atra granthāntareṣvapi ca kathitāḥ tathā kṣārāmlalavaṇāni kathitāni kṣārā yavakṣārādayaḥ atha ca vṛkṣauṣadhisamudbhavāḥ amlā jambīrādayaḥ amlavṛkṣaśākasamudbhavāśca yānyetāni kathitāni ca punarye dīptavargāḥ kathitā dīptikarā yogā abhihitāḥ te sarve biḍakṣārāmlalavaṇadīptavargāḥ śatanirvyūḍhā garbhadrutikārakāḥ garbhe rasodare drutaṃ dravarūpaṃ kurvanti dhātumaṇiratnādīnīti śeṣaḥ // 5.30:2 //
 
-<Menge nirvāhaṇa => grāsa, der assimiliert wird>  
+### 5.31-32
+
+\<Menge nirvāhaṇa => grāsa, der assimiliert wird>  
 śatanirvyūḍhe ca samaṃ pādonaṃ pañcasaptativyūḍhe /  
-pañcāśati tadardhaṃ pādaḥ syātpañcaviṃśatike // GRht_5.31 //
+pañcāśati tadardhaṃ pādaḥ syātpañcaviṃśatike // 5.31 //
 
 aṣṭāṃśaṃ tu tadardhe ṣoḍaśāṃśaṃ tadardhanirvyūḍhe /  
-tasyārdhe dvātriṃśaccatuḥṣaṣṭyaṃśaṃ tadardhanirvyūḍhe // GRht_5.32 //
+tasyārdhe dvātriṃśaccatuḥṣaṣṭyaṃśaṃ tadardhanirvyūḍhe // 5.32 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-śatanirvāhitādau samādividhānamāha śatetyādi // GRhtCM_5.31-32:1 //
-śatanirvyūḍha iti śatavāraṃ nirvāhite raktagaṇe iti śeṣaḥ samaṃ tulyaṃ grasati rasa iti śeṣaḥ // GRhtCM_5.31-32:2 //
-punaḥ pañcasaptativyūḍhe sati pādonaṃ caturthāṃśavarjitaṃ samagraṃ grasatīti // GRhtCM_5.31-32:3 //
-punaḥ pañcāśannirvyūḍhe sati tadardhaṃ samasyārdhamiti // GRhtCM_5.31-32:4 //
-punaḥ pañcaviṃśatike sati pādaścaturthāṃśam // GRhtCM_5.31-32:5 //
-nyūnādhike nirvyūḍhe sati nyūnādhikāṃśo jñeya iti viśeṣārthaḥ // GRhtCM_5.31-32:6 //
-alpanirvyūḍhakramamāha aṣṭāṃśamityādi // GRhtCM_5.31-32:7 //
-tu punastadardhe sārdhadvādaśake nirvyūḍhe sati aṣṭāṃśaṃ tadardhe ṣaḍvāranirvyūḍhe sati ṣoḍaśāṃśamiti punastasyārdhe trivāranirvyūḍhe sati dvātriṃśadaṃśaṃ tadardhanirvyūḍhe ekadvivāranirvyūḍhe sati catuḥṣaṣṭyaṃśaṃ raso grasatītyarthaḥ // GRhtCM_5.31-32:8 //
+śatanirvāhitādau samādividhānamāha śatetyādi // 5.31-32:1 //
 
-START GRht 5.33
+śatanirvyūḍha iti śatavāraṃ nirvāhite raktagaṇe iti śeṣaḥ samaṃ tulyaṃ grasati rasa iti śeṣaḥ // 5.31-32:2 //
 
-<garbhadruti>  
+punaḥ pañcasaptativyūḍhe sati pādonaṃ caturthāṃśavarjitaṃ samagraṃ grasatīti // 5.31-32:3 //
+
+punaḥ pañcāśannirvyūḍhe sati tadardhaṃ samasyārdhamiti // 5.31-32:4 //
+
+punaḥ pañcaviṃśatike sati pādaścaturthāṃśam // 5.31-32:5 //
+
+nyūnādhike nirvyūḍhe sati nyūnādhikāṃśo jñeya iti viśeṣārthaḥ // 5.31-32:6 //
+
+alpanirvyūḍhakramamāha aṣṭāṃśamityādi // 5.31-32:7 //
+
+tu punastadardhe sārdhadvādaśake nirvyūḍhe sati aṣṭāṃśaṃ tadardhe ṣaḍvāranirvyūḍhe sati ṣoḍaśāṃśamiti punastasyārdhe trivāranirvyūḍhe sati dvātriṃśadaṃśaṃ tadardhanirvyūḍhe ekadvivāranirvyūḍhe sati catuḥṣaṣṭyaṃśaṃ raso grasatītyarthaḥ // 5.31-32:8 //
+
+### 5.33
+
+\<garbhadruti>  
 iti gaditāṃ garbhadrutimabhiṣavayogena cāmlavargeṇa /  
-svedanavidhinā jñātvā mṛditāṃ tapte tu khalvatale // GRht_5.33 //
+svedanavidhinā jñātvā mṛditāṃ tapte tu khalvatale // 5.33 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-garbhadrutau satyāṃ kartavyamāha itītyādi // GRhtCM_5.33:1 //
-ityuktavidhānena gaditāṃ kathitāṃ garbhadrutiṃ jñātvā tapte khalvatale lohamaye karīṣāgninā uṣṇatāṃ nīte mṛditāṃ kuryāt // GRhtCM_5.33:2 //
-kena abhiṣavayogena abhiṣavaḥ saṃmardanaṃ tasya yogena na kevalamanena amlavargeṇa ca jambīrādinā na kevalamanenāpi svedanavidhinā ca svedanavidhiḥ svedanasaṃskāroktatvānnātrābhihitaḥ jāraṇahetoriti śeṣaḥ // GRhtCM_5.33:3 //
+garbhadrutau satyāṃ kartavyamāha itītyādi // 5.33:1 //
 
-START GRht 5.34
+ityuktavidhānena gaditāṃ kathitāṃ garbhadrutiṃ jñātvā tapte khalvatale lohamaye karīṣāgninā uṣṇatāṃ nīte mṛditāṃ kuryāt // 5.33:2 //
 
-<Durchfṃhrung von saṃskāra gemĪ“ den verwendeten bījas usw.>  
+kena abhiṣavayogena abhiṣavaḥ saṃmardanaṃ tasya yogena na kevalamanena amlavargeṇa ca jambīrādinā na kevalamanenāpi svedanavidhinā ca svedanavidhiḥ svedanasaṃskāroktatvānnātrābhihitaḥ jāraṇahetoriti śeṣaḥ // 5.33:3 //
+
+### 5.34
+
+\<Durchfṃhrung von saṃskāra gemĪ“ den verwendeten bījas usw.>  
 jñātvā bījabalābalamardanayogaṃ kṛtaṃ ca rasarāje /  
-svedavidhānaṃ ca puṭaṃ yantraṃ vā vihitarasakarma // GRht_5.34 //
+svedavidhānaṃ ca puṭaṃ yantraṃ vā vihitarasakarma // 5.34 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mardanasvedanayoḥ pūrvopakaraṇaṃ darśayannāha jñātvetyādi // GRhtCM_5.34:1 //
-bījabalābalamardanayogaṃ kṛtaṃ jñātvā bījānāṃ dhātūpadhātuyogajanitānāṃ balābale nyūnādhike yo'sau mardanayogastameva kṛtaṃ jñātvā viditvā rasarāje svedavidhānaṃ kuryāt vā puṭaṃ vahniyogaṃ kuryāt vā yantraṃ vihitarasakarma kuryāt vihitaṃ kṛtaṃ rasasya karma saṃskārarūpaṃ yatra tathoktaṃ garbhayantrādikamityarthaḥ // GRhtCM_5.34:2 //
+mardanasvedanayoḥ pūrvopakaraṇaṃ darśayannāha jñātvetyādi // 5.34:1 //
 
-START GRht 5.35
+bījabalābalamardanayogaṃ kṛtaṃ jñātvā bījānāṃ dhātūpadhātuyogajanitānāṃ balābale nyūnādhike yo'sau mardanayogastameva kṛtaṃ jñātvā viditvā rasarāje svedavidhānaṃ kuryāt vā puṭaṃ vahniyogaṃ kuryāt vā yantraṃ vihitarasakarma kuryāt vihitaṃ kṛtaṃ rasasya karma saṃskārarūpaṃ yatra tathoktaṃ garbhayantrādikamityarthaḥ // 5.34:2 //
+
+### 5.35
 
 sūtavaraṃ lakṣayate bījaṃ nopekṣatāṃ yathā yāti /  
-tadvatkāryaṃ vidhinā sukarma gurupādanirdiṣṭam // GRht_5.35 //
+tadvatkāryaṃ vidhinā sukarma gurupādanirdiṣṭam // 5.35 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sūtakarmaṇo durbodhatvādgurupādaṃ stuvannāha sūtetyādi // GRhtCM_5.35:1 //
-yathā yena prakāreṇa sūtavaraṃ pāradaḥ lakṣayate jñāyate karmakṛteti śeṣaḥ punaryathā bījaṃ upekṣatāṃ na yāti samyak milati tadvattenaiva prakāreṇa gurupādanirdiṣṭaṃ karma ācāryavaryadarśitaṃ pūjyaṃ saṃskārarūpaṃ vidhinā ācāryoktavidhānena kuryāt // GRhtCM_5.35:2 //
+sūtakarmaṇo durbodhatvādgurupādaṃ stuvannāha sūtetyādi // 5.35:1 //
+
+yathā yena prakāreṇa sūtavaraṃ pāradaḥ lakṣayate jñāyate karmakṛteti śeṣaḥ punaryathā bījaṃ upekṣatāṃ na yāti samyak milati tadvattenaiva prakāreṇa gurupādanirdiṣṭaṃ karma ācāryavaryadarśitaṃ pūjyaṃ saṃskārarūpaṃ vidhinā ācāryoktavidhānena kuryāt // 5.35:2 //
+
 gurupādalakṣaṇam /  
 sarvaśāstraviśeṣajñaḥ kuśalo rasakarmaṇi /  
 evaṃlakṣaṇasaṃyukto rasavidyāgururbhavet /  
-iti // GRhtCM_5.35:3 //
+iti // 5.35:3 //
 
-iti garbhadrutijāraṇaprakaraṇam // GRhtCM_5.35:4 //
+iti garbhadrutijāraṇaprakaraṇam // 5.35:4 //
 
-START GRht 5.36
+### 5.36
 
-<bāhyadruti>  
+\<bāhyadruti>  
 bāhyadrutirati vimalā sphurati hi keṣāṃcideva siddhānām /  
-tebhyaḥ samyak jñātvā kalanāḥ kāryāstathā drutayaḥ // GRht_5.36 //
+tebhyaḥ samyak jñātvā kalanāḥ kāryāstathā drutayaḥ // 5.36 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-bāhyadrutiṃ praśaṃsannāha bāhyadrutir ityādi // GRhtCM_5.36:1 //
-drutirdvidhoktā garbhadrutirbāhyadrutiśceti // GRhtCM_5.36:2 //
-garbhadrutiḥ pūrvamuktā bāhyadrutir adhunābhidhīyate // GRhtCM_5.36:3 //
-kiṃviśiṣṭā ativimalā nirmalatarā // GRhtCM_5.36:4 //
-eṣā ca punaḥ keṣāṃcideva siddhānāṃ sphurati siddhā rasavidyāpāragā nityanāthādayaḥ teṣāṃ te jānantīti // GRhtCM_5.36:5 //
-duṣprāpyatvāt bāhyadrutiriha viralā // GRhtCM_5.36:6 //
-tebhyaḥ samyak jñātvā tathā tenaiva siddhodeśavidhānena drutayo bāhyadrutayaḥ // GRhtCM_5.36:7 //
+bāhyadrutiṃ praśaṃsannāha bāhyadrutir ityādi // 5.36:1 //
 
-START GRht 5.37-38
+drutirdvidhoktā garbhadrutirbāhyadrutiśceti // 5.36:2 //
 
-<jāraṇa of lead>  
+garbhadrutiḥ pūrvamuktā bāhyadrutir adhunābhidhīyate // 5.36:3 //
+
+kiṃviśiṣṭā ativimalā nirmalatarā // 5.36:4 //
+
+eṣā ca punaḥ keṣāṃcideva siddhānāṃ sphurati siddhā rasavidyāpāragā nityanāthādayaḥ teṣāṃ te jānantīti // 5.36:5 //
+
+duṣprāpyatvāt bāhyadrutiriha viralā // 5.36:6 //
+
+tebhyaḥ samyak jñātvā tathā tenaiva siddhodeśavidhānena drutayo bāhyadrutayaḥ // 5.36:7 //
+
+### 5.37-38
+
+\<jāraṇa of lead>  
 varanāgaṃ rasarājaṃ bījavaraṃ sāritaṃ tathā tritayam /  
-gandhakaśilālasahitaṃ nirnāgaṃ dīpavartito bhavati // GRht_5.37 //
+gandhakaśilālasahitaṃ nirnāgaṃ dīpavartito bhavati // 5.37 //
 
 baddhvā sudṛḍhe vastre poṭalikāyāṃ śikhīkṛto dīpaḥ /  
-taile magnaṃ kṛtvā nirnāgaṃ jāyate kṣipram // GRht_5.38 //
+taile magnaṃ kṛtvā nirnāgaṃ jāyate kṣipram // 5.38 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha nāgajāraṇamāha varanāgamityādi // GRhtCM_5.37-38:1 //
-varanāgaṃ śreṣṭhajāti sīsakaṃ jāraṇayogyaṃ rasarājaṃ uktasaṃskāraiḥ saṃskṛtaṃ pāradaṃ bījavaraṃ hemabījaṃ etattrayaṃ sāritaṃ militaṃ kāryaṃ punargandhakaśilālasahitaṃ gandhakaṃ pratītaṃ śilā manaḥśilā ālaṃ haritālaṃ dvandvastāni taiḥ sahitaṃ ca kāryaṃ etat sarvaṣaṭkaṃ dīpavartitaḥ prajvālitadīpavartiyogāt nirnāgaṃ nāgavarjitaṃ bhavati nāgaṃ jaratītyarthaḥ // GRhtCM_5.37-38:2 //
-yathā nirṇāgaṃ syāttathā vidhānam āha baddhvetyādi // GRhtCM_5.37-38:3 //
-tatpūrvoktaṃ ṣaṭkaṃ sudṛḍhe vastre nūtane vastre atropaśleṣike 'dhikaraṇe saptamī poṭalikāyāṃ baddhvā punastaile tilodbhave tatṣaṭkaṃ magnaṃ nimajjitaṃ kṛtvā tadadhaḥ śikhīkṛto dīpo'vadhāryaḥ na śikhī śikhāyuktaḥ kṛtaḥ śikhīkṛtaḥ śikhāvānityarthaḥ // GRhtCM_5.37-38:4 //
-anena vidhinā kṣipraṃ śīghraṃ nirnāgaṃ syāditi // GRhtCM_5.37-38:5 //
+atha nāgajāraṇamāha varanāgamityādi // 5.37-38:1 //
 
-START GRht 5.39-40
+varanāgaṃ śreṣṭhajāti sīsakaṃ jāraṇayogyaṃ rasarājaṃ uktasaṃskāraiḥ saṃskṛtaṃ pāradaṃ bījavaraṃ hemabījaṃ etattrayaṃ sāritaṃ militaṃ kāryaṃ punargandhakaśilālasahitaṃ gandhakaṃ pratītaṃ śilā manaḥśilā ālaṃ haritālaṃ dvandvastāni taiḥ sahitaṃ ca kāryaṃ etat sarvaṣaṭkaṃ dīpavartitaḥ prajvālitadīpavartiyogāt nirnāgaṃ nāgavarjitaṃ bhavati nāgaṃ jaratītyarthaḥ // 5.37-38:2 //
 
-<jāraṇa of lead>  
+yathā nirṇāgaṃ syāttathā vidhānam āha baddhvetyādi // 5.37-38:3 //
+
+tatpūrvoktaṃ ṣaṭkaṃ sudṛḍhe vastre nūtane vastre atropaśleṣike 'dhikaraṇe saptamī poṭalikāyāṃ baddhvā punastaile tilodbhave tatṣaṭkaṃ magnaṃ nimajjitaṃ kṛtvā tadadhaḥ śikhīkṛto dīpo'vadhāryaḥ na śikhī śikhāyuktaḥ kṛtaḥ śikhīkṛtaḥ śikhāvānityarthaḥ // 5.37-38:4 //
+
+anena vidhinā kṣipraṃ śīghraṃ nirnāgaṃ syāditi // 5.37-38:5 //
+
+### 5.39-40
+
+\<jāraṇa of lead>  
 kṛtvātra dīrghamūṣāṃ sudṛḍhāṃ dhmātaṃ tu bhasmagartāyām /  
-kṣiptvā śilālacūrṇaṃ paścātsūtaṃ tataḥ śilācūrṇaṃ // GRht_5.39 //
+kṣiptvā śilālacūrṇaṃ paścātsūtaṃ tataḥ śilācūrṇaṃ // 5.39 //
 
 saṃsthāpya bhasmanāto dhmātaṃ syātsvāṃgaśītalaṃ yāvat /  
-ākṛṣya tatra sūtaṃ jñātvā nāgaṃ subhakṣitaṃ sakalam // GRht_5.40 //
+ākṛṣya tatra sūtaṃ jñātvā nāgaṃ subhakṣitaṃ sakalam // 5.40 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nirnāgakaraṇe vidhānamāha kṛtvetyādi // GRhtCM_5.39-40:1 //
-tu punaḥ dīrghāṃ gostanākārāṃ sudṛḍhāṃ nirvraṇavajropamāṃ mūṣāṃ kṛtvā tāṃ mūṣāṃ prati śilālacūrṇaṃ kṣiptvā śilā manohvā ālaṃ haritālaṃ etayoścūrṇaṃ paścātsūtaṃ pūrvoktaṃ pāradaṃ kṣiptvā tato'nantaraṃ śilācūrṇaṃ kṣiptvā tāmeva rasasaṃyuktāṃ mūṣāṃ bhasmagartāyāṃ bhasmanā yuktā yā gartā tasyāṃ dhmātaṃ kuryāt punastāvadbhasmanā ācchādya yāvatsvāṅgaśītalaṃ svayameva śītalaṃ syāt // GRhtCM_5.39-40:2 //
-tatra tasyāṃ mūṣāyāṃ sakalaṃ samastaṃ nāgaṃ subhakṣitaṃ jīrṇatāṃ gataṃ jñātvā sūtaṃ ākṛṣya uddhārya nirnāgakaraṇavidhānam etat // GRhtCM_5.39-40:3 //
+nirnāgakaraṇe vidhānamāha kṛtvetyādi // 5.39-40:1 //
 
-START GRht 5.41
+tu punaḥ dīrghāṃ gostanākārāṃ sudṛḍhāṃ nirvraṇavajropamāṃ mūṣāṃ kṛtvā tāṃ mūṣāṃ prati śilālacūrṇaṃ kṣiptvā śilā manohvā ālaṃ haritālaṃ etayoścūrṇaṃ paścātsūtaṃ pūrvoktaṃ pāradaṃ kṣiptvā tato'nantaraṃ śilācūrṇaṃ kṣiptvā tāmeva rasasaṃyuktāṃ mūṣāṃ bhasmagartāyāṃ bhasmanā yuktā yā gartā tasyāṃ dhmātaṃ kuryāt punastāvadbhasmanā ācchādya yāvatsvāṅgaśītalaṃ svayameva śītalaṃ syāt // 5.39-40:2 //
 
-<bīja of nāgajīrṇapārada>  
+tatra tasyāṃ mūṣāyāṃ sakalaṃ samastaṃ nāgaṃ subhakṣitaṃ jīrṇatāṃ gataṃ jñātvā sūtaṃ ākṛṣya uddhārya nirnāgakaraṇavidhānam etat // 5.39-40:3 //
+
+### 5.41
+
+\<bīja of nāgajīrṇapārada>  
 jñātvā nāgaṃ truṭitaṃ punarapi dadyādyathā bhavettriguṇam /  
-paścācchuddhaṃ kṛtvā bījavaraṃ yojayettadanu // GRht_5.41 //
+paścācchuddhaṃ kṛtvā bījavaraṃ yojayettadanu // 5.41 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nirnāgānantaraṃ yatkartavyaṃ tadāha jñātvetyādi // GRhtCM_5.41:1 //
-nāgaṃ sīsakaṃ truṭitaṃ buddhvā punarapi nāgaṃ dahyāt pūrvoktavidhānena pārade iti śeṣaḥ // GRhtCM_5.41:2 //
-yathā nāgaṃ triguṇitaṃ bhavettathaiva kuryāt // GRhtCM_5.41:3 //
-paścātsūtaṃ śuddhaṃ kṛtvā pāradaṃ nirnāgaṃ vidhāya tadanu nāgajāraṇānantaraṃ bījavaraṃ pūrvoktaṃ yojayet // GRhtCM_5.41:4 //
+nirnāgānantaraṃ yatkartavyaṃ tadāha jñātvetyādi // 5.41:1 //
 
-START GRht 5.42
+nāgaṃ sīsakaṃ truṭitaṃ buddhvā punarapi nāgaṃ dahyāt pūrvoktavidhānena pārade iti śeṣaḥ // 5.41:2 //
 
-<mercury:: jāraṇa of tin>  
+yathā nāgaṃ triguṇitaṃ bhavettathaiva kuryāt // 5.41:3 //
+
+paścātsūtaṃ śuddhaṃ kṛtvā pāradaṃ nirnāgaṃ vidhāya tadanu nāgajāraṇānantaraṃ bījavaraṃ pūrvoktaṃ yojayet // 5.41:4 //
+
+### 5.42
+
+\<mercury:: jāraṇa of tin>  
 athavā tāraṃ vaṅgaṃ sūtaṃ saṃsārya vaṅgaparihīnam /  
-tālakayogena tathā nirvaṅgaṃ yantrayogena // GRht_5.42 //
+tālakayogena tathā nirvaṅgaṃ yantrayogena // 5.42 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha tārayogam āha athavetyādi // GRhtCM_5.42:1 //
-athaveti vidhānāntaram // GRhtCM_5.42:2 //
-tāraṃ vaṅgaṃ sūtam iti tāraṃ rūpyaṃ vaṅgaṃ khurakaṃ sūtaṃ saṃskṛtapāradaṃ etattritayaṃ saṃsārya melanaṃ vidhāya vaṅgaparihīnaṃ kuryāt tathā tenaiva vidhānena tālasya yo'sau yogastena yantrayogena ca dīrghamūṣāyogena ca nirvaṅgaṃ vaṅgavivarjitaṃ kuryāt // GRhtCM_5.42:3 //
+atha tārayogam āha athavetyādi // 5.42:1 //
 
-START GRht 5.43
+athaveti vidhānāntaram // 5.42:2 //
 
-<mercury:: jāraṇa of tin>  
+tāraṃ vaṅgaṃ sūtam iti tāraṃ rūpyaṃ vaṅgaṃ khurakaṃ sūtaṃ saṃskṛtapāradaṃ etattritayaṃ saṃsārya melanaṃ vidhāya vaṅgaparihīnaṃ kuryāt tathā tenaiva vidhānena tālasya yo'sau yogastena yantrayogena ca dīrghamūṣāyogena ca nirvaṅgaṃ vaṅgavivarjitaṃ kuryāt // 5.42:3 //
+
+### 5.43
+
+\<mercury:: jāraṇa of tin>  
 athavā vastranibaddhaṃ girijatusahitaṃ suveṣṭitaṃ māṣaiḥ /  
-pakvaṃ taile vaṭakaṃ nirvaṅgaṃ jāyate nūnam // GRht_5.43 //
+pakvaṃ taile vaṭakaṃ nirvaṅgaṃ jāyate nūnam // 5.43 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha athavetyādi // GRhtCM_5.43:1 //
-athavā tāraṃ vaṅgaṃ vaṭakākāraṃ taile tilodbhave pakvaṃ kuryāt nūnaṃ niścitaṃ tadvaṭakaṃ tathā pakvaṃ kuryādyathā nirvaṅgaṃ jāyate vahniyogena iti śeṣaḥ // GRhtCM_5.43:2 //
+vidhyantaramāha athavetyādi // 5.43:1 //
 
-START GRht 5.44-46
+athavā tāraṃ vaṅgaṃ vaṭakākāraṃ taile tilodbhave pakvaṃ kuryāt nūnaṃ niścitaṃ tadvaṭakaṃ tathā pakvaṃ kuryādyathā nirvaṅgaṃ jāyate vahniyogena iti śeṣaḥ // 5.43:2 //
 
-<bīja:: for garbhadruti>  
+### 5.44-46
+
+\<bīja:: for garbhadruti>  
 piṣṭīstambhaṃ kṛtvā bījavareṇaiva sāritaṃ tadanu /  
-<bīja:: for garbhadruti>  
-athavā baddharasena tu sahitaṃ bījaṃ surañjitaṃ kṛtvā // GRht_5.44 //
+\<bīja:: for garbhadruti>  
+athavā baddharasena tu sahitaṃ bījaṃ surañjitaṃ kṛtvā // 5.44 //
 
 gandhakanihitaṃ sūtaṃ nihitānihitaṃ ca śṛṅkhalāyāṃ tat /  
-yojitanirvyūḍharase garbhadrutikārakaṃ nūnam // GRht_5.45 //
+yojitanirvyūḍharase garbhadrutikārakaṃ nūnam // 5.45 //
 
 sūtakabhasmavareṇa tu bījaṃ kṛtvā rasendrake garbhe /  
-mṛditā piṣṭī vidhinā hyabhiṣavayogāddravati garbhe ca // GRht_5.46 //
+mṛditā piṣṭī vidhinā hyabhiṣavayogāddravati garbhe ca // 5.46 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhānāntaramāha piṣṭītyādi // GRhtCM_5.44-46:1 //
-bījavareṇaiva pūrvakanakabījenaiva sāritaṃ militaṃ sat piṣṭīstambhaṃ khoṭastambhaṃ kṛtvā tadanu tatpaścāt athaveti prakārāntaraṃ darśayati tu punaḥ baddharasena khoṭabaddharasena sahitaṃ surañjitaṃ śobhanavidhānena varṇavṛddhīkṛtaṃ bījaṃ svarṇabījaṃ saṃyutaṃ kuryāt yoga eva kārya iti dvividhānam uktam // GRhtCM_5.44-46:2 //
-anyaccāha gandhaketyādi // GRhtCM_5.44-46:3 //
-gandhakanihitaṃ gandhake nihitaṃ sthāpitaṃ sūtaṃ ūrdhvādho gandhakaṃ dattvā sūtaṃ madhyasthaṃ kuryādityarthaḥ // GRhtCM_5.44-46:4 //
-ca punarevaṃvidhaṃ sūtaṃ śṛṅkhalāyāṃ śṛṅkhalīkaraṇayoge nihitānihitaṃ yannihitaṃ tadanihitam ajāritaṃ kāryaṃ nihitānihitasaṃyogāt śṛṅkhaleyaṃ nūnaṃ niścitaṃ yojitanirvyūḍharase pūrvaṃ yojitaṃ paścānnirvāhitaṃ nirvyūḍhaṃ yatra tattasminnevaṃvidharase garbhadrutiḥ pāradasyodare bījāni dravanti // GRhtCM_5.44-46:5 //
-piṣṭīvidhinā jāraṇamāha sūtaketyādi // GRhtCM_5.44-46:6 //
-tu punaḥ rasendrake garbhe rasendrakṛto yo'sau garbhastasmin bījaṃ kṛtvā vidhinā piṣṭīrvidheyā sā piṣṭī mṛditā kāryā kasmāt abhiṣavayogāt saṃmardanayogāt kena saha sūtakabhasmavareṇa saha sūtakasya yadbhasmavaraṃ tena sā piṣṭī garbhe dravati caśabdājjarati ca // GRhtCM_5.44-46:7 //
+vidhānāntaramāha piṣṭītyādi // 5.44-46:1 //
 
-START GRht 5.47-49
+bījavareṇaiva pūrvakanakabījenaiva sāritaṃ militaṃ sat piṣṭīstambhaṃ khoṭastambhaṃ kṛtvā tadanu tatpaścāt athaveti prakārāntaraṃ darśayati tu punaḥ baddharasena khoṭabaddharasena sahitaṃ surañjitaṃ śobhanavidhānena varṇavṛddhīkṛtaṃ bījaṃ svarṇabījaṃ saṃyutaṃ kuryāt yoga eva kārya iti dvividhānam uktam // 5.44-46:2 //
 
-<bīja:: for garbhadruti>  
+anyaccāha gandhaketyādi // 5.44-46:3 //
+
+gandhakanihitaṃ gandhake nihitaṃ sthāpitaṃ sūtaṃ ūrdhvādho gandhakaṃ dattvā sūtaṃ madhyasthaṃ kuryādityarthaḥ // 5.44-46:4 //
+
+ca punarevaṃvidhaṃ sūtaṃ śṛṅkhalāyāṃ śṛṅkhalīkaraṇayoge nihitānihitaṃ yannihitaṃ tadanihitam ajāritaṃ kāryaṃ nihitānihitasaṃyogāt śṛṅkhaleyaṃ nūnaṃ niścitaṃ yojitanirvyūḍharase pūrvaṃ yojitaṃ paścānnirvāhitaṃ nirvyūḍhaṃ yatra tattasminnevaṃvidharase garbhadrutiḥ pāradasyodare bījāni dravanti // 5.44-46:5 //
+
+piṣṭīvidhinā jāraṇamāha sūtaketyādi // 5.44-46:6 //
+
+tu punaḥ rasendrake garbhe rasendrakṛto yo'sau garbhastasmin bījaṃ kṛtvā vidhinā piṣṭīrvidheyā sā piṣṭī mṛditā kāryā kasmāt abhiṣavayogāt saṃmardanayogāt kena saha sūtakabhasmavareṇa saha sūtakasya yadbhasmavaraṃ tena sā piṣṭī garbhe dravati caśabdājjarati ca // 5.44-46:7 //
+
+### 5.47-49
+
+\<bīja:: for garbhadruti>  
 patrābhrakaṃ ca satvaṃ kāṃkṣī vā kāntamākṣikaṃ puṭitam /  
-nirguṇḍī gṛhakanyā cāṅgerī palāśaśākaiśca // GRht_5.47 //
+nirguṇḍī gṛhakanyā cāṅgerī palāśaśākaiśca // 5.47 //
 
 tāvatpuṭitaṃ kṛtvā yāvatsindūrasaprabhaṃ bhavati /  
-tatpādaśeṣalavaṇaṃ haṇḍikapākena pācitaṃ sudṛḍham // GRht_5.48 //
+tatpādaśeṣalavaṇaṃ haṇḍikapākena pācitaṃ sudṛḍham // 5.48 //
 
 ekaikaṃ śatavyūḍhaṃ bījavaraṃ jārayedrasendrasya /  
-garbhe dravati ca kṣipraṃ hyabhiṣavayogena mṛditamaṅgulyā // GRht_5.49 //
+garbhe dravati ca kṣipraṃ hyabhiṣavayogena mṛditamaṅgulyā // 5.49 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-bījavaravidhānamāha patrābhrakam ityādi // GRhtCM_5.47-49:1 //
-patrābhrakamiti abhrakasya patrāṇi vābhrakasya satvaṃ punaḥ kāṃkṣī saurāṣṭrī kāntamākṣikaṃ kāntaścumbakaḥ mākṣikaṃ svarṇamākṣikaṃ eteṣāṃ dvandva ekatvaṃ punaretat nirguṇḍīgṛhakanyācāṅgerīpalāśaśākaiḥ puṭitaṃ nirguṇḍī sephālikā gṛhakanyā kumārī cāṅgerī amlaśākaḥ palāśo brahmavṛkṣaḥ śāko vṛkṣaviśeṣaḥ eteṣāṃ dvandvasamāsaḥ eteṣāṃ rasaṃ gṛhītvā pūrvauṣadhapuṭitaṃ kuryāt gharme iti śeṣaḥ // GRhtCM_5.47-49:2 //
-tadauṣadhaṃ puṭitaṃ kṛtvā punastatpuṭitamauṣadhaṃ tatpādaśeṣaṃ caturthāṃśaṃ lavaṇaṃ saindhavaṃ dattvā haṇḍikāpākena haṇḍikāyāṃ mṛdbhājane yaḥ pākastena pācitaṃ vahnau puṭitaṃ tāvatkuryād yāvat sindūrasaṃprabhaṃ sindūratulyavarṇaṃ bhavati // GRhtCM_5.47-49:3 //
-kathaṃ pācitaṃ kuryāt sudṛḍhaṃ yathā syāttathā ekaikaṃ śatavyūḍhamiti // GRhtCM_5.47-49:4 //
-pūrvoktānāṃ sindūrīkṛtānām uparasānām adharāt ekaikaṃ ekaṃ ekaṃ pṛthaktvena śatavyūḍhaṃ śatavāraṃ vāhitaṃ bījavaraṃ jāyate kanake iti śeṣaḥ tadbījaṃ rasendrasya garbhe dravati caśabdāt kṣipraṃ śīghraṃ jarati ca // GRhtCM_5.47-49:5 //
-kathaṃ aṅgulyā anāmikayā yo 'bhiṣavayogaḥ saṃmardanayogasteneti viśeṣakam // GRhtCM_5.47-49:6 //
+bījavaravidhānamāha patrābhrakam ityādi // 5.47-49:1 //
 
-START GRht 5.50
+patrābhrakamiti abhrakasya patrāṇi vābhrakasya satvaṃ punaḥ kāṃkṣī saurāṣṭrī kāntamākṣikaṃ kāntaścumbakaḥ mākṣikaṃ svarṇamākṣikaṃ eteṣāṃ dvandva ekatvaṃ punaretat nirguṇḍīgṛhakanyācāṅgerīpalāśaśākaiḥ puṭitaṃ nirguṇḍī sephālikā gṛhakanyā kumārī cāṅgerī amlaśākaḥ palāśo brahmavṛkṣaḥ śāko vṛkṣaviśeṣaḥ eteṣāṃ dvandvasamāsaḥ eteṣāṃ rasaṃ gṛhītvā pūrvauṣadhapuṭitaṃ kuryāt gharme iti śeṣaḥ // 5.47-49:2 //
 
-<gold:: bīja with lead>  
+tadauṣadhaṃ puṭitaṃ kṛtvā punastatpuṭitamauṣadhaṃ tatpādaśeṣaṃ caturthāṃśaṃ lavaṇaṃ saindhavaṃ dattvā haṇḍikāpākena haṇḍikāyāṃ mṛdbhājane yaḥ pākastena pācitaṃ vahnau puṭitaṃ tāvatkuryād yāvat sindūrasaṃprabhaṃ sindūratulyavarṇaṃ bhavati // 5.47-49:3 //
+
+kathaṃ pācitaṃ kuryāt sudṛḍhaṃ yathā syāttathā ekaikaṃ śatavyūḍhamiti // 5.47-49:4 //
+
+pūrvoktānāṃ sindūrīkṛtānām uparasānām adharāt ekaikaṃ ekaṃ ekaṃ pṛthaktvena śatavyūḍhaṃ śatavāraṃ vāhitaṃ bījavaraṃ jāyate kanake iti śeṣaḥ tadbījaṃ rasendrasya garbhe dravati caśabdāt kṣipraṃ śīghraṃ jarati ca // 5.47-49:5 //
+
+kathaṃ aṅgulyā anāmikayā yo 'bhiṣavayogaḥ saṃmardanayogasteneti viśeṣakam // 5.47-49:6 //
+
+### 5.50
+
+\<gold:: bīja with lead>  
 āvṛtte'pyāvartyaṃ hemavare kṣepyamujjvale nāgam /  
-triguṇaśilāprativāpaṃ hyahibījaṃ tatsamuddiṣṭam // GRht_5.50 //
+triguṇaśilāprativāpaṃ hyahibījaṃ tatsamuddiṣṭam // 5.50 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nāgena bījakaraṇamāha ujjvalahemavare svarṇaśreṣṭhe āvartye samyagdrute nāgaṃ śuddhasīsakaṃ āvartyaṃ pradrāvyaṃ kiṃ kṛtvā samaṃ svarṇasamabhāgakṣepaṃ kṣiptvā punarnāgopari triguṇaśilāprativāpaṃ triguṇā yā śilā tasyā nirvāpaṃ kuryāt // GRhtCM_5.50:1 //
-śilā manaḥśilā // GRhtCM_5.50:2 //
-tatsiddhaṃ ahibījaṃ nāgayogena bījaṃ samuddiṣṭaṃ rasavidbhiḥ iti śeṣaḥ // GRhtCM_5.50:3 //
+nāgena bījakaraṇamāha ujjvalahemavare svarṇaśreṣṭhe āvartye samyagdrute nāgaṃ śuddhasīsakaṃ āvartyaṃ pradrāvyaṃ kiṃ kṛtvā samaṃ svarṇasamabhāgakṣepaṃ kṣiptvā punarnāgopari triguṇaśilāprativāpaṃ triguṇā yā śilā tasyā nirvāpaṃ kuryāt // 5.50:1 //
 
-START GRht 5.51
+śilā manaḥśilā // 5.50:2 //
 
-<gold, silver:: bīja with tin>  
+tatsiddhaṃ ahibījaṃ nāgayogena bījaṃ samuddiṣṭaṃ rasavidbhiḥ iti śeṣaḥ // 5.50:3 //
+
+### 5.51
+
+\<gold, silver:: bīja with tin>  
 vaṅgaṃ tu tena vidhinā hemavare kṣepya tālavāpena /  
-tāre vā nirvyūḍhaṃ bījavaraṃ truṭitasaṃyogāt // GRht_5.51 //
+tāre vā nirvyūḍhaṃ bījavaraṃ truṭitasaṃyogāt // 5.51 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha vaṅgayogena bījamāha vaṅgamityādi // GRhtCM_5.51:1 //
-tena pūrvoktena vidhinā vidhānena tu punaḥ hemavare pūrvavarṇite vaṅgaṃ kṣepya tālavāpena haritālanikṣepeṇa nirvyūḍhaṃ kuryāt vā tāre āvartye vaṅgaṃ nikṣipya nirvyūḍhaṃ nirvāhitaṃ sadbījavaraṃ bhavet // GRhtCM_5.51:2 //
-kasmāt truṭitasaṃyogāt truṭitaṃ bhavati tathā bījavaramiti vaṅgabījaṃ tat pūrvavat dravati jarati ca // GRhtCM_5.51:3 //
+atha vaṅgayogena bījamāha vaṅgamityādi // 5.51:1 //
 
-START GRht 5.52
+tena pūrvoktena vidhinā vidhānena tu punaḥ hemavare pūrvavarṇite vaṅgaṃ kṣepya tālavāpena haritālanikṣepeṇa nirvyūḍhaṃ kuryāt vā tāre āvartye vaṅgaṃ nikṣipya nirvyūḍhaṃ nirvāhitaṃ sadbījavaraṃ bhavet // 5.51:2 //
 
-<rasāṅkuśa>  
+kasmāt truṭitasaṃyogāt truṭitaṃ bhavati tathā bījavaramiti vaṅgabījaṃ tat pūrvavat dravati jarati ca // 5.51:3 //
+
+### 5.52
+
+\<rasāṅkuśa>  
 yo niḥsṛto bhujaṅgād rasakeśarīvajrapañjaraḥ sa punaḥ /  
-phaṇihemaguṇātkuṭilo rasāṅkuśo nāma vikhyātaḥ // GRht_5.52 //
+phaṇihemaguṇātkuṭilo rasāṅkuśo nāma vikhyātaḥ // 5.52 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-suvarṇābhidhānabījapraśaṃsanamāha ya ityādi // GRhtCM_5.52:1 //
-bhujaṅgāt sīsakāt niḥsṛtaḥ bhujaṅgaśilāvāpena kṣayaṃ nītvā yaḥ pṛthagbhūtaḥ sa rasakesarīvajrapañjaraḥ kathitaḥ rasa eva kesarī siṃhaḥ tadarthaṃ vajrapañjaraḥ vajreṇa vyadhitaḥ pañjaro'tidṛḍhatvāt siṃharakṣaṇasamartha ityarthaḥ // GRhtCM_5.52:2 //
-punarviśeṣeṇocyate ayaṃ vajrapañjaro na kiṃtu ayaṃ rasāṅkuśaḥ raso gajarūpaḥ tasyāṅkuśaḥ vaśīkaraṇasamarthaḥ // GRhtCM_5.52:3 //
-nāma saṃbhāvanāyām // GRhtCM_5.52:4 //
-vikhyātaḥ prakathitaḥ // GRhtCM_5.52:5 //
-kasmāt kuṭilāt kimapi vastuharaṇāt kuṭilo vakro bhavati duṣṭasvabhāva eva anena hemnā nāgaharaṇaṃ kṛtam // GRhtCM_5.52:6 //
-kathaṃbhūtāt kuṭilāt phaṇī bhujaṅgaḥ hema svarṇaṃ tayorguṇā vidyante yasmin evaṃvidhāt kuṭilādeśo yuktaḥ aṅkuśo'pi vakro bhavatīti // GRhtCM_5.52:7 //
-atra bhrāntimānalaṅkāraḥ hemabīje vajrapañjaragajāṅkuśadarśanād bhrāntirjāteti // GRhtCM_5.52:8 //
+suvarṇābhidhānabījapraśaṃsanamāha ya ityādi // 5.52:1 //
 
-START GRht 5.53-58
+bhujaṅgāt sīsakāt niḥsṛtaḥ bhujaṅgaśilāvāpena kṣayaṃ nītvā yaḥ pṛthagbhūtaḥ sa rasakesarīvajrapañjaraḥ kathitaḥ rasa eva kesarī siṃhaḥ tadarthaṃ vajrapañjaraḥ vajreṇa vyadhitaḥ pañjaro'tidṛḍhatvāt siṃharakṣaṇasamartha ityarthaḥ // 5.52:2 //
 
-<jāraṇa without preceding garbhadruti; bāhyadruti??>  
+punarviśeṣeṇocyate ayaṃ vajrapañjaro na kiṃtu ayaṃ rasāṅkuśaḥ raso gajarūpaḥ tasyāṅkuśaḥ vaśīkaraṇasamarthaḥ // 5.52:3 //
+
+nāma saṃbhāvanāyām // 5.52:4 //
+
+vikhyātaḥ prakathitaḥ // 5.52:5 //
+
+kasmāt kuṭilāt kimapi vastuharaṇāt kuṭilo vakro bhavati duṣṭasvabhāva eva anena hemnā nāgaharaṇaṃ kṛtam // 5.52:6 //
+
+kathaṃbhūtāt kuṭilāt phaṇī bhujaṅgaḥ hema svarṇaṃ tayorguṇā vidyante yasmin evaṃvidhāt kuṭilādeśo yuktaḥ aṅkuśo'pi vakro bhavatīti // 5.52:7 //
+
+atra bhrāntimānalaṅkāraḥ hemabīje vajrapañjaragajāṅkuśadarśanād bhrāntirjāteti // 5.52:8 //
+
+### 5.53-58
+
+\<jāraṇa without preceding garbhadruti; bāhyadruti??>  
 evaṃ pakvaṃ vidhinā bījavaraṃ sūtarāṭ tathāmlena /  
-kartavyaḥ saṃsvedyo yāvatpiṣṭī bhavecchlakṣṇā // GRht_5.53 //
+kartavyaḥ saṃsvedyo yāvatpiṣṭī bhavecchlakṣṇā // 5.53 //
 
 tailena tena vidhinā svinnā piṣṭī bhavedakhilam /  
-athavā ślakṣṇaṃ śilayā nighṛṣṭabījaṃ bhavetpiṇḍī // GRht_5.54 //
+athavā ślakṣṇaṃ śilayā nighṛṣṭabījaṃ bhavetpiṇḍī // 5.54 //
 
 pāko vaṭakavidhinā kartavyastailayogena /  
-krāmaṇapiṇḍe kṣiptvā māṣaiśca syāt sudṛḍhapiṇḍatvam // GRht_5.55 //
+krāmaṇapiṇḍe kṣiptvā māṣaiśca syāt sudṛḍhapiṇḍatvam // 5.55 //
 
 mṛdvagninā supakvaṃ dagdhaṃ yāvanna bhavetpiṇḍam /  
-ākṛṣya cātha sūtaṃ piṇḍe śeṣaṃ tathā punaḥ pācyam // GRht_5.56 //
+ākṛṣya cātha sūtaṃ piṇḍe śeṣaṃ tathā punaḥ pācyam // 5.56 //
 
 athavāpyauṣadhapiṇḍe dolātapte kharpare vidhinā /  
-punarapi piṇḍe kṣepyaṃ garbhe yāvaddrutirbhavati // GRht_5.57 //
+punarapi piṇḍe kṣepyaṃ garbhe yāvaddrutirbhavati // 5.57 //
 
 evaṃ drutaṃ hi garbhe bījavaraṃ jarati rasarāje /  
-garbhadrutyā rahitaṃ biḍayogairjarati garbhe ca // GRht_5.58 //
+garbhadrutyā rahitaṃ biḍayogairjarati garbhe ca // 5.58 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-bījasyāsya piṣṭīkaraṇamāha evamityādi // GRhtCM_5.53-58:1 //
-evaṃ amunā prakāreṇa vidhinārthād upadeśena pakvaṃ yadbījavaraṃ tathā pūrvasaṃskṛtaḥ sūtarāṭ pāradaḥ amlena jambīrādinā saṃsvedyaḥ svedākhyo vidhiḥ kartavyaḥ // GRhtCM_5.53-58:2 //
-atra kimavadhistatkartavyo yāvat ślakṣṇā spaṣṭā piṣṭī ekaśarīratā bhavet rasabījayoriti śeṣaḥ // GRhtCM_5.53-58:3 //
-vidhyantaramāha tailenetyādinā // GRhtCM_5.53-58:4 //
-tena pūrvoktena vidhinā vadhavidhānena tilatailena svinnā sveditā satī piṣṭirbhavati vahnāviti śeṣaḥ // GRhtCM_5.53-58:5 //
-athaveti vidhānāntaraṃ darśayati // GRhtCM_5.53-58:6 //
-śilayā dṛṣanmayayā nighṛṣṭabījaṃ nighṛṣṭaṃ gharṣitaṃ yadbījaṃ nāgākhyaṃ tat sūteneti śeṣaḥ akhilaṃ samastaṃ yathā syāttathā piṣṭirbhavatīti // GRhtCM_5.53-58:7 //
-yathā vaṭakaḥ pācyastathāha pāka ityādi // GRhtCM_5.53-58:8 //
-vaṭakavidhinā māṣavaṭakavidhinā tailayogena pākaḥ kartavyaḥ vahnau pācanaṃ vidheyamityarthaḥ // GRhtCM_5.53-58:9 //
-kiṃ kṛtvā krāmaṇapiṇḍe kṣiptvā biḍapiṇḍamadhye sthāpya ca punarmāṣair annaviśeṣair dṛḍhapiṇḍatvaṃ syāt māṣacūrṇaveṣṭitaṃ krāmaṇapiṇḍaṃ dṛḍhaṃ bhavediti vyaktiḥ // GRhtCM_5.53-58:10 //
-tadvidhānamāha mṛdvityādi // GRhtCM_5.53-58:11 //
-māṣacūrṇitajātaṃ krāmaṇapiṇḍaṃ tāvat supakvaṃ kartavyaṃ yāvaddagdhaṃ na bhavet // GRhtCM_5.53-58:12 //
-kena supakvaṃ mṛdvagninā komalavahninā puṭaḥ tatpiṇḍataḥ śeṣaṃ śiṣṭaṃ taṃ nirmalapāradaṃ ākṛṣya gṛhītvā piṇḍamanyasmin piṇḍe tathā pūrvaprakāreṇa pācyamiti // GRhtCM_5.53-58:13 //
-aparaṃ cāha athavetyādi // GRhtCM_5.53-58:14 //
-athaveti prakārāntare // GRhtCM_5.53-58:15 //
-punarapi piṣṭīrdolātapte auṣadhapiṇḍe dolayottapte uṣṇatāṃ nīte krāmaṇauṣadhānāṃ piṇḍe kṣepya madhye sthāpya kasyopari kharpare mṛnmayapātropari // GRhtCM_5.53-58:16 //
-kena vidhinā pūrvoktena tailena vā amleneti // GRhtCM_5.53-58:17 //
-kiyatkālaṃ yāvadgarbhe rasodare piṣṭī dravati tāvadbiḍāntare piṇḍāntare kṣepyeti tātparyārthaḥ // GRhtCM_5.53-58:18 //
-aparaṃ cāha evamityādi // GRhtCM_5.53-58:19 //
-evaṃ amunā prakāreṇa garbhe rasodare jarati niḥśeṣatvaṃ rasodare prāpnoti ca punargarbhadrutyā rahitaṃ draveṇa varjitaṃ bījavaraṃ biḍairjarati drutabījamāraṇasamartho biḍa ityarthaḥ // GRhtCM_5.53-58:20 //
+bījasyāsya piṣṭīkaraṇamāha evamityādi // 5.53-58:1 //
+
+evaṃ amunā prakāreṇa vidhinārthād upadeśena pakvaṃ yadbījavaraṃ tathā pūrvasaṃskṛtaḥ sūtarāṭ pāradaḥ amlena jambīrādinā saṃsvedyaḥ svedākhyo vidhiḥ kartavyaḥ // 5.53-58:2 //
+
+atra kimavadhistatkartavyo yāvat ślakṣṇā spaṣṭā piṣṭī ekaśarīratā bhavet rasabījayoriti śeṣaḥ // 5.53-58:3 //
+
+vidhyantaramāha tailenetyādinā // 5.53-58:4 //
+
+tena pūrvoktena vidhinā vadhavidhānena tilatailena svinnā sveditā satī piṣṭirbhavati vahnāviti śeṣaḥ // 5.53-58:5 //
+
+athaveti vidhānāntaraṃ darśayati // 5.53-58:6 //
+
+śilayā dṛṣanmayayā nighṛṣṭabījaṃ nighṛṣṭaṃ gharṣitaṃ yadbījaṃ nāgākhyaṃ tat sūteneti śeṣaḥ akhilaṃ samastaṃ yathā syāttathā piṣṭirbhavatīti // 5.53-58:7 //
+
+yathā vaṭakaḥ pācyastathāha pāka ityādi // 5.53-58:8 //
+
+vaṭakavidhinā māṣavaṭakavidhinā tailayogena pākaḥ kartavyaḥ vahnau pācanaṃ vidheyamityarthaḥ // 5.53-58:9 //
+
+kiṃ kṛtvā krāmaṇapiṇḍe kṣiptvā biḍapiṇḍamadhye sthāpya ca punarmāṣair annaviśeṣair dṛḍhapiṇḍatvaṃ syāt māṣacūrṇaveṣṭitaṃ krāmaṇapiṇḍaṃ dṛḍhaṃ bhavediti vyaktiḥ // 5.53-58:10 //
+
+tadvidhānamāha mṛdvityādi // 5.53-58:11 //
+
+māṣacūrṇitajātaṃ krāmaṇapiṇḍaṃ tāvat supakvaṃ kartavyaṃ yāvaddagdhaṃ na bhavet // 5.53-58:12 //
+
+kena supakvaṃ mṛdvagninā komalavahninā puṭaḥ tatpiṇḍataḥ śeṣaṃ śiṣṭaṃ taṃ nirmalapāradaṃ ākṛṣya gṛhītvā piṇḍamanyasmin piṇḍe tathā pūrvaprakāreṇa pācyamiti // 5.53-58:13 //
+
+aparaṃ cāha athavetyādi // 5.53-58:14 //
+
+athaveti prakārāntare // 5.53-58:15 //
+
+punarapi piṣṭīrdolātapte auṣadhapiṇḍe dolayottapte uṣṇatāṃ nīte krāmaṇauṣadhānāṃ piṇḍe kṣepya madhye sthāpya kasyopari kharpare mṛnmayapātropari // 5.53-58:16 //
+
+kena vidhinā pūrvoktena tailena vā amleneti // 5.53-58:17 //
+
+kiyatkālaṃ yāvadgarbhe rasodare piṣṭī dravati tāvadbiḍāntare piṇḍāntare kṣepyeti tātparyārthaḥ // 5.53-58:18 //
+
+aparaṃ cāha evamityādi // 5.53-58:19 //
+
+evaṃ amunā prakāreṇa garbhe rasodare jarati niḥśeṣatvaṃ rasodare prāpnoti ca punargarbhadrutyā rahitaṃ draveṇa varjitaṃ bījavaraṃ biḍairjarati drutabījamāraṇasamartho biḍa ityarthaḥ // 5.53-58:20 //
+
 drutagrāsaparimāṇo biḍayantrādiyogataḥ /  
 jāraṇetyucyate tasyāḥ prakārāḥ santi koṭiśaḥ /  
-prakārā yantrāṇāṃ iti śeṣaḥ // GRhtCM_5.53-58:21 //
+prakārā yantrāṇāṃ iti śeṣaḥ // 5.53-58:21 //
 
 jāraṇabhedāstu /  
 grāsasya cāraṇaṃ garbhadrāvaṇaṃ jāraṇaṃ tathā /  
 iti trirūpā nirdiṣṭā jāraṇā varavārtikaiḥ /  
-iti // GRhtCM_5.53-58:22 //
+iti // 5.53-58:22 //
 
-START GRht 6.1-7
+### 6.1-7
 
-<jāraṇa:: method>
+\<jāraṇa:: method>
 
 grāsamiti cārayitvā garbhadrutiṃ tato bhūrje /  
-lavaṇakṣārāmlasudhāsurabhīmūtreṇa kṛtalepe // GRht_6.1 //
+lavaṇakṣārāmlasudhāsurabhīmūtreṇa kṛtalepe // 6.1 //
 
 dṛḍhavastrabāhyabaddhe dolāsvedena jārayedgrāsam /  
-sauvīreṇārdhapūrṇe kumbhe sakṣāramūtrakairathavā // GRht_6.2 //
+sauvīreṇārdhapūrṇe kumbhe sakṣāramūtrakairathavā // 6.2 //
 
 amunā krameṇa divasaistribhistribhirjārayedgrāsam /  
-garbhadrutijāraṇamāha grāsamityādi // GRhtCM_6.1-2:1 //
+garbhadrutijāraṇamāha grāsamityādi // 6.1-2:1 //
 
-pūrvoktaprakāreṇa grāsaṃ kavalaṃ yathāsaṃkhyaṃ cārayitvā punargarbhadrutiṃ kṛtvā tatastadanantaraṃ tadgarbhadrutaṃ sūtaṃ bhūrje bhūrjavṛkṣatvakpuṭake sthāpayedityarthaḥ // GRhtCM_6.1-2:2 //
-kiṃviśiṣṭe bhūrje lavaṇakṣārāmlasudhāsurabhimūtreṇa kṛtalepe lavaṇāni saindhavādīni kṣārāḥ svarjikādayaḥ amlo jambīrādiḥ sudhā śukticūrṇaṃ surabhī dhenustanmūtraṃ etena yogena kṛtvā kṛto lepo yasmin // GRhtCM_6.1-2:3 //
-udaradrutiyuktaḥ sūtaḥ sthāpya ityarthaḥ // GRhtCM_6.1-2:4 //
-jāraṇavidhānamāha dṛḍhetyādi // GRhtCM_6.1-2:5 //
-dṛḍhavastrabāhyabaddhe iti dṛḍhaṃ nūtanaṃ ghanaṃ ca yadvastraṃ tena bāhye sarvato baddhe saṃyate pūrvoktena dolāsvedena dolāyantravidhinā yaḥ svedastaṃ kṛtvā grāsaṃ rasāntardrutaṃ kavalaṃ jārayet // GRhtCM_6.1-2:6 //
-kutra kumbhe kalaśe kiṃviśiṣṭe sauvīreṇārdhapūrṇe sauvīreṇa svedanasaṃskāroditakāñjikena kṛtvā ardhapūrṇe // GRhtCM_6.1-2:7 //
-athaveti vidhyantare // GRhtCM_6.1-2:8 //
-sakṣāramūtrakaiḥ saha kṣāraḥ svarjikādibhiḥ vartante yāni mūtrāṇi go'jāvinārīṇāmiti śeṣaḥ etaiḥ ardhabhṛte kumbhe jārayedityarthaḥ // GRhtCM_6.1-2:9 //
-atha rasajāraṇe kālasaṃkhyāmāha amunetyādi // GRhtCM_6.1-2:10 //
-amunā krameṇeti uktaprakāreṇa tribhistribhirdivasaiḥ tribhiḥ saṃkhyākairdivasaiḥ grāse jāte anyagrāsaḥ kriyate garbhadrutagrāsaḥ kriyate garbhadrutagrāsaḥ tridivasairjaratīti bhāvaḥ // GRhtCM_6.1-2:11 //
+pūrvoktaprakāreṇa grāsaṃ kavalaṃ yathāsaṃkhyaṃ cārayitvā punargarbhadrutiṃ kṛtvā tatastadanantaraṃ tadgarbhadrutaṃ sūtaṃ bhūrje bhūrjavṛkṣatvakpuṭake sthāpayedityarthaḥ // 6.1-2:2 //
 
-START GRht 6.3-7
+kiṃviśiṣṭe bhūrje lavaṇakṣārāmlasudhāsurabhimūtreṇa kṛtalepe lavaṇāni saindhavādīni kṣārāḥ svarjikādayaḥ amlo jambīrādiḥ sudhā śukticūrṇaṃ surabhī dhenustanmūtraṃ etena yogena kṛtvā kṛto lepo yasmin // 6.1-2:3 //
 
-jīrṇasya lakṣaṇamatho jñeyaṃ yantrātsamuddhṛtya // GRht_6.3 //
-<Untersuchung, ob jāraṇa stattgefunden hat>  
+udaradrutiyuktaḥ sūtaḥ sthāpya ityarthaḥ // 6.1-2:4 //
+
+jāraṇavidhānamāha dṛḍhetyādi // 6.1-2:5 //
+
+dṛḍhavastrabāhyabaddhe iti dṛḍhaṃ nūtanaṃ ghanaṃ ca yadvastraṃ tena bāhye sarvato baddhe saṃyate pūrvoktena dolāsvedena dolāyantravidhinā yaḥ svedastaṃ kṛtvā grāsaṃ rasāntardrutaṃ kavalaṃ jārayet // 6.1-2:6 //
+
+kutra kumbhe kalaśe kiṃviśiṣṭe sauvīreṇārdhapūrṇe sauvīreṇa svedanasaṃskāroditakāñjikena kṛtvā ardhapūrṇe // 6.1-2:7 //
+
+athaveti vidhyantare // 6.1-2:8 //
+
+sakṣāramūtrakaiḥ saha kṣāraḥ svarjikādibhiḥ vartante yāni mūtrāṇi go'jāvinārīṇāmiti śeṣaḥ etaiḥ ardhabhṛte kumbhe jārayedityarthaḥ // 6.1-2:9 //
+
+atha rasajāraṇe kālasaṃkhyāmāha amunetyādi // 6.1-2:10 //
+
+amunā krameṇeti uktaprakāreṇa tribhistribhirdivasaiḥ tribhiḥ saṃkhyākairdivasaiḥ grāse jāte anyagrāsaḥ kriyate garbhadrutagrāsaḥ kriyate garbhadrutagrāsaḥ tridivasairjaratīti bhāvaḥ // 6.1-2:11 //
+
+### 6.3-7
+
+jīrṇasya lakṣaṇamatho jñeyaṃ yantrātsamuddhṛtya // 6.3 //
+
+\<Untersuchung, ob jāraṇa stattgefunden hat>  
 uddhṛtamātraṃ pātre prakṣālya kāṃjikenātaḥ /  
-samalaṃ ca kāṃjikamato haraṇārthaṃ vastrayogena // GRht_6.4 //
+samalaṃ ca kāṃjikamato haraṇārthaṃ vastrayogena // 6.4 //
 
 tadanu sukhoṣṇe pātre saṃmardyo'sau yathā na hīye /  
-tāvadyāvacchuṣyati tallagnaṃ kāñjikaṃ sakalam // GRht_6.5 //
+tāvadyāvacchuṣyati tallagnaṃ kāñjikaṃ sakalam // 6.5 //
 
 itthaṃ ca śoṣitajalaḥ karamardanataḥ sunirmalībhūtaḥ /  
-pīḍyaḥ pātrasyopari vastreṇa caturguṇenaiva // GRht_6.6 //
+pīḍyaḥ pātrasyopari vastreṇa caturguṇenaiva // 6.6 //
 
 yadi parigalitaḥ sakalo vastrād grāsena caikatāṃ yātaḥ /  
-na bhavati yadi daṇḍadharo jīrṇagrāsastadā jñeyaḥ // GRht_6.7 //
+na bhavati yadi daṇḍadharo jīrṇagrāsastadā jñeyaḥ // 6.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atheti tridinasvedānantaraṃ jīrṇasya rasasya lakṣaṇaṃ jñeyaṃ grāso jīrṇo na veti jñātavyaḥ // GRhtCM_6.3-7:1 //
-kiṃ kṛtvā yantrāddolikābhidhānād uddhṛtya yantrād bahir gṛhītveti // GRhtCM_6.3-7:2 //
-rasamalāpanayanamāha uddhṛtetyādi // GRhtCM_6.3-7:3 //
-uddhṛtamātramiti yantrād bahir gṛhītamātraṃ tatpātre bhājane mṛnmaye kāñjikena prakṣālya // GRhtCM_6.3-7:4 //
-punar ato rasātsamalaṃ malasaṃyutaṃ kāñjikaṃ haraṇīyaṃ bahiḥ kāryam // GRhtCM_6.3-7:5 //
-kena kṛtvā vastrayogena vastre kṣiptaṃ sat tadeva tiṣṭhati na kāñjikam // GRhtCM_6.3-7:6 //
-tasyaiva vidhānaṃ cāha tadanvityādi // GRhtCM_6.3-7:7 //
-tadanu vastrayogānantaraṃ sukhoṣṇe pātre asau rasaḥ saṃmardyaḥ // GRhtCM_6.3-7:8 //
-kathaṃ yathā na hīyate nāśaṃ nāpnuyāt atyauṣṇyāt vā kāṃsyatāmranāgavaṅgakanakatārapātrāt vā dṛḍhakaraghātād raso hīna eva syāt ato'sau pāradas tāvan saṃmardyo yāvallagnakāñjikaṃ rasasaṃsargasauvīraṃ śuṣyati niḥśeṣatāṃ yātītyarthaḥ // GRhtCM_6.3-7:9 //
-tasyaiva vidhānaṃ cāha itthamityādi // GRhtCM_6.3-7:10 //
-itthaṃ amunā prakāreṇa karamardanataḥ hastatalamardanataḥ sunirmalībhūto malarahitaḥ śoṣitajalo rasaścaturguṇena vastreṇa kṛtvā pānasyopari pīḍyaḥ // GRhtCM_6.3-7:11 //
-jīrṇagrāsalakṣaṇam āha yadītyādi // GRhtCM_6.3-7:12 //
-tadā pārado jīrṇagrāso jñeyaḥ jīrṇo niḥśeṣatvamāpanno grāso yasmin sa tathoktaḥ // GRhtCM_6.3-7:13 //
-yadi sakalaḥ sarvaḥ vastrātparigalitaḥ caturguṇavastrāt cyuto bhavati pātre iti śeṣaḥ // GRhtCM_6.3-7:14 //
-punaryadi grāsena saha ekatāṃ yātaḥ san militaḥ san raso daṇḍadharo na bhavati sthirarūpo na syāt tadā jīrṇagrāso jñātavya ityarthaḥ // GRhtCM_6.3-7:15 //
+atheti tridinasvedānantaraṃ jīrṇasya rasasya lakṣaṇaṃ jñeyaṃ grāso jīrṇo na veti jñātavyaḥ // 6.3-7:1 //
 
-START GRht 6.8
+kiṃ kṛtvā yantrāddolikābhidhānād uddhṛtya yantrād bahir gṛhītveti // 6.3-7:2 //
 
-<grāsājīrṇa:: treatment>  
+rasamalāpanayanamāha uddhṛtetyādi // 6.3-7:3 //
+
+uddhṛtamātramiti yantrād bahir gṛhītamātraṃ tatpātre bhājane mṛnmaye kāñjikena prakṣālya // 6.3-7:4 //
+
+punar ato rasātsamalaṃ malasaṃyutaṃ kāñjikaṃ haraṇīyaṃ bahiḥ kāryam // 6.3-7:5 //
+
+kena kṛtvā vastrayogena vastre kṣiptaṃ sat tadeva tiṣṭhati na kāñjikam // 6.3-7:6 //
+
+tasyaiva vidhānaṃ cāha tadanvityādi // 6.3-7:7 //
+
+tadanu vastrayogānantaraṃ sukhoṣṇe pātre asau rasaḥ saṃmardyaḥ // 6.3-7:8 //
+
+kathaṃ yathā na hīyate nāśaṃ nāpnuyāt atyauṣṇyāt vā kāṃsyatāmranāgavaṅgakanakatārapātrāt vā dṛḍhakaraghātād raso hīna eva syāt ato'sau pāradas tāvan saṃmardyo yāvallagnakāñjikaṃ rasasaṃsargasauvīraṃ śuṣyati niḥśeṣatāṃ yātītyarthaḥ // 6.3-7:9 //
+
+tasyaiva vidhānaṃ cāha itthamityādi // 6.3-7:10 //
+
+itthaṃ amunā prakāreṇa karamardanataḥ hastatalamardanataḥ sunirmalībhūto malarahitaḥ śoṣitajalo rasaścaturguṇena vastreṇa kṛtvā pānasyopari pīḍyaḥ // 6.3-7:11 //
+
+jīrṇagrāsalakṣaṇam āha yadītyādi // 6.3-7:12 //
+
+tadā pārado jīrṇagrāso jñeyaḥ jīrṇo niḥśeṣatvamāpanno grāso yasmin sa tathoktaḥ // 6.3-7:13 //
+
+yadi sakalaḥ sarvaḥ vastrātparigalitaḥ caturguṇavastrāt cyuto bhavati pātre iti śeṣaḥ // 6.3-7:14 //
+
+punaryadi grāsena saha ekatāṃ yātaḥ san militaḥ san raso daṇḍadharo na bhavati sthirarūpo na syāt tadā jīrṇagrāso jñātavya ityarthaḥ // 6.3-7:15 //
+
+### 6.8
+
+\<grāsājīrṇa:: treatment>  
 grāsādajīrṇapiṣṭīṃ sūtāduddhṛtya pātayedyantre /  
-svastho bhavati rasendro grāsaḥ pakvaḥ punarjarati // GRht_6.8 //
+svastho bhavati rasendro grāsaḥ pakvaḥ punarjarati // 6.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasājīrṇalakṣaṇamāha grāsādityādi // GRhtCM_6.8:1 //
-grāsāt kavalasaṃyogāt ajīrṇapiṣṭīṃ ajīrṇā aparipakvā yā piṣṭī pūrvoktalakṣaṇā tāṃ sūtāt rasāt yantre pātanakarmocite pātayet // GRhtCM_6.8:2 //
-evaṃ grāsātpṛthakkṛtya patitaḥ svastho nirmalo bhavati // GRhtCM_6.8:3 //
-punargrāsaḥ pakvo vahnitale dattvā pakvaḥ kṛtastaṃ rasendro jaratīti // GRhtCM_6.8:4 //
+rasājīrṇalakṣaṇamāha grāsādityādi // 6.8:1 //
 
-START GRht 6.9
+grāsāt kavalasaṃyogāt ajīrṇapiṣṭīṃ ajīrṇā aparipakvā yā piṣṭī pūrvoktalakṣaṇā tāṃ sūtāt rasāt yantre pātanakarmocite pātayet // 6.8:2 //
+
+evaṃ grāsātpṛthakkṛtya patitaḥ svastho nirmalo bhavati // 6.8:3 //
+
+punargrāsaḥ pakvo vahnitale dattvā pakvaḥ kṛtastaṃ rasendro jaratīti // 6.8:4 //
+
+### 6.9
 
 dolāyāṃ catvāro grāsā jāryā yathākrameṇaiva /  
-śeṣāḥ kacchapayantre yāvad dviguṇādikaṃ jarati // GRht_6.9 //
+śeṣāḥ kacchapayantre yāvad dviguṇādikaṃ jarati // 6.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-grāsajāraṇāyāṃ yantrādikaraṇamāha dolāyāmityādi // GRhtCM_6.9:1 //
-yathākrameṇaiva catuḥṣaṣṭyādinaiva catvāro grāsā dolāyāṃ jāryāḥ śeṣā grāsāścatvāraḥ asaṃkhyā vā kacchapayantre jalayantre ca jāryāḥ // GRhtCM_6.9:2 //
-śeṣāścatvāraḥ kutaḥ yato 'nyaśāstreṣu aṣṭaiva grāsāḥ // GRhtCM_6.9:3 //
-jāraṇe kimavadhiḥ yāvaddviguṇādikaṃ jarati pāradāddviguṇitaṃ ādiśabdena dviguṇānnyūnaṃ na kāryaṃ adhikamadhikaṃ ca bhavatu // GRhtCM_6.9:4 //
-śaktyavatare'ṣṭau bṛhacchāstre kvacid aṣṭau grāsā uktāḥ kvacidviṃśatigrāsā iti // GRhtCM_6.9:5 //
+grāsajāraṇāyāṃ yantrādikaraṇamāha dolāyāmityādi // 6.9:1 //
 
-START GRht 6.10-12
+yathākrameṇaiva catuḥṣaṣṭyādinaiva catvāro grāsā dolāyāṃ jāryāḥ śeṣā grāsāścatvāraḥ asaṃkhyā vā kacchapayantre jalayantre ca jāryāḥ // 6.9:2 //
+
+śeṣāścatvāraḥ kutaḥ yato 'nyaśāstreṣu aṣṭaiva grāsāḥ // 6.9:3 //
+
+jāraṇe kimavadhiḥ yāvaddviguṇādikaṃ jarati pāradāddviguṇitaṃ ādiśabdena dviguṇānnyūnaṃ na kāryaṃ adhikamadhikaṃ ca bhavatu // 6.9:4 //
+
+śaktyavatare'ṣṭau bṛhacchāstre kvacid aṣṭau grāsā uktāḥ kvacidviṃśatigrāsā iti // 6.9:5 //
+
+### 6.10-12
 
 <Īussere Merkmale des Hg nach jāraṇa einer best. Menge abhra>  
 nādau kartuṃ śakyo'tra grāsapramāṇaniyamastu /  
-grasate na hi sarvāṅgaṃ gaganamato lakṣaṇairjñeyam // GRht_6.10 //
+grasate na hi sarvāṅgaṃ gaganamato lakṣaṇairjñeyam // 6.10 //
 
 yadi hi catuḥṣaṣṭyaṃśān grasati rasastadā dhareddaṇḍam /  
-catvāriṃśadbhāgapraveśataḥ pāyasākāraḥ // GRht_6.11 //
+catvāriṃśadbhāgapraveśataḥ pāyasākāraḥ // 6.11 //
 
 bhavati jalaukākāras triṃśadbhāgād avipluṣaśca viṃśatyā /  
-chedīva ṣoḍaśāṃśādata ūrdhvaṃ durjaro grāsaḥ // GRht_6.12 //
+chedīva ṣoḍaśāṃśādata ūrdhvaṃ durjaro grāsaḥ // 6.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-grāse'nirdiṣṭasaṃkhyatvaṃ darśayannāha netyādi // GRhtCM_6.10-12:1 //
+grāse'nirdiṣṭasaṃkhyatvaṃ darśayannāha netyādi // 6.10-12:1 //
 
-atrāsmin śāstre ādau prathamaṃ grāsapramāṇaniyamaḥ kartuṃ na śakyaḥ // GRhtCM_6.10-12:2 //
-yataḥ kāraṇāt gaganamabhraṃ sarvāṅgaṃ na grasate rasa iti śeṣaḥ // GRhtCM_6.10-12:3 //
-tatsarvāṅgagrastaṃ gaganamabhraṃ lakṣaṇaireva jñātavyamityarthaḥ // GRhtCM_6.10-12:4 //
-catuḥṣaṣṭyaṃśādigrāse rasākāram āha yadītyādi // GRhtCM_6.10-12:5 //
-yadi cedrasaḥ catuḥṣaṣṭyaṃśān pramāṇato grāsaṃ grasati hi niścitaṃ tadā daṇḍaṃ dhārayet vastrānna kṣaratītyarthaḥ // GRhtCM_6.10-12:6 //
-punaścatvāriṃśadbhāgapraveśato rasodare iti śeṣaḥ tadā pāyasākāraḥ kvathitadugdhākāro bhavet nibiḍatvāt // GRhtCM_6.10-12:7 //
-tadevāha bhavatītyādi // GRhtCM_6.10-12:8 //
-viṃśadbhāgāt triṃśadbhāgasya jāraṇato jalaukākāro bhavet rasa ityadhyāhāraḥ // GRhtCM_6.10-12:9 //
-punaḥ viṃśatyā viṃśadbhāgajāraṇena avipluṣo bhaved āsanānna calati // GRhtCM_6.10-12:10 //
-punaḥ ṣoḍaśāṃśāt ṣoḍaśāṃśabhāgajāraṇataḥ chedī bhavet kṣurikādibhiḥ chede kṛte pṛthaktvamāpnoti // GRhtCM_6.10-12:11 //
-ataḥ ṣoḍaśabhāgādūrdhvaṃ grāso durjaro bhavet // GRhtCM_6.10-12:12 //
+atrāsmin śāstre ādau prathamaṃ grāsapramāṇaniyamaḥ kartuṃ na śakyaḥ // 6.10-12:2 //
 
-START GRht 6.13
+yataḥ kāraṇāt gaganamabhraṃ sarvāṅgaṃ na grasate rasa iti śeṣaḥ // 6.10-12:3 //
+
+tatsarvāṅgagrastaṃ gaganamabhraṃ lakṣaṇaireva jñātavyamityarthaḥ // 6.10-12:4 //
+
+catuḥṣaṣṭyaṃśādigrāse rasākāram āha yadītyādi // 6.10-12:5 //
+
+yadi cedrasaḥ catuḥṣaṣṭyaṃśān pramāṇato grāsaṃ grasati hi niścitaṃ tadā daṇḍaṃ dhārayet vastrānna kṣaratītyarthaḥ // 6.10-12:6 //
+
+punaścatvāriṃśadbhāgapraveśato rasodare iti śeṣaḥ tadā pāyasākāraḥ kvathitadugdhākāro bhavet nibiḍatvāt // 6.10-12:7 //
+
+tadevāha bhavatītyādi // 6.10-12:8 //
+
+viṃśadbhāgāt triṃśadbhāgasya jāraṇato jalaukākāro bhavet rasa ityadhyāhāraḥ // 6.10-12:9 //
+
+punaḥ viṃśatyā viṃśadbhāgajāraṇena avipluṣo bhaved āsanānna calati // 6.10-12:10 //
+
+punaḥ ṣoḍaśāṃśāt ṣoḍaśāṃśabhāgajāraṇataḥ chedī bhavet kṣurikādibhiḥ chede kṛte pṛthaktvamāpnoti // 6.10-12:11 //
+
+ataḥ ṣoḍaśabhāgādūrdhvaṃ grāso durjaro bhavet // 6.10-12:12 //
+
+### 6.13
 
 pañcabhirebhirgrāsairghanasatvaṃ jārayitvādau /  
-garbhadrāve nipuṇo jārayati bījaṃ kalāṃśena // GRht_6.13 //
+garbhadrāve nipuṇo jārayati bījaṃ kalāṃśena // 6.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha pañcabhirityādi // GRhtCM_6.13:1 //
-evaṃ uktaprakāreṇa punargarbhadrāve nipuṇaḥ rasodare abhradhātvādīnāṃ drutikaraṇe pravīṇaḥ pumān kalāṃśena grāsaṃ yojayet // GRhtCM_6.13:2 //
-kiṃ kṛtvā pañcabhiḥ pūrvoktaiḥ grāsaiścāru yathā syāttathā ghanasatvamādau jārayitvā pañcabhirgrāsair ghanasatvajāraṇānantaraṃ ṣoḍaśabhāgena bījaṃ jārayedityarthaḥ // GRhtCM_6.13:3 //
+taccāha pañcabhirityādi // 6.13:1 //
 
-START GRht 6.14-15
+evaṃ uktaprakāreṇa punargarbhadrāve nipuṇaḥ rasodare abhradhātvādīnāṃ drutikaraṇe pravīṇaḥ pumān kalāṃśena grāsaṃ yojayet // 6.13:2 //
+
+kiṃ kṛtvā pañcabhiḥ pūrvoktaiḥ grāsaiścāru yathā syāttathā ghanasatvamādau jārayitvā pañcabhirgrāsair ghanasatvajāraṇānantaraṃ ṣoḍaśabhāgena bījaṃ jārayedityarthaḥ // 6.13:3 //
+
+### 6.14-15
 
 <Ōnderung von phys. Eig. von Hg nach jāraṇa>  
 dhūmraściṭiciṭiśabdo maṇḍūkagatistathā sakampaśca /  
-niṣkampo bhavati raso vijñātavyo'bhrajīrṇastu // GRht_6.14 //
+niṣkampo bhavati raso vijñātavyo'bhrajīrṇastu // 6.14 //
 
 kapilo'tha nirudgārī vipluṣabhāvaṃ ca muñcate sūtaḥ /  
-niṣkampo gatirahito vijñātavyo'bhrajīrṇastu // GRht_6.15 //
+niṣkampo gatirahito vijñātavyo'bhrajīrṇastu // 6.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrakajīrṇarasalakṣaṇam āha dhūmra ityādi // GRhtCM_6.14-15:1 //
-abhrajīrṇarasa evaṃvidho bhavati abhraṃ jīrṇaṃ yasmin sa tathoktaḥ // GRhtCM_6.14-15:2 //
-vahniyogāt prathamaṃ dhūmro dhūmrābho bhavati punaściṭiciṭiśabdo bhavati tato maṇḍūkagatirbhavati punastathā tena prakāreṇa dhṛte sati sakampo bhavati punarvahnau niṣkampaḥ svastho bhavati abhrasatvadrutasya lakṣaṇamiti // GRhtCM_6.14-15:3 //
-tadevāha kapila ityādi // GRhtCM_6.14-15:4 //
-punarevaṃvidho raso'bhrajīrṇo vijñātavyaḥ // GRhtCM_6.14-15:5 //
-kīdṛśaḥ kapilaḥ varṇataḥ nirudgārī sthirabhāvaḥ punaḥ sa raso vipluṣabhāvaṃ cañcalatvaṃ muñcate // GRhtCM_6.14-15:6 //
-punarniṣkampaḥ svasthaḥ punargatirahitaḥ pakṣacchinnaḥ iti lakṣaṇānyabhrajīrṇasya bhavanti // GRhtCM_6.14-15:7 //
+abhrakajīrṇarasalakṣaṇam āha dhūmra ityādi // 6.14-15:1 //
 
-START GRht 6.16-18
+abhrajīrṇarasa evaṃvidho bhavati abhraṃ jīrṇaṃ yasmin sa tathoktaḥ // 6.14-15:2 //
 
-<kacchapayantra>  
+vahniyogāt prathamaṃ dhūmro dhūmrābho bhavati punaściṭiciṭiśabdo bhavati tato maṇḍūkagatirbhavati punastathā tena prakāreṇa dhṛte sati sakampo bhavati punarvahnau niṣkampaḥ svastho bhavati abhrasatvadrutasya lakṣaṇamiti // 6.14-15:3 //
+
+tadevāha kapila ityādi // 6.14-15:4 //
+
+punarevaṃvidho raso'bhrajīrṇo vijñātavyaḥ // 6.14-15:5 //
+
+kīdṛśaḥ kapilaḥ varṇataḥ nirudgārī sthirabhāvaḥ punaḥ sa raso vipluṣabhāvaṃ cañcalatvaṃ muñcate // 6.14-15:6 //
+
+punarniṣkampaḥ svasthaḥ punargatirahitaḥ pakṣacchinnaḥ iti lakṣaṇānyabhrajīrṇasya bhavanti // 6.14-15:7 //
+
+### 6.16-18
+
+\<kacchapayantra>  
 jalapūrṇapātramadhye dattvā ghaṭakharparaṃ suvistīrṇam /  
-tadupari madhyagataḥ sūtaḥ sthāpyastataḥ kuḍye // GRht_6.16 //
+tadupari madhyagataḥ sūtaḥ sthāpyastataḥ kuḍye // 6.16 //
 
 laghulohakaṭorikayā kṛtapaṭamṛtsandhilepayācchādya /  
-pūrṇaṃ tadghaṭakharparam aṅgāraiḥ karīṣatuṣamiśraiḥ // GRht_6.17 //
+pūrṇaṃ tadghaṭakharparam aṅgāraiḥ karīṣatuṣamiśraiḥ // 6.17 //
 
 svedanato mardanataḥ kacchapayantrasthito raso jarati /  
-agnibalenaiva tato garbhadrutiḥ sarvalohānām // GRht_6.18 //
+agnibalenaiva tato garbhadrutiḥ sarvalohānām // 6.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kacchapayantramāha jaletyādi // GRhtCM_6.16-18:1 //
-jalapūrṇapātramadhye iti jalapūrṇaṃ yatpātraṃ tasya madhye suvistīrṇaṃ sundarāyataṃ ghaṭakharparaṃ kumbhakhaṇḍaṃ dattvā tadupari kharparopari biḍamadhyagataḥ sūtaḥ sthāpyaḥ // GRhtCM_6.16-18:2 //
-kutra kuḍye mṛdā vinirmite viśālamukhe laghulohakaṭorikayā atilaghvī yā lohasya muṇḍādeḥ kaṭorikā pātraviśeṣaḥ tayā viḍāvṛtaṃ sūtaṃ ācchādya ā samantāt saṃrudhya // GRhtCM_6.16-18:3 //
-kiṃviśiṣṭayā kṛtapaṭamṛtsandhilepayā kṛtaḥ paṭamṛdbhyāṃ sandherlepo rodho yasyāḥ sā tayā // GRhtCM_6.16-18:4 //
-punastatkuḍyāntargataghaṭakharparaṃ aṅgāraiḥ pūrṇaṃ kiṃviśiṣṭaiḥ karīṣatuṣamiśraiḥ karīṣo gomayasya cūrṇaṃ tuṣāḥ śālyāderdhānyasya tair miśritairiti // GRhtCM_6.16-18:5 //
-kacchapayantre yadvihitaṃ tadāha svedanata ityādi // GRhtCM_6.16-18:6 //
-kacchapayantrastho raso jarati grāsaṃ iti śeṣaḥ // GRhtCM_6.16-18:7 //
-kutaḥ svedanataḥ vahnau paritāpataḥ // GRhtCM_6.16-18:8 //
-na kevalaṃ svedanato mardanataśca viḍādinā ityadhyāhāraḥ // GRhtCM_6.16-18:9 //
-tato 'gnibalenaiva sarvalohānāṃ svarṇādīnāṃ asminnantarāle garbhadrutirbhavati atrāgnibalameva mukhyaṃ // GRhtCM_6.16-18:10 //
+kacchapayantramāha jaletyādi // 6.16-18:1 //
 
-START GRht 6.19
+jalapūrṇapātramadhye iti jalapūrṇaṃ yatpātraṃ tasya madhye suvistīrṇaṃ sundarāyataṃ ghaṭakharparaṃ kumbhakhaṇḍaṃ dattvā tadupari kharparopari biḍamadhyagataḥ sūtaḥ sthāpyaḥ // 6.16-18:2 //
+
+kutra kuḍye mṛdā vinirmite viśālamukhe laghulohakaṭorikayā atilaghvī yā lohasya muṇḍādeḥ kaṭorikā pātraviśeṣaḥ tayā viḍāvṛtaṃ sūtaṃ ācchādya ā samantāt saṃrudhya // 6.16-18:3 //
+
+kiṃviśiṣṭayā kṛtapaṭamṛtsandhilepayā kṛtaḥ paṭamṛdbhyāṃ sandherlepo rodho yasyāḥ sā tayā // 6.16-18:4 //
+
+punastatkuḍyāntargataghaṭakharparaṃ aṅgāraiḥ pūrṇaṃ kiṃviśiṣṭaiḥ karīṣatuṣamiśraiḥ karīṣo gomayasya cūrṇaṃ tuṣāḥ śālyāderdhānyasya tair miśritairiti // 6.16-18:5 //
+
+kacchapayantre yadvihitaṃ tadāha svedanata ityādi // 6.16-18:6 //
+
+kacchapayantrastho raso jarati grāsaṃ iti śeṣaḥ // 6.16-18:7 //
+
+kutaḥ svedanataḥ vahnau paritāpataḥ // 6.16-18:8 //
+
+na kevalaṃ svedanato mardanataśca viḍādinā ityadhyāhāraḥ // 6.16-18:9 //
+
+tato 'gnibalenaiva sarvalohānāṃ svarṇādīnāṃ asminnantarāle garbhadrutirbhavati atrāgnibalameva mukhyaṃ // 6.16-18:10 //
+
+### 6.19
 
 evaṃ dattvā jīryati na kṣayati raso yathā tathā kāryaḥ /  
-kṣayameti kṣāraviḍaiḥ sa tūparasairgrāsamudgirati // GRht_6.19 //
+kṣayameti kṣāraviḍaiḥ sa tūparasairgrāsamudgirati // 6.19 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jāraṇāyāṃ vidhidvayamāha evamityādi // GRhtCM_6.19:1 //
-evamamunā prakāreṇa kacchapayantre nidhāya jīryati grāsaṃ rasa iti śeṣaḥ // GRhtCM_6.19:2 //
-yathā raso na kṣayati kṣayaṃ nāpnoti tathā kāryo vidhiḥ iti śeṣaḥ // GRhtCM_6.19:3 //
-kāryasyāśrayarakṣaṇāyeti bhāvaḥ // GRhtCM_6.19:4 //
-punaḥ kṣārabiḍaiḥ kṣayameti nāśamāpnoti grāsa ityadhyāhāraḥ // GRhtCM_6.19:5 //
-punaḥ sa rasa uparasairgandhādibhiḥ grāsaṃ utprāvalyena girati gilatītyarthaḥ // GRhtCM_6.19:6 //
+jāraṇāyāṃ vidhidvayamāha evamityādi // 6.19:1 //
+
+evamamunā prakāreṇa kacchapayantre nidhāya jīryati grāsaṃ rasa iti śeṣaḥ // 6.19:2 //
+
+yathā raso na kṣayati kṣayaṃ nāpnoti tathā kāryo vidhiḥ iti śeṣaḥ // 6.19:3 //
+
+kāryasyāśrayarakṣaṇāyeti bhāvaḥ // 6.19:4 //
+
+punaḥ kṣārabiḍaiḥ kṣayameti nāśamāpnoti grāsa ityadhyāhāraḥ // 6.19:5 //
+
+punaḥ sa rasa uparasairgandhādibhiḥ grāsaṃ utprāvalyena girati gilatītyarthaḥ // 6.19:6 //
+
 kṣārairamlaiśca gandhādyair mūtraiḥ paṭubhireva ca /  
 rasagrāsasya jīrṇārthaṃ biḍaḥ sa parikīrtitaḥ /  
-iti paribhāṣā // GRhtCM_6.19:7 //
+iti paribhāṣā // 6.19:7 //
 
-biḍaśabdena piṇḍaḥ // GRhtCM_6.19:8 //
+biḍaśabdena piṇḍaḥ // 6.19:8 //
 
-START GRht 7.1
+### 7.1
 
-<viḍa:: positive effects>
+\<viḍa:: positive effects>
 
 grāsaṃ na muñcati na vāñchati taṃ ca bhūyaḥ kāṃścidguṇānbhajati bhuktavibhuktimātrāt /  
-yajjīryate pracurakevalavahniyogāt tasmādviḍaiḥ suniviḍaiḥ saha jāraṇā syāt // GRht_7.1 //
+yajjīryate pracurakevalavahniyogāt tasmādviḍaiḥ suniviḍaiḥ saha jāraṇā syāt // 7.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-biḍairjāraṇāyāḥ sugamatvamāha grāsamityādi // GRhtCM_7.1:1 //
-grāsaṃ na muñcati ca punastam evānyagrāsaṃ na vāñchati bhūyaḥ punaḥ bhuktavibhuktimātrāt kāṃścidguṇān nityaṃ bhajati dadhāti grāsagrasanamātrāt guṇaṃ karotītyarthaḥ // GRhtCM_7.1:2 //
-yato hetorbiḍairvakṣyamāṇalakṣaṇaiḥ kṛtvā jīryate grāsamityarthaḥ // GRhtCM_7.1:3 //
-kutaḥ pracurakevalavahniyogāt pracura udagro yaḥ kevalavahniyogaḥ śuddhāgniyogastasmāt // GRhtCM_7.1:4 //
-kiṃviśiṣṭaiḥ sunibiḍaiḥ ghanaiḥ // GRhtCM_7.1:5 //
-yato biḍāḥ śreṣṭhās tasmādviḍair eva jāraṇā syāt sugamatvāditi bhāvaḥ // GRhtCM_7.1:6 //
+biḍairjāraṇāyāḥ sugamatvamāha grāsamityādi // 7.1:1 //
 
-START GRht 7.2
+grāsaṃ na muñcati ca punastam evānyagrāsaṃ na vāñchati bhūyaḥ punaḥ bhuktavibhuktimātrāt kāṃścidguṇān nityaṃ bhajati dadhāti grāsagrasanamātrāt guṇaṃ karotītyarthaḥ // 7.1:2 //
 
-<viḍa:: for jāraṇa of copper leafs>  
+yato hetorbiḍairvakṣyamāṇalakṣaṇaiḥ kṛtvā jīryate grāsamityarthaḥ // 7.1:3 //
+
+kutaḥ pracurakevalavahniyogāt pracura udagro yaḥ kevalavahniyogaḥ śuddhāgniyogastasmāt // 7.1:4 //
+
+kiṃviśiṣṭaiḥ sunibiḍaiḥ ghanaiḥ // 7.1:5 //
+
+yato biḍāḥ śreṣṭhās tasmādviḍair eva jāraṇā syāt sugamatvāditi bhāvaḥ // 7.1:6 //
+
+### 7.2
+
+\<viḍa:: for jāraṇa of copper leafs>  
 sauvarcalakaṭukatrayakākṣīkāsīsagandhakaiśca viḍaiḥ /  
-śigro rasaśatabhāvyaistāmradalānyapi jārayati // GRht_7.2 //
+śigro rasaśatabhāvyaistāmradalānyapi jārayati // 7.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-biḍavidhānamāha sauvarcaletyādi // GRhtCM_7.2:1 //
-tāmradalānyapi jārayati buddhimān iti śeṣaḥ svarṇabījādīnāṃ kā katheti bhāvaḥ // GRhtCM_7.2:2 //
-kaiḥ kṛtvā biḍaiḥ kṛtvā // GRhtCM_7.2:3 //
-kiṃviśiṣṭair biḍaiḥ sauvarcalakaṭukatrayakāṃkṣīkāsīsagandhakaiḥ sauvarcalaṃ rucakaṃ kaṭutrayaṃ śuṇṭhīmaricapippalyātmakaṃ kākṣī saurāṣṭrī kāsīsaṃ puṣpakāsīsaṃ gandhakaṃ lelitakaṃ etānyauṣadhāni yeṣu viḍeṣu santi te tathoktāḥ taiḥ // GRhtCM_7.2:4 //
-punaḥ kiṃviśiṣṭaiḥ śigro rasaśatabhāvyaiḥ śigroḥ saubhāñjanasya rasena śatavāraṃ bhāvyāḥ ye biḍāstaiḥ evaṃ niṣpannairviḍairniścitaṃ jāraṇā syāditi bhāvaḥ // GRhtCM_7.2:5 //
+biḍavidhānamāha sauvarcaletyādi // 7.2:1 //
 
-START GRht 7.3
+tāmradalānyapi jārayati buddhimān iti śeṣaḥ svarṇabījādīnāṃ kā katheti bhāvaḥ // 7.2:2 //
 
-<viḍa:: for jāraṇa of gold>  
+kaiḥ kṛtvā biḍaiḥ kṛtvā // 7.2:3 //
+
+kiṃviśiṣṭair biḍaiḥ sauvarcalakaṭukatrayakāṃkṣīkāsīsagandhakaiḥ sauvarcalaṃ rucakaṃ kaṭutrayaṃ śuṇṭhīmaricapippalyātmakaṃ kākṣī saurāṣṭrī kāsīsaṃ puṣpakāsīsaṃ gandhakaṃ lelitakaṃ etānyauṣadhāni yeṣu viḍeṣu santi te tathoktāḥ taiḥ // 7.2:4 //
+
+punaḥ kiṃviśiṣṭaiḥ śigro rasaśatabhāvyaiḥ śigroḥ saubhāñjanasya rasena śatavāraṃ bhāvyāḥ ye biḍāstaiḥ evaṃ niṣpannairviḍairniścitaṃ jāraṇā syāditi bhāvaḥ // 7.2:5 //
+
+### 7.3
+
+\<viḍa:: for jāraṇa of gold>  
 sarvāṅgadagdhamūlakabhasma pratigālitaṃ surabhimūtreṇa /  
-śatabhāvyaṃ balivasayā tatkṣaṇato jāryate hema // GRht_7.3 //
+śatabhāvyaṃ balivasayā tatkṣaṇato jāryate hema // 7.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-biḍāntaramāha sarvetyādi // GRhtCM_7.3:1 //
-sarvāṅgadagdhamūlakabhasma pratigālitamiti sarvāṅgena mūlatvakpatrapuṣpaphalena saha dagdhaṃ bhasmatāṃ prāptaṃ yanmūlakakandaṃ tadbhasma surabhimūtreṇa gojalena gālitaṃ kāryaṃ kṣāro grāhya ityarthaḥ // GRhtCM_7.3:2 //
+biḍāntaramāha sarvetyādi // 7.3:1 //
+
+sarvāṅgadagdhamūlakabhasma pratigālitamiti sarvāṅgena mūlatvakpatrapuṣpaphalena saha dagdhaṃ bhasmatāṃ prāptaṃ yanmūlakakandaṃ tadbhasma surabhimūtreṇa gojalena gālitaṃ kāryaṃ kṣāro grāhya ityarthaḥ // 7.3:2 //
+
 punarbalivasayā balamukhyā yā jalaukā maṇḍūkādīnāṃ vasā yathā ca /  
 bhekamatsyavasā yā tu kukkuṭasya vasāthavā /  
-bhāvyam ebhiḥ kramādgandhaṃ śiśumāravasāpi vā // GRhtCM_7.3:3 //
+bhāvyam ebhiḥ kramādgandhaṃ śiśumāravasāpi vā // 7.3:3 //
 
 ekā balivasā samyak sūtasya bandhinī param /  
 rañjanaṃ caiva kurute maṇimūṣāvidhikramāt /  
-iti // GRhtCM_7.3:4 //
+iti // 7.3:4 //
 
-balivasayā śataṃ śatavāraṃ kṣārabhūtaṃ bhasma bhāvyaṃ punaḥ tacchatabhāvyam auṣadhaṃ tatkṣaṇataḥ tatkālato hema svarṇaṃ jāryate raso grāsabhūtaṃ hema jaratīti biḍayogāditi bhāvaḥ // GRhtCM_7.3:5 //
+balivasayā śataṃ śatavāraṃ kṣārabhūtaṃ bhasma bhāvyaṃ punaḥ tacchatabhāvyam auṣadhaṃ tatkṣaṇataḥ tatkālato hema svarṇaṃ jāryate raso grāsabhūtaṃ hema jaratīti biḍayogāditi bhāvaḥ // 7.3:5 //
 
-START GRht 7.4-7
+### 7.4-7
 
-<viḍa:: for jāraṇa>  
+\<viḍa:: for jāraṇa>  
 kadalīpalāśatilaniculakanakasuradālivāstukairaṇḍāḥ /  
-varṣābhūvṛṣamokṣakasahitāḥ kṣāro yathālābham // GRht_7.4 //
+varṣābhūvṛṣamokṣakasahitāḥ kṣāro yathālābham // 7.4 //
 
 ānīya kṣāravṛkṣān kusumaphalaśiphātvakpravālairupetān kṛtvātaḥ khaṇḍaśastān vipulataraśilāpiṣṭagātrātiśuṣkān /  
-dagdhvā kāṇḍaistilānāṃ karisurabhihayāmbhobhir āsrāvya vastrair bhasma tyaktvā jalaṃ tanmṛduśikhini pacedvaṃśapākena bhūyaḥ // GRht_7.5 //
+dagdhvā kāṇḍaistilānāṃ karisurabhihayāmbhobhir āsrāvya vastrair bhasma tyaktvā jalaṃ tanmṛduśikhini pacedvaṃśapākena bhūyaḥ // 7.5 //
 
 tacchuṣyamāṇaṃ hi sabāṣpabudbudān yadā vidhatte kṣaṇabhaṅgurān bahūn /  
-tadā kṣipettryūṣaṇahiṃgugandhakaṃ kṣāratrayaṃ ṣaḍlavaṇāni bhūkhagau // GRht_7.6 //
+tadā kṣipettryūṣaṇahiṃgugandhakaṃ kṣāratrayaṃ ṣaḍlavaṇāni bhūkhagau // 7.6 //
 
 dravyāṇi saṃmiśrya nivṛtya bhūtale vyavasthitaṃ śastrakaṭorikāpuṭe /  
-saṃsthāpayetsaptadināni dhānyagataṃ prayojyaṃ rasajāraṇādikam // GRht_7.7 //
+saṃsthāpayetsaptadināni dhānyagataṃ prayojyaṃ rasajāraṇādikam // 7.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha kṣāravṛkṣagulmauṣadhiviśeṣānāha kadalītyādi // GRhtCM_7.4-7:1 //
-yathālābhaṃ lābham anatikramya eṣāṃ kṣāraḥ kartavyaḥ // GRhtCM_7.4-7:2 //
-te ke kadalīpalāśatilaniculakanakasuradālivāstukairaṇḍāḥ kadalī rambhā palāśo brahmavṛkṣaḥ tilāḥ pratītāḥ niculo vetasavṛkṣaḥ kanako dhattūraḥ suradālī devadālī vāstukaṃ kṣāraśākaṃ eraṇḍo vātāriḥ ete kṣārasaṃbhavāḥ // GRhtCM_7.4-7:3 //
-kiṃviśiṣṭā ete varṣābhūvṛṣamokṣakasahitāḥ varṣābhūḥ punarnavā vṛṣo vāsakaḥ mokṣako mokhāvṛkṣa iti pratītaḥ etaiḥ saṃyutā ityuddeśaḥ // GRhtCM_7.4-7:4 //
-kṣārakaraṇavidhānam āhānīyetyādi // GRhtCM_7.4-7:5 //
-prathamaṃ kṣāravṛkṣān pūrvoktān ānīya vanāntarādgṛhītvā // GRhtCM_7.4-7:6 //
-kiṃviśiṣṭān kusumaphalaśiphātvakpalāśairupetān kusumāni prasūnāni pratītāni śiphā mūlaṃ tvaktvacā pravālā nūtanapallavāḥ etaiḥ pañcāṅgāhvayair upetān saṃyutān // GRhtCM_7.4-7:7 //
-khaṇḍaśaḥ bahuśakalān kṛtvā // GRhtCM_7.4-7:8 //
-na kevalaṃ khaṇḍaśaḥ vipulataraśilāpiṣṭagātrātiśuṣkān kṛtvā vipulatarā ativistīrṇā yā śilā tasyāṃ piṣṭāni gātrāṇi yeṣāṃ te'śuṣkā nirasāḥ tānevaṃvidhān kṛtvā // GRhtCM_7.4-7:9 //
-punastāneva ca tilānāṃ kāṇḍairnālaiḥ saha dagdhvā // GRhtCM_7.4-7:10 //
-punaḥ karisurabhihayāmbhobhiḥ hastigo'śvānāṃ mūtrairāsrāvya āplutya tadbhasma tyaktvā vastrair jalaṃ grāhyamiti śeṣaḥ // GRhtCM_7.4-7:11 //
-tajjalaṃ mṛduśikhini komalāgnau pacet kena vaṃśapākena vaṃśānāṃ samavahnitvāt // GRhtCM_7.4-7:12 //
-kṣārajalapākalakṣaṇamāha tadityādi // GRhtCM_7.4-7:13 //
-tajjalaṃ kṣārapānīyaṃ śuṣyamāṇaṃ sat niścitaṃ yadā sabāṣpabudbudān vidhatte saha bāṣpeṇa jalātyayadhūmena vartante ye budbudāstān tadā kṣāro niṣpanno jñeyaḥ // GRhtCM_7.4-7:14 //
-punastadā tryūṣaṇaṃ śuṇṭhīmaricapippalyaḥ hiṅgu rāmaṭhaṃ gandhakaṃ lelītakaṃ punaḥ kṣāratrayaṃ sarjikāyavāgrajaṭaṅkaṇāhvayaṃ lavaṇāni ṣaṭ saindhavādīni bhūḥ tuvarī khagaṃ kāsīsaṃ etāni kṣipet etatkṣāreṇārdreṇa saha miśraṃ kāryamityarthaḥ // GRhtCM_7.4-7:15 //
-tathā ca dravyāṇi tryūṣaṇādīni saṃmiśrya ekīkṛtya nivṛtya ca saṃmardya śastrakaṭorikāpuṭe lohamayapātrasaṃpuṭe vyavasthitaṃ saptadināni dhānyagataṃ kasyaciddhānyasya madhyagataṃ sthāpayet kutra bhūtale pṛthivyā āsthāne tato'nantaraṃ tatsiddhaṃ rasajāraṇādikaṃ prati prayojyaṃ etadbiḍarūpaṃ rasajāraṇādiṣu praśastamityarthaḥ // GRhtCM_7.4-7:16 //
+atha kṣāravṛkṣagulmauṣadhiviśeṣānāha kadalītyādi // 7.4-7:1 //
 
-START GRht 7.8
+yathālābhaṃ lābham anatikramya eṣāṃ kṣāraḥ kartavyaḥ // 7.4-7:2 //
 
-<viḍa:: for garbhadruti>  
+te ke kadalīpalāśatilaniculakanakasuradālivāstukairaṇḍāḥ kadalī rambhā palāśo brahmavṛkṣaḥ tilāḥ pratītāḥ niculo vetasavṛkṣaḥ kanako dhattūraḥ suradālī devadālī vāstukaṃ kṣāraśākaṃ eraṇḍo vātāriḥ ete kṣārasaṃbhavāḥ // 7.4-7:3 //
+
+kiṃviśiṣṭā ete varṣābhūvṛṣamokṣakasahitāḥ varṣābhūḥ punarnavā vṛṣo vāsakaḥ mokṣako mokhāvṛkṣa iti pratītaḥ etaiḥ saṃyutā ityuddeśaḥ // 7.4-7:4 //
+
+kṣārakaraṇavidhānam āhānīyetyādi // 7.4-7:5 //
+
+prathamaṃ kṣāravṛkṣān pūrvoktān ānīya vanāntarādgṛhītvā // 7.4-7:6 //
+
+kiṃviśiṣṭān kusumaphalaśiphātvakpalāśairupetān kusumāni prasūnāni pratītāni śiphā mūlaṃ tvaktvacā pravālā nūtanapallavāḥ etaiḥ pañcāṅgāhvayair upetān saṃyutān // 7.4-7:7 //
+
+khaṇḍaśaḥ bahuśakalān kṛtvā // 7.4-7:8 //
+
+na kevalaṃ khaṇḍaśaḥ vipulataraśilāpiṣṭagātrātiśuṣkān kṛtvā vipulatarā ativistīrṇā yā śilā tasyāṃ piṣṭāni gātrāṇi yeṣāṃ te'śuṣkā nirasāḥ tānevaṃvidhān kṛtvā // 7.4-7:9 //
+
+punastāneva ca tilānāṃ kāṇḍairnālaiḥ saha dagdhvā // 7.4-7:10 //
+
+punaḥ karisurabhihayāmbhobhiḥ hastigo'śvānāṃ mūtrairāsrāvya āplutya tadbhasma tyaktvā vastrair jalaṃ grāhyamiti śeṣaḥ // 7.4-7:11 //
+
+tajjalaṃ mṛduśikhini komalāgnau pacet kena vaṃśapākena vaṃśānāṃ samavahnitvāt // 7.4-7:12 //
+
+kṣārajalapākalakṣaṇamāha tadityādi // 7.4-7:13 //
+
+tajjalaṃ kṣārapānīyaṃ śuṣyamāṇaṃ sat niścitaṃ yadā sabāṣpabudbudān vidhatte saha bāṣpeṇa jalātyayadhūmena vartante ye budbudāstān tadā kṣāro niṣpanno jñeyaḥ // 7.4-7:14 //
+
+punastadā tryūṣaṇaṃ śuṇṭhīmaricapippalyaḥ hiṅgu rāmaṭhaṃ gandhakaṃ lelītakaṃ punaḥ kṣāratrayaṃ sarjikāyavāgrajaṭaṅkaṇāhvayaṃ lavaṇāni ṣaṭ saindhavādīni bhūḥ tuvarī khagaṃ kāsīsaṃ etāni kṣipet etatkṣāreṇārdreṇa saha miśraṃ kāryamityarthaḥ // 7.4-7:15 //
+
+tathā ca dravyāṇi tryūṣaṇādīni saṃmiśrya ekīkṛtya nivṛtya ca saṃmardya śastrakaṭorikāpuṭe lohamayapātrasaṃpuṭe vyavasthitaṃ saptadināni dhānyagataṃ kasyaciddhānyasya madhyagataṃ sthāpayet kutra bhūtale pṛthivyā āsthāne tato'nantaraṃ tatsiddhaṃ rasajāraṇādikaṃ prati prayojyaṃ etadbiḍarūpaṃ rasajāraṇādiṣu praśastamityarthaḥ // 7.4-7:16 //
+
+### 7.8
+
+\<viḍa:: for garbhadruti>  
 jambīrabījapūrakacāṅgerīvetasāmlasaṃyogāt /  
-kṣārā bhavanti nitarāṃ garbhadrutijāraṇe śastāḥ // GRht_7.8 //
+kṣārā bhavanti nitarāṃ garbhadrutijāraṇe śastāḥ // 7.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jāraṇāyāṃ kṣāravidhānamāha jambīretyādi // GRhtCM_7.8:1 //
-kṣārā uktavṛkṣodbhavāḥ nitarām atiśayena garbhadrutijāraṇe rasāntargrāsajāraṇe śastā utkṛṣṭā bhavanti // GRhtCM_7.8:2 //
-kutaḥ jambīrabījapūrakacāṅgerīvetasāmlasaṃyogāt jambīraḥ pratītaḥ bījapūrako mātuluṅgaḥ cāṅgerī amlapatrikā vetasāmlaṃ cukrakaṃ eṣāṃ yo rasastasya saṃyogāt etairbhāvitāḥ kṣārā biḍavatkāryakarā iti bhāvaḥ // GRhtCM_7.8:3 //
+jāraṇāyāṃ kṣāravidhānamāha jambīretyādi // 7.8:1 //
 
-START GRht 7.9
+kṣārā uktavṛkṣodbhavāḥ nitarām atiśayena garbhadrutijāraṇe rasāntargrāsajāraṇe śastā utkṛṣṭā bhavanti // 7.8:2 //
 
-<viḍa:: how to use>  
+kutaḥ jambīrabījapūrakacāṅgerīvetasāmlasaṃyogāt jambīraḥ pratītaḥ bījapūrako mātuluṅgaḥ cāṅgerī amlapatrikā vetasāmlaṃ cukrakaṃ eṣāṃ yo rasastasya saṃyogāt etairbhāvitāḥ kṣārā biḍavatkāryakarā iti bhāvaḥ // 7.8:3 //
+
+### 7.9
+
+\<viḍa:: how to use>  
 viḍamadharottaramādau dattvā sūtasya cāṣṭamāṃśena /  
-kuryājjāraṇamevaṃ kramakramādvardhayedagnim // GRht_7.9 //
+kuryājjāraṇamevaṃ kramakramādvardhayedagnim // 7.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rase viḍayojanamāha biḍamityādi // GRhtCM_7.9:1 //
-ādau prathamaṃ sūtasya rasasyāṣṭamāṃśena pūrvanirmitaṃ viḍaṃ adharottaraṃ adha uparibhāgaṃ ca dattvā evaṃ amunā prakāreṇa jāraṇaṃ kuryāt punaḥ kramyate aneneti kramo biḍarūpaḥ tatkramaḥ paraṃparā tasmāt agniṃ vivardhayet karmakṛt ityadhyāhāraḥ vāraṃvāraṃ biḍasaṃprayogādagnirvardhate // GRhtCM_7.9:2 //
+rase viḍayojanamāha biḍamityādi // 7.9:1 //
 
-START GRht 8.1-2
+ādau prathamaṃ sūtasya rasasyāṣṭamāṃśena pūrvanirmitaṃ viḍaṃ adharottaraṃ adha uparibhāgaṃ ca dattvā evaṃ amunā prakāreṇa jāraṇaṃ kuryāt punaḥ kramyate aneneti kramo biḍarūpaḥ tatkramaḥ paraṃparā tasmāt agniṃ vivardhayet karmakṛt ityadhyāhāraḥ vāraṃvāraṃ biḍasaṃprayogādagnirvardhate // 7.9:2 //
 
-<rañjana:: colour acc. to abhra>
+### 8.1-2
+
+\<rañjana:: colour acc. to abhra>
 
 jīrṇābhrako rasendro darśayati ghanānurūpiṇīṃ chāyām /  
-kṛṣṇāṃ raktāṃ pītāṃ sitāṃ tathā saṃkarairmiśrām // GRht_8.1 //
+kṛṣṇāṃ raktāṃ pītāṃ sitāṃ tathā saṃkarairmiśrām // 8.1 //
 
 kṛṣṇābhrakeṇa balavadasitarāgairyujyate rasendrastu /  
-śvetai raktaiḥ pītairvahneḥ khalu varṇato jñeyaḥ // GRht_8.2 //
+śvetai raktaiḥ pītairvahneḥ khalu varṇato jñeyaḥ // 8.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 dyotate divi candro 'sau jīrṇe'bhre kāntimattayā /  
-tatheha tāmupāśritya śālate manujeṣu ca // GRhtCM_8.1-2:1 //
+tatheha tāmupāśritya śālate manujeṣu ca // 8.1-2:1 //
 
 susiddhabiḍadhātvādijāraṇena rasasya hi /  
 pītādirāgajananaṃ rañjanaṃ parikīrtitam /  
-iti paribhāṣā // GRhtCM_8.1-2:2 //
+iti paribhāṣā // 8.1-2:2 //
 
-abhrasya chāyāviśeṣam āha jīrṇābhraka ityādi // GRhtCM_8.1-2:3 //
-rasendro yadā jīrṇābhro bhavati tadā ghanānurūpiṇīṃ jīrṇābhrasamavarṇāṃ chāyāṃ darśayati // GRhtCM_8.1-2:4 //
-kṛṣṇe jīrṇe kṛṣṇāṃ rakte'bhre jīrṇe raktāṃ pīte pītāṃ tathā site śubhre sitāṃ evaṃ caturvidhāṃ chāyāṃ darśayati // GRhtCM_8.1-2:5 //
-punardvayostrayāṇāṃ vā caturṇāṃ saṃkare melāpe sati dvitricaturṇām anurūpiṇīṃ chāyāṃ darśayatītyarthaḥ // GRhtCM_8.1-2:6 //
-abhrayogād varṇaviśeṣamāha kṛṣṇetyādi // GRhtCM_8.1-2:7 //
-kṛṣṇābhrakeṇa jīrṇena raso balavān bhavet tu punaḥ asitarāgaiḥ kṛṣṇarāgairyujyate // GRhtCM_8.1-2:8 //
-tathā śvetena śvetai rāgair yujyate raktena raktaiḥ pītena pītaiḥ kapilāgnerdivyasyāpi sarvasyādarśanarūpaṃ kṣayakarasya balairdravyāṇāṃ tādṛśo varṇo rasavarṇato varṇakovidairjñeyaḥ // GRhtCM_8.1-2:9 //
+abhrasya chāyāviśeṣam āha jīrṇābhraka ityādi // 8.1-2:3 //
 
-START GRht 8.3
+rasendro yadā jīrṇābhro bhavati tadā ghanānurūpiṇīṃ jīrṇābhrasamavarṇāṃ chāyāṃ darśayati // 8.1-2:4 //
 
-<mercury transfers own colour on other substances>  
+kṛṣṇe jīrṇe kṛṣṇāṃ rakte'bhre jīrṇe raktāṃ pīte pītāṃ tathā site śubhre sitāṃ evaṃ caturvidhāṃ chāyāṃ darśayati // 8.1-2:5 //
+
+punardvayostrayāṇāṃ vā caturṇāṃ saṃkare melāpe sati dvitricaturṇām anurūpiṇīṃ chāyāṃ darśayatītyarthaḥ // 8.1-2:6 //
+
+abhrayogād varṇaviśeṣamāha kṛṣṇetyādi // 8.1-2:7 //
+
+kṛṣṇābhrakeṇa jīrṇena raso balavān bhavet tu punaḥ asitarāgaiḥ kṛṣṇarāgairyujyate // 8.1-2:8 //
+
+tathā śvetena śvetai rāgair yujyate raktena raktaiḥ pītena pītaiḥ kapilāgnerdivyasyāpi sarvasyādarśanarūpaṃ kṣayakarasya balairdravyāṇāṃ tādṛśo varṇo rasavarṇato varṇakovidairjñeyaḥ // 8.1-2:9 //
+
+### 8.3
+
+\<mercury transfers own colour on other substances>  
 atha nijakarme varṇaṃ na jahāti yadā sa rajyate rāgaiḥ /  
-kramaśo hi vakṣyamāṇairnirṇikto raṃjanaṃ kurute // GRht_8.3 //
+kramaśo hi vakṣyamāṇairnirṇikto raṃjanaṃ kurute // 8.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rañjitarasapraśaṃsām āha athetyādi // GRhtCM_8.3:1 //
-athānantaraṃ rasaḥ rasendro yadā vakṣyamāṇaiḥ śvetādibhiḥ rāgaiḥ rajyate tadā nijakarme varṇaṃ svakīyameva svābhāvikaṃ rūpaṃ na jahāti na tyajati punastaireva rāgaiḥ nirṇikto raktaḥ san rañjanaṃ kurute rāgadāyī bhavatīti // GRhtCM_8.3:2 //
-tathā no rakto na rañjanaṃ kurute avidyamānatvānniṣedhaḥ // GRhtCM_8.3:3 //
+rañjitarasapraśaṃsām āha athetyādi // 8.3:1 //
 
-START GRht 8.4
+athānantaraṃ rasaḥ rasendro yadā vakṣyamāṇaiḥ śvetādibhiḥ rāgaiḥ rajyate tadā nijakarme varṇaṃ svakīyameva svābhāvikaṃ rūpaṃ na jahāti na tyajati punastaireva rāgaiḥ nirṇikto raktaḥ san rañjanaṃ kurute rāgadāyī bhavatīti // 8.3:2 //
+
+tathā no rakto na rañjanaṃ kurute avidyamānatvānniṣedhaḥ // 8.3:3 //
+
+### 8.4
 
 <(Stoffe, die versch. saṃskāras induzieren)>  
 balamāste'bhrakasatve jāraṇarāgāḥ pratiṣṭhitāstīkṣṇe /  
-bandhaśca sāralohe sārakamatha nāgavaṃgābhyām // GRht_8.4 //
+bandhaśca sāralohe sārakamatha nāgavaṃgābhyām // 8.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrasatvādīnāṃ yoge rase vyavasthāmāha balamityādi // GRhtCM_8.4:1 //
-abhrakasatve'dhikaraṇe balamāste abhrasatvasaṃyogena raso balamāpnotītyarthaḥ // GRhtCM_8.4:2 //
-punastīkṣṇe lohabhede jāraṇarāgā jāraṇena tīkṣṇasthā rāgāḥ pratiṣṭhitā bhavantītyarthaḥ // GRhtCM_8.4:3 //
-sāraṇamatha nāgavaṅgābhyām iti nāgavaṅgābhyāṃ duḥsaraṇaṃ sāraṇadravyaṃ sarata iti // GRhtCM_8.4:4 //
+abhrasatvādīnāṃ yoge rase vyavasthāmāha balamityādi // 8.4:1 //
 
-START GRht 8.5
+abhrakasatve'dhikaraṇe balamāste abhrasatvasaṃyogena raso balamāpnotītyarthaḥ // 8.4:2 //
 
-<potency of tīkṣṇaloha>  
+punastīkṣṇe lohabhede jāraṇarāgā jāraṇena tīkṣṇasthā rāgāḥ pratiṣṭhitā bhavantītyarthaḥ // 8.4:3 //
+
+sāraṇamatha nāgavaṅgābhyām iti nāgavaṅgābhyāṃ duḥsaraṇaṃ sāraṇadravyaṃ sarata iti // 8.4:4 //
+
+### 8.5
+
+\<potency of tīkṣṇaloha>  
 krāmati tīkṣṇena rasastīkṣṇena ca jīryate kṣaṇādgrāsaḥ /  
-hemno yonistīkṣṇaṃ rāgān gṛhṇāti tīkṣṇena // GRht_8.5 //
+hemno yonistīkṣṇaṃ rāgān gṛhṇāti tīkṣṇena // 8.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sarvakāraṇaṃ tīkṣṇamāha krāmatītyādi // GRhtCM_8.5:1 //
-tīkṣṇena lohabhedena rasaḥ krāmati krāmaṇaṃ vidadhāti punas tīkṣṇena kṛtvā grāsaḥ kṣaṇādalpakālato jīryate jāraṇam āpnoti punarhemnaḥ suvarṇasya yonirutpattisthānaṃ tīkṣṇamasti punaḥ rāgān rañjanabhāvān tīkṣṇena kṛtvā raso gṛhṇāti svasmin rāgān dadhātītyarthaḥ // GRhtCM_8.5:2 //
+sarvakāraṇaṃ tīkṣṇamāha krāmatītyādi // 8.5:1 //
 
-START GRht 8.6
+tīkṣṇena lohabhedena rasaḥ krāmati krāmaṇaṃ vidadhāti punas tīkṣṇena kṛtvā grāsaḥ kṣaṇādalpakālato jīryate jāraṇam āpnoti punarhemnaḥ suvarṇasya yonirutpattisthānaṃ tīkṣṇamasti punaḥ rāgān rañjanabhāvān tīkṣṇena kṛtvā raso gṛhṇāti svasmin rāgān dadhātītyarthaḥ // 8.5:2 //
 
-<tīkṣṇaloha:: cāraṇa, jāraṇa>  
+### 8.6
+
+\<tīkṣṇaloha:: cāraṇa, jāraṇa>  
 tadapi ca daradena hataṃ kṛtvā mākṣikeṇa ravisahitam /  
-vāsitamapi vāsanayā ghanavaccāryaṃ ca jāryaṃ ca // GRht_8.6 //
+vāsitamapi vāsanayā ghanavaccāryaṃ ca jāryaṃ ca // 8.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tīkṣṇasya hiṅgulayogena guṇādhikyamāha tadapītyādi // GRhtCM_8.6:1 //
-api niścayena tat tīkṣṇaṃ daradena hiṅgulena hataṃ māritaṃ vā mākṣikena svarṇamākṣikena ravisahitaṃ tāmrasaṃyutaṃ tīkṣṇaṃ hataṃ māritaṃ punarvāsanayā vāsanauṣadhena vāsitaṃ paribhāvitaṃ ghanavad abhravat cāryaṃ jāryaṃ ca satvābhravat nānyathā // GRhtCM_8.6:2 //
+tīkṣṇasya hiṅgulayogena guṇādhikyamāha tadapītyādi // 8.6:1 //
 
-START GRht 8.7
+api niścayena tat tīkṣṇaṃ daradena hiṅgulena hataṃ māritaṃ vā mākṣikena svarṇamākṣikena ravisahitaṃ tāmrasaṃyutaṃ tīkṣṇaṃ hataṃ māritaṃ punarvāsanayā vāsanauṣadhena vāsitaṃ paribhāvitaṃ ghanavad abhravat cāryaṃ jāryaṃ ca satvābhravat nānyathā // 8.6:2 //
 
-<rañjana:: suitable substances>  
+### 8.7
+
+\<rañjana:: suitable substances>  
 kāntaṃ vā tīkṣṇaṃ vā kāñcīṃ vā vajrasasyakādīnām /  
-ekatamaṃ sarvaṃ vā rasaraṃjane saṃkaro'bhīṣṭaḥ // GRht_8.7 //
+ekatamaṃ sarvaṃ vā rasaraṃjane saṃkaro'bhīṣṭaḥ // 8.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tīkṣṇavadetānāha kāntam ityādi // GRhtCM_8.7:1 //
-rasarañjane rasendre rāgakarmaṇi kāntaṃ cumbakapāṣāṇotthaṃ lohaṃ śreṣṭhaṃ veti samuccaye tīkṣṇaṃ lohabhedo vā kāñcīṃ svarṇamākṣikaṃ vā vajrasasyakādīnāṃ vajrasasyakāvādiryeṣāṃ te teṣāṃ hīrakacapalādīnāṃ ekatamaṃ tanmadhyādekatamaṃ sarvaṃ vā atrābhīṣṭaśabdasya pratyekaṃ saṃbandhaḥ hīrakādīni ratnāni sasyakādyā upadhātavaḥ // GRhtCM_8.7:2 //
-vā rasarañjane ayameva saṃkaraḥ sarveṣāṃ kāntādīnāṃ melāpaḥ sarvatrābhīṣṭaḥ // GRhtCM_8.7:3 //
+tīkṣṇavadetānāha kāntam ityādi // 8.7:1 //
 
-START GRht 8.8-9
+rasarañjane rasendre rāgakarmaṇi kāntaṃ cumbakapāṣāṇotthaṃ lohaṃ śreṣṭhaṃ veti samuccaye tīkṣṇaṃ lohabhedo vā kāñcīṃ svarṇamākṣikaṃ vā vajrasasyakādīnāṃ vajrasasyakāvādiryeṣāṃ te teṣāṃ hīrakacapalādīnāṃ ekatamaṃ tanmadhyādekatamaṃ sarvaṃ vā atrābhīṣṭaśabdasya pratyekaṃ saṃbandhaḥ hīrakādīni ratnāni sasyakādyā upadhātavaḥ // 8.7:2 //
+
+vā rasarañjane ayameva saṃkaraḥ sarveṣāṃ kāntādīnāṃ melāpaḥ sarvatrābhīṣṭaḥ // 8.7:3 //
+
+### 8.8-9
 
 <(chem. Potenzen versch. Stoffe)>  
 kuṭile balamabhyadhikaṃ rāgastīkṣṇe tu pannage snehaḥ /  
-rāgasnehabalāni tu kamale śaṃsanti dhātuvidaḥ // GRht_8.8 //
+rāgasnehabalāni tu kamale śaṃsanti dhātuvidaḥ // 8.8 //
 
-<mercury:: rañjana>  
+\<mercury:: rañjana>  
 sarvair ebhir lohair mākṣikanihataistathā drutairgarbhe /  
-viḍayogena tu jīrṇo rasarājo rāgamupayāti // GRht_8.9 //
+viḍayogena tu jīrṇo rasarājo rāgamupayāti // 8.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sve sve vikāre vakṣyamāṇamāha balamityādi // GRhtCM_8.8-9:1 //
-dhātuvido rasavaidyā iti śaṃsanti // GRhtCM_8.8-9:2 //
-iti kiṃ kuṭile balaṃ abhyadhikaṃ sarvādhikaṃ punastīkṣṇe'bhyadhiko rāgaḥ rañjanaṃ tu punaḥ pannage nāge'bhyadhikaṃ snehaḥ snigdhatvaṃ tu punaḥ rāgasnehabalāni trīṇyevoktāni kamale tāmre kuṭilatīkṣṇapannagānāṃ jāraṇādrase yathā balarāgasnehā bhavanti tathaikatāmrajāraṇāt trayo bhavantītyarthaḥ // GRhtCM_8.8-9:3 //
-rasabandhanopāyamāha sarvairityādi // GRhtCM_8.8-9:4 //
-biḍayogena pūrvoktena jīrṇo jāraṇamāpanno rasarājo bandhamupayāti bandhanamādatte // GRhtCM_8.8-9:5 //
-kaiḥ saha jīrṇaḥ ebhiḥ pūrvoktaiḥ sarvair lohairdhātubhiḥ // GRhtCM_8.8-9:6 //
-kiṃviśiṣṭaiḥ mākṣikanihataiḥ svarṇamākṣikamāritaiḥ // GRhtCM_8.8-9:7 //
-punaḥ kiṃviśiṣṭaiḥ garbhe rasodare drutairvidrutairiti // GRhtCM_8.8-9:8 //
+sve sve vikāre vakṣyamāṇamāha balamityādi // 8.8-9:1 //
 
-START GRht 8.10-11
+dhātuvido rasavaidyā iti śaṃsanti // 8.8-9:2 //
 
-<mercury:: rañjana (with a kṛṣṭi)>  
+iti kiṃ kuṭile balaṃ abhyadhikaṃ sarvādhikaṃ punastīkṣṇe'bhyadhiko rāgaḥ rañjanaṃ tu punaḥ pannage nāge'bhyadhikaṃ snehaḥ snigdhatvaṃ tu punaḥ rāgasnehabalāni trīṇyevoktāni kamale tāmre kuṭilatīkṣṇapannagānāṃ jāraṇādrase yathā balarāgasnehā bhavanti tathaikatāmrajāraṇāt trayo bhavantītyarthaḥ // 8.8-9:3 //
+
+rasabandhanopāyamāha sarvairityādi // 8.8-9:4 //
+
+biḍayogena pūrvoktena jīrṇo jāraṇamāpanno rasarājo bandhamupayāti bandhanamādatte // 8.8-9:5 //
+
+kaiḥ saha jīrṇaḥ ebhiḥ pūrvoktaiḥ sarvair lohairdhātubhiḥ // 8.8-9:6 //
+
+kiṃviśiṣṭaiḥ mākṣikanihataiḥ svarṇamākṣikamāritaiḥ // 8.8-9:7 //
+
+punaḥ kiṃviśiṣṭaiḥ garbhe rasodare drutairvidrutairiti // 8.8-9:8 //
+
+### 8.10-11
+
+\<mercury:: rañjana (with a kṛṣṭi)>  
 tālakadaradaśilābhiḥ snehakṣārāmlalavaṇasahitābhiḥ /  
-samakadviguṇatriguṇān puṭo vahedvaṃgaśastrādīn // GRht_8.10 //
+samakadviguṇatriguṇān puṭo vahedvaṃgaśastrādīn // 8.10 //
 
 raktasnehaniṣekaiḥ śeṣaṃ kuryādrasasya kṛṣṭiriyam /  
-cāraṇajāraṇamātrātkurute rasamindragopanibham // GRht_8.11 //
+cāraṇajāraṇamātrātkurute rasamindragopanibham // 8.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vakṣyamāṇadhātūnāṃ māraṇavidhānamāha tālaketyādi // GRhtCM_8.10-11:1 //
-vaṅgaśastrādīn vaṅgaṃ trapuṣaṃ śastraṃ tīkṣṇaṃ te ādiryeṣāṃ te tān // GRhtCM_8.10-11:2 //
-kābhiḥ saha puṭo vahet tālakadaradaśilābhiḥ tālakaṃ haritālaṃ daradaṃ hiṅgulaṃ śilā manaḥśilā tābhiḥ // GRhtCM_8.10-11:3 //
-kiṃviśiṣṭābhiḥ snehakṣārāmlalavaṇasahitābhiḥ snehaḥ tailaṃ kaṅguṇitumbinyādīnāṃ kṣāraḥ svarjikādiḥ amlaṃ jambīrādi lavaṇāni saindhavādīni etaiḥ sahitābhiḥ // GRhtCM_8.10-11:4 //
-ekadhātuto dvādaśāṃśād ārabhya yāvatsamakadviguṇatriguṇabhāgāḥ samāpyante tāvatpuṭo vahediti vyaktiḥ // GRhtCM_8.10-11:5 //
-puṭitadhātukṛtyam āha raktetyādi // GRhtCM_8.10-11:6 //
-uktadhāturgarbhitaṃ rasaṃ raktasnehaniṣekaiḥ rakto raktavargaḥ snehaḥ kaṅguṇyādīnāṃ anayorniṣekāḥ siñcanāni taiḥ śeṣaṃ dhātuvarjitaṃ kuryāt iyaṃ rasasya kṛṣṭiḥ rasasya guṇākarṣaṇaṃ punariyaṃ kṛṣṭiḥ rasendraṃ indragopanibhaṃ kurute atiriktavarṇaṃ kurute // GRhtCM_8.10-11:7 //
-kutaḥ cāraṇajāraṇamātrāt punaḥ puṭitadhātūnāṃ cāraṇaṃ ca jāraṇaṃ jīrṇaṃkaraṇaṃ ca tanmātrāt vā cāraṇasya dravyasya jāraṇaṃ tanmātrāt ubhayoḥ pakṣayoreka evārthaḥ paramuktiviśeṣaḥ // GRhtCM_8.10-11:8 //
+vakṣyamāṇadhātūnāṃ māraṇavidhānamāha tālaketyādi // 8.10-11:1 //
 
-START GRht 8.12
+vaṅgaśastrādīn vaṅgaṃ trapuṣaṃ śastraṃ tīkṣṇaṃ te ādiryeṣāṃ te tān // 8.10-11:2 //
 
-<mercury:: rañjana>  
+kābhiḥ saha puṭo vahet tālakadaradaśilābhiḥ tālakaṃ haritālaṃ daradaṃ hiṅgulaṃ śilā manaḥśilā tābhiḥ // 8.10-11:3 //
+
+kiṃviśiṣṭābhiḥ snehakṣārāmlalavaṇasahitābhiḥ snehaḥ tailaṃ kaṅguṇitumbinyādīnāṃ kṣāraḥ svarjikādiḥ amlaṃ jambīrādi lavaṇāni saindhavādīni etaiḥ sahitābhiḥ // 8.10-11:4 //
+
+ekadhātuto dvādaśāṃśād ārabhya yāvatsamakadviguṇatriguṇabhāgāḥ samāpyante tāvatpuṭo vahediti vyaktiḥ // 8.10-11:5 //
+
+puṭitadhātukṛtyam āha raktetyādi // 8.10-11:6 //
+
+uktadhāturgarbhitaṃ rasaṃ raktasnehaniṣekaiḥ rakto raktavargaḥ snehaḥ kaṅguṇyādīnāṃ anayorniṣekāḥ siñcanāni taiḥ śeṣaṃ dhātuvarjitaṃ kuryāt iyaṃ rasasya kṛṣṭiḥ rasasya guṇākarṣaṇaṃ punariyaṃ kṛṣṭiḥ rasendraṃ indragopanibhaṃ kurute atiriktavarṇaṃ kurute // 8.10-11:7 //
+
+kutaḥ cāraṇajāraṇamātrāt punaḥ puṭitadhātūnāṃ cāraṇaṃ ca jāraṇaṃ jīrṇaṃkaraṇaṃ ca tanmātrāt vā cāraṇasya dravyasya jāraṇaṃ tanmātrāt ubhayoḥ pakṣayoreka evārthaḥ paramuktiviśeṣaḥ // 8.10-11:8 //
+
+### 8.12
+
+\<mercury:: rañjana>  
 athavā kevalam amalaṃ kamalaṃ daradena vāpitaṃ kurute /  
-triguṇaṃ hi cīrṇajīrṇaṃ lākṣārasasannibhaṃ sūtam // GRht_8.12 //
+triguṇaṃ hi cīrṇajīrṇaṃ lākṣārasasannibhaṃ sūtam // 8.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mukhyatvena tāmrapraṃśasanam āha athavetyādi // GRhtCM_8.12:1 //
-athaveti vidhānāntare kevalaṃ śuddhaṃ vānyasaṃyogena varjitaṃ amalaṃ jātapūrvaśodhanaṃ triguṇaṃ cīrṇajīrṇaṃ kuryādityarthaḥ pūrvaṃ cīrṇaṃ cāraṇamāptaṃ paścājjīrṇaṃ jāraṇamāpannaṃ evaṃbhūtaṃ tāmraṃ sūtaṃ lākṣārasasannibhaṃ alaktakaprabhaṃ kurute // GRhtCM_8.12:2 //
+mukhyatvena tāmrapraṃśasanam āha athavetyādi // 8.12:1 //
 
-START GRht 8.13
+athaveti vidhānāntare kevalaṃ śuddhaṃ vānyasaṃyogena varjitaṃ amalaṃ jātapūrvaśodhanaṃ triguṇaṃ cīrṇajīrṇaṃ kuryādityarthaḥ pūrvaṃ cīrṇaṃ cāraṇamāptaṃ paścājjīrṇaṃ jāraṇamāpannaṃ evaṃbhūtaṃ tāmraṃ sūtaṃ lākṣārasasannibhaṃ alaktakaprabhaṃ kurute // 8.12:2 //
 
-<mercury:: rañjana>  
+### 8.13
+
+\<mercury:: rañjana>  
 raktagaṇagalitapaśujalabhāvitatāpyagandhakaśilānām /  
-ekena vāpitamṛtaṃ kamalaṃ rañjayati rasarājam // GRht_8.13 //
+ekena vāpitamṛtaṃ kamalaṃ rañjayati rasarājam // 8.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha raktetyādi // GRhtCM_8.13:1 //
-raktagaṇena dāḍimakiṃśukabandhūkādinā pūrvoktena galitaṃ yat paśujalaṃ gomūtraṃ tena bhāvitā yās tāpyagandhakamanaḥśilās tāsāṃ madhyād ekena tāpyena svarṇamākṣikena vā gandhakena vā śilayā vāpitamṛtaṃ sat kamalaṃ tāmraṃ rasaṃ rañjayati rāgaṃ dadātītyarthaḥ // GRhtCM_8.13:2 //
+vidhyantaramāha raktetyādi // 8.13:1 //
 
-START GRht 8.14
+raktagaṇena dāḍimakiṃśukabandhūkādinā pūrvoktena galitaṃ yat paśujalaṃ gomūtraṃ tena bhāvitā yās tāpyagandhakamanaḥśilās tāsāṃ madhyād ekena tāpyena svarṇamākṣikena vā gandhakena vā śilayā vāpitamṛtaṃ sat kamalaṃ tāmraṃ rasaṃ rañjayati rāgaṃ dadātītyarthaḥ // 8.13:2 //
 
-<duration of colouring acc. to substance>  
+### 8.14
+
+\<duration of colouring acc. to substance>  
 bāhyo gandhakarāgo vilulitarāge manaḥśilātāle /  
-mākṣikasatvarasakau dvāveva hi rañjane śastau // GRht_8.14 //
+mākṣikasatvarasakau dvāveva hi rañjane śastau // 8.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rāgādhikārigandhakādīn āha // GRhtCM_8.14:1 //
-tatra gandhakaḥ kīdṛśaṃ rāgaṃ dadāti tatsvarūpamāha bāhya ityādi // GRhtCM_8.14:2 //
-gandhakarāgo bāhyo bahirbhavaḥ punarmanaḥśilātāle manaḥśilā manohvā tālaṃ haritālaṃ tāvubhe vilulitarāge cañcalarāge punar mākṣikasatvarasakau svarṇamākṣikasatvakharparikau dvāveva rañjane rasarāge śastau gandhakamanaḥśilātālebhyaḥ pradhānau atyadhikāvityarthaḥ // GRhtCM_8.14:3 //
+rāgādhikārigandhakādīn āha // 8.14:1 //
 
-START GRht 8.15
+tatra gandhakaḥ kīdṛśaṃ rāgaṃ dadāti tatsvarūpamāha bāhya ityādi // 8.14:2 //
 
-<rasarañjak (15)>  
+gandhakarāgo bāhyo bahirbhavaḥ punarmanaḥśilātāle manaḥśilā manohvā tālaṃ haritālaṃ tāvubhe vilulitarāge cañcalarāge punar mākṣikasatvarasakau svarṇamākṣikasatvakharparikau dvāveva rañjane rasarāge śastau gandhakamanaḥśilātālebhyaḥ pradhānau atyadhikāvityarthaḥ // 8.14:3 //
+
+### 8.15
+
+\<rasarañjak (15)>  
 kramavṛttau ravirasakau saṃśuddhau mūkamūṣikādhmātau /  
-triguṇaṃ cīrṇo jīrṇo hemābho jāyate sūtaḥ // GRht_8.15 //
+triguṇaṃ cīrṇo jīrṇo hemābho jāyate sūtaḥ // 8.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pradhānayostāmrakharparayoḥ kṛtyamāha kramavṛttāvityādi // GRhtCM_8.15:1 //
-kramavṛttau ravirasakau saṃśuddhau viśeṣavidhānena śodhitau vā uttamajātīyau mūkamūṣikādhmātau andhamūṣāyāṃ dhmātau vahniyogīkṛtau kāryau etattriguṇaṃ yathā syāttathā cīrṇo jīrṇaśca sūtaḥ hemanibho jāyate etena cāraṇamāpannaḥ paścāttenaiva jāraṇām āpanno rasaḥ svarṇaprabho bhavedityarthaḥ // GRhtCM_8.15:2 //
+pradhānayostāmrakharparayoḥ kṛtyamāha kramavṛttāvityādi // 8.15:1 //
 
-START GRht 8.16
+kramavṛttau ravirasakau saṃśuddhau viśeṣavidhānena śodhitau vā uttamajātīyau mūkamūṣikādhmātau andhamūṣāyāṃ dhmātau vahniyogīkṛtau kāryau etattriguṇaṃ yathā syāttathā cīrṇo jīrṇaśca sūtaḥ hemanibho jāyate etena cāraṇamāpannaḥ paścāttenaiva jāraṇām āpanno rasaḥ svarṇaprabho bhavedityarthaḥ // 8.15:2 //
 
-<rasarañjak (16)>  
+### 8.16
+
+\<rasarañjak (16)>  
 atha kṛṣṇābhrakacūrṇaṃ puṭitaṃ raktaṃ bhavettathā sakalam /  
-triguṇaṃ cīrṇo jīrṇo hemadrutisannibhaḥ sūtaḥ // GRht_8.16 //
+triguṇaṃ cīrṇo jīrṇo hemadrutisannibhaḥ sūtaḥ // 8.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrakayogamāha athetyādi // GRhtCM_8.16:1 //
-atha rasakayogānantaraṃ kṛṣṇavarṇābhrakacūrṇaṃ śyāmavarṇābhrakarajaḥ tathā ravirasakavidhānena kharparakeṇa sahitaṃ puṭitaṃ sat sakalaṃ samastaṃ raktaṃ bhavet tadraktabhūtamabhraṃ triguṇaṃ yathā syāttathā cīrṇaḥ cāraṇamāpannas tato jīrṇo jāraṇamāpannaśca san sūto hemadrutisannibhaḥ svarṇadravasadṛśo bhaved ityarthaḥ // GRhtCM_8.16:2 //
+abhrakayogamāha athetyādi // 8.16:1 //
 
-START GRht 8.17-18
+atha rasakayogānantaraṃ kṛṣṇavarṇābhrakacūrṇaṃ śyāmavarṇābhrakarajaḥ tathā ravirasakavidhānena kharparakeṇa sahitaṃ puṭitaṃ sat sakalaṃ samastaṃ raktaṃ bhavet tadraktabhūtamabhraṃ triguṇaṃ yathā syāttathā cīrṇaḥ cāraṇamāpannas tato jīrṇo jāraṇamāpannaśca san sūto hemadrutisannibhaḥ svarṇadravasadṛśo bhaved ityarthaḥ // 8.16:2 //
 
-<mercury:: rañjana>  
+### 8.17-18
+
+\<mercury:: rañjana>  
 triguṇena mākṣikeṇa tu kanakaṃ ca mṛtaṃ rasakatālayutam /  
-paṭusahitaṃ tatpakvaṃ haṇḍikayā yāvadindragopanibham // GRht_8.17 //
+paṭusahitaṃ tatpakvaṃ haṇḍikayā yāvadindragopanibham // 8.17 //
 
 taccūrṇaṃ sūtavare triguṇaṃ cīrṇaṃ hi jīrṇaṃ tu /  
-drutahemanibhaḥ sūto rañjati lohāni sarvāṇi // GRht_8.18 //
+drutahemanibhaḥ sūto rañjati lohāni sarvāṇi // 8.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha svarṇamāraṇamāha triguṇenetyādi // GRhtCM_8.17-18:1 //
-tu punaḥ triguṇena mākṣikeṇa svarṇatriguṇitena tāpyena yatkanakaṃ mṛtaṃ tatkanakaṃ indragopako varṣākālīno raktavarṇo jīvaviśeṣaḥ tadvannibhā dīptiryasya tadindragopanibhaṃ bhavatīti śeṣaḥ // GRhtCM_8.17-18:2 //
-kiṃviśiṣṭaṃ kanakaṃ mṛtaṃ rasakatālayutaṃ rasakaṃ kharparaṃ tālaṃ haritālaṃ tābhyāṃ yutaṃ miśritaṃ sat yanmṛtaṃ pañcatvamāptamityarthaḥ // GRhtCM_8.17-18:3 //
-punaḥ paṭusahitaṃ lavaṇamiśritaṃ punar haṇḍikayā bhājanena pakvaṃ vahnipuṭitaṃ tadapi pūrvavat // GRhtCM_8.17-18:4 //
-mṛtakanakacūrṇaṃ sūtavare pārade triguṇaṃ cīrṇaṃ jīrṇaṃ cāritaṃ jāritaṃ ca sat sūto drutahemanibho bhavet galitasvarṇaprabha ityarthaḥ // GRhtCM_8.17-18:5 //
-evaṃ rañjito rasaḥ sarvalohāni dhātūni kṛtrimākṛtrimāni navavidhāni rañjati svarṇarūpāṇi karotītyarthaḥ // GRhtCM_8.17-18:6 //
+atha svarṇamāraṇamāha triguṇenetyādi // 8.17-18:1 //
 
-START GRht 8.19
+tu punaḥ triguṇena mākṣikeṇa svarṇatriguṇitena tāpyena yatkanakaṃ mṛtaṃ tatkanakaṃ indragopako varṣākālīno raktavarṇo jīvaviśeṣaḥ tadvannibhā dīptiryasya tadindragopanibhaṃ bhavatīti śeṣaḥ // 8.17-18:2 //
 
-<bījjāraṇ kā mahattv>  
+kiṃviśiṣṭaṃ kanakaṃ mṛtaṃ rasakatālayutaṃ rasakaṃ kharparaṃ tālaṃ haritālaṃ tābhyāṃ yutaṃ miśritaṃ sat yanmṛtaṃ pañcatvamāptamityarthaḥ // 8.17-18:3 //
+
+punaḥ paṭusahitaṃ lavaṇamiśritaṃ punar haṇḍikayā bhājanena pakvaṃ vahnipuṭitaṃ tadapi pūrvavat // 8.17-18:4 //
+
+mṛtakanakacūrṇaṃ sūtavare pārade triguṇaṃ cīrṇaṃ jīrṇaṃ cāritaṃ jāritaṃ ca sat sūto drutahemanibho bhavet galitasvarṇaprabha ityarthaḥ // 8.17-18:5 //
+
+evaṃ rañjito rasaḥ sarvalohāni dhātūni kṛtrimākṛtrimāni navavidhāni rañjati svarṇarūpāṇi karotītyarthaḥ // 8.17-18:6 //
+
+### 8.19
+
+\<bījjāraṇ kā mahattv>  
 patrādaṣṭaguṇaṃ satvaṃ satvādaṣṭaguṇā drutiḥ /  
-druteraṣṭaguṇaṃ bījaṃ tasmādbījaṃ tu jārayet // GRht_8.19 //
+druteraṣṭaguṇaṃ bījaṃ tasmādbījaṃ tu jārayet // 8.19 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sarveṣāṃ dhāturasānāmuttarottaraṃ viśeṣatvam āha patrādityādi // GRhtCM_8.19:1 //
-patrādaṣṭaguṇaṃ satvaṃ abhrapatre jīrṇe sati rase yo guṇastasmādaṣṭaguṇo guṇastatsatve ityarthaḥ punaḥ sattvāt drutistaddravarūpā aṣṭaguṇā punardruter bījaṃ dhātūparasasaṃyogajanitaṃ pūrvopavarṇitaṃ tadaṣṭaguṇaṃ tataḥ sarvotkṛṣṭatvādbījaṃ jārayennatvanyat // GRhtCM_8.19:2 //
+sarveṣāṃ dhāturasānāmuttarottaraṃ viśeṣatvam āha patrādityādi // 8.19:1 //
 
-START GRht 9.1
+patrādaṣṭaguṇaṃ satvaṃ abhrapatre jīrṇe sati rase yo guṇastasmādaṣṭaguṇo guṇastatsatve ityarthaḥ punaḥ sattvāt drutistaddravarūpā aṣṭaguṇā punardruter bījaṃ dhātūparasasaṃyogajanitaṃ pūrvopavarṇitaṃ tadaṣṭaguṇaṃ tataḥ sarvotkṛṣṭatvādbījaṃ jārayennatvanyat // 8.19:2 //
 
-<bīja (Definition)>
+### 9.1
+
+\<bīja (Definition)>
 
 iti rakto'pi rasendro bījena vinā na karmakṛdbhavati /  
-dvividhaṃ tatpītasitaṃ niyujyate siddhamevaitat // GRht_9.1 //
+dvividhaṃ tatpītasitaṃ niyujyate siddhamevaitat // 9.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 himāṃśuriva dīptyāsau caṇḍāṃśuriva tejasā /  
-niśāhnoriva kartā ca durjanaiḥ sahanālayaḥ // GRhtCM_9.1:1 //
+niśāhnoriva kartā ca durjanaiḥ sahanālayaḥ // 9.1:1 //
 
 nirvāpaṇaviśeṣeṇa tadvadvarṇaṃ bhavedyadā /  
-mṛdulaṃ citrasaṃskāraṃ tadbījamiti kathyate // GRhtCM_9.1:2 //
+mṛdulaṃ citrasaṃskāraṃ tadbījamiti kathyate // 9.1:2 //
 
-iti paribhāṣā // GRhtCM_9.1:3 //
-bījapraśaṃsanamāha itītyādi // GRhtCM_9.1:4 //
-ityuktavidhānena rakto'pi rasendro bījena vinā karmakṛnna bhavati bījenaiva karmakārī syādityarthaḥ // GRhtCM_9.1:5 //
-tadbījaṃ dvividhaṃ dviprakāraṃ pītasitaṃ ekaṃ pītaṃ aparaṃ sitaṃ śvetaṃ svarṇarūpyakriyāyogyam ityarthaḥ // GRhtCM_9.1:6 //
-tadbījaṃ siddhaṃ sarvalakṣaṇopetaṃ rase pārade niyojyaṃ nāsiddhamiti // GRhtCM_9.1:7 //
+iti paribhāṣā // 9.1:3 //
 
-START GRht 9.2
+bījapraśaṃsanamāha itītyādi // 9.1:4 //
 
-<bīja:: śodhana necessary>  
+ityuktavidhānena rakto'pi rasendro bījena vinā karmakṛnna bhavati bījenaiva karmakārī syādityarthaḥ // 9.1:5 //
+
+tadbījaṃ dvividhaṃ dviprakāraṃ pītasitaṃ ekaṃ pītaṃ aparaṃ sitaṃ śvetaṃ svarṇarūpyakriyāyogyam ityarthaḥ // 9.1:6 //
+
+tadbījaṃ siddhaṃ sarvalakṣaṇopetaṃ rase pārade niyojyaṃ nāsiddhamiti // 9.1:7 //
+
+### 9.2
+
+\<bīja:: śodhana necessary>  
 tasya viśuddhirbahudhā gaganarasoparasalohacūrṇaiś ca /  
-dvividhaṃ bījaṃ tairapi nāśuddhaiḥ śudhyate vai tat // GRht_9.2 //
+dvividhaṃ bījaṃ tairapi nāśuddhaiḥ śudhyate vai tat // 9.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tasyetyādi // GRhtCM_9.2:1 //
+tasyetyādi // 9.2:1 //
 
-tasya bījasya viśuddhiḥ śodhanaṃ bahudhā bahuprakāraiḥ kṛtvā rasoparasadhātūnāṃ bahuvidhatvāt // GRhtCM_9.2:2 //
-kaiḥ kṛtvā gaganarasalohacūrṇaiḥ gaganamabhraṃ rasā vaikrāntādayo'ṣṭau vakṣyamāṇāḥ uparasā gandhakādayaḥ lohā dhātavaḥ teṣāṃ cūrṇāni taiḥ // GRhtCM_9.2:3 //
-ca punaḥ tair gaganarasoparasalohacūrṇair aśuddhaiḥ śuddhivarjitaistadbījaṃ na śudhyate śuddhihīnaṃ syāt kāraṇānurūpaṃ kāryamitinyāyāt // GRhtCM_9.2:4 //
+tasya bījasya viśuddhiḥ śodhanaṃ bahudhā bahuprakāraiḥ kṛtvā rasoparasadhātūnāṃ bahuvidhatvāt // 9.2:2 //
 
-START GRht 9.3
+kaiḥ kṛtvā gaganarasalohacūrṇaiḥ gaganamabhraṃ rasā vaikrāntādayo'ṣṭau vakṣyamāṇāḥ uparasā gandhakādayaḥ lohā dhātavaḥ teṣāṃ cūrṇāni taiḥ // 9.2:3 //
+
+ca punaḥ tair gaganarasoparasalohacūrṇair aśuddhaiḥ śuddhivarjitaistadbījaṃ na śudhyate śuddhihīnaṃ syāt kāraṇānurūpaṃ kāryamitinyāyāt // 9.2:4 //
+
+### 9.3
 
 yaḥ punaretaiḥ kurute karmāśuddhairbhavedrasastasya /  
-avyāpakaḥ pataṃgī na rase rasāyane yogyaḥ // GRht_9.3 //
+avyāpakaḥ pataṃgī na rase rasāyane yogyaḥ // 9.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-aśuddhabījaprabhāvamāha ya ityādi // GRhtCM_9.3:1 //
-punarviśeṣeṇa yaḥ saṃskārakṛdetairgaganādyair aśuddhaiḥ kṛtvā rasasya karma kurute tasya puruṣasya rasaḥ pārado 'vyāpako 'saraṇaśīlo bhavet pataṅgī ūrdhvagāmī ca bhavet yantrasyādhobhāge na tiṣṭhatītyarthaḥ // GRhtCM_9.3:2 //
+aśuddhabījaprabhāvamāha ya ityādi // 9.3:1 //
 
-START GRht 9.4
+punarviśeṣeṇa yaḥ saṃskārakṛdetairgaganādyair aśuddhaiḥ kṛtvā rasasya karma kurute tasya puruṣasya rasaḥ pārado 'vyāpako 'saraṇaśīlo bhavet pataṅgī ūrdhvagāmī ca bhavet yantrasyādhobhāge na tiṣṭhatītyarthaḥ // 9.3:2 //
 
-<mahārasa>  
+### 9.4
+
+\<mahārasa>  
 vaikrāntakāntasasyakamākṣikavimalādridaradarasakāśca /  
-aṣṭau rasāstathaiṣāṃ sattvāni rasāyanāni syuḥ // GRht_9.4 //
+aṣṭau rasāstathaiṣāṃ sattvāni rasāyanāni syuḥ // 9.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ete vakṣyamāṇā aṣṭau rasāḥ rasasaṃjñakāḥ syuḥ // GRhtCM_9.4:1 //
-ete ke vaikrāntakāntasasyakamākṣikavimalādridaradarasakāś ceti vaikrāntaṃ vajrabhūmijaṃ rajaḥ kāntaṃ cumbakotthaṃ sasyakaṃ capalaṃ mākṣikaṃ tāpyaṃ vimalā raupyamākṣikaṃ adri śilājatu daradaṃ hiṅgulaṃ rasakaḥ kharparikaḥ ete rasasaṃjñikā jñeyāḥ // GRhtCM_9.4:2 //
-tathā eṣāṃ satvāni sārāṇi rasāyanāni jarāvyādhināśanāni syuriti // GRhtCM_9.4:3 //
+ete vakṣyamāṇā aṣṭau rasāḥ rasasaṃjñakāḥ syuḥ // 9.4:1 //
 
-START GRht 9.5-6
+ete ke vaikrāntakāntasasyakamākṣikavimalādridaradarasakāś ceti vaikrāntaṃ vajrabhūmijaṃ rajaḥ kāntaṃ cumbakotthaṃ sasyakaṃ capalaṃ mākṣikaṃ tāpyaṃ vimalā raupyamākṣikaṃ adri śilājatu daradaṃ hiṅgulaṃ rasakaḥ kharparikaḥ ete rasasaṃjñikā jñeyāḥ // 9.4:2 //
 
-<uparasa>
+tathā eṣāṃ satvāni sārāṇi rasāyanāni jarāvyādhināśanāni syuriti // 9.4:3 //
 
-gandhakagairikaśilālakṣitikhecaramañjanaṃ ca kaṃkuṣṭham /
+### 9.5-6
 
-uparasasaṃjñakānāha gandhaketyādi // GRhtCM_9.4:1 //
-idaṃ vakṣyamāṇaṃ uparasasaṃjñakaṃ syāt // GRhtCM_9.4:2 //
-kimidaṃ gandhakagairikaśilālakṣitikhecaram iti gandhakaṃ pratītaṃ gairikaṃ dhātugairikaṃ śilā manohvā ālaṃ haritālaṃ kṣitiḥ sphaṭikā khecaraṃ kāsīsaṃ etat sarvamiti ca punaḥ añjanaṃ nīlāñjanaṃ punaḥ kaṅkuṣṭhaṃ viraṅgaṃ ityaṣṭau uparasasaṃjñakā ityarthaḥ // GRhtCM_9.4:3 //
+\<uparasa> gandhakagairikaśilālakṣitikhecaramañjanaṃ ca kaṃkuṣṭham /
 
-START GRht 9.5-6
+uparasasaṃjñakānāha gandhaketyādi // 9.4:1 //
 
-<sāraloha>
+idaṃ vakṣyamāṇaṃ uparasasaṃjñakaṃ syāt // 9.4:2 //
 
-uparasasaṃjñakamidaṃ syāt śikhiśaśinau sāralohākhyau // GRht_9.5 //
+kimidaṃ gandhakagairikaśilālakṣitikhecaram iti gandhakaṃ pratītaṃ gairikaṃ dhātugairikaṃ śilā manohvā ālaṃ haritālaṃ kṣitiḥ sphaṭikā khecaraṃ kāsīsaṃ etat sarvamiti ca punaḥ añjanaṃ nīlāñjanaṃ punaḥ kaṅkuṣṭhaṃ viraṅgaṃ ityaṣṭau uparasasaṃjñakā ityarthaḥ // 9.4:3 //
 
-<pūtiloha>  
+### 9.5-6
+
+\<sāraloha> uparasasaṃjñakamidaṃ syāt śikhiśaśinau sāralohākhyau // 9.5 //
+
+\<pūtiloha>  
 tāmrāratīkṣṇakāntābhrasattvalohāni vaṅganāgau ca /  
-kathitāstu pūtisaṃjñāsteṣāṃ saṃśodhanaṃ kāryam // GRht_9.6 //
+kathitāstu pūtisaṃjñāsteṣāṃ saṃśodhanaṃ kāryam // 9.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-śikhiśaśinau svarṇatārakau sāralohākhyau sāralohasaṃjñakāvityarthaḥ // GRhtCM_9.5-6:1 //
-pūtilohasaṃjñānāha tāmretyādi // GRhtCM_9.5-6:2 //
-tāmrāratīkṣṇakāntābhrasatvalohānīti tāmraṃ nepālakaṃ āraṃ rājarītiḥ tīkṣṇaṃ sāraṃ kāntaṃ cumbakodbhavaṃ abhrasatvaṃ gaganasāraṃ lohaṃ muṇḍaṃ etānīti punarvaṅganāgau ete pūtisaṃjñakāḥ kathitāḥ // GRhtCM_9.5-6:3 //
-teṣāṃ pūtilohasaṃjñakānāṃ śodhanaṃ samyaṅmalāpanayanaṃ kāryamiti // GRhtCM_9.5-6:4 //
+śikhiśaśinau svarṇatārakau sāralohākhyau sāralohasaṃjñakāvityarthaḥ // 9.5-6:1 //
 
-START GRht 9.7
+pūtilohasaṃjñānāha tāmretyādi // 9.5-6:2 //
 
-<ṣaḍlavaṇa>
+tāmrāratīkṣṇakāntābhrasatvalohānīti tāmraṃ nepālakaṃ āraṃ rājarītiḥ tīkṣṇaṃ sāraṃ kāntaṃ cumbakodbhavaṃ abhrasatvaṃ gaganasāraṃ lohaṃ muṇḍaṃ etānīti punarvaṅganāgau ete pūtisaṃjñakāḥ kathitāḥ // 9.5-6:3 //
 
-sauvarcalasaindhavakacūlikasāmudraromakabiḍāni /
+teṣāṃ pūtilohasaṃjñakānāṃ śodhanaṃ samyaṅmalāpanayanaṃ kāryamiti // 9.5-6:4 //
 
-lavaṇakṣārasaṃjñe āha sauvarcaletyādi // GRhtCM_9.6:1 //
-etāni vakṣyamāṇāni lavaṇasaṃjñānyāhuḥ ācāryāḥ iti śeṣaḥ // GRhtCM_9.6:2 //
-kāni sauvarcalasaindhavakacūlikasāmudraromakabiḍānīti sauvarcalaṃ rucakaṃ saindhavaṃ maṇikamanthāhvayaṃ cūlikaṃ kācalavaṇaṃ sāmudraṃ kṣārābdhijaṃ romakaṃ pratītaṃ biḍaṃ lavaṇaviśeṣaḥ etānīti // GRhtCM_9.6:3 //
+### 9.7
 
-START GRht 9.7
+<ṣaḍlavaṇa> sauvarcalasaindhavakacūlikasāmudraromakabiḍāni /
 
-<trikṣāra>
+lavaṇakṣārasaṃjñe āha sauvarcaletyādi // 9.6:1 //
 
-ṣaṭ lavaṇānyetāni tu svarjīṭaṅkaṇayavakṣārāḥ // GRht_9.7 //
+etāni vakṣyamāṇāni lavaṇasaṃjñānyāhuḥ ācāryāḥ iti śeṣaḥ // 9.6:2 //
 
-*Comm. Mugdhāvabodhinī:
+kāni sauvarcalasaindhavakacūlikasāmudraromakabiḍānīti sauvarcalaṃ rucakaṃ saindhavaṃ maṇikamanthāhvayaṃ cūlikaṃ kācalavaṇaṃ sāmudraṃ kṣārābdhijaṃ romakaṃ pratītaṃ biḍaṃ lavaṇaviśeṣaḥ etānīti // 9.6:3 //
 
-punaḥ svarjī sarjikā ṭaṅkaṇaṃ saubhāgyaṃ yavakṣāraḥ pratītaḥ ete kṣārāḥ kṣārasaṃjñikāḥ rasakarmaṇi ityadhyāhāraḥ // GRhtCM_9.7:1 //
+### 9.7
 
-START GRht 9.8-9
+\<trikṣāra> ṣaṭ lavaṇānyetāni tu svarjīṭaṅkaṇayavakṣārāḥ // 9.7 //
 
-<uparasa:: śodhana, sattvapātana>  
+\*Comm. Mugdhāvabodhinī:
+
+punaḥ svarjī sarjikā ṭaṅkaṇaṃ saubhāgyaṃ yavakṣāraḥ pratītaḥ ete kṣārāḥ kṣārasaṃjñikāḥ rasakarmaṇi ityadhyāhāraḥ // 9.7:1 //
+
+### 9.8-9
+
+\<uparasa:: śodhana, sattvapātana>  
 sūryāvartaḥ kadalī vandhyā kośātakī ca suradālī /  
-śigruśca vajrakando nīrakaṇā kākamācī ca // GRht_9.8 //
+śigruśca vajrakando nīrakaṇā kākamācī ca // 9.8 //
 
 āsāmekarasena tu lavaṇakṣārāmlabhāvitā bahuśaḥ /  
-śudhyanti rasoparasā dhmātāḥ sattvāni muñcanti // GRht_9.9 //
+śudhyanti rasoparasā dhmātāḥ sattvāni muñcanti // 9.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sadrāvakaṃ śodhakagaṇamāha sūryāvarta ityādi // GRhtCM_9.8-9:1 //
-sūryaṃ prati āvartako bhramaṇaṃ yasyetyevaṃvidhaḥ kadalī rambhā vandhyā phalarahitā karkoṭī kośātakī jālinī suradālī devadālī śigruḥ saubhāñjanaṃ vajrakando vadasūraṇakandaḥ nīrakaṇā jalapippalī kākamācī vāyasī iti gaṇaḥ śodhanadrāvaṇayogya iti // GRhtCM_9.8-9:2 //
-śodhanadrāvakāṇāṃ śodhanadrāvaṇavidhānam āha āsāmityādi // GRhtCM_9.8-9:3 //
-āsāṃ pūrvauṣadhīnāṃ madhyāt ekarasena ekasyā rasena rasoparasā vaikrāntādayo'ṣṭau rasāḥ gandhakādayo 'ṣṭāvuparasāḥ bahuśo'nekavāraṃ bhāvitā gharmapuṭitāḥ kāryāḥ punarlavaṇakṣārāmlabhāvitāśca lavaṇāni sauvarcalādīni ṣaṭ kṣārāḥ svarjikādayaḥ amlā jambīrādayaḥ tairbahuvāraṃ bhāvitās tīvragharmapuṭitā rasoparasāḥ śudhyanti doṣavarjitā bhavanti punaste dhmātāḥ santaḥ satvāni svīyasārāṇi muñcanti tyajantīti // GRhtCM_9.8-9:4 //
+sadrāvakaṃ śodhakagaṇamāha sūryāvarta ityādi // 9.8-9:1 //
 
-START GRht 9.10-11
+sūryaṃ prati āvartako bhramaṇaṃ yasyetyevaṃvidhaḥ kadalī rambhā vandhyā phalarahitā karkoṭī kośātakī jālinī suradālī devadālī śigruḥ saubhāñjanaṃ vajrakando vadasūraṇakandaḥ nīrakaṇā jalapippalī kākamācī vāyasī iti gaṇaḥ śodhanadrāvaṇayogya iti // 9.8-9:2 //
 
-<vaikrānta:: śodhana>
+śodhanadrāvakāṇāṃ śodhanadrāvaṇavidhānam āha āsāmityādi // 9.8-9:3 //
 
-svinnaṃ sakṣārāmlairdhmātaṃ vaikrāntakaṃ haṭhād dravati /
+āsāṃ pūrvauṣadhīnāṃ madhyāt ekarasena ekasyā rasena rasoparasā vaikrāntādayo'ṣṭau rasāḥ gandhakādayo 'ṣṭāvuparasāḥ bahuśo'nekavāraṃ bhāvitā gharmapuṭitāḥ kāryāḥ punarlavaṇakṣārāmlabhāvitāśca lavaṇāni sauvarcalādīni ṣaṭ kṣārāḥ svarjikādayaḥ amlā jambīrādayaḥ tairbahuvāraṃ bhāvitās tīvragharmapuṭitā rasoparasāḥ śudhyanti doṣavarjitā bhavanti punaste dhmātāḥ santaḥ satvāni svīyasārāṇi muñcanti tyajantīti // 9.8-9:4 //
 
-rasānāṃ krameṇa śodhanamāha svinnamityādi // GRhtCM_9.9:1 //
-sakṣārāmlairvaikrāntakaṃ svinnaṃ dolābhidhānena sveditaṃ kuryāt tat svinnaṃ vaikrāntaṃ haṭhāt prābalyāt dhmātaṃ sat dravati sāraṃ muñcati drutamātraṃ satvanirgamamātrameva śudhyati pūrvasaṃbandhāt dravati // GRhtCM_9.9:2 //
+### 9.10-11
 
-START GRht 9.10-11
+\<vaikrānta:: śodhana> svinnaṃ sakṣārāmlairdhmātaṃ vaikrāntakaṃ haṭhād dravati /
 
-<kānta (= cumbaka):: śodhana>
+rasānāṃ krameṇa śodhanamāha svinnamityādi // 9.9:1 //
 
-tad drutamātraṃ śudhyati kāntaṃ śaśaraktabhāvanayā // GRht_9.10 //
+sakṣārāmlairvaikrāntakaṃ svinnaṃ dolābhidhānena sveditaṃ kuryāt tat svinnaṃ vaikrāntaṃ haṭhāt prābalyāt dhmātaṃ sat dravati sāraṃ muñcati drutamātraṃ satvanirgamamātrameva śudhyati pūrvasaṃbandhāt dravati // 9.9:2 //
 
-<sasyaka:: śodhana>  
+### 9.10-11
+
+\<kānta (= cumbaka):: śodhana> tad drutamātraṃ śudhyati kāntaṃ śaśaraktabhāvanayā // 9.10 //
+
+\<sasyaka:: śodhana>  
 sasyakamapi raktagaṇaiḥ subhāvitaṃ sneharāgasaṃsiktam /  
-śudhyati vāraiḥ saptabhirataḥ paraṃ yujyate kārye // GRht_9.11 //
+śudhyati vāraiḥ saptabhirataḥ paraṃ yujyate kārye // 9.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha sasyakamityādi // GRhtCM_9.10-11:1 //
-sasyakamapi capalamapi raktagaṇairdāḍimakiṃśukabandhūkādibhiḥ subhāvitaṃ kuryāt // GRhtCM_9.10-11:2 //
-kiṃviśiṣṭaṃ sneharāgasaṃsiktaṃ snehaḥ kaṅguṇitumbunyādīnāṃ rāgo raktavarṇadravaḥ tābhyāṃ vahnau taptaṃ sasyakaṃ saṃsiktaṃ secitamiti ghṛtaiḥ saṃsiktaṃ komalaṃ bhāvanāyogyaṃ syāt // GRhtCM_9.10-11:3 //
-katibhirvāraiḥ subhāvitaṃ kuryāt saptabhiḥ saptasaṃkhyākaiḥ // GRhtCM_9.10-11:4 //
-ataḥ paraṃ kārye bījādike yujyate // GRhtCM_9.10-11:5 //
+taccāha sasyakamityādi // 9.10-11:1 //
 
-START GRht 9.12
+sasyakamapi capalamapi raktagaṇairdāḍimakiṃśukabandhūkādibhiḥ subhāvitaṃ kuryāt // 9.10-11:2 //
 
-<vimala, rasaka, darada, mākṣika:: śodhana>  
+kiṃviśiṣṭaṃ sneharāgasaṃsiktaṃ snehaḥ kaṅguṇitumbunyādīnāṃ rāgo raktavarṇadravaḥ tābhyāṃ vahnau taptaṃ sasyakaṃ saṃsiktaṃ secitamiti ghṛtaiḥ saṃsiktaṃ komalaṃ bhāvanāyogyaṃ syāt // 9.10-11:3 //
+
+katibhirvāraiḥ subhāvitaṃ kuryāt saptabhiḥ saptasaṃkhyākaiḥ // 9.10-11:4 //
+
+ataḥ paraṃ kārye bījādike yujyate // 9.10-11:5 //
+
+### 9.12
+
+\<vimala, rasaka, darada, mākṣika:: śodhana>  
 kṣāraiḥ snehairādau paścādamlena bhāvitaṃ vimalam /  
-śudhyati tathā ca rasakaṃ daradaṃ mākṣikamapyevam // GRht_9.12 //
+śudhyati tathā ca rasakaṃ daradaṃ mākṣikamapyevam // 9.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha kṣārairityādi // GRhtCM_9.12:1 //
-vimalaṃ raupyamākṣikaṃ ādau prathamaṃ kṣāraiḥ svarjikādibhiḥ snehaistailaiḥ kaṅguṇyādīnāṃ bhāvitaṃ kuryāt paścādamlena jambīrādinā bhāvitaṃ kuryāt evaṃvidhaṃ kṛtaṃ sat śudhyati // GRhtCM_9.12:2 //
-tathā tenaiva vidhinā rasakaṃ kharparakaṃ śudhyati daradaṃ hiṅgulaṃ caivaṃ mākṣikamapyeva śudhyati // GRhtCM_9.12:3 //
+taccāha kṣārairityādi // 9.12:1 //
 
-START GRht 9.13
+vimalaṃ raupyamākṣikaṃ ādau prathamaṃ kṣāraiḥ svarjikādibhiḥ snehaistailaiḥ kaṅguṇyādīnāṃ bhāvitaṃ kuryāt paścādamlena jambīrādinā bhāvitaṃ kuryāt evaṃvidhaṃ kṛtaṃ sat śudhyati // 9.12:2 //
 
-<copper:: rañjana, śodhana>  
+tathā tenaiva vidhinā rasakaṃ kharparakaṃ śudhyati daradaṃ hiṅgulaṃ caivaṃ mākṣikamapyeva śudhyati // 9.12:3 //
+
+### 9.13
+
+\<copper:: rañjana, śodhana>  
 tanurapi patraṃ liptaṃ lavaṇakṣārāmlaravisnuhikṣīraiḥ /  
-dhmātaṃ nirguṇḍīrasasaṃsiktaṃ bahuśo bhaveddhi raktaṃ ca // GRht_9.13 //
+dhmātaṃ nirguṇḍīrasasaṃsiktaṃ bahuśo bhaveddhi raktaṃ ca // 9.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-svarṇarūpyayoḥ śodhanamāha tanurityādi // GRhtCM_9.13:1 //
-lavaṇetyādi // GRhtCM_9.13:2 //
-lavaṇāni sauvarcalādīni kṣārāḥ svarjikādayaḥ amlāḥ jambīrādayaḥ ravirarkaḥ snuhī sudhā tayoḥ kṣīrāṇi etaiḥ tanurapi sūkṣmamapi patraṃ dalaṃ sāralohākhyayoḥ iti śeṣaḥ liptaṃ dhmātaṃ sat bahuśo'nekavāraṃ nirguṇḍīrase saṃsiktaṃ śephālīdrave siñcitaṃ kuryāt // GRhtCM_9.13:3 //
-tarhi svarṇaṃ rūpyaṃ ca raktaṃ āraktachaviyutaṃ bhavedityarthaḥ caśabdācchudhyati // GRhtCM_9.13:4 //
+svarṇarūpyayoḥ śodhanamāha tanurityādi // 9.13:1 //
 
-START GRht 9.14
+lavaṇetyādi // 9.13:2 //
 
-<lead, tin, bronze, copper:: śodhana>  
+lavaṇāni sauvarcalādīni kṣārāḥ svarjikādayaḥ amlāḥ jambīrādayaḥ ravirarkaḥ snuhī sudhā tayoḥ kṣīrāṇi etaiḥ tanurapi sūkṣmamapi patraṃ dalaṃ sāralohākhyayoḥ iti śeṣaḥ liptaṃ dhmātaṃ sat bahuśo'nekavāraṃ nirguṇḍīrase saṃsiktaṃ śephālīdrave siñcitaṃ kuryāt // 9.13:3 //
+
+tarhi svarṇaṃ rūpyaṃ ca raktaṃ āraktachaviyutaṃ bhavedityarthaḥ caśabdācchudhyati // 9.13:4 //
+
+### 9.14
+
+\<lead, tin, bronze, copper:: śodhana>  
 śudhyati nāgo vaṃgo ghoṣo raviṇā ca vāramapi munibhiḥ /  
-nirguṇḍīrasasekaistanmūlarajaḥ pravāpaiśca // GRht_9.14 //
+nirguṇḍīrasasekaistanmūlarajaḥ pravāpaiśca // 9.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-lohaśodhanamāha śudhyatītyādi // GRhtCM_9.14:1 //
-nāgaḥ sīsakaḥ nirguṇḍīrasasekaiḥ śephālīrasaṃsecanaiḥ śudhyati nirdoṣo bhavati vaṅgaśca śudhyati // GRhtCM_9.14:2 //
-evaṃ raviṇā tāmreṇa saha ghoṣo'pi kāṃsyamapi śudhyati // GRhtCM_9.14:3 //
-kativāraṃ secanaiḥ munibhiḥ saptasaṃkhyākaiḥ tanmūlarajaḥ nirguṇḍīśiphācūrṇaṃ tatpravāpaiḥ galiteṣu nāgavaṅgaravighoṣeṣu rajo nikṣepaṇaiśca catvāraḥ śudhyantīti // GRhtCM_9.14:4 //
+lohaśodhanamāha śudhyatītyādi // 9.14:1 //
 
-START GRht 9.15
+nāgaḥ sīsakaḥ nirguṇḍīrasasekaiḥ śephālīrasaṃsecanaiḥ śudhyati nirdoṣo bhavati vaṅgaśca śudhyati // 9.14:2 //
 
-<tīkṣṇaloha:: rañjana>  
+evaṃ raviṇā tāmreṇa saha ghoṣo'pi kāṃsyamapi śudhyati // 9.14:3 //
+
+kativāraṃ secanaiḥ munibhiḥ saptasaṃkhyākaiḥ tanmūlarajaḥ nirguṇḍīśiphācūrṇaṃ tatpravāpaiḥ galiteṣu nāgavaṅgaravighoṣeṣu rajo nikṣepaṇaiśca catvāraḥ śudhyantīti // 9.14:4 //
+
+### 9.15
+
+\<tīkṣṇaloha:: rañjana>  
 raktagaṇagalitapaśujalabhāvitapuṭitaṃ hi rajyate tīkṣṇam /  
-<tīkṣṇaloha:: śodhana>  
-śudhyati kadalīśikhirasabhāvitapuṭitaṃ tribhirvāraiḥ // GRht_9.15 //
+\<tīkṣṇaloha:: śodhana>  
+śudhyati kadalīśikhirasabhāvitapuṭitaṃ tribhirvāraiḥ // 9.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha raktagaṇetyādi // GRhtCM_9.15:1 //
-tīkṣṇaṃ sārākhyaṃ raktagaṇagalitapaśujalabhāvitaṃ puṭitaṃ sat raktagaṇena saha galitaṃ militaṃ yat paśujalaṃ gomūtraṃ tena bhāvitaṃ tato vahnipuṭitaṃ sat rajyate rāgamāpnoti // GRhtCM_9.15:2 //
-punastīkṣṇaṃ kadalīśikhirasabhāvitapuṭitaṃ vā rambhācitrakarasabhāvitaṃ gharmapuṭitaṃ tato vahnipuṭitaṃ ca sat tribhirvāraiḥ śudhyatītyarthaḥ // GRhtCM_9.15:3 //
+taccāha raktagaṇetyādi // 9.15:1 //
 
-START GRht 9.16
+tīkṣṇaṃ sārākhyaṃ raktagaṇagalitapaśujalabhāvitaṃ puṭitaṃ sat raktagaṇena saha galitaṃ militaṃ yat paśujalaṃ gomūtraṃ tena bhāvitaṃ tato vahnipuṭitaṃ sat rajyate rāgamāpnoti // 9.15:2 //
 
-<metals:: śodhana>  
+punastīkṣṇaṃ kadalīśikhirasabhāvitapuṭitaṃ vā rambhācitrakarasabhāvitaṃ gharmapuṭitaṃ tato vahnipuṭitaṃ ca sat tribhirvāraiḥ śudhyatītyarthaḥ // 9.15:3 //
+
+### 9.16
+
+\<metals:: śodhana>  
 sarvaṃ śudhyati loho rajyati suragopasannibho vāpāt /  
-mākṣikadaradena bhṛśaṃ śulvaṃ vā gandhakena mṛtam // GRht_9.16 //
+mākṣikadaradena bhṛśaṃ śulvaṃ vā gandhakena mṛtam // 9.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāmānyena sarvalohānāṃ śodhanamāraṇamāha sarva ityādi // GRhtCM_9.16:1 //
-sarvo loho dhātuvargaḥ śudhyati mṛtaśca bhavati punaḥ rajyati ca // GRhtCM_9.16:2 //
-kena bhṛśaṃ atyarthaṃ yathā syāttathā mākṣikadaradena tāpyahiṅgulena kṛtvā yo vāpaḥ galiteṣu loheṣu mākṣikadaradaprakṣepaṇaṃ tasmāt suragopasaṃnibha indragopasadṛśaḥ sarvo loho bhavet // GRhtCM_9.16:3 //
-vā śulbaṃ tāmraṃ mākṣikadaradavāpena suragopasannibhaṃ syāt vā gandhena gandhakavāpena mṛtamapyeva syādityarthaḥ // GRhtCM_9.16:4 //
+sāmānyena sarvalohānāṃ śodhanamāraṇamāha sarva ityādi // 9.16:1 //
 
-START GRht 10.1
+sarvo loho dhātuvargaḥ śudhyati mṛtaśca bhavati punaḥ rajyati ca // 9.16:2 //
+
+kena bhṛśaṃ atyarthaṃ yathā syāttathā mākṣikadaradena tāpyahiṅgulena kṛtvā yo vāpaḥ galiteṣu loheṣu mākṣikadaradaprakṣepaṇaṃ tasmāt suragopasaṃnibha indragopasadṛśaḥ sarvo loho bhavet // 9.16:3 //
+
+vā śulbaṃ tāmraṃ mākṣikadaradavāpena suragopasannibhaṃ syāt vā gandhena gandhakavāpena mṛtamapyeva syādityarthaḥ // 9.16:4 //
+
+### 10.1
 
 atha satvanirgamamabhidhāsyate /
 
-<sattva:: importance of ~>
+\<sattva:: importance of \~>
 
 vaikrāntakāntasasyakamākṣikavimalādayo vinā satvam /  
-śuddhā api no dvandve milanti na ca tān raso grasati // GRht_10.1 //
+śuddhā api no dvandve milanti na ca tān raso grasati // 10.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 dattavānsatataṃ saukhyaṃ śuddhebhyaśca khalaṃ tathā /  
-duḥkhamṛtyapyamātmānaḥ kopasya samakārakam // GRhtCM_10.1:1 //
+duḥkhamṛtyapyamātmānaḥ kopasya samakārakam // 10.1:1 //
 
-vaikrāntādīnāṃ rasasaṃjñikānāṃ sattvapraśaṃsanam āha vaikrāntamityādi // GRhtCM_10.1:2 //
-vaikrāntakāntasasyakamākṣikavimalādayaḥ śuddhā api dvandve na milanti // GRhtCM_10.1:3 //
-vaikrāntaṃ vajrabhūmijaṃ rajaḥ kāntaṃ cumbakaṃ sasyakaścapalaḥ mākṣikaṃ tāpyaṃ vimalā raupyamākṣikam ityādayo gandhakādayaścoparasaṃjñakā na milanti ekaśarīratāṃ nāpnuvanti // GRhtCM_10.1:4 //
-kva dvandve ubhayamelāpe // GRhtCM_10.1:5 //
-punastān śuddhānapi rasaḥ sūto na grasati // GRhtCM_10.1:6 //
+vaikrāntādīnāṃ rasasaṃjñikānāṃ sattvapraśaṃsanam āha vaikrāntamityādi // 10.1:2 //
 
-START GRht 10.2-3
+vaikrāntakāntasasyakamākṣikavimalādayaḥ śuddhā api dvandve na milanti // 10.1:3 //
 
-<??>  
+vaikrāntaṃ vajrabhūmijaṃ rajaḥ kāntaṃ cumbakaṃ sasyakaścapalaḥ mākṣikaṃ tāpyaṃ vimalā raupyamākṣikam ityādayo gandhakādayaścoparasaṃjñakā na milanti ekaśarīratāṃ nāpnuvanti // 10.1:4 //
+
+kva dvandve ubhayamelāpe // 10.1:5 //
+
+punastān śuddhānapi rasaḥ sūto na grasati // 10.1:6 //
+
+### 10.2-3
+
+\<??>  
 nāganāsikābhidhānaṃ candrodakam amṛtam āptakāṭhinyam /  
-rasavaikrāntakam evaṃ badhnāti rasaṃ svasattvena // GRht_10.2 //
+rasavaikrāntakam evaṃ badhnāti rasaṃ svasattvena // 10.2 //
 
 <śailodaka>  
 nānāvidhasaṃsthānaṃ nirjaraśikhariśikharasambhūtam /  
-dhārodambhasi śreṣṭhaṃ tadaśma śailodakaṃ prāpya // GRht_10.3 //
+dhārodambhasi śreṣṭhaṃ tadaśma śailodakaṃ prāpya // 10.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vaikrāntaprādhānyam āha nāgetyādi // GRhtCM_10.2-3:1 //
-evaṃlakṣaṇaṃ vaikrāntakaṃ jñātavyam // GRhtCM_10.2-3:2 //
-kiṃviśiṣṭaṃ nāganāsikābhidhānaṃ nāgānāṃ phaṇināṃ nāsikā eva abhidhānaṃ saṃjñā yasya tat // GRhtCM_10.2-3:3 //
-punaḥ kiṃviśiṣṭaṃ candrodakaṃ candramasaḥ sambandhi yadudakaṃ balaṃ tasmādevāmṛtaṃ // GRhtCM_10.2-3:4 //
-āptakāṭhinyaṃ prāptaṃ kāṭhinyaṃ yena pūrvametacca mṛdūtpannamityarthaḥ // GRhtCM_10.2-3:5 //
-evaṃvidhaṃ rasavaikrāntaṃ rasasaṃjñakaṃ vaikrāntaṃ rasaṃ sūtaṃ badhnāti // GRhtCM_10.2-3:6 //
-kena svasatvena svīyasāreṇeti // GRhtCM_10.2-3:7 //
-vaikrāntaprakāramāha nānetyādi // GRhtCM_10.2-3:8 //
-pūrvamupavarṇitaṃ vaikrāntaṃ nānāvidhasaṃsthānamasti nānāvidhamanekaprakāraṃ saṃsthānaṃ lakṣaṇaṃ yasya tat saṃsthānaṃ vyañjanaṃ liṅgaṃ lakṣaṇaṃ cihnamākṛtiḥ iti mādhavanidānaṃ sitāsitaraktapītavarṇatvān nānāvidhasaṃsthānam ityarthaḥ // GRhtCM_10.2-3:9 //
-punarnirjaraśikhariśikharasambhūtaṃ nirjarāṇāṃ devānāṃ yaḥ śikharī parvatastasya śikharaṃ śṛṅgaṃ tatra sambhūtam utpannam // GRhtCM_10.2-3:10 //
-nānāvidhasaṃsthānaṃ kutaḥ dhārodambhasi dhārābhirudanta unmattamambho yatra samaye tasmin varṣākāle śailodakaṃ śilāsaṃbandhi yadudakaṃ jalaṃ tat prāpya śreṣṭhaṃ tadaśma vaikrāntābhidhānaṃ nānāvarṇaṃ bhavati yataḥ śilodakasya nānāvidhatvam // GRhtCM_10.2-3:11 //
+vaikrāntaprādhānyam āha nāgetyādi // 10.2-3:1 //
 
-START GRht 10.4-5
+evaṃlakṣaṇaṃ vaikrāntakaṃ jñātavyam // 10.2-3:2 //
 
-<vaikrānta:: sattva:: pātana>  
+kiṃviśiṣṭaṃ nāganāsikābhidhānaṃ nāgānāṃ phaṇināṃ nāsikā eva abhidhānaṃ saṃjñā yasya tat // 10.2-3:3 //
+
+punaḥ kiṃviśiṣṭaṃ candrodakaṃ candramasaḥ sambandhi yadudakaṃ balaṃ tasmādevāmṛtaṃ // 10.2-3:4 //
+
+āptakāṭhinyaṃ prāptaṃ kāṭhinyaṃ yena pūrvametacca mṛdūtpannamityarthaḥ // 10.2-3:5 //
+
+evaṃvidhaṃ rasavaikrāntaṃ rasasaṃjñakaṃ vaikrāntaṃ rasaṃ sūtaṃ badhnāti // 10.2-3:6 //
+
+kena svasatvena svīyasāreṇeti // 10.2-3:7 //
+
+vaikrāntaprakāramāha nānetyādi // 10.2-3:8 //
+
+pūrvamupavarṇitaṃ vaikrāntaṃ nānāvidhasaṃsthānamasti nānāvidhamanekaprakāraṃ saṃsthānaṃ lakṣaṇaṃ yasya tat saṃsthānaṃ vyañjanaṃ liṅgaṃ lakṣaṇaṃ cihnamākṛtiḥ iti mādhavanidānaṃ sitāsitaraktapītavarṇatvān nānāvidhasaṃsthānam ityarthaḥ // 10.2-3:9 //
+
+punarnirjaraśikhariśikharasambhūtaṃ nirjarāṇāṃ devānāṃ yaḥ śikharī parvatastasya śikharaṃ śṛṅgaṃ tatra sambhūtam utpannam // 10.2-3:10 //
+
+nānāvidhasaṃsthānaṃ kutaḥ dhārodambhasi dhārābhirudanta unmattamambho yatra samaye tasmin varṣākāle śailodakaṃ śilāsaṃbandhi yadudakaṃ jalaṃ tat prāpya śreṣṭhaṃ tadaśma vaikrāntābhidhānaṃ nānāvarṇaṃ bhavati yataḥ śilodakasya nānāvidhatvam // 10.2-3:11 //
+
+### 10.4-5
+
+\<vaikrānta:: sattva:: pātana>  
 bhastrādvayena haṭhato dhmātavyaṃ pañcamāhiṣasubaddham /  
-dattvā daśāṃśasvarjikapaṭuṭaṃkaṇaguñjikākṣārān // GRht_10.4 //
+dattvā daśāṃśasvarjikapaṭuṭaṃkaṇaguñjikākṣārān // 10.4 //
 
 tadgacchati kaṭhinatvaṃ muñcati satvaṃ sphuliṅgakākāram /  
-muktānikaraprāyaṃ grāhyaṃ tat kācam adhivarjya // GRht_10.5 //
+muktānikaraprāyaṃ grāhyaṃ tat kācam adhivarjya // 10.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vaikrāntasatvapātanamāha bhastretyādi // GRhtCM_10.4-5:1 //
-tadvaikrāntaṃ pañcamāhiṣasubaddhaṃ dadhidugdhājyamūtraśakṛdbhiḥ pañcasaṃkhyākair māhiṣaiḥ saha subaddhaṃ piṇḍākṛti kṛtaṃ sat bhastrādvayena khallayugmena haṭhato balāt dhmātavyam // GRhtCM_10.4-5:2 //
-kiṃ kṛtvā daśāṃśasarjikapaṭuṭaṅkaṇaguñjikākṣārān dattvā daśāṃśavibhāgena sarjikālavaṇasaubhāgyaraktikāyavakṣārān piṣṭavaikrānte kṣepyetyarthaḥ // GRhtCM_10.4-5:3 //
-dhmātaṃ sat kiṃ syāttadāha tadityādi // GRhtCM_10.4-5:4 //
-sphuliṅgakākāraṃ vahnikaṇanibhaṃ satvaṃ sāraṃ muñcati // GRhtCM_10.4-5:5 //
-punastatsatvaṃ kaṭhinatvaṃ gacchati kaṭhinaṃ syādityarthaḥ // GRhtCM_10.4-5:6 //
-tatsatvaṃ ākārato muktānikaraprāyaṃ mauktikarāśisadṛśaṃ syāt evaṃvidhaṃ satvaṃ kācaṃ adhivarjya dūrīkṛtya tat nirmalaṃ grāhyamityarthaḥ // GRhtCM_10.4-5:7 //
-yugmam // GRhtCM_10.4-5:8 //
+vaikrāntasatvapātanamāha bhastretyādi // 10.4-5:1 //
 
-START GRht 10.6
+tadvaikrāntaṃ pañcamāhiṣasubaddhaṃ dadhidugdhājyamūtraśakṛdbhiḥ pañcasaṃkhyākair māhiṣaiḥ saha subaddhaṃ piṇḍākṛti kṛtaṃ sat bhastrādvayena khallayugmena haṭhato balāt dhmātavyam // 10.4-5:2 //
 
-<vaikrānta:: bandhana of mercury>  
+kiṃ kṛtvā daśāṃśasarjikapaṭuṭaṅkaṇaguñjikākṣārān dattvā daśāṃśavibhāgena sarjikālavaṇasaubhāgyaraktikāyavakṣārān piṣṭavaikrānte kṣepyetyarthaḥ // 10.4-5:3 //
+
+dhmātaṃ sat kiṃ syāttadāha tadityādi // 10.4-5:4 //
+
+sphuliṅgakākāraṃ vahnikaṇanibhaṃ satvaṃ sāraṃ muñcati // 10.4-5:5 //
+
+punastatsatvaṃ kaṭhinatvaṃ gacchati kaṭhinaṃ syādityarthaḥ // 10.4-5:6 //
+
+tatsatvaṃ ākārato muktānikaraprāyaṃ mauktikarāśisadṛśaṃ syāt evaṃvidhaṃ satvaṃ kācaṃ adhivarjya dūrīkṛtya tat nirmalaṃ grāhyamityarthaḥ // 10.4-5:7 //
+
+yugmam // 10.4-5:8 //
+
+### 10.6
+
+\<vaikrānta:: bandhana of mercury>  
 rasavaikrāntakamevaṃ milati dvandvānvitaṃ samaṃ hemnā /  
-nirvyūḍhaṃ ghanasatvaṃ tena raso bandhamupayāti // GRht_10.6 //
+nirvyūḍhaṃ ghanasatvaṃ tena raso bandhamupayāti // 10.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vaikrāntasatvayogamāha rasetyādi // GRhtCM_10.6:1 //
-tadrasavaikrāntakaṃ sattvaṃ hemnā samaṃ svarṇena samabhāgaṃ dvandvānvitaṃ sat dvandvamelāpakauṣadhasahitaṃ sat evamamunā vidhānena milati rase iti śeṣaḥ // GRhtCM_10.6:2 //
-punastena satvena saha ghanasatvamabhrasāraṃ nirvyūḍhaṃ nirvāhitaṃ sat tenobhayasatvasaṃyogena rasaḥ sūto bandhamupayāti bandhanamāpnoti // GRhtCM_10.6:3 //
+vaikrāntasatvayogamāha rasetyādi // 10.6:1 //
 
-START GRht 10.7
+tadrasavaikrāntakaṃ sattvaṃ hemnā samaṃ svarṇena samabhāgaṃ dvandvānvitaṃ sat dvandvamelāpakauṣadhasahitaṃ sat evamamunā vidhānena milati rase iti śeṣaḥ // 10.6:2 //
 
-<minerals:: sattvapātana>  
+punastena satvena saha ghanasatvamabhrasāraṃ nirvyūḍhaṃ nirvāhitaṃ sat tenobhayasatvasaṃyogena rasaḥ sūto bandhamupayāti bandhanamāpnoti // 10.6:3 //
+
+### 10.7
+
+\<minerals:: sattvapātana>  
 vajrābhrakāntasasyakamākṣikaprabhṛtisakaladhātūnām /  
-pātayati satvameṣāṃ piṇḍī dhmātā dṛḍhāṅgāraiḥ // GRht_10.7 //
+pātayati satvameṣāṃ piṇḍī dhmātā dṛḍhāṅgāraiḥ // 10.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-satvapātanavidhānamāha vajretyādi // GRhtCM_10.7:1 //
-dṛḍhāṅgārair iti dṛḍhakathanāt khadirādīnāṃ pūrvoktatvādbhastrādvayena ca dhmātā satī vajrābhrakāntasasyakamākṣikaprabhṛtisakaladhātūnāṃ vajrasaṃjñakaṃ yadabhraṃ tadvajrābhraṃ kāntaṃ cumbakaṃ sasyakaṃ capalā mākṣikaṃ svarṇamākṣikaṃ itiprabhṛtayaḥ sakaladhātavaḥ sarvoparasāsteṣāṃ piṇḍī satvaṃ pātayati // GRhtCM_10.7:2 //
+satvapātanavidhānamāha vajretyādi // 10.7:1 //
 
-START GRht 10.8
+dṛḍhāṅgārair iti dṛḍhakathanāt khadirādīnāṃ pūrvoktatvādbhastrādvayena ca dhmātā satī vajrābhrakāntasasyakamākṣikaprabhṛtisakaladhātūnāṃ vajrasaṃjñakaṃ yadabhraṃ tadvajrābhraṃ kāntaṃ cumbakaṃ sasyakaṃ capalā mākṣikaṃ svarṇamākṣikaṃ itiprabhṛtayaḥ sakaladhātavaḥ sarvoparasāsteṣāṃ piṇḍī satvaṃ pātayati // 10.7:2 //
 
-<mākṣika:: sattva:: special alchem. potency>  
+### 10.8
+
+\<mākṣika:: sattva:: special alchem. potency>  
 hitvā mākṣikasatvaṃ nānyeṣāṃ śaktirasti lohaghnī /  
-na patati tāvatsatvaṃ bhastrānte na yāvad āhriyet // GRht_10.8 //
+na patati tāvatsatvaṃ bhastrānte na yāvad āhriyet // 10.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-śaktimattvena mākṣikasatvapraśaṃsanam āha hitvetyādi // GRhtCM_10.8:1 //
-mākṣikasatvaṃ tāpyasāraṃ hitvā tyaktvā anyeṣāṃ rasoparasānāṃ śaktiḥ sāmarthyaṃ nāsti // GRhtCM_10.8:2 //
-kiṃbhūtā śaktiḥ lohaghnīti lohān hantīti vigrahaḥ // GRhtCM_10.8:3 //
-punastāvatsattvaṃ na patati yāvadbhastrā ante satvasamīpe na āhrīyeta na prāpyeta tasmādalpenāgninā satvāpravṛttirityarthaḥ // GRhtCM_10.8:4 //
+śaktimattvena mākṣikasatvapraśaṃsanam āha hitvetyādi // 10.8:1 //
 
-START GRht 10.9
+mākṣikasatvaṃ tāpyasāraṃ hitvā tyaktvā anyeṣāṃ rasoparasānāṃ śaktiḥ sāmarthyaṃ nāsti // 10.8:2 //
 
-<mākṣika:: sattva:: phys. properties>  
+kiṃbhūtā śaktiḥ lohaghnīti lohān hantīti vigrahaḥ // 10.8:3 //
+
+punastāvatsattvaṃ na patati yāvadbhastrā ante satvasamīpe na āhrīyeta na prāpyeta tasmādalpenāgninā satvāpravṛttirityarthaḥ // 10.8:4 //
+
+### 10.9
+
+\<mākṣika:: sattva:: phys. properties>  
 raktaṃ mṛdu nāgasamaṃ satvaṃ yasmāddhi mākṣikātpatitam /  
-gandhāśmano'pi tadvatkāryaṃ yatnena mṛdubhāvam // GRht_10.9 //
+gandhāśmano'pi tadvatkāryaṃ yatnena mṛdubhāvam // 10.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mākṣikasatvam udāsyānyasatvapravṛttim āha raktamityādi // GRhtCM_10.9:1 //
-raktaṃ lohitaṃ nāgasamaṃ sīsakatulyaṃ mṛdu komalaṃ evaṃvidhaṃ satvaṃ yasmāddhetor mākṣikāt patati tāpyāt nirgacchati tadvattasmāddhetor vā tasmādvidhānataḥ gandhāśmano gandhakasya yatnena mṛdubhāvaṃ kāryaṃ yathā gandhako'pi mṛdurbhavatītyarthaḥ // GRhtCM_10.9:2 //
+mākṣikasatvam udāsyānyasatvapravṛttim āha raktamityādi // 10.9:1 //
 
-START GRht 10.10
+raktaṃ lohitaṃ nāgasamaṃ sīsakatulyaṃ mṛdu komalaṃ evaṃvidhaṃ satvaṃ yasmāddhetor mākṣikāt patati tāpyāt nirgacchati tadvattasmāddhetor vā tasmādvidhānataḥ gandhāśmano gandhakasya yatnena mṛdubhāvaṃ kāryaṃ yathā gandhako'pi mṛdurbhavatītyarthaḥ // 10.9:2 //
 
-<mākṣika:: sattva:: pātana>  
+### 10.10
+
+\<mākṣika:: sattva:: pātana>  
 lavaṇāmlena supuṭitaṃ mākṣikamamlena marditaṃ vidhinā /  
-muñcati soṣṇe grāsam āyasapātre tu piṣṭikā bhavati // GRht_10.10 //
+muñcati soṣṇe grāsam āyasapātre tu piṣṭikā bhavati // 10.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mākṣikasatvavidhānamāha lavaṇetyādi // GRhtCM_10.10:1 //
-mākṣikaṃ tāpyaṃ lavaṇāmlena lavaṇaṃ mukhyatvāt granthāntarasāmyācca saindhavaṃ amlo jambīrādiḥ tena marditaṃ punaramlena jambīrādinā vidhinā uktarītyā puṭitaṃ vahnau pratāpitaṃ sat muñcati pūrvaślokasaṃbandhāt sattvaṃ iti śeṣaḥ // GRhtCM_10.10:2 //
-itthaṃ patitaṃ satvaṃ grāhyam // GRhtCM_10.10:3 //
-lavaṇāmlena gandhakamapi mṛdu syāt // GRhtCM_10.10:4 //
-tu punaḥ soṣṇe āyasapātre vahnau tāpite lohapātre piṣṭikā bhavati raktavarṇarajorūpety arthaḥ // GRhtCM_10.10:5 //
+mākṣikasatvavidhānamāha lavaṇetyādi // 10.10:1 //
 
-START GRht 10.11
+mākṣikaṃ tāpyaṃ lavaṇāmlena lavaṇaṃ mukhyatvāt granthāntarasāmyācca saindhavaṃ amlo jambīrādiḥ tena marditaṃ punaramlena jambīrādinā vidhinā uktarītyā puṭitaṃ vahnau pratāpitaṃ sat muñcati pūrvaślokasaṃbandhāt sattvaṃ iti śeṣaḥ // 10.10:2 //
 
-<sattva:: colour of diff. ~>  
+itthaṃ patitaṃ satvaṃ grāhyam // 10.10:3 //
+
+lavaṇāmlena gandhakamapi mṛdu syāt // 10.10:4 //
+
+tu punaḥ soṣṇe āyasapātre vahnau tāpite lohapātre piṣṭikā bhavati raktavarṇarajorūpety arthaḥ // 10.10:5 //
+
+### 10.11
+
+\<sattva:: colour of diff. \~>  
 tutthāddhi tāpyajasamaṃ samasṛṣṭaṃ patati vai satvam /  
-abhravaikrāntakāntaprabhṛtīnāṃ tatra lohanibham // GRht_10.11 //
+abhravaikrāntakāntaprabhṛtīnāṃ tatra lohanibham // 10.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tutthādīnāṃ satvapātanamāha tutthādityādi // GRhtCM_10.11:1 //
-tutthāt tutthaṃ śikhigrīvaṃ tasmāt tāpyajasamamiti mākṣikasatvavat mākṣikasatvavidhānenāsya satvapāta ityarthaḥ // GRhtCM_10.11:2 //
-samasṛṣṭaṃ samaṃ tāpyena tulyaṃ varṇamārdavābhyāṃ sṛṣṭaṃ kathitamityarthaḥ // GRhtCM_10.11:3 //
-evaṃvidhaṃ tutthakasatvaṃ patati // GRhtCM_10.11:4 //
-abhraketyādi abhrakaṃ pratītaṃ vaikrāntaṃ rasavaikrāntaṃ kāntaṃ cumbakaṃ itiprabhṛtīnām ityādīnāṃ tattvaṃ patrasatvapātanayoge lohanibhaṃ muṇḍavarṇam ityarthaḥ // GRhtCM_10.11:5 //
+tutthādīnāṃ satvapātanamāha tutthādityādi // 10.11:1 //
 
-START GRht 10.12
+tutthāt tutthaṃ śikhigrīvaṃ tasmāt tāpyajasamamiti mākṣikasatvavat mākṣikasatvavidhānenāsya satvapāta ityarthaḥ // 10.11:2 //
 
-<svarṇamākṣika (?):: sattvapātana (?)>  
+samasṛṣṭaṃ samaṃ tāpyena tulyaṃ varṇamārdavābhyāṃ sṛṣṭaṃ kathitamityarthaḥ // 10.11:3 //
+
+evaṃvidhaṃ tutthakasatvaṃ patati // 10.11:4 //
+
+abhraketyādi abhrakaṃ pratītaṃ vaikrāntaṃ rasavaikrāntaṃ kāntaṃ cumbakaṃ itiprabhṛtīnām ityādīnāṃ tattvaṃ patrasatvapātanayoge lohanibhaṃ muṇḍavarṇam ityarthaḥ // 10.11:5 //
+
+### 10.12
+
+\<svarṇamākṣika (?):: sattvapātana (?)>  
 strīvajrīdugdhabhāvitameraṇḍasnehabhāvitaṃ śataṃ dhmātam /  
-evaṃ tribhiriha vāraiḥ śulvasamaṃ bhavati rañjakaṃ haimam // GRht_10.12 //
+evaṃ tribhiriha vāraiḥ śulvasamaṃ bhavati rañjakaṃ haimam // 10.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 punarmākṣikavidhānāntaram āha strītyādi /  
-tāpyaṃ strīvajrīdugdhabhāvitaṃ strī nārī vajrī sehuṇḍaḥ tayordugdhaṃ tena bhāvitaṃ gharmapuṭitaṃ kuryāt // GRhtCM_10.12:1 //
+tāpyaṃ strīvajrīdugdhabhāvitaṃ strī nārī vajrī sehuṇḍaḥ tayordugdhaṃ tena bhāvitaṃ gharmapuṭitaṃ kuryāt // 10.12:1 //
 
-punareraṇḍasnehena śataṃ śatavāraṃ bhāvitaṃ ca kuryāt // GRhtCM_10.12:2 //
-tato vāraistribhireva dhmātaṃ sat haimaṃ svarṇamākṣikaṃ tasyedaṃ haimaṃ satvaṃ śulbasamaṃ tāmranibhaṃ bhavati rañjakaṃ rase rāgadāyī syātkanake'pi ca // GRhtCM_10.12:3 //
+punareraṇḍasnehena śataṃ śatavāraṃ bhāvitaṃ ca kuryāt // 10.12:2 //
 
-START GRht 10.13
+tato vāraistribhireva dhmātaṃ sat haimaṃ svarṇamākṣikaṃ tasyedaṃ haimaṃ satvaṃ śulbasamaṃ tāmranibhaṃ bhavati rañjakaṃ rase rāgadāyī syātkanake'pi ca // 10.12:3 //
 
-<mākṣika, rasaka:: sattva:: pātana>  
+### 10.13
+
+\<mākṣika, rasaka:: sattva:: pātana>  
 kadalīrasaśatabhāvitamadhvairaṇḍatailaparipakvam /  
-tāpyaṃ muñcati satvaṃ rasakaṃ caivaṃ trisantāpaiḥ // GRht_10.13 //
+tāpyaṃ muñcati satvaṃ rasakaṃ caivaṃ trisantāpaiḥ // 10.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha kadalītyādi // GRhtCM_10.13:1 //
-tāpyaṃ mākṣikaṃ kadalīrasaśatabhāvitamadhvairaṇḍatailaparipakvam iti prathamaṃ rambhādraveṇa śatavāraṃ bhāvitaṃ paścāt madhvairaṇḍatailābhyāṃ saha paripakvaṃ samyak pācitaṃ sat satvaṃ muñcati // GRhtCM_10.13:2 //
-kaiḥ kṛtvā trisaṃtāpaiḥ trivāraṃ dhamanaiḥ // GRhtCM_10.13:3 //
-evaṃ rasakaṃ kharparakamapi satvaṃ muñcatīti // GRhtCM_10.13:4 //
+vidhyantaramāha kadalītyādi // 10.13:1 //
 
-START GRht 10.14
+tāpyaṃ mākṣikaṃ kadalīrasaśatabhāvitamadhvairaṇḍatailaparipakvam iti prathamaṃ rambhādraveṇa śatavāraṃ bhāvitaṃ paścāt madhvairaṇḍatailābhyāṃ saha paripakvaṃ samyak pācitaṃ sat satvaṃ muñcati // 10.13:2 //
 
-<minerals:: sattva:: pātana>  
+kaiḥ kṛtvā trisaṃtāpaiḥ trivāraṃ dhamanaiḥ // 10.13:3 //
+
+evaṃ rasakaṃ kharparakamapi satvaṃ muñcatīti // 10.13:4 //
+
+### 10.14
+
+\<minerals:: sattva:: pātana>  
 ūrṇāṭaṅkaṇaguḍapuralākṣāsarjarasaiḥ sarvadhātubhiḥ piṣṭaiḥ /  
-chāgīkṣīreṇa kṛtā piṇḍī śastā hi satvavidhau // GRht_10.14 //
+chāgīkṣīreṇa kṛtā piṇḍī śastā hi satvavidhau // 10.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-satvapātane piṇḍīmāha ūrṇetyādi // GRhtCM_10.14:1 //
-ūrṇā iti ūrṇā meṣaroma ṭaṅkaṇaṃ saubhāgyaṃ guḍaḥ pratītaḥ puro gugguluḥ lākṣā jatu sarjaraso rālaḥ etaiḥ kiṃviśiṣṭaiḥ sarvadhātubhiḥ rasoparasairvā svarṇādibhiḥ saha piṣṭaiḥ peṣitaiḥ punaḥ chāgīkṣīreṇa ajāpayasā kṛtā yā piṇḍī sā satvavidhau satvapātanakarmaṇi śastā pradhānā // GRhtCM_10.14:2 //
-dhāturasoparasānāṃ satvaṃ pātayatyeveti // GRhtCM_10.14:3 //
+satvapātane piṇḍīmāha ūrṇetyādi // 10.14:1 //
 
-START GRht 10.15-17
+ūrṇā iti ūrṇā meṣaroma ṭaṅkaṇaṃ saubhāgyaṃ guḍaḥ pratītaḥ puro gugguluḥ lākṣā jatu sarjaraso rālaḥ etaiḥ kiṃviśiṣṭaiḥ sarvadhātubhiḥ rasoparasairvā svarṇādibhiḥ saha piṣṭaiḥ peṣitaiḥ punaḥ chāgīkṣīreṇa ajāpayasā kṛtā yā piṇḍī sā satvavidhau satvapātanakarmaṇi śastā pradhānā // 10.14:2 //
 
-<minerals:: sattva:: pātana>  
+dhāturasoparasānāṃ satvaṃ pātayatyeveti // 10.14:3 //
+
+### 10.15-17
+
+\<minerals:: sattva:: pātana>  
 cūrṇitasatvasambhāraṃ triṃśatpalamādareṇa saṃgṛhya /  
-ṭaṃkaṇapalasaptayutaṃ guṃjāpalatritayayojitaṃ caiva // GRht_10.15 //
+ṭaṃkaṇapalasaptayutaṃ guṃjāpalatritayayojitaṃ caiva // 10.15 //
 
 tilacūrṇakakiṭṭapalair matsyair āloḍya dviraṃśayuktaiśca /  
-godhūmabaddhapiṇḍī gopañcakabhāvitā bahuśaḥ // GRht_10.16 //
+godhūmabaddhapiṇḍī gopañcakabhāvitā bahuśaḥ // 10.16 //
 
 koṣṭhakadhamanavidhinā tīvraṃ bhastrānalena tatpatati /  
-saṃdravati cābhrasattvaṃ tathaiva sarvāṇi satvāni // GRht_10.17 //
+saṃdravati cābhrasattvaṃ tathaiva sarvāṇi satvāni // 10.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha cūrṇitetyādi // GRhtCM_10.15-17:1 //
-cūrṇitasatvasamānaṃ cūrṇitaṃ piṣṭaṃ yat satvaṃ sāraṃ tatsamānaṃ viśuddhatvāt satvasamānaṃ dhāturasoparasacūrṇaṃ iti śeṣaḥ // GRhtCM_10.15-17:2 //
-evaṃvidhaṃ viśuddhaṃ cūrṇaṃ ādareṇa prītyā ādau saṃgṛhya ṭaṅkaṇapalasaptayutaṃ kuryāt saubhāgyasya palaiḥ saptasaṃkhyākaiḥ sahitaṃ kuryādityarthaḥ // GRhtCM_10.15-17:3 //
-viśuddhe cūrṇe triṃśatpale saptapalaṃ saubhāgyaṃ yojyaṃ evaṃ ṭaṅkaṇavidhānena ca punaḥ guñjāpalatritayena raktikāpalatritayaparimāṇena yojitaṃ kuryād iti // GRhtCM_10.15-17:4 //
-tilacūrṇakakiṭṭapalaiḥ tilaṃ pratītaṃ teṣāṃ cūrṇakaṃ kiṭṭaṃ muṇḍādīnāṃ malaṃ tayoḥ palaiḥ palamānairgodhūmabaddhapiṇḍī bahuśo bahuvāraṃ gopañcakabhāvitaṃ gavāṃ kṣīrājyadadhimūtraviṭkena bhāvitā kiṃ kṛtvā matsyair āloḍya matsyaiḥ kṣudrajalacarair āloḍya saṃmiśryetyarthaḥ // GRhtCM_10.15-17:5 //
-koṣṭhake koṣṭhikāyantre dhamanavidhinā utkṣipyotkṣipya dhamanena bhastrānalena tat satvaṃ patati pūrvasaṃbandhāt tāpyādīnāṃ iti śeṣaḥ // GRhtCM_10.15-17:6 //
-ca punarabhrasatvaṃ abhrakātsāraṃ saṃdravati // GRhtCM_10.15-17:7 //
-tathaivoktavidhānena sarvāṇi samastāni satvāni sārāṇi patanti anuktānāṃ iti śeṣaḥ // GRhtCM_10.15-17:8 //
+vidhyantaramāha cūrṇitetyādi // 10.15-17:1 //
 
-START GRht 11.1-2
+cūrṇitasatvasamānaṃ cūrṇitaṃ piṣṭaṃ yat satvaṃ sāraṃ tatsamānaṃ viśuddhatvāt satvasamānaṃ dhāturasoparasacūrṇaṃ iti śeṣaḥ // 10.15-17:2 //
+
+evaṃvidhaṃ viśuddhaṃ cūrṇaṃ ādareṇa prītyā ādau saṃgṛhya ṭaṅkaṇapalasaptayutaṃ kuryāt saubhāgyasya palaiḥ saptasaṃkhyākaiḥ sahitaṃ kuryādityarthaḥ // 10.15-17:3 //
+
+viśuddhe cūrṇe triṃśatpale saptapalaṃ saubhāgyaṃ yojyaṃ evaṃ ṭaṅkaṇavidhānena ca punaḥ guñjāpalatritayena raktikāpalatritayaparimāṇena yojitaṃ kuryād iti // 10.15-17:4 //
+
+tilacūrṇakakiṭṭapalaiḥ tilaṃ pratītaṃ teṣāṃ cūrṇakaṃ kiṭṭaṃ muṇḍādīnāṃ malaṃ tayoḥ palaiḥ palamānairgodhūmabaddhapiṇḍī bahuśo bahuvāraṃ gopañcakabhāvitaṃ gavāṃ kṣīrājyadadhimūtraviṭkena bhāvitā kiṃ kṛtvā matsyair āloḍya matsyaiḥ kṣudrajalacarair āloḍya saṃmiśryetyarthaḥ // 10.15-17:5 //
+
+koṣṭhake koṣṭhikāyantre dhamanavidhinā utkṣipyotkṣipya dhamanena bhastrānalena tat satvaṃ patati pūrvasaṃbandhāt tāpyādīnāṃ iti śeṣaḥ // 10.15-17:6 //
+
+ca punarabhrasatvaṃ abhrakātsāraṃ saṃdravati // 10.15-17:7 //
+
+tathaivoktavidhānena sarvāṇi samastāni satvāni sārāṇi patanti anuktānāṃ iti śeṣaḥ // 10.15-17:8 //
+
+### 11.1-2
 
 atha bījanirvāhaṇam ārabhyate /
 
-<svarṇamākṣika:: for production of gold (?)>
+\<svarṇamākṣika:: for production of gold (?)>
 
 svīkṛtya sarvasarito gaṅgā jaladhau yathā tathā haimam /  
-praviśati rase gṛhītvā saṃmiliti sarvalohaguṇān // GRht_11.1 //
+praviśati rase gṛhītvā saṃmiliti sarvalohaguṇān // 11.1 //
 
 jīryati milati ca śulbe tatsatvaṃ kiṭṭatāṃ yāti /  
 suvṛttaḥ sadrṛtārambhaḥ sujñaḥ saṃjñānadarśakaḥ /  
-abhūcca dhanadharmajño hārī kuñjanasaṃpadām // GRhtCM_11.1:1 //
+abhūcca dhanadharmajño hārī kuñjanasaṃpadām // 11.1:1 //
 
-ādau haimapraśaṃsām āha svīkṛtyetyādi // GRhtCM_11.1:2 //
-haimaṃ svarṇamākṣikasatvaṃ saṃmiliti kiṃkṛtvā sarvalohaguṇān sarvaloheṣu samastadhātuṣu saṃmilitā miśritāḥ ye guṇās tān gṛhītvā tathā rase praviśati yathā gaṅgā sarvā nadyaḥ saritaḥ svīkṛtya aṅgīkṛtya jaladhau samudre praviśati // GRhtCM_11.1:3 //
-tāpyasatvādhikāram āha jīryatītyādi // GRhtCM_11.1:4 //
-tat haimaṃ tāpyasatvaṃ śulbe tāmre milati sati sattvaṃ jīryati jāraṇatvamāpnoti rase iti śeṣaḥ // GRhtCM_11.1:5 //
-tasmin satve śulbe milati sati kiṭṭatāṃ yāti lohamalasadṛśaṃ syāt // GRhtCM_11.1:6 //
+ādau haimapraśaṃsām āha svīkṛtyetyādi // 11.1:2 //
 
-START GRht 11.2
+haimaṃ svarṇamākṣikasatvaṃ saṃmiliti kiṃkṛtvā sarvalohaguṇān sarvaloheṣu samastadhātuṣu saṃmilitā miśritāḥ ye guṇās tān gṛhītvā tathā rase praviśati yathā gaṅgā sarvā nadyaḥ saritaḥ svīkṛtya aṅgīkṛtya jaladhau samudre praviśati // 11.1:3 //
 
-<passende Stoffe für svarṇa-, tārakriyā>
+tāpyasatvādhikāram āha jīryatītyādi // 11.1:4 //
 
-hemakriyāsu kariṇā trapuṇā tārakriyāsu nirvyūḍham // GRht_11.2 //
+tat haimaṃ tāpyasatvaṃ śulbe tāmre milati sati sattvaṃ jīryati jāraṇatvamāpnoti rase iti śeṣaḥ // 11.1:5 //
 
-*Comm. Mugdhāvabodhinī:
+tasmin satve śulbe milati sati kiṭṭatāṃ yāti lohamalasadṛśaṃ syāt // 11.1:6 //
 
-prathamaṃ tatsatvaṃ kariṇā nāgena saha hemakriyāsu svarṇakāryeṣu nirvyūḍhaṃ rase nirvāhitaṃ kuryādityarthaḥ // GRhtCM_11.2:1 //
-punastrapuṇā vaṅgena saha tārakriyāsu rūpyakāryeṣu nirvyūḍhaṃ kuryāt nāgavaṅgau sarvatra pītasitakāryeṣu praśastāvityarthaḥ // GRhtCM_11.2:2 //
+### 11.2
 
-START GRht 11.3
+\<passende Stoffe für svarṇa-, tārakriyā> hemakriyāsu kariṇā trapuṇā tārakriyāsu nirvyūḍham // 11.2 //
 
-<Herstellung eines bījas>  
+\*Comm. Mugdhāvabodhinī:
+
+prathamaṃ tatsatvaṃ kariṇā nāgena saha hemakriyāsu svarṇakāryeṣu nirvyūḍhaṃ rase nirvāhitaṃ kuryādityarthaḥ // 11.2:1 //
+
+punastrapuṇā vaṅgena saha tārakriyāsu rūpyakāryeṣu nirvyūḍhaṃ kuryāt nāgavaṅgau sarvatra pītasitakāryeṣu praśastāvityarthaḥ // 11.2:2 //
+
+### 11.3
+
+\<Herstellung eines bījas>  
 ghanasatvaṃ khalu raviṇā rasāyane dvaṃdvakaṃ yojyam /  
-raktagaṇapātabhāvitagirijatumākṣikagairikadaradaiḥ // GRht_11.3 //
+raktagaṇapātabhāvitagirijatumākṣikagairikadaradaiḥ // 11.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrasatvayogamāha ghanasatvam ityādi // GRhtCM_11.3:1 //
-khalu niścaye vākyālaṅkāre vā ghanasatvam abhrasāraṃ raviṇā tāmreṇa saha rasāyane jarāvyādhināśane dvaṃdvakaṃ ghanasatvatāmraṃ yojyaṃ punaḥ raktagaṇapātabhāvitagirijatumākṣikagairikadaradaiḥ raktagaṇasya yaḥ pātaḥ pātanaṃ nikṣepo vā tena bhāvitāni gharmapuṭitāni girijatumākṣikagairikadaradāni girijatu śilājatu mākṣikaṃ pratītaṃ daradaṃ hiṅgulaṃ etairbījaśeṣaṃ kuryād ityāgāmiślokājjñeyam // GRhtCM_11.3:2 //
+abhrasatvayogamāha ghanasatvam ityādi // 11.3:1 //
 
-START GRht 11.4
+khalu niścaye vākyālaṅkāre vā ghanasatvam abhrasāraṃ raviṇā tāmreṇa saha rasāyane jarāvyādhināśane dvaṃdvakaṃ ghanasatvatāmraṃ yojyaṃ punaḥ raktagaṇapātabhāvitagirijatumākṣikagairikadaradaiḥ raktagaṇasya yaḥ pātaḥ pātanaṃ nikṣepo vā tena bhāvitāni gharmapuṭitāni girijatumākṣikagairikadaradāni girijatu śilājatu mākṣikaṃ pratītaṃ daradaṃ hiṅgulaṃ etairbījaśeṣaṃ kuryād ityāgāmiślokājjñeyam // 11.3:2 //
 
-<gold:: bīja>  
+### 11.4
+
+\<gold:: bīja>  
 mṛdulatāmrakāntaghanasatvaṃ mṛtanāgatīkṣṇakanakaṃ ca /  
-kurvīta bījaśeṣaṃ daradaśilātālamākṣikairvāpāt // GRht_11.4 //
+kurvīta bījaśeṣaṃ daradaśilātālamākṣikairvāpāt // 11.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha mṛduletyādi // GRhtCM_11.4:1 //
-mṛdulaṃ nepālasaṃjñikaṃ tāmraṃ kāntaṃ lohajāti ghanasatvamabhrasāraṃ punarmṛtaṃ nāgaṃ sīsakaṃ tīkṣṇaṃ lohajāti kanakaṃ hema etattrayaṃ bījaṃ śulbāditrayaṃ ca bījasaṃjñakaṃ daradaśilātālamākṣikairvāpāt daradaṃ hiṅgulaṃ śilā manohvā tālaṃ haritālaṃ etaiḥ kṛtvā vāpaḥ vahnitapte parikṣepaḥ tasmāt bījaśeṣaṃ kurvīta ubhayorbīje abhrasatvahemnaḥ śeṣe kuryādityarthaḥ vā evaṃ kṛte yaccheṣaṃ tiṣṭhati tadbījamiti // GRhtCM_11.4:2 //
+vidhyantaramāha mṛduletyādi // 11.4:1 //
 
-START GRht 11.5
+mṛdulaṃ nepālasaṃjñikaṃ tāmraṃ kāntaṃ lohajāti ghanasatvamabhrasāraṃ punarmṛtaṃ nāgaṃ sīsakaṃ tīkṣṇaṃ lohajāti kanakaṃ hema etattrayaṃ bījaṃ śulbāditrayaṃ ca bījasaṃjñakaṃ daradaśilātālamākṣikairvāpāt daradaṃ hiṅgulaṃ śilā manohvā tālaṃ haritālaṃ etaiḥ kṛtvā vāpaḥ vahnitapte parikṣepaḥ tasmāt bījaśeṣaṃ kurvīta ubhayorbīje abhrasatvahemnaḥ śeṣe kuryādityarthaḥ vā evaṃ kṛte yaccheṣaṃ tiṣṭhati tadbījamiti // 11.4:2 //
 
-<gold, silver:: bīja>  
+### 11.5
+
+\<gold, silver:: bīja>  
 mṛtanāgaṃ vaṅgaṃ vā śulvaṃ ghanasatvatārakanakaṃ vā /  
-dhmātaṃ tadeva sarvaṃ giriṇādhikaśodhanairvāpāt // GRht_11.5 //
+dhmātaṃ tadeva sarvaṃ giriṇādhikaśodhanairvāpāt // 11.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha mṛtaṃ nāgam ityādi // GRhtCM_11.5:1 //
-mayannāgaṃ sīsakaṃ tanmṛtanāgaṃ ca mṛtaṃ yadvaṅgaṃ raktagaṇāvāpamṛtaṃ ca yacchulvaṃ vā ghanasatvatārakanakaṃ ghanasatvamabhrasāraṃ tāraṃ rūpyaṃ kanakaṃ hema etannadugaṇasarvaṃ vā pratyekaṃ pṛthak giriṇā śilājatunā saha dhmātaṃ kuryāt adhikaśodhanaiḥ daradaśilātālairvāpāt bījaśeṣaṃ kuryāditi pūrvasaṃbandhaḥ // GRhtCM_11.5:2 //
+vidhyantaramāha mṛtaṃ nāgam ityādi // 11.5:1 //
 
-START GRht 11.6-7
+mayannāgaṃ sīsakaṃ tanmṛtanāgaṃ ca mṛtaṃ yadvaṅgaṃ raktagaṇāvāpamṛtaṃ ca yacchulvaṃ vā ghanasatvatārakanakaṃ ghanasatvamabhrasāraṃ tāraṃ rūpyaṃ kanakaṃ hema etannadugaṇasarvaṃ vā pratyekaṃ pṛthak giriṇā śilājatunā saha dhmātaṃ kuryāt adhikaśodhanaiḥ daradaśilātālairvāpāt bījaśeṣaṃ kuryāditi pūrvasaṃbandhaḥ // 11.5:2 //
 
-<gold:: bija (?)>  
+### 11.6-7
+
+\<gold:: bija (?)>  
 raktagaṇaṃ pītaṃ vā mākṣikarājāvartam atho vimalam /  
-ekatamaṃ vā gairikakunaṭīkṣitigandhakakhagairvā // GRht_11.6 //
+ekatamaṃ vā gairikakunaṭīkṣitigandhakakhagairvā // 11.6 //
 
 nirvyūḍhaireva raso rāgādi gṛhṇāti bandhamupayāti /  
-mṛtalohoparasādyair nirvyūḍhaṃ bhavati śṛṅkhalābījam // GRht_11.7 //
+mṛtalohoparasādyair nirvyūḍhaṃ bhavati śṛṅkhalābījam // 11.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 raktagaṇaṃ dāḍimakiṃśukādikaṃ vā pītagaṇaṃ yathā /  
 kiṃśukaḥ karṇikāraśca haridrādvitayaṃ tathā /  
-pītavargo'yamuddiṣṭo rasarājasya karmaṇi iti // GRhtCM_11.6-7:1 //
+pītavargo'yamuddiṣṭo rasarājasya karmaṇi iti // 11.6-7:1 //
 
-vā mākṣikaṃ tāpyaṃ vā rājāvartaṃ rājavarto lājavarada iti bhāṣāyāṃ atha vimalaṃ tāramākṣikaṃ ityekatamaṃ sarvameva vā gairikakunaṭīkṣitigandhakakhagaiḥ gairikaṃ pratītaṃ kunaṭī manohvā kṣitiḥ sphaṭakī gandhakaḥ pratītaḥ khagaḥ kāsīsaṃ etairiti // GRhtCM_11.6-7:2 //
-etaiḥ pūrvoktaireva rase nirvyūḍhe raso rāgādi rañjanādi gṛhṇāti ādiśabdāt sāraṇaṃ ca vijñeyaṃ punarbandham upayāti bandhanamāpnoti punaḥ mṛtalohoparasādyaiḥ mṛtāśca te lohāśca dhātavaśca ta eva uparasā gandhakādyāḥ ādyaśabdāt rasā api tairnirvyūḍhaiḥ kṛtvā śṛṅkhalābījaṃ uttarottaraṃ rañjakaṃ bhavatītyarthaḥ // GRhtCM_11.6-7:3 //
+vā mākṣikaṃ tāpyaṃ vā rājāvartaṃ rājavarto lājavarada iti bhāṣāyāṃ atha vimalaṃ tāramākṣikaṃ ityekatamaṃ sarvameva vā gairikakunaṭīkṣitigandhakakhagaiḥ gairikaṃ pratītaṃ kunaṭī manohvā kṣitiḥ sphaṭakī gandhakaḥ pratītaḥ khagaḥ kāsīsaṃ etairiti // 11.6-7:2 //
 
-START GRht 11.8
+etaiḥ pūrvoktaireva rase nirvyūḍhe raso rāgādi rañjanādi gṛhṇāti ādiśabdāt sāraṇaṃ ca vijñeyaṃ punarbandham upayāti bandhanamāpnoti punaḥ mṛtalohoparasādyaiḥ mṛtāśca te lohāśca dhātavaśca ta eva uparasā gandhakādyāḥ ādyaśabdāt rasā api tairnirvyūḍhaiḥ kṛtvā śṛṅkhalābījaṃ uttarottaraṃ rañjakaṃ bhavatītyarthaḥ // 11.6-7:3 //
 
-<bīja for rañjana and bandhana of mercury>  
+### 11.8
+
+\<bīja for rañjana and bandhana of mercury>  
 āyasaśalākikābhyām advandvākhyaiśca saṅkarākhyaiśca /  
-nirvyūḍhaṃ rasalohairjāraṇakarmocitaṃ bhavati // GRht_11.8 //
+nirvyūḍhaṃ rasalohairjāraṇakarmocitaṃ bhavati // 11.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasalohairiti rasā vaikrāntādayo lohā dhātavaḥ pratītās tair nirvyūḍhaṃ kiṃviśiṣṭaiḥ advandvākhyaiḥ ekātmaiḥ saṃkarairvā sarvaiḥ saṃkaro'vakare ityamaraḥ evaṃ niṣpanne bījaṃ jāraṇayogyaṃ sadityarthaḥ // GRhtCM_11.8:1 //
+rasalohairiti rasā vaikrāntādayo lohā dhātavaḥ pratītās tair nirvyūḍhaṃ kiṃviśiṣṭaiḥ advandvākhyaiḥ ekātmaiḥ saṃkarairvā sarvaiḥ saṃkaro'vakare ityamaraḥ evaṃ niṣpanne bījaṃ jāraṇayogyaṃ sadityarthaḥ // 11.8:1 //
 
-START GRht 11.9
+### 11.9
 
 bījamidaṃ raktagaṇe niṣecitaṃ tena kṛtavāpam /  
-cāritajāritamātraṃ sūtaṃ rañjayati badhnāti // GRht_11.9 //
+cāritajāritamātraṃ sūtaṃ rañjayati badhnāti // 11.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣavidhyantaramāha bījamityādi // GRhtCM_11.9:1 //
-idaṃ niṣpannabījaṃ raktagaṇe niṣecitaṃ kuryāt // GRhtCM_11.9:2 //
-punastena raktagaṇena kṛtavāpaṃ kṛto vāpo yasmin tat // GRhtCM_11.9:3 //
-punastadbījaṃ cāritajāritamātraṃ pūrvaṃ ca paścāt jāritaṃ santaṃ sūtaṃ rañjayati rāgaṃ prāpayati badhnāti ceti // GRhtCM_11.9:4 //
+viśeṣavidhyantaramāha bījamityādi // 11.9:1 //
 
-START GRht 11.10
+idaṃ niṣpannabījaṃ raktagaṇe niṣecitaṃ kuryāt // 11.9:2 //
 
-<bīja:: further processing>  
+punastena raktagaṇena kṛtavāpaṃ kṛto vāpo yasmin tat // 11.9:3 //
+
+punastadbījaṃ cāritajāritamātraṃ pūrvaṃ ca paścāt jāritaṃ santaṃ sūtaṃ rañjayati rāgaṃ prāpayati badhnāti ceti // 11.9:4 //
+
+### 11.10
+
+\<bīja:: further processing>  
 raktasnehaviśodhitamṛtaloharasādibhistu sarveṣām /  
-bījānāṃ kuru vāpaṃ raktasnehe niṣekaṃ ca // GRht_11.10 //
+bījānāṃ kuru vāpaṃ raktasnehe niṣekaṃ ca // 11.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha raktetyādi // GRhtCM_11.10:1 //
-raktasneha iti raktagaṇo dāḍimakiṃśukādikaḥ snehaḥ kaṅguṇyādīnāṃ etairviśodhitāḥ paścānmṛtā ye dhātavo rasādayaśca rasoparasāstaiḥ sarveṣāṃ bījānāṃ pūrvoktānāṃ vāpaṃ kuru rase iti śeṣaḥ vā rakte raktavarṇe snehe snehavarge niṣekaṃ ca vidhānadvayamidam // GRhtCM_11.10:2 //
+taccāha raktetyādi // 11.10:1 //
 
-START GRht 11.11
+raktasneha iti raktagaṇo dāḍimakiṃśukādikaḥ snehaḥ kaṅguṇyādīnāṃ etairviśodhitāḥ paścānmṛtā ye dhātavo rasādayaśca rasoparasāstaiḥ sarveṣāṃ bījānāṃ pūrvoktānāṃ vāpaṃ kuru rase iti śeṣaḥ vā rakte raktavarṇe snehe snehavarge niṣekaṃ ca vidhānadvayamidam // 11.10:2 //
 
-<silver:: bījas>  
+### 11.11
+
+\<silver:: bījas>  
 vaṅgābhram abhratāraṃ sitaśailamalāhatau ca sitavaṅgau /  
-raktaṃ sitatāpyahataṃ ramati nirvyūḍhavaṅgābhram // GRht_11.11 //
+raktaṃ sitatāpyahataṃ ramati nirvyūḍhavaṅgābhram // 11.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pītakriyāyāṃ bījānyuktāni atha śvetakriyāyāṃ bījānyāha vaṅgetyādi // GRhtCM_11.11:1 //
-vaṅgābhramiti vaṅgaṃ raṅgaṃ abhraṃ gaganaṃ ete bījahetave iti śeṣaḥ // GRhtCM_11.11:2 //
-punarabhratāraṃ abhraṃ gaganaṃ tāraṃ rūpyaṃ iti ca sitaṃ śvetaṃ yacchailamalaṃ śilājatu tena āhatau samyak mṛtau sitavaṅgau tāraraṅgau kāryau punaḥ raktaṃ hema sitaṃ tāraṃ tāpyaṃ mākṣikaṃ tābhyāṃ hataṃ māritaṃ kuryāt // GRhtCM_11.11:3 //
-punastāraṃ rūpyaṃ nirvyūḍhaṃ vaṅgaṃ cābhraṃ ca yatra tadevaṃvidhaṃ kuryāt // GRhtCM_11.11:4 //
-etatsarvaṃ rase tārakriyāsu yojyamityarthaḥ // GRhtCM_11.11:5 //
+pītakriyāyāṃ bījānyuktāni atha śvetakriyāyāṃ bījānyāha vaṅgetyādi // 11.11:1 //
 
-START GRht 11.12
+vaṅgābhramiti vaṅgaṃ raṅgaṃ abhraṃ gaganaṃ ete bījahetave iti śeṣaḥ // 11.11:2 //
+
+punarabhratāraṃ abhraṃ gaganaṃ tāraṃ rūpyaṃ iti ca sitaṃ śvetaṃ yacchailamalaṃ śilājatu tena āhatau samyak mṛtau sitavaṅgau tāraraṅgau kāryau punaḥ raktaṃ hema sitaṃ tāraṃ tāpyaṃ mākṣikaṃ tābhyāṃ hataṃ māritaṃ kuryāt // 11.11:3 //
+
+punastāraṃ rūpyaṃ nirvyūḍhaṃ vaṅgaṃ cābhraṃ ca yatra tadevaṃvidhaṃ kuryāt // 11.11:4 //
+
+etatsarvaṃ rase tārakriyāsu yojyamityarthaḥ // 11.11:5 //
+
+### 11.12
 
 nirvāhaṇavidhireṣaḥ prakāśito'śeṣadoṣaśamanāya /  
-bījānāmapyevaṃ ghanasatvaṃ yujyate prathamam // GRht_11.12 //
+bījānāmapyevaṃ ghanasatvaṃ yujyate prathamam // 11.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-bīje'bhrasatvaṃ pradhānamāha nirvāhaṇetyādi // GRhtCM_11.12:1 //
-eṣaḥ kimarthaḥ aśeṣadoṣaśamanāya dhātvādīnāṃ samastadoṣanāśanāyetyarthaḥ // GRhtCM_11.12:2 //
-evamamunā prakāreṇa yathā dhātunirvāhaṇavidhistathā bījānāṃ rase nirvāhaṇaṃ kuryāt sarvabījanirvāhaṇe abhrakasatvaṃ prathamaṃ nirvāhyamiti jñeyam // GRhtCM_11.12:3 //
+bīje'bhrasatvaṃ pradhānamāha nirvāhaṇetyādi // 11.12:1 //
 
-START GRht 11.13
+eṣaḥ kimarthaḥ aśeṣadoṣaśamanāya dhātvādīnāṃ samastadoṣanāśanāyetyarthaḥ // 11.12:2 //
 
-<crucible for bījanirvāhaṇa>  
+evamamunā prakāreṇa yathā dhātunirvāhaṇavidhistathā bījānāṃ rase nirvāhaṇaṃ kuryāt sarvabījanirvāhaṇe abhrakasatvaṃ prathamaṃ nirvāhyamiti jñeyam // 11.12:3 //
+
+### 11.13
+
+\<crucible for bījanirvāhaṇa>  
 chāgāsthibhasmanirmitamūṣāṃ kṛtvaiva mallakākārām /  
-dalayoge ghanarandhrāṃ ṭaṅkaṇaviṣaguñjākṛtalepām // GRht_11.13 //
+dalayoge ghanarandhrāṃ ṭaṅkaṇaviṣaguñjākṛtalepām // 11.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nirvāhaṇavidhānamāha chāgetyādi // GRhtCM_11.13:1 //
-evaṃvidhāṃ mūṣāṃ kṛtvā dhātunirvāhaṇaṃ kuryāt iti śeṣaḥ // GRhtCM_11.13:2 //
-kiṃbhūtāṃ chāgāsthibhasmanirmitamūṣāmiti chāgo bastastasyāsthīni tadbhasmanā nirmitā kṛtā yā mūṣā tām // GRhtCM_11.13:3 //
-punaḥ kiṃbhūtāṃ mallakākārāṃ gostanasadṛśīm // GRhtCM_11.13:4 //
-punaḥ kiṃviśiṣṭāṃ ghanarandhrāṃ nibiḍachidrām // GRhtCM_11.13:5 //
-punaḥ ṭaṅkaṇaviṣaguñjākṛtalepāṃ ṭaṅkaṇaṃ saubhāgyaṃ viṣaṃ saktukaṃ guñjā raktikā tābhiḥ kṛto lepo yasyāṃ sā tām // GRhtCM_11.13:6 //
-evaṃbhūtā mūṣā dalayoge patramelane kāryetyarthaḥ // GRhtCM_11.13:7 //
+nirvāhaṇavidhānamāha chāgetyādi // 11.13:1 //
 
-START GRht 12.1
+evaṃvidhāṃ mūṣāṃ kṛtvā dhātunirvāhaṇaṃ kuryāt iti śeṣaḥ // 11.13:2 //
+
+kiṃbhūtāṃ chāgāsthibhasmanirmitamūṣāmiti chāgo bastastasyāsthīni tadbhasmanā nirmitā kṛtā yā mūṣā tām // 11.13:3 //
+
+punaḥ kiṃbhūtāṃ mallakākārāṃ gostanasadṛśīm // 11.13:4 //
+
+punaḥ kiṃviśiṣṭāṃ ghanarandhrāṃ nibiḍachidrām // 11.13:5 //
+
+punaḥ ṭaṅkaṇaviṣaguñjākṛtalepāṃ ṭaṅkaṇaṃ saubhāgyaṃ viṣaṃ saktukaṃ guñjā raktikā tābhiḥ kṛto lepo yasyāṃ sā tām // 11.13:6 //
+
+evaṃbhūtā mūṣā dalayoge patramelane kāryetyarthaḥ // 11.13:7 //
+
+### 12.1
 
 atha dvandvamelanamabhidhāsyate /
 
-<Motivation für dvandvamelana>
+\<Motivation für dvandvamelana>
 
 yāvan nāṅgāṅgatayā na milanti lohāni sarvasattveṣu /  
-tāvatsarvāṅgaṃ na ca carati raso dvandvayogena // GRht_12.1 //
+tāvatsarvāṅgaṃ na ca carati raso dvandvayogena // 12.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 vācāṃ vilāsena sudhānukārī nu jagatkaroti /  
-kiṃcitsvayaṃ yatpuruṣatvameva sudhādvijihvāśritam ityadoṣaḥ // GRhtCM_12.1:1 //
+kiṃcitsvayaṃ yatpuruṣatvameva sudhādvijihvāśritam ityadoṣaḥ // 12.1:1 //
 
-atha dvandvayogaprakāramāha yāvadityādi // GRhtCM_12.1:2 //
-yāvadityavadhau // GRhtCM_12.1:3 //
-lohāni hemādīni nāgāṅgatayā bhujaṅgaśarīratayā na milanti sugamatvena ekaśarīratāṃ nāpnuvanti // GRhtCM_12.1:4 //
-keṣu sarvasattveṣu abhrādīnāṃ sāreṣu sattvasya kāṭhinyādvinopāyaṃ naikatāṃ yānti lohāni // GRhtCM_12.1:5 //
-atastāvadrasaḥ sarvāṅgaṃ na carati // GRhtCM_12.1:6 //
-kena kṛtvā satveṣu lohāni milanti dvandvayogena daradādinā vā guḍapuraṭaṅkaṇādineti // GRhtCM_12.1:7 //
+atha dvandvayogaprakāramāha yāvadityādi // 12.1:2 //
 
-START GRht 12.2
+yāvadityavadhau // 12.1:3 //
 
-<metals:: preparation for dv.~>  
+lohāni hemādīni nāgāṅgatayā bhujaṅgaśarīratayā na milanti sugamatvena ekaśarīratāṃ nāpnuvanti // 12.1:4 //
+
+keṣu sarvasattveṣu abhrādīnāṃ sāreṣu sattvasya kāṭhinyādvinopāyaṃ naikatāṃ yānti lohāni // 12.1:5 //
+
+atastāvadrasaḥ sarvāṅgaṃ na carati // 12.1:6 //
+
+kena kṛtvā satveṣu lohāni milanti dvandvayogena daradādinā vā guḍapuraṭaṅkaṇādineti // 12.1:7 //
+
+### 12.2
+
+\<metals:: preparation for dv.\~>  
 mākṣīkarasakasasyakadaradānyatamena vāpitaṃ loham /  
-saṃtyajati nibiḍabhāvaṃ satve saṃmilati sudhmātam // GRht_12.2 //
+saṃtyajati nibiḍabhāvaṃ satve saṃmilati sudhmātam // 12.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sattvamelanavidhānam āha mākṣiketyādi // GRhtCM_12.2:1 //
-lohaṃ svarṇādi // GRhtCM_12.2:2 //
-mākṣikaṃ tāpyaṃ rasakaṃ kharparikaṃ sasyakaṃ capalā daradaṃ hiṅgulaṃ etena catuṣkeṇa vā ebhyo 'nyatamenoktarasoparasena vāpitaṃ sudhmātaṃ śobhanayuktyā dhmātaṃ ca sat niviḍabhāvaṃ saṃtyajati sattve saṃmilati ca // GRhtCM_12.2:3 //
+sattvamelanavidhānam āha mākṣiketyādi // 12.2:1 //
 
-START GRht 12.3
+lohaṃ svarṇādi // 12.2:2 //
 
-<dvandvamelāpaka:: preparation>  
+mākṣikaṃ tāpyaṃ rasakaṃ kharparikaṃ sasyakaṃ capalā daradaṃ hiṅgulaṃ etena catuṣkeṇa vā ebhyo 'nyatamenoktarasoparasena vāpitaṃ sudhmātaṃ śobhanayuktyā dhmātaṃ ca sat niviḍabhāvaṃ saṃtyajati sattve saṃmilati ca // 12.2:3 //
+
+### 12.3
+
+\<dvandvamelāpaka:: preparation>  
 guḍapuraṭaṅkaṇalākṣāsarjarasair dhātakīsamāyuktaiḥ /  
-strīstanyena tu piṣṭaiḥ rasāyane dvaṃdvitaṃ yojyam // GRht_12.3 //
+strīstanyena tu piṣṭaiḥ rasāyane dvaṃdvitaṃ yojyam // 12.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha guḍetyādi // GRhtCM_12.3:1 //
-idaṃ dvaṃdvitaṃ dvaṃdvīkṛtaṃ lohaṃ sattvena militaṃ rasāyane jarāvyādhināśane yojyam // GRhtCM_12.3:2 //
-kairdvandvamelāpakaiḥ kṛtvā dvaṃdvitamityāha guḍetyādi // GRhtCM_12.3:3 //
-guḍaḥ pratītaḥ puro gugguluḥ ṭaṅkaṇaṃ saubhāgyaṃ lākṣā jatu sarjaraso rālā etaiḥ dhātakīsamāyuktaiḥ dhātakī pratītā tatsamāyuktaiḥ punaḥ strīstanyena nārīdugdhena piṣṭairmarditaiḥ etairdvandvamelāpakaiḥ kṛtvā // GRhtCM_12.3:4 //
+vidhyantaramāha guḍetyādi // 12.3:1 //
 
-START GRht 12.4
+idaṃ dvaṃdvitaṃ dvaṃdvīkṛtaṃ lohaṃ sattvena militaṃ rasāyane jarāvyādhināśane yojyam // 12.3:2 //
 
-<dvandvamelāpaka>  
+kairdvandvamelāpakaiḥ kṛtvā dvaṃdvitamityāha guḍetyādi // 12.3:3 //
+
+guḍaḥ pratītaḥ puro gugguluḥ ṭaṅkaṇaṃ saubhāgyaṃ lākṣā jatu sarjaraso rālā etaiḥ dhātakīsamāyuktaiḥ dhātakī pratītā tatsamāyuktaiḥ punaḥ strīstanyena nārīdugdhena piṣṭairmarditaiḥ etairdvandvamelāpakaiḥ kṛtvā // 12.3:4 //
+
+### 12.4
+
+\<dvandvamelāpaka>  
 ūrṇāṭaṅkaṇagirijatukarṇākṣimalendragopakarkaṭakaiḥ /  
-nārīpayasā piṣṭaiḥ sarve dvandveṣu hi milanti // GRht_12.4 //
+nārīpayasā piṣṭaiḥ sarve dvandveṣu hi milanti // 12.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sarve dvandveṣu satvaṃ prati dvandveṣu milanti ekībhavanti lohāni iti śeṣaḥ // GRhtCM_12.4:1 //
-etaiḥ kaiḥ ūrṇādibhiḥ // GRhtCM_12.4:2 //
-ūrṇā pratītā ṭaṅkaṇaṃ saubhāgyaṃ girijatu śilājatu karṇākṣimalaṃ manuṣyasya indragopako jīvaviśeṣaḥ karkaṭakaścakulīraḥ syātkulīraḥ karkaṭakaḥ ityamaraḥ etaiḥ // GRhtCM_12.4:3 //
-kiṃviśiṣṭaiḥ nārīpayasā strīdugdhena piṣṭaiḥ kalkitaiḥ trayo'pi dvandvamelāpakayogā iti // GRhtCM_12.4:4 //
+sarve dvandveṣu satvaṃ prati dvandveṣu milanti ekībhavanti lohāni iti śeṣaḥ // 12.4:1 //
 
-START GRht 12.5
+etaiḥ kaiḥ ūrṇādibhiḥ // 12.4:2 //
 
-<dva.~ of rasavaikrānta and gold => bandhana of mercury>  
+ūrṇā pratītā ṭaṅkaṇaṃ saubhāgyaṃ girijatu śilājatu karṇākṣimalaṃ manuṣyasya indragopako jīvaviśeṣaḥ karkaṭakaścakulīraḥ syātkulīraḥ karkaṭakaḥ ityamaraḥ etaiḥ // 12.4:3 //
+
+kiṃviśiṣṭaiḥ nārīpayasā strīdugdhena piṣṭaiḥ kalkitaiḥ trayo'pi dvandvamelāpakayogā iti // 12.4:4 //
+
+### 12.5
+
+\<dva.\~ of rasavaikrānta and gold => bandhana of mercury>  
 rasavaikrāntakamevaṃ milati dvandvānvitaṃ samaṃ hemnā /  
-nirvyūḍhaṃ tatsatvaṃ tena raso bandhamupayāti // GRht_12.5 //
+nirvyūḍhaṃ tatsatvaṃ tena raso bandhamupayāti // 12.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha rasetyādi // GRhtCM_12.5:1 //
-evamuktavidhānena rasavaikrāntakaṃ dvandvānvitaṃ svakīyadvandvasahitaṃ milati pṛthagbhāvaṃ tyajati // GRhtCM_12.5:2 //
-kena samaṃ hemnā saha // GRhtCM_12.5:3 //
-tadrasavaikrāntasattvaṃ hemnā saha nirvyūḍhaṃ kuryāt tena rasavaikrāntasattvahemayogena raso bandhamupayāti baddho bhavatīti // GRhtCM_12.5:4 //
+vidhyantaramāha rasetyādi // 12.5:1 //
 
-START GRht 12.6
+evamuktavidhānena rasavaikrāntakaṃ dvandvānvitaṃ svakīyadvandvasahitaṃ milati pṛthagbhāvaṃ tyajati // 12.5:2 //
 
-<dvandvamelāpaka>  
+kena samaṃ hemnā saha // 12.5:3 //
+
+tadrasavaikrāntasattvaṃ hemnā saha nirvyūḍhaṃ kuryāt tena rasavaikrāntasattvahemayogena raso bandhamupayāti baddho bhavatīti // 12.5:4 //
+
+### 12.6
+
+\<dvandvamelāpaka>  
 śastaṃ sarvadvandve girijatulelītakendragopādyaiḥ /  
-mahiṣīkarṇamalādyaiḥ syādbījaṃ ṭaṅkaṇālaviṣaiḥ // GRht_12.6 //
+mahiṣīkarṇamalādyaiḥ syādbījaṃ ṭaṅkaṇālaviṣaiḥ // 12.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha viśeṣavidhyantaramāha śastamityādi // GRhtCM_12.6:1 //
-evaṃvidhaṃ bījaṃ śastaṃ kva sarvadvandve // GRhtCM_12.6:2 //
-punaretaiḥ kṛtvā bījaṃ śastaṃ syāt // GRhtCM_12.6:3 //
-kaiḥ girijatulelītakendragopādyaiḥ girijatu śilājatu lelītako gandhakaḥ indragopaḥ surendragopo jīvaviśeṣaḥ ete ādyā yeṣāṃ taiḥ // GRhtCM_12.6:4 //
-na kevalametair mahiṣīkarṇamalādyaiśca mahiṣyāḥ karṇayormala ādyo yeṣāṃ te ādyaśabdānnāsākṣimalaṃ ca // GRhtCM_12.6:5 //
-punaṣṭaṅkaṇālaviṣaiḥ ṭaṅkaṇaṃ saubhāgyaṃ ālaṃ haritālaṃ viṣaṃ kandajaṃ etaiḥ piṣṭairdvandvamelāpaḥ syāditi punaḥ saṃbandhaḥ // GRhtCM_12.6:6 //
+atha viśeṣavidhyantaramāha śastamityādi // 12.6:1 //
 
-START GRht 12.7
+evaṃvidhaṃ bījaṃ śastaṃ kva sarvadvandve // 12.6:2 //
 
-<dvandvamelāpaka>  
+punaretaiḥ kṛtvā bījaṃ śastaṃ syāt // 12.6:3 //
+
+kaiḥ girijatulelītakendragopādyaiḥ girijatu śilājatu lelītako gandhakaḥ indragopaḥ surendragopo jīvaviśeṣaḥ ete ādyā yeṣāṃ taiḥ // 12.6:4 //
+
+na kevalametair mahiṣīkarṇamalādyaiśca mahiṣyāḥ karṇayormala ādyo yeṣāṃ te ādyaśabdānnāsākṣimalaṃ ca // 12.6:5 //
+
+punaṣṭaṅkaṇālaviṣaiḥ ṭaṅkaṇaṃ saubhāgyaṃ ālaṃ haritālaṃ viṣaṃ kandajaṃ etaiḥ piṣṭairdvandvamelāpaḥ syāditi punaḥ saṃbandhaḥ // 12.6:6 //
+
+### 12.7
+
+\<dvandvamelāpaka>  
 madhusahitairapyetaistārābhraṃ milati tāpyakanakaṃ ca /  
-eraṇḍatailaṭaṅkaṇakaṃkuṣṭhaśilendragopaistu // GRht_12.7 //
+eraṇḍatailaṭaṅkaṇakaṃkuṣṭhaśilendragopaistu // 12.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha madhvityādi // GRhtCM_12.7:1 //
-etaiḥ pūrvoktair yogaiḥ madhusahitaiḥ kṣaudrayutaiḥ tārābhraṃ rūpyagaganaṃ milati // GRhtCM_12.7:2 //
-ca punastāpyakanakaṃ mākṣikasvarṇaṃ idaṃ dvandvaṃ ca milati // GRhtCM_12.7:3 //
-na kevalaṃ pūrvoktayogair milati punaretair eraṇḍatailaṭaṅkaṇakaṅkuṣṭhaśilendragopaiśca eraṇḍatailaṃ vātārisnehaḥ ṭaṅkaṇaṃ saubhāgyaṃ kaṅkuṣṭhaṃ viraṅgaṃ śilā manohvā indragopako jīvaviśeṣaḥ etaiśca madhusahitaiḥ kṛtvā dvandvaṃ milatītyavaśyam // GRhtCM_12.7:4 //
+vidhyantaramāha madhvityādi // 12.7:1 //
 
-START GRht 12.8
+etaiḥ pūrvoktair yogaiḥ madhusahitaiḥ kṣaudrayutaiḥ tārābhraṃ rūpyagaganaṃ milati // 12.7:2 //
 
-<melāpana of mercury, gold, and abhra>  
+ca punastāpyakanakaṃ mākṣikasvarṇaṃ idaṃ dvandvaṃ ca milati // 12.7:3 //
+
+na kevalaṃ pūrvoktayogair milati punaretair eraṇḍatailaṭaṅkaṇakaṅkuṣṭhaśilendragopaiśca eraṇḍatailaṃ vātārisnehaḥ ṭaṅkaṇaṃ saubhāgyaṃ kaṅkuṣṭhaṃ viraṅgaṃ śilā manohvā indragopako jīvaviśeṣaḥ etaiśca madhusahitaiḥ kṛtvā dvandvaṃ milatītyavaśyam // 12.7:4 //
+
+### 12.8
+
+\<melāpana of mercury, gold, and abhra>  
 sūtena śuddhakanakaṃ niṣpiṣya samābhrayojitaṃ kṛtvā /  
-pādena tu pūrvoktadvandvānyatamakaṃ kalpyam // GRht_12.8 //
+pādena tu pūrvoktadvandvānyatamakaṃ kalpyam // 12.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tadvidhānamāha sūtenetyādi // GRhtCM_12.8:1 //
-prathamaṃ sūtena rasena saha śuddhakanakaṃ niṣpiṣya saṃmardya punaḥ samābhrayojitaṃ kṛtvā samaṃ ca tadabhraṃ ca tena yojitaṃ kṛtvā paścātpādena caturthāṃśavibhāgena pūrvoktadvandvānyatamakaṃ kalpyaṃ pūrvoktadvandvam eraṇḍatailādikaṃ girijatvādikaṃ ca tebhyo 'nyatamakaṃ dvandvaṃ yojyamiti // GRhtCM_12.8:2 //
+tadvidhānamāha sūtenetyādi // 12.8:1 //
 
-START GRht 12.9-10
+prathamaṃ sūtena rasena saha śuddhakanakaṃ niṣpiṣya saṃmardya punaḥ samābhrayojitaṃ kṛtvā samaṃ ca tadabhraṃ ca tena yojitaṃ kṛtvā paścātpādena caturthāṃśavibhāgena pūrvoktadvandvānyatamakaṃ kalpyaṃ pūrvoktadvandvam eraṇḍatailādikaṃ girijatvādikaṃ ca tebhyo 'nyatamakaṃ dvandvaṃ yojyamiti // 12.8:2 //
 
-<melāpana of gold and abhra>  
+### 12.9-10
+
+\<melāpana of gold and abhra>  
 rasoparasasya hemno dviguṇaṃ śuddhamākṣikaṃ dattvā /  
-svarasena kākamācyā rambhākandena mṛdnīyāt // GRht_12.9 //
+svarasena kākamācyā rambhākandena mṛdnīyāt // 12.9 //
 
 kṛtamityetatpiṇḍaṃ hemābhraṃ milati vajramūṣāyām /  
-vidhyantaramāha rasetyādi // GRhtCM_12.9:1 //
+vidhyantaramāha rasetyādi // 12.9:1 //
 
-rasoparasasya vaikrāntagandhakādermadhye śuddhamākṣikaṃ nirdoṣaṃ tāpyaṃ hemno dviguṇaṃ kanakāddviguṇitaṃ dattvā dviguṇamākṣikayutaṃ hema dattvetyarthaḥ // GRhtCM_12.9:2 //
-etadrasoparasādikaṃ kākamācyā vāyasyāḥ svarasena mṛdnīyāt mardanaṃ kuryāt // GRhtCM_12.9:3 //
-rambhākandena ca kadalīkandenāpītyarthaḥ // GRhtCM_12.9:4 //
-etatpūrvauṣadhaṃ piṇḍaṃ golākāraṃ kuryāt // GRhtCM_12.9:5 //
-itividhānena hemābhraṃ milati hematāpyaṃ ceti // GRhtCM_12.9:6 //
-kva vajramūṣāyām // GRhtCM_12.9:7 //
+rasoparasasya vaikrāntagandhakādermadhye śuddhamākṣikaṃ nirdoṣaṃ tāpyaṃ hemno dviguṇaṃ kanakāddviguṇitaṃ dattvā dviguṇamākṣikayutaṃ hema dattvetyarthaḥ // 12.9:2 //
+
+etadrasoparasādikaṃ kākamācyā vāyasyāḥ svarasena mṛdnīyāt mardanaṃ kuryāt // 12.9:3 //
+
+rambhākandena ca kadalīkandenāpītyarthaḥ // 12.9:4 //
+
+etatpūrvauṣadhaṃ piṇḍaṃ golākāraṃ kuryāt // 12.9:5 //
+
+itividhānena hemābhraṃ milati hematāpyaṃ ceti // 12.9:6 //
+
+kva vajramūṣāyām // 12.9:7 //
+
 tathāha /  
 mṛdastribhāgāḥ śaṇaladdibhāgau bhāgaśca nirdagdhatuṣopalādeḥ /  
 kiṭṭārdhabhāgaṃ parikhaṇḍya vajramūṣāṃ vidadhyātkhalu satvapāte /  
-iti // GRhtCM_12.9:8 //
+iti // 12.9:8 //
 
-START GRht 12.10
+### 12.10
 
-<melāpana of abhrasattva with diff. substances>
+\<melāpana of abhrasattva with diff. substances> raviśaśitīkṣṇairevaṃ milanti gaganādisatvāni // 12.10 //
 
-raviśaśitīkṣṇairevaṃ milanti gaganādisatvāni // GRht_12.10 //
+\*Comm. Mugdhāvabodhinī:
 
-*Comm. Mugdhāvabodhinī:
+evam amunā vidhinā raviśaśitīkṣṇaiḥ saha ravistāmraṃ śaśī rūpyaṃ tīkṣṇaṃ lohajātiḥ etaiḥ sārdhaṃ gaganādisatvāni abhrādīnāṃ sārāṇi milantīti yugmam // 12.10:1 //
 
-evam amunā vidhinā raviśaśitīkṣṇaiḥ saha ravistāmraṃ śaśī rūpyaṃ tīkṣṇaṃ lohajātiḥ etaiḥ sārdhaṃ gaganādisatvāni abhrādīnāṃ sārāṇi milantīti yugmam // GRhtCM_12.10:1 //
+### 12.11
 
-START GRht 12.11
-
-<melāpana for saṅkarabījas>  
+\<melāpana for saṅkarabījas>  
 saṅkarabījānāmapi vidhānamityādi gaganasatvayogena /  
-mākṣīkayogādanyaṃ yojyamavaśyaṃ tu sarvatra // GRht_12.11 //
+mākṣīkayogādanyaṃ yojyamavaśyaṃ tu sarvatra // 12.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrasatvasyādhikāramāha saṃkaretyādi // GRhtCM_12.11:1 //
-saṅkarabījānāmapi vidhānaṃ kartavyārthopadeśa iti yāvat // GRhtCM_12.11:2 //
-ityādi pūrvoktaṃ tu punaḥ gaganasatvayogena abhrakasattvena sārdhaṃ mākṣīkayogād anyaṃ yojyaṃ abhrasatvena saha mākṣīkaṃ na syāditi vyaktiḥ // GRhtCM_12.11:3 //
+abhrasatvasyādhikāramāha saṃkaretyādi // 12.11:1 //
 
-START GRht 12.12
+saṅkarabījānāmapi vidhānaṃ kartavyārthopadeśa iti yāvat // 12.11:2 //
+
+ityādi pūrvoktaṃ tu punaḥ gaganasatvayogena abhrakasattvena sārdhaṃ mākṣīkayogād anyaṃ yojyaṃ abhrasatvena saha mākṣīkaṃ na syāditi vyaktiḥ // 12.11:3 //
+
+### 12.12
 
 kāntamukhaṃ sarveṣāṃ sattvānāṃ melakaṃ prathamam /  
-pūrvoktakalkasahitaṃ mākṣīkamṛtanāgatālaśilam // GRht_12.12 //
+pūrvoktakalkasahitaṃ mākṣīkamṛtanāgatālaśilam // 12.12 //
 
 iti paramahaṃsaparivrājakācāryaśrīmadgovindabhagavatpādaviracite rasahṛdayatantre dvandvādhikārātmako dvādaśo'vabodhaḥ //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kāntetyādi // GRhtCM_12.12:1 //
+kāntetyādi // 12.12:1 //
+
 mākṣikeṇa mṛtaṃ yannāgaṃ tālaṃ haritālaṃ śilā manohvā ca tattathā pūrvoktakalkasahitaṃ yatkalkaṃ rasoparasādīnāṃ tena sahitaṃ yuktaṃ kāntamukhaṃ yathā /  
 abhāve'bhrakasattvasya kāntasattvaṃ pradāpayet /  
 kāntasatvasya vābhāve tīkṣṇalohaṃ tu dāpayet /  
-iti // GRhtCM_12.12:2 //
+iti // 12.12:2 //
 
-START GRht 13.1
+### 13.1
 
 mākṣīkakāntatīkṣṇaṃ tīkṣṇaṃ mākṣīkam abhrakaṃ bījam /  
-mākṣīkakāntaśulbaṃ tīkṣṇābhrakaṃ mahābījam // GRht_13.1 //
+mākṣīkakāntaśulbaṃ tīkṣṇābhrakaṃ mahābījam // 13.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 madhuni mādhava eva madhuvrataḥ prakurute mudito madhuraṃ ravam /  
-vararavo'pi satāṃ ca samāgamaṃ śabalatā kimupaiti na cārutām // GRhtCM_13.1:1 //
+vararavo'pi satāṃ ca samāgamaṃ śabalatā kimupaiti na cārutām // 13.1:1 //
 
-saṃkarabījānāṃ madhye mahābījasaṃjñānyāha mākṣiketyādi // GRhtCM_13.1:2 //
-etattrikaṃ mahābījaṃ kimetat mākṣīkakāntatīkṣṇaṃ mākṣīkakāntaśulbaṃ tīkṣṇābhrakaṃ ca mākṣīkaṃ tāpyaṃ kāntaṃ cumbakaṃ śulbaṃ tāmraṃ tīkṣṇaṃ lohajātir abhrakaṃ gaganaṃ etattritayaṃ bījaṃ mahābījaṃ etattritrimukhaṃ pratyekaṃ mahāsaṃjñam // GRhtCM_13.1:3 //
+saṃkarabījānāṃ madhye mahābījasaṃjñānyāha mākṣiketyādi // 13.1:2 //
+
+etattrikaṃ mahābījaṃ kimetat mākṣīkakāntatīkṣṇaṃ mākṣīkakāntaśulbaṃ tīkṣṇābhrakaṃ ca mākṣīkaṃ tāpyaṃ kāntaṃ cumbakaṃ śulbaṃ tāmraṃ tīkṣṇaṃ lohajātir abhrakaṃ gaganaṃ etattritayaṃ bījaṃ mahābījaṃ etattritrimukhaṃ pratyekaṃ mahāsaṃjñam // 13.1:3 //
+
 viśeṣo'tra /  
 bījapākaṃ pravakṣyāmi jāraṇārthaṃ rasasya tu /  
 sūtrakramo'yaṃ bījena samajīrṇena śudhyati /  
-iti // GRhtCM_13.1:4 //
+iti // 13.1:4 //
 
-avāntaratvena ca pratyekaṃ dravyaṃ bījasaṃjñābhimatam // GRhtCM_13.1:5 //
+avāntaratvena ca pratyekaṃ dravyaṃ bījasaṃjñābhimatam // 13.1:5 //
 
-START GRht 13.2
+### 13.2
 
 mākṣīkakāntaśulbaṃ śulbābhrakamākṣikaṃ cāpi /  
-kāntābhrakamākṣīkaṃ tāpyakaśulbābhrakaṃ mahābījam // GRht_13.2 //
+kāntābhrakamākṣīkaṃ tāpyakaśulbābhrakaṃ mahābījam // 13.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha mākṣīketyādi // GRhtCM_13.2:1 //
-mākṣīkakāntaśulbaṃ mākṣīkaṃ tāpyaṃ kāntaṃ cumbakaṃ śulbaṃ tāmraṃ etadapi mahābījaṃ jñeyam // GRhtCM_13.2:2 //
-punaḥ śulbābhrakamākṣīkaṃ punaḥ kāntābhrakamākṣīkaṃ kāntaṃ kāntapāṣāṇaṃ abhrakaṃ gaganaṃ mākṣīkaṃ tāpyaṃ tathā tāpyakaśulbābhrakaṃ etadapi ca mahābījaṃ jñeyamiti // GRhtCM_13.2:3 //
+taccāha mākṣīketyādi // 13.2:1 //
 
-START GRht 13.3
+mākṣīkakāntaśulbaṃ mākṣīkaṃ tāpyaṃ kāntaṃ cumbakaṃ śulbaṃ tāmraṃ etadapi mahābījaṃ jñeyam // 13.2:2 //
+
+punaḥ śulbābhrakamākṣīkaṃ punaḥ kāntābhrakamākṣīkaṃ kāntaṃ kāntapāṣāṇaṃ abhrakaṃ gaganaṃ mākṣīkaṃ tāpyaṃ tathā tāpyakaśulbābhrakaṃ etadapi ca mahābījaṃ jñeyamiti // 13.2:3 //
+
+### 13.3
 
 mākṣīkatīkṣṇaśulbaṃ tīkṣṇaśulbābhrakaṃ mahābījam /  
-mākṣīkakāntakanakaṃ kanakāruṇamākṣikaṃ mahābījam // GRht_13.3 //
+mākṣīkakāntakanakaṃ kanakāruṇamākṣikaṃ mahābījam // 13.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha mākṣīketyādi // GRhtCM_13.3:1 //
-mākṣīkatīkṣṇaśulbaṃ mākṣikaṃ tāpyaṃ tīkṣṇaṃ sāralohajātiḥ śulbaṃ tāmram // GRhtCM_13.3:2 //
-punastīkṣṇaśulbābhrakaṃ tīkṣṇaṃ sāraṃ śulbaṃ tāmraṃ abhrakaṃ gaganam // GRhtCM_13.3:3 //
-punarmākṣīkakāntakanakaṃ mākṣīkaṃ tāpyaṃ kāntaṃ kāntapāṣāṇaṃ kanakaṃ svarṇam // GRhtCM_13.3:4 //
-punaḥ kanakāruṇamākṣikaṃ kanakaṃ svarṇaṃ aruṇaṃ tāmraṃ mākṣikaṃ svarṇamākṣikaṃ ceti catuṣṭayaṃ mahābījaṃ pravarabījam ityarthaḥ // GRhtCM_13.3:5 //
-caturṇāṃ pratyekaṃ mahābījasaṃjñeti // GRhtCM_13.3:6 //
+taccāha mākṣīketyādi // 13.3:1 //
 
-START GRht 13.4
+mākṣīkatīkṣṇaśulbaṃ mākṣikaṃ tāpyaṃ tīkṣṇaṃ sāralohajātiḥ śulbaṃ tāmram // 13.3:2 //
+
+punastīkṣṇaśulbābhrakaṃ tīkṣṇaṃ sāraṃ śulbaṃ tāmraṃ abhrakaṃ gaganam // 13.3:3 //
+
+punarmākṣīkakāntakanakaṃ mākṣīkaṃ tāpyaṃ kāntaṃ kāntapāṣāṇaṃ kanakaṃ svarṇam // 13.3:4 //
+
+punaḥ kanakāruṇamākṣikaṃ kanakaṃ svarṇaṃ aruṇaṃ tāmraṃ mākṣikaṃ svarṇamākṣikaṃ ceti catuṣṭayaṃ mahābījaṃ pravarabījam ityarthaḥ // 13.3:5 //
+
+caturṇāṃ pratyekaṃ mahābījasaṃjñeti // 13.3:6 //
+
+### 13.4
 
 mākṣīkatīkṣṇatāraṃ tārāruṇamākṣikaṃ caivam /  
-kāntaṃ tu śulbatāpyaṃ śulbābhratāpyakāṃcanaṃ cāpi // GRht_13.4 //
+kāntaṃ tu śulbatāpyaṃ śulbābhratāpyakāṃcanaṃ cāpi // 13.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha mākṣīkatīkṣṇatāramiti // GRhtCM_13.4:1 //
-mākṣīkaṃ tāpyaṃ tīkṣṇaṃ sāraṃ tāraṃ rūpyam // GRhtCM_13.4:2 //
-punastārāruṇamākṣikaṃ evamuktavidhānena idamapi tāraṃ rūpyaṃ aruṇaṃ tāmraṃ mākṣīkaṃ tāpyam // GRhtCM_13.4:3 //
-punaḥ kānte cumbake'bhivyāpake adhikaraṇe śulbaṃ tāmraṃ tāpyaṃ svarṇamākṣikaṃ yat prayuktam // GRhtCM_13.4:4 //
-apīti niścayena // GRhtCM_13.4:5 //
-śulbābhratāpyakāñcanaṃ vā śulbaṃ tāmraṃ abhraṃ gaganaṃ tāpyaṃ svarṇamākṣikaṃ kāñcanaṃ hema etaccatuṣṭayamapi mahābījaṃ jñeyam // GRhtCM_13.4:6 //
-mahābījasaṃbandhaḥ pratyekamiti vyaktiḥ // GRhtCM_13.4:7 //
+taccāha mākṣīkatīkṣṇatāramiti // 13.4:1 //
 
-START GRht 13.5
+mākṣīkaṃ tāpyaṃ tīkṣṇaṃ sāraṃ tāraṃ rūpyam // 13.4:2 //
+
+punastārāruṇamākṣikaṃ evamuktavidhānena idamapi tāraṃ rūpyaṃ aruṇaṃ tāmraṃ mākṣīkaṃ tāpyam // 13.4:3 //
+
+punaḥ kānte cumbake'bhivyāpake adhikaraṇe śulbaṃ tāmraṃ tāpyaṃ svarṇamākṣikaṃ yat prayuktam // 13.4:4 //
+
+apīti niścayena // 13.4:5 //
+
+śulbābhratāpyakāñcanaṃ vā śulbaṃ tāmraṃ abhraṃ gaganaṃ tāpyaṃ svarṇamākṣikaṃ kāñcanaṃ hema etaccatuṣṭayamapi mahābījaṃ jñeyam // 13.4:6 //
+
+mahābījasaṃbandhaḥ pratyekamiti vyaktiḥ // 13.4:7 //
+
+### 13.5
 
 kāntendusasyatāpyaṃ kāntābhrakatīkṣṇamākṣikaṃ caiva /  
-hemābhraśulbatāpyaṃ hemābhrakaśulbamākṣikaṃ vāpi // GRht_13.5 //
+hemābhraśulbatāpyaṃ hemābhrakaśulbamākṣikaṃ vāpi // 13.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha kāntendusasyatāpyamiti // GRhtCM_13.5:1 //
-kāntaṃ kāntapāṣāṇaṃ industāraṃ sasyaṃ capalā tāpyaṃ svarṇamākṣikaṃ ceti // GRhtCM_13.5:2 //
-punaḥ kāntābhrakatīkṣṇamākṣikaṃ tathā hemābhraśulbatāpyaṃ punarhemābhrakaśulbamākṣikaṃ vā hema kanakaṃ abhrakaṃ gaganaṃ śulbaṃ tāmraṃ mākṣīkaṃ tāpyaṃ etaccatuṣṭayamapi mahābījaṃ jñeyam // GRhtCM_13.5:3 //
-pratyekadravye bījasaṃjñā ceti dhvanyarthaḥ // GRhtCM_13.5:4 //
+taccāha kāntendusasyatāpyamiti // 13.5:1 //
 
-START GRht 13.6
+kāntaṃ kāntapāṣāṇaṃ industāraṃ sasyaṃ capalā tāpyaṃ svarṇamākṣikaṃ ceti // 13.5:2 //
 
-kāntābhraśulbatāpyaṃ saṅkarabījaṃ catuḥṣaṣṭiḥ // GRht_13.6 //
+punaḥ kāntābhrakatīkṣṇamākṣikaṃ tathā hemābhraśulbatāpyaṃ punarhemābhrakaśulbamākṣikaṃ vā hema kanakaṃ abhrakaṃ gaganaṃ śulbaṃ tāmraṃ mākṣīkaṃ tāpyaṃ etaccatuṣṭayamapi mahābījaṃ jñeyam // 13.5:3 //
 
-*Comm. Mugdhāvabodhinī:
+pratyekadravye bījasaṃjñā ceti dhvanyarthaḥ // 13.5:4 //
 
-taccāha kāntetyādi // GRhtCM_13.6:1 //
-kāntābhraśulbatāpyaṃ kāntaṃ cumbakaṃ abhrakaṃ gaganaṃ śulbaṃ tāmraṃ tāpyaṃ mākṣikaṃ ityapi mahābījam // GRhtCM_13.6:2 //
-eteṣāṃ mahābījānāṃ cet saṃkarabījaṃ pratyekaṃ dravyasya bījasaṃjñā sā tarhi catuḥṣaṣṭipramāṇā syādityarthaḥ // GRhtCM_13.6:3 //
+### 13.6
 
-START GRht 13.7
+kāntābhraśulbatāpyaṃ saṅkarabījaṃ catuḥṣaṣṭiḥ // 13.6 //
 
-<mahābīja:: production>  
+\*Comm. Mugdhāvabodhinī:
+
+taccāha kāntetyādi // 13.6:1 //
+
+kāntābhraśulbatāpyaṃ kāntaṃ cumbakaṃ abhrakaṃ gaganaṃ śulbaṃ tāmraṃ tāpyaṃ mākṣikaṃ ityapi mahābījam // 13.6:2 //
+
+eteṣāṃ mahābījānāṃ cet saṃkarabījaṃ pratyekaṃ dravyasya bījasaṃjñā sā tarhi catuḥṣaṣṭipramāṇā syādityarthaḥ // 13.6:3 //
+
+### 13.7
+
+\<mahābīja:: production>  
 sarveṣāṃ bījānāmādau kṛtvā yathoktasaṃyogam /  
-śatavāpyaṃ yadvahnau drāvitaṃ hi bījaṃ viśuddhamidaṃ // GRht_13.7 //
+śatavāpyaṃ yadvahnau drāvitaṃ hi bījaṃ viśuddhamidaṃ // 13.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-bījavidhānam āha sarveṣām ityādi // GRhtCM_13.7:1 //
-ādau prathamaṃ sarveṣāṃ bījānāṃ yathoktaṃ saṃyogaṃ catuḥṣaṣṭīnāṃ uktasaṃjñānāṃ dravyāṇāṃ saṃyogaṃ ekatrīkaraṇaṃ kṛtvā yadekatrīkṛtaṃ vahnau drāvitaṃ bhavati tatsarvaṃ śatavāpyaṃ bījaṃ siddhaṃ prayatnena syāditi śabdārthaḥ // GRhtCM_13.7:2 //
+bījavidhānam āha sarveṣām ityādi // 13.7:1 //
 
-START GRht 13.8
+ādau prathamaṃ sarveṣāṃ bījānāṃ yathoktaṃ saṃyogaṃ catuḥṣaṣṭīnāṃ uktasaṃjñānāṃ dravyāṇāṃ saṃyogaṃ ekatrīkaraṇaṃ kṛtvā yadekatrīkṛtaṃ vahnau drāvitaṃ bhavati tatsarvaṃ śatavāpyaṃ bījaṃ siddhaṃ prayatnena syāditi śabdārthaḥ // 13.7:2 //
 
-<cāraṇa, garbha- and bāhyadruti necessary for bandhana>  
+### 13.8
+
+\<cāraṇa, garbha- and bāhyadruti necessary for bandhana>  
 na patati yadi ghanasatvaṃ garbhe no vā dravanti bījāni /  
-na ca bāhyadrutiyogastatkathamiha badhyate sūtaḥ // GRht_13.8 //
+na ca bāhyadrutiyogastatkathamiha badhyate sūtaḥ // 13.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sūtabandhane hetūnāha netyādi // GRhtCM_13.8:1 //
-yadi garbhe rasodare ghanasattvaṃ abhrakasāraṃ na patati na prāpnoti vā garbhe bījāni asminnadhyāye abhihitāni mākṣikakāntaśulbādīni yāvanno dravanti ca punarbāhyadrutistasyā yogo rase drutimelanaṃ na syāt tattasmāddhetoḥ sūta ihāsyāṃ kriyāyāmasatyāṃ kathaṃ badhyate ghanatvaṃ dhatte // GRhtCM_13.8:2 //
-garbhadrutibāhyadrutibhyāṃ sūto badhyate niyatamityabhiprāyaḥ // GRhtCM_13.8:3 //
+sūtabandhane hetūnāha netyādi // 13.8:1 //
 
-START GRht 14.1
+yadi garbhe rasodare ghanasattvaṃ abhrakasāraṃ na patati na prāpnoti vā garbhe bījāni asminnadhyāye abhihitāni mākṣikakāntaśulbādīni yāvanno dravanti ca punarbāhyadrutistasyā yogo rase drutimelanaṃ na syāt tattasmāddhetoḥ sūta ihāsyāṃ kriyāyāmasatyāṃ kathaṃ badhyate ghanatvaṃ dhatte // 13.8:2 //
 
-<production of gold:: preparing the mercury>
+garbhadrutibāhyadrutibhyāṃ sūto badhyate niyatamityabhiprāyaḥ // 13.8:3 //
+
+### 14.1
+
+\<production of gold:: preparing the mercury>
 
 samād adhi ca yajjīrṇaṃ bījaṃ tenaiva cāvartatā kāryā /  
-kartavyaṃ tatkaraṇaṃ yasmātkhalu jāyate hema // GRht_14.1 //
+kartavyaṃ tatkaraṇaṃ yasmātkhalu jāyate hema // 14.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 śaradi śāradamegho varṣati varṣāsu vārṣiko vārdaḥ /  
-madhusamaye parapuṣṭaḥ pravarajavaḥ śobhate satatam // GRhtCM_14.1:1 //
+madhusamaye parapuṣṭaḥ pravarajavaḥ śobhate satatam // 14.1:1 //
 
-bījajāraṇātkiṃ bhavati tadāha samādītyādi // GRhtCM_14.1:2 //
-samaṃ sūtatulyaṃ adhiśabdād aparimitaṃ samādadhikaṃ yajjīrṇaṃ jāraṇamāptaṃ bījaṃ niṣpannabījaṃ tenaiva jīrṇena bījena saha āvartatā kāryā āvarta iti āvartaḥ // GRhtCM_14.1:3 //
-kiṃ tat yasmādvidhānāddhema kanakaṃ jāyate khalu niścayena tatkaraṇaṃ tasya vidhānasya karaṇam // GRhtCM_14.1:4 //
-samādijīrṇasya sūtasya rūpyādiṣu prayogātkanakaṃ bhavediti vyaktiḥ // GRhtCM_14.1:5 //
+bījajāraṇātkiṃ bhavati tadāha samādītyādi // 14.1:2 //
 
-START GRht 14.2-9
+samaṃ sūtatulyaṃ adhiśabdād aparimitaṃ samādadhikaṃ yajjīrṇaṃ jāraṇamāptaṃ bījaṃ niṣpannabījaṃ tenaiva jīrṇena bījena saha āvartatā kāryā āvarta iti āvartaḥ // 14.1:3 //
 
-<rasabīja:: production>  
+kiṃ tat yasmādvidhānāddhema kanakaṃ jāyate khalu niścayena tatkaraṇaṃ tasya vidhānasya karaṇam // 14.1:4 //
+
+samādijīrṇasya sūtasya rūpyādiṣu prayogātkanakaṃ bhavediti vyaktiḥ // 14.1:5 //
+
+### 14.2-9
+
+\<rasabīja:: production>  
 pradrāvya śastrapātre gandhapādena sūtakaṃ dadyāt /  
-svarasena cauṣadhīnāṃ vaṭikāṃ niṣpiṣya kurvīta // GRht_14.2 //
+svarasena cauṣadhīnāṃ vaṭikāṃ niṣpiṣya kurvīta // 14.2 //
 
 saṃsthāpya lohaphalake chāyāśuṣkāṃ tu tāṃ vaṭikām /  
-laghulohakaṭorikayā sthagayitvā lepayetsudṛḍham // GRht_14.3 //
+laghulohakaṭorikayā sthagayitvā lepayetsudṛḍham // 14.3 //
 
 lavaṇārdramṛdā liptāṃ sudṛḍhaṃ kurvīta dhūmrarodhāya /  
-dattvā sudṛḍhāṃgārān bhastrādvayavahninaiva nirdhūme // GRht_14.4 //
+dattvā sudṛḍhāṃgārān bhastrādvayavahninaiva nirdhūme // 14.4 //
 
 tāvadyāvaddhmātā raktābhā khoṭikā bhavati /  
-apanīya tato'ṅgārān svabhāvaśītāṃ kaṭorikāṃ matvā // GRht_14.5 //
+apanīya tato'ṅgārān svabhāvaśītāṃ kaṭorikāṃ matvā // 14.5 //
 
 utkhanyotkhanya tataḥ kaṭorikāyā raso grāhyaḥ /  
-eṣaḥ mṛtasūtarājo golakavadbhavati ca sa sukhādhmātaḥ // GRht_14.6 //
+eṣaḥ mṛtasūtarājo golakavadbhavati ca sa sukhādhmātaḥ // 14.6 //
 
 śikhigalatām ekaraso'tidhmātaḥ kācaṭaṃkaṇataḥ /  
-triguṇaṃ vaṅgaṃ dadyātkrameṇa nāgam alpālpadānena // GRht_14.7 //
+triguṇaṃ vaṅgaṃ dadyātkrameṇa nāgam alpālpadānena // 14.7 //
 
 paścāddhemnā yojyaṃ rasabījaṃ sūtabandhakaram /  
-sūtamāraṇavidhānam āha pradrāvyetyādi // GRhtCM_14.2-7:1 //
+sūtamāraṇavidhānam āha pradrāvyetyādi // 14.2-7:1 //
 
-śastrapātre tīkṣṇamayapātre aupaśleṣike'dhikaraṇe saptamī // GRhtCM_14.2-7:2 //
-gandhapādena gandhasya turyāṃśavibhāgena sūtakaṃ dadyāt tatpātroparibhāge dattaṃ pradrāvya vahninā iti śeṣaḥ // GRhtCM_14.2-7:3 //
+śastrapātre tīkṣṇamayapātre aupaśleṣike'dhikaraṇe saptamī // 14.2-7:2 //
+
+gandhapādena gandhasya turyāṃśavibhāgena sūtakaṃ dadyāt tatpātroparibhāge dattaṃ pradrāvya vahninā iti śeṣaḥ // 14.2-7:3 //
+
 punaḥ oṣadhīnāṃ svarasena auṣadhyo granthāntare yathā /  
 mṛdnīyātkhalu tāvat piṣṭamañjanasadṛśaṃ bhavedyāvat /  
 tadanu ca niyāmakānāṃ śatāvarīkandukīsudhādīnām /  
-iti // GRhtCM_14.2-7:4 //
+iti // 14.2-7:4 //
 
-śatāvaryādīnāṃ svakīyarasena niṣpiṣya pramardya vaṭikāṃ badarākarāṃ kurvīteti // GRhtCM_14.2-7:5 //
-taccāha saṃsthāpyetyādi // GRhtCM_14.2-7:6 //
-tāṃ pūrvoktāṃ vaṭikāṃ chāyāśuṣkāṃ lohaphalake śastrapātre saṃsthāpya punaḥ laghulohakaṭorikayā pūrvoktalohaphalakāt laghvī yā lohakaṭorikā tayā sthagayitvā ācchādya dṛḍhaṃ gāḍhaṃ yathā syāttathā lepayet vakṣyamāṇeneti śeṣaḥ // GRhtCM_14.2-7:7 //
-taccāha lavaṇetyādi // GRhtCM_14.2-7:8 //
-tāṃ pūrvoditāṃ laghulohakaṭorikāṃ sudṛḍhaṃ yathā syāttathā lavaṇārdramṛdā lavaṇena saindhavādinā yutā yā ārdrā jalasiktā mṛt tayā liptāṃ kurvīta // GRhtCM_14.2-7:9 //
-kimarthaṃ dhūmrarodhāya yathā yantrādbahirdhūmodgamo na syāt // GRhtCM_14.2-7:10 //
-punaḥ sudṛḍhāṅgārān khadirādīnāṃ dattvā bhastrādvayavahninā khalu dvayāgninā dhamyād iti agrimaślokasaṃbandhāt // GRhtCM_14.2-7:11 //
-kva sati nirdhūme sati rase dhūmaniḥsaraṇavarjite sati // GRhtCM_14.2-7:12 //
-taccāha tāvadityādi // GRhtCM_14.2-7:13 //
-sandhiliptā pūrvoktā lohaśarāvikā tāvadavadhau dhmātā kāryā yāvatkālapramāṇaṃ raktābhā raktadyutiyuktā khoṭikā bhavati khoṭasyeva ākṛtiryasyāḥ sā khoṭikā // GRhtCM_14.2-7:14 //
-tato'nantaraṃ kaṭorikāṃ svabhāvaśītalāṃ svato himāṃ matvā jñātvā punaraṅgārānapanīya apasārya kaṭorikāmutkhanya raso grāhya iti śeṣaḥ āgamiślokasaṃbandhāt // GRhtCM_14.2-7:15 //
-taccāha utkhanyetyādi // GRhtCM_14.2-7:16 //
-tato'nantaraṃ laghulohakaṭorikāṃ pūrvavarṇitāṃ utkhanyotkhanya prabalatvenotpāṭya rasaḥ sūto grāhyaḥ // GRhtCM_14.2-7:17 //
-utkhanyotkhanyeti kaṭhinataratvādvā atyādareṇa vīpsā // GRhtCM_14.2-7:18 //
-kutaḥ kaṭorikāsakāśāt eṣa itthamutpanno mṛtasūtarājo jñeyaḥ // GRhtCM_14.2-7:19 //
-sa ca sukhādhmātaḥ san golakavadbhavati vajramūṣāyāṃ iti śeṣaḥ // GRhtCM_14.2-7:20 //
-kācaḥ pratītaḥ ṭaṅkaṇaṃ saubhāgyaṃ tataḥ raso 'ti maryādāmatikramya dhmātaḥ san ekaraso bhavati samarasa ityarthaḥ // GRhtCM_14.2-7:21 //
-keṣāṃ śikhigalatāṃ śikhini galantīti vigrahaḥ śikhigalatāṃ dhātūnāṃ evaṃ galite rase triguṇaṃ vaṅgaṃ raṅgaṃ dadyāt tato vaṅgadānānantaraṃ krameṇa alpamalpadānena nāgaṃ sīsakaṃ ca dadyāditi // GRhtCM_14.2-7:22 //
-taccāha paścādityādi // GRhtCM_14.2-7:23 //
-paścāt triguṇasīsakadānānantaraṃ hemnā kanakena saha rasabījaṃ mahābījaṃ yojyaṃ hemnā sārdhaṃ mahābījaṃ kīdṛgbhavati // GRhtCM_14.2-7:24 //
+śatāvaryādīnāṃ svakīyarasena niṣpiṣya pramardya vaṭikāṃ badarākarāṃ kurvīteti // 14.2-7:5 //
 
-START GRht 14.8-9
+taccāha saṃsthāpyetyādi // 14.2-7:6 //
 
-<mercury:: māraṇa>
+tāṃ pūrvoktāṃ vaṭikāṃ chāyāśuṣkāṃ lohaphalake śastrapātre saṃsthāpya punaḥ laghulohakaṭorikayā pūrvoktalohaphalakāt laghvī yā lohakaṭorikā tayā sthagayitvā ācchādya dṛḍhaṃ gāḍhaṃ yathā syāttathā lepayet vakṣyamāṇeneti śeṣaḥ // 14.2-7:7 //
 
-tālakasūtenāpi ca kṛtvā vaṭikāṃ niyāmakauṣadhibhiḥ // GRht_14.8 //
+taccāha lavaṇetyādi // 14.2-7:8 //
+
+tāṃ pūrvoditāṃ laghulohakaṭorikāṃ sudṛḍhaṃ yathā syāttathā lavaṇārdramṛdā lavaṇena saindhavādinā yutā yā ārdrā jalasiktā mṛt tayā liptāṃ kurvīta // 14.2-7:9 //
+
+kimarthaṃ dhūmrarodhāya yathā yantrādbahirdhūmodgamo na syāt // 14.2-7:10 //
+
+punaḥ sudṛḍhāṅgārān khadirādīnāṃ dattvā bhastrādvayavahninā khalu dvayāgninā dhamyād iti agrimaślokasaṃbandhāt // 14.2-7:11 //
+
+kva sati nirdhūme sati rase dhūmaniḥsaraṇavarjite sati // 14.2-7:12 //
+
+taccāha tāvadityādi // 14.2-7:13 //
+
+sandhiliptā pūrvoktā lohaśarāvikā tāvadavadhau dhmātā kāryā yāvatkālapramāṇaṃ raktābhā raktadyutiyuktā khoṭikā bhavati khoṭasyeva ākṛtiryasyāḥ sā khoṭikā // 14.2-7:14 //
+
+tato'nantaraṃ kaṭorikāṃ svabhāvaśītalāṃ svato himāṃ matvā jñātvā punaraṅgārānapanīya apasārya kaṭorikāmutkhanya raso grāhya iti śeṣaḥ āgamiślokasaṃbandhāt // 14.2-7:15 //
+
+taccāha utkhanyetyādi // 14.2-7:16 //
+
+tato'nantaraṃ laghulohakaṭorikāṃ pūrvavarṇitāṃ utkhanyotkhanya prabalatvenotpāṭya rasaḥ sūto grāhyaḥ // 14.2-7:17 //
+
+utkhanyotkhanyeti kaṭhinataratvādvā atyādareṇa vīpsā // 14.2-7:18 //
+
+kutaḥ kaṭorikāsakāśāt eṣa itthamutpanno mṛtasūtarājo jñeyaḥ // 14.2-7:19 //
+
+sa ca sukhādhmātaḥ san golakavadbhavati vajramūṣāyāṃ iti śeṣaḥ // 14.2-7:20 //
+
+kācaḥ pratītaḥ ṭaṅkaṇaṃ saubhāgyaṃ tataḥ raso 'ti maryādāmatikramya dhmātaḥ san ekaraso bhavati samarasa ityarthaḥ // 14.2-7:21 //
+
+keṣāṃ śikhigalatāṃ śikhini galantīti vigrahaḥ śikhigalatāṃ dhātūnāṃ evaṃ galite rase triguṇaṃ vaṅgaṃ raṅgaṃ dadyāt tato vaṅgadānānantaraṃ krameṇa alpamalpadānena nāgaṃ sīsakaṃ ca dadyāditi // 14.2-7:22 //
+
+taccāha paścādityādi // 14.2-7:23 //
+
+paścāt triguṇasīsakadānānantaraṃ hemnā kanakena saha rasabījaṃ mahābījaṃ yojyaṃ hemnā sārdhaṃ mahābījaṃ kīdṛgbhavati // 14.2-7:24 //
+
+### 14.8-9
+
+\<mercury:: māraṇa> tālakasūtenāpi ca kṛtvā vaṭikāṃ niyāmakauṣadhibhiḥ // 14.8 //
 
 evaṃ nigṛhya dhūmaṃ sudhiyā rasamāraṇaṃ kāryam /  
-rasabandhakaraṃ pāradabandhapradaṃ ca punaḥ tālakaṃ haritālaṃ sūto rasaḥ tenāpi niyāmakauṣadhibhiśca śatāvaryādibhiḥ pūrvoktābhir guṭikāṃ kṛtvā nigṛhya dhūmaṃ rundhitadhūmaṃ yathā syāttathā sudhiyā matimatā rasajñena evamamunā vidhinā rasamāraṇaṃ kāryaṃ pāradabandhaḥ kārya ityarthaḥ // GRhtCM_14.8:1 //
+rasabandhakaraṃ pāradabandhapradaṃ ca punaḥ tālakaṃ haritālaṃ sūto rasaḥ tenāpi niyāmakauṣadhibhiśca śatāvaryādibhiḥ pūrvoktābhir guṭikāṃ kṛtvā nigṛhya dhūmaṃ rundhitadhūmaṃ yathā syāttathā sudhiyā matimatā rasajñena evamamunā vidhinā rasamāraṇaṃ kāryaṃ pāradabandhaḥ kārya ityarthaḥ // 14.8:1 //
 
-START GRht 14.9
+### 14.9
 
-<mercury:: māraṇa>  
+\<mercury:: māraṇa>  
 athavā śilayā sūto mākṣikayogena vā siddhaḥ /  
-jāyeta śuklavarṇo dhūmarodhena tābhyāṃ vā // GRht_14.9 //
+jāyeta śuklavarṇo dhūmarodhena tābhyāṃ vā // 14.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha athavetyādi // GRhtCM_14.9:1 //
-athavā vidhyantare śilayā manohvayā kṛtvā vā mākṣikayogena tāpyasaṃyogaṃ kṛtvā sādhitastālakayogavat sūto rasaḥ śuklavarṇo jayeta // GRhtCM_14.9:2 //
-kena dhūmarodhena saindhavārdramṛdā lepena vā tābhyāṃ śilāmākṣikābhyām ubhābhyāṃ tālakayogavat sādhitaḥ san sūtaḥ śuklavarṇo bhaved iti // GRhtCM_14.9:3 //
+anyaccāha athavetyādi // 14.9:1 //
 
-START GRht 14.10
+athavā vidhyantare śilayā manohvayā kṛtvā vā mākṣikayogena tāpyasaṃyogaṃ kṛtvā sādhitastālakayogavat sūto rasaḥ śuklavarṇo jayeta // 14.9:2 //
 
-<mercury:: mṛta:: medic. use>  
+kena dhūmarodhena saindhavārdramṛdā lepena vā tābhyāṃ śilāmākṣikābhyām ubhābhyāṃ tālakayogavat sādhitaḥ san sūtaḥ śuklavarṇo bhaved iti // 14.9:3 //
+
+### 14.10
+
+\<mercury:: mṛta:: medic. use>  
 mṛtaśulvatāpyacūrṇaṃ kāntayutaṃ tena rañjayetkhoṭam /  
-nirvyūḍhaṃ ghanasatvahemayutaṃ tadrasāyane yojyam // GRht_14.10 //
+nirvyūḍhaṃ ghanasatvahemayutaṃ tadrasāyane yojyam // 14.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha mṛtetyādi // GRhtCM_14.10:1 //
-mṛtaśulbatāpyacūrṇaṃ mṛtaṃ ca yat śulbaṃ tāmraṃ tāpyaṃ svarṇamākṣikaṃ ca taccūrṇaṃ kiṃviśiṣṭaṃ kāntayutaṃ cumbakamiśritaṃ tena mṛtaśulbatāpyacūrṇena kāntayutena pūrvaṃ niṣpannaṃ khoṭaṃ rañjayet // GRhtCM_14.10:2 //
-kiṃviśiṣṭaṃ ghanasattvahemayutaṃ abhrasatvasvarṇamiśritam // GRhtCM_14.10:3 //
-evaṃvidhaṃ tatkhoṭaṃ rasāyane jarāvyādhināśane yojyam // GRhtCM_14.10:4 //
+anyaccāha mṛtetyādi // 14.10:1 //
 
-START GRht 14.11-12
+mṛtaśulbatāpyacūrṇaṃ mṛtaṃ ca yat śulbaṃ tāmraṃ tāpyaṃ svarṇamākṣikaṃ ca taccūrṇaṃ kiṃviśiṣṭaṃ kāntayutaṃ cumbakamiśritaṃ tena mṛtaśulbatāpyacūrṇena kāntayutena pūrvaṃ niṣpannaṃ khoṭaṃ rañjayet // 14.10:2 //
 
-<??>  
+kiṃviśiṣṭaṃ ghanasattvahemayutaṃ abhrasatvasvarṇamiśritam // 14.10:3 //
+
+evaṃvidhaṃ tatkhoṭaṃ rasāyane jarāvyādhināśane yojyam // 14.10:4 //
+
+### 14.11-12
+
+\<??>  
 balinā triguṇena rasāt parpaṭikayutena marditaṃ sūtam /  
-niyāmakadivyauṣadhibhiśchāyāśuṣkā kṛtā vaṭikā // GRht_14.11 //
+niyāmakadivyauṣadhibhiśchāyāśuṣkā kṛtā vaṭikā // 14.11 //
 
-<??>  
+\<??>  
 mūṣādhṛtaparpaṭikāmadhye saṃchādya nigūḍhasudṛḍhena /  
-dhmātaṃ gacchati khoṭaṃ hemayutaṃ sūtabandhakaram // GRht_14.12 //
+dhmātaṃ gacchati khoṭaṃ hemayutaṃ sūtabandhakaram // 14.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha balinetyādi // GRhtCM_14.11-12:1 //
-triguṇena balinā gandhakena saha rasaṃ sūtaṃ sudṛḍhaṃ yathā syāttathā marditaṃ kuryāt ityadhyāhāraḥ // GRhtCM_14.11-12:2 //
-kiṃviśiṣṭena balinā parpaṭikayutena parpaṭiko lohaparpaṭikaḥ pratītastena yutena militena niyamasaṃskāroktāḥ niyamakāḥ divyauṣadhayaḥ śatāvarīpramukhās tābhiḥ tato vaṭikā chāyāśuṣkā kāryā chāyāgharmarūpā śuṣkā nīrasā tathā kāryā iti // GRhtCM_14.11-12:3 //
-anyaccāha mūṣetyādi // GRhtCM_14.11-12:4 //
-mūṣādhṛtaparpaṭikā mūṣāyāṃ yā parpaṭikā pūrvoktalohaparpaṭikā sā nigūḍhasudṛḍhena nigūḍhaścāsau sudṛḍhaśca tena mūlakādikṣārabiḍena kṛtvā madhye svāntaḥ ācchādya dhmātaṃ kriyate punas tadūdhmātaṃ sat khoṭaṃ gacchati khoṭatvamāpnoti // GRhtCM_14.11-12:5 //
-tatkhoṭaṃ hemayutaṃ svarṇamilitaṃ sūtabandhakaraṃ syāt rasabandhanapradam ityarthaḥ // GRhtCM_14.11-12:6 //
+anyaccāha balinetyādi // 14.11-12:1 //
 
-START GRht 14.13-14
+triguṇena balinā gandhakena saha rasaṃ sūtaṃ sudṛḍhaṃ yathā syāttathā marditaṃ kuryāt ityadhyāhāraḥ // 14.11-12:2 //
 
-<mercury:: māraṇa, khoṭa>  
+kiṃviśiṣṭena balinā parpaṭikayutena parpaṭiko lohaparpaṭikaḥ pratītastena yutena militena niyamasaṃskāroktāḥ niyamakāḥ divyauṣadhayaḥ śatāvarīpramukhās tābhiḥ tato vaṭikā chāyāśuṣkā kāryā chāyāgharmarūpā śuṣkā nīrasā tathā kāryā iti // 14.11-12:3 //
+
+anyaccāha mūṣetyādi // 14.11-12:4 //
+
+mūṣādhṛtaparpaṭikā mūṣāyāṃ yā parpaṭikā pūrvoktalohaparpaṭikā sā nigūḍhasudṛḍhena nigūḍhaścāsau sudṛḍhaśca tena mūlakādikṣārabiḍena kṛtvā madhye svāntaḥ ācchādya dhmātaṃ kriyate punas tadūdhmātaṃ sat khoṭaṃ gacchati khoṭatvamāpnoti // 14.11-12:5 //
+
+tatkhoṭaṃ hemayutaṃ svarṇamilitaṃ sūtabandhakaraṃ syāt rasabandhanapradam ityarthaḥ // 14.11-12:6 //
+
+### 14.13-14
+
+\<mercury:: māraṇa, khoṭa>  
 baliyuktā parpaṭikā mṛditā snuhyarkabhāvitā guṭikā /  
-madhye gartā kāryā sūtabhṛtācchāditā tadanu // GRht_14.13 //
+madhye gartā kāryā sūtabhṛtācchāditā tadanu // 14.13 //
 
 bāhye dattvā nigaḍaṃ suliptamūṣodare dṛḍhaṃ nyastam /  
-sūtaḥ puṭito mriyate dhmātaḥ khoṭaṃ bhavatyeva // GRht_14.14 //
+sūtaḥ puṭito mriyate dhmātaḥ khoṭaṃ bhavatyeva // 14.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha balītyādi // GRhtCM_14.13-14:1 //
-pūrvoktā yā parpaṭikā lohaparpaṭikā baliyuktā gandhakamiśritā snuhyarkabhāvitā ca snuhī vajrī arko mandāras tābhyāṃ bhāvitā plutā etayoḥ payaseti bhāvaḥ mṛditā ca gharṣitā ca evaṃ kṛtavidhānā parpaṭikā sati guṭikā vaṭikā kāryā madhye guṭikāntaḥ gartā kāryā sā gartā tataḥ sūtabhṛtā sūtapūritā satī tadanu gartakaraṇānantaraṃ ācchāditā kāryā parpaṭikayeti bhāvaḥ // GRhtCM_14.13-14:2 //
-taccāha bāhya ityādi // GRhtCM_14.13-14:3 //
-bāhye sūtodaraguṭikopari nigaḍaṃ dattvā suliptamūṣodare suliptā sāraṇakarmābhihitauṣadhīriti śeṣaḥ evaṃvidhā yā mūṣā tasyā yadudaraṃ tasmindṛḍhaṃ yathā syāttathā nigaḍaṃ nyastaṃ sthāpitaṃ kuryāditi śeṣaḥ // GRhtCM_14.13-14:4 //
-mūṣodaraguṭikāntasthaḥ sūtaḥ puṭito vahniyogāt mriyate pañcatvamāpnoti // GRhtCM_14.13-14:5 //
-punaḥ dhmātaḥ san khoṭo bhavati // GRhtCM_14.13-14:6 //
-evāvyayamanyaniṣedhavāci // GRhtCM_14.13-14:7 //
+vidhyantaramāha balītyādi // 14.13-14:1 //
 
-START GRht 14.15
+pūrvoktā yā parpaṭikā lohaparpaṭikā baliyuktā gandhakamiśritā snuhyarkabhāvitā ca snuhī vajrī arko mandāras tābhyāṃ bhāvitā plutā etayoḥ payaseti bhāvaḥ mṛditā ca gharṣitā ca evaṃ kṛtavidhānā parpaṭikā sati guṭikā vaṭikā kāryā madhye guṭikāntaḥ gartā kāryā sā gartā tataḥ sūtabhṛtā sūtapūritā satī tadanu gartakaraṇānantaraṃ ācchāditā kāryā parpaṭikayeti bhāvaḥ // 14.13-14:2 //
 
-<mercury:: māraṇa, khoṭa>  
+taccāha bāhya ityādi // 14.13-14:3 //
+
+bāhye sūtodaraguṭikopari nigaḍaṃ dattvā suliptamūṣodare suliptā sāraṇakarmābhihitauṣadhīriti śeṣaḥ evaṃvidhā yā mūṣā tasyā yadudaraṃ tasmindṛḍhaṃ yathā syāttathā nigaḍaṃ nyastaṃ sthāpitaṃ kuryāditi śeṣaḥ // 14.13-14:4 //
+
+mūṣodaraguṭikāntasthaḥ sūtaḥ puṭito vahniyogāt mriyate pañcatvamāpnoti // 14.13-14:5 //
+
+punaḥ dhmātaḥ san khoṭo bhavati // 14.13-14:6 //
+
+evāvyayamanyaniṣedhavāci // 14.13-14:7 //
+
+### 14.15
+
+\<mercury:: māraṇa, khoṭa>  
 evaṃ tālaśilābhyāṃ mākṣikarasakaiśca daradaśikhisahitaiḥ /  
-mriyate puṭasaṃyogād dhmātaṃ khoṭaṃ kṛtaṃ vimalam // GRht_14.15 //
+mriyate puṭasaṃyogād dhmātaṃ khoṭaṃ kṛtaṃ vimalam // 14.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha evamityādi // GRhtCM_14.15:1 //
-evaṃ lohaparpaṭikāvidhānena tālaśilābhyāṃ dhmātaṃ sat yutaṃ yat khoṭaṃ tadvimalaṃ malavarjitaṃ syāt // GRhtCM_14.15:2 //
-ca punaḥ mākṣikarasakaistāpyakharparikaiḥ daradaśikhisahitaiśca hiṅgulaśikhimilitaiśca karaṇarūpairvimalaṃ ca punaḥ puṭayogād vahnisaṃparkāt dhmātaṃ mriyate // GRhtCM_14.15:3 //
-ādau malalakṣaṇamuktam // GRhtCM_14.15:4 //
+anyaccāha evamityādi // 14.15:1 //
 
-START GRht 14.16
+evaṃ lohaparpaṭikāvidhānena tālaśilābhyāṃ dhmātaṃ sat yutaṃ yat khoṭaṃ tadvimalaṃ malavarjitaṃ syāt // 14.15:2 //
 
-<mercury:: māraṇa>  
+ca punaḥ mākṣikarasakaistāpyakharparikaiḥ daradaśikhisahitaiśca hiṅgulaśikhimilitaiśca karaṇarūpairvimalaṃ ca punaḥ puṭayogād vahnisaṃparkāt dhmātaṃ mriyate // 14.15:3 //
+
+ādau malalakṣaṇamuktam // 14.15:4 //
+
+### 14.16
+
+\<mercury:: māraṇa>  
 kiṭṭakapurasaṃyogād dhmātaiḥ kiṭṭastu kiṭṭataḥ satvam /  
-nipatati satvaṃ rasasākaṃ janayati tadbhasma tasyāpi // GRht_14.16 //
+nipatati satvaṃ rasasākaṃ janayati tadbhasma tasyāpi // 14.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha kiṭṭapurasaṃyogāt // GRhtCM_14.16:1 //
+taccāha kiṭṭapurasaṃyogāt // 14.16:1 //
 
-kiṭṭaṃ lohamalaṃ puro gugguluḥ tayoḥ saṃyogāt dhmātaiḥ mākṣikarasadaradarūpaiḥ pūrvoktaiḥ kiṭṭo bhavet punaḥ kiṭṭato rasasākaṃ sūtamiśritaṃ sattvaṃ sāraṃ nipatati tatsattvaṃ bhasma janayati utpādayati // GRhtCM_14.16:2 //
-tasyāpi bhasmanaḥ sattvaṃ ca nipatatītyarthaḥ // GRhtCM_14.16:3 //
+kiṭṭaṃ lohamalaṃ puro gugguluḥ tayoḥ saṃyogāt dhmātaiḥ mākṣikarasadaradarūpaiḥ pūrvoktaiḥ kiṭṭo bhavet punaḥ kiṭṭato rasasākaṃ sūtamiśritaṃ sattvaṃ sāraṃ nipatati tatsattvaṃ bhasma janayati utpādayati // 14.16:2 //
 
-START GRht 14.17
+tasyāpi bhasmanaḥ sattvaṃ ca nipatatītyarthaḥ // 14.16:3 //
 
-<rañjana with smoke and without mercury (????)>  
+### 14.17
+
+\<rañjana with smoke and without mercury (????)>  
 vaṅgarasagandhatālaṃ khaṭikāyā yogataḥ suparpaṭikā /  
-rañjayati satvatālaṃ dhūmena vināpi sūtam // GRht_14.17 //
+rañjayati satvatālaṃ dhūmena vināpi sūtam // 14.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha vaṅgarasagandhatālamiti // GRhtCM_14.17:1 //
-vaṅgaṃ trapu rasaḥ sūtaḥ gandhako baliḥ tālaṃ haritālaṃ etaccatuṣṭayaṃ khaṭikāyā yogataḥ khaṭikā citrakarajastasyā yogataḥ suparpaṭikāṃ pūrvoktāṃ lohaparpaṭikāṃ rañjayati sūtena vināpi kimuta rasamilitena tālasattveneti vyaktiḥ // GRhtCM_14.17:2 //
+vidhyantaramāha vaṅgarasagandhatālamiti // 14.17:1 //
 
-START GRht 14.18
+vaṅgaṃ trapu rasaḥ sūtaḥ gandhako baliḥ tālaṃ haritālaṃ etaccatuṣṭayaṃ khaṭikāyā yogataḥ khaṭikā citrakarajastasyā yogataḥ suparpaṭikāṃ pūrvoktāṃ lohaparpaṭikāṃ rañjayati sūtena vināpi kimuta rasamilitena tālasattveneti vyaktiḥ // 14.17:2 //
 
-<bīja:: for rañjana>  
+### 14.18
+
+\<bīja:: for rañjana>  
 evaṃ khoṭaṃ bījaṃ kṛtvā rañjanavidhinā surañjanaṃ kāryam /  
-triguṇaṃ rasasya hema saṃyojyaṃ tasya varabījam // GRht_14.18 //
+triguṇaṃ rasasya hema saṃyojyaṃ tasya varabījam // 14.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mahābījānāṃ bījānāṃ ca viśeṣavidhānamāha evamityādi // GRhtCM_14.18:1 //
-evam uktavidhānena bījaṃ vidhāya rañjanavidhinā rañjanavidhānena surañjanaṃ kāryam // GRhtCM_14.18:2 //
-tatkārye rasasya sūtasya triguṇaṃ hema saṃyojyaṃ punas tasya hemnaḥ triguṇaṃ varabījaṃ yojyaṃ iti viśeṣavidhiḥ // GRhtCM_14.18:3 //
+mahābījānāṃ bījānāṃ ca viśeṣavidhānamāha evamityādi // 14.18:1 //
 
-START GRht 15.1
+evam uktavidhānena bījaṃ vidhāya rañjanavidhinā rañjanavidhānena surañjanaṃ kāryam // 14.18:2 //
 
-<abhra:: sattva:: druti:: causes bandhana of mercury>
+tatkārye rasasya sūtasya triguṇaṃ hema saṃyojyaṃ punas tasya hemnaḥ triguṇaṃ varabījaṃ yojyaṃ iti viśeṣavidhiḥ // 14.18:3 //
+
+### 15.1
+
+\<abhra:: sattva:: druti:: causes bandhana of mercury>
 
 vakṣye tvabhrakasatvād vimaladrutim akhilaguṇagaṇādhārām /  
-sā hi nibadhnāti rasaṃ saṃmilitā milati ca sukhena // GRht_15.1 //
+sā hi nibadhnāti rasaṃ saṃmilitā milati ca sukhena // 15.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 bhāratī bharatakhaṇḍamaṇḍitā pacaremānandamañjarī /  
-kastayā na rasamalaṃ kuto jayā vakrapadmamadhisthayā sadā // GRhtCM_15.1:1 //
+kastayā na rasamalaṃ kuto jayā vakrapadmamadhisthayā sadā // 15.1:1 //
 
-bāhyadrutipraśaṃsāmāha vakṣya ityādi // GRhtCM_15.1:2 //
-ahaṃ kaviḥ abhrakasattvādgaganasārato vimaladrutiṃ pakṣe vimalā cāsau drutiśceti vigrahaḥ // GRhtCM_15.1:3 //
-kiṃviśiṣṭāṃ akhilaguṇagaṇādhārām akhilāśca te guṇagaṇāśca guṇapaṭalāśca teṣāṃ yā ādhārā tāṃ bahavo guṇās tiṣṭhantyasyāmiti vyaktiḥ // GRhtCM_15.1:4 //
-sā rasabhūtā drutiḥ rasaṃ sūtāṃ nibadhnāti niścayena badhnātītyarthaḥ // GRhtCM_15.1:5 //
-kiṃbhūtā satī // GRhtCM_15.1:6 //
-militā satī tulyamiśritā satī punaḥ drutiḥ sukhena milati patrāder durmilāpatvāt // GRhtCM_15.1:7 //
+bāhyadrutipraśaṃsāmāha vakṣya ityādi // 15.1:2 //
 
-START GRht 15.2
+ahaṃ kaviḥ abhrakasattvādgaganasārato vimaladrutiṃ pakṣe vimalā cāsau drutiśceti vigrahaḥ // 15.1:3 //
 
-<abhra:: sattva:: druti:: production>  
+kiṃviśiṣṭāṃ akhilaguṇagaṇādhārām akhilāśca te guṇagaṇāśca guṇapaṭalāśca teṣāṃ yā ādhārā tāṃ bahavo guṇās tiṣṭhantyasyāmiti vyaktiḥ // 15.1:4 //
+
+sā rasabhūtā drutiḥ rasaṃ sūtāṃ nibadhnāti niścayena badhnātītyarthaḥ // 15.1:5 //
+
+kiṃbhūtā satī // 15.1:6 //
+
+militā satī tulyamiśritā satī punaḥ drutiḥ sukhena milati patrāder durmilāpatvāt // 15.1:7 //
+
+### 15.2
+
+\<abhra:: sattva:: druti:: production>  
 vajravallyāḥ svarasena gaganaṃ sauvarcalānvitaṃ piṣṭam /  
-paripakvaṃ niculapuṭairnirlepaṃ bhavati rasarūpam // GRht_15.2 //
+paripakvaṃ niculapuṭairnirlepaṃ bhavati rasarūpam // 15.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-drutividhānamāha vajravallyā ityādi // GRhtCM_15.2:1 //
-vajravallyāḥ svarasena svakīyena rasena gaganamabhrasattvaṃ sauvarcalānvitaṃ rucakasahitaṃ piṣṭaṃ kuryāt iti śeṣaḥ // GRhtCM_15.2:2 //
-kiṃviśiṣṭaṃ gaganaṃ niculapuṭair vetasadravabhāvanābhiḥ pakvaṃ vahnipuṭitaṃ tatpakvaṃ san nirlepaṃ saṃparkavarjitaṃ rasarūpaṃ bhavati pāradasya rūpamityarthaḥ // GRhtCM_15.2:3 //
+drutividhānamāha vajravallyā ityādi // 15.2:1 //
 
-START GRht 15.3
+vajravallyāḥ svarasena svakīyena rasena gaganamabhrasattvaṃ sauvarcalānvitaṃ rucakasahitaṃ piṣṭaṃ kuryāt iti śeṣaḥ // 15.2:2 //
 
-<abhra:: sattva:: druti:: production>  
+kiṃviśiṣṭaṃ gaganaṃ niculapuṭair vetasadravabhāvanābhiḥ pakvaṃ vahnipuṭitaṃ tatpakvaṃ san nirlepaṃ saṃparkavarjitaṃ rasarūpaṃ bhavati pāradasya rūpamityarthaḥ // 15.2:3 //
+
+### 15.3
+
+\<abhra:: sattva:: druti:: production>  
 ajajalaśatapariplāvitakapitindukacūrṇavāpamātreṇa /  
-drutajātamabhrakasatvaṃ mūṣāyāṃ rasanibhaṃ bhavati // GRht_15.3 //
+drutajātamabhrakasatvaṃ mūṣāyāṃ rasanibhaṃ bhavati // 15.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha ajetyādi // GRhtCM_15.3:1 //
-drujātarabhrakasattvaṃ abhrakasatvaṃ gaganasāraṃ mūṣāyāṃ vajrasaṃjñāyāṃ drutaṃ sat rasasaṃnibhaṃ bhavati pāradabhūtam ityarthaḥ // GRhtCM_15.3:2 //
-kena ajajalaśataparibhāvitakapitindukacūrṇavāpamātreṇa ajaḥ chāgastasya jalena mūtreṇa śataṃ śatavāraṃ paribhāvitaṃ gharmapuṭitaṃ yatkapitindukacūrṇaṃ tasya vāpamātreṇa drute'bhrasattve vāpe // GRhtCM_15.3:3 //
+vidhyantaramāha ajetyādi // 15.3:1 //
 
-START GRht 15.4
+drujātarabhrakasattvaṃ abhrakasatvaṃ gaganasāraṃ mūṣāyāṃ vajrasaṃjñāyāṃ drutaṃ sat rasasaṃnibhaṃ bhavati pāradabhūtam ityarthaḥ // 15.3:2 //
 
-<abhra:: sattva:: druti:: production>  
+kena ajajalaśataparibhāvitakapitindukacūrṇavāpamātreṇa ajaḥ chāgastasya jalena mūtreṇa śataṃ śatavāraṃ paribhāvitaṃ gharmapuṭitaṃ yatkapitindukacūrṇaṃ tasya vāpamātreṇa drute'bhrasattve vāpe // 15.3:3 //
+
+### 15.4
+
+\<abhra:: sattva:: druti:: production>  
 nijarasaśataplāvitakañcukikandotthacūrṇakṛtaparivāpam /  
-drutamāste'bhrakasattvaṃ tadvatsarvāṇi lohāni // GRht_15.4 //
+drutamāste'bhrakasattvaṃ tadvatsarvāṇi lohāni // 15.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrakasattvaṃ vahniyogena drutaṃ āste dravarūpamevāvatiṣṭhate // GRhtCM_15.4:1 //
-kiṃviśiṣṭaṃ sattvaṃ nijarasaśataparibhāvitetyādi nijarasena svakīyadraveṇa paribhāvitaṃ yatkañcukikandotthacūrṇaṃ tasya āvāpena yathā śatabhāvitakañcukikandotthacūrṇena sattvaṃ drutamāste tadvatsarvāṇi lohāni drutāni tiṣṭhanti // GRhtCM_15.4:2 //
+abhrakasattvaṃ vahniyogena drutaṃ āste dravarūpamevāvatiṣṭhate // 15.4:1 //
 
-START GRht 15.5
+kiṃviśiṣṭaṃ sattvaṃ nijarasaśataparibhāvitetyādi nijarasena svakīyadraveṇa paribhāvitaṃ yatkañcukikandotthacūrṇaṃ tasya āvāpena yathā śatabhāvitakañcukikandotthacūrṇena sattvaṃ drutamāste tadvatsarvāṇi lohāni drutāni tiṣṭhanti // 15.4:2 //
 
-<abhra:: sattva:: druti:: production>  
+### 15.5
+
+\<abhra:: sattva:: druti:: production>  
 gaganaṃ cikuratailaghṛṣṭaṃ gomayaliptaṃ ca kuliśamūṣāyām /  
-sudhmātamatra sattvaṃ plavati jalākāramacireṇa // GRht_15.5 //
+sudhmātamatra sattvaṃ plavati jalākāramacireṇa // 15.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha gaganetyādi // GRhtCM_15.5:1 //
-gaganaṃ abhrasāraṃ cikuratailaghṛṣṭaṃ cikuratailaṃ keśatailaṃ pratītaṃ grantheṣu tena ghṛṣṭaṃ marditaṃ gomayaliptaṃ gomayena liptaṃ yathā syāttathā kuliśamūṣāyāṃ vajrābhidhānāyāṃ sudhmātaṃ sat acireṇālpakālena jalākāraṃ bhavatītyanvayaḥ // GRhtCM_15.5:2 //
+anyaccāha gaganetyādi // 15.5:1 //
 
-START GRht 15.6
+gaganaṃ abhrasāraṃ cikuratailaghṛṣṭaṃ cikuratailaṃ keśatailaṃ pratītaṃ grantheṣu tena ghṛṣṭaṃ marditaṃ gomayaliptaṃ gomayena liptaṃ yathā syāttathā kuliśamūṣāyāṃ vajrābhidhānāyāṃ sudhmātaṃ sat acireṇālpakālena jalākāraṃ bhavatītyanvayaḥ // 15.5:2 //
 
-<abhra:: sattva:: druti:: general rule>  
+### 15.6
+
+\<abhra:: sattva:: druti:: general rule>  
 gaganadrutiriha satve jñeyo hi rasasya sampradāyo 'yam /  
-prathamaṃ nipātya satvaṃ deyo vāpo drute tasmin // GRht_15.6 //
+prathamaṃ nipātya satvaṃ deyo vāpo drute tasmin // 15.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāmānyenābhradrutividhānamāha gaganetyādi // GRhtCM_15.6:1 //
-ihāsmin śāstre sattve gaganasāre jāte sāṅgatayā gaganadrutiḥ bhavatītyadhyāhāryam // GRhtCM_15.6:2 //
-ayaṃ pratyakṣāntargataḥ hi niścitaṃ rasasya sūtasya saṃpradāyo jñeyaḥ // GRhtCM_15.6:3 //
-punaḥ prathamādau sattvaṃ abhrasāraṃ nipātya tasmindrute sattve vahninā dravarūpe sati vāpaḥ kāryaḥ kathitauṣadhīnāṃ iti śeṣaḥ // GRhtCM_15.6:4 //
+sāmānyenābhradrutividhānamāha gaganetyādi // 15.6:1 //
 
-START GRht 15.7
+ihāsmin śāstre sattve gaganasāre jāte sāṅgatayā gaganadrutiḥ bhavatītyadhyāhāryam // 15.6:2 //
 
-<gold:: druti>  
+ayaṃ pratyakṣāntargataḥ hi niścitaṃ rasasya sūtasya saṃpradāyo jñeyaḥ // 15.6:3 //
+
+punaḥ prathamādau sattvaṃ abhrasāraṃ nipātya tasmindrute sattve vahninā dravarūpe sati vāpaḥ kāryaḥ kathitauṣadhīnāṃ iti śeṣaḥ // 15.6:4 //
+
+### 15.7
+
+\<gold:: druti>  
 suragopakadeharajaḥ suradāliphalaiḥ samāṃśakairdeyaḥ /  
-vāpo drute suvarṇe drutamāste tadrasaprakhyam // GRht_15.7 //
+vāpo drute suvarṇe drutamāste tadrasaprakhyam // 15.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha suvarṇadrutividhānamāha suragopakadeharaja iti // GRhtCM_15.7:1 //
-indragopaśarīracūrṇaṃ suradālīphalaiḥ samāṃśakaiḥ suragopacūrṇatulyabhāgaiḥ kṛtvā vāpo deyaḥ drute satyuparikṣepa iti suvarṇe vāpe kṛte suvarṇaṃ drutamāste kiṃviśiṣṭaṃ rasaprakhyaṃ jalatulyam ityarthaḥ // GRhtCM_15.7:2 //
+atha suvarṇadrutividhānamāha suragopakadeharaja iti // 15.7:1 //
 
-START GRht 15.8
+indragopaśarīracūrṇaṃ suradālīphalaiḥ samāṃśakaiḥ suragopacūrṇatulyabhāgaiḥ kṛtvā vāpo deyaḥ drute satyuparikṣepa iti suvarṇe vāpe kṛte suvarṇaṃ drutamāste kiṃviśiṣṭaṃ rasaprakhyaṃ jalatulyam ityarthaḥ // 15.7:2 //
 
-<gold:: druti>  
+### 15.8
+
+\<gold:: druti>  
 atha nijarasaparibhāvitasuradālīcūrṇavāpamātreṇa /  
-drutamevāste kanakaṃ labhate bhūyo na kaṭhinatvam // GRht_15.8 //
+drutamevāste kanakaṃ labhate bhūyo na kaṭhinatvam // 15.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha athetyādi // GRhtCM_15.8:1 //
-athendragopadevadālīyogakathanānantaraṃ kanakaṃ hema nijarasaparibhāvitaṃ yat suradālīcūrṇaṃ tasya vāpamātreṇa galite hemni kṣepamātreṇa drutamevāste galitam evāvatiṣṭhatītyarthaḥ punaḥ kanakaṃ kāṭhinyaṃ sthiratvaṃ na labhate iti cirakālaprayojanam // GRhtCM_15.8:2 //
+anyaccāha athetyādi // 15.8:1 //
 
-START GRht 15.9
+athendragopadevadālīyogakathanānantaraṃ kanakaṃ hema nijarasaparibhāvitaṃ yat suradālīcūrṇaṃ tasya vāpamātreṇa galite hemni kṣepamātreṇa drutamevāste galitam evāvatiṣṭhatītyarthaḥ punaḥ kanakaṃ kāṭhinyaṃ sthiratvaṃ na labhate iti cirakālaprayojanam // 15.8:2 //
 
-<tīkṣṇaloha:: druti>  
+### 15.9
+
+\<tīkṣṇaloha:: druti>  
 suradālībhasma galitaṃ triḥsaptakṛtvātha gojalaṃ śuṣkam /  
-vāpena salilasadṛśaṃ kurute mūṣāgataṃ tīkṣṇam // GRht_15.9 //
+vāpena salilasadṛśaṃ kurute mūṣāgataṃ tīkṣṇam // 15.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha tīkṣṇavidhānamāha suradālītyādi // GRhtCM_15.9:1 //
+atha tīkṣṇavidhānamāha suradālītyādi // 15.9:1 //
 
-suradālībhasmagalitaṃ suradālī devadālī tasyāḥ bhasma dāhasambhūtaṃ tena galitaṃ trisaptakṛtvā ekaviṃśativāraṃ gojalaṃ surabhimūtraṃ bhāvitaṃ kuryādityadhyāhāraḥ // GRhtCM_15.9:2 //
-atha mūṣāgataṃ vajrasaṃjñāyāṃ sthitaṃ tīkṣṇaṃ sāraṃ vāpena nikṣepaṇena jalasadṛśaṃ jalatulyaṃ kurute karmaviditi śeṣaḥ // GRhtCM_15.9:3 //
+suradālībhasmagalitaṃ suradālī devadālī tasyāḥ bhasma dāhasambhūtaṃ tena galitaṃ trisaptakṛtvā ekaviṃśativāraṃ gojalaṃ surabhimūtraṃ bhāvitaṃ kuryādityadhyāhāraḥ // 15.9:2 //
 
-START GRht 15.10
+atha mūṣāgataṃ vajrasaṃjñāyāṃ sthitaṃ tīkṣṇaṃ sāraṃ vāpena nikṣepaṇena jalasadṛśaṃ jalatulyaṃ kurute karmaviditi śeṣaḥ // 15.9:3 //
 
-<mākṣikasattvadruti>  
+### 15.10
+
+\<mākṣikasattvadruti>  
 kūrmāsthiśilājatukameṣīmṛgago'sthivāpitā kāñcī /  
-jalasadṛśī bhavati sadā vāpo deyo drutāyāṃ tu // GRht_15.10 //
+jalasadṛśī bhavati sadā vāpo deyo drutāyāṃ tu // 15.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha mākṣikadrutividhānamāha kūrmetyādi // GRhtCM_15.10:1 //
-kūrmāsthi śilājatukaṃ pratītaṃ meṣī meṣapatnī mṛgo hariṇaḥ gauḥ pratītā pratīto vā teṣāṃ yānyasthīni tair nirvāpitā yā kāñcī svarṇamākṣikaṃ sā jalasadṛśī bhavati kiyatkālaparimāṇaṃ sadā nityaṃ punaḥ drutāyāṃ galitāyāṃ vāpo deyaḥ vāpo nikṣepaṇam // GRhtCM_15.10:2 //
+atha mākṣikadrutividhānamāha kūrmetyādi // 15.10:1 //
 
-START GRht 15.11
+kūrmāsthi śilājatukaṃ pratītaṃ meṣī meṣapatnī mṛgo hariṇaḥ gauḥ pratītā pratīto vā teṣāṃ yānyasthīni tair nirvāpitā yā kāñcī svarṇamākṣikaṃ sā jalasadṛśī bhavati kiyatkālaparimāṇaṃ sadā nityaṃ punaḥ drutāyāṃ galitāyāṃ vāpo deyaḥ vāpo nikṣepaṇam // 15.10:2 //
 
-<abhra:: druti:: alchem. properties>  
+### 15.11
+
+\<abhra:: druti:: alchem. properties>  
 abhrakadrutiraviśeṣā nirlepā yojitā samāsāttu /  
-āroṭaṃ rasarājaṃ badhnāti hi dvandvayogena // GRht_15.11 //
+āroṭaṃ rasarājaṃ badhnāti hi dvandvayogena // 15.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāmānyābhradruter adhikāramāha abhradrutirityādi // GRhtCM_15.11:1 //
-gaganadravaḥ aviśeṣā sāmānyāpi vidhānena kṛtā nirlepā asparśā samā sūtatulyabhāgayojitā satī āroṭaṃ rasanajaṃ pūrvasaṃskāraiḥ saṃskṛtaṃ sūtaṃ badhnāti kena dvandvayogena ubhayamelāpakauṣadhena // GRhtCM_15.11:2 //
-hiśabdo yuktārtha iti // GRhtCM_15.11:3 //
+sāmānyābhradruter adhikāramāha abhradrutirityādi // 15.11:1 //
 
-START GRht 15.12
+gaganadravaḥ aviśeṣā sāmānyāpi vidhānena kṛtā nirlepā asparśā samā sūtatulyabhāgayojitā satī āroṭaṃ rasanajaṃ pūrvasaṃskāraiḥ saṃskṛtaṃ sūtaṃ badhnāti kena dvandvayogena ubhayamelāpakauṣadhena // 15.11:2 //
 
-<receipe for dvandvana of druti and mercury>  
+hiśabdo yuktārtha iti // 15.11:3 //
+
+### 15.12
+
+\<receipe for dvandvana of druti and mercury>  
 kṛṣṇāgarunābhisitai rasonasitarāmaṭhairimā drutayaḥ /  
-soṣṇe milanti rasena mṛditāḥ strīkusumapalāśabījarasaiḥ // GRht_15.12 //
+soṣṇe milanti rasena mṛditāḥ strīkusumapalāśabījarasaiḥ // 15.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvoktānāṃ melanam āha kṛṣṇetyādi // GRhtCM_15.12:1 //
-imā drutayaḥ soṣṇatuṣakarīṣādinā tāpite khalve mṛditāḥ satyo milanti rasena saha tathā kāryam // GRhtCM_15.12:2 //
-kaiḥ kṛtvā kṛṣṇāgarunābhisitaiḥ // GRhtCM_15.12:3 //
-kṛṣṇāgarukastūrikāghanasāraiḥ kṛtvā na kevalametaiḥ rasonasitarāmaṭhaiśca laśunaśarkarāhiṅgubhiḥ punaḥ strīkusumapalāśabījarasaiḥ strīkusumaṃ ca palāśasya bījāni ca rasaśceti dvaṃdvaḥ etaistribhiryogaiḥ pṛthagbhūtairmilanti sarvaiśceti // GRhtCM_15.12:4 //
+pūrvoktānāṃ melanam āha kṛṣṇetyādi // 15.12:1 //
 
-START GRht 15.13
+imā drutayaḥ soṣṇatuṣakarīṣādinā tāpite khalve mṛditāḥ satyo milanti rasena saha tathā kāryam // 15.12:2 //
 
-<mercury:: baddha:: causes longevity>  
+kaiḥ kṛtvā kṛṣṇāgarunābhisitaiḥ // 15.12:3 //
+
+kṛṣṇāgarukastūrikāghanasāraiḥ kṛtvā na kevalametaiḥ rasonasitarāmaṭhaiśca laśunaśarkarāhiṅgubhiḥ punaḥ strīkusumapalāśabījarasaiḥ strīkusumaṃ ca palāśasya bījāni ca rasaśceti dvaṃdvaḥ etaistribhiryogaiḥ pṛthagbhūtairmilanti sarvaiśceti // 15.12:4 //
+
+### 15.13
+
+\<mercury:: baddha:: causes longevity>  
 iti baddho rasarājo guñjāmātropayojito nityam /  
-ekenaiva palena tu kalpāyutajīvitaṃ kurute // GRht_15.13 //
+ekenaiva palena tu kalpāyutajīvitaṃ kurute // 15.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-itthaṃ baddharasarājasya māhātmyamāha itītyādi // GRhtCM_15.13:1 //
-iti pūrvoktena drutividhānena baddho rasarājaḥ sūtaḥ ekena palena ṣoḍaśikayā kalpāyutaṃ jīvitaṃ kurute kalpānām ayutaṃ sahasraparimāṇaṃ jīvitamiti // GRhtCM_15.13:2 //
-kasmāt nityaṃ yathā syāttathā guñjāmātropayogataḥ dinaṃ dinaṃ prati raktikāparimāṇasya rasasya yo'sau upayogastena // GRhtCM_15.13:3 //
+itthaṃ baddharasarājasya māhātmyamāha itītyādi // 15.13:1 //
 
-START GRht 15.14
+iti pūrvoktena drutividhānena baddho rasarājaḥ sūtaḥ ekena palena ṣoḍaśikayā kalpāyutaṃ jīvitaṃ kurute kalpānām ayutaṃ sahasraparimāṇaṃ jīvitamiti // 15.13:2 //
+
+kasmāt nityaṃ yathā syāttathā guñjāmātropayogataḥ dinaṃ dinaṃ prati raktikāparimāṇasya rasasya yo'sau upayogastena // 15.13:3 //
+
+### 15.14
 
 atha pūrvoktagrāsakramājjarate raso vidhivat /  
-etāḥ pūrvadrutayo bhavanti rasarājaphaladāśca // GRht_15.14 //
+etāḥ pūrvadrutayo bhavanti rasarājaphaladāśca // 15.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhinā grāsajārito raso guṇavānityāha athetyādi // GRhtCM_15.14:1 //
-atha drutiyogānantaraṃ rasaḥ sūtaḥ pūrvoktagrāsakramāt yojitakavalakramāt vidhivat śāstroktavidhānena biḍādinā jarate ca punaretāḥ pūrvoktadrutayo rasarājaphaladā bhavanti sūte prayuktāḥ phaladāḥ syurityarthaḥ // GRhtCM_15.14:2 //
+vidhinā grāsajārito raso guṇavānityāha athetyādi // 15.14:1 //
 
-START GRht 15.15
+atha drutiyogānantaraṃ rasaḥ sūtaḥ pūrvoktagrāsakramāt yojitakavalakramāt vidhivat śāstroktavidhānena biḍādinā jarate ca punaretāḥ pūrvoktadrutayo rasarājaphaladā bhavanti sūte prayuktāḥ phaladāḥ syurityarthaḥ // 15.14:2 //
 
-<drutijāraṇa => vedha potency>  
+### 15.15
+
+\<drutijāraṇa => vedha potency>  
 samajīrṇaḥ śatavedhī dviguṇena rasaḥ sahasravedhī ca /  
-kramaśo hi koṭivedhī dviguṇadviguṇadruteścaraṇāt // GRht_15.15 //
+kramaśo hi koṭivedhī dviguṇadviguṇadruteścaraṇāt // 15.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhikadruter jāraṇād adhikaguṇe raso bhavatītyāha samajīrṇa iti // GRhtCM_15.15:1 //
-iti samā tulyabhāgā drutirjīrṇā yasminniti // GRhtCM_15.15:2 //
-drute dviguṇā yā drutiḥ tasyāścaraṇāt kramaśaḥ koṭivedhī koṭyaṃśena vedhakaḥ syāt // GRhtCM_15.15:3 //
-drutibhāgo vṛddhau hyadhikaḥ syāditi vyaktiḥ // GRhtCM_15.15:4 //
+adhikadruter jāraṇād adhikaguṇe raso bhavatītyāha samajīrṇa iti // 15.15:1 //
 
-START GRht 15.16
+iti samā tulyabhāgā drutirjīrṇā yasminniti // 15.15:2 //
+
+drute dviguṇā yā drutiḥ tasyāścaraṇāt kramaśaḥ koṭivedhī koṭyaṃśena vedhakaḥ syāt // 15.15:3 //
+
+drutibhāgo vṛddhau hyadhikaḥ syāditi vyaktiḥ // 15.15:4 //
+
+### 15.16
 
 ṣoḍaśa vā dvātriṃśadvā grāsā jīrṇāścatuḥṣaṣṭiḥ /  
-vidhyati tadā rasendro lohaṃ dhūmāvalokanataḥ // GRht_15.16 //
+vidhyati tadā rasendro lohaṃ dhūmāvalokanataḥ // 15.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-grāsavṛddhyā guṇānāha ṣoḍaśetyādi // GRhtCM_15.16:1 //
-yadā ṣoḍaśagrāsā vā dvātriṃśadgrāsā vā catuḥṣaṣṭigrāsā jīrṇā jāraṇamāpannā bhavanti tadā rasendraḥ sūtaḥ lohaṃ dhātusaṃjñakaṃ vidhyati vedhaṃ karoti kutaḥ dhūmāvalokanataḥ dhūmasya yadavalokanaṃ darśanaṃ // GRhtCM_15.16:2 //
+grāsavṛddhyā guṇānāha ṣoḍaśetyādi // 15.16:1 //
 
-START GRht 16.1
+yadā ṣoḍaśagrāsā vā dvātriṃśadgrāsā vā catuḥṣaṣṭigrāsā jīrṇā jāraṇamāpannā bhavanti tadā rasendraḥ sūtaḥ lohaṃ dhātusaṃjñakaṃ vidhyati vedhaṃ karoti kutaḥ dhūmāvalokanataḥ dhūmasya yadavalokanaṃ darśanaṃ // 15.16:2 //
 
-<sāraṇa:: motivation>
+### 16.1
+
+\<sāraṇa:: motivation>
 
 iti rakto'pi rasendro jāritabījo'pi sāraṇārahitaḥ /  
-vyāpī na bhavati dehe loheṣvapyathavāpi hi ṣaṇḍhatāṃ yāti // GRht_16.1 //
+vyāpī na bhavati dehe loheṣvapyathavāpi hi ṣaṇḍhatāṃ yāti // 16.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 mano manīṣāyatam āyatātmanā samācaretkarma paropakārī /  
-arcīva śobhāṃ labhate parātparāṃ parāpavādādapi saṃnivṛttaḥ // GRhtCM_16.1:1 //
+arcīva śobhāṃ labhate parātparāṃ parāpavādādapi saṃnivṛttaḥ // 16.1:1 //
 
 sūte satailayantrasthe svarṇādikṣepaṇaṃ ca yat /  
 vedhādhikyakaraṃ lohe sāraṇaṃ tatprakīrtitam /  
-iti paribhāṣā // GRhtCM_16.1:2 //
+iti paribhāṣā // 16.1:2 //
 
-sāraṇamutkṛṣṭaṃ matvā stuvannāha itītyādi // GRhtCM_16.1:3 //
-iti pūrvoktena vidhānena rakto'pi rāgavānapi rasendraḥ sūtaḥ jaritabījo'pi jāritāni bījāni yasminniti sāraṇarahitaḥ sāraṇā vakṣyamāṇasaṃskārastena varjitaḥ vyāpī na bhavati dehe lohe ca vyāpako na syāt hi niścitaṃ athavāpi sāraṇārahito rasendraḥ ṣaṇḍhatāṃ yāti nirvīryatvam āpnoti // GRhtCM_16.1:4 //
+sāraṇamutkṛṣṭaṃ matvā stuvannāha itītyādi // 16.1:3 //
 
-START GRht 16.2-5
+iti pūrvoktena vidhānena rakto'pi rāgavānapi rasendraḥ sūtaḥ jaritabījo'pi jāritāni bījāni yasminniti sāraṇarahitaḥ sāraṇā vakṣyamāṇasaṃskārastena varjitaḥ vyāpī na bhavati dehe lohe ca vyāpako na syāt hi niścitaṃ athavāpi sāraṇārahito rasendraḥ ṣaṇḍhatāṃ yāti nirvīryatvam āpnoti // 16.1:4 //
 
-<sāraṇātaila>  
+### 16.2-5
+
+\<sāraṇātaila>  
 maṇḍūkamatsyakacchapameṣajalaukāhisūkarādīnām /  
-saṃyojyaikasya vasāṃ tataḥ pacetsāraṇātailam // GRht_16.2 //
+saṃyojyaikasya vasāṃ tataḥ pacetsāraṇātailam // 16.2 //
 
 jyotiṣmatīvibhītakakarañjakaṭutumbītailamekasmāt /  
-dviguṇitaraktakaṣāyaṃ kṣīreṇa caturguṇena pacet // GRht_16.3 //
+dviguṇitaraktakaṣāyaṃ kṣīreṇa caturguṇena pacet // 16.3 //
 
-<raktavarga>  
+\<raktavarga>  
 dāḍimapalāśabandhukakusumarajanībhir aruṇasahitābhiśca /  
-mañjiṣṭhālākṣārasacandanasahito'pi raktavargo'yam // GRht_16.4 //
+mañjiṣṭhālākṣārasacandanasahito'pi raktavargo'yam // 16.4 //
 
 vidrumabhūnāgamalaṃ viṇmakṣikādhvāṅkṣaśalabhānāṃ ca /  
-karṇamalaṃ mahiṣīṇāṃ krameṇa kalkaṃ kalāṃśena // GRht_16.5 //
+karṇamalaṃ mahiṣīṇāṃ krameṇa kalkaṃ kalāṃśena // 16.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāraṇāya vasātailamāha maṇḍūketyādi // GRhtCM_16.2-5:1 //
-maṇḍūko bhekaḥ matsyo jalacaraviśeṣaḥ kacchapaḥ kamaṭhaḥ pratītaḥ jalaukāḥ pratītāḥ ahiḥ sarpaḥ sūkaro varāhaḥ ādiśabdād gomahiṣagajoṣṭrakharanarakarkaṭaśiśumārā api grāhyāḥ // GRhtCM_16.2-5:2 //
-atha teṣāṃ madhye ekaikasya pṛthaktvena vasāṃ saṃyojya sāraṇaṃ tailaṃ sāraṇameva tailaṃ tatpacediti vahninā iti śeṣaḥ // GRhtCM_16.2-5:3 //
-sāraṇatailaviśeṣamāha jyotiṣmatītyādi // GRhtCM_16.2-5:4 //
-jyotiṣmatīvibhītakakarañjakaṭutumbītailaṃ jyotiṣmatī kaṅguṇī vibhītakaḥ kalidrumaḥ karañjaḥ pratītaḥ kaṭutumbī kaṭukā yā tumbī etāsāṃ tailaṃ ekaṃ ato dviguṇito yo raktakaṣāyaḥ raktagaṇasya kvāthaḥ taṃ niyojya pūrvasaṃbandhāt // GRhtCM_16.2-5:5 //
-kena saha caturguṇavasayā tathā tailataḥ caturguṇitena dugdhena saha pacet pākaṃ kuryāditi // GRhtCM_16.2-5:6 //
-sāraṇatailavidhānāya raktavargamāha dāḍimetyādi // GRhtCM_16.2-5:7 //
-dāḍimaṃ pratītaṃ palāśo brahmavṛkṣaḥ bandhūkapuṣpaṃ madhyāhnavikāśikusumaṃ rajanī haridrā etābhiḥ aruṇasahitābhiḥ aruṇaṃ āraktaṃ yaddravyaṃ kārpāsakusumādikaṃ tatsahitābhiḥ // GRhtCM_16.2-5:8 //
-kiṃviśiṣṭo'yaṃ raktavargaḥ mañjiṣṭhālākṣārasacandanasahitaḥ mañjiṣṭhā pratītā lākṣārasaḥ alaktakaḥ candanaṃ raktacandanam // GRhtCM_16.2-5:9 //
-sāraṇataile kalkamāha vidrumetyādi // GRhtCM_16.2-5:10 //
-vidrumaṃ latāmaṇir bhūnāgamalaṃ gaṇḍūpadapurīṣaṃ makṣikādhvāṅkṣaśalabhānāṃ makṣikā jīvaviśeṣaḥ dhvāṅkṣāḥ kākāḥ śalabhaḥ pataṅgaḥ iti haimaḥ teṣāṃ viṭ śakṛt punarmahiṣīṇāṃ karṇamalaṃ krameṇa kalāṃśena ṣoḍaśāṃśena kalkaṃ prativāpaṃ dattvā pūrvatailamuttārayet // GRhtCM_16.2-5:11 //
+sāraṇāya vasātailamāha maṇḍūketyādi // 16.2-5:1 //
 
-START GRht 16.6-8
+maṇḍūko bhekaḥ matsyo jalacaraviśeṣaḥ kacchapaḥ kamaṭhaḥ pratītaḥ jalaukāḥ pratītāḥ ahiḥ sarpaḥ sūkaro varāhaḥ ādiśabdād gomahiṣagajoṣṭrakharanarakarkaṭaśiśumārā api grāhyāḥ // 16.2-5:2 //
 
-<sāraṇa>  
+atha teṣāṃ madhye ekaikasya pṛthaktvena vasāṃ saṃyojya sāraṇaṃ tailaṃ sāraṇameva tailaṃ tatpacediti vahninā iti śeṣaḥ // 16.2-5:3 //
+
+sāraṇatailaviśeṣamāha jyotiṣmatītyādi // 16.2-5:4 //
+
+jyotiṣmatīvibhītakakarañjakaṭutumbītailaṃ jyotiṣmatī kaṅguṇī vibhītakaḥ kalidrumaḥ karañjaḥ pratītaḥ kaṭutumbī kaṭukā yā tumbī etāsāṃ tailaṃ ekaṃ ato dviguṇito yo raktakaṣāyaḥ raktagaṇasya kvāthaḥ taṃ niyojya pūrvasaṃbandhāt // 16.2-5:5 //
+
+kena saha caturguṇavasayā tathā tailataḥ caturguṇitena dugdhena saha pacet pākaṃ kuryāditi // 16.2-5:6 //
+
+sāraṇatailavidhānāya raktavargamāha dāḍimetyādi // 16.2-5:7 //
+
+dāḍimaṃ pratītaṃ palāśo brahmavṛkṣaḥ bandhūkapuṣpaṃ madhyāhnavikāśikusumaṃ rajanī haridrā etābhiḥ aruṇasahitābhiḥ aruṇaṃ āraktaṃ yaddravyaṃ kārpāsakusumādikaṃ tatsahitābhiḥ // 16.2-5:8 //
+
+kiṃviśiṣṭo'yaṃ raktavargaḥ mañjiṣṭhālākṣārasacandanasahitaḥ mañjiṣṭhā pratītā lākṣārasaḥ alaktakaḥ candanaṃ raktacandanam // 16.2-5:9 //
+
+sāraṇataile kalkamāha vidrumetyādi // 16.2-5:10 //
+
+vidrumaṃ latāmaṇir bhūnāgamalaṃ gaṇḍūpadapurīṣaṃ makṣikādhvāṅkṣaśalabhānāṃ makṣikā jīvaviśeṣaḥ dhvāṅkṣāḥ kākāḥ śalabhaḥ pataṅgaḥ iti haimaḥ teṣāṃ viṭ śakṛt punarmahiṣīṇāṃ karṇamalaṃ krameṇa kalāṃśena ṣoḍaśāṃśena kalkaṃ prativāpaṃ dattvā pūrvatailamuttārayet // 16.2-5:11 //
+
+### 16.6-8
+
+\<sāraṇa>  
 paṭagālitaṃ gṛhītvā sūtaṃ sampūrṇadīrghamūṣāyām /  
-tadanu khalu taptataile pradrāvya samaṃ kṣiped bījam // GRht_16.6 //
+tadanu khalu taptataile pradrāvya samaṃ kṣiped bījam // 16.6 //
 
 mūṣāvaktraṃ sthagayel latādvayaprotavitatanaddhena /  
-tailārdrapaṭena tato bījaṃ prakṣipya samakālam // GRht_16.7 //
+tailārdrapaṭena tato bījaṃ prakṣipya samakālam // 16.7 //
 
 piśitānuguṇaṃ bījaiḥ sāraṇavidhinā niyojitaḥ sūtaḥ /  
-akṣīyamāṇo milati ca bījair baddho bhavatyeva // GRht_16.8 //
+akṣīyamāṇo milati ca bījair baddho bhavatyeva // 16.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-siddhatailakṛtyamāha paṭetyādi // GRhtCM_16.6-8:1 //
-tatsiddhatailaṃ paṭagālitaṃ vastrapūtaṃ gṛhītvā tadanu tatpaścāt // GRhtCM_16.6-8:2 //
-sampūrṇadīrghamūṣāyāṃ gostanākārāyāṃ taptataile koṣṇasāraṇataile sūtaṃ kṣipet // GRhtCM_16.6-8:3 //
-kiṃ kṛtvā bījaṃ samaṃ samabhāgaṃ rasatulyaṃ yadbhāvyaṃ mahābījaṃ tat bhāvitaṃ kṛtvetyarthaḥ // GRhtCM_16.6-8:4 //
+siddhatailakṛtyamāha paṭetyādi // 16.6-8:1 //
+
+tatsiddhatailaṃ paṭagālitaṃ vastrapūtaṃ gṛhītvā tadanu tatpaścāt // 16.6-8:2 //
+
+sampūrṇadīrghamūṣāyāṃ gostanākārāyāṃ taptataile koṣṇasāraṇataile sūtaṃ kṣipet // 16.6-8:3 //
+
+kiṃ kṛtvā bījaṃ samaṃ samabhāgaṃ rasatulyaṃ yadbhāvyaṃ mahābījaṃ tat bhāvitaṃ kṛtvetyarthaḥ // 16.6-8:4 //
+
 sāraṇayantrasya vidhānamāha mūṣetyādi /  
-samakālam ekakālaṃ yathā syāttathā bījaṃ mūṣāntarnikṣipya tato'nantaraṃ mūṣāvaktraṃ sthagayet ācchādayet // GRhtCM_16.6-8:5 //
+samakālam ekakālaṃ yathā syāttathā bījaṃ mūṣāntarnikṣipya tato'nantaraṃ mūṣāvaktraṃ sthagayet ācchādayet // 16.6-8:5 //
 
-kena tailārdrapaṭena sāraṇatailārdravastreṇa // GRhtCM_16.6-8:6 //
-kiṃviśiṣṭena latādvayena vastracīradvayena protaṃ ca tadvitataṃ vistīrṇaṃ ca tat naddhaṃ baddhaṃ tena // GRhtCM_16.6-8:7 //
-akṣīyamāṇo milati na kṣīyata ityarthaḥ // GRhtCM_16.6-8:8 //
-sūte milati baddho jñeyaḥ bījaiḥ saha milito baddho bhavatītyarthaḥ // GRhtCM_16.6-8:9 //
-pītādivarṇakathanenāpi kartuṃ sūcitam // GRhtCM_16.6-8:10 //
+kena tailārdrapaṭena sāraṇatailārdravastreṇa // 16.6-8:6 //
 
-START GRht 16.9
+kiṃviśiṣṭena latādvayena vastracīradvayena protaṃ ca tadvitataṃ vistīrṇaṃ ca tat naddhaṃ baddhaṃ tena // 16.6-8:7 //
 
-<mercury:: pratisāraṇa>  
+akṣīyamāṇo milati na kṣīyata ityarthaḥ // 16.6-8:8 //
+
+sūte milati baddho jñeyaḥ bījaiḥ saha milito baddho bhavatītyarthaḥ // 16.6-8:9 //
+
+pītādivarṇakathanenāpi kartuṃ sūcitam // 16.6-8:10 //
+
+### 16.9
+
+\<mercury:: pratisāraṇa>  
 tadvadgabhīramūṣe sāraṇatailārdrameva rasarājam /  
-sūtāddviguṇaṃ kanakaṃ dattvā pratisārayettadanu // GRht_16.9 //
+sūtāddviguṇaṃ kanakaṃ dattvā pratisārayettadanu // 16.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sūtabījasāraṇānantaraṃ kanakasāraṇamāha tadvadityādi // GRhtCM_16.9:1 //
-tadvat pūrvavidhānena gabhīramūṣe dīrghamūṣāyāṃ sāraṇatailārdraṃ sāraṇatailāplutaṃ eva niścayena rasarājaṃ kuryāditi śeṣaḥ // GRhtCM_16.9:2 //
-tadanu tatpaścātsūtāddviguṇaṃ yatkanakaṃ hema tadatra dattvā pratisārayetsāraṇaṃ kuryātpūrvavat // GRhtCM_16.9:3 //
+sūtabījasāraṇānantaraṃ kanakasāraṇamāha tadvadityādi // 16.9:1 //
 
-START GRht 16.10
+tadvat pūrvavidhānena gabhīramūṣe dīrghamūṣāyāṃ sāraṇatailārdraṃ sāraṇatailāplutaṃ eva niścayena rasarājaṃ kuryāditi śeṣaḥ // 16.9:2 //
 
-<mercury:: anusāraṇa>  
+tadanu tatpaścātsūtāddviguṇaṃ yatkanakaṃ hema tadatra dattvā pratisārayetsāraṇaṃ kuryātpūrvavat // 16.9:3 //
+
+### 16.10
+
+\<mercury:: anusāraṇa>  
 bījena triguṇena tu sūtakamanusārayetprakāśastham /  
-vidhyantaramāha bījenetyādi // GRhtCM_16.9:1 //
+vidhyantaramāha bījenetyādi // 16.9:1 //
 
-prakāśasthaṃ prakāśamūṣāgataṃ sūtaṃ triguṇena bījena anusārayet pratisārayet // GRhtCM_16.9:2 //
+prakāśasthaṃ prakāśamūṣāgataṃ sūtaṃ triguṇena bījena anusārayet pratisārayet // 16.9:2 //
 
-START GRht 16.10
+### 16.10
 
-īṣannāgaṃ deyaṃ trividhāyāṃ sāraṇāyāṃ tu // GRht_16.10 //
+īṣannāgaṃ deyaṃ trividhāyāṃ sāraṇāyāṃ tu // 16.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kiṃ kṛtvā īṣadalpaṃ nāgaṃ dattvā trividhāyāṃ sāraṇāyāmevaṃ vidheyam iti // GRhtCM_16.10:1 //
+kiṃ kṛtvā īṣadalpaṃ nāgaṃ dattvā trividhāyāṃ sāraṇāyāmevaṃ vidheyam iti // 16.10:1 //
 
-START GRht 16.11-12
+### 16.11-12
 
-<sāraṇāyantra>  
+\<sāraṇāyantra>  
 kṛtvā mūṣāṃ dīrghāṃ bandhitatribhāgapraṇālikāṃ tāṃ ca /  
-tasyāgre prakaṭamūṣā sacchidrā sudṛḍhamṛttikāliptā // GRht_16.11 //
+tasyāgre prakaṭamūṣā sacchidrā sudṛḍhamṛttikāliptā // 16.11 //
 
 tasminprakṣipya rasaṃ sāraṇatailānvitaṃ tapte /  
-pradrāvya tulyakanakaṃ kṣipte'smin milati rasarājaḥ // GRht_16.12 //
+pradrāvya tulyakanakaṃ kṣipte'smin milati rasarājaḥ // 16.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāraṇayantramāha kṛtvetyādi // GRhtCM_16.11-12:1 //
-prathamaṃ dīrghāṃ mūṣāṃ kṛtvā ca punaḥ tāṃ bandhitatribhāgapraṇālikāṃ bandhitā tribhāge praṇālikā yasyāḥ sā tāṃ ca kṛtvā tasyāgre yantrasyāgre praṇālikāyāṃ mūṣāntarityarthaḥ // GRhtCM_16.11-12:2 //
-sudṛḍhamṛttikāliptā sacchidrā randhrasahitā prakaṭamūṣā prakāśamūṣā kāryeti yantram // GRhtCM_16.11-12:3 //
-tasminyantre sāraṇatailānvitaṃ rasaṃ prakṣipya tato'nantaraṃ tulyaṃ kanakaṃ pradrāvya gālayitvā tasminneva tapte yantre kṣipte sati raso milati ekatāṃ yāti // GRhtCM_16.11-12:4 //
+sāraṇayantramāha kṛtvetyādi // 16.11-12:1 //
 
-START GRht 16.13-16
+prathamaṃ dīrghāṃ mūṣāṃ kṛtvā ca punaḥ tāṃ bandhitatribhāgapraṇālikāṃ bandhitā tribhāge praṇālikā yasyāḥ sā tāṃ ca kṛtvā tasyāgre yantrasyāgre praṇālikāyāṃ mūṣāntarityarthaḥ // 16.11-12:2 //
 
-<sāraṇāyantra>  
+sudṛḍhamṛttikāliptā sacchidrā randhrasahitā prakaṭamūṣā prakāśamūṣā kāryeti yantram // 16.11-12:3 //
+
+tasminyantre sāraṇatailānvitaṃ rasaṃ prakṣipya tato'nantaraṃ tulyaṃ kanakaṃ pradrāvya gālayitvā tasminneva tapte yantre kṣipte sati raso milati ekatāṃ yāti // 16.11-12:4 //
+
+### 16.13-16
+
+\<sāraṇāyantra>  
 kṛtvā nalikāṃ dīrghāṃ ṣaḍaṃgulāṃ dhūrtakusumasaṃkāśām /  
-mūṣāpyadho vilagnā kartavyā vai mṛdā lepyā // GRht_16.13 //
+mūṣāpyadho vilagnā kartavyā vai mṛdā lepyā // 16.13 //
 
 aparā sūkṣmā nalikā kāryā saptāṃgulā sudṛḍhā /  
-madhye praviśati ca yathā tadvatkāryā ca dṛḍhamukhā // GRht_16.14 //
+madhye praviśati ca yathā tadvatkāryā ca dṛḍhamukhā // 16.14 //
 
 tasminsūtaḥ kṣiptaḥ sāraṇatailānvito madanaruddhamukhaḥ /  
-tadanu bṛhattamayā hema pradrāvya hemakoṣṭhikayā // GRht_16.15 //
+tadanu bṛhattamayā hema pradrāvya hemakoṣṭhikayā // 16.15 //
 
 tasminmadhye kṣiptvā nalikāgramadhomukhīṃ kuryāt /  
-antarūrdhvaṃ bhārākrāntāṃ sarati raso nātra saṃdehaḥ // GRht_16.16 //
+antarūrdhvaṃ bhārākrāntāṃ sarati raso nātra saṃdehaḥ // 16.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyadyantramāha kṛtvetyādi // GRhtCM_16.13-16:1 //
-pūrvavaddīrghāṃ dhūrtakusumasaṃkāśāṃ dhattūrapuṣpasaṃkāśāṃ pūrvayantranalikāyāḥ sthāne evaṃvidhāṃ ṣaḍaṅgulāṃ nalikāṃ kuryād iti vyaktiḥ // GRhtCM_16.13-16:2 //
-mūṣāpi adho vilagnā nalikāyāstalabhāge mūṣā vilagnā saṃlagnā kāryā // GRhtCM_16.13-16:3 //
-sā ca mṛdā mṛtsnayā lepyā // GRhtCM_16.13-16:4 //
-punarapi aparā sūkṣmā nālikā saptāṅgulā saptāṅgulaparimāṇā sudṛḍhā manoharakaṭhinā kāryā yathā madhye ṣaḍaṅgulanālikāntaḥ praviśati tadvattathā kāryā // GRhtCM_16.13-16:5 //
-kiṃbhūtā dṛḍhamukhā dṛḍhaṃ mukhaṃ yasyāḥ sā evaṃrūpā tasmin saṃsiddhe yantre sāraṇatailānvitaḥ sūtaḥ kṣiptaḥ san madanaruddhamukhaḥ kāryaḥ madanena sikthakena ruddhaṃ mudritaṃ mukhaṃ yasya saḥ // GRhtCM_16.13-16:6 //
-tadanu tatpaścāt hemakoṣṭhikayā hemno yā koṣṭhī eva koṣṭhikā tayā hema svarṇaṃ pradrāvya drāvayitvā tatra kṣipet ityadhyāhāryam // GRhtCM_16.13-16:7 //
-tasminyantre madhye'ntaḥ nalikāgraṃ nalikāyāḥ saptāṅgulāyā agrabhāgaṃ kṣiptvā adhomukhīṃ kuryāt punarūrdhvaṃ bhārākrāntāṃ kuryāt // GRhtCM_16.13-16:8 //
-iti kṛte sati rasaḥ sarati hemnā milati na saṃdehaḥ niyatamityarthaḥ // GRhtCM_16.13-16:9 //
+anyadyantramāha kṛtvetyādi // 16.13-16:1 //
 
-START GRht 16.17-18
+pūrvavaddīrghāṃ dhūrtakusumasaṃkāśāṃ dhattūrapuṣpasaṃkāśāṃ pūrvayantranalikāyāḥ sthāne evaṃvidhāṃ ṣaḍaṅgulāṃ nalikāṃ kuryād iti vyaktiḥ // 16.13-16:2 //
 
-<sāraṇāyantra>  
+mūṣāpi adho vilagnā nalikāyāstalabhāge mūṣā vilagnā saṃlagnā kāryā // 16.13-16:3 //
+
+sā ca mṛdā mṛtsnayā lepyā // 16.13-16:4 //
+
+punarapi aparā sūkṣmā nālikā saptāṅgulā saptāṅgulaparimāṇā sudṛḍhā manoharakaṭhinā kāryā yathā madhye ṣaḍaṅgulanālikāntaḥ praviśati tadvattathā kāryā // 16.13-16:5 //
+
+kiṃbhūtā dṛḍhamukhā dṛḍhaṃ mukhaṃ yasyāḥ sā evaṃrūpā tasmin saṃsiddhe yantre sāraṇatailānvitaḥ sūtaḥ kṣiptaḥ san madanaruddhamukhaḥ kāryaḥ madanena sikthakena ruddhaṃ mudritaṃ mukhaṃ yasya saḥ // 16.13-16:6 //
+
+tadanu tatpaścāt hemakoṣṭhikayā hemno yā koṣṭhī eva koṣṭhikā tayā hema svarṇaṃ pradrāvya drāvayitvā tatra kṣipet ityadhyāhāryam // 16.13-16:7 //
+
+tasminyantre madhye'ntaḥ nalikāgraṃ nalikāyāḥ saptāṅgulāyā agrabhāgaṃ kṣiptvā adhomukhīṃ kuryāt punarūrdhvaṃ bhārākrāntāṃ kuryāt // 16.13-16:8 //
+
+iti kṛte sati rasaḥ sarati hemnā milati na saṃdehaḥ niyatamityarthaḥ // 16.13-16:9 //
+
+### 16.17-18
+
+\<sāraṇāyantra>  
 kṛtvāṣṭāṃgulamūṣāṃ dhūrtakusumopamāṃ dṛḍhāṃ ślakṣṇām /  
-aparā madhyagatāpi ca sacchidrā ca saptāṃgulā kāryā // GRht_16.17 //
+aparā madhyagatāpi ca sacchidrā ca saptāṃgulā kāryā // 16.17 //
 
 niruddhatāṃ ca kṛtvā sūtaṃ prakṣipya tailasaṃyuktam /  
-nirdhūmaṃ karṣāgnau sthāpya mūṣāṃ susaṃdhitāṃ kṛtvā // GRht_16.18 //
+nirdhūmaṃ karṣāgnau sthāpya mūṣāṃ susaṃdhitāṃ kṛtvā // 16.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyadyantravidhānamāha kṛtvetyādi // GRhtCM_16.17-18:1 //
-aṣṭāṅgulamūṣāṃ aṣṭāṅgulaparimāṇadīrghāṃ dhūrtakusumopamāṃ kanakapuṣpasadṛśāṃ dṛḍhāṃ kaṭhināṃ ślakṣṇāṃ masṛṇāṃ evaṃvidhāṃ mūṣāṃ kṛtvā aparā dvitīyā saptāṅgulā saptāṅgulaparimāṇadīrghā sacchidrā randhrayuktā sā madhyagatā antaḥpraviṣṭā kāryā apītyavaśyaṃ iti mūṣādvayayantraṃ siddham // GRhtCM_16.17-18:2 //
-taccāha pūrvoktāyāmantaḥpraviṣṭāyāṃ saptāṅgulāyāṃ sūtaṃ tailasaṃyuktaṃ sāraṇatailasahitaṃ prakṣipya niruddhatāṃ ca kṛtvā nirdhūmaṃ yathā syāt tathā karṣāgnau mūṣāṃ sthāpya punaḥ kiṃ kṛtvā susaṃdhitāṃ sandhimudritāṃ kṛtvā pūrvavatsārayedityarthaḥ // GRhtCM_16.17-18:3 //
+anyadyantravidhānamāha kṛtvetyādi // 16.17-18:1 //
 
-START GRht 16.19-21
+aṣṭāṅgulamūṣāṃ aṣṭāṅgulaparimāṇadīrghāṃ dhūrtakusumopamāṃ kanakapuṣpasadṛśāṃ dṛḍhāṃ kaṭhināṃ ślakṣṇāṃ masṛṇāṃ evaṃvidhāṃ mūṣāṃ kṛtvā aparā dvitīyā saptāṅgulā saptāṅgulaparimāṇadīrghā sacchidrā randhrayuktā sā madhyagatā antaḥpraviṣṭā kāryā apītyavaśyaṃ iti mūṣādvayayantraṃ siddham // 16.17-18:2 //
 
-<sāraṇāyantra>  
+taccāha pūrvoktāyāmantaḥpraviṣṭāyāṃ saptāṅgulāyāṃ sūtaṃ tailasaṃyuktaṃ sāraṇatailasahitaṃ prakṣipya niruddhatāṃ ca kṛtvā nirdhūmaṃ yathā syāt tathā karṣāgnau mūṣāṃ sthāpya punaḥ kiṃ kṛtvā susaṃdhitāṃ sandhimudritāṃ kṛtvā pūrvavatsārayedityarthaḥ // 16.17-18:3 //
+
+### 16.19-21
+
+\<sāraṇāyantra>  
 vitastimātranalikāpi kāryā sudṛḍhe tadagrato mūṣe /  
-uttānaikā kāryā niśchidrā chidramudritā ca tanau // GRht_16.19 //
+uttānaikā kāryā niśchidrā chidramudritā ca tanau // 16.19 //
 
 dattvā sūtaṃ pūrvaṃ sāraṇatailānvitaṃ nidhāpya bhuvi /  
-uttānāyāṃ mūṣāyāṃ tasyāṃ bījaṃ samāvṛtya // GRht_16.20 //
+uttānāyāṃ mūṣāyāṃ tasyāṃ bījaṃ samāvṛtya // 16.20 //
 
 svacchaṃ jñātvā ca tatastadbījaṃ chidrasaṃsthitaṃ kuryāt /  
-bījaṃ sūtasyopari nipatati badhnātyasaṃdeham // GRht_16.21 //
+bījaṃ sūtasyopari nipatati badhnātyasaṃdeham // 16.21 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyayantravidhānamāha mūṣe kārye // GRhtCM_16.19-21:1 //
-kiṃviśiṣṭe tadagrato vitastimātranalike vitastiparimāṇe nalike yayoste evaṃvidhe sudṛḍhe ubhe kārye ityabhiprāyaḥ // GRhtCM_16.19-21:2 //
-tayormadhye ekā mūṣā uttānā kāryā aparā nimneti bhāvaḥ // GRhtCM_16.19-21:3 //
-uttānā kiṃviśiṣṭā niśchidrā nirvraṇā chidramudritā chidraṃ mudritaṃ yasyāṃ tanau mūṣāśarīre iti // GRhtCM_16.19-21:4 //
-taccāha pūrvaṃ prathamaṃ sūtaṃ yantre pūrvokte sāraṇatailānvitaṃ dattvā bhuvi nidhāpya tasyāṃ uktāyāṃ uttānāyāṃ mūṣāyāṃ bījaṃ mahābījaṃ samāvṛtya dravīkṛtya dattvetyarthaḥ // GRhtCM_16.19-21:5 //
-tato'nantaraṃ bījaṃ svacchamamalaṃ dravarūpaṃ jñātvā chidrasaṃsthitaṃ kuryāt chidrāntaḥ kṣipedityabhiprāyaḥ chidrāntaḥkṣepaṇāt bījaṃ rasasyopari patati sati sūtaṃ asaṃdehaṃ yathā syāttathā badhnāti bīje chidrāntaḥkṣepaṇānantaraṃ chidramacchidraṃ syādityarthaḥ // GRhtCM_16.19-21:6 //
+anyayantravidhānamāha mūṣe kārye // 16.19-21:1 //
 
-START GRht 16.22-23
+kiṃviśiṣṭe tadagrato vitastimātranalike vitastiparimāṇe nalike yayoste evaṃvidhe sudṛḍhe ubhe kārye ityabhiprāyaḥ // 16.19-21:2 //
 
-<sāraṇā (6)>  
+tayormadhye ekā mūṣā uttānā kāryā aparā nimneti bhāvaḥ // 16.19-21:3 //
+
+uttānā kiṃviśiṣṭā niśchidrā nirvraṇā chidramudritā chidraṃ mudritaṃ yasyāṃ tanau mūṣāśarīre iti // 16.19-21:4 //
+
+taccāha pūrvaṃ prathamaṃ sūtaṃ yantre pūrvokte sāraṇatailānvitaṃ dattvā bhuvi nidhāpya tasyāṃ uktāyāṃ uttānāyāṃ mūṣāyāṃ bījaṃ mahābījaṃ samāvṛtya dravīkṛtya dattvetyarthaḥ // 16.19-21:5 //
+
+tato'nantaraṃ bījaṃ svacchamamalaṃ dravarūpaṃ jñātvā chidrasaṃsthitaṃ kuryāt chidrāntaḥ kṣipedityabhiprāyaḥ chidrāntaḥkṣepaṇāt bījaṃ rasasyopari patati sati sūtaṃ asaṃdehaṃ yathā syāttathā badhnāti bīje chidrāntaḥkṣepaṇānantaraṃ chidramacchidraṃ syādityarthaḥ // 16.19-21:6 //
+
+### 16.22-23
+
+\<sāraṇā (6)>  
 sā ca prakāśamūṣā nyubjā kāryārdhāṅgulasaṃniviṣṭā /  
-nalikā kāryā vidhinā ūrdhve sūtastvadho bījam // GRht_16.22 //
+nalikā kāryā vidhinā ūrdhve sūtastvadho bījam // 16.22 //
 
 mūṣāṃ nirudhya vidhinā dhmātā koṣṭhe drutaṃ bījam /  
-jñātvā parivartya tato nibadhnāti sūtarājaṃ ca // GRht_16.23 //
+jñātvā parivartya tato nibadhnāti sūtarājaṃ ca // 16.23 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-setyādi // GRhtCM_16.22-23:1 //
-punaḥ sā vitastimātranalikā prakāśamūṣā ardhāṅgulasuniviṣṭā mūṣāntaḥ praviṣṭā nyubjā adhomukhī kāryā tasyāḥ prakāśamūṣāyāḥ nalikā praṇālikā vidhinā śāstravārtikasaṃpradāyena kāryā yathordhve sūto bhavedadho bījamityarthaḥ mūṣām ityādi // GRhtCM_16.22-23:2 //
-mūṣāṃ nirudhya randhraṃ dūrīkṛtya vidhinā koṣṭhe koṣṭhīyantre sā mūṣā dhmātā kāryā drutaṃ dravarūpaṃ kṛtaṃ bījaṃ jñātvā parivartya ca mūṣāyāṃ bījasya parivartanaṃ kṛtvā tato bījaṃ sūtarājaṃ badhnātīti // GRhtCM_16.22-23:3 //
+setyādi // 16.22-23:1 //
 
-START GRht 16.24
+punaḥ sā vitastimātranalikā prakāśamūṣā ardhāṅgulasuniviṣṭā mūṣāntaḥ praviṣṭā nyubjā adhomukhī kāryā tasyāḥ prakāśamūṣāyāḥ nalikā praṇālikā vidhinā śāstravārtikasaṃpradāyena kāryā yathordhve sūto bhavedadho bījamityarthaḥ mūṣām ityādi // 16.22-23:2 //
 
-<sāraṇā:: with ḍamaruyantra>  
+mūṣāṃ nirudhya randhraṃ dūrīkṛtya vidhinā koṣṭhe koṣṭhīyantre sā mūṣā dhmātā kāryā drutaṃ dravarūpaṃ kṛtaṃ bījaṃ jñātvā parivartya ca mūṣāyāṃ bījasya parivartanaṃ kṛtvā tato bījaṃ sūtarājaṃ badhnātīti // 16.22-23:3 //
+
+### 16.24
+
+\<sāraṇā:: with ḍamaruyantra>  
 athavā ḍamarukayantre sāraṇavidhinā niyojitaḥ sūtaḥ /  
-sarati rasendro vidhinā jñātvā tatkarmakauśalyam // GRht_16.24 //
+sarati rasendro vidhinā jñātvā tatkarmakauśalyam // 16.24 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-athānyadyantram āha athavetyādi // GRhtCM_16.24:1 //
-vidhinā sāraṇavidhānena ḍamarukayantre uktalakṣaṇapātanakaraṇocite yantre sūto niyojitaḥ san sarati bījena milati // GRhtCM_16.24:2 //
+athānyadyantram āha athavetyādi // 16.24:1 //
 
-START GRht 16.25
+vidhinā sāraṇavidhānena ḍamarukayantre uktalakṣaṇapātanakaraṇocite yantre sūto niyojitaḥ san sarati bījena milati // 16.24:2 //
 
-<jāraṇā after sāraṇā => vedha potency>  
+### 16.25
+
+\<jāraṇā after sāraṇā => vedha potency>  
 tatsāritaṃ rasendraṃ grāsavidhānena jārayettadanu /  
-punarapi sāritasūto vidhyati koṭyaṃśataḥ śulbam // GRht_16.25 //
+punarapi sāritasūto vidhyati koṭyaṃśataḥ śulbam // 16.25 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kiṃ kṛtvā rasendro niyojitaḥ jñātvā tatkarmakauśalyaṃ rasendrakarmaprāvīṇyaṃ jñātveti // GRhtCM_16.25:1 //
+kiṃ kṛtvā rasendro niyojitaḥ jñātvā tatkarmakauśalyaṃ rasendrakarmaprāvīṇyaṃ jñātveti // 16.25:1 //
 
-START GRht 16.26
+### 16.26
 
-<sāraṇā:: with krāmaṇāvasā>  
+\<sāraṇā:: with krāmaṇāvasā>  
 krāmaṇavasādiyogādvidhinā sūtaḥ saratyeva /  
-capalatvātilaghutvādbījaṃ yato'tha vipluṣaḥ kāryaḥ // GRht_16.26 //
+capalatvātilaghutvādbījaṃ yato'tha vipluṣaḥ kāryaḥ // 16.26 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvoktaṃ dṛḍhīkartumāha krāmaṇetyādi // GRhtCM_16.26:1 //
-sūto vidhinoktavidhānena krāmaṇocitā yā vasā maṇḍūkādīnāṃ tā eva ādayo yeṣāṃ teṣāṃ yogātsarati sāraṇā syāt punarbījayuto'pi sūtaḥ capalatvātilaghutvāt capalatvaṃ cañcalatvaṃ ca atilaghutvaṃ ca tasmāddhetoḥ avipluṣaḥ sthiraḥ kāryaḥ // GRhtCM_16.26:2 //
+pūrvoktaṃ dṛḍhīkartumāha krāmaṇetyādi // 16.26:1 //
 
-START GRht 16.27
+sūto vidhinoktavidhānena krāmaṇocitā yā vasā maṇḍūkādīnāṃ tā eva ādayo yeṣāṃ teṣāṃ yogātsarati sāraṇā syāt punarbījayuto'pi sūtaḥ capalatvātilaghutvāt capalatvaṃ cañcalatvaṃ ca atilaghutvaṃ ca tasmāddhetoḥ avipluṣaḥ sthiraḥ kāryaḥ // 16.26:2 //
 
-<sāraṇa, krāmaṇa:: with lead etc.>  
+### 16.27
+
+\<sāraṇa, krāmaṇa:: with lead etc.>  
 sarati sukhena ca sūto dahati mukhaṃ naiva hastapādādi /  
-kramati rasaḥ phaṇiyogānmākṣikayutahemagairikayā // GRht_16.27 //
+kramati rasaḥ phaṇiyogānmākṣikayutahemagairikayā // 16.27 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvoktaguṇānāha saratītyādi // GRhtCM_16.27:1 //
-pūrvavidhānā sūtaḥ sarati sāritaḥ sūto mukhaṃ na dahati hastapādādi ca aṅgavibhāgaṃ naiva dahati // GRhtCM_16.27:2 //
-punaḥ phaṇiyogāt nāgasaṃyogataḥ mākṣikayutahemagairikayā saha tāpyamilitasvarṇagairikayā sārdhaṃ krāmati // GRhtCM_16.27:3 //
+pūrvoktaguṇānāha saratītyādi // 16.27:1 //
 
-START GRht 16.28
+pūrvavidhānā sūtaḥ sarati sāritaḥ sūto mukhaṃ na dahati hastapādādi ca aṅgavibhāgaṃ naiva dahati // 16.27:2 //
 
-<druti, sāraṇā>  
+punaḥ phaṇiyogāt nāgasaṃyogataḥ mākṣikayutahemagairikayā saha tāpyamilitasvarṇagairikayā sārdhaṃ krāmati // 16.27:3 //
+
+### 16.28
+
+\<druti, sāraṇā>  
 mākṣīkasattvayogātphaṇiyogānnāgavad dravati śīghram /  
-dravati ca kanake sūtaḥ saṃsāryate vidhinā // GRht_16.28 //
+dravati ca kanake sūtaḥ saṃsāryate vidhinā // 16.28 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sukhena sāraṇavidhānamāha mākṣiketyādi // GRhtCM_16.28:1 //
-kanakaṃ hema mākṣikasattvayogāt phaṇisaṃyogānnāgasaṃyogācca śīghraṃ dravati kanake dravati sati vidhinā sāraṇatailādinā saṃsāryate sāraṇā kriyata iti // GRhtCM_16.28:2 //
+sukhena sāraṇavidhānamāha mākṣiketyādi // 16.28:1 //
 
-START GRht 16.29
+kanakaṃ hema mākṣikasattvayogāt phaṇisaṃyogānnāgasaṃyogācca śīghraṃ dravati kanake dravati sati vidhinā sāraṇatailādinā saṃsāryate sāraṇā kriyata iti // 16.28:2 //
 
-<mercury:: preparation for vedha>  
+### 16.29
+
+\<mercury:: preparation for vedha>  
 tasmād dravyavidhāyī sūto bījena sārito laghunā /  
-samasāritaḥ subaddho mūṣāyāṃ syātsamāvartaḥ // GRht_16.29 //
+samasāritaḥ subaddho mūṣāyāṃ syātsamāvartaḥ // 16.29 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāraṇayā pāradaguṇānāha tasmādityādi // GRhtCM_16.29:1 //
-tasmāddhetoḥ sūto dravyavidhāyī syāt iti śeṣaḥ dravyakartetyartha // GRhtCM_16.29:2 //
-alaghunā bījena analpaparimāṇena mahābījena sāritaḥ san samasāritaḥ san baddho bhavet ityadhyāhāraḥ // GRhtCM_16.29:3 //
-mūṣāyāṃ samāvarto dravaṇaṃ syāt vahnidhamanāt iti śeṣaḥ // GRhtCM_16.29:4 //
+sāraṇayā pāradaguṇānāha tasmādityādi // 16.29:1 //
 
-START GRht 16.30
+tasmāddhetoḥ sūto dravyavidhāyī syāt iti śeṣaḥ dravyakartetyartha // 16.29:2 //
+
+alaghunā bījena analpaparimāṇena mahābījena sāritaḥ san samasāritaḥ san baddho bhavet ityadhyāhāraḥ // 16.29:3 //
+
+mūṣāyāṃ samāvarto dravaṇaṃ syāt vahnidhamanāt iti śeṣaḥ // 16.29:4 //
+
+### 16.30
 
 <(prati-, anu-)sāraṇā>  
 sāritavartitasūtaḥ samānabījena milati yaḥ sāryaḥ /  
-dviguṇena pratisāryaḥ sa cānusāryaśca triguṇena // GRht_16.30 //
+dviguṇena pratisāryaḥ sa cānusāryaśca triguṇena // 16.30 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāraṇakramamāha sarityādi // GRhtCM_16.30:1 //
-sāritavartitasūtaḥ sāritaścāsau vartitaś ceti vigrahaḥ // GRhtCM_16.30:2 //
-yaḥ samānabījena tulyamahābījena milati sa sāryaḥ yo dviguṇena milati saḥ pratisāryaḥ yaśca triguṇena so'nusārya iti sāraṇākramo darśitaḥ // GRhtCM_16.30:3 //
+sāraṇakramamāha sarityādi // 16.30:1 //
 
-START GRht 16.31
+sāritavartitasūtaḥ sāritaścāsau vartitaś ceti vigrahaḥ // 16.30:2 //
 
-<sāraṇa <=> vedha potency>  
+yaḥ samānabījena tulyamahābījena milati sa sāryaḥ yo dviguṇena milati saḥ pratisāryaḥ yaśca triguṇena so'nusārya iti sāraṇākramo darśitaḥ // 16.30:3 //
+
+### 16.31
+
+\<sāraṇa <=> vedha potency>  
 śatavedhī sāryaḥ pratisāritaḥ syātsahasravedhī ca /  
-anusārito'yutena ca vidhināpi balābalaṃ jñātvā // GRht_16.31 //
+anusārito'yutena ca vidhināpi balābalaṃ jñātvā // 16.31 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāraṇakramasya guṇānāha śatetyādi // GRhtCM_16.31:1 //
-yaḥ sāryaḥ samasāritaḥ sa śatavedhī syād ityabhiprāyaḥ // GRhtCM_16.31:2 //
-punaḥ pratisāritaḥ dviguṇabījena sārito yaḥ sūtaḥ sa sahasravedhī syāt // GRhtCM_16.31:3 //
-ca punaḥ anusāritaḥ triguṇabījena sāritaḥ sa ayutena ayutavedhī syāditi vyaktiḥ // GRhtCM_16.31:4 //
-vidhinā ityuktavidhānena // GRhtCM_16.31:5 //
-balābalaṃ jñātvā nyūnādhikyaṃ matvā vidhinā yukta iti śeṣaḥ // GRhtCM_16.31:6 //
+sāraṇakramasya guṇānāha śatetyādi // 16.31:1 //
 
-START GRht 16.32
+yaḥ sāryaḥ samasāritaḥ sa śatavedhī syād ityabhiprāyaḥ // 16.31:2 //
+
+punaḥ pratisāritaḥ dviguṇabījena sārito yaḥ sūtaḥ sa sahasravedhī syāt // 16.31:3 //
+
+ca punaḥ anusāritaḥ triguṇabījena sāritaḥ sa ayutena ayutavedhī syāditi vyaktiḥ // 16.31:4 //
+
+vidhinā ityuktavidhānena // 16.31:5 //
+
+balābalaṃ jñātvā nyūnādhikyaṃ matvā vidhinā yukta iti śeṣaḥ // 16.31:6 //
+
+### 16.32
 
 anusāritena tu samaḥ svacchaḥ sūtaḥ sāritastadanu /  
-sa bhavati lakṣavedhī pratisāritaḥ prayutavedhī ca // GRht_16.32 //
+sa bhavati lakṣavedhī pratisāritaḥ prayutavedhī ca // 16.32 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-sāritapratisāritādanusāritasya viśeṣamāha anvityādi // GRhtCM_16.32:1 //
-tu punaḥ svacchaḥ pradhānasaṃskāraiḥ saṃskṛtaḥ sūtaḥ anusāritena samaḥ triguṇabījena sārito'nusāritastena tulyo yadi syātsa ca lakṣavedhī syāt // GRhtCM_16.32:2 //
-evaṃ pratisāritaḥ sūtaḥ samena sārito 'yutavedhī syāt // GRhtCM_16.32:3 //
-evaṃ svecchātisvacchavṛddhau vedhasyāpi vṛddhiḥ syāditi rahasyam // GRhtCM_16.32:4 //
+sāritapratisāritādanusāritasya viśeṣamāha anvityādi // 16.32:1 //
 
-START GRht 16.33
+tu punaḥ svacchaḥ pradhānasaṃskāraiḥ saṃskṛtaḥ sūtaḥ anusāritena samaḥ triguṇabījena sārito'nusāritastena tulyo yadi syātsa ca lakṣavedhī syāt // 16.32:2 //
+
+evaṃ pratisāritaḥ sūtaḥ samena sārito 'yutavedhī syāt // 16.32:3 //
+
+evaṃ svecchātisvacchavṛddhau vedhasyāpi vṛddhiḥ syāditi rahasyam // 16.32:4 //
+
+### 16.33
 
 koṭiṃ vidhyati sūto'pyanusāritaḥ sarati bījena /  
-pratisārito'nusārito daśakoṭiṃ vidhyate sūtaḥ // GRht_16.33 //
+pratisārito'nusārito daśakoṭiṃ vidhyate sūtaḥ // 16.33 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tathottarasattvena guṇādhikyamāha koṭimityādi // GRhtCM_16.33:1 //
-sūte sarito bījena grāsanyāyaṃ vihāya samena bījenānusārito yaḥ sa koṭisaṃkhyāṃ dhātūnāmiti śeṣaḥ sūto vidhyati // GRhtCM_16.33:2 //
-yathoktasārite sūte daśaguṇavṛddhiḥ sarvatraiveti veditavyam // GRhtCM_16.33:3 //
+tathottarasattvena guṇādhikyamāha koṭimityādi // 16.33:1 //
 
-START GRht 16.34
+sūte sarito bījena grāsanyāyaṃ vihāya samena bījenānusārito yaḥ sa koṭisaṃkhyāṃ dhātūnāmiti śeṣaḥ sūto vidhyati // 16.33:2 //
+
+yathoktasārite sūte daśaguṇavṛddhiḥ sarvatraiveti veditavyam // 16.33:3 //
+
+### 16.34
 
 pratisāritastathābjaṃ tvanusāritaḥ kharvavedhī ca /  
-evaṃ sāraṇayogātkurute vedhaṃ yathepsitaṃ vidhinā // GRht_16.34 //
+evaṃ sāraṇayogātkurute vedhaṃ yathepsitaṃ vidhinā // 16.34 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha pratītyādi // GRhtCM_16.34:1 //
-pratisāritaḥ sūto dviguṇabījena vāraikena sārito rasaḥ abjasaṃkhyāṃ vidhyati // GRhtCM_16.34:2 //
-tu punar anusāritaḥ triguṇena bījena vāraikena sāritaḥ sūtaḥ kharvavedhī syāt kharvasaṃkhyāke dravyasaṃbandhaṃ karotītyabhiprāyaḥ // GRhtCM_16.34:3 //
-evamuktaprakāreṇa vidhinā śāstrajñavārtikasaṃpradāyena sāraṇayogāt yathepsitaṃ vedhaṃ kurute yathāvāñchitam ityarthaḥ // GRhtCM_16.34:4 //
+viśeṣamāha pratītyādi // 16.34:1 //
 
-START GRht 16.35
+pratisāritaḥ sūto dviguṇabījena vāraikena sārito rasaḥ abjasaṃkhyāṃ vidhyati // 16.34:2 //
+
+tu punar anusāritaḥ triguṇena bījena vāraikena sāritaḥ sūtaḥ kharvavedhī syāt kharvasaṃkhyāke dravyasaṃbandhaṃ karotītyabhiprāyaḥ // 16.34:3 //
+
+evamuktaprakāreṇa vidhinā śāstrajñavārtikasaṃpradāyena sāraṇayogāt yathepsitaṃ vedhaṃ kurute yathāvāñchitam ityarthaḥ // 16.34:4 //
+
+### 16.35
 
 anusāritena sārito vidhyati śulbaṃ nikharvasaṃkhyākam /  
-pratisāritastu vidhyati padmaṃ svanusāritaḥ śaṅkham // GRht_16.35 //
+pratisāritastu vidhyati padmaṃ svanusāritaḥ śaṅkham // 16.35 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-punarviśeṣamāha anvityādi // GRhtCM_16.35:1 //
-anusāritena triguṇaprathamagrāsanyāyena bījena sāritaḥ sūto nikharvasaṃkhyākaṃ śulbaṃ vidhyati tu punaḥ pratisāritaḥ ṣaḍguṇaprathamagrāsanyāyena sāritaḥ sūtaḥ padmasaṃkhyākaṃ vidhyati // GRhtCM_16.35:2 //
-punar anusārito navaguṇagrāsanyāyena bījena sāritaḥ sūtaḥ śaṅkhasaṃkhyāṃ vidhyatīti // GRhtCM_16.35:3 //
+punarviśeṣamāha anvityādi // 16.35:1 //
 
-START GRht 16.36
+anusāritena triguṇaprathamagrāsanyāyena bījena sāritaḥ sūto nikharvasaṃkhyākaṃ śulbaṃ vidhyati tu punaḥ pratisāritaḥ ṣaḍguṇaprathamagrāsanyāyena sāritaḥ sūtaḥ padmasaṃkhyākaṃ vidhyati // 16.35:2 //
 
-<lead (?):: vedha (?)>  
+punar anusārito navaguṇagrāsanyāyena bījena sāritaḥ sūtaḥ śaṅkhasaṃkhyāṃ vidhyatīti // 16.35:3 //
+
+### 16.36
+
+\<lead (?):: vedha (?)>  
 vidhyed dviguṇaṃ dravyaṃ nāgaṃ dattvānuvāhayecchanakaiḥ /  
-tāvadyāvatkanakaṃ divyaṃ pronmīlayetsakalam // GRht_16.36 //
+tāvadyāvatkanakaṃ divyaṃ pronmīlayetsakalam // 16.36 //
 
 iti paramahaṃsaparivrājakācāryaśrīmadgovindabhagavatpādaviracite rasahṛdayatantre sāraṇātmakaḥ ṣoḍaśo'vabodhaḥ //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-punarviśeṣamāha vidhyedityādi // GRhtCM_16.36:1 //
-kanakaṃ hema dattvā śanakair nīcais tāvadanuvāhayet yāvaddivyaṃ pravaraṃ kanakaṃ bhavediti śeṣaḥ // GRhtCM_16.36:2 //
-punaryāvatsakalaṃ samastaṃ nāgaṃ pronmīlayenniḥśeṣaṃ kuryādityabhiprāyaḥ // GRhtCM_16.36:3 //
-punastatkanakaṃ dviguṇaṃ svato dravyaṃ vidhyet vā sūtakena sāritaṃ sat dravyaṃ kanakaṃ śatasahasrādisaṃkhyāto dviguṇasaṃkhyākaṃ dravyaṃ śulbādikaṃ vidhyed iti rahasyam // GRhtCM_16.36:4 //
+punarviśeṣamāha vidhyedityādi // 16.36:1 //
 
-START GRht 17.1
+kanakaṃ hema dattvā śanakair nīcais tāvadanuvāhayet yāvaddivyaṃ pravaraṃ kanakaṃ bhavediti śeṣaḥ // 16.36:2 //
+
+punaryāvatsakalaṃ samastaṃ nāgaṃ pronmīlayenniḥśeṣaṃ kuryādityabhiprāyaḥ // 16.36:3 //
+
+punastatkanakaṃ dviguṇaṃ svato dravyaṃ vidhyet vā sūtakena sāritaṃ sat dravyaṃ kanakaṃ śatasahasrādisaṃkhyāto dviguṇasaṃkhyākaṃ dravyaṃ śulbādikaṃ vidhyed iti rahasyam // 16.36:4 //
+
+### 17.1
 
 iti kṛtasāraṇavidhirapi balavānapi sūtarāṭ kriyāyogāt /  
-saṃveṣṭya tiṣṭhati lohaṃ no viśati krāmaṇārahitaḥ // GRht_17.1 //
+saṃveṣṭya tiṣṭhati lohaṃ no viśati krāmaṇārahitaḥ // 17.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 susaṃskṛtā mukhāntaḥsthā viśadāśca hitārthakāḥ /  
-tathā parocitāḥ pūtā bhavantyamarajā giraḥ // GRhtCM_17.1:1 //
+tathā parocitāḥ pūtā bhavantyamarajā giraḥ // 17.1:1 //
 
-atha krāmaṇapraśaṃsām āha itītyādi // GRhtCM_17.1:2 //
-uktavidhānena kṛtaḥ sāraṇasya vidhir yasmin sūtarāje evaṃvidhiḥ sūtarāṭ balavān bhavediti śeṣaḥ // GRhtCM_17.1:3 //
-kutaḥ kriyāyogāt kṛtyakaraṇāt // GRhtCM_17.1:4 //
-yādṛk kṛtyaṃ kriyate tādṛk balavān syād ityabhiprāyaḥ // GRhtCM_17.1:5 //
-evaṃvidho'pi krāmaṇārahitaḥ krāmaṇavarjito lohaṃ na viśati lohāntaḥpraveśaṃ na karoti tato hetor lohaṃ dhātuṃ saṃveṣṭya pariveṣṭanaṃ kṛtvā tiṣṭhati bāhyarāgadāyī syāditi // GRhtCM_17.1:6 //
+atha krāmaṇapraśaṃsām āha itītyādi // 17.1:2 //
 
-START GRht 17.2
+uktavidhānena kṛtaḥ sāraṇasya vidhir yasmin sūtarāje evaṃvidhiḥ sūtarāṭ balavān bhavediti śeṣaḥ // 17.1:3 //
+
+kutaḥ kriyāyogāt kṛtyakaraṇāt // 17.1:4 //
+
+yādṛk kṛtyaṃ kriyate tādṛk balavān syād ityabhiprāyaḥ // 17.1:5 //
+
+evaṃvidho'pi krāmaṇārahitaḥ krāmaṇavarjito lohaṃ na viśati lohāntaḥpraveśaṃ na karoti tato hetor lohaṃ dhātuṃ saṃveṣṭya pariveṣṭanaṃ kṛtvā tiṣṭhati bāhyarāgadāyī syāditi // 17.1:6 //
+
+### 17.2
 
 annaṃ vā dravyaṃ vā yathānupānena dhātuṣu kramate /  
-evaṃ krāmaṇayogādrasarājo viśati loheṣu // GRht_17.2 //
+evaṃ krāmaṇayogādrasarājo viśati loheṣu // 17.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-dehalohayoḥ sādṛśyamāha annamityādi // GRhtCM_17.2:1 //
-yatheti sādṛśye // GRhtCM_17.2:2 //
-annaṃ godhūmādikaṃ vā dravyaṃ auṣadhaṃ anupānena saha jalādinā sārdhaṃ dhātuṣu māṃsādiṣu saptasu kramate vyāpnoti tathā amunā vakṣyamāṇavidhānena krāmaṇayogāt krāmaṇāya yogaḥ kunaṭīmākṣikaviṣādis tataḥ sūtarājo loharūpyādiṣu viśati bāhyābhyantaraṃ vidhyatītyarthaḥ // GRhtCM_17.2:3 //
+dehalohayoḥ sādṛśyamāha annamityādi // 17.2:1 //
 
-START GRht 17.3-5
+yatheti sādṛśye // 17.2:2 //
 
-<krāmaṇayoga (1)>  
+annaṃ godhūmādikaṃ vā dravyaṃ auṣadhaṃ anupānena saha jalādinā sārdhaṃ dhātuṣu māṃsādiṣu saptasu kramate vyāpnoti tathā amunā vakṣyamāṇavidhānena krāmaṇayogāt krāmaṇāya yogaḥ kunaṭīmākṣikaviṣādis tataḥ sūtarājo loharūpyādiṣu viśati bāhyābhyantaraṃ vidhyatītyarthaḥ // 17.2:3 //
+
+### 17.3-5
+
+\<krāmaṇayoga (1)>  
 kāntaviṣarasakadaradai raktailendragopikādyaiśca /  
-krāmaṇametacchreṣṭhaṃ lepe kṣepe sadā yojyam // GRht_17.3 //
+krāmaṇametacchreṣṭhaṃ lepe kṣepe sadā yojyam // 17.3 //
 
-<krāmaṇayoga (2)>  
+\<krāmaṇayoga (2)>  
 kunaṭīmākṣikaviṣaṃ nararudhiraṃ vāyasasya viṣṭhā ca /  
-mahiṣīṇāṃ karṇamalaṃ strīkṣīraṃ krāmaṇe balakṛt // GRht_17.4 //
+mahiṣīṇāṃ karṇamalaṃ strīkṣīraṃ krāmaṇe balakṛt // 17.4 //
 
-<krāmaṇayoga (3)>  
+\<krāmaṇayoga (3)>  
 ṭaṅkaṇakunaṭīrāmaṭhabhūmilatāsaṃyutaṃ mahārudhiram /  
-krāmaṇametatkathitaṃ lepe kṣepe sadā yojyam // GRht_17.5 //
+krāmaṇametatkathitaṃ lepe kṣepe sadā yojyam // 17.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-krāmaṇayogamāha kāntaviṣetyādi // GRhtCM_17.3-5:1 //
-kāntaṃ cumbakaṃ viṣaṃ kandajaṃ viṣaṃ kandaviṣāṇi kālakūṭādīni trayodaśa daradaṃ hiṅgulaṃ taiḥ ca punaḥ raktatailendragopādyaiḥ rakto raktakavargaḥ tailaṃ kaṅguṇyādeḥ indragopo jīvaviśeṣaḥ ityādyāḥ krāmaṇocitās tacca // GRhtCM_17.3-5:2 //
-etat śreṣṭhaṃ sarvottamaṃ krāmaṇaṃ anena sūtaḥ krāmati viśati loheṣviti vyāptiḥ tatkrāmaṇaṃ kathitam // GRhtCM_17.3-5:3 //
-tallepe kṣepe ca yojyamityarthaḥ // GRhtCM_17.3-5:4 //
+krāmaṇayogamāha kāntaviṣetyādi // 17.3-5:1 //
 
-START GRht 17.6
+kāntaṃ cumbakaṃ viṣaṃ kandajaṃ viṣaṃ kandaviṣāṇi kālakūṭādīni trayodaśa daradaṃ hiṅgulaṃ taiḥ ca punaḥ raktatailendragopādyaiḥ rakto raktakavargaḥ tailaṃ kaṅguṇyādeḥ indragopo jīvaviśeṣaḥ ityādyāḥ krāmaṇocitās tacca // 17.3-5:2 //
 
-<krāmaṇayoga (4): für Gold-/Silberherstellung>
+etat śreṣṭhaṃ sarvottamaṃ krāmaṇaṃ anena sūtaḥ krāmati viśati loheṣviti vyāptiḥ tatkrāmaṇaṃ kathitam // 17.3-5:3 //
+
+tallepe kṣepe ca yojyamityarthaḥ // 17.3-5:4 //
+
+### 17.6
+
+\<krāmaṇayoga (4): für Gold-/Silberherstellung>
 
 śilayā nihato nāgo vaṅgaṃ vā tālakena śuddhena /  
-kramaśaḥ pīte śukle krāmaṇametatsamuddiṣṭam // GRht_17.6 //
+kramaśaḥ pīte śukle krāmaṇametatsamuddiṣṭam // 17.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha śilayetyādi // GRhtCM_17.6:1 //
-nāgaḥ sīsakaḥ śilayā manohvayā nihato māritaḥ punaḥ vaṅgaṃ śuddhena doṣavarjitena tālena nihataṃ kramaśaḥ krameṇa pīte hemakarmaṇi śukle rūpyakarmaṇi etatkrāmaṇaṃ samuddiṣṭaṃ samyak prakāśitaṃ pītakarmaṇi nāgaḥ śuklakarmaṇi vaṅgaṃ ca niyojitavyam ityarthaḥ // GRhtCM_17.6:2 //
+anyaccāha śilayetyādi // 17.6:1 //
 
-START GRht 17.7
+nāgaḥ sīsakaḥ śilayā manohvayā nihato māritaḥ punaḥ vaṅgaṃ śuddhena doṣavarjitena tālena nihataṃ kramaśaḥ krameṇa pīte hemakarmaṇi śukle rūpyakarmaṇi etatkrāmaṇaṃ samuddiṣṭaṃ samyak prakāśitaṃ pītakarmaṇi nāgaḥ śuklakarmaṇi vaṅgaṃ ca niyojitavyam ityarthaḥ // 17.6:2 //
 
-<krāmaṇa>  
+### 17.7
+
+\<krāmaṇa>  
 tīkṣṇaṃ daradena hataṃ śulbaṃ vā tāpyamāritaṃ vidhinā /  
-krāmaṇametatkathitaṃ kāntamukhaṃ mākṣikairvāpi // GRht_17.7 //
+krāmaṇametatkathitaṃ kāntamukhaṃ mākṣikairvāpi // 17.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha tīkṣṇamityādi // GRhtCM_17.7:1 //
-daradena hiṅgulena hataṃ māritaṃ tīkṣṇaṃ sāro vidhinā arivargavidhānena tāpyena svarṇamākṣikena māritaṃ śulbaṃ tāmraṃ etadapi krāmaṇaṃ kathitaṃ vā kāntamukhaṃ kāntaṃ lohajāti uktaṃ granthādau tat mukhaṃ pradhānaṃ yasya tat mākṣikairvā māritaṃ niyojyaṃ iti śeṣaḥ // GRhtCM_17.7:2 //
+anyaccāha tīkṣṇamityādi // 17.7:1 //
 
-START GRht 17.8
+daradena hiṅgulena hataṃ māritaṃ tīkṣṇaṃ sāro vidhinā arivargavidhānena tāpyena svarṇamākṣikena māritaṃ śulbaṃ tāmraṃ etadapi krāmaṇaṃ kathitaṃ vā kāntamukhaṃ kāntaṃ lohajāti uktaṃ granthādau tat mukhaṃ pradhānaṃ yasya tat mākṣikairvā māritaṃ niyojyaṃ iti śeṣaḥ // 17.7:2 //
+
+### 17.8
 
 mākṣikasattvaṃ nāgaṃ vihāya na krāmaṇaṃ kimapyasti /  
-dalasiddhe rasasiddhe vidhāvasau bhavati khalu saphalaḥ // GRht_17.8 //
+dalasiddhe rasasiddhe vidhāvasau bhavati khalu saphalaḥ // 17.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣavidhānamāha mākṣikasattvam ityādi // GRhtCM_17.8:1 //
-mākṣikasattvaṃ tāpyasāraṃ nāgaḥ sīsakaḥ taṃ vihāya nānyatkimapyasti krāmaṇaṃ na krāmaṇamiti bhāvaḥ // GRhtCM_17.8:2 //
-khalviti jijñāsāyām // GRhtCM_17.8:3 //
-dalasiddhe vidhau saṃskāraiḥ pūrṇatāṃ nīte sati asau vidhiḥ saphalaḥ // GRhtCM_17.8:4 //
+viśeṣavidhānamāha mākṣikasattvam ityādi // 17.8:1 //
 
-START GRht 18.1
+mākṣikasattvaṃ tāpyasāraṃ nāgaḥ sīsakaḥ taṃ vihāya nānyatkimapyasti krāmaṇaṃ na krāmaṇamiti bhāvaḥ // 17.8:2 //
 
-<vedhamahattva>
+khalviti jijñāsāyām // 17.8:3 //
+
+dalasiddhe vidhau saṃskāraiḥ pūrṇatāṃ nīte sati asau vidhiḥ saphalaḥ // 17.8:4 //
+
+### 18.1
+
+\<vedhamahattva>
 
 anayā khalu sāraṇayā krāmaṇena ca viśati yojito vidhivat /  
-asati vedhavidhau na rasaḥ svaguṇānprakāśayati // GRht_18.1 //
+asati vedhavidhau na rasaḥ svaguṇānprakāśayati // 18.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 vyavāyibheṣajopete dravye kṣipto rasaḥ khalu /  
 vedha ityucyate tajjñaiḥ sa ca naikavidhaḥ smṛtaḥ /  
-iti paribhāṣā // GRhtCM_18.1:1 //
+iti paribhāṣā // 18.1:1 //
 
-krāmaṇasaṃskārādhikāramāha anayetyādi // GRhtCM_18.1:2 //
-anayā uktayā sāraṇayā saha krāmaṇasaṃskāre kṛte sati raso viśati krāmati punarvedhavidhau kṛte sati rasaḥ svaguṇān prakāśayatīti veditavyam // GRhtCM_18.1:3 //
+krāmaṇasaṃskārādhikāramāha anayetyādi // 18.1:2 //
 
-START GRht 18.2
+anayā uktayā sāraṇayā saha krāmaṇasaṃskāre kṛte sati raso viśati krāmati punarvedhavidhau kṛte sati rasaḥ svaguṇān prakāśayatīti veditavyam // 18.1:3 //
 
-<hemakṛṣṭi>  
+### 18.2
+
+\<hemakṛṣṭi>  
 rasadaradatāpyagandhakamanaḥśilārājavarttakaṃ vimalam /  
-puṭamṛtaśulbaṃ tāre nirvyūḍhaṃ hemakṛṣṭiriyam // GRht_18.2 //
+puṭamṛtaśulbaṃ tāre nirvyūḍhaṃ hemakṛṣṭiriyam // 18.2 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vedhavidhānamāha rasetyādi // GRhtCM_18.2:1 //
-rasaḥ sūtaḥ daradaṃ hiṅgulaṃ tāpyaṃ mākṣikaṃ gandhakaḥ pratītaḥ manaḥśilā manohvā rājavarttakaṃ rājāvartaṃ vimalaṃ raupyamākṣikaṃ ekavadbhāvadvandvaḥ // GRhtCM_18.2:2 //
-puṭamṛtaśulbaṃ rasādīnāṃ puṭena mṛtamityarthaḥ // GRhtCM_18.2:3 //
-evaṃvidhaṃ śulbaṃ tāre nirvāhitaṃ iyaṃ hemakṛṣṭiḥ svarṇakaraṇamityarthaḥ // GRhtCM_18.2:4 //
+vedhavidhānamāha rasetyādi // 18.2:1 //
 
-START GRht 18.3
+rasaḥ sūtaḥ daradaṃ hiṅgulaṃ tāpyaṃ mākṣikaṃ gandhakaḥ pratītaḥ manaḥśilā manohvā rājavarttakaṃ rājāvartaṃ vimalaṃ raupyamākṣikaṃ ekavadbhāvadvandvaḥ // 18.2:2 //
+
+puṭamṛtaśulbaṃ rasādīnāṃ puṭena mṛtamityarthaḥ // 18.2:3 //
+
+evaṃvidhaṃ śulbaṃ tāre nirvāhitaṃ iyaṃ hemakṛṣṭiḥ svarṇakaraṇamityarthaḥ // 18.2:4 //
+
+### 18.3
 
 <śatāṃśavidhi/-vedha (1)>
 
 aṣṭānavatirbhāgāstārastveko'pi kanakabhāgaḥ syāt /  
-sūtasyaiko bhāgaḥ śatāṃśavidhireṣa vikhyātaḥ // GRht_18.3 //
+sūtasyaiko bhāgaḥ śatāṃśavidhireṣa vikhyātaḥ // 18.3 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vedhavidhānamāha aṣṭānavatir ityādi // GRhtCM_18.3:1 //
-eṣa rasadaradetyādiśatāṃśavedhavidhiḥ kathaṃ atra śatāṃśe aṣṭānavatirbhāgāstārasya rūpyasya punariha kanakabhāgaḥ syāt eka eveti punaḥ sūtasya daradādimilitarasasyaiko bhāgaḥ ekāṃśaḥ iti sarve śatāṃśāḥ śatāṃśena vedha iti // GRhtCM_18.3:2 //
+vedhavidhānamāha aṣṭānavatir ityādi // 18.3:1 //
 
-START GRht 18.4
+eṣa rasadaradetyādiśatāṃśavedhavidhiḥ kathaṃ atra śatāṃśe aṣṭānavatirbhāgāstārasya rūpyasya punariha kanakabhāgaḥ syāt eka eveti punaḥ sūtasya daradādimilitarasasyaiko bhāgaḥ ekāṃśaḥ iti sarve śatāṃśāḥ śatāṃśena vedha iti // 18.3:2 //
+
+### 18.4
 
 <śatāṃśavidhi (2)>  
 ekonapañcāśadbhāgāstārasyeha tathaiva śulvasya /  
-kanakasyaiko bhāgo vedhaścaikena sūtasya // GRht_18.4 //
+kanakasyaiko bhāgo vedhaścaikena sūtasya // 18.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha ekonapañcāśadityādi // GRhtCM_18.4:1 //
-ekonapañcāśadbhāgāḥ tārasya rūpyasya kāryāḥ tathaiva śulvasya tāmrasya ekonapañcāśadbhāgāśca kāryāḥ punaḥ kanakasya hemnaśca eko bhāgaḥ kāryaḥ sūtasya ca ekena bhāgena vedha iti eṣo'pi śatāṃśavidhiḥ // GRhtCM_18.4:2 //
+anyaccāha ekonapañcāśadityādi // 18.4:1 //
 
-START GRht 18.5
+ekonapañcāśadbhāgāḥ tārasya rūpyasya kāryāḥ tathaiva śulvasya tāmrasya ekonapañcāśadbhāgāśca kāryāḥ punaḥ kanakasya hemnaśca eko bhāgaḥ kāryaḥ sūtasya ca ekena bhāgena vedha iti eṣo'pi śatāṃśavidhiḥ // 18.4:2 //
 
-<Definition sahasravedhin und hṆher>  
+### 18.5
+
+\<Definition sahasravedhin und hṆher>  
 evaṃ sahasravedhī niyujyate koṭivedhī ca /  
-jāraṇabījavaśena tu sūtasya balābalaṃ jñātvā // GRht_18.5 //
+jāraṇabījavaśena tu sūtasya balābalaṃ jñātvā // 18.5 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvoktavidher viśeṣamāha evamityādi // GRhtCM_18.5:1 //
-evaṃ śatāṃśavedhanyāyena daśavṛddhivibhāgena sahasravedhī syāt // GRhtCM_18.5:2 //
-evaṃ ca jāraṇabījavaśena jāraṇāyāṃ yadbījaṃ kiyadguṇajāritamiti bhāvaḥ tadvaśena koṭivedhī ca syāt // GRhtCM_18.5:3 //
-kiṃ kṛtvā tenaiva jāraṇabījavaśena yattasya balābalaṃ nyūnādhikyaṃ tat jñātvetyabhiprāyaḥ // GRhtCM_18.5:4 //
+pūrvoktavidher viśeṣamāha evamityādi // 18.5:1 //
 
-START GRht 18.6
+evaṃ śatāṃśavedhanyāyena daśavṛddhivibhāgena sahasravedhī syāt // 18.5:2 //
 
-<kuntavedha>  
+evaṃ ca jāraṇabījavaśena jāraṇāyāṃ yadbījaṃ kiyadguṇajāritamiti bhāvaḥ tadvaśena koṭivedhī ca syāt // 18.5:3 //
+
+kiṃ kṛtvā tenaiva jāraṇabījavaśena yattasya balābalaṃ nyūnādhikyaṃ tat jñātvetyabhiprāyaḥ // 18.5:4 //
+
+### 18.6
+
+\<kuntavedha>  
 dattvādau prativāpaṃ lākṣāmatsyādipittabhāvanayā /  
-tāre vā śulbe vā tārāriṣṭe tathā kṛṣṭau // GRht_18.6 //
+tāre vā śulbe vā tārāriṣṭe tathā kṛṣṭau // 18.6 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣeṇa vedhavidhānamāha dattvetyādi // GRhtCM_18.6:1 //
-ādau prathamaṃ lākṣāmatsyādipittabhāvanayā lākṣā pratītā matsyādipittāni matsyamāhiṣamayūrājasūkarasaṃbhavāni pittāni teṣāṃ bhāvanayā kṛtvā prativāpaṃ galite nikṣepaṃ tattāre dattvā athavā śulbe prativāpaṃ kuryāt athavā kṛṣṭau hemakaraṇe vāpaṃ dattvā niyuñjyāditi śeṣaḥ // GRhtCM_18.6:2 //
+viśeṣeṇa vedhavidhānamāha dattvetyādi // 18.6:1 //
 
-START GRht 18.7
+ādau prathamaṃ lākṣāmatsyādipittabhāvanayā lākṣā pratītā matsyādipittāni matsyamāhiṣamayūrājasūkarasaṃbhavāni pittāni teṣāṃ bhāvanayā kṛtvā prativāpaṃ galite nikṣepaṃ tattāre dattvā athavā śulbe prativāpaṃ kuryāt athavā kṛṣṭau hemakaraṇe vāpaṃ dattvā niyuñjyāditi śeṣaḥ // 18.6:2 //
+
+### 18.7
 
 tadanu krāmaṇamṛdite tatkalkenāpi piṇḍitarasena /  
-atividrute ca tasmin vedho'sau kuntavedhena // GRht_18.7 //
+atividrute ca tasmin vedho'sau kuntavedhena // 18.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣāccāha tadanvityādi // GRhtCM_18.7:1 //
-tadanu lākṣāmatsyādipittabhāvanāyā anantaraṃ tasmin lākṣādikalke krāmaṇamṛdite kāntarasakadaradaraktatailendragopādyair mṛdite sati punastatkalkena taccūrṇenāpi piṇḍitarasena vedhaḥ kartavya iti śeṣaḥ // GRhtCM_18.7:2 //
-kasmin tāre vā śulbe vā vidrute jalarūpe kārya ityarthaḥ // GRhtCM_18.7:3 //
+viśeṣāccāha tadanvityādi // 18.7:1 //
 
-START GRht 18.8
+tadanu lākṣāmatsyādipittabhāvanāyā anantaraṃ tasmin lākṣādikalke krāmaṇamṛdite kāntarasakadaradaraktatailendragopādyair mṛdite sati punastatkalkena taccūrṇenāpi piṇḍitarasena vedhaḥ kartavya iti śeṣaḥ // 18.7:2 //
 
-<krāmaṇa (?)>  
+kasmin tāre vā śulbe vā vidrute jalarūpe kārya ityarthaḥ // 18.7:3 //
+
+### 18.8
+
+\<krāmaṇa (?)>  
 tattailārdrapaṭena sthagayet palalena bhasmanā vāpi /  
-vidhivadvedhyaṃ dravyaṃ rasarājakrāmaṇārthaṃ hi // GRht_18.8 //
+vidhivadvedhyaṃ dravyaṃ rasarājakrāmaṇārthaṃ hi // 18.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha tadityādi // GRhtCM_18.8:1 //
-vedhyaṃ vedhocitaṃ dravyaṃ rasarājakrāmaṇārthaṃ yathā raso viśati tadarthaṃ taṃ tailārdrapaṭena sāraṇatailārdravastreṇa sthagayet ācchādayet vā palalena kenacinmāṃsena vā bhasmanā ācchādayedityarthaḥ // GRhtCM_18.8:2 //
+viśeṣamāha tadityādi // 18.8:1 //
 
-START GRht 18.9
+vedhyaṃ vedhocitaṃ dravyaṃ rasarājakrāmaṇārthaṃ yathā raso viśati tadarthaṃ taṃ tailārdrapaṭena sāraṇatailārdravastreṇa sthagayet ācchādayet vā palalena kenacinmāṃsena vā bhasmanā ācchādayedityarthaḥ // 18.8:2 //
+
+### 18.9
 
 iti sāritasya kathitaṃ rasasya vedhādi krāmaṇaṃ karma /  
-viśeṣamāha itītyādi // GRhtCM_18.8:1 //
+viśeṣamāha itītyādi // 18.8:1 //
 
-sāritasya uktavidhānena sāraṇākṛtasya vedhādi krāmaṇaṃ karma vedhavidhānoditakrāmaṇaṃ karma kathitam // GRhtCM_18.8:2 //
+sāritasya uktavidhānena sāraṇākṛtasya vedhādi krāmaṇaṃ karma vedhavidhānoditakrāmaṇaṃ karma kathitam // 18.8:2 //
 
-START GRht 18.9
+### 18.9
 
-<lepavedha/pattrarañjana>
+\<lepavedha/pattrarañjana> pādādijīrṇabījo yujyate patralepena // 18.9 //
 
-pādādijīrṇabījo yujyate patralepena // GRht_18.9 //
+\*Comm. Mugdhāvabodhinī:
 
-*Comm. Mugdhāvabodhinī:
+pādādijīrṇabījaḥ pādādinā pādārdhena samato nyūnena ca jīrṇaṃ bījaṃ yasmin saḥ patralepena yujyate ataḥ patrarañjanaṃ syādityabhiprāyaḥ // 18.9:1 //
 
-pādādijīrṇabījaḥ pādādinā pādārdhena samato nyūnena ca jīrṇaṃ bījaṃ yasmin saḥ patralepena yujyate ataḥ patrarañjanaṃ syādityabhiprāyaḥ // GRhtCM_18.9:1 //
+### 18.10
 
-START GRht 18.10
-
-<pattrarañjana (2) durch lepa>  
+\<pattrarañjana (2) durch lepa>  
 amlādyudvartitatārāriṣṭādipatram atiśuddham /  
-ālipya rasena tataḥ krāmaṇalipte puṭeṣu viśrāntam // GRht_18.10 //
+ālipya rasena tataḥ krāmaṇalipte puṭeṣu viśrāntam // 18.10 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atiśuddhaṃ nirmalaṃ amlādyudvartitaṃ tārāriṣṭaśabdātsitaṃ svarṇaṃ grāhyaṃ tataḥ rasenālipya tataḥ kramaṇālipte krāmaṇapiṇḍena lepe kṛte sati puṭeṣu utpalāgnau viśrāntaṃ sthāpitaṃ kuryāt // GRhtCM_18.10:1 //
-patrarañjanavidhir ayam // GRhtCM_18.10:2 //
+atiśuddhaṃ nirmalaṃ amlādyudvartitaṃ tārāriṣṭaśabdātsitaṃ svarṇaṃ grāhyaṃ tataḥ rasenālipya tataḥ kramaṇālipte krāmaṇapiṇḍena lepe kṛte sati puṭeṣu utpalāgnau viśrāntaṃ sthāpitaṃ kuryāt // 18.10:1 //
 
-START GRht 18.11
+patrarañjanavidhir ayam // 18.10:2 //
 
-<Weiterverarbeitung des pattras; varṇapuṭa>  
+### 18.11
+
+\<Weiterverarbeitung des pattras; varṇapuṭa>  
 ardhena miśrayitvā hemnā jyeṣṭhena taddalaṃ puṭitam /  
-kṣitikhagapaṭuraktamṛdā varṇapuṭo'yaṃ tato deyaḥ // GRht_18.11 //
+kṣitikhagapaṭuraktamṛdā varṇapuṭo'yaṃ tato deyaḥ // 18.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha svarṇavidhānamāha ardhenetyādi // GRhtCM_18.11:1 //
-ardhena ardhavibhāgena rañjitadalādita iti jñeyam // GRhtCM_18.11:2 //
-jyeṣṭhena hemnā pravarakanakena taddalaṃ rañjitapatraṃ miśrayitvā puṭitaṃ kuryāt yathā milati // GRhtCM_18.11:3 //
-punaḥ kṣitikhagapaṭuraktamṛdā kṛtvā kṣitiḥ sphaṭikaḥ khagaḥ pītakāsīsaṃ paṭu saindhavaṃ lavaṇaṃ raktamṛt gairikaṃ ekavadbhāvadvandvaḥ tena kṣityādinopari liptaṃ dalaṃ prati ayaṃ puṭo deyaḥ vanopalair iti śeṣaḥ // GRhtCM_18.11:4 //
+atha svarṇavidhānamāha ardhenetyādi // 18.11:1 //
 
-START GRht 18.12
+ardhena ardhavibhāgena rañjitadalādita iti jñeyam // 18.11:2 //
 
-<vedha:: white gold => red gold>  
+jyeṣṭhena hemnā pravarakanakena taddalaṃ rañjitapatraṃ miśrayitvā puṭitaṃ kuryāt yathā milati // 18.11:3 //
+
+punaḥ kṣitikhagapaṭuraktamṛdā kṛtvā kṣitiḥ sphaṭikaḥ khagaḥ pītakāsīsaṃ paṭu saindhavaṃ lavaṇaṃ raktamṛt gairikaṃ ekavadbhāvadvandvaḥ tena kṣityādinopari liptaṃ dalaṃ prati ayaṃ puṭo deyaḥ vanopalair iti śeṣaḥ // 18.11:4 //
+
+### 18.12
+
+\<vedha:: white gold => red gold>  
 bhūpativartakacūrṇaṃ śirīṣapuṣparasabhāvitaṃ bahuśaḥ /  
-sadyaḥ karoti raktaṃ sitakanakam aśītibhāgena // GRht_18.12 //
+sadyaḥ karoti raktaṃ sitakanakam aśītibhāgena // 18.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-varṇavidhānamāha bhūpatītyādi // GRhtCM_18.12:1 //
-bhūpativartakacūrṇaṃ rājāvartarajaḥ bahuśo bahuvāraṃ śirīṣapuṣparasabhāvitaṃ kuryāt ityadhyāhāryam // GRhtCM_18.12:2 //
-bhāvitaṃ gharmapuṭitamiti vidhānavit iti śeṣaḥ // GRhtCM_18.12:3 //
+varṇavidhānamāha bhūpatītyādi // 18.12:1 //
 
-START GRht 18.13
+bhūpativartakacūrṇaṃ rājāvartarajaḥ bahuśo bahuvāraṃ śirīṣapuṣparasabhāvitaṃ kuryāt ityadhyāhāryam // 18.12:2 //
 
-<vedha:: silver => gold>  
+bhāvitaṃ gharmapuṭitamiti vidhānavit iti śeṣaḥ // 18.12:3 //
+
+### 18.13
+
+\<vedha:: silver => gold>  
 rasadaradavimalatāpyaṃ paṭuśilāmākṣīkanṛpāścaiva /  
-pravālakaṃkuṣṭhaṭaṅkaṇagairikaprativāpitaṃ sitaṃ kanakam // GRht_18.13 //
+pravālakaṃkuṣṭhaṭaṅkaṇagairikaprativāpitaṃ sitaṃ kanakam // 18.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
 anyaccāha rasetyādi /  
-rasaḥ sūtaḥ daradaṃ hiṅgulaḥ vimalaṃ tāpyabhedaḥ paṭu saiṃdhavaṃ śilā manohvā mākṣikaṃ pratītaṃ vaṇigdravyaṃ nṛpo rājāvartaḥ pravālaṃ vidrumaṃ kaṅkuṣṭhaṃ viraṅgaṃ ṭaṅkaṇaṃ saubhāgyaṃ gairikaṃ pratītaṃ etaiḥ prativāpitaṃ sitadravyaṃ kanakaṃ bhavet ityadhyāhāryam // GRhtCM_18.13:1 //
+rasaḥ sūtaḥ daradaṃ hiṅgulaḥ vimalaṃ tāpyabhedaḥ paṭu saiṃdhavaṃ śilā manohvā mākṣikaṃ pratītaṃ vaṇigdravyaṃ nṛpo rājāvartaḥ pravālaṃ vidrumaṃ kaṅkuṣṭhaṃ viraṅgaṃ ṭaṅkaṇaṃ saubhāgyaṃ gairikaṃ pratītaṃ etaiḥ prativāpitaṃ sitadravyaṃ kanakaṃ bhavet ityadhyāhāryam // 18.13:1 //
 
-START GRht 18.14
+### 18.14
 
-<colouring of gold>  
+\<colouring of gold>  
 tāpībhavanṛpāvartabījapūrarasārditam /  
-karoti puṭapākena hema sindūrasannibham // GRht_18.14 //
+karoti puṭapākena hema sindūrasannibham // 18.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha tāpībhavetyādi // GRhtCM_18.14:1 //
-tāpībhavaṃ mākṣikasattvaṃ nṛpāvartaṃ rājāvartakaṃ etaddvayaṃ bījapūrarasārditaṃ mātuluṅgarasamarditaṃ kuryāt etadubhayoryogāt kanakaṃ puṭapākena vahnividhānena kanakaṃ pūrvoktaṃ yatkanakaṃ vā hīnavarṇakanakaṃ sindūrasannibhaṃ karoti // GRhtCM_18.14:2 //
-sindūravannibhā yasyeti samāsaḥ // GRhtCM_18.14:3 //
+anyaccāha tāpībhavetyādi // 18.14:1 //
 
-START GRht 18.15
+tāpībhavaṃ mākṣikasattvaṃ nṛpāvartaṃ rājāvartakaṃ etaddvayaṃ bījapūrarasārditaṃ mātuluṅgarasamarditaṃ kuryāt etadubhayoryogāt kanakaṃ puṭapākena vahnividhānena kanakaṃ pūrvoktaṃ yatkanakaṃ vā hīnavarṇakanakaṃ sindūrasannibhaṃ karoti // 18.14:2 //
 
-<silver:: improvement of colour>  
+sindūravannibhā yasyeti samāsaḥ // 18.14:3 //
+
+### 18.15
+
+\<silver:: improvement of colour>  
 vaṅgābhraṃ sitamākṣīkaṃ śailaṃ vā vāhayetsite /  
-tattāraṃ ca daśāṃśena tārotkarṣaṃ karoti hi // GRht_18.15 //
+tattāraṃ ca daśāṃśena tārotkarṣaṃ karoti hi // 18.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha tāravarṇavidhānamāha vaṅgetyādi // GRhtCM_18.15:1 //
-vaṅgābhramiti vaṅgaṃ trapu abhraṃ śvetābhraṃ punaḥ sitamākṣīkaṃ vimalaṃ śailaṃ śvetaśilājatu vā site tāre vāhayet // GRhtCM_18.15:2 //
-punardaśāṃśena etadauṣadhanicayaṃ tārato daśamavibhāgena kṛtvā hi niścitaṃ tārotkarṣaṃ karoti hīnavarṇata uttamaṃ karotītyabhiprāyaḥ // GRhtCM_18.15:3 //
+atha tāravarṇavidhānamāha vaṅgetyādi // 18.15:1 //
 
-START GRht 18.16
+vaṅgābhramiti vaṅgaṃ trapu abhraṃ śvetābhraṃ punaḥ sitamākṣīkaṃ vimalaṃ śailaṃ śvetaśilājatu vā site tāre vāhayet // 18.15:2 //
 
-<nirvāhaṇa of diff. substances => phys. results>  
+punardaśāṃśena etadauṣadhanicayaṃ tārato daśamavibhāgena kṛtvā hi niścitaṃ tārotkarṣaṃ karoti hīnavarṇata uttamaṃ karotītyabhiprāyaḥ // 18.15:3 //
+
+### 18.16
+
+\<nirvāhaṇa of diff. substances => phys. results>  
 nāgaḥ karoti mṛdutāṃ nirvyūḍhastāṃ ca raktatāṃ ca raviḥ /  
-tāṃ pītatāṃ ca tīkṣṇaṃ kācastatkālikavināśaṃ ca // GRht_18.16 //
+tāṃ pītatāṃ ca tīkṣṇaṃ kācastatkālikavināśaṃ ca // 18.16 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tāre viśeṣamāha nāga ityādi // GRhtCM_18.16:1 //
-nāgaḥ sīsakas tāre nirvyūḍho mṛdutāṃ komalatvaṃ karoti // GRhtCM_18.16:2 //
-punaḥ ravistāmraṃ nirvyūḍhaṃ sat tāṃ mṛdutāṃ ca punaḥ raktatāṃ lohitanibhāṃ karoti // GRhtCM_18.16:3 //
-ca punastīkṣṇaṃ tāranirvyūḍhaṃ tāṃ raktatāṃ pītatāṃ ca karoti // GRhtCM_18.16:4 //
-punaḥ kācaḥ pratīto loke sa kālikavināśaṃ karotīti tāre nirvyūḍha iti saṃbandhaḥ // GRhtCM_18.16:5 //
+tāre viśeṣamāha nāga ityādi // 18.16:1 //
 
-START GRht 18.17
+nāgaḥ sīsakas tāre nirvyūḍho mṛdutāṃ komalatvaṃ karoti // 18.16:2 //
 
-<gold:: improvement>  
+punaḥ ravistāmraṃ nirvyūḍhaṃ sat tāṃ mṛdutāṃ ca punaḥ raktatāṃ lohitanibhāṃ karoti // 18.16:3 //
+
+ca punastīkṣṇaṃ tāranirvyūḍhaṃ tāṃ raktatāṃ pītatāṃ ca karoti // 18.16:4 //
+
+punaḥ kācaḥ pratīto loke sa kālikavināśaṃ karotīti tāre nirvyūḍha iti saṃbandhaḥ // 18.16:5 //
+
+### 18.17
+
+\<gold:: improvement>  
 kanakāruṇasamamākṣikakarañjatailāpluto dhmātaḥ /  
-pāte pāte daśa daśa vindati yāvaddhi koṭimapi // GRht_18.17 //
+pāte pāte daśa daśa vindati yāvaddhi koṭimapi // 18.17 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-hemno viśeṣamāha kanakāruṇetyādi // GRhtCM_18.17:1 //
-kanakaṃ hema aruṇaṃ tāmraṃ samaṃ tulyabhāgaṃ mākṣikaṃ tāpyaṃ ayaṃ gaṇaḥ karañjatailapluto dhmātaḥ kāryaḥ // GRhtCM_18.17:2 //
-punaḥ pāte pāte vāraṃvāraṃ nikṣepe sati daśa daśa guṇotkarṣaṃ vidanti dhmāta ityadhyāhāraḥ // GRhtCM_18.17:3 //
-hi niścitam // GRhtCM_18.17:4 //
-kiyatkālaṃ yāvatkoṭisaṃkhyāṃ vindati // GRhtCM_18.17:5 //
+hemno viśeṣamāha kanakāruṇetyādi // 18.17:1 //
 
-START GRht 18.18
+kanakaṃ hema aruṇaṃ tāmraṃ samaṃ tulyabhāgaṃ mākṣikaṃ tāpyaṃ ayaṃ gaṇaḥ karañjatailapluto dhmātaḥ kāryaḥ // 18.17:2 //
 
-<gold:: bīja for improvement of colour>  
+punaḥ pāte pāte vāraṃvāraṃ nikṣepe sati daśa daśa guṇotkarṣaṃ vidanti dhmāta ityadhyāhāraḥ // 18.17:3 //
+
+hi niścitam // 18.17:4 //
+
+kiyatkālaṃ yāvatkoṭisaṃkhyāṃ vindati // 18.17:5 //
+
+### 18.18
+
+\<gold:: bīja for improvement of colour>  
 sa cāyamativilīnaḥ kaṃguṇītailasecito bahuśaḥ /  
-mākṣīkaravinivāpaṃ vidhyati kanakaṃ śatāṃśena // GRht_18.18 //
+mākṣīkaravinivāpaṃ vidhyati kanakaṃ śatāṃśena // 18.18 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha sa ityādi // GRhtCM_18.18:1 //
-saḥ karañjatailapluto yogo bahuśo vāraṃvāraṃ kaṅguṇītailena secito yathā syāttathāyaṃ ati vilīnaḥ san mākṣikaravinivāpāṃ punaḥ kārya evaṃvidhaṃ ca kanakaṃ śatāṃśena śatavibhāgena vidhyati sitakanakam iti // GRhtCM_18.18:2 //
+viśeṣamāha sa ityādi // 18.18:1 //
 
-START GRht 18.19
+saḥ karañjatailapluto yogo bahuśo vāraṃvāraṃ kaṅguṇītailena secito yathā syāttathāyaṃ ati vilīnaḥ san mākṣikaravinivāpāṃ punaḥ kārya evaṃvidhaṃ ca kanakaṃ śatāṃśena śatavibhāgena vidhyati sitakanakam iti // 18.18:2 //
 
-<gold:: bīja for improvement (?)>  
+### 18.19
+
+\<gold:: bīja for improvement (?)>  
 śulbahataṃ rasagandhāhatakhagapītaṃ daśāṃśena /  
-vidhyati kanakaṃ kurute tannirvyūḍhaṃ marditaṃ sudṛḍham // GRht_18.19 //
+vidhyati kanakaṃ kurute tannirvyūḍhaṃ marditaṃ sudṛḍham // 18.19 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha śulbetyādi // GRhtCM_18.19:1 //
-śulbahataṃ śulbena saha hataṃ rasagandhaṃ sūtagandhaṃ tena āhataṃ pañcatvam āpannaṃ yatkhagapītaṃ pītakāsīsaṃ etadauṣadhasamuccayaṃ sudṛḍhaṃ yathā syāttathā marditaṃ kuryāt punastat nirvyūḍhaṃ daśāṃśena vidhyati sitakanakaṃ kurute svarṇamiti viśeṣaḥ // GRhtCM_18.19:2 //
+viśeṣamāha śulbetyādi // 18.19:1 //
 
-START GRht 18.20
+śulbahataṃ śulbena saha hataṃ rasagandhaṃ sūtagandhaṃ tena āhataṃ pañcatvam āpannaṃ yatkhagapītaṃ pītakāsīsaṃ etadauṣadhasamuccayaṃ sudṛḍhaṃ yathā syāttathā marditaṃ kuryāt punastat nirvyūḍhaṃ daśāṃśena vidhyati sitakanakaṃ kurute svarṇamiti viśeṣaḥ // 18.19:2 //
 
-<vedha>  
+### 18.20
+
+\<vedha>  
 rasakasamaṃ sudhmātaṃ kanakaṃ bhuktvā tato'rkacandralepena /  
-mākṣikasattvaṃ hemnā karoti jīrṇo rasaḥ śatāṃśena // GRht_18.20 //
+mākṣikasattvaṃ hemnā karoti jīrṇo rasaḥ śatāṃśena // 18.20 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha rasaketyādi // GRhtCM_18.20:1 //
-tato'nantaraṃ arkacandralepena kanakaṃ rasakasamaṃ dhmātaṃ kuryāt punaretadauṣadhaṃ bhuktvā kanakaṃ syāt punarmākṣikasattvaṃ hemnā saha jīrṇaṃ rasaṃ śatāṃśena vidhyatītyarthaḥ // GRhtCM_18.20:2 //
+anyaccāha rasaketyādi // 18.20:1 //
 
-START GRht 18.21
+tato'nantaraṃ arkacandralepena kanakaṃ rasakasamaṃ dhmātaṃ kuryāt punaretadauṣadhaṃ bhuktvā kanakaṃ syāt punarmākṣikasattvaṃ hemnā saha jīrṇaṃ rasaṃ śatāṃśena vidhyatītyarthaḥ // 18.20:2 //
 
-<vedha; silver => gold>  
+### 18.21
+
+\<vedha; silver => gold>  
 aṣṭaguṇaṃ mṛtaśulbaṃ kaladhautena mūkamūṣayā liptam /  
-tatṣoḍaśāṃśajīrṇaṃ vidhyati tāraṃ śatārdhena // GRht_18.21 //
+tatṣoḍaśāṃśajīrṇaṃ vidhyati tāraṃ śatārdhena // 18.21 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha aṣṭaguṇetyādi // GRhtCM_18.21:1 //
-aṣṭaguṇaṃ mṛtaśulbaṃ arivargeṇa saha hataṃ yat śulbaṃ tāmraṃ tataḥ kaladhautena ṣoḍaśāṃśena jīrṇaṃ śatārdhena pañcāśadvibhāgena tāraṃ vidhyati kanakaṃ karotītyarthaḥ // GRhtCM_18.21:2 //
+anyaccāha aṣṭaguṇetyādi // 18.21:1 //
 
-START GRht 18.22
+aṣṭaguṇaṃ mṛtaśulbaṃ arivargeṇa saha hataṃ yat śulbaṃ tāmraṃ tataḥ kaladhautena ṣoḍaśāṃśena jīrṇaṃ śatārdhena pañcāśadvibhāgena tāraṃ vidhyati kanakaṃ karotītyarthaḥ // 18.21:2 //
 
-<vedha:: daśāṃśa~; silver => gold>  
+### 18.22
+
+\<vedha:: daśāṃśa\~; silver => gold>  
 āvṛtya kanakakariṇau śilayā prativāpitau tato bhuktvā /  
-dolāyantre gandhakajīrṇastāre daśāṃśavedhī syāt // GRht_18.22 //
+dolāyantre gandhakajīrṇastāre daśāṃśavedhī syāt // 18.22 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha āvṛtyetyādi // GRhtCM_18.22:1 //
-kanakakariṇau samahemanāgau āvṛtya gālayitvā śilayā manohvayā prativāpitau tato'nantaraṃ dolāyantre kanakakariṇau bhuktvā gandhakajīrṇo yo rasaḥ sa tāre daśāṃśavedhī syāt daśāṃśena vidhyatītyarthaḥ // GRhtCM_18.22:2 //
+anyaccāha āvṛtyetyādi // 18.22:1 //
 
-START GRht 18.23
+kanakakariṇau samahemanāgau āvṛtya gālayitvā śilayā manohvayā prativāpitau tato'nantaraṃ dolāyantre kanakakariṇau bhuktvā gandhakajīrṇo yo rasaḥ sa tāre daśāṃśavedhī syāt daśāṃśena vidhyatītyarthaḥ // 18.22:2 //
 
-<vedha:: śatāṃśa; bronze => gold>  
+### 18.23
+
+\<vedha:: śatāṃśa; bronze => gold>  
 ripunihatalohaṣaṭkaṃ jīrṇo dhānyasthitaścaturmāsam /  
-sahitaḥ purasurābhyāṃ vidhyati ghoṣaṃ śatāṃśena // GRht_18.23 //
+sahitaḥ purasurābhyāṃ vidhyati ghoṣaṃ śatāṃśena // 18.23 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha ripunihatetyādi // GRhtCM_18.23:1 //
-ripunihatalohaṣaṭkaṃ ripubhir arivargair nihataṃ māritaṃ yat lohaṣaṭkaṃ svarṇatāratāmranāgavaṅgalohābhidhānaṃ tat caturmāsaṃ yathā syāttathā dhānyasthito'nnakoṣṭhīdhṛto raso jīrṇaḥ // GRhtCM_18.23:2 //
-kiṃviśiṣṭo dhānyasthitaḥ purasurābhyāṃ guggulumadirābhyāṃ sahito militaḥ śatāṃśena ghoṣaṃ kāṃsyaṃ vidhyati kanakaṃ karotītyarthaḥ // GRhtCM_18.23:3 //
+anyaccāha ripunihatetyādi // 18.23:1 //
 
-START GRht 18.24
+ripunihatalohaṣaṭkaṃ ripubhir arivargair nihataṃ māritaṃ yat lohaṣaṭkaṃ svarṇatāratāmranāgavaṅgalohābhidhānaṃ tat caturmāsaṃ yathā syāttathā dhānyasthito'nnakoṣṭhīdhṛto raso jīrṇaḥ // 18.23:2 //
+
+kiṃviśiṣṭo dhānyasthitaḥ purasurābhyāṃ guggulumadirābhyāṃ sahito militaḥ śatāṃśena ghoṣaṃ kāṃsyaṃ vidhyati kanakaṃ karotītyarthaḥ // 18.23:3 //
+
+### 18.24
 
 vakṣye samprati samyagyad bījaṃ samarase jīrṇam /  
-piṣṭistambhādividhiṃ prakāśyamānaṃ budhāḥ śṛṇuta // GRht_18.24 //
+piṣṭistambhādividhiṃ prakāśyamānaṃ budhāḥ śṛṇuta // 18.24 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha vakṣya ityādi // GRhtCM_18.24:1 //
-bho budhāḥ mayā prakāśyamānaṃ sat śṛṇuta sāvadhānā ityadhyāhāryam // GRhtCM_18.24:2 //
-tatkiṃ saṃprati yad bījaṃ samarase tulyasūte samyak jīrṇaṃ jāraṇamāpannaṃ tadahaṃ govindanāmā vakṣye kathayāmi // GRhtCM_18.24:3 //
-punaḥ piṣṭistambhādividhiṃ piṣṭistambha ādir yasya vidhestaṃ vidhiṃ pāṭakhoṭajalaukākhyaṃ ca vakṣye // GRhtCM_18.24:4 //
+viśeṣamāha vakṣya ityādi // 18.24:1 //
 
-START GRht 18.25-40
+bho budhāḥ mayā prakāśyamānaṃ sat śṛṇuta sāvadhānā ityadhyāhāryam // 18.24:2 //
 
-<vedha; ghoṣākṛṣṭa => gold>  
+tatkiṃ saṃprati yad bījaṃ samarase tulyasūte samyak jīrṇaṃ jāraṇamāpannaṃ tadahaṃ govindanāmā vakṣye kathayāmi // 18.24:3 //
+
+punaḥ piṣṭistambhādividhiṃ piṣṭistambha ādir yasya vidhestaṃ vidhiṃ pāṭakhoṭajalaukākhyaṃ ca vakṣye // 18.24:4 //
+
+### 18.25-40
+
+\<vedha; ghoṣākṛṣṭa => gold>  
 rājāvartakavimalapītābhragandhatāpyarasakaiśca /  
-kāṃkṣīkāsīsaśilādaradaiśca samanvitaṃ nāgam // GRht_18.25 //
+kāṃkṣīkāsīsaśilādaradaiśca samanvitaṃ nāgam // 18.25 //
 
 ahimārarasaiḥ puṭitaṃ māraya nāgaṃ nirutthakaṃ yāvat /  
-tadanu ca tasya hi madhye śulbaṃ gandhaṃ ca lavaṇakaṃkuṣṭham // GRht_18.26 //
+tadanu ca tasya hi madhye śulbaṃ gandhaṃ ca lavaṇakaṃkuṣṭham // 18.26 //
 
 tatsarvaṃ śatavārān bhāvaya pakvārkapatrasalilaiśca /  
-ghoṣākṛṣṭe śulbe cūrṇaṃ nirvāhayecchataśaḥ // GRht_18.27 //
+ghoṣākṛṣṭe śulbe cūrṇaṃ nirvāhayecchataśaḥ // 18.27 //
 
 śulbena tena hi samaṃ rasakapītābhrasatvavimalaṃ ca /  
-gairikamākṣikasattvaṃ ṭaṅkaṇanāgaṃ ca tīkṣṇayutam // GRht_18.28 //
+gairikamākṣikasattvaṃ ṭaṅkaṇanāgaṃ ca tīkṣṇayutam // 18.28 //
 
 etair dvandvaṃ kṛtvā mākṣikavāpena rañjayecchulvam /  
-vārāṃśca viṃśatirapi galitaṃ secayettadanu // GRht_18.29 //
+vārāṃśca viṃśatirapi galitaṃ secayettadanu // 18.29 //
 
 nirguṇḍīkākamācīkanyārasamelanaṃ kṛtvā /  
-vārān sapta ca vidhinā tadapi ca nirvāpayeddhemni // GRht_18.30 //
+vārān sapta ca vidhinā tadapi ca nirvāpayeddhemni // 18.30 //
 
 yāvaccaturviṃśatiguṇaṃ bījavaraṃ rañjayettacca /  
-pakvaṃ mākṣikameva hi tena ca vidhinā tadapi caturviṃśatiguṇam // GRht_18.31 //
+pakvaṃ mākṣikameva hi tena ca vidhinā tadapi caturviṃśatiguṇam // 18.31 //
 
 tadbījaṃ laghumātraṃ rasarāje saṃskṛte pūrvam /  
-mūṣāyāṃ khalu dattvā daśaguṇaṃ ca gandhakaṃ dāhyam // GRht_18.32 //
+mūṣāyāṃ khalu dattvā daśaguṇaṃ ca gandhakaṃ dāhyam // 18.32 //
 
 athavā vālukayantre sudṛḍhe caturdaśāṃgulamūṣāyām /  
-madhye sūtaṃ muktvā laghutarapuṭayogataḥ pihitā // GRht_18.33 //
+madhye sūtaṃ muktvā laghutarapuṭayogataḥ pihitā // 18.33 //
 
 tena samaṃ bījavare piṣṭiḥ pādāṃśataḥ kāryā /  
-aṃgulinavaparimāṇe mūṣāmadhye ca piṣṭikāṃ dattvā // GRht_18.34 //
+aṃgulinavaparimāṇe mūṣāmadhye ca piṣṭikāṃ dattvā // 18.34 //
 
 nirguṇḍīkākamācīgojihvādugdhikāraktā /  
-gṛhakanyāmadhusaindhavapiṇḍairapi samantataśchādyā // GRht_18.35 //
+gṛhakanyāmadhusaindhavapiṇḍairapi samantataśchādyā // 18.35 //
 
 tāvatkāryaḥ puṭayogo yāvad dṛḍhatāṃ samāyāti /  
-ṣaḍguṇagandhakatālakakāṃkṣīkāsīsalavaṇakṣāram // GRht_18.36 //
+ṣaḍguṇagandhakatālakakāṃkṣīkāsīsalavaṇakṣāram // 18.36 //
 
 tāpyaṃ tatsarvasamaṃ deyaṃ bāhye tadauṣadhipiṇḍam /  
-ṣaḍguṇaṣaḍguṇasahitaṃ piṣṭīṃ yantre'tha kacchape dattvā // GRht_18.37 //
+ṣaḍguṇaṣaḍguṇasahitaṃ piṣṭīṃ yantre'tha kacchape dattvā // 18.37 //
 
 svedyaṃ puṭayogena tu tridinaṃ ghaṭikātrayaṃ yāvat /  
-uddhṛtya tato yatnāt piṣṭvā sucūrṇitāṃ kṛtvā // GRht_18.38 //
+uddhṛtya tato yatnāt piṣṭvā sucūrṇitāṃ kṛtvā // 18.38 //
 
 samabījena tu sāryo nāgaṃ triguṇaṃ tataḥ samuttārya /  
-pratisāraṇā ca kāryā jāritasūtena bījayuktena // GRht_18.39 //
+pratisāraṇā ca kāryā jāritasūtena bījayuktena // 18.39 //
 
 anusāraṇā ca paścāttriguṇaṃ bījaṃ bhavedyatra /  
 prāguktaṃ tasyopari mṛtanāgaṃ śataguṇaṃ vāhyam /  
-tena ca ghoṣākṛṣṭe śulbe vedho'tha saptaśataiḥ // GRht_18.40 //
+tena ca ghoṣākṛṣṭe śulbe vedho'tha saptaśataiḥ // 18.40 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha nāgamāha rājāvartaketyādi // GRhtCM_18.25-40:1 //
-rājāvartakaṃ prasiddhaṃ vimalaṃ śvetamākṣikaṃ pītābhraṃ pītavarṇaṃ yadabhraṃ gandho gandhakaḥ tāpyaṃ svarṇamākṣikaṃ rasakaṃ kharparikaṃ etaiḥ punaretaiḥ kāṅkṣī kāhīti loke kāsīsaṃ pītakāsīsaṃ śilā manohvā daradaṃ hiṅgulaṃ taiśca samanvitaṃ militaṃ nāgaṃ kuryādityarthaḥ // GRhtCM_18.25-40:2 //
-taccāha ahītyādi // GRhtCM_18.25-40:3 //
-pūrvauṣadhasaṃyutaṃ nāgaṃ ahimārarasaiḥ karavīradrāvaiḥ puṭitaṃ kuryāt // GRhtCM_18.25-40:4 //
-nāgaṃ sīsakaṃ tāvanmāraya yāvannirutthakaṃ yathā punarutthitaṃ na syāt // GRhtCM_18.25-40:5 //
-tadanu tatpaścāt tasya nāgasya madhye śulbaṃ tāmraṃ gandhaṃ pratītaṃ lavaṇaṃ saindhavaṃ kaṅkuṣṭhaṃ viraṅgaṃ etatsarvaṃ miśritaṃ kuryāt ityadhyāhāryam // GRhtCM_18.25-40:6 //
+atha nāgamāha rājāvartaketyādi // 18.25-40:1 //
 
-START GRht 18.41-46
+rājāvartakaṃ prasiddhaṃ vimalaṃ śvetamākṣikaṃ pītābhraṃ pītavarṇaṃ yadabhraṃ gandho gandhakaḥ tāpyaṃ svarṇamākṣikaṃ rasakaṃ kharparikaṃ etaiḥ punaretaiḥ kāṅkṣī kāhīti loke kāsīsaṃ pītakāsīsaṃ śilā manohvā daradaṃ hiṅgulaṃ taiśca samanvitaṃ militaṃ nāgaṃ kuryādityarthaḥ // 18.25-40:2 //
 
-<kṣepavedha>  
+taccāha ahītyādi // 18.25-40:3 //
+
+pūrvauṣadhasaṃyutaṃ nāgaṃ ahimārarasaiḥ karavīradrāvaiḥ puṭitaṃ kuryāt // 18.25-40:4 //
+
+nāgaṃ sīsakaṃ tāvanmāraya yāvannirutthakaṃ yathā punarutthitaṃ na syāt // 18.25-40:5 //
+
+tadanu tatpaścāt tasya nāgasya madhye śulbaṃ tāmraṃ gandhaṃ pratītaṃ lavaṇaṃ saindhavaṃ kaṅkuṣṭhaṃ viraṅgaṃ etatsarvaṃ miśritaṃ kuryāt ityadhyāhāryam // 18.25-40:6 //
+
+### 18.41-46
+
+\<kṣepavedha>  
 krāmaṇam etatprāgapi mākṣikadaradagandhakaśilābhiḥ /  
-rājāvartakavimalapravālakaṅkuṣṭhatutthaviṣaiḥ // GRht_18.41 //
+rājāvartakavimalapravālakaṅkuṣṭhatutthaviṣaiḥ // 18.41 //
 
 kāntagairikaṭaṃkaṇabhūmilatārudhiraśakragoparasaiḥ /  
-mahiṣīṇāṃ karṇamalair mṛtalohaṃ vāyasasya viṣṭhā ca // GRht_18.42 //
+mahiṣīṇāṃ karṇamalair mṛtalohaṃ vāyasasya viṣṭhā ca // 18.42 //
 
 pārāvatasya viṣṭhā strīpayaḥ sarvam ekataḥ kṛtvā /  
-krāmaṇakalkaṃ caitacchatavārān raktapītagaṇaiḥ // GRht_18.43 //
+krāmaṇakalkaṃ caitacchatavārān raktapītagaṇaiḥ // 18.43 //
 
 bhāvyaṃ kaṃguṇitaile krauñcīpittabhāvanāḥ sapta /  
-kalkenānena pacet sāritapiṣṭiṃ ca haṇḍikāyāṃ hi // GRht_18.44 //
+kalkenānena pacet sāritapiṣṭiṃ ca haṇḍikāyāṃ hi // 18.44 //
 
 yāvadraktā bhavati hi gacchati nāgaṃ samuttārya /  
-tāvatkṣepaṃ ca kṣipetsarvasminsāraṇādau ca // GRht_18.45 //
+tāvatkṣepaṃ ca kṣipetsarvasminsāraṇādau ca // 18.45 //
 
 evaṃ hi koṭivedhī rasarājaḥ krāmito bhūtvā /  
-puṃstvāderucchrāyaprado bhūtvā bhogāndatte // GRht_18.46 //
+puṃstvāderucchrāyaprado bhūtvā bhogāndatte // 18.46 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-krāmaṇamāha krāmaṇam ityādi // GRhtCM_18.41-46:1 //
-prāgapīti pūrvādhyāye'pi proktaṃ iti śeṣaḥ // GRhtCM_18.41-46:2 //
-punaretadvakṣyamāṇaṃ krāmaṇaguṇaṃ kuryād ityadhyāhāraḥ // GRhtCM_18.41-46:3 //
-sa kathaṃ tadāha mākṣiketyādi // GRhtCM_18.41-46:4 //
-mākṣikaṃ tāpyaṃ daradaṃ hiṅgulaṃ gandhakaḥ pratītaḥ śilā manohvā tābhiḥ // GRhtCM_18.41-46:5 //
-punaḥ rājāvartaketyādi // GRhtCM_18.41-46:6 //
-rājāvartakaṃ lājavarada iti bhāṣāyāṃ vimalaṃ sitamākṣikaṃ pravālaṃ vidrumaṃ kaṅkuṣṭhaṃ viraṅgaṃ tutthakaṃ śikhigrīvaṃ viṣaṃ saktukādikandajaṃ etaiśca // GRhtCM_18.41-46:7 //
-kāntetyādi kāntaṃ cumbakaṃ gairikaṃ pratītaṃ ṭaṅkaṇaṃ saubhāgyaṃ bhūmilatā bhūnāgaḥ rudhiraṃ śakragopaḥ raso viṣaṃ punaruktādviṣamatra dviguṇaṃ taiḥ // GRhtCM_18.41-46:8 //
-ca punar mahiṣīṇāṃ karṇamalair hayāripatnīnāṃ śravaṇayor malāni taiḥ saha mṛtalohaṃ mṛtaṃ ca tallohaṃ ceti vāyasasya kākasya viṣṭhā śakṛt // GRhtCM_18.41-46:9 //
-pārāvatasya viṣṭhā kapotaśakṛt strīpayo nārīkṣīraṃ etatsarvaṃ mākṣikādistrīkṣīrāntam ekataḥ kṛtvā miśritaṃ vidhāya ca punaretatkrāmaṇakalkaṃ raktapītagaṇaiḥ kiṃśukādiharidrādyaiḥ śatavārān bhāvayedityāgāmiślokasaṃbandhāt // GRhtCM_18.41-46:10 //
-sāraṇakalkavidhānamāha bhāvyam ityādi // GRhtCM_18.41-46:11 //
-pūrvoktasāraṇakalkaṃ kaṅguṇītaile jyotiṣmatīsnehe bhāvyaṃ tataḥ krauñcīpittabhāvanāḥ sapta deyāḥ dātavyāḥ // GRhtCM_18.41-46:12 //
-punaḥ sāritapiṣṭiṃ sāritā yā rasendrabījapiṣṭis tām anena kalkena haṇḍikāyāṃ pacet vahninā pākaḥ kartavyaḥ // GRhtCM_18.41-46:13 //
-sāraṇakalkapācanamāha yāvadityādi // GRhtCM_18.41-46:14 //
-pūrvakalkasaṃyutāṃ piṣṭiṃ kiyatkālaṃ pacet yāvadraktā bhavati nāgaṃ ca gacchati nāganāśaḥ syāt nāge gacchati sati samuttārya punastāvatsarvasminsāraṇādau ca kṣepakrameṇa kṣepaṃ kṣipet // GRhtCM_18.41-46:15 //
-puṃstvādyān ākāśagamanaparyantān bhogān dadātītyabhiprāyaḥ // GRhtCM_18.41-46:16 //
+krāmaṇamāha krāmaṇam ityādi // 18.41-46:1 //
 
-START GRht 18.47-48
+prāgapīti pūrvādhyāye'pi proktaṃ iti śeṣaḥ // 18.41-46:2 //
 
-<silver => gold>  
+punaretadvakṣyamāṇaṃ krāmaṇaguṇaṃ kuryād ityadhyāhāraḥ // 18.41-46:3 //
+
+sa kathaṃ tadāha mākṣiketyādi // 18.41-46:4 //
+
+mākṣikaṃ tāpyaṃ daradaṃ hiṅgulaṃ gandhakaḥ pratītaḥ śilā manohvā tābhiḥ // 18.41-46:5 //
+
+punaḥ rājāvartaketyādi // 18.41-46:6 //
+
+rājāvartakaṃ lājavarada iti bhāṣāyāṃ vimalaṃ sitamākṣikaṃ pravālaṃ vidrumaṃ kaṅkuṣṭhaṃ viraṅgaṃ tutthakaṃ śikhigrīvaṃ viṣaṃ saktukādikandajaṃ etaiśca // 18.41-46:7 //
+
+kāntetyādi kāntaṃ cumbakaṃ gairikaṃ pratītaṃ ṭaṅkaṇaṃ saubhāgyaṃ bhūmilatā bhūnāgaḥ rudhiraṃ śakragopaḥ raso viṣaṃ punaruktādviṣamatra dviguṇaṃ taiḥ // 18.41-46:8 //
+
+ca punar mahiṣīṇāṃ karṇamalair hayāripatnīnāṃ śravaṇayor malāni taiḥ saha mṛtalohaṃ mṛtaṃ ca tallohaṃ ceti vāyasasya kākasya viṣṭhā śakṛt // 18.41-46:9 //
+
+pārāvatasya viṣṭhā kapotaśakṛt strīpayo nārīkṣīraṃ etatsarvaṃ mākṣikādistrīkṣīrāntam ekataḥ kṛtvā miśritaṃ vidhāya ca punaretatkrāmaṇakalkaṃ raktapītagaṇaiḥ kiṃśukādiharidrādyaiḥ śatavārān bhāvayedityāgāmiślokasaṃbandhāt // 18.41-46:10 //
+
+sāraṇakalkavidhānamāha bhāvyam ityādi // 18.41-46:11 //
+
+pūrvoktasāraṇakalkaṃ kaṅguṇītaile jyotiṣmatīsnehe bhāvyaṃ tataḥ krauñcīpittabhāvanāḥ sapta deyāḥ dātavyāḥ // 18.41-46:12 //
+
+punaḥ sāritapiṣṭiṃ sāritā yā rasendrabījapiṣṭis tām anena kalkena haṇḍikāyāṃ pacet vahninā pākaḥ kartavyaḥ // 18.41-46:13 //
+
+sāraṇakalkapācanamāha yāvadityādi // 18.41-46:14 //
+
+pūrvakalkasaṃyutāṃ piṣṭiṃ kiyatkālaṃ pacet yāvadraktā bhavati nāgaṃ ca gacchati nāganāśaḥ syāt nāge gacchati sati samuttārya punastāvatsarvasminsāraṇādau ca kṣepakrameṇa kṣepaṃ kṣipet // 18.41-46:15 //
+
+puṃstvādyān ākāśagamanaparyantān bhogān dadātītyabhiprāyaḥ // 18.41-46:16 //
+
+### 18.47-48
+
+\<silver => gold>  
 abhrakamākṣikakanakaṃ nāgayutaṃ militaṃ vidhinā /  
-sūte piṣṭiḥ kāryā divyauṣadhiyogataḥ puṭitā // GRht_18.47 //
+sūte piṣṭiḥ kāryā divyauṣadhiyogataḥ puṭitā // 18.47 //
 
 ṣaḍguṇagandhakadāhaḥ śilayā nāgaṃ samuttārya /  
-tāre hemākṛṣṭirmilitā syāt ṣoḍaśāṃśena // GRht_18.48 //
+tāre hemākṛṣṭirmilitā syāt ṣoḍaśāṃśena // 18.48 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-piṣṭividhyantaramāha abhrakam ityādi // GRhtCM_18.47-48:1 //
-abhrakaṃ pratītaṃ mākṣikaṃ tāpyaṃ kanakaṃ hema nāgayutaṃ nāgena sīsakena yutaṃ sahitaṃ vidhinā kartavyopadeśena etatsarvaṃ sūte militaṃ sat piṣṭiḥ kāryā divyauṣadhiyogataḥ puṭitā piṣṭiḥ kāryā iti // GRhtCM_18.47-48:2 //
-tāre hemākṛṣṭim āha ṣaḍityādi // GRhtCM_18.47-48:3 //
-pūrvoktāyāṃ piṣṭyāṃ ṣaḍguṇagandhakadāhaḥ kāryaḥ punaḥ ṣaḍguṇaśilayā kṛtvā nāgaṃ samuttārya sīsakamapahāya sā niṣpannā piṣṭī ṣoḍaśāṃśena tāre rūpye militā satī hemākṛṣṭiḥ syātkanakoddhāraṇaṃ bhavet tāmranāgādiṣu dhātuṣu hema sthitameva tata ākṛṣṭiśabdo yuktaḥ // GRhtCM_18.47-48:4 //
+piṣṭividhyantaramāha abhrakam ityādi // 18.47-48:1 //
 
-START GRht 18.49-50
+abhrakaṃ pratītaṃ mākṣikaṃ tāpyaṃ kanakaṃ hema nāgayutaṃ nāgena sīsakena yutaṃ sahitaṃ vidhinā kartavyopadeśena etatsarvaṃ sūte militaṃ sat piṣṭiḥ kāryā divyauṣadhiyogataḥ puṭitā piṣṭiḥ kāryā iti // 18.47-48:2 //
 
-<silver => gold>  
+tāre hemākṛṣṭim āha ṣaḍityādi // 18.47-48:3 //
+
+pūrvoktāyāṃ piṣṭyāṃ ṣaḍguṇagandhakadāhaḥ kāryaḥ punaḥ ṣaḍguṇaśilayā kṛtvā nāgaṃ samuttārya sīsakamapahāya sā niṣpannā piṣṭī ṣoḍaśāṃśena tāre rūpye militā satī hemākṛṣṭiḥ syātkanakoddhāraṇaṃ bhavet tāmranāgādiṣu dhātuṣu hema sthitameva tata ākṛṣṭiśabdo yuktaḥ // 18.47-48:4 //
+
+### 18.49-50
+
+\<silver => gold>  
 mākṣikanihataṃ śulbaṃ śilayā nihataṃ ca nāgatulyāṃśam /  
-puṭitaṃ jambīrarasaiḥ saindhavasahitaṃ pacetsthālyām // GRht_18.49 //
+puṭitaṃ jambīrarasaiḥ saindhavasahitaṃ pacetsthālyām // 18.49 //
 
 taccūrṇaṃ ghṛtamadhukaṭaṅkaṇasahitaṃ ca guptamūṣāyām /  
-tāre triguṇaṃ vyūḍhaṃ hemākṛṣṭirbhaveddivyā // GRht_18.50 //
+tāre triguṇaṃ vyūḍhaṃ hemākṛṣṭirbhaveddivyā // 18.50 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nāgamāraṇavidhānamāha mākṣiketyādi // GRhtCM_18.49-50:1 //
-mākṣikeṇa nihataṃ māritaṃ yat śulvaṃ śilayā manaḥśilayā nāgaṃ ca nihataṃ māritaṃ ubhayaṃ tulyāṃśaṃ samabhāgaṃ kāryaṃ punar jambīrarasaiḥ jambīradrāvaiḥ saindhavasahitam ubhayaṃ puṭitaṃ bhāvitaṃ satpacedvahninā pakvaṃ kuryāt // GRhtCM_18.49-50:2 //
-kva sthālyāṃ mṛdbhājane ityarthaḥ // GRhtCM_18.49-50:3 //
+nāgamāraṇavidhānamāha mākṣiketyādi // 18.49-50:1 //
 
-START GRht 18.51-52
+mākṣikeṇa nihataṃ māritaṃ yat śulvaṃ śilayā manaḥśilayā nāgaṃ ca nihataṃ māritaṃ ubhayaṃ tulyāṃśaṃ samabhāgaṃ kāryaṃ punar jambīrarasaiḥ jambīradrāvaiḥ saindhavasahitam ubhayaṃ puṭitaṃ bhāvitaṃ satpacedvahninā pakvaṃ kuryāt // 18.49-50:2 //
 
-<copper + silver => gold>  
+kva sthālyāṃ mṛdbhājane ityarthaḥ // 18.49-50:3 //
+
+### 18.51-52
+
+\<copper + silver => gold>  
 śulbaṃ balinā nihataṃ tīkṣṇaṃ daradena nihatasamabhāgam /  
-ekīkṛtvā puṭayetpacen mātārasenaiva // GRht_18.51 //
+ekīkṛtvā puṭayetpacen mātārasenaiva // 18.51 //
 
 tāre vyūḍhaṃ triguṇaṃ mārjārākṣanibhaṃ bhavettacca /  
-liptaṃ rasena puṭitaṃ hemārdhena mātrayā tulyam // GRht_18.52 //
+liptaṃ rasena puṭitaṃ hemārdhena mātrayā tulyam // 18.52 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nāge tāre hemākṛṣṭimāha śulvamityādi // GRhtCM_18.51-52:1 //
-balinā gandhakena nihataṃ sat samabhāgaṃ tulyāṃśaṃ kuryāt iti śeṣaḥ // GRhtCM_18.51-52:2 //
-ubhayamekīkṛtya saṃmiśrya mātārasenaiva nārīkṣīreṇa puṭayet paced iti ślokārthaḥ // GRhtCM_18.51-52:3 //
-hemākṛṣṭervidhānamāha tāre ityādi // GRhtCM_18.51-52:4 //
-pūrvoktaṃ cūrṇaṃ śulbajaṃ tīkṣṇajaṃ vā tāre triguṇaṃ vyūḍhaṃ vāhitaṃ sat mārjārākṣasaṃnibha otunetrābhaṃ tāraṃ bhavet // GRhtCM_18.51-52:5 //
-hemārdhena mātrayā tārārdhabhāgena parimāṇena hemnā tulyam anyūnādhikaṃ rasena payasā // GRhtCM_18.51-52:6 //
+nāge tāre hemākṛṣṭimāha śulvamityādi // 18.51-52:1 //
 
-START GRht 18.53-55
+balinā gandhakena nihataṃ sat samabhāgaṃ tulyāṃśaṃ kuryāt iti śeṣaḥ // 18.51-52:2 //
 
-<lead => gold>  
+ubhayamekīkṛtya saṃmiśrya mātārasenaiva nārīkṣīreṇa puṭayet paced iti ślokārthaḥ // 18.51-52:3 //
+
+hemākṛṣṭervidhānamāha tāre ityādi // 18.51-52:4 //
+
+pūrvoktaṃ cūrṇaṃ śulbajaṃ tīkṣṇajaṃ vā tāre triguṇaṃ vyūḍhaṃ vāhitaṃ sat mārjārākṣasaṃnibha otunetrābhaṃ tāraṃ bhavet // 18.51-52:5 //
+
+hemārdhena mātrayā tārārdhabhāgena parimāṇena hemnā tulyam anyūnādhikaṃ rasena payasā // 18.51-52:6 //
+
+### 18.53-55
+
+\<lead => gold>  
 liptaṃ tadanu puṭitaṃ nāgaṃ hi rasena pādayuktena /  
-kharparakasthaṃ kṛtvā kāryaṃ vidhinā dṛḍhaṃ tāpyam // GRht_18.53 //
+kharparakasthaṃ kṛtvā kāryaṃ vidhinā dṛḍhaṃ tāpyam // 18.53 //
 
 nirguṇḍīrasabhāvitapuṭitaṃ śilayā vartitaṃ ślakṣṇam /  
-tāvanmṛditapuṭitaṃ nirutthabhāvaṃ vrajedyāvat // GRht_18.54 //
+tāvanmṛditapuṭitaṃ nirutthabhāvaṃ vrajedyāvat // 18.54 //
 
 tāre tannirvyūḍhaṃ yāvatpītaṃ bhavedruciram /  
-hemasamena ca militaṃ mātrātulyaṃ bhavetkanakam // GRht_18.55 //
+hemasamena ca militaṃ mātrātulyaṃ bhavetkanakam // 18.55 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-punarnāgavidhānamāha liptamityādi // GRhtCM_18.53-55:1 //
-triguṇaṃ yathā syāt tathā pādayuktena rasena caturthāṃśasahitasūtena saha nāgaṃ sīsakaṃ kharparakasthaṃ mṛdbhājanakhaṇḍasthitaṃ kṛtvā vidhinā rasajñopadeśena dṛḍhaṃ tāpyaṃ vahniyutaṃ sat nihataṃ kuryāditi vākyārthaḥ // GRhtCM_18.53-55:2 //
-taccāha nirguṇḍītyādi // GRhtCM_18.53-55:3 //
-pakvaṃ nāgacūrṇaṃ ślakṣṇaṃ śreṣṭhavidhānaṃ yathā syāttathā śilayā vartitaṃ san nirguṇḍīrasabhāvitapuṭitaṃ pūrṇaṃ bhāvitaṃ gharmapuṭitaṃ paścātpuṭitaṃ vahnipuṭitaṃ kuryāt // GRhtCM_18.53-55:4 //
-punaryāvannirutthabhāvaṃ aśīratvaṃ vrajet tāvanmṛditapuṭitaṃ marditapācitaṃ kuryād ityarthaḥ // GRhtCM_18.53-55:5 //
-taccāha tāre ityādi // GRhtCM_18.53-55:6 //
-tannirutthanāgacūrṇaṃ yāvatpītaṃ pītavarṇaṃ tāraṃ bhavet tāvadvāraṃ nirvyūḍhaṃ kuryāt // GRhtCM_18.53-55:7 //
-punarhemasamena kanakatulyāṃśena mātrātulyaṃ militaṃ sat ruciraṃ manoramaṃ kanakaṃ sarvaṃ bhavedityarthaḥ // GRhtCM_18.53-55:8 //
+punarnāgavidhānamāha liptamityādi // 18.53-55:1 //
 
-START GRht 18.56-63
+triguṇaṃ yathā syāt tathā pādayuktena rasena caturthāṃśasahitasūtena saha nāgaṃ sīsakaṃ kharparakasthaṃ mṛdbhājanakhaṇḍasthitaṃ kṛtvā vidhinā rasajñopadeśena dṛḍhaṃ tāpyaṃ vahniyutaṃ sat nihataṃ kuryāditi vākyārthaḥ // 18.53-55:2 //
 
-<svarṇamākṣika => gold>  
+taccāha nirguṇḍītyādi // 18.53-55:3 //
+
+pakvaṃ nāgacūrṇaṃ ślakṣṇaṃ śreṣṭhavidhānaṃ yathā syāttathā śilayā vartitaṃ san nirguṇḍīrasabhāvitapuṭitaṃ pūrṇaṃ bhāvitaṃ gharmapuṭitaṃ paścātpuṭitaṃ vahnipuṭitaṃ kuryāt // 18.53-55:4 //
+
+punaryāvannirutthabhāvaṃ aśīratvaṃ vrajet tāvanmṛditapuṭitaṃ marditapācitaṃ kuryād ityarthaḥ // 18.53-55:5 //
+
+taccāha tāre ityādi // 18.53-55:6 //
+
+tannirutthanāgacūrṇaṃ yāvatpītaṃ pītavarṇaṃ tāraṃ bhavet tāvadvāraṃ nirvyūḍhaṃ kuryāt // 18.53-55:7 //
+
+punarhemasamena kanakatulyāṃśena mātrātulyaṃ militaṃ sat ruciraṃ manoramaṃ kanakaṃ sarvaṃ bhavedityarthaḥ // 18.53-55:8 //
+
+### 18.56-63
+
+\<svarṇamākṣika => gold>  
 tāpyaṃ cāṃgulisaṃjñaṃ cūrṇaṃ kṛtvā tadantare dattvā /  
-śulbasya guptamūṣā kāryā puṭitāpyatha ca dhmātā // GRht_18.56 //
+śulbasya guptamūṣā kāryā puṭitāpyatha ca dhmātā // 18.56 //
 
 hemnā militaṃ vidhinā mātrātulyaṃ bhavatyeva /  
-tāpyavidhānamāha tāpyamityādi // GRhtCM_18.56:1 //
+tāpyavidhānamāha tāpyamityādi // 18.56:1 //
 
-aṅgulisaṃjñaṃ tāpyaṃ svarṇamākṣikaṃ cūrṇaṃ kṛtvā tadantare taccūrṇam antare madhye dattvā śulbasya tāmrasya guptamūṣā andhamūṣā kāryā tatra nale ityabhiprāyaḥ // GRhtCM_18.56:2 //
-sā mūṣā puṭitā dhmātā kāryeti vidhānam uktam // GRhtCM_18.56:3 //
-taccāha hemnetyādi // GRhtCM_18.56:4 //
-pakvaṃ yanmākṣikacūrṇaṃ taddhemnā kṛtvā // GRhtCM_18.56:5 //
+aṅgulisaṃjñaṃ tāpyaṃ svarṇamākṣikaṃ cūrṇaṃ kṛtvā tadantare taccūrṇam antare madhye dattvā śulbasya tāmrasya guptamūṣā andhamūṣā kāryā tatra nale ityabhiprāyaḥ // 18.56:2 //
 
-START GRht 18.57-63
+sā mūṣā puṭitā dhmātā kāryeti vidhānam uktam // 18.56:3 //
 
-<gold:: rañjana (??)>
+taccāha hemnetyādi // 18.56:4 //
 
-pādādijīrṇasūte lihyāt patrāṇi hemakṛṣṭīnām // GRht_18.57 //
+pakvaṃ yanmākṣikacūrṇaṃ taddhemnā kṛtvā // 18.56:5 //
+
+### 18.57-63
+
+\<gold:: rañjana (??)> pādādijīrṇasūte lihyāt patrāṇi hemakṛṣṭīnām // 18.57 //
 
 krāmaṇayogena tato vilipya vidhinā nidhāya tulyādhaḥ /  
-paścāddhemnā sahitaṃ dhmātaṃ mūṣodare samāvartya // GRht_18.58 //
+paścāddhemnā sahitaṃ dhmātaṃ mūṣodare samāvartya // 18.58 //
 
 yantraṃ haṇḍyāṃ pakvaṃ pañcamṛdāvāpya puṭapakvam /  
-pādādijīrṇasūte pādādinā pādārdhasamānadinā jīrṇo yo'sau sūtaḥ tasmin hemakṛṣṭīnāṃ patrāṇi kaluṣakanakānāṃ patrāṇi lihyāt krāmaṇayogena lepayedityāgāmiślokāt // GRhtCM_18.57-58:1 //
+pādādijīrṇasūte pādādinā pādārdhasamānadinā jīrṇo yo'sau sūtaḥ tasmin hemakṛṣṭīnāṃ patrāṇi kaluṣakanakānāṃ patrāṇi lihyāt krāmaṇayogena lepayedityāgāmiślokāt // 18.57-58:1 //
 
-taccāha krāmaṇetyādi // GRhtCM_18.57-58:2 //
-tato rasalepānantaraṃ krāmaṇayogena kunaṭīmākṣikaviṣam ityādinoktena vilipya tulyādhaḥ tulyaṃ yathā syāttathā adhobhāge nidhāya mūṣodare dhmātaṃ kuryāt // GRhtCM_18.57-58:3 //
-punaḥ paścāddhemnā kanakena sahitaṃ āvartya dhmātaṃ kuryāt // GRhtCM_18.57-58:4 //
+taccāha krāmaṇetyādi // 18.57-58:2 //
 
-START GRht 18.59-63
+tato rasalepānantaraṃ krāmaṇayogena kunaṭīmākṣikaviṣam ityādinoktena vilipya tulyādhaḥ tulyaṃ yathā syāttathā adhobhāge nidhāya mūṣodare dhmātaṃ kuryāt // 18.57-58:3 //
 
-<gold:: production (?)>  
+punaḥ paścāddhemnā kanakena sahitaṃ āvartya dhmātaṃ kuryāt // 18.57-58:4 //
+
+### 18.59-63
+
+\<gold:: production (?)>  
 vakṣyāmi cālepavidhiṃ kramati ca sūto yathā hi patreṣu /  
-rañjati yena vidhinā samāsataḥ sūtarājastu // GRht_18.59 //
+rañjati yena vidhinā samāsataḥ sūtarājastu // 18.59 //
 
 kṛtvālaktakavastraṃ liptamanusnehamupari cūrṇena /  
-avacūrṇitaṃ tu kṛtvā gandhakaśilayā vidhānena // GRht_18.60 //
+avacūrṇitaṃ tu kṛtvā gandhakaśilayā vidhānena // 18.60 //
 
 tadupari śṛtaṃ ca dattvā gandhakaśilācūrṇaṃ ca sūtavare /  
-paścādvartiḥ kāryā pātre dhṛtvāyase ca same // GRht_18.61 //
+paścādvartiḥ kāryā pātre dhṛtvāyase ca same // 18.61 //
 
 dīpaṃ pratibodhya tatastailaṃ dattvā tataḥ stokam /  
-pākaṃ yāmasyārdhaṃ svāṅge śītaṃ tataḥ kāryam // GRht_18.62 //
+pākaṃ yāmasyārdhaṃ svāṅge śītaṃ tataḥ kāryam // 18.62 //
 
 gṛhṇīyādatha sūtakṛṣṭīṃ liptā tatastena /  
-krāmaṇayogairliptvā puṭitā sā hemni nirdhmātā // GRht_18.63 //
+krāmaṇayogairliptvā puṭitā sā hemni nirdhmātā // 18.63 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha yantramityādi // GRhtCM_18.59-63:1 //
-vā yantraṃ pañcamṛdā valmīkamṛt gairikaṃ khaṭikā saindhavaṃ iṣṭikā ceti pañcamṛdaḥ tayā kṛtvā haṇḍyāṃ sthālyāṃ pakvaṃ kāryam // GRhtCM_18.59-63:2 //
-atha puṭapakvaṃ gajapuṭādinā pācyamityarthaḥ // GRhtCM_18.59-63:3 //
-lepanavidhiṃ vakṣyāmi yathā patreṣu lepaḥ kāryaḥ punar yathā patreṣu kramati svaguṇān prakāśayati punaryena vidhinā rañjanaṃ rāgaṃ dadāti samāsataḥ saṃkṣepataḥ vidhinā vidhānataḥ sūtarāja evaṃvidho bhavet tamupāyaṃ vakṣyāmīti // GRhtCM_18.59-63:4 //
-atha lepakrāmaṇaṃ rañjanavidhānamāha kṛtvālaktakavastram ityādi // GRhtCM_18.59-63:5 //
-prathamaṃ ālaktakaṃ vastraṃ alaktena rañjitaṃ yadvastraṃ tad ālaktakaṃ anu paścāt snehaṃ kaṅguṇyādīnāṃ tailaṃ liptaṃ kāryaṃ tattailaliptavastropari vakṣyamāṇauṣadhānāṃ cūrṇena avacūrṇanaṃ kuryāt tailaliptavastraṃ gandhakaśilayā avacūrṇitaṃ kṛtvā tadupari dātavyaṃ darśayati // GRhtCM_18.59-63:6 //
-punastadupari gandhakaśilācūrṇopari śṛtaṃ dattvā punargandhakaśilācūrṇaṃ sūtavare sūtarājopari dattvā paścāttatkaraṇānantaraṃ vartiḥ kāryā sā vartir āyase lohamaye same samabhūmau pātre dhṛtvā tatropari kāryā // GRhtCM_18.59-63:7 //
-vidhyantaraṃ darśayati dīpam ityādi // GRhtCM_18.59-63:8 //
-tato varteḥ pātropari karaṇānantaraṃ dīpaṃ pratibodhya prajvālya tato vāraṃvāraṃ stokamalpaṃ tailaṃ dattvā yāvadyāmasya praharasya ardhaṃ syāttāvatpākaṃ kuryāt iti śeṣaḥ // GRhtCM_18.59-63:9 //
-tato'nantaraṃ tatpatitaṃ tailaṃ svāṅgaśītaṃ kāryaṃ aṅge tailadravarūpe śarīre yathāsvaṃ svayameva śītaṃ yathā syāttathā kāryam // GRhtCM_18.59-63:10 //
-taccāha gṛhṇīyād ityādi // GRhtCM_18.59-63:11 //
-atha śītakaraṇānantaram // GRhtCM_18.59-63:12 //
-sūtakṛṣṭīṃ ca gṛhṇīyāt karmavit iti śeṣaḥ // GRhtCM_18.59-63:13 //
-tato'nantaraṃ sā sūtakṛṣṭī tena patreṇa liptā satī krāmaṇayogair liptvā hemni suvarṇe nirdhmātā kāryeti // GRhtCM_18.59-63:14 //
+taccāha yantramityādi // 18.59-63:1 //
 
-START GRht 18.64-67
+vā yantraṃ pañcamṛdā valmīkamṛt gairikaṃ khaṭikā saindhavaṃ iṣṭikā ceti pañcamṛdaḥ tayā kṛtvā haṇḍyāṃ sthālyāṃ pakvaṃ kāryam // 18.59-63:2 //
 
-<gold:: production>  
+atha puṭapakvaṃ gajapuṭādinā pācyamityarthaḥ // 18.59-63:3 //
+
+lepanavidhiṃ vakṣyāmi yathā patreṣu lepaḥ kāryaḥ punar yathā patreṣu kramati svaguṇān prakāśayati punaryena vidhinā rañjanaṃ rāgaṃ dadāti samāsataḥ saṃkṣepataḥ vidhinā vidhānataḥ sūtarāja evaṃvidho bhavet tamupāyaṃ vakṣyāmīti // 18.59-63:4 //
+
+atha lepakrāmaṇaṃ rañjanavidhānamāha kṛtvālaktakavastram ityādi // 18.59-63:5 //
+
+prathamaṃ ālaktakaṃ vastraṃ alaktena rañjitaṃ yadvastraṃ tad ālaktakaṃ anu paścāt snehaṃ kaṅguṇyādīnāṃ tailaṃ liptaṃ kāryaṃ tattailaliptavastropari vakṣyamāṇauṣadhānāṃ cūrṇena avacūrṇanaṃ kuryāt tailaliptavastraṃ gandhakaśilayā avacūrṇitaṃ kṛtvā tadupari dātavyaṃ darśayati // 18.59-63:6 //
+
+punastadupari gandhakaśilācūrṇopari śṛtaṃ dattvā punargandhakaśilācūrṇaṃ sūtavare sūtarājopari dattvā paścāttatkaraṇānantaraṃ vartiḥ kāryā sā vartir āyase lohamaye same samabhūmau pātre dhṛtvā tatropari kāryā // 18.59-63:7 //
+
+vidhyantaraṃ darśayati dīpam ityādi // 18.59-63:8 //
+
+tato varteḥ pātropari karaṇānantaraṃ dīpaṃ pratibodhya prajvālya tato vāraṃvāraṃ stokamalpaṃ tailaṃ dattvā yāvadyāmasya praharasya ardhaṃ syāttāvatpākaṃ kuryāt iti śeṣaḥ // 18.59-63:9 //
+
+tato'nantaraṃ tatpatitaṃ tailaṃ svāṅgaśītaṃ kāryaṃ aṅge tailadravarūpe śarīre yathāsvaṃ svayameva śītaṃ yathā syāttathā kāryam // 18.59-63:10 //
+
+taccāha gṛhṇīyād ityādi // 18.59-63:11 //
+
+atha śītakaraṇānantaram // 18.59-63:12 //
+
+sūtakṛṣṭīṃ ca gṛhṇīyāt karmavit iti śeṣaḥ // 18.59-63:13 //
+
+tato'nantaraṃ sā sūtakṛṣṭī tena patreṇa liptā satī krāmaṇayogair liptvā hemni suvarṇe nirdhmātā kāryeti // 18.59-63:14 //
+
+### 18.64-67
+
+\<gold:: production>  
 athavā daradaśilālair gandhakamākṣīkapakvamṛtanāgaiḥ /  
-kaṃkuṣṭhapravālasahitaiḥ piṣṭaiśca kaṅguṇītaile // GRht_18.64 //
+kaṃkuṣṭhapravālasahitaiḥ piṣṭaiśca kaṅguṇītaile // 18.64 //
 
 madhye sūto yukto mṛditaḥ khalve tathāyase vidhinā /  
-saṃsvedya vaṃśanalikāṃ dolāyantreṇa sveditaṃ tridinam // GRht_18.65 //
+saṃsvedya vaṃśanalikāṃ dolāyantreṇa sveditaṃ tridinam // 18.65 //
 
 etairliptvā kṛṣṇaiḥ patraṃ pūrvoktavidhānena /  
-nāgaṃ dattvā prakaṭaṃ stokaṃ stokaṃ krameṇaiva // GRht_18.66 //
+nāgaṃ dattvā prakaṭaṃ stokaṃ stokaṃ krameṇaiva // 18.66 //
 
 bhavati hi kanakaṃ divyamakṣīṇaṃ devayogyaṃ ca /  
-evaṃ jāritasūte sakalāḥ khalu haṇḍikāḥ sarvāḥ // GRht_18.67 //
+evaṃ jāritasūte sakalāḥ khalu haṇḍikāḥ sarvāḥ // 18.67 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha athavetyādi // GRhtCM_18.64-67:1 //
-darado hiṅgulaḥ śilā manohvā ālaṃ haritālaṃ taiḥ gandhakaḥ pratītaḥ mākṣikaṃ yatpakvaṃ sindūrīkṛtaṃ mṛtanāgaśca taiḥ // GRhtCM_18.64-67:2 //
-punaḥ kaṅkuṣṭhapravālasahitaiḥ kaṅkuṣṭhaṃ viraṅgaṃ pravālaṃ vidrumaṃ tābhyāṃ sahitaiḥ // GRhtCM_18.64-67:3 //
-punaretaiḥ kaṅguṇītaile jyotiṣmatītaile piṣṭaiś cūrṇīkṛtaiḥ madhye sūto yuktaḥ kārya ityagrimaślokasaṃbandhāt // GRhtCM_18.64-67:4 //
-taccāha madhye ityādi // GRhtCM_18.64-67:5 //
-pūrvoktairauṣadhaiḥ kṛtvā madhye auṣadhāntaḥ sūto yuktaḥ kāryaḥ // GRhtCM_18.64-67:6 //
-punarmardayitvā vaṃśanalikāṃ riktodarāṃ prati saṃvedya dinatrayaṃ dolāyantreṇa sveditaṃ kuryādityarthaḥ // GRhtCM_18.64-67:7 //
-taccāha liptvetyādi // GRhtCM_18.64-67:8 //
-etāni sveditauṣadhāni saṃyuktāni taiḥ kṛṣṇaiḥ kṛṣṇalavaṇaiḥ pūrvoktavidhānena sūtakṛṣṭīvidhānena patraṃ liptvā punaḥ prakaṭaṃ yathā syāt tathā stokaṃ alpamalpaṃ krameṇa nāgaṃ dattvā kanakaṃ jāyate ityagrimaślokasaṃbandhaḥ // GRhtCM_18.64-67:9 //
-evaṃ kṛte sati akṣīṇaṃ akṣayaṃ divyaṃ pravaraṃ devayogyaṃ devā indrādayastadyogyaṃ kanakaṃ bhavati // GRhtCM_18.64-67:10 //
-yukto'yamarthaḥ // GRhtCM_18.64-67:11 //
-evaṃ jāritasūte jāritakarmakṛte rase khalu niścitaṃ sarvā haṇḍikāḥ sarve dhātvādyāḥ sakalāḥ saprasavāḥ syurityarthaḥ // GRhtCM_18.64-67:12 //
+vidhyantaramāha athavetyādi // 18.64-67:1 //
 
-START GRht 18.68
+darado hiṅgulaḥ śilā manohvā ālaṃ haritālaṃ taiḥ gandhakaḥ pratītaḥ mākṣikaṃ yatpakvaṃ sindūrīkṛtaṃ mṛtanāgaśca taiḥ // 18.64-67:2 //
 
-<relation between bīja and gold (?)>  
+punaḥ kaṅkuṣṭhapravālasahitaiḥ kaṅkuṣṭhaṃ viraṅgaṃ pravālaṃ vidrumaṃ tābhyāṃ sahitaiḥ // 18.64-67:3 //
+
+punaretaiḥ kaṅguṇītaile jyotiṣmatītaile piṣṭaiś cūrṇīkṛtaiḥ madhye sūto yuktaḥ kārya ityagrimaślokasaṃbandhāt // 18.64-67:4 //
+
+taccāha madhye ityādi // 18.64-67:5 //
+
+pūrvoktairauṣadhaiḥ kṛtvā madhye auṣadhāntaḥ sūto yuktaḥ kāryaḥ // 18.64-67:6 //
+
+punarmardayitvā vaṃśanalikāṃ riktodarāṃ prati saṃvedya dinatrayaṃ dolāyantreṇa sveditaṃ kuryādityarthaḥ // 18.64-67:7 //
+
+taccāha liptvetyādi // 18.64-67:8 //
+
+etāni sveditauṣadhāni saṃyuktāni taiḥ kṛṣṇaiḥ kṛṣṇalavaṇaiḥ pūrvoktavidhānena sūtakṛṣṭīvidhānena patraṃ liptvā punaḥ prakaṭaṃ yathā syāt tathā stokaṃ alpamalpaṃ krameṇa nāgaṃ dattvā kanakaṃ jāyate ityagrimaślokasaṃbandhaḥ // 18.64-67:9 //
+
+evaṃ kṛte sati akṣīṇaṃ akṣayaṃ divyaṃ pravaraṃ devayogyaṃ devā indrādayastadyogyaṃ kanakaṃ bhavati // 18.64-67:10 //
+
+yukto'yamarthaḥ // 18.64-67:11 //
+
+evaṃ jāritasūte jāritakarmakṛte rase khalu niścitaṃ sarvā haṇḍikāḥ sarve dhātvādyāḥ sakalāḥ saprasavāḥ syurityarthaḥ // 18.64-67:12 //
+
+### 18.68
+
+\<relation between bīja and gold (?)>  
 nirbījaṃ samajīrṇe pādaikenaiva ṣoḍaśāṃśena /  
-ardhena pādayogaṃ pādenaikena tulyakanakaṃ ca // GRht_18.68 //
+ardhena pādayogaṃ pādenaikena tulyakanakaṃ ca // 18.68 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha nirbījamityādi // GRhtCM_18.68:1 //
-nirbījaṃ yathā syāttathā samajīrṇaṃ pādena turyāṃśena phalaṃ dadāti tathā ardhena jīrṇena ṣoḍaśāṃśena phalaṃ dadāti ca punastadardhena jīrṇena tatpādayogaṃ tatpādena ekena tatpādayogaṃ phalaṃ dadātīti sarvatra vācyam // GRhtCM_18.68:2 //
-tulyakanakaṃ ca jīrṇaṃ pūrṇaṃ phalaṃ dadātīti // GRhtCM_18.68:3 //
+viśeṣamāha nirbījamityādi // 18.68:1 //
 
-START GRht 18.69
+nirbījaṃ yathā syāttathā samajīrṇaṃ pādena turyāṃśena phalaṃ dadāti tathā ardhena jīrṇena ṣoḍaśāṃśena phalaṃ dadāti ca punastadardhena jīrṇena tatpādayogaṃ tatpādena ekena tatpādayogaṃ phalaṃ dadātīti sarvatra vācyam // 18.68:2 //
 
-<tārākṛṣṭi>  
+tulyakanakaṃ ca jīrṇaṃ pūrṇaṃ phalaṃ dadātīti // 18.68:3 //
+
+### 18.69
+
+\<tārākṛṣṭi>  
 tārākṛṣṭiṃ vakṣye mṛtavaṅgaṃ tālakena tulyāṃśam /  
-lambitamatha nirdhmātaṃ tāmraṃ tārachaviṃ vahati // GRht_18.69 //
+lambitamatha nirdhmātaṃ tāmraṃ tārachaviṃ vahati // 18.69 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-hemākṛṣṭyanantaraṃ tārākṛṣṭiṃ vakṣye ahaṃ kaviḥ kathayāmi mṛtavaṅgaṃ māritaṃ vaṅgaṃ tālakena haritāleneti // GRhtCM_18.69:1 //
-atha tāmraṃ tulyāṃśaṃ lambitaṃ vistīrṇaṃ yathā syāt tathā nirdhmātaṃ sat tārachaviṃ vahati rūpyadyutiṃ prāpnotītyarthaḥ // GRhtCM_18.69:2 //
+hemākṛṣṭyanantaraṃ tārākṛṣṭiṃ vakṣye ahaṃ kaviḥ kathayāmi mṛtavaṅgaṃ māritaṃ vaṅgaṃ tālakena haritāleneti // 18.69:1 //
 
-START GRht 18.70
+atha tāmraṃ tulyāṃśaṃ lambitaṃ vistīrṇaṃ yathā syāt tathā nirdhmātaṃ sat tārachaviṃ vahati rūpyadyutiṃ prāpnotītyarthaḥ // 18.69:2 //
+
+### 18.70
 
 paścānnāgaṃ deyaṃ prakāśamūṣāsu nirmalaṃ yāvat /  
-tāvad dhmātaṃ vidhinā sunirmalaṃ nistaraṅgaṃ tu // GRht_18.70 //
+tāvad dhmātaṃ vidhinā sunirmalaṃ nistaraṅgaṃ tu // 18.70 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha paścādityādi // GRhtCM_18.70:1 //
-paścādvaṅgatāmrayogānantaraṃ prakāśamūṣāsu yāvat nirmalaṃ malavarjitaṃ syāttāvannāgaṃ deyaṃ punaryāvannirmalam ujjvalaṃ nistaraṅgaṃ nāgormivarjitaṃ syāt tāvadvidhinā dhmātaṃ kuryādityarthaḥ // GRhtCM_18.70:2 //
+taccāha paścādityādi // 18.70:1 //
 
-START GRht 18.71-72
+paścādvaṅgatāmrayogānantaraṃ prakāśamūṣāsu yāvat nirmalaṃ malavarjitaṃ syāttāvannāgaṃ deyaṃ punaryāvannirmalam ujjvalaṃ nistaraṅgaṃ nāgormivarjitaṃ syāt tāvadvidhinā dhmātaṃ kuryādityarthaḥ // 18.70:2 //
 
-<??>  
+### 18.71-72
+
+\<??>  
 tālaśilāsarjikābhiḥ saindhavalavaṇena nayanahitasahitaiḥ /  
-ekaikaṃ sahitaṃ vā vedhaṃ dattvā punaḥ śulbe // GRht_18.71 //
+ekaikaṃ sahitaṃ vā vedhaṃ dattvā punaḥ śulbe // 18.71 //
 
 chagaṇaṃ māhiṣatakraṃ snuhīkṣīreṇa sarpiṣā kramaśaḥ /  
-saguḍadugdhamadhuvimiśraiḥ kramaśo vedhe niṣekaśca // GRht_18.72 //
+saguḍadugdhamadhuvimiśraiḥ kramaśo vedhe niṣekaśca // 18.72 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha tāletyādi // GRhtCM_18.71-72:1 //
-tālaṃ haritālaṃ śilā manohvā sarjikā pratītā tābhiḥ saindhavaṃ ca tat lavaṇaṃ ca tena nayanahitasahitaiḥ etaiḥ kṛtvā ekaikaṃ pṛthaktvena vā sahitam ekatvena punaḥ śulve tāmre vedhaṃ pratidadhyāditi // GRhtCM_18.71-72:2 //
-tāravedhaniṣekānyāha chagaṇam ityādi // GRhtCM_18.71-72:3 //
-chagaṇaṃ vanotpannaṃ māhiṣaṃ takraṃ mahiṣyāḥ idaṃ māhiṣaṃ snuhikṣīreṇa sehuṇḍadugdhena saha punaḥ sarpiṣā ghṛtena saha guḍadugdhamadhubhir miśraiḥ militaṃ kṛtvā kramaśo vedhakarmaṇi niṣekaḥ kāryaḥ // GRhtCM_18.71-72:4 //
+viśeṣamāha tāletyādi // 18.71-72:1 //
 
-START GRht 18.73
+tālaṃ haritālaṃ śilā manohvā sarjikā pratītā tābhiḥ saindhavaṃ ca tat lavaṇaṃ ca tena nayanahitasahitaiḥ etaiḥ kṛtvā ekaikaṃ pṛthaktvena vā sahitam ekatvena punaḥ śulve tāmre vedhaṃ pratidadhyāditi // 18.71-72:2 //
 
-<tārakṛṣṭī; copper => silver>  
+tāravedhaniṣekānyāha chagaṇam ityādi // 18.71-72:3 //
+
+chagaṇaṃ vanotpannaṃ māhiṣaṃ takraṃ mahiṣyāḥ idaṃ māhiṣaṃ snuhikṣīreṇa sehuṇḍadugdhena saha punaḥ sarpiṣā ghṛtena saha guḍadugdhamadhubhir miśraiḥ militaṃ kṛtvā kramaśo vedhakarmaṇi niṣekaḥ kāryaḥ // 18.71-72:4 //
+
+### 18.73
+
+\<tārakṛṣṭī; copper => silver>  
 kāñcī brāhmī kuṭilaṃ tālakaṃ samabhāgayojitaṃ dhmātam /  
-śulbaṃ viddhamanena tu tārākṛṣṭirbhaveddivyā // GRht_18.73 //
+śulbaṃ viddhamanena tu tārākṛṣṭirbhaveddivyā // 18.73 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tārākṛṣṭimāha kāñcītyādi // GRhtCM_18.73:1 //
-kāñcī svarṇamākṣikaṃ brāhmī somāhvā kuṭilaṃ sīsaṃ tālakaṃ pratītaṃ etatsamayojitaṃ samāṃśamelitaṃ sat dhmātaṃ kuryāt punaranena kāñcyādigaṇena viddhaṃ śulbaṃ divyā manoramā tārākṛṣṭirbhavet // GRhtCM_18.73:2 //
+tārākṛṣṭimāha kāñcītyādi // 18.73:1 //
 
-START GRht 18.74-75
+kāñcī svarṇamākṣikaṃ brāhmī somāhvā kuṭilaṃ sīsaṃ tālakaṃ pratītaṃ etatsamayojitaṃ samāṃśamelitaṃ sat dhmātaṃ kuryāt punaranena kāñcyādigaṇena viddhaṃ śulbaṃ divyā manoramā tārākṛṣṭirbhavet // 18.73:2 //
 
-<silver:: optimization>  
+### 18.74-75
+
+\<silver:: optimization>  
 evaṃ tārākṛṣṭirliptvā viddhā rasena sāritena /  
-tāraṃ karoti vimalaṃ lepaṃ vā pādajīrṇādi // GRht_18.74 //
+tāraṃ karoti vimalaṃ lepaṃ vā pādajīrṇādi // 18.74 //
 
 iti miśrīkṛtaviddhaṃ kramitaṃ tvatha mātṛkātulyam /  
-tāradalaṃ bhavati chedanatāḍananikaṣaiśca nirdoṣam // GRht_18.75 //
+tāradalaṃ bhavati chedanatāḍananikaṣaiśca nirdoṣam // 18.75 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tārākṛṣṭimāha evamityādi // GRhtCM_18.74-75:1 //
-evaṃ uktavidhānena sāritena sāraṇākarmakṛtena liptvā viddhā satī tārākṛṣṭirbhavet // GRhtCM_18.74-75:2 //
-punariyaṃ tārākṛṣṭiḥ tāraṃ vimalaṃ malavarjitaṃ karoti vā pādajīrṇādi pādena jīrṇaṃ yasmin ādiśabdād ardhasamagrahaṇaṃ kāryaṃ tat lepamiti // GRhtCM_18.74-75:3 //
-viśeṣamāha itītyādi // GRhtCM_18.74-75:4 //
-iti pūrvoktavidhānena miśrīkṛtaṃ militaṃ viddhaṃ kramitaṃ mātṛkātulyaṃ samāṃśaṃ sat tāradalaṃ rūpyapatraṃ bhavati tadrūpyadalaṃ chedanatāḍananikaṣaiḥ chedanaṃ khaṇḍanaṃ tāḍanaṃ ghanaghātaḥ nikaṣaṃ śilopari parīkṣaṇaṃ tairiti tāpaiśca nirdoṣaṃ tadbhavati // GRhtCM_18.74-75:5 //
+tārākṛṣṭimāha evamityādi // 18.74-75:1 //
 
-START GRht 18.76
+evaṃ uktavidhānena sāritena sāraṇākarmakṛtena liptvā viddhā satī tārākṛṣṭirbhavet // 18.74-75:2 //
+
+punariyaṃ tārākṛṣṭiḥ tāraṃ vimalaṃ malavarjitaṃ karoti vā pādajīrṇādi pādena jīrṇaṃ yasmin ādiśabdād ardhasamagrahaṇaṃ kāryaṃ tat lepamiti // 18.74-75:3 //
+
+viśeṣamāha itītyādi // 18.74-75:4 //
+
+iti pūrvoktavidhānena miśrīkṛtaṃ militaṃ viddhaṃ kramitaṃ mātṛkātulyaṃ samāṃśaṃ sat tāradalaṃ rūpyapatraṃ bhavati tadrūpyadalaṃ chedanatāḍananikaṣaiḥ chedanaṃ khaṇḍanaṃ tāḍanaṃ ghanaghātaḥ nikaṣaṃ śilopari parīkṣaṇaṃ tairiti tāpaiśca nirdoṣaṃ tadbhavati // 18.74-75:5 //
+
+### 18.76
 
 evaṃ vedhavidhānaṃ śāstravidhijñena karmakuśalena /  
-jñātvā gurūpadeśaṃ kartavyaṃ karmanipuṇena // GRht_18.76 //
+jñātvā gurūpadeśaṃ kartavyaṃ karmanipuṇena // 18.76 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-evaṃ amunā prakāreṇa śāstravidhijñena śāstrasya vidhiṃ jānātīti saḥ tena karmanipuṇena saṃskārapravīṇena kuśalena kartrā gurūpadeśaṃ gururuktalakṣaṇo granthādau tasya upadeśaṃ jñātvā vedhavidhānaṃ kartavyam ityarthaḥ // GRhtCM_18.76:1 //
+evaṃ amunā prakāreṇa śāstravidhijñena śāstrasya vidhiṃ jānātīti saḥ tena karmanipuṇena saṃskārapravīṇena kuśalena kartrā gurūpadeśaṃ gururuktalakṣaṇo granthādau tasya upadeśaṃ jñātvā vedhavidhānaṃ kartavyam ityarthaḥ // 18.76:1 //
 
-START GRht 19.1
+### 19.1
 
 iti rasarājasya vidhau vedhavidhānaṃ prasaṃgataḥ proktam /  
-adhunā proktānapi vakṣyāmi rasāyane yogān // GRht_19.1 //
+adhunā proktānapi vakṣyāmi rasāyane yogān // 19.1 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha bhakṣaṇavidhānamāha itītyādi // GRhtCM_19.1:1 //
-rasarājasya vidhau rasendrakarmavidhāne vedhavidhānaṃ prasaṅgataḥ prastāvataḥ proktaṃ na tu svaprajñāsamam // GRhtCM_19.1:2 //
-adhunā proktānapi api śabdādanubhūtānapi rasāyane jarāvyādhināśanavidhau yogān dravyasamudāyātkān vakṣyāmi kathayāmītyarthaḥ // GRhtCM_19.1:3 //
+atha bhakṣaṇavidhānamāha itītyādi // 19.1:1 //
 
-START GRht 19.2-4
+rasarājasya vidhau rasendrakarmavidhāne vedhavidhānaṃ prasaṅgataḥ prastāvataḥ proktaṃ na tu svaprajñāsamam // 19.1:2 //
 
-<kṣetrīkaraṇa (śarīraśodhana)>  
+adhunā proktānapi api śabdādanubhūtānapi rasāyane jarāvyādhināśanavidhau yogān dravyasamudāyātkān vakṣyāmi kathayāmītyarthaḥ // 19.1:3 //
+
+### 19.2-4
+
+\<kṣetrīkaraṇa (śarīraśodhana)>  
 ādau prātaḥ prātaḥ saindhavayuktaṃ ghṛtaṃ pibettridinam /  
-tadanu kvāthaṃ tridinaṃ yuñjīyāt ketakītanujam // GRht_19.2 //
+tadanu kvāthaṃ tridinaṃ yuñjīyāt ketakītanujam // 19.2 //
 
 vidhinā svedyo dehaḥ kartavyo vārtikendreṇa /  
-kvathitaṃ kaṭurohiṇyāḥ saṃśodhanam anuprayuñjīta // GRht_19.3 //
+kvathitaṃ kaṭurohiṇyāḥ saṃśodhanam anuprayuñjīta // 19.3 //
 
 tadanu ca śuddhādūrdhvaṃ śleṣmānte recite sakalam /  
-yāvakapathyaṃ tridinaṃ ghṛtasahitaṃ tatprayuñjīta // GRht_19.4 //
+yāvakapathyaṃ tridinaṃ ghṛtasahitaṃ tatprayuñjīta // 19.4 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kāyaśodhanamāha ādāvityādi // GRhtCM_19.2-4:1 //
-prathamaṃ prātaḥ prātaḥ pratyūṣe tridinaṃ saindhavamilitaṃ ghṛtam ājyaṃ pibet // GRhtCM_19.2-4:2 //
-anyasaṃyogamāha tadanu ghṛtasaindhavānantaraṃ ketakītanujaṃ kvāthaṃ ketakyāḥ tanuḥ śarīraṃ tasmājjātaṃ ketakīmūlasaṃbhavam ityarthaḥ aṅge'pyanukte vihitaṃ tu mūlaṃ iti nyāyāt tridinaṃ prayuñjīyādityarthaḥ // GRhtCM_19.2-4:3 //
-vidhyantaram āha vidhinetyādi // GRhtCM_19.2-4:4 //
-tato vidhinā svedavidhānena dehaḥ śarīraṃ vārtikendreṇa rasasaṃpradāyavidā svedyaḥ svinnaḥ kartavyaḥ // GRhtCM_19.2-4:5 //
-anyatkiṃ kaṭurohiṇyāḥ tiktāyāḥ kvathitaṃ prasādhitaṃ samyak śuddhikaraṇaṃ anuprayuñjīta svedānantaram ityabhiprāyaḥ // GRhtCM_19.2-4:6 //
-vidhyantaramāha tad ityādi // GRhtCM_19.2-4:7 //
-tadanu kaṭukarohiṇīsevanānantaraṃ śuddhād ūrdhvaṃ yathā syāt tathā śleṣmāntarecite sati yathā śleṣmaṇo'ntaḥ syāttathā recite sati tridinaparimāṇaṃ yāvakapathyaṃ ghṛtasahitaṃ prayuñjīteti // GRhtCM_19.2-4:8 //
+kāyaśodhanamāha ādāvityādi // 19.2-4:1 //
 
-START GRht 19.5-7
+prathamaṃ prātaḥ prātaḥ pratyūṣe tridinaṃ saindhavamilitaṃ ghṛtam ājyaṃ pibet // 19.2-4:2 //
+
+anyasaṃyogamāha tadanu ghṛtasaindhavānantaraṃ ketakītanujaṃ kvāthaṃ ketakyāḥ tanuḥ śarīraṃ tasmājjātaṃ ketakīmūlasaṃbhavam ityarthaḥ aṅge'pyanukte vihitaṃ tu mūlaṃ iti nyāyāt tridinaṃ prayuñjīyādityarthaḥ // 19.2-4:3 //
+
+vidhyantaram āha vidhinetyādi // 19.2-4:4 //
+
+tato vidhinā svedavidhānena dehaḥ śarīraṃ vārtikendreṇa rasasaṃpradāyavidā svedyaḥ svinnaḥ kartavyaḥ // 19.2-4:5 //
+
+anyatkiṃ kaṭurohiṇyāḥ tiktāyāḥ kvathitaṃ prasādhitaṃ samyak śuddhikaraṇaṃ anuprayuñjīta svedānantaram ityabhiprāyaḥ // 19.2-4:6 //
+
+vidhyantaramāha tad ityādi // 19.2-4:7 //
+
+tadanu kaṭukarohiṇīsevanānantaraṃ śuddhād ūrdhvaṃ yathā syāt tathā śleṣmāntarecite sati yathā śleṣmaṇo'ntaḥ syāttathā recite sati tridinaparimāṇaṃ yāvakapathyaṃ ghṛtasahitaṃ prayuñjīteti // 19.2-4:8 //
+
+### 19.5-7
 
 punarapi ca pānayogaṃ vakṣyāmi ca sakalabhuvanahitakṛtaye /  
-pītvā prathame yāme coṣṇodakasamamidaṃ cūrṇam // GRht_19.5 //
+pītvā prathame yāme coṣṇodakasamamidaṃ cūrṇam // 19.5 //
 
 pathyāsaindhavadhātrīmaricavacāguḍaviḍaṅgarajanīnām /  
-śuṇṭhīpippalyor api cūrṇaṃ tridinaṃ prayuñjīta // GRht_19.6 //
+śuṇṭhīpippalyor api cūrṇaṃ tridinaṃ prayuñjīta // 19.6 //
 
 amunā śuddhaśarīraḥ parihatasaṃsargadoṣabalī /  
-pītvā payasā sahitaṃ yāvakamamunā bhavecchuddhaḥ // GRht_19.7 //
+pītvā payasā sahitaṃ yāvakamamunā bhavecchuddhaḥ // 19.7 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha punarapītyādi // GRhtCM_19.5-7:1 //
-punarapīti yāvakapathyayogānantaraṃ ca punaḥ pānayogaṃ vakṣyāmi kimarthaṃ sakalabhuvanahitakṛtaye samastasaṃsārahitakaraṇāya idaṃ vakṣyamāṇaṃ cūrṇaṃ pathyādyaṃ uṣṇodakasamaṃ taptajalena saha prathamayāme prathamapraharāntaḥ pītvā śuddhaśarīro bhaved ityāgāmiślokasaṃbandhāt // GRhtCM_19.5-7:2 //
-śodhanāya cūrṇamāha pathyetyādi // GRhtCM_19.5-7:3 //
-pathyā harītakī saindhavaṃ pratītaṃ dhātrī āmalakaṃ marīcam ūṣaṇaṃ vacā ugragandhā guḍaḥ pratītaḥ viḍaṅgaṃ kṛmighnaṃ rajanī haridrā śuṇṭhīpippalyor apīti śuṇṭhī nāgaraṃ pippalī māgadhī āsāṃ auṣadhīnāṃ cūrṇaṃ tridinaṃ prayuñjīta // GRhtCM_19.5-7:4 //
-uṣṇajalasamamiti jñeyam // GRhtCM_19.5-7:5 //
+vidhyantaramāha punarapītyādi // 19.5-7:1 //
+
+punarapīti yāvakapathyayogānantaraṃ ca punaḥ pānayogaṃ vakṣyāmi kimarthaṃ sakalabhuvanahitakṛtaye samastasaṃsārahitakaraṇāya idaṃ vakṣyamāṇaṃ cūrṇaṃ pathyādyaṃ uṣṇodakasamaṃ taptajalena saha prathamayāme prathamapraharāntaḥ pītvā śuddhaśarīro bhaved ityāgāmiślokasaṃbandhāt // 19.5-7:2 //
+
+śodhanāya cūrṇamāha pathyetyādi // 19.5-7:3 //
+
+pathyā harītakī saindhavaṃ pratītaṃ dhātrī āmalakaṃ marīcam ūṣaṇaṃ vacā ugragandhā guḍaḥ pratītaḥ viḍaṅgaṃ kṛmighnaṃ rajanī haridrā śuṇṭhīpippalyor apīti śuṇṭhī nāgaraṃ pippalī māgadhī āsāṃ auṣadhīnāṃ cūrṇaṃ tridinaṃ prayuñjīta // 19.5-7:4 //
+
+uṣṇajalasamamiti jñeyam // 19.5-7:5 //
+
 amunetyādi /  
-amunā vakṣyamāṇavirecanena yāvakādinā śuddhaśarīraḥ san parihatasaṃsargadoṣabalī bhavati saṃsargeṇa ye doṣāḥ śarīrābhyantarāste saṃsargadoṣāḥ te parihatā jitā yena saḥ parihatasaṃsargadoṣaḥ tena balī balayuktaḥ doṣanivṛttau guṇapravṛttir ityavaśyam // GRhtCM_19.5-7:6 //
+amunā vakṣyamāṇavirecanena yāvakādinā śuddhaśarīraḥ san parihatasaṃsargadoṣabalī bhavati saṃsargeṇa ye doṣāḥ śarīrābhyantarāste saṃsargadoṣāḥ te parihatā jitā yena saḥ parihatasaṃsargadoṣaḥ tena balī balayuktaḥ doṣanivṛttau guṇapravṛttir ityavaśyam // 19.5-7:6 //
 
-kiṃ kṛtvā parihatadoṣaḥ amunā payasā uṣṇodakena yāvakaṃ alaktaṃ pītvā śuddho bhavedityarthaḥ // GRhtCM_19.5-7:7 //
+kiṃ kṛtvā parihatadoṣaḥ amunā payasā uṣṇodakena yāvakaṃ alaktaṃ pītvā śuddho bhavedityarthaḥ // 19.5-7:7 //
 
-START GRht 19.8
+### 19.8
 
 akṛtakṣetrīkaraṇe rasāyanaṃ yo naraḥ prayuñjīta /  
-tasya krāmati na rasaḥ sa rasaḥ sarvāṅgadoṣakṛdbhavati // GRht_19.8 //
+tasya krāmati na rasaḥ sa rasaḥ sarvāṅgadoṣakṛdbhavati // 19.8 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-saṃśodhanasyākaraṇe doṣamāha akṛtetyādi // GRhtCM_19.8:1 //
-yo naraḥ pumān akṛtakṣetrīkaraṇe dehe iti śeṣaḥ na kṛtaṃ akṛtaṃ kṣetrīkaraṇaṃ yasmin tasminsati rasāyanaṃ jarāvyādhivināśanauṣadhaṃ prayuñjīta tasya puṃso raso na krāmati svaguṇānna prakāśayati tarhi kiṃ sarvāṅgadoṣakṛdbhavati bāhucaraṇādiṣu ṣaṭsvaṅgeṣu vikārakṛt syāt // GRhtCM_19.8:2 //
+saṃśodhanasyākaraṇe doṣamāha akṛtetyādi // 19.8:1 //
 
-START GRht 19.9
+yo naraḥ pumān akṛtakṣetrīkaraṇe dehe iti śeṣaḥ na kṛtaṃ akṛtaṃ kṣetrīkaraṇaṃ yasmin tasminsati rasāyanaṃ jarāvyādhivināśanauṣadhaṃ prayuñjīta tasya puṃso raso na krāmati svaguṇānna prakāśayati tarhi kiṃ sarvāṅgadoṣakṛdbhavati bāhucaraṇādiṣu ṣaṭsvaṅgeṣu vikārakṛt syāt // 19.8:2 //
+
+### 19.9
 
 iti śuddho jātabalaḥ śālyodanayāvakākhyamudgarasaḥ /  
-kṣetrīkṛtanijadehaḥ kurvīta rasāyanaṃ vidhivat // GRht_19.9 //
+kṣetrīkṛtanijadehaḥ kurvīta rasāyanaṃ vidhivat // 19.9 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasāyanādhikāratvam āha itītyādi // GRhtCM_19.9:1 //
-pūrvoktavidhānena śuddhaḥ san yo jātabalo bhavati sa kṣetrīkṛtanijadehaḥ akṣetraṃ kṣetraṃ kriyata iti kṣetrīkṛto nijadehaḥ śarīraṃ yena saḥ matimān rasāyanaṃ vidhivatprakurvīta // GRhtCM_19.9:2 //
-kaiḥ jātabalaḥ śālyodanaṃ ca yāvakākhyaṃ ca mudgāśca taiḥ // GRhtCM_19.9:3 //
+rasāyanādhikāratvam āha itītyādi // 19.9:1 //
 
-START GRht 19.10-11
+pūrvoktavidhānena śuddhaḥ san yo jātabalo bhavati sa kṣetrīkṛtanijadehaḥ akṣetraṃ kṣetraṃ kriyata iti kṣetrīkṛto nijadehaḥ śarīraṃ yena saḥ matimān rasāyanaṃ vidhivatprakurvīta // 19.9:2 //
+
+kaiḥ jātabalaḥ śālyodanaṃ ca yāvakākhyaṃ ca mudgāśca taiḥ // 19.9:3 //
+
+### 19.10-11
 
 suratarutailaghṛtamadhudhātrīrasapayāṃsi nirmathya /  
-pītvā viśuddhakoṣṭho bhavati pumānantaritaśuddhaḥ // GRht_19.10 //
+pītvā viśuddhakoṣṭho bhavati pumānantaritaśuddhaḥ // 19.10 //
 
 māsena kāntimedhe dvābhyāṃ praśamayati doṣanikaraṃ ca /  
-māsatritayena punaḥ svādamaravapurmahātejāḥ // GRht_19.11 //
+māsatritayena punaḥ svādamaravapurmahātejāḥ // 19.11 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidhyantaramāha suratarvityādi // GRhtCM_19.10-11:1 //
-antaritaśuddhaḥ antaritaṃ śuddhaṃ yasya saḥ grahaṇīrogādivarjita ityarthaḥ etāni auṣadhāni nirmathya pītvā viśuddhakoṣṭho bhavati viśuddhaṃ malavarjitaṃ koṣṭhaṃ udaraṃ kasyetyevaṃvidho bhavati // GRhtCM_19.10-11:2 //
-tāni kāni suratarutailetyādīni suratarur devavṛkṣaḥ tattailapeṣaṇaṃ tailamityarthaḥ ghṛtaṃ ājyaṃ madhu kṣaudraṃ dhātrīrasaḥ āmalakīsalilaṃ payo dugdhaṃ etāni sarvāṇi nirmathya ekīkṛtyetyarthaḥ // GRhtCM_19.10-11:3 //
-etadauṣadhabhakṣaṇaguṇaṃ māsakrameṇāha māsenetyādi // GRhtCM_19.10-11:4 //
-asya auṣadhasya māsena māsapramāṇena bhakṣaṇāt kāntir bhavati medhā ceti dvābhyāṃ dvimāsābhyāṃ doṣanikaraṃ gadasamudāyaṃ praśamayati śāntiṃ nayati punarmāsatritayena trimāsapramāṇena svāt svasāmānyaśarīrāt amaravapurdevaśarīro mahātejāḥ dīptimān syādityarthaḥ // GRhtCM_19.10-11:5 //
+vidhyantaramāha suratarvityādi // 19.10-11:1 //
 
-START GRht 19.12
+antaritaśuddhaḥ antaritaṃ śuddhaṃ yasya saḥ grahaṇīrogādivarjita ityarthaḥ etāni auṣadhāni nirmathya pītvā viśuddhakoṣṭho bhavati viśuddhaṃ malavarjitaṃ koṣṭhaṃ udaraṃ kasyetyevaṃvidho bhavati // 19.10-11:2 //
+
+tāni kāni suratarutailetyādīni suratarur devavṛkṣaḥ tattailapeṣaṇaṃ tailamityarthaḥ ghṛtaṃ ājyaṃ madhu kṣaudraṃ dhātrīrasaḥ āmalakīsalilaṃ payo dugdhaṃ etāni sarvāṇi nirmathya ekīkṛtyetyarthaḥ // 19.10-11:3 //
+
+etadauṣadhabhakṣaṇaguṇaṃ māsakrameṇāha māsenetyādi // 19.10-11:4 //
+
+asya auṣadhasya māsena māsapramāṇena bhakṣaṇāt kāntir bhavati medhā ceti dvābhyāṃ dvimāsābhyāṃ doṣanikaraṃ gadasamudāyaṃ praśamayati śāntiṃ nayati punarmāsatritayena trimāsapramāṇena svāt svasāmānyaśarīrāt amaravapurdevaśarīro mahātejāḥ dīptimān syādityarthaḥ // 19.10-11:5 //
+
+### 19.12
 
 suradārutailamājyaṃ triphalārasasaṃyutaṃ ca samabhāgam /  
-pītaṃ tat saptāhānnayanavikāraṃ śamaṃ nayati // GRht_19.12 //
+pītaṃ tat saptāhānnayanavikāraṃ śamaṃ nayati // 19.12 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-yogāntaramāha suradārvityādi // GRhtCM_19.12:1 //
-suradārutailaṃ devadārutailaṃ ājyaṃ ghṛtaṃ triphalārasasaṃyutaṃ triphalāyā rasena draveṇa saṃyutaṃ sahitaṃ ca punaḥ samabhāgaṃ tulyāṃśaṃ tatpītaṃ sat saptāhāt saptadinapramāṇataḥ nayanavikāraṃ netrasaṃbhavaṃ rogaṃ śamaṃ nayati śāntiṃ prāpayati // GRhtCM_19.12:2 //
+yogāntaramāha suradārvityādi // 19.12:1 //
 
-START GRht 19.13
+suradārutailaṃ devadārutailaṃ ājyaṃ ghṛtaṃ triphalārasasaṃyutaṃ triphalāyā rasena draveṇa saṃyutaṃ sahitaṃ ca punaḥ samabhāgaṃ tulyāṃśaṃ tatpītaṃ sat saptāhāt saptadinapramāṇataḥ nayanavikāraṃ netrasaṃbhavaṃ rogaṃ śamaṃ nayati śāntiṃ prāpayati // 19.12:2 //
+
+### 19.13
 
 suratarutailaṃ saghṛtaṃ pītvā śālyodanaṃ ca sakṣīram /  
-jīrṇāhāre bhuktvā harati hi sakuṣṭhān pīnasādīṃśca // GRht_19.13 //
+jīrṇāhāre bhuktvā harati hi sakuṣṭhān pīnasādīṃśca // 19.13 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-yogāntaramāha suratarutailam ityādi // GRhtCM_19.13:1 //
-devadārutailaṃ saghṛtaṃ sājyaṃ etadubhayaṃ pītvā sakṣīraṃ śālyodanaṃ bhuktvā ṣaṣṭikaudanam ityabhiprāyaḥ punarjīrṇāhāre pratidinaṃ dināntavīradvaye veditavyam // GRhtCM_19.13:2 //
-ca punaḥ sakuṣṭhān kuṣṭhaiḥ saha vartante evaṃvidhān pīnasādīn rogān harati dūrīkaroti // GRhtCM_19.13:3 //
+yogāntaramāha suratarutailam ityādi // 19.13:1 //
 
-START GRht 19.14
+devadārutailaṃ saghṛtaṃ sājyaṃ etadubhayaṃ pītvā sakṣīraṃ śālyodanaṃ bhuktvā ṣaṣṭikaudanam ityabhiprāyaḥ punarjīrṇāhāre pratidinaṃ dināntavīradvaye veditavyam // 19.13:2 //
+
+ca punaḥ sakuṣṭhān kuṣṭhaiḥ saha vartante evaṃvidhān pīnasādīn rogān harati dūrīkaroti // 19.13:3 //
+
+### 19.14
 
 ghṛtasahitaḥ pittakṛtāntailayukto vātasaṃbhavān rogān /  
-guḍasahito madhunā vā kaphajān hantyamaradārurasaḥ // GRht_19.14 //
+guḍasahito madhunā vā kaphajān hantyamaradārurasaḥ // 19.14 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-yogāntaramāha ghṛtasahita ityādi // GRhtCM_19.14:1 //
-amaradāruraso devadārujalaṃ ghṛtasahitaṃ ājyamiśritaḥ pittakṛtān rogān harati nāśayati // GRhtCM_19.14:2 //
-punastailayutastailena miśrito devadārurasaḥ vātasaṃbhavān rogān hanti // GRhtCM_19.14:3 //
-punarguḍasahitaḥ vā madhunā kṣaudreṇa sahito devadārurasaḥ vātasaṃbhavān rogān hanti // GRhtCM_19.14:4 //
-punar guḍasahitaḥ vā madhunā kṣaudreṇa sahito devadārurasaḥ kaphajān rogān hantīti vākyārthaḥ // GRhtCM_19.14:5 //
+yogāntaramāha ghṛtasahita ityādi // 19.14:1 //
 
-START GRht 19.15
+amaradāruraso devadārujalaṃ ghṛtasahitaṃ ājyamiśritaḥ pittakṛtān rogān harati nāśayati // 19.14:2 //
+
+punastailayutastailena miśrito devadārurasaḥ vātasaṃbhavān rogān hanti // 19.14:3 //
+
+punarguḍasahitaḥ vā madhunā kṣaudreṇa sahito devadārurasaḥ vātasaṃbhavān rogān hanti // 19.14:4 //
+
+punar guḍasahitaḥ vā madhunā kṣaudreṇa sahito devadārurasaḥ kaphajān rogān hantīti vākyārthaḥ // 19.14:5 //
+
+### 19.15
 
 varjitakāṃjikaśākaṃ payasā śālyodanaṃ ca yuñjīta /  
-dvicatuḥṣaṭpalamānaṃ mātrādhamamadhyamajyeṣṭhāḥ // GRht_19.15 //
+dvicatuḥṣaṭpalamānaṃ mātrādhamamadhyamajyeṣṭhāḥ // 19.15 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasāyane bhojyābhojyamāha varjitetyādi // GRhtCM_19.15:1 //
-varjitakāñjikaśākaṃ varjitaṃ kāñjikaṃ sauvīraṃ śākaṃ vāstukādi ca yasmin tattathā payasā kṣīreṇa saha śālyodanaṃ bhuñjīta // GRhtCM_19.15:2 //
-punaḥ śālyodanaṃ kiyanmānaṃ dvicatuḥṣaṭpalamānam // GRhtCM_19.15:3 //
-atra mātrādhamamadhyamajyeṣṭhā dvicatuḥṣaṭpalapramāṇā adhamamadhyamottamabaleṣu prayojyetyarthaḥ // GRhtCM_19.15:4 //
+rasāyane bhojyābhojyamāha varjitetyādi // 19.15:1 //
 
-START GRht 19.16-19
+varjitakāñjikaśākaṃ varjitaṃ kāñjikaṃ sauvīraṃ śākaṃ vāstukādi ca yasmin tattathā payasā kṣīreṇa saha śālyodanaṃ bhuñjīta // 19.15:2 //
+
+punaḥ śālyodanaṃ kiyanmānaṃ dvicatuḥṣaṭpalamānam // 19.15:3 //
+
+atra mātrādhamamadhyamajyeṣṭhā dvicatuḥṣaṭpalapramāṇā adhamamadhyamottamabaleṣu prayojyetyarthaḥ // 19.15:4 //
+
+### 19.16-19
 
 tadanu pātanaśuddhaṃ sūtakam āroṭam aśnīyāt /  
-svedanamūrcchotthāpanapātanarodhāśca niyamaśca // GRht_19.16 //
+svedanamūrcchotthāpanapātanarodhāśca niyamaśca // 19.16 //
 
 abhrakasahitaḥ pātyo vidhinā yāvatsthiro bhavati /  
-athavā mākṣikasahitaḥ pātyaḥ sūto vidhānena // GRht_19.17 //
+athavā mākṣikasahitaḥ pātyaḥ sūto vidhānena // 19.17 //
 
 ityāroṭaḥ sūtaḥ kṣetrīkaraṇe niyujyate prathamam /  
-atha rasayogamāha tadityādi // GRhtCM_19.16-18ab:1 //
+atha rasayogamāha tadityādi // 19.16-18ab:1 //
 
-tadanu pathyamātropayogānantaraṃ pātanaśuddhaṃ pātanena śuddhaṃ sūtakaṃ āroṭam eva sāmānyam evāśnīyāt bhakṣayet // GRhtCM_19.16-18ab:2 //
-ca punaḥ svedanamūrchotthāpanarodhāśca svedanaṃ ca mūrchā ca utthāpanaṃ ca pātanāni ca nirodhaśceti dvandvaḥ ete yadyapi santi niyamaśca yadyapyasti tathāpyāroṭaḥ pātanena syād ityarthaḥ // GRhtCM_19.16-18ab:3 //
-prasaṅgataḥ pātanamāha abhraketyādi // GRhtCM_19.16-18ab:4 //
-sūtaḥ abhrakasahitaḥ gaganamilitaḥ san pātyaḥ // GRhtCM_19.16-18ab:5 //
-kena vidhānena ḍamarukayantrādinā // GRhtCM_19.16-18ab:6 //
-punastāvadyāvatsthiro bhavati // GRhtCM_19.16-18ab:7 //
-athavā vidhyantare sūto mākṣikasahitaḥ pātyo vidhānena ayamapi yāvatsthiro bhavati // GRhtCM_19.16-18ab:8 //
-rasāyane sūtasya āroṭādividhānamāha itītyādi // GRhtCM_19.16-18ab:9 //
-āroṭa iti pūrvoktena pātanakarmaṇā ūrdhvādhastiryagbhavena sādhita āroṭaḥ saḥ prathamaṃ yathā syāttathā rasāyane jarāvyādhināśane niyujyate iti // GRhtCM_19.16-18ab:10 //
-athavā kalkayogena rasādisambhūtena raso bhasma kṛtvā // GRhtCM_19.17:1 //
+tadanu pathyamātropayogānantaraṃ pātanaśuddhaṃ pātanena śuddhaṃ sūtakaṃ āroṭam eva sāmānyam evāśnīyāt bhakṣayet // 19.16-18ab:2 //
 
-START GRht 19.18-19
+ca punaḥ svedanamūrchotthāpanarodhāśca svedanaṃ ca mūrchā ca utthāpanaṃ ca pātanāni ca nirodhaśceti dvandvaḥ ete yadyapi santi niyamaśca yadyapyasti tathāpyāroṭaḥ pātanena syād ityarthaḥ // 19.16-18ab:3 //
 
-athavā bhasma ca kṛtvā baddho vā kalkayogena // GRht_19.18 //
+prasaṅgataḥ pātanamāha abhraketyādi // 19.16-18ab:4 //
+
+sūtaḥ abhrakasahitaḥ gaganamilitaḥ san pātyaḥ // 19.16-18ab:5 //
+
+kena vidhānena ḍamarukayantrādinā // 19.16-18ab:6 //
+
+punastāvadyāvatsthiro bhavati // 19.16-18ab:7 //
+
+athavā vidhyantare sūto mākṣikasahitaḥ pātyo vidhānena ayamapi yāvatsthiro bhavati // 19.16-18ab:8 //
+
+rasāyane sūtasya āroṭādividhānamāha itītyādi // 19.16-18ab:9 //
+
+āroṭa iti pūrvoktena pātanakarmaṇā ūrdhvādhastiryagbhavena sādhita āroṭaḥ saḥ prathamaṃ yathā syāttathā rasāyane jarāvyādhināśane niyujyate iti // 19.16-18ab:10 //
+
+athavā kalkayogena rasādisambhūtena raso bhasma kṛtvā // 19.17:1 //
+
+### 19.18-19
+
+athavā bhasma ca kṛtvā baddho vā kalkayogena // 19.18 //
+
 mākṣikaśilājatulohacūrṇapathyākṣaviḍaṅgaghṛtamadhubhiḥ /  
-saṃyuktaṃ rasamādau kṣetrīkaraṇāya yuñjīta // GRht_19.19 //
+saṃyuktaṃ rasamādau kṣetrīkaraṇāya yuñjīta // 19.19 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-dvividhaṃ bhasma ūrdhvagaṃ talabhasma ca varṇabhedena ṣaḍvidhaṃ śvetaṃ bhasma pītaṃ bhasma haritaṃ bhasma raktaṃ bhasma kṛṣṇaṃ bhasma karburaṃ bhasma iti ṣaḍvidhaṃ tatkṛtvā kṣetrīkaraṇe niyujyate prathamam // GRhtCM_19.18cd-19:1 //
-rasayogamāha mākṣiketyādi // GRhtCM_19.18cd-19:2 //
-mākṣikaṃ tāpyaṃ śilājatu prasiddhaṃ lohacūrṇaṃ māritamuṇḍasya rajaḥ pathyā harītakī akṣo vibhītakaḥ viḍaṅgaṃ kṛmighnaṃ ghṛtam ājyaṃ madhu kṣaudraṃ etaiḥ samprayuktaṃ rasaṃ kṣetrīkaraṇāya prayuñjīteti vākyārthaḥ // GRhtCM_19.18cd-19:3 //
+dvividhaṃ bhasma ūrdhvagaṃ talabhasma ca varṇabhedena ṣaḍvidhaṃ śvetaṃ bhasma pītaṃ bhasma haritaṃ bhasma raktaṃ bhasma kṛṣṇaṃ bhasma karburaṃ bhasma iti ṣaḍvidhaṃ tatkṛtvā kṣetrīkaraṇe niyujyate prathamam // 19.18cd-19:1 //
 
-START GRht 19.20
+rasayogamāha mākṣiketyādi // 19.18cd-19:2 //
+
+mākṣikaṃ tāpyaṃ śilājatu prasiddhaṃ lohacūrṇaṃ māritamuṇḍasya rajaḥ pathyā harītakī akṣo vibhītakaḥ viḍaṅgaṃ kṛmighnaṃ ghṛtam ājyaṃ madhu kṣaudraṃ etaiḥ samprayuktaṃ rasaṃ kṣetrīkaraṇāya prayuñjīteti vākyārthaḥ // 19.18cd-19:3 //
+
+### 19.20
 
 iti kalkīkṛtasūtaṃ ghanakāntamadhughṛtādisaṃyuktam /  
-bhuktvāmaratāṃ gacchetkṣetrīkaraṇaṃ pradhānamidam // GRht_19.20 //
+bhuktvāmaratāṃ gacchetkṣetrīkaraṇaṃ pradhānamidam // 19.20 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ityuktavidhānena kalkīkṛtaṃ sūtaṃ bhuktvā amaratāṃ devatvaṃ gacchet // GRhtCM_19.20:1 //
-iti kiṃ ghanakāntamadhughṛtādisaṃyuktaṃ ghano'bhrakaḥ kāntaṃ lohajāti madhu kṣaudraṃ ghṛtam ājyaṃ ādiśabdāt sitā grāhyā etaiḥ saṃyuktaṃ sat kalkīkṛtaṃ idaṃ ca pradhānaṃ kṣetrīkaraṇaṃ kṣetrī kriyate'neneti // GRhtCM_19.20:2 //
-ityāroṭakriyā // GRhtCM_19.20:3 //
+ityuktavidhānena kalkīkṛtaṃ sūtaṃ bhuktvā amaratāṃ devatvaṃ gacchet // 19.20:1 //
 
-START GRht 19.21
+iti kiṃ ghanakāntamadhughṛtādisaṃyuktaṃ ghano'bhrakaḥ kāntaṃ lohajāti madhu kṣaudraṃ ghṛtam ājyaṃ ādiśabdāt sitā grāhyā etaiḥ saṃyuktaṃ sat kalkīkṛtaṃ idaṃ ca pradhānaṃ kṣetrīkaraṇaṃ kṣetrī kriyate'neneti // 19.20:2 //
+
+ityāroṭakriyā // 19.20:3 //
+
+### 19.21
 
 atha kṛṣṇaṃ vā pītaṃ vā saṃyojyaṃ ghanaṃ śikhiprabhaṃ bahuśaḥ /  
-surabhīkṣīraniṣiktaṃ gatagiridoṣaṃ rasāyane yojyam // GRht_19.21 //
+surabhīkṣīraniṣiktaṃ gatagiridoṣaṃ rasāyane yojyam // 19.21 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha patrābhrakriyā // GRhtCM_19.21:1 //
-kṛṣṇaṃ śyāmavarṇaṃ ghanaṃ abhraṃ pītaṃ pītavarṇaṃ ghanaṃ vā bahuśo naikavāraṃ śikhiprabhaṃ agniprabhaṃ sat surabhīkṣīraniṣiktaṃ secitaṃ kāryaṃ punargatagiridoṣaṃ yathā syāttathā gatā girijā doṣā mahīdharasaṃbhavā doṣā yasmāt tadevaṃ saṃśodhayitvā tat ghanaṃ rasāyane jarāvyādhivināśakaraṇe yojyam // GRhtCM_19.21:2 //
+atha patrābhrakriyā // 19.21:1 //
 
-START GRht 19.22
+kṛṣṇaṃ śyāmavarṇaṃ ghanaṃ abhraṃ pītaṃ pītavarṇaṃ ghanaṃ vā bahuśo naikavāraṃ śikhiprabhaṃ agniprabhaṃ sat surabhīkṣīraniṣiktaṃ secitaṃ kāryaṃ punargatagiridoṣaṃ yathā syāttathā gatā girijā doṣā mahīdharasaṃbhavā doṣā yasmāt tadevaṃ saṃśodhayitvā tat ghanaṃ rasāyane jarāvyādhivināśakaraṇe yojyam // 19.21:2 //
+
+### 19.22
 
 niścandrikamapi śuddhaṃ viḍaṃgatriphalājyamadhusamāyuktam /  
-pratidivasaṃ palamekaṃ bhuktvā kṣīrāśano vidhinā // GRht_19.22 //
+pratidivasaṃ palamekaṃ bhuktvā kṣīrāśano vidhinā // 19.22 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrakayogamāha niścandrikamityādi // GRhtCM_19.22:1 //
-ghanaṃ niścandrikamapi śuddhaṃ candrikārahitamapi nirdoṣaṃ viḍaṅgatriphalājyamadhurasamāyuktaṃ kṛmighnaharītakīvibhītakāmalakaghṛtakṣaudramilitaṃ pratidivasaṃ pratidinaṃ ekapalapramāṇaṃ sarvaṃ bhuktvā vidhinā śuddhaśarīravidhānena kṣīrāśano bhavet kṣīreṇa saha śālyodanāśanaṃ samācaredityarthaḥ // GRhtCM_19.22:2 //
+abhrakayogamāha niścandrikamityādi // 19.22:1 //
 
-START GRht 19.23
+ghanaṃ niścandrikamapi śuddhaṃ candrikārahitamapi nirdoṣaṃ viḍaṅgatriphalājyamadhurasamāyuktaṃ kṛmighnaharītakīvibhītakāmalakaghṛtakṣaudramilitaṃ pratidivasaṃ pratidinaṃ ekapalapramāṇaṃ sarvaṃ bhuktvā vidhinā śuddhaśarīravidhānena kṣīrāśano bhavet kṣīreṇa saha śālyodanāśanaṃ samācaredityarthaḥ // 19.22:2 //
+
+### 19.23
 
 trikaṭukaviḍaṅgatriphalāmākṣikaśilājatuyutaṃ vyoma /  
-kṣīraudanam aśnīyājjīvati jantuḥ śataṃ varṣam // GRht_19.23 //
+kṣīraudanam aśnīyājjīvati jantuḥ śataṃ varṣam // 19.23 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha trikaṭuketyādi // GRhtCM_19.23:1 //
-vyoma abhrakaṃ trikaṭukaviḍaṅgatriphalāmākṣikaśilājatuyutaṃ pippalīmaricanāgaraharītakīvibhītakāmalakakṣaudraśilājatumilitaṃ aśnīyād bhakṣayet // GRhtCM_19.23:2 //
-punaḥ kṣīraudanaṃ pathyamaśnīyāt // GRhtCM_19.23:3 //
-eva kṛte sati jantuḥ śataṃ jīvati jantujanyuśarīriṇaḥ ityamaraḥ // GRhtCM_19.23:4 //
-iti patrābhrakaprakriyā // GRhtCM_19.23:5 //
+taccāha trikaṭuketyādi // 19.23:1 //
 
-START GRht 19.24
+vyoma abhrakaṃ trikaṭukaviḍaṅgatriphalāmākṣikaśilājatuyutaṃ pippalīmaricanāgaraharītakīvibhītakāmalakakṣaudraśilājatumilitaṃ aśnīyād bhakṣayet // 19.23:2 //
+
+punaḥ kṣīraudanaṃ pathyamaśnīyāt // 19.23:3 //
+
+eva kṛte sati jantuḥ śataṃ jīvati jantujanyuśarīriṇaḥ ityamaraḥ // 19.23:4 //
+
+iti patrābhrakaprakriyā // 19.23:5 //
+
+### 19.24
 
 ityevamādayo'nye kāñjikayuktāśca kīrtitā bahuśaḥ /  
-patrābhrakaprayogā varjyā niryuktikāste hi // GRht_19.24 //
+patrābhrakaprayogā varjyā niryuktikāste hi // 19.24 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-abhrakasyottarottaraṃ darśayannāha itītyādi // GRhtCM_19.24:1 //
-ityevamādayaḥ iti pūrvoktā yogā ādayo yeṣāṃ te anye kāñjikayuktāśca kāñjikenāranālena yuktāḥ yogīkṛtāḥ granthāntare rasāvatārādau bahuśaḥ kīrtitāḥ kathitāḥ te patrābhrakayogāḥ niryuktikāḥ niryukte bhavā ikpratyayāntās te varjyāḥ sevane'yogyā ityarthaḥ // GRhtCM_19.24:2 //
+abhrakasyottarottaraṃ darśayannāha itītyādi // 19.24:1 //
 
-START GRht 19.25
+ityevamādayaḥ iti pūrvoktā yogā ādayo yeṣāṃ te anye kāñjikayuktāśca kāñjikenāranālena yuktāḥ yogīkṛtāḥ granthāntare rasāvatārādau bahuśaḥ kīrtitāḥ kathitāḥ te patrābhrakayogāḥ niryuktikāḥ niryukte bhavā ikpratyayāntās te varjyāḥ sevane'yogyā ityarthaḥ // 19.24:2 //
+
+### 19.25
 
 ye patrābhrakayogā rasāyanārthaṃ kīrtitā vidhinā /  
-ajñātadravyaguṇaistairupadiṣṭo jarāmṛtyuḥ // GRht_19.25 //
+ajñātadravyaguṇaistairupadiṣṭo jarāmṛtyuḥ // 19.25 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-avidhinā patrābhrakayogo vikārāyetyata āha ya ityādi // GRhtCM_19.25:1 //
-ye ajñātadravyaguṇaiḥ ajñātā dravyāṇāṃ abhrādināṃ guṇā yais tair evaṃvidhaiḥ puṃbhiḥ vidhinā sāmānyavidhānena patrābhrakayogāḥ rasāyanārthaṃ kīrtitās tair eva jarā mṛtyuśca upadiṣṭaḥ jarā pālityaṃ mṛtyur vyādhiḥ // GRhtCM_19.25:2 //
+avidhinā patrābhrakayogo vikārāyetyata āha ya ityādi // 19.25:1 //
 
-START GRht 19.26
+ye ajñātadravyaguṇaiḥ ajñātā dravyāṇāṃ abhrādināṃ guṇā yais tair evaṃvidhaiḥ puṃbhiḥ vidhinā sāmānyavidhānena patrābhrakayogāḥ rasāyanārthaṃ kīrtitās tair eva jarā mṛtyuśca upadiṣṭaḥ jarā pālityaṃ mṛtyur vyādhiḥ // 19.25:2 //
+
+### 19.26
 
 aprāptalokabhāvaṃ ghano'sya jaṭharāgnimupaśamaṃ nayati /  
-agniṃ vināpi naśyati paribhūto vividharogagaṇaiḥ // GRht_19.26 //
+agniṃ vināpi naśyati paribhūto vividharogagaṇaiḥ // 19.26 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jarāmṛtyorupadeśe hetumāha aprāptetyādi aprāptalokabhavaṃ yathā syāttathā asya kartuḥ ghanaḥ // GRhtCM_19.26:1 //
-jaṭharāgniṃ vināpi pumān naśyati nāśaṃ prāpnoti // GRhtCM_19.26:2 //
-kiṃbhūtaḥ san vividharogagaṇaiḥ nānārogasamūhaiḥ paribhūto vijitaḥ san iti vākyārthaḥ // GRhtCM_19.26:3 //
-kāṣṭhe sthitam api ghanapaṭalamadhye'pi abhre'bhrasattvaṃ sthitaṃ tadāha abhrasatvaṃ ghanasāraṃ ghanapaṭale sthitamapi nijakāryaṃ svakīyakṛtyaṃ tathā na kurute vahniragniḥ // GRhtCM_19.26:4 //
-kāṣṭhe dāruṇi sthitaḥ san nijakāryaṃ na kurute tu punaḥ yathā ghṛtaṃ payasi dugdhe sthitaṃ sat svīkāryaṃ na kurute cāgrahir iva dhanasthamiva madhye sthitaṃ kāryaṃ kurute'tiniḥsṛtaṃ sat pṛthagbhūtaṃ sat nijakāryaṃ kuruta iti bhāvaḥ // GRhtCM_19.26:5 //
+jarāmṛtyorupadeśe hetumāha aprāptetyādi aprāptalokabhavaṃ yathā syāttathā asya kartuḥ ghanaḥ // 19.26:1 //
 
-START GRht 19.27
+jaṭharāgniṃ vināpi pumān naśyati nāśaṃ prāpnoti // 19.26:2 //
 
-<abhra:: inedible>  
+kiṃbhūtaḥ san vividharogagaṇaiḥ nānārogasamūhaiḥ paribhūto vijitaḥ san iti vākyārthaḥ // 19.26:3 //
+
+kāṣṭhe sthitam api ghanapaṭalamadhye'pi abhre'bhrasattvaṃ sthitaṃ tadāha abhrasatvaṃ ghanasāraṃ ghanapaṭale sthitamapi nijakāryaṃ svakīyakṛtyaṃ tathā na kurute vahniragniḥ // 19.26:4 //
+
+kāṣṭhe dāruṇi sthitaḥ san nijakāryaṃ na kurute tu punaḥ yathā ghṛtaṃ payasi dugdhe sthitaṃ sat svīkāryaṃ na kurute cāgrahir iva dhanasthamiva madhye sthitaṃ kāryaṃ kurute'tiniḥsṛtaṃ sat pṛthagbhūtaṃ sat nijakāryaṃ kuruta iti bhāvaḥ // 19.26:5 //
+
+### 19.27
+
+\<abhra:: inedible>  
 abhrasya rasāyanināṃ bhakṣyamiha kīrtitaṃ paraṃ satvam /  
-trividhaṃ gaganamabhakṣyaṃ kācaḥ kiṭṭaṃ ca pattrarajaḥ // GRht_19.27 //
+trividhaṃ gaganamabhakṣyaṃ kācaḥ kiṭṭaṃ ca pattrarajaḥ // 19.27 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-bhakṣyābhakṣyam abhramāha abhrasyetyādi // GRhtCM_19.27:1 //
-abhrakasatvamiha kṣetrīkaraṇe rasāyanināṃ jarāvyādhivināśecchūnāṃ param utkṛṣṭaṃ bhakṣyaṃ aśanayogyaṃ kīrtitam // GRhtCM_19.27:2 //
-punastrividhaṃ triprakāraṃ gaganamabhraṃ abhakṣyaṃ abhojyam // GRhtCM_19.27:3 //
-kiṃ tat kācaḥ kācarūpaṃ kiṭṭaṃ malarūpaṃ pattrarajaḥ sāmānyābhracūrṇaṃ ceti trividhamityarthaḥ // GRhtCM_19.27:4 //
+bhakṣyābhakṣyam abhramāha abhrasyetyādi // 19.27:1 //
 
-START GRht 19.28-33
+abhrakasatvamiha kṣetrīkaraṇe rasāyanināṃ jarāvyādhivināśecchūnāṃ param utkṛṣṭaṃ bhakṣyaṃ aśanayogyaṃ kīrtitam // 19.27:2 //
+
+punastrividhaṃ triprakāraṃ gaganamabhraṃ abhakṣyaṃ abhojyam // 19.27:3 //
+
+kiṃ tat kācaḥ kācarūpaṃ kiṭṭaṃ malarūpaṃ pattrarajaḥ sāmānyābhracūrṇaṃ ceti trividhamityarthaḥ // 19.27:4 //
+
+### 19.28-33
 
 ādau ghanaloharajastriphalārasabhāvanaiś ca nirghṛṣṭam /  
-kurvītāñjanasadṛśaṃ sthagitavastreṇa sūryakaraiḥ // GRht_19.28 //
+kurvītāñjanasadṛśaṃ sthagitavastreṇa sūryakaraiḥ // 19.28 //
 
 itthaṃ ślakṣṇaṃ kṛtvā vividhakāntalohacūrṇasamam /  
-lohaghanaṃ ca tadevaṃ bhṛṅgeṇa ca sādhayed bahuśaḥ // GRht_19.29 //
+lohaghanaṃ ca tadevaṃ bhṛṅgeṇa ca sādhayed bahuśaḥ // 19.29 //
 
 triphalāghṛtamadhumiśritam amṛtam idaṃ māsasthitaṃ dhānye /  
-śastrakaṭorikasampuṭamadhyagataṃ pūjitaṃ mantraiḥ // GRht_19.30 //
+śastrakaṭorikasampuṭamadhyagataṃ pūjitaṃ mantraiḥ // 19.30 //
 
 māsena tu taduddhṛtya jñātvā balaṃ tatprayuñjīta /  
-kāntaṃ vinātha gaganaṃ gaganaṃ vinā tathā ca kāntam // GRht_19.31 //
+kāntaṃ vinātha gaganaṃ gaganaṃ vinā tathā ca kāntam // 19.31 //
 
 sthaulyaṃ paṭalaṃ kācaṃ timirārbudakarṇanādaśūlāni /  
-hantyarśāṃsi bhagandaramehaplīhādi pālityam // GRht_19.32 //
+hantyarśāṃsi bhagandaramehaplīhādi pālityam // 19.32 //
 
 etatkurvanmatimān gorasamastupradhānam aśnīyāt /  
-jāṅgalamudgājyapayaḥ śālyodanaṃ brahmacaryeṇa // GRht_19.33 //
+jāṅgalamudgājyapayaḥ śālyodanaṃ brahmacaryeṇa // 19.33 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-adhunā ghanasattvalohasādhanam āha ādāvityādi // GRhtCM_19.28-33:1 //
-ādau prathamaṃ ghanaloharajaḥ ghanamabhrasatvaṃ loharajaḥ kāntacūrṇaṃ triphalārasabhāvanaiḥ harītakīvibhītakāmalakadravapuṭanair nirghṛṣṭaṃ sat añjanasadṛśaṃ sauvīrāñjanatulyaṃ kurvīta kaiḥ kṛtvā sūryakaraiḥ kena sthagitavastreṇa ācchāditapaṭena vastreṇācchādya sūryakarasannidhau dhāryamityarthaḥ // GRhtCM_19.28-33:2 //
-itthamityādi // GRhtCM_19.28-33:3 //
-itthamamunā prakāreṇa ślakṣṇam añjanasannibhaṃ yathā syāt tathā ghanasatvakāntaṃ kṛtvā punarlohaghanaṃ lohaṃ muṇḍādi ghanaṃ abhrasatvaṃ etadubhayaṃ vividhakāntalohacūrṇasamaṃ vividhā nānājātayaḥ ayaskāntabhedāḥ teṣāṃ cūrṇaṃ tatsamaṃ kṛtvā bhṛṅgeṇa ca bahuśo'nekavāraṃ sādhayedbhāvayedityarthaḥ // GRhtCM_19.28-33:4 //
-taccāha triphaletyādi // GRhtCM_19.28-33:5 //
-tadbhṛṅgarājena bahuśo bhāvitaṃ ghanasatvakāntaṃ idam amṛtaṃ sudhāsamaṃ na mṛtamamṛtaṃ tat triphalāmadhughṛtamiśritaṃ harītakīvibhītakāmalakaghṛtakṣaudramilitaṃ dhānye kasyacidannasyāntaḥ māsasthitaṃ kuryāt māsaikaparimāṇaṃ tatra vidhātavyamiti vyaktiḥ // GRhtCM_19.28-33:6 //
-kiṃviśiṣṭaṃ mantraiśca sampūjitam // GRhtCM_19.28-33:7 //
+adhunā ghanasattvalohasādhanam āha ādāvityādi // 19.28-33:1 //
+
+ādau prathamaṃ ghanaloharajaḥ ghanamabhrasatvaṃ loharajaḥ kāntacūrṇaṃ triphalārasabhāvanaiḥ harītakīvibhītakāmalakadravapuṭanair nirghṛṣṭaṃ sat añjanasadṛśaṃ sauvīrāñjanatulyaṃ kurvīta kaiḥ kṛtvā sūryakaraiḥ kena sthagitavastreṇa ācchāditapaṭena vastreṇācchādya sūryakarasannidhau dhāryamityarthaḥ // 19.28-33:2 //
+
+itthamityādi // 19.28-33:3 //
+
+itthamamunā prakāreṇa ślakṣṇam añjanasannibhaṃ yathā syāt tathā ghanasatvakāntaṃ kṛtvā punarlohaghanaṃ lohaṃ muṇḍādi ghanaṃ abhrasatvaṃ etadubhayaṃ vividhakāntalohacūrṇasamaṃ vividhā nānājātayaḥ ayaskāntabhedāḥ teṣāṃ cūrṇaṃ tatsamaṃ kṛtvā bhṛṅgeṇa ca bahuśo'nekavāraṃ sādhayedbhāvayedityarthaḥ // 19.28-33:4 //
+
+taccāha triphaletyādi // 19.28-33:5 //
+
+tadbhṛṅgarājena bahuśo bhāvitaṃ ghanasatvakāntaṃ idam amṛtaṃ sudhāsamaṃ na mṛtamamṛtaṃ tat triphalāmadhughṛtamiśritaṃ harītakīvibhītakāmalakaghṛtakṣaudramilitaṃ dhānye kasyacidannasyāntaḥ māsasthitaṃ kuryāt māsaikaparimāṇaṃ tatra vidhātavyamiti vyaktiḥ // 19.28-33:6 //
+
+kiṃviśiṣṭaṃ mantraiśca sampūjitam // 19.28-33:7 //
+
 tathā mantrastu /  
 mandāramālākulitālakāyai kapālamālāṅkitaśekharāya /  
 divyāmbarāyai ca digambarāya namaḥ śivāyai ca namaḥ śivāya /  
-ityādibhiḥ // GRhtCM_19.28-33:8 //
+ityādibhiḥ // 19.28-33:8 //
 
-taccāha māsenetyādi // GRhtCM_19.28-33:9 //
-dhānyānmāsena māsaikaparimāṇenoddhṛtya bahirnītvā punarapi balaṃ jñātvā prayuñjīta bhoktre dadyāt atha viśeṣaṃ darśayati kāntaṃ vinā abhrakasatvameva kṛtvā prayuñjīta ca punargaganaṃ vinā kāntaṃ kevalaṃ pūrvavidhānena sādhayitvā prayuñjītetyarthaḥ // GRhtCM_19.28-33:10 //
-phalamāha sthaulyam ityādi // GRhtCM_19.28-33:11 //
-sthaulyamiti medorogaḥ paṭalakācatimirāṇi netrarogāḥ arbudaṃ granthiviśeṣaḥ karṇanādaḥ pratītaḥ śūlamaṣṭavidhaṃ etāni hanti arśāṃsi gudajāni bhagandaramehaplīhādi bhagandaraḥ gudavraṇaṃ mehaḥ pramehaḥ bījavikāraḥ plīhā plīharogaḥ ete rogā ādiryasya tat hanti pālityaṃ jarāṃ ca nāśayatītyarthaḥ // GRhtCM_19.28-33:12 //
-pathyam āha etadityādi // GRhtCM_19.28-33:13 //
-etanniṣpannauṣadhabhakṣaṇaṃ kurvan matimān puruṣaḥ gorasamastupradhānaṃ goraso godugdhaṃ mastu dadhimastu evaṃpradhānamannamaśnīyāt bhuñjīta // GRhtCM_19.28-33:14 //
-punarjāṅgalamudgājyapayo'śnīyāt jāṅgalasyedaṃ jāṅgalaṃ svalpāmbuśākhīdeśaḥ jāṅgalaḥ mudgaḥ pratīto'nnaviśeṣaḥ ājyaṃ ghṛtaṃ payo dugdhaṃ vā salilaṃ yanmudgājyapayaḥ taccāśnīyāt // GRhtCM_19.28-33:15 //
-ca punaḥ śālyodanamaśnīyāt // GRhtCM_19.28-33:16 //
-etatsarvaṃ brahmacaryeṇa kartavyamityarthaḥ // GRhtCM_19.28-33:17 //
-iti satvābhrakriyā // GRhtCM_19.28-33:18 //
+taccāha māsenetyādi // 19.28-33:9 //
 
-START GRht 19.34
+dhānyānmāsena māsaikaparimāṇenoddhṛtya bahirnītvā punarapi balaṃ jñātvā prayuñjīta bhoktre dadyāt atha viśeṣaṃ darśayati kāntaṃ vinā abhrakasatvameva kṛtvā prayuñjīta ca punargaganaṃ vinā kāntaṃ kevalaṃ pūrvavidhānena sādhayitvā prayuñjītetyarthaḥ // 19.28-33:10 //
+
+phalamāha sthaulyam ityādi // 19.28-33:11 //
+
+sthaulyamiti medorogaḥ paṭalakācatimirāṇi netrarogāḥ arbudaṃ granthiviśeṣaḥ karṇanādaḥ pratītaḥ śūlamaṣṭavidhaṃ etāni hanti arśāṃsi gudajāni bhagandaramehaplīhādi bhagandaraḥ gudavraṇaṃ mehaḥ pramehaḥ bījavikāraḥ plīhā plīharogaḥ ete rogā ādiryasya tat hanti pālityaṃ jarāṃ ca nāśayatītyarthaḥ // 19.28-33:12 //
+
+pathyam āha etadityādi // 19.28-33:13 //
+
+etanniṣpannauṣadhabhakṣaṇaṃ kurvan matimān puruṣaḥ gorasamastupradhānaṃ goraso godugdhaṃ mastu dadhimastu evaṃpradhānamannamaśnīyāt bhuñjīta // 19.28-33:14 //
+
+punarjāṅgalamudgājyapayo'śnīyāt jāṅgalasyedaṃ jāṅgalaṃ svalpāmbuśākhīdeśaḥ jāṅgalaḥ mudgaḥ pratīto'nnaviśeṣaḥ ājyaṃ ghṛtaṃ payo dugdhaṃ vā salilaṃ yanmudgājyapayaḥ taccāśnīyāt // 19.28-33:15 //
+
+ca punaḥ śālyodanamaśnīyāt // 19.28-33:16 //
+
+etatsarvaṃ brahmacaryeṇa kartavyamityarthaḥ // 19.28-33:17 //
+
+iti satvābhrakriyā // 19.28-33:18 //
+
+### 19.34
 
 ghanasatvapādajīrṇaḥ kāntajīrṇo yattīkṣṇasamajīrṇaḥ /  
-kṣetrīkaraṇaḥ paramaḥ prayujyate'pi punarāroṭaḥ // GRht_19.34 //
+kṣetrīkaraṇaḥ paramaḥ prayujyate'pi punarāroṭaḥ // 19.34 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha jīrṇarasasyādhikyaṃ darśayannāha ghanetyādi // GRhtCM_19.34:1 //
-ghanasatvaṃ pādapramāṇaṃ jīrṇaṃ yasmin saḥ // GRhtCM_19.34:2 //
-kāntajīrṇa iti pādapramāṇakāntajīrṇa ityarthaḥ // GRhtCM_19.34:3 //
-punastīkṣṇaṃ samaṃ jīrṇaṃ yasminnevaṃvidho rasaḥ // GRhtCM_19.34:4 //
+atha jīrṇarasasyādhikyaṃ darśayannāha ghanetyādi // 19.34:1 //
+
+ghanasatvaṃ pādapramāṇaṃ jīrṇaṃ yasmin saḥ // 19.34:2 //
+
+kāntajīrṇa iti pādapramāṇakāntajīrṇa ityarthaḥ // 19.34:3 //
+
+punastīkṣṇaṃ samaṃ jīrṇaṃ yasminnevaṃvidho rasaḥ // 19.34:4 //
+
 kṣetrīkaraṇaṃ pradhānaṃ sarvatretyarthaḥ /  
 baddho yaḥ khoṭatāṃ yāto dhmāto dhmātaḥ kṣayaṃ vrajet /  
 khoṭo bandhaḥ sa vijñeyaḥ śīghraṃ sarvagadāpahaḥ /  
-iti granthāntare // GRhtCM_19.34:5 //
+iti granthāntare // 19.34:5 //
 
-START GRht 19.35
+### 19.35
 
 ghanasatvakāntasūtaṃ mṛtahema śatāvarīrasopetam /  
-ghṛtamadhulīḍhaṃ varṣānnihanti mṛtyuṃ jarāṃ caiva // GRht_19.35 //
+ghṛtamadhulīḍhaṃ varṣānnihanti mṛtyuṃ jarāṃ caiva // 19.35 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ghanasatvam abhrasāraḥ kāntaṃ cumbakotthaṃ sūto rasaḥ ekavadbhāvo dvandvasamāsāt tathā mṛtaṃ hema pañcatvamāptaṃ kanakaṃ ca etaccatuṣkaṃ śatāvarīrasopetaṃ śatamūlīdravabhāvitaṃ punarghṛtamadhulīḍhaṃ ghṛtamadhubhyāṃ līḍhaṃ āsvāditaṃ sat varṣādvarṣaparimāṇāt mṛtyuvyādhiṃ jarāṃ ca hanti nāśayatītyarthaḥ // GRhtCM_19.35:1 //
+ghanasatvam abhrasāraḥ kāntaṃ cumbakotthaṃ sūto rasaḥ ekavadbhāvo dvandvasamāsāt tathā mṛtaṃ hema pañcatvamāptaṃ kanakaṃ ca etaccatuṣkaṃ śatāvarīrasopetaṃ śatamūlīdravabhāvitaṃ punarghṛtamadhulīḍhaṃ ghṛtamadhubhyāṃ līḍhaṃ āsvāditaṃ sat varṣādvarṣaparimāṇāt mṛtyuvyādhiṃ jarāṃ ca hanti nāśayatītyarthaḥ // 19.35:1 //
 
-START GRht 19.36
+### 19.36
 
 eṣāmekaṃ yogaṃ kṣetrīkaraṇārthamāditaḥ kṛtvā /  
-saṃvatsaramayanaṃ vā niḥśreyasasiddhaye yojyam // GRht_19.36 //
+saṃvatsaramayanaṃ vā niḥśreyasasiddhaye yojyam // 19.36 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-viśeṣamāha eṣāmityādi // GRhtCM_19.36:1 //
-eṣāṃ pūrvoktānāṃ yogānāṃ madhye ādita ārambhataḥ ekaṃ yogaṃ kṛtvā niḥśreyaso mokṣaḥ tatsiddhaye niṣpattaye saṃvatsaraṃ varṣaparimāṇaṃ ayanaṃ ṣaṇmāsaparyantaṃ yojyaṃ bhoktṛṣu iti śeṣaḥ // GRhtCM_19.36:2 //
-muktiḥ kaivalyanirvāṇaśreyoniḥśreyasāmṛtam ityamaraḥ // GRhtCM_19.36:3 //
+viśeṣamāha eṣāmityādi // 19.36:1 //
 
-START GRht 19.37-38
+eṣāṃ pūrvoktānāṃ yogānāṃ madhye ādita ārambhataḥ ekaṃ yogaṃ kṛtvā niḥśreyaso mokṣaḥ tatsiddhaye niṣpattaye saṃvatsaraṃ varṣaparimāṇaṃ ayanaṃ ṣaṇmāsaparyantaṃ yojyaṃ bhoktṛṣu iti śeṣaḥ // 19.36:2 //
+
+muktiḥ kaivalyanirvāṇaśreyoniḥśreyasāmṛtam ityamaraḥ // 19.36:3 //
+
+### 19.37-38
 
 abhrakasasyakamākṣikarasakadaradavimalavajragirijatubhiḥ /  
-vaikrāntakāntatīkṣṇair hāṭakatārāratāmraiśca // GRht_19.37 //
+vaikrāntakāntatīkṣṇair hāṭakatārāratāmraiśca // 19.37 //
 
 saṃyuktairvyastairvā dvitricaturbhir yathālābham /  
-jīrṇahato rasendro rasāyane śasyate sadbhiḥ // GRht_19.38 //
+jīrṇahato rasendro rasāyane śasyate sadbhiḥ // 19.38 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-bahūnnirdiśan viśeṣamāha abhraketyādi // GRhtCM_19.37-38:1 //
-abhrakaḥ prasiddhaḥ sasyakaś capalaḥ mākṣikaṃ tāpyaṃ rasakaṃ kharparaṃ daradaṃ hiṅgulaṃ vimalaṃ sitamākṣikaṃ vajrakaṃ hīrakaṃ girijatu śilājatu etaiḥ // GRhtCM_19.37-38:2 //
-punar vaikrāntetyādi vaikrāntaṃ vajrabhūmijaṃ rajaḥ kāntaṃ lohajāti tīkṣṇaṃ sāraḥ etaiśca // GRhtCM_19.37-38:3 //
-hāṭakatārāratāmraiś ca hāṭakaṃ hema tāraṃ rūpyaṃ āraṃ rājarītiḥ tāmraṃ śulbaṃ etaiśca etair uddiṣṭaiḥ abhrakāditāmrāntaiḥ samastair ekatrīkṛtair vyastairvā pṛthakkṛtairvā yathālābhaṃ lābhamanatikramya bhavatīti yathālābhaṃ dvitricaturbhirvā abhrādyairjīrṇahato rasendro jīrṇābhrādīnāṃ hatiryasmin sa tathoktaḥ rasāyane jarāvyādhivināśane rasaśāstramarmajñaiḥ śasyate abhrādayaḥ praśastā uktā ityarthaḥ // GRhtCM_19.37-38:4 //
-yugmam // GRhtCM_19.37-38:5 //
+bahūnnirdiśan viśeṣamāha abhraketyādi // 19.37-38:1 //
+
+abhrakaḥ prasiddhaḥ sasyakaś capalaḥ mākṣikaṃ tāpyaṃ rasakaṃ kharparaṃ daradaṃ hiṅgulaṃ vimalaṃ sitamākṣikaṃ vajrakaṃ hīrakaṃ girijatu śilājatu etaiḥ // 19.37-38:2 //
+
+punar vaikrāntetyādi vaikrāntaṃ vajrabhūmijaṃ rajaḥ kāntaṃ lohajāti tīkṣṇaṃ sāraḥ etaiśca // 19.37-38:3 //
+
+hāṭakatārāratāmraiś ca hāṭakaṃ hema tāraṃ rūpyaṃ āraṃ rājarītiḥ tāmraṃ śulbaṃ etaiśca etair uddiṣṭaiḥ abhrakāditāmrāntaiḥ samastair ekatrīkṛtair vyastairvā pṛthakkṛtairvā yathālābhaṃ lābhamanatikramya bhavatīti yathālābhaṃ dvitricaturbhirvā abhrādyairjīrṇahato rasendro jīrṇābhrādīnāṃ hatiryasmin sa tathoktaḥ rasāyane jarāvyādhivināśane rasaśāstramarmajñaiḥ śasyate abhrādayaḥ praśastā uktā ityarthaḥ // 19.37-38:4 //
+
+yugmam // 19.37-38:5 //
+
 vajrādibhirhataḥ sūto hatasūtasamo'paraḥ /  
 śṛṅkhalābaddhanāmā syāddehalohavidhāyakaḥ /  
 asya prabhāvādvegena vyāptirbhavati niścitam /  
-iti granthāntare // GRhtCM_19.37-38:6 //
+iti granthāntare // 19.37-38:6 //
 
-START GRht 19.39
+### 19.39
 
 viṣanāgavaṅgabaddho bhukto hi rasaḥ karoti kuṣṭhādīn /  
-uparasabaddhe tu rase sphuṭanti bhukte tathāṅgāni // GRht_19.39 //
+uparasabaddhe tu rase sphuṭanti bhukte tathāṅgāni // 19.39 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kutsitavidhānaṃ darśayannāha viṣetyādi // GRhtCM_19.39:1 //
-viṣanāgavaṅgabaddho rasaḥ viṣaṃ saktukādikaṃ nāgaḥ sīsakaḥ vaṅgaṃ trapu etairbaddho bandhanamāptaḥ sa bhuktaḥ san hi niścitaṃ kuṣṭhādīn kuṣṭhajvarakṣayādīn // GRhtCM_19.39:2 //
-uparasabaddhe rase uparasair gandhādibhiḥ aṣṭabhiḥ baddho bandhanam āpanno yo'sau rasaḥ tasmin bhukte sati bhokturaṅgāni hastapādādīni sphuṭanti // GRhtCM_19.39:3 //
+kutsitavidhānaṃ darśayannāha viṣetyādi // 19.39:1 //
 
-START GRht 19.40-41
+viṣanāgavaṅgabaddho rasaḥ viṣaṃ saktukādikaṃ nāgaḥ sīsakaḥ vaṅgaṃ trapu etairbaddho bandhanamāptaḥ sa bhuktaḥ san hi niścitaṃ kuṣṭhādīn kuṣṭhajvarakṣayādīn // 19.39:2 //
+
+uparasabaddhe rase uparasair gandhādibhiḥ aṣṭabhiḥ baddho bandhanam āpanno yo'sau rasaḥ tasmin bhukte sati bhokturaṅgāni hastapādādīni sphuṭanti // 19.39:3 //
+
+### 19.40-41
 
 ghanasattvakāntakāñcībhāskaratīkṣṇaiś ca cīrṇajīrṇasya /  
-sūtasya guñjāmātrā māṣakamekaṃ parā mātrā // GRht_19.40 //
+sūtasya guñjāmātrā māṣakamekaṃ parā mātrā // 19.40 //
 
 śatavedhino dviguñjā tathā sahasraikavedhino guñjā /  
-ardhā ca lakṣavedhinaḥ siddhārthaḥ koṭivedhinaḥ sūtāt // GRht_19.41 //
+ardhā ca lakṣavedhinaḥ siddhārthaḥ koṭivedhinaḥ sūtāt // 19.41 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-jīrṇarasasya mātrām āha ghanetyādi // GRhtCM_19.40-41:1 //
+jīrṇarasasya mātrām āha ghanetyādi // 19.40-41:1 //
+
 etaiścīrṇajīrṇaṃ pūrvaṃ cīrṇaṃ kavalitaṃ paścājjīrṇaṃ jāraṇam āpannaṃ tasya sūtasya guñjā mātrā bhakṣaṇāya guñjā yathā /  
 ṣaṭsarṣapair yavastveko guñjaikā tu yavaistribhiḥ /  
-iti // GRhtCM_19.40-41:2 //
+iti // 19.40-41:2 //
 
 parā anyā mātrā anyajīrṇasūtasya mātrā māṣamekaṃ māṣako yathā /  
 guñjābhirdaśabhiḥ prokto māṣako brahmaṇā purā /  
-iti // GRhtCM_19.40-41:3 //
+iti // 19.40-41:3 //
 
-etaiḥ kaiḥ ghanasattvakāntakāñcībhāskaratīkṣṇaiḥ abhrakasattvacumbakatāpyatāmrasārair iti // GRhtCM_19.40-41:4 //
-atha vedhaviśeṣeṇa parimāṇamāha śatetyādi // GRhtCM_19.40-41:5 //
-śatavedhinaḥ sūtasya guñjāpramāṇā mātrā jñeyā tathā tena prakāreṇa sahasraikavedhinaḥ sūtasyāpi guñjāmānameva lakṣavedhinaḥ sūtāt ardhā raktikā punaḥ koṭivedhinaḥ sūtāt siddhārthaḥ sarṣapamānā // GRhtCM_19.40-41:6 //
-śatāṃśena vedho vidyate yasmin sa śatavedhī tasya śatavedhinaḥ // GRhtCM_19.40-41:7 //
-evaṃ sarvatra jñeyam // GRhtCM_19.40-41:8 //
+etaiḥ kaiḥ ghanasattvakāntakāñcībhāskaratīkṣṇaiḥ abhrakasattvacumbakatāpyatāmrasārair iti // 19.40-41:4 //
 
-START GRht 19.42
+atha vedhaviśeṣeṇa parimāṇamāha śatetyādi // 19.40-41:5 //
+
+śatavedhinaḥ sūtasya guñjāpramāṇā mātrā jñeyā tathā tena prakāreṇa sahasraikavedhinaḥ sūtasyāpi guñjāmānameva lakṣavedhinaḥ sūtāt ardhā raktikā punaḥ koṭivedhinaḥ sūtāt siddhārthaḥ sarṣapamānā // 19.40-41:6 //
+
+śatāṃśena vedho vidyate yasmin sa śatavedhī tasya śatavedhinaḥ // 19.40-41:7 //
+
+evaṃ sarvatra jñeyam // 19.40-41:8 //
+
+### 19.42
 
 hemaniyojitasūtaṃ kāntamaṇiṃ vividhaguṭikāśca /  
-japahomadevatārcananirataḥ pumāniti dhārayet // GRht_19.42 //
+japahomadevatārcananirataḥ pumāniti dhārayet // 19.42 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-japaḥ aghorādijapaḥ homastaddaśāṃśena havanaṃ devatārcanaṃ devatānāṃ gaṇeśaviṣṇuraviśivacaṇḍīnāṃ arcanaṃ eteṣu nirataḥ saktaḥ evaṃvidhiḥ pumān // GRhtCM_19.42:1 //
-iti kiṃ hemaniyojitasūtaṃ dhārayet hemnā saha niyojito miśrito yaḥ sūtaḥ taṃ kāntamaṇiḥ kāntaścāsau maṇiśca vā kāntamaṇiḥ kāntasaṃjñako maṇiḥ ca punaḥ vividhaguṭikāḥ vividhāśca tā guṭikāśceti // GRhtCM_19.42:2 //
+japaḥ aghorādijapaḥ homastaddaśāṃśena havanaṃ devatārcanaṃ devatānāṃ gaṇeśaviṣṇuraviśivacaṇḍīnāṃ arcanaṃ eteṣu nirataḥ saktaḥ evaṃvidhiḥ pumān // 19.42:1 //
 
-START GRht 19.43-44
+iti kiṃ hemaniyojitasūtaṃ dhārayet hemnā saha niyojito miśrito yaḥ sūtaḥ taṃ kāntamaṇiḥ kāntaścāsau maṇiśca vā kāntamaṇiḥ kāntasaṃjñako maṇiḥ ca punaḥ vividhaguṭikāḥ vividhāśca tā guṭikāśceti // 19.42:2 //
+
+### 19.43-44
 
 śālestu piṣṭakodbhavabhojanam ājyaṃ ca mudgamāṃsarasaiḥ /  
-yavagodhūmānnāni ca gokṣīraṃ mastu ca viśeṣāt // GRht_19.43 //
+yavagodhūmānnāni ca gokṣīraṃ mastu ca viśeṣāt // 19.43 //
 
 pāne jalamakṣāraṃ madhurāṇi yāni kāni śastāni /  
-peyaṃ cāturjātakarpūrāmodamuditamukham // GRht_19.44 //
+peyaṃ cāturjātakarpūrāmodamuditamukham // 19.44 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha pathyānāha śālerityādi // GRhtCM_19.43-44:1 //
-śāleḥ ṣaṣṭikādeḥ piṣṭodbhavabhojanaṃ piṣṭakotpannaṃ ca tadbhojanaṃ ceti // GRhtCM_19.43-44:2 //
-ājyaṃ ghṛtam // GRhtCM_19.43-44:3 //
-kaiḥ saha mudgamāṃsarasaiḥ saha mudgāḥ pratītāḥ atra viśeṣāt māṃsāni bhojyāni gokṣīraṃ ca bhojyaṃ punarmastu gorasasaṃbhavaṃ viśeṣāt bhojyam // GRhtCM_19.43-44:4 //
-pāne akṣāraṃ jalaṃ miṣṭajalaṃ prayojyaṃ punaḥ yāni kāni miṣṭāni dravyāṇi atrānuktatamāni praśastāni śreṣṭhāni punaḥ caturjātakakarpūrāmodamuditamukhaṃ yathā syāt tathā dravyaṃ peyaṃ pātavyaṃ caturjātakaṃ tvakpatrailānāgakesaraṃ karpūraṃ ghanasāraṃ eṣām āmodena parimalena muditaṃ yanmukhaṃ vāsitamukham ityarthaḥ // GRhtCM_19.43-44:5 //
+atha pathyānāha śālerityādi // 19.43-44:1 //
+
+śāleḥ ṣaṣṭikādeḥ piṣṭodbhavabhojanaṃ piṣṭakotpannaṃ ca tadbhojanaṃ ceti // 19.43-44:2 //
+
+ājyaṃ ghṛtam // 19.43-44:3 //
+
+kaiḥ saha mudgamāṃsarasaiḥ saha mudgāḥ pratītāḥ atra viśeṣāt māṃsāni bhojyāni gokṣīraṃ ca bhojyaṃ punarmastu gorasasaṃbhavaṃ viśeṣāt bhojyam // 19.43-44:4 //
+
+pāne akṣāraṃ jalaṃ miṣṭajalaṃ prayojyaṃ punaḥ yāni kāni miṣṭāni dravyāṇi atrānuktatamāni praśastāni śreṣṭhāni punaḥ caturjātakakarpūrāmodamuditamukhaṃ yathā syāt tathā dravyaṃ peyaṃ pātavyaṃ caturjātakaṃ tvakpatrailānāgakesaraṃ karpūraṃ ghanasāraṃ eṣām āmodena parimalena muditaṃ yanmukhaṃ vāsitamukham ityarthaḥ // 19.43-44:5 //
+
 yuvatyā jalpanaṃ kāryaṃ yuvatyā cāṅgamardanam /  
 tasyāḥ sparśanamātreṇa dehe kramati sūtakaḥ /  
-iti viśeṣo granthāntarāt // GRhtCM_19.43-44:6 //
+iti viśeṣo granthāntarāt // 19.43-44:6 //
 
-START GRht 19.45
+### 19.45
 
 madyāranālapānaṃ tailaṃ dadhi vā rase neṣṭam /  
-kaṭutailenābhyaṅgaṃ vapuṣi na kuryādrasāyane matimān // GRht_19.45 //
+kaṭutailenābhyaṅgaṃ vapuṣi na kuryādrasāyane matimān // 19.45 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-apathyānyāha madyetyādi // GRhtCM_19.45:1 //
-madyāranāletyādi madyaṃ surā āranālaṃ kāñjikaṃ tayoḥ pānaṃ neṣṭaṃ na praśastaṃ vā tailaṃ dadhi na neṣṭaṃ tailaṃ tilodbhavaṃ dadhi dugdhavikāraḥ etayorapi pānaṃ na praśastaṃ kaṭutailena sarṣapatailena vapuṣi abhyaṅgaṃ mardanaṃ na kuryāt // GRhtCM_19.45:2 //
-matimān rasāyane adhikaraṇe ityarthaḥ // GRhtCM_19.45:3 //
+apathyānyāha madyetyādi // 19.45:1 //
 
-START GRht 19.46
+madyāranāletyādi madyaṃ surā āranālaṃ kāñjikaṃ tayoḥ pānaṃ neṣṭaṃ na praśastaṃ vā tailaṃ dadhi na neṣṭaṃ tailaṃ tilodbhavaṃ dadhi dugdhavikāraḥ etayorapi pānaṃ na praśastaṃ kaṭutailena sarṣapatailena vapuṣi abhyaṅgaṃ mardanaṃ na kuryāt // 19.45:2 //
+
+matimān rasāyane adhikaraṇe ityarthaḥ // 19.45:3 //
+
+### 19.46
 
 dagdham apakvam amadhuram uṣṇaṃ kṣīraṃ na naṣṭamāṃsaṃ tu /  
-paryuṣitaṃ phalamūlaṃ bhakṣyaṃ naivātra nirdiṣṭam // GRht_19.46 //
+paryuṣitaṃ phalamūlaṃ bhakṣyaṃ naivātra nirdiṣṭam // 19.46 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-dagdhaṃ dravyaṃ rasāyane neṣṭaṃ apakvaṃ ca neṣṭaṃ amadhuraṃ kaṭutiktakaṣāyāmlalavaṇaṃ ca neṣṭaṃ uṣṇaṃ vahnitaptamiti tu punaḥ naṣṭamāṃsaṃ ninditamāṃsaṃ neṣṭaṃ punaḥ paryuṣitaṃ saṃdhānīkṛtaṃ evaṃvidhaṃ phalamūlaṃ phalaṃ mūlaṃ ca atra rasāyane bhakṣyaṃ na nirdiṣṭaṃ kathitaṃ /  
+dagdhaṃ dravyaṃ rasāyane neṣṭaṃ apakvaṃ ca neṣṭaṃ amadhuraṃ kaṭutiktakaṣāyāmlalavaṇaṃ ca neṣṭaṃ uṣṇaṃ vahnitaptamiti tu punaḥ naṣṭamāṃsaṃ ninditamāṃsaṃ neṣṭaṃ punaḥ paryuṣitaṃ saṃdhānīkṛtaṃ evaṃvidhaṃ phalamūlaṃ phalaṃ mūlaṃ ca atra rasāyane bhakṣyaṃ na nirdiṣṭaṃ kathitaṃ /
+
 kūṣmāṇḍaṃ karkaṭī caiva kaliṅgaṃ kāravellakam /  
 kusumbhikā ca karkoṭī kadalī kākamācikā /  
 kakārāṣṭakametaddhi varjayedrasabhakṣakaḥ /  
-iti granthāntare // GRhtCM_19.46:1 //
+iti granthāntare // 19.46:1 //
 
-START GRht 19.47
+### 19.47
 
 atha laṅghanaṃ na kāryaṃ yāmādho bhojanaṃ naiva /  
-ityapanīya niṣiddhaṃ rasarāje dhīmatā kāryam // GRht_19.47 //
+ityapanīya niṣiddhaṃ rasarāje dhīmatā kāryam // 19.47 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-asmin rasāyane laṅghanaṃ na kāryaṃ punar yāmādhaḥ praharamadhye bhojanaṃ na kāryam ityarthaḥ // GRhtCM_19.47:1 //
+asmin rasāyane laṅghanaṃ na kāryaṃ punar yāmādhaḥ praharamadhye bhojanaṃ na kāryam ityarthaḥ // 19.47:1 //
 
-START GRht 19.48
+### 19.48
 
 varjitacintākopaḥ kuryācca sukhāmbunā snānam /  
-noccāṭayed grahajvararākṣasabhūtāni mātṛdevīṃśca // GRht_19.48 //
+noccāṭayed grahajvararākṣasabhūtāni mātṛdevīṃśca // 19.48 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha varjitetyādi // GRhtCM_19.48:1 //
-varjitacintākopa iti cintā ca kopaśceti cintākopau tau varjitau yena saḥ evaṃvidhaḥ san sukhāmbunā sukhoṣṇāmbunā snānaṃ kuryāt // GRhtCM_19.48:2 //
-graharākṣasabhūtāni noccāṭayet grahaṇādgrahāḥ piśācādayaḥ jvaro rogarājaḥ rākṣasāḥ kravyādāḥ bhūtāni devayonayaḥ etāni noccāṭayet svasthānānna cālayet // GRhtCM_19.48:3 //
-punarmātṛdevīṃśca mātaraḥ saptamātaraḥ devyo dakṣiṇyādayaḥ tā api noccāṭayet // GRhtCM_19.48:4 //
+taccāha varjitetyādi // 19.48:1 //
 
-START GRht 19.49
+varjitacintākopa iti cintā ca kopaśceti cintākopau tau varjitau yena saḥ evaṃvidhaḥ san sukhāmbunā sukhoṣṇāmbunā snānaṃ kuryāt // 19.48:2 //
+
+graharākṣasabhūtāni noccāṭayet grahaṇādgrahāḥ piśācādayaḥ jvaro rogarājaḥ rākṣasāḥ kravyādāḥ bhūtāni devayonayaḥ etāni noccāṭayet svasthānānna cālayet // 19.48:3 //
+
+punarmātṛdevīṃśca mātaraḥ saptamātaraḥ devyo dakṣiṇyādayaḥ tā api noccāṭayet // 19.48:4 //
+
+### 19.49
 
 parame brahmaṇi līnaḥ praśāntacittaḥ samatvamāpannaḥ /  
-āśvāsayan trivargaṃ vijitya rasānandaparitṛptaḥ // GRht_19.49 //
+āśvāsayan trivargaṃ vijitya rasānandaparitṛptaḥ // 19.49 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-cintākopanirodhe hetum āha parame ityādi // GRhtCM_19.49:1 //
-rasāyanakartā parame brahmaṇi citsvarūpe līnaḥ tanmayatāṃ prāpto bhavet praśāntacittaśca viṣayebhyo nivṛttamanā bhavet samatvamāpannaḥ svasute śatrau ca nirvairo yathā syāt tathā trivargaṃ dharmārthakāmarūpaṃ vijitya rasānandaparitṛpto bhavet harṣaparipūrita ityarthaḥ // GRhtCM_19.49:2 //
+cintākopanirodhe hetum āha parame ityādi // 19.49:1 //
 
-START GRht 19.50
+rasāyanakartā parame brahmaṇi citsvarūpe līnaḥ tanmayatāṃ prāpto bhavet praśāntacittaśca viṣayebhyo nivṛttamanā bhavet samatvamāpannaḥ svasute śatrau ca nirvairo yathā syāt tathā trivargaṃ dharmārthakāmarūpaṃ vijitya rasānandaparitṛpto bhavet harṣaparipūrita ityarthaḥ // 19.49:2 //
+
+### 19.50
 
 yastyaktvā śāstravidhiṃ pravartate svecchayā rase mūḍhaḥ /  
-tasya viruddhācārād ajīrṇamutpadyate nitarām // GRht_19.50 //
+tasya viruddhācārād ajīrṇamutpadyate nitarām // 19.50 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vidherniyatatvaṃ darśayannāha ya ityādi // GRhtCM_19.50:1 //
-yaḥ pumān śāstravidhiṃ tyaktvā svecchayā ucchṛṅkhalamanasā rase sūte pravartate sa mūḍhaḥ jñānaśūnyaḥ tasya puṃsaḥ viruddhācārāt nitarāmatiśayena ajīrṇam utpadyate tadrasājīrṇamiti // GRhtCM_19.50:2 //
+vidherniyatatvaṃ darśayannāha ya ityādi // 19.50:1 //
 
-START GRht 19.51
+yaḥ pumān śāstravidhiṃ tyaktvā svecchayā ucchṛṅkhalamanasā rase sūte pravartate sa mūḍhaḥ jñānaśūnyaḥ tasya puṃsaḥ viruddhācārāt nitarāmatiśayena ajīrṇam utpadyate tadrasājīrṇamiti // 19.50:2 //
+
+### 19.51
 
 sambhavatīhājīrṇe nidrālasyaṃ jvarastamo dāhaḥ /  
-nābhitalaśūlamalpaṃ jaḍatāruciraṅgabhaṅgaśca // GRht_19.51 //
+nābhitalaśūlamalpaṃ jaḍatāruciraṅgabhaṅgaśca // 19.51 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasājīrṇalakṣaṇamāha sambhavatītyādi // GRhtCM_19.51:1 //
-iha rasāyane ajīrṇaṃ yadā sambhavati utpadyate tadā etāni lakṣaṇāni syuḥ // GRhtCM_19.51:2 //
-nidrā atiśayena nidrā ālasyaṃ aṅgāṅgaśaithilyaṃ jvaraḥ prasiddhaḥ tamo mūrchā dāha ūṣmā punarnābhitale bastau alpamalpaṃ śūlaṃ jaḍatāsyasya aruciḥ nirabhilāpitā bhaṅgo'ṅgasya aṅgamardanaṃ bhokturetāni lakṣaṇāni rasājīrṇe syur ityarthaḥ // GRhtCM_19.51:3 //
+rasājīrṇalakṣaṇamāha sambhavatītyādi // 19.51:1 //
 
-START GRht 19.52
+iha rasāyane ajīrṇaṃ yadā sambhavati utpadyate tadā etāni lakṣaṇāni syuḥ // 19.51:2 //
+
+nidrā atiśayena nidrā ālasyaṃ aṅgāṅgaśaithilyaṃ jvaraḥ prasiddhaḥ tamo mūrchā dāha ūṣmā punarnābhitale bastau alpamalpaṃ śūlaṃ jaḍatāsyasya aruciḥ nirabhilāpitā bhaṅgo'ṅgasya aṅgamardanaṃ bhokturetāni lakṣaṇāni rasājīrṇe syur ityarthaḥ // 19.51:3 //
+
+### 19.52
 
 jñātvetyevam ajīrṇam asya pracchādanāya yogo'yam /  
-kāryo divasatritayaṃ saṃtyajya rasāyanaṃ sudhiyā // GRht_19.52 //
+kāryo divasatritayaṃ saṃtyajya rasāyanaṃ sudhiyā // 19.52 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-ajīrṇe'pyupāyamāha jñātvetyādi // GRhtCM_19.52:1 //
-ityevam uktaprakāreṇa nidrādilakṣaṇenājīrṇaṃ jñātvā dhīmatā puṃsā asyājīrṇasya pracchādanāya vināśāya rasāyanaṃ saṃtyajya divasatritayaṃ yogaḥ kāryaḥ // GRhtCM_19.52:2 //
+ajīrṇe'pyupāyamāha jñātvetyādi // 19.52:1 //
 
-START GRht 19.53
+ityevam uktaprakāreṇa nidrādilakṣaṇenājīrṇaṃ jñātvā dhīmatā puṃsā asyājīrṇasya pracchādanāya vināśāya rasāyanaṃ saṃtyajya divasatritayaṃ yogaḥ kāryaḥ // 19.52:2 //
+
+### 19.53
 
 karkoṭīmūlarasaṃ kaṣāyam atha sindhunā pibettridinam /  
-sauvarcalasahitaṃ vā gojalasahitaṃ rasājīrṇe // GRht_19.53 //
+sauvarcalasahitaṃ vā gojalasahitaṃ rasājīrṇe // 19.53 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha karkoṭītyādi // GRhtCM_19.53:1 //
-karkoṭīmūlarasaṃ karkoṭī yā vallī tasyāḥ mūlarasaṃ tridinaṃ pibet vātha kaṣāyaṃ kathaṃ sindhunā saindhavena sahitaṃ pibet vā tatkvāthaṃ gojalasahitaṃ gomūtramilitaṃ rasājīrṇe pibet sauvarcalasahitamiti sauvarcalasya prativāpaṃ karkoṭīrase nikṣipya pibet tridinaṃ sarvatretyarthaḥ // GRhtCM_19.53:2 //
+taccāha karkoṭītyādi // 19.53:1 //
 
-START GRht 19.54
+karkoṭīmūlarasaṃ karkoṭī yā vallī tasyāḥ mūlarasaṃ tridinaṃ pibet vātha kaṣāyaṃ kathaṃ sindhunā saindhavena sahitaṃ pibet vā tatkvāthaṃ gojalasahitaṃ gomūtramilitaṃ rasājīrṇe pibet sauvarcalasahitamiti sauvarcalasya prativāpaṃ karkoṭīrase nikṣipya pibet tridinaṃ sarvatretyarthaḥ // 19.53:2 //
+
+### 19.54
 
 piṣṭvātha mātuluṅgīṃ pibati rasaṃ śuṇṭhisaindhavaṃ prātaḥ /  
-kvathitaṃ gosalilena tu rakṣati samyak rasājīrṇam // GRht_19.54 //
+kvathitaṃ gosalilena tu rakṣati samyak rasājīrṇam // 19.54 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-anyaccāha piṣṭvetyādi // GRhtCM_19.54:1 //
-mātuluṅgasyeyaṃ jaṭā mātuluṅgī tāṃ piṣṭvā tasyā rasaṃ śuṇṭhī saindhavaṃ ca yaḥ pumān prātaḥ pibati tu punaḥ kvathitaṃ tasyāḥ kaṣāyaṃ gosalilena yaḥ pibati rasājīrṇe taṃ puruṣaṃ rakṣati na vināśayatītyarthaḥ // GRhtCM_19.54:2 //
+anyaccāha piṣṭvetyādi // 19.54:1 //
 
-START GRht 19.55
+mātuluṅgasyeyaṃ jaṭā mātuluṅgī tāṃ piṣṭvā tasyā rasaṃ śuṇṭhī saindhavaṃ ca yaḥ pumān prātaḥ pibati tu punaḥ kvathitaṃ tasyāḥ kaṣāyaṃ gosalilena yaḥ pibati rasājīrṇe taṃ puruṣaṃ rakṣati na vināśayatītyarthaḥ // 19.54:2 //
+
+### 19.55
 
 kathamapi yaccājñānāt nāgādikalaṅkito raso bhuktaḥ /  
-tannodanāya ca pibet gojalakaṭukāravalliśiphāḥ // GRht_19.55 //
+tannodanāya ca pibet gojalakaṭukāravalliśiphāḥ // 19.55 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-nāgādiyuktarasabhuktopāyam āha katham apītyādi // GRhtCM_19.55:1 //
-ca punaḥ yat yasmāt nāgādikalaṅkito rasaḥ nāgavaṅgasahito raso'jñānātkathamapi bhuktaḥ tannodanāya tasya nāgavaṅgāṅkitarasasya nodanāya gojalakaṭukāravalliśiphāḥ gojalaṃ gomūtraṃ kaṭutiktā kāravallīśiphā kāravallīlatāyāḥ śiphā jaṭā etadauṣadhaṃ pibet tena nāgavaṅgādidoṣo vinaśyati // GRhtCM_19.55:2 //
+nāgādiyuktarasabhuktopāyam āha katham apītyādi // 19.55:1 //
 
-START GRht 19.56
+ca punaḥ yat yasmāt nāgādikalaṅkito rasaḥ nāgavaṅgasahito raso'jñānātkathamapi bhuktaḥ tannodanāya tasya nāgavaṅgāṅkitarasasya nodanāya gojalakaṭukāravalliśiphāḥ gojalaṃ gomūtraṃ kaṭutiktā kāravallīśiphā kāravallīlatāyāḥ śiphā jaṭā etadauṣadhaṃ pibet tena nāgavaṅgādidoṣo vinaśyati // 19.55:2 //
+
+### 19.56
 
 śarapuṃkhāsuradālīpaṭolabimbīśca kākamācī ca /  
-ekatamā ceduditā śṛtāmajīrṇe hi seveta // GRht_19.56 //
+ekatamā ceduditā śṛtāmajīrṇe hi seveta // 19.56 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha śarapuṅkhetyādi // GRhtCM_19.56:1 //
-āsāṃ auṣadhīnāṃ madhye ekatamā yā uditā kathitā śṛtā kvathitā tāṃ hi niścitaṃ ajīrṇe seveta tena ajīrṇaṃ naśyatīti bhāvaḥ // GRhtCM_19.56:2 //
-tāḥ kā auṣadhyaḥ śarapuṅkhā prasiddhā suradālī devadālī paṭolaṃ pratītaṃ nāma bimbī golā kākamācī prasiddhā etā ityarthaḥ // GRhtCM_19.56:3 //
+taccāha śarapuṅkhetyādi // 19.56:1 //
 
-START GRht 19.57
+āsāṃ auṣadhīnāṃ madhye ekatamā yā uditā kathitā śṛtā kvathitā tāṃ hi niścitaṃ ajīrṇe seveta tena ajīrṇaṃ naśyatīti bhāvaḥ // 19.56:2 //
+
+tāḥ kā auṣadhyaḥ śarapuṅkhā prasiddhā suradālī devadālī paṭolaṃ pratītaṃ nāma bimbī golā kākamācī prasiddhā etā ityarthaḥ // 19.56:3 //
+
+### 19.57
 
 atyamlalavaṇakaṭukai rasasaṃsrāvo jaro bhavati /  
-atimadhuraiśca vinaśyati jaṭharavahniḥ satatabhuktaiśca // GRht_19.57 //
+atimadhuraiśca vinaśyati jaṭharavahniḥ satatabhuktaiśca // 19.57 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-taccāha atyamletyādi // GRhtCM_19.57:1 //
-atyamlaṃ cukrādi atilavaṇaṃ kṣārādi atikaṭukaṃ nimbakaṭukītyādi etai rasasaṃsrāvo jaro jāraṇakaro bhavati jaratīti jaraḥ // GRhtCM_19.57:2 //
-punarapi madhuraiḥ ikṣurasādibhiḥ satatabhuktaiḥ jaṭharavahniḥ koṣṭhāgniḥ vinaśyati abhyāśrayo vinaśyatītyabhiprāyaḥ // GRhtCM_19.57:3 //
+taccāha atyamletyādi // 19.57:1 //
 
-START GRht 19.58
+atyamlaṃ cukrādi atilavaṇaṃ kṣārādi atikaṭukaṃ nimbakaṭukītyādi etai rasasaṃsrāvo jaro jāraṇakaro bhavati jaratīti jaraḥ // 19.57:2 //
+
+punarapi madhuraiḥ ikṣurasādibhiḥ satatabhuktaiḥ jaṭharavahniḥ koṣṭhāgniḥ vinaśyati abhyāśrayo vinaśyatītyabhiprāyaḥ // 19.57:3 //
+
+### 19.58
 
 yaḥ punarevaṃ satataṃ karoti mūḍhaḥ samāhāram /  
-tasya vinaśyatyagnirna khalu krāmati raso bhaved vyādhiḥ // GRht_19.58 //
+tasya vinaśyatyagnirna khalu krāmati raso bhaved vyādhiḥ // 19.58 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-tadviśeṣamāha ya ityādi // GRhtCM_19.58:1 //
-yaḥ punar mūḍho mūrkho 'jīrṇānantaraṃ atyamlalavaṇakaṭukāhāraṃ satataṃ nirantaraṃ karoti tasyāgniḥ koṣṭhāgnir vinaśyati rasaśca na krāmati svaguṇānna prakāśayati // GRhtCM_19.58:2 //
-tarhi kiṃ bhavedityāha vyādhirbhaved ityarthaḥ // GRhtCM_19.58:3 //
+tadviśeṣamāha ya ityādi // 19.58:1 //
 
-START GRht 19.59
+yaḥ punar mūḍho mūrkho 'jīrṇānantaraṃ atyamlalavaṇakaṭukāhāraṃ satataṃ nirantaraṃ karoti tasyāgniḥ koṣṭhāgnir vinaśyati rasaśca na krāmati svaguṇānna prakāśayati // 19.58:2 //
+
+tarhi kiṃ bhavedityāha vyādhirbhaved ityarthaḥ // 19.58:3 //
+
+### 19.59
 
 yastu mahāgnisahatvād rasācchatasahasralakṣavedhīśaḥ /  
-anayā kriyayā sidhyati sa yatnādrasakriyāyogāt // GRht_19.59 //
+anayā kriyayā sidhyati sa yatnādrasakriyāyogāt // 19.59 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasācchatasahasralakṣavedhī bhavet sa yatnāt anayā pūrvoktakriyayā sidhyati // GRhtCM_19.59:1 //
+rasācchatasahasralakṣavedhī bhavet sa yatnāt anayā pūrvoktakriyayā sidhyati // 19.59:1 //
 
-START GRht 19.60
+### 19.60
 
 śatasahasralakṣavedhī koṭir athārbudanirbudaṃ vāpi /  
-piṣṭaṃ bhuñjīta rasaṃ balisahitaṃ siddhido bhavati // GRht_19.60 //
+piṣṭaṃ bhuñjīta rasaṃ balisahitaṃ siddhido bhavati // 19.60 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-athottaravidhānena lakṣaṇamāha śatetyādi // GRhtCM_19.60:1 //
-śatasahasralakṣavedhī rasaḥ // GRhtCM_19.60:2 //
-balisahitaṃ piṣṭaṃ rasaṃ bhuñjīta balinā gandhakena sahitam śatādārabhya sahasralakṣakoṭyarbudānāṃ krameṇa daśaguṇottaraṃ saṃkhyā jñātavyā // GRhtCM_19.60:3 //
-evaṃ kṛtaḥ san rasaḥ siddhido yathoktaguṇakṛdbhavatītyarthaḥ // GRhtCM_19.60:4 //
+athottaravidhānena lakṣaṇamāha śatetyādi // 19.60:1 //
 
-START GRht 19.61-64
+śatasahasralakṣavedhī rasaḥ // 19.60:2 //
+
+balisahitaṃ piṣṭaṃ rasaṃ bhuñjīta balinā gandhakena sahitam śatādārabhya sahasralakṣakoṭyarbudānāṃ krameṇa daśaguṇottaraṃ saṃkhyā jñātavyā // 19.60:3 //
+
+evaṃ kṛtaḥ san rasaḥ siddhido yathoktaguṇakṛdbhavatītyarthaḥ // 19.60:4 //
+
+### 19.61-64
 
 krāmati tato hi sūto janayati putrāṃśca devagarbhābhān /  
-strīṣu ca niścalakāmo bhavati valīpalitanirmuktaḥ // GRht_19.61 //
+strīṣu ca niścalakāmo bhavati valīpalitanirmuktaḥ // 19.61 //
 
 buddhirbalaṃ prabhāvaḥ saha cāyuṣā vardhate rasāyaninaḥ /  
-prāptasya divyabuddhiṃ divyāśca guṇāḥ pravardhante // GRht_19.62 //
+prāptasya divyabuddhiṃ divyāśca guṇāḥ pravardhante // 19.62 //
 
 evaṃ rasasaṃsiddho duḥkhajarāmaraṇavarjito guṇavān /  
-khegamanena ca nityaṃ saṃcarate sakalabhuvaneṣu // GRht_19.63 //
+khegamanena ca nityaṃ saṃcarate sakalabhuvaneṣu // 19.63 //
 
 dātā bhuvanatritaye sraṣṭā so'pīha padmayoniriva /  
-bhartā viṣṇuriva syātsaṃhartā rudravadbhavati // GRht_19.64 //
+bhartā viṣṇuriva syātsaṃhartā rudravadbhavati // 19.64 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-pūrvavidhānaṃ praśaṃsayann āha krāmatītyādi // GRhtCM_19.61-64:1 //
-tataḥ pūrvavidhānataḥ sūtaḥ krāmati svaguṇān prakāśayati sūte krāmati sati devagarbhābhān putrān janayati devagarbhavat ābhā kāntir yeṣāṃ te tān punaḥ strīṣu niścalaḥ sadāsthāyī kāmo ratyabhilāṣo vā madano yasya sa tathoktaḥ punar valīpalitanirmuktaḥ valyaśca palitāni ca tair nirmukto vivarjitaḥ valiścarma jarākṛtaṃ ityamaraḥ palitaṃ keśaśvetatvaṃ evaṃvidho bhavati pumān iti śeṣaḥ // GRhtCM_19.61-64:2 //
-punaḥ kiṃ syādityāha buddhirityādi // GRhtCM_19.61-64:3 //
-rasāyaninaḥ rasāyanaṃ prāptasya hi puṃsaḥ buddhirvardhate balaṃ ca vardhate kena saha āyuṣā jīvitakālena saha punar divyabuddhiṃ prāptasya rasāyaninaḥ divyāḥ prakaraṇādguṇā medhādayaḥ pravardhante prakāśanta ityarthaḥ // GRhtCM_19.61-64:4 //
-taccāha evamityādi // GRhtCM_19.61-64:5 //
-evamamunā prakāreṇa rasasaṃsiddhaḥ puruṣaḥ rasaḥ pāradaḥ saṃsiddhaḥ samyak siddho yasya vā rasena saṃsiddhaḥ jarāmaraṇavarjito bhavati vṛddhatvavyādhirahita ityarthaḥ guṇavāṃśca bhavati guṇā medhādayaḥ // GRhtCM_19.61-64:6 //
-punaḥ khegamanena ākāśagamanena nityaṃ sakalabhuvaneṣu samastalokeṣu saṃcarate ityarthaḥ // GRhtCM_19.61-64:7 //
-dātā bhuvanatritaye svargamṛtyupātāle bhavati sarvādhika ityabhiprāyaḥ // GRhtCM_19.61-64:8 //
-so'pi pumān iha bhuvanatritaye svargamṛtyupātāle sraṣṭā sarjako bhavati // GRhtCM_19.61-64:9 //
-ka iva padmayoniriva brahmeva // GRhtCM_19.61-64:10 //
-punaḥ bhartā pālanārthaṃ trikasya viṣṇuriva ca bhavati // GRhtCM_19.61-64:11 //
-punaḥ saṃhartā rudravat bhavati sṛṣṭisthitivināśeṣu brahmādīnāṃ trayīva syādityarthaḥ // GRhtCM_19.61-64:12 //
+pūrvavidhānaṃ praśaṃsayann āha krāmatītyādi // 19.61-64:1 //
 
-START GRht 19.65-66
+tataḥ pūrvavidhānataḥ sūtaḥ krāmati svaguṇān prakāśayati sūte krāmati sati devagarbhābhān putrān janayati devagarbhavat ābhā kāntir yeṣāṃ te tān punaḥ strīṣu niścalaḥ sadāsthāyī kāmo ratyabhilāṣo vā madano yasya sa tathoktaḥ punar valīpalitanirmuktaḥ valyaśca palitāni ca tair nirmukto vivarjitaḥ valiścarma jarākṛtaṃ ityamaraḥ palitaṃ keśaśvetatvaṃ evaṃvidho bhavati pumān iti śeṣaḥ // 19.61-64:2 //
 
-<amarasundarīguṭikā>  
+punaḥ kiṃ syādityāha buddhirityādi // 19.61-64:3 //
+
+rasāyaninaḥ rasāyanaṃ prāptasya hi puṃsaḥ buddhirvardhate balaṃ ca vardhate kena saha āyuṣā jīvitakālena saha punar divyabuddhiṃ prāptasya rasāyaninaḥ divyāḥ prakaraṇādguṇā medhādayaḥ pravardhante prakāśanta ityarthaḥ // 19.61-64:4 //
+
+taccāha evamityādi // 19.61-64:5 //
+
+evamamunā prakāreṇa rasasaṃsiddhaḥ puruṣaḥ rasaḥ pāradaḥ saṃsiddhaḥ samyak siddho yasya vā rasena saṃsiddhaḥ jarāmaraṇavarjito bhavati vṛddhatvavyādhirahita ityarthaḥ guṇavāṃśca bhavati guṇā medhādayaḥ // 19.61-64:6 //
+
+punaḥ khegamanena ākāśagamanena nityaṃ sakalabhuvaneṣu samastalokeṣu saṃcarate ityarthaḥ // 19.61-64:7 //
+
+dātā bhuvanatritaye svargamṛtyupātāle bhavati sarvādhika ityabhiprāyaḥ // 19.61-64:8 //
+
+so'pi pumān iha bhuvanatritaye svargamṛtyupātāle sraṣṭā sarjako bhavati // 19.61-64:9 //
+
+ka iva padmayoniriva brahmeva // 19.61-64:10 //
+
+punaḥ bhartā pālanārthaṃ trikasya viṣṇuriva ca bhavati // 19.61-64:11 //
+
+punaḥ saṃhartā rudravat bhavati sṛṣṭisthitivināśeṣu brahmādīnāṃ trayīva syādityarthaḥ // 19.61-64:12 //
+
+### 19.65-66
+
+\<amarasundarīguṭikā>  
 kāntābhrasattvahematāraṃ cārkaḥ samāṃśataḥ saṃkhyā /  
-baddhaṃ sūtasamāṃśaṃ dhmātaṃ golaṃ kṛtaṃ khoṭam // GRht_19.65 //
+baddhaṃ sūtasamāṃśaṃ dhmātaṃ golaṃ kṛtaṃ khoṭam // 19.65 //
 
 bāhye rasena liptaṃ vadanagataṃ śastravārakaṃ rogān /  
-hanti hi śarīrasaṃsthān nāmnāmarasundarī guṭikā // GRht_19.66 //
+hanti hi śarīrasaṃsthān nāmnāmarasundarī guṭikā // 19.66 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-amarasundarīguṭikāvidhānaṃ guṇāṃścāha kāntetyādi // GRhtCM_19.65-66:1 //
-kāntaṃ cumbakaṃ abhraṃ yugmam // GRhtCM_19.65-66:2 //
-abhrakasattvaṃ pratītaṃ hema kanakaṃ tāraṃ ca tat ekavadbhāvo dvandvatvāt punararkaḥ tāmram eṣāṃ kāntādīnāṃ saṃkhyā gaṇanā samāṃśataḥ samabhāgato jñeyā // GRhtCM_19.65-66:3 //
-punaḥ sūtasamāṃśaṃ pāradena tulyabhāgaṃ dhmātaṃ kuryāt andhamūṣāyāṃ iti śeṣaḥ // GRhtCM_19.65-66:4 //
-kiṃkṛtaṃ sat bāhye baddhagolopari rasena māraṇāyām uktadraveṇa liptaṃ sat dhmātaṃ kuryāt // GRhtCM_19.65-66:5 //
-itthaṃ kṛtaṃ khoṭaṃ piṣṭistambhaḥ golākāraṃ bhavati // GRhtCM_19.65-66:6 //
-tat vadanagataṃ mukhāntaḥsthitaṃ śastravārakaṃ syāt asmiṃśca vadanaṃ gate sati śarīre khaḍgādīnāṃ prahāro na lagati // GRhtCM_19.65-66:7 //
-guṭir iyaṃ nāmnā abhidhānena amarasundarīguṭikā jñeyā // GRhtCM_19.65-66:8 //
-iyaṃ śarīrasthā mukhe anyasthale vā sthitā satī śarīrasthān rogān hanti vināśayati // GRhtCM_19.65-66:9 //
-anuktamapi mānaṃ pañcaniṣkapramāṇaṃ jñeyamityarthaḥ // GRhtCM_19.65-66:10 //
-ityamarasundarī guṭikā // GRhtCM_19.65-66:11 //
-hemnā vā rajatena vāpi sahito dhmāto vrajatyekatāmakṣīṇo niviḍo guḍaśca guṭikāḥ karoti dīrghojjvalāḥ // GRhtCM_19.65-66:12 //
+amarasundarīguṭikāvidhānaṃ guṇāṃścāha kāntetyādi // 19.65-66:1 //
+
+kāntaṃ cumbakaṃ abhraṃ yugmam // 19.65-66:2 //
+
+abhrakasattvaṃ pratītaṃ hema kanakaṃ tāraṃ ca tat ekavadbhāvo dvandvatvāt punararkaḥ tāmram eṣāṃ kāntādīnāṃ saṃkhyā gaṇanā samāṃśataḥ samabhāgato jñeyā // 19.65-66:3 //
+
+punaḥ sūtasamāṃśaṃ pāradena tulyabhāgaṃ dhmātaṃ kuryāt andhamūṣāyāṃ iti śeṣaḥ // 19.65-66:4 //
+
+kiṃkṛtaṃ sat bāhye baddhagolopari rasena māraṇāyām uktadraveṇa liptaṃ sat dhmātaṃ kuryāt // 19.65-66:5 //
+
+itthaṃ kṛtaṃ khoṭaṃ piṣṭistambhaḥ golākāraṃ bhavati // 19.65-66:6 //
+
+tat vadanagataṃ mukhāntaḥsthitaṃ śastravārakaṃ syāt asmiṃśca vadanaṃ gate sati śarīre khaḍgādīnāṃ prahāro na lagati // 19.65-66:7 //
+
+guṭir iyaṃ nāmnā abhidhānena amarasundarīguṭikā jñeyā // 19.65-66:8 //
+
+iyaṃ śarīrasthā mukhe anyasthale vā sthitā satī śarīrasthān rogān hanti vināśayati // 19.65-66:9 //
+
+anuktamapi mānaṃ pañcaniṣkapramāṇaṃ jñeyamityarthaḥ // 19.65-66:10 //
+
+ityamarasundarī guṭikā // 19.65-66:11 //
+
+hemnā vā rajatena vāpi sahito dhmāto vrajatyekatāmakṣīṇo niviḍo guḍaśca guṭikāḥ karoti dīrghojjvalāḥ // 19.65-66:12 //
+
 cūrṇaṃ tatpaṭuvatprayāti vihitaghṛṣṭo na muñcenmalaṃ nirgandho dravati kṣaṇātsa hi mato baddhābhidhāno rasaḥ /  
-iti granthāntare // GRhtCM_19.65-66:13 //
+iti granthāntare // 19.65-66:13 //
 
-START GRht 19.67-72
+### 19.67-72
 
-<mṛtasaṃjīvanīguṭikā>  
+\<mṛtasaṃjīvanīguṭikā>  
 yaḥ pūrvoktaḥ sūto lakṣādūrdhvaṃ ca vedhate lohān /  
-baddhe sāraṇayogair mukhāsthe ca jārayedratnam // GRht_19.67 //
+baddhe sāraṇayogair mukhāsthe ca jārayedratnam // 19.67 //
 
 yuktaḥ samāṃśanāgaiḥ suralohāyaskāntatāpyasattvaiśca /  
-abhrakasattvasametā guṭikā mṛtasaṃjīvanī nāma // GRht_19.68 //
+abhrakasattvasametā guṭikā mṛtasaṃjīvanī nāma // 19.68 //
 
 hemayutā gulucchake mukuṭe vā kaṇṭhasūtrakarṇe vā /  
-mṛtyubhayaśokarogaviṣaśastrajarāsatataduḥkhasaṅghātam // GRht_19.69 //
+mṛtyubhayaśokarogaviṣaśastrajarāsatataduḥkhasaṅghātam // 19.69 //
 
 yasyāṅge nihiteyaṃ guṭikā mṛtasaṃjīvanī nāma /  
-so'surayakṣakinnarapūjyatamaḥ siddhayogīndraiḥ // GRht_19.70 //
+so'surayakṣakinnarapūjyatamaḥ siddhayogīndraiḥ // 19.70 //
 
 prakṣālya toyamadhye guṭikā ghaṭikādvayaṃ tataḥ kṣiptvā /  
-tacceyaṃ vadanagatā mṛtakasyotthāpanaṃ kurute // GRht_19.71 //
+tacceyaṃ vadanagatā mṛtakasyotthāpanaṃ kurute // 19.71 //
 
 toyaṃ tadeva pibati svasthaṃ pathyānvitastataḥ puruṣaḥ /  
-labhate divyaṃ sa vapurmṛtyujarāvarjitaḥ sudṛḍham // GRht_19.72 //
+labhate divyaṃ sa vapurmṛtyujarāvarjitaḥ sudṛḍham // 19.72 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-mṛtasaṃjīvanīguṭikāvidhānaṃ guṇāṃścāha ya ityādi // GRhtCM_19.67-72:1 //
-yaḥ pūrvoktaḥ sūto lakṣādūrdhvaṃ koṭyarbudādi lohān rūpyādīn vedhate tasminbaddhe sūte mukhasthe prakāśamukhayantre sthāpite sāraṇayogaiḥ sāraṇatailādibhiḥ ratnaṃ vajrādikaṃ jārayet // GRhtCM_19.67-72:2 //
-punaḥ samāṃśanāgais tulyāṃśasīsakaiḥ sūto yuktaḥ kāryaḥ suralohāyaskāntatāpyasattvaiśca yuktaḥ kāryaḥ suralohaṃ kanakaṃ ayaskāntaḥ kāntalohaṃ tāpyasattvaṃ mākṣikasāraṃ etaiḥ abhrakasattvasametā satī mṛtasaṃjīvanī nāma guṭikā bhavati punastatra mūṣāyāmiyaṃ hemayutā kāryā // GRhtCM_19.67-72:3 //
-punar iyaṃ guṭikā nityaṃ yasya gulucchake nihitā bhavati vā mukuṭe kirīṭe vā kaṇṭhasūtrakarṇe kaṇṭhasūtraṃ ca karṇaśca kaṇṭhasūtrakarṇaṃ tasmin vā aṅge hastapādādau tasya mṛtyubhayaśokarogaśastrajarāsatataduḥkhasaṃghātaṃ naśyati ityadhyāhāraḥ // GRhtCM_19.67-72:4 //
-eteṣu sthāneṣu yasyeyaṃ nihitā sthāpitā bhavati sa asurayakṣakinnarapūjyatamaḥ asurā daityāḥ yakṣā devayonayaḥ kinnarāḥ turaṅgavaktrāḥ teṣāṃ pūjyatamo bhavati atiśayena pūjyaḥ pūjyatamaḥ // GRhtCM_19.67-72:5 //
-siddhayogīndraiḥ pūjyatamaḥ siddhā devaviśeṣāḥ yogīndrā nāgārjunādayaḥ tato'nantaraṃ mṛtajīvanī jalamadhye kṣiptvā prakṣālya ghaṭikādvayaṃ vadanagatā satī mṛtakasya puruṣasyotthāpanaṃ prabodhanaṃ kurute yaḥ pumān puruṣaḥ tadeva toyaṃ guṭikākṣālanaṃ svacchaṃ nirmalaṃ pibati kiṃviśiṣṭaḥ pathyānvito hitāvahadravyabhakṣaṇayuktaḥ sa puruṣo divyaṃ vapuḥ devaśarīraṃ labhate kiṃviśiṣṭaṃ divyaṃ punaḥ mṛtyujarāvarjitaṃ vyādhipālityarahitaṃ punaḥ sudṛḍhaṃ vajravad guṭikāparimāṇaṃ pākavidhānaṃ ca pūrvavad ityarthaḥ // GRhtCM_19.67-72:6 //
-iti mṛtajīvanīguṭikā // GRhtCM_19.67-72:7 //
+mṛtasaṃjīvanīguṭikāvidhānaṃ guṇāṃścāha ya ityādi // 19.67-72:1 //
 
-START GRht 19.73-74
+yaḥ pūrvoktaḥ sūto lakṣādūrdhvaṃ koṭyarbudādi lohān rūpyādīn vedhate tasminbaddhe sūte mukhasthe prakāśamukhayantre sthāpite sāraṇayogaiḥ sāraṇatailādibhiḥ ratnaṃ vajrādikaṃ jārayet // 19.67-72:2 //
 
-<vajriṇīguṭikā>  
+punaḥ samāṃśanāgais tulyāṃśasīsakaiḥ sūto yuktaḥ kāryaḥ suralohāyaskāntatāpyasattvaiśca yuktaḥ kāryaḥ suralohaṃ kanakaṃ ayaskāntaḥ kāntalohaṃ tāpyasattvaṃ mākṣikasāraṃ etaiḥ abhrakasattvasametā satī mṛtasaṃjīvanī nāma guṭikā bhavati punastatra mūṣāyāmiyaṃ hemayutā kāryā // 19.67-72:3 //
+
+punar iyaṃ guṭikā nityaṃ yasya gulucchake nihitā bhavati vā mukuṭe kirīṭe vā kaṇṭhasūtrakarṇe kaṇṭhasūtraṃ ca karṇaśca kaṇṭhasūtrakarṇaṃ tasmin vā aṅge hastapādādau tasya mṛtyubhayaśokarogaśastrajarāsatataduḥkhasaṃghātaṃ naśyati ityadhyāhāraḥ // 19.67-72:4 //
+
+eteṣu sthāneṣu yasyeyaṃ nihitā sthāpitā bhavati sa asurayakṣakinnarapūjyatamaḥ asurā daityāḥ yakṣā devayonayaḥ kinnarāḥ turaṅgavaktrāḥ teṣāṃ pūjyatamo bhavati atiśayena pūjyaḥ pūjyatamaḥ // 19.67-72:5 //
+
+siddhayogīndraiḥ pūjyatamaḥ siddhā devaviśeṣāḥ yogīndrā nāgārjunādayaḥ tato'nantaraṃ mṛtajīvanī jalamadhye kṣiptvā prakṣālya ghaṭikādvayaṃ vadanagatā satī mṛtakasya puruṣasyotthāpanaṃ prabodhanaṃ kurute yaḥ pumān puruṣaḥ tadeva toyaṃ guṭikākṣālanaṃ svacchaṃ nirmalaṃ pibati kiṃviśiṣṭaḥ pathyānvito hitāvahadravyabhakṣaṇayuktaḥ sa puruṣo divyaṃ vapuḥ devaśarīraṃ labhate kiṃviśiṣṭaṃ divyaṃ punaḥ mṛtyujarāvarjitaṃ vyādhipālityarahitaṃ punaḥ sudṛḍhaṃ vajravad guṭikāparimāṇaṃ pākavidhānaṃ ca pūrvavad ityarthaḥ // 19.67-72:6 //
+
+iti mṛtajīvanīguṭikā // 19.67-72:7 //
+
+### 19.73-74
+
+\<vajriṇīguṭikā>  
 kāntaghanasattvakamalaṃ hema ca tāraṃ yathā kṛtadvandvam /  
-samajīrṇaṃ bījavaraṃ vajrayutaṃ vajriṇī guṭikā // GRht_19.73 //
+samajīrṇaṃ bījavaraṃ vajrayutaṃ vajriṇī guṭikā // 19.73 //
 
 eṣā mukhakuharagatā kurute navanāgatulyabalam /  
-tadvapurapi durbhedyaṃ mṛtyujarāroganirmuktam // GRht_19.74 //
+tadvapurapi durbhedyaṃ mṛtyujarāroganirmuktam // 19.74 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-vajriṇīguṭikāvidhānaṃ guṇāṃścāha kāntetyādi // GRhtCM_19.73-74:1 //
-kāntaṃ ca ghanaṃ ca anayoḥ sattvaṃ kāntaghanasattvaṃ kāntasattvaṃ cumbakasattvaṃ ghanasattvaṃ abhrakasāraṃ kamalaṃ ceti kamalaṃ tāmraṃ ca punarhema svarṇaṃ tāraṃ ca rūpyaṃ pūrvavat yathā yena vidhānena kṛtadvandvaṃ kṛtaṃ ca tat dvandvaṃ ceti bījavaraṃ samajīrṇaṃ kāryaṃ kiṃviśiṣṭaṃ bījavaraṃ vajrayutaṃ hīrakayutam iyaṃ guṭikā nāmato vajriṇī punareṣā vajriṇīguṭikā mukhakuharagatā satī mukhāntaḥprāptā satī navanāgatulyabalaṃ navasaṃkhyākā nāgāḥ hastinastaistulyaṃ tatsamaṃ yadbalaṃ tatkurute tadvapustasya mukhe guṭikādhāriṇo vapuḥ śarīraṃ durbhedyaṃ duḥkhena bhettuṃ śakyaṃ punarmṛtyujarāvyādhibhir nirmuktam ityarthaḥ // GRhtCM_19.73-74:2 //
-iti vajriṇī guṭikā // GRhtCM_19.73-74:3 //
+vajriṇīguṭikāvidhānaṃ guṇāṃścāha kāntetyādi // 19.73-74:1 //
 
-START GRht 19.75-76
+kāntaṃ ca ghanaṃ ca anayoḥ sattvaṃ kāntaghanasattvaṃ kāntasattvaṃ cumbakasattvaṃ ghanasattvaṃ abhrakasāraṃ kamalaṃ ceti kamalaṃ tāmraṃ ca punarhema svarṇaṃ tāraṃ ca rūpyaṃ pūrvavat yathā yena vidhānena kṛtadvandvaṃ kṛtaṃ ca tat dvandvaṃ ceti bījavaraṃ samajīrṇaṃ kāryaṃ kiṃviśiṣṭaṃ bījavaraṃ vajrayutaṃ hīrakayutam iyaṃ guṭikā nāmato vajriṇī punareṣā vajriṇīguṭikā mukhakuharagatā satī mukhāntaḥprāptā satī navanāgatulyabalaṃ navasaṃkhyākā nāgāḥ hastinastaistulyaṃ tatsamaṃ yadbalaṃ tatkurute tadvapustasya mukhe guṭikādhāriṇo vapuḥ śarīraṃ durbhedyaṃ duḥkhena bhettuṃ śakyaṃ punarmṛtyujarāvyādhibhir nirmuktam ityarthaḥ // 19.73-74:2 //
 
-<khecarīguṭikā>  
+iti vajriṇī guṭikā // 19.73-74:3 //
+
+### 19.75-76
+
+\<khecarīguṭikā>  
 dhūmāvalokitarase pañcamahāratnajārite sārite /  
-bījena gaganasattve mākṣikakāntaprayuktena // GRht_19.75 //
+bījena gaganasattve mākṣikakāntaprayuktena // 19.75 //
 
 khecarasaṃjñā guṭikā patati mukhe kṣiptamātreṇa /  
-devāsurasiddhagaṇaiḥ pūjyatamo bhavati cendrādyaiḥ // GRht_19.76 //
+devāsurasiddhagaṇaiḥ pūjyatamo bhavati cendrādyaiḥ // 19.76 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-khecarīguṭikāvidhānaṃ guṇāṃścāha dhūmetyādi // GRhtCM_19.75-76:1 //
+khecarīguṭikāvidhānaṃ guṇāṃścāha dhūmetyādi // 19.75-76:1 //
+
 dhūmāvalokite dhūmavedhini rase sūte pañcamahāratnajārite pañcasaṃkhyākair mahāratnair vajrādibhiḥ tathā ca /  
 vajraṃ ca mauktikaṃ caiva māṇikyaṃ nīlameva ca /  
 marakataṃ ca vijñeyaṃ mahāratnāni pañcadhā /  
-iti // GRhtCM_19.75-76:2 //
+iti // 19.75-76:2 //
 
-punar mākṣikakāntaprayuktena tāpyacumbakamilitena bījena rase gaganasattve sārite sati khecarasaṃjñā guṭikā bhavati // GRhtCM_19.75-76:3 //
-tasmin guṭikārūpe rase kṣiptamātreṇa mukhe patati sati indrādyaiḥ devāsurasiddhagaṇaiśca pūjyatamo bhavati indro maghavā ādyo yeṣāṃ te taiḥ // GRhtCM_19.75-76:4 //
-devā amarāḥ asurāḥ daityāḥ siddhā devaviśeṣāḥ teṣāṃ ye gaṇāḥ samūhāḥ taiḥ kṛtvā atiśayena pūjyo bhavatītyarthaḥ // GRhtCM_19.75-76:5 //
-iti khecarasaṃjñāguṭikā // GRhtCM_19.75-76:6 //
+punar mākṣikakāntaprayuktena tāpyacumbakamilitena bījena rase gaganasattve sārite sati khecarasaṃjñā guṭikā bhavati // 19.75-76:3 //
 
-START GRht 19.77
+tasmin guṭikārūpe rase kṣiptamātreṇa mukhe patati sati indrādyaiḥ devāsurasiddhagaṇaiśca pūjyatamo bhavati indro maghavā ādyo yeṣāṃ te taiḥ // 19.75-76:4 //
+
+devā amarāḥ asurāḥ daityāḥ siddhā devaviśeṣāḥ teṣāṃ ye gaṇāḥ samūhāḥ taiḥ kṛtvā atiśayena pūjyo bhavatītyarthaḥ // 19.75-76:5 //
+
+iti khecarasaṃjñāguṭikā // 19.75-76:6 //
+
+### 19.77
 
 rasavādo'nantaguṇo dravagolakakalkabhedena /  
-kalitaḥ pradhānasiddhairyair dṛṣṭaste jayanti narāḥ // GRht_19.77 //
+kalitaḥ pradhānasiddhairyair dṛṣṭaste jayanti narāḥ // 19.77 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-rasavādasyānantatvaṃ sūcayannāha rasetyādi // GRhtCM_19.77:1 //
-rasavādo 'nantaguṇaḥ anantā guṇā yasya sa tathoktaḥ // GRhtCM_19.77:2 //
-anantā aparimitāḥ // GRhtCM_19.77:3 //
-kena kṛtvā rasavādo'nantaḥ dravagolakakalkānāṃ pratyekamanantatvāt rasavādo'pyanantaḥ // GRhtCM_19.77:4 //
-kiṃbhūtaḥ pradhānasiddhaiḥ nityanāthādibhiḥ kalitaḥ racitaḥ // GRhtCM_19.77:5 //
-yairmahadbhiḥ siddhaiḥ rasavādo dṛṣṭaste narā jayanti sarvotkarṣeṇa vartante // GRhtCM_19.77:6 //
+rasavādasyānantatvaṃ sūcayannāha rasetyādi // 19.77:1 //
 
-START GRht 19.78-79
+rasavādo 'nantaguṇaḥ anantā guṇā yasya sa tathoktaḥ // 19.77:2 //
+
+anantā aparimitāḥ // 19.77:3 //
+
+kena kṛtvā rasavādo'nantaḥ dravagolakakalkānāṃ pratyekamanantatvāt rasavādo'pyanantaḥ // 19.77:4 //
+
+kiṃbhūtaḥ pradhānasiddhaiḥ nityanāthādibhiḥ kalitaḥ racitaḥ // 19.77:5 //
+
+yairmahadbhiḥ siddhaiḥ rasavādo dṛṣṭaste narā jayanti sarvotkarṣeṇa vartante // 19.77:6 //
+
+### 19.78-79
 
 śītāṃśuvaṃśasambhavahaihayakulajanmajanitaguṇamahimā /  
-sa jayati śrīmadanaśca kirātanātho rasācāryaḥ // GRht_19.78 //
+sa jayati śrīmadanaśca kirātanātho rasācāryaḥ // 19.78 //
 
 yasya svayamavatīrṇā rasavidyā sakalamaṅgalādhārā /  
-paramaśreyasahetuḥ śreyaḥ parameṣṭhinaḥ pūrvam // GRht_19.79 //
+paramaśreyasahetuḥ śreyaḥ parameṣṭhinaḥ pūrvam // 19.79 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-atha granthakārayitur vaṃśavarṇanam āha śītāṃśuvaṃśetyādi // GRhtCM_19.78-79:1 //
-śrīmadano madanābhidho rājā jayati sarvotkarṣeṇa vartate // GRhtCM_19.78-79:2 //
-kiṃviśiṣṭaḥ kirātanāthaḥ kirātāḥ bhillāsteṣāṃ svāmī // GRhtCM_19.78-79:3 //
-punaḥ kiṃviśiṣṭaḥ śītāṃśuvaṃśasaṃbhavahaihayakulajanmajanitaguṇamahimā śītāṃśuvaṃśe candravaṃśe saṃbhava utpattiryasya tat evaṃvidhaṃ yat haihayakulaṃ tatra kule janmanā udbhavena janito guṇānāṃ mahimā yena sa tathoktaḥ // GRhtCM_19.78-79:4 //
-punaḥ kiṃviśiṣṭo madanaḥ rasācāryaḥ rasavidyājanaka ityarthaḥ // GRhtCM_19.78-79:5 //
-atha cāsya kārayitur guṇavarṇanamāha yasyetyādi // GRhtCM_19.78-79:6 //
-yasya kārayituḥ śrīmadanasaṃjñasya rasavidyā svayaṃ svarūpatvenāvatīrṇā prādurbhūtā // GRhtCM_19.78-79:7 //
-kiṃviśiṣṭā rasavidyā sakalamaṅgalādhārā sakalāni ca tāni maṅgalāni uttamarūpāṇi teṣāmādhāraḥ āśrayo yasyāṃ sā // GRhtCM_19.78-79:8 //
-eṣā rasavidyā śarīraṃ ajarāmaraṇaṃ ajarāmaraṃ kurute śarīraṃ ca dharmārthakāmamokṣāṇāṃ mūlaṃ ataḥ sakalamaṅgalādhāreti yuktam // GRhtCM_19.78-79:9 //
-punaḥ rasavidyā śreyase muktau parama utkṛṣṭo hetuḥ kāraṇam // GRhtCM_19.78-79:10 //
-anayaiva rasavidyayā parameṣṭhino brahmaṇaḥ pūrvaṃ prathamaṃ śreyo 'jarāmaraṇarūpaṃ saṃjātam // GRhtCM_19.78-79:11 //
+atha granthakārayitur vaṃśavarṇanam āha śītāṃśuvaṃśetyādi // 19.78-79:1 //
 
-START GRht 19.80
+śrīmadano madanābhidho rājā jayati sarvotkarṣeṇa vartate // 19.78-79:2 //
+
+kiṃviśiṣṭaḥ kirātanāthaḥ kirātāḥ bhillāsteṣāṃ svāmī // 19.78-79:3 //
+
+punaḥ kiṃviśiṣṭaḥ śītāṃśuvaṃśasaṃbhavahaihayakulajanmajanitaguṇamahimā śītāṃśuvaṃśe candravaṃśe saṃbhava utpattiryasya tat evaṃvidhaṃ yat haihayakulaṃ tatra kule janmanā udbhavena janito guṇānāṃ mahimā yena sa tathoktaḥ // 19.78-79:4 //
+
+punaḥ kiṃviśiṣṭo madanaḥ rasācāryaḥ rasavidyājanaka ityarthaḥ // 19.78-79:5 //
+
+atha cāsya kārayitur guṇavarṇanamāha yasyetyādi // 19.78-79:6 //
+
+yasya kārayituḥ śrīmadanasaṃjñasya rasavidyā svayaṃ svarūpatvenāvatīrṇā prādurbhūtā // 19.78-79:7 //
+
+kiṃviśiṣṭā rasavidyā sakalamaṅgalādhārā sakalāni ca tāni maṅgalāni uttamarūpāṇi teṣāmādhāraḥ āśrayo yasyāṃ sā // 19.78-79:8 //
+
+eṣā rasavidyā śarīraṃ ajarāmaraṇaṃ ajarāmaraṃ kurute śarīraṃ ca dharmārthakāmamokṣāṇāṃ mūlaṃ ataḥ sakalamaṅgalādhāreti yuktam // 19.78-79:9 //
+
+punaḥ rasavidyā śreyase muktau parama utkṛṣṭo hetuḥ kāraṇam // 19.78-79:10 //
+
+anayaiva rasavidyayā parameṣṭhino brahmaṇaḥ pūrvaṃ prathamaṃ śreyo 'jarāmaraṇarūpaṃ saṃjātam // 19.78-79:11 //
+
+### 19.80
 
 tasmāt kirātanṛpater bahumānam avāpya rasakarmanirataḥ /  
-rasahṛdayākhyaṃ tantraṃ viracitavān bhikṣugovindaḥ // GRht_19.80 //
+rasahṛdayākhyaṃ tantraṃ viracitavān bhikṣugovindaḥ // 19.80 //
 
-*Comm. Mugdhāvabodhinī:
+\*Comm. Mugdhāvabodhinī:
 
-kartā svanāmamahattvaṃ sūcayannāha tasmādityādi // GRhtCM_19.80:1 //
-idaṃ rasatantraṃ śāstraṃ viracitavān kṛtavāniti bhāvaḥ // GRhtCM_19.80:2 //
-kiṃviśiṣṭaṃ idaṃ tantraṃ rasahṛdayākhyaṃ kiṃ kṛtvā tasmādityādi // GRhtCM_19.80:3 //
+kartā svanāmamahattvaṃ sūcayannāha tasmādityādi // 19.80:1 //
+
+idaṃ rasatantraṃ śāstraṃ viracitavān kṛtavāniti bhāvaḥ // 19.80:2 //
+
+kiṃviśiṣṭaṃ idaṃ tantraṃ rasahṛdayākhyaṃ kiṃ kṛtvā tasmādityādi // 19.80:3 //

@@ -3,18 +3,17 @@ title: Bodhisattvaprātimokṣasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_bodhisattvaprAtimokSasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bodhisattvaprAtimokSasUtra.xml
-source_edition: 'Nalinaksa Dutt: Bodhisattva-prātimokṣa-sūtram. Calcutta : Calcutta
-  Oriental Press, 1931, p 11-19.'
+source_edition: 'Nalinaksa Dutt: Bodhisattva-prātimokṣa-sūtram. Calcutta : Calcutta Oriental Press, 1931, p 11-19.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
@@ -27,7 +26,9 @@ om namaḥ sarvvabuddhabodhisattvebhyaḥ / ye ca te bodhisattvānāṃ trayaḥ
 
 anuprayaccha me kulaputrāyuṣmān bhadanteti vā bodhisattvaśīlasaṃvarasamādānamiti /
 
-tat ekāgrāṃ smṛtimupasthāpya citta prasādamevānuvṛṃhayata / na cirasyedānī me 'kṣayasyāprameyasya niruttarasya mahāpuṇyanidhānasya prāptirbhaviṣyatīti / evamevārthamanuvicintayatā tūṣṇīṃ bhavitavyam / tena punarvvijñena bodhisattvena sa tathā pratipanno bodhisattvo 'vikṣiptena cetasā sthitena vā niṣaṇṇena vā evaṃ syādvacanīyaḥ / śṛṇu tvamevannāman kulaputrāyuṣman bhadanteti vā bodhisattvo 'si bodhau ca kṛtapraṇidhānaḥ / tena omiti pratijñātavyaṃ / sa punaruttari evaṃsyādvacanīyaḥ / pratīcchasi tvamevannāman kulaputrāyuṣmān bhadanteti vā bodhisattvo 'si bodhau kṛtapraṇidhāno mamāntikāt sarvvāṇi bodhisattvaśikṣāpadāni sarvvañca bodhisattvaśīlaṃ saṃvaraśīlaṃ kuśaladharmmasaṃgrāhakaśīlaṃ sattvārthakriyāśīlaṃ ca yacchīlamatītānāṃ bodhisattvanāmabhūt yāni ca śikṣāpadāni / yacchīlamanāgatānām bodhisattvānāṃ bhaviṣyati yāni ca śikṣāpadāni / yacchīlametarhi daśasu dikṣu pratyutpannānāṃ bodhisattvānāṃ bhavati yāni ca śikṣāpadāni / yeṣu ca śikṣāpadeṣu yeṣu śīleṣvatītāḥ sarvvabodhisattvāḥ śikṣitavantaḥ / anāgatāḥ sarvvabodhisattvāḥ śikṣiṣyante / pratyutpannāḥ sarvvabodhisattvāḥ śikṣante / tena pratigṛṇhāmīti pratijñātavyaṃ // trirevam //
+tat ekāgrāṃ smṛtimupasthāpya citta prasādamevānuvṛṃhayata / na cirasyedānī me 'kṣayasyāprameyasya niruttarasya mahāpuṇyanidhānasya prāptirbhaviṣyatīti / evamevārthamanuvicintayatā tūṣṇīṃ bhavitavyam / tena punarvvijñena bodhisattvena sa tathā pratipanno bodhisattvo 'vikṣiptena cetasā sthitena vā niṣaṇṇena vā evaṃ syādvacanīyaḥ / śṛṇu tvamevannāman kulaputrāyuṣman bhadanteti vā bodhisattvo 'si bodhau ca kṛtapraṇidhānaḥ / tena omiti pratijñātavyaṃ / sa punaruttari evaṃsyādvacanīyaḥ / pratīcchasi tvamevannāman kulaputrāyuṣmān bhadanteti vā bodhisattvo 'si bodhau kṛtapraṇidhāno mamāntikāt sarvvāṇi bodhisattvaśikṣāpadāni sarvvañca bodhisattvaśīlaṃ saṃvaraśīlaṃ kuśaladharmmasaṃgrāhakaśīlaṃ sattvārthakriyāśīlaṃ ca yacchīlamatītānāṃ bodhisattvanāmabhūt yāni ca śikṣāpadāni /
+
+yacchīlamanāgatānām bodhisattvānāṃ bhaviṣyati yāni ca śikṣāpadāni / yacchīlametarhi daśasu dikṣu pratyutpannānāṃ bodhisattvānāṃ bhavati yāni ca śikṣāpadāni / yeṣu ca śikṣāpadeṣu yeṣu śīleṣvatītāḥ sarvvabodhisattvāḥ śikṣitavantaḥ / anāgatāḥ sarvvabodhisattvāḥ śikṣiṣyante / pratyutpannāḥ sarvvabodhisattvāḥ śikṣante / tena pratigṛṇhāmīti pratijñātavyaṃ // trirevam //
 
 samanvāharantu māṃ daśadiglokadhānusannipatitā buddhā bhagavanto bodhisattvāḥ / samanvāharatvācāryyo 'hamevannāmā yatkiñcitkāyavāṅmanobhirbuddha bodhisattvān mātāpitarau tadanyān vā sattvān samāgamyehajanmanyanyeṣu vā janmāṃ tareṣu mayāpāyaṃ kṛtaṃ kāritamanumoditam vā tat sarvvamaikadhyamabhisaṃkṣipya piṇḍayitvā tulayitvā sarvvabuddhabodhisattvānāmācāryyasya cāntike 'grayā pravarayā pratideśanayā pratideśayāmi jānan smaran na praticchādayāmi // trirevam //
 

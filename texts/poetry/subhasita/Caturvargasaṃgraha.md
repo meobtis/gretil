@@ -3,6 +3,7 @@ title: Caturvargasaṃgraha
 category: Poetry / Subhasita
 section: Poetry / Subhasita
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_kSemendra-caturvargasaMgraha
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemendra-caturvargasaMgraha.xml
@@ -11,8 +12,7 @@ contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Subhāṣita
 ---
@@ -21,338 +21,340 @@ keywords:
 
 ## mahākaviśrīkṣemendrakṛtaḥ caturvargasaṃgrahaḥ |
 
-### prathamaḥ paricchedaḥ |
+## 1\. prathamaḥ paricchedaḥ |
 
 satyaskandhas taruṇakaruṇāpūtapīyūṣasiktaḥ kṣānticchāyaḥ śubhamatilatālaṃkṛtaḥ śīlamūlaḥ |  
-bhūyāt sattvaprasavavilasatpallavaḥ puṇyabhājāṃ dharmaḥ prodyatkuśalakusumaḥ śrīphalo maṅgalāya ||
+bhūyāt sattvaprasavavilasatpallavaḥ puṇyabhājāṃ dharmaḥ prodyatkuśalakusumaḥ śrīphalo maṅgalāya || 1.1 ||
 
 upadeśāya śiṣyāṇāṃ saṃtoṣāya manīṣiṇām |  
-kṣemendreṇa nijaślokaiḥ kriyate vargasaṃgrahaḥ ||
+kṣemendreṇa nijaślokaiḥ kriyate vargasaṃgrahaḥ || 1.2 ||
 
 dharmaḥ śarma paratra ceha ca nṛṇāṃ dharmo 'ndhakāre raviḥ sarvāpatpraśamakṣamaḥ sumanasāṃ dharmābhidhāno nidhiḥ |  
-dharmo bandhur abāndhave pṛthupathe dharmaḥ suhṛn niścalaḥ saṃsārorumarusthale suratarur nāsty eva dharmāt paraḥ ||
+dharmo bandhur abāndhave pṛthupathe dharmaḥ suhṛn niścalaḥ saṃsārorumarusthale suratarur nāsty eva dharmāt paraḥ || 1.3 ||
 
 karṇe dharmakathā mukhe paricitaṃ dharmābhirāmaṃ vacaś citte dharmamanorathaḥ praṇayinī sarvatra dharmasthitiḥ |  
-kāye dharmamayī kriyā parikaraḥ so 'yaṃ śubhaprāptaye kalpāpāyapade 'py upaplavalavair aspṛṣṭavelāphalaḥ ||
+kāye dharmamayī kriyā parikaraḥ so 'yaṃ śubhaprāptaye kalpāpāyapade 'py upaplavalavair aspṛṣṭavelāphalaḥ || 1.4 ||
 
 nindyaṃ janma pramohasthirataratamasāṃ yan manuṣyatvahīnaṃ buddhyā hīno manuṣyaḥ śubhaphalavikalas tulyaceṣṭaḥ paśūnām |  
-buddhiḥ pāṇḍityahīnā bhramati sadasatos tattvacarcāvicāre pāṇḍityaṃ dharmahīnaṃ śukasadṛśagirāṃ niṣphalakleśam eva ||
+buddhiḥ pāṇḍityahīnā bhramati sadasatos tattvacarcāvicāre pāṇḍityaṃ dharmahīnaṃ śukasadṛśagirāṃ niṣphalakleśam eva || 1.5 ||
 
 pāṇḍityaṃ yan madāndhānāṃ parotkarṣavināśanam |  
-mātsaryapāṃsupūreṇa mātaṅgasnānam eva tat ||
+mātsaryapāṃsupūreṇa mātaṅgasnānam eva tat || 1.6 ||
 
 tatprājñatvaṃ harati vimalaṃ yena śīlaṃ na kāmas taddhīratvaṃ praśamavaśatāṃ yānti yenendriyāṇi |  
-tadvaidagdhyaṃ bhuvanajayinī vañcyate yena māyā tatpāṇḍityaṃ bhavaparibhavaḥ śāntim āyāti yena ||
+tadvaidagdhyaṃ bhuvanajayinī vañcyate yena māyā tatpāṇḍityaṃ bhavaparibhavaḥ śāntim āyāti yena || 1.7 ||
 
 andhaḥ sa eva śrutavarjito yaḥ śaṭhaḥ sa evārthinirarthako yaḥ |  
-mṛtaḥ sa evāsti yaśo na yasya dharme na dhīr yasya sa eva śocyaḥ ||
+mṛtaḥ sa evāsti yaśo na yasya dharme na dhīr yasya sa eva śocyaḥ || 1.8 ||
 
 hitaṃ na kiṃcid vihitaṃ parasya dattaṃ na vittaṃ na ca satyam uktam |  
-yasmin dine niṣphalatāṃ prayātam āyuḥ sa kālaḥ paridevanasya ||
+yasmin dine niṣphalatāṃ prayātam āyuḥ sa kālaḥ paridevanasya || 1.9 ||
 
 na dānatulyaṃ dhanam anyad asti na satyatulyaṃ vratam anyad asti |  
-na śītatulyaṃ śubham anyad asti na kṣāntitulyaṃ hitam anyad asti ||
+na śītatulyaṃ śubham anyad asti na kṣāntitulyaṃ hitam anyad asti || 1.10 ||
 
 satyaṃ vāci dṛśi prasādamayatā sarvāśayāśvāsinī pāṇau dānavimuktir ātmajananakleśāntacintā matau |  
-saṃsaktā hṛdaye dayaiva dayitā kāye parārthodyamo yasyaikaḥ puruṣaḥ sa jīvati bhave bhrāmyanty ajīvāḥ pare ||
+saṃsaktā hṛdaye dayaiva dayitā kāye parārthodyamo yasyaikaḥ puruṣaḥ sa jīvati bhave bhrāmyanty ajīvāḥ pare || 1.11 ||
 
 paraprāṇatrāṇapraṇihitadhiyāṃ dharmajananī dayaivaikā loke sakalajanatājīvitasudhā |  
-asāmānyaṃ puṇyaṃ munibhir uditaṃ jñānanayanair ahiṃsā saṃsāre svapurakuśalaślāghyasaraṇiḥ ||
+asāmānyaṃ puṇyaṃ munibhir uditaṃ jñānanayanair ahiṃsā saṃsāre svapurakuśalaślāghyasaraṇiḥ || 1.12 ||
 
 prāṇāṇāṃ parirakṣaṇāya satataṃ sarvāḥ kriyāḥ prāṇiṇāṃ prāṇebhyo 'py adhikaṃ samastajagatāṃ nasty eva kiṃcit priyam |  
-puṇyaṃ tasya na śakyate gaṇayituṃ yaḥ pūrṇakāruṇyavān prāṇānām abhayaṃ dadāti sukṛtī teṣām ahiṃsāvrataḥ ||
+puṇyaṃ tasya na śakyate gaṇayituṃ yaḥ pūrṇakāruṇyavān prāṇānām abhayaṃ dadāti sukṛtī teṣām ahiṃsāvrataḥ || 1.13 ||
 
 sa eva sattvābharaṇaprabhāvabhūrbhuvaḥ prakāmābharaṇaṃ narottamaḥ |  
-mukhāmbuje yasya vasaty anatyayā sadaiva satyābharaṇā sarasvatī ||
+mukhāmbuje yasya vasaty anatyayā sadaiva satyābharaṇā sarasvatī || 1.14 ||
 
 klinnaṃ koṣaniṣaṇṇam arthiviphalaṃ śalyāyate yatparaṃ vittaṃ kleśānimittam eva malinaṃ yātu svayaṃ tatkṣayam |  
-yatkāruṇyaparopakāravikalaṃ bhūbhārabhūtaṃ vapuḥ svārthāsaktam anarthasārthasadanaṃ mā māstu tat kasyacit ||
+yatkāruṇyaparopakāravikalaṃ bhūbhārabhūtaṃ vapuḥ svārthāsaktam anarthasārthasadanaṃ mā māstu tat kasyacit || 1.15 ||
 
 vandyaḥ sa puṃsāṃ tridaśābhivandyaḥ kāruṇyapuṇyopacayakriyābhiḥ |  
-saṃsārasāratvam upaiti yasya paropakārābharaṇaṃ śarīram ||
+saṃsārasāratvam upaiti yasya paropakārābharaṇaṃ śarīram || 1.16 ||
 
 paradraviṇaniḥspṛhaḥ parakalatraniṣkautukaḥ parapraṇayavatsalaḥ paranikārabaddhakṣamaḥ |  
-parastutiviśāradaḥ paragūnāpavādojjhitaḥ parārtiharaṇodyato bhavati bhūripuṇyair naraḥ ||
+parastutiviśāradaḥ paragūnāpavādojjhitaḥ parārtiharaṇodyato bhavati bhūripuṇyair naraḥ || 1.17 ||
 
 padmānām iva sā satāṃ saguṇatā yā saṃśrayārhā śriyaḥ sā śrīr bhadragajendramūrtir iva yā dānena vibhrājate |  
-tad dānaṃ navacandravad yad aniśaṃ mānena saṃpūryate māno 'sau ṭṛṇavan na yaḥ paricayamlānaḥ śanaiḥ śuṣyati ||
+tad dānaṃ navacandravad yad aniśaṃ mānena saṃpūryate māno 'sau ṭṛṇavan na yaḥ paricayamlānaḥ śanaiḥ śuṣyati || 1.18 ||
 
 lakṣmīr dānaphalā śrutaṃ śamaphalaṃ pāṇiḥ surārcāphalaś ceṣṭā dharmaphalā parārtiharaṇakrīḍāphalaṃ jīvitam |  
-vāṇī satyaphalā jagatsukhaphalasphītā prabhāvonnatir bhavyānāṃ bhavaśānticintanaphalā bhūtyai bhavaty eva dhiḥ ||
+vāṇī satyaphalā jagatsukhaphalasphītā prabhāvonnatir bhavyānāṃ bhavaśānticintanaphalā bhūtyai bhavaty eva dhiḥ || 1.19 ||
 
 śīlaṃ śilayatāṃ kulaṃ kalayatāṃ sadbhāvam abhyasyatāṃ vyājaṃ varjayatāṃ guṇaṃ gaṇayatāṃ dharme dhiyaṃ badhnatām |  
-kṣāntiṃ cintayatāṃ tamaḥ śamayatāṃ tattvaśrutiṃ śṛṇvatāṃ saṃsāre na paropakārasadṛśaṃ paśyāmi puṇyaṃ satām ||
+kṣāntiṃ cintayatāṃ tamaḥ śamayatāṃ tattvaśrutiṃ śṛṇvatāṃ saṃsāre na paropakārasadṛśaṃ paśyāmi puṇyaṃ satām || 1.20 ||
 
 tīrthāni dīrghādhvapariśramāṇi bahuvyayāni kratuḍambarāṇi |  
-tapāṃsi muktvā tanuśoṣaṇāni hiṃsāvirāme ramatāṃ matir vaḥ ||
+tapāṃsi muktvā tanuśoṣaṇāni hiṃsāvirāme ramatāṃ matir vaḥ || 1.21 ||
 
 yujvā vipraḥ śucir anucaraḥ saṃyatātmā tapasvī mantrī vidvān avanivanitābhūṣaṇaṃ bhūmipālaḥ |  
-dharmodyāne sukṛtasalilāsārasaṃsicyamāne pūrṇaḥ so 'yaṃ kṛtayugataror bhāvino bījavāpaḥ ||
+dharmodyāne sukṛtasalilāsārasaṃsicyamāne pūrṇaḥ so 'yaṃ kṛtayugataror bhāvino bījavāpaḥ || 1.22 ||
 
 dambhena śīlavratam aspṛhatvaṃ viraktatā śrotriyatā mṛdutvam |  
-etāni mūlāni nigūḍhagūḍhakauṭilyalīnāni kalidrumasya ||
+etāni mūlāni nigūḍhagūḍhakauṭilyalīnāni kalidrumasya || 1.23 ||
 
 yāvanti dānāni vadanti santas tapāṃsi tīrthāni ca yāni santi |  
-tatpuṇyam ekatra vibhāti sarvaṃ mahārham ekatra ca niḥspṛhatvam ||
+tatpuṇyam ekatra vibhāti sarvaṃ mahārham ekatra ca niḥspṛhatvam || 1.24 ||
 
 satām adainyaṃ vadanasya śobhā nirlobhatāntarvacasāmayācñā |  
-kāyasya satsevyam asevyakatvaṃ pāṇer anuttānatalatvam eva ||
+kāyasya satsevyam asevyakatvaṃ pāṇer anuttānatalatvam eva || 1.25 ||
 
 mānyaḥ kulīnaḥ kulajāt kalāvān vidvān kalājñād viduṣaḥ suśīlaḥ |  
-dhanī suśīlād dhanino 'pi dātā dātur jitā kīrtir āyācakena ||
+dhanī suśīlād dhanino 'pi dātā dātur jitā kīrtir āyācakena || 1.26 ||
 
 taptais tīvravrataiḥ kiṃ vikasati karuṇāsyandinī yady ahiṃsā kiṃ dūrais tīrthasārair yadi śamavimalaṃ mānasaṃ satyapūtam |  
-yatnād anyopakāre prasarati yadi dhīr dānapuṇyaiḥ kim anyaiḥ kiṃ mokṣopāyayogair yadi śucimanasām ucyate bhaktir asti ||
+yatnād anyopakāre prasarati yadi dhīr dānapuṇyaiḥ kim anyaiḥ kiṃ mokṣopāyayogair yadi śucimanasām ucyate bhaktir asti || 1.27 ||
 
 iti dharmapraśaṃsā nāma prathamaḥ paricchedaḥ |
 
-### dvitīyaḥ paricchedaḥ |
+## 2\. dvitīyaḥ paricchedaḥ |
 
 pradhānadhāmnāṃ nidhaye dhanāya namo' stu tasmai guṇino 'pi yatnāt |  
-yadāśayā nirguṇabhūpatīnām agre guṇān ṣaṇyadaśāṃ nayanti ||
+yadāśayā nirguṇabhūpatīnām agre guṇān ṣaṇyadaśāṃ nayanti || 2.1 ||
 
 dānādidharmaḥ kriyate dhanena dhanena dhanyā dhanam āpnuvanti |  
-dhanair vinā kāmakathāpi nāsti trivargamūlaṃ dhanam eva nānyat ||
+dhanair vinā kāmakathāpi nāsti trivargamūlaṃ dhanam eva nānyat || 2.2 ||
 
 yat klībair bhaṭakukkuṭotkaṭaraṇakrīḍā samādiśyate yan mūrkhaiḥ sukhalilayā kaviśukālāpaściraṃ carvyate |  
-nīcair uccataraś ca sevakahayaḥ svāmyena yad vāhyate tad vittasya vilāsanṛttavasater udvṛttavṛttāyitam ||
+nīcair uccataraś ca sevakahayaḥ svāmyena yad vāhyate tad vittasya vilāsanṛttavasater udvṛttavṛttāyitam || 2.3 ||
 
 pūjā dhanenaiva na satkulena kīrtir dhanenaiva na vikrameṇa |  
-rūpaṃ dhanenaiva na yauvanena kriyā dhanenaiva na jīvitena ||
+rūpaṃ dhanenaiva na yauvanena kriyā dhanenaiva na jīvitena || 2.4 ||
 
 vṛddhāḥ prasiddhā vibudhā vidagdhāḥ śūrā śrutijñāḥ kavayaḥ kulīnāḥ |  
-vilokayantaḥ sadhanasya vaktraṃ jayeti jīveti sadā vadanti ||
+vilokayantaḥ sadhanasya vaktraṃ jayeti jīveti sadā vadanti || 2.5 ||
 
 kruddhyā yutaṃ niścalapakṣmanetraṃ maunānvitaṃ devam ivākulīnam |  
-dīnaḥ kulīnaḥ praṇamatkulīnaḥ kṛtāñjaliḥ stauti dhanābhikāmaḥ ||
+dīnaḥ kulīnaḥ praṇamatkulīnaḥ kṛtāñjaliḥ stauti dhanābhikāmaḥ || 2.6 ||
 
 tasmād alabdhadraviṇasya lābhe labdhasya rakṣāniyame yatena |  
-saṃrakṣamāṇasya sadā vivṛddhau vṛddhasya ca sthānavibhāgasarge ||
+saṃrakṣamāṇasya sadā vivṛddhau vṛddhasya ca sthānavibhāgasarge || 2.7 ||
 
-dharmādhāno 'śaśiśuciyamaḥ preyasīmitrabandhu-sthānotsāhopacayavijayaprāṇavidyākalāptau |  
-ślāghye dehapraśamasamaye nirvivāde vibhāge vittatyāge na bhavati satāṃ granthibandhānubandhaḥ ||
+dharmādhāno 'śaśiśuciyamaḥ preyasīmitrabandhusthānotsāhopacayavijayaprāṇavidyākalāptau |  
+ślāghye dehapraśamasamaye nirvivāde vibhāge vittatyāge na bhavati satāṃ granthibandhānubandhaḥ || 2.8 ||
 
 goṣṭhī viṭaiś cāraṇacakracaryā veśyāratiḥ sādhuviśeṣagandhaḥ |  
-spardhā suveṣair nijavṛttilajjā pradhānam etan nidhanaṃ dhanānām ||
+spardhā suveṣair nijavṛttilajjā pradhānam etan nidhanaṃ dhanānām || 2.9 ||
 
 jāyā śīlavivarjitā vyayavatī māyānikāyaḥ suhṛd duṣpūro gurur arthabhoganicayair bandhur daridraḥ śaṭhaḥ |  
-dāsaś cauryaparo 'salaś ca kupade putraḥ khalaiḥ pātitaḥ so 'yaṃ kleśaśatāptasaṃcayanidheḥ pratyakṣalakṣyaḥ kṣayaḥ ||
+dāsaś cauryaparo 'salaś ca kupade putraḥ khalaiḥ pātitaḥ so 'yaṃ kleśaśatāptasaṃcayanidheḥ pratyakṣalakṣyaḥ kṣayaḥ || 2.10 ||
 
 dākṣyaṃ vittasya mūlaṃ sunayaparicayaḥ saṃpadudyānasekaḥ prāgalbhyaṃ ratnavarṣi vyasanavanasamunmūlanaṃ saṃyatatvam |  
-śrīrakṣā mantraguptir vipadupaśamanaṃ varjanaṃ durjanānām ālasyaṃ mānavānāṃ dhanavananalināsahyabhāras tuṣāraḥ ||
+śrīrakṣā mantraguptir vipadupaśamanaṃ varjanaṃ durjanānām ālasyaṃ mānavānāṃ dhanavananalināsahyabhāras tuṣāraḥ || 2.11 ||
 
 himāsahatvaṃ ravitāpabhītiḥ kathāmatir mārgajanapratīkṣā |  
-lajjābhimānaḥ kṣaṇasaṃmukhatvaṃ nakṣatracarcā ca dhanasya vighnāḥ ||
+lajjābhimānaḥ kṣaṇasaṃmukhatvaṃ nakṣatracarcā ca dhanasya vighnāḥ || 2.12 ||
 
 veṣaḥ parikleśaviśeṣacintā paroparodhaḥ svavaśāvalepaḥ |  
-nadīphalānām iva śīghragānāṃ hānir dhanānāṃ grahaṇe vilambaḥ ||
+nadīphalānām iva śīghragānāṃ hānir dhanānāṃ grahaṇe vilambaḥ || 2.13 ||
 
 gurugaṇakair abudhānāṃ kṣayacaturaiś cauramuṣakair vaṇijām |  
-kāyasthagāyanagaṇair bhūmibhujāṃ bhujyate lakṣmīḥ ||
+kāyasthagāyanagaṇair bhūmibhujāṃ bhujyate lakṣmīḥ || 2.14 ||
 
 dāridryeṇa kulaṃ madena kuśalaṃ dveṣeṇa vidyāphalaṃ śīlaṃ durjanasaṃgamena malinācāreṇa śuklaṃ yaśaḥ |  
-ālasyena dhanaṃ prayāti nidhanaṃ laulyena mānonnatir yācñādainyaparigraheṇa ca guṇagrāmaḥ samagro nṛṇām ||
+ālasyena dhanaṃ prayāti nidhanaṃ laulyena mānonnatir yācñādainyaparigraheṇa ca guṇagrāmaḥ samagro nṛṇām || 2.15 ||
 
 maugdhyān mṛgarthī raghunandano 'pi bāṇaḥ pramādād balir ārjavena |  
-nalaḥ kusaṅgena yayātijaś ca kleśāsahatvād vyasanāny avāpuḥ ||
+nalaḥ kusaṅgena yayātijaś ca kleśāsahatvād vyasanāny avāpuḥ || 2.16 ||
 
 maugdhyaṃ pramādo 'viśvāsaḥ kusaṅgaḥ kleśabhīrutā |  
-pañca saṃkocadā doṣāḥ padminyā iva saṃpadaḥ ||
+pañca saṃkocadā doṣāḥ padminyā iva saṃpadaḥ || 2.17 ||
 
 kubhūpakūpāntaralambanāptavittāni randhrair ghaṭasaṃnibhānām |  
-asaṃvṛttair indriyanāmadheyaiḥ puṃsāṃ payāṃsīva parisravanti ||
+asaṃvṛttair indriyanāmadheyaiḥ puṃsāṃ payāṃsīva parisravanti || 2.18 ||
 
 sāsvāde navasaurabhe madhulihāṃ padmodare bandhanaṃ dīpe rūparatāḥ prayānti satatāpātāt pataṅgāḥ kṣayam |  
-gītenaiva mṛgāḥ patanti kariṇīsparśena nītā gajās tasmād indriyasaktir eva sahasā puṃsāṃ vipaddūtikā ||
+gītenaiva mṛgāḥ patanti kariṇīsparśena nītā gajās tasmād indriyasaktir eva sahasā puṃsāṃ vipaddūtikā || 2.19 ||
 
 kulaṃ kuvṛttyā kaluṣīkṛtaṃ taiḥ kṛto guṇaughas tṛnatulyamūlyaḥ |  
-mānasya mūle nihitaḥ kuṭhāraḥ prāptaṃ na vittaṃ parirakṣitaṃ yaiḥ ||
+mānasya mūle nihitaḥ kuṭhāraḥ prāptaṃ na vittaṃ parirakṣitaṃ yaiḥ || 2.20 ||
 
 jātaḥ satkulajaḥ sa nīcavinayī sevāvamānair adhas tasyograṃ patitaḥ svamānayaśasor droheṇa śāpānalaḥ |  
-tenāsvastimatā svahastanihitaṃ yācñāviṣaṃ bhakṣitaṃ vittaṃ yena na rakṣitaṃ ripumukhaṃ tena sthitaṃ vīkṣitam ||
+tenāsvastimatā svahastanihitaṃ yācñāviṣaṃ bhakṣitaṃ vittaṃ yena na rakṣitaṃ ripumukhaṃ tena sthitaṃ vīkṣitam || 2.21 ||
 
 dhāvan sevitum eti sādhur adhamaṃ kandhyas tato yāty asau nītā mūlyatulāṃ guṇāś ca guṇibhiḥ kaścin na gṛhṇāti tān |  
-yācñā mānamahāśanir dhanakṛtā prāptaṃ na kiṃcit tayā kiṃ kiṃ vā na vidhīyate dhanadhiyā dhanyaḥ sa yasyāsti tat ||
+yācñā mānamahāśanir dhanakṛtā prāptaṃ na kiṃcit tayā kiṃ kiṃ vā na vidhīyate dhanadhiyā dhanyaḥ sa yasyāsti tat || 2.22 ||
 
 vidyākalāparicayaḥ kṣitipālasevā digdvīpamārgagirisaṃbhramaṇaprayāsaḥ |  
-yuddhākriyāś ca bhuvi bhojanalābhalobhāt tadvittalabhyam iti vittavatāṃ pravādaḥ ||
+yuddhākriyāś ca bhuvi bhojanalābhalobhāt tadvittalabhyam iti vittavatāṃ pravādaḥ || 2.23 ||
 
 tāvad dharmakathā manobhavarucir mokṣaspṛhā jāyate yāvat tṛptisukhodayena na janaḥ kṣutkṣāmakukṣiḥ kṣaṇam |  
-prāpte bhojanacintanasya samaye vittaṃ nimittaṃ vinā dharme kasya dhiyaḥ smaraṃ smarati kaḥ kenekṣyate mokṣabhūḥ ||
+prāpte bhojanacintanasya samaye vittaṃ nimittaṃ vinā dharme kasya dhiyaḥ smaraṃ smarati kaḥ kenekṣyate mokṣabhūḥ || 2.24 ||
 
 arthākṛṣṭiṃ vidhātuṃ kaṭuraṭanapaṭur dāmbhikaḥ śrījaḍānāṃ jānāty anyāsahiṣṇur vitathanijaguṇastotrapāṭheṣv alajjaḥ |  
-āryaḥ kuryān na sevaṃ kulavinayaguṇais tena mūko 'rthanāyāṃ tīkṣṇānāṃ mārgaṇānāṃ bhavati hi purataḥ kṣmāpater lakṣalābhaḥ ||
+āryaḥ kuryān na sevaṃ kulavinayaguṇais tena mūko 'rthanāyāṃ tīkṣṇānāṃ mārgaṇānāṃ bhavati hi purataḥ kṣmāpater lakṣalābhaḥ || 2.25 ||
 
 ity arthapraśaṃsā nāma dvitīyaḥ paricchedaḥ |
 
-### tṛtīyaḥ paricchedaḥ |
+## 3\. tṛtīyaḥ paricchedaḥ |
 
-lalitalalanālīlodañcadvilolavilocano-tpalavanarucāṃ cañcantīnāṃ cayair iva carcitā |  
-surabhisuhṛdaḥ pakṣacchātāvṛteva ca ṣaṭpadaiḥ kusumadhanuṣaḥ śyāmā mūrtis tanotu sukhāni vaḥ ||
+lalitalalanālīlodañcadvilolavilocanotpalavanarucāṃ cañcantīnāṃ cayair iva carcitā |  
+surabhisuhṛdaḥ pakṣacchātāvṛteva ca ṣaṭpadaiḥ kusumadhanuṣaḥ śyāmā mūrtis tanotu sukhāni vaḥ || 3.1 ||
 
 bhramadbhramaraketakīvikasadekapatraprabhāḥ sanīlamaṇināyakā iva vimuktamuktālatāḥ |  
-dṛśaḥ śaśikalā iva pracitapakṣmaleśāṅkitā jayanti hariṇīdṛsām amṛtakālakūṭacchaṭāḥ ||
+dṛśaḥ śaśikalā iva pracitapakṣmaleśāṅkitā jayanti hariṇīdṛsām amṛtakālakūṭacchaṭāḥ || 3.2 ||
 
 kratuṃ dhanānāṃ phalam agryam āhuḥ phalaṃ kratūnām avivādi puṇyam |  
-puṇyasya pūrṇaṃ phalam indraloko dviraṣṭvarṣāḥ striya eva nākaḥ ||
+puṇyasya pūrṇaṃ phalam indraloko dviraṣṭvarṣāḥ striya eva nākaḥ || 3.3 ||
 
 etāḥ santi vadhūvilāsakuṭilā bhrūkārmukaśreṇayaḥ karṇāntāyatapātinaś ca taruṇīnetratribhāgeṣavaḥ |  
-nirdagdho 'ndhakavairiṇā navamanaḥkṣobhābhiyogodbhavāt saṃrambhād avicārya kevalam asau mithyā tapasvī smaraḥ ||
+nirdagdho 'ndhakavairiṇā navamanaḥkṣobhābhiyogodbhavāt saṃrambhād avicārya kevalam asau mithyā tapasvī smaraḥ || 3.4 ||
 
 lajjāvakro manasijadhanur bhrūvilāsena tānvyaś cintāpāṇḍuḥ spṛśati kṛśatāṃ vakrakāntyā śaśāṅkaḥ |  
-yāty evādhaḥ prahasitarucidorlatābhyāṃ mṛṇālī klībaṃ dhatte kuvalayakulaṃ kālimānaṃ kaṭākṣaiḥ ||
+yāty evādhaḥ prahasitarucidorlatābhyāṃ mṛṇālī klībaṃ dhatte kuvalayakulaṃ kālimānaṃ kaṭākṣaiḥ || 3.5 ||
 
 ayomayānāṃ hṛdayeṣu teṣāṃ ko 'py asti nūnaṃ kuliśopadeśaḥ |  
-soḍhāni yaiḥ prauḍhavilāsinīnāṃ karṇāntamuktāni vilocanāni ||
+soḍhāni yaiḥ prauḍhavilāsinīnāṃ karṇāntamuktāni vilocanāni || 3.6 ||
 
 kuvalayamayī lolāpāṅge taraṅgamayī bhruvoḥ śaśiśatamayī vaktre gātre mṛṇālalatāmayī |  
-malayajamayī sparśe tanvī tuṣāramayī smite diśati viṣamaṃ smṛtyā tāpaṃ kim agnimayīva sā ||
+malayajamayī sparśe tanvī tuṣāramayī smite diśati viṣamaṃ smṛtyā tāpaṃ kim agnimayīva sā || 3.7 ||
 
 smaraśaraniśitākṣyāḥ kampayante na keṣāṃ kurava iva kaṭākṣāḥ prauḍhaśalyā manāṃsi |  
-bhvanajanajigīṣotsāhayogāya yeṣām adhicapalatarāṇāṃ niścalā karṇamaitrī ||
+bhvanajanajigīṣotsāhayogāya yeṣām adhicapalatarāṇāṃ niścalā karṇamaitrī || 3.8 ||
 
 stanasthalī hāriṇi sundarīṇāṃ nitambabimbe raśanāsanāthe |  
-dhatte viśeṣābharaṇābhimānalīlānavollekhalipiprapañcam ||
+dhatte viśeṣābharaṇābhimānalīlānavollekhalipiprapañcam || 3.9 ||
 
 kāntāyā vilasadvilāsahasitasvacchāṃśacaścāmaraṃ saṃsaktāv abhiṣekahemakalaśau yac candanāṅkau stanau |  
-yatkārtasvarakānti cāru jaghanaṃ siṃhāsanaṃ bhūbhujāṃ sāmrājyaṃ tad idaṃ jayājayamayaḥ śeṣas tu cintāmayaḥ ||
+yatkārtasvarakānti cāru jaghanaṃ siṃhāsanaṃ bhūbhujāṃ sāmrājyaṃ tad idaṃ jayājayamayaḥ śeṣas tu cintāmayaḥ || 3.10 ||
 
 nāsāditāni vanavāsadṛḍhavratena citrāṇi netracaritāni mṛgair mṛgākṣyāḥ |  
-tatkāntir ujjvalarucivyasanād aho nu hemnā hutāśapatanair api naiva labdhā ||
+tatkāntir ujjvalarucivyasanād aho nu hemnā hutāśapatanair api naiva labdhā || 3.11 ||
 
 abhinavapayodharodgativiṣamasthitihārahaṃsamukhapatitā |  
-śaivalavalīva cāsyās trikakalitā bhāti romalatā ||
+śaivalavalīva cāsyās trikakalitā bhāti romalatā || 3.12 ||
 
 neyaṃ taruṇyās trivalī taraṅgakusaṅginī rājati romarājiḥ |  
-snātvā gato 'syāṃ smarakelivāpyāṃ kalaṅkalekhām apahāya candraḥ ||
+snātvā gato 'syāṃ smarakelivāpyāṃ kalaṅkalekhām apahāya candraḥ || 3.13 ||
 
 karṇe kokilakāminīkalaravaḥ saṃtaptasūcīcayaḥ phullāśokapalāśacampakavanādyuddāmadāvānalaḥ |  
-tanvaṅgyā virahe vasnatasamayaḥ kālaḥ kim anyan nṛṇāṃ dehoccāṭanam eva ṣaṭpadaghaṭāghrāṇātithir manmathaḥ ||
+tanvaṅgyā virahe vasnatasamayaḥ kālaḥ kim anyan nṛṇāṃ dehoccāṭanam eva ṣaṭpadaghaṭāghrāṇātithir manmathaḥ || 3.14 ||
 
 āpāṇḍutā madanakīrtisakhī mukhendau praudhiṃ bibharti virahe harināyatākṣyāḥ |  
-acchinnabāṣpavisarāruṇanetrakoṇa-līnapratāpam iva manmatham udvahantyāḥ ||
+acchinnabāṣpavisarāruṇanetrakoṇalīnapratāpam iva manmatham udvahantyāḥ || 3.15 ||
 
 viyoge tanvaṅgyā hṛdayadamane dainyasadane ghane bhartṛsnehān madanadahane gharyacalane |  
-samāsanne cintācyasanaśamane prāṇagamane tanus tāpamlāne valati nalinīpatraśayane ||
+samāsanne cintācyasanaśamane prāṇagamane tanus tāpamlāne valati nalinīpatraśayane || 3.16 ||
 
 dākṣiṇyapraṇayena pādapatite kānte mayā nekṣite prāṇānāṃ jvalitaḥ pravāsapiśunaḥ śāpānalaḥ paśyasi |  
-etaiḥ saṃbhramakātare kim adhunā mithyāsamāśvāsanaiḥ saṃtāpāya sakhi tvayaiva nanu me manopadeśaḥ kṛtaḥ ||
+etaiḥ saṃbhramakātare kim adhunā mithyāsamāśvāsanaiḥ saṃtāpāya sakhi tvayaiva nanu me manopadeśaḥ kṛtaḥ || 3.17 ||
 
 samāyāte patyau bahutaradinaprāpyapadavīṃ samulaṅghyāvighnāgamanacaturaṃ cārunayanā |  
-svayaṃ harṣodbāṣpā harati turagasyādaravatī rajaḥ skandhālīnaṃ nijavasanakoṇāvahananaiḥ ||
+svayaṃ harṣodbāṣpā harati turagasyādaravatī rajaḥ skandhālīnaṃ nijavasanakoṇāvahananaiḥ || 3.18 ||
 
 vāsaḥ kampaviśṛṅkhalaṃ vitilakaṃ svedodgamādānanaṃ saṃdaṣṭo 'dharapallavaḥ kalayati śvāsoṣmanā mlānatām |  
-dūti tvadvacane śaṭhasya kaṭhinasyāgre gate kuṇṭhatāṃ matsnehād vihitas tvayā kupitayā kleśapraveśaḥ kiyān ||
+dūti tvadvacane śaṭhasya kaṭhinasyāgre gate kuṇṭhatāṃ matsnehād vihitas tvayā kupitayā kleśapraveśaḥ kiyān || 3.19 ||
 
 vyāptāsv aśokajvalanena dikṣu nirantarāpātaśilīmukhāsu |  
-ruddhāsu jālair vanamañjarīṇāṃ naṣṭā gatiḥ pānthakuraṅgakasya ||
+ruddhāsu jālair vanamañjarīṇāṃ naṣṭā gatiḥ pānthakuraṅgakasya || 3.20 ||
 
 vikasati sahakāre duḥsahe karṇikāre madhukaraparihāre sasmite sindhuvāre |  
-ahaha virahabhītyā kāminīṃ kaṇṭhalagnāṃ tyajati navavasante hanta kāpālikaḥ kaḥ ||
+ahaha virahabhītyā kāminīṃ kaṇṭhalagnāṃ tyajati navavasante hanta kāpālikaḥ kaḥ || 3.21 ||
 
 tanvaṅgyā navasaṃgame vyavasite kānte balān mekhalāṃ moktuṃ śvāsavikāsakampavikalāḥ kaṇṭhe luṭhantyaḥ sudhām |  
-mīlatpadmanipīḍitāliraṇitāḥ klībāḥ *((?))*  kiranti kṣaṇaṃ dhanyānāṃ nananeti niḥsahatayā huṃkāragarbhā giraḥ ||
+mīlatpadmanipīḍitāliraṇitāḥ klībāḥ[^1] kiranti kṣaṇaṃ dhanyānāṃ nananeti niḥsahatayā huṃkāragarbhā giraḥ || 3.22 ||
 
 gāḍhāliṅgananiścalāṅgalatikā kāntena ruddhā balād ālambyālakavallariṃ vidadhatā vakrāmbuje cumbanam |  
-kampraprasphuritāruṇādharadalā bālā nimīlyākṣiṇī manye mānasajanmajīvajananaṃ japyaṃ samabhyasyati ||
+kampraprasphuritāruṇādharadalā bālā nimīlyākṣiṇī manye mānasajanmajīvajananaṃ japyaṃ samabhyasyati || 3.23 ||
 
-kenaiva viśikhāḥ sphuracchikhiśikhāśākhāsakhā māninī-maunonmāthapṛthuprathā virahinīniḥśvāsapakṣānilāḥ |  
-sahyante rativallabhasya laṭabhānetrāntatīkṣṇānanā-saṃdaṣṭādharapallavāgrataruṇīsītkāraśūtkāriṇaḥ ||
+kenaiva viśikhāḥ sphuracchikhiśikhāśākhāsakhā māninīmaunonmāthapṛthuprathā virahinīniḥśvāsapakṣānilāḥ |  
+sahyante rativallabhasya laṭabhānetrāntatīkṣṇānanāsaṃdaṣṭādharapallavāgrataruṇīsītkāraśūtkāriṇaḥ || 3.24 ||
 
 āyur dīrghataraṃ tanotu nayanadvandvaṃ kuraṅgīdṛśāṃ kīrtiṃ te smitasaṃtatiḥ stanataṭaśroṇī viśālaśriyam |  
-devasya trijagajjayāya paṭahe datte mṛgākṣīgiror ity utsāhasahe hitāya vihitā jāne jananyāśiṣaḥ ||
+devasya trijagajjayāya paṭahe datte mṛgākṣīgiror ity utsāhasahe hitāya vihitā jāne jananyāśiṣaḥ || 3.25 ||
 
 iti kāmapraśaṃsā nāma tṛtīyaḥ paricchedaḥ |
 
-### caturthaḥ paricchedaḥ
+## 4\. caturthaḥ paricchedaḥ
 
 bhogābhogavilopakopakalahair astokaśokākulaṃ kāmaṃ kāmam akāmadhāmasamayaṃ yogaṃ viyogānugam |  
-rogodgāravikārapākaviṣamaṃ nirmūlya netravyathāḥ sekaṃ mokṣaphalasya saṃśayataror ekaṃ vivekaṃ numaḥ ||
+rogodgāravikārapākaviṣamaṃ nirmūlya netravyathāḥ sekaṃ mokṣaphalasya saṃśayataror ekaṃ vivekaṃ numaḥ || 4.1 ||
 
 udyāne mudhacandrikā śaśimukhīgītaṃ suhṛtsatkathā kasyedaṃ na sukhādhikaṃ sukhasakhīṃ prītiṃ parāṃ varṣati |  
-kiṃ tv etat khalasaṅgasarparasanāmātaṅgakarṇāñcala-prauḍhāpāṅgapataṅgapakṣagaṇikānāgendrajālopamam ||
+kiṃ tv etat khalasaṅgasarparasanāmātaṅgakarṇāñcalaprauḍhāpāṅgapataṅgapakṣagaṇikānāgendrajālopamam || 4.2 ||
 
 bālyaṃ duḥsahamohasaṃhatihataṃ rāgolbaṇaṃ yauvanaṃ vṛddhatvaṃ sakalopabhogakalanāvaikalyaśalyākulam |  
-vairāgyeṇa vinā vinaṣṭavimalālokaṃ saśokaṃ sadā saṃsāre saratāṃ punaḥ punar aho yātaṃ vṛthā jīvitam ||
+vairāgyeṇa vinā vinaṣṭavimalālokaṃ saśokaṃ sadā saṃsāre saratāṃ punaḥ punar aho yātaṃ vṛthā jīvitam || 4.3 ||
 
 dṛṣṭā bālakaceṣṭā yauvanadarpo 'tha vṛddhavairāgyam |  
-sāpi gatā so 'pi gatas tad api gataṃ svapnamāyeyam ||
+sāpi gatā so 'pi gatas tad api gataṃ svapnamāyeyam || 4.4 ||
 
 punaḥpunarjanmasahasrahetur malīmasaḥ snehasamo 'sti nānyaḥ |  
-puṃsaḥ pradīpasya ca yaḥ karoti sevonmukhatvaṃ gṛhasaṃvibhāge ||
+puṃsaḥ pradīpasya ca yaḥ karoti sevonmukhatvaṃ gṛhasaṃvibhāge || 4.5 ||
 
 ākrāntaṃ piśunair narendrabhavanaṃ vidyāgṛhaṃ matsarair āyāsair draviṇaṃ kulaṃ kutanayair nānāvitogaiḥ sukham |  
-sādhutvaṃ khalavañcanāparibhavaiś cintāsahasrair manas tan nāsty eva na yat saroṣakaluṣaṃ nirdoṣa ekaḥ śamaḥ ||
+sādhutvaṃ khalavañcanāparibhavaiś cintāsahasrair manas tan nāsty eva na yat saroṣakaluṣaṃ nirdoṣa ekaḥ śamaḥ || 4.6 ||
 
 bhoge rogabhayaṃ sukhe kṣayabhayaṃ vitte 'gnibhūbhṛdbhayaṃ dāsye svāmibhayaṃ gune khalabhayaṃ vaṃśe kuyoṣidbhayam |  
-māne mlānibhayaṃ jaye ripubhayaṃ kāye kṛtāntād bhayaṃ sarvaṃ nāma bhave bhaved bhayam aho vairāgyam evābhayam ||
+māne mlānibhayaṃ jaye ripubhayaṃ kāye kṛtāntād bhayaṃ sarvaṃ nāma bhave bhaved bhayam aho vairāgyam evābhayam || 4.7 ||
 
 kṛtaṃ śamajalena yair viratatīvratṛṣṇaṃ manaḥ paraṃ bhavaparābhavoddharaṇadhīradhuryair na te |  
-bhajanti jananījanaprasṛtadugdhadhārāghana-stanapraṇayi tat punar daśanaśūnyam āsyaṃ narāḥ ||
+bhajanti jananījanaprasṛtadugdhadhārāghanastanapraṇayi tat punar daśanaśūnyam āsyaṃ narāḥ || 4.8 ||
 
 utsṛjya saṃtoṣasukhāmṛtāni prītyai parārādhanasādhanāni |  
-aho nu mānāni dhanāni puṃsāṃ ghanāni nidrāsukhasādhanāni ||
+aho nu mānāni dhanāni puṃsāṃ ghanāni nidrāsukhasādhanāni || 4.9 ||
 
 vivekasvādhīne vijanagamane janmaśamane vikāre saṃsāre vyasanaparihāre 'pi sukare |  
-puraṃ lajjā sādhoḥ prasavasamaye śoṇitamaye punaḥ pāṇiṃ mūrdhni kṣipati yadi dhātrīti patitaḥ ||
+puraṃ lajjā sādhoḥ prasavasamaye śoṇitamaye punaḥ pāṇiṃ mūrdhni kṣipati yadi dhātrīti patitaḥ || 4.10 ||
 
 āyāsaprasave vicāravirase lajjājugupsāspade rāgāndhā viramanti naiva kupade strībhoganāmni cyutāḥ |  
-cittaṃ nāsti sacetsām api nijākarṣe vimarṣaḥ kṣaṇaṃ ratyanyeṣu paraṅmukhatvam aniśaṃ prāpnoti nāyaṃ janaḥ ||
+cittaṃ nāsti sacetsām api nijākarṣe vimarṣaḥ kṣaṇaṃ ratyanyeṣu paraṅmukhatvam aniśaṃ prāpnoti nāyaṃ janaḥ || 4.11 ||
 
 keśākule raktakaṣāyapaṅkakapālabhāji prakaṭāsthidante |  
-kāyaśmaśāne ramate 'ṅganānāṃ kāmākulaḥ kāmukakākalokaḥ ||
+kāyaśmaśāne ramate 'ṅganānāṃ kāmākulaḥ kāmukakākalokaḥ || 4.12 ||
 
 aho tṛṣṇā veśyā sakalajanatāmohanakarī vidagdhā mugdhānāṃ harati vivaśānāṃ śamadhanam |  
-vipaddīkṣādakṣāsahataralatāraiḥ praṇayinī-kaṭākṣaiḥ kūṭākṣaiḥ kapaṭakuṭilaiḥ kāmakitavaḥ ||
+vipaddīkṣādakṣāsahataralatāraiḥ praṇayinīkaṭākṣaiḥ kūṭākṣaiḥ kapaṭakuṭilaiḥ kāmakitavaḥ || 4.13 ||
 
 bālyaṃ kulīrajananījanakapramohaṃ tadyauvanaṃ kulaṭabhāsubhagopayogam |  
-vṛddhatvam apy upacitaṃ kukalatraputraiḥ satyaṃ na kiṃcid idam atra khacitramitram ||
+vṛddhatvam apy upacitaṃ kukalatraputraiḥ satyaṃ na kiṃcid idam atra khacitramitram || 4.14 ||
 
 na kasya kurvanti śamopadeśaṃ svapnopamāni priyasaṃgatāni |  
-jarānipītani ca yauvanāni kṛtāntadaṣṭāni ca jīvitāni ||
+jarānipītani ca yauvanāni kṛtāntadaṣṭāni ca jīvitāni || 4.15 ||
 
 cintyante yadi nāma rāmanahuṣaśvetādirājarṣayaḥ kiṃ tair yāti viśālakālakalanāmīlatkathākautukaiḥ |  
-gaṇyantāṃ svadṛśaiva bhūrivibhavā dṛṣṭāś ca naṣṭāś ca ye tasmāt sarvam anityatākavalitaṃ jñātvā śamaḥ smaryatām ||
+gaṇyantāṃ svadṛśaiva bhūrivibhavā dṛṣṭāś ca naṣṭāś ca ye tasmāt sarvam anityatākavalitaṃ jñātvā śamaḥ smaryatām || 4.16 ||
 
 yadā lolā lakṣmīḥ kṣitipatiraṇāraṇyahariṇī yadā svapnomeṣā tanughanataḍidyauvanaruciḥ |  
-yadā kālaḥ kāmaṃ janajalajakiñjalkamadhupas tadā saṃsāre 'sminn avibudhamano noparamate ||
+yadā kālaḥ kāmaṃ janajalajakiñjalkamadhupas tadā saṃsāre 'sminn avibudhamano noparamate || 4.17 ||
 
 saṃtoṣāmbhaḥ pibati nibhṛtasvaccham icchāmayūrī bhrāntvā cāntaḥkaraṇahariṇo yāti viśrāntim antaḥ |  
-līnaś cāyaṃ śamatarujale śītale tāpatāntiṃ mīlatkāmas tyajati niyataṃ mattacittadvipendraḥ ||
+līnaś cāyaṃ śamatarujale śītale tāpatāntiṃ mīlatkāmas tyajati niyataṃ mattacittadvipendraḥ || 4.18 ||
 
 yāte bhoge smaraṇapadavīṃ saktanānāviyoge śokaḥ stokaṃ spṛśati na manaḥ sarvathā nirvyathānām |  
-kāle kāle kila kalayatām antavatsarvamantaḥ prāyaḥ kāyakṣayaparicaye niścaye nirbharaṃ naḥ ||
+kāle kāle kila kalayatām antavatsarvamantaḥ prāyaḥ kāyakṣayaparicaye niścaye nirbharaṃ naḥ || 4.19 ||
 
 yātu vyaktiṃ kusumasamayaḥ saṃcayaḥ saurabhāṇāṃ khe khelanto malayanilayāḥ saṃtataṃ vāntu vātāḥ |  
-kāmaḥ kāmaṃ kṣapayatu dhṛtiṃ pakṣmalākṣīkaṭākṣaiḥ śāntiś citte sthirasukhasakhī nirvikāre mamāstu ||
+kāmaḥ kāmaṃ kṣapayatu dhṛtiṃ pakṣmalākṣīkaṭākṣaiḥ śāntiś citte sthirasukhasakhī nirvikāre mamāstu || 4.20 ||
 
 jarānigīrṇe subhagābhimāne mlāne śanair bhūtilatāpratāne |  
-dhanāvadāne śithilābhimāne dhṛtir nidhāne praśamābhidhāne ||
+dhanāvadāne śithilābhimāne dhṛtir nidhāne praśamābhidhāne || 4.21 ||
 
 rāgeṇa sārdhaṃ vayasi prayāte gateṣu bhogeṣu saha spṛhābhiḥ |  
-dehe ca mohena samaṃ pralīne nirargalo 'sāv apavargamārgaḥ ||
+dehe ca mohena samaṃ pralīne nirargalo 'sāv apavargamārgaḥ || 4.22 ||
 
 cittaṃ vātavikāsipāṃsusacivaṃ rūpaṃ dināntātapaṃ bhogaṃ durgatagehabandhacapalaṃ puṣpasmitaṃ yauvanam |  
-svapnaṃ bandhusamāgamaṃ tanum api prasthānapuṇyaprapāṃ nityaṃ cintayatāṃ bhavanti na satāṃ bhūyo bhavagranthayaḥ ||
+svapnaṃ bandhusamāgamaṃ tanum api prasthānapuṇyaprapāṃ nityaṃ cintayatāṃ bhavanti na satāṃ bhūyo bhavagranthayaḥ || 4.23 ||
 
 abhinnārthānarthaḥ suhṛdariparicchedarahitaḥ samāvajñāmānaḥ sadṛśasukhaduḥkhavyatirekaḥ |  
-na maunī nāmaunī vanajalasamānāsanamanā na dainyaṃ nādainyaṃ spṛśati guṇanairguṇyavirataḥ ||
+na maunī nāmaunī vanajalasamānāsanamanā na dainyaṃ nādainyaṃ spṛśati guṇanairguṇyavirataḥ || 4.24 ||
 
 sā dūre haricandanasya na paraṃ hāreṇa kiṃ hāritā no kāntākucamaṇḍalasya sulabhā candre daridre kutaḥ |  
-gīte saṃgatir eva nāsti samatā tasyāṃ na siddhāmadhor nairāśye sahasaiva cetasi kṛte yā prītir ujjṛmbhate ||
+gīte saṃgatir eva nāsti samatā tasyāṃ na siddhāmadhor nairāśye sahasaiva cetasi kṛte yā prītir ujjṛmbhate || 4.25 ||
 
 labdhāvadhiḥ satyasukhāmṛtasya navapramodādbhutapūrṇakāmaḥ |  
-bhārāvatārād iva nirvṛto 'haṃ tyāgena sarvāgrahasaṃgrahāṇām ||
+bhārāvatārād iva nirvṛto 'haṃ tyāgena sarvāgrahasaṃgrahāṇām || 4.26 ||
 
 dhanārjanavicintanaṃ hṛdayaropitāśāvanaṃ vṛthā caraṇaśātanaṃ khalakadaryasaṃsevanam |  
-sadā vyasanaśocanaṃ priyaviyogadīnānanaṃ vihāya gṛhamajjanaṃ vrajati puṇyavān nirjanam ||
+sadā vyasanaśocanaṃ priyaviyogadīnānanaṃ vihāya gṛhamajjanaṃ vrajati puṇyavān nirjanam || 4.27 ||
 
 nāsti svastikaraḥ paraḥ paribhavo dharmātmanāṃ prāṇinām āpattāpaśamakṣamaṃ dhanasamaṃ nānyatkriyājīvitam |  
-saṃsāre param asti no 'tra sukhadaṃ ramyaṃ na rāmānanāt sarvakleśavināśanirvrtirasaḥ ko nāma mokṣāt paraḥ ||
+saṃsāre param asti no 'tra sukhadaṃ ramyaṃ na rāmānanāt sarvakleśavināśanirvrtirasaḥ ko nāma mokṣāt paraḥ || 4.28 ||
 
 caturvargopadeśena kṣemendreṇa yad arjitam |  
-puṇyaṃ tenāstu loko 'yaṃ caturvargasya bhājanam ||
+puṇyaṃ tenāstu loko 'yaṃ caturvargasya bhājanam || 4.29 ||
 
 iti mokṣapraśaṃsā nāma caturthaḥ paricchedaḥ |
 
 samāpto 'yaṃ caturvargasaṃgrahaḥ |
+
+[^1]: (?)

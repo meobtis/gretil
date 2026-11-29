@@ -3,50 +3,34 @@ title: Stūpalakṣaṇakārikāvivecana
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_stUpalakSaNakArikAvivecana
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_stUpalakSaNakArikAvivecana.xml
-source_edition: 'ed. G. Roth, "Edition of the Stūpa-lakṣaṇa-kārikā-vivecanaṃ, Including
-  the prakīrṇaka-caitya-lakṣaṇaṃ, Dharmadūta. Mélanges offerts au Vénérable Thích
-  Huyên-Vi à l''occasion de son soixante-dixième anniversaire, ed. Bhikkhu T. Dhammaratana,
-  Bhikkhu Pāsādika, Paris 1997, pp. 205-231. Cf. 2nd ed. (repr.?) in: Stupa: Cult
-  and Symbolism, Contributions by G. Roth, F.K. Ehrhard, K. Tanaka, Lokesh Chandra,
-  New Delhi 2009 (Śata-piṭaka Series, 624), pp. 34-59.'
+source_edition: 'ed. G. Roth, "Edition of the Stūpa-lakṣaṇa-kārikā-vivecanaṃ, Including the prakīrṇaka-caitya-lakṣaṇaṃ, Dharmadūta. Mélanges offerts au Vénérable Thích Huyên-Vi à l''occasion de son soixante-dixième anniversaire, ed. Bhikkhu T. Dhammaratana, Bhikkhu Pāsādika, Paris 1997, pp. 205-231. Cf. 2nd ed. (repr.?) in: Stupa: Cult and Symbolism, Contributions by G. Roth, F.K. Ehrhard, K. Tanaka, Lokesh Chandra, New Delhi 2009 (Śata-piṭaka Series, 624), pp. 34-59.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
 # Stūpalakṣaṇakārikāvivecana
 
-Stūpa-lakṣaṇa-kārikā-vivecanaṃ
+Stūpa-lakṣaṇa-kārikā-vivecanaṃ including prakīrṇaka-caitya-lakṣaṇaṃ
 
-including
+Ārya-Lokottaravādino yat kṛtir Ācārya-bhadravyūhasya
 
-prakīrṇaka-caitya-lakṣaṇaṃ
-
-Ārya-Lokottaravādino yat kṛtir
-
-Ācārya-bhadravyūhasya
-
-**Slkv p. 208**
-
-siddhaṃ namo buddhāya ||
+**Slkv p. 208** siddhaṃ namo buddhāya ||
 
 Slkv §1  
 prakīrṇakavinaye proktaṃ yal lokottaravādināṃ |  
 yac cānyeṣāṃ nikāyānāṃ sūtrādau stūpalakṣaṇaṃ || 1 ||
 
-darśitaṃ lokanāthena stokaṃ stokaṃ kvacit kvacit |  
-**Slkv p. 209**
-
-sarvan tan se*tum ive*ha bhadravyūhena kathyate || 2 ||
+darśitaṃ lokanāthena stokaṃ stokaṃ kvacit kvacit | **Slkv p. 209** sarvan tan se*tum ive*ha bhadravyūhena kathyate || 2 ||
 
 abhigamye bhuvo bhāge vāstuśuddhe 'pratiṣṭhite |  
 na khabaddhaunnate snigdhe sthāne śucini kārayet || 3 ||
@@ -77,31 +61,24 @@ tisras teṣāṃ tu kartavyā caturthaṃ biṃba ba || 11 ||
 
 Here the text breaks off, as folio 2a,b is missing. From the commentary, I am quoting the fragmentary pieces of the stanzas which were included in the text portion of folio 2a,b.
 
-Slkv §2 adhaś caturthake bhāge ... [12] (§16.6a.2).
+Slkv §2 adhaś caturthake bhāge ... [12] (§16.6a.2). bāhyakoṣṭha ṣaḍ āyāmety ādi ... [13] (§17.6a.4-5). tad anyānukramakṣīṇām iti ... [14] (§17.6a.7).
 
-bāhyakoṣṭha ṣaḍ āyāmety ādi ... [13] (§17.6a.4-5).
-
-tad anyānukramakṣīṇām iti ... [14] (§17.6a.7).
-
-adho vedyā vistāras tad vedikāyā hrasve kṛtam | ... [15] (§18.6b.7).
-
-unnāmena tathā kuryād ity ādi | [16] (§19.7a.l).
-
-tisro vedyaḥ jaṃghāvedikādyāḥ ity ādhyāhāryaṃ | [17] (§19.7a.2).
-
-na nirgacchet yathābiṃbam ity ādi | [18] (§19.7a2-3).
-
+adho vedyā vistāras tad vedikāyā hrasve kṛtam | ... [15] (§18.6b.7).  
+unnāmena tathā kuryād ity ādi | [16] (§19.7a.l).  
+tisro vedyaḥ jaṃghāvedikādyāḥ ity ādhyāhāryaṃ | [17] (§19.7a.2).  
+na nirgacchet yathābiṃbam ity ādi | [18] (§19.7a2-3).  
 karaṇḍake hy udgatety ādi | [19] (§20.7a.4).
 
 **Slkv p. 210**
 
-karaṇḍaś ca tatas tūrikām iti | [20] (§21.7a.7).
-aṇḍakaṃ vaṭayitavyam iti | [21] (§22.7b.l).
-tasyādho bāhyakoṣṭhasyeti | [22] (§23.7b.2).
-tatpātrākāraṃ śāntikām iti | [22a] (§23.7b.3).
-sarvān manāsamaṃ somyam ity ādi | [23] (§23.7b.5).
-tad ūrdhvaṃ bāhyakoṣṭhasyety ādi | [24] (§25.8a.l).
+karaṇḍaś ca tatas tūrikām iti | [20] (§21.7a.7).  
+aṇḍakaṃ vaṭayitavyam iti | [21] (§22.7b.l).  
+tasyādho bāhyakoṣṭhasyeti | [22] (§23.7b.2).  
+tatpātrākāraṃ śāntikām iti | (§23.7b.3).  
+sarvān manāsamaṃ somyam ity ādi | [23] (§23.7b.5).  
+tad ūrdhvaṃ bāhyakoṣṭhasyety ādi | [24] (§25.8a.l).  
 pañcaviṃśatikoṣṭhakam ity ādi | [25] (§27.8a.45).
+
 ś catvāraṃ pudgalā matāḥ |  
 arhanta cakravartis tu pratyekaś ca jino jinaḥ || 26 ||
 
@@ -114,59 +91,36 @@ uṣṇīṣacandrasūryaś ca stambhā ghaṇṭadvayena ca || 28 ||
 svabhāvaṃ kalpavedādīṃ stūpasyāsya tu kathyayet |  
 adharā bhūmi pādāya yāvad ūrdhvaṃ krameṇa tu || 29 ||
 
-Slkv §3
-
-1. dānaṃ pṛthivī
-
-2. śīlan nemi
-
-3. catvāry āryavaṃśā aṅgaṇāṃ
-
-4. catvāry āryasatyāni sopānāni
-
-5. vaiśāradyāni stambhāḥ
-
-6. smṛtyupasthānāni adharā vedī
-
-7. samyakprahāṇāni dvitīyā vedī
-
-**Slkv p. 211**
-
-8. ṛddhipādās tṛtīyā vedī
-
-9. śraddhādīni paṃcendriyāni caturthī jaṃghāvedī
-
-10. śraddhādīni pañcabalāni kaṇṭhakaṃ
-
-11. anityādīni dharmamukhāni catasraḥ puṣpagrahaṇyāḥ
-
-12. anāsravāḥ prathamadhyānabhūmijā prasrabdhisaṃbodhyaṅgaṃ kaṇṭhakaṃ
-
-13. dvitīyatṛtīyadhyānabhūmijā prītiprīti saṃbodhyaṅgaṃ kaṇṭhakavalayaṃ valitakaṃ
-
-14. anāgamyacaturthadhyānādibhūmijā upekṣāvedanā-upekṣāsaṃbodhyaṅgaṃ harmikā
-
-15. smṛtidharmapravicayavīryasamādhisaṃbodhyaṅgāni catvāro lokapālāḥ
-
+Slkv §3  
+1\. dānaṃ pṛthivī  
+2\. śīlan nemi  
+3\. catvāry āryavaṃśā aṅgaṇāṃ  
+4\. catvāry āryasatyāni sopānāni  
+5\. vaiśāradyāni stambhāḥ  
+6\. smṛtyupasthānāni adharā vedī  
+7\. samyakprahāṇāni dvitīyā vedī  
+**Slkv p. 211**  
+8\. ṛddhipādās tṛtīyā vedī  
+9\. śraddhādīni paṃcendriyāni caturthī jaṃghāvedī  
+10\. śraddhādīni pañcabalāni kaṇṭhakaṃ  
+11\. anityādīni dharmamukhāni catasraḥ puṣpagrahaṇyāḥ  
+12\. anāsravāḥ prathamadhyānabhūmijā prasrabdhisaṃbodhyaṅgaṃ kaṇṭhakaṃ  
+13\. dvitīyatṛtīyadhyānabhūmijā prītiprīti saṃbodhyaṅgaṃ kaṇṭhakavalayaṃ valitakaṃ  
+14\. anāgamyacaturthadhyānādibhūmijā upekṣāvedanā-upekṣāsaṃbodhyaṅgaṃ harmikā  
+15\. smṛtidharmapravicayavīryasamādhisaṃbodhyaṅgāni catvāro lokapālāḥ  
 **Slkv p. 212**
 
-16. āryāṣṭāṅgo mārgo yaṣṭiḥ  
-17. kṣīṇāsravabalāni trīṇi cāvenikāni smṛtyupasthānāni trayodaśa cchatravalyāḥ  
-18. uṣṇīṣo mahākaruṇāviśuddhiḥ (Bénisti: tad upari anuttaramahākaruṇāviśuddhyā uṣṇīṣaṃ ||)
+16\. āryāṣṭāṅgo mārgo yaṣṭiḥ  
+17\. kṣīṇāsravabalāni trīṇi cāvenikāni smṛtyupasthānāni trayodaśa cchatravalyāḥ  
+18\. uṣṇīṣo mahākaruṇāviśuddhiḥ (Bénisti: tad upari anuttaramahākaruṇāviśuddhyā uṣṇīṣaṃ ||)
 
-19. vimalā nirvāṇadhātuḥ sitātapatrā
-
-**Slkv p. 213**
-
-20. saṃvṛttisatyaṃ paramārthasatyaṃ candrasūryau
-
-21. āryaratnam idaṃ gāthādvayam satvaviṣayātmagataṃ ghaṇṭādvayaṃ
-
-22. sarvākārajñātājñānaṃ cchatraṃ
-
-23. alobhātmikacetovimukti dhvajaṃ ity api sa bhagavān ity ādi
-
-24. yaśas patākāḥ
+19\. vimalā nirvāṇadhātuḥ sitātapatrā  
+**Slkv p. 213**  
+20\. saṃvṛttisatyaṃ paramārthasatyaṃ candrasūryau  
+21\. āryaratnam idaṃ gāthādvayam satvaviṣayātmagataṃ ghaṇṭādvayaṃ  
+22\. sarvākārajñātājñānaṃ cchatraṃ  
+23\. alobhātmikacetovimukti dhvajaṃ ity api sa bhagavān ity ādi  
+24\. yaśas patākāḥ
 
 prakīrṇakacaityalakṣanaṃ samāptam ||
 
@@ -216,9 +170,7 @@ Slkv §19 unnāmena tathā kuryād ity ādi | tad uktaṃ bhavati | harmikām up
 
 Slkv §20 udakogamanena kṛtāyāṃ nemyāṃ | alpayāṃ vātha vasatyāṃ nemitaḥ | karaṇḍaṃ yathā nādhaḥ pratiset tathordhvāṃ vedīm unnatāṃ kuryāt | yato 'dhaḥ praviṣṭo nādhāya kalpate || karaṇḍakehy udgatety ādi | prādhyānyena ūrdhvavartinyāś caturthyā jaṃghāvedyā hrāsonnāmakaraṇenaiva kumbhasyodgamam adhomarjanañ ca saṃpadyate |
 
-**Slkv p. 219**
-
-Slkv §21 vedītrayasya connāmahrāso yataḥ tasmān nām'; adhoṃgaṇe ca kumbhe hrasvāt tato kuryād ity arthaḥ | yas tu paścād vakṣati | kumbhasyodgamanaṃ tat kumbhasya dṛśyabhāgamātram apekṣati | yatas tatra paramārthato vedyā hrasyonnāmamātropalabhyate | na kumbhasyodgamanam adho nimarjanaṃ veti | karaṇḍaś ca tatas tūrikām iti jaṃghāpuṭāvedyā upari dhānyarāśy ādi saṃsthāne na kumbhaṃ vartulaṃ kuryāt || yataḥ prakīrṇe uktaṃ |
+**Slkv p. 219** Slkv §21 vedītrayasya connāmahrāso yataḥ tasmān nām'; adhoṃgaṇe ca kumbhe hrasvāt tato kuryād ity arthaḥ | yas tu paścād vakṣati | kumbhasyodgamanaṃ tat kumbhasya dṛśyabhāgamātram apekṣati | yatas tatra paramārthato vedyā hrasyonnāmamātropalabhyate | na kumbhasyodgamanam adho nimarjanaṃ veti | karaṇḍaś ca tatas tūrikām iti jaṃghāpuṭāvedyā upari dhānyarāśy ādi saṃsthāne na kumbhaṃ vartulaṃ kuryāt || yataḥ prakīrṇe uktaṃ |
 
 Slkv §22 aṇḍakaṃ vaṭayitavyam iti | navadhā vibhajitety ādi koṣṭhavibhāgakārikādvayaṃ sugamaṃ | bāhyakoṣṭhadvayonmānavedyāsanād udgato vartulārdhapauṣṭiko dhānyarāśisaṃsthāno na tu tribhāgocchritaḥ | śivasthalatvād iti ||
 
@@ -240,14 +192,6 @@ after this follows the Newārī note of a Nepalese librarian.
 
 Slkv §29 śrī syaṃguyāyita siyā jetanaku 35 aṃgu liḍā 5 yavanhasa 7 saaṃkanaghāva || ghātasaku 9 ku 5 ghalasaku 3 umaḍe thaṃthu ucaku 18 aṃ 5 yavanhana pramāneti madhyamādi kramena ||
 
-On the top drawsheet, there are the following lines:
+On the top drawsheet, there are the following lines: 1 x x x x x pralase tīsijya pu manasīyā tachosathu se kho thu teya u(?)paritā na nesaṃ 2 ālayana || etad dharma x x x chela x x x x x || tad anantara draṃma (dharmma) likya buna āleyana ||
 
-1 x x x x x pralase tīsijya pu manasīyā tachosathu se kho thu teya u(?)paritā na nesaṃ
-
-2 ālayana || etad dharma x x x chela x x x x x || tad anantara draṃma (dharmma) likya
-
-buna āleyana ||
-
-stupalakṣaṇakārikāyāṃ vivecanaṃ vudja (?)
-
-2 saṃvat
+stupalakṣaṇakārikāyāṃ vivecanaṃ vudja (?) 2 saṃvat

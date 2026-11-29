@@ -3,19 +3,18 @@ title: Caurapañcāśikā
 category: Poetry / Kavya
 section: Poetry / Kavya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_bilhaNa-caurapaJcAzikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bilhaNa-caurapaJcAzikA.xml
 author: Bilhaṇa
-source_edition: 'S.N. Tadpatrikar. Poona : Oriental Book Agency, 1966 (Poona Oriental
-  Series, 86)'
+source_edition: 'S.N. Tadpatrikar. Poona : Oriental Book Agency, 1966 (Poona Oriental Series, 86)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Kāvya
 ---
@@ -23,257 +22,307 @@ keywords:
 # Caurapañcāśikā
 
 adyāpi tāṃ kanakacampakadāmagaurīṃ phullāravindavadanāṃ tanuromarājīm  
-suptotthitāṃ madanavihvalalālasāṅgīṃ vidyāṃ pramādaguṇitām iva cintayāmi //
+suptotthitāṃ madanavihvalalālasāṅgīṃ vidyāṃ pramādaguṇitām iva cintayāmi // 1 //[^1]
 
- *(adya api tāṃ kanaka-campakadāma-gaurīṃ phulla-aravinda-vadanāṃ tanu-roma-rājīm  
-supta-utthitāṃ madana-vihvala-lālasa-aṅgīṃ vidyāṃ pramāda-guṇitām iva cintayāmi //)* 
 adyāpi tāṃ śaśimukhīṃ navayauvanāḍhyāṃ pīnastanīṃ punar ahaṃ yadi gaurakāntim  
-paśyāmi manmathaśarānalapīḍitāṅgīṃ gātrāṇi saṃprati karomi suśītalāni //
+paśyāmi manmathaśarānalapīḍitāṅgīṃ gātrāṇi saṃprati karomi suśītalāni // 2 //[^2]
 
- *(adya api tāṃ śaśi-mukhīṃ nava-yauvana-āḍhyāṃ pīna-stanīṃ punar ahaṃ yadi gaura-kāntim  
-paśyāmi manmatha-śara-anala-pīḍita-aṅgīṃ gātrāṇi saṃprati karomi suśītalāni //)* 
 adyāpi tāṃ yadi punaḥ kamalāyatākṣīṃ paśyāmi pīvarapayodharabhārakhinnām  
-saṃpīḍya bāḥuyugalena pibāmi vaktram unmattavan madhukaraḥ kamalaṃ yatheṣṭam //
+saṃpīḍya bāḥuyugalena pibāmi vaktram unmattavan madhukaraḥ kamalaṃ yatheṣṭam // 3 //[^3]
 
- *(adya api tāṃ yadi punaḥ kamala-āyata-akṣīṃ paśyāmi pīvara-payodhara-bhārakhinnām  
-saṃpīḍya bāḥu-yugalena pibāmi vaktram unmatta-van madhukaraḥ kamalaṃ yatha īṣṭam //)* 
 adyāpi tāṃ nidhuvanaklamaniḥsahāṅgīm āpāṇḍugaṇḍapatitālakakuntalālim  
-pracchannapāpakṛtamantharam āvahantīṃ kaṇṭhāvasaktabāhulatāṃ smarāmi //
+pracchannapāpakṛtamantharam āvahantīṃ kaṇṭhāvasaktabāhulatāṃ smarāmi // 4 //[^4]
 
- *(adya api tāṃ nidhuvana-klama-niḥsaha-aṅgīm ā-pāṇḍu-gaṇḍa-patita-alaka-kuntala-ālim  
-pracchanna-pāpa-kṛta-mantharam āvahantīṃ kaṇṭha-avasakta-bāhu-latāṃ smarāmi //)* 
 adyāpi tāṃ suratajāgaraghūrṇamāna tiryagvalattaralatārakam āyatākṣīm  
-śṛṅgārasārakamalākararājahaṃsīṃ vrīḍāvinamravadanām uṣasi smarāmi //
+śṛṅgārasārakamalākararājahaṃsīṃ vrīḍāvinamravadanām uṣasi smarāmi // 5 //[^5]
 
- *(adya api tāṃ surata-jāgara-ghūrṇamāna tiryag-valat-tarala-tārakam āyatākṣīm  
-śṛṅgāra-sāra-kamala-ākara-rāja-haṃsīṃ vrīḍā-vinamra-vadanām uṣasi smarāmi //)* 
 adyāpi tāṃ yadi punaḥ śravaṇāyatākṣīṃ paśyāmi dīrghavirahajvaritāṅgayaṣṭim  
-aṅgair ahaṃ samupaguhya tato 'tigāḍhaṃ nonmīlayāmi nayane na ca tāṃ tyajāmi //
+aṅgair ahaṃ samupaguhya tato 'tigāḍhaṃ nonmīlayāmi nayane na ca tāṃ tyajāmi // 6 //[^6]
 
- *(adya api tāṃ yadi punaḥ śravaṇa-āyata-akṣīṃ paśyāmi dīrgha-viraha-jvarita-aṅga-yaṣṭim  
-aṅgair ahaṃ samupaguhya tato 'tigāḍhaṃ na unmīlayāmi nayane na ca tāṃ tyajāmi //)* 
 adyāpi tāṃ suratatāṇḍavasūtradhārīṃ pūrṇendusundaramukhīṃ madavihvalāṅgīm  
-tanvīṃ viśālajaghanastanabhāranamrāṃ vyālolakuntalakalāpavatīṃ smarāmi //
+tanvīṃ viśālajaghanastanabhāranamrāṃ vyālolakuntalakalāpavatīṃ smarāmi // 7 //[^7]
 
- *(adya api tāṃ surata-tāṇḍava-sūtra-dhārīṃ pūrṇa-indu-sundara-mukhīṃ mada-vihvala-aṅgīm  
-tanvīṃ viśāla-jaghana-stana-bhāra-namrāṃ vyālola-kuntala-kalāpavatīṃ smarāmi //)* 
 adyāpi tāṃ masṛṇacandanapaṅkamiśrakastūrikāparimalotthavisarpigandhām  
-anyonyacañcupuṭacumbanalagnapakṣma yugmābhirāmanayanāṃ śayane smarāmi //
+anyonyacañcupuṭacumbanalagnapakṣma yugmābhirāmanayanāṃ śayane smarāmi // 8 //[^8]
 
- *(adya api tāṃ masṛṇa-candana-paṅka-miśrakastūrikā-parimala-uttha-visarpi-gandhām  
-anyonya-cañcu-puṭa-cumbana-lagna-pakṣma yugma-abhirāma-nayanāṃ śayane smarāmi //)* 
 adyāpi tāṃ nidhuvane madhupānaraktām līlādharāṃ kṛśatanuṃ capalāyatākṣīm  
-kāśmīrapaṅkamṛganābhikṛtāṅgarāgāṃ karpūrapūgaparipūrṇamukhīṃ smarāmi //
+kāśmīrapaṅkamṛganābhikṛtāṅgarāgāṃ karpūrapūgaparipūrṇamukhīṃ smarāmi // 9 //[^9]
 
- *(adya api tāṃ nidhuvane madhu-pāna-raktām līlā-adharāṃ kṛśa-tanuṃ capala-āyata-akṣīm  
-kāśmīra-paṅka-mṛganābhi-kṛta-aṅga-rāgāṃ karpūra-pūga-paripūrṇa-mukhīṃ smarāmi //)* 
 adyāpi tat+kanakagaurakṛtāṅgarāgaṃ prasvedabinduvitataṃ vadanaṃ priyāyāḥ  
-ante smarāmi ratikhedavilolanetraṃ rāhūparāgaparimuktam ivendubimbam //
+ante smarāmi ratikhedavilolanetraṃ rāhūparāgaparimuktam ivendubimbam // 10 //[^10]
 
- *(adya api tat+kanaka-gaura-kṛta-aṅga-rāgaṃ prasveda-bindu-vitataṃ vadanaṃ priyāyāḥ  
-ante smarāmi rati-kheda-vilola-netraṃ rāhu-uparāga-parimuktam iva indu-bimbam //)* 
 adyāpi tanmanasi saṃparivartate me rātrau mayi kṣutavati kṣitipālaputryā  
-jīveti maṅgalavacaḥ parihṛtya kopāt karṇe kṛtaṃ kanakapatram anālapantyā //
+jīveti maṅgalavacaḥ parihṛtya kopāt karṇe kṛtaṃ kanakapatram anālapantyā // 11 //[^11]
 
- *(adya api tan-manasi saṃparivartate me rātrau mayi kṣutavati kṣiti-pāla-putryā  
-jīveti maṅgala-vacaḥ parihṛtya kopāt karṇe kṛtaṃ kanaka-patram anālapantyā //)* 
 adyāpi tat+kanakakuṇḍalaghṛṣṭagaṇḍam āsyaṃ smarāmi viparītaratābhiyoge  
-āndolanaśramajalasphuṭasāndrabindu muktāphalaprakaravicchuritaṃ priyāyāḥ //
+āndolanaśramajalasphuṭasāndrabindu muktāphalaprakaravicchuritaṃ priyāyāḥ // 12 //[^12]
 
- *(adya api tat+kanaka-kuṇḍala-ghṛṣṭa-gaṇḍam āsyaṃ smarāmi viparīta-rata-abhiyoge  
-āndolana-śrama-jala-sphuṭa-sāndra-bindu muktāphala-prakara-vicchuritaṃ priyāyāḥ //)* 
 adyāpi tatpraṇayabhaṅgagurudṛṣṭipātaṃ tasyāḥ smarāmi rativibhramagātrabhaṅgam  
-vastrāñcalaskhalatacārupayodharāntaṃ dantacchadaṃ daśanakhaṇḍanamaṇḍanaṃ ca //
+vastrāñcalaskhalatacārupayodharāntaṃ dantacchadaṃ daśanakhaṇḍanamaṇḍanaṃ ca // 13 //[^13]
 
- *(adya api tat-praṇaya-bhaṅga-guru-dṛṣṭi-pātaṃ tasyāḥ smarāmi rati-vibhrama-gātra-bhaṅgam  
-vastra-añcala-skhalata-cāru-payodhara-antaṃ danta-cchadaṃ daśana-khaṇḍana-maṇḍanaṃ ca //)* 
 adyāpy aśokanavapallavaraktahastāṃ muktāphalapracayacumbitacūcukāgrām  
-antaḥ smitocchvasitapāṇḍuragaṇḍabhittiṃ tāṃ vallabhāmalasahaṃsagatiṃ smarāmi //
+antaḥ smitocchvasitapāṇḍuragaṇḍabhittiṃ tāṃ vallabhāmalasahaṃsagatiṃ smarāmi // 14 //[^14]
 
- *(adya apy aśoka-nava-pallava-rakta-hastāṃ muktāphala-pracaya-cumbita-cūcuka-agrām  
-antaḥ smita-ucchvasita-pāṇḍura-gaṇḍa-bhittiṃ tāṃ vallabha-amala-sa-haṃsa-gatiṃ smarāmi //)* 
 adyāpi tat+kanakareṇughanorudeśe nyastaṃ smarāmi nakharakṣatalakṣma tasyāḥ  
-ākṛṣṭahemarucirāmbaram utthitāyā lajjāvaśāt karaghṛtaṃ ca tato vrajantyāḥ //
+ākṛṣṭahemarucirāmbaram utthitāyā lajjāvaśāt karaghṛtaṃ ca tato vrajantyāḥ // 15 //[^15]
 
- *(adya api tat+kanaka-reṇu-ghana-ūru-deśe nyastaṃ smarāmi nakhara-kṣata-lakṣma tasyāḥ  
-ākṛṣṭa-hema-rucira-ambaram utthitāyā lajjā-vaśāt kara-ghṛtaṃ ca tato vrajantyāḥ //)* 
 adyāpi tāṃ vidhṛtakajjalalolanetrāṃ pṛthvīṃ prabhūtakusumākulakeśapāśām  
-sindūrasaṃlulitamauktikadantakāntim ābaddhahemakaṭakāṃ rahasi smarāmi //
+sindūrasaṃlulitamauktikadantakāntim ābaddhahemakaṭakāṃ rahasi smarāmi // 16 //[^16]
 
- *(adya api tāṃ vidhṛta-kajjala-lola-netrāṃ pṛthvīṃ prabhūta-kusuma-ākula-keśa-pāśām  
-sindūra-saṃlulita-mauktika-danta-kāntim ābaddha-hema-kaṭakāṃ rahasi smarāmi //)* 
 adyāpi tāṃ galitabandhanakeśapāśāṃ srastasrajaṃ smitasudhāmadhurādharauṣṭhīm  
-pīnonnatastanayugoparicārucumban+ muktāvalīṃ rahasi loladṛśam smarāmi //
+pīnonnatastanayugoparicārucumban+ muktāvalīṃ rahasi loladṛśam smarāmi // 17 //[^17]
 
- *(adya api tāṃ galita-bandhana-keśa-pāśāṃ srasta-srajaṃ smita-sudhā-madhura-adhara-oṣṭhīm  
-pīna-unnata-stana-yuga-upari-cāru-cumban+ mukta-āvalīṃ rahasi lola-dṛśam smarāmi //)* 
 adyāpi tāṃ dhavalaveśmani ratnadīpa mālāmayūkhapaṭalair dalitāndhakāre  
-prāptodyame rahasi saṃmukhadarśanārthaṃ lajjābhayārthanayanām anucintayāmi //
+prāptodyame rahasi saṃmukhadarśanārthaṃ lajjābhayārthanayanām anucintayāmi // 18 //[^18]
 
- *(adya api tāṃ dhavala-veśmani ratna-dīpa mālā-mayūkha-paṭalair dalita-andha-kāre  
-prāpta-udyame rahasi saṃmukha-darśana-arthaṃ lajjā-bhaya-artha-nayanām anucintayāmi //)* 
 adyāpi tāṃ virahavahninipīḍitāṅgīṃ tanvīṃ kuraṅganayanāṃ surataikapātrīm  
-nānāvicitrakṛtamaṇḍanam āvahantīṃ tāṃ rājahaṃsagamanāṃ sudatīṃ smarāmi //
+nānāvicitrakṛtamaṇḍanam āvahantīṃ tāṃ rājahaṃsagamanāṃ sudatīṃ smarāmi // 19 //[^19]
 
- *(adya api tāṃ viraha-vahni-nipīḍita-aṅgīṃ tanvīṃ kuraṅga-nayanāṃ surata-eka-pātrīm  
-nānā-vicitra-kṛta-maṇḍanam āvahantīṃ tāṃ rāja-haṃsa-gamanāṃ su-datīṃ smarāmi //)* 
 adyāpi tāṃ vihasitāṃ kucabhāranamrāṃ muktākalāpadhavalīkṛtakaṇṭhadeśām  
-tat+kelimandaragirau kusumāyudhasya kāntāṃ smarāmi rucirojjvalapuṣpaketum //
+tat+kelimandaragirau kusumāyudhasya kāntāṃ smarāmi rucirojjvalapuṣpaketum // 20 //[^20]
 
- *(adya api tāṃ vihasitāṃ kuca-bhāra-namrāṃ muktā-kalāpa-dhavalī-kṛta-kaṇṭha-deśām  
-tat+keli-mandara-girau kusuma-āyudhasya kāntāṃ smarāmi rucira-ujjvala-puṣpa-ketum //)* 
 adyāpi tāṃ cāṭuśatadurlalitocitārthaṃ tasyāḥ smarāmi surataklamavihvalāyāḥ  
-avyaktaniḥsvanitakātarakathyamāna saṃkīrṇavarṇaruciraṃ vacanaṃ priyāyāḥ //
+avyaktaniḥsvanitakātarakathyamāna saṃkīrṇavarṇaruciraṃ vacanaṃ priyāyāḥ // 21 //[^21]
 
- *(adya api tāṃ cāṭu-śata-durlalita-ucita-arthaṃ tasyāḥ smarāmi surata-klama-vihvalāyāḥ  
-avyakta-niḥsvanita-kātara-kathyamāna saṃkīrṇa-varṇa-ruciraṃ vacanaṃ priyāyāḥ //)* 
 adyāpi tāṃ surataghūrṇanimīlitākṣīṃ srastāṅgayaṣṭigalitāṃśukakeśapāśām  
-śṛṅgāravāriruhakānanarājahaṃsīṃ janmāntare 'pi nidhane 'py anucintayāmi //
+śṛṅgāravāriruhakānanarājahaṃsīṃ janmāntare 'pi nidhane 'py anucintayāmi // 22 //[^22]
 
- *(adya api tāṃ surata-ghūrṇa-nimīlita-akṣīṃ srasta-aṅga-yaṣṭi-galita-aṃśuka-keśa-pāśām  
-śṛṅgāra-vāri-ruha-kānana-rāja-haṃsīṃ janma-antare 'pi nidhane 'py anucintayāmi //)* 
 adyāpi tāṃ praṇayinīṃ mṛgaśāvakākṣīṃ pīyūṣapurṇakucakumbhayugaṃ vahantīm  
-paśyāmy ahaṃ yadi punar divasāvasāne svargāpavarganararājasukhaṃ tyajāmi //
+paśyāmy ahaṃ yadi punar divasāvasāne svargāpavarganararājasukhaṃ tyajāmi // 23 //[^23]
 
- *(adya api tāṃ praṇayinīṃ mṛga-śāvaka-akṣīṃ pīyūṣa-purṇa-kuca-kumbha-yugaṃ vahantīm  
-paśyāmy ahaṃ yadi punar divasa-avasāne svarga-apavarga-nara-rāja-sukhaṃ tyajāmi //)* 
 adyāpi tāṃ kṣititale varakāminīnāṃ sarvāṅgasundaratayā prathamaikarekhām  
-śṛṅgāranāṭakarasottamapānapātrīṃ kāntāṃ smarāmi kusumāyudhabāṇakhinnām //
+śṛṅgāranāṭakarasottamapānapātrīṃ kāntāṃ smarāmi kusumāyudhabāṇakhinnām // 24 //[^24]
 
- *(adya api tāṃ kṣiti-tale vara-kāminīnāṃ sarva-aṅga-sundaratayā prathama-eka-rekhām  
-śṛṅgāra-nāṭaka-rasa-uttama-pāna-pātrīṃ kāntāṃ smarāmi kusuma-āyudha-bāṇa-khinnām //)* 
 adyāpi tāṃ stimitavastram ivāṅgalagnāṃ prauḍhapratāpamadanānalataptadeham  
-bālām anāthaśaraṇām anukampanīyāṃ prāṇādhikāṃ kṣaṇam ahaṃ na hi vismarāmi //
+bālām anāthaśaraṇām anukampanīyāṃ prāṇādhikāṃ kṣaṇam ahaṃ na hi vismarāmi // 25 //[^25]
 
- *(adya api tāṃ stimita-vastram iva aṅga-lagnāṃ prauḍha-pratāpa-madana-anala-tapta-deham  
-bālām anātha-śaraṇām anukampanīyāṃ prāṇādhikāṃ kṣaṇam ahaṃ na hi vismarāmi //)* 
 adyāpi tāṃ prathamato varasundarīṇāṃ snehaikapātraghaṭitām avanīśaputrīm  
-haṃhojanā mama viyogahutāśano 'yaṃ soḍhuṃ na śakyateti praticintayāmi //
+haṃhojanā mama viyogahutāśano 'yaṃ soḍhuṃ na śakyateti praticintayāmi // 26 //[^26]
 
- *(adya api tāṃ prathamato vara-sundarīṇāṃ sneha-eka-pātra-ghaṭitām avanī-īśa-putrīm  
-haṃhojanā mama viyoga-huta-aśano 'yaṃ soḍhuṃ na śakyata iti praticintayāmi //)* 
 adyāpi vismayakarīṃ tridaśān vihāya buddhir balāc calati me kim ahaṃ karomi  
-jānann api pratimuhūrtam ihāntakāle kānteti vallabhatareti mameti dhīrā //
+jānann api pratimuhūrtam ihāntakāle kānteti vallabhatareti mameti dhīrā // 27 //[^27]
 
- *(adya api vismaya-karīṃ tridaśān vihāya buddhir balāc calati me kim ahaṃ karomi  
-jānann api pratimuhūrtam iha anta-kāle kānta īti vallabhatara īti mama iti dhīrā //)* 
 adyāpi tāṃ gamanam ity uditaṃ madīyaṃ śrutvaiva bhīruhariṇīm iva cañcalākṣīm  
-vācaḥ skhaladvigaladāśrujalākulākṣīṃ saṃcintayāmi guruśokavinamravaktrām //
+vācaḥ skhaladvigaladāśrujalākulākṣīṃ saṃcintayāmi guruśokavinamravaktrām // 28 //[^28]
 
- *(adya api tāṃ gamanam ity uditaṃ madīyaṃ śrutva aiva bhīru-hariṇīm iva cañcala-akṣīm  
-vācaḥ skhalad-vigalad-āśru-jala-ākula-akṣīṃ saṃcintayāmi guru-śoka-vinamra-vaktrām //)* 
 adyāpi tāṃ sunipuṇaṃ yatatā mayāpi dṛṣṭaṃ na yat sadṛśatovadanaṃ kadācit  
-saundaryanirjitarati dvijarājakānti kāntām ihātivimalatvamahāguṇena //
+saundaryanirjitarati dvijarājakānti kāntām ihātivimalatvamahāguṇena // 29 //[^29]
 
- *(adya api tāṃ sunipuṇaṃ yatatā maya āpi dṛṣṭaṃ na yat sadṛśato-vadanaṃ kadā-cit  
-saundarya-nirjita-rati dvija-rāja-kānti kāntām iha ativimalatva-mahā-guṇena //)* 
 adyāpi tāṃ kṣaṇaviyogaviṣopameyāṃ saṅge punar bahutarām amṛtābhiṣekām  
-tāṃ jīvadhāraṇakarīṃ madanātapatrām udvattakeśanivahāṃ sudatīṃ smarāmi //
+tāṃ jīvadhāraṇakarīṃ madanātapatrām udvattakeśanivahāṃ sudatīṃ smarāmi // 30 //[^30]
 
- *(adya api tāṃ kṣaṇa-viyoga-viṣa-upameyāṃ saṅge punar bahutarām amṛta-abhiṣekām  
-tāṃ jīva-dhāraṇa-karīṃ madana-ātapatrām udvatta-keśa-nivahāṃ su-datīṃ smarāmi //)* 
 adyāpi vāsagṛhato mayi nīyamane durvārabhīṣaṇakarair yamadūtakalpair  
-kiṃ kiṃ tayā bahuvidhaṃ na kṛtaṃ madarthe vaktuṃ na pāryateti vyathate mano me //
+kiṃ kiṃ tayā bahuvidhaṃ na kṛtaṃ madarthe vaktuṃ na pāryateti vyathate mano me // 31 //[^31]
 
- *(adya api vāsa-gṛhato mayi nīyamane durvāra-bhīṣaṇa-karair yama-dūta-kalpair  
-kiṃ kiṃ tayā bahuvidhaṃ na kṛtaṃ mad-arthe vaktuṃ na pāryata iti vyathate mano me //)* 
 adyāpi me niśi divā hṛdayaṃ dunoti pūrṇendusundaramukhaṃ mama vallabhāyāḥ  
-lāvaṇyanirjitaratikṣatikāmadarpaṃ bhūyaḥ puraḥ pratipadaṃ na vilokyate yat //
+lāvaṇyanirjitaratikṣatikāmadarpaṃ bhūyaḥ puraḥ pratipadaṃ na vilokyate yat // 32 //[^32]
 
- *(adya api me niśi divā hṛdayaṃ dunoti pūrṇa-indu-sundara-mukhaṃ mama vallabhāyāḥ  
-lāvaṇya-nirjita-rati-kṣati-kāma-darpaṃ bhūyaḥ puraḥ pratipadaṃ na vilokyate yat //)* 
 adyāpi tām avahitāṃ manasācalena saṃcintayāmi yuvatīṃ mama jīvitāśām  
-nānyopabhuktanavayauvanabhārasārāṃ janmāntare 'pi mama saiva gatir yathā syāt //
+nānyopabhuktanavayauvanabhārasārāṃ janmāntare 'pi mama saiva gatir yathā syāt // 33 //[^33]
 
- *(adya api tām avahitāṃ manasa ācalena saṃcintayāmi yuvatīṃ mama jīvita-āśām  
-na anya-upabhukta-nava-yauvana-bhāra-sārāṃ janma-antare 'pi mama sa aiva gatir yathā syāt //)* 
 adyāpi tadvadanapaṅkajagandhalubdha bhrāmyaddvirephacayacumbitagaṇḍadeśām  
-līlāvadhūtakarapallavakaṅkaṇānāṃ kvāṇo vimūrcchati manaḥ sutarāṃ madīyam //
+līlāvadhūtakarapallavakaṅkaṇānāṃ kvāṇo vimūrcchati manaḥ sutarāṃ madīyam // 34 //[^34]
 
- *(adya api tad-vadana-paṅkaja-gandha-lubdha bhrāmyad-dvirepha-caya-cumbita-gaṇḍa-deśām  
-līlā-avadhūtakara-pallava-kaṅkaṇānāṃ kvāṇo vimūrcchati manaḥ sutarāṃ madīyam //)* 
 adyāpi tāṃ nakhapadaṃ stanamaṇḍale yad dattaṃ mayāsyamadhupānavimohitena  
-udbhinnaromapulakair bahubhiḥ samantāj jāgarti rakṣati vilokayati smarāmi //
+udbhinnaromapulakair bahubhiḥ samantāj jāgarti rakṣati vilokayati smarāmi // 35 //[^35]
 
- *(adya api tāṃ nakha-padaṃ stana-maṇḍale yad dattaṃ mayā āsya-madhu-pāna-vimohitena  
-udbhinna-roma-pulakair bahubhiḥ samantāj jāgarti rakṣati vilokayati smarāmi //)* 
 adyāpi kopavimukhīkṛtagantukāmā noktaṃ vacaḥ pratidadāti yadaiva vaktram  
-cumbāmi roditi bhṛśaṃ patito 'smi pāde dāsas tava priyatame bhaja maṃ smarāmi //
+cumbāmi roditi bhṛśaṃ patito 'smi pāde dāsas tava priyatame bhaja maṃ smarāmi // 36 //[^36]
 
- *(adya api kopa-vimukhī-kṛta-gantu-kāmā na uktaṃ vacaḥ pratidadāti yada aiva vaktram  
-cumbāmi roditi bhṛśaṃ patito 'smi pāde dāsas tava priyatame bhaja maṃ smarāmi //)* 
 adyāpi dhavati manaḥ kim ahaṃ karomi sārdhaṃ sakhībhir api vāsagṛhaṃ sukānte  
-kāntāṅgasaṃgaparihāsavicitranṛtye krīḍābhirāmeti yātu madīyakālaḥ //
+kāntāṅgasaṃgaparihāsavicitranṛtye krīḍābhirāmeti yātu madīyakālaḥ // 37 //[^37]
 
- *(adya api dhavati manaḥ kim ahaṃ karomi sārdhaṃ sakhībhir api vāsa-gṛhaṃ sukānte  
-kāntā-aṅga-saṃga-parihāsa-vicitra-nṛtye krīḍā-abhirāma iti yātu madīya-kālaḥ //)* 
 adyāpi tāṃ jagati varṇayituṃ na kaś cic chaknoty adṛṣṭasadṛśīṃ ca parigrahaṃ me  
-dṛṣṭaṃ tayor sadṛśayor khalu yena rūpaṃ śakto bhaved yadi saiva naro na cānyaḥ //
+dṛṣṭaṃ tayor sadṛśayor khalu yena rūpaṃ śakto bhaved yadi saiva naro na cānyaḥ // 38 //[^38]
 
- *(adya api tāṃ jagati varṇayituṃ na kaś cic chaknoty adṛṣṭa-sadṛśīṃ ca parigrahaṃ me  
-dṛṣṭaṃ tayor sadṛśayor khalu yena rūpaṃ śakto bhaved yadi sa eva naro na ca anyaḥ //)* 
 adyāpi tāṃ na khalu vedmi kim īśapatnī śāpaṃ gatā surapater atha kṛṣṇalakṣmī  
-dhātraiva kiṃ nu jagataḥ parimohanāya sā nirmitā yuvatiratnadidṛkṣayā vā //
+dhātraiva kiṃ nu jagataḥ parimohanāya sā nirmitā yuvatiratnadidṛkṣayā vā // 39 //[^39]
 
- *(adya api tāṃ na khalu vedmi kim īśa-patnī śāpaṃ gatā sura-pater atha kṛṣṇa-lakṣmī  
-dhātra aiva kiṃ nu jagataḥ parimohanāya sā nirmitā yuvati-ratna-didṛkṣayā vā //)* 
 adyāpi tannayanakajjalam ujjvalāsyaṃ viśrāntakarṇayugalaṃ parihāsahetor  
-paśye tavātmani navīnapayodharābhyāṃ kṣīṇāṃ vapur yadi vinaśyati no na doṣaḥ //
+paśye tavātmani navīnapayodharābhyāṃ kṣīṇāṃ vapur yadi vinaśyati no na doṣaḥ // 40 //[^40]
 
- *(adya api tan-nayana-kajjalam ujjvala-āsyaṃ viśrānta-karṇa-yugalaṃ parihāsa-hetor  
-paśye tavā atmani navīna-payodharābhyāṃ kṣīṇāṃ vapur yadi vinaśyati no na doṣaḥ //)* 
 adyāpi nirmalaśaracchaśigaurakānti ceto muner api haret kim utāsmadīyam  
-vaktraṃ sudhāmayam ahaṃ yadi tat prapadye cumban pibāmy avirataṃ vyadhate mano me //
+vaktraṃ sudhāmayam ahaṃ yadi tat prapadye cumban pibāmy avirataṃ vyadhate mano me // 41 //[^41]
 
- *(adya api nirmala-śarac-chaśi-gaura-kānti ceto muner api haret kim uta asmadīyam  
-vaktraṃ sudhā-mayam ahaṃ yadi tat prapadye cumban pibāmy avirataṃ vyadhate mano me //)* 
 adyāpi tat+kamalareṇusugandhagandhi tatpremavāri makaradhvajapātakāri  
-prāpnomy ahaṃ yadi punaḥ surataikatīrthaṃ prāṇāṃs tyajāmī niyataṃ tadavāptihetor //
+prāpnomy ahaṃ yadi punaḥ surataikatīrthaṃ prāṇāṃs tyajāmī niyataṃ tadavāptihetor // 42 //[^42]
 
- *(adya api tat+kamala-reṇu-sugandha-gandhi tat-prema-vāri makara-dhvaja-pāta-kāri  
-prāpnomy ahaṃ yadi punaḥ surata-eka-tīrthaṃ prāṇāṃs tyajāmī niyataṃ tad-avāpti-hetor //)* 
 adyāpy aho jagati sundaralakṣapūrṇe 'nyānyam uttamaguṇādhikasaṃprapanne  
-anyābhir apy upamituṃ na mayā ca śakyaṃ rūpaṃ tadīyam iti me hṛdaye vitarkaḥ //
+anyābhir apy upamituṃ na mayā ca śakyaṃ rūpaṃ tadīyam iti me hṛdaye vitarkaḥ // 43 //[^43]
 
- *(adya apy aho jagati sundara-lakṣa-pūrṇe 'nya-anyam uttama-guṇa-adhika-saṃprapanne  
-anyābhir apy upamituṃ na mayā ca śakyaṃ rūpaṃ tadīyam iti me hṛdaye vitarkaḥ //)* 
 adyāpi sā mama manastaṭinī sadāste romāñcavīcivilasadvipulasvabhāvā%  
-kādambakeśararuciḥ kṣatavīkṣaṇaṃ māṃ gātraklamaṃ kathayatī priyarājahaṃsī //
+kādambakeśararuciḥ kṣatavīkṣaṇaṃ māṃ gātraklamaṃ kathayatī priyarājahaṃsī // 44 //[^44]
 
- *(adya api sā mama manas-taṭinī sadā āste romāñca-vīci-vilasad-vipula-svabhāvā%  
-kādamba-keśara-ruciḥ kṣata-vīkṣaṇaṃ māṃ gātra-klamaṃ kathayatī priya-rāja-haṃsī //)* 
 adyāpi sā hi navayauvanasundarāṅgī romāñcavīcivilasaccapalāṅgayaṣṭiḥ  
-matsvāntasārasacaladvirahoccapaṃkāt+ kim+cidgamaṃ prathayati priyarājahaṃsī //
+matsvāntasārasacaladvirahoccapaṃkāt+ kim+cidgamaṃ prathayati priyarājahaṃsī // 44x //[^45]
 
- *(adya api sā hi nava-yauvana-sundara-aṅgī roma-añca-vīci-vilasac-capala-aṅga-yaṣṭiḥ  
-mat-svānta-sārasa-calad-viraha-ucca-paṃkāt+ kim+cid-gamaṃ prathayati priya-rāja-haṃsī //)* 
 adyāpi tāṃ nṛpatī śekhararājaputrīṃ saṃpūrṇayauvanamadālasaghūrṇanetrīm  
-gandharvayakṣasurakiṃnaranāgakanyāṃ svargād aho nipatitām iva cintayāmi //
+gandharvayakṣasurakiṃnaranāgakanyāṃ svargād aho nipatitām iva cintayāmi // 45 //[^46]
 
- *(adya api tāṃ nṛpatī śekhara-rāja-putrīṃ saṃpūrṇa-yauvana-madālasa-ghūrṇa-netrīm  
-gandharva-yakṣa-sura-kiṃnara-nāga-kanyāṃ svargād aho nipatitām iva cintayāmi //)* 
 adyāpi tāṃ nijavapuḥ+kṛśavedimadhyām uttuṃgasaṃbhṛtasudhāstanakumbhayugmām  
-nānāvicitrakṛtamaṇḍamaṇḍitāṅgī suptotthitāṃ niśi divā na hi vismarāmi //
+nānāvicitrakṛtamaṇḍamaṇḍitāṅgī suptotthitāṃ niśi divā na hi vismarāmi // 46 //[^47]
 
- *(adya api tāṃ nija-vapuḥ+kṛśa-vedi-madhyām uttuṃga-saṃbhṛta-sudhā-stana-kumbha-yugmām  
-nānā-vicitra-kṛta-maṇḍa-maṇḍita-aṅgī supta-utthitāṃ niśi divā na hi vismarāmi //)* 
 adyāpi tāṃ kanakakāntimadālasāṅgīṃ vrīḍotsukāṃ nipatitām iva ceṣṭamānām  
-agāṃgasaṃgaparicumbanajātamohāṃ tāṃ jīvanauṣadhim iva pramadāṃ smarāmi //
+agāṃgasaṃgaparicumbanajātamohāṃ tāṃ jīvanauṣadhim iva pramadāṃ smarāmi // 47 //[^48]
 
- *(adya api tāṃ kanaka-kānti-madālasa-aṅgīṃ vrīḍā-utsukāṃ nipatitām iva ceṣṭamānām  
-agāṃga-saṃga-paricumbana-jāta-mohāṃ tāṃ jīvana-oṣadhim iva pramadāṃ smarāmi //)* 
 adyāpi tatsuratakelinirastrayuddhaṃ bandhopabandhapatanotthitaśūnyahastam  
-dantauṣṭhapīḍananakhakṣataraktasiktaṃ tasyā smarāmi ratibandhuraniṣṭhuratvam //
+dantauṣṭhapīḍananakhakṣataraktasiktaṃ tasyā smarāmi ratibandhuraniṣṭhuratvam // 48 //[^49]
 
- *(adya api tat-surata-keli-nirastra-yuddhaṃ bandha-upabandha-patana-utthita-śūnya-hastam  
-danta-oṣṭha-pīḍana-nakha-kṣata-rakta-siktaṃ tasyā smarāmi rati-bandhura-niṣṭhuratvam //)* 
 adyāpy ahaṃ varavadhūsuratopabhogaṃ jīvāmi nānyavidhinā kṣaṇam antareṇa  
-tad bhrātaro maraṇam eva hi duḥkha śāntyai vijñāpayāmi bhavatas tvaritaṃ lunīdhvam //
+tad bhrātaro maraṇam eva hi duḥkha śāntyai vijñāpayāmi bhavatas tvaritaṃ lunīdhvam // 49 //[^50]
 
- *(adya apy ahaṃ vara-vadhū-surata-upabhogaṃ jīvāmi na anya-vidhinā kṣaṇam antareṇa  
-tad bhrātaro maraṇam eva hi duḥkha śāntyai vijñāpayāmi bhavatas tvaritaṃ lunīdhvam //)* 
 adyāpi nojjhati haraḥ kila kālakūṭaṃ kūrmo bibharti dharaṇīṃ khalu pṛṣṭabhāge  
-ambhonidhir vahati duḥsahavaḍavāgnim aṅgīkṛtaṃ sukṛtinaḥ paripālayanti //
+ambhonidhir vahati duḥsahavaḍavāgnim aṅgīkṛtaṃ sukṛtinaḥ paripālayanti // 50 //[^51]
 
- *(adya api na ujjhati haraḥ kila kāla-kūṭaṃ kūrmo bibharti dharaṇīṃ khalu pṛṣṭa-bhāge  
-ambhonidhir vahati duḥsaha-vaḍavā-agnim aṅgī-kṛtaṃ sukṛtinaḥ paripālayanti //)*
+[^1]: adya api tāṃ kanaka-campakadāma-gaurīṃ phulla-aravinda-vadanāṃ tanu-roma-rājīm  
+    supta-utthitāṃ madana-vihvala-lālasa-aṅgīṃ vidyāṃ pramāda-guṇitām iva cintayāmi //
+
+[^2]: adya api tāṃ śaśi-mukhīṃ nava-yauvana-āḍhyāṃ pīna-stanīṃ punar ahaṃ yadi gaura-kāntim  
+    paśyāmi manmatha-śara-anala-pīḍita-aṅgīṃ gātrāṇi saṃprati karomi suśītalāni //
+
+[^3]: adya api tāṃ yadi punaḥ kamala-āyata-akṣīṃ paśyāmi pīvara-payodhara-bhārakhinnām  
+    saṃpīḍya bāḥu-yugalena pibāmi vaktram unmatta-van madhukaraḥ kamalaṃ yatha īṣṭam //
+
+[^4]: adya api tāṃ nidhuvana-klama-niḥsaha-aṅgīm ā-pāṇḍu-gaṇḍa-patita-alaka-kuntala-ālim  
+    pracchanna-pāpa-kṛta-mantharam āvahantīṃ kaṇṭha-avasakta-bāhu-latāṃ smarāmi //
+
+[^5]: adya api tāṃ surata-jāgara-ghūrṇamāna tiryag-valat-tarala-tārakam āyatākṣīm  
+    śṛṅgāra-sāra-kamala-ākara-rāja-haṃsīṃ vrīḍā-vinamra-vadanām uṣasi smarāmi //
+
+[^6]: adya api tāṃ yadi punaḥ śravaṇa-āyata-akṣīṃ paśyāmi dīrgha-viraha-jvarita-aṅga-yaṣṭim  
+    aṅgair ahaṃ samupaguhya tato 'tigāḍhaṃ na unmīlayāmi nayane na ca tāṃ tyajāmi //
+
+[^7]: adya api tāṃ surata-tāṇḍava-sūtra-dhārīṃ pūrṇa-indu-sundara-mukhīṃ mada-vihvala-aṅgīm  
+    tanvīṃ viśāla-jaghana-stana-bhāra-namrāṃ vyālola-kuntala-kalāpavatīṃ smarāmi //
+
+[^8]: adya api tāṃ masṛṇa-candana-paṅka-miśrakastūrikā-parimala-uttha-visarpi-gandhām  
+    anyonya-cañcu-puṭa-cumbana-lagna-pakṣma yugma-abhirāma-nayanāṃ śayane smarāmi //
+
+[^9]: adya api tāṃ nidhuvane madhu-pāna-raktām līlā-adharāṃ kṛśa-tanuṃ capala-āyata-akṣīm  
+    kāśmīra-paṅka-mṛganābhi-kṛta-aṅga-rāgāṃ karpūra-pūga-paripūrṇa-mukhīṃ smarāmi //
+
+[^10]: adya api tat+kanaka-gaura-kṛta-aṅga-rāgaṃ prasveda-bindu-vitataṃ vadanaṃ priyāyāḥ  
+    ante smarāmi rati-kheda-vilola-netraṃ rāhu-uparāga-parimuktam iva indu-bimbam //
+
+[^11]: adya api tan-manasi saṃparivartate me rātrau mayi kṣutavati kṣiti-pāla-putryā  
+    jīveti maṅgala-vacaḥ parihṛtya kopāt karṇe kṛtaṃ kanaka-patram anālapantyā //
+
+[^12]: adya api tat+kanaka-kuṇḍala-ghṛṣṭa-gaṇḍam āsyaṃ smarāmi viparīta-rata-abhiyoge  
+    āndolana-śrama-jala-sphuṭa-sāndra-bindu muktāphala-prakara-vicchuritaṃ priyāyāḥ //
+
+[^13]: adya api tat-praṇaya-bhaṅga-guru-dṛṣṭi-pātaṃ tasyāḥ smarāmi rati-vibhrama-gātra-bhaṅgam  
+    vastra-añcala-skhalata-cāru-payodhara-antaṃ danta-cchadaṃ daśana-khaṇḍana-maṇḍanaṃ ca //
+
+[^14]: adya apy aśoka-nava-pallava-rakta-hastāṃ muktāphala-pracaya-cumbita-cūcuka-agrām  
+    antaḥ smita-ucchvasita-pāṇḍura-gaṇḍa-bhittiṃ tāṃ vallabha-amala-sa-haṃsa-gatiṃ smarāmi //
+
+[^15]: adya api tat+kanaka-reṇu-ghana-ūru-deśe nyastaṃ smarāmi nakhara-kṣata-lakṣma tasyāḥ  
+    ākṛṣṭa-hema-rucira-ambaram utthitāyā lajjā-vaśāt kara-ghṛtaṃ ca tato vrajantyāḥ //
+
+[^16]: adya api tāṃ vidhṛta-kajjala-lola-netrāṃ pṛthvīṃ prabhūta-kusuma-ākula-keśa-pāśām  
+    sindūra-saṃlulita-mauktika-danta-kāntim ābaddha-hema-kaṭakāṃ rahasi smarāmi //
+
+[^17]: adya api tāṃ galita-bandhana-keśa-pāśāṃ srasta-srajaṃ smita-sudhā-madhura-adhara-oṣṭhīm  
+    pīna-unnata-stana-yuga-upari-cāru-cumban+ mukta-āvalīṃ rahasi lola-dṛśam smarāmi //
+
+[^18]: adya api tāṃ dhavala-veśmani ratna-dīpa mālā-mayūkha-paṭalair dalita-andha-kāre  
+    prāpta-udyame rahasi saṃmukha-darśana-arthaṃ lajjā-bhaya-artha-nayanām anucintayāmi //
+
+[^19]: adya api tāṃ viraha-vahni-nipīḍita-aṅgīṃ tanvīṃ kuraṅga-nayanāṃ surata-eka-pātrīm  
+    nānā-vicitra-kṛta-maṇḍanam āvahantīṃ tāṃ rāja-haṃsa-gamanāṃ su-datīṃ smarāmi //
+
+[^20]: adya api tāṃ vihasitāṃ kuca-bhāra-namrāṃ muktā-kalāpa-dhavalī-kṛta-kaṇṭha-deśām  
+    tat+keli-mandara-girau kusuma-āyudhasya kāntāṃ smarāmi rucira-ujjvala-puṣpa-ketum //
+
+[^21]: adya api tāṃ cāṭu-śata-durlalita-ucita-arthaṃ tasyāḥ smarāmi surata-klama-vihvalāyāḥ  
+    avyakta-niḥsvanita-kātara-kathyamāna saṃkīrṇa-varṇa-ruciraṃ vacanaṃ priyāyāḥ //
+
+[^22]: adya api tāṃ surata-ghūrṇa-nimīlita-akṣīṃ srasta-aṅga-yaṣṭi-galita-aṃśuka-keśa-pāśām  
+    śṛṅgāra-vāri-ruha-kānana-rāja-haṃsīṃ janma-antare 'pi nidhane 'py anucintayāmi //
+
+[^23]: adya api tāṃ praṇayinīṃ mṛga-śāvaka-akṣīṃ pīyūṣa-purṇa-kuca-kumbha-yugaṃ vahantīm  
+    paśyāmy ahaṃ yadi punar divasa-avasāne svarga-apavarga-nara-rāja-sukhaṃ tyajāmi //
+
+[^24]: adya api tāṃ kṣiti-tale vara-kāminīnāṃ sarva-aṅga-sundaratayā prathama-eka-rekhām  
+    śṛṅgāra-nāṭaka-rasa-uttama-pāna-pātrīṃ kāntāṃ smarāmi kusuma-āyudha-bāṇa-khinnām //
+
+[^25]: adya api tāṃ stimita-vastram iva aṅga-lagnāṃ prauḍha-pratāpa-madana-anala-tapta-deham  
+    bālām anātha-śaraṇām anukampanīyāṃ prāṇādhikāṃ kṣaṇam ahaṃ na hi vismarāmi //
+
+[^26]: adya api tāṃ prathamato vara-sundarīṇāṃ sneha-eka-pātra-ghaṭitām avanī-īśa-putrīm  
+    haṃhojanā mama viyoga-huta-aśano 'yaṃ soḍhuṃ na śakyata iti praticintayāmi //
+
+[^27]: adya api vismaya-karīṃ tridaśān vihāya buddhir balāc calati me kim ahaṃ karomi  
+    jānann api pratimuhūrtam iha anta-kāle kānta īti vallabhatara īti mama iti dhīrā //
+
+[^28]: adya api tāṃ gamanam ity uditaṃ madīyaṃ śrutva aiva bhīru-hariṇīm iva cañcala-akṣīm  
+    vācaḥ skhalad-vigalad-āśru-jala-ākula-akṣīṃ saṃcintayāmi guru-śoka-vinamra-vaktrām //
+
+[^29]: adya api tāṃ sunipuṇaṃ yatatā maya āpi dṛṣṭaṃ na yat sadṛśato-vadanaṃ kadā-cit  
+    saundarya-nirjita-rati dvija-rāja-kānti kāntām iha ativimalatva-mahā-guṇena //
+
+[^30]: adya api tāṃ kṣaṇa-viyoga-viṣa-upameyāṃ saṅge punar bahutarām amṛta-abhiṣekām  
+    tāṃ jīva-dhāraṇa-karīṃ madana-ātapatrām udvatta-keśa-nivahāṃ su-datīṃ smarāmi //
+
+[^31]: adya api vāsa-gṛhato mayi nīyamane durvāra-bhīṣaṇa-karair yama-dūta-kalpair  
+    kiṃ kiṃ tayā bahuvidhaṃ na kṛtaṃ mad-arthe vaktuṃ na pāryata iti vyathate mano me //
+
+[^32]: adya api me niśi divā hṛdayaṃ dunoti pūrṇa-indu-sundara-mukhaṃ mama vallabhāyāḥ  
+    lāvaṇya-nirjita-rati-kṣati-kāma-darpaṃ bhūyaḥ puraḥ pratipadaṃ na vilokyate yat //
+
+[^33]: adya api tām avahitāṃ manasa ācalena saṃcintayāmi yuvatīṃ mama jīvita-āśām  
+    na anya-upabhukta-nava-yauvana-bhāra-sārāṃ janma-antare 'pi mama sa aiva gatir yathā syāt //
+
+[^34]: adya api tad-vadana-paṅkaja-gandha-lubdha bhrāmyad-dvirepha-caya-cumbita-gaṇḍa-deśām  
+    līlā-avadhūtakara-pallava-kaṅkaṇānāṃ kvāṇo vimūrcchati manaḥ sutarāṃ madīyam //
+
+[^35]: adya api tāṃ nakha-padaṃ stana-maṇḍale yad dattaṃ mayā āsya-madhu-pāna-vimohitena  
+    udbhinna-roma-pulakair bahubhiḥ samantāj jāgarti rakṣati vilokayati smarāmi //
+
+[^36]: adya api kopa-vimukhī-kṛta-gantu-kāmā na uktaṃ vacaḥ pratidadāti yada aiva vaktram  
+    cumbāmi roditi bhṛśaṃ patito 'smi pāde dāsas tava priyatame bhaja maṃ smarāmi //
+
+[^37]: adya api dhavati manaḥ kim ahaṃ karomi sārdhaṃ sakhībhir api vāsa-gṛhaṃ sukānte  
+    kāntā-aṅga-saṃga-parihāsa-vicitra-nṛtye krīḍā-abhirāma iti yātu madīya-kālaḥ //
+
+[^38]: adya api tāṃ jagati varṇayituṃ na kaś cic chaknoty adṛṣṭa-sadṛśīṃ ca parigrahaṃ me  
+    dṛṣṭaṃ tayor sadṛśayor khalu yena rūpaṃ śakto bhaved yadi sa eva naro na ca anyaḥ //
+
+[^39]: adya api tāṃ na khalu vedmi kim īśa-patnī śāpaṃ gatā sura-pater atha kṛṣṇa-lakṣmī  
+    dhātra aiva kiṃ nu jagataḥ parimohanāya sā nirmitā yuvati-ratna-didṛkṣayā vā //
+
+[^40]: adya api tan-nayana-kajjalam ujjvala-āsyaṃ viśrānta-karṇa-yugalaṃ parihāsa-hetor  
+    paśye tavā atmani navīna-payodharābhyāṃ kṣīṇāṃ vapur yadi vinaśyati no na doṣaḥ //
+
+[^41]: adya api nirmala-śarac-chaśi-gaura-kānti ceto muner api haret kim uta asmadīyam  
+    vaktraṃ sudhā-mayam ahaṃ yadi tat prapadye cumban pibāmy avirataṃ vyadhate mano me //
+
+[^42]: adya api tat+kamala-reṇu-sugandha-gandhi tat-prema-vāri makara-dhvaja-pāta-kāri  
+    prāpnomy ahaṃ yadi punaḥ surata-eka-tīrthaṃ prāṇāṃs tyajāmī niyataṃ tad-avāpti-hetor //
+
+[^43]: adya apy aho jagati sundara-lakṣa-pūrṇe 'nya-anyam uttama-guṇa-adhika-saṃprapanne  
+    anyābhir apy upamituṃ na mayā ca śakyaṃ rūpaṃ tadīyam iti me hṛdaye vitarkaḥ //
+
+[^44]: adya api sā mama manas-taṭinī sadā āste romāñca-vīci-vilasad-vipula-svabhāvā%  
+    kādamba-keśara-ruciḥ kṣata-vīkṣaṇaṃ māṃ gātra-klamaṃ kathayatī priya-rāja-haṃsī //
+
+[^45]: adya api sā hi nava-yauvana-sundara-aṅgī roma-añca-vīci-vilasac-capala-aṅga-yaṣṭiḥ  
+    mat-svānta-sārasa-calad-viraha-ucca-paṃkāt+ kim+cid-gamaṃ prathayati priya-rāja-haṃsī //
+
+[^46]: adya api tāṃ nṛpatī śekhara-rāja-putrīṃ saṃpūrṇa-yauvana-madālasa-ghūrṇa-netrīm  
+    gandharva-yakṣa-sura-kiṃnara-nāga-kanyāṃ svargād aho nipatitām iva cintayāmi //
+
+[^47]: adya api tāṃ nija-vapuḥ+kṛśa-vedi-madhyām uttuṃga-saṃbhṛta-sudhā-stana-kumbha-yugmām  
+    nānā-vicitra-kṛta-maṇḍa-maṇḍita-aṅgī supta-utthitāṃ niśi divā na hi vismarāmi //
+
+[^48]: adya api tāṃ kanaka-kānti-madālasa-aṅgīṃ vrīḍā-utsukāṃ nipatitām iva ceṣṭamānām  
+    agāṃga-saṃga-paricumbana-jāta-mohāṃ tāṃ jīvana-oṣadhim iva pramadāṃ smarāmi //
+
+[^49]: adya api tat-surata-keli-nirastra-yuddhaṃ bandha-upabandha-patana-utthita-śūnya-hastam  
+    danta-oṣṭha-pīḍana-nakha-kṣata-rakta-siktaṃ tasyā smarāmi rati-bandhura-niṣṭhuratvam //
+
+[^50]: adya apy ahaṃ vara-vadhū-surata-upabhogaṃ jīvāmi na anya-vidhinā kṣaṇam antareṇa  
+    tad bhrātaro maraṇam eva hi duḥkha śāntyai vijñāpayāmi bhavatas tvaritaṃ lunīdhvam //
+
+[^51]: adya api na ujjhati haraḥ kila kāla-kūṭaṃ kūrmo bibharti dharaṇīṃ khalu pṛṣṭa-bhāge  
+    ambhonidhir vahati duḥsaha-vaḍavā-agnim aṅgī-kṛtaṃ sukṛtinaḥ paripālayanti //

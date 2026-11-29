@@ -3,6 +3,7 @@ title: Gītagovinda
 category: Poetry / Kavya
 section: Poetry / Kavya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_jayadeva-gItagovinda
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jayadeva-gItagovinda.xml
@@ -13,861 +14,859 @@ contributors:
 - 'contribution to GRETIL: Jakub Cejka'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Kāvya
 ---
 
 # Gītagovinda
 
-*(TEXT IN PAUSA)* 
-meghaiḥ meduram ambaram vana-bhuvaḥ śyāmāḥ tamāla-drumaiḥ  
+meghaiḥ[^1] meduram ambaram vana-bhuvaḥ śyāmāḥ tamāla-drumaiḥ  
 naktam bhīruḥ ayam tvam eva tat imam rādhe gṛham prāpaya /  
 ittham nanda-nideśataḥ calitayoḥ prati-adhva-kuñja-drumam  
-rādhā-mādhavayoḥ jayanti yamunā-kūle rahaḥ-kelayaḥ //
+rādhā-mādhavayoḥ jayanti yamunā-kūle rahaḥ-kelayaḥ // 1.1 //
 
 vāk-devatā-carita-citrita-citta-sadmā  
 padmāvatī-caraṇa-cāraṇa-cakravartī  
 śrī-vāsudeva-rati-keli-kathā-sametam  
-etam karoti jayadeva-kaviḥ prabandham //
+etam karoti jayadeva-kaviḥ prabandham // 1.2 //
 
 vācaḥ pallavayati umāpatidharaḥ saṃdarbha-śuddhim girām  
 jānīte jayadevaḥ eva śaraṇaḥ ślāghyaḥ durūha-drute /  
 śṛṅgāra-uttara-sat-prameya-racanaiḥ ācāryagovardhana-  
-spardhī kaḥ api na viśrutaḥ śrutidharaḥ dhoyī kavi-kṣmāpatiḥ //
+spardhī kaḥ api na viśrutaḥ śrutidharaḥ dhoyī kavi-kṣmāpatiḥ // 1.3 //
 
 yadi hari-smaraṇe sarasam manaḥ  
 yadi vilāsa-kalāsu kutūhalam /  
 madhura-komala-kānta-pada-āvalīm  
-śṛṇu tadā jayadeva-sarasvatīm //
+śṛṇu tadā jayadeva-sarasvatīm // 1.4 //
 
 pralaya-payodhi-jale dhṛtavān asi vedam/  
 vihita-vahitra-caritram akhedam //  
 keśava dhṛta-mīna-śarīra  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.5 //
 
 kṣitiḥ ativipulatare tava tiṣṭhati pṛṣṭhe /  
 dharaṇi-dharaṇa-kiṇa-cakra-gariṣṭhe //  
 keśava dhṛta-kacchapa-rūpa  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.6 //
 
 vasati daśana-śikhare dharaṇī tava lagnā /  
 śaśini kalaṅka-kalā iva nimagnā //  
 keśava dhṛta-śūkara-rūpa  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.7 //
 
 tava kara-kamala-vare nakham adbhuta-śṛṅgam /  
 dalita-hiraṇyakaśipu-tanu-bhṛṅgam //  
 keśava dhṛta-narahari-rūpa  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.8 //
 
 chalayasi vikramaṇe balim adbhuta-vāmana /  
 pada-nakha-nīra-janita-jana-pāvana //  
 keśava dhṛta-vāmana-rūpa  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.9 //
 
 kṣatriya-rudhira-maye jagat apagata-pāpam /  
 snapayasi payasi śamita-bhava-tāpam //  
 keśava dhṛta-bhṛgupati-rūpa  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.10 //
 
 vitarasi dikṣu raṇe dikpati-kamanīyam /  
 daśamukha-mauli-balim ramaṇīyam //  
 keśava dhṛta-rāma-śarīra  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.11 //
 
 vahasi vapuṣi viśade vasanam jalada-ābham /  
 hala-hati-bhīti-milita-yamunā-ābham //  
 keśava dhṛta-haladhara-rūpa  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.12 //
 
 nindasi yajña-vidheḥ ahaha śruti-jātam /  
 sadaya-hṛdaya darśita-paśu-ghātam //  
 keśava dhṛta-buddha-śarīra  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.13 //
 
 mleccha-nivaha-nidhane kalayasi karavālam /  
 dhūma-ketum iva kim api karālam //  
 keśava dhṛta-kalki-śarīra  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.14 //
 
 śrījayadeva-kaveḥ idam uditam udāram /  
 śṛṇu sukhadam śubhadam bhava-sāram //  
 keśava dhṛta-daśa-vidha-rūpa  
-jaya jagadīśa hare //
+jaya jagadīśa hare // 1.15 //
 
 vedān uddharate jagat nivahate bhūgolam udbibhrate  
 daityam dārayate balim chalayate kṣatra-kṣayam kurvate /  
 paulastyam jayate halam kalayate kāruṇyam ātanvate  
-mlecchān mūrcchayate daśa-ākṛti-kṛte kṛṣṇāya tubhyam namaḥ //
+mlecchān mūrcchayate daśa-ākṛti-kṛte kṛṣṇāya tubhyam namaḥ // 1.16 //
 
 śrita-kamalā-kuca-maṇḍala dhṛta-kuṇḍala e /  
-kalita-lalita-vana-māla jaya jayadeva hare //
+kalita-lalita-vana-māla jaya jayadeva hare // 1.17 //
 
 dina-maṇi-maṇḍala-maṇḍana bhava-khaṇḍana e /  
-muni-jana-mānasa-haṃsa jaya jayadeva hare //
+muni-jana-mānasa-haṃsa jaya jayadeva hare // 1.18 //
 
 kāliya-viṣa-dhara-gañjana jana-rañjana e /  
-yadu-kula-nalina-dineśa jaya jayadeva hare //
+yadu-kula-nalina-dineśa jaya jayadeva hare // 1.19 //
 
 madhu-mura-naraka-vināśana garuḍa-āsana e /  
-sura-kula-keli-nidāna jaya jayadeva hare //
+sura-kula-keli-nidāna jaya jayadeva hare // 1.20 //
 
 amala-kamala-dala-locana bhava-mocana e /  
-tribhuvana-bhavana-nidhāna jaya jayadeva hare //
+tribhuvana-bhavana-nidhāna jaya jayadeva hare // 1.21 //
 
 janaka-sutā-kṛta-bhūṣaṇa jita-dūṣaṇa e /  
-samara-śamita-daśakaṇṭha jaya jayadeva hare //
+samara-śamita-daśakaṇṭha jaya jayadeva hare // 1.22 //
 
 abhinava-jaladhara-sundara dhṛta-mandara e /  
-śrī-mukha-candra-cakora jaya jayadeva hare //
+śrī-mukha-candra-cakora jaya jayadeva hare // 1.23 //
 
 śrījayadeva-kaveḥ idam kurute mudam e /  
-maṅgalam ujjvala-gītam jaya jayadeva hare //
+maṅgalam ujjvala-gītam jaya jayadeva hare // 1.24 //
 
 padmā-payodhara-taṭī-parirambha-lagna-kāśmīra-mudritam  
 uraḥ madhusūdanasya /  
 vyakta-anurāgam iva khelat-anaṅga-kheda-sveda-ambu-pūram  
-anupūrayatu priyam vaḥ //
+anupūrayatu priyam vaḥ // 1.25 //
 
 vasante vāsantī-kusuma-sukumāraiḥ avayavaiḥ  
 bhramantīm kāntāre bahu-vihita-kṛṣṇa-anusaraṇām /  
 amandam kandarpa-jvara-janita-cintā-ākulatayā  
-valat-bādhām rādhām sarasam idam ūce sahacarī //
+valat-bādhām rādhām sarasam idam ūce sahacarī // 1.26 //
 
 lalita-lavaṅga-latā-pariśīlana-komala-malaya-samīre /  
 madhukara-nikara-karambita-kokila-kūjita-kuñja-kuṭīre //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.27 //
 
 unmada-madana-manoratha-pathika-vadhū-jana-janita-vilāpe /  
 ali-kula-saṃkula-kusuma-samūha-nirākula-bakula-kalāpe //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.28 //
 
 mṛgamada-saurabha-rabhasa-vaśaṃvada-nava-dala-māla-tamāle /  
 yuva-jana-hṛdaya-vidāraṇa-manasija-nakha-ruci-kiṃśuka-jāle //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.29 //
 
 madana-mahīpati-kanaka-daṇḍa-ruci-keśara-kusuma-vikāse /  
 milita-śilīmukha-pāṭali-paṭala-kṛta-smara-tūṇa-vilāse //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.30 //
 
 vigalita-lajjita-jagat-avalokana-taruṇa-karuṇa-kṛta-hāse /  
 virahi-nikṛntana-kunta-mukha-ākṛti-ketaka-danturita-āśe //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.31 //
 
 mādhavikā-parimala-lalite navamālika-jāti-sugandhau /  
 muni-manasām api mohana-kāriṇi taruṇa-akāraṇa-bandhau //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.32 //
 
 sphurat-atimukta-latā-parirambhaṇa-mukulita-pulakita-cūte /  
 vṛndāvana-vipine parisara-parigata-yamunā-jala-pūte //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.33 //
 
 śrījayadeva--bhaṇitam idam udayati hari-caraṇa-smṛti-sāram /  
 sarasa-vasanta-samaya-vana-varṇanam anugata-madana-vikāram //  
 viharati hariḥ iha sarasa-vasante  
-nṛtyati yuvati-janena samam sakhi virahi-janasya durante //
+nṛtyati yuvati-janena samam sakhi virahi-janasya durante // 1.34 //
 
 dara-vidalita-mallī-valli-cañcat-parāga-  
 prakaṭita-paṭa-vāsaiḥ vāsayan kānanāni /  
 iha hi dahati cetaḥ ketakī-gandha-bandhuḥ  
-prasarat-asamabāṇa-prāṇavat-gandhavāhaḥ //
+prasarat-asamabāṇa-prāṇavat-gandhavāhaḥ // 1.35 //
 
 unmīlat-madhu-gandha-lubdha-madhupa-vyādhūta-cūta-aṅkura-  
 krīḍat-kokila-kākalī-kalakalaiḥ udgīrṇa-karṇa-jvarāḥ /  
 nīyante pathikaiḥ katham katham api dhyāna-avadhāna-kṣaṇa-  
-prāpta-prāṇa-samā-samāgama-rasa-ullāsaiḥ amī vāsarāḥ //
+prāpta-prāṇa-samā-samāgama-rasa-ullāsaiḥ amī vāsarāḥ // 1.36 //
 
 aneka-nārī-parirambha-sambhrama-sphurat-manohāri-vilāsa-lālasam /  
-murārim ārāt upadarśayantī asau sakhī samakṣam punaḥ āha rādhikām //
+murārim ārāt upadarśayantī asau sakhī samakṣam punaḥ āha rādhikām // 1.37 //
 
 candana-carcita-nīla-kalevara-pīta-vasana-vanamālī /  
 keli-calat-maṇi-kuṇḍala-maṇḍita-gaṇḍa-yuga-smita-śālī //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.38 //
 
 pīna-payodhara-bhāreṇa harim parirabhya sarāgam /  
 gopa-vadhūḥ anugāyati kācit udañcita-pañcama-rāgam //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.39 //
 
 kāpi vilāsa-vilola-vilocana-khelana-janita-manojam /  
 dhyāyati mugdha-vadhūḥ adhikam madhu-sūdana-vadana-sarojam //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.40 //
 
 kāpi kapola-tale militā lapitum kimapi śruti-mūle /  
 cāru cucumba nitambavatī dayitam pulakaiḥ anukūle //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.41 //
 
 keli-kalā-kutukena ca kācit amum yamunā-jala-kūle /  
 mañjula-vañjula-kuñja-gatam vicakarṣa kareṇa dukūle //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.42 //
 
 kara-tala-tāla-tarala-valaya-āvali-kalita-kala-svana-vaṃśe /  
 rāsa-rase saha-nṛtya-parā hariṇā yuvatiḥ praśaśaṃse //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.43 //
 
 śliṣyati kāmapi cumbati kāmapi kāmapi ramayati rāmām /  
 paśyati sasmita-cāru-parām aparām anugacchati vāmām //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.44 //
 
 śrījayadeva-kaveḥ idam adbhuta-keśava-keli-rahasyam /  
 vṛndāvana-vipine lalitam vitanotu śubhāni yaśasyam //  
-hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare //
+hariḥ iha mugdha-vadhū-nikare vilāsini vilasati kelipare // 1.45 //
 
 viśveṣām anurañjanena janayan ānandam indīvara-  
 śreṇī-śyāmala-komalaiḥ upanayan aṅôaiḥ anaṅga-utsavam /  
 svacchandam vraja-sundarībhiḥ abhitaḥ prati-aṅgam āliṅgitaḥ  
-śṛṅgāraḥ sakhi mūrtimān iva madhau mugdhaḥ hariḥ krīḍati //
+śṛṅgāraḥ sakhi mūrtimān iva madhau mugdhaḥ hariḥ krīḍati // 1.46 //
 
 adya utsaṅga-vasat-bhujaṅga-kavala-kleśāt iva īśa-acalam  
 prāleya-plavana-icchayā anusarati śrīkhaṇḍa-śaila-anilaḥ /  
 kim ca snigdha-rasāla-mauli-mukulāni ālokya harṣa-udayāt  
-unmīlanti kuhūḥ kuhūḥ iti kala-uttālāḥ pikānām giraḥ //
+unmīlanti kuhūḥ kuhūḥ iti kala-uttālāḥ pikānām giraḥ // 1.47 //
 
 viharati vane rādhā sādhāraṇa-praṇaye harau  
 vigalita-nija-utkarṣāt īrṣyā-vaśena gatā anyataḥ /  
 kvacit api latā-kuñje guñjat-madhuvrata-maṇḍalī-  
-mukhara-śikhare līnā dīnā api uvāca rahaḥ sakhīm //
+mukhara-śikhare līnā dīnā api uvāca rahaḥ sakhīm // 2.1 //
 
 saṃcarat-adhara-sudhā-madhura-dhvani-mukharita-mohana-vaṃśam /  
 calita-dṛk-añcala-cañcala-mauli-kapola-vilola-vataṃsam //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.2 //
 
 candraka-cāru-mayūra-śikhaṇḍaka-maṇḍala-valayita-keśam /  
 pracura-purandara-dhanuḥ-anurañjita-medura-mudira-suveśam //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.3 //
 
 gopa-kadamba-nitambavatī-mukha-cumbana-lambhita-lobham /  
 bandhujīva-madhura-adhara-pallavam ullasita-smita-śobham //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.4 //
 
 vipula-pulaka-bhuja-pallava-valayita-ballava-yuvati-sahasram /  
 kara-caraṇa-urasi maṇi-gaṇa-bhūṣaṇa-kiraṇa-vibhinna-tamisram //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.5 //
 
 jalada-paṭala-valat-indu-vinindaka-candana-tilaka-lalāṭam /  
 pīna-ghana-stana-maṇḍala-mardana-nirdaya-hṛdaya-kapāṭam //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.6 //
 
 maṇi-maya-makara-manohara-kuṇḍala-maṇḍita-gaṇḍam udāram /  
 pīta-vasanam anugata-muni-manuja-sura-asura-vara-parivāram //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.7 //
 
 viśada-kadamba-tale militam kali-kaluṣa-bhayaṃ śamayantam /  
 mām api kimapi taraṅgat-anaṅga-dṛśā manasā ramayantam //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.8 //
 
 śrījayadeva-bhaṇitam atisundara-mohana-madhuripu-rūpam /  
 hari-caraṇa-smaraṇam prati saṃprati puṇyavatām anurūpam //  
-rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam //
+rāse harim iha vihita-vilāsam smarati manaḥ mama kṛta-parihāsam // 2.9 //
 
 gaṇayati guṇa-grāmam bhāmam bhramāt api na īhate  
 vahati ca parītoṣam doṣam vimuñcati dūrataḥ /  
 yuvatiṣu valat-tṛṣṇe kṛṣṇe vihāriṇi mām vinā  
-punaḥ api manaḥ vāmam kāmam karoti karomi kim //
+punaḥ api manaḥ vāmam kāmam karoti karomi kim // 2.10 //
 
 nibhṛta-nikuñja-gṛham gatayā niśi rahasi nilīya vasantam /  
 cakita-vilokita-sakala-diśā rati-rabhasa-rasena hasantam //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.11 //
 
 prathama-samāgama-lajjitayā paṭu-cāṭu-śataiḥ anukūlam /  
 mṛdu-madhura-smita-bhāṣitayā śithilī-kṛta-jaghana-dukūlam //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.12 //
 
 kisalaya-śayana-niveśitayā ciram urasi mama eva śayānam /  
 kṛta-parirambhaṇa-cumbanayā parirabhya kṛta-adhara-pānam //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.13 //
 
 alasa-nimīlita-locanayā pulaka-āvali-lalita-kapolam /  
 śrama-jala-sakala-kalevarayā vara-madana-madāt atilolam //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.14 //
 
 kokila-kala-rava-kūjitayā jita-manasija-tantra-vicāram /  
 ślatha-kusuma-ākula-kuntalayā nakha-likhita-ghana-stana-bhāram //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.15 //
 
 caraṇa-raṇita-maṇi-nūpurayā paripūrita-surata-vitānam /  
 mukhara-viśṛṅkhala-mekhalayā sa-kacagraha-cumbana-dānam //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.16 //
 
 rati-sukha-samaya-rasa-ālasayā dara-mukulita-nayana-sarojam /  
 niḥsaha-nipatita-tanu-latayā madhusūdanam udita-manojam //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.17 //
 
 śrījayadeva-bhaṇitam idam atiśaya-madhuripu-nidhuvana-śīlam /  
 sukham utkaṇṭhita-gopa-vadhū-kathitam vitanotu salīlam //  
 sakhi he keśimathanam udāram  
-ramaya mayā saha madana-manoratha-bhāvitayā savikāram //
+ramaya mayā saha madana-manoratha-bhāvitayā savikāram // 2.18 //
 
 hasta-srasta-vilāsa-vaṃśam anṛju-bhrū-vallimat ballavī-  
 vṛnda-utsāri-dṛk-anta-vīkṣitam atisveda-ārdra-gaṇḍa-sthalam /  
 mām udvīkṣya vilakṣitam smita-sudhā-mugdha-ānanam kānane  
-govindam vraja-sundarī-gaṇa-vṛtam paśyāmi hṛṣyāmi ca //
+govindam vraja-sundarī-gaṇa-vṛtam paśyāmi hṛṣyāmi ca // 2.19 //
 
 durāloka-stoka-stabaka-navaka-aśoka-latikā-  
 vikāsaḥ kāsāra-upavana-pavanaḥ'pi vyathayati /  
 api bhrāmyat-bhṛṅgī-raṇita-ramaṇīyā na mukula-  
-prasūtiḥ cūtānām sakhi śikhariṇī iyam sukhayati //
+prasūtiḥ cūtānām sakhi śikhariṇī iyam sukhayati // 2.20 //
 
 kaṃsāriḥ api saṃsāra-vāsanā-bandha-śṛṅkhalām /  
-rādhām ādhāya hṛdaye tatyāja vraja-sundarīḥ //
+rādhām ādhāya hṛdaye tatyāja vraja-sundarīḥ // 3.1 //
 
 itaḥ tataḥ tām anusṛtya rādhikām anaṅga-bāṇa-vraṇa-khinna-mānasaḥ /  
-kṛta-ānutāpaḥ sa kalinda-nandinī-taṭa-anta-kuñje viṣasāda mādhavaḥ //
+kṛta-ānutāpaḥ sa kalinda-nandinī-taṭa-anta-kuñje viṣasāda mādhavaḥ // 3.2 //
 
 mām iyam calitā vilokya vṛtam vadhū-nicayena /  
 sa-aparādhatayā mām api na vārita-atibhayena //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.3 //
 
 kim kariṣyati kim vadiṣyati sā ciram viraheṇa /  
 kim dhanena janena kim mama jīvitena gṛheṇa //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.4 //
 
 cintayāmi tat-ānanam kuṭila-bhru kopa-bhareṇa /  
 śoṇa-padmam iva upari bhramatā ākulam bhramareṇa //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.5 //
 
 tām aham hṛdi saṃgatām aniśam bhṛśam ramayāmi /  
 kim vane anusarāmi tām iha kim vṛthā vilapāmi //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.6 //
 
 tanvi khinnam asūyayā hṛdayam tava ākalayāmi /  
 tat na vedmi kutaḥ gatā asi na tena te anunayāmi //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.7 //
 
 dṛśyase purataḥ gata-āgatam eva me vidadhāsi /  
 kim purā iva sasaṃbhramaṃ parirambhaṇam na dadāsi //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.8 //
 
 kṣamyatām aparam kadāpi tava īdṛśam na karomi /  
 dehi sundari darśanam mama manmathena dunomi //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.9 //
 
 varṇitam jayadevakena hareḥ idam pravaṇena /  
 kindubilva-samudra-sambhava-rohiṇī-ramaṇena //  
-harihari hata-ādaratayā gatā sā kupitā iva //
+harihari hata-ādaratayā gatā sā kupitā iva // 3.10 //
 
 hṛdi bisa-latā-hāraḥ na ayam bhujaṅgama-nāyakaḥ  
 kuvalaya-dala-śreṇī kaṇṭhe na sā garala-dyutiḥ /  
 malayaja-rajaḥ na idam bhasma prihāra-hite mayi  
-prahara na hara-bhrāntyā anaṅga krudhā kim u dhāvasi //
+prahara na hara-bhrāntyā anaṅga krudhā kim u dhāvasi // 3.11 //
 
 pāṇau mā kuru cūta-sāyakam amum mā cāpam āropaya  
 krīḍā-nirjita-viśva mūrcchita-jana-āghātena kim pauruṣam /  
 tasyāḥ eva mṛgī-dṛśaḥ manasija-preṅkhat-kaṭākṣa-āśuga-  
-śreṇī-jarjaritam manāk api manaḥ na adya api saṃdhukṣate //
+śreṇī-jarjaritam manāk api manaḥ na adya api saṃdhukṣate // 3.12 //
 
 bhrū-cāpe nihitaḥ kaṭākṣa-viśikhaḥ nirmātu marma-vyathām  
 śyāma-ātmā kuṭilaḥ karotu kabarī-bhāraḥ api māra-udyamam /  
 moham tāvat ayam ca tanvi tanutām bimba-adharaḥ rāgavān  
-sat-vṛtta-stana-maṇḍalaḥ tava katham prāṇaiḥ mama krīḍati //
+sat-vṛtta-stana-maṇḍalaḥ tava katham prāṇaiḥ mama krīḍati // 3.13 //
 
 tāni sparśa-sukhāni te ca taralāḥ snigdhāḥ dṛśoḥ vibhramāḥ  
 tat-vaktra-ambuja-saurabham saḥ ca sudhā-syandī girām vakrimā /  
 sā bimba-adhara-mādhurī iti viṣaya-āsaṅge api cet mānasam  
-tasyām lagna-samādhi hanta viraha-vyādhiḥ katham vardhate //
+tasyām lagna-samādhi hanta viraha-vyādhiḥ katham vardhate // 3.14 //
 
 bhrū-pallavam dhanuḥ apāṅga-taraṅgitāni  
 bāṇāḥ guṇaḥ śravaṇa-pāliḥ iti smareṇa /  
 tasyām anaṅga-jaya-jaṅgama-devatāyām  
-astrāṇi nirjita-jaganti kim arpitāni //
+astrāṇi nirjita-jaganti kim arpitāni // 3.15 //
 
 yamunā-tīra-vānīra-nikuñje mandam-āsthitam /  
-prāha prema-bhara-udbhrāntam mādhavam rādhikā-sakhī //
+prāha prema-bhara-udbhrāntam mādhavam rādhikā-sakhī // 4.1 //
 
 nindati candanam indukaraṇam anu vindati khedam adhīram /  
 vyāla-nilaya-milanena garalam iva kalayati malaya-samīram //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.2 //
 
 avirala-nipatita-madana-śarāt iva bhavat-avanāya viśālam /  
 sva-hṛdaya-marmaṇi varma karoti sajala-nalinī-dala-jālam //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.3 //
 
 kusuma-viśikha-śara-talpam analpa-vilāsa-kalā-kamanīyam /  
 vratam iva tava parirambha-sukhāya karoti kusuma-śayanīyam //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.4 //
 
 vahati ca galita-vilocana-jala-bharam ānana-kamalam udāram /  
 vidhum iva vikaṭa-vidhuntuda-danta-dalana-galita-amṛta-dhāram //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.5 //
 
 vilikhati rahasi kuraṅga-madena bhavantam asamaśara-bhūtam /  
 praṇamati makaram adhaḥ vinidhāya kare ca śaram nava-cūtam //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.6 //
 
 prati-padam idam api nigadati mādhava tava caraṇe patitā aham /  
 tvayi vimukhe mayi sapadi sudhā-nidhiḥ api tanute tanu-dāham //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.7 //
 
 dhyāna-layena puraḥ parikalpya bhavantam atīva durāpam /  
 vilapati hasati viṣīdati roditi cañcati muñcati tāpam //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.8 //
 
 śrījayadeva-bhaṇitam idam adhikam yadi manasā naṭanīyam /  
 hari-viraha-ākula-ballava-yuvati-sakhī-vacanam paṭhanīyam //  
 sā virahe tava dīnā  
-mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā //
+mādhava manasija-viśikha-bhayāt iva bhāvanayā tvayi līnā // 4.9 //
 
 āvāsaḥ vipināyate priya-sakhī-mālā api jālāyate  
 tāpaḥ api śvasitena dāva-dahana-jvālā-kalāpāyate /  
 sā api tvat-viraheṇa hanta hariṇīrūpāyate hā katham  
-kandarpaḥ api yamāyate viracayan śārdūla-vikrīḍitam //
+kandarpaḥ api yamāyate viracayan śārdūla-vikrīḍitam // 4.10 //
 
 stana-vinihitam api hāram udāram /  
 sā manute kṛśa-tanuḥ atibhāram //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.11 //
 
 sarasa-masṛṇam api malayaja-paṅkam /  
 paśyati viṣam iva vapuṣi saśaṅkam //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.12 //
 
 śvasita-pavanam anupama-pariṇāham /  
 madana-dahanam iva vahati sadāham //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.13 //
 
 diśi diśi kirati sajala-kaṇa-jālam /  
 nayana-nalinam iva vigalita-nālam //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.14 //
 
 nayana-viṣayam api kisalaya-talpam /  
 kalayati vihita-hutāśa-vikalpam //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.15 //
 
 tyajati na pāṇi-talena kapolam /  
 bāla-śaśinam iva sāyam alolam //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.16 //
 
 hariḥ iti hariḥ iti japati sakāmam /  
 viraha-vihita-maraṇā iva nikāmam //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.17 //
 
 śrījayadeva-bhaṇitam iti gītam /  
 sukhayatu keśava-padam upanītam //  
-rādhikā virahe tava keśava //
+rādhikā virahe tava keśava // 4.18 //
 
 sā romāñcati sītkaroti vilapati utkampate tāmyati  
 dhyāyati udbhramati pramīlati patati udyāti mūrcchati api /  
 etāvati atanu-jvare vara-tanuḥ jīvet na kim te rasāt  
-svaḥ-vaidya-pratima prasīdasi yadi tyaktaḥ anyathā na antakaḥ //
+svaḥ-vaidya-pratima prasīdasi yadi tyaktaḥ anyathā na antakaḥ // 4.19 //
 
 smara-āturām daivata-vaidya-hṛdya tvat-aṅga-saṅga-amṛta-mātra-sādhyām /  
-vimukta-bādhām kuruṣe na rādhām upendra vajrāt api dāruṇaḥ asi //
+vimukta-bādhām kuruṣe na rādhām upendra vajrāt api dāruṇaḥ asi // 4.20 //
 
 kandarpa-jvara-saṃjvara-ātura-tanoḥ āścaryam asyāḥ ciram  
 cetaḥ candana-candramaḥ-kamalinī-cintāsu saṃtāmyati /  
 kiṃtu klānti-vaśena śītala-tanum tvām ekam eva priyam  
-dhyāyantī rahasi sthitā katham api kṣīṇā kṣaṇam prāṇiti //
+dhyāyantī rahasi sthitā katham api kṣīṇā kṣaṇam prāṇiti // 4.21 //
 
 kṣaṇam api virahaḥ purā na sehe  
 nayana-nimīlana-khinnayā yayā te /  
 śvasiti katham asau rasāla-śākhām  
-cira-viraheṇa vilokya puṣpita-agrām //
+cira-viraheṇa vilokya puṣpita-agrām // 4.22 //
 
 aham iha nivasāmi yāhi rādhām anunaya mat-vacanena ca ānayethāḥ /  
-iti madhuripuṇā sakhī niyuktā svayam idam etya punaḥ jagāda rādhām //
+iti madhuripuṇā sakhī niyuktā svayam idam etya punaḥ jagāda rādhām // 5.1 //
 
 vahati malaya-samīre madanam upanidhāya /  
 sphuṭati kusuma-nikare virahi-hṛdaya-dalanāya //  
-tava virahe vanamālī sakhi sīdati //
+tava virahe vanamālī sakhi sīdati // 5.2 //
 
 dahati śiśira-mayūkhe maraṇam anukaroti /  
 patati madana-viśikhe vilapati vikalataraḥ ati //  
-tava virahe vanamālī sakhi sīdati //
+tava virahe vanamālī sakhi sīdati // 5.3 //
 
 dhvanati madhupa-samūhe śravaṇam apidadhāti /  
 manasi valita-virahe niśi niśi rujam upayāti //  
-tava virahe vanamālī sakhi sīdati //
+tava virahe vanamālī sakhi sīdati // 5.4 //
 
 vasati vipina-vitāne tyajati lalita-dhāma /  
 luṭhati dharaṇi-śayane bahu vilapati tava nāma //  
-tava virahe vanamālī sakhi sīdati //
+tava virahe vanamālī sakhi sīdati // 5.5 //
 
 bhaṇati kavi-jayadeve virahi-vilasitena /  
 manasi rabhasa-vibhave hariḥ udayatu sukṛtena //  
-tava virahe vanamālī sakhi sīdati //
+tava virahe vanamālī sakhi sīdati // 5.6 //
 
 pūrvam yatra samam tvayā ratipateḥ āsāditāḥ siddhayaḥ  
 tasmin eva nikuñja-manmatha-mahā-tīrthe punaḥ mādhavaḥ /  
 dhyāyan tvām aniśam japan api tava eva ālāpa-mantra-āvalīm  
-bhūyaḥ tvat-kuca-kumbha-nirbhara-parīrambha-amṛtam vāñchati //
+bhūyaḥ tvat-kuca-kumbha-nirbhara-parīrambha-amṛtam vāñchati // 5.7 //
 
 rati-sukha-sāre gatam abhisāre madana-manohara-veśam /  
 na kuru nitambini gamana-vilambanam anusara tam hṛdaya-īśam //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.8 //
 
 nāma-sametam kṛta-saṅketam vādayate mṛdu-veṇum /  
 bahu manute nanu te tanu-saṃgata-pavana-calitam api reṇum //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.9 //
 
 patati patatre vicalati patre śaṅkita-bhavat-upayānam /  
 racayati śayanam sacakita-nayanam paśyati tava panthānam //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.10 //
 
 mukharam adhīram tyaja mañjīram ripum iva keli-sulolam /  
 cala sakhi kuñjam satimira-puñjam śīlaya nīla-nicolam //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.11 //
 
 urasi murāreḥ upahita-hāre ghane iva tarala-balāke /  
 taḍit iva pīte rati-viparīte rājasi sukṛta-vipāke //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.12 //
 
 vigalita-vasanam parihṛta-rasanam ghaṭaya jaghanam apidhānam /  
 kisalaya-śayane paṅkaja-nayane nidhim iva harṣa-nidānam //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.13 //
 
 hariḥ abhimānī rajaniḥ idānīm iyam api yāti virāmam /  
 kuru mama vacanam satvara-racanam pūraya madhuripu-kāmam //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.14 //
 
 śrījayadeve kṛta-hari-seve bhaṇati parama-ramaṇīyam /  
 pramudita-hṛdayam harim atisadayam namata sukṛta-kamanīyam //  
-dhīra-samīre yamunā-tīre vasati vane vanamālī //
+dhīra-samīre yamunā-tīre vasati vane vanamālī // 5.15 //
 
 vikirati muhuḥ śvāsān āśāḥ puraḥ muhuḥ īkṣate  
 praviśati muhuḥ kuñjam guñjan muhuḥ bahu tāmyati /  
 racayati muhuḥ śayyām paryākulam muhuḥ īkṣate  
-madana-kadana-klāntaḥ kānte priyaḥ tava vartate //
+madana-kadana-klāntaḥ kānte priyaḥ tava vartate // 5.16 //
 
 tvat-vāmyena samam samagram adhunā tigmāṃśuḥ astam gataḥ  
 govindasya manorathena ca samam prāptam tamaḥ sāndratām /  
 kokānām karuṇa-svanena sadṛśī dīrghā mat-abhyarthanā  
-tat mugdhe viphalam vialambanam asau ramyaḥ abhisāra-kṣaṇaḥ //
+tat mugdhe viphalam vialambanam asau ramyaḥ abhisāra-kṣaṇaḥ // 5.17 //
 
 āśleṣāt anu cumbanāt anu nakha-ullekhāt anu svāntaja-  
 prodbodhāt anu saṃbhramāt anu rata-ārambhāt anu prītayoḥ /  
 anya-artham gatayoḥ bhramāt militayoḥ saṃbhāṣaṇaiḥ jānatoḥ  
-dampatyoḥ iha kaḥ na kaḥ na tamasi vrīḍā-vimiśraḥ rasaḥ //
+dampatyoḥ iha kaḥ na kaḥ na tamasi vrīḍā-vimiśraḥ rasaḥ // 5.18 //
 
 sabhaya-cakitam vinyasyantīm dṛśam timire pathi  
 pratitaru muhuḥ sthitvā mandam padāni vitanvatīm /  
 katham api rahaḥ prāptām aṅgaiḥ anaṅga-taraṅgibhiḥ  
-sumukhi subhagaḥ paśyan saḥ tvām upaitu kṛta-arthatām //
+sumukhi subhagaḥ paśyan saḥ tvām upaitu kṛta-arthatām // 5.19 //
 
 atha tām gantum aśaktām ciram anuraktām latā-gṛhe dṛṣṭvā /  
-tat-caritam govinde manasija-mande sakhī prāha //
+tat-caritam govinde manasija-mande sakhī prāha // 6.1 //
 
 paśyati diśi diśi rahasi bhavantam /  
 tat-adhara-madhura-madhūni pibantam //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.2 //
 
 tvat-abhisaraṇa-rabhasena valantī /  
 patati padāni kiyanti calantī //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.3 //
 
 vihita-viśada-bisa-kisalaya-valayā /  
 jīvati param iha tava rati-kalayā //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.4 //
 
 muhuḥ avalokita-maṇḍana-līlā /  
 madhuripuḥ aham iti bhāvana-śīlā //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.5 //
 
 tvaritam upaiti na katham abhisāram /  
 hariḥ iti vadati sakhīm anuvāram //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.6 //
 
 śliṣyati cumbati jaladhara-kalpam /  
 hariḥ upagataḥ iti timiram analpam //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.7 //
 
 bhavati vilambini vigalita-lajjā /  
 vilapati roditi vāsaka-sajjā //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.8 //
 
 śrījayadeva-kaveḥ idam uditam /  
 rasika-janam tanutām atimuditam //  
-nātha hare sīdati rādhā vāsa-gṛhe //
+nātha hare sīdati rādhā vāsa-gṛhe // 6.9 //
 
 vipula-pulaka-pāliḥ sphīta-sītkāram antar-  
 janita-jaḍima-kāku-vyākulam vyāharantī /  
 tava kitava vidhāya amanda-kandarpa-cintām  
-rasa-jaladhi-nimagnā dhyāna-lagnā mṛgākṣī //
+rasa-jaladhi-nimagnā dhyāna-lagnā mṛgākṣī // 6.10 //
 
 aṅgeṣu ābharaṇam karoti bahuśaḥ patre api saṃcāriṇi  
 prāptam tvām pariśaṅkate vitanute śayyām ciram dhyāyati /  
 iti ākalpa-vikalpa-talpa-racanā-saṃkalpa-līlā-śata-  
-vyāsaktā api vinā tvayā vara-tanuḥ naiṣā niśām neṣyati //
+vyāsaktā api vinā tvayā vara-tanuḥ naiṣā niśām neṣyati // 6.11 //
 
 atra antare ca kulaṭā-kula-vartma-pāta-  
 saṃjāta-pātakaḥ iva sphuṭa-lāñchana-śrīḥ /  
 vṛndāvana-antaram adīpayat aṃśu-jālaiḥ  
-diksundarī-vadana-candana-binduḥ induḥ //
+diksundarī-vadana-candana-binduḥ induḥ // 7.1 //
 
 prasarati śaśa-dhara-bimbe vihita-vilambe ca mādhave vidhurā /  
-viracita-vividha-vilāpam sā paritāpam cakāra uccaiḥ //
+viracita-vividha-vilāpam sā paritāpam cakāra uccaiḥ // 7.2 //
 
 kathita-samaye api hariḥ ahaha na yayau vanam /  
 mama viphalam idam amala-rūpam api yauvanam //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.3 //
 
 yat anugamanāya niśi gahanam api śīlitam /  
 tena mama hṛdayam idam asamaśara-kīlitam //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.4 //
 
 mama maraṇam eva varam ativitatha-ketanā /  
 kim iha viṣahāmi viraha-analam acetanā //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.5 //
 
 mām ahaha vidhurayati madhura-madhu-yāminī /  
 kāpi harim anubhavati kṛta-sukṛta-kāminī //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.6 //
 
 ahaha kalayāmi valaya-ādi-maṇi-bhūṣaṇam /  
 hari-viraha-dahana-vahanena bahu-dūṣaṇam //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.7 //
 
 kusuma-sukumāra-tanum atanu-śara-līlayā /  
 srak api hṛdi hanti mām ativiṣama-śilayā //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.8 //
 
 aham iha nivasāmi nagaṇita-vana-vetasā /  
 smarati madhusūdanaḥ mām api na cetasā //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.9 //
 
 hari-caraṇa-śaraṇa-jayadeva-kavi-bhāratī /  
 vasatu hṛdi yuvatiḥ iva komala-kalāvatī //  
-yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā //
+yāmi he kam iha śaraṇam sakhī-jana-vacana-vañcitā // 7.10 //
 
 tat kim kāmapi kāminīm abhisṛtaḥ kim vā kalā-kelibhiḥ  
 baddhaḥ bandhubhiḥ andhakāriṇi vana-upānte kim u bhrāmyati /  
 kāntaḥ klānta-manāḥ manāk api pathi prasthātum eva akṣamaḥ  
-saṃketī-kṛta-mañju-vañjula-latā-kuñje api yat na āgataḥ //
+saṃketī-kṛta-mañju-vañjula-latā-kuñje api yat na āgataḥ // 7.11 //
 
 atha āgatām mādhavam antareṇa sakhīm iyam vīkṣya viṣāda-mūkām /  
-viśaṅkamānā ramitam kayāpi janārdanam dṛṣṭavat etat āha //
+viśaṅkamānā ramitam kayāpi janārdanam dṛṣṭavat etat āha // 7.12 //
 
 smara-samara-ucita-viracita-veśā /  
 galita-kusuma-dara-vilulita-keśā //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.13 //
 
 hari-parirambhaṇa-valita-vikārā /  
 kuca-kalaśa-upari taralita-hārā //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.14 //
 
 vicalat-alaka-lalita-ānana-candrā /  
 tat-adhara-pāna-rabhasa-kṛta-tandrā //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.15 //
 
 cañcala-kuṇḍala-dalita-kapolā /  
 mukharita-rasana-jaghana-gati-lolā //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.16 //
 
 dayita-vilokita-lajjita-hasitā /  
 bahu-vidha-kūjita-rati-rasa-rasitā //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.17 //
 
 vipula-pulaka-pṛthu-vepathu-bhaṅgā /  
 śvasita-nimīlita-vikasat-anaṅgā //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.18 //
 
 śramajala-kaṇa-bhara-subhaga-śarīrā /  
 paripatitā urasi rati-raṇa-dhīrā //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.19 //
 
 śrījayadeva-bhaṇita-hari-ramitam /  
 kali-kaluṣam janayatu pariśamitam //  
-kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā //
+kāpi madhuripuṇā vilasati yuvatiḥ adhika-guṇā // 7.20 //
 
 viraha-pāṇḍu-murāri-mukha-ambuja-dyutiḥ iyam tirayan api cetanām /  
-vidhuḥ atīva tanoti manobhuvaḥ sahṛdaye hṛdaye madana-vyathām //
+vidhuḥ atīva tanoti manobhuvaḥ sahṛdaye hṛdaye madana-vyathām // 7.21 //
 
 samudita-madane ramaṇī-vadane cumbana-valita-adhare /  
 mṛgamada-tilakam likhati sapulakam mṛgam iva rajanī-kare //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.22 //
 
 ghana-caya-rucire racayati cikure taralita-taruṇa-ānane /  
 kurabaka-kusumam capalā-suṣamam rati-pati-mṛga-kānane //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.23 //
 
 ghaṭayati sughane kuca-yuga-gagane mṛgamada-ruci-rūṣite /  
 maṇi-saram amalam tāraka-paṭalam nakha-pada-śaśi-bhūṣite //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.24 //
 
 jita-bisa-śakale mṛdu-bhuja-yugale kara-tala-nalinī-dale /  
 marakata-valayam madhu-kara-nicayam vitarati hima-śītale //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.25 //
 
 rati-gṛha-jaghane vipula-apaghane manasija-kanaka-āsane /  
 maṇi-maya-rasanam toraṇa-hasanam vikirati kṛta-vāsane //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.26 //
 
 caraṇa-kisalaye kamalā-nilaye nakha-maṇi-gaṇa-pūjite /  
 bahiḥ-apavaraṇam yāvaka-bharaṇam janayati hṛdi yojite //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.27 //
 
 ramayati sudṛśam kāmapi subhṛśam khala-haladhara-sodare /  
 kim aphalam avasam ciram iha virasam vada sakhi viṭapa-udare //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.28 //
 
 iha rasa-bhaṇane kṛta-hari-guṇane madhuripu-pada-sevake /  
 kaliyuga-caritam na vasatu duritam kavi-nṛpa-jayadevake //  
-ramate yamunā-pulina-vane vijayī murāriḥ adhunā //
+ramate yamunā-pulina-vane vijayī murāriḥ adhunā // 7.29 //
 
 na āyātaḥ sakhi nirdayaḥ yadi śaṭhaḥ tvam dūti kim dūyase  
 svacchandam bahu-vallabhaḥ saḥ ramate kim tatra te dūṣaṇam /  
 paśya adya priya-saṃgamāya dayitasya ākṛṣyamāṇam guṇaiḥ  
-utkaṇṭha-ārti-bharāt iva sphuṭat idam cetaḥ svayam yāsyāmi //
+utkaṇṭha-ārti-bharāt iva sphuṭat idam cetaḥ svayam yāsyāmi // 7.30 //
 
 anila-tarala-kuvalaya-nayanena /  
 tapati na sā kisalaya-śayanena //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.31 //
 
 vikasita-sarasija-lalita-mukhena /  
 sphuṭati na sā manasija-viśikhena //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.32 //
 
 amṛta-madhura-mṛdutara-vacanena /  
 jvalati na sā malayaja-pavanena //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.33 //
 
 sthala-jala-ruha-rucikara-caraṇena /  
 luṭhati na sā himakara-kiraṇena //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.34 //
 
 sajala-jalada-samudaya-rucireṇa /  
 dalati na sā hṛdi cira-viraheṇa //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.35 //
 
 kanaka-nikaṣa-ruci-śuci-vasanena /  
 śvasiti na sā parijana-hasanena //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.36 //
 
 sakala-bhuvana-jana-vara-taruṇena /  
 vahati na sā rujam atikaruṇena //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.37 //
 
 śrījayadeva-bhaṇita-vacanena /  
 praviśatu hariḥ api hṛdayam anena //  
-sakhi yā ramitā vanamālinā //
+sakhi yā ramitā vanamālinā // 7.38 //
 
 manobhava-ānandana candana-anila  
 prasīda re dakṣiṇa muñca vāmatām /  
 kṣaṇam jagat-prāṇa vidhāya mādhavam  
-puraḥ mama prāṇa-haraḥ bhaviṣyasi //
+puraḥ mama prāṇa-haraḥ bhaviṣyasi // 7.39 //
 
 ripuḥ iva sakhī-saṃvāsaḥ ayam śikhī iva hima-anilaḥ  
 viṣam iva sudhā-raśmiḥ yasmin dunoti manaḥ-gate /  
 hṛdayam adaye tasmin evam punaḥ valate balāt  
-kuvalaya-dṛśām vāmaḥ kāmaḥ nikāma-niraṅkuśaḥ //
+kuvalaya-dṛśām vāmaḥ kāmaḥ nikāma-niraṅkuśaḥ // 7.40 //
 
 bādhām vidhehi malaya-anila pañcabāṇa  
 prāṇān gṛhāṇa na gṛham punaḥ āśrayiṣye /  
 kim te kṛta-anta-bhagini kṣamayā taraṅgaiḥ  
-aṅgāni siñca mama śāmyatu deha-dāhaḥ //
+aṅgāni siñca mama śāmyatu deha-dāhaḥ // 7.41 //
 
 atha katham api yāminīm vinīya smara-śara-jarjaritā api sā prabhāte /  
-anunaya-vacanam vadantam agre praṇatam api priyam āha sābhyasūyam //
+anunaya-vacanam vadantam agre praṇatam api priyam āha sābhyasūyam // 8.1 //
 
 rajani-janita-guru-jāgara-rāga-kaṣāyitam alasa-niveśam /  
 vahati nayanam anurāgam iva sphuṭam udita-rasa-abhiniveśam //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.2 //
 
 kajjala-malina-vilocana-cumbana-viracita-nīlima-rūpam /  
 daśana-vasanam aruṇam tava kṛṣṇa tanoti tanoḥ anurūpam //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.3 //
 
 vapuḥ anuharati tava smara-saṅgara-khara-nakhara-kṣata-rekham /  
 marakata-śakala-kalita-kaladhauta-lipeḥ iva rati-jaya-lekham //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.4 //
 
 caraṇa-kamala-galat-alaktaka-siktam idam tava hṛdayam udāram /  
 darśayati iva bahiḥ madana-druma-nava-kisalaya-parivāram //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.5 //
 
 daśana-padam bhavat-adhara-gatam mama janayati cetasi khedam /  
 kathayati katham adhunā api mayā saha tava vapuḥ etat abhedam //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.6 //
 
 bahiḥ iva malinataram tava kṛṣṇa manaḥ api bhaviṣyati nūnam /  
 katham atha vañcayase janam anugatam asamaśara-jvara-dūnam //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.7 //
 
 bhramati bhavān abalā-kavalāya vaneṣu kim atra vicitram /  
 prathayati pūtanikā eva vadhū-vadha-nirdaya-bāla-caritram //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.8 //
 
 śrījayadeva-bhaṇita-rati-vañcita-khaṇḍita-yuvati-vilāpam /  
 śṛṇuta sudhā-madhuram vibudhāḥ vibudha-ālayataḥ api durāpam //  
 harihari yāhi mādhava yāhi keśava mā vada kaitava-vādam  
-tām anusara sarasīruha-locana yā tava harati viṣādam //
+tām anusara sarasīruha-locana yā tava harati viṣādam // 8.9 //
 
 tava idam paśyantyāḥ prasarat anurāgam bahiḥ iva  
 priyā-pāda-alakta-churitam aruṇa-chāya-hṛdayam /  
 mama adya prakhyāta-praṇaya-bhara-bhaṅgena kitava  
-tvat-ālokaḥ śokāt api kim api lajjām janayati //
+tvat-ālokaḥ śokāt api kim api lajjām janayati // 8.10 //
 
 tām atha manmatha-khinnām rati-rasa-bhinnām viṣāda-sampannām /  
-anucintita-hari-caritām kalaha-antar-itām uvāca sakhī //
+anucintita-hari-caritām kalaha-antar-itām uvāca sakhī // 9.1 //
 
 hariḥ abhisarati vahati madhu-pavane /  
 kim aparam adhika-sukham sakhi bhavane //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.2 //
 
 tāla-phalāt api gurum atisarasam /  
 kim viphalīkuruṣe kuca-kalaśam //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.3 //
 
 kati na kathitam idam anupadam aciram /  
 mā parihara harim atiśaya-ruciram //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.4 //
 
 kim iti viṣīdasi rodiṣi vikalā /  
 vihasati yuvati-sabhā tava sakalā //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.5 //
 
 sajala-nalinī-dala-śītala-śayane /  
 harim avalokaya saphalaya nayane //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.6 //
 
 janayasi manasi kim iti guru-khedam /  
 śṛṇu mama vacanam anīhita-bhedam //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.7 //
 
 hariḥ upayātu vadatu bahu-madhuram /  
 kim iti karoṣi hṛdayam atividhuram //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.8 //
 
 śrījayadeva-bhaṇitam atilalitam /  
 sukhayatu rasika-janam hari-caritam //  
-mādhave mā kuru mānini mānam aye //
+mādhave mā kuru mānini mānam aye // 9.9 //
 
 snigdhe yat paruṣā asi yat praṇamati stabdhā asi yat rāgiṇi  
 dveṣa-sthā asi yat unmukhe vimukhatām yātā asi tasmin priye /  
 yuktam tat viparīta-kāriṇi tava śrīkhaṇḍa-carcā viṣam  
-śītāṃśuḥ tapanaḥ himam hutavahaḥ krīḍā-mudaḥ yātanāḥ //
+śītāṃśuḥ tapanaḥ himam hutavahaḥ krīḍā-mudaḥ yātanāḥ // 9.10 //
 
 atra antare masṛṇa-roṣa-vaśām asīma-  
 niḥśvāsa-niḥsaha-mukhīm sumukhīm upetya /  
 savrīḍam īkṣita-sakhī-vadanām dinānte  
-sānanda-gadgada-padam hariḥ iti uvāca //
+sānanda-gadgada-padam hariḥ iti uvāca // 10.1 //
 
 vadasi yadi kiṃcit api danta-ruci-kaumudī  
 harati dara-timiram atighoram /  
@@ -875,7 +874,7 @@ sphurat-adhara-sīdhave tava vadana-candramāḥ
 rocayatu locana-cakoram //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.2 //
 
 satyam eva asi yadi sudati mayi kopinī  
 dehi khara-nakhara-śara-ghātam /  
@@ -883,7 +882,7 @@ ghaṭaya bhuja-bandhanam janaya rada-khaṇḍanam
 yena vā bhavati sukha-jātam //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.3 //
 
 tvam asi mama bhūṣaṇam tvam asi mama jīvanam  
 tvam asi mama bhava-jaladhi-ratnam /  
@@ -891,7 +890,7 @@ bhavatu bhavatī iha mayi satatam anurodhinī
 tatra mama hṛdayam atiyatnam //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.4 //
 
 nīla-nalina-ābham api tanvi tava locanam  
 dhārayati koka-nada-rūpam /  
@@ -899,7 +898,7 @@ kusumaśara-bāṇa-bhāvena yadi rañjayasi
 kṛṣṇam idam etat anurūpam //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.5 //
 
 sphuratu kuca-kumbhayoḥ upari maṇi-mañjarī  
 rañjayatu tava hṛdaya-deśam /  
@@ -907,7 +906,7 @@ rasatu raśanā api tava ghana-jaghana-maṇḍale
 ghoṣayatu manmatha-nideśam //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.6 //
 
 sthala-kamala-gañjanam mama hṛdaya-rañjanam  
 janita-rati-raṅga-parabhāgam /  
@@ -915,7 +914,7 @@ bhaṇa masṛṇa-vāṇi karavāṇi pada-paṅkajam
 sarasa-lasat-alaktaka-rāgam //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.7 //
 
 smara-garala-khaṇḍanam mama śirasi maṇḍanam  
 dehi pada-pallavam udāram /  
@@ -923,7 +922,7 @@ jvalati mayi dāruṇaḥ madana-kadana-aruṇaḥ
 haratu tat-upāhita-vikāram //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.8 //
 
 iti caṭula-cāṭu-paṭu-cāru muravairiṇaḥ  
 rādhikām adhi vacana-jātam /  
@@ -931,267 +930,269 @@ jayati padmāvatī-ramaṇa-jayadeva-kavi-
 bhāratī-bhaṇitam atiśātam //  
 priye cāru-śīle muñca mayi mānam anidānam  
 sapadi madana-analaḥ dahati mama mānasam  
-dehi mukha-kamala-madhu-pānam //
+dehi mukha-kamala-madhu-pānam // 10.9 //
 
 parihara kṛta-ātaṅke śaṅkām tvayā satatam ghana-  
 stana-jaghanayā ākrānte svānte para-anavakāśini /  
 viśati vitanoḥ anyaḥ dhanyaḥ na kaḥ api mama-antaram  
-stana-bhara-parīrambha-ārambhe vidhehi vidheyatām //
+stana-bhara-parīrambha-ārambhe vidhehi vidheyatām // 10.10 //
 
 mugdhe vidhehi mayi nirdaya-danta-daṃśa-  
 doḥ-valli-bandha-nibiḍa-stana-pīḍanāni /  
 caṇḍi tvam eva mudam añca na pañcabāṇa-  
-caṇḍāla-kāṇḍa-dalanāt asavaḥ prayāntu //
+caṇḍāla-kāṇḍa-dalanāt asavaḥ prayāntu // 10.11 //
 
 vyathayati vṛthā maunam tanvi prapañcaya pañcamam  
 taruṇi madhura-ālāpaiḥ tāpam vinodaya dṛṣṭibhiḥ /  
 sumukhi vimukhī-bhāvam tāvat vimuñca na muñca mām  
-svayam atiśaya-snigdhaḥ mugdhe priyaḥ aham upasthitaḥ //
+svayam atiśaya-snigdhaḥ mugdhe priyaḥ aham upasthitaḥ // 10.12 //
 
 bandhūka-dyuti-bāndhavaḥ ayam adharaḥ snigdhaḥ madhūka-chaviḥ  
 gaṇḍaḥ caṇḍi cakāsti nīla-nalina-śrī-mocanam locanam /  
 nāsā abhyeti tila-prasūna-padavīm kunda-ābha-danti priye  
-prāyaḥ tvat-mukha-sevayā vijayate viśvam saḥ puṣpāyudhaḥ //
+prāyaḥ tvat-mukha-sevayā vijayate viśvam saḥ puṣpāyudhaḥ // 10.13 //
 
 dṛśau tava mada-ālase vadanam indu-saṃdīpakam  
 gatiḥ jana-manoramā vidhuta-rambham ūru-dvayam /  
 ratiḥ tava kalāvatī rucira-citra-lekhe bhruvau  
-aho vibudha-yauvatam vahasi tanvi pṛthvī-gatā //
+aho vibudha-yauvatam vahasi tanvi pṛthvī-gatā // 10.14 //
 
 suciram anunayena prīṇayitvā mṛga-akṣīm  
 gatavati kṛta-veśe keśave kuñja-śayyām /  
 racita-rucira-bhūṣām dṛṣṭi-moṣe pradoṣe  
-sphurati niravasādām kāpi rādhām jagāda //
+sphurati niravasādām kāpi rādhām jagāda // 11.1 //
 
 viracita-cāṭu-vacana-racanam caraṇe racita-praṇipātam /  
 saṃprati mañjula-vañjula-sīmani keli-śayanam anuyātam //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.2 //
 
 ghana-jaghana-stana-bhāra-bhare dara-manthara-caraṇa-vihāram /  
 mukharita-maṇi-mañjīram upaihi vidhehi marāla-vikāram //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.3 //
 
 śṛṇu ramaṇīyataram taruṇī-jana-mohana-madhupa-virāvam /  
 kusumaśarāsana-śāsana-bandini pika-nikare bhaja bhāvam //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.4 //
 
 anila-tarala-kisalaya-nikareṇa kareṇa latā-nikurambam /  
 preraṇam iva karabha-ūru karoti gatim pratimuñca vilambam //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.5 //
 
 sphuritam anaṅga-taraṅga-vaśāt iva sūcita-hari-parirambham /  
 pṛccha manohara-hāra-vimala-jala-dhāram amum kuca-kumbham //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.6 //
 
 adhigatam akhila-sakhībhiḥ idam tava vapuḥ api rati-raṇa-sajjam /  
 caṇḍi rasita-raśanā-rava-ḍiṇḍimam abhisara sarasam alajjam //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.7 //
 
 smara-śara-subhaga-nakhena kareṇa sakhīm avalambya salīlam /  
 cala valaya-kvaṇitaiḥ avabodhaya harim api nijagati-śīlam //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.8 //
 
 śrījayadeva-bhaṇitam adharīkṛta-hāram udāsita-vāmam /  
 hari-vinihita-manasām adhitiṣṭhatu kaṇṭha-taṭīm avirāmam //  
-mugdhe madhumathanam anugatam anusara rādhike //
+mugdhe madhumathanam anugatam anusara rādhike // 11.9 //
 
 sā mām drakṣyati vakṣyati smara-kathām prati-aṅgam āliṅganaiḥ  
 prītim yāsyati raṃsyate sakhi samāgatya iti cintā-ākulaḥ /  
 saḥ tvām paśyati vepate pulakayati ānandati svidyati  
-pratyudgacchati mūrcchati sthira-tamaḥ-puñje nikuñje priyaḥ //
+pratyudgacchati mūrcchati sthira-tamaḥ-puñje nikuñje priyaḥ // 11.10 //
 
 akṣṇoḥ nikṣipat-añjanam śravaṇayoḥ tāpiccha-guccha-āvalīm  
 mūrdhni śyāma-saroja-dāma kucayoḥ kastūrikā-patrakam /  
 dhūrtānām abhisāra-satvara-hṛdām viṣvak-nikuñje sakhi  
-dhvāntam nīla-nicola-cāru sudṛśām prati-aṅgam āliṅgati //
+dhvāntam nīla-nicola-cāru sudṛśām prati-aṅgam āliṅgati // 11.11 //
 
 kāśmīra-gaura-vapuṣām abhisārikāṇām  
 ābaddha-rekham abhitaḥ ruci-mañjarībhiḥ /  
 etat tamāla-dala-nīla-tamam tamisram  
-tat-prema-hema-nikaṣa-upalatām tanoti //
+tat-prema-hema-nikaṣa-upalatām tanoti // 11.12 //
 
 hāra-āvalī-tarala-kāñci-dāma-  
 keyūra-kaṅkaṇa-maṇi-dyuti-dīpitasya /  
 dvāre nikuñja-nilayasya harim nirīkṣya  
-vrīḍāvatīm atha sakhī nijagāda rādhām //
+vrīḍāvatīm atha sakhī nijagāda rādhām // 11.13 //
 
 mañjutara-kuñja-tala-keli-sadane /  
 vilasa rati-rabhasa-hasita-vadane //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.14 //
 
 nava-bhavat-aśoka-dala-śayana-sāre /  
 vilasa kuca-kalaśa-tarala-hāre //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.15 //
 
 kusuma-caya-racita-śuci-vāsa-gehe /  
 vilasa kusuma-sukumāra-dehe //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.16 //
 
 cala-malaya-vana-pavana-surabhi-śīte /  
 vilasa rasa-valita-lalita-gīte //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.17 //
 
 madhu-mudita-madhupa-kula-kalita-rāve /  
 vilasa madana-rasa-sarasa-bhāve //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.18 //
 
 madhuratara-pika-nikara-ninada-mukhare /  
 vilasa daśana-ruci-rucira-śikhare //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.19 //
 
 vitata-bahu-valli-nava-pallava-ghane /  
 vilasa ciram alasa-pīna-jaghane //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.20 //
 
 vihita-padmāvatī-sukha-samāje /  
 kuru murāre maṅgala-śatāni  
 bhaṇati jayadeva-kavi-rāje //  
-praviśa rādhe mādhava-samīpam iha //
+praviśa rādhe mādhava-samīpam iha // 11.21 //
 
 tvām cittena ciram vahan ayam atiśrāntaḥ bhṛśam tāpitaḥ  
 kandarpeṇa tu pātum icchati sudhā-saṃbādha-bimba-adharam /  
 asya aṅgam tat alaṃkuru kṣaṇam iha bhrū-kṣepa-lakṣmī-lava-  
-krīte dāse iva upasevita-pada-ambhoje kutaḥ sambhramaḥ //
+krīte dāse iva upasevita-pada-ambhoje kutaḥ sambhramaḥ // 11.22 //
 
 sā sasādhvasa-sānandam govinde lola-locanā /  
-siñjāna-mañju-mañjīram praviveśa niveśanam //
+siñjāna-mañju-mañjīram praviveśa niveśanam // 11.23 //
 
 rādhā-vadana-vilokana-vikasita-vividha-vikāra-vibhaṅgam /  
 jalanidhim iva vidhu-maṇḍala-darśana-taralita-tuṅga-taraṅgam //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.24 //
 
 hāram amalatara-tāram urasi dadhatam parirabhya vidūram /  
 sphuṭatara-phena-kadamba-karambitam iva yamunā-jala-pūram //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.25 //
 
 śyāmala-mṛdula-kalevara-maṇḍalam adhigata-gaura-dukūlam /  
 nīla-nalinam iva pīta-parāga-paṭala-bhara-valayita-mūlam //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.26 //
 
 tarala-dṛk-añcala-calana-manohara-vadana-janita-rati-rāgam /  
 sphuṭa-kamala-udara-khelita-khañjana-yugam iva śaradi taḍāgam //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.27 //
 
 vadana-kamala-pariśīlana-milita-mihira-sama-kuṇḍala-śobham /  
 smita-ruci-rucira-samullasita-adhara-pallava-kṛta-rati-lobham //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.28 //
 
 śaśi-kiraṇa-churita-udara-jaladhara-sundara-sakusuma-kośam /  
 timira-udita-vidhu-maṇḍala-nirmala-malayaja-tilaka-niveśam //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.29 //
 
 vipula-pulaka-bhara-danturitam rati-keli-kalābhiḥ adhīram /  
 maṇi-gaṇa-kiraṇa-samūha-samujjvala-bhūṣaṇa-subhaga-śarīram //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.30 //
 
 śrījayadeva-bhaṇita-vibhava-dviguṇīkṛta-bhūṣaṇa-bhāram /  
 praṇamata hṛdi suciram vinidhāya harim sukṛta-udaya-sāram //  
 harim eka-rasam ciram abhilaṣita-vilāsam  
-sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam //
+sā dadarśa guru-harṣa-vaśaṃvada-vadanam anaṅga-nivāsam // 11.31 //
 
 atikramya apāṅgam śravaṇa-patha-paryanta-gamana-  
 prayāsena iva akṣṇoḥ taralatara-tāram patitayoḥ /  
 idānīm rādhāyāḥ priyatama-samāloka-samaye  
-papāta sveda-ambu-prasara iva harṣa-aśru-nikaraḥ //
+papāta sveda-ambu-prasara iva harṣa-aśru-nikaraḥ // 11.32 //
 
 bhajantyāḥ talpa-antam kṛta-kapaṭa-kaṇḍūti-pihita-  
 smitam yāte gehāt bahiḥ avahita-ālī-parijane /  
 priya-āsyam paśyantyāḥ smara-śara-samākūta-subhagam  
-salajjā lajjā api vyagamat iva dūram mṛga-dṛśaḥ //
+salajjā lajjā api vyagamat iva dūram mṛga-dṛśaḥ // 11.33 //
 
 gatavati sakhī-vṛnde amanda-trapā-bhara-nirbhara-  
 smara-para-vaśa-ākūta-sphīta-smita-snapita-adharām /  
 sarasa-manasam dṛṣṭvā rādhām muhuḥ nava-pallava-  
-prasava-śayane nikṣipta-akṣīm uvāca hariḥ priyām //
+prasava-śayane nikṣipta-akṣīm uvāca hariḥ priyām // 12.1 //
 
 kisalaya-śayana-tale kuru kāmini caraṇa-nalina-viniveśam /  
 tava pada-pallava-vairi-parābhavam idam anubhavatu suveśam //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.2 //
 
 kara-kamalena karomi caraṇamaham āgamitā asi vidūram /  
 kṣaṇam upakuru śayana-upari mām iva nūpuram anugata-śūram //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.3 //
 
 vadana-sudhā-nidhi-galitam amṛtamiva racaya vacanam anukūlam /  
 viraham iva apanayāmi payodhara-rodhakam urasi dukūlam //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.4 //
 
 priya-parirambhaṇa-rabhasa-valitam iva pulakitam atiduravāpam /  
 mat-urasi kuca-kalaśam viniveśaya śoṣaya manasija-tāpam //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.5 //
 
 adhara-sudhā-rasam upanaya bhāvini jīvaya mṛtam iva dāsam /  
 tvayi vinihita-manasam viraha-anala-dagdha-vapuṣam avilāsam //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.6 //
 
 śaśi-mukhi mukharaya maṇi-raśanā-guṇam anuguṇa-kaṇṭha-ninādam /  
 śruti-yugale pika-ruta-vikale mama śamaya cirāt avasādam //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.7 //
 
 mām ativiphala-ruṣā vikalīkṛtam avalokitum adhunā idam /  
 mīlita-lajjitam iva nayanam tava virama visṛja rati-khedam //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.8 //
 
 śrījayadeva-bhaṇitam idam anupada-nigadita-madhuripu-modam /  
 janayatu rasika-janeṣu manorama-rati-sabhāva-vinodam //  
-kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike //
+kṣaṇam adhunā nārāyaṇam anugatam anusara rādhike // 12.9 //
 
 māra-aṅke rati-keli-saṃkula-raṇa-ārambhe tayā sāhasa-  
 prāyam kānta-jayāya kiṃcit upari prārambhi yat-sambhramāt /  
 niṣpandā jaghana-sthalī śithilā doḥ-valliḥ utkampitam  
-vakṣaḥ mīlitam akṣi pauruṣa-rasaḥ strīṇām kutaḥ sidhyati //
+vakṣaḥ mīlitam akṣi pauruṣa-rasaḥ strīṇām kutaḥ sidhyati // 12.10 //
 
 atha kāntam rati-klāntam api maṇḍana-vāñchayā /  
-nijagāda nirābādhā rādhā svādhīna-bhartṛkā //
+nijagāda nirābādhā rādhā svādhīna-bhartṛkā // 12.11 //
 
 kuru yadu-nandana candana-śiśiratareṇa kareṇa payodhare /  
 mṛgamada-patrakam atra manobhava-maṅgala-kalaśa-sahodare //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.12 //
 
 ali-kula-gañjanam añjanakam rati-nāyaka-sāyaka-mocane /  
 tvat-adhara-cumbana-lambita-kajjalam ujjvalaya priya locane //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.13 //
 
 nayana-kuraṅga-taraṅga-vikāsa-nirāsa-kare śruti-maṇḍale /  
 manaasija-pāśa-vilāsa-dhare śubha-veśa niveśaya kuṇḍale //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.14 //
 
 bhramara-cayam racayantam upari ruciram suciram mama saṃmukhe /  
 jita-kamale vimale parikarmaya narma-janakam alakam mukhe //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.15 //
 
 mṛgamada-rasa-valitam lalitam kuru tilakam alika-rajanīkare /  
 vihita-kalaṅka-kalam kamala-ānana viśramita-śrama-śīkare //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.16 //
 
 mama rucire cikure kuru mānada mānasaja-dhvaja-cāmare /  
 rati-galite lalite kusumāni śikhaṇḍi-śikhaṇḍaka-ḍāmare //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.17 //
 
 sarasa-ghane jaghane mama śambara-dāraṇa-vāraṇa-kandare /  
 maṇi-raśanā-vasana-ābharaṇāni śubha-āśaya vāsaya sundare //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.18 //
 
 śrījayadeva-vacasi rucire hṛdayam sadayam kuru maṇḍane /  
 hari-caraṇa-smaraṇa-amṛta-kṛta-kali-kaluṣa-bhava-jvara-khaṇḍane //  
-nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane //
+nijagāda sā yadu-nandane krīḍati hṛdaya-ānandane // 12.19 //
 
 racaya kucayoḥ patram citram kuruṣva kapolayoḥ  
 ghaṭaya jaghane kāñcīm añca srajā kabarī-bharam /  
 kalaya valaya-śreṇīm pāṇau pade kuru nūpurau  
-iti nigaditaḥ prītaḥ pītāmbaraḥ api tathā akarot //
+iti nigaditaḥ prītaḥ pītāmbaraḥ api tathā akarot // 12.20 //
 
 yat gāndharva-kalāsu kauśalam anudhyānam ca yat vaiṣṇavam  
 yat śṛṅgāra-viveka-tattvam api yat kāvyeṣu līlāyitam /  
 tat sarvam jayadeva-paṇḍita-kaveḥ kṛṣṇa-eka-tāna-ātmanaḥ  
-sānandāḥ pariśodhayantu sudhiyaḥ śrīgītagovindataḥ //
+sānandāḥ pariśodhayantu sudhiyaḥ śrīgītagovindataḥ // 12.21 //
 
 śrībhojadeva-prabhavasya rāmādevī-suta-śrījayadevakasya /  
-parāśara-ādi-priya-varga-kaṇṭhe śrīgītagovinda-kavitvam astu //
+parāśara-ādi-priya-varga-kaṇṭhe śrīgītagovinda-kavitvam astu // 12.22 //
+
+[^1]: TEXT IN PAUSA

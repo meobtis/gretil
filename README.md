@@ -76,6 +76,7 @@ title: Niṣpaṇṇayogāvali
 category: Buddhist Religious Literature   # GRETIL's section (the full path for other sections)
 section: Religious Literature / Buddhist
 buddhist: true
+script: iast                               # iast or deva: the script of most of the text
 language: sa
 gretil_id: sa_abhayAkaragupta-niSpaNNayogAvali
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhayAkaragupta-niSpaNNayogAvali.xml
@@ -112,10 +113,9 @@ flowchart LR
 2. **Scrape** (`gretil scrape`): downloads the files into `data/raw/` (git-ignored), resumable, with 4 connections and a short
    pause after each download, because GRETIL is a university server. Texts that GRETIL lists but does not serve are written to
    `data/unavailable.json`.
-3. **Convert** (`gretil convert`): parses the TEI and the legacy HTML and writes Markdown into the folders above:
-   verse stanzas keep their lines, half-verses and stanza ends follow the dandas and slashes of the text, headings follow the
-   divisions, notes are shown in italics in brackets, and page breaks are marked `[p. n]`. A full conversion starts with an empty
-   `texts/`, so that files move when GRETIL's sections or titles change.
+3. **Convert** (`gretil convert`): parses the TEI and the legacy HTML and writes Markdown into the folders above, as
+   described under *Markdown layout* and *Conversion* below. A full conversion starts with an empty `texts/`, so that files
+   move when GRETIL's sections or titles change.
 
 ## 5. Usage
 
@@ -131,15 +131,53 @@ uv run gretil convert --category buddhist   # only the two Buddhist sections (al
 
 `--category` is `sanskrit` (all, the default), `buddhist`, `rlbuddh` or `bauddha`. The manifest always lists every Sanskrit text.
 
+## Markdown layout
+
+The files are written to be read as they stand, in the same way in every MEOBTIS source repository:
+
+- A title, headings for chapters and sections, one paragraph per line, and one verse line per line with a blank line
+  between stanzas.
+- Section and verse numbers are kept. Line numbers, printed page numbers and manuscript folio numbers are left out;
+  cite from the printed edition or the source.
+- Words divided at a line end are joined.
+- Ordinary Markdown: signs in the text that Markdown would read as markup are escaped with a backslash.
+
+## Conversion
+
+```bash
+uv run gretil convert        # rewrites texts/ from data/manifest.json and data/raw (no network)
+```
+
+What is specific to this repository:
+
+- **Reference codes.** GRETIL labels lines with codes such as `Jm_1.1` or `AP_1.001cd`. The text's own siglum and the
+  quarter-verse (pāda) letters are removed and the number is kept once: at the end of its verse, in the text's own danda
+  style (`// 1.1 //`), or at the start of its section. A code that refers to another text is left as it is. The sigla of
+  each text are listed in [`src/gretil/sigla.py`](src/gretil/sigla.py).
+- **Numbers from attributes.** Where the TEI gives a verse, paragraph or division number only as `xml:id` or `n`, it is
+  written into the text or the heading.
+- **Pages, folios and lines.** What each text's numbers are is decided text by text in
+  [`src/gretil/profiles.py`](src/gretil/profiles.py). Manuscript transcriptions are joined into paragraphs; where a word
+  breaks over two lines without a hyphen, the two parts are joined with a space.
+- **Footnotes.** Original spellings, variant readings, GRETIL's word-by-word analyses of verses and other notes are
+  Markdown footnotes. Speaker lines are lines of their own.
+- **Not reworked.** The *Cumulative Pāda Index of Epigraphically Attested Śaiva Texts* is an index of reference codes
+  and keeps all of them. `texts/CATALOG.md` is a table of the texts.
+- **Emphasis.** Bold and italic follow the source. Where both meet inside a word, an invisible zero-width space separates
+  the two sets of asterisks.
+- The shared layout rules are in [`src/gretil/readable.py`](src/gretil/readable.py), kept identical in every MEOBTIS
+  source repository.
+
 ## 6. Check that nothing was lost
 
 ```bash
-uv run python scripts/check_coverage.py          # prints the outliers; add --all for every text
+uv run python scripts/check_coverage.py          # all texts; or give GRETIL ids
 ```
 
-For every TEI text it compares the letters in the TEI `<text>` (leaving out variant readings and corrections that are not part
-of the running text) with the letters in the Markdown. All 757 TEI texts agree to within 3%. The few at the edge of that range are short Buddhist
-texts where the `# Title` line counts for a few letters. Notes that sit between the lines of a verse are kept.
+The converter records everything it takes out of a source text (references, sigla, repeated numbers) and everything it
+adds from attributes (numbers, headings, footnote labels). The script converts every text again and checks that, with
+those two lists, the letters and figures of the source are exactly those of the Markdown file, and that the file is what
+a new conversion writes.
 
 ## 7. Texts that GRETIL lists but does not serve
 

@@ -3,18 +3,17 @@ title: Garbhasaṃgrahaḥ
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_garbhasaMgrahaH
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_garbhasaMgrahaH.xml
-source_edition: 'Rameshchandra Negi: Atishaviracita ekadasha granthah. Varanasi :
-  Central Institute of High Tibetan Studies (CIHTS) 1992, pp. 79-80'
+source_edition: 'Rameshchandra Negi: Atishaviracita ekadasha granthah. Varanasi : Central Institute of High Tibetan Studies (CIHTS) 1992, pp. 79-80'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -26,45 +25,45 @@ Garbhasaṅgrahaḥ / (Gs)
 namo mahākāruṇikāya /
 
 trailokyaduḥkhasindhūnāṃ karmabhyaḥ kṣubdhavīcayaḥ /  
-kuśalākuśalādibhyaḥ sāsravebhyo viniḥsṛtāḥ // Gs_1 //
+kuśalākuśalādibhyaḥ sāsravebhyo viniḥsṛtāḥ // 1 //
 
 rāgadveṣāditastāni jātāni kleśahetutaḥ /  
-teṣāmudbhavahetuścāpīṣṭāniṣṭādikastathā // Gs_2 //
+teṣāmudbhavahetuścāpīṣṭāniṣṭādikastathā // 2 //
 
 dvaidhagrahaṇato jātaḥ padārthagrāhakagrahāḥ /  
-nityavibhvaikatādyāśca samastotpādahetavaḥ // Gs_3 //
+nityavibhvaikatādyāśca samastotpādahetavaḥ // 3 //
 
 bhāgyavān puruṣastasmāt muktikāṃkṣī parātmanoḥ /  
-pratītyādisuyuktīnām abhyāsairvinivārayet // Gs_4 //
+pratītyādisuyuktīnām abhyāsairvinivārayet // 4 //
 
 bhāvānāṃ grahaṇaṃ tāvat dharmān bāhyāntarākhilān /  
-sarvalakṣaṇahīnena cākāśena samaṃ bhajet // Gs_5 //
+sarvalakṣaṇahīnena cākāśena samaṃ bhajet // 5 //
 
 vastugrahābhibhūtaṃ tu lakṣyīkṛtyākhilaṃ jagat /  
-duḥkhasāgarasaṃśoṣimahākāruṇyapūrvakam // Gs_6 //
+duḥkhasāgarasaṃśoṣimahākāruṇyapūrvakam // 6 //
 
 svaparārthabhavaṃ ratnaṃ bodhicittaṃ prabhāvayet /  
-bodhicaryāmahāvīciṣaṭpāramitādikam // Gs_7 //
+bodhicaryāmahāvīciṣaṭpāramitādikam // 7 //
 
 dhyānavyutthānayogena pañcamārgaiḥ kramād vrajet /  
-dvividhāvaraṇaṃ chittvā dvau saṃbhārau prapūrya ca // Gs_8 //
+dvividhāvaraṇaṃ chittvā dvau saṃbhārau prapūrya ca // 8 //
 
 trikāyaphalamāptavyaṃ trikāyāpteśca lakṣaṇam /  
-nabhovacchūnyatāyāścānābhogakaruṇāmbudāt // Gs_9 //
+nabhovacchūnyatāyāścānābhogakaruṇāmbudāt // 9 //
 
 dvikāyāmṛtadhārābhirātridhātu sadārdrayan /  
-bodhimaṇḍasubījebhyaḥ puṇyaśasyāni pācayet // Gs_10 //
+bodhimaṇḍasubījebhyaḥ puṇyaśasyāni pācayet // 10 //
 
 hṛdayaṃ sarvabuddhānāṃ garbhasaṅgraha ityayam /  
-kālāntyādalpamāyuṣyaṃ bahurogāścālpabhogitā // Gs_11 //
+kālāntyādalpamāyuṣyaṃ bahurogāścālpabhogitā // 11 //
 
 durhetubahuvighnaiśca ciraṃ sthātumaśaktitaḥ /  
-padānucchedaśakyatvāt sanmitraṃ hi samāśrayet // Gs_12 //
+padānucchedaśakyatvāt sanmitraṃ hi samāśrayet // 12 //
 
 atyantavīryacittena prapātaṃ smaratā bhṛśam /  
-saṅgṛhīto 'ñjasā garbho moktuṃ svaṃ ca paraṃ tathā // Gs_13 //
+saṅgṛhīto 'ñjasā garbho moktuṃ svaṃ ca paraṃ tathā // 13 //
 
 snehainaitatkṛtātpuṇyāt sattvāḥ sarve 'pi durbhagāḥ /  
-bodhicittamayā bhūtvā garbhaṃ gṛhṇantu cāñjasā // Gs_14 //
+bodhicittamayā bhūtvā garbhaṃ gṛhṇantu cāñjasā // 14 //
 
 garbhasaṅgraho nāma mahācārya-dīpaṅkaraśrījñānaviracitaḥ samāptaḥ //

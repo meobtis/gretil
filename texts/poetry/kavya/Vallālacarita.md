@@ -3,1580 +3,1542 @@ title: Vallālacarita
 category: Poetry / Kavya
 section: Poetry / Kavya
 buddhist: false
+script: iast
 language: sa
 gretil_id: sa_AnandabhaTTa-vallAlacarita
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AnandabhaTTa-vallAlacarita.xml
 author: Ānandabhaṭṭa
-source_edition: 'Haraprasāda Śāstrī: Vallāla Caritam, Calcutta : Asiatic Society 1904
-  (Bibliotheca Indica, 164)'
+source_edition: 'Haraprasāda Śāstrī: Vallāla Caritam, Calcutta : Asiatic Society 1904 (Bibliotheca Indica, 164)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Poetry -- Kāvya
 ---
 
 # Vallālacarita
 
-[[001]]  
 oṃ namo vighnavināyakāya |  
 praṇamāmi jagatsṛṣṭisthitisaṃhārakāraṇam /  
-viśveśvaraṃ viśvadharaṃ viśvaṃ ca viśvahetukam // Valc_1.1 //
+viśveśvaraṃ viśvadharaṃ viśvaṃ ca viśvahetukam // 1.1 //
 
 jagadvījaṃ satyarūpaṃ sarvasākṣiṇamavyayam /  
-sarvvajñaṃ sarvabhūtasthaṃ sarvaśaktidharaṃ vibhum // Valc_1.2 //
+sarvvajñaṃ sarvabhūtasthaṃ sarvaśaktidharaṃ vibhum // 1.2 //
 
 brāhmaṇebhyo namaskṛtya navadvīpanṛpājñayā /  
 brāhmaṇānāṃ samutpattitadbhedādisamanvitam /  
 rāḍhīyānāṃ varendrāṇāṃ gotragāñīsamanvitam /  
-vallālacaritākhyaṃ tadrājacaritamucyate // Valc_1.3 //
+vallālacaritākhyaṃ tadrājacaritamucyate // 1.3 //
 
 sisṛkṣorbrahmaṇo jātaḥ pulaho vāmakarṇataḥ /  
-aṅgirā nāsikārandhradajāyata mukhādruciḥ // Valc_1.4 //
+aṅgirā nāsikārandhradajāyata mukhādruciḥ // 1.4 //
 
 marīciḥ skandhadeśācca pracetā adharoṣṭhataḥ /  
-ekādaśa caiva rudrā lalāṭāt krodhasambhavāḥ // Valc_1.5 //
+ekādaśa caiva rudrā lalāṭāt krodhasambhavāḥ // 1.5 //
 
 pulahasya suto vātsyaḥ śāṇḍilyaśca ruceḥ sutaḥ /  
-bṛhaspaterāṅgiraso bharadvājaḥ sutaḥ smṛtaḥ // Valc_1.6 //
+bṛhaspaterāṅgiraso bharadvājaḥ sutaḥ smṛtaḥ // 1.6 //
 
-[[002]]  
 marīcermanaso jātaḥ kaśyapaśca prajāpatiḥ /  
-pracetasopi manaso gautamo bhagavānṛṣiḥ // Valc_1.7 //
+pracetasopi manaso gautamo bhagavānṛṣiḥ // 1.7 //
 
 sāvarṇirgautamājjajñe munipravara eva saḥ /  
-babhūvuḥ pañcagotrāṇi caiteṣāṃ pravarā bhave // Valc_1.8 //
+babhūvuḥ pañcagotrāṇi caiteṣāṃ pravarā bhave // 1.8 //
 
 babhūvurbrahmaṇo vaktrādanyā brāhmaṇajātayaḥ /  
-tāḥ sthitāḥ deśabhedena gotraśūnyāśca bhūpate // Valc_1.9 //
+tāḥ sthitāḥ deśabhedena gotraśūnyāśca bhūpate // 1.9 //
 
 adityāṃ dvādaśādityān janayāmāsa kaśyapaḥ /  
-atrernetramalāccandraḥ kṣīrode ca babhūva ha // Valc_1.10 //
+atrernetramalāccandraḥ kṣīrode ca babhūva ha // 1.10 //
 
 candrādityamanūnāñca pravarāḥ kṣatriyāḥ smṛtāḥ /  
 brahmaṇo vāhudeśāccaivānyāḥ kṣatriyajātayaḥ /  
-ūrudeśācca vaiśyāśca pādataḥ śūdrajātayaḥ // Valc_1.11 //
+ūrudeśācca vaiśyāśca pādataḥ śūdrajātayaḥ // 1.11 //
 
 janmanā jāyate śūdraḥ saṃskārairdvija ucyate /  
-vedapāṭhādbhavedvipro brāhmaṇo brahmavidyayā // Valc_1.12 //
+vedapāṭhādbhavedvipro brāhmaṇo brahmavidyayā // 1.12 //
 
 sārasvatāḥ kānyakubjā gauḍā maithilakolkalāḥ /  
-pañcagauḍāḥ samākṣyātāḥ vindhyasyottaravāsinaḥ // Valc_1.13 //
+pañcagauḍāḥ samākṣyātāḥ vindhyasyottaravāsinaḥ // 1.13 //
 
 karṇāṭāścaiva tailaṅgāḥ gurjjarā rāṣṭravāsinaḥ /  
-andhrāśca draviḍāḥ pañca vindhyadakṣiṇavāsinaḥ // Valc_1.14 //
+andhrāśca draviḍāḥ pañca vindhyadakṣiṇavāsinaḥ // 1.14 //
 
-sarvve dvijāḥ kānyakujāḥ māthuraṃ māgadhaṃ vinā /  
-māgadho brahmaṇā parvvūṃ kalpito dvija eva ca /  
-varāhasya ca gharmmeṇa māthuro jāyate tathā // Valc_1.15 /  
+sarvve dvijāḥ kānyakujāḥ māthuraṃ māgadhaṃ vinā / māgadho brahmaṇā parvvūṃ kalpito dvija eva ca /
+
+varāhasya ca gharmmeṇa māthuro jāyate tathā // 1.15 //
+
 vedavāṇāṅkaśaki tu gauḍe viprāḥ samāgatāḥ /  
-hayayānaṃ samāruhya sarvaśāstraviśāradāḥ // Valc_1.16 //
+hayayānaṃ samāruhya sarvaśāstraviśāradāḥ // 1.16 //
 
-[[003]]  
 medhātithiḥ kṣitīśaśca vītarāgasuṣeṇakau /  
-saubhariratnagarbhau ca tathā vipraḥ sudhānidhiḥ // Valc_1.17 //
+saubhariratnagarbhau ca tathā vipraḥ sudhānidhiḥ // 1.17 //
 
 tairūḍhā nṛpatervvākyāt sapta saptaśatātmajāḥ /  
 taddevavaśato jātāstāsu sapta sutā varāḥ /  
-varandaraṃ gatāḥ pañca kaniṣṭho rāḍhasaṃsthitau // Valc_1.18 //
+varandaraṃ gatāḥ pañca kaniṣṭho rāḍhasaṃsthitau // 1.18 //
 
 nṛpendrenādiśūreṇa cānītaṃ viprapañcakam /  
-pañcagotrānvitaṃ teṣāṃ nāma gotrañca kathyate // Valc_1.19 //
+pañcagotrānvitaṃ teṣāṃ nāma gotrañca kathyate // 1.19 //
 
 śrīharṣasya bharadvājo dakṣasya kāśyapaḥ smṛtaḥ /  
 vedagarbhasya sāvarṇo vātsyaśca chāndaḍasya ca /  
-śāṇḍilyagotraḥ kathito bhaṭṭanārāyaṇasya ca // Valc_1.20 //
+śāṇḍilyagotraḥ kathito bhaṭṭanārāyaṇasya ca // 1.20 //
 
 bhaṭṭataḥ ṣoḍaśodbhūtā dakṣataścāpi ṣoḍaśa /  
 catvāraḥ śrīharṣajātā bharadvājakulodvahāḥ /  
-dvādaśa vedagarbhācca tathaikādatha chāndaḍāt // Valc_1.21 //
+dvādaśa vedagarbhācca tathaikādatha chāndaḍāt // 1.21 //
 
 kecidviprā āgatāśca vaidikā vedapāragāḥ /  
-pāścātyā dākṣiṇātyāśca śeṣoktā drāviḍāḥ smṛtāḥ // Valc_1.22 //
+pāścātyā dākṣiṇātyāśca śeṣoktā drāviḍāḥ smṛtāḥ // 1.22 //
 
 ballālaviṣaye nūnaṃ kulīmā devatāḥ svayam /  
-śrotriyā meravo jñeyā ghaṭakāḥ stutipāṭhakāḥ // Valc_1.23 //
+śrotriyā meravo jñeyā ghaṭakāḥ stutipāṭhakāḥ // 1.23 //
 
 ācāro vinayo vidyā pratiṣṭhā tīrthadarśanam /  
-niṣṭhāvṛttistapodānaṃ navadhā kulalakṣaṇam // Valc_1.24 //
+niṣṭhāvṛttistapodānaṃ navadhā kulalakṣaṇam // 1.24 //
 
 kāmamāmaraṇāt tiṣṭhet gṛhe kanyarttumatyapi /  
-na caivaināṃ prayacchettu kulahīnāya karhicit // Valc_1.25 //
+na caivaināṃ prayacchettu kulahīnāya karhicit // 1.25 //
 
-[[004]]  
 ekāṃ śākhāṃ sakalpāṃ vā ṣaḍbhiraṅgairadhītya ca /  
-ṣaṭkarmmanirato vipraḥ śrotriyo nāma dharmmavit // Valc_1.26 //
+ṣaṭkarmmanirato vipraḥ śrotriyo nāma dharmmavit // 1.26 //
 
 guṇānusārato'kāri kulīnaścaiva maulikaḥ /  
-vaṃśajaśca purā rājñā vallālena suniścitam // Valc_1.27 //
+vaṃśajaśca purā rājñā vallālena suniścitam // 1.27 //
 
 iti vallālacarite varṇānāmutpattikathanam |
 
-atha pratigrāhi-saṃjñā-kāraṇa-kathanama |
+**atha pratigrāhi-saṃjñā-kāraṇa-kathanama |**
+
 dhenuṃ svarṇamayīṃ yajñe viprebhyaḥ pradadau nṛpaḥ /  
-dhenostasyāḥ svarṇamayyāśchedane patito'bhavat // Valc_1.28 //
+dhenostasyāḥ svarṇamayyāśchedane patito'bhavat // 1.28 //
 
 tato nirvvāsito rājñā kaścana svarṇakārakaḥ /  
-viprāḥ pratigrahājjātāḥ sarvvadharmmabahiṣkṛtāḥ // Valc_1.29 //
+viprāḥ pratigrahājjātāḥ sarvvadharmmabahiṣkṛtāḥ // 1.29 //
 
 iti pratigrāhikāraṇam |
 
-atha pratigrāhi-saṃjñakānāṃ sagrāmi-nāmāni |
+**atha pratigrāhi-saṃjñakānāṃ sagrāmi-nāmāni |**
+
 śaṅkare pītamuṇḍī ca gaḍopi ca divākaraḥ /  
-guḍo dāḍakanāmā ca dokaḍiścaiva pippalī // Valc_1.30 //
+guḍo dāḍakanāmā ca dokaḍiścaiva pippalī // 1.30 //
 
 vandyo mārttaṇḍanāmā ca brāhmaṇo nāma nāmataḥ /  
-āyāniśca gaṇāyiśca hāḍo gopī ca vandyajāḥ // Valc_1.31 //
+āyāniśca gaṇāyiśca hāḍo gopī ca vandyajāḥ // 1.31 //
 
-[[005]]  
 māṣo dokaḍināmā ca rāyo ca madhusūdanaḥ /  
-kuśiko yavanāmā ca haḍo nārāyaṇo 'pi ca // Valc_1.32 //
+kuśiko yavanāmā ca haḍo nārāyaṇo 'pi ca // 1.32 //
 
 mahintā dividho nāma dāvāriścaiva keśavaḥ /  
-caṭṭaḥ śakunināmā ca tailavāṭīrnayārikaḥ // Valc_1.33 //
+caṭṭaḥ śakunināmā ca tailavāṭīrnayārikaḥ // 1.33 //
 
 kundo viśveśvaro nāma vandyajo viṭhusaṃjñakaḥ /  
-ghoṣajau bhrātarāvetau madanaviśvarūpakau // Valc_1.34 //
+ghoṣajau bhrātarāvetau madanaviśvarūpakau // 1.34 //
 
 gāṅgulirhāsyanāmā ca pūtirgautamasaṃjñakaḥ /  
-parāśarākhyaḥ śimlī ca śaṅkaro ḍiṇḍisaṃjñakaḥ // Valc_1.35 /  
+parāśarākhyaḥ śimlī ca śaṅkaro ḍiṇḍisaṃjñakaḥ // 1.35 //
+
 amī viprakulodbhatūā godānaṃ jagṛhurdvijāḥ /  
-teṣāṃ sambandhamātreṇa paṅke gauriva sīdati // Valc_1.36 //
+teṣāṃ sambandhamātreṇa paṅke gauriva sīdati // 1.36 //
 
 sambandhe bhojane caiva dāne yajñe tathaiva ca /  
-vidvadbhiḥ śrāddhakāle ca varjjyā ete punaḥ punaḥ // Valc_1.37 //
+vidvadbhiḥ śrāddhakāle ca varjjyā ete punaḥ punaḥ // 1.37 //
 
 iti pratigrāhiṇāṃ nāmādayaḥ |
 
-atha pratigrāhisutānāṃ vivāhakathanam |
-gaṇakanyā vaśiṣṭhena ṭoṭena śakuneḥ sutāḥ /  
-hāḍkanyā dāyikena kubero hāsyajāpatiḥ // Valc_1.38 //
+**atha pratigrāhisutānāṃ vivāhakathanam |**
 
-cakrapāṇināpi kanyā gṛhītā dhanalobhataḥ /  
-[[006]]
+gaṇakanyā vaśiṣṭhena ṭoṭena śakuneḥ sutāḥ /  
+hāḍkanyā dāyikena kubero hāsyajāpatiḥ // 1.38 //
+
+cakrapāṇināpi kanyā gṛhītā dhanalobhataḥ /
 
 viṭhusutāpatirbhūtvā caṭṭajaḥ kulabhūṣaṇaḥ /  
-pratigrāhisutodvāhāt ṣaḍete vaṃśajāḥ smṛtāḥ // Valc_1.39 //
+pratigrāhisutodvāhāt ṣaḍete vaṃśajāḥ smṛtāḥ // 1.39 //
 
-śrotriyāya sutāṃ dattvā kulīno vaṃśajaḥ punaḥ // Valc_1.40 //
+śrotriyāya sutāṃ dattvā kulīno vaṃśajaḥ punaḥ // 1.40 //
+
 grāmaṃ labdhvā ca vallālāt kauṇḍilyastatpracāritaḥ /  
-yavagrāmī kaḍāro ca kauṇḍilyo vaiduḍīstathā // Valc_1.41 //
+yavagrāmī kaḍāro ca kauṇḍilyo vaiduḍīstathā // 1.41 //
 
 iti pratigrāhisutānāṃ vivāhakathanam |
 
-atha pañcagotrīyānāṃ sagrāmi-nāmādi-kathanam |
+**atha pañcagotrīyānāṃ sagrāmi-nāmādi-kathanam |**
+
 atha śāṇḍilyagotrasya bhaṭṭanārāyaṇasya vaṃśadharāṇāṃ gāṁināmāni |  
 ādau vandyo varāhaḥ syāt rāmo gaḍgaḍistathā /  
-nṛpaḥ syāt keśaraścaiva nānaḥ kusumakaulikaḥ // Valc_1.42 //
+nṛpaḥ syāt keśaraścaiva nānaḥ kusumakaulikaḥ // 1.42 //
 
 vāṭuḥ syāt pārihālosau kulabhirguināmakaḥ /  
-gaṇo ghoṣalitāṃ prāptaḥ seyuḥ śāṇḍīśvarīstathā // Valc_1.43 //
+gaṇo ghoṣalitāṃ prāptaḥ seyuḥ śāṇḍīśvarīstathā // 1.43 //
 
 vuḍomāścarakaścaiva, vaṭavyālo vikarttanaḥ /  
-vasurāyistathā nīlaḥ kaḍyālo madhusūdanaḥ // Valc_1.44 //
+vasurāyistathā nīlaḥ kaḍyālo madhusūdanaḥ // 1.44 //
 
 kuśī ca koyanāmā ca kulisā caiva vāsukaḥ /  
-ākāśo mādhavo dīrghagrāmī caiva mahāmatiḥ // Valc_1.45 //
+ākāśo mādhavo dīrghagrāmī caiva mahāmatiḥ // 1.45 //
 
 ete ṣoḍaśa śāṇḍilyāḥ kathitā rājapūjitāḥ /  
-tataḥ kāśyapa-gotrīya-dakṣa-vaṃśaśca kathyate // Valc_1.46 //
+tataḥ kāśyapa-gotrīya-dakṣa-vaṃśaśca kathyate // 1.46 //
 
-[[007]]
+**atha kāśyapagotrasya dakṣasya vaṃśadharāṇāṃ gāṁināmāni |**
 
-atha kāśyapagotrasya dakṣasya vaṃśadharāṇāṃ gāṁināmāni |  
 dhīro 'bhavat guḍīgrāmī nīraḥ syādāmarūlikaḥ /  
-bhūriṣṭālaḥ śubhaścaiva śambhuḥ syāttailavāṭikaḥ // Valc_1.47 //
+bhūriṣṭālaḥ śubhaścaiva śambhuḥ syāttailavāṭikaḥ // 1.47 //
 
 kautukaḥ pītamuṇḍī syāt caṭṭagrāmī sulocanaḥ /  
-palaśāyī pālunāmā haḍḥkāko matastathā // Valc_1.48 //
+palaśāyī pālunāmā haḍḥkāko matastathā // 1.48 //
 
 poḍāriḥ kṛṣṇasaṃjño 'sau pāladhī rāmanāmakaḥ /  
-jananāmā koyāriḥ syāt parkkaṭirvanamālikaḥ // Valc_1.49 //
+jananāmā koyāriḥ syāt parkkaṭirvanamālikaḥ // 1.49 //
 
 simalāyī śrīhariḥ syāt jaṭaḥ pūṣalikastathā /  
 bhaṭṭagrāmī śaśidharo mūlagrāmī ca keśavaḥ /  
-ete ṣoḍaśa bhūdevāḥ jñeyāḥ kāśyapasaṃjñakāḥ // Valc_1.50 //
+ete ṣoḍaśa bhūdevāḥ jñeyāḥ kāśyapasaṃjñakāḥ // 1.50 //
 
-atha bharadvājagotrasya śrīharṣasya vaṃśadharāṇām gāṁināmāni |
+**atha bharadvājagotrasya śrīharṣasya vaṃśadharāṇām gāṁināmāni |**
+
 dhāṁdunāmā mukhaiṭiḥ syāt janaḥ syāddīnasāyikaḥ /  
-nānaḥ sāhariko jñeyo rāyī ca rāmanāmakaḥ // Valc_1.51 //
+nānaḥ sāhariko jñeyo rāyī ca rāmanāmakaḥ // 1.51 //
 
 śrīharṣasya sutā ete bharadvājakulodbhavāḥ /  
-sarvvadeśeṣu viditamagravartacatuṣṭayam // Valc_1.52 //
+sarvvadeśeṣu viditamagravartacatuṣṭayam // 1.52 //
 
-[[008]]
+**atha sāvarṇagotrasya vedagarbhasya vaṃśadharāṇāṃ gāṁināmāni |**
 
-atha sāvarṇagotrasya vedagarbhasya vaṃśadharāṇāṃ gāṁināmāni |  
 gāṅgulī halanāmā ca kundo rājyadharastathā /  
-vaśiṣṭhaḥ siddhalo jñeyo dāyī ca madano bhavat // Valc_1.53 //
+vaśiṣṭhaḥ siddhalo jñeyo dāyī ca madano bhavat // 1.53 //
 
 viśvarūpastathā nandī vāligrāmī kumārakaḥ /  
-yogī siyāriko jñeyaḥ puṃsiko rāmanāmakaḥ // Valc_1.54 //
+yogī siyāriko jñeyaḥ puṃsiko rāmanāmakaḥ // 1.54 //
 
 dakṣaḥ sākaṭasaṃjño 'sau pārī ca madhusūdanaḥ /  
 ghaṇṭāgrāmī mādhavaśca nāyārī ca guṇākaraḥ /  
-ete putrā mahāprājñāḥ sāvarṇā dvādaśa smṛtāḥ // Valc_1.55 //
+ete putrā mahāprājñāḥ sāvarṇā dvādaśa smṛtāḥ // 1.55 //
 
-atha vātsyagotrasya chāndaḍsya vaṃśadharāṇāṃ gāṁināmāni |
+**atha vātsyagotrasya chāndaḍsya vaṃśadharāṇāṃ gāṁināmāni |**
+
 ravirmahintā surabhiśca ghoṣaḥ kaviḥ pṛthivyāṃ khalu śimbalālaḥ /  
-mahāyaśā vāpulikaśca piplī dhīraśca pūtirnanu śaṅkarākhyaḥ // Valc_1.56 //
+mahāyaśā vāpulikaśca piplī dhīraśca pūtirnanu śaṅkarākhyaḥ // 1.56 //
 
 viśvambharo 'bhūt khalu pūrbbagrāmī vātsyāśca tādarthanivāsadeśāḥ
 
-[[009]]
-
 śrīśrīdharobhūt khalu kāñjivillī nārāyaṇo nāma ca kāñjiyārī /  
-cautkhaṇḍiko nāma guṇākaraḥ syāt mano dīghālo bhuvi rudratulyaḥ // Valc_1.57 //
+cautkhaṇḍiko nāma guṇākaraḥ syāt mano dīghālo bhuvi rudratulyaḥ // 1.57 //
 
-atha gauṇakulīnānāmullekhanam |
+**atha gauṇakulīnānāmullekhanam |**
+
 dīrghāṅgī pāriḥ kulabhī poḍārī rāiḥ keśarī /  
 ghaṇṭā ḍiṇḍiḥ pītamuṇḍīr mahintā guḍpippalī /  
 haḍśca gaḍgaḍiścaiva ime gauṇāḥ prakīrttitāḥ /  
-ataḥparaṃ viśeṣaṃ yadatraiva varṇyate mayā // Valc_1.58 //
+ataḥparaṃ viśeṣaṃ yadatraiva varṇyate mayā // 1.58 //
 
 ekadā rājavallālaḥ kaulinya-sthāpanāya ca /  
-āmantrayāmāsa viprān sabhārohaṇa-karmmaṇi // Valc_1.59 //
+āmantrayāmāsa viprān sabhārohaṇa-karmmaṇi // 1.59 //
 
 nityakarmmāṇi niṣpādya tatastanniścite 'hani /  
-āyayurbrāhmaṇāḥ sarvve sabhāyāṃ nṛpasannidhau // Valc_1.60 //
+āyayurbrāhmaṇāḥ sarvve sabhāyāṃ nṛpasannidhau // 1.60 //
 
 kecit praharamadhye ca sārddhapraharamadhyataḥ /  
-sārddhadviprahare ke vā yayurnṛpatisannidhim // Valc_1.61 //
+sārddhadviprahare ke vā yayurnṛpatisannidhim // 1.61 //
 
-[[010]]  
 tatastu matimān rājā vivicya dvija-ceṣṭitān /  
-kaulīnyādiyathāyogyaṃ tebhyastatra dadau mudā // Valc_1.62 //
+kaulīnyādiyathāyogyaṃ tebhyastatra dadau mudā // 1.62 //
 
 sārddhadvipraharātīte sabhāyāmāgatāstu ye /  
-te samparṇūdharmma-niṣṭhāḥ kaulīnyaṃ lebhire dvijāḥ // Valc_1.63 //
+te samparṇūdharmma-niṣṭhāḥ kaulīnyaṃ lebhire dvijāḥ // 1.63 //
 
 ye sārddhaprahare prāptāḥ śrotriyāste prakīrttitāḥ /  
-babhūrgauṇakulīnāste yāmāntaragatāstu ye // Valc_1.64 //
+babhūrgauṇakulīnāste yāmāntaragatāstu ye // 1.64 //
 
 kālenādiśrotriyeṣu viśuddheṣu niveśitāḥ /  
-āsan gauṇāśca vikhyātāḥ kaṣṭaśrotriyasaṃjñayā // Valc_1.65 //
+āsan gauṇāśca vikhyātāḥ kaṣṭaśrotriyasaṃjñayā // 1.65 //
 
 yathā gauṇāstathā kaṣṭā heyā eva samaṃ sadā /  
-iti rāḍhīyaviprāṇāṃ kathitaḥ kulaniścayaḥ // Valc_1.66 //
+iti rāḍhīyaviprāṇāṃ kathitaḥ kulaniścayaḥ // 1.66 //
 
 iti rāḍhīyaviprāṇām kaulīnyādiprāptikathanam /
 
-atha varendravaṃśakathanam /
+**atha varendravaṃśakathanam /**
+
 kāśyape 'ṣṭādaśa jñeyāḥ śāṇḍilyeṣu caturdaśa /  
-caturvviṃśatirvātsyānām bharadvāje tathāvidhaḥ // Valc_1.67 //
+caturvviṃśatirvātsyānām bharadvāje tathāvidhaḥ // 1.67 //
 
 sāvarṇe viṃśatirjñeyāḥ kathitāḥ pañcagotrakāḥ /  
-teṣāṃ grāmī savistāraṃ kathyate ca yathākramam // Valc_1.68 //
+teṣāṃ grāmī savistāraṃ kathyate ca yathākramam // 1.68 //
 
-[[011]]
+**atha kāśyapagotrasya kṛpānidhervaṃśadharāṇām gāṁināmāni /**
 
-atha kāśyapagotrasya kṛpānidhervaṃśadharāṇām gāṁināmāni /  
 karañjo bhāduḍī maitro bālayaṣṭikakeralau /  
-madhugrāmī balīhārī moyālī bījakuñjakaḥ // Valc_1.69 //
+madhugrāmī balīhārī moyālī bījakuñjakaḥ // 1.69 //
 
 koṭiḥ sarvvagrāmakoṭiḥ pareśaścaiva dhosakaḥ /  
 bhadrayāmī cāśrukoṭiḥ śaragrāmī ca viśrutaḥ /  
-velagrāmī camagrāmau vaṃśajāśca kṛpānidheḥ // Valc_1.70 //
+velagrāmī camagrāmau vaṃśajāśca kṛpānidheḥ // 1.70 //
 
-atha śāṇḍilyagotrasya dāmodarasya vaṃśadharāṇāṃ gāṁināmāni /
+**atha śāṇḍilyagotrasya dāmodarasya vaṃśadharāṇāṃ gāṁināmāni /**
+
 rudravāgcī sādhuvāgcī lāhiḍī campaṭistathā /  
-nandanāvāṭī kālindī caṭṭagrāmī ca pūṣaṇaḥ // Valc_1.71 //
+nandanāvāṭī kālindī caṭṭagrāmī ca pūṣaṇaḥ // 1.71 //
 
 śiharirviśī matsyāśī veluḍīścampasaṃjñakaḥ /  
-suvarṇatoṭaḥ śāṇḍilyodāmodarasya vaṃśajāḥ // Valc_1.72 //
+suvarṇatoṭaḥ śāṇḍilyodāmodarasya vaṃśajāḥ // 1.72 //
 
-atha vātsyagotrasya dharādharasya vaṃśadharāṇāṃ gāṁināmāni /
-saṃyāminī bhīmakālī bhaṭṭaśālī ca kuḍmuḍiḥ // Valc_1.73 //
-[[012]]  
+**atha vātsyagotrasya dharādharasya vaṃśadharāṇāṃ gāṁināmāni /**  
+saṃyāminī bhīmakālī bhaṭṭaśālī ca kuḍmuḍiḥ // 1.73 //
+
 bhāḍiyālaḥ kāmakālī vātsyagrāmī ca lakṣakaḥ /  
-voḍgrāmī jāmarūkhī kālīgrāmī kalīharaḥ // Valc_1.74 //
+voḍgrāmī jāmarūkhī kālīgrāmī kalīharaḥ // 1.74 //
 
 śītalī dhosalī caiva tāluḍī kukkuṭī tathā /  
-nidrālī cākṣuṣagrāmī deuli siharī tathā // Valc_1.75 //
+nidrālī cākṣuṣagrāmī deuli siharī tathā // 1.75 //
 
 prauṇḍrīkākṣiḥ śrutavaṭī caturāndī tathā smṛtaḥ /  
-kālindī vātsyagotrasya dharādharasya vaṃśajāḥ // Valc_1.76 //
+kālindī vātsyagotrasya dharādharasya vaṃśajāḥ // 1.76 //
 
-atha bharadvājagotrasya gautamasya vaṃśadharāṇāṃ gāṁināmāni /
+**atha bharadvājagotrasya gautamasya vaṃśadharāṇāṃ gāṁināmāni /**
+
 bhādaḍo lāḍḍela-jhāmā jhāmālī jhampaṭī ca vā /  
-urttivāhī ugrarekhī ākhu-ratnābalī khaniḥ // Valc_1.70 //
+urttivāhī ugrarekhī ākhu-ratnābalī khaniḥ // 1.70 //
 
 gosvāśirāthaḥ pisvīni ceṅgā cākhuri pippalī /  
-viśālā kāñcanagrāmī asṛk śākoṭakastathā // Valc_1.78 //
+viśālā kāñcanagrāmī asṛk śākoṭakastathā // 1.78 //
 
 kṣetragrāmī rājagrāmī nandīgrāmī ca jadhyalaḥ /  
-puktirvṛhatī gotreṣu bharadvājeṣu gotamāt // Valc_1.79 //
+puktirvṛhatī gotreṣu bharadvājeṣu gotamāt // 1.79 //
 
-atha sāvarṇagotrasya parāśarasya vaṃśadharāṇāṃ gāṁināmāni /
+**atha sāvarṇagotrasya parāśarasya vaṃśadharāṇāṃ gāṁināmāni /**
+
 siṃhaḍālaka unduḍī śṛṅgī pākaḍī ledhuḍī /  
-dhundhuḍī tātoyā setuḥ kapālī lomapeṭarau // Valc_1.80 //
+dhundhuḍī tātoyā setuḥ kapālī lomapeṭarau // 1.80 //
 
-[[013]]  
 pañcavaṭī khaṇḍavaṭī nikaḍiśca samudrakaḥ /  
-puṇḍariko yaśogrāmī ketugrāmī ca viśrutaḥ // Valc_1.81 //
+puṇḍariko yaśogrāmī ketugrāmī ca viśrutaḥ // 1.81 //
 
 puṣpapo bhāduṣī caiva varendrā gāṁisaṃjñakāḥ /  
-munikalpā amī jātā sāvarṇeṣu parāśarāt // Valc_1.82 //
+munikalpā amī jātā sāvarṇeṣu parāśarāt // 1.82 //
 
-atha vaidikānāṃ kaulinyādivihīnatvakāraṇam |
+**atha vaidikānāṃ kaulinyādivihīnatvakāraṇam |**
+
 vaidikā brāhmaṇā āsan vaṇijāṃ pakṣapātiṇaḥ /  
-tatastānsadasi krodhānnājuhāva mahīpatiḥ // Valc_1.83 //
+tatastānsadasi krodhānnājuhāva mahīpatiḥ // 1.83 //
 
 nākāṅkṣannabhihāraṃ te rājadattaṃ tapodhanāḥ /  
-brāhmaṇāḥ brahmavidvāṃso vaidikā iti kecana // Valc_1.84 //
+brāhmaṇāḥ brahmavidvāṃso vaidikā iti kecana // 1.84 //
 
 iti vaidikānāṃ kaulīnyādirāhityakathanam /
 
-atha kānyakubjāgata-kāyasyānāṃ nāmagotrāṇi /
+**atha kānyakubjāgata-kāyasyānāṃ nāmagotrāṇi /**
+
 kāśyape gotre sañjāto dakṣanāmā mahāmatiḥ /  
-tasya dāso gautamasya gotre daśaratho vasuḥ // Valc_1.85 //
+tasya dāso gautamasya gotre daśaratho vasuḥ // 1.85 //
 
 śāṇḍilyagotre saṃbhūte bhaṭṭanārāyaṇaḥ kvatī /  
-tasya saukālino dāso ghoṣajo makarandakaḥ // Valc_1.86 //
+tasya saukālino dāso ghoṣajo makarandakaḥ // 1.86 //
 
 bharadvājeṣu vikhyātaḥ śrīharṣo munisattamaḥ /  
-dāsastasya virāṭākhyaḥ guhakaḥ kāśyapaḥ smṛtaḥ // Valc_1.87 //
+dāsastasya virāṭākhyaḥ guhakaḥ kāśyapaḥ smṛtaḥ // 1.87 //
 
-[[014]]  
 sāvarṇagotro nirdiṣṭo vedagarbhastapodhanaḥ /  
 tasya dāso mitravaṃśo viśvāmitrasya gotrakaḥ /  
-kālidāsa iti khyātaḥ śūdravaṃśasamudbhavaḥ // Valc_1.88 //
+kālidāsa iti khyātaḥ śūdravaṃśasamudbhavaḥ // 1.88 //
 
 vātsyagotreṣu sambhūtaḥ chāndaḍ iti saṃjñitaḥ /  
 maudgalyagotrakodattaḥ puruṣottamasaṃjñakaḥ /  
-eteṣāṃ rakṣaṇārthāya svāgato gauḍhmaṇḍalam // Valc_1.89 //
+eteṣāṃ rakṣaṇārthāya svāgato gauḍhmaṇḍalam // 1.89 //
 
 ye ghoṣavasumitrāstu kulīnāḥ sarvva eva te /  
 deva-dattau senasiṃghau pālitaśca karo guhaḥ /  
-dāsaśca madhyamā aṣṭau dvisaptatirgharāstataḥ // Valc_1.90 //
+dāsaśca madhyamā aṣṭau dvisaptatirgharāstataḥ // 1.90 //
 
 aśīti rmaulikā rājavallālasena-sammatāḥ /  
-dvisaptatirgharā ye te kāyastheṣvadhamāḥ smṛtāḥ // Valc_1.91 //
+dvisaptatirgharā ye te kāyastheṣvadhamāḥ smṛtāḥ // 1.91 //
 
-atha guṇavatkāyasthapraśaṃsā /
+**atha guṇavatkāyasthapraśaṃsā /**
+
 śūdrāstu ye dānaparā bhavanti vratānvitā vipraparāyaṇāśca /  
-annaṃ hi teṣāṃ satataṃ subhojyaṃ bhavet dvijair dṛṣṭam idaṃ purātanaiḥ // Valc_1.92 //
+annaṃ hi teṣāṃ satataṃ subhojyaṃ bhavet dvijair dṛṣṭam idaṃ purātanaiḥ // 1.92 //
 
 ityānandabhaṭṭaprokte vallālacarite pūrvvakhaṇḍaṃ sampūrṇam |
 
-[[015]]
-
-vallālacaritam
-
-uttarakhaṇḍam
+vallālacaritam uttarakhaṇḍam
 
 atha prathamo 'dhyāyaḥ |  
 vallālacaritaṃ pūrbbakhaṇḍīyaṃ kathitaṃ mayā /  
-śrūyatāmuttare khaṇḍe vistarāt kathyate 'dhunā // Valc_2,1.1 //
+śrūyatāmuttare khaṇḍe vistarāt kathyate 'dhunā // 2,1.1 //
 
 senavaṃśadharo rājā vallālo nāma viśrutaḥ /  
-puremāmabhunak pṛthvīṃ prabhāvākṣataśāsanaḥ // Valc_2,1.2 //
+puremāmabhunak pṛthvīṃ prabhāvākṣataśāsanaḥ // 2,1.2 //
 
 prabhuśca yauvanastho 'pi tasminnāsīdvivekatā /  
-nāhāri brāhmaṇī kanyā kadācidapi bhūbhṛtā // Valc_2,1.3
+nāhāri brāhmaṇī kanyā kadācidapi bhūbhṛtā // 2,1.3 //
 
 kāmācāro 'pi dṛpto 'pi sa priyaṅkarakiṅkaraḥ /  
-kadācicca parastrīṇāṃ jāratvaṃ nākaronnṛpaḥ // Valc_2,1.4 //
+kadācicca parastrīṇāṃ jāratvaṃ nākaronnṛpaḥ // 2,1.4 //
 
 asevi cāṇḍālakanyā rājñā dvādaśavārṣikī /  
-naṭīkanyā ca siddhyarthaṃ pāṣaṇḍamatavarttinā // Valc_2,1.5 //
+naṭīkanyā ca siddhyarthaṃ pāṣaṇḍamatavarttinā // 2,1.5 //
 
 yāvannāsīt bhaṭṭapādairupadiṣṭo mahīpatiḥ /  
-tāvat sa kṛtavān karmma tattat sajjanagarhitam // Valc_2,1.6 //
+tāvat sa kṛtavān karmma tattat sajjanagarhitam // 2,1.6 //
 
-[[016]]  
 bhaṭṭānuvratinā tena tato vimalabuddhinā /  
-kiṃ kiṃ nānuṣṭhitaṃ karmma brāhmaṇānāṃ priyaṅkaram // Valc_2,1.7 //
+kiṃ kiṃ nānuṣṭhitaṃ karmma brāhmaṇānāṃ priyaṅkaram // 2,1.7 //
 
 vaṅgavāgadaḍivārendrarāḍhābhūrmithilāpi ca /  
-tasyāsīdvipulaṃ rāṣṭrametadviṣayapañcakam // Valc_2,1.8 //
+tasyāsīdvipulaṃ rāṣṭrametadviṣayapañcakam // 2,1.8 //
 
 vasatisma nṛpaḥ śrīmān purā gauḍe purottame /  
-kadācidvā yathākāmaṃ nagare vikrame pure // Valc_2,1.9 //
+kadācidvā yathākāmaṃ nagare vikrame pure // 2,1.9 //
 
 svarṇagrāme kadācidvā prāsāde sumanohare /  
-ramamānaḥ saha śrībhirdivīva tridiveśvaraḥ // Valc_2,1.10 //
+ramamānaḥ saha śrībhirdivīva tridiveśvaraḥ // 2,1.10 //
 
 vaihārikāsu vidyāsu vājipṛṣṭhe ca paṇḍitaḥ /  
-śastrāsteṣu paraṃ dakṣo dāne karṇa ivāparaḥ // Valc_2,1.11 //
+śastrāsteṣu paraṃ dakṣo dāne karṇa ivāparaḥ // 2,1.11 //
 
 ityānandabhaṭṭaprokte vallālacarite vallālaparicayo nāma prathamo 'dhyāyaḥ |
 
-[[017]]
-
 atha dvitīyo 'dhyāyaḥ |  
 purodantapurādhīśaṃ jigīṣuravanīpatiḥ /  
-vittāḍhyādvallabhānandāgniṣkakoṭiṃ gṛhītavān // Valc_2,2.1 //
+vittāḍhyādvallabhānandāgniṣkakoṭiṃ gṛhītavān // 2,2.1 //
 
 vāraṃ vāraṃ jito rājā yato maṇipurāhave /  
-tato 'bhiyānaṃ ghoraṃ sa karttumāsītsamudyataḥ // Valc_2,2.2 //
+tato 'bhiyānaṃ ghoraṃ sa karttumāsītsamudyataḥ // 2,2.2 //
 
 vallabhe 'dātukāme 'pi dṛṣṭvā saṃvidvyatikramam /  
-preṣayāmāsa dūtaṃ sa vaṇijāya mahātmane // Valc_2,2.3 //
+preṣayāmāsa dūtaṃ sa vaṇijāya mahātmane // 2,2.3 //
 
 sa dūtaḥ saṅkakoṭasthaṃ vallabhaṃ samupāgataḥ /  
-vijñāpayāmāsa tadā vallālanṛpaśāsanam // Valc_2,2.4 //
+vijñāpayāmāsa tadā vallālanṛpaśāsanam // 2,2.4 //
 
 vallāla uvāca:  
 yathāsmābhi rhi karttavyaṃ saṃyānaṃ prati kīkaṭam /  
-vidhāya sumahodyogaṃ ṣaḍṅgabalasaṃyutaiḥ // Valc_2,2.5 //
+vidhāya sumahodyogaṃ ṣaḍṅgabalasaṃyutaiḥ // 2,2.5 //
 
 tato vallabhacandraḥ sa gṛhṇan prāṇityalekhanam /  
-preṣayan tu sārddhakoṭiṃ suvarṇamiti māciram // Valc_2,2.6 //
+preṣayan tu sārddhakoṭiṃ suvarṇamiti māciram // 2,2.6 //
 
 vallabha uvāca:  
 amitavyayinā rājñā kālikā pātitā sakṛt /  
-kiṃ brūmo nṛpatiṃ naivaṃ mayā dṛṣṭaḥ satāṃ vidhiḥ // Valc_2,2.7 //
+kiṃ brūmo nṛpatiṃ naivaṃ mayā dṛṣṭaḥ satāṃ vidhiḥ // 2,2.7 //
 
-[[018]]  
 kasmādvā samarodyogaḥ labdhasya paripālanam /  
-rāṣṭrasyaivocitaṃ karttuṃ yuddhametadakāraṇam // Valc_2,2.8 //
+rāṣṭrasyaivocitaṃ karttuṃ yuddhametadakāraṇam // 2,2.8 //
 
 tyajyatām grāṁvārabuddhiḥ prajānāṃ hitakāmyayā /  
-prajākṣayakaraṃ yuddhamadharmmyaṃ nirayapradam // Valc_2,2.9 //
+prajākṣayakaraṃ yuddhamadharmmyaṃ nirayapradam // 2,2.9 //
 
 yadṛcchācāro nṛpatī rājadharmmaṃ na paśyati /  
-arakṣaṇe mahaddoṣaḥ kiṃ guṇo rāṣṭravarddhanaiḥ // Valc_2,2.10 //
+arakṣaṇe mahaddoṣaḥ kiṃ guṇo rāṣṭravarddhanaiḥ // 2,2.10 //
 
 kṣetriyaṃ bhagavadbhaktamathavā muṣalaṃ dhanuḥ /  
-na ko 'pi puruṣaḥ karttuṃ kadācidbhavati prabhuḥ // Valc_2,2.11 //
+na ko 'pi puruṣaḥ karttuṃ kadācidbhavati prabhuḥ // 2,2.11 //
 
 arakṣitvā prajā rājā kevalaṃ valimādadat /  
-ayaśo mahadāpnoti nirayañcaiva gacchati // Valc_2,2.12 //
+ayaśo mahadāpnoti nirayañcaiva gacchati // 2,2.12 //
 
 ityāhuḥ kośātakinaḥ kiṃ rājanayacarccayā /  
-rājanīti rhi vijñeyaṃ śatrūṇāṃ parimardanam // Valc_2,2.13 //
+rājanīti rhi vijñeyaṃ śatrūṇāṃ parimardanam // 2,2.13 //
 
 athavā vigrahairyasmāt pīḍyante 'smadvidhā janāḥ /  
-ulapā iva sāmānyā bravīmi tena hetunā // Valc_2,2.14 //
+ulapā iva sāmānyā bravīmi tena hetunā // 2,2.14 //
 
 yadi syānnṛpati rddadyāt karādānasamanvitam /  
-ādhitve harikelīyaṃ ṛṇaṃ dātuṃ tadotsahe // Valc_2,2.15 //
+ādhitve harikelīyaṃ ṛṇaṃ dātuṃ tadotsahe // 2,2.15 //
 
 tasya tadbhāṣitaṃ sarvvaṃ sa dūtaḥ śrāntavāhanaḥ /  
-vikramaṃ puramāgatya vallālāya nyavedayat // Valc_2,2.16 //
+vikramaṃ puramāgatya vallālāya nyavedayat // 2,2.16 //
 
 etacchrutvātha sandeśaṃ vallālaḥ pṛthivīpatiḥ /  
-manyunā sa prajajvāla kuṭaṅko vahninā yathā // Valc_2,2.17 //
+manyunā sa prajajvāla kuṭaṅko vahninā yathā // 2,2.17 //
 
 tadāsya kopatāmrāsyāt susrāva svedaśambaram /  
-agnisaṃyogataḥ svinnadahyamānendhanād yathā // Valc_2,2.18 //
+agnisaṃyogataḥ svinnadahyamānendhanād yathā // 2,2.18 //
 
 vallabhe jrātasaṃroṣo nirddoṣeṣu vaṇikṣvapi /  
-kruddho bhūtvā sa vallālaḥ cakāra kadanaṃ bhṛśam // Valc_2,2.19 //
+kruddho bhūtvā sa vallālaḥ cakāra kadanaṃ bhṛśam // 2,2.19 //
 
 śulkādānamiṣeṇāpi jahāra vaṇijāṃ balāt /  
-vyavahāre dhṛtaṃ vastu keṣāñcit krośatāmapi // Valc_2,2.20 //
+vyavahāre dhṛtaṃ vastu keṣāñcit krośatāmapi // 2,2.20 //
 
 asavarṇāvivāhastu niṣiddhopi kalau yuge /  
-govindāḍhyasya kanyāṃ sa jahāra vaṇijo balāt // Valc_2,2.21 //
+govindāḍhyasya kanyāṃ sa jahāra vaṇijo balāt // 2,2.21 //
 
 naharddevo 'pi sauvarṇādanudarśaṃ cakāra ha /  
-kulavṛddhaiḥ sahāgatya nāpi pratyagrahīcca tam // Valc_2,2.22 //
+kulavṛddhaiḥ sahāgatya nāpi pratyagrahīcca tam // 2,2.22 //
 
 tataḥ sa mantrayan rājā gūḍhṃ cāṭuviṭaiḥ saha /  
-pīḍayāmāsa vaṇijo dūtañcedamuvāca ha // Valc_2,2.22 //
+pīḍayāmāsa vaṇijo dūtañcedamuvāca ha // 2,2.22 //
 
 vallāla uvāca:  
 suvarṇā vaṇijo rāṣṭre duḥśīlā dhanagarvvitāḥ /  
-brāhmaṇān te tūlayanti brahmakṣatrañca māmapi // Valc_2,2.23 //
+brāhmaṇān te tūlayanti brahmakṣatrañca māmapi // 2,2.23 //
 
-[[020]]  
 vallabhānandanāmā ca vaṇiggaṇamahattaraḥ /  
-aśiṣṭaḥ kulajanmanyo dāmbhikaśca viśeṣataḥ // Valc_2,2.24 //
+aśiṣṭaḥ kulajanmanyo dāmbhikaśca viśeṣataḥ // 2,2.24 //
 
 ityādīn suvahūn doṣānāropya paṇyajīviṣu /  
-vallabhāya saṅkakoṭe rājā dūtaṃ vyasarjayat // Valc_2,2.25 //
+vallabhāya saṅkakoṭe rājā dūtaṃ vyasarjayat // 2,2.25 //
 
 āsedhaṃ vipulaṃ cakre bhayaṃ maitraṃ ca darśayan /  
-yena kena prakāreṇa taṃ vaśīkaraṇecchayā // Valc_2,2.26 //
+yena kena prakāreṇa taṃ vaśīkaraṇecchayā // 2,2.26 //
 
 tadādade dviguṇitamanyāyena karaṃ bharam /  
-māddādāvāharacchulkamasakṛcchaulkikacchalāt // Valc_2,2.27 //
+māddādāvāharacchulkamasakṛcchaulkikacchalāt // 2,2.27 //
 
 ityānandabhaṭṭaprokte vallālacarite vaṇigāvarṣaṇaṃ nāma dvitīyo 'dhyāyaḥ /
 
 atha tṛtīyo 'dhyāyaḥ /  
 ekadāruhya javanamaśvaṃ rājā yadṛcchayā /  
-prayayau dhavaleśvaryyāstīn rucirakānanam // Valc_2,3.1 //
+prayayau dhavaleśvaryyāstīn rucirakānanam // 2,3.1 //
 
 upakūleṣu ramyeṣu vaneṣu saikateṣu ca /  
-bhramamāṇo dadarśāsau nadītīravicāriṇīm // Valc_2,3.2 //
+bhramamāṇo dadarśāsau nadītīravicāriṇīm // 2,3.2 //
 
 varttulau sphuṭakeśorau dṛḍhāvaviralau kucau /  
-lajjayā vasanāntena chādayantīṃ sulocanām // Valc_2,3.3 //
+lajjayā vasanāntena chādayantīṃ sulocanām // 2,3.3 //
 
 sukeśāṃ śuddhadaśanāṃ bālāṃ sarasijānanām /  
-tanvaṅgīṃ sukomalāṅgīṃ sunāsāṃ mṛduhāsinīm // Valc_2,3.4 //
+tanvaṅgīṃ sukomalāṅgīṃ sunāsāṃ mṛduhāsinīm // 2,3.4 //
 
 vṛhannitambavimbāḍhyāṃ sukapolāṃ manoharām /  
-sa hitāmekayā sakhyā sthalajāmiva padminīm // Valc_2,3.5 //
+sa hitāmekayā sakhyā sthalajāmiva padminīm // 2,3.5 //
 
 tasyāḥ paramakāminyāḥ lalitādvadanāmbujāt /  
-apivallāvaṇyarasaṃ rājño nayanaṣaṭpadaḥ // Valc_2,3.6 //
+apivallāvaṇyarasaṃ rājño nayanaṣaṭpadaḥ // 2,3.6 //
 
 unmādanakaṭākṣeṇa vividdhāṅgo mahīpatiḥ /  
-tāṃ vilokya yayau tūrṇaṃ manmathasya vidheyatām // Valc_2,3.7 //
+tāṃ vilokya yayau tūrṇaṃ manmathasya vidheyatām // 2,3.7 //
 
-[[022]]  
 upaprayāya suśroṇiṃ sa tāṃ padmanibhekṣaṇām /  
-paśyanneva nirnimeṣaṃ tiṣṭhantīṃ vākyamabravīt // Valc_2,3.8 //
+paśyanneva nirnimeṣaṃ tiṣṭhantīṃ vākyamabravīt // 2,3.8 //
 
 rājovāca:
 
-netreṇa nīlakamalaṃ kamalaṃ mukhena
-
+netreṇa nīlakamalaṃ kamalaṃ mukhena  
 kundena dantamadhareṇa supakvavimbam /  
-gātreṇa campakadalaṃ paribhūya bhāsi
-
-kā tvaṃ sarittaṭavane vanadevateva // Valc_2,3.9 //
+gātreṇa campakadalaṃ paribhūya bhāsi  
+kā tvaṃ sarittaṭavane vanadevateva // 2,3.9 //
 
 sāmantasaṅghaparisevitapādapadmo  
 vaidhavyakāraṇavidhiḥ parasundarīṇām /  
 vallālasenanṛpatistava kundadanti  
-yāto vidheyaviṣayaḥ kuru netrapātam // Valc_2,3.10 //
+yāto vidheyaviṣayaḥ kuru netrapātam // 2,3.10 //
 
 tacchrutvā jātarāgā sā bhāvamāvṛṇvatī tadā /  
-kiñcidavāṅmukhī prāha nṛpatiṃ mṛdususvanā // Valc_2,3.11 //
+kiñcidavāṅmukhī prāha nṛpatiṃ mṛdususvanā // 2,3.11 //
 
 kanyovāca:  
 ācakṣva maivamavanīśvara māṃ kumārīm /  
-vaṃśaḥ kva te vidhubhavaḥ kvaca sambhavo me // Valc_2,3.12 //
+vaṃśaḥ kva te vidhubhavaḥ kvaca sambhavo me // 2,3.12 //
 
 carmmārakoritanayā viditāsmi loke /  
-nāhaṃ tvayā hyakulajā pariṇetumarhā // Valc_2,3.13 //
+nāhaṃ tvayā hyakulajā pariṇetumarhā // 2,3.13 //
 
 rājovāca:  
 kiṃ vyāmohayase bāle korikanyetivādinī /  
-carmmāryyā īdṛśaṃ rūpaṃ kiṃ syāt bhuvanamohanam // Valc_2,3.14 //
+carmmāryyā īdṛśaṃ rūpaṃ kiṃ syāt bhuvanamohanam // 2,3.14 //
 
 carmmārasya nāsi kanyā pālakaḥ sa tu kevalam /  
-rājakanyāsi bhadre tvaṃ dhruvameva na saṃśayaḥ // Valc_2,3.15 //
+rājakanyāsi bhadre tvaṃ dhruvameva na saṃśayaḥ // 2,3.15 //
 
 ko vā kāpuruṣo loke bhavedīdṛk varānane /  
-yastvāṃ nidhimiva prāpyāmūlyaṃ karagataṃ tyajet // Valc_2,3.16 //
+yastvāṃ nidhimiva prāpyāmūlyaṃ karagataṃ tyajet // 2,3.16 //
 
 kulajākulajā vāsi tvameva hṛdayapriyā /  
-āyāhi tvaṃ mayā sārddhaṃ tvāṃ nayāmi nijaṃ puram // Valc_2,3.17 //
+āyāhi tvaṃ mayā sārddhaṃ tvāṃ nayāmi nijaṃ puram // 2,3.17 //
 
 tacchratvā vacanaṃ tasya rājñaḥ sācīkṛtekṣaṇā /  
-sā sakhīṃ nodayāmāsa vaktuṃ tatrocitaṃ tadā // Valc_2,3.18 //
+sā sakhīṃ nodayāmāsa vaktuṃ tatrocitaṃ tadā // 2,3.18 //
 
 sakhyuvāca:  
 yadyasyāḥ pāṇiṃ vidhinā grahītuṃ kṛtaniścayaḥ /  
-tadaināṃ naya te sārddhameṣātmānaṃ dadāti te // Valc_2,3.19 //
+tadaināṃ naya te sārddhameṣātmānaṃ dadāti te // 2,3.19 //
 
 rājovāca:  
 gāndharveṇa vidhānena iyaṃ prāptā svayaṃvarā /  
-patitvena bhavāmyasyā iyaṃ me jīviteśvarī // Valc_2,3.20 //
+patitvena bhavāmyasyā iyaṃ me jīviteśvarī // 2,3.20 //
 
-[[024]]  
 ityuktvā korikanyāṃ sa punareva jagāda tām /  
-sumukhīṃ paramānandasandohavikacānanaḥ // Valc_2,3.21 //
+sumukhīṃ paramānandasandohavikacānanaḥ // 2,3.21 //
 
 rājovāca:  
 cala mama sākaṃ bhava mama bhāryyā svārohedaṃ varayānam /  
-avarodhe svāminī ca bhava mama caivāntaḥpurāṇām // Valc_2,3.22 //
+avarodhe svāminī ca bhava mama caivāntaḥpurāṇām // 2,3.22 //
 
 ityuktvā smayamānastvāṃ vepamānāṃ samagrahīt /  
-sasakhīṃ yāpya yānena nināya vikramaṃ puram // Valc_2,3.23 //
+sasakhīṃ yāpya yānena nināya vikramaṃ puram // 2,3.23 //
 
-tatastāmanavadyāṅgīṃ svasya gehe nyaveśayan
-
-bubhuje kāmato rājā rājakṛtye hatādaraḥ // Valc_2,3.24 //
+tatastāmanavadyāṅgīṃ svasya gehe nyaveśayan bubhuje kāmato rājā rājakṛtye hatādaraḥ // 2,3.24 //
 
 atyantaṃ lālitā sātu rājñā carmmāradārikā /  
-siṣeve 'varodhamadhye calaccāmaramārutam // Valc_2,3.25 //
+siṣeve 'varodhamadhye calaccāmaramārutam // 2,3.25 //
 
 śuddhāntagatayā sārddhaṃ viharan sa tayā sukham /  
-nṛpatirbubudhe naiva kālātikramaṇaṃ mahat // Valc_2,3.26 //
+nṛpatirbubudhe naiva kālātikramaṇaṃ mahat // 2,3.26 //
 
 ityānandabhaṭṭaprokte vallālacarite sundarīsamāgamo nāma tṛtīyo 'dhyāyaḥ /
 
 caturtho 'dhyāyaḥ  
 tataḥ kālena kiyatā krīḍāratnasamutsukaḥ /  
-ekadāntaḥpuraṃ rājā viveśa rajanīmukhe // Valc_2,4.1 //
+ekadāntaḥpuraṃ rājā viveśa rajanīmukhe // 2,4.1 //
 
 praviśya śayanāgāraṃ dayitāṃ bhūmiśāyinīm /  
-dadṛśe sukumārāṅgīṃ kṛttamūlalatāmiva // Valc_2,4.2 //
+dadṛśe sukumārāṅgīṃ kṛttamūlalatāmiva // 2,4.2 //
 
 vāsasā mukhamācchādya rudatīṃ kamalekṣaṇām /  
-aduḥkhārhāṃ priyatarāmātmano jīvitādapi // Valc_2,4.3 //
+aduḥkhārhāṃ priyatarāmātmano jīvitādapi // 2,4.3 //
 
 tāṃ dṛṣṭvā malinākārāṃ luṭhantīṃ dharaṇītale /  
-jughūrṇa mastakaṃ tasya netrābhyāṃ dadṛśe tamaḥ // Valc_2,4.4 //
+jughūrṇa mastakaṃ tasya netrābhyāṃ dadṛśe tamaḥ // 2,4.4 //
 
 vismayāno narapatistasyā nayanajaṃ jalaṃ /  
-parimṛjyākulībhūtaḥ sabhayaṃ vākyamabravīt // Valc_2,4.5 //
+parimṛjyākulībhūtaḥ sabhayaṃ vākyamabravīt // 2,4.5 //
 
 rājovāca:  
 kiṃnvidaṃ mṛgaśāvākṣi netrābhyāṃ sravate jalam /  
-avāṅmukhī kimarthaṃ tvaṃ bhūmāveva viluṇṭhase // Valc_2,4.6 //
+avāṅmukhī kimarthaṃ tvaṃ bhūmāveva viluṇṭhase // 2,4.6 //
 
 natvahaṃ vipriyaṃ kiñcidakārṣaṃ tava bhāmini /  
-krandanena duḥkhayase kathaṃ māṃ tanumadhyame // Valc_2,4.7 //
+krandanena duḥkhayase kathaṃ māṃ tanumadhyame // 2,4.7 //
 
 kathaṃ kausumbhavasanaṃ sauvarṇambā śucismite /  
-nānugṛhṇāsi suśroṇi maṇivījapayodhare // Valc_2,4.8 //
+nānugṛhṇāsi suśroṇi maṇivījapayodhare // 2,4.8 //
 
-[[026]]  
 dhammillaracanā subhru mallīdāmnā sugandhinā /  
-kucayoścandralekheva patrāṅkā ca na kāritā // Valc_2,4.9 //
+kucayoścandralekheva patrāṅkā ca na kāritā // 2,4.9 //
 
 purānitambasaṃsargāt yatte sārasanottamam /  
-śobhitaṃ nādhunā bhūmau patitaṃ tadvirājate // Valc_2,4.10 //
+śobhitaṃ nādhunā bhūmau patitaṃ tadvirājate // 2,4.10 //
 
 maktāvalī bhrājate na cyutā tava kucadvayāt /  
-graiveyakaṃ cyutaṃ kaṇṭhādanābharaṇatāṃ gatam // Valc_2,4.11 //
+graiveyakaṃ cyutaṃ kaṇṭhādanābharaṇatāṃ gatam // 2,4.11 //
 
 pūrṇimākaumudīkāntinirjjitasmitaśobhinā /  
-kiṃ no vadasi vaktena kuśeśayasugandhinā // Valc_2,4.12 //
+kiṃ no vadasi vaktena kuśeśayasugandhinā // 2,4.12 //
 
 sarvvathāmbujapatrākṣi tavāsmi vacanaṅkaraḥ /  
-pratīkṣante tavādeśaṃ majjanāśca sadā priye // Valc_2,4.13 //
+pratīkṣante tavādeśaṃ majjanāśca sadā priye // 2,4.13 //
 
 kathaṃ nādiśase prāgvat smitapūrvvābhibhāṣiṇi /  
-prapannaṃ prapade prāptaṃ dāsaṃ himakarānane // Valc_2,4.14 //
+prapannaṃ prapade prāptaṃ dāsaṃ himakarānane // 2,4.14 //
 
 tvattvaḥ priyatarā nānyā varttate mama sundari /  
-tvaṃ hi me jīvanaṃ prāṇāḥ tvaṃ hi me paramā gatiḥ // Valc_2,4.15 //
+tvaṃ hi me jīvanaṃ prāṇāḥ tvaṃ hi me paramā gatiḥ // 2,4.15 //
 
 śravaṇāmṛtavākyena māṃ jīvaya suhāsini /  
-kāyasthañcāpyakāyasthaṃ sphurantamapi māṃ mṛtam // Valc_2,4.16 //
+kāyasthañcāpyakāyasthaṃ sphurantamapi māṃ mṛtam // 2,4.16 //
 
 dāsye pratyayakāriṇyāḥ koṭiṃ pratyayakāriṇi /  
-ratnālaṅkārabhāraṃ vā yatte manasi varttate // Valc_2,4.17 //
+ratnālaṅkārabhāraṃ vā yatte manasi varttate // 2,4.17 //
 
 apyahaṃ lakṣmaṇaṃ jahyām tvatpriyārthaṃ varānane /  
-gāṅgeyaṃ sāgaraṃ bāle praviśeyam hutāśanam // Valc_2,4.18 //
+gāṅgeyaṃ sāgaraṃ bāle praviśeyam hutāśanam // 2,4.18 //
 
-[[027]]  
 kimābhīlakāraṇaṃ te jīviteśvari kathyatām /  
-tatpriyaṃ prākariṣyāmi śape te lalitāṅghriṇā // Valc_2,4.19 //
+tatpriyaṃ prākariṣyāmi śape te lalitāṅghriṇā // 2,4.19 //
 
 nirīkṣase kiṃ na subhru preṣya māṃ tava sundari /  
-kenāvamānitāsi tvamagnau kaḥ śalabhāyate // Valc_2,4.20 //
+kenāvamānitāsi tvamagnau kaḥ śalabhāyate // 2,4.20 //
 
 anāṭyaḥ ko bhavedāḍhyaḥ āḍhyo yāyādanāṭyatām /  
-ko vaddho mucyatāmadya ko 'vadhyo vā nihanyatām // Valc_2,4.21 //
+ko vaddho mucyatāmadya ko 'vadhyo vā nihanyatām // 2,4.21 //
 
 śrutvaivaṃ bhāṣitaṃ tasya kāmasya vaśavarttinaḥ /  
-sābhimānavatī rājñaḥ sthitā natamukhī tadā // Valc_2,4.22 //
+sābhimānavatī rājñaḥ sthitā natamukhī tadā // 2,4.22 //
 
 vyāvṛttavadanaṃ rāmā kiñcit sācīkṛtekṣaraṇā /  
-sakṛdvilokya nṛpatiṃ tasthau natamukhī punaḥ // Valc_2,4.23 //
+sakṛdvilokya nṛpatiṃ tasthau natamukhī punaḥ // 2,4.23 //
 
 śvāsakampadṛḍhorojā sphuradvimbādharā tataḥ /  
-parimṛjyāñcalenāsraṃ babhāṣe gadgadasvanā // Valc_2,4.24 //
+parimṛjyāñcalenāsraṃ babhāṣe gadgadasvanā // 2,4.24 //
 
 padmākṣyuvāca:  
 yadi te matpriyaṃ kāryyaṃ māṃ preṣaya piturgṛham /  
-duḥkhārhāṃ duḥkhinīṃ nātha kānanāntaracāriṇīm // Valc_2,4.25 //
+duḥkhārhāṃ duḥkhinīṃ nātha kānanāntaracāriṇīm // 2,4.25 //
 
 bhoginīṃ kṛpāṇāṃ māṃ mannāmadheyañca vismara /  
-rājyaṃ bhuṅkṣva mahārāja māṃ vihāya sukhaṃ sadā // Valc_2,4.26 //
+rājyaṃ bhuṅkṣva mahārāja māṃ vihāya sukhaṃ sadā // 2,4.26 //
 
 prāptosi sumahaddukhaṃ nṛpate mama kāraṇāt /  
-deśadeśāntare kānta maddhaitostvaṃ kalaṅkabhāk // Valc_2,4.27 //
+deśadeśāntare kānta maddhaitostvaṃ kalaṅkabhāk // 2,4.27 //
 
-[[028]]  
 rājñāṃ vā rājaputrāṇāṃ prājñānāmabhijanmanām /  
-purā nājñāsiṣaṃ nātha prakṛtiṃ vanacāriṇī // Valc_2,4.28 //
+purā nājñāsiṣaṃ nātha prakṛtiṃ vanacāriṇī // 2,4.28 //
 
 adya lokacaritrāṇāṃ jātābhijñāvanīpate /  
-jīveyaṃ yadi paśyeyaṃ tadā kiṃ kiṃ na kilbiṣam // Valc_2,4.29 //
+jīveyaṃ yadi paśyeyaṃ tadā kiṃ kiṃ na kilbiṣam // 2,4.29 //
 
 dhanādau nahi me kāryyaṃ kimalaṅkaraṇādinā /  
-patitvā dhavaleśvaryyāṃ nimajjeyamahaṃ dhruvam // Valc_2,4.30 //
+patitvā dhavaleśvaryyāṃ nimajjeyamahaṃ dhruvam // 2,4.30 //
 
 evaṃ vilapamānāṃ tāṃ vallālaḥ kṣauṇipālakaḥ /  
-praveśayan vakṣasīva tāṃ punarvākyamabravīt // Valc_2,4.31 //
+praveśayan vakṣasīva tāṃ punarvākyamabravīt // 2,4.31 //
 
 rājovāca:  
 śiro me ghūrṇate jāye vadanañca viśuṣyati /  
-kimu tatkāraṇaṃ yasmāt tvamevaṃ bhṛśamākulā // Valc_2,4.32 //
+kimu tatkāraṇaṃ yasmāt tvamevaṃ bhṛśamākulā // 2,4.32 //
 
 tvaṃ hi me jīvanaṃ patni tvaṃ hi me paramaṃ tapaḥ /  
-tvameva me rājadharmmaḥ prāṇānāmīśvarī ca me // Valc_2,4.33 //
+tvameva me rājadharmmaḥ prāṇānāmīśvarī ca me // 2,4.33 //
 
 tvayā hīnaṃ na kāṅkṣeyaṃ kāñcīśatvamapi priye /  
-tvayā saha viśālākṣi vane vāso varaṃ mama // Valc_2,4.34 //
+tvayā saha viśālākṣi vane vāso varaṃ mama // 2,4.34 //
 
 prāṇā api mayā śakyāstyaktuṃ na tvāṃ kadācana /  
-śaknuyāmasitāpāṅgi kalaṅkeṣu ca kā kathā // Valc_2,4.35 //
+śaknuyāmasitāpāṅgi kalaṅkeṣu ca kā kathā // 2,4.35 //
 
-[[029]]  
 pādānataṃ mahādevi kiṃ nānukampase patim /  
-prāṇairmmama śāpitāsi vada trailokyasundari // Valc_2,4.36 //
+prāṇairmmama śāpitāsi vada trailokyasundari // 2,4.36 //
 
 tvameva mahiṣī rājñi bharttāhaṃ te mahāguruḥ /  
-ācakṣa hṛdgataṃ bhāvameṣohaṃ vihitāñjaliḥ // Valc_2,4.37 //
+ācakṣa hṛdgataṃ bhāvameṣohaṃ vihitāñjaliḥ // 2,4.37 //
 
 patāmi tvatpadau mūrddhnā kasmānna dayase patim /  
-bhaktamanyāsvanāsaktaṃ prasīdāmbajalocane // Valc_2,4.38 //
+bhaktamanyāsvanāsaktaṃ prasīdāmbajalocane // 2,4.38 //
 
 evaṃ tadā vyāharantaṃ rājānamutpalekṣaṇā /  
-uvāca dāruṇaṃ vākyamucchasantī muhurmuhuḥ // Valc_2,4.39 //
+uvāca dāruṇaṃ vākyamucchasantī muhurmuhuḥ // 2,4.39 //
 
 rājñyuvāca:  
 avaktavyamapi svāmin tvāṃ vadāmi śṛṇa prabho /  
-ākarṇya ca prāṇanātha yatkarttavyaṃ tadācara // Valc_2,4.40 //
+ākarṇya ca prāṇanātha yatkarttavyaṃ tadācara // 2,4.40 //
 
 bharttā hi rakṣakaḥ strīṇāṃ yuvatīnāṃ viśeṣataḥ /  
-bharttāraṃ yadi no vacmi kaṃ vadāmi sayauvanā // Valc_2,4.41 //
+bharttāraṃ yadi no vacmi kaṃ vadāmi sayauvanā // 2,4.41 //
 
 bharttā gatirhi nārīnāṃ bharttā paramadevatā /  
-brāhmaṇasya mukhāt pitrālaye deva mayā śrutam // Valc_2,4.42 //
+brāhmaṇasya mukhāt pitrālaye deva mayā śrutam // 2,4.42 //
 
 pātivratyaṃ paro dharmmaḥ śrayate yoṣitāmiti /  
-nāhamatyācarāmi tvāṃ manasāpi kadācana // Valc_2,4.43 //
+nāhamatyācarāmi tvāṃ manasāpi kadācana // 2,4.43 //
 
 nāhaṃ prākṛtanārīva patibhaktivivarjjitā /  
-hṛtpadmāsanamāsthāpya sadā tvāṃ pūjayāmyaham // Valc_2,4.44 //
+hṛtpadmāsanamāsthāpya sadā tvāṃ pūjayāmyaham // 2,4.44 //
 
 yenāhaṃ satataṃ pūjyā praṇipātena bhaktitaḥ /  
-tenāhaṃ nīcavṛttena vimārgeṇāvamānitā // Valc_2,4.45 //
+tenāhaṃ nīcavṛttena vimārgeṇāvamānitā // 2,4.45 //
 
-[[030]]  
 dhik taṃ sa kilviṣācāraḥ kāmāndho vyatthitendriyaḥ /  
-mātaraṃ yaḥ kāmayate durātmā māṃ pativratām // Valc_2,4.46 //
+mātaraṃ yaḥ kāmayate durātmā māṃ pativratām // 2,4.46 //
 
 adya sāhaṃ gatā nātha pāyukṣālanamandiram /  
-ekākinīmasau dṛṣṭvā smayannanusasāra mām // Valc_2,4.47 //
+ekākinīmasau dṛṣṭvā smayannanusasāra mām // 2,4.47 //
 
 bhītayā yanmayāhūtā sakhī tatra drutaṃ gatā /  
-tato duṣṭātmanā nātha na tena malinīkṛtā // Valc_2,4.48 //
+tato duṣṭātmanā nātha na tena malinīkṛtā // 2,4.48 //
 
 dharmeṇa rakṣitā sāhaṃ tvām vadāmi yathāyatham /  
-kampante mama gātrāṇi smṛtvā tasya kuceṣṭitam // Valc_2,4.49 //
+kampante mama gātrāṇi smṛtvā tasya kuceṣṭitam // 2,4.49 //
 
 bhītāsmi kutsitācārāt tasmādahamarakṣitā /  
-vipatsye nirṇāyakeva camūrāyodhanaṃ gatā // Valc_2,4.50 //
+vipatsye nirṇāyakeva camūrāyodhanaṃ gatā // 2,4.50 //
 
 ityuktvā dāruṇaṃ vākyaṃ krūrā vallālavallabhā /  
-virarāmotsṛjantyasraṃ tadā vallabhavakṣasi // Valc_2,4.51 //
+virarāmotsṛjantyasraṃ tadā vallabhavakṣasi // 2,4.51 //
 
 tacchrutvā vacanaṃ rājā priyāsyakamalacyutam /  
-kopenāsau prajajvāla dāveneva dharādharaḥ // Valc_2,4.52 //
+kopenāsau prajajvāla dāveneva dharādharaḥ // 2,4.52 //
 
 tadā kruddhasya mlecchāsyasadṛśāsyamahīkṣitaḥ /  
-sphurat sarvvāṅgasya netrayugalaṃ lohitāyate // Valc_2,4.53 //
+sphurat sarvvāṅgasya netrayugalaṃ lohitāyate // 2,4.53 //
 
 tāṃ vāraṇavallabhoru vallālo vallabhāṃ tataḥ /  
-putre daṇḍaṃ pratijñāya sāntvayāmāsa viklavām // Valc_2,4.54 //
+putre daṇḍaṃ pratijñāya sāntvayāmāsa viklavām // 2,4.54 //
 
 putraduśceṣṭitaṃ dhyāyan talpe kopākulo nṛpaḥ /  
-jāgradeva yāminīṃ tāṃ kathañcidatyavāhayat // Valc_2,4.55 //
+jāgradeva yāminīṃ tāṃ kathañcidatyavāhayat // 2,4.55 //
 
 ityānandabhaṭṭaprokte vallālacarite dayitāprasādhanaṃ nāma caturtho 'dhyāyaḥ /
-
-[[032]]
 
 atha pañcamo 'dhyāyaḥ
 
 utthāyāharmmukhe rājā krodhamāhārayan bhṛśam /  
-ghātukānādiśaddhantumupāṃśu tanayaṃ priyam // Valc_2,5.1 //
+ghātukānādiśaddhantumupāṃśu tanayaṃ priyam // 2,5.1 //
 
 śrutvā svasya badhādeśaṃ tapasvī lakṣmaṇamastataḥ /  
-vyākulo mantrayāmāsa kāntayā saha nirjjane // Valc_2,5.2 //
+vyākulo mantrayāmāsa kāntayā saha nirjjane // 2,5.2 //
 
 rajanyāṃ gāhamānāyāmāmantrya rahasi priyām /  
-guptāṃ taraṇimāruhya palāyata mahābhayāt // Valc_2,5.3 //
+guptāṃ taraṇimāruhya palāyata mahābhayāt // 2,5.3 //
 
 prabhātāyāṃ vibhāvaryyāṃ jñātvā tasya palāyanam /  
-durgāvāḍīṃ yayau rājā cintājṛmbhavilocanaḥ // Valc_2,5.4 //
+durgāvāḍīṃ yayau rājā cintājṛmbhavilocanaḥ // 2,5.4 //
 
 praviśan mandiraṃ tatra bhittikāyāṃ mahīpatiḥ /  
-svasnuṣālikhitaṃ ślokaṃ dṛṣṭvemamapaṭhat svayam // Valc_2,5.5 //
+svasnuṣālikhitaṃ ślokaṃ dṛṣṭvemamapaṭhat svayam // 2,5.5 //
 
 patatyavirataṃ vāri nṛtyanti śikhino mudā /  
-adya kāntaḥ kṛtānto vā duḥkhasyāntaṃ kariṣyati // Valc_2,5.6 //
+adya kāntaḥ kṛtānto vā duḥkhasyāntaṃ kariṣyati // 2,5.6 //
 
 ślokametaṃ vācayitvā vallālo dharaṇīpatiḥ /  
-putrasnehacalaccittaḥ kaivarttānājuhāva ha // Valc_2,5.7 //
+putrasnehacalaccittaḥ kaivarttānājuhāva ha // 2,5.7 //
 
 tān prāptānabravīdrājā haṃho naukarmmajīvinaḥ /  
-matpriyaṃ yadi karttavyaṃ śrayatāṃ vacanaṃ mama // Valc_2,5.8 //
+matpriyaṃ yadi karttavyaṃ śrayatāṃ vacanaṃ mama // 2,5.8 //
 
 ito 'pakrāntastanayo lakṣmaṇaḥ krodhalakṣaṇaḥ /  
-yuṣmabhyamīpsitaṃ dadyāmanviṣyānayatāñjasā // Valc_2,5.9 //
+yuṣmabhyamīpsitaṃ dadyāmanviṣyānayatāñjasā // 2,5.9 //
 
 nāvikā ūcuḥ:  
 bhūdhare kandare durge kāntāre salileśvare /  
-pātāle vānayiṣyāmastiṣṭhantamapi mācirāt // Valc_2,5.10 //
+pātāle vānayiṣyāmastiṣṭhantamapi mācirāt // 2,5.10 //
 
 ityuktvā cābhivādyātha rājānaṃ nāvikā mudā /  
-ānetuṃ lakṣmaṇaṃ jagmuḥ kṛtvā kolāhalaṃ bhṛśam // Valc_2,5.11 //
+ānetuṃ lakṣmaṇaṃ jagmuḥ kṛtvā kolāhalaṃ bhṛśam // 2,5.11 //
 
 aritrāṇāṃ dvisaptatyā vāhayantastarīṃ drutam /  
-āninyurlakṣmaṇaṃ dvābhyāmahobhyāṃ jālajīvinaḥ // Valc_2,5.12 //
+āninyurlakṣmaṇaṃ dvābhyāmahobhyāṃ jālajīvinaḥ // 2,5.12 //
 
 tatastebhyo dadau rājā santoṣavimalānanaḥ /  
-dhanaratnavastrabhārān hālikyañcopajīvanam // Valc_2,5.13 //
+dhanaratnavastrabhārān hālikyañcopajīvanam // 2,5.13 //
 
 ityānandabhaṭṭaprokte vallālacarite lakṣmaṇānayanaṃ nāma pañcamo 'dhyāyaḥ /
-
-[[034]]
 
 atha ṣaṣṭhodhyāyaḥ
 
 athāsti śaivaiḥ sakalaiśca śāktaiḥ sauraistathā vaiṣṇavagāṇapatyaiḥ /  
-upāsikopāsakadaṇḍibhiśca vandyaḥ sadā bhikṣukabhikṣuṇībhiḥ // Valc_2,6.1 //
+upāsikopāsakadaṇḍibhiśca vandyaḥ sadā bhikṣukabhikṣuṇībhiḥ // 2,6.1 //
 
 vipraiśca kṣetraiḥ varigajaiśca śūdraiḥ sannyāsibhi rmānuṣamānuṣībhiḥ /  
-sarvvaiśca pūjyo varadaḥ prasiddha u mādhavograḥ kila devadevaḥ // Valc_2,6.2 //
+sarvvaiśca pūjyo varadaḥ prasiddha u mādhavograḥ kila devadevaḥ // 2,6.2 //
 
 athānādimahāliṅgaṃ pūrvvasmin gauḍmaṇḍale /  
-gatāḥ sma pūjituṃ devaṃ mānavā ugramādhavam // Valc_2,6.3 /  
+gatāḥ sma pūjituṃ devaṃ mānavā ugramādhavam // 2,6.3 //
+
 brāhmaṇāḥ kṣatriyāḥ sarvve vaiśyāśca manujādayaḥ /  
-satśūdrādyāśca śūdrāśca mahāsthānamupāgatāḥ // Valc_2,6.4
+satśūdrādyāśca śūdrāśca mahāsthānamupāgatāḥ // 2,6.4 //
 
 kecit puṣpāṇi saṃgṛhya dhūpadīpānathāpare /  
-kecit gandhañca naivedyān kecit vyajanacāmarān // Valc_2,6.5 //
+kecit gandhañca naivedyān kecit vyajanacāmarān // 2,6.5 //
 
 kecicchatrāṇi ratnāni dāmnaśca vasanāni ca /  
-ityādīni samāgṛhya te dravyāṇi samāgatāḥ // Valc_2,6.6 //
+ityādīni samāgṛhya te dravyāṇi samāgatāḥ // 2,6.6 //
 
 ṣaḍārttavaiḥ prasūnaiśca karavīrādibhirjanāḥ /  
-svabhuvaṃ pūjayāmāsa rdhūpaiśca candanādibhiḥ // Valc_2,6.7 //
+svabhuvaṃ pūjayāmāsa rdhūpaiśca candanādibhiḥ // 2,6.7 //
 
 vāribhistīrthajaiḥ svacchaiḥ kuṅkumaiḥ saha rañjitaiḥ /  
-śaṅkaraṃ snāpayāmāsuḥ śītalaiśca sugandhibhiḥ // Valc_2,6.8 //
+śaṅkaraṃ snāpayāmāsuḥ śītalaiśca sugandhibhiḥ // 2,6.8 //
 
 dadu rghṛtapradīpān ca tailadīpānathāpare /  
-kṣīrārghañca dadustatra pādyañcāmalavāribhiḥ // Valc_2,6.9 //
+kṣīrārghañca dadustatra pādyañcāmalavāribhiḥ // 2,6.9 //
 
 gopāyasai rgoghṛtaiśca madhukuṅkumakarpūraiḥ /  
-pañcāmṛtaiḥ keśaraiśca guḍaiśca śarkarairapi // Valc_2,6.10 //
+pañcāmṛtaiḥ keśaraiśca guḍaiśca śarkarairapi // 2,6.10 //
 
 candanaśca sugandhaśca pañcagandhai rmudāpare /  
-śaṅkaraṃ lepayāmāsu rmānavā bhaktitatparāḥ // Valc_2,6.11 //
+śaṅkaraṃ lepayāmāsu rmānavā bhaktitatparāḥ // 2,6.11 //
 
 śālyannamodanairyuktaṃ paramānnaṃ dadu rmudā /  
-laḍḍukāñca piṣṭakāñca naivedyān vividhānapi // Valc_2,6.12 //
+laḍḍukāñca piṣṭakāñca naivedyān vividhānapi // 2,6.12 //
 
 patākān sthāpayāmāsuścalaccīnāṃśukān tathā /  
-nanṛtuśca jaguḥ kecit kecit ghaṇṭāmavīvadan // Valc_2,6.13 //
+nanṛtuśca jaguḥ kecit kecit ghaṇṭāmavīvadan // 2,6.13 //
 
 suvarṇaṃ rajataṃ tāmraṃ daduḥ kecit svayambhuve /  
-daduśca pañcaratnāni saha lājākṣatai rnarāḥ // Valc_2,6.14 //
+daduśca pañcaratnāni saha lājākṣatai rnarāḥ // 2,6.14 //
 
 karoddharttanatāmbalamukhavāsān dadustathā /  
-devasyārūrupan mūrddhni durvvāpuṣpākṣatāni ca // Valc_2,6.15 //
+devasyārūrupan mūrddhni durvvāpuṣpākṣatāni ca // 2,6.15 //
 
 evaṃ pañcopacāreṇa mānavā bhūsurādayaḥ /  
-śivamīju rjapañcakruḥ pracakruśca pradakṣiṇām // Valc_2,6.16 //
+śivamīju rjapañcakruḥ pracakruśca pradakṣiṇām // 2,6.16 //
 
 nṛtyai rgītai rmahotsāhaiḥ vādyaiśca madhurasvanaiḥ /  
-hāṃ huṅkāraiḥ samullāsairvāhayannugramādhavam // Valc_2,6.17 //
+hāṃ huṅkāraiḥ samullāsairvāhayannugramādhavam // 2,6.17 //
 
-[[036]]  
 kecitpañcāṅgayuktena sāṣṭāṅgena tathāpare /  
-praṇemuścārpayāmāsuḥ stotrañca madhurasvanaiḥ // Valc_2,6.18 //
+praṇemuścārpayāmāsuḥ stotrañca madhurasvanaiḥ // 2,6.18 //
 
 bhallakai rjhallarībhiśca mṛdaṅgairmarddalaistathā /  
-muralībhiśca tantrībhiḥ kecidījuḥ svayambhuvam // Valc_2,6.19 //
+muralībhiśca tantrībhiḥ kecidījuḥ svayambhuvam // 2,6.19 //
 
 jayamaṅgalagāthābhirdhāraṇībhiśca gītibhiḥ /  
-śaṅkaraṃ bhikṣubhikṣuṇyarījurgānaiśca bhāṣajaiḥ // Valc_2,6.20 //
+śaṅkaraṃ bhikṣubhikṣuṇyarījurgānaiśca bhāṣajaiḥ // 2,6.20 //
 
 susvarai rvedapāṭhaiśca viprā vedavidāṃ varāḥ /  
-kṣatriyā svarṇaratnādichatrakaiśca mahottamaiḥ // Valc_2,6.21 //
+kṣatriyā svarṇaratnādichatrakaiśca mahottamaiḥ // 2,6.21 //
 
 vaṇikāścūḍāmaṇibhiḥ sauvarṇai rbilvapatrakaiḥ /  
-śūdrāśca pūjayāmāsu rvividhaiśca kriyāphalaiḥ // Valc_2,6.22 //
+śūdrāśca pūjayāmāsu rvividhaiśca kriyāphalaiḥ // 2,6.22 //
 
 athānye āgatā ye ca jātayo rajakādayaḥ /  
-te sarvve dūrataḥ sthitvā praṇemuśca punaḥ punaḥ // Valc_2,6.23 //
+te sarvve dūrataḥ sthitvā praṇemuśca punaḥ punaḥ // 2,6.23 //
 
 ityānandabhaṭṭaprokte vallālacarite ugramādhavapūjanaṃ nāma ṣaṣṭhodhyāyaḥ /
 
 atha saptamā 'dhyāyaḥ
 
 kasmiṃścit kāle padmākṣī vallāladayitā purā /  
-śaṅkaraṃ pūjituṃ tatra mahāsthānamupāgatā // Valc_2,7.1 //
+śaṅkaraṃ pūjituṃ tatra mahāsthānamupāgatā // 2,7.1 //
 
 gṛhītvā bahudravyāṇi haimāni rājatāni ca /  
-ātapatrañca devasya devyāśca karṇapālikām // Valc_2,7.2 //
+ātapatrañca devasya devyāśca karṇapālikām // 2,7.2 //
 
 prālambikāñca kaṭakaṃ kirīṭaṃ kaṇṭhabhūṣaṇam /  
-aṅgadaṃ kaṅkaṇaṃ sāraśanañca nūpurādikam // Valc_2,7.3 //
+aṅgadaṃ kaṅkaṇaṃ sāraśanañca nūpurādikam // 2,7.3 //
 
 vastrāṇi ca mahārhāṇi patākāśca dhvajāni ca /  
-yajñasūtrāṇi gandhāni nānopakaraṇāni ca // Valc_2,7.4 //
+yajñasūtrāṇi gandhāni nānopakaraṇāni ca // 2,7.4 //
 
 arcayāmāsa devaṃ sā devīṃ ca sa purohitaḥ /  
-naivedye stairalaṅkāraicchatreṇa ca paraṃ mudā // Valc_2,7.5 //
+naivedye stairalaṅkāraicchatreṇa ca paraṃ mudā // 2,7.5 //
 
 pūjayitvā gatā devī sāruhya hayanaṃ varam /  
-purohitaḥ sthitastatra dravyāṇāmaṃśakāṅkṣayā // Valc_2,7.6 //
+purohitaḥ sthitastatra dravyāṇāmaṃśakāṅkṣayā // 2,7.6 //
 
 sa mahāntam dharmmagiriṃ valadeva uvāca ha /  
-bhadanta dehi me bhāgam matprāpyamacireṇa bhoḥ // Valc_2,7.7 //
+bhadanta dehi me bhāgam matprāpyamacireṇa bhoḥ // 2,7.7 //
 
 tacchratvā tadvacaḥ sthānādhipaḥ sa pratyuvāca tam /  
-adadāma na kasmaicit bhāgameva kadācana // Valc_2,7.8 //
+adadāma na kasmaicit bhāgameva kadācana // 2,7.8 //
 
-[[038]]  
 ato na dadyāṃ bhavate gaccha gaccha gṛhaṃ vraja /  
-itthaṃ tābhyāmabhūttatra vākpāruṣyaṃ kiyatkṣaṇam // Valc_2,7.9 //
+itthaṃ tābhyāmabhūttatra vākpāruṣyaṃ kiyatkṣaṇam // 2,7.9 //
 
 valadevastataḥ kraddho devaleśaṃ śaśāpa ha /  
-nipatadhvamare mūḍha na te bhadraṃ bhaviṣyati // Valc_2,7.10 //
+nipatadhvamare mūḍha na te bhadraṃ bhaviṣyati // 2,7.10 //
 
 śrutvā taddevaleśastvaṃ krodhamlecchānanānanaḥ /  
-valadevaṃ gaṇḍadeśe capeṭena vyatītaḍat // Valc_2,7.11 //
+valadevaṃ gaṇḍadeśe capeṭena vyatītaḍat // 2,7.11 //
 
 ādiśat vyāyatān śiṣyān eṣopasāryyatāmiti /  
 tataste puruṣāścakruḥ gurorājñāprapālanam /  
-valadevastato 'gacchadrudannṛpatisannidhim // Valc_2,7.12 //
+valadevastato 'gacchadrudannṛpatisannidhim // 2,7.12 //
 
 ādyopāntaṃ yathāvṛttaṃ nṛpe sarvvamacīkathat /  
-pārṣadyā brāhmaṇāścāpi cakrustasya samarthanam // Valc_2,7.13 //
+pārṣadyā brāhmaṇāścāpi cakrustasya samarthanam // 2,7.13 //
 
 valadevasya vākyasya procuśca daṇḍyatāṃ gireḥ /  
 evaṃ vijñāya rājāsāvapamānaṃ purodhasaḥ /  
-manyunā sa prajajvāla vahninā paṭalaṃ yathā // Valc_2,7.14 //
+manyunā sa prajajvāla vahninā paṭalaṃ yathā // 2,7.14 //
 
 nirvvāsyatāṃ dharmmagirī rāṣṭrānme svagaṇaiḥ saha /  
-iti rājā rudranāgamanvaśāt daṇḍanāyakam // Valc_2,7.15 //
+iti rājā rudranāgamanvaśāt daṇḍanāyakam // 2,7.15 //
 
 nidhirguṇānāṃ svajanaikabandhuḥ satyaṃ vidhāturdvijavaryyavākyam /  
-cakāra rāṣṭrāt sa vahiṣkṛtaṃ taṃ gaṇena sārddhaṃ kila rājasiṃhaḥ // Valc_2,7.16 //
+cakāra rāṣṭrāt sa vahiṣkṛtaṃ taṃ gaṇena sārddhaṃ kila rājasiṃhaḥ // 2,7.16 //
 
 ityānandabhaṭṭaprokte vallālacarite devalānāṃ nirvvāsanaṃ nāma saptamo 'dhyāyaḥ /
-
-[[040]]
 
 atha aṣṭamo 'dhyāyaḥ
 
 oṁ namaḥ śivāya |  
 nārāyaṇaṃ namaskṛtya narañcaiva narottamam /  
-devīṃ svarasvatīṃ vyāsaṃ tatojayamudīrayet // Valc_2,8.1 //
+devīṃ svarasvatīṃ vyāsaṃ tatojayamudīrayet // 2,8.1 //
 
 oṁ namo bhagavate vāsudevāya |  
 namo 'stu siṃhagiraye prabhave 'dbhutaśaktaye /  
-vallālabhūpati rninye mārge yena sanātane // Valc_2,8.2 //
+vallālabhūpati rninye mārge yena sanātane // 2,8.2 //
 
 atha śrīvallālasenaḥ purā gauḍe purottame /  
-nānāratnajvalatśobhāsabhāyāṃ sukhamāsata // Valc_2,8.3 //
+nānāratnajvalatśobhāsabhāyāṃ sukhamāsata // 2,8.3 //
 
 nīlakuñcitakeśāntavyālolacūrṇakuntalāḥ /  
-sabhājanākṣibhramaraiḥ pīyamānamukhāmbujāḥ // Valc_2,8.4 //
+sabhājanākṣibhramaraiḥ pīyamānamukhāmbujāḥ // 2,8.4 //
 
 kañcukitastanābhogāḥ kvanadvalayakaṅkaṇāḥ /  
-suvastrāścārusarvvāṅgyaḥ āraktadaśanacchadāḥ // Valc_2,8.5 //
+suvastrāścārusarvvāṅgyaḥ āraktadaśanacchadāḥ // 2,8.5 //
 
 āviṣkurvvadvāhumūlā nṛtyaddhastā iva striyaḥ /  
-sevayanti nṛpaṃ tatra calaccāmaramārutaiḥ // Valc_2,8.6 //
+sevayanti nṛpaṃ tatra calaccāmaramārutaiḥ // 2,8.6 //
 
 rājanyā rājaputrāśca vāvadūkaviṭādayaḥ /  
-upāsate sma vallālaṃ brāhmaṇāśca mahaujasaḥ // Valc_2,8.7 //
+upāsate sma vallālaṃ brāhmaṇāśca mahaujasaḥ // 2,8.7 //
 
 gītai rhallīṣai rlāsyaiśca naṭyo hariṇalocanāḥ /  
-bhrukuṃśāśca vādyavido vādyaiścaramayanti tam // Valc_2,8.8 //
+bhrukuṃśāśca vādyavido vādyaiścaramayanti tam // 2,8.8 //
 
 kadācidvedavedāṅgopaniṣaddharmmaśāstravit /  
-itihāsapurāṇānāṃ vettā lokanamaskṛtaḥ // Valc_2,8.9 //
+itihāsapurāṇānāṃ vettā lokanamaskṛtaḥ // 2,8.9 //
 
 medhāvī nayavān vāgmī mahārājagururmuniḥ /  
-yogīśvaro mahāprājñaḥ sarvvaśāstraviśāradaḥ // Valc_2,8.10 //
+yogīśvaro mahāprājñaḥ sarvvaśāstraviśāradaḥ // 2,8.10 //
 
 bhaṭṭaḥ siṃhagiri rnāma śiṣyaiḥ parivṛtastadā /  
-udbhāsayan diśaḥ sarvvāḥ śriyā paramayā jvalan // Valc_2,8.11 //
+udbhāsayan diśaḥ sarvvāḥ śriyā paramayā jvalan // 2,8.11 //
 
 sabhāsthaṃ rājavallālaṃ draṣṭukāmo manojavaḥ /  
-vadarikāśramoddeśaṃ bhraman tāmagamat sabhāṃ // Valc_2,8.12 //
+vadarikāśramoddeśaṃ bhraman tāmagamat sabhāṃ // 2,8.12 //
 
 jayāśīrbhi rvarddhayantaṃ vilokya nṛpati rmunim /  
-pratyutpatyāsanāt tūrṇaṃ babande caraṇau muneḥ // Valc_2,8.13 //
+pratyutpatyāsanāt tūrṇaṃ babande caraṇau muneḥ // 2,8.13 //
 
 dattvāsanaṃ tatastasmai bhaktyā prītyā ca pārthivaḥ /  
-dhanaiḥ ratnai ryathākāmaiḥ pūjayāmāsa yatnataḥ // Valc_2,8.14 //
+dhanaiḥ ratnai ryathākāmaiḥ pūjayāmāsa yatnataḥ // 2,8.14 //
 
 vallālenārccito rājñā muniḥ prītamanāstadā /  
-anāmayañcāvyayañya paryyapṛcchajjaneśvaram // Valc_2,8.15 //
+anāmayañcāvyayañya paryyapṛcchajjaneśvaram // 2,8.15 //
 
 valadevaṃ samāgamya sasmito munisattamaḥ /  
-pratipūjya yathānyāyaṃ papraccha kuśalaṃ tadā // Valc_2,8.16 //
+pratipūjya yathānyāyaṃ papraccha kuśalaṃ tadā // 2,8.16 //
 
 sa hṛṣṭamānaso rājā bhaṭṭasiṃhagiriṃ munim /  
-uvāca paramaprītastāpasaṃ dyotitaprabham // Valc_2,8.17 //
+uvāca paramaprītastāpasaṃ dyotitaprabham // 2,8.17 //
 
-[[042]]  
 adya me saphalaṃ janma mahadgṛñca pavitritam /  
-bhavadabhyāgamenaiva suprabhātā vibhāvarī // Valc_2,8.18 //
+bhavadabhyāgamenaiva suprabhātā vibhāvarī // 2,8.18 //
 
 tato viśrāntamālakṣya taṃ muniṃ saṃśitavratam /  
-sukhāsīnamupāsīna uvāca bhuvaneśvaraḥ // Valc_2,8.19 //
+sukhāsīnamupāsīna uvāca bhuvaneśvaraḥ // 2,8.19 //
 
 rājovāca:  
 bhagavan sarvvaśāstrajñaḥ sarvajñaḥ sarvatattvavit /  
-bhavato 'viditaṃ kiñcinnāstīti kṛpayā vada // Valc_2,8.20 //
+bhavato 'viditaṃ kiñcinnāstīti kṛpayā vada // 2,8.20 //
 
 caturvvarṇasamutpattiṃ gotravaṃśādikaṃ śubham /  
-varṇānāṃ śaṅkarotpattiṃ kathayasva ca me mune // Valc_2,8.21 //
+varṇānāṃ śaṅkarotpattiṃ kathayasva ca me mune // 2,8.21 //
 
 iti rājño vacaḥ śrutvā santoṣaviśadānanaḥ /  
-pratyuvāca mahātejā stato nārāyaṇātmajaḥ // Valc_2,8.22 //
+pratyuvāca mahātejā stato nārāyaṇātmajaḥ // 2,8.22 //
 
 siṃhagiriruvāca:  
 śuśrūṣubhyo yathā rājan rājarṣibhyastaponidhiḥ /  
-kṛṣṇadvaipāyaragaḥ prāha tathādya kathayāmi te // Valc_2,8.23 //
+kṛṣṇadvaipāyaragaḥ prāha tathādya kathayāmi te // 2,8.23 //
 
 vadarikāśrame puṇye devadāruvanālaye /  
-nānāpakṣimṛgākīrṇe śāntikāntiniketane // Valc_2,8.24 //
+nānāpakṣimṛgākīrṇe śāntikāntiniketane // 2,8.24 //
 
 hutahavyaṃ trikālajñaṃ maharṣiṃ cirajīvinam /  
-vyāsaṃ rājarṣayaḥ susthaṃ praṇipatyopatasthire // Valc_2,8.25 //
+vyāsaṃ rājarṣayaḥ susthaṃ praṇipatyopatasthire // 2,8.25 //
 
 rājarṣaya ūcuḥ:  
 gatāḥ sma naimiṣāraṇyaṃ purīṃ vārāṇasīmapi /  
-bhavān na ca śuko dṛṣṭaḥ sauti vāṃ śaunakādayaḥ // Valc_2,8.26 //
+bhavān na ca śuko dṛṣṭaḥ sauti vāṃ śaunakādayaḥ // 2,8.26 //
 
 diṣṭyā dṛṣṭo 'si bhagavaṃ ścireṇādya girāviha /  
-suciraṃ mārgamāṇānāṃ kṛṣṇo bhaktimatāmiva // Valc_2,8.27 //
+suciraṃ mārgamāṇānāṃ kṛṣṇo bhaktimatāmiva // 2,8.27 //
 
 vibhājitastvayā vedaḥ purā satyavatīsuta /  
-itihāsapurāṇāni kathitānyanukampayā // Valc_2,8.28 //
+itihāsapurāṇāni kathitānyanukampayā // 2,8.28 //
 
 kathitaṃ dharmmaśāstrañca kaliḥ samprati varttate /  
-kṛṣṇo 'pi palitaiḥ keśaiḥ śuklatāṃ gatavānasi // Valc_2,8.29 //
+kṛṣṇo 'pi palitaiḥ keśaiḥ śuklatāṃ gatavānasi // 2,8.29 //
 
 atodya kathaya brahman svayameva mahāmune /  
-purāṇaṃ dharmmatatvajña hyanugrāhyā vayaṃ tava // Valc_2,8.30 //
+purāṇaṃ dharmmatatvajña hyanugrāhyā vayaṃ tava // 2,8.30 //
 
 bhavantaṃ nahi tyakṣyāmaḥ purāṇakathanaṃ vinā /  
-baddho 'sti padayo rbhaktidāmabhi stvavaśo bhavān // Valc_2,8.31 //
+baddho 'sti padayo rbhaktidāmabhi stvavaśo bhavān // 2,8.31 //
 
 iti teṣāṃ vacaḥ śrutvā sa kiñcit prahasanniva /  
-uvāca vāgvidāṃ śreṣṭhaḥ śrūyatāṃ kathayāmi vaḥ // Valc_2,8.32 //
+uvāca vāgvidāṃ śreṣṭhaḥ śrūyatāṃ kathayāmi vaḥ // 2,8.32 //
 
 iti vallālacarite vyāsapurāṇe aṣṭamo 'dhyāyaḥ /
-
-[[044]]
 
 atha navamā 'dhyāyaḥ
 
 vyāsa uvāca:  
 sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt /  
-sa bhūmiṃ viśvato vṛttvā atyatiṣṭhadaśāṅgulam // Valc_2,9.1 //
+sa bhūmiṃ viśvato vṛttvā atyatiṣṭhadaśāṅgulam // 2,9.1 //
 
 tasmādvirāḍajāyata virājo 'dhipūruṣaḥ /  
-tato 'bhidhyāyato rudro lalāṭācca vyajāyata // Valc_2,9.2 //
+tato 'bhidhyāyato rudro lalāṭācca vyajāyata // 2,9.2 //
 
 candramā manaso jātaścakṣoḥ sūryyo 'jāyata /  
-mukhādindraśca agniśca prāṇādvāyurajāyata // Valc_2,9.3 //
+mukhādindraśca agniśca prāṇādvāyurajāyata // 2,9.3 //
 
 marīcimatryaṅgirasaṃ pulastyaṃ pulahaṃ kratum /  
-vaśiṣṭhañca mahātejāḥ so 'sṛjatsapta mānasān // Valc_2,9.4 //
+vaśiṣṭhañca mahātejāḥ so 'sṛjatsapta mānasān // 2,9.4 //
 
 lokānāntu vivṛddhyarthaṃ mukhavāhūrupādataḥ /  
-brāhmaṇaṃ kṣatriyaṃ vaiśyaṃ śūdrañca niravarttayat // Valc_2,9.5 //
+brāhmaṇaṃ kṣatriyaṃ vaiśyaṃ śūdrañca niravarttayat // 2,9.5 //
 
 sṛjyamāmāḥ prajā naiva vivarddhante yadā yadā /  
 dvidhā kṛtvātmano dehamarddhena puruṣo 'bhavat /  
-arddhena nārī tasyāṃ sa sasṛje vividhāḥ prajāḥ // Valc_2,9.6 //
+arddhena nārī tasyāṃ sa sasṛje vividhāḥ prajāḥ // 2,9.6 //
 
 divañca pṛthivīñcaiva mahimnā vyāpya tiṣṭhataḥ /  
-pitḥṇāntu gaṇāḥ sapta purāṇe kathitā mayā // Valc_2,9.7 //
+pitḥṇāntu gaṇāḥ sapta purāṇe kathitā mayā // 2,9.7 //
 
 vairājā agniṣvāttāśca tathā varhiṣadaḥ smṛtāḥ /  
-sukālāśca haviṣmanta susvadhāścava somapāḥ // Valc_2,9.8 //
+sukālāśca haviṣmanta susvadhāścava somapāḥ // 2,9.8 //
 
 eṣāmādyāstrayo bhūpāḥ pitaro 'mūrttayaḥ smṛtāḥ /  
-sakālādyāśca catvāraḥ saptaivaite gaṇāḥ smṛtāḥ // Valc_2,9.9 //
+sakālādyāśca catvāraḥ saptaivaite gaṇāḥ smṛtāḥ // 2,9.9 //
 
 virāṭsutāḥ somasadaḥ agniṣvāttā marīcijāḥ /  
 paulastyāśca barhiṣadaḥ sukālāśca vaśiṣṭhajāḥ /  
-susvadhāḥ pulahājjātāḥ somapāstu kaveḥ sutāḥ // Valc_2,9.10 //
+susvadhāḥ pulahājjātāḥ somapāstu kaveḥ sutāḥ // 2,9.10 //
 
 sukālāñca haviṣyantān susvadhāñcaiva somapān /  
-brahmakṣatriyaviṭśūdrā bhāvayanti phalārthinaḥ // Valc_2,9.11 //
+brahmakṣatriyaviṭśūdrā bhāvayanti phalārthinaḥ // 2,9.11 //
 
 yatra te tu gaṇā mukhyāḥ pitḥṇāṃ parikīrttitāḥ /  
-teṣāmapi ha vijñeyaṃ putrapautramanantakam // Valc_2,9.12 //
+teṣāmapi ha vijñeyaṃ putrapautramanantakam // 2,9.12 //
 
 viśvo viśvabhugārādhyo dharmmo dhanyaḥ śubhānanaḥ /  
-bhūtido bhūtikṛdbhatiḥ pitḥṇāñca gaṇā nava // Valc_2,9.13 //
+bhūtido bhūtikṛdbhatiḥ pitḥṇāñca gaṇā nava // 2,9.13 //
 
 kalyāṇa kalyatākarttā kalyaḥ kalyatarāśrayaḥ /  
-kalyatāheturanaghaḥ ṣaḍime ca gaṇāḥ smṛtāḥ // Valc_2,9.14 //
+kalyatāheturanaghaḥ ṣaḍime ca gaṇāḥ smṛtāḥ // 2,9.14 //
 
 varo vareṇyo varadaḥ puṣṭidastuṣṭidastathā /  
-viśvapātā tathā dhātā saptaivaite tathā gaṇāḥ // Valc_2,9.15 //
+viśvapātā tathā dhātā saptaivaite tathā gaṇāḥ // 2,9.15 //
 
 mahān mahātmā mahito mahimāvān mahābalaḥ /  
-gaṇāḥ pañca tathaivaite pitḥṇāṃ pāpanāśanāḥ // Valc_2,9.16 //
+gaṇāḥ pañca tathaivaite pitḥṇāṃ pāpanāśanāḥ // 2,9.16 //
 
 sukhado dhanadaścānyo dharmmado nyaśca bhūtidaḥ /  
-pitḥṇāṃ kathyate caitat tathā gaṇacatuṣṭayam // Valc_2,9.17 //
+pitḥṇāṃ kathyate caitat tathā gaṇacatuṣṭayam // 2,9.17 //
 
 iti vallālacarite vyāsapurāṇe sṛṣṭivisṛṣṭikathanaṃ nāma navamo 'dhyāyaḥ /
-
-[[046]]
 
 atha daśamā 'dhyāyaḥ
 
 vyāsa uvāca:  
 virājamasṛjatkālaḥ so 'sṛjat puruṣaṃ virāṭ /  
-puruṣaṃ taṃ manuṃ viddhi virāja ūrusambhavam // Valc_2,10.1 //
+puruṣaṃ taṃ manuṃ viddhi virāja ūrusambhavam // 2,10.1 //
 
 sa sṛṣṭvā tu prajāstveva āpavaḥ sa prajāpatiḥ /  
-labdhavān puruṣaḥ patnīm śatarūpāmayonijām // Valc_2,10.2 //
+labdhavān puruṣaḥ patnīm śatarūpāmayonijām // 2,10.2 //
 
 vairājāt puruṣāt vīraṃ śatarūpā vyajāyata /  
-priyavratottānapādau vīrāt kāmyā vyajāyata // Valc_2,10.3 //
+priyavratottānapādau vīrāt kāmyā vyajāyata // 2,10.3 //
 
 kāmyā nāma mahābhāgā kardamasya prajāpateḥ /  
-kanyā putrāśca catvāraḥ samrāṭ kukṣi rvirāṭ prabhuḥ // Valc_2,10.4 //
+kanyā putrāśca catvāraḥ samrāṭ kukṣi rvirāṭ prabhuḥ // 2,10.4 //
 
 priyavrataṃ samāsādya patiṃ sā janayat sutān /  
-uttānapādaṃ jagrāha puttramatriḥ prajāpatiḥ // Valc_2,10.5 //
+uttānapādaṃ jagrāha puttramatriḥ prajāpatiḥ // 2,10.5 //
 
 uttānapādāccaturaḥ sunṛtā suṣuve sutān /  
-dharmmasya kanyā suśroṇī sunṛtā nāma viśrutā // Valc_2,10.6 //
+dharmmasya kanyā suśroṇī sunṛtā nāma viśrutā // 2,10.6 //
 
 utpannā vājimedhena dhruvasya jananī śubhā /  
 dhruvañca kīrttimantañca āyuṣmantaṃ vasuntathā /  
-uttānapādo 'janayat sunṛtāyāṃ prajāpatiḥ // Valc_2,10.7 //
+uttānapādo 'janayat sunṛtāyāṃ prajāpatiḥ // 2,10.7 //
 
 saptarṣīṇāṃ puraḥsthānaṃ dhruvaśca tapasāptavān /  
-tasmāt śliṣṭiñca bhavyañca dhruvācchambhurvyajāyata // Valc_2,10.8 //
+tasmāt śliṣṭiñca bhavyañca dhruvācchambhurvyajāyata // 2,10.8 //
 
 śliṣṭerādhatta succhāyā pañcaputrānakalmaṣān /  
-ripuṃ ripuñjayaṃ ripraṃ vṛkalaṃ vṛkatejasam // Valc_2,10.9 //
+ripuṃ ripuñjayaṃ ripraṃ vṛkalaṃ vṛkatejasam // 2,10.9 //
 
 riporādhatta vṛhatī cākṣuṣaṃ sarvvatejasam /  
-ajījanat puṣkariṇyāṃ vīraṇyāṃ cākṣuṣo manum // Valc_2,10.10 //
+ajījanat puṣkariṇyāṃ vīraṇyāṃ cākṣuṣo manum // 2,10.10 //
 
 prajāpetarātmajāyāmaraṇyasya mahātmanaḥ /  
-manorajāyanta daśa naḍvalāyāṃ mahaujasaḥ // Valc_2,10.11 //
+manorajāyanta daśa naḍvalāyāṃ mahaujasaḥ // 2,10.11 //
 
 kanyāyāṃ mānavaśreṣṭhā vairājasya prajāpateḥ /  
-ūruḥ puruḥ śatadyumnastapasvī satyavāk kaviḥ // Valc_2,10.12 //
+ūruḥ puruḥ śatadyumnastapasvī satyavāk kaviḥ // 2,10.12 //
 
 agniṣṭuratirātraśca sudyumnaścetyamī nava /  
-abhimanyuśca daśamo naḍvalāyāṃ mahaujasaḥ // Valc_2,10.13 //
+abhimanyuśca daśamo naḍvalāyāṃ mahaujasaḥ // 2,10.13 //
 
 ūrorajanayat putrān ṣaḍāgneyī mahāprabhān /  
-aṅgaṃ sumanasaṃ svātiṃ kratumaṅgirasaṃ gayam // Valc_2,10.14 //
+aṅgaṃ sumanasaṃ svātiṃ kratumaṅgirasaṃ gayam // 2,10.14 //
 
 aṅgāt sunīthakanyāyāṃ veṇa eko vyajāyata /  
-veṇasya mathite pāṇau sambabhūva pṛthurnṛpaḥ // Valc_2,10.15 //
+veṇasya mathite pāṇau sambabhūva pṛthurnṛpaḥ // 2,10.15 //
 
 pṛthu rvaiṇyastadā cemāṃ rarakṣa kṣatrapūrvvajaḥ /  
-rājasūyābhiṣiktānāmādyaḥ sa pṛthivīpatiḥ // Valc_2,10.16 //
+rājasūyābhiṣiktānāmādyaḥ sa pṛthivīpatiḥ // 2,10.16 //
 
 tasmāccaiva samutpannau nipuṇau sutamāgadhau /  
-pṛthoḥ putrau tu dharmmajñau jajñāte 'ntarddhipālinau // Valc_2,10.17 //
+pṛthoḥ putrau tu dharmmajñau jajñāte 'ntarddhipālinau // 2,10.17 //
 
-[[048]]  
 śikhaṇḍinī havirdhānamantarddhāmādvyajāyata /  
-havirdhānāt ṣaḍāgneyī dhīṣaṇā janayat sutān // Valc_2,10.18 //
+havirdhānāt ṣaḍāgneyī dhīṣaṇā janayat sutān // 2,10.18 //
 
 prācīnavarhiṣaṃ śukraṃ gayaṃ kṛṣṇaṃ vrajājinau /  
-prācīnavarhirbhagavān mahānāsīt prajāpatiḥ // Valc_2,10.19 //
+prācīnavarhirbhagavān mahānāsīt prajāpatiḥ // 2,10.19 //
 
 samudratanayāyāntu kṛtadāro 'bhavat prabhuḥ /  
-suvarṇādhatta sāmudrī daśa prācīnavarhiṣaḥ // Valc_2,10.20 //
+suvarṇādhatta sāmudrī daśa prācīnavarhiṣaḥ // 2,10.20 //
 
 sarvve pracetaso nāma dhanurvedasya pāragāḥ /  
-prajāpatitvaṃ samprāpya tuṣṭāḥ prācīnavarhiṣaḥ // Valc_2,10.21 //
+prajāpatitvaṃ samprāpya tuṣṭāḥ prācīnavarhiṣaḥ // 2,10.21 //
 
 bhū khaṃ vyāptaṃ hi tarubhistāṃstarūnadahaṃśca te /  
 drumakṣayamatho buddhvā kiñcicchiṣṭeṣu śākhiṣu /  
-upagamyābravīdetān rājā somaḥ prajāpatīn // Valc_2,10.22 //
+upagamyābravīdetān rājā somaḥ prajāpatīn // 2,10.22 //
 
 kopaṃ yacchata dāsyanti kanyāṃ vo māriṣāṃ varām /  
-tapasvino muneḥ kaṇḍoḥ pramlocāyāṃ mamaiva ca // Valc_2,10.23 //
+tapasvino muneḥ kaṇḍoḥ pramlocāyāṃ mamaiva ca // 2,10.23 //
 
 bhaviṣyaṃ jānatā sṛṣṭā bhāryyā vo 'stu kulaṅkarī /  
-asyāmutpatsyate dakṣaḥ prajāḥ saṃvarddhayiṣyati // Valc_2,10.24 //
+asyāmutpatsyate dakṣaḥ prajāḥ saṃvarddhayiṣyati // 2,10.24 //
 
 pracetasastāṃ jagṛha daṃkṣo 'syāñca tato 'bhavat /  
-daśabhyastu pracetobhyo māriṣāyāṃ prajāpatiḥ // Valc_2,10.25 //
+daśabhyastu pracetobhyo māriṣāyāṃ prajāpatiḥ // 2,10.25 //
 
 dakṣo jajñe mahātejāḥ somasyāṃśena bhūmipāḥ putrānutpādayāmāsa śataśo 'tha sahasraśaḥ /  
-haryyaśya nāma dakṣasya sahasrāṇi ca pañca ca putrāṇāṃ vedituṃ pṛthvyāḥ pramāṇaṃ hi gatādiśaḥ // Valc_2,10.26 //
+haryyaśya nāma dakṣasya sahasrāṇi ca pañca ca putrāṇāṃ vedituṃ pṛthvyāḥ pramāṇaṃ hi gatādiśaḥ // 2,10.26 //
 
 tato 'nyaputrasāhasraṃ teṣāmanveṣaṇe gatam /  
-adyāpi na nivarttante samudrebhya ivāpagāḥ // Valc_2,10.27 //
+adyāpi na nivarttante samudrebhya ivāpagāḥ // 2,10.27 //
 
 iti vallālacarite vyāsapurāṇe svāyambhuvavaṃśakathanaṃ nāma daśamo 'dhyāyaḥ /
-
-[[050]]
 
 ekādaśo 'dhyāyaḥ
 
 siṃhagiriruvāca:  
 brahmaṇo mānasādatriḥ somastatputratāṃ gataḥ /  
-tasya vaṃśaṃ pravakṣyāmi yatra jāto 'si pārthiva // Valc_2,11.1 //
+tasya vaṃśaṃ pravakṣyāmi yatra jāto 'si pārthiva // 2,11.1 //
 
 vyāsa uvāca:  
 kṛtvā somo rājasūyaṃ trailokyaṃ dakṣiṇāṃ dadau /  
-sadasyebhyaśca mukhyebhyo brahmarṣiḥ parantapāḥ // Valc_2,11.2 //
+sadasyebhyaśca mukhyebhyo brahmarṣiḥ parantapāḥ // 2,11.2 //
 
 samāptevabhṛthe somaṃ tadrūpālokanepsavaḥ /  
-kāmavāṇābhitaptāṅgyo navadevyaḥ siṣevire // Valc_2,11.3 //
+kāmavāṇābhitaptāṅgyo navadevyaḥ siṣevire // 2,11.3 //
 
 śinīvālī karddamañca haviṣmantaṃ kratuḥ svayam /  
-dyutirvibhāvasuṃ tyaktvā puṣṭirdhātāramavyayam // Valc_2,11.4 //
+dyutirvibhāvasuṃ tyaktvā puṣṭirdhātāramavyayam // 2,11.4 //
 
 prabhā prabhākaraṃ tyaktvā vasurmārīcikāśyapam /  
 kīrttirjayantaṃ bharttāraṃ nandīṃ tyaktvā patiṃ dhṛtiḥ /  
-lakṣmīnārāyaṇaṃ tyaktvā somamevābhajat tadā // Valc_2,11.5 //
+lakṣmīnārāyaṇaṃ tyaktvā somamevābhajat tadā // 2,11.5 //
 
 somo 'pi kāmayāmāsa svakīyā iva tāstadā /  
-vṛhaspateḥ sa vai bhāryyāṃ tārāṃ nāma yaśasvinīm // Valc_2,11.6 //
+vṛhaspateḥ sa vai bhāryyāṃ tārāṃ nāma yaśasvinīm // 2,11.6 //
 
 jahāra tarasā somo hyavamatyāṅgiraḥ sutam /  
-sa yācyamāno devaiśca somo devarṣirbhiḥ saha // Valc_2,11.7 //
+sa yācyamāno devaiśca somo devarṣirbhiḥ saha // 2,11.7 //
 
 āṅgirase tadā tasmai tārāṃ naiva vyavasarjjayat /  
-sa saṃrabdhastatastasmin devācāryo vṛhaspatiḥ // Valc_2,11.8 //
+sa saṃrabdhastatastasmin devācāryo vṛhaspatiḥ // 2,11.8 //
 
 uśanāstasya jagrāha pārṣṇimāṅgirasastadā /  
-sa hi śiṣyo mahātejāḥ pituḥ pūrvvo vṛhaspateḥ // Valc_2,11.9 //
+sa hi śiṣyo mahātejāḥ pituḥ pūrvvo vṛhaspateḥ // 2,11.9 //
 
 tena snehena bhagavān rudrastasya vṛhaspateḥ /  
-pārṣṇigrāho 'bhavaddevaḥ pragṛhmāyagavaṃ dhanuḥ // Valc_2,11.10 //
+pārṣṇigrāho 'bhavaddevaḥ pragṛhmāyagavaṃ dhanuḥ // 2,11.10 //
 
 tena brahmaśiro nāma paramāstraṃ mahātmanā /  
-uddiśya daityānutsṛṣṭaṃ yenaiṣāṃ nāśitaṃ yaśaḥ // Valc_2,11.11 /  
+uddiśya daityānutsṛṣṭaṃ yenaiṣāṃ nāśitaṃ yaśaḥ // 2,11.11 //
+
 tatra yuddhamabhūdghoraṃ prakhyātaṃ tārakāmayam /  
-devānāṃ dānavānāñca lokakṣayakaraṃ mahat // Valc_2,11.12 //
+devānāṃ dānavānāñca lokakṣayakaraṃ mahat // 2,11.12 //
 
 tatra śiṣṭāstu ye devāḥ tuṣitāścaiva pārthivāḥ /  
-brahmāṇaṃ śaraṇaṃ jagmurādidevaṃ sanātanam // Valc_2,11.13 //
+brahmāṇaṃ śaraṇaṃ jagmurādidevaṃ sanātanam // 2,11.13 //
 
 brahmā nivāryośanasaṃ tārāmāṅgirase dadau /  
-tāmantaḥprasavāṃ dṛṣṭvā garbhaṃ tyajābravīdguruḥ // Valc_2,11.14 //
+tāmantaḥprasavāṃ dṛṣṭvā garbhaṃ tyajābravīdguruḥ // 2,11.14 //
 
 garbhastyaktaḥ pradīpto 'tha prāhāhaṃ somasambhavaḥ /  
-evaṃ somādvudhaḥ putraḥ putrastasya purūravāḥ // Valc_2,11.15 //
+evaṃ somādvudhaḥ putraḥ putrastasya purūravāḥ // 2,11.15 //
 
 urvvaśyāṃ jajñire yasya putrāḥ sapta mahātmanaḥ /  
-gandharvyāṃ sumahātmānaḥ āyurdhīmānamāvasuḥ // Valc_2,11.15 //
+gandharvyāṃ sumahātmānaḥ āyurdhīmānamāvasuḥ // 2,11.15 //
 
 viśvāyuścaiva dharmmātmā śrutāyuśca tathāparaḥ /  
-dṛḍhāyuśca vanāyuśca śatāyuścorvvaśīsutāḥ // Valc_2,11.16 //
+dṛḍhāyuśca vanāyuśca śatāyuścorvvaśīsutāḥ // 2,11.16 //
 
-svarbhānutanayāyāṃ tu prabhāyāṃ jajñire purā /  
-[[052]]
+svarbhānutanayāyāṃ tu prabhāyāṃ jajñire purā /
 
 siṃhagiriruvāca:  
 teṣāṃ vaṃśeṣu vallāla mahātmāno mahaujasaḥ /  
-brāhmaṇāḥ kṣatriyā vaiśyāḥ śūdrā jātāḥ sahasraśaḥ // Valc_2,11.17 //
+brāhmaṇāḥ kṣatriyā vaiśyāḥ śūdrā jātāḥ sahasraśaḥ // 2,11.17 //
 
 vyāsa uvāca:  
 āyuṣaḥ nahuṣaḥ putro vṛddhaśarmmā tataḥ param /  
-rambho rajiranenāśca rajeḥ putraśataṃ hyabhūt // Valc_2,11.18 //
+rambho rajiranenāśca rajeḥ putraśataṃ hyabhūt // 2,11.18 //
 
 rājeyamiti vikhyātaṃ viṣṇudattavaro rajiḥ /  
-yuddhe devāsure daityānabadhīt surayācitaḥ // Valc_2,11.19 //
+yuddhe devāsure daityānabadhīt surayācitaḥ // 2,11.19 //
 
 utpannā pitṛkanyāyāṃ virajāyāṃ mahaujasaḥ /  
-nahuṣasya sutāḥ sapta ṣaḍindropamatejasaḥ // Valc_2,11.20 //
+nahuṣasya sutāḥ sapta ṣaḍindropamatejasaḥ // 2,11.20 //
 
 yatiryayātiḥ saṃyāti rāyātiḥ pāñciko bhavaḥ /  
-suyātiḥ ṣaṣṭasteṣāṃ vai yayātiḥ pārthivo 'bhavat // Valc_2,11.21 //
+suyātiḥ ṣaṣṭasteṣāṃ vai yayātiḥ pārthivo 'bhavat // 2,11.21 //
 
 yatistu mokṣamāsthāya brahmabhūto 'bhavanmuniḥ /  
 teṣāṃ yayātiḥ pañcānāṃ vijitya vasudhāmimām /  
-devayānīmuśanasaḥ sutāṃ bhāryyāmavāpa saḥ // Valc_2,11.22 //
+devayānīmuśanasaḥ sutāṃ bhāryyāmavāpa saḥ // 2,11.22 //
 
 śarmmiṣṭhāmāsurīṃ caiva tanayāṃ vṛṣaparvvaṇaḥ /  
 yaduñca turvvasuñcaiva devayānī vyajāyata /  
-duhyuṃ cānuṃ puruñcaiva śarmmiṣṭhā vārṣaparvvaṇī // Valc_2,11.23 //
+duhyuṃ cānuṃ puruñcaiva śarmmiṣṭhā vārṣaparvvaṇī // 2,11.23 //
 
 yaduḥ puruścābhavatāṃ teṣāṃ vaṃśavivarddhanau /  
-śṛṇutātha yadostasya vaṃśamadbhutapauruṣam // Valc_2,11.24 //
+śṛṇutātha yadostasya vaṃśamadbhutapauruṣam // 2,11.24 //
 
 babhūvustu yadoḥ putrāḥ pañca devasutopamāḥ /  
-sahasradaḥ payodaśca kroṣṭā nīlo 'ñjikastathā // Valc_2,11.25 //
+sahasradaḥ payodaśca kroṣṭā nīlo 'ñjikastathā // 2,11.25 //
 
 sahasradasya dāyādāstrayaḥ paramadhārmmikāḥ /  
-haihayaśca hayaścaiva rājā veṇuhayastathā // Valc_2,11.26 //
+haihayaśca hayaścaiva rājā veṇuhayastathā // 2,11.26 //
 
 haihayasyābhavatpatnī dharmmanetra iti śrutaḥ /  
 dharmmanetrasya kārttastu sāhañjastasya cātmajaḥ /  
-sāhañjanī nāma purī tena rājñā niveśitā // Valc_2,11.27 //
+sāhañjanī nāma purī tena rājñā niveśitā // 2,11.27 //
 
 sāhañjasya tu dāyādo mahiṣmānnāma pārthivaḥ /  
-māhīṣmatī nāma purī tena rājñā niveśitā // Valc_2,11.28 //
+māhīṣmatī nāma purī tena rājñā niveśitā // 2,11.28 //
 
 āsīnmahiṣmataḥ putro bhadraśreṇyaḥ pratāpavān /  
-vārāṇasyadhipo rājā purāṇe parikīrttitaḥ // Valc_2,11.29 //
+vārāṇasyadhipo rājā purāṇe parikīrttitaḥ // 2,11.29 //
 
 bhadraśreṇyasya dāyādo durdamo nāma viśrutaḥ /  
-durdamasya suto rājā kaṇako nāma viśrutaḥ // Valc_2,11.30 //
+durdamasya suto rājā kaṇako nāma viśrutaḥ // 2,11.30 //
 
 kaṇakāt kṛtavīryyastu kṛtāgniḥ karavīrakaḥ /  
-kṛtaujāśca caturtho 'bhūt kṛtavīryyādathārjjunaḥ // Valc_2,11.31 //
+kṛtaujāśca caturtho 'bhūt kṛtavīryyādathārjjunaḥ // 2,11.31 //
 
 yaḥ sa bāhusahasreṇa saptadvīpeśvaro bhavat /  
-jigāya pṛthivīmeko rathenādityavarccasā // Valc_2,11.32 //
+jigāya pṛthivīmeko rathenādityavarccasā // 2,11.32 //
 
 laṅkeśaṃ mohayitvā tu sabalaṃ rāvaṇaṃ balāt /  
-asau baddhvā dhanurjyābhi rutsiktaṃ pañcabhiḥ śaraiḥ // Valc_2,11.33 //
+asau baddhvā dhanurjyābhi rutsiktaṃ pañcabhiḥ śaraiḥ // 2,11.33 //
 
 nirjjityaiva samānīya māhiṣmatyāṃ babandha tam /  
 tasya bāhusahasrantu yudhyato bhuvaneśvarāḥ /  
-yogādyogeśvarasyaiva prādurbhavati māyayā // Valc_2,11.34 //
+yogādyogeśvarasyaiva prādurbhavati māyayā // 2,11.34 //
 
 aho vata mṛdhe vīryyaṃ bhārgavo 'sya yadācchinat /  
-rājño bāhusahasrantu haimatālavanaṃ yathā // Valc_2,11.35 //
+rājño bāhusahasrantu haimatālavanaṃ yathā // 2,11.35 //
 
-[[054]]  
 jāmadagnāttadā rāmāt bāhujān kṣatriyān ghnataḥ /  
-kārttavīryyasya mahiṣī palāyata sudāruṇāt // Valc_2,11.36 //
+kārttavīryyasya mahiṣī palāyata sudāruṇāt // 2,11.36 //
 
 antarvvatnī tu sā devī suṣuve kauśikāśrame /  
-putraṃ subhaumanāmānam bālārkamiva sundaram // Valc_2,11.37 //
+putraṃ subhaumanāmānam bālārkamiva sundaram // 2,11.37 //
 
 sa mātrā varddhitaḥ kāle putraḥ sarasijānanaḥ /  
-kauśikāt pratijagrāha dhanurvedaṃ mahābhujaḥ // Valc_2,11.38 //
+kauśikāt pratijagrāha dhanurvedaṃ mahābhujaḥ // 2,11.38 //
 
 brāhmaṇaṃ pitṛhantāraṃ śrutvā mātṛmukhādyuvā /  
-jagāma brāhmaṇān hantuṃ dikṣu krodhāruṇekṣaṇaḥ // Valc_2,11.39 //
+jagāma brāhmaṇān hantuṃ dikṣu krodhāruṇekṣaṇaḥ // 2,11.39 //
 
 ekaviṃśativārān sa mahīmabrāhmaṇāmimām /  
-cakārāto na vidyante brāhmaṇā mukhajāḥ kalau // Valc_2,11.40 //
+cakārāto na vidyante brāhmaṇā mukhajāḥ kalau // 2,11.40 //
 
 śavarān kaḍhukaivarttān vilokya bhārgavastataḥ /  
-abrāhmaṇye tadā deśe teṣāṃ sūtramakalpayat // Valc_2,11.41 //
+abrāhmaṇye tadā deśe teṣāṃ sūtramakalpayat // 2,11.41 //
 
 tuṣyanti bhūṣaṇairnāryyo gāvaḥ svacchandacārataḥ /  
-kuñjarāḥ pāṃśuvarṣeṇa kiṃ tvete paranindayā // Valc_2,11.42 //
+kuñjarāḥ pāṃśuvarṣeṇa kiṃ tvete paranindayā // 2,11.42 //
 
 jāmadagnyaṃ tato yuddhe jaghānārjjunanandanaḥ /  
-evaṃ sa brāhmaṇān jitvā subhīmo 'bhūjjayadhvajaḥ // Valc_2,11.43 //
+evaṃ sa brāhmaṇān jitvā subhīmo 'bhūjjayadhvajaḥ // 2,11.43 //
 
 tato viprāḥ sutārthinyaḥ kṣatriyānupatasthire /  
-jātayo jajñire tāsu kadambapallavādayaḥ // Valc_2,11.44 //
+jātayo jajñire tāsu kadambapallavādayaḥ // 2,11.44 //
 
 brahmahatyā pāpaviddho nirvṛtiṃ so 'labhannṛpaḥ /  
-ayaṣṭa vājimedhena yajñaṃ pāpavināśanam // Valc_2,11.45 //
+ayaṣṭa vājimedhena yajñaṃ pāpavināśanam // 2,11.45 //
 
 tasya yayoḥ pratikṛtiradyāpyasti śilāmayī /  
-māhiṣmatīpure ramye narmmadātaṭinītaṭe // Valc_2,11.46 //
+māhiṣmatīpure ramye narmmadātaṭinītaṭe // 2,11.46 //
 
 kārttavīryyasya tu śataṃ putrāṇām pañca vai parāḥ /  
 śūrasenaśca śūraśca dhṛṣṭoktaḥ kṛṣṇa eva ca /  
-jayadhvaja iti khyātaḥ subhaumaśca mahāvalaḥ // Valc_2,11.47 //
+jayadhvaja iti khyātaḥ subhaumaśca mahāvalaḥ // 2,11.47 //
 
 jayadhvajāt tālajaṅghaḥ tālajaṅghāt śataṃ sutāḥ /  
-tālajaṅghā iti khyātāḥ śūrā uttamapauruṣāḥ // Valc_2,11.48 //
+tālajaṅghā iti khyātāḥ śūrā uttamapauruṣāḥ // 2,11.48 //
 
 teṣāṃ kule 'tivimale hehayānāṃ mahātmanām /  
-vītihotrāḥ svayaṃ jātāḥ bhojāścāvantayaḥ smṛtāḥ // Valc_2,11.59 //
+vītihotrāḥ svayaṃ jātāḥ bhojāścāvantayaḥ smṛtāḥ // 2,11.59 //
 
 tauṇḍikeyāśca vikhyātāstālajaṅghāstathaiva ca /  
-bharatāśca sujātāśca purāṇe kathitā mayā // Valc_2,11.50 //
+bharatāśca sujātāśca purāṇe kathitā mayā // 2,11.50 //
 
 vṛṣaprabhṛtayo vīrāḥ yādavāḥ puṇyakarmmiṇaḥ /  
-vṛṣo vaṃśadharastatra tasya putro 'bhavanmadhuḥ // Valc_2,11.51 //
+vṛṣo vaṃśadharastatra tasya putro 'bhavanmadhuḥ // 2,11.51 //
 
 madhoḥ putraśataṃ tvāsīt vṛṣaṇastasya vaṃśakṛt /  
-vṛṣaṇāt vṛṣṇayaḥ sarvve madhostu mādhavāḥ smṛtāḥ // Valc_2,11.52 //
+vṛṣaṇāt vṛṣṇayaḥ sarvve madhostu mādhavāḥ smṛtāḥ // 2,11.52 //
 
 yādavāśca yadorjātā vahutvānnānukīrttyate /  
 turvvasoryavanā jātā bhojā druhyoḥ sutāḥ smṛtāḥ /  
-anormlecchajātayastu purostu pauravāḥ smṛtāḥ // Valc_2,11.53 //
+anormlecchajātayastu purostu pauravāḥ smṛtāḥ // 2,11.53 //
 
 iti vallālacarite vyāsapurāṇe somavaṃśavarṇanaṃ nāma ekādaśo 'dhyāyaḥ /
-
-[[056]]
 
 atha dvādaśo 'dhyāyaḥ |
 
 siṃhagiriruvāca:  
 śṛṇu rājan vyāsaproktaṃ vaṃśamuttamapauruṣam /  
-vistareṇānupūrvvyā ca yatra jāto 'si pārthiva // Valc_2,12.1 //
+vistareṇānupūrvvyā ca yatra jāto 'si pārthiva // 2,12.1 //
 
 vyāsa uvāca:  
 puroḥ putro mahāvīryyo rājāsījjanamejayaḥ /  
-pracinvāṃstu sutastasya yaḥ prācīmajayaddiśam // Valc_2,12.2 //
+pracinvāṃstu sutastasya yaḥ prācīmajayaddiśam // 2,12.2 //
 
 pracinvataḥ pravīro 'bhut manasyustasya cātmajaḥ /  
-rājā cābhayado nāma manasyorabhavat sutaḥ // Valc_2,12.3 //
+rājā cābhayado nāma manasyorabhavat sutaḥ // 2,12.3 //
 
 tathaivābhayadasyāsīt sudhanvā nāma pārthivaḥ /  
-sudhanvano vahugavaḥ sampātistasya cātmajaḥ // Valc_2,12.4 //
+sudhanvano vahugavaḥ sampātistasya cātmajaḥ // 2,12.4 //
 
 sampātestu rahampātī raudrāśvastasya vai sutaḥ /  
-raudrāśvasya ghṛtācyāṃ vai daśāpsarasi sūnavaḥ // Valc_2,12.5 //
+raudrāśvasya ghṛtācyāṃ vai daśāpsarasi sūnavaḥ // 2,12.5 //
 
 ṛceyuḥ prathamasteṣāṃ kṛkaneyu rdvitīyakaḥ /  
-kakṣeyuḥ sthaṇḍileyuśca sannateyurmahāmatiḥ // Valc_2,12.6 //
+kakṣeyuḥ sthaṇḍileyuśca sannateyurmahāmatiḥ // 2,12.6 //
 
 daśārṇeyurjaleyuśca sthaleyuśca mahābalaḥ /  
-balanityo baleyuśca rodrāśvasūnavo daśa // Valc_2,12.7 //
+balanityo baleyuśca rodrāśvasūnavo daśa // 2,12.7 //
 
 kakṣeyostanayāstvāsan traya eva mahāvalāḥ /  
-sabhānaraścākṣuṣaśca paramanthustathaiva ca // Valc_2,12.8 //
+sabhānaraścākṣuṣaśca paramanthustathaiva ca // 2,12.8 //
 
 sabhānarasya puttrastu vidvān kālānalo nṛpaḥ /  
-kālānalasya dharmmajñaḥ sṛñjayo nāma vai sutaḥ // Valc_2,12.9 //
+kālānalasya dharmmajñaḥ sṛñjayo nāma vai sutaḥ // 2,12.9 //
 
 sṛñjayasyābhavat putro vīro rājā purañjayaḥ /  
-purañjayātmajaḥ śrīmān rājābhūjjanamejayaḥ // Valc_2,12.10 //
+purañjayātmajaḥ śrīmān rājābhūjjanamejayaḥ // 2,12.10 //
 
 mahāśālastu rājarṣirjanamejayadehajaḥ /  
-deveṣu sa parijñātaḥ pratiṣṭhitayaśā bhuvi // Valc_2,12.11 //
+deveṣu sa parijñātaḥ pratiṣṭhitayaśā bhuvi // 2,12.11 //
 
 mahāmanā nāma suto mahāśālasya dhārmmikaḥ /  
-jajñe vīraḥ śūragaṇaiḥ pūjitaḥ sa mahāmanāḥ // Valc_2,12.12 //
+jajñe vīraḥ śūragaṇaiḥ pūjitaḥ sa mahāmanāḥ // 2,12.12 //
 
 mahāmanāstu putrau dvau janayāmāsa sattamaḥ /  
-uśīnarañca dharmmajñaṃ titikṣuñca mahābalam // Valc_2,12.13 //
+uśīnarañca dharmmajñaṃ titikṣuñca mahābalam // 2,12.13 //
 
 uśīnarasya patnyastu pañcarājarṣivaṃśajāḥ /  
-mṛgā kṛmirnavā darvvā pañcamī ca dṛṣadvatī // Valc_2,12.14 //
+mṛgā kṛmirnavā darvvā pañcamī ca dṛṣadvatī // 2,12.14 //
 
 uśīnarasya putrāstu pañca tāsu kulodvahāḥ /  
-tapasā caiva mahatā jātā vṛddhasya cātmajāḥ // Valc_2,12.15 //
+tapasā caiva mahatā jātā vṛddhasya cātmajāḥ // 2,12.15 //
 
 nṛgāyāntu nṛgaḥ putraḥ kṛmyāṃ kṛmirajāyata /  
-navāyāstu navaḥ putro darvvāyāḥ suvrato 'bhavat // Valc_2,12.16 //
+navāyāstu navaḥ putro darvvāyāḥ suvrato 'bhavat // 2,12.16 //
 
 dṛṣadvatyāstu saṃjajñe śivirauśīnaro nṛpaḥ /  
-śivestu śivayaḥ khyātāḥ yaudheyāstu mṛgasya ha // Valc_2,12.17 //
+śivestu śivayaḥ khyātāḥ yaudheyāstu mṛgasya ha // 2,12.17 //
 
-[[058]]  
 navasya navarāṣṭrantu kṛmestu kṛmilā purī /  
-suvratasya tathāmbaṣṭhāḥ śiviputrān nibodhata // Valc_2,12.18 //
+suvratasya tathāmbaṣṭhāḥ śiviputrān nibodhata // 2,12.18 //
 
 śivestu śivayaḥ putrāścatvāro lokaviśrutāḥ /  
-vṛṣadarbhaḥ suvīraśca kaikeyo madrakastathā // Valc_2,12.19 //
+vṛṣadarbhaḥ suvīraśca kaikeyo madrakastathā // 2,12.19 //
 
 teṣāṃ janapadāḥ sphītāḥ kaikeyā madrakāstathā /  
-vṛṣadarbhāḥ suvīrāśca titikṣoḥ śṛṇuta prajāḥ // Valc_2,12.20 //
+vṛṣadarbhāḥ suvīrāśca titikṣoḥ śṛṇuta prajāḥ // 2,12.20 //
 
 taitikṣavo bhavadrājā pūrvasyāṃ diśi pārthivāḥ /  
-uṣadratho mahāsatvaḥ pheṇastasya suto 'bhavat // Valc_2,12.21 //
+uṣadratho mahāsatvaḥ pheṇastasya suto 'bhavat // 2,12.21 //
 
 pheṇātta sutapā jajñe sutaḥ sutapaso valiḥ /  
-jāto mānuṣayaunau sa nṛpatiḥ kāñcaneṣudhiḥ // Valc_2,12.22 //
+jāto mānuṣayaunau sa nṛpatiḥ kāñcaneṣudhiḥ // 2,12.22 //
 
 mahāyogī sa tu balirbabhūva nṛpatiḥ purā /  
-putrānutpādayāmāsa pañca vaṃśakarān bhuvi // Valc_2,12.23 //
+putrānutpādayāmāsa pañca vaṃśakarān bhuvi // 2,12.23 //
 
 aṅgaḥ prathamato jajñe vaṅgaḥ suhmastathaiva ca /  
-puṇḍraḥ kaliṅgaśca tathā bāleyaṃ kṣatramucyate // Valc_2,12.24 //
+puṇḍraḥ kaliṅgaśca tathā bāleyaṃ kṣatramucyate // 2,12.24 //
 
 bāleyā brāhmaṇāścaiva tasya vaṃśakarā bhuvi /  
-balestu brahmaṇā datto varaḥ prītena dhīmatā // Valc_2,12.25 //
+balestu brahmaṇā datto varaḥ prītena dhīmatā // 2,12.25 //
 
 mahāyogitvamāyuśca kalpasya parimāṇataḥ /  
 saṃgrāme cāpyajeyatvaṃ dharmme caiva pradhānatā /  
-trailokyadarśanañcāpi prādhānyaṃ prasave tathā // Valc_2,12.26 //
+trailokyadarśanañcāpi prādhānyaṃ prasave tathā // 2,12.26 //
 
 bale cāpratimatvaṃ vai dharmmatattvābhidarśanam /  
-caturo niyatān varṇān tvañca sthāpayiteti ha // Valc_2,12.27 //
+caturo niyatān varṇān tvañca sthāpayiteti ha // 2,12.27 //
 
 ityukte vibhunā rājā baliḥ śāntiṃ parāṃ yayau /  
-balistānabhiṣicyeha pañcaputrānakalmaṣān // Valc_2,12.28 /  
+balistānabhiṣicyeha pañcaputrānakalmaṣān // 2,12.28 //
+
 kṛtārtho yogayuktātmā yogamāśritya sa prabhuḥ /  
-adhṛṣyaḥ sarvvabhūtānām kālāpekṣī carannṛṣiḥ // Valc_2,12.29 //
+adhṛṣyaḥ sarvvabhūtānām kālāpekṣī carannṛṣiḥ // 2,12.29 //
 
 kālena mahatā dhīraḥ svañca sthānamupāgamat /  
-teṣāṃ janapadāḥ pañca aṅgā vaṅgā sasuhmakā // Valc_2,12.30 //
+teṣāṃ janapadāḥ pañca aṅgā vaṅgā sasuhmakā // 2,12.30 //
 
 kaliṅgāḥ puṇḍrakāścaiva tvaṅgasya śṛṇuta prajāḥ /  
-aṅgaputro mahānāsīt rājendro dadhivāhanaḥ // Valc_2,12.31 //
+aṅgaputro mahānāsīt rājendro dadhivāhanaḥ // 2,12.31 //
 
 dadhivāhanaputrastu rājā diviratho 'bhavat /  
-vidvān dharmmaratho nāma tasya citrarathaḥ sutaḥ // Valc_2,12.32 //
+vidvān dharmmaratho nāma tasya citrarathaḥ sutaḥ // 2,12.32 //
 
 tena dharmmarathenātha tadā viṣṇupade girau /  
-yajatā saha śakreṇa somaḥ pīto mahātmanā // Valc_2,12.33 //
+yajatā saha śakreṇa somaḥ pīto mahātmanā // 2,12.33 //
 
 atha citrarathasyāpi putro daśaratho 'bhavat /  
-lomapāda iti khyāto yasya śāntā sutābhavat // Valc_2,12.34 //
+lomapāda iti khyāto yasya śāntā sutābhavat // 2,12.34 //
 
 tasya dāśarathirvīraḥ caturaṅgo mahāyaśāḥ /  
-ṛṣvaśṛṅgaprasādena jajñe kulavivarddhanaḥ // Valc_2,12.35 //
+ṛṣvaśṛṅgaprasādena jajñe kulavivarddhanaḥ // 2,12.35 //
 
 caturaṅgasya putrastu pṛthulākṣa iti śrutaḥ /  
-pṛthulākṣasuto rājā campo nāma mahāyaśāḥ // Valc_2,12.36 //
+pṛthulākṣasuto rājā campo nāma mahāyaśāḥ // 2,12.36 //
 
 campasya tu purī campā yā mālinyabhavatpurā /  
-pūrṇabhadraprasādena haryyakṣosya suto 'bhavat // Valc_2,12.37 //
+pūrṇabhadraprasādena haryyakṣosya suto 'bhavat // 2,12.37 //
 
 tato vaibhāṇḍakistasya vāraṇaṃ śatruvāraṇam /  
-bhuvyavatārayāmāsa mantrairvāhanamuttamam // Valc_2,12.38 //
+bhuvyavatārayāmāsa mantrairvāhanamuttamam // 2,12.38 //
 
-[[060]]  
 haryyakṣasya tu dāyādo rājā bhadrarathaḥ smṛtaḥ /  
-putro bhadrarathasyāsīt vṛhatkarmmā prajeśvaraḥ // Valc_2,12.39 //
+putro bhadrarathasyāsīt vṛhatkarmmā prajeśvaraḥ // 2,12.39 //
 
 vṛhadarbhaḥ sutastasya yasmāt yajñe vṛhanmanāḥ /  
-vṛhanmanāstu rājendro janayāmāsa vai sutam // Valc_2,12.40 //
+vṛhanmanāstu rājendro janayāmāsa vai sutam // 2,12.40 //
 
 nāmnā jayadrathaṃ vīraṃ yasmāddṛḍharatho nṛpaḥ /  
-āsīt dṛḍharathasyāpi viśvajit kulanandanaḥ // Valc_2,12.41 //
+āsīt dṛḍharathasyāpi viśvajit kulanandanaḥ // 2,12.41 //
 
 dāyādastasya karṇastu vikarṇastasya cātmajaḥ /  
-tasya putraśatantvāsīdaṅgānāṃ kulavardhanam // Valc_2,12.42 //
+tasya putraśatantvāsīdaṅgānāṃ kulavardhanam // 2,12.42 //
 
 vṛhadarbhasuto yastu rājā nāmnā vṛhanmanāḥ /  
-tasya patnīdvayaṃ cāsīt vainateyasute śubhe // Valc_2,12.43 //
+tasya patnīdvayaṃ cāsīt vainateyasute śubhe // 2,12.43 //
 
 yaśodevī ca satyā ca tābhyāṃ vaṃśastu vidyate /  
-jayadrathastu rājendro yaśodevyāṃ vyajāyata // Valc_2,12.44 //
+jayadrathastu rājendro yaśodevyāṃ vyajāyata // 2,12.44 //
 
 satyāyāṃ vijayo nāma brahmakṣatrottaraḥ smṛtaḥ /  
-vijayasya dhṛtiḥ putrastasya putro dhṛtavrataḥ // Valc_2,12.45 //
+vijayasya dhṛtiḥ putrastasya putro dhṛtavrataḥ // 2,12.45 //
 
 dhṛtavratasya putrastu satyakarmmā mahāyaśāḥ /  
-tasya putrastvadhirathaḥ suta ityaparābhidhaḥ // Valc_2,12.46 //
+tasya putrastvadhirathaḥ suta ityaparābhidhaḥ // 2,12.46 //
 
 yaḥ karṇaṃ pratijagrāha tena karṇastu sūtajaḥ /  
-karṇasya vṛṣasenastu pṛthusenastadātmajaḥ // Valc_2,12.47 //
+karṇasya vṛṣasenastu pṛthusenastadātmajaḥ // 2,12.47 //
 
 pṛthusenānvaye vīro vīraseno bhaviṣyati /  
-gauḍabrāhmaṇakanyāṃ yaḥ somaṭāmudvahiṣyati // Valc_2,12.48 //
+gauḍabrāhmaṇakanyāṃ yaḥ somaṭāmudvahiṣyati // 2,12.48 //
 
 tadanvavāyajanmāno rājāno 'mitapauruṣāḥ /  
-saptadvīpapatīn vīrāḥ kariṣyanti vaśānugān // Valc_2,12.49 //
+saptadvīpapatīn vīrāḥ kariṣyanti vaśānugān // 2,12.49 //
 
 tadvaṃśe sāmantaseno bhūtvā pālayitā valī /  
-āvindhyādāsetubandhāddharitrīṃ sāgarāmbarām // Valc_2,12.50 //
+āvindhyādāsetubandhāddharitrīṃ sāgarāmbarām // 2,12.50 //
 
 siṃhagiriruvāca:  
 tasmāddhemantaseno 'bhūdrājan tava pitāmahaḥ /  
-dhāma dhāmnāṃ mahimnāñca dviṣadbalahutāśanaḥ // Valc_2,12.51 //
+dhāma dhāmnāṃ mahimnāñca dviṣadbalahutāśanaḥ // 2,12.51 //
 
 tasmādvijayaseno 'bhūccoḍagaṅgasakho nṛpaḥ /  
-yo 'jayat pṛthivīṃ kṛtsnāṃ catuḥsāgaramekhalām // Valc_2,12.52 //
+yo 'jayat pṛthivīṃ kṛtsnāṃ catuḥsāgaramekhalām // 2,12.52 //
 
 tasya putro 'si vallāla sārvvabhaumamahīkṣitaḥ /  
-pratyarthi-pṛthivīpālā yasya te śaraṇaṃ gatāḥ // Valc_2,12.53 //
+pratyarthi-pṛthivīpālā yasya te śaraṇaṃ gatāḥ // 2,12.53 //
 
 brahmakṣatrasya yo yonirvvaṃśaḥ kṣatriyapūrvvajaḥ /  
-senavaṃśastatojātaḥ yasmiñjāto 'pi pāṇḍava // Valc_2,12.54 //
+senavaṃśastatojātaḥ yasmiñjāto 'pi pāṇḍava // 2,12.54 //
 
 dveṣṭi yaḥ pāṇḍavaṃ mūḍho durbuddhiśca vinindati /  
-sa viṣṭhāyāṃ kṛmirbhūtvā pacyeta narake ciram // Valc_2,12.55 //
+sa viṣṭhāyāṃ kṛmirbhūtvā pacyeta narake ciram // 2,12.55 //
 
 sa vallabhānandacandraścandramāyutavallabhaḥ /  
-tasyedānīṃ mahārāja kāryyaṃ bhavati śāsanam // Valc_2,12.56 //
+tasyedānīṃ mahārāja kāryyaṃ bhavati śāsanam // 2,12.56 //
 
 tasyāsti kanyakāratnaṃ rūpeṇānupamaṃ bhuvi /  
-suprabhāmiva nābhāgastāṃ kanyāṃ hara paurava // Valc_2,12.57 //
+suprabhāmiva nābhāgastāṃ kanyāṃ hara paurava // 2,12.57 //
 
-[[062]]  
 uccandre sā yāti vālā gaurīṃ snātuṃ yadā yadā /  
-tadā tadā tvarayati draṣṭuṃ tāmaruṇo 'ruṇam // Valc_2,12.58 //
+tadā tadā tvarayati draṣṭuṃ tāmaruṇo 'ruṇam // 2,12.58 //
 
 daṇḍadvayāvaśeṣāyāṃ rajanyāmaruṇodayam /  
-vilokya ghariyāreṣu viśvasanti na naigamāḥ // Valc_2,12.59 //
+vilokya ghariyāreṣu viśvasanti na naigamāḥ // 2,12.59 //
 
 iti vallālacarite vyāsapurāṇe puruvaṃśakīrttanaṃ nāma dvādaśo 'dhyāyaḥ |
 
@@ -1584,336 +1546,328 @@ atha trayodaśo 'dhyāyaḥ |
 
 vyāsa uvāca:  
 vedaḥ smṛtiḥ sadācāraḥ svasya ca priyamātmanaḥ /  
-samyaksaṃkalpajaḥ kāmo dharmmamūlamidaṃ smṛtam // Valc_2,13.1 //
+samyaksaṃkalpajaḥ kāmo dharmmamūlamidaṃ smṛtam // 2,13.1 //
 
 adhyāpanañcādhyayanaṃ yajanaṃ yājanaṃ tathā /  
-dānaṃ pratigrahaṃ karmma brāhmaṇānāmudāhṛtam // Valc_2,13.2 //
+dānaṃ pratigrahaṃ karmma brāhmaṇānāmudāhṛtam // 2,13.2 //
 
 śrūtismṛtī ca viprāṇāṃ cakṣuṣī devanirmmite /  
-kāṇastatraikayā hīnaḥ dvābhyāmandhaḥ prakīrttitaḥ // Valc_2,13.3 //
+kāṇastatraikayā hīnaḥ dvābhyāmandhaḥ prakīrttitaḥ // 2,13.3 //
 
 vaivāhikegnau kurvvīta gṛhyakarmma yathāvidhi /  
-pañcayajñavidhānañca paktiñcānvahikīṃ gṛhī // Valc_2,13.4 //
+pañcayajñavidhānañca paktiñcānvahikīṃ gṛhī // 2,13.4 //
 
 adhyāpanaṃ brahmayajñaḥ pitṛyajñastu tarpaṇam /  
-homo daivo balibhoto nṛyajño 'tithipūjanam // Valc_2,13.5 //
+homo daivo balibhoto nṛyajño 'tithipūjanam // 2,13.5 //
 
 devatātithibhṛtyānāṃ pitḥṇāmātmanaśca yaḥ /  
-na nirvvapati pañcānāmucchvasanna sa jīvati // Valc_2,13.6 //
+na nirvvapati pañcānāmucchvasanna sa jīvati // 2,13.6 //
 
 ekarātraṃ vasan vipraḥ kṣatriyaścātithiḥ smṛtaḥ /  
-anityā hi sthiti ryasmāttasmādatithirucyate // Valc_2,13.7 //
+anityā hi sthiti ryasmāttasmādatithirucyate // 2,13.7 //
 
 vaiśyaśūdrāvapi prāptau kuṭumbe 'tithidharmmiṇau /  
-bhojayet sahabhṛtyai stāvānṛśaṃsyaṃ pradarśayan // Valc_2,13.8 //
+bhojayet sahabhṛtyai stāvānṛśaṃsyaṃ pradarśayan // 2,13.8 //
 
-[[064]]  
 svadāranirato nityaṃ paradāravivarjjitaḥ /  
-kṛtahomastu bhuñjīta sāyaṃprātarudāradhīḥ // Valc_2,13.9 //
+kṛtahomastu bhuñjīta sāyaṃprātarudāradhīḥ // 2,13.9 //
 
 sarvvataḥ pratigṛhṇīyādavṛttyā karṣito dvijaḥ /  
-na bhaveddoṣabhāk tena jvalanārkasamo hi saḥ // Valc_2,13.10 //
+na bhaveddoṣabhāk tena jvalanārkasamo hi saḥ // 2,13.10 //
 
 bhūtānāṃ rakṣaṇaṃ dānamijyādhyayanameva ca /  
-śivārcanaṃ kṣatriyāṇāṃ tathā nārāyaṇārccanam // Valc_2,13.11 //
+śivārcanaṃ kṣatriyāṇāṃ tathā nārāyaṇārccanam // 2,13.11 //
 
 nityodyukto dasyuvadhe raṇe kuryyāt parākramam /  
-nāsya kṛtyatamaṃ kiñcit rājño dasyuvinigrahāt // Valc_2,13.12 //
+nāsya kṛtyatamaṃ kiñcit rājño dasyuvinigrahāt // 2,13.12 //
 
 cāṭabhāṭataskarebhyo mahāsāhasikādibhiḥ /  
-pīḍyamānāḥ prajā rakṣet kāyasthaiśca viśeṣataḥ // Valc_2,13.13 //
+pīḍyamānāḥ prajā rakṣet kāyasthaiśca viśeṣataḥ // 2,13.13 //
 
 sammānadānasatkāraiḥ vaidikān vāsayet sadā /  
-rājanyo dharmmakṛtyañca kuryyādeva prayatnataḥ // Valc_2,13.14 //
+rājanyo dharmmakṛtyañca kuryyādeva prayatnataḥ // 2,13.14 //
 
 paṇḍitaṃ nītiśāstrajñaṃ nityañca pratipālayet /  
-niyojayet sabhāmadhye nityaṃ sadbhiśca saṃyutaḥ // Valc_2,13.15 //
+niyojayet sabhāmadhye nityaṃ sadbhiśca saṃyutaḥ // 2,13.15 //
 
 saṃviśet tūryyaghoṣeṇa pratibudhyettathaiva ca /  
-śāstrāṇi cintayedbuddhyā sarvvakarttavyatāṃ tathā // Valc_2,13.16 //
+śāstrāṇi cintayedbuddhyā sarvvakarttavyatāṃ tathā // 2,13.16 //
 
 dṛṣṭvā jyotirvvido vaidyān dadyāt gāṃ kāñcanaṃ mahīm /  
-niveśikāni ca tathā śrotriyāṇāṃ gṛhāni ca // Valc_2,13.17 //
+niveśikāni ca tathā śrotriyāṇāṃ gṛhāni ca // 2,13.17 //
 
 ya eva dharmmo nṛpateḥ svarāṣṭrapratipālane /  
-tameva kṛtsnamāpnoti pararāṣṭraṃ vaśaṃ nayan // Valc_2,13.18 //
+tameva kṛtsnamāpnoti pararāṣṭraṃ vaśaṃ nayan // 2,13.18 //
 
 devabrāhmaṇabhaktaśca pitṛkāryyaparāyaṇaḥ /  
-svabhāryyānirato nityaṃ ṣaḍbhāgārhaḥ sadā nṛpaḥ // Valc_2,13.19 //
+svabhāryyānirato nityaṃ ṣaḍbhāgārhaḥ sadā nṛpaḥ // 2,13.19 //
 
 ekāṃśena balaṃ dhāryyaṃ dānamaṃśadvayena ca /  
-ekāṃśena prakṛtaya ekāṃśenādhikāriṇaḥ // Valc_2,13.20 //
+ekāṃśena prakṛtaya ekāṃśenādhikāriṇaḥ // 2,13.20 //
 
 ekāṃśenātmabhogaśca kuṭumbādiprapālanam /  
-āyasyaivaṃ ṣaḍavibhāgai rvyayaṃ kuryyānmahīpatiḥ // Valc_2,13.21 //
+āyasyaivaṃ ṣaḍavibhāgai rvyayaṃ kuryyānmahīpatiḥ // 2,13.21 //
 
 sandhyāmupāsya kurute gītaṃ vādyaṃ manoharam /  
-nṛtyagītaiśca jagdhīṃ vā strībhirniśi sukhāvahām // Valc_2,13.22 //
+nṛtyagītaiśca jagdhīṃ vā strībhirniśi sukhāvahām // 2,13.22 //
 
 gorakṣāṃ kṛṣivāṇijyaṃ kuryyādvaiśyo yathāvidhi /  
-dānaṃ deyaṃ yathāśaktyā brāhmaṇānāñca bhojanam // Valc_2,13.23 //
+dānaṃ deyaṃ yathāśaktyā brāhmaṇānāñca bhojanam // 2,13.23 //
 
 dambhamohavinirmmuktastathā vāganasūyakaḥ /  
-svadāranirato dāntaḥ paradāravivarjjitaḥ // Valc_2,13.24 //
+svadāranirato dāntaḥ paradāravivarjjitaḥ // 2,13.24 //
 
 dhanairviprān bhojayitvā yajñakāle tu yājakān /  
-aprabhutvañca vartteta dharmmeṣvādehapātanāt // Valc_2,13.25 //
+aprabhutvañca vartteta dharmmeṣvādehapātanāt // 2,13.25 //
 
 yajñādhyayanadānāni kuryyānnityamatandritaḥ /  
-pitṛkāryyaparaścaiva viṣṇuśivārccanāparaḥ // Valc_2,13.26 //
+pitṛkāryyaparaścaiva viṣṇuśivārccanāparaḥ // 2,13.26 //
 
 varṇatrayasya śuśrūṣāṃ kuryyācchūdraḥ prayatnataḥ /  
-dāsavadbrāhmaṇānāṃ ca viśeṣeṇa samācaret // Valc_2,13.27 //
+dāsavadbrāhmaṇānāṃ ca viśeṣeṇa samācaret // 2,13.27 //
 
 ayācitapradātā syāt kṛṣiṃ vṛttyarthamāśrayet /  
-śuddhā tu vṛttistasyaiva kāru-cāraṇa-karmma ca // Valc_2,13.28 //
+śuddhā tu vṛttistasyaiva kāru-cāraṇa-karmma ca // 2,13.28 //
 
 pākayajñavidhānena yajeddevānatandritaḥ /  
-tasya tu dvijaśuśrūṣā paro dharmmaḥ prakīrttitaḥ // Valc_2,13.29 //
+tasya tu dvijaśuśrūṣā paro dharmmaḥ prakīrttitaḥ // 2,13.29 //
 
 dhāraṇaṃ jīrṇavastrasya viprasyocchiṣṭabhojanam /  
-svadāreṣu ratiścaiva paradāravivarjanam // Valc_2,13.30 //
+svadāreṣu ratiścaiva paradāravivarjanam // 2,13.30 //
 
-[[066]]  
 lavaṇaṃ madhutailaṃ ca dadhi takraṃ ghṛtaṃ payaḥ /  
-na duṣyecchūdrajātīnāṃ kuryyāt sarvvasya vikrayam // Valc_2,13.31 //
+na duṣyecchūdrajātīnāṃ kuryyāt sarvvasya vikrayam // 2,13.31 //
 
 kriyābhedaistu sarvveṣāṃ bhṛtivṛttiraninditā /  
-sīrabhedaiḥ kṛṣiḥ proktā manvādyairbrāhmaṇādiṣu // Valc_2,13.32 //
+sīrabhedaiḥ kṛṣiḥ proktā manvādyairbrāhmaṇādiṣu // 2,13.32 //
 
 brāhmaṇaiḥ ṣoḍaśagabaṃ caturūnaṃ tathāparaiḥ /  
-dvigavaṃ vāntyajaiḥ sīraṃ dṛṣṭvā bhūmārddavaṃ tathā // Valc_2,13.33 //
+dvigavaṃ vāntyajaiḥ sīraṃ dṛṣṭvā bhūmārddavaṃ tathā // 2,13.33 //
 
 bhūmiṃ bhitvauṣadhiṃ chitvā hatvā kīṭapipīlikām /  
-punanti khalu yajñena karṣakā devapūjanāt // Valc_2,13.34 //
+punanti khalu yajñena karṣakā devapūjanāt // 2,13.34 //
 
 vaidikaiḥ karmmabhiḥ puṇyairniṣekādirdvijanmanām /  
-kāryyaḥ śarīrasaṃskāraḥ pāvanaḥ pretya ceha ca // Valc_2,13.35 //
+kāryyaḥ śarīrasaṃskāraḥ pāvanaḥ pretya ceha ca // 2,13.35 //
 
 garbhādhānamṛtau puṃsaḥ savanaṃ spandanāt purā /  
-turyye 'ṣṭame vā sīmanto janane jātakarmma ca // Valc_2,13.36 //
+turyye 'ṣṭame vā sīmanto janane jātakarmma ca // 2,13.36 //
 
 niṣkramastṛtīyamāsi nāma vyuṣṭe śatāhani /  
-ṣaṣṭhe 'nnaprāśanaṃ cūḍā janyabde vā yathākulam // Valc_2,13.37 //
+ṣaṣṭhe 'nnaprāśanaṃ cūḍā janyabde vā yathākulam // 2,13.37 //
 
 karṇavedho vratādeśo vedārambhaḥ kriyāvidhiḥ /  
-keśāntaḥ snānamudvāho vivāhāgniparigrahaḥ // Valc_2,13.38 //
+keśāntaḥ snānamudvāho vivāhāgniparigrahaḥ // 2,13.38 //
 
 tretāgnisaṃgrahaśceti saṃskārāḥ ṣoḍaśa smṛtāḥ /  
-navaitāḥ karṇavedhāntāḥ mantravarjjaṃ kriyā striyāḥ // Valc_2,13.39 //
+navaitāḥ karṇavedhāntāḥ mantravarjjaṃ kriyā striyāḥ // 2,13.39 //
 
 vipro garbhāṣṭame varṣe kṣatra ekādaśe tathā /  
-dvādaśe vaiśyajātistu vratopanayamarhati // Valc_2,13.40 //
+dvādaśe vaiśyajātistu vratopanayamarhati // 2,13.40 //
 
 tasya prāptavratasyāyaṃ kālaḥ syādviguṇādhikaḥ /  
-vedavratacyuto vrātyaḥ sa vrātyastomamarhati // Valc_2,13.41 //
+vedavratacyuto vrātyaḥ sa vrātyastomamarhati // 2,13.41 //
 
 brāhmo daivastathaivārṣaḥ prājāpatyastathāsuraḥ /  
-gāndharbbo rākṣasaścaiva paiśācaścāṣṭamo 'dhamaḥ // Valc_2,13.42 //
+gāndharbbo rākṣasaścaiva paiśācaścāṣṭamo 'dhamaḥ // 2,13.42 //
 
 ete dharmmāstu catvāraḥ pūrvvaṃ vipre prakīrttitāḥ /  
-gāndharbbo rākṣasaścaiva kṣatriyasya praśasyate // Valc_2,13.43 //
+gāndharbbo rākṣasaścaiva kṣatriyasya praśasyate // 2,13.43 //
 
 aprārthitaḥ prayatnena brāhmastu parikīrttitaḥ /  
-prārthitārthapradānena prājāpatyaḥ prakīrttitaḥ // Valc_2,13.44 //
+prārthitārthapradānena prājāpatyaḥ prakīrttitaḥ // 2,13.44 //
 
 āsuro draviṇādānāt gāndharbbaḥ samayānmithaḥ /  
-rākṣaso yuddhaharaṇāt paiśācaḥ kanyakācchalāt // Valc_2,13.45 //
+rākṣaso yuddhaharaṇāt paiśācaḥ kanyakācchalāt // 2,13.45 //
 
 tisrastu bhāryyāḥ kṣatrasya bhāryaikā brāhmaṇasya tu /  
-ekaiva bhāryyā vaiśyasya śūdrasya ca vidhīyate // Valc_2,13.46 //
+ekaiva bhāryyā vaiśyasya śūdrasya ca vidhīyate // 2,13.46 //
 
 kṣatriyā vaiśyā śūdrā ca kṣatriyasya prakīrttitā /  
-ekaiva bhāryyā viprasya brāhmaṇī tu vidhīyate // Valc_2,13.47 //
+ekaiva bhāryyā viprasya brāhmaṇī tu vidhīyate // 2,13.47 //
 
 vaiśyaiva bhāryyā vaiśyasya śūdrā śūdrasya kīrttitā /  
-brāhmaṇo nodvahet kanyāmasavarṇāṃ kadācana // Valc_2,13.48 //
+brāhmaṇo nodvahet kanyāmasavarṇāṃ kadācana // 2,13.48 //
 
 brāhmaṇādvaiśyakanyāyāmambaṣṭho yo vyajāyata /  
-sa tu śūdratvamāpanno vivahenna tato viśām // Valc_2,13.49 //
+sa tu śūdratvamāpanno vivahenna tato viśām // 2,13.49 //
 
 śūdrābhāryyasya pātityaṃ rājanyasya yaducyate /  
-naitanmama mataṃ jñeyaṃ sā tenonnīyate yataḥ // Valc_2,13.50 //
+naitanmama mataṃ jñeyaṃ sā tenonnīyate yataḥ // 2,13.50 //
 
 patet vipraśca vaiśyaśca śūdrāṃ kanyāmudāvahan /  
-pātityaṃ nāsti kṣatrasya śadrūdāropasaṃgrahāt // Valc_2,13.51 //
+pātityaṃ nāsti kṣatrasya śadrūdāropasaṃgrahāt // 2,13.51 //
 
 viprakanyāvivāho 'pi kṛto rājarṣibhiḥ purā /  
-tejīyasāṃ na doṣāya vahneḥ sarvvabhujo yathā // Valc_2,13.52 //
+tejīyasāṃ na doṣāya vahneḥ sarvvabhujo yathā // 2,13.52 //
 
-[[068]]  
 rājā no nāvamantavyo nṛbuddhyā manurabravīt /  
-mahatī devatā hyeṣā nararūpeṇa tiṣṭhati // Valc_2,13.53 //
+mahatī devatā hyeṣā nararūpeṇa tiṣṭhati // 2,13.53 //
 
 anuṣṭhitantu yaddevairmunibhiryadanuṣṭhitam /  
-nānuṣṭheyaṃ manuṣyaistaduktaṃ karmma samācaret // Valc_2,13.54 //
+nānuṣṭheyaṃ manuṣyaistaduktaṃ karmma samācaret // 2,13.54 //
 
 ūḍhāyāṃ hi savarṇāyāmaviprāṃ kāmamudvahet /  
-tasyāmutpāditaḥ putro na savarṇāt prahīyate // Valc_2,13.55 //
+tasyāmutpāditaḥ putro na savarṇāt prahīyate // 2,13.55 //
 
 kṣatrājjātaḥ kṣatriyāyāṃ kṣatriyaḥ syāt na saṃśayaḥ /  
-vaiśyāyāṃ ca tathaiva syāt śadrāyāmapi caiva hi // Valc_2,13.56 //
+vaiśyāyāṃ ca tathaiva syāt śadrāyāmapi caiva hi // 2,13.56 //
 
 yāvanna vindate jāyāṃ tāvadarddho bhavetpumān /  
-nārddhaṃ prajāyate sarvvaṃ prajāyete iti śrutiḥ // Valc_2,13.57 //
+nārddhaṃ prajāyate sarvvaṃ prajāyete iti śrutiḥ // 2,13.57 //
 
 sakāmāyāntu kanyāyāṃ saṅgame nāstyatikramaḥ /  
-kintvalaṃkṛtya satkṛtya sa evaināṃ samudvahet // Valc_2,13.58 //
+kintvalaṃkṛtya satkṛtya sa evaināṃ samudvahet // 2,13.58 //
 
 savarṇāmudvahet bhāryyāṃ prathamaṃ dharmmasiddhaye /  
-tatohyapratilomena yathākāmaṃ vahennṛpaḥ // Valc_2,13.59 //
+tatohyapratilomena yathākāmaṃ vahennṛpaḥ // 2,13.59 //
 
 viṣādyathāmṛtaṃ grāhyamamedhyāt kāñcanaṃ yathā /  
-nīcādyathottamā vidyā strīratnaṃ duṣkulāttathā // Valc_2,13.60 //
+nīcādyathottamā vidyā strīratnaṃ duṣkulāttathā // 2,13.60 //
 
 striyoratnānyatho vidyā dharmmaḥ śaucaṃ subhāṣitam /  
-vividhāni ca śilpāni samādeyāni sarvvataḥ // Valc_2,13.61 //
+vividhāni ca śilpāni samādeyāni sarvvataḥ // 2,13.61 //
 
 yatra nāryyastu pūjyante ramante tatra devatāḥ /  
-yatraitāstu na pūjyante sarvvāstatrāphalāḥ kriyāḥ // Valc_2,13.62 //
+yatraitāstu na pūjyante sarvvāstatrāphalāḥ kriyāḥ // 2,13.62 //
 
 prajanārthaṃ mahābhāgā pūjārhā gṛhadīptayaḥ /  
-striyaḥ śriyaśca geheṣu na viśeṣo 'sti kaścana // Valc_2,13.63 //
+striyaḥ śriyaśca geheṣu na viśeṣo 'sti kaścana // 2,13.63 //
 
 utpādanamapatyasya jātasya paripālanam /  
-pratyahaṃ lokayātrāyāḥ pratyakṣaṃ strī nibandhanam // Valc_2,13.64 //
+pratyahaṃ lokayātrāyāḥ pratyakṣaṃ strī nibandhanam // 2,13.64 //
 
 apatyaṃ dārakarmmāṇi śuśraṣā ratiruttamā /  
-dārādhīnastathā svargaḥ pitḥṇāmātmanaśca vai // Valc_2,13.65 //
+dārādhīnastathā svargaḥ pitḥṇāmātmanaśca vai // 2,13.65 //
 
 iti vallālacarite vyāsapurāṇe varṇadharmmādikīrttanaṃ nāma trayodaśo 'dhyāyaḥ /
-
-[[070]]
 
 atha caturdaśo 'dhyāyaḥ
 
 vyāsa uvāca:  
 śastā strī cārusarvvāṅgī mattamātaṅgagāminī /  
-gurūrujaghanā yā ca kṛṣṇasāramṛgekṣaṇā // Valc_2,14.1 //
+gurūrujaghanā yā ca kṛṣṇasāramṛgekṣaṇā // 2,14.1 //
 
 sunīlakeśī tanvaṅgī vilomāṅgī manoharā /  
-samabhūmispṛśau pādau saṃhatau ca tathā stanau // Valc_2,14.2 //
+samabhūmispṛśau pādau saṃhatau ca tathā stanau // 2,14.2 //
 
 nābhiḥ pradakṣiṇāvarttā guhyamaśvatthapatravat /  
-gulphau nigūḍhau madhyena nābhiraṅguṣṭhamānikā // Valc_2,14.3
+gulphau nigūḍhau madhyena nābhiraṅguṣṭhamānikā // 2,14.3 //
 
 gaṇḍairmadhūkapuṣpābhairna śirālā na lomaśā /  
-na saṃhatabhrūkuṭilā patiprāṇā patipriyā // Valc_2,14.4 //
+na saṃhatabhrūkuṭilā patiprāṇā patipriyā // 2,14.4 //
 
-bālā khelanakaiḥ kāle dattairdivyaphalāśanaiḥ
-
-modate yuvatī vastrālaṅkārāliṅganādibhiḥ // Valc_2,14.5 //
+bālā khelanakaiḥ kāle dattairdivyaphalāśanaiḥ modate yuvatī vastrālaṅkārāliṅganādibhiḥ // 2,14.5 //
 
 hṛṣyenmadhyavayāḥ prauḍhā ratakrīḍāsu kauśalaiḥ /  
-vṛddhā tu madhurālāpai rgauraveṇa ca yujyate // Valc_2,14.6 //
+vṛddhā tu madhurālāpai rgauraveṇa ca yujyate // 2,14.6 //
 
 ṣoḍaśābdā bhavedbālā triṃśatādbhūtayauvanā /  
-pañca pañcāśatā prauḍhā vṛddhā strī tadanantaram // Valc_2,14.7 //
+pañca pañcāśatā prauḍhā vṛddhā strī tadanantaram // 2,14.7 //
 
 kāmādhīnā eva nāryyastadarthaṃ ratnasaṃgrahaḥ /  
-sevyāstā nātisevyāśca bhūbhujā viṣayaiṣiṇā // Valc_2,14.8 /  
+sevyāstā nātisevyāśca bhūbhujā viṣayaiṣiṇā // 2,14.8 //
+
 striyāṃ ṣoḍaśavarṣāyāṃ caturvviṃśatihāyanaḥ /  
-buddhimānudyamaṃ kuryyādviśiṣṭasukhakāṅkṣayā // Valc_2,14.9 //
+buddhimānudyamaṃ kuryyādviśiṣṭasukhakāṅkṣayā // 2,14.9 //
 
 tathā pūrṇāṅgavīryyau tau puttraṃ janayataḥ param /  
-sarvvendriyasamāyuktaṃ balavantaṃ śatāyuṣam // Valc_2,14.10 //
+sarvvendriyasamāyuktaṃ balavantaṃ śatāyuṣam // 2,14.10 //
 
 nidāghaśaradorbbalā hitā viṣayiṇī matā /  
-taruṇī śītasamaye madhyā varṣāvasantayoḥ // Valc_2,14.11 //
+taruṇī śītasamaye madhyā varṣāvasantayoḥ // 2,14.11 //
 
 nityaṃ bālā sevyamānā nityaṃ varddhayate balam /  
-yuvatī hrāsayecchaktiṃ madhyodbhāvayate jarām // Valc_2,14.12 //
+yuvatī hrāsayecchaktiṃ madhyodbhāvayate jarām // 2,14.12 //
 
 sadyo māṃsaṃ ca śālyannaṃ bālāstrīsevanaṃ ghṛtam /  
-kṣīramuṣṇodake snānaṃ sadyaḥ prāṇakarāṇi ṣaṭ // Valc_2,14.13 //
+kṣīramuṣṇodake snānaṃ sadyaḥ prāṇakarāṇi ṣaṭ // 2,14.13 //
 
 seveta kāmataḥ kāmī balāt vājīkṛto hime /  
-prakāmaṃ tu niṣeveta surataṃ śiśirāgame // Valc_2,14.14 //
+prakāmaṃ tu niṣeveta surataṃ śiśirāgame // 2,14.14 //
 
 śīte rātrau dine grīṣme vasante ca divāniśi /  
-varṣāyāmambudadhvāne kāle śaradi sasmaraḥ // Valc_2,14.15 //
+varṣāyāmambudadhvāne kāle śaradi sasmaraḥ // 2,14.15 //
 
 abhikāmaḥ samullāsya pūrvvamāliṅganādibhiḥ /  
-sameyāt pramadāṃ yuktyā vājīkaraṇavṛṃhitaḥ // Valc_2,14.16 //
+sameyāt pramadāṃ yuktyā vājīkaraṇavṛṃhitaḥ // 2,14.16 //
 
 nityamuṣṇāmbhasā snānaṃ payaḥpānaṃ navā striyaḥ /  
-rājānaḥ pathyametadvaḥ susnigdhamalpabhojanam // Valc_2,14.17 //
+rājānaḥ pathyametadvaḥ susnigdhamalpabhojanam // 2,14.17 //
 
 kapitthacūrṇayogena tathā dadhnā sṛjā tathā /  
-ghṛtaṃ sugandhi bhavati dugdhaiḥ kṣiptaistathā yavaiḥ // Valc_2,14.18 //
+ghṛtaṃ sugandhi bhavati dugdhaiḥ kṣiptaistathā yavaiḥ // 2,14.18 //
 
-[[072]]  
 bhojyasya kalpanaivaṃ syādgandhamuktiḥ pradarśyate /  
-śaucamācamanaṃ samyak tathaiva ca virecanam // Valc_2,14.19 //
+śaucamācamanaṃ samyak tathaiva ca virecanam // 2,14.19 //
 
 bhāvanā caiva pākaśca bodhanaṃ dhūpanaṃ tathā /  
-vāsanañcaiva nirddiṣṭaṃ karmmāṣṭakamidaṃ smṛtam // Valc_2,14.20 //
+vāsanañcaiva nirddiṣṭaṃ karmmāṣṭakamidaṃ smṛtam // 2,14.20 //
 
 kapitthavilvajambvāmra-karavīraka pallavaiḥ /  
-kṛtvodakantu yaddravyaṃ śocitaṃ śaucanantu tat // Valc_2,14.21 //
+kṛtvodakantu yaddravyaṃ śocitaṃ śaucanantu tat // 2,14.21 //
 
 teṣāmabhāve śaucantu mṛgadarpāmbhasā bhavet /  
-nakhaṃ kuṣṭhaṃ ghanaṃ māṃsaṃ spṛkkā śaileyajaṃ jalam // Valc_2,14.22 //
+nakhaṃ kuṣṭhaṃ ghanaṃ māṃsaṃ spṛkkā śaileyajaṃ jalam // 2,14.22 //
 
 tathaiva kuṅkumaṃ lākṣā candanāgurunīradam /  
-saralaṃ devakāṣṭhañca karparaṃ kāntayā saha // Valc_2,14.23 //
+saralaṃ devakāṣṭhañca karparaṃ kāntayā saha // 2,14.23 //
 
 bālā kundurakaścaiva gugguluḥ śrīnivāsakaḥ /  
-saha sarjjarasenaiva dhūpadravyaikaviṃśatiḥ // Valc_2,14.24 //
+saha sarjjarasenaiva dhūpadravyaikaviṃśatiḥ // 2,14.24 //
 
 dhūpadravyagaṇādasmādekaviṃśādyathecchayā /  
-dve dve dravye samādāya sarjjabhāgairniyojayet // Valc_2,14.25 //
+dve dve dravye samādāya sarjjabhāgairniyojayet // 2,14.25 //
 
 nakhapiṇyākamalayaiḥ saṃyojya madhunā tathā /  
-dhūpayogā bhavantīha yathāvat svecchayā kṛtāḥ // Valc_2,14.26 //
+dhūpayogā bhavantīha yathāvat svecchayā kṛtāḥ // 2,14.26 //
 
 tvacaṃ nāḍīṃ phalaṃ tailaṃ kuṅkumaṃ granthiparṇakam /  
-śaileyaṃ tagaraṃ kāntām colakarpūrameva ca // Valc_2,14.27 //
+śaileyaṃ tagaraṃ kāntām colakarpūrameva ca // 2,14.27 //
 
 māsīṃ murāñca kuṣṭhañca snānadravyāṇi nirdiśet /  
 etabhyastu samādāya dravyatrayamathecchayā /  
-mṛgadarpayutaṃ snānaṃ kāryyaṃ kandarpavarddhanam // Valc_2,14.28 //
+mṛgadarpayutaṃ snānaṃ kāryyaṃ kandarpavarddhanam // 2,14.28 //
 
 tvaṅmurānaladaistulyairvāsakārddhasamāyutaiḥ /  
-snānamutpalagandhi syāt satailaṃ kuṅkumāyate // Valc_2,14.29 //
+snānamutpalagandhi syāt satailaṃ kuṅkumāyate // 2,14.29 //
 
 jātipuṣpasugandhi syāt tagarārddhena yojitam /  
-sadvāsakaṃ syādvakulaistulyagandhi manoharam // Valc_2,14.30 //
+sadvāsakaṃ syādvakulaistulyagandhi manoharam // 2,14.30 //
 
 mañjiṣṭhā tagaraṃ colaṃ tvacaṃ vyāghranakhaṃ nakham /  
-gandhapatrañca vinyasya gandhatailaṃ bhavecchubham // Valc_2,14.31 //
+gandhapatrañca vinyasya gandhatailaṃ bhavecchubham // 2,14.31 //
 
 mallībhirgandhitāt tailaṃ tilāt syāt pramadāpriyam /  
 tailaṃ nipīḍitaṃ ghānau tilaiḥ puṣpādhivāsitaiḥ /  
-vāsanāt puṣpasadṛśaṃ gandhena tu bhaveddhruvam // Valc_2,14.32 //
+vāsanāt puṣpasadṛśaṃ gandhena tu bhaveddhruvam // 2,14.32 //
 
 elā-lavaṅga-kakkola-jātīphala-niśākarāḥ /  
-jātipatrikayā sārddhaṃ svatantrā mukhavāsakāḥ // Valc_2,14.33 //
+jātipatrikayā sārddhaṃ svatantrā mukhavāsakāḥ // 2,14.33 //
 
 karpūraṃ kuṅkumaṃ kāntā mṛgadarpaṃ hareṇukam /  
-kakkolailālavaṅgañca jātī kośakameva ca // Valc_2,14.34 //
+kakkolailālavaṅgañca jātī kośakameva ca // 2,14.34 //
 
 tvakpatraṃ truṭimustau ca latāṃ kasturikaṃ tathā /  
-kaṇṭakāni lavaṅgasya phalapatre ca jātitaḥ // Valc_2,14.35 //
+kaṇṭakāni lavaṅgasya phalapatre ca jātitaḥ // 2,14.35 //
 
 kuṭakañca phalaṃ gṛhya kārṣikāṇyupakalpayet /  
-taccūrṇe khadiraṃ sāraṃ dadyātturyyantu vāsitam // Valc_2,14.36 //
+taccūrṇe khadiraṃ sāraṃ dadyātturyyantu vāsitam // 2,14.36 //
 
 sahakārarasenāsmāt karttavyā guṭikāḥ śubhāḥ /  
-mukhe nyastā sugandhāstā mukharogavināśakāḥ // Valc_2,14.37 //
+mukhe nyastā sugandhāstā mukharogavināśakāḥ // 2,14.37 //
 
 pūgaṃ prakṣālitaṃ samyak pañcapallavavāriṇā /  
-śaktyā tu guṭikā dravyairvāsitaṃ mukhavāsakam // Valc_2,14.38 //
+śaktyā tu guṭikā dravyairvāsitaṃ mukhavāsakam // 2,14.38 //
 
-[[074]]  
 kaṭukaṃ daṇḍakāṣṭhañca gomūtravāsitaṃ tryaham /  
-kṛtañca pūgavat samyak mukhasaugandhikārakam // Valc_2,14.39 //
+kṛtañca pūgavat samyak mukhasaugandhikārakam // 2,14.39 //
 
 tvakpathyayoḥ samāvaṃśau śaśibhāgārddhasaṃyutau /  
-nāgavallīsamo bhāti mukhavāso manoharaḥ // Valc_2,14.40 //
+nāgavallīsamo bhāti mukhavāso manoharaḥ // 2,14.40 //
 
 evaṃ kuryyāt sadā strīṇāṃ rakṣaṇaṃ pṛthivīpatiḥ /  
-na cāsāṃ viśvasejjātu putramāturvviśeṣataḥ // Valc_2,14.41 //
+na cāsāṃ viśvasejjātu putramāturvviśeṣataḥ // 2,14.41 //
 
 iti vallālacarite vyāsapurāṇe strīlakṣaṇādikīrttanaṃ nāma caturdaśo 'dhyāyaḥ /
 
@@ -1921,184 +1875,181 @@ atha pañcadaśo 'dhyāyaḥ
 
 vyāsa uvāca:  
 tapaḥ paraṃ kṛtayuge tretāyāṃ jñānamucyate /  
-dvāpare yajñamevāhurdānamekaṃ kalauyuge // Valc_2,15.1 //
+dvāpare yajñamevāhurdānamekaṃ kalauyuge // 2,15.1 //
 
 dānadharmmāt paro dharmmo bhūtānāṃ neha vidyate /  
-svargāyurbhūtikāmena deyaṃ pāpopaśāntaye // Valc_2,15.2 //
+svargāyurbhūtikāmena deyaṃ pāpopaśāntaye // 2,15.2 //
 
 na dānādadhikaṃ kiñciddṛśyate bhuvanatraye /  
-dānena prāpyate svargaḥ śrī dānenaiva labhyate // Valc_2,15.3 //
+dānena prāpyate svargaḥ śrī dānenaiva labhyate // 2,15.3 //
 
 dānena śatruñjayati vyādhirdānena naśyati /  
-dānena labhyate vidyā dānena yuvatījanaḥ // Valc_2,15.4 //
+dānena labhyate vidyā dānena yuvatījanaḥ // 2,15.4 //
 
 dānena bhogānāpnoti dānenāyuśca vindati /  
-dharmmārthakāmamokṣāṇāṃ sādhanaṃ paramaṃ smṛtam // Valc_2,15.5 //
+dharmmārthakāmamokṣāṇāṃ sādhanaṃ paramaṃ smṛtam // 2,15.5 //
 
 dadyāt pūrvvamukho dānaṃ ghṇīyāduttarāmukhaḥ /  
-āyurvvivarddhate dāturgṛhītuḥ kṣīyate na tat // Valc_2,15.6 //
+āyurvvivarddhate dāturgṛhītuḥ kṣīyate na tat // 2,15.6 //
 
 mātuḥ śataguṇaṃ dānaṃ sahasraṃ piturucyate /  
-anantaṃ duhiturdānaṃ sodarye dattamakṣayam // Valc_2,15.7 //
+anantaṃ duhiturdānaṃ sodarye dattamakṣayam // 2,15.7 //
 
 amanuṣye samaṃ dānaṃ pāpe jñeyaṃ mahāphalam /  
-varṇasaṅkare dviguṇaṃ śūdre dānaṃ caturguṇam // Valc_2,15.8 //
+varṇasaṅkare dviguṇaṃ śūdre dānaṃ caturguṇam // 2,15.8 //
 
-[[076]]  
 vaiśye cāṣṭaguṇaṃ kṣatre ṣoḍaśatvaṃ dvijabruve /  
-vedādhyāye śataguṇamanantaṃ vedabodhake // Valc_2,15.9 //
+vedādhyāye śataguṇamanantaṃ vedabodhake // 2,15.9 //
 
 gurau purohitādau ca dānamakṣayamucyate /  
-śrīvihīneṣu yaddattantadanantañca yajvani // Valc_2,15.10 //
+śrīvihīneṣu yaddattantadanantañca yajvani // 2,15.10 //
 
 abhayaṃ sarvadaivatyaṃ bhūmi rvai viṣṇudevatā /  
-kanyā dāsāstathā dāsī prājāpatyāḥ prakīrttitāḥ // Valc_2,15.11 /  
+kanyā dāsāstathā dāsī prājāpatyāḥ prakīrttitāḥ // 2,15.11 //
+
 prājāpatyo gajaḥ proktasturago yamadaivataḥ /  
-tathā caikaśaphāḥ sarvve yāmyaśca mahiṣastathā // Valc_2,15.12 //
+tathā caikaśaphāḥ sarvve yāmyaśca mahiṣastathā // 2,15.12 //
 
 uṣṭraśca nairṛto dhenū raudrīchāgonalastathā /  
-āpyo meṣo hariḥ kroḍaḥ āraṇyāḥ paśavo nilāḥ // Valc_2,15.13 //
+āpyo meṣo hariḥ kroḍaḥ āraṇyāḥ paśavo nilāḥ // 2,15.13 //
 
 jalāśayaṃ vāruṇaṃ syāt vāridhānī ghaṭādayaḥ /  
-samudrajāni ratnāni hemalauhāni cānalaḥ // Valc_2,15.14 //
+samudrajāni ratnāni hemalauhāni cānalaḥ // 2,15.14 //
 
 prājāpatyāni śasyāni pakvānnamapi pārthivāḥ /  
-gāndharbba gandhamityāhu rvastraṃ vārhaspataṃ smṛtam // Valc_2,15.15 //
+gāndharbba gandhamityāhu rvastraṃ vārhaspataṃ smṛtam // 2,15.15 //
 
 vāyavyāḥ pakṣiṇaḥ sarvve vidyā brāhmī tathāṅgakam /  
-sārasvataṃ pustakādi viśvakarmmā tu śilpake // Valc_2,15.16 //
+sārasvataṃ pustakādi viśvakarmmā tu śilpake // 2,15.16 //
 
 vanaspatirdrumādīnāṃ dravyadevā harestanuḥ /  
-chatraṃ kṛṣṇājinaṃ śayyā ratha āsanameva ca // Valc_2,15.17 //
+chatraṃ kṛṣṇājinaṃ śayyā ratha āsanameva ca // 2,15.17 //
 
 upānahau tathā yānamaṣṭāvāṅgira īritam /  
-rathopakaraṇaṃ śastraṃ dhvajādyaṃ sarvvadaivatam // Valc_2,15.18 //
+rathopakaraṇaṃ śastraṃ dhvajādyaṃ sarvvadaivatam // 2,15.18 //
 
 gṛhañca sarvvadaivatyaṃ sarvveṣāṃ viṣṇudevatā /  
-śivo vā na tato dravyaṃ vyatiriktaṃ yato 'sti hi // Valc_2,15.19 /  
-śṛṇatāhaṃ pravakṣyāmi mahādānāni ṣoḍaśa // Valc_2,15.20 //
+śivo vā na tato dravyaṃ vyatiriktaṃ yato 'sti hi // 2,15.19 //
+
+śṛṇatāhaṃ pravakṣyāmi mahādānāni ṣoḍaśa // 2,15.20 //
 
 tulāpuruṣa ādyantu hiraṇyagarbhadānakam /  
-brahmāṇḍaṃ kalpavṛkṣaśca gosahasrañca pañcamam // Valc_2,15.21 //
+brahmāṇḍaṃ kalpavṛkṣaśca gosahasrañca pañcamam // 2,15.21 //
 
 hiraṇyakāmadhenuśca hiraṇyāśvaśca saptamam /  
-hiraṇyāśvarathastadvaddhemahastirathastathā // Valc_2,15.22 //
+hiraṇyāśvarathastadvaddhemahastirathastathā // 2,15.22 //
 
 pañcalāṅgalakaṃ tadvaddharādānaṃ mahāphalam /  
-dvādaśaṃ viṣnucakrañca tataḥ kalpalatātmakam // Valc_2,15.23 //
+dvādaśaṃ viṣnucakrañca tataḥ kalpalatātmakam // 2,15.23 //
 
 saptasāgaradānañca ratradhenustathaiva ca /  
-mahābhūtaghaṭastadvat dānaṃ śubhadine 'rpayet // Valc_2,15.24 //
+mahābhūtaghaṭastadvat dānaṃ śubhadine 'rpayet // 2,15.24 //
 
 maṇḍape maṇḍale dānaṃ devān prācyārpayeddvije /  
-dravyasya nāma gṛhṇīyāt dadāni ca tathā vadet // Valc_2,15.25 //
+dravyasya nāma gṛhṇīyāt dadāni ca tathā vadet // 2,15.25 //
 
 toyaṃ dadyāttato haste dāne vidhirayaṃ smṛtaḥ /  
-manasā pātramuddiśya jalaṃ bhūmau vinikṣapet // Valc_2,15.26 //
+manasā pātramuddiśya jalaṃ bhūmau vinikṣapet // 2,15.26 //
 
-vidyate sāgarasyānto dānasyānto na vidyate // Valc_2,15.27 //
+vidyate sāgarasyānto dānasyānto na vidyate // 2,15.27 //
+
 yathānāma sagotrāya pravarāyāmukāya ca /  
-vedavedāṅgayuktāya pātrāya sumahātmane // Valc_2,15.28 //
+vedavedāṅgayuktāya pātrāya sumahātmane // 2,15.28 //
 
 mātāpitrorātmanaśca puṇyayaśobhivṛddhaye /  
-sarvvapāpopaśāntyarthaṃ svargārthaṃ bhuktimuktaye // Valc_2,15.29 //
+sarvvapāpopaśāntyarthaṃ svargārthaṃ bhuktimuktaye // 2,15.29 //
 
 yathānāma mahādravyaṃ viṣṇurudrādidaivatam /  
-etattubhyaṃ sampradade prīyatāṃ me hariḥ śivaḥ // Valc_2,15.30 //
+etattubhyaṃ sampradade prīyatāṃ me hariḥ śivaḥ // 2,15.30 //
 
 etaddānapratiṣṭhārthaṃ suvarṇaṃ dakṣiṇāṃ dade /  
-anena dānavākyena sarvvadānāni vai dadet // Valc_2,15.31 //
+anena dānavākyena sarvvadānāni vai dadet // 2,15.31 //
 
-[[078]]  
 suvarṇe dīyamāne tu rajataṃ dakṣiṇeṣyate /  
-anyeṣāmapi dānānāṃ suvarṇaṃ dakṣiṇā smṛtā // Valc_2,15.32 //
+anyeṣāmapi dānānāṃ suvarṇaṃ dakṣiṇā smṛtā // 2,15.32 //
 
 suvarṇaṃ rajataṃ tāmraṃ taṇḍulaṃ dhānyameva ca /  
-nityaśrāddhaṃ devapūjā sarvvametadadakṣiṇam // Valc_2,15.33 //
+nityaśrāddhaṃ devapūjā sarvvametadadakṣiṇam // 2,15.33 //
 
 rajataṃ dakṣiṇā pitrye dharmmakāmārthasādhanam /  
-suvarṇaṃ rajataṃ tāmraṃ maṇimuktāvasūni ca // Valc_2,15.34 //
+suvarṇaṃ rajataṃ tāmraṃ maṇimuktāvasūni ca // 2,15.34 //
 
 sarvvametat mahāprājñe dadāti vasudhāṃ dadat /  
-pitḥśca pitṛlokasthāndevasthāne ca devatā // Valc_2,15.35 //
+pitḥśca pitṛlokasthāndevasthāne ca devatā // 2,15.35 //
 
 santarpayati śāntātmā yo dadāti vasundharām /  
-kharvvaṭaṃ kheṭakaṃ vāpi grāmaṃ vā śasyaśālinam // Valc_2,15.36 //
+kharvvaṭaṃ kheṭakaṃ vāpi grāmaṃ vā śasyaśālinam // 2,15.36 //
 
 nivarttanaśataṃ vāpi tadarddhaṃ vā gṛhādikam /  
-apyāḍhāvāpamātraṃ vā dattvorvvīṃ phalabhāk bhavet // Valc_2,15.37 //
+apyāḍhāvāpamātraṃ vā dattvorvvīṃ phalabhāk bhavet // 2,15.37 //
 
 ikṣubhiḥ santatāṃ bhūmiṃ yavagodhamaśālinīm /  
-dadāti vedaviduṣe sa na bhūyobhijāyate // Valc_2,15.38 //
+dadāti vedaviduṣe sa na bhūyobhijāyate // 2,15.38 //
 
 phālakṛṣṭāṃ mahīṃ dattvā savṛkṣāṃ śasyaśālinīm /  
-yāvat sūryyakarālokāstāvat svarge mahīyate // Valc_2,15.39 //
+yāvat sūryyakarālokāstāvat svarge mahīyate // 2,15.39 //
 
 viprāya dadyācca guṇānvitāya  
 tapobhiyuktāya jitendriyāya /  
 yāvanmahī tiṣṭhati sāgarāntā  
-tāvat phalaṃ tasya bhavedanantam // Valc_2,15.40 //
+tāvat phalaṃ tasya bhavedanantam // 2,15.40 //
 
 yathā vījāni rohanti prakīrṇāni mahītale /  
-evaṃ kāmāḥ prarohanti bhūmidānasamārjitāḥ // Valc_2,15.41 //
+evaṃ kāmāḥ prarohanti bhūmidānasamārjitāḥ // 2,15.41 //
 
 yathāpsu patitaḥ sadyastailavinduḥ prasarpati /  
-evaṃ bhūmikṛtaṃ dānaṃ śasye śakṣye prarohati // Valc_2,15.42 //
+evaṃ bhūmikṛtaṃ dānaṃ śasye śakṣye prarohati // 2,15.42 //
 
 annadāḥ sukhino nityaṃ vastradaścaiva rūpavān /  
-sa naraḥ sarvvado bhūpā yo dadāti vasundharām // Valc_2,15.43 //
+sa naraḥ sarvvado bhūpā yo dadāti vasundharām // 2,15.43 //
 
 yathā gaurbharate vatsaṃ kṣīramutsṛjya kṣīriṇī /  
-evaṃ dattā mahīpālā bhūmirbharati bhūmidam // Valc_2,15.44 //
+evaṃ dattā mahīpālā bhūmirbharati bhūmidam // 2,15.44 //
 
 ādityo varuṇo viṣṇurbrahmā somo hutāśanaḥ /  
-śūlapāṇiśca bhagavānabhinandati bhūmidam // Valc_2,15.45 //
+śūlapāṇiśca bhagavānabhinandati bhūmidam // 2,15.45 //
 
 āsphoṭayanti pitaro varṇayanti pitāmahāḥ /  
-bhūmidātā kule jātaḥ sa nastrātā bhaviṣyati // Valc_2,15.46 //
+bhūmidātā kule jātaḥ sa nastrātā bhaviṣyati // 2,15.46 //
 
 bahubhirvasudhā dattā rājabhiḥ sagarādibhiḥ /  
-yasya yasya yadā bhūmistasya tasya tadā phalam // Valc_2,15.47 //
+yasya yasya yadā bhūmistasya tasya tadā phalam // 2,15.47 //
 
 bhūmiṃ yaḥ pratigṛhṇāti yaśca bhūmiṃ prayacchati /  
-ubhau tau puṇyakarmmāṇau niyatau svargagāmiṇau // Valc_2,15.48 //
+ubhau tau puṇyakarmmāṇau niyatau svargagāmiṇau // 2,15.48 //
 
 dadyādbhūmiṃ nibandhaṃ vā kṛtvā lekhyañca kārayet /  
-āgāmibhadranṛpatiparijñānāya pārthivaḥ // Valc_2,15.49 //
+āgāmibhadranṛpatiparijñānāya pārthivaḥ // 2,15.49 //
 
 paṭe vā tāmrapaṭṭe vā svamudroparicihnitam /  
-abhilekhyātmano vaṃśānātmānañca mahīpatiḥ // Valc_2,15.50 //
+abhilekhyātmano vaṃśānātmānañca mahīpatiḥ // 2,15.50 //
 
 pratigrahaparicchedadānācchedopavarṇanam /  
-svahastakālasampannaṃ śāsanaṃ kārayet sthiram // Valc_2,15.51 //
+svahastakālasampannaṃ śāsanaṃ kārayet sthiram // 2,15.51 //
 
 suvarṇadānaṃ godānaṃ bhūmidānañca pārthivāḥ /  
-etat prayacchamānastu sarvvapāpaiḥ pramucyate // Valc_2,15.52 //
+etat prayacchamānastu sarvvapāpaiḥ pramucyate // 2,15.52 //
 
-[[080]]
-
-agnerapatyaṃ prathamaṃ suvarṇam
-
+agnerapatyaṃ prathamaṃ suvarṇam  
 bhūrvaiṣṇavī sūryasutāśca gāvaḥ /  
-yaḥ kāñcanaṃ gāñca mahīñca dadyāt
-
-dattāstrayastena bhavanti lokāḥ // Valc_2,15.53 //
+yaḥ kāñcanaṃ gāñca mahīñca dadyāt  
+dattāstrayastena bhavanti lokāḥ // 2,15.53 //
 
 yastaṭākaṃ navaṃ kuryyāt purāṇaṃ vāpi khānayet /  
-sa sarvvaṃ kulamuddhṛtya svarge loke mahīyate // Valc_2,15.54 //
+sa sarvvaṃ kulamuddhṛtya svarge loke mahīyate // 2,15.54 //
 
 kṛtvāpi pāpakarmmāṇi yo dadyādannamarthine /  
-brāhmaṇāya viśeṣeṇa sa pāpena na lipyate // Valc_2,15.55 //
+brāhmaṇāya viśeṣeṇa sa pāpena na lipyate // 2,15.55 //
 
 trisaptakulamuddhṛtya kanyādo brahmalokabhāk /  
-devālayañca pratimāṃ kārayan sarvamāpnuyāt // Valc_2,15.56 //
+devālayañca pratimāṃ kārayan sarvamāpnuyāt // 2,15.56 //
 
 dāsīdastu dvijendrebhyo hyapsarolokamāpnuyāt /  
-tasya śiśnendriyaṃ bhūpā nāgnirdahati karhicit // Valc_2,15.57 //
+tasya śiśnendriyaṃ bhūpā nāgnirdahati karhicit // 2,15.57 //
 
 siṃhagiriruvāca:  
 svālaṅkṛtā vasanabhūṣaṇagandhapuṣpaiḥ kaiśoryyarūpakamanīyavapuḥsubhogyāḥ /  
-dāsīḥ pradāya bahuśo dvijasattamebhyaḥ śrīlādiśūranṛpatīramate 'psarobhiḥ // Valc_2,15.58 //
+dāsīḥ pradāya bahuśo dvijasattamebhyaḥ śrīlādiśūranṛpatīramate 'psarobhiḥ // 2,15.58 //
 
 iti vallālacarite vyāsapurāṇe dānamāhātmādikīrttanaṃ nāma pañcadaśo 'dhyāyaḥ /
 
@@ -2106,47 +2057,46 @@ atha ṣoḍaśo 'dhyāyaḥ
 
 vyāsa uvāca:  
 upādhyāyaḥ pitā jyeṣṭhabhrātā caiva mahīpatiḥ /  
-mātulaḥ śvaśurastrātā mātāmahapitāmahau // Valc_2,16.1 //
+mātulaḥ śvaśurastrātā mātāmahapitāmahau // 2,16.1 //
 
 bandhurjyeṣṭhaḥ pitṛvyaśca puṃsyete guravaḥ smṛtāḥ /  
-mātā mātāmahī caiva pitṛmātṛṣvasādayaḥ // Valc_2,16.2 //
+mātā mātāmahī caiva pitṛmātṛṣvasādayaḥ // 2,16.2 //
 
 śvaśrūḥ pitāmahī jyeṣṭhā dhātrī ca guravaḥ striyaḥ /  
 ityukto guruvargo 'yaṃ mātṛtaḥ pitṛto nṛpāḥ /  
-anuvarttanameteṣāṃ manovākkāyakarmmabhiḥ // Valc_2,16.3 //
+anuvarttanameteṣāṃ manovākkāyakarmmabhiḥ // 2,16.3 //
 
 guruṃ dṛṣṭvā samuttiṣṭhedabhivādya kṛtāñjaliḥ /  
-naitairupaviśet sārddhaṃ vivadet nātmakāraṇāt // Valc_2,16.4 //
+naitairupaviśet sārddhaṃ vivadet nātmakāraṇāt // 2,16.4 //
 
 jīvitārthamapi dveṣāt gurubhirnaiva bhāṣaṇam /  
-udito 'pi guṇairanyai rguruddheṣī patatyadhaḥ // Valc_2,16.5 //
+udito 'pi guṇairanyai rguruddheṣī patatyadhaḥ // 2,16.5 //
 
 gurūṇāñcaiva sarvveṣāṃ pūjyāḥ pañca prayatnataḥ /  
-teṣāmādyāstrayaḥ śreṣṭhāsteṣu mātā garīyasī // Valc_2,16.6 //
+teṣāmādyāstrayaḥ śreṣṭhāsteṣu mātā garīyasī // 2,16.6 //
 
 yo bhāvayati yā sūte yena vidyopadiśyate /  
-jyeṣṭhabhrātā ca bharttā ca pañcaite guravaḥ smṛtāḥ // Valc_2,16.7 //
+jyeṣṭhabhrātā ca bharttā ca pañcaite guravaḥ smṛtāḥ // 2,16.7 //
 
-ātmanaḥ sarvvayatnena prāṇatyāgena vā punaḥ /  
-[[082]]
+ātmanaḥ sarvvayatnena prāṇatyāgena vā punaḥ /
 
 pūjanīyā viśeṣeṇa pañcaite bhūtimicchatā /  
-nāsti pitṛsamo devo nāsti mātṛsamo guruḥ // Valc_2,16.8 //
+nāsti pitṛsamo devo nāsti mātṛsamo guruḥ // 2,16.8 //
 
 tayornityaṃ priyaṃ kuryyāt karmmaṇā manasā girā /  
-na tābhyāmananujñāto dharmmamanyaṃ samāśrayet // Valc_2,16.9 //
+na tābhyāmananujñāto dharmmamanyaṃ samāśrayet // 2,16.9 //
 
 gururagnirdvijātīnāṃ varṇānāṃ brāhmaṇo guruḥ /  
-patireko guruḥ strīṇāṃ sarvvatrābhyāgato guruḥ // Valc_2,16.10 //
+patireko guruḥ strīṇāṃ sarvvatrābhyāgato guruḥ // 2,16.10 //
 
 brāhmaṇaṃ praṇamed yastu viṣṇubuddhyā narottamaḥ /  
-āyuḥ putraśca kīrttiśca sampattistasya varddhate // Valc_2,16.11 //
+āyuḥ putraśca kīrttiśca sampattistasya varddhate // 2,16.11 //
 
 duḥśīlo 'pi dvijaḥ pūjyo na śūdro vijetendriyaḥ /  
-viprā hi kṣatriyātmāno nāvajñeyāḥ kadācana // Valc_2,16.12 //
+viprā hi kṣatriyātmāno nāvajñeyāḥ kadācana // 2,16.12 //
 
 dharmmaśāstrarathārūḍhā vedakhaḍgadharā dvijāḥ /  
-krīḍārthamapi yadbrūyuḥ sa dharmmaḥ paramaḥ smṛtaḥ // Valc_2,16.13 //
+krīḍārthamapi yadbrūyuḥ sa dharmmaḥ paramaḥ smṛtaḥ // 2,16.13 //
 
 iti vallālacarite vyāsapurāṇe guruvargakīrttanaṃ nāma ṣoḍaśo 'dhyāyaḥ /
 
@@ -2154,32 +2104,31 @@ atha saptadaśo 'dhyāyaḥ
 
 vyāsa uvāca:  
 mānavyaśca kāśyapaśca kāṅkāyana-rahūgaṇau /  
-bharadvājo gautamaśca kalviṣaśca sukālinaḥ // Valc_2,17.1 //
+bharadvājo gautamaśca kalviṣaśca sukālinaḥ // 2,17.1 //
 
 ārṣṭiṣeṇo 'gniveśaśca kṛṣṇaciyavaśiṣṭhakau /  
-viśvāmitro gālavaśca candrātreyaśca kauśikaḥ // Valc_2,17.2 //
+viśvāmitro gālavaśca candrātreyaśca kauśikaḥ // 2,17.2 //
 
 ghṛtakauśika-maudgalyau lābhāyana-parāśarau /  
-saupāyanātrikuhalāḥ vāsukī rohitastathā // Valc_2,17.3 //
+saupāyanātrikuhalāḥ vāsukī rohitastathā // 2,17.3 //
 
 vārdhyaśvo vaiyāghrapadyo darbhaḥśālāvataḥ kapiḥ /  
-jamadagniḥ kāñcanaśca kātyāyana-vṛhaspatī // Valc_2,17.4 //
+jamadagniḥ kāñcanaśca kātyāyana-vṛhaspatī // 2,17.4 //
 
 viśuvṛddhaśca sāṅkṛtyo gargaḥ kauṇḍinya-baṃpulau /  
-sāvarṇāṅgirasau maunaḥ kauśyo yaugana-jaiminī // Valc_2,17.5 //
+sāvarṇāṅgirasau maunaḥ kauśyo yaugana-jaiminī // 2,17.5 //
 
 śaktriḥ kātyāyano vātsyo logākṣiḥ śunakastathā /  
-agastiḥ somarājaśca sandāno mādhavo bhṛguḥ // Valc_2,17.6 //
+agastiḥ somarājaśca sandāno mādhavo bhṛguḥ // 2,17.6 //
 
 maitrāyaṇiśca śāṇḍilya upamanyurdhanañjayaḥ /  
-madhukulyo hāritaśca vidalo gobhilastathā // Valc_2,17.7 //
+madhukulyo hāritaśca vidalo gobhilastathā // 2,17.7 //
 
 kāskāyanaśca yāskaśca vārṣṇeyo brahmakṣatrakaḥ /  
-yuvanāśvaśca vaiṇyaśca jātūkarṇo 'ghamarṣaṇaḥ // Valc_2,17.8 //
+yuvanāśvaśca vaiṇyaśca jātūkarṇo 'ghamarṣaṇaḥ // 2,17.8 //
 
-[[084]]  
 ambarīṣa idhmavāho lauhitya indrakauśikaḥ /  
-ajaśca nidhruvo rebha ṛṣayo gotrakārakāḥ // Valc_2,17.9 //
+ajaśca nidhruvo rebha ṛṣayo gotrakārakāḥ // 2,17.9 //
 
 iti vallālacarite vyāsapurāṇe gotrakīrttanaṃ nāma saptadaśo 'dhyāyaḥ /
 
@@ -2187,46 +2136,46 @@ athāṣṭādaśo 'dhyāyaḥ
 
 rājarṣaya ūcuḥ:  
 brāhmaṇānāṃ kṣatriyāṇāṃ vaiśyāmāñcāntyajanmanām /  
-bhedān brūhi mahāprājña śrotuṃ kautuhalaṃ param // Valc_2,18.1 //
+bhedān brūhi mahāprājña śrotuṃ kautuhalaṃ param // 2,18.1 //
 
 vyāsa uvāca:  
 sārasvatāḥ kānyakubjāḥ gauḍā maithilakotkalāḥ /  
-pañca gauḍā iti khyātā vindhyasyottaravāsinaḥ // Valc_2,18.2 //
+pañca gauḍā iti khyātā vindhyasyottaravāsinaḥ // 2,18.2 //
 
 karṇāṭāścaiva tailaṅgā gurjjarā rāṣṭravāsinaḥ /  
-andhrāśca drāviḍāḥ pañca vindhyadakṣiṇavāsinaḥ // Valc_2,18.3 //
+andhrāśca drāviḍāḥ pañca vindhyadakṣiṇavāsinaḥ // 2,18.3 //
 
 magāstu brāhmaṇāḥ pūrvvaṃ niḥsṛtāḥ sūryamaṇḍalāt /  
-jvaladarkapratīkāśāḥ śākadvīpamavātaran // Valc_2,18.4 //
+jvaladarkapratīkāśāḥ śākadvīpamavātaran // 2,18.4 //
 
 iti brahmavargāḥ /  
 pāṇḍavāḥ pauravā baudhāḥ sahasrārjjunahaihayāḥ /  
-candrātreya-kalacuri-raṭṭa-yādava-tomarāḥ // Valc_2,18.5 //
+candrātreya-kalacuri-raṭṭa-yādava-tomarāḥ // 2,18.5 //
 
 kauśikāḥ kaukurāḥ kuśyā ete saumyāḥ prakīrttitāḥ /  
-aikṣvākavo nikumbhāśca mauryyāśca sāgarāstathā // Valc_2,18.6 //
+aikṣvākavo nikumbhāśca mauryyāśca sāgarāstathā // 2,18.6 //
 
-[[086]]  
 tathā kacchapaghātāśca rāghavā gobhilāstathā /  
-tathā gāhaḍavālāśca ete saurāḥ prakīrttitāḥ // Valc_2,18.7 //
+tathā gāhaḍavālāśca ete saurāḥ prakīrttitāḥ // 2,18.7 //
 
 cāhamānāśca mallāśca chindāścāpotkaṭāstathā /  
-caulūkyāśca silārāśca hūnāśca brahmavāhujāḥ // Valc_2,18.8 //
+caulūkyāśca silārāśca hūnāśca brahmavāhujāḥ // 2,18.8 //
 
 agnikuṇḍasamutpannāḥ paramārā mahābalāḥ /  
-śālukikāḥ sendrakāśca kādraveyā iti smṛtāḥ // Valc_2,18.9 //
+śālukikāḥ sendrakāśca kādraveyā iti smṛtāḥ // 2,18.9 //
 
 veṇādvaiṇyaḥ pṛthu rjātaḥ pṛṣvīhārāstato 'bhavan /  
-vainateyāstu tārkṣyā vai pālāstu kṣatriyādhamāḥ // Valc_2,18.10 //
+vainateyāstu tārkṣyā vai pālāstu kṣatriyādhamāḥ // 2,18.10 //
 
 iti kṣatriyavargāḥ /  
 upakeśāśva prākvāṭā rohitāśca mahotsavāḥ /  
-māhiṣmatyāśca vaiśālyāḥ kauśāmbyāḥ śrāvakāstathā // Valc_2,18.11 //
+māhiṣmatyāśca vaiśālyāḥ kauśāmbyāḥ śrāvakāstathā // 2,18.11 //
 
 āyodhyikāśca vaṇijo gurjjarā bhuvi viśrutāḥ /  
-ujānikāśca dhaninaḥ suvarṇā vaṇijādhamāḥ // Valc_2,18.12 //
+ujānikāśca dhaninaḥ suvarṇā vaṇijādhamāḥ // 2,18.12 //
 
-jejātutīyā vaṇijaścandraraśmisamudbhavāḥ // Valc_2,18.13 //
+jejātutīyā vaṇijaścandraraśmisamudbhavāḥ // 2,18.13 //
+
 iti vaiśvavargāḥ |
 
 iti vallālacarite vyāsapurāṇe traivarṇikavargakīrttanaṃ nāmāṣṭādaśo 'dhyāyaḥ /
@@ -2235,98 +2184,96 @@ athonaviṃśo 'dhyāyaḥ
 
 vyāsa uvāca:  
 satśūdraścaiva śūdraśca śūdrastu dvividho mataḥ /  
-ādyo vipraviśoḥ śūdryāṃ dvitīyaḥ pādajaḥ smṛtaḥ // Valc_2,19.1 //
+ādyo vipraviśoḥ śūdryāṃ dvitīyaḥ pādajaḥ smṛtaḥ // 2,19.1 //
 
 brāhmaṇāt kṣattrakanyāyāṃ maulo nāma prajāyate /  
-brāhmaṇāt vaiśyakanyāyāmambaṣṭhastanayaḥ smṛtaḥ // Valc_2,19.2 //
+brāhmaṇāt vaiśyakanyāyāmambaṣṭhastanayaḥ smṛtaḥ // 2,19.2 //
 
-ambaṣṭhādvaiśyakanyāyāṃ vaidyo nāma prajāyate /  
+ambaṣṭhādvaiśyakanyāyāṃ vaidyo nāma prajāyate /
+
 śūdrāyāṃ karaṇo vaiśyāt karaṇyāñca tataḥ punaḥ /  
 sthitaḥ karaṇakāyeṣu tataḥ kāyasya ucyate /  
 pādajāḥ santi kāyasthāstathaivāmbaṣṭhajā api /  
-ye tu kirātakāyasthā te sarvve ninditāḥ smṛtā // Valc_2,19.3 //
+ye tu kirātakāyasthā te sarvve ninditāḥ smṛtā // 2,19.3 //
 
 nigamaśca gandhikaśca vaiśyavaṃśasamudbhavau /  
-śanaiḥ śūdratvamāpannau kriyālopādihetunā // Valc_2,19.4 //
+śanaiḥ śūdratvamāpannau kriyālopādihetunā // 2,19.4 //
 
-[[088]]  
 ratnakārāḥ svarṇakārā rūpyakāralipīkarau /  
-tāmrakārā lohakārāḥ śaṅkhakārāśca tantriṇaḥ // Valc_2,19.5 //
+tāmrakārā lohakārāḥ śaṅkhakārāśca tantriṇaḥ // 2,19.5 //
 
 taṇḍulino vyañjaninaḥ satśūdrāśca prakīrttitāḥ /  
-vaiśyādrāmakavaidehau brāhmaṇīkṣatriyāsutau // Valc_2,19.6 //
+vaiśyādrāmakavaidehau brāhmaṇīkṣatriyāsutau // 2,19.6 //
 
 rāmakāt kṣatrakanyāyāmugro nāma prajāyate /  
-brāhmaṇādugrakanyāyāmāvṛto nāma jāyate // Valc_2,19.7 //
+brāhmaṇādugrakanyāyāmāvṛto nāma jāyate // 2,19.7 //
 
 ābhīraḥ śūdraḥ śūdrāyāṃ brātyakṣatraviśorapi /  
-vaiśyādvaidehakanyāyāṃ kāṃsakāraḥ prajāyate // Valc_2,19.8 //
+vaiśyādvaidehakanyāyāṃ kāṃsakāraḥ prajāyate // 2,19.8 //
 
 vaiśyādambaṣṭhakanyāyāṃ gopagopālakau sutau /  
-jajñe vaidehakanyāyāṃ leṣakārastu rāmakāt // Valc_2,19.9 //
+jajñe vaidehakanyāyāṃ leṣakārastu rāmakāt // 2,19.9 //
 
 vaiśyāyāṃ jāyate śūdrāt tailakāra iti smṛtaḥ /  
-ambaṣṭhāyāṃ svarṇakārāt śauciko nāma jāyate // Valc_2,19.10 //
+ambaṣṭhāyāṃ svarṇakārāt śauciko nāma jāyate // 2,19.10 //
 
 viśaḥ kuvindakanyāyāṃ kṛṣiko nāma jāyate /  
-kṛṣikātgopakanyāyāṃ tāmboliriti naḥśrutam // Valc_2,19.11 //
+kṛṣikātgopakanyāyāṃ tāmboliriti naḥśrutam // 2,19.11 //
 
 vaṇijaḥ śūdrakanyāyāṃ kanduko nāma jāyate /  
-kandukādviprakanyāyāṃ kalupālo vyajāyata // Valc_2,19.12 //
+kandukādviprakanyāyāṃ kalupālo vyajāyata // 2,19.12 //
 
 śūdrādāyogavo vaiṇaścāṇḍālaścādhamo nṛṇām /  
-vaiśyarājanyaviprāsu jāyante varṇasaṅkarāḥ // Valc_2,19.13 //
+vaiśyarājanyaviprāsu jāyante varṇasaṅkarāḥ // 2,19.13 //
 
 kadācidvījamāhātmāt kṣetramāhātmataḥ kvacit /  
-nīcottamatvaṃ bhavati śreṣṭhatvaṃ kṣetravījataḥ // Valc_2,19.14 //
-
-[[089]]
+nīcottamatvaṃ bhavati śreṣṭhatvaṃ kṣetravījataḥ // 2,19.14 //
 
 [[verse number jumps from "14" to "16"]]
 
 kadācidānulomyena jātirmātṛsamā smṛtā /  
-karmmaṇottamanīcatvaṃ kālataśca bhavedguṇaiḥ // Valc_2,19.16 //
+karmmaṇottamanīcatvaṃ kālataśca bhavedguṇaiḥ // 2,19.16 //
 
 jāto nāryyāmanāryyāyāmāryyādāryyobhavedguṇaiḥ /  
-anāryyājjāta āryyāyāmanāyya iti niścayaḥ // Valc_2,19.17 //
+anāryyājjāta āryyāyāmanāyya iti niścayaḥ // 2,19.17 //
 
 ambaṣṭhāyāntu kṛṣikādvyajāyanta kuṭumbinaḥ /  
-kuṭumbinaśca gopālyāṃ kumbhakāro vyajāyata // Valc_2,19.18 //
+kuṭumbinaśca gopālyāṃ kumbhakāro vyajāyata // 2,19.18 //
 
 karaṇyāṃ lohakārāttu varddhaki rnāma jāyate /  
-varddhakestāmrakāriṇyāṃ vāraki rnāma jāyate // Valc_2,19.19 //
+varddhakestāmrakāriṇyāṃ vāraki rnāma jāyate // 2,19.19 //
 
 kumbhakāreṇa śūdrāyāṃ janitaḥ palagaṇḍakaḥ /  
-śūdrāt kumbhakāranāryyāṃ mālākāraḥ prajāyate // Valc_2,19.20 //
+śūdrāt kumbhakāranāryyāṃ mālākāraḥ prajāyate // 2,19.20 //
 
 krayakrītāsu kanyāsu bhavanti dāsajātayaḥ /  
-brāhmaṇācchūdrakanyāyāṃ nāpito nāma jāyate // Valc_2,19.21 //
+brāhmaṇācchūdrakanyāyāṃ nāpito nāma jāyate // 2,19.21 //
 
 ajāyanta ca kṣetreṣu hatānāṃ mukhajanmanām /  
-śūdraviṭ kṣatraiścaṇḍālāḥ kirātābharajātayaḥ // Valc_2,19.22 //
+śūdraviṭ kṣatraiścaṇḍālāḥ kirātābharajātayaḥ // 2,19.22 //
 
 kirātāvellohakāriṇyāṃ karmmāraḥ śastravikrayī /  
-tāmrakuṭyāṃ tantuvāyāt paṭṭakāraḥ prajāyate // Valc_2,19.23 //
+tāmrakuṭyāṃ tantuvāyāt paṭṭakāraḥ prajāyate // 2,19.23 //
 
 śūdrādāyogavaṃ vaiśyā janayāmāsa vai sutam /  
-kalupālāt kuvindāyāṃ śauṇḍikonāma jāyate // Valc_2,19.24 //
+kalupālāt kuvindāyāṃ śauṇḍikonāma jāyate // 2,19.24 //
 
-[[090]]  
 raṅgājīvastu śauṇḍikyāṃ suto varddhakisambhavaḥ /  
-saṅkarāṇāntu sāṅkaryyāsāṅkaryyācca punaḥ punaḥ // Valc_2,19.25 //
+saṅkarāṇāntu sāṅkaryyāsāṅkaryyācca punaḥ punaḥ // 2,19.25 //
 
 jātyānantyantu saṃprāptaṃ sarvvaṃ vaktuṃ na śakyate /  
-pauṇḍrāḥ suhmāśca palhāśca pulindāśca kinārayaḥ // Valc_2,19.26 //
+pauṇḍrāḥ suhmāśca palhāśca pulindāśca kinārayaḥ // 2,19.26 //
 
 kolā bhūṣārā varaṭāsturkānāḥ śavarāḥ śakāḥ /  
-pāradā daradā vyādhā niṣādāḥ pukkaśā amī // Valc_2,19.27 //
+pāradā daradā vyādhā niṣādāḥ pukkaśā amī // 2,19.27 //
 
-mlecchavācaścāryyavāco dasyavaḥ ṣoḍaśa smṛtāḥ // Valc_2,19.28 //
+mlecchavācaścāryyavāco dasyavaḥ ṣoḍaśa smṛtāḥ // 2,19.28 //
+
 rajakaścarmmakāraśca naṭo varuḍ eva ca /  
-kaivarttamedabhillāśca saptaite cāntyajāḥ smṛtāḥ // Valc_2,19.29 //
+kaivarttamedabhillāśca saptaite cāntyajāḥ smṛtāḥ // 2,19.29 //
 
 antyajānāṃ gṛhe toyaṃ bhāṇḍe paryyuṣitantu yat /  
-prāyaścittaṃ yadā pītaṃ tadaiva hi samācaret // Valc_2,19.30 //
+prāyaścittaṃ yadā pītaṃ tadaiva hi samācaret // 2,19.30 //
 
 iti vallālacarite śūdravargakathanaṃ nāma ūnaviṃśo 'dhyāyaḥ /
 
@@ -2334,608 +2281,592 @@ atha viṃśo 'dhyāyaḥ
 
 vyāsa uvāca:  
 ataḥparaṃ rudragītā kathyate manujeśvarāḥ /  
-śṛṇatāvahitā bhūtvā imāṃ gītāṃ sanātanīm // Valc_2,20.1 //
+śṛṇatāvahitā bhūtvā imāṃ gītāṃ sanātanīm // 2,20.1 //
 
 namaste manyave rudra utota iṣave namaḥ /  
-namāmi tava vāhubhyāṃ giriśanta girīśvara // Valc_2,20.2 //
+namāmi tava vāhubhyāṃ giriśanta girīśvara // 2,20.2 //
 
 rudraste 'pāpakāśinyā śivayā ghorarūpayā /  
-tanvāno 'bhi cākaśīhi sukhaṃ śantamayā śiva // Valc_2,20.3 //
+tanvāno 'bhi cākaśīhi sukhaṃ śantamayā śiva // 2,20.3 //
 
 yāmiṣumastave haste giriśanta vibharṣi ca /  
-tāṃ giritra kuru śivāṃ mā hiṃsīḥ puruṣaṃ jagat // Valc_2,20.4 //
+tāṃ giritra kuru śivāṃ mā hiṃsīḥ puruṣaṃ jagat // 2,20.4 //
 
 śivena vacasācchatvā vadāmo giriśa prabho /  
-yathā yakṣmaṃ sumanaso jagatsarvvamidaṃ bhavet // Valc_2,20.5 //
+yathā yakṣmaṃ sumanaso jagatsarvvamidaṃ bhavet // 2,20.5 //
 
 adhyavocadadhivaktā prathamo devyako bhiṣak /  
-ahīṃśca jambhayan sarvvān yātudhānīḥ parāsuva // Valc_2,20.6 //
+ahīṃśca jambhayan sarvvān yātudhānīḥ parāsuva // 2,20.6 //
 
 asau yastāmra āditya uta vabhrūḥ sumaṅgalaḥ /  
-ye cainaṃ rudrā abhito dikṣveṣāṃ heḍaīmahe // Valc_2,20.7 //
+ye cainaṃ rudrā abhito dikṣveṣāṃ heḍaīmahe // 2,20.7 //
 
 asāvavasarpati yo nīlagrīvo vilohitaḥ /  
-gopāḥstriyo 'pyadṛśran yaṃ sa dṛṣṭomṛḍayāti naḥ // Valc_2,20.8 //
+gopāḥstriyo 'pyadṛśran yaṃ sa dṛṣṭomṛḍayāti naḥ // 2,20.8 //
 
-[[092]]  
 namo 'stu nīlagrīvāya sahasrākṣāya mīḍhuṣe /  
-santyatho ye 'sya satvā nastebhyo 'hamakaraṃ namaḥ // Valc_2,20.9 //
+santyatho ye 'sya satvā nastebhyo 'hamakaraṃ namaḥ // 2,20.9 //
 
 dhanvanastvaṃ pramuñcārtnyo rubhayorjyāmumādhava /  
 yāśca te hasta iṣavo bhagavan tāḥ parā vapa /  
 kaparddino dhanurdivyaṃ viśalyo vāṇavānuta /  
-aneśanniṣavaścāsya cābhurastu niṣaṅgadhīḥ // Valc_2,20.10 //
+aneśanniṣavaścāsya cābhurastu niṣaṅgadhīḥ // 2,20.10 //
 
 yā mīḍhuṣṭama te hetirhaste pravidyate dhanuḥ /  
-ayakṣan yā tathāsmān tvaṃ viśvataḥ paripālaya // Valc_2,20.11 //
+ayakṣan yā tathāsmān tvaṃ viśvataḥ paripālaya // 2,20.11 //
 
 asmān te dhanvano hetiḥ parivṛṇaktu viśvataḥ /  
-atho yaśceṣudhī rudra asmadāre nidhehi tam // Valc_2,20.12 //
+atho yaśceṣudhī rudra asmadāre nidhehi tam // 2,20.12 //
 
 avatatya dhanuḥ śalyamukhāni viniśīryya ca /  
-śateṣudhe sahasrākṣa śivo naḥ sumanā bhava // Valc_2,20.13 //
+śateṣudhe sahasrākṣa śivo naḥ sumanā bhava // 2,20.13 //
 
 āyudhāya namaste 'stu dhṛṣṇave 'nātatāya ca /  
-ubhābhyāmuta vāhubhyāṃ namaste 'stu ca dhanvane // Valc_2,20.14 //
+ubhābhyāmuta vāhubhyāṃ namaste 'stu ca dhanvane // 2,20.14 //
 
 mā no mahānta muta mā no arbhakam  
 mā na ukṣantamutamā na ukṣitam /  
 mā no vadhīḥ pitarammota mātaram  
-mā naḥ priyāstanvo rudra rīriṣaḥ // Valc_2,20.15 //
+mā naḥ priyāstanvo rudra rīriṣaḥ // 2,20.15 //
 
 mānastoke ca tanaye gavāśveṣu ca rīriṣaḥ /  
-āyūṃṣi bhāmino vīrān māvadhīstvāṃ havāmahe // Valc_2,20.16 //
+āyūṃṣi bhāmino vīrān māvadhīstvāṃ havāmahe // 2,20.16 //
 
 senānye diśām pataye namo hiraṇyavāhave /  
-vṛkṣebhyo harikeśebhyaḥ paśūnāmyataye namaḥ // Valc_2,20.17 //
+vṛkṣebhyo harikeśebhyaḥ paśūnāmyataye namaḥ // 2,20.17 //
 
 śaṣyiñjāya tviṣīmate pathīnāmpataye namaḥ /  
-sūtriṇe harikeśāya puṣṭānāmpataye namaḥ // Valc_2,20.18 //
+sūtriṇe harikeśāya puṣṭānāmpataye namaḥ // 2,20.18 //
 
 vabhluśāya namo vyādhine 'nnānāmpataye namaḥ /  
-bhavasya hetyai jagatām pataye ca namo namaḥ // Valc_2,20.19 //
+bhavasya hetyai jagatām pataye ca namo namaḥ // 2,20.19 //
 
 rudrāyātatāyine ca kṣetrāṇāmpataye namaḥ /  
-namostvahantre sūtāya vanānāmpataye namaḥ // Valc_2,20.20 //
+namostvahantre sūtāya vanānāmpataye namaḥ // 2,20.20 //
 
 rohitāya sthapataye vṛkṣāṇampataye namaḥ /  
-bhuvantaye namastasmai varivasyakṛtāya ca // Valc_2,20.21 //
+bhuvantaye namastasmai varivasyakṛtāya ca // 2,20.21 //
 
 mantriṇe vai vāṇijāya kakṣāṇāmpataye namaḥ /  
-ghoṣāyoccaiḥ krandayate pattīnāmpataye namaḥ // Valc_2,20.22 //
+ghoṣāyoccaiḥ krandayate pattīnāmpataye namaḥ // 2,20.22 //
 
 dhāvate kṛtsnavītāya satvānāmpataye namaḥ /  
-namo 'stu sahamānāya namo nivyādhine namaḥ // Valc_2,20.23 //
+namo 'stu sahamānāya namo nivyādhine namaḥ // 2,20.23 //
 
 āvyādhinīnāmpataye kakubhāya niṣaṅgiṇe /  
-nicerave namastubhyaṃ stenānāmpataye namaḥ // Valc_2,20.24 //
+nicerave namastubhyaṃ stenānāmpataye namaḥ // 2,20.24 //
 
 namo 'raṇyānāmpataye namaḥ paricarāya ca /  
-stāyūnāmpataye tubhyaṃ vañcate parivañcate // Valc_2,20.25 //
+stāyūnāmpataye tubhyaṃ vañcate parivañcate // 2,20.25 //
 
 praṇamāmīṣudhimate namastubhyaṃ niṣaṅgiṇe /  
-taskarāṇānte pataye namāmi ca punaḥ punaḥ // Valc_2,20.26 //
+taskarāṇānte pataye namāmi ca punaḥ punaḥ // 2,20.26 //
 
 sṛkāyibhyo jighāṃsadbhyo muṣṇatāmpataye namaḥ /  
-asimadbhyo vikṛntānām pataye te namonamaḥ // Valc_2,20.27 //
+asimadbhyo vikṛntānām pataye te namonamaḥ // 2,20.27 //
 
 naktañcarebhyo rudrebhyo dhāvadbhyaśca namonamaḥ /  
-uṣṇīṣiṇe kuluñcānāmpataye te namonamaḥ // Valc_2,20.28 //
+uṣṇīṣiṇe kuluñcānāmpataye te namonamaḥ // 2,20.28 //
 
-[[094]]  
 dhanvāyibhya iṣumadbhyo namo giricarāya te /  
-ātanvābhyo vaśca pratidadhānebhyo namonamaḥ // Valc_2,20.29 //
+ātanvābhyo vaśca pratidadhānebhyo namonamaḥ // 2,20.29 //
 
 āyacchadbhyo namo 'syadbhyo visṛjadbhyo namo namaḥ /  
-vidhyadbhyaśca svapadbhyaśca jāgradbhyaśca namonamaḥ // Valc_2,20.30 //
+vidhyadbhyaśca svapadbhyaśca jāgradbhyaśca namonamaḥ // 2,20.30 //
 
 śayānebhya āsīnebhyastiṣṭhadbhyo vo namo namaḥ /  
-namaḥ sabhāpatibhyo vaḥ sabhābhyaśca namonamaḥ // Valc_2,20.31 //
+namaḥ sabhāpatibhyo vaḥ sabhābhyaśca namonamaḥ // 2,20.31 //
 
 aśvebhyo 'śvapatibhyaścāvyādhinībhyo namonamaḥ /  
-vividhyantībhyaśca namaḥ ugaṇābhyo namonamaḥ // Valc_2,20.32 //
+vividhyantībhyaśca namaḥ ugaṇābhyo namonamaḥ // 2,20.32 //
 
 tṛṃhatībhyo gaṇebhyaśca vrātebhyaśca namonamaḥ /  
-namo gaṇapati-vrātapatibhyaśca namonamaḥ // Valc_2,20.33 //
+namo gaṇapati-vrātapatibhyaśca namonamaḥ // 2,20.33 //
 
 gṛtsapatibhyo gṛtsebhyo virūpebhyo namonamaḥ /  
-viśvarūpebhyaśca namaḥ senābhyaśca namonamaḥ // Valc_2,20.34 //
+viśvarūpebhyaśca namaḥ senābhyaśca namonamaḥ // 2,20.34 //
 
 senānībhyo rathibhyo vo arathebhyo namonamaḥ /  
-kṣattṛbhyaḥ saṃgrahītṛbhyo mahadbhyaśca namonamaḥ // Valc_2,20.35 //
+kṣattṛbhyaḥ saṃgrahītṛbhyo mahadbhyaśca namonamaḥ // 2,20.35 //
 
 arbhakebhyastakṣakebhyo rathakṛdbhyo namonamaḥ /  
-karmmārebhyaḥ kulālebhyo niṣādebhyo namonamaḥ // Valc_2,20.36 //
+karmmārebhyaḥ kulālebhyo niṣādebhyo namonamaḥ // 2,20.36 //
 
 puñjiṣṭhebhyaḥ śvanibhyaśca mṛgayubhyaśca vo namaḥ /  
-śvabhyaśca śvapatibhyaśca rudrāya ca bhavāya ca // Valc_2,20.37 //
+śvabhyaśca śvapatibhyaśca rudrāya ca bhavāya ca // 2,20.37 //
 
 nīlagrīvāya sarvvāya paśūnāmpataye namaḥ /  
-namaste śitikaṇṭhāya namastestu kaparddine // Valc_2,20.38 //
+namaste śitikaṇṭhāya namastestu kaparddine // 2,20.38 //
 
 sahasrākṣāya ca vyaptakeśāya śatadhanvane /  
-giriśāya namastubhyaṃ śipiviṣṭāya te namaḥ // Valc_2,20.39 //
+giriśāya namastubhyaṃ śipiviṣṭāya te namaḥ // 2,20.39 //
 
 mīḍhuṣṭamāyeṣumate hrasvāya vāmanāya ca /  
-vṛhate ca varṣīyase vṛddhāya savṛdhe namaḥ // Valc_2,20.40 //
+vṛhate ca varṣīyase vṛddhāya savṛdhe namaḥ // 2,20.40 //
 
 prathamāya namo 'grāya āśave cājirāya ca /  
-namaḥ śīghrāya śībhyāya ūrmmāyāvasvanāya ca // Valc_2,20.41 //
+namaḥ śīghrāya śībhyāya ūrmmāyāvasvanāya ca // 2,20.41 //
 
 nādeyāya namastubhyaṃ dvīpyāya ca namonamaḥ /  
-jyeṣṭhāya ca kaniṣṭhāya pūrvvajāya namonamaḥ // Valc_2,20.42 //
+jyeṣṭhāya ca kaniṣṭhāya pūrvvajāya namonamaḥ // 2,20.42 //
 
 madhyamāyāpagalbhāya vudhnyāyāparajāya ca /  
-jaghanyāya ca somyāya pratisaryyāya te namaḥ // Valc_2,20.47 //
+jaghanyāya ca somyāya pratisaryyāya te namaḥ // 2,20.47 //
 
 namo yāmyāya kṣemyāya ślokyāya ca namonamaḥ /  
-urvaryyāyāvasānyāya khalyāya ca namastu te // Valc_2,20.44 //
+urvaryyāyāvasānyāya khalyāya ca namastu te // 2,20.44 //
 
 namo vandyāya kakṣyāya śravāya ca namonamaḥ /  
-pratiśravāya ca namaḥ āśuṣeṇāya te namaḥ // Valc_2,20.45 //
+pratiśravāya ca namaḥ āśuṣeṇāya te namaḥ // 2,20.45 //
 
 āśurathāya ca namaḥ śūrāya cāvabhedine /  
-vilmine ca kavacine varmmiṇe ca varūthine // Valc_2,20.46 //
+vilmine ca kavacine varmmiṇe ca varūthine // 2,20.46 //
 
 śrutāya śrutasenāya dundubhyāya namonamaḥ /  
-ahanyāya dhṛṣṇave ca pramṛṣāya namonamaḥ // Valc_2,20.47 //
+ahanyāya dhṛṣṇave ca pramṛṣāya namonamaḥ // 2,20.47 //
 
 tīkṣṇoṣave cāyudhine svāyudhāya sudhanvane /  
-namaḥ satyāya pathyāya kāṭyāya ca namonamaḥ // Valc_2,20.48 //
+namaḥ satyāya pathyāya kāṭyāya ca namonamaḥ // 2,20.48 //
 
 nīpyāya ca namastubhyaṃ kulyāya ca namonamaḥ /  
-sarasyāya nādeyāya vaiśantāya namonamaḥ // Valc_2,20.49 //
+sarasyāya nādeyāya vaiśantāya namonamaḥ // 2,20.49 //
 
 avaṭyāya ca kupyāya vīghrāya ca namonamaḥ /  
-ātapyāya ca medhyāya vidyutyāya namonamaḥ // Valc_2,20.50 //
+ātapyāya ca medhyāya vidyutyāya namonamaḥ // 2,20.50 //
 
-[[096]]  
 avarṣyāya ca varṣāya vātyāya ca namonamaḥ /  
-namo brātyāya reṣmāya vāstavyāya namonamaḥ // Valc_2,20.51 //
+namo brātyāya reṣmāya vāstavyāya namonamaḥ // 2,20.51 //
 
 vāstupāya ca somāya rudrāya ca namonamaḥ /  
-aruṇāya ca tāmrāya śaṅgave ca namonamaḥ // Valc_2,20.52 //
+aruṇāya ca tāmrāya śaṅgave ca namonamaḥ // 2,20.52 //
 
 nama ugrāya bhīmāyāgrevadhāya namo 'stu te /  
-dūrevadhāya hantre ca namo hanīyase namaḥ // Valc_2,20.53 //
+dūrevadhāya hantre ca namo hanīyase namaḥ // 2,20.53 //
 
 sambhavāya śaṅkarāya mayobhavāya te namaḥ /  
-mayaskarāya ca śivatarāya ca śivāya ca // Valc_2,20.54 //
+mayaskarāya ca śivatarāya ca śivāya ca // 2,20.54 //
 
 avāryyāya ca pāryyāya namaḥ prataraṇāya ca /  
-uttaraṇāya tīryyāya kubjāya ca namonamaḥ // Valc_2,20.55 //
+uttaraṇāya tīryyāya kubjāya ca namonamaḥ // 2,20.55 //
 
 namaḥ śaṣyāya pheṇyāya sikatyāya namonamaḥ /  
-pravāhyāya kiṃśilāya kṣayaṇāya namonamaḥ // Valc_2,20.56 //
+pravāhyāya kiṃśilāya kṣayaṇāya namonamaḥ // 2,20.56 //
 
 iriṇyāya prapathyāya namastubhyaṃ pulastaye /  
-namo vrajyāya goṣṭhāya talpāya ca namonamaḥ // Valc_2,20.57 //
+namo vrajyāya goṣṭhāya talpāya ca namonamaḥ // 2,20.57 //
 
 gehyāya ca hṛdayyāya niveṣyāya ca te namaḥ /  
-gahvareṣṭhāya śuṣkāya harityāya namonamaḥ // Valc_2,20.58 //
+gahvareṣṭhāya śuṣkāya harityāya namonamaḥ // 2,20.58 //
 
 pāṃsavyāya rajasyāya lopyāya ca namo 'stu te /  
-ulapyāya ca ūrvvāya sarvvāya ca namonamaḥ // Valc_2,20.59 //
+ulapyāya ca ūrvvāya sarvvāya ca namonamaḥ // 2,20.59 //
 
 parṇaśadāya parṇāya namaścābhighnate namaḥ /  
-nama udguramāṇāya namaḥ ākhidate namaḥ // Valc_2,20.60 //
+nama udguramāṇāya namaḥ ākhidate namaḥ // 2,20.60 //
 
 iṣukṛdbho dhanuṣkṛdbhyo namaḥ prakhidate namaḥ /  
-kirikebhyaśca devānāṃ hṛdayebhyo namonamaḥ // Valc_2,20.61 //
+kirikebhyaśca devānāṃ hṛdayebhyo namonamaḥ // 2,20.61 //
 
 vicinvatkebhyo vo vikṣiṇatkebhyaśca namo namaḥ /  
-ānirhatebhyo yuṣmabhyaṃ namāmi ca punaḥ punaḥ // Valc_2,20.62 //
+ānirhatebhyo yuṣmabhyaṃ namāmi ca punaḥ punaḥ // 2,20.62 //
 
 bho andhasaspate drāpe daridra nīlalohita /  
-prajānāṃ naḥ paśūnāñca mābhermārok kathañcana // Valc_2,20.63 //
+prajānāṃ naḥ paśūnāñca mābhermārok kathañcana // 2,20.63 //
 
 imā no rudrāya matīstavase prabharāmahe /  
-grāme viśve yathā śaṃsvādvipade ca catuṣpade // Valc_2,20.64 //
+grāme viśve yathā śaṃsvādvipade ca catuṣpade // 2,20.64 //
 
 yā te rudra śivatanūḥ śivaviśvāhabheṣajī /  
-rudrasya bheṣajī rudra tayā no mṛḍ jīvase // Valc_2,20.65 //
+rudrasya bheṣajī rudra tayā no mṛḍ jīvase // 2,20.65 //
 
 rudrasya hetiḥ parito vṛṇakta tveṣasya cāsmāsu na durmmatiśca /  
-sthirāṇi rudra avatāraya tvam tokāya pautrāya sukhaṃ yathā syāt // Valc_2,20.66 //
+sthirāṇi rudra avatāraya tvam tokāya pautrāya sukhaṃ yathā syāt // 2,20.66 //
 
 mīḍhuṣṭama śivatama śivo naḥ sumanā bhava /  
-nidhāya parame vṛkṣe āyudhaṃ tava śaṅkara // Valc_2,20.67 //
+nidhāya parame vṛkṣe āyudhaṃ tava śaṅkara // 2,20.67 //
 
 kṛttiṃ vasāna āgaccha pinākaṃ dhārayan śivaḥ /  
-namastubhyaṃ bhagavate vikiridravilohita // Valc_2,20.68 //
+namastubhyaṃ bhagavate vikiridravilohita // 2,20.68 //
 
 yā hetayaḥ sahasrante 'smadanyaṃ nivapantu tāḥ /  
-yāstava hetayo vāhvoḥ sahasrāṇi sahasraśaḥ // Valc_2,20.69 //
+yāstava hetayo vāhvoḥ sahasrāṇi sahasraśaḥ // 2,20.69 //
 
 tāsāmīśāno bhagavan parācīnā mukhākṛdhi /  
-asaṃkhyātāḥ sahasrāṇi ye rudrā adhi bhūtale // Valc_2,20.70 //
+asaṃkhyātāḥ sahasrāṇi ye rudrā adhi bhūtale // 2,20.70 //
 
 teṣāṃ sahasrayojane dhanvāni hyavatanmasi /  
-asminmahatyantarīkṣe 'rṇave santi bhavāstu ye // Valc_2,20.71 //
+asminmahatyantarīkṣe 'rṇave santi bhavāstu ye // 2,20.71 //
 
-[[098]]  
 teṣāṃ sahasrayojane dhanvāni cāvatanmasi /  
-nīlagrīvāḥ śvetakaṇṭhāḥ divaṃ rudrā upaśritāḥ // Valc_2,20.72 //
+nīlagrīvāḥ śvetakaṇṭhāḥ divaṃ rudrā upaśritāḥ // 2,20.72 //
 
 teṣāṃ sahasrayojane dhanvāni cāvatanmasi /  
 nīlagrīvāḥ śvetakaṇṭhāḥ adhaḥ śarvvāḥ kṣamācarāḥ /  
-teṣāṃ sahasrayojane dhanvāni cāvatanmasi // Valc_2,20.73 //
+teṣāṃ sahasrayojane dhanvāni cāvatanmasi // 2,20.73 //
 
 śaṣpiñjarā vṛkṣeṣu ye nīlagrīvā vilohitāḥ /  
-teṣāṃ sahasrayoje dhanvāni cāvatanmasi // Valc_2,20.74 //
+teṣāṃ sahasrayoje dhanvāni cāvatanmasi // 2,20.74 //
 
 ye ca bhūtānāmadhipā viśikhāsaḥ kapardinaḥ /  
-teṣāṃ sahasrayojane dhanvāni cāvatanmasi // Valc_2,20.75 //
+teṣāṃ sahasrayojane dhanvāni cāvatanmasi // 2,20.75 //
 
 ailavṛdā āyuryudho ye pathāmyatirakṣasaḥ /  
-teṣāṃ sahasrayojane dhanvāni cāvatanmasi // Valc_2,20.76 //
+teṣāṃ sahasrayojane dhanvāni cāvatanmasi // 2,20.76 //
 
 ye ca caranti tīrthāni sṛkāhastā niṣaṅgiṇaḥ /  
-teṣāṃ sahasrayojane dhanvāni cāvatanmasi // Valc_2,20.77 //
+teṣāṃ sahasrayojane dhanvāni cāvatanmasi // 2,20.77 //
 
 ye cānneṣu vividhyanti pātreṣu pivato janān /  
-teṣāṃ sahasrayojane dhanvāni cāvatanmasi // Valc_2,20.78 //
+teṣāṃ sahasrayojane dhanvāni cāvatanmasi // 2,20.78 //
 
 etāvantaśca bhūyāṃso diśo rudrā vitasthire /  
-teṣāṃ sahasrayojane dhanvāni cāvatanmasi // Valc_2,20.79 //
+teṣāṃ sahasrayojane dhanvāni cāvatanmasi // 2,20.79 //
 
 namo rudrebhyo duḥsthebhyo yeṣāṃ varṣantu sāyakāḥ /  
-sarvadik vidikṣu ca teṣāṃ kurvve daśāṅgulīḥ // Valc_2,20.80 //
+sarvadik vidikṣu ca teṣāṃ kurvve daśāṅgulīḥ // 2,20.80 //
 
 namo 'stu tebhyo no 'vantu tathāsmān mṛḍayantu te /  
-jambhe dadhmastameteṣāṃ yandviṣmo yaśca dveṣṭi naḥ // Valc_2,20.81 //
+jambhe dadhmastameteṣāṃ yandviṣmo yaśca dveṣṭi naḥ // 2,20.81 //
 
 namastebhyo 'ntarikṣe ye yeṣāṃ vātastu sāyakāḥ /  
-sarvvadikṣu vidikṣveva teṣāṃ kurvve daśāṅgulī // Valc_2,20.82 //
+sarvvadikṣu vidikṣveva teṣāṃ kurvve daśāṅgulī // 2,20.82 //
 
 namastu tebhyo no 'vantu tathāsmān mṛḍayantu te /  
-jambhe dadhmastameteṣāṃ yaṃdviṣmo yaśca dveṣṭi naḥ // Valc_2,20.83 //
+jambhe dadhmastameteṣāṃ yaṃdviṣmo yaśca dveṣṭi naḥ // 2,20.83 //
 
 namo rudrebhyo ye pṛṣvyāṃ yeṣāmannantu sāyakāḥ /  
-sarvvadikṣu vidikṣeva teṣāṃ kurvve daśāṅgulī // Valc_2,20.84 //
+sarvvadikṣu vidikṣeva teṣāṃ kurvve daśāṅgulī // 2,20.84 //
 
 namastu tebhyo no 'vantu tathāsmān mṛḍayantu te /  
-jambhedadhmastameteṣāṃ yaṃdviṣmo yaśca dveṣṭi naḥ // Valc_2,20.85 //
+jambhedadhmastameteṣāṃ yaṃdviṣmo yaśca dveṣṭi naḥ // 2,20.85 //
 
 imāṃ gītāṃ naro raudrīṃ paṭhaṃścāpi śravan smaran /  
-prayāti rudrasālokyaṃ na cāsau jāyate punaḥ // Valc_2,20.86 //
+prayāti rudrasālokyaṃ na cāsau jāyate punaḥ // 2,20.86 //
 
 iti vallālacarite vyāsapurāṇe rudragītopaniṣatsu viṃśo 'dhyāyaḥ /
-
-[[100]]
 
 ekaviṃśo 'dhyāyaḥ
 
 siṃhagiriruvāca:  
 etatte kathitaṃ vyāsa purāṇaṃ manujeśvara /  
-rājarṣibhyo yathā prāha purā vyāso mahāmuniḥ // Valc_2,21.1 //
+rājarṣibhyo yathā prāha purā vyāso mahāmuniḥ // 2,21.1 //
 
 bhuṅkṣa bhogān yathākāmaṃ pitḥn devān ca tarpaya /  
-brāhmaṇāṃśca prajānātha dānairvahuvidhaiḥ sadā // Valc_2,21.2 //
+brāhmaṇāṃśca prajānātha dānairvahuvidhaiḥ sadā // 2,21.2 //
 
 kurupitṛpiṇḍayajñaṃ saha rājñyā navīnayā /  
-śilādevyā mahīpāla tasyāṃ putro bhaviṣyati // Valc_2,21.3 //
+śilādevyā mahīpāla tasyāṃ putro bhaviṣyati // 2,21.3 //
 
 tulāpuruṣadānañca yajñe tatra parantapa /  
-vidhatsva niyataḥ kṛcchrañcaritvā dharaṇīpate // Valc_2,21.4 //
+vidhatsva niyataḥ kṛcchrañcaritvā dharaṇīpate // 2,21.4 //
 
 svastyastu te gamiṣyāmi jagannāthapurīṃ prati /  
-punarevāgamiṣyāmi yadā māṃ saṃsmariṣyasi // Valc_2,21.5 //
+punarevāgamiṣyāmi yadā māṃ saṃsmariṣyasi // 2,21.5 //
 
 śaraṇadatta uvāca:  
 ākhyāyaivaṃ pārthivāya muniḥ siṃhagiristataḥ /  
-jagāma tairvṛtaḥ śiṣye ryaiḥ sa rājan samāgataḥ // Valc_2,21.6 //
+jagāma tairvṛtaḥ śiṣye ryaiḥ sa rājan samāgataḥ // 2,21.6 //
 
 gate siṃhagirau rājā cintayan manasi kṣaṇam /  
-piṇḍayajñe ca dāneṣu mano dadhre punaḥ punaḥ // Valc_2,21.7 //
+piṇḍayajñe ca dāneṣu mano dadhre punaḥ punaḥ // 2,21.7 //
 
 yajñādīnāṃ phalaṃ dhyāyan mantriṇā ca purodhasā /  
-valadevena vipraiśca mantrayāmāśca pārthivaḥ // Valc_2,21.8 //
+valadevena vipraiśca mantrayāmāśca pārthivaḥ // 2,21.8 //
 
 mantrayitvā tato rājā tadānīṃ brāhmaṇaiḥ saha /  
-yajñañca dānāni karttuṃ karaṇāṇyupacakrame // Valc_2,21.9 //
+yajñañca dānāni karttuṃ karaṇāṇyupacakrame // 2,21.9 //
 
 ājñāpayat tato bhūpa ādidevaṃ rahasvinam /  
-mantriṇaṃ sadguṇairyuktaṃ karttavyāni ca sarvvaśaḥ // Valc_2,21.10 //
+mantriṇaṃ sadguṇairyuktaṃ karttavyāni ca sarvvaśaḥ // 2,21.10 //
 
 rājovāca:  
 ānayantu yathā proktaṃ valadevādibhirdvijaiḥ /  
-sarvvadravyaṃ yathāyogaṃ yajñe caiva vihāpite // Valc_2,21.11 //
+sarvvadravyaṃ yathāyogaṃ yajñe caiva vihāpite // 2,21.11 //
 
 haradāso viṣṇudāso durgāsiṃhaśca satvaram /  
-annādīnāñca sambhārān śakaṭaiśca yathākramam // Valc_2,21.12 //
+annādīnāñca sambhārān śakaṭaiśca yathākramam // 2,21.12 //
 
 vidhīyatāṃ yajñavāṭaḥ patākādivibhūṣitaḥ /  
-kāryyantāmupakāryyāśca rājanyānāṃ mahātmanām // Valc_2,21.13 //
+kāryyantāmupakāryyāśca rājanyānāṃ mahātmanām // 2,21.13 //
 
 śatañca sūtrakaṇṭānāṃ pāke ca pariveśane /  
-vīṇāvādañca gāyantām nṛtyantāṃ naṭanarttakāḥ // Valc_2,21.14 //
+vīṇāvādañca gāyantām nṛtyantāṃ naṭanarttakāḥ // 2,21.14 //
 
 prekṣāgṛhāśca kāryyantāṃ sarvvāntaḥpurayoṣitām /  
-āmantryantāṃ brahmakṣatraveśyasatśūdrajātayaḥ // Valc_2,21.15 //
+āmantryantāṃ brahmakṣatraveśyasatśūdrajātayaḥ // 2,21.15 //
 
 annādisusamṛddhāni kāryyantāṃ śaraṇānyuta /  
-brāhmaṇā vedavettāro vaseyuryyeṣu pūjitāḥ // Valc_2,21.16 //
+brāhmaṇā vedavettāro vaseyuryyeṣu pūjitāḥ // 2,21.16 //
 
-[[102]]  
 āhūya lakṣmaṇaṃ rājā prāhedaṃ vacanaṃ tataḥ /  
-āmantrayasva yajñāya gatvā tvaṃ vikramaṃ puram // Valc_2,21.17 //
+āmantrayasva yajñāya gatvā tvaṃ vikramaṃ puram // 2,21.17 //
 
 śrīsukhasenaṃ pitṛvyaṃ kumārañca dhruvaṃ tathā /  
-āgacchantu ca sarvvāṇi tayo rantaḥpurāṇi ca // Valc_2,21.18 //
+āgacchantu ca sarvvāṇi tayo rantaḥpurāṇi ca // 2,21.18 //
 
 śaraṇadatta uvāca:  
 gatvāsau vikramapuraṃ lakṣmaṇaḥ paravīrahā /  
-sukhamāmantrayāñcakre abhivādya kṛtāñjaliḥ // Valc_2,21.19 //
+sukhamāmantrayāñcakre abhivādya kṛtāñjaliḥ // 2,21.19 //
 
 dhruvaśca sukhasenaśca satkṛtyāmantrito mudā /  
-yajñāya jagmaturgauḍaṃ gṛhītvāntaḥpurāṇi tau // Valc_2,21.20 //
+yajñāya jagmaturgauḍaṃ gṛhītvāntaḥpurāṇi tau // 2,21.20 //
 
 yajñaṃ vallālasenasya saṃśrutya vaidikā dvijāḥ /  
-jagmuḥ prahṛṣṭamanaso yajñaṃ yajñavidastadā // Valc_2,21.21 //
+jagmuḥ prahṛṣṭamanaso yajñaṃ yajñavidastadā // 2,21.21 //
 
 anāhūtā ravāhūtā brāhmaṇāśca dhanāśayā /  
-samāpetuḥ sarvvadigbhyaḥ śataśo 'tha sahasraśaḥ // Valc_2,21.22 //
+samāpetuḥ sarvvadigbhyaḥ śataśo 'tha sahasraśaḥ // 2,21.22 //
 
 yayuḥ sāmantarājāno gṛhītvopāyanāni ca /  
-sānugā vividhairyānairanubhoktuṃ mahotsavam // Valc_2,21.23 //
+sānugā vividhairyānairanubhoktuṃ mahotsavam // 2,21.23 //
 
 āvasathān dadusteṣāṃ nṛpateradhikāriṇaḥ /  
-suvahūn śobhanākārān bhakṣyabhojyasamanvitān // Valc_2,21.24 //
+suvahūn śobhanākārān bhakṣyabhojyasamanvitān // 2,21.24 //
 
 vallālaṃ te tato dṛṣṭvā tenātha pratipūjitāḥ /  
-yathoddiṣṭānāvasathān jagmuste maṇḍaleśvarāḥ // Valc_2,21.25 //
+yathoddiṣṭānāvasathān jagmuste maṇḍaleśvarāḥ // 2,21.25 //
 
 saṃviśramya tataḥ kāmaṃ rājarājanyakādayaḥ /  
-dadṛśuste prajānāthaṃ pāṇḍavaṃ taṃ sadogatam // Valc_2,21.26 //
+dadṛśuste prajānāthaṃ pāṇḍavaṃ taṃ sadogatam // 2,21.26 //
 
 tato viprā yathākāle vedavedāṅgapāragāḥ /  
-dīkṣayāmāsurnṛpatiṃ vallālaṃ malhanātmajam // Valc_2,21.27 //
+dīkṣayāmāsurnṛpatiṃ vallālaṃ malhanātmajam // 2,21.27 //
 
 sukhasenaṃ viṣṇumallaṃ pratyudgamya dharāpatiḥ /  
-abhivādyābhivādārhau idaṃ vacanamabravīt // Valc_2,21.28 //
+abhivādyābhivādārhau idaṃ vacanamabravīt // 2,21.28 //
 
 dharasenaṃ yajñasenaṃ dharmmasiṃhaṃ dhravaṃ tathā /  
-prasīdantu bhavanto māṃ yajñādidānakarmmasu // Valc_2,21.29 //
+prasīdantu bhavanto māṃ yajñādidānakarmmasu // 2,21.29 //
 
 evamuktvā tatastān sa dhārmmiko dharaṇīpatiḥ /  
-yathāyogyādhikāreṣu yuyojādhikṛtān tadā // Valc_2,21.30 //
+yathāyogyādhikāreṣu yuyojādhikṛtān tadā // 2,21.30 //
 
 bhakṣyabhojyādhikāreṣu bhīmasenamayojayat /  
-ayujaddānādhikāre dānācāryyaṃ vṛhaspatim // Valc_2,21.31 //
+ayujaddānādhikāre dānācāryyaṃ vṛhaspatim // 2,21.31 //
 
 anyeṣvapyadhikāreṣu puruṣān saṃnyayojayat /  
-parigrahe brahmakṣatraviśāṃ lakṣmaṇamuktavān // Valc_2,21.32 //
+parigrahe brahmakṣatraviśāṃ lakṣmaṇamuktavān // 2,21.32 //
 
 rājño yajñasabhā gauḍe nānāpādapaśobhitā /  
-bhrājiṣṇu rviśrāmaveśmavatī ramyā surūpiṇī // Valc_2,21.33 //
+bhrājiṣṇu rviśrāmaveśmavatī ramyā surūpiṇī // 2,21.33 //
 
 nānāratnaiḥ kupyaratnaiḥ kuthaiścitrairvitānakaiḥ /  
-paryyaṅkaiśca patākābhirdhvajaiśca paryyaśobhata // Valc_2,21.34 //
+paryyaṅkaiśca patākābhirdhvajaiśca paryyaśobhata // 2,21.34 //
 
 sthānānyapakalpitāni sagaṇānāṃ pṛthak pṛthak /  
-brāhmaṇānāṃ kṣatriyāṇāṃ vaṇijāñcāntyajanmanām // Valc_2,21.35 //
+brāhmaṇānāṃ kṣatriyāṇāṃ vaṇijāñcāntyajanmanām // 2,21.35 //
 
-[[104]]  
 brāhmaṇāḥ kṣatriyā vaiśyāstathā satśūdrajātayaḥ /  
-nṛpeṇāmantritāḥ sarvve tatra rāse rasaṃ gatāḥ // Valc_2,21.36 //
+nṛpeṇāmantritāḥ sarvve tatra rāse rasaṃ gatāḥ // 2,21.36 //
 
 bhojakā rājaputrāśca rājarājanyakādayaḥ /  
-mahāmāṇḍalikāḥ sarvve cāntaraṅgā mahāpadāḥ // Valc_2,21.37 //
+mahāmāṇḍalikāḥ sarvve cāntaraṅgā mahāpadāḥ // 2,21.37 //
 
 yathāyogyeṣvāsaneṣu niṣeduḥ pratipūjitāḥ /  
-vallālena sabhāyāṃ te divīva tridivaukasaḥ // Valc_2,21.38 //
+vallālena sabhāyāṃ te divīva tridivaukasaḥ // 2,21.38 //
 
 bhrājamānaḥ sabhāmadhye sutrāmeva sudharmmaṇi /  
-devān pitḥṃśca yajñena pāpaghnenāyajannṛpaḥ // Valc_2,21.39 //
+devān pitḥṃśca yajñena pāpaghnenāyajannṛpaḥ // 2,21.39 //
 
 atha sakhaḍgaḥ soṣṇīṣaḥ sarvvābharaṇabhūṣitaḥ /  
-puṣṭikāmo 'karodrājā dānaṃ karṇa ivāparaḥ // Valc_2,21.40 //
+puṣṭikāmo 'karodrājā dānaṃ karṇa ivāparaḥ // 2,21.40 //
 
 tatrātmaparimāṇena kāñcanena dharāmarān /  
-dānena toṣayāmāsa sahasradakṣiṇāvatā // Valc_2,21.41 //
+dānena toṣayāmāsa sahasradakṣiṇāvatā // 2,21.41 //
 
 apavarge 'bhirūpān sa brāhmaṇān nṛpatistataḥ /  
-anyāṃśca bhojayāmāsa śataśo 'tha sahasraśaḥ // Valc_2,21.42 //
+anyāṃśca bhojayāmāsa śataśo 'tha sahasraśaḥ // 2,21.42 //
 
 devā vabhūvuḥ pitaraśca tatra hṛdyaiśca kavyai rnitarāṃ sutṛptāḥ /  
-bhūdeva vargāstapanīyadānairbhojyānnapānairvahudakṣiṇābhiḥ // Valc_2,21.43 //
+bhūdeva vargāstapanīyadānairbhojyānnapānairvahudakṣiṇābhiḥ // 2,21.43 //
 
 ityānandabhaṭṭaprokte śaraṇadattīye vallālacarive yajñotsavo nāma ekaviṃśo 'dhyāyaḥ /
 
 atha dvāviṃśo 'dhyāyaḥ
 
 jñātayaśca kuṭumbāśca militāśca tato 'nyadā /  
-bhojyaśālāṃ praviviśūrāṇakā rājaputrakāḥ // Valc_2,22.1 //
+bhojyaśālāṃ praviviśūrāṇakā rājaputrakāḥ // 2,22.1 //
 
 āsaneṣūpaviṣṭeṣu tatasteṣu mahātmasu /  
-bhujyamāneṣu sarveṣu vallālena mudā saha // Valc_2,22.2 //
+bhujyamāneṣu sarveṣu vallālena mudā saha // 2,22.2 //
 
 satśūdrāṇāṃ gaṇāstatrāparā bhojanaśālikāḥ /  
-sparddhayā viviśurbhoktuṃ viśāṃ na dṛśyate sthalī // Valc_2,22.3 //
+sparddhayā viviśurbhoktuṃ viśāṃ na dṛśyate sthalī // 2,22.3 //
 
 tasminnavasare vaiśyā mantrayantaḥ parasparam /  
-uttasthu rniryyātukāmāstadānīṃ rājasadmanaḥ // Valc_2,22.4 //
+uttasthu rniryyātukāmāstadānīṃ rājasadmanaḥ // 2,22.4 //
 
 yadā kecidvahiryātāḥ kecidvā gamanodyatāḥ /  
-tadā tānanugatyāha bhīmaseno vinītavat // Valc_2,22.5 //
+tadā tānanugatyāha bhīmaseno vinītavat // 2,22.5 //
 
 anāhārāḥ kimarthaṃ bho nirgacchatha mahājanāḥ /  
-asmāsu vo yadākūtaṃ sarvvathārhatha bhāṣitum // Valc_2,22.6 //
+asmāsu vo yadākūtaṃ sarvvathārhatha bhāṣitum // 2,22.6 //
 
 tacchrutvā vaṇijaḥ prāhuḥ śrūyatāṃ bho mahāśaya /  
-spṛṣṭāspṛṣṭiḥ samabhavat tadarthaṃ bhoktumakṣamāḥ // Valc_2,22.7 //
+spṛṣṭāspṛṣṭiḥ samabhavat tadarthaṃ bhoktumakṣamāḥ // 2,22.7 //
 
 anāhatya yatasteṣāṃ bhīmaseno 'tikopanaḥ /  
-śūdrāṇāmīdṛśī sparddhā ityuktvā tānavākṣipat // Valc_2,22.8 //
+śūdrāṇāmīdṛśī sparddhā ityuktvā tānavākṣipat // 2,22.8 //
 
-[[106]]  
 tato vādātivādāśca babhūvuḥ kupitastadā /  
-bhīmaseno 'bravīdvākyaṃ paruṣaṃ rājavallabhaḥ // Valc_2,22.9 //
+bhīmaseno 'bravīdvākyaṃ paruṣaṃ rājavallabhaḥ // 2,22.9 //
 
 tataste vaṇijaḥ sarvve niryayūrājasadmanaḥ /  
-ākrośanto vikrośanto varṣānte vāridā iva // Valc_2,22.10 //
+ākrośanto vikrośanto varṣānte vāridā iva // 2,22.10 //
 
 ityānandabhaṭṭaprokte śaraṇadattīye vallālacarite vaṇijāvamānanaṃ nāma dvāviṃśo 'dhyāyaḥ /
 
 atha trayoviṃśo 'dhyāyaḥ
 
 athānyedyuḥ sabhāsīnamabhyetya pṛthivīśvaraṃ /  
-ūce bhūminyastajānurbhīmo nṛpativallabhaḥ // Valc_2,23.1 //
+ūce bhūminyastajānurbhīmo nṛpativallabhaḥ // 2,23.1 //
 
 deva sarvve śūdragaṇa bhojanaiḥ paritoṣitāḥ /  
-suvarṇā vaṇijo darpādabhuktvaiva vinirgatāḥ // Valc_2,23.2 //
+suvarṇā vaṇijo darpādabhuktvaiva vinirgatāḥ // 2,23.2 //
 
 vaṇijo 'tidurātmāno 'vinītāḥ kulagarvvitāḥ /  
-brahmakṣatrapaṃktibhojyaṃ te kāṅkṣanti durāśayāḥ // Valc_2,23.3 //
+brahmakṣatrapaṃktibhojyaṃ te kāṅkṣanti durāśayāḥ // 2,23.3 //
 
 bhojyabhūmiṃ vilokyāpi vihīnaṃ vṛṣalairjanaiḥ /  
-śrīmantamavajānanto gatavanto yathāgatam // Valc_2,23.4 //
+śrīmantamavajānanto gatavanto yathāgatam // 2,23.4 //
 
 sarvveṣāṃ vaṇijāṃ netā vallabhaḥ sa durāśayaḥ /  
-pālairhṛto mahārāja tvayā saha virudhyate // Valc_2,23.5 //
+pālairhṛto mahārāja tvayā saha virudhyate // 2,23.5 //
 
 varṇamāno 'sya bhavati jāmātā magadheśvaraḥ /  
-dharāṃ sa manyate tena śarāvamiva garvitaḥ // Valc_2,23.6 //
+dharāṃ sa manyate tena śarāvamiva garvitaḥ // 2,23.6 //
 
 etadākarṇya nṛpatirbhīmasenavacastadā /  
-jvalano havaneneva prajajvāla sa manyunā // Valc_2,23.7 //
+jvalano havaneneva prajajvāla sa manyunā // 2,23.7 //
 
 dantān kaṭakaṭāyyāsau rājā rājāsanopari /  
-cakāśe gagaṇarūḍhastaḍitvāniva ghoṣavān // Valc_2,23.8 //
+cakāśe gagaṇarūḍhastaḍitvāniva ghoṣavān // 2,23.8 //
 
 papāta mastakāttasya kirīṭaṃ hīrakojjvalam /  
-kampamānatanoḥ sāyamulkāpiṇḍamivāmbarāt // Valc_2,23.9 //
+kampamānatanoḥ sāyamulkāpiṇḍamivāmbarāt // 2,23.9 //
 
-[[108]]  
 tadānīṃ rājavallālaḥ krodhaghūrṇadvilocanaḥ /  
-vaṇijāṃ darpacūrṇārthaṃ śapathaṃ kṛtavān bhṛśam // Valc_2,23.10 //
+vaṇijāṃ darpacūrṇārthaṃ śapathaṃ kṛtavān bhṛśam // 2,23.10 //
 
-rājovāca:
-
-yadi dāmbhikhān suvarṇān vaṇijaḥ śūdratve na pātayiṣyāmi, vallabhacandrasaudāgirasya durātmano daṇḍaṃ na vidhāsyāmi, tadā gobrāhmaṇaghātena yāni pātakāni bhavitavyāni tāni me bhaviṣyantīti / dhārttarāṣṭrāṇāṃ vināśāya bhīmasenena yādṛśaḥ śapathaḥ kṛtaḥ eteṣāṃ pātanāya śapatho me tādṛśo jñātavyaḥ, adyāvadhi ete satre śūdravadgrāhyāḥ / vyarthameṣāṃ yajñasūtnadhāraṇamataḥparameteṣāṃ yājanādhyāpane pratigrahañca ye brāhmaṇāḥ kariṣyanti, te jvalanto 'pi patiṣyanti, nānyathā || Valc_2,23.11 ||
+rājovāca: yadi dāmbhikhān suvarṇān vaṇijaḥ śūdratve na pātayiṣyāmi, vallabhacandrasaudāgirasya durātmano daṇḍaṃ na vidhāsyāmi, tadā gobrāhmaṇaghātena yāni pātakāni bhavitavyāni tāni me bhaviṣyantīti / dhārttarāṣṭrāṇāṃ vināśāya bhīmasenena yādṛśaḥ śapathaḥ kṛtaḥ eteṣāṃ pātanāya śapatho me tādṛśo jñātavyaḥ, adyāvadhi ete satre śūdravadgrāhyāḥ / vyarthameṣāṃ yajñasūtnadhāraṇamataḥparameteṣāṃ yājanādhyāpane pratigrahañca ye brāhmaṇāḥ kariṣyanti, te jvalanto 'pi patiṣyanti, nānyathā || 2,23.11 ||
 
 acireṇāyamādeśo 'bhavadrāṣṭre pracāritaḥ /  
-tacchrutvā mantrayāmāsu rvaṇijo militāstadā // Valc_2,23.12 //
+tacchrutvā mantrayāmāsu rvaṇijo militāstadā // 2,23.12 //
 
 avicārāttato rājñaḥ krodhakampatkalevarāḥ /  
-rurudhurnagarādgauḍād dāsānāṃ vyavasāyinaḥ // Valc_2,23.13 //
+rurudhurnagarādgauḍād dāsānāṃ vyavasāyinaḥ // 2,23.13 //
 
 dviguṇaṃ triguṇaṃ mūlyaṃ dāsānāṃ pradadurviśaḥ /  
-dāsābhāvāt mahākaṣṭaṃ babhūva sarvvajātiṣu // Valc_2,23.14 //
+dāsābhāvāt mahākaṣṭaṃ babhūva sarvvajātiṣu // 2,23.14 //
 
 evambhūte mahākaṣṭe prajāvargairniveditaḥ /  
-karttavyaṃ cintayāmāsa tadānīṃ bhuvaneśvaraḥ // Valc_2,23.15 //
+karttavyaṃ cintayāmāsa tadānīṃ bhuvaneśvaraḥ // 2,23.15 //
 
 nānyopāyaṃ tadā dṛṣṭvā brāhmaṇānanvaśādidam /  
-kāryyā lokahitārthāya kaivarttā dāsyakarmmasu // Valc_2,23.16 //
+kāryyā lokahitārthāya kaivarttā dāsyakarmmasu // 2,23.16 //
 
 dāsyakāmāstu kaivarttā śrutvā nṛpatiśāsanam /  
-ājagmuste rājakulaṃ śataśo 'tha sahasraśaḥ // Valc_2,23.17 //
+ājagmuste rājakulaṃ śataśo 'tha sahasraśaḥ // 2,23.17 //
 
 tān cābravīttato rājā galavastrakṛtāñjalīn /  
-vṛttirvo dīyate sevā gacchadhvaṃ vyavahāratām // Valc_2,23.18 //
+vṛttirvo dīyate sevā gacchadhvaṃ vyavahāratām // 2,23.18 //
 
 mahāmāṇḍalikaṃ kṛtvā tatasteṣāṃ mahattaraṃ /  
-maheśaṃ dakṣiṇāghāṭe prerayāmāsa pārthivaḥ // Valc_2,23.19 //
+maheśaṃ dakṣiṇāghāṭe prerayāmāsa pārthivaḥ // 2,23.19 //
 
 mālākārāḥ kumbhakārāḥ karmmārāśca tato 'nyadā /  
-yuktahastā galevastrāḥ purastasthurmahīkṣitaḥ // Valc_2,23.20 //
+yuktahastā galevastrāḥ purastasthurmahīkṣitaḥ // 2,23.20 //
 
 santuṣṭaḥ sevayā teṣāṃ vyājahāra vaco nṛpaḥ /  
-yūyaṃ satśūdravadgrahyā bhaveta vacanānmama // Valc_2,23.21 //
+yūyaṃ satśūdravadgrahyā bhaveta vacanānmama // 2,23.21 //
 
 aśucirvacanādyasya śucirbhavati mānavaḥ /  
-śuciścaivāśuciḥ samyak kathaṃ rājā na daivatam // Valc_2,23.22 //
+śuciścaivāśuciḥ samyak kathaṃ rājā na daivatam // 2,23.22 //
 
 kālena gacchatā rājā dāsānāṃ vyavasāyinaḥ /  
-brahmatvāccyāvayāmāsa brahmabandhūn sudurmmatīn // Valc_2,23.23 //
+brahmatvāccyāvayāmāsa brahmabandhūn sudurmmatīn // 2,23.23 //
 
 svasevāyāṃ niyuktaśca dhāvañcakre mahattaram /  
-ṭhakkuraṃ ca cakārāsau prasanno rājanāpitam // Valc_2,23.24 //
+ṭhakkuraṃ ca cakārāsau prasanno rājanāpitam // 2,23.24 //
 
-[[110]]  
 anāhatasvadharmmān sa vilokya vaṇijastataḥ /  
-ādiśat tān nṛpaḥ sarvvān yajñasūtrāṇi varjjitum // Valc_2,23.25 //
+ādiśat tān nṛpaḥ sarvvān yajñasūtrāṇi varjjitum // 2,23.25 //
 
 tyajantu yajñasūtrāṇi vaṇijo rāṣṭravāsinaḥ /  
-tyajedyo na sa daṇḍyaḥ syāt sevakānnṛpa ityaśāt // Valc_2,23.26 //
+tyajedyo na sa daṇḍyaḥ syāt sevakānnṛpa ityaśāt // 2,23.26 //
 
 āhatya ḍiṇḍimān bhṛtyā nagare nagare viśām /  
-rājājñāṃ ghoṣayāmāsuścatvareṣu ca vīthiṣu // Valc_2,23.27 //
+rājājñāṃ ghoṣayāmāsuścatvareṣu ca vīthiṣu // 2,23.27 //
 
 rājājñāmavajānanto dharmmabhītā mahājanāḥ /  
-tvaramāṇā diśo jagmuḥ sadārādiparicchadāḥ // Valc_2,23.28 //
+tvaramāṇā diśo jagmuḥ sadārādiparicchadāḥ // 2,23.28 //
 
 ayodhyāṃ prayayuḥ kecit kecinmudgagiriṃ tathā /  
-candramāyutaṃ pāṭlīñca tāmraliptīñca kecana // Valc_2,23.29 //
+candramāyutaṃ pāṭlīñca tāmraliptīñca kecana // 2,23.29 //
 
 tathodayaṃ puraṃ kecit kecinmānagaḍhaṃ yayuḥ,  
-vinītañca puraṃ kecicchriṅkhalāmapi kecana // Valc_2,23.30 //
+vinītañca puraṃ kecicchriṅkhalāmapi kecana // 2,23.30 //
 
 yena yātāstu te sarvve rājadaṇḍabhayārdditāḥ /  
-tatyajuryajñasūtrāṇi haimāni tāntavāṇi ca // Valc_2,23.31 //
+tatyajuryajñasūtrāṇi haimāni tāntavāṇi ca // 2,23.31 //
 
 tatrānehasi vallālo vilokya vyākulaṃ kulam /  
-brahmaṇāñca kṣatriyāṇāṃ mantrayāmāsa vaidikaiḥ // Valc_2,23.32 //
+brahmaṇāñca kṣatriyāṇāṃ mantrayāmāsa vaidikaiḥ // 2,23.32 //
 
 vivicya vījamāhātmyaṃ tataḥ saṃskārayaṃśca tān /  
-brahmatvaṃ kṣatriyatvañca kalpayāmāsa sa prabhuḥ // Valc_2,23.33 //
+brahmatvaṃ kṣatriyatvañca kalpayāmāsa sa prabhuḥ // 2,23.33 //
 
 ityāndabhaṭṭaprokte śaraṇadattīye vallālacarite jātīnāṃ pātanonnayanādināma trayoviṃśo 'dhyāyaḥ |
-
-[[112]]
 
 atha caturviṃśo 'dhyāyaḥ
 
 purā śrīrājavallālo vasan gauḍe purottame /  
-arhatāmanurūpāṇāmupācakre pṛthuprathaḥ // Valc_2,24.1 //
+arhatāmanurūpāṇāmupācakre pṛthuprathaḥ // 2,24.1 //
 
 kārayitvā maṭhaṃ saumyaṃ nyastacitraśilātalam /  
-pakveṣṭakāmayaṃ divyaṃ śayanāsanasaṃyutam // Valc_2,24.2 //
+pakveṣṭakāmayaṃ divyaṃ śayanāsanasaṃyutam // 2,24.2 //
 
 subhaumaṃ citraśālāḍhyam dṛḍhastambham manoharam /  
-nyastagranthādhārabhūtapratyagranāgadantakam // Valc_2,24.3 //
+nyastagranthādhārabhūtapratyagranāgadantakam // 2,24.3 //
 
 nānāpuṣpaphalālolaramyārāmavibhūṣitam /  
-atyacchasvādupānīya-sampannasalilāśayam // Valc_2,24.4 //
+atyacchasvādupānīya-sampannasalilāśayam // 2,24.4 //
 
 dvāravātāyanopetaṃ nānopaskarasaṃyutam /  
-sudhopaliptam śvetābham sadannādiprapūritam // Valc_2,24.5 //
+sudhopaliptam śvetābham sadannādiprapūritam // 2,24.5 //
 
 vyākhyānadhyānahomādipaṭhanasthalaśobhitam /  
-yatīnāṃ pathikānāñca vāsaveśmasamanvitam // Valc_2,24.6 //
+yatīnāṃ pathikānāñca vāsaveśmasamanvitam // 2,24.6 //
 
 guhyāpacarakairyuktaṃ pradyumneśvarasannidhau /  
-yoginaḥ śrīsiṃhagirervidhināsau nyavedayat // Valc_2,24.7 //
+yoginaḥ śrīsiṃhagirervidhināsau nyavedayat // 2,24.7 //
 
 kaupīnendhanavastrādivastūnāṃ prāptaye tathā /  
-pradadau vipulāṃ bhūmiṃ rājā śraddhāsamanvitaḥ // Valc_2,24.8 //
+pradadau vipulāṃ bhūmiṃ rājā śraddhāsamanvitaḥ // 2,24.8 //
 
 tataḥ sarvvaguṇotkarṣaśuddhabuddhirnṛpottamaḥ /  
-tāmrapaṭṭe kārayitvā śāsanaṃ paraśāsanaḥ // Valc_2,24.9 //
+tāmrapaṭṭe kārayitvā śāsanaṃ paraśāsanaḥ // 2,24.9 //
 
 suvarṇamuktikasyāntargrāmaṃ kāsārakaṃ dadau /  
-varṣavṛddhau mahārājo gautamānantaśarmmaṇe // Valc_2,24.10 //
+varṣavṛddhau mahārājo gautamānantaśarmmaṇe // 2,24.10 //
 
 upakṛptabhakṣyabhojyasarvvadhānyasamanvitam /  
-dāsadāsīsamāyuktaṃ sarvvopaskarasaṃyutam // Valc_2,24.11 //
+dāsadāsīsamāyuktaṃ sarvvopaskarasaṃyutam // 2,24.11 //
 
 sudhāvaliptaṃ sudṛḍhaṃ kapāṭārgalayantritam /  
-śubhapraveśaniṣkāśaṃ jālādipariśobhitam // Valc_2,24.12 //
+śubhapraveśaniṣkāśaṃ jālādipariśobhitam // 2,24.12 //
 
 evaṃvidhaṃ kārayitvā bahuśo bhavanaṃ nṛpaḥ /  
-dākṣiṇātyān tatasteṣu vāsayāmāsa bhūsurān // Valc_2,24.13 //
+dākṣiṇātyān tatasteṣu vāsayāmāsa bhūsurān // 2,24.13 //
 
 svarṇadānaṃ raupyadānaṃ godānañca dharāpatiḥ /  
-dānañca vividhañcakre nityanaimittikādikam // Valc_2,24.14 //
+dānañca vividhañcakre nityanaimittikādikam // 2,24.14 //
 
 nānopabhogānupabhuñjataḥ satpātreṣu dānaṃ dadataśca nityam /  
-jagāma kālaḥ sukhataḥ samāno bhūto na kaścidbhavitāsti cāsya // Valc_2,24.15 //
+jagāma kālaḥ sukhataḥ samāno bhūto na kaścidbhavitāsti cāsya // 2,24.15 //
 
-[[114]]  
 na yena bhuktāḥ sukhadāḥ subhogāḥ dānaṃ na dattaṃ dhaninārhatāñca /  
-avāpyate tena kaṭhoraghora duḥsahyaduḥkhamadhikaṃ paratra // Valc_2,24.16 //
+avāpyate tena kaṭhoraghora duḥsahyaduḥkhamadhikaṃ paratra // 2,24.16 //
 
 ityānandabhaṭṭaprokte vallālacarite dānavarmmānuṣṭhānaṃ nāma caturviṃśo 'dhyāyaḥ |
 
@@ -2943,236 +2874,215 @@ atha pañcaviṃśo 'dhyāyaḥ
 
 oṃnamaḥ śivāya /  
 ādityavarṇastamasaḥ parastāt hiraṇyagarbho jagadantarātmā /  
-tvatto 'sti jātaḥ puruṣaḥ purāṇaḥ tvatto 'pi vedā jaya deva deva // Valc_2,25.1 //
+tvatto 'sti jātaḥ puruṣaḥ purāṇaḥ tvatto 'pi vedā jaya deva deva // 2,25.1 //
 
 tvattaḥ prasūtā jagataḥ prasūtiḥ sarvvānubhūstvaṃ paramāṇubhūtaḥ /  
-anoraṇīyān mahato mahīyān ānandarupa jaya deva śambho // Valc_2,25.2 //
+anoraṇīyān mahato mahīyān ānandarupa jaya deva śambho // 2,25.2 //
 
 tvameva viṣṇuścaturānanastvam  
 tvameva rudro bhagavān maheśaḥ /  
 khaṃ brahma śūnyaṃ saguṇoguṇaśca  
-cinmātrarupo jaya deva sarvva // Valc_2,25.3 //
+cinmātrarupo jaya deva sarvva // 2,25.3 //
 
 ekorudrastvaṃ karoṣīha viśvam  
 tvaṃ pālayasyakhilaṃ viśvarūpam /  
 tvāmevānte nilayaṃ vindatīdam  
-vandāmahe jayadevādideva // Valc_2,25.4 //
+vandāmahe jayadevādideva // 2,25.4 //
 
-[[116]]
-
-pramuñcamāna amṛtasya dhārāṃ
-
+pramuñcamāna amṛtasya dhārāṃ  
 samehi tāpaṃ suramānuṣāṇām /  
-anantarupaṃ khalu bodhayanti
-
-tvāmeva vedā jaya viśvanātha // Valc_2,25.5 //
+anantarupaṃ khalu bodhayanti  
+tvāmeva vedā jaya viśvanātha // 2,25.5 //
 
 adhimuktivimuktipradaṃ bhavam  
 mahāmuniṃ brahmaparaṃ pavitram /  
 śirasā vandāmahe jagadgurum  
-svayambhavaṃ deva jaya lokanātha // Valc_2,25.6 //
+svayambhavaṃ deva jaya lokanātha // 2,25.6 //
 
 trātāsi dīptosi parāyaṇesi  
 nāthosi loke praṇato 'smi tubhyam /  
 vaidyottamastvaṃ khalu śalyaharttā  
-cikitsakastvaṃ jaya devadeva // Valc_2,25.7 //
+cikitsakastvaṃ jaya devadeva // 2,25.7 //
 
 amalaṃ vimalaṃ rajatādrinibham  
 bhavapārakāraṃ jagadarthakaram /  
 pañcadhā vimokṣavara cakṣuḥpradam  
-vandāmahe trinayanaṃ jaya deva // Valc_2,25.8 //
+vandāmahe trinayanaṃ jaya deva // 2,25.8 //
 
 sahasrapādākṣiśirobhiyuktam  
 sahasravāhuṃ parataḥ parastāt /  
 tvāṃ brahmapāraṃ praṇamāmi śambhum  
-pinākinaṃ tvāṃ jaya devadeva // Valc_2,25.9 //
+pinākinaṃ tvāṃ jaya devadeva // 2,25.9 //
 
 umādhavogrāya bhavodbhavāya  
 namāmi sarvvāya harāya tubhyam /  
 kālāya bhagāya prabhākarāya  
-sarvvātmane deva namaḥ śivāya // Valc_2,25.10 //
+sarvvātmane deva namaḥ śivāya // 2,25.10 //
 
 iti śrīmadānandabhaṭṭaprokte vallālacarite kālidāsanandilikhita-śrījayamaṅgalagāthā-kīrttanaṃ nāma pañcaviṃśo 'dhyāyaḥ |
-
-[[118]]
 
 atha ṣaḍviṃśo 'dhyāyaḥ
 
 atha nirvvāsitaḥ pūrvvaṃ gaṇairdharmmagiriḥ saha |  
-vṛttihīno yayau dūraṃ deśāddeśāntaraṃ bhraman // Valc_2,26.1 //
+vṛttihīno yayau dūraṃ deśāddeśāntaraṃ bhraman // 2,26.1 //
 
 rājājñayā kṛtaṃ dhyāyannavamānaṃ ca pīḍanam /  
-svasya bhraṣṭādhikārañca na lebhe nirvṛtiṃ giriḥ // Valc_2,26.2 //
+svasya bhraṣṭādhikārañca na lebhe nirvṛtiṃ giriḥ // 2,26.2 //
 
 vairasyāntaṃ cintayāna āvarttya vatsarān tataḥ /  
-vāyādumbaṃ dadarśāsau mleccheśaṃ svagaṇairvṛtam // Valc_2,26.3 //
+vāyādumbaṃ dadarśāsau mleccheśaṃ svagaṇairvṛtam // 2,26.3 //
 
 vallāladhanaratnānāṃ utthāpya paṇanāt sa tam /  
-mleccheśaṃ niśi tat sainyairnyaruṇadvikramaṃ puram // Valc_2,26.4 //
+mleccheśaṃ niśi tat sainyairnyaruṇadvikramaṃ puram // 2,26.4 //
 
 dhūmravarṇo dhanurddhārī dhanuṣmāniva vāridaḥ /  
-vāyādumbaḥ sainyamadhye jagarja ca lalampha ca // Valc_2,26.5 //
+vāyādumbaḥ sainyamadhye jagarja ca lalampha ca // 2,26.5 //
 
 kuddālaparaśugrāhaṃ kurdanormmimahāsvanam /  
-aṭṭahāsavārihāsaṃ tatsainyaṃ sāgarāyate // Valc_2,26.6 //
+aṭṭahāsavārihāsaṃ tatsainyaṃ sāgarāyate // 2,26.6 //
 
 padghātaiḥ kampayan pṛthvīṃ huṅkāraiśca diśo daśa /  
-nādayan pañcasāhasraṃ mlecchasainyaṃ nanartta ha // Valc_2,26.7 //
+nādayan pañcasāhasraṃ mlecchasainyaṃ nanartta ha // 2,26.7 //
 
 atha bhogasukhācchanno rājāntaḥpuramadhyagaḥ /  
-kāle 'viditavṛttāntaścirāya pratyabudhyata // Valc_2,26.8 //
+kāle 'viditavṛttāntaścirāya pratyabudhyata // 2,26.8 //
 
 prabhāte pārthivaḥ śrutvā mahāhalahalāravam /  
-kāntābhujalatāṃ hitvā jagrāhāsilatāṃ tadā // Valc_2,26.9 //
+kāntābhujalatāṃ hitvā jagrāhāsilatāṃ tadā // 2,26.9 //
 
 aśodhitāmbuparikhāñcāṭṭayantravivarjjitām /  
-cintayan puramātmānamamaṃsta nihataṃ nṛpaḥ // Valc_2,26.10 //
+cintayan puramātmānamamaṃsta nihataṃ nṛpaḥ // 2,26.10 //
 
 tato vilokya rājānaṃ yuddhayātrāsamudyatam /  
-sarvvā rājasīmantinyo vāṣpākulavilocanāḥ // Valc_2,26.11 //
+sarvvā rājasīmantinyo vāṣpākulavilocanāḥ // 2,26.11 //
 
 śilādevī ca padmākṣī subhagā hemamālikā /  
 sonadevā ca caṇḍelī tamupetya vabhāṣire /  
-mābhūdabhadraṃ yuddhe 'smin bhadrābhadraṃ bhavedyadi // Valc_2,26.12 //
+mābhūdabhadraṃ yuddhe 'smin bhadrābhadraṃ bhavedyadi // 2,26.12 //
 
 anāthāḥ kiṃ kariṣyāmo vada nātha tadāvalāḥ /  
-tacchratvā vacanaṃ tāsāṃ rājā vāṣpāvilekṣaṇaḥ // Valc_2,26.13 //
+tacchratvā vacanaṃ tāsāṃ rājā vāṣpāvilekṣaṇaḥ // 2,26.13 //
 
 pariṣyajya kramāttāśca cumbitvā vadaneṣu ca /  
-pratyūce mukhapadmāni tāsāṃ paśyan mahīpatiḥ // Valc_2,26.14 //
+pratyūce mukhapadmāni tāsāṃ paśyan mahīpatiḥ // 2,26.14 //
 
 pārāvatadvayaṃ yāti preyasyaḥ samarāṅgaṇam /  
-yadi tau pratyāgacchetām khagau prāvṛttikāviva // Valc_2,26.15 //
+yadi tau pratyāgacchetām khagau prāvṛttikāviva // 2,26.15 //
 
 tadānīṃ jñāsyathāsmākaṃ raṇakṣetre parājayam /  
 rakṣitaṃ vo satīdharmmaṃ yavanebhyo varānanāḥ /  
-vahniṃ prajvālayiṣyanti bhṛtyā dattājñayā mayā // Valc_2,26.16 //
+vahniṃ prajvālayiṣyanti bhṛtyā dattājñayā mayā // 2,26.16 //
 
 ityuktā punarāliṅgya cumbitvā ca punaḥ punaḥ /  
-sannaddho yuddhayātrāṃ sa cakāra svavalairvṛtaḥ // Valc_2,26.17 //
+sannaddho yuddhayātrāṃ sa cakāra svavalairvṛtaḥ // 2,26.17 //
 
 tasyābhiṣeṇanaṃ reje nānāpraharaṇāyutam /  
-hastyārohairaśvavārai rathibhiśca padātibhiḥ // Valc_2,26.18 //
+hastyārohairaśvavārai rathibhiśca padātibhiḥ // 2,26.18 //
 
-[[120]]  
 tatobhūttumulaṃ yuddhaṃ mlecchakṣayakaraṃ mahat /  
-hatāhatayoddhṛvargaraktaplāvitabhūtalam // Valc_2,26.19 //
+hatāhatayoddhṛvargaraktaplāvitabhūtalam // 2,26.19 //
 
 jajaṃ naṣṭabalaṃ tatra vāyādumbam mahāvalam /  
-rurodha kṣmāpatiryuddhe śrīrāma iva rāvaṇam // Valc_2,26.20 //
+rurodha kṣmāpatiryuddhe śrīrāma iva rāvaṇam // 2,26.20 //
 
 tatastarasā vikramya śīghrahasto mahīpatiḥ /  
-mastakaṃ tasya ciccheda namūceriva vāsavaḥ // Valc_2,26.21 //
+mastakaṃ tasya ciccheda namūceriva vāsavaḥ // 2,26.21 //
 
 jayaśrīrvarayāmāsa dāmahastā nṛpaṃ yadā /  
-dāmahastāstadā dumbamavadhnan yamakiṅkarāḥ // Valc_2,26.22 //
+dāmahastāstadā dumbamavadhnan yamakiṅkarāḥ // 2,26.22 //
 
 kāle tasmin bhāgyadoṣāt piñjarānniḥsṛtau khagau /  
-unmaktau kenacidvā cet rāmapālapuraṃ gatau // Valc_2,26.23 //
+unmaktau kenacidvā cet rāmapālapuraṃ gatau // 2,26.23 //
 
 tatra pārāvatau dṛṣṭvā yamadūtāvivāgatau /  
-sarvvā jvaladvahnikuṇḍe peturnṛpatiyoṣitaḥ // Valc_2,26.24 //
+sarvvā jvaladvahnikuṇḍe peturnṛpatiyoṣitaḥ // 2,26.24 //
 
 iti vallālacarite śrīmadānandabhaṭṭakṛtaṃ khilavallālacaritaṃ nāma ṣaḍvaviṃśo 'dhyāyaḥ |
 
 atha saptaviṃśo 'dhyāyaḥ
 
 piñjaraṃ śūnyamālakṣya raṇakṣetre mahīpatiḥ /  
-atyantamaśubhāśaṅkī tvarayā sa parāvṛtat // Valc_2,27.1 //
+atyantamaśubhāśaṅkī tvarayā sa parāvṛtat // 2,27.1 //
 
 vahnidhvajaṃ paśyamāno dūrataḥ paramākulaḥ /  
-tataḥ svaṃ prāviśadveśma sarvvanāśaṃ vilokitum // Valc_2,27.2 //
+tataḥ svaṃ prāviśadveśma sarvvanāśaṃ vilokitum // 2,27.2 //
 
 dṛṣṭvārddhadagdhā jvalane svapatnī rummattarūpo nitarāṃ babhūva /  
-nivāryyamānopi janaiḥ prayatnāt papāta rājā jvaladagnikuṇḍe // Valc_2,27.3 //
+nivāryyamānopi janaiḥ prayatnāt papāta rājā jvaladagnikuṇḍe // 2,27.3 //
 
 sahasre 'ṣṭaviṃśayute śakābde pṛthivīpatiḥ /  
-strībhiḥ sārddhaṃ mahābhāga utpapāta divaṃ prati // Valc_2,27.4 //
+strībhiḥ sārddhaṃ mahābhāga utpapāta divaṃ prati // 2,27.4 //
 
 śrūyate 'tra pravacanaṃ pāramyaryyakramāgatam /  
-vallālo 'nuyayau yuddhe pitaraṃ śauryyaśālinam // Valc_2,27.5 //
+vallālo 'nuyayau yuddhe pitaraṃ śauryyaśālinam // 2,27.5 //
 
 mithilāyāṃ sthitastatra kaścidyogī dhṛtavrataḥ /  
-vallālo yuddhayātrāyāṃ tarasā tamalaṅghayat // Valc_2,27.6 //
+vallālo yuddhayātrāyāṃ tarasā tamalaṅghayat // 2,27.6 //
 
-[[122]]  
 aśvapādenābhihato vallālamaśapanmuniḥ /  
-sakalatro vahnikuṇḍe patitvā tvaṃ mariṣyasi // Valc_2,27.7 //
+sakalatro vahnikuṇḍe patitvā tvaṃ mariṣyasi // 2,27.7 //
 
 tat smṛtvā brahmaśāpaṃ sa vijayaṃ labdhavānapi /  
-cintayāmāsa manasi mṛtyukāla upasthitaḥ // Valc_2,27.8 //
+cintayāmāsa manasi mṛtyukāla upasthitaḥ // 2,27.8 //
 
 tenaiva vivaśo rājā dhruvaṃ jvalanamāviśat /  
-brahmaśāpādṛte naiva vipattirbhavedīdṛśī // Valc_2,27.9 //
+brahmaśāpādṛte naiva vipattirbhavedīdṛśī // 2,27.9 //
 
 sa brahmadaṇḍena purā hato 'bhūt dāraiśca sārddhamavanīśvaraḥ saḥ /  
-kapotapratyāgamanañca mṛtyau rājñaśca śoko na hi mukhyahetuḥ // Valc_2,27.10 //
+kapotapratyāgamanañca mṛtyau rājñaśca śoko na hi mukhyahetuḥ // 2,27.10 //
 
 rājan jānāsi bhadraṃ te iyaṃ śivajalā śubhā /  
-kīrttiśeṣaṃ gatavataḥ kīrttiṃ vadati dīrghikā // Valc_2,27*.1 //
+kīrttiśeṣaṃ gatavataḥ kīrttiṃ vadati dīrghikā // 2,27\*.1 //
 
 [[verse number jumps from "1" to "4"]]
 
 rājño vinaṣṭīkṛtakīrttijāte gavāśanaiḥ kālavaśācca pāpaḥ /  
-kīrttyānayāsāviva vidyamānaḥ hāhā gataḥ kvāvanināthavaṃśaḥ // Valc_2,27*.4 //
+kīrttyānayāsāviva vidyamānaḥ hāhā gataḥ kvāvanināthavaṃśaḥ // 2,27\*.4 //
 
 ānandabhaṭṭakavinā kalitaṃ prayatnairvyāsāsyapaṅkajaviniḥsṛtavāgupetam /  
-vallālarājacaritam navacandrarūpaṃ sallokahṛtkumudinīṃ vikasīkarotu // Valc_2,27*.5 //
+vallālarājacaritam navacandrarūpaṃ sallokahṛtkumudinīṃ vikasīkarotu // 2,27\*.5 //
 
 yadvyāhṛtaṃ bhaṭṭapādairuktaṃ yaccānyasūribhiḥ /  
-tattadrājacaritre 'smin vāllāle prakaṭīkṛtam // Valc_2,27*.6 //
+tattadrājacaritre 'smin vāllāle prakaṭīkṛtam // 2,27\*.6 //
 
 nirbrāhmaṇeyaṃ pṛyivī subhaumena kṛteti yat /  
-uktaṃ tattu rājabhayāditi manyāmahe vayam // Valc_2,27*.7 //
+uktaṃ tattu rājabhayāditi manyāmahe vayam // 2,27\*.7 //
 
 tattu krīḍārthamathavā bhaṭṭapādairudāhṛtam /  
-madhye vyāsapurāṇasya bhavedvā tannirarthakam // Valc_2,27*.8 //
+madhye vyāsapurāṇasya bhavedvā tannirarthakam // 2,27\*.8 //
 
 niḥkṣatriyeyaṃ vasudhā bhārgaveṇa kṛtā purā /  
-evaṃ hi bhārate prāha svayaṃ vyāso mahāmuniḥ // Valc_2,27*.9 //
+evaṃ hi bhārate prāha svayaṃ vyāso mahāmuniḥ // 2,27\*.9 //
 
 kṣatrāyāṃ brāhmaṇācchetrī rājaputro ya ucyate /  
-suvarṇā nopanayanādvaṇijo vrātyatāṃ gatāḥ // Valc_2,27*.10 //
+suvarṇā nopanayanādvaṇijo vrātyatāṃ gatāḥ // 2,27\*.10 //
 
 gopo mālī ca tāmbalī kāṃsāratantriśaṃkhikāḥ /  
-kulālaḥ karmmakāraśca nāpito nava śāyakāḥ // Valc_2,27*.11 //
+kulālaḥ karmmakāraśca nāpito nava śāyakāḥ // 2,27\*.11 //
 
 tailiko gāndhiko vaidyaḥ satśūdrāśca prakīrttitāḥ /  
-satśūdrānāntu sarvveṣāṃ kāyastha uttamaḥ smṛtaḥ // Valc_2,27*.12 //
+satśūdrānāntu sarvveṣāṃ kāyastha uttamaḥ smṛtaḥ // 2,27\*.12 //
 
-viṣṇupādodbhavā gaṅgā punāti bhuvanatrayaṃ
-
-śataṃ jīva mahārāja tasyāḥ sahajavaṃśaja // Valc_2,27*.13 //
+viṣṇupādodbhavā gaṅgā punāti bhuvanatrayaṃ śataṃ jīva mahārāja tasyāḥ sahajavaṃśaja // 2,27\*.13 //
 
 yadyat priyatamaṃ loke yasmiṃśca ramate manaḥ /  
-tattadacyutamuddiśya viprebhyaḥ pratipādaya // Valc_2,27*.14 //
+tattadacyutamuddiśya viprebhyaḥ pratipādaya // 2,27\*.14 //
 
 navadvīpapateḥ śrīmadbuddhimantasya bhūbhujaḥ /  
-sabhāsīnasya sadbuddheragre paṭhanapūrvvakam // Valc_2,27*.15 //
+sabhāsīnasya sadbuddheragre paṭhanapūrvvakam // 2,27\*.15 //
 
 śāke caturddaśaśate manuṣyaradanāyute /  
-pauṣaśukladvitīyāyāṃ tajjanmatithivāsare // Valc_2,27*.16 //
+pauṣaśukladvitīyāyāṃ tajjanmatithivāsare // 2,27\*.16 //
 
-[[124]]  
 ānandabhaṭṭaviduṣā vidagdhakulavedhasā /  
-vallālacaritaṃ tasmai mayā dattaṃ sahāśiṣā // Valc_2,27*.17 //
+vallālacaritaṃ tasmai mayā dattaṃ sahāśiṣā // 2,27\*.17 //
 
 yasyedaṃ vidyate gehe vallālacaritaṃ śubham /  
-iha puṇyaṃ sa labhate paratra ca parāṃ gatim // Valc_2,27*.18 //
+iha puṇyaṃ sa labhate paratra ca parāṃ gatim // 2,27\*.18 //
 
 iti dākṣiṇātyadrāviḍaśrīmadanantabhaṭṭavaṃśodbhavaśrīmadānandabhaṭṭamahāmahopādhyāyakṛtakhilavallālacaritaṃ samāptamiti /
 
-[colophon in MS ka:]
-
-gurave namaḥ |  
-śubhamastu śakābdāḥ 1629 |  
-kāmadevacakravarttiṇaḥ ātmaja
-
-śrīlakṣmīnārāyaṇadevaśarmaṇaḥ svākṣaram |  
-śrīrāmajīvanarāyasya svīyapustakamiti |  
-sāhāraṃdevapañcatvābde samāptaścāyaṃ granthaḥ |  
-śrīkṛṣṇāya namaḥ śrīrastu mayi lekhake |  
-gaurīśo jayati |
+[colophon in MS ka:] gurave namaḥ | śubhamastu śakābdāḥ 1629 | kāmadevacakravarttiṇaḥ ātmaja śrīlakṣmīnārāyaṇadevaśarmaṇaḥ svākṣaram | śrīrāmajīvanarāyasya svīyapustakamiti | sāhāraṃdevapañcatvābde samāptaścāyaṃ granthaḥ | śrīkṛṣṇāya namaḥ śrīrastu mayi lekhake | gaurīśo jayati |
 
 [colophon in MS kha:]  
 nāmānyathā yadi punaśca kaścin mithyānuvādaṃ harate ca pustim /  
@@ -3187,5 +3097,4 @@ nāmnā prakīrttayellokaḥ śrīmān muralīdharaḥ //
 bhādre māsi site pakṣe ekādaśyāṃ budhavāsare /  
 likhitantu idaṃ yatnāt vallālacaritaṃ śubham //
 
-śrīśrīyugādyāyai namo 'stu satataṃ mama |  
-śrīmuralīdharadevaśarmmaṇaḥ pustakamidam |
+śrīśrīyugādyāyai namo 'stu satataṃ mama | śrīmuralīdharadevaśarmmaṇaḥ pustakamidam |

@@ -3,21 +3,18 @@ title: Sekoddeśa
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
+script: iast
 language: sa
 gretil_id: sa_nAropa-sekoddeza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAropa-sekoddeza.xml
 author: Nāropa
-source_edition: 'Raniero Gnoli in: Orofino, Giacomella: Sekoddeśa : a critical edition
-  of the Tibetan translations, with an appendix by Raniero Gnoli "On the Sanskrit
-  text". Roma : Ist. Italiano per il Medio ed Estremo Oriente, 1994 (Serie orientale
-  Roma, 72)'
+source_edition: 'Raniero Gnoli in: Orofino, Giacomella: Sekoddeśa : a critical edition of the Tibetan translations, with an appendix by Raniero Gnoli "On the Sanskrit text". Roma : Ist. Italiano per il Medio ed Estremo Oriente, 1994 (Serie orientale Roma, 72)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
-licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-  4.0 International License.
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
@@ -30,526 +27,526 @@ om namaḥ kālacakrāya
 
 sucandra āha -  
 sekaḥ saptavidhaḥ śāstastrividho 'nuttarastathā /  
-laukikottarasiddhyarthaṃ saṃkṣepāt kathayasva me // Sekod_1 //
+laukikottarasiddhyarthaṃ saṃkṣepāt kathayasva me // 1 //
 
 bhagavānāha -  
 śṛṇu sucandra sekārthaṃ saptadhā trividhaṃ param /  
-nāḍīsaṃcāramāyāmamuddeśāt kathayāmi te // Sekoddeśa_2 //
+nāḍīsaṃcāramāyāmamuddeśāt kathayāmi te // 2 //
 
 uddeśastrividhastantre nirdeśastrividho bhavet /  
-pratyuddeśo mahoddeśaḥ pratinirdeśako 'paraḥ // Sekoddeśa_3 //
+pratyuddeśo mahoddeśaḥ pratinirdeśako 'paraḥ // 3 //
 
 uddeśa eva nirdeśastantrasaṃgītirucyate /  
-pratyuddeśaśca nirdeśaḥ pañjikā padabhañjikā // Sekoddeśa_4 //
+pratyuddeśaśca nirdeśaḥ pañjikā padabhañjikā // 4 //
 
 mahoddeśaśca nirdeśaṣṭīkā sarvārthasūcikā /  
-abhijñālābhibhiḥ sā tu kartavyā naiva paṇḍitaiḥ // Sekoddeśa_5 //
+abhijñālābhibhiḥ sā tu kartavyā naiva paṇḍitaiḥ // 5 //
 
 evaṃ ṣaṭkoṭibhiḥ śuddhaṃ vajrayogaiścaturvidhaiḥ /  
-catuḥsambodhibhiḥ skandhadhātvāyatanaṣaṭkulaiḥ // Sekoddeśa_6 //
+catuḥsambodhibhiḥ skandhadhātvāyatanaṣaṭkulaiḥ // 6 //
 
 paṭalaiḥ pañcabhiḥ śuddhaṃ lokadhātvādikairmataiḥ /  
-satyābhyāmādibuddhaṃ syāt kālacakrābhidhānakam // Sekoddeśa_7 //
+satyābhyāmādibuddhaṃ syāt kālacakrābhidhānakam // 7 //
 
 ādau saptābhiṣeko yo bālānāmavatāraṇam /  
-trividho lokasaṃvṛtyā caturthaḥ paramārthataḥ // Sekoddeśa_8 //
+trividho lokasaṃvṛtyā caturthaḥ paramārthataḥ // 8 //
 
 satyadvayena dharmāṇāṃ deśanā vajriṇo mama /  
-lokasaṃvṛtisatyena satyena paramārthataḥ // Sekoddeśa_9 //
+lokasaṃvṛtisatyena satyena paramārthataḥ // 9 //
 
 udakaṃ mukuṭaḥ paṭṭo vajraghaṇṭā mahāvratam /  
-nāmānujñāsamāyuktaḥ sekaḥ saptavidho nṛpa // Sekoddeśa_10 //
+nāmānujñāsamāyuktaḥ sekaḥ saptavidho nṛpa // 10 //
 
 kāyavākcittasaṃśuddhirabhiṣekadvayaṃ dvayam /  
-anujñā jñānaśuddhiḥ syādanyā dhātvādiśuddhitaḥ // Sekoddeśa_11 //
+anujñā jñānaśuddhiḥ syādanyā dhātvādiśuddhitaḥ // 11 //
 
 udakaṃ dhātusaṃśuddhirmaulī skandhaviśodhanam /  
-paṭṭaḥ pāramitāśuddhirvajraghaṇṭā mahākṣaram // Sekoddeśa_12 //
+paṭṭaḥ pāramitāśuddhirvajraghaṇṭā mahākṣaram // 12 //
 
 buddhabhāṣā na vicchinnā arkendvekatraśodhanam /  
-viṣayendriyasaṃśuddhiḥ syādvajravratamacyutam // Sekoddeśa_13 //
+viṣayendriyasaṃśuddhiḥ syādvajravratamacyutam // 13 //
 
 nāma maitryādiśuddhiḥ syādanujñā buddhaśodhanam /  
-ete sapta sekā deyā vartayitvā tu maṇḍalam // Sekoddeśa_14 //
+ete sapta sekā deyā vartayitvā tu maṇḍalam // 14 //
 
 kumbho guhyābhiṣekaśca prajñājñānābhidhānakaḥ /  
-punareva mahāprajñā tasyā jñānābhidhānakaḥ // Sekoddeśa_15 //
+punareva mahāprajñā tasyā jñānābhidhānakaḥ // 15 //
 
 kṣaraḥ kṣarastataḥ spando niḥspandaśca tato 'paraḥ /  
-kāyavākcittasaṃśuddhyā abhiṣekatrayaṃ kramāt // Sekoddeśa_16 //
+kāyavākcittasaṃśuddhyā abhiṣekatrayaṃ kramāt // 16 //
 
 caturtho jñānasaṃśuddhiḥ kāyavākcittaśodhakaḥ /  
-bālaḥ prauḍhastathā vṛddhaścaturthastu prajāpatiḥ // Sekoddeśa_17 //
+bālaḥ prauḍhastathā vṛddhaścaturthastu prajāpatiḥ // 17 //
 
 prajñāstanāṅgasaṃsparśād bodhicittacyutaṃ sukham /  
-payodharābhiṣiktaḥ sa bālaḥ prāptaṃ yataḥ sukham // Sekoddeśa_18 //
+payodharābhiṣiktaḥ sa bālaḥ prāptaṃ yataḥ sukham // 18 //
 
 guhyāsphālāccirājjātaṃ bodhicittacyutaṃ sukham /  
-prauḍho guhyābhiṣiktaḥ sa guhyāt prāptaṃ yataḥ sukham // Sekoddeśa_19 //
+prauḍho guhyābhiṣiktaḥ sa guhyāt prāptaṃ yataḥ sukham // 19 //
 
 guhyāsphālāccirājjātaṃ vajrāgre spandataḥ sukham /  
-prajñājñānābhiṣiktaḥ sa vṛddhaḥ spandaṃ gato yataḥ // Sekoddeśa_20 //
+prajñājñānābhiṣiktaḥ sa vṛddhaḥ spandaṃ gato yataḥ // 20 //
 
 mahāmudrānurāgādyajjātaṃ niḥspandataḥ sukham /  
-mahāprajñābhiṣiktaḥ sa yato niḥspandatāṃ gataḥ // Sekoddeśa_21 //
+mahāprajñābhiṣiktaḥ sa yato niḥspandatāṃ gataḥ // 21 //
 
 prajāpatiḥ sa vijñeyo janakaḥ sarvatāyinām /  
-vajrasattvo mahāsattvo bodhisattvo 'dvayo 'kṣaraḥ // Sekoddeśa_22 //
+vajrasattvo mahāsattvo bodhisattvo 'dvayo 'kṣaraḥ // 22 //
 
 asau samayasattvaḥ syādvajrayogaścaturvidhaḥ /  
-kālacakra iha khyāto yogināṃ muktidāyakaḥ // Sekoddeśa_23 //
+kālacakra iha khyāto yogināṃ muktidāyakaḥ // 23 //
 
 asyaiva sādhanaṃ kuryāt pratibhāsairacintitaiḥ /  
-dhūmādibhirnimittaistaiḥ prajñābimbairnabhaḥsamaiḥ // Sekoddeśa_24 //
+dhūmādibhirnimittaistaiḥ prajñābimbairnabhaḥsamaiḥ // 24 //
 
 astināstivyatikrāntaiḥ pratyayārthaiḥ svacetasaḥ /  
-paramāṇurajaḥsaṃdohaiḥ sarvataḥ parivarjitaiḥ // Sekoddeśa_25 //
+paramāṇurajaḥsaṃdohaiḥ sarvataḥ parivarjitaiḥ // 25 //
 
 dhūmamarīcikhadyotadīpajvālendubhāskaraiḥ /  
-tamaḥ kalā mahābindurviśvabimbaṃ prabhāsvaram // Sekoddeśa_26 //
+tamaḥ kalā mahābindurviśvabimbaṃ prabhāsvaram // 26 //
 
 pihitāpihitanetrābhyāṃ śūnye yannānukalpitam /  
-dṛśyate svapnavad bimbaṃ tad bimbaṃ bhāvayet sadā // Sekoddeśa_27 //
+dṛśyate svapnavad bimbaṃ tad bimbaṃ bhāvayet sadā // 27 //
 
 abhāve bhāvanā bimbe yogināṃ sā na bhāvanā /  
-bhāvo 'bhāvo na cittasya bimbe 'kalpitadarśanāt // Sekoddeśa_28 //
+bhāvo 'bhāvo na cittasya bimbe 'kalpitadarśanāt // 28 //
 
 pratisenāṃ yathādarśe kumārī paśyedavastujām /  
-atītānāgataṃ dharmaṃ tattvayogyambare tathā // Sekoddeśa_29 //
+atītānāgataṃ dharmaṃ tattvayogyambare tathā // 29 //
 
 asyā bhāvo na bhāvaḥ syādvastuśūnyārthadarśanāt /  
-vastuno 'bhāvato 'rtho 'sti māyāsvapnendrajālavat // Sekoddeśa_30 //
+vastuno 'bhāvato 'rtho 'sti māyāsvapnendrajālavat // 30 //
 
 asati dharmiṇi hyeṣa dharmotpādaḥ pradṛśyate /  
-cintāmaṇirivānantasattvāśāparipūrakaḥ // Sekoddeśa_31 //
+cintāmaṇirivānantasattvāśāparipūrakaḥ // 31 //
 
 adṛṣṭaṃ pratisenāyāṃ kumārī caurādi paśyati /  
-tat prādeśikanetrābhyāṃ gatvā paśyanti sādhakāḥ // Sekoddeśa_32 //
+tat prādeśikanetrābhyāṃ gatvā paśyanti sādhakāḥ // 32 //
 
 yadi paśyati sadrūpaṃ svamukhaṃ kiṃ na paśyati /  
-yadi paśyatyasadrūpaṃ śaśaśṛṅgaṃ kathaṃ na ca // Sekoddeśa_33 //
+yadi paśyatyasadrūpaṃ śaśaśṛṅgaṃ kathaṃ na ca // 33 //
 
 na paśyatyanyacakṣurbhyāṃ svacakṣurbhyāṃ na paśyati /  
-dṛśyamānamajātaṃ tat kumāryā jātakaṃ yathā // Sekoddeśa_34 //
+dṛśyamānamajātaṃ tat kumāryā jātakaṃ yathā // 34 //
 
 dṛṣṭe bimbe tataḥ kuryāt prāṇāyāmaṃ nirantaram /  
-urdhvādhastriṣu nāḍīṣu kāyavākcittarodhanāt // Sekoddeśa_35 //
+urdhvādhastriṣu nāḍīṣu kāyavākcittarodhanāt // 35 //
 
 candrārkarāhuviṇmūtraśukramārgapravāhiṣu /  
-toyāgniśūnyabhūvāyujñānadhātukajātiṣu // Sekoddeśa_36 //
+toyāgniśūnyabhūvāyujñānadhātukajātiṣu // 36 //
 
 candrasūryataminyo yāḥ kāyavākcittanāḍikāḥ /  
-viṇmūtraśukravāhinyaḥ prāṇe 'pāne krameṇa tāḥ // Sekoddeśa_37 //
+viṇmūtraśukravāhinyaḥ prāṇe 'pāne krameṇa tāḥ // 37 //
 
 *candraḥ kāya* upāyasya prajñāyā vāgdivākaraḥ /  
-prajñākāyastu viṇ*nāḍī virbhorvāṅmūtravā*hinī // Sekoddeśa_38 //
+prajñākāyastu viṇ*nāḍī virbhorvāṅmūtravā*hinī // 38 //
 
 urdhvādhaścittanāḍyau dve taminīśukravāhinyau /  
-taminī cittamupāyasya prajñāyāḥ śukravāhinī // Sekoddeśa_39 //
+taminī cittamupāyasya prajñāyāḥ śukravāhinī // 39 //
 
 ūrdhvādhaḥ ṣaṭkulaṃ hyetat kāyavākcittayogataḥ /  
-prajñopāyāṅgabhāvena saṃsthitaṃ sarvadehinām // Sekoddeśa_40 //
+prajñopāyāṅgabhāvena saṃsthitaṃ sarvadehinām // 40 //
 
-ariṣṭaṃ kāyavāṅnāḍyorūrdhvā*dho '*dhikamārutaiḥ /  
-taminīśukravāhinyorutpattimaraṇasthitiḥ // Sekoddeśa_41 //
+ariṣṭaṃ kāyavāṅnāḍyorūrdhvā*dho* 'dhikamārutaiḥ /  
+taminīśukravāhinyorutpattimaraṇasthitiḥ // 41 //
 
 utpāde mṛtyukāle ca maithune śukravāhinī /  
-taminī ca vahatyūrdhve saṃkrāntau viṣuve raveḥ // Sekoddeśa_42 //
+taminī ca vahatyūrdhve saṃkrāntau viṣuve raveḥ // 42 //
 
 lagnodayābhisaṃdhau ca viṣuvaṃ vahati madhye /  
-*ṣaṭpañcāśat*sapādañca śvāsocchvāsaṃ narādhipa // Sekoddeśa_43 //
+*ṣaṭpañcāśat*sapādañca śvāsocchvāsaṃ narādhipa // 43 //
 
 adhikān pañcasaptatyā ṣaṭśatāṃśca divāniśam /  
-ekaviṃśatsahasrāṃśca ṣaṭśatairadhikāṃśca yān // Sekoddeśa_44 //
+ekaviṃśatsahasrāṃśca ṣaṭśatairadhikāṃśca yān // 44 //
 
 vāmā ca dakṣiṇā nāḍī vahatyūnānanena tān /  
-satripakṣitrivarṣāṇi śatavarṣe hi madhyamā // Sekoddeśa_45 //
+satripakṣitrivarṣāṇi śatavarṣe hi madhyamā // 45 //
 
 vāmā savyordhve candrārkau lalaneḍā piṅgalāparā /  
-toyatejaḥsvabhāvinyau padmadhṛgratnadhṛṅmate // Sekoddeśa_46 //
+toyatejaḥsvabhāvinyau padmadhṛgratnadhṛṅmate // 46 //
 
 adho viṇmūtravāhinyau pṛthvīvāyusvarūpake /  
-madhyanāḍī ca vāmā ca*cakradhṛk khaḍgadhṛṅmate* // Sekoddeśa_47 //
+madhyanāḍī ca vāmā ca*cakradhṛk khaḍgadhṛṅmate* // 47 //
 
 ūrdhvādho madhyamā savyā rāhuśukrapravāhinī /  
-śūnya*jñānasvabhā*vinyau vajradhṛgvajradhṛṅmate // Sekoddeśa_48 //
+śūnya*jñānasvabhā*vinyau vajradhṛgvajradhṛṅmate // 48 //
 
 viṇnāḍī candramārgeṇa raviṇā mūtravāhinī /  
-jātau mṛtyau viṣuve rāge rāhuṇā śukravāhinī // Sekoddeśa_49 //
+jātau mṛtyau viṣuve rāge rāhuṇā śukravāhinī // 49 //
 
 yā nābhyūrdhve 'vadhūtī sā suṣumnā tamovāhinī /  
-yādhaḥ khagamukhā sā ca śaṅkhinī śukravāhinī // Sekoddeśa_50 //
+yādhaḥ khagamukhā sā ca śaṅkhinī śukravāhinī // 50 //
 
 nābhyabje hṛdaye kaṇṭhe lalāṭoṣṇīṣapaṅkaje /  
-bhūtoyāgnimarucchūnyaṃ saṃhāreṇa pravāhinī // Sekoddeśa_51 //
+bhūtoyāgnimarucchūnyaṃ saṃhāreṇa pravāhinī // 51 //
 
 nirgacchantī viśantī*sā*sṛṣṭinā viśati kṣitau /  
-karṇikāt karṇikāmadhye 'vadhūtyā gatirāgatiḥ // Sekoddeśa_52 //
+karṇikāt karṇikāmadhye 'vadhūtyā gatirāgatiḥ // 52 //
 
 nābhau guhye ca maṇyabje kāyavākcittavāhinī /  
-nirgacchantī viśantī sā saṃhārasṛṣṭirūpiṇī // Sekoddeśa_53 //
+nirgacchantī viśantī sā saṃhārasṛṣṭirūpiṇī // 53 //
 
 śaṅkhinī sarvajantūnāmapānānilavāhikā /  
-eṣā strīṇāṃ sukhācchukraṃ ṛtau raktapravāhinī // Sekoddeśa_54 //
+eṣā strīṇāṃ sukhācchukraṃ ṛtau raktapravāhinī // 54 //
 
 prajñopāyāṅgabhāvena ūrdhve savyāvasavyayoḥ /  
-adho viṇmūtravāhasya rajaḥśukra*pravāhayoḥ* // Sekoddeśa_55 //
+adho viṇmūtravāhasya rajaḥśukra*pravāhayoḥ* // 55 //
 
 caṇḍālī rajaso vāhāt khagamukhā śukravāhataḥ /  
-ūdhve ṛtau smṛ*tā strīṇāṃ ḍombī puṃ*so 'vadhūtikā // Sekoddeśa_56 //
+ūdhve ṛtau smṛ*tā strīṇāṃ ḍombī puṃ*so 'vadhūtikā // 56 //
 
-vijñānādyaṃ sadā vāme nāḍyāṃ maṇḍala*pañcakam /  
-bhūmyādi*dakṣiṇe nāḍyāṃ madhye vahati ṣaṣṭhamam // Sekoddeśa_57 //
+vijñānādyaṃ sadā vāme nāḍyāṃ maṇḍala*pañcakam /*  
+*bhūmyādi*dakṣiṇe nāḍyāṃ madhye vahati ṣaṣṭhamam // 57 //
 
 nābhipadmadale ṣaṣṭi maṇḍalāni yathākramam /  
-vāme ca dakṣiṇe lagne meṣādye vṛṣabhādike // Sekoddeśa_58 //
+vāme ca dakṣiṇe lagne meṣādye vṛṣabhādike // 58 //
 
-mūle v*āme tataḥ savya ūrdhve*madhye *'*nilaḥ kramāt /  
-ekaikamaṇḍalaṃ daṇḍādbhūmyādyaṃ nāsarandhrayoḥ // Sekoddeśa_59 //
+mūle v*āme tataḥ savya ūrdhve*madhye 'nilaḥ kramāt /  
+ekaikamaṇḍalaṃ daṇḍādbhūmyādyaṃ nāsarandhrayoḥ // 59 //
 
 nāḍikā vahati śvāsān saṣaṣṭitriśatān kramāt /  
-aṣṭādaśaśataśvāsānnāḍyaḥ pañca vahanti tān // Sekoddeśa_60 //
+aṣṭādaśaśataśvāsānnāḍyaḥ pañca vahanti tān // 60 //
 
 ṣaṣṭi nāḍyo divārātraṃ maṇḍalānīti dehataḥ /  
-dalamadhye tataḥ pūrve savye vāme 'pare kramāt // Sekoddeśa_61 //
+dalamadhye tataḥ pūrve savye vāme 'pare kramāt // 61 //
 
 ākāśādyaṃ sadā vāme bhūmyādyaṃ dakṣiṇe 'parāt /  
-vijñānādibhavo vāme saṃhāraḥ kṣmādi dakṣiṇe // Sekoddeśa_62 //
+vijñānādibhavo vāme saṃhāraḥ kṣmādi dakṣiṇe // 62 //
 
 apare pūrve dharā vāyuḥ prajñopāyaḥ parasparam /  
-aṅguṣṭhānāmikādvābhyāṃ yato vaktre 'bhiṣiñcanam // Sekoddeśa_63 //
+aṅguṣṭhānāmikādvābhyāṃ yato vaktre 'bhiṣiñcanam // 63 //
 
 savye vāme havistoyaṃ prajñopāyaḥ parasparam /  
-madhyamātarjanīdvābhyāṃ yataḥ khaḍgo bhaviṣyati // Sekoddeśa_64 //
+madhyamātarjanīdvābhyāṃ yataḥ khaḍgo bhaviṣyati // 64 //
 
 ardhacandrākṛtirmudrā daṃṣṭrā kartī kanīyasī /  
-śūnyamakṣaramūrdhvādhaḥ prajñopāyaḥ parasparam // Sekoddeśa_65 //
+śūnyamakṣaramūrdhvādhaḥ prajñopāyaḥ parasparam // 65 //
 
 daśamaṇḍalasaṃyoge aṅgulīnāṃ parasparam /  
-karatale puṭite mūrdhni ekaśūkaṃ sakartikam // Sekoddeśa_66 //
+karatale puṭite mūrdhni ekaśūkaṃ sakartikam // 66 //
 
 viṣuvattanmadhye nāḍyāṃ sṛṣṭisaṃhārakārakam /  
-skandhadhātutrivajrāṇāmekatvaṃ madhyamāgatau // Sekoddeśa_67 //
+skandhadhātutrivajrāṇāmekatvaṃ madhyamāgatau // 67 //
 
 candrārkanāḍikāruddhe ruddhā viṇmūtranāḍikāḥ /  
-rāhunāḍīvi(ni)ruddhe syādruddhādhaḥ śukravāhinī // Sekoddeśa_68 //
+rāhunāḍīvi(ni)ruddhe syādruddhādhaḥ śukravāhinī // 68 //
 
 mukte muktā bhavantyetāḥ sṛṣṭisaṃhārakārikāḥ /  
-saṃcāra eṣa nāḍīnāṃ prāṇāpānatrimārgataḥ // Sekoddeśa_69 //
+saṃcāra eṣa nāḍīnāṃ prāṇāpānatrimārgataḥ // 69 //
 
-vāmāyāṃ dakṣiṇāyāṃ vā pravahatyadhiko *'*nilaḥ /  
-ekarātraṃ tathā pañca trivarṣairmara*ṇaṃ*tataḥ // Sekoddeśa_70 //
+vāmāyāṃ dakṣiṇāyāṃ vā pravahatyadhiko 'nilaḥ /  
+ekarātraṃ tathā pañca trivarṣairmara*ṇaṃ*tataḥ // 70 //
 
 pañca diktithayo viṃśati tattvānyekottaraṃ kramāt /  
-trayastriṃśaddinārohaḥ ariṣṭaṃ dakṣiṇe ravau // Sekoddeśa_71 //
+trayastriṃśaddinārohaḥ ariṣṭaṃ dakṣiṇe ravau // 71 //
 
 tridvyekasamakairmāsaiḥ ṣaṭtriyugmendubhirdinaiḥ /  
-tithidikpañcaguṇadvyekairāyurgacchati dehinām // Sekoddeśa_72 //
+tithidikpañcaguṇadvyekairāyurgacchati dehinām // 72 //
 
 mūlādekottareṇa syādvāme candrasya rohaṇam /  
-*dinairmāsairdinairmāsais*tridināni dvimāsakau // Sekoddeśa_73 //
+*dinairmāsairdinairmāsais*tridināni dvimāsakau // 73 //
 
 dine 'riṣṭaṃ śubhe māse vṛddhihānistatastayoḥ /  
-madhyamārohaṇaṃ mṛtyoḥ śatābdaparipūrṇataḥ // Sekoddeśa_74 //
+madhyamārohaṇaṃ mṛtyoḥ śatābdaparipūrṇataḥ // 74 //
 
 samaviṣamadinaistasya janmajāto 'tha maṇḍalaiḥ /  
-rohaṇaṃ savyavāme ca pakṣadvayavināśanāt // Sekoddeśa_75 //
+rohaṇaṃ savyavāme ca pakṣadvayavināśanāt // 75 //
 
 anyathā maraṇaṃ na syā*t pakṣadvayasya*saṃsthiteḥ /  
-savyāvasavyasaṃcārā*ta* pañcamaṇḍalavāhataḥ // Sekoddeśa_76 //
+savyāvasavyasaṃcārā*ta* pañcamaṇḍalavāhataḥ // 76 //
 
 ariṣṭalakṣaṇaṃ jñātvā prāṇaṃ bindau niveśayet /  
-avadhūtīpadamāśritya*bhāvayet*paramākṣaram // Sekoddeśa_77 //
+avadhūtīpadamāśritya*bhāvayet*paramākṣaram // 77 //
 
 vajrotthānaṃ sadā kuryāccandrārkagatibhañjanāt /  
-anyathā nāvadhūtyaṅge viśati prāṇamārutaḥ // Sekoddeśa_78 //
+anyathā nāvadhūtyaṅge viśati prāṇamārutaḥ // 78 //
 
 apāno 'dhaśca śaṅkhinyāṃ maraṇaṃ tadaveśataḥ /  
-ariṣṭavañcanaṃ hyetadānandairyogināṃ bhavet // Sekoddeśa_79 //
+ariṣṭavañcanaṃ hyetadānandairyogināṃ bhavet // 79 //
 
 śukrāgamanamānandamuṣṇīṣādūrṇṇāpaṅkaje /  
-kaṇṭhe hṛdi paramānandaṃ viramānandaṃ tato bhavet // Sekoddeśa_80 //
+kaṇṭhe hṛdi paramānandaṃ viramānandaṃ tato bhavet // 80 //
 
 vividhaṃ ramaṇaṃ nābhau guhyapadme yadāgatam /  
-guhyādvajramaṇiṃ yāvat sahajānandamacyutam // Sekoddeśa_81 //
+guhyādvajramaṇiṃ yāvat sahajānandamacyutam // 81 //
 
 apratiṣṭhitanirvāṇaṃ mahārāgo 'kṣaraḥ prabhuḥ /  
-virāgādyaccyutaṃ saukhyaṃ tannirvāṇaṃ pratiṣṭhitam // Sekoddeśa_82 //
+virāgādyaccyutaṃ saukhyaṃ tannirvāṇaṃ pratiṣṭhitam // 82 //
 
 śukrendūdaya uṣṇīṣe pūrṇā guhye saroruhe /  
-kalā ṣoḍaśamā yā sā maṇipadme vajramūrdhagā // Sekoddeśa_83 //
+kalā ṣoḍaśamā yā sā maṇipadme vajramūrdhagā // 83 //
 
 tadūrdhvaṃ cyutikālaḥ syāt kṛṣṇapratipadāgame /  
-ravistūrṇāpadaṃ yāti amāvasyāṃ virāgataḥ // Sekoddeśa_84 //
+ravistūrṇāpadaṃ yāti amāvasyāṃ virāgataḥ // 84 //
 
 kalā ṣoḍaśamā tasya uṣṇīṣakamale gatā /  
-naṣṭacandra ihākhyāto viraktī rāgasaukhyataḥ // Sekoddeśa_85 //
+naṣṭacandra ihākhyāto viraktī rāgasaukhyataḥ // 85 //
 
 adhaścandrāmṛtaṃ yāti maraṇe sarvadehinām /  
-ūrdhve sūryarajo rāhuvijñānaṃ bhāvalakṣaṇe // Sekoddeśa_86 //
+ūrdhve sūryarajo rāhuvijñānaṃ bhāvalakṣaṇe // 86 //
 
 ataścandrāmṛtasyordhve kartavyaṃ gamanaṃ nṛpa /  
-adho 'rkarajaso rāhuvijñānasyākṣare sukhe // Sekoddeśa_87 //
+adho 'rkarajaso rāhuvijñānasyākṣare sukhe // 87 //
 
 ūrṇṇābje sarvabuddhānāṃ candrāmṛtasya pūrṇimā /  
-amārkarajaso guhye kaloṣṇīṣe maṇau tayoḥ // Sekoddeśa_88 //
+amārkarajaso guhye kaloṣṇīṣe maṇau tayoḥ // 88 //
 
 iti vajrapadaṃ śāsturviparītaṃ sarvadehinām /  
-apratiṣṭhitanirvāṇādviparītaṃ yānti dhātavaḥ // Sekoddeśa_89 //
+apratiṣṭhitanirvāṇādviparītaṃ yānti dhātavaḥ // 89 //
 
 maṇau cittaṃ*ca*guhye vākkāyo nābhau mahāsukhāt /  
-dharmasambhoganirmāṇāḥ śuddhakāyāt spharantyamī // Sekoddeśa_90 //
+dharmasambhoganirmāṇāḥ śuddhakāyāt spharantyamī // 90 //
 
 adhopāyasya rājendra prajñā*yā*ūrdhvato bhavet /  
-lalāṭe kāyavajramasyā grīvahṛnnābhipaṅkaje // Sekoddeśa_91 //
+lalāṭe kāyavajramasyā grīvahṛnnābhipaṅkaje // 91 //
 
 vākcittajñānavajrāṇi nirmāṇādyāt spharantyamī /  
-spharaṇaṃ skandhadhātūnāṃ nirāvaraṇataḥ sukhāt // Sekoddeśa_92 //
+spharaṇaṃ skandhadhātūnāṃ nirāvaraṇataḥ sukhāt // 92 //
 
 karmamudrāsamāpattyā jñānamudrāvalambanaiḥ /  
-mahāmudraikayogena vṛddhiṃ yāti tadakṣaram // Sekoddeśa_93 //
+mahāmudraikayogena vṛddhiṃ yāti tadakṣaram // 93 //
 
 vṛddhasya na ca syāt vṛddhiḥ kṣīṇasya kṣīṇatā na ca /  
-astaṃgatasya nāstamanamuditasyodayaṃ na hi // Sekoddeśa_94 //
+astaṃgatasya nāstamanamuditasyodayaṃ na hi // 94 //
 
 na prakāśaḥ prakāśasya pihitaṃ pihitasya na /  
-jātasyaiva na janma syān mṛtasya maraṇaṃ na ca // Sekoddeśa_95 //
+jātasyaiva na janma syān mṛtasya maraṇaṃ na ca // 95 //
 
 muktasya na ca muktiḥ syādasthitasya ca cāsthitiḥ /  
-abhāvo na hyabhāvasya bhāvo bhāvasya naiva ca // Sekoddeśa_96 //
+abhāvo na hyabhāvasya bhāvo bhāvasya naiva ca // 96 //
 
 kṣarasyāpi kṣaro na syādakṣarasya na cākṣaraḥ /  
-svabhāvābhāvadharmāṇāṃ māyotpādaḥ kṣayastathā // Sekoddeśa_97 //
+svabhāvābhāvadharmāṇāṃ māyotpādaḥ kṣayastathā // 97 //
 
 na kṣayaṃ yānti bhūtāni na jāyante svabhāvataḥ /  
-niḥsvabhāvamidaṃ viśvaṃ bhāvābhāvaikalakṣaṇam // Sekoddeśa_98 //
+niḥsvabhāvamidaṃ viśvaṃ bhāvābhāvaikalakṣaṇam // 98 //
 
 svaprajñāliṅgitaṃ cittaṃ padme vajramaṇau gatam /  
-tatra candragataspando niḥspandākṣarabhāvanā // Sekoddeśa_99 //
+tatra candragataspando niḥspandākṣarabhāvanā // 99 //
 
 kāyavākcittanāḍīṣu kāyavākcittabhāvanā /  
-samāhārastrivajrāṇāṃ śaṅkhinyāṃ jñānabhāvanā // Sekoddeśa_100 //
+samāhārastrivajrāṇāṃ śaṅkhinyāṃ jñānabhāvanā // 100 //
 
 prajñārāgadrutānāṃ ca bindūnāṃ śirasaḥ kramāt /  
-pūrṇāpadaṃ praviṣṭānāṃ bandhanaṃ paramārthataḥ // Sekoddeśa_101 //
+pūrṇāpadaṃ praviṣṭānāṃ bandhanaṃ paramārthataḥ // 101 //
 
 yathoditaḥ kramāccandraḥ kalābhiryāti pūrṇatām /  
-vāsanāharaṇaṃ pūrṇā*na*candracchedo na pūraṇam // Sekoddeśa_102 //
+vāsanāharaṇaṃ pūrṇā*na*candracchedo na pūraṇam // 102 //
 
 tathoditaṃ kramājjñānaṃ bhūmibhiryāti pūrṇatām /  
-kleśādyāharaṇaṃ pūrṇā*na*jñānacchedo na pūraṇam // Sekoddeśa_103 //
+kleśādyāharaṇaṃ pūrṇā*na*jñānacchedo na pūraṇam // 103 //
 
 yathā madhyaśaśāṅkena pūrṇāyāṃ na sthiraḥ śaśī /  
-saṃsāravāsanāṅkena tathā cittaṃ sukhe 'kṣare // Sekoddeśa_104 //
+saṃsāravāsanāṅkena tathā cittaṃ sukhe 'kṣare // 104 //
 
 utpattiḥ pralayaḥ pakṣaḥ*śuklaḥ*kṛṣṇaḥ pratiṣṭhitaḥ /  
-tayormadhye tu yā pūrṇā sā pūrṇā na pratiṣṭhitā // Sekoddeśa_105 //
+tayormadhye tu yā pūrṇā sā pūrṇā na pratiṣṭhitā // 105 //
 
 ekakṣaṇābhisambuddhaṃ pūrṇāyāṃ niścalaṃ bhavet /  
-yadā vajramaṇau citaṃ tat sarvakṣaṇapūrakam // Sekoddeśa_106 //
+yadā vajramaṇau citaṃ tat sarvakṣaṇapūrakam // 106 //
 
 na sthitiḥ śuklapakṣe 'sya gamanaṃ nāsite kvacit /  
-pakṣadvayasya madhyasthaṃ pūrṇāyāṃ gatamadvayam // Sekoddeśa_107 //
+pakṣadvayasya madhyasthaṃ pūrṇāyāṃ gatamadvayam // 107 //
 
 uṣṇīṣādudayaṃ tasya pūrṇā vajramaṇau bhavet /  
-savirāgāt kalāhāni*r*vajrāddhāneḥ prapūrṇatā // Sekoddeśa_108 //
+savirāgāt kalāhāni*r*vajrāddhāneḥ prapūrṇatā // 108 //
 
 uṣṇīse hyudayo bhūyaḥ pūrṇā vajramaṇau punaḥ /  
-savirāgāt kalāhānirjñānahānirna dehinām // Sekoddeśa_109 //
+savirāgāt kalāhānirjñānahānirna dehinām // 109 //
 
-mahāsukhasvabhāvo *'*sya pūrṇāśabdena gīyate /  
-anyabhāvāntaraṃ sarvaṃ sṛṣṭisaṃhārahetukam // Sekoddeśa_110 //
+mahāsukhasvabhāvo 'sya pūrṇāśabdena gīyate /  
+anyabhāvāntaraṃ sarvaṃ sṛṣṭisaṃhārahetukam // 110 //
 
 bhavādgacchati nirvāṇaṃ tasmādeti punarbhavam /  
-svapakṣābhyāṃ yathāṃ candro 'yanābhyāṃ bhāskaro yathā // Sekoddeśa_111 //
+svapakṣābhyāṃ yathāṃ candro 'yanābhyāṃ bhāskaro yathā // 111 //
 
 pūrṇāyāṃ niścalasyāsya bhūmibhiḥ paripūrṇatā /  
-dvyayutadvyaṣṭaśataiḥ śvāsairakṣarakṣaṇabhakṣitaiḥ // Sekoddeśa_112 //
+dvyayutadvyaṣṭaśataiḥ śvāsairakṣarakṣaṇabhakṣitaiḥ // 112 //
 
 pakṣadvayaṃ vyatikramya bhūmibhiḥ paripūritam /  
-dvādaśākārasatyārthaṃ ṣoḍaśākāramakṣaram // Sekoddeśa_113 //
+dvādaśākārasatyārthaṃ ṣoḍaśākāramakṣaram // 113 //
 
 bhūmibhirdvādaśākāraṃ pūritaṃ paramādvayam /  
-kalābhiḥ pūritaṃ cittaṃ ṣoḍaśākāramakṣaram // Sekoddeśa_114 //
+kalābhiḥ pūritaṃ cittaṃ ṣoḍaśākāramakṣaram // 114 //
 
 ekārthamadvayaṃ dharmaṃ paramārthamavinaśvaram /  
-pūrṇāvasthāṃ gataṃ cittaṃ āsamantāt prapūritam // Sekoddeśa_115 //
+pūrṇāvasthāṃ gataṃ cittaṃ āsamantāt prapūritam // 115 //
 
 virāgādimahārāgaṃ vajrānaṅgaṃ mahākṣaram /  
-paripūrṇamasaṃkliṣṭaṃ pakṣadvaya*sya*vāsanaiḥ // Sekoddeśa_116 //
+paripūrṇamasaṃkliṣṭaṃ pakṣadvaya*sya*vāsanaiḥ // 116 //
 
 yathā nadyudakaṃ viṣṭaṃ samudre tatpayaḥsamam /  
-tathā bhāvasamūho 'yamakṣare tatsamo *'*kṣaraḥ // Sekoddeśa_117 //
+tathā bhāvasamūho 'yamakṣare tatsamo 'kṣaraḥ // 117 //
 
-yathā dhātusamūho *'*yaṃ rasatvaṃ yāti bhakṣitaḥ /  
-bījairbījasva bhāvaṃ ca phalakāle mānavarjitam // Sekoddeśa_118 //
+yathā dhātusamūho 'yaṃ rasatvaṃ yāti bhakṣitaḥ /  
+bījairbījasva bhāvaṃ ca phalakāle mānavarjitam // 118 //
 
 evaṃ bhāvasamūho 'pi paramākṣarabhakṣitaḥ /  
-paramākṣaratāṃ yāti sarvākārasvarūpadhṛk // Sekoddeśa_119 //
+paramākṣaratāṃ yāti sarvākārasvarūpadhṛk // 119 //
 
 na daṃśe vedanāṃ vetti nānyatra cāpi daṣṭakaḥ /  
-na viṣayānindriyadvāraiḥ pūrṇāvasthāṃ viṣe gate // Sekoddeśa_120 //
+na viṣayānindriyadvāraiḥ pūrṇāvasthāṃ viṣe gate // 120 //
 
 evaṃ na ca maṇau yogī nānyatra vetti satsukham /  
-na viṣayānindriyadvāraiścitte pūrṇakalāṃ gate // Sekoddeśa_121 //
+na viṣayānindriyadvāraiścitte pūrṇakalāṃ gate // 121 //
 
 yathā lohaikadeśe 'pi saṃsthito hi mahārasaḥ /  
-lohaṃ tīvrāgnisaṃtaptaṃ vedhayedāsamantataḥ // Sekoddeśa_122 //
+lohaṃ tīvrāgnisaṃtaptaṃ vedhayedāsamantataḥ // 122 //
 
 tethaivaikapradeśe 'pi saṃsthitaṃ sukhamakṣaram /  
-cittaṃ kāmāgnisaṃtaptaṃ vedhayedāsamantataḥ // Sekoddeśa_123 //
+cittaṃ kāmāgnisaṃtaptaṃ vedhayedāsamantataḥ // 123 //
 
 yathā ca viddhalohānāṃ naiva malo bhavet kvacit /  
-tathā ca viddhacittānāṃ na vāsanā bhavet kvacit // Sekoddeśa_124 //
+tathā ca viddhacittānāṃ na vāsanā bhavet kvacit // 124 //
 
 hematvaṃ hi gataṃ lohamagninā nirmalaṃ bhavet /  
-bhūyo bhūyastathā cittaṃ nirmalaṃ rāgavahninā // Sekoddeśa_125 //
+bhūyo bhūyastathā cittaṃ nirmalaṃ rāgavahninā // 125 //
 
 yathā mahāmaṇisparśādyāti śīlā pradīptatām /  
-tathākṣarasukhasparśāt sukhatāṃ cittameti vai // Sekoddeśa_126 //
+tathākṣarasukhasparśāt sukhatāṃ cittameti vai // 126 //
 
 kimatra bahunoktena lokasaṃvṛtisatyataḥ /  
-avitarkyo rasasadbhāvo lohasyāvedhanaṃ prati // Sekoddeśa_127 //
+avitarkyo rasasadbhāvo lohasyāvedhanaṃ prati // 127 //
 
 vitarkyo jñānasadbhāvaḥ kiṃ punaḥ paramārthataḥ /  
-malāgantukaliptasya cittasyāvedhanaṃ prati // Sekoddeśa_128 //
+malāgantukaliptasya cittasyāvedhanaṃ prati // 128 //
 
 nāgantuko malaścitte na cittāccirakālikaḥ /  
-na cittena vinā jāto na citte saṃsthito 'vyayaḥ // Sekoddeśa_129 //
+na cittena vinā jāto na citte saṃsthito 'vyayaḥ // 129 //
 
 yadyāgantuka eva syāccittaṃ prāgamalaṃ tadā /  
-cirakālī yadā cittāttasyaiva sambhavaḥ kutaḥ // Sekoddeśa_130 //
+cirakālī yadā cittāttasyaiva sambhavaḥ kutaḥ // 130 //
 
 yadi cittaṃ vinā jātastadā khakusumaṃ yathā /  
-yadi sthitaḥ sadā citte na naśyet sarvatastadā // Sekoddeśa_131 //
+yadi sthitaḥ sadā citte na naśyet sarvatastadā // 131 //
 
 tāmrasya kālimā yadvadrasayogena naśyati /  
-na tasya sattvatā naśyennirmalatvena yā sthitā // Sekoddeśa_132 //
+na tasya sattvatā naśyennirmalatvena yā sthitā // 132 //
 
 tadvaccittamalaḥ śūnyatāyogena praṇaśyati /  
-na tasya jñānatā naśyennirmalatvena yā sthitā // Sekoddeśa_133 //
+na tasya jñānatā naśyennirmalatvena yā sthitā // 133 //
 
 rasaviddho yathā loho na punarlohatāṃ vrajet /  
-sukhaviddhaṃ tathā cittaṃ na punarduḥkhatāṃ vrajet // Sekoddeśa_134 //
+sukhaviddhaṃ tathā cittaṃ na punarduḥkhatāṃ vrajet // 134 //
 
 na virāgāt paraṃ pāpaṃ na puṇyaṃ sukhataḥ param /  
-ato 'kṣarasukhe cittaṃ veśanīyaṃ sadā nṛpa // Sekoddeśa_135 //
+ato 'kṣarasukhe cittaṃ veśanīyaṃ sadā nṛpa // 135 //
 
 vaktuṃ na śakyate saukhyaṃ kumāryā surataṃ vinā /  
-yauvane surataṃ prāpya svato vetti mahāsukham // Sekoddeśa_136 //
+yauvane surataṃ prāpya svato vetti mahāsukham // 136 //
 
 evaṃ na śakyate vaktuṃ samādhirahitaiḥ sukham /  
-samādhāvakṣaraṃ prāpya svato vindanti yoginaḥ // Sekoddeśa_137 //
+samādhāvakṣaraṃ prāpya svato vindanti yoginaḥ // 137 //
 
 akṣarajasukhajñāne sarvajñairapi śaṃkyate /  
-tathā kvacinna kartavyo virāgo manaso 'sukhāt // Sekoddeśa_138 //
+tathā kvacinna kartavyo virāgo manaso 'sukhāt // 138 //
 
 cyutervirāgasaṃbhūtirvirāgādduḥkhasaṃbhavaḥ /  
-duḥkhāddhātukṣayaḥ puṃsāṃ kṣayān mṛtyuriti smṛtaḥ // Sekoddeśa_139 //
+duḥkhāddhātukṣayaḥ puṃsāṃ kṣayān mṛtyuriti smṛtaḥ // 139 //
 
 mṛtyoḥ punarbhavasteṣāṃ bhavān mṛtyuścyutiḥ punaḥ /  
-evaṃ virāgasaṃbhūteḥ sattvānāṃ nānyathā bhavaḥ // Sekoddeśa_140 //
+evaṃ virāgasaṃbhūteḥ sattvānāṃ nānyathā bhavaḥ // 140 //
 
 tasmāt sarvaprayatnena cyutirāgaṃ vivarjayet /  
-yenākṣarasukhaṃ yāti yogī saṃsārabandhanāt // Sekoddeśa_141 //
+yenākṣarasukhaṃ yāti yogī saṃsārabandhanāt // 141 //
 
 kāmuko 'pi virāgānna kāmaśāstraṃ samīhate /  
-mayokte kiṃ punastantre yogī duḥkhaṃ samīhate // Sekoddeśa_142 //
+mayokte kiṃ punastantre yogī duḥkhaṃ samīhate // 142 //
 
 śukrākṣarasvabhāvena sādhayet paramākṣaram /  
-ādhāre cyutimāpanne ādheyasya virāgatā // Sekoddeśa_143 //
+ādhāre cyutimāpanne ādheyasya virāgatā // 143 //
 
 ādhārādheyasaṃbandho yāvannākṣaratāṃ vrajet /  
-cittamakṣaratāprāptaṃ nādhārādheyalakṣaṇam // Sekoddeśa_144 //
+cittamakṣaratāprāptaṃ nādhārādheyalakṣaṇam // 144 //
 
 akṣarodbhavakāyasya ūrṇṇācakragatasya tu /  
-ālikālisamāyogo hūṃkāro neṣyate nṛpa // Sekoddeśa_145 //
+ālikālisamāyogo hūṃkāro neṣyate nṛpa // 145 //
 
 bimbaṃ śūnyodbhavaṃ hetuḥ phalamakṣarajaṃ sukham /  
-phalena mudrito heturhetunā mudritaṃ phalam // Sekoddeśa_146 //
+phalena mudrito heturhetunā mudritaṃ phalam // 146 //
 
 śūnyatā bimbadhṛgghetuḥ karuṇākṣaradhṛk phalam /  
-śūnyatākaruṇābhinnaṃ bodhicittaṃ tadacyutam // Sekoddeśa_147 //
+śūnyatākaruṇābhinnaṃ bodhicittaṃ tadacyutam // 147 //
 
 nirvāṇarahitaṃ bimbaṃ saṃsārātītamakṣaram /  
-śāścatocchedanirmuttastatoryogo 'dvayo 'paraḥ // Sekoddeśa_148 //
+śāścatocchedanirmuttastatoryogo 'dvayo 'paraḥ // 148 //
 
 abhāvo nāsti bimbasya abhāvodbhūtalakṣaṇāt /  
-bhāvo nāstyakṣarasyāpi bhāvasambhūtalakṣaṇāt // Sekoddeśa_149 //
+bhāvo nāstyakṣarasyāpi bhāvasambhūtalakṣaṇāt // 149 //
 
 bhāvābhāvasamāyogo vajrayogo 'dvayo 'paraḥ /  
-rūpārūpavinirmuktaḥ pratiseneva darpaṇe // Sekoddeśa_150 //
+rūpārūpavinirmuktaḥ pratiseneva darpaṇe // 150 //
 
 bimbaṃ na bhavamāyāti nāpi nirvāṇamakṣaram /  
-anyonyāliṅgitaṃ śāntaṃ napuṃsakapadaṃ param // Sekoddeśa_151 //
+anyonyāliṅgitaṃ śāntaṃ napuṃsakapadaṃ param // 151 //
 
 prajñāhetorajātatvāt prajñāhetūdbhavaṃ phalam /  
-prajñāhetorajātatvāt prajñājātaṃ na hetujam // Sekoddeśa_152 //
+prajñāhetorajātatvāt prajñājātaṃ na hetujam // 152 //
 
 ato na hetujaṃ jñānaṃ prajñājñānamanuttaram /  
-phalena hetunānyonyaṃ na parasparamudraṇam // Sekoddeśa_153 //
+phalena hetunānyonyaṃ na parasparamudraṇam // 153 //
 
 hetuḥ phalaṃ ca yat sarvaṃ tat pratītyasamudbhavam /  
-anyonyamudritaṃ bimbaṃ notpannaṃ na ca nirvṛtam // Sekoddeśa_154 //
+anyonyamudritaṃ bimbaṃ notpannaṃ na ca nirvṛtam // 154 //
 
 prajñā cātyantanirvṛtā utpannaśca paro 'kṣaraḥ /  
-hetuphalavinirmuktirna parasparamudraṇam // Sekoddeśa_155 //
+hetuphalavinirmuktirna parasparamudraṇam // 155 //
 
 ajātasyāniruddhasya yajjñeyasyeha darśanam /  
-tat svacittasya nānyasya bāhyajñeyavibhāgataḥ // Sekoddeśa_156 //
+tat svacittasya nānyasya bāhyajñeyavibhāgataḥ // 156 //
 
 ato na cātmanātmānaṃ mudrituṃ śakyate kvacit /  
-kiṃ chinatti mahākhaḍga ātmānamātmadhārayā // Sekoddeśa_157 //
+kiṃ chinatti mahākhaḍga ātmānamātmadhārayā // 157 //
 
 bandhyāduhitṛsaṃgena svapne saukhyaṃ yathā bhavet /  
-gaganodbhavabimbena sevitena tathātmanaḥ // Sekoddeśa_158 //
+gaganodbhavabimbena sevitena tathātmanaḥ // 158 //
 
 na prajñā nāpyupāyo 'sau sahajaḥ prajñayā saha /  
-āpūrṇaścaiva saukhyena sarvāvaraṇavarjitaḥ // Sekoddeśa_159 //
+āpūrṇaścaiva saukhyena sarvāvaraṇavarjitaḥ // 159 //
 
 ākāśavannirāvaraṇo viṣayendriyavarjitaḥ /  
-sarvataḥ sarvabhūtastha acchedyo bhedavarjitaḥ // Sekoddeśa_160 //
+sarvataḥ sarvabhūtastha acchedyo bhedavarjitaḥ // 160 //
 
 svayambhūrvajrasattvo 'sau mahārthaḥ paramākṣaraḥ /  
-mahārāgo mahāsattvaḥ sarvasattvaratiṃkaraḥ // Sekoddeśa_161 //
+mahārāgo mahāsattvaḥ sarvasattvaratiṃkaraḥ // 161 //
 
 bodhisattvo mahādveṣaḥ kleśakṣayī mahāripuḥ /  
-samayasattvo mahāmoho mūḍhadhīmohasūdanaḥ // Sekoddeśa_162 //
+samayasattvo mahāmoho mūḍhadhīmohasūdanaḥ // 162 //
 
 vajrayogo mahākrodhaḥ kruddhamāramahāripuḥ /  
-kālacakro mahālobhaḥ kṣaralobhaniṣūdanaḥ // Sekoddeśa_163 //
+kālacakro mahālobhaḥ kṣaralobhaniṣūdanaḥ // 163 //
 
 vajramabhedyamityāha mahārthaṃ bhagavāniha /  
-sattvaṃ tribhavasyaikatā taduktaṃ paramākṣaram // Sekoddeśa_164 //
+sattvaṃ tribhavasyaikatā taduktaṃ paramākṣaram // 164 //
 
 paramākṣarasukhāpūrṇo bhūmibhiḥ paripūritaḥ /  
-mahārāgo mahāsattvaḥ sarvasattvaratiṃkaraḥ // Sekoddeśa_165 //
+mahārāgo mahāsattvaḥ sarvasattvaratiṃkaraḥ // 165 //
 
 bodhau vyavasthitaḥ sattvo bodhisattvastato 'calaḥ /  
-kleśādidveṣasaṃghānāṃ mahādveṣo mahāripuḥ // Sekoddeśa_166 //
+kleśādidveṣasaṃghānāṃ mahādveṣo mahāripuḥ // 166 //
 
 samayaścandrāmṛtaṃ śukramacyutistasya bhakṣaṇam /  
-samayasattvo 'nayā vṛttyā mūḍhadhīmohasūdanaḥ // Sekoddeśa_167 //
+samayasattvo 'nayā vṛttyā mūḍhadhīmohasūdanaḥ // 167 //
 
 ekatvaṃ sarvavajrāṇāṃ prajñākāyākṣaraiḥ saha /  
-mahākrodho mahāśatrurmārāṇāṃ krodharūpiṇām // Sekoddeśa_168 //
+mahākrodho mahāśatrurmārāṇāṃ krodharūpiṇām // 168 //
 
 mahākṣarasukhopāyāt sattvārthaṃ na tyajet kvacit /  
-sattvān moktuṃ mahālobhaḥ kṣaralobhaniṣūdanaḥ // Sekoddeśa_169 //
+sattvān moktuṃ mahālobhaḥ kṣaralobhaniṣūdanaḥ // 169 //
 
 ete hyuktāḥ ṣaḍākārā akṣarajñānavedanā /  
-vijñānarūpasaṃskārasaṃjñāḥ skandhakulāni te // Sekoddeśa_170 //
+vijñānarūpasaṃskārasaṃjñāḥ skandhakulāni te // 170 //
 
 jñānāgnyambarapṛthivīvāyūdakā yathākramam /  
-manaścakṣuḥśrutikāyanāsajihvāstathaiva ca // Sekoddeśa_171 //
+manaścakṣuḥśrutikāyanāsajihvāstathaiva ca // 171 //
 
 śabdarasadharmadhātukagandhaspraṣṭavyarūpiṇaḥ /  
-krodharāṭ ṣaṇmukho bhīmaḥ ṣaṭkulaiḥ pariśodhitaḥ // Sekoddeśa_172 //
+krodharāṭ ṣaṇmukho bhīmaḥ ṣaṭkulaiḥ pariśodhitaḥ // 172 //
 
 kāyaguhyendriyacittaṃ trividhaṃ maṇḍalaṃ sadā /  
-prajñopāyatrivajrāṇāṃ jāyate vajrasattvatā // Sekoddeśa_173 //
+prajñopāyatrivajrāṇāṃ jāyate vajrasattvatā // 173 //
 
 idaṃ sekasya sādhanaṃ paramākṣarasādhanam /  
-nāḍīkulasamāyuktamuddeśāccandra bhāṣitam // Sekoddeśa_174 //
+nāḍīkulasamāyuktamuddeśāccandra bhāṣitam // 174 //
 
 *iti śrīsekoddeśaḥ samāptaḥ*
