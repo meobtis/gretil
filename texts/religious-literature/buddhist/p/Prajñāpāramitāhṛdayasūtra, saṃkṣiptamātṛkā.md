@@ -20,7 +20,7 @@ keywords:
 
 # Prajñāpāramitāhṛdayasūtra, saṃkṣiptamātṛkā
 
-[^1]**Prajñāpāramitāhṛdayasūtram |** [saṃkṣiptamātṛkā ||]
+**Prajñāpāramitāhṛdayasūtram |** [saṃkṣiptamātṛkā ||]
 
 namaḥ sarvajñāya ||
 
@@ -39,5 +39,3 @@ bodhisattvasya(śca?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ | 
 tasmājjñātavyaḥ prajñāpāramitāmahāmantro mahāvidyāmantro 'nuttaramantro 'samasamamantraḥ sarvaduḥkhapraśamanaḥ satyamamithyatvāt prajñāpāramitāyāmukto mantraḥ | tadyathā - gate gate pāragate pārasaṃgate bodhi svāhā ||
 
 iti prajñāpāramitāhṛdayasūtraṃ samāptam ||
-
-[^1]: **Vaidya 97**

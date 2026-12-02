@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_kauthumagRhyasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauthumagRhyasUtra.xml
-source_edition: 'no source given; cf. the ed. by Suryakanta: Kauthuma-Gṛhya, ed. with introduction, notes and indices, Calcutta : Asiatic Society 1956 (Bibliotheca Indica, 279)'
+source_edition: 'no source given; cf. the ed. by Suryakanta: Kauthuma-Gṛhya, ed. with introduction, notes and indices, Calcutta: Asiatic Society 1956 (Bibliotheca Indica, 279)'
 contributors:
 - 'data entry: Ms. Jaya. S. Nair'
 - 'contribution to GRETIL: Ms. Jaya. S. Nair'
@@ -75,7 +75,9 @@ atha caturthe māsi sīmantonnayanaṃ kartavyam nāndīmukhaṃ pūrve 'hani ta
 
 KauthGS 10:
 
-atha putrasya jananakāle soṣyantīhomārabhe ekadeśapraṇayana snātvā sthaṇḍilamupalipya samūhanādi prapadāntaṃ kṛtvā idhmāṅgaṃ hutvā tataḥ śirojananakāle yātiraśvīti dvābhyāmājyaṃ hutvāsau śabde nāma brūyāt putro vārabhamavenmuniśraṣṭha pṛcchāmi tvā mitvātprivās tadenāmagrahaṇaṃ karaṇātpūrvaṃ kṛtakāni nāmāni tatkathaṃ vistareṇa tathyaṃ me brūhya aśeṣaṃ tu vyākhyāsyāmo nī karaṇā davamimamañcakaṃ nā paścānpūtrakaṃ kuryād yadi viparyāsonmāyenākṛtaṃ cetaṃ hutaṃmamarghatasmājjanavadunta yatrābhāvaḥ tyasyā prāyaścittaṃ juhuyād ava vā janana iṣvāṃte sauśabde viṣṇupradevaśarmanniti manasā kalpayan manasaṃ praviśayāsauśabde vivādabīyaṃ brūyān ko nāmāsya asau śabde nakṣatraśrayaṃ nāma kartavyam maghaṃ vā putrayorekatra yānanād yadi jātakarmādi nāpataṃ saṃskārameva kartavyaṃ nāmakaraṇādūrdhvaṃ pṛthak saṃskāraṃ svayaṃ kuryāt jātakarma vakṣyāmi daśayanāpra iti ṣayitvā trayastriṃśadbīhīti madhusarpibhyāmekaikaṃ palamādāya ubhayatra yaśaso yaśaso 'sīti saṃyojya hiraṇyaśakalena samamaṅguṣṭhābhyāṃ anāmikābhyāṃ vā saṃgṛhya tadabhāve kuśayevā yavapiṣṭamājyadvayamākṣeti śiśaṃ prataya taṃdvasarpibhyāṃ medhāṃ ta iti tato brāhmaṇadakṣiṇā // 10 //
+atha putrasya jananakāle soṣyantīhomārabhe ekadeśapraṇayana snātvā sthaṇḍilamupalipya samūhanādi prapadāntaṃ kṛtvā idhmāṅgaṃ hutvā tataḥ śirojananakāle yātiraśvīti dvābhyāmājyaṃ hutvāsau śabde nāma brūyāt putro vārabhamavenmuniśraṣṭha pṛcchāmi tvā mitvātprivās tadenāmagrahaṇaṃ karaṇātpūrvaṃ kṛtakāni nāmāni tatkathaṃ vistareṇa tathyaṃ me brūhya aśeṣaṃ tu vyākhyāsyāmo nī karaṇā davamimamañcakaṃ nā paścānpūtrakaṃ kuryād yadi viparyāsonmāyenākṛtaṃ cetaṃ hutaṃmamarghatasmājjanavadunta yatrābhāvaḥ tyasyā prāyaścittaṃ juhuyād ava vā janana iṣvāṃte sauśabde viṣṇupradevaśarmanniti manasā kalpayan manasaṃ praviśayāsauśabde vivādabīyaṃ brūyān ko nāmāsya asau śabde nakṣatraśrayaṃ nāma kartavyam maghaṃ vā putrayorekatra yānanād yadi jātakarmādi nāpataṃ saṃskārameva kartavyaṃ nāmakaraṇādūrdhvaṃ pṛthak saṃskāraṃ svayaṃ kuryāt
+
+jātakarma vakṣyāmi daśayanāpra iti ṣayitvā trayastriṃśadbīhīti madhusarpibhyāmekaikaṃ palamādāya ubhayatra yaśaso yaśaso 'sīti saṃyojya hiraṇyaśakalena samamaṅguṣṭhābhyāṃ anāmikābhyāṃ vā saṃgṛhya tadabhāve kuśayevā yavapiṣṭamājyadvayamākṣeti śiśaṃ prataya taṃdvasarpibhyāṃ medhāṃ ta iti tato brāhmaṇadakṣiṇā // 10 //
 
 KauthGS 11:
 

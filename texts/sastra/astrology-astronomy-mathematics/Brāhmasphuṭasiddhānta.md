@@ -182,7 +182,7 @@ vistāra-āyāma-aṅgula-ghātas mārga-āhatas %dvi-#veda-hṛtas/
 kiṣku-aṅgulāni labdham tat %ṣaṇṇavatis bhavati karma// 12.48 //
 
 śākā-ādiṣu śālmalyām %śata-%dvayam bījake %śatam %viṃśam/  
-śāla-sarala-ādiṣu %śatam atha avi-dāruṣu %catuḥṣaṣṭis/ // 12.49 //
+śāla-sarala-ādiṣu %śatam atha avi-dāruṣu %catuḥṣaṣṭis/ 12.49 //
 
 [rāśi-vyavahāras]
 

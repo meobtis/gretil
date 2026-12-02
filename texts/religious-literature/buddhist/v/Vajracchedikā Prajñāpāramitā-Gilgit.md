@@ -22,6 +22,8 @@ keywords:
 
 TRANSCRIPTION OF THE GILGIT TEXT
 
+Folio 5a
+
 1\. ḥtaḥ bhagavān āha | yā*vat* subhūt*e* tr*i*sāhasramahāsāhasre lokadhātau pṛthivīrajaḥ kaccit tad bahu | āha | bahu bhagavan tat pṛthivīrajaḥ arajas tathāgatena bhāṣitas tenocyate pṛthivī**ra**ja
 
 2\. iti | yo 'py asau lokadhātur adhātuḥ sa tathāgatena bhāṣitas tenocyate lokadhātur iti // bhagavān āha | tat kiṃ manyase subhūte dvātṛṃśatā mahāpuruṣalakṣaṇais tathāgato draṣṭavyaḥ
@@ -35,6 +37,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 6\. bhagavan paramāścaryaṃ sugata | yāvad ayaṃ dharmaparyāyas tathāgatena bhāṣito yato me bhagavaṃ jñānam utpannaṃ na me jātv ayaṃ dharmaparyāyaḥ śrūtapūrvaḥ parameṇa
 
 7\. *t*e *bhaga*van*n* āścaryena samanvāgatā bhaviṣyanti ya iha sūtre bhāṣyamāṇe bhūtasaṃjñām utpādayiṣyanti | yā caiṣā bhagavan bhūtasaṃjñā saivā x-ṃ*j*-x-ā x smāt tathāgato bhāṣate
+
+Folio 5b
 
 1\. *bh*ū xxx *bh*ūtasaṃjñeti | na me bhagavann āścaryaṃ yad aham imaṃ dharmaparyāyaṃ bhāṣyamāṇam avakalpayāmy adhimucya | ye te bhagavan satvā imaṃ dharmaparyāya*m* u*d*gra*h*īṣya*n*ti | yāva*t pa*ryavāpsya**nti**
 
@@ -50,6 +54,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 
 7\. yo 'haṃ kṣāntivādī ṛṣir abhūvaṃs tatrāpi me nātmasaṃjñābhūn na satvasaṃjñā na jīvasaṃjñā na pudgalasaṃjñā | tasmāt tarhi subhūte bodhisatvena mahāsatvena sarvasaṃjñā varjayitvā
 
+Folio 7a
+
 1\. ḥrimāṇena | sarve te satvā mamāṃsena bodhiṃ dhārayiṣyanti | tat kasya hetoḥ na hi śakyaṃ subhūte ayaṃ dharmaparyāyo hīnādhimuktikaiḥ satvaiḥ śrotuṃ| nātmadṛṣṭikair na satvajīvapu**dga**ladṛṣṭikaiḥ
 
 2\. śakyaṃ śrotuṃ udgrahītuṃ vā | yāvat paryavāptuṃ vā nedaṃ sthānaṃ vidyate | api tu khalu punaḥ subhūte yatra pṛthivīpradeśe idaṃ sūtraṃ prakāśayiṣyati | pūjanīyaḥ sa
@@ -61,6 +67,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 5\. apāyasaṃvartanīyāni tāni dṛṣṭa eva dharme paribhūtatayā kṣapayiṣyanti buddabodhiṃ cānuprāpsyanti | abhijānāmy ahaṃ subhūte atīte 'dhvany asaṃ*khy*e*y*ai*ḥ* kalpai*r a*saṃkhyeya**ta**rair
 
 6\. dīpaṃkarasya tathāgatasyārhataḥ samyaksaṃbuddhasya pareṇa caturaśītir buddhakoṭīniyutaśatasahasrāṇy abhūvan yāni mayā ārāgitāni ārāgya ca na virāgitāni |
+
+Folio 7b
 
 1\. yac ca mayā subhūte te buddhā bhagavanta ārāgya na virāgitā yac ca carime kāle paścimāyāṃ paṃcāśatyāṃ vartamānāyām imāṃ sūtrāntān udgrahīṣyanti | yāvat paryavāpsyanti | asya subhū**te**
 
@@ -74,6 +82,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 
 6\. sarvasatvā mayā anupadhiśeṣe nirvāṇadhātau parinirvāpayitavyāḥ evaṃ ca satvān parinirvāpya na kaścit satvaḥ parinirvāpito bhavati | tat kasya hetoḥ sace**t**
 
+Folio 8a
+
 1\. subhūte bodhisatvasya satvasaṃjñā pravarteta | jīvasaṃjñā pudgalasaṃjñā vā na sa bodhisatva iti vaktavyaḥ tat kasya hetoḥ nāsti subhūte sa dharmo yo bodhisatvayānasaṃprasthito nāma | tat kiṃ manya**se**
 
 2\. subhūte asti sa kaścid dharmo yas tathāgatena dīpaṃkarasya tathāgatasyāntikād anuttarāṃ samyaksaṃbodhim abhisaṃbuddhaḥ āha | nāsti sa bhagavan kaścid dharmo yas tathāgatena dīpaṃkara**sya**
@@ -85,6 +95,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 5\. nāsti subhūte sa kaścid dharmo yas tathāgatenānuttarā samyaksaṃbodhir abhisaṃbuddhaḥ yaḥ subhūte tathāgatena dharmo 'bhisaṃbuddhas tatra na satyaṃ na mṛṣāḥ tasmāt tathāgato bhāṣate | sarva**dha**rmā
 
 6\. buddhadharmā iti | sarvadharmā iti subhūte sarve te adharmās tenocyante sarvadharmā iti // tadyathāpi nāma subhūte puruṣo bhaved upetakāyo mahākāyaḥ subhūtir āha | yo
+
+Folio 8b
 
 1\. 'sau tathāgatena puruṣo bhāṣita upetakāyo mahākāyaḥ akāyaḥ sa bhagavaṃs tathāgatena bhāṣitas tenocyate upetakāyo mahākāyaḥ bhagavān āha | evam etat subhūte
 
@@ -98,6 +110,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 
 6\. saṃvidyate tathāgatasya māṃsacakṣuḥ // bhagavān āha | tat kiṃ manyase subhūte saṃvidyate tathāgatasya divyaṃ cakṣuḥ prajñā*ca*kṣur dharmacakṣur buddhacakṣuḥ āhaivam etad bhagavan saṃvidyate ta**thā**gatasya
 
+Folio 9a
+
 1\. divyaṃ cakṣuḥ prajñācakṣur dharmacakṣur buddhacakṣuḥ // bhagavān āha | tat kiṃ manyase subhūte yāvantyo gaṃgānadyāṃ vālukās tāvantya gaṃgānadyo bhaveyus tāsu yā vālukās tāvanta eva lo**ka**dhātavo
 
 2\. bhaveyuḥ kaccid bahavas te lokadhātavo bhaveyuḥ bhagavān āha | yāvantaḥ subhūte teṣu lokadhātuṣu satvās teṣām ahaṃ nānābhāvāṃ cittadhārāṃ jānīyās tat kasya heto**ś**
@@ -109,6 +123,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 5\. vā tatonidānaṃ bahu puṇyaṃ prasaveta | āha | bahu bhagavan bahu sugata | bhagavān āha | evam etat subhūte evam etad bahu sa kulaputro vā kuladuhitā vā tatonidānaṃ
 
 6\. bahu puṇyaṃ prasaveta | sacet subhūte puṇyaskandho 'bhaviṣyan na tathāgato 'bhāṣiṣyat puṇyaskandhaḥ puṇyaskandha iti | tat kiṃ manyase subhūte rūpakāyapariniṣpattyā tathāgato dra**ṣṭa**vyaḥ
+
+Folio 9b
 
 1\. āha | no bhagavan na rūpakāyapariniṣpattyā tathāgato draṣṭavyaḥ tat kasya hetoḥ rūpakāyapariniṣpattī rūpakāyapariniṣpattir ity apariniṣpattir eṣā tathāga**te**na
 
@@ -122,6 +138,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 
 6\. evaṃrūpān dharmān *bhāṣyamā*ṇāṃ cchrutvābhiśraddadhāsyanti | bhagavān āha | na te subhūte satvā nāsatvās tat kasya hetoḥ sarvasatvā iti subhūte asatvās te tathāgatena bhāṣitās teno**cya**nte
 
+Folio 10a
+
 1\. sarvasatvā iti | tat kiṃ manyase subhūte api tv asti sa kaścid dharmo yas tathāgatenānuttarā samyaksaṃbodhir abhisaṃbuddhaḥ āha | nāsti sa bhagavan kaścid dharmo yas tathāgate**nā**nuttarā
 
 2\. samyaksaṃbodhir abhisaṃbuddhaḥ bhagavān āha | evam etat subhūte evam etat aṇur api tatra dharmo na saṃvidyate nopalabhyate tenocyate 'nuttarā samyaksaṃbodhir iti | a**pi**
@@ -133,6 +151,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 5\. punaḥ subhūte yāvantas trisāhasramahāsāhasre lokadhātau sumeravaḥ parvatarājās tāvato rāśīn saptānāṃ ratnānām abhisaṃhṛtya dānaṃ dadyād yaś cetaḥ prajñāpāramitā**yā**
 
 6\. antaśaś catuṣpadikām api gāthām udgṛhya parebhyo deśayed asya subhūte puṇyaskandhasyāsau pūrvakaḥ puṇyaskandhaḥ śatatamīm api *ka*lān nopaiti | yāvad upani**śā**m
+
+Folio 10b
 
 1\. api na kṣamate | tat kiṃ manyase subhūte api nu tathāgatasyaivaṃ bhavati | mayā satvā mocitā iti | na khalu punaḥ subhūte-r-evaṃ draṣṭavyaṃ | tat kasya hetoḥ na sa kaścit sa**tvo**
 
@@ -146,6 +166,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 
 6\. | na lakṣaṇasaṃpadā tathāgato draṣṭavyaḥ // atha khalu bhagavāṃs tasyāṃ velāyām imā gāthā abhāṣataḥ // ye māṃ rūpeṇa adrākṣur ye māṃ ghoṣeṇa anvayuḥ mithyā**pra**hāṇaprasṛtā
 
+Folio 11a
+
 1\. na māṃ drakṣyanti te janāḥ draṣṭavyo dharmato buddho dharmakāyas tathāgataḥ dharmatā cāpy avijñeyā na sā śakyaṃ vijānituṃ // tat kiṃ manyase subhūte lakṣaṇasaṃpadā tathā**ga**tenānuttarā
 
 2\. samyaksaṃbodhir abhisaṃbuddhāḥ na khalu punaḥ subhūte evaṃ draṣṭavyaṃ na subhūte lakṣaṇasaṃpadā tathāgatenānuttarā samyaksaṃbodhir abhisaṃbuddhā| yat khalu pu**na**ḥ
@@ -157,6 +179,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 5\. 'rhadbhyaḥ samyaksaṃbuddhebhyo dānaṃ dadyād yaś ca bodhisatvo nirātmakeṣu dharmeṣu kṣāntiṃ pratilabheta | ayam eva tato bahutaraṃ puṇyaṃ prasaveta | na khalu punaḥ subhūte bodhi**sa**tvena
 
 6\. puṇyaskandhaḥ parigrahītavyaḥ āha | puṇyaskandho bhagavan parigrahītavyaḥ bhagavān āha | parigrahītavyaḥ subhūte nodgrahītavyaḥ tenocyate pa*r*igrahītavyaḥ
+
+Folio 11b
 
 1\. api tu khalu punaḥ subhūte yaḥ kaścid evaṃ vadet tathāgato gacchati vāgacchati vā | tiṣṭhati vā niṣīdati vā śayyāṃ vā kalpayati | na me sa bhāṣitasyārtham ājānāti | tat ka*sya* hetoḥ
 
@@ -170,6 +194,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 
 6\. bhāṣitas tenocyate trisāhasramahāsāhasro lokadhātur iti | tat kasya hetoḥ saced bhagavan dhātur abhaviṣyat sa eva bhagavan piṇḍagrāho 'bhaviṣyad yaś caiva tathāgatena pi**ṇḍa**grāho
 
+Folio 12a
+
 1\. bhāṣitaḥ agrāhaḥ sa tathāgatena bhāṣitas tenocyate piṇḍagrāha iti | bhagavān āha | piṇḍagrāhaś caivāvyavahāro 'nabhilāpyaḥ subhūte sa dharmaḥsa bālapṛ**tha**gjanair
 
 2\. udgṛhītaḥ tat kasya hetoḥ yaḥ kaścit subhūte evaṃ vaded ātmadṛṣṭis tathāgatena bhāṣitā satvadṛṣṭir jīvadṛṣṭiḥ pudgaladṛṣṭiḥ api nu subhūte sa samyag vadan vadet
@@ -181,6 +207,8 @@ TRANSCRIPTION OF THE GILGIT TEXT
 5\. dharmasaṃjñeti subhūte asaṃjñaiṣā tathāgatena bhāṣitā tenocyate dharmasaṃjñeti | yaś ca khalu punaḥ subhūte bodhisatvo mahāsatvaḥ aprameyāsaṃkhyeyāl lokadhātūn saptaratnapa**ri**pūrṇān
 
 6\. kṛtvā dānaṃ dadyād yaś ca kulaputro vā kuladuhitā vā itaḥ prajñāpāramitāyā antaśaś catuṣpadikām api gāthām udgṛhya dhārayed deśayet paryavāpnuyād a**ya**m
+
+Folio 12b
 
 1\. eva tato bahutaraṃ puṇyaṃ prasavetāprameyam asaṃkhyeyaṃ | kaṭhaṃ ca saṃprakāśayed yathā na prakāśayet tenocyate saṃprakāśaye iti // tārakā timiraṃ dīpo mā**yā**vaśyāya
 

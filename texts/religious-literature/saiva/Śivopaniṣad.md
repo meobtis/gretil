@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_zivopaniSad
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zivopaniSad.xml
-source_edition: 'included in: Un-published Upanisads / ed. by the Pandits of Adyar Library under the supervision of C. Kunhan Raja Adyar 1933 (The Adyar Library Series ; 14)'
+source_edition: 'included in: Un-published Upanisads / ed. by the Pandits of Adyar Library under the supervision of C. Kunhan Raja Adyar 1933 (The Adyar Library Series; 14)'
 contributors:
 - 'data entry: Reinhold Grünendahl'
 - 'contribution to GRETIL: Reinhold Grünendahl'

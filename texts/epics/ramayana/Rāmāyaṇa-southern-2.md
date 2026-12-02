@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_vAlmIki-rAmAyaNa-southern-2
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAlmIki-rAmAyaNa-southern-2.xml
 author: Vālmīki
-source_edition: 'T.R. Krishnacarya: The Valmiki Ramayana - According to Southern recension, 1905 (Repr. Delhi : Sri Satguru Publications, 1982)'
+source_edition: 'T.R. Krishnacarya: The Valmiki Ramayana - According to Southern recension, 1905 (Repr. Delhi: Sri Satguru Publications, 1982)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

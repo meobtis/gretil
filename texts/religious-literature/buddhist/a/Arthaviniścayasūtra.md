@@ -20,7 +20,7 @@ keywords:
 
 # Arthaviniścayasūtra
 
-[^1]**Arthaviniścayasūtram |**
+**Arthaviniścayasūtram |**
 
 śrīmañjugurave(śriye) namaḥ |
 
@@ -195,5 +195,3 @@ asmin khalu dharmaparyāye bhāṣyamāṇe pañcānāṃ bhikṣuśatānāmāsr
 idamavocadbhagavān | āttamanasaste ca bhikṣavaḥ sā ca sarvāvatī parṣat sadevamānuṣāsuragandharvaśca loko bhagavato bhāṣitamabhyanandanniti ||
 
 ārya - arthaviniścayo nāma dharmaparyāyaḥ samāptaḥ ||
-
-[^1]: **Vaidya 311**

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_poSadhavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_poSadhavastu.xml
-source_edition: 'Hai-yan Hu-von Hinüber: Posadhavastu, Vorschriften für die buddhistische Beichtfeier im Vinaya der Mulasarvastivadins, Reinbek 1994 (Studien zur Indologie und Iranistik, Monographie 13). = Poṣ-v; Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mulasarvastivadavinayavastu, part IV (Calcutta 1950), pp. 69-116: Posadhavastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959Ō1974 (Sata-Pitaka Series 10). (Some parts of the folios of the Anavaptagathas of the Bhaisajyavastu and some Prajnaparamita texts are not reproduced); dto.: repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection [Pravrajyāvastu/Poṣadhavastu] are not reproduced anymore)'
+source_edition: 'Hai-yan Hu-von Hinüber: Posadhavastu, Vorschriften für die buddhistische Beichtfeier im Vinaya der Mulasarvastivadins, Reinbek 1994 (Studien zur Indologie und Iranistik, Monographie 13). = Poṣ-v; Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mulasarvastivadavinayavastu, part IV (Calcutta 1950), pp. 69-116: Posadhavastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Sata-Pitaka Series 10). (Some parts of the folios of the Anavaptagathas of the Bhaisajyavastu and some Prajnaparamita texts are not reproduced); dto.: repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection [Pravrajyāvastu/Poṣadhavastu] are not reproduced anymore)'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -1283,4 +1283,4 @@ na labhanti labhanti ca ||
 
 folios 67 and 68 are lost.
 
-[^1]: **Poṣ-v 318**) (**57v = GBM 6.713**
+[^1]: **Poṣ-v 318**)

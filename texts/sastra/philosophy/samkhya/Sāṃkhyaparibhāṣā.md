@@ -441,7 +441,7 @@ ahaṃ pratyayajānāti tathaiva jño sadā naraḥ // 76 //
 
 iti jñānanirṇayaḥ /
 
-atha śrotā uvāca / idaṃ kiṃ dṛśyate kena kathaṃ jātam ? taṃ hovācaprathama anādivastu caitanya ātmā / tasya sphuraṇaṃ jātaṃ sa imamevātmānaṃ dvidhā pātayettataḥ / patiśca patnī cābhavatāmiti bṛhadāraṇye / tattvamasīti yasmin tripadāni bhavanti / tat tvaṃ asi / brahmāhamasmīti sakalabrahmāntaṃ niśvasitam / atha tatsarvaṃ tvameva / idamāścaryam / tarhi citta ekāgram atisūkṣmataraṃ kuru / paramarthamityuktam / ātmā 'yaṃ gururacaladharmavyāpakatvāditi / atha-
+atha śrotā uvāca / idaṃ kiṃ dṛśyate kena kathaṃ jātam ? taṃ hovāca- prathama anādivastu caitanya ātmā / tasya sphuraṇaṃ jātaṃ sa imamevātmānaṃ dvidhā pātayettataḥ / patiśca patnī cābhavatāmiti bṛhadāraṇye / tattvamasīti yasmin tripadāni bhavanti / tat tvaṃ asi / brahmāhamasmīti sakalabrahmāntaṃ niśvasitam / atha tatsarvaṃ tvameva / idamāścaryam / tarhi citta ekāgram atisūkṣmataraṃ kuru / paramarthamityuktam / ātmā 'yaṃ gururacaladharmavyāpakatvāditi / atha-
 
 andhaḥ paṅgurasaṅge ca saṅgātkarma pratiṣṭhitam /  
 yatra paṅgusvatantratvaṃ tatrāndho niḥphalo bhavet // 1 //
@@ -467,7 +467,8 @@ iti jīvaḥ /
 mukhābhāsako darpaṇe dṛśyamāno  
 mukhatvāpṛthak te na hi vā 'sti vastu //
 
-cidābhāsako 'dhīśajīvo 'pi tadvat sa nityopalabdhisvarūpo 'hamātmā // 1 //
+cidābhāsako 'dhīśajīvo 'pi tadvat  
+sa nityopalabdhisvarūpo 'hamātmā // 1 //
 
 iti hastāmale / salila eko iṣṭādvaito bhavati / iti bṛhadāraṇye / tathā bimbapratibimbanyāyena jīveśvarau kalpitau / tajjīvasya mokṣasādhanamāha karmaparaṃ aharahaḥ sandhyāmupāsitā yāvajjīvamagnihotraṃ juhuyāt / jyotiṣṭomau svargakāmo yajet / oṃmiti brahma / omitīdaoṃ sarvam / omityagnihotramanujānāti / iti karma / atha jñānaparam / na karmaṇā na prajayā dhanena tyāgenaike amṛtatvamānaśuḥ / prathamamāyāśabalasṛṣṭyādiputrakalatradravyādvilakṣaṇaḥ / dvitīyaṃ sthūlasūkṣmādiśarīrasya vilakṣaṇam / tṛtīyaṃ kevalamokṣasaṅkalpaḥ / yathā śukanālakānyāyena mithyārajjusarppe bhramamāṇe sati tasya mokṣasādhanamāha / tatra jīvasvarūpaṃ lakṣaṇaṃ dṛṣṭisambandhena sūryaprabhayā pratibhāti tadvāsanā mahad hṛdi granthiḥ /
 

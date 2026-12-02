@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_AnandabhaTTa-vallAlacarita
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AnandabhaTTa-vallAlacarita.xml
 author: Ānandabhaṭṭa
-source_edition: 'Haraprasāda Śāstrī: Vallāla Caritam, Calcutta : Asiatic Society 1904 (Bibliotheca Indica, 164)'
+source_edition: 'Haraprasāda Śāstrī: Vallāla Caritam, Calcutta: Asiatic Society 1904 (Bibliotheca Indica, 164)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
@@ -574,7 +574,8 @@ avarodhe svāminī ca bhava mama caivāntaḥpurāṇām // 2,3.22 //
 ityuktvā smayamānastvāṃ vepamānāṃ samagrahīt /  
 sasakhīṃ yāpya yānena nināya vikramaṃ puram // 2,3.23 //
 
-tatastāmanavadyāṅgīṃ svasya gehe nyaveśayan bubhuje kāmato rājā rājakṛtye hatādaraḥ // 2,3.24 //
+tatastāmanavadyāṅgīṃ svasya gehe nyaveśayan  
+bubhuje kāmato rājā rājakṛtye hatādaraḥ // 2,3.24 //
 
 atyantaṃ lālitā sātu rājñā carmmāradārikā /  
 siṣeve 'varodhamadhye calaccāmaramārutam // 2,3.25 //
@@ -1757,7 +1758,8 @@ gulphau nigūḍhau madhyena nābhiraṅguṣṭhamānikā // 2,14.3 //
 gaṇḍairmadhūkapuṣpābhairna śirālā na lomaśā /  
 na saṃhatabhrūkuṭilā patiprāṇā patipriyā // 2,14.4 //
 
-bālā khelanakaiḥ kāle dattairdivyaphalāśanaiḥ modate yuvatī vastrālaṅkārāliṅganādibhiḥ // 2,14.5 //
+bālā khelanakaiḥ kāle dattairdivyaphalāśanaiḥ  
+modate yuvatī vastrālaṅkārāliṅganādibhiḥ // 2,14.5 //
 
 hṛṣyenmadhyavayāḥ prauḍhā ratakrīḍāsu kauśalaiḥ /  
 vṛddhā tu madhurālāpai rgauraveṇa ca yujyate // 2,14.6 //
@@ -2804,7 +2806,8 @@ tvaramāṇā diśo jagmuḥ sadārādiparicchadāḥ // 2,23.28 //
 ayodhyāṃ prayayuḥ kecit kecinmudgagiriṃ tathā /  
 candramāyutaṃ pāṭlīñca tāmraliptīñca kecana // 2,23.29 //
 
-tathodayaṃ puraṃ kecit kecinmānagaḍhaṃ yayuḥ,  
+tathodayaṃ puraṃ kecit kecinmānagaḍhaṃ yayuḥ,
+
 vinītañca puraṃ kecicchriṅkhalāmapi kecana // 2,23.30 //
 
 yena yātāstu te sarvve rājadaṇḍabhayārdditāḥ /  
@@ -3063,7 +3066,8 @@ kulālaḥ karmmakāraśca nāpito nava śāyakāḥ // 2,27\*.11 //
 tailiko gāndhiko vaidyaḥ satśūdrāśca prakīrttitāḥ /  
 satśūdrānāntu sarvveṣāṃ kāyastha uttamaḥ smṛtaḥ // 2,27\*.12 //
 
-viṣṇupādodbhavā gaṅgā punāti bhuvanatrayaṃ śataṃ jīva mahārāja tasyāḥ sahajavaṃśaja // 2,27\*.13 //
+viṣṇupādodbhavā gaṅgā punāti bhuvanatrayaṃ  
+śataṃ jīva mahārāja tasyāḥ sahajavaṃśaja // 2,27\*.13 //
 
 yadyat priyatamaṃ loke yasmiṃśca ramate manaḥ /  
 tattadacyutamuddiśya viprebhyaḥ pratipādaya // 2,27\*.14 //

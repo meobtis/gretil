@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_mAlinIvijayottaratantra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mAlinIvijayottaratantra.xml
-source_edition: 'Adhikaras 1-4, 7, 11-17: critical edition by Somadeva Vasudeva, Wolfson College, Oxford, July 2000 (critical apparatus not included) (also publ. Pondichery c2004, Collection indologie, 97); Adhikaras 5, 6, 8-10, 18-23: ed. by Madhusudan Kaul Shastri, Bombay 1922 (Kashmir series of texts and studies ; 37)'
+source_edition: 'Adhikaras 1-4, 7, 11-17: critical edition by Somadeva Vasudeva, Wolfson College, Oxford, July 2000 (critical apparatus not included) (also publ. Pondichery c2004, Collection indologie, 97); Adhikaras 5, 6, 8-10, 18-23: ed. by Madhusudan Kaul Shastri, Bombay 1922 (Kashmir series of texts and studies; 37)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'

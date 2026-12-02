@@ -21,7 +21,7 @@ keywords:
 
 # Ratnāvalī
 
-Ratnāvalī / (NRa)[^1]
+Ratnāvalī / (NRa)
 
 / namo ratnatrayāya //
 
@@ -44,7 +44,7 @@ chandād dveṣābhdayānmohādyo dharmaṃ nātivartate /
 sa śrāddha iti vijñeyaḥ śreyaso bhājanaṃ param // 1.6 //
 
 kāyavāṅmānasaṃ karma sarvaṃ samyakparīkṣya yaḥ /  
-parātmahitamājñāya sadā kuryātsa paṇḍitaḥ // 1.7 //[^2]
+parātmahitamājñāya sadā kuryātsa paṇḍitaḥ // 1.7 //
 
 ahiṃsā cauryaviratiḥ paradāravivarjanam /  
 mithyāpaiśunyapāruṣyābaddhavādeṣu saṃyamaḥ // 1.8 //
@@ -92,7 +92,7 @@ nivṛttiraśubhātkṛtsnātpravṛttistu śubhe sadā /
 manasā karmaṇā vācā dharmo 'yaṃ dvividhaḥ smṛtaḥ // 1.22 //
 
 narakapretatiryagbhyo dharmādasmādvimucyate /  
-nṛṣu deveṣu cāpnoti sukhaśrirājyavistarān // 1.23 //[^3]
+nṛṣu deveṣu cāpnoti sukhaśrirājyavistarān // 1.23 //
 
 dhyānāpramāṇārūpyaistu brahmādyasukhamaśnute /  
 ityabhyudayadharmo 'yaṃ phalaṃ cāsya samāsataḥ // 1.24 //
@@ -137,7 +137,7 @@ svaparobhayatastasya traikālyato 'pyaprāptitaḥ /
 ahaṃkāraḥ kṣayaṃ yāti tataḥ karma ca janma ca // 1.37 //
 
 evaṃ hetuphalotpādaṃ paśyaṃstatkṣayameva ca /  
-nāstitāmastitāṃ caiva naiti lokasya tattvataḥ // 1.38 //[^4]
+nāstitāmastitāṃ caiva naiti lokasya tattvataḥ // 1.38 //
 
 sarvaduḥkhakṣayaṃ dhama śrutvaivamaparīkṣakaḥ /  
 saṃkampatyaparijñānādabhayasthānakātaraḥ // 1.39 //
@@ -185,7 +185,7 @@ dūrībhūtairyathābhūto loko 'yaṃ dṛśayate tathā /
 na dṛśyate tadāsannairanimitto marīcivat // 1.53 //
 
 [marīcistoyasadṛśī yathā nāmbu na] cārthataḥ /  
-skandhāstathātmasadṛśā nātmāno nāpi te 'rthataḥ // 1.54 //[^5]
+skandhāstathātmasadṛśā nātmāno nāpi te 'rthataḥ // 1.54 //
 
 marīcīṃ toyamityetaditi matvāgato 'tra san /  
 yadi nāstīti tattoyaṃ [gṛṇhīyānmūḍha eva saḥ // 1.55 //
@@ -230,7 +230,7 @@ kṣaṇike sarvathā bhāve kutaḥ kācitpurāṇatā /
 sthairyādakṣaṇike cāpi kutaḥ kācitpurāṇatā // 1.68 //
 
 yathānto 'sti kṣaṇasyaivamādirmadhyaṃ ca kalpyatām /  
-tryātmakatvāt kṣaṇasyaivaṃ na lokasya kṣaṇaṃ sthitiḥ // 1.69 //[^6]
+tryātmakatvāt kṣaṇasyaivaṃ na lokasya kṣaṇaṃ sthitiḥ // 1.69 //
 
 ādimadhyāvasānāni[cintyāni kṣaṇavatpunaḥ /  
 ādimadhyā] vasānatvaṃ na svataḥ parato 'pi vā // 1.70 //
@@ -279,7 +279,7 @@ asaṃkhyeyā gatā buddhāstathaiṣyantyatha sāṃpratāḥ /
 koṭyagraśaśca sattvāntastebhyastraikālyajo mataḥ // 2.7 //
 
 vṛddhiheturna lokasya kṣayastrikālyasaṃbhavaḥ /  
-sarvajñena kathaṃ tasya pūrvānto 'vyākṛtaḥ kṛtaḥ // 2.8 //[^7]
+sarvajñena kathaṃ tasya pūrvānto 'vyākṛtaḥ kṛtaḥ // 2.8 //
 
 etattu dharmagāmbhīya yattadguhyaṃ pṛthagjane /  
 māyopamatvaṃ lokasya buddhānāṃ śāsanāmṛtam // 2.9 //
@@ -327,7 +327,7 @@ tasmādatra pratikṣepaṃ dṛṣṭiṃ tyaktvā ca nāstikīm /
 samyagjñānaparaṃ yatnaṃ kuru sarvārthasiddhaye // 2.23 //
 
 dharmasyāsyāparijñānādahaṃkāro 'nuvartate /  
-tataḥ śubhāśubhaṃ karma tato janma śubhāśubham // 2.24 //[^8]
+tataḥ śubhāśubhaṃ karma tato janma śubhāśubham // 2.24 //
 
 tasmādyāvadavijñāto dharmo 'haṃkāraśātanaḥ /  
 dānaśīlakṣamādharme tāvadādaravān bhava // 2.25 //
@@ -375,7 +375,7 @@ satyatyāgaśamaprajño caturbhadro narādhipaḥ /
 dharmaścaturbhadra iva stūyate devamānuṣaiḥ // 2.39 //
 
 nigṛhyavādibhiḥ suddhaiḥ prajñākāruṇyanirmalaiḥ /  
-sahāsīnasya satataṃ prajñā dharmaśca vardhate // 2.40 //[^9]
+sahāsīnasya satataṃ prajñā dharmaśca vardhate // 2.40 //
 
 durlabhāḥ pathyavaktāraḥ śrotārastvatidurlabhāḥ /  
 tebhyo 'tidurlabhatamā ye pathyasyāśukāriṇaḥ // 2.41 //
@@ -425,7 +425,7 @@ iha pathyadanaṃ loke na vahatyabhṛto bhṛtaḥ /
 yācakastvabhṛto 'mutra hīnaḥ śataguṇodvahaḥ // 4.8 //
 
 udāracittaḥ satataṃ bhavodārakriyārataḥ /  
-udārakarmaṇaḥ sarvamudāraṃ jāyate phalam // 4.9 //[^10]
+udārakarmaṇaḥ sarvamudāraṃ jāyate phalam // 4.9 //
 
 manorathairapi klībairanālīḍhaṃ narādhipaiḥ /  
 kuru dharmāspadaṃ śrīmatkhyātaṃ ratnatrayāspadam // 4.10 //
@@ -473,7 +473,7 @@ akṣudrāṃstyāginaḥ śūrān snigdhān saṃbhoginaḥ sthirān /
 kuru nityāpramattāṃśca dhārmikān daṇḍanāyakān // 4.24 //
 
 dharmaśīlān śūcīn dakṣān kāryajñān śāstrakovidān /  
-kṛtavṛttīn samān snigdhān vṛddhānadhikṛtān kuru // 4.25 //[^11]
+kṛtavṛttīn samān snigdhān vṛddhānadhikṛtān kuru // 4.25 //
 
 pratimāsaṃ ca tebhyastvaṃ sarvamāyavyayaṃ śṛṇu /  
 śrutvā dharmādhikārādyaṃ kāryaṃ sarvaṃ svayaṃ vada // 4.26 //
@@ -521,7 +521,7 @@ saṃmānasphītakusumaḥ saṃpradānamahāphalaḥ /
 rājavṛkṣaḥ kṣamācchāyaḥ sevyate bhṛtyapakṣibhiḥ // 4.40 //
 
 tyāgaśīlamayo rājā tejasvī bhavati priyaḥ /  
-śarkarāmodako yadvadelāmaricakarkaśaḥ // 4.41 //[^12]
+śarkarāmodako yadvadelāmaricakarkaśaḥ // 4.41 //
 
 mātsyanyāyaśca te naivaṃ nyāyādrājyaṃ bhaviṣyati /  
 na cānyāyo na vādharmo dharmaścaivaṃ bhaviṣyati // 4.42 //
@@ -569,7 +569,7 @@ atītānāgatā vyarthā viṣayāḥ sārdhamindriyaiḥ /
 tadudvayānatiriktatvād vyarthā ye 'pi ca sāṃpratāḥ // 4.56 //
 
 alātacakraṃ gṛṇhāti yathā cakṣurviparyayāt /  
-tathendriyāṇi gṛṇhanti viṣayān sāṃpratāniva // 4.57 //[^13]
+tathendriyāṇi gṛṇhanti viṣayān sāṃpratāniva // 4.57 //
 
 indriyāṇindriyāerthāśca pañcabhūtamayā matāḥ /  
 pratisvaṃ bhūtavaiyarthyādeṣāṃ vyarthatvamarthataḥ // 4.58 //
@@ -617,7 +617,7 @@ viṣeṇāpi viṣaṃ hanyādyathaivoktaṃ cikitsakaiḥ /
 duḥkhenāpyahitaṃ hanyādityukte kiṃ virudhyate // 4.72 //
 
 manaḥpūrvaṃgamā dharmā manaḥśreṣṭhā iti śruteḥ /  
-hitaṃ hitamanāḥ kurvan duḥkhenāpyahitaṃ katham // 4.73 //[^14]
+hitaṃ hitamanāḥ kurvan duḥkhenāpyahitaṃ katham // 4.73 //
 
 duḥkhamapyāyatīpathyaṃ kāryaṃ kimu sukhaṃ hitam /  
 ātmanaśca pareṣāṃ ca dharma eṣā sanātanaḥ // 4.74 //
@@ -665,7 +665,7 @@ tathāgatābhisaṃdhyoktānyasukhaṃ jñātumityataḥ /
 ekayānatriyānoktādātmā rakṣya upekṣayā // 4.88 //
 
 upekṣayā hi nāpuṇyaṃ dvesātpāpaṃ kutaḥ śubham /  
-mahāyāne yato dveṣo nātmakāmaiḥ kṛto 'rhati // 4.89 //[^15]
+mahāyāne yato dveṣo nātmakāmaiḥ kṛto 'rhati // 4.89 //
 
 na bodhisattvapraṇidhirna caryāpariṇāmanā /  
 uktāḥ śrāvakayāne 'smādbodhisattvaḥ kutastataḥ // 4.90 //
@@ -701,33 +701,3 @@ atha lokasya vaidharmyādrājyaṃ dharmeṇa duṣkaram /
 tato dharmayaśorthaṃ te pravrajyādhigamaḥ kṣamaḥ // 4.100 //
 
 ratnāvalyāṃ rājavṛttopadeśo nāma caturthaḥ paricchedaḥ //
-
-[^1]: **Vaidya 296**
-
-[^2]: **Vaidya 297**
-
-[^3]: **Vaidya 298**
-
-[^4]: **Vaidya 299**
-
-[^5]: **Vaidya 300**
-
-[^6]: **Vaidya 301**
-
-[^7]: **Vaidya 302**
-
-[^8]: **Vaidya 303**
-
-[^9]: **Vaidya 304**
-
-[^10]: **Vaidya 305**
-
-[^11]: **Vaidya 306**
-
-[^12]: **Vaidya 307**
-
-[^13]: **Vaidya 308**
-
-[^14]: **Vaidya 309**
-
-[^15]: **Vaidya 310**

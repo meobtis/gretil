@@ -21,11 +21,11 @@ keywords:
 
 # Bhāvopahārastotra with Vivaraṇa commentary by Ramyadeva Bhaṭṭa
 
-Viv: 1. svavimarśavikacakānana&samunmiṣadviṣayakusumasaṃtatyā karaṇeśvarībhir abhitaḥ & samarcito bodhabhairavo jayati 2. vimarśamayyā nijaśaktidevyā & viśvaprathābhairavakḷptapūjaḥ jayaty akāmoditaraśmirūpa&svaśaktipuñjātmajacakranāthaḥ \\var{puñjātmaja\\lem puñjākara \\kha} 3. kramākramakriyākrānti&vyatikramanikṛntanam devaṃ cakraṃ śraye krīḍā&kroḍīkṛtakṛtāntakam
+Viv: 1. svavimarśavikacakānana&samunmiṣadviṣayakusumasaṃtatyā karaṇeśvarībhir abhitaḥ & samarcito bodhabhairavo jayati 2. vimarśamayyā nijaśaktidevyā & viśvaprathābhairavakḷptapūjaḥ jayaty akāmoditaraśmirūpa&svaśaktipuñjātmajacakranāthaḥ [^1] 3. kramākramakriyākrānti&vyatikramanikṛntanam devaṃ cakraṃ śraye krīḍā&kroḍīkṛtakṛtāntakam
 
 iha hi niruttaranirniketanāvaṭaviṭaṅkasaṃkalitasakalakalanākulaṃ paramabhairavacakreśvarasatatattvam avācyavācakam avarṇanirvarṇanam anādyanantam antarbahīrūpam apūjyapūjakam api prasaradādyodyantṛtāvatārakramāvatāritapañcavāhaprapañcamayākṛtrimapūjyapūjanakakrameṇa protsphurati iti rītir avigītasukhasaṃpradāyasaraṇisamanugatasarvāgamāntaraghumaghumāyamānaśrīvijñānabhairavādiṣu svakaṇṭhenaivabhagavatā nirṇītā, śrīsvatantrabhaṭṭārakādiṣu ca
 
-Q: akṛtvā mānasaṃ yāgaṃ[^1]
+Q: akṛtvā mānasaṃ yāgaṃ[^2]
 
 ityādivākyair dhvanitā mānasayāgātirekiṇī sarvabhāvopahṛtiḥ, tām eva bhaṭṭārakapādāḥ stotramukhena prakaṭayanta ādiślokena āsūtrayanti
 
@@ -34,13 +34,13 @@ ityādivākyair dhvanitā mānasayāgātirekiṇī sarvabhāvopahṛtiḥ, tām 
 
 Viv: bhavāya helāmātrodbhāvitabhavābhavāya namaḥ / nama iti namaḥśabdagatavarṇadvayavityāsena (?) caturthyantapadāveditatatsvarūpasarvāvedananayena unmanībhāvaḥ tatsamāviṣṭena sūcitaḥ, tena tatra mano vilāpayāmīty arthaḥ / kāladehaṃ vā kālavikalpanollāsikāmīhaṃ vā sūryakalājālena dvādaśātmakamarīcicayena yo 'paharatīti tacchīlo 'yam akramapadena darśitaḥ, sūrīnāmakalājālena madhyamadhāmānuvedhena bhāvābhāvabhūmyullaṅghanātmanā kāladehāpahārī mahāhaṅkārātmakamahākāladeham apahartuṃ śīlaṃ yasya sa tathoktaḥ / tad uktaṃ
 
-Q: kālīṃ mahākālam alaṃgrasantīm[^2]
+Q: kālīṃ mahākālam alaṃgrasantīm[^3]
 
 ityādi / tataś ca sūryakalājālena vā sūryakalājālam eva vā kāladeham apaharatīty alaṃgrāsamahaughaḥ prakaṭitaḥ, na hy akramānākhyaparaciccakreśvarīsamudaye kālo nāma kaścid upapadyate / tad uktaṃ mayaivākramakallolakārikāsu
 
 Q: kālaḥ kālena kālyaś cet & kālaḥ kālyeta kena vā akālya eva kālaś cet & kālya eva tathāḷna kim mṛtyuḥ sphuratprakāśāntar&nigīrṇo nigiret katham asphurann aprakāśatvān & nāntargrāhyo 'thavā na kim
 
-iti / tathādhārādheyau ṣaḍadhvataduttīrṇarūpau bhavābhavau tatsthyaivāsya, udyogāvabhāsacarvaṇavilāpanataduttarakṛtyayogāt pīṭha iva pīṭho yasya \\pratika{ādhārādhyeyapīṭhāya} iti tu pāṭhe ādhāre dhyeyā śaktir eva tadadhiṣṭhānena sādhiṣṭhānatvāt pīṭho yasya tasmai bhavāya, abhavadāyine 'śivaparikhaṇḍanāya mokṣapradāya vā nama ity anena kāladehāpahāriṇādhārādheyapīṭhatvapratipādanena sarvātmasātkaraṇalakṣaṇaḥ satatodito 'kṛtrimapūjānaya uṭṭaṅkitaḥ / atrāpahāripadena saṃhāra uktaḥ, pīṭhapadena sthitikramah, bhavapadena sṛṣṭiḥ, ity akramaughaḥ sṛṣṭiparyavasānenānena ślokena carcitaḥ / caturthasya sakalakramākramabhittibhūtatvāt pṛthag anabhidhānam eva /
+iti / tathādhārādheyau ṣaḍadhvataduttīrṇarūpau bhavābhavau tatsthyaivāsya, udyogāvabhāsacarvaṇavilāpanataduttarakṛtyayogāt pīṭha iva pīṭho yasya ādhārādhyeyapīṭhāya iti tu pāṭhe ādhāre dhyeyā śaktir eva tadadhiṣṭhānena sādhiṣṭhānatvāt pīṭho yasya tasmai bhavāya, abhavadāyine 'śivaparikhaṇḍanāya mokṣapradāya vā nama ity anena kāladehāpahāriṇādhārādheyapīṭhatvapratipādanena sarvātmasātkaraṇalakṣaṇaḥ satatodito 'kṛtrimapūjānaya uṭṭaṅkitaḥ / atrāpahāripadena saṃhāra uktaḥ, pīṭhapadena sthitikramah, bhavapadena sṛṣṭiḥ, ity akramaughaḥ sṛṣṭiparyavasānenānena ślokena carcitaḥ / caturthasya sakalakramākramabhittibhūtatvāt pṛthag anabhidhānam eva /
 
 atha sthitipradhānasṛṣṭisaṃhāraparighaṭṭanena dvitīyaṃ pūjākramaṃ darśayati:
 
@@ -59,16 +59,16 @@ Q: krīḍaty ātmamayair bhāvair & bālaḥ krīḍanakair iva //
 Q: prabuddhapūrṇabhāvābhyāṃ & vibhajyātmānam ātmanā /  
 Q: aprabuddhaprabuddhena & krīḍārthaṃ bhāvayed bhṛśam //
 
-iti / \\pratika{māline} dhāriṇe iti sthitiḥ / \\pratika{ānandadehāya} iti sṛṣṭis tasyā ānandarūpatvāt, \\pratika{avyaktamūrtaye} iti saṃhāraḥ / ayam api satatasiddha eva pūjākramaḥ //
+iti / māline dhāriṇe iti sthitiḥ / ānandadehāya iti sṛṣṭis tasyā ānandarūpatvāt, avyaktamūrtaye iti saṃhāraḥ / ayam api satatasiddha eva pūjākramaḥ //
 
 atha guṇībhūtasṛṣṭisthitirūpatṛtīyacakrākramapūjāṃ pratijānīte
 
 namaḥ pāśaughasaṃghaṭṭalayaviśleṣakāriṇe  
 mantragarbhodarasthāya harāya paramātmane // 3 //
 
-Viv: pāśānām -- āṇavamāyīyakārmikāṇām malānām oghaḥ tasya saṃghaṭṭa ahetukena kenāpi krameṇa ullāsaḥ, tena vā tatra vā tasya vā yo 'yaṃ layaḥ, tathā viśleṣaḥ pṛthagbhāvas tatkaraṇaśīlatvena vartamānāya sadā tritayakāritvān nāntarīyakaṃ tirodhānānugrahakāritvaṃ dhvanitam / \\pratika{mantragarbhodarasthāya} ity atra tridhā gurvāmnāyaḥ -- mantrā varṇarūpā garbhe yasyāḥ sā mālinī mantragarbhā tadantargatā tasyā udare vācyatvenābhyantare tiṣṭhatīti sa tathā, athavā mantrāṇāṃ garbho mantragarbhaḥ prathamasvaras tasyodaram uttarapakṣapratikṣepeṇa madhyamakalā tuṭyardharūpā tatra sthitā, athavā mananatrāṇadharmitvān marīciṣu sthityuditāsu mantra ityādirūpatayā yo 'yam anārāvarāvo rāvasaṃghaṭṭakatayā
+Viv: pāśānām -- āṇavamāyīyakārmikāṇām malānām oghaḥ tasya saṃghaṭṭa ahetukena kenāpi krameṇa ullāsaḥ, tena vā tatra vā tasya vā yo 'yaṃ layaḥ, tathā viśleṣaḥ pṛthagbhāvas tatkaraṇaśīlatvena vartamānāya sadā tritayakāritvān nāntarīyakaṃ tirodhānānugrahakāritvaṃ dhvanitam / mantragarbhodarasthāya ity atra tridhā gurvāmnāyaḥ -- mantrā varṇarūpā garbhe yasyāḥ sā mālinī mantragarbhā tadantargatā tasyā udare vācyatvenābhyantare tiṣṭhatīti sa tathā, athavā mantrāṇāṃ garbho mantragarbhaḥ prathamasvaras tasyodaram uttarapakṣapratikṣepeṇa madhyamakalā tuṭyardharūpā tatra sthitā, athavā mananatrāṇadharmitvān marīciṣu sthityuditāsu mantra ityādirūpatayā yo 'yam anārāvarāvo rāvasaṃghaṭṭakatayā
 
-Q: tvām ajām akṛtapañcakāraṇa&drāvaṇoḍḍamaradhāmabhairavīm / Q: staumy anāhatahatavyatikrama&sphārarāvakṛtavīraghaṭṭanām[^3]
+Q: tvām ajām akṛtapañcakāraṇa&drāvaṇoḍḍamaradhāmabhairavīm / Q: staumy anāhatahatavyatikrama&sphārarāvakṛtavīraghaṭṭanām[^4]
 
 ityādyasmadviracitākulakaulikātriṃśikoktasvarūpas tasya garbhaṃ gahanam avaṭarūpaṃ tadudare tadgamanikāgamye dhāmni tiṣṭhatīti sa tathoktaḥ, sarvatra cātrādyabhaṭṭārakopadeśa eva virājate tasyaiva paramātmatvāt, ata evātra bhavaśivaharaśabdaiḥ ślokatrayoditasṛṣṭyādyupadeśacaramasyānākhyasya sarvāntaścāritvam avāggocaratvāt sūcitam eva / atraughasaṃghaṭṭaśabdābhyāṃ sṛṣṭisthityoḥ, haraśabdena saṃhārasya dyotane 'kṛtakā kāpi pūjā nirūpitaiva //3
 
@@ -100,7 +100,7 @@ tām eva snānakrameṇa prastauti
 hṛtpuṣkarākhye snātvāntas tīrthe yoginiṣevite  
 saṃbodhadhautavasanaḥ śyāmakaṇṭhaṃ yajāmy aham // 7 //
 
-Viv: hṛtpuṣkaraṃ hṛtpadmaṃ tatra baddhalakṣyatayā snātvā sakalamalavidhūnananaṃ vidhāya, athavā haratīti hṛt saṃhārasaṃhāriṇīrūpam, etad eva hṛtpuṣkaraṃ tīrthaṃ sarvacakrāṇāṃ tatraiva paramaviśrāntilābhāt, tatra sarvaviśuddhim ādāya yogino 'tra pararaśmirūpāḥ, samyag bodhaḥ saṃbodhas tad eva dhautaṃ sakalakālikāviśuddhaṃ vasanam aśeṣācchādakatayā vartamānam yasya, iti sarvottīrṇasarvamayatoktiḥ, śyāmakaṇṭhaḥ sarvaghaṭṭakamahātamisrārūpasaṃkalanadhāmātmikā śyāmā kaṇṭhe gale yasya / yathoktam Q: pānāśanaprasādhana&saṃbhuktasamastaviśvayā śivayā Q: pralayotsavasarabhasayā & dṛḍham upagūḍhaṃ śivaṃ vande[^4]
+Viv: hṛtpuṣkaraṃ hṛtpadmaṃ tatra baddhalakṣyatayā snātvā sakalamalavidhūnananaṃ vidhāya, athavā haratīti hṛt saṃhārasaṃhāriṇīrūpam, etad eva hṛtpuṣkaraṃ tīrthaṃ sarvacakrāṇāṃ tatraiva paramaviśrāntilābhāt, tatra sarvaviśuddhim ādāya yogino 'tra pararaśmirūpāḥ, samyag bodhaḥ saṃbodhas tad eva dhautaṃ sakalakālikāviśuddhaṃ vasanam aśeṣācchādakatayā vartamānam yasya, iti sarvottīrṇasarvamayatoktiḥ, śyāmakaṇṭhaḥ sarvaghaṭṭakamahātamisrārūpasaṃkalanadhāmātmikā śyāmā kaṇṭhe gale yasya / yathoktam Q: pānāśanaprasādhana&saṃbhuktasamastaviśvayā śivayā Q: pralayotsavasarabhasayā & dṛḍham upagūḍhaṃ śivaṃ vande[^5]
 
 iti //7//
 
@@ -262,7 +262,7 @@ mantrādhvani nadāmy antaḥ kim u bāhyārthabhāvanaiḥ // 33 //
 Viv: tvanmayotkarṣeṣu śṛṅgārādiṣv api raseṣv āveśāt tvadanukārivikīrṇanijamarīcimayakarakalpitasaṃkīrṇāsaṃkīrṇapatākādisamudbodhitabhāvavaibhavābhinayo bhavābhavodghaṭṭanavighaṭṭanajavanikāprāveśanirgamanākampitasvarūpo 'pi nṛttam ārabhe, tad uktaṃ mayā śivarātrivicāravārtike
 
 Q: nityamāttakaraṇakramonmiṣac&citrabhāvaśatasaṃniveśinīḥ /  
-Q: niṣkriyo nijamarīcinartakīr & nartayāmi paranṛttadaiśikaḥ //[^5]
+Q: niṣkriyo nijamarīcinartakīr & nartayāmi paranṛttadaiśikaḥ //[^6]
 
 iti / mantrādhvani dhvanidhāmani guptabhāṣaṇapravaṇapaśyantīpade, yad vā vācyavācakādhvaṣaṭkamadhyavartipañcamantramahimani, nadāmi cidbhairavaikaghanatāpramodena garjāmi / kiṃ varākair bāhyaviṣayavikalpātaṅkaiḥ, iti pararasaparitṛptimahodgāraṃ prakaṭayati \`\`na māmy antaḥ kim u bāhye 'tra bhauvane'' iti vā pāṭhaḥ, tatra na māmi na varte kim u bhauvane kalādāv akalānte bhuvanādhvanītyarthaḥ //33//
 
@@ -361,12 +361,14 @@ anugrahaikakāraṇaṃ & namāmy ahaṃ gurukramam //
 yogānandābhidhānadvijavaravadanāyātapīṭheśidevī&pādāvadyotitājñapraṇayanajanitānantasotsāhaharṣaḥ /  
 stotre bhāvopahāre vivaraṇam akarod ramyadevo dvijanmā &janmādyāyāsabhaṅgapravaṇamatilasatsadrahasyopadeśaḥ //
 
-[^1]: SvaTa 3.32c
+[^1]: puñjātmaja] puñjākara kha
 
-[^2]: source?
+[^2]: SvaTa 3.32c
 
-[^3]: akulakaulikātriṃśikā of RamyadevaBhaṭṭa
+[^3]: source?
 
-[^4]: Utp. Stotrāvalī 16.19--21
+[^4]: akulakaulikātriṃśikā of RamyadevaBhaṭṭa
 
-[^5]: [Śivarātrivicāravārtika of Ramyadeva]
+[^5]: Utp. Stotrāvalī 16.19--21
+
+[^6]: [Śivarātrivicāravārtika of Ramyadeva]

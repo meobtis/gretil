@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_pauSkarasaMhitA-27-43
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pauSkarasaMhitA-27-43.xml
-source_edition: 'Prabhakar Pandurang Apte: Pauṣkarasaṃhitā : dvitīyo bhāgaḥ, Tirupati 2006 (Rashtriya Sanskrit Vidyapeetha Series, 120)'
+source_edition: 'Prabhakar Pandurang Apte: Pauṣkarasaṃhitā: dvitīyo bhāgaḥ, Tirupati 2006 (Rashtriya Sanskrit Vidyapeetha Series, 120)'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -1125,7 +1125,8 @@ sthagayitvā pareṇaiva pātreṇa ca kajena tu // 27.362 //
 dyāvāpṛthivyau te pātre boddhavye dvija pūrite /  
 nidhāya cāryayitvā tu svottarottaramūlataḥ // 27.363 //
 
-tāsu sūkṣmapitṛvyaktiṃ sāmānyacisvarūpaṃ tu tāraśabdaikatā gatam // 27.364 //
+tāsu sūkṣmapitṛvyaktiṃ  
+sāmānyacisvarūpaṃ tu tāraśabdaikatā gatam // 27.364 //
 
 svavṛttimārgeṇāyātāṃ ruddhāṃ kuryāt kuśāsane /  
 natroditakrameṇaiva prabhāvena vibhāvayet // 27.365 //

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_antarvyAptisamarthana
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_antarvyAptisamarthana.xml
-source_edition: 'Haraprasad Shastri. Six Buddhist Nyaya tracts in Sanskrit. Calcutta : The Asiatic Society, 1989, 1-114.'
+source_edition: 'Haraprasad Shastri. Six Buddhist Nyaya tracts in Sanskrit. Calcutta: The Asiatic Society, 1989, 1-114.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

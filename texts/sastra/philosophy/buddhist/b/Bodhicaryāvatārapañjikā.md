@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_prajJAkaramati-bodhicaryAvatArapaJjikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prajJAkaramati-bodhicaryAvatArapaJjikA.xml
 author: Prajñākaramati
-source_edition: 'P.L. Vaidya: Bodhicaryāvatāra of Śāntideva with the Commentary Pañjika of Prajñākaramati. Darbhanga : Mithila Institute, 1960. (Buddhist Sanskrit Texts, 12).'
+source_edition: 'P.L. Vaidya: Bodhicaryāvatāra of Śāntideva with the Commentary Pañjika of Prajñākaramati. Darbhanga: Mithila Institute, 1960. (Buddhist Sanskrit Texts, 12).'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -1216,7 +1216,8 @@ na kleśā viṣayeṣu nendriyagaṇe nāpyantarāle sthitā nāto 'nyatra kuha
 
 manojñādiviṣayadarśane 'pi keṣāṃcitsaṃvṛtendriyāṇāṃ kleśānutpatteḥ paramāṇuśo vicāre 'pi tatrādarśanāt / na viṣayeṣu, nāpi cakṣurādīndriyagaṇe pūrvavat, dharmacintādyavasthāyāmindriyasadbhāve 'pyanupalabdheḥ / nāpi viṣayendriyayorantarāle madhye tiṣṭhanti, dṛśyānāmanupalabdhereva / na ca etebhyo 'nyasmin sthāne kvacidavasthitā niścitāḥ / ato nirmūlatayā tattvaśūnyā āgantukā eva, abhūtaparikalpamātraprasūtatvāt / tathābhūtā api jagadaśeṣaṃ mathnanti / tathā ca kimatra samucitamasti? āha-
 
-māyaiveyamato vimuñca hṛdayaṃ trāsaṃ bhajasvodyamaṃ prajñārthaṃ kimakāṇḍa eva narakeṣvātmānamābādhase // 4.47 //
+māyaiveyamato vimuñca hṛdayaṃ trāsaṃ bhajasvodyamaṃ  
+prajñārthaṃ kimakāṇḍa eva narakeṣvātmānamābādhase // 4.47 //
 
 yathā hi māyā hastyākāratayā tadākāraśūnyāpi mantrauṣadhaprabhāvādidaṃpratyayatayā mantreṇa tattvarahitāpi pratibhāsate, tathā amī api kleśā viparyāsanimittā ayoniśomanasikārasamudbhūtā idaṃpratītyatāmātrato nistattvā eva prakāśante / ato vijahīhi hṛdaya trāsaṃ kleśebhyaḥ / ke nāma amī varākāḥ paramārthato vicāryamāṇāḥ? ato bhajasva udyamam, utsāhaṃ kuruṣva prajñārthaṃ tattvapravicayādhigamāya / kimakāṇḍa eva niṣprayojanameva narakeṣu saṃghātādiṣu kleśavaśagatayā ātmānamābādhase, pīḍayasi?
 
@@ -2490,7 +2491,7 @@ svato 'cidrūpamicchanti nityaṃ sarvagataṃ tathā //
 śubhāśubhānāṃ kartāraṃ karmaṇāṃ tatphalasya ca /  
 bhoktāraṃ cetanāyogāccetanaṃ na svarūpataḥ //
 
-[tattvasaṃgraha-171-72] tathā ca akiṃcitkara evāsau, kvacidapi kārye 'nupayogāt / atha aparasahakāripratyayasaṃnidhau niṣkriyasyāpi tasya kriyā[bhyu]pagamyate / yaduktamjñānayatnādisaṃbandhaḥ kartṛtvaṃ tasya bhaṇyate / iti /
+[tattvasaṃgraha-171-72] tathā ca akiṃcitkara evāsau, kvacidapi kārye 'nupayogāt / atha aparasahakāripratyayasaṃnidhau niṣkriyasyāpi tasya kriyā[bhyu]pagamyate / yaduktam- jñānayatnādisaṃbandhaḥ kartṛtvaṃ tasya bhaṇyate / iti /
 
 atrāha-
 
@@ -4019,7 +4020,8 @@ mitramiti suhṛt / uktaṃ tathāgatenetyāgameṣu uktam / kasmāt? yasmāt sv
 
 evaṃ sati tatsaṃvāsodbhūtadoṣaparihārārthaṃ sukhena] saumanasyena ca vihārāya vivekakāmena mayā araṇyaniṣevaṇāya yatitavyamiti tadanuśaṃsāṃ darśayannāha-
 
-nāvadhyāyanti taravo na cārādhyāḥ prayatnataḥ kadā taiḥ sukhasaṃvāsaiḥ saha vāso bhavenmama // 8.26 //
+nāvadhyāyanti taravo na cārādhyāḥ prayatnataḥ  
+kadā taiḥ sukhasaṃvāsaiḥ saha vāso bhavenmama // 8.26 //
 
 taravo vṛkṣāḥ nāvadhyāyanti, na ca ārādhyāḥ ārādhayitavyāḥ prayatnata iti / tadanukūlasamācaraṇena araṇyādiṣu vasatā viṣamābhiprāyarahitatvāt / iti kadā taistarubhiḥ saha vāso bhavenmama? kibhūtaiḥ sukhasaṃvāsairityāśaṃsati / sukhahetutvāt sukhamiti pūrvavat //
 
@@ -4503,7 +4505,8 @@ pādaduḥkhaṃ na hastasya kasmāttattena rakṣyate // 8.99 //
 
 atha-
 
-ayuktamapi cedetadahaṃkārātpravartate tadayuktaṃ nivartyaṃ tatsvamanyacca yathābalam // 8.100 //
+ayuktamapi cedetadahaṃkārātpravartate  
+tadayuktaṃ nivartyaṃ tatsvamanyacca yathābalam // 8.100 //
 
 ahaṃkāro 'smin kāye ahamityātmagrahādātmano 'bhāve 'pi / pravartate jāyate pādādau rakṣaṇamanasikāraḥ / naitat sādhu / yato yadayuktaṃ yuktyā saṃgataṃ na bhavati, tannivartyamapasāryaṃ svakīyaṃ parakīyaṃ ca yathābalaṃ yathāsāmarthyam / śaktivaikalyādeva tadupekṣitumucitamiti bhāvaḥ //
 
@@ -5272,7 +5275,7 @@ kiṃ ca / uktaṃ ca kathitaṃ ca lokanāthena lokānāṃ sarvasattvānāṃ 
 
 na cchinatti yathātmānamasidhārā tathā manaḥ // 9.17 //
 
-yathā sutīkṣṇāpyasidhārā khaṅgadhārā tadanyavadātmānaṃ svakāyaṃ na cchinatti na vighāṭayati, svātmani kriyāvirodhāt, tathā manaḥ / asidhārāvaccittamapi svātmānaṃ na paśyatīti yojyam / tathā hi na tadevaikaṃ jñānaṃ vedyavedakavedanātmasvabhāvatrayaṃ yuktam / ekasya niraṃśasya trisvabhāvatāyogāt / tatredamuktamāryaratnacūḍasūtresa cittaṃ parigaveṣamāṇo nādhyātmaṃ cittaṃ samanupaśyati / na bahirdhā cittaṃ samanupaśyati / na skadheṣu cittaṃ samanupaśyati / na dhātuṣu cittaṃ samanupaśyati / nāyataneṣu cittaṃ samanupaśyati / sa cittamasamanupaśyaṃścittadhārāṃ paryeṣate- kutaścittasyotpattiriti / ālambane sati cittamutpadyate /
+yathā sutīkṣṇāpyasidhārā khaṅgadhārā tadanyavadātmānaṃ svakāyaṃ na cchinatti na vighāṭayati, svātmani kriyāvirodhāt, tathā manaḥ / asidhārāvaccittamapi svātmānaṃ na paśyatīti yojyam / tathā hi na tadevaikaṃ jñānaṃ vedyavedakavedanātmasvabhāvatrayaṃ yuktam / ekasya niraṃśasya trisvabhāvatāyogāt / tatredamuktamāryaratnacūḍasūtre- sa cittaṃ parigaveṣamāṇo nādhyātmaṃ cittaṃ samanupaśyati / na bahirdhā cittaṃ samanupaśyati / na skadheṣu cittaṃ samanupaśyati / na dhātuṣu cittaṃ samanupaśyati / nāyataneṣu cittaṃ samanupaśyati / sa cittamasamanupaśyaṃścittadhārāṃ paryeṣate- kutaścittasyotpattiriti / ālambane sati cittamutpadyate /
 
 tat kimanyaccittamanyadālambanam, atha yadevālambanaṃ tadeva cittam? yadi tāvadanyadālambanamanyaccittam, tad dvicittatā bhaviṣyati / atha yadevālambanaṃ tadeva cittam, tat kathaṃ cittaṃ cittaṃ paśyati? na hi cittaṃ cittaṃ samanupaśyati / tadyathā na tasyaiva asidhārayā saiva asiṃdhārā śakyate chettum, na tenaiva aṅgulyagreṇa tadeva aṅgulyagraṃ spraṣṭuṃ śakyate, evameva tenaiva cittena tadeva cittaṃ draṣṭumiti vistaraḥ //
 
@@ -5551,7 +5554,7 @@ tulyaiva samaiva / paṭhyate āgame pratipādyate / yasmāt tiṣṭhato nirv�
 
 api ca sarvapuṇyapāpasadbhāve sarveṣāmāgamaḥ sākṣītyāha āgamāccetyādiāgamācca phalaṃ tatra saṃvṛtyā tattvato 'pi vā /
 
-kimatra upapattyantareṇa? āgamāt bhagavatpravacanāt phalaṃ bhagavatpūjākṛtaṃ mahābhogatādilakṣaṇamavagamyate / tatreti nirvṛtānirvṛte bhagavati pūjāyām / etāvāṃstu viśeṣaḥ- kasyacit tat phalaṃ sāṃvṛtam, kasyacit punaḥ pāramārthikamabhimatam / evamanantaravicāramanādṛtya viśeṣeṇocyate / saṃvṛtyā tattvato 'pi vā puṇyapāpakriyāyāḥ phalaṃ bhagavadāgamāt pratīyate, tatra ca āvayoravivāda eva tatra idamuktaṃ bhagavatā puṣpakūṭadhāraṇyāmye kecit siṃhavikrīḍita tathāgatasya pūjāṃ kariṣyanti tiṣṭhato vā parinirvṛtasya vā, sarve te triyānādekatareṇa yānena parinirvāsyanti / yaśca khalu siṃhavikrīḍita tathāgatamarhantaṃ samyaksaṃbuddhaṃ dṛṣṭvā cittaṃ prasādayet, prasannacittaḥ satkuryāt gurukuryāt mānayet pūjayet upacaret, lābhena cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkāraiḥ sarvasukhopadhānairupatiṣṭhet / yaśca parinirvṛtasya tathāgatasya sarṣapaphalamātradhātau śarīrapūjāṃ kuryāt, samo vipākaḥ pratikāṅkṣitavyaḥ / tathā pūjāyai nāsti viśeṣo nānākaraṇaṃ ca / iti //
+kimatra upapattyantareṇa? āgamāt bhagavatpravacanāt phalaṃ bhagavatpūjākṛtaṃ mahābhogatādilakṣaṇamavagamyate / tatreti nirvṛtānirvṛte bhagavati pūjāyām / etāvāṃstu viśeṣaḥ- kasyacit tat phalaṃ sāṃvṛtam, kasyacit punaḥ pāramārthikamabhimatam / evamanantaravicāramanādṛtya viśeṣeṇocyate / saṃvṛtyā tattvato 'pi vā puṇyapāpakriyāyāḥ phalaṃ bhagavadāgamāt pratīyate, tatra ca āvayoravivāda eva tatra idamuktaṃ bhagavatā puṣpakūṭadhāraṇyām- ye kecit siṃhavikrīḍita tathāgatasya pūjāṃ kariṣyanti tiṣṭhato vā parinirvṛtasya vā, sarve te triyānādekatareṇa yānena parinirvāsyanti / yaśca khalu siṃhavikrīḍita tathāgatamarhantaṃ samyaksaṃbuddhaṃ dṛṣṭvā cittaṃ prasādayet, prasannacittaḥ satkuryāt gurukuryāt mānayet pūjayet upacaret, lābhena cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkāraiḥ sarvasukhopadhānairupatiṣṭhet / yaśca parinirvṛtasya tathāgatasya sarṣapaphalamātradhātau śarīrapūjāṃ kuryāt, samo vipākaḥ pratikāṅkṣitavyaḥ / tathā pūjāyai nāsti viśeṣo nānākaraṇaṃ ca / iti //
 
 uktaṃ ca-
 
@@ -7576,7 +7579,9 @@ dahanasamajalāyāṃ vaitaraṇyāṃ nimagnāḥ /
 mama kuśalabalena prāptadivyātmabhāvāḥ  
 saha suravanitābhiḥ santu mandākinīsthāḥ // 10.10 //
 
-trastāḥ paśyantvakasmādiha yamapuruṣāḥ kākagṛdhrāśca ghorā dhvāntaṃ dhvastaṃ samantātsukharatijananī kasya saumyā prabheyam / ityūrdhva prekṣamāṇā gaganatalagataṃ vajrapāṇiṃ jvalantaṃ dṛṣṭvā prāmodyavegādvayapagataduritā yāntu tenaiva sārdham // 10.11 //
+trastāḥ paśyantvakasmādiha yamapuruṣāḥ kākagṛdhrāśca ghorā dhvāntaṃ dhvastaṃ samantātsukharatijananī kasya saumyā prabheyam / ityūrdhva prekṣamāṇā gaganatalagataṃ vajrapāṇiṃ jvalantaṃ
+
+dṛṣṭvā prāmodyavegādvayapagataduritā yāntu tenaiva sārdham // 10.11 //
 
 patati kamalavṛṣṭirgandhapānīyamiśrā-  
 cchamiti (?)narakavahniṃ dṛśyate nāśayantī /  

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_maitreyavyAkaraNa-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maitreyavyAkaraNa-alt.xml
-source_edition: 'N. Dutt: Gilgit Manuscripts, Vol IV. Delhi : Sri Satguru Publications, 1984, 185-214.'
+source_edition: 'N. Dutt: Gilgit Manuscripts, Vol IV. Delhi: Sri Satguru Publications, 1984, 185-214.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

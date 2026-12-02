@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nAgArjuna-dharmadhAtugarbhavivaraNa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-dharmadhAtugarbhavivaraNa.xml
 author: Nāgārjuna
-source_edition: 'Gyaltsen Namdrol: Pratityasamutpada hrdaya and Dharmadhatugarbhavivarana, Sarnath : Central Institute of Higher Tibetan Studies 1997'
+source_edition: 'Gyaltsen Namdrol: Pratityasamutpada hrdaya and Dharmadhatugarbhavivarana, Sarnath: Central Institute of Higher Tibetan Studies 1997'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

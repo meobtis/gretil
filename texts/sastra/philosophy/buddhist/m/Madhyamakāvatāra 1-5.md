@@ -216,7 +216,7 @@ yāvadarthināṃ dehīti śabdaśrutāveva vicāryamāṇe bodhisattvānām 'im
 
 "tadyathā mahāsālavṛkṣavanamasti / tatra kaścidāgatya ekaṃ saralaṃ chinatti / tatrāvaśiṣṭāste sālavṛkṣā ayaṃ tu chinno, vayaṃ na chinnā iti na cintayanti / teṣu nānurāgo na vā kopaḥ, na kalpo na vikalpaḥ, tadvat bodhisattvasya yā kṣāntiḥ sā pariśuddhāgragaganopametyuktivat /
 
-ratnāvalyāmapi evamuktamśārīraṃ nāsti vai duḥkhaṃ tatra duḥkhaṃ kva mānasam / loko hi duḥkhitastena karuṇyāt sthīyate ciram // punaryo 'labdhavirāgāvasthastatra kāyasthitibādhakaviṣaye samavatīrṇe kāyaduḥkhaṃ niścitam utpadyate, tadā so 'pi sattvārthakṛtyeṣu ativiśiṣṭāvatārahetutvena pratiṣṭhata iti ākhyātam /
+ratnāvalyāmapi evamuktam- śārīraṃ nāsti vai duḥkhaṃ tatra duḥkhaṃ kva mānasam / loko hi duḥkhitastena karuṇyāt sthīyate ciram // punaryo 'labdhavirāgāvasthastatra kāyasthitibādhakaviṣaye samavatīrṇe kāyaduḥkhaṃ niścitam utpadyate, tadā so 'pi sattvārthakṛtyeṣu ativiśiṣṭāvatārahetutvena pratiṣṭhata iti ākhyātam /
 
 pradāya chettuṃ svavapuḥ svaduḥkhāt svasaṃvidā nārakaduḥkhakādi /  
 vilokya tannāśayituṃ pareṣāṃ pariśramaṃ prārabhate sa śīghram // 1.15 //

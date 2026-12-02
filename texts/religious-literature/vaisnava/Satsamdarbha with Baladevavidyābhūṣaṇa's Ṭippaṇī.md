@@ -600,7 +600,7 @@ atha yat khalu sarvaṃ purāṇa-jātam āvirbhāvyety ādikaṃ pūrvam ukta�
 
 BD: vaktavyaṃ yojayaty atra yadyapīty-ādinā | tasmād evam iti tad-vaktuḥ śrī-śukasya sarva-gurutvenāpīty arthaḥ | āpekṣikam iti etad-anya-purāṇāpekṣayety arthaḥ | atha paramotkarṣam āha aho kim iti # ataeveti kṛṣṇa-pratinidhitvāt kṛṣṇavat sarva-guṇa-yuktatvam ity arthaḥ | priyeva kānteva | trivṛt vedādi-traya-guṇa-yuktam ity arthaḥ | tasmād iti veda-sāpekṣatvaṃ veda-vākyena purāṇa-prāmāṇyam ity arthaḥ | ataeveti paramārthāvedakatvād vedāntasyeva bhāgavatasya parama-śruti-rūpatvam ity arthaḥ | yatra saṃvāde | sātvatī vaiṣṇavīty arthaḥ | artheti - idaṃ bhagavatā pūrvam ity ādi-dvādaśokter brahma-nārāyaṇa-saṃvāda-rūpam aṣṭādaśasu madhye prakaṭitaṃ, vyāsa-nārada-saṃvāda-rūpaṃ tatraiva praveśitaṃ, tad-ubhayasya lakṣaṇa-saṅkhye tu mātsyādāv ukte iti bodhyam ity arthaḥ | evam eva bhāratopakrame'pi dṛṣṭam | ādāv ākhyānair vinā caturviṃśati-sahasraṃ bhārataṃ tatas taiḥ sahitaṃ pañcāśat-sahasraṃ tatas tais tato'py adhikam ito'py adhikam iti tadvat ||26||
 
-tad evaṃ parama-niḥśreyasa-niścayāya śrī-bhāgavatam eva paurvāparyāvirodhena vicāryate | tatrāsmin sandarbha-ṣaṭkātmake granthe sūtra-sthānīyam avatārikā-vākyaṃ viṣaya-vākyaṃ śrī-bhāgavata-vākyam | bhāṣya-rūpā tad-vyākhyā tu samprati madhya-deśādau vyāptān advaita-vādino nūnaṃ bhagavan-mahimānam avagāhayituṃ tad-vādena karburita-lipīnāṃ parama-vaiṣṇavānāṃ śrīdhara-svāmi-caraṇānāṃ śuddha-vaiṣṇava-siddhāntānugatā cet tarhi yathāvad eva vilikhyate | kvacit teṣām evānyatra-dṛṣṭa-vyākhyānusāreṇa draviḍādi-deśa-vikhyāta-parama-bhāgavatānāṃ teṣām eva bāhulyena tatra vaiṣṇavatvena prasiddhatvāt | śrī-bhāgavata eva, kvacit kvacin mahārāja draviḍeṣu ca bhūriśaḥ (BhP 11.5.39) ity anena prathita-mahimnāṃ sākṣāc chrī-prabhṛtitaḥ pravṛtta-sampradāyānāṃ śrī-vaiṣṇavābhidhānāṃ śrī-rāmānuja-bhagavat-pāda-viracita-śrī-bhāṣyādi-dṛṣṭa-mata-prāmāṇyena mūla-grantha-svārasyena cānyathā ca | advaita-
+tad evaṃ parama-niḥśreyasa-niścayāya śrī-bhāgavatam eva paurvāparyāvirodhena vicāryate | tatrāsmin sandarbha-ṣaṭkātmake granthe sūtra-sthānīyam avatārikā-vākyaṃ viṣaya-vākyaṃ śrī-bhāgavata-vākyam | bhāṣya-rūpā tad-vyākhyā tu samprati madhya-deśādau vyāptān advaita-vādino nūnaṃ bhagavan-mahimānam avagāhayituṃ tad-vādena karburita-lipīnāṃ parama-vaiṣṇavānāṃ śrīdhara-svāmi-caraṇānāṃ śuddha-vaiṣṇava-siddhāntānugatā cet tarhi yathāvad eva vilikhyate | kvacit teṣām evānyatra- dṛṣṭa-vyākhyānusāreṇa draviḍādi-deśa-vikhyāta-parama-bhāgavatānāṃ teṣām eva bāhulyena tatra vaiṣṇavatvena prasiddhatvāt | śrī-bhāgavata eva, kvacit kvacin mahārāja draviḍeṣu ca bhūriśaḥ (BhP 11.5.39) ity anena prathita-mahimnāṃ sākṣāc chrī-prabhṛtitaḥ pravṛtta-sampradāyānāṃ śrī-vaiṣṇavābhidhānāṃ śrī-rāmānuja-bhagavat-pāda-viracita-śrī-bhāṣyādi-dṛṣṭa-mata-prāmāṇyena mūla-grantha-svārasyena cānyathā ca | advaita-
 
 vyākhyānaṃ tu prasiddhatvān nātivitāyate ||27||
 
@@ -761,7 +761,7 @@ avidyā-karma-saṃjñānyā tṛtīyā śaktir iṣyate || (ViP 6.7.61)
 
 iti śrī-vaiṣṇavāt | sa yāvad urvyā bharam īśvareśvaraḥ svakāla-śaktyā kṣapayaṃś cared bhuvi (BhP 10.1.22) iti śrī-bhāgavatāc ca | tatra vibhuvijñānam īśvaraḥ, aṇu-vijñānaṃ jīvaḥ | ubhayaṃ nitya-jñāna-guṇakam | sattvādi-guṇa-traya-viśiṣṭaṃ jaḍaṃ dravyaṃ māyā | guṇa-traya-śūnyaṃ bhūta-vartamānādi-vyavahāra-kāraṇaṃ jaḍaṃ dravyaṃ tu kālaḥ | karmāpy anādi vināśi cāsti na karmāvibhāgād iti cen nānāditvāt iti (Vs 2.1.35) iti sūtrād iti vastu-sthitiḥ śruti-smṛti-siddhā veditavyā ||34||
 
-yarhy eva yad ekaṃ cid-rūpaṃ brahma māyāśrayatā-valitaṃ vidyāmayaṃ tarhy eva tan-māyā-viṣayatāpannam avidyā-paribhūtaṃ cety uktam iti jīveśvara-vibhāgo ævagataḥ | tataś ca svarūpa-sāmarthya-vailakṣaṇyena tad dvitayaṃ mitho vilakṣaṇa-svarūpam evety āgatam ||35||
+yarhy eva yad ekaṃ cid-rūpaṃ brahma māyāśrayatā-valitaṃ vidyāmayaṃ tarhy eva tan-māyā-viṣayatāpannam avidyā-paribhūtaṃ cety uktam iti jīveśvara-vibhāgo 'vagataḥ | tataś ca svarūpa-sāmarthya-vailakṣaṇyena tad dvitayaṃ mitho vilakṣaṇa-svarūpam evety āgatam ||35||
 
 BD: yat tu ekam evādvitīyam (ChāU 6.2.1), vijñānam ānandaṃ brahma (BṛhadU 3.9.28), neha nānāsti kiñcana (BṛhadU 4.4.19) ity ādi-śrutibhyo nirviśeṣa-cin-mātrādvaitaṃ brahma vāstavyam | atha sadasad-vilakṣaṇatvād anirvacanīyena vidyāvidyā-vṛttikenājñānena sambandhāt tasmād vidyopahitam īśvara-caitanyam avidyopahitaṃ jīva-caitanyaṃ cābhūt | svarūpa-jñānena nivṛtte tv ajñāne na tatreśvara-jīva-bhāvaḥ, kintu nirviśeṣādvitīya-cinmātra-rūpāvasthitir bhaved ity āha māyī śaṅkaraḥ | tatrāha yarhy eva yad ekam iti visphuṭārtham | ity uktam iti | yugapad evākasmād evājñāna-yogād ekasya bhāgasya vidyāśrayatvam anyasyāvidyā-parābhūtir iti | kim aparāddhaṃ tena brahmaṇā yena vividha-vikṣepa-kleśānubhavabhājanatābhūt | punar apy ākasmikājñāna-sambandhasyāśakyatvād vaktum iti na tad uktarītyā tad-vibhāgo vācyaḥ kintu śrī-vyāsa-dṛṣṭa-rītyaiva so'smābhir avagata ity arthaḥ ||35||
 
@@ -974,7 +974,7 @@ muktir hitvānyathā rūpaṃ sva-rūpeṇa vyavasthitiḥ || (BhP 2.10.6)
 
 sthity-anantaraṃ cātmano jīvasya śaktibhiḥ svopādhibhiḥ sahāsya harer anuśayanaṃ, hari-śayanānugatatvena śayanaṃ nirodha ity arthaḥ | tatra hareḥ śayanaṃ prapañcaṃ prati dṛṣṭi-nimīlanam | jīvānāṃ śayanaṃ tatra laya iti jñeyam | tatraiva nirodhe'nyathārūpam avidyādhyastam ajñatvādikaṃ hitvā svarūpeṇa vyavasthitir muktiḥ ||57||
 
-BD: sargādīn daśa vyutpādayati tad evam ity ādinā | brahmaṇaḥ parameśvarād iti | kāraṇa-sṛṣṭiḥ pārameśvarī | kārya-sṛṣṭis tu vairiñcīty arthaḥ | muktir iti bhagavad-vaimukhyānugatayā'vidyayā racitam anyathā-rūpaṃ devam ānavādibhāvaṃ hitvā tat-sāmmukhyānupravṛttayā tad-bhaktyā
+BD: sargādīn daśa vyutpādayati tad evam ity ādinā | brahmaṇaḥ parameśvarād iti | kāraṇa-sṛṣṭiḥ pārameśvarī | kārya-sṛṣṭis tu vairiñcīty arthaḥ | muktir iti bhagavad-vaimukhyānugatayā'vidyayā racitam anyathā- rūpaṃ devam ānavādibhāvaṃ hitvā tat-sāmmukhyānupravṛttayā tad-bhaktyā
 
 vināśya, svarūpeṇāpahata-pāpmatvādi-guṇāṣṭaka-viśiṣṭena jīva-svarūpeṇa  
 jīvasya vyavasthitir viśiṣṭā punar āvṛtti-śūnyā punar āvṛtti-śūnyā bhagavat-  
@@ -1573,7 +1573,7 @@ te ca māyā-śakti-svarūpa-śaktī paraspara-viruddhe tathā tayor vṛttayaś
 yac-chaktayo vadatāṃ vādināṃ vai  
 vivāda-saṃvāda-bhuvo bhavanti |  
 kurvanti caiṣāṃ muhur ātma-mohaṃ  
-tasmai namo ænanta-guṇāya bhūmne || [BhP 6.4.26]
+tasmai namo 'nanta-guṇāya bhūmne || [BhP 6.4.26]
 
 spaṣṭam || daksaḥ śrī-puruṣottamam ||10||
 
@@ -1590,7 +1590,7 @@ tad brahma viśva-bhavam ekam anantam ādyam
 
 [12]
 
-sargādi yo æsyānuruṇaddhi śaktibhir  
+sargādi yo 'syānuruṇaddhi śaktibhir  
 dravya-kriyā-kāraka-cetanātmabhiḥ |  
 tasmai samunnaddha-niruddha-śaktaye  
 namaḥ parasmai puruṣāya vedhase || [BhP 4.17.18]
@@ -2321,7 +2321,7 @@ ittham eva pañcame lokādhiṣṭhātuḥ śrī-bhagavad-vigrahasya teṣām it
 atho muhūrta ekasmin  
 nānāgāreṣu tāḥ striyaḥ |  
 yathopayeme bhagavān  
-tāvad-rūpa-dharo ævyayaḥ || ity [BhP 10.59.42]
+tāvad-rūpa-dharo 'vyayaḥ || ity [BhP 10.59.42]
 
 atrāpy atas tāvad-rūpatvaṃ nāma yugapat tāvat-pradeśa-prakāśatvam eveti vyākhyeyam | na tu nārāyaṇādivad bhinnākāratvam | yathoktam -
 
@@ -2811,7 +2811,7 @@ pāda-mūlaṃ bhajatām ity anena tān prati rūpa-prākaṭyāt pūrvam api r�
 
 [53]
 
-tad evaṃ nityatvād vibhutvāt sarvāśrayatvāt sthūla-s”kṣmāprākṛta-vastv-atiriktatvāt pratya-rūpatvāt sva-prakāśatvāt sarva-śruti-samanvaya-siddhatvāt tad-rūpaṃ parama-tattva-rūpam eveti siddham | tathaiva hi param-vaiduṣyeṇānubhūtaṃ spaṣṭam evāha tribhiḥ -
+tad evaṃ nityatvād vibhutvāt sarvāśrayatvāt sthūla-sūkṣmāprākṛta-vastv-atiriktatvāt pratya-rūpatvāt sva-prakāśatvāt sarva-śruti-samanvaya-siddhatvāt tad-rūpaṃ parama-tattva-rūpam eveti siddham | tathaiva hi param-vaiduṣyeṇānubhūtaṃ spaṣṭam evāha tribhiḥ -
 
 rūpaṃ yad etad avabodha-rasodayena  
 śaśvan-nivṛtta-tamasaḥ sad-anugrahāya |  
@@ -2828,7 +2828,7 @@ dhyāne sma no darśitaṃ ta upāsakānām |
 tasmai namo bhagavate 'nuvidhema tubhyaṃ  
 yo 'nādṛto naraka-bhāgbhir asat-prasaṅgaiḥ ||[BhP 3.9.2-4]
 
-ṭīkā ca - nanu tvam api samyak na jānāsi yat tvayā dṛṣṭaṃ rūpam etad api guṇātmakam eva nirguṇaṃ brahmaiva tu satyaṃ tatrāha rūpam iti dvābhyām | avabodha-rasodayena śaśvan nibhṛtam tamo yasmāt tasya tava yad etad rūpaṃ tvayaiva svātantryeṇa satām upāsakānām anugrahāya gṛhītam āviṣkṛtam | avatāra-śatasya śuddha-sattvātmakasya yad ekaṃ bījaṃ mūlam, tat-prakāśanārthaṃ guṇāvatāra-bījatvaṃ darśayati yan mābhātīti | he parama abiddha-varcaḥ anāvṛta-prakāśam avikalpaṃ nirbhedam ataevānanda-mātram | evambhūtaṃ yad bhavataḥ svarūpaṃ tat ato rūpāt paraṃ bhinnaṃ na paśyāmi kintu idam eva tat | ataḥ kāraṇāt te tava ada idaṃ rūpam āśrito'smi | yogyatvād apīty āha ekam upāsyeṣu mukhyaṃ yad viśva-sṛjam | ataeva aviśvaṃ viśvasmād anyat | kiṃ ca, bh”tendriyātmakaṃ bhūtānām indriyāṇāṃ cātmānaṃ kāraṇam ity arthaḥ |
+ṭīkā ca - nanu tvam api samyak na jānāsi yat tvayā dṛṣṭaṃ rūpam etad api guṇātmakam eva nirguṇaṃ brahmaiva tu satyaṃ tatrāha rūpam iti dvābhyām | avabodha-rasodayena śaśvan nibhṛtam tamo yasmāt tasya tava yad etad rūpaṃ tvayaiva svātantryeṇa satām upāsakānām anugrahāya gṛhītam āviṣkṛtam | avatāra-śatasya śuddha-sattvātmakasya yad ekaṃ bījaṃ mūlam, tat-prakāśanārthaṃ guṇāvatāra-bījatvaṃ darśayati yan mābhātīti | he parama abiddha-varcaḥ anāvṛta-prakāśam avikalpaṃ nirbhedam ataevānanda-mātram | evambhūtaṃ yad bhavataḥ svarūpaṃ tat ato rūpāt paraṃ bhinnaṃ na paśyāmi kintu idam eva tat | ataḥ kāraṇāt te tava ada idaṃ rūpam āśrito'smi | yogyatvād apīty āha ekam upāsyeṣu mukhyaṃ yad viśva-sṛjam | ataeva aviśvaṃ viśvasmād anyat | kiṃ ca, bhūtendriyātmakaṃ bhūtānām indriyāṇāṃ cātmānaṃ kāraṇam ity arthaḥ |
 
 nanv evam api sopādhikam etad arvācīnam evety āśaṅkyāha tad evedaṃ he bhuvana-maṅgala yatas te tvayā asmākam upāsakānāṃ maṅgalāya dhyāne darśitam | na hy avyakta-vartmābhiniveśita-cittānām asmākaṃ sopādhikaṃ darśanaṃ yuktam iti bhāvaḥ | atas tubhyaṃ namo'nuvidhema anuvṛttyā karavāma | tarhi kim iti kecin māṃ nādriyante, tatrāha yo'nādṛta iti | asat-prasaṅgair nirīśvara-kutarka-niṣṭhaiḥ | ity eṣā ||
 
@@ -4478,7 +4478,7 @@ nanu māyā-nāśaṃ samprārthya mama tad-upādhikam aiśvaryādikam api nāś
 
 tathā ca sa yad ajayā tv ajām ity atra padye ṭīkā - nahi nirantarāhlādi-saṃvit-kāma-dhenu-vṛnda-pater ajayā kṛtyam iti | tathā na hy anyeṣām iva deśa-kālādi-paricchinnaṃ tavāṣṭa-guṇitam aiśvaryam api tu paripūrṇa-svarūpānubandhitvād aparimitam ity arthaḥ | ity eṣā |
 
-atrātma-śabdena svarūpa-mātra-vācakena tathā bhaga-śabdena svarūpa-bhūta-guṇa-vācakenedaṃ dhvanyate | svarūpādi-śabdā īśvarādi-śabdāś ca svarūpa-mātrāvalambanayā svarūpa-bhūta-guṇāvalambanayāpi rūḍhyā nirdeṣṭuṃ śaknuvantīti | śrutayaś ca - yad-ātmako bhagavān tad-ātmikā vyaktiḥ ity [?] ādyāḥ parāsya śaktir vividhaiva śr”yate ity [ŚvetU 6.8] ādikāś ca |
+atrātma-śabdena svarūpa-mātra-vācakena tathā bhaga-śabdena svarūpa-bhūta-guṇa-vācakenedaṃ dhvanyate | svarūpādi-śabdā īśvarādi-śabdāś ca svarūpa-mātrāvalambanayā svarūpa-bhūta-guṇāvalambanayāpi rūḍhyā nirdeṣṭuṃ śaknuvantīti | śrutayaś ca - yad-ātmako bhagavān tad-ātmikā vyaktiḥ ity [?] ādyāḥ parāsya śaktir vividhaiva śrūyate ity [ŚvetU 6.8] ādikāś ca |
 
 sā ca svarūpa-śaktiḥ sarvair evāvagamyata ity āhuḥ agāni sthāvarāṇi jaganti jaṅgamāni okāṃsi śarīrāṇi yeṣāṃ teṣāṃ sarveṣām eva jīvānāṃ yā akhilāḥ śaktayas tāsām avadhaketi sambodhanam | teṣu vicitra-śakti-laharī-ratnākara ity anumīyata ity arthaḥ |
 
@@ -5587,7 +5587,7 @@ mahiṣyā purañjanyā vipralabdhaḥ purañjanaḥ sarvayā prakṛtyā jñān
 
 pūrvoktam evārthaṃ vyañjayituṃ svasmai svayaṃ prakāśa ity uktam | tathābhūtatvaṃ ca vilakṣaṇa ity ādy ukta-padya eva svadṛg ity anena vyaktam asti | tatra prakāśas tāvad guṇa-dravya-bhedena dvividhaḥ | prathamo nijāśrayasya sphūrti-rūpaḥ | dvitīyaḥ sva-para-sphūrti-nidānaṃ vastu-viśeṣaḥ | tatrātmano dravyatvād ayam eva gṛhyate | yathā dīpaś cakṣuḥ prakāśayan svarūpa-sphūrtiṃ svayam eva karoti na tu ghaṭādi-prakāśavat tad-ādi-sākṣepaḥ | tasmād ayaṃ svayaṃ prakāśaḥ | tathāpi svaṃ prati na prakāśate yata eva jaḍa ity ucyate | tasmāt tu svaṃ paraṃ ca prakāśayan svātmānaṃ prati prakāśamānatvāt svasmai svayaṃ prakāśaḥ |
 
-yata eva cid-rūpa ucyate | tad uktam anyair api | svayaṃ prakāśatvaṃ sva-vyavahāre parān apekṣatvāt avedyatve satya-parokṣa-vyavahāra-yogyatvaṃ ceti |tatra pūrvatra-svasmaipadam apekṣyam uttaratra tu spaṣṭārtham | ataḥ svadṛk svasmai svayaṃ prakāśa ity arthaḥ | na cāsau paramātma-prakāśyatve ghaṭavat para-prakāśyaḥ paramātmanas tat-parama-svarūpatvena para-prakāśyatvābhāvāt | evam evāha dvābhyām |
+yata eva cid-rūpa ucyate | tad uktam anyair api | svayaṃ prakāśatvaṃ sva-vyavahāre parān apekṣatvāt avedyatve satya-parokṣa-vyavahāra-yogyatvaṃ ceti |tatra pūrvatra- svasmaipadam apekṣyam uttaratra tu spaṣṭārtham | ataḥ svadṛk svasmai svayaṃ prakāśa ity arthaḥ | na cāsau paramātma-prakāśyatve ghaṭavat para-prakāśyaḥ paramātmanas tat-parama-svarūpatvena para-prakāśyatvābhāvāt | evam evāha dvābhyām |
 
 mamāṅga māyā guṇa-mayy anekadhā  
 vikalpa-buddhīś ca guṇair vidhatte |  
@@ -6255,7 +6255,7 @@ tataś ca tatraiva brāhmaṇatvādy-abhimāne sati svapna-vaiṣayakau jāgrat-
 parasvabhāva-karmaṇi na praśaṃsen na garhayet |  
 viśvam ekātmakaṃ paśyan prakṛtyā puruṣeṇa ca || [BhP 11.28.1]
 
-ity ādir ekādaśāṣṭaviṃśatitamādhyāyo jñeyaḥ | tatra ca kiṃ bhadraṃ kim abhadraṃ vā dvaitasyāvastunaḥ kiyad ity ādikaṃ syāt sādṛśya-bhramas tāvad ity ādy-anusāreṇaiva vyākhyeyam | avastu yad dvaitaṃ tasyety arthaḥ | tasmāt svātantryeṇa nirūpaṇāśaktyā paramātmano ænanyad eva sarvam iti prakaraṇārthaḥ ||
+ity ādir ekādaśāṣṭaviṃśatitamādhyāyo jñeyaḥ | tatra ca kiṃ bhadraṃ kim abhadraṃ vā dvaitasyāvastunaḥ kiyad ity ādikaṃ syāt sādṛśya-bhramas tāvad ity ādy-anusāreṇaiva vyākhyeyam | avastu yad dvaitaṃ tasyety arthaḥ | tasmāt svātantryeṇa nirūpaṇāśaktyā paramātmano 'nanyad eva sarvam iti prakaraṇārthaḥ ||
 
 ||7.15 || śrī-nāradaḥ śrī-yudhiṣṭhiram || 66||
 
@@ -6376,7 +6376,7 @@ dadhati sakṛn manas tvayi ya ātmani nitya-sukhe na punar upāsate puruṣa-s�
 
 ato'cintya-śaktyā svarūpād acyutasyaiva tava pariṇāma-svīkāreṇa draviṇa-jātīnāṃ dravya-mātrāṇāṃ mṛl-lohādīnāṃ vikalpā bhedā ghaṭa-kuṇḍalādayas teṣāṃ panthāno mārgāḥ prakārās tair evāsmābhir upamīyate na tu kutrāpi bhramara-jatādibhiḥ | yasmād evaṃ tasmād vitathā mano-vilāsāḥ ya etādṛśam eva ṛtaṃ tad-rūpaṃ brahma vedaṃ jagad ity abudhā evāvayanti manyante | tasya tad-adhiṣṭhānatvāsamabhavād iti bhāvaḥ | ita-śabda-prayogas tv atra mithyāsambandha-rāhitya-vyañjanārtham va kṛta iti jñeyam |
 
-atra sat-kāryavādinām ayam abhiprāyaḥ | mṛt-piṇḍādi-kārakair yo ghaṭa utpadyate sann asan vā | ādye piṣṭa-peṣaṇam | dvitīye kriyāyāḥ kārakaiś ca tat-siddhir iti dik | tasmān na prakaṭam eva sanna cātyantam asan kintv avyaktatayā mṛt-piṇḍe eva sthito'sau yathā kāraka-tan-niṣpanna-kriyā-yogena vyajyate | tathā parama-kāraṇe tvayi sthitaṃ viśvaṃ tvat-svābhāvika-śakti-tan-niṣpanna-kriyā-yogeneti | atra sva-vedāntitva-prakhyāpakānām anyathā-yukti-viruddham eva | mana eva bhūta-kāryam iti hi tatra prasiddhaṃ yukti-viruddhaṃ ca | mano'haṅkārādīnāṃ manaḥ-kalpitatvāsambhavāt | tathā hi sati veda-viruddho'nīśvara-vādaś ca prasajyeta | sa ca ninditaḥ pādme -
+atra sat-kāryavādinām ayam abhiprāyaḥ | mṛt-piṇḍādi-kārakair yo ghaṭa utpadyate sann asan vā | ādye piṣṭa-peṣaṇam | dvitīye kriyāyāḥ kārakaiś ca tat-siddhir iti dik | tasmān na prakaṭam eva sanna cātyantam asan kintv avyaktatayā mṛt-piṇḍe eva sthito'sau yathā kāraka-tan-niṣpanna-kriyā-yogena vyajyate | tathā parama-kāraṇe tvayi sthitaṃ viśvaṃ tvat-svābhāvika-śakti-tan-niṣpanna-kriyā-yogeneti | atra sva-vedāntitva-prakhyāpakānām anyathā- yukti-viruddham eva | mana eva bhūta-kāryam iti hi tatra prasiddhaṃ yukti-viruddhaṃ ca | mano'haṅkārādīnāṃ manaḥ-kalpitatvāsambhavāt | tathā hi sati veda-viruddho'nīśvara-vādaś ca prasajyeta | sa ca ninditaḥ pādme -
 
 śrutayaḥ smṛtayaś caiva yuktayaś ceśvaraṃ param | vadanti tad-viruddhaṃ yo vadet tasmān na cādhamaḥ || iti |
 
@@ -6500,7 +6500,7 @@ abhyupapattiḥ pariṇāmavādasya sat-kāryatā-pūrvakatvād ity arthaḥ ||7
 
 anyonyāpāśrayāt sarvam ādyantavad avastu yat || [BhP 12.4.28]
 
-yadādyantarvad apūrvaṃ kāryaṃ tat punar avastu nirūpaṇāsaham ity arthaḥ | tatra hetur anyonyopaśrayāt | yāvat kāryaṃ na jāyate tāvat kāraṇatvaṃ mṛt-śukty-āder na sidhyati kāraṇatvāsiddhau ca kāryaṃ na jāyata eveti paraspara-sāpekṣatva-doṣāt | tataḥ kāraṇatva-siddhaye kārya-śaktis tatrāvaśyam abhupagantavyā | sā ca kārya-sūkṣmāvasthaiveti kāryāstitvaṃ sidhyati | tathāpi sth”la-rūpatā-pādakatvān mṛd-ādeḥ kāraṇatvam api sidhyatīti bhāvaḥ |
+yadādyantarvad apūrvaṃ kāryaṃ tat punar avastu nirūpaṇāsaham ity arthaḥ | tatra hetur anyonyopaśrayāt | yāvat kāryaṃ na jāyate tāvat kāraṇatvaṃ mṛt-śukty-āder na sidhyati kāraṇatvāsiddhau ca kāryaṃ na jāyata eveti paraspara-sāpekṣatva-doṣāt | tataḥ kāraṇatva-siddhaye kārya-śaktis tatrāvaśyam abhupagantavyā | sā ca kārya-sūkṣmāvasthaiveti kāryāstitvaṃ sidhyati | tathāpi sthūla-rūpatā-pādakatvān mṛd-ādeḥ kāraṇatvam api sidhyatīti bhāvaḥ |
 
 [79]
 
@@ -13298,7 +13298,7 @@ yasmin na hiṃsā paramaḥ sva-dharmaḥ ||
 
 ity anusāreṇa siddha eva saḥ | tatra parama-siddhānāṃ ca sarva-bhūteṣu yaḥ paśyed bhagavad-bhāvam ātmanaḥ [BhP 11.2.45] ity-ādy-anusāreṇa siddha eva saḥ | tatra sādhakānāṃ yat tu yathā taror mūla-niṣecanena [BhP 4.31.12] ity ādau tad-anyopāsanānāṃ punaruktatvam upalabhyate, tat punaḥ kevala-svatantra-tat-tad-dṛṣṭyopāsanānām eva | atra tu tat-tad-adhiṣṭhānaka-bhagavad-upāsanam eva vidhīyate | tad-ādarāvaśyakatvaṃ ca tat-sambandhenaiva sampādyata iti bhedaḥ | tac cānyatra jhaṭiti rāga-dveṣa-viśleṣārtham iti jñeyam | ataeva kevala-bhūtānukampayā bhagavad-arcanaṃ tyaktavato bharatasyāntarāyaḥ | tasmād bhūta-dayaiva bhagavad-bhaktir mukhyā nārcanam iti nirastam |
 
-tathā vaitad avyavahita-pūrvaṃ nirguṇa-bhakty-apāyatvena kriyā-yogena śastena nātihiṃsreṇa nityaśaḥ ity atra ati-śabdena pāñcarātrikārcana-lakṣaṇa-kriyā-yogārthā patra-puṣpāvacayādi-lakṣāṇā kiñcid dhiṃsāpi vihitā | tasmād anādaro na kartavyas tat-sambandhenādarādikaṃ ca kartavyam | svātantryeṇopāsanaṃ tu dhik-kṛtam iti sādhv evoktam avismitaṃ taṃ paripūrṇa-kāmam ity ādi |
+tathā vaitad avyavahita-pūrvaṃ nirguṇa-bhakty-apāyatvena kriyā-yogena śastena nātihiṃsreṇa nityaśaḥ ity atra ati-śabdena pāñcarātrikārcana-lakṣaṇa-kriyā-yogārthā patra- puṣpāvacayādi-lakṣāṇā kiñcid dhiṃsāpi vihitā | tasmād anādaro na kartavyas tat-sambandhenādarādikaṃ ca kartavyam | svātantryeṇopāsanaṃ tu dhik-kṛtam iti sādhv evoktam avismitaṃ taṃ paripūrṇa-kāmam ity ādi |
 
 || 6.9 || devāḥ śrīmad-ādi-puruṣam || 106 ||
 
@@ -18501,7 +18501,7 @@ yadaivam etena viveka-hetinā māyā-mayāhaṅkaraṇātma-bandhanam | chittvā
 
 acyutākhye ātmani paramātmani anubhavo yasya tathābhūtaḥ san avatiṣṭhate yat tam ātyantikaṃ samplavaṃ muktim āhur ity arthaḥ |
 
-atha muktir hitvānyathā-rūpaṃ svarūpeṇa vyavasthitir ity [BhP 2.10.6] etad api tat-tulyārtham eva | yataḥ svarūpeṇa vyavasthitir nāma svarūpa-sākṣātkāra ucyate | tad-avasthāna-mātrasya saṃsāra-daśāyām api sthitatvāt | anyathā-rūpatvasya ca tad-ajñāna-mātrārthatvena tad-dhānau taj-jñāna-paryavasānāt | svarūpaṃ cātra mukhyaṃ paramātma-lakṣaṇam eva | raśmi-paramāṇūnāṃ sūrya iva sa eva hi jīvānāṃ paramo'ṃśi-svarūpaḥ | yathoktaṃ brahmāṇaṃ prati śrīmatā garbhodaśāyinā -
+atha muktir hitvānyathā-rūpaṃ svarūpeṇa vyavasthitir ity [BhP 2.10.6] etad api tat-tulyārtham eva | yataḥ svarūpeṇa vyavasthitir nāma svarūpa-sākṣātkāra ucyate | tad-avasthāna-mātrasya saṃsāra-daśāyām api sthitatvāt | anyathā- rūpatvasya ca tad-ajñāna-mātrārthatvena tad-dhānau taj-jñāna-paryavasānāt | svarūpaṃ cātra mukhyaṃ paramātma-lakṣaṇam eva | raśmi-paramāṇūnāṃ sūrya iva sa eva hi jīvānāṃ paramo'ṃśi-svarūpaḥ | yathoktaṃ brahmāṇaṃ prati śrīmatā garbhodaśāyinā -
 
 yadā rahitam ātmānaṃ bhūtendriya-guṇāśayaiḥ |  
 svarūpeṇa mayopetaṃ paśyan svārājyam ṛcchati || [BhP 3.9.33] iti |
@@ -18995,7 +18995,7 @@ tapaś ca samādhiś ca vidyā ca upāsanā tāsu ya ātma-yogiś cittaikāgryam
 
 tad evaṃ sārūpyam api jñeyam | yathā -
 
-gajendro bhagavat-sparśād vimukto æjñāna-bandhanāt |  
+gajendro bhagavat-sparśād vimukto 'jñāna-bandhanāt |  
 prāpto bhagavato rūpaṃ pīta-vāsāś catur-bhujaḥ || [BhP 8.4.6]
 
 spaṣṭam |
@@ -19523,7 +19523,7 @@ yadṛcchayā anāyāsenaiva labdhā manaḥ samṛddhir yeṣāṃ te | svato b
 
 [46]
 
-etad evānya-nindā-śuddha-bhaktas tavābhyāṃ draḍhayati gadya-pañcakena -- yat tad bhagavatānadhigatānyopāyena yācæā-cchalenāpahṛta-sva-śarīrāvaśeṣita-loka-trayo varuṇa-pāśaiś ca sampratimukto giri-daryāṃ cāpaviddha iti hovāca | nūnaṃ batāyaṃ bhagavān artheṣu na niṣṇāto yo 'sāv indro yasya sacivo mantrāya vṛta ekāntato bṛhaspatis tam atihāya svayam upendreṇātmānam ayācatātmanaś cāśiṣo no eva tad-dāsyam ati-gambhīra-vayasaḥ kālasya manvantara-parivṛttaṃ kiyal loka-trayam idam | yasyānudāsyam evāsmat-pitāmahaḥ kila vavre na tu sva-pitryaṃ yad utākutobhayaṃ padaṃ dīyamānaṃ bhagavataḥ param iti bhagavatoparate khalu sva-pitari | tasya mahānubhāvasyānupatham amṛjita-kaṣāyaḥ ko vāsmad-
+etad evānya-nindā-śuddha-bhaktas tavābhyāṃ draḍhayati gadya-pañcakena -- yat tad bhagavatānadhigatānyopāyena yācñā-cchalenāpahṛta-sva-śarīrāvaśeṣita-loka-trayo varuṇa-pāśaiś ca sampratimukto giri-daryāṃ cāpaviddha iti hovāca | nūnaṃ batāyaṃ bhagavān artheṣu na niṣṇāto yo 'sāv indro yasya sacivo mantrāya vṛta ekāntato bṛhaspatis tam atihāya svayam upendreṇātmānam ayācatātmanaś cāśiṣo no eva tad-dāsyam ati-gambhīra-vayasaḥ kālasya manvantara-parivṛttaṃ kiyal loka-trayam idam | yasyānudāsyam evāsmat-pitāmahaḥ kila vavre na tu sva-pitryaṃ yad utākutobhayaṃ padaṃ dīyamānaṃ bhagavataḥ param iti bhagavatoparate khalu sva-pitari | tasya mahānubhāvasyānupatham amṛjita-kaṣāyaḥ ko vāsmad-
 
 vidhaḥ parihīṇa-bhagavad-anugraha upajigamiṣatīti || [BhP 5.24.23-26]
 
@@ -20042,7 +20042,7 @@ bhaktyā gṛhīta-caraṇaḥ parayā ca teṣāṃ nāpaiṣi nātha hṛdayā
 ataeva pūrvatra sva-puṃsām ity atra sveti viśeṣaṇam | tad evam ābhāsodāharaṇe śrī-kapila-devasyaiva vākyaṃ bhaktyā pumān jāta-virāgaḥ [BhP 3.25.26] ity ādikam api jñeyam | tathā hi, asya pūrvatra śraddhā ratir bhaktir anukramiṣyati [BhP 3.25.25] iti bhakti-mātraṃ darśitam | uttaratra tasyā lakṣaṇe pṛṣṭe tal-lakṣaṇaṃ vadatānena bhaktir siddher garīyasī [BhP 3.25.32] iti | naikātmatāṃ me spṛhayanti kecid [BhP 3.25.34] iti ca mokṣa-nirapekṣatayaiva tasya mukhyābhidheyatvam uktam | jarayaty āśu yā koṣam [BhP 3.35.33] iti ca māyā-koṣa-dhvaṃsanasya tu tad-ānuṣaṅgika-guṇatvam uktam | atra bhaktyā pumān ity ādau tu tādṛśyā api tasyā bhakter jñānādi-sāhāyyenaiva mokṣa-mātra-sādhakatvam uktvā gauṇābhidheyatvam uktam | tasmād atrāpi tasyāḥ bhakter ābhāsa eva prathamato darśitaḥ | evaṃ
 
 dṛṣṭvā tam avanau sarva īkṣaṇāhlāda-viklavāḥ |  
-daṇḍavat patitā rājaæ chanair utthāya tuṣṭuvuḥ || [BhP 6.9.3]
+daṇḍavat patitā rāja' chanair utthāya tuṣṭuvuḥ || [BhP 6.9.3]
 
 ity atrāpi vṛtrākhya-śatru-nāśa-svārājya-prāpti-tātparyavatāṃ devānāṃ bhakty-ābhāsatvam udāhāryam |
 
@@ -20267,7 +20267,7 @@ yad vikrīḍitaṃ khalu nija-śravaṇa-dvārāpy anyeṣāṃ dūra-deśa-kā
 
 ataeva tasya bhāvasya śuddha-prema-mayatvaṃ nigadenaivoktvā śuddhatve hetutayā punas tena bhagavat-prasādaś ca darśitaḥ | bhagavān āha tā vīkṣya śuddha-bhāva-prasāditaḥ [BhP 10.22.1] iti | tasyātmarāma-śiromaṇes tena ramaṇaṃ ca darśitam-kṛtvā tāvantam ātmānam [BhP 10.33.19] ity-ādibhiḥ |
 
-vaśīkṛtatvaṃ ca svayaṃ darśitaṃ-na pāraye'haṃ niravadya-saṃyujām [BhP 10.32.22] ity ādinā | tatra niravadyeti prīteḥ śuddhatvam | sva-sādhukṛtyam iti paramottamotkṛṣṭatvam | na pāraya iti svavaśīkāratvam | ataḥ śuddha-prema-jātiṣu tasya paramtvād eva śrīmad-uddhavenāpy evam uktam-vāñchanti yad bhava-bhiyo munayo vayaṃ ca [BhP 10.47.58] iti | tasmāt sarvataḥ paramaiva kānta-bhāva-rūpā prītir iti sthitam |
+vaśīkṛtatvaṃ ca svayaṃ darśitaṃ-na pāraye'haṃ niravadya-saṃyujām [BhP 10.32.22] ity ādinā | tatra niravadyeti prīteḥ śuddhatvam | sva-sādhukṛtyam iti paramottamotkṛṣṭatvam | na pāraya iti svavaśīkāratvam | ataḥ śuddha-prema-jātiṣu tasya paramtvād eva śrīmad-uddhavenāpy evam uktam- vāñchanti yad bhava-bhiyo munayo vayaṃ ca [BhP 10.47.58] iti | tasmāt sarvataḥ paramaiva kānta-bhāva-rūpā prītir iti sthitam |
 
 tad evaṃ jñāna-bhaktir bhaktir vātsalyaṃ maitrī kānta-bhāva iti tad-bhāvābhimānayor bhedena pañca-vidhā prītiḥ | etāś ca jñāna-bhakty-ādayaḥ kvacit miśratayāpi vartante | tatra śrī-bhīṣmādau jñāna-bhakty-āśraya-bhaktī | śrī-yudhiṣṭhire sauhṛdyāntarbhūte āśraya-bhakti-vātsalye | śrī-bhīmasya sakhyam api | śrī-kuntyām āśraya-bhakty-antarbhūtaṃ vātsalyam | śrī-vasudeva-devakyor bhakti-sāmānya-vātsalye | tathā tathā darśanāt |
 
@@ -21881,7 +21881,7 @@ etāṃ pṛthvīm |
 
 [164] atha dvitīyasyālambanaḥ | upasthita-durāpārtha-tyāgecchātiśaya-lakṣaṇasya tad-utsāhasya dharmotsāhavad eva viṣayaḥ śrī-kṛṣṇas tad-ādhāras tad-bhaktaś ca | uddīpanāḥ kṛṣṇālāpa-smitādayaḥ | anubhāvās tad-utkarṣa-varṇana-draḍhimādayaḥ | sañcāriṇo dhṛti-pracurāḥ | sthāyī tat-prīti-mayas tyāgotsāhaḥ | tad-udāharaṇam-sālokya-sārṣṭi-sārūpya- [BhP 3.29.13] ity ādikam eva |
 
-atha tan-mayo yuddha-vīra-rasaḥ | tatra yoddhā tat-priyatamaḥ | tasyaiva tat-prīti-maya-yuddhotsāhāt | pratiyoddhā tu krīḍā-yuddhe śrī-kṛṣṇo vā tat-puras tasyaiva mitra-viśeṣo vā | sākṣād yuddhe punas tat-pratipakṣaḥ | tatra śrī-kṛṣṇa-pratiyoddhṛkatve tat-prītimaya-yuyutsātiśaya-lakṣaṇa-tad-utsāha-viṣayatayā tasyaivālambanatvaṃ sarvathā siddham | itara-pratiyoddhṛkatve'pi hāsya-rasavat tat-prītimayatvena mūlam ālambanatvaṃ tasyaiva | tat-pratipakṣas tu yuyutsāṃśa-mātrasya bahiraṅga ālambanaḥ | tatra yoddhṛ-pratiyoddhārau mitra-viśeṣāvādhāratva-viṣayatvābhyām ālambanāv iti | uddīpanāḥ pratiyoddhṛka-smitādayaḥ | anubhāvāḥ yoddhṛka-smitādayaḥ | vyabhicāriṇo garvāvegādayaḥ | sthāyī tat-prīti-mayo yoddhotsāhaḥ | udāharaṇaṃ ca trividha-pratiyoddhṛ-krameṇa-
+atha tan-mayo yuddha-vīra-rasaḥ | tatra yoddhā tat-priyatamaḥ | tasyaiva tat-prīti-maya-yuddhotsāhāt | pratiyoddhā tu krīḍā-yuddhe śrī-kṛṣṇo vā tat-puras tasyaiva mitra-viśeṣo vā | sākṣād yuddhe punas tat-pratipakṣaḥ | tatra śrī-kṛṣṇa-pratiyoddhṛkatve tat-prītimaya-yuyutsātiśaya-lakṣaṇa-tad-utsāha- viṣayatayā tasyaivālambanatvaṃ sarvathā siddham | itara-pratiyoddhṛkatve'pi hāsya-rasavat tat-prītimayatvena mūlam ālambanatvaṃ tasyaiva | tat-pratipakṣas tu yuyutsāṃśa-mātrasya bahiraṅga ālambanaḥ | tatra yoddhṛ-pratiyoddhārau mitra-viśeṣāvādhāratva-viṣayatvābhyām ālambanāv iti | uddīpanāḥ pratiyoddhṛka-smitādayaḥ | anubhāvāḥ yoddhṛka-smitādayaḥ | vyabhicāriṇo garvāvegādayaḥ | sthāyī tat-prīti-mayo yoddhotsāhaḥ | udāharaṇaṃ ca trividha-pratiyoddhṛ-krameṇa-
 
 bhrāmaṇair laṅghanaiḥ kṣepair āsphoṭana-vikarṣaṇaiḥ |  
 cikrīḍatur niyuddhena kāka-pakṣa-dharau kvacit || [BhP 10.18.12]
@@ -22436,7 +22436,7 @@ atha viyogaḥ | yarhy ambujākṣāpasasāra [BhP 1.11.9] ity ādau śrī-dvār
 
 prajā-vākye tāsāṃ prabhāvo vyaktaḥ | śrī-vraja-prajānāṃ ca yadupatir dvirada-rāja-vihāraḥ [BhP 10.35.25] ity ādau-mocayan vraja-gavāṃ dina-tāpam ity anena sūcitaḥ | vraja eva tiṣṭhatāṃ buddha-bāla-gavām api kim uta manuṣyāṇām ity arthaḥ | atha tad-anantarajaṃ tuṣṭy-ākhyaṃ yogaṃ dvārakaā-prajānām āha--
 
-ānartān sa upavrajya svṛddhāæ jana-padān svakān |  
+ānartān sa upavrajya svṛddhā' jana-padān svakān |  
 dadhmau daravaraṃ teṣāṃ viṣādaṃ śamayann iva || [BhP 1.11.1]
 
 iveti vākyālaṅkāre |
@@ -23962,7 +23962,7 @@ atha tādṛśa-kṛṣṇa-vākya-śravaṇānantaraṃ tāsām avasthā-varṇ
 
 atha tāsām api tad-anurūpaṃ vākyaṃ maivaṃ [BhP 10.29.31] ity ādi | meti tat-prārthanā-nirākaraṇe sarva-viṣayān pati-putrādīn santyajya yās tava pāda-mūlaṃ bhaktās tā eva duravagrahaṃ nirargalaṃ yathā syāt tathā bhajasva | pāda-mūlam iti tāsu nijotkarṣa-khyāpanam | asmān punar atathābhūtān ā samyag darśana-prasaṅgādiṣv api tyaja | tatrānyāsāṃ bhajane sveṣāṃ tyāge ca sad-ācāraṃ dṛṣṭāntayati deva iti | sa hi tyakta-viṣaya-karmāditayā svaṃ bhajato mumukṣūn eva bhajati nānyān iti |
 
-atha śāstrārtha-dvārā tad-upadeśaṃ nirākurvanti yat paty-apatya [BhP 10.29.32] iti | svadharmaḥ suṣṭhu adharmaḥ | dharma-videti sopahāsam | uktaṃ chalena pratipāditam | bhartuḥ śuśrūṣaṇam ity ādāv anyathā-yojanābhiprāyāt | etad adharma-nirākaraṇopadeśa-vākyam | tat-pade upadeṣṭari īśe svatantrācāre tvayy evāstu tvam evādharmān nivartasva ity arthaḥ | tato yuṣmākaṃ kim ity ata āhuḥ preṣṭha iti | bandhur ātmā sundara-svabhāvo bhavān prāṇi-mātrāṇāṃ kila preṣṭhaḥ | tatas tenaiva sarve vayaḥ maṅgalinaḥ syāmety arthaḥ |
+atha śāstrārtha-dvārā tad-upadeśaṃ nirākurvanti yat paty-apatya [BhP 10.29.32] iti | svadharmaḥ suṣṭhu adharmaḥ | dharma-videti sopahāsam | uktaṃ chalena pratipāditam | bhartuḥ śuśrūṣaṇam ity ādāv anyathā- yojanābhiprāyāt | etad adharma-nirākaraṇopadeśa-vākyam | tat-pade upadeṣṭari īśe svatantrācāre tvayy evāstu tvam evādharmān nivartasva ity arthaḥ | tato yuṣmākaṃ kim ity ata āhuḥ preṣṭha iti | bandhur ātmā sundara-svabhāvo bhavān prāṇi-mātrāṇāṃ kila preṣṭhaḥ | tatas tenaiva sarve vayaḥ maṅgalinaḥ syāmety arthaḥ |
 
 athavā mad-abhisnehād ity ādikaṃ nirākurvanti kurvanti hi [BhP 10.29.33] iti | ārtiṃ dyanti chindanti iti tādṛśaiḥ patyādibhir hetu-bhūtaiḥ sve ātmani dehādau nitya-priye sati yāḥ kuśalā bhavanti tāḥ kiṃ tvayi ratiṃ kānta-bhāvaṃ kurvanti api tu naivety arthaḥ | tat tasmāt no'smabhyaṃ prasīda imaṃ durāgrahaṃ tyajety arthaḥ | tatra varadeśvareti sopalambhaṃ sambodhanam | eṣa eva varo'smabhyaṃ dīyatām iti bodhakam |
 

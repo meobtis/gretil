@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_atharvavedapariziSTas
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_atharvavedapariziSTas.xml
-source_edition: 'George Melville Bolling and Julius von Negelein: "The Pariśiṣṭas of the Atharvaveda", Vol. 1, parts 1 and 2 (all published), Leipzig : Harrassowitz 1909-1910.'
+source_edition: 'George Melville Bolling and Julius von Negelein: "The Pariśiṣṭas of the Atharvaveda", Vol. 1, parts 1 and 2 (all published), Leipzig: Harrassowitz 1909-1910.'
 contributors:
 - 'data entry: Yuri Ishii'
 - 'contribution to GRETIL: Yuri Ishii'

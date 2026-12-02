@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_AdyanAtha-anuttaraprakAzapaJcAzikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AdyanAtha-anuttaraprakAzapaJcAzikA.xml
 author: Ādyanātha
-source_edition: 'Mukundarama Shastri Bombay : Tatva Vivechaka Press 1918 (Kashmir Series of Sanskrit Texts and Studies, 13)'
+source_edition: 'Mukundarama Shastri Bombay: Tatva Vivechaka Press 1918 (Kashmir Series of Sanskrit Texts and Studies, 13)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'
@@ -178,6 +178,6 @@ jayati bahuśaḥ spandākārā parā cid anuttarā vimṛśata janāḥ kiṃ n
 iti śrīmadādyanāthaviracitā anuttaraprakāśapañcāśikā samāptā
 
 seyaṃ kāśmīrabhūpālasaṃśritena prakāśitā  
-satā mukundarāmeṇa sanmude 'stu śive 'rpitā // 1 //
+satā mukundarāmeṇa sanmude 'stu śive 'rpitā // \*1 //
 
 [^1]: \*COMM.: anuttaretyāditripadyeṣv arthāsaṃgatyā pāṭhāśuddhiḥ pratibhāti

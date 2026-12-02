@@ -9,8 +9,8 @@ gretil_id: sa_saGghabhedavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saGghabhedavastu.xml
 source_edition: 'R. Gnoli with the assistance of T. Venkatacharya: The Gilgit Manuscript of the Saṅghabhedavastu, Being the 17th and Last Section of the Vinaya of the Mūlasarvāstivādin, Roma 1977-78 (Serie Orientale Roma, 49).'
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
+- 'data entry: Klaus Wille, Seishi Karashima'
+- 'contribution to GRETIL: Klaus Wille, Seishi Karashima'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -4241,7 +4241,7 @@ tasya ca sakāśād dvau māṇavau iṣvastraṃ śikṣitau; tatraikaḥ paṃ
 
 tiṣṭhāmas tāvat; sthānam etad vidyate yad ayam ātmānaṃ dārayiṣyati; patnīṃ ca hārayiṣyati iti; corā vṛkṣam adhiruhya digavalokanaṃ kurvanto 'vasthitāḥ; tair asau rathābhirūḍho dṛṣṭaḥ; kathayanti: bhavantaḥ puruṣo rathābhirūḍhaḥ āgacchati iti; corasenāpatinā dūto 'nupreṣitaḥ: nivartaya ratham iti; sa kathayati: bhavantaḥ śūrasya śūraparihāraṃ prayacchata iti; te kathayanti: vayam api śūrāḥ iti; senāpatinā paṃca corāḥ preṣitāḥ; tena te praghātitāḥ; evaṃ viṃśatir āgatāḥ, te 'pi praghātitāḥ; yāvat sarve praghātitāḥ; senāpatir eko 'vaśiṣṭaḥ; sa khaḍgam ādāya agrataḥ sthitaḥ; sa śarān kṣeptum ārabdhaḥ;
 
-sa khadgena chinatti; yāvat tena paṃcaśatikas tūṇīraḥ kṣiptaḥ; tena sarve khaḍgena chinnāḥ; ekaḥ śaro 'vasthitaḥ; sa taṃ na muñcati; sā dārikā kathayati: muñca śaraṃ; kimarthaṃ tiṣṭhati? iti; sa kathayati: eṣa eva eko 'vaśiṣṭaḥ, eṣa cen muktaḥ, ahaṃ praghātitaḥ; tvaṃ cāpahṛtā iti; tataḥ sā dārikā vijṛmbhamāṇā veṇiṃ bandhum ārabdhā; corasenāpatis tasyām avekṣamāṇāyām nirīkṣitum ārabdhaḥ; sa tena śareṇa marmaṇi tāḍitaḥ; sa mriyamāṇo gāthāṃ bhāṣate 
+sa khadgena chinatti; yāvat tena paṃcaśatikas tūṇīraḥ kṣiptaḥ; tena sarve khaḍgena chinnāḥ; ekaḥ śaro 'vasthitaḥ; sa taṃ na muñcati; sā dārikā kathayati: muñca śaraṃ; kimarthaṃ tiṣṭhati? iti; sa kathayati: eṣa eva eko 'vaśiṣṭaḥ, eṣa cen muktaḥ, ahaṃ praghātitaḥ; tvaṃ cāpahṛtā iti; tataḥ sā dārikā vijṛmbhamāṇā veṇiṃ bandhum ārabdhā; corasenāpatis tasyām avekṣamāṇāyām nirīkṣitum ārabdhaḥ; sa tena śareṇa marmaṇi tāḍitaḥ; sa mriyamāṇo gāthāṃ bhāṣate
 
 nāhaṃ rathikena hato hato 'smi lolena pāpacittena /  
 yo 'haṃ raṇamadhyagataḥ pramadāvadanaṃ nirīkṣāmi // iti
@@ -4606,7 +4606,7 @@ na tvayāsya yantraṃ deyam iti; sa bhūyo bhūyo matuḥ kathayati: amba praya
 
 yāvan mahāsamudraṃ gataḥ; mahāsamudre sadā varṣati devaḥ; bandhanāmi klinnāni; anayena vyasanam āpannaḥ; devatā gāthāṃ bhāṣate yo hy arthakāmasya hitānukampino vaco na gṛhṇāti yathānuśiṣṭam /
 
-sa uhyate dārumayeṇa pakṣiṇā anāyako na śṛṇotīha kasyacit // iti / bhagavān āha: kiṃ manyadhve bhikṣavaḥ? yo 'sau yantrakalācāryaḥ aham eva sa tena kālena tena samayena; yo 'sau tasyāntevāsī eṣa eva sa devadattas tena kālena tena samayena; tadāpy eṣa vacanam aśṛṇvann anayena vyasanam āpannaḥ; etarhy apy eṣa mayā hitam ucyamāno mama vacanam aśṛṇvann anayena vyasanam āpannaḥ 
+sa uhyate dārumayeṇa pakṣiṇā anāyako na śṛṇotīha kasyacit // iti / bhagavān āha: kiṃ manyadhve bhikṣavaḥ? yo 'sau yantrakalācāryaḥ aham eva sa tena kālena tena samayena; yo 'sau tasyāntevāsī eṣa eva sa devadattas tena kālena tena samayena; tadāpy eṣa vacanam aśṛṇvann anayena vyasanam āpannaḥ; etarhy apy eṣa mayā hitam ucyamāno mama vacanam aśṛṇvann anayena vyasanam āpannaḥ
 
 The question of Upāli
 

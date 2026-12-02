@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_toDalatantra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_toDalatantra.xml
-source_edition: 'Gopinath Kaviraj in: Tantrasamgraha, vol. 2, Varanasi : Varanaseya Sanskrit Vishvavidyalaya 1970 (Yogatantra-Granthamala, 4)'
+source_edition: 'Gopinath Kaviraj in: Tantrasamgraha, vol. 2, Varanasi: Varanaseya Sanskrit Vishvavidyalaya 1970 (Yogatantra-Granthamala, 4)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

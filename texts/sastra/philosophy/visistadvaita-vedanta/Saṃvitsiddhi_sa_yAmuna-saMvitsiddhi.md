@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_yAmuna-saMvitsiddhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAmuna-saMvitsiddhi.xml
 author: Yāmuna
-source_edition: 'Roque Mesquita Wien : Verlag der Oesterreichischen Akademie der Wissenschaften, 1988'
+source_edition: 'Roque Mesquita Wien: Verlag der Oesterreichischen Akademie der Wissenschaften, 1988'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'

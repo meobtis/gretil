@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_kubjikamatatantra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kubjikamatatantra.xml
-source_edition: 'T. Goudriaan and J. A. Schoterman: The Kubjikamatatantra : Kulalikamnaya version. Leiden : Brill 1988 (Orientalia Rheno-traiectina ; 30)'
+source_edition: 'T. Goudriaan and J. A. Schoterman: The Kubjikamatatantra: Kulalikamnaya version. Leiden: Brill 1988 (Orientalia Rheno-traiectina; 30)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'
@@ -5963,7 +5963,7 @@ gopanīyaṃ prayatnena na deyaṃ yasya kasyacit // 18.53 //
 jīvasya rakṣaṇaṃ hy etad anyathā hānikṛd bhavet  
 tadgraho'nyaṃ nyased devi brahmasūtravibhūṣaṇam // 18.54 //
 
-dedīpyantaṃ pracaṇḍograṃ yathāvasthaṃ tathā śṛṇu //
+dedīpyantaṃ pracaṇḍograṃ yathāvasthaṃ tathā śṛṇu // 18.55 //
 
 ana aiṃ | ā tha hrīṃ | i ṛ a | ī ṛ gho | u ḷ re | ū ḹ hrīṃ | ṛ ca hsaḥ | ṛ dha pa | ḷ ṇa ra | ḹ u ma | e ū gho | ai ī re | o ba hūṃ | au ka gho | aṃ kha ra | aḥ ga rū | ka gha pe | kha ṅa hsauṃ | ga i gho | gha a ra | ṅa va mu | ca bha khi | cha ya bhī | ja ḍa ma | jha ḍha bhī | ña ṭha ṣa | ṭa jha ṇe | ṭha ña va | ḍa aḥ ma | ḍha ṭa va | ṇa ra ma | ta ja pi | tha pa va | da sa pi | dha ha va | na cha ha | pa la he | pha ā ru | ba ṣa ru | bha kṣa ru | ma ma ru | ya śa ra | ra aṃ ra | la ta ra | va e ra | śa ai hrīṃ | ṣa o hūṃ | sa au phreṃ | ha da hsauṃ | kṣa pha aiṃ || 18.55 ||
 
@@ -7223,7 +7223,7 @@ akārādikṣakārāntā ekaikākṣarabheditā
 bhairavāvalinī devī vilomena samuddharet // 22.7 //
 
 tad ahaṃ sampravakṣyāmi śṛṇu kubji mahādhipe  
-kṣa ha sa āditaḥ kṛtvā akārāntena sampuṭam //
+kṣa ha sa āditaḥ kṛtvā akārāntena sampuṭam // 22.8 //
 
 kṣa krodhāvali a ananta ajara bhairava ha haṃsāvali ā mahānanda āpakumbha bhairava sa ānandāvali i pracaṇḍa iḍācāra bhairava ṣa garbhāvali ī ḍāmara indramūrti bhairava śa saṃhārāvali u udyāna ulkāsya bhairava va amṛtāvali ū vasanta ūṣmāda bhairava la vipulāvali ṛ ṛpudarpa ṛpusūdana bhairava ra kālāntakāvali ṝ kṛtānta ṝmukta bhairava ya pracaṇḍāvali ḷ prasanna ḷptakāya bhairava ma mahāmohāvali ḹ mahāmāyā ḹpāda bhairava bha bhūtabhayāvali e raudra ekadaṃṣṭra bhairava ba vaḍavāmukhāvali ai mahādaṃṣṭra airāvata bhairava pha lampaṭāvali o kaṅkāla oghāmbu bhairava pa pavanāvali au anaṅga auṣadhīghna bhairava na kusumāvali aṃ svacchanda aṃjana bhairava dha vipulāvali aḥ manmatha aḥhvakāyabhairava da suratāvali ka unmatta kambala bhairava tha kūrmāvali kha meghanāda kharuṣānana bhairava ta tvaritāvali ga karāla gomukha bhairava ṇa mandarāvali gha vikarāla ghaṇṭāla bhairava ḍha khaṭvāṅgāvali ṅa mahābala ṅaṇanāntabhairava ḍa candrāvali ca asitāṅga caṇḍadhāra bhairava ṭha vajrāvali cha ulka chaṭāṭopa bhairava ṭa manthāvali ja ekapāda jaṭālākṣa bhairava ña kāntāvali jha kapāla jhaṅkīśa bhairava jha ambikāvali ña vyoma ñabhaṭeśvara bhairava ja bhedakāvali ṭa vetāla ṭaṅkapāṇi bhairava cha kṛtāntāvali ṭha āmardaka ṭhānubandha bhairava ca caturbhujāvali ḍa mahāsāha ḍāmara bhairava ṅa yogāvali ḍha ruru ḍhaḍhṛkarṇa bhairava gha bhūtāvali ṇa bhuvana ṇatīkānta bhairava ga abhayāvali ta vibhūti taḍidbhāsvara bhairava kha carcakāvali tha ūrdhvasepha thavira bhairava ka bhasmāntakāvali da krūra dantura bhairava aḥ sṛṣṭikāvali dha lohita dhanada bhairava aṃ vijayāvali na lampaṭa nāgakarṇa bhairava au brahmāvali pa carcaka pracaṇḍa bhairava o sadyojātāvali pha .......
 
@@ -7244,9 +7244,9 @@ adhomukhordhvapādāntaṃ saṃhārānalamadhyagam // 22.12 //
 saṃvartānaladahyantaṃ caturdaśaviyojitam  
 tadbījaṃ sampravakṣyāmi mahākrodhasya bhairavi // 22.13 //
 
-mantrasāraṃ varārohe śṛṇu tvaṃ bhāvitātmanā //
+mantrasāraṃ varārohe śṛṇu tvaṃ bhāvitātmanā // 22.14 //
 
-oṃ hūṃ kṣaḥ hūṃ phaṭ hrīṃ chrīṃ kṣaḥ ślīṃ phreṃ hrūṃ hūṃ hūṃ phaṭ ||
+oṃ hūṃ kṣaḥ hūṃ phaṭ hrīṃ chrīṃ kṣaḥ ślīṃ phreṃ hrūṃ hūṃ hūṃ phaṭ || 22.14 ||
 
 krodhahṛdayānujā devī mahābhairavam abravīt // 22.14 //
 
@@ -7263,7 +7263,7 @@ akārādikṣakārāntaṃ nāmaṃ vakṣyāmi pārvati // 22.16 //
 athāparā parā khyātā mahāmāyā parāparā  
 mantragarbhā mahādevī viśrutā bhuvanatraye // 22.17 //
 
-yryauṃ rryauṃ lryauṃ vryauṃ śryauṃ ṣryauṃ sryauṃ hryauṃ kṣryauṃ kāmākhyasya hsryauṃ pūrṇagiri smryauṃ oḍḍiyāna kṣmryauṃ jālandhara | śrī hā ka ḍo ka śrī kāmarivāḍī śrī devavāḍī śrīṃ hrīṃ amṛtavidye putraṃ dehi āyuṃ dehi yaśaṃ dehi ||
+yryauṃ rryauṃ lryauṃ vryauṃ śryauṃ ṣryauṃ sryauṃ hryauṃ kṣryauṃ kāmākhyasya hsryauṃ pūrṇagiri smryauṃ oḍḍiyāna kṣmryauṃ jālandhara | śrī hā ka ḍo ka śrī kāmarivāḍī śrī devavāḍī śrīṃ hrīṃ amṛtavidye putraṃ dehi āyuṃ dehi yaśaṃ dehi || 22.18 ||
 
 śrīkubjikā uvāca
 
@@ -7898,7 +7898,7 @@ kṣmāpalaṃ hi ca kṣmāpittaṃ narāsthi śailamadrajam // 23.138 //
 kiñcidalisamāyuktaṃ dhūpo 'yaṃ paramārthataḥ  
 evopacārayogena dhūpayitvā samuccaret // 23.139 //
 
-vidyāṃ svadhātusaṃyuktāṃ yasya tasya śataṃ japet //
+vidyāṃ svadhātusaṃyuktāṃ yasya tasya śataṃ japet // 23.140 //
 
 aiṃ śrīṃ hāṃ hīṃ hūṃ kusumamālinīye idaṃ pradhānadhātuṃ gṛhṇa gṛhṇa devadattasya udaragataṃ āṇimāri vaśaṅkari sarvaśatrūṇāṃ svāhā ||
 
@@ -7945,7 +7945,7 @@ svayambhau bāṇaliṅge vā itare vāpi suvrate
 tatra sthitvā japed evam ekacittaḥ samāhitaḥ // 23.150 //
 
 sadā kruddhena kartavyaṃ nigrahaṃ saptavāsaraiḥ  
-śatam aṣṭottareṇaiva yāvat tannigraho bhavet //
+śatam aṣṭottareṇaiva yāvat tannigraho bhavet // 23.151 //
 
 ṭha ṭha ya lā ba hā ma mi mi hi hi sa gra sa gra ||
 
@@ -7966,7 +7966,7 @@ li sphu vi ye ta pa dhi ṇā ga hā ma ya kā ha lo ||
 mo na ya rā śva 'je ste ma na aiṃ || 23.151 ||
 
 atordhve yantrakarmāṇi nigrahānugrahaṃ prati  
-kṛtvā kuṇḍalikās tisro aṣṭau dvādaśa ṣoḍaśa //
+kṛtvā kuṇḍalikās tisro aṣṭau dvādaśa ṣoḍaśa // 23.152 //
 
 ya madhye kṣe ma me da abhyantaracakre vidikṣu hūṃkāreṇa nāma vidarbhya yac ca ni rā [rā] ja sa do [do] ru ṇa yo [yo] ni ra [ya] iti dvitīyacakre l oṃ hrīḥ ṣṭrīḥ vikṛtānana hūṃ hūṃ phaṭ phaṭ amukaṃ māraya vidveṣaya uccāṭaya vaśīkuru ākṛṣṭiṃ kuru śāntiṃ kuru puṣṭiṃ kuru stobhaṃ kuru stambhaṃ kuru hūṃ hūṃ phaṭ phaṭ ṭha ṭha tṛtīyacakre / māraṇe hūṃ vidveṣe hraṃḥ uccāṭe hyaḥ vaśe hsklīṃ ākṛṣṭau hrīṃ śāntike sphauṃ pauṣṭike sphaḥ stobhe hrūṃ mohe hlauṃ stambhe hlūṃ || 23.152 ||
 

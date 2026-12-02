@@ -10,8 +10,8 @@ source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Anandavardh
 author: Ānandavardhana
 source_edition: 'K. Krishnamoorthy, Delhi: Motilal Banarsidass, 1982.'
 contributors:
-- 'data entry: Rajani Arjun Shankar'
-- 'contribution to GRETIL: Rajani Arjun Shankar'
+- 'data entry: Rajani Arjun Shankar, Jan Brzezinski'
+- 'contribution to GRETIL: Rajani Arjun Shankar, Jan Brzezinski'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -700,7 +700,11 @@ vartiḥ saivānya-rūpā sukhayatu nikhila-dvīpa-dīpasya dīptiḥ //
 
 atra hi sāmya-prapañca-pratipādanaṃ vinaiva vyatireko darśitaḥ / nātra śleṣa-mātrāc cārutva-pratītir astīti śleṣasya vyatirekāṅgatvenaiva vivakṣitatvāt na svato 'laṅkāratety api na vācyam / yata evaṃ-vidhe viṣaye sāmya-mātrād api supratipāditāc cārutvaṃ dṛśyata eva / yathā-
 
-ākrandāḥ stanitair vilocana-jalānya-śrānta-dhārāmbudhis tad-viccheda-bhuvaś ca śoka-śikhinas tulyās taḍid-vibhramaiḥ / antar me dayitā-mukhaṃ tava śaśī vṛttiḥ samaivāvayos tat kiṃ mām aniśaṃ sakhe jala-dhara tvaṃ dagdhum evodyataḥ //[\*15] ity ādau / [\*15] Srk 240, Skm 993, yaśodharmaṇaḥ, Smv 43.33.
+ākrandāḥ stanitair vilocana-jalānya-śrānta-dhārāmbudhis tad-viccheda-bhuvaś ca śoka-śikhinas tulyās taḍid-vibhramaiḥ / antar me dayitā-mukhaṃ tava śaśī vṛttiḥ samaivāvayos
+
+tat kiṃ mām aniśaṃ sakhe jala-dhara tvaṃ dagdhum evodyataḥ //[\*15] ity ādau /
+
+[\*15] Srk 240, Skm 993, yaśodharmaṇaḥ, Smv 43.33.
 
 rasa-nirvahaṇaika-tāna-hṛdayo yaṃ ca nātyantaṃ nirvoḍhum icchati / yathā-
 
@@ -2071,7 +2075,8 @@ anantā hi dhvaneḥ prakārāḥ sahṛdayānāṃ vyutpattaye teṣāṃ diṅ
 
 3.45:
 
-ity ukta-lakṣaṇo yo dhvanir vivecyaḥ prayatnataḥ sadbhiḥ sat-kāvyaṃ kartuṃ vā jñātuṃ vā samyag abhiyuktaiḥ // 3.45 //
+ity ukta-lakṣaṇo yo dhvanir vivecyaḥ prayatnataḥ sadbhiḥ  
+sat-kāvyaṃ kartuṃ vā jñātuṃ vā samyag abhiyuktaiḥ // 3.45 //
 
 ukta-svarūpa-dhvani-nirūpaṇa-nipuṇā hi sat-kavayaḥ sahṛdayāś ca niyatam eva kāvya-viṣaye parāṃ prakarṣa-padavīm āsādayanti //
 
@@ -2377,7 +2382,8 @@ sphuritam idam itīyaṃ buddhir abhyujjihīte /
 
 sphuraṇeyaṃ kācid iti sahṛdayānāṃ camatkṛtir utpadyate /
 
-anugatam api pūrva-cchāyayā vastu tādṛk sukavir upanibadhnan nindyatāṃ nopayāti // 4.16 //
+anugatam api pūrva-cchāyayā vastu tādṛk  
+sukavir upanibadhnan nindyatāṃ nopayāti // 4.16 //
 
 tad-anugatam api pūrva-cchāyayā vastu tādṛk tādṛkṣaṃ sukavir vivakṣita-vyaṅgya-vācyārtha-samarpaṇa-samartha-śabda-racanā-rūpayā bandha-cchāyayopanibadhnan-nindyatāṃ naiva yāti / tad itthaṃ sthitam-
 
@@ -2387,7 +2393,8 @@ pratīyantāṃ vāco nimita-vividhārthāmṛta-rasā na sādaḥ kartavyaḥ k
 
 santi navāḥ kāvyārthāḥ paropanibaddhārtha-viracane na kaścit kaver guṇa iti bhāvayitvā /
 
-parasvādānecchā-virata-manaso vastu sukaveḥ sarasvaty evaiṣā ghaṭayati yatheṣṭaṃ bhagavatī // 4.17 //
+parasvādānecchā-virata-manaso vastu sukaveḥ  
+sarasvaty evaiṣā ghaṭayati yatheṣṭaṃ bhagavatī // 4.17 //
 
 para-svādānecchāvirata-manasaḥ sukaveḥ sarasvaty eṣā bhagavatī yatheṣṭaṃ ghaṭayati vastu / yeṣāṃ sukavīnāṃ prāktana-puṇyābhyāsa-paripāka-vaśena pravṛttis teṣāṃ paroparacitārtha-parigraha-niḥspṛhāṇāṃ sva-vyāpāro na kvacid upayujyate / saiva bhagavatī sarasvatī svayam abhimatam artham āvirbhāvayati / etad eva hi mahākavitvaṃ mahākavīnām ity om /
 

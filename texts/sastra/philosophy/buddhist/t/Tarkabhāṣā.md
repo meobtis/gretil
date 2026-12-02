@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_tarkabhASA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_tarkabhASA.xml
-source_edition: 'Losang Norbu Shastri: Tarkabhāṣā. Sarnath : Central Institute of Higher Tibetan Studies, 2004, 1-76.'
+source_edition: 'Losang Norbu Shastri: Tarkabhāṣā. Sarnath: Central Institute of Higher Tibetan Studies, 2004, 1-76.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

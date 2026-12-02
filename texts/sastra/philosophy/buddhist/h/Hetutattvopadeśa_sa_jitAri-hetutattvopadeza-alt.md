@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_jitAri-hetutattvopadeza-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jitAri-hetutattvopadeza-alt.xml
 author: Jitāri
-source_edition: 'Durgacharan Chattopadhyaya: Hetutattvopadeśa by Jitāri : reconstructed Sanskrit text with the Tibetan version. Calcutta : University of Calcutta 1939'
+source_edition: 'Durgacharan Chattopadhyaya: Hetutattvopadeśa by Jitāri: reconstructed Sanskrit text with the Tibetan version. Calcutta: University of Calcutta 1939'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

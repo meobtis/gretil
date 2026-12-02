@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_vasudhArAdhAraNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasudhArAdhAraNI.xml
-source_edition: ': Vasudhārādhāraṇīsūtra, Dhīḥ Journal 44 (2007), eds. Ngawang Samten & S. S. Bahulkar, p. 129-147. ='
+source_edition: Vasudhārādhāraṇīsūtra, Dhīḥ Journal 44 (2007), eds. Ngawang Samten & S. S. Bahulkar, p. 129-147. =
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

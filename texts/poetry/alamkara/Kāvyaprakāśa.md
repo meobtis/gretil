@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_mammaTa-kAvyaprakAza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mammaTa-kAvyaprakAza.xml
 author: Mammaṭa
-source_edition: 'Ganganatha Jha: Kāvyaprakāśa of Mammaṭa, with English translation, rev. ed., Varanasi : Bharatiya Vidya Prakaśan, 1967 (2 parts). With occasional corrections according to the ed. by N.S. Venkatanathacharya: The Kavyaprakasha of Mammata, with Sanketa of Acharya Manikyachandra, Madhumati of Ravi Bhattacharya and Bhavukapriya tippani, Mysore : Oriental Research Institute, 1974 (2 vols).'
+source_edition: 'Ganganatha Jha: Kāvyaprakāśa of Mammaṭa, with English translation, rev. ed., Varanasi: Bharatiya Vidya Prakaśan, 1967 (2 parts). With occasional corrections according to the ed. by N.S. Venkatanathacharya: The Kavyaprakasha of Mammata, with Sanketa of Acharya Manikyachandra, Madhumati of Ravi Bhattacharya and Bhavukapriya tippani, Mysore: Oriental Research Institute, 1974 (2 vols).'
 contributors:
 - 'data entry: Masahiro Takano'
 - 'contribution to GRETIL: Masahiro Takano'
@@ -520,7 +520,8 @@ citramiti guṇālaṅkārayuktam / avyaṅgyamiti sphuṭapratīyamānārtharah
 
 {vinirgataṃ mānadamātmamandirād bhavatyupaśrutya yadṛcchayāpi yam / sasaṃbhramendrradrutapātitārgalā nimīlitākṣīva bhiyāmarāvatī //5//} *(Meṇṭhakṛtaṃ Hayagrīvavadham)*
 
-iti kāvyaprakāśe kāvyasya prayojanakāraṇasvarūpaviśeṣanirṇayo nāma prathama ullāsaḥ || 1 ||
+iti kāvyaprakāśe kāvyasya prayojanakāraṇasvarūpaviśeṣanirṇayo nāma  
+prathama ullāsaḥ || 1 ||
 
 \==================================================
 
@@ -916,7 +917,8 @@ vyāghrādayo vibhāvā bhayānakasyeva vīrādbhutaraudrāṇām aśrupātāday
 
 {durādutsukamāgate vivalitaṃ saṃbhāṣiṇi sphāritaṃ saṃśliṣyatyaruṇaṃ gṛhītavasane kiñcāñcitabhrūlatam / māninyāścaraṇānativyatikare bāṣpāmbupūrṇekṣaṇaṃ cakṣurjātamaho prapañcacaturaṃ jātāgasi preyasi //29//} *(Amaruśataka 44)*
 
-ityādau ca yadyapi vibhāvānāmanubhāvānāmautsukyavrīḍāharṣakopāsūyāprasādānāṃ ca vyabhicāriṇāṃ kevalānāmatra sthitiḥ, tathāpyeteṣāmasādhāraṇatvamityanyatamadvayākṣepakatve sati nānaikāntikatvamiti //28//
+ityādau ca  
+yadyapi vibhāvānāmanubhāvānāmautsukyavrīḍāharṣakopāsūyāprasādānāṃ ca vyabhicāriṇāṃ kevalānāmatra sthitiḥ, tathāpyeteṣāmasādhāraṇatvamityanyatamadvayākṣepakatve sati nānaikāntikatvamiti //28//
 
 tadviśeṣānāha ----
 
@@ -1045,7 +1047,8 @@ te bhāvaśāntyādayaḥ / aṅgitvaṃ rājānugatavivāhapravṛttabhṛtyava
 
 **śabdārthobhayaśaktyutthastridhā sa kathito dhvaniḥ /**
 
-śabdaśaktimūlānuraṇanarūpavyaṅgyaḥ, arthaśaktimūlānuraṇanarūpavyaṅgyaḥ,  
+śabdaśaktimūlānuraṇanarūpavyaṅgyaḥ, arthaśaktimūlānuraṇanarūpavyaṅgyaḥ,
+
 ubhayaśaktimūlānuraṇanarūpavyaṅgyaśceti trividhaḥ //37//
 
 tatra
@@ -3374,7 +3377,9 @@ ity bhinne ca tasmin ekasyaiva bahūpamānopādāne mālopamā / yathottaramupam
 
 {matiriva mūrtirmadhurā mūrtiriva sabhā prabhāvacitā / tasya sabheva jayaśrīḥ śakyā jetuṃ nṛpasya na pareṣām //413//} *(Śrivatsalāñchanācārya's Kāvyaparīkṣā 223)*
 
-ityādikā raśanopamā ca na lakṣitā evaṃvidhavaicitryasahasrasaṃbhavāt uktabhedānatikramācca //90//
+ityādikā raśanopamā ca na lakṣitā evaṃvidhavaicitryasahasrasaṃbhavāt
+
+uktabhedānatikramācca //90//
 
 **upamānopameyatve ekasyaivaikavākyage / ananvayaḥ ...**
 
@@ -3861,7 +3866,7 @@ atra prathamerghe samena samasya dvitīye uttamene nyūnasya /
 
 atra nyūnenottamasya //113//
 
-**pratyakṣā iva yadbhāvāḥ kriyante bhūtabhāvinaḥ / tadbhāvikaṃ ...** 
+**pratyakṣā iva yadbhāvāḥ kriyante bhūtabhāvinaḥ / tadbhāvikaṃ ...**
 
 bhūtāśca bhāvinaśceti dvandvaḥ / bhāvaḥ kaverabhiprāyo 'trāstīti bhāvikam / udāharaṇam ----
 
@@ -3929,7 +3934,7 @@ atra śaśini dhūsare śalye śalyāntarāṇīti śobhanāśobhanayogaḥ //
 
 guṇau ca kriye ca guṇakriye ca guṇakriyāḥ / krameṇodāharaṇam ----
 
-{vidalitasakalārikulaṃ tava balamidamabhavadā\&#8216;u vimalaṃ ca / prakhalamukhāni narādhipa malināni ca tāni jātāni //510//} *(Rudraṭa's Kāvyālaṅkāra 7.28)*
+{vidalitasakalārikulaṃ tava balamidamabhavadā‘u vimalaṃ ca / prakhalamukhāni narādhipa malināni ca tāni jātāni //510//} *(Rudraṭa's Kāvyālaṅkāra 7.28)*
 
 {ayamekapade tayā viyogaḥ prayayā copanataḥ suduḥsaho me / navavāridharodayādahobhirbhavitavyaṃ ca nirātapatvaramyaiḥ //511//} *(Kālidāsa's Vikramorvaśīya 4.10)*
 
@@ -4001,7 +4006,7 @@ pramānāntarāvagatamapi vastu śabdena pratipāditaṃ prayojanāntarābhāvā
 
 {bhaktirbhave na vibhave vyasanaṃ śāstre na yuvatikāmāstre / cintā yaśasi na vapuṣi prāyaḥ paridṛśyate mahatām //524//} *(Ruyyaka's Alaṅkārasarvasva)* //119//
 
-**yathottaraṃ cet pūrvasya pūrvasyārthasya hetutā / tadā kāraṇamālā syāt ...** 
+**yathottaraṃ cet pūrvasya pūrvasyārthasya hetutā / tadā kāraṇamālā syāt ...**
 
 uttaramuttaraṃ prati yathottaram / udāharaṇam ----
 

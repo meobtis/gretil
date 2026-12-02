@@ -11144,9 +11144,9 @@ kurvanti bhāvitātmānas tataḥ siddhyanti mantriṇaḥ // 15.38 //
 
 iti svacchandatantre pañcadaśaḥ paṭalaḥ
 
-[^1]: Quoted, with attribution to the Svatantra, ad \\Mrg\\KP\\ 6:2--4 in the form:
+[^1]: Quoted, with attribution to the Svatantra, ad Mrg KP 6:2--4 in the form:
 
-[^2]: QUOTED in the \\MrgV\\ ad \\KP\\ 6:9ab thus:
+[^2]: QUOTED in the MrgV ad KP 6:9ab thus:
 
 [^3]: yaduktaṃ śrīmatsvatantre---
 
@@ -11156,7 +11156,7 @@ iti svacchandatantre pañcadaśaḥ paṭalaḥ
 
 [^6]: rakṣārthamastragarbhasya iti
 
-[^7]: QUOTED in the \\MrgV\\ ad \\KP\\ 6:11c--12b thus:
+[^7]: QUOTED in the MrgV ad KP 6:11c--12b thus:
 
 [^8]: yathoktaṃ śrīmatsvatantre---
 
@@ -11164,7 +11164,7 @@ iti svacchandatantre pañcadaśaḥ paṭalaḥ
 
 [^10]: mukhahṛtpādadeśe tu tritattvāhutibhiḥ kramāt |
 
-[^11]: QUOTED in the \\MrgV\\ ad \\KP\\ 6:12c--13b thus:
+[^11]: QUOTED in the MrgV ad KP 6:12c--13b thus:
 
 [^12]: yaduktaṃ tatraiva---
 

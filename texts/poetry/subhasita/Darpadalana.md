@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_kSemendra-darpadalana
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemendra-darpadalana.xml
 author: Kṣemendra
-source_edition: 'Durgaparasad and Kashinath Pandurang Parab, Bombay 1890, Kâvyamâlâ : a Collection of Old and Rare Sanskrit Kâvyas ... [= ''collective'' Kavyamala series], Part VI, pp. 66-118.'
+source_edition: 'Durgaparasad and Kashinath Pandurang Parab, Bombay 1890, Kâvyamâlâ: a Collection of Old and Rare Sanskrit Kâvyas... [= ''collective'' Kavyamala series], Part VI, pp. 66-118.'
 contributors:
 - 'data entry: members of the Rasala team'
 - 'contribution to GRETIL: members of the Rasala team'

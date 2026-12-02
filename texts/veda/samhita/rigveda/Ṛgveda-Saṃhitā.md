@@ -7,8 +7,9 @@ script: iast
 language: sa
 gretil_id: sa_Rgveda-edAufrecht
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Rgveda-edAufrecht.xml
+source_edition: Theodor Aufrecht Die Hymnen des Rigveda. Mandala I-VI Bonn Mareus | Theodor Aufrecht Die Hymnen des Rigveda. Mandala VII-X Bonn Mareus
 contributors:
-- 'data entry: Barend A. Van Nooten'
+- 'data entry: Barend A. Van Nooten, Gary B. Holland'
 - 'conversion and revision: Detlef Eichler'
 - 'contribution to GRETIL: Detlef Eichler'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'

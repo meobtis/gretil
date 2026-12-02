@@ -503,7 +503,7 @@ tatra bho jinaputra bodhisattvo 'ṣṭamīṃ bodhisattvabhūmimanuprāpto maha
 
 abdhātu ... / tejodhātu ... / vāyudhātu ... / sa paramāṇurajaḥsūkṣmatāṃ ca prajānāti, mahadgatatāṃ ca apramāṇatāṃ ca vibhaktitāṃ ca prajānāti / apramāṇaparamāṇurajovibhaktikauśalyaṃ ca prajānāti / asyāṃ ca lokadhātau yāvanti pṛthivīdhātoḥ paramāṇurajāṃsi tāni prajānāti / yāvanti abdhātoḥ ... / tejodhātoḥ ... / vāyudhātoḥ ... / yāvantyo ratnavibhaktayo yāvanti ca ratnaparamāṇurajāṃsi tāni prajānāti / sattvakāya ... / kṣetrakāya ... / sa sattvānāṃ kāyaudārikatāṃ ca kāyasūkṣmatāṃ ca kāyavibhaktitāṃ ca prajānāti / yāvanti paramāṇurajāṃsi saṃbhūtāni nairayikakāyāśrayatastāni prajānāti / tiryagyonikāyāśrayataḥ ... /
 
-... yamalokakāyāśrayataḥ ... / ... asuralokakāyāśrayataḥ ... . / devalokakāyāśrayataḥ ... . / manuṣyalokakāyāśrayataḥ ... . / sa evaṃ paramāṇurajaḥprabhedajñānāvatīrṇaḥ kāmadhātusaṃvartaṃ ca prajānāti / rūpadhātuvivartaṃ ... / ārūpyadhātuvivartaṃ ca prajānāti / rūpadhātuparīttatāṃ ... . ārūpyadhātuparīttatāṃ ... / āmadhātuparīttatāṃ ca mahadgatatāṃ ca apramāṇatāṃ ca vibhaktitāṃ ca prajānāti / rūpadhātuparīttatāṃ ... ārūpyadhātuparīttataṃ ... / kāmadhātuparīttatāṃ ca mahadgatatāṃ ca apramāṇatāṃ ca vibhaktitāṃ ca prajānāti / rūpadhātvārūpyadhātuparīttatāṃ ... / traidhātukavicārajñānānugame svabhinirhṛtajñānālokaḥ sattvakāyaprabhedajñānakuśalaḥ kṣetrakāyavibhāgajñānakuśalaśca sattvopapattyāyatanābhinirhāre buddhiṃ cārayati /
+... yamalokakāyāśrayataḥ ... / ... asuralokakāyāśrayataḥ ... . / devalokakāyāśrayataḥ ... . / manuṣyalokakāyāśrayataḥ ... . / sa evaṃ paramāṇurajaḥprabhedajñānāvatīrṇaḥ kāmadhātusaṃvartaṃ ca prajānāti / rūpadhātuvivartaṃ ... / ārūpyadhātuvivartaṃ ca prajānāti / rūpadhātuparīttatāṃ ... . ārūpyadhātuparīttatāṃ ... / āmadhātuparīttatāṃ ca mahadgatatāṃ ca apramāṇatāṃ ca vibhaktitāṃ ca prajānāti / rūpadhātuparīttatāṃ ... ārūpyadhātuparīttataṃ ... / kāmadhātuparīttatāṃ ca mahadgatatāṃ ca apramāṇatāṃ ca vibhaktitāṃ ca prajānāti / rūpadhātvārūpyadhātuparīttatāṃ ... / traidhātukavicārajñānānugame svabhinirhṛtajñānālokaḥ sattvakāyaprabhedajñānakuśalaḥ kṣetrakāyavibhāgajñānakuśalaśca sattvopapattyāyatanābhinirhāre buddhiṃ cārayati /
 
 sa yādṛśī sattvānāmupapattiśca kāyasamudāgamaśca, tādṛśameva svakāyamadhitiṣṭhati sattvaparipācanāya / sa ekāmapi trisāhasramahāsāhasrāṃ lokadhātuṃ spharitvā sattvānāṃ svakāyaṃ vibhaktyadhimuktiṣu tathatvāyopapattaye 'bhinirharati pratibhāsajñānānugamanatayā (yathā sattvāḥ paripākaṃ gacchantyanuttarasamyaksaṃbodhivimuktaye) / evaṃ dve vā tisro vā catasro vā pañca vā daśa vā viṃśatirvā triṃśadvā catvāriṃśadvā pañcāśadvā śataṃ vā yāvadanabhilāpyā api trisāhasramahāsāhasrā lokadhātūḥ spharitvā sattvānāṃ svakāyaṃ ... peyālaṃ ... pratibhāsajñānānugamanatayā / sa evaṃjñānasamanvāgato 'syāṃ bhūmau supratiṣṭhita ekabuddhakṣetrācca na calati, anabhilāpyeṣu buddhakṣetreṣu tathāgataparṣanmaṇḍaleṣu ca pratibhāsaprāpto bhavati //
 
@@ -1160,7 +1160,8 @@ moho teṣu ca upādānaṃ kleśavartma karma bhavaṃ ca api cetana śeṣa du
 mohaṃ tu āyatana saṃskṛtaduḥkha teṣāṃ sparśaṃ ca vedana sukhādukhatāya duḥkhā /  
 śeṣānamaṅganapariṇāmaduḥkhavṛddhiḥ vyuccheda tasya duḥkhatā na hi ātmamasti // 19 //
 
-adhveṣu pūrvaṃ tamacetanasaṃskṛtasya vijñāna vedana vivartati pratyutpannam aparāntu teṣu prabhavo dukhasaṃbhaveyam āpekṣa cchedu prasaraṃ ca nirīkṣayantaḥ // 20 //
+adhveṣu pūrvaṃ tamacetanasaṃskṛtasya vijñāna vedana vivartati pratyutpannam  
+aparāntu teṣu prabhavo dukhasaṃbhaveyam āpekṣa cchedu prasaraṃ ca nirīkṣayantaḥ // 20 //
 
 mohasya pratyayatu saṃbhavate vibandhā vinibandhanavyayakṣaye sati pratyayānām /  
 hetośca mūlaprabhavaṃ na tu hetubhedaṃ vyuparīkṣate ca jina jñāna svabhāvaśūnyam // 21 //

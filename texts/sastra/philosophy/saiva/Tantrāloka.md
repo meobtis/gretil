@@ -7585,7 +7585,7 @@ maheśabhede trividhe jāgradādi nirūpitam // 308
 vyāpārādādhipatyācca taddhānyā prerakatvataḥ /  
 icchānivṛtteḥ svasthatvācchiva eko@pi pañcadhā // 309
 
-ityeṣa darśito@smābhistattvādhvā vistarādatha / // 10.310 //
+ityeṣa darśito@smābhistattvādhvā vistarādatha / 10.310 //
 
 :C11 atha śrītantrāloke ekādaśamāhnikam
 
@@ -8017,7 +8017,7 @@ na śaṅketa tathā śaṅkā vilīyetāvahelayā /
 uvācotpaladevaśca śrīmānasmadgurorguruḥ /  
 sarvāśaṅkāśaniṃ mārgaṃ numo māheśvaraṃ tviti // 25
 
-anuttarapadāptaye tadidamāṇavaṃ darśitābhyupāyamativistarānnanu vidāṃkurudhvaṃ budhāḥ / // 12.26 //
+anuttarapadāptaye tadidamāṇavaṃ darśitābhyupāyamativistarānnanu vidāṃkurudhvaṃ budhāḥ / 12.26 //
 
 :C13 atha śrītantrāloke trayodaśamāhnikam
 
@@ -9103,7 +9103,7 @@ kāṃścitprati tathādikṣuste mohādvimatiṃ śritāḥ // 360
 tathāvidhāmeva matiṃ satyasaṃsparśanākṣamām /  
 dṛṣṭvaiṣāṃ brahmaviṣṇvādyairbuddhairapi tathoditam // 361
 
-ityeṣa yuktyāgamataḥ śaktipāto vivecitaḥ / // 13.362 //
+ityeṣa yuktyāgamataḥ śaktipāto vivecitaḥ / 13.362 //
 
 :C14 atha śrītantrāloke caturdaśamāhnikam
 
@@ -9245,7 +9245,7 @@ avikalpastathādyaiva jīvanmukto na saṃśayaḥ // 45
 saṃsārajīrṇatarumūlakalāpakalpasaṃkalpasāntaratayā paramārthavahneḥ /  
 syurvisphuliṅgakaṇikā api cettadante dedīpyate vimalabodhahutāśarāśiḥ // 46
 
-itthaṃ dīkṣopakramo@yaṃ darśitaḥ śāstrasaṃmataḥ / // 14.47 //
+itthaṃ dīkṣopakramo@yaṃ darśitaḥ śāstrasaṃmataḥ / 14.47 //
 
 :C15 atha śrītantrāloke pañcadaśamāhnikam
 
@@ -12644,7 +12644,7 @@ deho hi pārthivo mukhyastadā mukhyatvamujjhati // 14
 bhāvilāghavamantreṇa śiṣyaṃ dhyātvā samutplutam /  
 karmāṇi tatrāśeṣāṇi pūrvoktānyācaredguruḥ // 15
 
-uktā seyaṃ tulāśuddhidīkṣā pratyayadāyinī / // 20.16 //
+uktā seyaṃ tulāśuddhidīkṣā pratyayadāyinī / 20.16 //
 
 :C21 atha śrītantrāloke ekaviṃśatitamamāhnikam
 
@@ -15157,7 +15157,7 @@ tasmātprayatnataḥ kāryo guruyāgo yathābalam // 433
 atatrastho@pi hi guruḥ pūjyaḥ saṃkalpya pūrvavat /  
 taddravyaṃ devatākṛtye kuryādbhaktajaneṣvatha // 434
 
-parvapavitraprabhṛtiprabhedi naimittikaṃ tvidaṃ karma / // 28.435 //
+parvapavitraprabhṛtiprabhedi naimittikaṃ tvidaṃ karma / 28.435 //
 
 :C29 atha śrītantrāloke ekonatriṃśamāhnikam
 
@@ -16034,7 +16034,7 @@ taiḥ sākaṃ na ca kartavyametacchreyorthinātmani // 290
 yāgādau yāgamadhye ca yāgānte gurupūjane /  
 naimittikeṣu prokteṣu śiṣyaḥ kuryādimaṃ vidhim // 291
 
-iti rahasyavidhiḥ paricarcito gurumukhānubhavaiḥ suparisphuṭaḥ / // 29.292 //
+iti rahasyavidhiḥ paricarcito gurumukhānubhavaiḥ suparisphuṭaḥ / 29.292 //
 
 :C30 atha śrītantrāloke triṃśamāhnikam
 
@@ -16898,7 +16898,7 @@ adhobhāgādibhiścordhvaṃ tatra rekhā prapadyate // 162
 samīkṛtya tataḥ sūtre ūrdhve dve evameva tu /  
 madhyaṃ padmaṃ pratiṣṭhāpyaṃ śūlādhastādyaśasvini // 163
 
-ityeṣa maṇḍalavidhiḥ kathitaḥ saṃkṣepayogato mahāgurubhiḥ / // 31.164 //
+ityeṣa maṇḍalavidhiḥ kathitaḥ saṃkṣepayogato mahāgurubhiḥ / 31.164 //
 
 :C32 atha śrītantrāloke dvātriṃśamāhnikam
 
@@ -17103,7 +17103,7 @@ vighnapraśame pāśacchede mudrāvidheḥ samayaḥ // 66
 bodhāveśaḥ sannidhiraikyena visarjanaṃ svarūpagatiḥ /  
 śaṅkādalanaṃ cakrodayadīptiriti kramātkṛtyam // 67
 
-iti mudrāvidhiḥ proktaḥ sugūḍho yaḥ phalapradaḥ / // 32.68 //
+iti mudrāvidhiḥ proktaḥ sugūḍho yaḥ phalapradaḥ / 32.68 //
 
 :C33 atha śrītantrāloke trayastriṃśamāhnikam
 
@@ -17216,7 +17216,7 @@ tato@pi śāmbhavīmevaṃ tāratamyakramātsphuṭam // 2
 itthaṃ kramoditavibodhamahāmarīcisaṃpūritaprasarabhairavabhāvabhāgī /  
 ante@bhyupāyanirapekṣatayaiva nityaṃ svātmānamāviśati garbhitaviśvarūpam // 3
 
-kathito@yaṃ svasvarūpapraveśaḥ parameṣṭhinā / // 34.4 //
+kathito@yaṃ svasvarūpapraveśaḥ parameṣṭhinā / 34.4 //
 
 :C35 atha śrītantrāloke pañcatriṃśamāhnikam
 
@@ -17400,7 +17400,7 @@ ataścārdhacatasro@tra maṭhikāḥ saṃtatikramāt /
 adhyuṣṭasaṃtatisrotaḥsārabhūtarasāhṛtim /  
 vidhāya tantrāloko@yaṃ syandate sakalānrasān // 15
 
-uktāyātirupādeyabhāvo nirṇīyate@dhunā / // 36.16 //
+uktāyātirupādeyabhāvo nirṇīyate@dhunā / 36.16 //
 
 :C37 atha śrītantrāloke saptatriṃśamāhnikam
 

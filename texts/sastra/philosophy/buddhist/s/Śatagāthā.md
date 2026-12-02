@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_vararuci-zatagAthA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vararuci-zatagAthA.xml
 author: Vararuci
-source_edition: 'Losang Norbu Shastri: Śatagāthā. Sarnath : Central Institute of Higher Tibetan Studies, 2001, pp. 59-158.'
+source_edition: 'Losang Norbu Shastri: Śatagāthā. Sarnath: Central Institute of Higher Tibetan Studies, 2001, pp. 59-158.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

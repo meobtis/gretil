@@ -1,5 +1,5 @@
 ---
-title: Tarkasaṃgraha with autoentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā
+title: Tarkasaṃgraha with auto-commentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā
 category: Sastra / Philosophy / Nyaya
 section: Sastra / Philosophy / Nyaya
 buddhist: false
@@ -18,7 +18,7 @@ keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Nyāya
 ---
 
-# Tarkasaṃgraha with autoentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā
+# Tarkasaṃgraha with auto-commentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā
 
 **oṃ**
 
@@ -965,7 +965,8 @@ svargādiphale vyabhicāravāraṇāya**ācāraviṣayatve**ti/ vidheyatayā āc
 
 nissamābhyadhikasadguṇākaraṃ bhaktarakṣaṇarataṃ dayānidhim/
 
-nityasūribhiranārataṃ stutaṃ vandiṣīya vṛṣaśailanāyakam // 1 //
+nityasūribhiranārataṃ  
+stutaṃ vandiṣīya vṛṣaśailanāyakam // 1 //
 
 śrīśelavaṃśanavamauktikatulyabhāsaṃ
 
@@ -1475,7 +1476,7 @@ atha kramaśaḥ paṅktīnāmartha ucyate/ sāmānyato bhedānumāpakatvamiti/ 
 
 asādhāraṇyaghaṭaketi/ lakṣyatāvacchedakasamaniyatatvarūpāsādhāraṇyaghaṭakaṃ yat vyāpakatvaṃ vyāpyatvaṃ ca tayorvaiyarthyaprasaṅgāt ityarthaḥ/ nāpi viśiṣyeti/ viśiṣyetyasya bhede 'nvayaḥ/ atra lakṣyatāvacchedakagotvādyavacchinne ityadhyāhṛtya gotvādyavacchinnoddeśyakagotvādyavacchinnetarabhedavidheyakānumitijanakatvamiti vyākhyātavyam/ anyathā 'kapilagauḥ gavetarabhinnā kapilatvāt' ityanumānasambhavena pūrvoktadoṣasattvenāsya pakṣāntaratvānupapatteḥ/ tādṛśalakṣaṇe niveśanīyamiti/ tādṛśalakṣaṇarūpe hetau niveśanīyamityarthaḥ/
 
-nanu lakṣaṇasya vyavahāro 'pītyādi/ yathā lakṣaṇasya itarabhedānumitiḥ prayojanaṃ tathā śabdaprayogarūpo vyavahāro 'pi prayojanam/ kathamiti cetittham/ purovarti govyaktau 'iyaṃ gauḥ' ityākārakagotvāvacchinnāvacakaśabdaprayogaṃ prati 'iyaṃ gauḥ' ityākārakaṃ gotvaprakārakaṃ goviśeṣyakaṃ jñānaṃ kāraṇam/ taddharmāvacchinnabodhakaśabdaprayogarūpavyavahāraṃ prati taddharmaprakārakavyavahartavyaviśeṣyakajñānasya kāraṇatvāt/ 'iyaṃ gauḥ' ityākārakaṃ jñānaṃ ca gotvaparicāyakalakṣaṇajñānaṃ vinā na sambhavatīti lakṣaṇasya svaviṣayakajñānajanyavyavahartavyaviṣayakajñānadvārā vyavahāraḥ prayojanam/ tathā ca lakṣaṇaṃ vyāvahārikamapi bhavatīti vyāvahārikalakṣaṇasyāpi lakṣyatāvacchedakasamaniyatatvaṃ lakṣaṇamiti vyāvahārikamapi lakṣyamiti vyāvṛttyabhidheyatvāderapi lakṣyatvāt tatra lakṣaṇasattvasyeṣṭatayā ativyāptyabhāvāt tadbhinnatvarūpaṃ viśeṣaṇaṃ na deyamiti bhāvaḥ/ tena rūpeṇa vyavahartavyajñānamiti/ taddharmaprakārakavyavahartavyaviśeṣyakajñānamityarthaḥ/ gotvādiprakārakagavādiviśeṣyakajñānamiti
+nanu lakṣaṇasya vyavahāro 'pītyādi/ yathā lakṣaṇasya itarabhedānumitiḥ prayojanaṃ tathā śabdaprayogarūpo vyavahāro 'pi prayojanam/ kathamiti cet- ittham/ purovarti govyaktau 'iyaṃ gauḥ' ityākārakagotvāvacchinnāvacakaśabdaprayogaṃ prati 'iyaṃ gauḥ' ityākārakaṃ gotvaprakārakaṃ goviśeṣyakaṃ jñānaṃ kāraṇam/ taddharmāvacchinnabodhakaśabdaprayogarūpavyavahāraṃ prati taddharmaprakārakavyavahartavyaviśeṣyakajñānasya kāraṇatvāt/ 'iyaṃ gauḥ' ityākārakaṃ jñānaṃ ca gotvaparicāyakalakṣaṇajñānaṃ vinā na sambhavatīti lakṣaṇasya svaviṣayakajñānajanyavyavahartavyaviṣayakajñānadvārā vyavahāraḥ prayojanam/ tathā ca lakṣaṇaṃ vyāvahārikamapi bhavatīti vyāvahārikalakṣaṇasyāpi lakṣyatāvacchedakasamaniyatatvaṃ lakṣaṇamiti vyāvahārikamapi lakṣyamiti vyāvṛttyabhidheyatvāderapi lakṣyatvāt tatra lakṣaṇasattvasyeṣṭatayā ativyāptyabhāvāt tadbhinnatvarūpaṃ viśeṣaṇaṃ na deyamiti bhāvaḥ/ tena rūpeṇa vyavahartavyajñānamiti/ taddharmaprakārakavyavahartavyaviśeṣyakajñānamityarthaḥ/ gotvādiprakārakagavādiviśeṣyakajñānamiti
 
 yāvat/ vyāvahārikalakṣaṇasyāpi - vyavahāraprayojanakavyāvṛttyabhidheyatvādirūpalakṣaṇasyāpi/ lakṣyatvāt -- lakṣaṇalakṣaṇalakṣyatvāt/ tadbhinnatvam -- vyāvṛttyabhidheyatvādibhinnatvam/ dṛṣṭāntalābhāyeti/ yathā abhidheyatvādikaṃ vyavahārajanakaṃ tathā vyāvṛttirapi vyavahārajanikā iti jñāpanāya iti bhāvaḥ//
 

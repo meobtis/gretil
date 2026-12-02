@@ -20,9 +20,12 @@ keywords:
 
 # Śivasūtra with vārttika
 
-śivasūtra, prathama unmeṣa caitanyam ātmā // 1.1 //
+śivasūtra, prathama unmeṣa  
+caitanyam ātmā // 1.1 //
 
-\* [<śivasūtravārtika:> \* caitanyaṃ citkriyārūpaṃ śivasya paramasya yat || 1.1:1 ||
+\* [<śivasūtravārtika:>
+
+\* caitanyaṃ citkriyārūpaṃ śivasya paramasya yat || 1.1:1 ||
 
 \* svātantryam etad evātmā tato 'sau paramaḥ śivaḥ || 1.1:2 ||
 
@@ -52,7 +55,9 @@ keywords:
 
 jñānaṃ bandhaḥ // 1.2 //
 
-\* [<śivasūtravārtika:> \* ajñānam iti tatrādyaṃ caitanyasphārarūpiṇi || 1.2:1 ||
+\* [<śivasūtravārtika:>
+
+\* ajñānam iti tatrādyaṃ caitanyasphārarūpiṇi || 1.2:1 ||
 
 \* ātmany anātmatājñānaṃ jñānaṃ punar anātmani || 1.2:2 ||
 
@@ -64,7 +69,9 @@ jñānaṃ bandhaḥ // 1.2 //
 
 yonivargaḥ kalāśarīram // 1.3 //
 
-\* [<śivasūtravārtika:> \* yonir bhedaprathāhetur māyā vargas tadutthitaḥ || 1.3:1 ||
+\* [<śivasūtravārtika:>
+
+\* yonir bhedaprathāhetur māyā vargas tadutthitaḥ || 1.3:1 ||
 
 \* kalādikṣitiparyantatattvarāśis tadātmakaḥ || 1.3:2 ||
 
@@ -90,7 +97,9 @@ yonivargaḥ kalāśarīram // 1.3 //
 
 jñānādhiṣṭhānaṃ mātṛkā // 1.4 //
 
-\* [<śivasūtravārtika:> \* apūrṇam anyatārūpaṃ bhinnavedyaprathātmakam || 1.4:1 ||
+\* [<śivasūtravārtika:>
+
+\* apūrṇam anyatārūpaṃ bhinnavedyaprathātmakam || 1.4:1 ||
 
 \* śubhāśubhātmakāśeṣakarmasaṃskāravigraham || 1.4:2 ||
 
@@ -130,7 +139,9 @@ jñānādhiṣṭhānaṃ mātṛkā // 1.4 //
 
 udyamo bhairavaḥ // 1.5 //
 
-\* [<śivasūtravārtika:> \* yo 'yaṃ vimarśarūpāyāḥ prasarantyāḥ svasaṃvidaḥ || 1.5:1 ||
+\* [<śivasūtravārtika:>
+
+\* yo 'yaṃ vimarśarūpāyāḥ prasarantyāḥ svasaṃvidaḥ || 1.5:1 ||
 
 \* jhaṭity ucchalanākārapratibhonmajjanātmakaḥ || 1.5:2 ||
 
@@ -148,7 +159,9 @@ udyamo bhairavaḥ // 1.5 //
 
 śakticakrasaṃdhāne viśvasaṃhāraḥ // 1.6 //
 
-\* [<śivasūtravārtika:> \* yo 'yam uktaḥ svasaṃvitter udyamo bhairavātmakaḥ || 1.6:1 ||
+\* [<śivasūtravārtika:>
+
+\* yo 'yam uktaḥ svasaṃvitter udyamo bhairavātmakaḥ || 1.6:1 ||
 
 \* asyāsti mahatī śaktir atikrāntakramākramā || 1.6:2 ||
 
@@ -194,7 +207,9 @@ svapno vikalpāḥ // 1.8 //
 
 aviveko māyā sauṣuptam // 1.9 //
 
-\* [<śivasūtravārtika:> \* jñānaṃ bāhyākṣajaṃ jāgrat sarvasādhāraṇārthakam || 1.9:1 ||
+\* [<śivasūtravārtika:>
+
+\* jñānaṃ bāhyākṣajaṃ jāgrat sarvasādhāraṇārthakam || 1.9:1 ||
 
 \* svapnaḥ svātmaiva samprokto vikalpāḥ svātmasambhavāḥ || 1.9:2 ||
 
@@ -238,7 +253,9 @@ aviveko māyā sauṣuptam // 1.9 //
 
 tritayabhoktā vīreśaḥ // 1.10 //
 
-\* [<śivasūtravārtika:> \* jāgarāditrayaṃ proktaśakticakrānusaṃdhitaḥ || 1.10:1 ||
+\* [<śivasūtravārtika:>
+
+\* jāgarāditrayaṃ proktaśakticakrānusaṃdhitaḥ || 1.10:1 ||
 
 \* turyānandarasāsārāc churitaṃ bhedavarjanāt || 1.10:2 ||
 
@@ -266,7 +283,9 @@ tritayabhoktā vīreśaḥ // 1.10 //
 
 vismayo yogabhūmikāḥ // 1.11 //
 
-\* [<śivasūtravārtika:> \* yathā sātiśayānande kasyacid vismayo bhavet || 1.11:1 ||
+\* [<śivasūtravārtika:>
+
+\* yathā sātiśayānande kasyacid vismayo bhavet || 1.11:1 ||
 
 \* tathāsya yogino nityaṃ tattadvedyāvalokane || 1.11:2 ||
 
@@ -282,7 +301,9 @@ vismayo yogabhūmikāḥ // 1.11 //
 
 icchā śaktir umā kumārī // 1.12 //
 
-\* [<śivasūtravārtika:> \* parabhairavatāṃ yuktyā samāpannasya śāśvatīm || 1.12:1 ||
+\* [<śivasūtravārtika:>
+
+\* parabhairavatāṃ yuktyā samāpannasya śāśvatīm || 1.12:1 ||
 
 \* tasyaiva yogino yecchā śaktiḥ saiva bhavaty umā || 1.12:2 ||
 
@@ -310,7 +331,9 @@ icchā śaktir umā kumārī // 1.12 //
 
 dṛśyaṃ śarīram // 1.13 //
 
-\* [<śivasūtravārtika:> \* yad yad dṛśyam aśeṣaṃ tac charīraṃ tasya yoginaḥ || 1.13:1 ||
+\* [<śivasūtravārtika:>
+
+\* yad yad dṛśyam aśeṣaṃ tac charīraṃ tasya yoginaḥ || 1.13:1 ||
 
 \* aham ity apṛthaktvena pativat pratibhāsanāt || 1.13:2 ||
 
@@ -350,7 +373,9 @@ dṛśyaṃ śarīram // 1.13 //
 
 śuddhatattvasaṃdhānād vāpaśuśaktiḥ // 1.14 //
 
-\* [<śivasūtravārtika:> \* śuddhaṃ tattvaṃ paraṃ vastu yat tat paraśivātmakam || 1.14:1 ||
+\* [<śivasūtravārtika:>
+
+\* śuddhaṃ tattvaṃ paraṃ vastu yat tat paraśivātmakam || 1.14:1 ||
 
 \* tatsaṃdhānaṃ prapañcasya tanmayatvena bhāvanam || 1.14:2 ||
 
@@ -362,7 +387,9 @@ dṛśyaṃ śarīram // 1.13 //
 
 vitarka ātmajñānam // 1.15 //
 
-\* [<śivasūtravārtika:> \* vitarkaḥ proktasaṃdhānadhvastabandhasya yoginaḥ || 1.15:1 ||
+\* [<śivasūtravārtika:>
+
+\* vitarkaḥ proktasaṃdhānadhvastabandhasya yoginaḥ || 1.15:1 ||
 
 \* viśvātmā śiva evāham asmīty arthavicintanam || 1.15:2 ||
 
@@ -372,7 +399,9 @@ vitarka ātmajñānam // 1.15 //
 
 lokānandaḥ samādhisukham // 1.16 //
 
-\* [<śivasūtravārtika:> \* lokyaṃ lokayitā ceti lokaś cetyacidātmani || 1.16:1 ||
+\* [<śivasūtravārtika:>
+
+\* lokyaṃ lokayitā ceti lokaś cetyacidātmani || 1.16:1 ||
 
 \* tattadrūpatayā tasmiṃ loke sphurati yoginaḥ || 1.16:2 ||
 
@@ -392,7 +421,9 @@ lokānandaḥ samādhisukham // 1.16 //
 
 śaktisaṃdhāne śarīrotpattiḥ // 1.17 //
 
-\* [<śivasūtravārtika:> \* icchā śaktir umety ādisūtroktā śaktir asya yā || 1.17:1 ||
+\* [<śivasūtravārtika:>
+
+\* icchā śaktir umety ādisūtroktā śaktir asya yā || 1.17:1 ||
 
 \* saṃdhāne yoginas tasyās tanmayībhāvane sati || 1.17:2 ||
 
@@ -402,7 +433,9 @@ lokānandaḥ samādhisukham // 1.16 //
 
 bhūtasaṃdhānabhūtapṛthaktvaviśvasaṃghaṭṭāḥ // 1.18 //
 
-\* [<śivasūtravārtika:> \* bhūtānāṃ dehadhīprāṇaśūnyānāṃ grāhakātmanām || 1.18:1 ||
+\* [<śivasūtravārtika:>
+
+\* bhūtānāṃ dehadhīprāṇaśūnyānāṃ grāhakātmanām || 1.18:1 ||
 
 \* grāhyāṇāṃ sthāvarāṇāṃ ca saṃdhānaṃ paripoṣaṇam || 1.18:2 ||
 
@@ -420,7 +453,9 @@ bhūtasaṃdhānabhūtapṛthaktvaviśvasaṃghaṭṭāḥ // 1.18 //
 
 śuddhavidyodayāc cakreśatvasiddhiḥ // 1.19 //
 
-\* [<śivasūtravārtika:> \* vaiśvātmyaprathanākāṅkṣī saṃdhatte śaktim ātmanaḥ || 1.19:1 ||
+\* [<śivasūtravārtika:>
+
+\* vaiśvātmyaprathanākāṅkṣī saṃdhatte śaktim ātmanaḥ || 1.19:1 ||
 
 \* yadā yogī tadā tasya sadāśivapadaspṛśaḥ || 1.19:2 ||
 
@@ -444,7 +479,9 @@ bhūtasaṃdhānabhūtapṛthaktvaviśvasaṃghaṭṭāḥ // 1.18 //
 
 mahāhradānusaṃdhānān mantravīryānubhavaḥ // 1.20 //
 
-\* [<śivasūtravārtika:> \* parā bhaṭṭārikā saṃvidicchāśaktipuraḥsaram || 1.20:1 ||
+\* [<śivasūtravārtika:>
+
+\* parā bhaṭṭārikā saṃvidicchāśaktipuraḥsaram || 1.20:1 ||
 
 \* sthūlaprameyaparyantaṃ vamantī viśvam āntaram || 1.20:2 ||
 
@@ -484,9 +521,12 @@ mahāhradānusaṃdhānān mantravīryānubhavaḥ // 1.20 //
 
 \* unmeṣaḥ prathamaḥ samyaksvarūponmeṣalakṣaṇaḥ || 1.20:20 ||]
 
-śivasūtra, dvitīya unmeṣa cittaṃ mantraḥ // 2.1 //
+śivasūtra, dvitīya unmeṣa  
+cittaṃ mantraḥ // 2.1 //
 
-\* [<śivasūtravārtika:> \* cetyate 'nena paramaṃ svātmatattvaṃ vimṛśyate || 2.1:1 ||
+\* [<śivasūtravārtika:>
+
+\* cetyate 'nena paramaṃ svātmatattvaṃ vimṛśyate || 2.1:1 ||
 
 \* iti cittaṃ sphurattātmaprāsādādivimarśanam || 2.1:2 ||
 
@@ -506,7 +546,9 @@ mahāhradānusaṃdhānān mantravīryānubhavaḥ // 1.20 //
 
 prayatnaḥ sādhakaḥ // 2.2 //
 
-\* [<śivasūtravārtika:> \* uktamantrānusaṃdhānāvaṣṭambhodyantṛtātmakaḥ || 2.2:1 ||
+\* [<śivasūtravārtika:>
+
+\* uktamantrānusaṃdhānāvaṣṭambhodyantṛtātmakaḥ || 2.2:1 ||
 
 \* prayatno 'ntaḥsvasaṃrambhaḥ sa eva khalu sādhakaḥ || 2.2:2 ||
 
@@ -518,7 +560,9 @@ prayatnaḥ sādhakaḥ // 2.2 //
 
 vidyāśarīrasattā mantrarahasyam // 2.3 //
 
-\* [<śivasūtravārtika:> \* vidyeti paramādvaitasampravedanarūpiṇī || 2.3:1 ||
+\* [<śivasūtravārtika:>
+
+\* vidyeti paramādvaitasampravedanarūpiṇī || 2.3:1 ||
 
 \* śarīraṃ yasya bhagavān śabdarāśiḥ sa ucyate || 2.3:2 ||
 
@@ -544,7 +588,9 @@ vidyāśarīrasattā mantrarahasyam // 2.3 //
 
 garbhe cittavikāso 'viśiṣṭavidyāsvapnaḥ // 2.4 //
 
-\* [<śivasūtravārtika:> \* garbho 'khyātir mahāmāyā tanmaye siddhisaṃcaye || 2.4:1 ||
+\* [<śivasūtravārtika:>
+
+\* garbho 'khyātir mahāmāyā tanmaye siddhisaṃcaye || 2.4:1 ||
 
 \* vikāso nāma cittasya tāvanmātre kṛtārthatā || 2.4:2 ||
 
@@ -558,7 +604,9 @@ garbhe cittavikāso 'viśiṣṭavidyāsvapnaḥ // 2.4 //
 
 vidyāsamutthāne svābhāvike khecarī śivāvasthā // 2.5 //
 
-\* [<śivasūtravārtika:> \* vidyāyāḥ prāksamākhyātarūpāyāḥ śaṃkarecchayā || 2.5:1 ||
+\* [<śivasūtravārtika:>
+
+\* vidyāyāḥ prāksamākhyātarūpāyāḥ śaṃkarecchayā || 2.5:1 ||
 
 \* svābhāvike samutthāne samullāse svabhāvaje || 2.5:2 ||
 
@@ -576,7 +624,9 @@ vidyāsamutthāne svābhāvike khecarī śivāvasthā // 2.5 //
 
 gurur upāyaḥ // 2.6 //
 
-\* [<śivasūtravārtika:> \* samyagjñānakriyāprāṇamantramudrāyathāsthitim || 2.6:1 ||
+\* [<śivasūtravārtika:>
+
+\* samyagjñānakriyāprāṇamantramudrāyathāsthitim || 2.6:1 ||
 
 \* gṛṇāty upadiśaty arthaṃ tadvīryaṃ cety ato guruḥ || 2.6:2 ||
 
@@ -602,7 +652,9 @@ gurur upāyaḥ // 2.6 //
 
 mātṛkācakrasaṃbodhaḥ // 2.7 //
 
-\* [<śivasūtravārtika:> \* mantramudrānusaṃdhānasaṃtatodyuktacetasaḥ || 2.7:1 ||
+\* [<śivasūtravārtika:>
+
+\* mantramudrānusaṃdhānasaṃtatodyuktacetasaḥ || 2.7:1 ||
 
 \* bhavaty uktaguroḥ prītāt sādhakasyeti śiṣyate || 2.7:2 ||
 
@@ -694,7 +746,9 @@ mātṛkācakrasaṃbodhaḥ // 2.7 //
 
 śarīraṃ haviḥ // 2.8 //
 
-\* [<śivasūtravārtika:> \* śūnyaṃ dhīḥ prāṇa ity etat sṛjyate kṣīyate 'pi ca || 2.8:1 ||
+\* [<śivasūtravārtika:>
+
+\* śūnyaṃ dhīḥ prāṇa ity etat sṛjyate kṣīyate 'pi ca || 2.8:1 ||
 
 \* sthairyam asti paraṃ dehāpekṣayā na tu tattvataḥ || 2.8:2 ||
 
@@ -710,7 +764,9 @@ mātṛkācakrasaṃbodhaḥ // 2.7 //
 
 jñānam annam // 2.9 //
 
-\* [<śivasūtravārtika:> \* jñānaṃ bandha iti proktaṃ yat prāk tat parayoginaḥ || 2.9:1 ||
+\* [<śivasūtravārtika:>
+
+\* jñānaṃ bandha iti proktaṃ yat prāk tat parayoginaḥ || 2.9:1 ||
 
 \* anātmany ātmatājñaptir annaṃ grasyata ity ataḥ || 2.9:2 ||
 
@@ -724,7 +780,9 @@ jñānam annam // 2.9 //
 
 vidyāsaṃhāre tadutthasvapnadarśanam // 2.10 //
 
-\* [<śivasūtravārtika:> \* vidyeti jñānavisphārarūpā yā tu puroditā || 2.10:1 ||
+\* [<śivasūtravārtika:>
+
+\* vidyeti jñānavisphārarūpā yā tu puroditā || 2.10:1 ||
 
 \* śuddhavidyātha saṃhāre 'nutthāne 'syā nimajjane || 2.10:2 ||
 
@@ -738,9 +796,12 @@ vidyāsaṃhāre tadutthasvapnadarśanam // 2.10 //
 
 \* iti dvitīya unmeṣaḥ śāktopāyaprakāśakaḥ || 2.10:7 ||]
 
-śivasūtra, tṛtīya unmeṣa ātmā cittam // 3.1 //
+śivasūtra, tṛtīya unmeṣa  
+ātmā cittam // 3.1 //
 
-\* [<śivasūtravārtika:> \* viśeṣabhogyaśabdādivāsanāveśarūpitam || 3.1:1 ||
+\* [<śivasūtravārtika:>
+
+\* viśeṣabhogyaśabdādivāsanāveśarūpitam || 3.1:1 ||
 
 \* tattadadhyavasāyādivyāpārakaraṇonmukham || 3.1:2 ||
 
@@ -768,7 +829,9 @@ vidyāsaṃhāre tadutthasvapnadarśanam // 2.10 //
 
 jñānaṃ bandhaḥ // 3.2 //
 
-\* [<śivasūtravārtika:> \* antaḥ sukhādisaṃvedyavyavasāyādivṛttimat || 3.2:1 ||
+\* [<śivasūtravārtika:>
+
+\* antaḥ sukhādisaṃvedyavyavasāyādivṛttimat || 3.2:1 ||
 
 \* bahis tadyogyanīlādidehādiviṣayonmukham || 3.2:2 ||
 
@@ -792,7 +855,9 @@ jñānaṃ bandhaḥ // 3.2 //
 
 kalādīnāṃ tattvānām aviveko māyā // 3.3 //
 
-\* [<śivasūtravārtika:> \* antarantaḥsphurat kiṃcitkartṛtvādipradāyinām || 3.3:1 ||
+\* [<śivasūtravārtika:>
+
+\* antarantaḥsphurat kiṃcitkartṛtvādipradāyinām || 3.3:1 ||
 
 \* kalādikṣitiparyantatattvānāṃ kañcukātmanām || 3.3:2 ||
 
@@ -806,7 +871,9 @@ kalādīnāṃ tattvānām aviveko māyā // 3.3 //
 
 śarīre saṃhāraḥ kalānām // 3.4 //
 
-\* [<śivasūtravārtika:> \* mahābhūtātmake sthūle sūkṣme puryaṣṭakātmani || 3.4:1 ||
+\* [<śivasūtravārtika:>
+
+\* mahābhūtātmake sthūle sūkṣme puryaṣṭakātmani || 3.4:1 ||
 
 \* mūlādisamanānte ca śarīre yoginaḥ pare || 3.4:2 ||
 
@@ -824,7 +891,9 @@ kalādīnāṃ tattvānām aviveko māyā // 3.3 //
 
 nāḍīsaṃhārabhūtajayabhūtakaivalyabhūtapṛthaktvāni // 3.5 //
 
-\* [<śivasūtravārtika:> \* bhāvanīyāni yuktena sādhakeneti śiṣyate || 3.5:1 ||
+\* [<śivasūtravārtika:>
+
+\* bhāvanīyāni yuktena sādhakeneti śiṣyate || 3.5:1 ||
 
 \* prāṇādivāhināḍīnāṃ saṃhāraḥ prāṇasaṃyamāt || 3.5:2 ||
 
@@ -858,7 +927,9 @@ nāḍīsaṃhārabhūtajayabhūtakaivalyabhūtapṛthaktvāni // 3.5 //
 
 mohāvaraṇāt siddhiḥ // 3.6 //
 
-\* [<śivasūtravārtika:> \* moho vimohinī māyā tatkṛtāvaraṇāt kila || 3.6:1 ||
+\* [<śivasūtravārtika:>
+
+\* moho vimohinī māyā tatkṛtāvaraṇāt kila || 3.6:1 ||
 
 \* pūrvoktadhāraṇādyuktyā siddhiḥ parimitā bhavet || 3.6:2 ||
 
@@ -902,7 +973,9 @@ mohāvaraṇāt siddhiḥ // 3.6 //
 
 mohajayād anantābhogāt sahajavidyājayaḥ // 3.7 //
 
-\* [<śivasūtravārtika:> \* moho māyā nijākhyātis tajjayāt tatparābhavāt || 3.7:1 ||
+\* [<śivasūtravārtika:>
+
+\* moho māyā nijākhyātis tajjayāt tatparābhavāt || 3.7:1 ||
 
 \* udyamārkotthito 'nantaḥ saṃskārapraśamāvadhiḥ || 3.7:2 ||
 
@@ -914,7 +987,9 @@ mohajayād anantābhogāt sahajavidyājayaḥ // 3.7 //
 
 jāgrad dvitīyakaraḥ // 3.8 //
 
-\* [<śivasūtravārtika:> \* bhaktvaivaṃ sahajāṃ vidyāṃ tadekatvāvalambane || 3.8:1 ||
+\* [<śivasūtravārtika:>
+
+\* bhaktvaivaṃ sahajāṃ vidyāṃ tadekatvāvalambane || 3.8:1 ||
 
 \* jāgarūkaḥ sadā yogī jāgrad ity ayam ucyate || 3.8:2 ||
 
@@ -928,7 +1003,9 @@ jāgrad dvitīyakaraḥ // 3.8 //
 
 nartaka ātmā // 3.9 //
 
-\* [<śivasūtravārtika:> \* nṛtyaty antaḥparicchannasvasvarūpāvalambanāḥ || 3.9:1 ||
+\* [<śivasūtravārtika:>
+
+\* nṛtyaty antaḥparicchannasvasvarūpāvalambanāḥ || 3.9:1 ||
 
 \* svecchayā svātmacidbhittau svaparispandalīlayā || 3.9:2 ||
 
@@ -942,7 +1019,9 @@ nartaka ātmā // 3.9 //
 
 raṅgo 'ntarātmā // 3.10 //
 
-\* [<śivasūtravārtika:> \* rajyate 'smin jagannāṭyakrīḍākautukinātmanā || 3.10:1 ||
+\* [<śivasūtravārtika:>
+
+\* rajyate 'smin jagannāṭyakrīḍākautukinātmanā || 3.10:1 ||
 
 \* iti raṅgo 'ntarātmeti jīvaḥ puryaṣṭakātmakaḥ || 3.10:2 ||
 
@@ -954,7 +1033,9 @@ raṅgo 'ntarātmā // 3.10 //
 
 prekṣakāṇīndriyāṇi // 3.11 //
 
-\* [<śivasūtravārtika:> \* prekṣakāṇīti saṃsāranāṭyaprākaṭyakṛd vapuḥ || 3.11:1 ||
+\* [<śivasūtravārtika:>
+
+\* prekṣakāṇīti saṃsāranāṭyaprākaṭyakṛd vapuḥ || 3.11:1 ||
 
 \* cakṣurādīndriyāṇy antaś camatkurvanti yoginaḥ || 3.11:2 ||
 
@@ -962,7 +1043,9 @@ prekṣakāṇīndriyāṇi // 3.11 //
 
 dhīvaśāt sattvasiddhiḥ // 3.12 //
 
-\* [<śivasūtravārtika:> \* dhīs tāttvikasvacidrūpavimarśakuśalā matiḥ || 3.12:1 ||
+\* [<śivasūtravārtika:>
+
+\* dhīs tāttvikasvacidrūpavimarśakuśalā matiḥ || 3.12:1 ||
 
 \* tadvaśād eva sattvasya spandasyāntarvivartinaḥ || 3.12:2 ||
 
@@ -972,7 +1055,9 @@ dhīvaśāt sattvasiddhiḥ // 3.12 //
 
 siddhaḥ svatantrabhāvaḥ // 3.13 //
 
-\* [<śivasūtravārtika:> \* siddhaḥ sampanna evāsya bhavet paramayoginaḥ || 3.13:1 ||
+\* [<śivasūtravārtika:>
+
+\* siddhaḥ sampanna evāsya bhavet paramayoginaḥ || 3.13:1 ||
 
 \* svatantrabhāvaḥ sahajajñatvakartṛtvalakṣaṇaḥ || 3.13:2 ||
 
@@ -982,7 +1067,9 @@ siddhaḥ svatantrabhāvaḥ // 3.13 //
 
 yathā tatra tathānyatra // 3.14 //
 
-\* [<śivasūtravārtika:> \* yatra svābhāvike dehe sphuṭībhūtā svatantratā || 3.14:1 ||
+\* [<śivasūtravārtika:>
+
+\* yatra svābhāvike dehe sphuṭībhūtā svatantratā || 3.14:1 ||
 
 \* yathā tatra tathānyatra dehe bhavati yoginaḥ || 3.14:2 ||
 
@@ -992,7 +1079,9 @@ yathā tatra tathānyatra // 3.14 //
 
 bījāvadhānam // 3.15 //
 
-\* [<śivasūtravārtika:> \* sphurattātmā parā śaktir bījaṃ viśvasya kāraṇam || 3.15:1 ||
+\* [<śivasūtravārtika:>
+
+\* sphurattātmā parā śaktir bījaṃ viśvasya kāraṇam || 3.15:1 ||
 
 \* tatrāvadhānaṃ cittasya bhūyobhūyo niveśanam || 3.15:2 ||
 
@@ -1002,7 +1091,9 @@ bījāvadhānam // 3.15 //
 
 āsanasthaḥ sukhaṃ hrade nimajjati // 3.16 //
 
-\* [<śivasūtravārtika:> \* āsyate sthīyate yasminn aikātmyeneti cāsanam || 3.16:1 ||
+\* [<śivasūtravārtika:>
+
+\* āsyate sthīyate yasminn aikātmyeneti cāsanam || 3.16:1 ||
 
 \* śāktaṃ balaṃ yat tatrasthas tadevāntaḥ parāmṛśan || 3.16:2 ||
 
@@ -1028,7 +1119,9 @@ bījāvadhānam // 3.15 //
 
 svamātrānirmāṇam āpādayati // 3.17 //
 
-\* [<śivasūtravārtika:> \* svasya sambandhinī mātrā caitanyasyoktarūpiṇaḥ || 3.17:1 ||
+\* [<śivasūtravārtika:>
+
+\* svasya sambandhinī mātrā caitanyasyoktarūpiṇaḥ || 3.17:1 ||
 
 \* āśyānatā mitātmāṃśo grāhyagrāhakalakṣaṇaḥ || 3.17:2 ||
 
@@ -1042,7 +1135,9 @@ svamātrānirmāṇam āpādayati // 3.17 //
 
 vidyāvināśe janmavināśaḥ // 3.18 //
 
-\* [<śivasūtravārtika:> \* vidyeti sahajā tasyā avināśaḥ sadodayaḥ || 3.18:1 ||
+\* [<śivasūtravārtika:>
+
+\* vidyeti sahajā tasyā avināśaḥ sadodayaḥ || 3.18:1 ||
 
 \* tenaivājñānasahakṛttattatkarmānuṣaṅgiṇaḥ || 3.18:2 ||
 
@@ -1056,7 +1151,9 @@ vidyāvināśe janmavināśaḥ // 3.18 //
 
 kavargādiṣu māheśvaryādyāḥ paśumātaraḥ // 3.19 //
 
-\* [<śivasūtravārtika:> \* kavargādiṣu tiṣṭhantyas tadadhiṣṭhātṛtāṃ gatāḥ || 3.19:1 ||
+\* [<śivasūtravārtika:>
+
+\* kavargādiṣu tiṣṭhantyas tadadhiṣṭhātṛtāṃ gatāḥ || 3.19:1 ||
 
 \* māheśvaryādikāḥ proktakarandhracitimadhyagāḥ || 3.19:2 ||
 
@@ -1088,7 +1185,9 @@ kavargādiṣu māheśvaryādyāḥ paśumātaraḥ // 3.19 //
 
 triṣu caturthaṃ tailavad āsecyam // 3.20 //
 
-\* [<śivasūtravārtika:> \* triṣv iti proktarūpeṣu jāgarādiṣu tailavat || 3.20:1 ||
+\* [<śivasūtravārtika:>
+
+\* triṣv iti proktarūpeṣu jāgarādiṣu tailavat || 3.20:1 ||
 
 \* caturtham iti pūrvoktaṃ śuddhavidyāprathātmakam || 3.20:2 ||
 
@@ -1122,7 +1221,9 @@ triṣu caturthaṃ tailavad āsecyam // 3.20 //
 
 magnaḥ svacittena praviśet // 3.21 //
 
-\* [<śivasūtravārtika:> \* prāṇāyāmādikaṃ tyaktvā sthūlopāyaṃ vikalpakam || 3.21:1 ||
+\* [<śivasūtravārtika:>
+
+\* prāṇāyāmādikaṃ tyaktvā sthūlopāyaṃ vikalpakam || 3.21:1 ||
 
 \* avikalpakarūpeṇa svacittena svasaṃvidā || 3.21:2 ||
 
@@ -1138,7 +1239,9 @@ magnaḥ svacittena praviśet // 3.21 //
 
 prāṇasamācāre samadarśanam // 3.22 //
 
-\* [<śivasūtravārtika:> \* prāṇasya prasphuracchāktasaurabhāveśasaṃskṛtaḥ || 3.22:1 ||
+\* [<śivasūtravārtika:>
+
+\* prāṇasya prasphuracchāktasaurabhāveśasaṃskṛtaḥ || 3.22:1 ||
 
 \* samyagvikasitāśeṣagranthyavaṣṭambhadhībalāt || 3.22:2 ||
 
@@ -1156,7 +1259,9 @@ prāṇasamācāre samadarśanam // 3.22 //
 
 madhye 'varaprasavaḥ // 3.23 //
 
-\* [<śivasūtravārtika:> \* pūrvasyām aparasyāṃ ca koṭau turyaniṣeviṇaḥ || 3.23:1 ||
+\* [<śivasūtravārtika:>
+
+\* pūrvasyām aparasyāṃ ca koṭau turyaniṣeviṇaḥ || 3.23:1 ||
 
 \* avadhāne 'valiptasya kadācit tasya yoginaḥ || 3.23:2 ||
 
@@ -1170,7 +1275,9 @@ madhye 'varaprasavaḥ // 3.23 //
 
 mātrāsv apratyayasaṃdhāne naṣṭasya punar utthānam // 3.24 //
 
-\* [<śivasūtravārtika:> \* mātrāḥ padārthāḥ rūpādyās tāsv ebhiś cakṣurādibhiḥ || 3.24:1 ||
+\* [<śivasūtravārtika:>
+
+\* mātrāḥ padārthāḥ rūpādyās tāsv ebhiś cakṣurādibhiḥ || 3.24:1 ||
 
 \* akṣaiḥ svapratyayo nāma tattatsvagrāhyavedanam || 3.24:2 ||
 
@@ -1186,7 +1293,9 @@ mātrāsv apratyayasaṃdhāne naṣṭasya punar utthānam // 3.24 //
 
 śivatulyo jāyate // 3.25 //
 
-\* [<śivasūtravārtika:> \* turyābhyāsaprakarṣeṇa turyātītātmakaṃ padam || 3.25:1 ||
+\* [<śivasūtravārtika:>
+
+\* turyābhyāsaprakarṣeṇa turyātītātmakaṃ padam || 3.25:1 ||
 
 \* samprāptaḥ sādhakaḥ sākṣāt sarvalokāntarātmanā || 3.25:2 ||
 
@@ -1208,7 +1317,9 @@ mātrāsv apratyayasaṃdhāne naṣṭasya punar utthānam // 3.24 //
 
 śarīravṛttir vratam // 3.26 //
 
-\* [<śivasūtravārtika:> \* evaṃ pūrvoktayā nītyā śivatulyasya yoginaḥ || 3.26:1 ||
+\* [<śivasūtravārtika:>
+
+\* evaṃ pūrvoktayā nītyā śivatulyasya yoginaḥ || 3.26:1 ||
 
 \* śaśvacchivātmakasvātmasaparyātatparātmanaḥ || 3.26:2 ||
 
@@ -1226,7 +1337,9 @@ mātrāsv apratyayasaṃdhāne naṣṭasya punar utthānam // 3.24 //
 
 kathā japaḥ // 3.27 //
 
-\* [<śivasūtravārtika:> \* mahāmantramayaṃ naumi rūpaṃ te svacchaśītalam || 3.27:1 ||
+\* [<śivasūtravārtika:>
+
+\* mahāmantramayaṃ naumi rūpaṃ te svacchaśītalam || 3.27:1 ||
 
 \* apūrvāmodasubhagaṃ parāmṛtarasolvaṇam || 3.27:2 ||
 
@@ -1256,7 +1369,9 @@ kathā japaḥ // 3.27 //
 
 dānam ātmajñānam // 3.28 //
 
-\* [<śivasūtravārtika:> \* proktacaitanyarūpasya sākṣātkaraṇamātmanaḥ || 3.28:1 ||
+\* [<śivasūtravārtika:>
+
+\* proktacaitanyarūpasya sākṣātkaraṇamātmanaḥ || 3.28:1 ||
 
 \* yat taj jñānaṃ tad evāsya dānaṃ yatnena dīyate || 3.28:2 ||
 
@@ -1282,7 +1397,9 @@ dānam ātmajñānam // 3.28 //
 
 yo 'vipastho jñāhetuś ca // 3.29 //
 
-\* [<śivasūtravārtika:> \* avīn paśujanān pātīty avipaṃ śaktimaṇḍalam || 3.29:1 ||
+\* [<śivasūtravārtika:>
+
+\* avīn paśujanān pātīty avipaṃ śaktimaṇḍalam || 3.29:1 ||
 
 \* māheśvaryādikaṃ proktaṃ kavargādyadhidaivatam || 3.29:2 ||
 
@@ -1306,7 +1423,9 @@ yo 'vipastho jñāhetuś ca // 3.29 //
 
 svaśaktipracayo viśvam // 3.30 //
 
-\* [<śivasūtravārtika:> \* śaktayo 'sya jagat kṛtsnaṃ śaktimāṃs tu maheśvaraḥ || 3.30:1 ||
+\* [<śivasūtravārtika:>
+
+\* śaktayo 'sya jagat kṛtsnaṃ śaktimāṃs tu maheśvaraḥ || 3.30:1 ||
 
 \* ity āgamadiśā viśvaṃ svaśaktipracayo yathā || 3.30:2 ||
 
@@ -1322,7 +1441,9 @@ svaśaktipracayo viśvam // 3.30 //
 
 sthitilayau // 3.31 //
 
-\* [<śivasūtravārtika:> \* svaśaktipracayau proktau tāv apīty anuvartate || 3.31:1 ||
+\* [<śivasūtravārtika:>
+
+\* svaśaktipracayau proktau tāv apīty anuvartate || 3.31:1 ||
 
 \* vikāsitasya viśvasya kriyāmayyā svasaṃvidā || 3.31:2 ||
 
@@ -1344,7 +1465,9 @@ sthitilayau // 3.31 //
 
 tatpravṛttāv apy anirāsaḥ saṃvettṛbhāvāt // 3.32 //
 
-\* [<śivasūtravārtika:> \* teṣāṃ sṛṣṭyādibhāvānāṃ pravṛttāv apy anāratam || 3.32:1 ||
+\* [<śivasūtravārtika:>
+
+\* teṣāṃ sṛṣṭyādibhāvānāṃ pravṛttāv apy anāratam || 3.32:1 ||
 
 \* unmajjane 'pi niṣkampayogāvaṣṭambhaśālinaḥ || 3.32:2 ||
 
@@ -1372,7 +1495,9 @@ tatpravṛttāv apy anirāsaḥ saṃvettṛbhāvāt // 3.32 //
 
 sukhāsukhayor bahir mananam // 3.33 //
 
-\* [<śivasūtravārtika:> \* uttīrṇadehaprāṇādipramātṛtvasya dhīmataḥ || 3.33:1 ||
+\* [<śivasūtravārtika:>
+
+\* uttīrṇadehaprāṇādipramātṛtvasya dhīmataḥ || 3.33:1 ||
 
 \* vedyasparśajayos tasya mananaṃ sukhaduḥkhayoḥ || 3.33:2 ||
 
@@ -1396,7 +1521,9 @@ sukhāsukhayor bahir mananam // 3.33 //
 
 tadvimuktas tu kevalī // 3.34 //
 
-\* [<śivasūtravārtika:> \* tābhyāṃ mukto viśeṣeṇa yogīndro yat tayor yataḥ || 3.34:1 ||
+\* [<śivasūtravārtika:>
+
+\* tābhyāṃ mukto viśeṣeṇa yogīndro yat tayor yataḥ || 3.34:1 ||
 
 \* saṃskāreṇāpy asaṃspṛṣṭaḥ kevalī cinmayaḥ smṛtaḥ || 3.34:2 ||
 
@@ -1408,7 +1535,9 @@ tadvimuktas tu kevalī // 3.34 //
 
 mohapratisaṃhatas tu karmātmā // 3.35 //
 
-\* [<śivasūtravārtika:> \* mohaḥ svākhyātir ajñānaṃ tena yaḥ pratisaṃhataḥ || 3.35:1 ||
+\* [<śivasūtravārtika:>
+
+\* mohaḥ svākhyātir ajñānaṃ tena yaḥ pratisaṃhataḥ || 3.35:1 ||
 
 \* tadekaghanatāṃ prāptas tato duḥkhādyupāśrayaḥ || 3.35:2 ||
 
@@ -1422,7 +1551,9 @@ mohapratisaṃhatas tu karmātmā // 3.35 //
 
 bhedatiraskāre sargāntarakarmatvam // 3.36 //
 
-\* [<śivasūtravārtika:> \* bhedasya dehaprāṇādimitāhaṃkṛtijanmanaḥ || 3.36:1 ||
+\* [<śivasūtravārtika:>
+
+\* bhedasya dehaprāṇādimitāhaṃkṛtijanmanaḥ || 3.36:1 ||
 
 \* kalādivalitabhrāntasakalādyucitātmanaḥ || 3.36:2 ||
 
@@ -1438,7 +1569,9 @@ bhedatiraskāre sargāntarakarmatvam // 3.36 //
 
 karaṇaśaktiḥ svato 'nubhavāt // 3.37 //
 
-\* [<śivasūtravārtika:> \* svataḥ svasmād anubhavāt svapnasaṃkalpanādiṣu || 3.37:1 ||
+\* [<śivasūtravārtika:>
+
+\* svataḥ svasmād anubhavāt svapnasaṃkalpanādiṣu || 3.37:1 ||
 
 \* karaṇaṃ nijasaṃvedyagrāhyagrāhakanirmitiḥ || 3.37:2 ||
 
@@ -1456,7 +1589,9 @@ karaṇaśaktiḥ svato 'nubhavāt // 3.37 //
 
 tripadādyanuprāṇanam // 3.38 //
 
-\* [<śivasūtravārtika:> \* tripadaṃ jāgarāsvapnasauṣuptānām anukramāt || 3.38:1 ||
+\* [<śivasūtravārtika:>
+
+\* tripadaṃ jāgarāsvapnasauṣuptānām anukramāt || 3.38:1 ||
 
 \* pratyekam ādimadhyāntarūpaṃ bhaṅgyā nirūpitam || 3.38:2 ||
 
@@ -1488,7 +1623,9 @@ tripadādyanuprāṇanam // 3.38 //
 
 cittasthitivac charīrakaraṇabāhyeṣu // 3.39 //
 
-\* [<śivasūtravārtika:> \* anuprāṇanam ity etad ādadyād iti śiṣyate || 3.39:1 ||
+\* [<śivasūtravārtika:>
+
+\* anuprāṇanam ity etad ādadyād iti śiṣyate || 3.39:1 ||
 
 \* antarmukhasvarūpāyāṃ yathā cittasthitau tathā || 3.39:2 ||
 
@@ -1510,7 +1647,9 @@ cittasthitivac charīrakaraṇabāhyeṣu // 3.39 //
 
 abhilāpād bahirgatiḥ saṃvāhyasya // 3.40 //
 
-\* [<śivasūtravārtika:> \* tattvaiḥ śaktigaṇākrāntair dharaṇyantaiḥ kalādibhiḥ || 3.40:1 ||
+\* [<śivasūtravārtika:>
+
+\* tattvaiḥ śaktigaṇākrāntair dharaṇyantaiḥ kalādibhiḥ || 3.40:1 ||
 
 \* yoner yonyantaraṃ neyaḥ saṃvāhyaḥ paśur ucyate || 3.40:2 ||
 
@@ -1530,7 +1669,9 @@ abhilāpād bahirgatiḥ saṃvāhyasya // 3.40 //
 
 tadārūḍhapramites tatkṣayāj jīvasaṃkṣayaḥ // 3.41 //
 
-\* [<śivasūtravārtika:> \* tad ityuktacare dhāmni saṃvettṛtvasvarūpiṇi || 3.41:1 ||
+\* [<śivasūtravārtika:>
+
+\* tad ityuktacare dhāmni saṃvettṛtvasvarūpiṇi || 3.41:1 ||
 
 \* ārūḍhā pramitiḥ saṃvit tadvimarśanatatparā || 3.41:2 ||
 
@@ -1550,7 +1691,9 @@ tadārūḍhapramites tatkṣayāj jīvasaṃkṣayaḥ // 3.41 //
 
 bhūtakañcukī tadā vimukto bhūyaḥ patisamaḥ paraḥ // 3.42 //
 
-\* [<śivasūtravārtika:> \* tadety uktābhilāṣasya praśamāj jīvasaṃkṣaye || 3.42:1 ||
+\* [<śivasūtravārtika:>
+
+\* tadety uktābhilāṣasya praśamāj jīvasaṃkṣaye || 3.42:1 ||
 
 \* puryaṣṭakapramātṛtvābhimānagalane 'py asau || 3.42:2 ||
 
@@ -1570,7 +1713,9 @@ bhūtakañcukī tadā vimukto bhūyaḥ patisamaḥ paraḥ // 3.42 //
 
 naisargikaḥ prāṇasambandhaḥ // 3.43 //
 
-\* [<śivasūtravārtika:> \* prāṇe pariṇatā saṃvit prāg iti proktayā diśā || 3.43:1 ||
+\* [<śivasūtravārtika:>
+
+\* prāṇe pariṇatā saṃvit prāg iti proktayā diśā || 3.43:1 ||
 
 \* nisargāt sahajāt svasya svātantryād anivāritāt || 3.43:2 ||
 
@@ -1612,7 +1757,9 @@ naisargikaḥ prāṇasambandhaḥ // 3.43 //
 
 nāsikāntarmadhyasaṃyamāt kim atra savyāpasavyasauṣumneṣu // 3.44 //
 
-\* [<śivasūtravārtika:> \* netrādiromarandhrāntanāḍīnāṃ niviḍātmanām || 3.44:1 ||
+\* [<śivasūtravārtika:>
+
+\* netrādiromarandhrāntanāḍīnāṃ niviḍātmanām || 3.44:1 ||
 
 \* sarvāsāṃ mukhyabhūteṣu sarvāvaṣṭambhadāyiṣu || 3.44:2 ||
 
@@ -1648,7 +1795,9 @@ nāsikāntarmadhyasaṃyamāt kim atra savyāpasavyasauṣumneṣu // 3.44 //
 
 bhūyaḥ syāt pratimīlanam // 3.45 //
 
-\* [<śivasūtravārtika:> \* punaś ca proktacaitanyasvarūponmīlanātmakam || 3.45:1 ||
+\* [<śivasūtravārtika:>
+
+\* punaś ca proktacaitanyasvarūponmīlanātmakam || 3.45:1 ||
 
 \* parayogādhirūḍhasya bhavet paramayoginaḥ || 3.45:2 ||
 

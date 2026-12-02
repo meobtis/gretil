@@ -1,5 +1,5 @@
 ---
-title: Abhidharmadīpa with auto(?)entary Vibhāṣāprabhāvṛtti
+title: Abhidharmadīpa with auto(?)-commentary Vibhāṣāprabhāvṛtti
 category: Buddhist Philosophy
 section: Sastra / Philosophy / Buddhist
 buddhist: true
@@ -19,7 +19,7 @@ keywords:
 - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 ---
 
-# Abhidharmadīpa with auto(?)entary Vibhāṣāprabhāvṛtti
+# Abhidharmadīpa with auto(?)-commentary Vibhāṣāprabhāvṛtti
 
 abhidharmadīpaḥ
 
@@ -4709,7 +4709,8 @@ ayaṃ punarāryamārgasatattvapiṇḍārthaḥ-
 
 **prādhānyaṃ saptavargasya prārambhoṣmagatādiṣu /**
 
-atra punaḥ **yathākramaṃ viboddhavyaṃ bhāvanādṛṣṭimārgayoḥ // 450 //**
+atra punaḥ  
+**yathākramaṃ viboddhavyaṃ bhāvanādṛṣṭimārgayoḥ // 450 //**
 
 tatra smṛtyupasthānānyādikarmikāvasthāprabhāvitāni kāyādisvabhāvopalakṣaṇāt | samyakprahāṇānyūṣmagateṣu | tatra saṃsāranirvāṇayorādīnavānuśaṃsadarśane balavadvīryāśrayaṇāt saṃsārapāramuttarati | mūrdhāvasthāyāmṛddhipādāḥ prabhāvyante teṣu samādhibalalābhāccittanigrahe sati parihāṇyabhāvānna kadācid guṇadhanadaridro bhavati | indriyāṇi kṣāntiṣvapāyātyantanivṛttau tadādhipatyāt | balānyagradharmeṣu kleśānavamardanīyatvāt | bodhyaṅgānāṃ bhāvanāmārge prādhānyaṃ vāsīdaṇḍopamayā mārgabhāvanayā niravaśeṣakleśaprahāṇāt | navaprakāratayā vā malaprahāṇe sati bodherāsannībhāvāt | darśanamārge mārgāṅgāni darśanaheyakleśaprahāṇārthamāśu traidhātukātikramaṇotpādāt | ānupūrvīvyatikramastu deśanānukūlyāt ||
 

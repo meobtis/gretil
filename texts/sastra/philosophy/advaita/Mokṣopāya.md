@@ -8,8 +8,9 @@ language: sa
 gretil_id: sa_mokSopAya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mokSopAya.xml
 author: Anonymus Casmiriensis
+source_edition: 'Susanne Krause-Stinner Das erste und zweite Buch: Vairāgyaprakaraṇa; Mumukṣuvyavahāraprakaraṇa Wiesbaden Harrassowitz Walter Slaje Anonymus Casmiriensis: Mokṣopāya. Historisch-kritische Gesamtausgabe 1 Akademie der Wissenschaften und der Literatur, Mainz. Veröffentlichungen der Indologischen Kommission / Veröffentlichungen der Fächergruppenkommission für Außereuropäische Sprachen und Kulturen. Studien zur Indologie 5 | Jürgen Hanneder Peter Stephan Stanislav Jager Das dritte Buch: Utpattiprakaraṇa Wiesbaden Harrassowitz Walter Slaje Anonymus Casmiriensis: Mokṣopāya. Historisch-kritische Gesamtausgabe 2 Akademie der Wissenschaften und der Literatur, Mainz. Veröffentlichungen der Indologischen Kommission / Veröffentlichungen der Fächergruppenkommission für Außereuropäische Sprachen und Kulturen. Studien zur Indologie 5 | Susanne Krause-Stinner Peter Stephan Das vierte Buch: Sthitiprakaraṇa Wiesbaden Harrassowitz Walter Slaje Anonymus Casmiriensis: Mokṣopāya. Historisch-kritische Gesamtausgabe 3 Akademie der Wissenschaften und der Literatur, Mainz. Veröffentlichungen der Indologischen Kommission / Veröffentlichungen der Fächergruppenkommission für Außereuropäische Sprachen und Kulturen. Studien zur Indologie 5 | Susanne Krause-Stinner Peter Stephan Das fünfte Buch: Upaśāntiprakaraṇa Wiesbaden Harrassowitz Walter Slaje Anonymus Casmiriensis: Mokṣopāya. Historisch-kritische Gesamtausgabe 4 Akademie der Wissenschaften und der Literatur, Mainz. Veröffentlichungen der Indologischen Kommission / Veröffentlichungen der Fächergruppenkommission für Außereuropäische Sprachen und Kulturen. Studien zur Indologie 5 | Susanne Krause-Stinner Peter Stephan Das Sechste Buch: Nirvāṇaprakaraṇa. 1. Teil: 1-119 Wiesbaden Harrassowitz Walter Slaje Anonymus Casmiriensis: Mokṣopāya. Historisch-kritische Gesamtausgabe 5 Akademie der Wissenschaften und der Literatur, Mainz. Veröffentlichungen der Indologischen Kommission / Veröffentlichungen der Fächergruppenkommission für Außereuropäische Sprachen und Kulturen. Studien zur Indologie 5 | Susanne Krause-Stinner Anett Krause Das Sechste Buch: Nirvāṇaprakaraṇa, Teil 2: Kapitel 120-252 Wiesbaden Harrassowitz Walter Slaje Anonymus Casmiriensis: Mokṣopāya. Historisch-kritische Gesamtausgabe 6 Akademie der Wissenschaften und der Literatur, Mainz. Veröffentlichungen der Indologischen Kommission / Veröffentlichungen der Fächergruppenkommission für Außereuropäische Sprachen und Kulturen. Studien zur Indologie 5'
 contributors:
-- 'data entry: Walter Slaje'
+- 'data entry: Walter Slaje, Susanne Krause-Stinner, Peter Stephan, Anett Krause, Jürgen Hanneder, Stanislav Jager'
 - 'contribution to GRETIL: Walter Slaje'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -4871,22 +4872,21 @@ dussahā rāma saṃsāraviṣāveśaviṣūcikā /
 yogagāruḍamantreṇa pāvanena praśāmyati // 2.12.10 //
 
 sa ca yogas sujanena saha śāstrārthavicārāt |  
-paramārthajñānamayo labhyate eva | // 2.12.11 //
+paramārthajñānamayo labhyate eva | 2.12.11 ||
 
-avaśyam iha hi vicāre kṛte sakaladuḥkhaparikṣayo bhavatīti mantavyam | // 2.12.12 //
+avaśyam iha hi vicāre kṛte sakaladuḥkhaparikṣayo bhavatīti mantavyam | 2.12.12 ||
 
-nāto vicāradṛṣṭayo 'vahelayā draṣṭavyāḥ | vicāravaśataḥ puruṣeṇa sakalam idam ādhipañjaraṃ sarpeṇa tvacam iva paripakvāṃ parityajya vigatajvareṇa śītalāntaḥkaraṇena vinoda iva jagad akhilam ālokyate samyagdarśanavatā | // 2.12.13 //
+nāto vicāradṛṣṭayo 'vahelayā draṣṭavyāḥ | vicāravaśataḥ puruṣeṇa sakalam idam ādhipañjaraṃ sarpeṇa tvacam iva paripakvāṃ parityajya vigatajvareṇa śītalāntaḥkaraṇena vinoda iva jagad akhilam ālokyate samyagdarśanavatā | 2.12.13 ||
 
-asamyagdarśanavato hi paraṃ duḥkham idam | viṣamo hy ayam atitarāṃ saṃsārarogo bhogīva daśati | asir iva cchinatti | śara iva vedhayati | rajjur iva veṣṭayati | pāvaka iva dahati | rātrir ivāndhayati | aśaṅkitaparipātitaparuṣapāṣāṇa iva vivaśīkaroti | harati prajñām | nāśayati sthitim | pātayati mohāndhakūpe | tṛṣṇayā jarjarīkaroti | na tad asti kiñcid duḥkhaṃ saṃsārī yan nāpnoti | // 2.12.14 //
+asamyagdarśanavato hi paraṃ duḥkham idam | viṣamo hy ayam atitarāṃ saṃsārarogo bhogīva daśati | asir iva cchinatti | śara iva vedhayati | rajjur iva veṣṭayati | pāvaka iva dahati | rātrir ivāndhayati | aśaṅkitaparipātitaparuṣapāṣāṇa iva vivaśīkaroti | harati prajñām | nāśayati sthitim | pātayati mohāndhakūpe | tṛṣṇayā jarjarīkaroti | na tad asti kiñcid duḥkhaṃ saṃsārī yan nāpnoti | 2.12.14 ||
 
-duranteyaṃ kila viṣayaviṣamaviṣaviṣūcikā | yadi na cikitsyate tad atitarāṃ narakanagaranikaraphalānubandhinī tat tat karoti | yatra śitāsiśatapāta utpalatāḍanam | agnidāho himāvaseko | 'ṅgavikartanaṃ candanacakrakaracanā | ghūrṇadvātāntaḥ paripeṣo 'ṅgaparimālanam | anavaratānalajvālāvicalitacāmaranārācanikaranipāto nidāghavinodanadhārāgṛhaśīkaravarṣaṇam | śiraśchedas sukhanidrā | mūkīkaraṇaṃ pāṭavamudrā mahān upacayaḥ | // 2.12.15 //
+duranteyaṃ kila viṣayaviṣamaviṣaviṣūcikā | yadi na cikitsyate tad atitarāṃ narakanagaranikaraphalānubandhinī tat tat karoti | yatra śitāsiśatapāta utpalatāḍanam | agnidāho himāvaseko | 'ṅgavikartanaṃ candanacakrakaracanā | ghūrṇadvātāntaḥ paripeṣo 'ṅgaparimālanam | anavaratānalajvālāvicalitacāmaranārācanikaranipāto nidāghavinodanadhārāgṛhaśīkaravarṣaṇam | śiraśchedas sukhanidrā | mūkīkaraṇaṃ pāṭavamudrā mahān upacayaḥ | 2.12.15 ||
 
-tad evaṃvidhe kaṣṭaceṣṭāsahasradāruṇe saṃsāracapalayantre 'smin rāghava nāvahelā kartavyā |  
-avaśyam idaṃ hi vicāraṇīyam | // 2.12.16 //
+tad evaṃvidhe kaṣṭaceṣṭāsahasradāruṇe saṃsāracapalayantre 'smin rāghava nāvahelā kartavyā | avaśyam idaṃ hi vicāraṇīyam | 2.12.16 ||
 
-evaṃ cāvaboddhavyam yathā kilāsti vicārāc chreyo'vāptir iti | // 2.12.17 //
+evaṃ cāvaboddhavyam yathā kilāsti vicārāc chreyo'vāptir iti | 2.12.17 ||
 
-anyac ca raghukulendo | yadi naite mahānto munayo maharṣayaś ca viprāś ca rājānaś ca jñānakavacenāvaguṇṭhitaśarīrās tat katham aduḥkhakṣamā api duḥkhamayīṃ tamovṛttipūrvakaṃ saṃsārakadarthanām anubhavantas satatam eva muditamanasas tiṣṭhanti | // 2.12.18 //
+anyac ca raghukulendo | yadi naite mahānto munayo maharṣayaś ca viprāś ca rājānaś ca jñānakavacenāvaguṇṭhitaśarīrās tat katham aduḥkhakṣamā api duḥkhamayīṃ tamovṛttipūrvakaṃ saṃsārakadarthanām anubhavantas satatam eva muditamanasas tiṣṭhanti | 2.12.18 ||
 
 iha hi |
 
@@ -4938,7 +4938,7 @@ api nirmananārambham apy astākhilakautukam /
 na karotīndrajālāni nānudhāvati vāsanām /  
 bālacāpalam utsṛjya pūrṇam eva virājate // 2.13.8 //
 
-evaṃvidhā hi vṛttaya ātmatattvāvalokanāl labhyante | nānyataḥ | tasmād vicāreṇātmānveṣṭavyaḥ upāsanīyo jñātavyo yāvajjīvaṃ puruṣeṇa netarad iti | // 2.13.9 //
+evaṃvidhā hi vṛttaya ātmatattvāvalokanāl labhyante | nānyataḥ | tasmād vicāreṇātmānveṣṭavyaḥ upāsanīyo jñātavyo yāvajjīvaṃ puruṣeṇa netarad iti | 2.13.9 ||
 
 svānubhūtes suśāstrasya guroś caivaikavākyatā /  
 yatrābhyāsena tenātmā santatenāvalokyate // 2.13.10 //
@@ -15685,12 +15685,12 @@ daivaśabdārthavicāro nāma sargaḥ
 
 vasiṣṭhaḥ:
 
-etad brahmatattvaṃ sarvathā sarvadaiva sarvata eva sarvaśakti sarvākāraṃ sarveśvaraṃ sarvagaṃ sarvam eveti | eṣa tv ātmā sarvaśaktitvād anantaśaktitvāc ca kvacic cicchaktiṃ prakaṭayati kvacij jaḍaśaktiṃ kvacid ullāsaṃ kvacic chāntiṃ kvacit kiñcit kvacin nakiñcit prakaṭayati | yatra yadā yad evāsau yathā bhāvayati tatra tadā tad evāsau tathā paśyati | // 3.63.1 //
+etad brahmatattvaṃ sarvathā sarvadaiva sarvata eva sarvaśakti sarvākāraṃ sarveśvaraṃ sarvagaṃ sarvam eveti | eṣa tv ātmā sarvaśaktitvād anantaśaktitvāc ca kvacic cicchaktiṃ prakaṭayati kvacij jaḍaśaktiṃ kvacid ullāsaṃ kvacic chāntiṃ kvacit kiñcit kvacin nakiñcit prakaṭayati | yatra yadā yad evāsau yathā bhāvayati tatra tadā tad evāsau tathā paśyati | 3.63.1 ||
 
 sarvaśakter hi yā yaiva yathodeti tathaiva sā /  
 tadā svaśaktir nānābhārūpiṇī sā svabhāvataḥ // 3.63.2 //
 
-imāś śaktayo 'yam ātmety evaṃ vikalpajālaṃ vyavahārārthaṃ dhīmadbhiḥ parikalpitaṃ loke na tv ātmani vidyate bhedaḥ | yathormitaraṅgaiḥ payasāṃ kaṭakāṅgadakeyūrair vā hemnaḥ avayavāvayavinos saṃvit kālpanikī dvidhā na vāstavī | yathā yac cetyate tathaiva tan na bāhyato nāntarataś cetanaṃ samudeti hi | sarvātmatvāt svam ābhāsaṃ kvacit kiñcit prapaśyati sarvākāramayaṃ brahmaivedaṃ tatra mithyājñānavadbhiś śaktiśaktimatte avayavāvayavirūpe kalpite na pāramārthike sad vā bhavatv asad vā cid yat saṅkalpayaty abhiniviṣṭā tat tatpaśyati sakalaṃ tat tat sadvastuvad bhāti | // 3.63.3 //
+imāś śaktayo 'yam ātmety evaṃ vikalpajālaṃ vyavahārārthaṃ dhīmadbhiḥ parikalpitaṃ loke na tv ātmani vidyate bhedaḥ | yathormitaraṅgaiḥ payasāṃ kaṭakāṅgadakeyūrair vā hemnaḥ avayavāvayavinos saṃvit kālpanikī dvidhā na vāstavī | yathā yac cetyate tathaiva tan na bāhyato nāntarataś cetanaṃ samudeti hi | sarvātmatvāt svam ābhāsaṃ kvacit kiñcit prapaśyati sarvākāramayaṃ brahmaivedaṃ tatra mithyājñānavadbhiś śaktiśaktimatte avayavāvayavirūpe kalpite na pāramārthike sad vā bhavatv asad vā cid yat saṅkalpayaty abhiniviṣṭā tat tatpaśyati sakalaṃ tat tat sadvastuvad bhāti | 3.63.3 ||
 
 cittāvatāro nāma sargaḥ
 
@@ -16168,9 +16168,9 @@ nimeṣam api kalpo vā svabhāvasyaiṣa niścayaḥ // 3.67.75 //
 alīkam idam utpannam alīkaṃ ca vivardhate /  
 alīkam eva svadate tathālīkaṃ vilīyate // 3.67.76 //
 
-śuddhaṃ sarvagataṃ brahmānantam advitīyaṃ duravabodhavaśād aśuddham ivāsad ivānekam ivāsarvagam ivāvabudhyate | jalam anyat taraṅgo 'nyad iti bālakalpanayā bhedaḥ parikalpyata eva na vāstavaḥ | tasmād yo 'yam ābhāti bhedas sa kevalam atattvavidbhiḥ parikalpito rajjvām ahitvam iva | // 3.67.77 //
+śuddhaṃ sarvagataṃ brahmānantam advitīyaṃ duravabodhavaśād aśuddham ivāsad ivānekam ivāsarvagam ivāvabudhyate | jalam anyat taraṅgo 'nyad iti bālakalpanayā bhedaḥ parikalpyata eva na vāstavaḥ | tasmād yo 'yam ābhāti bhedas sa kevalam atattvavidbhiḥ parikalpito rajjvām ahitvam iva | 3.67.77 ||
 
-evaṃ bhedābhedaśaktyor abhinnayor eva brahmaṇy eva sambhavāt tenātmanādvitīyenaiva dvitvam ivānītaṃ yathā salilena taraṅgakalpanayā suvarṇena kaṭakaparikalpanayaivam iti atas tena svayam evātmanātmānya iva cetyate | ataḥ kalanā jātā | saiva sphāratāṃ prāpya manas sampannā | tenāhambhāvaḥ kalpitaḥ nirvikalpapratyakṣarūpaṃ yat prathamaṃ tan manaḥ | tad ahaṃ bhavati kṣipram ahaṃśabdārthabhāvanāt | tato mano'haṅkārābhyāṃ smṛtir anusaṃhitā | tais tribhis tadanubhūtatanmātrāṇi kalpitāni | satsu tanmātreṣu jīvena cittātmanā svayam kākatālīyavad dhastapādādimān sanniveśaḥ kalpito dṛśyata eva yad eva manaḥ kalpayati tad eva paśyati sad vā bhavatv asad vā | cittaṃ yat kalpayaty abhiniviṣṭaṃ tat tat paśyati sad iva pratibhāsam upāgataṃ yathā svapne | // 3.67.78 //
+evaṃ bhedābhedaśaktyor abhinnayor eva brahmaṇy eva sambhavāt tenātmanādvitīyenaiva dvitvam ivānītaṃ yathā salilena taraṅgakalpanayā suvarṇena kaṭakaparikalpanayaivam iti atas tena svayam evātmanātmānya iva cetyate | ataḥ kalanā jātā | saiva sphāratāṃ prāpya manas sampannā | tenāhambhāvaḥ kalpitaḥ nirvikalpapratyakṣarūpaṃ yat prathamaṃ tan manaḥ | tad ahaṃ bhavati kṣipram ahaṃśabdārthabhāvanāt | tato mano'haṅkārābhyāṃ smṛtir anusaṃhitā | tais tribhis tadanubhūtatanmātrāṇi kalpitāni | satsu tanmātreṣu jīvena cittātmanā svayam kākatālīyavad dhastapādādimān sanniveśaḥ kalpito dṛśyata eva yad eva manaḥ kalpayati tad eva paśyati sad vā bhavatv asad vā | cittaṃ yat kalpayaty abhiniviṣṭaṃ tat tat paśyati sad iva pratibhāsam upāgataṃ yathā svapne | 3.67.78 ||
 
 cinmātrasyāntare sargaś cinmātraṃ sakalāntare /  
 tattvāt samastasattānāṃ cinmātraṃ sarvam eva vā // 3.67.79 //
@@ -16293,7 +16293,7 @@ brahmā:
 himādrer uttare pārśve karkaṭī nāma rākṣasī /  
 viṣūcikābhidhānā yā kanyā sā nyāyabādhikā // 3.69.13 //
 
-tasyā mantraḥ: oṃ hrīṃ hrīṃ hrīṃ rām | viṣṇuśaktaye namaḥ | bhagavati viṣṇuśakte enāṃ daha daha paca paca matha matha hana hana utsādaya utsādaya dūrīkuru | svāhā | viṣūcike rkhraḥ rkhraḥ rkhraḥ himavantaṃ gaccha himavantaṃ gaccha jīva | saḥ saḥ saḥ candramaṇḍala gatāsi | svāhā | // 3.69.14 //
+tasyā mantraḥ: oṃ hrīṃ hrīṃ hrīṃ rām | viṣṇuśaktaye namaḥ | bhagavati viṣṇuśakte enāṃ daha daha paca paca matha matha hana hana utsādaya utsādaya dūrīkuru | svāhā | viṣūcike rkhraḥ rkhraḥ rkhraḥ himavantaṃ gaccha himavantaṃ gaccha jīva | saḥ saḥ saḥ candramaṇḍala gatāsi | svāhā | 3.69.14 ||
 
 iti mantraṃ mahāmantraṃ nyasya vāmakarodare /  
 mārjayed āturākāraṃ tena hastena saṃyataḥ // 3.69.15 //
@@ -19388,12 +19388,12 @@ manomāhātmyavarṇanaṃ nāma sargaḥ
 
 vasiṣṭhaḥ:
 
-iti me bhagavatā pūrvam uktam | tad etad adya tubhyaṃ kathitam | tasmād asmād anākhyād brahmaṇas sarvagatāt pūrvaṃ manāṅ mananam utpadyate | svayam eva tad ghanatāṃ prāpya manas sampadyate | tan manas tanmātrakalpanapūrvakaṃ sanniveśaṃ bhāvayati | tatas taijasaḥ puruṣas sampadyate | so 'yaṃ brahmety ātmani nāma kṛtavān | tena nāma yo 'yaṃ parameṣṭhī tan manastattvaṃ viddhi | sa manastattvākāro bhagavān brahmā saṅkalpamayatvād yad eva saṅkalpayati tad eva paśyati | tatas teneyam avidyā parikalpitānātmany ātmābhimānamayīti | tena brahmaṇā giritṛṇajaladhimayam idaṃ krameṇa jagat parikalpitam | itthaṃ krameṇa brahmatattvād iyam āgatā sṛṣṭir anyata ivāgateyam iti lakṣyate | // 3.93.1 //
+iti me bhagavatā pūrvam uktam | tad etad adya tubhyaṃ kathitam | tasmād asmād anākhyād brahmaṇas sarvagatāt pūrvaṃ manāṅ mananam utpadyate | svayam eva tad ghanatāṃ prāpya manas sampadyate | tan manas tanmātrakalpanapūrvakaṃ sanniveśaṃ bhāvayati | tatas taijasaḥ puruṣas sampadyate | so 'yaṃ brahmety ātmani nāma kṛtavān | tena nāma yo 'yaṃ parameṣṭhī tan manastattvaṃ viddhi | sa manastattvākāro bhagavān brahmā saṅkalpamayatvād yad eva saṅkalpayati tad eva paśyati | tatas teneyam avidyā parikalpitānātmany ātmābhimānamayīti | tena brahmaṇā giritṛṇajaladhimayam idaṃ krameṇa jagat parikalpitam | itthaṃ krameṇa brahmatattvād iyam āgatā sṛṣṭir anyata ivāgateyam iti lakṣyate | 3.93.1 ||
 
 tasmāt sarvapadārthānāṃ trailokyodaravartinām /  
 utpattir brahmaṇo rāma taraṅgānām ivārṇavāt // 3.93.2 //
 
-evam utpanne jagati yā brahmaṇaś cin mananarūpiṇī sāhaṅkāraṃ parikalpya brahmatām eti | yās tv anyāś cicchaktayas sarvaśaktibhir abhinnā eva bhinnāḥ kalpyanta iva jagati sphāratāṃ nīte pitāmaharūpeṇa manasā samullasanti | ta ete sahasraśo viparivartamānā jīvā ucyante | te 'bhyutthitā eva cinnabhaso nabhasi tanmātrair āvalitā gaganapavanāntarvartinaś caturdaśavidhāyā bhūtajāter madhyād yasyā abhyāśe tiṣṭhati tasyā eva prāṇaśaktidvāreṇa praviśya śarīraṃ sthāvaraṃ jaṅgamaṃ vā bījatāṃ gacchanti | tadanu yonito jagati jāyante tadanu kākatālīyotpannavāsanāpravāhānurūpakarmaphalabhāgino bhavanti | tataḥ karmaphalarajjubhir vāsanāvalitābhir baddha śarīrā bhramantaḥ patanti protpatanti ca | itthaṃ caitā bhūtajātayaḥ | // 3.93.3 //
+evam utpanne jagati yā brahmaṇaś cin mananarūpiṇī sāhaṅkāraṃ parikalpya brahmatām eti | yās tv anyāś cicchaktayas sarvaśaktibhir abhinnā eva bhinnāḥ kalpyanta iva jagati sphāratāṃ nīte pitāmaharūpeṇa manasā samullasanti | ta ete sahasraśo viparivartamānā jīvā ucyante | te 'bhyutthitā eva cinnabhaso nabhasi tanmātrair āvalitā gaganapavanāntarvartinaś caturdaśavidhāyā bhūtajāter madhyād yasyā abhyāśe tiṣṭhati tasyā eva prāṇaśaktidvāreṇa praviśya śarīraṃ sthāvaraṃ jaṅgamaṃ vā bījatāṃ gacchanti | tadanu yonito jagati jāyante tadanu kākatālīyotpannavāsanāpravāhānurūpakarmaphalabhāgino bhavanti | tataḥ karmaphalarajjubhir vāsanāvalitābhir baddha śarīrā bhramantaḥ patanti protpatanti ca | itthaṃ caitā bhūtajātayaḥ | 3.93.3 ||
 
 kāścij janmasahasrāḍhyāḥ patanti vanaparṇavat /  
 karmavātyā paribhrāntā luṭhanti girikukṣiṣu // 3.93.4 //
@@ -22608,9 +22608,9 @@ prahito devadūto hi rāma śāmbarikākṛtiḥ // 3.116.6 //
 rājasūyakriyākartus tasya dattvā mahāpadam /  
 agacchat svanabhomārgaṃ surasiddhaniṣevitam // 3.116.7 //
 
-tasmāt pratyakṣam evaitad rāma nātra sandeho 'sti | mano hi vilakṣaṇānāṃ kriyāṇāṃ kartṛ bhoktṛ ca | tad eva nighṛṣya saṃśodhya cittaratnam iha himakaṇam ivātapena vilīnatāṃ vivekena nītvā paraṃ śreyaḥ prāpsyasi | cittam eva sakalabhuvanajagadāḍambarakāriṇīm avidyāṃ viddhi | sā vicitravikalpajālavaśād idam utpādayati | avidyācittajīvabuddhiśabdānāṃ bhedo nāsti vṛkṣataruśabdayor iveti jñātvā cittam eva vilīnaṃ kuru | // 3.116.8 //
+tasmāt pratyakṣam evaitad rāma nātra sandeho 'sti | mano hi vilakṣaṇānāṃ kriyāṇāṃ kartṛ bhoktṛ ca | tad eva nighṛṣya saṃśodhya cittaratnam iha himakaṇam ivātapena vilīnatāṃ vivekena nītvā paraṃ śreyaḥ prāpsyasi | cittam eva sakalabhuvanajagadāḍambarakāriṇīm avidyāṃ viddhi | sā vicitravikalpajālavaśād idam utpādayati | avidyācittajīvabuddhiśabdānāṃ bhedo nāsti vṛkṣataruśabdayor iveti jñātvā cittam eva vilīnaṃ kuru | 3.116.8 ||
 
-abhyudite tu cittavimalārkabimbe sakalavikalpoddāmatimirahāriṇi na tad asti rāghava yan na dṛśyate yan nāsādyate yan nātmīkriyate yan na parityajyate yan na śrīyate nātmīyaṃ yan na parakīyaṃ | sarvaṃ sarvadā sarvo bhavatīti paramārthaḥ | // 3.116.9 //
+abhyudite tu cittavimalārkabimbe sakalavikalpoddāmatimirahāriṇi na tad asti rāghava yan na dṛśyate yan nāsādyate yan nātmīkriyate yan na parityajyate yan na śrīyate nātmīyaṃ yan na parakīyaṃ | sarvaṃ sarvadā sarvo bhavatīti paramārthaḥ | 3.116.9 ||
 
 bhāvarāśis tathā bodhe sarvo yāty ekapiṇḍatām /  
 vicitramṛdbhāṇḍagaṇo yathāpakvo jale sthitaḥ // 3.116.10 //
@@ -22618,17 +22618,17 @@ vicitramṛdbhāṇḍagaṇo yathāpakvo jale sthitaḥ // 3.116.10 //
 rāmaḥ:
 
 evaṃ manovṛttiparikṣaye sakalasukhaduḥkhānām antaḥ prāpyata iti bhagavatā proktam |  
-tat kathaṃ mahātmann aticapalavṛttes svarūpasyāsya manasas sattā bhavati | // 3.116.11 //
+tat kathaṃ mahātmann aticapalavṛttes svarūpasyāsya manasas sattā bhavati | 3.116.11 ||
 
 vasiṣṭhaḥ:
 
-raghukulendo śṛṇu manaḥpraśamane yuktim | jñātvā svaśvavāra iva duraśvaṃ manas saṃyamayiṣyasi | iha hi tāvad brahmaṇas sarvabhūtānāṃ trividhotpattir iti pūrvam uktam | tatredamprathama tayā manaḥkalanodeti | sā brahmā bhavati | brahmarūpiṇī saṅkalpamayī bhūtvā yad eva saṅkalpayati tad eva paśyati | tenedaṃ bhuvanāḍambaraṃ kalpayati | tatra jananamaraṇasukhaduḥkhamohādikaṃ saṃsaraṇaṃ kalpayantī kalpān bahūn ārambhamantharaṃ sthitvā svayaṃ vilīyate himakaṇikevātapagatā | // 3.116.12 //
+raghukulendo śṛṇu manaḥpraśamane yuktim | jñātvā svaśvavāra iva duraśvaṃ manas saṃyamayiṣyasi | iha hi tāvad brahmaṇas sarvabhūtānāṃ trividhotpattir iti pūrvam uktam | tatredamprathama tayā manaḥkalanodeti | sā brahmā bhavati | brahmarūpiṇī saṅkalpamayī bhūtvā yad eva saṅkalpayati tad eva paśyati | tenedaṃ bhuvanāḍambaraṃ kalpayati | tatra jananamaraṇasukhaduḥkhamohādikaṃ saṃsaraṇaṃ kalpayantī kalpān bahūn ārambhamantharaṃ sthitvā svayaṃ vilīyate himakaṇikevātapagatā | 3.116.12 ||
 
-kāloditasaṅkalpavaśāt punar anyatayā jāyate | sāpi punar vilīyate | punar anyodeti saiva veti bhūyo bhūyo 'nusarantī saṃsāravṛttīs | svayam upaśamayya śāmyati | ittham anantā brahmakoṭayo 'smin brahmāṇḍe 'nyeṣu ca samatītā bhaviṣyanti | santi cetarā anantā yāsāṃ saṅkhyā na vidyata eva | // 3.116.13 //
+kāloditasaṅkalpavaśāt punar anyatayā jāyate | sāpi punar vilīyate | punar anyodeti saiva veti bhūyo bhūyo 'nusarantī saṃsāravṛttīs | svayam upaśamayya śāmyati | ittham anantā brahmakoṭayo 'smin brahmāṇḍe 'nyeṣu ca samatītā bhaviṣyanti | santi cetarā anantā yāsāṃ saṅkhyā na vidyata eva | 3.116.13 ||
 
-tatrāsyāṃ dṛṣṭau vartamānāyām īśvarād āgatya jīvo yathā jāyate yayā ca mucyate tac chṛṇu | brahmaṇo manaśśaktir utthitā purassthitām ākāśaśaktim avalambya tatrasthapavanānupātinī ghanasaṅkalpatvaṃ gacchati | tataḥ punaḥprāptabhūtatanmātrapañcakatām etyāntaḥkaraṇanāmnī satī sūkṣmā prakṛtir bhūtvā gaganapavanasamparkāt prāleyarūpatām upetya śālyoṣadhiṣu viśati | prāṇino garbhatāṃ vā gacchati | jāyate tasmāt | tataḥ puruṣas sampadyate | tena tu puruṣeṇa jātamātreṇaiva bālyāt prabhṛti vidyāgrahaṇaṃ kartavyaṃ | guravo 'nugantavyāḥ | tataḥ kramāt puṃsas taveva camatkṛtir jāyate | tvatsadṛśacittavṛtteḥ puruṣasya heyopādeyavicāra utpadyate | // 3.116.14 //
+tatrāsyāṃ dṛṣṭau vartamānāyām īśvarād āgatya jīvo yathā jāyate yayā ca mucyate tac chṛṇu | brahmaṇo manaśśaktir utthitā purassthitām ākāśaśaktim avalambya tatrasthapavanānupātinī ghanasaṅkalpatvaṃ gacchati | tataḥ punaḥprāptabhūtatanmātrapañcakatām etyāntaḥkaraṇanāmnī satī sūkṣmā prakṛtir bhūtvā gaganapavanasamparkāt prāleyarūpatām upetya śālyoṣadhiṣu viśati | prāṇino garbhatāṃ vā gacchati | jāyate tasmāt | tataḥ puruṣas sampadyate | tena tu puruṣeṇa jātamātreṇaiva bālyāt prabhṛti vidyāgrahaṇaṃ kartavyaṃ | guravo 'nugantavyāḥ | tataḥ kramāt puṃsas taveva camatkṛtir jāyate | tvatsadṛśacittavṛtteḥ puruṣasya heyopādeyavicāra utpadyate | 3.116.14 ||
 
-tādṛgvivekavati saṅkalitābhimāne puṃsi sthite vimalasattvamayāgryajātau saptātmikāvatarati kramaśaś śivāya cetaḥprakāśanakarī nanu yogabhūmiḥ | // 3.116.15 //
+tādṛgvivekavati saṅkalitābhimāne puṃsi sthite vimalasattvamayāgryajātau saptātmikāvatarati kramaśaś śivāya cetaḥprakāśanakarī nanu yogabhūmiḥ | 3.116.15 ||
 
 sāttvikajanmāvatāro nāma sargaḥ
 
@@ -23287,9 +23287,9 @@ cittābhāvapratipādanaṃ nāma sargaḥ
 
 vasiṣṭhaḥ:
 
-prathamaṃ jātamātreṇaiva puṃsā kiñcidvikacitabuddhinaiva satsaṅgamapareṇa bhavitavyam | anavaratapravāhāpatito 'yam avidyānadīnivahaś śamaśāstrasajjanasamparkād ṛte tarituṃ na śakyate | tena vivekavataḥ puruṣasya heyopādeyavicāra utpadyate | tenāsau śubhecchābhidhānāṃ vivekabhuvam āpatito bhavati | tato vivekavaśato vicāraṇayā samyagjñānenāsamyagvāsanāṃ tyajatas saṃsāravāsanāto manas tanutām eti | tena tanumānasīṃ nāma vivekabhūmim avatīrṇo bhavati | yadaiva yoginas samyagjñānodayas tadaiva sattvāpattiḥ | tadvaśād vāsanā tanutāṃ gatā yadā tadaivāsāv asakta ity ucyate | karmaphalena na badhyata iti | // 3.122.1 //
+prathamaṃ jātamātreṇaiva puṃsā kiñcidvikacitabuddhinaiva satsaṅgamapareṇa bhavitavyam | anavaratapravāhāpatito 'yam avidyānadīnivahaś śamaśāstrasajjanasamparkād ṛte tarituṃ na śakyate | tena vivekavataḥ puruṣasya heyopādeyavicāra utpadyate | tenāsau śubhecchābhidhānāṃ vivekabhuvam āpatito bhavati | tato vivekavaśato vicāraṇayā samyagjñānenāsamyagvāsanāṃ tyajatas saṃsāravāsanāto manas tanutām eti | tena tanumānasīṃ nāma vivekabhūmim avatīrṇo bhavati | yadaiva yoginas samyagjñānodayas tadaiva sattvāpattiḥ | tadvaśād vāsanā tanutāṃ gatā yadā tadaivāsāv asakta ity ucyate | karmaphalena na badhyata iti | 3.122.1 ||
 
-atha tāvad asāv asattve bhāvanātānavam abhyasyati | yāvat kurvann api vyavaharann api asatyeṣu saṃsāravastuṣu sthito 'pi | svātmany eva kṣīṇamanastvād abhyāsavaśād bāhyaṃ vastu kurvann api na karoti paśyann api na paśyati nālambate tam eva | tenātidhyāyati | tanuvāsanatvāc ca kevalam ardhasuptaprabuddha iva kartavyaṃ karoti na tu bhāvitamanaskaḥ | tena yogabhūmim abhāvanīm adhirūḍha ity antarlīnacittaḥ katicit saṃvatsarān abhyasya sarvathaiva kurvann api bāhyapadārthabhāvanāṃ tyajati | turyātmā bhavati | tato jīvanmukta ity ucyate | // 3.122.2 //
+atha tāvad asāv asattve bhāvanātānavam abhyasyati | yāvat kurvann api vyavaharann api asatyeṣu saṃsāravastuṣu sthito 'pi | svātmany eva kṣīṇamanastvād abhyāsavaśād bāhyaṃ vastu kurvann api na karoti paśyann api na paśyati nālambate tam eva | tenātidhyāyati | tanuvāsanatvāc ca kevalam ardhasuptaprabuddha iva kartavyaṃ karoti na tu bhāvitamanaskaḥ | tena yogabhūmim abhāvanīm adhirūḍha ity antarlīnacittaḥ katicit saṃvatsarān abhyasya sarvathaiva kurvann api bāhyapadārthabhāvanāṃ tyajati | turyātmā bhavati | tato jīvanmukta ity ucyate | 3.122.2 ||
 
 nābhinandati samprāptaṃ nāprāptam abhiśocati /  
 kevalaṃ vigatāśaṅkas samprāptam anuvartate // 3.122.3 //
@@ -28010,7 +28010,7 @@ dvitīyā kalpanaivāsti kācin netarathā kvacit // 4.19.8 //
 rāśer abhāvād anyasya bhāvābhāvāś śubhāśubhāḥ /  
 sṛṣṭayaḥ parikalpyante nātmanaivātha vātmani // 4.19.9 //
 
-yasmād ātmano vyatirikte vastuni siddhe sati tatrecchā pravartate | yatra svātmano vyatiriktaṃ na kiñcid api sambhavati tatrātmā kiṃ nāmābhivāñchatu | kim anusandadhātu | kim upaitu | ata idam īhitam idam anīhitam ity ātmānaṃ na spṛśanti vikalpāḥ | ato niricchatayāyam ātmā na kiñcid api karoti kartṛkaraṇakarmaṇām ekatvāt | na kvacit tiṣṭhaty ādhārādheyayor ekatvāt | na ca niricchasyātmano naiṣkarmyam abhimataṃ dvitīyāyāḥ kalpanāyā asambhavāt | tena rāma | // 4.19.10 //
+yasmād ātmano vyatirikte vastuni siddhe sati tatrecchā pravartate | yatra svātmano vyatiriktaṃ na kiñcid api sambhavati tatrātmā kiṃ nāmābhivāñchatu | kim anusandadhātu | kim upaitu | ata idam īhitam idam anīhitam ity ātmānaṃ na spṛśanti vikalpāḥ | ato niricchatayāyam ātmā na kiñcid api karoti kartṛkaraṇakarmaṇām ekatvāt | na kvacit tiṣṭhaty ādhārādheyayor ekatvāt | na ca niricchasyātmano naiṣkarmyam abhimataṃ dvitīyāyāḥ kalpanāyā asambhavāt | tena rāma | 4.19.10 ||
 
 nāsi rāmo na cārāmas tvam iyaṃ brahmasaṃsthitiḥ /  
 sarvadvandvavinirmuktaḥ kartā bhava gatajvaraḥ // 4.19.11 //
@@ -28029,13 +28029,13 @@ upadeśakaraṇaṃ nāma sargaḥ
 
 vasiṣṭhaḥ:
 
-evaṃ sthite tajjñānāṃ yad etat kartṛtvaṃ dṛśyate yāgādiṣu vadhādiṣu vā tad asat | na tu mūrkhāṇāṃ | // 4.20.1 //
+evaṃ sthite tajjñānāṃ yad etat kartṛtvaṃ dṛśyate yāgādiṣu vadhādiṣu vā tad asat | na tu mūrkhāṇāṃ | 4.20.1 ||
 
-yataḥ kartṛtvaṃ nāma kim ucyate | yo hy antarāsthayā manovṛtter niścaya upādeyatāpratyayo vāsanābhidhānas tat kartṛtvaśabdenocyate | // 4.20.2 //
+yataḥ kartṛtvaṃ nāma kim ucyate | yo hy antarāsthayā manovṛtter niścaya upādeyatāpratyayo vāsanābhidhānas tat kartṛtvaśabdenocyate | 4.20.2 ||
 
 ceṣṭāvaśāt tādṛkphalabhoktṛtvaṃ kartṛtvāt |  
 vāsanānurūpaṃ spandate puruṣas spandānurūpaṃ phalam anubhavati |  
-phalabhoktṛtvaṃ nāma kartṛteti siddhāntaḥ | // 4.20.3 //
+phalabhoktṛtvaṃ nāma kartṛteti siddhāntaḥ | 4.20.3 ||
 
 tathā ca |
 
@@ -28043,64 +28043,59 @@ kurvato 'kurvato vāpi svarge vā narake 'pi vā /
 yādṛgvāsanam etat syān manas tad anubhūyate // 4.20.4 //
 
 tasmād ajñātatattvānāṃ puṃsāṃ kurvatām akurvatāṃ ca kartṛtā |  
-na tu jñātatattvānām avāsanatvāt | // 4.20.5 //
+na tu jñātatattvānām avāsanatvāt | 4.20.5 ||
 
 jñātatattvo hi śithilībhūtavāsanaḥ kurvann api phalaṃ nānusandadhāti |  
 avayavaspandamātraṃ kevalaṃ karoty asaktabuddhiḥ |  
 samprāptam api phalam ātmaivedaṃ sarvam iti nānubhavati |  
 kena vyatiriktaṃ kim anubhūyate iti |  
-tena tattvajñaḥ kurvann api na kiñcid api karoti | // 4.20.6 //
+tena tattvajñaḥ kurvann api na kiñcid api karoti | 4.20.6 ||
 
-ajñas tv avayavaspandanam akurvann api sukhaduḥkhamohātmakaṃ sarvam eva karmaphalam anubhavati |  
-akurvann api karoti magnamanāḥ | // 4.20.7 //
+ajñas tv avayavaspandanam akurvann api sukhaduḥkhamohātmakaṃ sarvam eva karmaphalam anubhavati | akurvann api karoti magnamanāḥ | 4.20.7 ||
 
 mano yat karoti tat kṛtaṃ bhavati |  
 yan na karoti tan na kṛtaṃ bhavati |  
 ato mana eva kartṛ na dehaḥ |  
 cittād evāyaṃ saṃsāra āgataḥ |  
-cittamaya eva cittamātra eva sthita iti | // 4.20.8 //
+cittamaya eva cittamātra eva sthita iti | 4.20.8 ||
 
-jñaviṣayaṃ tu sarvam upaśāntam | abhūtvā naiveti | jña evehāstīti | ātmavatāṃ hi tan manaḥ paramam upaśamam āgataṃ mṛgatṛṣṇājalam iva varṣati jalade | himakaṇa iva caṇḍātape vilīnaṃ | turyadaśām upagataṃ sthitam | // 4.20.9 //
+jñaviṣayaṃ tu sarvam upaśāntam | abhūtvā naiveti | jña evehāstīti | ātmavatāṃ hi tan manaḥ paramam upaśamam āgataṃ mṛgatṛṣṇājalam iva varṣati jalade | himakaṇa iva caṇḍātape vilīnaṃ | turyadaśām upagataṃ sthitam | 4.20.9 ||
 
 nānando na nirānando na calaṃ nācalaṃ sthiram /  
 na san nāsan na caiteṣāṃ madhyaṃ jñamananaṃ viduḥ // 4.20.10 //
 
 na vāsanāmaye spandarase gaja iva palvale majjati tajjñaḥ |  
-mūrkhasya mano bhogabhūmim eva paśyati na sattattvam | // 4.20.11 //
+mūrkhasya mano bhogabhūmim eva paśyati na sattattvam | 4.20.11 ||
 
-tathā cāyam atrāparo dṛṣṭāntaḥ | akurvann api śvabhrapatanaṃ puruṣaś śayyāsanagato 'pi śvabhrapatanavāsanāvāsite cetasi śvabhrapatanaduḥkham anubhavati | aparas tu kurvann api śvabhrapatanaṃ paramam upaśamam upagatavati manasi śayyāsanasukham anubhavati | evam ekaśayyāsanagatayor ekaś śvabhrapatanasyākartā kartā sampannaḥ | dvitīyaś śvabhrapatanasya kartāpy akartā sampannaś cittavaśāt | tasmād yaccittas tanmayo bhavati puruṣa iti siddhāntaḥ | // 4.20.12 //
+tathā cāyam atrāparo dṛṣṭāntaḥ | akurvann api śvabhrapatanaṃ puruṣaś śayyāsanagato 'pi śvabhrapatanavāsanāvāsite cetasi śvabhrapatanaduḥkham anubhavati | aparas tu kurvann api śvabhrapatanaṃ paramam upaśamam upagatavati manasi śayyāsanasukham anubhavati | evam ekaśayyāsanagatayor ekaś śvabhrapatanasyākartā kartā sampannaḥ | dvitīyaś śvabhrapatanasya kartāpy akartā sampannaś cittavaśāt | tasmād yaccittas tanmayo bhavati puruṣa iti siddhāntaḥ | 4.20.12 ||
 
 tena tava kartur akartur vā nityam asaṃsaktaṃ bhavatu cetaḥ |  
 na tad astv ātmatattvavyatiriktaṃ yatra saṃsaktir bhāvyate |  
-yat kiñcid idaṃ jagad gataṃ tat sarvaṃ śuddhacittattvāvabhāsam evāvaihi | // 4.20.13 //
+yat kiñcid idaṃ jagad gataṃ tat sarvaṃ śuddhacittattvāvabhāsam evāvaihi | 4.20.13 ||
 
-evambhāvasya jñātajñeyasya puṃso nāyam ātmā sukhaduḥkhānāṃ gamya iti niścaye jāte | nātmano vyatiriktā ādhārādheyadṛṣṭayo vidyante iti niścaye jāte | nātmano vyatiriktā draṣṭṛdarśanadṛśyadṛśo dṛśyante iti niścaye jāte | nātmano vyatiriktam īhitam anīhitaṃ vāstīti niścaye jāte | nāhaṃ deha iti niścaye jāte | sarvapadārthayvatirikto vālāgrasahasrabhāgabhāgo 'ham iti niścaye jāte | yat kiñcid idaṃ tat sarvam aham eveti niścaye jāte | sarvatattvāvabhāsakas sarvagaś cijjyotir evāham iti niścaye jāte | nāhaṃ sukhaduḥkhānāṃ gamya iti niścaye jāte | vigatajvaratayā cittavṛtter līlayaiva tiṣṭhato vyavahāreṣu jñasya saṅkaṭeṣv asaṅkaṭeṣu muditaiva kevalaṃ jyotsneva bhuvanabhāgam alaṅkaroti na cintā | // 4.20.14 //
+evambhāvasya jñātajñeyasya puṃso nāyam ātmā sukhaduḥkhānāṃ gamya iti niścaye jāte | nātmano vyatiriktā ādhārādheyadṛṣṭayo vidyante iti niścaye jāte | nātmano vyatiriktā draṣṭṛdarśanadṛśyadṛśo dṛśyante iti niścaye jāte | nātmano vyatiriktam īhitam anīhitaṃ vāstīti niścaye jāte | nāhaṃ deha iti niścaye jāte | sarvapadārthayvatirikto vālāgrasahasrabhāgabhāgo 'ham iti niścaye jāte | yat kiñcid idaṃ tat sarvam aham eveti niścaye jāte | sarvatattvāvabhāsakas sarvagaś cijjyotir evāham iti niścaye jāte | nāhaṃ sukhaduḥkhānāṃ gamya iti niścaye jāte | vigatajvaratayā cittavṛtter līlayaiva tiṣṭhato vyavahāreṣu jñasya saṅkaṭeṣv asaṅkaṭeṣu muditaiva kevalaṃ jyotsneva bhuvanabhāgam alaṅkaroti na cintā | 4.20.14 ||
 
-tena jñaḥ kurvann apy akartā sampannaḥ | manaso 'lepakatvāt | nāsau pāṇipādādivikṣepasya yatnakṛtasyāpi karmaṇaḥ phalam anubhavati | // 4.20.15 //
+tena jñaḥ kurvann apy akartā sampannaḥ | manaso 'lepakatvāt | nāsau pāṇipādādivikṣepasya yatnakṛtasyāpi karmaṇaḥ phalam anubhavati | 4.20.15 ||
 
-etan manas sarvakarmaṇāṃ sarvehitānāṃ sarvabhāvānāṃ sarvalokānāṃ sarvagatīnāṃ bījaṃ | tasmin parihṛte sarvakarmāṇi parihṛtāni bhavanti | sarvaduḥkhāni kṣīyante | sarvānandās samupayānti | // 4.20.16 //
+etan manas sarvakarmaṇāṃ sarvehitānāṃ sarvabhāvānāṃ sarvalokānāṃ sarvagatīnāṃ bījaṃ | tasmin parihṛte sarvakarmāṇi parihṛtāni bhavanti | sarvaduḥkhāni kṣīyante | sarvānandās samupayānti | 4.20.16 ||
 
-mānasenāpi karmaṇā yatnakṛtenāpi jño nākramyate na vivaśīkriyate na rañjanām upaity avyatiriktatvāt | // 4.20.17 //
+mānasenāpi karmaṇā yatnakṛtenāpi jño nākramyate na vivaśīkriyate na rañjanām upaity avyatiriktatvāt | 4.20.17 ||
 
-yathā bālo manasā nagarasya nirmāṇaṃ nirmathanaṃ ca kurvan nagare nirmāṇaṃ manaskṛtam akṛtam eva līlayānubhavati nopādeyatayā | sukham akṛtrimam idam iti paśyati | nagaranirmathanaṃ ca manaskṛtam akṛtam iva paśyan duḥkham api līlayānubhavann api na duḥkham iti paśyati | evam asau paramārthajñaḥ kurvann api na lipyate eveti | // 4.20.18 //
+yathā bālo manasā nagarasya nirmāṇaṃ nirmathanaṃ ca kurvan nagare nirmāṇaṃ manaskṛtam akṛtam eva līlayānubhavati nopādeyatayā | sukham akṛtrimam idam iti paśyati | nagaranirmathanaṃ ca manaskṛtam akṛtam iva paśyan duḥkham api līlayānubhavann api na duḥkham iti paśyati | evam asau paramārthajñaḥ kurvann api na lipyate eveti | 4.20.18 ||
 
 sarvabhāveṣūpādeyatāyāṃ kṣīyamāṇāyāṃ jagati kiṃ kāraṇaṃ duḥkhasya |  
 na copādeyaṃ kiñcid api sambhavati yad avināśi vyatiriktaṃ vātmanaḥ |  
-tasmād ayam ātmā kartāpy akartā bhoktāpy abhoktā tattvataḥ | // 4.20.19 //
+tasmād ayam ātmā kartāpy akartā bhoktāpy abhoktā tattvataḥ | 4.20.19 ||
 
 yad etat kartṛtvaṃ bhoktṛtvaṃ cāsyādhyāropyate |  
 avaśyakaṃ tad asamyagdarśanamohāt na vastuta iti |  
 yathābhūtavastuvicāraṇāt kartṛtvabhoktṛtve na staḥ |  
-indriyendriyārthadveṣābhilāṣādikā dṛṣṭayas taddṛṣṭīnāṃ dṛśyante nātaddṛṣṭīnām | // 4.20.20 //
+indriyendriyārthadveṣābhilāṣādikā dṛṣṭayas taddṛṣṭīnāṃ dṛśyante nātaddṛṣṭīnām | 4.20.20 ||
 
 na mokṣo 'sti na saṃsāras tv asaktamanasām iha /  
 saṃsaktamanasāṃ tv antas sarvam asti yathāsthitam // 4.20.21 //
 
-jñasya kevalam ātmatattvam evollasati |  
-na dvitvaikatvādisiddhe dvitvaikatve karoti |  
-sattvāsattve ca na dve karoti |  
-śaktijālād abhinnāṃ sarvaśaktitāṃ ca darśayati |  
-tasmāt | // 4.20.22 //
+jñasya kevalam ātmatattvam evollasati | na dvitvaikatvādisiddhe dvitvaikatve karoti | sattvāsattve ca na dve karoti | śaktijālād abhinnāṃ sarvaśaktitāṃ ca darśayati | tasmāt | 4.20.22 ||
 
 na bandho 'sti na mokṣo 'sti na badhyo 'sti na bandhanaḥ /  
 aprabodhād idaṃ duḥkhaṃ prabodhāt pravilīyate // 4.20.23 //
@@ -28114,16 +28109,13 @@ upadeśakaraṇaṃ nāma sargaḥ
 
 rāmaḥ:
 
-bhagavann evaṃguṇaviśiṣṭe pare brahmaṇy eva vidyamāne kuta evāvidyācitrarūpāyās sṛṣṭer āgama iti kathaya mahātman | // 4.21.1 //
+bhagavann evaṃguṇaviśiṣṭe pare brahmaṇy eva vidyamāne kuta evāvidyācitrarūpāyās sṛṣṭer āgama iti kathaya mahātman | 4.21.1 ||
 
 vasiṣṭhaḥ:
 
-rājaputra brahmatattvam evedam āvartate |  
-yasmāt sarvaśakti tat tasmāt sarvaśaktayo brahmaṇi dṛśyante |  
-sattvam asattvaṃ dvitvam ekatvam ādyatvam antatvam iti |  
-tataś ca nānyat | // 4.21.2 //
+rājaputra brahmatattvam evedam āvartate | yasmāt sarvaśakti tat tasmāt sarvaśaktayo brahmaṇi dṛśyante | sattvam asattvaṃ dvitvam ekatvam ādyatvam antatvam iti | tataś ca nānyat | 4.21.2 ||
 
-yathā jalarāśau jalarāśaya ullāsapratyullāsair nānākāratāṃ darśayantaḥ prakaṭatāṃ gacchanti | tathā cidghana eva cidghanaś citaṃ cinvānas sarvāś śaktīḥ karmamayīr vāṅmayīr manomayīś cinoti bibharti janayati kṣapayati ceti | // 4.21.3 //
+yathā jalarāśau jalarāśaya ullāsapratyullāsair nānākāratāṃ darśayantaḥ prakaṭatāṃ gacchanti | tathā cidghana eva cidghanaś citaṃ cinvānas sarvāś śaktīḥ karmamayīr vāṅmayīr manomayīś cinoti bibharti janayati kṣapayati ceti | 4.21.3 ||
 
 sarveṣām eva jīvānāṃ sarvāsām abhito dṛśām /  
 samagrāṇāṃ padārthānām utpattir brahmaṇo 'niśam // 4.21.4 //
@@ -28136,11 +28128,11 @@ rāmaḥ:
 bhagavaṃs tavātigahaneyaṃ vacanavyaktiḥ |  
 na khalu vākyārtham avagacchāmi |  
 kva kilātītamanaṣṣaṣṭhendriyavṛtti brahmatattvaṃ |  
-kva bhaṅgureyaṃ tajjā padārthaśrīr iti vacanaracanā | // 4.21.6 //
+kva bhaṅgureyaṃ tajjā padārthaśrīr iti vacanaracanā | 4.21.6 ||
 
-yadi cāyam ārambho brahmaṇa āpatitas tad anena tatsadṛśenaiva bhavitavyam | yo yasmāj jāyate sa tatsadṛśo bhavati | yathā puruṣaḥ puruṣāt | dīpād dīpaḥ | sasyāt sasyam | ato nirvikārād yad āgataṃ nirvikāreṇaiva tena bhavitavyam | athedaṃ vyatiriktaṃ ced ātmanas tan niṣkalaṅkasya kuta iyaṃ kalaṅkāpattiḥ | // 4.21.7 //
+yadi cāyam ārambho brahmaṇa āpatitas tad anena tatsadṛśenaiva bhavitavyam | yo yasmāj jāyate sa tatsadṛśo bhavati | yathā puruṣaḥ puruṣāt | dīpād dīpaḥ | sasyāt sasyam | ato nirvikārād yad āgataṃ nirvikāreṇaiva tena bhavitavyam | athedaṃ vyatiriktaṃ ced ātmanas tan niṣkalaṅkasya kuta iyaṃ kalaṅkāpattiḥ | 4.21.7 ||
 
-ity ākarṇya bhagavān brahmarṣir uvāca | // 4.21.8 //
+ity ākarṇya bhagavān brahmarṣir uvāca | 4.21.8 ||
 
 vasiṣṭhaḥ:
 
@@ -28192,18 +28184,18 @@ vasiṣṭhaḥ:
 kalaṅkakalanā brahmaṇy asti nāstīti rāghava /  
 siddhāntakāle vaktavyaṃ svayaṃ jñāsyasi vānagha // 4.21.22 //
 
-brahma tu sarvaśakti sarvavyāpi sarvagataṃ sarvehaṃ sarvaṃ ceti | // 4.21.23 //
+brahma tu sarvaśakti sarvavyāpi sarvagataṃ sarvehaṃ sarvaṃ ceti | 4.21.23 ||
 
-yathendrajālinaḥ paśyasi vicitrarūpāḥ kriyā janayatas sad asattāṃ nayanti | asac ca sattāṃ nayanti te | tathaivātmā | na māyāmayo 'pi māyāmaya iva | paramaindrajāliko ghaṭaṃ paṭaṃ karoti | śakaṭam avaṭaṃ karoti | upale latām utpādayati | meroḥ kanakataṭe nandanam iva | // 4.21.24 //
+yathendrajālinaḥ paśyasi vicitrarūpāḥ kriyā janayatas sad asattāṃ nayanti | asac ca sattāṃ nayanti te | tathaivātmā | na māyāmayo 'pi māyāmaya iva | paramaindrajāliko ghaṭaṃ paṭaṃ karoti | śakaṭam avaṭaṃ karoti | upale latām utpādayati | meroḥ kanakataṭe nandanam iva | 4.21.24 ||
 
-latāyām upalam utpādayati | kalpapādapeṣu ratnastabakam iva | vyomni kānanam adhyāropayati | gāndharvam udyānam iva | kānanaṃ gaganatāṃ nayati | naṣṭacchāyaṃ janam iva | vyoma dharātalaṃ nayati | gandharvanagararājagṛhavipulājiram iva | bhūtale vyoma niveśayati | ratnakuṭṭimeṣv ākāśapratibimbam iva | // 4.21.25 //
+latāyām upalam utpādayati | kalpapādapeṣu ratnastabakam iva | vyomni kānanam adhyāropayati | gāndharvam udyānam iva | kānanaṃ gaganatāṃ nayati | naṣṭacchāyaṃ janam iva | vyoma dharātalaṃ nayati | gandharvanagararājagṛhavipulājiram iva | bhūtale vyoma niveśayati | ratnakuṭṭimeṣv ākāśapratibimbam iva | 4.21.25 ||
 
 kiṃ tad asti jagati babhūva bhaviṣyati vā yad īśvaro 'vyaktarūpo 'pi cittatām upetya na darśayati |  
-sarvam eva sarvathā sarvatra sarvadā sambhavaty eva | // 4.21.26 //
+sarvam eva sarvathā sarvatra sarvadā sambhavaty eva | 4.21.26 ||
 
 ekam eveha vastu vidyate iti |  
 tasmād dharṣāmarṣavismayānāṃ ka ivāvasaro rāma |  
-samatayaiva satataṃ matimatā sthātavyam | // 4.21.27 //
+samatayaiva satataṃ matimatā sthātavyam | 4.21.27 ||
 
 smayavismayasammohaharṣāmarṣavikāritām /  
 samatācalitas tajjño na kadācana gacchati // 4.21.28 //
@@ -28211,11 +28203,11 @@ samatācalitas tajjño na kadācana gacchati // 4.21.28 //
 aparyavasānadeśakālavati citrā hi jagati yuktayo dṛśyante |  
 etāś ca yuktīr nāsāv ātmā yatnena racayati |  
 na hi samudraḥ prayatnena taraṅgaracanāṃ karoti |  
-na cotpannās tiraskaroti sāgara iva vīcīḥ | // 4.21.29 //
+na cotpannās tiraskaroti sāgara iva vīcīḥ | 4.21.29 ||
 
-kiṃ tarhi kṣīra iva ghṛtaṃ | ghaṭa ivāṇavaḥ | paṭa iva tantavaḥ | vaṭā iva vaṭadhānāyām ātmany eva sthitā etāś śaktayaḥ prakaṭatām āgatā hriyante 'viratam eva taraṅgavat | // 4.21.30 //
+kiṃ tarhi kṣīra iva ghṛtaṃ | ghaṭa ivāṇavaḥ | paṭa iva tantavaḥ | vaṭā iva vaṭadhānāyām ātmany eva sthitā etāś śaktayaḥ prakaṭatām āgatā hriyante 'viratam eva taraṅgavat | 4.21.30 ||
 
-nātra kaścit kartā na bhoktā na vināśayiteti | kevalam ātmatattve sākṣiṇi nirāmaye samatayātmani nityam akṣubdhaṃ tiṣṭhati saty evaṃ sampadyate | // 4.21.31 //
+nātra kaścit kartā na bhoktā na vināśayiteti | kevalam ātmatattve sākṣiṇi nirāmaye samatayātmani nityam akṣubdhaṃ tiṣṭhati saty evaṃ sampadyate | 4.21.31 ||
 
 sati dīpa ivālokas saty arka iva vāsaraḥ /  
 sati puṣpa ivāmodas svatas sampadyate jagat // 4.21.32 //
@@ -28224,12 +28216,12 @@ sati puṣpa ivāmodas svatas sampadyate jagat // 4.21.32 //
 spandas samīraṇasyeva na san nāsad iva sthitam // 4.21.33 //
 
 na kāsāñcid eva jāgatīnāṃ dṛṣṭīnāṃ paramārthato bhagavān bhūtavinaṣṭānāṃ punaḥkartā kṛtānāṃ vā vināśayitā |  
-kevalaṃ kadācit prakaṭāḥ kadācid alpaprakaṭāḥ kadācid atiprakaṭā vana iva kusumarāśayaḥ | // 4.21.34 //
+kevalaṃ kadācit prakaṭāḥ kadācid alpaprakaṭāḥ kadācid atiprakaṭā vana iva kusumarāśayaḥ | 4.21.34 ||
 
 naśyatīha hi tad vastu nātmabhūtaṃ yad ātmanaḥ /  
 kathaṃ naśyati tad vastu svātmabhūtaṃ yad ātmanaḥ // 4.21.35 //
 
-tasmād asamyagjñānavaśād brahmaṇas sarvapadārthānām āgamaḥ | avatīrṇānāṃ ca teṣām avataraṇasamakālam evāvidyodeti | tayājñānaṃ dṛdhatām eti | tad ataś śatasahasraskandho vicitraśubhāśubhavalito bhuvanabhūriśākhas sphāratām eti saṃsāradrumaḥ | // 4.21.36 //
+tasmād asamyagjñānavaśād brahmaṇas sarvapadārthānām āgamaḥ | avatīrṇānāṃ ca teṣām avataraṇasamakālam evāvidyodeti | tayājñānaṃ dṛdhatām eti | tad ataś śatasahasraskandho vicitraśubhāśubhavalito bhuvanabhūriśākhas sphāratām eti saṃsāradrumaḥ | 4.21.36 ||
 
 āśāmañjaritākṛtiṃ vivalitaṃ duḥkhāhibhir dāruṇair bhogaiḥ pallavitaṃ jarākusumitaṃ tṛṣṇālatābhāsuram /  
 saṃsāraṃ viṣavṛkṣam ātmanigaḍaṃ chittvā vivekāsinā muktas tvaṃ vihareha vāraṇapatis stambhād ivonmocitaḥ // 4.21.37 //
@@ -73217,16 +73209,16 @@ punaẖ kasya kathaṃ sargasaṃvittir upajāyate // 6.218.3 //
 
 vasiṣṭhaḥ:
 
-mahāpralayaparyante kṣitijalapavanahutāśākāśāśeṣavināśe ābrahmasthāvarānteṣu bhūteṣu muktau pariṇateṣu bhūyo yathedaṃ jagad anubhūyate tathā śṛṇu | // 6.218.4 //
+mahāpralayaparyante kṣitijalapavanahutāśākāśāśeṣavināśe ābrahmasthāvarānteṣu bhūteṣu muktau pariṇateṣu bhūyo yathedaṃ jagad anubhūyate tathā śṛṇu | 6.218.4 ||
 
-avyapadeśyaṃ yat paramārthaghanaṃ brahma cinmātram ity ācakṣate munayaḥ tasya hṛdayam idaṃ jagat | tasmād avyatiriktam eva | sa eva ca devaḥ | tad ātmīyaṃ hṛdayaṃ svabhāvaṃ jagad ity avagacchatīva | vinodenaiva na tu vāstavena rūpeṇa jagad iti kiñcid upalabhāmahe vicārayantaḥ | // 6.218.5 //
+avyapadeśyaṃ yat paramārthaghanaṃ brahma cinmātram ity ācakṣate munayaḥ tasya hṛdayam idaṃ jagat | tasmād avyatiriktam eva | sa eva ca devaḥ | tad ātmīyaṃ hṛdayaṃ svabhāvaṃ jagad ity avagacchatīva | vinodenaiva na tu vāstavena rūpeṇa jagad iti kiñcid upalabhāmahe vicārayantaḥ | 6.218.5 ||
 
-tasmāt kim iva naśyati kim iva jāyate | yathā paramakāraṇam avināśi tathā taddhṛdayam avināśy eva | mahākalpādayaś ca tadavayavā eva | aparijñānamātram atra kevalaṃ khedāyaiva | tad api prekṣyamānaṃ na labhyate eva | // 6.218.6 //
+tasmāt kim iva naśyati kim iva jāyate | yathā paramakāraṇam avināśi tathā taddhṛdayam avināśy eva | mahākalpādayaś ca tadavayavā eva | aparijñānamātram atra kevalaṃ khedāyaiva | tad api prekṣyamānaṃ na labhyate eva | 6.218.6 ||
 
 tasmān na kasyacit kiñcit kadācin naśyati kvacit /  
 na caiva jāyate brahma śāntaṃ dṛśyam ajaṃ sthitam // 6.218.7 //
 
-ākāśaparamāṇusahasrāṃśamātre 'pi yā śuddhā cinmātrasattā vidyate | // 6.218.8 //
+ākāśaparamāṇusahasrāṃśamātre 'pi yā śuddhā cinmātrasattā vidyate | 6.218.8 ||
 
 vapur jagad idaṃ tasyā nanu nāma mahāciteḥ /  
 kathaṃ naśyaty anaṣṭāyāṃ tasyāṃ sā ca na naśyati // 6.218.9 //
@@ -73237,14 +73229,14 @@ vyomātmaiva tathaivādisargāt prabhṛti bhāsate // 6.218.10 //
 cidvyomāvayavas sargas sargasyaitā daśāḥ kṣayāḥ /  
 udayāś ceti khaṃ sarvaṃ kiṃ nāśi kim anāśi vā // 6.218.11 //
 
-eṣā hi paramasaṃvid acchedyādāhyāśoṣyākledyātadvidām adṛśyā | tasyā yad dhṛdayaṃ tat tad eva bhavati | yathāsau na jāyate na naśyati tathaitadantarvartī jagadādyanubhavo na jāyate na naśyaty eveti | // 6.218.12 //
+eṣā hi paramasaṃvid acchedyādāhyāśoṣyākledyātadvidām adṛśyā | tasyā yad dhṛdayaṃ tat tad eva bhavati | yathāsau na jāyate na naśyati tathaitadantarvartī jagadādyanubhavo na jāyate na naśyaty eveti | 6.218.12 ||
 
-kevalaṃ smaraṇavismaraṇavaśena svabhāvarūpeṇānubhavānanubhavau kalpayatīva | // 6.218.13 //
+kevalaṃ smaraṇavismaraṇavaśena svabhāvarūpeṇānubhavānanubhavau kalpayatīva | 6.218.13 ||
 
 yad yad yadātmakaṃ tattvaṃ tad vināśaṃ vinākṣayi /  
 tasmād brahmātmakaṃ dṛśyaṃ viddhi brahmavad akṣayam // 6.218.14 //
 
-mahāpralayās tadavayavā eva | // 6.218.15 //
+mahāpralayās tadavayavā eva | 6.218.15 ||
 
 cinmātre parame vyomni kuta eva bhavābhavau /  
 kuto bhāvavikārādiẖ kathaṃ vyomni nirākṛtau // 6.218.16 //
@@ -73255,12 +73247,12 @@ brahmātmakatayaivāsmin saṃvidbrahmaṇi saṃsthitam // 6.218.17 //
 nirākṛty acchacinmātraṃ dṛśyaṃ saṅkalpya tadvaśam /  
 yāti yenaiva ghaṭito yakṣas taṃ ghaṭṭayet kila // 6.218.18 //
 
-yathāvayavino vṛkṣasya viṭapaphalapallavapuṣpādayo 'vayavās tathā paramārthaghanasyākāśād apy accharūpasyāvyapadeśyasya pralayamahāpralayanāśodbhedābhāvabhāvasukhaduẖkhajananamaraṇasākāratvanirākāratvādayo 'vayavāḥ | yathā cāsāv avayavy anāśo 'vyapadeśyaś ca tathaiva te iti | // 6.218.19 //
+yathāvayavino vṛkṣasya viṭapaphalapallavapuṣpādayo 'vayavās tathā paramārthaghanasyākāśād apy accharūpasyāvyapadeśyasya pralayamahāpralayanāśodbhedābhāvabhāvasukhaduẖkhajananamaraṇasākāratvanirākāratvādayo 'vayavāḥ | yathā cāsāv avayavy anāśo 'vyapadeśyaś ca tathaiva te iti | 6.218.19 ||
 
 avayavāvayavinor dṛśyayor vāpy adṛśyayoḥ /  
 ekātmanor eva sadā na bhedo 'sti kadācana // 6.218.20 //
 
-te hi tasya svātmarūpād avyatiriktāḥ | yathā taroẖ kvacin mūlaṃ tathā paramārthaghanasya kvacic cittvam | kvacit sargastambhaḥ kvacil lokāntaraviṭapāẖ kvacid vyavasthāśākhāẖ kvacit padārthapallavāḥ kvacit prakāśakusumaṃ kvacid andhakārakārṣṇyaṃ kvacin nabhaẖkoṭaraṃ kvacit pralayagulmāẖ kvacin mahāpralayagulphāḥ kvacid dhariharādigucchakāni kvacij jāḍyatvak | evam anākāraṃ vyomarūpam eva aṃvidātmani brahmaṇi brahmasadṛśaṃ svabhāvād avyatiriktam evaitat sthitam | // 6.218.21 //
+te hi tasya svātmarūpād avyatiriktāḥ | yathā taroẖ kvacin mūlaṃ tathā paramārthaghanasya kvacic cittvam | kvacit sargastambhaḥ kvacil lokāntaraviṭapāẖ kvacid vyavasthāśākhāẖ kvacit padārthapallavāḥ kvacit prakāśakusumaṃ kvacid andhakārakārṣṇyaṃ kvacin nabhaẖkoṭaraṃ kvacit pralayagulmāẖ kvacin mahāpralayagulphāḥ kvacid dhariharādigucchakāni kvacij jāḍyatvak | evam anākāraṃ vyomarūpam eva aṃvidātmani brahmaṇi brahmasadṛśaṃ svabhāvād avyatiriktam evaitat sthitam | 6.218.21 ||
 
 ito bhāva ito 'bhāva itas sarga itaẖ kṣayaḥ /  
 svabhāvam evānubhavad iti brahmācalaṃ sthitam // 6.218.22 //

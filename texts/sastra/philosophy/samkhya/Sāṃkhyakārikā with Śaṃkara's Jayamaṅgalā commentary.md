@@ -244,7 +244,7 @@ liṅgaṃ vyaktam, aliṅgamavyaktam / puruṣo 'pyaliṅgaḥ / na kiṃcidane
 sāvayavaṃ vyaktam, niravayavamavyaktam / puruṣo 'pi niravayavaḥ śabdādibhirayuktatvāt /  
 paratantraṃ vyaktam, svatantramavyaktam / puruṣo 'pi svatantraḥ, kutaścidanutpannatvāt //
 
-dvitīyasyā āryāyā artho yojyatetriguṇaṃ vyaktamavyaktaṃ ca / nirguṇaḥ puruṣaḥ, guṇānāṃ tatrābhāvāt //
+dvitīyasyā āryāyā artho yojyate- triguṇaṃ vyaktamavyaktaṃ ca / nirguṇaḥ puruṣaḥ, guṇānāṃ tatrābhāvāt //
 
 aviveki vyaktamavyaktaṃ ca / vivekī puruṣaścetanatvāt / vivikto vā nirguṇatvāt //
 
@@ -325,7 +325,7 @@ asmin vyākhyāne 'kāryatastadupalabdhermahadādi tacca kāryam'; ityanenaiva s
 
 'avibhāgādvaiśvarūpyasya'; iti / na vidyate vibhāgo 'syetyavibhāgaḥ / avibhaktādityarthaḥ / tasmādvaiśvarūpyasyopalabdheriti śeṣaḥ / iha loke 'vibhaktādekasmādikṣudravyādrasaphāṇitaguḍakhaṇḍaśarkarādivaiśvarūpyaṃ nānātvaṃ dṛśyate, tathaikasmāddugdhāddadhimastunavanītaghṛtādivaiśvarūpyamupalabhyate / evamādhyātmikānāṃ bāhyānāṃ ca vaiśvarūpyam / tasmādeṣāmavibhaktenaiva bhavitavyamiti sāmānyatodṛṣṭam //
 
-anyastvāha- 'avibhāge vaiśvarūpyasya'; iti / avibhāgo layaḥ, vaiśvarūpyaṃ jagat nānārūpatvāt / pralayakāle vaiśvarūpyaṃ kva līyate sthityutpattipralayājjagata iti / na ceśvare layanaṃ sambhavati, tasya nirguṇatvenābhyupagamāt / tasmādanyathānupapattyāsti tadekamiti / tathā cāhuḥpradhānādānupūrvyeṇa sṛṣṭirlokasya saṃsaraḥ / pra....prātilomyena punastatraiva sañcaraḥ // iti // 15 //
+anyastvāha- 'avibhāge vaiśvarūpyasya'; iti / avibhāgo layaḥ, vaiśvarūpyaṃ jagat nānārūpatvāt / pralayakāle vaiśvarūpyaṃ kva līyate sthityutpattipralayājjagata iti / na ceśvare layanaṃ sambhavati, tasya nirguṇatvenābhyupagamāt / tasmādanyathānupapattyāsti tadekamiti / tathā cāhuḥ- pradhānādānupūrvyeṇa sṛṣṭirlokasya saṃsaraḥ / pra....prātilomyena punastatraiva sañcaraḥ // iti // 15 //
 
 kārikā 16
 
@@ -988,7 +988,7 @@ nāsau tāmityāha - '; guṇavatyaguṇasya sataḥ'; iti / guṇasattvātprak�
 
 kārikā 61
 
-tathāhi - guṇānāṃ sāmyāvasthā prakṛtiḥ / kutaśca sā na sarvātmanā '; 'tmānaṃ prakāśayati, pumānapi na sarvathā paśyati ? tathā cāhuḥguṇānāṃ paramaṃ rūpaṃ na dṛṣṭipathamṛcchati / yattu dṛṣṭipathaṃ prāptaṃ tanmāyāvastu tucchakam // iti / atrāha -
+tathāhi - guṇānāṃ sāmyāvasthā prakṛtiḥ / kutaśca sā na sarvātmanā '; 'tmānaṃ prakāśayati, pumānapi na sarvathā paśyati ? tathā cāhuḥ- guṇānāṃ paramaṃ rūpaṃ na dṛṣṭipathamṛcchati / yattu dṛṣṭipathaṃ prāptaṃ tanmāyāvastu tucchakam // iti / atrāha -
 
 **prakṛteḥ sukumārataraṃ na kiñcidastīti me matirbhavati /**  
 **yā dṛṣṭāsmīti punarna darśanamupaiti puruṣasya // 61 //**

@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_viSNusmRti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml
+source_edition: V. Krishnamacharya Viṣṇusmṛti with the commentary of Keśavavaijayantī of Nandapaṇḍita Madras The Adyar Library and Research Centre 2 The Adyar Library Series 93,1-2
 contributors:
 - 'data entry: I. Shima'
 - 'contribution to GRETIL: I. Shima'
@@ -3234,7 +3235,7 @@ aśṛtaṃ śrapyamāṇaṃ śṛtaṃ cābhimantrayet || 48.4 ||[^1427]
 śrapyamāṇe rakṣāṃ kuryāt || 48.5 ||[^1428]
 
 brahmā devānāṃ padavīḥ kavīnām ṛṣir viprāṇāṃ mahiṣo mṛgāṇām  
-śyeno gṛdhrāṇāṃ svadhitir vanānāṃ somaḥ pavitram atyeti rebhan //
+śyeno gṛdhrāṇāṃ svadhitir vanānāṃ somaḥ pavitram atyeti rebhan // 48.6 //
 
 iti darbhān badhnāti || 48.6 ||[^1429][^1430]
 

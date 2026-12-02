@@ -1,5 +1,5 @@
 ---
-title: Prāṇābharaṇa with autoentary
+title: Prāṇābharaṇa with auto-commentary
 category: Poetry / Kavya
 section: Poetry / Kavya
 buddhist: false
@@ -19,7 +19,7 @@ keywords:
 - Sanskrit -- Poetry -- Kāvya
 ---
 
-# Prāṇābharaṇa with autoentary
+# Prāṇābharaṇa with auto-commentary
 
 paṇḍitarājaśrījagannāthaviracitaṃ prāṇābharaṇam / tatkṛtayaiva ṭippaṇyā sametam /
 

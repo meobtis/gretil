@@ -416,9 +416,9 @@ Additions based on Jens-Uwe Hartmann: "Drei weitere Fragmente aus dem Yogalehrbu
 
 1\. H. 150/84 (Or.15002/28): 4,3 x 9,9; Yogalehrbuch, 1. Kapitel (Übung der Häßlichkeiten, *aśubhaprayoga*); dazu H. 150/76
 
-V1 prahāya sa c*a* vitarkarahito vrajati saddham\* parivartya ca t*a* .. + + caturdhyānarasam ādāya svamāśraye praveśayati \&ordm; .ri + + tiṃ ca tato lal*ā*ṭāt p*r*avāho ḥnirgacchatiḥ dvītīyo nābhy*ā*ḥ miśritvā s*th*i*tim ā*​**p**​***ū***​**ra**yati \&ordm; lalāṭāt pūrvaṃ vicchidyat*e* tato nābhy*āḥ* \&ordm; samudrapa*ryantaṃ*
+V1 prahāya sa c*a* vitarkarahito vrajati saddham\* parivartya ca t*a* .. + + caturdhyānarasam ādāya svamāśraye praveśayati º .ri + + tiṃ ca tato lal*ā*ṭāt p*r*avāho ḥnirgacchatiḥ dvītīyo nābhy*ā*ḥ miśritvā s*th*i*tim ā*​**p**​***ū***​**ra**yati º lalāṭāt pūrvaṃ vicchidyat*e* tato nābhy*āḥ* º samudrapa*ryantaṃ*
 
-R(29)1 *pṛthi*​**vī**​*ṃ* spharitvā ānābheś ca sthitinimagnām āśrayaṃ + + + ni \&ordm; tataḥ paripakāntād yā sthiti praveśayati \&ordm; *etad u*​**tpā**dasthitivyutthānakauśalam\* sthityupari cittasaṃ*vegā*​**rthaṃ** mara*ṇa*saṃjñābhāvanā aṃgārārāśinimagnaṃ kṛtsnaṃ sa*surāsuralokaṃ paśyati*
+R(29)1 *pṛthi*​**vī**​*ṃ* spharitvā ānābheś ca sthitinimagnām āśrayaṃ + + + ni º tataḥ paripakāntād yā sthiti praveśayati º *etad u*​**tpā**dasthitivyutthānakauśalam\* sthityupari cittasaṃ*vegā*​**rthaṃ** mara*ṇa*saṃjñābhāvanā aṃgārārāśinimagnaṃ kṛtsnaṃ sa*surāsuralokaṃ paśyati*
 
 2\. Or.15003/257 /// *avāśyāyabi*ndun iva spandamā*naṃ paśyati* /// {YL 131R3} /// *tadadhi*rūḍhāṃś ca buddhāṃ p*a*śy*ati* /// {YL 131R4} /// + .. paśyati a .. /// {Lücke in YL} /// + *sa* ca r*a*tn*a*vṛkṣ*aḥ* /// {YL 131R5} /// + + .. ta .. + + ///
 

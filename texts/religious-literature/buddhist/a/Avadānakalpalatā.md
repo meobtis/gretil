@@ -9,6 +9,7 @@ gretil_id: sa_kSemendra-avadAnakalpalatA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemendra-avadAnakalpalatA.xml
 author: Kṣemendra
 source_edition: 'P.L. Vaidya. Avadāna-kalpalatā, 2 vols. Darbhanga: Mithila Institute, 1959 (Buddhist Sanskrit Texts, 22)'
+content_note: The file holds pallavas 1–48 only, although the source description names both volumes of Vaidya's edition.
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -6601,7 +6602,8 @@ saṃsaktajāṅyaṃ hṛdayaṃ nṛpāṇāṃ kurvanti hārā haricandanārd
 viyogarogānugatā vibhūtiḥ kāntāh kṣaṇāntā viraso vilāsaḥ /  
 yasminnapāyaḥ satatānuśāyī sa kasya bhogaḥ subhagopayogaḥ // 22.42 //
 
-jāḍyaṃ sajṛmbhaṃ janayatyajasraṃ tanoti tṛṣṇābhramamohamūrcchāḥ karotyasahyaṃ sarasatvameva bhogopabhogaḥ prasabhaprayogaḥ // 22.43 //
+jāḍyaṃ sajṛmbhaṃ janayatyajasraṃ tanoti tṛṣṇābhramamohamūrcchāḥ  
+karotyasahyaṃ sarasatvameva bhogopabhogaḥ prasabhaprayogaḥ // 22.43 //
 
 yadā sukhaśrīrnavacandralekhā prabhātapuṣpāṇyapi yaivanāṇi /  
 karmormimālāgrahaṇaṃ śarītaṃ tadā mamāyaṃ gamito 'nurāgaḥ // 22.44 //
@@ -6738,7 +6740,8 @@ prītyā tamādāya tataḥ sahaiva svarājadhānīmagamat kṛtajñah // 22.87 
 tatrāsya jīvaprada ityudantasaṃtoṣa saṃpūritacittavṛttiḥ /  
 rājyārdhadānābhimukhaḥ sa tasthau cittānuvṛttasya kimasya deyam // 22.88 //
 
-rājyārdhadānaprasṛte 'tha tasmin nācintayat sundarakaḥ kṛpāyām bhadrāṃ vinā rājyasukhena kiṃ me dhanyo hi tatprītisudhābhiṣiktaḥ // 22.89 //
+rājyārdhadānaprasṛte 'tha tasmin nācintayat sundarakaḥ kṛpāyām  
+bhadrāṃ vinā rājyasukhena kiṃ me dhanyo hi tatprītisudhābhiṣiktaḥ // 22.89 //
 
 mahmaṃ na rājyādyapi rocate 'rdhamakhaṇḍitālpāpi hi śobhate śrīḥ /  
 ekārthayoge hi sadā vivādaḥ dvayorhi bhogaiḥ kalireva mūrtaḥ // 22.90 //

@@ -7,8 +7,9 @@ script: iast
 language: sa
 gretil_id: sa_paippalAdasaMhitA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paippalAdasaMhitA.xml
+source_edition: 'Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume One, Consisting of the first fifteen Kāṇḍas Calcutta The Asiatic Society | Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume Two, Consisting of the sixteenth Kāṇḍa Calcutta The Asiatic Society | Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume three, consisting of the Seventeenth and Eighteenth Kāṇḍas Calcutta The Asiatic Society | Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda.Volume Four, Consisting of the nineteenth and twentieth Kāṇḍas Calcutta The Asiatic Society | Durgamohan Bhattacharyya Paippalāda Saṁhitā of the Atharvaveda. First Kāṇḍa. Edited from Original Manuscripts with Critical Notes Calcutta Sanskrit College | Durgamohan Bhattacharyya Paippalāda Saṁhitā of the Atharvaveda. Volume Two. Edited from Original Manuscripts with Critical Notes Calcutta Sanskrit College | Thomas Zehnder Atharvaveda-Paippalāda, Buch 2, Text, Übersetzung, Kommentar Idstein Schulz-Kirchner | Alexander Lubotsky Atharvaveda-Paippalāda, Kāṇḍa Five. Text, translation, commentary. Cambridge, Mass. Harvard University Press | Arlo Griffiths The Paippalādasaṁhitā of the Atharvaveda, Kāṇḍas 6 and 7: A new edition with translation and commentary Groningen E. Forsten | Philipp Kubisch Paippalāda-Saṁhitā Kāṇḍa 20, Sūkta 1-30: Kritische Edition, Übersetzung, Kommentar [PhD Thesis] Bonn Bonn University'
 contributors:
-- 'data entry: Arlo Griffiths'
+- 'data entry: Arlo Griffiths, Thomas Zehnder, Philipp Kubisch, Duccio Lelli, Alexander Lubotsky, Carmen Spiers, Michael Witzel'
 - 'contribution to GRETIL: Arlo Griffiths'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -1705,7 +1706,7 @@ sa enaṃ jarase nayāt || 1.69.4 ||
 
 #### Hymn 70
 
-yato jīvebhyo na pitṝn upaiti  
+yato jīvebhyo na pitṝn upaiti  
 yam ānaśe duṣkṛtaṃ daidhiṣavyam |  
 ayajñiyaḥ prathamo yo viveśa [^46]  
 kṛcchrād ij jyotir abhy aśnavātai || 1.70.1 ||
@@ -1827,7 +1828,7 @@ ugraś cettā pañca kṛṣṭīr vi rāja || 1.75.1 ||
 
 śivaṃ kṣetram anamīvaṃ te astu-  
 -uttame nāke adhi tiṣṭhehi |  
-putrān bhrātṝn bahulān paśyamāno  
+putrān bhrātṝn bahulān paśyamāno  
 viśve tvā devā iha dhārayantu || 1.75.2 ||
 
 tvaṣṭā rūpeṇa savitā savena-  
@@ -2879,7 +2880,7 @@ yo asmākaṃ mana idaṃ hinasti || 2.5.3 ||
 
 aśītibhis tisṛbhiḥ sāmagebhir  
 ādityebhir vasubhir aṅgirobhiḥ |  
-iṣṭāpūrtam avatu naḥ pitṝṇām  
+iṣṭāpūrtam avatu naḥ pitṝṇām  
 āmuṃ dade harasā daivyena || 2.5.4 ||
 
 dyāvāpṛthivī anu mā dīdhīthāṃ  
@@ -3391,7 +3392,7 @@ sa mā hiṃsīḥ pitarau vardhamāno
 bhadrāc chreyāṃsam abhi lokam ehi || 2.23.1 ||
 
 yadīdaṃ bhaktaṃ yadi vā vibhaktaṃ  
-kṣetraṃ devānāṃ yadi vā pitṝṇām |  
+kṣetraṃ devānāṃ yadi vā pitṝṇām |  
 yadi sūrya udite yadi vā manuṣyavac  
 chivā no astu pṛthivī uta dyauḥ || 2.23.2 ||
 
@@ -4074,11 +4075,11 @@ mitrāvaruṇau vayaṃ trātārau havāmahe
 yāv imaṃ trāyaite asmād yakṣmād asmād āmayataḥ |  
 juṣāṇau mitrāvaruṇāv ājyasya trātārau trāyetāṃ svāhā || 2.50.2 ||
 
-maruto vayaṃ trātṝn havāmahe  
+maruto vayaṃ trātṝn havāmahe  
 ya imaṃ trāyāntā asmād yakṣmād asmād āmayataḥ |  
 juṣāṇā maruta ājyasya trātāras trāyantāṃ svāhā || 2.50.3 ||
 
-pitṝn vayaṃ trātṝn havāmahe  
+pitṝn vayaṃ trātṝn havāmahe  
 ya imaṃ trāyāntā asmād yakṣmād asmād āmayataḥ |  
 juṣāṇāḥ pitara ājyasya trātāras trāyantāṃ svāhā || 2.50.4 ||
 
@@ -4110,7 +4111,7 @@ juṣāṇaḥ soma ājyasya
 menihā valagahā  
 trātā trāyatāṃ svāhā || 2.51.3 ||
 
-viśvān vayaṃ devāṃs trātṝn yajāmahe  
+viśvān vayaṃ devāṃs trātṝn yajāmahe  
 menighno valagaghnaḥ |  
 juṣāṇā viśve devā ājyasya  
 menihano valagahanas  
@@ -8062,7 +8063,7 @@ te no muñcantv aṃhasaḥ || 4.35.1 ||
 
 utsam akṣitaṃ vyacanti ye sadā  
 ye vā siñcanti rasam oṣadhīṣu | [^282]  
-puro dadhe marutaḥ pṛśnimātṝṃs  
+puro dadhe marutaḥ pṛśnimātṝṃs  
 te no muñcantv aṃhasaḥ || 4.35.2 ||
 
 payo dhenūnāṃ rasam oṣadhīnāṃ  
@@ -8526,7 +8527,7 @@ dāsavyādhī niṣṭapan |
 adhāyatpatraḥ sūrya  
 ud eti bṛhatīr anu || 5.6.2 ||
 
-ātaptā pitṝn vidma  
+ātaptā pitṝn vidma  
 dasyūn niṣṭaptā vayam |  
 guhā ye 'nye sūryāḥ  
 svadhām anu caranti te || 5.6.3 ||
@@ -10132,7 +10133,7 @@ pra tāry agne prataraṃ na āyuḥ || 5.39.8 ||
 devasya tvā savituḥ prasave 'śvinor bāhubhyāṃ  
 pūṣṇo hastābhyāṃ prasūto brāhmaṇebhyo nir vapāmi |  
 sa me mā kṣeṣṭa sadam aśyamānaḥ  
-pitṝṇāṃ loke || 5.40.1 ||
+pitṝṇāṃ loke || 5.40.1 ||
 
 anumataṃ pṛthivyemaṃ pacāmy  
 anu me dyaur manyatām anv antarikṣam |  
@@ -10565,7 +10566,7 @@ namas kṛṇomi kuṣṭhyai || 6.8.8 ||
 
 śarvaputre bhavapatni  
 yātubhrātri sadānve |  
-tasyāddhi putrān bhrātṝṃś ca  
+tasyāddhi putrān bhrātṝṃś ca  
 yatra tvā vinayāmasi || 6.8.9 ||
 
 #### Hymn 9
@@ -13077,7 +13078,7 @@ pūrvām anu pra diśaṃ pārthivānām
 ṛtūn praśāsad vi dadhāv anuṣṭhu || 8.14.3 ||
 
 ka imaṃ vo niṇyam ā ciketa  
-vatso mātṝr janayata svadhābhiḥ |  
+vatso mātṝr janayata svadhābhiḥ |  
 bahvīnāṃ garbho apasām upasthān  
 mahān kavir niś carati svadhāvān || 8.14.4 ||
 
@@ -14375,7 +14376,7 @@ adya jīvāni mā śvaḥ || 9.17.2 ||
 nir vai kṣatraṃ nayati hanti varco  
 'gnir ivārabdhaḥ pra dunoti rāṣṭram |  
 yo brāhmaṇaṃ devabandhuṃ hinasti  
-na sa pitṝṇām apy eti lokam || 9.17.3 ||
+na sa pitṝṇām apy eti lokam || 9.17.3 ||
 
 devapīyuś carati martyeṣu  
 garagīrṇo bhavaty asthibhūyān |  
@@ -14820,7 +14821,7 @@ tam ā ruhema sukṛtām ulokam || 9.24.5 ||
 mā yakṣmam iha hāsiṣṭa  
 mā riphanto vi gātana |  
 amaiva puṇyam astu no  
-attṝn anv eti kilbiṣam || [^460] 9.24.6 ||
+attṝn anv eti kilbiṣam || [^460] 9.24.6 ||
 
 imaṃ pacāmy odanaṃ  
 pavitraṃ pavanāya kam |  
@@ -15114,7 +15115,7 @@ punar dadāmi |
 yo vo na veda taṃ hata  
 tasyātta pariśiśnyam || [^500] 10.1.4 ||
 
-tasyātta putrān bhrātṝṃś ca [^501]  
+tasyātta putrān bhrātṝṃś ca [^501]  
 tasya goṣṭhaṃ vitāvata |  
 yaś ca sato nāstivākī  
 yaś cāsāv ahavirgṛhaḥ |  
@@ -15294,7 +15295,7 @@ mayā brahmaṇā prathamānāśvo
 vasīyāṃsaḥ sadam ugrā bhavātha || 10.4.9 ||
 
 bahur yuvā pramṛṇo dhṛṣṇur astu  
-bahuḥ kumāraḥ pratirūpaḥ pitṝṇām |  
+bahuḥ kumāraḥ pratirūpaḥ pitṝṇām |  
 satyaṃ vadantaḥ samitiṃ caranto  
 mitraṃ gṛhṇānā jaraso yantu sakhyam || 10.4.10 ||
 
@@ -15474,7 +15475,7 @@ trivṛtaṃ stomaṃ trivṛta āpa āhus
 tās tvā rakṣantu trivṛtā trivṛdbhiḥ || 10.7.3 ||
 
 trīn nākāṃs trīn samudrāṃs trīn bradhnāṃs trīn vaiṣṭapān |  
-trīn mātariśvanas trīn sūryān goptṝn kalpayāmi te || 10.7.4 ||
+trīn mātariśvanas trīn sūryān goptṝn kalpayāmi te || 10.7.4 ||
 
 ghṛtena tvā sam ukṣāmy  
 agna ājyena vardhayan |  
@@ -18895,7 +18896,7 @@ bṛhaspatir devānām adhyakṣaḥ |
 prajāpatiḥ prajānām adhyakṣaḥ |  
 (…) || [^644] 15.9.2 ||
 
-yamaḥ pitṝṇām adhyakṣaḥ |  
+yamaḥ pitṝṇām adhyakṣaḥ |  
 sa māvatv asmin (…) || [^645] 15.9.3 ||
 
 pitaraḥ pare 'varas tatas tatāmahaḥ |  
@@ -19147,7 +19148,7 @@ te (…) || [^652] 15.14.3 ||
 
 sapta ṛṣīn vā idaṃ brūmo  
 'po devīḥ prajāpatim |  
-pitṝn yamaśreṣṭhān brūmas  
+pitṝn yamaśreṣṭhān brūmas  
 te (…) || [^653] 15.14.4 ||
 
 viśvān devān idaṃ brūmaḥ  
@@ -19625,7 +19626,7 @@ mā na indra yavaṃ vadhīḥ || 15.23.12 ||
 yāḥ samudrād uccaranty  
 utsebhyo yā nadībhyaḥ |  
 atyantaḥ sarpo vaidyuto  
-'śaniṃ yāvayād itaḥ || anuvāka 5 | || 15.23.13 ||
+'śaniṃ yāvayād itaḥ || anuvāka 5 | 15.23.13 ||
 
 ## Kāṇḍa 16
 
@@ -19664,7 +19665,7 @@ jīvātaṃ te dakṣatātiṃ kṛṇotu |
 atha jirvir vidatham ā vadāsi || 16.1.6 ||
 
 mā te manas tatra gān mā tiro bhūn  
-mā jīvebhyaḥ pra mado mānu gāḥ pitṝn |  
+mā jīvebhyaḥ pra mado mānu gāḥ pitṝn |  
 viśve devā abhi rakṣantu tveha || 16.1.7 ||
 
 mā gatānām ā dīdhīthā  
@@ -21066,7 +21067,7 @@ dvipāc catuṣpād iṣṇāmi
 yathā senām amūṃ hanat || 16.30.4 ||
 
 gandharvāpsaraso devān  
-sarpān puṇyajanān pitṝn |  
+sarpān puṇyajanān pitṝn |  
 dṛṣṭān adṛṣṭān iṣṇāmi [^826]  
 yathā senām amūṃ hanat || 16.30.5 ||
 
@@ -21312,7 +21313,7 @@ brahmanuttam apāyati || [^850] 16.36.3 ||
 
 apa krāma nānadatī  
 vinaddhā gardabhīva |  
-kartṝn nakṣasveto nuttā [^851]  
+kartṝn nakṣasveto nuttā [^851]  
 brahmaṇā vīryāvatā || 16.36.4 ||
 
 ayaṃ panthāpi nayāmi tvā kṛtye  
@@ -21327,7 +21328,7 @@ durgā srotyā mā kṣaniṣṭhāḥ parehi || 16.36.6 ||
 
 vāta iva vṛkṣaṃ ni mṛṇīhi pādaya  
 mā gām aśvaṃ puruṣam uc chiṣa eṣām |  
-kartṝn nivṛtyetaḥ kṛtye  
+kartṝn nivṛtyetaḥ kṛtye  
 aprajāstvāya bodhaya || [^852] 16.36.7 ||
 
 yāṃ te cakrur barhiṣi yāṃ śmaśāne  
@@ -21337,7 +21338,7 @@ pākaṃ santaṃ dhīratarā anāgasaṃ
 tad ito nāśayāmasi || 16.36.8 ||
 
 upāhṛtam anubuddhaṃ nikhātaṃ  
-vairaṃ tsāry anv avidāma kartṝn | [^854]  
+vairaṃ tsāry anv avidāma kartṝn | [^854]  
 tad etu yata āgataṃ tatrāśva iva  
 vartatāṃ hantu kṛtyākṛtaḥ prajām || 16.36.9 ||
 
@@ -22641,7 +22642,7 @@ atiṣṭhad garbho vṛjanīṣv antaḥ |
 amīmed vatso anu gām apaśyad  
 viśvarūpyaṃ triṣu yojaneṣu || 16.66.9 ||
 
-tisro mātṝs trīn pitṝn bibhrad eka  
+tisro mātṝs trīn pitṝn bibhrad eka  
 ūrdhvas tasthau nem ava glāpayanti |  
 mantrayante divo amuṣya pṛṣṭhe  
 viśvavidaṃ vācam aviśvaminvām || 16.66.10 ||
@@ -22945,7 +22946,7 @@ svadhām ūrjam akṣitim ā juhomi
 vāte deve pavamāne bṛhaspatau || 16.72.4 ||
 
 caturdhety odanaḥ kalpamāna  
-ūrjā devān svadhā pitṝn |  
+ūrjā devān svadhā pitṝn |  
 śarīraṃ manuṣyān āśitaṃbhavo brāhmaṇān  
 so 'smākam astu parame vyoman || 16.72.5 ||
 
@@ -23770,7 +23771,7 @@ svargaṃ lokam adhi rohayainam || 16.89.4 ||
 
 tredhā bhāgo nihito jātavedo  
 yaḥ puro vo devānāṃ  
-pitṝṇām uta martyānām |  
+pitṝṇām uta martyānām |  
 aṃśāṃ jānīdhvaṃ vi bhajāmi  
 taṃ vo yo devānāṃ sā imaṃ pārayāti || 16.89.5 ||
 
@@ -25089,9 +25090,9 @@ indrasya tvā (…) | [^1228]
 -indrāya cā vṛścate || [^1230] 16.124.6 ||
 
 yat klinno bhavati  
-pitṝṇām eva (…) | [^1231]  
+pitṝṇām eva (…) | [^1231]  
 sa yaḥ klinnaṃ prāśnīyāt  
-pitṝṇāṃ tvā (…) | [^1232]  
+pitṝṇāṃ tvā (…) | [^1232]  
 (…) prāśnāti [^1233]  
 pitṛbhyaś cā vṛścate || [^1234] 16.124.7 ||
 
@@ -25207,7 +25208,7 @@ varuṇasya bhāga stha |
 yamasya bhāga stha |  
 (…) || [^1259] 16.128.5 ||
 
-pitṝṇāṃ bhāga stha |  
+pitṝṇāṃ bhāga stha |  
 (…) || [^1260] 16.128.6 ||
 
 bṛhaspater bhāga stha |  
@@ -25424,7 +25425,7 @@ sā saṃvatsare sam abhavat |
 tasmāt saṃvatsare vanaspatīnāṃ vṛkṇam api rohati  
 vṛścyanty asyāpriyaṃ bhrātṛvyaṃ ya (evaṃ veda) || 16.134.1 ||
 
-(…) sā pitṝn āgacchat  
+(…) sā pitṝn āgacchat  
 tāṃ pitaro 'ghnata  
 sā māse sam abhavat |  
 tasmān māse pitṛbhyo dadati  
@@ -25451,7 +25452,7 @@ tāṃ dvimūrdhārtviyo 'dhok tāṃ māyām adhok |
 tāṃ māyām asurā upa jīvanty  
 upajīvanīyo bhavati ya evaṃ veda || 16.135.1 ||
 
-(…) sā pitṝn āgacchat [^1313]  
+(…) sā pitṝn āgacchat [^1313]  
 tāṃ pitara upāhvayanta svadha ehīti |  
 tasyā yamo vaivasvato vatsa āsīd rajatapātraṃ pātram |  
 tām antako mārtayo 'dhok tāṃ svadhām adhok |  
@@ -27983,7 +27984,7 @@ devo devebhyo havyaṃ vahatu prajānan || 17.44.8 ||
 kravyādam agnim iṣito harāmi  
 janān druhantaṃ vajreṇa mṛtyum |  
 vi taṃ śāsmi gārhapatyena vidvān  
-pitṝṇāṃ loke api bhāgo asya || 17.44.9 ||
+pitṝṇāṃ loke api bhāgo asya || 17.44.9 ||
 
 kravyādam agniṃ śasamānam ukthyaṃ  
 pra hiṇomi pathibhiḥ pitṛyāṇaiḥ |  
@@ -28170,7 +28171,7 @@ paridhir manuṣyāṇām
 agnir gārhapatya  
 ubhayān antarā śritaḥ |  
 jīvānām agne pra tira dīrgham āyuḥ  
-pitṝṇāṃ lokam upa yantu ye mṛtāḥ || 17.48.5 ||
+pitṝṇāṃ lokam upa yantu ye mṛtāḥ || 17.48.5 ||
 
 sugārhapatyo vitapann arātīr  
 uṣāmuṣāṃ śreyasīṃśreyasīṃ dadhat |  
@@ -28231,7 +28232,7 @@ ariṣṭāsa ṛjanībhis tarema || 17.49.6 ||
 
 pūrṇaṃ nāri pra harābhi kumbham  
 apāṃ rasair oṣadhīnāṃ ghṛtasya |  
-imān pātṝṃr amṛtenā sam aṅdhi  
+imān pātṝṃr amṛtenā sam aṅdhi  
 sthirā vīrāḥ saṃmanaso bhavantu || 17.49.7 ||
 
 anuvāka 7 ||
@@ -29238,7 +29239,7 @@ apa yakṣmaṃ ni dhattana | [^1585]
 tan mā prāpat pṛthivīṃ mota devān  
 divaṃ mā prāpan morv antarikṣam |  
 apo mā prāpan malam etad agne  
-yamaṃ mā prāpat pitṝṃś ca sarvān || 18.13.9 ||
+yamaṃ mā prāpat pitṝṃś ca sarvān || 18.13.9 ||
 
 saṃ tvā nahyāmi payasā pṛthivyāḥ  
 saṃ tvā nahyāmi payasauṣadhīnām |  
@@ -30239,7 +30240,7 @@ yan manuṣyān anuvyacalad
 agnir bhūtvānu vy acalat svāhākāram annādaṃ kṛtvā |  
 svāhākāreṇānnādena (annam atti ya evaṃ veda) || 18.41.9 ||
 
-yat pitṝn anuvyacalad  
+yat pitṝn anuvyacalad  
 yamo bhūtvānu vy acalat svadhākāram annādaṃ kṛtvā |  
 svadhākāreṇānnādena (annam atti ya evaṃ veda) || 18.41.10 ||
 
@@ -30741,7 +30742,7 @@ ya eṣāṃ bhṛtyām ṛṇadhat sa jīvāt || 18.57.6 ||
 ko asya veda prathamasyāhnaḥ  
 ka īṃ dadarśa ka iha pra vocat |  
 bṛhan mitrasya varuṇasya dhāma  
-kad u brava āhano vīcyā nṝn || 18.57.7 ||
+kad u brava āhano vīcyā nṝn || 18.57.7 ||
 
 yamasya mā yamyaṃ kāma āgan  
 samāne yonau sahaśeyyāya |  
@@ -30932,7 +30933,7 @@ un madhyamāḥ pitaraḥ somyāsaḥ |
 asuṃ ya īyur avṛkā ṛtajñās  
 te no 'vantu pitaro haveṣu || 18.61.4 ||
 
-āhaṃ pitṝn suvidatrām̐ avitsi  
+āhaṃ pitṝn suvidatrām̐ avitsi  
 napātaṃ ca vikramaṇaṃ ca viṣṇoḥ |  
 barhiṣado ye svadhayā sutasya  
 bhajanta pitvas ta ihāgamiṣṭhāḥ || 18.61.5 ||
@@ -30989,12 +30990,12 @@ yamo dadāty avasānam asmai || 18.62.5 ||
 uśantas tvā ni dhīmahy  
 uśantaḥ sam idhīmahi |  
 uśann uśata ā vaha  
-pitṝn haviṣe attave || 18.62.6 ||
+pitṝn haviṣe attave || 18.62.6 ||
 
 dyumantas tvā ni dhīmahi  
 dyumantaḥ sam idhīmahi |  
 dyumān dyumata ā vaha  
-pitṝn haviṣe attave || 18.62.7 ||
+pitṝn haviṣe attave || 18.62.7 ||
 
 anuvāka 10 ||
 
@@ -31072,7 +31073,7 @@ saṃ gacchatāṃ tanvā suvarcāḥ || 18.64.3 ||
 
 ati drava sārameyau śvānau  
 caturakṣau śabalau sādhunā pathā |  
-adhā pitṝn suvidatrām̐ upehi  
+adhā pitṝn suvidatrām̐ upehi  
 yamena ye sadhamādaṃ madanti || 18.64.4 ||
 
 yau te śvānau yama rakṣitārau  
@@ -31089,7 +31090,7 @@ tāṃś cid evāpi gacchatāt || 18.64.7 ||
 
 ye ca pūrva ṛtasācā  
 ṛtajātā ṛtāyavaḥ |  
-pitṝn tapasvato yama  
+pitṝn tapasvato yama  
 tapojām̐ api gacchatāt || 18.64.8 ||
 
 tapasā ye anādhṛṣyās  
@@ -31131,7 +31132,7 @@ varṣeṇo yantu bāl iti || 18.65.5 ||
 ud ahvam āyur āyuṣe  
 kratve dakṣāya jīvase |  
 svāṅ gacchatu te mano  
-adhā pitṝn api drava || 18.65.6 ||
+adhā pitṝn api drava || 18.65.6 ||
 
 mā te mano māsur  
 aṅgānāṃ mā ramaś ca te |  
@@ -31187,7 +31188,7 @@ ajahād u dvā mithunā saraṇyūḥ || 18.66.6 ||
 ye nikhātā ye paroptā  
 ye dagdhā ye coddhitāḥ |  
 sarvāṃs tān agna ā vaha  
-pitṝn haviṣe attave || 18.66.7 ||
+pitṝn haviṣe attave || 18.66.7 ||
 
 ye ceha pitaro ye ceha na  
 yāṃś ca vidma yām̐ u ca na pravidma |  
@@ -31225,7 +31226,7 @@ yathāparaṃ na māsātai | [^1745]
 prāṇo apāna uta vā vyāna  
 āyuś cakṣur dṛśe sūryāya |  
 aparipareṇa pathā [^1746]  
-yamarājñaḥ pitṝn gaccha || 18.67.6 ||
+yamarājñaḥ pitṝn gaccha || 18.67.6 ||
 
 ye naḥ pituḥ pitaro ye pitāmahā  
 ya āviviśur urv antarikṣam |  
@@ -31616,7 +31617,7 @@ imān rakṣaḥ puruṣān ā jarimṇo [^1780]
 mo ṣv eṣām asavo yamaṃ guḥ || 18.75.7 ||
 
 yo dadhre antarikṣeṇa mahnā  
-pitṝṇāṃ kaviḥ pramatir matīnām |  
+pitṝṇāṃ kaviḥ pramatir matīnām |  
 tam arcata viśvamitrā havirbhiḥ  
 sa no yamaḥ prataraṃ jīvase dhāt || 18.75.8 ||
 
@@ -31841,7 +31842,7 @@ te no rayiṃ sarvavīraṃ ni yacchān || [^1800] 18.79.10 ||
 sam indhate amartyaṃ  
 havyavāhaṃ ghṛtapriyam |  
 sa veda nihitān nidhīn  
-pitṝn parāvato gatān || 18.80.1 ||
+pitṝn parāvato gatān || 18.80.1 ||
 
 yaṃ te manthaṃ yaṃ kalambhaṃ  
 yam odanaṃ yan māsaṃ nipṛṇāmi te | [^1801]  
@@ -33863,7 +33864,7 @@ suṣupraṇīḥ kāmo anv etv asmān || 19.24.9 ||
 
 mano nv āhvāmahi  
 nārāśaṃsena stomena |  
-pitṝṇāṃ ca manmabhiḥ || 19.24.10 ||
+pitṝṇāṃ ca manmabhiḥ || 19.24.10 ||
 
 ā na etu manaḥ punaḥ  
 kratve dakṣāya jīvase |  

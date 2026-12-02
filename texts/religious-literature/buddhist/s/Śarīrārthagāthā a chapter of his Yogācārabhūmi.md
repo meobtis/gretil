@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_asaGga-zarIrArthagAthA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-zarIrArthagAthA.xml
 author: Asaṅga
-source_edition: ': Fumio Enomoto, "Śarīrārthagāthā, A Collection of Canonical Verses in the Yogācārabhūmi, Part 1: Text", Sanskrit-Texte aus dem buddhistischen Kanon: Neuentdeckungen und Neueditionen[, Erste Folge], Göttingen 1989 (Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-Funden, Beiheft 2), pp. 17-35.'
+source_edition: 'Fumio Enomoto, "Śarīrārthagāthā, A Collection of Canonical Verses in the Yogācārabhūmi, Part 1: Text", Sanskrit-Texte aus dem buddhistischen Kanon: Neuentdeckungen und Neueditionen[, Erste Folge], Göttingen 1989 (Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-Funden, Beiheft 2), pp. 17-35.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -56,7 +56,8 @@ kumārikāpraśnagāthā:
 kathaṃvihārabahulo bhikṣuḥ pañcaughatīrṇas taratīha ṣaṣṭhaṃ /  
 kathaṃdhyāyī vipulāṃ kāmatṛṣṇāṃ tīrṇo bhavaty apratilabdhayoktraḥ // 4.1 //
 
-praśrabdhakāyaḥ suvimuktacitto hy asaṃskurvan smṛtimān akopyaḥ ājñāya dharmam avitarkadhyāyī kopaspṛhāstyānadoṣaiḥ viyuktaḥ // 4.2 //
+praśrabdhakāyaḥ suvimuktacitto hy asaṃskurvan smṛtimān akopyaḥ  
+ājñāya dharmam avitarkadhyāyī kopaspṛhāstyānadoṣaiḥ viyuktaḥ // 4.2 //
 
 evaṃvihārabahulo bhikṣuḥ pañcaughatīrṇas taratīha ṣaṣṭhaṃ /  
 evaṃdhyāyī vipulāṃ kāmatṛṣṇāṃ tīrṇo bhavaty apratilabdhayoktraḥ // 4.3 //

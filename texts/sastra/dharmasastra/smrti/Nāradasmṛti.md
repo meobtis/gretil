@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_nAradasmRti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAradasmRti.xml
+source_edition: Richard W. Lariviere The Nāradasmṛti. Critically edited with an introduction, annotated translation, and appendices Philadelphia Dep. of South Asia Regional Studies University of Pennsylvania studies on South Asia 4-5
 contributors:
 - 'data entry: Yasuke Ikari'
 - 'contribution to GRETIL: Yasuke Ikari'

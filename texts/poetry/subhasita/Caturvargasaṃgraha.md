@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_kSemendra-caturvargasaMgraha
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemendra-caturvargasaMgraha.xml
 author: Kṣemendra
+source_edition: Paṇḍit Durgāprasād Kāśīnāth Pāṇḍuraṅg Parab Kāvyāmālā Part 5 Bombay Nirnaya Sagar Press 85-101
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'

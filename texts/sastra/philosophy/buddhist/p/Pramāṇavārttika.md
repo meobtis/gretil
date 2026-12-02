@@ -2394,7 +2394,7 @@ yugapad buddhyadṛṣṭeścet tadevedaṃ vicāryate /
 tāsāṃ samānajātīye sāmarthyaniyamo bhavet // 2.502 //
 
 tathā hi samyaglakṣyante vikalpāḥ kramabhāvinaḥ /  
-etena yaḥ samakṣe 'rthe pratyabhiġyānakalpanām // 2.503 //
+etena yaḥ samakṣe 'rthe pratyabhijñānakalpanām // 2.503 //
 
 spaṣṭāvabhāsāṃ pratyakṣāṃ kalpayet so 'pi vāritaḥ /  
 keśagolakadīpādāvapi spaṣṭāvabhāsanāt // 2.504 //

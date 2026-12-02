@@ -36,11 +36,15 @@ saumyādidiktrayasthaṃ yad gaurīśāpānna kāryakṛt // 1.3 //
 
 paścimāyāṃ vimuktaṃ tat sūto'bhūt sarvakāryakṛt /
 
-\<mercury:: subtypes:: colour, caste> śvetāruṇaharidrābhakṛṣṇā viprādipāradāḥ // 1.4 //
+\<mercury:: subtypes:: colour, caste>
+
+śvetāruṇaharidrābhakṛṣṇā viprādipāradāḥ // 1.4 //
 
 dehe lohe gade piṣṭyāṃ yojyā vā svasvajātiṣu /
 
-\<rasadoṣāḥ> teṣu naisargikā doṣāḥ pañca saptātha kañcukāḥ // 1.5 //
+\<rasadoṣāḥ>
+
+teṣu naisargikā doṣāḥ pañca saptātha kañcukāḥ // 1.5 //
 
 malādyāḥ pañca doṣāḥ syur bhūjādyāḥ sapta kañcukāḥ /  
 kuṣṭhādīn hi prakurvanti rasasthā dvādaśaiva te // 1.6 //
@@ -62,11 +66,15 @@ kālāṃśairmarditaḥ sūto bhavecchuddho dinaikataḥ // 1.10 //
 
 \<saṃskāra:: svedana> tataḥ kṣārāmlamūtrādyaiḥ svedyo vastrāvṛto dinam /
 
-\<saṃskāra:: mūrchana> mūrchayet saptadhā paścāt kanyāgnyarkavarāmbubhiḥ // 1.11 //
+\<saṃskāra:: mūrchana>
+
+mūrchayet saptadhā paścāt kanyāgnyarkavarāmbubhiḥ // 1.11 //
 
 \<saṃskāra:: pātana> tridhordhvapātanāt pātyaḥ pādāṃśārkayutaḥ śuciḥ /
 
-\<mercury:: hiṅgulākṛṣṭa:: nat. pureness> hiṅgulād uddhṛtaḥ sūto bhavedvā doṣavarjitaḥ // 1.12 //
+\<mercury:: hiṅgulākṛṣṭa:: nat. pureness>
+
+hiṅgulād uddhṛtaḥ sūto bhavedvā doṣavarjitaḥ // 1.12 //
 
 \<importance of jāraṇa>  
 guruśāstraṃ parityajya vinā jāritagandhakāt /  
@@ -91,7 +99,9 @@ jalaukā pakvabandhaḥ syādbhasma bhasmanibho bhavet // 1.18 //
 
 \<mercury:: bhasman:: subtypes> sūtabhasma dvidhā jñeyamūrdhvagaṃ talabhasma ca /
 
-<ūrdhvabhasman:: production> ūrdhvabhasmakaraṃ yantraṃ sthālikāsampuṭaṃ śṛṇu // 1.19 //
+<ūrdhvabhasman:: production>
+
+ūrdhvabhasmakaraṃ yantraṃ sthālikāsampuṭaṃ śṛṇu // 1.19 //
 
 kāryaṃ sthālīdvayaṃ madhye sarvataḥ ṣoḍaśāṅgulam /  
 lavaṇeneṣad ārdreṇāpūrya sthālīm adhogatām // 1.20 //
@@ -127,23 +137,33 @@ auṣadhāntarasaṃyogād vakṣye varṇaviparyayam // 1.29 //
 
 raktaṃ pītaṃ tathā kṛṣṇaṃ nīlaṃ ca pāṇḍurāruṇam /
 
-\<raktabhasman> nirguṇḍīrasasaṃyuktaṃ capalena samanvitam // 1.30 //
+\<raktabhasman>
+
+nirguṇḍīrasasaṃyuktaṃ capalena samanvitam // 1.30 //
 
 raktavarṇaṃ bhavedbhasma dāḍimīkusumopamam /
 
-\<pītabhasman> bhūdhātrīhastiśuṇḍībhyāṃ rasaṃ gandhaṃ ca mardayet // 1.31 //
+\<pītabhasman>
+
+bhūdhātrīhastiśuṇḍībhyāṃ rasaṃ gandhaṃ ca mardayet // 1.31 //
 
 kācakūpyāṃ caturyāmaṃ pakvaḥ pīto bhavedrasaḥ /
 
-\<kṛṣṇabhasman> sūtaṃ gandhakasaṃyuktaṃ kumārīrasamarditam // 1.32 //
+\<kṛṣṇabhasman>
+
+sūtaṃ gandhakasaṃyuktaṃ kumārīrasamarditam // 1.32 //
 
 kṛṣṇavarṇaṃ bhavedbhasma devānāmapi durlabham /
 
-<śyāma-/nīlabhasman> vārāhīkandasaṃyuktaṃ rasakena samanvitam // 1.33 //
+<śyāma-/nīlabhasman>
+
+vārāhīkandasaṃyuktaṃ rasakena samanvitam // 1.33 //
 
 śyāmavarṇaṃ bhavedbhasma valīpalitanāśanam /
 
-\<pāṇḍurāruṇabhasman> lavaṇāntarviliptāyāṃ kūpyāṃ syāt pāṇḍurāruṇam // 1.34 //
+\<pāṇḍurāruṇabhasman>
+
+lavaṇāntarviliptāyāṃ kūpyāṃ syāt pāṇḍurāruṇam // 1.34 //
 
 \<mercury:: māraṇa>  
 lavaṇādviṃśatirbhāgāḥ sūtaścāthaikabhāgikaḥ /  
@@ -181,7 +201,9 @@ pāṇḍutākṛmikuṣṭhaghno vṛṣyo balyo rasāyanaḥ // 1.44 //
 
 sūto dhāturasāḥ sarve jīrṇā jīrṇā guṇādhikāḥ /
 
-\<mercury:: mṛta:: storage> dante śṛṅge maṇau veṇau rakṣayetsādhitaṃ rasam // 1.45 //
+\<mercury:: mṛta:: storage>
+
+dante śṛṅge maṇau veṇau rakṣayetsādhitaṃ rasam // 1.45 //
 
 \<weight of drugs>  
 pittāni ṣoḍaśāṃśena viṣāṇāmapi raktikā /  
@@ -207,11 +229,15 @@ RSK, 2
 
 <ṣaḍloha> hemarūpyārkavaṅgāhilohair lohāḥ ṣaḍīritāḥ /
 
-\<metals:: factitious> akṛtrimā ime ghoṣāvartakādyāstu kṛtrimāḥ // 2.1 //
+\<metals:: factitious>
+
+akṛtrimā ime ghoṣāvartakādyāstu kṛtrimāḥ // 2.1 //
 
 \<metals:: śuddha, mṛta:: medic. properties> śuddhā mṛtā nirutthāśca sarvarogaharāḥ smṛtāḥ /
 
-\<metals:: impure:: medic. properties> aśuddhān hīnapākāṃśca rogamṛtyupradāṃstyajet // 2.2 //
+\<metals:: impure:: medic. properties>
+
+aśuddhān hīnapākāṃśca rogamṛtyupradāṃstyajet // 2.2 //
 
 \<metals:: māraṇa:: with mercury>  
 lohaṃ sūtayutaṃ doṣāṃstyajet sūtaśca lohayuk /  
@@ -226,7 +252,9 @@ taccaturdaśavarṇāḍhyaṃ manujārhaṃ rujāpaham // 2.5 //
 
 \<gold:: śodhana> suvarṇaṃ saptaśo vāpyaṃ kāñcanārarase śuciḥ /
 
-\<gold:: māraṇa> suvarṇe galite nāgaṃ prakṣipet ṣoḍaśāṃśakam // 2.6 //
+\<gold:: māraṇa>
+
+suvarṇe galite nāgaṃ prakṣipet ṣoḍaśāṃśakam // 2.6 //
 
 amlena mardayitvā tu kṛtvā tasya ca golakam /  
 gandhakaṃ golakasamaṃ vinikṣipyādharottaram // 2.7 //
@@ -244,18 +272,24 @@ vyutkrameṇa guṇaiḥ śreṣṭhaṃ nāgottīrṇaṃ rase hitam // 2.10 //
 
 \<silver:: śodhana> śvetāgastirase rūpyaṃ svarṇavacchuci māraṇam /
 
-\<silver:: māraṇa> gandhakāmlakasaṃyogānnāgaṃ hitvā kṣipet trapu // 2.11 //
+\<silver:: māraṇa>
+
+gandhakāmlakasaṃyogānnāgaṃ hitvā kṣipet trapu // 2.11 //
 
 vayaḥśukrabalotsāhakaraṃ sarvāmayāpaham /
 
-\<gold, silver:: parīkṣā:: mṛta> etadbhasmāmlalipto'sistāmravarṇastadā mṛtiḥ // 2.12 //
+\<gold, silver:: parīkṣā:: mṛta>
+
+etadbhasmāmlalipto'sistāmravarṇastadā mṛtiḥ // 2.12 //
 
 suvarṇamathavā rūpyaṃ yoge yatra na vidyate /  
 tatra kāntodbhavaṃ lohaṃ kṣepyaṃ taistatsamaṃ guṇaiḥ // 2.13 //
 
 \<copper:: subtypes> dvyarkau nepālamlecchau tu rase nepāla uttamaḥ /
 
-\<nepāla:: phys. properties> ghanaghātasahaḥ snigdho raktapatro'malo mṛduḥ // 2.14 //
+\<nepāla:: phys. properties>
+
+ghanaghātasahaḥ snigdho raktapatro'malo mṛduḥ // 2.14 //
 
 \<mleccha:: phys. properties>  
 mlecchastu kṣālitaḥ kṛṣṇo rūkṣaḥ stabdho ghanāsahaḥ /  
@@ -327,7 +361,9 @@ parasparamalābhe ca yojayettat parasparam // 2.33 //
 
 \<iron:: subtypes> muṇḍaṃ tīkṣṇaṃ tathā kāntaṃ bhedāstasya trayodaśāḥ /
 
-\<muṇḍa:: subtypes> mṛdu kuṇṭhaṃ ca kāṇḍāraṃ trividhaṃ muṇḍamucyate // 2.34 //
+\<muṇḍa:: subtypes>
+
+mṛdu kuṇṭhaṃ ca kāṇḍāraṃ trividhaṃ muṇḍamucyate // 2.34 //
 
 \<tīkṣṇaloha:: subtypes>  
 kharasāraṃ ca hotrāsaṃ tārāvartaṃ viḍaṃ tathā /  
@@ -425,7 +461,9 @@ pinākaṃ darduraṃ nāgaṃ vajraṃ cāgnau parīkṣayet // 2.58 //
 
 \<abhra:: vajra> na patrāṇi na śabdāṃśca kuryāttadvajrasaṃjñakam /
 
-\<abhra:: vajra:: sattvapātana> trīṇi dhmātāni kiṭṭaṃ hi vajrī sattvaṃ vimuñcati // 2.59 //
+\<abhra:: vajra:: sattvapātana>
+
+trīṇi dhmātāni kiṭṭaṃ hi vajrī sattvaṃ vimuñcati // 2.59 //
 
 \<abhra:: vajra:: sattva:: māraṇa>  
 tatsattvaṃ vidhivadgrāhyaṃ śodhyaṃ māryaṃ ca lohavat /  
@@ -505,7 +543,9 @@ tasmin sarvairlehyamāne darbhair jihvā dvidhā kṛtā // 3.14 //
 
 jihvāsṛgviṣasambhūtā siddhamūlī mahauṣadhī /
 
-\<siddhamūlī:: colours> sā caturdhā sitā raktā pītā kṛṣṇā prasūnakaiḥ // 3.15 //
+\<siddhamūlī:: colours>
+
+sā caturdhā sitā raktā pītā kṛṣṇā prasūnakaiḥ // 3.15 //
 
 \<siddhamūlī:: medic. properties>  
 āhlādinī buddhirūpā yoge mantre ca siddhidā /  

@@ -1425,7 +1425,8 @@ jagajjarāmṛtyuvaśaṃ vicārayan bale 'bhimānaṃ na vidhātumarhasi // 9.2
 balaṃ mahad yadi vā na manyase kuruṣva yuddhaṃ saha tāvadindriyaiḥ /  
 jayaśca te 'trāsti mahacca te balaṃ parājayaśced vitathaṃ ca te balam // 9.22 //
 
-tathā hi vīrāḥ puruṣā na te matā jayanti ye sāśvarathadvipānarīn yathā matā vīratarā manīṣiṇo jayanti lolāni ṣaḍindriyāṇi ye // 9.23 //
+tathā hi vīrāḥ puruṣā na te matā jayanti ye sāśvarathadvipānarīn  
+yathā matā vīratarā manīṣiṇo jayanti lolāni ṣaḍindriyāṇi ye // 9.23 //
 
 ahaṃ vapuṣmāniti yacca manyase vicakṣaṇaṃ naitadidaṃ ca gṛhyatām /  
 kva tadvapuḥ sā ca vapuṣmatī tanurgadasya śāmbasya ca sāraṇasya ca // 9.24 //

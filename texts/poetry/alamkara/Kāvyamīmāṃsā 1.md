@@ -1199,7 +1199,7 @@ tāvatsa vahṇirbhavanetrajanmā bhasmāvaśeṣaṃ madanaṃ cakāra" //
 "patyuḥ śiraścandrakalāmanena spṛśeti sakhyā parihāsapūrvam /  
 sā rajjayitvā caraṇau kṛtāśīrmālyena tāṃ nirvacanaṃ jaghāna" //
 
-kiñcasaṃskṛtavatsarvāsvapi bhāṣāsu yathāsāmarthyaṃ yathāruci yathākautukaṃ cāvahitaḥ syāt / śabdārthayoścābhidhānābhidheyavyāpārapraguṇatāmavabudhyeta /
+kiñca- saṃskṛtavatsarvāsvapi bhāṣāsu yathāsāmarthyaṃ yathāruci yathākautukaṃ cāvahitaḥ syāt / śabdārthayoścābhidhānābhidheyavyāpārapraguṇatāmavabudhyeta /
 
 taduktam-  
 eko 'rthaḥ saṃskṛtoktyā sa sukaviracanaḥ prākṛtenāparo 'smin anyo 'pabhraṃśagīrbhiḥ kimaparamaparo bhūtabhāṣākrameṇa /  
@@ -1500,7 +1500,7 @@ arthaharaṇopāyāḥ, kaviprabhedāḥ, pratibimba-kalpavikalpasya samīkṣā
 "āsaṃsāramudāraiḥ kavibhiḥ pratidinagṛhītasāro 'pi /  
 adyāpyabhinnamudro vibhāti vācāṃ parisyandaḥ" //
 
-tatpratibhāsāya ca paraprabandheṣvavadadhīta / "tadavagāhane hi tadekayonayo 'rthāḥ pṛthak pṛthak prathante" ityeke / "tatratyānāmarthānāṃ chāyayā parivṛttiḥ phalam" ityapare / mahātmanāṃ hi saṃvādinyo buddhaya ekamevārthamupasthāpayanti, tatparityāgāyatānādriyeta iti ca kecit / "na" iti yāyāvarīyaḥ / sārasvataṃ cakṣuravāṅmanasagocareṇa praṇidhānena dṛṣṭamadṛṣṭaṃ cārthajātaṃ svayaṃ vibhajati / tadāhuḥsutpasyāpi mahākaveḥ śabdārthau sarasvatī darśayati / taditarasya tatra jāgrato 'pyandhaṃ cakṣuḥ / anyadṛṣṭacare hyarthe mahākavayo jātyandhāstadviparīte tu divyadṛśaḥ / na tat tryakṣāḥ sahasrokṣo vā yañcarmacakṣuṣo 'pi kavayaḥ paśyanti /
+tatpratibhāsāya ca paraprabandheṣvavadadhīta / "tadavagāhane hi tadekayonayo 'rthāḥ pṛthak pṛthak prathante" ityeke / "tatratyānāmarthānāṃ chāyayā parivṛttiḥ phalam" ityapare / mahātmanāṃ hi saṃvādinyo buddhaya ekamevārthamupasthāpayanti, tatparityāgāyatānādriyeta iti ca kecit / "na" iti yāyāvarīyaḥ / sārasvataṃ cakṣuravāṅmanasagocareṇa praṇidhānena dṛṣṭamadṛṣṭaṃ cārthajātaṃ svayaṃ vibhajati / tadāhuḥ- sutpasyāpi mahākaveḥ śabdārthau sarasvatī darśayati / taditarasya tatra jāgrato 'pyandhaṃ cakṣuḥ / anyadṛṣṭacare hyarthe mahākavayo jātyandhāstadviparīte tu divyadṛśaḥ / na tat tryakṣāḥ sahasrokṣo vā yañcarmacakṣuṣo 'pi kavayaḥ paśyanti /
 
 madidarpaṇe kavīnāṃ viśvaṃ pratiphalati / kathaṃ nu vayaṃ dṛśyāmaha iti mahātmanāmahampūrvikayaiva śabdārthāḥ puro dhāvanti / yatsiddhapraṇidhānā yoginaḥ paśyanti, tatra vācā vicaranti kavayaḥ ityanantā mahākaviṣu sūktayaḥ (iti) / "samastamarsti" kintu tripathamarthamadhyagīṣmahi / iti yāyāvarīyaḥ / yadutānyayonirnihṇutayonirayoniśca / tatrānyayonidvidhā pratibimbakalpaḥ, ālekhyayaprakhyaśca / nihnutayonirapi dvidhā tulyadehitulyaḥ parapurapraveśasadṛśca / ayoniḥ punarekādṛśa eva /
 
@@ -2061,7 +2061,7 @@ dvitīyaḥ-
 "nyastākṣarā dhāturasena yatra bhūrjatvacaḥ kuñjarabinduśoṇāḥ /  
 vrajanti vidyādharasundarīṇāmanaṅgalekhakriyayopayogam" //
 
-prakīrṇakadravyakavisamayastu, tadyathākṣīrakṣārasamudrayoraikyaṃ sāgaramahāsamudrayośca /
+prakīrṇakadravyakavisamayastu, tadyathā- kṣīrakṣārasamudrayoraikyaṃ sāgaramahāsamudrayośca /
 
 tayoḥ prathamaḥ-  
 "śetāṃ harirbhavatu ratnamanantamantar-lakṣmīprasūtiriti no vivadāmahe he /  

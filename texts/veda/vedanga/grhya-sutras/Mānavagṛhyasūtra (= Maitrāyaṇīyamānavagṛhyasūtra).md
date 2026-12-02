@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.xml
-source_edition: 'Ramakrishna Harshaji Sastri: Mānavagṛhyasūtra of the Mitrāyaṇīya Śākhā, Baroda : Central Library 1926 (Gaekwad''s Oriental Series, 35)'
+source_edition: 'Ramakrishna Harshaji Sastri: Mānavagṛhyasūtra of the Mitrāyaṇīya Śākhā, Baroda: Central Library 1926 (Gaekwad''s Oriental Series, 35)'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -958,7 +958,7 @@ mama vrate te hṛdayaṃ dadhātu mama cittamanucittaṃ te astu mama vācameka
 
 iti // 1,22.10 //
 
-yajñiyasya vṛkṣasya daṇḍaṃ pradāya kṛṣṇājinaṃ cādityamupasthāpayatiadhvanāmadhvapate śraiṣṭhyasya svastyasyādhvanaḥ pāramaśīya /
+yajñiyasya vṛkṣasya daṇḍaṃ pradāya kṛṣṇājinaṃ cādityamupasthāpayati- adhvanāmadhvapate śraiṣṭhyasya svastyasyādhvanaḥ pāramaśīya /
 
 taccakṣurdevahitaṃ purastācchukramuccarat //
 

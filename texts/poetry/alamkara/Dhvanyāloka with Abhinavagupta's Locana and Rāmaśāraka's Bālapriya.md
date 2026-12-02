@@ -6410,7 +6410,8 @@ saṃkhyātuṃ diṅmātraṃ teṣāmidamuktamasmābhiḥ // 44 //
 
 anantā hi dhvaneḥ prakārāḥ sahṛdayānāṃ vyutpattaye teṣāṃ diṅmātraṃ kathitam /
 
-ity ukta-lakṣaṇo yo dhvanir vivecyaḥ prayatnataḥ sadbhiḥ sat-kāvyaṃ kartuṃ vā jñātuṃ vā samyag abhiyuktaiḥ // 3.45 //
+ity ukta-lakṣaṇo yo dhvanir vivecyaḥ prayatnataḥ sadbhiḥ  
+sat-kāvyaṃ kartuṃ vā jñātuṃ vā samyag abhiyuktaiḥ // 3.45 //
 
 ityuktalakṣaṇo yo dhvanirvivecyaḥ prayatnataḥ sadbhiḥ /  
 satkāvyaṃ kartuṃ vā jñātu vā samyagabhiyuktaiḥ // 45 //
@@ -7023,7 +7024,8 @@ sasaṃvādānāmiti pāṭhaḥ / saṃvādānāmiti tu pāṭhe vākyārtharū
 
 kārikāyāṃ vasturacanetyatra vastupadaṃ vivṛṇoti locane--vastuśabdenetyādi / śakyante / tāni tu tānyevopanibaddhāni na kāvyādiṣu navatāṃ virudhyanti / tathaiva padārtharūpāṇi śleṣādimayānyarthatattvāni / tasmāt-- yadapi tadapi ramyaṃ yatra lokasya kiñcit-sphuritamidamitīyaṃ buddhirabhyujjihīte / sphuraṇeyaṃ kāciditi sahṛdayānāṃ camatkṛtirutpadyate /
 
-anugatam api pūrva-cchāyayā vastu tādṛk sukavir upanibadhnan nindyatāṃ nopayāti // 4.16 //
+anugatam api pūrva-cchāyayā vastu tādṛk  
+sukavir upanibadhnan nindyatāṃ nopayāti // 4.16 //
 
 anugatamapi pūrvacchāyayā vastu tādṛk /  
 sukavirupanibadhnannindyatāṃ nopayāti // 16 //
@@ -7036,7 +7038,8 @@ tathaiva padārtharūpāṇītyatra nāpūrvāṇi ghaṭayituṃ śakyante ity�
 
 abhisandhānīyamiti / anuṣañjanīyamityarthaḥ / kārikāyāṃ yatretyuktyā tatretyadhyāhṛtya kāvyavastunītyanena yojyam / yatretyasya sthāne yā tviti vā pāṭhaḥ / kārikāyāṃ 'yadapī'tyādi / 'yadapi tadapi' yatkiñcittadvastvapi / 'ramyaṃ' kāvye cāru bhavati / tatpadārthaṃ vivṛṇoti--'yatre'tyādi / 'yatra' nibaddhe yasmin vastuni / idaṃ kiñcit sphuritamitīyaṃ buddhiḥ lokasya ujjihīte ityanvayaḥ / tadanugatamapi pūrvacchāyayā vastu tādṛk tādṛkṣaṃ sukavirvivakṣitavyaṅgyavācyārthasamarpaṇasamarthaśabdaracanārūpayā bandhacchāyayopanibadhnannindhatāṃ naiva yāti / taditthaṃ sthitam--- pratāyantāṃ vāco nimitavividhārthāmṛtarasā na sādaḥ kartavyaḥ kavibhiranavadye svaviṣaye / santi navāḥ kāvyārthāḥ paropanibaddhārthaviracane na kaścitkaverguṇa iti bhāvayitvā /
 
-parasvādānecchā-virata-manaso vastu sukaveḥ sarasvaty evaiṣā ghaṭayati yatheṣṭaṃ bhagavatī // 4.17 //
+parasvādānecchā-virata-manaso vastu sukaveḥ  
+sarasvaty evaiṣā ghaṭayati yatheṣṭaṃ bhagavatī // 4.17 //
 
 parasvādānecchāviratamanaso vastu sukaveḥ /  
 sarasvatyevaiṣā ghaṭayati yatheṣṭaṃ bhagavatī // 17 //

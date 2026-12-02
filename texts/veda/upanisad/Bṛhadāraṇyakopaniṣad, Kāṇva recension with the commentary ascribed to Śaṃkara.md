@@ -1301,7 +1301,9 @@ ato hi sarvāṇi rūpāṇyittiṣṭhanti, etadeṣāṃ sāma, etaddhi sarvai
 
 1,6.3 athedānīṃ sarvakarmaviśeṣāṇāṃ mananadarśanātmakānāṃ calanātmakānāṃ ca kriyāsāmānyamātre 'ntarbhāva ucyate / katham? sarveṣaṃ karmaviśeṣāṇāmātmā śarīraṃ sāmānyamātmā, ātmanaḥ karma ātmetyucyate / 'ātmanā hi śarīreṇa karma karoti'ityuktam / śarīre ca sarvaṃ karmābhivyajyat / ataḥ tātsthyāttacchabdaṃ karmakarmasāmānyamātraṃ sarveṣāmukthamityādi pūrvavat / tadetadyathoktaṃ nāma rūpaṃ karma trayamitaretarāśrayam, itaretarābhivyaktikāraṇam, itaretarapralayaṃ saṃhataṃ tridaṇḍaviṣṭambhavat sadekam / kenātmanaikatvam? ityucyate - ayamātmāyaṃ piṇḍaḥ kāryakaraṇātmasaṅghātaḥ tathānnatraye vyākhyātaḥ'etanmayo vā ayamātmā'ityādinā;etāvaddhīdaṃ sarvaṃ vyākṛtamavyākṛtaṃ ca yaduta nāma rūpaṃ karmeti, ātmā u eko 'yaṃ kāryakaraṇasaṅghātaḥ sannadhyātmādhibhūtādhidaivabhāvena vyavasthitametadeva trayaṃ nāma rūpaṃ karmeti /
 
-tadetadvakṣyamāṇam / amṛtaṃ satyenacchannamityetasya vākyasyārthamāha - prāṇo vā amṛtaṃ karaṇātmako 'ntarupaṣṭambhaka ātmabhūto 'bhūto 'vināśī;nāmarūpe satyaṃ kāryātmake śarīrāvasthe;kriyātmakastu prāṇastayorupaṣṭambhako bāhy bāhy ābhyāṃ śarīrātmakābhyāmupajanāpāyadharmibhyāṃ martyābhyāṃ channo 'prakāśīkṛtaḥ / etadevasaṃsārasatatvamavidyāviṣayaṃ pradarśitam / ata ūrdhvaṃ vidyāviṣaya ātmādhigantavya ithi caturthaṃ ārabhyate //3 // //
+tadetadvakṣyamāṇam / amṛtaṃ satyenacchannamityetasya vākyasyārthamāha - prāṇo vā amṛtaṃ karaṇātmako 'ntarupaṣṭambhaka ātmabhūto 'bhūto 'vināśī;nāmarūpe satyaṃ kāryātmake śarīrāvasthe;kriyātmakastu prāṇastayorupaṣṭambhako bāhy bāhy ābhyāṃ śarīrātmakābhyāmupajanāpāyadharmibhyāṃ martyābhyāṃ channo 'prakāśīkṛtaḥ / etadevasaṃsārasatatvamavidyāviṣayaṃ pradarśitam / ata
+
+ūrdhvaṃ vidyāviṣaya ātmādhigantavya ithi caturthaṃ ārabhyate //3 // //
 
 **iti prathamādhyāye ṣaṣṭhamukthabrāhmaṇam //6//**
 

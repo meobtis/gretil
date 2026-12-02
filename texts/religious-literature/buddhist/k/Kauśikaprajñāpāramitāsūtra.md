@@ -20,7 +20,7 @@ keywords:
 
 # Kauśikaprajñāpāramitāsūtra
 
-[^1]**Kauśikaprajñāpāramitāsūtram |**
+**Kauśikaprajñāpāramitāsūtram |**
 
 namo sarvabuddhabodhisattvebhyaḥ ||
 
@@ -36,7 +36,7 @@ evaṃ dānapāramitā - śīlapāramitā - kṣāntipāramitā - vīryapāramit
 
 prajñāpāramitā ucyate yaduta aṣṭādaśaśūnyatā | tadyathā - ādhyātmaśūnyatā bahirdhāśūnyatā ādhyātmābahirdhāśūnyatā śūnyatāśūnyatā mahāśūnyatā paramā(rtha)śūnyatā saṃskṛtaśūnyatā asaṃskṛtaśūnyatā atyantaśūnyatā anādyagraśūnyatā (ana)pakāraśūnyatā prakṛtiśūnyatā svalakṣaṇaśūnyatā sarvadharmaśūnyatā anupalambhaśūnyatā abhāvaśūnyatā svabhāvaśūnyatā abhāvasvabhāvaśūnyatā iti | ayamucyate saṃkṣiptena prajñāpāramiteti ||
 
-(**Kauś, Vaidya 96**) tārakā timiraṃ dīpo māyāvaśyāya buddhudam |  
+tārakā timiraṃ dīpo māyāvaśyāya buddhudam |  
 supinaṃ vidyudabhraṃ ca evaṃ draṣṭavya saṃskṛtamiti ||
 
 anirodhamanutpādamanucchedamaśāśvatam |  
@@ -74,5 +74,3 @@ namaḥ prajñāpāramitāyai | tadyathā - gate gate pāragate pārasaṃgate b
 idamavocadbhagavān | āttamanā āyuṣmān sāriputraḥ śakro devānāmindraste ca bodhisattvā mahāsattvāḥ sā ca sarvāvatī parṣad sadevagandharvamānuṣāsuraśca loko bhagavato bhāṣitamabhyanandan ||
 
 kauśikanāma prajñāpāramitā samāptā ||
-
-[^1]: **Vaidya 95**

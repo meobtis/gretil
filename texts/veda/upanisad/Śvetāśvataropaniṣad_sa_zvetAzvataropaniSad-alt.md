@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_zvetAzvataropaniSad-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml
-source_edition: 'two editions: 1. Isadi nau upanisad. Ed. by Harikrsnadas Goendaka. (Gorakhpur : Gita Press, 2038 samvat), 2. Sri Sri Sruti-ratna-mala. Ed. by Bhakti Sudhakar. (Dhaka : ''Manjusa Printing Works) n.d.'
+source_edition: 'two editions: 1. Isadi nau upanisad. Ed. by Harikrsnadas Goendaka. (Gorakhpur: Gita Press, 2038 samvat), 2. Sri Sri Sruti-ratna-mala. Ed. by Bhakti Sudhakar. (Dhaka: ''Manjusa Printing Works) n.d.'
 contributors:
 - 'data entry: Jan Brzezinski'
 - 'contribution to GRETIL: Jan Brzezinski'

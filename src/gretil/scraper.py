@@ -33,7 +33,8 @@ class GRETILScraper:
         else:
             return RAW_LEGACY_DIR / f"{file_id}.htm"
 
-    async def scrape_entry(self, entry: Dict[str, Any], force: bool = False) -> bool:
+    async def scrape_entry(self, entry: Dict[str, Any], force: bool = False) -> Optional[bool]:
+        """True if the file is in the cache, False if GRETIL does not serve it, None if the download failed."""
         url = entry["source_url"]
         cache_path = self.get_cache_path(entry)
         try:
@@ -44,7 +45,7 @@ class GRETILScraper:
             return True
         except Exception as e:
             logger.error(f"Failed to download {entry['id']} from {url}: {e}")
-            return False
+            return None
 
     async def scrape_all(
         self,
@@ -66,29 +67,35 @@ class GRETILScraper:
             )
 
         success = 0
-        failed = 0
         unavailable: List[Dict[str, Any]] = []
+        errors: List[str] = []
 
         async def worker(item):
-            nonlocal success, failed
+            nonlocal success
             ok = await self.scrape_entry(item, force=force)
             if ok:
                 success += 1
+            elif ok is None:
+                errors.append(item["id"])
             else:
-                failed += 1
                 unavailable.append({k: item[k] for k in ("id", "catalog_title", "source_url", "section")})
             if progress and task_id is not None:
                 progress.advance(task_id)
 
         await asyncio.gather(*(worker(e) for e in entries))
 
-        # Texts that GRETIL's index lists but that it does not serve (404 or empty); a complete run records them.
+        # Texts that GRETIL's index lists but that it does not serve (404 or empty); a complete run records them. A
+        # download that failed for another reason says nothing about that, so it leaves the record as it was.
         if category == "sanskrit" and not limit:
+            if errors and UNAVAILABLE_PATH.exists():
+                before = json.loads(UNAVAILABLE_PATH.read_text(encoding="utf-8"))
+                unavailable += [e for e in before if e["id"] in errors]
             unavailable.sort(key=lambda e: e["id"])
             UNAVAILABLE_PATH.write_text(json.dumps(unavailable, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
         return {
             "total": len(entries),
             "success": success,
-            "failed": failed,
+            "unavailable": len(entries) - success - len(errors),
+            "failed": len(errors),
         }

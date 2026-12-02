@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_adhikaraNavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_adhikaraNavastu.xml
 source_edition: 'R. Gnoli: The Gilgit Manuscript of the Śayanāsanavastu and the Adhikaraṇavastu, Being the 15th and 16th Sections of the Vinaya of the Mūlasarvāstivādin, Roma 1978 (Serie Orientale Roma, 50)'
+content_note: Pairs of the letter ḥ around a word or passage (ḥdarśanāyaḥ) stand in GRETIL's file for editorial marks that were damaged there; they are left as they are. After the closing colophon come an appendix of the printed volume (a leaf of the Bhaiṣajyavastu) and the editor's index of English section titles.
 contributors:
 - 'data entry: Seishi Karashima'
 - 'contribution to GRETIL: Seishi Karashima'

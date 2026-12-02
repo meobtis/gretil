@@ -784,7 +784,8 @@ priye sneho bhaven madhu /
 svayaṃ prakaṭa-mādhuryo  
 nānā-rasa-samāhṛtiḥ // 170 //
 
-mattatoṣma-dharaḥ sneho madhu-sāmyān madhūcyate // 171 //
+mattatoṣma-dharaḥ sneho  
+madhu-sāmyān madhūcyate // 171 //
 
 udāharaṇaṃ yathā (UN 14.95)--
 
@@ -1500,7 +1501,8 @@ pratapta-hemāṅga-ruciṃ manojñāṃ
 śrī-rādhikā-pāda-saroja-dāsīṃ  
 tāṃ mañjulālīṃ niyataṃ bhajāmi // 330 //
 
-vaiśākha-kuñjād āgneye kuñjo 'sti sumanoharaḥ vilāsānandado nāmnā-trāste vilāsa-mañjarī // 331 //
+vaiśākha-kuñjād āgneye kuñjo 'sti sumanoharaḥ  
+vilāsānandado nāmnā-trāste vilāsa-mañjarī // 331 //
 
 vilāsa-mañjarī rūpa-mañjarī-sakhyam āśritā /  
 svakāntyā sadṛśīṃ cakre yā divyāṃ svarṇa-ketakīm // 332 //

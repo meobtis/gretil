@@ -7,10 +7,8 @@ script: iast
 language: sa
 gretil_id: jvkasipu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/jvkasipu.htm
-source_edition: 'Based on the ed. by Aryendra Sharma:'
+source_edition: 'Aryendra Sharma (ed.): Kasika - a commentary on Panini''s grammar by Vamana and Jayaditya. Hyderabad : Osmania University, Sanskrit Academy 1969-1985 (Samskrtaparisadgranthavali, 17-)'
 contributors:
-- 'Based on the ed. by Aryendra Sharma:'
-- Kasika - a commentary on Panini's grammar by Vamana and Jayaditya.
 - Input by Ms. Mari Minamino, Kyoto
 licence: GRETIL legacy reference
 keywords:

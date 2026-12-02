@@ -8,14 +8,16 @@ language: sa
 gretil_id: sa_vijJAnezvara-mitAkSarA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vijJAnezvara-mitAkSarA.xml
 author: Vijñāneśvara
+source_edition: Narayan Ram Acharya Yājñavalkyasmṛti of Yogīśvara Yājñavalkya with the commentary Mitākṣarā of Vijñāneśvara, notes, varient readings, etc Bombay Nirnaya Sagar Press | Umesh Chandra Pandeya Yājñavalkyasmr̦tiḥ. Śrīmadyogīśvaramaharṣiyājñavalkyapraṇītā. Vijñāneśvarapraṇīta ʼMitākṣarāʼ vyākhyayā. ʼPrakāśāʼ Hindīvyākhyayā ca vibhūṣitā Vārāṇasī Caukhambā Saṃskṛta Sīrīja Āphisa Kāśī Saṃskṛta granthamālā 178 | S. S. Setlur The Mitakshara Madras Brahmavadin Press
 contributors:
 - 'editing, formatting, and color coding: Patrick Olivelle'
 - 'data entry (1.1-25): Donald R. Davis, Jr.'
 - 'data entry (1.26-2.80): Amy Hyne-Sutherland'
 - 'data entry (2.80-3.334): Nikola Rajić'
-- 'contribution to GRETIL and SARIT: Donald R. Davis, Jr.'
+- 'contribution to GRETIL and SARIT: Donald R. Davis, Jr., Patrick Olivelle'
 - 'initial normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 - 'header optimization: Dominik Wujastyk'
+licence: Creative Commons Attribution-ShareAlike 4.0 International License.
 keywords:
 - Sanskrit -- Śāstra -- Dharma -- Nibandha
 - Sanskrit -- Śāstra -- Dharma -- Smṛti
@@ -1097,7 +1099,7 @@ tadanantaraṃ vedātharvetihāsapurāṇāni samastāni vyastāni vā ādhyātm
 
 balikarma bhūtayajñaḥ | svadhā pitṛyajñaḥ | homo devayajñaḥ | svādhyāyo brahmayajñaḥ | atithisatkriyā manuṣyayajñaḥ | ete pañca mahāyajñā aharahaḥ kartavyāḥ nityatvāt | yat punar eṣāṃ phalaśravaṇaṃ tad eṣāṃ pāvanatvakhyāpanārthaṃ na kāmyatvapratipādanāya || 1.102 ||
 
-**devebhyaś ca hutād annāc chetṣād bhūtabaliṃ haret |** || 1.103 ||
+**devebhyaś ca hutād annāc chetṣād bhūtabaliṃ haret |** 1.103 ||
 
 **annaṃ bhūmau śvacāṇḍālavāyasebhyaś ca nikṣipet ||** 1.03 ||
 
@@ -1961,7 +1963,7 @@ iti manusmaraṇāt || 1.182 || 1.183 ||
 *yañjapātrādīnāṃ prokṣaṇena śuddhiḥ |*
 
 **sphyaśūrpājinadhānyānāṃ musalolūkhalānasām |**  
-**prokṣaṇaṃ saṃhatānāṃ ca bahūnāṃ dhānyavāsasām |** || 1.184 ||
+**prokṣaṇaṃ saṃhatānāṃ ca bahūnāṃ dhānyavāsasām |** 1.184 ||
 
 sphyo vajro yajñāṅgam | anaḥ śakaṭam | śeṣaṃ prasiddham | eteṣām uṣṇena vāriṇā śuddhiḥ | punar ajinagrahaṇaṃ yajñāṅgājinaprāptyartham | saṃhatānām aśuddhidravyārabdhāvayavināṃ bahūnāṃ dhānyānāṃ vāsasāṃ ca | vāsograhaṇam uktaśuddhīnām upalakṣaṇārtham | uktaśuddhīnāṃ dhānyavāsaḥprabhṛtīnāṃ bahūnāṃ ca rāśīkṛtānāṃ prokṣaṇenaiva śuddhiḥ | bahutvaṃ ca spṛṣṭāpekṣayā | etad uktaṃ bhavati: yadā dhānyāni vastrādīni vā rāśīkṛtāni tatra caṇḍālādispṛṣṭāny alpāni bahūni cāspṛṣṭāni tatra spṛṣṭānām uktaiva śuddhir itareṣāṃ prokṣaṇam iti | tathā ca smṛtyantaram |
 
@@ -2047,7 +2049,7 @@ paṇyaṃ paṇārhaṃ vikreyaṃ yavavrīhyādi | anekakretṛjanakaraparigha
 *idānīṃ bhūśuddhim āha |*
 
 **bhūśuddhir mārjānād dāhāt kālād gokramaṇāt tathā |**  
-**sekād ullekhanāl lepād gṛhaṃ mārjanalepanāt |** || 1.188 ||
+**sekād ullekhanāl lepād gṛhaṃ mārjanalepanāt |** 1.188 ||
 
 mārjanyāṃ pāṃsutṛṇādīnāṃ protsāraṇāṃ mārjanam | dāhas tṛṇakāṣṭhādyaiḥ | kālo yāvatā kālena lepādikṣayo bhavati tāvān | gokramaṇaṃ gavāṃ pādaparighaṭṭanam | sekaḥ kṣīragomūtragomayavāribhiḥ pravarṣaṇaṃ vā | ullekhanaṃ takṣaṇaṃ khananaṃ vā | lepo gomayādibhiḥ | etair mārjādibhiḥ samastair vyastair vā amedhyādiduṣṭā malinā ca bhūmiḥ śudhyati | tathā ca devalḥ,
 
@@ -7607,10 +7609,10 @@ ity udakavidhiḥ ||
 
 *idānīṃ viṣavidhānam āha |*
 
-**tvaṃ viṣa brahmaṇaḥ putraḥ satyadharme vyavasthitaḥ |** || 2.110 ||
+**tvaṃ viṣa brahmaṇaḥ putraḥ satyadharme vyavasthitaḥ |** 2.110 ||
 
 **trāyasvāsmād abhīśāpāt satyena bhava me 'mṛtam || 2.110cd evam uktvā viṣaṃ śārṅgaṃ bhakṣayed dhimaśailajam |**  
-**yasya vegair vinā jīryec chuddhiṃ tasya vinirdiśet |** || 2.111 ||
+**yasya vegair vinā jīryec chuddhiṃ tasya vinirdiśet |** 2.111 ||
 
 tvaṃ viṣa ityādimantreṇa viṣam abhimantrya kartā viṣaṃ himaśailajaṃ śṛṅgabhavaṃ bhakṣayet | tac ca bhakṣitaṃ sat yasya viṣavegair vinā jīryati sa śuddho bhavati | viṣavego nāma dhātor dhātvantaraprāptiḥ |
 
@@ -13217,7 +13219,7 @@ ityādīni ṛṣyaśṛṅgādivacanāni vigītatvabuddhyānādriyamāṇair dh
 
 *gurvādiṣv atideśam āha |*
 
-**gurvantevāsyanūcānamātulaśrotriyeṣu ca |** || 3.24 ||
+**gurvantevāsyanūcānamātulaśrotriyeṣu ca |** 3.24 ||
 
 gurur upādhyāyo 'ntevāsī śiṣyo 'nūcāno 'ṅgānāṃ pravaktā mātulagrahaṇenātmabandhavo mātṛbandhavaḥ pitṛbandhavaś ca yonisaṃbaddhā upalakṣyante | te ca patnīduhitaraḥ (YDh 3.135) ity atra darśitāḥ | śrotriya ekaśākhādhyāyī, ekāṃ śākham adhītya śrotriyaḥ (cf. ĀpDh 2.6.4) iti baudhāyanasmaraṇāt | eṣūparateṣv ahorātram āśaucam | yas tu mukhyo guruḥ pitā taduparame sapiṇḍatvād daśāham eva | yas tu pitā putrān utpādya saṃskṛtya vedān adhyāpya vedārthaṃ grāhayitvā vṛttiṃ ca vidadhāti tasya mahāgurutvāt taduparame dvādaśarātraṃ vā | mahāguruṣu dānādhyayane varjayeran (ĀśGṛ 4.4.17) ity āśvalāyanenoktaṃ draṣṭavyam | ācāryoparame tu trirāram eva | yathāha manuḥ |
 
@@ -18466,7 +18468,7 @@ ityādi saṃvartādyair uktam | etac ca prapañcitaṃ prāk ||
 
 *mithyābhiśaṃsinaḥ prāyaścittavivakṣayā tadupayogyarthavādaṃ tāvad āha |*
 
-**mithyābhiśaṃsino doṣo dviḥ samo bhūtavādinaḥ |** || 3.284 ||
+**mithyābhiśaṃsino doṣo dviḥ samo bhūtavādinaḥ |** 3.284 ||
 
 **mithyābhiśastadoṣaṃ ca samādatte mṛṣā vadan ||**
 

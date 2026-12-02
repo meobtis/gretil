@@ -548,7 +548,7 @@ tatra kṣutasyāniyatakālatvāt ādāvaśakyamācamanamiti cet tatrāpi nityap
 evaṃ ca bhojane ādāvante cca dvirācamanaṃ svāpādāvekamante ca dviḥ /  
 kṣutasyāniyatatvādanta eva dviriti siddhāntaḥ //
 
-idānīnucchiṣṭasaṃśleṣe aśucitve prāpte āhadantaśliṣṭeṣu dantavadanyatra jihvābhimarśanāt //
+idānīnucchiṣṭasaṃśleṣe aśucitve prāpte āha- dantaśliṣṭeṣu dantavadanyatra jihvābhimarśanāt //
 
 daśanāntaralagneṣu bhakṣyabhojyāvayaveṣu dantavat anucchiṣṭo bhavatītyarthaḥ /  
 na cejjihvayā saṃspṛśyante //

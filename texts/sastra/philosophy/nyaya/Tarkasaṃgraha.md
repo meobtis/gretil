@@ -61,7 +61,7 @@ cakṣurmātragrāhyo guṇo rūpam / tac ca śuklanīlapītaraktaharitakapiśac
 
 rasanagrāhyo guṇo rasaḥ / sa ca madhurāmlalavaṇakaṭukaṣāyatiktabhedāt ṣaḍvidhaḥ / pṛthivyāṃ ṣaḍvidhaḥ / jale madhura eva // 20 //[^20]
 
-ghrāṇagrāhyo guṇo gandhaḥ / sa ca dvividhaḥ surabhirasurabhiś ca / pṛthivīmātravṛttiḥ / // 21 //[^21]
+ghrāṇagrāhyo guṇo gandhaḥ / sa ca dvividhaḥ surabhirasurabhiś ca / pṛthivīmātravṛttiḥ / 21 //[^21]
 
 tvagindriyamātragrāhyo guṇo saparśaḥ / sa ca trividhaḥ śitoṣṇānuṣṇāśītabhedāt / pṛthivyaptejovāyuvṛttiḥ / tatra śīto jale / uṣṇas tejasi / anuṣṇāśītaḥ pṛthivīvāyvoḥ // 22 //[^22]
 
@@ -93,13 +93,13 @@ sa dvividho yathārtho 'yathārthaś ca / tadvati tatprakārako 'nubhavo yathār
 
 yathārthānubhavaś caturvidhaḥ pratyakṣānumityupamitiśabdabhedāt / tatkaraṇam api caturvidhaṃ pratyakṣānumānopamānaśabdabhedāt // 36 //[^36]
 
-asādhāraṇam kāraṇaṃ karaṇam / // 37 //[^37]
+asādhāraṇam kāraṇaṃ karaṇam / 37 //[^37]
 
-kāryaniyatapūrvavṛtti kāraṇam / // 38 //[^38]
+kāryaniyatapūrvavṛtti kāraṇam / 38 //[^38]
 
-kāryaṃ prāgabhāvapratiyogi / // 39 //[^39]
+kāryaṃ prāgabhāvapratiyogi / 39 //[^39]
 
-kāraṇaṃ trividhaṃ samavāyyasamavāyinimittabhedāt / yat samavetaṃ kāryam utpadyate tat samavāyikāraṇam / yathā tantavaḥ paṭasya paṭaś ca khagatarūpādeḥ / kāryeṇa kāraṇena vā sahaikasminn arthe samavetatve sati yat kāraṇaṃ tad asamavāyikāraṇam / yathā tantusaṃyogaḥ paṭasya tanturūpaṃ paṭarūpasya / tadubhayabhinnaṃ kāraṇaṃ nimittakāraṇam / yathā turīvemādikaṃ paṭasya / // 40 //[^40]
+kāraṇaṃ trividhaṃ samavāyyasamavāyinimittabhedāt / yat samavetaṃ kāryam utpadyate tat samavāyikāraṇam / yathā tantavaḥ paṭasya paṭaś ca khagatarūpādeḥ / kāryeṇa kāraṇena vā sahaikasminn arthe samavetatve sati yat kāraṇaṃ tad asamavāyikāraṇam / yathā tantusaṃyogaḥ paṭasya tanturūpaṃ paṭarūpasya / tadubhayabhinnaṃ kāraṇaṃ nimittakāraṇam / yathā turīvemādikaṃ paṭasya / 40 //[^40]
 
 tad etattrividhakāraṇamadhye yad asādhāraṇaṃ kāraṇaṃ tad eva karaṇam // 41 //[^41]
 

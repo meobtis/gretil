@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_pataJjali-yogasUtra-with-bhASya-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pataJjali-yogasUtra-with-bhASya-alt.xml
 author: Patañjali
-source_edition: Anandasrama Sanskrit Series ; 47 (1978) [original ed. 1904]
+source_edition: Anandasrama Sanskrit Series; 47 (1978) [original ed. 1904]
 contributors:
 - 'data entry: Muneo Tokunaga'
 - 'contribution to GRETIL: Muneo Tokunaga'

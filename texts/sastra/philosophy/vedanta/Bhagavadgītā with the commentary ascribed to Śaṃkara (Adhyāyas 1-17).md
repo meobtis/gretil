@@ -629,7 +629,9 @@ sarveṣu vedokteṣu karmasu yāny uktāny anantāni phalāni tāni nāpekṣya
 yāvān artha udapāne sarvataḥ saṃplutodake |  
 tāvān sarveṣu vedeṣu brāhmaṇasya vijānataḥ || 2.46 ||
 
-yathā loke kūpa-taḍāgādy-anekasmin udapāne paricchinnodake yāvān yāvat-parimāṇaḥ snāna-pānādir arthaḥ phalaṃ prayojanaṃ sa sarvo 'rthaḥ sarvataḥ saṃplutodake 'pi yo 'rthaḥ tāvān eva saṃpadyate, tatra antarbhavatīty arthaḥ | evaṃ tāvān tāvat-parimāṇa eva saṃpadyate sarveṣu vedeṣu vedokteṣu karmasu yo 'rthaḥ yat karma-phalaṃ so 'rthaḥ brāhmaṇasya saṃnyāsinaḥ paramārtha-tattvaṃ vijānataḥ yo 'rthaḥ yat vijñāna-phalaṃ sarvataḥ saṃplutodaka-sthānīyaṃ tasmin tāvān eva saṃpadyate tatraivāntarbhavatīty arthaḥ | yathā kṛtāya vijitāyādhareyāḥ saṃyanty evam enaṃ sarvaṃ tad abhisameti yat kiṃcit prajāḥ sādhu kurvanti yas tad veda yat sa veda [ChāU 4.1.2] iti śruteḥ | sarvaṃ karmākhilam iti ca vakṣyati | tasmāt prāk jñāna-niṣṭhādhikāra-prāpteḥ karmaṇy adhikṛtena kūpa-taḍāgādy-artha-sthānīyam api karma kartavyam || 2.46 ||
+yathā loke kūpa-taḍāgādy-anekasmin udapāne paricchinnodake yāvān yāvat-parimāṇaḥ snāna-pānādir arthaḥ phalaṃ prayojanaṃ sa sarvo 'rthaḥ sarvataḥ saṃplutodake 'pi yo 'rthaḥ tāvān eva saṃpadyate, tatra antarbhavatīty arthaḥ | evaṃ tāvān tāvat-parimāṇa eva saṃpadyate sarveṣu vedeṣu vedokteṣu karmasu yo 'rthaḥ yat karma-phalaṃ so 'rthaḥ brāhmaṇasya saṃnyāsinaḥ paramārtha-tattvaṃ vijānataḥ yo 'rthaḥ yat vijñāna-phalaṃ sarvataḥ saṃplutodaka-sthānīyaṃ tasmin tāvān eva saṃpadyate tatraivāntarbhavatīty arthaḥ | yathā kṛtāya vijitāyādhareyāḥ saṃyanty evam enaṃ sarvaṃ tad abhisameti yat kiṃcit prajāḥ sādhu kurvanti yas tad veda yat sa veda [ChāU 4.1.2] iti śruteḥ | sarvaṃ karmākhilam iti ca vakṣyati | tasmāt prāk jñāna-niṣṭhādhikāra-prāpteḥ karmaṇy adhikṛtena
+
+kūpa-taḍāgādy-artha-sthānīyam api karma kartavyam || 2.46 ||
 
 \==============================
 
@@ -1493,7 +1495,9 @@ etenākarmaṇi karma-darśanaṃ pratyuktam | na hy akarmaṇi karmeti darśana
 
 nanu karmaṇi yad akarma-darśanam akarmaṇi vā karma-darśanaṃ, na tan-mithyā-jñānam | kiṃ tarhi gauṇaṃ phala-bhāvābhāva-nimittam ? na, karmākarma-vijñānād api gauṇāt phalasyāśravaṇāt | nāpi śruta-hānya-śruta-parikalpanayā kaścid viśeṣo labhyate | sva-śabdenāpi śakyaṃ vaktuṃ nitya-karmaṇāṃ phalaṃ nāsty akaraṇāc ca teṣāṃ naraka-pātaḥ syād iti | tatra vyājena para-vyāmoha-rūpeṇa karmaṇy akarma yaḥ paśyed ity ādinā kim ? tatraiva vyācakṣāṇena bhagavatoktaṃ vākyaṃ loka-vyāmohārtham iti vyaktaṃ kalpitaṃ syāt | na caitac chadma-rūpeṇa vākyena rakṣaṇīyaṃ vastu, nāpi śabdāntareṇa punaḥ punar ucyamānaṃ subodhaṃ syād ity evaṃ vaktuṃ yuktam | karmaṇy evādhikāras te [Gītā 2.47] ity atra hi sphuṭatara ukto 'rtho na punar vaktavyo bhavati | sarvatra ca praśastaṃ boddhavyaṃ ca kartavyam eva, na niṣprayojanaṃ boddhavyam ity ucyate |
 
-na ca mithyā-jñānaṃ boddhavyaṃ bhavati tat-pratyupasthāpitaṃ vā vastv-ābhāsam | nāpi nityānām akaraṇād abhāvāt prayavāya-bhāvotpattiḥ | nāsato vidyate bhāvo [Gītā 2.16] iti vacanāt | tat-katham asataḥ saj jāyate [ChāU 6.2.2] iti ca darśitam | asataḥ saj-janma-pratiṣedhād asataḥ sad-utpattiṃ bruvatā 'sad eva sad bhavet | sac cāsad bhaved ity uktaṃ syāt | tac cāyuktaṃ, sarva-pramāṇa-virodhāt | na ca niṣphalaṃ vidadhyāt karma śāstraṃ duḥkha-svarūpatvāt | duḥkhasya ca buddhi-pūrvakatayā kāryatvānupapatteḥ | tad-akaraṇe ca naraka-pātābhyupagame 'narthāyaiva | ubhayathāpi karaṇe 'karaṇe ca śāstraṃ niṣphalaṃ kalpitaṃ syāt | svābhyupagama-virodhaś ca nityaṃ niṣphalaṃ karmety abhyupagamya mokṣa-phalāyeti bruvataḥ | tasmād yathā-śruta evārthaḥ karmaṇy akarma ya ity ādeḥ | tathā ca vyākhyāto 'smābhiḥ ślokaḥ || 4.18 ||
+na ca mithyā-jñānaṃ boddhavyaṃ bhavati tat-pratyupasthāpitaṃ vā vastv-ābhāsam | nāpi nityānām akaraṇād abhāvāt prayavāya-bhāvotpattiḥ | nāsato vidyate bhāvo [Gītā 2.16] iti vacanāt | tat-katham asataḥ saj jāyate [ChāU 6.2.2] iti ca darśitam | asataḥ saj-janma-pratiṣedhād asataḥ sad-utpattiṃ bruvatā 'sad eva sad bhavet | sac cāsad bhaved ity uktaṃ syāt | tac cāyuktaṃ, sarva-pramāṇa-virodhāt | na ca niṣphalaṃ vidadhyāt karma śāstraṃ duḥkha-svarūpatvāt | duḥkhasya ca buddhi-pūrvakatayā kāryatvānupapatteḥ | tad-akaraṇe ca naraka-pātābhyupagame 'narthāyaiva | ubhayathāpi karaṇe 'karaṇe ca śāstraṃ niṣphalaṃ kalpitaṃ syāt | svābhyupagama-virodhaś ca nityaṃ niṣphalaṃ karmety abhyupagamya mokṣa-phalāyeti bruvataḥ | tasmād yathā-śruta evārthaḥ karmaṇy akarma ya ity ādeḥ | tathā ca vyākhyāto
+
+'smābhiḥ ślokaḥ || 4.18 ||
 
 \==============================
 
@@ -1524,7 +1528,9 @@ nirāśīr nirgatā āśiṣo yasmāt sa nirāśīḥ | yata-cittātmā cittam a
 
 kiṃ ca śārīraṃ kevalaṃ karmety atra kiṃ śarīra-nirvartyaṃ śārīraṃ karmābhipretam ? āho svic charīra-sthiti-mātra-prayojanaṃ śārīraṃ karma ? iti | kiṃ cāto yadi śarīra-nirvartyaṃ śārīraṃ karma yadi vā śarīra-sthiti-mātra-prayojanaṃ śarīram ? iti | ucyate -- yadā śarīra-nirvartyaṃ karma śārīram abhipretaṃ syāt tadā dṛṣṭādṛṣṭa-prayojanaṃ karma pratiṣiddham api śarīreṇa kurvan nāpnoti kilbiṣam iti bruvato viruddhābhidhānaṃ prasajyeta | śāstrīyaṃ ca karma dṛṣṭādṛṣṭa-prayojanaṃ śarīreṇa kurvan nāpnoti kilbiṣam ity api bruvato 'prāpta-pratiṣedha-prasaṅgaḥ | śārīraṃ karma kurvan iti viśeṣaṇāt kevala-śabda-prayogāc ca vāṅ-manasa-nirvartyaṃ karma vidhi-pratiṣedha-viṣayaṃ dharmādharma-śabda-vācyaṃ kurvan prāpnoti kilbiṣam ity uktaṃ syāt |
 
-tatrāpi vāṅ-manasābhyāṃ vihitānuṣṭhāna-pakṣe kilbiṣa-prāpti-vacanaṃ viruddham āpadyeta | pratiṣiddha-sevi-pakṣe 'pi bhūtārthānuvāda-mātram anarthakaṃ syāt | yadā tu śarīra-sthiti-mātra-prayojanaṃ śārīraṃ karmābhipretaṃ bhavet, tadā dṛṣṭādṛṣṭa-prayojanaṃ karma vidhi-pratiṣedha-gamyaṃ śarīra-vāṅ-manasa-nirvartyam anyad akruvaṃs tair eva śarīrādibhiḥ śarīra-sthiti-mātra-prayojanaṃ kevala-śabda-prayogāt ahaṃ karomi ity abhimāna-varjitaḥ śarīrādi-ceṣṭā-mātraṃ loka-dṛṣṭyā kurvan nāpnoti kilbiṣam | evambhūtasya pāpa-śabda-vācya-kilbiṣa-prāpty-asambhavāt kilbiṣaṃ saṃsāraṃ nāpnoti | jñānāgni-dagdha-sarva-karmatvād apratibandhena mucyate eveti pūrvokta-samyag-darśana-phalānuvāda evaiṣaḥ | evaṃ śarīraṃ kevalaṃ karma ity asyārthasya parigrahe niravadyaṃ bhavati || 4.21 ||
+tatrāpi vāṅ-manasābhyāṃ vihitānuṣṭhāna-pakṣe kilbiṣa-prāpti-vacanaṃ viruddham āpadyeta | pratiṣiddha-sevi-pakṣe 'pi bhūtārthānuvāda-mātram anarthakaṃ syāt | yadā tu śarīra-sthiti-mātra-prayojanaṃ śārīraṃ karmābhipretaṃ bhavet, tadā dṛṣṭādṛṣṭa-prayojanaṃ karma vidhi-pratiṣedha-gamyaṃ śarīra-vāṅ-manasa-nirvartyam anyad akruvaṃs tair eva śarīrādibhiḥ śarīra-sthiti-mātra-prayojanaṃ kevala-śabda-prayogāt ahaṃ karomi ity abhimāna-varjitaḥ śarīrādi-ceṣṭā-mātraṃ loka-dṛṣṭyā kurvan nāpnoti kilbiṣam | evambhūtasya pāpa-śabda-vācya-kilbiṣa-prāpty-asambhavāt kilbiṣaṃ saṃsāraṃ nāpnoti | jñānāgni-dagdha-sarva-karmatvād apratibandhena mucyate eveti pūrvokta-samyag-darśana-phalānuvāda evaiṣaḥ | evaṃ śarīraṃ kevalaṃ karma ity asyārthasya parigrahe
+
+niravadyaṃ bhavati || 4.21 ||
 
 \==============================
 
@@ -2005,7 +2011,9 @@ tair virudhyetaś caturthāśrama-pratiṣedhaḥ | tasmān muner yogam āruruk�
 anāśritaḥ karma-phalaṃ kāryaṃ karma karoti yaḥ |  
 sa saṃnyāsī ca yogī ca na niragnir na cākriyaḥ || 6.1 ||
 
-anāśrito -- nāśrito 'nāśritaḥ | kim ? karma-phalaṃ karmaṇāṃ phalaṃ karma-phalaṃ yat tad-anāśritaḥ, karma-phala-tṛṣṇā-rahita ity arthaḥ | yo hi karma-phale tṛṣṇāvān sa karma-phalam āśrito bhavati | ayaṃ tu tad-viparītaḥ, ato 'nāśritaḥ karma-phalam | evaṃbhūtaḥ san kāryaṃ kartavyaṃ nityaṃ kāmya-viparītam agnihotrādikaṃ karma karoti nirvartayati | yaḥ kaścid īdṛśaḥ karmī sa karmy antarebhyo viśiṣyate | ity evam artham āha - sa saṃnyāsī ca yogī ceti | saṃnyāsaḥ parityāgaḥ sa yasyāsti sa saṃnyāsī ca yogī ca | yogaś citta-samādhānaṃ sa yasyāsti sa yogī ceti evaṃguṇa-saṃpanno 'yaṃ mantavyaḥ | na kevalaṃ niragnir akriya eva saṃnyāsī yogī ceti mantavyaḥ | nirgatāḥ agnayaḥ karmāṅga-bhūtā yasmāt sa niragniḥ | akriyaś cānagni-sādhanāpy avidyamānāḥ kriyās tapo-dānādikā yasyāsāv akriyaḥ || 6.1 ||
+anāśrito -- nāśrito 'nāśritaḥ | kim ? karma-phalaṃ karmaṇāṃ phalaṃ karma-phalaṃ yat tad-anāśritaḥ, karma-phala-tṛṣṇā-rahita ity arthaḥ | yo hi karma-phale tṛṣṇāvān sa karma-phalam āśrito bhavati | ayaṃ tu tad-viparītaḥ, ato 'nāśritaḥ karma-phalam | evaṃbhūtaḥ san kāryaṃ kartavyaṃ nityaṃ kāmya-viparītam agnihotrādikaṃ karma karoti nirvartayati | yaḥ kaścid īdṛśaḥ karmī sa karmy antarebhyo viśiṣyate | ity evam artham āha - sa saṃnyāsī ca yogī ceti | saṃnyāsaḥ parityāgaḥ sa yasyāsti sa saṃnyāsī ca yogī ca | yogaś citta-samādhānaṃ sa yasyāsti sa yogī ceti evaṃguṇa-saṃpanno 'yaṃ mantavyaḥ | na kevalaṃ niragnir akriya eva saṃnyāsī yogī ceti mantavyaḥ | nirgatāḥ agnayaḥ karmāṅga-bhūtā yasmāt sa niragniḥ | akriyaś cānagni-sādhanāpy avidyamānāḥ
+
+kriyās tapo-dānādikā yasyāsāv akriyaḥ || 6.1 ||
 
 \==============================
 
@@ -3031,7 +3039,9 @@ hetunānena kaunteya jagad viparivartate || 9.10 ||
 
 mayādhyakṣeṇa sarvato dṛśi-mātra-svarupeṇāvikriyātmanādhyakṣeṇa mayā, mama māyā triguṇātmikāvidyā-lakṣaṇā prakṛtiḥ sūyate utpādayati sa-carācaraṃ jagat | tathā ca mantra-varṇaḥ -
 
-eko devaḥ sarva-bhūteṣu gūḍhaḥ sarva-vyāpī sarva-bhūtāntarātmā | karmādhyakṣaḥ sarva-bhūtādhivāsaḥ sākṣī cetā kevalo nirguṇaś ca || [ŚvetU 6.11] iti |
+eko devaḥ sarva-bhūteṣu gūḍhaḥ sarva-vyāpī sarva-bhūtāntarātmā | karmādhyakṣaḥ sarva-bhūtādhivāsaḥ
+
+sākṣī cetā kevalo nirguṇaś ca || [ŚvetU 6.11] iti |
 
 hetunā nimittenānenādhyakṣatvena kaunteya jagat sa-carācaraṃ vyaktāvyaktātmakaṃ viparivartate sarvāvasthāsu | dṛśi-karmatvāpatti-nimittā hi jagataḥ sarvā pravṛttiḥ - aham idaṃ bhokṣye, paśyāmīdam, śṛṇomīdam, sukham anubhavāmi, duḥkham anubhavāmi, tad-artham idaṃ kariṣye, idaṃ jñāsyāmi, ity ādyāvagati-niṣṭhāvagaty-avasānaiva | yo asyādhyakṣaḥ parame vyoman [Ṛk 8.7.17.7, TaittB 2.8.9] ity ādayaś ca mantrā etam arthaṃ darśayanti | tataś caikasya devasya sarvādhyakṣa-bhūta-caitanya-mātrasya paramārthataḥ sarva-bhogānabhisaṃbandhino 'nyasya cetanāntarasyābhāve bhoktur anyasyābhāvāt | kiṃ-nimitteyaṃ sṛṣṭir ity atra praśna-prativacane 'nupapanne, ko addhā veda ka iha pravocat | kuta ājātā kuta iyaṃ visṛṣṭiḥ [Ṛk 8.7.17.8] ity ādi-mantra-varṇebhyaḥ | darśitaṃ ca bhagavatā - ajñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ [Gītā 5.15] iti || 9.10 ||
 
@@ -4236,7 +4246,9 @@ dhyānāt karma-phala-tyāgas tyāgāc chāntir anantaram || 12.12 ||
 
 śreyo hi praśasyataraṃ jñānam | kasmāt ? viveka-pūrvakād abhyāsāt | tasmād api jñānāj jñāna-pūrvakaṃ dhyānaṃ viśiṣyate | jñānavato dhyānād api karma-phala-tyāgo viśiṣyata ity anuṣajyate | evaṃ karma-phala-tyāgāt pūrva-viśeṣaṇavataḥ śāntir upaśamaḥ sa-hetukasya saṃsārasyānantaram eva syāt, na tu kālāntaram apekṣate |
 
-ajñasya karmaṇi pravṛttasya pūrvopadiṣṭopāyānuṣṭhānāśaktau sarva-karmaṇāṃ phala-tyāgaḥ śreyaḥ-sādhanam upadiṣṭam, na prathamam eva | ataś ca śreyo hi jñānam abhyāsād ity uttarottara-viśiṣṭatvopadeśena sarva-karma-phala-tyāgaḥ stūyate, saṃpanna-sādhanānuṣṭhānāśaktau anuṣṭheyatvena śrutatvāt | kena sādharmyeṇa stutitvam ? yadā sarve pramucyanta iti sarva-kāma-prahāṇād amṛtatvam uktam | tat prasiddham | kāmāś ca sarve śrauta-smārta-karmaṇāṃ phalāni | tat-tyāge ca viduṣo dhyāna-niṣṭhasyānantaraiva śāntir iti sarva-kāma-tyāga-sāmānyam ajña-karma-phala-tyāgasyāstīti tat-sāmānyāt sarva-karma-phala-tyāga-stutir iyaṃ prarocanārthā | yathāgastyena brāhmaṇena samudraḥ pīta itīdānīṃtanā api brāhmaṇā brāhmaṇatva-sāmānyāt stūyante, evaṃ karma-phala-tyāgāt karma-yogasya śreyaḥ sādhanatvam abhihitam || 12.12 ||
+ajñasya karmaṇi pravṛttasya pūrvopadiṣṭopāyānuṣṭhānāśaktau sarva-karmaṇāṃ phala-tyāgaḥ śreyaḥ-sādhanam upadiṣṭam, na prathamam eva | ataś ca śreyo hi jñānam abhyāsād ity uttarottara-viśiṣṭatvopadeśena sarva-karma-phala-tyāgaḥ stūyate, saṃpanna-sādhanānuṣṭhānāśaktau anuṣṭheyatvena śrutatvāt | kena sādharmyeṇa stutitvam ? yadā sarve pramucyanta iti sarva-kāma-prahāṇād amṛtatvam uktam | tat prasiddham | kāmāś ca sarve śrauta-smārta-karmaṇāṃ phalāni | tat-tyāge ca viduṣo dhyāna-niṣṭhasyānantaraiva śāntir iti sarva-kāma-tyāga-sāmānyam ajña-karma-phala-tyāgasyāstīti tat-sāmānyāt sarva-karma-phala-tyāga-stutir iyaṃ prarocanārthā | yathāgastyena brāhmaṇena samudraḥ pīta itīdānīṃtanā api brāhmaṇā brāhmaṇatva-sāmānyāt stūyante, evaṃ karma-phala-tyāgāt
+
+karma-yogasya śreyaḥ sādhanatvam abhihitam || 12.12 ||
 
 \==============================
 
@@ -4341,7 +4353,9 @@ aviduṣas tu - atha tasya bhayaṃ bhavati [TaittU 2.7], avidyāyām antare var
 
 smṛtayaś ca - ajñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ [Gītā 5.25], ihaiva tair jitaḥ sargo yeṣāṃ sāmye sthitaṃ manaḥ [Gītā 5.19], samaṃ paśyan hi sarvatra [Gītā 13.29] ity ādyāḥ |
 
-nyāyataś ca - sarpān kuśāgrāṇi tathodapānaṃ jñātvā manuṣyāḥ parivarjayanti | ajñānatas tatra patanti kecij jñāne phalaṃ paśya yathā-viśiṣṭam || [Mbh 12.201.17] iti |
+nyāyataś ca - sarpān kuśāgrāṇi tathodapānaṃ jñātvā manuṣyāḥ parivarjayanti | ajñānatas tatra patanti kecij jñāne
+
+phalaṃ paśya yathā-viśiṣṭam || [Mbh 12.201.17] iti |
 
 tathā ca - dehādiṣu ātma-buddhir avidvān rāga-dveṣādi-prayukto dharmādharmānuṣṭhāna-kṛj jāyate mriyate cety avagamyate | dehādi-vyatiriktātma-darśino rāga-dveṣādi-prahāṇāpekṣa-dharmādharma-pravṛtty-upaśamān mucyanta iti na kenacit pratyākhyātuṃ śakyaṃ nyāyataḥ | tatraivaṃ sati, kṣetrajñasyeśvarasyaiva sato 'vidyā-kṛtopādhi-bhedataḥ saṃsāritvam iva bhavati, yathā dehādy-ātmatvam ātmanaḥ | sarva-jantūnāṃ hi prasiddho dehādiṣv anātmasu ātma-bhāvo niścito 'vidyā-kṛtaḥ, yathā sthāṇau puruṣa-niścayaḥ | na caitāvatā puruṣa-dharmaḥ sthāṇor bhavati, sthāṇu-dharmo vā puruṣasya | tathā na caitanya-dharmo dehasya, deha-dharmo vā cetanasya sukha-duḥkha-mohātmakatvādir ātmano na yuktaḥ | avidyā-kṛtatvāviśeṣāt, jarā-mṛtyuvat |
 
@@ -4464,7 +4478,9 @@ kiṃ ca -
 mayi cānanya-yogena bhaktir avyabhicāriṇī |  
 vivikta-deśa-sevitvam aratir jana-saṃsadi || 13.10 ||
 
-mayi ceśvare 'nanya-yogena apṛthak-samādhinā nānyo bhagavato vāsudevāt paro 'sti, ataḥ sa eva no gatir ity evaṃ niścitāvyabhicāriṇī buddhir ananya-yogaḥ, tena bhajanaṃ bhaktir na vyabhicaraṇa-śīlā avyabhicāriṇī | sā ca jñānam | vivikta-deśa-sevitvam | viviktaḥ svabhāvataḥ saṃskāreṇa vāśucy-ādibhiḥ sarpa-vyāghrādibhiś ca rahito 'raṇya-nadī-pulina-deva-gṛhādibhir vivikto deśaḥ, taṃ sevituṃ śīlam asyeti vivikta-deśa-sevī, tad-bhāvo vivikta-deśa-sevitvam | vivikteṣu hi deśeṣu cittaṃ prasīdati yatas tataḥ ātmādi-bhāvanā vivikta upajāyate | ato vivakta-deśa-sevitvaṃ jñānam ucyate | aratir aramaṇaṃ jana-saṃsadi | janānāṃ prākṛtānāṃ saṃskāra-śūnyānām avinītānāṃ saṃsat samavāyo jana-saṃsat | na saṃskāravatāṃ vinītānāṃ saṃsat | tasyā jñānopakārakatvāt | ataḥ prākṛta-jana-saṃsady aratir jñānārthatvāj jñānam || 13.10 ||
+mayi ceśvare 'nanya-yogena apṛthak-samādhinā nānyo bhagavato vāsudevāt paro 'sti, ataḥ sa eva no gatir ity evaṃ niścitāvyabhicāriṇī buddhir ananya-yogaḥ, tena bhajanaṃ bhaktir na vyabhicaraṇa-śīlā avyabhicāriṇī | sā ca jñānam | vivikta-deśa-sevitvam | viviktaḥ svabhāvataḥ saṃskāreṇa vāśucy-ādibhiḥ sarpa-vyāghrādibhiś ca rahito 'raṇya-nadī-pulina-deva-gṛhādibhir vivikto deśaḥ, taṃ sevituṃ śīlam asyeti vivikta-deśa-sevī, tad-bhāvo vivikta-deśa-sevitvam | vivikteṣu hi deśeṣu cittaṃ prasīdati yatas tataḥ ātmādi-bhāvanā vivikta upajāyate | ato vivakta-deśa-sevitvaṃ jñānam ucyate | aratir aramaṇaṃ jana-saṃsadi | janānāṃ prākṛtānāṃ saṃskāra-śūnyānām avinītānāṃ saṃsat samavāyo jana-saṃsat | na saṃskāravatāṃ vinītānāṃ saṃsat | tasyā jñānopakārakatvāt | ataḥ
+
+prākṛta-jana-saṃsady aratir jñānārthatvāj jñānam || 13.10 ||
 
 \==============================
 
@@ -4564,7 +4580,9 @@ vikārāṃś ca guṇāṃś caiva viddhi prakṛti-saṃbhavān || 13.19 ||
 
 prakṛtiṃ puruṣaṃ caiva īśvarasya prakṛtī | tau prakṛti-puruṣau ubhāv apy anādi viddhi, na vidyate ādir yayos tau anādī | nityeśvaratvād īśvarasya tat-prakṛtyor api yuktaṃ nityatvena bhavitum | prakṛti-dvayavattvam eva hīśvarasyeśvaratvam | yābhyāṃ prakṛtibhyām īśvaro jagad-utpatti-sthiti-pralaya-hetus te dve 'nādī satyau saṃsārasya kāraṇam ||
 
-nādī anādī iti tat-puruṣa-samāsaṃ kecit varṇayanti | tena hi kileśvarasya kāraṇatvaṃ sidhyati | yadi punaḥ prakṛti-puruṣāv eva nityau syātāṃ tat-kṛtam eva jagat, neśvarasya jagataḥ kartṛtvam | tad asat | prāk prakṛti-puruṣayor utpatter īśitavyābhāvād īśvarasyānīśvaratva-prasaṅgāt, saṃsārasya nirnimittatve 'nirmokṣa-prasaṅgāt śāstrānarthakya-prasaṅgād bandha-mokṣābhāva-prasaṅgāc ca | nityatve punar īśvarasya prakṛtyoḥ sarvam etad upapannaṃ bhavet | katham ? vikārāṃś ca guṇāṃś caiva | vakṣyamāṇān vikārān buddhy-ādi-dehendriyāntān guṇāṃś ca sukha-duḥkha-moha-pratyayākāra-pariṇatān viddhi jānīhi prakṛti-saṃbhavān | prakṛtir īśvarasya vikāra-kāraṇa-śaktis triguṇātmikā māyā | sā saṃbhavo yeṣāṃ vikārāṇāṃ guṇānāṃ ca tān vikārān guṇāṃś ca viddhi prakṛti-saṃbhavān prakṛti-pariṇāmān || 13.19 ||
+nādī anādī iti tat-puruṣa-samāsaṃ kecit varṇayanti | tena hi kileśvarasya kāraṇatvaṃ sidhyati | yadi punaḥ prakṛti-puruṣāv eva nityau syātāṃ tat-kṛtam eva jagat, neśvarasya jagataḥ kartṛtvam | tad asat | prāk prakṛti-puruṣayor utpatter īśitavyābhāvād īśvarasyānīśvaratva-prasaṅgāt, saṃsārasya nirnimittatve 'nirmokṣa-prasaṅgāt śāstrānarthakya-prasaṅgād bandha-mokṣābhāva-prasaṅgāc ca | nityatve punar īśvarasya prakṛtyoḥ sarvam etad upapannaṃ bhavet | katham ? vikārāṃś ca guṇāṃś caiva | vakṣyamāṇān vikārān buddhy-ādi-dehendriyāntān guṇāṃś ca sukha-duḥkha-moha-pratyayākāra-pariṇatān viddhi jānīhi prakṛti-saṃbhavān | prakṛtir īśvarasya vikāra-kāraṇa-śaktis triguṇātmikā māyā | sā saṃbhavo yeṣāṃ vikārāṇāṃ guṇānāṃ ca tān vikārān
+
+guṇāṃś ca viddhi prakṛti-saṃbhavān prakṛti-pariṇāmān || 13.19 ||
 
 \==============================
 

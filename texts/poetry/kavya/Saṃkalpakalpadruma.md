@@ -732,7 +732,9 @@ mayy āveśya manaḥ kṛṣṇa ity10 ādy api ca tadvacaḥ ||222||
 
 [pūrvavad tribhiḥ]
 
-1\. vip v.24.20; 2. (b) svāgataspṛhi; 3. BhP x.65.6; 4. (b) arthao; 5. BhP x.82||.41; 6 BhP x.82||.44; 7. BhP x.82||.48; 8. BhP x.46.5; 9. BhP x.83.1; 10. BhP x.47.36. yaḥ pṛthivyā guṇastome satyenādāv abhiṣṭutaḥ satyaṃ vidhātuṃ satyaṃ tan nāvrajet kiṃ vraje bata ||223||
+1\. vip v.24.20; 2. (b) svāgataspṛhi; 3. BhP x.65.6; 4. (b) arthao; 5. BhP x.82||.41; 6 BhP x.82||.44; 7. BhP x.82||.48; 8. BhP x.46.5; 9. BhP x.83.1; 10. BhP x.47.36. yaḥ pṛthivyā guṇastome satyenādāv abhiṣṭutaḥ
+
+satyaṃ vidhātuṃ satyaṃ tan nāvrajet kiṃ vraje bata ||223||
 
 sambhāvanā mamaiveyam iti nātra vicāryatām |  
 vrajasthānāṃ vrajaprāṇavaryasyāpy avadhāryatām ||224||
@@ -1307,7 +1309,9 @@ avasaram anu veṣabhaṅgibhāṣādiṣu vadhupuṃstulitān dideśa subhrū�
 "pratinidhitanavaḥ stha yūyam asmākam iti nijaprabhunā samaṃ prayāta |  
 prabhum api tam upetya madvidhārhaṃ paricaraṇaṃ kuruta vyatiprasajya ||
 
-muhur atha ca bhavādṛg eka ekaḥ sucaritam asya nirīkṣya naḥ sametu |" iti tad anumataḥ sa sakramāt taṃ muhur anubhūya jagāda tām upetya ||127||
+muhur atha ca bhavādṛg eka ekaḥ sucaritam asya nirīkṣya naḥ sametu |"
+
+iti tad anumataḥ sa sakramāt taṃ muhur anubhūya jagāda tām upetya ||127||
 
 atha harir agamat pituḥ sabhāyāṃ divijagaṇastutabhāvabhāvitāyām |  
 paśupatiparipūjyapāśupatyavrajajanabhāskārabhāsitāmbarāyām ||128||
@@ -1466,13 +1470,13 @@ pitṛmukhagurubhir vriyeta turyaṃ bhavadupayuktam atas tṛtīyam eva ||174
 vrajataṭam aṭataḥ murāriśatror abhigamanaṃ bhavatībhir atra yuktam |  
 sa hi miṣam upadhāya yuṣmadīyaṃ parisaram eṣyati dhāsyate ca śarma ||175
 
-tvaritam iha tu kāntabhojyavaryaṃ kuruta kim apy adhunā tu tāḥ prayānti vrajanarapatinā samaśnatā yā vyadhiśata dāpayituṃ sutāya bhojyam" ||176
+tvaritam iha tu kāntabhojyavaryaṃ kuruta kim apy adhunā tu tāḥ prayānti  
+vrajanarapatinā samaśnatā yā vyadhiśata dāpayituṃ sutāya bhojyam" ||176
 
 iti harivanitāsu susthitāsu vrajapatigīrvaśataḥ purandhrimukhyāḥ |  
 bahuvidham aśanaṃ vidhāya śīrṣṇi pramadabharaṃ manasi vrajāntam īyuḥ ||
 
-atha nijanijakulyabālasaṅghā kutukaparītatayā dravann amūbhiḥ |
-
+atha nijanijakulyabālasaṅghā kutukaparītatayā dravann amūbhiḥ |  
 kvacid api purataḥ kvacic ca paścāt kvacid api dakṣiṇavāmataḥ prasajya |8
 
 vanalasadaśanapradhānakhelākutukakulaṃ bata citta tasya paśya |  
@@ -1823,7 +1827,8 @@ harir atha sakalaḥ suhṛdvṛtiśrīḥ kavikavitaḥ sa sasāra rājasadma |
 balam anu sakhibhiḥ sahāsajalpaḥ karakaratāḍanayā mithaḥ pramodī |  
 samadagajagatir vicitravetraḥ parisaram eti saran sarojanetraḥ ||287||
 
-saraṇim anusarann amuṃ pradeśaṃ punar amum apy amum apy amuṃ viveśa murajid adhiruroha karṇikāgraṃ nijanijasevanasiddhaye prayāmaḥ ||288||
+saraṇim anusarann amuṃ pradeśaṃ punar amum apy amum apy amuṃ viveśa  
+murajid adhiruroha karṇikāgraṃ nijanijasevanasiddhaye prayāmaḥ ||288||
 
 iti vividhatayānuvarṇyamānaḥ savidhasametatayāvakarṇyamānaḥ |  
 upajananaisa etya tannideśāt klamam apanetum iyāya vāsasadma ||289||
@@ -1993,7 +1998,9 @@ navanavatanayāya padminīnāṃ stanam iva vāriruhaṃ duhanti bhṛṅgāḥ 
 iti vanavalitaṃ chalaṃ vidhāya vrajasumukhīḥ saritaṃ praveśyamānā. |  
 kamalacayanalakṣyataḥ svavāñchālasitavaśāḥ1 sa cakāra tatra tatra ||21||
 
-"kamalam idam aho mayā tu labdhaṃ kanakaruciprathitaṃ tvayā tu nīlam |" iti vividhamiṣaṃ parasparaṃ tāḥ samam ajitena vihārasāram īyuḥ ||22||
+"kamalam idam aho mayā tu labdhaṃ kanakaruciprathitaṃ tvayā tu nīlam |"
+
+iti vividhamiṣaṃ parasparaṃ tāḥ samam ajitena vihārasāram īyuḥ ||22||
 
 hṛdi kim u kamalaṃ lalāga kiṃ vā harikara ity amukā viśaṅkamānāḥ |  
 vrajajanisudṛśas tadā navīnāḥ sapulakaśītkṛtikāritām avāpuḥ ||23||

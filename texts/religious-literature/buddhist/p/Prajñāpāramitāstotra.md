@@ -10,8 +10,8 @@ source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAhulabhadr
 author: Rāhulabhadra
 source_edition: 'Michael Hahn: "Bemerkungen zu zwei Texten aus dem Phudrag-Kanjur", Indology and Indo-Tibetology. Thirty Years of Indian and Indo-Tibetan Studies in Bonn, ed. by H. Eimer, Bonn 1988 (Indica et Tibetica 13), S. 53-80.'
 contributors:
-- 'data entry: Lennart Hartmann'
-- 'contribution to GRETIL: Lennart Hartmann'
+- 'data entry: Lennart Hartmann, Jens-Uwe Hartmann'
+- 'contribution to GRETIL: Lennart Hartmann, Jens-Uwe Hartmann'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

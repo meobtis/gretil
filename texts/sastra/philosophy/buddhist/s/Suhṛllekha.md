@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nAgArjuna-suhRllekha
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-suhRllekha.xml
 author: Nāgārjuna
-source_edition: 'Padma Tendzin: Suhridlekha. Varanasi : Central Institute of High Tibetan Studies (CIHTS), 2002.'
+source_edition: 'Padma Tendzin: Suhridlekha. Varanasi: Central Institute of High Tibetan Studies (CIHTS), 2002.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

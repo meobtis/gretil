@@ -1635,7 +1635,8 @@ svādhobhūmi nirodhe 'ntyaṃ svasatyākāraṃ yātnikam // 7.21 //
 ṣoḍaśe ṣaṭ sarāgasya vītarāgasya sapta tu /  
 sarāgabhāvanā mārge tadūrdhvaṃ saptabhāvanā // 7.22 //
 
-saptabhūmijayābhijñākopyāptyākīrṇabhāvite ānantaryapatheṣūrdhvaṃ muktimārgāṣṭake 'pi ca // 7.23 //
+saptabhūmijayābhijñākopyāptyākīrṇabhāvite  
+ānantaryapatheṣūrdhvaṃ muktimārgāṣṭake 'pi ca // 7.23 //
 
 śaikṣottāpanamuktau vā ṣaṭ saptajñānabhāvanā /  
 ānantaryapathe ṣaṇṇāṃ bhavāgravijaye tathā // 7.24 //

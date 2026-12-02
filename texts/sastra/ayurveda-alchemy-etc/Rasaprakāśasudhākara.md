@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_yazodhara-rasaprakAzasudhAkara
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yazodhara-rasaprakAzasudhAkara.xml
 author: Yaśodhara
-source_edition: 'Jivram Kalidas Sastri Gondal : Rasasala Ausadhasram, 1940'
+source_edition: 'Jivram Kalidas Sastri Gondal: Rasasala Ausadhasram, 1940'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_kathopaniSad
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kathopaniSad.xml
-source_edition: 'Olivelle, Patrick: The Early Upaniṣads. Annotated Text and Translation. New York : 1998, pp. 374-402.'
+source_edition: 'Olivelle, Patrick: The Early Upaniṣads. Annotated Text and Translation. New York: 1998, pp. 374-402.'
 contributors:
 - 'data entry: the Vienna University Student Team'
 - 'contribution to GRETIL: the Vienna University Student Team'

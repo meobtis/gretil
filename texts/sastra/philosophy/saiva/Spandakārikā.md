@@ -122,7 +122,8 @@ iyaṃ nirvāṇa-dīkṣā ca śivasadbhāvadāyini || 7 ||
 
 tṛtīyo niḥṣyandaḥ
 
-yathecchābhyarthito dhātā jāgrato 'rthān hṛdi sthitān somasūryodayaṃ kṛtvā sampādayati dehinaḥ || 1 |
+yathecchābhyarthito dhātā jāgrato 'rthān hṛdi sthitān  
+somasūryodayaṃ kṛtvā sampādayati dehinaḥ || 1 |
 
 tathā svapne 'py abhīṣṭārthān praṇayasyānatikramāt |  
 nityaṃ sphuṭataraṃ madhye sthito 'vaśyaṃ prakāśayet || 2 ||
@@ -184,8 +185,6 @@ agādhasaṃśayāmbhodhisamuttaraṇatārinīm |
 vande vicitrārthapadāṃ citrāṃ tāṃ gurubhāratīm || 1 ||
 
 labdhvāpy alabhyam etaj jñānadhanaṃ hṛdguhāntakṛtanihiteḥ |  
-vasuguptavac chivāya hi bhavati sadā sarvalokasya || 2 ||
-
-[^1]
+vasuguptavac chivāya hi bhavati sadā sarvalokasya || 2 ||[^1]
 
 [^1]: Gandharva-nagaram / DSO Sanskrit Archive

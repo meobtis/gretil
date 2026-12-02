@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_kiraNatantra1-6
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kiraNatantra1-6.xml
-source_edition: 'Dominic Goodall: Bhaṭṭa Rāmakaṇṭha''s Commentary on the Kiraṇatantra, Vol. I, chapters 1--6 critical edition and annotated translation. Pondicherry : Institut Francais de Pondichery / Ecole francaise d''Extreme-Orient, 1998. (Publications du departement d''indologie, 86.1)'
+source_edition: 'Dominic Goodall: Bhaṭṭa Rāmakaṇṭha''s Commentary on the Kiraṇatantra, Vol. I, chapters 1--6 critical edition and annotated translation. Pondicherry: Institut Francais de Pondichery / Ecole francaise d''Extreme-Orient, 1998. (Publications du departement d''indologie, 86.1)'
 contributors:
 - 'data entry: Dominic Goodall'
 - 'contribution to GRETIL: Dominic Goodall'
@@ -102,13 +102,13 @@ Vṛtti: bhajatīti bhaktaḥ sevakaḥ bibhe tīti ca bhītaḥ| tasya yadyapi 
 
 [^4] ityadoṣaḥ| tataśca yathā pūrvaṃ mama bhaktasya sato bhītasya dayayaiva dīkṣākhyo 'nugrahastvayā kṛtastathaivādhunā śivasya sarvajñasya śreyohetorbhagavataḥ kāryarūpatayā prāpyatvena ca sambandhi jñānaṃ śāstraṃ vadeti| śivajñānapadena kaulamahāvratādinirāsasteṣāmasarvaviṣayatvena vaiśeṣikāderiva sarvajñakṛtatvābhāvāt| paramityanena srotontarebhyo vāmadakṣiṇa gāruḍabhūtatantrebhyo 'sya viśeṣasteṣāṃ śivakṛtatve 'pi siddhipradhānatvenāparatvāt|
 
-nanu vedādijñānānyevaṃ hariharahiraṇyagarbhādyātmakaprasiddhaśivakṛtāni parāṇi bhaviṣyantīti| tadayuktaṃ teṣāmaśivatvarūpamuktyupadeśakatvena śivakṛtatvāsiddheḥ| samalatvameva hyātmanāmaśivatā| tadvirahaḥ kevalitvaṃ śivateti| malakaivalyaṃ ca tairmuktāvupadiṣṭaṃ malasvarūpasyāparicchedāt| aparicchinnasya hartumaśakyatvāditi| yajjñānaṃ prāpya narā muktimāyānti kevalāṃ tadvadeti vedādiśāstraniṣedhaḥ | \\crux sarva iti
+nanu vedādijñānānyevaṃ hariharahiraṇyagarbhādyātmakaprasiddhaśivakṛtāni parāṇi bhaviṣyantīti| tadayuktaṃ teṣāmaśivatvarūpamuktyupadeśakatvena śivakṛtatvāsiddheḥ| samalatvameva hyātmanāmaśivatā| tadvirahaḥ kevalitvaṃ śivateti| malakaivalyaṃ ca tairmuktāvupadiṣṭaṃ malasvarūpasyāparicchedāt| aparicchinnasya hartumaśakyatvāditi| yajjñānaṃ prāpya narā muktimāyānti kevalāṃ tadvadeti vedādiśāstraniṣedhaḥ | † sarva iti
 
 [^5] IFP T.372, p.1225, lines 11--16.}
 
 brāhmaṇāḥ kṣatriyā vaiśyāḥ śūdrā mlecchādayo 'pi hi| iti
 
-śrutyadhikāriṇa eva| garutmato 'dhikāraḥ prakṛtaṃ sarvapadasya niyatārthatvāt\\crux | yaduktam
+śrutyadhikāriṇa eva| garutmato 'dhikāraḥ prakṛtaṃ sarvapadasya niyatārthatvāt† | yaduktam
 
 arthaḥ prakaraṇaṃ liṅgaṃ śabdasyānyasya sannidhiḥ|[^6]
 
@@ -155,9 +155,9 @@ patistu bhagavān śivasadāśivarūpatattvadvayabhedena bhuvanapañcakabhedena
 
 [^12] vakṣyamāṇaḥ parameśvaraḥ saha muktaistṛtīyaḥ padārthaḥ kathyate| jñānapadena ca jñāyate 'neneti kṛtvā śaktipadārtho 'treśvaratattvatvena vakṣyamāṇabhuvanacatuṣṭayayuktaścaturtho 'bhidhīyate|[^13] tadadhiṣṭhānaṃ vinā puṃsāṃ jñānānutpādāt| tathā ca śrutirapi dhiyo yo naḥ pracodayāditi|[^14]
 
-vicārayati puruṣakarmānusāreṇa jagataḥ sādhāraṇāsādhāraṇātmanaḥ sṛṣṭisaṃhārādikamiti vicāro 'tra pañcamapadārthatayā vidyā vidyeśātmakatattvadvayarūpaṣaḍviṃśatibhuvanabhedabhinno 'rtharāśiḥ pratipādyate| eṣāṃ pañcānāṃ padārthānāṃ pratipādakaṃ śāstraṃ vidyāpādātmakaṃ śṛṇviti pratijñātārthānuṣaṅgaḥ| na tu paśupāśapatīnāṃ yat jñānaṃ yaśca vicāro 'numānaṃ tayoḥ pratipādakametacchāstraṃ śṛṇviti vyākhyeyam| śāstrasya śabdātmakatvenānanvayāt| na hi śabdāt jñānaṃ pratīyate| \\crux vācakatvenāsya vācyasaṃketitvāt\\crux | api tvartha eva| jñānaṃ tu tato 'numeyam|
+vicārayati puruṣakarmānusāreṇa jagataḥ sādhāraṇāsādhāraṇātmanaḥ sṛṣṭisaṃhārādikamiti vicāro 'tra pañcamapadārthatayā vidyā vidyeśātmakatattvadvayarūpaṣaḍviṃśatibhuvanabhedabhinno 'rtharāśiḥ pratipādyate| eṣāṃ pañcānāṃ padārthānāṃ pratipādakaṃ śāstraṃ vidyāpādātmakaṃ śṛṇviti pratijñātārthānuṣaṅgaḥ| na tu paśupāśapatīnāṃ yat jñānaṃ yaśca vicāro 'numānaṃ tayoḥ pratipādakametacchāstraṃ śṛṇviti vyākhyeyam| śāstrasya śabdātmakatvenānanvayāt| na hi śabdāt jñānaṃ pratīyate| † vācakatvenāsya vācyasaṃketitvāt† | api tvartha eva| jñānaṃ tu tato 'numeyam|
 
-atha jñānaśabdo 'trārthātpaśvādijñānahetau vākye prayukto vicāraśabdo 'pi tadanumānahetau liṅga iti vyākhyāyate| \\crux evamapi rūḍhārthatyāgenānayoratra pravṛtteraviśeṣādvaraṃ\\crux\\ padārtha viṣayataiva yukteti| padārthānāṃ pañcatvasiddhiḥ| yaduktaṃ śrīmadraurave
+atha jñānaśabdo 'trārthātpaśvādijñānahetau vākye prayukto vicāraśabdo 'pi tadanumānahetau liṅga iti vyākhyāyate| † evamapi rūḍhārthatyāgenānayoratra pravṛtteraviśeṣādvaraṃ† padārtha viṣayataiva yukteti| padārthānāṃ pañcatvasiddhiḥ| yaduktaṃ śrīmadraurave
 
 padārthāḥ pañca vikhyātā vidyeśavadanodbhavāḥ|[^15]
 
@@ -242,7 +242,7 @@ buddhyādikaraṇānīkasambandhādbadhyate paśuḥ // 1.17 //
 
 Vṛtti: tayā kalayodbalitaṃ malanivṛttidvāreṇa samarthīkṛtaṃ caitanyaṃ yasya puṃsaḥ sa tathoktaḥ| etaduktaṃ bhavati --- vakṣyamāṇasya yuktisiddhasya puṃso dṛkkriyāvaraṇātmano malasyāvaśyaṃ sakalāvasthāyāṃ kaścitparimito 'rtho nivarttako 'bhyupagantavyaḥ| anyathā pralaya kevalināṃ muktānāmiva saṃvedanasya kiñcidviṣayasyānubhūyamānasyānupapattiḥ| sa ca na tāvatpuruṣaḥ prāgvadaśakteḥ| nāpi karma ata eva bhogānyathānupapattisiddheśca| na hi yatkāryāntarānyathānupapattyā saṃsiddhasattākamatyantātīndriyaṃ vastu tatkāryāntarakāraṇatvena śakyamadhyavasātumanekendriyādikāraṇāntarakḷpterapyabhāvaprasaṅgāt|
 
-ata eva nendriyādi neśvaro veti yastasya nivartakaḥ sā kaleti kalālakṣaṇena tāvadbandhena prathamaṃ badhyata iti| tadanu vidyākhyāpito gocaro viṣayo yasya sa tathoktaḥ| vinivṛttamalasyāpi hi puṃsaḥ smṛtipratibhāvikalpādivakṣyamāṇabuddhivṛttyātmakasaṃvittau avaśyaṃ karaṇāntareṇa bhavitavyaṃ saṃvittitvādindriyārthasaṃvittivat| na cātra buddhiḥ karaṇaṃ karmatvāttasyāḥ| na cāpyahaṃkārādayaḥ teṣāṃ śarīradhāraṇādikriyāntara karaṇatvena vakṣyamāṇatvādatrāpi karaṇatvāsiddher \\crux ityuktam\\crux | ato yattatra karaṇaṃ sā vidyeti bandhāntarasiddhiḥ| kiñca rāgeṇābhiṣvaṅgātmanā rañjito baddhaḥ| ayamarthaḥ --- yo 'yaṃ viṣaya viṣayo rāgo 'bhiṣvaṅgātmako nāyaṃ viṣayadharmo 'dhyātmanyeva parispanddātmakatvādvītarāgābhāvaprasaṅgācca|
+ata eva nendriyādi neśvaro veti yastasya nivartakaḥ sā kaleti kalālakṣaṇena tāvadbandhena prathamaṃ badhyata iti| tadanu vidyākhyāpito gocaro viṣayo yasya sa tathoktaḥ| vinivṛttamalasyāpi hi puṃsaḥ smṛtipratibhāvikalpādivakṣyamāṇabuddhivṛttyātmakasaṃvittau avaśyaṃ karaṇāntareṇa bhavitavyaṃ saṃvittitvādindriyārthasaṃvittivat| na cātra buddhiḥ karaṇaṃ karmatvāttasyāḥ| na cāpyahaṃkārādayaḥ teṣāṃ śarīradhāraṇādikriyāntara karaṇatvena vakṣyamāṇatvādatrāpi karaṇatvāsiddher † ityuktam† | ato yattatra karaṇaṃ sā vidyeti bandhāntarasiddhiḥ| kiñca rāgeṇābhiṣvaṅgātmanā rañjito baddhaḥ| ayamarthaḥ --- yo 'yaṃ viṣaya viṣayo rāgo 'bhiṣvaṅgātmako nāyaṃ viṣayadharmo 'dhyātmanyeva parispanddātmakatvādvītarāgābhāvaprasaṅgācca|
 
 nāpyavairāgyalakṣaṇo buddhidharmaḥ| tasya bhāvātmakatayā vāsanārūpatvenāvasthiterasaṃvedyatvāt| nāpi tadvṛttyātmakaḥ abhilaṣaṇīyatānusandhāne 'pi vītarāgasya tadadarśanāt| nāpi karmādīnāṃ malanivṛttyādivadityuktam| pāriśeṣyādyasya dharmaḥ sa rāgo 'nyo bandhaḥ|
 
@@ -376,7 +376,7 @@ paśurevaṃvidhaḥ proktaḥ kimanyatparipṛcchasi // 1.23 //
 
 Vṛtti: paśupadārtho 'traivaṃvidhaḥ paśvādipadārthapañcakayuktaḥ prakarṣato lakṣaṇenoktaḥ| vastutaḥ padārthāntarāṇāṃ tādarthyenaiva pravṛttiriti kimanyatparipṛcchasi| sarvaṃ prāguddiṣṭamatraiva mayā lakṣaṇena pratipāditamityarthaḥ||
 
-\\Colo iti śrīnārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau prathamaṃ prakaraṇam||
+Colo iti śrīnārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau prathamaṃ prakaraṇam||
 
 CHAPTER 2
 
@@ -490,7 +490,7 @@ Vṛtti: ātmanaḥ paramārthato janmānupapatteḥ sahajaśabdenātra tenātma
 
 yadyevaṃ māyākāryātmaka eva vastubhūto malaḥ prāgukto vidyate| yaduktam māyābhogapariṣvaktastanmaya iti|[^64]
 
-tatkimanyenānena kalpiteneti| tadarthametanmāyākāryamāgāmikastaduttarakālabhāvī mala \\crux ityayamarthaḥ\\crux\\ yadyevaṃ malinasya māyākāryaṃ bandhāya bhavet tadā anādimalamuktasya śivasyāpi na kiṃ bhavediti vakṣyāmaḥ|[^65]
+tatkimanyenānena kalpiteneti| tadarthametanmāyākāryamāgāmikastaduttarakālabhāvī mala † ityayamarthaḥ† yadyevaṃ malinasya māyākāryaṃ bandhāya bhavet tadā anādimalamuktasya śivasyāpi na kiṃ bhavediti vakṣyāmaḥ|[^65]
 
 tasmādbandhamokṣānyathānupapattyā māyākāryādvyatiriktaḥ sahajo vastubhūta eva malo 'bhyupagantavyaḥ| yadyevaṃ māyaivāsau bhaviṣyatīti māyāmalavādinaḥ| tadapyayuktaṃ yataḥ
 
@@ -559,7 +559,7 @@ atra pūrvapakṣāśaṅkā
 
 māyākāryaṃ samastaṃ syāt kuto 'nyaḥ sahajo malaḥ
 
-Vṛtti: \\crux māyākāryaṃ kalādi samastamityavikalaṃ tattvātmakameva bandhanaṃ syāt\\crux | yadvā niravaśeṣabhūtabhuvanātmakaṃ syāditi| ayamarthaḥ---yadbandhanaṃ tattattvamevādhvani bhuvanādyātmanā vā saṃniviṣṭaṃ yathā māyākāryaṃ bandhanaṃ tadvanmalo bandhanaṃ bhavadbhiruktaṃ so 'pi tattvāntaramadhvani vā bhuvanādyantaramiti tattvātireko bhuvanātirekaśca prasajyata iti| atha tattvabhuvanādyātmakatvamasya neṣyate tataḥ śaśaviṣāṇāderiva bandhanatvamapyasyāsiddhamityuktam| kuto 'nyaḥ sahajo mala iti|
+Vṛtti: † māyākāryaṃ kalādi samastamityavikalaṃ tattvātmakameva bandhanaṃ syāt† | yadvā niravaśeṣabhūtabhuvanātmakaṃ syāditi| ayamarthaḥ---yadbandhanaṃ tattattvamevādhvani bhuvanādyātmanā vā saṃniviṣṭaṃ yathā māyākāryaṃ bandhanaṃ tadvanmalo bandhanaṃ bhavadbhiruktaṃ so 'pi tattvāntaramadhvani vā bhuvanādyantaramiti tattvātireko bhuvanātirekaśca prasajyata iti| atha tattvabhuvanādyātmakatvamasya neṣyate tataḥ śaśaviṣāṇāderiva bandhanatvamapyasyāsiddhamityuktam| kuto 'nyaḥ sahajo mala iti|
 
 atra parihāraḥ
 
@@ -630,7 +630,7 @@ nanu jñānaṃ tāvadasmadādipratyakṣatve satyacākṣuṣapratyakṣatvādr
 
 ciddharme puṃsi no dharmo yadi syātpariṇāmavān
 
-Vṛtti: cit jñānameva dharmaḥ svabhāvo yasya sa tathābhūtaḥ \\crux pumityanubhavati sarvamiti pumān\\crux\\ ātmā svasaṃvedanena svaparātmaprakāśatayā pratipuruṣaṃ siddhyati kimanyena sādhanena|
+Vṛtti: cit jñānameva dharmaḥ svabhāvo yasya sa tathābhūtaḥ † pumityanubhavati sarvamiti pumān† ātmā svasaṃvedanena svaparātmaprakāśatayā pratipuruṣaṃ siddhyati kimanyena sādhanena|
 
 nanu jñānasya rasāderiva guṇatve heturukta eva| so 'pyayuktaḥ dṛṣṭāntasyāsmānprati sādhyadharmā siddhatvāt| rasādayo hi bhāvāḥ saṃhatā eva jāyamānāḥ saṃhatā eva niruddhāśca sāṃkhyasaugatādibhirivāsmābhirapi pramāṇasiddhatvādarthakriyākaraṇāḥ kathyante| na tvanyaḥ kaścitteṣāmāśrayabhūtastadvyatirekeṇa tasyānupalambhanāditi| kathaṃ tarhi pṛthivyāṃ gandha ityādivyavahāraḥ| kudarśanābhyāsamūlo bhrānta eva| yadi vā viśiṣṭasamudāyaikadeśapratipādanāya vanasya dhavaḥ śobhana
 
@@ -699,9 +699,9 @@ phalaṃ katakavṛkṣasya kṣiptaṃ sakaluṣe jale // 2.32 //
 kurute śaktisaṃrodhaṃ kiṃ kṣipatyanyato jalāt  
 śivajñānaṃ tathā tasya śaktisaṃrodhakārakam // 2.33 //
 
-Vṛtti: yathā hi katakābhidhānasya vṛkṣaviśeṣasya phalaṃ \\crux meghajādi sahajakaluṣayukta\\crux\\ eva jale prakṣiptaṃ tasyāḥ kaluṣalakṣaṇāyāḥ śakteḥ saṃrodhaṃ vidadhallakṣyate| na tu jalātkiñcidapi svabhāvāntaramanyato 'nyatra kṣipediti kāluṣyamātrameva tasya nivartayati nānyatkiñcidityarthaḥ| tathā śiva eva jñānaṃ sarveṣāṃ cicchaktivyañjakatvena jñānahetutvāttasyeti malasya śaktisaṃrodhakārakaṃ dīkṣayā tadadhikārotpādanāya vā śaktipātenetyuktam| yadi vā śivasya jñeyatayā saṃbandhi yaddīkṣitānāṃ nityakartavyatayā vakṣyamāṇajñānaṃ tadārabdhakāryakarmabhogoparodhenākṣapitasya dīkṣayā sarvātmanā malasyaiva pratyahamapacayāt krameṇa śaktisaṃrodhakārakaṃ na tu puruṣasyeti| tataśca tasyāṃśe 'pi svabhāvāntarapariṇāmābhāvānna pūrvoktamacetanatvaṃ dūṣaṇaṃ malasya tvetadbhūṣaṇameveti na vyatiriktamalapakṣe kaściddoṣa iti|
+Vṛtti: yathā hi katakābhidhānasya vṛkṣaviśeṣasya phalaṃ † meghajādi sahajakaluṣayukta† eva jale prakṣiptaṃ tasyāḥ kaluṣalakṣaṇāyāḥ śakteḥ saṃrodhaṃ vidadhallakṣyate| na tu jalātkiñcidapi svabhāvāntaramanyato 'nyatra kṣipediti kāluṣyamātrameva tasya nivartayati nānyatkiñcidityarthaḥ| tathā śiva eva jñānaṃ sarveṣāṃ cicchaktivyañjakatvena jñānahetutvāttasyeti malasya śaktisaṃrodhakārakaṃ dīkṣayā tadadhikārotpādanāya vā śaktipātenetyuktam| yadi vā śivasya jñeyatayā saṃbandhi yaddīkṣitānāṃ nityakartavyatayā vakṣyamāṇajñānaṃ tadārabdhakāryakarmabhogoparodhenākṣapitasya dīkṣayā sarvātmanā malasyaiva pratyahamapacayāt krameṇa śaktisaṃrodhakārakaṃ na tu puruṣasyeti| tataśca tasyāṃśe 'pi svabhāvāntarapariṇāmābhāvānna pūrvoktamacetanatvaṃ dūṣaṇaṃ malasya tvetadbhūṣaṇameveti na vyatiriktamalapakṣe kaściddoṣa iti|
 
-\\Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛtau dvitīyaṃ prakaraṇam
+Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛtau dvitīyaṃ prakaraṇam
 
 CHAPTER 3
 
@@ -822,7 +822,7 @@ Vṛtti: karaṇānāmabhāvo vaikaraṇyaṃ tasmādīśvaro jagataḥ kartā n
 
 na ca niḥsādhanaḥ kartā kaścitsṛjati kiñcana| iti|
 
-[^92] 50cd. Also quoted ad \\Nar\\ 3:2, p.155.}
+[^92] 50cd. Also quoted ad Nar 3:2, p.155.}
 
 kiñca mūrtatvaṃ kaṭhinatā| atra śarīrayogastadabhāvādīśvaro na sambhavati karteti| tadidamuktaṃ taireva
 
@@ -832,7 +832,7 @@ ityevaṃ sādhakabādhakapramāṇābhāvasadbhāvābhyāmīśvarābhāvasiddhi
 
 sandigdhe hetuvacanādvyasto hetoranāśrayaḥ| iti|
 
-[^94] 4:91. Also quoted ad \\Nar\\ 2:4, p.119.}
+[^94] 4:91. Also quoted ad Nar 2:4, p.119.}
 
 tathaivopakramyate
 
@@ -851,11 +851,11 @@ Vṛtti: icchātmikaiva śaktistasya karaṇaṃ yogina iva vidyate yataḥ| yog
 
 acintyo hi maṇimantrauṣadhīnāṃ prabhāva iti|
 
-[^95] (No.180 in {Sādhanamālā}), p.365. Also quoted ad 6:16 and ad \\Mat\\VP\\ 7:49, p.249.}
+[^95] (No.180 in {Sādhanamālā}), p.365. Also quoted ad 6:16 and ad Mat VP 7:49, p.249.}
 
 atha vaikaraṇyamatrendriyābhāvo heturabhipretastatrāpyucyate
 
-śalyākṛṣṭikaro dṛṣṭo hy % akṣahīno 'pi karṣakaḥ \\
+śalyākṛṣṭikaro dṛṣṭo hy % akṣahīno 'pi karṣakaḥ
 
 vyāpāro na ca dṛśyeta kāryamicchā pratīyate // 3.11c-f //
 
@@ -1013,7 +1013,7 @@ Vṛtti: mudrāḥ parameśvarasyāvāhanavisarjanādau tacchaktyabhivyaktisthā
 
 mūrdhnastu vijayaṃ tantraṃ lalāṭātpārameśvaram|
 
-[^117] as quoted by Takṣakavarta on f.4\\recto, lines 6--7 (see Appendix III) read thus: mūrdhnastu vijayaṃ jñānaṃ lalāṭātpārameśvaram| netrebhyaścaiva niśśvāsaṃ jñānarājamanuttamam| śravaṇābhyāṃ ca prodgītaṃ mukhācca mukhabimbakam}
+[^117] as quoted by Takṣakavarta on f.4 recto, lines 6--7 (see Appendix III) read thus: mūrdhnastu vijayaṃ jñānaṃ lalāṭātpārameśvaram| netrebhyaścaiva niśśvāsaṃ jñānarājamanuttamam| śravaṇābhyāṃ ca prodgītaṃ mukhācca mukhabimbakam}
 
 vinirgataṃ maheśasya mukhācca mukhabimbakam|| ityādi|
 
@@ -1117,7 +1117,7 @@ sarvajñaḥ śuddhadehaśca sarvajñānaprakāśakaḥ // 3.27 //
 
 Vṛtti: īśvarādayaṃ kartṛtvenaiva kalayā nyūno, na tu jñatvenāpītyarthaḥ| śuddhadehaśca na māyāgarbhādhikārivadaśuddhadehaḥ| sarveṣāṃ ca daśāṣṭādaśabhedabhinnānāṃ śivajñānānāmupadeṣṭṛtvena sthitaḥ, na tu gurvantaravatkatipayānāmiti||
 
-\\Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau tṛtīyaṃ prakaraṇam||
+Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau tṛtīyaṃ prakaraṇam||
 
 CHAPTER 4
 
@@ -1171,7 +1171,7 @@ Vṛtti: na tāvadamāyātmakatvamakarmajatvaṃ vā taccharīrasya śuddhatva�
 
 māyordhvaṃ dehasadbhāva iti vārtaiva bhadrikā| iti|[^130]
 
-\\crux yadi paraṃ brahmādiśarīrasyeva viśiṣṭakarmajatvameva tato 'sya vācyam\\crux | tataśca tathābhūtaśarīrayogāttasya tadvadeva sudūraśravaṇādika eva viśeṣaḥ sidhyatīti| yadāhuḥ
+† yadi paraṃ brahmādiśarīrasyeva viśiṣṭakarmajatvameva tato 'sya vācyam† | tataśca tathābhūtaśarīrayogāttasya tadvadeva sudūraśravaṇādika eva viśeṣaḥ sidhyatīti| yadāhuḥ
 
 yo yatrātiśayo dṛṣṭaḥ sa evānyatra laṅghanāt| iti|[^131]
 
@@ -1193,7 +1193,7 @@ tatsthaṃ sarpaṃ viṣaṃ yadvat tadgataṃ na vibādhate // 4.8 //
 
 bādhate 'nantamevaṃ na tadgataḥ pāśasañcayaḥ
 
-Vṛtti: yathā hi viṣasraṣṭuḥ sarpasya śarīrasthamapi viṣaṃ sarpāntarādvā pratisaṃkrāntaṃ tanna viṣatayā bādhakaṃ tathānantasya \\crux tatsthānasādhakagataḥ śarīrādijanakatvākṣiptaśuddhavidyākartṛtvāttadātmakaḥ\\crux\\ pāśasañcayaḥ śarīrātmako na bādhaka iti| evaṃ māyā garbhādhikāriṇo 'pi vīrabhadrādayo na māyāpāśasañcayena bādhyanta ityuktaṃ bhavati| taduktaṃ gurubhiḥ
+Vṛtti: yathā hi viṣasraṣṭuḥ sarpasya śarīrasthamapi viṣaṃ sarpāntarādvā pratisaṃkrāntaṃ tanna viṣatayā bādhakaṃ tathānantasya † tatsthānasādhakagataḥ śarīrādijanakatvākṣiptaśuddhavidyākartṛtvāttadātmakaḥ† pāśasañcayaḥ śarīrātmako na bādhaka iti| evaṃ māyā garbhādhikāriṇo 'pi vīrabhadrādayo na māyāpāśasañcayena bādhyanta ityuktaṃ bhavati| taduktaṃ gurubhiḥ
 
 kalāyoge 'pi no vaśyāḥ kalānāṃ paśusaṅghavat|[^133]
 
@@ -1348,7 +1348,7 @@ atra parābhiprāyaḥ
 
 yonijaṃ buddhibhedācca tadekaṃ ceddvidhā katham
 
-Vṛtti: yonirmāyā tajjatvenāviśeṣāt sarvameva \\crux śuddhānāṃ śarīraṃ śuddhaṃ \\beginsupply śuddhaṃ \\endsupply vā bhuvanaṃ syāt\\crux | ekarūpamevetyarthaḥ| kiñcittvaśuddhānāmaśuddhaṃ vā miśritaṃ vetyevaṃ dvidhā kathamasṛjat| asaṃbhavāt| yadāhuḥ
+Vṛtti: yonirmāyā tajjatvenāviśeṣāt sarvameva † śuddhānāṃ śarīraṃ śuddhaṃ beginsupply śuddhaṃ endsupply vā bhuvanaṃ syāt† | ekarūpamevetyarthaḥ| kiñcittvaśuddhānāmaśuddhaṃ vā miśritaṃ vetyevaṃ dvidhā kathamasṛjat| asaṃbhavāt| yadāhuḥ
 
 nopādānaṃ viruddhasyeti|[^146]
 
@@ -1356,7 +1356,7 @@ athaikasmāddvitayametatprakāratayā bhidyate| yathānnādodanāpūpāviti| tat
 
 dṛṣṭaṃ khadyotakādestad viruddhaṃ caikahetukam // 4.25 //
 
-Vṛtti: ayuktametadasiddhatvāt| na hi \\crux prakārāntarasya prakārāntarakāraṇaprakārāntaratvamasmābhistadbuddhibhedādiṣyate\\crux | api tu prakāriṇa eva tathādṛṣṭatvāt| khadyotamaśakamakṣikādīnāṃ hi prakāśāprakāśarūpeṇa buddhibhede 'pi svedaikayonijatvena buddhyabhedāttatprakāratvaṃ dṛṣṭam| tadvadatra śuddhāśuddhayorutpadya jñānājñānarūpeṇa buddhibhede 'pi yonijatvena buddhibhedābhāvāttatprakārabhedenaiva dvidhābhāvo yukta iti prakārāṇāṃ parasparaparihāravirodhe 'pyekaprakāryupādānahetutvaṃ khadyotamaśakamakṣikādīnāmiva dṛṣṭaṃ na virudhyata ityadoṣaḥ| tathā hi
+Vṛtti: ayuktametadasiddhatvāt| na hi † prakārāntarasya prakārāntarakāraṇaprakārāntaratvamasmābhistadbuddhibhedādiṣyate† | api tu prakāriṇa eva tathādṛṣṭatvāt| khadyotamaśakamakṣikādīnāṃ hi prakāśāprakāśarūpeṇa buddhibhede 'pi svedaikayonijatvena buddhyabhedāttatprakāratvaṃ dṛṣṭam| tadvadatra śuddhāśuddhayorutpadya jñānājñānarūpeṇa buddhibhede 'pi yonijatvena buddhibhedābhāvāttatprakārabhedenaiva dvidhābhāvo yukta iti prakārāṇāṃ parasparaparihāravirodhe 'pyekaprakāryupādānahetutvaṃ khadyotamaśakamakṣikādīnāmiva dṛṣṭaṃ na virudhyata ityadoṣaḥ| tathā hi
 
 evaṃ tadbhinnasaṃsthānaṃ śuddhāśuddhāṅgasaṃyutam  
 jñeyaṃ kāraṇaśaktyutthaṃ kāryaṃ bījanimittajam // 4.26a-d //
@@ -1391,7 +1391,7 @@ sarvānugrāhakaḥ śāntas tadvaśādakhilaṃ phalam // 4.29c-f //
 
 Vṛtti: parameśvaraśca tatkaroti na kevalo 'nanteśa iti cakāro 'tra bhinnakramaḥ| prayojyaprayojakabhāvena dvayoratra kartṛtvamityarthaḥ||
 
-\\Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau caturthaṃ prakaraṇam||
+Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau caturthaṃ prakaraṇam||
 
 CHAPTER 5
 
@@ -1517,7 +1517,7 @@ Vṛtti: yadetadyugapatparasparavirodhātmakaṃ samatvaṃ tatkathaṃ tābhyā
 
 atra siddhāntaḥ
 
-nyūnādhikatuṭiḥ katham \\
+nyūnādhikatuṭiḥ katham
 
 Vṛtti: nyūnā cādhikā ca tuṭiḥ kālaḥ| sa kathaṃ gamyate| kṛṣyādibhirdṛṣṭaiḥ karmabhirityadhyāhāraḥ| etaduktaṃ bhavati---kṛṣyādikarmabhirayaṃ heturanaikāntikaḥ| yatasteṣāṃ krameṇāpyanuṣṭhitānāṃ kadācitpaścādanuṣṭhitasya nyūnaḥ kālaḥ śīghrameva pūrvānuṣṭhitena sahabhāva phalaṃ kurvandṛśyate| pūrvānuṣṭhitasya tvadhikaścirātmaka iti tadvadatrāpi sambhavādgamyamevaitat karmaṇoḥ samatvamityavirodhaḥ| tataśca
 
@@ -1714,7 +1714,7 @@ Vṛtti: puṃsastadānīṃ pratibodhaṃ malakṣayātmakaṃ kṛtvā sā śa
 yadi sarvātmanā vāyaṃ dīkṣito 'pi tirohitaḥ  
 dvividhe 'pi tirobhāve sthānaprāptiḥ kvacidbhavet // 5.27 //
 
-Vṛtti: \\crux adīkṣitastāvatsarvātmanā tirohito 'pi sankṛtadīkṣastasyetyuktam| yadi samyagdīkṣito 'pyayaṃ kadāciddaivānmānuṣādvā pratibandhātsarvātmanā tirohito vāśabdādasarvātmanā ca tadāsyāsmin dvividhe 'pi tirobhāve kvaciditi kasmiṃścitkravyādayonyādau samayātikramaphalaprāptirbhavatīti| yaduktaṃ śrīmatpauṣkare
+Vṛtti: † adīkṣitastāvatsarvātmanā tirohito 'pi sankṛtadīkṣastasyetyuktam| yadi samyagdīkṣito 'pyayaṃ kadāciddaivānmānuṣādvā pratibandhātsarvātmanā tirohito vāśabdādasarvātmanā ca tadāsyāsmin dvividhe 'pi tirobhāve kvaciditi kasmiṃścitkravyādayonyādau samayātikramaphalaprāptirbhavatīti| yaduktaṃ śrīmatpauṣkare
 
 samayollaṅghanātproktaṃ kravyādatvaṃ śataṃ samāḥ| iti|[^178]
 
@@ -1757,7 +1757,7 @@ tīvraśaktinipātena guruṇā dīkṣito yadā[^182]
 
 ityetatsūktameveti|| evaṃ samāptaśca pañcamo 'dhyāyaḥ||
 
-\\Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau pancamaṃ prakaraṇam||
+Colo iti nārāyaṇakaṇṭhātmajabhaṭṭarāmakaṇṭhaviracitāyāṃ śrīmatkiraṇavṛttau pancamaṃ prakaraṇam||
 
 CHAPTER 6
 
@@ -1998,7 +1998,7 @@ mahānatra virodhaḥ syāt kathametadbravīhi me // 6.24 //
 
 Vṛtti: yaduktaṃ prāk mokṣasteneśayojanāditi
 
-[^209] tadayuktaṃ yato yasya pratyakṣeṇa paricchedātmakaṃ grahaṇaṃ \\crux yuktyā ādāneṣikayā\\crux\\ svīkārātmakaṃ ca sambhavati tasya yojanaṃ devadattāderiva rājādau| na cātmano 'smadādigrahaṇasvīkārau sambhavato vyāpakatvādīśvarāderiveti yojanānupapattiḥ| atha śarīradvāreṇa tasya tau bhavata ityucyate yaduktaṃ prāk sūkṣmadehavivakṣayeti|[^210] tadapyayuktaṃ yatastatheti tasyāpyasmadādigrahaṇaṃ na sambhavati amūrtatvāt| kāryaśaktyavasthāvat| atyantasūkṣmatvādityarthaḥ| api cetyanenaivānuktaṃ hetvantaraṃ samuccitamadṛṣṭavaśāditi| grahaṇe hi tasya bāndhavādibhiraparityāgātpuṃsāṃ maraṇādyanupapattirityatrādṛṣṭenaiva tato 'smadādigrahaṇaṃ vyāvartyate| yadāhuḥ
+[^209] tadayuktaṃ yato yasya pratyakṣeṇa paricchedātmakaṃ grahaṇaṃ † yuktyā ādāneṣikayā† svīkārātmakaṃ ca sambhavati tasya yojanaṃ devadattāderiva rājādau| na cātmano 'smadādigrahaṇasvīkārau sambhavato vyāpakatvādīśvarāderiveti yojanānupapattiḥ| atha śarīradvāreṇa tasya tau bhavata ityucyate yaduktaṃ prāk sūkṣmadehavivakṣayeti|[^210] tadapyayuktaṃ yatastatheti tasyāpyasmadādigrahaṇaṃ na sambhavati amūrtatvāt| kāryaśaktyavasthāvat| atyantasūkṣmatvādityarthaḥ| api cetyanenaivānuktaṃ hetvantaraṃ samuccitamadṛṣṭavaśāditi| grahaṇe hi tasya bāndhavādibhiraparityāgātpuṃsāṃ maraṇādyanupapattirityatrādṛṣṭenaiva tato 'smadādigrahaṇaṃ vyāvartyate| yadāhuḥ
 
 pumarthadādṛṣṭavaśāddeho naivātivāhikaḥ|
 
@@ -2027,429 +2027,429 @@ atheha kimātmako mantro yasya śaktyetyucyate
 
 vācyavācakayogena jñeyā mantrāṇavaḥ khaga // 6.26 //
 
-Vṛtti: \\devdot mantrī guptabhāṣaṇo[^212] vipadyeteti śabdabhāṣaṇayogānyathaiva mantrā vācakā api ca mantraśabdenocyante| tathaiva tadvācyāścāṇavo viśiṣṭā iti||[^213][^214]
+Vṛtti: · mantrī guptabhāṣaṇo[^212] vipadyeteti śabdabhāṣaṇayogānyathaiva mantrā vācakā api ca mantraśabdenocyante| tathaiva tadvācyāścāṇavo viśiṣṭā iti||[^213][^214]
 
-[^1]: viṣeṇodbhūta@\\devdot janārdanaḥ Vāyupurāṇa 54:58.
+[^1]: viṣeṇodbhūta@· janārdanaḥ Vāyupurāṇa 54:58.
 
-[^2]: aṣṭa\\devdot sargaḥ \\Sankh\\ 53.
+[^2]: aṣṭa· sargaḥ Sankh 53.
 
-[^3]: narte\\devdot laṅghanam Source unknown. Quoted also ad \\Mat\\VP\\ 3:20 and on p.12 of the {Hetubinduṭīkā}.
+[^3]: narte· laṅghanam Source unknown. Quoted also ad Mat VP 3:20 and on p.12 of the {Hetubinduṭīkā}.
 
-[^4]: ājñā@\\devdot samāḥ Attributed with the expression {pauṣkarādau} by \\Ram\\ ad \\Mat\\ \\VP\\ 5:6, p.108.
+[^4]: ājñā@· samāḥ Attributed with the expression {pauṣkarādau} by Ram ad Mat VP 5:6, p.108.
 
-[^5]: Testimonium: tathā kiraṇavṛttau bhagavatā rāmakaṇṭhācāryeṇa\\devdot (See 1:1.11--12) yadavāpya narāssarva ityatra \`sarva iti \`\`brāhmaṇāḥ kṣatriyā vaiśyāśśūdrā mlecchādyo pi hī''ti śrutyadhikāriṇa eva garutmato dhikāraprakramatassarvapadasyāniyatārthatvād' iti vyākhyātam| {Śaivāgamādimāhātmya
+[^5]: Testimonium: tathā kiraṇavṛttau bhagavatā rāmakaṇṭhācāryeṇa· (See 1:1.11--12) yadavāpya narāssarva ityatra \`sarva iti \`\`brāhmaṇāḥ kṣatriyā vaiśyāśśūdrā mlecchādyo pi hī''ti śrutyadhikāriṇa eva garutmato dhikāraprakramatassarvapadasyāniyatārthatvād' iti vyākhyātam| {Śaivāgamādimāhātmya
 
-[^6]: arthaḥ\\devdot hetavaḥ {Vākyapadīya} 2:315cd and 316cd.
+[^6]: arthaḥ· hetavaḥ {Vākyapadīya} 2:315cd and 316cd.
 
-[^7]: Testimonium: śrīmatā rāmakaṇṭhena kiraṇavṛttau kiraṇākhyaṃ mahātantraṃ parāmṛtasukhapradaṃ| ityatra parañca tat sarvārthavyāpakatvādamṛtañcāvinaśvaraṃ| yatsukhaṃ| parā paripūrṇatā sarvajñatvasarvakarttṛtvābhivyaktiḥ taddadātyupāyatvenābhivyanaktīti parāmṛtasukhapradamiti| J\\ñānaprakāśa's {Śivaj\\ñānabodhavṛtti}, pp.23--4.
+[^7]: Testimonium: śrīmatā rāmakaṇṭhena kiraṇavṛttau kiraṇākhyaṃ mahātantraṃ parāmṛtasukhapradaṃ| ityatra parañca tat sarvārthavyāpakatvādamṛtañcāvinaśvaraṃ| yatsukhaṃ| parā paripūrṇatā sarvajñatvasarvakarttṛtvābhivyaktiḥ taddadātyupāyatvenābhivyanaktīti parāmṛtasukhapradamiti| J ñānaprakāśa's {Śivaj ñānabodhavṛtti}, pp.23--4.
 
 [^8]: athāto 'nādimadhyāntaṃ {Rauravasūtrasaṅgraha} 1:1a.
 
-[^9]: athāṇorbandhasopāna@ \\Mat\\VP\\ 2:1a.
+[^9]: athāṇorbandhasopāna@ Mat VP 2:1a.
 
-[^10]: Testimonium: pāśastu malakarmamāyayosteṣāṃ paśūnāṃ trividhā| iti rāmakaṇṭhe (sic)\\Isana\\ Vol.III, p.23.
+[^10]: Testimonium: pāśastu malakarmamāyayosteṣāṃ paśūnāṃ trividhā| iti rāmakaṇṭhe (sic)Isana Vol.III, p.23.
 
 [^11]: vijñānayogasannyāsairbhogādvā karmakṣayataḥ Cf. {Paramokṣanirāsakārikā} 55cd,which reads bhogādvā karmaṇaḥ kṣayāt to give a metrical last {pāda}.
 
-[^12]: bhuvanapañcakabhedena vakṣyamāṇaḥ \\Kir\\ 8:139--41.
+[^12]: bhuvanapañcakabhedena vakṣyamāṇaḥ Kir 8:139--41.
 
-[^13]: vakṣyamāṇabhuvanacatuṣṭayayuktaḥ \\Kir\\ 8:138c--139a.
+[^13]: vakṣyamāṇabhuvanacatuṣṭayayuktaḥ Kir 8:138c--139a.
 
 [^14]: dhiyo yo naḥ pracodayāt {Ṛgveda} 3.62.10.
 
-[^15]: padārthāḥ\\devdot samāsataḥ \\RauS\\ 4:48; cf. vidhiḥ kriyā kalā yogaḥ śivaśceti samāsataḥ| padārthāḥ pañca vijñeyāḥ śaivaśāstre hyanuttare quoted by Alaka ad {Haravijaya} 6:147.
+[^15]: padārthāḥ· samāsataḥ RauS 4:48; cf. vidhiḥ kriyā kalā yogaḥ śivaśceti samāsataḥ| padārthāḥ pañca vijñeyāḥ śaivaśāstre hyanuttare quoted by Alaka ad {Haravijaya} 6:147.
 
-[^16]: nityanaimittike\\devdot kāmyaniṣiddhayoḥ \\Sloka\\ {sambandhākṣepaparihāra} 110.
+[^16]: nityanaimittike· kāmyaniṣiddhayoḥ Sloka {sambandhākṣepaparihāra} 110.
 
-[^17]: darśitamasmābhirmataṅgavṛttau ad \\Mat\\ \\VP\\ 6:24ab.
+[^17]: darśitamasmābhirmataṅgavṛttau ad Mat VP 6:24ab.
 
-[^18]: darśitamasmābhirnareśvaraparīkṣāprakāśe ad \\Nar\\ 1:22, pp.52--56.
+[^18]: darśitamasmābhirnareśvaraparīkṣāprakāśe ad Nar 1:22, pp.52--56.
 
-[^19]: iti pradarśitaṃ rauravavṛttiviveke paramokṣanirāsakārikāsu ad \\Paramoksa\\ 44--6.
+[^19]: iti pradarśitaṃ rauravavṛttiviveke paramokṣanirāsakārikāsu ad Paramoksa 44--6.
 
-[^20]: ādyaḥ\\devdot pūrvavedanām \\Vakya\\ 1:130. Quoted ad \\Paramoksa\\ 44 and \\Nar\\ 1:19, p.45.
+[^20]: ādyaḥ· pūrvavedanām Vakya 1:130. Quoted ad Paramoksa 44 and Nar 1:19, p.45.
 
 [^21]: iti darśitamasmābhirnareśvaraparīkṣāprakāśe ad 1:22, pp.52--6.
 
-[^22]: anavacchinnasadbhāvaṃ\\devdot vibhunityate {Tantravārttika} 2.1.5.
+[^22]: anavacchinnasadbhāvaṃ· vibhunityate {Tantravārttika} 2.1.5.
 
 [^23]: tameva bhāntamanubhāti sarvaṃ tasya bhāsā sarvamidaṃ vibhāti {Kaṭhopaniṣat} 5:15cd, {Śvetāśvataropaniṣat} 6:14cd and {Muṇḍakopaniṣat} 2.2.11cd.
 
-[^24]: sthito māyodare katham \\Kir\\ 2:6b.
+[^24]: sthito māyodare katham Kir 2:6b.
 
-[^25]: evaṃ tattvakalābaddhastanmayaḥ \\Kir\\ 1:19ad.
+[^25]: evaṃ tattvakalābaddhastanmayaḥ Kir 1:19ad.
 
-[^26]: bhogaṃ bhuṅkte svakarmataḥ \\Kir\\ 1:20b.
+[^26]: bhogaṃ bhuṅkte svakarmataḥ Kir 1:20b.
 
-[^27]: caturthe 'dhyāye vakṣyati see \\Kir\\ 4:17--22.
+[^27]: caturthe 'dhyāye vakṣyati see Kir 4:17--22.
 
-[^28]: evaṃ tattvakalābaddhaḥ \\Kir\\ 1:19a.
+[^28]: evaṃ tattvakalābaddhaḥ Kir 1:19a.
 
-[^29]: sthūlaṃ vicitrakaṃ kāryam \\Kir\\ 3:12a.
+[^29]: sthūlaṃ vicitrakaṃ kāryam Kir 3:12a.
 
-[^30]: cireṇa bata\\devdot nigirāmi kim Source unknown. Also quoted with bhavantīṃ for pibāmi ad \\Mat\\VP\\ 12:20--1, p.346.
+[^30]: cireṇa bata· nigirāmi kim Source unknown. Also quoted with bhavantīṃ for pibāmi ad Mat VP 12:20--1, p.346.
 
 [^31]: kālaścirakṣiprapratyayaliṅgaḥ Cf. {Padārthadharmasaṅgraha} p.63, lines 15--16.} or a paraphrase of {Vaiśeṣikasūtra} 2.2.7.
 
-[^32]: nityamekaṃ\\devdot kālavido viduḥ \\Vakya\\ 3.9.1. Also quoted ad \\Mat\\VP\\ 12:3--4, p.337.
+[^32]: nityamekaṃ· kālavido viduḥ Vakya 3.9.1. Also quoted ad Mat VP 12:3--4, p.337.
 
-[^33]: māyākāryatvena vakṣyamāṇatvāt \\Kir\\ 4:22.
+[^33]: māyākāryatvena vakṣyamāṇatvāt Kir 4:22.
 
-[^34]: tathoktaṃ mataṅgavṛttau Chapter 12 of the \\VP.
+[^34]: tathoktaṃ mataṅgavṛttau Chapter 12 of the VP.
 
-[^35]: kāryatvena vakṣyamāṇatvāt \\Kir\\ 4:22--3.
+[^35]: kāryatvena vakṣyamāṇatvāt Kir 4:22--3.
 
-[^36]: hetumadanityam\\devdot viparītamavyaktam \\Sankh\\ 10.
+[^36]: hetumadanityam· viparītamavyaktam Sankh 10.
 
-[^37]: antarābhavadehastu niṣiddho vindhyavāsinā \\Sloka\\ {Ātmavāda} 62ab.
+[^37]: antarābhavadehastu niṣiddho vindhyavāsinā Sloka {Ātmavāda} 62ab.
 
-[^38]: vakṣyāmaḥ \\KirV\\ ad 2:15.
+[^38]: vakṣyāmaḥ KirV ad 2:15.
 
-[^39]: itthaṃ\\devdot rañjitaḥ \\Svayam\\ 1:14.
+[^39]: itthaṃ· rañjitaḥ Svayam 1:14.
 
-[^40]: yanna kiñcidapi\\devdot yannabhaḥ Source unknown.
+[^40]: yanna kiñcidapi· yannabhaḥ Source unknown.
 
-[^41]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ \\Kir\\ 2:29cd.
+[^41]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ Kir 2:29cd.
 
-[^42]: kṣīṇe tasminyiyāsā syātparaṃ niḥśreyasaṃ prati \\Svayam\\ 1:17cd.
+[^42]: kṣīṇe tasminyiyāsā syātparaṃ niḥśreyasaṃ prati Svayam 1:17cd.
 
-[^43]: na hṛṣyatyupakāreṇa\\devdot ucyate Source unknown, but frequently cited, e.g., by \\Agh\\ ad \\Rat\\ 313--4 and in {Sarvaj\\ñānottaravṛtti}, IFP T. 985, p.3; by \\Narayana\\ ad \\Mrg\\VP\\ 5:5, p.136, and in the {anubandha} to vol.1 of the \\Mat\\ on p.579 and in the {Śataratnollekhanī} p.82.
+[^43]: na hṛṣyatyupakāreṇa· ucyate Source unknown, but frequently cited, e.g., by Agh ad Rat 313--4 and in {Sarvaj ñānottaravṛtti}, IFP T. 985, p.3; by Narayana ad Mrg VP 5:5, p.136, and in the {anubandha} to vol.1 of the Mat on p.579 and in the {Śataratnollekhanī} p.82.
 
-[^44]: iti darśayiṣyāmaḥ ad \\Kir\\ 5:12cd and elsewhere in the commentary on the fifth {paṭala}.
+[^44]: iti darśayiṣyāmaḥ ad Kir 5:12cd and elsewhere in the commentary on the fifth {paṭala}.
 
-[^45]: yenedaṃ taddhi bhogataḥ \\Kir\\ 6:20d.
+[^45]: yenedaṃ taddhi bhogataḥ Kir 6:20d.
 
-[^46]: vijñānayogasannyāsaiḥ \\Paramoksa\\ 55c.
+[^46]: vijñānayogasannyāsaiḥ Paramoksa 55c.
 
-[^47]: \\devdot badhyate katham| mucyate katham \\Kir\\ 1:14bc.
+[^47]: · badhyate katham| mucyate katham Kir 1:14bc.
 
-[^48]: cetanasyāpi\\devdot iṣyate Not traced.
+[^48]: cetanasyāpi· iṣyate Not traced.
 
-[^49]: na tasya\\devdot hataḥ Source unknown.
+[^49]: na tasya· hataḥ Source unknown.
 
-[^50]: vijñānakevalānaṣṭau \\Malini\\ 1:19a.
+[^50]: vijñānakevalānaṣṭau Malini 1:19a.
 
-[^51]: sargādāvicchayā patiḥ \\Moksa\\ 72d.
+[^51]: sargādāvicchayā patiḥ Moksa 72d.
 
-[^52]: anugṛhṇāti mantreśānmāyāgarbhādhikāriṇaḥ \\Moksa\\ 78ab.
+[^52]: anugṛhṇāti mantreśānmāyāgarbhādhikāriṇaḥ Moksa 78ab.
 
-[^53]: anantaraṃ yatpaṭalāt\\devdot paṭalācca Not traced. Quoted also at the beginnings of the third {paṭala}\\/s of the \\MatV\\ and of the \\MrgV.
+[^53]: anantaraṃ yatpaṭalāt· paṭalācca Not traced. Quoted also at the beginnings of the third {paṭala}s of the MatV and of the MrgV.
 
 [^54]: Kir 1:13 and 1:15a.
 
-[^55]: paśurnityaḥ \\Kir\\ 1:15a.
+[^55]: paśurnityaḥ Kir 1:15a.
 
-[^56]: sarvajñaḥ sa śivo yadvat \\Kir\\ 1:21c.
+[^56]: sarvajñaḥ sa śivo yadvat Kir 1:21c.
 
-[^57]: Testimonium: rāmakaṇṭho 'pyāha---yaścāsau sarvajñaḥ sarvakartā ca śuddhaḥ śivaḥ tathā kiñcijjño hyaśuddha ātmā| tayoḥ śivātmanoḥ samba(ndhī ye? ndhinī) tu śuddhāśuddhe nirmalamalayukte svarūpe iti [sic] {\\=Iśānaśivagurudevapaddhati
+[^57]: Testimonium: rāmakaṇṭho 'pyāha---yaścāsau sarvajñaḥ sarvakartā ca śuddhaḥ śivaḥ tathā kiñcijjño hyaśuddha ātmā| tayoḥ śivātmanoḥ samba(ndhī ye? ndhinī) tu śuddhāśuddhe nirmalamalayukte svarūpe iti [sic] {Īśānaśivagurudevapaddhati
 
-[^58]: tasyāśuddhasya sambandhaṃ samāyāti śivātkalā \\Kir\\ 1:16ab.
+[^58]: tasyāśuddhasya sambandhaṃ samāyāti śivātkalā Kir 1:16ab.
 
-[^59]: tataḥ sukhādikaṃ kṛtsnaṃ bhogaṃ bhuṅkte svakarmataḥ \\Kir\\ 1:20ab.
+[^59]: tataḥ sukhādikaṃ kṛtsnaṃ bhogaṃ bhuṅkte svakarmataḥ Kir 1:20ab.
 
-[^60]: vyāpī māyodarāntasthaḥ \\Kir\\ 1:15c.
+[^60]: vyāpī māyodarāntasthaḥ Kir 1:15c.
 
-[^61]: nāmiśraṃ pariṇamate Source unknown. Also cited ad \\Mat\\VP\\ 2:19, p.35 and \\NarP\\ 3:2, p.155.
+[^61]: nāmiśraṃ pariṇamate Source unknown. Also cited ad Mat VP 2:19, p.35 and NarP 3:2, p.155.
 
-[^62]: vyāpī māyodarāntasthaḥ \\Kir\\ 1:15c.
+[^62]: vyāpī māyodarāntasthaḥ Kir 1:15c.
 
-[^63]: anādimalasambandhāt \\Kir\\ 2:2a.
+[^63]: anādimalasambandhāt Kir 2:2a.
 
-[^64]: māyābhogapariṣvaktastanmayaḥ \\Kir\\ 1:19cd.
+[^64]: māyābhogapariṣvaktastanmayaḥ Kir 1:19cd.
 
-[^65]: anādimalamuktasya śivasyāpi na kiṃ bhavet \\Kir\\ 2:17ab.
+[^65]: anādimalamuktasya śivasyāpi na kiṃ bhavet Kir 2:17ab.
 
-[^66]: hetumadanityamavyāpi\\devdot viparītamavyaktam \\Sankh\\ 10.
+[^66]: hetumadanityamavyāpi· viparītamavyaktam Sankh 10.
 
-[^67]: tayodbalitacaitanyaḥ \\Kir\\ 1:16c.
+[^67]: tayodbalitacaitanyaḥ Kir 1:16c.
 
-[^68]: vyatiriktaḥ sa yuktitaḥ \\Kir\\ 2:17d.
+[^68]: vyatiriktaḥ sa yuktitaḥ Kir 2:17d.
 
-[^69]: anyonyābhibhavāśrayajananamithunavṛttayaśca guṇāḥ \\Sankh\\ 12cd. Also cited ad \\NarP\\ 2:15, p.142.
+[^69]: anyonyābhibhavāśrayajananamithunavṛttayaśca guṇāḥ Sankh 12cd. Also cited ad NarP 2:15, p.142.
 
-[^70]: bhedastamaso 'ṣṭavidho\\devdot bhavatyandhatāmisraḥ \\Sankh\\ 48.
+[^70]: bhedastamaso 'ṣṭavidho· bhavatyandhatāmisraḥ Sankh 48.
 
-[^71]: anityāśuciduḥkhānātmasu Cf. \\Agh's {Sarvaj\\ñānottaravṛtti} IFP T.85, p.6, lines 5--6: yadāhuḥ---anityāśuciduḥkhānātmasu nityaśucisukhātmapratipattiravidyeti Cf. also {Yogasūtra} 2:5: anityāśuciduḥkhānātmasu nityaśucisukhātmakhyātiravidyā
+[^71]: anityāśuciduḥkhānātmasu Cf. Agh's {Sarvaj ñānottaravṛtti} IFP T.85, p.6, lines 5--6: yadāhuḥ---anityāśuciduḥkhānātmasu nityaśucisukhātmapratipattiravidyeti Cf. also {Yogasūtra} 2:5: anityāśuciduḥkhānātmasu nityaśucisukhātmakhyātiravidyā
 
-[^72]: māyābhogapariṣvaktaḥ \\Kir\\ 1:19c.
+[^72]: māyābhogapariṣvaktaḥ Kir 1:19c.
 
-[^73]: sahajaḥ syānmalo māyā \\Kir\\ 2:12a.
+[^73]: sahajaḥ syānmalo māyā Kir 2:12a.
 
-[^74]: ātmano 'nādisambandho dharma ityupacaryate \\Kir\\ 2:23cd.
+[^74]: ātmano 'nādisambandho dharma ityupacaryate Kir 2:23cd.
 
-[^75]: ātmano 'pi vā guṇaḥ \\Kir\\ 2:11bc.
+[^75]: ātmano 'pi vā guṇaḥ Kir 2:11bc.
 
-[^76]: vakṣyamāṇo doṣaḥ See \\Kir\\ 2:26ab.
+[^76]: vakṣyamāṇo doṣaḥ See Kir 2:26ab.
 
-[^77]: vanasya dhavaḥ śobhanaḥ cf.\\ \\NarP\\ ad 1:4, p.11.
+[^77]: vanasya dhavaḥ śobhanaḥ cf. NarP ad 1:4, p.11.
 
 [^78]: darśitamasmābhirnareśvaraparīkṣāprakāśe ad 1:22, p.52.
 
-[^79]: \\devdot ityuktam See 1:22.10--15.
+[^79]: · ityuktam See 1:22.10--15.
 
 [^80]: nareśvaraparīkṣāprakāśe parākṛtaḥ It is not certain to which passage this refers.
 
-[^81]: rāgeṇa rañjitaśca vākyena| \\Kir\\ 1:17a.
+[^81]: rāgeṇa rañjitaśca vākyena| Kir 1:17a.
 
-[^82]: malaśabdena cāvṛtiḥ \\Kir\\ 2:14d.
+[^82]: malaśabdena cāvṛtiḥ Kir 2:14d.
 
-[^83]: pāśyādivṛttayo\\devdot bhoktṛtvañca na kevalam \\Kir\\ 2:21c--22b.
+[^83]: pāśyādivṛttayo· bhoktṛtvañca na kevalam Kir 2:21c--22b.
 
-[^84]: prāguktanayena See \\Kir\\ 1:16 ff.
+[^84]: prāguktanayena See Kir 1:16 ff.
 
-[^85]: iti darśayiṣyāmaḥ ad \\Kir\\ 3:7--8.
+[^85]: iti darśayiṣyāmaḥ ad Kir 3:7--8.
 
-[^86]: karmataśca śarīrāṇi viṣayāḥ karaṇāni ca \\Svayam\\ 1:13ab.
+[^86]: karmataśca śarīrāṇi viṣayāḥ karaṇāni ca Svayam 1:13ab.
 
-[^87]: ādyo hi dehaḥ\\devdot pratipannāḥ Source unknown. Also quoted in \\NarP, p.212 ad 3:87, but with prapannāḥ for pratipannāḥ
+[^87]: ādyo hi dehaḥ· pratipannāḥ Source unknown. Also quoted in NarP, p.212 ad 3:87, but with prapannāḥ for pratipannāḥ
 
-[^88]: Testimonium: kiraṇavṛttau bhagavatā rāmakaṇṭhena \`puruṣāṇāṃ hi sarvathā śarīrabhogavaicitryānyathānupapattyā karmaṇaḥ satvam| prathamasṛṣṭikāle 'pi paśupakṣimṛgasarīsṛpasthāvaramanuṣyādivaicitryaśruteḥ mahāpraLaye 'pi karmasiddhitaḥ pravāhānādiḥ karmaśarīraprabandhaḥ siddhyatī'ti vyākhyātam| {Siddhāntasārāvalivyākhyā} ad \\VP\\ 7, p.58, lines 18--21.
+[^88]: Testimonium: kiraṇavṛttau bhagavatā rāmakaṇṭhena \`puruṣāṇāṃ hi sarvathā śarīrabhogavaicitryānyathānupapattyā karmaṇaḥ satvam| prathamasṛṣṭikāle 'pi paśupakṣimṛgasarīsṛpasthāvaramanuṣyādivaicitryaśruteḥ mahāpraLaye 'pi karmasiddhitaḥ pravāhānādiḥ karmaśarīraprabandhaḥ siddhyatī'ti vyākhyātam| {Siddhāntasārāvalivyākhyā} ad VP 7, p.58, lines 18--21.
 
-[^89]: na ca kaiścidasau\\devdot brūyādātmaiśvaryaprasādhanāt \\Sloka\\ {sambandhākṣepaparihāra} 57cd, 58ab and 60. Also cited ad \\Mat\\VP\\ 3:6, p.49 and before \\Nar\\ 2:1, p.113.
+[^89]: na ca kaiścidasau· brūyādātmaiśvaryaprasādhanāt Sloka {sambandhākṣepaparihāra} 57cd, 58ab and 60. Also cited ad Mat VP 3:6, p.49 and before Nar 2:1, p.113.
 
-[^90]: yasminsati\\devdot hetūnāmanavasthitiḥ {Pramāṇavārttika} 1:26 (with yeṣu satsu for yasminsati). Also cited ad \\Nar\\ 1:4, p.9 and 2:4, p.120 and \\Mat\\VP\\ 6:21, p.152.
+[^90]: yasminsati· hetūnāmanavasthitiḥ {Pramāṇavārttika} 1:26 (with yeṣu satsu for yasminsati). Also cited ad Nar 1:4, p.9 and 2:4, p.120 and Mat VP 6:21, p.152.
 
-[^91]: śastrauṣadhādi\\devdot prakalpyate {Pramāṇavārttika} 1:24.
+[^91]: śastrauṣadhādi· prakalpyate {Pramāṇavārttika} 1:24.
 
-[^92]: na ca niḥsādhanaḥ kartā kaścitsṛjati kiñcana \\Sloka\\ {sambandhākṣepaparihāra
+[^92]: na ca niḥsādhanaḥ kartā kaścitsṛjati kiñcana Sloka {sambandhākṣepaparihāra
 
-[^93]: aśarīro hyadhiṣṭhātā nātmā muktātmavadbhavet \\Slokas\\ 78cd. Also quoted ad \\Nar\\ 2:8, p.130 and frequently in the \\MatV.
+[^93]: aśarīro hyadhiṣṭhātā nātmā muktātmavadbhavet Slokas 78cd. Also quoted ad Nar 2:8, p.130 and frequently in the MatV.
 
 [^94]: sandigdhe hetuvacanādvyasto hetoranāśrayaḥ {Pramāṇavārttika
 
 [^95]: acintyo hi maṇimantrauṣadhīnāṃ prabhāvaḥ Also occurs in {Ratnāvalī} Act 2, p.39 and in the {Śuklakurukullāsādhana
 
-[^96]: na kadācidanīdṛśaṃ jagat Source unknown. Also quoted ad \\Nar\\ 2:1, p.115.
+[^96]: na kadācidanīdṛśaṃ jagat Source unknown. Also quoted ad Nar 2:1, p.115.
 
-[^97]: anekāntaśca hetuste taccharīrādinā bhavet \\Slokas\\ 77ab. Quoted ad \\Nar\\ 2:8, p.133 and ad \\Mrg\\ 1:9, p.21.
+[^97]: anekāntaśca hetuste taccharīrādinā bhavet Slokas 77ab. Quoted ad Nar 2:8, p.133 and ad Mrg 1:9, p.21.
 
-[^98]: siddhaṃ yādṛgadhiṣṭātṛ\\devdot hutāśane Pramāṇavārttika 1:13--14. Also quoted ad \\Mat\\VP\\ 6:100, p.227 and ad \\Nar\\ 2:5, p.122.
+[^98]: siddhaṃ yādṛgadhiṣṭātṛ· hutāśane Pramāṇavārttika 1:13--14. Also quoted ad Mat VP 6:100, p.227 and ad Nar 2:5, p.122.
 
-[^99]: tathāsiddhe ca dṛṣṭānte\\devdot prasajyate \\Sloka\\ {sambandhākṣepaparihāra} 80. Also quoted ad \\Mrg\\ 3:1, p.101; ad \\Nar\\ 2:7, p.128 and frequently in the \\MatV.
+[^99]: tathāsiddhe ca dṛṣṭānte· prasajyate Sloka {sambandhākṣepaparihāra} 80. Also quoted ad Mrg 3:1, p.101; ad Nar 2:7, p.128 and frequently in the MatV.
 
-[^100]: saṃniveśādimatsarvaṃ\\devdot upakāryopakārakāḥ {Vidhiviveka} pp.219 and 224. Quoted ad \\Mat\\VP\\ 6:100, p.229 and (second verse only) ad \\Nar\\ 2:20, p.146.
+[^100]: saṃniveśādimatsarvaṃ· upakāryopakārakāḥ {Vidhiviveka} pp.219 and 224. Quoted ad Mat VP 6:100, p.229 and (second verse only) ad Nar 2:20, p.146.
 
 [^101]: nareśvaraparīkṣāprakāśe pratikṣiptāḥ Chapter 2.
 
-[^102]: kasyaciddhetumātrasya\\devdot siddhasādhanam \\Slokas\\ 75. Quoted ad \\Nar\\ 2:14, p.136.
+[^102]: kasyaciddhetumātrasya· siddhasādhanam Slokas 75. Quoted ad Nar 2:14, p.136.
 
-[^103]: kāryaṃ śarīrayuktena\\devdot prasajyate Source unknown. Also cited ad \\Mat\\VP\\ 6:100, p.229 with ghaṭādi for sadaiva
+[^103]: kāryaṃ śarīrayuktena· prasajyate Source unknown. Also cited ad Mat VP 6:100, p.229 with ghaṭādi for sadaiva
 
-[^104]: ityuktaṃ yataḥ \\KirV\\ ad 3:10.
+[^104]: ityuktaṃ yataḥ KirV ad 3:10.
 
-[^105]: śaktodyuktaḥ pravṛttaśca kartā trividha iṣyate Source unknown. Also cited ad \\Mat\\VP\\ 3:20, p.69. Bhatt there observes that it appears as {Śataratnasa\\ṇgraha} 14 (p.22) and is attributed to the \\Mrg. In both those places the first {pāda} reads śaktodyuktapravṛttaśca---an \`improved' reading in which it is no longer necessary to assume a double sandhi.
+[^105]: śaktodyuktaḥ pravṛttaśca kartā trividha iṣyate Source unknown. Also cited ad Mat VP 3:20, p.69. Bhatt there observes that it appears as {Śataratnasa ṇgraha} 14 (p.22) and is attributed to the Mrg. In both those places the first {pāda} reads śaktodyuktapravṛttaśca---an \`improved' reading in which it is no longer necessary to assume a double sandhi.
 
-[^106]: puṃsāmanugrahārthaṃ tu paro 'pyaparatāṃ gataḥ \\Kir\\ 3:23ab and 9:17cd.
+[^106]: puṃsāmanugrahārthaṃ tu paro 'pyaparatāṃ gataḥ Kir 3:23ab and 9:17cd.
 
-[^107]: śivajñānaṃ tathā tasya \\Kir\\ 2:33c.
+[^107]: śivajñānaṃ tathā tasya Kir 2:33c.
 
-[^108]: ākāravāṃstvaṃ\\devdot buddhiḥ Source unknown. Cited ad \\Mat\\VP\\ 3:23, p.71; by \\Agh\\ ad \\TatP\\ 6; and by \\Tryambaka\\ ad \\Kir\\ 3:20, p.\\thinspace 66, lines 1--2. Bhatt observes that it is cited [by J\\ñānaprakāśa] in the [{Śiva-}]{yogasāra} (p.49) and attributed to a {Yogasa\\ṇgraha}.
+[^108]: ākāravāṃstvaṃ· buddhiḥ Source unknown. Cited ad Mat VP 3:23, p.71; by Agh ad TatP 6; and by Tryambaka ad Kir 3:20, p. 66, lines 1--2. Bhatt observes that it is cited [by J ñānaprakāśa] in the [{Śiva-}]{yogasāra} (p.49) and attributed to a {Yogasa ṇgraha}.
 
-[^109]: pariṇāmo 'cetanasya \\Kir\\ 2:26a.
+[^109]: pariṇāmo 'cetanasya Kir 2:26a.
 
-[^110]: mantrāḥ sadyojātādayo vakṣyamāṇāḥ See \\Kir\\ 62 (\\edD\\ pp.171--3).
+[^110]: mantrāḥ sadyojātādayo vakṣyamāṇāḥ See Kir 62 (edD pp.171--3).
 
-[^111]: pariṇāmo 'cetanasya \\Kir\\ 2:26a.
+[^111]: pariṇāmo 'cetanasya Kir 2:26a.
 
-[^112]: lakṣyate sakalaṃ dhyānāt \\Kir\\ 3:20c.
+[^112]: lakṣyate sakalaṃ dhyānāt Kir 3:20c.
 
-[^113]: sānnidhya\\devdot deśanāḥ \\Sloka\\ {codanāsūtra} 138. Quoted ad \\Nar\\ 2:8, p.131.
+[^113]: sānnidhya· deśanāḥ Sloka {codanāsūtra} 138. Quoted ad Nar 2:8, p.131.
 
-[^114]: vakṣyamāṇāḥ karasanniveśaviśeṣāḥ See \\Kir\\ 15 (\\edD\\ pp.44-5).
+[^114]: vakṣyamāṇāḥ karasanniveśaviśeṣāḥ See Kir 15 (edD pp.44-5).
 
-[^115]: vakṣyamāṇā rajovinyāsaviśeṣāḥ See \\Kir\\ 20\\ (\\edD\\ pp.60--3).
+[^115]: vakṣyamāṇā rajovinyāsaviśeṣāḥ See Kir 20 (edD pp.60--3).
 
-[^116]: ityetatprāgeva darśitam \\Kir\\ 3:18--19 and commentary thereon.
+[^116]: ityetatprāgeva darśitam Kir 3:18--19 and commentary thereon.
 
-[^117]: These lines of the [\\Pau-]{Pārameśvara
+[^117]: These lines of the [Pau-]{Pārameśvara
 
-[^118]: āgopālāṅganā\\devdot nityaṃ bruvanti tam \\Sar\\ 1:6cd--7ab.
+[^118]: āgopālāṅganā· nityaṃ bruvanti tam Sar 1:6cd--7ab.
 
-[^119]: avibhāgāttu\\devdot vāganapāyinī Quoted thus ad \\Mat\\VP\\ 7:45--6, p.247 and \\Sar\\ 1:8, p.16. Bhatt observes that it is cited in the supposed auto-commentary on the \\Vakya\\ (ad 1:143). Rau includes the verse (with avibhāgā tu) in small type as \\Vakya\\ 1:166. Cf.\\ also \\Rat\\ 75c--76d: avibhāgena varṇānāṃ sarvataḥ saṃhṛtikramāt| svayaṃprakāśā paśyantī māyūrāṇḍarasopamā| svarūpajyotirevāntaḥ sūkṣmā vāganapāyinī
+[^119]: avibhāgāttu· vāganapāyinī Quoted thus ad Mat VP 7:45--6, p.247 and Sar 1:8, p.16. Bhatt observes that it is cited in the supposed auto-commentary on the Vakya (ad 1:143). Rau includes the verse (with avibhāgā tu) in small type as Vakya 1:166. Cf. also Rat 75c--76d: avibhāgena varṇānāṃ sarvataḥ saṃhṛtikramāt| svayaṃprakāśā paśyantī māyūrāṇḍarasopamā| svarūpajyotirevāntaḥ sūkṣmā vāganapāyinī
 
-[^120]: catvāri\\devdot manuṣyā vadanti {Ṛg Veda} 1.164.45. Quoted ad \\Sar\\ 1:8, p.16.
+[^120]: catvāri· manuṣyā vadanti {Ṛg Veda} 1.164.45. Quoted ad Sar 1:8, p.16.
 
-[^121]: sthūlaṃ\\devdot parikīrtitam \\Sar\\ 1:8.
+[^121]: sthūlaṃ· parikīrtitam Sar 1:8.
 
-[^122]: ghoṣiṇī\\devdot garīyasī {Mahābhārata} 14.21:16. Quoted ad \\Sar\\ 1:8, p.15.
+[^122]: ghoṣiṇī· garīyasī {Mahābhārata} 14.21:16. Quoted ad Sar 1:8, p.15.
 
 [^123]: iti darśitaṃ nādasiddhau {Nādakārikā} 18--20b.
 
-[^124]: arke cenmadhu\\devdot yatnamācaret Source unknown. Quoted (variously with akke cen and atraiva) ad \\Moksa\\ 153--4; \\Sar\\ 8:12, p.69 and in the {Śābarabhāṣya} 1.2.1.4, p.11, where the first word is indisputably arke.
+[^124]: arke cenmadhu· yatnamācaret Source unknown. Quoted (variously with akke cen and atraiva) ad Moksa 153--4; Sar 8:12, p.69 and in the {Śābarabhāṣya} 1.2.1.4, p.11, where the first word is indisputably arke.
 
-[^125]: Testimonium: \\Narayana\\ quotes this unit exactly as constituted ad \\Mrg\\ 13:160, p.133.
+[^125]: Testimonium: Narayana quotes this unit exactly as constituted ad Mrg 13:160, p.133.
 
-[^126]: anantādayo vakṣyamāṇāḥ See \\Kir\\ 3:26c--27 and commentary and Chapter 4 passim.
+[^126]: anantādayo vakṣyamāṇāḥ See Kir 3:26c--27 and commentary and Chapter 4 passim.
 
-[^127]: malata evoktaṃ yataḥ e.g.\\ \\Kir\\ 2:14d and commentary thereon.
+[^127]: malata evoktaṃ yataḥ e.g. Kir 2:14d and commentary thereon.
 
-[^128]: prokto 'nanto 'site prabhuḥ \\Kir\\ 3:26d.
+[^128]: prokto 'nanto 'site prabhuḥ Kir 3:26d.
 
-[^129]: tacchaktipratibodhitaḥ \\Kir\\ 3:27d.
+[^129]: tacchaktipratibodhitaḥ Kir 3:27d.
 
-[^130]: māyordhvaṃ dehasadbhāva iti vārtaiva bhadrikā Source unknown. Cf.\\ verses with the same concluding formula in {Nyāyama\\ñjarī} Vol.1, p.81 (84d) and p.91 (104d).
+[^130]: māyordhvaṃ dehasadbhāva iti vārtaiva bhadrikā Source unknown. Cf. verses with the same concluding formula in {Nyāyama ñjarī} Vol.1, p.81 (84d) and p.91 (104d).
 
 [^131]: yo yatrātiśayo dṛṣṭaḥ sa evānyatra laṅghanāt Source unknown.
 
-[^132]: śuddhe 'dhvani śivaḥ kartā \\Kir\\ 3:26c.
+[^132]: śuddhe 'dhvani śivaḥ kartā Kir 3:26c.
 
-[^133]: kālayoge 'pi\\devdot taduparyataḥ \\Moksa\\ 82c--83b. Also quoted ad \\Nar\\ 2:8, p.133.
+[^133]: kālayoge 'pi· taduparyataḥ Moksa 82c--83b. Also quoted ad Nar 2:8, p.133.
 
 [^134]: tatri kuṭumbadhāraṇe {Dhātupāṭha} 10:139.
 
-[^135]: karma cenna hyacetanam \\Kir\\ 3:12d.
+[^135]: karma cenna hyacetanam Kir 3:12d.
 
-[^136]: yathā bhūmaṇḍaleśena \\Kir\\ 3:27a.
+[^136]: yathā bhūmaṇḍaleśena Kir 3:27a.
 
-[^137]: sthūlaṃ vicitrakaṃ kāryam \\Kir\\ 3:12a.
+[^137]: sthūlaṃ vicitrakaṃ kāryam Kir 3:12a.
 
-[^138]: svāpe 'pyāste\\devdot vastujātam \\Mrg\\VP\\ 4:15. Also quoted ad \\Nar\\ 2:31, p.153.
+[^138]: svāpe 'pyāste· vastujātam Mrg VP 4:15. Also quoted ad Nar 2:31, p.153.
 
 [^139]: śaktiḥ kārakaṃ na dravyaṃ vyabhicārāt Source unknown.
 
-[^140]: tasmātkālakale \\Svayam\\ 2:9a. Cf.\\ \\Sadyo's interpretation (p.43): kalā ca kalā cetyekaśeṣaḥ| kālaśca kalā ca kālakale| tatraikaḥ kalāśabdo niyatimabhidhatte, dvitīyastu kalāmeva| kathaṃ kalāśabdo niyatimabhidhatte| yataḥ sāpi kalayati prerayatīti niyatiḥ karmaphalabhojakatvena|
+[^140]: tasmātkālakale Svayam 2:9a. Cf. Sadyo's interpretation (p.43): kalā ca kalā cetyekaśeṣaḥ| kālaśca kalā ca kālakale| tatraikaḥ kalāśabdo niyatimabhidhatte, dvitīyastu kalāmeva| kathaṃ kalāśabdo niyatimabhidhatte| yataḥ sāpi kalayati prerayatīti niyatiḥ karmaphalabhojakatvena|
 
-[^141]: kalātattvādrāgavidye\\devdot avyaktaṃ ca \\RauS\\ 2:15.
+[^141]: kalātattvādrāgavidye· avyaktaṃ ca RauS 2:15.
 
-[^142]: prakṛtermahāṃstato\\devdot pañcabhūtāni \\Sankh\\ 22.
+[^142]: prakṛtermahāṃstato· pañcabhūtāni Sankh 22.
 
-[^143]: Cf. \\RauS\\ 2:19c and \\Svayam\\ 2:11c, and \\RauS\\ 1:12d and \\Svayam\\ 2:10d.
+[^143]: Cf. RauS 2:19c and Svayam 2:11c, and RauS 1:12d and Svayam 2:10d.
 
-[^144]: patayaścāñjanātītāḥ\\devdot vyavasthitāḥ \\RauS\\ 2:20 (Ed.\\ reads vāpi for devās).
+[^144]: patayaścāñjanātītāḥ· vyavasthitāḥ RauS 2:20 (Ed. reads vāpi for devās).
 
-[^145]: ūrdhvaṃ\\devdot @paryantaḥ \\Sankh\\ 54. Also quoted ad \\Nar\\ 3:178, p.271.
+[^145]: ūrdhvaṃ· @paryantaḥ Sankh 54. Also quoted ad Nar 3:178, p.271.
 
 [^146]: nopādānaṃ viruddhasya {Pramāṇavārttika}, {pratyakṣapariccheda} 263c.
 
-[^147]: tīvraśaktinipātena guruṇā dīkṣito yadā \\Kir\\ 1:21ab.
+[^147]: tīvraśaktinipātena guruṇā dīkṣito yadā Kir 1:21ab.
 
-[^148]: sarvānugrāhakaḥ śāntaḥ \\Kir\\ 4:29c.
+[^148]: sarvānugrāhakaḥ śāntaḥ Kir 4:29c.
 
-[^149]: prabodhikā ca sā śaktiḥ sarvagā paripaṭhyate \\Kir\\ 4:1cd.
+[^149]: prabodhikā ca sā śaktiḥ sarvagā paripaṭhyate Kir 4:1cd.
 
-[^150]: pariṇāmo 'cetanasya cetanasya na yujyate \\Kir\\ 2:26ab.
+[^150]: pariṇāmo 'cetanasya cetanasya na yujyate Kir 2:26ab.
 
-[^151]: same karmaṇi sañjāte kālāntaravaśāt \\Kir\\ 1:20cd.
+[^151]: same karmaṇi sañjāte kālāntaravaśāt Kir 1:20cd.
 
-[^152]: sthūlaṃ vicitrakaṃ kāryam \\Kir\\ 3:12a.
+[^152]: sthūlaṃ vicitrakaṃ kāryam Kir 3:12a.
 
-[^153]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ \\Kir\\ 2:29cd.
+[^153]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ Kir 2:29cd.
 
-[^154]: saṃsārātsa virajyeta pradhvastakaluṣaḥ sadā \\Mat\\VP\\ 10:25cd.
+[^154]: saṃsārātsa virajyeta pradhvastakaluṣaḥ sadā Mat VP 10:25cd.
 
-[^155]: tannipātāt\\devdot paraṃ niḥśreyasaṃ prati \\Svayam\\ 1:17.
+[^155]: tannipātāt· paraṃ niḥśreyasaṃ prati Svayam 1:17.
 
-[^156]: sthitatvātsarvadā śakterbhavocchittirna kiṃ bhavet \\Kir\\ 5:2ab.
+[^156]: sthitatvātsarvadā śakterbhavocchittirna kiṃ bhavet Kir 5:2ab.
 
-[^157]: kālo vā sa ca kaḥ proktaḥ \\Kir\\ 5:2c.
+[^157]: kālo vā sa ca kaḥ proktaḥ Kir 5:2c.
 
-[^158]: karmāṃśo yo 'dhikaḥ pūrvaṃ bhogadaḥ \\Kir\\ 5:10cd.
+[^158]: karmāṃśo yo 'dhikaḥ pūrvaṃ bhogadaḥ Kir 5:10cd.
 
-[^159]: samatve sati yo bhogaḥ kathaṃ tasya prajāyate \\Kir\\ 5:11ab.
+[^159]: samatve sati yo bhogaḥ kathaṃ tasya prajāyate Kir 5:11ab.
 
-[^160]: nābhuktaṃ karma naśyati Source unknown. Also quoted (as {śruti}) ad \\Mat\\VP\\ 8:103, p.288 and thereafter (see note to translation).
+[^160]: nābhuktaṃ karma naśyati Source unknown. Also quoted (as {śruti}) ad Mat VP 8:103, p.288 and thereafter (see note to translation).
 
-[^161]: same bhogastadā na hi \\Kir\\ 5:11d.
+[^161]: same bhogastadā na hi Kir 5:11d.
 
-[^162]: adhikanyūnasambandhādvyākulatvaṃ na jāyate \\Kir\\ 5:12cd.
+[^162]: adhikanyūnasambandhādvyākulatvaṃ na jāyate Kir 5:12cd.
 
-[^163]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ \\Kir\\ 2:29cd.
+[^163]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ Kir 2:29cd.
 
-[^164]: saṃsārātsa virajyeta pradhvastakaluṣaḥ sadā \\Mat\\VP\\ 10:25cd.
+[^164]: saṃsārātsa virajyeta pradhvastakaluṣaḥ sadā Mat VP 10:25cd.
 
-[^165]: kṣīṇe tasminyiyāsā syātparaṃ niḥśreyasaṃ prati \\Svayam\\ 1:17cd.
+[^165]: kṣīṇe tasminyiyāsā syātparaṃ niḥśreyasaṃ prati Svayam 1:17cd.
 
-[^166]: guruṇa dīkṣito yadā| sarvajñaḥ sa śivo yadvat \\Kir\\ 1:21bc.
+[^166]: guruṇa dīkṣito yadā| sarvajñaḥ sa śivo yadvat Kir 1:21bc.
 
-[^167]: kṣīṇaṃ vā yadi vāsamam \\Kir\\ 5:9b.
+[^167]: kṣīṇaṃ vā yadi vāsamam Kir 5:9b.
 
-[^168]: same bhogastadā na hi \\Kir\\ 5:11d.
+[^168]: same bhogastadā na hi Kir 5:11d.
 
-[^169]: darśayiṣyāmaḥ ad \\Kir\\ 5:12cd.
+[^169]: darśayiṣyāmaḥ ad Kir 5:12cd.
 
-[^170]: kāntāreṣu ca\\devdot gatiḥ paramā nṛṇām Not traced in {Mahābhārata}.
+[^170]: kāntāreṣu ca· gatiḥ paramā nṛṇām Not traced in {Mahābhārata}.
 
-[^171]: harikariśikhiphaṇitaskara@\\devdot bhagavati tāre namastubhyam Source unknown.
+[^171]: harikariśikhiphaṇitaskara@· bhagavati tāre namastubhyam Source unknown.
 
-[^172]: same bhogastadā na hi \\Kir\\ 5:11d.
+[^172]: same bhogastadā na hi Kir 5:11d.
 
-[^173]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ \\Kir\\ 2:29cd.
+[^173]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ Kir 2:29cd.
 
-[^174]: kṣīṇe tasminyiyāsā syāt \\Svayam\\ 1:17c.
+[^174]: kṣīṇe tasminyiyāsā syāt Svayam 1:17c.
 
-[^175]: tīvraśaktinipātena guruṇā dīkṣito yadā \\Kir\\ 1:21ab.
+[^175]: tīvraśaktinipātena guruṇā dīkṣito yadā Kir 1:21ab.
 
-[^176]: tirobhāvakarī śaktiryadi tasya na nirvṛtiḥ \\Kir\\ 5:23cd.
+[^176]: tirobhāvakarī śaktiryadi tasya na nirvṛtiḥ Kir 5:23cd.
 
-[^177]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ \\Kir\\ 2:29cd.
+[^177]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ Kir 2:29cd.
 
-[^178]: samayollaṅghanātproktaṃ kravyādatvaṃ śataṃ samāḥ Not traced in \\Pau, but = \\Sar\\ 25:2cd. Cf.\\ note ad \\KirV\\ 1:10.5. The same half-verse is quoted there and in 6:8.12.
+[^178]: samayollaṅghanātproktaṃ kravyādatvaṃ śataṃ samāḥ Not traced in Pau, but = Sar 25:2cd. Cf. note ad KirV 1:10.5. The same half-verse is quoted there and in 6:8.12.
 
 [^179]: prāyaścittaviśuddhasya gatiḥ śuddhā prakīrtitā Source unknown.
 
-[^180]: īśaḥ sadāśivaḥ śāntaḥ kṛtyabhedādvibhidyate \\Kir\\ 3:13cd
+[^180]: īśaḥ sadāśivaḥ śāntaḥ kṛtyabhedādvibhidyate Kir 3:13cd
 
-[^181]: pariṇāmo 'cetanasya cetanasya na yujyate \\Kir\\ 2:26ab.
+[^181]: pariṇāmo 'cetanasya cetanasya na yujyate Kir 2:26ab.
 
-[^182]: tīvraśaktinipātena guruṇā dīkṣito yadā \\Kir\\ 1:21ab.
+[^182]: tīvraśaktinipātena guruṇā dīkṣito yadā Kir 1:21ab.
 
-[^183]: guruṇā dīkṣito yadā \\Kir\\ 1:21b.
+[^183]: guruṇā dīkṣito yadā Kir 1:21b.
 
-[^184]: mātṛtaḥ prathamā\\devdot tenoktāste dvijātayaḥ Source unknown.
+[^184]: mātṛtaḥ prathamā· tenoktāste dvijātayaḥ Source unknown.
 
-[^185]: kāryaḥ śarīrasaṃskāraḥ\\devdot @mauñjīnibandhanaiḥ {Manusmṛti} 2:26.
+[^185]: kāryaḥ śarīrasaṃskāraḥ· @mauñjīnibandhanaiḥ {Manusmṛti} 2:26.
 
-[^186]: guruṇā dīkṣito yadā| sarvajñaḥ sa śivo yadvat \\Kir\\ 1:21bc.
+[^186]: guruṇā dīkṣito yadā| sarvajñaḥ sa śivo yadvat Kir 1:21bc.
 
-[^187]: ā ṣoḍaśādbhavedbālaḥ Source unknown. More of the verse is quoted in the \\MrgVD\\ ad \\VP\\ 10:14, pp.266--7 and ad \\Mat\\VP\\ 12:5c--6c, p.339, where Bhatt observes that it appears (with some differences) in the {Śabdakalpadruma
+[^187]: ā ṣoḍaśādbhavedbālaḥ Source unknown. More of the verse is quoted in the MrgVD ad VP 10:14, pp.266--7 and ad Mat VP 12:5c--6c, p.339, where Bhatt observes that it appears (with some differences) in the {Śabdakalpadruma
 
-[^188]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ \\Kir\\ 2:29cd.
+[^188]: kṛtvā tacchaktisaṃrodhaṃ kriyate bhavaniḥspṛhaḥ Kir 2:29cd.
 
-[^189]: te tvacchaktyā\\devdot ye yādobhirluptaśarīrāḥ pratarante Probably from the lost {Mānastotra}, three verses of which are quoted in {Tantrāloka} 14:10--12. These are also in {mattamayūra} metre and have a similar rhetorical structure. (A Vidyādhipati is also cited ad \\Moksa\\ 69.)
+[^189]: te tvacchaktyā· ye yādobhirluptaśarīrāḥ pratarante Probably from the lost {Mānastotra}, three verses of which are quoted in {Tantrāloka} 14:10--12. These are also in {mattamayūra} metre and have a similar rhetorical structure. (A Vidyādhipati is also cited ad Moksa 69.)
 
-[^190]: tīvraśaktinipātena guruṇā dīkṣito yadā| sarvajñaḥ sa śivo yadvat \\Kir\\ 1:21.
+[^190]: tīvraśaktinipātena guruṇā dīkṣito yadā| sarvajñaḥ sa śivo yadvat Kir 1:21.
 
 [^191]: jñātvā cānuṣṭhānam Source unknown. Cf. Jayaratha ad {Tantrāloka} 15:11: jñātvā hi anuṣṭhānaṃ bhavediti bhāvaḥ
 
-[^192]: samayollaṅghanātproktaṃ kravyādatvaṃ śataṃ samāḥ \\Sar\\ 25:2cd; but cf. \\KirV\\ 5:27.6 and 1:10.5 and the footnote to the translation of the latter.
+[^192]: samayollaṅghanātproktaṃ kravyādatvaṃ śataṃ samāḥ Sar 25:2cd; but cf. KirV 5:27.6 and 1:10.5 and the footnote to the translation of the latter.
 
-[^193]: vakṣyamāṇayuktyā \\Kir\\ 6:20 and commentary.
+[^193]: vakṣyamāṇayuktyā Kir 6:20 and commentary.
 
-[^194]: mokṣo vātha catuṣṭayāt \\Mat\\VP\\ 26:63d.
+[^194]: mokṣo vātha catuṣṭayāt Mat VP 26:63d.
 
-[^195]: kriyājñānavratādīnāmupāyānāmahetutā \\Kir\\ 6:6cd.
+[^195]: kriyājñānavratādīnāmupāyānāmahetutā Kir 6:6cd.
 
-[^196]: saṃskāreṇaiva muktiḥ syāt \\Kir\\ 6:6a.
+[^196]: saṃskāreṇaiva muktiḥ syāt Kir 6:6a.
 
-[^197]: Testimonium: from bāliśāstāvadatyantājñatvena up to and including dīkṣāyāmanadhikāra eva is quoted (prefaced by tathā coktaṃ śrīmatkiraṇavṛttikāreṇa bhagavatā rāmakaṇṭhaguruṇā \`\`samayāścetyādi\\devdot'') by Nirmalamaṇi (=\\Nirmala) in his {Prabhāvyākhyā} on the {Kriyākramadyotikā}, pp.346--7.
+[^197]: Testimonium: from bāliśāstāvadatyantājñatvena up to and including dīkṣāyāmanadhikāra eva is quoted (prefaced by tathā coktaṃ śrīmatkiraṇavṛttikāreṇa bhagavatā rāmakaṇṭhaguruṇā \`\`samayāścetyādi·'') by Nirmalamaṇi (=Nirmala) in his {Prabhāvyākhyā} on the {Kriyākramadyotikā}, pp.346--7.
 
 [^198]: teṣāṃ nirbījikā dīkṣā samayādivivarjitā {Svacchandatantra} 4:88ab.
 
-[^199]: kṛcchracāndrāyaṇādiprāyaścittakṣapaṇīyatvena vakṣyamāṇatvāt \\Kir\\ Chapters 43 and 44.
+[^199]: kṛcchracāndrāyaṇādiprāyaścittakṣapaṇīyatvena vakṣyamāṇatvāt Kir Chapters 43 and 44.
 
-[^200]: arthī śakto vidvān śāstreṇāparyudastaḥ karmaṇyadhikriyate Quoted also ad \\Sar\\ 1:2, p.6. Bhatt notes (ad loc.) that it appears as number 719 of a {Laukikanyāyasāhasrī}. Cf. {Śābarabhāṣya} 1.3.25.
+[^200]: arthī śakto vidvān śāstreṇāparyudastaḥ karmaṇyadhikriyate Quoted also ad Sar 1:2, p.6. Bhatt notes (ad loc.) that it appears as number 719 of a {Laukikanyāyasāhasrī}. Cf. {Śābarabhāṣya} 1.3.25.
 
 [^201]: iṣṭaṃ dharme niyojayet Source unknown.
 
-[^202]: kriyājñānavratādīnāmupāyānāmahetutā \\Kir\\ 6:6cd.
+[^202]: kriyājñānavratādīnāmupāyānāmahetutā Kir 6:6cd.
 
-[^203]: saṃskāreṇaiva muktiḥ syāt \\Kir\\ 6:6a.
+[^203]: saṃskāreṇaiva muktiḥ syāt Kir 6:6a.
 
-[^204]: acintyo hi maṇimantrauṣadhīnāṃ prabhāvaḥ Occurs also in {Ratnāvalī} Act 2, p.39 and is quoted ad \\Mat\\VP\\ 7:49, p.249 and ad \\KirV\\ 3:11.
+[^204]: acintyo hi maṇimantrauṣadhīnāṃ prabhāvaḥ Occurs also in {Ratnāvalī} Act 2, p.39 and is quoted ad Mat VP 7:49, p.249 and ad KirV 3:11.
 
-[^205]: akālajaṃ puṣpaphalaṃ\\devdot sūcayanti mahadbhayam Source unknown.
+[^205]: akālajaṃ puṣpaphalaṃ· sūcayanti mahadbhayam Source unknown.
 
 [^206]: agninā siñcet An old example, this occurs also, e.g., in {Śābarabhāṣya} 3.2.4.
 
-[^207]: tiṣṭhati saṃskāravaśāccakrabhramavaddhṛtaśarīraḥ \\Sankh\\ 67cd.
+[^207]: tiṣṭhati saṃskāravaśāccakrabhramavaddhṛtaśarīraḥ Sankh 67cd.
 
-[^208]: tirobhāvakarī śaktiḥ \\Kir\\ 5:23b.
+[^208]: tirobhāvakarī śaktiḥ Kir 5:23b.
 
-[^209]: mokṣasteneśayojanāt \\Kir\\ 6:8d.
+[^209]: mokṣasteneśayojanāt Kir 6:8d.
 
-[^210]: sūkṣmadehavivakṣayā \\Kir\\ 2:10d.
+[^210]: sūkṣmadehavivakṣayā Kir 2:10d.
 
-[^211]: pumarthadādṛṣṭavaśād\\devdot piśācavat {Bhogakārikā} 8.
+[^211]: pumarthadādṛṣṭavaśād· piśācavat {Bhogakārikā} 8.
 
 [^212]: matri guptabhāṣaṇe {Dhātupāṭha} 10:140.
 

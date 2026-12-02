@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_sitAtapatrA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sitAtapatrA.xml
-source_edition: 'Ngawang Samten & Janardan Pandey, in: Dhih Journal, vol. 33. Sarnath : Central Institute of Higher Tibetan Studies 2002, pp. 145-154.'
+source_edition: 'Ngawang Samten & Janardan Pandey, in: Dhih Journal, vol. 33. Sarnath: Central Institute of Higher Tibetan Studies 2002, pp. 145-154.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

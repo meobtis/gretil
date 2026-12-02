@@ -1,5 +1,5 @@
 ---
-title: Gaṇapatihṛdaydhāraṇī
+title: Gaṇapatihṛdayadhāraṇī
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist
 buddhist: true
@@ -18,7 +18,7 @@ keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
-# Gaṇapatihṛdaydhāraṇī
+# Gaṇapatihṛdayadhāraṇī
 
 namo bhagavate āryamahāgaṇapatihṛdayāya / namo ratnatrayāya //
 

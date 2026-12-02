@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_ratnakIrti-kSaNabhaGgasiddhi-vyatirekAtmikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ratnakIrti-kSaNabhaGgasiddhi-vyatirekAtmikA.xml
 author: Ratnakīrti
-source_edition: 'A. Charlene Senape McDermott: An eleventh-century Buddhist logic of `exists''. Dordrecht : Reidel 1969 (Foundations of language ; Supplementary series, 11)'
+source_edition: 'A. Charlene Senape McDermott: An eleventh-century Buddhist logic of `exists''. Dordrecht: Reidel 1969 (Foundations of language; Supplementary series, 11)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_mahApratisarAmahAvidyArAjJI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahApratisarAmahAvidyArAjJI.xml
-source_edition: 'Gergely Hidas: Mahāpratisarā-Mahāvidyārājñī, The Great Amulet, Great Queen of Spells. Introduction, Critical Editions and Annotated Translation, New Delhi : International Academy of Indian Culture and Aditya Prakashan 2012 (Śata-Piṭaka Series : Indo-Asian Literatures, 636).'
+source_edition: 'Gergely Hidas: Mahāpratisarā-Mahāvidyārājñī, The Great Amulet, Great Queen of Spells. Introduction, Critical Editions and Annotated Translation, New Delhi: International Academy of Indian Culture and Aditya Prakashan 2012 (Śata-Piṭaka Series: Indo-Asian Literatures, 636).'
 contributors:
 - 'data entry: Gergely Hidas'
 - 'contribution to GRETIL: Gergely Hidas'

@@ -7,10 +7,10 @@ script: iast
 language: sa
 gretil_id: sa_sarvatathAgatatattvasaMgraha
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sarvatathAgatatattvasaMgraha.xml
-source_edition: 'Lokesh Chandra: Sarva Tathāgata Tattva Saṅgraha. Delhi : Motilal Banarsidas, 1987.'
+source_edition: 'Lokesh Chandra: Sarva Tathāgata Tattva Saṅgraha. Delhi: Motilal Banarsidas, 1987.'
 contributors:
-- 'data entry: Udip Shakya'
-- 'contribution to GRETIL: Udip Shakya'
+- 'data entry: Udip Shakya, Anula Shakya'
+- 'contribution to GRETIL: Udip Shakya, Anula Shakya'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

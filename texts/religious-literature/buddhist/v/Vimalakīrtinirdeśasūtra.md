@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_vimalakIrtinirdezasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalakIrtinirdezasUtra.xml
-source_edition: 'L.M. Joshi and Bhiksu Pasadika: Vimalakīrtinirdeśa sūtram. Sarnath : Central Institute of Higher Tibetan Studies, 1981. (Reconstructed Version)'
+source_edition: 'L.M. Joshi and Bhiksu Pasadika: Vimalakīrtinirdeśa sūtram. Sarnath: Central Institute of Higher Tibetan Studies, 1981. (Reconstructed Version)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -332,7 +332,7 @@ tatastā apsaraso licchavervimalakirteḥ pādau śirasābhivandya, māreṇa sa
 
 "' saddharmaparyudgrahaṇenābhinirhṛto balaparākramaḥ, saṃgrahavastunābhinirhṛtaṃ jīvitendriyam, sarvasattvabhṛtyaśiṣyabhavenabhinirhṛtā nirmāṇatā, asarātsāropādānenābhinirhṛtaḥ kāyajīvabhogalābhāḥ, ṣaḍanusmṛtyābhinirhṛta smṛtiḥ, saṃmodanīyadharmeṇābhinirhṛta āśayaḥ, sampratipatyābhinirhṛtājīvapariśuddhiḥ, śraddhāprāmodyasevanenābhinirhṛtamāryaparyupāsanam, anāryāpratighenābhirhṛto 'dhyāśayaḥ, pratipatyābhinirhṛtaṃ śravaṇakauśalyam, araṇādharmāvabodhenābhinirhṛta āraṇyāvāsaḥ, buddhajñānapratilābhenābhinirhṛtaṃ pratisaṃlayanam, sarvasattvakleśavimuktiyogenābhinirhṛtā yogācārābhūmiḥ-
 
-"'lakṣaṇānuvyañjanabuddhakṣetrālaṅkārasattvaparipācananenābhinirhṛtaḥ puṇyasambhāra, sarvadharmeṣvanupādeyāheyaikanayajñānenābhinirhṛtaḥ prajñāsambhāraḥ, sarvakleśāvaraṇākuśaladharmaprahāṇenābhinirhritaḥ sarvakuśalamūla sambhāraḥ, sarvajñajñānādhigamena ca kuśaladharmeṇa cābhinirhṛtaḥ sarvabodhipakṣadharmasamutpādaḥ- tadhi, kulaputra, dharmayajñam / tasmin dharmayajñe pratiṣṭhito bodhisattvo yajñadāyakaḥ, yajñasukāraka, sadevake loke bhavati dakṣiṇīyaḥ ' /
+"'lakṣaṇānuvyañjanabuddhakṣetrālaṅkārasattvaparipācananenābhinirhṛtaḥ puṇyasambhāra, sarvadharmeṣvanupādeyāheyaikanayajñānenābhinirhṛtaḥ prajñāsambhāraḥ, sarvakleśāvaraṇākuśaladharmaprahāṇenābhinirhritaḥ sarvakuśalamūla sambhāraḥ, sarvajñajñānādhigamena ca kuśaladharmeṇa cābhinirhṛtaḥ sarvabodhipakṣadharmasamutpādaḥ- tadhi, kulaputra, dharmayajñam / tasmin dharmayajñe pratiṣṭhito bodhisattvo yajñadāyakaḥ, yajñasukāraka, sadevake loke bhavati dakṣiṇīyaḥ ' /
 
 " bhagavan, tasmin gṛhapatāvimamevaṃnirdeśaṃ deśitavati, tasyā brāhmaṇa pariṣado brāhmaṇānāṃ dviśatānāmanuttarasamyaksambodhicittamutpannam /
 

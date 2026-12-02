@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_vAdivAgIzvara-mAnamanohara
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAdivAgIzvara-mAnamanohara.xml
 author: Vādivāgīśvara
-source_edition: 'Swami Yogindrananda, 1973 Varanasi : Ṣaḍdarśanaprakāśana pratiṣṭhāna'
+source_edition: 'Swami Yogindrananda, 1973 Varanasi: Ṣaḍdarśanaprakāśana pratiṣṭhāna'
 contributors:
 - 'data entry: Diwakar Acharya with assistance from Raju Rimal'
 - 'contribution to GRETIL: Diwakar Acharya with assistance from Raju Rimal'

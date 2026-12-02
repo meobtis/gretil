@@ -56,7 +56,9 @@ tatkālotthair avihatajavaiḥ preritaḥ pūtivātaiḥ /
 lakṣyābhyāsāyatanasacivair ācitaḥ karmabandhair  
 niryāty antaḥ śara iva dhanuryantraṇair yantramuktaḥ // 10.7 //
 
-uttānāsyaḥ saralarasanaś cūcukāgraṃ lihānaḥ stanyaṃ mātuḥ pibati yad asau naiva karṇena nākṣṇā / janmābhyāsavyasanayatanāyāsasaṃvāsalinā sā tasyāgre sakalakalanādeśini vāsanaiva // 10.8 //
+uttānāsyaḥ saralarasanaś cūcukāgraṃ lihānaḥ stanyaṃ mātuḥ pibati yad asau naiva karṇena nākṣṇā / janmābhyāsavyasanayatanāyāsasaṃvāsalinā
+
+sā tasyāgre sakalakalanādeśini vāsanaiva // 10.8 //
 
 syūtair antar vividhaviṣayasvādasaṃpādabhedair  
 vyāptaḥ sūtair (?) bisalava iva vyaktatantupratānaiḥ /  

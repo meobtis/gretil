@@ -9,8 +9,8 @@ gretil_id: sa_atharvaprAyazcittAni
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_atharvaprAyazcittAni.xml
 source_edition: Atharvaprāyaścittāni, Text mit Anmerkungen von Prof. Julius von Negelein, University of Koenigsberg, Germany. Published in JAOS 33 [1913], 71-144 (text); 217-253 (indices and corrigenda); 34 [1914], 229-277 (preface and introduction).
 contributors:
-- 'data entry: Arlo Griffiths'
-- 'contribution to GRETIL: Arlo Griffiths'
+- 'data entry: Arlo Griffiths, Reinhold Grünendahl'
+- 'contribution to GRETIL: Arlo Griffiths, Reinhold Grünendahl'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

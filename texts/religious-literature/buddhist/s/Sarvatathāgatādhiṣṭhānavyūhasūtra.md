@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_sarvatathAgatAdhiSThAnavyUhasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sarvatathAgatAdhiSThAnavyUhasUtra.xml
-source_edition: 'Nalinaksa Dutt: Gilgit Manuscripts, vol. I. Delhi : Sri Satguru Publications, 1984 Second Edition, pp. 49-89.'
+source_edition: 'Nalinaksa Dutt: Gilgit Manuscripts, vol. I. Delhi: Sri Satguru Publications, 1984 Second Edition, pp. 49-89.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

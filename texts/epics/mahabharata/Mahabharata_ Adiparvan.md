@@ -8,9 +8,8 @@ language: sa
 gretil_id: mbh_01_u
 source_url: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm
 contributors:
-- '% On the basis of the text entered by Muneo Tokunaga et al.,'
-- '% revised by John Smith, Cambridge, et al.'
-licence: GRETIL legacy reference
+- On the basis of the text entered by Muneo Tokunaga et al., revised by John Smith, Cambridge, et al.
+licence: GRETIL legacy reference. Electronic text (C) Bhandarkar Oriental Research Institute, Pune, India, 1999
 keywords:
 - Sanskrit -- Epics -- Mahabharata
 ---

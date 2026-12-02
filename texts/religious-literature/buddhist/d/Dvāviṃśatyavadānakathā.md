@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_dvAviMzatyavadAnakathA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dvAviMzatyavadAnakathA.xml
-source_edition: 'Mamiko Okada: Dvāviṃśatyavadānakathā. Ein mittelalterlicher buddhistische Text zur Spendenfrömmigkeit (Indica et Tibetica 24). Bonn : 1993'
+source_edition: 'Mamiko Okada: Dvāviṃśatyavadānakathā. Ein mittelalterlicher buddhistische Text zur Spendenfrömmigkeit (Indica et Tibetica 24). Bonn: 1993'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -211,7 +211,9 @@ bhagavān āha //
 sādhu sādhu tva maitreya lokānāṃ hitakāraka /  
 puṇyotsāhakathāṃ bhavyāṃ śṛṇuṣva maitramānasa // 1.55 //
 
-mānuṣyaṃ samavāpya duṣkaraśatair labdhvā durāpaṃ kṣaṇaṃ mṛtyau niṣpratikāradāruṇatare nityaṃ pura*ḥ*sthāyini / pātheyaṃ damadānasaṃyamamayaṃ yair na prabhūtaṃ kṛtaṃ saṃsārogramaruprapātapatitāḥ prāpsyanti duḥkhāni te // 1.56 //
+mānuṣyaṃ samavāpya duṣkaraśatair labdhvā durāpaṃ kṣaṇaṃ mṛtyau niṣpratikāradāruṇatare nityaṃ pura*ḥ*sthāyini / pātheyaṃ damadānasaṃyamamayaṃ yair na prabhūtaṃ kṛtaṃ
+
+saṃsārogramaruprapātapatitāḥ prāpsyanti duḥkhāni te // 1.56 //
 
 mānuṣyaṃ durlabhaṃ prāpya vidyutphenormibhaṅguram /  
 mānusye 'py akṣaṇaprāpte tadā puṇyaṃ kathaṃ smaret // 1.57 //
@@ -230,13 +232,17 @@ tasmāt tūrṇam idaṃ kuru tvam asakṛt sarvārthasaṃpatkaram // 1.60 //
 lakṣmīniketaṃ yadupāśrayeṇa prāpto 'si lokābhimataṃ prabhutvam /  
 tāny eva puṇyāni vivardhayethā na karṣaṇīyo hy upakāripakṣaḥ // 1.61 //
 
-viramata pāpataḥ kuruta puṇyam udārataraṃ damayata durdama*ṃ* viṣayalolamanasturagam / bhavata munīndravat parahitābhiratāḥ satataṃ daśati na yāvad eva maraṇāhir asahyaviṣaḥ // 1.62 //
+viramata pāpataḥ kuruta puṇyam udārataraṃ damayata durdama*ṃ* viṣayalolamanasturagam / bhavata munīndravat parahitābhiratāḥ satataṃ
+
+daśati na yāvad eva maraṇāhir asahyaviṣaḥ // 1.62 //
 
 iti dvāviṃśatyavadānakathāyāṃ puṇyaprotsāhanakathā prathama*ḥ* paricchedaḥ //
 
 II. dharmaśravaṇaprotsāhanakathā
 
-jalanidhikūrmakarṇayugarandhrasamāgamavat kṣaṇam a*na*vāpyam adbhutam imaṃ samavetya calam / praśamapuraikavarma vinipātabhayāpaharaṃ śṛṇuta sudurlabhaṃ kṣaṇam apīha muner vacanam // 2.1 //
+jalanidhikūrmakarṇayugarandhrasamāgamavat kṣaṇam a*na*vāpyam adbhutam imaṃ samavetya calam / praśamapuraikavarma vinipātabhayāpaharaṃ
+
+śṛṇuta sudurlabhaṃ kṣaṇam apīha muner vacanam // 2.1 //
 
 yad durlabhaṃ kalpaśatair anekair mānuṣyam aṣṭākṣaṇadoṣamuktam /  
 tat sāmprataṃ prāptam ato bhavadbhiḥ kāryo hi dharmaśravaṇāya yatnaḥ // 2.2 //
@@ -296,7 +302,9 @@ kīrtir uttamaguṇāś ca yuvatyo dānataḥ kathitam etad aśeṣam // 4.1 //
 ājñādīptir bhogasaṃpat prakṛṣṭā rūpaudāryaṃ varṇamādhuryam ojaḥ /  
 vākṣaubhāgyaṃ kāntir ārogyam āyur etad dānād iṣṭam iṣṭaṇ phalaṃ ca // 4.2 //
 
-aśvā*ḥ* kṣaumāṇi nāgā bahukusumasitaṃ cāmaraṃ cātapatraṃ saudhaṃ saṃgītigarbhaṃ madhupaṭaharavāḥ puṣpamālā yuvatyaḥ / bhojyaṃ ratnādihārā*ḥ* puranagaramahī ceśitā devalokaṃ saṃbuddhatvaṃ ca buddhaiḥ kathitam iha phalaṃ dānakalpadrumasya // 4.3 //
+aśvā*ḥ* kṣaumāṇi nāgā bahukusumasitaṃ cāmaraṃ cātapatraṃ saudhaṃ saṃgītigarbhaṃ madhupaṭaharavāḥ puṣpamālā yuvatyaḥ / bhojyaṃ ratnādihārā*ḥ* puranagaramahī ceśitā devalokaṃ
+
+saṃbuddhatvaṃ ca buddhaiḥ kathitam iha phalaṃ dānakalpadrumasya // 4.3 //
 
 yan nīlotpalakomalāmaladalapraspardhinetrāḥ striyaś  
 cañcanmekhalacumbitorujaghanā visrastaraktāṃśukāḥ /  
@@ -360,7 +368,8 @@ yat ke cid eva puruṣāḥ śriyam udvahanti puṇyasya pūrvacaritasya kṛtap
 āyuḥ sudīrghaṃ sukule ca janma kāntaṃ vapur vyādhibhayaṃ na cāsti /  
 dhanaṃ prabhūtaṃ parivārasaṃpad bhavanti puṇyasya mahāvipākāt // 5.4 //
 
-yac cakravartī pravarais tu ratnaiḥ sahasraputraiś ca samanvito 'pi samudrasīmāṃ bubhuje dharitrīṃ tat puṇyaratnasya phalaṃ viśālam // 5.5 //
+yac cakravartī pravarais tu ratnaiḥ sahasraputraiś ca samanvito 'pi  
+samudrasīmāṃ bubhuje dharitrīṃ tat puṇyaratnasya phalaṃ viśālam // 5.5 //
 
 vicitrapadmottamamadhyasaṃsthitaḥ surāsurendrādisadānamaskṛtaḥ /  
 yad brahmalokaṃ tv abhibhūya tejasā brahmā sadā bhāti tad eva puṇyataḥ // 5.6 //
@@ -1976,7 +1985,9 @@ bhagavān āha //
 śṛṇu maitreya vakṣyāmi pānadānasya yat phalam /  
 ekāgramānaso bhūtvā nūnaṃ lokahitecchayā // 13.2 //
 
-ye saṃghe pratipādayanti muditā*s* tṛṣṇācchidaṃ pānakaṃ hṛdyasvādurasānvitaṃ paṭutaraṃ gandhābhirāmaṃ priyam kṣitvā te 'bhavalālasā bhavabhayā*ṃ* tṛṣṇālatāṃ prajñayā pāraṃ yānti bhavārṇavasya niyataṃ dattvā śubhaṃ pānakam // 13.3 //
+ye saṃghe pratipādayanti muditā*s* tṛṣṇācchidaṃ pānakaṃ hṛdyasvādurasānvitaṃ paṭutaraṃ gandhābhirāmaṃ priyam kṣitvā te 'bhavalālasā bhavabhayā*ṃ* tṛṣṇālatāṃ prajñayā
+
+pāraṃ yānti bhavārṇavasya niyataṃ dattvā śubhaṃ pānakam // 13.3 //
 
 tadyathānuśrūyate //
 
@@ -2037,7 +2048,9 @@ kāmyaṃ kāñcanabhājane vinihitaṃ prāleyamiśraṃ madhu /
 kiṃcittāmravilocanapriyatamāpratyarpitaṃ pīyate  
 saṃgītadhvanisaṃgataṃ naravarais tat pānadānāt phalam // 13.6 //
 
-yad vaiḍūryendranīlapravaraviracitair bhājanaiḥ śātakaumbhair devā divyāṅganābhiḥ stanakalaśabharavyāptavakṣa*ḥ* sthalābhiḥ / pānaṃ prītiprasaktāḥ saha madhu madhuraṃ mādhavaṃ vā pibanti proktaṃ prājñaiḥ phalaṃ tad guṇanicitagaṇe pānadānasya ramyam // 13.7 //
+yad vaiḍūryendranīlapravaraviracitair bhājanaiḥ śātakaumbhair devā divyāṅganābhiḥ stanakalaśabharavyāptavakṣa*ḥ* sthalābhiḥ / pānaṃ prītiprasaktāḥ saha madhu madhuraṃ mādhavaṃ vā pibanti
+
+proktaṃ prājñaiḥ phalaṃ tad guṇanicitagaṇe pānadānasya ramyam // 13.7 //
 
 yat pānaṃ varṇagandhaprabhṛtiguṇayutaṃ kalpitaṃ tṛḍvināśi  
 śleṣmāghātogravātapraśamanacaturaṃ pippalīkhaṇḍacūrṇam /  
@@ -2051,7 +2064,9 @@ divi bhuvi sakale sa pānam agryaṃ pibati ciraṃ pravarāṅganopanītam // 1
 
 // 13.10 //
 
-ye saṃghe pratipādayanti muditās tṛṣṇācchidaṃ pānakaṃ hṛdyasvādurasānvitaṃ paṭutaraṃ gandhābhirāma*ṃ* priyam / kṣitvā te 'bhavalālasā bhavabhayā*ṃ* tṛṣṇālāta*m* prajñayā pāraṃ yānti bhavārṇavasya niyataṃ dattvā śubhaṃ pānakam // 13.11 //
+ye saṃghe pratipādayanti muditās tṛṣṇācchidaṃ pānakaṃ hṛdyasvādurasānvitaṃ paṭutaraṃ gandhābhirāma*ṃ* priyam / kṣitvā te 'bhavalālasā bhavabhayā*ṃ* tṛṣṇālāta*m* prajñayā
+
+pāraṃ yānti bhavārṇavasya niyataṃ dattvā śubhaṃ pānakam // 13.11 //
 
 iti dvāviṃśatyavadānakathāyāṃ pānakathā trayodaśamaḥ paricchedaḥ //
 
@@ -2093,7 +2108,9 @@ tasmāc cintāparo 'bhūvaṃ kasmai dāsyāmy ahaṃ nu bho // 14.5 //
 
 dārikā kathayati tāta na te śokaḥ kartavyo nāhaṃ kāmenārthinī // yataś ca //
 
-kāmopabhogyadhanadhānyaśarīragehaṃ sarvaṃ hy anartham aticañcalabhaṅguraṃ ca / saudāmanīva jagatāṃ kṣaṇamātrahṛdyaṃ dṛṣṭvāpy anarthaṃ sugate khalu saṃvrajāmi // 14.6 //
+kāmopabhogyadhanadhānyaśarīragehaṃ sarvaṃ hy anartham aticañcalabhaṅguraṃ ca / saudāmanīva jagatāṃ kṣaṇamātrahṛdyaṃ dṛṣṭvāpy anarthaṃ sugate khalu
+
+saṃvrajāmi // 14.6 //
 
 anitya saṃsāram anitya koṣam anitya sauhṛdya saputradārā /  
 anitya rājyaṃ vividhopabhogyaṃ saṃsārake sarvam anityam eva // 14.7 //
@@ -2124,7 +2141,9 @@ yaḥ saṃghāyāśeṣagaṇānāṃ pravarāya śrāddho bhaktyā cīvaramāl
 
 // 14.11 //
 
-dattvā satpiṅgacitrastabakaviracitā nīlapītāvadātai raktair anyaiś ca ramyaiḥ suruciravasanaiś cīvaraiś cārumālā*ḥ* / divyaṃ vāmuktavastraṃ sugatasutagaṇāyābhirūpo manojño hrīvastrālaṃkṛtātmā bhavati paṭumatiḥ sarvadharmeśvaraḥ saḥ // 14.12 //
+dattvā satpiṅgacitrastabakaviracitā nīlapītāvadātai raktair anyaiś ca ramyaiḥ suruciravasanaiś cīvaraiś cārumālā*ḥ* / divyaṃ vāmuktavastraṃ sugatasutagaṇāyābhirūpo manojño
+
+hrīvastrālaṃkṛtātmā bhavati paṭumatiḥ sarvadharmeśvaraḥ saḥ // 14.12 //
 
 punaś ca //
 
@@ -2134,11 +2153,17 @@ vastram // 14.13 //
 
 na kevalam //
 
-rūpānvito 'pi kulajo 'pi vicakṣaṇo 'pi lokeṣu śāstramaya \_ ^ kṛtaśramo 'pi / śīlādibhir guṇagaṇaiḥ samalaṃkṛto 'pi na bhrājate divi suvastram ṛte manuṣyaḥ // 14.14 //
+rūpānvito 'pi kulajo 'pi vicakṣaṇo 'pi lokeṣu śāstramaya \_ ^ kṛtaśramo 'pi / śīlādibhir guṇagaṇaiḥ samalaṃkṛto 'pi
 
-tasmād vibhūṣaṇam atulyam avekṣya vastraṃ śītoṣṇatāmasakasaṃprativāraṇaṃ ca / hrīvastram apratisamaṃ samavāptukāmair vastrapradānam asakṛn manujaiḥ pradeyam // 14.15 //
+na bhrājate divi suvastram ṛte manuṣyaḥ // 14.14 //
 
-candrāṃśuvisphuritacāmarahemadaṇḍaiḥ siṃhāsane pariniṣadya sitātapatraiḥ / sauvarṇaratnamakuṭaiḥ śirabhūṣito 'pi śrīcakravartir api vastram ṛte na bhāti // 14.16 //
+tasmād vibhūṣaṇam atulyam avekṣya vastraṃ śītoṣṇatāmasakasaṃprativāraṇaṃ ca / hrīvastram apratisamaṃ samavāptukāmair
+
+vastrapradānam asakṛn manujaiḥ pradeyam // 14.15 //
+
+candrāṃśuvisphuritacāmarahemadaṇḍaiḥ siṃhāsane pariniṣadya sitātapatraiḥ / sauvarṇaratnamakuṭaiḥ śirabhūṣito 'pi
+
+śrīcakravartir api vastram ṛte na bhāti // 14.16 //
 
 śrīmaddhanendranivasatyalakāpure ca  
 jihvāsahasraphaṇibhūṣitabhogavatyām /  
@@ -2262,7 +2287,8 @@ sarvarogavinirmuktabhūpatitvaṃ prajāyate // 15.25 //
 kusumaṃ bhṛṅgarājaṃ ca rohaṇaṃ mānavāḥ parāḥ /  
 rogaśokamahāghorasarvavyādhiniṣūdanam // 15.26 //
 
-javākusuma rohante mānavā naranāyakāḥ l mohanaṃ sarvalokānāṃ lokānāṃ vaśyam āgatāḥ // 15.27 //
+javākusuma rohante mānavā naranāyakāḥ l  
+mohanaṃ sarvalokānāṃ lokānāṃ vaśyam āgatāḥ // 15.27 //
 
 rohaṇam arkapuṣpāṇāṃ mānavāḥ śuddhamānasāḥ /  
 sahasraraśmisaṃyuktaḥ janavān dhanavān bhavet // 15.28 //
@@ -2687,7 +2713,9 @@ jvālātaraṅgavikasaddahanopagūḍhāṃ bhīmasvanāṃ śiśiraśītavinā�
 
 // 17.16 //
 
-gandharvāsurakinnaraiḥ sahacarā dedīpyamānānanā vidyujjvālaśaracchaśāṅkasadṛśā*ḥ* kāntābhir āliṅgitāḥ / svarge yad vicaranti dīptavapuṣo līlāyamānāḥ surās tad dattvāryaganāya śītasamaye cojjvālikāṃ śraddhayā // 17.17 //
+gandharvāsurakinnaraiḥ sahacarā dedīpyamānānanā vidyujjvālaśaracchaśāṅkasadṛśā*ḥ* kāntābhir āliṅgitāḥ / svarge yad vicaranti dīptavapuṣo līlāyamānāḥ surās
+
+tad dattvāryaganāya śītasamaye cojjvālikāṃ śraddhayā // 17.17 //
 
 jitvā ripūn ye gajavājiyuktā*ḥ* pṛthvīṃ samantād anuśāsayanti /  
 dīptānanā hemavibhūṣitāṅgā ujjvālikāyāḥ phalam eva teṣām // 17.18 //

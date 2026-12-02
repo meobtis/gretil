@@ -22,7 +22,7 @@ keywords:
 
 SHT 16 fragment 1 (IDP SHT 16/1) The original is deposited in Berlin, Museum für Asiatische Kunst (MIK III 26); facsimile in Lüders 1911 to the same folio belongs SHT 16/2; cf. Lüders 1911, p. 17 /// + + + + y. bhavanivarttakeṣu kleśeṣu na kiñcid asti pprahātavyaṃ yasya nityam anitya[ṃ] v[ā] na k[i]ñc[i]d ast[i] boddhavya[ṃ] ─ t(a)m(o) y(e)n(a) kṣ(i)pt(aṃ) .. .. .. .. [m]\(a)[y]ūkh(ai)r. + .. [r]\(a)j(o) [y]\(a)sy(a) [dh]v(a)[s]t(aṃ) /// + + yenāv⟨ā⟩ptam paramam amṛtan durllabham ṛtaṃ manobuddhis tasmiṃnn aham abhirame śāntiparame ─ dhṛti ─ asti asti tat matprabhāvaparigṛhītam puruṣasa[ṃ]jñakan tejaḥ prādurbhūta[ṃ] ─ ///
 
-(para)s[p]arāyattam i[da]n dvandam iti \_ yatra ⟨⟨hi⟩⟩ buddhir avatiṣṭhate tatra dhṛtiḥ sthāghaṃ @read: sthānaṃ@@ labhate \_ yatra ca dhṛtir ādhīyate tatra buddhir vistīryyate ─ kīrt[t]iḥ ─ evaṃ gate yuvābhyām āya (ttābhyām) /// (i)[d]ānī(ṅ) k. .. .. .. .. ─ buddhiḥ ─ tathā tat\* api ca ─ nityaṃ sa supta [i]va yasya na buddhir asti \_ nityaṃ sa matta iva yo dhṛtiviprahīṇa(ḥ) + + + + + + sa ca ya[s]y(a) n(a) k(ī) (rttir asti) /// tiṣ[ṭh]ati ya[s]ya kīrt(t)⟨i⟩ḥ ─ kīrtti ─ kva punar idānīṃ sa puruṣavigraho dharmaḥ saṃprati viharati ─ buddhiḥ ─ svādhīnāyām ṛddhau kva punar na viha(rati) + + (pakṣī)va vyomni yāti vra (jati) ///
+(para)s[p]arāyattam i[da]n dvandam iti \_ yatra ⟨⟨hi⟩⟩ buddhir avatiṣṭhate tatra dhṛtiḥ sthāghaṃ [^1] labhate \_ yatra ca dhṛtir ādhīyate tatra buddhir vistīryyate ─ kīrt[t]iḥ ─ evaṃ gate yuvābhyām āya (ttābhyām) /// (i)[d]ānī(ṅ) k. .. .. .. .. ─ buddhiḥ ─ tathā tat\* api ca ─ nityaṃ sa supta [i]va yasya na buddhir asti \_ nityaṃ sa matta iva yo dhṛtiviprahīṇa(ḥ) + + + + + + sa ca ya[s]y(a) n(a) k(ī) (rttir asti) /// tiṣ[ṭh]ati ya[s]ya kīrt(t)⟨i⟩ḥ ─ kīrtti ─ kva punar idānīṃ sa puruṣavigraho dharmaḥ saṃprati viharati ─ buddhiḥ ─ svādhīnāyām ṛddhau kva punar na viha(rati) + + (pakṣī)va vyomni yāti vra (jati) ///
 
 \+ + (niḥ)sa[ṅ]g(a)[s] t(o)[y]\(ava)d gām praviśati bahudhā mūrttiṃ vibha[jati] khe varṣaty ambudhārāṃ jvalati ca yugapat sandhy⟨ā⟩mbuda iva svacchandāt parvva .. .. + + [v]rajati ca vi[dhiv]\(a)d dh(ar)mm(a)ñ c(a) [ca] (rati) /// + + [ṅ] gocaraḥ ─ dhṛtiḥ ─ tena hi sarvvā yeva tāvad enaṃ vāsavṛkṣīkurmaḥ eṣa hi sa maharṣir magadhapurasyopavane samprati ─ sorṇṇabhr[u]s tanumṛdujālapāṇipā[da]\(ḥ) /// + + + + vaśyātmā viharati nispṛhaḥ kṛtār[th]o j[ñ]ānasya ppraśamarasasya caiva pūrṇṇa[ḥ] ─ tataḥ praviśati prabhāmaṇḍalena dīptena .. r. b[bh].ḥ [parama] .. .o .. .. veṣo bhaga(vā)ṃ ⟨⟨śa[rmā]⟩⟩ +
 
@@ -74,7 +74,7 @@ viditavedi + ///
 
 SHT 16 fragment 6 (IDP SHT 16/6); fol. 130 (on recto) re-ed. Lüders SBAW 1911, p. 409 (= Phil.Ind., p. 211) most part of the original found under SHT 810 fragment 253 and 342 [cf. SHT X (Erg.)] [ā] .v. + ///
 
-vito na .. ///@Lüders 1911: vitto (reading vito preferable)@@ vyādhimara .. + .. + .. ///
+vito na .. ///[^2] vyādhimara .. + .. + .. ///
 
 nīloppal. ///
 
@@ -112,7 +112,7 @@ SHT 16 fragment 8 (IDP SHT 16/8) missing parts in italics /// *.īya[m]ā[na]ṃ
 
 /// + + + + + + stu ─ dhānaṃ ─ magadhavati \_ atitīkṣṇaḥ khalv ayaṃ daṇḍaḥ ─ śṛṇvam puṣ[p]ā + + + ///
 
-/// *.. v. mm. hañña[n]tu putt(ā) [ca] n(a)tt(i)kā ca ─* 
+/// *.. v. mm. hañña[n]tu putt(ā) [ca] n(a)tt(i)kā ca ─*
 
 SHT 16 fragment 9 (IDP SHT 16/9) additional fragment not edited by Lüders, here bold /// praviśati nāyako **viduṣ.** ///
 
@@ -204,7 +204,7 @@ t. na dahanakarmā bhavati \_ āho nikṛṣṭavarṇṇenākhyātam uṣṇapa
 
 SHT 16 fragment 15 (IDP SHT 16/15) see SHT 16 fragment 14+15+32
 
-SHT 16 fragment 16 (IDP SHT 16/16) and B3 4 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 212) /// + + + .t. [k]. [t]. + + + .. + .kh. [s]s. ti ─ nirvvarṇṇa[y]\(ati) ///
+SHT 16 fragment 16 (IDP SHT 16/16) 2 and B3 4 re-ed. Lüders SBAW 1911, p. 410 (= Phil.Ind., p. 212) /// + + + .t. [k]. [t]. + + + .. + .kh. [s]s. ti ─ nirvvarṇṇa[y]\(ati) ///
 
 /// .. grāmam prasthitā ─ nāya ─ eṣa panthā gamyatām\* ─ + + ///
 
@@ -288,7 +288,7 @@ SHT 16 fragment 21 (IDP SHT 16/21) Lüders did not read B1; therefore his B1 is 
 
 /// + mṛt[e] hi naśyati prajā [s]. ///
 
-/// .guṇai devaḥ kutaḥ ─ ⟨⟨iha hi⟩⟩ .. + + ///@Lüders read 3 /// .tuṇai@@ /// .. n dhārayati ─ ⟨⟨[gṛ]ham iva ─ //⟩⟩ dṛṣṭvā ─ na ///
+/// .guṇai devaḥ kutaḥ ─ ⟨⟨iha hi⟩⟩ .. + + ///[^3] /// .. n dhārayati ─ ⟨⟨[gṛ]ham iva ─ //⟩⟩ dṛṣṭvā ─ na ///
 
 /// .. \_ [p]i yat(n)ād [b]\(r)āh[m]a(ṇa) ///
 
@@ -728,7 +728,7 @@ SHT 16 fragment 65 (IDP SHT 16/65) /// + [vā]gataś cāyam pratipannaś cā(śc
 
 /// [y]āt kṛtvāpi citrāḥ kathāḥ ─ śa + .. .y. .. .r. .y. ///
 
-/// [a]śvabhiniveśayitā śreyasi gṛhīto bhavā[n]\* ///@read āśv abhiniveśayitā?@@ /// + + [ya]tanam upaśamāyatana(m pra)śasyapuru(ṣaḥ) ///
+/// [a]śvabhiniveśayitā śreyasi gṛhīto bhavā[n]\* ///[^4] /// + + [ya]tanam upaśamāyatana(m pra)śasyapuru(ṣaḥ) ///
 
 SHT 16 fragment 66 (IDP SHT 16/66) /// [d]u[ṣ]ṭa \_ ///
 
@@ -1090,8 +1090,26 @@ Ba /// .. [v]. [g]. .. ///
 
 b /// + + .. + ///
 
-SHT 57c ed. Lüders SBAW 1911, pp. 391f.: C4 (= Phil.Ind., pp. 194f.); fol. .. 7 (on recto) original in Museum für Asiatische Kunst (III 27); facsimile in Lüders SBAW 1911 bold akṣara marks the beginning of a line va .. .. nno bhāvāt\* so .. [kṣi] .. y. .. nopā .. .. .. e[vaṃ hi] sati [i]\(da)[n] tu yat[n]ena jñā[yatāṃ] .. .. .. .. .. .. he ki(ñ)c. + .. + .. .. yy. .. .. na [hi] + + + .. .. .. .. .. .. .. + (śa)**rī**[ra]nirmuktam ā[tma]sa[ṃ]jñakam buddhis[au]kṣmyaṃ tat\* ─ sūkṣmatvāc caiva doṣāṇām avyāpārāc ca cetasaḥ (d)[⟨ī⟩]\(rghatvā)[d ā]yuṣaś caiva mokṣa(s tu) [pa]rikalpyate ─ śāri ─ (bhaga)van\* asya dharmasya + .. .. .. thātma[#]grāhe sata @read sati@@ na naiṣṭhikī nirvṛttir @read nirvṛtir@@ bhavati nairātmyādarśanāc ca bhavati tadyathā [nadī]srotaso varttamāna[sya] pra[t]yu .. [śya] .e .. .. ddhya + (a)sminn uparate 'syo + .. prāptaṃ tac ca yathā nimnagatam bhavati tatrādau srota uparataṃ vinaṣ[ṭ]am iti [bhava]ti [evam a]s. .. .ā ..ṃ śarī[r]endriy. + buddhisrotaso varttamā[na]\(sya) bhagavatādhi[ga] + ve kalyaṃ kriyata tatkṛto 'hetukasya notpadyate bīj⟨o⟩daka⟨ṃ⟩ p[ṛ]thiv(ya)r(t).ṃ .ai .. .. .[eva]ṅ.. ..[ḥ] tasmin na .. .. .[ya]mān. .. .. .. .. + + + [a]smiṃ vi(naṣṭe mukta iti niścayaḥ kṛtaḥ) karmmā @read karmma@@ kṣetram bījam utpatticetas tṛṣṇā kledacchādanañ cā[p]y [ava]\(ndh)ya(ṃ) [e]\(vaṃ lo)[k]\(aḥ) [s]\(as)y(a)[v]\(a)j j[ā]yamāno jñānāditye + + + + + + t. ─ [b]\(uddhaḥ ─) + (gatena mārgeṇa)
+SHT 57c ed. Lüders SBAW 1911, pp. 391f.: C4 (= Phil.Ind., pp. 194f.); fol. .. 7 (on recto) original in Museum für Asiatische Kunst (III 27); facsimile in Lüders SBAW 1911 bold akṣara marks the beginning of a line va .. .. nno bhāvāt\* so .. [kṣi] .. y. .. nopā .. .. .. e[vaṃ hi] sati [i]\(da)[n] tu yat[n]ena jñā[yatāṃ] .. .. .. .. .. .. he ki(ñ)c. + .. + .. .. yy. .. .. na [hi] + + + .. .. .. .. .. .. .. + (śa)**rī**[ra]nirmuktam ā[tma]sa[ṃ]jñakam buddhis[au]kṣmyaṃ tat\* ─ sūkṣmatvāc caiva doṣāṇām avyāpārāc ca cetasaḥ (d)[⟨ī⟩]\(rghatvā)[d ā]yuṣaś caiva mokṣa(s tu) [pa]rikalpyate ─ śāri ─ (bhaga)van\* asya dharmasya + .. .. .. thātma[#]grāhe sata [^5] na naiṣṭhikī nirvṛttir [^6] bhavati nairātmyādarśanāc ca bhavati tadyathā [nadī]srotaso varttamāna[sya] pra[t]yu .. [śya] .e .. .. ddhya + (a)sminn uparate 'syo + .. prāptaṃ tac ca yathā nimnagatam bhavati tatrādau srota uparataṃ vinaṣ[ṭ]am iti [bhava]ti [evam a]s. .. .ā ..ṃ śarī[r]endriy. + buddhisrotaso varttamā[na]\(sya) bhagavatādhi[ga] + ve kalyaṃ kriyata tatkṛto 'hetukasya notpadyate bīj⟨o⟩daka⟨ṃ⟩ p[ṛ]thiv(ya)r(t).ṃ .ai .. .. .[eva]ṅ.. ..[ḥ] tasmin na .. .. .[ya]mān. .. .. .. .. + + + [a]smiṃ vi(naṣṭe mukta iti niścayaḥ kṛtaḥ) karmmā [^7] kṣetram bījam utpatticetas tṛṣṇā kledacchādanañ cā[p]y [ava]\(ndh)ya(ṃ) [e]\(vaṃ lo)[k]\(aḥ) [s]\(as)y(a)[v]\(a)j j[ā]yamāno jñānāditye + + + + + + t. ─ [b]\(uddhaḥ ─) + (gatena mārgeṇa)
 
-vinītayor ya[t]i#dharmmeṇa kṛtaparikarmmaṇoḥ asmāt siddhāntapprativedhād uddhṛtavividhadṛṣ[ṭ]i[śa]lyayo[ḥ] ś[u]d[dha]manasor yuva(yo)ḥ yad e ..ṃ + dhavā[di]jñā[nasyā] .. @reading dhavā[vi]jñā[nasyā] is also possible@@  
-śiṣṭaṃ duẖkhaṃ sro#tasi nirvvāṇasya varttate tat\* ─ ataḥ paraṃ jñānam idaṃ yatendriyau nirantaram bhāvayatuṃ @read bhāvayituṃ@@ vimuktaye śi .. su bhikṣ⟨ā⟩m akhilām aka + + nirāmay[au pā]tu +  
+vinītayor ya[t]i#dharmmeṇa kṛtaparikarmmaṇoḥ asmāt siddhāntapprativedhād uddhṛtavividhadṛṣ[ṭ]i[śa]lyayo[ḥ] ś[u]d[dha]manasor yuva(yo)ḥ yad e ..ṃ + dhavā[di]jñā[nasyā] .. [^8]  
+śiṣṭaṃ duẖkhaṃ sro#tasi nirvvāṇasya varttate tat\* ─ ataḥ paraṃ jñānam idaṃ yatendriyau nirantaram bhāvayatuṃ [^9] vimuktaye śi .. su bhikṣ⟨ā⟩m akhilām aka + + nirāmay[au pā]tu +  
 sarve & // śāriputraprakaraṇe navamo 'ṅkaḥ 9 āryyasuvarṇṇākṣiputrasyāryyāśvaghoṣasya kṛtiś śāradvatīputrapprakaraṇaṃ samāptaṃ [sa]māptāni cāṅkāni nava + .. gyam anu[ṣṭubhe] ccha ..
+
+[^1]: read: sthānaṃ
+
+[^2]: Lüders 1911: vitto (reading vito preferable)
+
+[^3]: Lüders read 3 /// .tuṇai
+
+[^4]: read āśv abhiniveśayitā?
+
+[^5]: read sati
+
+[^6]: read nirvṛtir
+
+[^7]: read karmma
+
+[^8]: reading dhavā[vi]jñā[nasyā] is also possible
+
+[^9]: read bhāvayituṃ

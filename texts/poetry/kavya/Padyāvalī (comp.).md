@@ -1881,7 +1881,11 @@ kasyacit ||
 
 atha svādhīna-bhartṛkā |
 
-makarī-viracana-bhaṅgyā rādhā-kuca-kalasa-mardana-vyasanī | ṛjum api rekhāṃ lumpan vallava-veśo harir jayati ||251| kasyacit || (Spd 77 hariharasya)
+makarī-viracana-bhaṅgyā rādhā-kuca-kalasa-mardana-vyasanī | ṛjum api rekhāṃ lumpan
+
+vallava-veśo harir jayati ||251|
+
+kasyacit || (Spd 77 hariharasya)
 
 krīḍānantaraṃ kṛṣṇasya svapnāyitam |
 
@@ -2503,7 +2507,9 @@ danujapater nagare yathāsya vāsaḥ ||331||
 
 śrī-raghunātha-dāsasya | (BRS 2.4.52)
 
-cūtāṅkure sphurati hanta nave nave'smin jīvo'pi yāsyatitarāṃ tarala-svabhāvaḥ | kiṃ tv ekam eva mama duḥkham abhūd analpaṃ prāṇeśvareṇa sahito yad ayaṃ na yātaḥ ||332|||
+cūtāṅkure sphurati hanta nave nave'smin jīvo'pi yāsyatitarāṃ tarala-svabhāvaḥ | kiṃ tv ekam eva mama duḥkham abhūd analpaṃ
+
+prāṇeśvareṇa sahito yad ayaṃ na yātaḥ ||332|||
 
 rāṅgasya |
 

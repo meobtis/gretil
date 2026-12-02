@@ -3655,7 +3655,8 @@ yathārthe pakṣīkṛte padamataddharmatayā na heturityuktam, evameṣo 'pi b
 api cānvayādhīnātmalābhamanumānajñānam, na ca bhūtalabhāvasya sarvairabhāvai' sambnadho jñāyate /  
 tat kathaṃ tataste pratyeṣyanta ityāha--- saheti ||31||
 
-astu tāvadabhāvānvaya' kvacid bhūtalādau bhāve, sadbhāvo 'pi yasya ghaṭāde' kadācit jñāta' tasyāpi tatrābhāvo 'vagamyata ityāha---kvaciditi ||32||
+astu tāvadabhāvānvaya' kvacid bhūtalādau bhāve, sadbhāvo 'pi yasya ghaṭāde' kadācit jñāta' tasyāpi  
+tatrābhāvo 'vagamyata ityāha---kvaciditi ||32||
 
 yatrāpaydṛṣṭapūrvatvaṃ yadabhāvasya tatra ca /  
 tadabhāvamatirdṛṣṭā sambandhe 'kṣānapekṣayā // 5,8.33 //

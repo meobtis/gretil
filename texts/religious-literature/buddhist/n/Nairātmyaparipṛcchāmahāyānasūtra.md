@@ -20,7 +20,7 @@ keywords:
 
 # Nairātmyaparipṛcchāmahāyānasūtra
 
-(#Vaidya 174#) #Nairātmyaparipṛcchā nāma mahāyānasūtram |#
+#Nairātmyaparipṛcchā nāma mahāyānasūtram |#
 
 atha te tīrthikā upalambhadṛṣṭayaḥ savikalpāḥ savitarkā mahāyānikamupasṛtya sādarakṛtāñjalipuṭā nairātmyapraśnaṃ paripṛcchanti sma - nairātmakaṃ śarīramiti kulaputra sarvajñena nirdiśyate | yadi śarīraṃ nairātmakam, paramātmā na vidyate | tat kasmātsakāśādete hasitaruditakrīḍitakrodhamānerṣyāṃpaiśunyādayaḥ samutpadyante? tadasmākaṃ saṃdehaṃ mocayitumarhati bhagavān - kimasti śarīre paramātmā, kiṃ vā nāsti?
 
@@ -48,7 +48,7 @@ mahāyānikāḥ prāhuḥ - svapnamāyendrajālasadṛśā draṣṭavyāḥ |
 
 tīrthikāḥ prāhuḥ - kīdṛśī maya, kīdṛśaḥ svapnaḥ, kidṛśa indrajāla iti?
 
-mahāyānikāḥ prāhuḥ - upalakṣaṇamātraṃ mayā agrāhā, pratibhāsamātraṃ svapnaḥ prakṛtiśūnyatāsvarūpaḥ, indrajālaḥ kṛtrimaprayogaḥ | evaṃ mārṣāḥ sarve svapnamāyendrajālasadṛśā draṣṭavyāḥ | punaraparaṃ dvau bhedau vinirdiṣṭau yaduta saṃvṛtiḥ paramārthaśca | tatra saṃvṛtirnāma ayamātmā, ayaṃ (#Nparipṛ, Vaidya 175#) paraḥ | evaṃ jīvaḥ puruṣaḥ pudgalaḥ kārakaḥ vedakaḥ | dhanaputrakalatrādikalpanā yā, sā saṃvṛtirnāma | yatra nātmā na paraḥ, evaṃ na jīvo na pudgalaḥ na puruṣaḥ na kārakaḥ na vedakaḥ na dhanaṃ - - - - - sā madhyamā pratipattirdharmāṇām | tatredamucyate -
+mahāyānikāḥ prāhuḥ - upalakṣaṇamātraṃ mayā agrāhā, pratibhāsamātraṃ svapnaḥ prakṛtiśūnyatāsvarūpaḥ, indrajālaḥ kṛtrimaprayogaḥ | evaṃ mārṣāḥ sarve svapnamāyendrajālasadṛśā draṣṭavyāḥ | punaraparaṃ dvau bhedau vinirdiṣṭau yaduta saṃvṛtiḥ paramārthaśca | tatra saṃvṛtirnāma ayamātmā, ayaṃ paraḥ | evaṃ jīvaḥ puruṣaḥ pudgalaḥ kārakaḥ vedakaḥ | dhanaputrakalatrādikalpanā yā, sā saṃvṛtirnāma | yatra nātmā na paraḥ, evaṃ na jīvo na pudgalaḥ na puruṣaḥ na kārakaḥ na vedakaḥ na dhanaṃ - - - - - sā madhyamā pratipattirdharmāṇām | tatredamucyate -
 
 saṃvṛtiḥ paramārthaśca dvau bhedau saṃprakāśitau |  
 saṃvṛtirlaukiko dharmaḥ paramārthaśca lokottaraḥ || 1 ||
@@ -91,7 +91,7 @@ na kāṭhinyaṃ na ca mṛdutvaṃ na coṣṇaṃ naiva śītalam |
 na saṃsparśaṃ na ca grāhyaṃ bodhicittasya lakṣaṇam || 13 ||
 
 na dīrghaṃ nāpi vā hrasvaṃ na piṇḍaṃ na trikoṇakam |  
-na kṛśaṃ nāpi na sthūlaṃ bodhicittasya lakṣaṇam || 14 ||[^1]
+na kṛśaṃ nāpi na sthūlaṃ bodhicittasya lakṣaṇam || 14 ||
 
 na śveta nāpi raktaṃ ca na kṛṣṇaṃ na ca pītakam |  
 avarṇaṃ ca nirākāraṃ bodhicittasya lakṣaṇam || 15 ||
@@ -132,5 +132,3 @@ nirvṛtiḥ syādanutpattiḥ sarvadoṣairna lipyate || 26 ||
 atha te tīrthikāstuṣṭā vikalparahitāstadā bhāvanāṃ samādhāya mahāyānayajñalābhino 'bhūvanniti ||
 
 mahāyānanirdeśe nairātmyaparipṛcchā samāptā ||
-
-[^1]: #Nparipṛ, Vaidya 176#)

@@ -50,9 +50,7 @@ tvāṃ priyam āpya sudarśanam ekaṃ durlabham anyajanaiḥ samayajñam || 9 
 vasurasapauṣe kṛṣṇadaśamyām abhinavaguptaḥ stavam imam akarot |  
 yena vibhur bhavamarusantāpaṃ śamayati janasya jhaṭiti dayāluḥ ||
 
-samāptam stavam idam abhinavākhyam padyanavakam ||[^1]
-
-[^2]
+samāptam stavam idam abhinavākhyam padyanavakam ||[^1][^2]
 
 [^1]: [1] var. : tanutām avidhāya
 

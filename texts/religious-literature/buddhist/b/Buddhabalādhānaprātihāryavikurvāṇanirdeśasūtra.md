@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_buddhabalAdhAnaprAtihAryavikurvANanirdezasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_buddhabalAdhAnaprAtihAryavikurvANanirdezasUtra.xml
-source_edition: 'N. Dutt: Gilgit Manuscripts, Vol IV. Delhi : Sri Satguru Publications, 1984, 173-183.'
+source_edition: 'N. Dutt: Gilgit Manuscripts, Vol IV. Delhi: Sri Satguru Publications, 1984, 173-183.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

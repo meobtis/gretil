@@ -95,7 +95,8 @@ trividha vaibhava
 śaktira prakāśa yei sei ta vaibhava /  
 vibhura vaibhava mātra haya anubhava // 1.15 //
 
-vaibhava trividha tava gaurāṅga sundara cid acit jīva tina śāstrera gocara // 1.16 //
+vaibhava trividha tava gaurāṅga sundara  
+cid acit jīva tina śāstrera gocara // 1.16 //
 
 cid-vaibhava
 
@@ -197,7 +198,8 @@ tumi tāhā kṛpā kari kara vitaraṇa // 1.42 //
 
 prākṛta śubha-karma karma-kāṇḍa
 
-māyāra vaibhave ye anitya sukha cāya tomāra kṛpāya se anāyāse pāya // 1.43 //
+māyāra vaibhave ye anitya sukha cāya  
+tomāra kṛpāya se anāyāse pāya // 1.43 //
 
 sei sukha prāpty-upāya śubha-karma yata /  
 niramile dharma-yajña-yoga-homa-vrata // 1.44 //
@@ -1617,7 +1619,8 @@ subodha ye haya durlabha nṛ-deha labhiyā bhava saṃsāre /
 
 saṃsārī jīva avaśya sad-guru āśraya karibe
 
-guru karṇa-dhāra samāśraya kari kṛṣṇa ānukūlye tare // 6.6 //
+guru karṇa-dhāra samāśraya kari  
+kṛṣṇa ānukūlye tare // 6.6 //
 
 śānta kṛṣṇa-bhakta lakṣaṇa ye guru  
 sa-dainya vacane tāṅre /  
@@ -1631,7 +1634,8 @@ guru hate mantra pāya // 6.8 //
 
 gṛhī jīva-gaṇa varṇāśrame thāki sad-guru āśraya kare / brāhmaṇādi ucca-varṇe sat-pātra thākile tini haibāra yogya
 
-brāhmaṇa ācārya sarva-varṇe haya yadi kṛṣṇa bhakti dhare // 6.9 //
+brāhmaṇa ācārya sarva-varṇe haya  
+yadi kṛṣṇa bhakti dhare // 6.9 //
 
 brāhmaṇa kulete supātra abhāve  
 anya kule dīkṣā pāya /  

@@ -32,19 +32,22 @@ REFERENCE SYSTEM: BhSv\_(act).(verse):(prose / sentence)
 
 svapnavāsavadattam {nāndyante tataḥ praviśati sūtradhāraḥ (0:1)} \*{sūtradhāraḥ}\* -
 
-udayanavendusavarṇāvāsavadattābalau balasya tvām & padmāvatīrṇapūrṇau vasantakamrau bhujau pātām // 1.1 //
+udayanavendusavarṇāvāsavadattābalau balasya tvām &  
+padmāvatīrṇapūrṇau vasantakamrau bhujau pātām // 1.1 //
 
 evam āryamiśrān vijñāpayāmi (1.1:1) aye kin nu khalu mayi vijñāpanavyagre śabda iva śrūyate (1.1:2) aṅga paśyāmi (1.1:3) {nepathye} ussaraha ussaraha ayyā ussaraha (1.1:4) [utsaratotsaratāryāḥ utsarata | ]
 
 \*{sūtradhāraḥ}\* - bhavatu vijñātam (1.1:5)
 
-bhṛtyair magadharājasya snigdhaiḥ kanyānugāmibhiḥ & dhṛṣṭham utsāryate sarvas tapovanagato janaḥ // 1.2 //
+bhṛtyair magadharājasya snigdhaiḥ kanyānugāmibhiḥ &  
+dhṛṣṭham utsāryate sarvas tapovanagato janaḥ // 1.2 //
 
 {niṣkrāntaḥ (1.2:1)} sthāpanā | {praviśya} \*{bhaṭau}\* - ussaraha ussaraha ayyā ussaraha (1.2:2) [utsaratotsaratāryāḥ utsarata | ]
 
 {tataḥ praviśati parivrājakaveṣo yaugandharāyaṇa āvantikāveṣadhāriṇī vāsavadattā ca (1.2:3)} \*{yaugandharāyaṇaḥ}\* - {karṇaṃ dattvā} katham ihāpy utsāryate (1.2:4) kutaḥ
 
-dhīrasyāśramasaṃśritasya vasatas tuṣṭasya vanyaiḥ phalair mānārhasya janasya valkalavatas trāsaḥ samutpādyate & utsikto vinayād apetapuruṣo bhāgyaiś calair vismitaḥ ko 'yaṃ bho nibhṛtaṃ tapovanam idaṃ grāmīkaroty ājñayā // 1.3 //
+dhīrasyāśramasaṃśritasya vasatas tuṣṭasya vanyaiḥ phalair mānārhasya janasya valkalavatas trāsaḥ samutpādyate &  
+utsikto vinayād apetapuruṣo bhāgyaiś calair vismitaḥ ko 'yaṃ bho nibhṛtaṃ tapovanam idaṃ grāmīkaroty ājñayā // 1.3 //
 
 \*{vāsavadattā}\* - ayya ko eso ussāredi (1.3:1) [ārya ka eṣa utsārayati | ]
 
@@ -54,13 +57,15 @@ dhīrasyāśramasaṃśritasya vasatas tuṣṭasya vanyaiḥ phalair mānārhas
 
 \*{yaugandharāyaṇaḥ}\* - bhuktojjhita eṣa viṣayo 'trabhavatyā (1.3:6) nātra cintā kāryā (1.3:7) kutaḥ
 
-pūrvaṃ tvayāpy abhimataṃ gatam evam āsīc chlāghyaṃ gamiṣyasi punar vijayena bhartuḥ & kālakrameṇa jagataḥ parivartamānā cakrārapaṅktir iva gacchati bhāgyapaṅktiḥ // 1.4 //
+pūrvaṃ tvayāpy abhimataṃ gatam evam āsīc chlāghyaṃ gamiṣyasi punar vijayena bhartuḥ &  
+kālakrameṇa jagataḥ parivartamānā cakrārapaṅktir iva gacchati bhāgyapaṅktiḥ // 1.4 //
 
 \*{bhaṭau}\* - ussaraha ayyā ussaraha (1.4:1) [utsaratāryāḥ utsarata | ]
 
 {tataḥ praviśati kāñcukīyaḥ (1.4:2)} \*{kāñcukīyaḥ}\* - sambhaṣaka na khalu na khalūtsāraṇā kāryā (1.4:3) paśya
 
-pariharatu bhavān nṛpāpavādaṃ na paruṣam āśramavāsiṣu prayojyam & nagaraparibhavān vimoktum ete vanam abhigamya manasvino vasanti // 1.5 //
+pariharatu bhavān nṛpāpavādaṃ na paruṣam āśramavāsiṣu prayojyam &  
+nagaraparibhavān vimoktum ete vanam abhigamya manasvino vasanti // 1.5 //
 
 \*{ubhau}\* - ayya taha (1.5:1) [ārya tathā | ]
 
@@ -70,11 +75,13 @@ pariharatu bhavān nṛpāpavādaṃ na paruṣam āśramavāsiṣu prayojyam & 
 
 tad bhavantaḥ
 
-tīrthodakāni samidhaḥ kusumāni darbhān svairaṃ vanād upanayantu tapodhanāni & dharmapriyā nṛpasutā na hi dharmapīḍām icchet tapasviṣu kulavratam etad asyāḥ // 1.6 //
+tīrthodakāni samidhaḥ kusumāni darbhān svairaṃ vanād upanayantu tapodhanāni &  
+dharmapriyā nṛpasutā na hi dharmapīḍām icchet tapasviṣu kulavratam etad asyāḥ // 1.6 //
 
 \*{yaugandharāyaṇaḥ}\* - {svagatam} evam (1.6:1) eṣā sā magadharājaputrī padmāvatī nāma yā puṣpakabhadrādibhir ādeśikair ādiṣṭā svāmino devī bhaviṣyatīti (1.6:2) tataḥ
 
-pradveṣo bahumāno vā saṅkalpād upajāyate & bhartṛdārābhilāṣitvād asyāṃ me mahatī svatā // 1.7 //
+pradveṣo bahumāno vā saṅkalpād upajāyate &  
+bhartṛdārābhilāṣitvād asyāṃ me mahatī svatā // 1.7 //
 
 \*{vāsavadattā}\* - {svagatam} rāadāria tti suṇia bhaiṇiāsiṇeho vi me ettha sampajjai (1.7:1) [rājadāriketi śrutvā bhaginikāsneho 'pi me 'tra saṃpadyate | ]
 
@@ -104,7 +111,8 @@ pradveṣo bahumāno vā saṅkalpād upajāyate & bhartṛdārābhilāṣitvād
 
 \*{kāñcukīyaḥ}\* - yad abhipretaṃ bhavatyā (1.7:26) bho bho āśramavāsinas tapasvinaḥ (1.7:27) śṛṇvantu śṛṇvantu bhavantaḥ (1.7:28) ihātrabhavatī magadharājaputrī anena visrambheṇotpāditavisrambhā dharmārtham arthenopanimantrayate (1.7:29)
 
-kasyārthaḥ kalaśena ko mṛgayate vāso yathāniścitaṃ dīkṣāṃ pāritavān kim icchati punar deyaṃ guror yad bhavet & ātmānugraham icchatīha nṛpajā dharmābhirāmapriyā yad yasyāsti samīpsitaṃ vadatu tat kasyādya kiṃ dīyatām // 1.8 //
+kasyārthaḥ kalaśena ko mṛgayate vāso yathāniścitaṃ dīkṣāṃ pāritavān kim icchati punar deyaṃ guror yad bhavet &  
+ātmānugraham icchatīha nṛpajā dharmābhirāmapriyā yad yasyāsti samīpsitaṃ vadatu tat kasyādya kiṃ dīyatām // 1.8 //
 
 \*{yaugandharāyaṇaḥ}\* - hanta dṛṣṭa upāyaḥ (1.8:1) {prakāśam} bhoḥ aham arthī (1.8:2) \*{padmāvatī}\* - diṭṭhiā sahaḷaṃ me tavovaṇābhigamaṇaṃ (1.8:3) [diṣṭyā saphalaṃ me tapovanābhigamanam | ]
 
@@ -112,13 +120,15 @@ kasyārthaḥ kalaśena ko mṛgayate vāso yathāniścitaṃ dīkṣāṃ pāri
 
 \*{kāñcukīyaḥ}\* - bhoḥ kiṃ kriyatām (1.8:6) \*{yaugandharāyaṇaḥ}\* - iyaṃ me svasā (1.8:7) proṣitabhartṛkām imām icchāmy atrabhavatyā kaṅcit kālaṃ paripālyamānām (1.8:8) kutaḥ
 
-kāryaṃ naivārthair nāpi bhogair na vastrair nāhaṃ kāṣāyaṃ vṛttihetoḥ prapannaḥ & dhīrā kanyeyaṃ dṛṣṭadharmapracārā śaktā cāritraṃ rakṣituṃ me bhaginyāḥ // 1.9 //
+kāryaṃ naivārthair nāpi bhogair na vastrair nāhaṃ kāṣāyaṃ vṛttihetoḥ prapannaḥ &  
+dhīrā kanyeyaṃ dṛṣṭadharmapracārā śaktā cāritraṃ rakṣituṃ me bhaginyāḥ // 1.9 //
 
 \*{vāsavadattā}\* - {ātmagatam} haṃ (1.9:1) iha maṃ ṇikkhividukāmo ayyayogandharāyaṇo (1.9:2) hodu aviāria kamaṃ ṇa karissadi (1.9:3) [ham | iha māṃ nikṣeptukāma āryayaugandharāyaṇaḥ | bhavatu | avicārya kramaṃ na kariṣyati | ]
 
 \*{kāñcukīyaḥ}\* - bhavati mahatī khalv asya vyapāśrayaṇā (1.9:4) kathaṃ pratijānīmaḥ (1.9:5) kutaḥ
 
-sukham artho bhaved dātuṃ sukhaṃ prāṇāḥ sukhaṃ tapaḥ & sukham anyad bhavet sarvaṃ duḥkhaṃ nyāsasya rakṣaṇam // 1.10 //
+sukham artho bhaved dātuṃ sukhaṃ prāṇāḥ sukhaṃ tapaḥ &  
+sukham anyad bhavet sarvaṃ duḥkhaṃ nyāsasya rakṣaṇam // 1.10 //
 
 \*{padmāvatī}\* - ayya paḍhamaṃ ugghosia ko kiṃ icchadi tti ajuttaṃ dāṇiṃ viāriduṃ (1.10:1) jaṃ eso bhaṇādi taṃ aṇuciṭṭhadu ayyo (1.10:2) [ārya prathamam udghoṣya kaḥ kim icchatīty ayuktam idānīṃ vicārayitum | yad eṣa bhaṇati tad anutiṣṭhatv āryaḥ | ]
 
@@ -142,7 +152,8 @@ tat pratyayāt kṛtam idaṃ na hi siddhavākyāny utkramya gacchati vidhiḥ s
 
 {tataḥ praviśati brahmacārī (1.11:1)} \*{brahmacārī}\* - {ūrdhvam avalokya (1.11:2)} sthito madhyāhnaḥ (1.11:3) dṛḍham asmi pariśrāntaḥ (1.11:4) atha kasmin pradeśe viśramayiṣye (1.11:5) {parikramya (1.11:6)} bhavatu dṛṣṭam (1.11:7) abhitas tapovanena bhavitavyam (1.11:8) tathā hi
 
-visrabdhaṃ hariṇāś caranty acakitā deśāgatapratyayā vṛkṣāḥ puṣpaphalaiḥ samṛddhaviṭapāḥ sarve dayārakṣitāḥ & bhūyiṣṭhaṃ kapilāni gokuladhanāny akṣetravatyo diśo niḥsandigdham idaṃ tapovanam ayaṃ dhūmo hi bahvāśrayaḥ // 1.12 //
+visrabdhaṃ hariṇāś caranty acakitā deśāgatapratyayā vṛkṣāḥ puṣpaphalaiḥ samṛddhaviṭapāḥ sarve dayārakṣitāḥ &  
+bhūyiṣṭhaṃ kapilāni gokuladhanāny akṣetravatyo diśo niḥsandigdham idaṃ tapovanam ayaṃ dhūmo hi bahvāśrayaḥ // 1.12 //
 
 yāvat praviśāmi (1.12:1) {praviśya} aye āśramaviruddhaḥ khalv eṣa janaḥ (1.12:2) {anyato vilokya} athavā tapasvijano 'py atra (1.12:3) nirdoṣam upasarpaṇam (1.12:4) aye strījanaḥ (1.12:5) \*{kāñcukīyaḥ}\* - svairaṃ svairaṃ praviśatu bhavān (1.12:6) sarvajanasādhāraṇam āśramapadaṃ nāma (1.12:7) \*{vāsavadattā}\* - haṃ (1.12:8) \*{padmāvatī}\* - ammo parapurusadaṃsaṇaṃ pariharadi ayyā (1.12:9) bhodu suparivāḷaṇīo khu maṇṇāso (1.12:10) [ammo parapuruṣadarśanaṃ pariharaty āryā | bhavatu suparipālanīyaḥ khalu mannyāsaḥ | ]
 
@@ -162,17 +173,20 @@ yāvat praviśāmi (1.12:1) {praviśya} aye āśramaviruddhaḥ khalv eṣa jana
 
 \*{yaugandharāyaṇaḥ}\* - tatas tataḥ (1.12:55) \*{brahmacārī}\* - tataḥ sa rājā mahītalaparisarpaṇapāṃsupāṭalaśarīraḥ sahasotthāya hā vāsavadatte hā avantirājaputri hā priye hā priyaśiṣye iti kim api bahu pralapitavān (1.12:56) kiṃ bahunā
 
-naivedānīṃ tāḍṛśāś cakravākā naivāpy anye strīviśesair viyuktāḥ & dhanyā sā strī yāṃ tathā vetti bhartā bhartṛsnehāt sā hi dagdhāpy adagdhā // 1.13 //
+naivedānīṃ tāḍṛśāś cakravākā naivāpy anye strīviśesair viyuktāḥ &  
+dhanyā sā strī yāṃ tathā vetti bhartā bhartṛsnehāt sā hi dagdhāpy adagdhā // 1.13 //
 
 \*{yaugandharāyaṇaḥ}\* - atha bhoḥ taṃ tu paryavasthāpayituṃ na kaścid yatnavān amātyaḥ (1.13:1) \*{brahmacārī}\* - asti rumaṇvān nāmāmātyo dṛḍhaṃ prayatnavāṃs tatrabhavantaṃ paryavasthāpayitum (1.13:2) sa hi
 
-anāhāre tulyaḥ pratataruditakṣāmavadanaḥ śarīre saṃskāraṃ nṛpatisamaduḥkhaṃ parivahan & divā vā rātrau vā paricarati yatnair narapatiṃ nṛpaḥ prāṇān sadyas tyajati yadi tasyāpy uparamaḥ // 1.14 //
+anāhāre tulyaḥ pratataruditakṣāmavadanaḥ śarīre saṃskāraṃ nṛpatisamaduḥkhaṃ parivahan &  
+divā vā rātrau vā paricarati yatnair narapatiṃ nṛpaḥ prāṇān sadyas tyajati yadi tasyāpy uparamaḥ // 1.14 //
 
 \*{vāsavadattā}\* - {ātmagatam} diṭṭhiā suṇikkhitto dāṇīṃ ayyautto (1.14:1) [diṣṭyā sunikṣipta idānīm āryaputraḥ | ]
 
 \*{yaugandharāyaṇaḥ}\* - {ātmagatam} aho mahadbhāram udvahati rumaṇvān (1.14:2) kutaḥ
 
-saviśramo hy ayaṃ bhāraḥ prasaktas tasya tu śramaḥ & tasmin sarvam adhīnaṃ hi yatrādhīno narādhipaḥ // 1.15 //
+saviśramo hy ayaṃ bhāraḥ prasaktas tasya tu śramaḥ &  
+tasmin sarvam adhīnaṃ hi yatrādhīno narādhipaḥ // 1.15 //
 
 {prakāśam} atha bhoḥ paryavasthāpita idānīṃ sa rājā (1.15:1) \*{brahmacārī}\* - tad idānīṃ na jāne (1.15:2) iha tayā saha hasitam iha tayā saha kathitam iha tayā saha paryuṣitam iha tayā saha kupitam iha tayā saha śayitam ity evaṃ taṃ vilapantaṃ rājānam amātyair mahatā yatnena tasmād grāmād gṛhītvāpakrāntam (1.15:3) tato niṣkrānte rājani proṣitanakṣatracandram iva nabho 'ramaṇīyaḥ saṃvṛttaḥ sa grāmaḥ (1.15:4) tato 'ham api nirgato 'smi (1.15:5) \*{tāpasī}\* - so khu guṇavanto ṇāma rāā jo āantueṇa vi imiṇā evvaṃ pasaṃsīadi (1.15:6) [sa khalu guṇavān nāma rājā ya āgantukenāpy anenaivaṃ praśasyate | ]
 
@@ -194,7 +208,8 @@ saviśramo hy ayaṃ bhāraḥ prasaktas tasya tu śramaḥ & tasmin sarvam adh�
 
 \*{kāñcukīyaḥ}\* - tad āgamyatām (1.15:29) ita ito bhavati (1.15:30) samprati hi
 
-khagā vāsopetāḥ salilam avagāḍho munijanaḥ pradīpto 'gnir bhāti pravicarati dhūmo munivanam & paribhraṣṭo dūrād ravir api ca saṃkṣiptakiraṇo rathaṃ vyāvartyāsau praviśati śanair astaśikharam // 1.16 //
+khagā vāsopetāḥ salilam avagāḍho munijanaḥ pradīpto 'gnir bhāti pravicarati dhūmo munivanam &  
+paribhraṣṭo dūrād ravir api ca saṃkṣiptakiraṇo rathaṃ vyāvartyāsau praviśati śanair astaśikharam // 1.16 //
 
 {niṣkrāntāḥ sarve} prathamo 'ṅkaḥ
 
@@ -436,13 +451,15 @@ bhoḥ ko nāmaitaj jānāti tādṛśe vayam anarthasalilāvarte prakṣiptā�
 
 \*{rājā}\* - vayasya vasantaka ayam ayam āgacchāmi (4.0:68)
 
-kāmenojjayinīṃ gate mayi tadā kām apy avasthāṃ gate dṛṣṭvā svairam avantirājatanayāṃ pañceṣavaḥ pātitāḥ & tair adyāpi saśalyam eva hṛdayaṃ bhūyaś ca viddhā vayaṃ pañceṣur madano yadā katham ayaṃ ṣaṣṭhaḥ śaraḥ pātitaḥ // 4.1 //
+kāmenojjayinīṃ gate mayi tadā kām apy avasthāṃ gate dṛṣṭvā svairam avantirājatanayāṃ pañceṣavaḥ pātitāḥ &  
+tair adyāpi saśalyam eva hṛdayaṃ bhūyaś ca viddhā vayaṃ pañceṣur madano yadā katham ayaṃ ṣaṣṭhaḥ śaraḥ pātitaḥ // 4.1 //
 
 \*{vidūṣakaḥ}\* - kahiṃṇukhu gadā tattahodī padumāvadī ḷadāmaṇḍavaṃ gadā bhave udāho asaṇakusumasañcidaṃ vagghacammāvaguṇṭhidaṃ via pavvadatiḷaaṃ ṇāma siḷāpaṭṭaaṃ gadā bhave ādu adhiakaḍuagandhasattacchadavaṇaṃ paviṭṭhā bhave ahava āḷihidamiapakkhisaṅkuḷaṃ dārupavvadaaṃ gadā bhave (4.1:1) {ūrdhvam avalokya} hī hī saraakāḷaṇimmaḷe antarikkhe pasādiabaḷadevabāhudaṃsaṇīaṃ sārasapantiṃ jāva samāhidaṃ gacchantiṃ pekkhadu dāva bhavaṃ (4.1:2) [kutra nu khalu gatā tatrabhavatī padmāvatī latāmaṇḍapaṃ gatā bhaved utāho asanakusumasañcitaṃ vyāghracarmāvaguṇṭhitam iva parvatatilakaṃ nāma śilāpaṭṭakaṃ gatā bhaved athavā adhikakaṭukagandhasaptacchadavanaṃ praviṣṭā bhaved athavālikhitamṛgapakṣisaṅkulaṃ dāruparvatakaṃ gatā bhavet | hī hī śaratkālanirmale 'ntarikṣe prasāditabaladevabāhudarśanīyāṃ sārasapaṅktiṃ yāvat samāhitaṃ gacchantīṃ paśyatu tāvad bhavān | ]
 
 \*{rājā}\* - vayasya paśyāmyenām
 
-ṛjvāyatāṃ ca viralāṃ ca natonnatāṃ ca saptarṣivaṃśakuṭilāṃ ca nivartaneṣu & nirmucyamānabhujagodaranirmalasya sīmām ivāmbaratalasya vibhajyamānām // 4.2 //
+ṛjvāyatāṃ ca viralāṃ ca natonnatāṃ ca saptarṣivaṃśakuṭilāṃ ca nivartaneṣu &  
+nirmucyamānabhujagodaranirmalasya sīmām ivāmbaratalasya vibhajyamānām // 4.2 //
 
 \*{ceṭī}\* - pekkhadu pekkhadu bhaṭṭidāriā edaṃ kokaṇadamāḷāpaṇḍararamaṇīaṃ sārasapantiṃ jāva samāhidaṃ gacchantiṃ (4.2:1) ammo bhaṭṭā (4.2:2) [paśyatu paśyatu bhartṛdārikā etāṃ kokanadamālāpāṇḍuraramaṇīyāṃ sārasapaṅktiṃ yāvat samāhitaṃ gacchantīm | ahmo bhartā | ]
 
@@ -472,13 +489,15 @@ kāmenojjayinīṃ gate mayi tadā kām apy avasthāṃ gate dṛṣṭvā svair
 
 \*{rājā}\* - mā mā bhavān evam (4.2:29) madhukarasantrāsaḥ parihāryaḥ (4.2:30) paśya
 
-madhumadakalā madhukarā madanārtābhiḥ priyābhir upagūḍhāḥ & pādanyāsaviṣaṇṇā vayam iva kāntāviyuktāḥ syuḥ // 4.3 //
+madhumadakalā madhukarā madanārtābhiḥ priyābhir upagūḍhāḥ &  
+pādanyāsaviṣaṇṇā vayam iva kāntāviyuktāḥ syuḥ // 4.3 //
 
 tasmād ihaivāsiṣyāvahe (4.3:1) \*{vidūṣakaḥ}\* - evvaṃ hodu (4.3:2) [evaṃ bhavatu | ]
 
 {ubhāv upaviśataḥ (4.3:3)} \*{rājā}\* - {avalokya}
 
-pādākrāntāni puṣpāṇi soṣma cedaṃ śilātalam & nūnaṃ kācidihāsīnā māṃ dṛṣṭvā sahasā gatā // 4.4 //
+pādākrāntāni puṣpāṇi soṣma cedaṃ śilātalam &  
+nūnaṃ kācidihāsīnā māṃ dṛṣṭvā sahasā gatā // 4.4 //
 
 \*{ceṭī}\* - bhaṭṭidārie ruddhā khu hma vayaṃ (4.4:1) [bhartṛdārike ruddhāḥ khalu smo vayam | ]
 
@@ -516,7 +535,8 @@ pādākrāntāni puṣpāṇi soṣma cedaṃ śilātalam & nūnaṃ kācidihās
 
 \*{rājā}\* - kā gatiḥ (4.4:33) śrūyatām (4.4:34)
 
-padmāvatī bahumatā mama yady api rūpaśīlamādhuryaiḥ & vāsavadattābaddhaṃ na tu tāvan me mano harati // 4.5 //
+padmāvatī bahumatā mama yady api rūpaśīlamādhuryaiḥ &  
+vāsavadattābaddhaṃ na tu tāvan me mano harati // 4.5 //
 
 \*{vāsavadattā}\* - {ātmagatam} bhodu bhodu (4.5:1) diṇṇaṃ vedaṇaṃ imassa parikhedassa (4.5:2) aho aññādavāsaṃ pi ettha bahuguṇaṃ sampajjai (4.5:3) [bhavatu bhavatu | dattaṃ vetanam asya parikhedasya | aho ajñātavāso 'py atra bahuguṇaḥ sampadyate | ]
 
@@ -542,7 +562,8 @@ padmāvatī bahumatā mama yady api rūpaśīlamādhuryaiḥ & vāsavadattābadd
 
 \*{rājā}\* - {saviṣādam} evam (4.5:29) uparatā vāsavadattā (4.5:30)
 
-anena parihāsena vyākṣiptaṃ me manas tvayā & tato vāṇī tathaiveyaṃ pūrvābhyāsena nissṛtā // 4.6 //
+anena parihāsena vyākṣiptaṃ me manas tvayā &  
+tato vāṇī tathaiveyaṃ pūrvābhyāsena nissṛtā // 4.6 //
 
 \*{padmāvatī}\* - ramaṇīo khu kahājoo ṇisaṃseṇa visaṃvādio (4.6:1) [ramaṇīyaḥ khalu kathāyogo nṛśaṃsena visaṃvāditaḥ | ]
 
@@ -552,7 +573,8 @@ anena parihāsena vyākṣiptaṃ me manas tvayā & tato vāṇī tathaiveyaṃ 
 
 \*{rājā}\* - vayasya na jānāti bhavān avasthām (4.6:7) kutaḥ
 
-duḥkhaṃ tyaktuṃ baddhamūlo 'nurāgaḥ smṛtvā smṛtvā yāti duḥkhaṃ navatvam & yātrā tv eṣā yad vimucyeha bāṣpaṃ prāptānṛṇyā yāti buddhiḥ prasādam // 4.7 //
+duḥkhaṃ tyaktuṃ baddhamūlo 'nurāgaḥ smṛtvā smṛtvā yāti duḥkhaṃ navatvam &  
+yātrā tv eṣā yad vimucyeha bāṣpaṃ prāptānṛṇyā yāti buddhiḥ prasādam // 4.7 //
 
 \*{vidūṣakaḥ}\* - assupādakiḷiṇṇaṃ khu tattahodo muhaṃ (4.7:1) jāva muhodaaṃ āṇemi (4.7:2) [aśrupātaklinnaṃ khalu tatrabhavato mukham | yāvan mukhodakam ānayāmi | ]
 
@@ -584,17 +606,20 @@ duḥkhaṃ tyaktuṃ baddhamūlo 'nurāgaḥ smṛtvā smṛtvā yāti duḥkha
 
 {upaviśati (4.7:31)} \*{rājā}\* - padmāvati
 
-śaracchaśāṅkagaureṇa vātāviddhena bhāmini & kāśapuṣpalavenedaṃ sāśrupātaṃ mukhaṃ mama // 4.8 //
+śaracchaśāṅkagaureṇa vātāviddhena bhāmini &  
+kāśapuṣpalavenedaṃ sāśrupātaṃ mukhaṃ mama // 4.8 //
 
 {ātmagatam}
 
-iyaṃ bālā navodvāhā satyaṃ śrutvā vyathāṃ vrajet & kāmaṃ dhīrasvabhāveyaṃ strīsvabhāvas tu kātaraḥ // 4.9 //
+iyaṃ bālā navodvāhā satyaṃ śrutvā vyathāṃ vrajet &  
+kāmaṃ dhīrasvabhāveyaṃ strīsvabhāvas tu kātaraḥ // 4.9 //
 
 \*{vidūṣakaḥ}\* - uidaṃ tattahodo maadharāassa avarahṇakāḷe bhavantaṃ aggado karia suhijjaṇadaṃsaṇaṃ (4.9:1) sakkāro hi ṇāma sakkāreṇa paḍicchido pīdiṃ uppādedi (4.9:2) tā uṭṭhedu dāva bhavaṃ (4.9:3) [ucitaṃ tatrabhavato magadharājasyāparāhṇakāle bhavantam agrataḥ kṛtvā suhṛjjanadarśanam | satkāro hi nāma satkāreṇa pratīṣṭaḥ prītim utpādayati | tad uttiṣṭhatu tāvad bhavān | ]
 
 \*{rājā}\* - bāḍham (4.9:4) prathamaḥ kalpaḥ (4.9:5) {utthāya}
 
-guṇānāṃ vā viśālānāṃ satkārāṇāṃ ca nityaśaḥ & kartāraḥ sulabhā loke vijñātāras tu durlabhāḥ // 4.10 //
+guṇānāṃ vā viśālānāṃ satkārāṇāṃ ca nityaśaḥ &  
+kartāraḥ sulabhā loke vijñātāras tu durlabhāḥ // 4.10 //
 
 {niṣkrāntāḥ sarve (1)} caturtho 'ṅkaḥ |
 
@@ -638,7 +663,8 @@ atha pañcamo 'ṅkaḥ | {tataḥ praviśati padminikā (5.0:1)} \*{padminikā}
 
 {niṣkrāntau (5.0:34)} praveśakaḥ {tataḥ praviśati rājā (5.0:35)} \*{rājā}\* -
 
-ślāghyām avantinṛpateḥ sadṛśīṃ tanūjāṃ kālakrameṇa punar āgatadārabhāraḥ & lāvāṇake hutavahena hṛtāṅgayaṣṭiṃ tāṃ padminīṃ himahatām iva cintayāmi // 5.1 //
+ślāghyām avantinṛpateḥ sadṛśīṃ tanūjāṃ kālakrameṇa punar āgatadārabhāraḥ &  
+lāvāṇake hutavahena hṛtāṅgayaṣṭiṃ tāṃ padminīṃ himahatām iva cintayāmi // 5.1 //
 
 {praviśya (5.1:1)} \*{vidūṣakaḥ}\* - tuvaradu tuvaradu dāva bhavaṃ (5.1:2) [tvaratāṃ tvaratāṃ tāvad bhavān | ]
 
@@ -648,7 +674,8 @@ atha pañcamo 'ṅkaḥ | {tataḥ praviśati padminikā (5.0:1)} \*{padminikā}
 
 \*{rājā}\* - bhoḥ kaṣṭaṃ
 
-rūpaśriyā samuditāṃ guṇataś ca yuktāṃ labdhvā priyāṃ mama tu manda ivādya śokaḥ & pūrvābhighātasarujo 'py anubhūtaduḥkhaḥ padmāvatīm api tathaiva samarthayāmi // 5.2 //
+rūpaśriyā samuditāṃ guṇataś ca yuktāṃ labdhvā priyāṃ mama tu manda ivādya śokaḥ &  
+pūrvābhighātasarujo 'py anubhūtaduḥkhaḥ padmāvatīm api tathaiva samarthayāmi // 5.2 //
 
 atha kasmin pradeśe vartate padmāvatī (5.2:1) \*{vidūṣakaḥ}\* - samuddagihake kiḷa sejjātthiṇṇā (5.2:2) [samudragṛhake kila śayyāstīrṇā | ]
 
@@ -662,7 +689,8 @@ atha kasmin pradeśe vartate padmāvatī (5.2:1) \*{vidūṣakaḥ}\* - samuddag
 
 \*{rājā}\* - {praviśyāvalokya sasmitam (5.2:13)} aho sarpavyaktir vaidheyasya (5.2:14)
 
-ṛjvāyatāṃ hi mukhatoraṇalolamālāṃ bhraṣṭāṃ kṣitau tvam avagacchasi mūrkha sarpam & mandānilena niśi yā parivartamānā kiñcit karoti bhujagasya viceṣṭitāni // 5.3 //
+ṛjvāyatāṃ hi mukhatoraṇalolamālāṃ bhraṣṭāṃ kṣitau tvam avagacchasi mūrkha sarpam &  
+mandānilena niśi yā parivartamānā kiñcit karoti bhujagasya viceṣṭitāni // 5.3 //
 
 \*{vidūṣakaḥ}\* - {nirūpya (5.3:1)} suṭṭhu bhavaṃ bhaṇādi (5.3:2) ṇa hu aaṃ kāoaro (5.3:3) {praviśyāvalokya (5.3:4)} tattahodī padumāvadī iha āacchia ṇiggadā bhave (5.3:5) [suṣṭhu bhavān bhaṇati | na khalv ayaṃ kākodaraḥ | tatrabhavatī padmāvatīhāgatya nirgatā bhavet | ]
 
@@ -670,7 +698,8 @@ atha kasmin pradeśe vartate padmāvatī (5.2:1) \*{vidūṣakaḥ}\* - samuddag
 
 \*{rājā}\* - kim atra jñeyam (5.3:8) paśya
 
-śayyā nāvanatā tathāstṛtasamā na vyākulapracchadā na kliṣṭaṃ hi śiropadhānam amalaṃ śīrṣābhighātauṣadhaiḥ & roge dṛṣṭivilobhanaṃ janayituṃ śobhā na kācit kṛtā prāṇī prāpya rujā punar na śayanaṃ śīghraṃ svayaṃ muñcati // 5.4 //
+śayyā nāvanatā tathāstṛtasamā na vyākulapracchadā na kliṣṭaṃ hi śiropadhānam amalaṃ śīrṣābhighātauṣadhaiḥ &  
+roge dṛṣṭivilobhanaṃ janayituṃ śobhā na kācit kṛtā prāṇī prāpya rujā punar na śayanaṃ śīghraṃ svayaṃ muñcati // 5.4 //
 
 \*{vidūṣakaḥ}\* - teṇa hi imassiṃ sayyāe muhuttaaṃ uvavisia tattahodiṃ paḍivāḷedu bhavaṃ (5.4:1) [tena hy asyāṃ śayyāyāṃ muhūrtakam upaviśya tatrabhavatīṃ pratipālayatu bhavān | ]
 
@@ -682,11 +711,13 @@ atha kasmin pradeśe vartate padmāvatī (5.2:1) \*{vidūṣakaḥ}\* - samuddag
 
 \*{rājā}\* - vayasya na khalu nābhipretaiṣā kathā (5.4:13) kintu
 
-smarāmy avantyādhipateḥ sutāyāḥ prasthānakāle svajanaṃ smarantyāḥ & bāṣpaṃ pravṛttaṃ nayanāntalagnaṃ snehān mamaivorasi pātayantyāḥ // 5.5 //
+smarāmy avantyādhipateḥ sutāyāḥ prasthānakāle svajanaṃ smarantyāḥ &  
+bāṣpaṃ pravṛttaṃ nayanāntalagnaṃ snehān mamaivorasi pātayantyāḥ // 5.5 //
 
 apica
 
-bahuśo 'py upadeśeṣu yayā mām īkṣamāṇayā & hastena srastakoṇena kṛtam ākāśavāditam // 5.6 //
+bahuśo 'py upadeśeṣu yayā mām īkṣamāṇayā &  
+hastena srastakoṇena kṛtam ākāśavāditam // 5.6 //
 
 \*{vidūṣakaḥ}\* - bhodu aṇṇaṃ kahaissaṃ (5.6:1) atthi ṇaaraṃ bahmadattaṃ ṇāma (5.6:2) tahiṃ kiḷa rāā kaṃpiḷḷo ṇāma (5.6:3) [bhavatu anyāṃ kathayiṣyāmi | asti nagaraṃ brahmadattaṃ nāma | tatra kila rājā kāmpilyo nāma | ]
 
@@ -724,7 +755,8 @@ virahaparyutsukasyāryaputrasya viśramasthānabhūteyam api nāma padmāvaty as
 
 \*{rājā}\* - {sahasotthāya (5.6:69)} vāsavadatte tiṣṭha tiṣṭha (5.6:70) hā dhik (5.6:71)
 
-niṣkrāman sambhrameṇāhaṃ dvārapakṣeṇa tāḍitaḥ & tato vyaktaṃ na jānāmi bhūtārtho 'yaṃ manorathaḥ // 5.7 //
+niṣkrāman sambhrameṇāhaṃ dvārapakṣeṇa tāḍitaḥ &  
+tato vyaktaṃ na jānāmi bhūtārtho 'yaṃ manorathaḥ // 5.7 //
 
 {praviśya (5.7:1)} \*{vidūṣakaḥ}\* - ai paḍibuddho attabhavaṃ (5.7:2) [ayi pratibuddho 'trabhavān | ]
 
@@ -732,33 +764,39 @@ niṣkrāman sambhrameṇāhaṃ dvārapakṣeṇa tāḍitaḥ & tato vyaktaṃ
 
 \*{rājā}\* - vayasya mā maivaṃ
 
-śayyāyām avasuptaṃ māṃ bodhayitvā sakhe gatā & dagdheti bruvatā pūrvaṃ vañcito 'smi rumaṇvatā // 5.8 //
+śayyāyām avasuptaṃ māṃ bodhayitvā sakhe gatā &  
+dagdheti bruvatā pūrvaṃ vañcito 'smi rumaṇvatā // 5.8 //
 
 \*{vidūṣakaḥ}\* - avihā asambhāvaṇīaṃ edaṃ ṇa (5.8:1) ā udaahṇāṇasaṅkittaṇeṇa tattahodiṃ cintaanteṇa sā siviṇe diṭṭhā bhave (5.8:2) [avihā asambhāvanīyam etad na | ā udakasnānasaṅkīrtanena tatrabhavatīṃ cintayatā sā svapne dṛṣṭā bhavet | ]
 
 \*{rājā}\* - evaṃ mayā svapno dṛṣṭaḥ (5.8:3)
 
-yadi tāvad ayaṃ svapno dhanyam apratibodhanam & athāyaṃ vibhramo vā syād vibhramo hy astu me ciram // 5.9 //
+yadi tāvad ayaṃ svapno dhanyam apratibodhanam &  
+athāyaṃ vibhramo vā syād vibhramo hy astu me ciram // 5.9 //
 
 \*{vidūṣakaḥ}\* - bho vaassa edassiṃ ṇaare avantisundarī ṇāma jakkhiṇī paḍivasadi (5.9:1) sā tue diṭṭhā bhave (5.9:2) [bho vayasya etasmin nagare 'vantisundarī nāma yakṣiṇī prativasati | sā tvayā dṛṣṭā bhavet | ]
 
 \*{rājā}\* - na na
 
-svapnasyānte vibuddhena netraviproṣitāñjanam & cāritram api rakṣantyā dṛṣṭaṃ dīrghālakaṃ mukham // 5.10 //
+svapnasyānte vibuddhena netraviproṣitāñjanam &  
+cāritram api rakṣantyā dṛṣṭaṃ dīrghālakaṃ mukham // 5.10 //
 
 apica vayasya paśya paśya
 
-yo 'yaṃ santrastayā devyā tayā bāhur nipīḍitaḥ & svapne 'py utpannasaṃsparśo romaharṣaṃ na muñcati // 5.11 //
+yo 'yaṃ santrastayā devyā tayā bāhur nipīḍitaḥ &  
+svapne 'py utpannasaṃsparśo romaharṣaṃ na muñcati // 5.11 //
 
 {praviśya (5.11:1)} \*{vidūṣakaḥ}\* - mā dāṇi bhavaṃ aṇatthaṃ cintia (5.11:2) edu edu bhavaṃ (5.11:3) caussāḷaṃ pavisāmo (5.11:4) [medānīṃ bhavān anarthaṃ cintayitvā | etv etu bhavān | catuḥśālaṃ praviśāvaḥ | ]
 
 {praviśya (5.11:5)} \*{kāñcukīyaḥ}\* - jayatv āryaputraḥ (5.11:6) asmākaṃ mahārājo darśako bavantam āha eṣa khalu bhavato 'mātyo rumaṇvān mahatā balasamudayenopayātaḥ khalv āruṇim abhighātayitum (5.11:7) tathā hastyaśvarathapadātīni māmakāni vijayāṅgāni sannaddhāni (5.11:8) tad uttiṣṭhatu bhavān (5.11:9) apica
 
-bhinnās te ripavo bhavadguṇaratāḥ paurāḥ samāśvāsitāḥ pārṣṇī yāpi bhavatprayāṇasamaye tasyā vidhānaṃ kṛtam & yad yat sādhyam aripramāthajananaṃ tat tan mayānuṣṭhitaṃ tīrṇā cāpi balair nadī tripathagā vatsāś ca haste tava // 5.12 //
+bhinnās te ripavo bhavadguṇaratāḥ paurāḥ samāśvāsitāḥ pārṣṇī yāpi bhavatprayāṇasamaye tasyā vidhānaṃ kṛtam &  
+yad yat sādhyam aripramāthajananaṃ tat tan mayānuṣṭhitaṃ tīrṇā cāpi balair nadī tripathagā vatsāś ca haste tava // 5.12 //
 
 \*{rājā}\* - {utthāya (5.12:1)} bāḍham (5.12:2) ayam idānīm
 
-upetya nāgendraturaṅgatīrṇe tam āruṇiṃ dāruṇakarmadakṣam & vikīrṇabāṇogrataraṅgabhaṅge mahārṇavābhe yudhi nāśayāmi // 5.13 //
+upetya nāgendraturaṅgatīrṇe tam āruṇiṃ dāruṇakarmadakṣam &  
+vikīrṇabāṇogrataraṅgabhaṅge mahārṇavābhe yudhi nāśayāmi // 5.13 //
 
 {niṣkrāntāḥ sarve (1)} pañcamo 'ṅkaḥ |
 
@@ -776,17 +814,20 @@ atha ṣaṣṭho 'ṅkaḥ | {tataḥ praviśati kāñcukīyaḥ (6.0:1)} \*{k�
 
 \*{kāñcukīyaḥ}\* - bhavati tathā (6.0:25) {ubhau niṣkrāntau (6.0:26)} miśraviṣkambhaḥ | {tataḥ praviśati rājā vidūṣakaśca (6.0:27)} \*{rājā}\* -
 
-śrutisukhaninade kathaṃ nu devyāḥ stanayugale jaghanasthale ca suptā & vihagagaṇarajovikīrṇadaṇḍā pratibhayam adhyuṣitāsy araṇyavāsam // 6.1 //
+śrutisukhaninade kathaṃ nu devyāḥ stanayugale jaghanasthale ca suptā &  
+vihagagaṇarajovikīrṇadaṇḍā pratibhayam adhyuṣitāsy araṇyavāsam // 6.1 //
 
 api ca asnigdhāsi ghoṣavati yā tapasvinyā na smarasi
 
-śroṇīsamudvahanapārśvanipīḍitāni khedastanāntarasukhāny upagūhitāni & uddiśya māṃ virahe paridevitāni vādyāntareṣu kathitāni ca sasmitāni // 6.2 //
+śroṇīsamudvahanapārśvanipīḍitāni khedastanāntarasukhāny upagūhitāni &  
+uddiśya māṃ virahe paridevitāni vādyāntareṣu kathitāni ca sasmitāni // 6.2 //
 
 \*{vidūṣakaḥ}\* - aḷaṃ dāṇi bhavaṃ adimattaṃ santappia (6.2:1) [alam idānīṃ bhavān atimātraṃ santapya | ]
 
 \*{rājā}\* - vayasya mā maivaṃ
 
-ciraprasuptaḥ kāmo me vīṇayā pratibodhitaḥ & tāṃ tu devīṃ na paśyāmi yasyā ghoṣavatī priyā // 6.3 //
+ciraprasuptaḥ kāmo me vīṇayā pratibodhitaḥ &  
+tāṃ tu devīṃ na paśyāmi yasyā ghoṣavatī priyā // 6.3 //
 
 vasantaka śilpijanasakāśān navayogāṃ ghoṣavatīṃ kṛtvā śīghram ānaya (6.3:1) \*{vidūṣakaḥ}\* - jaṃ bhavaṃ āṇavedi (6.3:2) {vīṇāṃ gṛhītvā niṣkrāntaḥ (6.3:3)} [yad bhavān ājñāpayati | ]
 
@@ -808,7 +849,8 @@ vasantaka śilpijanasakāśān navayogāṃ ghoṣavatīṃ kṛtvā śīghram �
 
 \*{rājā}\* - padmāvati evam etat (6.3:26)
 
-kiṃ vakṣyatīti hṛdayaṃ pariśaṅkitaṃ me kanyā mayāpy apahṛtā na ca rakṣitā sā & bhāgyaiś calair mahad avāptaguṇopadhātaḥ putraḥ pitur janitaroṣa ivāsmi bhītaḥ // 6.4 //
+kiṃ vakṣyatīti hṛdayaṃ pariśaṅkitaṃ me kanyā mayāpy apahṛtā na ca rakṣitā sā &  
+bhāgyaiś calair mahad avāptaguṇopadhātaḥ putraḥ pitur janitaroṣa ivāsmi bhītaḥ // 6.4 //
 
 \*{padmāvatī}\* - na kiṃ sakkaṃ rakkhiduṃ pattakāḷe (6.4:1) [na kiṃ śakyaṃ rakṣituṃ prāptakāle | ]
 
@@ -818,7 +860,8 @@ kiṃ vakṣyatīti hṛdayaṃ pariśaṅkitaṃ me kanyā mayāpy apahṛtā n
 
 {niṣkrāntā} {tataḥ praviśati kāñcukīyaḥ dhātrī pratīhārī ca (6.4:5)} \*{kāñcukīyaḥ}\* - bhoḥ
 
-sambandhirājyam idam etya mahān praharṣaḥ smṛtvā punar nṛpasutānidhanaṃ viṣādaḥ & kiṃ nāma daiva bhavatā na kṛtaṃ yadi syād rājyaṃ parair apahṛtaṃ kuśalaṃ ca devyāḥ // 6.5 //
+sambandhirājyam idam etya mahān praharṣaḥ smṛtvā punar nṛpasutānidhanaṃ viṣādaḥ &  
+kiṃ nāma daiva bhavatā na kṛtaṃ yadi syād rājyaṃ parair apahṛtaṃ kuśalaṃ ca devyāḥ // 6.5 //
 
 \*{pratīhārī}\* - eso bhaṭṭā uvasappadu ayyo (6.5:1) [eṣa bhartā upasarpatv āryaḥ | ]
 
@@ -826,19 +869,23 @@ sambandhirājyam idam etya mahān praharṣaḥ smṛtvā punar nṛpasutānidha
 
 \*{rājā}\* - {sabahumānam (6.5:5)} ārya
 
-pṛthivyāṃ rājavaṃśyānām udayāstamayaprabhuḥ & api rājā sa kuśalī mayā kāṅkṣitabāndhavaḥ // 6.6 //
+pṛthivyāṃ rājavaṃśyānām udayāstamayaprabhuḥ &  
+api rājā sa kuśalī mayā kāṅkṣitabāndhavaḥ // 6.6 //
 
 \*{kāñcukīyaḥ}\* - atha kim (6.6:1) kuśalī mahāsenaḥ (6.6:2) ihāpi sarvagataṃ kuśalaṃ pṛcchati (6.6:3) \*{rājā}\* - {āsanād utthāya (6.6:4)} kim ājñāpayati mahāsenaḥ (6.6:5) \*{kāñcukīyaḥ}\* - sadṛśam etad vaidehīputrasya (6.6:6) nanv āsanasthenaiva bhavatā śrotavyo mahāsenasya sandeśaḥ (6.6:7) \*{rājā}\* - yad ājñāpayati mahāsenaḥ (6.6:8) {upaviśati (6.6:9)} \*{kāñcukīyaḥ}\* - diṣṭyā parair apahṛtaṃ rājyaṃ punaḥ pratyānītam iti (6.6:10) kutaḥ
 
-kātarā ye 'py aśaktā vā notsāhas teṣu jāyate & prāyeṇa hi narendraśrīḥ sotsāhair eva bhujyate // 6.7 //
+kātarā ye 'py aśaktā vā notsāhas teṣu jāyate &  
+prāyeṇa hi narendraśrīḥ sotsāhair eva bhujyate // 6.7 //
 
 \*{rājā}\* - ārya sarvam etan mahāsenasya prabhāvaḥ kutaḥ (6.7:1)
 
-aham avajitaḥ pūrvaṃ tāvat sutaiḥ saha lālito dṛḍham apahṛtā kanyā bhūyo mayā na ca rakṣitā & nidhanam api ca śrutvā tasyās tathaiva mayi svatā nanu yad ucitān vatsān prāptuṃ nṛpo 'tra hi kāraṇam // 6.8 //
+aham avajitaḥ pūrvaṃ tāvat sutaiḥ saha lālito dṛḍham apahṛtā kanyā bhūyo mayā na ca rakṣitā &  
+nidhanam api ca śrutvā tasyās tathaiva mayi svatā nanu yad ucitān vatsān prāptuṃ nṛpo 'tra hi kāraṇam // 6.8 //
 
 \*{kāñcukīyaḥ}\* - eṣa mahāsenasya sandeśaḥ (6.8:1) devyāḥ sandeśam ihātrabhavatī kathayiṣyati (6.8:2) \*{rājā}\* - hā amba
 
-ṣoḍaśāntaḥpurajyeṣṭhā puṇyā nagaradevatā & mama pravāsaduḥkhārtā mātā kuśalinī nanu // 6.9 //
+ṣoḍaśāntaḥpurajyeṣṭhā puṇyā nagaradevatā &  
+mama pravāsaduḥkhārtā mātā kuśalinī nanu // 6.9 //
 
 \*{dhātrī}\* - aroā bhaṭṭiṇī bhaṭṭāraṃ savvagadaṃ kusaḷaṃ pucchadi (6.9:1) [arogā bhaṭṭinī bhartāraṃ sarvagataṃ kuśalaṃ pṛcchati | ]
 
@@ -846,17 +893,20 @@ aham avajitaḥ pūrvaṃ tāvat sutaiḥ saha lālito dṛḍham apahṛtā kan
 
 \*{kāñcukīyaḥ}\* - dhārayatv āryaputraḥ (6.9:5) uparatāpy anuparatā mahāsenaputrī evam anukampyamānāryaputreṇa (6.9:6) atha vā
 
-kaḥ kaṃ śakto rakṣituṃ mṛtyukāle rajjucchede ke ghaṭaṃ dhārayanti & evaṃ lokas tulyadharmo vanānāṃ kāle kāle chidyate ruhyate ca // 6.10 //
+kaḥ kaṃ śakto rakṣituṃ mṛtyukāle rajjucchede ke ghaṭaṃ dhārayanti &  
+evaṃ lokas tulyadharmo vanānāṃ kāle kāle chidyate ruhyate ca // 6.10 //
 
 \*{rājā}\* - ārya mā maivam (6.10:1)
 
-mahāsenasya duhitā śiṣyā devī ca me priyā & kathaṃ sā na mayā śakyā smartuṃ dehāntareṣv api // 6.11 //
+mahāsenasya duhitā śiṣyā devī ca me priyā &  
+kathaṃ sā na mayā śakyā smartuṃ dehāntareṣv api // 6.11 //
 
 \*{dhātrī}\* - āha bhaṭṭiṇī uvaradā vāsavadattā (6.11:1) mama vā mahāseṇassa vā jādisā govāḷaapāḷaā tādiso evva tumaṃ puḍhmaaṃ evva abhippedo jāmāduatti (6.11:2) edaṇṇimittaṃ ujjaiṇiṃ āṇīdo (6.11:3) aṇaggisakkhiaṃ vīṇāvavadeseṇa diṇṇā (6.11:4) attaṇo cavaḷadāe aṇi vuttavivāhamaṅgaḷo evva gado (6.11:5) ahaa ahmehiṃ tava a vāsavadattāe a paḍikidiṃ cittaphaḷaāe āḷihia vivāho ṇivvutto (6.11:6) esā cittaphaḷaā tava saāsaṃ pesidā (6.11:7) edaṃ pekkhia ṇivvudo hohi (6.11:8) [āha bhaṭṭinī uparatā vāsavadattā | mama vā mahāsenasya vā yādṛśau gopālakapālakau tādṛśa eva tvaṃ prathamam evābhipreto jāmāteti | etan nimittam ujjayinīm ānītaḥ | anagnisākṣikaṃ vīṇāvyapadeśena dattā | ātmanaś capalatayānirvṛttavivāhamaṅgala eva gataḥ | atha cāvābhyāṃ tava ca vāsavadattāyāś ca pratikṛtiṃ citraphalakāyām ālikhya vivāho nirvṛttaḥ | eṣā citraphalakā tava sakāśaṃ preṣitā | etāṃ dṛṣṭvā nirvṛto bhava | ]
 
 \*{rājā}\* - aho atisnigdham anurūpaṃ cābhihitaṃ tatrabhavatyā (6.11:9)
 
-vākyam etat priyataraṃ rājyalābhaśatād api & aparāddheṣv api sneho yad asmāsu na vismṛtaḥ // 6.12 //
+vākyam etat priyataraṃ rājyalābhaśatād api &  
+aparāddheṣv api sneho yad asmāsu na vismṛtaḥ // 6.12 //
 
 \*{padmāvatī}\* - ayyautta citragadaṃ guruaṇaṃ pekkhia abhivādeduṃ icchāmi (6.12:1) [āryaputra citragataṃ gurujanaṃ dṛṣṭvābhivādayitum icchāmi | ]
 
@@ -866,7 +916,8 @@ vākyam etat priyataraṃ rājyalābhaśatād api & aparāddheṣv api sneho yad
 
 \*{rājā}\* - na sadṛśī (6.12:7) saiveti manye (6.12:8) bhoḥ kaṣṭam (6.12:9)
 
-asya snigdhasya varṇasya vipattir dāruṇā katham & idaṃ ca mukhamādhuryaṃ kathaṃ dūṣitam agninā // 6.13 //
+asya snigdhasya varṇasya vipattir dāruṇā katham &  
+idaṃ ca mukhamādhuryaṃ kathaṃ dūṣitam agninā // 6.13 //
 
 \*{padmāvatī}\* - ayyauttassa paḍikidiṃ pekkhia jāṇāmi iaṃ ayyāe sadisī ṇa vetti (6.13:1) [āryaputrasya pratikṛtiṃ dṛṣṭvā jānāmīyam āryayā sadṛśī na veti | ]
 
@@ -880,7 +931,8 @@ asya snigdhasya varṇasya vipattir dāruṇā katham & idaṃ ca mukhamādhurya
 
 \*{rājā}\* -
 
-yadi viprasya bhaginī vyaktam anyā bhaviṣyati & parasparagatā loke dṛśyate rūpatulyatā // 6.14 //
+yadi viprasya bhaginī vyaktam anyā bhaviṣyati &  
+parasparagatā loke dṛśyate rūpatulyatā // 6.14 //
 
 {praviśya (6.14:1)} \*{pratīhārī}\* - jedu bhaṭṭā (6.14:2) eso ujjaiṇīo bahmaṇo bhaṭṭiṇīe hatthe mama bhaiṇia tti ṇṇāso ṇikkhitto taṃ paḍiggahiduṃ paḍihāraṃ uvaṭṭhido (6.14:3) [jayatu bhartā | eṣa ujjayinīyo brāhmaṇaḥ bhaṭṭinyā haste mama bhaginiketi nyāso nikṣiptaḥ taṃ pratigrahītuṃ pratihāram upasthitaḥ | ]
 
@@ -892,7 +944,8 @@ yadi viprasya bhaginī vyaktam anyā bhaviṣyati & parasparagatā loke dṛśya
 
 {tataḥ praviśati yaugandharāyaṇaḥ pratīhārī ca (6.14:12)} \*{yaugandharāyaṇaḥ}\* - bhoḥ {ātmagatam (6.14:13)}
 
-pracchādya rājamahiṣīṃ nṛpater hitārthaṃ kāmaṃ mayā kṛtam idaṃ hitam ity avekṣya & siddhe 'pi nāma mama karmaṇi pārthivo 'sau kiṃ vakṣyatīti hṛdayaṃ pariśaṅkitaṃ me // 6.15 //
+pracchādya rājamahiṣīṃ nṛpater hitārthaṃ kāmaṃ mayā kṛtam idaṃ hitam ity avekṣya &  
+siddhe 'pi nāma mama karmaṇi pārthivo 'sau kiṃ vakṣyatīti hṛdayaṃ pariśaṅkitaṃ me // 6.15 //
 
 \*{pratīhārī}\* - eso bhaṭṭā (6.15:1) upasappadu ayyo (6.15:2) [eṣa bhartā | upasarpatv āryaḥ | ]
 
@@ -914,7 +967,8 @@ pracchādya rājamahiṣīṃ nṛpater hitārthaṃ kāmaṃ mayā kṛtam ida�
 
 \*{rājā}\* - kathaṃ mahāsenaputrī (6.15:23) devi praviśa tvam abhyantaraṃ padmāvatyā saha (6.15:24) \*{yaugandharāyaṇaḥ}\* - na khalu na khalu praveṣṭavyam (6.15:25) mama bhaginī khalv eṣā (6.15:26) \*{rājā}\* - kiṃ bhavān āha (6.15:27) mahāsenaputrī khalv eṣā (6.15:28) \*{yaugandharāyaṇaḥ}\* - bho rājan
 
-bhāratānāṃ kule jāto vinīto jñānavāñ chuciḥ & tannāīsi balād dhartuṃ rājadharmasya deśikaḥ // 6.16 //
+bhāratānāṃ kule jāto vinīto jñānavāñ chuciḥ &  
+tannāīsi balād dhartuṃ rājadharmasya deśikaḥ // 6.16 //
 
 \*{rājā}\* - bhavatu paśyāmas tāvad rūpasādṛśyam (6.16:1) saṃkṣipyatāṃ yavanikā (6.16:2) \*{yaugandharāyaṇaḥ}\* - jayatu svāmī (6.16:3) \*{vāsavadattā}\* - jedu ayyautto (6.16:4) [jayatv āryaputraḥ | ]
 
@@ -924,7 +978,8 @@ anayāpy evam evāhaṃ dṛṣṭayā vañcitas tadā // 6.17 //
 
 \*{yaugandharāyaṇaḥ}\* - svāmin devyapanayena kṛtāparādhaḥ khalv aham (6.17:1) tat kṣantum arhati svāmī (6.17:2) {iti pādayoḥ patati (6.17:3)} \*{rājā}\* - {utthāpya (6.17:4)} yaugandharāyaṇo bhavān nanu (6.17:5)
 
-mithyonmādaiś ca yuddhaiś ca śāstradṛṣṭaiś ca mantritaiḥ & bhavadyatnaiḥ khalu vayaṃ majjamānāḥ samuddhṛtāḥ // 6.18 //
+mithyonmādaiś ca yuddhaiś ca śāstradṛṣṭaiś ca mantritaiḥ &  
+bhavadyatnaiḥ khalu vayaṃ majjamānāḥ samuddhṛtāḥ // 6.18 //
 
 \*{yaugandharāyaṇaḥ}\* - svāmibhāgyānām anugantāro vayam (6.18:1) \*{padmāvatī}\* - ammahe ayyā khu iaṃ (6.18:2) ayye sahījaṇasamudāāreṇa ajāṇantīe adikkando samudāāro (6.18:3) tā sīseṇa pasādemi (6.18:4) [aho āryā khalv iyam | ārye sakhījanasamudācāreṇājānatyātikrāntaḥ samudācāraḥ tac chīrṣeṇa prasādayāmi | ]
 
@@ -932,7 +987,8 @@ mithyonmādaiś ca yuddhaiś ca śāstradṛṣṭaiś ca mantritaiḥ & bhavady
 
 \*{rājā}\* - vayasya yaugandharāyaṇa devyapanaye kā kṛtā te buddhiḥ (6.18:8) \*{yaugandharāyaṇaḥ}\* - kauśāmbīmātraṃ paripālayāmīti (6.18:9) \*{rājā}\* - atha padmāvatyā haste kiṃ nyāsakāraṇam (6.18:10) \*{yaugandharāyaṇaḥ}\* - puṣpakabhadrādibhir ādeśikair ādiṣṭā svāmino devī bhaviṣyatīti (6.18:11) \*{rājā}\* - idam api rumaṇvatā jñātam (6.18:12) \*{yaugandharāyaṇaḥ}\* - svāmin sarvair eva jñātam (6.18:13) \*{rājā}\* - aho śaṭhaḥ khalu rumaṇvān (6.18:14) \*{yaugandharāyaṇaḥ}\* - svāmin devyāḥ kuśalanivedanārtham adyaiva pratinivartatām atrabhavān raibhyo 'trabhavatī ca (6.18:15) \*{rājā}\* - na na (6.18:16) sarva eva vayaṃ yāsyāmo devyā padmāvatyā saha (6.18:17) \*{yaugandharāyaṇaḥ}\* - yadājñāpayati svāmī (6.18:18) {bharatavākyam (6.18:19)}
 
-imāṃ sāgaraparyantāṃ himavadvindhyakuṇḍalām & mahīm ekātapatrāṅkāṃ rājasiṃhaḥ praśāstu naḥ // 6.19 //
+imāṃ sāgaraparyantāṃ himavadvindhyakuṇḍalām &  
+mahīm ekātapatrāṅkāṃ rājasiṃhaḥ praśāstu naḥ // 6.19 //
 
 {niṣkrāntāḥ sarve (6.19:1)}
 

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_uddaNDa-kokilasaMdesa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_uddaNDa-kokilasaMdesa.xml
 author: Uddaṇḍa
-source_edition: 'the text prepared for the translation by Shankar Rajaraman and Venetia Kotamraju: The Message of the Koel : Uddaṇḍa Śāstrīs''s Kokila Sandeśa, Bangalore : Rasāla 2012.'
+source_edition: 'the text prepared for the translation by Shankar Rajaraman and Venetia Kotamraju: The Message of the Koel: Uddaṇḍa Śāstrīs''s Kokila Sandeśa, Bangalore: Rasāla 2012.'
 contributors:
 - 'data entry: the team of translators'
 - 'contribution to GRETIL: the team of translators'

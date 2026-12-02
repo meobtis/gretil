@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_suvarNaprabhAsasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_suvarNaprabhAsasUtra.xml
 source_edition: 'S. Bagchi: Suvarnaprabhasasutram, Darbhanga: The Mithila Institute, 1967. (Buddhist Sanskrit Texts, 8)'
+content_note: In chapters 20 and 21 GRETIL's file lacks every letter j (inatyakta for jinatyakta). The letters are restored here from the Digital Sanskrit Buddhist Canon's text of the same chapters.
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -1381,9 +1382,11 @@ rājñaśca tasyāpi susaṃbhavasya prakāśitaṃ sūtramidaṃ tadantare // 1
 kṛtāñjalībhūtva sthihitva rājā yaḥ kāyavācā manumoditaḥ saḥ /  
 saddharmavegāśrupramuktanetraḥ pratisphaṭastasya babhūva kāyaḥ // 14.21 //
 
-imasya sūtrasya ca pūjanārthaṃ susaṃbhavo rāja tadantareṇa gṛhṇitva cintāmaṇirājaratnaṃ sarvārthahetoḥ praṇidhiṃ cakāra // 14.22 //
+imasya sūtrasya ca pūjanārthaṃ susaṃbhavo rāja tadantareṇa  
+gṛhṇitva cintāmaṇirājaratnaṃ sarvārthahetoḥ praṇidhiṃ cakāra // 14.22 //
 
-varṣantu adyā iha jambudvipe sasaptaratnāṇi ca bhūṣaṇāni ye ceha sattvāḥ khalu jambudvipe sukhitāśca bheṣyanti mahādhanāśca // 14.23 //
+varṣantu adyā iha jambudvipe sasaptaratnāṇi ca bhūṣaṇāni  
+ye ceha sattvāḥ khalu jambudvipe sukhitāśca bheṣyanti mahādhanāśca // 14.23 //
 
 caturṣu dvīpeṣu pravarṣitāni saptāni ratnāni tadantareṇa /  
 keyūrahārā varakuṇḍalāni tathānnapāne vasanāni caiva // 14.24 //
@@ -1859,7 +1862,8 @@ kṣudhānvitāṃ vyaśanaśataiḥ samanvitāṃ sudurbalā matiriha saṃśay
 
 atha tau rājakumārau paramaśokābhibhūtau vāṣpapariplutākṣau tamenaṃ panthānaṃ pratinivṛtya gacchantau vyāghrīsamīpamevābhijagmatuḥ / taṃ dadṛśtuḥ śataṃ vaṃśalatāsamāyuktaṃ prāvaraṇaṃ kṛṣṇavikṛṣṇāni cāsthīni rudhirakardamāni / nānādigvidikṣu keśānvistīrṇāndṛṣṭvā ca samūrcchannau bhūmau nipetatuḥ / sacirātsaṃjñāmupalabhyotthāyocceyabāhū ārtasvaraṃ mumucatuḥ /
 
-aho priyabhrātṛka pārthivāyaṃ tathā jananī sutavatsalā yā pṛcchiṣyate sā jananī tṛtīyaḥ kva vā yuvābhyāṃ kamalāyatekṣṇaḥ // 19.13 //
+aho priyabhrātṛka pārthivāyaṃ tathā jananī sutavatsalā yā  
+pṛcchiṣyate sā jananī tṛtīyaḥ kva vā yuvābhyāṃ kamalāyatekṣṇaḥ // 19.13 //
 
 aho hi asmākamihaiva śobhitaṃ nanū pradeśe maraṇaṃ na jīvitam /  
 kathaṃ mahāsattvavivarjitā vayaṃ dāsyāmahe darśanamambatātayoḥ // 19.14 //
@@ -2040,7 +2044,8 @@ patitau dharaṇyāṃ ca vinaṣṭacittau asmābhirudakena ca siñcitāni // 1
 yāvatsmṛtiṃ labhyate punaḥ sthitau hi ādīpta paśyanti diśaścatastraḥ /  
 muhūrta tiṣṭhanti patanti bhūmau kāruṇasvareṇa paridevayanti // 19.65 //
 
-tā ūrdhvabāhu satataṃ sthihanti varṇamudīrantayorbhrātarasya sa caiva rājā hṛdi dīnacittaḥ putraviyogātsuvikṣiptacittaḥ // 19.66 //
+tā ūrdhvabāhu satataṃ sthihanti varṇamudīrantayorbhrātarasya  
+sa caiva rājā hṛdi dīnacittaḥ putraviyogātsuvikṣiptacittaḥ // 19.66 //
 
 śokapraviddhaḥ paridevayitvā evaṃ hi rājā paridevayanti /  
 ekaśca me putra priyamanāpaḥ grasta kaniṣṭho vanarākṣasena // 19.67 //
@@ -2074,22 +2079,22 @@ iti śrīsuvarṇaprabhāsottamasūtrendrarāje vyāghrīparivarto nāmonaviṃ�
 
 // Sarvatathāgatastavaparivartaḥ //
 
-atha khalu tānyanekāni bodhisattvaśatasahasrāṇi yena suvarṇaratnākaracchatrakūṭastathāgatastenopasaṃkrāntāḥ / upasaṃkramya tasya suvarṇaratnākaracchatrakūṭasya tathāgarasya pādau śirasā banditvaikānte sthitāni kṛtāñ alibhūtāni taṃ suvarṇaratnākaracchatrakūṭaṃ tathāgatamabhiṣṭavitsuḥ //
+atha khalu tānyanekāni bodhisattvaśatasahasrāṇi yena suvarṇaratnākaracchatrakūṭastathāgatastenopasaṃkrāntāḥ / upasaṃkramya tasya suvarṇaratnākaracchatrakūṭasya tathāgarasya pādau śirasā banditvaikānte sthitāni kṛtāñjalibhūtāni taṃ suvarṇaratnākaracchatrakūṭaṃ tathāgatamabhiṣṭavitsuḥ //
 
-suvarṇavarṇo inatyaktakāya suvarṇavarṇo vyavabhāsitāṅga /  
+suvarṇavarṇo jinatyaktakāya suvarṇavarṇo vyavabhāsitāṅga /  
 suvarṇavarṇo girivā munīndra suvarṇavarṇo munipuṇḍarīka // 20.1 //
 
-sulakṣaṇairlakṣaṇa bhuṣitāṅgaṃ suvicitravyañ anavicitritāṅga /  
-suvirā itaṃ kāñcanasuprabhāsaṃ sunirmalaṃ saumyamivācalendrama // 20.2 //
+sulakṣaṇairlakṣaṇa bhuṣitāṅgaṃ suvicitravyañjanavicitritāṅga /  
+suvirājitaṃ kāñcanasuprabhāsaṃ sunirmalaṃ saumyamivācalendrama // 20.2 //
 
-brahmeśvaraṃ susvarabrahmaghoṣaṃ siṃheśvaraṃ gar itameghaghoṣam /  
-ṣaṣṭayaṅgavaccātasvaranirmaleśvaraṃ mayūrakalaviṅkarutasvarā itam // 20.3 //
+brahmeśvaraṃ susvarabrahmaghoṣaṃ siṃheśvaraṃ garjitameghaghoṣam /  
+ṣaṣṭayaṅgavaccātasvaranirmaleśvaraṃ mayūrakalaviṅkarutasvarājitam // 20.3 //
 
-sunirmalaṃ suvimalate asuprabhaṃ puṇyaṃ śatalakṣaṇasamalaṃkṛtaṃ inam /  
-suvimalasunirmalasāgaraṃ inaṃ sumerusarvasugaṇācitaṃ inam // 20.4 //
+sunirmalaṃ suvimalatejasuprabhaṃ puṇyaṃ śatalakṣaṇasamalaṃkṛtaṃ jinam /  
+suvimalasunirmalasāgaraṃ jinaṃ sumerusarvasugaṇācitaṃ jinam // 20.4 //
 
 paramasattvahitānukampanaṃ paramaṃ lokeṣu sukhasya dāyakam /  
-paramārthasya sudeśakaṃ inaṃ parinirvāṇasukhapradeśakam // 20.5 //
+paramārthasya sudeśakaṃ jinaṃ parinirvāṇasukhapradeśakam // 20.5 //
 
 amṛtasya sukhasya dāyakaṃ maitrībalavīrya upāyavantam /  
 na śakyaṃ sataguravasamudrasāgarabahukalpasahasrakoṭibhirekaikaṃ tava prakāśitum // 20.6 //
@@ -2097,35 +2102,36 @@ na śakyaṃ sataguravasamudrasāgarabahukalpasahasrakoṭibhirekaikaṃ tava pr
 etatsaṃkṣiptaṃ mayā prakāśitaṃ kiṃ cidguṇabinduguṇārṇavodbhavam /  
 yacca samupacitapuṇyasaṃcayaṃ tena sattvaḥ prāpnyatu bodhimuttamām // 20.7 //
 
-atha khalu ruciraketubodhisattva utthāyāsanādekāṃsamuttarāsaṅgaṃ prāvaritvā dakṣiṃṇa ānu maṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃstenāñ aliṃ praṇamayitvā tasyāṃ velāyāmimābhirgāthābhiramyastāvīt /
+atha khalu ruciraketubodhisattva utthāyāsanādekāṃsamuttarāsaṅgaṃ prāvaritvā dakṣiṃṇa jānu maṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃstenāñjaliṃ praṇamayitvā tasyāṃ velāyāmimābhirgāthābhiramyastāvīt /
 
 sa tvaṃ munīndra śatapuṇyalakṣaṇa sahasraśrīcāruguṇairalaṃkṛtam /  
 udāravarṇavarasaumyadarśana sahasraraśmiriva prasūyate // 20.8 //
 
-anekaraśmi valanākulaprabhaṃ vicitraratnākularatnasaṃnibha /  
+anekaraśmijvalanākulaprabhaṃ vicitraratnākularatnasaṃnibha /  
 nīlāvadātāpyavakāñcanābhaṃ vaiḍūryatāmrāraṇasphaṭikābham // 20.9 //
 
-na bhāsate va ramivendraparvatān prabhāvilāsābhiranantakoṭibhiḥ /  
+na bhāsate vajramivendraparvatān prabhāvilāsābhiranantakoṭibhiḥ /  
 prasīda me sendrapracaṇḍabhānunā pratapyase sattvasukhācarairiti // 20.10 //
 
-prasannavarṇendriyacārudarśana ātaptarūpa anakāntarūpa /  
-apūrvavarṇo vira o virā ase yathaiva muktaṃ bhramarākulaprabham // 20.11 //
+prasannavarṇendriyacārudarśana ātaptarūpa janakāntarūpa /  
+apūrvavarṇo virajo virājase yathaiva muktaṃ bhramarākulaprabham // 20.11 //
 
 viśuddhakāruṇyaguṇairalaṃkṛtaṃ samānamaitrībalapuṇyasaṃcitam /  
-vicitrapūrṇairanuvyañ anārcitaṃ samādhibodhyaṅgaguṇairalaṃkṛtam // 20.12 //
+vicitrapūrṇairanuvyañjanārcitaṃ samādhibodhyaṅgaguṇairalaṃkṛtam // 20.12 //
 
 tvayā hi prahlādakarī sukhaṃkarī śubhākaraṃ sarvasukhākarāgamam /  
 vicitragambhīraguṇairalaṃkṛtaṃ virocase kṣetrasahasrakoṭiṣu // 20.13 //
 
-virā ase tvaṃ dyumaṇīrivāṃśubhiḥ yatho valaṃ tvaṃ gagaṇe 'rkamaṇḍalam /  
+virājase tvaṃ dyumaṇīrivāṃśubhiḥ yathojjvalaṃ tvaṃ gagaṇe 'rkamaṇḍalam /  
 meruryathā sarvaguṇairupetaḥ saṃdṛśyase sarvatrilokadhātuṣu // 20.14 //
 
-gokṣīraśaṅkhakumudendusaṃnibhaḥ tuṣārapadmābhasupāṇḍura prabhaḥ dantāvaliste mukhato virā ate sadrā ahaṃsairiva cāntarīkṣam // 20.15 //
+gokṣīraśaṅkhakumudendusaṃnibhaḥ tuṣārapadmābhasupāṇḍura prabhaḥ  
+dantāvaliste mukhato virājate sadrājahaṃsairiva cāntarīkṣam // 20.15 //
 
 tvatsaumyavakrendumukhāntare sthitaṃ pradakṣiṇāvarta sukuṇḍalīnam /  
 vaiḍūryavarṇaimaṇitorṇaraśmibhirvirocate sūrya ivāntarīkṣe // 20.16 //
 
-iti śrīsuvarṇaprabhāsottamasūtrendrarā e sarvatathāgatastavaparivarto nāma viṃśatitamaḥ //
+iti śrīsuvarṇaprabhāsottamasūtrendrarāje sarvatathāgatastavaparivarto nāma viṃśatitamaḥ //
 
 // Nigamanaparivartaḥ //
 
@@ -2134,29 +2140,29 @@ atha khalu bodhisattvasaṃmuccayā nāma kuladevatā hṛṣṭatuṣṭā tasy
 namo 'stu buddhāya suviśuddhabodhaye viśuddhadharmā pratibhāmubuddhaye /  
 saddharmapuṇyopagatānubuddhaye bhavāgraśūnyāya viśuddhabuddhaye // 21.1 //
 
-aho aho buddhamanakṣate asaṃ aho aho sāgaramerutulyam /  
+aho aho buddhamanakṣatejasaṃ aho aho sāgaramerutulyam /  
 aho aho buddhamanantagocaraṃ audumbaraṃ puṣpamivātidurlabham // 21.2 //
 
 aho aho kāruṇikastathāgataḥ śākyakulaketunarendrasūryaḥ /  
 yena dṛśaṃ bhāṣita sūtramuttamaṃ sarveṣu sattvāmanugrahārtham // 21.3 //
 
 śānteśvaraḥ śākyamunistathāgataḥ sattvottamaḥ śāntapure praviṣṭaḥ /  
-gambhīraśāstā vira ā samādhiḥ yadanupraviṣṭo inabuddhagocare // 21.4 //
+gambhīraśāstā virajā samādhiḥ yadanupraviṣṭo jinabuddhagocare // 21.4 //
 
 śūnyāśca kāyāstatha śrāvakāṇāṃ vihāraśūnyā dvipadottamānām /  
-te sarvadharmāḥ prakṛtyā ca śūnyāḥ sattvāpi śūnyātma na ātu vidyate // 21.5 //
+te sarvadharmāḥ prakṛtyā ca śūnyāḥ sattvāpi śūnyātma na jātu vidyate // 21.5 //
 
-nityaṃ ca nityaṃ ca ina smarāmi nityaṃ ca śocāmi inasya darśanam /  
+nityaṃ ca nityaṃ ca jina smarāmi nityaṃ ca śocāmi jinasya darśanam /  
 satataṃ ca nityaṃ praṇidhiṃ karomi saṃbuddha sūryasya ca darśanārtham // 21.6 //
 
-sthāpyeha nityaṃ dharaṇīṣu ānu atiśokatapto 'smi inasya darśane /  
+sthāpyeha nityaṃ dharaṇīṣu jānu atiśokatapto 'smi jinasya darśane /  
 rodimi kāruṇyavināyakatvaṃ abhisaṃtṛṣṇāsmi sugatasya darśane // 21.7 //
 
-śokāgninā pra valito 'smi samanta nityaṃ dadāhi me darśanatoya śītalam /  
+śokāgninā prajvalito 'smi samanta nityaṃ dadāhi me darśanatoya śītalam /  
 sattvāḥ satṛṣṇāstava rūpadarśane prahlādayenmāṃ karuṇodakena // 21.8 //
 
 kāruṇyabhāvaṃ kuru mahya nāyaka dadāhi me darśana saumyarūpaṃ /  
-tvayā hi trātā agadeva deśitaḥ śūnyāśca kāyastatha śrāvakāṇām // 21.9 //
+tvayā hi trātā jagadeva deśitaḥ śūnyāśca kāyastatha śrāvakāṇām // 21.9 //
 
 ākāśatulyā gagaṇasvabhāvā māyāmarīcyudakacandrakalpā /  
 sarve ca sattvāḥ supina svabhāvā mahāntaśūnyāḥ svaya nāyakasya // 21.10 //
@@ -2165,6 +2171,6 @@ atha bhagavānāsanādutthāya brahmasvareṇāvocat / sādhu sādhu te kuladeva
 
 idamavocadbhagavānāttamanāste bodhisattvā bodhisattvasamuccayākuladevatāsarasvatīmahādevīpramukhā sā ca sarvāvatī parṣatsadevamānuṣāsuragaruḍakiṃnaramahoragādipramukhā bhagavato bhāṣitamabhyanandanniti //
 
-iti śrīsuvarṇaprabhāsottamasūtrendrarā e nigamanaparivarto nāmaikaviṃśatitamaḥ //
+iti śrīsuvarṇaprabhāsottamasūtrendrarāje nigamanaparivarto nāmaikaviṃśatitamaḥ //
 
 ityāryaśrīsuvarṇaprabhāsottamasūtrendrarājaḥ parisamāptaḥ //

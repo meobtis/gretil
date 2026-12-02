@@ -178,7 +178,8 @@ yat ke cid eva puruṣāḥ śriyam udvahanti puṇyasya pūrvacaritasya kṛtaj
 āyuḥ sudīrghaṃ sukule ca janma kāntaṃ vapur vyādhibhayaṃ na cāsti /  
 dhanaṃ prabhūtaṃ parivārasaṃpad bhavanti puṇyasya mahāvipākāḥ // 37 //
 
-yac cakravartī pravarais tu ratnaiḥ sahasraputraiś ca samanvito 'pi samudrasīmāṃ bubhuje dharitrīṃ tat puṇyaratnasya phalaṃ viśālam // 38 //
+yac cakravartī pravarais tu ratnaiḥ sahasraputraiś ca samanvito 'pi  
+samudrasīmāṃ bubhuje dharitrīṃ tat puṇyaratnasya phalaṃ viśālam // 38 //
 
 vicitrapadmāsanamadhyasaṃsthitaḥ surāsurendrādinamaskṛtaḥ sadā /  
 yad brahmalokaṃ tv abhibhūya tejasā brahmā sadā bhāti tad eva puṇyataḥ // 39 //

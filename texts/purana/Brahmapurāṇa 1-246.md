@@ -8,8 +8,8 @@ language: sa
 gretil_id: sa_brahmapurANa-1-246
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmapurANa-1-246.xml
 contributors:
-- 'data entry: Peter Schreiner'
-- 'contribution to GRETIL: Peter Schreiner'
+- 'data entry: Peter Schreiner, Renate Söhnen-Thieme'
+- 'contribution to GRETIL: Peter Schreiner, Renate Söhnen-Thieme'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -13194,7 +13194,7 @@ oṃ namo nārāyaṇāya namaḥ || 61.24 ||
 sthāpanamantraḥ:
 
 karṇikāyāṃ supīṭhe 'tra padmakalpitam āsanam  
-sarvasattvahitārthāya tiṣṭha tvaṃ madhusūdana //
+sarvasattvahitārthāya tiṣṭha tvaṃ madhusūdana // 61.25 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.25 ||
 
@@ -13203,56 +13203,56 @@ arghamantraḥ: oṃ trailokyapatīnāṃ pataye devadevāya hṛṣīkeśāya v
 pādyamantraḥ:
 
 oṃ pādyaṃ pādayor deva padmanābha sanātana  
-viṣṇo kamalapattrākṣa gṛhāṇa madhusūdana //
+viṣṇo kamalapattrākṣa gṛhāṇa madhusūdana // 61.27 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.27 ||
 
 madhuparkamantraḥ:
 
 madhuparkaṃ mahādeva brahmādyaiḥ kalpitaṃ tava  
-mayā niveditaṃ bhaktyā gṛhāṇa puruṣottama //
+mayā niveditaṃ bhaktyā gṛhāṇa puruṣottama // 61.28 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.28 ||
 
 ācamanīyamantraḥ
 
 mandākinyāḥ sitaṃ vāri sarvapāpaharaṃ śivam  
-gṛhāṇācamanīyaṃ tvaṃ mayā bhaktyā niveditam //
+gṛhāṇācamanīyaṃ tvaṃ mayā bhaktyā niveditam // 61.29 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.29 ||
 
 snānamantraḥ
 
 tvam āpaḥ pṛthivī caiva jyotis tvaṃ vāyur eva ca  
-lokeśa vṛttimātreṇa vāriṇā snāpayāmy aham //
+lokeśa vṛttimātreṇa vāriṇā snāpayāmy aham // 61.30 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.30 ||
 
 vastramantraḥ
 
 devatattvasamāyukta yajñavarṇasamanvita  
-svarṇavarṇaprabhe deva vāsasī tava keśava //
+svarṇavarṇaprabhe deva vāsasī tava keśava // 61.31 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.31 ||
 
 vilepanamantraḥ
 
 śarīraṃ te na jānāmi ceṣṭāṃ caiva ca keśava  
-mayā nivedito gandhaḥ pratigṛhya vilipyatām //
+mayā nivedito gandhaḥ pratigṛhya vilipyatām // 61.32 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.32 ||
 
 upavītamantraḥ
 
 ṛgyajuḥsāmamantreṇa trivṛtaṃ padmayoninā  
-sāvitrīgranthisaṃyuktam upavītaṃ tavārpaye //
+sāvitrīgranthisaṃyuktam upavītaṃ tavārpaye // 61.33 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.33 ||
 
 alaṃkāramantraḥ
 
 divyaratnasamāyukta vahnibhānusamaprabha  
-gātrāṇi tava śobhantu sālaṃkārāṇi mādhava //
+gātrāṇi tava śobhantu sālaṃkārāṇi mādhava // 61.34 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.34 ||
 
@@ -13261,21 +13261,21 @@ oṃ nama iti pratyakṣaraṃ samastena mūlamantreṇa vā pūjayet || 61.35 |
 dhūpamantraḥ
 
 vanaspatiraso divyo gandhāḍhyaḥ surabhiś ca te  
-mayā nivedito bhaktyā dhūpo 'yaṃ pratigṛhyatām //
+mayā nivedito bhaktyā dhūpo 'yaṃ pratigṛhyatām // 61.36 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.36 ||
 
 dīpamantraḥ
 
 sūryacandrasamo jyotir vidyudagnyos tathaiva ca  
-tvam eva jyotiṣāṃ deva dīpo 'yaṃ pratigṛhyatām //
+tvam eva jyotiṣāṃ deva dīpo 'yaṃ pratigṛhyatām // 61.37 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.37 ||
 
 naivedyamantraḥ
 
 annaṃ caturvidhaṃ caiva rasaiḥ ṣaḍbhiḥ samanvitam  
-mayā niveditaṃ bhaktyā naivedyaṃ tava keśava //
+mayā niveditaṃ bhaktyā naivedyaṃ tava keśava // 61.38 //
 
 oṃ namo nārāyaṇāya namaḥ || 61.38 ||
 

@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_zayanAsanavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zayanAsanavastu.xml
 source_edition: 'R. Gnoli: The Gilgit Manuscript of the Śayanāsanavastu and the Adhikaraṇavastu, Being the 15th and 16th Sections of the Vinaya of the Mūlasarvāstivādin, Roma 1978 (Serie Orientale Roma, 50)'
+content_note: Pairs of the letter ḥ around a word or passage (ḥkati … ḥ) stand in GRETIL's file for editorial marks that were damaged there; they are left as they are.
 contributors:
 - 'data entry: Seishi Karashima'
 - 'contribution to GRETIL: Seishi Karashima'

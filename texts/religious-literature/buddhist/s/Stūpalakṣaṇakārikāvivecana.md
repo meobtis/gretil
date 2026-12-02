@@ -24,13 +24,14 @@ Stūpa-lakṣaṇa-kārikā-vivecanaṃ including prakīrṇaka-caitya-lakṣa�
 
 Ārya-Lokottaravādino yat kṛtir Ācārya-bhadravyūhasya
 
-**Slkv p. 208** siddhaṃ namo buddhāya ||
+siddhaṃ namo buddhāya ||
 
 Slkv §1  
 prakīrṇakavinaye proktaṃ yal lokottaravādināṃ |  
 yac cānyeṣāṃ nikāyānāṃ sūtrādau stūpalakṣaṇaṃ || 1 ||
 
-darśitaṃ lokanāthena stokaṃ stokaṃ kvacit kvacit | **Slkv p. 209** sarvan tan se*tum ive*ha bhadravyūhena kathyate || 2 ||
+darśitaṃ lokanāthena stokaṃ stokaṃ kvacit kvacit |  
+sarvan tan se*tum ive*ha bhadravyūhena kathyate || 2 ||
 
 abhigamye bhuvo bhāge vāstuśuddhe 'pratiṣṭhite |  
 na khabaddhaunnate snigdhe sthāne śucini kārayet || 3 ||
@@ -67,10 +68,7 @@ adho vedyā vistāras tad vedikāyā hrasve kṛtam | ... [15] (§18.6b.7).
 unnāmena tathā kuryād ity ādi | [16] (§19.7a.l).  
 tisro vedyaḥ jaṃghāvedikādyāḥ ity ādhyāhāryaṃ | [17] (§19.7a.2).  
 na nirgacchet yathābiṃbam ity ādi | [18] (§19.7a2-3).  
-karaṇḍake hy udgatety ādi | [19] (§20.7a.4).
-
-**Slkv p. 210**
-
+karaṇḍake hy udgatety ādi | [19] (§20.7a.4).  
 karaṇḍaś ca tatas tūrikām iti | [20] (§21.7a.7).  
 aṇḍakaṃ vaṭayitavyam iti | [21] (§22.7b.l).  
 tasyādho bāhyakoṣṭhasyeti | [22] (§23.7b.2).  
@@ -99,7 +97,6 @@ Slkv §3
 5\. vaiśāradyāni stambhāḥ  
 6\. smṛtyupasthānāni adharā vedī  
 7\. samyakprahāṇāni dvitīyā vedī  
-**Slkv p. 211**  
 8\. ṛddhipādās tṛtīyā vedī  
 9\. śraddhādīni paṃcendriyāni caturthī jaṃghāvedī  
 10\. śraddhādīni pañcabalāni kaṇṭhakaṃ  
@@ -107,15 +104,13 @@ Slkv §3
 12\. anāsravāḥ prathamadhyānabhūmijā prasrabdhisaṃbodhyaṅgaṃ kaṇṭhakaṃ  
 13\. dvitīyatṛtīyadhyānabhūmijā prītiprīti saṃbodhyaṅgaṃ kaṇṭhakavalayaṃ valitakaṃ  
 14\. anāgamyacaturthadhyānādibhūmijā upekṣāvedanā-upekṣāsaṃbodhyaṅgaṃ harmikā  
-15\. smṛtidharmapravicayavīryasamādhisaṃbodhyaṅgāni catvāro lokapālāḥ  
-**Slkv p. 212**
+15\. smṛtidharmapravicayavīryasamādhisaṃbodhyaṅgāni catvāro lokapālāḥ
 
 16\. āryāṣṭāṅgo mārgo yaṣṭiḥ  
 17\. kṣīṇāsravabalāni trīṇi cāvenikāni smṛtyupasthānāni trayodaśa cchatravalyāḥ  
 18\. uṣṇīṣo mahākaruṇāviśuddhiḥ (Bénisti: tad upari anuttaramahākaruṇāviśuddhyā uṣṇīṣaṃ ||)
 
 19\. vimalā nirvāṇadhātuḥ sitātapatrā  
-**Slkv p. 213**  
 20\. saṃvṛttisatyaṃ paramārthasatyaṃ candrasūryau  
 21\. āryaratnam idaṃ gāthādvayam satvaviṣayātmagataṃ ghaṇṭādvayaṃ  
 22\. sarvākārajñātājñānaṃ cchatraṃ  
@@ -125,8 +120,6 @@ Slkv §3
 prakīrṇakacaityalakṣanaṃ samāptam ||
 
 || āryalokottaravādino yat kṛtir ācārya bhadravyūhasya |
-
-**Slkv p. 214**
 
 Slkv §4  
 nirjitāśeṣadoṣagaṃ guṇotvākaparāgatāḥ |  
@@ -142,7 +135,7 @@ Slkv §5 prakīrṇam ity ādi | iṣṭadevatāyā namaskāraḥ sadācārānuv
 
 Slkv §6 prakīrṇake hi yad viṃśatisahasrāyuṣiprajāyāṃ bhagavataḥ kāśyapasya kṛkina rājñā stūpaḥ kṛtaḥ yojanam uccatvena yojanaṃ pariṇāhena ardhayojana pratisareṇa krośamātrikayā vedikayā | tāmraloharaitikāya hastacāraṇāya tam upadarśayitvoktaṃ | sthale pradeśe stūpaṃ kartavyaṃ kārayatā prācīran ty evaṃ kartavyaṃ.
 
-Slkv §7 athāṅgana (MS: athāṅgaṇa) vedī jaṃghā puṣpagrahaṇīyaṃ | ā yakā aṇḍakaṃ kaṇṭhakaṃ kaṇṭhikā harmikā cchatrāvalī cchatraṃ ghaṇṭā dhvajaḥ patākā stūpagṛha āgama puṣkiriṇī prākāra coktaṃ | puna prakīrṇasaṃbandhe nedam uktaṃ | cakravartibhūtena mayā yojanam uccaṃ yojanābhiveṣañ ca stūpaṃ kṛtam **Slkv p. 215** iti | tad anyeṣāṃ nikāyānām iti sarvāstivādināṃ stūpakalpanāsūtre kṣudrake coktaṃ |
+Slkv §7 athāṅgana (MS: athāṅgaṇa) vedī jaṃghā puṣpagrahaṇīyaṃ | ā yakā aṇḍakaṃ kaṇṭhakaṃ kaṇṭhikā harmikā cchatrāvalī cchatraṃ ghaṇṭā dhvajaḥ patākā stūpagṛha āgama puṣkiriṇī prākāra coktaṃ | puna prakīrṇasaṃbandhe nedam uktaṃ | cakravartibhūtena mayā yojanam uccaṃ yojanābhiveṣañ ca stūpaṃ kṛtam  iti | tad anyeṣāṃ nikāyānām iti sarvāstivādināṃ stūpakalpanāsūtre kṣudrake coktaṃ |
 
 Slkv §8 sagṛhastūpaḥ stambhaś catasraḥ pariṣaṇṇāḥ stambha sopāna lokapālā sthā sacandrasitāmbaraḥ patākā makaradhvajādayaḥ coktāḥ |
 
@@ -152,7 +145,7 @@ Slkv §10 abhigamya iti | abhigamye praśaste bahujanopasaṃkramaṇīye na vā
 
 Slkv §11 evam ihāpi pariṇāhaśabdena maṇḍalanābheś caturdiśaṃ | cakrāranyāyena madhyasūtraparikṣepaḥ paribandho 'bhiproktaḥ | caturthī pi kalaśādisthasaṃsthāneṣu tan mātraṃ pṛthutvasyāvyabhicārāt | kiṃ saṃbandhinā pariṇāhena kumbhasya kumbhuḥ karaṇḍaka tasya pariṇāhena stūpa dairgheṇeṣṭam ity arthaḥ | uktaṃ hi prakīrṇavinaye yojanam uccatvena yojanaṃ pariṇāheneti | caturasrā bhaven nemir ity ādi | caturasrā catuṣkoṇabhūmyāṃ kumbhaḥ karaṇḍaḥ maṇḍalānurūpyena nemivistāro bhavatīty arthaḥ |
 
-Slkv §12 atra prakīrṇe coktaṃ | eṣa kaścit stūpaṃ kārayatā prācīrāntāt tāvat kārayitavyeti tad anukramārthaṃ cātra caturasrake maṇḍalasūtrapātād bāhyābāhyato madhyakoṣṭhaparikṣepo 'bhyantarataś ca | ekāsītikoṣṭhakanyāye sa vijñeyāṃ | **Slkv p. 216** tato 'bhyantare ca nemibhittivistārārdhena draṣṭavyam iti | karaṇḍakasyāṣṭabhāgenety adi kumbhapariṇāhāṣṭamāṃsenādhastān nemyā nimarjanaṃ | udakodbhedaṃ vā yāvad āśuddher vā bhuvaḥ pṛthivyāḥ smṛtam ity arthaḥ | aṣṭabhāgonnatam ity ādi nemimānād aṣṭamāṃsam ādāya tenājitam unnataṃ kāryam ity arthaḥ |
+Slkv §12 atra prakīrṇe coktaṃ | eṣa kaścit stūpaṃ kārayatā prācīrāntāt tāvat kārayitavyeti tad anukramārthaṃ cātra caturasrake maṇḍalasūtrapātād bāhyābāhyato madhyakoṣṭhaparikṣepo 'bhyantarataś ca | ekāsītikoṣṭhakanyāye sa vijñeyāṃ |  tato 'bhyantare ca nemibhittivistārārdhena draṣṭavyam iti | karaṇḍakasyāṣṭabhāgenety adi kumbhapariṇāhāṣṭamāṃsenādhastān nemyā nimarjanaṃ | udakodbhedaṃ vā yāvad āśuddher vā bhuvaḥ pṛthivyāḥ smṛtam ity arthaḥ | aṣṭabhāgonnatam ity ādi nemimānād aṣṭamāṃsam ādāya tenājitam unnataṃ kāryam ity arthaḥ |
 
 Slkv §13 yataḥ prakīrṇake h'; uktaṃ | aṃgana na khasthala kāryam iti | vistāratas tv ayā vedikād bahiḥ kumbhapariṇāhapādenaiṣṭaṃ | catur asrikā medhī vedī jaṃghāpuṭāvedī kartavyeti |
 
@@ -160,9 +153,9 @@ Slkv §14 sarvāstivādakānām āgameṣūktaṃ | catasra pariṣaṇṇāḥ 
 
 Slkv §15 katamaḥ saṃsthānābhisaṃbandhaḥ kriyate | tad āha ca catuṣkonāṣṭakoṇā vā athavā parimaṇḍaleti | sarvā gṛh'; ekasaṃyuktān ity ādinā | āyakapuṣpagrahāṇy āpekṣatāṃ | caturthī jaṃghāvedikāt kuryād ity artha | yataḥ prakīrṇake uktaṃ | caturdikṣu āyakāḥ kartavyāḥ | ayam eṣu buddhavigrahāḥ sthāpayitavyā | puṣpagrahaṇī kartavyeti | tatrāyakaśabdena pratipālakam ucyate | puṣpagrahaṇīśabdena na ca vedikābāhyata samantato vāpya paṃktyākāreṇa nānāsaṃsthānagṛhadvāramātre pūrvajātakapratimāṇāṃ racaneti ||
 
-Slkv §16 adhaś catuskoṇake bhāgety ādi | harmikām upādāya yo 'dhaś caturthako **Slkv p. 217** bāhyakoṣṭhāṃśas tatra dhānyarāśikṛtaḥ | sarveṇaiva caturthakena | tribhi pādaiḥ pātrākṛti | dvābhyāṃ pādābhyāṃ khagaṇḍākṛteḥ | pādaikena kalaśākārasyeti | madhyakoṣṭhapramāṇam iti madhyakoṣṭhapramāṇādya pramāṇagatenety ādi | etad uktaṃ bhavati | tatrāpi bhāgavibhāgena dhānyarāśy ākṛteḥ || madhyakoṣṭhapramāṇena tisro vedyaḥ kāryāḥ pariśiṣṭānāṃ tu yathā pratyanusāreneti | caturthī biṃbapaśyageti kumbhaparigrahānurodhenety arthaḥ | etad uktaṃ bhavati | adhaś caturthake bhāge kṛtānāṃ tisrāṇāṃ vedīnāṃ yāvantām apramāṇaṃ | caturthī jaṃghāvedī catuṣkoṣṭhāpi kumbhasaṃsthāneṣv ity arthaḥ | yathaḥ prakīrṇake uktaṃ | jaṃghāpuṭavedī kukṣitavyeti | jaṃghāyāḥ puṭavedī jaṃghāpuṭavedīti | jaṃghāsaṃbandhinī vā puṭāvedī kumbhasya padmavalitam ity arthaḥ |
+Slkv §16 adhaś catuskoṇake bhāgety ādi | harmikām upādāya yo 'dhaś caturthako  bāhyakoṣṭhāṃśas tatra dhānyarāśikṛtaḥ | sarveṇaiva caturthakena | tribhi pādaiḥ pātrākṛti | dvābhyāṃ pādābhyāṃ khagaṇḍākṛteḥ | pādaikena kalaśākārasyeti | madhyakoṣṭhapramāṇam iti madhyakoṣṭhapramāṇādya pramāṇagatenety ādi | etad uktaṃ bhavati | tatrāpi bhāgavibhāgena dhānyarāśy ākṛteḥ || madhyakoṣṭhapramāṇena tisro vedyaḥ kāryāḥ pariśiṣṭānāṃ tu yathā pratyanusāreneti | caturthī biṃbapaśyageti kumbhaparigrahānurodhenety arthaḥ | etad uktaṃ bhavati | adhaś caturthake bhāge kṛtānāṃ tisrāṇāṃ vedīnāṃ yāvantām apramāṇaṃ | caturthī jaṃghāvedī catuṣkoṣṭhāpi kumbhasaṃsthāneṣv ity arthaḥ | yathaḥ prakīrṇake uktaṃ | jaṃghāpuṭavedī kukṣitavyeti | jaṃghāyāḥ puṭavedī jaṃghāpuṭavedīti | jaṃghāsaṃbandhinī vā puṭāvedī kumbhasya padmavalitam ity arthaḥ |
 
-Slkv §17 bāhyakoṣṭhaṣaḍāyāmety ādi | ṣaṇṇāṃ bāhyakoṣṭhānāṃ yo vistāras tad āyāmānāṃ tad dairghyām adhovedī kuryāt | atha bāhyakoṣṭhena vedikā ukteti ṣaṭsaṃkhyaparicchinna-āyāmo yasyā vedyaḥ sābāhyakoṣṭha ṣaḍāyāmamātrām adhovedīṃ kalpayet | yataḥ prakīrṇake yojanam uccasya krośamātrāvedīm ukteti | tad anyānukramakṣīṇām iti | adhovedyāyāmād upari vartinyaḥ tisro vedyaḥ | tāny anukrameṇa madhyakoṣṭhapramāṇena kuryāt | athavā catasraḥ pariṣaṇṇāḥ kartavyā iti vacanāt || merupariṣaṇḍavat | ardhardhonna*ti* **Slkv p. 218** kṣīṇañ ca kalpayet | evaṃ tāvad bhūṅ gata stūpam ākhyāyādhunā bhūmimarjane stūpaṃ kṛtaṃ | bhuvas tu kalpanācalād evety arthaḥ | sthairyapuṣṭikaraṃ kila bhavatīti | ato bhūmyā nimarjanena kāraṇāyāyan darśayann āha | vetsyādiśu samaṃ | idan tu nimarjane nimarjanārthaṃ bhūmau stūpasya bhavatu unmānato kṣayo vedikānāṃ vistāras tu kim arthaṃ | stūpasyoccatvena samīkaraṇārthaṃ | yata stūpāyāmatulyo hy adho vedyā vistāra iṣyate |
+Slkv §17 bāhyakoṣṭhaṣaḍāyāmety ādi | ṣaṇṇāṃ bāhyakoṣṭhānāṃ yo vistāras tad āyāmānāṃ tad dairghyām adhovedī kuryāt | atha bāhyakoṣṭhena vedikā ukteti ṣaṭsaṃkhyaparicchinna-āyāmo yasyā vedyaḥ sābāhyakoṣṭha ṣaḍāyāmamātrām adhovedīṃ kalpayet | yataḥ prakīrṇake yojanam uccasya krośamātrāvedīm ukteti | tad anyānukramakṣīṇām iti | adhovedyāyāmād upari vartinyaḥ tisro vedyaḥ | tāny anukrameṇa madhyakoṣṭhapramāṇena kuryāt | athavā catasraḥ pariṣaṇṇāḥ kartavyā iti vacanāt || merupariṣaṇḍavat | ardhardhonna*ti*  kṣīṇañ ca kalpayet | evaṃ tāvad bhūṅ gata stūpam ākhyāyādhunā bhūmimarjane stūpaṃ kṛtaṃ | bhuvas tu kalpanācalād evety arthaḥ | sthairyapuṣṭikaraṃ kila bhavatīti | ato bhūmyā nimarjanena kāraṇāyāyan darśayann āha | vetsyādiśu samaṃ | idan tu nimarjane nimarjanārthaṃ bhūmau stūpasya bhavatu unmānato kṣayo vedikānāṃ vistāras tu kim arthaṃ | stūpasyoccatvena samīkaraṇārthaṃ | yata stūpāyāmatulyo hy adho vedyā vistāra iṣyate |
 
 Slkv §18 yathā hy uktaṃ mahāvastuni cakravartibhūtena mayā stūpo kṛto yojanoccatvena yojanam abhiniveśeneti | yatra hi yathā dhānyarāśyākṛteḥ kumbhasya yojanāni niveśya yojanābhiniveśo gamyate | tathā vedikāyā api tu kumbhapariṇāha pramāṇena stūpa uccābhipretaḥ | adhovedyā vistāras tad vedikāyā hrasve kṛtaṃ | kathaṃ pramāṇātikramaḥ | bhūvastukalpanābalān nemyāṅgaṇapramāṇasya pramāṇe 'ntaḥkaraṇād anatikramaḥ kalaśākṛteḥ | vedyunnāmasyālpatvāt nimarjanaṃm nākṣyaṃ |
 
@@ -170,7 +163,7 @@ Slkv §19 unnāmena tathā kuryād ity ādi | tad uktaṃ bhavati | harmikām up
 
 Slkv §20 udakogamanena kṛtāyāṃ nemyāṃ | alpayāṃ vātha vasatyāṃ nemitaḥ | karaṇḍaṃ yathā nādhaḥ pratiset tathordhvāṃ vedīm unnatāṃ kuryāt | yato 'dhaḥ praviṣṭo nādhāya kalpate || karaṇḍakehy udgatety ādi | prādhyānyena ūrdhvavartinyāś caturthyā jaṃghāvedyā hrāsonnāmakaraṇenaiva kumbhasyodgamam adhomarjanañ ca saṃpadyate |
 
-**Slkv p. 219** Slkv §21 vedītrayasya connāmahrāso yataḥ tasmān nām'; adhoṃgaṇe ca kumbhe hrasvāt tato kuryād ity arthaḥ | yas tu paścād vakṣati | kumbhasyodgamanaṃ tat kumbhasya dṛśyabhāgamātram apekṣati | yatas tatra paramārthato vedyā hrasyonnāmamātropalabhyate | na kumbhasyodgamanam adho nimarjanaṃ veti | karaṇḍaś ca tatas tūrikām iti jaṃghāpuṭāvedyā upari dhānyarāśy ādi saṃsthāne na kumbhaṃ vartulaṃ kuryāt || yataḥ prakīrṇe uktaṃ |
+Slkv §21 vedītrayasya connāmahrāso yataḥ tasmān nām'; adhoṃgaṇe ca kumbhe hrasvāt tato kuryād ity arthaḥ | yas tu paścād vakṣati | kumbhasyodgamanaṃ tat kumbhasya dṛśyabhāgamātram apekṣati | yatas tatra paramārthato vedyā hrasyonnāmamātropalabhyate | na kumbhasyodgamanam adho nimarjanaṃ veti | karaṇḍaś ca tatas tūrikām iti jaṃghāpuṭāvedyā upari dhānyarāśy ādi saṃsthāne na kumbhaṃ vartulaṃ kuryāt || yataḥ prakīrṇe uktaṃ |
 
 Slkv §22 aṇḍakaṃ vaṭayitavyam iti | navadhā vibhajitety ādi koṣṭhavibhāgakārikādvayaṃ sugamaṃ | bāhyakoṣṭhadvayonmānavedyāsanād udgato vartulārdhapauṣṭiko dhānyarāśisaṃsthāno na tu tribhāgocchritaḥ | śivasthalatvād iti ||
 
@@ -178,7 +171,7 @@ Slkv §23 tasyādho bāhyakoṣṭhasyety ādi | tasya vartulārdhāṃśyo yo b
 
 Slkv §24 na kevalaṃ bodhisatvānāṃ pratimā kumbhena kāryā kāṃcaneti buddhapratimā api | yataḥ prakīrṇake uktaṃ | lakṣam iti pratimālaṃkārair hi stūpam alaṃkartum iti | yatra hi pratimālaṃkārasyāpi pratiṣedhas tatra kathaṃ pratimāyā syāt | svayaṃ bhagavatā stūpapradakṣiṇī karuṇād iti ||
 
-Slkv §25 tad ūrdhvaṃ bāhyakoṣṭhasyety ādi bāhyakoṣṭhasya bhāgatyāgonnāmataś caturthārdhaparityāgaḥ parigrahaḥ śeṣapādatrayasya cch (?) id unnāmas **Slkv p. 220** tasya ṣaṭ kṛtvā ardhāṃśaṃ kumbhāntaḥ praviṣṭam āṃśadvayaṃ kaṇṭhakaṃ |
+Slkv §25 tad ūrdhvaṃ bāhyakoṣṭhasyety ādi bāhyakoṣṭhasya bhāgatyāgonnāmataś caturthārdhaparityāgaḥ parigrahaḥ śeṣapādatrayasya cch (?) id unnāmas  tasya ṣaṭ kṛtvā ardhāṃśaṃ kumbhāntaḥ praviṣṭam āṃśadvayaṃ kaṇṭhakaṃ |
 
 Slkv §26 ekam āṃśakaṃ kaṇṭhikāvalitakāṃ harmikā yathākramaṃ | ekādaśabhāgavṛdhyā ardhāṃśavistārato vā | bāhyakoṣṭhavistārā harmikā tasyādhaḥ svonmānena samantataḥ kaṇṭhakaṃ || kṣīṇāṃ kuryāt | yathā śobhānurūpato vā anyathā kalpayed iti | se sākārikā sugamā |
 

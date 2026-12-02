@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_viSNuzarman-paJcatantra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNuzarman-paJcatantra.xml
 author: Viṣṇuśarman
-source_edition: 'Ramchandra Jha, 6th edition, Varanasi : Chowkhamba Vidyabhavan, 1991. (Vidyabhavan Sanskrit Grantha Mala, 17) Also consulted: ed. by M.R. Kale. Delhi : Motilal Banarsidass, reprint. 1991.'
+source_edition: 'Ramchandra Jha, 6th edition, Varanasi: Chowkhamba Vidyabhavan, 1991. (Vidyabhavan Sanskrit Grantha Mala, 17) Also consulted: ed. by M.R. Kale. Delhi: Motilal Banarsidass, reprint. 1991.'
 contributors:
 - 'data entry: Jan Brzezinski'
 - 'contribution to GRETIL: Jan Brzezinski'
@@ -1262,7 +1262,7 @@ kaulika āha-subhage ! kiyan-mātrās tv ete tava pituḥ śatravaḥ | tad-viś
 
 atha gacchatā kālena sarva-deśaṃ śatrubhir udvāsya sa rājā prākāra-śeṣaḥ kṛtaḥ | tathāpi vāsudeva-rūpa-dharaṃ kaulikam ajānan rāja nityam eva viśeṣataḥ karpūrāguru-kastūrikādi-parimala-viśeṣān nānā-prakāra-vastra-puṣpa-bhakṣya-peyāṃś ca preṣayan duhitṛ-mukhena tam ūce-bhagavan, prabhāte nūnaṃ sthāna-bhaṅgo bhaviṣyati | yato yavasendhana-kṣayaḥ sañjātas tathā sarvo 'pi janaḥ prahārair jarjarita-dehaḥ saṃvṛtto yoddhum akṣamaḥ pracuro mṛtaś ca | tad evaṃ jñātvātra kāle yad ucitaṃ bhavati tad vidheyam iti |
 
-tac chrutvā kauliko 'py acintayat-sthāna-bhaṅge jāte mamānayā saha viyogo bhaviṣyati æ tasmād garuḍam āruhya sāyudham ātmānam ākāśe darśayāmi | kadācin māṃ vāsudevaṃ manyamānās te sāśaṅkā rājño yoddhṛbhir hanyate | uktaṃ ca-
+tac chrutvā kauliko 'py acintayat-sthāna-bhaṅge jāte mamānayā saha viyogo bhaviṣyati ' tasmād garuḍam āruhya sāyudham ātmānam ākāśe darśayāmi | kadācin māṃ vāsudevaṃ manyamānās te sāśaṅkā rājño yoddhṛbhir hanyate | uktaṃ ca-
 
 nirviṣeṇāpi sarpeṇa kartavyā mahatī phaṇā |  
 viṣaṃ bhavatu vā mābhūt phaṇāṭopo bhayaṅkaraḥ || 1.225 ||
@@ -1465,7 +1465,9 @@ jāta-mātraṃ na yaḥ śatruṃ rogaṃ ca praśamaṃ nayet | mahābalo 'pi 
 
 tathā ca-uttiṣṭhamānas tu paro nopekṣyaḥ pathyam icchatā | samau hi śiṣṭair āmnātau vartsyantāv āmayaḥ sa ca || 1.257 ||
 
-api ca-upekṣitaḥ kṣīṇa-balo 'pi śatruḥ pramāda-doṣāt puruṣair madāndhaiḥ | sādhyo 'pi bhūtvā prathamaṃ tato 'sāv asādhyatāṃ vyādhir iva prayāti || 1.258 ||
+api ca-upekṣitaḥ kṣīṇa-balo 'pi śatruḥ pramāda-doṣāt puruṣair madāndhaiḥ | sādhyo 'pi bhūtvā prathamaṃ tato 'sāv
+
+asādhyatāṃ vyādhir iva prayāti || 1.258 ||
 
 tathā ca-ātmanaḥ śaktim udvīkṣya manotsāhaṃ ca yo vrajet | bahūn hanti sa eko 'pi kṣatriyān bhārgavo yathā || 1.259 ||
 
@@ -1760,9 +1762,13 @@ evam abhidhāya satvaraṃ siṃham uddiśya prasthitaḥ | atha siṃham āsād
 
 atha siṃhas tasya tad dāruṇaṃ vacanam ākarṇya sa-kopam idam āha-dhik pāpādhama ! yady evaṃ bhūyo 'pi vadasi | tatas tvāṃ tat-kṣaṇam eva vadhiṣyāmi | tato mayā tasyābhayaṃ pradattam | tat kathaṃ vyāpādayāmi | uktaṃ ca-
 
-na go-pradānaṃ na mahī-pradānaṃ na cānna-dānaṃ hi tathā pradhānam | yathā vadantīha budhāḥ pradhānaṃ sarva-pradāneṣv abhaya-pradānam || 1.313 ||
+na go-pradānaṃ na mahī-pradānaṃ na cānna-dānaṃ hi tathā pradhānam | yathā vadantīha budhāḥ pradhānaṃ
 
-tac chrutvā śṛgāla āha-svāmin yady abhayapradānaṃ dattvā vadhaḥ kriyate tad eṣa doṣo bhavati | punar yadi devapādānāṃ bhaktyā sātmano jīvitavyaṃ prayacchati tan na doṣaḥ | tato yadi sa svayam evātmānaṃ vadhāya niyojayati tad vadhyo 'nyathāsmākaṃ madhyād ekatamo vadhya iti yato devapādāḥ pathyāśinaḥ kṣunnirodhād antyāṃ daśāṃ yāsyanti | tat kim etaiḥ prāṇair asmākaṃ ye svāmyarthe na yāsyanti | aparaṃ paścād apy asmābhir vahni-praveśaḥ kāryo yadi svāmi-pādānāṃ kiṃcid aniṣṭaṃ bhaviṣyati | uktaṃ ca-yasmin kule yaḥ puruṣaḥ pradhānaḥ sa sarva-yatnaiḥ parirakṣaṇīyaḥ | tasmin vinaṣṭe sva-kulaṃ vinaṣṭaṃ na nābhi-bhaṅge hy arakā vahanti || 1.314 ||
+sarva-pradāneṣv abhaya-pradānam || 1.313 ||
+
+tac chrutvā śṛgāla āha-svāmin yady abhayapradānaṃ dattvā vadhaḥ kriyate tad eṣa doṣo bhavati | punar yadi devapādānāṃ bhaktyā sātmano jīvitavyaṃ prayacchati tan na doṣaḥ | tato yadi sa svayam evātmānaṃ vadhāya niyojayati tad vadhyo 'nyathāsmākaṃ madhyād ekatamo vadhya iti yato devapādāḥ pathyāśinaḥ kṣunnirodhād antyāṃ daśāṃ yāsyanti | tat kim etaiḥ prāṇair asmākaṃ ye svāmyarthe na yāsyanti | aparaṃ paścād apy asmābhir vahni-praveśaḥ kāryo yadi svāmi-pādānāṃ kiṃcid aniṣṭaṃ bhaviṣyati | uktaṃ ca-yasmin kule yaḥ puruṣaḥ pradhānaḥ sa sarva-yatnaiḥ parirakṣaṇīyaḥ | tasmin vinaṣṭe sva-kulaṃ vinaṣṭaṃ
+
+na nābhi-bhaṅge hy arakā vahanti || 1.314 ||
 
 tad ākarṇya madotkaṭa āha-yady evaṃ tat kuruṣva yad rocate |
 
@@ -1786,7 +1792,7 @@ svāmy-āyattāḥ sadā prāṇā bhṛtyānām arjitā dhanaiḥ | yatas tato 
 
 atha tac chrutvā dvīpy āha-bhoḥ sādhūktaṃ bhavatā punar bhavān api svalpa-kāyaḥ sva-jātiś ca nakhāyudhatvād abhakṣya eva | uktaṃ ca-nābhakṣyaṃ bhakṣayet prājñaḥ prāṇaiḥ kaṇṭha-gatair api | viśeṣāt tad api stokaṃ loka-dvaya-vināśakam || 1.319 ||
 
-tad darśitaṃ tvayātmanaḥ kaulīnyam | atha vā sādhu cedam ucyate-etad-arthaṃ kulīnānāṃ nṛpāḥ kurvanti saṅgraham | ādi-madhyāvasāneṣu na te gacchanti vikriyām || 1.320 ||
+tad darśitaṃ tvayātmanaḥ kaulīnyam | atha vā sādhu cedam ucyate- etad-arthaṃ kulīnānāṃ nṛpāḥ kurvanti saṅgraham | ādi-madhyāvasāneṣu na te gacchanti vikriyām || 1.320 ||
 
 tad apasarāgrataḥ, yenāhaṃ svāminaṃ vijñāpayāmi | tathānuṣṭhite dvīpī praṇamya madotkaṭam āha-svāmin ! kriyatām adya mama prāṇaiḥ prāṇa-yātrā | dīyatām akṣayo vāsaḥ svarge | mama vistāryatāṃ kṣiti-tale prabhūtaṃ yaśaḥ | tan nātra vismayaḥ kāryaḥ | uktaṃ ca-mṛtānāṃ svāminaḥ kārye bhṛtyānām anuvartinām | bhavet svarge akṣayo vāsaḥ kīrtiś ca dharaṇī-tale || 1.321 ||
 
@@ -2232,7 +2238,7 @@ mūḍha-buddhir na bhakṣeta vane caturako yathā || 1.399 ||
 
 karaṭaka āha-katham etat ?
 
-sa āha-kathā 16 vajra-daṃṣṭra-nāma-siṃha-kathā
+sa āha- kathā 16 vajra-daṃṣṭra-nāma-siṃha-kathā
 
 asti kasmiṃścid vanoddeśe vajra-daṃṣṭro nāma siṃhaḥ | tasya caturaka-kravyamukha-nāmānau śṛgāla-vṛkau bhṛtya-bhūtau sadaivānugatau tatraiva vane prativasataḥ | athānya-dine siṃhena kadācid āsanna-prasavā prasava-vedanayā sva-yūthād bhraṣṭoṣṭry upaviṣṭā kasmiṃścid vana-gahane samāsāditā | atha tāṃ vyāpādya yāvad udaraṃ sphoṭayati, tāvaj jīvan laghu-dāseraka-śiśur niṣkrāntaḥ | siṃho 'pi dāserakyāḥ piśitena saparivāraḥ parāṃ tṛptim upāgataḥ | paraṃ snehād bāla-dāsekaṃ tyaktaṃ gṛham ānīyedam uvāca-bhadra, na te'sti mṛtyor bhayaṃ matto nānyasmād api | tataḥ svecchayātra vane bhrāmyatām iti | yatas te śaṅku-sadṛśau karṇau | tataḥ śaṅkukarṇo nāma bhaviṣyati |
 
@@ -2475,7 +2481,7 @@ sa āha-bho durātman ! mā maivaṃ vada | dharmabuddhiḥ khalv aham | naitac 
 mātṛvat para-dārāṇi para-dravyāṇi loṣṭavat |  
 ātmavat sarva-bhūtāni vīkṣante dharma-buddhayaḥ || 1.435 ||
 
-evaṃ dvāv api vivadamānau dharmādhikāriṇaṃ gatau ? procatuś ca parasparaṃ dūṣayantau | atha dharmādhikaraṇādhiṣṭhita-puruṣair divyārthaṃ yāvan niyojitau tāvat pāpabuddhir āha-aho na samyag-dṛṣṭo nyāyaḥ | uktaṃ ca-
+evaṃ dvāv api vivadamānau dharmādhikāriṇaṃ gatau ? procatuś ca parasparaṃ dūṣayantau | atha dharmādhikaraṇādhiṣṭhita-puruṣair divyārthaṃ yāvan niyojitau tāvat pāpabuddhir āha- aho na samyag-dṛṣṭo nyāyaḥ | uktaṃ ca-
 
 vivāde anviṣyate patraṃ tad-abhāve'pi sākṣiṇaḥ |  
 sākṣy abhāvāt tato divyaṃ pravadanti manīṣiṇaḥ || 1.436 ||
@@ -2493,7 +2499,9 @@ pāpabuddhir āha-tāta, asti tat-pradeśe mahā-śamī | tasyāṃ mahat koṭa
 
 tathānuṣṭhite pratyūṣe snātvā pāpabuddhiḥ dharmabuddhi-puraḥ-saro dharmādhikaraṇakaiḥ saha tāṃ śamīm abhyetya tāra-svareṇa provāca |
 
-ādityacandrāv anilo 'nalaś ca dyaur bhūmir āpo hṛdayaṃ yamaś ca | ahaś ca rātriś ca ubhe ca sandhye dharmo hi jānāti narasya vṛttam || 1.438 ||
+ādityacandrāv anilo 'nalaś ca dyaur bhūmir āpo hṛdayaṃ yamaś ca | ahaś ca rātriś ca ubhe ca sandhye
+
+dharmo hi jānāti narasya vṛttam || 1.438 ||
 
 bhagavati vana-devate ! āvayor madhye yaś caura tat kathayata |
 
@@ -2983,7 +2991,7 @@ evaṃ sa mūṣakas tad-upakāra-rañjitas tathā viśvasto yathā tasya pakṣ
 
 hiraṇyaka āha-bhadra kiṃ virakteḥ kāraṇam |
 
-sa āha-bhadra, śrūyatāṃ | atra deśe mahatyānāvṛṣṭyā durbhikṣaṃ sañjātam | durbhikṣatvāj jano bubhukṣā-pīḍitaḥ ko 'pi bali-mātram api na prayacchati | aparaṃ gṛhe gṛhe bubhukṣita-janair vihaṅgānāṃ bandhanāya pāśāḥ praguṇīkṛtāḥ santi | aham apy āyuḥ-śeṣatayā pāśena baddha uddharito 'smi | etad virakteḥ kāraṇam æ| tenāhaṃ videśaṃ calita iti bāṣpa-mokṣaṃ karomi |
+sa āha-bhadra, śrūyatāṃ | atra deśe mahatyānāvṛṣṭyā durbhikṣaṃ sañjātam | durbhikṣatvāj jano bubhukṣā-pīḍitaḥ ko 'pi bali-mātram api na prayacchati | aparaṃ gṛhe gṛhe bubhukṣita-janair vihaṅgānāṃ bandhanāya pāśāḥ praguṇīkṛtāḥ santi | aham apy āyuḥ-śeṣatayā pāśena baddha uddharito 'smi | etad virakteḥ kāraṇam '| tenāhaṃ videśaṃ calita iti bāṣpa-mokṣaṃ karomi |
 
 hiraṇyaka āha-atha bhavān kva prasthitaḥ ?
 
@@ -3138,7 +3146,7 @@ atitṛṣṇābhibhūtasya śikhā bhavati mastake || 2.80 ||
 
 brāhmaṇy āha-katham etat ?
 
-sa āha-kathā 3 śavara-śūkara-kathā
+sa āha- kathā 3 śavara-śūkara-kathā
 
 asti kasmiṃścid vanoddeśe kaścit pulindaḥ | sa ca pāparddhiṃ kartuṃ vanaṃ prati prasthitaḥ | atha tena prasarpatā mahān añjana-parvata-śikharākāraḥ kroḍaḥ samāsāditaḥ | taṃ dṛṣṭvā karṇāntākṛṣṭa-niśita-sāyakena samāhataḥ | tenāpi kopāviṣṭena cetasā bālendu-dyutinā daṃṣṭrāgreṇa pāṭitodaraḥ pulindo gatāsur bhūtale'patat |
 
@@ -3431,7 +3439,7 @@ araṇyaṃ mahadāsādya mūḍhaḥ somilako yathā || 2.127 ||
 
 hiraṇyaka āha--katham etat ?
 
-sa āha-kathā 5 somilaka-kathā
+sa āha- kathā 5 somilaka-kathā
 
 asti kasmiṃścid adhiṣṭhāne somilako nāma kauliko vasati sma | so 'neka-vidha-paṭṭa-racanārañjitāni pārthivocitāni sadaiva vastrāṇy utpādayati | paraṃ tasya cāneka-vidha-paṭṭa-racana-nipuṇasyāpi na bhojanācchādanābhyadhikaṃ katham apy artha-mātraṃ sampadyate | athānye tatra sāmānya-kaulikāḥ sthūla-vastra-sampādana-vijñānino mahardhi-sampannāḥ | tān avalokya sa sva-bhāryām āha-priye ! paśyaitān sthūla-paṭṭa-kārakān dhana-kanaka-samṛddhān | tad adhāraṇakaṃ mamaitat sthānam | tad anyatropārjanāya gacchāmi | sā prāha-bhoḥ priyatama ! mithyā pralapitam etad yad anyatra-gatānāṃ dhanaṃ bhavati, sva-sthāne na bhavati | uktaṃ ca-
 
@@ -4125,7 +4133,7 @@ vyapadeśena mahatāṃ siddiḥ sañjāyate parā |
 
 pakṣiṇa ūcuḥ-katham etat ?
 
-sa āha-kathā 1 caturdanta-nāma-mahā-gaja-kathā
+sa āha- kathā 1 caturdanta-nāma-mahā-gaja-kathā
 
 kasmiṃścid vane caturdanto nāma mahā-gajo yūthādhipaḥ prativasati sma | tatra kadācin mahaty anāvṛṣṭiḥ sañjātā prabhūta-varṣāṇi yāvat | tayā taḍāga-hrada-palvala-sarāṃsi śoṣam upagatāni | atha taiḥ samasta-gajaiḥ sa gajarājaḥ proktaḥ-deva ! pipāsākulā gaja-kalabhā mṛta-prāyā apare mṛtāś ca | tad anviṣyatāṃ kaścij jalāśayo yatra jala-pānena svasthatāṃ vrajanti |
 
@@ -4203,7 +4211,7 @@ ubhāv api kṣayaṃ prāptau purā śaśaka-piñjalau || 3.91 ||
 
 te procuḥ-katham etat ?
 
-sa āha-kathā 2 śaśa-kapiñjala-kathā
+sa āha- kathā 2 śaśa-kapiñjala-kathā
 
 kasmiṃścid vṛkṣe purāham avasam | tatrādhastāt koṭare kapiñjalo nāma caṭakaḥ prativasati sma | atha sadaivāstam anavelāyām āgatayor dvayor aneka-subhāṣita-goṣṭhyā devarṣi-brahmarṣi-rājarṣi-purāṇa-carita-kīrtanena ca paryaṭana-dṛṣṭāneka-kautūhala-prakathanena ca parama-sukham anubhavatoḥ kālo vrajati | atha kadācit kapiñjalaḥ prāṇa-yātrārtham anyaiś caṭakaiḥ sahānyaṃ pakva-śāli-prāñaṃ deśaṃ gataḥ | tato yāvan niśā-samaye'pi nāyātas tāvad ahaṃ sodvega-manās tad-viprayoga-duḥkhitaś cintitavān-aho kim adya kapiñjalo nāyātaḥ | kiṃ kenāpi pāśena baddhaḥ ? āho svit kenāpi vyāpāditaḥ ? sarvathā yadi kuśalo bhavati, yan māṃ vinā na tiṣṭhati |
 
@@ -4511,7 +4519,8 @@ nityam eva vanaṃ yāti sarva-prāṇi-vihiṃsakaḥ || 3.138 ||
 anyedyur bhramatas tasya vane kāpi kapotikā |  
 jātā hasta-gatā tāṃ sa prākṣipat pañjcarāntare || 3.139 ||
 
-atha kṛṣṇā diśaḥ sarvā vanasthasyābhavan ghanaiḥ vāta-vṛṣṭiś ca mahato kṣaya-kāla ivābhavat || 3.140 ||
+atha kṛṣṇā diśaḥ sarvā vanasthasyābhavan ghanaiḥ  
+vāta-vṛṣṭiś ca mahato kṣaya-kāla ivābhavat || 3.140 ||
 
 tataḥ sa trasta-hṛdayaḥ kampamāno muhur muhuḥ |  
 anveṣayan paritrāṇam āsasāda vanaspatim || 3.141 ||
@@ -4865,7 +4874,7 @@ ubhayoḥ patanaṃ dṛṣṭvā maunaṃ sarvārtha-sādhanam || 3.205 ||
 
 śālaṅkāyana āha--katham etat ?
 
-śyena āha-kathā 12 ?
+śyena āha- kathā 12 ?
 
 kasmiṃścid nadī-taṭa ekata-dvita-tritābhidhānās trayo 'pi bhrātaro munayas tapaḥ kurvanti | teṣāṃ ca tapaḥ-prabhāvād ākāśasthā dhauta-potikā nirālambā jalārdrā bhū-sparśana-bhayena snāna-samaye tiṣṭhanti | athānye-dyur mamaiva kācin maṇḍūkikā kenāpi gṛdhreṇa balena nītā | atha tāṃ gṛhītā vilokya teṣāṃ jyeṣṭhena karuṇārdra-hṛdayena bhavateva vyāhṛtaṃ-muñca muñceti | atrāntare tasya dhauta-potikākāśād bhūmau patitā | tāṃ patitāṃ dṛṣṭvā dvitīyena tad-bhayārtena mā muñcety abhihitaṃ yāvat tasyāpi papāta | tatas tṛtīyo dvayor api dhauta-potikāṃ bhūmau patitāṃ dṛṣṭvā tūṣṇīṃ babhūva |
 
@@ -5364,7 +5373,7 @@ bhuṅkte bhojayate caiva ṣaḍ-vidhaṃ prīti-lakṣaṇam || 4.13 ||
 
 paraṃ vayaṃ vanacarāḥ yuṣmadīyaṃ ca jalānte gṛham | tat kathaṃ śakyate tatra gantum | tasmāt tām api me bhrātṛ-patnīm atrānaya yena praṇamya tasyā āśīrvādaṃ gṛhṇāmi |
 
-sa āha-bho mitra ! asti samudrāntare suramye pulina-pradeśe'smad-gṛham æ tan mama pṛṣṭham ārūdhaḥ sukhenākṛta-bhayo gaccha |
+sa āha-bho mitra ! asti samudrāntare suramye pulina-pradeśe'smad-gṛham ' tan mama pṛṣṭham ārūdhaḥ sukhenākṛta-bhayo gaccha |
 
 so 'pi tac chrutvā sānandam āha-bhadra ! yady evaṃ tat kiṃ vilambyate | tvaryatām | eṣo 'haṃ tava pṛṣṭhām ārūḍhaḥ |
 
@@ -5534,7 +5543,7 @@ vānara āha-mūḍha ! kim ahaṃ lambakarṇo mūrkhaḥ ? dṛṣṭvāpāyo 
 āgataś ca gataś caiva gatvā yaḥ punar āgataḥ |  
 akarṇa-hṛdayo mūrkhas tatraiva nidhanaṃ gataḥ || 4.33 ||
 
-makara āha-bhadra ! sa ko lambha-karṇaḥ | kathaṃ dṛṣṭāpāyo 'pi mṛtaḥ ? tan me nivedyatām | vānara āha-kathā 2 karāla-kesara-kathā
+makara āha-bhadra ! sa ko lambha-karṇaḥ | kathaṃ dṛṣṭāpāyo 'pi mṛtaḥ ? tan me nivedyatām | vānara āha- kathā 2 karāla-kesara-kathā
 
 kasmiṃścid vanoddeśe karāla-kesaro nāma siṃhaḥ prativasati sma | tasya ca dhūsarako nāma śṛgālaḥ sadaivānuyāyī paricārako 'sti | atha kadācit tasya hastinā saha yudhyamānasya śarīre gurutarāḥ prahārāḥ sañjātāḥ | yaiḥ padam ekam api calituṃ na śaknoti | tasyācalanāc ca dhūsarakaḥ kṣutkṣāma-kaṇṭho daurbalyaṃ gataḥ | anyasminn ahani tam avocat-svāmin ! bubhukṣaya pīḍito 'ham | padāt padam api calituṃ na śaknomi | tat kathaṃ te śuśrūṣāṃ karomi ?
 
@@ -5596,7 +5605,7 @@ sa svārthād bhraśyate nūnaṃ yudhiṣṭhira ivāparaḥ || 4.38 ||
 
 makara āha-katham etat ?
 
-sa āha-kathā 3 yudhiṣṭhirākhya-kumbhakāra-kathā
+sa āha- kathā 3 yudhiṣṭhirākhya-kumbhakāra-kathā
 
 kasmiṃścit adhiṣṭhāne kumbhakāraḥ prativasati sma | sa kadācit pramādād ardha-magna-kharpara-tīkṣṇāgrasyopari mahatā vegena dhāvan patitaḥ | tataḥ khapara-koṭyā pāṭita-lalāī̀oo rudhira-plāvita-tanuḥ kṛcchrād utthāya svāśrayaṃ gataḥ | tataś cāpathya-sevanāt sa prahāras tasya karālatāṃ gataḥ kṛcchreṇa nīrogatāṃ nītaḥ |
 
@@ -5755,7 +5764,7 @@ ato 'haṃ bravīmi-suguptaṃ rakṣyamāṇo 'pi (47) iti | tat kiṃ śyāmal
 
 makara āha-katham etat ?
 
-vānara āha-kathā 9 mahādhana-īśvara-nāma-bhāṇḍapati-kathā
+vānara āha- kathā 9 mahādhana-īśvara-nāma-bhāṇḍapati-kathā
 
 asty atra dharā-pīṭhe vikaṇṭakaṃ nāma puram | tatra mahā-dhana īśvaro nāma bhāṇḍa-patiḥ | tasya catvāro jāmātṛkā avantī-pīṭhāt prāghūrṇikā vikaṇṭaka-pure samāyātāḥ | te ca yena mahatā gauraveṇābhyarcitā bhojānācchādanādibhiḥ | evaṃ teṣāṃ tatra vasatāṃ māsa-ṣaṭkaṃ sañjātam | tata īśvareṇa svabhāryoktā yad ete jāmātaraḥ parama-gauraveṇāvarjitāḥ svāmi gṛhāṇi na gacchanti, tat kiṃ kathyate ? vināpamānaṃ na yāsyanti | tad adya bhojana-velāyāṃ pāda-prakṣālanārthaṃ jalaṃ na deyaṃ yenāpamānaṃ jñātvā parityajya gacchantīti | tathānuṣṭhite gargaḥ pāda-prakṣālanāpamānāt, somo laghv-āsana-dānāt, dattaḥ kadaśanato yātaḥ | evaṃ te trayo 'pi parityajya gatāḥ | caturthaḥ śyāmalako yāvan na yāti tāvad ardha-candra-pradānena niṣkāsitaḥ |
 
@@ -6224,7 +6233,8 @@ prāṇān adbhutam etac cārtiṃ caritaṃ hy udārāṇām || 5.30 ||
 kleśasyāṅgam adattvā sukham eva sukhāni neha labhyante |  
 madhubhin mathanāyas tair āśliṣyati bāhubhir lakṣmīm || 5.31 ||
 
-tasya kathaṃ na calā syāt patnī viṣṇor nṛsiṃhakasyāpi māsāṃś caturo nidrāṃ yaḥ sevati jala-gataḥ satatam || 5.32 ||
+tasya kathaṃ na calā syāt patnī viṣṇor nṛsiṃhakasyāpi  
+māsāṃś caturo nidrāṃ yaḥ sevati jala-gataḥ satatam || 5.32 ||
 
 duradhigamaḥ para-bhāgo yāvat puruṣeṇa sāhasaṃ na kṛtam |  
 jayati tulām adhirūḍho bhāsvān iha jalada-paṭalāni || 5.33 ||
@@ -6378,7 +6388,7 @@ eka-buddhir ahaṃ bhadre krīḍāmi vimale jale || 5.43 ||
 
 suvarṇasiddhir āha-katham etat ?
 
-sa āha-kathā 5 matsya-maṇḍūka-kathā
+sa āha- kathā 5 matsya-maṇḍūka-kathā
 
 kasmiṃścij jalāśaye śatabuddhiḥ sahasrabuddhiś ca dvau matsyau nivasataḥ sma | atha tayor ekabuddhir nāma maṇḍūko mitratāṃ gataḥ | evaṃ te trayo 'pi jala-tīre velāyāṃ subhāṣita-goṣṭhī-sukham anubhūya, bhūyo 'pi salilaṃ praviśanti |
 

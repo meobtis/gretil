@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_mahAmaNivipulavimAnavizvasupratiSThitaguhyaparamarahasyakalparAjadhAraNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAmaNivipulavimAnavizvasupratiSThitaguhyaparamarahasyakalparAjadhAraNI.xml
 source_edition: 'H. Matsumura. "A Text on Esoteric Iconography from the Gilgit Manuscripts", in: The Mikkyo Zuzo (The Journal of Buddhist Iconography) 2 (1983), pp. 71-79.'
+content_note: The opening of the chapter on the painted image (paṭavidhāna) stands twice, as in GRETIL's file.
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

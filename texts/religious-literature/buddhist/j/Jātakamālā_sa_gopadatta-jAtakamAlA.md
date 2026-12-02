@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_gopadatta-jAtakamAlA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopadatta-jAtakamAlA.xml
 author: Gopadatta
-source_edition: 'Ajātaśatrvavadāna = GoAś: edition by Michael Hahn. "Ajātaśatrvavadāna: A Gopadatta Story from Tibet", K.P. Jayaswal Commemoration Volume, Patna 1981, pp. 242-276. [von Hahn nach der Publ. von 1981 noch verbessert]; Bhavalubdhaka = GoBhl: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Kapīśvarajātakam = GoKī: edition by Michael Hahn. "Gopadatta''s Kapīśvarajātaka ḥ Re-edited and translated", Bukkyḥ Bunka Kenkyūjo Kiyḥ [= Bulletin of Research Institute for Buddhist Culture, Ryukoku University] 46 (2007), pp. 47-74; Maitrakanyaka = GoMk: edition by Konrad Klaus. Das Maitrakanyakāvadāna (Divyāvadāna 38), Bonn 1983 (Indica et Tibetica, 2); Matsarananda = GoMn: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Megha = GoMe: edition by Michael Hahn. "Die Einladung der Pratyekabuddhas", Berliner Indologische Studien 9/10 (1996), pp. 157-201. [mit einigen verbesserten Lesungen von M. Hahn]; Nāga = GoNā: edition by Michael Hahn. "Der duldsame Nāgakönig, Gopadattas Nāgajātaka", Berliner Indologische Studien 8 (1995), pp. 87-135; Puṇyarāśi = GoPr: edition by Michael Hahn. "Puṇyarāśyavadāna Ō Another Legend by Gopadatta?", Frank-Richard Hamm Memorial Volume, October 8, 1990, ed. H. Eimer, Bonn 1990 (Indica et Tibetica, 21), pp. 103-132; Ṛṣipañcaka = GoṚp: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Saptakumārikā = GoSk: edition by Michael Hahn. "Saptakumārikāvadāna". In: M. Hahn. Haribhaṭṭa and Gopadatta, Tokyo 1992, pp. 58-72; Sārthavāha = GoSv: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Sarvaṃdada = GoSd: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4).'
+source_edition: 'Ajātaśatrvavadāna = GoAś: edition by Michael Hahn. "Ajātaśatrvavadāna: A Gopadatta Story from Tibet", K.P. Jayaswal Commemoration Volume, Patna 1981, pp. 242-276. [von Hahn nach der Publ. von 1981 noch verbessert]; Bhavalubdhaka = GoBhl: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Kapīśvarajātakam = GoKī: edition by Michael Hahn. "Gopadatta''s Kapīśvarajātaka ḥ Re-edited and translated", Bukkyḥ Bunka Kenkyūjo Kiyḥ [= Bulletin of Research Institute for Buddhist Culture, Ryukoku University] 46 (2007), pp. 47-74; Maitrakanyaka = GoMk: edition by Konrad Klaus. Das Maitrakanyakāvadāna (Divyāvadāna 38), Bonn 1983 (Indica et Tibetica, 2); Matsarananda = GoMn: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Megha = GoMe: edition by Michael Hahn. "Die Einladung der Pratyekabuddhas", Berliner Indologische Studien 9/10 (1996), pp. 157-201. [mit einigen verbesserten Lesungen von M. Hahn]; Nāga = GoNā: edition by Michael Hahn. "Der duldsame Nāgakönig, Gopadattas Nāgajātaka", Berliner Indologische Studien 8 (1995), pp. 87-135; Puṇyarāśi = GoPr: edition by Michael Hahn. "Puṇyarāśyavadāna — Another Legend by Gopadatta?", Frank-Richard Hamm Memorial Volume, October 8, 1990, ed. H. Eimer, Bonn 1990 (Indica et Tibetica, 21), pp. 103-132; Ṛṣipañcaka = GoṚp: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Saptakumārikā = GoSk: edition by Michael Hahn. "Saptakumārikāvadāna". In: M. Hahn. Haribhaṭṭa and Gopadatta, Tokyo 1992, pp. 58-72; Sārthavāha = GoSv: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4); Sarvaṃdada = GoSd: edition by Ratna Handurukande. Five Buddhist Legends in the Campū Style - From a collection named Avadānasārasamuccaya. Bonn 1984 (Indica et Tibetica, 4).'
 contributors:
 - 'data entry: Michael Hahn'
 - 'contribution to GRETIL: Michael Hahn'
@@ -279,12 +279,16 @@ prakṛtiguṇavināśo mandabhāgyasya jātaḥ |
 śaṭhamatibhir anāryair vipralabdho 'smi vākyair  
 yad iha guṇadhanānāṃ śocanīyo 'smi jātaḥ || 61 ||
 
-prakṛtiruciravṛttāḥ sādhavo nānuvṛttāḥ suca ⏑ ⏑ ⏑ ⏑ mānāṃ vāṅmadhūnāṃ nimittam | yad anayagahanāntarvartinā*ṃ* – ⏑ – – vyasanaśaraśatānāṃ lakṣyatām āgato 'ham || 62 ||
+prakṛtiruciravṛttāḥ sādhavo nānuvṛttāḥ suca ⏑ ⏑ ⏑ ⏑ mānāṃ vāṅmadhūnāṃ nimittam | yad anayagahanāntarvartinā*ṃ* – ⏑ – –
+
+vyasanaśaraśatānāṃ lakṣyatām āgato 'ham || 62 ||
 
 viṣayasukhalavāśāpāśam āmucya citte tṛṇalavam iva jīrṇaṃ projjhya sadvṛttavantam |  
 pariṇativirasānāṃ karmaṇām ātmanaiva kṣitidhara iva tuṅgā rāśayaḥ saṃcitā – || 63 ||
 
-– – – ⏑ ⏑ – ⏑ – ⏑ ⏑ ⏑ – *bhū*yo 'pi māṃ dhakṣyati proddhūtāku*la*lolapiṅgalaśikho vahniḥ kathaṃ nārakaḥ | pāpātmā mṛta eva nāma satataṃ yo 'nyo 'pi vāsmadvidho mṛtyuḥ kiṃ mṛtamārikām akaruṇaḥ kartuṃ vyavasyen mayi || 64 ||
+– – – ⏑ ⏑ – ⏑ – ⏑ ⏑ ⏑ – *bhū*yo 'pi māṃ dhakṣyati proddhūtāku*la*lolapiṅgalaśikho vahniḥ kathaṃ nārakaḥ | pāpātmā mṛta eva nāma satataṃ yo 'nyo 'pi vāsmadvidho
+
+mṛtyuḥ kiṃ mṛtamārikām akaruṇaḥ kartuṃ vyavasyen mayi || 64 ||
 
 diksaṃmoham upāgato 'ham adhunā gacchāmi kāṃ vā diśaṃ  
 majjāmīva bhadanta śokasarasi vyā – ⏑ – – ⏑ – – /  
@@ -540,7 +544,9 @@ kathaṃ vijñābālāt pipatiṣasi tasmin punar api |
 vimukto rogebhyaḥ punar api ca rogāya yatase  
 bhavebhyo duḥkhebhyaḥ spṛhayasi punar yas tvam aghṛṇaḥ || 50 ||
 
-a*nā*śān asvantān sulabhavinipātapratibhayān *sa*vairān sodvegān saparibhavasaṃtāpavirasān | parityajyāyuṣman vyasanaviśikhāpātavihatān bhavān samyagmārgaṃ bhavabhayaharaṃ bhāvaya sadā || 51 ||
+a*nā*śān asvantān sulabhavinipātapratibhayān *sa*vairān sodvegān saparibhavasaṃtāpavirasān | parityajyāyuṣman vyasanaviśikhāpātavihatān
+
+bhavān samyagmārgaṃ bhavabhayaharaṃ bhāvaya sadā || 51 ||
 
 dṛṣṭasaṃsāraduḥkho 'pi so 'bhyāsād rāgapāpmanaḥ |  
 tam uvāca mahātmānam ārujann iva vākśaraiḥ || 52 ||
@@ -1497,7 +1503,8 @@ kiṃ karma bhramatā tvayā kumatinā saṃsāradurge kṛtaṃ yenedaṃ jvali
 
 puruṣaḥ prāha |
 
-nānāduṣkarakārikā bhagavatī saṃsārasaṃdarśikā tatra śreyaḥsukhopapādanaparā matsnehabaddhāśayā || 114 ||
+nānāduṣkarakārikā bhagavatī saṃsārasaṃdarśikā  
+tatra śreyaḥsukhopapādanaparā matsnehabaddhāśayā || 114 ||
 
 yāṃ loke pravadanti sādhumatayaḥ kṣetraṃ paraṃ prāṇināṃ  
 daivāveśavaśād akāryagurukas tasyāṃ jananyām aham |  
@@ -1575,7 +1582,8 @@ etad bhāsuravahnipiṅgalaśikhājvālākalāpojjvalaṃ ko 'nyo 'vabhramitaṃ
 
 puruṣaḥ prāha |
 
-yo mātary apakārakāryam aparaḥ kṛtvā samāyāsyati tasyedaṃ śirasi bhramiṣyati punar mūrdhnā [!] tava pracyutaḥ || 132 ||
+yo mātary apakārakāryam aparaḥ kṛtvā samāyāsyati  
+tasyedaṃ śirasi bhramiṣyati punar mūrdhnā [!] tava pracyutaḥ || 132 ||
 
 atha bodhisattvas tena mūrdhnā [!] pravidāhajena tīvreṇa duḥkhena samākulahṛdayo 'pi sattveṣv ananteṣu samutpāditatīvrakāruṇyāśayas taṃ puruṣam ābabhāṣe |
 
@@ -2158,7 +2166,8 @@ dadhad dharmam ato yuṅkte svargamokṣasukhādibhiḥ || 62 ||
 saddharmapraguṇaṃ mitraṃ karaṇīyaṃ balād api |  
 eṣaiva suhṛdāṃ loke sādhoḥ sādhīyasī sthitiḥ || 63 ||
 
-atithir mitram arthīva satkārāyatanaṃ paraṃ mayi caitat trayaṃ yasmād ato me 'bhyarthanāṃ kuru || 64 ||
+atithir mitram arthīva satkārāyatanaṃ paraṃ  
+mayi caitat trayaṃ yasmād ato me 'bhyarthanāṃ kuru || 64 ||
 
 sravann iva prasādas te lakṣyate mukhapaṅkajāt |  
 puṇyasaṃbhogavātsalyam udgiraṃl lakṣyase girā || 65 ||
@@ -2235,7 +2244,9 @@ niḥśabdākṣaradacchanirjharajalaprakṣālitaprastarāḥ |
 saṃnyastavyavahāraśāntamanasāṃ janmaprabandhadviṣām  
 āryāṇām anapāyinīṃ vidadhati pratyātmaveśāṃ ratiṃ || 85 ||
 
-tīrāntānatabālavetasataruśreṇīniruddhātapā nadyaḥ svacchajalāntarāla*vila*sanmīnāvalīmekhalāḥ | sakhyaḥ premaniratyayā iva sakhe tatrāpy alaṃ yoginām ākṣeptuṃ viṣayābhilāṣavimukhaṃ pradhyānadhīraṃ manaḥ || 86 ||
+tīrāntānatabālavetasataruśreṇīniruddhātapā nadyaḥ svacchajalāntarāla*vila*sanmīnāvalīmekhalāḥ | sakhyaḥ premaniratyayā iva sakhe tatrāpy alaṃ yoginām
+
+ākṣeptuṃ viṣayābhilāṣavimukhaṃ pradhyānadhīraṃ manaḥ || 86 ||
 
 api ca mahārāja ||
 
@@ -2486,7 +2497,9 @@ tvadapriyāriṣṭaniviṣṭaceṣṭo lokāntaraṃ ko 'bhyanugantukāmaḥ |
 śītābhilāṣī pravivikṣur agniṃ ko mārutoddhataśikhākalāpam |  
 āditsate krūraviṣaṃ bhujaṅgaṃ kaḥ puṣpadāmākṛtivipralabdhaḥ || 38 ||
 
-udadhiparikhām adyaivaināṃ dahāmi vasundharāṃ sanaganagaragrāmārāmāṃ svadṛṣṭihutāśanaiḥ | na mama hṛdayaṃ śānti*ṃ* yāti tvadapriyatāḍitaṃ dahati yadi na krodhāgnir māṃ purā niravagrahaḥ || 39 ||
+udadhiparikhām adyaivaināṃ dahāmi vasundharāṃ sanaganagaragrāmārāmāṃ svadṛṣṭihutāśanaiḥ | na mama hṛdayaṃ śānti*ṃ* yāti tvadapriyatāḍitaṃ
+
+dahati yadi na krodhāgnir māṃ purā niravagrahaḥ || 39 ||
 
 atha bodhisattvas tāṃ tapasvinīm aviṣahyakopāgnipradīptamānasā*ṃ* hlādayann iva tadāmṛtaśiśirābhir vāgbhir ity abravīt ||
 
@@ -2977,14 +2990,18 @@ uccaiḥ śiro vahati tāvad ayaṃ prajāsu yāvan na kāmakalidurlalitāny up�
 
 api ca bhadramukhāḥ
 
-kaṇṭhopāntavirodhagadgadataraṃ kūjañ chanaiḥ pṛṣṭhato rāgād raktatarekṣaṇaḥ sacakitaṃ nirbha*r*tsyamāno muhuḥ | śyenāyātam asaṃpradhārya dayitām anveti pārāvato rāgābhyāsakalaṅkitasya manasaḥ kā vañcanā dūrataḥ || 38 ||
+kaṇṭhopāntavirodhagadgadataraṃ kūjañ chanaiḥ pṛṣṭhato rāgād raktatarekṣaṇaḥ sacakitaṃ nirbha*r*tsyamāno muhuḥ | śyenāyātam asaṃpradhārya dayitām anveti pārāvato
+
+rāgābhyāsakalaṅkitasya manasaḥ kā vañcanā dūrataḥ || 38 ||
 
 ye naikāṅgulitarjanām api guroḥ soḍhuṃ samarthā narāḥ  
 mānātyunnatamānasāś ca sakalaṃ paśyanty adhastāj jagat |  
 te rāgena kadarthitā dhṛtibhidā pādair hatā yoṣitām  
 ājñā mūrdhabhir udvahanti kṛpaṇā mālām ivāmlāyinīm || 39 ||
 
-jitvārātīn samaravijayakhyātaśauryāvalepān āyāminyo jagati vitatā*ḥ* kīrtayo yaiḥ samantāt | bhinnās te 'pi prakṛticapalair aṅganāvākyabāṇair nirmaryādāḥ punar ayaśasā jīvalokaṃ sphuranti || 40 ||
+jitvārātīn samaravijayakhyātaśauryāvalepān āyāminyo jagati vitatā*ḥ* kīrtayo yaiḥ samantāt | bhinnās te 'pi prakṛticapalair aṅganāvākyabāṇair
+
+nirmaryādāḥ punar ayaśasā jīvalokaṃ sphuranti || 40 ||
 
 paricitam api śrutvā vādyadhvaniṃ rajanīkṣaye  
 bhavati sahasā yāsāṃ trāso gṛheṣu savepathuḥ |  
@@ -2996,7 +3013,9 @@ khidyante saṃcarantyaḥ priyavidhṛtakarāmbhoruhā yās taruṇyaḥ |
 rāgāveśāvatantrā bahumahiṣakhurakṣuṇṇapaṅkāṅkadurgān  
 mārgān prāvṛḍniśāsu drutapadarabhasaṃ tā vyatikramya yānti || 42 ||
 
-vepante navavāricūrṇaśiśiraiḥ spṛṣṭāḥ kadambānilair bālā jālagavākṣapakṣavisṛtair yā ramyaharmyāśritāḥ | dhārāpātaviśīrṇapuṣparacanā*ḥ* sāraṅgaparyākulās tā paṅkāṅkitamūkanūpuraravā rātrau vrajanty adhvanā || 43 ||
+vepante navavāricūrṇaśiśiraiḥ spṛṣṭāḥ kadambānilair bālā jālagavākṣapakṣavisṛtair yā ramyaharmyāśritāḥ | dhārāpātaviśīrṇapuṣparacanā*ḥ* sāraṅgaparyākulās
+
+tā paṅkāṅkitamūkanūpuraravā rātrau vrajanty adhvanā || 43 ||
 
 śastrāpātā kuvalayadalasparśakalpā bhavanti  
 jvālāś cāgner gataghanaśaraccandrikāśleṣaśītāḥ |  
@@ -3025,7 +3044,9 @@ strīṇāṃ bāṣpakaṇāḥ karālataralā no pakṣmalā dṛṣṭayaḥ 
 kurvanty āvaraṇaṃ lalāṭapaṭalavyāvartamānabhruvāṃ  
 rājñāṃ krodhaviṣāśivasya manasaḥ kiṃ nāma duḥkhaṃ tataḥ || 48 ||
 
-garbhādhāraṇayantraṇām avigaṇayyāpāyikāṃ mātaraṃ satkārātiśayakṣamaṃ ca pitaraṃ snehadravādhyāśayam | yad viśrambhaniratyayāṃ*ś ca* suhṛdo ghnanti kṣatādhyāśayāḥ krodhasyaiva vipākadāruṇatarās tā vṛttayaḥ sādhavaḥ || 49 ||
+garbhādhāraṇayantraṇām avigaṇayyāpāyikāṃ mātaraṃ satkārātiśayakṣamaṃ ca pitaraṃ snehadravādhyāśayam | yad viśrambhaniratyayāṃ*ś ca* suhṛdo ghnanti kṣatādhyāśayāḥ
+
+krodhasyaiva vipākadāruṇatarās tā vṛttayaḥ sādhavaḥ || 49 ||
 
 utpadyante paramamatayaḥ śuddhaye ye prajānāṃ  
 duḥśodhānām avikalamalālīḍhagūḍhāśayānām |  
@@ -3037,7 +3058,9 @@ jvālācakrakrakacakalilān krodhano yāty apāyān |
 tebhyo bhraṣṭo bhavati jagato locanātaṅkabhūtaḥ  
 śrīvidveṣo na ripur aparaḥ krodhatulyo 'sti yasmāt || 51 ||
 
-yasmin rakto bhavati puruṣas tatra kuryāt priyāṇi dviṣṭo yasmai tadadhikatarāṇy apriyāṇy eva dhatte | alpāvadye 'vigatarajasā tena roṣa*ḥ* praviṣṭaḥ krodhaṃ krodhopaśamakuśalā vadyayoniṃ vadanti || 52 ||
+yasmin rakto bhavati puruṣas tatra kuryāt priyāṇi dviṣṭo yasmai tadadhikatarāṇy apriyāṇy eva dhatte | alpāvadye 'vigatarajasā tena roṣa*ḥ* praviṣṭaḥ
+
+krodhaṃ krodhopaśamakuśalā vadyayoniṃ vadanti || 52 ||
 
 trāsotphullamukhīṃ mṛgīm iva vane lajjālasabhrūlatāṃ  
 saṃrambhāpahṛtottarīyavasanāṃ vicchinnakaṇṭheguṇām |  
@@ -3089,7 +3112,9 @@ deśe deśe vayam aśaraṇā vyādham udvīkṣya hiṃsraṃ
 vindhyāṭavyām ajagaradarīdāruṇāyām anāthāḥ  
 śārdūlānāṃ nakhamukhaśikhālakṣyabhāvaṃ vrajāmaḥ || 66 ||
 
-tṛṇapuruṣakān apy ālokya dravanti manāṃsi no *na* niśi na divā mṛtyor bhītāḥ sukhāni labhāmahe | vitatadhanuṣaṃ dṛṣṭvā vyādhaṃ kṛtāntam ivāparaṃ na bhavati bhayatrastāṅgānāṃ manāg api bhojanam || 67 ||
+tṛṇapuruṣakān apy ālokya dravanti manāṃsi no *na* niśi na divā mṛtyor bhītāḥ sukhāni labhāmahe | vitatadhanuṣaṃ dṛṣṭvā vyādhaṃ kṛtāntam ivāparaṃ
+
+na bhavati bhayatrastāṅgānāṃ manāg api bhojanam || 67 ||
 
 tarupallavāharitapāṭalādharāḥ kṣitireṇudhūsaritaromarājikāḥ |  
 hariṇāṅganā na ramayanti no mano maraṇāturaṃ prakṛticañcalekṣaṇāḥ || 68 ||
@@ -3248,7 +3273,8 @@ niṣkrāmantam anarthajālapihitāt santo vivṛṇvanti na || 11 ||
 
 atha sa pārthivas tāsāṃ tena suhṛtsvajanabandhunirapekṣarūkṣākṣareṇa svakāyajīvitāśāvidhureṇa vacasā sutarāṃ samupajātaśokadainyamānasaḥ punar vyāha ||
 
-tapāṃsy akāleṣv abhivāñchitāni puṣṇanti nārthān manaso 'nukūlān akālagarbhā iva kanyakānām ajātasārāvayavāṅgaśobhāḥ || 12 ||
+tapāṃsy akāleṣv abhivāñchitāni puṣṇanti nārthān manaso 'nukūlān  
+akālagarbhā iva kanyakānām ajātasārāvayavāṅgaśobhāḥ || 12 ||
 
 bhavanty akāle tapasaḥ prayogāś candroparāgā iva sopasargāḥ |  
 tasmād ito buddhir iyaṃ kumāryo nivartyatām utpathacāriṇīva || 13 ||
@@ -3509,7 +3535,9 @@ prakṛtirucirabhāvās tiryag ālokya śakram |
 jagur idam anavadyaṃ suṣṭhu citrārthavācaḥ  
 svakuśalaparipākāṅgāradhīrasvabhāvaḥ || 79 ||
 
-na vayam amarabandho janmaduḥkhāturatvād bhavasukhalavalolāt tantusaṃtānaneyāḥ | (?) vratam idam anubaddhāḥ śokabāṣpāmbuleśaiḥ kaluṣavadanaśobhān bāndhavān apy apāsya || 80 ||
+na vayam amarabandho janmaduḥkhāturatvād bhavasukhalavalolāt tantusaṃtānaneyāḥ | (?) vratam idam anubaddhāḥ śokabāṣpāmbuleśaiḥ
+
+kaluṣavadanaśobhān bāndhavān apy apāsya || 80 ||
 
 api tu jagad aśeṣaṃ durnayāviddhatīvra-  
 vyasanaśatasahasrāghātanirbhidyamānam |  
@@ -3630,7 +3658,8 @@ niḥspṛhā bhavabhogebhyo bhaviṣyāmaḥ kadā vayam || 110 ||
 avabhotsyāmahe lokaṃ kadā nu sacarācaram |  
 svapnamāyāmarīcyabhragandharvanagaropamam || 111 ||
 
-iti yāsāṃ priyā trātaḥ spṛhā hṛdi vijṛmbhate vareṇa tāsāṃ ko nv arthaḥ sāmiṣeṇa calena ca || 112 ||
+iti yāsāṃ priyā trātaḥ spṛhā hṛdi vijṛmbhate  
+vareṇa tāsāṃ ko nv arthaḥ sāmiṣeṇa calena ca || 112 ||
 
 api ca sureśāna varapradānacittaka |
 
@@ -3688,7 +3717,9 @@ kiṃcitsthānaṃ kalitavalayaiś candanāśleṣaśītaiḥ |
 spṛṣṭaḥ snehaślathamukulitātāmravṛttāṅgulīyair  
 nidrāṃ prāpya vyajanapavanavyastamālopahāraḥ || 126 ||
 
-bhūyaḥ śete klamagurutanur darbhasūcīkarāle mārge bhasmavyatikarakharair vījyamāno marudbhiḥ | tasmān matvā kṣaṇasukhalavaṃ cañcalaṃ jīvalokaṃ tyaktvā kāmān vyasanaphaladān brahmaśāntaṃ bhajeta || 127 ||
+bhūyaḥ śete klamagurutanur darbhasūcīkarāle mārge bhasmavyatikarakharair vījyamāno marudbhiḥ | tasmān matvā kṣaṇasukhalavaṃ cañcalaṃ jīvalokaṃ
+
+tyaktvā kāmān vyasanaphaladān brahmaśāntaṃ bhajeta || 127 ||
 
 daśaśatanayano 'tha kanyakānāṃ hṛṣitatanūruhakañcuko vacobhiḥ |  
 vyavasitam abhinandya caiva tāsāṃ tridaśapurābhimukho yayau kṣaṇena || 128 ||
@@ -4175,7 +4206,9 @@ kṣāmodaro bhujagabhogavilambibāhuḥ |
 pratyādiśann iva kukāryasamākulaṃ māṃ  
 prāpto yuvāpi vinayapratipattidhīraḥ || 64 ||
 
-dharmo 'vatīrṇa iva vigrahavān kuto 'yam ālambavalkaladharo nayanābhirāmaḥ | baddhaś ca nāma ca *na* dainyaviṣādavaśyas tejonidhiḥ praśamam udgiratīva cāyam || 65 ||
+dharmo 'vatīrṇa iva vigrahavān kuto 'yam ālambavalkaladharo nayanābhirāmaḥ | baddhaś ca nāma ca *na* dainyaviṣādavaśyas
+
+tejonidhiḥ praśamam udgiratīva cāyam || 65 ||
 
 atha sa brāhmaṇādhamas taṃ rājānam abravīt | jayatu jayatu mahārājo diṣṭyā vardhase | yo 'sau tava pratyanīko rājā kenāpi prayojanenāraṇyam anupraviśya tāpasanepathyāvacchādito daurātmyaṃ kim apy ārebhe | sa eṣa mayā balātkāraṃ tvatpriyacikīrṣayā baddhvā mīna iva sphurann ānītas tad atra devaḥ pramāṇam iti | atha sa rājā tat tasya pāpakarmaṇaḥ karmāsaṃbhāvayann avocad enam | mā tāvad bhoḥ |
 
@@ -4259,7 +4292,7 @@ paraduḥkhakātarā devarājyam apy avadhīrayanti sādhavaḥ ||
 
 tadyathānuśrūyate
 
-bodhisattvabhūtaḥ (248a) kila bhagavān svapuṇyaparipākaviśeṣopanatam amarapurādhipatyam kārayām āsa | naparidyūtahṛdayena sarvalokātiśayināpi mahimnā kevalaṃ puṇyānām avandhyaphalam āviṣkurvann amarapuranivāsināṃ cānugrahāya ||
+bodhisattvabhūtaḥ kila bhagavān svapuṇyaparipākaviśeṣopanatam amarapurādhipatyam kārayām āsa | naparidyūtahṛdayena sarvalokātiśayināpi mahimnā kevalaṃ puṇyānām avandhyaphalam āviṣkurvann amarapuranivāsināṃ cānugrahāya ||
 
 jagad dṛṣṭvānantavyasanakuliśāpātavihataṃ  
 na sa svarge reme prakṛtiramaṇīye 'pi bhagavān |  

@@ -5,7 +5,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 from typing import List, Optional
 
-from .ir import BASE, EMPHASIS, LB_CLOSE, LB_OPEN, MARKS_RE, OWN_LINE, Document, Unit, ledger
+from .ir import BASE, EMPHASIS, FN_OPEN, HALF, LB_CLOSE, LB_OPEN, MARKS_RE, OWN_LINE, Document, Unit, ledger
 from .profiles import GENERIC_REMOVE, Profile
 
 START_MARK = "\ue301"  # a kept section number at the start of a line: the line opens a paragraph
@@ -46,9 +46,17 @@ def plain(line: str) -> str:
     return MARK.sub("", line)
 
 
-def cut(line: str, pattern: re.Pattern, rule: str) -> str:
-    """Remove every match; a reference standing inside a word leaves the word joined."""
-    for _ in range(50000):
+def code_number(m: re.Match) -> str:
+    """The number of a line code: its "num" group, or chapter and verse written without their padding noughts."""
+    groups = m.groupdict()
+    if groups.get("v"):
+        return ".".join(str(int(x)) for x in (groups.get("ch"), groups["v"]) if x)
+    return groups["num"]
+
+
+def cut(line: str, pattern: re.Pattern, rule: str, count: int = 50000) -> str:
+    """Remove every match (or only `count` of them); a reference standing inside a word leaves the word joined."""
+    for _ in range(count):
         text, index = view(line)
         m = pattern.search(text)
         if not m or m.start() == m.end():
@@ -83,6 +91,7 @@ class Labeller:
         self.start = re.compile("^(?:" + "|".join(profile.start) + ")") if profile.start else None
         self.sub = [(re.compile(p), r) for p, r in profile.sub]
         self.tail = [re.compile(p) for p in profile.tail]
+        self.heads = [re.compile(p) for p in profile.heads]
         self.line_end = [re.compile(p) for p in profile.line_end]
         self.echo = re.compile(profile.echo) if profile.echo else None
         self.sections = [re.compile(p) for p in profile.section]
@@ -99,8 +108,8 @@ class Labeller:
 
     # -- one source line --------------------------------------------------------------------------------------------
 
-    def clean(self, line: str) -> str:
-        """Remove page, folio and line references."""
+    def clean(self, line: str, line_start: bool = True) -> str:
+        """Remove page, folio and line references. `line_start` is off for a line that begins with a section number."""
         for pattern in self.removals:
             line = cut(line, pattern, "reference")
         if self.page:
@@ -109,8 +118,8 @@ class Labeller:
                 line = cut(line, self.page_line, "page")
         if self.paged:
             line = cut(line, self.paged, "page")
-        if self.start:
-            line = cut(line, self.start, "line-number")
+        if self.start and line_start:
+            line = cut(line, self.start, "line-number", 1)
         for pattern, repl in self.sub:
             lead = re.match(f"^[{EMPHASIS}\\s]*", line).group(0)
             rest = line[len(lead):]
@@ -129,13 +138,24 @@ class Labeller:
         return LB_OPEN + chr(BASE + len(self.labels) - 1) + LB_CLOSE
 
     def codes(self, line: str, in_note: bool) -> str:
-        for pattern in self.tail:
-            m = pattern.search(line)
-            if m:
+        for patterns, kind in ((self.tail, "tail"), (self.heads, "start")):
+            for pattern in patterns:
+                text, index = view(line)
+                m = pattern.search(text)
+                if not m:
+                    continue
+                a, b = index[m.start()], index[m.end() - 1] + 1
+                kept = "".join(x.group(0) for x in MARK.finditer(line[a:b]))
+                number = code_number(m)
                 ledger.remove("line-code", m.group(0))
-                ledger.add("kept-number", m.group("num"))
-                new = m.group("num") + " " if in_note else self.mark(Label("tail", m.group("num"), "tail", True))
-                line = line[: m.start()] + new + line[m.end():]
+                ledger.add("kept-number", number)
+                if in_note:
+                    new = number + " "
+                else:
+                    new = self.mark(Label(kind, number, kind, kind == "tail"))
+                    if kind == "start":
+                        new += " "
+                line = line[:a] + new + kept + line[b:]
         for pattern in self.line_end:
             for m in reversed(list(pattern.finditer(line))):
                 num = m.group("num")
@@ -152,11 +172,18 @@ class Labeller:
                 return line.strip()
             a, b = m.start(), m.end()
             sig, num, pada = m.group("sig"), m.group("num"), m.group("pada") or ""
+            if num[-1:] in "]}" and "[" not in num and "{" not in num and not pada:  # the bracket around the code
+                num, b = num[:-1], b - 1
             before, after = plain(line[:a]).rstrip(), plain(line[b:]).lstrip()
             opened = re.search(r"[(\[{]$", before)
+            # a code inside brackets that open just before it ("[*VKal_2,1.11]") keeps its place in them
+            enclosed = (not opened and re.search(r"[(\[{][^()\[\]{}|/]{0,30}$", before)
+                        and re.match(r"[^()\[\]{}|/]{0,12}[)\]}]", after))
             ledger.remove("own-code", m.group(0))
             kind, pre, post = "mid", None, None
-            if opened:
+            if enclosed:
+                pass
+            elif opened:
                 if not before[:-1].strip() and re.match(r"[)\]}]", after):
                     kind = "start"
                     pre, post = opened.group(0), after[0]
@@ -180,11 +207,12 @@ class Labeller:
             ledger.add("kept-number", num)
             if kind == "end":
                 left = line[:a]
-                dm = re.search(rf"({DANDA})\s*\.?\s*$", left)
+                dm = re.search(rf"({DANDA})[{EMPHASIS}\s]*\.?\s*$", left)
                 if dm:
                     pre = dm.group(1)
                     ledger.remove("danda", left[dm.start():])
-                    left = left[: dm.start()]
+                    # emphasis that closes after the danda still closes
+                    left = left[: dm.start()] + "".join(c for c in left[dm.start():] if c in EMPHASIS)
                 right = line[b:]
                 if post:
                     k = right.find(post)
@@ -240,7 +268,16 @@ class Labeller:
                 lines.append(line)
                 nums.append(None)
                 continue
-            line = self.clean(line)
+            section, line_start = False, True
+            if self.profile.indented:
+                # manuscript line numbers stand at the margin; an indented number, or one after a line number and
+                # more than one space, is the number of a section
+                written = plain(raw)
+                if re.match(r"[ \t]+\d", written):
+                    section, line_start = True, False
+                else:
+                    section = bool(re.match(r"\d{1,2}[ \t]{2,}\d", written))
+            line = self.clean(line, line_start)
             start = re.match(r"^[_\s]*START\b[\s:]*(.*)$", plain(line))
             if start:
                 title = start.group(1)
@@ -253,6 +290,10 @@ class Labeller:
                 if title and not in_note:
                     emit()
                     out.append(self.heading(title))
+            end = re.match(r"^[_\s]*END\b[\s:]*(.*)$", plain(line))
+            if end and self.own and self.own.fullmatch(end.group(1).strip()):
+                ledger.remove("end-marker", plain(line))  # the heading made of the START marker has the number
+                line = ""
             for pattern in self.sections:
                 m = pattern.match(plain(line))
                 if m:
@@ -264,6 +305,8 @@ class Labeller:
                         emit()
                         out.append(self.heading(name))
             line = self.codes(line, in_note)
+            if section and not in_note and re.match(r"\d", plain(line)):
+                line = START_MARK + line
             if plain(line).strip() or LB_OPEN in line:
                 lines.append(line)
                 nums.append(number)
@@ -276,6 +319,28 @@ class Labeller:
                     lines.append(line)
                     nums.append(None)
         emit()
+        return out
+
+    # -- the lines of one verse -------------------------------------------------------------------------------------
+
+    def tail_numbers(self, u: Unit) -> List[str]:
+        found = (self.labels[ord(m.group(1)) - BASE] for x in u.lines for m in re.finditer(f"{LB_OPEN}(.){LB_CLOSE}", x))
+        return [x.num for x in found if x.kind == "tail"]
+
+    def join_verses(self, units: List[Unit]) -> List[Unit]:
+        """Source paragraphs whose line codes number the same verse make one stanza."""
+        out: List[Unit] = []
+        for u in units:
+            numbers = self.tail_numbers(u)
+            if numbers:
+                u.kind = "verse"
+                if out and self.tail_numbers(out[-1])[-1:] == numbers[:1]:
+                    previous = out[-1]
+                    previous.lines += u.lines
+                    previous.line_numbers += u.line_numbers
+                    previous.refs = previous.refs + u.refs
+                    continue
+            out.append(u)
         return out
 
     # -- resolving the labels ---------------------------------------------------------------------------------------
@@ -320,7 +385,7 @@ class Labeller:
                         new = f"{d} {lab.num} {d}"
                 else:
                     ledger.remove("repeated-number", lab.num)
-                    new = lab.pre or ""
+                    new = lab.pre + HALF if lab.pre else ""
             elif lab.kind == "start":
                 if k in keep:
                     new = START_MARK + (lab.pre or "") + lab.num + (lab.post or "")
@@ -367,6 +432,8 @@ def append_number(line: str, number: str, danda: str) -> str:
     end = re.search(rf"({DANDA})$", bare(line))
     if end and end.group(1) in ("//", "||", "॥"):
         return f"{line} {number} {end.group(1)}"
+    if end:  # the single danda that closes the line opens the number
+        return f"{line} {number} {dict(zip(('/', '|'), ('//', '||'))).get(end.group(1), '॥')}"
     return f"{line} {danda} {number} {danda}"
 
 
@@ -415,7 +482,8 @@ def restore_numbers(units: List[Unit], danda: str):
         for n, unit, idx in items:
             if not idx:
                 continue
-            if runs and runs[-1][0] == n:
+            # a stanza and a paragraph of prose with one number are numbered separately
+            if runs and runs[-1][0] == n and (runs[-1][1][-1][0].kind == "prose") == (unit.kind == "prose"):
                 runs[-1][1].append((unit, idx))
             else:
                 runs.append((n, [(unit, idx)]))
@@ -442,22 +510,64 @@ def danda_style(units: List[Unit]) -> str:
     return max(counts, key=counts.get) if any(counts.values()) else "//"
 
 
+def join_pages(units: List[Unit], code: re.Pattern) -> List[Unit]:
+    """Undo the paragraph break that GRETIL made where a printed page ends in the middle of a verse or sentence."""
+    out: List[Unit] = []
+    for u in units:
+        first = bare(u.lines[0]) if u.lines else ""
+        previous = out[-1] if out else None
+        if (previous and previous.lines and u.lines and previous.kind != "head" and u.kind != "head"
+                and code.match(first)):
+            last = bare(previous.lines[-1])
+            if last and not re.search(r"(?://|\|\|)[\s_*]*$", last):
+                short = all(len(bare(x)) <= 120 for x in previous.lines + u.lines)
+                half_verse = short and last.endswith("/") and len(previous.lines) <= 4 and len(u.lines) <= 4
+                if half_verse or (previous.kind != "prose" and u.kind != "prose"):
+                    previous.kind = "verse"
+                    previous.number = previous.number or u.number
+                    previous.line_numbers = (previous.line_numbers + [None] * len(previous.lines))[: len(previous.lines)]
+                    previous.line_numbers += u.line_numbers
+                    previous.lines += u.lines
+                    previous.refs = previous.refs + u.refs
+                    continue
+                if previous.kind == "prose" and u.kind == "prose":
+                    previous.lines[-1] = f"{previous.lines[-1]} {u.lines[0]}"
+                    previous.lines += u.lines[1:]
+                    previous.refs = previous.refs + u.refs
+                    continue
+        out.append(u)
+    return out
+
+
 def process(doc: Document, profile: Profile) -> Labeller:
     lab = Labeller(doc, profile)
+    if profile.page_join:
+        doc.units = join_pages(doc.units, re.compile(profile.page_join))
     units = [x for u in doc.units for x in lab.unit(u, False)]
+    if profile.merge_tail:
+        units = lab.join_verses(units)
     for note in doc.notes:
         note.units = [x for u in note.units for x in lab.unit(u, True)]
+        # a note that held nothing but a reference is left out
+        if not any(plain(x).strip() or FN_OPEN in x for u in note.units for x in u.lines):
+            note.units = []
     danda = danda_style(units)
     lab.resolve(units, danda)
     restore_numbers(units, danda)
-    doc.units = [u for u in units if u.lines]
+    doc.units = []
+    for u in (u for u in units if u.lines):
+        # nothing but footnote references: they close the block before
+        if doc.units and doc.units[-1].kind != "head" and not any(plain(x).strip() for x in u.lines):
+            doc.units[-1].lines[-1] += "".join(u.lines)
+        else:
+            doc.units.append(u)
     attach_notes(doc)
     return lab
 
 
 def attach_notes(doc: Document):
     """Move the reference of a note on a particular verse or paragraph to the end of that verse or paragraph."""
-    from .ir import FN_CLOSE, FN_OPEN
+    from .ir import FN_CLOSE
 
     targets = {}
     for u in doc.units:

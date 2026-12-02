@@ -20,7 +20,7 @@ keywords:
 
 # Pratītyasamutpādamahāyānasūtra
 
-[^1]**Āryapratītyasamutpādo nāma mahāyānasūtram |**
+**Āryapratītyasamutpādo nāma mahāyānasūtram |**
 
 evaṃ mayā śrutam | ekasmin samaye bhagavān trāyastriṃśānāṃ devānāṃ madhye viharati sma pāṇḍukambalakalpe śilātale jitāśvādimahāśrāvakaiḥ āryamaitreyāvalokiteśvaravajrahastādibhirbodhisattvairmahāsattvaiḥ aprameyaguṇaratnālaṃkṛtaiḥ mahābrahmasahāṃpatinārāyaṇamaheśvarādibhirdevaiḥ śakreṇa devānāmindreṇa gandharvarājena pañcaśikhena ca sārdham | athāvalokiteśvaro bodhisattvo mahāsattvaḥ utthāyāsanāt ekāṃsamuttarāsaṅgaṃ kṛtvā dakṣiṇaṃ jānuṃ merupṛṣṭhe 'vaṣṭabhya yena bhaganān tenāñjaliṃ praṇamya bhagavantametadavocat - ete hi bhagavan devāḥ caityanamaskriyāmaṇḍanāḥ etatpariṣanmaṇḍalapatitāḥ kathamapi brahmacaryapuṇyaprasavāḥ sadevake samārake sabrahmake loke saśramaṇabrāhmaṇaprajāsu bhikṣavo bhikṣuṇyaḥ upāsakopāsikāḥ subahulapuṇyaprasavāḥ bhagavato dharmadeśanāṃ yācante iti | tadā bhagavāṃsteṣāṃ pratītyasamutpādagāthāmavocat -
 
@@ -32,5 +32,3 @@ yadidamavalokiteśvara ayaṃ pratītyasamutpādastathāgatānāṃ dharmakāya�
 evamavocadbhagavān | sa rve ca te śrāvakāḥ, te ca bodhisattvā mahāsattvāḥ, sarvāvatī ca sā parṣat, sadevamanuṣyāsuragandharvalokaśca bhagavato bhāṣitamabhyanandan ||
 
 āryapratītyasamutpādo nāma mahāyānasūtram ||
-
-[^1]: **Vaidya 119**

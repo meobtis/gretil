@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_abhisamayAlaMkAra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhisamayAlaMkAra.xml
-source_edition: 'Ramsankar Tripathi: Abhisamayalankaravrttih Sphutartha. Sarnath : Central Institute of Higher Tibetan Studies (CIHTS), 1977.'
+source_edition: 'Ramsankar Tripathi: Abhisamayalankaravrttih Sphutartha. Sarnath: Central Institute of Higher Tibetan Studies (CIHTS), 1977.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -199,7 +199,8 @@ pratipakṣaśca vijñeyaḥ sambhārapratipatkramaḥ // 1.48 //
 
 1\. pramuditā bhūmiḥ
 
-labhyate prathamā bhūmirdaśadhā parikarmaṇā āśayo hitavastutvaṃ sattveṣu samacittatā // 1.49 //
+labhyate prathamā bhūmirdaśadhā parikarmaṇā  
+āśayo hitavastutvaṃ sattveṣu samacittatā // 1.49 //
 
 tyāgaḥ sevā ca mitrāṇāṃ saddharmālambanaiṣaṇā /  
 sadā naiṣkramyacittatvaṃ buddhakāyagatā spṛhā // 1.50 //
@@ -228,7 +229,8 @@ nirvitsarvāstisantyāgo 'navalīnānapekṣate // 1.55 //
 
 5\. sudurjayā bhūmiḥ
 
-saṃstavaṃ kulamātsaryaṃ sthānaṃ saṅgaṇikāvaham / ātmotkarṣaparāvajñe karmamārgān daśāśubhān // 1.56 //
+saṃstavaṃ kulamātsaryaṃ sthānaṃ saṅgaṇikāvaham / ātmotkarṣaparāvajñe  
+karmamārgān daśāśubhān // 1.56 //
 
 mānaṃ stambhaṃ viparyāsaṃ vimatiṃ kleśamarṣaṇam /  
 vivarjayan samāpnoti daśaitān pañcamī bhuvam // 1.57 //

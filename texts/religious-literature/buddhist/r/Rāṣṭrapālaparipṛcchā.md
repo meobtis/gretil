@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_rASTrapAlaparipRcchA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rASTrapAlaparipRcchA.xml
-source_edition: 'P.L. Vaidya, Mahayanasutrasangraha, Part I (Sutra No. 12). Darbhanga : The Mithila Institute, 1961, 120-160.'
+source_edition: 'P.L. Vaidya, Mahayanasutrasangraha, Part I (Sutra No. 12). Darbhanga: The Mithila Institute, 1961, 120-160.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

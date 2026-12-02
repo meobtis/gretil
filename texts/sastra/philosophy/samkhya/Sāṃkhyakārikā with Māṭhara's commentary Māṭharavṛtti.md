@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_IzvarakRSNa-sAMkhyakArikA-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzvarakRSNa-sAMkhyakArikA-comm.xml
 author: Īśvarakṛṣṇa
-source_edition: 'Visnu Prasada Sarma: Sāṃkhyakārikā: Māṭharācāryaviracita-"Māṭharavṛtti"-sahitā, Varanasi : The Chowkhamba Sanskrit Series Office 1970 (Chowkhamba Sanskrit Series, 296 [Work no. 56])'
+source_edition: 'Visnu Prasada Sarma: Sāṃkhyakārikā: Māṭharācāryaviracita-"Māṭharavṛtti"-sahitā, Varanasi: The Chowkhamba Sanskrit Series Office 1970 (Chowkhamba Sanskrit Series, 296 [Work no. 56])'
 contributors:
 - 'data entry: members of the Young Buddhist Association, University of Tokyo'
 - 'contribution to GRETIL: members of the Young Buddhist Association, University of Tokyo'

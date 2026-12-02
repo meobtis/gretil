@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_zivasaMkalpopaniSad
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zivasaMkalpopaniSad.xml
+source_edition: Scheftelowitz, Isidor Śivasaṅkalpopaniṣad Zeitschrift der Deutschen Morgenländischen Gesellschaft 75 201-212
 contributors:
 - 'data entry: Maximilian Mehner'
 - 'contribution to GRETIL: Maximilian Mehner'
@@ -18,47 +19,47 @@ keywords:
 
 # Śivasaṃkalpopaniṣad
 
-yénedáṃ[^1] bhūtáṃ bhúvanaṃ bhaviṣyát párigṛhītam amṛ́tena sárvam,  
-yéna yajñás tāyáte saptáhótā tan me mánaś śivásaṃkalpam[^2] astu. // 1 //
+yénedáṃ[^1] bhūtáṃ bhúvanaṃ bhaviṣyát párigṛhītam amṛ́tena sárvam,  
+yéna yajñás tāyáte saptáhótā tan me mánaś śivásaṃkalpam[^2] astu. // 1 //
 
-yéna kármāṇy apáso manīṣíṇo yajñé kṛṇvánti vidátheṣu dhī́rāḥ,  
-yád apūrváṃ yyakṣám antáḥ[^3] prajānāṃ[^4] tán me mánaś śivásaṃkalpam[^5] astu, // 2 //
+yéna kármāṇy apáso manīṣíṇo yajñé kṛṇvánti vidátheṣu dhī́rāḥ,  
+yád apūrváṃ yyakṣám antáḥ[^3] prajānāṃ[^4] tán me mánaś śivásaṃkalpam[^5] astu, // 2 //
 
-yát prajñā́nam utá céto dhṛ́tiś ca yaj jyótir antár amṛ́taṃ prajā́su,  
-yásmān ná ṛté kíṃ[^6] caná kárma kriyáte tán me mánaś śivásaṃkalpam[^7] astu. // 3 //
+yát prajñā́nam utá céto dhṛ́tiś ca yaj jyótir antár amṛ́taṃ prajā́su,  
+yásmān ná ṛté kíṃ[^6] caná kárma kriyáte tán me mánaś śivásaṃkalpam[^7] astu. // 3 //
 
-yáj jā́grato dūrám udaíti daívaṃ tád u suptásya táthaivaíti,  
-dūraṃgamáṃ[^8] jyótiṣāṃ jyótir ékaṃ tán me mánaś śivásaṃkalpam[^9] astu. // 4 //
+yáj jā́grato dūrám udaíti daívaṃ tád u suptásya táthaivaíti,  
+dūraṃgamáṃ[^8] jyótiṣāṃ jyótir ékaṃ tán me mánaś śivásaṃkalpam[^9] astu. // 4 //
 
-yásmin ṛ́cas sā́ma yájūṃṣi yásmin prátiṣṭhitā rathanābhā́v ivārā́ḥ  
-yásmiṃś[^10] cittáṃ sárvam ótam prajānāṃ[^11] tán me mánaś śivásaṃkalpam[^12] astu. // 5 //
+yásmin ṛ́cas sā́ma yájūṃṣi yásmin prátiṣṭhitā rathanābhā́v ivārā́ḥ  
+yásmiṃś[^10] cittáṃ sárvam ótam prajānāṃ[^11] tán me mánaś śivásaṃkalpam[^12] astu. // 5 //
 
-suṣārathír áśvān iva yán manuṣyā́n nenīyátebhī́śubhir vājína iva  
-hṛtprátiṣṭhaṃ yyád ajiráṃ[^13] jáviṣṭhaṃ[^14] tán me mánaś śivásaṃkalpam[^15] astu. // 6 //
+suṣārathír áśvān iva yán manuṣyā́n nenīyátebhī́śubhir vājína iva  
+hṛtprátiṣṭhaṃ yyád ajiráṃ[^13] jáviṣṭhaṃ[^14] tán me mánaś śivásaṃkalpam[^15] astu. // 6 //
 
-yád átra ṣaṣṭháṃ triśatáṃ[^16] śarīráṃ yajñásya gúhyaṃ[^17] návanā́bham ā́dyam,  
-dáśa pañcatriṃśátaṃ[^18] yyát paráṃ[^19] ca tán me mánaś śivásaṃkalpam[^20] astu. // 7 //
+yád átra ṣaṣṭháṃ triśatáṃ[^16] śarīráṃ yajñásya gúhyaṃ[^17] návanā́bham ā́dyam,  
+dáśa pañcatriṃśátaṃ[^18] yyát paráṃ[^19] ca tán me mánaś śivásaṃkalpam[^20] astu. // 7 //
 
-yé páñca pañcā́ daśatáṃ[^21] śatáṃ ca sahásraṃ ca niyútaṃ nyárbudaṃ ca,  
-te yajñacittéṣṭakāttáṃ[^22] śárīraṃ tán me mánaś śivásaṃkalpam[^23] astu. // 8 //
+yé páñca pañcā́ daśatáṃ[^21] śatáṃ ca sahásraṃ ca niyútaṃ nyárbudaṃ ca,  
+te yajñacittéṣṭakāttáṃ[^22] śárīraṃ tán me mánaś śivásaṃkalpam[^23] astu. // 8 //
 
-védāhám etáṃ púruṣaṃ mahā́ntam ādityávarṇaṃ[^24] támasaḥ[^25] parástāt,  
-tásya yóniṃ paripaśyanti dhī́rās tán me mánaś śivásaṃkalpam[^26] astu. // 9 //
+védāhám etáṃ púruṣaṃ mahā́ntam ādityávarṇaṃ[^24] támasaḥ[^25] parástāt,  
+tásya yóniṃ paripaśyanti dhī́rās tán me mánaś śivásaṃkalpam[^26] astu. // 9 //
 
-yéna kármāṇi prácaranti dhīrā víprā vācā́ mánasā kármaṇā ca,  
-saṃvvídam ánu sáṃyyanti prāṇínas tán me mánaś śivásaṃkalpam[^27] astu. // 10 //
+yéna kármāṇi prácaranti dhīrā víprā vācā́ mánasā kármaṇā ca,  
+saṃvvídam ánu sáṃyyanti prāṇínas tán me mánaś śivásaṃkalpam[^27] astu. // 10 //
 
-yé máno hṛ́dayaṃ yyé ca devā́ yé antárikṣe bahudhā́ cáranti,  
-yé śrotráṃ cakṣúṣī sáṃcaranti[^28] tán me mánaś śivásaṃkalpam[^29] astu. // 11 //
+yé máno hṛ́dayaṃ yyé ca devā́ yé antárikṣe bahudhā́ cáranti,  
+yé śrotráṃ cakṣúṣī sáṃcaranti[^28] tán me mánaś śivásaṃkalpam[^29] astu. // 11 //
 
-yéna dyaúr ugrā́ pṛthivī́ cāntárikṣaṃ yé párvatāḥ[^30] pradíśo díśaś ca,  
-yénedáṃ[^31] jágad vyā́ptaṃ prajā́nāṃ[^32] tán me mánaś śivásaṃkalpam[^33] astu. // 12 //
+yéna dyaúr ugrā́ pṛthivī́ cāntárikṣaṃ yé párvatāḥ[^30] pradíśo díśaś ca,  
+yénedáṃ[^31] jágad vyā́ptaṃ prajā́nāṃ[^32] tán me mánaś śivásaṃkalpam[^33] astu. // 12 //
 
-yénedáṃ sárvaṃ jágato babhūvúr yé devā́ ápi maható jātávedāḥ,  
-tád evā́gnitápaso jyotír ékaṃ[^34] tán me mánaś śivásaṃkalpam[^35] astu. // 13 //
+yénedáṃ sárvaṃ jágato babhūvúr yé devā́ ápi maható jātávedāḥ,  
+tád evā́gnitápaso jyotír ékaṃ[^34] tán me mánaś śivásaṃkalpam[^35] astu. // 13 //
 
 acintyaṃ[^36] cāprameyaṃ ca vyaktāvyaktaparaṃ ca yat,  
-sūkṣmāt sūkṣmataraṃ jñānaṃ tán me mánaḥ śivasaṃkalpam astu. // 14 //
+sūkṣmāt sūkṣmataraṃ jñānaṃ tán me mánaḥ śivasaṃkalpam astu. // 14 //
 
 asti vināśayitvā sarvam idaṃ nāsti punas tathaivā dṛṣṭaṃ dhruvaṃ,  
 asti nāsti hitaṃ madhyamaṃ padaṃ tan me manaḥ śivasaṃkalpam astu. // 15 //

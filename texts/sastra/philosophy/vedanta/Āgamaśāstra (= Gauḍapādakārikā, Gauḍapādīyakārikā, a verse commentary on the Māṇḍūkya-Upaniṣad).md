@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_gauDapAda-AgamazAstra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gauDapAda-AgamazAstra.xml
 author: Gauḍapāda
-source_edition: Vinayaka Ganesha Apate. Pune 1921 (Anandasrama Sanskrit Series ; 10)
+source_edition: Vinayaka Ganesha Apate. Pune 1921 (Anandasrama Sanskrit Series; 10)
 contributors:
 - 'data entry: Peter Schreiner'
 - 'contribution to GRETIL: Peter Schreiner'

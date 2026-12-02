@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_viMzatikAkArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viMzatikAkArikA.xml
-source_edition: 'Ramshankar Tripathi: Vijnaptimatratasiddhi prakarana dvayam. Varanasi : Sampurnananda Sanskrit University, 1992.'
+source_edition: 'Ramshankar Tripathi: Vijnaptimatratasiddhi prakarana dvayam. Varanasi: Sampurnananda Sanskrit University, 1992.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

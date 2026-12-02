@@ -3906,7 +3906,8 @@ sarvedevamayaṃ śubhraṃ vārāhaṃ vapurādadhe // 1,15.76 //
 gatvā hiraṇyanayanaṃ hatvā taṃ puruṣottamaḥ /  
 daṃṣṭrayoddhārayāmāsa kalpādau dharaṇīmimām // 1,15.77 //
 
-tyaktvā varāhasaṃsthānaṃ saṃsthāpya ca suradvijān svāmeva prakṛtiṃ divyāṃ yayau viṣṇuḥ paraṃ padam // 1,15.78 //
+tyaktvā varāhasaṃsthānaṃ saṃsthāpya ca suradvijān  
+svāmeva prakṛtiṃ divyāṃ yayau viṣṇuḥ paraṃ padam // 1,15.78 //
 
 tasmin hate 'mararipau prahrādau viṣṇutatparaḥ /  
 apālayat svakaṃrājyaṃ bhāvaṃ tyaktvā tadā'suram // 1,15.79 //
@@ -6431,7 +6432,8 @@ prabodhārthaṃ svayaṃ kṛṣṇa vaktumarhasi sāṃpratam // 1,25.66 //
 āsodekārṇavaṃ ghoramavibhāgaṃ tamomayam /  
 madhye caikārṇave tasmin śaṅkhacakragadādharaḥ // 1,25.67 //
 
-sahastraśīrṣā bhūtvāhaṃ sahastrākṣaḥ sahastrapāt sahastrabāhuryuktātmā śayito 'haṃ sanātanaḥ // 1,25.68 //
+sahastraśīrṣā bhūtvāhaṃ sahastrākṣaḥ sahastrapāt  
+sahastrabāhuryuktātmā śayito 'haṃ sanātanaḥ // 1,25.68 //
 
 etasminnantare dūratā paśyami hyamitaprabham /  
 koṭisūryapratīkāśaṃ bhrājamānaṃ śriyāvṛtam // 1,25.69 //
@@ -13534,8 +13536,6 @@ ninditānācarantyete varjanīyāḥ prayatnataḥ // 2,21.49 //
 
 iti śrīkūrmapurāṇe ṣaṭsāhastryāṃ saṃhitāyāmuparivibhāge ekaviśo 'dhyāya
 
-IN REE NICHT ZULÄSSIGE ZEICHEN:
-
 vyāsa uvāca  
 gomayenodakairbhūmiṃ śodhayitvā samāhitaḥ /  
 saṃnipātya dvijān sarvān sādhubhiḥ saṃnimantrayet // 2,22.1 //
@@ -13843,8 +13843,6 @@ akṛtvā mātṛyāgaṃ tu yaḥ śrāddhaṃ pariveṣayet /
 tasya krodhasamāviṣṭā hiṃsāmicchanti mātaraḥ // 2,22.100 //
 
 iti śrīkūrmapurāṇe ṣaṭsāhastryāṃ saṃhitāyāmuparivibhāge dvāviśo 'dhyāyaḥ
-
-IN REE NICHT ZULÄSSIGE ZEICHEN:
 
 vyāsa uvāca  
 daśāhaṃ prāhurāśaucaṃ sapiṇḍeṣu vipaścitaḥ /  
@@ -14204,8 +14202,6 @@ tasmād dharmaṃ purāṇaṃ ca śraddhātavyaṃ dvijātibhiḥ // 2,24.23 //
 
 iti śrīkūrmapurāṇe ṣaṭsāhastryāṃ saṃhitāyāmuparivibhāge caturviśo 'dhyāyaḥ
 
-IN REE NICHT ZULÄSSIGE ZEICHEN:
-
 vyāsa uvāca  
 eṣa vo 'bhihitaḥ kṛtsno gṛhasthāśramavāsinaḥ /  
 dvijāteḥ paramo dharmo vartanāni nibodhata // 2,25.1 //
@@ -14272,8 +14268,6 @@ yor'tho dharmāya nātmārthaḥ sor'tho 'narthastathetaraḥ /
 tasmādarthaṃ samāsādya dadyād vai juhuyād yajet // 2,25.21 //
 
 iti śrīkūrmapurāṇe ṣaṭsāhastryāṃ saṃhitāyāmuparivibhāge pañcaviṃśo 'dhyāyaḥ
-
-IN REE NICHT ZULÄSSIGE ZEICHEN:
 
 vyāsa uvāca  
 athātaḥ saṃpravakṣyāmi dānadharmamanuttamam /  

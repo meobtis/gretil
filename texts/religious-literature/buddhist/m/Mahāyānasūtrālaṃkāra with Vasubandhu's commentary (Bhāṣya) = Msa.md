@@ -2436,7 +2436,9 @@ satkāralābhaiḥ paricaryayā ca seveta mitraṃ pratipattitaś ca |
 
 iti | sevāyās tu |
 
-17.11c-d dharme tathājñāśaya eva dhīmān mitraṃ pragacchet samaye nataś ca || 17.11 ||
+17.11c-d
+
+dharme tathājñāśaya eva dhīmān mitraṃ pragacchet samaye nataś ca || 17.11 ||
 
 iti trividhaṃ nimittaṃ | ājñātukāmatā | kālajñatā | nirmānatā ca |
 
@@ -3090,7 +3092,9 @@ sarvatragā ca saikāṃśā naikāṃśopaniṣanmatā |
 
 sā ca śamathavipaśyanā **sarvatragā** yaṃ yaṃ guṇam ākaṅkṣati tatra tatra tadbhāvanāt | yathoktaṃ sūtre | ākaṅkṣed bhikṣur aho vatāhaṃ kāmair iti vistreṇa yāvat tena bhikṣuṇā imāv eva dvau dharmau bhāvayitavyau | yad uta śamathaś vipaśyanā cety evam ādi | **ekāṃśā** śamathavipaśyanā yadā śamathaṃ bhāvayati | vipaśyanāṃ vā | ubhayā**ṃśa** yadā yugapad ubhayaṃ bhāvayati | **upaniṣan**saṃ**matā** śamathavipaśyanā bodhisatvānām adhimukticaryābhūmau |
 
-18.67b-c prativedhe ca niryāṇe animitte hy asaṃskṛte || 18.67 ||
+18.67b-c
+
+prativedhe ca niryāṇe animitte hy asaṃskṛte || 18.67 ||
 
 pariśuddhau viśuddhau ca śamatho 'tha vipaśyanā |  
 sarvabhūmigatā dhīre sa yogaḥ sarvasādhakaḥ || 18.68 ||

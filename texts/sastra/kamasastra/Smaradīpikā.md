@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_mInanAtha-smaradIpikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mInanAtha-smaradIpikA.xml
 author: Mīnanātha
-source_edition: 'included in: Kamakunjalata, Benares : The Chowkhamba Sanskrit Series Office, 1967.'
+source_edition: 'included in: Kamakunjalata, Benares: The Chowkhamba Sanskrit Series Office, 1967.'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

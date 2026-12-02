@@ -236,8 +236,4 @@ prabhavati na tasya kiṃ cin na prabhavati śūnyatā yasya || 70 ||
 yaḥ śūnyatāṃ pratītyasamutpādaṃ madhyamāṃ pratipadaṃ ca |  
 ekārthāṃ nijagāda praṇamāmi tam apratimabuddham || 71 ||
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 Copyright (C) 2003 by Chr. Lindtner - Denmark
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

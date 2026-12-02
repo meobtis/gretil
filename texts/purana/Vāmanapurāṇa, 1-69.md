@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_vAmanapurANa1-69
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmanapurANa1-69.xml
-source_edition: 'A.S. Gupta, Varanasi : All India Kashiraj Trust 1967'
+source_edition: 'A.S. Gupta, Varanasi: All India Kashiraj Trust 1967'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -172,7 +172,9 @@ pulastya uvāca
 jyeṣṭhaḥ śreṣṭho variṣṭho 'pi ādyo 'pi bhagavāñśivaḥ /  
 kapālīli viditveśo dakṣeṇa na nimantritaḥ // 2.17 //
 
-nārada uvāca kimarthaṃ devatāśreṣṭhaḥ śūlapāṇistrilocanaḥ kapālī bhagavāñjātaḥ karmaṇā kena śaṅkaraḥ // 2.18 //
+nārada uvāca
+
+kimarthaṃ devatāśreṣṭhaḥ śūlapāṇistrilocanaḥ kapālī bhagavāñjātaḥ karmaṇā kena śaṅkaraḥ // 2.18 //
 
 śṛṇuṣvāvahito bhūtvā kathāmetāṃ purātanīm /  
 proktamādipurāṇe ca brahmaṇāvyaktamūrttinā // 2.19 //
@@ -13140,8 +13142,6 @@ ityevamuktvā vacanaṃ maharṣe viṣṇurbharadvājamṛṣiṃ mahātmā /
 vilāsalīlāgamano girīndrāt sa cābhyagacchat kurujāṅgalaṃ hi // 63.48 //
 
 iti śrīvāmanapurāṇe triṣaṣṭitamo 'dhyāyaḥ
-
-IN REE NICHT ZULÄSSIGE ZEICHEN: - #2 r̥̄ #1 Ṣ #1
 
 śrīvāmanapurāṇaṃ-64 pulastya uvāca /
 

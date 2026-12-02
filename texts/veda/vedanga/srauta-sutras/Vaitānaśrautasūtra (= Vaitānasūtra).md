@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_vaitAnazrautasUtra-vaitAnasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vaitAnazrautasUtra-vaitAnasUtra.xml
-source_edition: 'Vishva Bandhu (et al.): Vaitāna-Śrauta-Sūtra, with the commentary called Ākṣepānuvidhi by Somāditya, Hoshiarpur : Vishveshvaranand Vedic Research Institute 1967 (Vishveshvaranand Institute publication, 430; Woolner Indological Series, 13)'
+source_edition: 'Vishva Bandhu (et al.): Vaitāna-Śrauta-Sūtra, with the commentary called Ākṣepānuvidhi by Somāditya, Hoshiarpur: Vishveshvaranand Vedic Research Institute 1967 (Vishveshvaranand Institute publication, 430; Woolner Indological Series, 13)'
 contributors:
 - 'data entry: Arlo Griffiths'
 - 'contribution to GRETIL: Arlo Griffiths'

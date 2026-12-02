@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_gopathabrAhmaNa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml
-source_edition: 'Dieuke Gaastra: Das Gopatha Brāhmaṇa, Leiden : Brill 1919.'
+source_edition: 'Dieuke Gaastra: Das Gopatha Brāhmaṇa, Leiden: Brill 1919.'
 contributors:
 - 'data entry: Arlo Griffiths'
 - 'contribution to GRETIL: Arlo Griffiths'

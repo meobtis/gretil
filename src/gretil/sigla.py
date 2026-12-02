@@ -151,7 +151,6 @@ OWN = {
     'kuntaka-vakroktijIvita-comm': 'VjivC Vjiv',
     'laGkezvara-zivastuti': 'LSiv',
     'lalitavistara': 'Lal',
-    'liGgapurANa1-108': 'LiP',
     'mANDUkyopaniSad-comm': 'MandUpK MandUpKC MandUp MandUpC',
     'mAdhava-jaiminIyanyAyamAlAvistara': 'Jaim MJaiNy MJaiNyC',
     'mAdhva-anuvyAkhyAna': 'MAnuv',

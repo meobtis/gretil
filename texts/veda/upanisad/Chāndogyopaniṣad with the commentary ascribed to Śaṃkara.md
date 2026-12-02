@@ -2859,8 +2859,6 @@ dvirabhyāso 'dhyāyaparisamāptyarthaḥ ādarārthaśca //4 //
 
 **iti chāndogyopaniṣadi tṛtīyādhyāyasyaikonaviṃśaḥ khaṇḍaḥ iti cchāndogyopaniṣadbrāhmaṇe tṛtīyo 'dhyāyaḥ samāptaḥ**
 
-IN REE NICHT ZULÄSSIGE ZEICHEN:
-
 **atha caturtho 'dhyāyaḥ**
 
 ### 4,1.1

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_sArdhatrizatikAlottarAgama
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sArdhatrizatikAlottarAgama.xml
-source_edition: 'N.R. Bhatt: Sardhatrisatikalottaragama, avec le commentaire de Bhatta Ramakantha. Pondicherry : Institut Francais d''Indologie 1979. (Publications de l''Institut Francais d''Indologie, 61)'
+source_edition: 'N.R. Bhatt: Sardhatrisatikalottaragama, avec le commentaire de Bhatta Ramakantha. Pondicherry: Institut Francais d''Indologie 1979. (Publications de l''Institut Francais d''Indologie, 61)'
 contributors:
 - 'data entry: Dominic Goodall'
 - 'contribution to GRETIL: Dominic Goodall'

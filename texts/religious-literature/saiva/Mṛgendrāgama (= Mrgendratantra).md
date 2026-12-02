@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_mRgendrAgama
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mRgendrAgama.xml
-source_edition: 'Madhusudan Kaul Shastri, Bombay (Srinagar) : Nirnayasagara Press, 1930. (Kashmir Series of Texts and Studies 50) and N.R. Bhatt: Mṛgendrāgama (Kriyāpāda et Caryāpāda), avec le commentaire de Bhaṭṭa-Nārāyaṇakaṇṭha. Pondicherry : Institut Français d''Indologie, 1962. (Publications de l''Institut Français d''Indologie, 23)'
+source_edition: 'Madhusudan Kaul Shastri, Bombay (Srinagar): Nirnayasagara Press, 1930. (Kashmir Series of Texts and Studies 50) and N.R. Bhatt: Mṛgendrāgama (Kriyāpāda et Caryāpāda), avec le commentaire de Bhaṭṭa-Nārāyaṇakaṇṭha. Pondicherry: Institut Français d''Indologie, 1962. (Publications de l''Institut Français d''Indologie, 23)'
 contributors:
 - 'data entry: Dominic Goodall'
 - 'contribution to GRETIL: Dominic Goodall'
@@ -1572,7 +1572,7 @@ kṛṣṇapakṣe caturdaśyām aṣṭamyāṃ siddhadarśane
 [pūjyāḥ]
 
 gurutattulyabandhūnāṃ bhrātṝṇāṃ jyāyasāmapi  
-pūjanaṃ madhuparkādyaiḥ %[^17] // 3.21a-c //
+pūjanaṃ madhuparkādyaiḥ[^17] // 3.21a-c //
 
 Vṛtti:
 
@@ -1819,7 +1819,7 @@ yatra bīja ivārūḍho mahātantrārthapādapaḥ // 3.49 //
 
 Vṛtti:
 
-[yatra] yasmin sūtre [mahātantrārthapādapaḥ bīja iva] sakalatantrārtho bīja iva mahāvṛkṣa ārūḍhaḥ ābhāti śaktyātmanāvasthitaḥ pratibhāti [tad athaśabdādyalaṃkṛtaṃ] tadathaśabdaśivasiddhādimaṅgalyaśabdālaṃkṛtaṃ mūlasūtraṃ mūlaṃ sūtraṃ jñeyam| yathā---\`athānādimalāpeta' ityādi||% \\quote{athānādimalāpetaḥ ${\\rm \\Mrg\\VP\\ 2:1a.}$}
+[yatra] yasmin sūtre [mahātantrārthapādapaḥ bīja iva] sakalatantrārtho bīja iva mahāvṛkṣa ārūḍhaḥ ābhāti śaktyātmanāvasthitaḥ pratibhāti [tad athaśabdādyalaṃkṛtaṃ] tadathaśabdaśivasiddhādimaṅgalyaśabdālaṃkṛtaṃ mūlasūtraṃ mūlaṃ sūtraṃ jñeyam| yathā---\`athānādimalāpeta' ityādi|| athānādimalāpetaḥ ${ Mrg VP 2:1a.}$
 
 tasyoddeśakamanyatsyāt saṃkhyāsaṃjñādivācakam // 3.50 //
 
@@ -1829,11 +1829,11 @@ Vṛtti:
 
 tasya mūlasūtropakṣiptasya tantrārthasya [uddeśakam] uddeśaḥ [anyad] dvitīyamūlasūtram [syāt] yat saṃkhyāsaṃjñādivācakaṃ saṃkhyāsaṃjñādikaṃ vakti| yathehaiva---
 
-tripadārthaṃ catuṣpādaṃ mahātantraṃ jagatpatiḥ| sūtreṇaikena saṃgṛhya prāha vistaraśaḥ punaḥ|| iti|% \\quote{tripadārthaṃ catuṣpādaṃ \\devdot\\ prāha vistaraśaḥ punaḥ ${\\rm \\Mrg\\VP\\ 2:2.}$}
+tripadārthaṃ catuṣpādaṃ mahātantraṃ jagatpatiḥ| sūtreṇaikena saṃgṛhya prāha vistaraśaḥ punaḥ|| iti| tripadārthaṃ catuṣpādaṃ · prāha vistaraśaḥ punaḥ ${ Mrg VP 2:2.}$
 
 tṛtīyamapi mūlasūtratvena jñeyaṃ yatra tallakṣaṇaṃ svarūpoktiścāsti| yathā---
 
-jagajjanmasthitidhvaṃsatirobhāvavimuktayaḥ| iti|% \\quote{jagajjanmasthitidhvaṃsatirobhāvavimuktayaḥ ${\\rm \\Mrg\\VP\\ 2:3ab.}$}
+jagajjanmasthitidhvaṃsatirobhāvavimuktayaḥ| iti| jagajjanmasthitidhvaṃsatirobhāvavimuktayaḥ ${ Mrg VP 2:3ab.}$
 
 atra hi śivaḥ pāśajālamapohatīti mūlasūtropakṣiptamapohanaṃ lakṣyate| pañcavidhakṛtyātmakamapohanasvarūpamuktam| [tadanyaḥ] tatastvanyāni yāni sūtrāṇi tadvyākhyānāya pravṛttatvād [bhāṣyasaṃgrahaḥ] bhāṣyasaṃgrahatvena jñeyāni| yadvā tallakṣaṇaṃ svarūpoktiriti tairmūlasūtroddeśasūtrādibhiḥ sūtrairyadabhidheyasya lakṣaṇaṃ sā svarūpoktirjñeyā| mūlasūtradvayapramukhasūtrasaṅgrahaḥ svarūpākhyayā boddhavya ityarthaḥ|
 
@@ -1849,7 +1849,7 @@ Vṛtti:
 
 [evam] ityuktakrameṇa yo brūte vyākurute| [yaḥ] yaśca adhīte śṛṇoti tau [ubhau] dvāvapi guruśiṣyau [hatakalmaṣau] nirastapāpau [loke] jagati [dīptaṃ] śubhraṃ yaśaḥ prāpya uttarakālaṃ [śāṃkaraṃ dhāma] parameśvaratejo viśetāṃ tatsāyujyaṃ gacchetām||
 
-[anadhyāye vyākhyāne doṣaḥ] anyathā tu--- \\newpartvs
+[anadhyāye vyākhyāne doṣaḥ] anyathā tu---
 
 anadhyāye svatantroktavidhinā śṛṇvate mṛṣā // 3.52 //
 
@@ -1905,7 +1905,7 @@ tryahaṃ triphaṇini vyāle dṛṣṭe dviphaṇini dvyaham // 3.57 //
 
 Vṛtti:
 
-triphaṇini vyāle sarpe dṛṣṭe tryaham| dviphaṇini tu dvyaham anadhyāyaḥ||\\newverse
+triphaṇini vyāle sarpe dṛṣṭe tryaham| dviphaṇini tu dvyaham anadhyāyaḥ||
 
 antaḥ śavaśrutau dāhe śavagandhe kharānile  
 tadvirāmaṃ vinā khyātajantumṛtyau ca vāsaram // 3.58 //
@@ -2067,7 +2067,7 @@ adhamānapi mantrāṃstu bhāṣyeṇeha japedbudhaḥ||
 
 iti śrīmatpauṣkaroktarītyā sādhyamantrasyaiva adhamamadhyamottamatvena bhāṣyopāṃśumānasabhedena [tridhoditaṃ japaṃ kuryād] triprakāratayā japaṃ vidadhyāt|
 
-mānasādivibhāgena japtvānte siddhyapekṣayā|% \\quote{mānasādivibhāgena japvānte siddhyapekṣayā ${\\rm \\Mrg\\KP\\ 4:5ab.}$}
+mānasādivibhāgena japtvānte siddhyapekṣayā| mānasādivibhāgena japvānte siddhyapekṣayā ${ Mrg KP 4:5ab.}$
 
 iti sādhyamantrārcanaprakaraṇe 'bhihitaṃ yataḥ| [daśāṃśaṃ hutvā] japācca daśāṃśena homaṃ kṛtvā [tadyāgakumbhasnātaḥ] tadyāgāvabhṛthasnātaḥ [śubhe dine] śubhe 'hani [kṣetrasthaḥ] niyatakṣetre [siddhisaṃśrayaṃ caranvā] kṣetrāṇi vā caran [karma prārabhet] karmārambhaṃ kuryāt||
 
@@ -2302,7 +2302,7 @@ caturdalābjamadhyeṣṭyā tatsthāne pañcamaṃ yajet //[^60] 3.109 //
 
 Vṛtti:
 
-[dvijādyucchiṣṭasaṃsarge] adīkṣitabrāhmaṇādyucchiṣṭasaṅkare puruṣāghoravāmājā jātīśā brāhmaṇāditaḥ iti% \\quote{puruṣāghoravāmājā jātīśā brāhmaṇāditaḥ ${\\rm \\Kir\\ 46:6cd.}$}[^61]
+[dvijādyucchiṣṭasaṃsarge] adīkṣitabrāhmaṇādyucchiṣṭasaṅkare puruṣāghoravāmājā jātīśā brāhmaṇāditaḥ iti puruṣāghoravāmājā jātīśā brāhmaṇāditaḥ ${ Kir 46:6cd.}$[^61]
 
 śrīkiraṇoktatajjātyadhipatayaḥ kramād [vaktrādyanyatamaṃ guṇaṃ] tatpuruṣabahurūpavāmadevasadyojātamantrāḥ [daturdalābjamadhyeṣṭyā] caturdalapadmamadhyayogena pūjyāḥ| evaṃ jātyanusāreṇa madhye 'rcya tatsthāne [pañcamam] īśānabhaṭṭārakaṃ [yajed] arcayet|
 
@@ -2481,11 +2481,11 @@ Vṛtti:
 
 [eteṣvanyatame kāle ucyamānavat vakṣyamāṇarītyā śambhoḥ pavitramāpādya maheśvaramūrdhni pavitrāṇyāropya vārṣikaṃ vidhiṃ pūrayet pratyabdamanuṣṭheyaṃ nityāṅgabhūtaṃ prāyaścittātmakaṃ vidhiṃ samāpayet][^91][^92][^93][^94][^95][^96]
 
-\\gap\\ tatkathanamathādhikyata iti prakaraṇasambandhaḥ| liṅgaṃ parameśvarapūjādhikaraṇam| amarārcitam iti liṅgārādhanatastatprāptirjanānāmiti jñāpayitum| tathā coktaṃ śrīmanmaye---
+[gap] tatkathanamathādhikyata iti prakaraṇasambandhaḥ| liṅgaṃ parameśvarapūjādhikaraṇam| amarārcitam iti liṅgārādhanatastatprāptirjanānāmiti jñāpayitum| tathā coktaṃ śrīmanmaye---
 
 ādityā vasavo rudrā ṛṣayaśca mahaujasaḥ| vidhivalliṅgamārādhya padamisṭ.atamaṃ gatāḥ|| iti|
 
-[vyaktaṃ] pratimā| avyaktam anabhivyaktāṅgam| ubhayātmakaṃ vyaktāvyaktaṃ mukhaliṅgamityarthaḥ| \\gap\\ siddhyarthaṃ sādhaka ātmanaḥ kṛte sthāpayet paraiḥ samayisādhakaputrakādibhiḥ abhyarthito vā guruḥ ācāryaḥ pratiṣṭhāpayet| parairiti viśeṣaṇād guroḥ pare ye sādhakādayastaistadevaṃsiddhaye ātmanaḥ pratiṣṭhā kāryā| ācāryeṇa tu caturṇāmapīti tātparyam||
+[vyaktaṃ] pratimā| avyaktam anabhivyaktāṅgam| ubhayātmakaṃ vyaktāvyaktaṃ mukhaliṅgamityarthaḥ| [gap] siddhyarthaṃ sādhaka ātmanaḥ kṛte sthāpayet paraiḥ samayisādhakaputrakādibhiḥ abhyarthito vā guruḥ ācāryaḥ pratiṣṭhāpayet| parairiti viśeṣaṇād guroḥ pare ye sādhakādayastaistadevaṃsiddhaye ātmanaḥ pratiṣṭhā kāryā| ācāryeṇa tu caturṇāmapīti tātparyam||
 
 tadeva liṅga viśinaṣṭi---
 
@@ -2735,41 +2735,41 @@ kāle hitvāpāsravaṃ dehamāste svātmanyevāścaryacaryādhivāsaḥ // 4.65
 
 [^12]: samāptaśca vidyāpādaḥ
 
-[^13]: This indicates that the \\CP\\ is the last of the text
+[^13]: This indicates that the CP is the last of the text
 
-[^14]: sādhāraṇāsādhāraṇācāra@ \\Brunner; sādhāraṇācāra@ \\Bhatt
+[^14]: sādhāraṇāsādhāraṇācāra@ Brunner; sādhāraṇācāra@ Bhatt
 
-[^15]: niśācūrṇamiśreṇa vā \\Brunner; niśācūrṇamiśreṇa \\Bhatt
+[^15]: niśācūrṇamiśreṇa vā Brunner; niśācūrṇamiśreṇa Bhatt
 
-[^16]: Kiraṇa 40:11c--13c (with many deviations from \\edD)
+[^16]: Kiraṇa 40:11c--13c (with many deviations from edD)
 
 [^17]: full line: pūjanaṃ madhuparkādyaiḥ svakāle strīniveṣaṇam (MrgT_3.21)
 
-[^18]: aṣṭakādiṣu \\Brunner; [aṣṭakādiṣu] \\Bhatt
+[^18]: aṣṭakādiṣu Brunner; [aṣṭakādiṣu] Bhatt
 
-[^19]: paraścāvasaraprāptaḥ = \\Mrg\\CP\\ 1c
+[^19]: paraścāvasaraprāptaḥ = Mrg CP 1c
 
-[^20]: sā śaktirāpatatyādyā puṃso janmanyapaścime| \\Svayam\\ 1:16cd
+[^20]: sā śaktirāpatatyādyā puṃso janmanyapaścime| Svayam 1:16cd
 
-[^21]: śaktirāpatatyādyā \\Brunner\\ (with most other sources);
+[^21]: śaktirāpatatyādyā Brunner (with most other sources);
 
-[^22]: śaktirāpatatyārdrā \\Bhatt
+[^22]: śaktirāpatatyārdrā Bhatt
 
-[^23]: @śaktyāghrātānām \\Brunner; @śaktyantaritānām \\Bhatt
+[^23]: @śaktyāghrātānām Brunner; @śaktyantaritānām Bhatt
 
-[^24]: @brāhmaṇādijāti@ \\Brunner; @brāhmaṇajāti@ \\Bhatt
+[^24]: @brāhmaṇādijāti@ Brunner; @brāhmaṇajāti@ Bhatt
 
 [^25]: The text of this verse is awkward if it really means
 
-[^26]: what \\Narayana\\ makes of it.
+[^26]: what Narayana makes of it.
 
-[^27]: @yogikaraṇīsūtrādikārakam \\Brunner; @yogiprākaraṇikasūtrādhikārakam \\Bhatt
+[^27]: @yogikaraṇīsūtrādikārakam Brunner; @yogiprākaraṇikasūtrādhikārakam Bhatt
 
-[^28]: \\Bhatt's reading would indeed give what seems a strange gloss here,
+[^28]: Bhatt's reading would indeed give what seems a strange gloss here,
 
 [^29]: making a reference to three of the śāstrasambandhas out of
 
-[^30]: the word kāraka; but \\Brunner's too is not smooth. She suggests
+[^30]: the word kāraka; but Brunner's too is not smooth. She suggests
 
 [^31]: (1985:362, fn.5) that the karaṇīsūtra is used to trace the box
 
@@ -2779,25 +2779,25 @@ kāle hitvāpāsravaṃ dehamāste svātmanyevāścaryacaryādhivāsaḥ // 4.65
 
 [^34]: six-fold sambandha in tantrāvatāra
 
-[^35]: Cf. \\Svayam\\ 5:12cd---also \\RauS\\ 3:25; \\Parakhya\\ 3:73
+[^35]: Cf. Svayam 5:12cd---also RauS 3:25; Parakhya 3:73
 
-[^36]: \\Nisvasa\\Guhya\\ 7:270; \\Mat\\VP\\ 18:115; \\Malini\\ 3:25
+[^36]: Nisvasa Guhya 7:270; Mat VP 18:115; Malini 3:25
 
-[^37]: @sūtrasaṅgrahaḥ \\Brunner; @sūtrasaṃgraha@ \\Bhatt
+[^37]: @sūtrasaṅgrahaḥ Brunner; @sūtrasaṃgraha@ Bhatt
 
-[^38]: pūrvavyākhyānapratyavamarśanāt \\Brunner; pūrvavyākhyāne pratyahaṃ vimarśanāt \\Bhatt
+[^38]: pūrvavyākhyānapratyavamarśanāt Brunner; pūrvavyākhyāne pratyahaṃ vimarśanāt Bhatt
 
 [^39]: NOTE reference to yogapīṭhalakṣaṇa in Kiraṇa,
 
-[^40]: which may be a reference to the description in \\Kir\\ 31
+[^40]: which may be a reference to the description in Kir 31
 
-[^41]: mantryādiṣu \\Brunner; mantrādiṣu \\Bhatt
+[^41]: mantryādiṣu Brunner; mantrādiṣu Bhatt
 
 [^42]: Brunner has followed the reading of 2 IFP transcripts
 
 [^43]: [corrected on p.328 from @jṛmbhāsanāsaṃsthitī]
 
-[^44]: \\Ped\\ mistakenly prints mahyāṃ for mahyaṃ
+[^44]: Ped mistakenly prints mahyāṃ for mahyaṃ
 
 [^45]: Note here that amatra is a water-pot
 
@@ -2809,9 +2809,9 @@ kāle hitvāpāsravaṃ dehamāste svātmanyevāścaryacaryādhivāsaḥ // 4.65
 
 [^49]: she finds no instructions in the South Indian Kāmika or Pauṣkara, but
 
-[^50]: for the Kiraṇa she refers to \\Kir\\ \\CP\\ 1 (for samayin and putraka),
+[^50]: for the Kiraṇa she refers to Kir CP 1 (for samayin and putraka),
 
-[^51]: \\Kir\\ \\CP\\ 19 (for sādhaka), \\CP\\ 8 (for āśrama) and \\CP\\ 9 (for gocara).
+[^51]: Kir CP 19 (for sādhaka), CP 8 (for āśrama) and CP 9 (for gocara).
 
 [^52]: This vakṣyamāṇavat indicates that there must have been something in the
 
@@ -2819,29 +2819,29 @@ kāle hitvāpāsravaṃ dehamāste svātmanyevāścaryacaryādhivāsaḥ // 4.65
 
 [^54]: liṅgas given as an appendix that Bhatt holds to be from a later part of
 
-[^55]: the \\CP. [Brunner says the same in her note 1985:393, n.3]
+[^55]: the CP. [Brunner says the same in her note 1985:393, n.3]
 
-[^56]: dhāmaśaṅkuṣu \\Brunner; grāmaśaṅkuṣu \\Bhatt
+[^56]: dhāmaśaṅkuṣu Brunner; grāmaśaṅkuṣu Bhatt
 
-[^57]: \\Mrg\\CP\\ 100ab
+[^57]: Mrg CP 100ab
 
-[^58]: \\Mrg\\CP\\ 95cd
+[^58]: Mrg CP 95cd
 
-[^59]: \\Mrg\\CP\\ 60cd.
+[^59]: Mrg CP 60cd.
 
-[^60]: tatsthāne \\Brunner; kasthāne \\Bhatt
+[^60]: tatsthāne Brunner; kasthāne Bhatt
 
 [^61]: Also quoted as Somaśambhupaddhati, prāyaścittavidhi 89ab
 
-[^62]: tatsthāne \\Brunner; kasthāne \\Bhatt
+[^62]: tatsthāne Brunner; kasthāne Bhatt
 
-[^63]: tatsthāne \\Brunner; kasthāne \\Bhatt
+[^63]: tatsthāne Brunner; kasthāne Bhatt
 
 [^64]: Source unknown of this śruti
 
-[^65]: tatsthāne \\Brunner; kasthāne \\Bhatt
+[^65]: tatsthāne Brunner; kasthāne Bhatt
 
-[^66]: @saṅkare \\Brunner; @saṃkrame \\Bhatt
+[^66]: @saṅkare Brunner; @saṃkrame Bhatt
 
 [^67]: \`Or if it falls and breaks' [Brunner]
 
@@ -2851,7 +2851,7 @@ kāle hitvāpāsravaṃ dehamāste svātmanyevāścaryacaryādhivāsaḥ // 4.65
 
 [^70]: does this help?
 
-[^71]: Source unknown; but cf. \\Kir\\ 43:2
+[^71]: Source unknown; but cf. Kir 43:2
 
 [^72]: Brunner (1985:407) suggests that the sense is
 
@@ -2871,47 +2871,47 @@ kāle hitvāpāsravaṃ dehamāste svātmanyevāścaryacaryādhivāsaḥ // 4.65
 
 [^80]: that is in the centre of the brahmamantras [viz. aghora]'.
 
-[^81]: jātāṃhasā@ \\Brunner; jātāṃhaso \\Bhatt
+[^81]: jātāṃhasā@ Brunner; jātāṃhaso Bhatt
 
-[^82]: Thus correction of \\Brunner; \\Bhatt\\ reads: [jātāṃhasaḥ sakhyā] pūrvoktamahāpātakādiyogino 'nucareṇa [hṛtaṃ] [kārakaṃ]
+[^82]: Thus correction of Brunner; Bhatt reads: [jātāṃhasaḥ sakhyā] pūrvoktamahāpātakādiyogino 'nucareṇa [hṛtaṃ] [kārakaṃ]
 
-[^83]: sakhyānekāhike \\Brunner; sakhyādanekāhike \\Bhatt
+[^83]: sakhyānekāhike Brunner; sakhyādanekāhike Bhatt
 
-[^84]: N.B. \\Mrg\\CP\\ 125--6 have been adopted into
+[^84]: N.B. Mrg CP 125--6 have been adopted into
 
 [^85]: Trilocana's Prāyaścittasamuccaya as verses 6--7.
 
-[^86]: QUOTATION of \\Mrg\\CP\\ 2
+[^86]: QUOTATION of Mrg CP 2
 
-[^87]: \\Kir\\ 44:11--12b, 15c--16a
+[^87]: Kir 44:11--12b, 15c--16a
 
-[^88]: \\Kir\\ 44:15ab
+[^88]: Kir 44:15ab
 
-[^89]: \\Kir\\ 44:12c--13c
+[^89]: Kir 44:12c--13c
 
-[^90]: sarvacchidraharaścānyo \\Bhatt; sarvacchidrāpahaścānyo \\Brunner
+[^90]: sarvacchidraharaścānyo Bhatt; sarvacchidrāpahaścānyo Brunner
 
 [^91]: The above bracketed portion is presumably an addition of the editor;
 
 [^92]: what follows below is a fragment transmitted \`au début du Yogapāda'
 
-[^93]: of a single MS: GOML D5470 (Bhatt's \\msC). It appears to be a fragment
+[^93]: of a single MS: GOML D5470 (Bhatt's msC). It appears to be a fragment
 
 [^94]: of instructions about liṅgapratiṣṭhā, to which a forward reference
 
-[^95]: was made by \\Narayana\\ earlier in his commentary on the caryāpāda,
+[^95]: was made by Narayana earlier in his commentary on the caryāpāda,
 
 [^96]: and which therefore probably also belonged to the caryāpāda:
 
-[^97]: \\Kir\\ 51:49cd; Brunner points out that the line is
+[^97]: Kir 51:49cd; Brunner points out that the line is
 
 [^98]: also to be found as Uttarakāmika 37:61cd.
 
-[^99]: The text is evidently incomplete; all the MSS used by \\Bhatt\\ and
+[^99]: The text is evidently incomplete; all the MSS used by Bhatt and
 
 [^100]: the two extra transcripts consulted by Mme Brunner end in the
 
-[^101]: middle of the commentary on \\CP\\ 130. Only some of them add a colophon.
+[^101]: middle of the commentary on CP 130. Only some of them add a colophon.
 
 [^102]: Some quoted fragments not found in the printed editions are gathered
 
@@ -2919,9 +2919,9 @@ kāle hitvāpāsravaṃ dehamāste svātmanyevāścaryacaryādhivāsaḥ // 4.65
 
 [^104]: as Brunner observes (1985:412, n.2), is part of the conclusion to the
 
-[^105]: tantra quoted by \\Agh\\ in his \\MrgVD\\ when glossing
+[^105]: tantra quoted by Agh in his MrgVD when glossing
 
-[^106]: \\Narayana's opening verses: yadvakṣyatyupasaṃhāre
+[^106]: Narayana's opening verses: yadvakṣyatyupasaṃhāre
 
 [^107]: ityetatkāmikaṃ jñānamavāptaṃ parameśvarāt| iti| tathā---
 

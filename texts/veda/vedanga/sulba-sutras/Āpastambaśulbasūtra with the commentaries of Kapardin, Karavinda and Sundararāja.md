@@ -908,8 +908,7 @@ ardhapramāṇena pādapramāṇaṃ vidhīyate /
 
 pramāṇasyārdhapramāṇena pādapramāṇaṃ vidhīyate / asyaiva kāraṇamāha-
 
-ardhasya dvipramāṇāyāḥ pādapūraṇatvāt ||
-
+ardhasya dvipramāṇāyāḥ pādapūraṇatvāt ||  
 tṛtīyena navamī kalā || 3.10 ||
 
 ardhasya dvipramāṇā puruṣamātrī / pādānāṃ pūraṇaṃ yataḥ / taduktaṃ--"dvābhyāṃ catvāri' iti / tṛtīyena navamī kalā, pramāṇatṛtīyena navamī kalā -- navamoṃ'śa ityarthaḥ / tadapyuktaṃ-- tribhirnaveti.

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_vallabhadeva-subhASitAvali-1-1040
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vallabhadeva-subhASitAvali-1-1040.xml
 author: Vallabhadeva
-source_edition: P. Peterson, Bombay 1886 (Bombay Sanskrit Series ; 31)
+source_edition: P. Peterson, Bombay 1886 (Bombay Sanskrit Series; 31)
 contributors:
 - 'data entry: n.n.'
 - 'contribution to GRETIL: n.n.'

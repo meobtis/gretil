@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_AGgirasasmRti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AGgirasasmRti.xml
+source_edition: A. N. Krishna Aiyangar Āṅgirasasmṛti Madras Adyar Library The Adyar Library Series 84
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

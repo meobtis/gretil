@@ -91,7 +91,8 @@ sacandanā cotpalapadmagarbhā papāta vṛṣṭirgaganādanabhrāt // 1.21 //
 vātā vavuḥ sparśasukhā manojñā divyāni vāsāṃsyavapātayantaḥ /  
 sūryaḥ sa evābhyadhikaṃ cakāśe jajvāla saumyārciranīrito 'gniḥ // 1.22 //
 
-prāguttare cāvasathapradeśe kūpaḥ svayaṃ prādurabhūtsitāmbuḥ antaḥpurāṇyāgatavismayāni yasmin kriyāstīrtha iva pracakruḥ // 1.23 //
+prāguttare cāvasathapradeśe kūpaḥ svayaṃ prādurabhūtsitāmbuḥ  
+antaḥpurāṇyāgatavismayāni yasmin kriyāstīrtha iva pracakruḥ // 1.23 //
 
 dharmārthibhirbhūtagaṇaiśca divyaistaddarśanārtha vanamāpupūre /  
 kautūhalenaiva ca pādapebhyaḥ puṣpāṇyakāle 'pyavapātayadbhiḥ // 1.24 //
@@ -1411,7 +1412,8 @@ jālinā svastikāṅkena cakramadhyena pāṇinā /
 muñca kanthaka mā bāṣpaṃ darśiteyaṃ sadaśvatā /  
 mṛṣyatāṃ saphalaḥ śīghraṃ śramaste 'yaṃ bhaviṣyati // 6.55 //
 
-maṇitsaruṃ chandakahastasaṃsthaṃ tataḥ sa dhīro niśitaṃ gṛhītvā kośādasiṃ kañcanabhakticitraṃ bilādivaśīviṣamudbabarha // 6.56 //
+maṇitsaruṃ chandakahastasaṃsthaṃ tataḥ sa dhīro niśitaṃ gṛhītvā  
+kośādasiṃ kañcanabhakticitraṃ bilādivaśīviṣamudbabarha // 6.56 //
 
 niṣkāsya taṃ cotpalapattranīlaṃ ciccheda citraṃ mukuṭaṃ sakeśam /  
 vikīryamāṇāṃśukamantarīkṣe cikṣepa cainaṃ sarasīva haṃsam // 6.57 //
@@ -1570,7 +1572,8 @@ tasmādimaṃ nārhasi tāta hātuṃ jijīviṣordehamiveṣṭamāyuḥ // 7.3
 brahmarṣirājarṣisurarṣijuṣṭaḥ puṇyaḥ samīpe himavān hi śailaḥ /  
 tapāṃsi tānyeva tapodhanānāṃ yatsaṃnikarṣādbahulībhavanti // 7.39 //
 
-tīrthāni puṇyāyānyabhitastathaiva sopānabhūtāni nabhastalasya juṣṭāni dharmātmabhirātmavadbhirdevarṣibhiścaiva maharṣibhiśca // 7.40 //
+tīrthāni puṇyāyānyabhitastathaiva sopānabhūtāni nabhastalasya  
+juṣṭāni dharmātmabhirātmavadbhirdevarṣibhiścaiva maharṣibhiśca // 7.40 //
 
 itaśca bhūyaḥ kṣamamuttaraiva diksevituṃ dharmīvaśeṣahetoḥ /  
 na tu kṣamaṃ dakṣiṇato budhena padaṃ bhavedekamapi prayātum // 7.41 //
@@ -2377,7 +2380,8 @@ kāmārthamāśākṛpaṇastapasvī mṛtyuṃ śramaṃ cārchati jīvalokaḥ
 gītairhiyante hi mṛgā vadhāya rūpārthamagnau śalabhāḥ patanti /  
 matsyo giratyāyasamāmiṣārthī tasmādanartha viṣayāḥ phalanti // 11.35 //
 
-kāmāstu bhogā iti yanmatiḥ syādbhogā na kecitparigaṇyamānāḥ vastrādayo dravyaguṇā hi loke duḥkhapratīkāra iti pradhāryāḥ // 11.36 //
+kāmāstu bhogā iti yanmatiḥ syādbhogā na kecitparigaṇyamānāḥ  
+vastrādayo dravyaguṇā hi loke duḥkhapratīkāra iti pradhāryāḥ // 11.36 //
 
 iṣṭaṃ hi tarṣapraśamāya toyaṃ kṣunnāśahetoraśanaṃ tathaiva /  
 vātātapāmbvāvaraṇāya veśma kaupīnaśītāvaraṇāya vāsaḥ // 11.37 //
@@ -2659,7 +2663,8 @@ tṛtīyaṃ labhate dhyānaṃ sukhaṃ prītivivarjitam // 12.54 //
 yastu tasminsukhe magno na viśeṣāya yatnavān /  
 śubhakṛtsnaiḥ sa sāmānyaṃ sukhaṃ prāpnoti daivataiḥ // 12.55 //
 
-tādṛśaṃ sukhāmāsādya yo na rajyatyupekṣakaḥ caturtha dhyānamāpnoti sukhaduḥkhavivarjitam // 12.56 //
+tādṛśaṃ sukhāmāsādya yo na rajyatyupekṣakaḥ  
+caturtha dhyānamāpnoti sukhaduḥkhavivarjitam // 12.56 //
 
 tatra kecidvyavasyanti mokṣa ityabhimāninaḥ /  
 sukhaduḥkhaparityāgādavyāpārācca cetasaḥ // 12.57 //

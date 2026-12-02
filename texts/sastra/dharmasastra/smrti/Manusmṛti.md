@@ -7,11 +7,11 @@ script: iast
 language: sa
 gretil_id: sa_manusmRti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_manusmRti.xml
-source_edition: Manusmṛti with the commentary of Kullūka Bhaṭṭa, based onShastri 1983, compared withŚāstrī 1982.
+source_edition: Manusmṛti with the commentary of Kullūka Bhaṭṭa, based on Shastri 1983, compared with Śāstrī 1982. | Manusmṛti with the commentary of Medhātithi, based on the Calcutta Edition from 1967 and Jha 1992. | J.L. Shastri Manusmṛti with the Sanskrit commentary Manvartha-Muktāvalī of Kullūka Bhaṭṭa Delhi Motilal Banarsidass | Haragovinda Śāstrī Gopāla Śāstrī Nene Manusmṛti with the Manvartha-Muktāvalī of Kullūka Bhaṭṭa Varanasi Chaukhambha Sanskrit Sansthan The Kashi Sanskrit series 114 | Manu Manusmṛtiḥ medātithibhāṣyasamalaṅkṛtā Calcutta Manasukharay Mor | Gaṅgānātha Jha Manu-smṛti with the “Manubhāṣya” of Medhātithi Delhi Parimal Publications Parimal Sanskrit Series 33
 contributors:
-- 'data entry: Michio Yano'
-- 'contribution to GRETIL: Michio Yano'
-- 'analysis and proofreading: Michio Yano'
+- 'data entry: Michio Yano, Yasuke Ikari'
+- 'contribution to GRETIL: Michio Yano, Yasuke Ikari'
+- 'analysis and proofreading: Michio Yano, Yasuke Ikari'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

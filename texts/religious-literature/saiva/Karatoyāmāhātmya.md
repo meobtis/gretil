@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_karatoyAmAhAtmya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_karatoyAmAhAtmya.xml
-source_edition: 'included as Appendix I in: Prabhas Chandra Sen: Mahasthan and Its Environs, Rajshahi, Bengal : Varendra Research Society 1929 (Varendra Research Society''s Monographs, 2)'
+source_edition: 'included as Appendix I in: Prabhas Chandra Sen: Mahasthan and Its Environs, Rajshahi, Bengal: Varendra Research Society 1929 (Varendra Research Society''s Monographs, 2)'
 contributors:
 - 'data entry: Arlo Griffiths'
 - 'contribution to GRETIL: Arlo Griffiths'

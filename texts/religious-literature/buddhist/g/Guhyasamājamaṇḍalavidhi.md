@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_dIpaMkarabhadra-guhyasamAjamaNDalavidhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarabhadra-guhyasamAjamaNDalavidhi.xml
 author: Dīpaṃkarabhadra
-source_edition: ': MS Niedersäsische Staats- und Universitätsbibliothek Göttingen, Cod. ms. sanscr. 257 Additional References: Dhīḥ 42 (2006:109-154)'
+source_edition: 'MS Niedersäsische Staats- und Universitätsbibliothek Göttingen, Cod. ms. sanscr. 257 Additional References: Dhīḥ 42 (2006:109-154)'
 contributors:
 - 'data entry: S. Klein-Schwind'
 - 'contribution to GRETIL: S. Klein-Schwind'
@@ -477,8 +477,7 @@ khānayet kṣmāṃ sunirvighnāṃ gartāpūre 'pi ayaṃ kramaḥ || 145
 ācīrṇapūrvasaṃsevo mañjuvajrātmayogavān |  
 saṃskṛtya maṇḍalasthānaṃ saṃhāryaiḥ pūjayānvitaḥ || 146
 
-vighnāricakrayogasthaḥ svābhiṣekaṃ samādadhet |
-
+vighnāricakrayogasthaḥ svābhiṣekaṃ samādadhet |  
 duṣṭān nikṛntayed evaṃ yogād vā svādhidaivatāt | 147
 
 oṃ bhūḥ kham iti mantreṇa viyadbhūtāṃ vasundharām |  
@@ -608,9 +607,12 @@ paralokārthinaḥ puṃsaḥ puṣkalaṃ tv aihikaṃ phalam || 187
 evam uktvā tu tān śiṣyān dhiyā svāntar niveśitān |  
 prāgvad vajrābjasaṃśuddhān iha dvāre tu yācayet || 188
 
-tvam me śāstā mahārata icchāmy ahaṃ mahānātha mahābodhinayaṃ dṛḍham || 189
+tvam me śāstā mahārata  
+icchāmy ahaṃ mahānātha mahābodhinayaṃ dṛḍham || 189
 
-dehi me samayaṃ tattvaṃ bodhicittaṃ ca dehi me | buddhaṃ dharmaṃ ca saṃghaṃ ca dehi me śaraṇatrayam praveśayasva māṃ nātha mahāmokṣapuraṃ varam | 190
+dehi me samayaṃ tattvaṃ bodhicittaṃ ca dehi me | buddhaṃ dharmaṃ ca saṃghaṃ ca dehi me śaraṇatrayam
+
+praveśayasva māṃ nātha mahāmokṣapuraṃ varam | 190
 
 trir uccārya ca tān śiṣyān jñātvā sadbhaktivatsalān |  
 pradhānaṃ śiṣyam ekaṃ tu kṛtvā brūyād idaṃ vacaḥ || 191
@@ -955,8 +957,7 @@ pañcākṣarair athāpy evaṃ vācyaṃ satsaṃvaragrahe || 293
 
 adya tvaṃ sarvatathāgatakule praviṣṭaḥ | tad ahaṃ te vajrajñānam utpādayāmi yena jñānena tvaṃ sarvatathāgatasiddhīr api prāpsyasi kim utānyāḥ siddhīḥ | na ca tvayādṛṣṭamaṇḍalasya purato vaktavyaṃ | mā te samayo vyathed iti tad dhṛdi vajram āsthāpya |
 
-oṃ vajrasattvaḥ svayaṃ te 'dya hṛdaye samavasthitaḥ |
-
+oṃ vajrasattvaḥ svayaṃ te 'dya hṛdaye samavasthitaḥ |  
 nirbhidya tatkṣaṇaṃ yāyād yadi brūyā imaṃ nayam | 294
 
 padmasthaṃ tryakṣarojjvalaṃ pāyayed amṛtaṃ pañca ||
@@ -1043,9 +1044,9 @@ samantabhadra sarvātmā vajragarvāpatiḥ patiḥ | 311
 
 ghaṇṭāṃ tattvena saṃgrāhya
 
-iyaṃ sā sarvabuddhānāṃ prajñāghoṣānugā smṛtā |
+iyaṃ sā sarvabuddhānāṃ prajñāghoṣānugā smṛtā |  
+tvayāpi hi sadā dhāryā bodhir agrā jinair matā | 312
 
-tvayāpi hi sadā dhāryā bodhir agrā jinair matā | 312  
 tāṃ taddharmeṇa vādayet || 313
 
 svabhāvaśuddho hi bhavaḥ svabhāvair vibhavīkṛtaḥ |  
@@ -1295,8 +1296,7 @@ datte 'smai sarvabuddhebhyo dattaṃ bhavati śāśvatam || 391
 adya vaḥ saphalaṃ janma yad asmin supratiṣṭhitāḥ |  
 samāḥ samayadevānāṃ bhavitā stha na saṃśayaḥ || 392
 
-adyābhiṣiktā āyuṣmantaḥ sarvabuddhaiḥ savajribhiḥ |
-
+adyābhiṣiktā āyuṣmantaḥ sarvabuddhaiḥ savajribhiḥ |  
 traidhātukamahārājyaṃ rājādhipatayaḥ sthirāḥ | 393
 
 adya mārān vinirjitya praviṣṭāḥ paramaṃ puram |  

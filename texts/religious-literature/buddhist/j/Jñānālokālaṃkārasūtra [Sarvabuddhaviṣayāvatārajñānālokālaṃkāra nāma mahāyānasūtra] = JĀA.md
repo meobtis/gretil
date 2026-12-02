@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_jJAnAlokAlaMkArasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jJAnAlokAlaMkArasUtra.xml
-source_edition: ': Takayasu Kimura, Nobuo Otsuka, Hideaki Kimura, Hisao Takahashi, "Bonbun kotei ''Chikomyoshogon-kyo''; - Sarvabuddhaviṣayāvatārajñānālokālaṃkāra nāma mahāyānasūtra", In: Kūkai no shiso to bunka [*A Felicitation Volume Presented to Prof. Kicho Onozuka on his seventieth birthday], Tokyo 2004, pp. 1(596)-89(508).'
+source_edition: 'Takayasu Kimura, Nobuo Otsuka, Hideaki Kimura, Hisao Takahashi, "Bonbun kotei ''Chikomyoshogon-kyo''; - Sarvabuddhaviṣayāvatārajñānālokālaṃkāra nāma mahāyānasūtra", In: Kūkai no shiso to bunka [*A Felicitation Volume Presented to Prof. Kicho Onozuka on his seventieth birthday], Tokyo 2004, pp. 1(596)-89(508).'
 contributors:
 - 'data entry: Study Group on Buddhist Sanskrit Literature, Taisho University'
 - 'contribution to GRETIL: Study Group on Buddhist Sanskrit Literature, Taisho University'
@@ -22,13 +22,13 @@ keywords:
 
 I
 
-\&#167;1
+§1
 
 namo buddhāya // evaṃ mayā śrutam ekasmin samaye bhagavān rājagṛhe viharati sma / gṛdhrakūṭe parvate 'nantaratnaśikhare dharmadhātugarbhe prāsāde mahatā bhikṣusaṃghena sārdhaṃ pañcaviṃśatibhir bhikṣusahasraiḥ / sarvair arhadbhiḥ kṣīṇāsravair niḥkleśair vaśībhūtaiḥ suvimuktacittaiḥ suvimuktaprajñair ājāneyair mahānāgaiḥ kṛtakṛtyaiḥ kṛtakaraṇīyair apahṛtabhārair anuprāptasvakārthaiḥ parikṣīṇabhavasaṃyojanaiḥ samyagājñāsuvimuktacittaiḥ sarvacetovaśiparamapāramiprāptaiḥ / ājñātakauṇḍinyapramukhaiś cāṣṭaṣaṣṭibhir mahāśrāvakaiḥ, dvāsaptatibhir bodhisattvakoṭīniyutaśatasahasraiḥ / tadyathā mañjuśriyā kumārabhūtena, dhanaśriyā ca buddhiśriyā ca bhaiṣajyarājena ca bhaiṣajyasamudgatena ca bodhisattvena mahāsattvena /
 
 sarvair avaivartikadharmacakrapravartakaiḥ, sarvai ratnakūṭavaipulyasūtraparipṛcchākuśalaiḥ, dharmameghabhūmipratilabdhaiḥ, sumerubhūtaiḥ prajñayā, sarvaiḥ śūnyatānimittāpraṇihitānutpādājātābhāvadharmaparibhāvitaiḥ, mahāgaṃbhīradharmanirbhāsaiḥ, tathāgateryāpathaiḥ, anyonyalokadhātuṣu tathāgatakoṭīniyutaśatasahasrasaṃpreṣitaiḥ, sarvair abhijñāparikarmanirjātaiḥ sarvadharmasvabhāvaprakṛtipratiṣṭhitaiḥ //
 
-\&#167;2
+§2
 
 tena khalu punaḥ samayena bhagavata etad abhūt / yan nv ahaṃ bodhisattvānāṃ mahāsattvānāṃ mahājavabalavegasthāmasaṃjananārthaṃ dhārmīṃ kathāṃ kathayeyam, yad gaṅgānadīvālikāsamebhyo lokadhātubhyo mahaujaskamahaujaskān bodhisattvān mahāsattvān saṃnipāteyam / yan nv ahaṃ mahādharmanirdeśasya paridīpanāyai nimittam ādarśayeyam, mahāntam avabhāsaṃ kuryām / yan me bodhisattvā mahāsattvā āgatya mahādharmanirdeśaṃ paripṛccheyur iti /
 
@@ -36,7 +36,7 @@ atha khalu bhagavāṃs tasyāṃ velāyāṃ daśasu dikṣv asaṃkhyeyācinty
 
 tena khalu punaḥ samayena daśabhyo digbhya ekaikasmād digbhāgād daśabuddhakṣetrānabhilāpyakoṭīniyutaśatasahasraparamāṇurajaḥsamā bodhisattvā mahāsattvā āgacchanti sma / teṣām ekaiko bodhisattvo mahāsattvo 'cintyābhir bodhisattvavikurvaṇābhir āgatya bhagavato 'nurūpām acintyāṃ pūjāṃ kṛtvā svakasvakapraṇidhānabalanirjāteṣu padmāsaneṣu bhagavataḥ purato nyaṣīdan / bhagavantam animiṣaṃ nirīkṣamāṇā sthitā abhūvan //
 
-\&#167;3
+§3
 
 tena khalu punaḥ samayena dharmadhātugarbhe prāsādamadhye mahāratnapadmagarbhasiṃhāsanaṃ prādurabhūt / asaṃkhyeyayojanakoṭīvistāram, anupūrvasamucchritam, sarvaprabhāsamaṇiratnamayam, vidyutpradīpam, maṇiratnavedikāparivṛtam, acintyaprabhāsamaṇiratnadaṇḍam, anupamamaṇiratnaparivāram, anupamātikrāntaprabhāvamaṇiratnadāmakṛtaśobham, vaśirājamaṇiratnajālasaṃchannam, nānāmaṇiratnapratyuptam, samucchritacchatradhvajapatākam / tasya ca mahāmaṇiratnapadmagarbhasiṃhāsanasyopari samantād daśāsaṃkhyeyāni raśmikoṭīniyutaśatasahasrāṇi niścaranti sma / te ca raśmayo daśasu dikṣv anyonyān lokadhātūn mahatāvabhāsena spharanti sma /
 
@@ -46,7 +46,7 @@ tena khalu punaḥ samayenāyaṃ trisāhasramahāsāhasro lokadhātur jāmbūna
 
 II
 
-\&#167;4
+§4
 
 tena khalu punaḥ samayena tato mahāmaṇiratnapadmagarbhāt siṃhāsanād imā gāthā niścaranti sma /
 
@@ -65,7 +65,7 @@ prāmodyajātasya hi lakṣaṇaṃ imaṃ samākramā mahya kṛtena nāyakā�
 kṣipraṃ niṣīdasva kuruṣva 'nugrahaṃ pūrvaṃ mayā dhārita aṣṭakoṭiyaḥ /  
 asmin pradeśe munināṃ svayaṃbhuvāṃ bhagavan pīhādya karotv anugraham // 5 //
 
-\&#167;5
+§5
 
 atha khalu bhagavān utthāya pūrvakād āsanāt tatra mahāratnapadmagarbhe siṃhāsane niṣadya paryaṅkaṃbaddhī sarvāvantaṃ bodhisattvagaṇaṃ svavalokayati sma / sāmutkarṣikāyāś ca dharmadeśanāyās teṣāṃ bodhisattvānāṃ mahāsattvānāṃ nimittam akārṣīt /
 
@@ -84,7 +84,7 @@ dṛṣṭāntair hetubhiś caiva kathayasva mahāmune // 2 //
 samāgateme bahubodhisattvā jñānārthinaḥ tvāṃ ca vibho 'bhivanditum /  
 saṃpreṣitā lokavināyakebhir deśehi saddharmam udāram uttamam // 3 //
 
-\&#167;6
+§6
 
 evam ukte bhagavān mañjuśriyaṃ kumārabhūtam etad avocat / sādhu sādhu mañjuśrīḥ, sādhu khalu punas tvaṃ mañjuśrīs tathāgatam etam arthaṃ paripraṣṭavyaṃ manyase / bahujanahitāya tvaṃ mañjuśrīḥ pratipanno bahujanasukhāya lokānukampāyai mahato janakāyasyārthāya hitāya sukhāya devānāṃ ca manuṣyāṇāṃ caitarhy āgatānāṃ ca bodhisattvānāṃ mahāsattvānāṃ buddhabhūmiprāpaṇārtham / anuttrāsas te mañjuśrīr asmin sthāne yogaḥ karaṇīyo na bhayaṃ na stambhitatvam / jñānapratisaraṇena ca te mañjuśrīr bhavitavyam / tathāgatasyaitam arthaṃ nirdeśataḥ / anutpādo 'nirodha iti mañjuśrīs tathāgatasyaitad adhivacanam / tadyathā mañjuśrīr iyaṃ mahāpṛthivī mahāvaiḍūryamayī saṃsthitā bhavet / evaṃ ca saṃsthitā bhaved yathā tasyāṃ vaiḍūryamayāṃ mahāpṛthivyāṃ trayastriṃśadbhavanasya, śakrasya devānām indrasya, vaijayantasya ca prāsādasya pratibhāsaḥ saṃdṛśyet / śakraś ca devānām indras tatra divyaiḥ pañcabhiḥ kāmaguṇaiḥ krīḍan ramamāṇaḥ paricārayan saṃdṛśyet /
 
@@ -102,7 +102,7 @@ atha ca mañjuśrīḥ sattvās tathāgatapratibhāsam ārambaṇīkṛtvā pu�
 
 evam eva mañjuśrīs tathāgato 'rhan samyaksambuddho neñjati, na manyate, na prapañcayati, na kalpayati, na vikalpayati / akalpo 'vikalpo 'cintyo 'manasikāraḥ śāntaḥ śītībhūto 'nutpādo 'nirodho 'dṛṣṭo 'śruto 'nāghrāto 'nāsvādito 'spṛṣṭo 'nimitto 'vijñaptiko 'vijñāpanīyaḥ / anutpādagatiko hi mañjuśrīs tathāgataḥ / atha ca pratibimba iva lokeṣu dṛśyate / yathādhimuktikānāṃ ca sattvānāṃ darśanavaimātratayā, āyuḥpramāṇavaimātratāṃ darśayati / paripācanādhimuktibalādhānatayā bodhibhājaneṣu sattveṣu pratibhāsaprāpto bhavati / yathāśayādhimuktyā ca sattvā dharmaṃ śṛṇvanti / yathāśayena triyānam iti saṃjānanti, yathāśayena cādhimucyante //
 
-\&#167;7
+§7
 
 tadyathā mañjuśrīr devānāṃ trayastriṃśānāṃ puṇyabalapariniṣpannānāṃ dharmaśabdānāṃ mahādharmadundubhir upari vaijayantasya prasādasyāntarīkṣagatā cakṣuḥpathasamatikrāntā, adṛśyā, anālokyā sarvadevaputraiḥ /
 
@@ -128,7 +128,7 @@ nāsti ca mañjuśrīs tathāgataḥ, atha ca dharmasvaraghoṣeṇa tathāgata 
 
 ādikarmikāṇāṃ ca bodhisattvānāṃ sarvabālapṛthagjanānāṃ ca tathāgatārambaṇakuśalamūlasaṃjananārthaṃ tathāgatavāk śrūyate / api tv anutpanno 'niruddho mañjuśrīs tathāgato veditavyaḥ //
 
-\&#167;8
+§8
 
 tadyathā mañjuśrīr nidāghakālāvasāne varṣāṇāṃ prathame māsy āgate sattvānāṃ pūrvakarmavipākena pṛthivīgatānāṃ bījagrāmabhūtagrāmasya sarvatṛṇagulmauṣadhivanaspatīnāṃ saṃjananārtham upari vaihāyasy āntarīkṣa ākāśe tādṛśā vāyavo vānti / yenodakaṃ saṃbhavati / saṃbhūtaṃ ca mahāpṛthivyāṃ prapatati / tena ca sarvī mahāpṛthivī saṃtarpitā bhavati / sarve jambūdvīpakāś ca sattvās tasmin samaye pramuditā bhavanti / saumanasyajātās tasya megha iti / saṃjñā loke saṃbhavati /
 
@@ -140,7 +140,7 @@ evam eva mañjuśrīḥ pūrvakuśalamūlasaṃbhāropacitānāṃ bodhisattvān
 
 anutpanno 'niruddho mañjuśrīs tathāgataḥ / ādiparinirvṛto mañjuśrīs tathāgato 'rhan samyaksaṃbuddhaḥ / yathā mañjuśrīr udakārambaṇenābhūtasya meghasyānutpannāniruddhasyāsato meghaprajñaptiḥ sthitā loke megha iti / evam eva mañjuśrīr dharmadeśanārambaṇenābhūtasya tathāgatasyānutpannāniruddhasyāsata ādita evājātasya nāmaprajñaptiḥ sthitā loke tathāgato 'rhan samyaksaṃbuddha iti //
 
-\&#167;9
+§9
 
 tadyathāpi mañjuśrīr mahābrahmānabhibhūr daśatrisāhasramahāsāhasravaśavartī divase divase sarvadevanikāyān vyavalokayati, yāvac cāturmahārājikadevanikāyaparyantān / tena khalu punar mañjuśrīḥ samayena tasya mahābrahmaṇo daśatrisāhasramahāsāhasravaśavartinaḥ sarvadevanikāyān vyavalokayataḥ, sarvadevanikāyeṣu sarvadevaputrāḥ svakasvakān kāmakrīḍāratiparibhogāṃs tyaktvā sarvatūryatāḍāvacarasaṃgītiṃ śamayitvā, kāmakrīḍāratimanasikārotsṛṣṭāḥ sagauravā añjaliṃ pragṛhya mahābrahmāṇam animiṣaṃ vyavalokayanti / sa ca mahābrahmā sarvadevanikāyeṣu muhūrtaṃ darśanaṃ dadāti / te ca devaputrās tasmin samaye mahābrahmalokopapattim ākāṅkṣanti, mahābrahmalokopapattaye ca kuśalamūlāni pariṇāmayanti /
 
@@ -154,7 +154,7 @@ evam eva mañjuśrīs tathāgato 'py arhan samyaksaṃbuddhaḥ śūnyo vaśiko 
 
 na ca mañjuśrīr ādikarmikāṇāṃ ca bodhisattvānāṃ sarvaśrāvakapratyekabuddhayānikānāṃ sarvabālapṛthagjanānāṃ caivaṃ bhavati / śūnyas tathāgato vaśiko 'bhūto 'nakṣaro 'ghoṣo 'deśo 'bhāvo 'cintyo 'nimittaś cittamanovijñānāpagato 'nutpanno 'niruddho ceti / atha ca mañjuśrīs tathāgatātmabhāvāl lakṣaṇaśatasahasrālaṃkṛtāt sarvatathāgateryāpatheṣu śūnyeṣu nānāvidhivicitrāṇāṃ nānādhimuktānāṃ sattvānāṃ mahādharmadeśanā niścarati / sā ca dharmadeśanā sarvasattvānāṃ sarvopadravopāyāsopakleśopaśāntaye saṃvartate / tatra ca tathāgataḥ samayaḥ sarvatropekṣako nirvikalpo nirviśeṣaḥ / tad anenāpi te mañjuśrīḥ paryāyeṇaivaṃ veditavyam, anutpādo 'nirodha iti tathāgatasyaitad adhivacanam iti //
 
-\&#167;10
+§10
 
 atha khalu bhagavāṃs tasyāṃ velāyām ime gāthe abhāṣat /
 
@@ -164,7 +164,7 @@ nimittagrāheṇa tu bālabuddhayo asatsu dharmeṣu caranti loke // 1 //
 tathāgato hi pratibimbabhūtaḥ kuśalasya dharmasya anāsravasya /  
 na cātra tathatā na tathāgato 'sti bimbaṃ ca saṃdṛśyati sarvaloke // 2 //
 
-\&#167;11
+§11
 
 tadyathā mañjuśrīḥ sūryaraśmayo jambūdvīpe pūrvataram eva tāvad mahāśailendrarājānam avabhāsayanti / tataḥ paścāc cakravāḍān mahācakravāḍān avabhāsayanti / tataḥ paścād uccoccān pṛthivīpradeśān avabhāsayanti / tataḥ paścād iha jambūdvīpe nimnān pṛthivīpradeśān avabhāsayanti / te ca mañjuśrīḥ sūryaraśmayo na kalpayanti, na vikalpayanti, na cintayanti, na vicintayanti / cittamanovijñānāpagatā mañjuśrīḥ sūryaraśmayaḥ, anutpannā aniruddhāḥ, alakṣaṇā lakṣaṇāpagatāḥ, amanaskārā manaskārāpagatāḥ, aprapañcāḥ prapañcāpagatāḥ, aparidāhā niṣparidāhāḥ, naurasthā na parasthāḥ, noccā na nīcāḥ, na baddhā na muktāḥ, na jñānavanto nājñānavantaḥ, na saṃkleśā na niḥkleśāḥ, na satyavādino na mṛṣāvādinaḥ, na tīre na nimne, na sthale naughe, na tarkāvacarā nātarkāvacarāḥ, na rūpiṇo nārūpiṇaḥ / atha ca punar mañjuśrīḥ pṛthivyām uccanīcamadhyaviśeṣeṇa hīnamadhyotkṛṣṭāvabhāsasya cchāyā vaicitryaṃ bhavati /
 
@@ -176,7 +176,7 @@ tatra ca tathāgato mañjuśrīḥ samaḥ sarvatropekṣako nirvikalpo nirviśe
 
 na mañjuśrīs tathāgatajñānasūryamaṇḍalasyaivaṃ bhavati / ayam udārāśayādhimuktikaḥ sattvo 'sya mahāyānaṃ deśayiṣyāmi, ayaṃ madhyāśayādhimukto 'sya pratyekabuddhayānaṃ deśayiṣyāmi, ayaṃ śrāvakayānādhimuktiko 'sya śrāvakayānaṃ deśayiṣyāmi / kuśalākuśalāśayānāṃ ca sattvānām āśayaṃ viditvā viśodhayiṣyāmi, ṛjukāṃ dṛṣṭiṃ kariṣyāmi / yāvad mithyātvaniyatānām api sattvānāṃ yathānurūpaṃ dharmaṃ deśayiṣyāmi / na tathāgatajñānasūryamaṇḍalaraśmyavabhāsasyaivaṃ vikalpo bhavati / tat kasya hetoḥ / sarvakalpavikalpaprapañcasamucchinnatvāt tathāgatajñānasūryamaṇḍalaraśmyavabhāsasya / atha ca mañjuśrīḥ sattvānāṃ kuśalāśayasaṃtānavaicitryāt tathāgatajñānasūryamaṇḍalaraśmyavabhāsasya vaicitryaṃ bhavati //
 
-\&#167;12
+§12
 
 tadyathā mañjuśrīr asti mahāsāgare sarvābhiprāyaparipūraṇaṃ nāma mahāmaṇiratnaṃ tad dhvajāgrāvabaddham / yasya sattvasya yādṛśo 'bhiprāyo bhavati, tādṛśaṃ tataḥ śabdaṃ niścarantaṃ sattvāḥ saṃjānanti / tac ca mahāmaṇiratnaṃ na kalpayati na vikalpayati na cintayati na vicintayati, acintyaṃ niścintyaṃ cittamanovijñānāpagatam /
 
@@ -184,19 +184,19 @@ evam eva mañjuśrīs tathāgato na kalpayati na vikalpayati na cintayati na vic
 
 atha ca mañjuśrīs tathāgatajñānaratnam adhyāśayapariśuddhaṃ mahākaruṇādhvajāgrāvabaddham, tato yo yathāśayādhimuktaḥ sattvaḥ sa tathā dharmadeśanāṃ niścarantīṃ saṃjānāti / tatra ca tathāgataḥ samaḥ sarvatropekṣako nirvikalpo nirviśeṣaḥ //
 
-\&#167;13
+§13
 
 tadyathā mañjuśrīḥ pratiśrutkām anyarutavijñaptito niścarantīṃ sattvāḥ saṃjānanti / sā ca nātītā nānāgatā na pratyutpannā, nādhyātmaṃ na bahirdhā nobhayam antareṇopalabhyate, notpannā na niruddhā, nocchinnā na śāśvatā, na jñānavatī nājñānavatī, na prajñā nāprajñā, na vidyā nāvidyā, na vimuktir nāvimuktiḥ, na sāvadyā na niravadyā, na smṛtir nāsmṛtiḥ, na sthānavatī nāsthānavatī, na niṣadyā nāniṣadyā, na pṛthivīdhātur nābdhātur na tejodhātur na vāyudhātuḥ, na saṃskṛtā nāsaṃskṛtā, na niṣprapañcā na saprapañcā, na rutā nārutā, na dṛśyā nādṛśyā, anakṣarā, anakṣarāpagatā, aghoṣā ghoṣasamatikrāntā, atulā tulanāsamatikrāntā, alakṣaṇā lakṣaṇāpagatā, na śāntir nāśāntiḥ, na dīrghā na hrasvā, na cetanā nācetanā, na caityā nācaityā, na lokyā nālokyā, darśanasvabhāvena śūnyāsmṛtir amanasikārā, avitarkā, avicārā, cittamanovijñānāpagatā, sarvatra samā nirvikalpā, nirviśeṣā tryadhvasamatikrāntā / atha ca mañjuśrīḥ pratiśrutkā nānārutaghoṣā nānādhyāśayānāṃ sattvānāṃ nānārutaghoṣavijñaptito niścarati / tāṃś ca sattvās tathaiva saṃjānanti /
 
 evam eva mañjuśrīs tathāgato 'rhan samyaksaṃbuddho nātīto nānāgato na pratyutpannaḥ, nādhyātmaṃ na bahirdhā nobhayam antareṇopalabhyate, notpanno na niruddhaḥ, nocchinno na śāsvataḥ, na jñānavān nājñānavān, aprajñāvān nāprajñāvān, na vidyā nāvidyā, na vimuktir nāvimuktiḥ, na sāvadyo na niravadyaḥ, na smṛtimān nāsmṛtimān, na sthānavān nāsthānavān, na niṣadyo nāniṣadyaḥ, na pṛthivīdhātur nābdhātur na tejodhātur na vāyudhātuḥ, na saṃskṛto nāsaṃskṛtaḥ, na prapañco nāprapañcaḥ, na ruto nārutaḥ, na dṛśyo nādṛśyaḥ, anakṣaraḥ, aghoṣo ghoṣasamatikrāntaḥ, atulas tulāsamatikrāntaḥ, alakṣaṇo lakṣaṇāpagataḥ, na śānto nāśāntaḥ, na dīrgho na hrasvaḥ, na cetano nācetanaḥ, na caityo nācaityaḥ, na lokyo nālokyaḥ, darśanasvabhāvena śūnyaḥ, asmṛtī, amanasikāraḥ, avitarkaḥ, avicāraḥ, cittamanovijñānāpagataḥ, sarvatra samo nirvikalpaḥ, nirviśeṣas tryadhvasamatikramaḥ / atha ca mañjuśrīr nānāvimuktāḥ sattvā nānādhyāśayavijñaptitas tathāgatavācaṃ niścarantīṃ saṃjānanti //
 
-\&#167;14
+§14
 
 tadyathāpi mañjuśrīḥ pṛthivīṃ niśritya pṛthivīṃ pratiṣṭhāya sarvatṛṇagulmauṣadhivanaspatayo vṛddhiṃ virūḍhiṃ vaipulyatām āpadyante / na mañjuśrīḥ pṛthivī kalpayati, na vikalpayati, sarvatra samā nirvikalpā, nirviśeṣā niścintā cittamanovijñānāpagatā /
 
 evam eva mañjuśrīs tathāgataṃ niśritya tathāgataṃ pratiṣṭhāya sarvasattvānāṃ sarvakuśalamūlāni vṛddhiṃ virūḍhiṃ vaipulyatām āpadyante / śrāvakayānikānāṃ vā pratyekabuddhayānikānāṃ vā mahāyānikānāṃ vā, anyeṣāṃ vā carakaparivrājakanirgranthaprabhṛtīnāṃ sarvatīrthyāyatanānāṃ kuśalamūlāni, yāni cānyāny antaśo mithyātvaniyatānāṃ kuśalamūlāni sarvāṇi tāni tathāgataṃ niśritya tathāgataṃ pratiṣṭhāya vṛddhiṃ virūḍhiṃ vaipulyatām āpadyante / na ca mañjuśrīs tathāgataḥ kalpayati, na vikalpayati / sarvakalpavikalpārambaṇamanasikārocchinno mañjuśrīs tathāgato 'rhan samyaksaṃbuddhaḥ, cittamanovijñānāpagataḥ, atarkaḥ, atarkāvacaraḥ, adṛśyaḥ, anālokyaḥ, acintyaḥ, acintanīyaḥ, amanasikāraḥ, niścintaḥ, cittamanovijñānāpagataḥ, samaḥ sarvatropekṣako nirvikalpo nirviśeṣaḥ //
 
-\&#167;15
+§15
 
 tadyathā mañjuśrīr ākāśaṃ sarvatra samaṃ nirvikalpaṃ nirviśeṣam, anutpannam aniruddham, nātītaṃ nānāgataṃ na pratyutpannam, alakṣyam, aprapañcam, anirūpi, anidarśanam, avijñapanīyam, asaṃsparśam, aniketam, atulyaṃ tulāsamatikrāntam, anupamam upamāsamatikrāntam, apratiṣṭham, agrāhyam, cakṣuḥpathasamatikrāntam, cittamanovijñānāpagatam, alakṣaṇam, anakṣaram, aghoṣam, amanasikāram, anāyūham aniryūham, anikṣepam aprakṣepam, vākpathasamatikrāntam, sarvatrānugatam apratiṣṭhitam / atha mañjuśrīḥ sattvāḥ saṃsthānasya hīnamadhyotkṛṣṭatayākāśaṃ hīnotkṛṣṭaṃ saṃjānanti /
 
@@ -210,7 +210,7 @@ na mañjuśrīs tathāgatasyaivaṃ bhavati / ayam udārādhimuktaḥ sattvaḥ,
 
 evaṃ śīlaṃ kṣāntiṃ vīryaṃ dhyānaṃ ca / na mañjuśrīs tathāgatasyaivaṃ bhavati / ayaṃ prajñāpāramitādhimuktaḥ sattvaḥ, asya sattvasya prajñāpāramitāṃ kathāṃ kathayiṣye / naivaṃ mañjuśrīs tathāgatasyaivaṃ bhavati / tat kasmād dhetoḥ / dharmakāyo mañjuśrīs tathāgataḥ / atyantānutpanno mañjuśrīs tathāgataḥ //
 
-III \&#167;16
+III §16
 
 na mañjuśrīs tathāgatasya nāmarūpaniruktyānusāri vijñānaṃ pravartate / na mañjuśrīs tathāgataḥ kalpayati, na vikalpayati / kṣaṇiko hi mañjuśrīs tathāgato 'kṣayalakṣaṇo 'kṣayakoṭībhūtakoṭīniyataḥ //
 
@@ -226,7 +226,7 @@ yoniśaḥprayogaḥ, yoniśaḥ prayogenāmocyate / anupekṣāprakṣepaḥ, a
 
 na tatra prayogo na pramāṇaṃ na phalasākṣātkriyā / tat kasya hetoḥ / prakṛtiprabhāsvaraṃ cittaṃ tac cāgantukair upakleśair upakliśyate na ca prakṛtiḥ saṃkliśyate / yā ca prakṛtiprabhāsvaratā sāsaṃkleśatā / yā cāsaṃkleśatā tatra pratipakṣo nāsti yena pratipakṣeṇa kleśaprahāṇaṃ syāt / tat kasya hetoḥ / na śuddhaḥ śudhyati śuddha eva saḥ / yaś ca śuddhaḥ so 'nutpādaḥ / yaś cānutpādaḥ so 'ninditaḥ / yaś cāninditaḥ sa nandīprahāṇaṃ tatra sarvasnehā nirudhyante / yatra sarvasnehā nirudhyante so 'nutpādaḥ / yaś cānutpādaḥ sa bodhiḥ //
 
-\&#167;17
+§17
 
 yā bodhiḥ sā samatā / yā samatā sā tathatā / tathatāpratiṣṭhitāś ca sarvadharmāḥ saṃskṛtā asaṃskṛtāś ca / yā ca tathatā na tatra saṃskṛtaṃ nāsaṃskṛtaṃ na dvayaprajñaptiḥ / yatra na saṃskṛtaṃ nāsaṃskṛtaṃ na dvayaprajñaptiḥ sā tathatā / yā tathatā sānanyatathatā / yānanyatathatā sāvikāratathatā / yā cāvikāratathatā sānāgatatathatā / yā cānāgatatathatā sāvitathatā / yā cāvitathatā sā yathāvattathatā / yā yathāvattathatā sā najātutathatā / yā najātutathatā sā na saṃkliśyate na viśudhyate / yā na saṃkliśyate na viśudhyate sā notpadyate na nirudhyate / yā notpadyate na nirudhyate sā nirvāṇena samā / yā nirvāṇena samā sā na saṃsarati na parinirvāti / yā na saṃsarati na parinirvāti sā nātītā nānāgatā na pratyutpannā / yā nātītā nānāgatā na pratyutpannā sā na hīnā na madhyā notkṛṣṭā / yā na hīnā na madhyā notkṛṣṭā sā tathatā //
 
@@ -240,7 +240,7 @@ yārthānugamajñānena vijñānānugamajñānena nītārthānugamajñānena ca 
 
 nītārthena neyārthasamatā samānārthā sā śūnyatā / samānārthena pudgalasamatā samā / pudgalasamatayā dharmasamatā samā / dharmasamatayā vimuktisamatā samā / vimuktisamatayā cānubodho bodhiḥ //
 
-\&#167;18
+§18
 
 rūpasaṅgasaṃyuktānāṃ mañjuśrīś cakṣuḥ saṅgaḥ / rūpacakṣuḥprakṛtijñānam asaṅgaḥ / dṛṣṭisaṅgasaṃyuktānāṃ svakāyaṃ saṅgaḥ / sarvadṛṣṭikṛtānāṃ svakāyaprakṛtiś[ṭā̆]ūnyatājñānam asaṅgaḥ / ayoniśomanaskārasaṅgasaktānāṃ dharmālokaḥ saṅgaḥ / yoniśomanaskāradharmapratyavekṣāprakṛtiśūnyatāsvabhāvaśūnyatājñānam asaṅgaḥ / vicikitsāmalasaṅgasaktānāṃ mokṣaḥ saṅgaḥ / adhimuktivimuktiyathābhūtajñānam asaṅgaḥ / kauśīdyamalasaṅgasaktānām adhigamadṛṣṭavīryatā saṅgaḥ / yathādharmāṇām anubodhaḥ saṅgaḥ / nīvaraṇasaṅgayuktānāṃ bodhyaṅgāni saṅgaḥ / anāvaraṇajñānavimokṣo 'saṃgaḥ //
 
@@ -250,11 +250,11 @@ prakṛtipariśuddhāḥ sarvadharmā hetupratyayasāmagryā pravartante / tatra
 
 tatra yaḥ saṃkleśasya hetuḥ, yaś ca vyavadānasya hetuḥ, sarve te dharmāḥ prakṛtiśūnyā niḥsattvā nirjīvā niṣpoṣā niṣpuruṣā niṣpudgalā asvāmikā aparigrahā nirvyāpārā māyopamā alakṣaṇā adhyātmopaśāntāḥ / yaś cādhyātmopaśamaḥ sa praśamaḥ / yaḥ praśamaḥ sā prakṛtiḥ / yā prakṛtiḥ so 'nupalambhaḥ / yo 'nupalambhaḥ so 'nilayaḥ / yaś cānilayaḥ tat kham / khaṃ cākāśam / sa ākāśasamān sarvadharmān prajānāti, saṃkleśavyavadānena ca vyavaharati, na cākāśadharmatāṃ vijahāti / tat kasmād dhetoḥ / na kaścin mañjuśrīr dharmaḥ saṃvidyate yasyotpādo nirodho vā bhavet //
 
-\&#167;19
+§19
 
 mañjuśrīr āha / tat kathaṃ bhagavaṃs tathāgatena bodhiḥ prāptā / bhagavān āha / amūlāpratiṣṭhānā mañjuśrīs tathāgatena bodhiḥ prāptā / mañjuśrīr āha / tatra katamad bhagavan mūlaṃ katamat pratiṣṭhānam / bhagavān āha / satkāyo mañjuśrīr mūlam abhūtaparikalpaḥ pratiṣṭhānam / tat tathāgatena mañjuśrīr bodhisamatayā sarvadharmasamatā jñātā / tasmād ucyate mañjuśrīr amūlāpratiṣṭhānā tathāgatena bodhir abhisaṃbuddheti //
 
-\&#167;20
+§20
 
 bodhir mañjuśrīḥ śāntā copaśāntā ca / tatra katamaḥ śamaḥ katama upaśamaḥ / adhyātmaṃ śamaḥ, bahirdhopaśamaḥ / tat kasmād dhetoḥ / cakśur mañjuśrīḥ śūnyam ātmanā cātmīyena ca, prakṛtir asyaiṣā, ayam ucyate śama iti / sa cakṣuḥ śūnyam iti parijñāya rūpeṣu na dhāvati, tenocyata upaśama iti /
 
@@ -268,39 +268,39 @@ kāyaḥ śūnya ātmanā cātmīyena ca, prakṛtir asyaiṣā, ayam ucyate śa
 
 mano mañjuśrīḥ śūnyam ātmanā cātmīyena ca, prakṛtir asyaiṣā, ayam ucyate śama iti / sa manaḥ śūnyam iti parijñāya dharmeṣu na dhāvati, tenocyata upaśama iti //
 
-\&#167;21
+§21
 
 bodhir mañjuśrīḥ prakṛtiprabhāsvarā cittaprakṛtiprabhāsvaratayā / tena kāraṇenocyate prakṛtiprabhāsvareti / yā sā prakṛti sāsaṃkliṣṭā, ākāśasamā, ākāśaprakṛtiḥ, ākāśasamavasaraṇā, ākāśopamā, atyantaprabhāsvarā prakṛtiḥ //
 
-\&#167;22
+§22
 
 bodhir mañjuśrīr anāyūhāniryūhā / tatra katamānāyūhatā katamāniryūhatā / anāyūhas tenocyate 'grahaḥ sarvadharmāṇām / aniryūha ucyate 'nutsargaḥ sarvadharmāṇām / tatra mañjuśrīs tathāgato 'nāyūho 'niryūha ogham avatārṣīt / tathā cāvatārṣīd yathā tathatāyā nāpāraṃ na pāraṃ samanupaśyati / iti hy apārapāravigatāḥ sarvadharmās tathāgatenābhisaṃbuddhāḥ / tena tathāgata ity ucyate //
 
-\&#167;23
+§23
 
 bodhir mañjuśrīr animittānārambaṇā / tatra katamānimittatā katamānārambaṇatā / cakṣurvijñānānupalabdhir mañjuśrīr animittatā / rūpasyāsamanupaśyanatānārambaṇatā / śrotravijñānānupalabdhir animittatā / śabdāśravaṇatānārambaṇatā/ ghrāṇavijñānānupalabdhir animittatā / gandhāghrāṇatānārambaṇatā / jihvāvijñānānupalabdhir animittatā / rasāsvādanatānārambaṇatā / kāyavijñānānupalabdhir animittatā / spraṣṭavyāspṛśaṇatānārambaṇatā / manovijñānānupalabdhir animittatā / dharmāvijñānatānārambaṇatā / ayaṃ mañjuśrīr āryāṇāṃ gocaraḥ / yas traidhātuke 'gocaraḥ, ayaṃ mañjuśrīr āryāṇāṃ gocaraḥ //
 
-\&#167;24
+§24
 
 bodhir mañjuśrīr nātītā nānāgatā na pratyutpannā tryadhvasamā trimaṇḍalaparicchinnā / tatra katamo mañjuśrīs trimaṇḍalaparicchedaḥ / yad atīte cittaṃ nopalabhyate / anāgate vijñānaṃ na dhāvati / na pratyutpanne manaskāraḥ pravartate / sa cittamanovijñānāpratiṣṭhito na kalpayati na vikalpayati / anavakalpayann avikalpayan nātītaṃ karoty anāgataṃ na manyate pratyutpannaṃ na prapañcayati //
 
-\&#167;25
+§25
 
 bodhir mañjuśrīr aśarīrāsaṃskṛtā / tatrāśarīratā mañjuśrīr yā na cakṣurvijñānavijñeyā, na śrotra, na ghrāṇa, na jihvā, na kāya, na manovijñānavijñeyā / yan mañjuśrīr na cittamanovijñānavijñeyaṃ tad asaṃskṛtam / asaṃskṛtam ucyate yatra notpādo na sthitir na vyayaḥ / tad ucyate trimaṇḍalapariśuddham asaṃskṛtam / yathaivāsaṃskṛtas tathaivaṃ saṃskṛtaṃ boddhavyam / tat kasya hetoḥ / sarvadharmāṇāṃ yaḥ svabhāvaḥ so 'svabhāvaḥ, tatra nāsti dvayam iti //
 
-\&#167;26
+§26
 
 bodhir mañjuśrīr abhedapadam etat / tatra katamo 'bhedaḥ, katamat padam / asaṃjñābhedas tathatā padam / apratiṣṭhānam abhedo dharmadhātuḥ padam / anānātvam abhedo bhūtakoṭiḥ padam / anilambho 'bhedo 'calanatā padam / śūnyatābhedo 'nimittaṃ padam / avitarko 'bhedo 'praṇihitaṃ padam / aprārthanābhedo niḥsattvatā padam / sattvāsvabhāvo 'bheda ākāśaṃ padam / anupalambho 'bhedo 'nutpādaṃ padam / anirodho 'bhedo 'saṃskṛtaṃ padam / apracāro 'bhedo bodhiḥ padam / vyupaśamo 'bhedo nirvāṇaṃ padam / anabhinirvṛttir abhedo 'jātiḥ padam //
 
-\&#167;27
+§27
 
 bodhir mañjuśrīr na kāyenābhisambudhyate na cittena / tat kasmād dhetoḥ / jaḍaḥ kāyo mañjuśrīr niśceṣṭo 'cetanas tṛṇakāṣṭhakuḍyaloṣṭapratibhāsopamaḥ / cittaṃ ca māyopamaṃ riktaṃ tuccham abhūtam asaṃskṛtam / yo mañjuśrīr evaṃ kāyasya cittasya cāvabodhaḥ, ayam ucyate mañjuśrīr bodhiḥ / vyavahāram upādāya na punaḥ paramārthataḥ / tat kasmād dhetoḥ / na mañjuśrīr bodhiḥ kāyena vā cittena vā dharmeṇa vā adharmeṇa vā bhūtena vābhūtena vā satyena vā mṛṣā vā vacanīyā //
 
-\&#167;28
+§28
 
 avacanīyā mañjuśrīr bodhiḥ sarvadharmaiḥ / tat kasmād dhetoḥ / na mañjuśrīr bodhiḥ kiñcit sthānaṃ yena ca vyavahāraṃ gacchet / yathā mañjuśrīr ākāśasthānam asaṃskṛtam anutpannam aniruddham avacanīyaṃ tathā mañjuśrīr bodhir asaṃskṛtāsthānānutpannāniruddhāvacanīyā / yathā mañjuśrīr bhūtaṃ parigaveṣyamāṇaṃ sarvadharmair avacanīyam, evam eva mañjuśrīr bodhir bhūtā parigaveṣyamāṇā sarvadharmair avacanīyā / tat kasmād dhetoḥ / na mañjuśrīr bhūte vacanaṃ saṃvidyate 'nutpannāniruddhatvāt //
 
-\&#167;29
+§29
 
 bodhir mañjuśrīr agrāhyatānālayatā / tatra mañjuśrīḥ katamāgrāhyatā katamānālayatā / cakṣuḥparijñā mañjuśrīr agrāhyatā rūpānupalabdhir anālayatā / śrotraparijñāgrāhyatā śabdānupalabdhir anālayatā / ghrāṇaparijñāgrāhyatā gandhānupalabdhir anālayatā / jihvāparijñāgrāhyatā rasānupalabdhir anālayatā / kāyaparijñāgrāhyatā spraṣṭavyānupalabdhir anālayatā / manaḥparijñāgrāhyatā dharmānupalabdhir anālayatā //
 
@@ -308,7 +308,7 @@ evaṃ tathāgatenāgrāhyānālayā bodhir abhisaṃbuddhā / abhisaṃbudhya c
 
 catvārīmāni mañjuśrīḥ sattvānāṃ cittapratiṣṭhāni / katamāni catvāri yad uta rūpaṃ sattvānāṃ cittasya pratiṣṭhānam / evaṃ vedanāsaṃjñāsaṃskārā mañjuśrīḥ sattvānāṃ cittasya pratiṣṭhānam / tāni khalu punar imāni mañjuśrīś catvāri cittasya pratiṣṭhānāni tathāgatenānutpannāny aniruddhānīti jñātāni //
 
-\&#167;30
+§30
 
 bodhir iti mañjuśrīḥ śūnyatāyā etad adhivacanam / yayā śūnyatayā mañjuśrīr bodhiḥ śūnyā tayā śūnyatayā mañjuśrīḥ sarvadharmāḥ śūnyāḥ / te tathāgatena yathaiva śūnyās tathaivābhisaṃbuddhāḥ / na mañjuśrīḥ śūnyatayā śūnyatābhisaṃbuddhāḥ / api tu khalu punar mañjuśrīr ekanayam etad yad uta śūnyatā vā bodhir vā / yatra mañjuśrīr na śūnyatā na bodhiḥ, na tatra mañjuśrīḥ kiṃcid dvayaṃ yena dvayena śūnyatā vā bodhir vā dvidhākriyate / tat kasmād dhetoḥ / advayā mañjuśrīḥ sarvadharmā alakṣaṇā advaidhīkārā anāmāno 'nimittāś cittamanovijñānāpagatā anutpannā aniruddhā anācārā apracārā asamudācārā anakṣarā aghoṣāḥ //
 
@@ -316,33 +316,33 @@ yat punar ucyate mañjuśrīḥ śūnyam iti, anabhiniveśagrāhasyaitad adhivac
 
 evam ete mañjuśrīḥ sarvadharmās tathāgatena jñātā ādita evājātā anutpannā aniruddhā alakṣaṇāś cittamanovijñānāpagatā anakṣarā aghoṣāḥ / yathā jñātās tathaivādhimuktāḥ / na mañjuśrīr buddho 'dhimucyate //
 
-\&#167;31
+§31
 
 bodhir mañjuśrīr ākāśasamā / ākāśaṃ ca na samaṃ na viṣamaṃ bodhir api na samā na viṣamā / tat kasmād dhetoḥ / yasya mañjuśrīr dharmasya na bhūtapariniṣpattir nāsau samo na viṣamo vā vaktavya iti / hi mañjuśrīs tathāgatena sarvadharmā asamā aviṣamā abhisaṃbuddhāḥ / tathā cābhisaṃbuddhā athāṇur api na samīkṛto na viṣamīkṛtaḥ / yādṛśā eva te dharmāḥ tādṛśā eva vijñātāḥ / bhūtajñānena katamac ca mañjuśrīḥ sarvadharmā anutpannāniruddhāḥ, abhūtvā bhavanti, abhūtvāś ca prati vigacchanti / te cāsvāmikā aparigrahāḥ saṃbhavanti, asvāmikā aparigrahāś ca mañjuśrīḥ prati vigacchanti / iti hi mañjuśrīḥ saṃbhavanti vibhavanti ca pratītya dharme vartante na cātra kaścid vartayitā / tad ucyate dharmopacchedāya tathāgato dharmaṃ deśayatīti //
 
-\&#167;32
+§32
 
 bodhir iti mañjuśrīr yathāvatpadam etat / tatra mañjuśrīḥ katamad yathāvatpadam / mañjuśrīr bodhiḥ, yathā bodhis tathā rūpaṃ tathatān na vyativartate / yathā bodhis tathā vedanāsaṃjñāsaṃskāravijñānaṃ tathatān na vyativartate / yathā bodhis tathā pṛthivīdhātus tathatān na vyativartate / yathā bodhis tathāpdhātus tejodhātus tathatān na vyativartate / yathā bodhis tathā cakṣurdhātū rūpadhātuś cakṣurvijñānadhātus tathatān na vyativartate / yathā hi mañjuśrīr bodhis tathā śrotradhātuḥ śabdadhātuḥ śrotravijñānadhātuḥ, ghrāṇadhātur gandhadātur ghrāṇavijñānadhātuḥ, jihvādhātū rasadhātur jihvāvijñānadhātuḥ, kāyadhātuḥ spraṣṭavyadhātuḥ kāyavijñānadhātuḥ, manodhātur dharmadhātur manovijñānadhātus tathatān na vyativartante /
 
 etāvatī ceyaṃ dharmaprajñaptiḥ / yaduta skandhadhātvāyatanaprajñaptiḥ / sā tathāgatena yathāvadabhisaṃbuddhā yathaiva pūrvāt tathā paścāt tathā madhye / pūrvāntato 'jātāparāntato 'saṃkrāntā madhyo viviktā / evam evaiṣāṃ yathāvatpadaṃ bhavati / yathaikas tathā sarve, yathā sarve tathā caikaḥ / na cātra mañjuśrīr ekatvaṃ vā bahutvaṃ copalabhyate //
 
-\&#167;33
+§33
 
 bodhir mañjuśrīr ākārapraviśenānākārapraviṣṭā / tatra mañjuśrīḥ katama ākāraḥ / katamaś cānākāraḥ / ākāro mañjuśrīr ucyata ārambhaḥ sarveṣāṃ kuśalānāṃ dharmāṇām / anākāra ucyate 'nupalambhaḥ sarveṣāṃ dharmāṇām / ākāra ucyate 'navasthitasya cittasyāvasthānam / anākāra ucyate 'nimittaḥ samādhir vimokṣamukham / ākāra ucyate cittanātulanāgaṇanāpratyavekṣāvimokṣaḥ sarvadharmāṇām / anākāra ucyate tulāsamatikramaḥ / katamaś ca tulāsamatikramaḥ / yatra vijñānakarma nāsti / ākāra ucyate saṃskṛtapratyavekṣā / anākāra ucyate 'saṃskṛtapratyavekṣā //
 
-\&#167;34
+§34
 
 bodhir mañjuśrīr anāsravo 'nupādānatā / tatra mañjuśrīḥ katamo 'nāsravaḥ katamānupādānatā / anāsravatā mañjuśrīr ucyate caturṇām āsravānāṃ vigamaḥ / katameṣāṃ caturṇām, yaduta kāmāsravasya, bhavāsravasya, avidyāsravasya, dṛṣṭvāsravasya ca, eṣāṃ caturṇām āsravāṇām / anupādānatocyate caturṇām upādānānāṃ vigamaḥ / katameṣāṃ caturṇām / kāmopādānasya, dṛṣṭyupādānasya, śīlavrataparāmarśopādānasya, ātmavādopādānasya ca, eṣāṃ caturṇām upādānānām / sarvāṇy avidyayā andhīkṛtāni, tṛṣṇayālālapitāni, anyonyābhiniveśyopādīyante / tatra mañjuśrīs tathāgata ātmavādopādānamūlaparijñātāvī / ātmaviśuddhyā sarvasattvaviśuddhim anugataḥ / yā cātmaviśuddhiḥ sā sarvasattvaviśuddhiḥ / yā sarvasattvaviśuddhir advaidhā advaidhīkārā / yaś cādvayārthaḥ so 'nutpādānirodhaḥ /
 
 anutpādānirodhe mañjuśrīś cittamanovijñānaṃ na pravartate / tatra na kaścit parikalpaḥ / yena vikalpo 'yoniśo 'manasi kuryāt / sa yoniśo manaskārapravṛto 'vidyāṃ na samutthāpayati / yac cāvidyāyā asamutthānaṃ tad dvādaśānāṃ bhavāṅgānām asamutthānam / yad dvādaśānāṃ bhavāṅgānām asamutthānaṃ sājātiḥ / yā cājātiḥ sa niyāmaḥ / yo niyāmaḥ sa nītārthaḥ / yo nītārthaḥ sa paramārthaḥ / yaḥ paramārthaḥ sa niḥpudgalārthaḥ / yo niḥpudgalārthaḥ so 'nabhilāpyārthaḥ / yaś cānabhilāpyārthaḥ sa pratītyasamutpādārthaḥ / yaḥ pratītyasamutpādārthaḥ sa dharmārthaḥ / yo dharmārthaḥ sa tathāgatārthaḥ / tenocyate / yaḥ pratītyasamutpādaṃ paśyati sa dharmaṃ paśyati / yo dharmaṃ paśyati sa tathāgataṃ paśyati / tathā ca paśyati yathā parigaveṣyamāṇo na kiṃcit paśyati / tatra mañjuśrīḥ katamat kiṃcit / yaduta cittam ārambaṇaṃ ca / sa yadā na cittam, na cārambaṇaṃ paśyati tadā bhūtam paśyati / evam ete dharmās tathāgatena saṃbuddhāḥ samatayā samāḥ //
 
-\&#167;35
+§35
 
 bodhir mañjuśrīḥ śuddhā vimalā anaṅgaṇāḥ / tatra mañjuśrīḥ katamā śuddhiḥ, katamad vimalam, katamad anaṅgaṇam / śūnyatā mañjuśrīḥ śuddhiḥ, ānimittaṃ vimalam, apraṇihitam anaṅgaṇam / ajātiḥ śuddhiḥ, anabhisaṃskāro vimalam, anutpādo 'naṅgaṇam / prakṛtir viśuddhiḥ, pariśuddhir vimalam, prabhāsvaratānaṅgaṇam / aprapañcaḥ śuddhiḥ, niṣprapañco vimalam, prapañcavyupaśamo 'naṅgaṇam / tathatā viśuddhiḥ, dharmadhātur vimalam, bhūtakoṭir anaṅgaṇam / ākāśaṃ śuddhiḥ, gaganaṃ vimalam, kham anaṅgaṇam / adhyātmaḥ pariśuddhiḥ, bahirdhāpracāro vimalam, adhyātmabahirdhā cānupalabdhir anaṅgaṇam / skandhaparijñā śuddhiḥ, dhātusvabhāvo vimalam, āyatanānām apakarṣo 'naṅgaṇam / atīte kṣayajñānaṃ śuddhiḥ, anāgate 'nutpādajñānaṃ vimalam, pratyutpanne dharmadhātusthitijñānam anaṅgaṇam /
 
 iti hi mañjuśrīḥ śuddhir vimalam anaṅgaṇam ity ekapadesmin samavasaranti / yaduta śāntapade / yac chāntaṃ tat praśāntam / yat praśāntaṃ tad upaśāntam / yad upaśāntaṃ sa upaśamaḥ / yaś copaśamaḥ sa munir ity ucyate / iti hi mañjuśrīr yathākāśaṃ tathā bodhiḥ / yathā bodhis tathā dharmāḥ / yathā dharmās tathā sattvāḥ / yathā sattvās tathā kṣetrāṇi / yathā kṣetrāṇi tathā nirvāṇam / tenocyate mañjuśrīr nirvāṇasamāḥ sarvadharmāḥ / niṣṭhāparyantakāraṇe 'pratipakṣaḥ / niḥpratipakṣakāraṇenādiśuddhāḥ, ādivimalāḥ, ādyanaṅgaṇāḥ / tatra mañjuśrīs tathāgatasyaivaṃrūpān sarvadharmān abhisaṃbuddhasya sattvānāṃ ca dhātuṃ vyavalokayataḥ, śuddhā vimalā anaṅgaṇā vikrīḍitā nāma sattveṣu mahākaruṇāḥ pravartate //
 
-\&#167;36
+§36
 
 kathaṃ mañjuśrīr bodhisattvaś carati bodhisattvacaryāyām / yadā mañjuśrīr bodhisattvo na kṣayāya notpādāya nākṣayāya nānutpādāya nānyatkṣīṇakṣayāya ca manyate, atyantānutpādaṃ ca na vikopayati / evaṃ ca mañjuśrīś carati bodhisattvacaryāyām / punar aparaṃ mañjuśrīr bodhisattvo 'tītaṃ cittaṃ kṣīṇam iti na carati / anāgataṃ cittam asaṃprāptam iti na carati / pratyutpannaṃ cittaṃ sthitam iti na carati / na cātītānāgatapratyutpanneṣu citteṣu sajati / evaṃ caran mañjuśrīr bodhisattvaś carati bodhisattvacaryāyām / dānaṃ mañjuśrīr bodhiḥ sattvāś ca tathāgataś cādvayam etad advaidhīkāram / evaṃ caran bodhisattvaś carati bodhisattvacaryāyām /
 
@@ -352,7 +352,7 @@ evaṃ caran mañjuśrīr bodhisattvaś carati bodhisattvacaryāyām / tat kasm�
 
 yathā dharmadhātusthitis tathāgatajñānaṃ na pravṛttaṃ na nivṛttam / īdṛśena dharmanayapraveśena āsravā notpadyante na nirudhyante / āsravakṣaya iti mañjuśrīr vyavahārarutākṣarasaṃketaprajñaptir eṣā nātra kaścid dharma utpadyate vā nirudhyate vā //
 
-IV \&#167;37
+IV §37
 
 atha khalu mañjuśrīḥ kumārabhūta utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃs tenāñjaliṃ praṇamya gāthābhir bhagavatam abhyaṣṭāvīt /
 
@@ -476,7 +476,7 @@ nirābhāsa nirātmaika nirālamba namo 'stu te // 39 //
 nirvikalpo nirātmīya yathaivātmānam ātmanā /  
 vetsi sarvajña sarvatra nirālamba namo 'stu te // 40 //
 
-\&#167;38
+§38
 
 vandāmi tvāṃ daśabala oghatīrṇaṃ vandāmi tvāṃ abhayadadaṃ viśāradam /  
 dharmeṣu āveṇikaniścayaṃ gataṃ vandāmi tvāṃ sarvajagasya nāyakam // 1 //
@@ -493,13 +493,13 @@ vibhāvitā sarvanimitta sarvaśo na te kahiṃcit praṇidhānu vidyate // 4 //
 acintiyaṃ buddha mahānubhāvaṃ vandāmi ākāśasamam aniśritam /  
 vandāmi te sarvaguṇāgradhāri vandāmi tvāṃ merum ivodgataśriyam // 5 //
 
-\&#167;39
+§39
 
 atha khalu bhagavān mañjuśriye kumārabhūtāya sādhukāram adāt / sādhu sādhu mañjuśrīḥ / subhāṣitaṃ te mañjuśrīr evam eva / mañjuśrīr na buddhā rūpato draṣṭavyā na dharmato na lakṣaṇato na dharmadhātutaḥ / na buddhā ekākino na mahājanamadhyagatāḥ / na buddhā kenacid dṛṣṭāḥ, na śrutā na pūjitā na pūjyante / na buddhā kasyacid dharmasya ekatvaṃ vā bahutvaṃ vā kurvanti / na buddhair bodhiḥ prāptā / na buddhāḥ kenacid dharmena prabhāvyante / na buddhaiḥ kaścid dharmo dṛṣṭo na śruto na smṛto na vijñāto nājñātaḥ / na buddhair bhāṣitaṃ nodāhṛtam, na buddhā bhāṣanti nodāharanti, na buddhā bhāṣiṣyanti nodāhariṣyanti / na buddhā abhisaṃbudhyanti, na buddhaiḥ kaścid dharmo 'bhisaṃbuddhaḥ / na buddhānāṃ kleśāḥ prahīṇāḥ, na vyavadānaṃ sākṣātkṛtam / na buddhaiḥ kaścid dharmo dṛṣṭaḥ, na śruto nāghrāto na vijñātaḥ / tat kasya hetoḥ / ādipariśuddhatvāt sarvadharmāṇām //
 
 V
 
-\&#167;40
+§40
 
 (1) yaḥ kaścin mañjuśrīr bodhisattvaḥ trisāhasramahāsāhasralokadhātuparamāṇurajaḥsamān sattvān pratyekajinatve sthāpayed idaṃ dharmaparyāyaṃ nādhimuktaḥ / yo cānyo mañjuśrīr bodhisattva imaṃ dharmaparyāyam adhimucyet / ayaṃ tato bahutaraṃ puṇyaṃ prasavati /
 
@@ -509,7 +509,7 @@ kaḥ punar vādo ya imaṃ dharmaparyāyaṃ likhed lekhāpayed vā / ayam eva 
 
 yo cānyo bodhisattva āśayasaṃpannaḥ / imaṃ dharmaparyāyaṃ sarvabuddhaviṣayāvatārajñānālokālaṃkāraṃ śrutvādhimucyed avataret pattīyet paribuddhet / antaśa ekām api gāthām uddiśed ayaṃ tato saṃkhyeyataraṃ puṇyaṃ prasavet / buddhajñānānugamanaṃ saṃvartakam asya puṇyābhisaṃskārasya / asya puṇyābhisaṃskārasya sa pūrvakaḥ puṇyābhisaṃskāraḥ, teṣāṃ bodhisattvānāṃ dānamayaṃ puṇyakriyāvastu śatatamām api kalāṃ nopaiti, sahasratamām api, koṭīśatasahasratamām api, kalām api, gaṇanām api, upamām api, upaniṣadam api nopaiti //
 
-\&#167;41
+§41
 
 (1) yaḥ kaścin mañjuśrīr gṛhī bodhisattvo gaṅgāsikatāsaṃkhyeyān buddhān bodhisattvān saśrāvakasaṃghān gaṅgāsikatāsaṃkhyeyān kalpān cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkārair upatiṣṭhet / yaś cānyaḥ pravrajito bodhisattvaḥ śīlavān āśayasaṃpanno 'ntaśo yas tiryagyonigate 'pi sattva ekasyāpy ālopaṃ dadyāt / tasya puṇyābhisaṃskārasya pūrvakaḥ puṇyābhisaṃskāraḥ śatatamām api kalāṃ nopaiti, sahasratamām api, koṭīśatasahasratamām api, koṭīniyutasahasratamām api, yāvad upaniṣadam api na kṣamate //
 
@@ -521,7 +521,7 @@ yo cānyo bodhisattva āśayasaṃpannaḥ / imaṃ dharmaparyāyaṃ sarvabuddh
 
 yo vānyo bodhisattva imaṃ dharmaparyāyam adhimucyānyasya bodhisattvasyeto dharmaparyāyād antaśa ekām api catuṣpādikāṃ gāthāṃ deśayed avatārayed vā / asya puṇyābhisaṃskārasya sa pūrvakaḥ puṇyābhisaṃskāras teṣāṃ bodhisattvānāṃ dānamayaḥ śatatamām api kalāṃ nopaiti, sahasratamām api, śatasahasratamām api, saṃkhyām api, kalām api, gaṇanām api, upaniṣām api, yāvad upaniṣadam api nopaiti //
 
-\&#167;42
+§42
 
 (1) tadyathā mañjuśrīs traidhātukaparyāpannāḥ sarvasattvā narakatiryakpretayamalokopapannā bhaveyuḥ / atha gṛhī bodhisattvas tān sarvān narakatiryakpretayamalokād uddhṛtya pratyekabuddhatve pratiṣṭhāpayet / yo vānyo bodhisattvaḥ pravrajito 'ntaśas tiryagyonigate 'pi sattva ekam ālopaṃ dadyāt / ayaṃ tato bahutaram asaṃkhyeyataraṃ puṇyaṃ prasavayāt //
 
@@ -529,7 +529,7 @@ yo vānyo bodhisattva imaṃ dharmaparyāyam adhimucyānyasya bodhisattvasyeto d
 
 yo vānyo bodhisattvo 'smin dharmaparyāye 'dhimukto 'ntaśas tiryagyonigate 'pi sattva ekam ālopaṃ dadyāt / asya puṇyābhisaṃskārasya pūrvakaḥ puṇyābhisaṃskāras teṣāṃ bodhisattvānāṃ dānamayaḥ śatatamām api kalāṃ nopaiti, sahasratamām api, śatasahasratāmām api, saṃkhyām api, kalām api, gaṇanām api, upaniṣām api, upaniṣadam api na kṣamate / tat kasya hetoḥ / avaivartikānāṃ bodhisattvānām iyaṃ mudrā yadutāsya dharmaparyāyasya śravaḥ //
 
-\&#167;43
+§43
 
 (1) sacen mañjuśrīr bodhisattvo daśasu dikṣu sarvalokadhātuṣu sattvān śraddhānusāritve pratiṣṭhāpayet / yo vānyo bodhisattva ekaṃ sattvam arthānusāritve pratiṣṭhāpayet / ayaṃ tato 'saṃkhyeyataraṃ puṇyaṃ prasavati //
 
@@ -551,7 +551,7 @@ yo vānyo bodhisattvo 'smin dharmaparyāye 'dhimukto 'ntaśas tiryagyonigate 'pi
 
 (10) sacen mañjuśrīr bodhisattvaḥ sarvasattvān avaivartikatve pratiṣṭhāpayet / yo vānyo bodhisattva imaṃ dharmaparyāyam adhimuktaḥ likhāpayitvā parebhyo vistareṇa saṃprakāśayet, antaśa ekaṃ sattvam apy asmin dharmaparyāye 'vatārayet / ayaṃ tato bahutaraṃ puṇyaṃ prasavet //
 
-\&#167;44
+§44
 
 atha khalu bhagavāṃs tasyāṃ velāyām imā gāthā abhāṣat /
 
@@ -582,7 +582,7 @@ puṇyaṃ bhavet tasya hi aprameyaṃ labheta bodhiṃ ca yathepsitena // 8 //
 idaṃ hi sūtraṃ sugataiḥ praśastaṃ parigṛhītaṃ bahubodhisattvaiḥ /  
 tathāgatānām iha-m-ātmabhāva ākāśadhātve hi sarveṣu darśitaḥ // 9 //
 
-\&#167;45
+§45
 
 idam avocad bhagavān āttamanā āryamañjuśrīr bodhisattvaḥ, te ca daśadiganantāparyantāśeṣalokadhātusaṃnipatitā bodhisattvā mahāsattvā iti ca mahāśrāvakāḥ sadevamānuṣāsuragandharvaś ca loko bhagavato bhāṣitam abhyanandann iti // //
 

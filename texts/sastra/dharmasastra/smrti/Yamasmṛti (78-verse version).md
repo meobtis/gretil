@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_yamasmRti-78v
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yamasmRti-78v.xml
+source_edition: Haridatta Sastri The Smriti Sandarbha Calcutta Gurumandal 6 Gurumandal Series 9
 contributors:
 - 'data entry: Jürgen Neuß'
 - 'contribution to GRETIL: Jürgen Neuß'

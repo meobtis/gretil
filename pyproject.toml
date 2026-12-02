@@ -1,7 +1,7 @@
 [project]
 name = "gretil-sanskrit"
 version = "0.1.0"
-description = "Deterministic scraper and TEI XML to Markdown converter for GRETIL Buddhist Sanskrit texts"
+description = "Deterministic scraper and Markdown converter for the Sanskrit texts of GRETIL"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_vAmana-kAvyAlaMkArasUtra-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmana-kAvyAlaMkArasUtra-alt.xml
 author: Vāmana
-source_edition: 'Narayanarama, Delhi : Motilal Banarsidas, 1983. śrīVāmanācāryaviracitāni Kāvyālaṅkārasūtrāni Svavṛttisamalaṅkṛtāni śrīNārāyaṇarāma ācārya Kāvyatīrtha ityetaiṣ ṭippaṇyādibhiḥ samalaṅkṛtya saṃśodhitāni Delhi : Motilal Banarsidasa, 1983'
+source_edition: 'Narayanarama, Delhi: Motilal Banarsidas, 1983. śrīVāmanācāryaviracitāni Kāvyālaṅkārasūtrāni Svavṛttisamalaṅkṛtāni śrīNārāyaṇarāma ācārya Kāvyatīrtha ityetaiṣ ṭippaṇyādibhiḥ samalaṅkṛtya saṃśodhitāni Delhi: Motilal Banarsidasa, 1983'
 contributors:
 - 'data entry: Masahiro Takano'
 - 'contribution to GRETIL: Masahiro Takano'

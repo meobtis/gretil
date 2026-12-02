@@ -299,7 +299,7 @@ ananyavadityasyānyavannetyarthaḥ/ tatrānyasādṛśyaniṣedhe 'nyatvābhāv
 
 chinnepucche śuni pucchavatvavyavahāravat vikṛtāvayavavyavahārasya durupapādatvāt/ evamaktaparimāṇagrahaṇe 'pi nāyam, uktayukteḥ/ etat"yenavidhiḥ"ityatra bhāṣyakaiyaṭayordhvanitam/ yatra tvardhaṃ tadadhikaṃ vā vikṛtam, tatra jātivyañjakabhūyo 'vayavadarśanābhāvena tatvāpratītau kāryasidhyarthaṃ vikṛtānalrūpāvayavatvapratītyarthaṃ ca"sathānivat"sūtram/ kvacittu lakṣyānurodhānnyāyānāśrayaṇam/ tena 'ābhīyāt ityādi siddhiḥ/ spaṣṭaṃ ca kvacinnyāyāpravṛttiḥ"prathamayoḥ pūrvasavarṇaḥ"ityatra kaiyaṭena darśitetyanyatra vistaraḥ//
 
-**iti śrīnāgeśabhaṭṭaviracite paribhāṣenduśekhare śāstratvasampādanoddeśanāmakaṃ** 
+**iti śrīnāgeśabhaṭṭaviracite paribhāṣenduśekhare śāstratvasampādanoddeśanāmakaṃ**
 
 **prathamaṃ prakaraṇam//**
 
@@ -483,7 +483,7 @@ tacca sāmānyāpekṣam/ abhyāsakārye taduttarakhaṇḍādeśasya tatkāryap
 
 nanvevam 'seduṣaḥ' ityādau kvasontaraṅgatvādiṭi, tataḥ samprasāraṇe 'pīṭaḥ śravaṇāpattiriti cet, atra kecit--
 
-**akṛtavyūhāḥ pāṇinīyāḥ // 56 //** 
+**akṛtavyūhāḥ pāṇinīyāḥ // 56 //**
 
 na kṛto viśiṣṭa ūhaḥ -- niścayaḥ, śāstrapravṛttiviṣayo yairityarthaḥ/ bhāvi nimittavināśa ityadyāhāraḥ/ bahiraṅgeṇāntaraṅgasya nimittavināśe paścāt sambhāvite 'ntaraṅgaṃ neti yāvat/ atra ca - jñāpakam,"samarthānāṃ prathamāt"iti sūtre samarthānāmiti/ taddhi sūtthitādibhyaḥ
 

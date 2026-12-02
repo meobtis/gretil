@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_mammaTa-kAvyaprakAza-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mammaTa-kAvyaprakAza-comm.xml
 author: Mammaṭa
-source_edition: 'Raghunath Damodar Karmarkar: The Kāvyaprakāśa of Mammaṭa, Poona : Bhandarkar Oriental Research Institute, 7th ed. [c. 1920]'
+source_edition: 'Raghunath Damodar Karmarkar: The Kāvyaprakāśa of Mammaṭa, Poona: Bhandarkar Oriental Research Institute, 7th ed. [c. 1920]'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'

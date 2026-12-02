@@ -9,8 +9,8 @@ gretil_id: sa_vaikhAnasadharmasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vaikhAnasadharmasUtra.xml
 source_edition: W. Caland, Vaikhanasasmartasutram, the domestic rules of the Vaikhanasa school belonging to the Black Yajurveda, Calcutta 1927
 contributors:
-- 'data entry: Hiromichi Hikita'
-- 'contribution to GRETIL: Hiromichi Hikita'
+- 'data entry: Hiromichi Hikita, Yuuko Matsuda, Yasuke Ikari'
+- 'contribution to GRETIL: Hiromichi Hikita, Yuuko Matsuda, Yasuke Ikari'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

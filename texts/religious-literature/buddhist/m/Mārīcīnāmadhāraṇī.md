@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_mArIcInAmadhAraNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mArIcInAmadhAraNI.xml
-source_edition: ': Āryamārīcī-nāma-dhāraṇī, Dhīḥ 42 (2006), pp. 157-158. = Mādh'
+source_edition: Āryamārīcī-nāma-dhāraṇī, Dhīḥ 42 (2006), pp. 157-158. = Mādh
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -26,7 +26,7 @@ oṃ namo bhagavatyai āryamārīcīdevatāyai /
 
 evaṃ mayā śrutam ekasmin samaye bhagavān śrāvastyāṃ viharati sma / jetavane 'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdhatrayodaśabhikṣuśataiḥ saṃbahulaiś ca mahāśrāvakabodhisatvamahāsatvaiḥ / tatra khalu bhagavān bhikṣūn āmantrayate sma / asti bhikṣavo mārīcī nāma devatā sā sūryacandramāsoḥ purato 'nūpagacchati / sā na dṛśyate na gṛhyate na badhyate na nirudhyate na virudhyate na muṣyate na muhyate na daṇḍyate na muṇḍyate na dahyate na śatror anūpagacchati / yo 'pi tasya bhikṣavo mārīcīnāmadevatāyā nāma jānāti so 'pi na dṛśyate na gṛhyate na badhyate na nirudhyate na virudhyate na muṣyate na muhyate na daṇḍyate na muṇḍyate na dahyate na śatror anūpagacchati /
 
-so 'haṃ bhikṣavo mārīcīnāmadevatāyā nāma jānāmi / aham api @ayam api@@ na dṛśyate na badhyate na nirudhyate na virudhyate na muhyate na daṇḍyate na muṇḍyate na dahyate na śatror anūpagacchati / imāni mantrapadāni bhavanti / tadyathā ḥ oṃ padākramasi parākramasi udayamasi nairamasi arkamasi markamasi urmasi vanamasi gulmamasi cīvaramasi mahācīvaramasi antardhānamasi svāhā /
+so 'haṃ bhikṣavo mārīcīnāmadevatāyā nāma jānāmi / aham api [^1] na dṛśyate na badhyate na nirudhyate na virudhyate na muhyate na daṇḍyate na muṇḍyate na dahyate na śatror anūpagacchati / imāni mantrapadāni bhavanti / tadyathā ḥ oṃ padākramasi parākramasi udayamasi nairamasi arkamasi markamasi urmasi vanamasi gulmamasi cīvaramasi mahācīvaramasi antardhānamasi svāhā /
 
 oṃ mārīcīdevatā pathe māṃ gopaya / utpathe māṃ gopaya / puruṣabhayato māṃ gopaya / rājabhayato māṃ gopaya / hastibhayato māṃ gopaya / caurabhayato māṃ gopaya / nāgabhayato māṃ gopaya / siṃhabhayato māṃ gopaya / vyāghrabhayato māṃ gopaya / aśvabhayato māṃ gopaya / (**Mādh 158**) agnibhayato māṃ gopaya / udakabhayato māṃ gopaya / sarpabhayato māṃ gopaya / viṣabhayato māṃ gopaya / sarvapratyarthikapratyamitrabhayato māṃ gopaya / ākuleṣu māṃ gopaya / anākuleṣu māṃ gopaya / mūrcchiteṣu māṃ gopaya / amūrcchiteṣu māṃ gopaya / nāgato me rakṣa / caṇḍamṛgato me rakṣa / rakṣa 2 mama sarvasatvānāṃ ca sarvaduṣṭapraduṣṭebhyaḥ / tadyathā ḥ namo ratnatrayāya oṃ ālo tālo kālo sacchalo satvamudrati rakṣa rakṣa māṃ saparivārasya sarvasatvānāṃ ca sarvabhayopadravebhyaḥ svāhā /
 
@@ -35,3 +35,5 @@ namo ratnatrayāya / namo bhagavatyai āryamārīcīdevatāyai / tasyā hṛdaya
 idam avocad bhagavān āttamanās te ca bhikṣavas te ca bodhisatvāḥ sā ca sarvāvatī parṣat sadevamānuṣāsuragaruḍagandharvaś ca loko bhagavato bhāṣitam abhyanandann iti /
 
 // āryamārīcī nāma dhāraṇī samāptā //
+
+[^1]: ayam api

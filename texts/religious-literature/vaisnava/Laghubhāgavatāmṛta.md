@@ -235,7 +235,8 @@ govindam ādi-puruṣaṃ tam ahaṃ bhajāmi // 1,2.24 //
 
 iti |
 
-garbhodaśāyino'syābhūt janma nābhisaroruhāt kadācit śrūyate nīrāt tejovātādikād api // 1,2.25 //
+garbhodaśāyino'syābhūt janma nābhisaroruhāt  
+kadācit śrūyate nīrāt tejovātādikād api // 1,2.25 //
 
 rudra ekādaśa-vyūhas tathāṣṭatanur apy asau |  
 prāyaḥ pañcānanas tryakṣo daśa-bāhur udīryate // 1,2.26 //
@@ -1279,9 +1280,12 @@ raja-udreka-preritaikāgra-matis tad-bhāvanāyogāt tato'vāpta-vadha-haitukī�
 niratiśayām evākhila-trailokyādhikya-dhāriṇīṃ daśānanatve bhoga-sampadam  
 avāpa // 1,5.43 //
 
-na tu sa tasminn anādi-nidhane para-brahma-bhūte bhagavaty anālambini kṛte manasas tal-layam avāpa // 1,5.44 //
+na tu sa tasminn anādi-nidhane para-brahma-bhūte bhagavaty anālambini kṛte  
+manasas tal-layam avāpa // 1,5.44 //
 
-evaṃ daśānanatve'py anaṅga-parādhīnatayā jānakī-samāsakta-cetasā bhagavatā dāśarathi-rūpa-dhāriṇā hatasya tad-rūpa-darśanam evāsīt nāyam acyuta ity āsaktir vipadyato'ntaḥ-karaṇe mānuṣa-buddhir eva kevalam asyābhūt | punar apy acutavinipāta-mātra-phalam akhilabhūmaṇḍala-ślāghya-cedi-rāja-kule janma avyāhataiśvaryaṃ śiśupālatve'py avāpa // 1,5.45 //
+evaṃ daśānanatve'py anaṅga-parādhīnatayā jānakī-samāsakta-cetasā bhagavatā dāśarathi-rūpa-dhāriṇā hatasya tad-rūpa-darśanam evāsīt nāyam acyuta ity āsaktir vipadyato'ntaḥ-karaṇe mānuṣa-buddhir eva kevalam asyābhūt | punar apy acutavinipāta-mātra-phalam akhilabhūmaṇḍala-ślāghya-cedi-rāja-kule janma
+
+avyāhataiśvaryaṃ śiśupālatve'py avāpa // 1,5.45 //
 
 tatra tv akhilānām eva sa bhagavan-nāmnāṃ tvaṅkāra-kāraṇam abhavat | tataś ca tat-kāla-kṛtānāṃ teṣām aśeṣāṇām evācyuta-nāmnām anavaratam aneka-janmasu vardhita-vidveṣānubandhi-citto vinindana-santarjanādiṣūccāraṇam akarot | tac ca rūpam utphulla-padma-dalāmalākṣamaty-ujjvala-pīta-vastra-dhāry amala-kirīṭa-keyūra-hāra-kaṭakādi-śobhitam
 
@@ -1293,9 +1297,12 @@ tatas tam evākrośeṣūccārayaṃs tam eva hṛdayena dhārayann ātma-vadhā
 yāvad-bhagavad-dhasta-cakrāṃśu-mālojjvalam akṣaya-tejaḥ-svarūpaṃ  
 brahma-bhūtam apagata-dveṣādi-doṣaṃ bhagavantam adrākṣīt // 1,5.47 //
 
-tāvac ca bhagavac-cakreṇāśu vyāpāditas tat-smaraṇa-dagdhākhilāgha-sañcayo bhagavatāntam upanītas tasminn eva layam upayayau // 1,5.48 //
+tāvac ca bhagavac-cakreṇāśu vyāpāditas tat-smaraṇa-dagdhākhilāgha-sañcayo  
+bhagavatāntam upanītas tasminn eva layam upayayau // 1,5.48 //
 
-etat tavākhilaṃ mayābhihitam | ayaṃ hi bhagavān kīrtitaś ca saṃsmṛtaś ca dveṣānubandhenāpi akhila-surāsurādi-durlabhaṃ phalaṃ prayacchati kim uta samyag-bhaktimatām iti // 1,5.49 //
+etat tavākhilaṃ mayābhihitam | ayaṃ hi bhagavān kīrtitaś ca saṃsmṛtaś ca dveṣānubandhenāpi akhila-surāsurādi-durlabhaṃ phalaṃ prayacchati kim uta
+
+samyag-bhaktimatām iti // 1,5.49 //
 
 noktaṃ parāśareṇātra sthitau tau pārṣadāv iti |  
 kintūbhayos tayor āsīj janma-trayam itīritam // 1,5.50 //
@@ -1494,7 +1501,9 @@ duravabodha ivāyaṃ tava vihāra-yogo yad aśaraṇo'śarīra idam
 anavekṣitāsmat-samavāya ātmanaivāvikriyamāṇena sa-guṇam aguṇaḥ sṛjasi harasi  
 pāsi // 1,5.99 //
 
-atha tatra bhavān kiṃ deva-dattavad iha guṇa-visarga-patitaḥ pāratantryeṇa svakṛta-kuśalākuśalaṃ phalam upādadāti | aho svid ātmārāma upaśama-śīlaḥ samañjasa-darśana upāste iti ha vāva na vidāmaḥ // 1,5.100 //
+atha tatra bhavān kiṃ deva-dattavad iha guṇa-visarga-patitaḥ pāratantryeṇa svakṛta-kuśalākuśalaṃ phalam upādadāti | aho svid ātmārāma upaśama-śīlaḥ
+
+samañjasa-darśana upāste iti ha vāva na vidāmaḥ // 1,5.100 //
 
 na hi virodha ubhayaṃ bhagavaty aparigaṇita-guṇa-gaṇe īśvare anavagāhya-māhātmye'rvācīna-vikalpa-vitarka-vicāra-pramāṇābhāsa-kutarka-ś āstra-kalitāntaḥ-karaṇāśaya-duravagraha-vādināṃ vivādānavasare
 
@@ -1557,7 +1566,7 @@ iti prāha svarūpeti tat-svarūpasya naiva hi |
 kadāpi dvaitam ekasya dharma-dvayam idaṃ dhruvam // 1,5.116 //
 
 tato virodhas tac-chakti-vilāsānāṃ yad īkṣyate |  
-tad evācintyam aiśvaryaṃ bh”ṣaṇaṃ na tu dūṣaṇam // 1,5.117 //
+tad evācintyam aiśvaryaṃ bhūṣaṇaṃ na tu dūṣaṇam // 1,5.117 //
 
 iyam eva virodhoktis tṛtīye'pi ca dṛśyate ||
 
@@ -2875,7 +2884,8 @@ eva
 prītas tato 'sya bhagavān devadevaḥ purātanaḥ |  
 sākṣāt taṃ darśayām āsa so 'dṛśyo 'nyena kena cit // 1,5.415 //
 
-bṛhaspatis tataḥ kruddhaḥ sruvam udyamya vegitaḥ ākāśaṃ ghnan sruvaḥ pātai roṣād aśrūṇy avartayat // 1,5.416 //
+bṛhaspatis tataḥ kruddhaḥ sruvam udyamya vegitaḥ  
+ākāśaṃ ghnan sruvaḥ pātai roṣād aśrūṇy avartayat // 1,5.416 //
 
 udyatā yajñabhāgā hi sākṣāt prāptāḥ surair iha |  
 kimartham iha na prāpto darśanaṃ sa harir vibhuḥ // 1,5.417 //
@@ -3212,7 +3222,8 @@ iti |
 nitya-līlāspadatvaṃ ca pūrvam eva pradarśitam |  
 atevāsya pādme ca śrūyate nitya-rūpatā // 1,5.506 //
 
-nityāṃ me mathurāṃ viddhi vanaṃ vṛndāvanaṃ tathā yamunāṃ gopa-kanyāś ca tathā gopāla-bālakān // 1,5.507 //
+nityāṃ me mathurāṃ viddhi vanaṃ vṛndāvanaṃ tathā  
+yamunāṃ gopa-kanyāś ca tathā gopāla-bālakān // 1,5.507 //
 
 iti |
 
@@ -3427,9 +3438,12 @@ iti |
 
 vyākhyātaṃ ca śrī-svāmi-pādaiḥ -
 
-aho prahlādasya bhāgyaṃ yena devo dṛṣṭaḥ | vayaṃ tu manda-bhāgyāḥ iti viṣīdantaṃ rājānaṃ praty āha yūyam iti tribhiḥ // 2,1.16 //
+aho prahlādasya bhāgyaṃ yena devo dṛṣṭaḥ | vayaṃ tu manda-bhāgyāḥ iti  
+viṣīdantaṃ rājānaṃ praty āha yūyam iti tribhiḥ // 2,1.16 //
 
-na tu prahlādasya gṛhe paraṃ brahma vasati, na ca tad-darśanārthaṃ munayas tad-gṛhān abhiyanti | na ca tasya brahma mātuleyādi-rūpeā vartate | na ca svayam eva prasannaṃ | ato yūyam eva tato'py asmatto'pi bhūri-bhāgāḥ iti bhāvaḥ // 2,1.17 //
+na tu prahlādasya gṛhe paraṃ brahma vasati, na ca tad-darśanārthaṃ munayas tad-gṛhān abhiyanti | na ca tasya brahma mātuleyādi-rūpeā vartate | na ca svayam eva prasannaṃ | ato yūyam eva tato'py asmatto'pi bhūri-bhāgāḥ iti
+
+bhāvaḥ // 2,1.17 //
 
 sadātisannikṛṣṭatvāt mamatādhikyato hareḥ |  
 pāṇḍavebhyo'pi yadavaḥ kecit śreṣṭhatamā matāḥ // 2,1.18 //
@@ -3472,7 +3486,9 @@ yad guṇair nārditaḥ prabhuḥ // 2,1.27 //
 
 iti |
 
-asyārthaḥ | yad-guṇaiḥ yasya uddhavasya guṇaiḥ, prabhur apy ahaṃ na arditaḥ | na yācitaḥ | yad vā yat yasmāt | uddhavaḥ guṇaiḥ sattvādibhiḥ | na arditaḥ na pīḍitaḥ | guṇātīta ity arthaḥ | tatra hetuḥ prabhuḥ bhaktir asāṃvāde prabhaviṣṇuḥ // 2,1.28 //
+asyārthaḥ | yad-guṇaiḥ yasya uddhavasya guṇaiḥ, prabhur apy ahaṃ na arditaḥ | na yācitaḥ | yad vā yat yasmāt | uddhavaḥ guṇaiḥ sattvādibhiḥ | na arditaḥ na pīḍitaḥ | guṇātīta ity arthaḥ | tatra hetuḥ prabhuḥ bhaktir asāṃvāde
+
+prabhaviṣṇuḥ // 2,1.28 //
 
 vraja-devyo varīyasya īdṛśād uddhavād api |  
 yad āsāṃ prema-mādhuryaṃ sa eṣo'py abhiyācate // 2,1.29 //

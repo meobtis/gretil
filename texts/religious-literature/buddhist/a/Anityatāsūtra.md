@@ -24,7 +24,7 @@ Anityatā-sūtram
 
 om namaḥ sarvajñāya //
 
-1\. evam mayā śrutam, ekasmin samaye bhagavān śrāvastyāṃ viharati sma (**As 31**) jetavane 'nāthapiṇḍasyārāme mahatā bhikṣusaṃghena sārdham ardhatrayodaśabhir bhikṣuśataiḥ //
+1\. evam mayā śrutam, ekasmin samaye bhagavān śrāvastyāṃ viharati sma jetavane 'nāthapiṇḍasyārāme mahatā bhikṣusaṃghena sārdham ardhatrayodaśabhir bhikṣuśataiḥ //
 
 2\. tatra khalu bhagavān bhikṣūn āmantrayate sma / anityatā bhikṣavaḥ sarvasaṃskārā adhruvā anāsvāsikā vipariṇāmadharmānaḥ / yad yāvad bhikṣavaḥ sarvebhyaḥ saṃskārebhyo 'laṃ nirvetum alaṃ viraktum alaṃ vimoktuṃ //
 
@@ -32,13 +32,13 @@ om namaḥ sarvajñāya //
 
 4\. ye 'pi te bhikṣavo gṛhapatayo mahāsālakulā brāhmaṇamahāsālakulā kṣatriyo mahāsālakulā āsāṃ mahādhanā mahābhogāḥ prabhūtamaṇimā niṣkamuktāvaiḍūryaśaṃkhaśilāpravālajātarūparajatavittopakaraṇāḥ prabhūtadhanadhānyakoṣṭhāgārasannicayāḥ prabhūtadāsidāsakarmakarapauruṣeyāḥ prabhūtamitrāmātyajñātisālohitās, teṣām api maraṇāntaṃ jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //
 
-5\. ye 'pi te bhikṣavaḥ rājānaḥ kṣatriyāś ca mūrdhnābhiṣiktā jānapadaiśvaryāsthāmavīryam anuprāptā mahāntaṃ pṛthvīmaṇḍalam abhinirjityāvasanti, teṣām api maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //[^1]
+5\. ye 'pi te bhikṣavaḥ rājānaḥ kṣatriyāś ca mūrdhnābhiṣiktā jānapadaiśvaryāsthāmavīryam anuprāptā mahāntaṃ pṛthvīmaṇḍalam abhinirjityāvasanti, teṣām api maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //
 
 ye 'pi te bhikṣava ṛṣayo vānaprasthāḥ pramuktaphalāhārāḥ pramuktaphalabhojinaḥ pramuktaphalena yāpanti, teṣām api maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //
 
 7\. ye 'pi te bhikṣavaḥ kāmāvacarā devāś cāturmahārājikā devās trayastriṃśā devā yāmā devās tuṣitā devā nirmāṇaratayo devāḥ paranirmitavaśavartino devās, teṣām api maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //
 
-8\. ye 'pi te bhikṣavo rūpino devāḥ, prathamadhyānalābhino brahmakāyikā brahmapurohitā brahmapārṣadyā mahābrahmāṇā, dvitīyadhyānalābhinaḥ parittaśubhā apramāṇaśubhā ābhāsvarās, tṛtīyadhyānalābhinaḥ parittaśubhā apramāṇaśubhāḥ śubhakṛtsnāś, caturthadhyānalābhino 'nabhrakāḥ puṇyaprasavā vṛhatphalā asaṃjñisattvā avṛhā (**As 33**) atapāḥ sudarśāḥ sudarśanā akaniṣṭhāś ca devās, teṣām api maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //
+8\. ye 'pi te bhikṣavo rūpino devāḥ, prathamadhyānalābhino brahmakāyikā brahmapurohitā brahmapārṣadyā mahābrahmāṇā, dvitīyadhyānalābhinaḥ parittaśubhā apramāṇaśubhā ābhāsvarās, tṛtīyadhyānalābhinaḥ parittaśubhā apramāṇaśubhāḥ śubhakṛtsnāś, caturthadhyānalābhino 'nabhrakāḥ puṇyaprasavā vṛhatphalā asaṃjñisattvā avṛhā atapāḥ sudarśāḥ sudarśanā akaniṣṭhāś ca devās, teṣām api maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //
 
 9\. ye 'pi te bhikṣavo 'rūpino devā ākāśānantyāyatanopagā vijñānānantyāyatanopagā ākiṃcityāyatanopagā naivasaṃjñānāsaṃjñāyatanopagāś ca devāś ca, teṣām api maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ / traidhātukam idaṃ //
 
@@ -46,7 +46,7 @@ ye 'pi te bhikṣava ṛṣayo vānaprasthāḥ pramuktaphalāhārāḥ pramukta
 
 11\. ye 'pi te bhikṣavaḥ pratyekabuddhāḥ khaḍgaviṣāṇakalpā ekam ātmānaṃ damanti ekam ātmānaṃ śamayanti ekam ātmānaṃ parinirvāpayanti, teṣām apy ayaṃ kāyo nikṣepaṇadharmaḥ //
 
-12\. ye 'pi te bhikṣavas tathāgatā arhantaḥ samyaksaṃbuddhā daśabalabalinaḥ udārārṣabhāḥ samyaksiṃhanādanādinaś caturvaiśāradyaṃ, dharmārohaṇavaiśāradyaṃ sarvadharmadeśanāvaiśāradyaṃ nirvāṇamārgāvatāraṇavaiśāradyaṃ āśravajñānaprahāṇavaiśāradyaṃ, viśadādṛḍhanārāyaṇasaṃhatakāyās, (**As 34**) teṣām apy ayam kāyo nikṣepaṇadharmaḥ //
+12\. ye 'pi te bhikṣavas tathāgatā arhantaḥ samyaksaṃbuddhā daśabalabalinaḥ udārārṣabhāḥ samyaksiṃhanādanādinaś caturvaiśāradyaṃ, dharmārohaṇavaiśāradyaṃ sarvadharmadeśanāvaiśāradyaṃ nirvāṇamārgāvatāraṇavaiśāradyaṃ āśravajñānaprahāṇavaiśāradyaṃ, viśadādṛḍhanārāyaṇasaṃhatakāyās, teṣām apy ayam kāyo nikṣepaṇadharmaḥ //
 
 13\. tadyathāpi nāma bhikṣavaḥ kumbhākārakṛtāni bhāṇḍā āmāni vā pakvāni vā bhedanaparyantāni bhedanaparyavasāny, evam eva bhikṣavaḥ sarveṣāṃ sattvānāṃ sarveṣāṃ bhūtānāṃ sarveṣāṃ prāṇināṃ maraṇāntaṃ hi jīvitaṃ maraṇaparyavasānaṃ nāsti jātasyāmaraṇaṃ //
 
@@ -62,14 +62,10 @@ yathā phalānāṃ pakvānāṃ śaśvat patanato bhayaṃ /
 tathā saṃskārajāḥ sattvānāṃ nityaṃ maraṇato bhayaṃ //
 
 sarve kṣayāntā nicayāḥ patanāntāḥ samucchrayāḥ /  
-saṃyogāś ca viyogāntā maraṇāntaṃ hi jīvitaṃ //[^2]
+saṃyogāś ca viyogāntā maraṇāntaṃ hi jīvitaṃ //
 
 15\. idam avocad bhagavān āttamanas te ca bhiksavas te ca parṣado bhagavato bhāṣitam abhyanandan //
 
-ity āryānityatāsūtraṃ samāptaṃ //
+ity āryānityatāsūtraṃ samāptaṃ //[^1]
 
-@All the verses used here are found in the Udānavarga (Sanskrittexte aus den Turfanfunden X, herausgegeben von F. Bernhard, Bd. I, Göttingen 1965), Anityavarga, verses Nos. 3, 12, 11 and 22.@@
-
-[^1]: **As 32**
-
-[^2]: **As 35**
+[^1]: All the verses used here are found in the Udānavarga (Sanskrittexte aus den Turfanfunden X, herausgegeben von F. Bernhard, Bd. I, Göttingen 1965), Anityavarga, verses Nos. 3, 12, 11 and 22.

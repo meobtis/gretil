@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_vAmanadatta-dvayasaMpattivArttika
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmanadatta-dvayasaMpattivArttika.xml
 author: Vāmanadatta
+source_edition: Raniero Gnoli Il Dvayasampattivārttikam di Vāmanadatta Gururajamañjarikā Napoli Instituto Universitario Orientale 451-455
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'

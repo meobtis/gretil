@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_gorakSanAtha-AmaraughazAsana-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gorakSanAtha-AmaraughazAsana-comm.xml
 author: Gorakṣanātha
-source_edition: 'Mukund Ram Shastri, Bombay : Nirnaya-Sagara Press 1918'
+source_edition: 'Mukund Ram Shastri, Bombay: Nirnaya-Sagara Press 1918'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
@@ -25,51 +25,163 @@ keywords:
 
 ūrdhvaśaktinipātaḥ kandacatuṣṭayena jñāyate // 1
 
-\* [^1] \* yac candraprabhavaṃ varāmbaragataṃ yal liṅgasaṃjñaṃ jalaṃ sa prāṇas tadadhaḥ sthiraṃ ca kamalaṃ dhatte mukhordhvaṃ hṛdi || 1.1 \* baddhvā kumbhakam ātmagāḍharacitaṃ tad brahmanāḍīgataṃ hy ānetuṃ vadane ṣaḍadhvagakalā saivaṃvidhā sāraṇā || 1.2]
+\* [^1]
+
+\* yac candraprabhavaṃ varāmbaragataṃ yal liṅgasaṃjñaṃ jalaṃ sa prāṇas tadadhaḥ sthiraṃ ca kamalaṃ dhatte mukhordhvaṃ hṛdi || 1.1
+
+\* baddhvā kumbhakam ātmagāḍharacitaṃ tad brahmanāḍīgataṃ hy ānetuṃ vadane ṣaḍadhvagakalā saivaṃvidhā sāraṇā || 1.2]
 
 ṣaḍadhvagā kathyate // 2
 
-\* [^2] \* ghaṇṭākoṭikapolakoṭarakuṭījihvāgramadhyāśrayāc chaṅkhinyāgatarājadantavivaraṃ prāntordhvavaktreṇa yat || 2.1 \* saṃprāptaṃ hanurandhramūlavidhinā yac candratoyaṃ mukhe tat sarvaṃ ravikālarūpasadane rakṣet parā sāraṇā || 2.2]
+\* [^2]
+
+\* ghaṇṭākoṭikapolakoṭarakuṭījihvāgramadhyāśrayāc chaṅkhinyāgatarājadantavivaraṃ prāntordhvavaktreṇa yat || 2.1
+
+\* saṃprāptaṃ hanurandhramūlavidhinā yac candratoyaṃ mukhe tat sarvaṃ ravikālarūpasadane rakṣet parā sāraṇā || 2.2]
 
 karmāntareṇa parā sāraṇā kathyate // 3
 
-\* [^3] \* nṛtyan nityordhvajihvo yadi pibati pumān vaktradhārāmṛtaughaṃ susvādaṃ śītalāṅgaṃ duritabhayaharaṃ kṣutpipāsāvināśi || 3.1 \* piṇḍasthairyaṃ yad asmād bhavati bata mahāmṛtyurogā dravante daurbhāgyaṃ yāti nāśaṃ harati viṣajarāṃ yāti kāle bhramitvā || 3.2]
+\* [^3]
+
+\* nṛtyan nityordhvajihvo yadi pibati pumān vaktradhārāmṛtaughaṃ susvādaṃ śītalāṅgaṃ duritabhayaharaṃ kṣutpipāsāvināśi || 3.1
+
+\* piṇḍasthairyaṃ yad asmād bhavati bata mahāmṛtyurogā dravante daurbhāgyaṃ yāti nāśaṃ harati viṣajarāṃ yāti kāle bhramitvā || 3.2]
 
 sāraṇānantaraṃ sāraṇā kathyate // 4
 
-\* [^4] \* jihvāgraṃ tv atha rājadantavivaraṃ nītvā tato ghaṇṭikāṃ saṃsthāpya pratijihvaparva śaśino mārge kalāṃ ca kṣipet || 4.1 \* evaṃsāraṇike patanti ca sudhādhārāḥ punaḥ ṣaṇmukhagāndhārāpy atha tatkalāpamathanaṃ nāḍīmukhojjṛmbhaṇam || 4.2]
+\* [^4]
+
+\* jihvāgraṃ tv atha rājadantavivaraṃ nītvā tato ghaṇṭikāṃ saṃsthāpya pratijihvaparva śaśino mārge kalāṃ ca kṣipet || 4.1
+
+\* evaṃsāraṇike patanti ca sudhādhārāḥ punaḥ ṣaṇmukhagāndhārāpy atha tatkalāpamathanaṃ nāḍīmukhojjṛmbhaṇam || 4.2]
 
 sāraṇānantaraṃ pratisāraṇā kathyate // 5
 
-\* [^5] \* prāṇavātena nītvordhvaṃ koṭare candrajāṃ kalām || 5.1 \* manthitāṃ divyajātāṃ ca tena gāndhārakarmaṇā || 5.2]
+\* [^5]
+
+\* prāṇavātena nītvordhvaṃ koṭare candrajāṃ kalām || 5.1
+
+\* manthitāṃ divyajātāṃ ca tena gāndhārakarmaṇā || 5.2]
 
 gāndhārānantaraṃ pratisāraṇā kathyate // 6
 
-\* [^6] \* nāsāpaścimamārgavāhapavanāt prāṇe 'tidīrghīkṛte candrāmbu pratisāraṇāṃ sukṛtinaḥ prāgghaṇṭikāyāḥ pathaḥ || 6.1 \* siñcan kālaviśālavahnivaśagaṃ bhūtvā sa nāḍīśataṃ tat kāryaṃ kurute punar navatanuṃ jīrṇadrumaskandhavat || 6.2]
+\* [^6]
+
+\* nāsāpaścimamārgavāhapavanāt prāṇe 'tidīrghīkṛte candrāmbu pratisāraṇāṃ sukṛtinaḥ prāgghaṇṭikāyāḥ pathaḥ || 6.1
+
+\* siñcan kālaviśālavahnivaśagaṃ bhūtvā sa nāḍīśataṃ tat kāryaṃ kurute punar navatanuṃ jīrṇadrumaskandhavat || 6.2]
 
 pratisāraṇānantaraṃ śaṅkhasāraṇā kathyate // 7
 
-\* [^7] \* protkṣiptaṃ vṛṣaṇasya golakayugaṃ madhye dhvajaṃ proddhvajaṃ nityordhve bata śaṅkhasāraṇavidhau vaktraṃ vidheyaṃ nijam || 7.1 \* sarvasthānaśarīrabandhanavaśāt skandhoddhṛtānāṃ yathā nāḍīnāṃ mukhataḥ sudhānidhijalaṃ siñcann adho gacchati || 7.2]
+\* [^7]
+
+\* protkṣiptaṃ vṛṣaṇasya golakayugaṃ madhye dhvajaṃ proddhvajaṃ nityordhve bata śaṅkhasāraṇavidhau vaktraṃ vidheyaṃ nijam || 7.1
+
+\* sarvasthānaśarīrabandhanavaśāt skandhoddhṛtānāṃ yathā nāḍīnāṃ mukhataḥ sudhānidhijalaṃ siñcann adho gacchati || 7.2]
 
 karmāntareṇa śaṅkhasāraṇā kathyate // 8
 
-\* [^8] \* vṛṣaṇākarṣaṇaṃ kāryam athavā śaṅkhasāraṇā || 8.1 \* bodhanaṃ caiva kuṇḍalyās tiṣṭhec caivotkaṭāsanam || 8.2]
+\* [^8]
+
+\* vṛṣaṇākarṣaṇaṃ kāryam athavā śaṅkhasāraṇā || 8.1
+
+\* bodhanaṃ caiva kuṇḍalyās tiṣṭhec caivotkaṭāsanam || 8.2]
 
 śaṅkhasāraṇānantaraṃ mahāsāraṇā kathyate // 9
 
-\* [^9] \* paścād āsanaśuddhavātanikarān ādāya kaṇṭhavraṇāt saṃsthāpyā ravimaṇḍale tu bhujagī saṃbhūtanāḍītrayāt || 9.1 \* devī madhyapathoditā prakurute kampaṃ tato mūrchanāṃ dūrakarṣaṇadarśanaṃ śrutigaṇāṃś cānyā mahāsāraṇā || 9.2]
+\* [^9]
+
+\* paścād āsanaśuddhavātanikarān ādāya kaṇṭhavraṇāt saṃsthāpyā ravimaṇḍale tu bhujagī saṃbhūtanāḍītrayāt || 9.1
+
+\* devī madhyapathoditā prakurute kampaṃ tato mūrchanāṃ dūrakarṣaṇadarśanaṃ śrutigaṇāṃś cānyā mahāsāraṇā || 9.2]
 
 karmāntareṇa mahāsāraṇā kathyate // 10
 
-\* [^10] \* ādhārāmbujakośakandabhujagī saṃbhūya nāḍītrayāt candrārkodbhavanāḍikordhvayugalaṃ cādvaitapathyāgatam || 10.1 \* tatraivāṅgulibhir nipīḍya kramaśaḥ śāntiṃ mano mārutaṃ candro yāti raviṃ tataś ca bhuvane tulyā mahāsāraṇā || 10.2 \* sūryāntaḥ śaśivīcidantavadanaprāntaplavaughoragī saṃprāpte pavanātisaṅgaharaṇe kṣipraṃ tato dhāvitā || 10.3 \* śrīmanmadhyapathāntato vidadhatī kampādi kopānvitā tasyaivāśrayayāyino 'pi śaśino dattā sudhā saṃmatā || 10.4 \* ādau śoṣaṇiko 'tra sāraṇam ataḥ kāryaṃ mahāsāraṇaṃ kartavyaṃ pratisāraṇaṃ ca guruṇā nirdiṣṭamārgaṃ kramāt || 10.5 \* paścād eva ca śaṅkhasāraṇavidhau kāryaṃ mahāsāraṇaṃ sammūrchā vitatākṛtiḥ pratidinaṃ velātrayaṃ dīyatām ||
+\* [^10]
 
-10.6 \* ākuñcyāgajakāmarūpam acalaṃ bandhatvajātaṃ tanau nātyūrdhve caturaṅgulāgravidite sthāne hṛdā prāṇite || 10.7 \* dantair bandhurite ca vātayugale praśleṣaṇāśleṣaṇāt nābhigranthivimokṣapātasahaje mārge manaḥsiddhayaḥ || 10.8 \* dūrākāravisarpite ca pavane nābheś ca mārgasthite bandheṣu triṣu satsu so 'pi śithile madhyaprabodhe sati || 10.9 \* kṣipraṃ ca dhriyate dvipīṭhamaruto 'py ūrdhvakramākarṣaṇe saṃyukto gaticittaśoṣaṇam ataḥ prāpye 'nile tiṣṭhati || 10.10 \* mūle mūlordhvacakre vṛṣaṇakulatale vahnimātaṅgakūle kampakṣobhabhramāḍhye dhvanitaparicayaṃ gharmapātordhvaroma || 10.11 \* bhūmityāgaṃ kavitvaṃ parapuraviśanaṃ vaśyam ākarṣaṇaṃ ca hy evaṃ vā cetanāptā prabhavati nikhilā khecaratvapratiṣṭhā ||
+\* ādhārāmbujakośakandabhujagī saṃbhūya nāḍītrayāt candrārkodbhavanāḍikordhvayugalaṃ cādvaitapathyāgatam || 10.1
 
-10.12 \* dve brahmaṇī veditavye śabdabrahma paraṃ ca tat || 10.13 \* hṛdaye parame dhāmni madhye tu ravicandramāḥ || 10.14 \* nādaṃ tu taṃ gṛhītvā ca caitanyaṃ tatra yojayet || 10.15 \* dve brahmaṇī veditavye śabdabrahma paraṃ ca tat || 10.16 \* śabdabrahmaṇi niṣṇātaḥ paraṃ brahmādhigacchati || 10.17 \* anyat sarvaṃ parityajya śabdabrahma sadābhyaset || 10.18 \* svasaṃvedyam asaṃvedyaṃ śabdabrahma dvidhā sthitam || 10.19 \* cinoti prathamaḥ śabdaś ciñcinoti dvitīyakaḥ || 10.20 \* vivaraś ca tṛtīyaḥ syāc chaṅkhaśabdaś caturthakaḥ || 10.21 \* pañcamo meghanirghoṣaḥ ṣaṣṭham etad udīraṇam || 10.22 \* saptamaṃ kāṃsyatālākhyaṃ meghaśabdas tathāṣṭamam ||
+\* tatraivāṅgulibhir nipīḍya kramaśaḥ śāntiṃ mano mārutaṃ candro yāti raviṃ tataś ca bhuvane tulyā mahāsāraṇā || 10.2
 
-10.23 \* navamo 'py agnidāhaś ca daśamo dundubhisvanaḥ || 10.24 \* anāhataninādo 'yaṃ pavanāntavinirgataḥ || 10.25 \* dhvanitena vinā yas tu nādaś caivam apaṇḍitaḥ || 10.26 \* cinoti rasam uddhṛtya ciñcinoti bhagāśritam || 10.27 \* virasāṃśena saṃprāptaṃ meghaśabdena cāviśet || 10.28 \* majjāṃ patati nirghoṣaḥ saṃsthitodadhibhīṣaṇaḥ || 10.29 \* kāṃsyatāle nabhaḥśabdaḥ prāṇameghadhvaniḥ kramāt || 10.30 \* jīvaś caivāgnidāhaḥ syān mokṣaḥ samaraso bhavet || 10.31 \* viśuddham ittham ātmānaṃ paśyeta cātmanātmani || 10.32 \* prathame janavātsalyaṃ dvitīye roganāśanam || 10.33 \* tṛtīyena kavitvaṃ ca dūrākarṣaṃ caturthake ||
+\* sūryāntaḥ śaśivīcidantavadanaprāntaplavaughoragī saṃprāpte pavanātisaṅgaharaṇe kṣipraṃ tato dhāvitā || 10.3
 
-10.34 \* pañcame vāci kāmitvaṃ ṣaṣṭhe bhūmiṃ parityajet || 10.35 \* saptame dūram ālokya cāṣṭame vajravad bhavet || 10.36 \* navame sphurate kāyo daśame sāmarasyakam || 10.37 \* pṛthvīmadhye bhavet pṛthvī cāpām āpas tathaiva ca || 10.38 \* tejomadhye bhavet tejo vāyur vāyau pralīyate || 10.39 \* ākāśo līyate sarvaḥ satattvaḥ piṇḍasaṃgrahaḥ || 10.40 \* anāhato divārātrau dhvanate tu dhanaṃjayaḥ || 10.41 \* tatrārūḍho yadā yogī prāpnuyāt paramaṃ padam || 10.42]
+\* śrīmanmadhyapathāntato vidadhatī kampādi kopānvitā tasyaivāśrayayāyino 'pi śaśino dattā sudhā saṃmatā || 10.4
+
+\* ādau śoṣaṇiko 'tra sāraṇam ataḥ kāryaṃ mahāsāraṇaṃ kartavyaṃ pratisāraṇaṃ ca guruṇā nirdiṣṭamārgaṃ kramāt || 10.5
+
+\* paścād eva ca śaṅkhasāraṇavidhau kāryaṃ mahāsāraṇaṃ sammūrchā vitatākṛtiḥ pratidinaṃ velātrayaṃ dīyatām || 10.6
+
+\* ākuñcyāgajakāmarūpam acalaṃ bandhatvajātaṃ tanau nātyūrdhve caturaṅgulāgravidite sthāne hṛdā prāṇite || 10.7
+
+\* dantair bandhurite ca vātayugale praśleṣaṇāśleṣaṇāt nābhigranthivimokṣapātasahaje mārge manaḥsiddhayaḥ || 10.8
+
+\* dūrākāravisarpite ca pavane nābheś ca mārgasthite bandheṣu triṣu satsu so 'pi śithile madhyaprabodhe sati || 10.9
+
+\* kṣipraṃ ca dhriyate dvipīṭhamaruto 'py ūrdhvakramākarṣaṇe saṃyukto gaticittaśoṣaṇam ataḥ prāpye 'nile tiṣṭhati || 10.10
+
+\* mūle mūlordhvacakre vṛṣaṇakulatale vahnimātaṅgakūle kampakṣobhabhramāḍhye dhvanitaparicayaṃ gharmapātordhvaroma || 10.11
+
+\* bhūmityāgaṃ kavitvaṃ parapuraviśanaṃ vaśyam ākarṣaṇaṃ ca hy evaṃ vā cetanāptā prabhavati nikhilā khecaratvapratiṣṭhā || 10.12
+
+\* dve brahmaṇī veditavye śabdabrahma paraṃ ca tat || 10.13
+
+\* hṛdaye parame dhāmni madhye tu ravicandramāḥ || 10.14
+
+\* nādaṃ tu taṃ gṛhītvā ca caitanyaṃ tatra yojayet || 10.15
+
+\* dve brahmaṇī veditavye śabdabrahma paraṃ ca tat || 10.16
+
+\* śabdabrahmaṇi niṣṇātaḥ paraṃ brahmādhigacchati || 10.17
+
+\* anyat sarvaṃ parityajya śabdabrahma sadābhyaset || 10.18
+
+\* svasaṃvedyam asaṃvedyaṃ śabdabrahma dvidhā sthitam || 10.19
+
+\* cinoti prathamaḥ śabdaś ciñcinoti dvitīyakaḥ || 10.20
+
+\* vivaraś ca tṛtīyaḥ syāc chaṅkhaśabdaś caturthakaḥ || 10.21
+
+\* pañcamo meghanirghoṣaḥ ṣaṣṭham etad udīraṇam || 10.22
+
+\* saptamaṃ kāṃsyatālākhyaṃ meghaśabdas tathāṣṭamam || 10.23
+
+\* navamo 'py agnidāhaś ca daśamo dundubhisvanaḥ || 10.24
+
+\* anāhataninādo 'yaṃ pavanāntavinirgataḥ || 10.25
+
+\* dhvanitena vinā yas tu nādaś caivam apaṇḍitaḥ || 10.26
+
+\* cinoti rasam uddhṛtya ciñcinoti bhagāśritam || 10.27
+
+\* virasāṃśena saṃprāptaṃ meghaśabdena cāviśet || 10.28
+
+\* majjāṃ patati nirghoṣaḥ saṃsthitodadhibhīṣaṇaḥ || 10.29
+
+\* kāṃsyatāle nabhaḥśabdaḥ prāṇameghadhvaniḥ kramāt || 10.30
+
+\* jīvaś caivāgnidāhaḥ syān mokṣaḥ samaraso bhavet || 10.31
+
+\* viśuddham ittham ātmānaṃ paśyeta cātmanātmani || 10.32
+
+\* prathame janavātsalyaṃ dvitīye roganāśanam || 10.33
+
+\* tṛtīyena kavitvaṃ ca dūrākarṣaṃ caturthake || 10.34
+
+\* pañcame vāci kāmitvaṃ ṣaṣṭhe bhūmiṃ parityajet || 10.35
+
+\* saptame dūram ālokya cāṣṭame vajravad bhavet || 10.36
+
+\* navame sphurate kāyo daśame sāmarasyakam || 10.37
+
+\* pṛthvīmadhye bhavet pṛthvī cāpām āpas tathaiva ca || 10.38
+
+\* tejomadhye bhavet tejo vāyur vāyau pralīyate || 10.39
+
+\* ākāśo līyate sarvaḥ satattvaḥ piṇḍasaṃgrahaḥ || 10.40
+
+\* anāhato divārātrau dhvanate tu dhanaṃjayaḥ || 10.41
+
+\* tatrārūḍho yadā yogī prāpnuyāt paramaṃ padam || 10.42]
 
 ayaṃ prakṛtibhedaḥ pṛthvī āpaḥ tejaḥ vāyuḥ ākāśaś ca iti śarīre pañcaguṇāḥ mahābhūtāni bhavanti tatraiva tāni pañcavidhāni bhavanti // 11
 
@@ -210,7 +322,9 @@ kandadaṇḍena coddaṇḍair bhrāmitā yā bhujaṅginī // 78
 
 mūrchitā sā śivaṃ vetti prāṇair evaṃ vyavasthitā // 79
 
-janmāvasthānād adho liṅgaḥ sa cādhārakandajātimadhyasthito guhya ūrdhve bhavati tasyordhve liṅgasthānaṃ svādhiṣṭhānaṃ nābhimaṇḍale maṇipūrakasyordhvabhāge 'nalakaḥ tenoddaṇḍakādyaṃ samāgacchati adhaḥpradeśe maṇipūrakasya dakṣiṇapaścimavarti amedhyasthānam madhye nābheḥ kandaḥ tatra padmākṛtiḥ tatra śarīranāḍīnām ādhāraḥ kathyate hṛdaye pṛthivītattvaṃ pītavarṇaṃ madhye kadambagolakākṛti tatra cittaviśrāntisthānaṃ tad eva analacakram kaṇṭhe codakapravāhapūrṇam ātmatattvaṃ tad viśuddhisthānam tālumadhye dīpaśikhākāraḥ sadoddyotaḥ tat tejastattvam kapālakandarāṅkure vāyutattvam nāsāgre ākāśatattvam tasyordhve ājñāsthānam ājñāsthānāntare granthiṣoḍaśāntare amṛtā ṣoḍaśī kalā tadantare vālāgraśatadhāśrayā ante tasyordhve kalānte binduḥ bindubhedād anantaraṃ śṛṃgāṭakākṛtir mastakasyoddeśas tasmin cittalayasthānam cittasya śarīrabandhanādvayopetas trailokyavihāraḥ tasyāśritā jñānaśaktiḥ evaṃ śaktitrayālaṃkṛtaś ciddarpaṇapratibimbaḥ samo vividhabhāvakalākalitaḥ saṃsāraceṣṭāvalokanakuśalaḥ suptāvasthāyāṃ rūpī jalacandravat dṛśyate yaḥ sa paramātmā sarvavyāpī maheśvaraḥ caturdaśavidhabhūtagrāmakartā ca iti so 'yaṃ paramātmā // 80
+janmāvasthānād adho liṅgaḥ sa cādhārakandajātimadhyasthito guhya ūrdhve bhavati tasyordhve liṅgasthānaṃ svādhiṣṭhānaṃ nābhimaṇḍale maṇipūrakasyordhvabhāge 'nalakaḥ tenoddaṇḍakādyaṃ samāgacchati adhaḥpradeśe maṇipūrakasya dakṣiṇapaścimavarti amedhyasthānam madhye nābheḥ kandaḥ tatra padmākṛtiḥ tatra śarīranāḍīnām ādhāraḥ kathyate hṛdaye pṛthivītattvaṃ pītavarṇaṃ madhye kadambagolakākṛti tatra cittaviśrāntisthānaṃ tad eva analacakram kaṇṭhe codakapravāhapūrṇam ātmatattvaṃ tad viśuddhisthānam tālumadhye dīpaśikhākāraḥ sadoddyotaḥ tat tejastattvam kapālakandarāṅkure vāyutattvam nāsāgre ākāśatattvam tasyordhve
+
+ājñāsthānam ājñāsthānāntare granthiṣoḍaśāntare amṛtā ṣoḍaśī kalā tadantare vālāgraśatadhāśrayā ante tasyordhve kalānte binduḥ bindubhedād anantaraṃ śṛṃgāṭakākṛtir mastakasyoddeśas tasmin cittalayasthānam cittasya śarīrabandhanādvayopetas trailokyavihāraḥ tasyāśritā jñānaśaktiḥ evaṃ śaktitrayālaṃkṛtaś ciddarpaṇapratibimbaḥ samo vividhabhāvakalākalitaḥ saṃsāraceṣṭāvalokanakuśalaḥ suptāvasthāyāṃ rūpī jalacandravat dṛśyate yaḥ sa paramātmā sarvavyāpī maheśvaraḥ caturdaśavidhabhūtagrāmakartā ca iti so 'yaṃ paramātmā // 80
 
 [^1]: Komm. zum āmaraughaśāsana
 

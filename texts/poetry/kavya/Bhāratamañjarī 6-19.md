@@ -109,7 +109,8 @@ sametya dhṛtarāṣṭrāya śaśaṃya svabhaṭakṣayam // 6.27 //
 śṛṇu rājanhatānantasāmantaḥ śantanoḥ sutaḥ /  
 vidadhe pāṇḍuputrāṇāṃ yathā vijayasaṃśayam // 6.28 //
 
-vajrasūcīmukhākhyābhyāṃ pyūhābhyāṃ rājakuñjaraiḥ mitho vyūḍheṣvanīkeṣu gāṅgeyenārjunena ca // 6.29 //
+vajrasūcīmukhākhyābhyāṃ pyūhābhyāṃ rājakuñjaraiḥ  
+mitho vyūḍheṣvanīkeṣu gāṅgeyenārjunena ca // 6.29 //
 
 tasminkṣattrakṣayakṣetre sarvakṣattrasamāgame /  
 duryodhane 'tisaṃrabdhe pṛthusainyābhimānini // 6.30 //

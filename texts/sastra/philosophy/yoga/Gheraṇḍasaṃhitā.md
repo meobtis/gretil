@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_gheraNDasaMhitA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gheraNDasaMhitA.xml
-source_edition: 'Gherandasamhita : Sanskrit-deutsch. Ed. Peter Thomi. Wichtrach: Institut fuer Indologie, 1993 (ISBN 3 7187 0013 1).'
+source_edition: 'Gherandasamhita: Sanskrit-deutsch. Ed. Peter Thomi. Wichtrach: Institut fuer Indologie, 1993 (ISBN 3 7187 0013 1).'
 contributors:
 - 'data entry: Peter Thomi'
 - 'contribution to GRETIL: Peter Thomi'

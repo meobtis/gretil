@@ -98,9 +98,12 @@ etattattvāparijñānam eva ca bandha iti bhaviṣyati eva etat ||
 
 nanu grāhako 'yaṃ vikalpamayaḥ vikalpanaṃ ca cittahetukaṃ sati ca citte katham asya śivātmakatvaṃ iti śaṅktvā cittam eva nirnetum āha
 
-citir eva cetanapadād avarūḍhā cetyasaṃkocinī cittam || 5 ||
+citir eva cetanapadād avarūḍhā cetyasaṃkocinī  
+cittam || 5 ||
 
-na cittaṃ nāma anyat kiṃcit api tu saiva bhagavatī tat | tathā hi sā sva.= m svarūpaṃ gopayitvā yadā saṃkocaṃ gṛhṇāti tadā dvayī gatiḥ | kadācid ullasitam api saṃkocaṃ guṇīkṛtya citprādhānyena sphurati | kadācit saṃkocapradhānatayā | citprādhānyapakṣe sahajaṃ prakāśamātrapradhānatve vijñānākalatā | prakāśaparāmarśapradhānatve tu vidyāpramātṛtā | tatrāpi krameṇa saṃkocasya tanutāyāṃ īśasadāśivānāśritarūpatā | samādhiprayatnopārjite tu citpradhānatve śuddhādhvapramātṛtā kramāt kramaṃ prakarṣavatī | saṃkocaprādhānye tu śūnyādipramātṛtā | evam avasthite sati citir eva saṃkucitagrāhakarūpā cetanapadāt avarūḍhā arthagrahaṇonmukhī satī cetyena nīlasukhādinā saṃkocinī ubhayasaṃkocasaṃkucitaiva cittam | tathā ca=20
+na cittaṃ nāma anyat kiṃcit api tu saiva bhagavatī tat | tathā hi sā sva.= m svarūpaṃ gopayitvā yadā saṃkocaṃ gṛhṇāti tadā dvayī gatiḥ | kadācid ullasitam api saṃkocaṃ guṇīkṛtya citprādhānyena sphurati | kadācit saṃkocapradhānatayā | citprādhānyapakṣe sahajaṃ prakāśamātrapradhānatve vijñānākalatā | prakāśaparāmarśapradhānatve tu vidyāpramātṛtā | tatrāpi krameṇa saṃkocasya tanutāyāṃ īśasadāśivānāśritarūpatā | samādhiprayatnopārjite tu citpradhānatve śuddhādhvapramātṛtā kramāt kramaṃ prakarṣavatī | saṃkocaprādhānye tu śūnyādipramātṛtā | evam avasthite sati citir eva saṃkucitagrāhakarūpā cetanapadāt avarūḍhā arthagrahaṇonmukhī satī cetyena nīlasukhādinā saṃkocinī ubhayasaṃkocasaṃkucitaiva
+
+cittam | tathā ca=20
 
 svāṅgarūpeṣu bhāveṣu patyur jñānaṃ kriyā ca yā |  
 māyā tṛtīye te eva paśoḥ sattvaṃ rajas tamaḥ [5] || ityādinā
@@ -118,7 +121,8 @@ dehaprāṇapadaṃ tāvat cittapradhānam eva | śūnyabhūmir api cittasaṃsk
 
 asyaiva samyak svarūpajñānāt yato muktiḥ asamyak tu saṃsāraḥ tataḥ tilaśa etatsvarūpaṃ nirbhaṅktum āha
 
-sa caiko dvirūpas trimayaś caturātmā saptapañcakasvabhāvaḥ || 7 ||
+sa caiko dvirūpas trimayaś caturātmā  
+saptapañcakasvabhāvaḥ || 7 ||
 
 nirṇītadṛśā cidātmā śivabhaṭṭāraka eva eka ātmā na tu anyaḥ kaścit prakāśasya deśakālādibhiḥ bhedāyogāt | jaḍasya tu grāhakatvānupapatteḥ | prakāśa eva yataḥ svātantryāt gṛhītaprāṇādisaṃkocaḥ saṃkucitārthagrāhakatām aśnute tato 'sau prakāśarūpatvasaṃkocāvabhāsavattvābhyāṃ dvirūpaḥ | āṇavamāyīyakārmamalāvṛtatvāt trimayaḥ | śūnyaprāṇapuryaṣṭakaśarīrasvabhāvatvāt caturātmā | saptapañcakāni śivādipṛthivyantāni pañcatriṃśattattvāni tatsvabhāvaḥ | tathā śivādisakalāntapramātṛsaptakasvarūpaḥ | cidānandecchājñānakriyāśaktirūpatve 'pi akhyātivaśāt kalāvidyārāgakālaniyatikañcukavalitatvāt pañcakasvarūpaḥ | evaṃ ca śivaikarūpatvena pañcatriṃśattattvamayatvena pramātṛsaptakasvabhāvatven= a cidādiśaktipañcakātmakatvena ca ayaṃ pratyabhijñāyamāno muktiḥ | anyathā tu saṃsārahetuḥ ||
 
@@ -175,7 +179,8 @@ iti pratyabhijñākārikoktārthadṛṣṭyā dehaprāṇādipadaṃ āviśan c
 
 na ca ayam eva prakāraḥ pañcavidhakṛtyakāritve yāvad anyo 'pi kaścit rahasyarūpo 'stīty āha
 
-ābhāsanaraktivimarśanabījāvasthāpanavilāpanatas tāni || 11 ||
+ābhāsanaraktivimarśanabījāvasthāpanavilāpanatas  
+tāni || 11 ||
 
 pañcavidhakṛtyāni karoti iti pūrvataḥ saṃbadhyate | śrīmanmahārthadṛṣṭyā dṛgādidevīprasaraṇakrameṇa yad yad ābhāti tat tat sṛjyate | tathā sṛṣṭe pade tatra yadā praśāntanimeṣaṃ kaṃcit kālaṃ rajyati tadā sthitidevyā tat sthapyate | camatkārāparaparyāyavimarśanasamaye tu saṃhriyate | yathoktaṃ śrīrāmena
 
@@ -189,7 +194,8 @@ na prakāśata iti sadgurusaparyaiva etatprathārtham anusartavyā ||
 
 yasya punaḥ sadgurūpadeśaṃ vinā etatparijñānaṃ nāsti tasyāvacchāditasvasvarūpābhiḥ nijābhiḥ śaktibhiḥ vyāmohitatvaṃ bhavatīty āha
 
-tadaparijñāne svaśaktibhir vyāmohitatā saṃsāritvam || 12 ||
+tadaparijñāne svaśaktibhir vyāmohitatā  
+saṃsāritvam || 12 ||
 
 tasyaitasya sadā saṃbhavataḥ pañcavidhakṛtyakāritvasya aparijñāne śaktipātahetukasvabalonmīlanābhāvāt aprakāśane svabhiḥ śaktibhiḥ vyāmohitatvaṃ vividhalaukikaśāstrīyaśaṅkāśaṅkukīlitatvaṃ yat idam ev= a saṃsāritvam | tad uktaṃ śrīsarvavīrabhaṭṭārake
 
@@ -216,13 +222,15 @@ uktam ca pratyabhijñāṭīkāyāṃ "śarīram eva ghaṭādy api vā ye ṣa�
 
 uktasūtrārthaprātipakṣyeṇa tattvadṛṣṭiṃ darśayitum āha
 
-tatparijñāne cittam eva antarmukhībhāvena cetanapadādhyārohāt citiḥ || 13 ||
+tatparijñāne cittam eva antarmukhībhāvena  
+cetanapadādhyārohāt citiḥ || 13 ||
 
 pūrvasūtravyākhyāprasaṅgena prameyadṛṣṭyā vitatya vyākhyātaprāyam etat sūtram | śabdasaṃgatyā tu adhunā vyākhyāyate | tasyātmīyasya pañcakṛtyakāritvasya parijñāne sati aparijñānalakṣaṇakāraṇāpagamāt svaśaktivyāmohitatānivṛttau svātantryalabhāt prāk vyākhyātaṃ yat cittaṃ tad eva saṃkocinīṃ bahirmukhatāṃ jahat antarmukhībhāvena cetanapadādhyārohāt grāhakabhūmikākramaṇakrameṇa saṃkocakalāyā api vigalanena svarūpāpattyā citir bhavati | svāṃ cinmayīṃ parāṃ bhūmim āviśatīty arthaḥ ||
 
 nanu yadi pāramārthikaṃ cicchaktipadaṃ sakalabhedakavalanasvabhāvaṃ [17] tad asya māyāpade 'pi tathārūpeṇa bhavitavyaṃ yathā jaladācchāditasyāpi bhānoḥ bhāvāvabhāsakatvaṃ ity āśaṅkyāha
 
-citivahnir arohapade channo 'pi mātrayā meyendhanaṃ pluṣyati || 14 ||
+citivahnir arohapade channo 'pi mātrayā  
+meyendhanaṃ pluṣyati || 14 ||
 
 citir eva viśvagrasanaśīlatvāt vahniḥ | asau eva avarohapade māyāpramātṛtāyāṃ channo 'pi svātantryāt ācchāditasvabhāvo 'pi bhūribhūtichannāgnivat mātrayā aṃśena nīlapītādiprameyendhanaṃ pluṣyati svātmasātkaroti | mātrāpadasyedam ākūtaṃ yat kavalayann api sārvātmyena na grasate api tu aṃśena saṃskārātmanā utthāpayati | grāsakatvaṃ ca sarvapramātṝṇāṃ svānubhavata eva siddham | yad uktaṃ śrīmadutpaladevapādaiḥ nijastotreṣu
 
@@ -245,7 +253,8 @@ na caivaṃ vaktavyam =AD viśvātmasātkārarūpā samāveśabhūḥ kādācitk
 
 evaṃ ca
 
-cidānandalābhe dehādiṣu cetyamāneṣv api cidaikātmyapratipattidārḍhyaṃ jīvanmuktiḥ || 16 ||
+cidānandalābhe dehādiṣu cetyamāneṣv api  
+cidaikātmyapratipattidārḍhyaṃ jīvanmuktiḥ || 16 ||
 
 viśvātmasātkārātmani samāveśarūpe cidānande labdhe vyutthānadaśāyāṃ dalakalpatayā dehaprāṇanīlasukhādiṣu ābhāsamāneṣv api yat samāveśasaṃskārabalāt pratipādayiṣyamāṇayuktikramopabṛṃhitāt cidaikātmyapratipattidārḍhyam | avicalā cidekatvaprathā saiva jīvanmuktiḥ jīvataḥ prāṇān api dhārayato muktiḥ pratyabhijñātanijasvarūpavidrāvitāśeṣapāśarāśitvāt |
 
@@ -262,7 +271,8 @@ sarvāntaratamatvena vartamānatvāt tadbhittilagnatāṃ vinā ca kasyacid api 
 
 madhyavikāse yuktim āha
 
-vikalpakṣayaśaktisaṃkocavikāsavāhacchedādyantakoṭinibhālanādaya iha upāyāḥ || 18 ||
+vikalpakṣayaśaktisaṃkocavikāsavāhacchedādyantakoṭinibhālanādaya  
+iha upāyāḥ || 18 ||
 
 iha madhyaśaktivikāse vikalpakṣayādaya upāyāḥ | prāgupadiṣṭapañcavidhakṛtyakāritvādyanusaraṇena sarvamadhyabhūtāyāḥ saṃvido vikāso jāyata ity abhihitaprāyam | upāyāntaram api tu ucyate prāṇāyāmamudrābandhādisamastayantraṇātantratroṭanena sukhopāyam eva hṛdaye nihitacittaḥ uktayuktyā svasthitipratibandhakaṃ vikalpaṃ akiṃciccintakatvena praśamayan avikalpaparāmarśena dehādyakaluṣasvacitpramātṛtānibhālanapravaṇaḥ acirād eva unmiṣadvikāsāṃ turyaturyātītasamāveśadaśāṃ āsādayati | yathoktam=20
 
@@ -322,7 +332,8 @@ evam anyad api ānandapūrṇasvātmabhāvanādikaṃ anumantavyam | ity evamād
 
 madhyavikāsāc cidānandalābhaḥ | sa eva ca paramayoginaḥ samāveśasamapattyādiparyāyaḥ samādhiḥ | tasya nityoditatve yuktim āha
 
-samādhisaṃskāravati vyutthāne bhūyo bhūyaḥ cidaikyāmarśān nityoditasamādhilābhaḥ || 19 ||
+samādhisaṃskāravati vyutthāne bhūyo bhūyaḥ  
+cidaikyāmarśān nityoditasamādhilābhaḥ || 19 ||
 
 āsāditasamāveśo yogivaro vyutthāne 'pi samādhirasasaṃskāreṇa kṣība iva sānandaṃ ghūrṇamāno bhāvarāśiṃ śaradabhralavaṃ iva cidgagana eva līyamānaṃ paśyan bhūyo bhūyaḥ antarmukhatāṃ eva samavalambamāno nimīlanasamādhikrameṇa cidaikyam eva vimṛśan vyutthānābhimatāvasare 'pi samādhyekarasa eva bhavati | yathoktaṃ kramasūtreṣu
 

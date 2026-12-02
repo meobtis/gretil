@@ -30,7 +30,7 @@ keywords:
 praṇamya śāradāṃ devīṃ divyavijñānaśālinīm /  
 vacmi cetovinādārthamuddhāraṃ kīrasammateḥ // 1.1 // (=1) //
 
-asti candrapuraṃ nāma nagaram / tatra vikramaseno nāma rājā babhūva / tasminnagare haridatto nāma śreṣṭhī tasya bhāryā śṛṅgarasundarīnāmnī / tatputro madanāvinodanāmā babhūva / tasya patnī prabhāvatī / sā somadattaśreṣṭhinaḥ kanyā / madanavinodastu atīvaviṣayāsaktaḥ kuputraḥ pituḥ śikṣāṃ na śṛṇoti / tasya dyūtamṛgayāveśyāmadyādiṣu atīva āsaktiḥ / kumārgacāriṇaṃ taṃ kuputraṃ dṛṣṭvā tatpitā haridattaḥ sapatnīkaḥ atīva duḥkhitaḥ sañjātaḥ / taṃ haridattaṃ kuputraduḥkhena pīḍitaṃ dṛṣṭvā tasya sakhā trivikramanāmā dvijaḥ svagṛhato nītinipuṇaṃ śukaṃ sārikāṃ ca gṛhītvā tadgṛhe gatvā prāha-"sakhe haridatta! enaṃ śukaṃ sapatnīkaṃ putravattvaṃ paripālaya / etatsaṃrakṣaṇena tava duḥkhaṃ dūrībhaviṣyati' / haridattastu taṃ śukaṃ gṛhītvā putrāya samarpayāmāsa / madanavinodena śayanamandire svarṇapañjarasthaḥ sthāpitaḥ paripoṣitaśca / athaikadā rahasi śuko madanaṃ prāhahe sakhe!
+asti candrapuraṃ nāma nagaram / tatra vikramaseno nāma rājā babhūva / tasminnagare haridatto nāma śreṣṭhī tasya bhāryā śṛṅgarasundarīnāmnī / tatputro madanāvinodanāmā babhūva / tasya patnī prabhāvatī / sā somadattaśreṣṭhinaḥ kanyā / madanavinodastu atīvaviṣayāsaktaḥ kuputraḥ pituḥ śikṣāṃ na śṛṇoti / tasya dyūtamṛgayāveśyāmadyādiṣu atīva āsaktiḥ / kumārgacāriṇaṃ taṃ kuputraṃ dṛṣṭvā tatpitā haridattaḥ sapatnīkaḥ atīva duḥkhitaḥ sañjātaḥ / taṃ haridattaṃ kuputraduḥkhena pīḍitaṃ dṛṣṭvā tasya sakhā trivikramanāmā dvijaḥ svagṛhato nītinipuṇaṃ śukaṃ sārikāṃ ca gṛhītvā tadgṛhe gatvā prāha-"sakhe haridatta! enaṃ śukaṃ sapatnīkaṃ putravattvaṃ paripālaya / etatsaṃrakṣaṇena tava duḥkhaṃ dūrībhaviṣyati' / haridattastu taṃ śukaṃ gṛhītvā putrāya samarpayāmāsa / madanavinodena śayanamandire svarṇapañjarasthaḥ sthāpitaḥ paripoṣitaśca / athaikadā rahasi śuko madanaṃ prāha- he sakhe!
 
 pitroste duḥkhinorduḥkhātpatatyaśrucayo bhuvi /  
 tena pāpena te vatsa patanaṃ devaśarmavat // 1.2 // (=2) //
@@ -306,7 +306,7 @@ iti śukasaptatau pañcamī kathā //
 
 ### 6
 
-athāparasmindivase prabhāvatī śukaṃ prāhaśuka! sa matsyahāsyavyatikaro rājñā jñāto na veti / śuka āha- nṛpaḥ ślokārthamajānanna nidrāṃ lebhe /
+athāparasmindivase prabhāvatī śukaṃ prāha- śuka! sa matsyahāsyavyatikaro rājñā jñāto na veti / śuka āha- nṛpaḥ ślokārthamajānanna nidrāṃ lebhe /
 
 uktañca-  
 nidrā bhadre kutasteṣāṃ ye ṛṇavyādhipīḍitāḥ /  
@@ -1604,7 +1604,7 @@ athāparedyuḥ prabhāvatī gamanāya śukaṃ pṛcchati / śukaḥ provāca-
 vraja rambhoru yuktaṃ te gamanaṃ viṣame sati /  
 cetkartumuttaraṃ vetsi carmakārakalatravat // 53.1 // (=247) //
 
-prabhāvatī pṛcchati-kathametat? śukaḥ-carmaṇvatīnadītīre carmakūṭa iti grāmaḥ / tatra ca dohaḍo nāma carmakāraḥ / tasya devikā nāma bhāryā paraṃ parapuruṣalampaṭā / tataḥ sa carmakāraścarmaṇāṃ krayaṇāya yadā bahirnirgataḥ tadā tayā upapatiḥ samānītaḥ / tayoścānte suratasevinoḥ patiścarmasamāyukto bahirāgataḥ / tataḥ sa upapatiḥ sā ca kathaṃ bhavetām iti praśnaḥ / tatpṛṣṭaḥ śukaḥ prāhayadā ca tayā patirjñātaḥ samāgacchantadā-
+prabhāvatī pṛcchati-kathametat? śukaḥ-carmaṇvatīnadītīre carmakūṭa iti grāmaḥ / tatra ca dohaḍo nāma carmakāraḥ / tasya devikā nāma bhāryā paraṃ parapuruṣalampaṭā / tataḥ sa carmakāraścarmaṇāṃ krayaṇāya yadā bahirnirgataḥ tadā tayā upapatiḥ samānītaḥ / tayoścānte suratasevinoḥ patiścarmasamāyukto bahirāgataḥ / tataḥ sa upapatiḥ sā ca kathaṃ bhavetām iti praśnaḥ / tatpṛṣṭaḥ śukaḥ prāha- yadā ca tayā patirjñātaḥ samāgacchantadā-
 
 rūhaṃ cucuhuñcūkaraūṃhūṃ āaucalihaṃ nāvahaṃ madraṃ /  
 uvāipāu caliyau phiriyā khaṃligāvaha // 53.2 // (=247,1) //

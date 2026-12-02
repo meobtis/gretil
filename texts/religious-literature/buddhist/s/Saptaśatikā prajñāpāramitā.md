@@ -20,7 +20,7 @@ keywords:
 
 # Saptaśatikā prajñāpāramitā
 
-Mañjuśrīparivartāparaparyāyā[^1] **Saptaśatikā prajñāpāramitā |**
+Mañjuśrīparivartāparaparyāyā **Saptaśatikā prajñāpāramitā |**
 
 om namo bhagavatyai āryaprajñāpāramitāyai |
 
@@ -155,5 +155,3 @@ atha khalu tasyāṃ velāyāṃ buddhānubhāvena ṣaḍvikāraṃ mahāpṛth
 atha khalvāyuṣmānānanda utthāyāsanādekāṃsacīvaraṃ prāvṛtya dakṣiṇaṃ jānumāṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃstenāñjaliṃ praṇamya bhagavantametadavocat - ko bhagavan hetuḥ, kaḥ pratyayo 'sya mahataḥ pṛthivīcālasya loke prādurbhāvāya? evamukte bhagavānāyuṣmāntamānandametadavocat - ayamānanda puṇyakṣetranirdeśo nāma dharmaparyāyaḥ pūrvakairapi buddhairbhagavadbhirasminneva pṛthivīpradeśe bhāṣitaḥ | ayamānanda hetuḥ, ayaṃ pratyayo 'sya mahataḥ pṛthivīcālasya loke prādurbhāvāya ||
 
 saptaśatikā prajñāpāramitā samāptā ||
-
-[^1]: **Vaidya 340**

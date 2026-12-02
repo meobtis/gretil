@@ -1621,7 +1621,9 @@ ratnāmayaṃ taruvaraṃ kusumābhikīrṇamudyānapuṣkiriṇiprasravaṇopap
 tasmiṃśca parvatavare viharāti dhīro avalokiteśvaru vidū jagato hitāya /  
 taṃ gaccha pṛccha sudhanā guṇa nāyakānāṃ deśiṣyate vipulaśobhi nayapraveśam // 2 //
 
-atha khalu sudhanaḥ śreṣṭhidārako veṣṭhilasya gṛhapateḥ pādau śirasābhivandya veṣṭhilaṃ gṛhapatimanekaśatasahasrakṛtvaḥ pradakṣiṇīkṛtya punaḥ punaravalokya veṣṭhilasya gṛhapaterantikāt prakrāntaḥ // 27 //
+atha khalu sudhanaḥ śreṣṭhidārako veṣṭhilasya gṛhapateḥ pādau śirasābhivandya veṣṭhilaṃ gṛhapatimanekaśatasahasrakṛtvaḥ pradakṣiṇīkṛtya punaḥ
+
+punaravalokya veṣṭhilasya gṛhapaterantikāt prakrāntaḥ // 27 //
 
 30 Avalokiteśvaraḥ /
 
@@ -3437,7 +3439,8 @@ muktārtanādātha vinirjagāma sā rājadhānyā janatā samagrā // 22 //
 saddharmaghoṣāmbaradīparājo bodhidrumasthaḥ sugatastadānīm /  
 pakvāni jñātvā jagadindriyāṇi taṃ yajñavāṭaṃ kṛpayā jagāma // 23 //
 
-upetya tasyāṃ pariṣadyathāsau tathāgatavyūhavikurvitena dharmapradīpāmbudadharmaghoṣasūtrāntarājaṃ sugato babhāṣe // 24 //
+upetya tasyāṃ pariṣadyathāsau tathāgatavyūhavikurvitena  
+dharmapradīpāmbudadharmaghoṣasūtrāntarājaṃ sugato babhāṣe // 24 //
 
 anantamadhyāṃ janatāṃ vinīya sa vyākaroti sma tadāgrabodhau /  
 saṃprasthito 'sau vijitāvyudagro rājātmajaścaiva varāgrabodhau // 25 //
@@ -4899,7 +4902,8 @@ bodhicittavimalāgnisuprabhaṃ dharmadīpamayu jālayiṣyati // 93 //
 bodhicittakalalaḥ kṛpārbudo maitrapeśi raṇvanāśayo ghanaḥ /  
 bodhiaṅgaanupūrvasaṃbhavo buddhagarbhu ayu saṃpravardhate // 94 //
 
-pūnyagarbhamabhivardhayiṣyati jñānagarbhamapi śodhayiṣyati jñānagarbhu samuddiśyate ayaṃ yādṛśaḥ praṇidhigarbhasaṃbhavaḥ // 95 //
+pūnyagarbhamabhivardhayiṣyati jñānagarbhamapi śodhayiṣyati  
+jñānagarbhu samuddiśyate ayaṃ yādṛśaḥ praṇidhigarbhasaṃbhavaḥ // 95 //
 
 īdṛśaḥ karuṇamaitravarmitaḥ sattvamocanamatī hitāśayaḥ /  
 durlabho jagi sadevamānuṣe yādṛśo ayu viśuddhamānasaḥ // 96 //

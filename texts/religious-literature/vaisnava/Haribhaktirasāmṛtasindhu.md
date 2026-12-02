@@ -816,7 +816,9 @@ sviṣṭasya sūktasya ca buddhi-dattayoḥ |
 avicyuto 'rthaḥ kavibhir nirūpito  
 yad uttamaḥśloka-guṇānuvarṇanam || 1,2.148 ||
 
-34 - atha japaḥ mantrasya sulaghūccāro japa ity abhidhīyate || 1,2.149 ||
+34 - atha japaḥ
+
+mantrasya sulaghūccāro japa ity abhidhīyate || 1,2.149 ||
 
 yathā pādme--  
 kṛṣṇāya nama ity eṣa mantraḥ sarvārtha-sādhakaḥ |  
@@ -900,7 +902,9 @@ devatānāṃ gaṇāḥ sarve bhavanti śvapacādayaḥ || 1,2.168 ||
 
 pūjitaṃ pūjyamānaṃ vā yaḥ paśyed bhaktito harim || 1,2.169 ||
 
-43 - atha śravaṇam śravaṇaṃ nāma-carita-guṇādīnāṃ śrutir bhavet || 1,2.170 ||
+43 - atha śravaṇam
+
+śravaṇaṃ nāma-carita-guṇādīnāṃ śrutir bhavet || 1,2.170 ||
 
 tatra nāma-śravaṇaṃ, yathā gāruḍe--  
 saṃsāra-sarpa-daṣṭa-naṣṭa-ceṣṭaika-bheṣajam |  
@@ -1056,7 +1060,9 @@ ropitā sevitā nityaṃ pūjitā tulasī śubhā || 1,2.204 ||
 navadhā tulasīṃ devīṃ ye bhajanti dine dine |  
 yuga-koṭi-sahasrāṇi te vasanti harer gṛhe || 1,2.205 ||
 
-54-- atha śāstrasya, śāstram atra samākhyātaṃ yad bhakti-pratipādakam || 1,2.206 ||
+54-- atha śāstrasya,
+
+śāstram atra samākhyātaṃ yad bhakti-pratipādakam || 1,2.206 ||
 
 yathā skānde--  
 vaiṣṇavāni tu śāstrāṇī ye śṛṇvanti paṭhanti ca |  
@@ -1984,7 +1990,9 @@ ekasmin katham api yatra ballavīnām |
 lolākṣi-bhramara-tatiḥ papāta tasmān  
 notthātuṃ dyuti-madhu-paṅkilāt kṣamāsīt || 2,1.54 ||
 
-(4) tejasā yuktaḥ tejo dhāma prabhāvaś cety ucyate dvividhaṃ budhaiḥ || 2,1.55 ||
+(4) tejasā yuktaḥ
+
+tejo dhāma prabhāvaś cety ucyate dvividhaṃ budhaiḥ || 2,1.55 ||
 
 tatra dhāma--
 
@@ -2257,7 +2265,9 @@ bata satrājiti nāpy adīnatā |
 katham adya vṛthā syamantaka  
 prasabhaṃ kaustubha-sakhyam icchasi || 2,1.104 ||
 
-(22) vaśī vaśī jitendriyaḥ proktaḥ || 2,1.105 ||
+(22) vaśī
+
+vaśī jitendriyaḥ proktaḥ || 2,1.105 ||
 
 yathā prathame (1.11.37)--
 
@@ -2266,7 +2276,9 @@ vrīḍāvaloka-nihato madano 'pi yāsām |
 saṃmuhya cāpam ajahāt pramadottamās tā  
 yasyendriyaṃ vimathituṃ kuhakair na śekuḥ || 2,1.106 ||
 
-(23) sthiraḥ āphalodayakṛt sthiraḥ || 2,1.107 ||
+(23) sthiraḥ
+
+āphalodayakṛt sthiraḥ || 2,1.107 ||
 
 yathā,
 
@@ -2286,7 +2298,9 @@ harir aja-gaṇa-dantaḥ komalāṅgo 'pi nāyam |
 prakṛtir ati-durūhā hanta lokottarāṇāṃ  
 kim api manasi citraṃ cintyamānā tanoti || 2,1.110 ||
 
-(25) kṣamāśīlaḥ kṣamāśīlo 'parādhānāṃ sahanaḥ parikīrtyate || 2,1.111 ||
+(25) kṣamāśīlaḥ
+
+kṣamāśīlo 'parādhānāṃ sahanaḥ parikīrtyate || 2,1.111 ||
 
 yathā māgha-kāvye {=Śiśupāla-vadha} (16.25)--
 
@@ -2781,7 +2795,9 @@ pañcāśat-koṭy-akharva-kṣiti-khacitam idaṃ yac ca pātāla-pūrṇam |
 tādṛg-brahmāṇḍa-lakṣāyuta-paricaya-bhāg eka-kakṣaṃ vidhātrā  
 dṛṣṭaṃ yasyātra vṛndāvanam api bhavataḥ kaḥ stutau tasya śaktaḥ || 2,1.201 ||
 
-(58) avatārāvalī-bījam avatārāvalī-bījam avatārī nigadyate || 2,1.202 ||
+(58) avatārāvalī-bījam
+
+avatārāvalī-bījam avatārī nigadyate || 2,1.202 ||
 
 yathā śrī-gīta-govinde (1.16)--
 

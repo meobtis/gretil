@@ -36,7 +36,8 @@ sarvaṃ narakapālādidarśane taiśca bādhane // 4 //
 tiraścāṃ sambhavaḥ svarge yathā ca narake tathā /  
 na pretānāṃ yatastajjaṃ duḥkhaṃ nānubhavanti te // 5 //
 
-yadi tatkarmabhistatra bhūtānāṃ sambhavastathā iṣyate pariṇāmaśca kiṃ vijñānasya neṣyate // 6 //
+yadi tatkarmabhistatra bhūtānāṃ sambhavastathā  
+iṣyate pariṇāmaśca kiṃ vijñānasya neṣyate // 6 //
 
 karmaṇo vāsanānyatra phalamanyatra kalpyate /  
 tatraiva neṣyate yatra vāsanā kiṃ nu kāraṇaṃ // 7 //
@@ -81,7 +82,8 @@ smṛtilopādikānyeṣāṃ piśācādimanovaśāt // 19 //
 kathaṃ vā daṇḍakāraṇyaśūnyatvamṛṣikopataḥ /  
 manodaṇḍo mahāvadyaḥ kathaṃ vā tena sidhyati // 20 //
 
-paracittavidāṃ jñānamayathārthaṃ kathaṃ yathā svacittajñānam ajñānādyathā buddhasya gocaraḥ // 21 //
+paracittavidāṃ jñānamayathārthaṃ kathaṃ yathā  
+svacittajñānam ajñānādyathā buddhasya gocaraḥ // 21 //
 
 vijñaptimātratāsiddhiḥ svaśaktisadṛśī mayā /  
 kṛteyaṃ sarvathā sā tu na cintyā buddhagocaraḥ // 22 //

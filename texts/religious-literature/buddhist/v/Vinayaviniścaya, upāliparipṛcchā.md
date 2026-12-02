@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_vinayavinizcayaupAliparipRcchA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vinayavinizcayaupAliparipRcchA.xml
-source_edition: 'Nalinaksa Dutt: Bodhisattva Pratimoksa sutra. Calcutta : Calcutta Oriental Press 1931, pp. 20-27.'
+source_edition: 'Nalinaksa Dutt: Bodhisattva Pratimoksa sutra. Calcutta: Calcutta Oriental Press 1931, pp. 20-27.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

@@ -20,246 +20,763 @@ keywords:
 
 # Timirodghāṭana plus short Nirvāṇakārikā at the end
 
-%Chapter 1: introduction,
+[^1][^2]  
+orn oṃ namo mahābhairavāya //
 
-%visualisation of 5-faced, 16-armed Bhairava  
-%  
-[]\\orn oṃ namo mahābhairavāya //
+kailāsaśikhare ramye & siddhacāraṇasevite  
+siddhayogīsamākīrṇṇe & nānādrumasamanvite // 1.1 //
 
-TiUdgh1.1ab: kailāsaśikhare ramye & siddhacāraṇasevite TiUdgh1.1cd: siddhayogīsamākīrṇṇe & nānādrumasamanvite TiUdgh1.2ab: apsarogaṇasaṅkīrṇe & yakṣagandharvasevite TiUdgh1.2cd: nānā\*\*samākīrṇṇe & nānādhātuvicitrite TiUdgh1.3ab: anekaśikharākīrṇe & gaṇagandharvasevite TiUdgh1.3cd: sahasrakiraṇopeta&taptakāṃcanasaprabhaḥ %em.: -prabhe TiUdgh1.4ab: riṣibhiś caiva sevit[e] & siddhagaṇaniṣevite TiUdgh1.4cd: karṇṇikāravanāntaraṃ & puṣpitacampakādibhiḥ %em.: -āntare TiUdgh1.5ab: sarjārjunakadambaiś ca & pāṭalyāśokaśobhitā %em.: -śobhite TiUdgh1.5cd: tatra tasmiṃ gire ramye & sthitaḥ sa\*\*yā saha % sa-umayā saha?
+apsarogaṇasaṅkīrṇe & yakṣagandharvasevite  
+nānā\*\*samākīrṇṇe & nānādhātuvicitrite // 1.2 //
 
-TiUdgh1.6ab: vicitre ratnakhacita{ṃ} & āsanākāñcanāmaye TiUdgh1.6cd: kapālamālinaṃ deva<ṃ> & pañcavaktrañ ca sevitam \\testim{\\Cf \\SvaTa 2.88ff.}%aiśa subj./obj. confusion TiUdgh1.7ab: bhujaṣoḍaśasaṃyuktaṃ & kale dvau da\* [[fol26v]]locane TiUdgh1.7cd: jaṭābaddhordhvamakuṭaṃ & śaśāṅkakṛtaśekharaṃ TiUdgh1.8ab: piṅgakeśamahāghoraṃ & jvalantam iva pāvakam TiUdgh1.8cd: nāgayajñopavītī ca & mahāghonāsakuṇḍala[ṃ] %em.: -opavītinam TiUdgh1.9ab: kaṭakanāgarājendra&keyūrai<ḥ> kaṭisūtrakai<ḥ>% kaṭaka=aṅgada TiUdgh1.9cd: śobhate devadeveśaṃ & umādehārdhadhāriṇam TiUdgh1.10ab: khaḍgāṅgadhāriṇaṃ deva<ṃ> & śūlapāṇibhayānakam TiUdgh1.10cd: [mahā]sa\*dharaṃ vīraṃ & tathā vajrāsidhāriṇam TiUdgh1.11ab: śaktiparaśuhastaś ca & akṣamālāvibhūṣitam \\var{-hastaś\\lem \\em;
+anekaśikharākīrṇe & gaṇagandharvasevite  
+sahasrakiraṇopeta&taptakāṃcanasaprabhaḥ [^3] // 1.3 //
 
-hastāś \\N} TiUdgh1.11cd: mahāśavakarāṃbhoja&sukṛtakarṇṇipūritaṃ \\var{mahāśavakarāṃbhoja\\lem \\em; mahāśavakare bhojanaṃ \\N}\\testim{\\SiYoMa 6.22cd; \\TaSaBha 4.18cd}\\com{sukṛtakarṇṇipūritaṃ:: aiśa for: karṇapūrīkṛta, \`\`made into earrings''.} TiUdgh1.12ab: gajacarmottarīyañ ca & ghaṇṭāhastabhayānakaṃ \\var{ghaṇṭā-\\lem \\em; ghaṣṭhā \\N} TiUdgh1.12cd: vyāghracarmmaparīdhānād & duṣprekṣa<ṃ> tṛdaśair api TiUdgh1.13ab: koṭarākṣamahāśastraḥ & mahāmudrāvibhūṣitā TiUdgh1.13cd: lelihāntamahājihvā&saṃsāro\<t>sṛṣṭikārakaḥ %or should it be asṛṣṭi? TiUdgh1.14ab: kapālaṃ vāmahastasthaḥ & tathā ḍamarukaṃ kare TiUdgh1.14cd: cakrapāṇidhanuś caiva & sarodyanakare tathā %em: śarodyata- ?
+riṣibhiś caiva sevit[e] & siddhagaṇaniṣevite  
+karṇṇikāravanāntaraṃ & puṣpitacampakādibhiḥ [^4] // 1.4 //
 
-TiUdgh1.15ab: pa[dma?]hastasaṣīnañ ca & tathā bhaṭṭārikaṅ kare %em: bhaṭṭārikāṃ? TiUdgh1.15cd: hasan{taṃ} kilakilāyantaṃ & mahābhīmo [']ṭṭahāsitam TiUdgh1.16ab: bhairavaṃ rūpam āsthāya & mahāyogibhir āvṛtaḥ TiUdgh1.16cd: evaṃ sukha...
+sarjārjunakadambaiś ca & pāṭalyāśokaśobhitā [^5]  
+tatra tasmiṃ gire ramye & sthitaḥ sa\*\*yā saha [^6] // 1.5 //
+
+vicitre ratnakhacita{ṃ} & āsanākāñcanāmaye  
+kapālamālinaṃ deva<ṃ> & pañcavaktrañ ca sevitam [^7][^8] // 1.6 //
+
+bhujaṣoḍaśasaṃyuktaṃ & kale dvau da\* locane  
+jaṭābaddhordhvamakuṭaṃ & śaśāṅkakṛtaśekharaṃ // 1.7 //
+
+piṅgakeśamahāghoraṃ & jvalantam iva pāvakam  
+nāgayajñopavītī ca & mahāghonāsakuṇḍala[ṃ] [^9] // 1.8 //
+
+kaṭakanāgarājendra&keyūrai<ḥ> kaṭisūtrakai<ḥ>[^10]  
+śobhate devadeveśaṃ & umādehārdhadhāriṇam // 1.9 //
+
+khaḍgāṅgadhāriṇaṃ deva<ṃ> & śūlapāṇibhayānakam  
+[mahā]sa\*dharaṃ vīraṃ & tathā vajrāsidhāriṇam // 1.10 //
+
+śaktiparaśuhastaś ca & akṣamālāvibhūṣitam [^11]  
+mahāśavakarāṃbhoja&sukṛtakarṇṇipūritaṃ [^12][^13][^14] // 1.11 //
+
+gajacarmottarīyañ ca & ghaṇṭāhastabhayānakaṃ [^15]  
+vyāghracarmmaparīdhānād & duṣprekṣa<ṃ> tṛdaśair api // 1.12 //
+
+koṭarākṣamahāśastraḥ & mahāmudrāvibhūṣitā  
+lelihāntamahājihvā&saṃsāro\<t>sṛṣṭikārakaḥ [^16] // 1.13 //
+
+kapālaṃ vāmahastasthaḥ & tathā ḍamarukaṃ kare  
+cakrapāṇidhanuś caiva & sarodyanakare tathā [^17] // 1.14 //
+
+pa[dma?]hastasaṣīnañ ca & tathā bhaṭṭārikaṅ kare [^18]  
+hasan{taṃ} kilakilāyantaṃ & mahābhīmo [']ṭṭahāsitam // 1.15 //
+
+bhairavaṃ rūpam āsthāya & mahāyogibhir āvṛtaḥ  
+evaṃ sukha... // 1.16 //
 
 [[1 folio missing]]
 
-[] ...kaulikasya ca amṛtam mūrkhasya śāstrasadbhāvam & kumārīstrīsukhaṃ yathā tathā pāpiṣṭhapuruṣaḥ & kaulikasya parā<ṅ>mukha<ḥ> eva\<m> ajñānamūḍh<ā>s tu & śāstrajālena mohitā<ḥ> na jānanti parānanda<ṃ> & kulajñānaparāmṛtam \\var{-āmṛtam\\lem -āmṛtā \\N}
+...kaulikasya ca amṛtam mūrkhasya śāstrasadbhāvam & kumārīstrīsukhaṃ yathā tathā pāpiṣṭhapuruṣaḥ & kaulikasya parā<ṅ>mukha<ḥ> eva\<m> ajñānamūḍh<ā>s tu & śāstrajālena mohitā<ḥ> na jānanti parānanda<ṃ> & kulajñānaparāmṛtam [^19][^20] yatheṣṭasiddhidaṃ devi & icchāśaktir adhiṣṭhitā yena yena tu veśena & yena tena vratena vā na yatra nānacācāra&dvaitādvaitayathepsayā avasare tu yadāhaṃ & tadāhañ carukopamaṃ gṛhastho brahmacārī vā & [savāsā\*\*]rūpi vā yathepsa varttamānasya & yatra tatra sthito pi vā yathā tathāpi deveśi & gurugurutarasvinam rudraśaktisamāveśā[t] & kaul[eyoṇi]na sidhyati [^21]
 
-%  
-%standard kaula liṅga-rejection passage:  
-%
+orn iti timirodghāṭane dvitīyaḥ paṭalaḥ
 
-yatheṣṭasiddhidaṃ devi & icchāśaktir adhiṣṭhitā yena yena tu veśena & yena tena vratena vā na yatra nānacācāra&dvaitādvaitayathepsayā avasare tu yadāhaṃ & tadāhañ carukopamaṃ gṛhastho brahmacārī vā & [savāsā\*\*]rūpi vā yathepsa varttamānasya & yatra tatra sthito pi vā yathā tathāpi deveśi & gurugurutarasvinam rudraśaktisamāveśā[t] & kaul[eyoṇi]na sidhyati %em: kaulayogena siddhyati?
-
-\\orn iti timirodghāṭane dvitīyaḥ paṭalaḥ
-
-%  
-%
-
-%paṭala 3 praises kaula against vaineya (ordinary Śaiva)  
-%  
+[^22]  
 bhairava uvāca //
 
-TimUdgh3.1ab: granthārtha<ṃ> vadate loke & anyathātmā samācare TimUdgh3.1cd: [vidyāh\*]paṇḍityair & garvvitā kugatir gatā TimUdgh3.2ab: akṣarārthena santuṣṭā & vedaśāstrārthacintakā TimUdgh3.2cd: na vindati paraṃ śāntaṃ & mohitā arthapaṇḍitā TimUdgh3.3ab: \*\*\*[[fol28v]]sya kuto jñānaṃ & granthakoṭiśatair api TimUdgh3.3cd: karpūrakuṃkumādīni & kharovāhi nirarthakaḥ%? TimUdgh3.4ab: vinayāsiddhābhiś caiva & bahava kṣipya mohitā % on vinaya, vaineya see also TaĀl 37.28 TimUdgh3.4cd: kaula[k]\*\*rānandaṃ & na vindanti varānane TimUdgh3.5ab: mantratantreṣu santuṣṭā & kiñci svāditapratyayaḥ TimUdgh3.5cd: aprāpya kaulikajñānaṃ & santuṣṭā vinaye narā<ḥ> TimUdgh3.6ab: śuklapītā[di]\*\*ṣṭh[ā/o] & anyam vā kaṭukādikam TimUdgh3.6cd: kuṇḍalā varttulākārā & dahanāpyāyanan tathā TimUdgh3.7ab: evamādi tathā cānya & bhūtaśuddhi tathāparā TimUdgh3.7cd: bindunāda tathā [śakti] & sūkṣūṃsvādhvānam eva ca %stages of uccāra? TimUdgh3.8ab: jñānatattvavidhi<ṃ> jñātvā & śaivāsantuṣṭamānavāḥ TimUdgh3.8cd: kaulikaṃ tu sarve saṅg<ā> & yoginīnām mahātmanā %metri causa for mahātmānaḥ ? TimUdgh3.9ab: [vaineyik<ās> ta]thā kīṭā & paśutvaṃ parikīrtitā<ḥ> %V's are worms! TimUdgh3.9cd: sauvarṇamṛnmayā cāpi & gajasya maśakasya ca TimUdgh3.10ab: tādṛśamatena-n devi & kaulavain\<e>yikasya ca %defective syntax. The passage presumably intends to compare gold and elephant to the kaula, and clay and mosquito to the vaineya. TimUdgh3.10cd: gaganeṣu parācandra&saṃgra\*ṣu gajaṃ yathā TimUdgh3.11ab: tathā śobhate kaulīśa & bhramanta pṛthivītale TimUdgh3.11cd: rañji[t]okṣarasaṃyuktaṃ & kaulavidyākṣarānvitaṃ TimUdgh3.12ab: dhyānacintāmaṇir yogaṃ & acintyaci
+granthārtha<ṃ> vadate loke & anyathātmā samācare  
+[vidyāh\*]paṇḍityair & garvvitā kugatir gatā // 3.1 //
+
+akṣarārthena santuṣṭā & vedaśāstrārthacintakā  
+na vindati paraṃ śāntaṃ & mohitā arthapaṇḍitā // 3.2 //
+
+\*\*\*sya kuto jñānaṃ & granthakoṭiśatair api  
+karpūrakuṃkumādīni & kharovāhi nirarthakaḥ[^23] // 3.3 //
+
+vinayāsiddhābhiś caiva & bahava kṣipya mohitā [^24]  
+kaula[k]\*\*rānandaṃ & na vindanti varānane // 3.4 //
+
+mantratantreṣu santuṣṭā & kiñci svāditapratyayaḥ  
+aprāpya kaulikajñānaṃ & santuṣṭā vinaye narā<ḥ> // 3.5 //
+
+śuklapītā[di]\*\*ṣṭh[ā/o] & anyam vā kaṭukādikam  
+kuṇḍalā varttulākārā & dahanāpyāyanan tathā // 3.6 //
+
+evamādi tathā cānya & bhūtaśuddhi tathāparā  
+bindunāda tathā [śakti] & sūkṣūṃsvādhvānam eva ca [^25] // 3.7 //
+
+jñānatattvavidhi<ṃ> jñātvā & śaivāsantuṣṭamānavāḥ  
+kaulikaṃ tu sarve saṅg<ā> & yoginīnām mahātmanā [^26] // 3.8 //
+
+[vaineyik<ās> ta]thā kīṭā & paśutvaṃ parikīrtitā<ḥ> [^27]  
+sauvarṇamṛnmayā cāpi & gajasya maśakasya ca // 3.9 //
+
+tādṛśamatena-n devi & kaulavain\<e>yikasya ca [^28]  
+gaganeṣu parācandra&saṃgra\*ṣu gajaṃ yathā // 3.10 //
+
+tathā śobhate kaulīśa & bhramanta pṛthivītale  
+rañji[t]okṣarasaṃyuktaṃ & kaulavidyākṣarānvitaṃ // 3.11 //
+
+dhyānacintāmaṇir yogaṃ & acintyaci // 3.12 //
 
 [[folio missing]]
 
-%chapter 4 how śakti manifests (with symptoms) in the body  
-%
-
-TiUdgh04.1ab: [] dehe katham bhavet TiUdgh04.1cd: saṃśayo me mahādeva & etat kathaya sureśvara{ḥ}
+[^29]  
+dehe katham bhavet  
+saṃśayo me mahādeva & etat kathaya sureśvara{ḥ} // 04.1 //
 
 bhairava uvāca
 
-TiUdgh04.2ab: sarvvavyāpī tu sā devi & hṛdaye sarvadehinā[ṃ] TiUdgh04.2cd: jñānopadeśaratnena & bodhitā sa vibudhyati TiUdgh04.3ab: yo sau vyāpakarūpeṇa & śivaśaktisamek[ṣ]atau TiUdgh04.3cd: rudraśaktir iyaṃ devi & āveśagurumukhe sthitaṃ %hypermetrical TiUdgh04.4ab: yo sau acintyam ity āhu<ḥ> & śivaṃ paramakāraṇaḥ TiUdgh04.4cd: tasye[ś]ānirgatā śakti & nādabinduprabhedinī TiUdgh04.5ab: tasyoccāritamātreṇa & pratyayaś copajāyate TiUdgh04.5cd: kar[mm]at\*\*hapiṇḍaṃ tu & tasya stobha prajāyate TiUdgh04.6ab: ābhyāse divya vidyate & divya devi tanusthitaṃ TiUdgh04.6cd: tasya māse{s} tṛbhir devi & yoginī[bheda]darśanaṃ TiUdgh04.7ab: paśyate divyadevāś ca & vimānastho varānane TiUdgh04.7cd: yathābhyāsatayā devi &yathāsṛṣṭi pravarttate %sṛṣṭibīja intended?
+sarvvavyāpī tu sā devi & hṛdaye sarvadehinā[ṃ]  
+jñānopadeśaratnena & bodhitā sa vibudhyati // 04.2 //
 
-TiUdgh04.8ab: hṛdayaṃ kampate pūrvvaḥ & tālukoccāram eva ca TiUdgh04.8cd: śirañ ca bhramate na sā & sṛṣṭisaṃkrāntilakṣaṇaṃ TiUdgh04.9ab: ekaika bhrāmayed [evaṃ] & aṅgapratyaṅgasandhiṣu TiUdgh04.9cd: ghūrmmitā sarvvadeho 'yaṃ & kaulavidyāprabhāvataḥ TiUdgh04.10ab: \*\*\*[] ni vikārāṇi & avasthā kurutepsayā %double sandhi TiUdgh04.10cd: teṣu teṣu na bhetavyaṃ & krīḍate parameśvarī TiUdgh04.11ab: na ca bhūtapiśācāṃ vā & na mohena ca pīḍitā TiUdgh04.11cd: na cā\*h\*niruddhe gaṃ\*&\*ca pīḍā vimucyate TiUdgh04.12ab: icchāśaktisvarūpeṇa & guruṃ bhavati yoginaḥ TiUdgh04.12cd: ratyānandakarī dehe & sarvvapāpaharim parā TiUdgh04.13ab: putramitrakala\*ṇi& śā&\*idhanasa\*yaṃ TiUdgh04.13cd: iṣṭā aniṣṭatā yānti & yogasvāditamānasā TiUdgh04.14ab: paśyate divyadevāś ca & vimānasthā varānane TiUdgh04.14cd: mantratantrakṛtāveśā&\*\*\*ṣṭam acetanam TiUdgh04.15ab: rudraśaktisamāveśaṃ & nityāveśam acetanaṃ TiUdgh04.15cd: divyadevaiś ca saṃyogā & paramānandakāraṇam TiUdgh04.16ab: brahmāṇḍā[dara]pra[kṛ\*]&bhuktimuktiphalapradā TiUdgh04.16cd: rudraśaktisamāveśaṃ & śabdadṛṣṭiṣu jāyate TiUdgh04.17ab: na jānāti divārātrau & yuktayogo varānane TiUdgh04.17cd: kṣudhātṛṣ<ṇ>aṃ na jānanti & aṅgapīḍā na tasya vai TiUdgh04.18ab: jāyate hṛṣṭituṣṭiñ ca & sadā ānandam eva ca TiUdgh04.18cd: kurute cetanāyukto & mudrābandham anekadhā TiUdgh04.19ab: kampanaṃ geyanṛtyañ ca & vikārabahuvidhas tathā % hypermetrical TiUdgh04.19cd: [] kurute malavikāreṇa & bahujanyāsvayaṅkṛtaṃ TiUdgh04.20ab: dhunate ca malasarddha&parāśaktitanusthitaṃ TiUdgh04.20cd: asatyayadita{ṃ?]ve coktaṃ & di[ṣṭyā] naiva pravarttate TiUdgh04.21ab: yogacihnan na paśyete & na vidyākramitā kvacit TiUdgh04.21cd: kramitā yadi bhave\<t> tasya & tataḥ paśyati niścitaṃ % hypermetrical TiUdgh04.22ab: anyathā śāstrakoṭiṣu & evaṃvin na pravartate
+yo sau vyāpakarūpeṇa & śivaśaktisamek[ṣ]atau  
+rudraśaktir iyaṃ devi & āveśagurumukhe sthitaṃ [^30] // 04.3 //
 
-iti timirodghāṭane caturthaḥ paṭalaḥ //\\orn
+yo sau acintyam ity āhu<ḥ> & śivaṃ paramakāraṇaḥ  
+tasye[ś]ānirgatā śakti & nādabinduprabhedinī // 04.4 //
 
-%  
-%  
-%kaulajñānopadeśa and its rewards  
-%
+tasyoccāritamātreṇa & pratyayaś copajāyate  
+kar[mm]at\*\*hapiṇḍaṃ tu & tasya stobha prajāyate // 04.5 //
 
-bhairva uvāca
+ābhyāse divya vidyate & divya devi tanusthitaṃ  
+tasya māse{s} tṛbhir devi & yoginī[bheda]darśanaṃ // 04.6 //
 
-%
+paśyate divyadevāś ca & vimānastho varānane  
+yathābhyāsatayā devi &yathāsṛṣṭi pravarttate [^31] // 04.7 //
 
-TimUdgh5.1ab: śṛṇu devi adhordhvena & kaulajñānopadeśikaṃ TimUdgh5.1cd: guro-padeśalabdhaṃ tu & bhuktimuktiphalapradaṃ %weird sandhi guropadeśa- or is it meant to be guroḥ+upadeśaTimUdgh5.2ab: yadā saṃkrāmitajñānaṃ & tadā mukti<ḥ> suniścitaṃ TimUdgh5.2cd: kulālacakravad devi & kramati dehapañjaraḥ TimUdgh5.3ab: [anu\*\*ā\*]ye satvā & jñānavīryāprakāśitaṃ TimUdgh5.3cd: bhuñjate vividhā bhogā & bhuktimuktiphalapradaṃ TimUdgh5.4ab: ākarṣaṇavaśīkaraṇam & vidveṣoccāṭanamāraṇaṃ %hyperm. TimUdgh5.4cd: rājasammānanañ caiva & stobhastambhādivās tathā TimUdgh5.5ab: kurute pratyayaṃ [hyetaṃ?] & vācāsiddhim anekadhā TimUdgh5.5cd: mantratantreṣu ye coktā & te pi vidyā prayacchati TimUdgh5.6ab: śa\*karmāsu saṃsiddhā & sarvakarmaphalapradā TimUdgh5.6cd: sarvatantrottam[āv\*]ā & sarvavarṇeṣu bheditā TimUdgh5.7ab: mṛtasaṃjīvanī śubhā & stobhākarṣe tu cāruṇā %orange TimUdgh5.7cd: stambha\*\*nipītābhā& sadhūmoccāṭane smṛtā %yellow TimUdgh5.8ab: ripumṛtyukarā kṛṣṇā & saṅkrāme raktavarṇikā %black, red TimUdgh5.8cd: śriyā vibhāti padmābhā & muktvāṃ <\*> kāntitejasā TimUdgh5.9ab: aṇimālaghimāñ caiva & mahimāṃ prāptir eva ca TimUdgh5.9cd: prākāmyaśivatattvañ ca & vaśitvaṃ yatra kāmatāḥ TimUdgh5.10ab: śravaṇādarśanādaraṃ & aṣṭamaṃ parikīrtitam TimUdgh5.10cd: kaulividyāprabhāvena & aiśvaryāṣṭaguṇām bhavet %em: kaulavidyāTimUdgh5.11ab: utpadyate guṇā yena & tam priyaṃ kathayāmy aham TimUdgh5.11cd: dvādaśāni ca ślokāni & [\*ditāsarvvada]rśanaṃ %mudritāḥ / gaditāḥ / uditā ?
+hṛdayaṃ kampate pūrvvaḥ & tālukoccāram eva ca  
+śirañ ca bhramate na sā & sṛṣṭisaṃkrāntilakṣaṇaṃ // 04.8 //
 
-%\`\`taught in all sciences''? or \`\`said to be the essence (sarvaṃ=sarvasvaṃ) of all schools''?  
-%
+ekaika bhrāmayed [evaṃ] & aṅgapratyaṅgasandhiṣu  
+ghūrmmitā sarvvadeho 'yaṃ & kaulavidyāprabhāvataḥ // 04.9 //
 
-TimUdgh5.12ab: gopitavyaṃ prayatnena & lekhakena na lekhayet TimUdgh5.12cd: dvādaśāni ca ślokāni & saptāhena varānane TimUdgh5.13ab: nāpaṭhe dīyate tasya & karṇṇākarṇe [tu] sañcaret TimUdgh5.13cd: taṃ labdhvā tu bhave\<t> siddhi & ucchare sṛṣṭisamarasaṃ%hyperm. TimUdgh5.14ab: tatkṣaṇā\<d> bandhate mudrā & khecarī tu na saṃśayaḥ TimUdgh5.14cd: eka<ṃ> sṛṣṭimayaṃ bījaṃ & ek<ā> mudrā tu khecarī [] TimUdgh5.15ab: dvāv etau jñāyate yena & so pi śāntapade sthitaṃ %cf. TĀ32.64 TimUdgh5.15cd: tatpade saṃsthito yogī & trailokyam api darśayet %=paśyet? TimUdgh5.16ab: utpadyante kṣaṇād eva{ḥ} & tṛṣkāla[jñāti]<ḥ> sambhavet
+\*\*\* ni vikārāṇi & avasthā kurutepsayā [^32]  
+teṣu teṣu na bhetavyaṃ & krīḍate parameśvarī // 04.10 //
+
+na ca bhūtapiśācāṃ vā & na mohena ca pīḍitā  
+na cā\*h\*niruddhe gaṃ\*&\*ca pīḍā vimucyate // 04.11 //
+
+icchāśaktisvarūpeṇa & guruṃ bhavati yoginaḥ  
+ratyānandakarī dehe & sarvvapāpaharim parā // 04.12 //
+
+putramitrakala\*ṇi& śā&\*idhanasa\*yaṃ  
+iṣṭā aniṣṭatā yānti & yogasvāditamānasā // 04.13 //
+
+paśyate divyadevāś ca & vimānasthā varānane  
+mantratantrakṛtāveśā&\*\*\*ṣṭam acetanam // 04.14 //
+
+rudraśaktisamāveśaṃ & nityāveśam acetanaṃ  
+divyadevaiś ca saṃyogā & paramānandakāraṇam // 04.15 //
+
+brahmāṇḍā[dara]pra[kṛ\*]&bhuktimuktiphalapradā  
+rudraśaktisamāveśaṃ & śabdadṛṣṭiṣu jāyate // 04.16 //
+
+na jānāti divārātrau & yuktayogo varānane  
+kṣudhātṛṣ<ṇ>aṃ na jānanti & aṅgapīḍā na tasya vai // 04.17 //
+
+jāyate hṛṣṭituṣṭiñ ca & sadā ānandam eva ca  
+kurute cetanāyukto & mudrābandham anekadhā // 04.18 //
+
+kampanaṃ geyanṛtyañ ca & vikārabahuvidhas tathā [^33]  
+kurute malavikāreṇa & bahujanyāsvayaṅkṛtaṃ // 04.19 //
+
+dhunate ca malasarddha&parāśaktitanusthitaṃ  
+asatyayadita{ṃ?]ve coktaṃ & di[ṣṭyā] naiva pravarttate // 04.20 //
+
+yogacihnan na paśyete & na vidyākramitā kvacit  
+kramitā yadi bhave\<t> tasya & tataḥ paśyati niścitaṃ [^34] // 04.21 //
+
+anyathā śāstrakoṭiṣu & evaṃvin na pravartate // 04.22 //
+
+iti timirodghāṭane caturthaḥ paṭalaḥ //orn[^35]  
+bhairva uvāca  
+śṛṇu devi adhordhvena & kaulajñānopadeśikaṃ  
+guro-padeśalabdhaṃ tu & bhuktimuktiphalapradaṃ [^36] // 5.1 //
+
+yadā saṃkrāmitajñānaṃ & tadā mukti<ḥ> suniścitaṃ  
+kulālacakravad devi & kramati dehapañjaraḥ // 5.2 //
+
+[anu\*\*ā\*]ye satvā & jñānavīryāprakāśitaṃ  
+bhuñjate vividhā bhogā & bhuktimuktiphalapradaṃ // 5.3 //
+
+ākarṣaṇavaśīkaraṇam & vidveṣoccāṭanamāraṇaṃ [^37]  
+rājasammānanañ caiva & stobhastambhādivās tathā // 5.4 //
+
+kurute pratyayaṃ [hyetaṃ?] & vācāsiddhim anekadhā  
+mantratantreṣu ye coktā & te pi vidyā prayacchati // 5.5 //
+
+śa\*karmāsu saṃsiddhā & sarvakarmaphalapradā  
+sarvatantrottam[āv\*]ā & sarvavarṇeṣu bheditā // 5.6 //
+
+mṛtasaṃjīvanī śubhā & stobhākarṣe tu cāruṇā [^38]  
+stambha\*\*nipītābhā& sadhūmoccāṭane smṛtā [^39] // 5.7 //
+
+ripumṛtyukarā kṛṣṇā & saṅkrāme raktavarṇikā [^40]  
+śriyā vibhāti padmābhā & muktvāṃ <\*> kāntitejasā // 5.8 //
+
+aṇimālaghimāñ caiva & mahimāṃ prāptir eva ca  
+prākāmyaśivatattvañ ca & vaśitvaṃ yatra kāmatāḥ // 5.9 //
+
+śravaṇādarśanādaraṃ & aṣṭamaṃ parikīrtitam  
+kaulividyāprabhāvena & aiśvaryāṣṭaguṇām bhavet [^41] // 5.10 //
+
+utpadyate guṇā yena & tam priyaṃ kathayāmy aham  
+dvādaśāni ca ślokāni & [\*ditāsarvvada]rśanaṃ [^42][^43] // 5.11 //
+
+gopitavyaṃ prayatnena & lekhakena na lekhayet  
+dvādaśāni ca ślokāni & saptāhena varānane // 5.12 //
+
+nāpaṭhe dīyate tasya & karṇṇākarṇe [tu] sañcaret  
+taṃ labdhvā tu bhave\<t> siddhi & ucchare sṛṣṭisamarasaṃ[^44] // 5.13 //
+
+tatkṣaṇā\<d> bandhate mudrā & khecarī tu na saṃśayaḥ  
+eka<ṃ> sṛṣṭimayaṃ bījaṃ & ek<ā> mudrā tu khecarī // 5.14 //
+
+dvāv etau jñāyate yena & so pi śāntapade sthitaṃ [^45]  
+tatpade saṃsthito yogī & trailokyam api darśayet [^46] // 5.15 //
+
+utpadyante kṣaṇād eva{ḥ} & tṛṣkāla[jñāti]<ḥ> sambhavet // 5.16 //
 
 iti timirodghāṭane pañcamaḥ paṭalaḥ
 
-%Cihna's of Rudraśaktisamāveśaḥ  
-%
+[^47] devy uvāca
 
-devy uvāca
+kā sā saṃkrāmate śaktiḥ & kāni cihnāni darśayet [^48]  
+sa\*stobhhāvikārāṇi & kurute dehasaṃsthitā // 6.1 //
 
-TimUdgh6.1ab: kā sā saṃkrāmate śaktiḥ & kāni cihnāni darśayet %archaic gupta style rśa! TimUdgh6.1cd: sa\*stobhhāvikārāṇi & kurute dehasaṃsthitā TimUdgh6.2ab: kathaṃ saṃkramitā jñeyā & saṃkrāntā kā vidhīyate TimUdgh6.2cd: katha<ṃ> co\<t>krama[ṇa]ratnā & adhordhvena kathaṃ vrajet TimUdgh6.3ab: \*\*\*ti kathaṃ jñeyā & kena kālena siddhidā TimUdgh6.3cd: siddhasya kāni cihnāni & etat katha parameśvara{ḥ}%hyperm. bhairava uvāca TimUdgh6.4ab: yā sā vyāpakarūpeṇa & brahmāṇḍe sacarācare \\var{brahmāṇḍe\\lem \\em; brahmāṇḍo \\N} TimUdgh6.4cd: vyāpayitvā adhordhvena & sarvvavyāpi tu sā smṛtā TimUdgh6.5ab: sabāhyābhyantare dehe & sarvajantuṣu saṃsthitā TimUdgh6.5cd: sadācāryopadeśena & paradehe tu saṃkrame\<t> TimUdgh6.6ab: sthitigati\<r> adhordhvena & dehasaṃkrāntilakṣaṇam TimUdgh6.6cd: adhasaṃhārasaṃkrānti\<r> & ūrdhvasṛṣṭi\<r> varānane TimUdgh6.7ab: sthitigatisthitāma\* &[] tṛdhā yoga<ḥ> pravarttate TimUdgh6.7cd: evaṃ krameṇa vedhavyaṃ & trivir ekena-m ādiśet% em: tribhir TimUdgh6.8ab: dehavyāpyam adhordhvena & parāśakti<ḥ> praveśayet TimUdgh6.8cd: yasyaitāni tu cihnāni & sa guru\*kṣadā smṛtā
+kathaṃ saṃkramitā jñeyā & saṃkrāntā kā vidhīyate  
+katha<ṃ> co\<t>krama[ṇa]ratnā & adhordhvena kathaṃ vrajet // 6.2 //
 
-% em: sa gurur mokṣadaḥ smṛtaḥ  
-%mokṣada is a known type of ācārya,  
-%is this intended here?
+\*\*\*ti kathaṃ jñeyā & kena kālena siddhidā  
+siddhasya kāni cihnāni & etat katha parameśvara{ḥ}[^49] // 6.3 //
 
-TimUdgh6.9ab: kṛtvā sarvvopacārāṇi & ātmanena dhanena vā %ātmanena! TimUdgh6.9cd: grāhya tatparasaṃjñānaṃ & guruvaktreṣu saṃsthitā TimUdgh6.10ab: kaulopadeśaratnena & yoginā divyadarśanāṃ TimUdgh6.10cd: paśyen nimīlitākṣes tu & punaf pratyakṣadarśanāt TimUdgh6.11ab: yoginī prathamaṃ chāyā&mātra<\*\*> punaḥ punaḥ %hypom. TimUdgh6.11cd: yathā cābhyāsate yoga<ṃ?> & tathārūpaṃ pravarttate TimUdgh6.12ab: <8> & paśyati kṛṣṇarūpiṇī TimUdgh6.12cd: raudrī vā saumyarūpeṇa & nānābharaṇabhūṣitā TimUdgh6.13ab: dṛṣṭānaṣṭe sthitā caiva & bahurūpeṇa [dṛ]śyate % TimUdgh6.13cd: antarikṣasthitā nityaṃ & sarvve paśyanti mātaram TimUdgh6.14ab: raudrabhairavarūpeṇa & bahuyogiparivṛtāṃ TimUdgh6.14cd: yogeśvarapurañ caiva & ātmānanda[ḥ] sa paśyati TimUdgh6.15ab: kaulikaṃ yogaratnena & samprāptena varānane TimUdgh6.15cd: pṛthivyāṃ nāsti taṃ dravyaṃ & yan dattvā niraṇībhavet TimUdgh6.16ab: kaulopadeśadātāraṃ & durūbhaṃ (?) gurumokṣadaṃ [] TimUdgh6.16cd: chedayed yas tu saṃsāraṃ & tasya deyam atatparaṃ TimUdgh6.17ab: kaulajñānāmṛtaṃ divyaṃ & bahubhedeṣu saṃsthita<ṃ> TimUdgh6.17cd: tan mayā kathitaṃ svalpaṃ & koṭibhedeṣu dṛśyate TimUdgh6.18ab: saptaviṅśativarṣeṣu& kathitā siddhikhecarī % em: kathitaḥ siddhakhecarī TimUdgh6.18cd: nityābhiyuktayogīśa<ḥ> & śīghram eva sa siddhyati TimUdgh6.19ab: evaṃ sarvva<ṃ> mayākhyātaṃ & ya[t tva]yā pṛcchitaṃ priye
+yā sā vyāpakarūpeṇa & brahmāṇḍe sacarācare [^50]  
+vyāpayitvā adhordhvena & sarvvavyāpi tu sā smṛtā // 6.4 //
 
-iti timirodghāṭane ṣaṣṭhaḥ paṭalaḥ
+sabāhyābhyantare dehe & sarvajantuṣu saṃsthitā  
+sadācāryopadeśena & paradehe tu saṃkrame\<t> // 6.5 //
 
-%  
-%yogic vision of the triple universe in the sky  
-%
+sthitigati\<r> adhordhvena & dehasaṃkrāntilakṣaṇam  
+adhasaṃhārasaṃkrānti\<r> & ūrdhvasṛṣṭi\<r> varānane // 6.6 //
 
-devy uvāca
+sthitigatisthitāma\* & tṛdhā yoga<ḥ> pravarttate  
+evaṃ krameṇa vedhavyaṃ & trivir ekena-m ādiśet[^51] // 6.7 //
 
-TimUdgh7.1ab: kathitan te mahādeva & kaulayoga<ṃ> suvistaraṃ %no it has not! TimUdgh7.1cd: krameṇa divyarūpāṇi & dṛṣṭvā mokṣax katham bhavet \\var{mokṣax\\lem \\em; mokṣaṅ \\N}
+dehavyāpyam adhordhvena & parāśakti<ḥ> praveśayet  
+yasyaitāni tu cihnāni & sa guru\*kṣadā smṛtā[^52][^53][^54] // 6.8 //
+
+kṛtvā sarvvopacārāṇi & ātmanena dhanena vā [^55]  
+grāhya tatparasaṃjñānaṃ & guruvaktreṣu saṃsthitā // 6.9 //
+
+kaulopadeśaratnena & yoginā divyadarśanāṃ  
+paśyen nimīlitākṣes tu & punaf pratyakṣadarśanāt // 6.10 //
+
+yoginī prathamaṃ chāyā&mātra<\*\*> punaḥ punaḥ [^56]  
+yathā cābhyāsate yoga<ṃ?> & tathārūpaṃ pravarttate // 6.11 //
+
+<8> & paśyati kṛṣṇarūpiṇī  
+raudrī vā saumyarūpeṇa & nānābharaṇabhūṣitā // 6.12 //
+
+dṛṣṭānaṣṭe sthitā caiva & bahurūpeṇa [dṛ]śyate  
+antarikṣasthitā nityaṃ & sarvve paśyanti mātaram // 6.13 //
+
+raudrabhairavarūpeṇa & bahuyogiparivṛtāṃ  
+yogeśvarapurañ caiva & ātmānanda[ḥ] sa paśyati // 6.14 //
+
+kaulikaṃ yogaratnena & samprāptena varānane  
+pṛthivyāṃ nāsti taṃ dravyaṃ & yan dattvā niraṇībhavet // 6.15 //
+
+kaulopadeśadātāraṃ & durūbhaṃ (?) gurumokṣadaṃ  
+chedayed yas tu saṃsāraṃ & tasya deyam atatparaṃ // 6.16 //
+
+kaulajñānāmṛtaṃ divyaṃ & bahubhedeṣu saṃsthita<ṃ>  
+tan mayā kathitaṃ svalpaṃ & koṭibhedeṣu dṛśyate // 6.17 //
+
+saptaviṅśativarṣeṣu& kathitā siddhikhecarī [^57]  
+nityābhiyuktayogīśa<ḥ> & śīghram eva sa siddhyati // 6.18 //
+
+evaṃ sarvva<ṃ> mayākhyātaṃ & ya[t tva]yā pṛcchitaṃ priye // 6.19 //
+
+iti timirodghāṭane ṣaṣṭhaḥ paṭalaḥ[^58] devy uvāca
+
+kathitan te mahādeva & kaulayoga<ṃ> suvistaraṃ [^59]  
+krameṇa divyarūpāṇi & dṛṣṭvā mokṣax katham bhavet [^60] // 7.1 //
 
 bhairava uvāca
 
-TimUdgh7.2ab: nityābhiyuktayogīśaḥ & trailokyam paśyate <'>khilam TimUdgh7.2cd: bhinna<ṃ> paśyati brahmāṇḍaṃ & tasy[ordhve]\* śivaṃ vrajet %-ordhvena ? -ordhve tu? -ordhve ca? TimUdgh7.3ab: prathame pāsyti rūpaṃ & svapnānte cakṣumīlite %cakṣu metri causa TimUdgh7.3cd: satatābhyāsayogena & pratyakṣadevadarśanam TimUdgh7.4ab: vācāpi śrṇoti teṣāṃ & sparśaś cāgandham eva ca% vācāpi contracted sandhi for vācām api, āgandhaḥ \`\`even upto smell'' TimUdgh7.4cd: balotkaṭas tu yogīśaḥ & satyādhiṣṭhitamānasaḥ TimUdgh7.5ab: darśaya\<d> divyarūpiṇī & sarvalokasya cāmbare TimUdgh7.5cd: āścārya<ṃ> kāraye\<c cevaṃ> & [] yatheṣṭa<ṃ> kāraye\<t> sudhī TimUdgh7.6ab: granthārthena tu saṃyuktaṃ & vedāntena tu saṃyutaṃ TimUdgh7.6cd: kāvyaṃ karoti lalitaṃ & sālaṅkāramanoharaṃ TimUdgh7.7ab: kṣobhaya{n}ti jagatsarvaṃ & rañjikācārarañjitaṃ TimUdgh7.7cd: strīpuruṣam āveśañ ca & geyaṃ caiva manoharaṃ TimUdgh7.8ab: divyayogasthitaṃ yogī & manonmānena paśyati TimUdgh7.8cd: pātāle nāgaloke ca & divyā tribhuvanāni ca TimUdgh7.9ab: mā[nu]ṣāṇi vicitrāṇi & tṛṇagulmalatāni ca TimUdgh7.9cd: dvipadañ catuṣpadañ caiva & jalacārīm anekadhā %hyperm.
+nityābhiyuktayogīśaḥ & trailokyam paśyate <'>khilam  
+bhinna<ṃ> paśyati brahmāṇḍaṃ & tasy[ordhve]\* śivaṃ vrajet [^61] // 7.2 //
 
-perhaps em: dvipaccatuṣpadaṃ caiva TimUdgh7.10ab: deśamaṇḍalaramyāni & grāmāṇi nagarāṇi ca TimUdgh7.10cd: akṣarāṇi vicitrāṇi & antarikṣan tu darśayet %em: antarikṣe tu TimUdgh7.11ab: d\<v>īpāntarasamudrāṇi & nandyopavanaparvatā<ḥ> TimUdgh7.11cd: yakṣiṇā vividhākāraṃ & ā\*nañ ca viśeṣataḥ TimUdgh7.12ab: candrasūryavimānāni & indraloka<ṃ> sa paśyati TimUdgh7.12cd: diśāvālāpurī ramyā & brahmaviṣṇupurīs tathā TimUdgh7.13ab: divyamānuṣyapātālā & vyāpāraṃ yaḥ pravartate TimUdgh7.13cd: darśayanti parāśakti & trailokyaṃ sacarācaraṃ TimUdgh7.14ab: rudrasya purīsahitaṃ & pañcavaktrapura<ṃ> śivam TimUdgh7.14cd: saḥ sadāśivaparamaṃ & parāśaktir adhiṣṭhitam [[fol34r]] TimUdgh7.15ab: tasyopari śivaḥ śāntaḥ & avyavacchinnavyavasthitaḥ TimUdgh7.15cd: brahmāṇḍa<ṃ> śaktinā [bhe]dya & su\*\*\*paraṃ vrajet TimUdgh7.16ab: dyomā[ṇīte yaḥ ś/mānte] & mokṣamuktimamavāpnuḥ % [vṛtta messed up];
+prathame pāsyti rūpaṃ & svapnānte cakṣumīlite [^62]  
+satatābhyāsayogena & pratyakṣadevadarśanam // 7.3 //
 
-em: ...mokṣamuktim avāpnuyāt TimUdgh7.16cd: etat te kathitaṃ devi & krameṇaiva parāparaṃ TimUdgh7.17ab: kaulayogasthitan devi & śīghraṃ śāntam padam vrajet
+vācāpi śrṇoti teṣāṃ & sparśaś cāgandham eva ca[^63]  
+balotkaṭas tu yogīśaḥ & satyādhiṣṭhitamānasaḥ // 7.4 //
+
+darśaya\<d> divyarūpiṇī & sarvalokasya cāmbare  
+āścārya<ṃ> kāraye\<c cevaṃ> & yatheṣṭa<ṃ> kāraye\<t> sudhī // 7.5 //
+
+granthārthena tu saṃyuktaṃ & vedāntena tu saṃyutaṃ  
+kāvyaṃ karoti lalitaṃ & sālaṅkāramanoharaṃ // 7.6 //
+
+kṣobhaya{n}ti jagatsarvaṃ & rañjikācārarañjitaṃ  
+strīpuruṣam āveśañ ca & geyaṃ caiva manoharaṃ // 7.7 //
+
+divyayogasthitaṃ yogī & manonmānena paśyati  
+pātāle nāgaloke ca & divyā tribhuvanāni ca // 7.8 //
+
+mā[nu]ṣāṇi vicitrāṇi & tṛṇagulmalatāni ca  
+dvipadañ catuṣpadañ caiva & jalacārīm anekadhā [^64] // 7.9 //
+
+deśamaṇḍalaramyāni & grāmāṇi nagarāṇi ca  
+akṣarāṇi vicitrāṇi & antarikṣan tu darśayet [^65] // 7.10 //
+
+d\<v>īpāntarasamudrāṇi & nandyopavanaparvatā<ḥ>  
+yakṣiṇā vividhākāraṃ & ā\*nañ ca viśeṣataḥ // 7.11 //
+
+candrasūryavimānāni & indraloka<ṃ> sa paśyati  
+diśāvālāpurī ramyā & brahmaviṣṇupurīs tathā // 7.12 //
+
+divyamānuṣyapātālā & vyāpāraṃ yaḥ pravartate  
+darśayanti parāśakti & trailokyaṃ sacarācaraṃ // 7.13 //
+
+rudrasya purīsahitaṃ & pañcavaktrapura<ṃ> śivam  
+saḥ sadāśivaparamaṃ & parāśaktir adhiṣṭhitam // 7.14 //
+
+tasyopari śivaḥ śāntaḥ & avyavacchinnavyavasthitaḥ  
+brahmāṇḍa<ṃ> śaktinā [bhe]dya & su\*\*\*paraṃ vrajet // 7.15 //
+
+dyomā[ṇīte yaḥ ś/mānte] & mokṣamuktimamavāpnuḥ [^66]  
+etat te kathitaṃ devi & krameṇaiva parāparaṃ // 7.16 //
+
+kaulayogasthitan devi & śīghraṃ śāntam padam vrajet // 7.17 //
 
 iti timitodghāṭane saptamaḥ paṭalaḥ
 
-%the five jewels (=topics) of Kaula teachings (pañcaratna)  
-%seems a parallel to the saiddhāntika padārthas  
-%
+[^67][^68] devy uvāca
+
+mantravidyākṣarair hīno & dh\<y>eyadhāraṇavarjitaḥ [^69]  
+kathaṃ vijñāyate jñānaṃ & pañcaratnopadeśikaḥ  
+bhairava uvāca // 8.1 //
+
+kaulasṛṣṭyavatāre tu & parāgranthārthalakṣaṇam  
+rudraśaktyopadeśan tu & guruvaktreṣu labhyate // 8.2 //
+
+sarvāṇi mantratantrāṇi & devatākalpajalpanam [^70]  
+mahato 'pi na sidhyante & rudraśaktivivarjitam // 8.3 //
+
+hṛdayaṃ sarvavidyānāṃ & mantravīryaṃ paraṃ smṛtam [^71]  
+rudraśaktisamāveśa<ṃ> & yo na vetti na sidhyati // 8.4 //
+
+ālekhyakaulikajñānaṃ & guruvaktreṣu saṃsthitaṃ [^72]  
+karṇe karṇe tu saṃkrāme\<d> & dūrastho hi na saṃkramet // 8.5 //
+
+vi[dy]ādhyānasamādhiñ ca & yoganādopadeśikaṃ  
+pañcaratnopadeśāni & granthārthena tu lekhayet // 8.6 //
+
+prathamaṃ ratne tu saṃprāpte & abhyāse palitanāśanaṃ  
+ūrdhvasa<ṃ>jvalitaṃ dehe & parāvastha sa gacchati // 8.7 //
+
+dvitīyaratnaprabhāvena & guruśiṣyeṇa toṣitam  
+yoginīcakrasaṃmānya & yatra tatra vyavasthitāḥ // 8.8 //
+
+tṛtīye paradehan tu & svadehe śaktisaṃkrame  
+kṣobhayanti puraḥ sarve & samādhistho mahābalaḥ // 8.9 //
+
+caturtha bhūcarīsiddhi & vrajitvā gacchate punaḥ  
+pañcame khecarīmudrā & baddhvā cordhvā nigacchati // 8.10 //
+
+umāmaheśvarīpuraḥ & vrajitvā gacchate punaḥ //orn//
+
+[^73]  
+acintitaṃ bhave\<d> dhyānaṃ & samādhyāya manonmanī // 8.11 //
+
+tatra sthito mahāyogī & akhilaṃ paśyati jagat[^74]  
+niścitobhyāsato yogaḥ & aṭavyāṃ parvate 'pi vā // 8.12 //
+
+sarvadvandvavinirmuktaḥ & śīghraṃ siddhyati yoginaṃ  
+siddhavidyāvalokitaṃ & kurute 'nekapratyayaṃ // 8.13 //
+
+[duṣṭ]āpahamohaś caiva & unmādo ṣo[ṣaṇa]s tathā [^75]  
+sthūlahrasvas tathā dīrghaḥ & bālavṛddhayuvānaka // 8.14 //
+
+[tiṣṭha jālāgni] madhye tu & sa[ṃ]krāmam a[nya]\*[ti-ga/śa] [^76]  
+[j\<v>ālā]gnisūryavāttavā & stambhaye ca mahā[na]dīn // 8.15 //
+
+[deho]pasargapīḍāśca & paśuk[ā/o]ṣṭhe saṃkrame yas  
+tu nātra grahaṇaṃ kuryāt & svadehe parivartate / 8.16 //
+
+krīḍate yogasaṃsiddhā & anekākārapratyayaṃ //
+
+lokālokagataṃ sarvaṃ yad vṛttayena yaṅ kṛtaṃ / 8.17 //
+
+yad bhaviṣyam anāgataṃ bhayam vāyatparā[bhe/te/śa]kaṃ //
+
+tat samādhisthitaf paśye & parāśaktiprabhāvataḥ // 8.18 //
+
+nityayogarato yogī & tatkālasya na saṃśayaḥ // 8.19 //
+
+iti timirodghāṭane aṣṭamaḥ paṭalaḥ[^77]
 
 devy uvāca
 
-TimUdgh8.1ab: mantravidyākṣarair hīno & dh\<y>eyadhāraṇavarjitaḥ \\var{hīno\\lem \\emV; hīnaṃ \\N} TimUdgh8.1cd: kathaṃ vijñāyate jñānaṃ & pañcaratnopadeśikaḥ bhairava uvāca
+katham utpann<ā> parāśaktiḥ & trailokyavyāpinī kathaṃ [^78]  
+dhyāyanti yoginā sarve & mokṣamārgapradāyakaḥ [^79] // 9.1 //
 
-TimUdgh8.2ab: kaulasṛṣṭyavatāre tu & parāgranthārthalakṣaṇam TimUdgh8.2cd: rudraśaktyopadeśan tu & guruvaktreṣu labhyate TimUdgh8.3ab: sarvāṇi mantratantrāṇi & devatākalpajalpanam %kalpa means text here? TimUdgh8.3cd: mahato 'pi na sidhyante & rudraśaktivivarjitam TimUdgh8.4ab: hṛdayaṃ sarvavidyānāṃ & mantravīryaṃ paraṃ smṛtam \\var{mantravīryaṃ paraṃ smṛtam\\lem \\em; mantravīryaparasmṛtaḥ \\N} TimUdgh8.4cd: rudraśaktisamāveśa<ṃ> & yo na vetti na sidhyati TimUdgh8.5ab: ālekhyakaulikajñānaṃ & guruvaktreṣu saṃsthitaṃ % em: alekhyaṃ ? TimUdgh8.5cd: karṇe karṇe tu saṃkrāme\<d> & dūrastho hi na saṃkramet TimUdgh8.6ab: vi[dy]ādhyānasamādhiñ ca & yoganādopadeśikaṃ [[fol34v]] TimUdgh8.6cd: pañcaratnopadeśāni & granthārthena tu lekhayet TimUdgh8.7ab: prathamaṃ ratne tu saṃprāpte & abhyāse palitanāśanaṃ TimUdgh8.7cd: ūrdhvasa<ṃ>jvalitaṃ dehe & parāvastha sa gacchati TimUdgh8.8ab: dvitīyaratnaprabhāvena & guruśiṣyeṇa toṣitam TimUdgh8.8cd: yoginīcakrasaṃmānya & yatra tatra vyavasthitāḥ TimUdgh8.9ab: tṛtīye paradehan tu & svadehe śaktisaṃkrame TimUdgh8.9cd: kṣobhayanti puraḥ sarve & samādhistho mahābalaḥ
+sarvadevamayī devi & sarvalokoparisthitaṃ  
+sarvavyāpī anādī ca & sarvadeveṣu pūjitaṃ // 9.2 //
 
-TimUdgh8.10ab: caturtha bhūcarīsiddhi & vrajitvā gacchate punaḥ  
-TimUdgh8.10cd: pañcame khecarīmudrā & baddhvā cordhvā nigacchati  
-TimUdgh8.11ab: umāmaheśvarīpuraḥ & vrajitvā gacchate punaḥ //\\orn//
+vyāptacaturdaśabhuvanā & brahmāṇ<ḍ>oparisaṃsthitaḥ  
+śivaśaktisa\*\*ntu & sarvva[\*\*rupāsyate] // 9.3 //
 
-%dhyāna + samādhi defined  
-%
+padmāsanopaviṣṭās tu & akṣasūtrakamaṇḍaluḥ  
+jaṭāvakkaladhārī ca & brahmasyaivam upā\*\* // 9.4 //
 
-TimUdgh8.11cd: acintitaṃ bhave\<d> dhyānaṃ & samādhyāya manonmanī TimUdgh8.12ab: tatra sthito mahāyogī & akhilaṃ paśyati jagat
+................................... \*yogam upāsate  
+śaṅkhacakragadādhārī & viṣṇu\<r> hyevam upāsyate // 9.5 //
 
-%  
-%yoga defined  
-%
+tasmoddhūlitakhaṭvāṅgī & kapāl<ā>bharaṇojjvalā  
+nagnarūpaja\*dhārī & [ahaṃ hyeva] sulocane // 9.6 //
 
-TimUdgh8.12cd: niścitobhyāsato yogaḥ & aṭavyāṃ parvate 'pi vā TimUdgh8.13ab: sarvadvandvavinirmuktaḥ & śīghraṃ siddhyati yoginaṃ TimUdgh8.13cd: siddhavidyāvalokitaṃ & kurute 'nekapratyayaṃ TimUdgh8.14ab: [duṣṭ]āpahamohaś caiva & unmādo ṣo[ṣaṇa]s tathā [[fol35r]] %em: poṣaṇas? TimUdgh8.14cd: sthūlahrasvas tathā dīrghaḥ & bālavṛddhayuvānaka TimUdgh8.15ab: [tiṣṭha jālāgni] madhye tu & sa[ṃ]krāmam a[nya]\*[ti-ga/śa] %em: tiṣṭhed jvālāgnimadhye tu? not jvālāgni TimUdgh8.15cd: [j\<v>ālā]gnisūryavāttavā & stambhaye ca mahā[na]dīn TimUdgh8.16ab: [deho]pasargapīḍāśca & paśuk[ā/o]ṣṭhe saṃkrame yas
+kiṃ nu paśyati suśrotre & nityāṃ tadgatamānasā  
+dhyāyanti paramāśākti<ṃ> & brahmaviṣṇumaheśvaraḥ // 9.7 //
 
-TimUdgh8.16cd: tu nātra grahaṇaṃ kuryāt & svadehe parivartate /  
-TimUdgh8.17ab: krīḍate yogasaṃsiddhā & anekākārapratyayaṃ //
+anye pi riṣayaḥ sarve & sadevāsurayoginaḥ [^80]  
+devendracandrasūryādi & dhyāyanti paramā<ṃ> kalā<ṃ> // 9.8 //
 
-TimUdgh8.17cd: lokālokagataṃ sarvaṃ yad vṛttayena yaṅ kṛtaṃ /  
-TimUdgh8.18ab: yad bhaviṣyam anāgataṃ bhayam vāyatparā[bhe/te/śa]kaṃ //
+kiṃ nu devi purā pṛṣṭaḥ & dānavaiś ca mahābalaiḥ  
+[ni\*]vā dānavai sarv\<air> & mama śaraṇa<ṃ> te gatā<ḥ> // 9.9 //
 
-TimUdgh8.18cd: tat samādhisthitaf paśye & parāśaktiprabhāvataḥ TimUdgh8.19ab: nityayogarato yogī & tatkālasya na saṃśayaḥ //
+mayāpi dhyāyitā śakti & sarvvadevais tathaiva ca  
+āgatā tatkṣaṇād eva & parāśaktimanā mayā // 9.10 //
 
-iti timirodghāṭane aṣṭamaḥ paṭalaḥ
+\*\*\*\*\*pāyukto & paśya\*\*mupāgatāḥ  
+tayā vyāptam idaṃ sarvvaṃ & trailokya<ṃ> sacarācaraṃ // 9.11 //
 
-%chapter 9: Śakti, guru
+ta[sya..................................................th[i]tā  
+yoginīśatasahasrāṇi & lakṣakoṭim anekadhā // 9.12 //
+
+ekāpi bahurūpasthā & vyāpy avasth<ā>paraṃ gatā  
+apa\*\*parañ caiva & aparśakti\*\*pakaṃ[^81] // 9.13 //
+
+ekā tribheda bhinn<ā> sā & bahubhedeṣu saṃsthitā  
+tvatprasādottamā hy ekā & jātamātrā mahābalā[^82] // 9.14 //
+
+dvitīyā madhyamā śakti & yogi\<nī>nāṃ mukhe sthitā  
+vidyādhyānasamādhiś ca & yoganādopadeśikaṃ // 9.15 //
+
+rudraśaktisamāveśa&jñānasaṃkrāntikārakaṃ  
+...............khyātaṃ & madhyamāśaktilakṣaṇam // 9.16 //
+
+gurūpadeśāt saṃsiddhim & \<a>bhyāsān mokṣadaṃ padam  
+dvātriṃśatimātṛcakreṣu & tṛtīyā śa[kti].......... // 9.17 //
+
+\*\*ṃ karotu mantreṇa & kiñci kālena sarvadā  
+na bhavanti guṇā hy ete & divadarśanamokṣadā // 9.18 //
+
+śakti tṛtīya śa\*ānti & kathitante ....  
+\*[sa]nmārgavat[ā]reṇa & yogīṣīnāṃ kule gatā[^83] // 9.19 //
+
+sukho[padeśaratna]n tu & tena [tat kauladā] smṛtaḥ  
+tattvajāla<ṃ> parityajya & ta[ntre]nārthan tu kaulikaṃ[^84] // 9.20 //
+
+...dati siddhyarthaṃ & sa\<d>guruṃ sadyapratyayaḥ  
+durlabhaṃ sa\<d>guruḥ devi & durlabhaṃ gurutaraṃ mahat // 9.21 //
+
+durlabhā prāpti tasyaiva & prāptamokṣa...yaḥ  
+tas[y/m]ā hy evaṃ prayatnena & kaulapīṭhe pi durlabhaḥ // 9.22 //
+
+bahudeśagatā kaś ci kṣetrapīṭhāni paryaṭe\<t>  
+varṣe dvādaśava...& ... nī naiva paśyati // 9.23 //
+
+susaṃskṛto pi deveśi & bahugranthārthapaṇḍitaḥ  
+bhramet pīṭhāni pīṭhāni & akṛtārtho nivartate [^85] [^86] // 9.24 //
+
+asaṃskṛt..mūrkhaḥ & sarvagranthārthavarjitaḥ[^87]  
+kaulabījena labdhena & siddhi trailokyam ujjvalā // 9.25 //
+
+evaṃ kaulaparam yogaṃ & sarvatantottamottamaṃ  
+ka.taṃ mokṣadā devi & gopanīyaṃ punaḥ punaḥ // 9.26 //
+
+iti timirodghāṭane navamaḥ paṭalaḥ[^88][^89] bhairava uvāca
+
+guptagrantham idaṃ de[vi] & supriyasyāpi gopayet  
+na cābhinna ca sā deyā & nindakeṣṭeṣṭinasv api [^90] // 10.1 //
+
+vyasanīva vanakuṃjaḥ & krodhanakunakhīśaṭhaḥ  
+capala\<x> khakhkhalaś caiva & hīnāṅga\<x> sūcaka\<x> kṣayī // 10.2 //
+
+vyādhinas tārkikaś caiva & nityācāro paravratī  
+kākasvaro alpavidyā & matsarī samayadūṣaka<ḥ> [^91] // 10.3 //
+
+antajaḥ sāhasi\<r> [lubdhaḥ] & śyāmadanto <'>jitendriyaḥ  
+gurudevadvijādīnāṃ & nindake vṛṣalīpati [^92] // 10.4 //
+
+raṅgopajīvi[piśu]naḥ & [kṣa-ta-gha]kāmatatparaḥ [^93]  
+[t]ārkṣakaṇā nāstiko vṛka & adaḥ krūro svadharmaparivarjitaḥ // 10.5 //
+
+parodhā sevakaś caiva & paṇyastrī paradārak\<aḥ>  
+...................................śuciś cāpi saṃskṛtāḥ // 10.6 //
+
+putrakāparaliṅgitā / śiṣyāṇā[m avivarjayet]  
+śraddhā dāno jitakrodhaḥ & pra ....... // 10.7 //
+
+śucivi[dva/ddha]\*sa & kṛtaghnaḥ śamatendriyaḥ /  
+śāntātmā śivaśaktā[śca/cca] & satyavā[cā] dṛḍha[vrataḥ] // 10.8 //
+
+sahiṣṇuś cojitam iti & kṣaṇadva......  
+[sa]masarveṣu bhūteṣu & jñānī vigatamatsaraḥ // 10.9 //
+
+sadāsaktagurudevaḥ & sarvaśāstrārthakuśalī  
+<...> śivaśāsanatatparaṃ / 10.10 //
+
+saṃsāra..... karttā karuṇikas tathā //
+
+mattāśīgatasaṅgaś ca & vitṛṣṇas tyaktalolupaḥ [^94] // 10.11 //
+
+sarvopavāsaniyamaḥ & sayuktātmā priya\*vaḥ  
+[cā\*\*]dyāvratasamyak & sādhu<ḥ> samayapālakaḥ // 10.12 //
+
+praśāntagrahakṛd vīraḥ & śuddhātmā gurupūjakaḥ  
+suśīla<ḥ> śāntiko <'>vāgmī & brahmāṇo nānyavarṇṇakaḥ [^95] // 10.13 //
+
+tṛṣkālo bhāvi{ni}bhūtasya & pañcakeṣu na dāpayet  
+suparīkṣitaśiṣyeṣu & gupte sudṛḍhe hitañ ca // 10.14 //
+
+<...> etais tu varṇṇeṣu dāpayet [^96]  
+tṛṇavat manyase dravyaṃ & gurorthe strīputrādikaṃ // 10.15 //
+
+evaṃ yo vartayec chiṣyaḥ & sarvātmā ca nivedayet  
+eteṣāṃ paramaṃ tattvaṃ & samadikṣumaviś. // 10.16 //
+
+tvatpriyārthe mayākhyātaṃ & na deyaṃ na parīkṣitam  
+mātmā bahuvidhā duṣṭā & paratattvārtha... // 10.17 //
+
+dravyeṇa mayāyāvāpi & sevā dharmeṇa vā punaḥ  
+tattvopahāra<ṃ> kurvanti & nābhinandati tattvaiva // 10.18 //
+
+<...> ātmāpratyayakārakā  
+dhyāyate yas tu yuktātmā & dvādaśādvānatandritam // 10.19 //
+
+aṇimādyādisaṃyukt[aḥ} & sarvajñatvo prajāyate  
+tṛvaktraṃ pañcabhir vipraiḥ & ṣaṭsaptāṣṭabhiḥ kṣetriye // 10.20 //
+
+daśadvādaśabhir varṣaiḥ & vinmūtradreṣu dāpa\<yet>  
+aparīkṣito \<na> dātavyaṃ & na ca nāstīkanindake // 10.21 //
+
+māyāni na tathā kuruḥ & na deyaṃ yasya kasya cit  
+yathā ayuktimattaśiṣyaṃ & yadi tu<ṣya>ti vai guruḥ // 10.22 //
+
+na tasya kālam ākhyātaṃ & sadya eva nibhedayet  
+brahmaṇo māyavāyas tu & mlecchaś cāpi na māyavā // 10.23 //
+
+mlecchaś cāpi pradātavyaṃ & na tu \*[yā] pradāpayet  
+śivatulyasya -m- ācāryo & loke cānugrahaṃ kuruḥ // 10.24 //
+
+dravyalobhe pariprāpte & na tu bandhu{sva}janais tathā  
+guru[ṃ] ya... [vā] & ta[ntu/ntra] yāsyati saṃsrahaḥ // 10.25 //
+
+adhyāpanañ ca vyākhyānaṃ & guruśiṣyaprabodhakaḥ  
+[pra]pū\*\*tathā jñeyaṃ & dṛṣṭvā ca suciraṃ guruḥ [^97] // 10.26 //
+
+nivedaye\*\* & pūjaye\<c> ca tathā guruḥ  
+parāsaṃkrāntiyad devi & na dadyā ca sphuṭa priye [^98] // 10.27 //
+
+arthā[r]ttha[ṃ] kiñciśaṃ vedya & nadyānaśiṣya suvrate [^99]  
+a[nya?]thā \*\*\*ṣā & guhyagrantha praṇāśate // 10.28 //
+
+tasmān na deyaṃ nākhyeyaṃ & sāragranthārthamokṣadaṃ // 10.29 //
+
+iti timirodghāṭane daśamaḥ paṭalaḥ[^100]
 
 devy uvāca
 
-TimUdgh9.1ab: katham utpann<ā> parāśaktiḥ & trailokyavyāpinī kathaṃ %hyperm. TimUdgh9.1cd: dhyāyanti yoginā sarve & mokṣamārgapradāyakaḥ %em: yoginaḥ, pradāyakām bhairava uvāca TimUdgh9.2ab: sarvadevamayī devi & sarvalokoparisthitaṃ TimUdgh9.2cd: sarvavyāpī anādī ca & sarvadeveṣu pūjitaṃ TimUdgh9.3ab: vyāptacaturdaśabhuvanā & brahmāṇ<ḍ>oparisaṃsthitaḥ TimUdgh9.3cd: śivaśaktisa\*\*ntu & sarvva[\*\*rupāsyate] [] TimUdgh9.4ab: padmāsanopaviṣṭās tu & akṣasūtrakamaṇḍaluḥ TimUdgh9.4cd: jaṭāvakkaladhārī ca & brahmasyaivam upā\*\* TimUdgh9.5ab: ................................... \*yogam upāsate TimUdgh9.5cd: śaṅkhacakragadādhārī & viṣṇu\<r> hyevam upāsyate TimUdgh9.6ab: tasmoddhūlitakhaṭvāṅgī & kapāl<ā>bharaṇojjvalā TimUdgh9.6cd: nagnarūpaja\*dhārī & [ahaṃ hyeva] sulocane TimUdgh9.7ab: kiṃ nu paśyati suśrotre & nityāṃ tadgatamānasā TimUdgh9.7cd: dhyāyanti paramāśākti<ṃ> & brahmaviṣṇumaheśvaraḥ TimUdgh9.8ab: anye pi riṣayaḥ sarve & sadevāsurayoginaḥ \\var{-yoginaḥ\\lem \\em; -yoginām \\N} TimUdgh9.8cd: devendracandrasūryādi & dhyāyanti paramā<ṃ> kalā<ṃ> TimUdgh9.9ab: kiṃ nu devi purā pṛṣṭaḥ & dānavaiś ca mahābalaiḥ TimUdgh9.9cd: [ni\*]vā dānavai sarv\<air> & mama śaraṇa<ṃ> te gatā<ḥ> TimUdgh9.10ab: mayāpi dhyāyitā śakti & sarvvadevais tathaiva ca TimUdgh9.10cd: āgatā tatkṣaṇād eva & parāśaktimanā mayā TimUdgh9.11ab: \*\*\*\*\*pāyukto & paśya\*\*mupāgatāḥ TimUdgh9.11cd: tayā vyāptam idaṃ sarvvaṃ & trailokya<ṃ> sacarācaraṃ TimUdgh9.12ab: ta[sya..................................................th[i]tā [] TimUdgh9.12cd: yoginīśatasahasrāṇi & lakṣakoṭim anekadhā TimUdgh9.13ab: ekāpi bahurūpasthā & vyāpy avasth<ā>paraṃ gatā TimUdgh9.13cd: apa\*\*parañ caiva & aparśakti\*\*pakaṃ
-
-%  
-%three types of śakti (uttamā (anugraha?), madhyamā, tritīyā)  
-%
-
-TimUdgh9.14ab: ekā tribheda bhinn<ā> sā & bahubhedeṣu saṃsthitā TimUdgh9.14cd: tvatprasādottamā hy ekā & jātamātrā mahābalā
-
-%  
-%second, jñānaśakti  
-%
-
-TimUdgh9.15ab: dvitīyā madhyamā śakti & yogi\<nī>nāṃ mukhe sthitā TimUdgh9.15cd: vidyādhyānasamādhiś ca & yoganādopadeśikaṃ TimUdgh9.16ab: rudraśaktisamāveśa&jñānasaṃkrāntikārakaṃ TimUdgh9.16cd: ...............khyātaṃ & madhyamāśaktilakṣaṇam TimUdgh9.17ab: gurūpadeśāt saṃsiddhim & \<a>bhyāsān mokṣadaṃ padam TimUdgh9.17cd: dvātriṃśatimātṛcakreṣu & tṛtīyā śa[kti].......... TimUdgh9.18ab: \*\*ṃ karotu mantreṇa & kiñci kālena sarvadā TimUdgh9.18cd: na bhavanti guṇā hy ete & divadarśanamokṣadā TimUdgh9.19ab: śakti tṛtīya śa\*ānti & kathitante .... [] TimUdgh9.19cd: \*[sa]nmārgavat[ā]reṇa & yogīṣīnāṃ kule gatā
-
-%  
-%rarity of the teacher  
-%
-
-TimUdgh9.20ab: sukho[padeśaratna]n tu & tena [tat kauladā] smṛtaḥ TimUdgh9.20cd: tattvajāla<ṃ> parityajya & ta[ntre]nārthan tu kaulikaṃ%em: tan mūlārthaṃ tu kaulikaṃ TimUdgh9.21ab: ...dati siddhyarthaṃ & sa\<d>guruṃ sadyapratyayaḥ TimUdgh9.21cd: durlabhaṃ sa\<d>guruḥ devi & durlabhaṃ gurutaraṃ mahat TimUdgh9.22ab: durlabhā prāpti tasyaiva & prāptamokṣa...yaḥ TimUdgh9.22cd: tas[y/m]ā hy evaṃ prayatnena & kaulapīṭhe pi durlabhaḥ TimUdgh9.23ab: bahudeśagatā kaś ci kṣetrapīṭhāni paryaṭe\<t> TimUdgh9.23cd: varṣe dvādaśava...& ... nī naiva paśyati TimUdgh9.24ab: susaṃskṛto pi deveśi & bahugranthārthapaṇḍitaḥ TimUdgh9.24cd: bhramet pīṭhāni pīṭhāni & akṛtārtho nivartate \\var{bhramet pīṭhāni\\lem \\emV; bhrame pīṭhā \\N} \\var{akṛtārtho\\lem \\emV; akṛtārthā \\N} TimUdgh9.25ab: asaṃskṛt..mūrkhaḥ & sarvagranthārthavarjitaḥ\\var{-varjitaḥ\\lem \\em; -varjitam \\N} TimUdgh9.25cd: kaulabījena labdhena & siddhi trailokyam ujjvalā TimUdgh9.26ab: evaṃ kaulaparam yogaṃ & sarvatantottamottamaṃ [] TimUdgh9.26cd: ka.taṃ mokṣadā devi & gopanīyaṃ punaḥ punaḥ
-
-iti timirodghāṭane navamaḥ paṭalaḥ
-
-%  
-%śiṣyaparīkṣā  
-%(first the undesirable student, then the acceptable  
-%
+kāṣṭhayogāmṛtayoga & dvābhyāṃ lakṣaṇam ādiśet [^101]  
+mokṣadaṃ sukhasādhyañ ca & tan me brūhi guṇādhikaṃ // 11.1 //
 
 bhairava uvāca
 
-TimUdgh10.1ab: guptagrantham idaṃ de[vi] & supriyasyāpi gopayet TimUdgh10.1cd: na cābhinna ca sā deyā & nindakeṣṭeṣṭinasv api %em nindakeṣv ? TimUdgh10.2ab: vyasanīva vanakuṃjaḥ & krodhanakunakhīśaṭhaḥ TimUdgh10.2cd: capala\<x> khakhkhalaś caiva & hīnāṅga\<x> sūcaka\<x> kṣayī TimUdgh10.3ab: vyādhinas tārkikaś caiva & nityācāro paravratī TimUdgh10.3cd: kākasvaro alpavidyā & matsarī samayadūṣaka<ḥ> %hyperm. TimUdgh10.4ab: antajaḥ sāhasi\<r> [lubdhaḥ] & śyāmadanto <'>jitendriyaḥ TimUdgh10.4cd: gurudevadvijādīnāṃ & nindake vṛṣalīpati %em: nindako TimUdgh10.5ab: raṅgopajīvi[piśu]naḥ & [kṣa-ta-gha]kāmatatparaḥ %em: -jīvi = jīvī metri causa TimUdgh10.5cd: [t]ārkṣakaṇā nāstiko vṛka & adaḥ krūro svadharmaparivarjitaḥ TimUdgh10.6ab: parodhā sevakaś caiva & paṇyastrī paradārak\<aḥ> TimUdgh10.6cd: ...................................śuciś cāpi saṃskṛtāḥ TimUdgh10.7ab: putrakāparaliṅgitā /
+pūrvva<ṃ> yoga mayākhyātaṃ & ṣaḍaṅgaṣaḍvidhaṃ pṛye  
+anekākārabhedena & dhyānamantrādikarmaṇi // 11.2 //
 
-śiṣyāṇā[m avivarjayet] TimUdgh10.7cd: śraddhā dāno jitakrodhaḥ & pra ....... TimUdgh10.8ab: śucivi[dva/ddha]\*sa & kṛtaghnaḥ śamatendriyaḥ / TimUdgh10.8cd: śāntātmā śivaśaktā[śca/cca] & satyavā[cā] dṛḍha[vrataḥ] TimUdgh10.9ab: sahiṣṇuś cojitam iti & kṣaṇadva...... TimUdgh10.9cd: [sa]masarveṣu bhūteṣu & jñānī vigatamatsaraḥ
+kāṣṭhakriyādhikan devi & amṛtayogam {a}cintaye\<t>  
+gaccha\<n> tiṣṭha\<n> tato vāpi & jagratasuptam eva ca [^102] // 11.3 //
 
-TimUdgh10.10ab: sadāsaktagurudevaḥ & sarvaśāstrārthakuśalī  
-TimUdgh10.10cd: <...> śivaśāsanatatparaṃ /  
-TimUdgh10.11ab: saṃsāra..... karttā karuṇikas tathā //
+karmābhiratayuktasya & nityayoga pravarttate  
+mano -m- anyatra yuñjītaṃ & dṛṣṭim anyatra pātitaṃ // 11.4 //
 
-TimUdgh10.11cd: mattāśīgatasaṅgaś ca & vitṛṣṇas tyaktalolupaḥ \\var{vitṛṣṇas\\lem; \\em; vitṛstras \\N} TimUdgh10.12ab: sarvopavāsaniyamaḥ & sayuktātmā priya\*vaḥ TimUdgh10.12cd: [cā\*\*]dyāvratasamyak & sādhu<ḥ> samayapālakaḥ TimUdgh10.13ab: praśāntagrahakṛd vīraḥ & śuddhātmā gurupūjakaḥ TimUdgh10.13cd: suśīla<ḥ> śāntiko <'>vāgmī & brahmāṇo nānyavarṇṇakaḥ %em: nāntyavarṇakaḥ TimUdgh10.14ab: tṛṣkālo bhāvi{ni}bhūtasya & pañcakeṣu na dāpayet TimUdgh10.14cd: suparīkṣitaśiṣyeṣu & gupte sudṛḍhe hitañ ca TimUdgh10.15ab: <...> etais tu varṇṇeṣu dāpayet %em: etair varṇeṣu dāpayet TimUdgh10.15cd: tṛṇavat manyase dravyaṃ & gurorthe strīputrādikaṃ TimUdgh10.16ab: evaṃ yo vartayec chiṣyaḥ & sarvātmā ca nivedayet TimUdgh10.16cd: eteṣāṃ paramaṃ tattvaṃ & samadikṣumaviś.
+tathā \<ca> yoginaṃ yoga & avyucchinna<ḥ> pravarttate [^103]  
+na ca dhāraṇā vedhañ ca & nāvāhanavisarjanaṃ // 11.5 //
 
-TimUdgh10.17ab: tvatpriyārthe mayākhyātaṃ & na deyaṃ na parīkṣitam TimUdgh10.17cd: mātmā bahuvidhā duṣṭā & paratattvārtha... TimUdgh10.18ab: dravyeṇa mayāyāvāpi & sevā dharmeṇa vā punaḥ TimUdgh10.18cd: tattvopahāra<ṃ> kurvanti & nābhinandati tattvaiva TimUdgh10.19ab: <...> ātmāpratyayakārakā TimUdgh10.19cd: dhyāyate yas tu yuktātmā & dvādaśādvānatandritam TimUdgh10.20ab: aṇimādyādisaṃyukt[aḥ} & sarvajñatvo prajāyate TimUdgh10.20cd: tṛvaktraṃ pañcabhir vipraiḥ & ṣaṭsaptāṣṭabhiḥ kṣetriye TimUdgh10.21ab: daśadvādaśabhir varṣaiḥ & vinmūtradreṣu dāpa\<yet> TimUdgh10.21cd: aparīkṣito \<na> dātavyaṃ & na ca nāstīkanindake TimUdgh10.22ab: māyāni na tathā kuruḥ & na deyaṃ yasya kasya cit TimUdgh10.22cd: yathā ayuktimattaśiṣyaṃ & yadi tu<ṣya>ti vai guruḥ TimUdgh10.23ab: na tasya kālam ākhyātaṃ & sadya eva nibhedayet TimUdgh10.23cd: brahmaṇo māyavāyas tu & mlecchaś cāpi na māyavā TimUdgh10.24ab: mlecchaś cāpi pradātavyaṃ & na tu \*[yā] pradāpayet TimUdgh10.24cd: śivatulyasya -m- ācāryo & loke cānugrahaṃ kuruḥ TimUdgh10.25ab: dravyalobhe pariprāpte & na tu bandhu{sva}janais tathā TimUdgh10.25cd: guru[ṃ] ya...[\\fol 38v] [vā] & ta[ntu/ntra] yāsyati saṃsrahaḥ TimUdgh10.26ab: adhyāpanañ ca vyākhyānaṃ & guruśiṣyaprabodhakaḥ TimUdgh10.26cd: [pra]pū\*\*tathā jñeyaṃ & dṛṣṭvā ca suciraṃ guruḥ %prapūjayet tathā jñeyaṃ ?
+sarvvāvasthāgato vāpi & krīḍamāno 'pi yoginaḥ  
+icchayā vasate [']ra<ṇ>ye & icchayā janasaṃkule // 11.6 //
 
-TimUdgh10.27ab: nivedaye\*\* & pūjaye\<c> ca tathā guruḥ TimUdgh10.27cd: parāsaṃkrāntiyad devi & na dadyā ca sphuṭa priye %em: parāsaṃkrāntīyaṃ devi TimUdgh10.28ab: arthā[r]ttha[ṃ] kiñciśaṃ vedya & nadyānaśiṣya suvrate % em: kilbiśaṃ TimUdgh10.28cd: a[nya?]thā \*\*\*ṣā & guhyagrantha praṇāśate TimUdgh10.29ab: tasmān na deyaṃ nākhyeyaṃ & sāragranthārthamokṣadaṃ
+icchayā bhuñjate bhogaṃ & icchayā vratam ācaret  
+ya\<n>traṇārahitaṃ yogaḥ & sarvakarmavivarjitaṃ // 11.7 //
 
-iti timirodghāṭane daśamaḥ paṭalaḥ
+nātaḥ parataraṃ devi & manohlādakaram param  
+tantravidyākṣarair hīnaṃ & dhyānadhāraṇavarjitaṃ // 11.8 //
 
-%kāṣṭhayoga and amṛtayoga
+cintayārahitaṃ guhyaṃ & susūkṣmāmṛtam uttamam  
+evaṃ yogāmṛtā\<d> devi & \*\*āl labhyanti kaulikaṃ // 11.9 //
 
-devy uvāca
+amṛtasamādhiparāḥ & abhyāsā mokṣadam bhavet  
+abhyāso paramayogaṃ & samādhispṛṣṭi\* bhavet // 11.10 //
 
-TimUdgh11.1ab: kāṣṭhayogāmṛtayoga & dvābhyāṃ lakṣaṇam ādiśet %em: ādiśeḥ TimUdgh11.1cd: mokṣadaṃ sukhasādhyañ ca & tan me brūhi guṇādhikaṃ
+vimala {pu?]na paśyati & <...>  
+kadambagolakākāraṃ & ravikoṭisamaprabhaṃ // 11.11 //
 
-bhairava uvāca
+paśyate dehamadhyasthaṃ & vimalāyā tu yoginaṃ  
+dī\*ikhākṣavamavarṇṇā & śūlām vā kāntitejasā // 11.12 //
 
-TiUdgh11.2ab: pūrvva<ṃ> yoga mayākhyātaṃ & ṣaḍaṅgaṣaḍvidhaṃ pṛye TiUdgh11.2cd: anekākārabhedena & dhyānamantrādikarmaṇi TiUdgh11.3ab: kāṣṭhakriyādhikan devi & amṛtayogam {a}cintaye\<t> TiUdgh11.3cd: gaccha\<n> tiṣṭha\<n> tato vāpi & jagratasuptam eva ca %em: jāgratsuṣuptam eva ca, or better leave? TiUdgh11.4ab: karmābhiratayuktasya & nityayoga pravarttate TiUdgh11.4cd: mano -m- anyatra yuñjītaṃ & dṛṣṭim anyatra pātitaṃ [\\fol 39\\r] TiUdgh11.5ab: tathā \<ca> yoginaṃ yoga & avyucchinna<ḥ> pravarttate %em: yogino yoga TiUdgh11.5cd: na ca dhāraṇā vedhañ ca & nāvāhanavisarjanaṃ TiUdgh11.6ab: sarvvāvasthāgato vāpi & krīḍamāno 'pi yoginaḥ TiUdgh11.6cd: icchayā vasate [']ra<ṇ>ye & icchayā janasaṃkule TiUdgh11.7ab: icchayā bhuñjate bhogaṃ & icchayā vratam ācaret TiUdgh11.7cd: ya\<n>traṇārahitaṃ yogaḥ & sarvakarmavivarjitaṃ TiUdgh11.8ab: nātaḥ parataraṃ devi & manohlādakaram param TiUdgh11.8cd: tantravidyākṣarair hīnaṃ & dhyānadhāraṇavarjitaṃ TiUdgh11.9ab: cintayārahitaṃ guhyaṃ & susūkṣmāmṛtam uttamam TiUdgh11.9cd: evaṃ yogāmṛtā\<d> devi & \*\*āl labhyanti kaulikaṃ TiUdgh11.10ab: amṛtasamādhiparāḥ & abhyāsā mokṣadam bhavet TiUdgh11.10cd: abhyāso paramayogaṃ & samādhispṛṣṭi\* bhavet TiUdgh11.11ab: vimala {pu?]na paśyati & <...> TiUdgh11.11cd: kadambagolakākāraṃ & ravikoṭisamaprabhaṃ TiUdgh11.12ab: paśyate dehamadhyasthaṃ & vimalāyā tu yoginaṃ TiUdgh11.12cd: dī\*ikhākṣavamavarṇṇā & śūlām vā kāntitejasā TiUdgh11.13ab: paśyate dehamadhyasthaṃ & divyayogena yoginaṃ TiUdgh11.13cd: sarvvadehasthitam paśye\<d> & brahmāṇ\*[rvva?]gata\*\*[\\fol 39v] TiUdgh11.14ab: lo-kā-[m/n]ā-[nu/nta]-ga-ta-mātmā & sarvavyāpitordhordhvataḥ TiUdgh11.14cd: ekakaulikavistāraṃ & divya[yogasya] suvrate TiUdgh11.15ab: nānyatra paśyate hy etat & sarvayoga[ś/s]...ṣu %em: to aiśa yogasamādhiṣu ?
+paśyate dehamadhyasthaṃ & divyayogena yoginaṃ  
+sarvvadehasthitam paśye\<d> & brahmāṇ\*[rvva?]gata\*\* // 11.13 //
 
-TiUdgh11.15cd: kath[ya]mānam aśraddheyaṃ & kim āścāryañ ca vismayam TiUdgh11.16ab: yasyeha sarvato divyaṃ & ātmā samvetti pratyayam TiUdgh11.16cd: bhāvabhrāntapriyaṃ jñānaṃ & pratyakṣa yā[vad] ātmani TiUdgh11.17ab: \*yaṃ dṛṣṭe tu pratyakṣe & bhrāntijñānaṃ vinaśyati TiUdgh11.17cd: evaṃ paśyati pratyakṣe & rudraśakti<ṃ> gurupriye TiUdgh11.18ab: yad uktaṃ divyayogeṣu & sidhyate nā\<nya>thā priye TiUdgh11.18cd: śaktihīnaṃ guruṃ prāpya & śiṣyasiddhi<ḥ> kutaḥ priye \\var{-hīnaṃ\\lem \\em; -hīne \\N} TiUdgh11.19ab: mūle naṣṭe drumā devi & kutaḥ puṣpaphalādiṣu TiUdgh11.19cd: rudraśaktisamāve<ś\*> & guruḥ gurutaram param TiUdgh11.20ab: viditātmā priyedyuktaṃ & sa guruḥ mokṣadam padam TiUdgh11.20cd: paraloke tu vā sarve & āgatā puna mokṣadā % puna metri causa TiUdgh11.21ab: pratyakṣapratyaya<ṃ> kaula[ṃ] & iha loke paratra ca TiUdgh11.21cd: aihikapratyaye yas tu & paralokam api sādhayet %hyperm.
+lo-kā-[m/n]ā-[nu/nta]-ga-ta-mātmā & sarvavyāpitordhordhvataḥ  
+ekakaulikavistāraṃ & divya[yogasya] suvrate // 11.14 //
 
-TiUdgh11.22ab: aihikapratyayaṃ nāsti & kutaḥ tatra paro bhavet TiUdgh11.22cd: evaṃ[\\fol 40r]...ānaṃ & pratyakṣaṃ tu yadā bhavet TiUdgh11.23ab: guro vidyam ātmānaṃ & trividhenāntarātmanā TiUdgh11.23cd: \*\*u\*\*gurul\*[tu?] & t[ā]sa[dv/ddh]ipatanabha\* TiUdgh11.24ab: [gurupra]\*\*\*pūjyā & yadīcchet siddhim ātmanaḥ \\var{yadīcchet\\lem \\em; yadicche \\N} TiUdgh11.24cd: divyopadeśadātāraṃ & ācāryadevadurlabhaṃ TiUdgh11.25ab: bahavo guravo yatra & śūnyavākyam apratyayaḥ TiUdgh11.25cd: a\*nāni pramāhīna&marmaghnā keci yoginaḥ TiUdgh11.26ab: keci ta[tdnḍ]vāvalopena & garvitā jñānavarjitā<ḥ>{ṃ} TiUdgh11.26cd: keci mantreṇa saṃtuṣṭā & svalpa...
+nānyatra paśyate hy etat & sarvayoga[ś/s]...ṣu [^104]  
+kath[ya]mānam aśraddheyaṃ & kim āścāryañ ca vismayam // 11.15 //
 
-TiUdgh11.27ab: adhamottama[jā]\*ādau & nācāryapraṇave śirā TiUdgh11.27cd: keci diśanti guru devi & saṃsārocchittikārakaḥ %hyperm. TiUdgh11.28ab: lādevihāray...&..\<mo>kṣa kathaṃ bhavet TiUdgh11.28cd: rāgadveṣa-ahaṅkāre & dviye dviṣanti parasparau TiUdgh11.29ab: kaulikajñānasadbhāvaṃ & kutaḥ teṣāṃ varānane TiUdgh11.29cd: a.... <...> aśaktan[n/t][a]pare yuktā %meter? TiUdgh11.30ab: kule na yuktaṃ jātiṣu & kathyante mokṣadā bhavet TiUdgh11.30cd: kaulikena vinā devi & divyacakṣu na jā...[\\fol 40v] TiUdgh11.31ab: ...teṣā<ṃ> & kaulapatimahad bhavet TiUdgh11.31cd: aśaktā yogapaṭhe ca & yoginī ca gaveśayet TiUdgh11.32ab: ....ñca & tāv amokṣo na vidyate TiUdgh11.32cd: .......tā & yukto yoge tu kaulikaṃ TiUdgh11.33ab: jātādhika tathā yoga & sarvaiśvaryaguṇādhikam
+yasyeha sarvato divyaṃ & ātmā samvetti pratyayam  
+bhāvabhrāntapriyaṃ jñānaṃ & pratyakṣa yā[vad] ātmani // 11.16 //
+
+\*yaṃ dṛṣṭe tu pratyakṣe & bhrāntijñānaṃ vinaśyati  
+evaṃ paśyati pratyakṣe & rudraśakti<ṃ> gurupriye // 11.17 //
+
+yad uktaṃ divyayogeṣu & sidhyate nā\<nya>thā priye  
+śaktihīnaṃ guruṃ prāpya & śiṣyasiddhi<ḥ> kutaḥ priye [^105] // 11.18 //
+
+mūle naṣṭe drumā devi & kutaḥ puṣpaphalādiṣu  
+rudraśaktisamāve<ś\*> & guruḥ gurutaram param // 11.19 //
+
+viditātmā priyedyuktaṃ & sa guruḥ mokṣadam padam  
+paraloke tu vā sarve & āgatā puna mokṣadā [^106] // 11.20 //
+
+pratyakṣapratyaya<ṃ> kaula[ṃ] & iha loke paratra ca  
+aihikapratyaye yas tu & paralokam api sādhayet [^107] // 11.21 //
+
+aihikapratyayaṃ nāsti & kutaḥ tatra paro bhavet  
+evaṃ...ānaṃ & pratyakṣaṃ tu yadā bhavet // 11.22 //
+
+guro vidyam ātmānaṃ & trividhenāntarātmanā  
+\*\*u\*\*gurul\*[tu?] & t[ā]sa[dv/ddh]ipatanabha\* // 11.23 //
+
+[gurupra]\*\*\*pūjyā & yadīcchet siddhim ātmanaḥ [^108]  
+divyopadeśadātāraṃ & ācāryadevadurlabhaṃ // 11.24 //
+
+bahavo guravo yatra & śūnyavākyam apratyayaḥ  
+a\*nāni pramāhīna&marmaghnā keci yoginaḥ // 11.25 //
+
+keci ta[tdnḍ]vāvalopena & garvitā jñānavarjitā<ḥ>{ṃ}  
+keci mantreṇa saṃtuṣṭā & svalpa... // 11.26 //
+
+adhamottama[jā]\*ādau & nācāryapraṇave śirā  
+keci diśanti guru devi & saṃsārocchittikārakaḥ [^109] // 11.27 //
+
+lādevihāray...&..\<mo>kṣa kathaṃ bhavet  
+rāgadveṣa-ahaṅkāre & dviye dviṣanti parasparau // 11.28 //
+
+kaulikajñānasadbhāvaṃ & kutaḥ teṣāṃ varānane  
+a.... <...> aśaktan[n/t][a]pare yuktā [^110] // 11.29 //
+
+kule na yuktaṃ jātiṣu & kathyante mokṣadā bhavet  
+kaulikena vinā devi & divyacakṣu na jā... // 11.30 //
+
+...teṣā<ṃ> & kaulapatimahad bhavet  
+aśaktā yogapaṭhe ca & yoginī ca gaveśayet // 11.31 //
+
+....ñca & tāv amokṣo na vidyate  
+.......tā & yukto yoge tu kaulikaṃ // 11.32 //
+
+jātādhika tathā yoga & sarvaiśvaryaguṇādhikam // 11.33 //
 
 iti timirodghāṭane ekādaśamaḥ \<paṭalaḥ>
 
 devy uvāca
 
-TiUdgh12.1ab: atra yogāvatāre tu & \*\*yogā kramāgatā TiUdgh12.1cd: liṅgapūjā kathan teṣāṃ & mantratantrākṣarādiṣu
+atra yogāvatāre tu & \*\*yogā kramāgatā  
+liṅgapūjā kathan teṣāṃ & mantratantrākṣarādiṣu // 12.1 //
 
 bairava u\<vāca>
 
-TiUdgh12.2ab: susaṃskṛtya guruṃ siṣya & kathayet sakalaṃ parā TiUdgh12.2cd: sūkṣmā caiva param paścā & samvedya ya\*sambhave TiUdgh12.3ab: sthūlan tu tadbhāva proktaṃ & ........ TiUdgh12.3cd: paraṃ mokṣapadaṃ jñeyaṃ & divyaṃ [bh]avyaṃ tu putrakai<ḥ> TiUdgh12.4ab: na teṣāṃ mṛnmayaṃ liṅgaṃ & na [śailaṃ] rūpyakāñcanam TiUdgh12.4cd: na citrasa[\*\*liṅga] & [svadeh ... m] TiUdgh12.5ab: liṅga<ṃ> svadehe{ṣu} saṃpūjyaṃ & dharmapuṇyamahā[spadam?] TiUdgh12.5cd: yo... & ukto bhogan tu mokṣa\*ṃ [\\fol 41r] TiUdgh12.6ab: ... & ... yoginaḥ TiUdgh12.6cd: tasya pūjyam adhordvena & ... TiUdgh12.7ab: .... TiUdgh12.7cd: ...gamokṣan tu & icchāsiddhi karoti iti TiUdgh12.8ab: yogeśvaro yathepsayā & ........
+susaṃskṛtya guruṃ siṣya & kathayet sakalaṃ parā  
+sūkṣmā caiva param paścā & samvedya ya\*sambhave // 12.2 //
 
-TiUdgh12.8cd: ..pi bhavate mokṣa& ........ TiUdgh12.9ab: nānyatra gamanaṃ tasya & iti loka\<sya> niścaya{ṃ}<ḥ> TiUdgh12.9cd: evaṃ brahmāṇḍodarasthaṃ & sarvva ...raṃ TiUdgh12.10ab: kurute tu pa ...& ....niṣkalam TiUdgh12.10cd: sar\*\*ṃ yoginaṃ liṅgaṃ & parāśaktir adhiṣṭhitam TiUdgh12.11ab: ātma saṃvetti pratya[kṣaṃ] & sakalaniṣkalāśritaṃ TiUdgh12.11cd: ...& sarvadevata-m-āśritā TiUdgh12.12ab: sarvvātriṅśasamāpannaṃ & sarvapratyakṣapratyayam TiUdgh12.12cd: divya paśyati yo deva & antarikṣe [bh/ti]pratya... TiUdgh12.13ab: ...mṛtkāṣṭhe & liṅga<ṃ> pratimam eva ca TiUdgh12.13cd: manuṣyayoginā tais tu & yasya pudgalaliṅgākṛti%hyperm.
+sthūlan tu tadbhāva proktaṃ & ........  
+paraṃ mokṣapadaṃ jñeyaṃ & divyaṃ [bh]avyaṃ tu putrakai<ḥ> // 12.3 //
 
-TiUdgh12.14ab: divyacakṣusthito yogī & paśyanti ..... [\\fol 41v] TiUdgh12.14cd: kiṃ tasya pratimārūpaiḥ & yasya divyāgatisthitā TiUdgh12.15ab: paśyanti divyaliṅgāni & trailokyajñānam uttamam TiUdgh12.15cd: kiṃ karoti -m- iti liṅga & yasya ....tā TiUdgh12.16ab: brāhmāṇḍa vetti dehasthā & trailokyodarasambhavam TiUdgh12.16cd: etal liṅgamahātmānaṃ & yogendra pūjayet sadā pratibimbañ ca [t/bh]e... & ...s tu ...pratyakṣaṃ na\*e & kāṣṭhayogottarottaraḥ amrtena vinā devi & yogendro \*mate\*\*ṃ gatalajjā iv{ā}\<a> nārī &\*i...... vijane kānte gupte vā & ramate tu yathepsayā aṅganā-m iva nāṅgāni & ....tilālasā rama...
+na teṣāṃ mṛnmayaṃ liṅgaṃ & na [śailaṃ] rūpyakāñcanam  
+na citrasa[\*\*liṅga] & [svadeh ... m] // 12.4 //
 
-& ... ..raktānuraktasya & ratyānandakarī priyā <...> vairāgya<ṃ> [caiva] gacchati ....&...dhikaulakī hye... ...sadyapratyayakārakaṃ ...sarva [\\fol 42r] satya satya punaḥ .... iti timirodghāṭane dvādaśaḥ paṭalaḥ samāptaḥ \\orn
+liṅga<ṃ> svadehe{ṣu} saṃpūjyaṃ & dharmapuṇyamahā[spadam?]  
+yo... & ukto bhogan tu mokṣa\*ṃ // 12.5 //
 
-%Jñānaśula
+... & ... yoginaḥ  
+tasya pūjyam adhordvena & ... // 12.6 //
 
-... puprakīrtitā kriyāśaktisthito viṣṇuḥ & umāsoma prakīrtitaḥ icchā<śaktithit>....śaktiśiva.... ..nāḍī & [vāmā]śāktiprakīrttitā brāhmī caiva suṣumnā & jyeṣṭhāśakti prakīrtitā [madhya]sthā piṅgalā jñeyā & ........ jñānaśūlam idaṃ proktaṃ & śaktitrayasamanvitam bhittvā somañ ca sūryañ ca & tṛtīyāvahnimaṇḍalam rekhatraya ta.... vyavasthitā bhasme vā salile vātha & jñānaśūlena vinyaset agnimadhye yajed yas tu & svāyambhubhuvaneśvaram yū...[\\fol 42v] & trailokya[ṃ] sacarācaraṃ <...> & yātā labhanti tatphalaṃ somatīrthe yajed yas tu & svayambhukāyapālanam pūjitan tena sarvasyā & niṣkala... pātālañ ca mahīcārddha&madhyāhne candram ucchrayam ratnānāṃ pūrṇṇa yo dadyā & yoginā śaṃsitavratam svadehe puṣpam eke. & ..labhanti tatphalaṃ viśuddhe samvidhasyā\* & prajā tribhuvaneśvaram abhāvepraji....vairāgyasadato\*i... ..ryantaṃ stuti kṛtvā ca ratnānāṃ pūrṇṇa yo dadyā ācārya koṭikoṭiji\*... dehe śivapuṣpe ca dviguṇaṃ [gandha]saṃyuktaṃ & dhūpenaiva caturguṇam gandha[uṣpamalābhena \*\*i nyo hṛdaya / māṃ [\\fol 43r] ṣṭhi ...pivamantrapadecchayā ... sa taṃ sunirmalaṃ yojayet tatra -m- ātmānaṃ & tantunā saha yogavit ...lam pibet ... ...mantra / prāṇā[pt?]ikeṣu nādāśati /
+....  
+...gamokṣan tu & icchāsiddhi karoti iti // 12.7 //
+
+yogeśvaro yathepsayā & ........  
+..pi bhavate mokṣa& ........ // 12.8 //
+
+nānyatra gamanaṃ tasya & iti loka\<sya> niścaya{ṃ}<ḥ>  
+evaṃ brahmāṇḍodarasthaṃ & sarvva ...raṃ // 12.9 //
+
+kurute tu pa ...& ....niṣkalam  
+sar\*\*ṃ yoginaṃ liṅgaṃ & parāśaktir adhiṣṭhitam // 12.10 //
+
+ātma saṃvetti pratya[kṣaṃ] & sakalaniṣkalāśritaṃ  
+...& sarvadevata-m-āśritā // 12.11 //
+
+sarvvātriṅśasamāpannaṃ & sarvapratyakṣapratyayam  
+divya paśyati yo deva & antarikṣe [bh/ti]pratya... // 12.12 //
+
+...mṛtkāṣṭhe & liṅga<ṃ> pratimam eva ca  
+manuṣyayoginā tais tu & yasya pudgalaliṅgākṛti[^111] // 12.13 //
+
+divyacakṣusthito yogī & paśyanti .....  
+kiṃ tasya pratimārūpaiḥ & yasya divyāgatisthitā // 12.14 //
+
+paśyanti divyaliṅgāni & trailokyajñānam uttamam  
+kiṃ karoti -m- iti liṅga & yasya ....tā // 12.15 //
+
+brāhmāṇḍa vetti dehasthā & trailokyodarasambhavam  
+etal liṅgamahātmānaṃ & yogendra pūjayet sadā  
+pratibimbañ ca [t/bh]e... & ...s tu  
+...pratyakṣaṃ na\*e & kāṣṭhayogottarottaraḥ  
+amrtena vinā devi & yogendro \*mate\*\*ṃ  
+gatalajjā iv{ā}\<a> nārī &\*i......  
+vijane kānte gupte vā & ramate tu yathepsayā  
+aṅganā-m iva nāṅgāni & ....tilālasā  
+rama... & ...  
+..raktānuraktasya & ratyānandakarī priyā  
+<...> vairāgya<ṃ> [caiva] gacchati  
+....&...dhikaulakī hye...  
+...sadyapratyayakārakaṃ  
+...sarva  
+satya satya punaḥ ....  
+iti timirodghāṭane dvādaśaḥ paṭalaḥ samāptaḥ orn // 12.16 //
+
+[^112] ... puprakīrtitā kriyāśaktisthito viṣṇuḥ & umāsoma prakīrtitaḥ icchā<śaktithit>....śaktiśiva.... ..nāḍī & [vāmā]śāktiprakīrttitā brāhmī caiva suṣumnā & jyeṣṭhāśakti prakīrtitā [madhya]sthā piṅgalā jñeyā & ........ jñānaśūlam idaṃ proktaṃ & śaktitrayasamanvitam bhittvā somañ ca sūryañ ca & tṛtīyāvahnimaṇḍalam rekhatraya ta.... vyavasthitā bhasme vā salile vātha & jñānaśūlena vinyaset agnimadhye yajed yas tu & svāyambhubhuvaneśvaram yū... & trailokya[ṃ] sacarācaraṃ <...> & yātā labhanti tatphalaṃ somatīrthe yajed yas tu & svayambhukāyapālanam pūjitan tena sarvasyā & niṣkala... pātālañ ca mahīcārddha&madhyāhne candram ucchrayam ratnānāṃ pūrṇṇa yo dadyā & yoginā śaṃsitavratam svadehe puṣpam eke. & ..labhanti tatphalaṃ viśuddhe samvidhasyā\* & prajā tribhuvaneśvaram abhāvepraji....vairāgyasadato\*i... ..ryantaṃ stuti kṛtvā ca ratnānāṃ pūrṇṇa yo dadyā ācārya koṭikoṭiji\*... dehe śivapuṣpe ca dviguṇaṃ [gandha]saṃyuktaṃ & dhūpenaiva caturguṇam gandha[uṣpamalābhena \*\*i nyo hṛdaya / māṃ ṣṭhi ...pivamantrapadecchayā ... sa taṃ sunirmalaṃ yojayet tatra -m- ātmānaṃ & tantunā saha yogavit ...lam pibet ... ...mantra / prāṇā[pt?]ikeṣu nādāśati /
 
 brahmahatyāsahasrāṇi & hayamedhaśatāni ca  
 ...pāpenanyāsakṛ...  
-ātmānaṃ \*i\* saṃyojya & tula brahmā ṇivadanti //\\orn//
+ātmānaṃ \*i\* saṃyojya & tula brahmā ṇivadanti //orn//
 
-\\orn oṃ namaḥ śivāya //
+orn oṃ namaḥ śivāya //
 
-devyovāca yad eta niṣkala... &...tanaṃ niṣkalaṃ nirmalaṃ śāntaṃ & niṣprapañcam alakṣaṇam apratarkyam avijnneyam & vināśotpattivarjitam kaivalyaṃ kevalaṃ śāntaṃ & śuddham... karaṇam yoganirmuktaṃ & hetusādhanavarjitaṃ tat kṣaṇād eva mucyante & taṃ jñānam brūhi śaṅkara yatra śakti tadākāśaṃ & dehasthaṃ dehavarjita[ṃ] [\\fol 43v] ..kathaṃ deh[e?] kathaṃ dehavarjitaṃ kathaṃ jīvo sthito dehe & jīva jīva prakīrttitam kena jīvaty asau jīva & kena mārgeṇa saṃcare\<t> sakalas tu kathaṃ jīvo & niṣka\<laś ca kathaṃ> bhavet kathaṃ paśyaty asau jīvo & ki\* jīvasya bhojanam kutra vā līyate jīvo & jāyate ko tra -m- eva hi kiṃvarṇṇe kimpramaṇan tu & jīvasya ..... sarvam etan mayākhyāhi & devadeva maheśvara bhavasāgarabandhāt tu & ādimokṣadaviprabho
+devyovāca yad eta niṣkala... &...tanaṃ niṣkalaṃ nirmalaṃ śāntaṃ & niṣprapañcam alakṣaṇam apratarkyam avijnneyam & vināśotpattivarjitam kaivalyaṃ kevalaṃ śāntaṃ & śuddham... karaṇam yoganirmuktaṃ & hetusādhanavarjitaṃ tat kṣaṇād eva mucyante & taṃ jñānam brūhi śaṅkara yatra śakti tadākāśaṃ & dehasthaṃ dehavarjita[ṃ] ..kathaṃ deh[e?] kathaṃ dehavarjitaṃ kathaṃ jīvo sthito dehe & jīva jīva prakīrttitam kena jīvaty asau jīva & kena mārgeṇa saṃcare\<t> sakalas tu kathaṃ jīvo & niṣka\<laś ca kathaṃ> bhavet kathaṃ paśyaty asau jīvo & ki\* jīvasya bhojanam kutra vā līyate jīvo & jāyate ko tra -m- eva hi kiṃvarṇṇe kimpramaṇan tu & jīvasya ..... sarvam etan mayākhyāhi & devadeva maheśvara bhavasāgarabandhāt tu & ādimokṣadaviprabho
 
 īśvara uvāca //
 
 vāyus tejas tadā\<kāś?>... saṃjñitaṃ jīva prāṇam ity uktam vā & vālāgraśatakalpitam jīva śuklas tu vijñeyaṃ & yāva sa[ttve]na saṃyutaṃ rajena...&...prakīrttitaṃ tamena tu samāyuktaṃ & jīva kṛṣṇo bhave\<d> dhruvam jīvaṃ sattvasamāyukto & ....te rajena tu sa[māyu]...&...bhuḥ tamena [tu samā]yukto & tadā pāpe pravarttate nāsā[gra]ṇai....
 
-[\\fol 44r] \*tu / hṛtpadman tu \*\*\*tu & adhaś cordhvañ ca dhā ...dharm... ..prāṇaś ca vijñeyaṃ & nāsāgraṃ yāva saṃsthitam tatrastho niṣkalaḥ proktaḥ & [yāvano]śvāsa[te punaḥ] [śva]sanasahasrayukto \* & hṛday... tasthavyomnī tadā līna & tāva niṣkalatāṅ gataḥ punaḥ śvāsatṛtīyaṃ tu & jīvasya parikīrtitam hṛtpadmasuśureṇaiva & adho... taṃ jīva[me?]vaśam ityuktaṃ & śivena paramātmanā yāva na nośvāsa\<naṃ> devī & tāva niṣkalam ucyate %em: nocchvasanaṃ... devi nāsthito niṣkalo jñā[tvā] & va[r/n/t?]ma.... nābhisthaṃ sarvvakāryeṣu & hṛdisthaṃ kāryavarjitaṃ vaktranāsāpuṭāntastho & bhuñjate viṣayān prabhuḥ dehastham paśyate jīvo & jighrate ca śṛṇot... bhukte śubhāśubhaṃ jīvo & dehe dehe vyavasthitaḥ dehaṃ tyaktvā yadā jīvo & bahirākāśam āśritaḥ tadā nirviṣayo jīvo & bhavate .....
+\*tu / hṛtpadman tu \*\*\*tu & adhaś cordhvañ ca dhā ...dharm... ..prāṇaś ca vijñeyaṃ & nāsāgraṃ yāva saṃsthitam tatrastho niṣkalaḥ proktaḥ & [yāvano]śvāsa[te punaḥ] [śva]sanasahasrayukto \* & hṛday... tasthavyomnī tadā līna & tāva niṣkalatāṅ gataḥ punaḥ śvāsatṛtīyaṃ tu & jīvasya parikīrtitam hṛtpadmasuśureṇaiva & adho... taṃ jīva[me?]vaśam ityuktaṃ & śivena paramātmanā yāva na nośvāsa\<naṃ> devī & tāva niṣkalam ucyate [^113] nāsthito niṣkalo jñā[tvā] & va[r/n/t?]ma.... nābhisthaṃ sarvvakāryeṣu & hṛdisthaṃ kāryavarjitaṃ vaktranāsāpuṭāntastho & bhuñjate viṣayān prabhuḥ dehastham paśyate jīvo & jighrate ca śṛṇot... bhukte śubhāśubhaṃ jīvo & dehe dehe vyavasthitaḥ dehaṃ tyaktvā yadā jīvo & bahirākāśam āśritaḥ tadā nirviṣayo jīvo & bhavate .....
 
-[\\fol 44v] tad eva nirbhayaṃ brahmā & taṃ dhyātvā sa sadāśivaḥ dhyātvā śivam ajam nityaṃ & mucyate pāpapañjaraṃ %em:-pañjarāt ananto sarvvadehasthā & nāsāgravasthitaṃ śivam ...sarvabhūtānāṃ & dṛśyante na calatk[ṛ?]te nābhimadhyasthitaṃ devī & siddhitattvasunirmalam ādityam iva dīpyattarasthibhiḥ prajvalanti ca... ...cāṣṭamam bījaṃ & jīvākhyaṃ dehasaṃsthitam tenedaṃ vyāpya malinaṃ & kṣīravan \*\*i... ...karaṇerātmakai gṛhya & prāṇaprāṇasadaṅgakaiḥ %em: prāṇāpāna-? śvāsaniśvāsayogena & adhaś cordhvañ ca līyate śuṣkapatraṃ tu vātena & ...yathā / tathā bhrāmyati jīvākhyā & prāṇāprāṇākhyānokaje prāṇāprāṇasamāyukto & jīvo py eva hṛdi sthitaḥ śvāsani<śvās...> ... & puṇyapāpai samāyutaṃ antaryāmī śaktyā[-tā-nā-da-re-cā-ne-ca dṛ-śya-te] %bottoms missing ...
+tad eva nirbhayaṃ brahmā & taṃ dhyātvā sa sadāśivaḥ dhyātvā śivam ajam nityaṃ & mucyate pāpapañjaraṃ [^114] ananto sarvvadehasthā & nāsāgravasthitaṃ śivam ...sarvabhūtānāṃ & dṛśyante na calatk[ṛ?]te nābhimadhyasthitaṃ devī & siddhitattvasunirmalam ādityam iva dīpyattarasthibhiḥ prajvalanti ca... ...cāṣṭamam bījaṃ & jīvākhyaṃ dehasaṃsthitam tenedaṃ vyāpya malinaṃ & kṣīravan \*\*i... ...karaṇerātmakai gṛhya & prāṇaprāṇasadaṅgakaiḥ [^115] śvāsaniśvāsayogena & adhaś cordhvañ ca līyate śuṣkapatraṃ tu vātena & ...yathā / tathā bhrāmyati jīvākhyā & prāṇāprāṇākhyānokaje prāṇāprāṇasamāyukto & jīvo py eva hṛdi sthitaḥ śvāsani<śvās...> ... & puṇyapāpai samāyutaṃ antaryāmī śaktyā[-tā-nā-da-re-cā-ne-ca dṛ-śya-te] [^116] ...
 
-[\\fol 45r] ...nirgataṃ / siddhakaulaṃ ca vikhyātaṃ & adha<ḥ>saṃcāravarjitam sva... ..natāñ caiva & pa[n?/t]itāś ca viśeṣataḥ ajarāmarapadaṃ vyāptaṃ & labhate cakram āgataṃ natī... ...maṇḍalādhikāraṃ & akulaṃ yogam āśṛtāḥ <...> ekapādukam eva ca / tathaiva pūjaye\<n> nityaṃ & ātmānas tu vicakṣaṇaḥ yena kaulārṇṇavaṃ proktaṃ & samsaṃsārasyā...mokṣadā cāturyugī prati nātha & kaliyugā[tkṣa]yantakaḥ tasya kaulam idaṃ divyaṃ & nirnnāśaṃ tu kadā cana{ḥ} yena vyāpta sadā sarvva.... ekam eva tu mūlasyā & śākhā tasya -m- anekadhā tasya mūlaprabhāvena & prarohaṃ sacarācaram ekabījan tu tattvasthaṃ & ekākārasamāsthitam vyāpakaṃ vyoma.peṇa & anantam vimala prabhuḥ kāraṇan nirmmalasyānte & śāśvataṃ rūpa -niścalaḥ nirātmeti nānākāśaṃ & nirācārasvabhāvataḥ ṣaḍvarṇṇarahitaṃ tatvanirāla[\\fol 45v]mbitolambakaḥ svabhāve varttanirūpaṃ & svabhāve piṇḍamadhyamaḥ nitya[bha]vya sadā yogī & sādhaye piṇḍam uttamam ekāśramasamāyuktaṃ & ekasthānanivāsinī na pīṭhagamanañ caiva & na balikṣetram eva ca dehasthaṃ pīṭhakṣetre tu & nānyakṣetraṃ paryaṭate balivahniparaṃ yatra & tatrāsau kula{sa}mudbhavam kulādhāraṅ kulam pīṭha & akulaṃ kṣetrapālakaṃ na yoginīmelakañ caiva & na tu caryāvidhikramā śivaśaktimahāmelā & divyamelā sa ucyate na [dhyā]nayogapaṭṭāsaṃ & na yogadaṇḍadhāraṇam na keśavañcanañ caiva & \<na> muñjamekhalādikaṃ na kaupīnaṃ vrataṃ caiva & avyaktaliṅgavarjitaṃ na saṃdhyā agnikāryañ ca & na dravyaṃ homakādikaṃ dehasthan tu mahākuṇḍaṃ & jvalantattajamaṇḍalaṃ kālānalapratīkāśaṃ & vidyutkāntisamaprabhaḥ samaya[śatayogīśi... ]jagasāśayaḥ anādhikramasamprāptaṃ & kulabhedena nir\*\* ki.......siddhānta...bhairava[p/v]rat...
+...nirgataṃ / siddhakaulaṃ ca vikhyātaṃ & adha<ḥ>saṃcāravarjitam sva... ..natāñ caiva & pa[n?/t]itāś ca viśeṣataḥ ajarāmarapadaṃ vyāptaṃ & labhate cakram āgataṃ natī... ...maṇḍalādhikāraṃ & akulaṃ yogam āśṛtāḥ <...> ekapādukam eva ca / tathaiva pūjaye\<n> nityaṃ & ātmānas tu vicakṣaṇaḥ yena kaulārṇṇavaṃ proktaṃ & samsaṃsārasyā...mokṣadā cāturyugī prati nātha & kaliyugā[tkṣa]yantakaḥ tasya kaulam idaṃ divyaṃ & nirnnāśaṃ tu kadā cana{ḥ} yena vyāpta sadā sarvva.... ekam eva tu mūlasyā & śākhā tasya -m- anekadhā tasya mūlaprabhāvena & prarohaṃ sacarācaram ekabījan tu tattvasthaṃ & ekākārasamāsthitam vyāpakaṃ vyoma.peṇa & anantam vimala prabhuḥ kāraṇan nirmmalasyānte & śāśvataṃ rūpa -niścalaḥ nirātmeti nānākāśaṃ & nirācārasvabhāvataḥ ṣaḍvarṇṇarahitaṃ tatvanirālambitolambakaḥ svabhāve varttanirūpaṃ & svabhāve piṇḍamadhyamaḥ nitya[bha]vya sadā yogī & sādhaye piṇḍam uttamam ekāśramasamāyuktaṃ & ekasthānanivāsinī na pīṭhagamanañ caiva & na balikṣetram eva ca dehasthaṃ pīṭhakṣetre tu & nānyakṣetraṃ paryaṭate balivahniparaṃ yatra & tatrāsau kula{sa}mudbhavam kulādhāraṅ kulam pīṭha & akulaṃ kṣetrapālakaṃ na yoginīmelakañ caiva & na tu caryāvidhikramā śivaśaktimahāmelā & divyamelā sa ucyate na [dhyā]nayogapaṭṭāsaṃ & na yogadaṇḍadhāraṇam na keśavañcanañ caiva & \<na> muñjamekhalādikaṃ na kaupīnaṃ vrataṃ caiva & avyaktaliṅgavarjitaṃ na saṃdhyā agnikāryañ ca & na dravyaṃ homakādikaṃ dehasthan tu mahākuṇḍaṃ & jvalantattajamaṇḍalaṃ kālānalapratīkāśaṃ & vidyutkāntisamaprabhaḥ samaya[śatayogīśi... ]jagasāśayaḥ anādhikramasamprāptaṃ & kulabhedena nir\*\* ki.......siddhānta...bhairava[p/v]rat...
 
-[\\fol 47r] varjanā vā prayatnena & ekākārapadāsthitam sarveṣāṃ ta... ...samudre.. ...te yadvat / mahāmārga yadā dṛṣṭvā & sarvatattva na saṃśayaḥ ekākārasthitaṃ tattvaṃ & vyāpti[vyāpa]kasaṃthitam etat kaulam idaṃ divyaṃ & śivaśaktisamanvitam siddhāś ca yoginī caiva & sarvapīṭhasamāśṛtāḥ pūjayet kulamārgeṇa & vyomasthitayena vyāptaṃ samanuprāptam idaṃ divyaṃ & yat kulaṃ pīṭham uttamam na tasya yantramantrāṇi & nakṣatramantrasādhane sa paśyate samarasaṃ & vāṅmayaṃ sacarācaram samatvā vītarāgan tu & udāsī śāntacetasā % tathā vaktravinirmuktaṃ & gurubhakti samāhitaṃ samaya pālayen nityaṃ & ekākārapadāsthitaṃ tadātmakaulam āyānti & nirvāṇaṃ padavāpnuyāt %em: nirvāṇaṃ padam āpnuyāt tāñ ca acchayā yogī & nirācārapade sthitaṃ sa mukti sarvatattveṣu & mukti saṃsārabandhanāt ajarāmarapadaṃ vyāptaṃ & tadā mukti na saṃśayaḥ divya[pi]<ṇḍo>[\\fol 47v] bhaved yogī & valīpālitavarjitaḥ paryaṣṭanti gaganābhogā & sadevāsuramānuṣāṃ % em: paryaṭati na punaḥ badhyate teṣām & padmapatram ivāmbhasā etan tu vimalan divyam & paśūnān timirāpahaṃ jñātavyaṃ siddhakaulaṃ tu & siddhanāthena bhāṣitam na candraravimadhyasthaṃ & na vahnipavanaṃ tathā upadeśena taṃ gamya & guruvaktre vyavasthitaṃ avikalpaṃ na gṛhīta & śrīmukhena vinirggataḥ ananta<ṃ> vimala<ṃ> śānta<ṃ> & hetulakṣaṇavarjitaḥ kathitaṃ mīnanāthena & etad yoga<ṃ> sudurlabham
+varjanā vā prayatnena & ekākārapadāsthitam sarveṣāṃ ta... ...samudre.. ...te yadvat / mahāmārga yadā dṛṣṭvā & sarvatattva na saṃśayaḥ ekākārasthitaṃ tattvaṃ & vyāpti[vyāpa]kasaṃthitam etat kaulam idaṃ divyaṃ & śivaśaktisamanvitam siddhāś ca yoginī caiva & sarvapīṭhasamāśṛtāḥ pūjayet kulamārgeṇa & vyomasthitayena vyāptaṃ samanuprāptam idaṃ divyaṃ & yat kulaṃ pīṭham uttamam na tasya yantramantrāṇi & nakṣatramantrasādhane sa paśyate samarasaṃ & vāṅmayaṃ sacarācaram samatvā vītarāgan tu & udāsī śāntacetasā tathā vaktravinirmuktaṃ & gurubhakti samāhitaṃ samaya pālayen nityaṃ & ekākārapadāsthitaṃ tadātmakaulam āyānti & nirvāṇaṃ padavāpnuyāt [^117] tāñ ca acchayā yogī & nirācārapade sthitaṃ sa mukti sarvatattveṣu & mukti saṃsārabandhanāt ajarāmarapadaṃ vyāptaṃ & tadā mukti na saṃśayaḥ divya[pi]<ṇḍo> bhaved yogī & valīpālitavarjitaḥ paryaṣṭanti gaganābhogā & sadevāsuramānuṣāṃ [^118] na punaḥ badhyate teṣām & padmapatram ivāmbhasā etan tu vimalan divyam & paśūnān timirāpahaṃ jñātavyaṃ siddhakaulaṃ tu & siddhanāthena bhāṣitam na candraravimadhyasthaṃ & na vahnipavanaṃ tathā upadeśena taṃ gamya & guruvaktre vyavasthitaṃ avikalpaṃ na gṛhīta & śrīmukhena vinirggataḥ ananta<ṃ> vimala<ṃ> śānta<ṃ> & hetulakṣaṇavarjitaḥ kathitaṃ mīnanāthena & etad yoga<ṃ> sudurlabham
 
 ete\<na> yogasadbhāva<ḥ> samāptaḥ //
 
@@ -267,18 +784,260 @@ bhairava uvāca
 
 na nābhihṛdaye caiva & na kaṇṭhenaiva tāluke nan lalāṭe varārohe & ghaṇṭikāgre na vidyate brahmarandhrapravāhena & na mokṣ\<e> naiva sādhane dvādaśānte na cittasya & dvitā\*\* na bhāvanam manasā tattva\*yeṇa & na mokṣa na ca vidyate buddhinetra bhavet kiñ ci & buddhibandhavikalpanā gu..ye varārohe & ...ma vidyate ....
 
-[\\fol 48r] malamālā tathā varṇṇa & jīvaśakti varānane uccāraye... ...rvatattvarūpeṇa & teṣāṃ mokṣo na vidyate yā sā granthi mahābhāge & jñānarūpaparāparaṃ jñātvā granthi mahādevi & anyajñāna... cakṣu[ḥ]śrotraṃ tathā ghrāṇa & vaktra gṛhya sadorgatiḥ nāḍī divya sureśāni & jñatvā vyāptaṃ sacarācaraṃ pūrakakumbhakañ caiva & recakan tu tṛtīyaykam varjayet tāni devi & yadi -m- iccha siddhim uttamam % em: vārjayet tāni tu devi yadīcchet siddhim... athāta sampravakṣyami & yathā tattvasya lakṣaṇam na cetā na jaḍāś caiva & nātm<ā> paras tathā{ś} caiva bharitāvasthāsampūrṇṇa&sarvvajñena śrīdhāriṇī na śūnyaṃ na pratyakṣaṃ \<vā> & na dūre nāpi madhyame bharitāvasthāsampūrṇṇa&sarvvajñena śrīdhāriṇī na dehe gagane nāpi & lolībhūte\<na> naiva ca eta yat ka ci nirmuktaṃ & sāvasthā kaulikā gatā % em: kaulikā matā
+malamālā tathā varṇṇa & jīvaśakti varānane uccāraye... ...rvatattvarūpeṇa & teṣāṃ mokṣo na vidyate yā sā granthi mahābhāge & jñānarūpaparāparaṃ jñātvā granthi mahādevi & anyajñāna... cakṣu[ḥ]śrotraṃ tathā ghrāṇa & vaktra gṛhya sadorgatiḥ nāḍī divya sureśāni & jñatvā vyāptaṃ sacarācaraṃ pūrakakumbhakañ caiva & recakan tu tṛtīyaykam varjayet tāni devi & yadi -m- iccha siddhim uttamam [^119] athāta sampravakṣyami & yathā tattvasya lakṣaṇam na cetā na jaḍāś caiva & nātm<ā> paras tathā{ś} caiva bharitāvasthāsampūrṇṇa&sarvvajñena śrīdhāriṇī na śūnyaṃ na pratyakṣaṃ \<vā> & na dūre nāpi madhyame bharitāvasthāsampūrṇṇa&sarvvajñena śrīdhāriṇī na dehe gagane nāpi & lolībhūte\<na> naiva ca eta yat ka ci nirmuktaṃ & sāvasthā kaulikā gatā [^120]
 
-[\\fol 48v] etāvasthā parityajya & pūrṇṇāvasthā mahāsukha  
+etāvasthā parityajya & pūrṇṇāvasthā mahāsukha  
 bharitāvasthāmantrās tu & yo janāti sa kaulikaṃ  
-ekākāragatā śāntā & parāparasya tatvasya // \\orn //
+ekākāragatā śāntā & parāparasya tatvasya // orn //[^121]
 
-%List of deities
+prayāge veśyā / vārāṇasyāṃ dhīmara / kolakaṃ dunī / aṭṭahāse khaṭinī / jayantyāyāñ \*mbinī / eritrā cchipiṇī / ekambā bhālinīdevī koṇḍe mālinī / śrīmadanapāda / śrībhaṭṭapāda / śrīkālavyā / śrī...ravvā / śrī-ānandavvā / śrīnantavvā / śrīvanadavvā / śrīmacchandapāda / śrībhoṭṭapāda / śrīhariṇapāda / śrīdhavalapāda / śrīvyāghrapāda / ākhyāï / illāï / uhāï / [si]ṣāï / dhisāï / esāï / īhāï / brāhmaṇī / māheśvarī / kaumārī / indrāṇī / [vaiṣṇavī /] vārāhī / cāmuṇḍī / mahābhairavalakṣmī /[^122]
 
-prayāge veśyā / vārāṇasyāṃ dhīmara / kolakaṃ dunī / aṭṭahāse khaṭinī / jayantyāyāñ \*mbinī / eritrā cchipiṇī / ekambā bhālinīdevī koṇḍe mālinī / śrīmadanapāda / śrībhaṭṭapāda / śrīkālavyā / śrī...ravvā / śrī-ānandavvā / śrīnantavvā / śrīvanadavvā / śrīmacchandapāda / śrībhoṭṭapāda / śrīhariṇapāda / śrīdhavalapāda / śrīvyāghrapāda / ākhyāï / illāï / uhāï / [si]ṣāï / dhisāï / esāï / īhāï / brāhmaṇī / māheśvarī / kaumārī / indrāṇī / [vaiṣṇavī /] vārāhī / cāmuṇḍī / mahābhairavalakṣmī /
-
-%Here begin the Nirvāṇakārikā
-
-amala....lācai... [\\fol 49r] \*\*\*[ptā?] yathā devī vipulaḥ kṛta...vibuddhatatkṣaṇādevī.... jīvo py eva yadā devī & puṇyapāpais tu veṣṭita<ḥ> jñānavijñānayogena & .... ... ...ccāryaśivo devī & likhyate na ca paṭhyate puṭadvayaviniṣkrānte & vāyu putra pralīyate sa muktita<ḥ> paraṃ brahma & taṃ śiva<ṃ> paramam padam mukhāgre yaḥ [pa]ramaṃ sūkṣmaṃ & dṛśyate vyomamadhyayaṃ %em paraṃ...madhyamam nāsāpuṭaviniṣkrānto & vāyu tatra pralīyate tas tu saṃsthaṃ mana kṛtvā & ta\<d> dhyāyasva varānane sa śivas tu \*\*rtti & sa mokṣamokṣadaṃ śvase vanivyāmantraya proktaṃ nāsāgre tu vyavasthitam
+amala....lācai... \*\*\*[ptā?] yathā devī vipulaḥ kṛta...vibuddhatatkṣaṇādevī.... jīvo py eva yadā devī & puṇyapāpais tu veṣṭita<ḥ> jñānavijñānayogena & .... ... ...ccāryaśivo devī & likhyate na ca paṭhyate puṭadvayaviniṣkrānte & vāyu putra pralīyate sa muktita<ḥ> paraṃ brahma & taṃ śiva<ṃ> paramam padam mukhāgre yaḥ [pa]ramaṃ sūkṣmaṃ & dṛśyate vyomamadhyayaṃ [^123] nāsāpuṭaviniṣkrānto & vāyu tatra pralīyate tas tu saṃsthaṃ mana kṛtvā & ta\<d> dhyāyasva varānane sa śivas tu \*\*rtti & sa mokṣamokṣadaṃ śvase vanivyāmantraya proktaṃ nāsāgre tu vyavasthitam
 
 //nirvāṇakārikā //
+
+[^1]: Chapter 1: introduction,
+
+[^2]: visualisation of 5-faced, 16-armed Bhairava
+
+[^3]: em.: -prabhe
+
+[^4]: em.: -āntare
+
+[^5]: em.: -śobhite
+
+[^6]: sa-umayā saha?
+
+[^7]: testim. Cf. SvaTa 2.88ff.
+
+[^8]: aiśa subj./obj. confusion
+
+[^9]: em.: -opavītinam
+
+[^10]: kaṭaka=aṅgada
+
+[^11]: -hastaś] em.; hastāś N
+
+[^12]: mahāśavakarāṃbhoja] em.; mahāśavakare bhojanaṃ N
+
+[^13]: testim. SiYoMa 6.22cd; TaSaBha 4.18cd
+
+[^14]: sukṛtakarṇṇipūritaṃ:: aiśa for: karṇapūrīkṛta, \`\`made into earrings''.
+
+[^15]: ghaṇṭā-] em.; ghaṣṭhā N
+
+[^16]: or should it be asṛṣṭi?
+
+[^17]: em: śarodyata- ?
+
+[^18]: em: bhaṭṭārikāṃ?
+
+[^19]: -āmṛtam] -āmṛtā N
+
+[^20]: standard kaula liṅga-rejection passage:
+
+[^21]: em: kaulayogena siddhyati?
+
+[^22]: paṭala 3 praises kaula against vaineya (ordinary Śaiva)
+
+[^23]: ?
+
+[^24]: on vinaya, vaineya see also TaĀl 37.28
+
+[^25]: stages of uccāra?
+
+[^26]: metri causa for mahātmānaḥ ?
+
+[^27]: V's are worms!
+
+[^28]: defective syntax. The passage presumably intends to compare gold and elephant to the kaula, and clay and mosquito to the vaineya.
+
+[^29]: chapter 4 how śakti manifests (with symptoms) in the body
+
+[^30]: hypermetrical
+
+[^31]: sṛṣṭibīja intended?
+
+[^32]: double sandhi
+
+[^33]: hypermetrical
+
+[^34]: hypermetrical
+
+[^35]: kaulajñānopadeśa and its rewards
+
+[^36]: weird sandhi guropadeśa- or is it meant to be guroḥ+upadeśa-
+
+[^37]: hyperm.
+
+[^38]: orange
+
+[^39]: yellow
+
+[^40]: black, red
+
+[^41]: em: kaulavidyā-
+
+[^42]: mudritāḥ / gaditāḥ / uditā ?
+
+[^43]: “taught in all sciences”? or “said to be the essence (sarvaṃ=sarvasvaṃ) of all schools”?
+
+[^44]: hyperm.
+
+[^45]: cf. TĀ32.64
+
+[^46]: =paśyet?
+
+[^47]: Cihna's of Rudraśaktisamāveśaḥ
+
+[^48]: archaic gupta style rśa!
+
+[^49]: hyperm. bhairava uvāca
+
+[^50]: brahmāṇḍe] em.; brahmāṇḍo N
+
+[^51]: em: tribhir
+
+[^52]: em: sa gurur mokṣadaḥ smṛtaḥ
+
+[^53]: mokṣada is a known type of ācārya,
+
+[^54]: is this intended here?
+
+[^55]: ātmanena!
+
+[^56]: hypom.
+
+[^57]: em: kathitaḥ siddhakhecarī
+
+[^58]: yogic vision of the triple universe in the sky
+
+[^59]: no it has not!
+
+[^60]: mokṣax] em.; mokṣaṅ N
+
+[^61]: -ordhvena ? -ordhve tu? -ordhve ca?
+
+[^62]: cakṣu metri causa
+
+[^63]: vācāpi contracted sandhi for vācām api, āgandhaḥ “even upto smell”
+
+[^64]: hyperm. perhaps em: dvipaccatuṣpadaṃ caiva
+
+[^65]: em: antarikṣe tu
+
+[^66]: [vṛtta messed up]; em: ...mokṣamuktim avāpnuyāt
+
+[^67]: the five jewels (=topics) of Kaula teachings (pañcaratna)
+
+[^68]: seems a parallel to the saiddhāntika padārthas
+
+[^69]: hīno] emV; hīnaṃ N
+
+[^70]: kalpa means text here?
+
+[^71]: mantravīryaṃ paraṃ smṛtam] em.; mantravīryaparasmṛtaḥ N
+
+[^72]: em: alekhyaṃ ?
+
+[^73]: dhyāna + samādhi defined
+
+[^74]: yoga defined
+
+[^75]: em: poṣaṇas?
+
+[^76]: em: tiṣṭhed jvālāgnimadhye tu? not jvālāgni
+
+[^77]: chapter 9: Śakti, guru
+
+[^78]: hyperm.
+
+[^79]: em: yoginaḥ, pradāyakām bhairava uvāca
+
+[^80]: -yoginaḥ] em.; -yoginām N
+
+[^81]: three types of śakti (uttamā (anugraha?), madhyamā, tritīyā)
+
+[^82]: second, jñānaśakti
+
+[^83]: rarity of the teacher
+
+[^84]: em: tan mūlārthaṃ tu kaulikaṃ
+
+[^85]: bhramet pīṭhāni] emV; bhrame pīṭhā N
+
+[^86]: akṛtārtho] emV; akṛtārthā N
+
+[^87]: -varjitaḥ] em.; -varjitam N
+
+[^88]: śiṣyaparīkṣā
+
+[^89]: (first the undesirable student, then the acceptable
+
+[^90]: em nindakeṣv ?
+
+[^91]: hyperm.
+
+[^92]: em: nindako
+
+[^93]: em: -jīvi = jīvī metri causa
+
+[^94]: vitṛṣṇas]; em.; vitṛstras N
+
+[^95]: em: nāntyavarṇakaḥ
+
+[^96]: em: etair varṇeṣu dāpayet
+
+[^97]: prapūjayet tathā jñeyaṃ ?
+
+[^98]: em: parāsaṃkrāntīyaṃ devi
+
+[^99]: em: kilbiśaṃ
+
+[^100]: kāṣṭhayoga and amṛtayoga
+
+[^101]: em: ādiśeḥ
+
+[^102]: em: jāgratsuṣuptam eva ca, or better leave?
+
+[^103]: em: yogino yoga
+
+[^104]: em: to aiśa yogasamādhiṣu ?
+
+[^105]: -hīnaṃ] em.; -hīne N
+
+[^106]: puna metri causa
+
+[^107]: hyperm.
+
+[^108]: yadīcchet] em.; yadicche N
+
+[^109]: hyperm.
+
+[^110]: meter?
+
+[^111]: hyperm.
+
+[^112]: Jñānaśula
+
+[^113]: em: nocchvasanaṃ... devi
+
+[^114]: em:-pañjarāt
+
+[^115]: em: prāṇāpāna-?
+
+[^116]: bottoms missing
+
+[^117]: em: nirvāṇaṃ padam āpnuyāt
+
+[^118]: em: paryaṭati
+
+[^119]: em: vārjayet tāni tu devi yadīcchet siddhim...
+
+[^120]: em: kaulikā matā
+
+[^121]: List of deities
+
+[^122]: Here begin the Nirvāṇakārikā
+
+[^123]: em paraṃ...madhyamam

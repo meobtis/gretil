@@ -412,7 +412,9 @@ dhīra-śāntaś cārudatta-mādhavādir udāhṛtaḥ ||1.109|| 77
 
 yathā-kuvalaya-dala-śyāmo' py aṅgaṃ dadhat paridhūsaraṃ lalita-vikaṭa-nyāsaḥ śrīmān mṛgāṅka-nibhānanaḥ | harati vinayaṃ vāmo yasya prakāśita-sāhasaḥ pravigalad-asṛk-paṅkaḥ pāṇir lalan nara-jāṅgalaḥ || 1.110 || (mālatīmādhavam 5.5) atha dhīroddhataḥ-mātsaryavān ahaṅkārī māyāvī roṣaṇaś calaḥ | vikatthano bhārgavādir dhīroddhata udāhṛtaḥ ||1.111|| 78
 
-yathā-na trastaṃ yadi nāma bhūta-karuṇā-santāna-śāntātmanas tena vyārujatā dhanur bhagavato devād bhavānī-pateḥ | tat-putras tu madāndha-tāraka-vadhād viśvasya dattotsavaḥ skandaḥ skanda iva priyo' ham athavā śiṣyaḥ kathaṃ vismṛtaḥ || 1.112 ||
+yathā-na trastaṃ yadi nāma bhūta-karuṇā-santāna-śāntātmanas tena vyārujatā dhanur bhagavato devād bhavānī-pateḥ | tat-putras tu madāndha-tāraka-vadhād viśvasya dattotsavaḥ
+
+skandaḥ skanda iva priyo' ham athavā śiṣyaḥ kathaṃ vismṛtaḥ || 1.112 ||
 
 (mahāvīra 2.28)
 
@@ -427,7 +429,7 @@ yathā-sa mānasīṃ meru-sakhaḥ pitṝṇāṃ kanyāṃ kulasya sthitaye st
 caturdhā so' pi kathito vṛttyā kāvya-vicakṣaṇaiḥ |  
 anukūlaḥ śaṭho dhṛṣṭo dakṣiṇaś ceti bhedataḥ ||1.116|| 81
 
-tatra-anukūlas tv eka-jāniḥ ||1.117|| 82a
+tatra- anukūlas tv eka-jāniḥ ||1.117|| 82a
 
 tatra dhīrodāttānukūlo, yathā-sītāṃ hitvā daśamukha-ripur nopayeme yad anyāṃ tasyā eva pratikṛti-sakho yat kratūnājahāra | vṛttāntena śravaṇa-viṣaya-prāpiṇā tena bhartuḥ sā durvāraṃ katham api parityāga-duḥkhaṃ viṣehe || 1.118 || (ra.vaṃ. 14.87)
 
@@ -670,7 +672,9 @@ tarale dṛśau ca tasyāḥ sṛjatā dhātrā kim āhitaṃ sukṛtam || 1.171
 
 rūḍha-manmathā, yāthā mamaiva-
 
-niḥśvāsollasad-unnata-stana-taṭaṃ nirdaṣṭa-bimbādharaṃ nirmṛṣṭāṅga-vilepanaiś ca karaṇaiś citre pravṛtte rate | kāñcī-dāma vibhinnam aṅgada-yugaṃ bhagnaṃ tathāpi priyaṃ samprotsāhayati sma sā vidadhatī hastaṃ kvaṇat-kaṅkaṇam || 1.172 ||
+niḥśvāsollasad-unnata-stana-taṭaṃ nirdaṣṭa-bimbādharaṃ nirmṛṣṭāṅga-vilepanaiś ca karaṇaiś citre pravṛtte rate | kāñcī-dāma vibhinnam aṅgada-yugaṃ bhagnaṃ tathāpi priyaṃ
+
+samprotsāhayati sma sā vidadhatī hastaṃ kvaṇat-kaṅkaṇam || 1.172 ||
 
 māna-vṛtteḥ pragalbhāpi tridhā dhīrādi-bhedataḥ ||1.173|| 103cd
 
@@ -707,8 +711,7 @@ ubhe api, yathā-ekatrāsana-saṅgate priyatame paścād upetyādarād ekasyā 
 
 atretarasyāṃ paśyantyām api sambhāvanārhatayā pihita-locanāyā jyeṣṭhatvam | tatra samakṣaṃ sambhāvanānarhatvāt cumbitāyāḥ kanīyastvam | evam itarad-udāhāryam |
 
-dhīrādhīrādi-bhedena madhyā-prauḍhe tridhā tridhā |
-
+dhīrādhīrādi-bhedena madhyā-prauḍhe tridhā tridhā |  
 jyeṣṭhā-kaniṣṭḥā-bhedena tāḥ pratyekaṃ dvidhā dvidhā | 106
 
 mugdhā tv eka-vidhā caivaṃ sā trayodaśadhoditā ||1.182|| 107ab
@@ -988,7 +991,7 @@ avasthā-trayam eveti kecid āhuḥ para-striyāḥ || 1.256 ||
 
 yathā-  
 try-avasthaiva para-strī syāt prathamaṃ virahonmanāḥ |  
-tato æbhisārikā bhūtvābhisarantī vrajet svayaṃ || 1.257 ||
+tato 'bhisārikā bhūtvābhisarantī vrajet svayaṃ || 1.257 ||
 
 saṅketāc cet paribhraṣṭā vipralabdhā bhavet punaḥ | parādhīna-patitvena nānyāvasthātra saṅgatā ||1.258|| iti | (bhāva-prakāśa)
 
@@ -1636,7 +1639,9 @@ nabho nabho nahi nahi cāru madhyamam || 1.402 ||
 
 athāpalāpaḥ-apalāpas tu pūrvoktasyānyathā yojanaṃ bhavet ||1.403|| 223cd
 
-yathā-tvam rukmiṇī tvaṃ khalu satyabhāmā kim atra gotra-skhalanaṃ mameti | prasādayan vyāja-padena rādhāṃ punātu devaḥ puruṣottamo vaḥ || 1.404 ||
+yathā-tvam rukmiṇī tvaṃ khalu satyabhāmā kim atra gotra-skhalanaṃ mameti | prasādayan vyāja-padena rādhāṃ
+
+punātu devaḥ puruṣottamo vaḥ || 1.404 ||
 
 atra nāyikā-vācakayoḥ rukmiṇī-satyabhāmā-padayoḥ pūrvoktayoḥ suvarṇavattva-satya-kopatva-lakṣaṇenārthena yojanād apalāpaḥ |
 
@@ -1690,9 +1695,9 @@ atha buddhy-ārambhāḥ-
 
 buddhy-ārambhās tathā proktā rīti-vṛtti-pravṛttayaḥ || 1.417 ||
 
-tatra rītiḥ |
+tatra rītiḥ |  
+rītiḥ syāt pada-vinyāsa-bhaṅgī sā tu tridhā matā | 227
 
-rītiḥ syāt pada-vinyāsa-bhaṅgī sā tu tridhā matā | 227  
 komalā kaṭhinā miśrā ceti syāt tatra komalā || 1.418 ||
 
 dvitīya-turya-varṇair yā svalpair vargeṣu nirmitā | 228  
@@ -2043,7 +2048,9 @@ ardhokti-sasmita-nataṃ mukham ambikāyāḥ || 1.497 ||
 
 atra bhujaga-kaṅkaṇa-lakṣaṇena veṣeṇa janitasya pārvatī-bhaya-hāsyāsya śṛṅgārāṅgatayā kathanāt tad idam aṅgaṃ bhaya-hāsyajam |
 
-ceṣṭayā, yathā-prahlāda-vatsala vayaṃ bibhimo vihārād asmād iti dhvanita-narmasu gopikāsu | līlā-mṛdu stana-taṭeṣu nakhāṅkurāṇi vyāpārayann avatu vaḥ śikhi-piccha-mauliḥ || 1.498 ||
+ceṣṭayā, yathā-prahlāda-vatsala vayaṃ bibhimo vihārād asmād iti dhvanita-narmasu gopikāsu | līlā-mṛdu stana-taṭeṣu nakhāṅkurāṇi
+
+vyāpārayann avatu vaḥ śikhi-piccha-mauliḥ || 1.498 ||
 
 atra nakhāṅkura-vyāpāreṇa janitasya gopikā-hasitasya prahlāda-vatsaleti caturokti-rūpasya śṛṅgārāṅgatayā tad idam aṅgaṃ bhaya-hāsyajam |
 
@@ -2674,8 +2681,7 @@ mṛdnan kṣīrādi-cauryān masṛṇa-surabhiṇī sṛkvaṇī pāṇi-ghar�
 vāraṃ vāraṃ viśāle diśi diśi vikiran locane lolatāre  
 mandaṃ mandaṃ jananyāḥ parisaram ayate kūṭa-gopāla-bālaḥ || 2.65 ||
 
-parotthā tu nijasyaiva parasyākāryato bhavet |
-
+parotthā tu nijasyaiva parasyākāryato bhavet |  
 prāyeṇākāra-ceṣṭābhyāṃ tām imām anubhāvayet | 31
 
 ākāraḥ sāttvikaś ceṣṭā tv aṅga-pratyaṅgajāḥ kriyāḥ ||2.66|| 32ab
@@ -2938,9 +2944,9 @@ yathā abhirāma-rāghave-
 ārya-śara-pāta-vivarād udbudbuda-phenilāsra-kardamitā |  
 apatan na calati kiṃcid vikṛtākṛtir adya vajra-nihateva || 2.119 ||
 
-viṣaṃ tu vatsanābhādyam aṣṭau vegās tad-udbhavāḥ |
+viṣaṃ tu vatsanābhādyam aṣṭau vegās tad-udbhavāḥ |  
+kārṣṇyaṃ kampo dāho hikkā phenaś ca kandhara-bhaṅgaḥ | 61
 
-kārṣṇyaṃ kampo dāho hikkā phenaś ca kandhara-bhaṅgaḥ | 61  
 jaḍatā mṛtir iti kathitā kramaśaḥ prathamādyā vegajāś ceṣṭāḥ || 2.120 ||
 
 yatha priya-darśikāyāṃ (4.9)-
@@ -3386,9 +3392,9 @@ sañcāriṇī dīpa-śikheva rātrau yaṃ yaṃ vyatīyāya patiṃvarā sā |
 
 ity atra viṣādasyānanyāṅgatvam | evam anyeṣām api svatantratva-paratantratve tatra tatrohanīye |
 
-ābhāsatā bhaved eṣām anaucitya-pravartitām |
+ābhāsatā bhaved eṣām anaucitya-pravartitām |  
+asatyatvād ayogyatvād anaucityaṃ dvidhā bhavet | 100
 
-asatyatvād ayogyatvād anaucityaṃ dvidhā bhavet | 100  
 asatyatva-kṛtaṃ tat syād acetana-gataṃ tu yat || 2.223 ||
 
 yathā-  
@@ -3792,9 +3798,9 @@ saudhāt plavaṅga-pati-muṣṭi-hato daśāsyaḥ || 2.301 ||
 
 atra sugrīva-sampāte palāyiteṣu bhṛtyeṣu rāvaṇasya krodho mūrdha-dhūnanādibhir anubhāvair vyajyate |
 
-mitra-krodhe vikārāḥ syur netrāntaḥ-patad-aśrutā |
+mitra-krodhe vikārāḥ syur netrāntaḥ-patad-aśrutā |  
+tūṣṇīṃ dhyānaṃ ca naiścalyaṃ śvasitāni muhur muhuḥ | 135
 
-tūṣṇīṃ dhyānaṃ ca naiścalyaṃ śvasitāni muhur muhuḥ | 135  
 maunaṃ vinamra-mukhatā bhugna-dṛṣṭyādayo' pi ca || 2.302 ||
 
 yathā mamaiva-
@@ -4008,9 +4014,9 @@ dvāre niyukta-puruṣānumata-praveśaḥ siṃhāsanāntika-careṇa sahopasar
 
 ity ādiṣu kathaṃ bhayotpattir iti ced ucyate | bhīṣaṇās trividhāḥ-ākṛti-bhīṣaṇāḥ kriyā-bhīṣaṇāḥ māhātmya-bhīṣaṇāś ceti | tatrākṛti-bhīṣaṇāḥ rakṣaḥ-piśācādayaḥ | kriyā-bhīṣaṇāḥ vīrabhadra-paraśurāma-śārdūla-vṛkādayaḥ | māhātmya-bhīṣaṇā deva-naradevādayaḥ | tato' tra māhātmya-bhīṣaṇa-rāja-darśanād bhayaṃ nāṭyācāryasya (hara-dattasya) jāyate | na punaḥ svabhāvāt | tad etan niḥśaṃśayaṃ kṛtam aho durāsado rāja-mahimā iti pūrva-vākyaṃ grathnatā tenaiva kālidāseneti sarvaṃ kalyāṇam |
 
-bhojenoktāḥ sthāyino' nye garvaḥ sneho dhṛtir matiḥ |
+bhojenoktāḥ sthāyino' nye garvaḥ sneho dhṛtir matiḥ |  
+sthāsnur evoddhata-preyaḥ śāntodātta-raseṣv api | 159
 
-sthāsnur evoddhata-preyaḥ śāntodātta-raseṣv api | 159  
 tatra sneho rater bhedas tridhā cecchātma-tat-kṛtaḥ || 2.346 ||
 
 tathā hi-idaṃ khalu tenaiva preyo-rasa-vādinā mahārājenodāhṛtam-
@@ -4379,9 +4385,9 @@ smitottaro' bhūt kuhanāvirodhaḥ || 2.422 ||
 
 atra lakṣmī-nārāyaṇayor anyonya-mānasya paraspara-kṛta-bhoga-cihna-lakṣaṇa-kāraṇābhāsa-janitasya smitottaratayā svayaṃ śāntir avagamyate |
 
-hetujas tu śamaṃ yāti yathāyogyaṃ prakalpitaiḥ |
+hetujas tu śamaṃ yāti yathāyogyaṃ prakalpitaiḥ |  
+sāmnā bhedena dānena naty-upekṣā-rasāntaraiḥ | 210
 
-sāmnā bhedena dānena naty-upekṣā-rasāntaraiḥ | 210  
 tatra priyokti-kathanaṃ yat tu tat sāma gīyate || 2.423 ||
 
 tatra yathā mamaiva-
@@ -4424,9 +4430,9 @@ pādāṅguṣṭhāveṣṭhita keśa-dṛḍhākarṣaṇa-sukham ||]
 
 atra śayyāyāṃ caraṇāvakāśa-sthiti-maunādibhir upekṣā | tayā janitā mānasya śāntiś caraṇāṅguṣṭha-veṣṭita-keśa-dṛḍhākarṣaṇena vyajyate |
 
-ākasmika-bhayādīnāṃ kalpanā syad rasāntaram |
+ākasmika-bhayādīnāṃ kalpanā syad rasāntaram |  
+yādṛcchikaṃ buddhi-pūrvam iti dvedhā nigadyate | 213
 
-yādṛcchikaṃ buddhi-pūrvam iti dvedhā nigadyate | 213  
 anukūlena daivena kṛtaṃ yādṛcchikaṃ bhavet || 2.433 ||
 
 tena māna-śāntir, yathā-mānam asyā nirākartuṃ pādayor me patiṣyataḥ | upakārāya diṣṭyaitad udīṇaṃ ghana-garjitam || 2.434 || (kā.ā. 2.290)
@@ -4559,7 +4565,9 @@ atha samṛddhimān-
 punar ujjīvane bhoga-samṛddhiḥ kiyatī bhavet | 227  
 śivābhyām eva vijñeyam ity ayaṃ hi samṛddhimān || 2.463 ||
 
-yathā-candrāpīḍaṃ sā ca jagrāha kaṇṭhe kaṇṭha-sthānaṃ jīvitaṃ ca prapede | tenāpūrvā sā samullāsa-lakṣmīm indu-spṛṣṭāṃ sindhu-lekheva bheje || 2.464 ||
+yathā-candrāpīḍaṃ sā ca jagrāha kaṇṭhe kaṇṭha-sthānaṃ jīvitaṃ ca prapede | tenāpūrvā sā samullāsa-lakṣmīm
+
+indu-spṛṣṭāṃ sindhu-lekheva bheje || 2.464 ||
 
 (abhinandasya kādambarī-kathā-sāre, 8.80)
 
@@ -4668,9 +4676,9 @@ bhītābhaya-pradānādyā vikārās tatra kīrtitāḥ ||2.485|| 241
 
 yathā-rathī niṣaṅgī kavacī dhanuṣmān dṛptah sa rājanyakam eka-vīraḥ | vilolayāmāsa mahā-varāhaḥ kalpa-kṣayodvṛttam ivārṇavāmbhaḥ || 2.486 || (ra.vaṃ. 7.56)
 
-dayā-vīre dhṛti-mati-pramukhā vyabhicāriṇaḥ |
+dayā-vīre dhṛti-mati-pramukhā vyabhicāriṇaḥ |  
+svārtha-prāṇa-vyayenāpi vipanna-trāṇa-śīlatā | 242
 
-svārtha-prāṇa-vyayenāpi vipanna-trāṇa-śīlatā | 242  
 āśvāsanoktayaḥ sthairyam ity ādyās tatra vikriyāḥ || 2.487 ||
 
 yathā-ārtaṃ kaṇṭha-gata-prāṇaṃ parityaktaṃ sva-bāndhavaiḥ | trāye nainaṃ yadi tataḥ kaḥ śarīreṇa me guṇaḥ || 2.488 || (nāgānanda 4.11)
@@ -6824,9 +6832,9 @@ yat bhagnaṃ tasya śabdo niḥśrūyate bhuvane vistaran na māti ||]
 
 atra praviṣṭena karpūra-caṇḍena yavanikāntargatena candana-caṇḍena ca paryāya-pravṛtta-vāg-vilāsais tāṭakāvadhādi-vibhīṣaṇābhaya-pradānāntasya rāmabhadra-caritasya bāhulyāt prayogānucitasya sūcanād iyaṃ khaṇḍa-cūlikā |
 
-enāṃ viṣkambham evānye prāhur naitan mataṃ mama |
+enāṃ viṣkambham evānye prāhur naitan mataṃ mama |  
+apraviṣṭasya saṃlāpo viṣkambhe na hi yujyate | 193
 
-apraviṣṭasya saṃlāpo viṣkambhe na hi yujyate | 193  
 tad viṣkambha-śiraskatvān mateyaṃ khaṇḍa-cūlikā || 3.402 ||
 
 atha aṅkāsyam-

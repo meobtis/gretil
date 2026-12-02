@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_kAlidAsa-meghadUta
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kAlidAsa-meghadUta.xml
 author: Kālidāsa
-source_edition: 'S. K. De: Megha-dūta of Kālidāsa, 2nd rev. ed. by V. Raghavan. New Delhi : Sahitya Akademi 1970'
+source_edition: 'S. K. De: Megha-dūta of Kālidāsa, 2nd rev. ed. by V. Raghavan. New Delhi: Sahitya Akademi 1970'
 contributors:
 - 'data entry: Asko Parpola'
 - 'contribution to GRETIL: Asko Parpola'

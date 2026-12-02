@@ -86,10 +86,7 @@ Daśavidhahetunirūpaṇa
 
 [2.23] iti bhṛgūktānāṃ sādhyādīnāṃ brahmā. munīnāṃ muniśabdavācyānāṃ vikhanāḥ.  
 [2.24] brahmaṇo muniśabdavācyatvaṃ bhārate cāvagamyate  
-[2.25] "niśāṃ suptvātha bhagavān kṣapānte pratyabuddhyata\* /{19}\* [MBh 13, App. 3.265]
-
-[^6][^7][^8][^9][^10][^11][^12][^13][^14][^15][^16]
-
+[2.25] "niśāṃ suptvātha bhagavān kṣapānte pratyabuddhyata\* /{19}\* [MBh 13, App. 3.265][^6][^7][^8][^9][^10][^11][^12][^13][^14][^15][^16]  
 [3.1] paścād buddhvā sasarjāpaḥ tāsu vīryam avāsṛjat\* //{20}\* [MBh 13, App. 3.266]  
 [3.2] tad aṇḍam abhavad dhaimaṃ sahasrāṃśusamaprabham / [MBh 13, App. 3.267]  
 [3.3] ahaṅkṛtyā\*{21}\* tatas tasmin sasarja prabhur īśvaraḥ / [MBh 13, App. 3.268]  
@@ -325,10 +322,7 @@ Daśavidhahetunirūpaṇa
 [10.22] śrībhagavān uvāca: brahman tvayā jagat sarvaṃ kartavyaṃ sacarācaram // [ĀS 4.8]
 
 [10.23] loke vihartum icchāmi yad ahaṃ\*{118}\* padmasambhava /  
-[10.24] tatas tvatsṛṣṭajagatām avicchinnapravṛttaye /
-
-[^90][^91][^92][^93][^94][^95][^96][^97][^98][^99][^100][^101][^102][^103][^104][^105][^106]
-
+[10.24] tatas tvatsṛṣṭajagatām avicchinnapravṛttaye /[^90][^91][^92][^93][^94][^95][^96][^97][^98][^99][^100][^101][^102][^103][^104][^105][^106]  
 [11.1] dharmasaṃrakṣaṇārthāya vedaśāstrārthasiddhaye\* //{119}\* [ĀS 4.9]
 
 [11.2] alasā alpasattvāś ca manuṣyās svalpabuddhayaḥ /  
@@ -488,10 +482,7 @@ Daśavidhahetunirūpaṇa
 [14.22] matprasādabhujas saumyā atipriyatamā mama /  
 [14.23] ṣaṭkarmaniratās te vai sāttvikāhāratatparāḥ // [Ā.S 4.72]
 
-[14.24] vaikhānasena sūtreṇa niṣekādikriyānvitāḥ /
-
-[^144][^145][^146][^147][^148][^149][^150][^151][^152][^153][^154]
-
+[14.24] vaikhānasena sūtreṇa niṣekādikriyānvitāḥ /[^144][^145][^146][^147][^148][^149][^150][^151][^152][^153][^154]  
 [15.1] bhavanti bhāvitātmāno matkarmakaraṇakṣamāḥ // [Ā.S 4.73]
 
 [15.2] tasmād bhāgavataśreṣṭhā bhavanty aprākṛtā bhuvi /  
@@ -527,9 +518,7 @@ Daśavidhahetunirūpaṇa
 [15.23] bhūtaṃ bhavyaṃ bhaviṣyac ca dadhāra śirasā\*{177}\* śivaḥ /  
 [15.24] sañjuhāvātmanātmānaṃ svayam eva tathā prabho\*{178}\* // [MBh 13.85.6]
 
-[15.25] yajñañ ca śobhayāmāsa bahurūpaṃ pinākadhṛt // [MBh 13.395.1]
-
-[^155][^156][^157][^158][^159][^160][^161][^162][^163]
+[15.25] yajñañ ca śobhayāmāsa bahurūpaṃ pinākadhṛt // [MBh 13.395.1][^155][^156][^157][^158][^159][^160][^161][^162][^163]
 
 [16.1] dyair nabhaḥ pṛthivī\*{179}\* khañ ca tathā caivaiṣa bhūpatiḥ /  
 [16.2] sarvavighneśvaraś\*{180}\* śrīmān eṣa cāpi vibhāvasuḥ //
@@ -564,9 +553,7 @@ Daśavidhahetunirūpaṇa
 [16.22] śukre hute 'gnau tasmiṃs tu prādurāsaṃs trayaḥ prabho // [MB.h 13.85.14]
 
 [16.23] puruṣā vapuṣā yuktā tais taiḥ\*{189}\* prasavajair\*{190}\* guṇaiḥ /  
-[16.24] bharjanād bhṛgur ity evam aṅgārebhyo 'ṅgirābhavat\* //{191}\* [MBh 13.85.15]
-
-[^164][^165][^166][^167][^168][^169][^170][^171][^172][^173][^174][^175][^176]
+[16.24] bharjanād bhṛgur ity evam aṅgārebhyo 'ṅgirābhavat\* //{191}\* [MBh 13.85.15][^164][^165][^166][^167][^168][^169][^170][^171][^172][^173][^174][^175][^176]
 
 [17.1] (bhṛg ity eva bhṛguḥ pūrvam aṅgārebhyo 'ṅgirābhavat // [MB.h 13.85.15cd]
 
@@ -2812,9 +2799,7 @@ Daśavidhahetunirūpaṇa
 [83.22] sarvaiḥ sa dharmo 'nuṣṭheyo nātra kāryā vicāraṇā\* //{687}\*"
 
 [83.23] iti bhṛguṇoktatvāt "anuktam\*{688}\* anyato grāhyam" iti nyāyāt vikhanasaḥ\*{689}\* ācāryatvena  
-[83.24-25] bhāratādiṣu pratipāditavyāc ca "anuktāṃśeṣu vaikhānasoktaprakāreṇa asmābhir api kartuṃ yuktam" iti. etad eva yuktataram. Tathāhi:\*{690}\*
-
-[^598][^599][^600][^601][^602][^603][^604][^605][^606][^607][^608][^609][^610][^611][^612][^613][^614]
+[83.24-25] bhāratādiṣu pratipāditavyāc ca "anuktāṃśeṣu vaikhānasoktaprakāreṇa asmābhir api kartuṃ yuktam" iti. etad eva yuktataram. Tathāhi:\*{690}\*[^598][^599][^600][^601][^602][^603][^604][^605][^606][^607][^608][^609][^610][^611][^612][^613][^614]
 
 [niṣekagarbhādhānayor aparyāyatvam]
 
@@ -3655,9 +3640,7 @@ Daśavidhahetunirūpaṇa
 
 [112.22] iti bhagavatā niyuktaḥ rudra:  
 [112.23] "brahmaṇā cāham uktas tu prajās sṛja iti prabho /  
-[112.24] tatra jñānaṃ prayacchasva trividhaṃ bhūtabhāvana //" iti prārthayāmāsa. [VarāhaP]
-
-[^745]
+[112.24] tatra jñānaṃ prayacchasva trividhaṃ bhūtabhāvana //" iti prārthayāmāsa. [VarāhaP][^745]
 
 [viṣṇoḥ śarabharūparudrādisaṃhārakatvam]
 

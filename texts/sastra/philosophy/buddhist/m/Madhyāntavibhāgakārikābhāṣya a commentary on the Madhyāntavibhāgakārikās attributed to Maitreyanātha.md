@@ -626,8 +626,8 @@ viparyastāpi aviparyāsānukūlāviparyastā viparyāsānubandhā aviparyastā 
 
 **hetvavasthāvatārākhyā prayogaphalasaṃjñitā / kāryākāryaviśiṣṭā ca / uttarānuttarā ca sā // IV.13**
 
-adhimuktau praveśe ca niryāṇe vyākṛtāv api /  
-kathikatve 'bhiṣeke ca saṃprāptāv anuśansane // IV.1
+**adhimuktau praveśe ca niryāṇe vyākṛtāv api /**  
+**kathikatve 'bhiṣeke ca saṃprāptāv anuśansane // IV.1**
 
 **kṛtyānuṣṭhā uddiṣṭā /**
 

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_sarvajJatAkAradhAraNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sarvajJatAkAradhAraNI.xml
-source_edition: 'Isshi Yamada. In: Karuṇāpuṇḍarīka, Vol. 2, part 2: Appendix. London : 1968, pp. 6-22.'
+source_edition: 'Isshi Yamada. In: Karuṇāpuṇḍarīka, Vol. 2, part 2: Appendix. London: 1968, pp. 6-22.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

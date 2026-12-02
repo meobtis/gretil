@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nAgArjuna-vigrahavyAvartanI-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-vigrahavyAvartanI-alt.xml
 author: Nāgārjuna
-source_edition: 'P.L. Vaidya: Madhyamaka shastra. Darbhanga : Mithila Institute, 1960, pp. 277-295. (Buddhist Sanskrit Texts, 10)'
+source_edition: 'P.L. Vaidya: Madhyamaka shastra. Darbhanga: Mithila Institute, 1960, pp. 277-295. (Buddhist Sanskrit Texts, 10)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -158,7 +158,8 @@ kiṃ te pramāṇasiddhyā tāni yadarthaṃ prasiddhaṃ tat // 45 //
 atha tu pramāṇasiddhirbhavatyapekṣyaiva te prameyāṇi /  
 vyatyaya evaṃ sati te dhruvaṃ pramāṇaprameyāṇām // 46 //
 
-atha tai pramāṇasiddhyā prameyasiddhiḥ prameyasiddhyā cā bhavati pramāṇasiddhirnāstyubhayasyāpi te siddhiḥ // 47 //
+atha tai pramāṇasiddhyā prameyasiddhiḥ prameyasiddhyā cā  
+bhavati pramāṇasiddhirnāstyubhayasyāpi te siddhiḥ // 47 //
 
 sidhyanti hi pramāṇairyadi prameyāṇi tāni taireva /  
 sādhyāni ca prameyaistāni kathaṃ sādhayiṣyanti // 48 //

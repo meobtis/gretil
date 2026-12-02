@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_zaMkara-kaThopaniSadbhASya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zaMkara-kaThopaniSadbhASya.xml
 author: Śaṃkara (attrib.)
-source_edition: 'Ten Principal Upaniṣads with Śaṅkarabhāṣya (Works of Śaṅkarācārya in original Sanskrit 1). Delhi : Motilal Banarsidass 1964 (reprint 2007)'
+source_edition: 'Ten Principal Upaniṣads with Śaṅkarabhāṣya (Works of Śaṅkarācārya in original Sanskrit 1). Delhi: Motilal Banarsidass 1964 (reprint 2007)'
 contributors:
 - 'data entry: Ivan Andrijanić'
 - 'contribution to GRETIL: Ivan Andrijanić'

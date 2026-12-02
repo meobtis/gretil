@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_harivarman-satyasiddhizAstram
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_harivarman-satyasiddhizAstram.xml
 author: Harivarman
-source_edition: 'N. Aiyaswami Sastri: Harivarman: Satyasiddhisastra, Vol. I, Baroda : Oriental Institute, 1975. (Gaekwad''s Oriental Series, 159)'
+source_edition: 'N. Aiyaswami Sastri: Harivarman: Satyasiddhisastra, Vol. I, Baroda: Oriental Institute, 1975. (Gaekwad''s Oriental Series, 159)'
 contributors:
 - 'data entry: Udip Shakya'
 - 'contribution to GRETIL: Udip Shakya'

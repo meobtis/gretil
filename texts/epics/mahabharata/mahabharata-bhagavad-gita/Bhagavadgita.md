@@ -7,9 +7,10 @@ script: iast
 language: sa
 gretil_id: bhgce__u
 source_url: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm
+source_edition: BORI edition of the Mahabharata
 contributors:
-- On the basis of the text entered by Muneo Tokunaga et al.,
-- revised by John Smith, Cambridge
+- On the basis of the text entered by Muneo Tokunaga et al., revised by John Smith, Cambridge
+- Revised GRETIL version
 licence: GRETIL legacy reference
 keywords:
 - 'Sanskrit -- Epics -- Mahabharata -- Mahabharata: Bhagavad-Gita'

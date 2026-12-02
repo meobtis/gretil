@@ -66,8 +66,6 @@ ittham icchākalājñānaśaktiśūlāmbujāśritaḥ |
 bhairavaḥ sarvabhāvānāṃ svabhāvaḥ pariśīlyate || 15 ||
 
 sukumāramatīn śiṣyān prabodhayitum añjasā |  
-ime 'bhinavaguptena ślokāḥ pañcadaśoditāḥ ||
-
-[^1]
+ime 'bhinavaguptena ślokāḥ pañcadaśoditāḥ ||[^1]
 
 [^1]: Gandharva-nagaram / DSO Sanskrit Archive

@@ -378,13 +378,16 @@ ayam ānanda nandimitramahāśrāvakas tatraiva kālasamaye nandiprabho nāma ta
 
 bhagavān āha | ye satvāḥ paścime kāle paścime samaye eteṣāṃ sūtrānudhārakāṇāṃ dharmabhāṇakānām ākrośiṣyanti paribhāṣiṣyante kutsayiṣyanti paṃsayiṣyanti tasya dharmabhāṇakasya duṣṭacittam utpādayiṣyanti tebhyaḥ saddharmaḥ pratikṣipto bhaviṣyati | yaḥ satvaḥ trisāhasramahāsāhasryāṃ lokadhātau satvānām akṣīṇy utpāṭayet\* ayaṃ tato bahutaram apuṇyaskandho bhavet\* | evam eva ya eteṣāṃ sūtradhārakāṇāṃ dharmabhāṇakānāṃ duṣṭacittaprekṣitā ayaṃ tato bahutaram apuṇyaskandhaṃ prasaviṣyate | atha ānando bhagavato gāthāḥ pratyabhāṣata |
 
-bahusūtrasahasrāṇi $ śrutaṃ me śāstusaṃmukhāt\* & na [ca] me īdṛśaṃ sūtraṃ % śrutapūrvaṃ kadācana //
+bahusūtrasahasrāṇi śrutaṃ me śāstusaṃmukhāt\*  
+na [ca] me īdṛśaṃ sūtraṃ śrutapūrvaṃ kadācana //
 
-parinirvṛtasya śāstusya $ paścātkāle subhairave & idaṃ sūtraṃ prakāśiṣye % dhārayiṣye imaṃ nayam\* //
+parinirvṛtasya śāstusya paścātkāle subhairave  
+idaṃ sūtraṃ prakāśiṣye dhārayiṣye imaṃ nayam\* //
 
-yatra sūtraratne asmiṃ $ paścātkāle bhaviṣyati & rakṣāṃ kariṣyāmi teṣāṃ % paścātkale subhairave //
+yatra sūtraratne asmiṃ paścātkāle bhaviṣyati  
+rakṣāṃ kariṣyāmi teṣāṃ paścātkale subhairave //
 
-pratikṣipiṣyāmi nedaṃ $ gaṃbhīraṃ buddhabhāṣitam\* //
+pratikṣipiṣyāmi nedaṃ gaṃbhīraṃ buddhabhāṣitam\* //
 
 athāyuṣmān ānando bhagavato gāthā bhāṣitvā tūṣṇīṃ sthito 'bhūt\* | atha kāśyapo mahāśrāvako bhagavantaṃ gāthābhir adhyabhāṣata |
 
@@ -406,9 +409,11 @@ na cāpi so gacchati durgatībhayaṃ svargaṃ ca so gacchati kṣipram etat\* 
 
 athāyuṣmān pūrṇo maitrāyaṇīputro bhagavantaṃ gāthābhir adhyabhāṣata |
 
-kṛtajño bahusatvānāṃ $ mocako durgatībhayāt\* & prakāśitaṃ tvayā sūtraṃ % gambhīraṃ buddhadakṣiṇam\* //
+kṛtajño bahusatvānāṃ mocako durgatībhayāt\*  
+prakāśitaṃ tvayā sūtraṃ gambhīraṃ buddhadakṣiṇam\* //
 
-ahaṃ hi paścime kāle $ nirvṛte tvayi nāyake & idaṃ sūtraṃ prakāśiṣye % hitāya sarvaprāṇinām\* //
+ahaṃ hi paścime kāle nirvṛte tvayi nāyake  
+idaṃ sūtraṃ prakāśiṣye hitāya sarvaprāṇinām\* //
 
 iti
 

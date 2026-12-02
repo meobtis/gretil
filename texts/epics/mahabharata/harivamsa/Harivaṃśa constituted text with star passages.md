@@ -7,10 +7,10 @@ script: iast
 language: sa
 gretil_id: sa_harivaMza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_harivaMza.xml
-source_edition: 'Parashuram Lakshman Vaidya, Poona : Bhandarkar Oriental Research Institute 1969 (For details see the separate introduction on the Zürich server.)'
+source_edition: 'Parashuram Lakshman Vaidya, Poona: Bhandarkar Oriental Research Institute 1969 (For details see the separate introduction on the Zürich server.)'
 contributors:
-- 'data entry: Atul Agarwala'
-- 'contribution to GRETIL: Atul Agarwala'
+- 'data entry: Atul Agarwala, J. Wayne Bass, Julie Bélanger, Peter Bisschop, Horst Brinkhaus, John Brockington, Eva De Clercq, André Couture, James Fitzgerald, Arlo Griffiths, N. Hanemann, Petteri Koskikallio, Kreshimir Krnic, Anne Mossner, Luther Obrock, François Painchaud, Utz Podzeit, Peter Schreiner, Sandra Smets, Renate Söhnen-Thieme, Christophe Vielle, Andreas Viethsen'
+- 'contribution to GRETIL: Atul Agarwala, J. Wayne Bass, Julie Bélanger, Peter Bisschop, Horst Brinkhaus, John Brockington, Eva De Clercq, André Couture, James Fitzgerald, Arlo Griffiths, N. Hanemann, Petteri Koskikallio, Kreshimir Krnic, Anne Mossner, Luther Obrock, François Painchaud, Utz Podzeit, Peter Schreiner, Sandra Smets, Renate Söhnen-Thieme, Christophe Vielle, Andreas Viethsen'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -23,109 +23,109 @@ keywords:
 nārāyaṇaṃ[^1] namaskṛtya naraṃ caiva narottamam  
 devīṃ sarasvatīṃ caiva tato jayam udīrayet //[^2] 0.0 //
 
-jayati parāśarasūnuḥ satyavatīhṛdayanandano vyāsaḥ | // 1.0x1-1 //
+jayati parāśarasūnuḥ satyavatīhṛdayanandano vyāsaḥ | 1.0\*1:1 ||
 
-yasyāsyakamalagalitaṃ vāṅmayam amṛtaṃ jagat pibati | // 1.0x1-2 //
+yasyāsyakamalagalitaṃ vāṅmayam amṛtaṃ jagat pibati | 1.0\*1:2 ||
 
-pitāmahādyaṃ pravadanti ṣaṣṭhaṃ maharṣim akṣayyavibhūtiyuktam | // 1.0x2-1 //
+pitāmahādyaṃ pravadanti ṣaṣṭhaṃ maharṣim akṣayyavibhūtiyuktam | 1.0\*2:1 ||
 
-nārāyaṇasyāṃsajam ekaputraṃ dvaipāyanaṃ vedamahānidhānam | // 1.0x2-2 //
+nārāyaṇasyāṃsajam ekaputraṃ dvaipāyanaṃ vedamahānidhānam | 1.0\*2:2 ||
 
-ādyaṃ puruṣam īśānaṃ puruhūtaṃ puruṣṭutam | // 1.0x3-1 //
+ādyaṃ puruṣam īśānaṃ puruhūtaṃ puruṣṭutam | 1.0\*3:1 ||
 
-ṛtam ekākṣaraṃ brahma vyaktāvyaktaṃ sanātanam || 1.0x3-2 ||
+ṛtam ekākṣaraṃ brahma vyaktāvyaktaṃ sanātanam || 1.0\*3:2 ||
 
-asac ca sadasac caiva yad viśvaṃ sadasatparam | // 1.0x3-3 //
+asac ca sadasac caiva yad viśvaṃ sadasatparam | 1.0\*3:3 ||
 
-parāvarāṇāṃ sraṣṭāraṃ purāṇaṃ param avyayam | // 1.0x3-4 //
+parāvarāṇāṃ sraṣṭāraṃ purāṇaṃ param avyayam | 1.0\*3:4 ||
 
-maṅgalyaṃ maṅgalam viṣṇuṃ vareṇyam anaghaṃ śucim | // 1.0x3-5 //
+maṅgalyaṃ maṅgalam viṣṇuṃ vareṇyam anaghaṃ śucim | 1.0\*3:5 ||
 
-namaskṛtya hṛṣīkeśaṃ carācaraguruṃ harim || 1.0x3-6 ||
+namaskṛtya hṛṣīkeśaṃ carācaraguruṃ harim || 1.0\*3:6 ||
 
-naimiṣāraṇye kulapatiḥ śaunakas tu mahāmuniḥ | // 1.0x3-7 //
+naimiṣāraṇye kulapatiḥ śaunakas tu mahāmuniḥ | 1.0\*3:7 ||
 
-sautiṃ papraccha dharmātmā sarvaśāstraviśāradaḥ |[^3] // 1.0x3-8 //
+sautiṃ papraccha dharmātmā sarvaśāstraviśāradaḥ |[^3] 1.0\*3:8 ||
 
-jajñe bahujñaṃ param atyudāraṃ yaṃ dvīpamadhye sutam ātmayogāt | // 1.0x4-1 //
+jajñe bahujñaṃ param atyudāraṃ yaṃ dvīpamadhye sutam ātmayogāt | 1.0\*4:1 ||
 
-parāśarāt satyavatī maharṣiṃ tasmai namo 'jñānatamonudāya | // 1.0x4-2 //
+parāśarāt satyavatī maharṣiṃ tasmai namo 'jñānatamonudāya | 1.0\*4:2 ||
 
-yo gośataṃ kanakaśṛṅgamayaṃ dadāti viprāya vedaviduṣe bahuviśrutāya | // 1.0x5-1 //
+yo gośataṃ kanakaśṛṅgamayaṃ dadāti viprāya vedaviduṣe bahuviśrutāya | 1.0\*5:1 ||
 
-puṇyāṃ ca bhāratakathāṃ śṛṇuyāc ca tadvat tulyaṃ phalaṃ bhavati tasya ca tasya caiva | // 1.0x5-2 //
+puṇyāṃ ca bhāratakathāṃ śṛṇuyāc ca tadvat tulyaṃ phalaṃ bhavati tasya ca tasya caiva | 1.0\*5:2 ||
 
-śatāśvamedhasya yad atra puṇyaṃ catuḥsahasrasya śatakratoś ca | // 1.0x6-1 //
+śatāśvamedhasya yad atra puṇyaṃ catuḥsahasrasya śatakratoś ca | 1.0\*6:1 ||
 
-bhaved anantaṃ harivaṃśadānāt prakīrtitaṃ vyāsamaharṣiṇā ca | // 1.0x6-2 //
+bhaved anantaṃ harivaṃśadānāt prakīrtitaṃ vyāsamaharṣiṇā ca | 1.0\*6:2 ||
 
-yad vājapeyena tu rājasūyād dṛṣṭaṃ phalaṃ hastirathena cānyat | // 1.0x7-1 //
+yad vājapeyena tu rājasūyād dṛṣṭaṃ phalaṃ hastirathena cānyat | 1.0\*7:1 ||
 
-tal labhyate vyāsavacaḥ pramāṇaṃ gītaṃ ca vālmīkimaharṣiṇā ca | // 1.0x7-2 //
+tal labhyate vyāsavacaḥ pramāṇaṃ gītaṃ ca vālmīkimaharṣiṇā ca | 1.0\*7:2 ||
 
-dvaipāyanauṣṭhapuṭaniḥsṛtam aprameyaṃ puṇyaṃ pavitram atha pāpaharaṃ śivaṃ ca | // 1.0x8-1 //
+dvaipāyanauṣṭhapuṭaniḥsṛtam aprameyaṃ puṇyaṃ pavitram atha pāpaharaṃ śivaṃ ca | 1.0\*8:1 ||
 
-yo bhārataṃ samadhigacchati vācyamānaṃ kiṃ tasya puṣkarajalair abhiṣecanena | // 1.0x8-2 //
+yo bhārataṃ samadhigacchati vācyamānaṃ kiṃ tasya puṣkarajalair abhiṣecanena | 1.0\*8:2 ||
 
-yo harivaṃśaṃ lekhayati yathāvidhinā mahātapāḥ sapadi | // 1.0x9-1 //
+yo harivaṃśaṃ lekhayati yathāvidhinā mahātapāḥ sapadi | 1.0\*9:1 ||
 
-sa yāti hareḥ padakamalaṃ kamalaṃ madhupo yathā lubdhaḥ | // 1.0x9-2 //
+sa yāti hareḥ padakamalaṃ kamalaṃ madhupo yathā lubdhaḥ | 1.0\*9:2 ||
 
-yaṃ brahma vedāntavido vadanti paraṃ pradhānaṃ puruṣaṃ tathānye | // 1.0x10-1 //
+yaṃ brahma vedāntavido vadanti paraṃ pradhānaṃ puruṣaṃ tathānye | 1.0\*10:1 ||
 
-viśvād gateḥ kāraṇam īśvaraṃ sa tasmai namo vighnavināśanāya | // 1.0x10-2 //
+viśvād gateḥ kāraṇam īśvaraṃ sa tasmai namo vighnavināśanāya | 1.0\*10:2 ||
 
-saṃsāratāraṇaṃ viṣṇuṃ yogidhyeyam anuttamam | // 1.0x11 //
+saṃsāratāraṇaṃ viṣṇuṃ yogidhyeyam anuttamam | 1.0\*11 ||
 
-śṛṇoti harivaṃśaṃ yaḥ śraddhayā vaṃśavardhanam | // 1.0x12-1 //
+śṛṇoti harivaṃśaṃ yaḥ śraddhayā vaṃśavardhanam | 1.0\*12:1 ||
 
-pratyakṣaraṃ bhavet teṣāṃ kapilādānajaṃ phalam | // 1.0x12-2 //
+pratyakṣaraṃ bhavet teṣāṃ kapilādānajaṃ phalam | 1.0\*12:2 ||
 
-yo dadāti harivaṃśapustakaṃ brāhmaṇāya viduṣe sadakṣiṇam | // 1.0x13-1 //
+yo dadāti harivaṃśapustakaṃ brāhmaṇāya viduṣe sadakṣiṇam | 1.0\*13:1 ||
 
-so 'śvamedhaphalabhāg bhaven naraḥ satyam eva kathitaṃ maharṣiṇā | // 1.0x13-2 //
+so 'śvamedhaphalabhāg bhaven naraḥ satyam eva kathitaṃ maharṣiṇā | 1.0\*13:2 ||
 
-cakraṃ yasya bhujāgrahastalalitaṃ vidyutprabhaṃ rājate śaṅkho yasya virājate karatale saṃpūrṇacandraprabhaḥ | // 1.0x14-1 //
+cakraṃ yasya bhujāgrahastalalitaṃ vidyutprabhaṃ rājate śaṅkho yasya virājate karatale saṃpūrṇacandraprabhaḥ | 1.0\*14:1 ||
 
-mālā yasya sacampakā satilakā sāśokanīlotpalā sa tvāṃ pātu ṣadardhavikramagatis trilokyanātho hariḥ | // 1.0x14-2 //
+mālā yasya sacampakā satilakā sāśokanīlotpalā sa tvāṃ pātu ṣadardhavikramagatis trilokyanātho hariḥ | 1.0\*14:2 ||
 
-yo 'vidyādyair aśeṣair manasi vinihitaiḥ kleśasaṃjñais tridoṣair aspṛṣṭo nirguṇatvāt paramagururajaḥkarmabhis tatphalair vā | // 1.0x15-1 //
+yo 'vidyādyair aśeṣair manasi vinihitaiḥ kleśasaṃjñais tridoṣair aspṛṣṭo nirguṇatvāt paramagururajaḥkarmabhis tatphalair vā | 1.0\*15:1 ||
 
-sarvajñatvādiyukto niratiśayasukhaprāptihetur yatīnāṃ so 'nādir vāsudevaḥ śamayatu duritaṃ sarvajanmārjitaṃ vaḥ | // 1.0x15-2 //
+sarvajñatvādiyukto niratiśayasukhaprāptihetur yatīnāṃ so 'nādir vāsudevaḥ śamayatu duritaṃ sarvajanmārjitaṃ vaḥ | 1.0\*15:2 ||
 
-jitaṃ te puṇḍarīkākṣa namas te viśvabhāvana | // 1.0x16-1 //
+jitaṃ te puṇḍarīkākṣa namas te viśvabhāvana | 1.0\*16:1 ||
 
-namas te 'stu hṛṣīkeśa mahāpuruṣapūrvaja | // 1.0x16-2 //
+namas te 'stu hṛṣīkeśa mahāpuruṣapūrvaja | 1.0\*16:2 ||
 
-śuklāmbaradharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam | // 1.0x17-1 //
+śuklāmbaradharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam | 1.0\*17:1 ||
 
-prasannavadanaṃ dhyāyet sarvavighnopaśāntaye | // 1.0x17-2 //
+prasannavadanaṃ dhyāyet sarvavighnopaśāntaye | 1.0\*17:2 ||
 
-vāgīśādyāḥ sumanasaḥ sarvārthānām upakrame | // 1.0x18-1 //
+vāgīśādyāḥ sumanasaḥ sarvārthānām upakrame | 1.0\*18:1 ||
 
-yaṃ natvā kṛtakṛtyāḥ syus taṃ namāmi gajānanam | // 1.0x18-2 //
+yaṃ natvā kṛtakṛtyāḥ syus taṃ namāmi gajānanam | 1.0\*18:2 ||
 
-indirākucapāṭīra+ +paṅkasaṃkalitodaraḥ | // 1.0x19-1 //
+indirākucapāṭīra+ +paṅkasaṃkalitodaraḥ | 1.0\*19:1 ||
 
-dadyād amandam ānandam acirān no nṛkesarī | // 1.0x19-2 //
+dadyād amandam ānandam acirān no nṛkesarī | 1.0\*19:2 ||
 
-kālindījalakallola+ +kolāhalakutūhalī | // 1.0x19-3 //
+kālindījalakallola+ +kolāhalakutūhalī | 1.0\*19:3 ||
 
-asatkīrtanakāntāra+ +parivartanapāṃsulām | // 1.0x20-1 //
+asatkīrtanakāntāra+ +parivartanapāṃsulām | 1.0\*20:1 ||
 
-vācaṃ śaurikathālāpa+ +gaṅgayaiva punīmahe | // 1.0x20-2 //
+vācaṃ śaurikathālāpa+ +gaṅgayaiva punīmahe | 1.0\*20:2 ||
 
-indīvarakaḷaśyāmaṃ indirānandakandaḷam | // 1.0x21-1 //
+indīvarakaḷaśyāmaṃ indirānandakandaḷam | 1.0\*21:1 ||
 
-vandārujanamandāraṃ vande 'haṃ yadunandanam | // 1.0x21-2 //
+vandārujanamandāraṃ vande 'haṃ yadunandanam | 1.0\*21:2 ||
 
-vyāsaṃ vasiṣṭhanaptāraṃ śakteḥ putram akalmaṣam | // 1.0x22-1 //
+vyāsaṃ vasiṣṭhanaptāraṃ śakteḥ putram akalmaṣam | 1.0\*22:1 ||
 
-parāśarātmajaṃ vande śukatātaṃ taponidhim | // 1.0x22-2 //
+parāśarātmajaṃ vande śukatātaṃ taponidhim | 1.0\*22:2 ||
 
-vyāsāya viṣṇurūpāya vyāsarūpāya viṣṇave | // 1.0x22-3 //
+vyāsāya viṣṇurūpāya vyāsarūpāya viṣṇave | 1.0\*22:3 ||
 
-namo vai brahmanidhaye vāsiṣṭhāya namo namaḥ | // 1.0x22-4 //
+namo vai brahmanidhaye vāsiṣṭhāya namo namaḥ | 1.0\*22:4 ||
 
 śaunaka uvāca
 
@@ -172,11 +172,11 @@ yasya yasyānvaye ye ye tāṃs tān icchāmi veditum[^5]
 pūrvaṃ kathā samākhyātā vicitrā ca mahīpate |  
 teṣāṃ pūrvavisṛṣṭiṃ ca vicitrām ā prajāpateḥ //[^6] 1.13 //
 
-sarvam etad aśeṣeṇa kathayasva dvijottama |[^7] // 1.13x25 //
+sarvam etad aśeṣeṇa kathayasva dvijottama |[^7] 1.13\*25 ||
 
-yena vai śṛṇvatāṃ puṃsām aputratvaṃ praṇaśyati |[^8] // 1.13x26 //
+yena vai śṛṇvatāṃ puṃsām aputratvaṃ praṇaśyati |[^8] 1.13\*26 ||
 
-evaṃ saṃcodito rājā vyāsaśiṣyo mahāmune | // 1.13x27 //
+evaṃ saṃcodito rājā vyāsaśiṣyo mahāmune | 1.13\*27 ||
 
 sūta uvāca
 
@@ -270,7 +270,7 @@ kāmasya tu ratir bhāryā śamasya prītir aṅganā |
 nandā bhāryā ca harṣasya trayo lokāḥ pratiṣṭhitāḥ |  
 āpavasya prajāsargaṃ sṛjato hi prajāpateḥ //[^16] 1.36 //
 
-sṛjyamānāḥ prajā naiva vivardhante yadā tadā | // 1.36x34 //
+sṛjyamānāḥ prajā naiva vivardhante yadā tadā | 1.36\*34 ||
 
 dvidhā kṛtvātmano deham ardhena puruṣo 'bhavat  
 ardhena nārī tasyāṃ sa sasṛje vividhāḥ prajāḥ  
@@ -311,7 +311,7 @@ kāmyā nāma mahābāho kardamasya prajāpateḥ[^20]
 sutā sutapasā yuktā mahatī lokadhāriṇī |  
 kāmyāputrāś ca catvāraḥ samrāṭ kukṣir virāṭ prabhuḥ //[^21] 2.6 //
 
-priyavrataṃ samāsādya patiṃ sājanayat sutān | // 2.6x38 //
+priyavrataṃ samāsādya patiṃ sājanayat sutān | 2.6\*38 ||
 
 uttānapādaṃ jagrāha putram atriḥ prajāpatiḥ  
 uttānapādāc caturaḥ sūnṛtā suṣuve sutān // 2.7 //
@@ -407,7 +407,7 @@ daśa varṣasahasrāṇi samudrasalileśayāḥ // 2.33 //
 tapaś caratsu pṛthivīṃ pracetaḥsu mahīruhaḥ  
 arakṣyamāṇām āvavrur babhūvātha prajākṣayaḥ //[^25] 2.34 //
 
-pratyāhṛtāḥ prajāḥ sarvāś cākṣuṣasyāntare manoḥ | // 2.34x42 //
+pratyāhṛtāḥ prajāḥ sarvāś cākṣuṣasyāntare manoḥ | 2.34\*42 ||
 
 nāśakan māruto vātuṃ vṛtaṃ kham abhavad drumaiḥ  
 daśa varṣasahasrāṇi na śekuś ceṣṭituṃ prajāḥ // 2.35 //
@@ -440,7 +440,7 @@ agnināgnisamo bhūyaḥ prajāḥ saṃvardhayiṣyati // 2.43 //
 tataḥ somasya vacanāj jagṛhus te pracetasaḥ  
 saṃhṛtya kopaṃ vṛkṣebhyaḥ patnīṃ dharmeṇa māriṣām //[^28] 2.44 //
 
-māriṣāyāṃ tatas te vai manasā garbham ādadhuḥ | // 2.44x44 //
+māriṣāyāṃ tatas te vai manasā garbham ādadhuḥ | 2.44\*44 ||
 
 daśabhyas tu pracetobhyo māriṣāyāṃ prajāpatiḥ  
 dakṣo jajñe mahātejāḥ somasyāṃśena bhārata // 2.45 //
@@ -485,7 +485,7 @@ tapa eva garīyo 'bhūt prabhāvaś caiva kāraṇam // 2.55 //
 imāṃ hi sṛṣṭiṃ dakṣasya yo vidyāt sacarācaram  
 prajāvān āyur uttīrṇaḥ svargaloke mahīyate //[^31] 2.56 //
 
-divyān bhogān avāpnoti rambhādistrībhir āvṛtaḥ | // 2.56x47 //
+divyān bhogān avāpnoti rambhādistrībhir āvṛtaḥ | 2.56\*47 ||
 
 [^32]
 
@@ -502,7 +502,7 @@ yathā sasarja bhūtāni tathā śṛṇu mahīpate // 3.2 //
 manasā tv eva bhūtāni pūrvam evāsṛjat prabhuḥ  
 ṛṣīn devān sagandharvān asurān atha rākṣasān //[^33] 3.3 //
 
-yakṣabhūtapiśācāṃś ca vayaḥpaśumṛgāṃs tathā | // 3.3x48 //
+yakṣabhūtapiśācāṃś ca vayaḥpaśumṛgāṃs tathā | 3.3\*48 ||
 
 yadāsya yatamānasya na vyavardhanta vai prajāḥ[^34]  
 apadhyātā bhagavatā mahādevena dhīmatā |  
@@ -552,7 +552,7 @@ bāliśā bata yūyaṃ ye nāsyā jānīta vai bhuvaḥ[^35]
 pramāṇaṃ sraṣṭukāmā vai prajā prācetasātmajāḥ |  
 antar ūrdhvam adhaś caiva kathaṃ srakṣyatha vai prajāḥ //[^36] 3.16 //
 
-vāyor anaśanaṃ prāpya gatās te vai parābhavam | // 3.16x51 //
+vāyor anaśanaṃ prāpya gatās te vai parābhavam | 3.16\*51 ||
 
 te tu tadvacanaṃ śrutvā prayātā sarvatodiśam  
 adyāpi na nivartante samudrebhya ivāpagāḥ // 3.17 //
@@ -567,14 +567,14 @@ anyonyam ūcus te sarve samyag āha mahān ṛṣiḥ
 bhrātṝṇāṃ padavī caiva gantavyā nātra saṃśayaḥ  
 jñātvā pramāṇaṃ pṛthvyāś ca sukhaṃ srakṣyāmahe prajāḥ //[^37] 3.20 //
 
-ekāgrā svasthamanaso yathāvad anupūrvaśaḥ | // 3.20x52 //
+ekāgrā svasthamanaso yathāvad anupūrvaśaḥ | 3.20\*52 ||
 
 te 'pi tenaiva mārgeṇa prayātāḥ sarvatodiśam  
 adyāpi na nivartante samudrebhya ivāpagāḥ //[^38] 3.21 //
 
-naṣṭeṣu śabalāśveṣu dakṣa kruddho 'bravīd vacaḥ | // 3.21x53-1 //
+naṣṭeṣu śabalāśveṣu dakṣa kruddho 'bravīd vacaḥ | 3.21\*53:1 ||
 
-nāradaṃ nāśam ehīti garbhavāsaṃ vaseti ca | // 3.21x53-2 //
+nāradaṃ nāśam ehīti garbhavāsaṃ vaseti ca | 3.21\*53:2 ||
 
 tadāprabhṛti vai bhrātā bhrātur anveṣaṇe nṛpa  
 prayāto naśyati vibho tan na kāryaṃ vipaśyatā // 3.22 //
@@ -583,9 +583,9 @@ tāṃś cāpi naṣṭān vijñāya putrān dakṣaḥ prajāpatiḥ[^39]
 tadbhītyā nāradaṃ śaptvā kanyā evāsṛjat prabhuḥ |  
 ṣaṣṭiṃ dakṣo 'sṛjat kanyā vairaṇyām iti na śrutam //[^40] 3.23 //
 
-tās tadā pratijagrāha bhāryārthe kaśyapaḥ prabhuḥ | // 3.23x55-1 //
+tās tadā pratijagrāha bhāryārthe kaśyapaḥ prabhuḥ | 3.23\*55:1 ||
 
-somo dharmaś ca kauravya tathaivānye maharṣayaḥ | // 3.23x55-2 //
+somo dharmaś ca kauravya tathaivānye maharṣayaḥ | 3.23\*55:2 ||
 
 dadau sa daśa dharmāya kaśyapāya trayodaśa  
 saptaviṃśati somāya catasro 'riṣṭanemaye // 3.24 //
@@ -606,7 +606,7 @@ lambāyāś caiva ghoṣo 'tha nāgavīthī ca jāmijā // 3.28 //
 pṛthivīviṣayaṃ sarvam arundhatyāṃ vyajāyata  
 saṃkalpāyās tu sarvātmā jajñe saṃkalpa eva ca //[^41] 3.29 //
 
-nāgavīthyāś ca jāminyā vṛṣalambā vyajāyata | // 3.29x56 //
+nāgavīthyāś ca jāminyā vṛṣalambā vyajāyata | 3.29\*56 ||
 
 yā rājan somapatnyas tu dakṣaḥ prācetaso dadau  
 sarvā nakṣatranāmnyas tu jyotiṣe parikīrtitāḥ // 3.30 //
@@ -631,7 +631,7 @@ agniputraḥ kumāras tu śarastambe śriyā vṛtaḥ
 tasya śākho viśākhaś ca naigameṣaś ca pṛṣṭhajaḥ  
 apatyaṃ kṛttikānāṃ sa kārttikeya iti smṛtaḥ //[^42] 3.36 //
 
-skandaḥ sanatkumāraś ca sṛṣṭaḥ pādena tejasaḥ | // 3.36x57 //
+skandaḥ sanatkumāraś ca sṛṣṭaḥ pādena tejasaḥ | 3.36\*57 ||
 
 pratyūṣasya viduḥ putram ṛṣiṃ nāmnātha devalam  
 dvau putrau devalasyāpi kṣamāvantau manīṣiṇau // 3.37 //
@@ -648,9 +648,9 @@ bhūṣaṇānāṃ ca sarveṣāṃ kartā śilpavatāṃ varaḥ // 3.40 //
 yaḥ sarveṣāṃ vimānānī daivatānāṃ cakāra ha  
 mānuṣāś copajīvanti yasya śilpaṃ mahātmanaḥ //[^43] 3.41 //
 
-surabhiḥ kaśyapād rudrān ekādaśa vinirmame | // 3.41x58-1 //
+surabhiḥ kaśyapād rudrān ekādaśa vinirmame | 3.41\*58:1 ||
 
-mahādevaprasādena tapasā bhāvitā satī | // 3.41x58-2 //
+mahādevaprasādena tapasā bhāvitā satī | 3.41\*58:2 ||
 
 ajaikapād ahirbudhnyas tvaṣṭā rudraś ca vīryavān  
 tvaṣṭuś caivātmajaḥ śrīmān viśvarūpo mahāyaśāḥ // 3.42 //
@@ -658,24 +658,24 @@ tvaṣṭuś caivātmajaḥ śrīmān viśvarūpo mahāyaśāḥ // 3.42 //
 haraś ca bahurūpaś ca tryambakaś cāparājitaḥ  
 vṛṣākapiś ca śaṃbhuś ca kapardī raivatas tathā //[^44] 3.43 //
 
-mṛgavyādhaś ca sarpaś ca kapālī ca viśāṃ pate | // 3.43x59 //
+mṛgavyādhaś ca sarpaś ca kapālī ca viśāṃ pate | 3.43\*59 ||
 
 ekādaśaite kathitā rudrās tribhuvaneśvarāḥ  
 śataṃ caivaṃ samākhyātaṃ rudrāṇām amitaujasām //[^45] 3.44 //
 
-purāṇe bharataśreṣṭha yair vyāptāḥ sacarācarāḥ | // 3.44x60-1 //
+purāṇe bharataśreṣṭha yair vyāptāḥ sacarācarāḥ | 3.44\*60:1 ||
 
-lokā bharataśārdūla kaśyapasya nibodha me |[^46] // 3.44x60-2 //
+lokā bharataśārdūla kaśyapasya nibodha me |[^46] 3.44\*60:2 ||
 
-anyaiḥ satyavratā rājan yābhir lokatrayaṃ dhṛtam | // 3.44x61 //
+anyaiḥ satyavratā rājan yābhir lokatrayaṃ dhṛtam | 3.44\*61 ||
 
 aditir ditir danuś caiva ariṣṭā surasā tathā  
 surabhir vinatā caiva tāmrā krodhavaśā irā  
 kadrūr muniś ca lokeśa tāsv apatyāni me śṛṇu //[^47][^48] 3.45 //
 
-... khaṣā caiva trayodaśa | // 3.45x62-1 //
+... khaṣā caiva trayodaśa | 3.45\*62:1 ||
 
-kaśyapasya tu bhāryā vai ... |[^49] // 3.45x62-2 //
+kaśyapasya tu bhāryā vai ... |[^49] 3.45\*62:2 ||
 
 pūrvamanvantare śreṣṭhā dvādaśāsan surottamāḥ  
 tuṣitā nāma te 'nyonyam ūcur vaivasvate 'ntare // 3.46 //
@@ -689,7 +689,7 @@ manvantare prasūyāmas tan naḥ śreyo bhaviṣyati // 3.48 //
 evam uktvā tu te sarve cākṣuṣasyāntare manoḥ  
 mārīcāt kaśyapāj jātās te 'dityā dakṣakanyayā //[^50] 3.49 //
 
-pūrvajanmani sutapaḥ+ +pṛśnirūpe babhūvatuḥ | // 3.49x63 //
+pūrvajanmani sutapaḥ+ +pṛśnirūpe babhūvatuḥ | 3.49\*63 ||
 
 tatra viṣṇuś ca śakraś ca jajñāte punar eva hi  
 aryamā caiva dhātā ca tvaṣṭā pūṣā tathaiva ca // 3.50 //
@@ -703,7 +703,7 @@ vaivasvate 'ntare te vai ādityā dvādaśa smṛtāḥ // 3.52 //
 saptaviṃśat tu yāḥ proktāḥ somapatnyo 'tha suvratāḥ  
 tāsām apatyāny abhavan dīptāny amitatejasām //[^51] 3.53 //
 
-tārāgaṇāḥ samastā ye gagane ye cakāsati | // 3.53x64 //
+tārāgaṇāḥ samastā ye gagane ye cakāsati | 3.53\*64 ||
 
 ariṣṭanemeḥ patnīnām apatyānīha ṣoḍaśa  
 bahuputrasya viduṣaś catasro vidyutaḥ smṛtāḥ  
@@ -724,13 +724,13 @@ kaśyapasyātmajāv etau sarvebhyaḥ pūrvajau matau |
 hiraṇyakaśipuś caiva hiraṇyākṣaś ca bhārata  
 siṃhikā cābhavat kanyā vipracitteḥ parigrahaḥ //[^54] 3.58 //
 
-saiṃhikeyā iti khyātās tasyāḥ putrā mahābalāḥ |[^55] // 3.58x67 //
+saiṃhikeyā iti khyātās tasyāḥ putrā mahābalāḥ |[^55] 3.58\*67 ||
 
-gaṇas teṣāṃ tu rājendra daśasāhasra ucyate |[^56] // 3.58x68 //
+gaṇas teṣāṃ tu rājendra daśasāhasra ucyate |[^56] 3.58\*68 ||
 
-teṣāṃ putrāś ca pautrāś ca śataśo 'tha sahasraśaḥ | // 3.58x69-1 //
+teṣāṃ putrāś ca pautrāś ca śataśo 'tha sahasraśaḥ | 3.58\*69:1 ||
 
-asaṃkhyātā mahābāho hiraṇyakaśipoḥ śṛṇu | // 3.58x69-2 //
+asaṃkhyātā mahābāho hiraṇyakaśipoḥ śṛṇu | 3.58\*69:2 ||
 
 hiraṇyakaśipoḥ putrāś catvāraḥ prathitaujasaḥ  
 anuhrādaś ca hrādaś ca prahrādaś caiva vīryavān // 3.59 //
@@ -752,9 +752,9 @@ bāṇas teṣām atibalo jyeṣṭhaḥ paśupateḥ priyaḥ // 3.62 //
 purākalpe hi bāṇena prasādyomāpatiṃ prabhum  
 pārśvato me vihāraḥ syād ity evaṃ yācito varaḥ //[^60] 3.63 //
 
-bāṇasya cendradamano lohityām udapadyata | // 3.63x73-1 //
+bāṇasya cendradamano lohityām udapadyata | 3.63\*73:1 ||
 
-gaṇas teṣāṃ tu rājendra śatasāhasrasaṃmitaḥ | // 3.63x73-2 //
+gaṇas teṣāṃ tu rājendra śatasāhasrasaṃmitaḥ | 3.63\*73:2 ||
 
 hiraṇāksasutāḥ pañca vidvāṃsaḥ sumahābalāḥ  
 jharjharaḥ śakuniś caiva bhūtasaṃtāpanas tathā  
@@ -777,26 +777,26 @@ ekacakro mahābāhus tārakaś ca mahābalaḥ // 3.68 //
 vaiśvānaraḥ pulomā ca vidrāvaṇamahāśirau  
 svarbhānur vṛṣaparvā ca vipracittiś ca vīryavān //[^63] 3.69 //
 
-sūkṣmaś caiva nicandraś ca ūrṇanabho mahāhiriḥ | // 3.69x76-1 //
+sūkṣmaś caiva nicandraś ca ūrṇanabho mahāhiriḥ | 3.69\*76:1 ||
 
-asilomā sukeśī ca śaṭhaś ca balako madaḥ | // 3.69x76-2 //
+asilomā sukeśī ca śaṭhaś ca balako madaḥ | 3.69\*76:2 ||
 
-tathā gaganamūrdhā ca kumbhanābho mahāsuraḥ | // 3.69x76-3 //
+tathā gaganamūrdhā ca kumbhanābho mahāsuraḥ | 3.69\*76:3 ||
 
-pramado mayaḥ kupatho hayagrīvaś ca vīryavān || 3.69x76-4 ||
+pramado mayaḥ kupatho hayagrīvaś ca vīryavān || 3.69\*76:4 ||
 
-vaisṛpaḥ savirūpākṣaḥ supatho 'tha harāharau | // 3.69x76-5 //
+vaisṛpaḥ savirūpākṣaḥ supatho 'tha harāharau | 3.69\*76:5 ||
 
-hiraṇyakaśipuś caiva śatamāyaś ca śambaraḥ | // 3.69x76-6 //
+hiraṇyakaśipuś caiva śatamāyaś ca śambaraḥ | 3.69\*76:6 ||
 
-śarabhaḥ śalabhaś caiva vipracittiś ca vīryavān | // 3.69x76-7 //
+śarabhaḥ śalabhaś caiva vipracittiś ca vīryavān | 3.69\*76:7 ||
 
 sarva ete danoḥ putrāḥ kaśyapād abhijajñire  
 vipracittipradhānās te dānavāḥ sumahābalāḥ //[^64] 3.70 //
 
-eteṣāṃ yad apatyaṃ tu tan na śakyaṃ narādhipa | // 3.70x77-1 //
+eteṣāṃ yad apatyaṃ tu tan na śakyaṃ narādhipa | 3.70\*77:1 ||
 
-prasaṃkhyātuṃ mahīpāla putrapautram anantakam | // 3.70x77-2 //
+prasaṃkhyātuṃ mahīpāla putrapautram anantakam | 3.70\*77:2 ||
 
 svarbhānos tu prabhā kanyā pulomnas tu śacī sutā  
 upadānavī hayaśirāḥ śarmiṣṭhā vārṣaparvaṇī //[^65] 3.71 //
@@ -812,9 +812,9 @@ paulomāḥ kālakeyāś ca dānavās te mahābalāḥ
 avadhyā devatānāṃ hi hiraṇyapuravāsinaḥ  
 pitāmahaprasādena ye hatāḥ savyasācinā //[^67] 3.74 //
 
-prabhāyā nahuṣaḥ putro jayantaś ca sacīsutaḥ | // 3.74x79-1 //
+prabhāyā nahuṣaḥ putro jayantaś ca sacīsutaḥ | 3.74\*79:1 ||
 
-pūruṃ jajñe 'tha śarmiṣṭhā duḥṣantam upadānavī | // 3.74x79-2 //
+pūruṃ jajñe 'tha śarmiṣṭhā duḥṣantam upadānavī | 3.74\*79:2 ||
 
 tato 'pare mahāvīryā dānavā atidāruṇāḥ  
 siṃhikāyām athotpannā vipracitteḥ sutās tathā // 3.75 //
@@ -839,11 +839,11 @@ teṣāṃ putrāś ca pautrāś ca śataśo 'tha sahasraśaḥ // 3.79 //
 saṃhrādasya tu daityasya nivātakavacāḥ kule  
 samutpannāḥ sumahatā tapasā bhāvitātmanaḥ //[^70] 3.80 //
 
-catasraḥ koṭayas tāś ca maṇimatyāṃ nivāsinaḥ | // 3.80x82-1 //
+catasraḥ koṭayas tāś ca maṇimatyāṃ nivāsinaḥ | 3.80\*82:1 ||
 
-te 'py avadhyās tu devānām arjunena vipātitāḥ |[^71] // 3.80x82-2 //
+te 'py avadhyās tu devānām arjunena vipātitāḥ |[^71] 3.80\*82:2 ||
 
-anekamāyākuśalā dhanurvedasya pāragāḥ | // 3.80x83 //
+anekamāyākuśalā dhanurvedasya pāragāḥ | 3.80\*83 ||
 
 ṣaṭ sutāḥ sumahāsattvās tāmrāyāḥ parikīrtitāḥ  
 kākī śyenī ca bhāsī ca sugrīvī śucigṛdhrike // 3.81 //
@@ -916,7 +916,7 @@ bhaviṣyati sutas te 'yaṃ yady enaṃ dhārayiṣyasi // 3.101 //
 tathety abhihito bhartā tayā devyā mahātapāḥ  
 dhārayām āsa garbhaṃ tu śuciḥ sā vasudhādhipa //[^75] 3.102 //
 
-nityaṃ triṣavaṇaṃ snātā kṛcchracāndrāyaṇe ratā | // 3.102x87 //
+nityaṃ triṣavaṇaṃ snātā kṛcchracāndrāyaṇe ratā | 3.102\*87 ||
 
 tato 'bhyupagamād dityāṃ garbham ādhāya kaśyapaḥ  
 rocayan vai gaṇaśreṣṭhaṃ devānām amitaujasām // 3.103 //
@@ -924,25 +924,25 @@ rocayan vai gaṇaśreṣṭhaṃ devānām amitaujasām // 3.103 //
 tejaḥ saṃbhṛtya durdharṣam avadhyam amaraiḥ sadā  
 jagāma partavāyaiva tapase saṃśitavrataḥ //[^76] 3.104 //
 
-dadhāra sā ca taṃ garbhaṃ samyak sā ca samanvitā || 3.104x88-1 ||
+dadhāra sā ca taṃ garbhaṃ samyak sā ca samanvitā || 3.104\*88:1 ||
 
-garbham ātmavadhārthāya jñātvā taṃ maghavān api |[^77] // 3.104x88-2 //
+garbham ātmavadhārthāya jñātvā taṃ maghavān api |[^77] 3.104\*88:2 ||
 
-gate tu kāśyape tāta varadaḥ pākaśāsanaḥ |[^78] // 3.104x89 //
+gate tu kāśyape tāta varadaḥ pākaśāsanaḥ |[^78] 3.104\*89 ||
 
-tasyāś caivāntaraprepsur vavande caraṇau diteḥ | // 3.104x90-1 //
+tasyāś caivāntaraprepsur vavande caraṇau diteḥ | 3.104\*90:1 ||
 
-śuśrūṣayāmy ahaṃ devi pādau te niyatavrate | // 3.104x90-2 //
+śuśrūṣayāmy ahaṃ devi pādau te niyatavrate | 3.104\*90:2 ||
 
-evamuktā tu sā devī śakreṇāmitatejasā | // 3.104x90-3 //
+evamuktā tu sā devī śakreṇāmitatejasā | 3.104\*90:3 ||
 
-uvāca vacanaṃ devī śakraṃ śatrunibarhaṇam || 3.104x90-4 ||
+uvāca vacanaṃ devī śakraṃ śatrunibarhaṇam || 3.104\*90:4 ||
 
-śuśrūṣaya mahābhāga niyatātmā mahādyute | // 3.104x90-5 //
+śuśrūṣaya mahābhāga niyatātmā mahādyute | 3.104\*90:5 ||
 
-tataḥ paśyasi saṃjātaṃ bhrātaraṃdīptatejasam || 3.104x90-6 ||
+tataḥ paśyasi saṃjātaṃ bhrātaraṃdīptatejasam || 3.104\*90:6 ||
 
-tac chrutvā vacanaṃ devyāḥ śuśrūṣanaparāyaṇaḥ | // 3.104x90-7 //
+tac chrutvā vacanaṃ devyāḥ śuśrūṣanaparāyaṇaḥ | 3.104\*90:7 ||
 
 tasyāś caivāntaraprepsur abhavat pākaśāsanaḥ  
 ūne varṣaśate cāsyā dadarśāntaram acyutaḥ // 3.105 //
@@ -1019,16 +1019,16 @@ vaivasvataṃ pitṝṇāṃ ca yamaṃ rājye 'bhyaṣecayat[^85]
 mātṝṇāṃ ca vratānāṃ ca mantrāṇāṃ ca tathā gavām |  
 yakṣāṇāṃ rākṣasānāṃ ca pārthivānāṃ tathaiva ca //[^86] 4.5 //
 
-nārāyaṇaṃ tu sādhyānāṃ rudrāṇāṃ vṛṣabhadhvajam | // 4.5x97-1 //
+nārāyaṇaṃ tu sādhyānāṃ rudrāṇāṃ vṛṣabhadhvajam | 4.5\*97:1 ||
 
-vipracittiṃ tu rājānaṃ dānavānām athādiśat | // 4.5x97-2 //
+vipracittiṃ tu rājānaṃ dānavānām athādiśat | 4.5\*97:2 ||
 
 sarvabhūtapiśācānām girīśaṃ śūlapāṇinam  
 śailānāṃ himavantaṃ ca nadīnām atha sāgaram //[^87] 4.6 //
 
-gandhānāṃ marutāṃ caiva bhūtānām aśarīriṇām | // 4.6x98-1 //
+gandhānāṃ marutāṃ caiva bhūtānām aśarīriṇām | 4.6\*98:1 ||
 
-śabdākāśavatāṃ caiva vāyuṃ ca balināṃ varam | // 4.6x98-2 //
+śabdākāśavatāṃ caiva vāyuṃ ca balināṃ varam | 4.6\*98:2 ||
 
 gandharvāṇām adhipatiṃ cakre citrarathaṃ prabhuḥ  
 nāgānāṃ vāsukiṃ cakre sarpāṇām atha takṣakam // 4.7 //
@@ -1039,23 +1039,23 @@ uccaiḥśravasam aśvānāṃ garuḍaṃ caiva pakṣiṇām // 4.8 //
 mṛgāṇām atha śārdūlaṃ govṛṣaṃ tu gavām api  
 vanaspatīnāṃ rājānaṃ plakṣam evābhyaṣecayat //[^88] 4.9 //
 
-sāgarāṇāṃ nadīnāṃ ca meghānāṃ varṣaṇasya ca | // 4.9x99-1 //
+sāgarāṇāṃ nadīnāṃ ca meghānāṃ varṣaṇasya ca | 4.9\*99:1 ||
 
-ādityānāṃ adhipatiṃ parjanyam abhiṣiktavān || 4.9x99-2 ||
+ādityānāṃ adhipatiṃ parjanyam abhiṣiktavān || 4.9\*99:2 ||
 
-sarveṣāṃ daṃṣṭriṇāṃ śeṣaṃ rājānam abhyaṣecayat | // 4.9x99-3 //
+sarveṣāṃ daṃṣṭriṇāṃ śeṣaṃ rājānam abhyaṣecayat | 4.9\*99:3 ||
 
-sarīsṛpāṇāṃ sarpāṇāṃ rājānaṃ caiva takṣakam |[^89] // 4.9x99-4 //
+sarīsṛpāṇāṃ sarpāṇāṃ rājānaṃ caiva takṣakam |[^89] 4.9\*99:4 ||
 
-sarvāpsarogaṇānāṃ ca kāmadevaḥ kṛtaḥ prabhuḥ || 4.9x100-1 ||
+sarvāpsarogaṇānāṃ ca kāmadevaḥ kṛtaḥ prabhuḥ || 4.9\*100:1 ||
 
-ṛtūnām atha māsānāṃ divasānāṃ tathaiva ca | // 4.9x100-2 //
+ṛtūnām atha māsānāṃ divasānāṃ tathaiva ca | 4.9\*100:2 ||
 
-pakṣāṇāṃ ca kṣapāṇāṃ ca muhūrtatithiparvaṇām || 4.9x100-3 ||
+pakṣāṇāṃ ca kṣapāṇāṃ ca muhūrtatithiparvaṇām || 4.9\*100:3 ||
 
-kalākāṣṭhāpramāṇānāṃ gaterayanayos tathā | // 4.9x100-4 //
+kalākāṣṭhāpramāṇānāṃ gaterayanayos tathā | 4.9\*100:4 ||
 
-gaṇitasyātha yogasya cakre saṃvatsaraṃ prabhum | // 4.9x100-5 //
+gaṇitasyātha yogasya cakre saṃvatsaraṃ prabhum | 4.9\*100:5 ||
 
 evaṃ vibhajya rājyāni krameṇa sa pitāmahaḥ  
 diśāṃ pālān atha tataḥ sthāpayāmāsa bhārata // 4.10 //
@@ -1087,7 +1087,7 @@ tasya vistaram ākhyāsye manor vaivasvatasya ha
 tavānukūlyād rājendra yadi śuśrūṣase 'nagha  
 mahadd hy etad adhiṣṭhānaṃ purāṇe pariniṣṭhitam //[^91] 4.18 //
 
-puṇyaṃ yaśasyam āyuṣyaṃ svargavāsakaraṃ śubham | // 4.18x102 //
+puṇyaṃ yaśasyam āyuṣyaṃ svargavāsakaraṃ śubham | 4.18\*102 ||
 
 janamejaya uvāca
 
@@ -1097,9 +1097,9 @@ yathā mahātmanā tena dugdhā ceyaṃ vasuṃdharā // 4.19 //
 yathā ca pitṛbhir dugdhā yathā devair yatha rṣibhiḥ  
 yathā daityaiś ca nāgaiś ca yathā yakṣair yathā drumaiḥ //[^92] 4.20 //
 
-yathā śailaiḥ piśācaiś ca gandharvaiś ca dvijottamaiḥ | // 4.20x103-1 //
+yathā śailaiḥ piśācaiś ca gandharvaiś ca dvijottamaiḥ | 4.20\*103:1 ||
 
-rākṣasaiś ca mahāsattvair yathā dugdhā vasuṃdharā | // 4.20x103-2 //
+rākṣasaiś ca mahāsattvair yathā dugdhā vasuṃdharā | 4.20\*103:2 ||
 
 teṣāṃ pātraviśeṣāṃś ca vaiśaṃpāyana kīrtaya  
 vatsān kṣīraviśeṣāṃś ca sarvam evānupūrvaśaḥ // 4.21 //
@@ -1201,7 +1201,7 @@ araṇīm iva saṃrabdhā mamanthus te maharṣayaḥ // 5.20 //
 pṛthus tasmāt samuttasthau karāj jvalanasaṃnibhaḥ  
 dīpyamānaḥ svavapuṣā sākṣād agnir iva jvalan //[^97] 5.21 //
 
-sa dhanvī kavacī jātaḥ pṛthur eva mahātapāḥ | // 5.21x107 //
+sa dhanvī kavacī jātaḥ pṛthur eva mahātapāḥ | 5.21\*107 ||
 
 ādyam ājagavaṃ nāma dhanur gṛhya mahāravam  
 śarāṃś ca divyān rakṣārthaṃ kavacaṃ ca mahāprabham // 5.22 //
@@ -1252,23 +1252,23 @@ stotraṃ yenāsya kuryāva rājñas tejasvino dvijāḥ // 5.36 //
 
 ṛṣayaḥ
 
-kariṣyate tu yat karma cakravartī mahābalaḥ | // 5.36x108-1 //
+kariṣyate tu yat karma cakravartī mahābalaḥ | 5.36\*108:1 ||
 
-guṇā bhaviṣyā ye cāsya tair ayaṃ stūyatāṃ nṛpaḥ | // 5.36x108-2 //
+guṇā bhaviṣyā ye cāsya tair ayaṃ stūyatāṃ nṛpaḥ | 5.36\*108:2 ||
 
 ṛṣibhis tau niyuktau tu bhaviṣyaiḥ stūyatām iti[^99]  
 tau stutiṃ cakratur yuktaṃ sūtamāgadhakau nṛpa |  
 yāni karmāṇi kṛtavān pṛthuḥ paścān mahābalaḥ //[^100] 5.37 //
 
-satyavāgdānaśīlo 'yaṃ satyasaṃdho nareśvaraḥ | // 5.37x110-1 //
+satyavāgdānaśīlo 'yaṃ satyasaṃdho nareśvaraḥ | 5.37\*110:1 ||
 
-śrīmāñ jaitraḥ kṣamāśīlo vikrānto duṣṭaśāsanaḥ || 5.37x110-2 ||
+śrīmāñ jaitraḥ kṣamāśīlo vikrānto duṣṭaśāsanaḥ || 5.37\*110:2 ||
 
-dharmajñaś ca kṛtajñaś ca dayāvān priyabhāṣakaḥ | // 5.37x110-3 //
+dharmajñaś ca kṛtajñaś ca dayāvān priyabhāṣakaḥ | 5.37\*110:3 ||
 
-mānyamānayitā yajvā brahmaṇyaḥ sādhuvatsalaḥ | // 5.37x110-4 //
+mānyamānayitā yajvā brahmaṇyaḥ sādhuvatsalaḥ | 5.37\*110:4 ||
 
-samaḥ śatrau ca mitre ca vyavahārasthito nṛpaḥ | // 5.37x110-5 //
+samaḥ śatrau ca mitre ca vyavahārasthito nṛpaḥ | 5.37\*110:5 ||
 
 tadāprabhṛti trailokye staveṣu janamejaya  
 āśīrvādāḥ prayujyante sūtamāgadhabandibhiḥ // 5.38 //
@@ -1279,21 +1279,21 @@ anūpadeśaṃ sūtāya magadhaṃ māgadhāya ca // 5.39 //
 taṃ dṛṣṭvā paramaprītāḥ prajāḥ prāhur maharṣayaḥ  
 vṛttīnām eṣa vo dātā bhaviṣyati janeśvaraḥ //[^101] 5.40 //
 
-taṃ prajāḥ pṛthivīnātham upatasthuḥ kṣudhārditāḥ | // 5.40x111-1 //
+taṃ prajāḥ pṛthivīnātham upatasthuḥ kṣudhārditāḥ | 5.40\*111:1 ||
 
-oṣadhīṣu pranaṣṭāsu tasmin kāle hy arājake || 5.40x111-2 ||
+oṣadhīṣu pranaṣṭāsu tasmin kāle hy arājake || 5.40\*111:2 ||
 
-tam ūcus tena tāḥ pṛṣṭās tatrāgamanakāraṇam | // 5.40x111-3 //
+tam ūcus tena tāḥ pṛṣṭās tatrāgamanakāraṇam | 5.40\*111:3 ||
 
 prajā ūcuḥ
 
-arājake naraśreṣṭha dharitryā sakalauṣadhīḥ | // 5.40x111-4 //
+arājake naraśreṣṭha dharitryā sakalauṣadhīḥ | 5.40\*111:4 ||
 
-grastās tataḥ kṣayaṃ yānti prajāḥ sarvāḥ prajeśvara || 5.40x111-5 ||
+grastās tataḥ kṣayaṃ yānti prajāḥ sarvāḥ prajeśvara || 5.40\*111:5 ||
 
-tvaṃ no vṛttiprado dhātrā prajāpālo nirūpitaḥ | // 5.40x111-6 //
+tvaṃ no vṛttiprado dhātrā prajāpālo nirūpitaḥ | 5.40\*111:6 ||
 
-dehi naḥ kṣutparītānāṃ prajānāṃ jīvanauṣahīḥ | // 5.40x111-7 //
+dehi naḥ kṣutparītānāṃ prajānāṃ jīvanauṣahīḥ | 5.40\*111:7 ||
 
 tato vainyaṃ mahārāja prajāḥ samabhidudruvuḥ  
 tvaṃ no vṛttiṃ vidhatsveti maharṣivacanāt tadā // 5.41 //
@@ -1333,9 +1333,9 @@ annabhūtā bhaviṣyāmi yaccha kopaṃ mahādyute // 5.51 //
 
 pṛthuḥ
 
-ātmayogabalenemā dhārayiṣyāmy ahaṃ prajāḥ || 5.51x113-1 ||
+ātmayogabalenemā dhārayiṣyāmy ahaṃ prajāḥ || 5.51\*113:1 ||
 
-tataḥ praṇamya vasudhā taṃ bhūyaḥ prāha pārthivam | // 5.51x113-2 //
+tataḥ praṇamya vasudhā taṃ bhūyaḥ prāha pārthivam | 5.51\*113:2 ||
 
 avadhyāś ca striyaḥ prāhus tiryagyonigateṣv api  
 sattveṣu pṛthivīpāla na dharmaṃ tyaktum arhasi // 5.52 //
@@ -1354,9 +1354,9 @@ bahūn vai prāṇino loke bhavet tasyeha pātakam // 6.1 //
 sukham edhanti bahavo yasmiṃs tu nihate śubhe  
 tasmin hate nāsti bhadre pātakaṃ nopapātakam //[^106] 6.2 //
 
-ekasmin yatra nidhanaṃ prāpite duṣṭakāriṇi | // 6.2x115-1 //
+ekasmin yatra nidhanaṃ prāpite duṣṭakāriṇi | 6.2\*115:1 ||
 
-bahūnāṃ bhavati kṣemaṃ tatra puṇyaprado vadhaḥ | // 6.2x115-2 //
+bahūnāṃ bhavati kṣemaṃ tatra puṇyaprado vadhaḥ | 6.2\*115:2 ||
 
 so 'haṃ prajānimittaṃ tvāṃ haniṣyāmi vasuṃdhare  
 yadi me vacanaṃ nādya kariṣyasi jagaddhitam // 6.3 //
@@ -1383,13 +1383,13 @@ vaiśaṃpāyana uvāca
 tata utsārayāmāsa śilāḥ śatasahasraśaḥ  
 dhanuṣkoṭyā tadā vainyas tena śailā vivardhitāḥ //[^107] 6.9 //
 
-pṛthur vainyas tadā rājā mahīṃ cakre samāṃ tataḥ | // 6.9x116-1 //
+pṛthur vainyas tadā rājā mahīṃ cakre samāṃ tataḥ | 6.9\*116:1 ||
 
-manvantareṣv atīteṣu viṣam āsīd vasuṃdharā || 6.9x116-2 ||
+manvantareṣv atīteṣu viṣam āsīd vasuṃdharā || 6.9\*116:2 ||
 
-svabhāvenābhavaṃs tasyā samāni viṣamāṇi ca | // 6.9x116-3 //
+svabhāvenābhavaṃs tasyā samāni viṣamāṇi ca | 6.9\*116:3 ||
 
-cākṣuṣasyāntare pūrvam āsīd evaṃ tadā kila | // 6.9x116-4 //
+cākṣuṣasyāntare pūrvam āsīd evaṃ tadā kila | 6.9\*116:4 ||
 
 na hi pūrvavisarge vai viṣame pṛthivītale  
 pravibhāgaḥ purāṇāṃ vā grāmāṇāṃ vā tadābhavat // 6.10 //
@@ -1481,7 +1481,7 @@ pātraṃ tu śailam evāsīt tena śailāḥ pratiṣṭhitāḥ // 6.36 //
 dugdheyaṃ vṛkṣavīrudbhiḥ śrūyate ca vasuṃdharā  
 pālāśaṃ pātram ādāya cchinnadagdhaprarohaṇam //[^112] 6.37 //
 
-sarvakāmadughā dogdhrī pṛthivī janamejaya | // 6.37x121 //
+sarvakāmadughā dogdhrī pṛthivī janamejaya | 6.37\*121 ||
 
 seyaṃ dhātrī vidhātrī ca pāvanī ca vasuṃdharā  
 carācarasya sarvasya pratiṣṭhā yonir eva ca  
@@ -1490,7 +1490,7 @@ sarvakāmadughā dogdhrī sarvasasyaprarohiṇī // 6.38 //
 āsīd iyaṃ samudrāntā medinīti pariśrutā  
 madhukaiṭabhayoḥ kṛtsnā medasābhipariplutā //[^113] 6.39 //
 
-teneyaṃ medinī devī procyate brahmavādibhiḥ | // 6.39x122 //
+teneyaṃ medinī devī procyate brahmavādibhiḥ | 6.39\*122 ||
 
 tato 'bhyupagamād rājñaḥ pṛthor vainyasya bhārata  
 duhitṛtvam anuprāptā devī pṛthvīti cocyate // 6.40 //
@@ -1522,15 +1522,15 @@ pṛthur eva namaskāryaḥ śreyaḥ param abhīpsubhiḥ // 6.48 //
 ete vatsaviśeṣāś ca dogdhāraḥ kṣīram eva ca  
 pātrāṇi ca mayoktāni kiṃ bhūyo varṇayāmi te //[^114] 6.49 //
 
-ya idaṃ śṛṇuyān nityaṃ pṛthoś caritam āditaḥ | // 6.49x123-1 //
+ya idaṃ śṛṇuyān nityaṃ pṛthoś caritam āditaḥ | 6.49\*123:1 ||
 
-putrapautrasamāyukto modate suciraṃ bhuvi |[^115] // 6.49x123-2 //
+putrapautrasamāyukto modate suciraṃ bhuvi |[^115] 6.49\*123:2 ||
 
-uktāni bharataśreṣṭha vainyasyeha mahātmanaḥ | // 6.49x124-1 //
+uktāni bharataśreṣṭha vainyasyeha mahātmanaḥ | 6.49\*124:1 ||
 
-kim anyad bharataśreṣṭha pṛcchasi tvaṃ nareśvara |[^116] // 6.49x124-2 //
+kim anyad bharataśreṣṭha pṛcchasi tvaṃ nareśvara |[^116] 6.49\*124:2 ||
 
-yaḥ śṛṇoti sadā bhaktyā sa svargī nātra saṃśayaḥ | // 6.49x125 //
+yaḥ śṛṇoti sadā bhaktyā sa svargī nātra saṃśayaḥ | 6.49\*125 ||
 
 [^117]
 
@@ -1551,11 +1551,11 @@ svāyaṃbhuvo manus tāta manuḥ svārociṣas tathā
 auttamas tāmasaś caiva raivataś cākṣuṣas tathā  
 vaivasvataś ca kauravya sāṃprato manur ucyate //[^118] 7.4 //
 
-uttamākhyas tāmasaś cā+ +bhūtāṃ raivatacakṣuṣau |[^119] // 7.4cdx126 //
+uttamākhyas tāmasaś cā+ +bhūtāṃ raivatacakṣuṣau |[^119] 7.4cd\*126 ||
 
-aṣṭamo dakṣasāvarṇir dharmasāvarṇir eva ca | // 7.4x127-1 //
+aṣṭamo dakṣasāvarṇir dharmasāvarṇir eva ca | 7.4\*127:1 ||
 
-rudraputras tu sāvarṇir bhavitaikādaśo manuḥ | // 7.4x127-2 //
+rudraputras tu sāvarṇir bhavitaikādaśo manuḥ | 7.4\*127:2 ||
 
 sāvarṇiś ca manus tāta bhautyo raucyas tathaiva ca[^120]  
 raivato brahmasāvarṇiḥ sūryasāvarṇir eva ca |  
@@ -1608,7 +1608,7 @@ kapīvān akapīvāṃś ca tatra saptarṣayo nṛpa // 7.18 //
 purāṇe kīrtitās tāta putrāḥ pautrāś ca bhārata  
 satyā devagaṇāś caiva tāmasasyāntare manoḥ //[^121] 7.19 //
 
-putrāṃś caiva pravakṣyāmi tāmasasya manor nṛpa | // 7.19x129 //
+putrāṃś caiva pravakṣyāmi tāmasasya manor nṛpa | 7.19\*129 ||
 
 dyutis tapasyaḥ sutapās tapomūlas tapodhanaḥ  
 taporatir akalmāṣas tanvī dhanvī paramṭapaḥ // 7.20 //
@@ -1642,7 +1642,7 @@ lekhāś ca nāma rājendra pañca devagaṇāḥ smṛtāḥ // 7.28 //
 nāḍvaleyā mahārāja daśa putrāś ca viśrutāḥ  
 uruprabhṛtayo rājan ṣaṣṭhaṃ manvantaraṃ smṛtam //[^122] 7.29 //
 
-ṣaṣṭaṃ manvantaraṃ proktaṃ saptamaṃ tu nibodha me | // 7.29x130 //
+ṣaṣṭaṃ manvantaraṃ proktaṃ saptamaṃ tu nibodha me | 7.29\*130 ||
 
 atrir vasiṣṭho bhagavān kaśyapaś ca mahān ṛṣiḥ  
 gautamo 'tha bharadvājo viśvāmitras tathaiva ca // 7.30 //
@@ -1656,7 +1656,7 @@ sādhyā rudrāś ca viśve ca vasavo marutas tathā
 manor vaivasvatasyaite vartante sāṃprate 'ntare  
 ikṣvākupramukhāś caiva daśa putrā mahātmanaḥ //[^123] 7.33 //
 
-manoḥ samabhavad rājan dikṣu sarvāsu bhārata | // 7.33x131 //
+manoḥ samabhavad rājan dikṣu sarvāsu bhārata | 7.33\*131 ||
 
 eteṣāṃ kīrtitānāṃ tu maharṣīṇāṃ mahaujasām  
 rājan putrāś ca pautrāś ca dikṣu sarvāsu bhārata // 7.34 //
@@ -1694,57 +1694,57 @@ gotamasyātmajaś caiva śaradvān nāma gautamaḥ
 kauśiko gālavaś caiva ruruḥ kāśyapa eva ca  
 ete sapta mahātmāno bhaviṣyā munisattamāḥ //[^124] 7.44 //
 
-devatānāṃ guṇās tatra trayaḥ proktāḥ svayaṃbhuvā | // 7.44x132-1 //
+devatānāṃ guṇās tatra trayaḥ proktāḥ svayaṃbhuvā | 7.44\*132:1 ||
 
-mārīcasyaiva te putrāḥ kaśyapasya mahātmanaḥ |[^125] // 7.44x132-2 //
+mārīcasyaiva te putrāḥ kaśyapasya mahātmanaḥ |[^125] 7.44\*132:2 ||
 
-brahmaṇaḥ sadṛśāś caite dhanyāḥ saptarṣayaḥ smṛtāḥ || 7.44x133-1 ||
+brahmaṇaḥ sadṛśāś caite dhanyāḥ saptarṣayaḥ smṛtāḥ || 7.44\*133:1 ||
 
-abhijātyātha tapasā mantravyākaraṇais tathā | // 7.44x133-2 //
+abhijātyātha tapasā mantravyākaraṇais tathā | 7.44\*133:2 ||
 
-brahmalokapratiṣṭhās tu smṛtā brahmarṣayo 'malāḥ || 7.44x133-3 ||
+brahmalokapratiṣṭhās tu smṛtā brahmarṣayo 'malāḥ || 7.44\*133:3 ||
 
-bhūtabhavyabhavajjñānaṃ buddhā caiva tu yaiḥ svayam | // 7.44x133-4 //
+bhūtabhavyabhavajjñānaṃ buddhā caiva tu yaiḥ svayam | 7.44\*133:4 ||
 
-tapasā vai prasiddhā ye saṃgatā pravicintakāḥ | // 7.44x133-5 //
+tapasā vai prasiddhā ye saṃgatā pravicintakāḥ | 7.44\*133:5 ||
 
-mantravyākaraṇādyaiś ca aiśvaryāt sarvaśaś ca ye || 7.44x133-6 ||
+mantravyākaraṇādyaiś ca aiśvaryāt sarvaśaś ca ye || 7.44\*133:6 ||
 
-etān bhāryān dvijo jñātvā naiṣṭhikāni ca nāma ca | // 7.44x133-7 //
+etān bhāryān dvijo jñātvā naiṣṭhikāni ca nāma ca | 7.44\*133:7 ||
 
-saptaite saptabhiś caiva guṇaiḥ saptarṣayaḥ smṛtāḥ || 7.44x133-8 ||
+saptaite saptabhiś caiva guṇaiḥ saptarṣayaḥ smṛtāḥ || 7.44\*133:8 ||
 
-dīrghāyuṣo mantrakṛta īśvarā dīrghacakṣuṣaḥ | // 7.44x133-9 //
+dīrghāyuṣo mantrakṛta īśvarā dīrghacakṣuṣaḥ | 7.44\*133:9 ||
 
-buddhyā pratyakṣadharmāṇo gotraprāvartakās tathā || 7.44x133-10 ||
+buddhyā pratyakṣadharmāṇo gotraprāvartakās tathā || 7.44\*133:10 ||
 
-kṛtādiṣu yugākhyeṣu sarveṣv eva punaḥ punaḥ | // 7.44x133-11 //
+kṛtādiṣu yugākhyeṣu sarveṣv eva punaḥ punaḥ | 7.44\*133:11 ||
 
-pravartayanti te varṇān āśramāṃś caiva sarvaśaḥ | // 7.44x133-12 //
+pravartayanti te varṇān āśramāṃś caiva sarvaśaḥ | 7.44\*133:12 ||
 
-saptarṣayo mahābhāgāḥ satyadharmaparāyaṇāḥ || 7.44x133-13 ||
+saptarṣayo mahābhāgāḥ satyadharmaparāyaṇāḥ || 7.44\*133:13 ||
 
-teṣāṃ caivānvayotpannā jāyante hi punaḥ punaḥ | // 7.44x133-14 //
+teṣāṃ caivānvayotpannā jāyante hi punaḥ punaḥ | 7.44\*133:14 ||
 
-mantrabrāhmaṇakartāro dharme praśithile tathā || 7.44x133-15 ||
+mantrabrāhmaṇakartāro dharme praśithile tathā || 7.44\*133:15 ||
 
-yasmāc ca varadāḥ sapta parebhyaś cāparāḥ smṛtāḥ | // 7.44x133-16 //
+yasmāc ca varadāḥ sapta parebhyaś cāparāḥ smṛtāḥ | 7.44\*133:16 ||
 
-tasmān na kālo na vayaḥ pramāṇam ṛṣibhāvane || 7.44x133-17 ||
+tasmān na kālo na vayaḥ pramāṇam ṛṣibhāvane || 7.44\*133:17 ||
 
-eṣa saptarṣikoddeśo vyākhyātas te mayā nṛpa | // 7.44x133-18 //
+eṣa saptarṣikoddeśo vyākhyātas te mayā nṛpa | 7.44\*133:18 ||
 
-sāvarṇasya manoḥ putrān bhaviṣyāñ śṛṇu sattama |[^126] // 7.44x133-19 //
+sāvarṇasya manoḥ putrān bhaviṣyāñ śṛṇu sattama |[^126] 7.44\*133:19 ||
 
-saṃbandhāc ca svayaṃtejāḥ saṃbuddhāś ca yataḥ svayam |[^127] // 7.44x133A //
+saṃbandhāc ca svayaṃtejāḥ saṃbuddhāś ca yataḥ svayam |[^127] 7.44\*133A ||
 
-yasmāc chaṃsanti te brahma tasmād brahmarṣayaḥ smṛtāḥ | // 7.44x134 //
+yasmāc chaṃsanti te brahma tasmād brahmarṣayaḥ smṛtāḥ | 7.44\*134 ||
 
 varīvāṃś cāvarīvāṃś ca saṃmato dhṛtimān vasuḥ  
 cariṣṇur āḍhyo dhṛṣṇuś ca vājī sumatir eva ca  
 sāvarṇasya manoḥ putrā bhaviṣyā daśa bhārata //[^128] 7.45 //
 
-kṣamayā nṛpa sāvarṇā bhaviṣyāñ śṛṇu bhārata | // 7.45x135 //
+kṣamayā nṛpa sāvarṇā bhaviṣyāñ śṛṇu bhārata | 7.45\*135 ||
 
 eteṣāṃ kālyam utthāya kīrtanāt sukham edhate[^129]  
 yaśaś cāpnoti sumahad āyuṣmāṃś ca bhaven naraḥ |[^130]  
@@ -1752,21 +1752,21 @@ caturdaśe manobhāvye uragambhīrabudhnakāḥ |
 putrā(ś cā)[vai cā]kṣuṣā devā śukrādyāś ca tapasvinaḥ |  
 atītanāgatānāṃ vai maharṣīṇāṃ sadā naraḥ //[^131] 7.46 //
 
-devatānāṃ gaṇāḥ proktāḥ pañca vai bharatarṣabha | // 7.46x138-1 //
+devatānāṃ gaṇāḥ proktāḥ pañca vai bharatarṣabha | 7.46\*138:1 ||
 
-taraṃgabhīrur vapraś ca tarasvān ugra eva ca || 7.46x138-2 ||
+taraṃgabhīrur vapraś ca tarasvān ugra eva ca || 7.46\*138:2 ||
 
-abhimānī pravīraś ca jiṣṇuḥ saṃkrandanas tathā | // 7.46x138-3 //
+abhimānī pravīraś ca jiṣṇuḥ saṃkrandanas tathā | 7.46\*138:3 ||
 
-tejasvī sabalaś caiva bhautyasyaite manoḥ sutāḥ || 7.46x138-4 ||
+tejasvī sabalaś caiva bhautyasyaite manoḥ sutāḥ || 7.46\*138:4 ||
 
-bhautyasyaivādhikāre tu pūrṇe kalpas tu pūryate | // 7.46x138-5 //
+bhautyasyaivādhikāre tu pūrṇe kalpas tu pūryate | 7.46\*138:5 ||
 
-ity ete 'nāgatātītā manavaḥ kīrtitā mayā |[^132] // 7.46x138-6 //
+ity ete 'nāgatātītā manavaḥ kīrtitā mayā |[^132] 7.46\*138:6 ||
 
-namaskṛtvā jayet svargaṃ brāhmaṇo nātra saṃśayaḥ | // 7.46x139-1 //
+namaskṛtvā jayet svargaṃ brāhmaṇo nātra saṃśayaḥ | 7.46\*139:1 ||
 
-kṣatriyo jayate śatrūn vaiśyaḥ śūdro yathepsitam | // 7.46x139-2 //
+kṣatriyo jayate śatrūn vaiśyaḥ śūdro yathepsitam | 7.46\*139:2 ||
 
 tair iyaṃ pṛthivī tāta sasamudrā sapattanā  
 yathāpradeśam adyāpi sarvataḥ paripālyate |  
@@ -1793,57 +1793,57 @@ pūrṇe yugasahasre tu kalpo niḥśeṣa ucyate // 7.52 //
 tatra bhūtāni sarvāṇi dagdhāny ādityaraśmibhiḥ  
 brahmāṇam agrataḥ kṛtvā sahādityagaṇair vibho //[^133] 7.53 //
 
-yogaṃ yogīśvaraṃ devam ajaṃ kṣetrajam acyutam | // 7.53x141 //
+yogaṃ yogīśvaraṃ devam ajaṃ kṣetrajam acyutam | 7.53\*141 ||
 
 praviśanti suraśreṣṭhaṃ hariṃ nārāyaṇaṃ prabhum  
 sraṣṭāraṃ sarvabhūtānāṃ kalpānteṣu punaḥ punaḥ  
 avyaktaḥ śāśvato devas tasya sarvam idaṃ jagat //[^134] 7.54 //
 
-tatra saṃvartate rātriḥ sakalaikārṇave tadā | // 7.54x142-1 //
+tatra saṃvartate rātriḥ sakalaikārṇave tadā | 7.54\*142:1 ||
 
-nārāyaṇodare nidrāṃ brāhmaṃ varṣasahasrakam || 7.54x142-2 ||
+nārāyaṇodare nidrāṃ brāhmaṃ varṣasahasrakam || 7.54\*142:2 ||
 
-tāvantam iti kālaṃ sā rātrir ity abhiśabditā | // 7.54x142-3 //
+tāvantam iti kālaṃ sā rātrir ity abhiśabditā | 7.54\*142:3 ||
 
-nidrāyogam anuprāpto yasyām ante pitāmahaḥ || 7.54x142-4 ||
+nidrāyogam anuprāpto yasyām ante pitāmahaḥ || 7.54\*142:4 ||
 
-sā ca rātrir apakrāntā sahasrayugaparyayā | // 7.54x142-5 //
+sā ca rātrir apakrāntā sahasrayugaparyayā | 7.54\*142:5 ||
 
-tadā prabuddho bhagavān brahmā lokapitāmahaḥ | // 7.54x142-6 //
+tadā prabuddho bhagavān brahmā lokapitāmahaḥ | 7.54\*142:6 ||
 
-punaḥ sisṛkṣayā yuktaḥ sargāya vidadhe manaḥ || 7.54x142-7 ||
+punaḥ sisṛkṣayā yuktaḥ sargāya vidadhe manaḥ || 7.54\*142:7 ||
 
-saiva smṛtiḥ purāṇeyaṃ tadvṛttaṃ tadviceṣṭitam | // 7.54x142-8 //
+saiva smṛtiḥ purāṇeyaṃ tadvṛttaṃ tadviceṣṭitam | 7.54\*142:8 ||
 
-devasthānāni tāny eva kevalaṃ ca viparyayaḥ || 7.54x142-9 ||
+devasthānāni tāny eva kevalaṃ ca viparyayaḥ || 7.54\*142:9 ||
 
-tato dagdhāni bhūtāni sarvāṇy ādityaraśmibhiḥ | // 7.54x142-10 //
+tato dagdhāni bhūtāni sarvāṇy ādityaraśmibhiḥ | 7.54\*142:10 ||
 
-devarṣiyakṣagandharvāḥ piśācoragarākṣasāḥ | // 7.54x142-11 //
+devarṣiyakṣagandharvāḥ piśācoragarākṣasāḥ | 7.54\*142:11 ||
 
-jāyante ca punas tāta yuge bharatasattama || 7.54x142-12 ||
+jāyante ca punas tāta yuge bharatasattama || 7.54\*142:12 ||
 
-yathartāv ṛtuliṅgāni nānārūpāṇi paryaye | // 7.54x142-13 //
+yathartāv ṛtuliṅgāni nānārūpāṇi paryaye | 7.54\*142:13 ||
 
-dṛśyante tāni tāny eva tathā brāhmīṣu rātriṣu || 7.54x142-14 ||
+dṛśyante tāni tāny eva tathā brāhmīṣu rātriṣu || 7.54\*142:14 ||
 
-niṣkramitvā prajākāraḥ prajāpatir asaṃśayam | // 7.54x142-15 //
+niṣkramitvā prajākāraḥ prajāpatir asaṃśayam | 7.54\*142:15 ||
 
-ye ca vai mānavā devāḥ sarve caiva maharṣayaḥ || 7.54x142-16 ||
+ye ca vai mānavā devāḥ sarve caiva maharṣayaḥ || 7.54\*142:16 ||
 
-te saṃgatāḥ śuddhasaṅgāḥ śaśvad dharmavisargataḥ | // 7.54x142-17 //
+te saṃgatāḥ śuddhasaṅgāḥ śaśvad dharmavisargataḥ | 7.54\*142:17 ||
 
-na bhavanti punas tāta yuge bharatasattama || 7.54x142-18 ||
+na bhavanti punas tāta yuge bharatasattama || 7.54\*142:18 ||
 
-tat sarvaṃ kramayogena kālasaṃkhyāvibhāgavit | // 7.54x142-19 //
+tat sarvaṃ kramayogena kālasaṃkhyāvibhāgavit | 7.54\*142:19 ||
 
-sahasrayugasaṃkhyānaṃ kṛtvā divasam īśvaraḥ || 7.54x142-20 ||
+sahasrayugasaṃkhyānaṃ kṛtvā divasam īśvaraḥ || 7.54\*142:20 ||
 
-rātriṃ yugasahasrāntāṃ kṛtvā ca bhagavān vibhuḥ | // 7.54x142-21 //
+rātriṃ yugasahasrāntāṃ kṛtvā ca bhagavān vibhuḥ | 7.54\*142:21 ||
 
-saṃharaty atha bhūtāni sṛjate ca punaḥ punaḥ | // 7.54x142-22 //
+saṃharaty atha bhūtāni sṛjate ca punaḥ punaḥ | 7.54\*142:22 ||
 
-vyaktāvyakto mahādevo harir nārāyaṇaḥ prabhuḥ | // 7.54x142-23 //
+vyaktāvyakto mahādevo harir nārāyaṇaḥ prabhuḥ | 7.54\*142:23 ||
 
 atra te vartayiṣyāmi manor vaivasvatasya ha  
 visargaṃ bharataśreṣṭha sāṃpratasya mahādyute // 7.55 //
@@ -1852,7 +1852,7 @@ vṛṣṇivaṃśaprasaṅgena kathyamānaṃ purātanam[^135]
 nityaḥ sarvagataḥ sūkṣmaḥ śāśvataḥ puruṣottamaḥ |  
 yatrotpanno mahātmā sa harir vṛṣṇikule prabhuḥ //[^136] 7.56 //
 
-sarvāsuravināśāya sarvalokahitāya ca | // 7.56x144 //
+sarvāsuravināśāya sarvalokahitāya ca | 7.56\*144 ||
 
 [^137]
 
@@ -1908,21 +1908,21 @@ tvaṣṭuḥ samīpam agamad vrīḍiteva manasvinī // 8.13 //
 pituḥ samīpagā sā tu pitrā nirbhartsitā śubhā  
 bhartuḥ samīpaṃ gaccheti niyuktā ca punaḥ punaḥ //[^138] 8.14 //
 
-cintām avāpa mahatīṃ strīṇāṃ dhik ceṣṭitaṃ tv iti | // 8.14x145-1 //
+cintām avāpa mahatīṃ strīṇāṃ dhik ceṣṭitaṃ tv iti | 8.14\*145:1 ||
 
-nininda bahudhātmānaṃ strītvaṃ cātinininda sā || 8.14x145-2 ||
+nininda bahudhātmānaṃ strītvaṃ cātinininda sā || 8.14\*145:2 ||
 
-sthātavyaṃ na kvacit strīṇāṃ dhig asvātantryajīvitam | // 8.14x145-3 //
+sthātavyaṃ na kvacit strīṇāṃ dhig asvātantryajīvitam | 8.14\*145:3 ||
 
-śaiśave yauvane vārddhe pitṛbhartṛsutād bhayam || 8.14x145-4 ||
+śaiśave yauvane vārddhe pitṛbhartṛsutād bhayam || 8.14\*145:4 ||
 
-tyaktaṃ bhartṛgṛhaṃ maugdhyād bata durvṛttayā mayā | // 8.14x145-5 //
+tyaktaṃ bhartṛgṛhaṃ maugdhyād bata durvṛttayā mayā | 8.14\*145:5 ||
 
-avijñātāpi vedhāyām atha patyur niketanam || 8.14x145-6 ||
+avijñātāpi vedhāyām atha patyur niketanam || 8.14\*145:6 ||
 
-tatrāsti sā savarṇā vai paripūrṇamanorathā | // 8.14x145-7 //
+tatrāsti sā savarṇā vai paripūrṇamanorathā | 8.14\*145:7 ||
 
-naṣṭaṃ bhartṛgṛhaṃ maugdhyāc chreyo 'tra na pitur gṛhe | // 8.14x145-8 //
+naṣṭaṃ bhartṛgṛhaṃ maugdhyāc chreyo 'tra na pitur gṛhe | 8.14\*145:8 ||
 
 agacchad vaḍavā bhūtvāc chādya rūpam aninditā  
 kurūn athottarān gatvā tṛṇāny eva cacāra sā // 8.15 //
@@ -1953,11 +1953,11 @@ seyam asmān apāhāya yavīyāṃsaṃ bubhūṣati // 8.22 //
 tasyā mayodyataḥ pādo na tu dehe nipātitaḥ  
 bālyād vā yadi vā mohāt tad bhavān kṣantum arhati //[^139] 8.23 //
 
-yasmāt te pūjanīyāhaṃ tarjitāsmi tvayā suta | // 8.23x146-1 //
+yasmāt te pūjanīyāhaṃ tarjitāsmi tvayā suta | 8.23\*146:1 ||
 
-tasmāt tavaiṣa caraṇaḥ patiṣyati na saṃśayaḥ |[^140] // 8.23x146-2 //
+tasmāt tavaiṣa caraṇaḥ patiṣyati na saṃśayaḥ |[^140] 8.23\*146:2 ||
 
-apatyaṃ durapatyaṃ syān nāmbā kujananī bhavet | // 8.23x147 //
+apatyaṃ durapatyaṃ syān nāmbā kujananī bhavet | 8.23\*147 ||
 
 śapto 'ham asmi lokeśa jananyā tapatāṃ vara  
 tava prasādāc caraṇo na paten mama gopate // 8.24 //
@@ -1968,12 +1968,12 @@ asaṃśayaṃ putra mahad bhaviṣyaty atra kāraṇam[^141]
 yas tvaṃ dharmaparo nityaṃ dharmaṃ saṃtyaktavān imam |  
 yena tvām āviśat krodho dharmajñaṃ satyavādinam //[^142] 8.25 //
 
-yuktam eva hi te kartuṃ tava mātṛvaco 'nagha | // 8.25x149 //
+yuktam eva hi te kartuṃ tava mātṛvaco 'nagha | 8.25\*149 ||
 
 na śakyam etan mithyā tu kartuṃ mātṛvacas tava  
 kṛmayo māṃsam ādāya yāsyanti tu mahītale //[^143] 8.26 //
 
-tava pādān mahāprājña tataḥ saṃprāpsyase sukham | // 8.26x150 //
+tava pādān mahāprājña tataḥ saṃprāpsyase sukham | 8.26\*150 ||
 
 kṛtam evaṃ vacas tathyaṃ mātus tava bhaviṣyati  
 śāpasya parihāreṇa tvaṃ ca trāto bhaviṣyasi // 8.27 //
@@ -1982,11 +1982,11 @@ kṛtam evaṃ vacas tathyaṃ mātus tava bhaviṣyati
 tulyeṣv abhyadhikaḥ snehaḥ kriyate 'ti punaḥ punaḥ[^144]  
 sā tat pariharantī sma nācacakṣe vivasvataḥ //[^145] 8.28 //
 
-ātmānaṃ sa samādhāya yogāt tathyam apaśyata |[^146] // 8.28x151 //
+ātmānaṃ sa samādhāya yogāt tathyam apaśyata |[^146] 8.28\*151 ||
 
-mūrdhajeṣu ca jagrāha sā cātmānaṃ śaśaṃsa ha |[^147] // 8.28x152 //
+mūrdhajeṣu ca jagrāha sā cātmānaṃ śaśaṃsa ha |[^147] 8.28\*152 ||
 
-ātmānaṃ gopayāmāsa saṃyogāt tasya naiva tu | // 8.28x153 //
+ātmānaṃ gopayāmāsa saṃyogāt tasya naiva tu | 8.28\*153 ||
 
 tāṃ śaptukāmo bhagavān nāśāya kurunandana[^148]  
 mūrdhajeṣu ca jagrāha samaye 'tigate tu sā |  
@@ -2010,62 +2010,62 @@ hastihastaparikliṣṭāṃ vyākulāṃ padminīm iva |
 anukūlaṃ tu te deva yadi syān mama tan matam  
 rūpaṃ nirvartayāmy adya tava kāntam ariṃdama //[^150] 8.33 //
 
-rūpaṃ vivasvataś cāsīt tiryagūrdhvasamaṃ tu vai | // 8.33x156-1 //
+rūpaṃ vivasvataś cāsīt tiryagūrdhvasamaṃ tu vai | 8.33\*156:1 ||
 
-tenāsau saṃbhṛto devo rūpeṇa tu vibhāvasuḥ || 8.33x156-2 ||
+tenāsau saṃbhṛto devo rūpeṇa tu vibhāvasuḥ || 8.33\*156:2 ||
 
-tasmāt tvaṣṭuḥ sa vai vākyaṃ bahu mene prajāpatiḥ | // 8.33x156-3 //
+tasmāt tvaṣṭuḥ sa vai vākyaṃ bahu mene prajāpatiḥ | 8.33\*156:3 ||
 
-samanujñātavāṃś caiva tvaṣṭāraṃ rūpasiddhaye | // 8.33x156-4 //
+samanujñātavāṃś caiva tvaṣṭāraṃ rūpasiddhaye | 8.33\*156:4 ||
 
 tato 'bhyupagamāt tvaṣṭā mārtaṇḍasya vivasvataḥ  
 bhramim āropya tat tejaḥ śātayāmāsa bhārata //[^151] 8.34 //
 
-kṛtavān aṣṭamaṃ bhāgaṃ na vyaśātayad avyayam || 8.34x157-1 ||
+kṛtavān aṣṭamaṃ bhāgaṃ na vyaśātayad avyayam || 8.34\*157:1 ||
 
-yat sūryād vaiṣṇavaṃ tejaḥ śātitaṃ viśvakarmaṇā | // 8.34x157-2 //
+yat sūryād vaiṣṇavaṃ tejaḥ śātitaṃ viśvakarmaṇā | 8.34\*157:2 ||
 
-tvaṣṭaiva tejasā tena viṣṇoś cakram akalpayat || 8.34x157-3 ||
+tvaṣṭaiva tejasā tena viṣṇoś cakram akalpayat || 8.34\*157:3 ||
 
-triśūlaṃ caiva śarvasya śibikāṃ dhanadasya ca | // 8.34x157-4 //
+triśūlaṃ caiva śarvasya śibikāṃ dhanadasya ca | 8.34\*157:4 ||
 
-śaktiṃ guhasya devānām anyeṣāṃ ca varāyudham || 8.34x157-5 ||
+śaktiṃ guhasya devānām anyeṣāṃ ca varāyudham || 8.34\*157:5 ||
 
-tat sarvaṃ tejasā tena viśvakarmā hy akalpayat | // 8.34x157-6 //
+tat sarvaṃ tejasā tena viśvakarmā hy akalpayat | 8.34\*157:6 ||
 
 tato nirbhāsitaṃ rūpaṃ tejasā saṃhṛtena vai  
 kāntāt kāntataraṃ draṣṭum adhikaṃ śuśubhe tadā //[^152] 8.35 //
 
-mukhe nirvartitaṃ rūpaṃ tasya devasya gopateḥ | // 8.35x158-1 //
+mukhe nirvartitaṃ rūpaṃ tasya devasya gopateḥ | 8.35\*158:1 ||
 
-tataḥprabhṛti devasya mukham āsīt tu lohitam || 8.35x158-2 ||
+tataḥprabhṛti devasya mukham āsīt tu lohitam || 8.35\*158:2 ||
 
-mukharāgaṃ tu yat pūrvaṃ mārtaṇḍasya mukhacyutam | // 8.35x158-3 //
+mukharāgaṃ tu yat pūrvaṃ mārtaṇḍasya mukhacyutam | 8.35\*158:3 ||
 
-ādityā dvādaśaiveha saṃbhūtā mukhasaṃbhavāḥ || 8.35x158-4 ||
+ādityā dvādaśaiveha saṃbhūtā mukhasaṃbhavāḥ || 8.35\*158:4 ||
 
-dhātāryamā ca mitraś ca varuṇo 'ṃśo bhagas tathā | // 8.35x158-5 //
+dhātāryamā ca mitraś ca varuṇo 'ṃśo bhagas tathā | 8.35\*158:5 ||
 
-indro vivasvān pūṣā ca parjanyo daśamas tathā | // 8.35x158-6 //
+indro vivasvān pūṣā ca parjanyo daśamas tathā | 8.35\*158:6 ||
 
-tatas tvaṣṭā tato viṣṇur ajaghanyo jaghanyajaḥ || 8.35x158-7 ||
+tatas tvaṣṭā tato viṣṇur ajaghanyo jaghanyajaḥ || 8.35\*158:7 ||
 
-harṣaṃ lebhe tato devo dṛṣṭvādityān svadehajān | // 8.35x158-8 //
+harṣaṃ lebhe tato devo dṛṣṭvādityān svadehajān | 8.35\*158:8 ||
 
-gandhaiḥ puṣpair alaṃkārair bhāsvatā mukuṭena ca || 8.35x158-9 ||
+gandhaiḥ puṣpair alaṃkārair bhāsvatā mukuṭena ca || 8.35\*158:9 ||
 
-evaṃ saṃpūjayāmāsa tvaṣṭā vākyam uvāca ha || 8.35x158-10 ||
+evaṃ saṃpūjayāmāsa tvaṣṭā vākyam uvāca ha || 8.35\*158:10 ||
 
-gaccha deveśa svāṃ bhāryāṃ kurūṃś carati cottarān | // 8.35x158-11 //
+gaccha deveśa svāṃ bhāryāṃ kurūṃś carati cottarān | 8.35\*158:11 ||
 
-vaḍavārūpam āsthāya vane carati śāḍvale || 8.35x158-12 ||
+vaḍavārūpam āsthāya vane carati śāḍvale || 8.35\*158:12 ||
 
-tāṃ tathārūpam āsthāya svāṃ bhāryāṃ śubhalīlayā | // 8.35x158-13 //
+tāṃ tathārūpam āsthāya svāṃ bhāryāṃ śubhalīlayā | 8.35\*158:13 ||
 
 dadarśa yogam āsthāya svāṃ bhāryāṃ vaḍavāṃ tataḥ  
 adhṛṣyāṃ sarvabhūtānāṃ tejasā niyamena ca //[^153] 8.36 //
 
-vaḍavāvapuṣā rājaṃś carantīm akutobhayām | // 8.36x159 //
+vaḍavāvapuṣā rājaṃś carantīm akutobhayām | 8.36\*159 ||
 
 so 'śvarūpeṇa bhagavāṃs tāṃ mukhe samabhāvayat  
 maithunāya viveṣṭantīṃ parapuṃso viśaṅkayā // 8.37 //
@@ -2076,7 +2076,7 @@ devau tasyām ajāyetām aśvinau bhiṣajāṃ varau // 8.38 //
 nāsatyaś caiva dasraś ca smṛtau dvāv aśvināv iti  
 mārtaṇḍasyātmajāv etāv aṣṭamasya prajāpateḥ //[^154] 8.39 //
 
-saṃjñāyāṃ janayāmāsa vaḍavāyāṃ sa bhārata | // 8.39x160 //
+saṃjñāyāṃ janayāmāsa vaḍavāyāṃ sa bhārata | 8.39\*160 ||
 
 tāṃ tu rūpeṇa krāntena darśayāmāsa bhāskaraḥ  
 sā tu dṛṣṭvaiva bhartāraṃ tutoṣa janamejaya // 8.40 //
@@ -2093,9 +2093,9 @@ bhāvyaḥ so 'nāgate tasmin manuḥ sāvarṇike 'ntare // 8.43 //
 merupṛṣṭhe tapo nityam adyāpi sa caraty uta  
 bhrātā śanaiścaraś cāsya grahatvaṃ sa tu labdhavān //[^155] 8.44 //
 
-nāsatyau yau samākhyātau svarvaidyau tu babhūvatuḥ | // 8.44x162-1 //
+nāsatyau yau samākhyātau svarvaidyau tu babhūvatuḥ | 8.44\*162:1 ||
 
-revanto 'pi tathā rājann aśvānāṃ śāntido 'bhavat | // 8.44x162-2 //
+revanto 'pi tathā rājann aśvānāṃ śāntido 'bhavat | 8.44\*162:2 ||
 
 tvaṣṭā tu tejasā tena viṣṇoś cakram akalpayat  
 tad apratihataṃ yuddhe dānavāntacikīrṣayā // 8.45 //
@@ -2106,7 +2106,7 @@ abhavat sā saricchreṣṭhā yamunā lokabhāvanī // 8.46 //
 manur ity ucyate loke sāvarṇa iti cocyate  
 dvitīyo yaḥ sutas tasya sa vijñeyaḥ śanaiścaraḥ //[^156] 8.47 //
 
-grahatvaṃ sa tu lebhe vai sarvalokānupūjitam | // 8.47x163 //
+grahatvaṃ sa tu lebhe vai sarvalokānupūjitam | 8.47\*163 ||
 
 ya idaṃ janma devānāṃ śṛṇuyād dhārayeta vā  
 āpadaṃ prāpya mucyeta prāpnuyāc ca mahad yaśaḥ // 8.48 //
@@ -2128,11 +2128,11 @@ anutpanneṣu navasu putreṣv eteṣu bhārata // 9.3 //
 tasyāṃ tu vartamānāyām iṣṭyāṃ bharatasattama  
 mitrāvaruṇayor aṃśe manur āhutim ājuhot //[^158] 9.4 //
 
-āhutyāṃ hūyamānāyāṃ devagandharvamānuṣāḥ | // 9.4x164-1 //
+āhutyāṃ hūyamānāyāṃ devagandharvamānuṣāḥ | 9.4\*164:1 ||
 
-tuṣṭiṃ tu paramāṃ jagmur munayaś ca tapodhanāḥ | // 9.4x164-2 //
+tuṣṭiṃ tu paramāṃ jagmur munayaś ca tapodhanāḥ | 9.4\*164:2 ||
 
-aho 'sya tapaso vīryam aho śrutam aho dhanam | // 9.4x164-3 //
+aho 'sya tapaso vīryam aho śrutam aho dhanam | 9.4\*164:3 ||
 
 tatra divyāmbaradharā divyābharaṇabhūṣitā  
 divyasaṃhananā caiva iḍā jajña iti śrutiḥ // 9.5 //
@@ -2140,7 +2140,7 @@ divyasaṃhananā caiva iḍā jajña iti śrutiḥ // 9.5 //
 tām iḍety eva hovāca manur daṇḍadharas tadā  
 anugacchasva māṃ bhadre tam iḍā pratyuvāca ha //[^159] 9.6 //
 
-dharmayuktamidaṃ vākyaṃ putrakāmaṃ prajāpatim | // 9.6x165 //
+dharmayuktamidaṃ vākyaṃ putrakāmaṃ prajāpatim | 9.6\*165 ||
 
 mitrāvaruṇayor aṃśe jātāsmi vadatāṃ vara  
 tayoḥ sakāśaṃ yāsyāmi na māṃ dharmo hato 'hanat // 9.7 //
@@ -2149,7 +2149,7 @@ saivam uktvā manuṃ devaṃ mitrāvaruṇayor iḍā
 gatvāntikaṃ varārohā prāñjalir vākyam abravīt  
 aṃśe 'smi yuvayor jātā devau kiṃ karavāṇi vām //[^160] 9.8 //
 
-manunā cāham uktā vai anugacchasvamām iti | // 9.8x166 //
+manunā cāham uktā vai anugacchasvamām iti | 9.8\*166 ||
 
 tāṃ tathāvādinīṃ sādhvīm iḍāṃ dharmaparāyaṇām  
 mitraś ca varuṇaś cobhāv ūcatur yan nibodha tat // 9.9 //
@@ -2178,7 +2178,7 @@ dik pūrvā bharataśreṣṭha gayasya tu gayā smṛtā // 9.16 //
 praviṣṭe tu manau tāta divākaram ariṃdama  
 daśadhā tadgataṃ kṣatram akarot pṛthivīm imām //[^161] 9.17 //
 
-yūpāṅkitā vasumatī yasyeyaṃ savanākarā | // 9.17x167 //
+yūpāṅkitā vasumatī yasyeyaṃ savanākarā | 9.17\*167 ||
 
 ikṣvākur jyeṣṭhadāyādo madhyadeśam avāptavān  
 kanyābhāvāc ca sudyumno nainaṃ guṇam avāptavān // 9.18 //
@@ -2199,11 +2199,11 @@ sudyumnaś ca divaṃ yāta eḍam utpādya bhārata |[^164]
 utkalasya trayaḥ putrās triṣu lokeṣu viśrutāḥ |  
 mānaveyo mahārāja strīpuṃsor lakṣaṇair yutaḥ //[^165] 9.20 //
 
-dhṛtavāṃs tam iḍety evaṃ sudyumnaś cetiviśrutaḥ |[^166] // 9.20x170 //
+dhṛtavāṃs tam iḍety evaṃ sudyumnaś cetiviśrutaḥ |[^166] 9.20\*170 ||
 
-pṛṣadhro hivaddhitvā tu guror gāṃ janamejaya | // 9.20x171-1 //
+pṛṣadhro hivaddhitvā tu guror gāṃ janamejaya | 9.20\*171:1 ||
 
-śāpāc chūdratvam āpannaḥ putras tasya mahātmanaḥ | // 9.20x171-2 //
+śāpāc chūdratvam āpannaḥ putras tasya mahātmanaḥ | 9.20\*171:2 ||
 
 nāriṣyantāḥ śakāḥ putrā nābhāgasya tu bhārata  
 ambarīṣo 'bhavat putraḥ pārthivarṣabhasattama // 9.21 //
@@ -2223,7 +2223,7 @@ putraḥ kanyā sukanyā ca yā patnī cyavanasya ha // 9.22 //
 revasya raivataḥ putraḥ kakudmī nāma dhārmikaḥ  
 jyeṣṭhaḥ putraśatasyāsīd rājyaṃ prāpya kuśasthalīm //[^168] 9.24 //
 
-tasya putraśataṃ tv āsīt kanyā cāpikurūdvaha | // 9.24x173 //
+tasya putraśataṃ tv āsīt kanyā cāpikurūdvaha | 9.24\*173 ||
 
 sa kanyāsahitaḥ śrutvā gāndharvaṃ brahmaṇo 'ntike  
 muhūrtabhūtaṃ devasya martyaṃ bahuyugaṃ prabho // 9.25 //
@@ -2258,9 +2258,9 @@ hatā puṇyajanais tāta rākṣasaiḥ sā kuśasthalī // 9.32 //
 tasya bhrātṛśataṃ tv āsīd dhārmikasya mahātmanaḥ  
 tad vadhyamānaṃ rakṣobhir diśaḥ prākramad acyutā //[^170] 9.33 //
 
-vidrutasyaca rājendra tasya bhrātṛśatasya vai |[^171] // 9.33x175 //
+vidrutasyaca rājendra tasya bhrātṛśatasya vai |[^171] 9.33\*175 ||
 
-teṣāṃ tu te bhayākrāntaḥ kṣatriyās tatra tatra ha | // 9.33x176 //
+teṣāṃ tu te bhayākrāntaḥ kṣatriyās tatra tatra ha | 9.33\*176 ||
 
 anvavāyas tu sumahāṃs tatra tatra viśāṃ pate  
 teṣāṃ ye te mahārāja śāryātā iti viśrutāḥ // 9.34 //
@@ -2268,17 +2268,17 @@ teṣāṃ ye te mahārāja śāryātā iti viśrutāḥ // 9.34 //
 kṣatriyā bharataśreṣṭha dikṣu sarvāsu dhārmikāḥ  
 sarvaśaḥ sarvagahanaṃ praviṣṭāḥ kurunandana //[^172] 9.35 //
 
-teṣu tatra kṛpāṃ cakre brahmā lokapitā mahaḥ | // 9.35x177 //
+teṣu tatra kṛpāṃ cakre brahmā lokapitā mahaḥ | 9.35\*177 ||
 
 nābhāgasya tu putrau dvau vaiśyau brāhmaṇatāṃ gatau  
 karūṣasya tu kārūṣāḥ kṣatriyā yuddhadurmadāḥ //[^173] 9.36 //
 
-prāṃśor eko 'bhavat putraḥ prajāpatiriti śrutaḥ | // 9.36x178 //
+prāṃśor eko 'bhavat putraḥ prajāpatiriti śrutaḥ | 9.36\*178 ||
 
 pṛṣadhro hiṃsayitvā tu guror gāṃ janamejaya  
 śāpāc chūdratvam āpanno navaite parikīrtitāḥ //[^174] 9.37 //
 
-vaivasvatasya tanayā manor vaibharatarṣabha | // 9.37x179 //
+vaivasvatasya tanayā manor vaibharatarṣabha | 9.37\*179 ||
 
 kṣuvatas tu manos tāta ikṣvākur abhavat sutaḥ  
 tasya putraśataṃ tv āsīd ikṣvākor bhūridakṣiṇam // 9.38 //
@@ -2292,9 +2292,9 @@ uttarāpathadeśasya rakṣitāro viśāṃ pate // 9.40 //
 catvāriṃśad athāsṭau ca dakṣiṇasyāṃ tathā diśi  
 vasātipramukhāś cānye rakṣitāro viśāṃ pate //[^175] 9.41 //
 
-ikṣvākus tu vikukṣiṃ vai aṣṭakāyām athādiśat | // 9.41x180-1 //
+ikṣvākus tu vikukṣiṃ vai aṣṭakāyām athādiśat | 9.41\*180:1 ||
 
-māṃsam ānaya śrāddhārthaṃ mṛgān hatvā mahābala | // 9.41x180-2 //
+māṃsam ānaya śrāddhārthaṃ mṛgān hatvā mahābala | 9.41\*180:2 ||
 
 śrāddhakarmaṇi coddiṣṭe akṛte śrāddhakarmaṇi  
 bhakṣayitvā śaśaṃ tāta śaśādo mṛgayāṃ gataḥ // 9.42 //
@@ -2303,7 +2303,7 @@ ikṣvākuṇā parityakto vasiṣṭhavacanāt prabhuḥ[^176]
 śaśādanāc chaśādo 'bhūc chaśādo vanamāviśat |  
 ikṣvākau saṃsthite tāta śaśādaḥ puram āvasat //[^177] 9.43 //
 
-prāptaḥ paramadharmātmā yo 'yodhyādhipatikriyām | // 9.43x182 //
+prāptaḥ paramadharmātmā yo 'yodhyādhipatikriyām | 9.43\*182 ||
 
 ayodhasya tu dāyādaḥ kakutstho nāma vīryavān[^178]  
 indrasya vṛṣabhūtasya kakutstho 'jayatāsurān |  
@@ -2330,9 +2330,9 @@ bṛhadaśvasya putrāṇāṃ śatam uttamadhanvinām[^179]
 sarve vidyāsu niṣṇātā balavanto durāsadāḥ |  
 babhūvātha pitā rājye kuvalāśvaṃ nyayojayat //[^180] 9.49 //
 
-yajvāno bhūridakṣiṇāḥ | // 9.49x185-1 //
+yajvāno bhūridakṣiṇāḥ | 9.49\*185:1 ||
 
-kuvalāśvaṃ sutaṃ rājye | // 9.49x185-2 //
+kuvalāśvaṃ sutaṃ rājye | 9.49\*185:2 ||
 
 putrasaṃkrāmitaśrīs tu vanaṃ rājā samāviśat  
 tam uttaṅko 'tha viprarṣiḥ prayāntaṃ pratyavārayat // 9.50 //
@@ -2342,19 +2342,19 @@ uttaṅka uvāca
 bhavatā rakṣaṇaṃ kāryaṃ tat tāvat kartum arhasi  
 nirudvignas tapaś cartuṃ na hi śaknomi pārthiva //[^181] 9.51 //
 
-tvayā hi pṛthivī rājan rakṣyamāṇāmahātmanā | // 9.51x186-1 //
+tvayā hi pṛthivī rājan rakṣyamāṇāmahātmanā | 9.51\*186:1 ||
 
-bhaviṣyati nirudvignā nāraṇyaṃ gantum arhasi || 9.51x186-2 ||
+bhaviṣyati nirudvignā nāraṇyaṃ gantum arhasi || 9.51\*186:2 ||
 
-pālane hi mahān dharmaḥ prajānām iha dṛśyate | // 9.51x186-3 //
+pālane hi mahān dharmaḥ prajānām iha dṛśyate | 9.51\*186:3 ||
 
-na tathā dṛśyate 'raṇye mā te bhūd buddhir īdṛśī || 9.51x186-4 ||
+na tathā dṛśyate 'raṇye mā te bhūd buddhir īdṛśī || 9.51\*186:4 ||
 
-īdṛśo na hi rājendra dharmaḥ kva cana dṛśyate | // 9.51x186-5 //
+īdṛśo na hi rājendra dharmaḥ kva cana dṛśyate | 9.51\*186:5 ||
 
-prajānāṃ pālane yo vai purā rājarṣibhiḥ kṛtaḥ | // 9.51x186-6 //
+prajānāṃ pālane yo vai purā rājarṣibhiḥ kṛtaḥ | 9.51\*186:6 ||
 
-rakṣitavyāḥ prajā rājñā tās tvaṃ rakṣitum arhasi | // 9.51x186-7 //
+rakṣitavyāḥ prajā rājñā tās tvaṃ rakṣitum arhasi | 9.51\*186:7 ||
 
 mamāśramasamīpe vai sameṣu marudhanvasu  
 samudro vālukāpūrṇa ujjānaka iti smṛtaḥ // 9.52 //
@@ -2423,7 +2423,7 @@ mukhajenāgninā krodhāl lokān udvartayann iva
 vāri susrāva vegena mahodadhir ivodaye  
 somasya bharataśreṣṭha dhārormikalilo mahān //[^184] 9.71 //
 
-ekaviṃśati putrāṇāṃ sahasram amitaujasām | // 9.71x189 //
+ekaviṃśati putrāṇāṃ sahasram amitaujasām | 9.71\*189 ||
 
 tasya putraśataṃ dagdhaṃ tribhir ūnaṃ tu rakṣasā // 9.72 //
 
@@ -2496,27 +2496,27 @@ yena bhāryā hṛtā pūrvaṃ kṛtodvāhā parasya vai // 9.89 //
 bālyāt kāmāc ca mohāc ca saṃharṣāc cāpalena ca  
 jahāra kanyāṃ kāmāt sa kasya cit puravāsinaḥ //[^187] 9.90 //
 
-ekasmin divase rāja+ +putro 'tyantaparākramī | // 9.90x192-1 //
+ekasmin divase rāja+ +putro 'tyantaparākramī | 9.90\*192:1 ||
 
-dadarśa vicaran svīye pattane cārulocanām | // 9.90x192-2 //
+dadarśa vicaran svīye pattane cārulocanām | 9.90\*192:2 ||
 
-udvāhayantīṃ vedikāyāṃ vaiśyavaryasya kasya cit || 9.90x192-3 ||
+udvāhayantīṃ vedikāyāṃ vaiśyavaryasya kasya cit || 9.90\*192:3 ||
 
-anullaṅghitamaryādāṃ saptapadyā vicakṣaṇaḥ | // 9.90x192-4 //
+anullaṅghitamaryādāṃ saptapadyā vicakṣaṇaḥ | 9.90\*192:4 ||
 
-bhartrā pānigrahayutāṃ balād gṛhya mahīpatiḥ | // 9.90x192-5 //
+bhartrā pānigrahayutāṃ balād gṛhya mahīpatiḥ | 9.90\*192:5 ||
 
-gāndharveṇa vivāhena svayaṃ udvāhayad balāt || 9.90x192-6 ||
+gāndharveṇa vivāhena svayaṃ udvāhayad balāt || 9.90\*192:6 ||
 
-vaiśyāḥ sarve samāgamya rājānam idam ūcatuḥ | // 9.90x192-7 //
+vaiśyāḥ sarve samāgamya rājānam idam ūcatuḥ | 9.90\*192:7 ||
 
-kumāreṇa hṛtā kanyā vedikāyā mahadbalāt | // 9.90x192-8 //
+kumāreṇa hṛtā kanyā vedikāyā mahadbalāt | 9.90\*192:8 ||
 
-rājñā na rakṣito lokas tadā naṣṭo bhaved dhruvam || 9.90x192-9 ||
+rājñā na rakṣito lokas tadā naṣṭo bhaved dhruvam || 9.90\*192:9 ||
 
-na pūrvais taiḥ kṛtaṃ pūrvaṃ na kariṣyati cāpadi | // 9.90x192-10 //
+na pūrvais taiḥ kṛtaṃ pūrvaṃ na kariṣyati cāpadi | 9.90\*192:10 ||
 
-yathā kumāreṇa kṛtaṃ rājan karma vigarhitam | // 9.90x192-11 //
+yathā kumāreṇa kṛtaṃ rājan karma vigarhitam | 9.90\*192:11 ||
 
 adharmaśaṅkunā tena rājā trayyāruṇo 'tyajat[^188]  
 tam adharmeṇa saṃyuktaṃ pitāsūryāruṇo jahau |  
@@ -2543,39 +2543,39 @@ samā dvādaśa rājendra tenādharmeṇa vai tadā // 9.95 //
 dārāṃs tu tasya viṣaye viśvāmitro mahātapāḥ  
 saṃnyasya sāgarānūpe cacāra vipulaṃ tapaḥ //[^190] 9.96 //
 
-etasminn eva samaye viśvāmitrasya vai sutāḥ | // 9.96x195-1 //
+etasminn eva samaye viśvāmitrasya vai sutāḥ | 9.96\*195:1 ||
 
-catvāro vedavidvāṃsaḥ kṣudhayā paripīḍitāḥ || 9.96x195-2 ||
+catvāro vedavidvāṃsaḥ kṣudhayā paripīḍitāḥ || 9.96\*195:2 ||
 
-viśvāmitre gate dūraṃ tapase 'timahātmani | // 9.96x195-3 //
+viśvāmitre gate dūraṃ tapase 'timahātmani | 9.96\*195:3 ||
 
-procuḥ prāñjalayaḥ sarve mātaraṃ prati bhārata || 9.96x195-4 ||
+procuḥ prāñjalayaḥ sarve mātaraṃ prati bhārata || 9.96\*195:4 ||
 
-vikrīya tanayaṃ mātar jīvyatāṃ yadi rocate | // 9.96x195-5 //
+vikrīya tanayaṃ mātar jīvyatāṃ yadi rocate | 9.96\*195:5 ||
 
-mariṣyāmo 'nyathā sarve kṣudhayā paripīḍitāḥ | // 9.96x195-6 //
+mariṣyāmo 'nyathā sarve kṣudhayā paripīḍitāḥ | 9.96\*195:6 ||
 
-vikrīya tanayaṃ jīva yāvadāgamanaṃ pituḥ || 9.96x195-7 ||
+vikrīya tanayaṃ jīva yāvadāgamanaṃ pituḥ || 9.96\*195:7 ||
 
-sarvanāśe samutpanne ardhaṃ tyajati mānavaḥ | // 9.96x195-8 //
+sarvanāśe samutpanne ardhaṃ tyajati mānavaḥ | 9.96\*195:8 ||
 
-ardhena kurute kāryam iti paurātanī śrutiḥ || 9.96x195-9 ||
+ardhena kurute kāryam iti paurātanī śrutiḥ || 9.96\*195:9 ||
 
-tyajed ekaṃ kulasyārthaṃ grāmasyārthaṃ kulaṃ tyajet | // 9.96x195-10 //
+tyajed ekaṃ kulasyārthaṃ grāmasyārthaṃ kulaṃ tyajet | 9.96\*195:10 ||
 
-grāmaṃ janapadasyārthaṃ ātmārthaṃ sakalaṃ tyajet || 9.96x195-11 ||
+grāmaṃ janapadasyārthaṃ ātmārthaṃ sakalaṃ tyajet || 9.96\*195:11 ||
 
-tasmād vikrīya tanayān mātar jīva yathāsukham | // 9.96x195-12 //
+tasmād vikrīya tanayān mātar jīva yathāsukham | 9.96\*195:12 ||
 
-anyathā nidhanaṃ sarve gamiṣyāmas tvayā saha || 9.96x195-13 ||
+anyathā nidhanaṃ sarve gamiṣyāmas tvayā saha || 9.96\*195:13 ||
 
-ayodhyāyāṃ mahātmāno dhyānavanto mahattarāḥ | // 9.96x195-14 //
+ayodhyāyāṃ mahātmāno dhyānavanto mahattarāḥ | 9.96\*195:14 ||
 
-gṛhvanti manujāḥ sarve dāsārthaṃ samupāgatān || 9.96x195-15 ||
+gṛhvanti manujāḥ sarve dāsārthaṃ samupāgatān || 9.96\*195:15 ||
 
-tasmād vikrīya māṃ mātaḥ pūrvaṃ bhakṣaya pūrvajam | // 9.96x195-16 //
+tasmād vikrīya māṃ mātaḥ pūrvaṃ bhakṣaya pūrvajam | 9.96\*195:16 ||
 
-paścād vikrīya tāṃ sarvān no ced varṣati vāsavaḥ | // 9.96x195-17 //
+paścād vikrīya tāṃ sarvān no ced varṣati vāsavaḥ | 9.96\*195:17 ||
 
 tasya patnī gale baddhvā madhyamaṃ putram aurasam  
 śeṣasya bharaṇārthāya vyakrīṇād gośatena vai // 9.97 //
@@ -2586,7 +2586,7 @@ maharṣiputraṃ dharmātmā mokṣayām āsa bhārata // 9.98 //
 satyavrato mahābāhur bharaṇaṃ tasya cākarot  
 viśvāmitrasya tuṣṭyartham anukampārtham eva ca //[^191] 9.99 //
 
-mahāvrataṃ tadā roṣaṃ vasiṣṭho manasākarot | // 9.99x196 //
+mahāvrataṃ tadā roṣaṃ vasiṣṭho manasākarot | 9.99\*196 ||
 
 so 'bhavad gālavo nāma galabandhān mahātapāḥ  
 maharṣiḥ kauśikas tāta tena vīreṇa mokṣitaḥ // 9.100 //
@@ -2640,14 +2640,14 @@ sarvakāmaduhāṃ dogdhrīṃ dadarśa sa nṛpātmajaḥ // 10.13 //
 tāṃ vai krodhāc ca mohāc ca śramāc caiva kṣudhānvitaḥ  
 daśadharmagato rājā jaghāna janamejaya //[^195] 10.14 //
 
-mattaḥ pramatta unmattaḥ śrāntaḥ kruddho bubhukṣitaḥ | // 10.14x199-1 //
+mattaḥ pramatta unmattaḥ śrāntaḥ kruddho bubhukṣitaḥ | 10.14\*199:1 ||
 
-tvaramāṇaś ca bhītaś ca lubdhaḥ kāmī ca te daśa | // 10.14x199-2 //
+tvaramāṇaś ca bhītaś ca lubdhaḥ kāmī ca te daśa | 10.14\*199:2 ||
 
 ta ca māṃsaṃ svayaṃ caiva viśvāmitrasya cātmajān  
 bhojayām āsa tac chrutvā vasiṣṭho 'py asya cukrudhe //[^196] 10.15 //
 
-kruddhas tu bhagavānvākyam idam āha nṛpātmajan | // 10.15x200 //
+kruddhas tu bhagavānvākyam idam āha nṛpātmajan | 10.15\*200 ||
 
 vasiṣṭha uvāca
 
@@ -2664,16 +2664,16 @@ viśvāmitras tu dārāṇām āgato bharaṇe kṛte
 tena tasmai varaṃ prādān muniḥ prītas triśaṅkave  
 chandyamāno vareṇātha guruṃ vavre nṛpātmajaḥ //[^197] 10.19 //
 
-saśarīro vraje svargam ity evaṃ yācito muniḥ | // 10.19x201 //
+saśarīro vraje svargam ity evaṃ yācito muniḥ | 10.19\*201 ||
 
 anāvṛṣṭibhaye tasmin gate dvādaśavārṣike  
 abhiṣicya ca rājye ca yājayām āsa taṃ muniḥ[^198]  
 taṃ munir yājayām āsa pitriye rājye 'bhiṣicya tu |  
 miṣatāṃ devatānāṃ ca vasiṣṭhasya ca kauśikaḥ //[^199] 10.20 //
 
-saśarīraṃ tadā taṃ tu divamāropayat prabhuḥ |[^200] // 10.20x203 //
+saśarīraṃ tadā taṃ tu divamāropayat prabhuḥ |[^200] 10.20\*203 ||
 
-divam āropayāmāsa saśarīraṃ mahātapāḥ | // 10.20x204 //
+divam āropayāmāsa saśarīraṃ mahātapāḥ | 10.20\*204 ||
 
 tasya satyarathā nāma patnī kekayavaṃśajā  
 kumāraṃ janayām āsa hariścandram akalmaṣam // 10.21 //
@@ -2694,7 +2694,7 @@ rurukas tanayas tasya rājadharmārthakovidaḥ |[^203]
 harito jajñivāṃs tataḥ tathaiva loke dharmātmā |  
 rohitasya vṛkaḥ putro vṛkād bāhus tu jajñivān //[^204] 10.23 //
 
-śakair yavanakāmbojaiḥ pāradaiḥ pahlavaiḥ saha | // 10.23x207 //
+śakair yavanakāmbojaiḥ pāradaiḥ pahlavaiḥ saha | 10.23\*207 ||
 
 hehayās tālajaṅghāś ca nirasyanti sma taṃ nṛpam  
 nātyarthaṃ dhārmikaś tāta sa hi dharmayuge 'bhavat // 10.24 //
@@ -2728,9 +2728,9 @@ ete hy api gaṇāḥ pañca hehayārthe parākraman // 10.31 //
 hṛtarājyas tadā rājā sa vai bāhur vanaṃ yayau  
 patnyā cānugato duḥkhī vane prāṇān avāsṛjat //[^206] 10.32 //
 
-vṛddhaṃ taṃ pañcatāṃ prāptaṃ tatpatny anumariṣyatī | // 10.32x209-1 //
+vṛddhaṃ taṃ pañcatāṃ prāptaṃ tatpatny anumariṣyatī | 10.32\*209:1 ||
 
-aurveṇa jānatātmānaṃ prajāvantaṃ nivāritā | // 10.32x209-2 //
+aurveṇa jānatātmānaṃ prajāvantaṃ nivāritā | 10.32\*209:2 ||
 
 patnī tu yādavī tasya sagarbhā pṛṣṭhato 'nvagāt  
 sapatnyā ca garas tasyā dattaḥ pūrvam abhūt kila // 10.33 //
@@ -2773,9 +2773,9 @@ kolisarpā māhiṣakā darvāś colāḥ sakeralāḥ // 10.44 //
 sarve te kṣatriyās tāta dharmas teṣāṃ nirākṛtaḥ  
 vasiṣṭhavacanād rājan sagareṇa mahātmanā //[^207] 10.45 //
 
-khaśās tu ṣārāś cīnāś ca madrāḥ kiṣkandhakās tathā | // 10.45x210-1 //
+khaśās tu ṣārāś cīnāś ca madrāḥ kiṣkandhakās tathā | 10.45\*210:1 ||
 
-kauntalāś ca tathā vaṅgāḥ śālvāḥ kauṅkaṇakās tathā | // 10.45x210-2 //
+kauntalāś ca tathā vaṅgāḥ śālvāḥ kauṅkaṇakās tathā | 10.45\*210:2 ||
 
 sa dharmavijayī rājā vijityemāṃ vasuṃdharām  
 aśvaṃ vicārayām āsa vājimedhāya dīkṣitaḥ // 10.46 //
@@ -2792,27 +2792,27 @@ sa taṃ deśaṃ tadā putraiḥ khānayām āsa pārthivaḥ // 10.47 //
 tam ādipuruṣaṃ devaṃ hariṃ kṛṣṇaṃ prajāpatim  
 viṣṇuṃ kapilarūpeṇa svapantaṃ puruṣaṃ tadā //[^209] 10.48 //
 
-hayam anveṣamāṇās te samantān nyakhanan mahīm | // 10.48x212-1 //
+hayam anveṣamāṇās te samantān nyakhanan mahīm | 10.48\*212:1 ||
 
-prāgudīcyāṃ diśi hayaṃ dadṛśuḥ kapilāntike || 10.48x212-2 ||
+prāgudīcyāṃ diśi hayaṃ dadṛśuḥ kapilāntike || 10.48\*212:2 ||
 
-eṣa vājiharaś cora āste mīlitalocanaḥ | // 10.48x212-3 //
+eṣa vājiharaś cora āste mīlitalocanaḥ | 10.48\*212:3 ||
 
-hanyatāṃ hanyatāṃ pāpa iti ṣaṣṭisahasriṇaḥ | // 10.48x212-4 //
+hanyatāṃ hanyatāṃ pāpa iti ṣaṣṭisahasriṇaḥ | 10.48\*212:4 ||
 
-muṣṭiprahārair ahanann unmimeṣa tadā muniḥ |[^210] // 10.48x212-5 //
+muṣṭiprahārair ahanann unmimeṣa tadā muniḥ |[^210] 10.48\*212:5 ||
 
-sraṣṭāraṃ sarvabhūtānāṃ sādhyaṃnārāyaṇaṃ tathā || 10.48x213-1 ||
+sraṣṭāraṃ sarvabhūtānāṃ sādhyaṃnārāyaṇaṃ tathā || 10.48\*213:1 ||
 
-tasya gatvā samīpe tu so 'yaṃ cora iti bruvan | // 10.48x213-2 //
+tasya gatvā samīpe tu so 'yaṃ cora iti bruvan | 10.48\*213:2 ||
 
-gṛhyatāṃ badhyatām eṣa no 'śvahartā sudurmatiḥ || 10.48x213-3 ||
+gṛhyatāṃ badhyatām eṣa no 'śvahartā sudurmatiḥ || 10.48\*213:3 ||
 
-tatas te pāśam udyamya grahituṃ taṃ mahādyutim | // 10.48x213-4 //
+tatas te pāśam udyamya grahituṃ taṃ mahādyutim | 10.48\*213:4 ||
 
-upākrāmaṃs tadā sarve sagarāḥ kālacoditāḥ |[^211] // 10.48x213-5 //
+upākrāmaṃs tadā sarve sagarāḥ kālacoditāḥ |[^211] 10.48\*213:5 ||
 
-dadṛśuḥ sāgarāḥ sarve sāyudhās taṃpradudruvuḥ | // 10.48x214 //
+dadṛśuḥ sāgarāḥ sarve sāyudhās taṃpradudruvuḥ | 10.48\*214 ||
 
 tasya cakṣuḥsamutthena tejasā pratibudhyataḥ  
 dagdhāḥ sarve mahārāja catvāras tv avaśeṣitāḥ // 10.49 //
@@ -2820,13 +2820,13 @@ dagdhāḥ sarve mahārāja catvāras tv avaśeṣitāḥ // 10.49 //
 barhaketuḥ suketuś ca tathā bhāradratho nṛpaḥ  
 śūraḥ pañcajanaś caiva tasya vaṃśakarā nṛpā //[^212] 10.50 //
 
-aṃśumantaṃ tadājñāpya pātram aśvārtham acyutam | // 10.50x215-1 //
+aṃśumantaṃ tadājñāpya pātram aśvārtham acyutam | 10.50\*215:1 ||
 
-pratīkṣamāṇas tatraiva dīkṣitaḥ saṃvyatiṣṭhata || 10.50x215-2 ||
+pratīkṣamāṇas tatraiva dīkṣitaḥ saṃvyatiṣṭhata || 10.50\*215:2 ||
 
-pitṝṇāṃ padavīṃ gatvā sa dadarśa hariṃ prabhum | // 10.50x215-3 //
+pitṝṇāṃ padavīṃ gatvā sa dadarśa hariṃ prabhum | 10.50\*215:3 ||
 
-mūrdhnā praṇamya taṃ devaṃ prahvībhāvena cāsthitaḥ | // 10.50x215-4 //
+mūrdhnā praṇamya taṃ devaṃ prahvībhāvena cāsthitaḥ | 10.50\*215:4 ||
 
 prādāc ca tasmai bhagavān harir nārāyaṇo varam  
 akṣayaṃ vaṃśam ikṣvākoḥ kīrtiṃ cāpy anivartinīm[^213]  
@@ -2834,7 +2834,7 @@ tataḥ sa bhagavān devo dattvā cāśvaṃvaraṃ dadau |
 sagarāya mahārāja |  
 putraṃ samudraṃ ca vibhuḥ svarge vāsaṃ tathākṣayam //[^214] 10.51 //
 
-putrāṇāṃ cākṣayāṃl lokāṃs tasya yecakṣuṣā hatāḥ | // 10.51cx217 //
+putrāṇāṃ cākṣayāṃl lokāṃs tasya yecakṣuṣā hatāḥ | 10.51c\*217 ||
 
 samudraś cārghyam ādāya vavande taṃ mahīpatim  
 sāgaratvaṃ ca lebhe sa karmaṇā tena tasya ha // 10.52 //
@@ -2862,7 +2862,7 @@ ekaṃ vaṃśadharaṃ tv ekā yatheṣṭaṃ varayatv iti // 10.56 //
 tatraikā jagṛhe putrāṃl lubdhā śūrān bahūṃs tathā  
 ekaṃ vaṃśadharaṃ tv ekā tathety āha tato muniḥ //[^216] 10.57 //
 
-keśiny asūta sagarād asamañjasamātmajam | // 10.57x219 //
+keśiny asūta sagarād asamañjasamātmajam | 10.57\*219 ||
 
 rājā pañcajano nāma babhūva sumahābalaḥ  
 itarā suṣuve tumbaṃ bījapūrṇām iti śrutiḥ // 10.58 //
@@ -2882,7 +2882,7 @@ kumārās te yathākālaṃ sagaraprītivardhanāḥ // 10.61 //
 teṣāṃ nārāyaṇaṃ tejaḥ praviṣṭānāṃ mahātmanām  
 ekaḥ pañcajano nāma putro rājā babhūva ha //[^217] 10.63 //
 
-asamañja iti prāhus tasya putro'ṃśumān abhūt | // 10.63x220 //
+asamañja iti prāhus tasya putro'ṃśumān abhūt | 10.63\*220 ||
 
 sutaḥ pañcajanasyāsīd aṃśumān nāma vīryavān  
 dilīpas tasya tanayaḥ khaṭvāṅga iti viśrutaḥ // 10.64 //
@@ -2895,7 +2895,7 @@ yaḥ sa gaṅgāṃ saricchreṣṭhām avātārayata prabhuḥ[^218]
 kīrtimān sa mahābhāgaḥ śakratulyaparākramaḥ |  
 samudram ānayac caināṃ duhitṛtve tv akalpayat //[^219] 10.66 //
 
-tasmād bhāgīrathī gaṅgā kathyate vaṃśacintakaiḥ | // 10.66x222 //
+tasmād bhāgīrathī gaṅgā kathyate vaṃśacintakaiḥ | 10.66\*222 ||
 
 bhagīrathasuto rājā śruta ity abhiviśrutaḥ  
 nābhāgas tu śrutasyāsīt putraḥ paramadhārmikaḥ // 10.67 //
@@ -2911,25 +2911,25 @@ sudāsas tasya tanayo rājā indrasakho 'bhavat |
 sudāsasya sutas tv āsīt saudāso nāma pārthivaḥ |  
 khyātaḥ kalmāṣapādo vai nāmnā mitrasaho 'bhavat //[^221] 10.70 //
 
-vasiṣṭhas tumahātejāḥ kṣetre kalmāṣapādake | // 10.70x224-1 //
+vasiṣṭhas tumahātejāḥ kṣetre kalmāṣapādake | 10.70\*224:1 ||
 
-aśmakaṃ janayām āsa ikṣvākukulavṛddhaye |[^222] // 10.70x224-2 //
+aśmakaṃ janayām āsa ikṣvākukulavṛddhaye |[^222] 10.70\*224:2 ||
 
-aśmakāc caiva kārūṣo mūlakastatsuto 'bhavat | // 10.70x225-1 //
+aśmakāc caiva kārūṣo mūlakastatsuto 'bhavat | 10.70\*225:1 ||
 
-mūlakasyāpi dharmātmā rājā śataratho 'bhavat || 10.70x225-2 ||
+mūlakasyāpi dharmātmā rājā śataratho 'bhavat || 10.70\*225:2 ||
 
-tasmāc chatarathāj jajñe rājā elabilo balī | // 10.70x225-3 //
+tasmāc chatarathāj jajñe rājā elabilo balī | 10.70\*225:3 ||
 
-āsīd ailabilaḥ śrīmān vṛddhaśarmā pratāpavān || 10.70x225-4 ||
+āsīd ailabilaḥ śrīmān vṛddhaśarmā pratāpavān || 10.70\*225:4 ||
 
-dalas tasyātmajaś cāpi tato jajñe śalo nṛpaḥ | // 10.70x225-5 //
+dalas tasyātmajaś cāpi tato jajñe śalo nṛpaḥ | 10.70\*225:5 ||
 
-ūrṇo nāma sa dharmātmā śalaputro babhūva ha |[^223] // 10.70x225-6 //
+ūrṇo nāma sa dharmātmā śalaputro babhūva ha |[^223] 10.70\*225:6 ||
 
-putro viśvasahas tasya pitṛkanyā vyajāyata |[^224] // 10.70x225A //
+putro viśvasahas tasya pitṛkanyā vyajāyata |[^224] 10.70\*225A ||
 
-rajo nāma sutas tasya śṛṅkhalas tasya cātmajaḥ | // 10.70x225B //
+rajo nāma sutas tasya śṛṅkhalas tasya cātmajaḥ | 10.70\*225B ||
 
 kalmāṣapādasya sutaḥ sarvakarmeti viśrutaḥ  
 anaraṇyas tu putro 'bhūd viśrutaḥ sarvakarmaṇaḥ // 10.71 //
@@ -2937,13 +2937,13 @@ anaraṇyas tu putro 'bhūd viśrutaḥ sarvakarmaṇaḥ // 10.71 //
 anaraṇyasuto nighno nighnaputrau babhūvatuḥ  
 anamitro raghuś caiva pārthivarṣabhasattamau //[^225] 10.72 //
 
-anamitrasutaḥ stambaḥ śaṅkhaṇas tasya cātmajaḥ | // 10.72x226 //
+anamitrasutaḥ stambaḥ śaṅkhaṇas tasya cātmajaḥ | 10.72\*226 ||
 
 anamitras tu dharmātmā vidvān duliduho 'bhavat  
 dilīpas tasya tanayo rāmasya prapitāmahaḥ  
 dīrghabāhur dilīpasya raghur nāmnābhavat sutaḥ //[^226] 10.73 //
 
-ayodhyāyāṃmahārāja raghur āsīn mahābalaḥ | // 10.73x227 //
+ayodhyāyāṃmahārāja raghur āsīn mahābalaḥ | 10.73\*227 ||
 
 ajas tu rāghuto jajñe tathā daśaratho 'py ajāt  
 rāmo daśarathāj jajñe dharmārāmo mahāyaśāḥ // 10.74 //
@@ -2959,35 +2959,35 @@ kṣemadhanvasutas tv āsīd devānīkaḥ pratāpavān
 devānīkasya dāyādo 'hīnagas tu pratāpavān |  
 ahīnagos tu dāyādaḥ sahasvān nāma pārthivaḥ //[^228] 10.77 //
 
-sudhanvanaḥ sutaś caiva tatojajñe nalo nṛpa | // 10.77x229-1 //
+sudhanvanaḥ sutaś caiva tatojajñe nalo nṛpa | 10.77\*229:1 ||
 
-uktho nāma sa dharmātmā nalaputro babhūva ha | // 10.77x229-2 //
+uktho nāma sa dharmātmā nalaputro babhūva ha | 10.77\*229:2 ||
 
-vajranābhaḥ sutas tasya ukthasya ca mahātmanaḥ |[^229] // 10.77x229-3 //
+vajranābhaḥ sutas tasya ukthasya ca mahātmanaḥ |[^229] 10.77\*229:3 ||
 
-pāriyātro mahāyaśāḥ nalas tasyātmajaś caiva |[^230] // 10.70x229A //
+pāriyātro mahāyaśāḥ nalas tasyātmajaś caiva |[^230] 10.70\*229A ||
 
-śaṅkhas tasya suto vidvān dhyuṣitāśva iti śrutaḥ | // 10.77x230-1 //
+śaṅkhas tasya suto vidvān dhyuṣitāśva iti śrutaḥ | 10.77\*230:1 ||
 
-dhyuṣitāśvasuto vidvān rājā viśvasahaḥ kila || 10.77x230-2 ||
+dhyuṣitāśvasuto vidvān rājā viśvasahaḥ kila || 10.77\*230:2 ||
 
-hiraṇyanābhaḥ kauśalyo brahmiṣṭhas tasya cātmajaḥ | // 10.77x230-3 //
+hiraṇyanābhaḥ kauśalyo brahmiṣṭhas tasya cātmajaḥ | 10.77\*230:3 ||
 
-puṣpas tasya suto vidvān arthasiddhis tu tatsutaḥ || 10.77x230-4 ||
+puṣpas tasya suto vidvān arthasiddhis tu tatsutaḥ || 10.77\*230:4 ||
 
-sudarśanaḥ sutas tasya agnivarṇaḥ sudarśanāt | // 10.77x230-5 //
+sudarśanaḥ sutas tasya agnivarṇaḥ sudarśanāt | 10.77\*230:5 ||
 
-agnivarṇasya śīghras tu śīghrasya tu maruḥ sutaḥ || 10.77x230-6 ||
+agnivarṇasya śīghras tu śīghrasya tu maruḥ sutaḥ || 10.77\*230:6 ||
 
-marus tu yogam āsthāya kalāpadvīpam āsthitaḥ | // 10.77x230-7 //
+marus tu yogam āsthāya kalāpadvīpam āsthitaḥ | 10.77\*230:7 ||
 
-tasyāsīd viśrutavataḥ putro rājā bṛhadbalaḥ |[^231] // 10.77x230-8 //
+tasyāsīd viśrutavataḥ putro rājā bṛhadbalaḥ |[^231] 10.77\*230:8 ||
 
-prasusruto marusutaḥ susaṃdhis tasya cātmajaḥ | // 10.77x230A-1 //
+prasusruto marusutaḥ susaṃdhis tasya cātmajaḥ | 10.77\*230A:1 ||
 
-susaṃdhes tu suto marṣaḥ sahasrān nāma nāmataḥ | // 10.77x230A-2 //
+susaṃdhes tu suto marṣaḥ sahasrān nāma nāmataḥ | 10.77\*230A:2 ||
 
-āsīt sahasrataḥ putro rājā viśrutavān iti | // 10.77x230A-3 //
+āsīt sahasrataḥ putro rājā viśrutavān iti | 10.77\*230A:3 ||
 
 nalau dvāv eva vikhyātau purāṇe bharatarṣabha  
 vīrasenātmajaś caiva yaś cekṣvākukulodvahaḥ // 10.78 //
@@ -2999,7 +2999,7 @@ paṭhan samyag imāṃ sṛṣṭim ādityasya vivasvataḥ
 śrāddhadevasya devasya prajānāṃ puṣṭidasya ca  
 prajānān eti sāyujyam ādityasya vivasvataḥ //[^232] 10.80 //
 
-vipāpmā virajāścaiva āyuṣmāṃś ca bhavaty uta | // 10.80x231 //
+vipāpmā virajāścaiva āyuṣmāṃś ca bhavaty uta | 10.80\*231 ||
 
 [^233]
 
@@ -3030,7 +3030,7 @@ evam eva purā praśnaṃ yan māṃ tvaṃ paripṛcchasi // 11.6 //
 tat te nupūrvyā vakṣyāmi bhīṣmeṇodāhṛtaṃ yathā  
 gītaṃ sanatkumāreṇa mārkaṇḍeyāya pṛcchate //[^234] 11.7 //
 
-bhīṣmas tu dharmarājāya proktavān etad acyuta | // 11.7x232 //
+bhīṣmas tu dharmarājāya proktavān etad acyuta | 11.7\*232 ||
 
 yudhiṣṭhira uvāca
 
@@ -3058,7 +3058,7 @@ tāni śrāddhāni dattāni kathaṃ gacchanty atho pitṝn
 kathaṃ ca śaktās te dātuṃ nirayasthāḥ phalaṃ punaḥ  
 ke vā te pitaro nye sma kān yajāmo vayaṃ punaḥ //[^235] 11.13 //
 
-ke ca lokā na jānīmo vayaṃ punar upasthitāḥ | // 11.13x233 //
+ke ca lokā na jānīmo vayaṃ punar upasthitāḥ | 11.13\*233 ||
 
 devā api pitṝn svarge yajantīti ca naḥ śrutaṃ  
 etad icchāmy ahaṃ śrotuṃ vistareṇa mahādyute // 11.14 //
@@ -3087,9 +3087,9 @@ uvāca bharataśreṣṭha prīyamāṇo mayānagha // 11.20 //
 tvayā dāyādavān asmi kṛtārtho mutra ceha ca  
 satputreṇa tvayā putra dharmajñena vipaścitā //[^237] 11.21 //
 
-yathā caturthaṃ dharmasya rakṣitā labhate phalam | // 11.21x235-1 //
+yathā caturthaṃ dharmasya rakṣitā labhate phalam | 11.21\*235:1 ||
 
-pāpasya hi tathā mūḍhaḥ phalaṃ prāpnoty arakṣitā | // 11.21x235-2 //
+pāpasya hi tathā mūḍhaḥ phalaṃ prāpnoty arakṣitā | 11.21\*235:2 ||
 
 mayā ca tava jijñāsā prayuktaiṣā dṛḍhavrata  
 vyavasthānaṃ ca dharmeṣu kartuṃ lokasya cānagha // 11.22 //
@@ -3127,14 +3127,14 @@ te vātha pitaro nye vā kān yajāmo vayaṃ punaḥ // 11.32 //
 kathaṃ ca dattam asmābhiḥ śrāddhaṃ prīṇāti vai pitṝn  
 lokāntaragatāṃs tāta kiṃ nu śrāddhasya vai phalam //[^238] 11.33 //
 
-kān yajanti sma lokā vai sadevanaradānavāḥ | // 11.33x236-1 //
+kān yajanti sma lokā vai sadevanaradānavāḥ | 11.33\*236:1 ||
 
-sayakṣoragagandharvāḥ sakiṃnaramahoragāḥ | // 11.33x236-2 //
+sayakṣoragagandharvāḥ sakiṃnaramahoragāḥ | 11.33\*236:2 ||
 
 atra me saṃśayas tīvraḥ kautūhalam atīva ca  
 tad brūhi mama dharmajña sarvajño hy asi me mataḥ //[^239] 11.34 //
 
-etac chrutvā vacas tasya bhīṣmasyovāca vai pitā | // 11.34x237 //
+etac chrutvā vacas tasya bhīṣmasyovāca vai pitā | 11.34\*237 ||
 
 śaṃtanur uvāca
 
@@ -3195,9 +3195,9 @@ na te tapaḥ sucaritaṃ yena māṃ nāvabudhyase // 12.9 //
 kṣaṇenaiva pramāṇaṃ sa bibhrad anyad anuttamam  
 rūpeṇa na mayā kaścid dṛṣṭapūrvaḥ pumān kvacit //[^242] 12.10 //
 
-sa mām uvāca tejasvī vācā madhurayā punaḥ | // 12.10x238-1 //
+sa mām uvāca tejasvī vācā madhurayā punaḥ | 12.10\*238:1 ||
 
-kautūhalaparijñāne yat tad brahman dadāmi te | // 12.10x238-2 //
+kautūhalaparijñāne yat tad brahman dadāmi te | 12.10\*238:2 ||
 
 sanatkumāra uvāca
 
@@ -3210,9 +3210,9 @@ so smi bhārgava bhadraṃ te kaṃ kāmaṃ karavāṇi te // 12.12 //
 ye tv anye brahmaṇaḥ putrā yavīyāṃsas tu te mama  
 bhrātaraḥ sapta durdharṣā yeṣāṃ vaṃśāḥ pratiṣṭhitāḥ //[^243] 12.13 //
 
-marīcir atrir bhagavān pulastyaḥ pulahaḥ kratuḥ | // 12.13x239-1 //
+marīcir atrir bhagavān pulastyaḥ pulahaḥ kratuḥ | 12.13\*239:1 ||
 
-aṅgirāś ca vasiṣṭhaś ca saptaite brahmaṇaḥ sutāḥ | // 12.13x239-2 //
+aṅgirāś ca vasiṣṭhaś ca saptaite brahmaṇaḥ sutāḥ | 12.13\*239:2 ||
 
 kratur vasiṣṭhaḥ pulahaḥ pulastyo tris tathāṅgirāḥ[^244]  
 marīcis tu tathā vidvān devagandharvasevitāḥ |  
@@ -3296,7 +3296,7 @@ tebhyaḥ puṣṭiṃ prajāś caiva dāsyanti pitaraḥ sadā // 12.38 //
 sarvatra vartamānāṃs tān pitaraḥ sapitāmahāḥ  
 bhāvayiṣyanti satataṃ śrāddhadānena pūjitāḥ //[^245] 12.39 //
 
-evam ājñā kṛtā pūrvaṃ brahmaṇā parameṣṭhinā | // 12.39x241 //
+evam ājñā kṛtā pūrvaṃ brahmaṇā parameṣṭhinā | 12.39\*241 ||
 
 iti tad vacanaṃ satyaṃ bhavatv adya divaukasaḥ  
 putrāś ca pitaraś caiva vayaṃ sarve parasparam // 12.40 //
@@ -3336,9 +3336,9 @@ amūrtayaḥ pitṛgaṇās te vai putrāḥ prajāpateḥ // 13.7 //
 virājasya dvijaśreṣṭha vairājā iti viśrutāḥ  
 yajanti tān devagaṇā vidhidṛṣṭena karmanā //[^248] 13.8 //
 
-manojavāḥ svadhābhakṣāḥ sarvakāmasamanvitāḥ | // 13.8x242-1 //
+manojavāḥ svadhābhakṣāḥ sarvakāmasamanvitāḥ | 13.8\*242:1 ||
 
-ete yogaṃ parityajya mahātmano bhavanty uta | // 13.8x242-2 //
+ete yogaṃ parityajya mahātmano bhavanty uta | 13.8\*242:2 ||
 
 ete vai yogavibhraṣṭā lokān prāpya sanātanān  
 punar yugasahasrānte jāyante brahmavādinaḥ // 13.9 //
@@ -3364,16 +3364,16 @@ aparṇām ekaparṇāṃ ca tṛtīyām ekapāṭalām // 13.15 //
 tapaś carantyaḥ sumahad duścaraṃ devadānavaiḥ  
 lokān saṃtāpayām āsus tās tisraḥ sthāṇujaṃgamān //[^249] 13.16 //
 
-nyagrodham ekaparṇā tu pāṭalaṃ caikapāṭalā | // 13.16x243-1 //
+nyagrodham ekaparṇā tu pāṭalaṃ caikapāṭalā | 13.16\*243:1 ||
 
-āśrite dve aparṇā tu aniketā tapo 'carat | // 13.16x243-2 //
+āśrite dve aparṇā tu aniketā tapo 'carat | 13.16\*243:2 ||
 
-daśavarṣasahasrāṇi duścaraṃ devadānavaiḥ | // 13.16x243-3 //
+daśavarṣasahasrāṇi duścaraṃ devadānavaiḥ | 13.16\*243:3 ||
 
 āhāram ekaparṇena saikaparṇā samācarat  
 pāṭalāpuṣpam ekaṃ ca vidadhe caikapāṭalā //[^250] 13.17 //
 
-pūrṇe pūrṇasahasre tu āhāraṃ dve pracakratuḥ | // 13.17x244 //
+pūrṇe pūrṇasahasre tu āhāraṃ dve pracakratuḥ | 13.17\*244 ||
 
 ekā tatra nirāhārā tāṃ mātā pratyaṣedhayat  
 u mā iti niṣedhantī mātṛsnehena duḥkhitā // 13.18 //
@@ -3381,11 +3381,11 @@ u mā iti niṣedhantī mātṛsnehena duḥkhitā // 13.18 //
 sā tathoktā tayā mātrā devī duṣcaracāriṇī  
 umety evābhavat khyātā triṣu lokeṣu sundarī //[^251] 13.19 //
 
-tathaiva nāmnā teneha viśrutā yogadharmiṇī | // 13.19x245-1 //
+tathaiva nāmnā teneha viśrutā yogadharmiṇī | 13.19\*245:1 ||
 
-etat tu trikumārīkaṃ jagat sthāsyati bhārgava |[^252] // 13.19x245-2 //
+etat tu trikumārīkaṃ jagat sthāsyati bhārgava |[^252] 13.19\*245:2 ||
 
-etāsāṃ tapasā dagdhaṃ yāvad bhūmir dhariṣyati | // 13.19x246 //
+etāsāṃ tapasā dagdhaṃ yāvad bhūmir dhariṣyati | 13.19\*246 ||
 
 tapaḥśarīrāḥ sarvās tās tisro yogabalānvitāḥ[^253]  
 sarvās tā vai mahābhāgāḥ sarvāś ca sthirayauvanāḥ |  
@@ -3395,16 +3395,16 @@ sarvāś ca brahmavādinyaḥ sarvāś caivordhvaretasaḥ // 13.20 //
 umā tāsāṃ variṣṭhā ca jyeṣṭhā ca varavarṇinī  
 mahāyogabalopetā mahādevam upasthitā //[^254] 13.21 //
 
-dattakaś cośanās tasyāḥ putras tu bhṛgunandanaḥ | // 13.21x248 //
+dattakaś cośanās tasyāḥ putras tu bhṛgunandanaḥ | 13.21\*248 ||
 
 asitasyaikaparṇā tu devalasya mahātmanaḥ  
 patnī dattā mahābrahman yogācāryāya dhīmate //[^255] 13.22 //
 
-puṣṭis tāsāṃ kumārīṇāṃ tṛtīyā caikapāṭalā | // 13.22x249-1 //
+puṣṭis tāsāṃ kumārīṇāṃ tṛtīyā caikapāṭalā | 13.22\*249:1 ||
 
-putraṃ śataśalākasya jaigīṣavyam upasthitā | // 13.22x249-2 //
+putraṃ śataśalākasya jaigīṣavyam upasthitā | 13.22\*249:2 ||
 
-tasyāpi śaṅkhalikhitau smṛtau putrāv ayonijau | // 13.22x249-3 //
+tasyāpi śaṅkhalikhitau smṛtau putrāv ayonijau | 13.22\*249:3 ||
 
 jaigīṣavyasya tu tathā viddhi tām ekapāṭalām  
 ete cāpi mahābhāge yogācāryāv upasthite // 13.23 //
@@ -3413,23 +3413,23 @@ lokāḥ somapadā nāma marīcer yatra vai sutāḥ
 pitaro divi vartante devās tān bhāvayanty uta  
 agniṣvāttā iti khyātāḥ sarva evāmitaujasaḥ //[^256] 13.24 //
 
-agniṣvāttāḥ śrutās tatra pitaro ye pariśrutāḥ | // 13.24x250 //
+agniṣvāttāḥ śrutās tatra pitaro ye pariśrutāḥ | 13.24\*250 ||
 
 eteṣāṃ mānasī kanyā acchodā nāma nimnagā  
 acchodaṃ nāma tad divyaṃ saro yasyāḥ samutthitam //[^257] 13.25 //
 
-tayā na dṛṣṭapūrvās te pitaras tu kadācana |[^258] // 13.25x251 //
+tayā na dṛṣṭapūrvās te pitaras tu kadācana |[^258] 13.25\*251 ||
 
-apyamūrtān atha pitṝn sā dadarśa śucismitā |[^259] // 13.25x252 //
+apyamūrtān atha pitṝn sā dadarśa śucismitā |[^259] 13.25\*252 ||
 
-saṃbhūtā mānasī teṣāṃ pitṝn svān nābhijānatī |[^260] // 13.25x253 //
+saṃbhūtā mānasī teṣāṃ pitṝn svān nābhijānatī |[^260] 13.25\*253 ||
 
-vrīḍitā tena duḥkhena babhūva varavarṇinī | // 13.25x254 //
+vrīḍitā tena duḥkhena babhūva varavarṇinī | 13.25\*254 ||
 
 sā dṛṣṭvā pitaraṃ vavre vasuṃ nāmāntarikṣagam  
 nāmnā vasum iti khyātam āyoḥ putraṃ yaśasvinam //[^261] 13.26 //
 
-adrikāpsarasāyuktaṃ vimāne 'dhiṣṭhitaṃ divi | // 13.26x255 //
+adrikāpsarasāyuktaṃ vimāne 'dhiṣṭhitaṃ divi | 13.26\*255 ||
 
 sā tena vyabhicāreṇa manasaḥ kāmacāriṇī  
 pitaraṃ prārthayitvānyaṃ yogabhraṣṭā papāta ha // 13.27 //
@@ -3437,9 +3437,9 @@ pitaraṃ prārthayitvānyaṃ yogabhraṣṭā papāta ha // 13.27 //
 trīṇy apaśyad vimānāni patamānā divaś cyutā  
 trasareṇupramāṇāni sāpaśyat teṣu tān pitṝn //[^262] 13.28 //
 
-apaśyat patamānā sā vimānatrayam antikāt | // 13.28x256-1 //
+apaśyat patamānā sā vimānatrayam antikāt | 13.28\*256:1 ||
 
-trasareṇupramāṇāṃs tāṃs tatrāpaśyat svakān pitṝn | // 13.28x256-2 //
+trasareṇupramāṇāṃs tāṃs tatrāpaśyat svakān pitṝn | 13.28\*256:2 ||
 
 susūkṣmān aparivyaktān agnīn agniṣv ivāhitān  
 trāyadhvaṃ ity uvācārtā patantī tān avākśirāḥ // 13.29 //
@@ -3453,7 +3453,7 @@ bhraṣṭaiśvaryā svadoṣeṇa patasi tvaṃ śucismite // 13.31 //
 yaiḥ kriyante hi karmāṇi śarīrair divi daivataiḥ  
 tair eva tatkarmaphalaṃ prāpnuvantīha devatāḥ //[^263] 13.32 //
 
-manuṣyas tv anyadehena śubhāśubham iti sthitiḥ | // 13.32x257 //
+manuṣyas tv anyadehena śubhāśubham iti sthitiḥ | 13.32\*257 ||
 
 sadyaḥ phalanti karmāṇi devatve pretya mānuṣe[^264]  
 yāni karmāṇi devatve tāni santy eva mānuṣe |  
@@ -3467,7 +3467,7 @@ tasya rājño vasoḥ kanyā tvam apatyaṃ bhaviṣyasi[^265]
 utpannasya pṛthivyāṃ tu mānuṣeṣu mahātmanaḥ |  
 kanyaiva bhūtvā lokān svān punaḥ prāpsyasi durlabhān //[^266] 13.35 //
 
-matsyayonau samutpannā sutā rājño bhaviṣyasi | // 13.35x260 //
+matsyayonau samutpannā sutā rājño bhaviṣyasi | 13.35\*260 ||
 
 parāśarasya dāyādaṃ tvaṃ vipraṃ janayiṣyasi  
 sa vedam ekaṃ brahmarṣiś caturdhā vibhajiṣyati // 13.36 //
@@ -3475,7 +3475,7 @@ sa vedam ekaṃ brahmarṣiś caturdhā vibhajiṣyati // 13.36 //
 mahābhiṣasya putrau ca śaṃtanoḥ kīrtivardhanau  
 vicitravīryaṃ dharmajñaṃ tathā citrāṅgadaṃ prabhum //[^267] 13.37 //
 
-jyeṣṭhaṃ vicitravīryaṃ ca citrāṅgadam ataḥ param | // 13.37x261 //
+jyeṣṭhaṃ vicitravīryaṃ ca citrāṅgadam ataḥ param | 13.37\*261 ||
 
 etān utpādya putrāṃs tvaṃ punar lokān avāpsyasi[^268]  
 prāpyaitat sumahābhāge kutsitena svakarmaṇā |  
@@ -3487,9 +3487,9 @@ aṣṭāviṃśe bhavitrī tvaṃ dvāpare matsyayonijā // 13.39 //
 evam uktā tu dāseyī jātā satyavatī tadā  
 matsyayonau anupamā rājñas tasya vasoḥ sutā //[^269] 13.40 //
 
-adrikā matsyabhūtā sā gaṅgāyamunasaṃgame | // 13.40x263-1 //
+adrikā matsyabhūtā sā gaṅgāyamunasaṃgame | 13.40\*263:1 ||
 
-tasyāṃ jajñe tu sā kanyā rājño vīreṇa caiva hi | // 13.40x263-2 //
+tasyāṃ jajñe tu sā kanyā rājño vīreṇa caiva hi | 13.40\*263:2 ||
 
 baibhrājā nāma te lokā divi bhānti sudarśanāḥ  
 yatra barhiṣado nāma pitaro divi viṣrutāḥ // 13.41 //
@@ -3500,7 +3500,7 @@ nāgāḥ sarpāḥ suparṇāś ca bhāvayanty amitaujasaḥ // 13.42 //
 ete putrā mahātmānaḥ pulastyasya prajāpateḥ  
 mahātmāno mahābhāgās tejoyuktās tapasvinaḥ //[^270] 13.43 //
 
-traya ete gaṇāḥ proktā dharmamūrtidharāḥ śubhāḥ | // 13.43x264 //
+traya ete gaṇāḥ proktā dharmamūrtidharāḥ śubhāḥ | 13.43\*264 ||
 
 eteṣāṃ mānasī kanyā pīvarī nāma viśrutā  
 yogā ca yogapatnī ca yogamātā tathaiva ca  
@@ -3513,7 +3513,7 @@ vyāsād araṇyāṃ saṃbhūto vidhūmo 'gnir iva jvalan // 13.45 //
 sa tasyāṃ pitṛkanyāyāṃ pīvaryāṃ janayiṣyati  
 kanyāṃ putrāṃś ca caturo yogācāryān mahābalān //[^271] 13.46 //
 
-putrāṃś ca caturo yogā+ +cāryā vedeṣu kovidāḥ | // 13.46x265 //
+putrāṃś ca caturo yogā+ +cāryā vedeṣu kovidāḥ | 13.46\*265 ||
 
 kṛṣṇaṃ gauraṃ prabhuṃ śaṃbhuṃ kanyāṃ kṛtvīṃ tathaiva ca[^272]  
 kanyāṃ kīrtimatīṃ ṣaṣṭhīṃ yogamātāṃ ca yoginīm |[^273]  
@@ -3524,11 +3524,11 @@ etān utpādya dharmātmā yogācāryāṇ mahāvratāṇ[^274]
 śrutvā sa janakād dharmān vyāsād amitabuddhimān |  
 mahāyogī tadā gantā punar āvartinīṃ gatim //[^275] 13.48 //
 
-ādityakiraṇopetam apunar mārgam āsthitaḥ |[^276] // 13.48x269 //
+ādityakiraṇopetam apunar mārgam āsthitaḥ |[^276] 13.48\*269 ||
 
-ādityaraśmibhiḥ pīto hy apunar vāram eṣyati |[^277] // 13.48x270 //
+ādityaraśmibhiḥ pīto hy apunar vāram eṣyati |[^277] 13.48\*270 ||
 
-yat tat padam anudvignam avyayaṃ brahma śāśvatam | // 13.48x271 //
+yat tat padam anudvignam avyayaṃ brahma śāśvatam | 13.48\*271 ||
 
 amūrtimantaḥ pitaro dharmamūrtidharā mune  
 kathā yatra samutpannā vṛṣṇyandhakakulānvayā // 13.49 //
@@ -3562,9 +3562,9 @@ agner janma tathā śrutvā śāṇḍilyasya mahātmanaḥ
 dilīpaṃ yajamānaṃ ye paśyanti susamāhitāḥ  
 satyavantaṃ mahātmānaṃ te 'pi svargajito narāḥ //[^279] 13.57 //
 
-yajamāno dilīpas tu tadā dṛṣṭo manīṣibhiḥ |[^280] // 13.57x273 //
+yajamāno dilīpas tu tadā dṛṣṭo manīṣibhiḥ |[^280] 13.57\*273 ||
 
-yasyāśvamedhāvabhṛthe saha tena divaṃ gatāḥ | // 13.57x274 //
+yasyāśvamedhāvabhṛthe saha tena divaṃ gatāḥ | 13.57\*274 ||
 
 susvadhā nāma pitaraḥ kardamasya prajāpateḥ  
 samutpannasya pulahān mahātmāno dvijarṣabhāḥ // 13.58 //
@@ -3575,9 +3575,9 @@ tāṃs tu vaiśyagaṇās tāta bhāvayanti phalārthinaḥ // 13.59 //
 teṣāṃ vai mānasī kanyā virajā nāma viśrutā  
 yayāter jananī brahman mahiṣī nahuṣasya ca //[^281] 13.60 //
 
-tapasā vā prayatnena dṛśyante māṃ svacakṣuṣā | // 13.60x275-1 //
+tapasā vā prayatnena dṛśyante māṃ svacakṣuṣā | 13.60\*275:1 ||
 
-ity ete pitaro devā devāś ca pitaraḥ punaḥ | // 13.60x275-2 //
+ity ete pitaro devā devāś ca pitaraḥ punaḥ | 13.60\*275:2 ||
 
 traya ete gaṇāḥ proktāś caturthaṃ tu nibodha me  
 utpannā ye svadhāyāṃ tu somapā vai kaveḥ sutāḥ // 13.61 //
@@ -3589,9 +3589,9 @@ teṣāṃ vai mānasī kanyā narmadā saritāṃ varā
 yā bhāvayati bhūtāni dakṣiṇāpathagāminī  
 purukutsasya yā patnī trasaddasyor janany api //[^282] 13.63 //
 
-jananī trasadasyoś ca purukutsaparigrahaḥ |[^283] // 13.63x276 //
+jananī trasadasyoś ca purukutsaparigrahaḥ |[^283] 13.63\*276 ||
 
-purukutsasya sā bhāryā trasaddasyuś ca tatsutaḥ | // 13.63x277 //
+purukutsasya sā bhāryā trasaddasyuś ca tatsutaḥ | 13.63\*277 ||
 
 teṣām athābhyupagamān manus tāta yuge yuge  
 pravartayati śrāddhāni naṣṭe dharme prajāpatiḥ // 13.64 //
@@ -3605,23 +3605,23 @@ dattaṃ svadhāṃ purodhāya śrāddhe prīṇāti vai pitṝn // 13.66 //
 somasyāpyāyanaṃ kṛtvā vahner vaivasvatasya ca  
 udagāyanam apy agnāv agnyabhāve 'psu vā punaḥ //[^284] 13.67 //
 
-ajeṣu tāmravarṇeṣu goṣu vā kapilāsu ca | // 13.67x278-1 //
+ajeṣu tāmravarṇeṣu goṣu vā kapilāsu ca | 13.67\*278:1 ||
 
-śṛṅgāmbhaḥpariṣiktāsu snuṣāsu ramaṇīṣu ca | // 13.67x278-2 //
+śṛṅgāmbhaḥpariṣiktāsu snuṣāsu ramaṇīṣu ca | 13.67\*278:2 ||
 
-aprajāsu savatsāsu dātavyāḥ śucipiṇḍakāḥ | // 13.67x278-3 //
+aprajāsu savatsāsu dātavyāḥ śucipiṇḍakāḥ | 13.67\*278:3 ||
 
 pitṝn prīṇāti yo bhaktyā pitaraḥ prīṇayanti tam  
 yacchanti pitaraḥ puṣṭiṃ prajāś ca vipulās tathā  
 svargam ārogyam evātha yad anyad api cepsitam //[^285] 13.68 //
 
-pitaraḥ puṣṭikāmasya prajākāmasya vā punaḥ | // 13.68x279-1 //
+pitaraḥ puṣṭikāmasya prajākāmasya vā punaḥ | 13.68\*279:1 ||
 
-puṣṭiṃ prajāṃ ca svargaṃ ca prayacchanti pitāmahāḥ |[^286] // 13.68x279-2 //
+puṣṭiṃ prajāṃ ca svargaṃ ca prayacchanti pitāmahāḥ |[^286] 13.68\*279:2 ||
 
-āyur dhanaṃ sukhaṃ caiva svargam ārogyam eva ca | // 13.68x280-1 //
+āyur dhanaṃ sukhaṃ caiva svargam ārogyam eva ca | 13.68\*280:1 ||
 
-dadyuḥ pitāmahāḥ prītyā yad anyad vāpi cepsitam | // 13.68x280-2 //
+dadyuḥ pitāmahāḥ prītyā yad anyad vāpi cepsitam | 13.68\*280:2 ||
 
 devakāryād api mune pitṛkāryaṃ viśiṣyate  
 devatānāṃ hi pitaraḥ pūrvam āpyāyanaṃ smṛtam // 13.69 //
@@ -3676,43 +3676,43 @@ bhūyaḥ siddhim anuprāptāḥ sthānaṃ prāpsyanti śāśvatam // 14.8 //
 evaṃ dharme ca te buddhir bhaviṣyati punaḥ punaḥ  
 yogadharme ca nirataḥ prāpsyase siddhim uttamām //[^291] 14.9 //
 
-yogo hi durlabho nityam alpaprajñaiḥ kadācana | // 14.9x281-1 //
+yogo hi durlabho nityam alpaprajñaiḥ kadācana | 14.9\*281:1 ||
 
-labdhvāpi nāśayanty enaṃ vyasanaiḥ kaṭutāmitāḥ || 14.9x281-2 ||
+labdhvāpi nāśayanty enaṃ vyasanaiḥ kaṭutāmitāḥ || 14.9\*281:2 ||
 
-adharmeṣv eva vartante ardayante guruṃ sadā | // 14.9x281-3 //
+adharmeṣv eva vartante ardayante guruṃ sadā | 14.9\*281:3 ||
 
-yācante na tv ayācyāni rakṣanti śaraṇāgatān | // 14.9x281-4 //
+yācante na tv ayācyāni rakṣanti śaraṇāgatān | 14.9\*281:4 ||
 
-nāvamanyanti kṛpaṇān mādyante na dhanoṣmaṇā | // 14.9x281-5 //
+nāvamanyanti kṛpaṇān mādyante na dhanoṣmaṇā | 14.9\*281:5 ||
 
-yuktāhāravihārāś ca yuktaceṣṭāḥ svakarmasu | // 14.9x281-6 //
+yuktāhāravihārāś ca yuktaceṣṭāḥ svakarmasu | 14.9\*281:6 ||
 
-dhyānādhyayanayuktāś ca na naṣṭānugaveṣiṇaḥ || 14.9x281-7 ||
+dhyānādhyayanayuktāś ca na naṣṭānugaveṣiṇaḥ || 14.9\*281:7 ||
 
-nopabhogaratā nityaṃ na māṃsamadhubhakṣaṇāḥ | // 14.9x281-8 //
+nopabhogaratā nityaṃ na māṃsamadhubhakṣaṇāḥ | 14.9\*281:8 ||
 
-na kāmaparamā nityaṃ na viprasevinas tathā || 14.9x281-9 ||
+na kāmaparamā nityaṃ na viprasevinas tathā || 14.9\*281:9 ||
 
-nānāryasaṃkathāsaktā nālasyopahatās tathā | // 14.9x281-10 //
+nānāryasaṃkathāsaktā nālasyopahatās tathā | 14.9\*281:10 ||
 
-nātyantamānasaṃsaktā goṣṭhīṣu niratās tathā | // 14.9x281-11 //
+nātyantamānasaṃsaktā goṣṭhīṣu niratās tathā | 14.9\*281:11 ||
 
-prāpnuvanti narā yogaṃ yogo vai durlabho bhuvi || 14.9x281-12 ||
+prāpnuvanti narā yogaṃ yogo vai durlabho bhuvi || 14.9\*281:12 ||
 
-praśāntāś ca jitakrodhā mānāhaṃkāravarjitāḥ | // 14.9x281-13 //
+praśāntāś ca jitakrodhā mānāhaṃkāravarjitāḥ | 14.9\*281:13 ||
 
-kalyāṇabhājanaṃ ye tu te bhavanti yatavratāḥ || 14.9x281-14 ||
+kalyāṇabhājanaṃ ye tu te bhavanti yatavratāḥ || 14.9\*281:14 ||
 
-evaṃvidhās tu te tāta brāhmaṇā hy abhavaṃs tadā | // 14.9x281-15 //
+evaṃvidhās tu te tāta brāhmaṇā hy abhavaṃs tadā | 14.9\*281:15 ||
 
-smaranti hy ātmano doṣaṃ pramādakṛtam eva tu | // 14.9x281-16 //
+smaranti hy ātmano doṣaṃ pramādakṛtam eva tu | 14.9\*281:16 ||
 
-dhyānādhyayanayuktāś ca śānte vartmani saṃsthitāḥ |[^292] // 14.9x281-17 //
+dhyānādhyayanayuktāś ca śānte vartmani saṃsthitāḥ |[^292] 14.9\*281:17 ||
 
-śāntiṃ te paramām āśu labhante nātra saṃśayaḥ | // 14.9x282-1 //
+śāntiṃ te paramām āśu labhante nātra saṃśayaḥ | 14.9\*282:1 ||
 
-tasmāt tvam api dharmajña yogadharmaparo bhava | // 14.9x282-2 //
+tasmāt tvam api dharmajña yogadharmaparo bhava | 14.9\*282:2 ||
 
 yogadharmād dhi dharmajña na dharmo 'sti viśeṣavān  
 variṣṭhaṃ sarvadharmāṇāṃ taṃ samācara bhārgava // 14.10 //
@@ -3748,9 +3748,9 @@ aṇuhāt pārthivaśreṣṭhāt kāmpilye nagarottame // 15.4 //
 
 bhīṣma uvāca
 
-yathovāca mahābhāgo mārkaṇḍeyo mahātapāḥ | // 15.4x283-1 //
+yathovāca mahābhāgo mārkaṇḍeyo mahātapāḥ | 15.4\*283:1 ||
 
-tasya vaṃśam ahaṃ rājan kīrtayiṣyāmi tac chṛṇu | // 15.4x283-2 //
+tasya vaṃśam ahaṃ rājan kīrtayiṣyāmi tac chṛṇu | 15.4\*283:2 ||
 
 yudhiṣṭhira uvāca
 
@@ -3788,17 +3788,17 @@ yathovāca mahātejā mārkaṇḍeyo mahātapāḥ // 15.13 //
 tasya vaṃśam ahaṃ rājan kīrtayiṣyāmi tac chṛṇu  
 brahmadattasya paurāṇaṃ pauravasya mahātmanaḥ //[^295] 15.14 //
 
-bṛhatkṣatrasya dāyādaḥ suhotro nāma dhārmikaḥ | // 15.14x284-1 //
+bṛhatkṣatrasya dāyādaḥ suhotro nāma dhārmikaḥ | 15.14\*284:1 ||
 
-suhotrasyāpi dāyādo hastī nāma babhūva ha | // 15.14x284-2 //
+suhotrasyāpi dāyādo hastī nāma babhūva ha | 15.14\*284:2 ||
 
-tenedaṃ nirmitaṃ pūrvaṃ puraṃ vai hastināpuram || 15.14x284-3 ||
+tenedaṃ nirmitaṃ pūrvaṃ puraṃ vai hastināpuram || 15.14\*284:3 ||
 
-hastinaś cāpi dāyādās trayaḥ paramadhārmikāḥ | // 15.14x284-4 //
+hastinaś cāpi dāyādās trayaḥ paramadhārmikāḥ | 15.14\*284:4 ||
 
-ajamīḍho dvimīḍhaś ca puramīḍhas tathaiva ca | // 15.14x284-5 //
+ajamīḍho dvimīḍhaś ca puramīḍhas tathaiva ca | 15.14\*284:5 ||
 
-ajamīḍhasya dhūminyāṃ jajñe bṛhadiṣur nṛpa | // 15.14x284-6 //
+ajamīḍhasya dhūminyāṃ jajñe bṛhadiṣur nṛpa | 15.14\*284:6 ||
 
 purumitrasya dāyādo rājā bṛhadiṣur nṛpa  
 bṛhaddhanur bṛhadiṣoḥ putras tasya mahāyaśāḥ[^296]  
@@ -3815,7 +3815,7 @@ vatsaś cāvantako rājā yasyaite pari vatsakāḥ // 15.17 //
 rucirasya tu dāyādaḥ pṛthuṣeṇo mahāyaśāḥ  
 pṛthuṣeṇasya pāras tu pārān nīpo 'tha jajñivān //[^297] 15.18 //
 
-pārasya tanayaḥ śrīmān nīpo nāma mahāyaśāḥ | // 15.18x286 //
+pārasya tanayaḥ śrīmān nīpo nāma mahāyaśāḥ | 15.18\*286 ||
 
 nīpasyaikaśataṃ tāta putrāṇām amitaujasām  
 mahārathānāṃ rājendra śūrāṇāṃ bāhuśālinām  
@@ -3839,13 +3839,13 @@ yogātmā tasya tanayo viṣvaksenaḥ paraṃtapaḥ // 15.24 //
 vibhrājaḥ punar ājātaḥ sukṛteneha karmaṇā  
 brahmadattasya tanayo viṣvaksena iti śrutaḥ //[^298] 15.25 //
 
-cakṣuṣī tasya nirbhinne pakṣiṇyā pūjanīyayā | // 15.25x287-1 //
+cakṣuṣī tasya nirbhinne pakṣiṇyā pūjanīyayā | 15.25\*287:1 ||
 
-suciroṣitayā rājan brahmadattasya veśmani |[^299] // 15.25x287-2 //
+suciroṣitayā rājan brahmadattasya veśmani |[^299] 15.25\*287:2 ||
 
-athāsya putras tv aparo brahmadattasya jajñivān | // 15.25x288-1 //
+athāsya putras tv aparo brahmadattasya jajñivān | 15.25\*288:1 ||
 
-viṣvaksena iti khyāto mahābalaparākramaḥ | // 15.25x288-2 //
+viṣvaksena iti khyāto mahābalaparākramaḥ | 15.25\*288:2 ||
 
 viṣvaksenasya putro 'bhūd daṇḍaseno mahīpatiḥ  
 bhallāṭaś ca kumāro 'bhūd rādheyena hataḥ purā // 15.26 //
@@ -3889,18 +3889,18 @@ kārtir ugrāyudhaḥ so 'tha vīraḥ pauravanandanaḥ |
 babhūva yena vikramya pṛṣatasya pitāmahaḥ  
 nīpo nāma mahārāja pāñcālādhipatir hataḥ //[^302] 15.35 //
 
-ugrāyudhasya dāyādaḥ kṣemyo nāma mahāyaśāḥ || 15.35x291-1 ||
+ugrāyudhasya dāyādaḥ kṣemyo nāma mahāyaśāḥ || 15.35\*291:1 ||
 
-kṣemyāt suvīro nṛpatiḥ suvīrāt tu nṛpaṃjayaḥ | // 15.35x291-2 //
+kṣemyāt suvīro nṛpatiḥ suvīrāt tu nṛpaṃjayaḥ | 15.35\*291:2 ||
 
-nṛpaṃjayād bahuratha ity ete pauravāḥ smṛtāḥ | // 15.35x291-3 //
+nṛpaṃjayād bahuratha ity ete pauravāḥ smṛtāḥ | 15.35\*291:3 ||
 
 sa cāpy ugrāyudhas tāta durbuddhir vairakṛt sadā  
 pradīptacakro balavān nīpāntakaraṇo 'bhavat //[^303] 15.36 //
 
-ugrāyudhas tu durbuddhiḥ straiṇo duṣṭaḥ sadābhavat | // 15.36x292-1 //
+ugrāyudhas tu durbuddhiḥ straiṇo duṣṭaḥ sadābhavat | 15.36\*292:1 ||
 
-rājakanyāṃ jahārātha munipatnīpradharṣakaḥ | // 15.36x292-2 //
+rājakanyāṃ jahārātha munipatnīpradharṣakaḥ | 15.36\*292:2 ||
 
 sa darpapūrṇo hatvājau nīpān anyāṃś ca pārthivān  
 pitary uparate mahyaṃ śrāvayām āsa kilbiṣam // 15.37 //
@@ -3922,7 +3922,7 @@ rāṣṭrasyecchasi cet svasti prāṇānāṃ vā kulasya vā
 adhaḥ prastāraśayane śayānas tena coditaḥ  
 dūtāntaritam etad vai vākyam agniśikhopamam //[^305] 15.42 //
 
-śarīraṃ me 'dahat tasya vākyaṃ caitad durātmanaḥ | // 15.42x294 //
+śarīraṃ me 'dahat tasya vākyaṃ caitad durātmanaḥ | 15.42\*294 ||
 
 tato 'haṃ tasya durbuddher vijñāya matam acyuta  
 ājñaptavān vai saṃgrāme senādhyakṣāṃś ca sarvaśaḥ // 15.43 //
@@ -3968,9 +3968,9 @@ anunīyamāno durbuddhir anunetuṃ na śakyate // 15.55 //
 pravṛttaṃ tasya tac cakram adharmaniratasya vai  
 paradārābhilāṣeṇa sadyas tāta nivartitam //[^306] 15.56 //
 
-na hīdṛśam anāyuṣyaṃ loke kiṃcana vidyate | // 15.56x295-1 //
+na hīdṛśam anāyuṣyaṃ loke kiṃcana vidyate | 15.56\*295:1 ||
 
-yādṛśaṃ puruṣasyeha paradāropasevanam | // 15.56x295-2 //
+yādṛśaṃ puruṣasyeha paradāropasevanam | 15.56\*295:2 ||
 
 na tv ahaṃ tasya jāne vai nivṛttaṃ cakram uttamam  
 hataṃ svakarmaṇā tat tu pūrvaṃ sadbhiś ca ninditam // 15.57 //
@@ -3990,7 +3990,7 @@ hate nīpeśvare caiva hate cogrāyudhe nṛpe // 15.61 //
 āhicchatraṃ svakaṃ rājyaṃ pitryaṃ prāpya mahādyutiḥ  
 drupadasya pitā rājan mamaivānumate tadā //[^307] 15.62 //
 
-tato 'bhūd drupado rājā droṇas tena nirākṛtaḥ | // 15.62x296 //
+tato 'bhūd drupado rājā droṇas tena nirākṛtaḥ | 15.62\*296 ||
 
 tato 'rjunena tarasā nirjitya drupadaṃ raṇe  
 ahicchatraṃ sakāmpilyaṃ droṇāyāthāpavarjitam // 15.63 //
@@ -4014,7 +4014,7 @@ brahmadattatṛtīyānāṃ yogināṃ brahmacāriṇām // 15.68 //
 
 mārkaṇḍeya uvāca[^311]
 
-śrāddhe pratiṣṭhito lokaḥ śrāddhād yogaḥ pravartate | // 16.0x297 //
+śrāddhe pratiṣṭhito lokaḥ śrāddhād yogaḥ pravartate | 16.0\*297 ||
 
 hanta te vartayiṣyāmi śrāddhasya phalam uttamam  
 brahmadattena yat prāptaṃ saptajātiṣu bhārata // 16.1 //
@@ -4022,12 +4022,12 @@ brahmadattena yat prāptaṃ saptajātiṣu bhārata // 16.1 //
 tata eva hi dharmasya buddhir nirvartate śanaiḥ  
 pīḍayāpy atha dharmasya kṛte śrāddhe purānagha //[^312] 16.2 //
 
-yat prāptaṃ brāhmaṇaiḥ pūrvaṃ tan nibodha narottama | // 16.2x298 //
+yat prāptaṃ brāhmaṇaiḥ pūrvaṃ tan nibodha narottama | 16.2\*298 ||
 
 tato 'haṃ nātidharmiṣṭhān kurukṣetre pitṛvratān  
 sanatkumāranirdiṣṭān apaśyaṃ sapta vai dvijān //[^313] 16.3 //
 
-divyena cakṣuṣā tena yān uvāca purā vibhuḥ | // 16.3x299 //
+divyena cakṣuṣā tena yān uvāca purā vibhuḥ | 16.3\*299 ||
 
 vāgduṣṭaḥ krodhano hiṃsraḥ piśunaḥ kavir eva ca  
 khasṛmaḥ pitṛvartī ca nāmabhiḥ karmabhis tathā // 16.4 //
@@ -4107,25 +4107,25 @@ karmaṇā tena te tāta śubhenāśubhavarjitāḥ
 śubhe deśe sariddvīpe saptaivāsañ jalaukasaḥ  
 tyaktvā sahacarīdharmaṃ munayo dharmacāriṇaḥ //[^314] 16.28 //
 
-niḥspṛho nirmamaḥ kṣānto nirdvaṃdvo niṣparigrahaḥ | // 16.28x300-1 //
+niḥspṛho nirmamaḥ kṣānto nirdvaṃdvo niṣparigrahaḥ | 16.28\*300:1 ||
 
-nirvṛttir nibhṛtaś caiva śakunā nāmataḥ smṛtāḥ || 16.28x300-2 ||
+nirvṛttir nibhṛtaś caiva śakunā nāmataḥ smṛtāḥ || 16.28\*300:2 ||
 
-te brahmacāriṇaḥ sarve śakunā dharmacāriṇaḥ | // 16.28x300-3 //
+te brahmacāriṇaḥ sarve śakunā dharmacāriṇaḥ | 16.28\*300:3 ||
 
-nirāhārā jahuḥ prāṇāṃs tapoyuktāḥ sarittaṭe || 16.28x300-4 ||
+nirāhārā jahuḥ prāṇāṃs tapoyuktāḥ sarittaṭe || 16.28\*300:4 ||
 
-atha te sodarā jātā haṃsā mānasacāriṇaḥ | // 16.28x300-5 //
+atha te sodarā jātā haṃsā mānasacāriṇaḥ | 16.28\*300:5 ||
 
-jātismarāḥ susaṃbaddhāḥ saptaiva brahmacāriṇaḥ || 16.28x300-6 ||
+jātismarāḥ susaṃbaddhāḥ saptaiva brahmacāriṇaḥ || 16.28\*300:6 ||
 
-viprayonau yato mohān mithyopacarito guruḥ | // 16.28x300-7 //
+viprayonau yato mohān mithyopacarito guruḥ | 16.28\*300:7 ||
 
-tiryagyonau tato jātāḥ saṃsāre paribabhramuḥ || 16.28x300-8 ||
+tiryagyonau tato jātāḥ saṃsāre paribabhramuḥ || 16.28\*300:8 ||
 
-yadā tu pitṛkāryārthaḥ kṛtaḥ svārthe vyavasthitaiḥ | // 16.28x300-9 //
+yadā tu pitṛkāryārthaḥ kṛtaḥ svārthe vyavasthitaiḥ | 16.28\*300:9 ||
 
-tato jñānaṃ ca jātiṃ ca te hi prāpur guṇottaram | // 16.28x300-10 //
+tato jñānaṃ ca jātiṃ ca te hi prāpur guṇottaram | 16.28\*300:10 ||
 
 sumanā muniḥ suvāk śuddhaḥ pañcamaś chidradarśanaḥ  
 sunetraś ca svatantraś ca śakunā nāmataḥ smṛtāḥ // 16.29 //
@@ -4142,7 +4142,7 @@ tathaiva tatsthitaṃ brahma saṃsāreṣv api vartatām // 16.32 //
 te brahmacāriṇaḥ sarve vihaṅgāḥ kāmacāriṇaḥ  
 yogadharmam anudhyānto viharanti sma tatra ha //[^315] 16.33 //
 
-mānasaṃ tu saraḥ prāpya haṃsā bhūtvā jalaukasaḥ | // 16.33x301 //
+mānasaṃ tu saraḥ prāpya haṃsā bhūtvā jalaukasaḥ | 16.33\*301 ||
 
 teṣāṃ tatra vihaṅgānāṃ caratāṃ sahacāriṇām  
 nīpānām īśvaro rājā vibhrājaḥ pauravānvayaḥ // 16.34 //
@@ -4156,7 +4156,7 @@ dṛṣṭvāyāntaṃ śriyopetaṃ bhaveyam aham īdṛśaḥ // 16.36 //
 yady asti sukṛtaṃ kiṃcit tapo vā niyamo 'pi vā  
 khinno hy asmy upavāsena tapasā niṣphalena ca //[^316] 16.37 //
 
-nṛpatvam aham icchāmi yadi me sukṛtaṃ bhavet | // 16.37x302 //
+nṛpatvam aham icchāmi yadi me sukṛtaṃ bhavet | 16.37\*302 ||
 
 [^317][^318]
 
@@ -4249,7 +4249,7 @@ smṛtimanto 'tra catvāras trayas tu parimohitāḥ // 18.14 //
 svatantras tv aṇuhāj jajñe brahmadatto mahāyaśāḥ  
 yathāsyāsīt pakṣibhāve saṃkalpaḥ pūrvacintitaḥ //[^323] 18.15 //
 
-jñānadhyānatapaḥpūtā vedavedāṅgapāragāḥ | // 18.15x305 //
+jñānadhyānatapaḥpūtā vedavedāṅgapāragāḥ | 18.15\*305 ||
 
 chidradarśī sunetraś ca tathā bābhravyavatsayoḥ  
 jātau śrotriyadāyādau vedavedāṅgapāragau // 18.16 //
@@ -4275,7 +4275,7 @@ asitasya yogadurdharṣā saṃnatir nāma bhārata // 18.22 //
 tām ekabhāvasaṃyuktāṃ lebhe kanyām anuttamām  
 saṃnatiṃ saṃnatimatīṃ devalād yogadharmiṇīm //[^324] 18.23 //
 
-upayeme vidhānena brahmadatto narādhipaḥ | // 18.23x306 //
+upayeme vidhānena brahmadatto narādhipaḥ | 18.23\*306 ||
 
 śeṣās tu cakravākā vai kāmpilye sahacāriṇaḥ  
 te jātāḥ śrotriyakule sudaridre sahodarāḥ // 18.24 //
@@ -4305,7 +4305,7 @@ yathepsitāṃś ca sarvārthān gaccha tāta yathāsukham // 18.31 //
 etāvad uktvā te sarve pūjayitvā ca taṃ guruṃ  
 yogadharmam anuprāpya paramāṃ nirvṛtiṃ yayuḥ //[^326] 18.32 //
 
-yoginaḥ paramātmānaḥ saṃyatenāntarātmanā | // 18.32x308 //
+yoginaḥ paramātmānaḥ saṃyatenāntarātmanā | 18.32\*308 ||
 
 [^327][^328]
 
@@ -4336,7 +4336,7 @@ ko vai pipīlikarutaṃ mānuṣo vettum arhati
 ṛte devaprasādād vai pūrvajātikṛtena vā  
 tapaḥphalena vā rājan vidyayā vā narādhipa //[^329] 19.8 //
 
-yady eṣa vai prabhāvas te sarvasattvarutajñatā | // 19.8x309 //
+yady eṣa vai prabhāvas te sarvasattvarutajñatā | 19.8\*309 ||
 
 sāhaṃ yathaiva jānīyāṃ tathā pratyāyayasva mām  
 prāṇān vāpi parityakṣye rājan satyena te śape // 19.9 //
@@ -4352,9 +4352,9 @@ uvāca cainaṃ bhagavān sarvabhūtānukampakaḥ
 brahmadatta prabhāte tvaṃ kalyāṇaṃ samavāpsyasi  
 ity uktvā bhagavān devas tatraivāntaradhīyata //[^330] 19.12 //
 
-brahmadatto 'pi rājarṣiḥ sarvasattvarutajñatām | // 19.12x310-1 //
+brahmadatto 'pi rājarṣiḥ sarvasattvarutajñatām | 19.12\*310:1 ||
 
-upadiṣya ca bhāryāyai vanāt pratyāgataḥ puram | // 19.12x310-2 //
+upadiṣya ca bhāryāyai vanāt pratyāgataḥ puram | 19.12\*310:2 ||
 
 caturṇāṃ tu pitā yo 'sau brāhmaṇānāṃ mahātmanām  
 ślokaṃ so 'dhītya putrebhyaḥ kṛtakṛtya ivābhavat // 19.13 //
@@ -4537,7 +4537,7 @@ jahāra tarasā sarvān avamatyāṅgiraḥsutān // 20.29 //
 sa yācyamāno devaiś ca tathā devarṣibhiḥ saha  
 naiva vyasarjayat tārāṃ tasmā aṅgirase tadā //[^338] 20.30 //
 
-sa saṃrabdhas tadā tasmin devācāryo bṛhaspatiḥ | // 20.30x316 //
+sa saṃrabdhas tadā tasmin devācāryo bṛhaspatiḥ | 20.30\*316 ||
 
 uśanā tasya jagrāha pārṣṇim aṅgirasas tadā  
 sa hi śiṣyo mahātejāḥ pituḥ pūrvaṃ bṛhaspateḥ // 20.31 //
@@ -4560,13 +4560,13 @@ dadāv aṅgirase tārāṃ svayam eva pitāmahaḥ // 20.36 //
 tām antaḥprasavāṃ dṛṣṭvā vipraḥ prāha bṛhaspatiḥ  
 madīyāyāṃ na te yonau garbho dhāryaḥ kathaṃ cana //[^339] 20.37 //
 
-satyaṃ kathaya me subhru kasya garbhas tavodare | // 20.37x317-1 //
+satyaṃ kathaya me subhru kasya garbhas tavodare | 20.37\*317:1 ||
 
-tyaja tyajāśu durbuddhe matkṣetrād āhitaṃ paraiḥ || 20.37x317-2 ||
+tyaja tyajāśu durbuddhe matkṣetrād āhitaṃ paraiḥ || 20.37\*317:2 ||
 
-nāhaṃ tvāṃ bhasmasāt kuryāṃ striyaṃ sāṃtānike sati | // 20.37x317-3 //
+nāhaṃ tvāṃ bhasmasāt kuryāṃ striyaṃ sāṃtānike sati | 20.37\*317:3 ||
 
-śrutvā bṛhaspater vākyaṃ roṣeṇa vyākulābhavat | // 20.37x317-4 //
+śrutvā bṛhaspater vākyaṃ roṣeṇa vyākulābhavat | 20.37\*317:4 ||
 
 ayonāv asṛjattaṃ tu kumāraṃ dasyuhantamam  
 iṣīkāstambam āsādya jvalantam iva pāvakam // 20.38 //
@@ -4607,7 +4607,7 @@ vaṃśam asya mahārāja kīrtyamānam ataḥ śṛṇu // 20.47 //
 dhanyam āyuṣyam ārogyaṃ puṇyaṃ saṃkalpasādhakam  
 somasya janma śrutvaiva sarvapāpaiḥ pramucyate //[^341] 20.48 //
 
-naro vigatakalmaṣaḥ śraddadhānaḥ prasannātmā | // 20.48x319 //
+naro vigatakalmaṣaḥ śraddadhānaḥ prasannātmā | 20.48\*319 ||
 
 [^342]
 
@@ -4640,15 +4640,15 @@ urvaśyā sahito rājā reme paramayā mudā // 21.8 //
 deśe puṇyatame caiva maharṣibhir abhiṣṭute  
 rājyaṃ sa kārayām āsa prayāge pṛthivīpatiḥ //[^343] 21.9 //
 
-uttare jāhnavītīre pratiṣṭhānemahāyaśāḥ |[^344] // 21.9x320 //
+uttare jāhnavītīre pratiṣṭhānemahāyaśāḥ |[^344] 21.9\*320 ||
 
-eka evapurā devaḥ praṇavaḥ sarvavāṅmayaḥ | // 21.9x321-1 //
+eka evapurā devaḥ praṇavaḥ sarvavāṅmayaḥ | 21.9\*321:1 ||
 
-devo nārāyaṇo nānya eko 'gnivarṇa eva ca || 21.9x321-2 ||
+devo nārāyaṇo nānya eko 'gnivarṇa eva ca || 21.9\*321:2 ||
 
-purūravasa evāsīt trayī tretāmukhe nṛpa | // 21.9x321-3 //
+purūravasa evāsīt trayī tretāmukhe nṛpa | 21.9\*321:3 ||
 
-agninā prajayā rājā lokaṃ gāndharvam eyivān | // 21.9x321-4 //
+agninā prajayā rājā lokaṃ gāndharvam eyivān | 21.9\*321:4 ||
 
 tasya putrā babhūvus te ṣaḍ indropamatejasāḥ  
 divi jātā mahātmāna āyur dhīmān amāvasuḥ[^345]  
@@ -4686,26 +4686,26 @@ rājā paramatejasvī somavaṃśavivardhanaḥ // 21.18 //
 te hṛṣṭamanasaḥ sarve rajiṃ daiteyadānavāḥ  
 ūcur asmajjayāya tvaṃ gṛhāṇa varakārmukam //[^349] 21.19 //
 
-athovāca rajis tatra tayor vaidevadaityayoḥ | // 21.19x324-1 //
+athovāca rajis tatra tayor vaidevadaityayoḥ | 21.19\*324:1 ||
 
-svārthajñaḥ svārtham uddiśya yaśaḥ svaṃ ca prakāśayan | // 21.19x324-2 //
+svārthajñaḥ svārtham uddiśya yaśaḥ svaṃ ca prakāśayan | 21.19\*324:2 ||
 
 rajir uvāca
 
 yadi devagaṇān sarvāñ jitvā śakrapurogamān  
 indro bhavāmi dharmeṇa tato yotsyāmi saṃyuge //[^350] 21.20 //
 
-devāḥ prathamatobhūyaḥ pratīyur hṛṣṭamānasāḥ | // 21.20x325-1 //
+devāḥ prathamatobhūyaḥ pratīyur hṛṣṭamānasāḥ | 21.20\*325:1 ||
 
-evaṃ yatheṣṭaṃ nṛpate kāmaḥ saṃpadyatāṃ tava || 21.20x325-2 ||
+evaṃ yatheṣṭaṃ nṛpate kāmaḥ saṃpadyatāṃ tava || 21.20\*325:2 ||
 
-śrutvā suragaṇānāṃ tu vākyaṃ rājā rajis tadā | // 21.20x325-3 //
+śrutvā suragaṇānāṃ tu vākyaṃ rājā rajis tadā | 21.20\*325:3 ||
 
-papracchāsuramukhyāṃs tu yathā devān apṛcchata || 21.20x325-4 ||
+papracchāsuramukhyāṃs tu yathā devān apṛcchata || 21.20\*325:4 ||
 
-dānavā darpapūrṇās tu svārtham evānugamya ha | // 21.20x325-5 //
+dānavā darpapūrṇās tu svārtham evānugamya ha | 21.20\*325:5 ||
 
-pratyūcus taṃ nṛpavaraṃ sābhimānam idaṃ vacaḥ | // 21.20x325-6 //
+pratyūcus taṃ nṛpavaraṃ sābhimānam idaṃ vacaḥ | 21.20\*325:6 ||
 
 dānavā ūcuḥ
 
@@ -4755,23 +4755,23 @@ tathā tāta kariṣyāmi mā te bhūd viklavaṃ manaḥ // 21.33 //
 tataḥ karma cakārāsya tejaso vardhanaṃ tadā  
 teṣāṃ ca buddhisaṃmoham akarod ṛṣisattamaḥ //[^352] 21.34 //
 
-nāstivādārthaśāstraṃhi dharmavidveṣaṇaṃ param | // 21.34x327-1 //
+nāstivādārthaśāstraṃhi dharmavidveṣaṇaṃ param | 21.34\*327:1 ||
 
-paramaṃ tarkaśāstrāṇām asatāṃ tan manonugam | // 21.34x327-2 //
+paramaṃ tarkaśāstrāṇām asatāṃ tan manonugam | 21.34\*327:2 ||
 
-na hi dharmapradhānānāṃ rocate vai kathāntare || 21.34x327-3 ||
+na hi dharmapradhānānāṃ rocate vai kathāntare || 21.34\*327:3 ||
 
-te tad bṛhaspatikṛtaṃ śāstraṃ śrutvālpacetasaḥ | // 21.34x327-4 //
+te tad bṛhaspatikṛtaṃ śāstraṃ śrutvālpacetasaḥ | 21.34\*327:4 ||
 
-pūrvoktadharmaśāstrāṇām abhavan dveṣiṇaḥ sadā || 21.34x327-5 ||
+pūrvoktadharmaśāstrāṇām abhavan dveṣiṇaḥ sadā || 21.34\*327:5 ||
 
-pracakrur nyāyarahitaṃ tanmataṃ bahu menire | // 21.34x327-6 //
+pracakrur nyāyarahitaṃ tanmataṃ bahu menire | 21.34\*327:6 ||
 
-tenādharmeṇa te pāpāḥ sarva eva kṣayaṃ gatāḥ || 21.34x327-7 ||
+tenādharmeṇa te pāpāḥ sarva eva kṣayaṃ gatāḥ || 21.34\*327:7 ||
 
-trailokyarājyaṃ śakras tu prāpya duṣprāpam eva ca | // 21.34x327-8 //
+trailokyarājyaṃ śakras tu prāpya duṣprāpam eva ca | 21.34\*327:8 ||
 
-bṛhaspatiprasādād dhi parāṃ nirvṛtim abhyagāt | // 21.34x327-9 //
+bṛhaspatiprasādād dhi parāṃ nirvṛtim abhyagāt | 21.34\*327:9 ||
 
 te yadā sma susaṃmūḍhā rāgonmattā vidharmiṇaḥ  
 brahmadviṣaś ca saṃvṛttā hatavīryaparākramāḥ // 21.35 //
@@ -4782,21 +4782,21 @@ hatvā rajisutān sarvān kāmakrodhaparāyaṇān // 21.36 //
 ya idaṃ cyāvanaṃ sthānāt pratiṣṭhāṃ ca śatakratoḥ  
 śṛṇuyād dhārayed vāpi na sa daurātmyam āpnuyāt //[^353] 21.37 //
 
-rajeḥ pañca śatāny āsan putrāṇām amitaujasām | // 21.37x328-1 //
+rajeḥ pañca śatāny āsan putrāṇām amitaujasām | 21.37\*328:1 ||
 
-devair abhyarthito daityān hatvendrāyādadād divam || 21.37x328-2 ||
+devair abhyarthito daityān hatvendrāyādadād divam || 21.37\*328:2 ||
 
-indras tasmai punar hatvā gṛhītvā caraṇau rajeḥ | // 21.37x328-3 //
+indras tasmai punar hatvā gṛhītvā caraṇau rajeḥ | 21.37\*328:3 ||
 
-ātmānam arpayām āsa prahrādādyariśaṅkitaḥ || 21.37x328-4 ||
+ātmānam arpayām āsa prahrādādyariśaṅkitaḥ || 21.37\*328:4 ||
 
-pitary uparate putrā yācamānāya no daduḥ | // 21.37x328-5 //
+pitary uparate putrā yācamānāya no daduḥ | 21.37\*328:5 ||
 
-guruṇā hūyamāne 'gnau balabhit tanayān rajeḥ | // 21.37x328-6 //
+guruṇā hūyamāne 'gnau balabhit tanayān rajeḥ | 21.37\*328:6 ||
 
-avadhīd dhvaṃsitān mārgān na kaś cid avaśeṣitaḥ |[^354] // 21.37x328-7 //
+avadhīd dhvaṃsitān mārgān na kaś cid avaśeṣitaḥ |[^354] 21.37\*328:7 ||
 
-arogaś ca bhavet tāta yāvajjīvam akalmaṣaḥ | // 21.37x329 //
+arogaś ca bhavet tāta yāvajjīvam akalmaṣaḥ | 21.37\*329 ||
 
 [^355]
 
@@ -4814,9 +4814,9 @@ rājyaṃ naicchad yatiḥ pitrā dattaṃ tatpariṇāmavit |
 yatra praviṣṭaḥ puruṣa ātmānaṃ nāvabudhyate |  
 tenāsau mokṣam āsthāya brahmabhūto 'bhavan muniḥ //[^360] 22.2 //
 
-pitari dhvaṃsite sthānād indrāṇyā dharṣaṇād dvijaiḥ | // 22.2x334-1 //
+pitari dhvaṃsite sthānād indrāṇyā dharṣaṇād dvijaiḥ | 22.2\*334:1 ||
 
-prāpito 'jagaratvaṃ vai yayātir abhavan nṛpaḥ | // 22.2x334-2 //
+prāpito 'jagaratvaṃ vai yayātir abhavan nṛpaḥ | 22.2\*334:2 ||
 
 teṣāṃ yayātiḥ pañcānāṃ vijitya vasudhām imām  
 devayānīm uśanasaḥ sutāṃ bhāryām avāpa ha  
@@ -4855,7 +4855,7 @@ sa lohagandho vyanaśat tasyāvabhṛtham etya ha // 22.12 //
 sa ca divyo ratho rājan vasoś cedipates tadā  
 dattaḥ śakreṇa tuṣṭena lebhe tasmād bṛhadrathaḥ //[^362] 22.13 //
 
-bṛhadrathāt krameṇaiva gato bārhadrathaṃ nṛpam | // 22.13x336 //
+bṛhadrathāt krameṇaiva gato bārhadrathaṃ nṛpam | 22.13\*336 ||
 
 tato hatvā jarāsaṃdhaṃ bhīmas taṃ ratham uttamam  
 pradadau vāsudevāya prītyā kauravanandana // 22.14 //
@@ -4886,9 +4886,9 @@ jarāṃ me pratigṛhṇīṣva putra kṛtyāntareṇa vai // 22.21 //
 taruṇas tava rūpeṇa careyaṃ pṛthivīm imām  
 jarāṃ tvayi samādhāya taṃ yaduḥ pratyuvāca ha //[^364] 22.22 //
 
-notsahe jarayā sthātum antarā prāptayā tava | // 22.22x338-1 //
+notsahe jarayā sthātum antarā prāptayā tava | 22.22\*338:1 ||
 
-aviditvā sukhaṃ grāmyaṃ vaitṛṣṇyaṃ naiti pūruṣaḥ | // 22.22x338-2 //
+aviditvā sukhaṃ grāmyaṃ vaitṛṣṇyaṃ naiti pūruṣaḥ | 22.22\*338:2 ||
 
 anirdiṣṭā mayā bhikṣā brāhmaṇasya pratiśrutā  
 anapākṛtya tāṃ rājan na grahīṣyāmi te jarām // 22.23 //
@@ -4924,13 +4924,13 @@ jarāṃ tvayi samādhāya tvaṃ pūro yadi manyase // 22.32 //
 
 pūrur uvāca
 
-ko nu loke manuṣyendra pitur ātmakṛtaḥ pumān | // 22.32x339-1 //
+ko nu loke manuṣyendra pitur ātmakṛtaḥ pumān | 22.32\*339:1 ||
 
-pratikartuṃ kṣamo yasya prasādād vindate param || 22.32x339-2 ||
+pratikartuṃ kṣamo yasya prasādād vindate param || 22.32\*339:2 ||
 
-adhamo 'śraddhayā kuryād akartoccaritaṃ pituḥ | // 22.32x339-3 //
+adhamo 'śraddhayā kuryād akartoccaritaṃ pituḥ | 22.32\*339:3 ||
 
-so 'pi tadvayasā kāmāñ jujuṣo 'vyāhatendrayaḥ | // 22.32x339-4 //
+so 'pi tadvayasā kāmāñ jujuṣo 'vyāhatendrayaḥ | 22.32\*339:4 ||
 
 sa jarāṃ pratijagrāha pituḥ pūruḥ pratāpavān  
 yayātir api rūpeṇa pūroḥ paryacaran mahīm // 22.33 //
@@ -4938,33 +4938,33 @@ yayātir api rūpeṇa pūroḥ paryacaran mahīm // 22.33 //
 sa mārgamāṇaḥ kāmānām antaṃ bharatasattama  
 viśvācyā sahito reme vane caitrarathe prabhuḥ //[^366] 22.34 //
 
-yadāvitṛptaḥ kāmānāṃ bhogeṣu ca narādhipaḥ | // 22.35x340 //
+yadāvitṛptaḥ kāmānāṃ bhogeṣu ca narādhipaḥ | 22.35\*340 ||
 
 sa yadā dadṛśo kāmān vardhamānān mahīpatiḥ  
 tataḥ pūroḥ sakāśād vai svāṃ jarāṃ pratyapadyata //[^367] 22.35 //
 
-varaṃ cāsmai dadau prīto vipulaṃ vaṃśam īśvaraḥ | // 22.35x341-1 //
+varaṃ cāsmai dadau prīto vipulaṃ vaṃśam īśvaraḥ | 22.35\*341:1 ||
 
-ācandrārkagrahā bhūmir bhaved iti matir mama | // 22.35x341-2 //
+ācandrārkagrahā bhūmir bhaved iti matir mama | 22.35\*341:2 ||
 
-apauravā na tu mahī bhaviṣyati kadā cana | // 22.35x341-3 //
+apauravā na tu mahī bhaviṣyati kadā cana | 22.35\*341:3 ||
 
 tatra gāthā mahārāja śṛṇu gītā yayātinā  
 yābhiḥ pratyāharet kāmān sarvaśo 'ṅgāni kūrmavat //[^368] 22.36 //
 
-sa sukhī dhṛtimān dhanyaḥ paratreha ca modate | // 22.36x342 //
+sa sukhī dhṛtimān dhanyaḥ paratreha ca modate | 22.36\*342 ||
 
 na jātu kāmaḥ kāmānām upabhogena śāmyati  
 haviṣā kṛṣṇavartmeva bhūya evābhivardhate //[^369] 22.37 //
 
-yadā na kurute bhāvaṃ sarvabhūteṣv amaṅgalaṃ | // 22.37x343-1 //
+yadā na kurute bhāvaṃ sarvabhūteṣv amaṅgalaṃ | 22.37\*343:1 ||
 
-samadṛṣṭes tadā puṃsaḥ sarvāḥ sukhamayā diśaḥ | // 22.37x343-2 //
+samadṛṣṭes tadā puṃsaḥ sarvāḥ sukhamayā diśaḥ | 22.37\*343:2 ||
 
 yat pṛthivyāṃ vrīhiyavaṃ hiraṇyaṃ paśavaḥ striyaḥ  
 nālam ekasya tat sarvam iti matvā śamaṃ vrajet //[^370] 22.38 //
 
-utpannasya ruroḥ śṛṅgaṃ vardhamānasyavardhate | // 22.38x344 //
+utpannasya ruroḥ śṛṅgaṃ vardhamānasyavardhate | 22.38\*344 ||
 
 yadā bhāvaṃ na kurute sarvabhūteṣu pāpakam  
 karmaṇā manasā vācā brahma saṃpadyate tadā // 22.39 //
@@ -4972,21 +4972,21 @@ karmaṇā manasā vācā brahma saṃpadyate tadā // 22.39 //
 yadānyebhyo na bibheti yadā cāsmān na bibhyati  
 yadā necchati na dveṣṭi brahma saṃpadyate tadā //[^371] 22.40 //
 
-yā dustyajā durmatibhir yā na jīryati jīryataḥ | // 22.40x345-1 //
+yā dustyajā durmatibhir yā na jīryati jīryataḥ | 22.40\*345:1 ||
 
-yo 'sauprāṇāntiko rogas tāṃ tṛṣṇāṃ tyajataḥ sukham || 22.40x345-2 ||
+yo 'sauprāṇāntiko rogas tāṃ tṛṣṇāṃ tyajataḥ sukham || 22.40\*345:2 ||
 
-jīryanti jīryataḥ keśā dantā jīryanti jīryataḥ | // 22.40x345-3 //
+jīryanti jīryataḥ keśā dantā jīryanti jīryataḥ | 22.40\*345:3 ||
 
-dhanāśā jīvitāśā ca jīryato 'pi na jīryati || 22.40x345-4 ||
+dhanāśā jīvitāśā ca jīryato 'pi na jīryati || 22.40\*345:4 ||
 
-yac ca kāmasukhaṃ loke yac ca divyaṃ mahat sukham | // 22.40x345-5 //
+yac ca kāmasukhaṃ loke yac ca divyaṃ mahat sukham | 22.40\*345:5 ||
 
-tṛṣṇākṣayasukhasyaite nārhataḥ ṣoḍaśīṃ kalām |[^372] // 22.40x345-6 //
+tṛṣṇākṣayasukhasyaite nārhataḥ ṣoḍaśīṃ kalām |[^372] 22.40\*345:6 ||
 
-tāṃ tṛṣṇāṃ duḥkhanivahāṃ śarmakāmo drutaṃ tyajet |[^373] // 22.40x345A //
+tāṃ tṛṣṇāṃ duḥkhanivahāṃ śarmakāmo drutaṃ tyajet |[^373] 22.40\*345A ||
 
-cakṣuḥśrotre ca jīryete tṛṣṇaikātaruṇāyate | // 22.40x345B //
+cakṣuḥśrotre ca jīryete tṛṣṇaikātaruṇāyate | 22.40\*345B ||
 
 evam uktvā sa rājarṣiḥ sadāraḥ prāviśad vanam  
 kālena mahatā cāpi cacāra vipulaṃ tapaḥ // 22.41 //
@@ -5004,7 +5004,7 @@ svasthaḥ prajāvān āyuṣmān kīrtimāṃś ca bhaven naraḥ[^374]
 dhanyasya mahato dharmyaṃ śrīmato dhīmatastathā |  
 yayāteś caritaṃ nityam idaṃ śṛṇvan narādhipa //[^375] 22.45 //
 
-mucyate pātakebhyaś ca aputrī na bhavet kadā | // 22.45x347 //
+mucyate pātakebhyaś ca aputrī na bhavet kadā | 22.45\*347 ||
 
 [^376]
 
@@ -5029,9 +5029,9 @@ rājā cābhayado nāma manasyor abhavat sutaḥ // 23.4 //
 tathaivābhayadasyāsīt sudhanvā ca mahīpatiḥ  
 sudhanvanaḥ subāhus tu raudrāśvas tasya cātmajaḥ //[^377] 23.5 //
 
-saṃpātis tasya cātmajaḥ | // 23.5cx348-1 //
+saṃpātis tasya cātmajaḥ | 23.5c\*348:1 ||
 
-saṃpātes tu rahasyātī | // 23.5cx348-2 //
+saṃpātes tu rahasyātī | 23.5c\*348:2 ||
 
 raudrāśvasya daśārṇeyuḥ kṛkaṇeyus tathaiva ca[^378]  
 daśāpsarasi sūnavaḥ |  
@@ -5043,9 +5043,9 @@ kakṣeyuḥ sthaṇḍileyuś ca saṃnateyus tathaiva ca // 23.6 //
 dharmeyuś ca dṛḍheyuś ca vaneyur daśamaḥ smṛtaḥ |  
 vananityo vaneyuś ca putrikāś ca daśa striyaḥ //[^380] 23.7 //
 
-daśaite 'psarasaḥ putrā vaneyuś cāvamaḥ smṛtaḥ | // 23.7x351-1 //
+daśaite 'psarasaḥ putrā vaneyuś cāvamaḥ smṛtaḥ | 23.7\*351:1 ||
 
-ghṛtācyām indriyāṇīva mukhyasya jagadātmanaḥ | // 23.7x351-2 //
+ghṛtācyām indriyāṇīva mukhyasya jagadātmanaḥ | 23.7\*351:2 ||
 
 bhadrā śūdrā ca madrā ca maladā malahā tathā  
 khalā balā ca rājendra taladā surathāpi ca  
@@ -5078,7 +5078,7 @@ kālānalasya dharmajñaḥ sṛñjayo nāma vai sutaḥ // 23.16 //
 sṛñjayasyābhavat putro vīro rājā puraṃjayaḥ  
 janamejayo mahārāja puraṃjayasuto 'bhavat //[^381] 23.17 //
 
-puraṃjayān mahārāja putro 'bhūjjanamejayaḥ | // 23.17x352 //
+puraṃjayān mahārāja putro 'bhūjjanamejayaḥ | 23.17\*352 ||
 
 janamejayasya rājarṣer mahāsālo 'bhavat sutaḥ  
 deveṣu sa parijñātaḥ pratiṣṭhitayaśās tathā // 23.18 //
@@ -5104,15 +5104,15 @@ dṛṣadvatyās tu saṃjajñe śibir auśīnaro nṛpa
 navasya navarāṣṭraṃ tu kṛmes tu kṛmilā purī  
 suvratasya tathāmbaṣṭhā titikṣos tu prajāḥ śṛṇu //[^382] 23.25 //
 
-śibiputrān nibodha me || 23.25cx353-1 ||
+śibiputrān nibodha me || 23.25c\*353:1 ||
 
-śibeś ca putrāś catvāro vīrā vai lokaviśrutāḥ | // 23.25cx353-2 //
+śibeś ca putrāś catvāro vīrā vai lokaviśrutāḥ | 23.25c\*353:2 ||
 
-vṛṣadarbhaḥ suvīraś ca kaikeyo madrakas tathā || 23.25cx353-3 ||
+vṛṣadarbhaḥ suvīraś ca kaikeyo madrakas tathā || 23.25c\*353:3 ||
 
-teṣāṃ janapadāḥ sphītāḥ kaikeyā madrakās tathā | // 23.25cx353-4 //
+teṣāṃ janapadāḥ sphītāḥ kaikeyā madrakās tathā | 23.25c\*353:4 ||
 
-vṛṣadarbhāḥ suvīrāś ca | // 23.25cx353-5 //
+vṛṣadarbhāḥ suvīrāś ca | 23.25c\*353:5 ||
 
 titikṣur abhavad rājā pūrvasyāṃ diśi bhārata  
 uṣadratho mahābāhus tasya phenaḥ suto 'bhavat // 23.26 //
@@ -5180,31 +5180,31 @@ nāmnā jayadrathaṃ nāma yasmād dṛḍharatho nṛpaḥ ||
 dāyādas tasya karṇas tu |  
 tasya putraśataṃ tv āsīd aṅgānāṃ kulavardhanam //[^386] 23.40 //
 
-vikarṇasya sutas tv āsīd aṅgadaḥkulavardhanaḥ |[^387] // 23.40x357 //
+vikarṇasya sutas tv āsīd aṅgadaḥkulavardhanaḥ |[^387] 23.40\*357 ||
 
-bṛhaddarbhasuto yas tu rājā nāmnābṛhanmanāḥ | // 23.40x358-1 //
+bṛhaddarbhasuto yas tu rājā nāmnābṛhanmanāḥ | 23.40\*358:1 ||
 
-tasya patnīdvayam cāsīc caidyasyaite sute śubhe | // 23.40x358-2 //
+tasya patnīdvayam cāsīc caidyasyaite sute śubhe | 23.40\*358:2 ||
 
-yaśodevī ca sattvī ca tābhyāṃ vaṃśaḥ sa bhidhyate || 23.40x358-3 ||
+yaśodevī ca sattvī ca tābhyāṃ vaṃśaḥ sa bhidhyate || 23.40\*358:3 ||
 
-jayadrathas tu rājendra yaśodevyāṃ vyajāyata | // 23.40x358-4 //
+jayadrathas tu rājendra yaśodevyāṃ vyajāyata | 23.40\*358:4 ||
 
-brahmakṣatrottaraḥ sattvyāṃ vijayo nāma viśrutaḥ || 23.40x358-5 ||
+brahmakṣatrottaraḥ sattvyāṃ vijayo nāma viśrutaḥ || 23.40\*358:5 ||
 
-vijayasya dhṛtiḥ putras tasya putro dhṛtavrataḥ | // 23.40x358-6 //
+vijayasya dhṛtiḥ putras tasya putro dhṛtavrataḥ | 23.40\*358:6 ||
 
-dhṛtavratasya putras tu satyakarmā mahāvrataḥ || 23.40x358-7 ||
+dhṛtavratasya putras tu satyakarmā mahāvrataḥ || 23.40\*358:7 ||
 
-satyakarmasutaś cāpi sūtas tv adhirathas tu vai | // 23.40x358-8 //
+satyakarmasutaś cāpi sūtas tv adhirathas tu vai | 23.40\*358:8 ||
 
-yaḥ karṇaṃ pratijagrāha tataḥ karṇas tu sūtajaḥ || 23.40x358-9 ||
+yaḥ karṇaṃ pratijagrāha tataḥ karṇas tu sūtajaḥ || 23.40\*358:9 ||
 
-etad vaḥ kathitaṃ sarvaṃ karṇaṃ prati mahābalam | // 23.40x358-10 //
+etad vaḥ kathitaṃ sarvaṃ karṇaṃ prati mahābalam | 23.40\*358:10 ||
 
-karṇasya vṛṣasenas tu vṛṣas tasyātmajaḥ smṛtaḥ |[^388] // 23.40x358-11 //
+karṇasya vṛṣasenas tu vṛṣas tasyātmajaḥ smṛtaḥ |[^388] 23.40\*358:11 ||
 
-dhārmikaḥ sarvavarṇas tu senastasyātmajo 'bhavat | // 23.40x358A //
+dhārmikaḥ sarvavarṇas tu senastasyātmajo 'bhavat | 23.40\*358A ||
 
 ete 'ṅgavaṃśajāḥ sarve rājānaḥ kīrtitā mayā  
 satyavratā mahātmānaḥ prajāvanto mahārathāḥ // 23.41 //
@@ -5216,9 +5216,9 @@ satyavratā mahātmānaḥ prajāvanto mahārathāḥ // 23.41 //
 
 vaiśaṃpāyana uvāca
 
-anādhṛṣyas tu rājarṣir ṛceyuś caikarāṭ smṛtaḥ | // 23.42x359-1 //
+anādhṛṣyas tu rājarṣir ṛceyuś caikarāṭ smṛtaḥ | 23.42\*359:1 ||
 
-ṛceyor jvalanā nāma bhāryā vai takṣakātmajā | // 23.42x359-2 //
+ṛceyor jvalanā nāma bhāryā vai takṣakātmajā | 23.42\*359:2 ||
 
 ṛceyutanayo rājan matināro mahīpatiḥ  
 matinārasutāś cāsaṃs trayaḥ paramadhārmikāḥ // 23.43 //
@@ -5227,11 +5227,11 @@ taṃsurogho 'pratirathaḥ subāhuś caiva dhārmikaḥ[^390]
 gaurī kanyā cavikhyātā māndhātṛjananī śubhā |  
 sarve vedavratasnātā brahmaṇyāḥ satyavādinaḥ //[^391] 23.44 //
 
-sarvekṛtāstrā balinaḥ sarve yuddhaviśāradāḥ | // 23.44x361-1 //
+sarvekṛtāstrā balinaḥ sarve yuddhaviśāradāḥ | 23.44\*361:1 ||
 
-putro 'pratirathasyāsīt kaṇvaḥ samabhavan nṛpaḥ | // 23.44x361-2 //
+putro 'pratirathasyāsīt kaṇvaḥ samabhavan nṛpaḥ | 23.44\*361:2 ||
 
-medhātithiḥ sutas tasya yasmāt kāṇvo 'bhavad dvijaḥ | // 23.44x361-3 //
+medhātithiḥ sutas tasya yasmāt kāṇvo 'bhavad dvijaḥ | 23.44\*361:3 ||
 
 ilā nāma tu yasyāsīt kanyā vai janamejaya  
 brahmavādiny adhitrī ca taṃsus tām adhyagacchata // 23.45 //
@@ -5249,15 +5249,15 @@ sa sarvadamano nāma nāgāyutabalo mahān // 23.48 //
 cakravartī suto jajñe duḥṣantasya mahāyaśāḥ  
 śakuntalāyāṃ bharato yasya nāmnā stha bhāratāḥ //[^393] 23.49 //
 
-duḥṣantaṃ prati rājāṇaṃ vāg uvācāśarīriṇī | // 23.49x363-1 //
+duḥṣantaṃ prati rājāṇaṃ vāg uvācāśarīriṇī | 23.49\*363:1 ||
 
-mātā bhastrā pituḥ putro yena jātaḥ sa eva saḥ | // 23.49x363-2 //
+mātā bhastrā pituḥ putro yena jātaḥ sa eva saḥ | 23.49\*363:2 ||
 
-bharasva putraṃ duḥṣanta māvamaṃsthāḥ śakuntalām || 23.49x363-3 ||
+bharasva putraṃ duḥṣanta māvamaṃsthāḥ śakuntalām || 23.49\*363:3 ||
 
-retodhāḥ putra unnayati naradeva yamakṣayāt | // 23.49x363-4 //
+retodhāḥ putra unnayati naradeva yamakṣayāt | 23.49\*363:4 ||
 
-tvaṃ cāsya dhātā garbhasya satyam āha śakuntalā | // 23.49x363-5 //
+tvaṃ cāsya dhātā garbhasya satyam āha śakuntalā | 23.49\*363:5 ||
 
 bharatasya vinaṣṭeṣu tanayeṣu mahīpateḥ  
 mātṝṇāṃ tāta kopeṇa yathā te kathitaṃ tadā // 23.50 //
@@ -5265,65 +5265,65 @@ mātṝṇāṃ tāta kopeṇa yathā te kathitaṃ tadā // 23.50 //
 bṛhaspater aṅgirasaḥ putro rājan mahāmuniḥ  
 ayājayad bharadvājo mahadbhiḥ kratubhir vibhuḥ //[^394] 23.51 //
 
-atraivodāharantīmaṃ bharadvājasya dhīmataḥ | // 23.51x364-1 //
+atraivodāharantīmaṃ bharadvājasya dhīmataḥ | 23.51\*364:1 ||
 
-dharmasaṃkramaṇaṃ cāpi marudbhir bharatāya vai | // 23.51x364-2 //
+dharmasaṃkramaṇaṃ cāpi marudbhir bharatāya vai | 23.51\*364:2 ||
 
 pūrvaṃ tu vitathe tasya kṛte vai putrajanmani  
 tato 'tha vitatho nāma bharadvājāt suto 'bhavat //[^395] 23.52 //
 
-tato 'tha vitathe jāte bharatas tu divaṃ yayau | // 23.52x365-1 //
+tato 'tha vitathe jāte bharatas tu divaṃ yayau | 23.52\*365:1 ||
 
-vitathaṃ cābhiṣicyātha bharadvājo vanaṃ yayau |[^396] // 23.52x365-2 //
+vitathaṃ cābhiṣicyātha bharadvājo vanaṃ yayau |[^396] 23.52\*365:2 ||
 
-vitathasya tu dāyādo bhuvamanyur babhūva ha | // 23.52x366-1 //
+vitathasya tu dāyādo bhuvamanyur babhūva ha | 23.52\*366:1 ||
 
-mahābhūtopamāś cāmī catvāro bhuvamanyujāḥ | // 23.52x366-2 //
+mahābhūtopamāś cāmī catvāro bhuvamanyujāḥ | 23.52\*366:2 ||
 
-bṛhatkṣatro mahāvīryo naro gārgyaś ca vīryavān || 23.52x366-3 ||
+bṛhatkṣatro mahāvīryo naro gārgyaś ca vīryavān || 23.52\*366:3 ||
 
-narasya sāṃkṛtiḥ putras tasya putrau mahābalau | // 23.52x366-4 //
+narasya sāṃkṛtiḥ putras tasya putrau mahābalau | 23.52\*366:4 ||
 
-varavī rantidevaś ca te ca kātyāyanāḥ smṛtāḥ || 23.52x366-5 ||
+varavī rantidevaś ca te ca kātyāyanāḥ smṛtāḥ || 23.52\*366:5 ||
 
-dāyādā api gārgyasya śibir vidvān babhūva ha | // 23.52x366-6 //
+dāyādā api gārgyasya śibir vidvān babhūva ha | 23.52\*366:6 ||
 
-smṛtāḥ śaibyās tato gārgyāḥ kṣatrotpannā dvijātayaḥ || 23.52x366-7 ||
+smṛtāḥ śaibyās tato gārgyāḥ kṣatrotpannā dvijātayaḥ || 23.52\*366:7 ||
 
-mahāvīryasutaś cāsīd dhīmān nāmnā purukṣayaḥ | // 23.52x366-8 //
+mahāvīryasutaś cāsīd dhīmān nāmnā purukṣayaḥ | 23.52\*366:8 ||
 
-tasya bhāryā viśālā tu suṣuve tat sutatrayam | // 23.52x366-9 //
+tasya bhāryā viśālā tu suṣuve tat sutatrayam | 23.52\*366:9 ||
 
-traiyākṣaṇaṃ puṣkariṇaṃ tṛtīyaṃ suṣuve kapim || 23.52x366-10 ||
+traiyākṣaṇaṃ puṣkariṇaṃ tṛtīyaṃ suṣuve kapim || 23.52\*366:10 ||
 
-kapīnāṃ pravarā hy ete trayaḥ proktā maharṣayaḥ | // 23.52x366-11 //
+kapīnāṃ pravarā hy ete trayaḥ proktā maharṣayaḥ | 23.52\*366:11 ||
 
-gārgyāḥ saṃkṛtayaḥ kāpyāḥ kṣatrotpannā dvijātayaḥ | // 23.52x366-12 //
+gārgyāḥ saṃkṛtayaḥ kāpyāḥ kṣatrotpannā dvijātayaḥ | 23.52\*366:12 ||
 
-saṃśritāṅgirasaḥ pakṣaṃ sarve jātā mahābalāḥ || 23.52x366-13 ||
+saṃśritāṅgirasaḥ pakṣaṃ sarve jātā mahābalāḥ || 23.52\*366:13 ||
 
-bṛhatkṣatrasya dāyādaḥ suhotro nāma dhārmikaḥ | // 23.52x366-14 //
+bṛhatkṣatrasya dāyādaḥ suhotro nāma dhārmikaḥ | 23.52\*366:14 ||
 
-suhotrasya tu dāyādo hastī nāma babhūva ha | // 23.52x366-15 //
+suhotrasya tu dāyādo hastī nāma babhūva ha | 23.52\*366:15 ||
 
-tenedaṃ nirmitaṃ pūrvaṃ puraṃ gajasamāhvayam || 23.52x366-16 ||
+tenedaṃ nirmitaṃ pūrvaṃ puraṃ gajasamāhvayam || 23.52\*366:16 ||
 
-hastinaś cāpi dāyādās trayaḥ paramakīrtayaḥ | // 23.52x366-17 //
+hastinaś cāpi dāyādās trayaḥ paramakīrtayaḥ | 23.52\*366:17 ||
 
-ajamīḍhasya putrās tu jātāḥ kurukulodvaha || 23.52x366-18 ||
+ajamīḍhasya putrās tu jātāḥ kurukulodvaha || 23.52\*366:18 ||
 
-tapaso 'nte sumahato rājño vṛddhasya dhārmikāḥ | // 23.52x366-19 //
+tapaso 'nte sumahato rājño vṛddhasya dhārmikāḥ | 23.52\*366:19 ||
 
-bharadvājaprasādena jātā vaṃśavivardhanāḥ || 23.52x366-20 ||
+bharadvājaprasādena jātā vaṃśavivardhanāḥ || 23.52\*366:20 ||
 
-ajamīḍhasya keśinyāṃ kaṇvaḥ samabhavat sutaḥ | // 23.52x366-21 //
+ajamīḍhasya keśinyāṃ kaṇvaḥ samabhavat sutaḥ | 23.52\*366:21 ||
 
-medhātithiḥ sutas tasya tasmāt kāṇvāyanāḥ smṛtāḥ | // 23.52x366-22 //
+medhātithiḥ sutas tasya tasmāt kāṇvāyanāḥ smṛtāḥ | 23.52\*366:22 ||
 
 sa cāpi vitathaḥ putrāñ janayām āsa pañca vai  
 suhotraṃ sutahotāraṃ gayaṃ gargaṃ tathaiva ca //[^397] 23.53 //
 
-suhotrasya ca putras tu cyavano nāma dhārmikaḥ | // 23.53x367 //
+suhotrasya ca putras tu cyavano nāma dhārmikaḥ | 23.53\*367 ||
 
 kapilaṃ ca mahātmānaṃ sutahotuḥ sutadvayam  
 kāśikaś ca mahāsattvas tathā gṛtsamatiḥ prabhuḥ // 23.54 //
@@ -5347,9 +5347,9 @@ etasminn eva kāle tu purīṃ vārāṇasīṃ nṛpaḥ
 tasyāṃ tu śaptamātrāyāṃ divodāsaḥ prajeśvaraḥ  
 viṣayānte purīṃ ramyāṃ gomatyāṃ saṃnyaveśayat //[^399] 23.60 //
 
-bhadraśreṇyasya pūrvaṃ tu purī vārāṇasībhavat | // 23.60x369-1 //
+bhadraśreṇyasya pūrvaṃ tu purī vārāṇasībhavat | 23.60\*369:1 ||
 
-yaduvaṃśaprasūtasya tapasy abhiratasya ca | // 23.60x369-2 //
+yaduvaṃśaprasūtasya tapasy abhiratasya ca | 23.60\*369:2 ||
 
 bhadraśreṇyasya putrāṇāṃ śatam uttamadhanvinām  
 hatvā niveśayām āsa divodāsaḥ prajeśvaraḥ // 23.61 //
@@ -5369,13 +5369,13 @@ aṣṭāratho nāma nṛpaḥ suto bhīmarathasya vai
 tena putreṣu bāleṣu prahṛtaṃ tasya bhārata  
 vairasyāntaṃ mahārāja kṣatriyeṇa vidhitsatā //[^401] 23.65 //
 
-so 'py evaṃ putrasaṃhāraṃ kurvan pañcatvamāgataḥ | // 23.65x371 //
+so 'py evaṃ putrasaṃhāraṃ kurvan pañcatvamāgataḥ | 23.65\*371 ||
 
 alarkaḥ kāśirājas tu brahmaṇyaḥ satyasaṃgaraḥ[^402]  
 alarkaṃ prati rājānaṃ śloko gītaḥ purātanam |  
 ṣaṣṭiṃ varṣasahasrāṇi ṣaṣṭiṃ varṣaśatāni ca //[^403] 23.66 //
 
-tasyāsītsumahadrājyaṃ rūpayauvanaśālinaḥ | // 23.66x373 //
+tasyāsītsumahadrājyaṃ rūpayauvanaśālinaḥ | 23.66\*373 ||
 
 yuvā rūpeṇa saṃpanna āsīt kāśikulodvahaḥ  
 lopāmudrāprasādena paramāyur avāpa saḥ // 23.67 //
@@ -5400,7 +5400,7 @@ vatsasya vatsabhūmis tu bhārgabhūmis tu bhārgavāt // 23.71 //
 ete tv aṅgirasaḥ putrā jātā vaṃśe 'tha bhārgave  
 brāhmaṇāḥ kṣatriyā vaiśyāḥ śūdrāś ca bharatarṣabha //[^406] 23.72 //
 
-karmabhis te tapomūlaiḥ sthitāḥkurukulodvaha | // 23.72x376 //
+karmabhis te tapomūlaiḥ sthitāḥkurukulodvaha | 23.72\*376 ||
 
 suhotrasya bṛhat putro bṛhatas tanayās trayaḥ  
 ajamīḍho dvimīḍhaś ca purumīḍhaś ca vīryavān // 23.73 //
@@ -5487,33 +5487,33 @@ ete hy aṅgirasaḥ pakṣaṃ saṃśritāḥ kaṇvamaudgalāḥ ||
 mudgalasya suto jyeṣṭho brahmarṣiḥ sumahātapāḥ |  
 indrasenā yato garbhaṃ vadhryaśvaṃ pratyapadyata //[^408] 23.99 //
 
-vadhryaśvān mithunaṃjajñe menakāyām iti śrutiḥ | // 23.99x378-1 //
+vadhryaśvān mithunaṃjajñe menakāyām iti śrutiḥ | 23.99\*378:1 ||
 
-divodāsaś ca rājarṣir ahalyā ca yaśasvinī || 23.99x378-2 ||
+divodāsaś ca rājarṣir ahalyā ca yaśasvinī || 23.99\*378:2 ||
 
-śaradvatasya dāyādam ahalyā saṃprasūyata | // 23.99x378-3 //
+śaradvatasya dāyādam ahalyā saṃprasūyata | 23.99\*378:3 ||
 
-śatānandam ṛṣiśreṣṭhaṃ tasyāpi sumahāyaśāḥ | // 23.99x378-4 //
+śatānandam ṛṣiśreṣṭhaṃ tasyāpi sumahāyaśāḥ | 23.99\*378:4 ||
 
-putraḥ satyadhṛtir nāma dhanurvedasya pāragaḥ || 23.99x378-5 ||
+putraḥ satyadhṛtir nāma dhanurvedasya pāragaḥ || 23.99\*378:5 ||
 
-tasya satyadhṛte reto dṛṣṭvāpsarasam agrataḥ | // 23.99x378-6 //
+tasya satyadhṛte reto dṛṣṭvāpsarasam agrataḥ | 23.99\*378:6 ||
 
-atha skannaṃ śarastambe mithunaṃ samapadyata || 23.99x378-7 ||
+atha skannaṃ śarastambe mithunaṃ samapadyata || 23.99\*378:7 ||
 
-kṛpayā tac ca jagrāha śaṃtanur mṛgayāṃ gataḥ | // 23.99x378-8 //
+kṛpayā tac ca jagrāha śaṃtanur mṛgayāṃ gataḥ | 23.99\*378:8 ||
 
-kṛpaḥ smṛtaḥ sa vai tasmād gautamī ca kṛpī tathā | // 23.99x378-9 //
+kṛpaḥ smṛtaḥ sa vai tasmād gautamī ca kṛpī tathā | 23.99\*378:9 ||
 
-ete śāradvatāḥ proktā ete te gautamāḥ smṛtāḥ || 23.99x378-10 ||
+ete śāradvatāḥ proktā ete te gautamāḥ smṛtāḥ || 23.99\*378:10 ||
 
-ata ūrdhvaṃ pravakṣyāmi divodāsasya saṃtatim | // 23.99x378-11 //
+ata ūrdhvaṃ pravakṣyāmi divodāsasya saṃtatim | 23.99\*378:11 ||
 
-divodāsasya dāyādo brahmarṣir mitrayur nṛpaḥ || 23.99x378-12 ||
+divodāsasya dāyādo brahmarṣir mitrayur nṛpaḥ || 23.99\*378:12 ||
 
-maitreyāṇāṃ tataḥ somo maitreyās tu tataḥ smṛtāḥ | // 23.99x378-13 //
+maitreyāṇāṃ tataḥ somo maitreyās tu tataḥ smṛtāḥ | 23.99\*378:13 ||
 
-ete vipañcitāḥ pakṣāḥ kṣatropetās tu bhārgavāḥ | // 23.99x378-14 //
+ete vipañcitāḥ pakṣāḥ kṣatropetās tu bhārgavāḥ | 23.99\*378:14 ||
 
 āsīt pañcavanaḥ putraḥ sṛñjayasya mahātmanaḥ  
 sutaḥ pañcavanasyāpi somadatto mahīpatiḥ // 23.100 //
@@ -5521,16 +5521,16 @@ sutaḥ pañcavanasyāpi somadatto mahīpatiḥ // 23.100 //
 somadattasya dāyādaḥ sahadevo mahāyaśāḥ  
 sahadevasutaś cāpi somako nāma pārthivaḥ //[^409] 23.101 //
 
-ajamīḍhāt punar jātaḥ kṣīṇe vaṃśe tu somakaḥ | // 23.101x379 //
+ajamīḍhāt punar jātaḥ kṣīṇe vaṃśe tu somakaḥ | 23.101\*379 ||
 
 somakasya suto jantur yasya putraśataṃ babhau  
 teṣāṃ yavīyān pṛṣato drupadasya pitā prabhuḥ //[^410] 23.102 //
 
-dhṛṣṭadyumnaḥ tudrupadād dhṛṣṭaketuś ca tatsutaḥ || 23.102x380-1 ||
+dhṛṣṭadyumnaḥ tudrupadād dhṛṣṭaketuś ca tatsutaḥ || 23.102\*380:1 ||
 
-ājamīḍhāḥ smṛtā hy ete mahātmānas tu somakāḥ | // 23.102x380-2 //
+ājamīḍhāḥ smṛtā hy ete mahātmānas tu somakāḥ | 23.102\*380:2 ||
 
-putrāṇām ajamīḍhasya somakatvaṃ mahātmanaḥ | // 23.102x380-3 //
+putrāṇām ajamīḍhasya somakatvaṃ mahātmanaḥ | 23.102\*380:3 ||
 
 mahiṣī tv ajamīḍhasya dhūminī putragṛddhinī  
 tṛtīyā tava pūrveṣāṃ jananī pṛthivīpate // 23.103 //
@@ -5547,9 +5547,9 @@ dhūminyā sa tayā devyā ajamīḍhaḥ sameyivān
 ṛkṣāt saṃvaraṇo jajñe kuruḥ saṃvaraṇāt tathā  
 yaḥ prayāgād apakramya kurukṣetraṃ cakāra ha //[^411] 23.107 //
 
-tad vaitat sa mahābhāgo varṣāṇi subahūny atha | // 23.107x381-1 //
+tad vaitat sa mahābhāgo varṣāṇi subahūny atha | 23.107\*381:1 ||
 
-tapyamāne tadā śakro yatrāsya varado babhau | // 23.107x381-2 //
+tapyamāne tadā śakro yatrāsya varado babhau | 23.107\*381:2 ||
 
 puṇyaṃ ca ramaṇīyaṃ ca puṇyakṛdbhir niṣevitam  
 tasyānvavāyaḥ sumahān yasya nāmnā stha kauravāḥ // 23.108 //
@@ -5557,49 +5557,49 @@ tasyānvavāyaḥ sumahān yasya nāmnā stha kauravāḥ // 23.108 //
 kuroś ca putrāś catvāraḥ sudhanvā sudhanus tathā  
 parīkṣic ca mahābāhuḥ pravaraś cārimejayaḥ //[^412] 23.109 //
 
-sudhanvanas tu dāyādaḥ suhotro matimān smṛtaḥ | // 23.109x382-1 //
+sudhanvanas tu dāyādaḥ suhotro matimān smṛtaḥ | 23.109\*382:1 ||
 
-cyavanas tasya putras tu rājā dharmārthakovidaḥ || 23.109x382-2 ||
+cyavanas tasya putras tu rājā dharmārthakovidaḥ || 23.109\*382:2 ||
 
-cyavanāt kṛtayajñas tu iṣṭvā yajñaiḥ sa dharmavit | // 23.109x382-3 //
+cyavanāt kṛtayajñas tu iṣṭvā yajñaiḥ sa dharmavit | 23.109\*382:3 ||
 
-viśrutaṃ janayām āsa putram indrasakhaṃ nṛpaḥ || 23.109x382-4 ||
+viśrutaṃ janayām āsa putram indrasakhaṃ nṛpaḥ || 23.109\*382:4 ||
 
-caidyoparicaraṃ vīraṃ vasuṃ nāmāntarikṣagam | // 23.109x382-5 //
+caidyoparicaraṃ vīraṃ vasuṃ nāmāntarikṣagam | 23.109\*382:5 ||
 
-caidyoparicarāj jajñe girikā sapta mānavān || 23.109x382-6 ||
+caidyoparicarāj jajñe girikā sapta mānavān || 23.109\*382:6 ||
 
-mahāratho magadharāḍ viśruto yo bṛhadrathaḥ | // 23.109x382-7 //
+mahāratho magadharāḍ viśruto yo bṛhadrathaḥ | 23.109\*382:7 ||
 
-pratyagrahaḥ kuśaś caiva yam āhur maṇivāhanam | // 23.109x382-8 //
+pratyagrahaḥ kuśaś caiva yam āhur maṇivāhanam | 23.109\*382:8 ||
 
-mārutaś ca yaduś caiva matsyakālī ca sattamaḥ || 23.109x382-9 ||
+mārutaś ca yaduś caiva matsyakālī ca sattamaḥ || 23.109\*382:9 ||
 
-bṛhadrathasya dāyādaḥ kuśāgro nāma viśrutaḥ | // 23.109x382-10 //
+bṛhadrathasya dāyādaḥ kuśāgro nāma viśrutaḥ | 23.109\*382:10 ||
 
-kuśāgrasyātmajo vidvān ṛṣabho nāma vīryavān || 23.109x382-11 ||
+kuśāgrasyātmajo vidvān ṛṣabho nāma vīryavān || 23.109\*382:11 ||
 
-dāyādas tasya vikrānto rājā satyahitaḥ smṛtaḥ | // 23.109x382-12 //
+dāyādas tasya vikrānto rājā satyahitaḥ smṛtaḥ | 23.109\*382:12 ||
 
-tasya putraḥ sa dharmātmā nāmnā ūrjas tu jajñivān | // 23.109x382-13 //
+tasya putraḥ sa dharmātmā nāmnā ūrjas tu jajñivān | 23.109\*382:13 ||
 
-ūrjasya saṃbhavaḥ putro yasya jajñe sa vīryavān || 23.109x382-14 ||
+ūrjasya saṃbhavaḥ putro yasya jajñe sa vīryavān || 23.109\*382:14 ||
 
-śakale dve sa vai jāto jarayā saṃdhitaḥ sa tu | // 23.109x382-15 //
+śakale dve sa vai jāto jarayā saṃdhitaḥ sa tu | 23.109\*382:15 ||
 
-jarayā saṃdhito yasmāj jarāsaṃdhas tataḥ smṛtaḥ || 23.109x382-16 ||
+jarayā saṃdhito yasmāj jarāsaṃdhas tataḥ smṛtaḥ || 23.109\*382:16 ||
 
-sarvakṣatrasya jetāsau jarāsaṃdho mahābalaḥ | // 23.109x382-17 //
+sarvakṣatrasya jetāsau jarāsaṃdho mahābalaḥ | 23.109\*382:17 ||
 
-jarāsaṃdhasya putro vai sahadevaḥ pratāpavān || 23.109x382-18 ||
+jarāsaṃdhasya putro vai sahadevaḥ pratāpavān || 23.109\*382:18 ||
 
-sahadevātmajaḥ śrīmān udāyiḥ sa mahāyaśāḥ | // 23.109x382-19 //
+sahadevātmajaḥ śrīmān udāyiḥ sa mahāyaśāḥ | 23.109\*382:19 ||
 
-udāyir janayām āsa putraṃ paramadhārmikam | // 23.109x382-20 //
+udāyir janayām āsa putraṃ paramadhārmikam | 23.109\*382:20 ||
 
-śrutadharmeti nāmānaṃ magadhān yo 'vasad vibhuḥ |[^413] // 23.109x382-21 //
+śrutadharmeti nāmānaṃ magadhān yo 'vasad vibhuḥ |[^413] 23.109\*382:21 ||
 
-vṛṣabhasya tudāyādaḥ puṣpavān nāma dhārmikaḥ | // 23.109x382A //
+vṛṣabhasya tudāyādaḥ puṣpavān nāma dhārmikaḥ | 23.109\*382A ||
 
 parīkṣitas tu tanayo dhārmiko janamejayaḥ[^414]  
 janamejayasya dāyādās traya eva mahārathāḥ |[^415]  
@@ -5607,7 +5607,7 @@ jahnos tukathayiṣyāmi yatra jāto 'si pārthiva ||
 jahnus tv ajanayat putraṃ surathaṃ nāma bhūmipam |  
 śrutaseno 'grasenau ca bhīmasenaś ca nāmataḥ //[^416] 23.110 //
 
-ete sarve mahābhāgā vikrāntā balaśālinaḥ | // 23.110x385 //
+ete sarve mahābhāgā vikrāntā balaśālinaḥ | 23.110\*385 ||
 
 janamejayasya putrau tu suratho matimāṃs tathā  
 surathasya tu vikrāntaḥ putro jajñe vidūrathaḥ // 23.111 //
@@ -5633,11 +5633,11 @@ cyavanasya putraḥ kṛtaka iṣṭaś cāsīn mahātmanaḥ // 23.117 //
 
 śāṃtanus tv abhavad rājā kauravāṇāṃ dhuraṃdharaḥ //[^417] 23.118 //
 
-śāṃtanoḥsaṃpravakṣyāmi yatra jāto 'si pārthiva || 23.118x386-1 ||
+śāṃtanoḥsaṃpravakṣyāmi yatra jāto 'si pārthiva || 23.118\*386:1 ||
 
-gāṅgaṃ devavrataṃ nāma putraṃ so 'janayat prabhuḥ | // 23.118x386-2 //
+gāṅgaṃ devavrataṃ nāma putraṃ so 'janayat prabhuḥ | 23.118\*386:2 ||
 
-sa tu bhīṣma iti khyātaḥ pāṇḍavānāṃ pitāmahaḥ | // 23.118x386-3 //
+sa tu bhīṣma iti khyātaḥ pāṇḍavānāṃ pitāmahaḥ | 23.118\*386:3 ||
 
 kālī vicitravīryaṃ tu janayām āsa bhārata  
 śāṃtanor dayitaṃ putraṃ dharmātmānam akalmaṣam // 23.119 //
@@ -5645,9 +5645,9 @@ kālī vicitravīryaṃ tu janayām āsa bhārata
 kṛṣṇadvaipāyanac caiva kṣetre vaicitravīryake  
 dhṛtarāṣṭraṃ ca pāṇḍuṃ ca viduraṃ cāpy ajījanat //[^418] 23.120 //
 
-dhṛtarāṣṭras tu gāndhāryāṃ putrānajanayac chatam | // 23.120x387-1 //
+dhṛtarāṣṭras tu gāndhāryāṃ putrānajanayac chatam | 23.120\*387:1 ||
 
-teṣāṃ duryodhanaḥ śreṣṭhaḥ sarveṣām eva sa prabhuḥ | // 23.120x387-2 //
+teṣāṃ duryodhanaḥ śreṣṭhaḥ sarveṣām eva sa prabhuḥ | 23.120\*387:2 ||
 
 pāṇḍor dhanaṃjayaḥ putraḥ saubhadras tasya cātmajaḥ  
 abhimanyoḥ parīkṣit tu pitā tava janeśvara // 23.121 //
@@ -5690,11 +5690,11 @@ anos tu putro dharmo 'bhūd dhṛtas tasyātmajo 'bhavat
 dhṛtāt tu duduho jajñe pracetās tasya cātmajaḥ  
 pracetasaḥ sucetās tu kīrtitā hy anavo mayā //[^419] 23.133 //
 
-yador vaṃśaṃpravakṣyāmi jyeṣṭhasyottamatejasaḥ | // 23.133x388-1 //
+yador vaṃśaṃpravakṣyāmi jyeṣṭhasyottamatejasaḥ | 23.133\*388:1 ||
 
-vistareṇanupūrvyā ca gadato me niśāmaya |[^420] // 23.133x388-2 //
+vistareṇanupūrvyā ca gadato me niśāmaya |[^420] 23.133\*388:2 ||
 
-yasya śravaṇamātreṇa pātakebhyaḥpramucyate | // 23.133x389 //
+yasya śravaṇamātreṇa pātakebhyaḥpramucyate | 23.133\*389 ||
 
 babhūvus tu yadoḥ putrāḥ pañca devasutopamāḥ  
 sahasradaḥ payodaś ca kroṣṭā nīlo 'ñjikas tathā // 23.134 //
@@ -5707,23 +5707,23 @@ hehayaś ca hayaś caiva rājan veṇuhayas tathā // 23.135 //
 hehayasyābhavat putro dharmanetra iti śrutaḥ  
 dharmanetrasya kāntas tu kāntaputrās tato 'bhavan //[^422] 23.136 //
 
-sāhañjasya mahiṣmāṃs tu bhadraśreṇyaś catatsutaḥ |[^423] // 23.136x391 //
+sāhañjasya mahiṣmāṃs tu bhadraśreṇyaś catatsutaḥ |[^423] 23.136\*391 ||
 
-sāhañjanī nāmapurī tena rājñā niveśitā || 23.136x392-1 ||
+sāhañjanī nāmapurī tena rājñā niveśitā || 23.136\*392:1 ||
 
-sāhañjasya tu dāyādo mahiṣmān nāma pārthivaḥ | // 23.136x392-2 //
+sāhañjasya tu dāyādo mahiṣmān nāma pārthivaḥ | 23.136\*392:2 ||
 
-māhiṣmatī nāma purī yena rājñā niveśitā || 23.136x392-3 ||
+māhiṣmatī nāma purī yena rājñā niveśitā || 23.136\*392:3 ||
 
-āsīn mahiṣmataḥ putro bhadraśreṇyaḥ pratāpavān |[^424] // 23.136x392-4 //
+āsīn mahiṣmataḥ putro bhadraśreṇyaḥ pratāpavān |[^424] 23.136\*392:4 ||
 
-vārāṇasyadhipo rājā kathitaḥ pūrvam eva tu |[^425] // 23.136x393 //
+vārāṇasyadhipo rājā kathitaḥ pūrvam eva tu |[^425] 23.136\*393 ||
 
-bhadraśreṇyasya dāyādo durdamo nāma viśrutaḥ || 23.136x394-1 ||
+bhadraśreṇyasya dāyādo durdamo nāma viśrutaḥ || 23.136\*394:1 ||
 
-durdamasya suto dhīmān kanako nāma nāmataḥ | // 23.136x394-2 //
+durdamasya suto dhīmān kanako nāma nāmataḥ | 23.136\*394:2 ||
 
-kanakasya tu dāyādāś catvāro lokaviśrutāḥ | // 23.136x394-3 //
+kanakasya tu dāyādāś catvāro lokaviśrutāḥ | 23.136\*394:3 ||
 
 kṛtavīryaḥ kṛtaujāś ca kṛtadhanvā tathaiva ca  
 kṛtāgniś ca caturtho 'bhūt kṛtavīryāt tathārjunaḥ // 23.137 //
@@ -5764,88 +5764,88 @@ varīdāsātmajo vidvān mahimnā tasya vismitaḥ // 23.148 //
 na nūnaṃ kārtavīryasya gatiṃ yāsyanti pārthivāḥ  
 yajñair dānais tapobhir vā vikrameṇa śrutena vā //[^426] 23.149 //
 
-pañcāśītisahasrāṇi avyāhatabalaḥ samāḥ | // 23.149x395-1 //
+pañcāśītisahasrāṇi avyāhatabalaḥ samāḥ | 23.149\*395:1 ||
 
-akarod arjuno rājyaṃ hariṃ caivānvahaṃ smaran | // 23.149x395-2 //
+akarod arjuno rājyaṃ hariṃ caivānvahaṃ smaran | 23.149\*395:2 ||
 
-anaṣṭavittasmaraṇe bubhuje 'kṣayyaṣaḍvasu | // 23.149x395-3 //
+anaṣṭavittasmaraṇe bubhuje 'kṣayyaṣaḍvasu | 23.149\*395:3 ||
 
 sa hi saptasu dvīpeṣu khaḍgī carmī śarāsanī  
 rathī dvīpān anucaran yogī saṃdṛśyate nṛbhiḥ //[^427] 23.150 //
 
-anaṣṭadravyatā caiva na śoko na ca vibhramaḥ | // 23.150x396-1 //
+anaṣṭadravyatā caiva na śoko na ca vibhramaḥ | 23.150\*396:1 ||
 
-prabhāveṇa mahārājñaḥ prajā dharmeṇa rakṣataḥ || 23.150x396-2 ||
+prabhāveṇa mahārājñaḥ prajā dharmeṇa rakṣataḥ || 23.150\*396:2 ||
 
-sa sarvaratnabhāk samrāṭ cakravartī babhūva ha | // 23.150x396-3 //
+sa sarvaratnabhāk samrāṭ cakravartī babhūva ha | 23.150\*396:3 ||
 
-sa eva paśupālo 'bhūt kṣetrapālaḥ sa eva ca | // 23.150x396-4 //
+sa eva paśupālo 'bhūt kṣetrapālaḥ sa eva ca | 23.150\*396:4 ||
 
-sa eva vṛṣṭyā parjanyo yogitvād arjuno 'bhavat || 23.150x396-5 ||
+sa eva vṛṣṭyā parjanyo yogitvād arjuno 'bhavat || 23.150\*396:5 ||
 
-sa vai bāhusahasreṇa jyāghātakaṭhinatvacā | // 23.150x396-6 //
+sa vai bāhusahasreṇa jyāghātakaṭhinatvacā | 23.150\*396:6 ||
 
-bhāti raśmisahasreṇa śaradīva ca bhāskaraḥ || 23.150x396-7 ||
+bhāti raśmisahasreṇa śaradīva ca bhāskaraḥ || 23.150\*396:7 ||
 
-sa hi nāgān manuṣyeṣu māhiṣmatyāṃ mahādyutiḥ | // 23.150x396-8 //
+sa hi nāgān manuṣyeṣu māhiṣmatyāṃ mahādyutiḥ | 23.150\*396:8 ||
 
-karkoṭakasutāñ jitvā puryāṃ tasyāṃ nyaveśayat || 23.150x396-9 ||
+karkoṭakasutāñ jitvā puryāṃ tasyāṃ nyaveśayat || 23.150\*396:9 ||
 
-sa vai vegaṃ samudrasya prāvṛṭkāle 'mbujekṣaṇaḥ | // 23.150x396-10 //
+sa vai vegaṃ samudrasya prāvṛṭkāle 'mbujekṣaṇaḥ | 23.150\*396:10 ||
 
-krīḍann iva bhujodbhinnaṃ pratisrotaś cakāra ha || 23.150x396-11 ||
+krīḍann iva bhujodbhinnaṃ pratisrotaś cakāra ha || 23.150\*396:11 ||
 
-luṇṭhitā krīḍatā tena phenasragdāmamālinī | // 23.150x396-12 //
+luṇṭhitā krīḍatā tena phenasragdāmamālinī | 23.150\*396:12 ||
 
-caladūrmisahasreṇa śaṅkitābhyeti narmadā || 23.150x396-13 ||
+caladūrmisahasreṇa śaṅkitābhyeti narmadā || 23.150\*396:13 ||
 
-tasya bāhusahasreṇa kṣubhyamāṇe mahodadhau | // 23.150x396-14 //
+tasya bāhusahasreṇa kṣubhyamāṇe mahodadhau | 23.150\*396:14 ||
 
-bhayān nilīnā niśceṣṭāḥ pātālasthā mahāsurāḥ || 23.150x396-15 ||
+bhayān nilīnā niśceṣṭāḥ pātālasthā mahāsurāḥ || 23.150\*396:15 ||
 
-cūrṇīkṛtamahāvīciṃ calanmīnamahātimim | // 23.150x396-16 //
+cūrṇīkṛtamahāvīciṃ calanmīnamahātimim | 23.150\*396:16 ||
 
-mārutāviddhaphenaugham āvartakṣobhaduḥsaham || 23.150x396-17 ||
+mārutāviddhaphenaugham āvartakṣobhaduḥsaham || 23.150\*396:17 ||
 
-prāvartayat tadā rājā sahasreṇa ca bāhunā | // 23.150x396-18 //
+prāvartayat tadā rājā sahasreṇa ca bāhunā | 23.150\*396:18 ||
 
-devāsurasamākṣiptaḥ kṣīrodam iva mandaraḥ || 23.150x396-19 ||
+devāsurasamākṣiptaḥ kṣīrodam iva mandaraḥ || 23.150\*396:19 ||
 
-mandarakṣobhacakitā amṛtotpādaśaṅkitāḥ | // 23.150x396-20 //
+mandarakṣobhacakitā amṛtotpādaśaṅkitāḥ | 23.150\*396:20 ||
 
-sahasotpatitā bhītā bhīmaṃ dṛṣṭvā nṛpottamam || 23.150x396-21 ||
+sahasotpatitā bhītā bhīmaṃ dṛṣṭvā nṛpottamam || 23.150\*396:21 ||
 
-natā niścalamūrdhāno babhūvus te mahoragāḥ | // 23.150x396-22 //
+natā niścalamūrdhāno babhūvus te mahoragāḥ | 23.150\*396:22 ||
 
-sāyāhne kadalīkhaṇḍaiḥ kampitās tasya vāyunā || 23.150x396-23 ||
+sāyāhne kadalīkhaṇḍaiḥ kampitās tasya vāyunā || 23.150\*396:23 ||
 
-sa vai baddhvā dhanur jyābhir utsiktaṃ pañcabhiḥ śaraiḥ | // 23.150x396-24 //
+sa vai baddhvā dhanur jyābhir utsiktaṃ pañcabhiḥ śaraiḥ | 23.150\*396:24 ||
 
-laṅkeśaṃ mohayitvā tu sabalaṃ rāvaṇaṃ balāt | // 23.150x396-25 //
+laṅkeśaṃ mohayitvā tu sabalaṃ rāvaṇaṃ balāt | 23.150\*396:25 ||
 
-nirjityaiva samānīya māhiṣmatyāṃ babandha tam || 23.150x396-26 ||
+nirjityaiva samānīya māhiṣmatyāṃ babandha tam || 23.150\*396:26 ||
 
-śrutvā tu baddhaṃ paulastyaṃ rāvaṇaṃ tv arjunena tu | // 23.150x396-27 //
+śrutvā tu baddhaṃ paulastyaṃ rāvaṇaṃ tv arjunena tu | 23.150\*396:27 ||
 
-tato gatvā pulastyas tam arjunaṃ dadṛśe svayam | // 23.150x396-28 //
+tato gatvā pulastyas tam arjunaṃ dadṛśe svayam | 23.150\*396:28 ||
 
-mumoca rakṣaḥ paulastyaṃ pulastyenānuyācitaḥ || 23.150x396-29 ||
+mumoca rakṣaḥ paulastyaṃ pulastyenānuyācitaḥ || 23.150\*396:29 ||
 
-yasya bāhusahasrasya babhūva jyātalasvanaḥ | // 23.150x396-30 //
+yasya bāhusahasrasya babhūva jyātalasvanaḥ | 23.150\*396:30 ||
 
-yugānte tv ambudasyeva sphuṭato hy aśaner iva || 23.150x396-31 ||
+yugānte tv ambudasyeva sphuṭato hy aśaner iva || 23.150\*396:31 ||
 
-aho bata mṛdhe vīryaṃ bhārgavasya yad acchinat | // 23.150x396-32 //
+aho bata mṛdhe vīryaṃ bhārgavasya yad acchinat | 23.150\*396:32 ||
 
-rājño bāhusahasraṃ tu haimaṃ tālavanaṃ yathā || 23.150x396-33 ||
+rājño bāhusahasraṃ tu haimaṃ tālavanaṃ yathā || 23.150\*396:33 ||
 
-tṛṣitena kadā cit sa bhikṣitaś citrabhānunā |[^428] // 23.150x396-34 //
+tṛṣitena kadā cit sa bhikṣitaś citrabhānunā |[^428] 23.150\*396:34 ||
 
-pañcāśītisahasrāṇi varṣāṇāṃ vai narādhipaḥ |[^429] // 23.150x396A //
+pañcāśītisahasrāṇi varṣāṇāṃ vai narādhipaḥ |[^429] 23.150\*396A ||
 
-uvāsa tām anusarann avagāḍhomahārṇavaṃ | // 23.150x396B-1 //
+uvāsa tām anusarann avagāḍhomahārṇavaṃ | 23.150\*396B:1 ||
 
-cakāroddhatavelāntam akālaprāvṛḍuddhataṃ | // 23.150x396B-2 //
+cakāroddhatavelāntam akālaprāvṛḍuddhataṃ | 23.150\*396B:2 ||
 
 sa bhikṣām adadād vīraḥ sapta dvīpān vibhāvasoḥ[^430]  
 purāṇigrāmaghoṣāṃś ca viṣayāṃś caiva sarvaśaḥ |  
@@ -5864,7 +5864,7 @@ yasmān na varjitam idaṃ vanaṃ te mama hehaya
 tasmāt te duṣkaraṃ karma kṛtam anyo hariṣyati  
 arjuno nāma kauravyaḥ pāṇḍavaḥ kuntinandanaḥ //[^431] 23.152 //
 
-rāmo nāmamahābāhur jāmadagnyaḥ pratāpavān | // 23.152x398 //
+rāmo nāmamahābāhur jāmadagnyaḥ pratāpavān | 23.152\*398 ||
 
 chittvā bāhusahasraṃ te pramathya tarasā balī  
 tapasvī brāhmaṇaś ca tvāṃ haniṣyati sa bhārgavaḥ // 23.153 //
@@ -5898,82 +5898,82 @@ madhoḥ putraśataṃ tv āsīd vṛṣaṇas tasya vaṃśabhāk // 23.161 //
 vṛṣaṇād vṛṣṇayaḥ sarve madhos tu mādhavāḥ smṛtāḥ  
 yādavā yadunā cāgre nirucyante ca hehayāḥ //[^432] 23.162 //
 
-śūrāś ca śūravīrāś ca śūrasenās tathānagha || 23.162x399-1 ||
+śūrāś ca śūravīrāś ca śūrasenās tathānagha || 23.162\*399:1 ||
 
-śūrasena iti khyātas tasya deśo mahātmanaḥ | // 23.162x399-2 //
+śūrasena iti khyātas tasya deśo mahātmanaḥ | 23.162\*399:2 ||
 
 na tasya vittanāśaḥ syān naṣṭaṃ pratilabhec ca saḥ  
 kārtavīryasya yo janma kathayed iha nityaśaḥ //[^433] 23.163 //
 
-vittavāṃś ca bhavec caiva dharmaścaiva vivardhate | // 23.163x400-1 //
+vittavāṃś ca bhavec caiva dharmaścaiva vivardhate | 23.163\*400:1 ||
 
-yathā sṛṣṭir yador jātā tathā svarge mahīyate | // 23.163x400-2 //
+yathā sṛṣṭir yador jātā tathā svarge mahīyate | 23.163\*400:2 ||
 
 [^434]
 
 janamejaya uvāca
 
-kimarthaṃ tad vanaṃ dagdham āpavasya mahātmanaḥ | // 23.163x401-1 //
+kimarthaṃ tad vanaṃ dagdham āpavasya mahātmanaḥ | 23.163\*401:1 ||
 
-kārtavīryeṇa vikramya tan me brūhi prapṛcchataḥ || 23.163x401-2 ||
+kārtavīryeṇa vikramya tan me brūhi prapṛcchataḥ || 23.163\*401:2 ||
 
-rakṣitā sa hi rājarṣiḥ prajānām iti naḥ śrutam | // 23.163x401-3 //
+rakṣitā sa hi rājarṣiḥ prajānām iti naḥ śrutam | 23.163\*401:3 ||
 
-kathaṃ sa rakṣitā bhūtvā nāśayām āsa tadvanam || 23.163x401-4 ||
+kathaṃ sa rakṣitā bhūtvā nāśayām āsa tadvanam || 23.163\*401:4 ||
 
 vaiśaṃpāyana uvāca
 
-ādityo viprarūpeṇa kārtavīryam upasthitaḥ | // 23.163x401-5 //
+ādityo viprarūpeṇa kārtavīryam upasthitaḥ | 23.163\*401:5 ||
 
-tṛptim ekām prayacchasva ādityo 'ham upasthitaḥ || 23.163x401-6 ||
+tṛptim ekām prayacchasva ādityo 'ham upasthitaḥ || 23.163\*401:6 ||
 
 arjuna uvāca
 
-bhagavan kena tṛptis te bhaved brūhi vibhāvaso | // 23.163x401-7 //
+bhagavan kena tṛptis te bhaved brūhi vibhāvaso | 23.163\*401:7 ||
 
-kīdṛśaṃ bhojanaṃ dadmi śrutvā te vidadhāmy aham || 23.163x401-8 ||
+kīdṛśaṃ bhojanaṃ dadmi śrutvā te vidadhāmy aham || 23.163\*401:8 ||
 
 vibhāvasur uvāca
 
-sthāvaraṃ dehi me sarvam āhāraṃ vadatāṃ vara | // 23.163x401-9 //
+sthāvaraṃ dehi me sarvam āhāraṃ vadatāṃ vara | 23.163\*401:9 ||
 
-tena tṛpsir bhaven mahyaṃ tena tuṣṭiś ca pārthiva || 23.163x401-10 ||
+tena tṛpsir bhaven mahyaṃ tena tuṣṭiś ca pārthiva || 23.163\*401:10 ||
 
 arjuna uvāca
 
-na śakyaṃ sthāvaraṃ sarvaṃ tejasā mānuṣeṇa tu | // 23.163x401-11 //
+na śakyaṃ sthāvaraṃ sarvaṃ tejasā mānuṣeṇa tu | 23.163\*401:11 ||
 
-nirdagdhuṃ tapatāṃ śreṣṭha tvām eva praṇamāmy aham || 23.163x401-12 ||
+nirdagdhuṃ tapatāṃ śreṣṭha tvām eva praṇamāmy aham || 23.163\*401:12 ||
 
 āditya uvāca
 
-tuṣṭas te 'haṃ śarān dadmi cākṣayān sarvatomukhān | // 23.163x401-13 //
+tuṣṭas te 'haṃ śarān dadmi cākṣayān sarvatomukhān | 23.163\*401:13 ||
 
-ye [pra]kṣiptāḥ saṃjvalanti mama tejaḥsamanvitāḥ || 23.163x401-14 ||
+ye [pra]kṣiptāḥ saṃjvalanti mama tejaḥsamanvitāḥ || 23.163\*401:14 ||
 
-āviṣṭas tejasā me 'dya sthāvaraṃ śoṣayiṣyasi | // 23.163x401-15 //
+āviṣṭas tejasā me 'dya sthāvaraṃ śoṣayiṣyasi | 23.163\*401:15 ||
 
-śuṣkaṃ bhasma kariṣyāmi tena tṛptir narādhipa || 23.163x401-16 ||
+śuṣkaṃ bhasma kariṣyāmi tena tṛptir narādhipa || 23.163\*401:16 ||
 
-tataḥ śarāṃs tadādityo arjunāya tadā dadau | // 23.163x401-17 //
+tataḥ śarāṃs tadādityo arjunāya tadā dadau | 23.163\*401:17 ||
 
-tataḥ sa prācyam adahat sthāvaraṃ sarvam eva tat || 23.163x401-18 ||
+tataḥ sa prācyam adahat sthāvaraṃ sarvam eva tat || 23.163\*401:18 ||
 
-āśramān atha grāmāṃś ca ghoṣāṃś ca nagarāṇy api | // 23.163x401-19 //
+āśramān atha grāmāṃś ca ghoṣāṃś ca nagarāṇy api | 23.163\*401:19 ||
 
-tapovanāni ramyāṇi vanāny upavanāni ca || 23.163x401-20 ||
+tapovanāni ramyāṇi vanāny upavanāni ca || 23.163\*401:20 ||
 
-evaṃ sa prācyam adahat tataḥ sarvaṃ pradakṣiṇam | // 23.163x401-21 //
+evaṃ sa prācyam adahat tataḥ sarvaṃ pradakṣiṇam | 23.163\*401:21 ||
 
-nirvṛkṣā nistṛṇā bhūmir dagdhā sā yogatejasā || 23.163x401-22 ||
+nirvṛkṣā nistṛṇā bhūmir dagdhā sā yogatejasā || 23.163\*401:22 ||
 
-etasminn eva kāle tu āpavo jalam āśritaḥ | // 23.163x401-23 //
+etasminn eva kāle tu āpavo jalam āśritaḥ | 23.163\*401:23 ||
 
-daśa varṣasahasrāṇi jalavāsī mahān ṛṣiḥ || 23.163x401-24 ||
+daśa varṣasahasrāṇi jalavāsī mahān ṛṣiḥ || 23.163\*401:24 ||
 
-pūrṇe vrate mahātejā udatiṣṭhan mahān ṛṣiḥ | // 23.163x401-25 //
+pūrṇe vrate mahātejā udatiṣṭhan mahān ṛṣiḥ | 23.163\*401:25 ||
 
-krodhāc chaśāpa rājarṣiṃ kīrtitaṃ vai yathā mayā | // 23.163x401-26 //
+krodhāc chaśāpa rājarṣiṃ kīrtitaṃ vai yathā mayā | 23.163\*401:26 ||
 
 ete yayātiputrāṇāṃ pañca vaṃśā viśāṃ pate  
 kīrtitā lokavīrāṇāṃ ye lokān dhārayanti vai  
@@ -5986,7 +5986,7 @@ labhet pañca varāṃś caiṣa durlabhān iha laukikān
 āyuḥ kīrtiṃ dhanaṃ putrān aiśvaryaṃ bhūya eva ca  
 dhāraṇāc chravaṇāc caiva pañcavargasya bhārata //[^435] 23.166 //
 
-lobhate manujaḥ śraiṣṭhyaṃ sarvapāpaiḥ pramucyate | // 23.166x402 //
+lobhate manujaḥ śraiṣṭhyaṃ sarvapāpaiḥ pramucyate | 23.166\*402 ||
 
 kroṣṭos tu śṛṇu rājendra vaṃśam uttamapūruṣam  
 yador vaṃśadharasyeha yajvanaḥ puṇyakarmaṇaḥ // 23.167 //
@@ -6016,17 +6016,17 @@ trīṇi varṣāṇi viṣaye nāvarṣat pākaśāsanaḥ // 24.5 //
 sa tatra vāsayām āsa śvaphalkaṃ paramārcitam  
 śvaphalkaparivarte ca vavarṣa harivāhanaḥ //[^437] 24.6 //
 
-sā mātur udarasthā tu bahūnvarṣagaṇān kila | // 24.6x403-1 //
+sā mātur udarasthā tu bahūnvarṣagaṇān kila | 24.6\*403:1 ||
 
-nivasantī na vai jajñe garbhasthāṃ tāṃ pitābravīt || 24.6x403-2 ||
+nivasantī na vai jajñe garbhasthāṃ tāṃ pitābravīt || 24.6\*403:2 ||
 
-jāyasva śīghraṃ bhadraṃ te kimartham iha tiṣṭhasi | // 24.6x403-3 //
+jāyasva śīghraṃ bhadraṃ te kimartham iha tiṣṭhasi | 24.6\*403:3 ||
 
-provāca cainaṃ garbhasthā kanyā gāṃ ca dine dine || 24.6x403-4 ||
+provāca cainaṃ garbhasthā kanyā gāṃ ca dine dine || 24.6\*403:4 ||
 
-yadi dadyāṃ tato 'dyāhaṃ jāyayiṣyāmi tāṃ pitā | // 24.6x403-5 //
+yadi dadyāṃ tato 'dyāhaṃ jāyayiṣyāmi tāṃ pitā | 24.6\*403:5 ||
 
-tathety uvāca taṃ cāsyāḥ pitā kāmam apūrayat | // 24.6x403-6 //
+tathety uvāca taṃ cāsyāḥ pitā kāmam apūrayat | 24.6\*403:6 ||
 
 śvaphalkaḥ kāśirājasya sutāṃ bhāryām avindata  
 gāndinīṃ nāma sā gāṃ tu dadau vipreṣu nityaśaḥ // 24.7 //
@@ -6040,11 +6040,11 @@ arikṣepas tathopekṣaḥ śatrughno 'thārimardanaḥ // 24.9 //
 carmabhṛd yudhivarmā ca gṛdhramojās tathāntakaḥ  
 āvāhaprativāhau ca sundarā ca varāṅganā //[^438] 24.10 //
 
-viśrutā sāmbamahiṣī kanyā cāsyapunarnavā | // 24.10x404-1 //
+viśrutā sāmbamahiṣī kanyā cāsyapunarnavā | 24.10\*404:1 ||
 
-rūpayauvanasaṃpannā sarvabhūtamanoharā || 24.10x404-2 ||
+rūpayauvanasaṃpannā sarvabhūtamanoharā || 24.10\*404:2 ||
 
-akrūrāt kāśikanyāyāṃ satyaketur ajāyata | // 24.10x404-3 //
+akrūrāt kāśikanyāyāṃ satyaketur ajāyata | 24.10\*404:3 ||
 
 akrūreṇaugrasenyāṃ tu sugātryāṃ kurunandana  
 prasenaś copadevaś ca jajñāte devavarcasau // 24.11 //
@@ -6074,11 +6074,11 @@ anādhṛṣṭiḥ kanavako vatsavān atha gṛñjimaḥ // 24.18 //
 pṛthukīrtiḥ pṛthā caiva śrutadevā śrutaśravā  
 rājādhidevī ca tathā pañcaitā vīramātaraḥ //[^439] 24.19 //
 
-pṛthāṃ duhitaraṃ vavre kuntis tāṃkurunandana | // 24.19x405-1 //
+pṛthāṃ duhitaraṃ vavre kuntis tāṃkurunandana | 24.19\*405:1 ||
 
-śūraḥ pūjyāya vṛddhāya kuntibhojāya tāṃ dadau | // 24.19x405-2 //
+śūraḥ pūjyāya vṛddhāya kuntibhojāya tāṃ dadau | 24.19\*405:2 ||
 
-tasmāt kuntīti vikhyātā kuntibhojātmajā pṛthā | // 24.19x405-3 //
+tasmāt kuntīti vikhyātā kuntibhojātmajā pṛthā | 24.19\*405:3 ||
 
 kuntyasya śrutadevāyām agṛdhnuḥ suṣuve nṛpaḥ[^440]  
 śrutadevyāṃ kekayas tu pañca putrān akalmaṣān |  
@@ -6087,7 +6087,7 @@ rājādhidevī rājendra putrau paramadharmikau |
 vindānuvindāv āvantyau suṣuve bharatarṣabha |  
 śrutaśravāyāṃ caidyas tu śiśupālo mahābalaḥ //[^441] 24.20 //
 
-yo hato rājasūye vai kṛṣṇena sumahātmanā | // 24.20x407 //
+yo hato rājasūye vai kṛṣṇena sumahātmanā | 24.20\*407 ||
 
 hiraṇyakaśipur yo 'sau daityarājo 'bhavat purā  
 pṛthukīrtyāṃ tu saṃjajñe tanayo vṛddhaśarmaṇaḥ // 24.21 //
@@ -6102,14 +6102,14 @@ loke 'pratiratho vīraḥ śakratulyaparākramaḥ // 24.23 //
 anamitrāc chanir jajñe kaniṣṭhād vṛṣṇinandanāt  
 śaineyaḥ satyakas tasmād yuyudhānas tu sātyakiḥ //[^442] 24.24 //
 
-asaṅgo yuyudhānasya bhūmis tasyābhavatsutaḥ | // 24.24x408-1 //
+asaṅgo yuyudhānasya bhūmis tasyābhavatsutaḥ | 24.24\*408:1 ||
 
-bhūmer yugaṃdharaḥ putra iti vaṃśaḥ samāpyate | // 24.24x408-2 //
+bhūmer yugaṃdharaḥ putra iti vaṃśaḥ samāpyate | 24.24\*408:2 ||
 
 uddhavo devabhāgasya mahābhāgaḥ suto 'bhavat  
 paṇḍitānāṃ paraṃ prāhur devaśravasam uddhavam //[^443] 24.25 //
 
-paṇḍitaṃ nāma rājendra lebhe devaśravāḥsutam | // 24.25x409 //
+paṇḍitaṃ nāma rājendra lebhe devaśravāḥsutam | 24.25\*409 ||
 
 aśmaky alabhatāpatnyam anādhṛṣṭiṃ yaśasvinam  
 nivṛttaśatruṃ śatrughnaṃ śrutadevā vyajāyata // 24.26 //
@@ -6118,12 +6118,12 @@ nivṛttaśatruṃ śatrughnaṃ śrutadevā vyajāyata // 24.26 //
 śrutadevāt tu naiṣādiḥ so 'smābhir yaḥpariśrutaḥ |  
 ekalavyo mahārāja niṣādaiḥ parivardhitaḥ //[^445] 24.27 //
 
-vasudevasya vai putro vāsudevaḥ pratāpavān | // 24.27x411 //
+vasudevasya vai putro vāsudevaḥ pratāpavān | 24.27\*411 ||
 
 vatsāvate tv aputrāya vasudevaḥ pratāpavān  
 adbhir dadau sutaṃ vīraṃ śauriḥ kauśikam aurasam //[^446] 24.28 //
 
-dadau putraṃ svakaṃ śauriḥ kumāramamitaujasam | // 24.28x412 //
+dadau putraṃ svakaṃ śauriḥ kumāramamitaujasam | 24.28\*412 ||
 
 gaṇḍūṣāya tv aputrāya viṣvakseno dadau sutam  
 cārudeṣṇaṃ sucāruṃ ca pañcālaṃ kṛtalakṣaṇam // 24.29 //
@@ -6154,17 +6154,17 @@ vaiśaṃpāyana uvāca
 pauravī rohiṇī nāma bāhlikasyātmajā nṛpa  
 jyeṣṭhā patnī mahārāja dayitānakadundubheḥ //[^450] 25.1 //
 
-yāḥ patnyo vasudevasya caturdaśa varāṅganāḥ | // 25.0x415-1 //
+yāḥ patnyo vasudevasya caturdaśa varāṅganāḥ | 25.0\*415:1 ||
 
-pauravī rohiṇī nāma madirāpi tathāparā | // 25.0x415-2 //
+pauravī rohiṇī nāma madirāpi tathāparā | 25.0\*415:2 ||
 
-vaiśākhī ca tathā bhadrā sunāmnī caiva pañcamī || 25.0x415-3 ||
+vaiśākhī ca tathā bhadrā sunāmnī caiva pañcamī || 25.0\*415:3 ||
 
-sahadevā śāntidevā śrīdevā devarakṣitā | // 25.0x415-4 //
+sahadevā śāntidevā śrīdevā devarakṣitā | 25.0\*415:4 ||
 
-vṛkadevy upadevī ca devakī caiva saptamī || 25.0x415-5 ||
+vṛkadevy upadevī ca devakī caiva saptamī || 25.0\*415:5 ||
 
-sutanur vaḍavā caiva dve ete paricārike | // 25.0x415-6 //
+sutanur vaḍavā caiva dve ete paricārike | 25.0\*415:6 ||
 
 lebhe jyeṣṭhaṃ sutaṃ rāmaṃ śāraṇaṃ śaṭham eva ca  
 durdamaṃ damanaṃ śvabhraṃ piṇḍārakakuśīnarau // 25.2 //
@@ -6189,26 +6189,26 @@ upāsaṅgaṃ varaṃ lebhe tanayaṃdevarakṣitā |
 vṛkadevaḥ sunāmāyāṃ gadaś cāsyāḥ sutāv ubhau  
 agāvahaṃ mahātmānaṃ vṛkadevī vyajāyata //[^453] 25.7 //
 
-vijayaṃ lomapādaṃ ca vardhamānaṃ ca devakī || 25.7x418-1 ||
+vijayaṃ lomapādaṃ ca vardhamānaṃ ca devakī || 25.7\*418:1 ||
 
-ete svayaṃ mahātmanā upadevyāṃ ca jajñire | // 25.7x418-2 //
+ete svayaṃ mahātmanā upadevyāṃ ca jajñire | 25.7\*418:2 ||
 
-sutanū ca narāvī ca śaurer āstāṃ parigrahaḥ || 25.7x418-3 ||
+sutanū ca narāvī ca śaurer āstāṃ parigrahaḥ || 25.7\*418:3 ||
 
-pauṇḍraś ca kapilaś caiva vasudevasutāv ubhau | // 25.7x418-4 //
+pauṇḍraś ca kapilaś caiva vasudevasutāv ubhau | 25.7\*418:4 ||
 
-narākhyāṃ kapilo jajñe pauṇḍraś ca sutanūsutaḥ | // 25.7x418-5 //
+narākhyāṃ kapilo jajñe pauṇḍraś ca sutanūsutaḥ | 25.7\*418:5 ||
 
-tayor nṛpo 'bhavat pauṇḍraḥ kapilas tu vanaṃ yayau || 25.7x418-6 ||
+tayor nṛpo 'bhavat pauṇḍraḥ kapilas tu vanaṃ yayau || 25.7\*418:6 ||
 
-pūrvyāṃ samabhavad dvīpo vasudevān mahābalaḥ | // 25.7x418-7 //
+pūrvyāṃ samabhavad dvīpo vasudevān mahābalaḥ | 25.7\*418:7 ||
 
-jarā nāma niṣādānāṃ prabhuḥ sarvadhanuṣmatām | // 25.7x418-8 //
+jarā nāma niṣādānāṃ prabhuḥ sarvadhanuṣmatām | 25.7\*418:8 ||
 
 kanyā trigartarājasya bhartā vai śiśirāyaṇaḥ  
 jijñāsāṃ pauruṣe cakre na caskande 'tha pauruṣam //[^454] 25.8 //
 
-kṛṣṇāyasasamācakhyo na pumāṃstvaṃ napuṃsakaḥ | // 25.8x419 //
+kṛṣṇāyasasamācakhyo na pumāṃstvaṃ napuṃsakaḥ | 25.8\*419 ||
 
 kṛṣṇāyasasamaprakhyo varṣe dvādaśame tadā  
 mithyābhiśapto gārgyas tu manyunābhisamīritaḥ  
@@ -6238,9 +6238,9 @@ tyaktvā gṛhān dhanaṃ sarve palāyanta manoratham |
 vihāya mathurāṃ ramyāṃ mānayantaḥ pinākinam  
 kuśasthalīṃ dvāravatīṃ niveśayitum īpsavaḥ //[^456] 25.16 //
 
-evaṃ devo mahābāhuḥ pūrvaṃ kṛṣṇaḥprajāpatiḥ | // 25.16x421-1 //
+evaṃ devo mahābāhuḥ pūrvaṃ kṛṣṇaḥprajāpatiḥ | 25.16\*421:1 ||
 
-vihārārthaṃ manuṣyāṃśo mānuṣeṣv abhyajāyata | // 25.16x421-2 //
+vihārārthaṃ manuṣyāṃśo mānuṣeṣv abhyajāyata | 25.16\*421:2 ||
 
 iti kṛṣṇasya janmedaṃ yaḥ śucir niyatendriyaḥ  
 parvasu śrāvayed vidvān nirṛṇaḥ sa sukhī bhavet // 25.17 //
@@ -6267,7 +6267,7 @@ pṛthuśravāḥ pṛthuyaśā rājāsīc chāśabindujaḥ
 antarasya suyajñas tu suyajñatanayo 'bhavat  
 uṣato yajñam akhilaṃ svadharmam uṣatāṃ varaḥ //[^458] 26.6 //
 
-udyatas tasya dharmātmā+ +bhavat putravatāṃvaraḥ | // 26.6x422 //
+udyatas tasya dharmātmā+ +bhavat putravatāṃvaraḥ | 26.6\*422 ||
 
 śineyur abhavat putra uṣataḥ śatrutāpanaḥ  
 maruttas tasya tanayo rājarṣir abhavan nṛpaḥ // 26.7 //
@@ -6316,13 +6316,13 @@ putryāṃ vidarbhaṃ subhāgā caitrā pariṇatā satī // 26.18 //
 rājaputryāṃ tu vidvāṃsau snuṣāyāṃ krathakaiśikau  
 paścād vidarbho 'janayac chūrau raṇaviśāradau //[^462] 26.19 //
 
-lomapādaṃ tṛtīyaṃ tu putraṃparamadhārmikam || 26.19x426-1 ||
+lomapādaṃ tṛtīyaṃ tu putraṃparamadhārmikam || 26.19\*426:1 ||
 
-lomapādātmajo babhrur āhvatis tasya cātmajaḥ | // 26.19x426-2 //
+lomapādātmajo babhrur āhvatis tasya cātmajaḥ | 26.19\*426:2 ||
 
-āhvateḥ kaiśikaś caiva vidvān paramadhārmikaḥ | // 26.19x426-3 //
+āhvateḥ kaiśikaś caiva vidvān paramadhārmikaḥ | 26.19\*426:3 ||
 
-kaiśikasya cidiḥ putras tasmāc caidyā nṛpāḥ smṛtāḥ | // 26.19x426-4 //
+kaiśikasya cidiḥ putras tasmāc caidyā nṛpāḥ smṛtāḥ | 26.19\*426:4 ||
 
 bhīmo vidarbhasya sutaḥ kuntis tasyātmajo 'bhavat  
 kunter dhṛṣṭaḥ suto jajñe raṇadhṛṣṭaḥ pratāpavān // 26.20 //
@@ -6350,7 +6350,7 @@ mātā jajñe 'tha vaidarbhyāṃ bhadravatyāṃ kurūdvaha // 26.26 //
 ekṣvākī cābhavad bhāryā mātus tasyām ajāyata  
 sarvasattvaguṇopetaḥ sātvatāṃ kīrtivardhanaḥ //[^464] 26.27 //
 
-yatrāsan sadguṇopetāḥ sātvatāḥ kulavardhanāḥ | // 26.27x428 //
+yatrāsan sadguṇopetāḥ sātvatāḥ kulavardhanāḥ | 26.27\*428 ||
 
 imāṃ visṛṣṭiṃ vijñāya jyāmaghasya mahātmanaḥ  
 yujyate parayā prītyā prajāvāṃś ca bhavaty uta // 26.28 //
@@ -6390,7 +6390,7 @@ jāyet tasmāt svayaṃ hanta bhavāmy asya sahavratā // 27.9 //
 atha bhūtvā kumārī sā bibhratī paramaṃ vapuḥ  
 varayām āsa nṛpatiṃ tām iyeṣa ca sa prabhuḥ //[^467] 27.10 //
 
-tasyām ādhatta garbhaṃ sa tejasvinamudāradhīḥ | // 27.10x430 //
+tasyām ādhatta garbhaṃ sa tejasvinamudāradhīḥ | 27.10\*430 ||
 
 atha sā daśame māsi suṣuve saritāṃ varā  
 putraṃ sarvaguṇopetaṃ babhruṃ devāvṛdhān nṛpāt // 27.11 //
@@ -6487,11 +6487,11 @@ asamaujās tathā vīro nāsamaujāś ca tāv ubhau // 28.7 //
 ajātaputrāya sutān pradadāv asamaujase  
 sudaṃṣṭraṃ ca sucāruṃ ca kṛṣṇam ity andhakāḥ smṛtāḥ //[^472] 28.8 //
 
-ete cānye ca bahavo andhakāḥ kathitās tava | // 28.8x434-1 //
+ete cānye ca bahavo andhakāḥ kathitās tava | 28.8\*434:1 ||
 
-andhakānām imaṃ vaṃśaṃ dhārayed yas tu nityaśaḥ | // 28.8x434-2 //
+andhakānām imaṃ vaṃśaṃ dhārayed yas tu nityaśaḥ | 28.8\*434:2 ||
 
-ātmano vipulaṃ vaṃśaṃ labhate nātra saṃśayaḥ | // 28.8x434-3 //
+ātmano vipulaṃ vaṃśaṃ labhate nātra saṃśayaḥ | 28.8\*434:3 ||
 
 gāndhārī caiva mādrī ca kroṣṭor bhārye babhūvatuḥ  
 gāndhārī janayām āsa sumitraṃ mitranandanam // 28.9 //
@@ -6505,71 +6505,71 @@ prasenaś cātha satrājic chatrusenājitāv ubhau // 28.11 //
 praseno dvāravatyāṃ tu niviśantyāṃ mahāmaṇim  
 divyaṃ syamantakaṃ nāma samudrād upalabdhavān //[^473] 28.12 //
 
-tasya satrājitaḥ sūryaḥ sakhā prāṇasamo 'bhavat | // 28.12x435-1 //
+tasya satrājitaḥ sūryaḥ sakhā prāṇasamo 'bhavat | 28.12\*435:1 ||
 
-sa kadācin niśāpāye rathena rathināṃ varaḥ | // 28.12x435-2 //
+sa kadācin niśāpāye rathena rathināṃ varaḥ | 28.12\*435:2 ||
 
-abdhikūlam upaspraṣṭum upasthātuṃ yayau ravim | // 28.12x435-3 //
+abdhikūlam upaspraṣṭum upasthātuṃ yayau ravim | 28.12\*435:3 ||
 
-tasyopatiṣṭhataḥ sūryaṃ vivasvān agrataḥ sthitaḥ | // 28.12x435-4 //
+tasyopatiṣṭhataḥ sūryaṃ vivasvān agrataḥ sthitaḥ | 28.12\*435:4 ||
 
-aspaṣṭamūrtir bhagavāṃs tejomaṇḍalavān prabhuḥ || 28.12x435-5 ||
+aspaṣṭamūrtir bhagavāṃs tejomaṇḍalavān prabhuḥ || 28.12\*435:5 ||
 
-atha rājā vivasvantam uvāca sthitam agrataḥ | // 28.12x435-6 //
+atha rājā vivasvantam uvāca sthitam agrataḥ | 28.12\*435:6 ||
 
-yathaiva vyomni paśyāmi sadā tvāṃ jyotiṣāṃ pate | // 28.12x435-7 //
+yathaiva vyomni paśyāmi sadā tvāṃ jyotiṣāṃ pate | 28.12\*435:7 ||
 
-tejomaṇḍalinaṃ devaṃ tathaiva purataḥ sthitam | // 28.12x435-8 //
+tejomaṇḍalinaṃ devaṃ tathaiva purataḥ sthitam | 28.12\*435:8 ||
 
-ko viśeṣo 'sti me tvattaḥ sakhyenopāgatasya vai | // 28.12x435-9 //
+ko viśeṣo 'sti me tvattaḥ sakhyenopāgatasya vai | 28.12\*435:9 ||
 
-etac chrutvā tu bhagavān maṇiratnaṃ syamantakam || 28.12x435-10 ||
+etac chrutvā tu bhagavān maṇiratnaṃ syamantakam || 28.12\*435:10 ||
 
-svakaṇṭhād avamucyaiva ekānte nyastavān bhuvi | // 28.12x435-11 //
+svakaṇṭhād avamucyaiva ekānte nyastavān bhuvi | 28.12\*435:11 ||
 
-tato vigrahavantaṃ taṃ dadarśa nṛpatis tadā | // 28.12x435-12 //
+tato vigrahavantaṃ taṃ dadarśa nṛpatis tadā | 28.12\*435:12 ||
 
-prītimān atha taṃ dṛṣṭvā muhūrtaṃ kṛtavān kathām | // 28.12x435-13 //
+prītimān atha taṃ dṛṣṭvā muhūrtaṃ kṛtavān kathām | 28.12\*435:13 ||
 
-tam abhiprasthitaṃ bhūyo vivasvantaṃ sa satrajit | // 28.12x435-14 //
+tam abhiprasthitaṃ bhūyo vivasvantaṃ sa satrajit | 28.12\*435:14 ||
 
-lokān udbhāsayasy etān yena tvaṃ satataṃ prabho || 28.12x435-15 ||
+lokān udbhāsayasy etān yena tvaṃ satataṃ prabho || 28.12\*435:15 ||
 
-tad etan maṇiratnaṃ me bhagavan dātum arhasi | // 28.12x435-16 //
+tad etan maṇiratnaṃ me bhagavan dātum arhasi | 28.12\*435:16 ||
 
-tataḥ syamantakamaṇiṃ dattavāṃs tasya bhāskaraḥ | // 28.12x435-17 //
+tataḥ syamantakamaṇiṃ dattavāṃs tasya bhāskaraḥ | 28.12\*435:17 ||
 
-sa tam ābadhya nagarīṃ praviveśa mahīpatiḥ | // 28.12x435-18 //
+sa tam ābadhya nagarīṃ praviveśa mahīpatiḥ | 28.12\*435:18 ||
 
-taṃ janāḥ paryadhāvanta sūryo 'yaṃ gacchatīti ha | // 28.12x435-19 //
+taṃ janāḥ paryadhāvanta sūryo 'yaṃ gacchatīti ha | 28.12\*435:19 ||
 
-purīṃ vismāpayitvā sa rājā tv antaḥpuraṃ yayau || 28.12x435-20 ||
+purīṃ vismāpayitvā sa rājā tv antaḥpuraṃ yayau || 28.12\*435:20 ||
 
-tat prasenajite divyaṃ maṇiratnaṃ syamantakam | // 28.12x435-21 //
+tat prasenajite divyaṃ maṇiratnaṃ syamantakam | 28.12\*435:21 ||
 
-dadau bhrātre narapatiḥ premṇā satrājid uttamam |[^474] // 28.12x435-22 //
+dadau bhrātre narapatiḥ premṇā satrājid uttamam |[^474] 28.12\*435:22 ||
 
-satrājit svagṛhaṃ śrīmat kṛtakautukamaṅgalam | // 28.12x435A-1 //
+satrājit svagṛhaṃ śrīmat kṛtakautukamaṅgalam | 28.12\*435A:1 ||
 
-praviśya devasadane maṇiṃ viprair nyavedayat || 28.12x435A-2 ||
+praviśya devasadane maṇiṃ viprair nyavedayat || 28.12\*435A:2 ||
 
-dine dine svarṇabhārān aṣṭau sa sravati prabho |[^475] // 28.12x435A-3 //
+dine dine svarṇabhārān aṣṭau sa sravati prabho |[^475] 28.12\*435A:3 ||
 
-avatārya galāt tūrṇam ekānte saṃnyaveśayat | // 28.12x435B-1 //
+avatārya galāt tūrṇam ekānte saṃnyaveśayat | 28.12\*435B:1 ||
 
-tataḥ satrājitaḥ sūryaṃ jvalantaṃ vapuṣā tadā | // 28.12x435B-2 //
+tataḥ satrājitaḥ sūryaṃ jvalantaṃ vapuṣā tadā | 28.12\*435B:2 ||
 
-praṇipatya mahātmānaṃ kṛtāñjalir avasthitaḥ || 28.12x435B-3 ||
+praṇipatya mahātmānaṃ kṛtāñjalir avasthitaḥ || 28.12\*435B:3 ||
 
-stutvā ca vividhaiḥ stotraiḥ prīṇayām āsa bhāskaram | // 28.12x435B-4 //
+stutvā ca vividhaiḥ stotraiḥ prīṇayām āsa bhāskaram | 28.12\*435B:4 ||
 
-tataḥ prasanno bhagavān vṛṇīṣva varam īpsitam || 28.12x435B-5 ||
+tataḥ prasanno bhagavān vṛṇīṣva varam īpsitam || 28.12\*435B:5 ||
 
-ity uvāca sa rājānaṃ sa ca vavre maṇiṃ tadā | // 28.12x435B-6 //
+ity uvāca sa rājānaṃ sa ca vavre maṇiṃ tadā | 28.12\*435B:6 ||
 
-sa cāpi taṃ maṇiṃ dattvā tatraivāntaradhīyata || 28.12x435B-7 ||
+sa cāpi taṃ maṇiṃ dattvā tatraivāntaradhīyata || 28.12\*435B:7 ||
 
-satrājic ca mahārāja maṇiratnaṃ syamantakam | // 28.12x435B-8 //
+satrājic ca mahārāja maṇiratnaṃ syamantakam | 28.12\*435B:8 ||
 
 sa maṇiḥ syandate rukmaṃ vṛṣṇyandhakaniveśane  
 kālavarṣī ca parjanyo na ca vyādhibhayaṃ bhavet // 28.13 //
@@ -6589,9 +6589,9 @@ prārthanāṃ tāṃ maṇer buddhvā sarva eva śaśaṅkire // 28.17 //
 sa śaṅkyamāno dharmātmā nakārī tasya karmaṇaḥ  
 āhariṣye maṇim iti pratijñāya vanaṃ yayau //[^476] 28.18 //
 
-devadvijātibhakto 'yaṃ śriyaḥ sarvecaro 'pi ca |[^477] // 28.18x436 //
+devadvijātibhakto 'yaṃ śriyaḥ sarvecaro 'pi ca |[^477] 28.18\*436 ||
 
-yatra praseno bhṛgayām ācarat tatra cāpy atha | // 28.18x437 //
+yatra praseno bhṛgayām ācarat tatra cāpy atha | 28.18\*437 ||
 
 prasenasya padaṃ gṛhya puruṣair āptakāribhiḥ  
 ṛkṣavantaṃ girivaraṃ vindhyaṃ ca girim uttamam // 28.19 //
@@ -6621,22 +6621,22 @@ sthāpayitvā biladvāri yadūṃl lāṅgalinā saha |
 yuyudhe vāsudevas tu bile jāmbavatā saha  
 bāhubhyām eva govindo divasān ekaviṃsatim //[^479] 28.26 //
 
-sa vai bhagavatānena yuyudhe svāminātmanaḥ | // 28.26x439-1 //
+sa vai bhagavatānena yuyudhe svāminātmanaḥ | 28.26\*439:1 ||
 
-puruṣaṃ prākṛto matvā kupito nānubhāvavit | // 28.26x439-2 //
+puruṣaṃ prākṛto matvā kupito nānubhāvavit | 28.26\*439:2 ||
 
-dvaṃdvayuddhaṃ sutumulam ubhayor vijigīṣatoḥ | // 28.26x439-3 //
+dvaṃdvayuddhaṃ sutumulam ubhayor vijigīṣatoḥ | 28.26\*439:3 ||
 
-āyudhāśmadrumair dorbhiḥ kravyārthe śyenayor iva | // 28.26x439-4 //
+āyudhāśmadrumair dorbhiḥ kravyārthe śyenayor iva | 28.26\*439:4 ||
 
 praviṣṭe tu bilaṃ kṛṣṇe vasudevapuraḥsarāḥ[^480]  
 adṛṣṭvā nirgamaṃ śaureḥ praviṣṭasya bilaṃ janāḥ |  
 pratīkṣya dvādaśāhāni duḥkhitāḥ svapuraṃ yayuḥ |  
 punar dvāravatīm etya hataṃ kṛṣṇaṃ nyavedayan //[^481] 28.27 //
 
-niśamya devakī rājan rukmiṇy ānakaduṃdubhiḥ | // 28.27x441-1 //
+niśamya devakī rājan rukmiṇy ānakaduṃdubhiḥ | 28.27\*441:1 ||
 
-suhṛdo jñātayo 'śocan bilāt kṛṣṇam anirgatam | // 28.27x441-2 //
+suhṛdo jñātayo 'śocan bilāt kṛṣṇam anirgatam | 28.27\*441:2 ||
 
 vāsudevas tu nirjitya jāmbavantaṃ mahābalam[^482]  
 jāmbavantaṃ vinirjitya vāsudevo mahābalam |  
@@ -6645,7 +6645,7 @@ lebhe jāmbavatīṃ kanyām ṛkṣarājasya saṃmatām // 28.28 //
 maṇiṃ syamantakaṃ caiva jagrāhātmaviśuddhaye  
 anunīyarkṣarājānaṃ niryayau ca tadā bilāt //[^483] 28.29 //
 
-dvārakām agamat kṛṣṇaḥ śriyā paramayā yutaḥ | // 28.29x443 //
+dvārakām agamat kṛṣṇaḥ śriyā paramayā yutaḥ | 28.29\*443 ||
 
 evaṃ sa maṇim āhṛtya viśodhyātmānam acyutaḥ  
 dadau satrājite taṃ vai sarvasātvatasaṃsadi // 28.30 //
@@ -6732,11 +6732,11 @@ syamantakaḥ sa madgāmī tasya prabhur ahaṃ vibho // 29.10 //
 tadāroha rathaṃ śīghraṃ bhojaṃ hatvā mahābalam  
 syamantako mahābāho saha nau sa bhaviṣyati //[^486] 29.11 //
 
-tato rathaṃ samāruhya rāmakṛṣṇau mahābalau | // 29.11x444-1 //
+tato rathaṃ samāruhya rāmakṛṣṇau mahābalau | 29.11\*444:1 ||
 
-śatadhanvavināśāya nagarād vāraṇāvatād | // 29.11x444-2 //
+śatadhanvavināśāya nagarād vāraṇāvatād | 29.11\*444:2 ||
 
-śatadhanvā tato bhīto vijñāyācyutam āgatam | // 29.11x444-3 //
+śatadhanvā tato bhīto vijñāyācyutam āgatam | 29.11\*444:3 ||
 
 tataḥ pravavṛte yuddhaṃ tumulaṃ bhojakṛṣṇayoḥ  
 śatadhanvā tato 'krūram avaikṣat sarvatodiśam // 29.12 //
@@ -6750,15 +6750,15 @@ yojanānāṃ śataṃ sāgraṃ hayayā pratyapadyata // 29.14 //
 vikhyātā hṛdayā nāma śatayojanagāminī  
 bhojasya vaḍavā rājan yayā kṛṣṇam ayodhayat //[^487] 29.15 //
 
-tataḥ kruddhau bhojakṛṣṇau tvaritau tu mahābalau | // 29.15x445-1 //
+tataḥ kruddhau bhojakṛṣṇau tvaritau tu mahābalau | 29.15\*445:1 ||
 
-vañcayitvā tataḥ kṛṣṇaṃ śatadhanvātibuddhimān | // 29.15x445-2 //
+vañcayitvā tataḥ kṛṣṇaṃ śatadhanvātibuddhimān | 29.15\*445:2 ||
 
-pūrvāṃ diśaṃ jagāmāśu hayayā vātavegayā | // 29.15x445-3 //
+pūrvāṃ diśaṃ jagāmāśu hayayā vātavegayā | 29.15\*445:3 ||
 
-atha drutam agāt kṛṣṇo rathena rathināṃ varaḥ | // 29.15x445-4 //
+atha drutam agāt kṛṣṇo rathena rathināṃ varaḥ | 29.15\*445:4 ||
 
-balena sahito rājan prayayau tasya mārgaṇe | // 29.15x445-5 //
+balena sahito rājan prayayau tasya mārgaṇe | 29.15\*445:5 ||
 
 kṣīṇāṃ javena hṛdayām adhvanaḥ śatayojane  
 dṛṣṭvā rathasya svāṃ vṛddhiṃ śatadhanvānam ārdayat // 29.16 //
@@ -6805,13 +6805,13 @@ prasādya tu tato rāmo vṛṣṇyandhakamahārathaiḥ
 akrūras tv andhakaiḥ sārdham apāyād bharatarṣabha  
 hatvā satrājitaṃ yuddhe sahabandhuṃ mahābalī //[^488] 29.30 //
 
-śvaphalkatanayāyāṃ tu tārāyāṃ narasattamau | // 29.30x446-1 //
+śvaphalkatanayāyāṃ tu tārāyāṃ narasattamau | 29.30\*446:1 ||
 
-bhaṅgakārasya tanayau viśrutau ca mahābalau | // 29.30x446-2 //
+bhaṅgakārasya tanayau viśrutau ca mahābalau | 29.30\*446:2 ||
 
-jajñāte 'ndhakamukhyasya śatrughno bandhumāṃś ca tau | // 29.30x446-3 //
+jajñāte 'ndhakamukhyasya śatrughno bandhumāṃś ca tau | 29.30\*446:3 ||
 
-varāt tu bhaṅgakārasya sa kṛṣṇapratimo 'bhavat | // 29.30x446-4 //
+varāt tu bhaṅgakārasya sa kṛṣṇapratimo 'bhavat | 29.30\*446:4 ||
 
 jñātibhedabhayāt kṛṣṇas tam upekṣitavān atha  
 apayāte tadākrūre nāvarṣat pākaśāsanaḥ // 29.31 //
@@ -6843,17 +6843,17 @@ dadau hṛṣṭamanāḥ kṛṣṇas taṃ maṇiṃ babhrave punaḥ // 29.39
 sa kṛṣṇahastāt saṃprāpya maṇiratnaṃ syamantakam  
 ābadhya gāṃdinīputro virarājāṃśumān iva //[^489] 29.40 //
 
-yas tv evaṃ śṛṇuyān nityaṃ śucir bhūtvā samāhitaḥ | // 29.40x447-1 //
+yas tv evaṃ śṛṇuyān nityaṃ śucir bhūtvā samāhitaḥ | 29.40\*447:1 ||
 
-sukhānāṃ tat sakalpānāṃ phalabhāgī bhaviṣyati | // 29.40x447-2 //
+sukhānāṃ tat sakalpānāṃ phalabhāgī bhaviṣyati | 29.40\*447:2 ||
 
-ā brahmabhavanāc cāpi yaśaḥkhyātir na saṃśayaḥ | // 29.40x447-3 //
+ā brahmabhavanāc cāpi yaśaḥkhyātir na saṃśayaḥ | 29.40\*447:3 ||
 
-bhaviṣyati naraśreṣṭha satyam etad bravīmi te |[^490] // 29.40x447-4 //
+bhaviṣyati naraśreṣṭha satyam etad bravīmi te |[^490] 29.40\*447:4 ||
 
-tataḥ sarve yaduvarā hṛṣṭāḥ prāñjalayas tadā | // 29.40x448-1 //
+tataḥ sarve yaduvarā hṛṣṭāḥ prāñjalayas tadā | 29.40\*448:1 ||
 
-vavandire mahātmānaḥ kṛṣṇaṃ kamalalocanam | // 29.40x448-2 //
+vavandire mahātmānaḥ kṛṣṇaṃ kamalalocanam | 29.40\*448:2 ||
 
 [^491][^492]
 
@@ -6862,25 +6862,25 @@ janamejaya uvāca
 vistareṇaiva sarvāṇi karmāṇi ripughātinaḥ  
 śrotum icchāmy aśeṣeṇa hareḥ kṛṣṇasya dhīmataḥ //[^493] 30.1 //
 
-prādurbhāvaḥ purāṇeṣu viṣṇor amitatejasaḥ | // 30.1x449-1 //
+prādurbhāvaḥ purāṇeṣu viṣṇor amitatejasaḥ | 30.1\*449:1 ||
 
-satāṃ kathayatāṃ eva vārāha iti naḥ śrutam | // 30.1x449-2 //
+satāṃ kathayatāṃ eva vārāha iti naḥ śrutam | 30.1\*449:2 ||
 
-na jāne tasya caritaṃ vidhiṃ naiva ca vistaram | // 30.1x449-3 //
+na jāne tasya caritaṃ vidhiṃ naiva ca vistaram | 30.1\*449:3 ||
 
-na karmaguṇasaṃtānaṃ na hetuṃ na manīṣitam | // 30.1x449-4 //
+na karmaguṇasaṃtānaṃ na hetuṃ na manīṣitam | 30.1\*449:4 ||
 
-kimātmako varāhaḥ sa kā mūrtiḥ kā ca devatā | // 30.1x449-5 //
+kimātmako varāhaḥ sa kā mūrtiḥ kā ca devatā | 30.1\*449:5 ||
 
-kimācāraḥ prabhāvo vā kiṃ vā tena purā kṛtam | // 30.1x449-6 //
+kimācāraḥ prabhāvo vā kiṃ vā tena purā kṛtam | 30.1\*449:6 ||
 
-yajñārthaṃ samavetānāṃ miṣatāṃ ca dvijanmanām | // 30.1x449-7 //
+yajñārthaṃ samavetānāṃ miṣatāṃ ca dvijanmanām | 30.1\*449:7 ||
 
-mahāvarāhacaritaṃ kṛṣṇadvaipāyaneritam | // 30.1x449-8 //
+mahāvarāhacaritaṃ kṛṣṇadvaipāyaneritam | 30.1\*449:8 ||
 
-yathā nārāyaṇo brahman vārāhaṃ rūpam āsthitaḥ | // 30.1x449-9 //
+yathā nārāyaṇo brahman vārāhaṃ rūpam āsthitaḥ | 30.1\*449:9 ||
 
-daṃṣṭrayā gāṃ samudrasthāṃ ujjahārārisūdanaḥ | // 30.1x449-10 //
+daṃṣṭrayā gāṃ samudrasthāṃ ujjahārārisūdanaḥ | 30.1\*449:10 ||
 
 karmaṇām ānupūrvyā ca prādurbhāvāś ca ye vibhoḥ  
 yā cāsya prakṛtir brahmaṃs tāṃ ca vyākhyātum arhasi // 30.2 //
@@ -6931,7 +6931,7 @@ yena te nihatā daityāḥ saṃgrāme tārakāmaye
 sarvadevamayaṃ kṛtvā sarvāyudhadharaṃ vapuḥ  
 garuḍasthena cotsiktaḥ kālanemir nipātitaḥ //[^494] 30.17 //
 
-nirjitaś ca mahādaityas tārakaś ca mahāsuraḥ | // 30.17x450 //
+nirjitaś ca mahādaityas tārakaś ca mahāsuraḥ | 30.17\*450 ||
 
 uttarānte samudrasya kṣīrodasyāmṛtodadheḥ  
 yaḥ śete śāśvataṃ yogam āsthāya timiraṃ mahat // 30.18 //
@@ -6942,7 +6942,7 @@ surāraṇir garbham adhatta divyaṃ tapaḥprakarṣād aditiḥ purāṇam
 padāni yo lokapadāni kṛtvā cakāra daityān salilāśayasthān  
 kṛtvā ca devāṃs tridivasya devāṃś cakre sureśaṃ puruhūtam eva //[^495] 30.20 //
 
-pātrāṇi dakṣiṇā dīkṣā camasolūkhalāni ca | // 30.20x451 //
+pātrāṇi dakṣiṇā dīkṣā camasolūkhalāni ca | 30.20\*451 ||
 
 gārhapatyena vidhinā anvāhāryeṇa karmaṇā  
 agnim āhavanīyaṃ ca vedīṃ caiva kuśān sruvam // 30.21 //
@@ -7029,7 +7029,7 @@ pittam agniḥ smṛtas tv evam agnīṣomamayaṃ jagat // 30.45 //
 evaṃ pravartite garbhe vartite 'rbudasaṃnibhe  
 vāyuḥ praveśanaṃ cakre saṃgataḥ paramātmanā //[^497] 30.46 //
 
-tato 'ṅgāni visṛjati bibharti parivartayan | // 30.46x453 //
+tato 'ṅgāni visṛjati bibharti parivartayan | 30.46\*453 ||
 
 sa pañcadhā śarīrastho bhidyate vardhate punaḥ  
 prāṇāpānau samānaś ca udāno vyāna eva ca // 30.47 //
@@ -7065,7 +7065,7 @@ etad āścaryam ākhyānaṃ kathayasva sukhāvaham
 prakhyātabalavīryasya viṣṇor amitatejasaḥ  
 karmaṇāścaryabhūtasya viṣṇos tattvam ihocyatām //[^498] 30.57 //
 
-vyāpino devadevasya saṃbhavaṃ vaktum arhasi | // 30.57x454 //
+vyāpino devadevasya saṃbhavaṃ vaktum arhasi | 30.57\*454 ||
 
 [^499][^500]
 
@@ -7080,9 +7080,9 @@ hanta viṣṇoḥ samastās tvaṃ śṛṇu divyāḥ pravṛttayaḥ // 31.2 
 sahasrāsyaṃ sahasrākṣaṃ sahasracaraṇaṃ ca yam  
 sahasraśirasaṃ devaṃ sahasrakaram avyayam //[^501] 31.3 //
 
-sahasrayugaparyantaṃ sahasraparivatsaram | // 31.3x455-1 //
+sahasrayugaparyantaṃ sahasraparivatsaram | 31.3\*455:1 ||
 
-sahasraśatadhā bhūtvā pralayaṃ kārayet tu yaḥ | // 31.3x455-2 //
+sahasraśatadhā bhūtvā pralayaṃ kārayet tu yaḥ | 31.3\*455:2 ||
 
 sahasrajihvaṃ bhāsvantaṃ sahasramukuṭaṃ prabhum  
 sahasradaṃ sahasrādiṃ sahasrabhujam avyayam // 31.4 //
@@ -7111,9 +7111,9 @@ bhūyaś caiva bhaviṣyantīty evam āha pitāmahaḥ // 31.10 //
 yat pṛcchasi mahārāja divyāṃ puṇyāṃ kathāṃ śubhām  
 kimarthaṃ bhagavān viṣṇur vasudevakule 'bhavat //[^503] 31.11 //
 
-sureśo ripusūdanaḥ | // 31.11cx457-1 //
+sureśo ripusūdanaḥ | 31.11c\*457:1 ||
 
-devalokaṃ samutsṛjya | // 31.11cx457-2 //
+devalokaṃ samutsṛjya | 31.11c\*457:2 ||
 
 tat te 'haṃ saṃpravakṣyāmi śṛṇu sarvam aśeṣataḥ  
 vāsudevasya māhātmyaṃ caritaṃ ca mahādyuteḥ // 31.12 //
@@ -7122,35 +7122,35 @@ hitārthaṃ suramartyānāṃ lokānāṃ prabhavāya ca
 bahuśaḥ sarvabhūtātmā prādurbhavati kāryataḥ  
 prādurbhāvāṃś ca vakṣyāmi puṇyān devaguṇair yutān //[^504] 31.13 //
 
-chāndasībhir udārābhiḥ śrutibhiḥ samalaṃkṛtān | // 31.13x458-1 //
+chāndasībhir udārābhiḥ śrutibhiḥ samalaṃkṛtān | 31.13\*458:1 ||
 
-śuciḥ prayatavāg bhūtvā nibodha janamejaya | // 31.13x458-2 //
+śuciḥ prayatavāg bhūtvā nibodha janamejaya | 31.13\*458:2 ||
 
-idaṃ purāṇaṃ paramaṃ puṇyaṃ vedaiś ca saṃmitam | // 31.13x458-3 //
+idaṃ purāṇaṃ paramaṃ puṇyaṃ vedaiś ca saṃmitam | 31.13\*458:3 ||
 
-hanta te kathayiṣyāmi viṣṇor divyāṃ kathāṃ śṛṇu |[^505] // 31.13x458-4 //
+hanta te kathayiṣyāmi viṣṇor divyāṃ kathāṃ śṛṇu |[^505] 31.13\*458:4 ||
 
-yadā yadā hi dharmasya glānir bhavati bhārata | // 31.13x459-1 //
+yadā yadā hi dharmasya glānir bhavati bhārata | 31.13\*459:1 ||
 
-dharmasaṃsthāpanārthāya tadā saṃbhavati prabhuḥ | // 31.13x459-2 //
+dharmasaṃsthāpanārthāya tadā saṃbhavati prabhuḥ | 31.13\*459:2 ||
 
-tasya hy ekā mahārāja mūrtir bhavati sattama | // 31.13x459-3 //
+tasya hy ekā mahārāja mūrtir bhavati sattama | 31.13\*459:3 ||
 
-nityaṃ diviṣṭhā yā rājaṃs tapaś carati duścaram | // 31.13x459-4 //
+nityaṃ diviṣṭhā yā rājaṃs tapaś carati duścaram | 31.13\*459:4 ||
 
-dvitīyā cāsya śayane nidrāyogam upāyayau | // 31.13x459-5 //
+dvitīyā cāsya śayane nidrāyogam upāyayau | 31.13\*459:5 ||
 
-prajāsaṃhārasargārthaṃ kim adhyātmavicintakam | // 31.13x459-6 //
+prajāsaṃhārasargārthaṃ kim adhyātmavicintakam | 31.13\*459:6 ||
 
 suptvā yugasahasraṃ sa prādurbhavati kāryavān  
 pūrṇe yugasahasre tu devadevo jagatpatiḥ //[^506] 31.14 //
 
-pitāmaho lokapālāś candrādityau hutāśanaḥ | // 31.14x460 //
+pitāmaho lokapālāś candrādityau hutāśanaḥ | 31.14\*460 ||
 
 brahmā ca kapilaś caiva parameṣṭhī tathaiva ca  
 devāḥ saptarṣayaś caiva tryambakaś ca mahāyaśāḥ //[^507] 31.15 //
 
-vāyuḥ samudrāḥ śailāś ca tasya dehe samāśritāḥ | // 31.15x461 //
+vāyuḥ samudrāḥ śailāś ca tasya dehe samāśritāḥ | 31.15\*461 ||
 
 sanatkumāraś ca mahānubhāvo manur mahātmā bhagavān prajākaraḥ  
 purāṇadevo 'tha purāṇi cakre pradīptavaiśvānaratulyatejāḥ // 31.16 //
@@ -7170,7 +7170,7 @@ purāṇaṃ kathyate yatra vedaśrutisamāhitam // 31.20 //
 vārāhas tu śrutisukhaḥ prādurbhāvo mahātmanaḥ  
 yatra viṣṇuḥ suraśreṣṭho vārāhaṃ rūpam āsthitaḥ //[^508] 31.21 //
 
-mahīṃ sāgaraparyantāṃ saśailavanakānanām | // 31.21x462 //
+mahīṃ sāgaraparyantāṃ saśailavanakānanām | 31.21\*462 ||
 
 vedapādo yūpadaṃṣṭraḥ kratudantaś citīmukhaḥ  
 agnijihvo darbhalomā brahmaśīrṣo mahātapāḥ // 31.22 //
@@ -7192,20 +7192,20 @@ upākarmeṣṭharucakaḥ pravargyāvartabhūṣaṇaḥ[^509]
 nānāchandogatipatho guhyopaniṣadāsanaḥ |  
 chāyāpatnīsahāyo vai maṇiśṛṅga ivocchritaḥ //[^510] 31.27 //
 
-rasātalatale magnāṃ rasātalatalaṃ gataḥ | // 31.27x464 //
+rasātalatale magnāṃ rasātalatalaṃ gataḥ | 31.27\*464 ||
 
 mahīṃ sāgaraparyantāṃ saśailavanakānanām  
 ekārṇavajale bhraṣṭām ekārṇavagatiḥ prabhuḥ //[^511] 31.28 //
 
-pūrvaṃ lokahitārthāya daṃṭrābhyām ujjahāra gām | // 31.28x465-1 //
+pūrvaṃ lokahitārthāya daṃṭrābhyām ujjahāra gām | 31.28\*465:1 ||
 
-tataḥ svasthānam ānīya pṛthivīṃ pṛthivīśvaraḥ | // 31.28x465-2 //
+tataḥ svasthānam ānīya pṛthivīṃ pṛthivīśvaraḥ | 31.28\*465:2 ||
 
-mumoca pūrvaṃ manasā dhārayitvā dharādharān | // 31.28x465-3 //
+mumoca pūrvaṃ manasā dhārayitvā dharādharān | 31.28\*465:3 ||
 
-sadyo jagāma nirvāṇaṃ medinī tasya dhāraṇāt | // 31.28x465-4 //
+sadyo jagāma nirvāṇaṃ medinī tasya dhāraṇāt | 31.28\*465:4 ||
 
-cakāra ca namaskāraṃ tasmai devāya vedhase | // 31.28x465-5 //
+cakāra ca namaskāraṃ tasmai devāya vedhase | 31.28\*465:5 ||
 
 daṃṣṭrayā yaḥ samuddhṛtya lokānāṃ hitakāmyayā  
 sahasraśīrṣo devādiś cakāra jagatīṃ punaḥ // 31.29 //
@@ -7254,15 +7254,15 @@ na mānuṣāḥ piśācā vā hanyur māṃ devasattama // 31.41 //
 na śastreṇa na cāstreṇa giriṇā pādapena vā  
 na śuṣkeṇa na cārdreṇa syān na cānyena me vadhaḥ //[^512] 31.43 //
 
-pāṇiprahāreṇaikena sabhṛtyabalavāhanam | // 31.43x466-1 //
+pāṇiprahāreṇaikena sabhṛtyabalavāhanam | 31.43\*466:1 ||
 
-yo māṃ nāśayituṃ śaktaḥ sa me mṛtyur bhaviṣyati |[^513] // 31.43x466-2 //
+yo māṃ nāśayituṃ śaktaḥ sa me mṛtyur bhaviṣyati |[^513] 31.43\*466:2 ||
 
-nākāśe vā na bhūmau vā rātrau vā divase 'pi vā | // 31.43x467-1 //
+nākāśe vā na bhūmau vā rātrau vā divase 'pi vā | 31.43\*467:1 ||
 
-nāntar vā na bahir vāpi syād vadho me pitāmaha | // 31.43x467-2 //
+nāntar vā na bahir vāpi syād vadho me pitāmaha | 31.43\*467:2 ||
 
-paśubhir vā mṛgendrair vā pakṣibhir vā sarīsṛpaiḥ | // 31.43x467-3 //
+paśubhir vā mṛgendrair vā pakṣibhir vā sarīsṛpaiḥ | 31.43\*467:3 ||
 
 bhaveyam aham evārkaḥ somo vāyur hutāśanaḥ  
 salilaṃ cāntarikṣaṃ ca nakṣatrāṇi diśo daśa // 31.44 //
@@ -7274,11 +7274,11 @@ dhanadaś ca dhanādhyakṣo yakṣaḥ kiṃpuruṣādhipaḥ // 31.45 //
 
 vaiśaṃpāyana uvāca
 
-evam uktas tu daityena svayaṃbhur bhagavāṃs tadā | // 31.45x468-1 //
+evam uktas tu daityena svayaṃbhur bhagavāṃs tadā | 31.45\*468:1 ||
 
-uvāca daityarājaṃ taṃ prahasan nṛpasattama |[^515] // 31.45x468-2 //
+uvāca daityarājaṃ taṃ prahasan nṛpasattama |[^515] 31.45\*468:2 ||
 
-na divā na ca rātrau vā na me mṛtyur bhaviṣyati | // 31.45x469 //
+na divā na ca rātrau vā na me mṛtyur bhaviṣyati | 31.45\*469 ||
 
 brahmovāca
 
@@ -7288,9 +7288,9 @@ sarvān kāmān imāṃs tāta prāpsyasi tvaṃ na saṃśayaḥ // 31.46 //
 evam uktvā tu bhagavāñ jagāmākāśam eva ha  
 vairājaṃ brahmasadanaṃ brahmarṣigaṇasevitam //[^516] 31.47 //
 
-śrutvā devā varaṃ taṃ ca dattaṃ salilayoninā | // 31.47x470-1 //
+śrutvā devā varaṃ taṃ ca dattaṃ salilayoninā | 31.47\*470:1 ||
 
-vibhuṃ vijñāpayām āsur devāḥ śakrapurogamāḥ | // 31.47x470-2 //
+vibhuṃ vijñāpayām āsur devāḥ śakrapurogamāḥ | 31.47\*470:2 ||
 
 tato devāś ca nāgāś ca gandharvā munayas tathā  
 varapradānaṃ śrutvaiva pitāmaham upasthitāḥ // 31.48 //
@@ -7351,7 +7351,7 @@ avadhyam amarendrāṇāṃ dānavendraṃ nihanmi tam // 31.63 //
 evam uktvā sa bhagavān visṛjya tridaśeśvarān  
 hiraṇyakaśipo rājann ājagāma hariḥ sabhām //[^518] 31.64 //
 
-sabhāṃ hiraṇyakaśipor jagāma harir īśvaraḥ | // 31.64x472 //
+sabhāṃ hiraṇyakaśipor jagāma harir īśvaraḥ | 31.64\*472 ||
 
 narasya kṛtvārdhatanuṃ siṃhasyārdhatanuṃ tathā  
 nārasiṃhena vapuṣā pāṇiṃ saṃspṛśya pāṇinā // 31.65 //
@@ -7359,9 +7359,9 @@ nārasiṃhena vapuṣā pāṇiṃ saṃspṛśya pāṇinā // 31.65 //
 jīmūtaghanasaṃkāśo jīmūtaghananisvanaḥ  
 jīmūtaghanadīptaujā jīmūta iva vegavān //[^519] 31.66 //
 
-devādir ditijān vīro nṛsiṃhaḥ samupādravat | // 31.66x473-1 //
+devādir ditijān vīro nṛsiṃhaḥ samupādravat | 31.66\*473:1 ||
 
-samutpatya nakhais tīkṣṇair vidārya nihato yudhi | // 31.66x473-2 //
+samutpatya nakhais tīkṣṇair vidārya nihato yudhi | 31.66\*473:2 ||
 
 daityaṃ so 'tibalaṃ dṛptaṃ dṛptaśārdūlavikramam  
 dṛptair daityagaṇair guptaṃ hatavān ekapāṇinā // 31.67 //
@@ -7496,7 +7496,7 @@ adyāpi ca hitārthāya lokānāṃ bhṛgunandanaḥ
 caramāṇas tapo dīptaṃ jāmadagnyaḥ punaḥ punaḥ  
 tiṣṭhate devavac chrīmān mahendre parvatottame //[^522] 31.108 //
 
-kṛṣṇājinottarīyaṃ ca jaṭāmakuṭamaṇḍalī | // 31.108x476 //
+kṛṣṇājinottarīyaṃ ca jaṭāmakuṭamaṇḍalī | 31.108\*476 ||
 
 eṣa viṣṇoḥ sureśasya śāśvatasyāvyayasya ca  
 jāmadagnya iti khyātaḥ prādurbhāvo mahātmanaḥ // 31.109 //
@@ -7585,9 +7585,9 @@ arogāḥ prāṇinaś cāsan rāme rājyaṃ praśāsati // 31.134 //
 devatānām ṛṣīṇāṃ ca manuṣyāṇāṃ ca sarvaśaḥ  
 pṛthivyāṃ sahavāso 'bhūd rāme rājyaṃ praśāsati //[^524] 31.135 //
 
-rāmo rāmo rāma iti prajānām abhavat kathāḥ | // 31.135x478-1 //
+rāmo rāmo rāma iti prajānām abhavat kathāḥ | 31.135\*478:1 ||
 
-rāmārāmaṃ jagadbhūtaṃ rāme rājyaṃ praśāsati | // 31.135x478-2 //
+rāmārāmaṃ jagadbhūtaṃ rāme rājyaṃ praśāsati | 31.135\*478:2 ||
 
 gāthā apy atra gāyanti ye purāṇavido janāḥ  
 rāme nibaddhās tattvārthā māhātmyaṃ tasya dhīmataḥ // 31.136 //
@@ -7625,107 +7625,107 @@ narakaś ca hataḥ saṃkhye yavanaś ca mahābalaḥ // 31.146 //
 hṛtāni ca mahīpānāṃ sarvaratnāni tejasā  
 durācārāś ca nihatāḥ pārthivā ye mahītale //[^525] 31.147 //
 
-navame dvāpare viṣṇur aṣṭāviṃśe purābhavat | // 31.147x479-1 //
+navame dvāpare viṣṇur aṣṭāviṃśe purābhavat | 31.147\*479:1 ||
 
-vedavyāsas tadā jajñe jātūkarṇyapuraḥsaraḥ | // 31.147x479-2 //
+vedavyāsas tadā jajñe jātūkarṇyapuraḥsaraḥ | 31.147\*479:2 ||
 
-eko vedaś caturdhā tu kṛtas tena mahātmanā | // 31.147x479-3 //
+eko vedaś caturdhā tu kṛtas tena mahātmanā | 31.147\*479:3 ||
 
-janito bhārato vaṃśaḥ satyavatyāḥ sutena ca | // 31.147x479-4 //
+janito bhārato vaṃśaḥ satyavatyāḥ sutena ca | 31.147\*479:4 ||
 
 ete lokahitārthāya prādurbhāvā mahātmanaḥ[^526]  
 atītāḥ kathitā rājan kathyante cāpy anāgatāḥ |  
 kalkī viṣṇuyaśā nāma bhūyaś cotpatsyate prabhuḥ //[^527] 31.148 //
 
-... saṃbhalagrāmako dvijaḥ | // 31.148x481-1 //
+... saṃbhalagrāmako dvijaḥ | 31.148\*481:1 ||
 
-sarvalokahitārthāya ... |[^528] // 31.148x481-2 //
+sarvalokahitārthāya ... |[^528] 31.148\*481:2 ||
 
-daśamo bhāvyasaṃpanno yājñavalkyapuraḥsaraḥ | // 31.148x482-1 //
+daśamo bhāvyasaṃpanno yājñavalkyapuraḥsaraḥ | 31.148\*482:1 ||
 
-kṣapayitvā ca tān sarvān bhāvinārthena coditān | // 31.148x482-2 //
+kṣapayitvā ca tān sarvān bhāvinārthena coditān | 31.148\*482:2 ||
 
-gaṅgāyamunayor madhye niṣṭhāṃ prāpsyati sānugaḥ | // 31.148x482-3 //
+gaṅgāyamunayor madhye niṣṭhāṃ prāpsyati sānugaḥ | 31.148\*482:3 ||
 
-tataḥ kāle vyatīte tu sāmātye sahasainike | // 31.148x482-4 //
+tataḥ kāle vyatīte tu sāmātye sahasainike | 31.148\*482:4 ||
 
-nṛpeṣv atha pranaṣteṣu tadā tv apragrahāḥ prajāḥ || 31.148x482-5 ||
+nṛpeṣv atha pranaṣteṣu tadā tv apragrahāḥ prajāḥ || 31.148\*482:5 ||
 
-kṣaṇena nirvṛte caiva hatvā cānyonyam āhave | // 31.148x482-6 //
+kṣaṇena nirvṛte caiva hatvā cānyonyam āhave | 31.148\*482:6 ||
 
-parasparahṛtasvāś ca nirākrandāḥ suduḥkhitāḥ | // 31.148x482-7 //
+parasparahṛtasvāś ca nirākrandāḥ suduḥkhitāḥ | 31.148\*482:7 ||
 
-evaṃ kaṣṭam anuprāptāḥ kalisaṃdhyāṃśake tadā | // 31.148x482-8 //
+evaṃ kaṣṭam anuprāptāḥ kalisaṃdhyāṃśake tadā | 31.148\*482:8 ||
 
-prajāḥ kṣayaṃ prayāsyanti sārdhaṃ kaliyugena ha | // 31.148x482-9 //
+prajāḥ kṣayaṃ prayāsyanti sārdhaṃ kaliyugena ha | 31.148\*482:9 ||
 
-kṣīṇe kaliyuge tasmiṃs tataḥ kṛtayugaṃ punaḥ | // 31.148x482-10 //
+kṣīṇe kaliyuge tasmiṃs tataḥ kṛtayugaṃ punaḥ | 31.148\*482:10 ||
 
-prapatsyate yathānyāyaṃ svabhāvād eva nānyathā |[^529] // 31.148x482-11 //
+prapatsyate yathānyāyaṃ svabhāvād eva nānyathā |[^529] 31.148\*482:11 ||
 
-anukarṣan sa vai senāṃ hastyaśvarathasaṃkulām | // 31.148x482A-1 //
+anukarṣan sa vai senāṃ hastyaśvarathasaṃkulām | 31.148\*482A:1 ||
 
-pragṛhītāyudhair viprair vṛtaḥ śatasahasraśaḥ | // 31.148x482A-2 //
+pragṛhītāyudhair viprair vṛtaḥ śatasahasraśaḥ | 31.148\*482A:2 ||
 
-niḥśeṣāñ śuddharājāṃs tāṃs tadā sa tu kariṣyati | // 31.148x482A-3 //
+niḥśeṣāñ śuddharājāṃs tāṃs tadā sa tu kariṣyati | 31.148\*482A:3 ||
 
-pāṣaṇḍān mlecchajātīṃś ca dasyūṃś caiva sahasraśaḥ | // 31.148x482A-4 //
+pāṣaṇḍān mlecchajātīṃś ca dasyūṃś caiva sahasraśaḥ | 31.148\*482A:4 ||
 
-nātyarthaṃ dhārmikā ye ca ye ca dharmadviṣaḥ kvacit | // 31.148x482A-5 //
+nātyarthaṃ dhārmikā ye ca ye ca dharmadviṣaḥ kvacit | 31.148\*482A:5 ||
 
-udīcyā madhyadeśasthāḥ pārvatīyās tathaiva ca | // 31.148x482A-6 //
+udīcyā madhyadeśasthāḥ pārvatīyās tathaiva ca | 31.148\*482A:6 ||
 
-prācyān pratīcyāṃś ca tathā vindhyapṛṣṭhaparānugān | // 31.148x482A-7 //
+prācyān pratīcyāṃś ca tathā vindhyapṛṣṭhaparānugān | 31.148\*482A:7 ||
 
-tathaiva dākṣiṇātyāṃś ca draviḍān siṃhalaiḥ saha | // 31.148x482A-8 //
+tathaiva dākṣiṇātyāṃś ca draviḍān siṃhalaiḥ saha | 31.148\*482A:8 ||
 
-gāndhārān pāradāṃś caiva pahlavān yavanāñ śakān | // 31.148x482A-9 //
+gāndhārān pāradāṃś caiva pahlavān yavanāñ śakān | 31.148\*482A:9 ||
 
-tukhārān barbarāṃś caiva śvānikān daradān khaśān | // 31.148x482A-10 //
+tukhārān barbarāṃś caiva śvānikān daradān khaśān | 31.148\*482A:10 ||
 
-lambakāṃś ca maruṃdhāṃś ca kirātāṃś caiva sa prabhuḥ | // 31.148x482A-11 //
+lambakāṃś ca maruṃdhāṃś ca kirātāṃś caiva sa prabhuḥ | 31.148\*482A:11 ||
 
-pravṛttacakro balavān dasyūn āmantako balī | // 31.148x482A-12 //
+pravṛttacakro balavān dasyūn āmantako balī | 31.148\*482A:12 ||
 
-adhṛṣyaḥ sarvabhūtānāṃ pṛthivīṃ vicariṣyati | // 31.148x482A-13 //
+adhṛṣyaḥ sarvabhūtānāṃ pṛthivīṃ vicariṣyati | 31.148\*482A:13 ||
 
-mānuṣaḥ sa tu saṃjajñe devasyāgrasya dhīmataḥ | // 31.148x482A-14 //
+mānuṣaḥ sa tu saṃjajñe devasyāgrasya dhīmataḥ | 31.148\*482A:14 ||
 
-pūrvajanmani viṣṇuḥ sa pramatir nāma vīryavān | // 31.148x482A-15 //
+pūrvajanmani viṣṇuḥ sa pramatir nāma vīryavān | 31.148\*482A:15 ||
 
-gātreṇa vai candramasaḥ pūrṇe kaliyuge 'bhavat | // 31.148x482A-16 //
+gātreṇa vai candramasaḥ pūrṇe kaliyuge 'bhavat | 31.148\*482A:16 ||
 
-ity etā vāsudevasya daśa saṃbhūtayaḥ smṛtāḥ | // 31.148x482A-17 //
+ity etā vāsudevasya daśa saṃbhūtayaḥ smṛtāḥ | 31.148\*482A:17 ||
 
-taṃ taṃ kālaṃ ca kāryaṃ ca taṃ tathoddeśakāriṇam | // 31.148x482A-18 //
+taṃ taṃ kālaṃ ca kāryaṃ ca taṃ tathoddeśakāriṇam | 31.148\*482A:18 ||
 
-aṃśena triṣu lokeṣu tāṃs tān yonīn viśaty api | // 31.148x482A-19 //
+aṃśena triṣu lokeṣu tāṃs tān yonīn viśaty api | 31.148\*482A:19 ||
 
-pañcaviṃśotthitaḥ kalkī pañcāśaccharadāṃ samāḥ | // 31.148x482A-20 //
+pañcaviṃśotthitaḥ kalkī pañcāśaccharadāṃ samāḥ | 31.148\*482A:20 ||
 
-vinighnan sarvabhūtāni mānuṣāṃś caiva sarvaśaḥ | // 31.148x482A-21 //
+vinighnan sarvabhūtāni mānuṣāṃś caiva sarvaśaḥ | 31.148\*482A:21 ||
 
-kṛtvā bījāvaśeṣāṃ tu mahīṃ krūreṇa karmaṇā | // 31.148x482A-22 //
+kṛtvā bījāvaśeṣāṃ tu mahīṃ krūreṇa karmaṇā | 31.148\*482A:22 ||
 
-saṃyodhayitvā ca khalān prāyas tān apy adhārmikān | // 31.148x482A-23 //
+saṃyodhayitvā ca khalān prāyas tān apy adhārmikān | 31.148\*482A:23 ||
 
-tad eṣa vai tadā kalkī caritārthaḥ sasainikaḥ | // 31.148x482A-24 //
+tad eṣa vai tadā kalkī caritārthaḥ sasainikaḥ | 31.148\*482A:24 ||
 
-prajānāṃ sādhayitvā ca saṃsiddhārthaḥ punaḥ svayam | // 31.148x482A-25 //
+prajānāṃ sādhayitvā ca saṃsiddhārthaḥ punaḥ svayam | 31.148\*482A:25 ||
 
-vṛthānyonyaṃ prakupitān saṃhariṣyati mohitān |[^530] // 31.148x482A-26 //
+vṛthānyonyaṃ prakupitān saṃhariṣyati mohitān |[^530] 31.148\*482A:26 ||
 
-purāṇi hatvā grāmāṃś ca tadā duṣpragrahāḥ prajāḥ | // 31.148x482B-1 //
+purāṇi hatvā grāmāṃś ca tadā duṣpragrahāḥ prajāḥ | 31.148\*482B:1 ||
 
-pranaṣṭaśrutidharmāś ca naṣṭavarṇāśramās tathā | // 31.148x482B-2 //
+pranaṣṭaśrutidharmāś ca naṣṭavarṇāśramās tathā | 31.148\*482B:2 ||
 
-hvasvā alpāyuṣaś caiva bhaviṣyanti kalau yuge | // 31.148x482B-3 //
+hvasvā alpāyuṣaś caiva bhaviṣyanti kalau yuge | 31.148\*482B:3 ||
 
-saritparvatasevinyaḥ patramūlaphalāśanāḥ | // 31.148x482B-4 //
+saritparvatasevinyaḥ patramūlaphalāśanāḥ | 31.148\*482B:4 ||
 
-cīrapatrājinadharā gahvaraṃ ghoram āśritāḥ | // 31.148x482B-5 //
+cīrapatrājinadharā gahvaraṃ ghoram āśritāḥ | 31.148\*482B:5 ||
 
-alpāyuṣo naṣṭavārtā bahubādhāḥ suduḥkhitāḥ | // 31.148x482B-6 //
+alpāyuṣo naṣṭavārtā bahubādhāḥ suduḥkhitāḥ | 31.148\*482B:6 ||
 
 ete cānye ca bahavo divyā devaguṇair yutāḥ  
 prādurbhāvāḥ purāṇeṣu gīyante brahmavādibhiḥ // 31.149 //
@@ -7739,9 +7739,9 @@ kīrtitaṃ kīrtanīyasya sarvalokaguroḥ prabhoḥ // 31.151 //
 prīyante pitaras tasya prādurbhāvānukīrtanāt  
 viṣṇor amitavīryasya yaḥ śṛṇoti kṛtāñjaliḥ //[^531] 31.152 //
 
-sarvapāpavinirmukto dhanaputrapaśūṃl labhet |[^532] // 31.152x483 //
+sarvapāpavinirmukto dhanaputrapaśūṃl labhet |[^532] 31.152\*483 ||
 
-nāśubhaṃ vidyate tasya putravān dyutimān bhavet | // 31.152x484 //
+nāśubhaṃ vidyate tasya putravān dyutimān bhavet | 31.152\*484 ||
 
 etās tu yogeśvarayogamāyāḥ śrutvā naro mucyati sarvapāpaiḥ  
 ṛddhiṃ samṛddhiṃ vipulāṃś ca bhogān prāpnoti śīghraṃ bhagavatprasādāt // 31.153 //
@@ -7837,25 +7837,25 @@ dadṛśus te sthitaṃ devaṃ divyalokamaye rathe // 32.28 //
 te kṛtāñjalayaḥ sarve devāḥ śakrapurogamāḥ  
 jayaśabdaṃ puraskṛtya śaraṇyaṃ śaraṇaṃ gatāḥ //[^535] 32.29 //
 
-tuṣṭuvuś ca jagannāthaṃ devaṃ nārāyaṇaṃ harim | // 32.29x485-1 //
+tuṣṭuvuś ca jagannāthaṃ devaṃ nārāyaṇaṃ harim | 32.29\*485:1 ||
 
-jaya deva jagannātha jaya deva janārdana | // 32.29x485-2 //
+jaya deva jagannātha jaya deva janārdana | 32.29\*485:2 ||
 
-jaya deva prabho viṣṇo jaya śaṅkhagadādhara | // 32.29x485-3 //
+jaya deva prabho viṣṇo jaya śaṅkhagadādhara | 32.29\*485:3 ||
 
-namas tubhyaṃ hṛṣīkeśa namo deva janārdana | // 32.29x485-4 //
+namas tubhyaṃ hṛṣīkeśa namo deva janārdana | 32.29\*485:4 ||
 
-ādideva jagannātha bhūtabhāvanabhāvana | // 32.29x485-5 //
+ādideva jagannātha bhūtabhāvanabhāvana | 32.29\*485:5 ||
 
-namas tubhyaṃ prabho viṣṇo bhūtādipataye namaḥ | // 32.29x485-6 //
+namas tubhyaṃ prabho viṣṇo bhūtādipataye namaḥ | 32.29\*485:6 ||
 
-nama ādyāya bījāya puruṣāya namo namaḥ | // 32.29x485-7 //
+nama ādyāya bījāya puruṣāya namo namaḥ | 32.29\*485:7 ||
 
-namo 'stu te jagannātha namo bhūyo mahātmane | // 32.29x485-8 //
+namo 'stu te jagannātha namo bhūyo mahātmane | 32.29\*485:8 ||
 
-kiṃ vānena jagannātha namaskāreṇa keśava | // 32.29x485-9 //
+kiṃ vānena jagannātha namaskāreṇa keśava | 32.29\*485:9 ||
 
-rakṣa naḥ sakalān devān daityapāśavipāśitān | // 32.29x485-10 //
+rakṣa naḥ sakalān devān daityapāśavipāśitān | 32.29\*485:10 ||
 
 sa teṣāṃ tāṃ giraṃ śrutvā viṣṇur dayitadaivataḥ  
 manaś cakre vināśāya dānavānāṃ mahāmṛdhe // 32.30 //
@@ -7890,9 +7890,9 @@ babhūvur adhikāś caiva |[^537]
 prītyā paramayā yuktā devadevasya bhūpateḥ |  
 viṣṇor dattapratijñasya śrutvārinidhane giram //[^538] 32.39 //
 
-nihanmi dānavāndṛptān yuṣmākaṃ vigrahaiḥ saha |[^539] // 32.39x488 //
+nihanmi dānavāndṛptān yuṣmākaṃ vigrahaiḥ saha |[^539] 32.39\*488 ||
 
-giraṃ te dānavān ugrān menire nihatān yudhi | // 32.39x489 //
+giraṃ te dānavān ugrān menire nihatān yudhi | 32.39\*489 ||
 
 [^540][^541]
 
@@ -7989,7 +7989,7 @@ cikrīḍus te śataghnībhiḥ śitadhāraiś ca mudgaraiḥ // 33.29 //
 gaṇḍaśailaiś ca śailaiś ca parighaiś cottamāyudhaiḥ  
 cakraiś ca daityapravarāś cakrur ānanditaṃ balam //[^543] 33.30 //
 
-kāṅkṣanto vijayaṃ yuddhe dānavā yuddhadurmadāḥ | // 33.30x491 //
+kāṅkṣanto vijayaṃ yuddhe dānavā yuddhadurmadāḥ | 33.30\*491 ||
 
 evaṃ tad dānavaṃ sainyaṃ sarvaṃ yuddhamadotkaṭam  
 devān abhimukhaṃ tasthau meghānīkam ivoddhatam // 33.31 //
@@ -8037,7 +8037,7 @@ tasthau suragaṇānīke daityān nādena bhīṣayan // 34.11 //
 caturbhiḥ sāgarair gupto lelihadbhiś ca pannagaiḥ  
 śaṅkhamuktāṅgadadharo bibhrat toyamayaṃ vapuḥ //[^546] 34.12 //
 
-śaṅkhamuktāmalatanuḥ śītībhūto 'yam ambupaḥ | // 34.12x492 //
+śaṅkhamuktāmalatanuḥ śītībhūto 'yam ambupaḥ | 34.12\*492 ||
 
 kālapāśān samāvidhya hayaiḥ śaśikaropamaiḥ  
 vāyvīritajalodgāraiḥ kurvaṃl līlāḥ sahasraśaḥ // 34.13 //
@@ -8058,7 +8058,7 @@ vimānayodhī dhanado vimāne puṣpake sthitaḥ
 sa rājarājaḥ śuśubhe yuddhārthī naravāhanaḥ  
 prekṣamāṇaḥ śivasakhaḥ sākṣād iva śivaḥ svayam //[^549] 34.17 //
 
-kṣaumavāsāḥ śivaḥ sākṣāc chivarūpaḥ svayaṃ svayam | // 34.17x495 //
+kṣaumavāsāḥ śivaḥ sākṣāc chivarūpaḥ svayaṃ svayam | 34.17\*495 ||
 
 pūrvaṃ pakṣaṃ sahasrākṣaḥ pitṛrājas tu dakṣiṇam  
 varuṇaḥ paścimaṃ pakṣam uttaraṃ naravāhanaḥ // 34.18 //
@@ -8102,7 +8102,7 @@ pravavau vyathayan daityān pratilomaḥ satoyadaḥ // 34.30 //
 maruto devagandharvā vidyādharagaṇaiḥ saha  
 cikrīḍur asibhiḥ śubhrair nirmuktair iva pannagaiḥ //[^550] 34.31 //
 
-yakṣaiś ca sumahābhogaiḥ pannagair garuḍair api | // 34.31x496 //
+yakṣaiś ca sumahābhogaiḥ pannagair garuḍair api | 34.31\*496 ||
 
 sṛjantaḥ sarpapatayas tīvraṃ roṣamayaṃ viṣam  
 śarabhūtāḥ surendrāṇāṃ cerur vyāttamukhā divi // 34.32 //
@@ -8116,7 +8116,7 @@ kṛṣṇavartmā yugāntābho viśvasya jagataḥ prabhuḥ // 34.34 //
 samudrayonir madhuhā havyabhuk kratusatkṛtaḥ  
 bhūmyāpovyomabhūtātmā syāmaḥ śāntikaro 'rihā //[^551] 34.35 //
 
-jagayonir jagadbījo jagadgurur udāradhīḥ | // 34.35x497 //
+jagayonir jagadbījo jagadgurur udāradhīḥ | 34.35\*497 ||
 
 so 'rkam agnāv ivodyantam udyamyottamatejasam  
 arighnam asurānīke cakraṃ cakragadādharaḥ  
@@ -8140,7 +8140,7 @@ mahendreṇāmṛtasyārthe vajreṇa kṛtalakṣaṇam // 34.41 //
 śikhinaṃ cūḍinaṃ caiva taptakuṇḍalabhūṣaṇam  
 vicitrapatravasanaṃ dhātumantam ivācalam //[^552] 34.42 //
 
-tīkṣṇatuṇḍogranakharaṃ calatpakṣasamākulam | // 34.42x498 //
+tīkṣṇatuṇḍogranakharaṃ calatpakṣasamākulam | 34.42\*498 ||
 
 sphītakroḍāvalambena śītāṃśusamatejasā  
 bhogibhogāvasaktena maṇiratnena bhāsvatā // 34.43 //
@@ -8155,30 +8155,30 @@ aruṇāvarajaṃ śrīmān āruroha raṇe hariḥ[^553]
 sthitaḥ samaradurjeyo daityasainyaṃ vilokayan |  
 suparṇaḥ svena vapuṣā suparṇaṃ khecarottamam //[^554] 34.46 //
 
-dahaṃs tasthau surānīke daityān ativibhīṣayan | // 34.46x500 //
+dahaṃs tasthau surānīke daityān ativibhīṣayan | 34.46\*500 ||
 
 tam anvayur devagaṇā munayaś ca samāhitāḥ  
 gīrbhiḥ paramamantrābhis tuṣṭuvuś ca gadādharam //[^555] 34.47 //
 
-namas te 'stu hṛṣīkeśa jahi daityabalaṃ vibho | // 34.47x501-1 //
+namas te 'stu hṛṣīkeśa jahi daityabalaṃ vibho | 34.47\*501:1 ||
 
-namas trimūrtaye tubhyaṃ haribrahmaśivātmane | // 34.47x501-2 //
+namas trimūrtaye tubhyaṃ haribrahmaśivātmane | 34.47\*501:2 ||
 
-namas traividyarūpāya ṛksāmayajuṣe namaḥ | // 34.47x501-3 //
+namas traividyarūpāya ṛksāmayajuṣe namaḥ | 34.47\*501:3 ||
 
-namo 'stu yogicintyāya teṣāṃ yogapradāyine | // 34.47x501-4 //
+namo 'stu yogicintyāya teṣāṃ yogapradāyine | 34.47\*501:4 ||
 
-namo vikalpaśūnyāya namo vijñaptirūpine | // 34.47x501-5 //
+namo vikalpaśūnyāya namo vijñaptirūpine | 34.47\*501:5 ||
 
-yaṃ ca jñānamayaṃ tejaḥ pravadanti manīṣiṇaḥ | // 34.47x501-6 //
+yaṃ ca jñānamayaṃ tejaḥ pravadanti manīṣiṇaḥ | 34.47\*501:6 ||
 
-taṃ natāḥ sma jagannāthaṃ jahi daityagaṇān hare | // 34.47x501-7 //
+taṃ natāḥ sma jagannāthaṃ jahi daityagaṇān hare | 34.47\*501:7 ||
 
-tvāṃ stotuṃ hi vayaṃ deva śaktā varṣaśatair api | // 34.47x501-8 //
+tvāṃ stotuṃ hi vayaṃ deva śaktā varṣaśatair api | 34.47\*501:8 ||
 
-na hi deva jagannātha jayasva puruṣottama | // 34.47x501-9 //
+na hi deva jagannātha jayasva puruṣottama | 34.47\*501:9 ||
 
-itīritāṃ giriṃ śrutvā gantum abhyudyato hariḥ | // 34.47x501-10 //
+itīritāṃ giriṃ śrutvā gantum abhyudyato hariḥ | 34.47\*501:10 ||
 
 tad vaiśravaṇasuśliṣṭaṃ vaivasvatapuraḥsaram  
 vārirājaparikṣiptaṃ devarājavirājitam // 34.48 //
@@ -8194,7 +8194,7 @@ svasty astu devebhya iti stuvaṃs tatrāṅgirābravīt[^557]
 svasty astv iti stuvaṃs tatra devān āṅgiraso 'bravīt |  
 svasty astu daityebhya iti uśanā vākyam abravīt //[^558] 34.51 //
 
-svasti daityebhya iti cāpy uśanā vākyam ādade | // 34.51x504 //
+svasti daityebhya iti cāpy uśanā vākyam ādade | 34.51\*504 ||
 
 [^559][^560]
 
@@ -8203,13 +8203,13 @@ vaiśaṃpāyana uvāca
 tābhyāṃ balābhyāṃ saṃjajñe tumulo vigrahas tadā  
 surāṇām asurāṇāṃ ca parasparajayaiṣiṇām //[^561] 35.1 //
 
-sarvadevamayo yas tu sarvadharmamayas tu yaḥ | // 35.0x505-1 //
+sarvadevamayo yas tu sarvadharmamayas tu yaḥ | 35.0\*505:1 ||
 
-tasya viṣṇoḥ sureśasya tejasā vidhṛtāḥ surāḥ | // 35.0x505-2 //
+tasya viṣṇoḥ sureśasya tejasā vidhṛtāḥ surāḥ | 35.0\*505:2 ||
 
-sabalāḥ sānugāś caiva tridaśāś ca madotkaṭāḥ | // 35.0x505-3 //
+sabalāḥ sānugāś caiva tridaśāś ca madotkaṭāḥ | 35.0\*505:3 ||
 
-prahartuṃ dānavaṃ sainyaṃ tarasā hi samabhyayuḥ | // 35.0x505-4 //
+prahartuṃ dānavaṃ sainyaṃ tarasā hi samabhyayuḥ | 35.0\*505:4 ||
 
 dānavā daivataiḥ sārdhaṃ nānāpraharaṇodyatāḥ  
 samīyur yudhyamānā vai parvatā iva parvataiḥ // 35.2 //
@@ -8387,7 +8387,7 @@ asyāpatyasya te vipra kariṣye sāhyam uttamam
 vāsaṃ cāsya pradāsyāmi prāśanaṃ cāmṛtopamam  
 tathyam etan mama vacaḥ śṛṇu tvaṃ vadatāṃ vara //[^564] 35.54 //
 
-bhojanaṃ cāsya dāsyāmi yena prīto bhaviṣyati | // 35.54x508 //
+bhojanaṃ cāsya dāsyāmi yena prīto bhaviṣyati | 35.54\*508 ||
 
 ūrva uvāca
 
@@ -8432,7 +8432,7 @@ bhṛtya ity avagantavyaḥ ślāghyo 'smi yadi karmaṇā // 35.66 //
 taṃ mā paśya samāpannaṃ tavaivārādhane ratam  
 yat sīdeyaṃ muniśreṣṭha tavaiva syātparājayaḥ //[^565] 35.67 //
 
-śiṣyo 'smi te tapaḥśreṣṭha surebhyo me bhayaṃ nuda | // 35.67x509 //
+śiṣyo 'smi te tapaḥśreṣṭha surebhyo me bhayaṃ nuda | 35.67\*509 ||
 
 ūrva uvāca
 
@@ -8587,7 +8587,7 @@ dikṣu sarvāsu śuddhāsu pravṛtte dharmasaṃstare // 36.39 //
 apāvṛte candrapathe svayanasthe divākare  
 prakṛtistheṣu lokeṣu nṛṣu cāritrabandhuṣu //[^570] 36.40 //
 
-virājamānā devās tu tato munigaṇaiḥ saha | // 36.40x512 //
+virājamānā devās tu tato munigaṇaiḥ saha | 36.40\*512 ||
 
 abhinnabandhane mṛtyau hūyamāne hutāśane  
 yajñaśobhiṣu deveṣu svargārthaṃ darśayatsu ca // 36.41 //
@@ -8689,7 +8689,7 @@ paṭṭisair bhiṇḍipālaiś ca parighaiś cottamāyasaiḥ // 37.10 //
 ghātanībhiś ca gurvībhiḥ śataghnībhis tathaiva ca  
 yugair yantraiś ca nirmuktair argalaiś cāgratāḍitaiḥ //[^575] 37.11 //
 
-dānavā yuddhadurdharṣāḥ saṃgrāmamukhataḥ sthitāḥ | // 37.11x515 //
+dānavā yuddhadurdharṣāḥ saṃgrāmamukhataḥ sthitāḥ | 37.11\*515 ||
 
 dorbhiś cāyatapīnābhiḥ prāsaiḥ pāśaiś ca mudgaraiḥ  
 sarpair lelihyamānaiś ca visarpadbhiś ca sāyakaiḥ // 37.12 //
@@ -8751,7 +8751,7 @@ rathā rathair nirudhyante padātāś ca padātibhiḥ // 37.30 //
 teṣāṃ rathānāṃ tumulaḥ sa śabdaḥ śabdavāhinām  
 nabhaḥ svasvāna hi yathā nabhasye jaladasvanaiḥ //[^576] 37.31 //
 
-babhūvātha prasaktānāṃ nabhasīva payomucām | // 37.31x516 //
+babhūvātha prasaktānāṃ nabhasīva payomucām | 37.31\*516 ||
 
 babhañjire rathān kecit kecit saṃmṛditā rathaiḥ  
 saṃbādham eke saṃprāpya na śekuś calituṃ rathāḥ // 37.32 //
@@ -8798,51 +8798,51 @@ yakṣagandharvapatagāḥ petuḥ saha mahoragaiḥ // 37.45 //
 tena vitrāsitā devāḥ samare kālaneminā  
 na śekur yatnavanto 'pi yatnaṃ kartuṃ vicetasaḥ //[^577] 37.46 //
 
-jitvetthaṃ devatānīkaṃ gadām āvidhya dānavaḥ | // 37.46x517-1 //
+jitvetthaṃ devatānīkaṃ gadām āvidhya dānavaḥ | 37.46\*517:1 ||
 
-airāvatagataṃ śakram uvācāsurasattamaḥ | // 37.46x517-2 //
+airāvatagataṃ śakram uvācāsurasattamaḥ | 37.46\*517:2 ||
 
-āgacchāgaccha devendra nirjito 'si mayā raṇe | // 37.46x517-3 //
+āgacchāgaccha devendra nirjito 'si mayā raṇe | 37.46\*517:3 ||
 
-adyaprabhṛti devendro na tvaṃ bhavasi vṛtrahan | // 37.46x517-4 //
+adyaprabhṛti devendro na tvaṃ bhavasi vṛtrahan | 37.46\*517:4 ||
 
-eṣa te gadayā śakra śiro bhetsyāmi paśyataḥ || 37.46x517-5 ||
+eṣa te gadayā śakra śiro bhetsyāmi paśyataḥ || 37.46\*517:5 ||
 
-adyaprabhṛti devendro dānavendro 'ham acyuta | // 37.46x517-6 //
+adyaprabhṛti devendro dānavendro 'ham acyuta | 37.46\*517:6 ||
 
-bhaviṣyāmi na saṃdeho hatvā tvām ugrapauruṣam | // 37.46x517-7 //
+bhaviṣyāmi na saṃdeho hatvā tvām ugrapauruṣam | 37.46\*517:7 ||
 
-iti bruvāṇaṃ samare vṛtrahā vajram ādade | // 37.46x517-8 //
+iti bruvāṇaṃ samare vṛtrahā vajram ādade | 37.46\*517:8 ||
 
-jaghāna tarasā śakro vajreṇa hi sa dānavam | // 37.46x517-9 //
+jaghāna tarasā śakro vajreṇa hi sa dānavam | 37.46\*517:9 ||
 
-vajraṃ tadvakṣasi prāpya bahudhā samapadyata || 37.46x517-10 ||
+vajraṃ tadvakṣasi prāpya bahudhā samapadyata || 37.46\*517:10 ||
 
-aśaktaṃ vajram āsīt tu dānavaṃ hantum ojasā | // 37.46x517-11 //
+aśaktaṃ vajram āsīt tu dānavaṃ hantum ojasā | 37.46\*517:11 ||
 
-punaḥ papāta sahasā śakrasyaiva tadā karam | // 37.46x517-12 //
+punaḥ papāta sahasā śakrasyaiva tadā karam | 37.46\*517:12 ||
 
-kālanemis tu sahasā gadām ādāya yatnataḥ | // 37.46x517-13 //
+kālanemis tu sahasā gadām ādāya yatnataḥ | 37.46\*517:13 ||
 
-airāvatasya rabhasā jaghānaikaṃ sa mastakam | // 37.46x517-14 //
+airāvatasya rabhasā jaghānaikaṃ sa mastakam | 37.46\*517:14 ||
 
-sa vinirbhinnakumbhas tu papāta dharaṇītale || 37.46x517-15 ||
+sa vinirbhinnakumbhas tu papāta dharaṇītale || 37.46\*517:15 ||
 
-sasrāva rudhiraṃ tīkṣṇaṃ gajarājas tadā balī | // 37.46x517-16 //
+sasrāva rudhiraṃ tīkṣṇaṃ gajarājas tadā balī | 37.46\*517:16 ||
 
-punaś ca gadayā rājaṃs tadā samaramūrdhani | // 37.46x517-17 //
+punaś ca gadayā rājaṃs tadā samaramūrdhani | 37.46\*517:17 ||
 
-jaghāna dānavendras tu vṛtrahantāram ojasā | // 37.46x517-18 //
+jaghāna dānavendras tu vṛtrahantāram ojasā | 37.46\*517:18 ||
 
-utsṛjya sahasā śakro gajarājaṃ puraṃdaraḥ | // 37.46x517-19 //
+utsṛjya sahasā śakro gajarājaṃ puraṃdaraḥ | 37.46\*517:19 ||
 
-bhinnavarmāsthinicayo mukhāc choṇitam udvaman || 37.46x517-20 ||
+bhinnavarmāsthinicayo mukhāc choṇitam udvaman || 37.46\*517:20 ||
 
-papātorvyāṃ mahārāja kiṃcid viśramya bhūtale | // 37.46x517-21 //
+papātorvyāṃ mahārāja kiṃcid viśramya bhūtale | 37.46\*517:21 ||
 
-utsṛjya sahasā śakraḥ svargalokaṃ mahīpate | // 37.46x517-22 //
+utsṛjya sahasā śakraḥ svargalokaṃ mahīpate | 37.46\*517:22 ||
 
-manuṣyalokaṃ saṃprāpya mānuṣīṃ tanum āvrajat | // 37.46x517-23 //
+manuṣyalokaṃ saṃprāpya mānuṣīṃ tanum āvrajat | 37.46\*517:23 ||
 
 tena śakraḥ sahasrākṣaḥ saṃditaḥ śarabandhanaiḥ  
 airāvatagataḥ saṃkhye calituṃ na śaśāka ha // 37.47 //
@@ -8850,75 +8850,75 @@ airāvatagataḥ saṃkhye calituṃ na śaśāka ha // 37.47 //
 nirjalāmbhodasadṛśo nirjalārṇavasaprabhaḥ  
 nirvyāpāraḥ kṛtas tena vipāśo varuṇo mṛdhe //[^578] 37.48 //
 
-agnimārutayor nāśaṃ kṛtvā sa ditijeśvaraḥ | // 37.48x518-1 //
+agnimārutayor nāśaṃ kṛtvā sa ditijeśvaraḥ | 37.48\*518:1 ||
 
-jaghāna devarājam ca somaṃ varuṇam aśvinau | // 37.48x518-2 //
+jaghāna devarājam ca somaṃ varuṇam aśvinau | 37.48\*518:2 ||
 
-ādityavasurudrādīn aśeṣāṃś ca divaukasaḥ | // 37.48x518-3 //
+ādityavasurudrādīn aśeṣāṃś ca divaukasaḥ | 37.48\*518:3 ||
 
-tato 'tīva prakurvīta āpo vasur amitrahā | // 37.48x518-4 //
+tato 'tīva prakurvīta āpo vasur amitrahā | 37.48\*518:4 ||
 
-kālanemiṃ jaghānājau śaktyā guha ivāparaḥ || 37.48x518-5 ||
+kālanemiṃ jaghānājau śaktyā guha ivāparaḥ || 37.48\*518:5 ||
 
-śaktyā nirbhinnahṛdayo dhātumān iva parvataḥ | // 37.48x518-6 //
+śaktyā nirbhinnahṛdayo dhātumān iva parvataḥ | 37.48\*518:6 ||
 
-susrāva rudhiraṃ bhūmau kālanemir mahāsuraḥ | // 37.48x518-7 //
+susrāva rudhiraṃ bhūmau kālanemir mahāsuraḥ | 37.48\*518:7 ||
 
-tato 'tikrodhatāmrākṣaḥ śaktim udyamya vegavān | // 37.48x518-8 //
+tato 'tikrodhatāmrākṣaḥ śaktim udyamya vegavān | 37.48\*518:8 ||
 
-svaśaktyā tāḍayām āsa vasum urvyāṃ papāta saḥ | // 37.48x518-9 //
+svaśaktyā tāḍayām āsa vasum urvyāṃ papāta saḥ | 37.48\*518:9 ||
 
-dhanadaś ca kṛtāntaś ca varuṇaś ca śacīpatiḥ || 37.48x518-10 ||
+dhanadaś ca kṛtāntaś ca varuṇaś ca śacīpatiḥ || 37.48\*518:10 ||
 
-ekadaiva nijaghnus te sāyudhair anibarhaṇaiḥ | // 37.48x518-11 //
+ekadaiva nijaghnus te sāyudhair anibarhaṇaiḥ | 37.48\*518:11 ||
 
-nivārya tāni śastrāṇi tāñ jaghāna pṛthak pṛthak | // 37.48x518-12 //
+nivārya tāni śastrāṇi tāñ jaghāna pṛthak pṛthak | 37.48\*518:12 ||
 
-yamena preṣitaṃ daṇḍaṃ jagṛhe sa mahāsuraḥ | // 37.48x518-13 //
+yamena preṣitaṃ daṇḍaṃ jagṛhe sa mahāsuraḥ | 37.48\*518:13 ||
 
-taṃ dṛṣṭvā vismitāḥ sarve lokapālā mahaujasaḥ | // 37.48x518-14 //
+taṃ dṛṣṭvā vismitāḥ sarve lokapālā mahaujasaḥ | 37.48\*518:14 ||
 
-jaghāna vajreṇa ruvā devarājaḥ śatakratuḥ || 37.48x518-15 ||
+jaghāna vajreṇa ruvā devarājaḥ śatakratuḥ || 37.48\*518:15 ||
 
-vajreṇa nihato daityo na cakampe girir yathā | // 37.48x518-16 //
+vajreṇa nihato daityo na cakampe girir yathā | 37.48\*518:16 ||
 
-punar vajreṇa taṃ daityam indro mārutavartmani | // 37.48x518-17 //
+punar vajreṇa taṃ daityam indro mārutavartmani | 37.48\*518:17 ||
 
-sthitas tadā jṛmbhaṇena jigīrṇe sāyudhaṃ hariḥ | // 37.48x518-18 //
+sthitas tadā jṛmbhaṇena jigīrṇe sāyudhaṃ hariḥ | 37.48\*518:18 ||
 
-praviveśa susūkṣmeṇa kukṣiṃ rūpeṇa vṛtrahā | // 37.48x518-19 //
+praviveśa susūkṣmeṇa kukṣiṃ rūpeṇa vṛtrahā | 37.48\*518:19 ||
 
-tatkṣaṇād eva devendraḥ pārśvaṃ nirbhidya niryayau || 37.48x518-20 ||
+tatkṣaṇād eva devendraḥ pārśvaṃ nirbhidya niryayau || 37.48\*518:20 ||
 
-kavacenābhiguptaḥ sa nārāyaṇamayena ca | // 37.48x518-21 //
+kavacenābhiguptaḥ sa nārāyaṇamayena ca | 37.48\*518:21 ||
 
-tataḥ śūlam amoghaṃ tu śaṃkaro hantum ādade | // 37.48x518-22 //
+tataḥ śūlam amoghaṃ tu śaṃkaro hantum ādade | 37.48\*518:22 ||
 
-prajāpatir uvācedaṃ mayā dattavaro balī | // 37.48x518-23 //
+prajāpatir uvācedaṃ mayā dattavaro balī | 37.48\*518:23 ||
 
-na śūlena na cānyena hantuṃ śakyo mahāsuraḥ | // 37.48x518-24 //
+na śūlena na cānyena hantuṃ śakyo mahāsuraḥ | 37.48\*518:24 ||
 
-śūlaṃ etad amoghaṃ ca mā prayuñkṣva mahāsure || 37.48x518-25 ||
+śūlaṃ etad amoghaṃ ca mā prayuñkṣva mahāsure || 37.48\*518:25 ||
 
-ity uktaḥ śūlapāṇiḥ sa saṃjahārāyudhaṃ svakam | // 37.48x518-26 //
+ity uktaḥ śūlapāṇiḥ sa saṃjahārāyudhaṃ svakam | 37.48\*518:26 ||
 
-etasminn antare devāḥ kālanemibhayāturāḥ | // 37.48x518-27 //
+etasminn antare devāḥ kālanemibhayāturāḥ | 37.48\*518:27 ||
 
-ūcuḥ kṛṣṇaṃ mahātmāno gīrbhiḥ stutvā janārdanam |[^579] // 37.48x518-28 //
+ūcuḥ kṛṣṇaṃ mahātmāno gīrbhiḥ stutvā janārdanam |[^579] 37.48\*518:28 ||
 
-mumucuḥ svāni śastrāṇi śataśo 'tha sahasraśaḥ | // 37.48x518A //
+mumucuḥ svāni śastrāṇi śataśo 'tha sahasraśaḥ | 37.48\*518A ||
 
 raṇe vaiśravaṇas tena parighaiḥ kāmarūpibhiḥ  
 vilapaṃl lokapāleśas tyājito dhanadakriyām //[^580] 37.49 //
 
-tadaiva lokapālāś ca nihatās tena saṃyugam | // 37.49x519 //
+tadaiva lokapālāś ca nihatās tena saṃyugam | 37.49\*519 ||
 
 yamaḥ sarvaharas tena mṛtyupraharaṇo raṇe  
 yāmyām avasthām amaro nītaḥ svāṃ diśam āviśat //[^581] 37.50 //
 
-lokapālās tu te sarve mānuṣīṃ tanum āsthitāḥ | // 37.50x520-1 //
+lokapālās tu te sarve mānuṣīṃ tanum āsthitāḥ | 37.50\*520:1 ||
 
-vihāya svapadaṃ rājan vivadanti sma mānuṣe | // 37.50x520-2 //
+vihāya svapadaṃ rājan vivadanti sma mānuṣe | 37.50\*520:2 ||
 
 sa lokapālān utsādya hṛtvā teṣāṃ ca karma tat  
 dikṣu sarvāsu dehaṃ svaṃ caturdhā vidadhe tadā // 37.51 //
@@ -9005,7 +9005,7 @@ jātyantaragato hy eṣa mṛdhe bādhati dānavān // 38.17 //
 eṣo 'ntakaḥ purā bhūtvā padmanābha iti smṛtaḥ  
 jaghānaikārṇave ghore tāv ubhau madhukaiṭabhau //[^584] 38.18 //
 
-viniveśya svake ūrau nihatau dānaveśvarau | // 38.18x521 //
+viniveśya svake ūrau nihatau dānaveśvarau | 38.18\*521 ||
 
 dvidhābhūtaṃ vapuḥ kṛtvā siṃhārdhaṃ narasaṃsthitam  
 pitaraṃ me jaghānaiko hiraṇyakaśipuṃ purā // 38.19 //
@@ -9056,25 +9056,25 @@ sa tena tāḍitaḥ pakṣī cacāla ca punaḥ punaḥ |
 hariṇā vardhitabalo na moham upagacchati |  
 yena tasya suparṇasya patitā mūrdhni sā gadā //[^587] 38.33 //
 
-tadāgamat padā bhūmiṃ pakṣī vyathitavigrahaḥ |[^588] // 38.33x524 //
+tadāgamat padā bhūmiṃ pakṣī vyathitavigrahaḥ |[^588] 38.33\*524 ||
 
-loṣṭaiḥ sarṣṭiśilābhiś ca vajrapraharaṇais tataḥ | // 38.33x525-1 //
+loṣṭaiḥ sarṣṭiśilābhiś ca vajrapraharaṇais tataḥ | 38.33\*525:1 ||
 
-jaghnus te samare viṣṇuṃ gopālaṃ ca mahāraṇe | // 38.33x525-2 //
+jaghnus te samare viṣṇuṃ gopālaṃ ca mahāraṇe | 38.33\*525:2 ||
 
-bhramantaṃ ghūrṇamānaṃ ca stutiṃ devāḥ pracakrire | // 38.33x525-3 //
+bhramantaṃ ghūrṇamānaṃ ca stutiṃ devāḥ pracakrire | 38.33\*525:3 ||
 
-jaya deva mahābāho madhukaiṭabhanāśana | // 38.33x525-4 //
+jaya deva mahābāho madhukaiṭabhanāśana | 38.33\*525:4 ||
 
-hiraṇyakaśipor vakṣo nakhalāṅgaladāraṇa | // 38.33x525-5 //
+hiraṇyakaśipor vakṣo nakhalāṅgaladāraṇa | 38.33\*525:5 ||
 
-uttasthau ca raṇād viṣṇur amaraiḥ saṃstutaḥ purā | // 38.33x525-6 //
+uttasthau ca raṇād viṣṇur amaraiḥ saṃstutaḥ purā | 38.33\*525:6 ||
 
-hataṃ viṣṇuṃ samājñāya śaṅkhaṃ dadhmau sa dānavaḥ | // 38.33x525-7 //
+hataṃ viṣṇuṃ samājñāya śaṅkhaṃ dadhmau sa dānavaḥ | 38.33\*525:7 ||
 
-mṛdaṅgāṃś ca tridhā tatra vādayanto mahāsurāḥ | // 38.33x525-8 //
+mṛdaṅgāṃś ca tridhā tatra vādayanto mahāsurāḥ | 38.33\*525:8 ||
 
-tālāśrayāś ca nanṛtur mahotsava ivābabhau | // 38.33x525-9 //
+tālāśrayāś ca nanṛtur mahotsava ivābabhau | 38.33\*525:9 ||
 
 suparṇaṃ vyathitaṃ dṛṣṭvā kṣataṃ ca vapur ātmanaḥ  
 krodhāt saṃraktanayano vaikuṇṭhaś cakramādade // 38.34 //
@@ -9088,13 +9088,13 @@ vavṛdhe sa punar lokān krāntukāma ivaujasā // 38.36 //
 taṃ jayāya surendrāṇāṃ vardhamānaṃ nabhastale  
 ṛṣayaḥ saha gandharvais tuṣṭuvur madhusūdanam //[^589] 38.37 //
 
-namo 'stu devadeveśa śaṅkhacakragadādhara | // 38.37x526-1 //
+namo 'stu devadeveśa śaṅkhacakragadādhara | 38.37\*526:1 ||
 
-viṣṇo kṛṣṇa hṛṣīkeśa jahi daityaṃ mahābalam | // 38.37x526-2 //
+viṣṇo kṛṣṇa hṛṣīkeśa jahi daityaṃ mahābalam | 38.37\*526:2 ||
 
-namas tubhyaṃ virūpākṣa śaṃkarasya jagatpate | // 38.37x526-3 //
+namas tubhyaṃ virūpākṣa śaṃkarasya jagatpate | 38.37\*526:3 ||
 
-pāhi naḥ sakalān asmāñ jahi daityaṃ mahābalam | // 38.37x526-4 //
+pāhi naḥ sakalān asmāñ jahi daityaṃ mahābalam | 38.37\*526:4 ||
 
 sa dyāṃ kirīṭena likhan sābhram ambaram ambaraiḥ  
 padbhyām ākramya vasudhāṃ diśaḥ pracchādya bāhubhiḥ // 38.38 //
@@ -9168,9 +9168,9 @@ yad ayaṃ kālatulyābhaḥ kālanemir nipātitaḥ // 38.60 //
 tadāgacchasva bhadraṃ te gacchāma divam uttamam  
 brahmarṣayas tvāṃ tatrasthāḥ pratīkṣante sadogatāḥ //[^590] 38.61 //
 
-ahaṃ maharṣayaś caiva tatra tvāṃ vadatāṃ vara | // 38.61x527-1 //
+ahaṃ maharṣayaś caiva tatra tvāṃ vadatāṃ vara | 38.61\*527:1 ||
 
-vidhivac cārcayiṣyanti gīrbhir divyābhir acyuta | // 38.61x527-2 //
+vidhivac cārcayiṣyanti gīrbhir divyābhir acyuta | 38.61\*527:2 ||
 
 kiṃ cāhaṃ tava dāsyāmi varaṃ varabhṛtāṃ vara  
 sureṣv api sadaityeṣu varāṇāṃ varado bhavān // 38.62 //
@@ -9223,13 +9223,13 @@ visrambho vo na gantavyo nityaṃ kṣudrā hi dānavāḥ // 38.77 //
 chidreṣu praharanty ete na caiṣāṃ saṃsthitir dhruvā  
 saumyānām ṛjubhāvānāṃ bhavatāṃ cārjavā matiḥ //[^591] 38.78 //
 
-ahaṃ tu duṣṭabhāvānāṃ yuṣmāsu sudurātmanām | // 38.78x528-1 //
+ahaṃ tu duṣṭabhāvānāṃ yuṣmāsu sudurātmanām | 38.78\*528:1 ||
 
-asamyag vartamānānāṃ mohaṃ dāsyāmi devatāḥ | // 38.78x528-2 //
+asamyag vartamānānāṃ mohaṃ dāsyāmi devatāḥ | 38.78\*528:2 ||
 
-yadā ca sudurādharṣaṃ dānavebhyo bhayaṃ bhavet | // 38.78x528-3 //
+yadā ca sudurādharṣaṃ dānavebhyo bhayaṃ bhavet | 38.78\*528:3 ||
 
-tadā samupagamyāśu vidhāsye vas tato 'bhayam | // 38.78x528-4 //
+tadā samupagamyāśu vidhāsye vas tato 'bhayam | 38.78\*528:4 ||
 
 evam uktvā suragaṇān viṣṇuḥ satyaparākramaḥ  
 jagāma brahmaṇā sārdhaṃ brahmalokaṃ mahāyaśāḥ // 38.79 //
@@ -9363,9 +9363,9 @@ sa sahasraśirā bhūtvā śayanāyopacakrame // 40.7 //
 lokānām antakālajñā kālī nayanaśālinī  
 upatasthe mahātmānaṃ nidrā taṃ kālarūpiṇī //[^597] 40.8 //
 
-viśvasya jagataḥ prabhum | // 40.8cx531-1 //
+viśvasya jagataḥ prabhum | 40.8c\*531:1 ||
 
-nārāyaṇaṃ viśvabījam | // 40.8cx531-2 //
+nārāyaṇaṃ viśvabījam | 40.8c\*531:2 ||
 
 sa śiśye śayane divye samudrāmbhodaśītale  
 harir ekārṇavoktena vratena vratināṃ varaḥ // 40.9 //
@@ -9376,7 +9376,7 @@ upāsāṃ cakrire viṣṇuṃ devāḥ sarṣigaṇās tadā // 40.10 //
 tasya suptasya śuśubhe nābhimadhyāt samutthitam  
 ādyasya sadanaṃ padmaṃ brahmaṇaḥ sūryasaṃnibham //[^598] 40.11 //
 
-sahasrapatraṃ varṇāḍhyaṃ sukumāraṃ vibhūṣitam | // 40.11x532 //
+sahasrapatraṃ varṇāḍhyaṃ sukumāraṃ vibhūṣitam | 40.11\*532 ||
 
 brahmasūtrodyatakaraḥ svapann eva mahāmuniḥ  
 āvartayati lokānāṃ sarveṣāṃ kālaparyayam // 40.12 //
@@ -9406,7 +9406,7 @@ purāṇaṃ taṃ purāṇeṣu ṛṣayaḥ saṃpracakṣate // 40.19 //
 śrūyate cāsya caritaṃ deveṣv api purātanam  
 mahāpurāṇāt prabhṛti paraṃ tasya na vidyate //[^600] 40.20 //
 
-tat purāṇād ṛte tasya caritaṃ naiva vidyate | // 40.20x534 //
+tat purāṇād ṛte tasya caritaṃ naiva vidyate | 40.20\*534 ||
 
 yac cāsya veda vedo 'pi caritaṃ svaprabhāvajam  
 tenemāḥ śrutayo vyāptā vaidikā laukikāś ca yāḥ // 40.21 //
@@ -9417,14 +9417,14 @@ dānavānām abhāvāya jāgarti madhusūdanaḥ // 40.22 //
 yadainaṃ vīkṣituṃ devā na śekuḥ suptam acyutam  
 tataḥ svapiti gharmānte jāgarti jaladakṣaye //[^601] 40.23 //
 
-sa hi yajñāś ca vedāś ca yajñāṅgāni ca sarvaśaḥ | // 40.23x535-1 //
+sa hi yajñāś ca vedāś ca yajñāṅgāni ca sarvaśaḥ | 40.23\*535:1 ||
 
-yā tu yajñagatiḥ proktā sa eṣa puruṣottamaḥ | // 40.23x535-2 //
+yā tu yajñagatiḥ proktā sa eṣa puruṣottamaḥ | 40.23\*535:2 ||
 
 tasmin supte na vartante mantrapūtāḥ kratukriyāḥ  
 śaratpravṛttayajño hi jāgarti madhusūdanaḥ //[^602] 40.24 //
 
-śaratprabhṛti yajñā hi jāgrati śrīdhare harau | // 40.24x536 //
+śaratprabhṛti yajñā hi jāgrati śrīdhare harau | 40.24\*536 ||
 
 tad idaṃ vārṣikaṃ cakraṃ kārayaty ambudeśvaraḥ  
 vaiṣṇavaṃ karma kurvāṇaḥ supte viṣṇau puraṃdaraḥ // 40.25 //
@@ -9479,15 +9479,15 @@ stuvanti deva divyābhir geyābhir gīrbhir añjasā // 40.40 //
 uttiṣṭha śatapatrākṣa padmanābha mahādyute  
 kāraṇaṃ kiṃcid utpannaṃ devānāṃ kāryagauravāt //[^603] 40.41 //
 
-jahi nidrāṃ jagaddhetoḥ keśaveśa janārdana | // 40.41x537-1 //
+jahi nidrāṃ jagaddhetoḥ keśaveśa janārdana | 40.41\*537:1 ||
 
-tvayi supte jagat suptaṃ tvayi jāgrati jāgṛtam || 40.41x537-2 ||
+tvayi supte jagat suptaṃ tvayi jāgrati jāgṛtam || 40.41\*537:2 ||
 
-mīlanaṃ kuru devānāṃ devadeva jagatpate | // 40.41x537-3 //
+mīlanaṃ kuru devānāṃ devadeva jagatpate | 40.41\*537:3 ||
 
-kiṃ tvaṃ svapiṣi govinda naṣṭe jagati sāṃpratam | // 40.41x537-4 //
+kiṃ tvaṃ svapiṣi govinda naṣṭe jagati sāṃpratam | 40.41\*537:4 ||
 
-naṣṭaprāyaṃ jagat paśya sadevāsuramānuṣam | // 40.41x537-5 //
+naṣṭaprāyaṃ jagat paśya sadevāsuramānuṣam | 40.41\*537:5 ||
 
 vaiśaṃpāyana uvāca
 
@@ -9552,9 +9552,9 @@ bhūyaḥ kṛtayugaṃ kartum utsahante narādhipāḥ // 41.12 //
 teṣām eva prabhāvena śivaṃ varṣati vāsavaḥ  
 yathārthaṃ ca vavur vātā virajaskā diśo daśa //[^606] 41.13 //
 
-... vātāḥ śivasugandhinaḥ | // 41.13x538-1 //
+... vātāḥ śivasugandhinaḥ | 41.13\*538:1 ||
 
-nirmalaṃ cābhavad vyoma ... | // 41.13x538-2 //
+nirmalaṃ cābhavad vyoma ... | 41.13\*538:2 ||
 
 nirutpātā ca vasudhā supracārāś ca vai grahāḥ  
 candramāś ca sanakṣatraḥ saumyaṃ carati yogataḥ // 41.14 //
@@ -9577,9 +9577,9 @@ jalotpīḍākulā svedaṃ darśayantī muhur muhuḥ // 41.19 //
 kṣatriyāṇāṃ vapurbhiś ca tejasā ca balena ca  
 nṛṇāṃ ca rāṣṭrair vistīrṇaiḥ śrāmyatīva vasuṃdharā //[^607] 41.20 //
 
-yac coktaṃ brahmasadane brahmaṇā parameṣṭhinā | // 41.20x539-1 //
+yac coktaṃ brahmasadane brahmaṇā parameṣṭhinā | 41.20\*539:1 ||
 
-tac chṛṇuṣva mahābāho rahasyam idam uttamam | // 41.20x539-2 //
+tac chṛṇuṣva mahābāho rahasyam idam uttamam | 41.20\*539:2 ||
 
 pure pure narapatiḥ koṭisaṃkhyair balair vṛtaḥ  
 rāṣṭre rāṣṭre ca bahavo grāmāḥ śatasahasraśaḥ // 41.21 //
@@ -9617,9 +9617,9 @@ rājñāṃ caiva vadhaḥ kāryo dharaṇyā bhāranirṇaye // 41.31 //
 tadāgaccha mahābhāga saha vai mantrakāraṇāt  
 vrajāma meruśikharaṃ puraskṛtya vasuṃdharām //[^608] 41.32 //
 
-etāvad uktvā rājendra brahmā lokapitāmahaḥ | // 41.32x540-1 //
+etāvad uktvā rājendra brahmā lokapitāmahaḥ | 41.32\*540:1 ||
 
-pṛthivyā saha viśvātmā virarāma mahādyutiḥ | // 41.32x540-2 //
+pṛthivyā saha viśvātmā virarāma mahādyutiḥ | 41.32\*540:2 ||
 
 [^609][^610]
 
@@ -9670,33 +9670,33 @@ babhāṣe dharaṇī vākyaṃ svedāt karuṇabhāṣiṇī // 42.13 //
 
 dharaṇy uvāca
 
-tvayā dhāryā tv ahaṃ deva tvayā vai dhāryate jagat | // 42.13x542-1 //
+tvayā dhāryā tv ahaṃ deva tvayā vai dhāryate jagat | 42.13\*542:1 ||
 
-tvaṃ dhārayasi bhūtāni bhuvanaṃ tvaṃ bibharṣi ca || 42.13x542-2 ||
+tvaṃ dhārayasi bhūtāni bhuvanaṃ tvaṃ bibharṣi ca || 42.13\*542:2 ||
 
-yat tvayā dhāryate kiṃcit tejasā ca balena ca | // 42.13x542-3 //
+yat tvayā dhāryate kiṃcit tejasā ca balena ca | 42.13\*542:3 ||
 
-tatas tava prasādena mayā paścāt tu dhāryate || 42.13x542-4 ||
+tatas tava prasādena mayā paścāt tu dhāryate || 42.13\*542:4 ||
 
-tvayā dhṛtaṃ dhārayāmi nādhṛtaṃ dhārayāmy aham | // 42.13x542-5 //
+tvayā dhṛtaṃ dhārayāmi nādhṛtaṃ dhārayāmy aham | 42.13\*542:5 ||
 
-na hi tad vidyate bhūtaṃ yat tvayā nānudhāryate || 42.13x542-6 ||
+na hi tad vidyate bhūtaṃ yat tvayā nānudhāryate || 42.13\*542:6 ||
 
-tvam eva kuruṣe deva nārāyaṇa yuge yuge | // 42.13x542-7 //
+tvam eva kuruṣe deva nārāyaṇa yuge yuge | 42.13\*542:7 ||
 
-mahābhārāvataraṇaṃ jagato hitakāmyayā || 42.13x542-8 ||
+mahābhārāvataraṇaṃ jagato hitakāmyayā || 42.13\*542:8 ||
 
-tavaiva tejasā krāntāṃ rasātalatalaṃ gatām | // 42.13x542-9 //
+tavaiva tejasā krāntāṃ rasātalatalaṃ gatām | 42.13\*542:9 ||
 
-trāyasva māṃ suraśreṣṭha tavaiva śaraṇaṃ gatām || 42.13x542-10 ||
+trāyasva māṃ suraśreṣṭha tavaiva śaraṇaṃ gatām || 42.13\*542:10 ||
 
-dānavaiḥ pīḍyamānāhaṃ rākṣasaiś ca durātmabhiḥ | // 42.13x542-11 //
+dānavaiḥ pīḍyamānāhaṃ rākṣasaiś ca durātmabhiḥ | 42.13\*542:11 ||
 
-tvām eva śaraṇaṃ nityam upayāsye sanātanam || 42.13x542-12 ||
+tvām eva śaraṇaṃ nityam upayāsye sanātanam || 42.13\*542:12 ||
 
-tāvan me 'sti bhayaṃ bhūyo yāvan na tvāṃ kakudminam | // 42.13x542-13 //
+tāvan me 'sti bhayaṃ bhūyo yāvan na tvāṃ kakudminam | 42.13\*542:13 ||
 
-śaraṇaṃ yāmi manasā śataśo hy upalakṣaye | // 42.13x542-14 //
+śaraṇaṃ yāmi manasā śataśo hy upalakṣaye | 42.13\*542:14 ||
 
 aham ādau purānena saṃkṣiptā padmayoninā  
 māṃ ca badhvā kṛtau pūrvaṃ mṛṅmayau dvau mahāsurau // 42.14 //
@@ -9823,11 +9823,11 @@ bhāro yady avaroptavyo viṣṇur eṣa bravītu mām // 42.53 //
 
 viṣṇur uvāca
 
-mā bhair dharaṇi kalyāṇi śāntiṃ vraja samāhite | // 42.53x544-1 //
+mā bhair dharaṇi kalyāṇi śāntiṃ vraja samāhite | 42.53\*544:1 ||
 
-eṣa tvām ucitaṃ sthānaṃ sthāpayāmi vasiṃdhare |[^615] // 42.53x544-2 //
+eṣa tvām ucitaṃ sthānaṃ sthāpayāmi vasiṃdhare |[^615] 42.53\*544:2 ||
 
-etasyāhaṃ prasādena śramaṃ tyakṣyāmi devatāḥ | // 42.53x545 //
+etasyāhaṃ prasādena śramaṃ tyakṣyāmi devatāḥ | 42.53\*545 ||
 
 [^616][^617]
 
@@ -9882,7 +9882,7 @@ samudre 'haṃ surāḥ pūrve velām āsādya paścimām
 kathābhiḥ pūrvavṛttābhir lokavedānugāmibhiḥ  
 itivṛttaiś ca bahubhiḥ purāṇaprabhavair guṇaiḥ //[^619] 43.16 //
 
-nirūpayaṃs taṃ deveśaṃ pramāṇair bahulakṣaṇaiḥ | // 43.16x547 //
+nirūpayaṃs taṃ deveśaṃ pramāṇair bahulakṣaṇaiḥ | 43.16\*547 ||
 
 kurvatas tu kathās tās tāḥ samudraḥ saha gaṅgayā  
 samīpam ājagāmāśu yuktas toyadamārutaiḥ // 43.17 //
@@ -9942,7 +9942,7 @@ kāruṇyaṃ kuru deveśa pramāṇaṃ yady avekṣase // 43.34 //
 asyāś ca deva gaṅgāyā gāṃ gatāyās tavājñayā  
 maddoṣāt samadoṣāyāḥ prasādaṃ kartum arhasi //[^621] 43.35 //
 
-prasādaṃ kuru me brahman vidyate śāpakāraṇam | // 43.35x549 //
+prasādaṃ kuru me brahman vidyate śāpakāraṇam | 43.35\*549 ||
 
 tam ahaṃ ślakṣṇayā vācā mahārṇavam athābruvam  
 akāraṇajñaṃ devānāṃ trastaṃ śāpānileritam // 43.36 //
@@ -10061,7 +10061,7 @@ kuruvaṃśe ca devās te pāñcāleṣu ca pārthivāḥ // 43.72 //
 yājñikānāṃ samṛddhānāṃ brāhmaṇānāṃ ca yoniṣu  
 sarvāstrajñā maheṣvāsā vedavrataparāyaṇāḥ //[^622] 43.73 //
 
-sarvarddhiguṇasaṃpannā yajvānaḥ puṇyakarṃiṇaḥ | // 43.73x550 //
+sarvarddhiguṇasaṃpannā yajvānaḥ puṇyakarṃiṇaḥ | 43.73\*550 ||
 
 ācālayeyuḥ śailāṃs te kruddhā bhindyur mahītalam  
 utpateyur athākāśaṃ kṣobhayeyur mahodadhim // 43.74 //
@@ -10094,9 +10094,9 @@ bhāge somasya vahneś ca varuṇasya ca gāṃ gate // 44.4 //
 śaṃkarasya gate bhāge viśveṣāṃ ca divaukasām  
 gandharvoragayakṣāṇāṃ bhāgāṃśeṣu gateṣv atha //[^625] 44.5 //
 
-bhāge 'vatīrṇe mitrasya yamasyāṃśe tathaiva ca | // 44.5x551-1 //
+bhāge 'vatīrṇe mitrasya yamasyāṃśe tathaiva ca | 44.5\*551:1 ||
 
-varuṇasya gate tv aṃśe pṛthivīṃ janamejaya | // 44.5x551-2 //
+varuṇasya gate tv aṃśe pṛthivīṃ janamejaya | 44.5\*551:2 ||
 
 bhāgeṣv eteṣu gaganād avatīrṇeṣu medinīm  
 tiṣṭhan nārāyaṇasyāṃśe nāradaḥ pratyadṛṣyata // 44.6 //
@@ -10110,7 +10110,7 @@ vīṇāṃ gṛhītvā mahatīṃ kakṣāsaktāṃ sakhīm iva // 44.8 //
 kṛṣṇājinottarāsaṅgo hemayajñopavītavān  
 daṇḍī kamaṇḍaludharaḥ sākṣāc chakra ivāparaḥ //[^626] 44.9 //
 
-mudrāsamarpitakaraḥ sumanoveṣṭitāṅgavān | // 44.9x552 //
+mudrāsamarpitakaraḥ sumanoveṣṭitāṅgavān | 44.9\*552 ||
 
 bhettā jagati guhyānāṃ vigrahāṇāṃ grahopamaḥ  
 maharṣir vigraharucir vidvān gāndharvavedavit // 44.10 //
@@ -10118,32 +10118,32 @@ maharṣir vigraharucir vidvān gāndharvavedavit // 44.10 //
 vairikelikilo vipro brāhmaḥ kalir ivāparaḥ  
 gātā caturṇāṃ vedānām udgātā prathamartvijām //[^627] 44.11 //
 
-devagandharvalokānām ādivaktā mahāmuniḥ | // 44.11x553 //
+devagandharvalokānām ādivaktā mahāmuniḥ | 44.11\*553 ||
 
 sa nārado 'tha brahmarṣir brahmalokacaro 'vyayaḥ  
 sthito devasabhāmadhye saṃrabdho viṣṇum abravīt //[^628] 44.12 //
 
-svaraiś ca saptabhir viṣṇuṃ jagau vipraḥ sa nāradaḥ | // 44.12x554-1 //
+svaraiś ca saptabhir viṣṇuṃ jagau vipraḥ sa nāradaḥ | 44.12\*554:1 ||
 
-ṣaḍjaṃ prathamam āvidhya ṛṣabhaṃ ca tataḥ param || 44.12x554-2 ||
+ṣaḍjaṃ prathamam āvidhya ṛṣabhaṃ ca tataḥ param || 44.12\*554:2 ||
 
-miśrayitvā ca gāndhāraṃ tato dhaivatamadhyamau | // 44.12x554-3 //
+miśrayitvā ca gāndhāraṃ tato dhaivatamadhyamau | 44.12\*554:3 ||
 
-pañcamaṃ ca tataḥ kurvan niṣādaṃ tadanantaram || 44.12x554-4 ||
+pañcamaṃ ca tataḥ kurvan niṣādaṃ tadanantaram || 44.12\*554:4 ||
 
-kākalīṃ ca vimātrāṃ tu tato dve ca śrutī prabho | // 44.12x554-5 //
+kākalīṃ ca vimātrāṃ tu tato dve ca śrutī prabho | 44.12\*554:5 ||
 
-tisras tisras tathā rājaṃl layaiś ca saha sarvaśaḥ || 44.12x554-6 ||
+tisras tisras tathā rājaṃl layaiś ca saha sarvaśaḥ || 44.12\*554:6 ||
 
-tānatānāgaṇānāṃ ca vivicya kramaśaḥ prabhuḥ | // 44.12x554-7 //
+tānatānāgaṇānāṃ ca vivicya kramaśaḥ prabhuḥ | 44.12\*554:7 ||
 
-taiś cāpi saptabhir vācyaṃ vācakaiś cāpi sarvaśaḥ | // 44.12x554-8 //
+taiś cāpi saptabhir vācyaṃ vācakaiś cāpi sarvaśaḥ | 44.12\*554:8 ||
 
-anantavīryaṃ deveśaṃ jagau brahmapuraḥsaram || 44.12x554-9 ||
+anantavīryaṃ deveśaṃ jagau brahmapuraḥsaram || 44.12\*554:9 ||
 
-etaiḥ saptabhir ādyeśaṃ vicinvan prabhavaṃ tathā | // 44.12x554-10 //
+etaiḥ saptabhir ādyeśaṃ vicinvan prabhavaṃ tathā | 44.12\*554:10 ||
 
-evaṃ samāpya geyaṃ tu vākyam etad uvāca ha | // 44.12x554-11 //
+evaṃ samāpya geyaṃ tu vākyam etad uvāca ha | 44.12\*554:11 ||
 
 aṃśāvataraṇaṃ viṣṇo yad idaṃ tridaśaiḥ kṛtam  
 kṣayāya pṛthivīndrāṇāṃ sarvam etad akāraṇam // 44.13 //
@@ -10258,18 +10258,18 @@ na ca tau yuddhavaimukhyaṃ śramaṃ vāpy upajagmatuḥ // 44.48 //
 atha saumitriṇā bāṇaiḥ pīḍito dānavo yudhi  
 tataḥ sa śūlarahitaḥ paryahīyata dānavaḥ //[^630] 44.49 //
 
-sa gṛhītvāṅkuśaṃ caiva devair dattavaraṃ raṇe | // 44.49x556-1 //
+sa gṛhītvāṅkuśaṃ caiva devair dattavaraṃ raṇe | 44.49\*556:1 ||
 
-karṣaṇaṃ sarvabhūtānāṃ lavaṇo virarāsa ha || 44.49x556-2 ||
+karṣaṇaṃ sarvabhūtānāṃ lavaṇo virarāsa ha || 44.49\*556:2 ||
 
-śirodharāyāṃ jagrāha so 'ṅkuśena cakarṣa ha | // 44.49x556-3 //
+śirodharāyāṃ jagrāha so 'ṅkuśena cakarṣa ha | 44.49\*556:3 ||
 
-praveśayitum ārabdho lavaṇo rāghavānujam | // 44.49x556-4 //
+praveśayitum ārabdho lavaṇo rāghavānujam | 44.49\*556:4 ||
 
 sa rukmatsarum udyamya śatrughnaḥ śatrutāpanaḥ  
 śiraś ciccheda khaḍgena lavaṇasya mahāmṛdhe //[^631] 44.50 //
 
-aṅkuśaṃ caiva ciccheda daityasya ca śiro mahat | // 44.50x557 //
+aṅkuśaṃ caiva ciccheda daityasya ca śiro mahat | 44.50\*557 ||
 
 sa hatvā dānavaṃ saṃkhye saumitrir mitranandanaḥ  
 tad vanaṃ tasya daityasya cicchedāstreṇa buddhimān // 44.51 //
@@ -10295,13 +10295,13 @@ ardhacandrapratīkāśā yamunātīraśobhitā // 44.57 //
 puṇyāpaṇavatī durgā ratnasaṃcayagarvitā  
 kṣetrāṇi rasavanty asyāḥ kāle devaś ca varṣati //[^632] 44.58 //
 
-aṃśāvataraṇe vṛtte surāṇāṃ bhāvitātmanām | // 44.58x558-1 //
+aṃśāvataraṇe vṛtte surāṇāṃ bhāvitātmanām | 44.58\*558:1 ||
 
-nārāyaṇaṃ samabhyetya nārado vākyam abravīt || 44.58x558-2 ||
+nārāyaṇaṃ samabhyetya nārado vākyam abravīt || 44.58\*558:2 ||
 
 nāradaḥ
 
-yamunāyās taṭe ramye mathurā nāma viśrutā | // 44.58x558-3 //
+yamunāyās taṭe ramye mathurā nāma viśrutā | 44.58\*558:3 ||
 
 naranārīsamuditā sā purī sma prakāśate  
 niviṣṭo viṣayaś caiva śūrasenas tato 'bhavat // 44.59 //
@@ -10340,12 +10340,12 @@ gavām aritvam āpannaḥ kāmarūpī mahāsuraḥ // 44.69 //
 riṣṭo nāma diteḥ putro variṣṭho dānaveṣu yaḥ  
 sa kuñjaratvam āpanno daityaḥ kaṃsasya vāhanaḥ //[^634] 44.70 //
 
-kuñjaratvam agād daityaḥ kaṃsasyaiva sa vāhanaḥ | // 44.70x560 //
+kuñjaratvam agād daityaḥ kaṃsasyaiva sa vāhanaḥ | 44.70\*560 ||
 
 lambo nāmeti vikhyāto yo 'saudaityeṣu darpitaḥ  
 pralambo nāma bhūtvāsau vaṭaṃ bhāṇḍīram āśritaḥ //[^635] 44.71 //
 
-śikharo nāma balavān ya āsīd dānavarṣabhaḥ | // 44.71x561 //
+śikharo nāma balavān ya āsīd dānavarṣabhaḥ | 44.71\*561 ||
 
 khara ity ucyate daityo dhenukaḥ so 'surottamaḥ  
 ghoraṃ tālavanaṃ daityaś caraty utsārayan prajāḥ // 44.72 //
@@ -10411,19 +10411,19 @@ vainateyabhayād vipra sarpam ajñātarūpiṇam // 45.7 //
 vidito me jarāsaṃdhaḥ sthito mūrdhni mahīkṣitām  
 prāgjyotiṣapure cāpi narakaṃ sādhu tarkaye //[^638] 45.8 //
 
-mānuṣe pārthive loke mānuṣatvam upāgatam |[^639] // 45.8x562 //
+mānuṣe pārthive loke mānuṣatvam upāgatam |[^639] 45.8\*562 ||
 
-bāṇaṃ ca śoṇitapure guhapratimatejasam | // 45.8x563-1 //
+bāṇaṃ ca śoṇitapure guhapratimatejasam | 45.8\*563:1 ||
 
-dṛptaṃ bāhusahasreṇa devair api sudurjayam |[^640] // 45.8x563-2 //
+dṛptaṃ bāhusahasreṇa devair api sudurjayam |[^640] 45.8\*563:2 ||
 
-śiśupālaṃ ca jānāmi tau haṃsaḍimakau tathā | // 45.8x564-1 //
+śiśupālaṃ ca jānāmi tau haṃsaḍimakau tathā | 45.8\*564:1 ||
 
-jānāmi pauṇḍraṃ sālvaṃ ca taṃ kālayavanaṃ tathā || 45.8x564-2 ||
+jānāmi pauṇḍraṃ sālvaṃ ca taṃ kālayavanaṃ tathā || 45.8\*564:2 ||
 
-ekalavyaṃ ca jānāmi ye cānye duṣṭacāriṇaḥ | // 45.8x564-3 //
+ekalavyaṃ ca jānāmi ye cānye duṣṭacāriṇaḥ | 45.8\*564:3 ||
 
-tān sarvān nihaniṣyāmi nātra kāryā vicāraṇā | // 45.8x564-4 //
+tān sarvān nihaniṣyāmi nātra kāryā vicāraṇā | 45.8\*564:4 ||
 
 mayy āsaktāṃ ca jānāmi bhāratīṃ mahatīṃ dhuram  
 tac ca sarvaṃ vijānāmi yathā sthāsyanti te nṛpāḥ // 45.9 //
@@ -10502,7 +10502,7 @@ sa tenāṃśena jagatīṃ gatvā gopatvam eṣyati // 45.32 //
 yā ca sā surabhir nāma yāditiś ca surāraṇiḥ  
 te 'py ubhe tasya vai bhārye saha tenaiva yāsyataḥ //[^641] 45.33 //
 
-tābhyāṃ saha sa gopatve kaśyapo bhuvi raṃsyate | // 45.33x565 //
+tābhyāṃ saha sa gopatve kaśyapo bhuvi raṃsyate | 45.33\*565 ||
 
 tad asya kaśyapasyāṃśas tejasā kaśyapopamaḥ  
 vasudeva iti khyāto goṣu tiṣṭhati bhūtale // 45.34 //
@@ -10513,7 +10513,7 @@ tatrāsau goṣu nirataḥ kaṃsasya karadāyakaḥ // 45.35 //
 tasya bhāryādvayaṃ caiva aditiḥ surabhis tathā  
 devakī rohiṇī caiva vasudevasya dhīmataḥ //[^642] 45.36 //
 
-surabhī rohiṇī devī cāditir devakī tv abhūt | // 45.36x566 //
+surabhī rohiṇī devī cāditir devakī tv abhūt | 45.36\*566 ||
 
 tatrāvatara lokānāṃ bhavāya madhusūdana  
 jayāśīrvacanais tv ete vardhayanti divaukasaḥ // 45.37 //
@@ -10530,9 +10530,9 @@ gopakanyāsahasrāṇi ramayaṃś cara medinīm // 45.40 //
 gāś ca te rakṣato viṣṇo vanāni paridhāvataḥ  
 vanamālāparikṣiptaṃ dhanyā drakṣyanti te vapuḥ //[^643] 45.41 //
 
-pītāmbaradharaṃ caiva nīlakuñcitamūrdhajam | // 45.41x567-1 //
+pītāmbaradharaṃ caiva nīlakuñcitamūrdhajam | 45.41\*567:1 ||
 
-vanamālākṛtoraskaṃ mayūravyajanākulam | // 45.41x567-2 //
+vanamālākṛtoraskaṃ mayūravyajanākulam | 45.41\*567:2 ||
 
 viṣṇo padmapalāśākṣa gopālavasatiṃ gate  
 bāle tvayi mahābāho loko bālatvam eṣyati // 45.42 //
@@ -10545,13 +10545,13 @@ majjato yamunāyāṃ ca ratim āpsyanti te tvayi // 45.43 //
 jīvitaṃ vasudevasya bhaviṣyati sujīvitam  
 yas tvayā tāta ity uktaḥ putra ity eva vakṣyati //[^645] 45.44 //
 
-sa hi dhanyataro loke yasya tvaṃ putratāṃ gataḥ | // 45.44x569-1 //
+sa hi dhanyataro loke yasya tvaṃ putratāṃ gataḥ | 45.44\*569:1 ||
 
-sa hi puṇyakṛtāṃ śreṣṭho yas tvāṃ putreti kīrtayet || 45.44x569-2 ||
+sa hi puṇyakṛtāṃ śreṣṭho yas tvāṃ putreti kīrtayet || 45.44\*569:2 ||
 
-ye namasyanti deva tvāṃ gopālakṛtalakṣaṇam | // 45.44x569-3 //
+ye namasyanti deva tvāṃ gopālakṛtalakṣaṇam | 45.44\*569:3 ||
 
-te hi puṇyakṛtāṃ śreṣṭhāḥ praṇamyāḥ sarvajantubhiḥ | // 45.44x569-4 //
+te hi puṇyakṛtāṃ śreṣṭhāḥ praṇamyāḥ sarvajantubhiḥ | 45.44\*569:4 ||
 
 atha vā kasya putratvaṃ gaccheran yatra kaśyapāt  
 kā ca dhārayituṃ śaktā viṣṇo tvām aditiṃ vinā // 45.45 //
@@ -10559,9 +10559,9 @@ kā ca dhārayituṃ śaktā viṣṇo tvām aditiṃ vinā // 45.45 //
 yogenātmasamutthena tvaṃ gaccha vijayāya vai  
 vayam apy ālayaṃ svaṃ gacchāmo madhusūdana //[^646] 45.46 //
 
-ity uktvā devadeveśaṃ brahmā lokapitāmahaḥ | // 45.46x570-1 //
+ity uktvā devadeveśaṃ brahmā lokapitāmahaḥ | 45.46\*570:1 ||
 
-jagāma sa prabhur gehaṃ devāś cāpi yathāgatam | // 45.46x570-2 //
+jagāma sa prabhur gehaṃ devāś cāpi yathāgatam | 45.46\*570:2 ||
 
 sa devān abhyanujñāya vivikte tridivālaye  
 jagāma viṣṇuḥ svaṃ deśaṃ kṣīrodasyottarāṃ diśam // 45.47 //
@@ -10578,9 +10578,9 @@ purāṇaṃ tatra vinyasya dehaṃ harir udāradhīḥ
 
 ||\* atha dvitīyaṃ viṣṇuparva samārabhyate \*||
 
-vedavyāsaguṇāvāsa vidyādhīśa satāṃ vaśa | // 46.0x571-1 //
+vedavyāsaguṇāvāsa vidyādhīśa satāṃ vaśa | 46.0\*571:1 ||
 
-māṃ nirāśaṃ gatakleśaṃ kurvan āśaṃ hare 'niśam | // 46.0x571-2 //
+māṃ nirāśaṃ gatakleśaṃ kurvan āśaṃ hare 'niśam | 46.0\*571:2 ||
 
 vaiśaṃpāyaṇa uvāca
 
@@ -10590,15 +10590,15 @@ vināśaśaṃsī kaṃsasya nārado mathurāṃ yayau // 46.1 //
 triviṣṭapād āpatito mathuropavane sthitaḥ  
 preṣayām āsa kaṃsasya ugrasenasutasya vai //[^650] 46.2 //
 
-sa dūtaḥ kathayām āsa muner āgamanaṃ nṛpe |[^651] // 46.2x572 //
+sa dūtaḥ kathayām āsa muner āgamanaṃ nṛpe |[^651] 46.2\*572 ||
 
-dvāḥsthaṃ viditavistāraṃ dvāri tiṣṭhati nāradaḥ | // 46.2x573-1 //
+dvāḥsthaṃ viditavistāraṃ dvāri tiṣṭhati nāradaḥ | 46.2\*573:1 ||
 
-iti śrutvā sa kaṃsasya dvārapālas tvarann iva || 46.2x573-2 ||
+iti śrutvā sa kaṃsasya dvārapālas tvarann iva || 46.2\*573:2 ||
 
-gatvā tu tvaritaṃ rājann uvāca madhureśvaram | // 46.2x573-3 //
+gatvā tu tvaritaṃ rājann uvāca madhureśvaram | 46.2\*573:3 ||
 
-eṣa tiṣṭhati rājendra nārado lokanāradaḥ | // 46.2x573-4 //
+eṣa tiṣṭhati rājendra nārado lokanāradaḥ | 46.2\*573:4 ||
 
 sa nāradasyāgamanaṃ śrutvā tvaritavikramaḥ  
 nirgajāmāsuraḥ kaṃsaḥ svapuryāḥ padmalocanaḥ // 46.3 //
@@ -10615,7 +10615,7 @@ uvāca cograsenasya sutaṃ paramakopanam // 46.6 //
 pūjito 'haṃ tvayā vīra vidhidṛṣṭena karmaṇā  
 gate tv evaṃ mama vacaḥ śrūyatāṃ gṛhyatāṃ ca vai //[^652] 46.7 //
 
-evaṃ gate mahārāja śrūyatāṃ vacanaṃ mama | // 46.7x574 //
+evaṃ gate mahārāja śrūyatāṃ vacanaṃ mama | 46.7\*574 ||
 
 anusṛtya divo lokān ahaṃ brahmapurogamān  
 gataḥ sūryasakhaṃ tāta vipulaṃ meruparvatam // 46.8 //
@@ -10656,9 +10656,9 @@ yatnaś ca kriyatāṃ kaṃsa garbhasthe yadi śakyate // 46.18 //
 eṣā me tvadgatā prītir ityarthaṃ cāham āgataḥ  
 bhujyantāṃ sarvakāmārthāḥ svasti te 'stu vrajāmy aham //[^656] 46.19 //
 
-dāsyantāṃ dānavistarāḥ | // 46.19cx578-1 //
+dāsyantāṃ dānavistarāḥ | 46.19c\*578:1 ||
 
-bhujyantāṃ kaṃsa kāmāś ca | // 46.19cx578-2 //
+bhujyantāṃ kaṃsa kāmāś ca | 46.19c\*578:2 ||
 
 ity uktvā nārade yāte tasya vākyaṃ vicintayan  
 jahāsoccais tataḥ kaṃsaḥ pakāśadaśanaś ciram // 46.20 //
@@ -10725,9 +10725,9 @@ yatnena cānukūlena daivam apy anuvartate // 47.7 //
 evaṃ sa yatnavān kaṃso devakīgarbhakṛntane  
 bhayena mantrayām āsa śrutārtho nāradāt sa vai //[^658] 47.8 //
 
-atha brahmatanūjas tu nārado munipuṃgavaḥ | // 47.8x579-1 //
+atha brahmatanūjas tu nārado munipuṃgavaḥ | 47.8\*579:1 ||
 
-viṣṇave sarvam ācakhyau yathā kaṃsaviceṣṭitam | // 47.8x579-2 //
+viṣṇave sarvam ācakhyau yathā kaṃsaviceṣṭitam | 47.8\*579:2 ||
 
 evaṃ śrutvā prayatnaṃ vai kaṃsasyāriṣṭasaṃjñitam[^659]  
 śrutvaiva kaṃsarājasya ceṣṭitaṃ jagatīpatiḥ |  
@@ -10742,12 +10742,12 @@ yatra te garbhaśayanāḥ ṣadgarbhā nāma dānavāḥ // 47.11 //
 vikrāntavapuṣo dīptās te 'mṛtaprāśanopamāḥ  
 amarapratimā yuddhe putrā vai kālaneminaḥ //[^660] 47.12 //
 
-āryakaṃ vai parityajya hiraṇyakaśipuṃ purā | // 47.12x581 //
+āryakaṃ vai parityajya hiraṇyakaśipuṃ purā | 47.12\*581 ||
 
 upāsāṃ cakrire daityāḥ purā lokapitāmaham  
 tapyamānās tapas tīvraṃ jaṭāmaṇḍaladhāriṇaḥ //[^661] 47.13 //
 
-samāḥ sahasram ayutam ambuvāyuvicāriṇaḥ | // 47.13x582 //
+samāḥ sahasram ayutam ambuvāyuvicāriṇaḥ | 47.13\*582 ||
 
 teṣāṃ prīto 'bhavad brahmā ṣadgarbhāṇāṃ varaṃ dadau[^662]  
 brahmovāca  
@@ -10778,11 +10778,11 @@ sa eva vo garbhagatān pitā sarvān vadhiṣyati // 47.21 //
 ṣaḍ eva devakīgarbhāḥ ṣadgarbhā vai mahāsurāḥ  
 bhaviṣyanti tataḥ kaṃso garbhasthān vo vadhiṣyati //[^663] 47.22 //
 
-śaptvā caivaṃ tato daityān daityeśo roṣamūrcchitaḥ | // 47.22x584-1 //
+śaptvā caivaṃ tato daityān daityeśo roṣamūrcchitaḥ | 47.22\*584:1 ||
 
-pātāle jalagarbhasthāṃś cakārāmitavikramaḥ | // 47.22x584-2 //
+pātāle jalagarbhasthāṃś cakārāmitavikramaḥ | 47.22\*584:2 ||
 
-jñātvā haris tu taṃ śāpaṃ kaṃsasya ca viniścayam | // 47.22x584-3 //
+jñātvā haris tu taṃ śāpaṃ kaṃsasya ca viniścayam | 47.22\*584:3 ||
 
 jagāmātha tato viṣṇuḥ pātālaṃ yatra te śurāḥ  
 ṣaḍgarbhāḥ saṃyatāḥ santi jalagarbhagṛheśayāḥ // 47.23 //
@@ -10807,9 +10807,9 @@ kaṃsasya viphale yatne devakyāḥ saphale śrame // 47.28 //
 prasādaṃ te kariṣyāmi matprasādasamaṃ bhuvi  
 yena sarvasya lokasya devi devī bhavīṣyasi //[^665] 47.29 //
 
-bhaviṣyanti mamāsrāṇi tathā bāhusthitāni te | // 47.29x586-1 //
+bhaviṣyanti mamāsrāṇi tathā bāhusthitāni te | 47.29\*586:1 ||
 
-śārṅgaśaṅkhagadācakra+ +musalaṃ śūlam eva ca | // 47.29x586-2 //
+śārṅgaśaṅkhagadācakra+ +musalaṃ śūlam eva ca | 47.29\*586:2 ||
 
 saptamo devakīgarbho yo 'ṃśaḥ saumyo mamāgrajaḥ  
 sa saṃkrāmayitavyas te saptame māsi rohiṇīm // 47.30 //
@@ -10854,9 +10854,9 @@ candrasāpatnyabhūtena tvaṃ mukhena virājitā // 47.42 //
 mukuṭena tricakreṇa keśabandhena śobhitā  
 bhujagābhoganirghoṣair bāhubhiḥ parighopamaiḥ //[^667] 47.43 //
 
-bhujagābhair bhujair bhīmair bhūṣayantī diśo daśa |[^668] // 47.43x588 //
+bhujagābhair bhujair bhīmair bhūṣayantī diśo daśa |[^668] 47.43\*588 ||
 
-aṣṭabhiḥ śobhayanty ugraiḥ śārṅgacakrāsidhāribhiḥ | // 47.43x589 //
+aṣṭabhiḥ śobhayanty ugraiḥ śārṅgacakrāsidhāribhiḥ | 47.43\*589 ||
 
 dhvajena śikhibarhāṇām ucchritena samīpataḥ  
 aṅgajena mayūrāṇām aṅgadena ca bhāsvatā // 47.44 //
@@ -10892,22 +10892,22 @@ tvaṃ siddhiḥ śrīr dhṛtiḥ kīrtir hrīr vidyā saṃnatir matiḥ[^669]
 saṃdhyā lakṣmīr vapur medhā kāntiḥ śraddhā kriyā gatiḥ |  
 saṃdhyā rātriḥ prabhā nidrā kālarātris tathaiva ca //[^670] 47.54 //
 
-tvāṃ tu stoṣyanti ye bhaktyā stavenānena vai śubhe | // 47.54x591-1 //
+tvāṃ tu stoṣyanti ye bhaktyā stavenānena vai śubhe | 47.54\*591:1 ||
 
-tasyāhaṃ na praṇaśyāmi sa ca me na praṇaśyati || 47.54x591-2 ||
+tasyāhaṃ na praṇaśyāmi sa ca me na praṇaśyati || 47.54\*591:2 ||
 
 [^671]
 
 vaiśaṃpāyana uvāca
 
-āryāstavaṃ pravakṣyāmi yathoktam ṛṣibhiḥ purā | // 47.54x591-3 //
+āryāstavaṃ pravakṣyāmi yathoktam ṛṣibhiḥ purā | 47.54\*591:3 ||
 
-nārāyaṇīṃ namasyāmi devīṃ tribhuvaneśvarīm |[^672] // 47.54x591-4 //
+nārāyaṇīṃ namasyāmi devīṃ tribhuvaneśvarīm |[^672] 47.54\*591:4 ||
 
 nṛṇāṃ bandhaṃ vadhaṃ ghoraṃ putranāśaṃ dhanakṣayam  
 vyādhimṛtyubhayaṃ caiva pūjitā śamayiṣyasi //[^673] 47.55 //
 
-bhaviṣyasi mahābhāge varadā kāmarūpiṇī | // 47.55x592 //
+bhaviṣyasi mahābhāge varadā kāmarūpiṇī | 47.55\*592 ||
 
 mohayitvā ca taṃ kaṃsam ekā tvaṃ bhokṣyase jagat[^674]  
 aham apy ātmano vṛttiṃ vidhāsye goṣu gopavat |  
@@ -10916,9 +10916,9 @@ svavṛddhyartham ahaṃ caiva kariṣye kaṃsaghātanam // 47.56 //
 evaṃ tu tāṃ samādiśya gato 'ntardhānam īśvaraḥ  
 sā cāpi taṃ namaskṛtya tathāstv iti vinirgatā //[^675] 47.57 //
 
-yaś caitat paṭhate stotraṃ śṛṇuyād vāpy abhīkṣṇaśaḥ | // 47.57x594-1 //
+yaś caitat paṭhate stotraṃ śṛṇuyād vāpy abhīkṣṇaśaḥ | 47.57\*594:1 ||
 
-sarvārthasiddhiṃ labhate naro nāsty atra saṃśayaḥ | // 47.57x594-2 //
+sarvārthasiddhiṃ labhate naro nāsty atra saṃśayaḥ | 47.57\*594:2 ||
 
 [^676]
 
@@ -10952,7 +10952,7 @@ taṃ tu garbhaṃ prayatnena rarakṣur tasya rakṣiṇaḥ[^677]
 jāgrataḥ prayatāḥ sarve māsān saṃkhyāya śastriṇaḥ |  
 sa tatra garbhavasatiṃ vasaty ātmecchayā hariḥ //[^678] 48.9 //
 
-yasminn ahani deveśaṃ garbham ādatta devakī | // 48.9x596 //
+yasminn ahani deveśaṃ garbham ādatta devakī | 48.9\*596 ||
 
 yaśodāpi samādhatta garbhaṃ tadahar eva tu  
 viṣṇoḥ śarīrajāṃ nidrāṃ viṣṇor nirdeśakāriṇīm // 48.10 //
@@ -10976,147 +10976,147 @@ jajvaluś cāgnayaḥ śāntā jāyamāne janārdane // 48.14 //
 śivāḥ saṃpravavur vātāḥ praśāntam abhavad rajaḥ  
 jyotīṃsi ca prakāśanta jāyamāne janārdane //[^680] 48.15 //
 
-abhijin nāma nakṣatraṃ jayantī nāma śarvarī | // 48.15x598-1 //
+abhijin nāma nakṣatraṃ jayantī nāma śarvarī | 48.15\*598:1 ||
 
-muhūrto vijayo nāma yatra jāto janārdanaḥ || 48.15x598-2 ||
+muhūrto vijayo nāma yatra jāto janārdanaḥ || 48.15\*598:2 ||
 
-avyaktaḥ śāśvataḥ sūkṣmo harinārāyaṇaḥ prabhuḥ | // 48.15x598-3 //
+avyaktaḥ śāśvataḥ sūkṣmo harinārāyaṇaḥ prabhuḥ | 48.15\*598:3 ||
 
-jāyate bhagavāṃs tatra nayanair mohayañ jagat | // 48.15x598-4 //
+jāyate bhagavāṃs tatra nayanair mohayañ jagat | 48.15\*598:4 ||
 
 anāhatā duṃdubhayo devānāṃ prāṇadan divi  
 ākāśāt puṣpavarṣaṃ ca vavarṣa tridiveśvaraḥ //[^681] 48.16 //
 
-antardhānagatāḥ sarve munayaḥ saṃśitavratāḥ | // 48.16x599-1 //
+antardhānagatāḥ sarve munayaḥ saṃśitavratāḥ | 48.16\*599:1 ||
 
-astuvan niśi deveśaṃ jāyamānaṃ janārdanam || 48.16x599-2 ||
+astuvan niśi deveśaṃ jāyamānaṃ janārdanam || 48.16\*599:2 ||
 
-eṣa eva jagatsvāmī vasudevasya veśmani | // 48.16x599-3 //
+eṣa eva jagatsvāmī vasudevasya veśmani | 48.16\*599:3 ||
 
-bālyaṃ vapuḥ samāsthāya tūṣṇīm āste 'tha paśyata || 48.16x599-4 ||
+bālyaṃ vapuḥ samāsthāya tūṣṇīm āste 'tha paśyata || 48.16\*599:4 ||
 
-paśyatainaṃ suviśrabdhāḥ sākṣāl lokeśvaraṃ prabhum | // 48.16x599-5 //
+paśyatainaṃ suviśrabdhāḥ sākṣāl lokeśvaraṃ prabhum | 48.16\*599:5 ||
 
-mānuṣīṃ tanum āsthāya lambantaṃ devakīkare || 48.16x599-6 ||
+mānuṣīṃ tanum āsthāya lambantaṃ devakīkare || 48.16\*599:6 ||
 
-eṣa hantuṃ durātmānaṃ kaṃsam āvirbhaviṣyati || 48.16x599-7 ||
+eṣa hantuṃ durātmānaṃ kaṃsam āvirbhaviṣyati || 48.16\*599:7 ||
 
-namas tasmai jagaddhātre viṣṇave kṛṣṇarūpiṇe | // 48.16x599-8 //
+namas tasmai jagaddhātre viṣṇave kṛṣṇarūpiṇe | 48.16\*599:8 ||
 
-acintyavibhave tasmai viśvakartre namo namaḥ | // 48.16x599-9 //
+acintyavibhave tasmai viśvakartre namo namaḥ | 48.16\*599:9 ||
 
 gīrbhir maṅgalayuktābhiḥ stuvanto madhusūdanam[^682]  
 arthyābhir gīrbhir evaṃ taṃ jāyamānaṃ janārdanam |  
 maharṣayaḥ sagandharvā upatasthuḥ sahāpsarāḥ //[^683] 48.17 //
 
-jāyamāne hṛṣīkeśe prahṛṣṭam abhavaj jagat | // 48.17x601-1 //
+jāyamāne hṛṣīkeśe prahṛṣṭam abhavaj jagat | 48.17\*601:1 ||
 
-indraś ca tridaśaiḥ sārdhaṃ tuṣṭāva madhusūdanam || 48.17x601-2 ||
+indraś ca tridaśaiḥ sārdhaṃ tuṣṭāva madhusūdanam || 48.17\*601:2 ||
 
-vasudevas tu taṃ rātrau jātaṃ putram adhokṣajam | // 48.17x601-3 //
+vasudevas tu taṃ rātrau jātaṃ putram adhokṣajam | 48.17\*601:3 ||
 
-śrīvatsalakṣaṇaṃ dṛṣṭvā yutaṃ divyaiś ca lakṣaṇaiḥ |[^684] // 48.17x601-4 //
+śrīvatsalakṣaṇaṃ dṛṣṭvā yutaṃ divyaiś ca lakṣaṇaiḥ |[^684] 48.17\*601:4 ||
 
-devakī ca tato dīnā tam uvāca śucismitā | // 48.17x601A-1 //
+devakī ca tato dīnā tam uvāca śucismitā | 48.17\*601A:1 ||
 
-upasaṃhara sarvāsu divyaṃ rūpam idaṃ hare || 48.17x601A-2 ||
+upasaṃhara sarvāsu divyaṃ rūpam idaṃ hare || 48.17\*601A:2 ||
 
-jānātu māvatāraṃ te kaṃso 'yaṃ ditijāntaka |[^685] // 48.17x601A-3 //
+jānātu māvatāraṃ te kaṃso 'yaṃ ditijāntaka |[^685] 48.17\*601A:3 ||
 
-uvāca vasudevas taṃ rūpaṃ saṃhara vai prabho | // 48.17x602-1 //
+uvāca vasudevas taṃ rūpaṃ saṃhara vai prabho | 48.17\*602:1 ||
 
-bhīto 'haṃ deva kaṃsasya tasmād evaṃ vadāmy aham | // 48.17x602-2 //
+bhīto 'haṃ deva kaṃsasya tasmād evaṃ vadāmy aham | 48.17\*602:2 ||
 
-mama putrā hatās tena tava jyeṣṭhāmbujekṣaṇa || 48.17x602-3 ||
+mama putrā hatās tena tava jyeṣṭhāmbujekṣaṇa || 48.17\*602:3 ||
 
-vasudevavacaḥ śrutvā rūpaṃ saṃharad acyutaḥ | // 48.17x602-4 //
+vasudevavacaḥ śrutvā rūpaṃ saṃharad acyutaḥ | 48.17\*602:4 ||
 
-anujñāpya pitṛtvena nandagopagṛhaṃ naya |[^686] // 48.17x602-5 //
+anujñāpya pitṛtvena nandagopagṛhaṃ naya |[^686] 48.17\*602:5 ||
 
-ugrasenamate tiṣṭhan yaśodāyai dadau tadā |[^687] // 48.17x603 //
+ugrasenamate tiṣṭhan yaśodāyai dadau tadā |[^687] 48.17\*603 ||
 
-evaṃ samākule kāle suṣupū rakṣiṇas tadā || 48.17x604-1 ||
+evaṃ samākule kāle suṣupū rakṣiṇas tadā || 48.17\*604:1 ||
 
-na kevalaṃ rakṣitāraḥ sāyudhā mohitāḥ kila | // 48.17x604-2 //
+na kevalaṃ rakṣitāraḥ sāyudhā mohitāḥ kila | 48.17\*604:2 ||
 
-sā purī madhurā sarvā suṣvāpa harimāyayā | // 48.17x604-3 //
+sā purī madhurā sarvā suṣvāpa harimāyayā | 48.17\*604:3 ||
 
-vasudevād ṛte tasmād devakyāś ca mahīpate || 48.17x604-4 ||
+vasudevād ṛte tasmād devakyāś ca mahīpate || 48.17\*604:4 ||
 
-vasudevas tato gatvā devakīgarbhaveśma tat | // 48.17x604-5 //
+vasudevas tato gatvā devakīgarbhaveśma tat | 48.17\*604:5 ||
 
-dadarśa devadeveśaṃ rātrau jātam adhokṣajam || 48.17x604-6 ||
+dadarśa devadeveśaṃ rātrau jātam adhokṣajam || 48.17\*604:6 ||
 
-nīlakuñcitakeśāntam unnidrāmbujavaktrakam | // 48.17x604-7 //
+nīlakuñcitakeśāntam unnidrāmbujavaktrakam | 48.17\*604:7 ||
 
-nīlameghanibhaṃ kāntaṃ tejoraśim amānuṣam || 48.17x604-8 ||
+nīlameghanibhaṃ kāntaṃ tejoraśim amānuṣam || 48.17\*604:8 ||
 
-śayānam ambuje patre vaṭapatre yathā purā | // 48.17x604-9 //
+śayānam ambuje patre vaṭapatre yathā purā | 48.17\*604:9 ||
 
-prācīnaśirasaṃ kṛṣṇaṃ paścimanyastapādakam || 48.17x604-10 ||
+prācīnaśirasaṃ kṛṣṇaṃ paścimanyastapādakam || 48.17\*604:10 ||
 
-tatra dṛṣṭo jarāyur na na ca prasavavedanā || 48.17x604-11 ||
+tatra dṛṣṭo jarāyur na na ca prasavavedanā || 48.17\*604:11 ||
 
-devakī sumukhī dṛṣṭvā sāsīnā putralokinī | // 48.17x604-12 //
+devakī sumukhī dṛṣṭvā sāsīnā putralokinī | 48.17\*604:12 ||
 
-atyantavismayāviṣṭā vasudevena sābhavat | // 48.17x604-13 //
+atyantavismayāviṣṭā vasudevena sābhavat | 48.17\*604:13 ||
 
 vasudevas tu saṃgṛhya dārakaṃ kṣipram eva tu[^688]  
 śayānam aṅke devakyā rātrāv ādāya yādavaḥ |  
 yaśodāyā gṛhaṃ bhīto viveśa sutavatsalaḥ //[^689] 48.18 //
 
-tayā hṛtapratyayasarvavṛttiṣu | // 48.18x606-1 //
+tayā hṛtapratyayasarvavṛttiṣu | 48.18\*606:1 ||
 
-dvāḥstheṣu paureṣv anuśāyiteṣv atha | // 48.18x606-2 //
+dvāḥstheṣu paureṣv anuśāyiteṣv atha | 48.18\*606:2 ||
 
-dvāras tu saravāḥ pihitā duratyayā | // 48.18x606-3 //
+dvāras tu saravāḥ pihitā duratyayā | 48.18\*606:3 ||
 
-bṛhatkapāṭāyasakīlaśṛṅkhalaiḥ || 48.18x606-4 ||
+bṛhatkapāṭāyasakīlaśṛṅkhalaiḥ || 48.18\*606:4 ||
 
-tāḥ kṛṣṇavāhe vasudeva āgate | // 48.18x606-5 //
+tāḥ kṛṣṇavāhe vasudeva āgate | 48.18\*606:5 ||
 
-svayaṃ viśīryanta tamo yathā raveḥ | // 48.18x606-6 //
+svayaṃ viśīryanta tamo yathā raveḥ | 48.18\*606:6 ||
 
-vavarṣa parjanya upāṃśugarjitaṃ | // 48.18x606-7 //
+vavarṣa parjanya upāṃśugarjitaṃ | 48.18\*606:7 ||
 
-śeṣo 'nvagād vāri nivārayan phaṇaiḥ || 48.18x606-8 ||
+śeṣo 'nvagād vāri nivārayan phaṇaiḥ || 48.18\*606:8 ||
 
-magho 'tivarṣaty asakṛd yamānujā | // 48.18x606-9 //
+magho 'tivarṣaty asakṛd yamānujā | 48.18\*606:9 ||
 
-gambhīratoyaughajavormiphenilā | // 48.18x606-10 //
+gambhīratoyaughajavormiphenilā | 48.18\*606:10 ||
 
-bhayānakāvartaśatākulā nadī | // 48.18x606-11 //
+bhayānakāvartaśatākulā nadī | 48.18\*606:11 ||
 
-mārgaṃ dadau sindhur iva śriyaḥ pateḥ || 48.18x606-12 ||
+mārgaṃ dadau sindhur iva śriyaḥ pateḥ || 48.18\*606:12 ||
 
-nandavrajaṃ śaurir upetya tatra tān | // 48.18x606-13 //
+nandavrajaṃ śaurir upetya tatra tān | 48.18\*606:13 ||
 
-gopān prasuptān upalabhya nidrayā | // 48.18x606-14 //
+gopān prasuptān upalabhya nidrayā | 48.18\*606:14 ||
 
-sutaṃ yaśodāśayane nidhāya tam | // 48.18x606-15 //
+sutaṃ yaśodāśayane nidhāya tam | 48.18\*606:15 ||
 
-sutām upādāya punar gṛhān agāt || 48.18x606-16 ||
+sutām upādāya punar gṛhān agāt || 48.18\*606:16 ||
 
 yaśodāyās tv avijñātaṃ tatra nikṣipya dārakam  
 gṛhya tāṃ dārikāṃ cāpi devakīśayane 'nyasat //[^690] 48.19 //
 
-suptā eva tadā sarve rakṣiṇo viṣṇumāyayā | // 48.19x607 //
+suptā eva tadā sarve rakṣiṇo viṣṇumāyayā | 48.19\*607 ||
 
 parivarte kṛte tābhyāṃ garbhābhyāṃ bhayaviklavaḥ  
 vasudevaḥ kṛtārtho vai nirjagāma niveśanāt //[^691] 48.20 //
 
-bahir antaḥ puradvāraḥ sarvāḥ pūrvavad āvṛtāḥ | // 48.20x608-1 //
+bahir antaḥ puradvāraḥ sarvāḥ pūrvavad āvṛtāḥ | 48.20\*608:1 ||
 
-tato bāladhvaniṃ śrutvā gṛhapālāḥ samutthitāḥ || 48.20x608-2 ||
+tato bāladhvaniṃ śrutvā gṛhapālāḥ samutthitāḥ || 48.20\*608:2 ||
 
-te tu tūrṇam upavrajya devakyā garbhajanma tat | // 48.20x608-3 //
+te tu tūrṇam upavrajya devakyā garbhajanma tat | 48.20\*608:3 ||
 
-ācakhyur bhojarājāya yad udvignaḥ pratīkṣate | // 48.20x608-4 //
+ācakhyur bhojarājāya yad udvignaḥ pratīkṣate | 48.20\*608:4 ||
 
 ugrasenasutāyātha kaṃsāyānakaduṃdubhiḥ  
 nivedayām_āsa tadā kanyāṃ tāṃ varavarṇinīm //[^692] 48.21 //
 
-bhīto nivedayām āsa jātā naḥ kanyaketi ha | // 48.21x609 //
+bhīto nivedayām āsa jātā naḥ kanyaketi ha | 48.21\*609 ||
 
 tac chrutvā tvaritaḥ kaṃso rakṣibhiḥ saha vegitaḥ  
 ājagāma gṛhadvāraṃ vasudevasya vīryavān // 48.22 //
@@ -11167,19 +11167,19 @@ pāṭayitvā karair deham uṣṇaṃ pāsyāmi śoṇitam // 48.35 //
 evam uktvā vaco ghoraṃ sā yatheṣṭena vartmanā  
 khaṃ sā devālayaṃ devī sagaṇā vicacāra ha //[^695] 48.36 //
 
-sā kanyā vavṛdhe atra vṛṣṇisadmani pūjitā | // 48.36x612-1 //
+sā kanyā vavṛdhe atra vṛṣṇisadmani pūjitā | 48.36\*612:1 ||
 
-putravat pālyamānā sā devī devājñayā tadā || 48.36x612-2 ||
+putravat pālyamānā sā devī devājñayā tadā || 48.36\*612:2 ||
 
-viddhi caināṃ athotpannām aṃśād devīṃ prajāpateḥ | // 48.36x612-3 //
+viddhi caināṃ athotpannām aṃśād devīṃ prajāpateḥ | 48.36\*612:3 ||
 
-ekānaṃśāṃ yogakanyāṃ rakṣārthaṃ keśavasya tu || 48.36x612-4 ||
+ekānaṃśāṃ yogakanyāṃ rakṣārthaṃ keśavasya tu || 48.36\*612:4 ||
 
-tāṃ vai sarve sumanasaḥ pūjayanti sā yādavāḥ | // 48.36x612-5 //
+tāṃ vai sarve sumanasaḥ pūjayanti sā yādavāḥ | 48.36\*612:5 ||
 
-devavaddivyavapuṣaṃ kṛṣṇaḥ saṃrakṣito yayā |[^696] // 48.36x612-6 //
+devavaddivyavapuṣaṃ kṛṣṇaḥ saṃrakṣito yayā |[^696] 48.36\*612:6 ||
 
-ekānaṃśeti yām āhur utpannāṃ mānavā bhuvi | // 48.36x612A //
+ekānaṃśeti yām āhur utpannāṃ mānavā bhuvi | 48.36\*612A ||
 
 tasyāṃ gatāyāṃ kaṃsas tu tāṃ mene mṛtyum ātmanaḥ  
 vivikte devakīṃ caiva vrīḍitaḥ pratyabhāṣata // 48.37 //
@@ -11196,9 +11196,9 @@ hetubhūtas tv ahaṃ teṣāṃ sati kālaviparyaye // 48.40 //
 kāla eva nṛṇāṃ śatruḥ kālaś ca pariṇāmakaḥ  
 kālo nayati sarvaṃ vai hetubhūtaś ca madvidhaḥ //[^697] 48.41 //
 
-āgamiṣyanti vai devi yathābhāgam upadravaḥ | // 48.41x613-1 //
+āgamiṣyanti vai devi yathābhāgam upadravaḥ | 48.41\*613:1 ||
 
-idaṃ tu kaṣṭaṃ yaj jantuḥ kartāham iti manyate | // 48.41x613-2 //
+idaṃ tu kaṣṭaṃ yaj jantuḥ kartāham iti manyate | 48.41\*613:2 ||
 
 mā kārṣīḥ putrajāṃ cintāṃ vilāpaṃ śokajaṃ tyaja  
 evaṃprāyā nṛṇāṃ yonir nāsti kālasya saṃsthitiḥ // 48.42 //
@@ -11206,7 +11206,7 @@ evaṃprāyā nṛṇāṃ yonir nāsti kālasya saṃsthitiḥ // 48.42 //
 patāmi pādayor mūrdhnā putravat tava devaki  
 madgatas tyajyatāṃ roṣo jānāmy apakṛtaṃ svayam //[^698] 48.43 //
 
-ity uktavantaṃ kaṃsaṃ sā devakī vākyam abravīt | // 48.43x614 //
+ity uktavantaṃ kaṃsaṃ sā devakī vākyam abravīt | 48.43\*614 ||
 
 sāśrupūrṇamukhī dīnā bhartāram abhivīkṣatī  
 uttiṣṭhottiṣṭha vatseti kaṃsaṃ māteva jalpatī // 48.44 //
@@ -11222,7 +11222,7 @@ mūrdhnā padbhyāṃ nipatatā svaṃ ca karma jugupsatā // 48.46 //
 garbhe 'pi niyato mṛtyur bālye 'pi na nivartate  
 yuvāpi mṛtyor vaśagaḥ sthaviro mṛta eva tu // 48.47 //
 
-kālamūlam idaṃ sarvaṃ hetubhūtas tvam eva hi | // 48.47x615 //
+kālamūlam idaṃ sarvaṃ hetubhūtas tvam eva hi | 48.47\*615 ||
 
 ajāte darśanaṃ nāsti yathā nāsti tathaiva saḥ  
 jāto 'py ajātatāṃ yāti vidhātrā yatra nīyate // 48.48 //
@@ -11237,7 +11237,7 @@ niśamya devakīvākyaṃ sa kaṃsaḥ svam niveśanam[^699]
 praviveśa susaṃrabdho dahyamānena cetasā |  
 kṛtye pratihate dīno jagāma vimanā bhṛśam //[^700] 48.51 //
 
-svavadhaṃ cintyamānas tu kanyāvākyam anusmaran | // 48.51x617 //
+svavadhaṃ cintyamānas tu kanyāvākyam anusmaran | 48.51\*617 ||
 
 [^701]
 
@@ -11249,15 +11249,15 @@ prajātāṃ putram evāgre candrāt kāntatarānanam // 49.1 //
 sa nandagopaṃ tvaritaḥ provāca śubhayā girā  
 gacchānayā saha tvaṃ tu vrajam eva yaśodayā //[^702] 49.2 //
 
-yadā ca rohiṇī putraṃ prasūtā kamalekṣaṇā | // 49.2x619-1 //
+yadā ca rohiṇī putraṃ prasūtā kamalekṣaṇā | 49.2\*619:1 ||
 
-yaśodāpi tadaiveyaṃ prasūtā tanayaṃ vibho | // 49.2x619-2 //
+yaśodāpi tadaiveyaṃ prasūtā tanayaṃ vibho | 49.2\*619:2 ||
 
 tatremau dārakau gatvā jātakarmādibhir guṇaiḥ  
 yojayitvā vraje tāta saṃvardhaya yathāsukham  
 rauhiṇeyaṃ ca me putraṃ parirakṣa śiśuṃ vraje //[^703] 49.3 //
 
-pālayasva tadā tāta pramādabahule vraje | // 49.3x620 //
+pālayasva tadā tāta pramādabahule vraje | 49.3\*620 ||
 
 bālye kelikilaḥ sarvo bālye mūrcchanty amānuṣāḥ  
 bālye caṇḍatamaḥ sarvas tatra yatnaparo bhava // 49.4 //
@@ -11285,7 +11285,7 @@ tatra vāse tu bhetavyaṃ keśinaḥ pāpadarśinaḥ // 49.10 //
 sarīsṛpebhyaḥ kīṭebhyaḥ śakunibhyas tathaiva ca  
 goṣṭheṣu gobhyo vatsebhyo rakṣyau te dvāv imau śiśū //[^705] 49.11 //
 
-yamunā naiva gantavyā tasyāṃ vasati kāliyaḥ | // 49.11x622 //
+yamunā naiva gantavyā tasyāṃ vasati kāliyaḥ | 49.11\*622 ||
 
 nandagopa gatā rātriḥ śīghrayāno vrajāśugaḥ  
 ime tvāṃ tvarayantīha pakṣiṇaḥ savyadakṣiṇāḥ // 49.12 //
@@ -11339,20 +11339,20 @@ sarpiṣā pacyamānena surabhīkṛtamārutam // 49.26 //
 nīlapītāmbarābhiś ca taruṇībhiḥ samantataḥ  
 vanyapuṣpāvataṃsābhir gopakanyābhir āvṛtam //[^709] 49.27 //
 
-sīmantamadhurālāpāḥ smitabhrūlalitekṣaṇāḥ | // 49.27x626-1 //
+sīmantamadhurālāpāḥ smitabhrūlalitekṣaṇāḥ | 49.27\*626:1 ||
 
-sītkārabhrūvilāsaiś ca cetobuddhimanoharāḥ | // 49.27x626-2 //
+sītkārabhrūvilāsaiś ca cetobuddhimanoharāḥ | 49.27\*626:2 ||
 
-sarvās tāś candravadanā gopanāryaḥ suśobhanāḥ || 49.27x626-3 ||
+sarvās tāś candravadanā gopanāryaḥ suśobhanāḥ || 49.27\*626:3 ||
 
-tāsāṃ nūpuraśabdena mekhalānāṃ svanena ca | // 49.27x626-4 //
+tāsāṃ nūpuraśabdena mekhalānāṃ svanena ca | 49.27\*626:4 ||
 
-svanantīnāṃ ca śabdena mayūrā nanṛtus tadā | // 49.27x626-5 //
+svanantīnāṃ ca śabdena mayūrā nanṛtus tadā | 49.27\*626:5 ||
 
 śirasā dhṛtakumbhābhir baddhair udgrathitāmbaraiḥ  
 yamunātīramārgeṇa jalahārībhir āvṛtam //[^710] 49.28 //
 
-takravikrayayuktābhir dadhisarpiḥkrayeṣu ca | // 49.28x627 //
+takravikrayayuktābhir dadhisarpiḥkrayeṣu ca | 49.28\*627 ||
 
 sa tatra praviśan hṛṣṭo govrajaṃ gopanāditam  
 pratyudgato gopavṛddhaiḥ strībhir vṛddhābhir eva ca  
@@ -11361,13 +11361,13 @@ niveśaṃ rocayāmāsa parivarte sukhāśraye // 49.29 //
 sā yatra rohiṇī devī vasudevasukhāvahā  
 tatra taṃ bālasūryābhaṃ kṛṣṇaṃ gūḍhaṃ nyaveśayat //[^711] 49.30 //
 
-vasudevaprayuktaś ca tayor gargo mahātapāḥ | // 49.30x628-1 //
+vasudevaprayuktaś ca tayor gargo mahātapāḥ | 49.30\*628:1 ||
 
-akaroj jātakarmādyāḥ kriyāḥ sarvā yathākramam | // 49.30x628-2 //
+akaroj jātakarmādyāḥ kriyāḥ sarvā yathākramam | 49.30\*628:2 ||
 
-brāhmaṇebhyo dhanaṃ dattvā bhojanaṃ ca yathākramam | // 49.30x628-3 //
+brāhmaṇebhyo dhanaṃ dattvā bhojanaṃ ca yathākramam | 49.30\*628:3 ||
 
-gopāś caivotsavaṃ cakrur gobhyo viprebhya eva ca | // 49.30x628-4 //
+gopāś caivotsavaṃ cakrur gobhyo viprebhya eva ca | 49.30\*628:4 ||
 
 [^712]
 
@@ -11376,9 +11376,9 @@ vaiśaṃpāyana uvāca
 tatra tasyāsataḥ kālaḥ sumahān atyavartata  
 govraje nandagopasya ballavatvaṃ prakurvataḥ //[^713] 50.1 //
 
-(gargaś ca) [gargo] gopakule tatra vasudevapracoditaḥ | // 50.1x629-1 //
+(gargaś ca) [gargo] gopakule tatra vasudevapracoditaḥ | 50.1\*629:1 ||
 
-pracchanna eva gopānāṃ saṃskārān akarot tayoḥ | // 50.1x629-2 //
+pracchanna eva gopānāṃ saṃskārān akarot tayoḥ | 50.1\*629:2 ||
 
 dārakau kṛtanāmānau vavṛdhāte sukhaṃ ca tau  
 jyeṣṭhaḥ saṃkarṣaṇo nāma yavīyān kṛṣṇa eva tu // 50.2 //
@@ -11386,15 +11386,15 @@ jyeṣṭhaḥ saṃkarṣaṇo nāma yavīyān kṛṣṇa eva tu // 50.2 //
 meghakṛṣṇas tu kṛṣṇo 'bhūd dehāntaragato hariḥ  
 vyavardhata gavāṃ madhye sāgarasya ivāmbudaḥ //[^714] 50.3 //
 
-vistareṇātha vakṣyāmi bālasya caritaṃ mahat | // 50.3x630-1 //
+vistareṇātha vakṣyāmi bālasya caritaṃ mahat | 50.3\*630:1 ||
 
-avadhānaparo bhūtvā śṛṇu rājan yad icchasi || 50.3x630-2 ||
+avadhānaparo bhūtvā śṛṇu rājan yad icchasi || 50.3\*630:2 ||
 
-sa tatra yogam āsthāya dānavāṃś cāvadhīt kila || 50.3x630-3 ||
+sa tatra yogam āsthāya dānavāṃś cāvadhīt kila || 50.3\*630:3 ||
 
-kaścid danoḥ suto vīraḥ kṛṣṇasya vadhakāṅkṣayā | // 50.3x630-4 //
+kaścid danoḥ suto vīraḥ kṛṣṇasya vadhakāṅkṣayā | 50.3\*630:4 ||
 
-nandasya priyatām āyāc chākaṭaṃ vapur udvahan | // 50.3x630-5 //
+nandasya priyatām āyāc chākaṭaṃ vapur udvahan | 50.3\*630:5 ||
 
 śakaṭasya tv adhaḥ suptaṃ kadācit putragṛddhinī  
 yaśodā taṃ samutsṛjya jagāma yamunāṃ nadīm // 50.4 //
@@ -11448,40 +11448,40 @@ tayoḥ kathayator evam abruvaṃs tatra dārakāḥ
 anena śiśunā yānam etat pādena pātitam  
 asmābhiḥ saṃpatadbhis tu dṛṣṭam etad yadṛcchayā //[^717] 50.18 //
 
-nandagopas tu tac chrutvā vismayaṃ paramaṃ yayau | // 50.18x633-1 //
+nandagopas tu tac chrutvā vismayaṃ paramaṃ yayau | 50.18\*633:1 ||
 
-prahṛṣṭaś caiva bhītaś ca kim etad iti cintayan | // 50.18x633-2 //
+prahṛṣṭaś caiva bhītaś ca kim etad iti cintayan | 50.18\*633:2 ||
 
-na ca te śraddadhur gopāḥ sarve mānuṣabuddhayaḥ | // 50.18x633-3 //
+na ca te śraddadhur gopāḥ sarve mānuṣabuddhayaḥ | 50.18\*633:3 ||
 
 āścaryam iti te sarve vismayotphullalocanāḥ  
 svasthāne śakaṭaṃ caiva cakrabandham akārayan //[^718] 50.19 //
 
-nando 'ṅkam enam āropya bhūreṇuṃ parigṛhya ca | // 50.19x634-1 //
+nando 'ṅkam enam āropya bhūreṇuṃ parigṛhya ca | 50.19\*634:1 ||
 
-pradakṣiṇaṃ śiraḥ kurvan mantram etaj jajāpa ha | // 50.19x634-2 //
+pradakṣiṇaṃ śiraḥ kurvan mantram etaj jajāpa ha | 50.19\*634:2 ||
 
-viṣṇus te pūrvataḥ pātu rudro rakṣatu dakṣiṇam | // 50.19x634-3 //
+viṣṇus te pūrvataḥ pātu rudro rakṣatu dakṣiṇam | 50.19\*634:3 ||
 
-brahmā ca paścimaṃ pāyāt skando rakṣatv athottaram | // 50.19x634-4 //
+brahmā ca paścimaṃ pāyāt skando rakṣatv athottaram | 50.19\*634:4 ||
 
-upariṣṭāt tathā sūryaḥ pāyāc cādhaś ca vāsukiḥ | // 50.19x634-5 //
+upariṣṭāt tathā sūryaḥ pāyāc cādhaś ca vāsukiḥ | 50.19\*634:5 ||
 
-pāyāc ca tvām atho vatsa śiṣṭāḥ kāṣṭhāḥ samīraṇaḥ | // 50.19x634-6 //
+pāyāc ca tvām atho vatsa śiṣṭāḥ kāṣṭhāḥ samīraṇaḥ | 50.19\*634:6 ||
 
-svastiṃ karotu bhagavān pinākī vṛṣabhadhvajaḥ | // 50.19x634-7 //
+svastiṃ karotu bhagavān pinākī vṛṣabhadhvajaḥ | 50.19\*634:7 ||
 
-gāvo rakṣantu sarvatra bhūmiḥ pātu sadāśivaḥ | // 50.19x634-8 //
+gāvo rakṣantu sarvatra bhūmiḥ pātu sadāśivaḥ | 50.19\*634:8 ||
 
-evam uccārya nandas tu kṛṣṇaṃ pasparśa sarvaśaḥ | // 50.19x634-9 //
+evam uccārya nandas tu kṛṣṇaṃ pasparśa sarvaśaḥ | 50.19\*634:9 ||
 
-sa eva mantro bālānāṃ rakṣāyai parikīrtitaḥ | // 50.19x634-10 //
+sa eva mantro bālānāṃ rakṣāyai parikīrtitaḥ | 50.19\*634:10 ||
 
 [^719]
 
 vaiśaṃpāyana uvāca
 
-kasyacit tv atha kālasya sakunīveṣadhāriṇī | // 50.19x635 //
+kasyacit tv atha kālasya sakunīveṣadhāriṇī | 50.19\*635 ||
 
 dhātrī kaṃsasya bhojasya pūtaneti pariśrutā[^720]  
 pūtanā nāma śakunī thorā prāṇabhayaṃkarī |  
@@ -11529,17 +11529,17 @@ nililye śakaṭākṣe sā prasnavotpīḍavarṣiṇī // 50.21 //
 dadau stanaṃ ca kṛṣṇāya tatra suptajane niśi  
 tasyāḥ stanaṃ papau kṛṣṇaḥ prāṇaiḥ saha nanāda ca //[^722] 50.22 //
 
-stanyaṃ tadviṣasaṃmiśraṃ rasyam āsīj jagadguroḥ | // 50.22x638-1 //
+stanyaṃ tadviṣasaṃmiśraṃ rasyam āsīj jagadguroḥ | 50.22\*638:1 ||
 
-patantīṃ tāṃ tu saṃdṛśya śakunīṃ bhayaviklavām | // 50.22x638-2 //
+patantīṃ tāṃ tu saṃdṛśya śakunīṃ bhayaviklavām | 50.22\*638:2 ||
 
-prayāṇe śīghracapalāṃ vāśamānāṃ ca visvaram | // 50.22x638-3 //
+prayāṇe śīghracapalāṃ vāśamānāṃ ca visvaram | 50.22\*638:3 ||
 
-pādāṅguṣṭena tāṃ kṛṣṇaś cakrākrāntām akārayat | // 50.22x638-4 //
+pādāṅguṣṭena tāṃ kṛṣṇaś cakrākrāntām akārayat | 50.22\*638:4 ||
 
-cakrākrāntā tu śakunī papāta ca mamāra ca | // 50.22x638-5 //
+cakrākrāntā tu śakunī papāta ca mamāra ca | 50.22\*638:5 ||
 
-nanāda ca mahānādaṃ punaḥ punar asau hariḥ | // 50.22x638-6 //
+nanāda ca mahānādaṃ punaḥ punar asau hariḥ | 50.22\*638:6 ||
 
 tena śabdena vitrastās tato bubudhire janāḥ  
 sa nandagopo gopāś ca yaśodā ca suviklavā // 50.23 //
@@ -11550,9 +11550,9 @@ te tām apaśyan patitāṃ visaṃjñāṃ vipayodharām
 idaṃ kiṃ nv iti saṃtrastāḥ kasyedaṃ karma ceti ca  
 nandagopaṃ puraskṛtya gopās taṃ paryavārayan //[^723] 50.25 //
 
-nādhyagacchanta ca tadā hetuṃ tatra kadācana | // 50.25x639-1 //
+nādhyagacchanta ca tadā hetuṃ tatra kadācana | 50.25\*639:1 ||
 
-āścaryam āścaryam iti bruvanto 'nuyayur gṛhān | // 50.25x639-2 //
+āścaryam āścaryam iti bruvanto 'nuyayur gṛhān | 50.25\*639:2 ||
 
 gateṣu teṣu gopeṣu vismiteṣu yathāgṛham  
 yaśodāṃ nandagopas tu papracchāgatasaṃbhramaḥ // 50.26 //
@@ -11604,7 +11604,7 @@ janaṃ ca vipra kurvāṇau hasantau ca kvacit kvacit // 51.10 //
 tau bālakau lalitakau mūrdhajavyākulekṣaṇau  
 rejatuś candravadanau dārakau sukumārakau //[^726] 51.11 //
 
-atiprasaktau ghoṣeṣu ghoṣam āpūrya dārakau | // 51.11x641 //
+atiprasaktau ghoṣeṣu ghoṣam āpūrya dārakau | 51.11\*641 ||
 
 atiprasaktau tau dṛṣṭvā sarvavrajavicāriṇau  
 nāśaknuvad vārayitum nandagopaḥ sudurmadau // 51.12 //
@@ -11648,7 +11648,7 @@ putrasyopari tāv etau patitau te mahīruhau // 51.22 //
 dṛḍhena dāmnā tatraiva baddho vatsa ivodare  
 jahāsa madhye vṛkṣābhyāṃ tava putraḥ sa bālakaḥ //[^729] 51.23 //
 
-prahasann eva vṛkṣābhyāṃ madhye krīḍann ivāṅgaṇe | // 51.23cdx644 //
+prahasann eva vṛkṣābhyāṃ madhye krīḍann ivāṅgaṇe | 51.23cd\*644 ||
 
 uttiṣṭha gaccha durmedhe mūḍhe paṇḍitamānini  
 putram ānaya jīvantuṃ muktaṃ mṛtyumukhād iva // 51.24 //
@@ -11672,7 +11672,7 @@ vinā hastikṛtaṃ doṣam kenemau pātitau drumau // 51.29 //
 aho bata na śobhetāṃ vimūlāv arjunāv imau  
 imau nipatitau bhūmau vitoyau jaladāv iva //[^731] 51.30 //
 
-yadīmau ghoṣaracitau ghoṣakalyāṇakāriṇau | // 51.30x646 //
+yadīmau ghoṣaracitau ghoṣakalyāṇakāriṇau | 51.30\*646 ||
 
 nandagopa prasannau te drumāv evaṃgatāv api  
 yatra te dārako mukto vimūlābhyām avikṣataḥ // 51.31 //
@@ -11686,7 +11686,7 @@ utpātā hy atra dṛśyante kathayanto naśobhanam // 51.33 //
 nandagopas tu sahasā muktvā kṛṣṇam udūkhalāt  
 niveśya cāṅke suciraṃ mṛtaṃ punar ivāgatam //[^732] 51.34 //
 
-nātṛpyat prekṣamāṇo vai kṛṣṇaṃ kamalalocanam | // 51.34x647 //
+nātṛpyat prekṣamāṇo vai kṛṣṇaṃ kamalalocanam | 51.34\*647 ||
 
 tato yaśodāṃ garhan vai nandagopo viveśa ha  
 sa ca gopajanaḥ sarvo ghoṣam eva jagāma ha // 51.35 //
@@ -11718,25 +11718,25 @@ vanamālākṛtoraskau drumapotāv ivodgatau // 52.4 //
 aravindakṛtāpīḍau rajjuyajñopavītinau  
 saśikyatumbakarakau gopaveṇaupravādakau //[^736] 52.5 //
 
-parṇavādyasamāyuktau dadhyodanakarau kṛtī | // 52.5x650-1 //
+parṇavādyasamāyuktau dadhyodanakarau kṛtī | 52.5\*650:1 ||
 
-kiṃkiṇījālasaṃbaddhakaṭideśavibhūṣitau || 52.5x650-2 ||
+kiṃkiṇījālasaṃbaddhakaṭideśavibhūṣitau || 52.5\*650:2 ||
 
-kakṣakūṭasamālambiśikyasthadhṛtapāyasau | // 52.5x650-3 //
+kakṣakūṭasamālambiśikyasthadhṛtapāyasau | 52.5\*650:3 ||
 
-kālayantau ca daṇḍena vatsān vatsau diśaṃ prati || 52.5x650-4 ||
+kālayantau ca daṇḍena vatsān vatsau diśaṃ prati || 52.5\*650:4 ||
 
-gulmeṣu madhumādhvīkaṃ mārgamāṇāvitas tataḥ | // 52.5x650-5 //
+gulmeṣu madhumādhvīkaṃ mārgamāṇāvitas tataḥ | 52.5\*650:5 ||
 
-khādantau vanyamūlāni pibantau madhumākṣikam || 52.5x650-6 ||
+khādantau vanyamūlāni pibantau madhumākṣikam || 52.5\*650:6 ||
 
-dadatau madhumūlāni dārakebhyaḥ samantataḥ | // 52.5x650-7 //
+dadatau madhumūlāni dārakebhyaḥ samantataḥ | 52.5\*650:7 ||
 
-khādantau khādayantau ca mūlāni ca phalāni ca || 52.5x650-8 ||
+khādantau khādayantau ca mūlāni ca phalāni ca || 52.5\*650:8 ||
 
-tindukaṃ bhakṣayantu ca gopair āpatya bhūtale | // 52.5x650-9 //
+tindukaṃ bhakṣayantu ca gopair āpatya bhūtale | 52.5\*650:9 ||
 
-kīlair āpatya vṛkṣebhyaḥ khādayantu phalāni ca | // 52.5x650-10 //
+kīlair āpatya vṛkṣebhyaḥ khādayantu phalāni ca | 52.5\*650:10 ||
 
 kvacid dhasantāv anyonyaṃ krīḍamānau kvacit kvacit[^737]  
 dadhyodanaṃ prabhuñjānau kvacit kakṣavilambitam |  
@@ -11744,21 +11744,21 @@ kvacic ca pānasaṃbhrāntau kvacit pāyasamoditau |
 kvacid vṛkṣeṣu viśrāntau sthalīṣv iva yathāsukham |  
 parṇaśayyāsu saṃsuptau kvacin nidrāntaraiṣiṇau //[^738] 52.6 //
 
-vatsān anu yathākāmaṃ carantau vatsapālakau | // 52.6x652-1 //
+vatsān anu yathākāmaṃ carantau vatsapālakau | 52.6\*652:1 ||
 
-vatsapucchān samādhūya vikṣiptantau pṛthak pṛthak | // 52.6x652-2 //
+vatsapucchān samādhūya vikṣiptantau pṛthak pṛthak | 52.6\*652:2 ||
 
 evaṃ vatsān pālayantau śobhayantau mahāvanam[^739]  
 evaṃ tu vatsapālau tau śobhayām āsatur vanam |  
 cañcūryantau ramantau sma kiśorāv iva cañcalau //[^740] 52.7 //
 
-gāyantu ca kvacid geyān susvaraṃ madhurasvaram | // 52.7x654-1 //
+gāyantu ca kvacid geyān susvaraṃ madhurasvaram | 52.7\*654:1 ||
 
-utkarṇaṃ mṛgasaṃghaṃ ca kurvantau gītanisvanaiḥ || 52.7x654-2 ||
+utkarṇaṃ mṛgasaṃghaṃ ca kurvantau gītanisvanaiḥ || 52.7\*654:2 ||
 
-gajān paravaśān geyaiḥ kurvantau ca gahāvane | // 52.7x654-3 //
+gajān paravaśān geyaiḥ kurvantau ca gahāvane | 52.7\*654:3 ||
 
-lokam itthaṃ carantau ca ramayantau ca ceṣṭitaiḥ | // 52.7x654-4 //
+lokam itthaṃ carantau ca ramayantau ca ceṣṭitaiḥ | 52.7\*654:4 ||
 
 atha dāmodaraḥ śrīmān saṃkarṣaṇam uvāca ha  
 ārya nāsmin vane śakyaṃ gopālaiḥ saha krīḍitum // 52.8 //
@@ -11779,7 +11779,7 @@ araṇyam idam alpodam alpakakṣaṃ nirāśrayam
 anveṣitavyaviśrāmaṃ dāruṇaṃ viraladrumam  
 akarmaṇyeṣu vṛkṣeṣu sthitaviprasthitadvijam //[^741] 52.13 //
 
-saṃvāsasyāsya mahato janenotsāditadrumam | // 52.13x655 //
+saṃvāsasyāsya mahato janenotsāditadrumam | 52.13\*655 ||
 
 nirānandaṃ nirāsvādaṃ niṣprayojanam ārutam  
 nirvihaṃgam idaṃ śūnyaṃ nirvyañjanam ivāśanam // 52.14 //
@@ -11824,7 +11824,7 @@ prayātā nandanasyeva nalinī saritāṃ varā // 52.26 //
 tatra govardhanaṃ caiva bhāṇḍīraṃ ca vanaspatim  
 kālindīṃ ca nadīṃ ramyāṃ drakṣyāvaś carataḥ sukham //[^743] 52.27 //
 
-sukhaṃ carantaṃ drakṣyāvaḥ kālindīṃ ca nadīṃ śubhām | // 52.27x657 //
+sukhaṃ carantaṃ drakṣyāvaḥ kālindīṃ ca nadīṃ śubhām | 52.27\*657 ||
 
 tatrāyaṃ vasatāṃ ghoṣas tyajyatāṃ nirguṇaṃ vanam  
 saṃvāhayāma bhadraṃ te kiṃcid utpādya kāraṇam // 52.28 //
@@ -11835,7 +11835,7 @@ prādurbabhūvuḥ śataśo raktamāṃsavasāśanāḥ // 52.29 //
 ghorāś cintayatas tasya svatanūruhajās tadā  
 viniṣpetur bhayakarāḥ sarvataḥ śataśo vṛkāḥ //[^744] 52.30 //
 
-niṣpatanti sma bahavo vrajasyotsādanāya vai | // 52.30x658 //
+niṣpatanti sma bahavo vrajasyotsādanāya vai | 52.30\*658 ||
 
 vṛkān niṣpatitān dṛṣṭvā goṣu vatseṣv atho nṛṣu  
 gopīṣu ca yathākāmaṃ vraje trāso 'bhavan mahān // 52.31 //
@@ -11843,7 +11843,7 @@ gopīṣu ca yathākāmaṃ vraje trāso 'bhavan mahān // 52.31 //
 te vṛkāḥ pancabaddhāś ca daśabaddhās tathāpare  
 triṃśadviṃśatibaddhāś ca śatabaddhās tathāpare //[^745] 52.32 //
 
-pañcāśatṣaṣṭibaddhāś ca catvāriṃśat tathaiva ca | // 52.32x659 //
+pañcāśatṣaṣṭibaddhāś ca catvāriṃśat tathaiva ca | 52.32\*659 ||
 
 niścerus tasya gātrād dhi śrīvatsakṛtalakṣaṇāḥ  
 kṛṣṇasya kṛṣṇavadanā gopānāṃ bhayavardhanāḥ // 52.33 //
@@ -11854,7 +11854,7 @@ niśi bālān haradbhiś ca vṛkair utsādyate vrajaḥ // 52.34 //
 na vanaṃ śakyate gantuṃ na gāś ca parirakṣitum  
 na vanāt kiṃcid āhartuṃ na ca vā tarituṃ nadīm //[^746] 52.35 //
 
-trastā hy udvignamanaso gatās tasmin vane 'vasan | // 52.35x660 //
+trastā hy udvignamanaso gatās tasmin vane 'vasan | 52.35\*660 ||
 
 evaṃ vṛkair udīrṇais tu vyāghratilyaparākramaiḥ  
 vrajo niṣpandaceṣṭaḥ sa ekasthānacaraḥ kṛtaḥ // 52.36 //
@@ -11970,9 +11970,9 @@ yatra tiṣṭhati lokānāṃ bhavāya madhusūdanaḥ // 53.34 //
 tās tu gāvaḥ sa ghoṣaś ca sa ca saṃkarṣaṇo yuvā  
 kṛṣṇena vihitaṃ vāsaṃ tam adhyāsanta nirvṛtāḥ //[^750] 53.35 //
 
-yatra tiṣṭhati deveśo devadevo janārdanaḥ | // 53.35x663-1 //
+yatra tiṣṭhati deveśo devadevo janārdanaḥ | 53.35\*663:1 ||
 
-na tatra prāṇināṃ duḥkhaṃ sa ca sarvasukhāvahaḥ | // 53.35x663-2 //
+na tatra prāṇināṃ duḥkhaṃ sa ca sarvasukhāvahaḥ | 53.35\*663:2 ||
 
 [^751][^752]
 
@@ -11984,7 +11984,7 @@ ceratur vatsayūthāni cārayantau sunirvṛttau // 54.1 //
 pūrṇas tu gharmasamayas tayos tatra vane sukham  
 krīḍatoḥ saha gopālair yamunāṃ cāvagāhatoḥ //[^753] 54.2 //
 
-gate tasmin mahāgharme rajaḥpūrais tirohitaiḥ | // 54.2x664 //
+gate tasmin mahāgharme rajaḥpūrais tirohitaiḥ | 54.2\*664 ||
 
 tataḥ prāvṛd anuprāptā manasaḥ kāmadīpanī  
 pravavarṣur mahāghorāḥ śakracāpāṅktitodarāḥ  
@@ -12047,7 +12047,7 @@ rauhiṇeyo mithaḥ kāle kṛṣṇaṃ vacanam abravīt // 54.21 //
 paśya kṛṣṇa ghanān kṛṣṇān balākotpātabhūṣaṇān  
 gagane tava gātrāṇāṃ varṇacorān samutthitān //[^754] 54.22 //
 
-kāmināṃ hṛdayasyāśu nighnatas tān samantataḥ (sic) | // 54.22x665 //
+kāmināṃ hṛdayasyāśu nighnatas tān samantataḥ (sic) | 54.22\*665 ||
 
 tava nidrākaraḥ kālas tava gātropamam nabhaḥ  
 tvam ivājñātavasatiṃ candro vasati vārṣikīm // 54.23 //
@@ -12101,11 +12101,11 @@ samudroddhūtajanitā lolaśāḍvalakampinaḥ
 niśāsu suptacandrāsu muktatoyāsu toyadaiḥ  
 magnasūryasya nabhaso nābhibhānti diśo daśa //[^756] 54.39 //
 
-cetanaṃ puṣkaraṃ kośaiḥ kṣudhādhmātaiḥ samantataḥ | // 54.39x667-1 //
+cetanaṃ puṣkaraṃ kośaiḥ kṣudhādhmātaiḥ samantataḥ | 54.39\*667:1 ||
 
-na ghṛṇīnāṃ na ramyāṇāṃ vivekaṃ yānti kṛṣṭayaḥ |[^757] // 54.39x667-2 //
+na ghṛṇīnāṃ na ramyāṇāṃ vivekaṃ yānti kṛṣṭayaḥ |[^757] 54.39\*667:2 ||
 
-saṃhatānāṃ dvirephānāṃ niveśaṃ yānti paṅkayaḥ | // 54.39x668 //
+saṃhatānāṃ dvirephānāṃ niveśaṃ yānti paṅkayaḥ | 54.39\*668 ||
 
 gharmadoṣaparityaktaṃ meghatoyavibhūṣitam  
 paśya vṛndāvanaṃ kṛṣṇa vanaṃ caitrarathaṃ yathā // 54.40 //
@@ -12157,7 +12157,7 @@ gopaveṇuṃ sumadhuraṃ kāmāt tam api vādayan
 prahlādanārthaṃ ca gavāṃ kvacid vanagato yuvā  
 gokule 'mbudharaśyāmaś cacāra dyutimān prabhuḥ //[^760] 55.12 //
 
-govardhanasya ca gireḥ parṇavādyaṃ śruteḥ sukham | // 55.12x669 //
+govardhanasya ca gireḥ parṇavādyaṃ śruteḥ sukham | 55.12\*669 ||
 
 reme ca tatra ramyāsu citrāsu vanarājiṣu  
 mayūraravaghuṣṭāsu madanoddīpanīṣu ca  
@@ -12223,7 +12223,7 @@ prasthitasrotacaraṇāṃ pulinaśroṇimaṇḍalām
 hradaśātodarākrāntāṃ tritaraṃgavalīdharām  
 cakravākastanataṭāṃ tīrapārśvāyatānanām //[^762] 55.33 //
 
-mīnākṣicapalāṃ kāntāṃ kāntaśaivalamūrdhajām | // 55.33x670 //
+mīnākṣicapalāṃ kāntāṃ kāntaśaivalamūrdhajām | 55.33\*670 ||
 
 phenaprahṛṣṭadaśanāṃ prasannāṃ haṃsahāsinīm  
 rucirotpalapatrākṣīṃ natabhrūṃ jalajekṣaṇām // 55.34 //
@@ -12241,13 +12241,13 @@ jhāṣanakrānuliptāṅgīṃ kūrmalakṣaṇaśobhinīm
 nipānaśvāpadāpīḍāṃ nṛbhiḥ pītapayodharām  
 śvāpadocchiṣṭasalilām āśramasthānasaṃkulām //[^763] 55.38 //
 
-siddhārādhyamahādeva+ +sikatāliṅgamaṇḍitām | // 55.38x671-1 //
+siddhārādhyamahādeva+ +sikatāliṅgamaṇḍitām | 55.38\*671:1 ||
 
-munimṛtkuṇḍikāpūra+ +samūdbhūtamahāravām (sic) | // 55.38x671-2 //
+munimṛtkuṇḍikāpūra+ +samūdbhūtamahāravām (sic) | 55.38\*671:2 ||
 
-siddhayoṣit kucasrasta+ +kuṅkumakṣodapiṅgalām | // 55.38x671-3 //
+siddhayoṣit kucasrasta+ +kuṅkumakṣodapiṅgalām | 55.38\*671:3 ||
 
-sutīrthāṃ sarvapāpaghnīṃ nṛṇāṃ tadgatacetasām | // 55.38x671-4 //
+sutīrthāṃ sarvapāpaghnīṃ nṛṇāṃ tadgatacetasām | 55.38\*671:4 ||
 
 tāṃ samudrasya mahiṣīṃ vīkṣamāṇaḥ samantataḥ  
 cacāra ruciraṃ kṛṣṇo yamunām upaśobhayan // 55.39 //
@@ -12297,15 +12297,15 @@ kartavyamārgau bhrājete hradasyāsya taṭāv ubhau // 55.53 //
 tad asya sarparājasya kartavyo nigraho mayā  
 yathevaṃ saridambhodā bhavec chivajalāśayā //[^764] 55.54 //
 
-ayaṃ ca sevyaḥ kartavyo hradaḥ śītajalāśraya |[^765] // 55.54x672 //
+ayaṃ ca sevyaḥ kartavyo hradaḥ śītajalāśraya |[^765] 55.54\*672 ||
 
-sa saṃkarṣaṇaṃ āmantrya keśavas tv idam abravīt |[^766] // 55.54x673 //
+sa saṃkarṣaṇaṃ āmantrya keśavas tv idam abravīt |[^766] 55.54\*673 ||
 
-ātmānam ātmano vākyaṃ provāca sa priyaṃvadaḥ | // 55.54x674-1 //
+ātmānam ātmano vākyaṃ provāca sa priyaṃvadaḥ | 55.54\*674:1 ||
 
-idaṃ vanaṃ nadī ceyaṃ śaraṇyam iti me matiḥ | // 55.54x674-2 //
+idaṃ vanaṃ nadī ceyaṃ śaraṇyam iti me matiḥ | 55.54\*674:2 ||
 
-na nisarpanti dṛśyante sattvānīha mahītale | // 55.54x674-3 //
+na nisarpanti dṛśyante sattvānīha mahītale | 55.54\*674:3 ||
 
 vrajopabhogyā ca śubhā nāge vai damite mayā  
 sarvartusukhasaṃcārā sarvatīrthasukhāśrayā // 55.55 //
@@ -12316,15 +12316,15 @@ amīṣām utpathasthānāṃ śāsanārthaṃ durātmanām // 55.56 //
 etaṃ kadambam āruhya tad eṣa śiśulīlayā  
 vinipatya hrade ghore damayiṣyāmi kāliyam //[^767] 55.57 //
 
-evaṃ kṛte bāhuvīryaṃ loke khyātiṃ gamiṣyati |[^768] // 55.57x675 //
+evaṃ kṛte bāhuvīryaṃ loke khyātiṃ gamiṣyati |[^768] 55.57\*675 ||
 
-mama jpādatalasparśād dīrghajīvī bhaved ayam | // 55.57x676-1 //
+mama jpādatalasparśād dīrghajīvī bhaved ayam | 55.57\*676:1 ||
 
-kadambaḥ puṣpaphalavān samārādhyaś ca matpriyaiḥ || 55.57x676-2 ||
+kadambaḥ puṣpaphalavān samārādhyaś ca matpriyaiḥ || 55.57\*676:2 ||
 
-so 'yaṃ kadambaśikharaḥ sarvaprāṇisukhāvahaḥ | // 55.57x676-3 //
+so 'yaṃ kadambaśikharaḥ sarvaprāṇisukhāvahaḥ | 55.57\*676:3 ||
 
-adyāpi bhrājate viṣṇoḥ pādasaṃsparśaśobhayā | // 55.57x676-4 //
+adyāpi bhrājate viṣṇoḥ pādasaṃsparśaśobhayā | 55.57\*676:4 ||
 
 [^769]
 
@@ -12336,7 +12336,7 @@ sopasṛtya nadītīraṃ baddhvā parikaraṃ dṛḍham
 kṛṣṇaḥ kadambaśikharāl lambamāno 'mbudākṛtiḥ  
 hradamadhye 'karoc chabdaṃ nipatann ambujekṣaṇaḥ //[^770] 56.2 //
 
-nīlotpaladalaśyāmo hrade tasmin papāta ha | // 56.2x677 //
+nīlotpaladalaśyāmo hrade tasmin papāta ha | 56.2\*677 ||
 
 sa kṛṣṇenāvapatatā kṣobhitaḥ sa mahāhradaḥ  
 saṃprāśicyata vegena bhidyamāna ivārṇavaḥ // 56.3 //
@@ -12373,9 +12373,9 @@ niryatnacaraṇākāras tasthau girir ivācalaḥ // 56.12 //
 dadaṃśur daśanais tīkṣṇair viṣotpīḍajalāvilaiḥ  
 te kṛṣṇaṃ sarpapatayo na mamāra ca vīryavān //[^771] 56.13 //
 
-saṃdaśyamāno daśanair na cacāla sa keśavaḥ | // 56.13x678-1 //
+saṃdaśyamāno daśanair na cacāla sa keśavaḥ | 56.13\*678:1 ||
 
-vyacarat suciraṃ kālaṃ kṛṣṇo vai kāliye hrade | // 56.13x678-2 //
+vyacarat suciraṃ kālaṃ kṛṣṇo vai kāliye hrade | 56.13\*678:2 ||
 
 etasminn antare bhītā gopālāḥ sarva eva te  
 krandamānā vrajaṃ jagmur bāṣpasaṃdigdhayā girā // 56.14 //
@@ -12437,11 +12437,11 @@ tasya padbhyāṃ athākramya bhogarāśiṃ jalokṣitam
 tasyāruroha sahasā madhyamaṃ tan mahac chiraḥ  
 so 'sya mūrdhni sthitaḥ kṛṣṇo nanarta rucirāṅgadaḥ //[^774] 56.31 //
 
-lāsyaṃ bahuvidhaṃ kṛṣṇo vidadhe tasya mūrdhani || 56.31x681-1 ||
+lāsyaṃ bahuvidhaṃ kṛṣṇo vidadhe tasya mūrdhani || 56.31\*681:1 ||
 
-tasya nṛttaṃ smaran viṣṇor harṣo 'dya mama jāyate | // 56.31x681-2 //
+tasya nṛttaṃ smaran viṣṇor harṣo 'dya mama jāyate | 56.31\*681:2 ||
 
-romṇāṃ sarveṣu gātreṣu rājann udgamayan sadā | // 56.31x681-3 //
+romṇāṃ sarveṣu gātreṣu rājann udgamayan sadā | 56.31\*681:3 ||
 
 mṛdyamānaḥ sa kṛṣṇena śrāntamūrdhā bhujaṃgamaḥ  
 asyaiḥ sarudhirodgāraiḥ kātaraṃ vākyam abravīt // 56.32 //
@@ -12452,19 +12452,19 @@ damito 'haṃ hataviṣo vaśagas te varānana // 56.33 //
 tadājñāpaya kiṃ kuryāṃ sadārāpatyabāndhavaḥ  
 kasya vā vaśatāṃ yāmi jīvitaṃ me pradīyatām //[^775] 56.34 //
 
-namas te brahmarudrendra+ +surāsuranamaskṛta | // 56.34x682-1 //
+namas te brahmarudrendra+ +surāsuranamaskṛta | 56.34\*682:1 ||
 
-śaraṇaṃ tvāṃ prapanno 'smi jīvitaṃ me pradīyatām || 56.34x682-2 ||
+śaraṇaṃ tvāṃ prapanno 'smi jīvitaṃ me pradīyatām || 56.34\*682:2 ||
 
-aparādhaṃ kṛtaṃ yat tu mūḍhenākṛtabuddhinā | // 56.34x682-3 //
+aparādhaṃ kṛtaṃ yat tu mūḍhenākṛtabuddhinā | 56.34\*682:3 ||
 
-darpānvitena ca mayā na tat saṃsmartum arhasi || 56.34x682-4 ||
+darpānvitena ca mayā na tat saṃsmartum arhasi || 56.34\*682:4 ||
 
-prasanne tvayi deveśa vainateyo na māṃ haret | // 56.34x682-5 //
+prasanne tvayi deveśa vainateyo na māṃ haret | 56.34\*682:5 ||
 
-tasmād vidhatsva yat kāryaṃ mayā kartavyam īśvara | // 56.34x682-6 //
+tasmād vidhatsva yat kāryaṃ mayā kartavyam īśvara | 56.34\*682:6 ||
 
-ity uktvā sa śirobhis tu kṛṣṇapādāv apūjayat | // 56.34x682-7 //
+ity uktvā sa śirobhis tu kṛṣṇapādāv apūjayat | 56.34\*682:7 ||
 
 pañcamūrdhānataṃ dṛṣṭvā sarpaṃ sarpāriketanaḥ  
 akruddha eva bhagavān pratyuvācorageśvaram // 56.35 //
@@ -12481,7 +12481,7 @@ sthāne tv iha bhaved doṣas tavāntakaraṇo mahān // 56.38 //
 matpadāni ca te sarpa dṛṣṭvā mūrdhani sāgare  
 garudaḥ pannagaripus tvayi na prahariṣyati //[^776] 56.39 //
 
-evam uktas tu kṛṣṇena patatrivaraketunā |[^777] // 56.39x682A //
+evam uktas tu kṛṣṇena patatrivaraketunā |[^777] 56.39\*682A ||
 
 gṛhya mūrdhnā tu caraṇau kṛṣṇasyoragapuṃgavaḥ  
 paśyatām eva gopānāṃ jagāmādarśanaṃ hradāt // 56.40 //
@@ -12541,9 +12541,9 @@ pātayaṃs tālapakvāni cālayām āsa tāṃs tarūn // 57.10 //
 tat tu tālavanaṃ nṝṇām asevyaṃ duratikramam  
 nirmāṇabhūtam iriṇaṃ puruṣādālayopamam //[^779] 57.11 //
 
-pāṣāṇair atha rājendra bahubhiḥ parvatopamaiḥ | // 57.11x683-1 //
+pāṣāṇair atha rājendra bahubhiḥ parvatopamaiḥ | 57.11\*683:1 ||
 
-pakvāni caiva rājendra pātayām āsa kāmataḥ | // 57.11x683-2 //
+pakvāni caiva rājendra pātayām āsa kāmataḥ | 57.11\*683:2 ||
 
 dāruṇo dhenuko nāma daityo gardabharūpavān  
 kharayūthena mahatā vṛtaḥ samupasevate // 57.12 //
@@ -12575,7 +12575,7 @@ kharas tālaphalaiḥ sārdhaṃ papāta dharaṇītale // 57.20 //
 taṃ gatāsuṃ gataśrīkaṃ patitaṃ vīkṣya gardabham  
 jñātīṃs tathāparāṃs tasya cikṣepa tṛṇarājani //[^780] 57.21 //
 
-te sarve tālapakvaiś ca nipetur dharaṇītale | // 57.21x684 //
+te sarve tālapakvaiś ca nipetur dharaṇītale | 57.21\*684 ||
 
 sā bhūr gardabhadehaiś ca tālapakvaiś ca pātitaiḥ  
 babhāse channajaladā dyaur ivāvyaktaśāradī // 57.22 //
@@ -12665,9 +12665,9 @@ bhāṇḍīraskandham uddiśya maryādāṃ punar āgaman // 58.22 //
 saṃkarṣaṇaṃ tu skandhena śīghram utkṣipya dānavaḥ  
 drutaṃ jagāma vimukhaḥ sacandra iva toyadaḥ //[^782] 58.23 //
 
-aviṣahyaṃ manyamānaḥ kṛṣṇaṃ dānavapuṃgavaḥ | // 58.23x685-1 //
+aviṣahyaṃ manyamānaḥ kṛṣṇaṃ dānavapuṃgavaḥ | 58.23\*685:1 ||
 
-vahan drutataraṃ prāgād avarohaṇataḥ param | // 58.23x685-2 //
+vahan drutataraṃ prāgād avarohaṇataḥ param | 58.23\*685:2 ||
 
 sa bhāram asahaṃs tasya rauhiṇeyasya dhīmataḥ  
 vavṛdhe sumahākāyaś candrākrānta ivāmbudaḥ // 58.24 //
@@ -12727,7 +12727,7 @@ viditaṃ yat tavaikasya devā api na tad viduḥ // 58.41 //
 ātmajaṃ te vapur vyomni na paśyanty ātmasaṃbhavam  
 yat tu te kṛtrimaṃ rūpaṃ tad arcanti divaukasaḥ //[^784] 58.42 //
 
-yasya caivaṃvidhaṃ rūpaṃ paśyanti tridivaukasaḥ | // 58.42x687 //
+yasya caivaṃvidhaṃ rūpaṃ paśyanti tridivaukasaḥ | 58.42\*687 ||
 
 davair na dṛṣṭaś cāntas te tenānanta iti smṛta  
 tvaṃ hi sūkṣmo mahān ekaḥ sūkṣmair api durāsadaḥ // 58.43 //
@@ -12741,7 +12741,7 @@ caturyugeśo lokānāṃ cāturhotraphalāśanaḥ // 58.45 //
 yathā tvam asi lokānāṃ tathāhaṃ tac ca me matam  
 ubhāv ekaśarīrau svo jagadarthe dvidhā kṛtau //[^785] 58.46 //
 
-ahaṃ vā śāśvataḥ kṛṣṇas tvaṃ vā śeṣaḥ purātanaḥ | // 58.46x688 //
+ahaṃ vā śāśvataḥ kṛṣṇas tvaṃ vā śeṣaḥ purātanaḥ | 58.46\*688 ||
 
 lokānāṃ śāśvato devas tvaṃ hi śeṣaḥ sanātanaḥ  
 āvayor dehamātreṇa dvidhedaṃ dhāryate jagat // 58.47 //
@@ -12755,7 +12755,7 @@ mūrdhni devaripuṃ deva vajrakalpena muṣṭinā // 58.49 //
 saṃsmāritaḥ sa kṛṣṇena rauhiṇeyaḥ purātanam  
 sa balena tadā pūrṇas trailokyāntaracāriṇā //[^786] 58.50 //
 
-balenāyujyata tadā mahatānyena dīptimān | // 58.50x689 //
+balenāyujyata tadā mahatānyena dīptimān | 58.50\*689 ||
 
 tataḥ pralambaṃ durvṛttaṃ subaddhena mahābhujaḥ  
 muṣṭinā vajrakalpena mūrdhni vīraḥ samāhanat // 58.51 //
@@ -12825,7 +12825,7 @@ javenāvarjitaṃ caiva garjatīti janā viduḥ // 59.13 //
 tasya caivohyamānasya vātayuktair balāhakaiḥ  
 vajrāśanisamāḥ śabdā bhavanty agamabhedinaḥ //[^790] 59.14 //
 
-vajrāśanisamāñ śabdān garjanto gagane sthitāḥ | // 59.14x692 //
+vajrāśanisamāñ śabdān garjanto gagane sthitāḥ | 59.14\*692 ||
 
 taj jalaṃ vajraniṣpeṣair vimuñcati nabhogatam  
 bahubhiḥ kāmagair meghaiḥ śakro bhṛtyair iveśvaraḥ // 59.15 //
@@ -12833,14 +12833,14 @@ bahubhiḥ kāmagair meghaiḥ śakro bhṛtyair iveśvaraḥ // 59.15 //
 kvacid durdinasaṃkāśaiḥ kvacic channābhrasaṃsthitaiḥ  
 kvacic chīkaramuktābhaṃ kurvadbhir gaganaṃ ghanaiḥ //[^791] 59.16 //
 
-kvacidbhinnāñjanākāraiḥ kvacicchīkaravarṣibhiḥ | // 59.16x693-1 //
+kvacidbhinnāñjanākāraiḥ kvacicchīkaravarṣibhiḥ | 59.16\*693:1 ||
 
-maṇḍayaty eva devendro viśvam eva nabho ghanaiḥ | // 59.16x693-2 //
+maṇḍayaty eva devendro viśvam eva nabho ghanaiḥ | 59.16\*693:2 ||
 
 evam etat payo dugdhaṃ gobhiḥ sūryasya vāridaḥ  
 parjanyaḥ sarvalokānāṃ bhavāya bhuvi varṣati //[^792] 59.17 //
 
-yasmāt prāvṛḍ iyaṃ kṛṣṇa śakrasya bhuvi bhāvinī | // 59.17x694 //
+yasmāt prāvṛḍ iyaṃ kṛṣṇa śakrasya bhuvi bhāvinī | 59.17\*694 ||
 
 tasmāt prāvṛṣi rājānaḥ sarve śakraṃ mudā yutāḥ  
 mahaiḥ sureśam arcanti vayam anye ca mānavāḥ // 59.18 //
@@ -12855,7 +12855,7 @@ karṣakāṇāṃ kṛṣir vṛttiḥ paṇyaṃ vipaṇijīvinām
 asmākaṃ gauḥ parā vṛttir etat traividhyam ucyate  
 vidyayā yo yayā yuktas tasya sā daivataṃ param //[^793] 59.21 //
 
-saiva pūjyārcanīyā ca saiva tasyopakāriṇī | // 59.21x695 //
+saiva pūjyārcanīyā ca saiva tasyopakāriṇī | 59.21\*695 ||
 
 yo 'nyasya phalam aśnānaḥ karoty anyasya satkriyām  
 dvāv anarthau sa labhate pretya ceha ca mānavaḥ // 59.22 //
@@ -12896,9 +12896,9 @@ vivartante jaladharā vimadā iva kuñjarāḥ // 59.33 //
 paṭunā meghavātena vārṣikeṇāvakampitāḥ  
 parṇotkaraghanāḥ sarve prasādaṃ yānti pādapāḥ //[^794] 59.34 //
 
-vinā ca meghanādena nirmayūrarutaṃ vanam | // 59.34x696-1 //
+vinā ca meghanādena nirmayūrarutaṃ vanam | 59.34\*696:1 ||
 
-nadyo bahuvidhākārā jalaṃ svacchaṃ vahanti ca | // 59.34x696-2 //
+nadyo bahuvidhākārā jalaṃ svacchaṃ vahanti ca | 59.34\*696:2 ||
 
 sitavarṇāmbudoṣṇīṣaṃ haṃsacāmaravījitam  
 pūrṇacandrāmalacchatraṃ sābhiṣekam ivāmbaram // 59.35 //
@@ -13010,9 +13010,9 @@ boddhavyāc cābhimānāc ca vismitāni manāṃsi naḥ // 60.5 //
 balena ca parārdhyena yaśasā vikrameṇa ca  
 uttamas tvaṃ ca martyeṣu deveṣv iva puraṃdaraḥ //[^799] 60.6 //
 
-pratāpena ca tīkṣṇena dīptyā pūrṇatayāpi ca | // 60.6x700-1 //
+pratāpena ca tīkṣṇena dīptyā pūrṇatayāpi ca | 60.6\*700:1 ||
 
-uttamas tvaṃ ca martyeṣu deveṣv iva divākaraḥ | // 60.6x700-2 //
+uttamas tvaṃ ca martyeṣu deveṣv iva divākaraḥ | 60.6\*700:2 ||
 
 kāntyā lakṣmyā prasādena vadanena smitena ca  
 uttamas tvaṃ ca martyeṣu deveṣv iva niśākaraḥ // 60.7 //
@@ -13047,9 +13047,9 @@ māṃsarāśipraklṛptāḍhyaḥ prakāśaudanaparvataḥ
 saṃprāvartata yajñaḥ sa girer gobhiḥ samākulaḥ  
 tuṣṭagopajanākīrṇo gopanārīmanoharaḥ //[^800] 60.16 //
 
-bhakṣyāṇāṃ rāśayas tatra śataśaś copakalpitāḥ | // 60.16x701-1 //
+bhakṣyāṇāṃ rāśayas tatra śataśaś copakalpitāḥ | 60.16\*701:1 ||
 
-gandhamālyaiś ca vividhair dhūpair uccāvacais tathā | // 60.16x701-2 //
+gandhamālyaiś ca vividhair dhūpair uccāvacais tathā | 60.16\*701:2 ||
 
 athādhiśritaparyante paryāpte yajñasaṃvidhau  
 yajñaṃ gires tithau saumye cakrur gopā dvijaiḥ saha // 60.17 //
@@ -13057,7 +13057,7 @@ yajñaṃ gires tithau saumye cakrur gopā dvijaiḥ saha // 60.17 //
 yajanānte tad annaṃ tu tat payo dadhi cottamam  
 māṃsaṃ ca māyayā kṛṣṇo girir bhūtvā samaśnute //[^801] 60.18 //
 
-īdṛśaṃ hy abhavat tatra gopānāṃ bharatarṣabha | // 60.18x702 //
+īdṛśaṃ hy abhavat tatra gopānāṃ bharatarṣabha | 60.18\*702 ||
 
 tarpitāś cāpi viprāgryās tuṣṭāḥ saṃpūrṇabhojanāḥ  
 uttasthuḥ prītamanasaḥ svasti vācya yathāsukham // 60.19 //
@@ -13065,7 +13065,7 @@ uttasthuḥ prītamanasaḥ svasti vācya yathāsukham // 60.19 //
 bhuktvā cāvabhṛte kṛṣṇaḥ payaḥ pītvā ca kāmataḥ  
 saṃtṛpto 'smīti divyena rūpeṇa prajahāsa vai //[^802] 60.20 //
 
-prajahāsa girer mūrdhni sthitaḥ kamalalocanaḥ | // 60.20x703 //
+prajahāsa girer mūrdhni sthitaḥ kamalalocanaḥ | 60.20\*703 ||
 
 taṃ gopāḥ parvatākāraṃ divyasraganulepanam  
 girimūrdhni sthitaṃ dṛṣṭvā kṛṣṇaṃ jagmuḥ pradhānataḥ // 60.21 //
@@ -13113,9 +13113,9 @@ antardhānaṃ jagāmāśu tena dehena so giriḥ // 60.34 //
 kṛṣṇo 'pi gopasthito viveśa vrajam eva ha  
 giriyajñapravṛttena tenāścaryeṇa vismitaḥ //[^803] 60.35 //
 
-gopāḥ sabālavṛddhā vai tuṣṭuvur mudhusūdanam (sic) |[^804] // 60.35x704 //
+gopāḥ sabālavṛddhā vai tuṣṭuvur mudhusūdanam (sic) |[^804] 60.35\*704 ||
 
-nṛtyaṃ gītaṃ prakurvāṇāḥ sahakṛṣṇā vrajaṃ yayuḥ | // 60.35x705 //
+nṛtyaṃ gītaṃ prakurvāṇāḥ sahakṛṣṇā vrajaṃ yayuḥ | 60.35\*705 ||
 
 [^805]
 
@@ -13142,7 +13142,7 @@ hatās tāḥ savrajā gāvas tyakṣyanti bhuvi jīvitam // 61.6 //
 evam ājñāpayām āsa sa sarvāñ jaladān prabhuḥ  
 pratyāhate vai kṛṣṇena śāsane pākaśāsanaḥ //[^806] 61.7 //
 
-mahe pratihate viṣṇoḥ śāsanāt pākaśāsanaḥ | // 61.7x706 //
+mahe pratihate viṣṇoḥ śāsanāt pākaśāsanaḥ | 61.7\*706 ||
 
 tatas te jaladāḥ kṛṣṇā ghoranādā bhayāvahāḥ  
 ākāśaṃ chādayāmāsuḥ sarvataḥ parvatopamāḥ // 61.8 //
@@ -13185,7 +13185,7 @@ tarjitānīva kampante tṛṇāni tarubhiḥ saha // 61.19 //
 prāpto 'ntakālo lokānāṃ prāptā caikārṇavā mahī  
 iti gopagaṇā vākyaṃ vyāharanti bhayārditāḥ //[^809] 61.20 //
 
-tenotpātāmbuvarṣeṇa gāvo viprahatā bhṛśam | // 61.20x709 //
+tenotpātāmbuvarṣeṇa gāvo viprahatā bhṛśam | 61.20\*709 ||
 
 hambhāravaiḥ krandamānā na celuḥ stambhitopamāḥ  
 niṣkampasakthiśravaṇā niṣprayatnakhurānanāḥ  
@@ -13201,18 +13201,18 @@ petur ārtā vepamānā gāvo varṣaparājitāḥ
 vatsāś conmukhakā bālā dāmodara mukhāḥ sthitāḥ  
 trāhīti vadanair dīnaiḥ kṛṣṇam ūcur ivārtavat //[^810] 61.24 //
 
-gavāṃ paśya mahābāho vedanāṃ paramāturāḥ | // 61.24x710 //
+gavāṃ paśya mahābāho vedanāṃ paramāturāḥ | 61.24\*710 ||
 
 gavāṃ tatkadanaṃ dṛṣṭvā durdināgamajaṃ bhayam  
 gopāṃś cāsannavadanān kopaṃ kṛṣṇaḥ samādadhe //[^811] 61.25 //
 
-gāś cāpi paramāturāḥ | // 61.25x711-1 //
+gāś cāpi paramāturāḥ | 61.25\*711:1 ||
 
-roṣatāmrekṣaṇaḥ śrīmān |[^812] // 61.25x711-2 //
+roṣatāmrekṣaṇaḥ śrīmān |[^812] 61.25\*711:2 ||
 
-aho dhārṣṭyaṃ surapater mām anādṛtya saṃprati | // 61.25x712-1 //
+aho dhārṣṭyaṃ surapater mām anādṛtya saṃprati | 61.25\*712:1 ||
 
-gavāṃ vadhaḥ kṛtas tasya gopānāṃ ca tathā kṛtaḥ | // 61.25x712-2 //
+gavāṃ vadhaḥ kṛtas tasya gopānāṃ ca tathā kṛtaḥ | 61.25\*712:2 ||
 
 sa cintayitvā saṃrabdho dṛṣṭo yogo gavām iti  
 ātmānam ātmanā vākyam idam āha priyaṃvadaḥ // 61.26 //
@@ -13229,9 +13229,9 @@ dadhāra līlayā kṛṣṇaś chatrākam iva bālakaḥ |
 bāhvor balaṃ darśayiṣyan samīpaṃ taṃ mahīdharam  
 dorbhyāṃ utpāṭayāmāsa kṛṣṇo girir ivāparaḥ //[^814] 61.29 //
 
-samūlaviṭapaskandhaś cacāla sa mahāgiriḥ | // 61.29x714-1 //
+samūlaviṭapaskandhaś cacāla sa mahāgiriḥ | 61.29\*714:1 ||
 
-ghaṇāghaṇakṛtaḥ śailaḥ saprāṇa iva niḥśvasan | // 61.29x714-2 //
+ghaṇāghaṇakṛtaḥ śailaḥ saprāṇa iva niḥśvasan | 61.29\*714:2 ||
 
 sa dhṛtaḥ saṃgato meghair giriḥ savyena pāṇinā  
 gṛhabhāvaṃ gatas tatra gṛhākāreṇa varcasā // 61.30 //
@@ -13239,19 +13239,19 @@ gṛhabhāvaṃ gatas tatra gṛhākāreṇa varcasā // 61.30 //
 bhūmer utpāṭyamānasya tasya śailasya sānuṣu  
 śilāḥ praśithilāś celur niṣpetuś ca sapādapāḥ //[^815] 61.31 //
 
-rakṣiṣyan godhanaṃ viṣṇur gopānāṃ gopatir hariḥ | // 61.31x715-1 //
+rakṣiṣyan godhanaṃ viṣṇur gopānāṃ gopatir hariḥ | 61.31\*715:1 ||
 
-gomadhyasthitagovindo gopān rakṣan sagokulān || 61.31x715-2 ||
+gomadhyasthitagovindo gopān rakṣan sagokulān || 61.31\*715:2 ||
 
-dadhāra godhanaṃ viṣṇur godharaṃ ca vilambayan | // 61.31x715-3 //
+dadhāra godhanaṃ viṣṇur godharaṃ ca vilambayan | 61.31\*715:3 ||
 
-gopān vismāpayan gopo gomārge saṃsthito hariḥ | // 61.31x715-4 //
+gopān vismāpayan gopo gomārge saṃsthito hariḥ | 61.31\*715:4 ||
 
-ādyaṃ vapuś ca gṛhṇāno lokānām īśvareśvaraḥ || 61.31x715-5 ||
+ādyaṃ vapuś ca gṛhṇāno lokānām īśvareśvaraḥ || 61.31\*715:5 ||
 
-vyarthaṃ cakāra govindo godharasya samīhitam | // 61.31x715-6 //
+vyarthaṃ cakāra govindo godharasya samīhitam | 61.31\*715:6 ||
 
-govardhanasyāsya gireḥ khe khaṇāyitavigrahaḥ | // 61.31x715-7 //
+govardhanasyāsya gireḥ khe khaṇāyitavigrahaḥ | 61.31\*715:7 ||
 
 śikharair ghūṇamānaiś ca sīdamānaiś ca sarvataḥ  
 vidhṛtaiś cocchritaiḥ śṛṅgair agamaḥ khagamo 'bhavat // 61.32 //
@@ -13321,9 +13321,9 @@ provāca goptā gopānāṃ prajāpatir iva sthitaḥ // 61.52 //
 etad devair asaṃbhāvyaṃ divyena vidhinā mayā  
 kṛtaṃ girigṛhaṃ gopā nivātaśaraṇaṃ gavām //[^817] 61.53 //
 
-na trāsa iha vaḥ kāryo maddhastād dhi nipātane | // 61.53x717-1 //
+na trāsa iha vaḥ kāryo maddhastād dhi nipātane | 61.53\*717:1 ||
 
-vātavarṣabhayenālaṃ tattrāṇaṃ vihitaṃ hi vaḥ |[^818] // 61.53x717-2 //
+vātavarṣabhayenālaṃ tattrāṇaṃ vihitaṃ hi vaḥ |[^818] 61.53\*717:2 ||
 
 kṣipraṃ viśantu yūthāni gavām iha hi śāntaye  
 nivāteṣu ca deśeṣu nivasantu yathāsukham  
@@ -13388,7 +13388,7 @@ sūpaviṣṭaṃ śilāpṛṣṭe śakraḥ sa vrīḍito 'bhavat // 62.6 //
 tasyopaviṣṭasya sukham pakṣābhyāṃ pakṣipuṃgavaḥ  
 antardhānagataś chāyām cakāroragabhojanaḥ //[^822] 62.7 //
 
-chāyayā ca tayā yuktaṃ keśavaṃ yajñarūpiṇam | // 62.7x720 //
+chāyayā ca tayā yuktaṃ keśavaṃ yajñarūpiṇam | 62.7\*720 ||
 
 taṃ vivikte nagagataṃ lokavṛttāntatatparam  
 upatasthe gajaṃ hitvā kṛṣṇaṃ balaniṣūdanaḥ // 62.8 //
@@ -13488,7 +13488,7 @@ manuṣyalokād ūrdhvaṃ tu khagānāṃ gatir ucyate
 devalokaḥ paras tasmād vimānagahano mahān  
 yatrāhaṃ kṛṣṇa devānām aindre vinihitaḥ pade //[^825] 62.26 //
 
-tvayā hi lokanāthena viṣṇunā prabhaviṣṇunā | // 62.26x722 //
+tvayā hi lokanāthena viṣṇunā prabhaviṣṇunā | 62.26\*722 ||
 
 svargād ūrdhvaṃ brahmaloko brahmarṣigaṇasevitaḥ  
 tatra somagatiś caiva jyotiṣāṃ ca mahātmanām // 62.27 //
@@ -13499,9 +13499,9 @@ sa hi sarvagataḥ kṛṣṇa mahākāśagato mahān // 62.28 //
 uparyupari tatrāpi gatis tava tapomayī  
 yāṃ na vidmo vayaṃ sarve pṛcchanto 'pi pitāmaham //[^826] 62.29 //
 
-pitāmaho 'pi bhagavāṃs tvatprasādād yadṛcchayā | // 62.29x723-1 //
+pitāmaho 'pi bhagavāṃs tvatprasādād yadṛcchayā | 62.29\*723:1 ||
 
-yāṃ yoganiratā viṣṇo bhajante brahmavādinaḥ | // 62.29x723-2 //
+yāṃ yoganiratā viṣṇo bhajante brahmavādinaḥ | 62.29\*723:2 ||
 
 lokas tv arvāg duṣkṛtināṃ nāgalokas tu dāruṇaḥ  
 pṛthivī karmaśīlānāṃ kṣetraṃ sarvasya karmaṇaḥ // 62.30 //
@@ -13563,7 +13563,7 @@ sahasraraśmir ādityas tāpayan svena tejasā // 62.48 //
 tataḥ śaradi yuktānāṃ maunamūkeṣu barhiṣu  
 yāvat sukhatarais toyair vipluteṣu pluteṣu ca //[^827] 62.49 //
 
-haṃsasārasapūrṇeṣu nadīnāṃ pulineṣu ca | // 62.52abx724 //
+haṃsasārasapūrṇeṣu nadīnāṃ pulineṣu ca | 62.52ab\*724 ||
 
 mattakrauñcapraṇādeṣu matteṣu vṛṣabheṣu ca  
 goṣu caiva prahṛṣṭāsu kṣarantīṣu payo bahu // 62.50 //
@@ -13591,11 +13591,11 @@ mahendraś cāpy upendraś ca mahīyetāṃ mahītale // 62.56 //
 ye cāvayoḥ sthitā vṛtte mahendropendrasaṃjñite  
 mānavāḥ praṇamiṣyanti teṣāṃ nāsty anayāgamaḥ //[^829] 62.57 //
 
-svargalokādayānīya maṇipīṭhaṃ surādhipaḥ | // 62.57x726-1 //
+svargalokādayānīya maṇipīṭhaṃ surādhipaḥ | 62.57\*726:1 ||
 
-niveśya kṛṣṇaṃ ratnaiḥ prāṅ+ +muktādyair abhiṣecayat | // 62.57x726-2 //
+niveśya kṛṣṇaṃ ratnaiḥ prāṅ+ +muktādyair abhiṣecayat | 62.57\*726:2 ||
 
-kṛtvā nīrājanaṃ divyair alaṃkṛtya ca bhūṣaṇaiḥ | // 62.57x726-3 //
+kṛtvā nīrājanaṃ divyair alaṃkṛtya ca bhūṣaṇaiḥ | 62.57\*726:3 ||
 
 tataḥ śakras tu tān gṛhya ghaṭān divyapayodharān  
 abhiṣekeṇa govindaṃ yojayāmāsa yogavit // 62.58 //
@@ -13618,9 +13618,9 @@ ekārṇavavimuktaṃ ca dadhāra vasudhā vapuḥ // 62.62 //
 prasādaṃ sāgarā jagmur vavur vātā jagaddhitāḥ  
 ītayaḥ praśamaṃ jagmur jagmur nirvairatāṃ nṛpāḥ //[^831] 62.63 //
 
-kṛṣṇe 'bhiṣita etāni sarvāṇi kurunandana | // 62.63x728-1 //
+kṛṣṇe 'bhiṣita etāni sarvāṇi kurunandana | 62.63\*728:1 ||
 
-nirvairāṇyabhavaṃs tāta krūrāṇy api nisargataḥ | // 62.63x728-2 //
+nirvairāṇyabhavaṃs tāta krūrāṇy api nisargataḥ | 62.63\*728:2 ||
 
 mārgastho vibabhau bhānuḥ somo yogena saṃgataḥ  
 pravālapuṣpaśabalāḥ phalavantaś ca pādapāḥ // 62.64 //
@@ -13709,7 +13709,7 @@ jāne pitṛṣvasā dattā pāṇḍor vasumatīpateḥ // 62.91 //
 yudhiṣṭhiraṃ ca jānāmi kumāraṃ dharmanirmitam  
 bhīmasenaṃ ca jānāmi vāyoḥ saṃtānajāṃ tanum //[^832] 62.92 //
 
-nāgāyutasamaprāṇam anekāsuramardanam | // 62.92x729 //
+nāgāyutasamaprāṇam anekāsuramardanam | 62.92\*729 ||
 
 aśvibhyāṃ sādhu jānāmi sṛṣṭaṃ putradvayaṃ śubham  
 nakulaṃ sahadevaṃ ca mādryāḥ kukṣibhavāv ubhau // 62.93 //
@@ -13734,11 +13734,11 @@ satyasaṃdhasya tac chrutvā priyaṃ prītasya bhāṣitam[^834]
 praṇamya devadevasya mūrdhnā śakraḥ padāmbujam |  
 kṛṣṇasya sākṣāt tridivaṃ jagāma tridaśeśvaraḥ //[^835] 62.99 //
 
-etad ākhyānam āyuṣyāṃ puṇyaṃ pāpaprāṇāśanam | // 62.99x732-1 //
+etad ākhyānam āyuṣyāṃ puṇyaṃ pāpaprāṇāśanam | 62.99\*732:1 ||
 
-parjanyaprītijanakam avagrahanivārakam | // 62.99x732-2 //
+parjanyaprītijanakam avagrahanivārakam | 62.99\*732:2 ||
 
-sarvasaukhyapriyakaraṃ devaguhyam anuttamam | // 62.99x732-3 //
+sarvasaukhyapriyakaraṃ devaguhyam anuttamam | 62.99\*732:3 ||
 
 [^836]
 
@@ -13768,17 +13768,17 @@ lokapālopamaś caiva gās tvaṃ kiṃ parirakṣasi // 63.7 //
 devo vā dānavo vā tvam yakṣo gandharva eva vā  
 asmākaṃ bāndhavo jāto yo 'si so 'si namo 'stu te //[^837] 63.8 //
 
-namo 'stu kṛṣṇa kṛṣṇeti namo gopālabandhave | // 63.8x733-1 //
+namo 'stu kṛṣṇa kṛṣṇeti namo gopālabandhave | 63.8\*733:1 ||
 
-namo bālāya goptre ca gopaveṣāya bāndhava || 63.8x733-2 ||
+namo bālāya goptre ca gopaveṣāya bāndhava || 63.8\*733:2 ||
 
-namas te śiśusiṃhāya namo bhūdharadhāriṇe | // 63.8x733-3 //
+namas te śiśusiṃhāya namo bhūdharadhāriṇe | 63.8\*733:3 ||
 
-devāyātha variṣṭhāya yakṣāya ca namo namaḥ || 63.8x733-4 ||
+devāyātha variṣṭhāya yakṣāya ca namo namaḥ || 63.8\*733:4 ||
 
-namas te nandaputrāya yaśodāyāḥ sutāya ca | // 63.8x733-5 //
+namas te nandaputrāya yaśodāyāḥ sutāya ca | 63.8\*733:5 ||
 
-ko bhavān kaś ca vā devaḥ kimarthaṃ no 'bhirakṣasi | // 63.8x733-6 //
+ko bhavān kaś ca vā devaḥ kimarthaṃ no 'bhirakṣasi | 63.8\*733:6 ||
 
 kenacid yadi kāryeṇa vasasi\*iha yadṛcchayā  
 vayaṃ\* tava\*anugāḥ sarve bhavantaṃ\* śaraṇaṃ\* gatāḥ // 63.9 //
@@ -13822,7 +13822,7 @@ sa baddhāṅgadaniryūhaś citrayā vanamālayā
 namo dāmodarāyeti gopakanyās tadābruvan  
 vicitraṃ caritaṃ ghoṣe dṛṣṭvā tat tasya bhāsvataḥ //[^838] 63.22 //
 
-namas te kṛṣṇa gopeti prasīda prabhaveti ca | // 63.22x734 //
+namas te kṛṣṇa gopeti prasīda prabhaveti ca | 63.22\*734 ||
 
 tās taṃ payodharottānair urobhiḥ samapīḍayan  
 bhrāmitākṣaiś ca vadanair nirīkṣante varāṅganāḥ // 63.23 //
@@ -13845,7 +13845,7 @@ muditāś cānukurvantyaḥ krīḍanti vrajayoṣitaḥ // 63.28 //
 bhāvaniṣpannamadhuraṃ gāyantyas tā varāṅganāḥ  
 vrajaṃ gatāḥ sukhaṃ cerur dāmodaraparāyaṇāḥ //[^839] 63.29 //
 
-cerur dāmodaraparāḥ sukhaṃ nāryo vrajaṃ gatāḥ | // 63.29x735 //
+cerur dāmodaraparāḥ sukhaṃ nāryo vrajaṃ gatāḥ | 63.29\*735 ||
 
 karīṣapāṃsudigdhāṅgyas tāḥ kṛṣṇam anuvavrire  
 ramayantyo yathā nāgaṃ sapramodāḥ kareṇavaḥ // 63.30 //
@@ -13862,43 +13862,43 @@ jagṛhur niḥsṛtāṃ vāṇīṃ sāmnā dāmodareritām // 63.33 //
 tāsāṃ grathitasīmantā raticintākulīkṛtāḥ  
 cāru visraṃsire keśāḥ kucāgre gopayoṣitām //[^840] 63.34 //
 
-atha dāmodaraḥ kāścij jagrāha ratilālasaḥ || 63.34x736-1 ||
+atha dāmodaraḥ kāścij jagrāha ratilālasaḥ || 63.34\*736:1 ||
 
-evaṃ gopāṅganāḥ kṛṣṇaṃ ramayanti manoramāḥ | // 63.34x736-2 //
+evaṃ gopāṅganāḥ kṛṣṇaṃ ramayanti manoramāḥ | 63.34\*736:2 ||
 
-alaṃkṛtāḥ sumadhuraṃ gāyantyo madhuvihvalāḥ || 63.34x736-3 ||
+alaṃkṛtāḥ sumadhuraṃ gāyantyo madhuvihvalāḥ || 63.34\*736:3 ||
 
-kṛṣṇo 'pi madhuraktākṣo gopīnāṃ harṣavardhanaḥ | // 63.34x736-4 //
+kṛṣṇo 'pi madhuraktākṣo gopīnāṃ harṣavardhanaḥ | 63.34\*736:4 ||
 
-papau tāsāṃ mukhaṃ viṣṇur ghūrṇayan netraṣaṭpadam || 63.34x736-5 ||
+papau tāsāṃ mukhaṃ viṣṇur ghūrṇayan netraṣaṭpadam || 63.34\*736:5 ||
 
-aparāṃ vāsasī gṛhya cucumbe gopakanyakām | // 63.34x736-6 //
+aparāṃ vāsasī gṛhya cucumbe gopakanyakām | 63.34\*736:6 ||
 
-āliliṅge 'tha kāṃcit tu kṛṣṇo madavilocanaḥ || 63.34x736-7 ||
+āliliṅge 'tha kāṃcit tu kṛṣṇo madavilocanaḥ || 63.34\*736:7 ||
 
-anyayā saha govindaḥ śete līlāvidhānavit | // 63.34x736-8 //
+anyayā saha govindaḥ śete līlāvidhānavit | 63.34\*736:8 ||
 
-anyasyā vāsasī gṛhya dṛṣṭvā cāru papau mukham | // 63.34x736-9 //
+anyasyā vāsasī gṛhya dṛṣṭvā cāru papau mukham | 63.34\*736:9 ||
 
-anyāṃ lilekha govindo nakhaiḥ śātaiś ca keśavaḥ || 63.34x736-10 ||
+anyāṃ lilekha govindo nakhaiḥ śātaiś ca keśavaḥ || 63.34\*736:10 ||
 
-anyāṃ ca keśe saṃgṛhya mukham unnamya līlayā | // 63.34x736-11 //
+anyāṃ ca keśe saṃgṛhya mukham unnamya līlayā | 63.34\*736:11 ||
 
-āliliṅge 'tha govindo gopaveṣatiraskṛtaḥ || 63.34x736-12 ||
+āliliṅge 'tha govindo gopaveṣatiraskṛtaḥ || 63.34\*736:12 ||
 
-ekāṃ saṃgṛhya saṃtyajya kāṃcid anyām avāsṛjat | // 63.34x736-13 //
+ekāṃ saṃgṛhya saṃtyajya kāṃcid anyām avāsṛjat | 63.34\*736:13 ||
 
-paśyantyā ramayām āsa kāṃcid anyām arīramat || 63.34x736-14 ||
+paśyantyā ramayām āsa kāṃcid anyām arīramat || 63.34\*736:14 ||
 
-āhūya kāṃcid deveśaḥ kāṃcid anyām arīramat | // 63.34x736-15 //
+āhūya kāṃcid deveśaḥ kāṃcid anyām arīramat | 63.34\*736:15 ||
 
-tāṃ punaḥ sahasā gṛhya tatsamakṣam arīramat || 63.34x736-16 ||
+tāṃ punaḥ sahasā gṛhya tatsamakṣam arīramat || 63.34\*736:16 ||
 
-tāś ca gopyaḥ svabhartṛṃś ca saṃtyajya harim eva ha | // 63.34x736-17 //
+tāś ca gopyaḥ svabhartṛṃś ca saṃtyajya harim eva ha | 63.34\*736:17 ||
 
-ayam eva hi no jyeṣṭhaḥ śreṣṭhaś ceti varāṅganāḥ | // 63.34x736-18 //
+ayam eva hi no jyeṣṭhaḥ śreṣṭhaś ceti varāṅganāḥ | 63.34\*736:18 ||
 
-kṛṣṇe ca devadeveśe paraṃ bhāvaṃ samāyayuḥ | // 63.34x736-19 //
+kṛṣṇe ca devadeveśe paraṃ bhāvaṃ samāyayuḥ | 63.34\*736:19 ||
 
 evaṃ sa kṛṣṇo gopīnāṃ cakravālair alaṃkṛtaḥ  
 śāradīṣu sacandrāsu niśāsu mumude sukhī // 63.35 //
@@ -13934,11 +13934,11 @@ bhajamānaś ca capalo gṛṣṭīḥ saṃpracacāra ha // 64.8 //
 śṛṅgapraharaṇo raudraḥ praharan goṣu durmadaḥ  
 goṣṭheṣu na ratiṃ lebhe vinā yuddhaṃ sa govṛṣaḥ //[^842] 64.9 //
 
-kasyacit tv atha kālasya sa vṛṣaḥ keśavāgrataḥ | // 64.9x737-1 //
+kasyacit tv atha kālasya sa vṛṣaḥ keśavāgrataḥ | 64.9\*737:1 ||
 
-ājagāma balodragro vaivasvatavaśe sthitaḥ |[^843] // 64.9x737-2 //
+ājagāma balodragro vaivasvatavaśe sthitaḥ |[^843] 64.9\*737:2 ||
 
-sa tatra gās tu prasabhaṃ bādhamāno madotkaṭaḥ | // 64.9x738 //
+sa tatra gās tu prasabhaṃ bādhamāno madotkaṭaḥ | 64.9\*738 ||
 
 etasminn eva kāle tu gavāḥ kṛṣṇasamīpagāḥ  
 trāsayāmāsa duṣṭātmā vaivasvata pathe sthitaḥ // 64.10 //
@@ -13946,7 +13946,7 @@ trāsayāmāsa duṣṭātmā vaivasvata pathe sthitaḥ // 64.10 //
 sendrāśanir ivāmbhodo nardamāno mahāvṛṣaḥ  
 cakāra nirvṛṣaṃ goṣṭhaṃ nirvatsaśiśupuṃgavam //[^844] 64.11 //
 
-tam ārād abhidhāvantaṃ nardamānaṃ mahāvṛṣam | // 64.11x739 //
+tam ārād abhidhāvantaṃ nardamānaṃ mahāvṛṣam | 64.11\*739 ||
 
 tālaśabdena taṃ kṛṣṇaḥ siṃhanādaiś ca mohayan  
 abhyadhāvata govindo daityaṃ vṛṣabharūpiṇam // 64.12 //
@@ -14030,7 +14030,7 @@ nyāyavṛttāntakuśalās trivargasya pravartakāḥ // 65.12 //
 kartavyānāṃ ca kartāro lokasya vibudhopamāḥ  
 parvatā iva niṣkampā vṛtte mahati tasthuṣaḥ //[^846] 65.13 //
 
-tasthivāṃso mahāvṛtte niṣkampā iva parvatāḥ | // 65.13x740 //
+tasthivāṃso mahāvṛtte niṣkampā iva parvatāḥ | 65.13\*740 ||
 
 adambhavṛttayaḥ sarve gurukarmasu codyatāḥ  
 rājamantradharāḥ sarve sarve dhanuṣi pāragāḥ // 65.14 //
@@ -14071,13 +14071,13 @@ atidevair amānuṣyaiḥ karmabhiḥ so 'numīyate // 65.25 //
 pūtanā śakunī bālye śiśunā stanapāyinā  
 stanapānepsunā pītā prāṇaiḥ saha durāsadā //[^847] 65.26 //
 
-tathaiva tena bālena pādāṅguṣṭhena līlayā | // 65.26x741-1 //
+tathaiva tena bālena pādāṅguṣṭhena līlayā | 65.26\*741:1 ||
 
-śayane vai śayānena śakaṭaṃ parivartitam || 65.26x741-2 ||
+śayane vai śayānena śakaṭaṃ parivartitam || 65.26\*741:2 ||
 
-tathā bālena balinā ane jātau bṛhattarau | // 65.26x741-3 //
+tathā bālena balinā ane jātau bṛhattarau | 65.26\*741:3 ||
 
-samūlaviṭapau bhagnau sahajau yamalārjunau | // 65.26x741-4 //
+samūlaviṭapau bhagnau sahajau yamalārjunau | 65.26\*741:4 ||
 
 yamunāyāṃ hrade nāgaḥ kāliyo damitas tathā  
 rasātalacaro nītaḥ kṣaṇenādarśanaṃ hradāt  
@@ -14110,21 +14110,21 @@ kva ca devaprabhāvena krīḍitavyaṃ vraje mama // 65.34 //
 aho nīcena vapuṣā cchādayitvātmano vapuḥ  
 ko 'py eṣa ramate devaḥ śmaśānastha ivānalaḥ //[^850] 65.35 //
 
-aho yādavaśreṣṭhā vai kathayantu samāhitāḥ |[^851] // 65.35x744 //
+aho yādavaśreṣṭhā vai kathayantu samāhitāḥ |[^851] 65.35\*744 ||
 
-idam apy aparaṃ manye śrotavyaṃ yadupuṃgavāḥ | // 65.35x745-1 //
+idam apy aparaṃ manye śrotavyaṃ yadupuṃgavāḥ | 65.35\*745:1 ||
 
-yathā mama tathā yūyaṃ jānītha sakalaṃ vacaḥ | // 65.35x745-2 //
+yathā mama tathā yūyaṃ jānītha sakalaṃ vacaḥ | 65.35\*745:2 ||
 
 śrūyate hi purā viṣṇuḥ surāṇāṃ kāraṇāntare  
 vāmanena tu rūpeṇa jahāra pṛthivīm imām //[^852] 65.36 //
 
-devarājāya tu tadā dattavān kila keśavaḥ | // 65.36x746 //
+devarājāya tu tadā dattavān kila keśavaḥ | 65.36\*746 ||
 
 kṛtvā kesariṇo rūpaṃ viṣṇunā prabhaviṣṇunā  
 hato hiraṇyakaśipur dānavānāṃ pitāmahaḥ //[^853] 65.37 //
 
-hatvā tu dānavaṃ saṃkhye rājānaṃ kṛtavān hariḥ | // 65.37x747 //
+hatvā tu dānavaṃ saṃkhye rājānaṃ kṛtavān hariḥ | 65.37\*747 ||
 
 acintyaṃ rūpam āsthāya śvetaśailasya mūrdhani  
 bhavena cyāvitā daityāḥ purā tat tripuraṃ ghnatā // 65.38 //
@@ -14135,7 +14135,7 @@ praviśya cāsurīṃ māyām anāvṛṣṭiṃ cakāra ha // 65.39 //
 anantaḥ śāśvato devaḥ sahasravadano 'vyayaḥ  
 vārāhaṃ rūpam āsthāya ujjahārārṇavān mahīm //[^854] 65.40 //
 
-sabhūdharavanām urvīṃ śakrāya pradadau hariḥ | // 65.40x748 //
+sabhūdharavanām urvīṃ śakrāya pradadau hariḥ | 65.40\*748 ||
 
 amṛte nirmite pūrvaṃ viṣṇuḥ strīrūpam āsthitaḥ  
 surāṇām asurāṇāṃ ca yuddhaṃ cakre sudāruṇam // 65.41 //
@@ -14143,20 +14143,20 @@ surāṇām asurāṇāṃ ca yuddhaṃ cakre sudāruṇam // 65.41 //
 amṛtārthe purā cāpi devadaityasamāgame  
 dadhāra mandaraṃ viṣṇur akūpāra iti śrutiḥ //[^855] 65.42 //
 
-vapur vāmanam āsthāya nindanīyaṃ purā vapuḥ | // 65.42x749-1 //
+vapur vāmanam āsthāya nindanīyaṃ purā vapuḥ | 65.42\*749:1 ||
 
-tribhiḥ kramais tu trīlokāñ jahāra tridivālayam | // 65.42x749-2 //
+tribhiḥ kramais tu trīlokāñ jahāra tridivālayam | 65.42\*749:2 ||
 
 caturdhā tejaso bhāgaṃ kṛtvā dāśarathe gṛhe  
 sa eva rāmasaṃjño vai rāvaṇaṃ vyaśasat tadā //[^856] 65.43 //
 
-sa eva bhagavān viṣṇur bhūtvā bhārgavanandanaḥ | // 65.43x750-1 //
+sa eva bhagavān viṣṇur bhūtvā bhārgavanandanaḥ | 65.43\*750:1 ||
 
-paraśvadhane śātena jaghāna kṛtavīryajam || 65.43x750-2 ||
+paraśvadhane śātena jaghāna kṛtavīryajam || 65.43\*750:2 ||
 
-triḥsaptakṛtvaḥ pṛthivīṃ hatvā kṣatriyapuṃgavān | // 65.43x750-3 //
+triḥsaptakṛtvaḥ pṛthivīṃ hatvā kṣatriyapuṃgavān | 65.43\*750:3 ||
 
-hayamedhe tadā yajñe kāśyapāya dadau kila | // 65.43x750-4 //
+hayamedhe tadā yajñe kāśyapāya dadau kila | 65.43\*750:4 ||
 
 evam eṣa nikṛtyā vai tattadrūpam upāgataḥ  
 sādhayaty ātmanaḥ kāryaṃ surāṇām arthasiddhaye // 65.44 //
@@ -14225,7 +14225,7 @@ yaḥ kṛtaghno 'nubandhena prītiṃ vahati dāruṇām // 65.64 //
 narakādhyuṣitaḥ panthā gantavyas tena dāruṇaḥ  
 apāpe pāpahṛdayo yaḥ pāpam anutiṣṭhati //[^857] 65.65 //
 
-sa yāti narakaṃ ghoraṃ punarāvṛttidurlabham | // 65.65x751 //
+sa yāti narakaṃ ghoraṃ punarāvṛttidurlabham | 65.65\*751 ||
 
 ahaṃ vā svajanaḥ ślāghyaḥ sa vā ślāghyataraḥ sutaḥ  
 niyamair guruvṛttena tvayā bāndhavakāmyayā // 65.66 //
@@ -14249,7 +14249,7 @@ vasudeva vṛthāvṛddha yan mayā tvaṃ puraskṛtaḥ // 65.70 //
 śvetena śirasā vṛddho naiva varṣaśatī bhavet  
 yasya buddhiḥ pariṇatā sa vai vṛddhatamo nṛṇām //[^859] 65.71 //
 
-na tena vṛddho bhavati yenāsya palitaṃ śiraḥ | // 65.71x753 //
+na tena vṛddho bhavati yenāsya palitaṃ śiraḥ | 65.71\*753 ||
 
 tvaṃ tu karkaśaśīlaś ca buddhyā ca na bahuśrutaḥ  
 kevalaṃ vayasā vṛddho yathā śaradi toyadaḥ // 65.72 //
@@ -14284,13 +14284,13 @@ aviśvāsyaṃ kṛtaṃ karma vācyāś ca yadavaḥ kṛtāḥ // 65.81 //
 aśāmyaṃ vairam utpannaṃ mama kṛṣṇasya cobhayoḥ  
 śāntim ekatare śāntiṃ gate yāsyanti yādavāḥ //[^860] 65.82 //
 
-tiṣṭha vā gaccha vā mūḍha yatheṣṭaṃ mama pārśvataḥ || 65.82x754-1 ||
+tiṣṭha vā gaccha vā mūḍha yatheṣṭaṃ mama pārśvataḥ || 65.82\*754:1 ||
 
-hantuṃ svajanam udvṛttaṃ so 'yaṃ yadukulodvahaḥ | // 65.82x754-2 //
+hantuṃ svajanam udvṛttaṃ so 'yaṃ yadukulodvahaḥ | 65.82\*754:2 ||
 
-mā bhūd ayaṃ parīvādo loke yādavasattamāḥ | // 65.82x754-3 //
+mā bhūd ayaṃ parīvādo loke yādavasattamāḥ | 65.82\*754:3 ||
 
-anyathā vadhayogyo 'si nātra kāryā vicāraṇā | // 65.82x754-4 //
+anyathā vadhayogyo 'si nātra kāryā vicāraṇā | 65.82\*754:4 ||
 
 gacchatv ayaṃ dānapatiḥ kṣipram ānayituṃ vrajāt  
 nandagopaṃ ca gopāṃś ca karadān mama śāsanāt // 65.83 //
@@ -14334,9 +14334,9 @@ madhureṇaiva tau mandau svayam evānayāśu vai // 65.95 //
 akrūra kuru me prītim etāṃ paramadurlabhām  
 yadi vā nopajapto 'si vasudevena suvrata //[^861] 65.96 //
 
-tathā kartavyam etad dhi yathā tāv āgamiṣyataḥ |[^862] // 65.96x755 //
+tathā kartavyam etad dhi yathā tāv āgamiṣyataḥ |[^862] 65.96\*755 ||
 
-ity uktvā virarāmaiva kaṃsaḥ sa madhureśvaraḥ | // 65.96x756 //
+ity uktvā virarāmaiva kaṃsaḥ sa madhureśvaraḥ | 65.96\*756 ||
 
 evam ākruṣyamānas tu vasudevo vasūpamaḥ  
 sāgarākāram ātmānaṃ niṣprakampam adhārayat // 65.97 //
@@ -14350,29 +14350,29 @@ dhig dhig ity asakṛt te vai śanair ūcur avāṅmukhāḥ // 65.99 //
 akrūras tu mahātejā jānan divyena cakṣuṣā  
 jalam dṛṣṭveva tṛṣitaḥ preṣitaḥ prītimān abhūt //[^863] 65.100 //
 
-paśyāmi devadeveśaṃ śaṅkhacakragadādharam | // 65.100x757-1 //
+paśyāmi devadeveśaṃ śaṅkhacakragadādharam | 65.100\*757:1 ||
 
-yogināṃ yogagamyaṃ tam īśvaraṃ sakaleśvaram || 65.100x757-2 ||
+yogināṃ yogagamyaṃ tam īśvaraṃ sakaleśvaram || 65.100\*757:2 ||
 
-paśyāmi bālaṃ govindaṃ gopaveṣavibhūṣitam | // 65.100x757-3 //
+paśyāmi bālaṃ govindaṃ gopaveṣavibhūṣitam | 65.100\*757:3 ||
 
-saṃkarṣaṇasahāyaṃ taṃ padmapatranibhekṣaṇam || 65.100x757-4 ||
+saṃkarṣaṇasahāyaṃ taṃ padmapatranibhekṣaṇam || 65.100\*757:4 ||
 
-adya me saphalaṃ janma dṛṣṭo yena mayā hariḥ || 65.100x757-5 ||
+adya me saphalaṃ janma dṛṣṭo yena mayā hariḥ || 65.100\*757:5 ||
 
-mayūrāṅgadacitrāṅgaṃ tumbavīṇāvimiśritam | // 65.100x757-6 //
+mayūrāṅgadacitrāṅgaṃ tumbavīṇāvimiśritam | 65.100\*757:6 ||
 
-drakṣyāmi lokanāthaṃ taṃ gopīstanavilālasam || 65.100x757-7 ||
+drakṣyāmi lokanāthaṃ taṃ gopīstanavilālasam || 65.100\*757:7 ||
 
-yadi māṃ cakṣuṣā samyak prītiyuktena paśyati | // 65.100x757-8 //
+yadi māṃ cakṣuṣā samyak prītiyuktena paśyati | 65.100\*757:8 ||
 
-tadānīṃ saphalaṃ janma mama taṃ paśyato harim || 65.100x757-9 ||
+tadānīṃ saphalaṃ janma mama taṃ paśyato harim || 65.100\*757:9 ||
 
-yaṃ dṛṣṭvā munayaḥ sarve viramante tapobalāt | // 65.100x757-10 //
+yaṃ dṛṣṭvā munayaḥ sarve viramante tapobalāt | 65.100\*757:10 ||
 
-sa māṃ vakṣyati kiṃcit tu vacanaṃ vāgvidāṃ varaḥ || 65.100x757-11 ||
+sa māṃ vakṣyati kiṃcit tu vacanaṃ vāgvidāṃ varaḥ || 65.100\*757:11 ||
 
-evaṃ vicintya manasā gantuṃ śīghrataro 'bhavat | // 65.100x757-12 //
+evaṃ vicintya manasā gantuṃ śīghrataro 'bhavat | 65.100\*757:12 ||
 
 tasminn eva muhūrte tu mathurāyāḥ sa niryayau  
 prītimān puṇḍarīkākṣaṃ draṣṭuṃ dānapatiḥ svayam // 65.101 //
@@ -14430,7 +14430,7 @@ dāruṇe 'pi pitā putre naiva dāruṇatāṃ vrajet[^865]
 dāruṇo 'pi pituḥ putraḥ kaḥ putre dāruṇaḥ pitā |  
 putrārthe hy āpadaḥ kaṣṭāḥ pitaraḥ prāpnuvanti hi //[^866] 66.16 //
 
-putrās te hy āpadaḥ kaṣṭāt pitaraṃ tārayanti tu | // 66.16x759 //
+putrās te hy āpadaḥ kaṣṭāt pitaraṃ tārayanti tu | 66.16\*759 ||
 
 chādito vasudevena yadi putraḥ śiśus tadā  
 manyase yady akartavyaṃ pṛcchasva pitaraṃ svakam // 66.17 //
@@ -14444,11 +14444,11 @@ kimartham ugrasenena śiśus tvaṃ na vināśitaḥ // 66.19 //
 pun nāmno narakāt putro yasmāt trātā pitṝn sadā  
 tasmād bruvanti putreti putraṃ dharmavido janāḥ //[^867] 66.20 //
 
-pitrā putras tu goptaś cet ko doṣo vada sāṃpratam | // 66.20x760-1 //
+pitrā putras tu goptaś cet ko doṣo vada sāṃpratam | 66.20\*760:1 ||
 
-rakṣitas tava pitrāsi kimarthaṃ vada bāliśa || 66.20x760-2 ||
+rakṣitas tava pitrāsi kimarthaṃ vada bāliśa || 66.20\*760:2 ||
 
-anena tava vākyena śatravo yādavāḥ kṛtāḥ | // 66.20x760-3 //
+anena tava vākyena śatravo yādavāḥ kṛtāḥ | 66.20\*760:3 ||
 
 jātyā hi yādavaḥ kṛṣṇaḥ sa ca saṃkarṣaṇo yuvā  
 tvaṃ cāpi vidhṛtas tābhyāṃ jātavaireṇa cetasā // 66.21 //
@@ -14469,13 +14469,13 @@ puryā vaidhavyaśaṃsīni kāraṇair anumīmahe // 66.24 //
 eṣa ghoro grahaḥ svātīm ullikhan khe gabhastibhiḥ  
 vakram aṅgārakaś cakre vyāharanti kharaṃ dvijāḥ //[^869] 66.25 //
 
-budhena paścimā saṃdhyā vyāptā ghoreṇa tejasā | // 66.25x762-1 //
+budhena paścimā saṃdhyā vyāptā ghoreṇa tejasā | 66.25\*762:1 ||
 
-vaiśvānarapathe śukro hy aticāraṃ cacāra ha || 66.25x762-2 ||
+vaiśvānarapathe śukro hy aticāraṃ cacāra ha || 66.25\*762:2 ||
 
-ketunā dhūmaketos tu nakṣatrāṇi trayodaśa | // 66.25x762-3 //
+ketunā dhūmaketos tu nakṣatrāṇi trayodaśa | 66.25\*762:3 ||
 
-bharaṇyādīni bhinnāni nānuyanti niśākaram | // 66.25x762-4 //
+bharaṇyādīni bhinnāni nānuyanti niśākaram | 66.25\*762:4 ||
 
 śivā śmaśānān niṣkramya niḥśvāsāṅgāravarṣiṇī  
 ubhe saṃdhye purīṃ ghorā paryeti bahu vāśatī // 66.26 //
@@ -14507,19 +14507,19 @@ ahitaṃ svasya vaṃśasya na tvāṃ vayam upāsmahe // 66.34 //
 sa hi dānapatir dhanyo yo drakṣyati vanegatam  
 puṇḍarīkapalāśākṣaṃ kṛṣṇam akliṣṭakāriṇam //[^870] 66.35 //
 
-bālaṃ cābālasadvṛttam īśvaraṃ sakaleśvaram | // 66.35x763-1 //
+bālaṃ cābālasadvṛttam īśvaraṃ sakaleśvaram | 66.35\*763:1 ||
 
-yogidhyeyaṃ sadādṛśyaṃ santaṃ sadasadātmakam || 66.35x763-2 ||
+yogidhyeyaṃ sadādṛśyaṃ santaṃ sadasadātmakam || 66.35\*763:2 ||
 
-yo hi drakṣyati taṃ kṛṣṇaṃ tasmai bhūyo namo namaḥ || 66.35x763-3 ||
+yo hi drakṣyati taṃ kṛṣṇaṃ tasmai bhūyo namo namaḥ || 66.35\*763:3 ||
 
-ādyānām ādyam ādiṃ ca sakalaṃ niṣkalaṃ hariṃ | // 66.35x763-4 //
+ādyānām ādyam ādiṃ ca sakalaṃ niṣkalaṃ hariṃ | 66.35\*763:4 ||
 
-yo hi drakṣyati taṃ devaṃ tasmai bhūyo namo namaḥ || 66.35x763-5 ||
+yo hi drakṣyati taṃ devaṃ tasmai bhūyo namo namaḥ || 66.35\*763:5 ||
 
-vayam eva nirānandās vayā guptā yataḥ sadā | // 66.35x763-6 //
+vayam eva nirānandās vayā guptā yataḥ sadā | 66.35\*763:6 ||
 
-yeṣāṃ tvam īśvaro 'dhanyas teṣāṃ śāntiḥ kuto ratiḥ | // 66.35x763-7 //
+yeṣāṃ tvam īśvaro 'dhanyas teṣāṃ śāntiḥ kuto ratiḥ | 66.35\*763:7 ||
 
 chinnamūlo hy ayaṃ vaṃśo yadūnāṃ tvatkṛte kṛtaḥ  
 kṛṣṇo jñātīn samānāyya sa saṃdhānaṃ kariṣyati // 66.36 //
@@ -14530,7 +14530,7 @@ kālasaṃpakvavijñāno brūhi tvaṃ yad yad icchasi // 66.37 //
 mahyaṃ tu rocate kaṃsa vasudevasahāyavān  
 gaccha kṛṣṇasya nilayaṃ prītis te tena rocatām //[^871] 66.38 //
 
-anyathā tu gatiḥ kaṃsa tava nāstīti niścayaḥ | // 66.38x764 //
+anyathā tu gatiḥ kaṃsa tava nāstīti niścayaḥ | 66.38\*764 ||
 
 andhakasya vacaḥ śrutvā kaṃsaḥ saṃraktalocanaḥ  
 kiṃcid apy abruvan krodhād viveśa svaṃ niveśanam // 66.39 //
@@ -14596,9 +14596,9 @@ pratyujjagāma govindas toyadaḥ śaśinaṃ yathā // 67.17 //
 keśinas tu tam abhyāśe dṛṣṭvā kṛṣṇam avasthitam  
 manuṣyabuddhayo gopāḥ kṛṣṇam ūcur hitauṣiṇaḥ //[^873] 67.18 //
 
-kṛṣṇa kṛṣṇa mahābāho jñātīnāṃ nandivardhana | // 67.18x765-1 //
+kṛṣṇa kṛṣṇa mahābāho jñātīnāṃ nandivardhana | 67.18\*765:1 ||
 
-jagatām abhayado 'si tvaṃ trāyasvāsmān viśeṣataḥ | // 67.18x765-2 //
+jagatām abhayado 'si tvaṃ trāyasvāsmān viśeṣataḥ | 67.18\*765:2 ||
 
 kṛṣṇa tāta na khalv eṣa sahasā te hayādhamaḥ  
 upasarpyo bhavān bālaḥ pāpaś caiṣa durāsadaḥ // 67.19 //
@@ -14671,33 +14671,33 @@ tasya kṛṣṇabhujoddhūtāḥ keśino daśanā mukhāt[^876]
 keśino vaktranirdhūtā vividhā daśanā bhuvi |  
 petuḥ śaradi nistoyāḥ sitābhrāvayavā iva //[^877] 67.40 //
 
-sa tu keśī bhṛśaṃ śrāntaḥ kṛṣṇenākliṣṭakarmaṇā | // 67.40x769-1 //
+sa tu keśī bhṛśaṃ śrāntaḥ kṛṣṇenākliṣṭakarmaṇā | 67.40\*769:1 ||
 
-svabhujaṃ svāyataṃ kṛtvā pāṭito balavat tadā || 67.40x769-2 ||
+svabhujaṃ svāyataṃ kṛtvā pāṭito balavat tadā || 67.40\*769:2 ||
 
-sa pāṭito bhujenājau kṛṣṇena vikṛtānanaḥ | // 67.40x769-3 //
+sa pāṭito bhujenājau kṛṣṇena vikṛtānanaḥ | 67.40\*769:3 ||
 
-keśī nadan mahānādaṃ dānavo vyathitas tadā || 67.40x769-4 ||
+keśī nadan mahānādaṃ dānavo vyathitas tadā || 67.40\*769:4 ||
 
-vighūrṇamānaḥ srastāṅgo mukhād rudhiram udvaman | // 67.40x769-5 //
+vighūrṇamānaḥ srastāṅgo mukhād rudhiram udvaman | 67.40\*769:5 ||
 
-bhṛśaṃ vyaṅgīkṛtavapur nikṛttārdha ivācalaḥ || 67.40x769-6 ||
+bhṛśaṃ vyaṅgīkṛtavapur nikṛttārdha ivācalaḥ || 67.40\*769:6 ||
 
-vyāditāsyo mahāraudraḥ so 'suraḥ kṛṣṇabāhunā | // 67.40x769-7 //
+vyāditāsyo mahāraudraḥ so 'suraḥ kṛṣṇabāhunā | 67.40\*769:7 ||
 
-nipapāta yathā kṛtto nāgo hi dvidalīkṛtaḥ |[^878] // 67.40x769-8 //
+nipapāta yathā kṛtto nāgo hi dvidalīkṛtaḥ |[^878] 67.40\*769:8 ||
 
-sa papātāśu vegena bhujāyāmena pāṭitaḥ | // 67.40x769A //
+sa papātāśu vegena bhujāyāmena pāṭitaḥ | 67.40\*769A ||
 
 bāhunā kṛttadehasya keśino rūpam ābabhau  
 paśor iva mahāghoraṃ nihatasya pinākinā //[^879] 67.41 //
 
-droṇībhyāṃ māṃsapūrṇābhyāṃ pinākibhavane yathā | // 67.41x770 //
+droṇībhyāṃ māṃsapūrṇābhyāṃ pinākibhavane yathā | 67.41\*770 ||
 
 dvipādapṛṣṭhapucchārdhe sravaṇaikākṣināsike  
 keśinas te dvidhā bhūte dve ardhe rejatuḥ kṣitau //[^880] 67.42 //
 
-vajreṇa vinikṛttārdhau parvatāv iva bhūtale | // 67.42x771 //
+vajreṇa vinikṛttārdhau parvatāv iva bhūtale | 67.42\*771 ||
 
 keśidantakṣataś cāpi kṛṣṇasya śuśubhe bhujaḥ  
 vṛddhas tāla ivāraṇye gajendradaśanāṅkitaḥ // 67.43 //
@@ -14726,26 +14726,26 @@ nṛlokaṃ nirnaraṃ kṛtvā cartukāmo yathāsukham // 67.50 //
 naitasya pramukhe sthātuṃ kaścic chakto jijīviṣuḥ  
 api devasamūheṣu kiṃ punaḥ pṛthivītale //[^881] 67.51 //
 
-evaṃ te tuṣṭuvur gopāḥ kṛṣṇaṃ kamalalocanam | // 67.51x772 //
+evaṃ te tuṣṭuvur gopāḥ kṛṣṇaṃ kamalalocanam | 67.51\*772 ||
 
 athāhāntarhito vipro nāradaḥ khagamo muniḥ  
 prīto 'smi viṣṇo deveśa kṛṣṇa kṛṣṇeti cāsakṛt //[^882] 67.52 //
 
-namas tubhyaṃ jagannātha devadeva janārdana | // 67.52x773-1 //
+namas tubhyaṃ jagannātha devadeva janārdana | 67.52\*773:1 ||
 
-namas tubhyaṃ namas tubhyaṃ śaṅkhacakragadādhara || 67.52x773-2 ||
+namas tubhyaṃ namas tubhyaṃ śaṅkhacakragadādhara || 67.52\*773:2 ||
 
-namas te jñānarūpāya keśavāya ca cakriṇe | // 67.52x773-3 //
+namas te jñānarūpāya keśavāya ca cakriṇe | 67.52\*773:3 ||
 
-nama ādyāya bījāya nirguṇāya guṇātmane || 67.52x773-4 ||
+nama ādyāya bījāya nirguṇāya guṇātmane || 67.52\*773:4 ||
 
-namaḥ sahasraśirase tvāṃ nato 'smi janārdana | // 67.52x773-5 //
+namaḥ sahasraśirase tvāṃ nato 'smi janārdana | 67.52\*773:5 ||
 
-namāmi lokanāthaṃ tvāṃ namas te devarūpiṇe || 67.52x773-6 ||
+namāmi lokanāthaṃ tvāṃ namas te devarūpiṇe || 67.52\*773:6 ||
 
-namas te 'stu hṛṣīkeśa pāhi naḥ sarvato hare | // 67.52x773-7 //
+namas te 'stu hṛṣīkeśa pāhi naḥ sarvato hare | 67.52\*773:7 ||
 
-iti stutvā jagannāthaṃ punar evābravīd vacaḥ | // 67.52x773-8 //
+iti stutvā jagannāthaṃ punar evābravīd vacaḥ | 67.52\*773:8 ||
 
 yad idaṃ duṣkaraṃ karma kṛtaṃ keśijighāṃsayā  
 tvayy eva kevalaṃ yuktam tridive tryambake 'pi vā // 67.53 //
@@ -14792,15 +14792,15 @@ devatānāṃ divisthānāṃ jagataś ca jagatpate // 67.66 //
 dṛṣṭaṃ me bhavataḥ karma dṛṣṭaś cāsi mayā prabho  
 kaṃse bhūyaḥ sameṣyāmi śāsite sādhayāmy aham //[^883] 67.67 //
 
-bahunāpi kim uktena pāhi viprān yathāsukham | // 67.67x774-1 //
+bahunāpi kim uktena pāhi viprān yathāsukham | 67.67\*774:1 ||
 
-jānāmi tvāṃ mahābāho devānām api daivatam | // 67.67x774-2 //
+jānāmi tvāṃ mahābāho devānām api daivatam | 67.67\*774:2 ||
 
 [^884]
 
 vaiśaṃpāyana uvāca
 
-evam uktvā tu sa tadā nāradaḥ khaṃ jagāma ha | // 67.68x775 //
+evam uktvā tu sa tadā nāradaḥ khaṃ jagāma ha | 67.68\*775 ||
 
 nāradasya vacaḥ śrutvā devasaṃgītayoginaḥ[^885]  
 tatheti sa samābhāṣya punar gopān samāsadat |  
@@ -14852,32 +14852,32 @@ vayobhir vāsaśubhatām bandhubhiś ca samāgamam
 praviśann eva papraccha sāṃnidhyaṃ keśavasya saḥ  
 rauhiṇeyasya cākrūro nandagopasya cāsakṛt //[^887] 68.14 //
 
-padāni tasyākhilalokapāla+ | // 68.14x777-1 //
+padāni tasyākhilalokapāla+ | 68.14\*777:1 ||
 
-kirīṭajuṣṭāmalapādareṇoḥ | // 68.14x777-2 //
+kirīṭajuṣṭāmalapādareṇoḥ | 68.14\*777:2 ||
 
-dadarśa goṣṭhe kṣitikautukāni | // 68.14x777-3 //
+dadarśa goṣṭhe kṣitikautukāni | 68.14\*777:3 ||
 
-vilakṣitāny abjayavāṅkuśādyaiḥ || 68.14x777-4 ||
+vilakṣitāny abjayavāṅkuśādyaiḥ || 68.14\*777:4 ||
 
-taddarśanāhlādavivṛddhasaṃbhramaḥ | // 68.14x777-5 //
+taddarśanāhlādavivṛddhasaṃbhramaḥ | 68.14\*777:5 ||
 
-premṇordhvaromāśrukalākulekṣaṇaḥ | // 68.14x777-6 //
+premṇordhvaromāśrukalākulekṣaṇaḥ | 68.14\*777:6 ||
 
-rathād avaskandya sa teṣv aceṣṭata | // 68.14x777-7 //
+rathād avaskandya sa teṣv aceṣṭata | 68.14\*777:7 ||
 
-prabhor amūny aṅghrirajāṃsy aho iti || 68.14x777-8 ||
+prabhor amūny aṅghrirajāṃsy aho iti || 68.14\*777:8 ||
 
-dehabhṛtām iyān artho hitvā dambhaṃ bhiyaṃ śucam | // 68.14x777-9 //
+dehabhṛtām iyān artho hitvā dambhaṃ bhiyaṃ śucam | 68.14\*777:9 ||
 
-saṃdeśād yo harer liṅga+ +darśanaśravaṇādibhiḥ |[^888] // 68.14x777-10 //
+saṃdeśād yo harer liṅga+ +darśanaśravaṇādibhiḥ |[^888] 68.14\*777:10 ||
 
-tato nivedito gopair idaṃ tad iti yādavaḥ | // 68.14x778 //
+tato nivedito gopair idaṃ tad iti yādavaḥ | 68.14\*778 ||
 
 sa nandagopasya gṛhaṃ vāsāya vasudopamaḥ  
 avaruhya tato yānāt praviveśa mahābalaḥ //[^889] 68.15 //
 
-harṣapūrṇena vaktreṇa sāśrunetreṇa caiva hi | // 68.15x779 //
+harṣapūrṇena vaktreṇa sāśrunetreṇa caiva hi | 68.15\*779 ||
 
 praviśann eva ca dvāri dadarśādohane gavām  
 vatsamadhye sthitaṃ kṛṣṇaṃ savatsam iva govṛṣam // 68.16 //
@@ -14947,16 +14947,16 @@ tathā hy asyotthitā buddhir mānuṣyam upasevitum // 68.35 //
 ahaṃ tv asyādya vasatiṃ pūjayiṣye yathāvidhi  
 viṣṇutvaṃ manasā caiva pūjayiṣyāmi mantravat //[^891] 68.36 //
 
-viṣṇuṃ tvāṃ pūjayiṣyāmi manasā caiva mantravān | // 68.36x781 //
+viṣṇuṃ tvāṃ pūjayiṣyāmi manasā caiva mantravān | 68.36\*781 ||
 
 yac ca jātiparijñānaṃ prādurbhāvaś ca vai nṛṣu  
 amānuṣaṃ vedmi cainaṃ ye cānye divyacakṣuṣaḥ //[^892] 68.37 //
 
-stoṣye devaṃ jagannāthaṃ vārāhaṃ vāmanaṃ harim | // 68.37x782-1 //
+stoṣye devaṃ jagannāthaṃ vārāhaṃ vāmanaṃ harim | 68.37\*782:1 ||
 
-namāmi puṇḍarīkākṣaṃ naranārāyaṇākṛtim | // 68.37x782-2 //
+namāmi puṇḍarīkākṣaṃ naranārāyaṇākṛtim | 68.37\*782:2 ||
 
-namāmi vāmanaṃ viṣṇuṃ trailokyākrāntapauruṣam | // 68.37x782-3 //
+namāmi vāmanaṃ viṣṇuṃ trailokyākrāntapauruṣam | 68.37\*782:3 ||
 
 so 'haṃ kṛṣṇena vai rātrau saṃmantrya viditātmanā  
 sahānena gamiṣyāmi savrajo yadi maṃsyate // 68.38 //
@@ -14977,7 +14977,7 @@ kṛṣṇaṃ caivābravīt prīto rauhiṇeyena saṃgatam
 yāsyanti ca vrajāḥ sarve sagokulaparigrahāḥ  
 kaṃsājñayā samucitaṃ karam ādāya vārṣikam //[^894] 69.3 //
 
-vayaṃ caiva pragantāro ratham āsthāya saṃgatāḥ | // 69.3x783 //
+vayaṃ caiva pragantāro ratham āsthāya saṃgatāḥ | 69.3\*783 ||
 
 samṛddhas tasya kaṃsasya bhaviṣyati dhanurmahaḥ  
 taṃ drakṣyatha samṛddhaṃ ca svajanaṃ ca sameṣyatha // 69.4 //
@@ -15036,7 +15036,7 @@ yathā dharmam avāpnoṣi tat kṛṣṇa paricintyatām // 69.21 //
 nirbhartsyamāno yair dṛṣṭaḥ pitā te kṛṣṇa saṃsadi  
 te sarve cakrur aśrūṇi netrair duḥkhānvitā bhṛśam //[^895] 69.22 //
 
-andhena kiṃcid uktvaiva kaṃso nirbhartsitaḥ kila | // 69.22x784 //
+andhena kiṃcid uktvaiva kaṃso nirbhartsitaḥ kila | 69.22\*784 ||
 
 garbhāvakartanādīni duḥkhāni subahūni sā  
 mātā te devakī kṛṣṇa kaṃsasya sahate 'vaśā // 69.23 //
@@ -15047,7 +15047,7 @@ mātāpitṛbhyāṃ sarveṇa jātena nibhṛtena vai
 evaṃ te kurvataḥ kṛṣṇa mātāpitror anugraham  
 parityajetāṃ tau śokaṃ syāc ca dharmas tavātulaḥ //[^896] 69.25 //
 
-dharmas te vipulo 'nanto bhaviṣyati na saṃśayaḥ | // 69.25x785 //
+dharmas te vipulo 'nanto bhaviṣyati na saṃśayaḥ | 69.25\*785 ||
 
 kṛṣṇas tu viditārtho vai tam āhāmitadakṣiṇam  
 bāḍham ity eva tejasvī na ca cukrodha keśavaḥ // 69.26 //
@@ -15081,7 +15081,7 @@ kṣīṇākārāsu tārāsu suptaniṣpratibhāsu ca
 naiśam antardadhe rūpam udagacchad divākaraḥ  
 śītāṃśuḥ śāntakiraṇo niṣprabhaḥ samapadyata //[^898] 70.3 //
 
-eko nāśayate rūpam eko vardhayate vapuḥ | // 70.3x786 //
+eko nāśayate rūpam eko vardhayate vapuḥ | 70.3\*786 ||
 
 gobhiḥ samavakīrṇāsu vrajaniryāṇabhūmiṣu  
 manthāvartanapūrṇeṣu gargareṣu nadatsu ca // 70.4 //
@@ -15104,7 +15104,7 @@ pragāḍhaṃ yatnam āsthāya kṣaṇaṃ tāta pratīkṣatām // 70.9 //
 yamunāyā hrade hy asmin toṣyāmi bhujageśvaram  
 divyair bhāgavatair mantraiḥ sarvalokaprabhuṃ yataḥ //[^899] 70.10 //
 
-guhyaṃ bhāgavataṃ devaṃ sarvalokasya bhāvanam | // 70.10x787 //
+guhyaṃ bhāgavataṃ devaṃ sarvalokasya bhāvanam | 70.10\*787 ||
 
 śrīmatsvastikamūrdhānaṃ praṇamiṣyāmi bhoginam  
 sahasraśirasaṃ devam anantaṃ nīlavāsasam // 70.11 //
@@ -15121,12 +15121,12 @@ nivṛtto bhujagendrasya yāvad asmi hradottamāt // 70.14 //
 tam āha kṛṣṇaḥ saṃhṛṣṭo gaccha dharmiṣṭha māciram  
 āvāṃ khalu na śaktau svas tvayā hīnāv ihāsitum //[^900] 70.15 //
 
-evam uktas tu kṛṣṇena praṇamya manasā harim | // 70.15x788 //
+evam uktas tu kṛṣṇena praṇamya manasā harim | 70.15\*788 ||
 
 sa hrade yamunāyās tu mamajjāmitadakṣiṇaḥ  
 rasātale sa dadṛśe sarpalokam imaṃ yathā //[^901] 70.16 //
 
-rasātale hradāntaś ca darśanāgamanaṃ yathā | // 70.16x789 //
+rasātale hradāntaś ca darśanāgamanaṃ yathā | 70.16\*789 ||
 
 tasya madhye sahasrāsyam hematālocchritadhvajam  
 lāṅgalāsaktahastāgram musalāpāśritodaram // 70.17 //
@@ -15167,11 +15167,11 @@ saṃkarṣaṇam ivāsīnaṃ taṃ divyaṃ viṣṭaraṃ vinā // 70.27 //
 sa kṛṣṇaṃ tatra sahasā vyāhartum upacakrame  
 tasya saṃstambhayāmāsa vākyaṃ kṛṣṇaḥ svatejasā //[^904] 70.28 //
 
-sa ca bhāgavatair mantrair arcayitvā gadādharam | // 70.28x792-1 //
+sa ca bhāgavatair mantrair arcayitvā gadādharam | 70.28\*792:1 ||
 
-stutvā ca devam īśānaṃ varadaṃ bhaktavatsalam | // 70.28x792-2 //
+stutvā ca devam īśānaṃ varadaṃ bhaktavatsalam | 70.28\*792:2 ||
 
-ātmānaṃ kṛtakṛtyānām agresaram amaṃsta saḥ | // 70.28x792-3 //
+ātmānaṃ kṛtakṛtyānām agresaram amaṃsta saḥ | 70.28\*792:3 ||
 
 so 'nubhūya bhujaṃgānāṃ taṃ bhāgavatam avyayam  
 udatiṣṭhat punas toyād vismito 'mitadakṣiṇaḥ // 70.29 //
@@ -15203,17 +15203,17 @@ tad ihāpi yathā tatra paśyāmi ca ramāni ca // 70.37 //
 saṃgataś cāsmi lokānām āścaryeṇeha rūpiṇā  
 ataḥ parataraṃ kṛṣṇa nāścaryaṃ draṣṭum utsahe //[^905] 70.38 //
 
-ko vāyaṃ triṣu lokeṣu vismayaṃ bhavatā vinā |[^906] // 70.38x793 //
+ko vāyaṃ triṣu lokeṣu vismayaṃ bhavatā vinā |[^906] 70.38\*793 ||
 
-namaḥ sarvātmane tubhyaṃ vismayāya jagatpate | // 70.38x794-1 //
+namaḥ sarvātmane tubhyaṃ vismayāya jagatpate | 70.38\*794:1 ||
 
-namo 'stu devadeveśa tubhyaṃ sarvātmane namaḥ | // 70.38x794-2 //
+namo 'stu devadeveśa tubhyaṃ sarvātmane namaḥ | 70.38\*794:2 ||
 
-namo 'stu viṣṇave tubhyam ameyāya jagatpate || 70.38x794-3 ||
+namo 'stu viṣṇave tubhyam ameyāya jagatpate || 70.38\*794:3 ||
 
-kiṃ vānena jagannātha kṛtakṛtyo 'smi sāṃpratam | // 70.38x794-4 //
+kiṃ vānena jagannātha kṛtakṛtyo 'smi sāṃpratam | 70.38\*794:4 ||
 
-kṛtyaśeṣaṃ sadā viṣṇo kim utsṛjasi sāṃpratam | // 70.38x794-5 //
+kṛtyaśeṣaṃ sadā viṣṇo kim utsṛjasi sāṃpratam | 70.38\*794:5 ||
 
 tad āgaccha gamiṣyāmaḥ kaṃsarājapurīṃ prabho  
 yāvann āstaṃ vrajaty eṣa divasānte divākaraḥ // 70.39 //
@@ -15236,51 +15236,51 @@ tyaktavyā tāta gamane vasudevagṛhe spṛhā // 71.3 //
 yuvayor hi kṛte vṛddhaḥ kaṃsena sa nirasyate  
 bhartsyate ca divā rātrau neha sthātavyam ity api //[^910] 71.4 //
 
-tad yuvābhyāṃ hi kartavyaṃ pitrarthaṃ sukham uttamam | // 71.4x797-1 //
+tad yuvābhyāṃ hi kartavyaṃ pitrarthaṃ sukham uttamam | 71.4\*797:1 ||
 
-yathā sukham avāpnoti tad vai kāryaṃ hitānvitam |[^911] // 71.4x797-2 //
+yathā sukham avāpnoti tad vai kāryaṃ hitānvitam |[^911] 71.4\*797:2 ||
 
-nāhaṃ yuvābhyāṃ rahitaḥ pravekṣye mathurāṃ purīm | // 71.4x798-1 //
+nāhaṃ yuvābhyāṃ rahitaḥ pravekṣye mathurāṃ purīm | 71.4\*798:1 ||
 
-tyaktuṃ nārhasi māṃ nātha bhaktaṃ te bhaktavatsala || 71.4x798-2 ||
+tyaktuṃ nārhasi māṃ nātha bhaktaṃ te bhaktavatsala || 71.4\*798:2 ||
 
-āgaccha yāma gehān naḥ sanāthān kurv adhokṣaja | // 71.4x798-3 //
+āgaccha yāma gehān naḥ sanāthān kurv adhokṣaja | 71.4\*798:3 ||
 
-punīhi pādarajasā gṛhān no gṛhamedhinām | // 71.4x798-4 //
+punīhi pādarajasā gṛhān no gṛhamedhinām | 71.4\*798:4 ||
 
-yacchaucenānutṛpyanti pitaraḥ sāgnayaḥ surāḥ || 71.4x798-5 ||
+yacchaucenānutṛpyanti pitaraḥ sāgnayaḥ surāḥ || 71.4\*798:5 ||
 
-āpas te 'ṅghryavanejanyas trīn lokān śucayo 'punan | // 71.4x798-6 //
+āpas te 'ṅghryavanejanyas trīn lokān śucayo 'punan | 71.4\*798:6 ||
 
-śirasādhatta yāḥ śarvaḥ svayaṃ tāḥ sagarātmajāḥ || 71.4x798-7 ||
+śirasādhatta yāḥ śarvaḥ svayaṃ tāḥ sagarātmajāḥ || 71.4\*798:7 ||
 
-devadeva jagannātha puṇyaśravaṇakīrtana | // 71.4x798-8 //
+devadeva jagannātha puṇyaśravaṇakīrtana | 71.4\*798:8 ||
 
-yadūnām uttamaḥśloka nārāyaṇa namo 'stu te | // 71.4x798-9 //
+yadūnām uttamaḥśloka nārāyaṇa namo 'stu te | 71.4\*798:9 ||
 
 tam uvāca tataḥ kṛṣṇo yāsyāvo 'vām atarkitau  
 prekṣantau mathurāṃ vīra rājamārgaṃ ca dhārmika //[^912] 71.5 //
 
-tasyaiva tu gṛhaṃ sādho gacchāvo yadi manyase |[^913] // 71.5x799 //
+tasyaiva tu gṛhaṃ sādho gacchāvo yadi manyase |[^913] 71.5\*799 ||
 
-evam ukto bhagavatā so 'krūro vimanā iva | // 71.5x800-1 //
+evam ukto bhagavatā so 'krūro vimanā iva | 71.5\*800:1 ||
 
-purīṃ praviṣṭaḥ kaṃsāya karmāvedya gṛhaṃ yayau | // 71.5x800-2 //
+purīṃ praviṣṭaḥ kaṃsāya karmāvedya gṛhaṃ yayau | 71.5\*800:2 ||
 
 [^914]
 
 vaiśaṃpāyana uvāca
 
-akrūro 'pi namaskṛtya manasā viṣṇum avyayam | // 71.5x801-1 //
+akrūro 'pi namaskṛtya manasā viṣṇum avyayam | 71.5\*801:1 ||
 
-jagāma kaṃsapārśvaṃ tu prahṛṣṭenāntarātmanā |[^915] // 71.5x801-2 //
+jagāma kaṃsapārśvaṃ tu prahṛṣṭenāntarātmanā |[^915] 71.5\*801:2 ||
 
-tau ca devau jagannāthau balakeśavasaṃjñitau | // 71.5x802 //
+tau ca devau jagannāthau balakeśavasaṃjñitau | 71.5\*802 ||
 
 anuśiṣṭau ca tau vīrau prasthitau prekṣakāv ubhau  
 ālānābhyām ivotsṛṣṭau kuñjarau yuddhakāṅkṣiṇau //[^916] 71.6 //
 
-dārakāś ca tayor mārgam anuvavruḥ samantataḥ | // 71.6x803 //
+dārakāś ca tayor mārgam anuvavruḥ samantataḥ | 71.6\*803 ||
 
 tau tu mārgagataṃ dṛṣṭvā rajakaṃ raṅgakārakam  
 ayācetāṃ tatas tāni vāsāṃsi virajāni vai // 71.7 //
@@ -15306,19 +15306,19 @@ gatāsuḥ sa papātorvyāṃ rajako vyastamastakaḥ // 71.13 //
 taṃ hataṃ paridevantyo bhāryās tasya vicukruśuḥ  
 tvaritaṃ muktakeśyaś ca jagmuḥ kaṃsaniveśanam //[^917] 71.14 //
 
-kṛṣṇo 'pi balabhadraś ca vāsāṃsy ādāya sarvataḥ | // 71.14x804-1 //
+kṛṣṇo 'pi balabhadraś ca vāsāṃsy ādāya sarvataḥ | 71.14\*804:1 ||
 
-paridhāya tu tau pūrvaṃ śobhayetāṃ mahāmatī || 71.14x804-2 ||
+paridhāya tu tau pūrvaṃ śobhayetāṃ mahāmatī || 71.14\*804:2 ||
 
-dārakebhyas tato dattvā suślakṣṇāni mṛdūni ca | // 71.14x804-3 //
+dārakebhyas tato dattvā suślakṣṇāni mṛdūni ca | 71.14\*804:3 ||
 
-te ca sarve suvasanā virejuḥ śataśas tathā || 71.14x804-4 ||
+te ca sarve suvasanā virejuḥ śataśas tathā || 71.14\*804:4 ||
 
-śeṣāṇi tu tadā kṛṣṇo vāsāṃsi subahūny api | // 71.14x804-5 //
+śeṣāṇi tu tadā kṛṣṇo vāsāṃsi subahūny api | 71.14\*804:5 ||
 
-ācchichācchidya sahasā ciccheda ca pipeṣa ca || 71.14x804-6 ||
+ācchichācchidya sahasā ciccheda ca pipeṣa ca || 71.14\*804:6 ||
 
-bhasmasād akarot tasya rajakasya niveśanam | // 71.14x804-7 //
+bhasmasād akarot tasya rajakasya niveśanam | 71.14\*804:7 ||
 
 tāv apy ubhau suvasanau jagmatur mālyakāraṇāt[^918]  
 yathāyogaṃ yathābhogyaṃ yathāyogaṃ ni[darśya] ca |  
@@ -15342,11 +15342,11 @@ kṛṣṇasya patito mūrdhnā pratijagrāha taṃ varam // 71.20 //
 yakṣāv imāv iti tadā sa mene mālyajīvanaḥ  
 sa bhṛśaṃ bhayasaṃvigno nottaraṃ pratyapadyata //[^919] 71.21 //
 
-adyāpi tasya prabhavo vaṃśo bhavati ratnavān | // 71.21x806-1 //
+adyāpi tasya prabhavo vaṃśo bhavati ratnavān | 71.21\*806:1 ||
 
-kīrtimān balavān nityaṃ keśavena tadā kṛtaḥ || 71.21x806-2 ||
+kīrtimān balavān nityaṃ keśavena tadā kṛtaḥ || 71.21\*806:2 ||
 
-viṣṇoḥ prasādaḥ sumahān sadārakṣat tadanvayam | // 71.21x806-3 //
+viṣṇoḥ prasādaḥ sumahān sadārakṣat tadanvayam | 71.21\*806:3 ||
 
 vasudevasutau tau tu rājamārgagatāv ubhau  
 kubjāṃ dadṛśatur bhūyaḥ ānulepanabhājanām // 71.22 //
@@ -15376,22 +15376,22 @@ pratyuvācātha sā kṛṣṇaṃ priyo 'si mama darśane[^923]
 tataḥ sā praṇatā bhūtvā pradadāv anulepanam |  
 rājārham idam agryaṃ ca tad gṛhāṇānulepanam //[^924] 71.29 //
 
-kṛṣṇo 'tha balabhadraś ca tadādāyānulepanam | // 71.29x811-1 //
+kṛṣṇo 'tha balabhadraś ca tadādāyānulepanam | 71.29\*811:1 ||
 
-aṅgāni cāpy alimpetāṃ śubhaṃ ca susugandhi ca || 71.29x811-2 ||
+aṅgāni cāpy alimpetāṃ śubhaṃ ca susugandhi ca || 71.29\*811:2 ||
 
-mālayātha tadā viṣṇur baddhayā bahupuṣpayā | // 71.29x811-3 //
+mālayātha tadā viṣṇur baddhayā bahupuṣpayā | 71.29\*811:3 ||
 
-govindo gopatiḥ kṛṣṇo rarāja kṛtaśekharaḥ | // 71.29x811-4 //
+govindo gopatiḥ kṛṣṇo rarāja kṛtaśekharaḥ | 71.29\*811:4 ||
 
-saṃkarṣaṇo 'tha balavān rarāja bahumālayā | // 71.29x811-5 //
+saṃkarṣaṇo 'tha balavān rarāja bahumālayā | 71.29\*811:5 ||
 
 tāv ubhāv anuliptāṅgāv ārdragātrau virejatuḥ  
 tīrthagau paṅkadigdhāṅgau yamunāyāṃ yathā vṛṣau //[^925] 71.30 //
 
-dārakāś ca tathā sarve virejuḥ kṛtaśekharāḥ | // 71.30x812-1 //
+dārakāś ca tathā sarve virejuḥ kṛtaśekharāḥ | 71.30\*812:1 ||
 
-vikṛtaṃ bhūṣayanto 'pi prabhāvāc chārṅgadhanvanaḥ | // 71.30x812-2 //
+vikṛtaṃ bhūṣayanto 'pi prabhāvāc chārṅgadhanvanaḥ | 71.30\*812:2 ||
 
 tāṃ tu kubjāṃ tataḥ kṛṣṇo dvyaṅgulenāgrapāṇinā  
 śanaiḥ saṃtolayāmāsa kṛṣṇo līlāvidhānavit // 71.31 //
@@ -15434,25 +15434,25 @@ tolayitvā yathākāmaṃ tad dhanur daityapūjitam
 ānamyamānaṃ kṛṣṇena prakarṣād uragopagam  
 dvidhābhūtam abhūn madhye dhanur āyāgabhūṣitam //[^927] 71.43 //
 
-dhanuṣo bhajyamānasya śabdaḥ khaṃ rodasī diśaḥ | // 71.43x814-1 //
+dhanuṣo bhajyamānasya śabdaḥ khaṃ rodasī diśaḥ | 71.43\*814:1 ||
 
-pūrayām āsa yaṃ śrutvā kaṃsas trāsam upāgamat || 71.43x814-2 ||
+pūrayām āsa yaṃ śrutvā kaṃsas trāsam upāgamat || 71.43\*814:2 ||
 
-tadrakṣiṇaḥ sānucarā kupitā ātatāyinaḥ | // 71.43x814-3 //
+tadrakṣiṇaḥ sānucarā kupitā ātatāyinaḥ | 71.43\*814:3 ||
 
-gṛhītukāmā āvavrur gṛhyatāṃ vadhyatām iti || 71.43x814-4 ||
+gṛhītukāmā āvavrur gṛhyatāṃ vadhyatām iti || 71.43\*814:4 ||
 
-atha tān durabhiprāyān vilokya balakeśavau | // 71.43x814-5 //
+atha tān durabhiprāyān vilokya balakeśavau | 71.43\*814:5 ||
 
-kruddhau dhanvana ādāya śakale tāṃś ca jaghnatuḥ || 71.43x814-6 ||
+kruddhau dhanvana ādāya śakale tāṃś ca jaghnatuḥ || 71.43\*814:6 ||
 
-balaṃ ca kaṃsaprahitaṃ hatvā śālāmukhāt tataḥ | // 71.43x814-7 //
+balaṃ ca kaṃsaprahitaṃ hatvā śālāmukhāt tataḥ | 71.43\*814:7 ||
 
-niṣkramya ceratur dṛptau nirīkṣya purasaṃpadaḥ || 71.43x814-8 ||
+niṣkramya ceratur dṛptau nirīkṣya purasaṃpadaḥ || 71.43\*814:8 ||
 
-tayos tad adbhutaṃ vīryaṃ niśamya puravāsinaḥ | // 71.43x814-9 //
+tayos tad adbhutaṃ vīryaṃ niśamya puravāsinaḥ | 71.43\*814:9 ||
 
-tejaḥ prāgalbhyarūpaṃ ca menire vibudhottamau | // 71.43x814-10 //
+tejaḥ prāgalbhyarūpaṃ ca menire vibudhottamau | 71.43\*814:10 ||
 
 bhaṅktvā tu tad dhanuḥ śreṣṭhaṃ kṛṣṇas tvaritavikramaḥ  
 niścakrāma mahāvegaḥ sa ca saṃkarṣaṇo yuvā // 71.44 //
@@ -15461,9 +15461,9 @@ anuyuktau tatas tau ca bhagne dhanuṣi rakṣibhiḥ
 dhanuṣo bhaṅganādena vāyunirghoṣakāriṇā  
 cacālāntaḥpuraṃ sarvaṃ diśaś caiva pupūrire //[^928] 71.45 //
 
-nirgamya tv āyudhāgārāj jagmatur gopasaṃnidhau || 71.45x815-1 ||
+nirgamya tv āyudhāgārāj jagmatur gopasaṃnidhau || 71.45\*815:1 ||
 
-vegenāyudhapālas tu gacchan saṃbhrāntamānasaḥ | // 71.45x815-2 //
+vegenāyudhapālas tu gacchan saṃbhrāntamānasaḥ | 71.45\*815:2 ||
 
 sa tv āyudhāgāranaro bhītas tvaritavikramaḥ  
 samīpaṃ nṛpater gatvā kākocchvāso 'bhyabhāṣata // 71.46 //
@@ -15474,7 +15474,7 @@ nirvṛttam asmin kāle yaj jagataḥ saṃbhramopamam // 71.47 //
 narau kasyāpi sahitau śikhāvitatamūrdhajau  
 nīlapitāmbaradharau pītaśvetānulepanau //[^929] 71.48 //
 
-tāv antaḥpuram ajñātau praviṣṭau kāmaveginau | // 71.48x816 //
+tāv antaḥpuram ajñātau praviṣṭau kāmaveginau | 71.48\*816 ||
 
 devaputropamau vīrau bālāv iva hutāśanau  
 sthitau dhanurgṛhe saumyau sahasā khād ivāgatau[^930]  
@@ -15490,17 +15490,17 @@ tat sa bālo bṛhadrūpaṃ balād yantram ivāyasam
 kṛṣyamāṇaṃ tu tat tena vibāṇaṃ bāhuśālinā  
 muṣṭideśe vikūjitvā dvidhābhūtam abhajyata //[^931] 71.52 //
 
-tataḥ pracalitā bhūmir naiva bhāti ca bhāskaraḥ | // 71.52x818-1 //
+tataḥ pracalitā bhūmir naiva bhāti ca bhāskaraḥ | 71.52\*818:1 ||
 
-dhanuṣo bhaṅganādena bhramatīva nabahstalam || 71.52x818-2 ||
+dhanuṣo bhaṅganādena bhramatīva nabahstalam || 71.52\*818:2 ||
 
-tad adbhutam ahaṃ dṛṣṭvā vismayaṃ paramaṃ gataḥ | // 71.52x818-3 //
+tad adbhutam ahaṃ dṛṣṭvā vismayaṃ paramaṃ gataḥ | 71.52\*818:3 ||
 
-bhayād bhayadasatrūṇāṃ tad ihākhyātum āgataḥ || 71.52x818-4 ||
+bhayād bhayadasatrūṇāṃ tad ihākhyātum āgataḥ || 71.52\*818:4 ||
 
-na jānāmi mahārāja kau tāv amitavikramau | // 71.52x818-5 //
+na jānāmi mahārāja kau tāv amitavikramau | 71.52\*818:5 ||
 
-ekaḥ kailāsasaṃkāśa eko 'ñjanagiriprabhaḥ | // 71.52x818-6 //
+ekaḥ kailāsasaṃkāśa eko 'ñjanagiriprabhaḥ | 71.52\*818:6 ||
 
 sa tu tac cāparatnaṃ vai bhaṅktvā stambham iva dvipaḥ  
 niṣpapātānilagatiḥ sānugo 'mitavikramaḥ  
@@ -15597,13 +15597,13 @@ hatāv ity avagantavyau pretarūpau tapasvinau // 72.23 //
 yadi vā pratiyotsyete tāv ariṣṭapariplutau  
 āvābhyāṃ roṣayuktābhyāṃ pramukhasthau vanaukasau //[^934] 72.24 //
 
-hatvā tau goṣu saṃvṛddhau dāsyāvas tava bhūtalam | // 72.24x820-1 //
+hatvā tau goṣu saṃvṛddhau dāsyāvas tava bhūtalam | 72.24\*820:1 ||
 
-vyapaitu te bhayaṃ rājann āvāṃ mallottamau mṛdhe || 72.24x820-2 ||
+vyapaitu te bhayaṃ rājann āvāṃ mallottamau mṛdhe || 72.24\*820:2 ||
 
-ity uktvāspoṭanaṃ cakre mattamalladvayaṃ tathā | // 72.24x820-3 //
+ity uktvāspoṭanaṃ cakre mattamalladvayaṃ tathā | 72.24\*820:3 ||
 
-siṃhanādaṃ ca tac cakre bhūgolakavidārakam | // 72.24x820-4 //
+siṃhanādaṃ ca tac cakre bhūgolakavidārakam | 72.24\*820:4 ||
 
 evaṃ vāgviṣam utsṛjya tāv ubhau mallapuṃgavau  
 anujñātau narendreṇa svagṛhaṃ pratijagmatuḥ // 72.25 //
@@ -15718,25 +15718,25 @@ drumilas tv evam uktas tu jagāmākāśam eva tu[^938]
 tenaiva rathamukhyena divyenāpratigāminā |  
 jagāma ca purīṃ dīnā mātā tad ahar eva me //[^939] 73.35 //
 
-mām evam uktvā bhagavān nārado munisattamaḥ | // 73.35x822-1 //
+mām evam uktvā bhagavān nārado munisattamaḥ | 73.35\*822:1 ||
 
-dīpyamānas tapovīryāt sākṣād agnir iva jvalan || 73.35x822-2 ||
+dīpyamānas tapovīryāt sākṣād agnir iva jvalan || 73.35\*822:2 ||
 
-vallakīṃ vādyamānas tu saptasvaravimūrchitām | // 73.35x822-3 //
+vallakīṃ vādyamānas tu saptasvaravimūrchitām | 73.35\*822:3 ||
 
-gāyano lakṣyavīthīṃ ca jagāma brahmaṇo 'ntikam || 73.35x822-4 ||
+gāyano lakṣyavīthīṃ ca jagāma brahmaṇo 'ntikam || 73.35\*822:4 ||
 
-śṛṇuṣvedaṃ mahāmātra nibodha vacanaṃ mama | // 73.35x822-5 //
+śṛṇuṣvedaṃ mahāmātra nibodha vacanaṃ mama | 73.35\*822:5 ||
 
-tathyaṃ coktaṃ nāradena traikālajñena dhīmatā || 73.35x822-6 ||
+tathyaṃ coktaṃ nāradena traikālajñena dhīmatā || 73.35\*822:6 ||
 
-ahaṃ balena vīryeṇa nayena vinayena ca | // 73.35x822-7 //
+ahaṃ balena vīryeṇa nayena vinayena ca | 73.35\*822:7 ||
 
-prabhāveṇaiva śauryeṇa tejasā vikrameṇa ca || 73.35x822-8 ||
+prabhāveṇaiva śauryeṇa tejasā vikrameṇa ca || 73.35\*822:8 ||
 
-satyena caiva dānena nānyo 'sti sadṛśaḥ pumān | // 73.35x822-9 //
+satyena caiva dānena nānyo 'sti sadṛśaḥ pumān | 73.35\*822:9 ||
 
-viditvā sarvam ātmānaṃ vacanaṃ śraddadhāmy aham | // 73.35x822-10 //
+viditvā sarvam ātmānaṃ vacanaṃ śraddadhāmy aham | 73.35\*822:10 ||
 
 kṣetrajo 'haṃ sutas tv evam ugrasenasya hastipa  
 mātāpitṛbhyāṃ saṃtyaktaḥ sthāpitaḥ svena tejasā // 73.36 //
@@ -15749,7 +15749,7 @@ etān api haniṣyami hatvā gopālakāv ubhau // 73.37 //
 tad gaccha gajam āruhya sāṅkuśaprāsatomaraḥ  
 sthiro bhava mahāmātra samājadvāri mā ciram //[^942] 73.38 //
 
-samāgatau ca tau dṛṣṭvā jahi gopālakāv ubhau | // 73.38x825 //
+samāgatau ca tau dṛṣṭvā jahi gopālakāv ubhau | 73.38\*825 ||
 
 [^943]
 
@@ -15758,33 +15758,33 @@ vaiśaṃpāyana uvāca
 tasminn ahani nirvṛtte dvitīye samupasthite  
 saṃkīryata mahāraṅgaḥ paurair yuddhadidṛkṣubhiḥ //[^944] 74.1 //
 
-rājabhir viṣayāntasthaiḥ pradhānapuruṣais tataḥ | // 74.1x826-1 //
+rājabhir viṣayāntasthaiḥ pradhānapuruṣais tataḥ | 74.1\*826:1 ||
 
-nārībhir māthurīyābhiḥ śyāmābhiḥ saṃghasaṃsthitāḥ || 74.1x826-2 ||
+nārībhir māthurīyābhiḥ śyāmābhiḥ saṃghasaṃsthitāḥ || 74.1\*826:2 ||
 
-pīnastanībhiḥ kaṃsasya tathā bilvapayodharaiḥ | // 74.1x826-3 //
+pīnastanībhiḥ kaṃsasya tathā bilvapayodharaiḥ | 74.1\*826:3 ||
 
-aparākhaṇḍitābhis tu mañjarīsadṛśaiḥ stanaiḥ |[^945] // 74.1x826-4 //
+aparākhaṇḍitābhis tu mañjarīsadṛśaiḥ stanaiḥ |[^945] 74.1\*826:4 ||
 
-bhrū dhanurdṛṣṭiviśikhaṃ nāsā jyā siñjati tataḥ | // 74.1x827-1 //
+bhrū dhanurdṛṣṭiviśikhaṃ nāsā jyā siñjati tataḥ | 74.1\*827:1 ||
 
-ghnanty ākṛṣya ca kṛṣṇaṃ tāḥ kaṃsena viniyojitāḥ || 74.1x827-2 ||
+ghnanty ākṛṣya ca kṛṣṇaṃ tāḥ kaṃsena viniyojitāḥ || 74.1\*827:2 ||
 
-kandalīdaṇḍakāṇḍena badhvā taṃ mohapāśakaiḥ | // 74.1x827-3 //
+kandalīdaṇḍakāṇḍena badhvā taṃ mohapāśakaiḥ | 74.1\*827:3 ||
 
-nābhīhrade ca gambhīre kālayākhye parājite || 74.1x827-4 ||
+nābhīhrade ca gambhīre kālayākhye parājite || 74.1\*827:4 ||
 
-kaṃsadhātrīsṛtāṃ snātvā dantaiś chinnastanīṃ tataḥ | // 74.1x827-5 //
+kaṃsadhātrīsṛtāṃ snātvā dantaiś chinnastanīṃ tataḥ | 74.1\*827:5 ||
 
-pāṇibhyāṃ tatkucau gopo na samarthaḥ pradharṣitum || 74.1x827-6 ||
+pāṇibhyāṃ tatkucau gopo na samarthaḥ pradharṣitum || 74.1\*827:6 ||
 
-śakaṭasya ca bhaṅgaṃ sa yathā kāritavāñ śiśuḥ | // 74.1x827-7 //
+śakaṭasya ca bhaṅgaṃ sa yathā kāritavāñ śiśuḥ | 74.1\*827:7 ||
 
-asmākaṃ śakaṭībhaṅgaṃ yugmayoḥ kucayos tataḥ || 74.1x827-8 ||
+asmākaṃ śakaṭībhaṅgaṃ yugmayoḥ kucayos tataḥ || 74.1\*827:8 ||
 
-ariṣṭaṃ hatavān yo 'yaṃ kakudā sadṛśau stanau | // 74.1x827-9 //
+ariṣṭaṃ hatavān yo 'yaṃ kakudā sadṛśau stanau | 74.1\*827:9 ||
 
-ghātayiṣyati gopo 'yaṃ mallābhyāṃ balavattaraḥ | // 74.1x827-10 //
+ghātayiṣyati gopo 'yaṃ mallābhyāṃ balavattaraḥ | 74.1\*827:10 ||
 
 sacitrāṣṭāstricaraṇāḥ sārgaladvāravedikāḥ  
 sagavākṣārdhacandrāś ca satalottamabhūṣitāḥ // 74.2 //
@@ -15831,9 +15831,9 @@ prekṣāgāraḥ sa kaṃsasya pracakāśe 'dhikaṃ śriyā
 tasminn ānājanākīrṇe janaughapratinādite  
 samājavāṭe saṃstabdhe kampamānārṇavaprabhe //[^946] 74.16 //
 
-nandagopādayo gopā bhojarājasamāhṛtāḥ | // 74.16x828-1 //
+nandagopādayo gopā bhojarājasamāhṛtāḥ | 74.16\*828:1 ||
 
-niveditopāyanās te ekasmin mañca āviśan | // 74.16x828-2 //
+niveditopāyanās te ekasmin mañca āviśan | 74.16\*828:2 ||
 
 rājā kuvalayāpīḍo raṅgasya dvāri kuñjaraḥ  
 tiṣṭhatv iti samājñāpya prekṣāgāram athāyayau // 74.17 //
@@ -15844,35 +15844,35 @@ sa śukle vāsasī bibhrac chvetavyajanacāmaraḥ
 tasya siṃhāsanasthasya sukhāsīnasya dhīmataḥ  
 rūpam apratimaṃ dṛṣṭvā paurāḥ procur jayāśiṣaḥ //[^947] 74.19 //
 
-tato devāḥ sagandharvāḥ siddhāś ca paramarṣayaḥ | // 74.19x829-1 //
+tato devāḥ sagandharvāḥ siddhāś ca paramarṣayaḥ | 74.19\*829:1 ||
 
-puraṃdaraṃ puraskṛtya jagmur yuddhadidṛkṣavaḥ || 74.19x829-2 ||
+puraṃdaraṃ puraskṛtya jagmur yuddhadidṛkṣavaḥ || 74.19\*829:2 ||
 
-vimānasthās tu te sarve virejuḥ sitacāmarāḥ | // 74.19x829-3 //
+vimānasthās tu te sarve virejuḥ sitacāmarāḥ | 74.19\*829:3 ||
 
-śakro 'py airāvatagataḥ śuśubhe ca samātaliḥ || 74.19x829-4 ||
+śakro 'py airāvatagataḥ śuśubhe ca samātaliḥ || 74.19\*829:4 ||
 
-ūrvaśīpramukhāḥ sarvā vāramukhyās tadābhavan | // 74.19x829-5 //
+ūrvaśīpramukhāḥ sarvā vāramukhyās tadābhavan | 74.19\*829:5 ||
 
-śakrapārśvagatās tās tu sitacāmarapāṇayaḥ || 74.19x829-6 ||
+śakrapārśvagatās tās tu sitacāmarapāṇayaḥ || 74.19\*829:6 ||
 
-dilīpapramukhās te tu munayo rājasattamāḥ | // 74.19x829-7 //
+dilīpapramukhās te tu munayo rājasattamāḥ | 74.19\*829:7 ||
 
-anekayugaparyantaṃ sthitā divi ca śakravat | // 74.19x829-8 //
+anekayugaparyantaṃ sthitā divi ca śakravat | 74.19\*829:8 ||
 
-bhagavantaṃ jagannāthaṃ draṣṭuṃ gopavibhūṣitam | // 74.19x829-9 //
+bhagavantaṃ jagannāthaṃ draṣṭuṃ gopavibhūṣitam | 74.19\*829:9 ||
 
-nāradād yās tu munayo yuddhaṃ draṣṭuṃ vyavasthitāḥ || 74.19x829-10 ||
+nāradād yās tu munayo yuddhaṃ draṣṭuṃ vyavasthitāḥ || 74.19\*829:10 ||
 
-mallābhyāṃ devayoḥ sārdhaṃ raṅgamadhye samutthitam | // 74.19x829-11 //
+mallābhyāṃ devayoḥ sārdhaṃ raṅgamadhye samutthitam | 74.19\*829:11 ||
 
-amaraughais tadākāśaṃ nibiḍaṃ samapadyata || 74.19x829-12 ||
+amaraughais tadākāśaṃ nibiḍaṃ samapadyata || 74.19\*829:12 ||
 
-raṅgavāṭas tadā caiva janaiḥ sarvaiḥ samāvṛtaḥ | // 74.19x829-13 //
+raṅgavāṭas tadā caiva janaiḥ sarvaiḥ samāvṛtaḥ | 74.19\*829:13 ||
 
-dyauś cāpi devasaṃghaiś ca nibiḍābhūd viyaccaraiḥ | // 74.19x829-14 //
+dyauś cāpi devasaṃghaiś ca nibiḍābhūd viyaccaraiḥ | 74.19\*829:14 ||
 
-ekākāraṃ samabhavad bhūtalaṃ ca nabhaḥsthalam | // 74.19x829-15 //
+ekākāraṃ samabhavad bhūtalaṃ ca nabhaḥsthalam | 74.19\*829:15 ||
 
 tataḥ praviviśur mallā raṅgam āvalgitāmbarāḥ  
 tisraś ca bhāgaśaḥ kakṣyāḥ prāviśan balaśālinaḥ // 74.20 //
@@ -15880,11 +15880,11 @@ tisraś ca bhāgaśaḥ kakṣyāḥ prāviśan balaśālinaḥ // 74.20 //
 tatas tūryaninādena kṣveḍitāsphoṭitena ca  
 vasudevasutau hṛṣṭau raṅgadvāram upasthitau //[^948] 74.21 //
 
-ballavau vastrasaṃvītau suravandanabhūṣitau | // 74.21x830-1 //
+ballavau vastrasaṃvītau suravandanabhūṣitau | 74.21\*830:1 ||
 
-ūrdhvapīḍau sragāpīḍau bāhuśastrakṛtodyamau | // 74.21x830-2 //
+ūrdhvapīḍau sragāpīḍau bāhuśastrakṛtodyamau | 74.21\*830:2 ||
 
-āsphoṭayantāv anyonyaṃ bāhū caivārgalāpamau | // 74.21x830-3 //
+āsphoṭayantāv anyonyaṃ bāhū caivārgalāpamau | 74.21\*830:3 ||
 
 tāv āpatantau tvaritau pratiṣiddhau varānanau[^949]  
 raṅgadvāraṃ samāsādya tasmin gajam avasthitam |  
@@ -15906,13 +15906,13 @@ cakāra codito yatnaṃ nihantuṃ balakeśavau // 74.23 //
 tataḥ prahasitaḥ kṛṣṇas trāsyamāno gajena vai  
 kaṃsasyamatsaraṃ caiva jagarhe sa durātmanaḥ //[^950] 74.24 //
 
-anena gajamukhyena hantuṃ vyavasitaḥ kila || 74.24x832-1 ||
+anena gajamukhyena hantuṃ vyavasitaḥ kila || 74.24\*832:1 ||
 
-aho tu kaṃso durmedhāḥ kim ato vismayaḥ paraḥ | // 74.24x832-2 //
+aho tu kaṃso durmedhāḥ kim ato vismayaḥ paraḥ | 74.24\*832:2 ||
 
-iti saṃcintya bhagavān balabhadram udaikṣata || 74.24x832-3 ||
+iti saṃcintya bhagavān balabhadram udaikṣata || 74.24\*832:3 ||
 
-tasya tāṃ jagṛhe buddhiṃ balabhadro durātmanaḥ | // 74.24x832-4 //
+tasya tāṃ jagṛhe buddhiṃ balabhadro durātmanaḥ | 74.24\*832:4 ||
 
 tvarate khalu kaṃso 'yaṃ gantuṃ vaivasvatakṣayam  
 yo mām anena nāgena pradharṣayitum icchati // 74.25 //
@@ -15956,42 +15956,42 @@ jaghānaikaprahāreṇa gajāroham atholbaṇam // 74.37 //
 so 'rtanādaṃ mahat kṛtvā vidanto dantināṃ varaḥ  
 papāta samahāmātro vajrabhinna ivācalaḥ //[^951] 74.38 //
 
-tatas tau tu gajāṅgāni pragṛhya raṇakarkaśau | // 74.38x833-1 //
+tatas tau tu gajāṅgāni pragṛhya raṇakarkaśau | 74.38\*833:1 ||
 
-gajasya pādarakṣāṃś ca jaghnatuḥ puruṣarṣabhau || 74.38x833-2 ||
+gajasya pādarakṣāṃś ca jaghnatuḥ puruṣarṣabhau || 74.38\*833:2 ||
 
-tāṃś ca hatvā viviśatur madhyaṃ raṅgasya tāv ubhau | // 74.38x833-3 //
+tāṃś ca hatvā viviśatur madhyaṃ raṅgasya tāv ubhau | 74.38\*833:3 ||
 
-nāsatyāv aśvinau svargād avatīrṇāv ivecchayā || 74.38x833-4 ||
+nāsatyāv aśvinau svargād avatīrṇāv ivecchayā || 74.38\*833:4 ||
 
-vṛṣṇyandhakāś ca bhojāś ca dadṛsur vanamālinau | // 74.38x833-5 //
+vṛṣṇyandhakāś ca bhojāś ca dadṛsur vanamālinau | 74.38\*833:5 ||
 
-kṣveḍitotkruṣṭanādena bāhvor āsphoṭitena ca || 74.38x833-6 ||
+kṣveḍitotkruṣṭanādena bāhvor āsphoṭitena ca || 74.38\*833:6 ||
 
-siṃhanādaiś ca tālaiś ca harṣayām āsatur janam || 74.38x833-7 ||
+siṃhanādaiś ca tālaiś ca harṣayām āsatur janam || 74.38\*833:7 ||
 
-tau dṛṣṭvā bhojarājas tu viṣasāda vṛthāmatiḥ | // 74.38x833-8 //
+tau dṛṣṭvā bhojarājas tu viṣasāda vṛthāmatiḥ | 74.38\*833:8 ||
 
-paurāṇām anurāgaṃ ca harṣaṃ cālakṣya bhārata | // 74.38x833-9 //
+paurāṇām anurāgaṃ ca harṣaṃ cālakṣya bhārata | 74.38\*833:9 ||
 
 taṃ hatvā puṇḍarīkākṣo nadantaṃ dantināṃ varam  
 avatīrṇo 'rṇavākāraṃ samājaṃ sahapūrvajaḥ //[^952] 74.39 //
 
-mallānām aśanir nṛṇāṃ naravaraḥ strīṇāṃ smaro mūrtimān | // 74.39x834-1 //
+mallānām aśanir nṛṇāṃ naravaraḥ strīṇāṃ smaro mūrtimān | 74.39\*834:1 ||
 
-gopānāṃ svajano 'satāṃ kṣitibhujāṃ śāstā svapitroḥ śiśuḥ | // 74.39x834-2 //
+gopānāṃ svajano 'satāṃ kṣitibhujāṃ śāstā svapitroḥ śiśuḥ | 74.39\*834:2 ||
 
-mṛtyur bhojapater virāḍ aviduṣāṃ tattvaṃ paraṃ yogināṃ | // 74.39x834-3 //
+mṛtyur bhojapater virāḍ aviduṣāṃ tattvaṃ paraṃ yogināṃ | 74.39\*834:3 ||
 
-vṛṣṇīnāṃ paradevateti vidito raṅgaṃ praviṣṭo hariḥ |[^953] // 74.39x834-4 //
+vṛṣṇīnāṃ paradevateti vidito raṅgaṃ praviṣṭo hariḥ |[^953] 74.39\*834:4 ||
 
-devāś ca munayaḥ sarve namaskṛtvā gadādharam | // 74.39x835-1 //
+devāś ca munayaḥ sarve namaskṛtvā gadādharam | 74.39\*835:1 ||
 
-vimānasthās tato yuddhaṃ dṛṣṭiṃ draṣṭuṃ samādadhuḥ || 74.39x835-2 ||
+vimānasthās tato yuddhaṃ dṛṣṭiṃ draṣṭuṃ samādadhuḥ || 74.39\*835:2 ||
 
-tataḥ kṛṣṇo mahābāhur baladevena saṃyutaḥ | // 74.39x835-3 //
+tataḥ kṛṣṇo mahābāhur baladevena saṃyutaḥ | 74.39\*835:3 ||
 
-janāṃś ca manasā pūjya kaṃsaṃ hantuṃ samudyataḥ | // 74.39x835-4 //
+janāṃś ca manasā pūjya kaṃsaṃ hantuṃ samudyataḥ | 74.39\*835:4 ||
 
 [^954]
 
@@ -16009,9 +16009,9 @@ bāhuśabdaprahāreṇa cālayantaṃ vasuṃdharām // 75.3 //
 augraseniḥ samālokya dantidantodyatāyudham  
 kṛṣṇaṃ bhṛśāyastamukhaḥ saroṣaṃ samudaikṣata //[^955] 75.4 //
 
-raṅgasthā api te sarve netrair animiṣais tathā | // 75.4x836-1 //
+raṅgasthā api te sarve netrair animiṣais tathā | 75.4\*836:1 ||
 
-dadṛśuḥ puṇḍarīkākṣaṃ prahṛṣṭenāntarātmanā | // 75.4x836-2 //
+dadṛśuḥ puṇḍarīkākṣaṃ prahṛṣṭenāntarātmanā | 75.4\*836:2 ||
 
 bhujāsaktena śuśubhe gajadantena keśavaḥ  
 candrārdhabimbasaṃyukto yathaikaśikharo giriḥ // 75.5 //
@@ -16019,13 +16019,13 @@ candrārdhabimbasaṃyukto yathaikaśikharo giriḥ // 75.5 //
 valgamāne govinde sa kṛtsno raṅgasāgaraḥ  
 janaughapratinādena pūryamāṇa ivābabhau //[^956] 75.6 //
 
-tataḥ krodhābhitāmrākṣaḥ kaṃsaḥ paramakopanaḥ | // 74.6x837-1 //
+tataḥ krodhābhitāmrākṣaḥ kaṃsaḥ paramakopanaḥ | 74.6\*837:1 ||
 
-cāṇūram ādiśad yuddhe kṛṣṇasya sumahābalam || 74.6x837-2 ||
+cāṇūram ādiśad yuddhe kṛṣṇasya sumahābalam || 74.6\*837:2 ||
 
-andhraṃ mallaṃ ca nikṛtiṃ muṣṭikaṃ ca mahābalam | // 74.6x837-3 //
+andhraṃ mallaṃ ca nikṛtiṃ muṣṭikaṃ ca mahābalam | 74.6\*837:3 ||
 
-baladevāya sakrodho dideśādricayopa-mam | // 74.6x837-4 //
+baladevāya sakrodho dideśādricayopa-mam | 74.6\*837:4 ||
 
 kaṃsenāpi samājñaptaś cāṇūraḥ pūrvam eva tu  
 yodhavyaṃ saha kṛṣṇena tvayā yatnavateti vai // 75.7 //
@@ -16033,24 +16033,24 @@ yodhavyaṃ saha kṛṣṇena tvayā yatnavateti vai // 75.7 //
 sa roṣeṇa tu cāṇūraḥ kaṣāyīkṛtalocanaḥ  
 abhyavartata yuddhāya apāṃ pūrṇo yathā ghanaḥ //[^957] 75.8 //
 
-āha cainaṃ sa govindaṃ vyapaneṣyāmi te madam | // 75.8x838-1 //
+āha cainaṃ sa govindaṃ vyapaneṣyāmi te madam | 75.8\*838:1 ||
 
-acirād drakṣyase gopa mama vaivasvataṃ balāt || 75.8x838-2 ||
+acirād drakṣyase gopa mama vaivasvataṃ balāt || 75.8\*838:2 ||
 
-tac chrutvaiva tu govindo babhāṣe taṃ gatāyuṣam | // 75.8x838-3 //
+tac chrutvaiva tu govindo babhāṣe taṃ gatāyuṣam | 75.8\*838:3 ||
 
-tādṛśaṃ tava sāmarthyaṃ drakṣyāmi balam uttamam | // 75.8x838-4 //
+tādṛśaṃ tava sāmarthyaṃ drakṣyāmi balam uttamam | 75.8\*838:4 ||
 
-acirād drakṣyase malla tvayā vātha mayādhama || 75.8x838-5 ||
+acirād drakṣyase malla tvayā vātha mayādhama || 75.8\*838:5 ||
 
-darśayasva samarthaś cet tvadbalaṃ kathyase 'dhama | // 75.8x838-6 //
+darśayasva samarthaś cet tvadbalaṃ kathyase 'dhama | 75.8\*838:6 ||
 
-evam uktvā tu govindo nanāda vividhaṃ bahu | // 75.8x838-7 //
+evam uktvā tu govindo nanāda vividhaṃ bahu | 75.8\*838:7 ||
 
 avaghuṣṭe samāje tu niḥśabdastimite jane  
 yādavās tatra sahitā idaṃ vacanam abruvan //[^958] 75.9 //
 
-bāṇapakṣaṃ parityaṃ ca yuddhaṃ sāmnā nirīkṣya ca | // 75.9x839 //
+bāṇapakṣaṃ parityaṃ ca yuddhaṃ sāmnā nirīkṣya ca | 75.9\*839 ||
 
 bāhuyuddham idaṃ raṅge saprāśnikam akātaram  
 kriyābalasamājñātam aśastraṃ nirmitaṃ purā // 75.10 //
@@ -16121,7 +16121,7 @@ ubhābhyām abhavad ghoraṃ vāraṇābhyāṃ yathā vane // 75.29 //
 kṛtapratikṛtaiś citrair bāhubhiś ca sasaṃkaṭaiḥ  
 saṃnipātāvadhūtaiś ca pramāthonmathanais tathā //[^961] 75.30 //
 
-tāv ubhāv api saṃśliṣṭau yathā śailamayau tathā | // 75.30x842 //
+tāv ubhāv api saṃśliṣṭau yathā śailamayau tathā | 75.30\*842 ||
 
 kṣepaṇair muṣṭibhiś caiva varāhodbhūtanisvanaiḥ  
 kīlair vajranipātaiś ca prasṛṣṭābhis tathaiva ca // 75.31 //
@@ -16135,7 +16135,7 @@ balaprāṇena śūrāṇāṃ samājotsavasaṃnidhau // 75.33 //
 saṃrajyata janaḥ sarvaḥ sotkruṣṭaninadotthitaḥ  
 sādhu vādāṃś ca mañceṣu ghoṣayanty apare janāḥ //[^962] 75.34 //
 
-diviṣṭhāś ca tathā devāḥ sādhu sādhv iti cābruvan | // 75.34x843 //
+diviṣṭhāś ca tathā devāḥ sādhu sādhv iti cābruvan | 75.34\*843 ||
 
 tataḥ prasvinnavadanaḥ kṛṣṇapraṇihitekṣaṇaḥ  
 nyavārayata tūryāṇi kaṃsaḥ savyena pāṇinā // 75.35 //
@@ -16177,16 +16177,16 @@ vaiśaṃpāyana uvāca
 rauhiṇeyo hate tasmiṃś cāṇūre baladarpite  
 jagrāha muṣṭikaṃ raṅge kṛṣṇas tosalakaṃ punaḥ //[^964] 76.1 //
 
-... muṣṭinā cāhanad bhṛśam | // 76.1cx844-1 //
+... muṣṭinā cāhanad bhṛśam | 76.1c\*844:1 ||
 
-papāta rudhirodgārī tatkṣaṇād gatajīvitaḥ | // 76.1cx844-2 //
+papāta rudhirodgārī tatkṣaṇād gatajīvitaḥ | 76.1c\*844:2 ||
 
-agamad baladevo 'ndhram ... | // 76.1cx844-3 //
+agamad baladevo 'ndhram ... | 76.1c\*844:3 ||
 
 saṃnipāte tu tau mallau prathame krodhamūrcchitau  
 sameyātāṃ rāmakṛṣṇau kālasya vaśavartinau //[^965] 76.2 //
 
-nirghātāvanatau bhūtvā raṅgamadhye vavalgatuḥ | // 76.2x845 //
+nirghātāvanatau bhūtvā raṅgamadhye vavalgatuḥ | 76.2\*845 ||
 
 kṛṣṇas tosalam udyamya giriśṛṅgopamaṃ balī  
 bhrāmayitvā śataguṇaṃ niṣpipeṣa mahītale // 76.3 //
@@ -16233,7 +16233,7 @@ kaṃsavaktrasya roṣeṇa raktasūryāyate vapuḥ // 76.16 //
 krodharaktān mukhāt tasya prasṛtāḥ svedabindavaḥ  
 udyatasyeva sūryasya prasṛtāḥ pādapaṅktayaḥ //[^966] 76.17 //
 
-yathā ravikaraspṛṣṭā vṛkṣāvaśyāyabindavaḥ | // 76.17abx846 //
+yathā ravikaraspṛṣṭā vṛkṣāvaśyāyabindavaḥ | 76.17ab\*846 ||
 
 so ājñāpayata saṃkruddhaḥ puruṣān vyāyatān bahūn  
 gopāv etau samājaughān niṣkrāmyetāṃ vanecarau // 76.18 //
@@ -16268,47 +16268,47 @@ kevalaṃ kaṃsapārśvasthaṃ dadṛśuḥ puravāsinaḥ // 76.27 //
 so 'pi kaṃsas tathāyastaḥ parītaḥ kāladharmaṇā  
 ākāśād iva govindaṃ mene tatrāgataṃ vibhum //[^967] 76.28 //
 
-tam āviśantam ālokya mṛtyum ātmana āsanāt | // 76.28x847-1 //
+tam āviśantam ālokya mṛtyum ātmana āsanāt | 76.28\*847:1 ||
 
-manasvī sahasotthāya jagṛhe so 'sicarmaṇī || 76.28x847-2 ||
+manasvī sahasotthāya jagṛhe so 'sicarmaṇī || 76.28\*847:2 ||
 
-taṃ khaḍgapāṇiṃ vicarantam āśu | // 76.28x847-3 //
+taṃ khaḍgapāṇiṃ vicarantam āśu | 76.28\*847:3 ||
 
-śyenaṃ yathā dakṣiṇasavyam ambare | // 76.28x847-4 //
+śyenaṃ yathā dakṣiṇasavyam ambare | 76.28\*847:4 ||
 
-samagrahīd durviṣahogratejā | // 76.28x847-5 //
+samagrahīd durviṣahogratejā | 76.28\*847:5 ||
 
-yathoragaṃ tārkṣyasutaḥ prasahya |[^968] // 76.28x847-6 //
+yathoragaṃ tārkṣyasutaḥ prasahya |[^968] 76.28\*847:6 ||
 
-kiṃcid dayāparāmṛṣṭo hantuṃ naicchat sa keśavaḥ | // 76.28x848-1 //
+kiṃcid dayāparāmṛṣṭo hantuṃ naicchat sa keśavaḥ | 76.28\*848:1 ||
 
-ātmabhrātaram ājñāya nāyudhaṃ pātayat tadā || 76.28x848-2 ||
+ātmabhrātaram ājñāya nāyudhaṃ pātayat tadā || 76.28\*848:2 ||
 
-kāmācārapravṛttinyā striyā vai lālito naraḥ | // 76.28x848-3 //
+kāmācārapravṛttinyā striyā vai lālito naraḥ | 76.28\*848:3 ||
 
-kāmācāreṣu niḥśaktaḥ śvasann iva viṣīdate || 76.28x848-4 ||
+kāmācāreṣu niḥśaktaḥ śvasann iva viṣīdate || 76.28\*848:4 ||
 
-sthitaḥ kaṃsas tu mañceṣu prasvinnaḥ sarvagātrakaiḥ | // 76.28x848-5 //
+sthitaḥ kaṃsas tu mañceṣu prasvinnaḥ sarvagātrakaiḥ | 76.28\*848:5 ||
 
-iti cintāsamāviṣṭaṃ dayāviṣṭaṃ ca keśavam || 76.28x848-6 ||
+iti cintāsamāviṣṭaṃ dayāviṣṭaṃ ca keśavam || 76.28\*848:6 ||
 
-antarīkṣasamutpannā tatra vāṇī babhūva ha | // 76.28x848-7 //
+antarīkṣasamutpannā tatra vāṇī babhūva ha | 76.28\*848:7 ||
 
-jahi kaṃsaṃ yavīyāṃsam āyudhaiś ca vivarjitam || 76.28x848-8 ||
+jahi kaṃsaṃ yavīyāṃsam āyudhaiś ca vivarjitam || 76.28\*848:8 ||
 
-etac chrutvā tu kaṃsaṃ sa sahasotthitavāṃs tataḥ | // 76.28x848-9 //
+etac chrutvā tu kaṃsaṃ sa sahasotthitavāṃs tataḥ | 76.28\*848:9 ||
 
-vadan vākyaṃ janān vīkṣya vepamāno yathā nagaḥ || 76.28x848-10 ||
+vadan vākyaṃ janān vīkṣya vepamāno yathā nagaḥ || 76.28\*848:10 ||
 
-jahi keśava devānāṃ kuru kāryānuśāsanam | // 76.28x848-11 //
+jahi keśava devānāṃ kuru kāryānuśāsanam | 76.28\*848:11 ||
 
-devam ūrjastaraṃ jñātvā yathā yatno hi pauruṣaḥ || 76.28x848-12 ||
+devam ūrjastaraṃ jñātvā yathā yatno hi pauruṣaḥ || 76.28\*848:12 ||
 
-ekadaiveṣu bhejāte sarvalokaśubhāvahaḥ | // 76.28x848-13 //
+ekadaiveṣu bhejāte sarvalokaśubhāvahaḥ | 76.28\*848:13 ||
 
-jahi gopa mahābāho prāṇā [hi] tvarayanti mām || 76.28x848-14 ||
+jahi gopa mahābāho prāṇā [hi] tvarayanti mām || 76.28\*848:14 ||
 
-kaivalyam āpnuyāṃ svarge tvatkarāmbujasāyakaiḥ | // 76.28x848-15 //
+kaivalyam āpnuyāṃ svarge tvatkarāmbujasāyakaiḥ | 76.28\*848:15 ||
 
 sa kṛṣṇenāyataṃ kṛtvā bāhuṃ parighasaṃnibham  
 mūrdhajeṣu parāmṛṣṭaḥ kaṃso vai raṅgasaṃsadi // 76.29 //
@@ -16328,9 +16328,9 @@ pralambābhyāṃ ca bāhubhyāṃ gātrair visṛtabhūṣaṇaiḥ // 76.33 //
 bhraṃśitenottarīyeṇa sahasā calitāsanaḥ  
 veṣṭamānaḥ samākṣiptaḥ kaṃsaḥ kṛṣṇena tejasā //[^969] 76.34 //
 
-śirasy abhyahanat kṛṣṇo muṣṭinā balavad balī | // 76.34x849-1 //
+śirasy abhyahanat kṛṣṇo muṣṭinā balavad balī | 76.34\*849:1 ||
 
-yenaiva muṣṭinā viṣṇur yathā syāt prāṇasaṃśayaḥ | // 76.34x849-2 //
+yenaiva muṣṭinā viṣṇur yathā syāt prāṇasaṃśayaḥ | 76.34\*849:2 ||
 
 cakarṣa ca mahāraṅge mañcān niṣkramya keśavaḥ  
 keśeṣu balavad gṛhya kaṃsaṃ kleśārhatāṃ gatam // 76.35 //
@@ -16360,11 +16360,11 @@ vavande vasudevasya pādau nihatakaṇṭakaḥ // 76.42 //
 mātuś ca śirasā pādau nipīḍya yadunandanaḥ  
 sāsiñcat prasnavotpīḍaiḥ kṛṣṇam ānandaniḥsṛtaiḥ //[^971] 76.43 //
 
-abhiṣekaṃ tadā cakre devakī kṛṣṇam avyayam |[^972] // 76.43x851 //
+abhiṣekaṃ tadā cakre devakī kṛṣṇam avyayam |[^972] 76.43\*851 ||
 
-ugrasenasya ca tadā vavande śirasā hariḥ | // 76.43x852-1 //
+ugrasenasya ca tadā vavande śirasā hariḥ | 76.43\*852:1 ||
 
-hatvā putraṃ mahāvīryaṃ sabalo yadusaṃsadi | // 76.43x852-2 //
+hatvā putraṃ mahāvīryaṃ sabalo yadusaṃsadi | 76.43\*852:2 ||
 
 yādavāṃś caiva tān sarvān yathāsthānaṃ yathāvayaḥ  
 papraccha kuśalaṃ kṛṣṇo dīpyamānaḥ svatejasā // 76.44 //
@@ -16372,30 +16372,30 @@ papraccha kuśalaṃ kṛṣṇo dīpyamānaḥ svatejasā // 76.44 //
 baladevo 'pi dharmātmā kaṃsabhrātaram ūrjitam  
 bāhubhyām eva tarasā sunāmānam apothayat //[^973] 76.45 //
 
-bāhunā vasunāmānaṃ baladevo vyapothayat | // 76.45x853 //
+bāhunā vasunāmānaṃ baladevo vyapothayat | 76.45\*853 ||
 
 tau jitārī jitakrodhau ciraṃ viproṣitau vraje  
 svapitur bhavanaṃ vīrau jagmatur hṛṣṭamānasau //[^974] 76.46 //
 
-te ca devāḥ samunayo hate kaṃse durātmani | // 76.46x854-1 //
+te ca devāḥ samunayo hate kaṃse durātmani | 76.46\*854:1 ||
 
-namaskṛtya jagannāthaṃ svaṃ svaṃ jagmur yathālayam |[^975] // 76.46x854-2 //
+namaskṛtya jagannāthaṃ svaṃ svaṃ jagmur yathālayam |[^975] 76.46\*854:2 ||
 
-tuṣṭuvuḥ puṇḍarīkākṣaṃ kṛṣṇaṃ vijayinaṃ vibhum || 76.46x854A-1 ||
+tuṣṭuvuḥ puṇḍarīkākṣaṃ kṛṣṇaṃ vijayinaṃ vibhum || 76.46\*854A:1 ||
 
-hatvā pūtānikāṃ vibhajya śakaṭaṃ bhaṅktvārjunau dānavān | // 76.46x854A-2 //
+hatvā pūtānikāṃ vibhajya śakaṭaṃ bhaṅktvārjunau dānavān | 76.46\*854A:2 ||
 
-saptāhatya vināśya kāliyaviṣaṃ niṣpīḍya riṣṭetaram | // 76.46x854A-3 //
+saptāhatya vināśya kāliyaviṣaṃ niṣpīḍya riṣṭetaram | 76.46\*854A:3 ||
 
-hatvā keśinam unmadaṃ viṣataruṃ coddhṛtya govardhanaṃ | // 76.46x854A-4 //
+hatvā keśinam unmadaṃ viṣataruṃ coddhṛtya govardhanaṃ | 76.46\*854A:4 ||
 
-yaḥ kaṃsaṃ sagajendramallam avadhīt tasmai namo viṣṇave || 76.46x854A-5 ||
+yaḥ kaṃsaṃ sagajendramallam avadhīt tasmai namo viṣṇave || 76.46\*854A:5 ||
 
-pralambadhenukaprāṇa+ +hāriṇe muṣṭikadviṣe | // 76.46x854A-6 //
+pralambadhenukaprāṇa+ +hāriṇe muṣṭikadviṣe | 76.46\*854A:6 ||
 
-sunāmonmāthine nityaṃ dhīmate haline namaḥ || 76.46x854A-7 ||
+sunāmonmāthine nityaṃ dhīmate haline namaḥ || 76.46\*854A:7 ||
 
-iti stutvā bahuvidhaṃ te devā hṛṣṭamānasāḥ | // 76.46x854A-8 //
+iti stutvā bahuvidhaṃ te devā hṛṣṭamānasāḥ | 76.46\*854A:8 ||
 
 [^976]
 
@@ -16457,7 +16457,7 @@ ekaduṣkṛtakāriṇyaḥ sarvāḥ vaidhavyalakṣaṇāḥ // 77.17 //
 tvayā svargapraticchandair lālitāḥ sma ratipriyāḥ  
 tvayi kāmavaśāḥ sarvāḥ sa nas tyajya kva gacchasi //[^979] 77.18 //
 
-asmākaṃ tvam anāthānāṃ nātho hy asi suropama | // 77.18x857 //
+asmākaṃ tvam anāthānāṃ nātho hy asi suropama | 77.18\*857 ||
 
 āsāṃ vilapamānānāṃ kurarīṇām iva prabho  
 prativākyaṃ jagannātha dātum arhasi mānada // 77.19 //
@@ -16546,9 +16546,9 @@ bāndhavebhyo bhayaṃ ghoram anivāryaṃ bhaviṣyati // 77.45 //
 tathaiva jñātilubdhasya mama putrasya dhīmataḥ  
 jñātibhyo bhayam utpannaṃ śarīrāntakaraṃ mahat //[^983] 77.46 //
 
-vinamrasya hy anaukasya (?) vaktur vigraham ṛcchataḥ | // 77.46x861-1 //
+vinamrasya hy anaukasya (?) vaktur vigraham ṛcchataḥ | 77.46\*861:1 ||
 
-jātivigrahabhūtasya [nūnaṃ] mṛtyur bhaviṣyati | // 77.46x861-2 //
+jātivigrahabhūtasya [nūnaṃ] mṛtyur bhaviṣyati | 77.46\*861:2 ||
 
 sā patiṃ bhūpatiṃ vṛddham ugrasenaṃ vicetasam  
 uvāca rudatī vākyaṃ vivatsā saurabhī yathā // 77.47 //
@@ -16603,7 +16603,7 @@ paścānutāpād dhyāyantaṃ kaṃsasya nidhanāvilam // 78.2 //
 kaṃsārīpralopāṃś ca śrutvā sukaruṇān bahūn  
 vigarhamāṇam ātmānaṃ tasmin yādavasaṃsadi //[^986] 78.3 //
 
-kṛṣṇaḥ provāca nikhilaṃ sarveṣām upaśṛṇvatām | // 78.3x863 //
+kṛṣṇaḥ provāca nikhilaṃ sarveṣām upaśṛṇvatām | 78.3\*863 ||
 
 aho mayātibālyena nararoṣānuvartinā  
 vaidhavyaṃ strīsahasrāṇāṃ kaṃsasyāsya kṛte kṛtam // 78.4 //
@@ -16638,11 +16638,11 @@ kartāraḥ sulabhā loke duṣkṛtasyeha karmaṇaḥ // 78.13 //
 hataḥ so 'yaṃ mayā kaṃsaḥ sādhv etad avagamyatām  
 mūlacchedaḥ kṛtas tasya viparītasya karmaṇaḥ //[^987] 78.14 //
 
-na ced dhanyāṃ durācāraṃ vinaṅkṣyati tadā jagat | // 78.14x864-1 //
+na ced dhanyāṃ durācāraṃ vinaṅkṣyati tadā jagat | 78.14\*864:1 ||
 
-kaḥ kuryāt khalv idaṃ kāryaṃ badhvā pitaram ojasā | // 78.14x864-2 //
+kaḥ kuryāt khalv idaṃ kāryaṃ badhvā pitaram ojasā | 78.14\*864:2 ||
 
-rājyaṃ sakalasāmantaṃ kariṣyati sadā hi saḥ | // 78.14x864-3 //
+rājyaṃ sakalasāmantaṃ kariṣyati sadā hi saḥ | 78.14\*864:3 ||
 
 tad eṣa sāntvyatāṃ sarvaḥ śokārtaḥ pramadājanaḥ  
 paurāś ca puryāṃ śreṇyaś ca sāntvyatāṃ sarva eva hi // 78.15 //
@@ -16652,7 +16652,7 @@ ugraseno mahātejāḥ kṛṣṇam asrāvilekṣaṇam |
 pralapantaṃ jagāmaivaṃ yādavānāṃ ca saṃsadi |  
 ugraseno yadūn gṛhya putrakilbiṣaśaṅkitaḥ //[^989] 78.16 //
 
-vṛṣṇibhiḥ sahitaḥ sarvaiḥ śiniprabhṛtibhis tadā | // 78.16x866 //
+vṛṣṇibhiḥ sahitaḥ sarvaiḥ śiniprabhṛtibhis tadā | 78.16\*866 ||
 
 sa kṛṣṇaṃ puṇḍarīkākṣam uvāca yadusaṃsadi  
 bāṣpasaṃdigdhayā vācā dīnayā sajjamānayā // 78.17 //
@@ -16679,7 +16679,7 @@ striyo hiraṇyaṃ vāsāṃsi yac cānyad vasu kiṃcana // 78.23 //
 evaṃ hi vihite yoge paryāpte kṛṣṇa vigrahe  
 pratiṣṭhitāyāṃ medinyāṃ yadūnāṃ śatrusūdana //[^991] 78.24 //
 
-tvaṃ gatiś cāgatiś caiva yadūnāṃ yadunandana | // 78.24x868 //
+tvaṃ gatiś cāgatiś caiva yadūnāṃ yadunandana | 78.24\*868 ||
 
 śṛṇu tad bruvatāṃ vīra kṛpaṇānām idaṃ vacaḥ  
 asya tvatkrodhadagdhasya kaṃsasyāśubhakarmaṇaḥ  
@@ -16700,7 +16700,7 @@ prāpnotu sugatiṃ tatra kṛpaṇaḥ paścimāṃ kriyām // 78.29 //
 etac chrutvā vacas tasya kṛṣṇaḥ paramaharṣitaḥ  
 pratyuvācograsenaṃ vai sāntvapūrvam idaṃ vacaḥ //[^992] 78.30 //
 
-kālayuktam idaṃ tāta tvayaitad bhāṣitaṃ vacaḥ | // 78.30x869 //
+kālayuktam idaṃ tāta tvayaitad bhāṣitaṃ vacaḥ | 78.30\*869 ||
 
 sadṛśaṃ rājaśārdūla vṛttasya ca kulasya ca  
 yat tvaṃ evaṃvidhaṃ brūṣe gate 'rthe duratikrame // 78.31 //
@@ -16768,9 +16768,9 @@ mayā nisṛṣṭaṃ rājyaṃ svaṃ cirāya pratigṛhyatām // 78.38 //
 
 vaiśaṃpāyana uvāca
 
-etac chrutvā tu vacanaṃ nottaraṃ pratyabhāṣata |[^995] // 79.38x871 //
+etac chrutvā tu vacanaṃ nottaraṃ pratyabhāṣata |[^995] 79.38\*871 ||
 
-vrīḍito 'dhomukhas tasthau kṛṣṇasya purato nṛpaḥ | // 79.38x872 //
+vrīḍito 'dhomukhas tasthau kṛṣṇasya purato nṛpaḥ | 79.38\*872 ||
 
 vrīḍitādhomukhaṃ taṃ tu rājānaṃ yadusaṃsadi  
 abhiṣekeṇa govindo yojayām āsa yogavit // 78.39 //
@@ -16796,32 +16796,32 @@ saṃskāraṃ lambhayām āsuḥ saha kṛṣṇena yādavāḥ // 78.45 //
 tābhyāṃ te salilaṃ cakrur vṛṣṇyandhakamahārathāḥ  
 akṣayaṃ cāpi pretebhyo bhāṣamāṇāḥ pratasthire //[^996] 78.46 //
 
-akṣayaṃ bhāṣamāṇaś ca pretebhyaś ca pratasthire |[^997] // 77.46cdx873 //
+akṣayaṃ bhāṣamāṇaś ca pretebhyaś ca pratasthire |[^997] 77.46cd\*873 ||
 
-hiraṇyasya suvarṇasya daśa koṭīs tathā hariḥ | // 78.46x874-1 //
+hiraṇyasya suvarṇasya daśa koṭīs tathā hariḥ | 78.46\*874:1 ||
 
-gāvo ratnāni vāsāṃsi grāmān nagarasaṃmatān || 78.46x874-2 ||
+gāvo ratnāni vāsāṃsi grāmān nagarasaṃmatān || 78.46\*874:2 ||
 
-dadau kaṃsaṃ samuddiśya brāhmaṇebhyo nṛpottamaḥ | // 78.46x874-3 //
+dadau kaṃsaṃ samuddiśya brāhmaṇebhyo nṛpottamaḥ | 78.46\*874:3 ||
 
 tayos te salilaṃ dattvā yādavā dīnamānasāḥ  
 puraskṛtyograsenaṃ vai viviṣur mathurāṃ purīm //[^998] 78.47 //
 
-sarvān svajātisaṃbandhān digbhyaḥ kaṃsabhayārditān | // 78.47x875-1 //
+sarvān svajātisaṃbandhān digbhyaḥ kaṃsabhayārditān | 78.47\*875:1 ||
 
-yaduvṛṣṇyandhakamadhu dāśārhakukurādikān || 78.47x875-2 ||
+yaduvṛṣṇyandhakamadhu dāśārhakukurādikān || 78.47\*875:2 ||
 
-sabhājitān samāśvāsya videśāvāsakarśitān | // 78.47x875-3 //
+sabhājitān samāśvāsya videśāvāsakarśitān | 78.47\*875:3 ||
 
-nyavāsayat svageheṣu vittaiḥ saṃtarpya viśvakṛt || 78.47x875-4 ||
+nyavāsayat svageheṣu vittaiḥ saṃtarpya viśvakṛt || 78.47\*875:4 ||
 
-kṛṣṇasaṃkarṣaṇabhujair guptā labdhamanorathāḥ | // 78.47x875-5 //
+kṛṣṇasaṃkarṣaṇabhujair guptā labdhamanorathāḥ | 78.47\*875:5 ||
 
-svagṛhe remire siddhāḥ kṛṣṇarāmagatajvarāḥ || 78.47x875-6 ||
+svagṛhe remire siddhāḥ kṛṣṇarāmagatajvarāḥ || 78.47\*875:6 ||
 
-vīkṣanto 'har ahaḥ prītā mukundavadanāmbujam | // 78.47x875-7 //
+vīkṣanto 'har ahaḥ prītā mukundavadanāmbujam | 78.47\*875:7 ||
 
-nityapramuditaṃ śrīmān sadayasmitavīkṣaṇam | // 78.47x875-8 //
+nityapramuditaṃ śrīmān sadayasmitavīkṣaṇam | 78.47\*875:8 ||
 
 [^999][^1000]
 
@@ -16830,29 +16830,29 @@ vaiśaṃpāyana uvāca
 sa kṛṣṇas tatra balavān rauhiṇeyena saṃgataḥ  
 mathurāṃ yādavādhīnāṃ purīṃ tāṃ sukham āvasat //[^1001] 79.1 //
 
-atha nandaṃ samāsādya bhagavān devakīsutaḥ | // 79.0x876-1 //
+atha nandaṃ samāsādya bhagavān devakīsutaḥ | 79.0\*876:1 ||
 
-saṃkarṣaṇaś ca rājendra pariṣvajyedam ūcatuḥ || 79.0x876-2 ||
+saṃkarṣaṇaś ca rājendra pariṣvajyedam ūcatuḥ || 79.0\*876:2 ||
 
-pitur yuvābhyāṃ snigdhābhyāṃ poṣitau lalitau bhṛśam | // 79.0x876-3 //
+pitur yuvābhyāṃ snigdhābhyāṃ poṣitau lalitau bhṛśam | 79.0\*876:3 ||
 
-pitror abhyadhikā prītir ātmajeṣv ātmano 'pi hi || 79.0x876-4 ||
+pitror abhyadhikā prītir ātmajeṣv ātmano 'pi hi || 79.0\*876:4 ||
 
-sa pitā sā ca jananī yau puṣṇītāṃ svaputravat || 79.0x876-5 ||
+sa pitā sā ca jananī yau puṣṇītāṃ svaputravat || 79.0\*876:5 ||
 
-śiśūn bandhubhir utsṛṣṭān ākalpaiḥ poṣarakṣaṇaiḥ || 79.0x876-6 ||
+śiśūn bandhubhir utsṛṣṭān ākalpaiḥ poṣarakṣaṇaiḥ || 79.0\*876:6 ||
 
-yāta yūyaṃ vrajaṃ tāta vayaṃ ca snehaduḥkhitān | // 79.0x876-7 //
+yāta yūyaṃ vrajaṃ tāta vayaṃ ca snehaduḥkhitān | 79.0\*876:7 ||
 
-jñātīn vo draṣṭum eṣyāmo vidhāya suhṛdāṃ sukham || 79.0x876-8 ||
+jñātīn vo draṣṭum eṣyāmo vidhāya suhṛdāṃ sukham || 79.0\*876:8 ||
 
-evaṃ sāntvayya bhagavān sa nandavrajam acyutaḥ | // 79.0x876-9 //
+evaṃ sāntvayya bhagavān sa nandavrajam acyutaḥ | 79.0\*876:9 ||
 
-vāsolaṃkārarūpāgryai rañjayām āsa sādaram || 79.0x876-10 ||
+vāsolaṃkārarūpāgryai rañjayām āsa sādaram || 79.0\*876:10 ||
 
-ity uktas tau pariṣvajya nandaḥ praṇayavihvalaḥ | // 79.0x876-11 //
+ity uktas tau pariṣvajya nandaḥ praṇayavihvalaḥ | 79.0\*876:11 ||
 
-pūrayann aśrubhir netre saha gopair vrajaṃ yayau |[^1002] // 79.0x876-12 //
+pūrayann aśrubhir netre saha gopair vrajaṃ yayau |[^1002] 79.0\*876:12 ||
 
 prāptayauvanadehas tu yukto rājaśriyā jvalan  
 cakāra mathurāṃ vīrah. sa ratnākarabhūṣaṇām // 79.2 //
@@ -16869,7 +16869,7 @@ pratijagrāha tāu kāśyo vidyāḥ prādāc ca kevalāḥ // 79.4 //
 tau ca śrutidharau vīrau yathāvat pratipadyatām  
 ahorātraiś catuḥṣaṣṭyā sāṅgaṃ vedam adhīyatām //[^1004] 79.5 //
 
-sāṅgaṃ vedam adhīyatāṃ catuḥṣaṣṭyā dinais tathā | // 79.5x878 //
+sāṅgaṃ vedam adhīyatāṃ catuḥṣaṣṭyā dinais tathā | 79.5\*878 ||
 
 catuṣpāde dhanurvede cāstragrāme sasaṃgrahe[^1005]  
 lekhyaṃ ca gaṇitaṃ cobhau prāpnutāṃ yadunandanau |  
@@ -16910,7 +16910,7 @@ tam āha kṛṣṇaḥ kvāsau bhoḥ putraḥ sāṃdīpaner iti // 79.13 //
 samudras tam uvācedaṃ daityaḥ pañcajano mahān  
 timirūpeṇa taṃ bālaṃ grastavān iti mādhava //[^1006] 79.14 //
 
-unmathya salilād asmād grastavān iti bhārata | // 79.14x880 //
+unmathya salilād asmād grastavān iti bhārata | 79.14\*880 ||
 
 sa pañcajanam āsādya jaghāna puruṣottamaḥ  
 na cāsasāda taṃ bālaṃ guruputraṃ tadācyutaḥ // 79.15 //
@@ -16918,21 +16918,21 @@ na cāsasāda taṃ bālaṃ guruputraṃ tadācyutaḥ // 79.15 //
 sa tu pañcajanaṃ hatvā śaṅkhaṃ lebhe janārdanaḥ  
 yaḥ sa devamanuṣyeṣu pāñcajanya iti śrutaḥ //[^1007] 79.16 //
 
-gatvā yamapuraṃ viṣṇuḥ krodhasaṃraktalocanaḥ | // 79.16x881-1 //
+gatvā yamapuraṃ viṣṇuḥ krodhasaṃraktalocanaḥ | 79.16\*881:1 ||
 
-āsanasthaṃ tato viṣṇuḥ provāca yamam ūrjitam | // 79.16x881-2 //
+āsanasthaṃ tato viṣṇuḥ provāca yamam ūrjitam | 79.16\*881:2 ||
 
-dīyatāṃ putra ity evaṃ kāśyasāṃdīpaner iti || 79.16x881-3 ||
+dīyatāṃ putra ity evaṃ kāśyasāṃdīpaner iti || 79.16\*881:3 ||
 
-tam uvāca tato viṣṇuṃ mṛtyunā cāhṛto hare | // 79.16x881-4 //
+tam uvāca tato viṣṇuṃ mṛtyunā cāhṛto hare | 79.16\*881:4 ||
 
-evam uktas tadā kṛṣṇo yamenāmitavikramaḥ | // 79.16x881-5 //
+evam uktas tadā kṛṣṇo yamenāmitavikramaḥ | 79.16\*881:5 ||
 
-aho dhārṣṭyaṃ tato mṛtyor ity uktvā dhanur ādade || 79.16x881-6 ||
+aho dhārṣṭyaṃ tato mṛtyor ity uktvā dhanur ādade || 79.16\*881:6 ||
 
-ādāya niśitaṃ bāṇaṃ dīyatām iti cābravīt | // 79.16x881-7 //
+ādāya niśitaṃ bāṇaṃ dīyatām iti cābravīt | 79.16\*881:7 ||
 
-kruddhaṃ viṣṇuṃ samājñāya dattavān kila bālakam | // 79.16x881-8 //
+kruddhaṃ viṣṇuṃ samājñāya dattavān kila bālakam | 79.16\*881:8 ||
 
 tato vaivasvataṃ devaṃ nirjitya puruṣottamaḥ[^1008]  
 āsasāda ca taṃ bālaṃ guruputraṃ tadācyutaḥ |[^1009]  
@@ -16985,7 +16985,7 @@ stavāśīḥprathamā gāthā yādavānāṃ priyaṃkarāḥ // 79.30 //
 govindarāmau saṃprāptau bhrātarau lokaviśrutau  
 sve pure nirbhayāḥ sarve krīḍadhvaṃ saha bāndhavaiḥ //[^1011] 79.31 //
 
-tebhyo 'gacchan videśebhyaḥ kaṃsenodvijitāś ca ye | // 79.31x885 //
+tebhyo 'gacchan videśebhyaḥ kaṃsenodvijitāś ca ye | 79.31\*885 ||
 
 na tatra kaś cid dīno vā malino vā vicetanaḥ  
 mathurāyāṃ babhau rājan govinde samupasthite // 79.32 //
@@ -17008,45 +17008,45 @@ anujagmur yadugaṇāḥ śakraṃ devagaṇā iva // 79.37 //
 vasudevasya bhavanaṃ tatas tau yadunandanau  
 praviṣṭau hṛṣṭavadanau candrādityāv ivācalam //[^1012] 79.38 //
 
-pareṇa tejasopetau surendrāv iva rūpinau | // 79.38x886 //
+pareṇa tejasopetau surendrāv iva rūpinau | 79.38\*886 ||
 
 tāv āyudhāni vinyasya gṛhe sve svairacāriṇau  
 mumudāte yaduvarau vasudevasutāv ubhau //[^1013] 79.39 //
 
-udyāneṣu vicitreṣu phalapuṣpāvanāmiṣu | // 79.39x887-1 //
+udyāneṣu vicitreṣu phalapuṣpāvanāmiṣu | 79.39\*887:1 ||
 
-ceratuḥ sumahātmānau yādavaiḥ parivāritau || 79.39x887-2 ||
+ceratuḥ sumahātmānau yādavaiḥ parivāritau || 79.39\*887:2 ||
 
-raivatasya samīpeṣu saritsu vimalāsu ca | // 79.39x887-3 //
+raivatasya samīpeṣu saritsu vimalāsu ca | 79.39\*887:3 ||
 
-padmapatrasamṛddhāsu kāraṇḍavayutāsu ca |[^1014] // 79.39x887-4 //
+padmapatrasamṛddhāsu kāraṇḍavayutāsu ca |[^1014] 79.39\*887:4 ||
 
-evaṃ tau bālyam uttīrṇau balabhadrajanārdanau | // 79.39x888 //
+evaṃ tau bālyam uttīrṇau balabhadrajanārdanau | 79.39\*888 ||
 
 evaṃ tāv ekanirmāṇau mathurāyāṃ śubhānanau  
 ugrasenānugau bhūtvā kaṃ cit kālaṃ mumodatuḥ //[^1015] 79.40 //
 
-uṣitvā caturo māsān nandagopa udāradhīḥ | // 79.40x889-1 //
+uṣitvā caturo māsān nandagopa udāradhīḥ | 79.40\*889:1 ||
 
-rāmakṛṣṇau samāliṅgya yadubhiś cānumoditaḥ | // 79.40x889-2 //
+rāmakṛṣṇau samāliṅgya yadubhiś cānumoditaḥ | 79.40\*889:2 ||
 
-vasudevābhyanujñātaḥ svam eva śakaṭaṃ yayau | // 79.40x889-3 //
+vasudevābhyanujñātaḥ svam eva śakaṭaṃ yayau | 79.40\*889:3 ||
 
 [^1016]
 
 sūtaḥ
 
-etad vo bālacaritaṃ sakalaṃ munipuṃgavāḥ | // 79.40x890-1 //
+etad vo bālacaritaṃ sakalaṃ munipuṃgavāḥ | 79.40\*890:1 ||
 
-yathāśrutaṃ yathāyogaṃ yathājñānam udāhṛtam |[^1017] // 79.40x890-2 //
+yathāśrutaṃ yathāyogaṃ yathājñānam udāhṛtam |[^1017] 79.40\*890:2 ||
 
-kṛṣṇaṃ keśavam acyutaṃ muraripuṃ śauriṃ hariṃ śārṅgiṇaṃ | // 79.40x891-1 //
+kṛṣṇaṃ keśavam acyutaṃ muraripuṃ śauriṃ hariṃ śārṅgiṇaṃ | 79.40\*891:1 ||
 
-viṣṇuṃ viśvasṛjaṃ caturbhujaṃ śrīvallabhaṃ śrīdharam | // 79.40x891-2 //
+viṣṇuṃ viśvasṛjaṃ caturbhujaṃ śrīvallabhaṃ śrīdharam | 79.40\*891:2 ||
 
-jiṣṇuṃ daityaripuṃ tridhāmanilayaṃ trailokyanāthaṃ paraṃ | // 79.40x891-3 //
+jiṣṇuṃ daityaripuṃ tridhāmanilayaṃ trailokyanāthaṃ paraṃ | 79.40\*891:3 ||
 
-govindaṃ puruṣaṃ namāmi śirasā nārāyaṇaṃ cakriṇam | // 79.40x891-4 //
+govindaṃ puruṣaṃ namāmi śirasā nārāyaṇaṃ cakriṇam | 79.40\*891:4 ||
 
 [^1018][^1019]
 
@@ -17055,25 +17055,25 @@ vaiśaṃpāyana uvāca[^1020]
 kasya cit tv atha kālasya rājā rājagṛheśvaraḥ  
 śuśrāva nihataṃ kaṃsaṃ jarāsaṃdhaḥ pratāpavān //[^1021] 80.1 //
 
-duhitṛbhyāṃ mahīpatiḥ | // 80.1x892-1 //
+duhitṛbhyāṃ mahīpatiḥ | 80.1\*892:1 ||
 
-tato nāticirāt kālāj |[^1022][^1023] // 80.1x892-2 //
+tato nāticirāt kālāj |[^1022][^1023] 80.1\*892:2 ||
 
-astiḥ prāptiś ca kaṃsasya mahiṣyau bharatarṣabha | // 80.1x892A-1 //
+astiḥ prāptiś ca kaṃsasya mahiṣyau bharatarṣabha | 80.1\*892A:1 ||
 
-hate bhartari duḥkhārte īyatuḥ svapitur gṛhān |[^1024][^1025] // 80.1x892A-2 //
+hate bhartari duḥkhārte īyatuḥ svapitur gṛhān |[^1024][^1025] 80.1\*892A:2 ||
 
-sa sādhanena mahatā pākaśāsanavikramaḥ | // 80.1x893 //
+sa sādhanena mahatā pākaśāsanavikramaḥ | 80.1\*893 ||
 
 ājagāma ṣaḍaṅgena balena mahatā vṛtaḥ[^1026]  
 kṛṣṇasya vadham anvicchan madhurām anvavartata |  
 jighāṃsur hi yadūn kruddhaḥ kaṃsasyāpacitiṃ caran //[^1027] 80.2 //
 
-ayaśo hy ātmano rakṣaṃl lokanirvādaśaṅkayā | // 80.2x895-1 //
+ayaśo hy ātmano rakṣaṃl lokanirvādaśaṅkayā | 80.2\*895:1 ||
 
-duhitṛprītikāmārthaṃ madhurām avarodhakaḥ | // 80.2x895-2 //
+duhitṛprītikāmārthaṃ madhurām avarodhakaḥ | 80.2\*895:2 ||
 
-akṣauhinyaikaviṃśatyā senayā ca tadā saha | // 80.2x895-3 //
+akṣauhinyaikaviṃśatyā senayā ca tadā saha | 80.2\*895:3 ||
 
 astiḥ prāptiś ca nāmnās tāṃ māgadhasya sute nṛpa[^1028]  
 te dve ca kaṃsarājāya dadau hṛṣṭaḥ sa māgadhaḥ ||  
@@ -17092,7 +17092,7 @@ vasudevo 'bhavan nityaṃ kaṃso na mamṛṣe ca tam // 80.5 //
 rāmakṛṣṇau vyapāśritya hate kaṃse durātmani  
 ugraseno 'bhavad rājā bhojavṛṣṇyandhakair vṛtaḥ //[^1029] 80.6 //
 
-madhurāṃ pālayām āsa keśavānumate sthitaḥ | // 80.6x897 //
+madhurāṃ pālayām āsa keśavānumate sthitaḥ | 80.6\*897 ||
 
 duhitṛbhyāṃ jarāsaṃdhaḥ priyābhyāṃ balavān nṛpaḥ  
 priyārthaṃ vīrapatnībhyām upāyān mathurāṃ tataḥ[^1030]  
@@ -17130,9 +17130,9 @@ yavanādhipatiś caiva bhagadattaś ca vīryavān
 sauvīrarājaḥ śaibyaś ca pāṇḍyaś ca balināṃ varaḥ  
 gāndhārarājaḥ subalo nagnajic ca mahābalaḥ //[^1033] 80.15 //
 
-kāśmīrarājo gonardo daradādhipatir nṛpaḥ |[^1034] // 80.15x900 //
+kāśmīrarājo gonardo daradādhipatir nṛpaḥ |[^1034] 80.15\*900 ||
 
-duryodhanādayaś caiva dhārtarāṣṭrā mahābalāḥ | // 80.15x901 //
+duryodhanādayaś caiva dhārtarāṣṭrā mahābalāḥ | 80.15\*901 ||
 
 ete cānye ca rājāno balavanto mahārathāḥ  
 tam anvayur jarāsaṃdhaṃ vidviṣanto janārdanam // 80.16 //
@@ -17147,7 +17147,7 @@ vaiśaṃpāyana uvāca
 mathuropavane gatvā niviṣṭāṃs tān narādhipān[^1036]  
 apaśyan vṛṣṇayaḥ sarve puraskṛtya janārdanam //[^1037] 81.1 //
 
-tān āgatān nṛpān rājan māgadhān rājasattamān | // 81.1x902 //
+tān āgatān nṛpān rājan māgadhān rājasattamān | 81.1\*902 ||
 
 tato hṛṣṭamanāḥ kṛṣṇo rāmaṃ vacanam abravīt  
 tvarate khalu kāryārtho devatānāṃ na saṃśayaḥ // 81.2 //
@@ -17186,11 +17186,11 @@ bhūmir nirantarā ceyaṃ balarāṣṭrābhisaṃvṛtā // 81.12 //
 svalpena khalu kālena viviktaṃ pṛthivītalam  
 bhaviṣyati narendraughaiḥ śataśo vinipātitaiḥ //[^1038] 81.13 //
 
-evaṃ cintayatas tasya kṛṣṇasyādbhutakarmaṇaḥ |[^1039] // 81.13x903 //
+evaṃ cintayatas tasya kṛṣṇasyādbhutakarmaṇaḥ |[^1039] 81.13\*903 ||
 
-evaṃ saṃcintya bhagavān yuddhāya kṛtaniścayaḥ | // 81.13x904-1 //
+evaṃ saṃcintya bhagavān yuddhāya kṛtaniścayaḥ | 81.13\*904:1 ||
 
-saṃkarṣaṇena sahitas tasthau girir ivācalaḥ | // 81.13x904-2 //
+saṃkarṣaṇena sahitas tasthau girir ivācalaḥ | 81.13\*904:2 ||
 
 jarāsaṃdhas tataḥ kruddhaḥ prabhuḥ sarvamahīkṣitām  
 narādhipasahasraughair anuyāto mahādyutiḥ // 81.14 //
@@ -17277,7 +17277,7 @@ nagaryāḥ paścimaṃ dvāraṃ kṣipram ārohayantv iti // 81.39 //
 pauravo veṇudāriś ca vaidarbhaḥ somakas tathā  
 rukmī ca bhojādhipatiḥ sūryākṣaś caiva mālavaḥ //[^1043] 81.40 //
 
-pāñcālānām adhipatir drupadānāṃ mahābalaḥ | // 81.40x908 //
+pāñcālānām adhipatir drupadānāṃ mahābalaḥ | 81.40\*908 ||
 
 vindānuvindāv āvantyau dantavaktraś ca vīryavān[^1044]  
 dakṣiṇaṃ nagaradvāraṃ śīghram ārodhayantv iti |  
@@ -17310,34 +17310,34 @@ apare vividhaiḥ śastrair dārayantu purīm imām // 81.49 //
 adyaiva tu nagary eṣā viṣamoccayasaṃkaṭā  
 kāryā bhūmisamā sarvā bhavadbhir vasudhādhipaiḥ //[^1045] 81.50 //
 
-evam uktvā jarāsaṃdhaḥ śakratulyaparākramaḥ | // 81.50x910 //
+evam uktvā jarāsaṃdhaḥ śakratulyaparākramaḥ | 81.50\*910 ||
 
 caturaṅgabalaṃ vyūhya jarāsaṃdho vyavasthitaḥ  
 athābhyayād yadūn kruddhaḥ saha sarvair narādhipaiḥ  
 pratijagmur daśārhās taṃ vyūḍhānīkāḥ prahāriṇaḥ //[^1046] 81.51 //
 
-tāv āgatau tadā dṛṣṭvā yādavau sainyam agragau | // 81.51x911-1 //
+tāv āgatau tadā dṛṣṭvā yādavau sainyam agragau | 81.51\*911:1 ||
 
-ruṣāha māgadho vīkṣya he kṛṣṇa puruṣādhama | // 81.51x911-2 //
+ruṣāha māgadho vīkṣya he kṛṣṇa puruṣādhama | 81.51\*911:2 ||
 
-na tvayā yoddhum icchāmi bālakeneti lajjayā || 81.51x911-3 ||
+na tvayā yoddhum icchāmi bālakeneti lajjayā || 81.51\*911:3 ||
 
-tava rāma yada śraddhā yuddhe sthairyaṃ samudvaha | // 81.51x911-4 //
+tava rāma yada śraddhā yuddhe sthairyaṃ samudvaha | 81.51\*911:4 ||
 
-hato vā maccharaiś channa dehaḥ svar yāhi māṃ jahi || 81.51x911-5 ||
+hato vā maccharaiś channa dehaḥ svar yāhi māṃ jahi || 81.51\*911:5 ||
 
 śrī bhagavān uvāca
 
-na vai śūrā vikatthante darśayanty eva pauruṣam | // 81.51x911-6 //
+na vai śūrā vikatthante darśayanty eva pauruṣam | 81.51\*911:6 ||
 
-na gṛhṇīmo vaco rājan nāturasya mumūrṣataḥ |[^1047] // 81.51x911-7 //
+na gṛhṇīmo vaco rājan nāturasya mumūrṣataḥ |[^1047] 81.51\*911:7 ||
 
 tad yuddham abhavad ghoraṃ teṣāṃ devāsuropamam  
 alpānāṃ bahubhiḥ sārdhaṃ vyatiṣaktarathadvipam //[^1048] 81.52 //
 
-ugrasenaṃ puraskṛtya vāsudevahalāyudhau | // 81.52x912-1 //
+ugrasenaṃ puraskṛtya vāsudevahalāyudhau | 81.52\*912:1 ||
 
-rathasthāv abhivartetāṃ yuddhāya raṇakovidau | // 81.52x912-2 //
+rathasthāv abhivartetāṃ yuddhāya raṇakovidau | 81.52\*912:2 ||
 
 nagarān niḥsṛtau dṛṣṭvā vasudevasutāv ubau  
 kṣubdhaṃ naravarānīkaṃ trastasaṃmūḍhavāhanam // 81.53 //
@@ -17383,7 +17383,7 @@ sāyudhapragrahau vīrau tāv anyonyamayāv ubhau
 pūrvajānujasaṃjñau tau rāmagovindalakṣaṇau  
 dviṣatsu pratikurvāṇau parākrāntau yatheśvarau //[^1050] 81.66 //
 
-viceratur yathā devau vasudevasutāv ubhau | // 81.66x914 //
+viceratur yathā devau vasudevasutāv ubhau | 81.66\*914 ||
 
 halam udyamya rāmas tu sarpendram iva kopitaḥ  
 cacāra samare vīro dviṣatām antako yathā // 81.67 //
@@ -17408,7 +17408,7 @@ kṣipraṃ samabhivartadhvaṃ mama vākyena coditāḥ[^1051]
 atha vā tiṣṭhata rathaiḥ prekṣakāḥ samavasthitāḥ |  
 yāvad etau raṇe gopau preṣayāmi yamakṣayam //[^1052] 81.73 //
 
-sthito 'smi yuddhe saṃrabdhaḥ kṣatriyā vijayāya hi | // 81.73x916 //
+sthito 'smi yuddhe saṃrabdhaḥ kṣatriyā vijayāya hi | 81.73\*916 ||
 
 tatas te kṣatriyāḥ sarve jarāsaṃdhena coditāḥ  
 sṛjantaḥ śarajālāni hṛṣṭā yoddhuṃ vyavasthitāḥ // 81.74 //
@@ -17425,83 +17425,83 @@ raṇe te 'bhigatā rejuḥ syandanasthā mahīkṣitaḥ // 81.77 //
 te yuddharāgā rathino vyagāhanta yudhāṃ varāḥ  
 gadābhiś caiva gurvībhiḥ kṣepaṇīyaiś ca mudgaraiḥ //[^1053] 81.78 //
 
-etasminn antare tatra devānāṃ nandivardhanaḥ |[^1054] // 81.78x917 //
+etasminn antare tatra devānāṃ nandivardhanaḥ |[^1054] 81.78\*917 ||
 
-etasminn antare rājā jarāsaṃdhaḥ pratāpavān | // 81.78x918-1 //
+etasminn antare rājā jarāsaṃdhaḥ pratāpavān | 81.78\*918:1 ||
 
-dadhmau śaṅkhaṃ mahānādaṃ diśaḥ sarvā vinādayan || 81.78x918-2 ||
+dadhmau śaṅkhaṃ mahānādaṃ diśaḥ sarvā vinādayan || 81.78\*918:2 ||
 
-tac chrutvā devadevo 'pi pāñcajanyam anuttamam | // 81.78x918-3 //
+tac chrutvā devadevo 'pi pāñcajanyam anuttamam | 81.78\*918:3 ||
 
-yasya nādena vitrastā divisthāḥ sarvadevatāḥ | // 81.78x918-4 //
+yasya nādena vitrastā divisthāḥ sarvadevatāḥ | 81.78\*918:4 ||
 
-kim u sainyāni sarvāṇi vitrastānīti kā kathā | // 81.78x918-5 //
+kim u sainyāni sarvāṇi vitrastānīti kā kathā | 81.78\*918:5 ||
 
 suparṇadhajam āsthāya kṛṣṇas tu ratham uttamam  
 tadābhyayāj jarāsaṃdhaṃ śarair vivyādha cāṣṭabhiḥ //[^1055] 81.79 //
 
-so 'pi vidhvāṣṭabhir viṣṇum ugrasenaṃ dadarśa ha | // 81.79x919-1 //
+so 'pi vidhvāṣṭabhir viṣṇum ugrasenaṃ dadarśa ha | 81.79\*919:1 ||
 
-pārśvasthaṃ ca harer āha śṛṇu rājan vaco mama || 81.79x919-2 ||
+pārśvasthaṃ ca harer āha śṛṇu rājan vaco mama || 81.79\*919:2 ||
 
-tvaṃ kim āsīn nṛpo rānan vṛṣṇīnāṃ sāṃprataṃ vada | // 81.79x919-3 //
+tvaṃ kim āsīn nṛpo rānan vṛṣṇīnāṃ sāṃprataṃ vada | 81.79\*919:3 ||
 
-ajñānām agraṇīḥ sa tvaṃ ko 'nyas tvatsadṛśo bhuvi || 81.79x919-4 ||
+ajñānām agraṇīḥ sa tvaṃ ko 'nyas tvatsadṛśo bhuvi || 81.79\*919:4 ||
 
-yat tu dattaṃ kilānena piṇḍam ātmajaghātinā | // 81.79x919-5 //
+yat tu dattaṃ kilānena piṇḍam ātmajaghātinā | 81.79\*919:5 ||
 
-tad bhuṅkte tad bhavān nityaṃ vadāndha kim ataḥ param || 81.79x919-6 ||
+tad bhuṅkte tad bhavān nityaṃ vadāndha kim ataḥ param || 81.79\*919:6 ||
 
-hatvā cāyaṃ sutaṃ śauris tava rājaka nirdayaḥ | // 81.79x919-7 //
+hatvā cāyaṃ sutaṃ śauris tava rājaka nirdayaḥ | 81.79\*919:7 ||
 
-tvām eva rājye saṃsthāpya sāṃprataṃ yuddhalālasaḥ || 81.79x919-8 ||
+tvām eva rājye saṃsthāpya sāṃprataṃ yuddhalālasaḥ || 81.79\*919:8 ||
 
-tasya bhṛtyatvam āyāsi rājaśabdaṃ samudvahan | // 81.79x919-9 //
+tasya bhṛtyatvam āyāsi rājaśabdaṃ samudvahan | 81.79\*919:9 ||
 
-kevalaṃ vayasā vṛddho na tu jñānena rājaka || 81.79x919-10 ||
+kevalaṃ vayasā vṛddho na tu jñānena rājaka || 81.79\*919:10 ||
 
-nirlajja bhogasaṃsakta kṣudrajanto nṛpādhama | // 81.79x919-11 //
+nirlajja bhogasaṃsakta kṣudrajanto nṛpādhama | 81.79\*919:11 ||
 
-ito yāhi vṛthāvṛddha tvāṃ draṣṭuṃ nāham utsahe || 81.79x919-12 ||
+ito yāhi vṛthāvṛddha tvāṃ draṣṭuṃ nāham utsahe || 81.79\*919:12 ||
 
-atha yuddhaṃ samālipsuḥ kṣaṇaṃ tiṣṭha mamāgrataḥ | // 81.79x919-13 //
+atha yuddhaṃ samālipsuḥ kṣaṇaṃ tiṣṭha mamāgrataḥ | 81.79\*919:13 ||
 
-haniṣye tvāṃ hi sabalaṃ sahariṃ sabalaṃ tathā || 81.79x919-14 ||
+haniṣye tvāṃ hi sabalaṃ sahariṃ sabalaṃ tathā || 81.79\*919:14 ||
 
-ity uktvā dhanur ādāya tasthau tatpuratas tadā || 81.79x919-15 ||
+ity uktvā dhanur ādāya tasthau tatpuratas tadā || 81.79\*919:15 ||
 
-tac chrutva roṣatāmrākṣo babhāṣe māgadhaṃ hariḥ | // 81.79x919-16 //
+tac chrutva roṣatāmrākṣo babhāṣe māgadhaṃ hariḥ | 81.79\*919:16 ||
 
-antardhānaṃ gatas tasmād gomantāt parvatottamāt || 81.79x919-17 ||
+antardhānaṃ gatas tasmād gomantāt parvatottamāt || 81.79\*919:17 ||
 
-tvam idānīṃ samāyāsi balaiḥ sarvaiḥ samanvitaḥ | // 81.79x919-18 //
+tvam idānīṃ samāyāsi balaiḥ sarvaiḥ samanvitaḥ | 81.79\*919:18 ||
 
-sthito 'smi yuddhasaṃrabdhaḥ kṣatriyāṇāṃ kṣayāvahaḥ || 81.79x919-19 ||
+sthito 'smi yuddhasaṃrabdhaḥ kṣatriyāṇāṃ kṣayāvahaḥ || 81.79\*919:19 ||
 
-sa evāsmi śiśū rājan bhavān api sa eva hi | // 81.79x919-20 //
+sa evāsmi śiśū rājan bhavān api sa eva hi | 81.79\*919:20 ||
 
-naitad yuktaṃ vṛthā rājann ugrasenaṃ prabhāṣitum | // 81.79x919-21 //
+naitad yuktaṃ vṛthā rājann ugrasenaṃ prabhāṣitum | 81.79\*919:21 ||
 
-mām eva vada rājendra śatrur asmi tava prabho | // 81.79x919-22 //
+mām eva vada rājendra śatrur asmi tava prabho | 81.79\*919:22 ||
 
-drakṣyase yat kṛtaṃ rājan mayā sāṃpratam īdṛśam || 81.79x919-23 ||
+drakṣyase yat kṛtaṃ rājan mayā sāṃpratam īdṛśam || 81.79\*919:23 ||
 
-atha kiṃ bahunoktena śiraś chetsyāmi te nṛpa | // 81.79x919-24 //
+atha kiṃ bahunoktena śiraś chetsyāmi te nṛpa | 81.79\*919:24 ||
 
-na karoṣi yadi tvaṃ hi rājendrādya palāyanam || 81.79x919-25 ||
+na karoṣi yadi tvaṃ hi rājendrādya palāyanam || 81.79\*919:25 ||
 
-ity uktvā pañcaviṃśatyā nṛpaṃ vivyādha keśavaḥ | // 81.79x919-26 //
+ity uktvā pañcaviṃśatyā nṛpaṃ vivyādha keśavaḥ | 81.79\*919:26 ||
 
 sārathiṃ cāsya vivyādha pañcabhir niśitaiḥ śaraiḥ  
 jaghāna turagāṃś cājau yatamānasya vīryavān //[^1056] 81.80 //
 
-dhanuś ciccheda rājendra jarāsaṃdhasya keśavaḥ | // 81.80x920-1 //
+dhanuś ciccheda rājendra jarāsaṃdhasya keśavaḥ | 81.80\*920:1 ||
 
-dhvajaṃ cāsya praciccheda sārathiṃ ca jaghāna ha || 81.80x920-2 ||
+dhvajaṃ cāsya praciccheda sārathiṃ ca jaghāna ha || 81.80\*920:2 ||
 
-rathaṃ cāsya praciccheda sarvakṣatrasya paśyataḥ | // 81.80x920-3 //
+rathaṃ cāsya praciccheda sarvakṣatrasya paśyataḥ | 81.80\*920:3 ||
 
-viratho vidhanuṣkaś ca tasthau bhūtalam āsthitaḥ | // 81.80x920-4 //
+viratho vidhanuṣkaś ca tasthau bhūtalam āsthitaḥ | 81.80\*920:4 ||
 
 taṃ kṛcchragatam ājñāya citraseno mahārathaḥ  
 senānīḥ kauśikaś caiva kṛṣṇaṃ vivyādhatuḥ śaraiḥ // 81.81 //
@@ -17510,7 +17510,7 @@ tribhir vivyādha saṃsaktaṃ baladevaṃ ca kauśikaḥ
 baladevo dhanuś cāsya bhallenājau dvidhākarot  
 javenābhyardayac cāpi tān arīñ śaravṛṣṭibhiḥ //[^1057] 81.82 //
 
-bahubhir bahudhā vīraḥ samantāt svarṇabhūṣaṇaiḥ | // 81.82x921 //
+bahubhir bahudhā vīraḥ samantāt svarṇabhūṣaṇaiḥ | 81.82\*921 ||
 
 taṃ citrasenaḥ saṃrabdho vivyādha navabhiḥ śaraiḥ  
 kauśikaḥ pañcabhiś cāpi jarāsaṃdhaś ca saptabhiḥ // 81.83 //
@@ -17557,18 +17557,18 @@ sisṛkṣatas tu nārācāṃś citrasenavadhaiṣiṇaḥ
 dhanuś ciccheda rāmasya jarāsaṃdho mahābalaḥ  
 gadayā ca jaghānāśvān kopāt sa magadheśvaraḥ //[^1060] 81.87 //
 
-rāmaṃ cābhyadravad vīro jarāsaṃdho mahābalaḥ | // 81.87x923 //
+rāmaṃ cābhyadravad vīro jarāsaṃdho mahābalaḥ | 81.87\*923 ||
 
 ādāya musalaṃ rāmo jarāsaṃdham upādravat  
 tayos tu yuddham abhavat parasparavadhaiṣiṇoḥ //[^1061] 81.88 //
 
-citrasenas tu saṃsaktaṃ dṛṣṭvā rāmeṇa māgadham | // 81.88x924-1 //
+citrasenas tu saṃsaktaṃ dṛṣṭvā rāmeṇa māgadham | 81.88\*924:1 ||
 
-ratham anyaṃ samāruhya jarāsaṃdham avārayat || 81.88x924-2 ||
+ratham anyaṃ samāruhya jarāsaṃdham avārayat || 81.88\*924:2 ||
 
-tato balena mahatā gajānīkena cāpy atha | // 81.88x924-3 //
+tato balena mahatā gajānīkena cāpy atha | 81.88\*924:3 ||
 
-ubhayor antare tābhyāṃ saṃkulaṃ samapadyata | // 81.88x924-4 //
+ubhayor antare tābhyāṃ saṃkulaṃ samapadyata | 81.88\*924:4 ||
 
 tataḥ sainyena mahatā jarāsaṃdho 'bhisaṃvṛtaḥ  
 rāmakṛṣṇāgragān bhojān āsasāda mahābalaḥ // 81.89 //
@@ -17588,7 +17588,7 @@ anyonyam abhigarjantaḥ śūrās tatrāvatasthire // 81.93 //
 rathinaḥ sādinaś caiva pattayaś ca sahasraśaḥ  
 gajāś cātibalās tatra saṃnipetur abhītavat //[^1062] 81.94 //
 
-tatas teṣāṃ mahārāja nṛpāṇāṃ jayakāṅkṣiṇām | // 81.94x925 //
+tatas teṣāṃ mahārāja nṛpāṇāṃ jayakāṅkṣiṇām | 81.94\*925 ||
 
 sa saṃprahāras tumulas tyaktvā prāṇān avartata  
 vṛṣṇībhiḥ saha yodhānāṃ jarāsaṃdhasya dāruṇaḥ // 81.95 //
@@ -17625,7 +17625,7 @@ evaṃ yuddham abhūt teṣāṃ śūrāṇāṃ harṣavardhanam |
 bhīrūṇāṃ trāsajananaṃ yamarāṣṭravivardhanam |  
 rājabhiś cāpi bahubhir veṇudārimukhaiḥ saha //[^1065][^1066] 81.104 //
 
-pratīcyaiś ca balodagrair dhārtarāṣṭraiś ca pālitam | // 81.104x928 //
+pratīcyaiś ca balodagrair dhārtarāṣṭraiś ca pālitam | 81.104\*928 ||
 
 [^1067]
 
@@ -17634,20 +17634,20 @@ vaiśaṃpāyana uvāca
 tato yuddhāni vṛṣṇīnāṃ babhūva sumahānty atha  
 māgadhasya mahāmātyair nṛpaiś caivānuyāyibhiḥ //[^1068] 82.1 //
 
-dvaṃdvayuddhaṃ samabhavat senayor ubhayos tadā | // 82.1x929 //
+dvaṃdvayuddhaṃ samabhavat senayor ubhayos tadā | 82.1\*929 ||
 
 rukmiṇā vāsudevasya bhīṣmakasyāhukena ca  
 krāthasya vasudevena kauśikasya ca babhruṇā  
 gadena cedirājasya dantavaktrasya śaṃbhunā //[^1069] 82.2 //
 
-vindānuvindāv āvantyau yuyudhānena saṃgatau | // 82.2x930-1 //
+vindānuvindāv āvantyau yuyudhānena saṃgatau | 82.2\*930:1 ||
 
-ekalavyo mahārāja pradyumnenātha saṃgataḥ | // 82.2x930-2 //
+ekalavyo mahārāja pradyumnenātha saṃgataḥ | 82.2\*930:2 ||
 
 tathānyair vṛṣṇivīrāṇāṃ nṛpāṇāṃ ca mahātmanām  
 yuddham āsīd dhi sainyānāṃ sainikair bharatarṣabha //[^1070] 82.3 //
 
-ahāni pañca caikaṃ ca ṣaṭ saptāṣṭau ca dāruṇam | // 82.3x931 //
+ahāni pañca caikaṃ ca ṣaṭ saptāṣṭau ca dāruṇam | 82.3\*931 ||
 
 gajair gajā hayair aśvāḥ padātāś ca padātibhiḥ  
 rathā rathair vimiśraiś ca yodhā yuyudhire nṛpa // 82.4 //
@@ -17655,11 +17655,11 @@ rathā rathair vimiśraiś ca yodhā yuyudhire nṛpa // 82.4 //
 jarāsaṃdhasya rajñas tu rāmeṇāsīt samāgamaḥ  
 mahendrasyeva vṛtreṇa dāruṇo lomaharṣaṇaḥ //[^1071][^1072] 82.5 //
 
-avekṣya rukmiṇīṃ kṛṣṇo rukmiṇaṃ na vyapothayat || 82.5x932-1 ||
+avekṣya rukmiṇīṃ kṛṣṇo rukmiṇaṃ na vyapothayat || 82.5\*932:1 ||
 
-jvalanārkāṃśusaṃkāśān āśīviṣaviṣopamān | // 82.5x932-2 //
+jvalanārkāṃśusaṃkāśān āśīviṣaviṣopamān | 82.5\*932:2 ||
 
-vārayām āsa kṛṣṇo vai śarāṃs tasya tu śikṣayā |[^1073] // 82.5x932-3 //
+vārayām āsa kṛṣṇo vai śarāṃs tasya tu śikṣayā |[^1073] 82.5\*932:3 ||
 
 anyeṣāṃ sumahān āsīd balaughānāṃ parikṣayaḥ  
 ubhayoḥ senayo rājan māṃsaśoṇitakardamaḥ // 82.6 //
@@ -17671,9 +17671,9 @@ tasmin vimarde yodhānāṃ saṃkhyāvyaktir na vidyate // 82.7 //
 rathī rāmo jarāsaṃdhaṃ śarair āśīviṣopamaiḥ  
 āvṛnvann abhyayād vīras taṃ ca rājā sa māgadhaḥ //[^1075] 82.8 //
 
-abhyavartata vegena syandanenāśugāminā | // 82.8x934-1 //
+abhyavartata vegena syandanenāśugāminā | 82.8\*934:1 ||
 
-anyonyaṃ vividhair astrair vidhvā vidhvā vinedatuḥ | // 82.8x934-2 //
+anyonyaṃ vividhair astrair vidhvā vidhvā vinedatuḥ | 82.8\*934:2 ||
 
 tau kṣīnaśastrau virathau hatāśvau hatasārathī  
 gade gṛhītvā vikrāntāv anyonyam abhidhāvatām // 82.9 //
@@ -17690,7 +17690,7 @@ mattāv iva gajau yuddhe anyonyam abhidhāvatām // 82.12 //
 tato devāḥ sagandharvāḥ siddhāś ca paramarṣayaḥ  
 samantataś cāpsarasaḥ samājagmuḥ sahasraśaḥ //[^1076] 82.13 //
 
-pitāmahaś ca bhagavān yuddhaṃ draṣṭuṃ samāgataḥ | // 82.13x935 //
+pitāmahaś ca bhagavān yuddhaṃ draṣṭuṃ samāgataḥ | 82.13\*935 ||
 
 tad devayakṣagandharva maharṣibhir alaṃkṛtam  
 śuśubhe 'bhyadhikaṃ rājan divaṃ jyotir gaṇair iva // 82.14 //
@@ -17710,79 +17710,79 @@ gadā gadābhṛtāṃ śreṣṭhaṃ vindhyaṃ girim ivācalam // 82.18 //
 rāmasya tu gadāvegaṃ vīryāt sa magadheśvaraḥ  
 sehe dhairyeṇa mahatā śikṣayā ca vyapohayat //[^1077] 82.19 //
 
-evaṃ tau tatra saṃgrāme vicarantau mahābalau | // 82.19x936-1 //
+evaṃ tau tatra saṃgrāme vicarantau mahābalau | 82.19\*936:1 ||
 
-maṇḍalāni vicitrāṇi viceratur ariṃdamau || 82.19x936-2 ||
+maṇḍalāni vicitrāṇi viceratur ariṃdamau || 82.19\*936:2 ||
 
-vyāyacchantau ciraṃ kālaṃ pariśrāntau ca tasthatuḥ | // 82.19x936-3 //
+vyāyacchantau ciraṃ kālaṃ pariśrāntau ca tasthatuḥ | 82.19\*936:3 ||
 
-samāśvāsya muhūrtaṃ tu punar anyonyam āhatām || 82.19x936-4 ||
+samāśvāsya muhūrtaṃ tu punar anyonyam āhatām || 82.19\*936:4 ||
 
-evaṃ tau yodhamukhyau tu samaṃ yuyudhatuś ciram | // 82.19x936-5 //
+evaṃ tau yodhamukhyau tu samaṃ yuyudhatuś ciram | 82.19\*936:5 ||
 
-na ca tau yuddhavaimukhyam ubhāv eva prajagmatuḥ || 82.19x936-6 ||
+na ca tau yuddhavaimukhyam ubhāv eva prajagmatuḥ || 82.19\*936:6 ||
 
-athāpaśyad gadāyuddhe viśeṣaṃ tasya vīryavān | // 82.19x936-7 //
+athāpaśyad gadāyuddhe viśeṣaṃ tasya vīryavān | 82.19\*936:7 ||
 
-rāmaḥ kruddho gadāṃ tyaktvā jagrāha musalottamam || 82.19x936-8 ||
+rāmaḥ kruddho gadāṃ tyaktvā jagrāha musalottamam || 82.19\*936:8 ||
 
-tam udyataṃ tadā dṛṣṭvā musalaṃ ghoradarśanam | // 82.19x936-9 //
+tam udyataṃ tadā dṛṣṭvā musalaṃ ghoradarśanam | 82.19\*936:9 ||
 
-amoghaṃ baladevena kruddhena tu mahāraṇe |[^1078] // 82.19x936-10 //
+amoghaṃ baladevena kruddhena tu mahāraṇe |[^1078] 82.19\*936:10 ||
 
-kruddho 'tha rāmabhadras tu gadayā taṃ jagāma ha | // 82.19x937-1 //
+kruddho 'tha rāmabhadras tu gadayā taṃ jagāma ha | 82.19\*937:1 ||
 
-jarāsaṃdho 'tha gadayā balabhadraṃ samāhanat || 82.19x937-2 ||
+jarāsaṃdho 'tha gadayā balabhadraṃ samāhanat || 82.19\*937:2 ||
 
-prathamas tv atha rāmeṇa gadāpādaḥ samādade | // 82.19x937-3 //
+prathamas tv atha rāmeṇa gadāpādaḥ samādade | 82.19\*937:3 ||
 
-dvitīyo magadhendreṇa tṛtīyaṃ tu halāyudhaḥ | // 82.19x937-4 //
+dvitīyo magadhendreṇa tṛtīyaṃ tu halāyudhaḥ | 82.19\*937:4 ||
 
-caturthaṃ tu jarāsaṃdhaḥ pañcamaṃ tu yadūdvahaḥ || 82.19x937-5 ||
+caturthaṃ tu jarāsaṃdhaḥ pañcamaṃ tu yadūdvahaḥ || 82.19\*937:5 ||
 
-tayoḥ pādaprahāraś ca cālayām āsa medinīm || 82.19x937-6 ||
+tayoḥ pādaprahāraś ca cālayām āsa medinīm || 82.19\*937:6 ||
 
-tato devāḥ sagandharvā yakṣāś ca paramarṣayaḥ | // 82.19x937-7 //
+tato devāḥ sagandharvā yakṣāś ca paramarṣayaḥ | 82.19\*937:7 ||
 
-bhītāḥ svastīti caivāhur lokānāṃ brahmaṇaś ca ha || 82.19x937-8 ||
+bhītāḥ svastīti caivāhur lokānāṃ brahmaṇaś ca ha || 82.19\*937:8 ||
 
-tataḥ kruddho jarāputras tāḍayām āsa vakṣasi | // 82.19x937-9 //
+tataḥ kruddho jarāputras tāḍayām āsa vakṣasi | 82.19\*937:9 ||
 
-śoṇitaṃ codvaman rāmaḥ śramaṃ ca samavāpa ha || 82.19x937-10 ||
+śoṇitaṃ codvaman rāmaḥ śramaṃ ca samavāpa ha || 82.19\*937:10 ||
 
-viśramya bhūmau kiṃcit tu punar utthāya yādavaḥ | // 82.19x937-11 //
+viśramya bhūmau kiṃcit tu punar utthāya yādavaḥ | 82.19\*937:11 ||
 
-āhatya gadayā mūrdhni siṃhanādaṃ samānadat || 82.19x937-12 ||
+āhatya gadayā mūrdhni siṃhanādaṃ samānadat || 82.19\*937:12 ||
 
-papāta ca mahīṃ vīro gatāsur iva niḥśvasan | // 82.19x937-13 //
+papāta ca mahīṃ vīro gatāsur iva niḥśvasan | 82.19\*937:13 ||
 
-hato hato jarāsaṃdha ity ūcur yādaveśvarāḥ || 82.19x937-14 ||
+hato hato jarāsaṃdha ity ūcur yādaveśvarāḥ || 82.19\*937:14 ||
 
-saṃjñāṃ ca pratilabhyāśu jarāsaṃdhaḥ pratāpavān | // 82.19x937-15 //
+saṃjñāṃ ca pratilabhyāśu jarāsaṃdhaḥ pratāpavān | 82.19\*937:15 ||
 
-gadayā ca samājaghne vakṣasy eva halāyudham || 82.19x937-16 ||
+gadayā ca samājaghne vakṣasy eva halāyudham || 82.19\*937:16 ||
 
-mūrcchāṃ caiva samāpede saṃjñāṃ ca pratilabdhavān | // 82.19x937-17 //
+mūrcchāṃ caiva samāpede saṃjñāṃ ca pratilabdhavān | 82.19\*937:17 ||
 
-tato rudhirarāśis tu babhau jalam ivodgataḥ || 82.19x937-18 ||
+tato rudhirarāśis tu babhau jalam ivodgataḥ || 82.19\*937:18 ||
 
-gadājarjarasarvāṅgau rejatuḥ kiṃśukāv iva | // 82.19x937-19 //
+gadājarjarasarvāṅgau rejatuḥ kiṃśukāv iva | 82.19\*937:19 ||
 
-samādīptau tu rājendra virathau vidhanurdharau || 82.19x937-20 ||
+samādīptau tu rājendra virathau vidhanurdharau || 82.19\*937:20 ||
 
-gadāhatau mahāvīrau kevalau yuddharaṅginau | // 82.19x937-21 //
+gadāhatau mahāvīrau kevalau yuddharaṅginau | 82.19\*937:21 ||
 
-śuśubhāte gadāhastau parasparavadhaiṣiṇau || 82.19x937-22 ||
+śuśubhāte gadāhastau parasparavadhaiṣiṇau || 82.19\*937:22 ||
 
-dvāv eva mṛtyū rājendra saṃgatāv iva śobhitau || 82.19x937-23 ||
+dvāv eva mṛtyū rājendra saṃgatāv iva śobhitau || 82.19\*937:23 ||
 
-tataḥ kruddho haladharaś chettum aicchaj jarāsutam | // 82.19x937-24 //
+tataḥ kruddho haladharaś chettum aicchaj jarāsutam | 82.19\*937:24 ||
 
-ūrū ca pothayām āsa gadayā rājasaṃsadi || 82.19x937-25 ||
+ūrū ca pothayām āsa gadayā rājasaṃsadi || 82.19\*937:25 ||
 
-ūrvo raktaṃ samāpede majjā samabhavat tataḥ | // 82.19x937-26 //
+ūrvo raktaṃ samāpede majjā samabhavat tataḥ | 82.19\*937:26 ||
 
-tato halī jarāsaṃdhaṃ śiraś chettum udaikṣata | // 82.19x937-27 //
+tato halī jarāsaṃdhaṃ śiraś chettum udaikṣata | 82.19\*937:27 ||
 
 tato 'ntarikṣe vāg āsīt susvarā lokasākṣiṇī[^1079]  
 uvāca baladevaṃ taṃ samudyatahalāyudham |  
@@ -17798,37 +17798,37 @@ tau vyupāramatāṃ caiva vṛṣṇayas te ca pārthivāḥ // 82.22 //
 prasaktam abhavad yuddhaṃ teṣām eva mahātmanām  
 dīrghakālaṃ mahārāja nighnatām itaretarām //[^1080] 82.23 //
 
-te sarve nirjitā rājan kṛṣṇena ripughātinā | // 82.23x939-1 //
+te sarve nirjitā rājan kṛṣṇena ripughātinā | 82.23\*939:1 ||
 
-jarāsaṃdhena sahitā viprajagmur yathāgatam | // 82.23x939-2 //
+jarāsaṃdhena sahitā viprajagmur yathāgatam | 82.23\*939:2 ||
 
 parājite tv apakrānte jarāsaṃdhe mahīpatau  
 astaṃ yāte dinakare nānusasrus tadā niśi //[^1081] 82.24 //
 
-vṛṣṇayaś ca mahābhāgāḥ kṛṣṇasaṃkarṣaṇāśrayāḥ | // 82.24x940 //
+vṛṣṇayaś ca mahābhāgāḥ kṛṣṇasaṃkarṣaṇāśrayāḥ | 82.24\*940 ||
 
 samānīya svasainyaṃ tu labdhalakṣyā mahābalāḥ  
 purīṃ praviviśur hṛṣṭāḥ keśavenābhipūjitāḥ //[^1082] 82.25 //
 
-khāc cyutāny āyudhāny eva tāny evāntardadhus tadā || 82.25x941-1 ||
+khāc cyutāny āyudhāny eva tāny evāntardadhus tadā || 82.25\*941:1 ||
 
-jarāsaṃdho 'pi nṛpatir vimanāḥ svapuraṃ yayau | // 82.25x941-2 //
+jarāsaṃdho 'pi nṛpatir vimanāḥ svapuraṃ yayau | 82.25\*941:2 ||
 
-rājānaś cānugā ye 'sya svarāṣṭrāṇy eva te yayuḥ | // 82.25x941-3 //
+rājānaś cānugā ye 'sya svarāṣṭrāṇy eva te yayuḥ | 82.25\*941:3 ||
 
 jarāsaṃdhaṃ tu te jitvā manyante naiva taṃ jitam  
 vṛṣṇayaḥ kuruśārdūla rājā hy atibalaḥ sa vai //[^1083] 82.26 //
 
-ko nāma hi jarāsaṃdhaṃ raṇe jetuṃ mahīpatiḥ | // 82.26x942-1 //
+ko nāma hi jarāsaṃdhaṃ raṇe jetuṃ mahīpatiḥ | 82.26\*942:1 ||
 
-śaknuyāl lokavikhyātaḥ sākṣād api śatakratuḥ | // 82.26x942-2 //
+śaknuyāl lokavikhyātaḥ sākṣād api śatakratuḥ | 82.26\*942:2 ||
 
 daśa cāṣṭau ca saṃgrāmāñ jarāsaṃdhasya yādavāḥ  
 dadur na cainaṃ samare hantuṃ śekur mahārathāḥ //[^1084] 82.27 //
 
-kṛṣṇas tu samare rājañ śaktimān api māgadham | // 82.27x943-1 //
+kṛṣṇas tu samare rājañ śaktimān api māgadham | 82.27\*943:1 ||
 
-anyo mṛtyur iti jñātvā na ca hiṃsitavān prabhuḥ | // 82.27x943-2 //
+anyo mṛtyur iti jñātvā na ca hiṃsitavān prabhuḥ | 82.27\*943:2 ||
 
 akṣauhiṇyo hi tasyāsan viṃśatir bharatarṣabha  
 jarāsaṃdhasya nṛpates tadarthaṃ yāḥ samāgatāḥ // 82.28 //
@@ -17836,18 +17836,18 @@ jarāsaṃdhasya nṛpates tadarthaṃ yāḥ samāgatāḥ // 82.28 //
 alpatvād abhibhūtās tu vṛṣṇayo bharatarṣabha  
 bārhadrathena rājendra rājabhiḥ sahitena vai //[^1085] 82.29 //
 
-bhūyaḥ kṛtvodyamaṃ prāyād yādavān kṛṣṇapālitān | // 82.29x944 //
+bhūyaḥ kṛtvodyamaṃ prāyād yādavān kṛṣṇapālitān | 82.29\*944 ||
 
 jitvā tu māgadhaṃ saṃkhye jarāsaṃdhaṃ mahīpatim  
 viharanti sma sukhino vṛṣṇisiṃhā mahārathāḥ //[^1086] 82.30 //
 
-ojas tejo balaṃ dhīr dhṛtir iti mahimā śrīr yaśo rūpam ājñā | // 82.30x945-1 //
+ojas tejo balaṃ dhīr dhṛtir iti mahimā śrīr yaśo rūpam ājñā | 82.30\*945:1 ||
 
-vīryaṃ cetyevamādīn paramaguṇagaṇān ye smaranto labhante | // 82.30x945-2 //
+vīryaṃ cetyevamādīn paramaguṇagaṇān ye smaranto labhante | 82.30\*945:2 ||
 
-yad bhaktānāṃ yam ājñāpy akhilajanamanaḥkṣobhaṇī naiti pārśvaṃ | // 82.30x945-3 //
+yad bhaktānāṃ yam ājñāpy akhilajanamanaḥkṣobhaṇī naiti pārśvaṃ | 82.30\*945:3 ||
 
-cetas tvaṃ tasya śaśvac caraṇakamalayor bhṛṅgatāṃ yāhi viṣṇoḥ | // 82.30x945-4 //
+cetas tvaṃ tasya śaśvac caraṇakamalayor bhṛṅgatāṃ yāhi viṣṇoḥ | 82.30\*945:4 ||
 
 [^1087]
 
@@ -17878,9 +17878,9 @@ adya smo nirvṛtās tāta yat tvāṃ paśyāma nirvṛtam // 83.7 //
 prītāś caiva vayaṃ vīra yat tvaṃ punar ihāgataḥ  
 vikhyātas triṣu lokeṣu rāmaḥ śatrubhayaṃkaraḥ //[^1089] 83.8 //
 
-yādavāś ca balodagrāḥ sarve saṃgrāmalālasāḥ | // 83.8x947-1 //
+yādavāś ca balodagrāḥ sarve saṃgrāmalālasāḥ | 83.8\*947:1 ||
 
-tiṣṭhanti nṛpaśārdūlā hy apramattā mahābalāḥ |[^1090] // 83.8x947-2 //
+tiṣṭhanti nṛpaśārdūlā hy apramattā mahābalāḥ |[^1090] 83.8\*947:2 ||
 
 vardhanīyā vayaṃ nūnaṃ tvayā yādavanandana  
 atha vā prāṇinas tāta ramante janmabhūmiṣu // 83.9 //
@@ -17897,15 +17897,15 @@ gomante ca śruto 'smābhiḥ kṣatriyaiḥ saha vigrahaḥ |
 daradasya vadhaś caiva jarāsaṃdhe ca yā matiḥ |[^1093]  
 tac cāyudhāvataraṇaṃ śrutaṃ naḥ paramāhave //[^1094] 83.12 //
 
-vadhaś caiva śṛgālasya karavīrapurottame |[^1095] // 83.12x950 //
+vadhaś caiva śṛgālasya karavīrapurottame |[^1095] 83.12\*950 ||
 
-tatsutasyābhiṣekaś ca nāgarāṇāṃ ca sāntvanam |[^1096] // 83.12x951 //
+tatsutasyābhiṣekaś ca nāgarāṇāṃ ca sāntvanam |[^1096] 83.12\*951 ||
 
-tatpatnīnāṃ pralāpaś ca śakradevābhiṣecanam |[^1097] // 83.12x952 //
+tatpatnīnāṃ pralāpaś ca śakradevābhiṣecanam |[^1097] 83.12\*952 ||
 
-mathurāyāvarodhaś ca jarāsaṃdhena dhīmatā | // 83.12x953-1 //
+mathurāyāvarodhaś ca jarāsaṃdhena dhīmatā | 83.12\*953:1 ||
 
-yuddhaṃ sarvair narendraiś ca yādavānāṃ mahātmanām | // 83.12x953-2 //
+yuddhaṃ sarvair narendraiś ca yādavānāṃ mahātmanām | 83.12\*953:2 ||
 
 mathurāyāṃ praveśaś ca kīrtanīyaḥ surair api  
 pratiṣṭhitā ca vasudhā śaṅkitāḥ sarvapārthivāḥ // 83.13 //
@@ -18029,16 +18029,16 @@ lokā hi yāvat sthāsyanti tāvat sthāsyati me yaśaḥ // 83.49 //
 
 vaiśaṃpāyana uvāca
 
-ity uktā sā tathā cakre yamunā rāmaśāsanam | // 83.49x958-1 //
+ity uktā sā tathā cakre yamunā rāmaśāsanam | 83.49\*958:1 ||
 
-anujñātā tu rāmeṇa yathāmārgaṃ jagāma sā | // 83.49x958-2 //
+anujñātā tu rāmeṇa yathāmārgaṃ jagāma sā | 83.49\*958:2 ||
 
 yamunākarṣaṇaṃ dṛṣṭvā savre te vrajavāsinaḥ  
 sādhu sādhv iti rāmāya praṇāmaṃ cakrire tadā //[^1103] 83.50 //
 
-namo 'stu te jagannātha balabhadra halāyudha | // 83.50x959-1 //
+namo 'stu te jagannātha balabhadra halāyudha | 83.50\*959:1 ||
 
-prasīda devadeveśa rāma rāmeti gopakāḥ | // 83.50x959-2 //
+prasīda devadeveśa rāma rāmeti gopakāḥ | 83.50\*959:2 ||
 
 tāṃ visṛjya mahāvegāṃ tāṃś ca sarvān vrajaukasaḥ  
 tataḥ saṃcintya manasā buddhyā niścitya caiva ha  
@@ -18053,9 +18053,9 @@ pratyagravanamālena vakṣasābhivirājatā // 83.53 //
 sa dṛṣṭvā tūrṇam āyāntaṃ rāmaṃ laṅgaladhāriṇam  
 sahasotthāya govindo dadāv āsanam uttamam //[^1104] 83.54 //
 
-abhivādya mahātmānaṃ balabhadraṃ janārdanaḥ | // 83.54x960-1 //
+abhivādya mahātmānaṃ balabhadraṃ janārdanaḥ | 83.54\*960:1 ||
 
-punaḥ praṇāmam akarot svāgataṃ te halāyudha | // 83.54x960-2 //
+punaḥ praṇāmam akarot svāgataṃ te halāyudha | 83.54\*960:2 ||
 
 upaviṣṭaṃ tato rāmaṃ papraccha kuśalaṃ vraje  
 bāndhaveṣu ca sarveṣu goṣu caiva janārdanaḥ // 83.55 //
@@ -18073,7 +18073,7 @@ vaiśaṃpāyana uvāca
 kasyacit tv atha kālasya sabhāyāṃ yadusaṃsadi  
 babhāṣe puṇḍarīkākṣo hetumad vākyam uttamam //[^1106] 84.1 //
 
-śrūyatāṃ yādavā vākyaṃ sarve cāvahitā mama | // 84.1x961 //
+śrūyatāṃ yādavā vākyaṃ sarve cāvahitā mama | 84.1\*961 ||
 
 yādavānām iyaṃ bhūmir mathurā rāṣṭravardhanī  
 vayaṃ caiveha saṃbhūtā vraje ca parivardhitāḥ // 84.2 //
@@ -18112,7 +18112,7 @@ sainyena tadvidhenaiva mathurām abhyupāgamat // 84.12 //
 tato jarāsaṃdhabalaṃ durnivāryaṃ mahat tadā  
 te kālayavanaṃ caiva śrutvaivaṃ pratipedire //[^1107] 84.13 //
 
-etasminn antare caiva yadūnāṃ nandivardhanaḥ | // 84.13x962 //
+etasminn antare caiva yadūnāṃ nandivardhanaḥ | 84.13\*962 ||
 
 keśavaḥ punarevāha yādavān satyasaṃgarān  
 adyaiva divasaḥ puṇyo niryāma sapadānugāḥ // 84.14 //
@@ -18273,7 +18273,7 @@ sāmādayo 'bhyupāyāś ca vihitās tasya sarvaśaḥ
 matto madabalābhyāṃ ca yuddham eva cikīrṣati  
 etāvān iha vāsaś ca kathito nāradena me //[^1113] 85.26 //
 
-etāvati ca vaktavyaṃ sāmaiva paramaṃ matam | // 85.26x966 //
+etāvati ca vaktavyaṃ sāmaiva paramaṃ matam | 85.26\*966 ||
 
 jarāsaṃdhaś ca no rājā nityam eva na mṛṣyate  
 tathānye pṛthivīpālā vṛṣṇicakrapratāpitāḥ // 85.27 //
@@ -18297,25 +18297,25 @@ tatas taṃ mudrayitvā tu svena dūtena hārayat
 nidarśanārthaṃ govindo bhīṣayāṇaś ca taṃ nṛpam  
 sa dūtaḥ kālayavanaṃ darśayām āsa taṃ ghaṭam //[^1115] 85.31 //
 
-idaṃ covāca rājānaṃ rājñāṃ samsadi dūtakaḥ | // 85.31x968-1 //
+idaṃ covāca rājānaṃ rājñāṃ samsadi dūtakaḥ | 85.31\*968:1 ||
 
-bho rājann āha kṛṣṇas tvāṃ kim ebhiḥ śalabhais tava | // 85.31x968-2 //
+bho rājann āha kṛṣṇas tvāṃ kim ebhiḥ śalabhais tava | 85.31\*968:2 ||
 
-aham ekas tavaiteṣāṃ samartho vāraṇe prabhuḥ || 85.31x968-3 ||
+aham ekas tavaiteṣāṃ samartho vāraṇe prabhuḥ || 85.31\*968:3 ||
 
-tvāṃ ca hatvā nṛpaśreṣṭha sabalaṃ sasuhṛdgaṇam | // 85.31x968-4 //
+tvāṃ ca hatvā nṛpaśreṣṭha sabalaṃ sasuhṛdgaṇam | 85.31\*968:4 ||
 
-idaṃ tava balaṃ rājan grahīṣyāmīti niścitam || 85.31x968-5 ||
+idaṃ tava balaṃ rājan grahīṣyāmīti niścitam || 85.31\*968:5 ||
 
-anyathā gaccha rājaṃs tvaṃ balenānena saṃyutaḥ | // 85.31x968-6 //
+anyathā gaccha rājaṃs tvaṃ balenānena saṃyutaḥ | 85.31\*968:6 ||
 
-ity uktvā darśayām āsa ghaṭaṃ kṛṣṇapracoditam | // 85.31x968-7 //
+ity uktvā darśayām āsa ghaṭaṃ kṛṣṇapracoditam | 85.31\*968:7 ||
 
 kālasarpopamaḥ kṛṣṇa ity uktvā bharatarṣabha  
 tat kālayavano budhvā trāsanaṃ yādavaiḥ kṛtam  
 pipīlikānāṃ caṇḍānāṃ pūrayām āsa taṃ ghaṭam //[^1116] 85.32 //
 
-ślokam ekaṃ likhitvā tu ghaṭamadhye 'kṣipat tadā | // 85.32x969 //
+ślokam ekaṃ likhitvā tu ghaṭamadhye 'kṣipat tadā | 85.32\*969 ||
 
 sa sarpo bahubhis tīkṣṇaiḥ sarvatas taiḥ pipīlikaiḥ  
 bhakṣyamāṇaḥ kilāṅgeṣu bhasmībhūto 'bhavat tadā // 85.33 //
@@ -18323,11 +18323,11 @@ bhakṣyamāṇaḥ kilāṅgeṣu bhasmībhūto 'bhavat tadā // 85.33 //
 taṃ mudrayitvātha ghaṭaṃ tathaiva yavanādhipaḥ  
 preṣayām āsa kṛṣṇāya bāhulyam upavarṇayan //[^1117] 85.34 //
 
-dūtānītaṃ harir dṛṣṭvā patraṃ tad vācayaṃs tadā | // 85.34x970-1 //
+dūtānītaṃ harir dṛṣṭvā patraṃ tad vācayaṃs tadā | 85.34\*970:1 ||
 
-bahubhir na viroddhavyaṃ durjayo 'pi mahājanaḥ | // 85.34x970-2 //
+bahubhir na viroddhavyaṃ durjayo 'pi mahājanaḥ | 85.34\*970:2 ||
 
-sphuran tam api nāgendraṃ bhakṣayiṣyanti kīṭikāḥ | // 85.34x970-3 //
+sphuran tam api nāgendraṃ bhakṣayiṣyanti kīṭikāḥ | 85.34\*970:3 ||
 
 vāsudevas tu taṃ dṛṣṭvā yogaṃ vihitam ātmanaḥ  
 utsṛjya mathurām āśu dvārakām abhijagmivān // 85.35 //
@@ -18344,21 +18344,21 @@ prekṣāpūrvaṃ ca kṛṣṇo 'pi niścakrāma mahābalaḥ // 85.38 //
 athānvagacchad govindaṃ jighṛkṣur yavaneśvaraḥ  
 na cainam aśakad rājā grahītuṃ yogadharmiṇam //[^1118] 85.39 //
 
-hastaprāptam ivātmānaṃ hariṇā sa pade pade | // 85.39x971-1 //
+hastaprāptam ivātmānaṃ hariṇā sa pade pade | 85.39\*971:1 ||
 
-nīto darśayatā dūraṃ yavaneśo 'drikandaram || 85.39x971-2 ||
+nīto darśayatā dūraṃ yavaneśo 'drikandaram || 85.39\*971:2 ||
 
 kālayavana uvāca
 
-palāyanaṃ yadukule jātasya tava nocitam | // 85.39x971-3 //
+palāyanaṃ yadukule jātasya tava nocitam | 85.39\*971:3 ||
 
-iti kṣipann anugato nainaṃ prāpāhatāśubhaḥ | // 85.39x971-4 //
+iti kṣipann anugato nainaṃ prāpāhatāśubhaḥ | 85.39\*971:4 ||
 
-evaṃ kṣipto 'pi bhagavān prāviśad girikandaram |[^1119] // 85.39x971-5 //
+evaṃ kṣipto 'pi bhagavān prāviśad girikandaram |[^1119] 85.39\*971:5 ||
 
-ko hi nāma jagannāthaṃ balād yātuṃ priyād ṛte | // 85.39x972-1 //
+ko hi nāma jagannāthaṃ balād yātuṃ priyād ṛte | 85.39\*972:1 ||
 
-hastaprāpta ivābhāti tasya gacchañ janārdanaḥ | // 85.39x972-2 //
+hastaprāpta ivābhāti tasya gacchañ janārdanaḥ | 85.39\*972:2 ||
 
 māndhātus tu suto rājā mucukundo mahāyaśāḥ[^1120]  
 yatra tiṣṭhati rājendras tatra cāśu viveśa vai |  
@@ -18382,7 +18382,7 @@ varadānaṃ ca devebhyas tejas tasya ca bhūpateḥ // 85.45 //
 anugamyamānaḥ kṛṣṇaś ca tena mlecchena śatruṇā  
 tāṃ guhāṃ mucukundasya praviveśa vinītavat //[^1121] 85.46 //
 
-pītāmbareṇa svīyena tam ācchādya sa bhūpatim | // 85.46x974 //
+pītāmbareṇa svīyena tam ācchādya sa bhūpatim | 85.46\*974 ||
 
 śiraḥsthāne tu rājarṣer mucukundasya keśavaḥ  
 saṃdarśanapathaṃ tyaktvā tasthau buddhimatāṃ varaḥ // 85.47 //
@@ -18411,40 +18411,40 @@ kṛtaṃ me sumahat kāryaṃ svasti te 'stu vrajāmy aham // 85.54 //
 vāsudevam athālakśya rājā hrasvaṃ pramāṇataḥ  
 parivṛttaṃ yugaṃ mene kālena mahatā tataḥ //[^1122] 85.55 //
 
-tam ālokya ghanaśyāmaṃ pītakauśeyavāsasam | // 85.55x975-1 //
+tam ālokya ghanaśyāmaṃ pītakauśeyavāsasam | 85.55\*975:1 ||
 
-śrīvatsavakṣasaṃ bhrājat kaustubhena virājitam || 85.55x975-2 ||
+śrīvatsavakṣasaṃ bhrājat kaustubhena virājitam || 85.55\*975:2 ||
 
-caturbhujaṃ rocamānaṃ vaijayantyā ca mālayā | // 85.55x975-3 //
+caturbhujaṃ rocamānaṃ vaijayantyā ca mālayā | 85.55\*975:3 ||
 
-cāruprasannavadanaṃ sphuran makarakuṇḍalam || 85.55x975-4 ||
+cāruprasannavadanaṃ sphuran makarakuṇḍalam || 85.55\*975:4 ||
 
-prekṣaṇīyaṃ trilokeśaṃ sānurāgasmitekṣaṇam | // 85.55x975-5 //
+prekṣaṇīyaṃ trilokeśaṃ sānurāgasmitekṣaṇam | 85.55\*975:5 ||
 
-apīcyavayasaṃ matta+ +mṛgendrodāravikramam || 85.55x975-6 ||
+apīcyavayasaṃ matta+ +mṛgendrodāravikramam || 85.55\*975:6 ||
 
-paryapṛcchan mahābuddhis tejasā tasya dharṣitaḥ | // 85.55x975-7 //
+paryapṛcchan mahābuddhis tejasā tasya dharṣitaḥ | 85.55\*975:7 ||
 
-śaṅkitaḥ śanakaiḥ kṛṣṇaṃ durdharṣam iva tejasā | // 85.55x975-8 //
+śaṅkitaḥ śanakaiḥ kṛṣṇaṃ durdharṣam iva tejasā | 85.55\*975:8 ||
 
 uvāca rājā govindaṃ ko bhavān kim ihāgataḥ  
 kaś ca kālaḥ prasuptasya yadi jānāsi kathyatām //[^1123] 85.56 //
 
-niḥśaṅko gatabhīḥ prāpto vipine girigahvare | // 85.56x976-1 //
+niḥśaṅko gatabhīḥ prāpto vipine girigahvare | 85.56\*976:1 ||
 
-padbhyāṃ padmapalāśābhyāṃ vicarasy urukaṇṭake || 85.56x976-2 ||
+padbhyāṃ padmapalāśābhyāṃ vicarasy urukaṇṭake || 85.56\*976:2 ||
 
-kiṃ svit tejasvināṃ tejo bhagavāṃs tvaṃ vibhāvasuḥ | // 85.56x976-3 //
+kiṃ svit tejasvināṃ tejo bhagavāṃs tvaṃ vibhāvasuḥ | 85.56\*976:3 ||
 
-sūryaḥ somo mahendro vā lokapālo 'paro 'pi vā || 85.56x976-4 ||
+sūryaḥ somo mahendro vā lokapālo 'paro 'pi vā || 85.56\*976:4 ||
 
-manye tvāṃ devadevānāṃ trayāṇāṃ puruṣarṣabham | // 85.56x976-5 //
+manye tvāṃ devadevānāṃ trayāṇāṃ puruṣarṣabham | 85.56\*976:5 ||
 
-yad bādhase guhādhvāntaṃ pradīpaḥ prabhayā yathā || 85.56x976-6 ||
+yad bādhase guhādhvāntaṃ pradīpaḥ prabhayā yathā || 85.56\*976:6 ||
 
-śuśrūṣatām avyalīkam asmākaṃ narapuṃgava | // 85.56x976-7 //
+śuśrūṣatām avyalīkam asmākaṃ narapuṃgava | 85.56\*976:7 ||
 
-svaṃ janma karma gotraṃ vā kathyatāṃ yadi rocate | // 85.56x976-8 //
+svaṃ janma karma gotraṃ vā kathyatāṃ yadi rocate | 85.56\*976:8 ||
 
 vāsudeva uvāca
 
@@ -18464,29 +18464,29 @@ avadhyo yo mayā saṃkhye bhaved varṣaśatair api // 85.60 //
 
 mucukunda uvāca
 
-yaduvaṃśodbhavaṃ devaṃ jānāmi śāśvataṃ vibhum | // 85.60x977-1 //
+yaduvaṃśodbhavaṃ devaṃ jānāmi śāśvataṃ vibhum | 85.60\*977:1 ||
 
-ādyaṃ puruṣam īśānam acyutaṃ madhusūdanam || 85.60x977-2 ||
+ādyaṃ puruṣam īśānam acyutaṃ madhusūdanam || 85.60\*977:2 ||
 
-purā gargeṇa kathitam aṣṭāviṃśatime yuge | // 85.60x977-3 //
+purā gargeṇa kathitam aṣṭāviṃśatime yuge | 85.60\*977:3 ||
 
-dvāparādau harer janma yaduvaṃśe bhaviṣyati || 85.60x977-4 ||
+dvāparādau harer janma yaduvaṃśe bhaviṣyati || 85.60\*977:4 ||
 
-namas tasmai bhagavate puruṣāya mahātmane | // 85.60x977-5 //
+namas tasmai bhagavate puruṣāya mahātmane | 85.60\*977:5 ||
 
-anantāya mahābāho viṣṇave prabhaviṣṇave || 85.60x977-6 ||
+anantāya mahābāho viṣṇave prabhaviṣṇave || 85.60\*977:6 ||
 
 vaiśaṃpāyana uvāca
 
-evaṃ stutas tadā viṣṇur mucukundena dhīmatā | // 85.60x977-7 //
+evaṃ stutas tadā viṣṇur mucukundena dhīmatā | 85.60\*977:7 ||
 
-vareṇa cchandayām āsa bhagavān acyutas tadā || 85.60x977-8 ||
+vareṇa cchandayām āsa bhagavān acyutas tadā || 85.60\*977:8 ||
 
-punar apy abravīt kṛṣṇo mucukundaṃ mahābhujam | // 85.60x977-9 //
+punar apy abravīt kṛṣṇo mucukundaṃ mahābhujam | 85.60\*977:9 ||
 
-tvadarthe 'py āgato vīra nāradena prabodhitaḥ | // 85.60x977-10 //
+tvadarthe 'py āgato vīra nāradena prabodhitaḥ | 85.60\*977:10 ||
 
-uttiṣṭhottiṣṭha bhadraṃ te yathākāmaṃ caratv iha | // 85.60x977-11 //
+uttiṣṭhottiṣṭha bhadraṃ te yathākāmaṃ caratv iha | 85.60\*977:11 ||
 
 ityuktaḥ sa tu kṛṣṇena nirjagāma guhāmukhāt[^1125]  
 anvīyamānaḥ kṛṣṇena kṛtakāryeṇa dhīmatā // 85.61 //
@@ -18495,7 +18495,7 @@ tato dadarśa pṛthivīm āvṛtāṃ hrasvakair naraiḥ
 alpotsāhair alpabalair alpavīryaparākramaiḥ  
 pareṇādhiṣṭhitaṃ caiva rājyaṃ kevalam ātmanaḥ //[^1126] 85.62 //
 
-yat syāt tvaddarśane puṇyaṃ tan me kṛṣṇa bhaved iti | // 85.62x978 //
+yat syāt tvaddarśane puṇyaṃ tan me kṛṣṇa bhaved iti | 85.62\*978 ||
 
 visarjayitvā govindaṃ praviveśa mahad vanam  
 himavantam agād rājā tapase dhṛtamānasaḥ // 85.63 //
@@ -18506,9 +18506,9 @@ tataḥ sa tapa āsthāya vinirmucya kalevaram
 vāsudevo 'pi dharmātmā upāyena mahāmanāḥ  
 ghātayitvātmanaḥ śatruṃ tat sainyaṃ pratyapadyata //[^1127] 85.65 //
 
-mucukundena mahātmanā | // 85.65abcx979-1 //
+mucukundena mahātmanā | 85.65abc\*979:1 ||
 
-mathurāṃ punarāgatya | // 85.65abcx979-2 //
+mathurāṃ punarāgatya | 85.65abc\*979:2 ||
 
 prabhūtarathahastyaśva+ +varmaśastrāyudhadhvajam  
 ādāyopayayau dhīmāṃs tat sainyaṃ nihateśvaram // 85.66 //
@@ -18516,17 +18516,17 @@ prabhūtarathahastyaśva+ +varmaśastrāyudhadhvajam
 nivedayām āsa tato narādhipe tad ugrasene pratipūrṇamānasaḥ  
 janārdano dvāravatīṃ ca tāṃ purīm aśobhayat tena dhanena bhūriṇā //[^1128][^1129] 85.67 //
 
-kṛṣṇāya ca namas tubhyaṃ rāmarāmāya te namaḥ | // 86.0x980-1 //
+kṛṣṇāya ca namas tubhyaṃ rāmarāmāya te namaḥ | 86.0\*980:1 ||
 
-vāmanāya namas tubhyaṃ kapilāya namo 'stu te || 86.0x980-2 ||
+vāmanāya namas tubhyaṃ kapilāya namo 'stu te || 86.0\*980:2 ||
 
-nānārūpa namas tubhyaṃ namas te karmasākṣiṇe | // 86.0x980-3 //
+nānārūpa namas tubhyaṃ namas te karmasākṣiṇe | 86.0\*980:3 ||
 
-viśvarūpa namas tubhyaṃ hṛṣīkeśāya te namaḥ || 86.0x980-4 ||
+viśvarūpa namas tubhyaṃ hṛṣīkeśāya te namaḥ || 86.0\*980:4 ||
 
-evaṃ saṃstūyamānaś ca mucukundena dhīmatā | // 86.0x980-5 //
+evaṃ saṃstūyamānaś ca mucukundena dhīmatā | 86.0\*980:5 ||
 
-uttarāṃ diśam āśritya tapam ācara sāttvikam | // 86.0x980-6 //
+uttarāṃ diśam āśritya tapam ācara sāttvikam | 86.0\*980:6 ||
 
 vaiśaṃpāyana uvāca
 
@@ -18666,9 +18666,9 @@ cakāra tasyāṃ puryāṃ vai deśe tridaśapūjite // 86.43 //
 tataḥ sā nirmitā kāntā purī dvāravatī tadā  
 mānasena prayatnena vaiṣṇavī viśvakarmaṇā //[^1131] 86.44 //
 
-vidhānavihitadvārā prākāravaraśobhitā | // 86.44x982-1 //
+vidhānavihitadvārā prākāravaraśobhitā | 86.44\*982:1 ||
 
-parikhācayasaṃguptā sāṭṭaprākāratoraṇā | // 86.44x982-2 //
+parikhācayasaṃguptā sāṭṭaprākāratoraṇā | 86.44\*982:2 ||
 
 kāntanārīnaragaṇā vaṇigbhir upaśobhitā  
 nānāpaṇyasamākīrṇā khecarīva ca gāṃ gatā // 86.45 //
@@ -18698,7 +18698,7 @@ kvacit kvacid udagrāgrair upāvṛttamahāpathā // 86.51 //
 tām āvasat purīṃ kṛṣṇaḥ sarvayādavanandanaḥ  
 abhipretajanākīrṇāṃ somaḥ kham iva bhāsayan //[^1133] 86.52 //
 
-viśvakarmakṛtāṃ divyāṃ ratnajālasamākulām | // 86.52x984 //
+viśvakarmakṛtāṃ divyāṃ ratnajālasamākulām | 86.52\*984 ||
 
 viśvakarmā ca tāṃ kṛtvā purīṃ śakrapurīm iva  
 jagāma tridivaṃ devo govindenābhipūjitaḥ // 86.53 //
@@ -18764,7 +18764,7 @@ sabhāṃ sudharmām ādāya punar āyān mahītalam // 86.71 //
 sudharmāṃ tāṃ sudharmāya kṛṣṇāyākliṣṭakāriṇe  
 devo devasabhāṃ dattvā vāyur antaradhīyata //[^1136] 86.72 //
 
-na bhayaṃ vidyate yatra sabhā sā dharmavatsalā | // 86.72x987 //
+na bhayaṃ vidyate yatra sabhā sā dharmavatsalā | 86.72\*987 ||
 
 dvāravatyās tu sā madhye keśavena niveśitā  
 sudharmā yadumukhyānāṃ devānāṃ tridive yathā // 86.73 //
@@ -18772,9 +18772,9 @@ sudharmā yadumukhyānāṃ devānāṃ tridive yathā // 86.73 //
 evaṃ sa divyair bhaumaiś ca jalajaiś cāvyayo hariḥ  
 dravyairalaṃkaroti sma purīṃ svāṃ pramadām iva //[^1137] 86.74 //
 
-śuśubhe sā purī ramyā ratnajālasamākulā | // 86.74x988-1 //
+śuśubhe sā purī ramyā ratnajālasamākulā | 86.74\*988:1 ||
 
-nānāpakṣisamākīrṇā prāsādair upaśobhitā |[^1138] // 86.74x988-2 //
+nānāpakṣisamākīrṇā prāsādair upaśobhitā |[^1138] 86.74\*988:2 ||
 
 maryādāś caiva saṃcakre śreṇīḥ prakṛtayas tathā  
 balādhyakṣāṃś ca yuktāṃś ca prakṛtīśāṃs tathaiva ca // 86.75 //
@@ -18791,9 +18791,9 @@ sthāpayām āsa matimān sarvakāryeṣv anantarān // 86.77 //
 ratheṣv atiratho yantā dārukaḥ keśavasya vai  
 yodhamukhyaś ca yodhānāṃ sātyakiḥ satyavikramaḥ //[^1140] 86.78 //
 
-ācāryo dhanuṣāṃ vede sākṣāddroṇa ivāparaḥ | // 86.78x990-1 //
+ācāryo dhanuṣāṃ vede sākṣāddroṇa ivāparaḥ | 86.78\*990:1 ||
 
-sātyakiḥ satyasaṃdhaś ca śatruhā yuddhadurmadaḥ | // 86.78x990-2 //
+sātyakiḥ satyasaṃdhaś ca śatruhā yuddhadurmadaḥ | 86.78\*990:2 ||
 
 vidhānam evaṃ kṛtvā sa kṛṣṇaḥ puryām aninditaḥ  
 mumude yadubhiḥ sārdhaṃ lokasraṣṭā mahītale // 86.79 //
@@ -18801,13 +18801,13 @@ mumude yadubhiḥ sārdhaṃ lokasraṣṭā mahītale // 86.79 //
 revatasyātha kanyāṃ ca revatīṃ śīlasaṃmatām  
 prāptavān baladevas tu kṛṣṇasyānumate tadā //[^1141] 86.80 //
 
-yaḥ sargajaiḥ suragaṇapriyakṛdbhir uccair | // 86.80x991-1 //
+yaḥ sargajaiḥ suragaṇapriyakṛdbhir uccair | 86.80\*991:1 ||
 
-dravyaiḥ samudranihitaiś ca samudrajātaiḥ | // 86.80x991-2 //
+dravyaiḥ samudranihitaiś ca samudrajātaiḥ | 86.80\*991:2 ||
 
-hṛdyām akārayad aśeṣajagal lalāmāṃ | // 86.80x991-3 //
+hṛdyām akārayad aśeṣajagal lalāmāṃ | 86.80\*991:3 ||
 
-śrīdvārakāṃ puravarīṃ tam upaimi viṣṇum | // 86.80x991-4 //
+śrīdvārakāṃ puravarīṃ tam upaimi viṣṇum | 86.80\*991:4 ||
 
 [^1142]
 
@@ -18816,19 +18816,19 @@ vaiśaṃpāyana uvāca
 etasminn eva kāle tu jarāsaṃdhaḥ pratāpavān  
 nṛpān udyojayām āsa cedirājapriyepsayā //[^1143] 87.1 //
 
-yathārhaṃ ca yathāyogaṃ praśrayaṃ pradadau nṛpaḥ | // 87.1x992-1 //
+yathārhaṃ ca yathāyogaṃ praśrayaṃ pradadau nṛpaḥ | 87.1\*992:1 ||
 
-vivāhaṃ ghoṣayām āsa śiśupālasya māgadhaḥ || 87.1x992-2 ||
+vivāhaṃ ghoṣayām āsa śiśupālasya māgadhaḥ || 87.1\*992:2 ||
 
-sarvam antaḥpuraṃ caiva vivāhe utsukaṃ kila | // 87.1x992-3 //
+sarvam antaḥpuraṃ caiva vivāhe utsukaṃ kila | 87.1\*992:3 ||
 
-śvobhūte tu vivāhasya caidyasyeti ca bhūmipāḥ | // 87.1x992-4 //
+śvobhūte tu vivāhasya caidyasyeti ca bhūmipāḥ | 87.1\*992:4 ||
 
-saṃnaddhāḥ samapadyantāṃ vibhavaiḥ svair yathākramam || 87.1x992-5 ||
+saṃnaddhāḥ samapadyantāṃ vibhavaiḥ svair yathākramam || 87.1\*992:5 ||
 
-śiśupālo 'pi rājā tu varaveṣeṇa saṃyutaḥ | // 87.1x992-6 //
+śiśupālo 'pi rājā tu varaveṣeṇa saṃyutaḥ | 87.1\*992:6 ||
 
-kumārair ātmatulyaiś ca niyamastho 'bhavat tadā |[^1144] // 87.1x992-7 //
+kumārair ātmatulyaiś ca niyamastho 'bhavat tadā |[^1144] 87.1\*992:7 ||
 
 bhīṣmakasya sutāyāṃ vai rukmiṇyāṃ rukmabhūṣaṇaḥ  
 śiśupālasya nṛpater vivāho bhavitā kila // 87.2 //
@@ -18848,25 +18848,25 @@ aṃśumantaṃ tathā krāthaṃ śrutarvāṇaṃ ca bhārata // 87.6 //
 nikṛttaśatruṃ kāliṅgaṃ gāndhārādhipatiṃ tathā  
 paṭuśaṃ ca mahābāhuṃ kāśyādhipatim eva ca //[^1145] 87.7 //
 
-sabhārhān sakalān sarvān dhārtarāṣṭrān mahābalān | // 87.7x993-1 //
+sabhārhān sakalān sarvān dhārtarāṣṭrān mahābalān | 87.7\*993:1 ||
 
-vindānuvindāv āvantyau bāhlikān saha bāhlikaiḥ || 87.7x993-2 ||
+vindānuvindāv āvantyau bāhlikān saha bāhlikaiḥ || 87.7\*993:2 ||
 
-saṃśaptakās tu te sarve āsyandā yavanās tathā | // 87.7x993-3 //
+saṃśaptakās tu te sarve āsyandā yavanās tathā | 87.7\*993:3 ||
 
-yavanasya sutaś cāpi ārṣāyaṇas tathā śakāḥ || 87.7x993-4 ||
+yavanasya sutaś cāpi ārṣāyaṇas tathā śakāḥ || 87.7\*993:4 ||
 
-svabhāvaś candrahāsaś ca pārasīkās tathāpare | // 87.7x993-5 //
+svabhāvaś candrahāsaś ca pārasīkās tathāpare | 87.7\*993:5 ||
 
-virāṭo drupadaś caiva jayadrathavidūrathau |[^1146] // 87.7x993-6 //
+virāṭo drupadaś caiva jayadrathavidūrathau |[^1146] 87.7\*993:6 ||
 
-bhagadatto mahāsenaḥ śalaḥ śālvo mahābalaḥ | // 87.7x994-1 //
+bhagadatto mahāsenaḥ śalaḥ śālvo mahābalaḥ | 87.7\*994:1 ||
 
-bhūriśravā mahāsenaḥ kuntibhojaś ca vīryavān || 87.7x994-2 ||
+bhūriśravā mahāsenaḥ kuntibhojaś ca vīryavān || 87.7\*994:2 ||
 
-akṣauhiṇīnāṃ ṣaṣṭiṃ ca saptādhikadaśānugāḥ | // 87.7x994-3 //
+akṣauhiṇīnāṃ ṣaṣṭiṃ ca saptādhikadaśānugāḥ | 87.7\*994:3 ||
 
-svayaṃvarārthaṃ saṃprāptā bhojarājaniveśane | // 87.7x994-4 //
+svayaṃvarārthaṃ saṃprāptā bhojarājaniveśane | 87.7\*994:4 ||
 
 janamejaya uvāca
 
@@ -18943,36 +18943,36 @@ parayā pūjayopetān ānināya purīṃ prati // 87.28 //
 pitṛṣv asuḥ priyārthaṃ ca rāmakṛṣṇāv ubhāv api  
 prayayur vṛṣṇayaś cānye rathais tatra balānvitāḥ //[^1150] 87.29 //
 
-dṛṣṭvā tān āgatān sarvān vāsudevapurogamān | // 87.29x998 //
+dṛṣṭvā tān āgatān sarvān vāsudevapurogamān | 87.29\*998 ||
 
 krathakaiśikabhartā tān pratigṛhya yathāvidhi  
 pūjayām āsa pūjārhān nyavasanta bahiś ca te //[^1151] 87.30 //
 
-nyaveśayac ca tān sarvān bhīṣmako nagarād bahiḥ || 87.30x999-1 ||
+nyaveśayac ca tān sarvān bhīṣmako nagarād bahiḥ || 87.30\*999:1 ||
 
-sthite tasmiñ jarāsaṃdhe ripau teṣāṃ mahātmani | // 87.30x999-2 //
+sthite tasmiñ jarāsaṃdhe ripau teṣāṃ mahātmani | 87.30\*999:2 ||
 
-saṃbhārāś caiva sarvatra vivāhāya samāhṛtāḥ || 87.30x999-3 ||
+saṃbhārāś caiva sarvatra vivāhāya samāhṛtāḥ || 87.30\*999:3 ||
 
-śaṅkhāś ca paṭahāś caiva sasvanāḥ sarvatas tadā | // 87.30x999-4 //
+śaṅkhāś ca paṭahāś caiva sasvanāḥ sarvatas tadā | 87.30\*999:4 ||
 
-brāhmaṇāś ca samāyātā nānādigbhyas tathaiva ca | // 87.30x999-5 //
+brāhmaṇāś ca samāyātā nānādigbhyas tathaiva ca | 87.30\*999:5 ||
 
-utthitāś caiva sarvatra dhvajāś ca samalaṃkṛtāḥ | // 87.30x999-6 //
+utthitāś caiva sarvatra dhvajāś ca samalaṃkṛtāḥ | 87.30\*999:6 ||
 
 śvobhāvini vivāhe tu rukmiṇī niryayau bahiḥ  
 caturyujā rathenaindraṃ devatāyatanaṃ śubhā //[^1152] 87.31 //
 
-dāsīśatasahasraughair veṣṭitā tu jagāma ha | // 87.31x1000-1 //
+dāsīśatasahasraughair veṣṭitā tu jagāma ha | 87.31\*1000:1 ||
 
-ambikāpūjanārthāya pādacārī yathāsthiti | // 87.31x1000-2 //
+ambikāpūjanārthāya pādacārī yathāsthiti | 87.31\*1000:2 ||
 
 indrāṇīm arcayiṣyantī kṛtakautukamaṅgalā  
 dīpyamānena vapuṣā balena mahatā vṛtā //[^1153] 87.32 //
 
-keśavo me bhaved bhartā nānyaḥ kaścid bhaved iti | // 87.32x1001-1 //
+keśavo me bhaved bhartā nānyaḥ kaścid bhaved iti | 87.32\*1001:1 ||
 
-evaṃ manasi saṃsthāpya puṣpāñjalipuṭābhavat | // 87.32x1001-2 //
+evaṃ manasi saṃsthāpya puṣpāñjalipuṭābhavat | 87.32\*1001:2 ||
 
 tāṃ dadarśa tataḥ kṛṣṇo lakṣmīṃ sākṣād iva sthitām  
 rūpeṇāgryeṇa saṃpannāṃ devatāyatanāntike // 87.33 //
@@ -18998,63 +18998,63 @@ rukmiṇī rūpiṇī devī pāṇḍurakṣaumavāsinī // 87.38 //
 tāṃ dṛṣṭvā vavṛdhe kāmaḥ kṛṣṇasya śubhadarśanām  
 haviṣevānalasyārcir manas tasyāṃ samādadhat //[^1155] 87.39 //
 
-rukmiṇī ca tadā devī dadṛśe kṛṣṇam īśvaram || 87.39x1003-1 ||
+rukmiṇī ca tadā devī dadṛśe kṛṣṇam īśvaram || 87.39\*1003:1 ||
 
-acintayac ca sā devī dṛṣṭvā kṛṣṇam avasthitam | // 87.39x1003-2 //
+acintayac ca sā devī dṛṣṭvā kṛṣṇam avasthitam | 87.39\*1003:2 ||
 
-so 'yam viṣṇur jagannāthaḥ sākṣād rāmānujaḥ kṛtī || 87.39x1003-3 ||
+so 'yam viṣṇur jagannāthaḥ sākṣād rāmānujaḥ kṛtī || 87.39\*1003:3 ||
 
-asya cakraṃ sadā śaṅkhaṃ bhujayor ubhayorapi | // 87.39x1003-4 //
+asya cakraṃ sadā śaṅkhaṃ bhujayor ubhayorapi | 87.39\*1003:4 ||
 
-śobhayetāṃ sadā tau tu daityadānavadāriṇau || 87.39x1003-5 ||
+śobhayetāṃ sadā tau tu daityadānavadāriṇau || 87.39\*1003:5 ||
 
-asya haste sthitaṃ śārṅgaṃ daityadānavabhīṣaṇam | // 87.39x1003-6 //
+asya haste sthitaṃ śārṅgaṃ daityadānavabhīṣaṇam | 87.39\*1003:6 ||
 
-sadā bhāti mahac cāpaṃ loke khyātataraṃ hareḥ || 87.39x1003-7 ||
+sadā bhāti mahac cāpaṃ loke khyātataraṃ hareḥ || 87.39\*1003:7 ||
 
-yamāśritya gadā devī sadā kaumodakīti sā | // 87.39x1003-8 //
+yamāśritya gadā devī sadā kaumodakīti sā | 87.39\*1003:8 ||
 
-daityadānavahantrī ca tad bhujopari dāruṇā || 87.39x1003-9 ||
+daityadānavahantrī ca tad bhujopari dāruṇā || 87.39\*1003:9 ||
 
-yad anujñāṃ samāśritya khaḍgo nandakasaṃjñakaḥ | // 87.39x1003-10 //
+yad anujñāṃ samāśritya khaḍgo nandakasaṃjñakaḥ | 87.39\*1003:10 ||
 
-ripūn hanti mahāvīryān asahyān daivatair api || 87.39x1003-11 ||
+ripūn hanti mahāvīryān asahyān daivatair api || 87.39\*1003:11 ||
 
-asya syād vāhanaṃ viṣṇor garutmān pakṣipuṃgavaḥ | // 87.39x1003-12 //
+asya syād vāhanaṃ viṣṇor garutmān pakṣipuṃgavaḥ | 87.39\*1003:12 ||
 
-śakrādīṃś ca surāñ jitvā jahārāmṛtam uttamam || 87.39x1003-13 ||
+śakrādīṃś ca surāñ jitvā jahārāmṛtam uttamam || 87.39\*1003:13 ||
 
-so 'yam viṣṇur guruḥ sākṣād gopaveṣeṇa bhūṣitaḥ | // 87.39x1003-14 //
+so 'yam viṣṇur guruḥ sākṣād gopaveṣeṇa bhūṣitaḥ | 87.39\*1003:14 ||
 
-gopastrīstanabhāreṣu vijahāra yathāsukham || 87.39x1003-15 ||
+gopastrīstanabhāreṣu vijahāra yathāsukham || 87.39\*1003:15 ||
 
-yo nanarta hrade tasyā yamunāyās tadā hariḥ | // 87.39x1003-16 //
+yo nanarta hrade tasyā yamunāyās tadā hariḥ | 87.39\*1003:16 ||
 
-amathnāt kāliyaṃ tasmin viṣāgnijvālamālinam || 87.39x1003-17 ||
+amathnāt kāliyaṃ tasmin viṣāgnijvālamālinam || 87.39\*1003:17 ||
 
-ayaṃ govardhanaṃ śailaṃ dadhāv ekena bāhunā | // 87.39x1003-18 //
+ayaṃ govardhanaṃ śailaṃ dadhāv ekena bāhunā | 87.39\*1003:18 ||
 
-līlayā sa jagannātho kolakaṃ bālako yathā || 87.39x1003-19 ||
+līlayā sa jagannātho kolakaṃ bālako yathā || 87.39\*1003:19 ||
 
-ayaṃ sa puṇḍarīkākṣo yo hayaṃ prajaghāna ha || 87.39x1003-20 ||
+ayaṃ sa puṇḍarīkākṣo yo hayaṃ prajaghāna ha || 87.39\*1003:20 ||
 
-yaś cāṇūraṃ mṛdhe hatvā kaṃsaṃ caiva mahābalam | // 87.39x1003-21 //
+yaś cāṇūraṃ mṛdhe hatvā kaṃsaṃ caiva mahābalam | 87.39\*1003:21 ||
 
-nanarta raṅge govindo gopaiḥ sārdhaṃ sayādavaiḥ || 87.39x1003-22 ||
+nanarta raṅge govindo gopaiḥ sārdhaṃ sayādavaiḥ || 87.39\*1003:22 ||
 
-ayaṃ sa yādavaśreṣṭhaḥ padmakañjalkalocanaḥ | // 87.39x1003-23 //
+ayaṃ sa yādavaśreṣṭhaḥ padmakañjalkalocanaḥ | 87.39\*1003:23 ||
 
-śyāmāvadātaḥ saśrīkaḥ sākṣādindrānujaḥ kṛtī || 87.39x1003-24 ||
+śyāmāvadātaḥ saśrīkaḥ sākṣādindrānujaḥ kṛtī || 87.39\*1003:24 ||
 
-yuvā kṛtī purāṇātmā padmākṣaḥ padmasaprabhaḥ | // 87.39x1003-25 //
+yuvā kṛtī purāṇātmā padmākṣaḥ padmasaprabhaḥ | 87.39\*1003:25 ||
 
-so 'yam adya jagannāthaḥ prāpto mām iha yādavaḥ || 87.39x1003-26 ||
+so 'yam adya jagannāthaḥ prāpto mām iha yādavaḥ || 87.39\*1003:26 ||
 
-amuṣya pādayoḥ padmam udvahāmi na saṃśayaḥ | // 87.39x1003-27 //
+amuṣya pādayoḥ padmam udvahāmi na saṃśayaḥ | 87.39\*1003:27 ||
 
-śuśrūṣāṃ pratiyokṣyāmi pādayoḥ padmasaṃjñayoḥ || 87.39x1003-28 ||
+śuśrūṣāṃ pratiyokṣyāmi pādayoḥ padmasaṃjñayoḥ || 87.39\*1003:28 ||
 
-evaṃ vicintayitvā sā vavande tāṃ śacīṃ tadā | // 87.39x1003-29 //
+evaṃ vicintayitvā sā vavande tāṃ śacīṃ tadā | 87.39\*1003:29 ||
 
 rāmeṇa saha niścitya keśavaḥ sumahābalaḥ  
 tatpramāthe 'karod buddhiṃ vṛṣṇibhyaḥ praṇidhāya ca // 87.40 //
@@ -19083,7 +19083,7 @@ atidānte bṛhaddurge śvaphalke citrake pṛthau // 87.47 //
 vṛṣṇyandhakeṣu cānyeṣu mukhyeṣu madhusūdanaḥ  
 gurum āsajya taṃ bhāraṃ yayau dvāravatīṃ prati //[^1156] 87.48 //
 
-tataś ca yādavāḥ sarve yuddhāya samupasthitāḥ |[^1157] // 87.48x1004 //
+tataś ca yādavāḥ sarve yuddhāya samupasthitāḥ |[^1157] 87.48\*1004 ||
 
 dantavaktro jarāsaṃdhaḥ śiśupālaś ca vīryavān  
 saṃnaddhā niryayuḥ kruddhā jighāṃsanto janārdanam // 87.49 //
@@ -19091,39 +19091,39 @@ saṃnaddhā niryayuḥ kruddhā jighāṃsanto janārdanam // 87.49 //
 aṅgavaṅgakaliṅgaiś ca sārdhaṃ pauṇḍraiś ca vīryavān  
 niryayau cedirājaḥ sa bhrātṛbhiḥ sumahārathaiḥ //[^1158] 87.50 //
 
-kva vāsudevaḥ kva ca gopakāste | // 87.50x1005-1 //
+kva vāsudevaḥ kva ca gopakāste | 87.50\*1005:1 ||
 
-kuto nu rājā yaduvaṃśajanmanāṃ | // 87.50x1005-2 //
+kuto nu rājā yaduvaṃśajanmanāṃ | 87.50\*1005:2 ||
 
-kuto nu rāmo madamattagarhitaḥ | // 87.50x1005-3 //
+kuto nu rāmo madamattagarhitaḥ | 87.50\*1005:3 ||
 
-kuto nu vīro yudhi sātyakiḥ kila || 87.50x1005-4 ||
+kuto nu vīro yudhi sātyakiḥ kila || 87.50\*1005:4 ||
 
-iti bruvanto nṛpasattamās tadā | // 87.50x1005-5 //
+iti bruvanto nṛpasattamās tadā | 87.50\*1005:5 ||
 
-raṇāya yuktāḥ sabalāḥ samāgadhāḥ | // 87.50x1005-6 //
+raṇāya yuktāḥ sabalāḥ samāgadhāḥ | 87.50\*1005:6 ||
 
-śaraiś ca khaḍgair yudhi pātayanto | // 87.50x1005-7 //
+śaraiś ca khaḍgair yudhi pātayanto | 87.50\*1005:7 ||
 
-mahārathā niryayur ugravīryāḥ || 87.50x1005-8 ||
+mahārathā niryayur ugravīryāḥ || 87.50\*1005:8 ||
 
 [^1159]
 
 vaiśaṃpāyanaḥ
 
-atha sainye mahārāja māgadhasya mahātmanaḥ | // 87.50x1005-9 //
+atha sainye mahārāja māgadhasya mahātmanaḥ | 87.50\*1005:9 ||
 
-śaṅkhaduṃdubhayaś caiva sasvanur yuddhaśaṃsavaḥ | // 87.50x1005-10 //
+śaṅkhaduṃdubhayaś caiva sasvanur yuddhaśaṃsavaḥ | 87.50\*1005:10 ||
 
-yādavāś ca mahārāja śaṅkhān dadhmuḥ pṛthak pṛthak || 87.50x1005-11 ||
+yādavāś ca mahārāja śaṅkhān dadhmuḥ pṛthak pṛthak || 87.50\*1005:11 ||
 
-bherīṇāṃ ca mṛdaṅgānāṃ jharjharīṇāṃ ca sarvaśaḥ | // 87.50x1005-12 //
+bherīṇāṃ ca mṛdaṅgānāṃ jharjharīṇāṃ ca sarvaśaḥ | 87.50\*1005:12 ||
 
-nādāḥ samabhavantaś ca yadūnāṃ sainyasaṃcaye || 87.50x1005-13 ||
+nādāḥ samabhavantaś ca yadūnāṃ sainyasaṃcaye || 87.50\*1005:13 ||
 
-tato yuddhaṃ samabhavat senayor ubhayor api | // 87.50x1005-14 //
+tato yuddhaṃ samabhavat senayor ubhayor api | 87.50\*1005:14 ||
 
-jarāsaṃdhapramukhato vṛṣṇayaḥ prathitās tadā | // 87.50x1005-15 //
+jarāsaṃdhapramukhato vṛṣṇayaḥ prathitās tadā | 87.50\*1005:15 ||
 
 tān pratyagṛhṇan saṃrabdhā vṛṣṇivīrā mahārathāḥ  
 saṃkarṣaṇaṃ puraskṛtya vāsavaṃ maruto yathā // 87.51 //
@@ -19164,7 +19164,7 @@ tato balī cakradevaṃ bibheda daśabhiḥ śaraiḥ // 87.62 //
 pañcabhiś cāpi vivyādha so 'vidūrād vidūratham  
 vidūratho 'pi taṃ ṣaḍbhir vivyādhājau śitaiḥ śaraiḥ //[^1160] 87.63 //
 
-dantavaktro 'pi vivyādha bhānumantaṃ vidūratham | // 87.63x1006 //
+dantavaktro 'pi vivyādha bhānumantaṃ vidūratham | 87.63\*1006 ||
 
 triṃśatā pratyavidhyat taṃ balī bāṇair mahābalam  
 kṛtavarmā bibhedājau rājaputraṃ tribhiḥ śaraiḥ // 87.64 //
@@ -19196,25 +19196,25 @@ tam āpatantaṃ vivyādha nārācair māgadhas tribhiḥ
 taṃ bibhedāṣṭabhiḥ kruddho nārācair musalāyudhaḥ  
 ciccheda cāsya bhallena dhvajaṃ ratnavibhūṣitam //[^1161] 87.72 //
 
-cāpaṃ ca mahad āyattaṃ śarair eva halāyudhaḥ | // 87.72x1007-1 //
+cāpaṃ ca mahad āyattaṃ śarair eva halāyudhaḥ | 87.72\*1007:1 ||
 
-rathaṃ cāsya mahārāja tilaśaś ca samāhanat || 87.72x1007-2 ||
+rathaṃ cāsya mahārāja tilaśaś ca samāhanat || 87.72\*1007:2 ||
 
-sa cchinnadhanvā viratho gadāmādāya māgadhaḥ | // 87.72x1007-3 //
+sa cchinnadhanvā viratho gadāmādāya māgadhaḥ | 87.72\*1007:3 ||
 
-bibheda balabhadraṃ tu jaghāna ca punaḥ punaḥ || 87.72x1007-4 ||
+bibheda balabhadraṃ tu jaghāna ca punaḥ punaḥ || 87.72\*1007:4 ||
 
-rathaṃ ca cūrṇayām āsa gadayāsya sa māgadhaḥ || 87.72x1007-5 ||
+rathaṃ ca cūrṇayām āsa gadayāsya sa māgadhaḥ || 87.72\*1007:5 ||
 
-pātyamānād rathāt tasmād avaplutya halāyudhaḥ | // 87.72x1007-6 //
+pātyamānād rathāt tasmād avaplutya halāyudhaḥ | 87.72\*1007:6 ||
 
-sātyakes tu rathaṃ prāyāt sarvakṣatrasya paśyataḥ || 87.72x1007-7 ||
+sātyakes tu rathaṃ prāyāt sarvakṣatrasya paśyataḥ || 87.72\*1007:7 ||
 
-sātyakis tu mahārāja śarair vivyādha māgadham || 87.72x1007-8 ||
+sātyakis tu mahārāja śarair vivyādha māgadham || 87.72\*1007:8 ||
 
-baladevo mahārāja gadāṃ saṃgṛhya satvaram | // 87.72x1007-9 //
+baladevo mahārāja gadāṃ saṃgṛhya satvaram | 87.72\*1007:9 ||
 
-jaghāna māgadhaṃ saṃkhye vajreṇeva giriṃ hariḥ | // 87.72x1007-10 //
+jaghāna māgadhaṃ saṃkhye vajreṇeva giriṃ hariḥ | 87.72\*1007:10 ||
 
 tad yuddham abhavad ghoraṃ teṣāṃ devāsuropamam[^1162]  
 anivāryaṃ śarair eva praharṣogho mahodadheḥ |  
@@ -19232,67 +19232,67 @@ asīnāṃ pātyamānānāṃ kavaceṣu mahāsvanaḥ
 bherīśaṅkhamṛdaṅgānāṃ veṇūnāṃ ca mṛdhe dhvanim  
 jugūha ghoṣaḥ śastrāṇāṃ jyāghoṣaś ca mahātmanāṃ //[^1163] 87.77 //
 
-taṃ prāvidhyata saptatyā bāṇair gāḍhaṃ janārdanaḥ | // 87.77x1009-1 //
+taṃ prāvidhyata saptatyā bāṇair gāḍhaṃ janārdanaḥ | 87.77\*1009:1 ||
 
-yatamānaś ca ciccheda dhvajaṃ cāsya mahābalaḥ | // 87.77x1009-2 //
+yatamānaś ca ciccheda dhvajaṃ cāsya mahābalaḥ | 87.77\*1009:2 ||
 
-jahāra ca śiraḥ kāyāt sārathes tasya vīryavān || 87.77x1009-3 ||
+jahāra ca śiraḥ kāyāt sārathes tasya vīryavān || 87.77\*1009:3 ||
 
-taṃ kṛchragatam ājñāya parivavrur janārdanam | // 87.77x1009-4 //
+taṃ kṛchragatam ājñāya parivavrur janārdanam | 87.77\*1009:4 ||
 
-dākṣiṇātyā jighāṃsanto rājānaḥ sarva eva te || 87.77x1009-5 ||
+dākṣiṇātyā jighāṃsanto rājānaḥ sarva eva te || 87.77\*1009:5 ||
 
-tam aṃśumān mahābāhur vivyādha daśabhiḥ śaraiḥ | // 87.77x1009-6 //
+tam aṃśumān mahābāhur vivyādha daśabhiḥ śaraiḥ | 87.77\*1009:6 ||
 
-śrutarvā pañcabhiḥ kruddho veṇudāriś ca saptabhiḥ || 87.77x1009-7 ||
+śrutarvā pañcabhiḥ kruddho veṇudāriś ca saptabhiḥ || 87.77\*1009:7 ||
 
-tato 'ṃśumantaṃ govindo bibhedorasi vīryavān | // 87.77x1009-8 //
+tato 'ṃśumantaṃ govindo bibhedorasi vīryavān | 87.77\*1009:8 ||
 
-niṣasāda rathopasthe vyathitaḥ sa narādhipaḥ || 87.77x1009-9 ||
+niṣasāda rathopasthe vyathitaḥ sa narādhipaḥ || 87.77\*1009:9 ||
 
-śrutarvaṇo jaghānāśvāṃś caturbhiś caturaḥ śaraiḥ | // 87.77x1009-10 //
+śrutarvaṇo jaghānāśvāṃś caturbhiś caturaḥ śaraiḥ | 87.77\*1009:10 ||
 
-veṇudārir dhvajaṃ chittvā bhujaṃ vivyādha dakṣiṇam || 87.77x1009-11 ||
+veṇudārir dhvajaṃ chittvā bhujaṃ vivyādha dakṣiṇam || 87.77\*1009:11 ||
 
-tathaiva ca śrutarvāṇaṃ śarair vivyādha saptabhiḥ | // 87.77x1009-12 //
+tathaiva ca śrutarvāṇaṃ śarair vivyādha saptabhiḥ | 87.77\*1009:12 ||
 
-śiśriye ca dhvajaṃ śrānto nyaṣīdac ca vyathānvitaḥ || 87.77x1009-13 ||
+śiśriye ca dhvajaṃ śrānto nyaṣīdac ca vyathānvitaḥ || 87.77\*1009:13 ||
 
-muñcantaḥ śaravarṣāṇi vāsudevaṃ tato 'bhyayuḥ | // 87.77x1009-14 //
+muñcantaḥ śaravarṣāṇi vāsudevaṃ tato 'bhyayuḥ | 87.77\*1009:14 ||
 
-krathakaiśikamukhyās te rathavaṃśena sarvaśaḥ || 87.77x1009-15 ||
+krathakaiśikamukhyās te rathavaṃśena sarvaśaḥ || 87.77\*1009:15 ||
 
-bāṇān bāṇaiś ca ciccheda teṣāṃ yudhi janārdanaḥ | // 87.77x1009-16 //
+bāṇān bāṇaiś ca ciccheda teṣāṃ yudhi janārdanaḥ | 87.77\*1009:16 ||
 
-jaghāna caiṣāṃ saṃrabdho yatamānān yatān bahūn || 87.77x1009-17 ||
+jaghāna caiṣāṃ saṃrabdho yatamānān yatān bahūn || 87.77\*1009:17 ||
 
-punar anyāṃś catuḥṣaṣṭyā nijaghāna śitaiḥ śaraiḥ | // 87.77x1009-18 //
+punar anyāṃś catuḥṣaṣṭyā nijaghāna śitaiḥ śaraiḥ | 87.77\*1009:18 ||
 
-kruddhān āpatato vīro prādravat tadbalaṃ tataḥ |[^1164] // 87.77x1009-19 //
+kruddhān āpatato vīro prādravat tadbalaṃ tataḥ |[^1164] 87.77\*1009:19 ||
 
-etasminn antare vīro balabhadro mahāyaśāḥ | // 87.77x1010-1 //
+etasminn antare vīro balabhadro mahāyaśāḥ | 87.77\*1010:1 ||
 
-jaghāna gadayā vīraṃ jarāsaṃdhaṃ mahāmṛdhe || 87.77x1010-2 ||
+jaghāna gadayā vīraṃ jarāsaṃdhaṃ mahāmṛdhe || 87.77\*1010:2 ||
 
-mūrchāṃ jagāma rājā tu nipapāta ca bhūtale || 87.77x1010-3 ||
+mūrchāṃ jagāma rājā tu nipapāta ca bhūtale || 87.77\*1010:3 ||
 
-sātyakir vaṅgarājaṃ tu jaghāna niśitaiḥ śaraiḥ | // 87.77x1010-4 //
+sātyakir vaṅgarājaṃ tu jaghāna niśitaiḥ śaraiḥ | 87.77\*1010:4 ||
 
-tat sainyaṃ vimukhaṃ cāsīj jarāsaṃdhe pataty api || 87.77x1010-5 ||
+tat sainyaṃ vimukhaṃ cāsīj jarāsaṃdhe pataty api || 87.77\*1010:5 ||
 
-sātyakir balabhadraś ca jitvā yodhān sahasraśaḥ | // 87.77x1010-6 //
+sātyakir balabhadraś ca jitvā yodhān sahasraśaḥ | 87.77\*1010:6 ||
 
-śaṅkhaṃ dadhmatū rājānau sarveṣām agrataḥ sthitau | // 87.77x1010-7 //
+śaṅkhaṃ dadhmatū rājānau sarveṣām agrataḥ sthitau | 87.77\*1010:7 ||
 
-tataś ca vidrute sainye jarāsaṃdhe parājite | // 87.77x1010-8 //
+tataś ca vidrute sainye jarāsaṃdhe parājite | 87.77\*1010:8 ||
 
-tayoḥ śaṅkhadhvaniṃ śrutvā gacchann eva janārdanaḥ | // 87.77x1010-9 //
+tayoḥ śaṅkhadhvaniṃ śrutvā gacchann eva janārdanaḥ | 87.77\*1010:9 ||
 
-jitaṃ magadharājasya sainyaṃ bahunṛpāśrayam || 87.77x1010-10 ||
+jitaṃ magadharājasya sainyaṃ bahunṛpāśrayam || 87.77\*1010:10 ||
 
-ity evaṃ cintayitvā tu vāsudevaḥ pratāpavān | // 87.77x1010-11 //
+ity evaṃ cintayitvā tu vāsudevaḥ pratāpavān | 87.77\*1010:11 ||
 
-pāñcajanyaṃ mahāśaṅkhaṃ dadhmau yadukulodvahaḥ | // 87.77x1010-12 //
+pāñcajanyaṃ mahāśaṅkhaṃ dadhmau yadukulodvahaḥ | 87.77\*1010:12 ||
 
 [^1165]
 
@@ -19366,13 +19366,13 @@ dhanuś ciccheda cāpy asya yatamānasya rukmiṇaḥ // 88.20 //
 athānyad dhanur ādāya rukmī kṛṣṇajighāṃsayā  
 prāduś cakāra divyāni dīptāny astrāṇi vīryavān //[^1167] 88.21 //
 
-vāyavyaṃ vāruṇaṃ caiva māhendram atha nairṛtam | // 88.21x1012-1 //
+vāyavyaṃ vāruṇaṃ caiva māhendram atha nairṛtam | 88.21\*1012:1 ||
 
-paiśācaṃ rākṣasaṃ caiva raudraṃ māheśvaraṃ tathā || 88.21x1012-2 ||
+paiśācaṃ rākṣasaṃ caiva raudraṃ māheśvaraṃ tathā || 88.21\*1012:2 ||
 
-etānyastrāṇi davyāni vivyādra yudhi keśave | // 88.21x1012-3 //
+etānyastrāṇi davyāni vivyādra yudhi keśave | 88.21\*1012:3 ||
 
-tair eva tāni govindo nijaghāna janārdanaḥ | // 88.21x1012-4 //
+tair eva tāni govindo nijaghāna janārdanaḥ | 88.21\*1012:4 ||
 
 astrair astrāṇi saṃvārya tasya kṛṣṇo mhābalaḥ  
 punaś ciccheda taṃ cāpaṃ ratheṣāṃ ca tribhiḥ śaraiḥ // 88.22 //
@@ -19383,7 +19383,7 @@ utpapāta rathād vīro garutmān iva vīryavān // 88.23 //
 tasyābhipatataḥ khaḍgaṃ ciccheda yudhi keśavaḥ  
 nārācaiś ca tribhiḥ kruddho bibhedainam athorasi //[^1168] 88.24 //
 
-kruddho bibhedainam atho śarair urasi pañcabhiḥ | // 88.24cdx1013 //
+kruddho bibhedainam atho śarair urasi pañcabhiḥ | 88.24cd\*1013 ||
 
 sa papāta mahābāhur vasudhām anunādayan  
 visaṃjño mūrchito rājā vajreṇeva hato giriḥ // 88.25 //
@@ -19392,7 +19392,7 @@ tāṃś ca rājñaḥ śaraiḥ sarvān punarvivyādha keśavaḥ[^1169]
 sāśvadhvajarathāṃś caiva sasūtānsapadānugān |  
 rukmiṇaṃ patitaṃ dṛṣṭvā vyadravanta narādhipāḥ //[^1170] 88.26 //
 
-kṛṣṇabāṇavibhinnāṅgā vīkṣamāṇāḥ parasparam | // 88.26x1015 //
+kṛṣṇabāṇavibhinnāṅgā vīkṣamāṇāḥ parasparam | 88.26\*1015 ||
 
 viveṣṭamānaṃ bhūmau taṃ bhrātaraṃ vīkṣya rukmiṇī  
 pādayor nyapatad bhartur bhrātur jīvitakāṅkṣiṇī // 88.27 //
@@ -19415,30 +19415,30 @@ hīnapratijño naicchat sa praveṣṭuṃ kuṇḍinaṃ puram // 88.31 //
 vidarbheṣu ca vāsārthaṃ nirmame 'nyat puraṃ mahat  
 tadbhojakaṭam ity eva babhūva bhuvi viśrutam //[^1172] 88.32 //
 
-janmāspadaṃ bhagavato bhṛgusūnor mahātmanaḥ | // 88.32x1017-1 //
+janmāspadaṃ bhagavato bhṛgusūnor mahātmanaḥ | 88.32\*1017:1 ||
 
-tacchaśāsa mahāvīryo rukmī jīvati tatra vai | // 88.32x1017-2 //
+tacchaśāsa mahāvīryo rukmī jīvati tatra vai | 88.32\*1017:2 ||
 
 tatraujasā mahātejasāḥ so 'nvaśād dakṣiṇāṃ diśam  
 bhīṣmakaḥ kuṇḍine caiva rājovāsa mahāmanāḥ //[^1173] 88.33 //
 
-jarāsaṃdho 'pi saṃprāpya saṃjñāṃ prāpa svakaṃ puram | // 88.33x1018-1 //
+jarāsaṃdho 'pi saṃprāpya saṃjñāṃ prāpa svakaṃ puram | 88.33\*1018:1 ||
 
-sarvair nṛpatibhiḥ sārdhaṃ sajjayāvanatānanaḥ || 88.33x1018-2 ||
+sarvair nṛpatibhiḥ sārdhaṃ sajjayāvanatānanaḥ || 88.33\*1018:2 ||
 
-śiśupālo 'pi mandātmā lajjāviṣṭaḥ sabāndhavaḥ | // 88.33x1018-3 //
+śiśupālo 'pi mandātmā lajjāviṣṭaḥ sabāndhavaḥ | 88.33\*1018:3 ||
 
-paurajānapadair dṛṣṭaḥ so 'yaṃ bhojasutāpatiḥ | // 88.33x1018-4 //
+paurajānapadair dṛṣṭaḥ so 'yaṃ bhojasutāpatiḥ | 88.33\*1018:4 ||
 
-idānīm anyathā vṛttaḥ svāṃ purī niryayau bahiḥ || 88.33x1018-5 ||
+idānīm anyathā vṛttaḥ svāṃ purī niryayau bahiḥ || 88.33\*1018:5 ||
 
-ko nu nāma samartho 'tra kṛṣṇe jīvati sāṃpratam | // 88.33x1018-6 //
+ko nu nāma samartho 'tra kṛṣṇe jīvati sāṃpratam | 88.33\*1018:6 ||
 
-rukmiṇīm anyathākartuṃ sabale sahasātyakau || 88.33x1018-7 ||
+rukmiṇīm anyathākartuṃ sabale sahasātyakau || 88.33\*1018:7 ||
 
-iti paurāś ca taṃ dṛṣṭvā sunīthaṃ mandavikramam | // 88.33x1018-8 //
+iti paurāś ca taṃ dṛṣṭvā sunīthaṃ mandavikramam | 88.33\*1018:8 ||
 
-āhuḥ parasparaṃ sarve gacchantaṃ svapuraṃ nṛpam | // 88.33x1018-9 //
+āhuḥ parasparaṃ sarve gacchantaṃ svapuraṃ nṛpam | 88.33\*1018:9 ||
 
 dvārakām abhisaṃprāpte rāme vṛṣṇibalānvite  
 rukmiṇyāḥ keśavaḥ pāṇiṃ jagrāha vidhivat prabhuḥ //[^1174] 88.34 //
@@ -19446,7 +19446,7 @@ rukmiṇyāḥ keśavaḥ pāṇiṃ jagrāha vidhivat prabhuḥ //[^1174] 88.34
 tataḥ saha tayā reme priyayā prīyamāṇayā  
 sītayeva purā rāmaḥ paulomy eva puraṃdaraḥ //[^1175] 88.35 //
 
-damayantyā yathā rājā puṇyaśloko nalastathā | // 88.35x1019 //
+damayantyā yathā rājā puṇyaśloko nalastathā | 88.35\*1019 ||
 
 sā hi tasyābhavaj jyeṣṭhā patnī kṛṣṇasya bhāminī  
 pativratā guṇopetā rūpaśīlaguṇānvitā // 88.36 //
@@ -19479,13 +19479,13 @@ aśītiṃ ca sahasrāṇi ṣoḍaśānyāni bhārata |
 sarvāstrakuśalāḥ sarve balavanto mahārathāḥ  
 yajvānaḥ puṇyakarmāṇo mahābhāgā mahābalāḥ //[^1177] 88.44 //
 
-evaṃ vivāhaṃ yadupuṃgavastadā | // 88.44x1021-1 //
+evaṃ vivāhaṃ yadupuṃgavastadā | 88.44\*1021:1 ||
 
-kṛtvā tu rāmeṇa ca yādavaiḥ saha | // 88.44x1021-2 //
+kṛtvā tu rāmeṇa ca yādavaiḥ saha | 88.44\*1021:2 ||
 
-pure tu tasminnyavasatsukhaṃ harir | // 88.44x1021-3 //
+pure tu tasminnyavasatsukhaṃ harir | 88.44\*1021:3 ||
 
-yathaiva śakraḥ svapure jagadguruḥ | // 88.44x1021-4 //
+yathaiva śakraḥ svapure jagadguruḥ | 88.44\*1021:4 ||
 
 [^1178][^1179]
 
@@ -19515,7 +19515,7 @@ nārāyaṇī candrasenā jātakāmā ca taṃ prati // 89.7 //
 vṛtte svayaṃvare jagmū rājānaḥ svapurāṇi te  
 upādāya tu vaidarbhīṃ pradyumno dvārakāṃ yayau //[^1180] 89.8 //
 
-reme saha tayā vīro damayantyā nalo yathā | // 89.8x1022 //
+reme saha tayā vīro damayantyā nalo yathā | 89.8\*1022 ||
 
 sa tasyāṃ janayām āsa devagarbhopamaṃ sutam  
 aniruddham iti khyātaṃ karmaṇāpratimaṃ bhuvi  
@@ -19640,16 +19640,16 @@ tato 'pasṛtya saṃkruddhaḥ kaliṅgādhipater api
 dantān babhañja saṃrambhād unnanāda ca siṃhavat  
 khaḍgam udyamya tāṃś cāpi trāsayām āsa pārthivān //[^1184] 89.44 //
 
-raṅgamadhye haladharaḥ paribabhrāma siṃhavat | // 89.44x1026 //
+raṅgamadhye haladharaḥ paribabhrāma siṃhavat | 89.44\*1026 ||
 
 stambhaṃ sabhāyāḥ sauvarṇam utpāṭya balināṃ varaḥ  
 gajendra iva taṃ stambhaṃ karṣan samkarṣaṇas tataḥ[^1185]  
 tenaiva tu jaghānāśu tatrasthān krathakaiśikān |  
 nirjagāma sabhādvārāt trāsayan krathakaiśikān //[^1186] 89.45 //
 
-keśeṣu rukmiṇaṃ gṛhya cakarṣa ca punaḥ punaḥ | // 89.45x1028-1 //
+keśeṣu rukmiṇaṃ gṛhya cakarṣa ca punaḥ punaḥ | 89.45\*1028:1 ||
 
-tam ādāya sabhādvārāc charapātaṃ sasarja ha | // 89.45x1028-2 //
+tam ādāya sabhādvārāc charapātaṃ sasarja ha | 89.45\*1028:2 ||
 
 rukmiṇaṃ nikṛtiprajñaṃ sa hatvā yādavarṣabhaḥ  
 vitrāsya dviṣataḥ sarvān siṃhaḥ kṣudramṛgān iva // 89.46 //
@@ -19676,9 +19676,9 @@ vṛṣṇayaś cāndhakāś caiva sarve vimanaso 'bhavan // 89.51 //
 
 vaiśaṃpāyana uvāca
 
-rukmiṇī ca mahābhāgā vilapanty ārtayā girā | // 89.51x1031-1 //
+rukmiṇī ca mahābhāgā vilapanty ārtayā girā | 89.51\*1031:1 ||
 
-vilapantīṃ tathā dṛṣṭvā sāntvayām āsa keśavaḥ | // 89.51x1031-2 //
+vilapantīṃ tathā dṛṣṭvā sāntvayām āsa keśavaḥ | 89.51\*1031:2 ||
 
 etat te sarvam ākhyātaṃ rukmiṇo nidhanaṃ yathā  
 vairasya ca samutthānaṃ vṛṣṇibhir bharatarṣabha // 89.52 //
@@ -19716,7 +19716,7 @@ asakṛd baladevena bāhuyuddhe parājitaḥ // 90.7 //
 duryodhanasya kanyāṃ tu haramāṇo nyagṛhyata  
 sāmbo jāmbavatīputro nagare nāgasāhvaye //[^1192] 90.8 //
 
-rājabhiḥ sarvato ruddho haramāṇo balāt kila | // 90.8x1032 //
+rājabhiḥ sarvato ruddho haramāṇo balāt kila | 90.8\*1032 ||
 
 tam upaśrutya saṃkruddha ājagāma halāyudhaḥ  
 rāmas tasya vimokṣārtham āgato nālabhac ca tam  
@@ -19743,7 +19743,7 @@ bhāṇḍīre kathyate rājan yat kṛtaṃ śauriṇā purā // 90.15 //
 pralambaṃ muṣṭinaikena yaj jaghāna halāyudhaḥ  
 dhenukaṃ ca mahākāyaṃ cikṣepa nagamūrdhani //[^1193] 90.16 //
 
-sa gatāsuḥ papātorvyāṃ daityo gardabharūpadhṛk | // 90.16x1033 //
+sa gatāsuḥ papātorvyāṃ daityo gardabharūpadhṛk | 90.16\*1033 ||
 
 lavaṇajalagamā mahānadī drutajalavegataraṃgamālinī  
 nagaram abhimukhā yad āhṛtā halavidhṛtā yamunā yamasvasā // 90.17 //
@@ -19754,9 +19754,9 @@ anantasyāprameyasya śeṣyasya sumahātmanaḥ // 90.18 //
 iti puruṣavarasya lāṅgaler bahuvidham uttamam anyad eva ca  
 yad akathitam ihādya karma te tad upalabhasva purāṇavistarāt //[^1194] 90.19 //
 
-ālolatulasīmālam ārūḍhavinatāsutam | // 90.19x1034-1 //
+ālolatulasīmālam ārūḍhavinatāsutam | 90.19\*1034:1 ||
 
-jyotirindīvaraśyāmam āvir astu mamāgrataḥ | // 90.19x1034-2 //
+jyotirindīvaraśyāmam āvir astu mamāgrataḥ | 90.19\*1034:2 ||
 
 [^1195]
 
@@ -19812,7 +19812,7 @@ nairṛtāś ca yathāmukhyāḥ pālayanta upāsate // 91.15 //
 sa eṣa tamasaḥ pāre varadatto mahāsuraḥ  
 aditiṃ dharṣayām āsa kuṇḍalārthe mahāsuraḥ //[^1197] 91.16 //
 
-ye hi devamanuṣyeṣu kuṇḍale te śubhe ubhe | // 91.16x1035 //
+ye hi devamanuṣyeṣu kuṇḍale te śubhe ubhe | 91.16\*1035 ||
 
 na cāsuragaṇaiḥ sarvaiḥ sahitaiḥ karma tat purā  
 kṛtapūrvaṃ tadā ghoraṃ yad akārṣīn mahāsuraḥ // 91.17 //
@@ -19823,7 +19823,7 @@ tasyāntapālāś catvāras tasyāsan yuddhadurmadāḥ // 91.18 //
 hayagrīvo nisundaś ca vīraḥ pañcajanas tathā  
 muruḥ putrasahasraiś ca varadatto mahāsuraḥ //[^1198] 91.19 //
 
-aditiṃ dharṣayām āsa so 'suro madadarpitaḥ | // 91.19x1036 //
+aditiṃ dharṣayām āsa so 'suro madadarpitaḥ | 91.19\*1036 ||
 
 ādevayānam āvṛtya panthānaṃ samavasthitaḥ  
 vitrāsanaḥ sukṛtināṃ virūpai rākṣasaiḥ saha // 91.20 //
@@ -19837,7 +19837,7 @@ nivāso dhārakā devair upāyād upapāditā // 91.22 //
 atīva hi purī ramyā dvārakā vāsavakṣayāt  
 mahārṇavaparikṣiptā pañcaparvataśobhitā //[^1201] 91.23 //
 
-tasyaiva devadevasya nirmitā viśvakarmaṇā | // 91.23x1037 //
+tasyaiva devadevasya nirmitā viśvakarmaṇā | 91.23\*1037 ||
 
 tasyāṃ devapurābhāyāṃ sabhā kāñcanatoraṇā  
 sudāśārhīti vikhyātā yojanāyutavistṛtā //[^1202] 91.24 //
@@ -19845,7 +19845,7 @@ sudāśārhīti vikhyātā yojanāyutavistṛtā //[^1202] 91.24 //
 tatra vṛṣṇyandhakāḥ sarve rāmakṛṣṇapurogamāḥ  
 lokayātrām imāṃ kṛtsnāṃ parirakṣanta āsate //[^1203] 91.25 //
 
-narakasya vadhaṃ sarve cintayantas tadāsate | // 91.25cdx1038 //
+narakasya vadhaṃ sarve cintayantas tadāsate | 91.25cd\*1038 ||
 
 tatrāsīneṣu sarveṣu kadācid bharatarṣabha  
 divyagandho vavau vāyuḥ puṣpavarṣaṃ papāta ha // 91.26 //
@@ -19856,13 +19856,13 @@ muhūrtam antarikṣe 'bhūt tato bhūmau pratiṣṭhitaḥ // 91.27 //
 madhye tu tejasas tasya pāṇḍuraṃ gajam āsthitaḥ  
 vṛto devagaṇaiḥ sarvair vāsavaḥ pratyadṛśyata //[^1204] 91.28 //
 
-pīḍito narakeṇājau lokapālasamanvitaḥ | // 91.28x1039-1 //
+pīḍito narakeṇājau lokapālasamanvitaḥ | 91.28\*1039:1 ||
 
-icchan rakṣāṃ jagannāthād yādavād nāmasaṃyutāt | // 91.28x1039-2 //
+icchan rakṣāṃ jagannāthād yādavād nāmasaṃyutāt | 91.28\*1039:2 ||
 
-hananaṃ ca tathā viṣṇor narakasya durātmanaḥ || 91.28x1039-3 ||
+hananaṃ ca tathā viṣṇor narakasya durātmanaḥ || 91.28\*1039:3 ||
 
-āgataṃ taṃ vṛtrahaṇaṃ pīḍitaṃ dānavottamaiḥ | // 91.28x1039-4 //
+āgataṃ taṃ vṛtrahaṇaṃ pīḍitaṃ dānavottamaiḥ | 91.28\*1039:4 ||
 
 rāmakṛṣṇai ca rājā ca vṛṣṇyandhakagaṇaiḥ saha  
 pratyudyayur mahātmānaṃ pūjayantaḥ sureśvaram // 91.29 //
@@ -19876,9 +19876,9 @@ pūjito rāmakṛṣṇābhyām āviveśa sabhāṃ śubhām
 tatrāsanam alaṃkṛtya sabhām tāṃ sa sureśvaraḥ  
 arghyādisamudācāraṃ pratyagṛhṇād yathāvidhi //[^1206] 91.31 //
 
-arghyādibhis tathā rājan madhuparkeṇa vṛtrahā | // 91.31efx1041-1 //
+arghyādibhis tathā rājan madhuparkeṇa vṛtrahā | 91.31ef\*1041:1 ||
 
-āsanaṃ lambhayām āsa svātmatulyaṃ śacīpatiḥ | // 91.31efx1041-2 //
+āsanaṃ lambhayām āsa svātmatulyaṃ śacīpatiḥ | 91.31ef\*1041:2 ||
 
 athovāca mahātejā vāsavo vāsavānujaṃ  
 sāntvapūrvaṃ kareṇāsya saṃspṛṣan vadanaṃ śubham // 91.32 //
@@ -19904,19 +19904,19 @@ niṣūdayitvā taṃ pāpaṃ kṣipram āgantum arhasi // 91.37 //
 ity uktaḥ puṇḍarīkākṣo devarājena keśavaḥ  
 pratijajñe mahābāhur narakasya nibarhaṇam //[^1209] 91.38 //
 
-idaṃ provāca śakraṃ taṃ keśavaḥ keśisūdanaḥ | // 91.38x1044-1 //
+idaṃ provāca śakraṃ taṃ keśavaḥ keśisūdanaḥ | 91.38\*1044:1 ||
 
-etad artham ihāgamya munayaḥ saṃśitavratāḥ || 91.38x1044-2 ||
+etad artham ihāgamya munayaḥ saṃśitavratāḥ || 91.38\*1044:2 ||
 
-badarīvāsinaḥ śakra mām uktvā nirgatā hare || 91.38x1044-3 ||
+badarīvāsinaḥ śakra mām uktvā nirgatā hare || 91.38\*1044:3 ||
 
-abhayaṃ ca mayā deva dattaṃ tebhyaḥ śatakrato | // 91.38x1044-4 //
+abhayaṃ ca mayā deva dattaṃ tebhyaḥ śatakrato | 91.38\*1044:4 ||
 
-tad artham udyato deva taṃ hantuṃ dānavaṃ raṇe || 91.38x1044-5 ||
+tad artham udyato deva taṃ hantuṃ dānavaṃ raṇe || 91.38\*1044:5 ||
 
-tad artham āgato deva garuḍaḥ pakṣipuṃgavaḥ |[^1210] // 91.38x1044-6 //
+tad artham āgato deva garuḍaḥ pakṣipuṃgavaḥ |[^1210] 91.38\*1044:6 ||
 
-kāmarūpo 'titejasvī vainateyo 'ntarikṣagaḥ | // 91.38x1044A //
+kāmarūpo 'titejasvī vainateyo 'ntarikṣagaḥ | 91.38\*1044A ||
 
 tataḥ sahaiva śakreṇa śaṅkhacakragadāsibhṛt[^1211]  
 narakasya vadhārthāya yayau vai sa hi keśavaḥ |  
@@ -19934,17 +19934,17 @@ stūyamāno yathā śakraḥ krameṇāntaradhīyata // 91.42 //
 samādhāyetikartavyaṃ vāsavo vibudhādhipaḥ  
 svam eva bhavanaṃ prāyāt kṛṣṇaḥ prāgjyotiṣaṃ yayau //[^1212] 91.43 //
 
-pakṣānilahato vāyuḥ pratilomaṃ vavau tadā || 91.43x1046-1 ||
+pakṣānilahato vāyuḥ pratilomaṃ vavau tadā || 91.43\*1046:1 ||
 
-tato bhīmaravair meghair babhramur gaganecarāḥ | // 91.43x1046-2 //
+tato bhīmaravair meghair babhramur gaganecarāḥ | 91.43\*1046:2 ||
 
-kṣaṇena samanuprāpto divam ākāśagena vai || 91.43x1046-3 ||
+kṣaṇena samanuprāpto divam ākāśagena vai || 91.43\*1046:3 ||
 
-dūrād eva ca tān dṛṣṭvā prayayau yatra te sthitāḥ | // 91.43x1046-4 //
+dūrād eva ca tān dṛṣṭvā prayayau yatra te sthitāḥ | 91.43\*1046:4 ||
 
-apaśyat parvatadvāri hastyaśvarathavāhanam |[^1213] // 91.43x1046-5 //
+apaśyat parvatadvāri hastyaśvarathavāhanam |[^1213] 91.43\*1046:5 ||
 
-ārakṣakān mahārāja narakasya durātmanaḥ | // 91.43x1047 //
+ārakṣakān mahārāja narakasya durātmanaḥ | 91.43\*1047 ||
 
 so 'gryān rakṣogaṇān hatvā narakasya mahābalān[^1214]  
 pradadhmau devadeveśaḥ pāñcajanyaṃ mahāsvanam |  
@@ -19954,61 +19954,61 @@ kṣurāntān mauravān pāśān ṣaṭsahasrān dadarśa ha // 91.44 //
 
 vaiśaṃpāyana uvāca
 
-garuḍasyopari śrīmāñ chaṅkhacakragadāsibhṛt | // 91.44x1049-1 //
+garuḍasyopari śrīmāñ chaṅkhacakragadāsibhṛt | 91.44\*1049:1 ||
 
-bibhran nīlāmbudākāraṃ pītavāsāś caturbhujaḥ || 91.44x1049-2 ||
+bibhran nīlāmbudākāraṃ pītavāsāś caturbhujaḥ || 91.44\*1049:2 ||
 
-vanamālākuloraskaḥ śrīvatsendunibhorasaḥ | // 91.44x1049-3 //
+vanamālākuloraskaḥ śrīvatsendunibhorasaḥ | 91.44\*1049:3 ||
 
-kirīṭamūrdhā sūryābhaḥ savidyud iva candramāḥ | // 91.44x1049-4 //
+kirīṭamūrdhā sūryābhaḥ savidyud iva candramāḥ | 91.44\*1049:4 ||
 
-jyāṃ vikūjan mahāśabdaḥ śrūyate 'śaninisvanaḥ || 91.44x1049-5 ||
+jyāṃ vikūjan mahāśabdaḥ śrūyate 'śaninisvanaḥ || 91.44\*1049:5 ||
 
-jñātvā ca dānavaḥ sarvaṃ svayaṃ viṣṇur ihāgataḥ | // 91.44x1049-6 //
+jñātvā ca dānavaḥ sarvaṃ svayaṃ viṣṇur ihāgataḥ | 91.44\*1049:6 ||
 
-krodhād rudhiraraktākṣo muraḥ kālāntakaprabhaḥ || 91.44x1049-7 ||
+krodhād rudhiraraktākṣo muraḥ kālāntakaprabhaḥ || 91.44\*1049:7 ||
 
-abhyadhāvata vegena śaktiṃ gṛhya mahāsuraḥ | // 91.44x1049-8 //
+abhyadhāvata vegena śaktiṃ gṛhya mahāsuraḥ | 91.44\*1049:8 ||
 
-cikṣepa ca mahāśaktiṃ vajrakāñcanabhūṣitām || 91.44x1049-9 ||
+cikṣepa ca mahāśaktiṃ vajrakāñcanabhūṣitām || 91.44\*1049:9 ||
 
-tām āpatantīṃ śaktiṃ tu maholkāṃ jvālitām iva | // 91.44x1049-10 //
+tām āpatantīṃ śaktiṃ tu maholkāṃ jvālitām iva | 91.44\*1049:10 ||
 
-samādhatta śaraṃ caiva rukmapuṅkhaṃ janārdanaḥ || 91.44x1049-11 ||
+samādhatta śaraṃ caiva rukmapuṅkhaṃ janārdanaḥ || 91.44\*1049:11 ||
 
-dvidhācchinat kṣurapreṇa vāsudevaḥ sa vīryavān | // 91.44x1049-12 //
+dvidhācchinat kṣurapreṇa vāsudevaḥ sa vīryavān | 91.44\*1049:12 ||
 
-śaktiṃ ciccheda tatrāsau vidyutpuñja iva jvalan || 91.44x1049-13 ||
+śaktiṃ ciccheda tatrāsau vidyutpuñja iva jvalan || 91.44\*1049:13 ||
 
-punas tu krodharaktākṣo murur gṛhya mahāgadām | // 91.44x1049-14 //
+punas tu krodharaktākṣo murur gṛhya mahāgadām | 91.44\*1049:14 ||
 
-indrāśanir ivendreṇa visṛṣṭa iva nisvanaḥ || 91.44x1049-15 ||
+indrāśanir ivendreṇa visṛṣṭa iva nisvanaḥ || 91.44\*1049:15 ||
 
-ākarṇamuktaṃ cikṣepa ardhacandraṃ surottamaḥ | // 91.44x1049-16 //
+ākarṇamuktaṃ cikṣepa ardhacandraṃ surottamaḥ | 91.44\*1049:16 ||
 
-madhyadeśe tu ciccheda gadāṃ tāṃ rukmabhūṣitām | // 91.44x1049-17 //
+madhyadeśe tu ciccheda gadāṃ tāṃ rukmabhūṣitām | 91.44\*1049:17 ||
 
-punaś ciccheda bhallena dānavasya śiro raṇe |[^1216] // 91.44x1049-18 //
+punaś ciccheda bhallena dānavasya śiro raṇe |[^1216] 91.44\*1049:18 ||
 
-sa piśācagaṇaṃ sarvaṃ jaghāna yudhi keśavaḥ | // 91.44x1049A-1 //
+sa piśācagaṇaṃ sarvaṃ jaghāna yudhi keśavaḥ | 91.44\*1049A:1 ||
 
-niyutaṃ cārbudaṃ caiva sa murasya durātmanaḥ || 91.44x1049A-2 ||
+niyutaṃ cārbudaṃ caiva sa murasya durātmanaḥ || 91.44\*1049A:2 ||
 
-ācchidya pāśān sarvāṃs tān mureṇa saha saṃgataḥ | // 91.44x1049A-3 //
+ācchidya pāśān sarvāṃs tān mureṇa saha saṃgataḥ | 91.44\*1049A:3 ||
 
-sa muro dānavo rājan dadarśa yadunandanam |[^1217] // 91.44x1049A-4 //
+sa muro dānavo rājan dadarśa yadunandanam |[^1217] 91.44\*1049A:4 ||
 
-siṃhanādaṃ tataś cakre gadayā taṃ jaghāna ha | // 91.44x1049B-1 //
+siṃhanādaṃ tataś cakre gadayā taṃ jaghāna ha | 91.44\*1049B:1 ||
 
-garuḍaṃ ca samājaghne mūrdhni deśe mahāsuraḥ | // 91.44x1049B-2 //
+garuḍaṃ ca samājaghne mūrdhni deśe mahāsuraḥ | 91.44\*1049B:2 ||
 
-keśavaṃ pothayām āsa prāsaśaktyṛṣṭitomaraiḥ |[^1218] // 91.44x1049B-3 //
+keśavaṃ pothayām āsa prāsaśaktyṛṣṭitomaraiḥ |[^1218] 91.44\*1049B:3 ||
 
-tataḥ kruddho hṛṣīkeśaḥ kṣurapreṇāharac chiraḥ | // 91.44x1049C-1 //
+tataḥ kruddho hṛṣīkeśaḥ kṣurapreṇāharac chiraḥ | 91.44\*1049C:1 ||
 
-tasya dānavamukhyasya dadhmau śaṅkhaṃ tadā hariḥ || 91.44x1049C-2 ||
+tasya dānavamukhyasya dadhmau śaṅkhaṃ tadā hariḥ || 91.44\*1049C:2 ||
 
-kṣubdhāś ca dānavāḥ sarve tena śabdena parvatāḥ | // 91.44x1049C-3 //
+kṣubdhāś ca dānavāḥ sarve tena śabdena parvatāḥ | 91.44\*1049C:3 ||
 
 saṃchidya pāśān sarvāṃs tān muraṃ hatvā sahānvayam  
 śilāsaṃghān atikramya nisundam avapothayat[^1219]  
@@ -20067,25 +20067,25 @@ muhyan saṃjñām avāpyātha nisundas tv abhyadhāvata |
 tataḥ kruddho hṛṣīkeśas taṃ jaghāna śilīmukhaiḥ |  
 yaḥ sahasrasamās tv ekaḥ sarvān devān apothayat //[^1222] 91.45 //
 
-nisundaṃ patitaṃ dṛṣṭvā hayagrīvaḥ pratāpavān | // 91.45x1052-1 //
+nisundaṃ patitaṃ dṛṣṭvā hayagrīvaḥ pratāpavān | 91.45\*1052:1 ||
 
-śilāṃ pragṛhya mahatīṃ tolayām āsa dānavaḥ || 91.45x1052-2 ||
+śilāṃ pragṛhya mahatīṃ tolayām āsa dānavaḥ || 91.45\*1052:2 ||
 
-āvidhya sahasā yuktaḥ śilāṃ śailasamaprabhaḥ | // 91.45x1052-3 //
+āvidhya sahasā yuktaḥ śilāṃ śailasamaprabhaḥ | 91.45\*1052:3 ||
 
-gṛhītvā divyapārjanyam astram astravidāṃ varaḥ || 91.45x1052-4 ||
+gṛhītvā divyapārjanyam astram astravidāṃ varaḥ || 91.45\*1052:4 ||
 
-divyāstreṇa śilāṃ viṣṇuḥ saptadhākṛta tejasā | // 91.45x1052-5 //
+divyāstreṇa śilāṃ viṣṇuḥ saptadhākṛta tejasā | 91.45\*1052:5 ||
 
-tad vidārya mahac cāśma pātayām āsa bhūtale |[^1223] // 91.45x1052-6 //
+tad vidārya mahac cāśma pātayām āsa bhūtale |[^1223] 91.45\*1052:6 ||
 
-tataḥ kruddho hayagrīvaḥ saṃdadhe dhanuṣi kṣuram |[^1224] // 91.45x1052A //
+tataḥ kruddho hayagrīvaḥ saṃdadhe dhanuṣi kṣuram |[^1224] 91.45\*1052A ||
 
-tataḥ kruddho hayagrīvaś cāpam ādāya cāparam | // 91.45x1053-1 //
+tataḥ kruddho hayagrīvaś cāpam ādāya cāparam | 91.45\*1053:1 ||
 
-keśavaṃ vividhaiś cāstrair ājaghāna tadā yudhi |[^1225] // 91.45x1053-2 //
+keśavaṃ vividhaiś cāstrair ājaghāna tadā yudhi |[^1225] 91.45\*1053:2 ||
 
-tac cāpi ca dhanuś chitvā pātayām āsa keśavaḥ | // 91.45x1054 //
+tac cāpi ca dhanuś chitvā pātayām āsa keśavaḥ | 91.45\*1054 ||
 
 yathā devāsuraṃ yuddham abhavad bharatarṣabha  
 nānāpraharaṇākīrṇaṃ tathā ghoram avartata // 91.46 //
@@ -20099,39 +20099,39 @@ vineśur dānavās tatra samāsādya janārdanam // 91.48 //
 kecic cakrāgninirdagdhā dānavāḥ petur ambarāt  
 saṃnikarṣagatāḥ kecid gatāsuvikṛtānanāḥ //[^1226] 91.49 //
 
-garuḍasya hatāḥ pakṣaiḥ kecin mathitamastakāḥ | // 91.49x1055-1 //
+garuḍasya hatāḥ pakṣaiḥ kecin mathitamastakāḥ | 91.49\*1055:1 ||
 
-kecid dhanuḥprahāraiś ca pātitā dharaṇītale | // 91.49x1055-2 //
+kecid dhanuḥprahāraiś ca pātitā dharaṇītale | 91.49\*1055:2 ||
 
-kecit talanipātaiś ca pakṣapātaiś ca pakṣiṇaḥ |[^1227] // 91.49x1055-3 //
+kecit talanipātaiś ca pakṣapātaiś ca pakṣiṇaḥ |[^1227] 91.49\*1055:3 ||
 
-asṛjañ śaravarṣāṇi vṛṣṭimanta ivāmbudāḥ | // 91.49x1056-1 //
+asṛjañ śaravarṣāṇi vṛṣṭimanta ivāmbudāḥ | 91.49\*1056:1 ||
 
-vikṛtāṅgāsurāḥ sarve kṛṣṇabāṇaprapīḍitāḥ || 91.49x1056-2 ||
+vikṛtāṅgāsurāḥ sarve kṛṣṇabāṇaprapīḍitāḥ || 91.49\*1056:2 ||
 
-śoṇitāktāś ca dṛśyante puṣpitā iva kiṃśukāḥ | // 91.49x1056-3 //
+śoṇitāktāś ca dṛśyante puṣpitā iva kiṃśukāḥ | 91.49\*1056:3 ||
 
-vyadravanta suvitrastā bhagnāstrāś citrayodhinaḥ || 91.49x1056-4 ||
+vyadravanta suvitrastā bhagnāstrāś citrayodhinaḥ || 91.49\*1056:4 ||
 
-punaś ca krodharaktākṣo vāyuvegena dānavaḥ | // 91.49x1056-5 //
+punaś ca krodharaktākṣo vāyuvegena dānavaḥ | 91.49\*1056:5 ||
 
-daśavyāmocchritaṃ vṛkṣaṃ samāruhya vanaspatim | // 91.49x1056-6 //
+daśavyāmocchritaṃ vṛkṣaṃ samāruhya vanaspatim | 91.49\*1056:6 ||
 
-vṛkṣam utpāṭya vegena pratigṛhyābhyadhāvata || 91.49x1056-7 ||
+vṛkṣam utpāṭya vegena pratigṛhyābhyadhāvata || 91.49\*1056:7 ||
 
-cikṣepa sumahāvṛkṣaṃ śikṣayā tu ghanākṛtiḥ | // 91.49x1056-8 //
+cikṣepa sumahāvṛkṣaṃ śikṣayā tu ghanākṛtiḥ | 91.49\*1056:8 ||
 
-vṛkṣavegāniloddhūtaḥ śuśruve sumahāsvanaḥ || 91.49x1056-9 ||
+vṛkṣavegāniloddhūtaḥ śuśruve sumahāsvanaḥ || 91.49\*1056:9 ||
 
-tataḥ śarasahasreṇa tvaramāṇo janārdanaḥ | // 91.49x1056-10 //
+tataḥ śarasahasreṇa tvaramāṇo janārdanaḥ | 91.49\*1056:10 ||
 
-naikadhā taṃ praciccheda citrabhaktinibhākṛtim || 91.49x1056-11 ||
+naikadhā taṃ praciccheda citrabhaktinibhākṛtim || 91.49\*1056:11 ||
 
-punaś caikena bāṇena hayagrīvasya corasi | // 91.49x1056-12 //
+punaś caikena bāṇena hayagrīvasya corasi | 91.49\*1056:12 ||
 
-vivyādha stanayor madhye sāyako jvalanaprabhaḥ | // 91.49x1056-13 //
+vivyādha stanayor madhye sāyako jvalanaprabhaḥ | 91.49\*1056:13 ||
 
-viveśa so 'tivegena hṛdaṃ bhittvā vinirgataḥ | // 91.49x1056-14 //
+viveśa so 'tivegena hṛdaṃ bhittvā vinirgataḥ | 91.49\*1056:14 ||
 
 taṃ jaghāna mahāghoraṃ hayagrīvaṃ mahāsuram  
 apāratejā durdharṣaḥ sarvayādavanandanaḥ // 91.50 //
@@ -20150,87 +20150,87 @@ taṃ ca pañcajanaṃ ghoraṃ narakasya mahāsuram // 91.52 //
 tataḥ prāgjyotiṣaṃ nāma dīpyamānam iva śriyā  
 puram āsādayām āsa tatra yuddham abhūn mahat //[^1231][^1232] 91.53 //
 
-tataḥ prādhmāyac chaṅkhaṃ pāñcajanyaṃ mahābalaḥ |[^1233] // 91.53x1058A-1 //
+tataḥ prādhmāyac chaṅkhaṃ pāñcajanyaṃ mahābalaḥ |[^1233] 91.53\*1058A:1 ||
 
-śuśruve sumahāśabdaḥ saṃvartaninado yathā || 91.53x1058A-2 ||
+śuśruve sumahāśabdaḥ saṃvartaninado yathā || 91.53\*1058A:2 ||
 
-śrūyate triṣu lokeṣu bhīmagambhīranisvanaḥ | // 91.53x1058A-3 //
+śrūyate triṣu lokeṣu bhīmagambhīranisvanaḥ | 91.53\*1058A:3 ||
 
-taṃ śrutvā narakaś cāsīt krodhasaṃraktalocanaḥ || 91.53x1058A-4 ||
+taṃ śrutvā narakaś cāsīt krodhasaṃraktalocanaḥ || 91.53\*1058A:4 ||
 
-lohacakrāṣṭasaṃyuktaṃ trinalvapratimaṃ ratham || 91.53x1058A-5 ||
+lohacakrāṣṭasaṃyuktaṃ trinalvapratimaṃ ratham || 91.53\*1058A:5 ||
 
-ratnakāñcanacitrāḍhyaṃ vedikābhogavistaram || 91.53x1058A-6 ||
+ratnakāñcanacitrāḍhyaṃ vedikābhogavistaram || 91.53\*1058A:6 ||
 
-vajradhvajena mahatā kāñcanena virājitam | // 91.53x1058A-7 //
+vajradhvajena mahatā kāñcanena virājitam | 91.53\*1058A:7 ||
 
-hemadaṇḍapatākāḍhyaṃ vaidūryamaṇikūbaram || 91.53x1058A-8 ||
+hemadaṇḍapatākāḍhyaṃ vaidūryamaṇikūbaram || 91.53\*1058A:8 ||
 
-yuktam aśvasahasreṇa rathaṃ pararathārujam | // 91.53x1058A-9 //
+yuktam aśvasahasreṇa rathaṃ pararathārujam | 91.53\*1058A:9 ||
 
-lohajālaiś ca saṃchannaṃ citrabhaktivirājitam || 91.53x1058A-10 ||
+lohajālaiś ca saṃchannaṃ citrabhaktivirājitam || 91.53\*1058A:10 ||
 
-rathamadhyagato vīraḥ sasaṃdhya iva bhāskaraḥ | // 91.53x1058A-11 //
+rathamadhyagato vīraḥ sasaṃdhya iva bhāskaraḥ | 91.53\*1058A:11 ||
 
-nānāpraharaṇākīrṇaṃ rathaṃ hemapariṣkṛtam || 91.53x1058A-12 ||
+nānāpraharaṇākīrṇaṃ rathaṃ hemapariṣkṛtam || 91.53\*1058A:12 ||
 
-vajraṃ tathoraśchadam induvarṇaṃ | // 91.53x1058A-13 //
+vajraṃ tathoraśchadam induvarṇaṃ | 91.53\*1058A:13 ||
 
-vyānaddhamuktānalatulyatejāḥ | // 91.53x1058A-14 //
+vyānaddhamuktānalatulyatejāḥ | 91.53\*1058A:14 ||
 
-kirīṭamūrdhārkahutāśanābhaḥ | // 91.53x1058A-15 //
+kirīṭamūrdhārkahutāśanābhaḥ | 91.53\*1058A:15 ||
 
-karṇau tathā kuṇḍalayor jvalantau || 91.53x1058A-16 ||
+karṇau tathā kuṇḍalayor jvalantau || 91.53\*1058A:16 ||
 
-dhūmravarṇā mahākāyā raktākṣā vikṛtānanāḥ | // 91.53x1058A-17 //
+dhūmravarṇā mahākāyā raktākṣā vikṛtānanāḥ | 91.53\*1058A:17 ||
 
-nānākavacinaḥ sarve daityadānavarākṣasāḥ || 91.53x1058A-18 ||
+nānākavacinaḥ sarve daityadānavarākṣasāḥ || 91.53\*1058A:18 ||
 
-khaṅgacarmadharāḥ kecit kecit tūṇīrasaṃvṛtāḥ | // 91.53x1058A-19 //
+khaṅgacarmadharāḥ kecit kecit tūṇīrasaṃvṛtāḥ | 91.53\*1058A:19 ||
 
-śaktihastās tathā kecic chūlahastās tathāpare || 91.53x1058A-20 ||
+śaktihastās tathā kecic chūlahastās tathāpare || 91.53\*1058A:20 ||
 
-gajavājirathaughaiś ca cālayantaś ca medinīm | // 91.53x1058A-21 //
+gajavājirathaughaiś ca cālayantaś ca medinīm | 91.53\*1058A:21 ||
 
-niryayur nagarāc chūrāḥ susaṃnaddhāḥ prahāriṇaḥ || 91.53x1058A-22 ||
+niryayur nagarāc chūrāḥ susaṃnaddhāḥ prahāriṇaḥ || 91.53\*1058A:22 ||
 
-vṛto daityagaṇaiḥ sārdhaṃ narakaḥ kālasaṃnibhaḥ || 91.53x1058A-23 ||
+vṛto daityagaṇaiḥ sārdhaṃ narakaḥ kālasaṃnibhaḥ || 91.53\*1058A:23 ||
 
-bherīśaṅkhamṛdaṅgānāṃ paṇavānāṃ sahasraśaḥ | // 91.53x1058A-24 //
+bherīśaṅkhamṛdaṅgānāṃ paṇavānāṃ sahasraśaḥ | 91.53\*1058A:24 ||
 
-vādyamānān sa śuśrāva jīmūtaninadopamam || 91.53x1058A-25 ||
+vādyamānān sa śuśrāva jīmūtaninadopamam || 91.53\*1058A:25 ||
 
-yataḥ kṛṣṇas tato gatvā sarve te vikṛtānanāḥ | // 91.53x1058A-26 //
+yataḥ kṛṣṇas tato gatvā sarve te vikṛtānanāḥ | 91.53\*1058A:26 ||
 
-parivārya garutmantaṃ sarve 'yudhyanta saṃgatāḥ | // 91.53x1058A-27 //
+parivārya garutmantaṃ sarve 'yudhyanta saṃgatāḥ | 91.53\*1058A:27 ||
 
-mahatā chādayām āsuḥ śaravarṣeṇa sainikāḥ || 91.53x1058A-28 ||
+mahatā chādayām āsuḥ śaravarṣeṇa sainikāḥ || 91.53\*1058A:28 ||
 
-śaktiśūlagadāprāsāṃs tomarān sāyakān bahūn | // 91.53x1058A-29 //
+śaktiśūlagadāprāsāṃs tomarān sāyakān bahūn | 91.53\*1058A:29 ||
 
-ākāśaṃ chādayām āsur vimuñcantaḥ sahasraśaḥ || 91.53x1058A-30 ||
+ākāśaṃ chādayām āsur vimuñcantaḥ sahasraśaḥ || 91.53\*1058A:30 ||
 
-kṛṣṇaḥ kṛṣṇāmbudākāraḥ śārṅgaṃ gṛhya dhanus tataḥ | // 91.53x1058A-31 //
+kṛṣṇaḥ kṛṣṇāmbudākāraḥ śārṅgaṃ gṛhya dhanus tataḥ | 91.53\*1058A:31 ||
 
-visphārya sumahaccāpaṃ dhanur jaladanisvanam || 91.53x1058A-32 ||
+visphārya sumahaccāpaṃ dhanur jaladanisvanam || 91.53\*1058A:32 ||
 
-vyasṛjac charavarṣāṇi dānavānāṃ janārdanaḥ | // 91.53x1058A-33 //
+vyasṛjac charavarṣāṇi dānavānāṃ janārdanaḥ | 91.53\*1058A:33 ||
 
-śaravarṣeṇa tat sainyaṃ vyadravat tu mahāhavāt || 91.53x1058A-34 ||
+śaravarṣeṇa tat sainyaṃ vyadravat tu mahāhavāt || 91.53\*1058A:34 ||
 
-tad yuddham abhavad ghoraṃ ghorarūpeṇa rakṣasā || 91.53x1058A-35 ||
+tad yuddham abhavad ghoraṃ ghorarūpeṇa rakṣasā || 91.53\*1058A:35 ||
 
-bhagnavyūhāś ca te sarve kṛṣṇabāṇaprapīḍitāḥ | // 91.53x1058A-36 //
+bhagnavyūhāś ca te sarve kṛṣṇabāṇaprapīḍitāḥ | 91.53\*1058A:36 ||
 
-kecic chinnabhujāś caiva cchinnagrīvā śirānanāḥ | // 91.53x1058A-37 //
+kecic chinnabhujāś caiva cchinnagrīvā śirānanāḥ | 91.53\*1058A:37 ||
 
-kecic cakradvidhācchinnāḥ kecid bāṇārditorasaḥ || 91.53x1058A-38 ||
+kecic cakradvidhācchinnāḥ kecid bāṇārditorasaḥ || 91.53\*1058A:38 ||
 
-kecid dvidhākṛtāḥ śaktyā gajāśvarathavāhanāḥ | // 91.53x1058A-39 //
+kecid dvidhākṛtāḥ śaktyā gajāśvarathavāhanāḥ | 91.53\*1058A:39 ||
 
-kecit kaumodakībhinnāḥ kecic cakravidāritāḥ || 91.53x1058A-40 ||
+kecit kaumodakībhinnāḥ kecic cakravidāritāḥ || 91.53\*1058A:40 ||
 
-evaṃ vipothitā sarvā gajāśvarathavāhinī | // 91.53x1058A-41 //
+evaṃ vipothitā sarvā gajāśvarathavāhinī | 91.53\*1058A:41 ||
 
 tatrāsīn narakeṇāsya yuddhaṃ paramadāruṇam  
 yat samāsena vakṣyāmi tan me nigadataḥ śṛṇu // 91.54 //
@@ -20238,41 +20238,41 @@ yat samāsena vakṣyāmi tan me nigadataḥ śṛṇu // 91.54 //
 trāsanaḥ surasaṃghānāṃ narakaḥ puruṣottamam  
 yodhayām āsa tejasvī madhuvanmadhusūdanam //[^1234] 91.55 //
 
-krodharaktākṣavadano narakaḥ kālasaṃnibhaḥ | // 91.55x1059-1 //
+krodharaktākṣavadano narakaḥ kālasaṃnibhaḥ | 91.55\*1059:1 ||
 
-jagrāha kārmukaṃ vīraḥ śakracāpam ivocchritam || 91.55x1059-2 ||
+jagrāha kārmukaṃ vīraḥ śakracāpam ivocchritam || 91.55\*1059:2 ||
 
-tathārkakiraṇaprakhyaṃ bāṇaṃ jagrāha keśavaḥ | // 91.55x1059-3 //
+tathārkakiraṇaprakhyaṃ bāṇaṃ jagrāha keśavaḥ | 91.55\*1059:3 ||
 
-divyenāstreṇa samare pūrayām āsa taṃ ratham || 91.55x1059-4 ||
+divyenāstreṇa samare pūrayām āsa taṃ ratham || 91.55\*1059:4 ||
 
-uttamāstraṃ mahāpātaṃ mumoca narako balī || 91.55x1059-5 ||
+uttamāstraṃ mahāpātaṃ mumoca narako balī || 91.55\*1059:5 ||
 
-vajravisphūrjitākāram āyāntaṃ vīkṣya keśavaḥ | // 91.55x1059-6 //
+vajravisphūrjitākāram āyāntaṃ vīkṣya keśavaḥ | 91.55\*1059:6 ||
 
-cicchedāstraṃ mahābhāgaś cakreṇa puruṣottamaḥ || 91.55x1059-7 ||
+cicchedāstraṃ mahābhāgaś cakreṇa puruṣottamaḥ || 91.55\*1059:7 ||
 
-vyahanat sārathiṃ cāsya śaraikeṇa jarārdanaḥ | // 91.55x1059-8 //
+vyahanat sārathiṃ cāsya śaraikeṇa jarārdanaḥ | 91.55\*1059:8 ||
 
-sarathaṃ sadhvajaṃ sāśvaṃ jaghāna daśabhiḥ śaraiḥ || 91.55x1059-9 ||
+sarathaṃ sadhvajaṃ sāśvaṃ jaghāna daśabhiḥ śaraiḥ || 91.55\*1059:9 ||
 
-tanutraṃ caiva ciccheda śareṇa madhusūdanaḥ | // 91.55x1059-10 //
+tanutraṃ caiva ciccheda śareṇa madhusūdanaḥ | 91.55\*1059:10 ||
 
-tato vimuktakavacaḥ sarpasyeva tanur yathā || 91.55x1059-11 ||
+tato vimuktakavacaḥ sarpasyeva tanur yathā || 91.55\*1059:11 ||
 
-hatāśvo viratho vīro vitanutraś ca dānavaḥ | // 91.55x1059-12 //
+hatāśvo viratho vīro vitanutraś ca dānavaḥ | 91.55\*1059:12 ||
 
-jagrāha vimalajvālaṃ lohabhārārpitaṃ dṛḍham | // 91.55x1059-13 //
+jagrāha vimalajvālaṃ lohabhārārpitaṃ dṛḍham | 91.55\*1059:13 ||
 
-āvidhya sahasā muktaṃ śūlam indrāśaniprabham || 91.55x1059-14 ||
+āvidhya sahasā muktaṃ śūlam indrāśaniprabham || 91.55\*1059:14 ||
 
-tadāpatat tu saṃprekṣya śūlaṃ hemapariṣkṛtam | // 91.55x1059-15 //
+tadāpatat tu saṃprekṣya śūlaṃ hemapariṣkṛtam | 91.55\*1059:15 ||
 
-dvidhā chinnaṃ kṣurapreṇa kṛṣṇenādbhutakarmaṇā |[^1235] // 91.55x1059-16 //
+dvidhā chinnaṃ kṣurapreṇa kṛṣṇenādbhutakarmaṇā |[^1235] 91.55\*1059:16 ||
 
-tad yuddham abhavad ghoraṃ ghorarūpeṇa rakṣasā | // 91.55x1060-1 //
+tad yuddham abhavad ghoraṃ ghorarūpeṇa rakṣasā | 91.55\*1060:1 ||
 
-śastrapātamahāghātaṃ narakeṇa mahātmanā | // 91.55x1060-2 //
+śastrapātamahāghātaṃ narakeṇa mahātmanā | 91.55\*1060:2 ||
 
 muhūrtaṃ yodhayām āsa narakaṃ madhusūdanaḥ  
 athogracakraś cakreṇa pradīptenākarod dvidhā // 91.56 //
@@ -20280,15 +20280,15 @@ athogracakraś cakreṇa pradīptenākarod dvidhā // 91.56 //
 cakradvidhākṛtaṃ tasya śarīram apatad bhuvi  
 vibhaktaṃ krakaceneva gireḥ śṛṅgaṃ dvidhā kṛtam //[^1236] 91.57 //
 
-kṛṣṇam āsādya deveśaṃ jagāmāstam ivāṃśumān || 91.57x1061-1 ||
+kṛṣṇam āsādya deveśaṃ jagāmāstam ivāṃśumān || 91.57\*1061:1 ||
 
-cakrotkṣiptanikṛttāṅgam uttamaṃ patitaṃ raṇe | // 91.57x1061-2 //
+cakrotkṣiptanikṛttāṅgam uttamaṃ patitaṃ raṇe | 91.57\*1061:2 ||
 
-vajreṇeva vinirbhinnaṃ yathā gairikaparvatam |[^1237] // 91.57x1061-3 //
+vajreṇeva vinirbhinnaṃ yathā gairikaparvatam |[^1237] 91.57\*1061:3 ||
 
-taṃ hatvā narakaṃ bhaumaṃ viṣṇur yādavanandanaḥ | // 91.57x1062-1 //
+taṃ hatvā narakaṃ bhaumaṃ viṣṇur yādavanandanaḥ | 91.57\*1062:1 ||
 
-mumude tripuraṃ hatvā pureva tripurāntakaḥ | // 91.57x1062-2 //
+mumude tripuraṃ hatvā pureva tripurāntakaḥ | 91.57\*1062:2 ||
 
 bhūmis tu patitaṃ putraṃ nirīkṣyādāya kuṇḍale  
 upātiṣṭhata govindaṃ vacanaṃ cedam abravīt // 91.58 //
@@ -20297,15 +20297,15 @@ dattas tvayaiva govinda tvayaiva vinipātitaḥ[^1238]
 yathecchasi tathā krīḍa bālaḥ krīḍanakair iva |  
 ime te kuṇḍale deva prajās tasyānupālaya //[^1239] 91.59 //
 
-nirvighnam ṛṣayo devāś carantu vigatajvarāḥ | // 91.59x1064-1 //
+nirvighnam ṛṣayo devāś carantu vigatajvarāḥ | 91.59\*1064:1 ||
 
-prajāś carantu sukhinas tava deva prapālanāt | // 91.59x1064-2 //
+prajāś carantu sukhinas tava deva prapālanāt | 91.59\*1064:2 ||
 
-nirvighnaṃ brāhmaṇā deva bhūyāsus tava śāsanāt | // 91.59x1064-3 //
+nirvighnaṃ brāhmaṇā deva bhūyāsus tava śāsanāt | 91.59\*1064:3 ||
 
-ityuktvā sā dadau tasmai kuṇḍale lokaviśrute | // 91.59x1064-4 //
+ityuktvā sā dadau tasmai kuṇḍale lokaviśrute | 91.59\*1064:4 ||
 
-antardhānaṃ gatā devī tadā bhartṛsamīpataḥ | // 91.59x1064-5 //
+antardhānaṃ gatā devī tadā bhartṛsamīpataḥ | 91.59\*1064:5 ||
 
 [^1240]
 
@@ -20364,7 +20364,7 @@ prāpayiṣyāma tat sarvaṃ vṛṣṇyandhakaniveśanam // 92.15 //
 devagandharvaratnāni pannagānāṃ ca yad vasu  
 tāni santīha sarvāṇi narakasya niveśane //[^1241] 92.16 //
 
-iti vijñāpitas tais tu dānavaiś ca janārdanaḥ |[^1242] // 92.16x1065 //
+iti vijñāpitas tais tu dānavaiś ca janārdanaḥ |[^1242] 92.16\*1065 ||
 
 sa tat sarvaṃ hṛṣīkeśaḥ pratigṛhya parīkṣya ca  
 sarvam āhārayāmāsa dānavair dvārakāṃ purīm // 92.17 //
@@ -20474,15 +20474,15 @@ sabhāryo vibudhaśreṣṭhaṃ naraśreṣṭho janārdanaḥ // 92.51 //
 so 'rcito devarājena ratnaiś ca pratipūjitaḥ  
 satyabhāmā ca paulomyā yathāvad abhinanditā //[^1243] 92.52 //
 
-āśliṣyete mahārāja te devyau lokaviśrute || 92.52x1066-1 ||
+āśliṣyete mahārāja te devyau lokaviśrute || 92.52\*1066:1 ||
 
-idaṃ provāca paulomī satyabhāmāṃ haripriyām | // 92.52x1066-2 //
+idaṃ provāca paulomī satyabhāmāṃ haripriyām | 92.52\*1066:2 ||
 
-prītāsmi darśanād devi kiṃ bhūyaḥ karavāṇi te | // 92.52x1066-3 //
+prītāsmi darśanād devi kiṃ bhūyaḥ karavāṇi te | 92.52\*1066:3 ||
 
-diṣṭyā hato bhavatyā tu narako duṣṭacetanaḥ | // 92.52x1066-4 //
+diṣṭyā hato bhavatyā tu narako duṣṭacetanaḥ | 92.52\*1066:4 ||
 
-ity uktā sā tadā devī kṛtam ity abravīc ca tām | // 92.52x1066-5 //
+ity uktā sā tadā devī kṛtam ity abravīc ca tām | 92.52\*1066:5 ||
 
 vāsavo vāsudevaś ca sahitau jagmatus tataḥ  
 adityā bhavanaṃ puṇyaṃ devamātur maharddhimat // 92.53 //
@@ -20493,9 +20493,9 @@ dadṛśāte mahātmānau mahābhāgāṃ taponvitām // 92.54 //
 tatas te kuṇḍale dattvā vavande tāṃ śacīpatiḥ  
 janārdanaṃ puraskṛtya kama caiva śaśaṃśa tat //[^1244] 92.55 //
 
-pradāyāditinandanaḥ | // 92.55x1067-1 //
+pradāyāditinandanaḥ | 92.55\*1067:1 ||
 
-vavande tāṃ śacībhartā mātaraṃ svāṃ puraṃdaraḥ | // 92.55x1067-2 //
+vavande tāṃ śacībhartā mātaraṃ svāṃ puraṃdaraḥ | 92.55\*1067:2 ||
 
 aditis tau sutau prītyā pariṣvajyābhinandya ca  
 āśirbhir anurūpābhir ubhāv abhyavadat tadā // 92.56 //
@@ -20509,11 +20509,11 @@ yathāvad abravīc caiva janārdanam idaṃ vacaḥ // 92.58 //
 adhṛsyaḥ sarvabhūtānām avadhyaś ca bhaviṣyasi  
 yathaiva devarājo 'yam ajito lokapūjitaḥ //[^1245][^1246] 92.59 //
 
-tava ceyaṃ varārohā nityaṃ ca priyadarśanā | // 92.59x1068-1 //
+tava ceyaṃ varārohā nityaṃ ca priyadarśanā | 92.59\*1068:1 ||
 
-sarvalokeṣu vikhyātā divyagandhā manoramā |[^1247] // 92.59x1068-2 //
+sarvalokeṣu vikhyātā divyagandhā manoramā |[^1247] 92.59\*1068:2 ||
 
-tatpurogamadevānām adhipas tvaṃ bhaviṣyasi | // 92.59x1069 //
+tatpurogamadevānām adhipas tvaṃ bhaviṣyasi | 92.59\*1069 ||
 
 satyabhāmottamā strīṇāṃ subhagā sthirayauvanā  
 jarāṃ na yāsyati vadhūr yāvat tvaṃ kṛṣṇa mānuṣaḥ // 92.60 //
@@ -20547,9 +20547,9 @@ so 'bhipatya mahābāhur dīrgham adhvānam alpavat[^1249]
 āsasāda mahābāhuḥ purīṃ dvāravatīṃ tadā |  
 pūjito devarājena dadṛśe yādavīṃ purīm //[^1250] 92.69 //
 
-hatvā tu narakaṃ bhaumaṃ dattvā kuṇḍalam uttamam | // 92.69x1072-1 //
+hatvā tu narakaṃ bhaumaṃ dattvā kuṇḍalam uttamam | 92.69\*1072:1 ||
 
-hṛtvā taṃ pārijātaṃ ca praṇamya suramātaram | // 92.69x1072-2 //
+hṛtvā taṃ pārijātaṃ ca praṇamya suramātaram | 92.69\*1072:2 ||
 
 tathā karma mahat kṛtvā bhagavān vāsavānujaḥ  
 upāyād dvārakāṃ viṣṇuḥ śrīmān garuḍavāhanaḥ // 92.70 //
@@ -20606,7 +20606,7 @@ pūrvasyāṃ diśi lakṣmīvān maṇikāñcanatoraṇaḥ // 93.14 //
 dakṣiṇasyāṃ latāveṣṭaḥ pañcavarṇo virājate  
 indraketupratīkāśaḥ paścimasyāṃ tathākṣayaḥ //[^1256] 93.15 //
 
-citrakānanaramyaś ca pañcānananiṣevitaḥ | // 93.15x1076 //
+citrakānanaramyaś ca pañcānananiṣevitaḥ | 93.15\*1076 ||
 
 uttarāṃ diśam atyarthaṃ vibhūṣayati veṇumān  
 mandarādripratīkāśaḥ pāṇḍuraḥ pārthivarṣabha // 93.16 //
@@ -20662,9 +20662,9 @@ kāñcanāgrāṇi bhāsvanti merukūṭanibhāni ca
 pāṇḍupāṇḍuraśṛṅgaiś ca śātakumbhaparicchadaiḥ  
 ramyasānuguhāśṛṅgair vicitrair iva parvataiḥ //[^1257] 93.32 //
 
-prāsādaśikharāṇi ca | // 93.32ax1077-1 //
+prāsādaśikharāṇi ca | 93.32a\*1077:1 ||
 
-gṛhāṇi ramaṇīyāni | // 93.32ax1077-2 //
+gṛhāṇi ramaṇīyāni | 93.32a\*1077:2 ||
 
 pañcavarṇasavarṇaiś ca puṣpavṛṣṭisamaprabhaiḥ  
 parjanyatulyanirghoṣair nānārūpair ivādribhiḥ // 93.33 //
@@ -20771,9 +20771,9 @@ tasmin puravare nadyaḥ prasannasalilā hradāḥ // 93.63 //
 puṣpākulajalopetā nānādrumalatākulāḥ  
 aparāś cābhavan nadyo hemaśarkaravālukāḥ //[^1258] 93.64 //
 
-... nīlotpalavibhūṣitāḥ | // 93.64cx1078-1 //
+... nīlotpalavibhūṣitāḥ | 93.64c\*1078:1 ||
 
-nadyaḥ padmacayodbhāsaḥ ... | // 93.64cx1078-2 //
+nadyaḥ padmacayodbhāsaḥ ... | 93.64c\*1078:2 ||
 
 mattabarhiṇasaṃghaiś ca kokilaiś ca sadāmadaiḥ  
 bahūvuḥ paramopetās tasyāṃ puryāṃ tu pādapāḥ // 93.65 //
@@ -20787,13 +20787,13 @@ vyaktaṃ kiṣkuśatotsedho vihito viśvakarmaṇā // 93.67 //
 tena te ca mahāśailāḥ saritaś ca sarāṃsi ca  
 parikṣiptāni bhaumena vanāny upavanāni ca //[^1259] 93.68 //
 
-prāsādāś caiva saṃvītā lokālokaviśāradāḥ | // 93.68x1079-1 //
+prāsādāś caiva saṃvītā lokālokaviśāradāḥ | 93.68\*1079:1 ||
 
-tasyaiva yadusiṃ hasya bhavanāl lokaviśrutāt || 93.68x1079-2 ||
+tasyaiva yadusiṃ hasya bhavanāl lokaviśrutāt || 93.68\*1079:2 ||
 
-tasmād abhyadhikaṃ sadma vihitaṃ viśvakarmaṇā | // 93.68x1079-3 //
+tasmād abhyadhikaṃ sadma vihitaṃ viśvakarmaṇā | 93.68\*1079:3 ||
 
-rāmasya yadusiṃhasya śobhate 'timanoharam | // 93.68x1079-4 //
+rāmasya yadusiṃhasya śobhate 'timanoharam | 93.68\*1079:4 ||
 
 [^1260]
 
@@ -20875,9 +20875,9 @@ tāḥ striyaḥ pūjayām āsa saṃkṣiptā narakeṇa yāḥ // 94.24 //
 vastrair ābharaṇair bhogair dāsībhir dhanasaṃcayaiḥ  
 hāraiś candrāṃśusaṃkāśair maṇibhiś ca mahāprabhaiḥ //[^1261] 94.25 //
 
-bhūṣaṇair vividhair api | // 94.25cx1080-1 //
+bhūṣaṇair vividhair api | 94.25c\*1080:1 ||
 
-gandhaiś ca vividhair divyair | // 94.25cx1080-2 //
+gandhaiś ca vividhair divyair | 94.25c\*1080:2 ||
 
 pūrvam abhyarcitāś caiva vasudevena tāḥ striyaḥ  
 vedakyā saha rohiṇyā revatyā cāhukena ca // 94.26 //
@@ -20885,12 +20885,12 @@ vedakyā saha rohiṇyā revatyā cāhukena ca // 94.26 //
 satyabhāmottamā strīṇāṃ saubhāgyenābhavat tadā  
 kuṭumbasyeśvarī tv āsīd rukmiṇī bhīṣmakātmajā //[^1262] 94.27 //
 
-sarvakāryasamādhyakṣā keśavasyātivallabhā | // 94.27x1081 //
+sarvakāryasamādhyakṣā keśavasyātivallabhā | 94.27\*1081 ||
 
 tāsāṃ yathārhaṃ harmyāṇi prāsādaśikharāṇi ca  
 ādideśa gṛhān kṛṣṇaḥ paribarhāṃś ca puṣkalān //[^1263] 94.28 //
 
-satyabhāmā sadā viṣṇoḥ pārśvasthā saṃsadi priyā | // 94.28x1082 //
+satyabhāmā sadā viṣṇoḥ pārśvasthā saṃsadi priyā | 94.28\*1082 ||
 
 [^1264]
 
@@ -20917,16 +20917,16 @@ ratnapravekair dāśārho vīryalabdhais tadārcayat // 95.6 //
 hatā brahmadviśaḥ sarve yajanty andhakavṛṣṇayaḥ  
 raṇāt pratinivṛtto 'yam akṣato madhusūdanaḥ //[^1265] 95.7 //
 
-prītāś ca munayaḥ sarve rakṣitā yadusattamāḥ | // 95.7x1083-1 //
+prītāś ca munayaḥ sarve rakṣitā yadusattamāḥ | 95.7\*1083:1 ||
 
-iti prītā yaduvṛṣā vardhayanti janārdanam | // 95.7x1083-2 //
+iti prītā yaduvṛṣā vardhayanti janārdanam | 95.7\*1083:2 ||
 
 iti catvararathyāsu dvāravatyāṃ supūjitaḥ  
 cākriko ghoṣayām āsa puruṣo mṛṣṭakuṇḍalaḥ //[^1266] 95.8 //
 
-nirvighnaṃ munayo rājaṃś carantu vividhaṃ tapaḥ | // 95.8x1084-1 //
+nirvighnaṃ munayo rājaṃś carantu vividhaṃ tapaḥ | 95.8\*1084:1 ||
 
-nihato narako duṣṭaḥ sānugaḥ sabalānvitaḥ | // 95.8x1084-2 //
+nihato narako duṣṭaḥ sānugaḥ sabalānvitaḥ | 95.8\*1084:2 ||
 
 tataḥ sāṃdīpaniṃ pūrvam upagamya janārdanaḥ  
 vavande vṛṣṇinṛpatim āhukaṃ vinayānvitaḥ // 95.9 //
@@ -21033,17 +21033,17 @@ niyogāt tridaśendrasya nārado 'bhyāgamat sabhām // 96.22 //
 so 'tha saṃpūjitaḥ pūjyaḥ śūrais tair yadupuṃgavaiḥ  
 kare saṃspṛśya govindaṃ viveśa mahad āsanam //[^1270] 96.23 //
 
-tataḥ prāha mahābāhur āhuko nṛpatir munim | // 96.23x1087-1 //
+tataḥ prāha mahābāhur āhuko nṛpatir munim | 96.23\*1087:1 ||
 
-mune vācaya kiṃ cid vai purāṇaṃ paramottamam || 96.23x1087-2 ||
+mune vācaya kiṃ cid vai purāṇaṃ paramottamam || 96.23\*1087:2 ||
 
-tatheti hariṇā bhūpa harivaṃśasya pustakam | // 96.23x1087-3 //
+tatheti hariṇā bhūpa harivaṃśasya pustakam | 96.23\*1087:3 ||
 
-nikṣiptam āsane puṇye nārado 'vācayat tadā || 96.23x1087-4 ||
+nikṣiptam āsane puṇye nārado 'vācayat tadā || 96.23\*1087:4 ||
 
-śrotavyo 'py uddhavaś cāśu bhūtvā maunam upāśritaḥ | // 96.23x1087-5 //
+śrotavyo 'py uddhavaś cāśu bhūtvā maunam upāśritaḥ | 96.23\*1087:5 ||
 
-sukhopaviṣṭas tūṣṇīṃ tāṃ nārado 'vācayat kathāṃ | // 96.23x1087-6 //
+sukhopaviṣṭas tūṣṇīṃ tāṃ nārado 'vācayat kathāṃ | 96.23\*1087:6 ||
 
 sukhopaviṣṭas tān vṛṣṇīn upaviṣṭān uvāca ha  
 āgataṃ śakravacanāj jānīdhvaṃ māṃ nararṣabhāḥ // 96.24 //
@@ -21060,7 +21060,7 @@ bhojavṛṣṇyandhakān sarvān avamanyata durmatiḥ // 96.27 //
 jñātikāryaṃ cikīrṣaṃs tu vasudevaḥ pratāpavān  
 ugrasenasya rakṣārthaṃ svaputraṃ paryarakṣata //[^1271] 96.28 //
 
-nandagopasya bhavane govrajeṣu ca vardhitaḥ | // 96.28x1088 //
+nandagopasya bhavane govrajeṣu ca vardhitaḥ | 96.28\*1088 ||
 
 sa gopaiḥ saha dharmātmā mathuropavane vasan  
 atyadbhutāni karmāṇi kṛtavān madhusūdanaḥ // 96.29 //
@@ -21079,13 +21079,13 @@ punarjāto 'yam ity āhur uktas tasmād adhokṣajaḥ // 96.32 //
 atyadbhutam idaṃ cāsīd yac chiśuḥ puruṣottamaḥ  
 pādāṅguṣṭhena śakaṭaṃ krīḍamāno vyaloḍayat //[^1273] 96.33 //
 
-bhakṣayan dadhi govindaḥ payaḥpānaṃ ca sāgrajaḥ | // 96.33x1090 //
+bhakṣayan dadhi govindaḥ payaḥpānaṃ ca sāgrajaḥ | 96.33\*1090 ||
 
 dāmnā colūkhale baddho viprakurvan kumārakān[^1274]  
 ulūkhale parāmṛdgād (sic) vṛkṣau satyopacāyinau |  
 dāmodara iti khyāto vasudevasutas tataḥ //[^1275] 96.34 //
 
-babhañjārjunavṛkṣau dvau khyāto dāmodaras tataḥ | // 96.34x1092 //
+babhañjārjunavṛkṣau dvau khyāto dāmodaras tataḥ | 96.34\*1092 ||
 
 kāliyaś ca mahānāgo durādharṣo mahābalaḥ  
 krīḍatā vāsudevena nirjito yamunāhrade // 96.35 //
@@ -21203,13 +21203,13 @@ mām apraiṣīt suraśreṣṭhaḥ prītās tuṣṭās tathā vayam // 96.71 
 yatra hrīḥ śrīḥ sthitā tatra yatra śrīs tatra saṃnatiḥ  
 saṃnatir hrīs tathā śrīś ca nityaṃ kṛṣṇe mahātmani //[^1276] 96.72 //
 
-hatā brahmadviṣaḥ sarve yajadhvaṃ brāhmaṇāḥ sadā | // 96.72x1093-1 //
+hatā brahmadviṣaḥ sarve yajadhvaṃ brāhmaṇāḥ sadā | 96.72\*1093:1 ||
 
-namaskurudhvaṃ haraye sadā namata mādhavam || 96.72x1093-2 ||
+namaskurudhvaṃ haraye sadā namata mādhavam || 96.72\*1093:2 ||
 
-yajadhvaṃ satataṃ yajñair enaṃ lokanamaskṛtam | // 96.72x1093-3 //
+yajadhvaṃ satataṃ yajñair enaṃ lokanamaskṛtam | 96.72\*1093:3 ||
 
-āraṇyakāḥ sadā santu bhavatāṃ jñānahetavaḥ | // 96.72x1093-4 //
+āraṇyakāḥ sadā santu bhavatāṃ jñānahetavaḥ | 96.72\*1093:4 ||
 
 [^1277]
 
@@ -21218,9 +21218,9 @@ nārada uvāca
 sāditā mauravāḥ pāśā nisundanarakau hatau  
 kṛtaḥ kṣemaḥ punaḥ panthāḥ puraṃ prāgjyotiṣaṃ prati //[^1278] 97.1 //
 
-bhūyaś ca khalu vakṣyāmi śṛṇudhvaṃ yādavottamāḥ | // 97.1x1094-1 //
+bhūyaś ca khalu vakṣyāmi śṛṇudhvaṃ yādavottamāḥ | 97.1\*1094:1 ||
 
-yat kṛtaṃ śauriṇā samyag lokānāṃ hitakāmyayā | // 97.1x1094-2 //
+yat kṛtaṃ śauriṇā samyag lokānāṃ hitakāmyayā | 97.1\*1094:2 ||
 
 śauriṇā pṛthivīpālās trāsitāḥ spardhino yudhi  
 dhanuṣaś ca ninādena pāñcajanyasvanena ca // 97.2 //
@@ -21289,9 +21289,9 @@ yasya nādhigato mṛtyuḥ puraṃ prāgjyotiṣaṃ prati // 97.22 //
 abhibhūtaś ca kṛṣṇena sagaṇaḥ sa mahābalaḥ  
 baleḥ putro mahāvīryo bāṇo draviṇavattaraḥ //[^1280] 97.23 //
 
-jarāsaṃdhaṃ mahāvīryaṃ mahotsāhaṃ mahābalam | // 97.23x1096-1 //
+jarāsaṃdhaṃ mahāvīryaṃ mahotsāhaṃ mahābalam | 97.23\*1096:1 ||
 
-asakṛj jitavān kṛṣṇo līlayā puruṣottamaḥ | // 97.23x1096-2 //
+asakṛj jitavān kṛṣṇo līlayā puruṣottamaḥ | 97.23\*1096:2 ||
 
 pīṭhaṃ tathā mahābāhuḥ kaṃsāmātyaṃ janārdanaḥ  
 paiṭhikaṃ cāsilomānaṃ nijaghāna mahābalaḥ // 97.24 //
@@ -21307,14 +21307,14 @@ nirjitya puruṣavyāghro yamaṃ vaivasvataṃ hariḥ // 97.27 //
 
 evam eṣa mahābāhuḥ śāstā sarvadurātmanām //[^1281] 97.28 //
 
-devāṃś ca brāhmaṇāṃś caiva ye dviṣanti sadā nṛpa |[^1282] // 97.28x1097 //
+devāṃś ca brāhmaṇāṃś caiva ye dviṣanti sadā nṛpa |[^1282] 97.28\*1097 ||
 
-daityānāṃ dānavānāṃ ca rākṣasānāṃ janārdanaḥ | // 97.28x1098 //
+daityānāṃ dānavānāṃ ca rākṣasānāṃ janārdanaḥ | 97.28\*1098 ||
 
 nihatya narakaṃ bhaumam āhṛtya maṇikuṇḍale  
 devamātur dadau cāpi prītyarthaṃ vajrapāṇinaḥ //[^1283] 97.29 //
 
-prāptaṃ ca divi deveṣu keśavena mahad yaśaḥ | // 97.29x1099 //
+prāptaṃ ca divi deveṣu keśavena mahad yaśaḥ | 97.29\*1099 ||
 
 evaṃ sa devadaityānāṃ surāṇāṃ ca mahāyaśāḥ  
 bhayābhayakaraḥ kṛṣṇaḥ sarvalokeśvaro vibhuḥ // 97.30 //
@@ -21360,7 +21360,7 @@ yadubhiḥ pūjitaḥ sarvair nāradas tridivaṃ gataḥ // 97.42 //
 tatas tad vasu govindo dideśāndhakavṛṣṇiṣu  
 yathārhaṃ puṇḍarīkākṣo vidhivan madhusūdanaḥ //[^1285] 97.43 //
 
-namaskṛtya jagannathaṃ śirasā suprasāriṇā | // 97.43x1101 //
+namaskṛtya jagannathaṃ śirasā suprasāriṇā | 97.43\*1101 ||
 
 yādavāś ca dhanaṃ prāpya vidhivad bhūridakṣiṇaiḥ  
 yajñair iṣṭvā mahātmāno dvārakām āvasan purīm // 97.44 //
@@ -21394,7 +21394,7 @@ jajñire satyabhāmāyāṃ bhānur bhimarathaḥ kṣupaḥ
 rohito dīptimāṃś caiva tāmrajākṣo jalāntakaḥ  
 catasro jajñire teṣāṃ svasāro garuḍadhvajāt //[^1287] 98.7 //
 
-bhānur bhīmarikā caiva tāmrapakṣā jalaṃdhamā | // 98.7cdx1102 //
+bhānur bhīmarikā caiva tāmrapakṣā jalaṃdhamā | 98.7cd\*1102 ||
 
 jāmbavatyāḥ suto jajñe sāmbaḥ samitiśobhanaḥ[^1288]  
 mitrabāhur mitradhāmā mitrasenas tathaiva ca |  
@@ -21431,13 +21431,13 @@ upāsaṅgasya tu sutau vajraḥ sukṣipra eva ca // 98.17 //
 kauśikyāṃ sutasomāyāṃ yaudhiṣṭhiryāṃ yudhiṣṭhirau  
 kāpālī garuḍaś caiva jajñāte citrayodhinau //[^1290] 98.18 //
 
-evamādīni putrāṇāṃ sahastrāṇi nibodhata | // 98.18x1105-1 //
+evamādīni putrāṇāṃ sahastrāṇi nibodhata | 98.18\*1105:1 ||
 
-ayutaṃ tu samākhyātaṃ vāsudevasya te sutāḥ || 98.18x1105-2 ||
+ayutaṃ tu samākhyātaṃ vāsudevasya te sutāḥ || 98.18\*1105:2 ||
 
-ayutāni tathā cāṣṭau śūrā raṇaviśāradāḥ | // 98.18x1105-3 //
+ayutāni tathā cāṣṭau śūrā raṇaviśāradāḥ | 98.18\*1105:3 ||
 
-janārdanasya prasavaḥ kīrtito 'yaṃ yathā tathā | // 98.18x1105-4 //
+janārdanasya prasavaḥ kīrtito 'yaṃ yathā tathā | 98.18\*1105:4 ||
 
 pradyumnasya suto yas tu vaidarbhyāṃ rājasattamaḥ  
 aniruddho raṇe yoddhā jajñe sa mṛgaketanaḥ // 98.19 //
@@ -21451,9 +21451,9 @@ pauṇḍraś ca kapilaś caiva vāsudevasya tau sutau // 98.21 //
 narācyāṃ kapilo jajñe pauṇḍraś ca sutanoḥ sutaḥ  
 tayor nṛpo 'bhavat pauṇḍraḥ kapilaś ca vanaṃ yayau //[^1291] 98.22 //
 
-samādhisthaḥ sa bhūteṣu dayāṃ kurvan mahāmatiḥ | // 98.22x1106-1 //
+samādhisthaḥ sa bhūteṣu dayāṃ kurvan mahāmatiḥ | 98.22\*1106:1 ||
 
-sa nṛpaḥ samacittātmā viṣṇusāyujyam āptavān | // 98.22x1106-2 //
+sa nṛpaḥ samacittātmā viṣṇusāyujyam āptavān | 98.22\*1106:2 ||
 
 turyāṃ samabhavad vīro vasudevān mahābalaḥ  
 jarā nāma niṣādānāṃ prabhuḥ sarvadhanuṣmatām // 98.23 //
@@ -21484,7 +21484,7 @@ vaiśaṃpāyana uvāca
 rukmiṇyāṃ vāsudevasya lakṣmīkāmo dhṛtavrataḥ  
 śambarāntakaro jajñe pradyumnaḥ kāmadarśanaḥ //[^1294] 99.2 //
 
-sanatkumāra iti yaḥ purāṇe parigīyate | // 99.2abx1108 //
+sanatkumāra iti yaḥ purāṇe parigīyate | 99.2ab\*1108 ||
 
 taṃ saptarātre saṃpūrṇe niśīthe sūtikāgṛhāt  
 jahāra kṛṣṇasya sutaṃ śiśuṃ vai kālaśambaraḥ // 99.3 //
@@ -21501,33 +21501,33 @@ nāmnā māyāvatī nāma māyeva śubhadarśana // 99.6 //
 dadau taṃ vāsudevasya putraṃ putram ivātmajam  
 tasyā mahiṣyā nāthinyā dānavaḥ kālacoditaḥ //[^1295] 99.7 //
 
-māyāvatī tu taṃ dṛṣṭvā saṃprahṛṣṭatanūruhā | // 99.7x1109-1 //
+māyāvatī tu taṃ dṛṣṭvā saṃprahṛṣṭatanūruhā | 99.7\*1109:1 ||
 
-harṣeṇa mahatā yuktā punaḥ punar udaikṣata || 99.7x1109-2 ||
+harṣeṇa mahatā yuktā punaḥ punar udaikṣata || 99.7\*1109:2 ||
 
-atha tasyā nirīkṣantyāḥ smṛtiḥ prādurbabhūva ha | // 99.7x1109-3 //
+atha tasyā nirīkṣantyāḥ smṛtiḥ prādurbabhūva ha | 99.7\*1109:3 ||
 
-ayaṃ sa mama kānto 'bhūt smṛtvaivaṃ cānvacintayat || 99.7x1109-4 ||
+ayaṃ sa mama kānto 'bhūt smṛtvaivaṃ cānvacintayat || 99.7\*1109:4 ||
 
-ayaṃ sa nātho bhartā me yasyārthaṃ hi divāniśam | // 99.7x1109-5 //
+ayaṃ sa nātho bhartā me yasyārthaṃ hi divāniśam | 99.7\*1109:5 ||
 
-cintāśokahrade magnā na vindāmi ratiṃ kvacit || 99.7x1109-6 ||
+cintāśokahrade magnā na vindāmi ratiṃ kvacit || 99.7\*1109:6 ||
 
-ayaṃ bhagavatā pūrvaṃ devadevena śūlinā | // 99.7x1109-7 //
+ayaṃ bhagavatā pūrvaṃ devadevena śūlinā | 99.7\*1109:7 ||
 
-kheditena kṛto 'naṅgo dṛṣṭo jātyantare mayā || 99.7x1109-8 ||
+kheditena kṛto 'naṅgo dṛṣṭo jātyantare mayā || 99.7\*1109:8 ||
 
-katham asya stanaṃ dāsye mātṛbhāvena jānatī | // 99.7x1109-9 //
+katham asya stanaṃ dāsye mātṛbhāvena jānatī | 99.7\*1109:9 ||
 
-bhartur bhāryā tv ahaṃ bhūtvā vakṣye vā putra ity uta || 99.7x1109-10 ||
+bhartur bhāryā tv ahaṃ bhūtvā vakṣye vā putra ity uta || 99.7\*1109:10 ||
 
-evaṃ saṃcintya manasā dhātryās taṃ sā samarpayat | // 99.7x1109-11 //
+evaṃ saṃcintya manasā dhātryās taṃ sā samarpayat | 99.7\*1109:11 ||
 
-rasāyanaprayogaiś ca śīghram evānvavardhayat || 99.7x1109-12 ||
+rasāyanaprayogaiś ca śīghram evānvavardhayat || 99.7\*1109:12 ||
 
-dhātryāḥ sakāśāt sa ca tāṃ śṛṇvan rukmiṇinandanaḥ | // 99.7x1109-13 //
+dhātryāḥ sakāśāt sa ca tāṃ śṛṇvan rukmiṇinandanaḥ | 99.7\*1109:13 ||
 
-māyāvatīm avijñānān mene svām eva mātaram | // 99.7x1109-14 //
+māyāvatīm avijñānān mene svām eva mātaram | 99.7\*1109:14 ||
 
 sā taṃ saṃvardhayām āsa kārṣṇiṃ kamalalocanam  
 māyāś cāsmai dadau sarvā dānavīḥ kāmamohitā // 99.8 //
@@ -21585,13 +21585,13 @@ tanme manasi vārṣṇeya pratisaṃdhātum arhasi // 99.24 //
 eṣa te kathitaḥ saumya sadbhāvas tvayi yo mama  
 yathā na mama putras tvaṃ na putraḥ śambarasya ca //[^1296] 99.25 //
 
-kāmadevaś ca vīra tvaṃ ratiṃ māṃ viddhi vai prabho | // 99.25x1110-1 //
+kāmadevaś ca vīra tvaṃ ratiṃ māṃ viddhi vai prabho | 99.25\*1110:1 ||
 
-śaṃkarasya ca śāpena tvam anaṅgagatiḥ purā || 99.25x1110-2 ||
+śaṃkarasya ca śāpena tvam anaṅgagatiḥ purā || 99.25\*1110:2 ||
 
-tat kālamāyayā rūpaṃ kṛtvā daityasya veśmani | // 99.25x1110-3 //
+tat kālamāyayā rūpaṃ kṛtvā daityasya veśmani | 99.25\*1110:3 ||
 
-viśīrṇā sāham uṣitā daityasyāsya ca veśmani | // 99.25x1110-4 //
+viśīrṇā sāham uṣitā daityasyāsya ca veśmani | 99.25\*1110:4 ||
 
 śrutvaitan nikhilaṃ sarvaṃ māyāvatyā prabhāṣitam  
 cakrāyudhātmajaḥ kruddhaḥ śambaraṃ sa samāhvayat // 99.26 //
@@ -21620,29 +21620,29 @@ abhavan snigdhasaṃkalpāḥ prahṛṣṭāḥ kṛṣṇayoṣitaḥ // 99.33
 rukmiṇī tv eva taṃ dṛṣṭvā śokārtā putragṛddhinī  
 sapatnīśatasaṃkīrṇā sabāṣpā vākyam abravīt //[^1297] 99.34 //
 
-yādṛk svapno mayā dṛṣṭo niśāyā yauvane gate | // 99.34x1111-1 //
+yādṛk svapno mayā dṛṣṭo niśāyā yauvane gate | 99.34\*1111:1 ||
 
-kaṃsāriṇā samānīya dattaṃ sāhārapallavam || 99.34x1111-2 ||
+kaṃsāriṇā samānīya dattaṃ sāhārapallavam || 99.34\*1111:2 ||
 
-śaśiraśmipratīkāśaṃ muktādāma ca śobhanam | // 99.34x1111-3 //
+śaśiraśmipratīkāśaṃ muktādāma ca śobhanam | 99.34\*1111:3 ||
 
-keśavenāṅkam āropya mama kaṇṭhe nyabadhyata || 99.34x1111-4 ||
+keśavenāṅkam āropya mama kaṇṭhe nyabadhyata || 99.34\*1111:4 ||
 
-śyāmā sucārukeśā strī śuklāmbaravibhūṣitā | // 99.34x1111-5 //
+śyāmā sucārukeśā strī śuklāmbaravibhūṣitā | 99.34\*1111:5 ||
 
-padmahastā nirīkṣantī praviṣṭā mama veśmani || 99.34x1111-6 ||
+padmahastā nirīkṣantī praviṣṭā mama veśmani || 99.34\*1111:6 ||
 
-tayā punar ahaṃ gṛhya snāpitā rucirāmbunā || 99.34x1111-7 ||
+tayā punar ahaṃ gṛhya snāpitā rucirāmbunā || 99.34\*1111:7 ||
 
-kuśeśayamayīṃ mālāṃ strī saṃgṛhyātha pāṇinā | // 99.34x1111-8 //
+kuśeśayamayīṃ mālāṃ strī saṃgṛhyātha pāṇinā | 99.34\*1111:8 ||
 
-mama mūrdhany upāghrāya dattā srak sā tayā mama || 99.34x1111-9 ||
+mama mūrdhany upāghrāya dattā srak sā tayā mama || 99.34\*1111:9 ||
 
-evaṃ svapnaṃ kīrtayantī rukmiṇī hṛṣṭamānasā | // 99.34x1111-10 //
+evaṃ svapnaṃ kīrtayantī rukmiṇī hṛṣṭamānasā | 99.34\*1111:10 ||
 
-sakhījanavṛtā devī kumāraṃ vīkṣya taṃ muhuḥ |[^1298] // 99.34x1111-11 //
+sakhījanavṛtā devī kumāraṃ vīkṣya taṃ muhuḥ |[^1298] 99.34\*1111:11 ||
 
-ity ato 'nantaraṃ tatra abravīd vākyam eva tat | // 99.34x1112 //
+ity ato 'nantaraṃ tatra abravīd vākyam eva tat | 99.34\*1112 ||
 
 dhanyāyāḥ khalv ayaṃ putro dīrghāyuḥ priyadarśanaḥ  
 idṛśaḥ kāmasaṃkāśo yauvane prathame sthitaḥ // 99.35 //
@@ -21696,39 +21696,39 @@ cirapranaṣṭaṃ ca sutaṃ bhajasya punarāgatam // 99.49 //
 
 vaiśampāyana uvāca
 
-śrutvā tu vacanaṃ devī kṛṣṇenodāhṛtaṃ tadā | // 99.49x1114-1 //
+śrutvā tu vacanaṃ devī kṛṣṇenodāhṛtaṃ tadā | 99.49\*1114:1 ||
 
-praharṣam atulaṃ lebhe rukmiṇī vākyam abravīt || 99.49x1114-2 ||
+praharṣam atulaṃ lebhe rukmiṇī vākyam abravīt || 99.49\*1114:2 ||
 
-aho dhanyatarāsmīti vīraputrasamāgamāt | // 99.49x1114-3 //
+aho dhanyatarāsmīti vīraputrasamāgamāt | 99.49\*1114:3 ||
 
-adya me saphalaḥ kāmaḥ pūrṇaś cādya manorathaḥ | // 99.49x1114-4 //
+adya me saphalaḥ kāmaḥ pūrṇaś cādya manorathaḥ | 99.49\*1114:4 ||
 
-cirapranaṣṭaputrasya darśanaṃ priyayā saha || 99.49x1114-5 ||
+cirapranaṣṭaputrasya darśanaṃ priyayā saha || 99.49\*1114:5 ||
 
-āgaccha putra bhavanaṃ viśasva saha bhāryayā || 99.49x1114-6 ||
+āgaccha putra bhavanaṃ viśasva saha bhāryayā || 99.49\*1114:6 ||
 
-tato 'bhivādya caraṇau govindaṃ mātaraṃ ca saḥ | // 99.49x1114-7 //
+tato 'bhivādya caraṇau govindaṃ mātaraṃ ca saḥ | 99.49\*1114:7 ||
 
-pradyumnaḥ pūjayām āsa halinaṃ ca mahābalam || 99.49x1114-8 ||
+pradyumnaḥ pūjayām āsa halinaṃ ca mahābalam || 99.49\*1114:8 ||
 
-utthāpya taṃ pariṣvajya mūrdhny upāghrāya vīryavān | // 99.49x1114-9 //
+utthāpya taṃ pariṣvajya mūrdhny upāghrāya vīryavān | 99.49\*1114:9 ||
 
-pradyumnaṃ balināṃ śreṣṭhaṃ keśavaḥ paravīrahā || 99.49x1114-10 ||
+pradyumnaṃ balināṃ śreṣṭhaṃ keśavaḥ paravīrahā || 99.49\*1114:10 ||
 
-snuṣāṃ cotthāpya tāṃ devīṃ rukmiṇī rukmabhūṣaṇāṃ | // 99.49x1114-11 //
+snuṣāṃ cotthāpya tāṃ devīṃ rukmiṇī rukmabhūṣaṇāṃ | 99.49\*1114:11 ||
 
-pariṣvajyopasaṃgṛhya snehād gadgadabhāṣiṇī || 99.49x1114-12 ||
+pariṣvajyopasaṃgṛhya snehād gadgadabhāṣiṇī || 99.49\*1114:12 ||
 
-sametaṃ bhavanaṃ patnyā śacyendram aditir yathā | // 99.49x1114-13 //
+sametaṃ bhavanaṃ patnyā śacyendram aditir yathā | 99.49\*1114:13 ||
 
-praveśayām āsa tadā rukmiṇī sutam āgatam |[^1301] // 99.49x1114-14 //
+praveśayām āsa tadā rukmiṇī sutam āgatam |[^1301] 99.49\*1114:14 ||
 
-evam uktā tu kṛṣṇena rukmiṇī yoṣitāṃ varā | // 99.49x1115-1 //
+evam uktā tu kṛṣṇena rukmiṇī yoṣitāṃ varā | 99.49\*1115:1 ||
 
-putraṃ prītyā pariṣvajya mūrdhni cāghrāya tāṃ snuṣām | // 99.49x1115-2 //
+putraṃ prītyā pariṣvajya mūrdhni cāghrāya tāṃ snuṣām | 99.49\*1115:2 ||
 
-gṛhaṃ praveśayām āsa snuṣayā saha bhāminī | // 99.49x1115-3 //
+gṛhaṃ praveśayām āsa snuṣayā saha bhāminī | 99.49\*1115:3 ||
 
 [^1302]
 
@@ -21740,7 +21740,7 @@ tam eva māsaṃ sāmbas tu jāmbavatyām ajāyata // 100.1 //
 bālyāt prabhṛti rāmeṇa māneṣu viniyojitaḥ  
 rāmād anantaraṃ caiva mānitaḥ sarvavṛṣṇibhiḥ //[^1303] 100.2 //
 
-rāmasyaiva priyasutaḥ so 'bhavaj jyeṣṭha ity api | // 100.2x1116 //
+rāmasyaiva priyasutaḥ so 'bhavaj jyeṣṭha ity api | 100.2\*1116 ||
 
 jātamātre tataḥ kṛṣṇaḥ śubhaṃ tat puram āviśat  
 nihatāmitrasāmantaḥ śakrodyānaṃ yathāmaraḥ // 100.3 //
@@ -21767,11 +21767,11 @@ akṣauhiṇīḥ prakarṣanto daśa cāṣṭau ca bhūmipāḥ
 te parvataṃ raivatakaṃ parivāryāvanīśvarāḥ  
 viviśur yojanāḍhyāsu svāsu svāsv avanīṣv atha //[^1304] 100.10 //
 
-dūtair ājñāpito devo balabhadrapurogamaḥ | // 100.10x1117-1 //
+dūtair ājñāpito devo balabhadrapurogamaḥ | 100.10\*1117:1 ||
 
-sātyakiṃ purataḥ kṛtvā sasainyaḥ sapadānugaḥ || 100.10x1117-2 ||
+sātyakiṃ purataḥ kṛtvā sasainyaḥ sapadānugaḥ || 100.10\*1117:2 ||
 
-śārṅgaṃ ca dhanur ādāya kiṃ syād iti vicintayan | // 100.10x1117-3 //
+śārṅgaṃ ca dhanur ādāya kiṃ syād iti vicintayan | 100.10\*1117:3 ||
 
 tataḥ śrīmān hṛṣīkeśaḥ saha yādavapuṃgavaiḥ  
 samīpaṃ mānavendrāṇāṃ niryayau kamalekṣaṇaḥ // 100.11 //
@@ -21788,20 +21788,20 @@ siṃhāsaneṣu citreṣu pīṭheṣu ca janādhipāḥ // 100.14 //
 sa yādavanarendrāṇāṃ samājaḥ śuśubhe tadā  
 surāṇām asurāṇāṃ ca sadane brahmaṇo yathā //[^1305] 100.15 //
 
-idaṃ provāca bhagavān kṣatriyān draṣṭum āgatān | // 100.15x1118-1 //
+idaṃ provāca bhagavān kṣatriyān draṣṭum āgatān | 100.15\*1118:1 ||
 
-sarvan etan nṛpatayo yuṣmākaṃ samudāhṛtam || 100.15x1118-2 ||
+sarvan etan nṛpatayo yuṣmākaṃ samudāhṛtam || 100.15\*1118:2 ||
 
-yad asmākaṃ nṛpaśreṣṭhās tulyaṃ tad bhavatāṃ sadā | // 100.15x1118-3 //
+yad asmākaṃ nṛpaśreṣṭhās tulyaṃ tad bhavatāṃ sadā | 100.15\*1118:3 ||
 
-gṛhyatāṃ vasu yad divyaṃ yatheṣṭaṃ nṛpasattamāḥ || 100.15x1118-4 ||
+gṛhyatāṃ vasu yad divyaṃ yatheṣṭaṃ nṛpasattamāḥ || 100.15\*1118:4 ||
 
-te tatheti jagannātham ūcur yādavasaṃsadi | // 100.15x1118-5 //
+te tatheti jagannātham ūcur yādavasaṃsadi | 100.15\*1118:5 ||
 
 teṣāṃ citrāḥ kathās tatra pravṛttās tatsamāgame  
 yadūnāṃ pārthivānāṃ ca keśavasyopaśṛṇvataḥ //[^1306] 100.16 //
 
-taṃ dṛṣṭvā devadeveśaṃ prahṛṣṭāḥ kṣatriyās tadā | // 100.16x1119 //
+taṃ dṛṣṭvā devadeveśaṃ prahṛṣṭāḥ kṣatriyās tadā | 100.16\*1119 ||
 
 etasminn antare vāyur vavau megharavoddhataḥ  
 tumulaṃ durdinaṃ cāsīt savidyut stanayitnumat // 100.17 //
@@ -21809,7 +21809,7 @@ tumulaṃ durdinaṃ cāsīt savidyut stanayitnumat // 100.17 //
 tad durdinatalaṃ bhittvā nāradaḥ pratyadṛśyata  
 saṃveṣṭitajaṭābhāro vīṇāsaktena bāhunā //[^1307] 100.18 //
 
-gāyann eva harīṃ sāmnā vasantaṃ yadusaṃsadi | // 100.16x1120 //
+gāyann eva harīṃ sāmnā vasantaṃ yadusaṃsadi | 100.16\*1120 ||
 
 sa papāta narendrāṇāṃ madhye pāvakavarcasām  
 nārado 'gniśikhākāraḥ śrīmāñ śakrasakho muniḥ // 100.19 //
@@ -22014,9 +22014,9 @@ pratyūcur māṃ paraṃ vākyaṃ sarve yūpadhvajāḥ sthitāḥ // 100.77 /
 yad ājyaṃ vayam aśnīmo hutam agniṣu pāvanam  
 tat sarvaṃ puṇḍarīkākṣo lokamūrtiḥ prayacchati //[^1309] 100.79 //
 
-so 'pi dhanyo mahābāhur dakṣiṇāsahitaḥ kratuḥ | // 100.79x1122-1 //
+so 'pi dhanyo mahābāhur dakṣiṇāsahitaḥ kratuḥ | 100.79\*1122:1 ||
 
-yad rūpaṃ puṇḍarīkākṣo dakṣiṇāpriyayā saha | // 100.79x1122-2 //
+yad rūpaṃ puṇḍarīkākṣo dakṣiṇāpriyayā saha | 100.79\*1122:2 ||
 
 so 'haṃ viṣṇor gatiṃ prepsur iha saṃpatito bhuvi  
 dṛṣṭaś cāyaṃ mayā viṣṇur bhavadbhir abhisaṃvṛtaḥ // 100.80 //
@@ -22036,44 +22036,44 @@ sadakṣiṇe 'smin puruṣe tad vākyaṃ paryayāgatam // 100.84 //
 yan māṃ bhavantaḥ pṛcchanti vākyasyāsya vinirṇayam  
 tad etat sarvam ākhyātaṃ sādhayāmi yathāgatam //[^1310] 100.85 //
 
-nārāyaṇaparā vedā nārāyaṇaparā makhāḥ | // 100.85x1123-1 //
+nārāyaṇaparā vedā nārāyaṇaparā makhāḥ | 100.85\*1123:1 ||
 
-nārāyaṇaparaṃ jñānaṃ nārāyaṇaparaṃ tapaḥ || 100.85x1123-2 ||
+nārāyaṇaparaṃ jñānaṃ nārāyaṇaparaṃ tapaḥ || 100.85\*1123:2 ||
 
-na ca nārāyaṇād anyat triṣu lokeṣu vidyate | // 100.85x1123-3 //
+na ca nārāyaṇād anyat triṣu lokeṣu vidyate | 100.85\*1123:3 ||
 
-nārāyaṇātmakam idaṃ jagat sthāvarajaṅgamam || 100.85x1123-4 ||
+nārāyaṇātmakam idaṃ jagat sthāvarajaṅgamam || 100.85\*1123:4 ||
 
-iyaṃ hi vedārthagatiḥ sanātanī | // 100.85x1123-5 //
+iyaṃ hi vedārthagatiḥ sanātanī | 100.85\*1123:5 ||
 
-nṛpā yadi śroṣyatha madvacaḥ param | // 100.85x1123-6 //
+nṛpā yadi śroṣyatha madvacaḥ param | 100.85\*1123:6 ||
 
-idaṃ tu satyaṃ sakalaṃ nṛpottamā | // 100.85x1123-7 //
+idaṃ tu satyaṃ sakalaṃ nṛpottamā | 100.85\*1123:7 ||
 
-ity evam uktvā sa divaṃ jagāma ha | // 100.85x1123-8 //
+ity evam uktvā sa divaṃ jagāma ha | 100.85\*1123:8 ||
 
 nārade tu gate svargaṃ sarve te pṛthivīkṣitaḥ  
 vismitāḥ svāni rāṣṭrāṇi jagmuḥ sabalavāhanāḥ //[^1311] 100.86 //
 
-viṣṇuṃ jiṣṇuṃ hṛṣīkeśaṃ govindaṃ garuḍadhvajam | // 100.86x1124-1 //
+viṣṇuṃ jiṣṇuṃ hṛṣīkeśaṃ govindaṃ garuḍadhvajam | 100.86\*1124:1 ||
 
-parāt parataraṃ brahma nārāyaṇam anāmayam || 100.86x1124-2 ||
+parāt parataraṃ brahma nārāyaṇam anāmayam || 100.86\*1124:2 ||
 
-sarvavedāntavedyaṃ ca namaskṛtya guruṃ harim | // 100.86x1124-3 //
+sarvavedāntavedyaṃ ca namaskṛtya guruṃ harim | 100.86\*1124:3 ||
 
-dhanyo 'yaṃ nārado yasmād dṛṣṭaḥ sākṣād dhariḥ svayam || 100.86x1124-4 ||
+dhanyo 'yaṃ nārado yasmād dṛṣṭaḥ sākṣād dhariḥ svayam || 100.86\*1124:4 ||
 
-dhanyā vayaṃ jagannāthaṃ nāradena vibodhitāḥ | // 100.86x1124-5 //
+dhanyā vayaṃ jagannāthaṃ nāradena vibodhitāḥ | 100.86\*1124:5 ||
 
-sarve prītā jagannāthaṃ tuṣṭuvuḥ puruṣottamam || 100.86x1124-6 ||
+sarve prītā jagannāthaṃ tuṣṭuvuḥ puruṣottamam || 100.86\*1124:6 ||
 
-ko nāma viṣṇur ity evam anye mūḍhā narādhamāḥ | // 100.86x1124-7 //
+ko nāma viṣṇur ity evam anye mūḍhā narādhamāḥ | 100.86\*1124:7 ||
 
-dhanyāḥ sarvaṃ vāsudeva iti tattvārthatatparam || 100.86x1124-8 ||
+dhanyāḥ sarvaṃ vāsudeva iti tattvārthatatparam || 100.86\*1124:8 ||
 
-iti tattvena vijñāya nṛpā nārāyaṇaṃ param | // 100.86x1124-9 //
+iti tattvena vijñāya nṛpā nārāyaṇaṃ param | 100.86\*1124:9 ||
 
-tataḥ pradakṣiṇaṃ kṛtvā namaskṛtya punaḥ punaḥ | // 100.86x1124-10 //
+tataḥ pradakṣiṇaṃ kṛtvā namaskṛtya punaḥ punaḥ | 100.86\*1124:10 ||
 
 janārdano 'pi sahito yadubhiḥ pāvakopamaiḥ  
 svam eva bhavanaṃ vīro viveśa yadupuṃgavaḥ // 100.87 //
@@ -22206,7 +22206,7 @@ pāpasyāpi tathā mūḍha bhāgaṃ prāpnoty arakṣitā // 102.16 //
 rakṣiṣyāmīti coktaṃ te na ca śaknoṣi rakṣitum  
 moghaṃ gāṇḍīvam etat te moghaṃ vīryaṃ yaśaś ca te //[^1316] 102.17 //
 
-arjuno 'smīti yā buddhiḥ sā vṛthā satyam ity uta | // 102.17ax1126 //
+arjuno 'smīti yā buddhiḥ sā vṛthā satyam ity uta | 102.17a\*1126 ||
 
 akiṃcid uktvā taṃ vipraṃ tato 'haṃ prasthitas tadā  
 saha vṛṣṇyandhakasutair yatra kṛṣṇo mahādyutiḥ // 102.18 //
@@ -22316,9 +22316,9 @@ pradaduḥ kāmato mārgaṃ gacchato bharatarṣabha // 103.18 //
 tatraivāntarhitās te ca tad āścaryataraṃ mama  
 asaktaṃ ca ratho yāti meghajāleṣv ivāṃśumān //[^1319] 103.19 //
 
-sapta dvīpān sasindhūṃś ca sapta sapta girīn atha | // 103.19x1128-1 //
+sapta dvīpān sasindhūṃś ca sapta sapta girīn atha | 103.19\*1128:1 ||
 
-lokālokaṃ tathātītya viveśa sumahat tamaḥ | // 103.19x1128-2 //
+lokālokaṃ tathātītya viveśa sumahat tamaḥ | 103.19\*1128:2 ||
 
 tataḥ kadā cid duḥkhena ratham ūhus turaṃgamāḥ  
 paṅkabhūtaṃ hi timiraṃ sparśād vijñāyate 'nagha // 103.20 //
@@ -22364,7 +22364,7 @@ arjuna uvāca
 tataḥ kṛṣṇo bhojayitvā śatāni subahūni ca  
 viprāṇām ṛṣikalpānāṃ kṛtakṛtyo 'bhavat tadā //[^1322] 104.1 //
 
-arcayitvā sahasrāṃśuṃ bhāskaraṃ bhuvaneśvaram | // 104.1x1130 //
+arcayitvā sahasrāṃśuṃ bhāskaraṃ bhuvaneśvaram | 104.1\*1130 ||
 
 tataḥ saha mayā bhuktvā vṛṣṇibhojaiś ca sarvaśaḥ[^1323]  
 sātyakiṃ purataḥ kṛtvā bhojayām āsa vṛṣṇipān ||  
@@ -22383,7 +22383,7 @@ yac ca tat paramaṃ tejaḥ praviṣṭo 'si kutaś ca tat // 104.5 //
 kim arthaṃ tena te bālās tadā cāpahṛtāḥ prabho  
 yac ca te dīrgham adhvānaṃ saṃkṣiptaṃ tat kathaṃ punaḥ //[^1324] 104.6 //
 
-yo 'yaṃ dīrgho mahāmārgaḥ saṃkṣiptaḥ kena hetunā | // 104.6cdx1132 //
+yo 'yaṃ dīrgho mahāmārgaḥ saṃkṣiptaḥ kena hetunā | 104.6cd\*1132 ||
 
 kathaṃ cālpena kālena kṛtaṃ nas tad gatāgatam  
 etat sarvaṃ yathāvṛttam ācakṣva mama keśava // 104.7 //
@@ -22402,7 +22402,7 @@ tāṃ praviśya bhavantīha muktā bharatasattama // 104.10 //
 sā sāṃkhyānāṃ gatiḥ pārtha yogināṃ ca tapasvinām  
 tat padaṃ paramaṃ brahma sarvaṃ vibhajate jagat //[^1325] 104.11 //
 
-ādityavarṇaṃ vimalaṃ tamaḥpāre pratiṣṭhitam | // 104.11x1133 //
+ādityavarṇaṃ vimalaṃ tamaḥpāre pratiṣṭhitam | 104.11\*1133 ||
 
 mām eva tad dhanaṃ tejo jñātum arhasi bhārata  
 samudraḥ stabdhatoyo 'ham ahaṃ stambhayitā jalam // 104.12 //
@@ -22411,9 +22411,9 @@ ahaṃ te parvatāḥ sapta ye dṛṣṭvā vividhās tvayā[^1326]
 paṅkabhūtaṃ hi timiraṃ dṛṣṭavān asi yad dhi tat |  
 ahaṃ tamo ghanībhūtam aham eva ca pāṭakaḥ //[^1327] 104.13 //
 
-yac ca taṃ dīrgham adhvānaṃ kṛtaṃ cāpi gatāgatam | // 104.13x1135-1 //
+yac ca taṃ dīrgham adhvānaṃ kṛtaṃ cāpi gatāgatam | 104.13\*1135:1 ||
 
-yogaśaktyā gataś cāhaṃ kṣipram āgatavāṃs tataḥ | // 104.13x1135-2 //
+yogaśaktyā gataś cāhaṃ kṣipram āgatavāṃs tataḥ | 104.13\*1135:2 ||
 
 ahaṃ ca kālo bhūtānāṃ dharmaś cāhaṃ prakīrtitaḥ[^1328]  
 candrādityau mahāśailāḥ saritaś ca sarāṃsi ca |  
@@ -22454,23 +22454,23 @@ vidyāś ca veditavyaṃ ca mattaḥ prādurbhavanti vai // 104.21 //
 manmayaṃ viddhi kaunteya kṣayaṃ sṛṣṭiṃ ca bhārata  
 sac cāsac ca mamaivātmā sad asac caiva yat param //[^1333] 104.22 //
 
-idam apy aparaṃ bhūyaḥ śṛṇu guhyaṃ sanātanam || 104.22x1141-1 ||
+idam apy aparaṃ bhūyaḥ śṛṇu guhyaṃ sanātanam || 104.22\*1141:1 ||
 
-sarveṣv api ca vedeṣu purāṇesu ca kṛtsnaśaḥ | // 104.22x1141-2 //
+sarveṣv api ca vedeṣu purāṇesu ca kṛtsnaśaḥ | 104.22\*1141:2 ||
 
-yad agryaṃ kathitaṃ pārthaṃ sarvair munivaraiḥ sadā || 104.22x1141-3 ||
+yad agryaṃ kathitaṃ pārthaṃ sarvair munivaraiḥ sadā || 104.22\*1141:3 ||
 
-varṇatrayasamāyuktam ṛgyajuḥsāmalakṣitam | // 104.22x1141-4 //
+varṇatrayasamāyuktam ṛgyajuḥsāmalakṣitam | 104.22\*1141:4 ||
 
-praṇavākhyaṃ mahābāho viddhi māṃ jagatīpate || 104.22x1141-5 ||
+praṇavākhyaṃ mahābāho viddhi māṃ jagatīpate || 104.22\*1141:5 ||
 
-idaṃ japan mahābāho māṃ namaskuru yatnataḥ | // 104.22x1141-6 //
+idaṃ japan mahābāho māṃ namaskuru yatnataḥ | 104.22\*1141:6 ||
 
-tato māṃ vetsyase samyak satyam etac chapāni te || 104.22x1141-7 ||
+tato māṃ vetsyase samyak satyam etac chapāni te || 104.22\*1141:7 ||
 
-anyat sarvaṃ mahābāho vihāyaitat paro bhava | // 104.22x1141-8 //
+anyat sarvaṃ mahābāho vihāyaitat paro bhava | 104.22\*1141:8 ||
 
-idam eva paraṃ śreyo nātra kāryā vicāraṇā | // 104.22x1141-9 //
+idam eva paraṃ śreyo nātra kāryā vicāraṇā | 104.22\*1141:9 ||
 
 evam ukto 'smi kṣṛṇena prīyatā bharatarṣabha  
 tathaiva ca mano nityam abhavan me janārdane // 104.23 //
@@ -22548,7 +22548,7 @@ anena yadumukhyena yaduvaṃśaś ca vardhitaḥ
 kuntyāś ca pramukhe proktā pratijñā pāṇḍavān prati  
 nivṛtte bhārate yuddhe pratidāsyāmi te sutān //[^1335] 105.18 //
 
-api satyaṃ ca kṛtavān kuntyā niryātya pāṇḍavān | // 105.18x1142 //
+api satyaṃ ca kṛtavān kuntyā niryātya pāṇḍavān | 105.18\*1142 ||
 
 mokṣitaś ca mahātejā nṛgaḥ śāpāt sudāruṇāt  
 yavanaś ca hataḥ saṃkhye kāla ity abhiviśrutaḥ // 105.19 //
@@ -22559,7 +22559,7 @@ vijitau yudhi durdharṣau jāmbavāṃś ca parājitaḥ // 105.20 //
 sāṃdīpanes tathā putras tava caiva pitā nṛpa  
 gatau vaivasvatavaśaṃ jīvitau tasya tejasā //[^1336] 105.21 //
 
-nirjitau haṃsaḍibhakau hiḍimbaś caiva rākṣasaḥ | // 105.21x1143 //
+nirjitau haṃsaḍibhakau hiḍimbaś caiva rākṣasaḥ | 105.21\*1143 ||
 
 saṃgrāmā bahavaś caiva ghorā naravarakṣayāḥ  
 nihatāś ca nṛpāḥ sarve kṛtvā tad rūpam adbhutam  
@@ -22576,19 +22576,19 @@ tvattaḥ śrutavatāṃ śreṣṭha vāsudevasya dhīmataḥ // 106.1 //
 yac ca tat kathitaṃ pūrvaṃ bāṇaṃ prati mahāsuram  
 tad ahaṃ śrotum icchāmi vistareṇa tapodhana //[^1339] 106.2 //
 
-kathaṃ ca devadevasya putratvam asuro gataḥ |[^1340] // 106.2x1145 //
+kathaṃ ca devadevasya putratvam asuro gataḥ |[^1340] 106.2\*1145 ||
 
-yo 'bhiguptaḥ svayaṃ brahmañ śaṃkareṇa mahātmanā | // 106.2x1146-1 //
+yo 'bhiguptaḥ svayaṃ brahmañ śaṃkareṇa mahātmanā | 106.2\*1146:1 ||
 
-sahavāsaṃ gateneha sagaṇena guhena ca || 106.2x1146-2 ||
+sahavāsaṃ gateneha sagaṇena guhena ca || 106.2\*1146:2 ||
 
-baler balavataḥ putro jyeṣṭho bhrātṛśatasya yaḥ | // 106.2x1146-3 //
+baler balavataḥ putro jyeṣṭho bhrātṛśatasya yaḥ | 106.2\*1146:3 ||
 
-vṛto bāhusahasreṇa divyāstraśatadhāriṇā | // 106.2x1146-4 //
+vṛto bāhusahasreṇa divyāstraśatadhāriṇā | 106.2\*1146:4 ||
 
-asaṃkhyaiś ca mahākāyair māyāśatasahair balaiḥ |[^1341] // 106.2x1146-5 //
+asaṃkhyaiś ca mahākāyair māyāśatasahair balaiḥ |[^1341] 106.2\*1146:5 ||
 
-māyāśatabalair daityair amarādibhir arcitaḥ | // 106.2x1147 //
+māyāśatabalair daityair amarādibhir arcitaḥ | 106.2\*1147 ||
 
 vāsudevena sa kathaṃ bāṇaḥ saṃkhye parājitaḥ  
 saṃrabdho dvaṃdvayuddhārthī jīvan muktaḥ kathaṃ ca saḥ // 106.3 //
@@ -22604,109 +22604,109 @@ baliputro raṇaślāghī jitvā jīvan visarjitaḥ // 106.5 //
 yathā cāsya varo dattaḥ śaṃkareṇa mahātmanā  
 nityaṃ sāṃnidhyatā caiva gāṇapatyaṃ tathākṣayam //[^1342] 105.6 //
 
-yathā bāṇasya tad yuddhaṃ jīvan mukto yathā ca saḥ | // 106.6x1148-1 //
+yathā bāṇasya tad yuddhaṃ jīvan mukto yathā ca saḥ | 106.6\*1148:1 ||
 
-yathā ca devadevasya putratvaṃ so 'suro gataḥ | // 106.6x1148-2 //
+yathā ca devadevasya putratvaṃ so 'suro gataḥ | 106.6\*1148:2 ||
 
-yadarthaṃ ca mahad yuddhaṃ tat sarvam akhilaṃ śṛṇu || 106.6x1148-3 ||
+yadarthaṃ ca mahad yuddhaṃ tat sarvam akhilaṃ śṛṇu || 106.6\*1148:3 ||
 
-dṛṣṭvā vapuḥ kumārasya krīḍato 'sya mahātmanaḥ | // 106.6x1148-4 //
+dṛṣṭvā vapuḥ kumārasya krīḍato 'sya mahātmanaḥ | 106.6\*1148:4 ||
 
-baliputro mahāvīryo vismayaṃ paramaṃ gataḥ || 106.6x1148-5 ||
+baliputro mahāvīryo vismayaṃ paramaṃ gataḥ || 106.6\*1148:5 ||
 
-tasya buddhiḥ samutpannā tapaś cartuṃ sudāruṇam | // 106.6x1148-6 //
+tasya buddhiḥ samutpannā tapaś cartuṃ sudāruṇam | 106.6\*1148:6 ||
 
-rudrasyārādhanārthāya yathāsya syām ahaṃ sutaḥ || 106.6x1148-7 ||
+rudrasyārādhanārthāya yathāsya syām ahaṃ sutaḥ || 106.6\*1148:7 ||
 
-tato 'glapayad ātmānaṃ tapasā so 'surottamaḥ | // 106.6x1148-8 //
+tato 'glapayad ātmānaṃ tapasā so 'surottamaḥ | 106.6\*1148:8 ||
 
-devaś ca paramaṃ toṣaṃ jagāma ca sahomayā || 106.6x1148-9 ||
+devaś ca paramaṃ toṣaṃ jagāma ca sahomayā || 106.6\*1148:9 ||
 
-nīlakaṇṭhaḥ parāṃ prītiṃ gatvā cāsuram abravīt | // 106.6x1148-10 //
+nīlakaṇṭhaḥ parāṃ prītiṃ gatvā cāsuram abravīt | 106.6\*1148:10 ||
 
-varaṃ vṛṇīṣva bhadraṃ te yat te manasi vartate || 106.6x1148-11 ||
+varaṃ vṛṇīṣva bhadraṃ te yat te manasi vartate || 106.6\*1148:11 ||
 
-atha bāṇo 'bravīd vākyaṃ devadevaṃ sanātanam | // 106.6x1148-12 //
+atha bāṇo 'bravīd vākyaṃ devadevaṃ sanātanam | 106.6\*1148:12 ||
 
-devyāḥ putratvam icchāmi tvayā dattaṃ trilocana || 106.6x1148-13 ||
+devyāḥ putratvam icchāmi tvayā dattaṃ trilocana || 106.6\*1148:13 ||
 
-śaṃkaraś ca tathety uktvā rudrāṇīm idam abravīt | // 106.6x1148-14 //
+śaṃkaraś ca tathety uktvā rudrāṇīm idam abravīt | 106.6\*1148:14 ||
 
-kanīyān kārtikeyasya putro 'yaṃ pratigṛhyatām || 106.6x1148-15 ||
+kanīyān kārtikeyasya putro 'yaṃ pratigṛhyatām || 106.6\*1148:15 ||
 
-yatrotthito mahāsenaḥ so 'gnijo rudhire pure | // 106.6x1148-16 //
+yatrotthito mahāsenaḥ so 'gnijo rudhire pure | 106.6\*1148:16 ||
 
-tatroddeśe puraṃ cāsya bhaviṣyati na saṃśayaḥ || 106.6x1148-17 ||
+tatroddeśe puraṃ cāsya bhaviṣyati na saṃśayaḥ || 106.6\*1148:17 ||
 
-nāmnā tac choṇitapuraṃ bhaviṣyati purottamam | // 106.6x1148-18 //
+nāmnā tac choṇitapuraṃ bhaviṣyati purottamam | 106.6\*1148:18 ||
 
-mayābhiguptaṃ śrīmantaṃ na kaścit prasahiṣyati || 106.6x1148-19 ||
+mayābhiguptaṃ śrīmantaṃ na kaścit prasahiṣyati || 106.6\*1148:19 ||
 
-tataḥ sa nivasan bāṇaḥ pure śoṇitasāhvaye | // 106.6x1148-20 //
+tataḥ sa nivasan bāṇaḥ pure śoṇitasāhvaye | 106.6\*1148:20 ||
 
-rājyaṃ praśāsate divyaṃ kṣobhayan sarvadevatāḥ || 106.6x1148-21 ||
+rājyaṃ praśāsate divyaṃ kṣobhayan sarvadevatāḥ || 106.6\*1148:21 ||
 
-atha vīryamadotsikto bāṇo bāhusahasravān | // 106.6x1148-22 //
+atha vīryamadotsikto bāṇo bāhusahasravān | 106.6\*1148:22 ||
 
-acintayan devagaṇān yuddham ākāṅkṣate sadā || 106.6x1148-23 ||
+acintayan devagaṇān yuddham ākāṅkṣate sadā || 106.6\*1148:23 ||
 
-dhvajaṃ cāsya dadau prītaḥ kumāro hy agnitejasam | // 106.6x1148-24 //
+dhvajaṃ cāsya dadau prītaḥ kumāro hy agnitejasam | 106.6\*1148:24 ||
 
-vāhanaṃ caiva bāṇasya mayūraṃ dīptatejasam || 106.6x1148-25 ||
+vāhanaṃ caiva bāṇasya mayūraṃ dīptatejasam || 106.6\*1148:25 ||
 
-na devā na ca gandharvā na yakṣā na ca pannagāḥ | // 106.6x1148-26 //
+na devā na ca gandharvā na yakṣā na ca pannagāḥ | 106.6\*1148:26 ||
 
-tasya yuddhe vyatiṣṭhanta devadevasya tejasā || 106.6x1148-27 ||
+tasya yuddhe vyatiṣṭhanta devadevasya tejasā || 106.6\*1148:27 ||
 
-tryambakenābhiguptaś ca darpotsikto mahāsuraḥ | // 106.6x1148-28 //
+tryambakenābhiguptaś ca darpotsikto mahāsuraḥ | 106.6\*1148:28 ||
 
-bhūyo mṛgayate yuddhaṃ śūlinaṃ so 'bhyagacchata |[^1343] // 106.6x1148-29 //
+bhūyo mṛgayate yuddhaṃ śūlinaṃ so 'bhyagacchata |[^1343] 106.6\*1148:29 ||
 
-ārādhya ca jagannāthaṃ śaṃkaraṃ vṛṣavāhanam | // 106.6x1148A-1 //
+ārādhya ca jagannāthaṃ śaṃkaraṃ vṛṣavāhanam | 106.6\*1148A:1 ||
 
-śūlinaṃ bhasmadigdhāṅgaṃ girivāsarataṃ sadā || 106.6x1148A-2 ||
+śūlinaṃ bhasmadigdhāṅgaṃ girivāsarataṃ sadā || 106.6\*1148A:2 ||
 
-jaṭinaṃ muṇḍinaṃ nityaṃ tryakṣaṃ girisutāśrayam | // 106.6x1148A-3 //
+jaṭinaṃ muṇḍinaṃ nityaṃ tryakṣaṃ girisutāśrayam | 106.6\*1148A:3 ||
 
-tuṣṭāva devam īśānaṃ vareṣyaṃ varadaṃ śivam || 106.6x1148A-4 ||
+tuṣṭāva devam īśānaṃ vareṣyaṃ varadaṃ śivam || 106.6\*1148A:4 ||
 
 bāṇaḥ
 
-namas te bhasmadigdhāṅga śūline te namo namaḥ | // 106.6x1148A-5 //
+namas te bhasmadigdhāṅga śūline te namo namaḥ | 106.6\*1148A:5 ||
 
-namo virūparūpāya śmaśānaniratāya ca || 106.6x1148A-6 ||
+namo virūparūpāya śmaśānaniratāya ca || 106.6\*1148A:6 ||
 
-harāya harirūpāya śaṃkarāya namo namaḥ | // 106.6x1148A-7 //
+harāya harirūpāya śaṃkarāya namo namaḥ | 106.6\*1148A:7 ||
 
-namas tubhyaṃ virūpākṣa vyāghracarmanivāsine || 106.6x1148A-8 ||
+namas tubhyaṃ virūpākṣa vyāghracarmanivāsine || 106.6\*1148A:8 ||
 
-namas tuṇḍāya devāya nagnāya vikaṭāya ca | // 106.6x1148A-9 //
+namas tuṇḍāya devāya nagnāya vikaṭāya ca | 106.6\*1148A:9 ||
 
-jñānapradāyine tubhyaṃ yogine yatacetase || 106.6x1148A-10 ||
+jñānapradāyine tubhyaṃ yogine yatacetase || 106.6\*1148A:10 ||
 
-nama ādyāya bījāya vṛṣāya vṛṣarūpiṇe | // 106.6x1148A-11 //
+nama ādyāya bījāya vṛṣāya vṛṣarūpiṇe | 106.6\*1148A:11 ||
 
-namo ghorāya ghorāya ghoraghorāya te namaḥ || 106.6x1148A-12 ||
+namo ghorāya ghorāya ghoraghorāya te namaḥ || 106.6\*1148A:12 ||
 
-ghorapriyāya ghorāya rudrāya vṛṣaṇāya ca | // 106.6x1148A-13 //
+ghorapriyāya ghorāya rudrāya vṛṣaṇāya ca | 106.6\*1148A:13 ||
 
-vṛṣaskandhāya moghāya gadine khaṅgine namaḥ || 106.6x1148A-14 ||
+vṛṣaskandhāya moghāya gadine khaṅgine namaḥ || 106.6\*1148A:14 ||
 
-muṇḍāyātha virūpāya vāmadevāya te namaḥ | // 106.6x1148A-15 //
+muṇḍāyātha virūpāya vāmadevāya te namaḥ | 106.6\*1148A:15 ||
 
-namo dakṣamakhaghnāya bhaganetraharāya ca || 106.6x1148A-16 ||
+namo dakṣamakhaghnāya bhaganetraharāya ca || 106.6\*1148A:16 ||
 
-namaḥ smaravināśāya guhapitre namo namaḥ | // 106.6x1148A-17 //
+namaḥ smaravināśāya guhapitre namo namaḥ | 106.6\*1148A:17 ||
 
-namas tubhyaṃ namas tubhyaṃ dvīpicarmanivāsine || 106.6x1148A-18 ||
+namas tubhyaṃ namas tubhyaṃ dvīpicarmanivāsine || 106.6\*1148A:18 ||
 
-namo namaḥ paśupate sarvātman sarvabhāvana | // 106.6x1148A-19 //
+namo namaḥ paśupate sarvātman sarvabhāvana | 106.6\*1148A:19 ||
 
-manoratho jagannātha pūryatāṃ tava bhāvanāt || 106.6x1148A-20 ||
+manoratho jagannātha pūryatāṃ tava bhāvanāt || 106.6\*1148A:20 ||
 
-evaṃ stuto jagannāthaḥ śūlī vṛṣabhaketanaḥ |[^1344] // 106.6x1148A-21 //
+evaṃ stuto jagannāthaḥ śūlī vṛṣabhaketanaḥ |[^1344] 106.6\*1148A:21 ||
 
-dehi bāhusahasraṃ me devebhyaś cāpy avadhyatām | // 106.6x1148B //
+dehi bāhusahasraṃ me devebhyaś cāpy avadhyatām | 106.6\*1148B ||
 
 sa rudram abhigamyātha praṇipatyābhivādya ca  
 balisūnur idaṃ vākyaṃ papraccha vṛṣabhadhvajam // 106.7 //
@@ -22714,7 +22714,7 @@ balisūnur idaṃ vākyaṃ papraccha vṛṣabhadhvajam // 106.7 //
 asakṛn nirjitā devāḥ sasādhyāḥ samarudgaṇāḥ  
 mayā balamadotsekāt sasainyena tavāśrayāt //[^1345] 106.8 //
 
-imaṃ deśaṃ samāgamya vasanti sma pure sukham | // 106.8x1149 //
+imaṃ deśaṃ samāgamya vasanti sma pure sukham | 106.8\*1149 ||
 
 te parājayasaṃtrastā nirāśā matparājaye  
 nākapṛṣṭham upāgamya nivasanti yathāsukham // 106.9 //
@@ -22754,17 +22754,17 @@ yayau svabhavanaṃ yena yatra dhvajagṛhaṃ mahat // 106.19 //
 tatropaviṣṭaḥ prahasan kumbhāṇḍam idam abravīt  
 priyam āvedayiṣyāmi bhavato manaso 'nugam //[^1346] 106.20 //
 
-yenāham iha saṃprāptaḥ kumbhāṇḍa śṛṇu me vacaḥ | // 106.20x1150 //
+yenāham iha saṃprāptaḥ kumbhāṇḍa śṛṇu me vacaḥ | 106.20\*1150 ||
 
 ity evam uktaḥ prahasan bāṇam apratimaṃ raṇe  
 provāca rājan kiṃ tv etad vaktukāmo 'si matpriyam  
 vismayot phullanayanaḥ praharṣād iva sattama //[^1347] 106.21 //
 
-tvattas tac chrotum icchāmi varaṃ kiṃ labdhavān asi |[^1348] // 106.21x1151 //
+tvattas tac chrotum icchāmi varaṃ kiṃ labdhavān asi |[^1348] 106.21\*1151 ||
 
-devadevaprasādāt tu skandasya ca mahātmanaḥ | // 106.21x1152-1 //
+devadevaprasādāt tu skandasya ca mahātmanaḥ | 106.21\*1152:1 ||
 
-īpsitaṃ kiṃ tvayā prāptaṃ tan me brūhi mahāsura | // 106.21x1152-2 //
+īpsitaṃ kiṃ tvayā prāptaṃ tan me brūhi mahāsura | 106.21\*1152:2 ||
 
 śitikaṇṭhaprasādena skandagopāyanena ca  
 kaccin trailokyarājyaṃ te vyādiṣṭaṃ śṛlapāṇinā // 106.22 //
@@ -22800,17 +22800,17 @@ prāptavān asi sarveṣām asmākaṃ pārthivaṃ padam // 106.31 //
 iti kumbhāṇḍavacanaiś coditaḥ puruṣarṣabhaḥ  
 bāṇo vācam asaṃsaktāṃ provāca vadatāṃ varaḥ //[^1349] 106.32 //
 
-nītimantam athāmātyam anayo nītimat tadā |[^1350] // 106.32x1153 //
+nītimantam athāmātyam anayo nītimat tadā |[^1350] 106.32\*1153 ||
 
 cirāt prabhṛti kumbhāṇḍa na yuddhaṃ prāpyate mayā  
 tadā mayā mudā pṛṣṭaḥ śitikaṇṭhaḥ pratāpavān //[^1351] 106.33 //
 
-tato 'haṃ patito mūrdhnā devadevasya dhīmataḥ | // 106.33x1154 //
+tato 'haṃ patito mūrdhnā devadevasya dhīmataḥ | 106.33\*1154 ||
 
 yuddhābhilāṣaḥ sumahān deva saṃjāyate mama  
 api prāpsyāmy ahaṃ yuddhaṃ manasas tuṣṭikārakam //[^1352] 106.34 //
 
-vijñaptaḥ sa mayā deva prāha māṃ vṛṣabhadhvajaḥ | // 106.34x1155 //
+vijñaptaḥ sa mayā deva prāha māṃ vṛṣabhadhvajaḥ | 106.34\*1155 ||
 
 tato 'haṃ devadevena hareṇāmitraghātinā  
 prahasya suciraṃ kālam ukto 'dya vacanaṃ priyam // 106.35 //
@@ -22818,7 +22818,7 @@ prahasya suciraṃ kālam ukto 'dya vacanaṃ priyam // 106.35 //
 prāpsyase sumahad yuddhaṃ tvaṃ bāṇāpratimaṃ mahat  
 mayūradhvajabhaṅgas te bhaviṣyati yadāsura //[^1353] 106.36 //
 
-tadā tvaṃ prāpsyase yuddhaṃ sumahad ditinandana | // 106.36x1156 //
+tadā tvaṃ prāpsyase yuddhaṃ sumahad ditinandana | 106.36\*1156 ||
 
 tato 'haṃ paramaprīto bhagavantaṃ vṛṣadhvajam  
 praṇamya śirasā devaṃ tavāntikam upāgataḥ // 106.37 //
@@ -22865,21 +22865,21 @@ bāṇo balamadonmatto niścayaṃ nādhigacchati // 106.50 //
 vicetās tv abhavat prājñaḥ kumbhāṇḍas tattvadarśivān  
 bāṇasya sacivas tatra kīrtayan bahu kilbiṣam //[^1354] 106.51 //
 
-utpātā hy atra dṛśyante kathayanto naśobhanam | // 106.51x1157-1 //
+utpātā hy atra dṛśyante kathayanto naśobhanam | 106.51\*1157:1 ||
 
-tava rājyavināśāya bhaviṣyanti na saṃśayaḥ || 106.51x1157-2 ||
+tava rājyavināśāya bhaviṣyanti na saṃśayaḥ || 106.51\*1157:2 ||
 
-vayaṃ cānye ca sacivā bhṛtyā ye ca tavānugāḥ | // 106.51x1157-3 //
+vayaṃ cānye ca sacivā bhṛtyā ye ca tavānugāḥ | 106.51\*1157:3 ||
 
-kṣayaṃ yāsyanti nacirāt sarve pārthiva durnayāt || 106.51x1157-4 ||
+kṣayaṃ yāsyanti nacirāt sarve pārthiva durnayāt || 106.51\*1157:4 ||
 
-yathā śakradhvajataroḥ svadarpāt patanaṃ bhavet | // 106.51x1157-5 //
+yathā śakradhvajataroḥ svadarpāt patanaṃ bhavet | 106.51\*1157:5 ||
 
-raṇam ākāṅkṣato mohāt tathā bāṇasya nardataḥ || 106.51x1157-6 ||
+raṇam ākāṅkṣato mohāt tathā bāṇasya nardataḥ || 106.51\*1157:6 ||
 
-devadevaprasādāt tu trailokyavijayaṃ gataḥ | // 106.51x1157-7 //
+devadevaprasādāt tu trailokyavijayaṃ gataḥ | 106.51\*1157:7 ||
 
-utsekād dṛśyate nāśo yuddhākāṅkṣī nanarda ha | // 106.51x1157-8 //
+utsekād dṛśyate nāśo yuddhākāṅkṣī nanarda ha | 106.51\*1157:8 ||
 
 bāṇaḥ prītamanās tv eva papau pānam anuttamam  
 daityadānavanārībhiḥ sārdham uttamavikramaḥ // 106.52 //
@@ -22908,20 +22908,20 @@ sa bhavaḥ kārttikeyaś ca kṛtavāso hi naḥ pure // 106.59 //
 prāṇaiḥ priyataro nityaṃ bhavasya tu guhaḥ sadā  
 tad viśiṣṭaś ca bāṇo 'pi bhavasya satataṃ priyaḥ //[^1355] 106.60 //
 
-darpotsekāt tu nāśāya varaṃ yācitavān bhavam | // 106.60x1158-1 //
+darpotsekāt tu nāśāya varaṃ yācitavān bhavam | 106.60\*1158:1 ||
 
-yuddhahetoḥ sa lubdhas tu sarvathā na bhaviṣyati || 106.60x1158-2 ||
+yuddhahetoḥ sa lubdhas tu sarvathā na bhaviṣyati || 106.60\*1158:2 ||
 
-yadi viṣṇupurogāṇām indrādīnāṃ divaukasām | // 106.60x1158-3 //
+yadi viṣṇupurogāṇām indrādīnāṃ divaukasām | 106.60\*1158:3 ||
 
-bhavitā hy abhayat prāptir bhavahastāt kṛtā bhavet | // 106.60x1158-4 //
+bhavitā hy abhayat prāptir bhavahastāt kṛtā bhavet | 106.60\*1158:4 ||
 
 etayoś ca hi ko yuddhaṃ kumārabhavayor iha  
 śakto dātuṃ samāgamya bāṇasāhāyyakāṅkṣiṇoḥ //[^1356] 106.61 //
 
-na ca devavaco mithyā bhaviṣyati kathaṃcana | // 106.61x1159-1 //
+na ca devavaco mithyā bhaviṣyati kathaṃcana | 106.61\*1159:1 ||
 
-bhaviṣyati mahad yuddhaṃ sarvadaityavināśanam | // 106.61x1159-2 //
+bhaviṣyati mahad yuddhaṃ sarvadaityavināśanam | 106.61\*1159:2 ||
 
 evaṃ sa cintayāviṣṭaḥ kumbhāṇḍas tattvadarśivān  
 svastipraṇihitāṃ buddhiṃ cakāra sa mahāsuraḥ // 106.62 //
@@ -22948,22 +22948,22 @@ vādyamānaiḥ sa śuśrāva gītam apsarasāṃ tadā // 107.4 //
 sūtamāgadhakalpaiś cāpy astuvann apsarogaṇāḥ  
 devadevaṃ suvapuṣaṃ sragviṇaṃ raktavāsasam //[^1358] 107.5 //
 
-haraṃ sahomaṃ varadaṃ ramayanti manoramāḥ | // 107.5x1160 //
+haraṃ sahomaṃ varadaṃ ramayanti manoramāḥ | 107.5\*1160 ||
 
 tatas tu devyā rūpeṇa vikralekhā varāpsarāḥ  
 bhavaṃ prasādayām āsa devī ca prāhasat tadā //[^1359] 107.6 //
 
-prasādayantīm īśānaṃ prahasanty apsaroganāḥ | // 107.6x1161-1 //
+prasādayantīm īśānaṃ prahasanty apsaroganāḥ | 107.6\*1161:1 ||
 
-bhavasya pārṣadā divyā nānārūpā mahaujasaḥ || 107.6x1161-2 ||
+bhavasya pārṣadā divyā nānārūpā mahaujasaḥ || 107.6\*1161:2 ||
 
-devyā hy anujñayā sarve krīḍante tatra tatra ha || 107.6x1161-3 ||
+devyā hy anujñayā sarve krīḍante tatra tatra ha || 107.6\*1161:3 ||
 
-atha te pārṣadās tatra rahasye suvipaścitaḥ | // 107.6x1161-4 //
+atha te pārṣadās tatra rahasye suvipaścitaḥ | 107.6\*1161:4 ||
 
-mahādevasya rūpeṇa tac cihnaṃ rūpam āsthitāḥ |[^1360] // 107.6x1161-5 //
+mahādevasya rūpeṇa tac cihnaṃ rūpam āsthitāḥ |[^1360] 107.6\*1161:5 ||
 
-nanṛtur bhūtapatayo vicitrābhinayānvitāḥ | // 107.6x1162 //
+nanṛtur bhūtapatayo vicitrābhinayānvitāḥ | 107.6\*1162 ||
 
 tato devyās tu rūpeṇa līlayā vadanena ca  
 devī prahāsaṃ mumuce tāś caivāpsarasas tadā // 107.7 //
@@ -22974,14 +22974,14 @@ praharṣam atulaṃ cāpi lebhe prītamanā bhavaḥ // 107.8 //
 bāṇasya duhitā kanyā tatroṣā nāma bhāminī  
 devaṃ prakrīḍitaṃ dṛṣṭvā devyā saha nadīgatam //[^1361] 107.9 //
 
-dīpyamānaṃ mahādevaṃ dvādaśādityatejasam | // 107.9x1163-1 //
+dīpyamānaṃ mahādevaṃ dvādaśādityatejasam | 107.9\*1163:1 ||
 
-nānārūpaṃ vapuḥ kṛtvā devyāḥ priyacikīrṣayā | // 107.9x1163-2 //
+nānārūpaṃ vapuḥ kṛtvā devyāḥ priyacikīrṣayā | 107.9\*1163:2 ||
 
 uṣā manorathaṃ cakre pārvatyāḥ saṃnidhau tadā  
 dhanyā hi bhartṛsahitā ramyanty evaṃ samāgatāḥ //[^1362] 107.10 //
 
-manasā tv atha saṃkalpam uṣayā bhāṣitaṃ tathā | // 107.10x1164 //
+manasā tv atha saṃkalpam uṣayā bhāṣitaṃ tathā | 107.10\*1164 ||
 
 vijñāya tam abhiprāyam uṣāyāḥ parvatātmajā  
 prāha devī tato vākyam uṣāṃ harṣayatī śanaiḥ // 107.11 //
@@ -23001,32 +23001,32 @@ dharṣayiṣyati yaḥ svapne sa te bhartā bhaviṣyati // 107.15 //
 evam uktā daityasutā kanyāgaṇasamāvṛtā  
 apākrāmata harṣeṇa ramamāṇā yathāsukham //[^1363] 107.16 //
 
-tataḥ sakhībhir hāsyantī harṣeṇotphullalocanā | // 107.16x1165-1 //
+tataḥ sakhībhir hāsyantī harṣeṇotphullalocanā | 107.16\*1165:1 ||
 
-tālikāsaṃnipātaiś ca anyonyaṃ jaghnur ūrjitāḥ || 107.16x1165-2 ||
+tālikāsaṃnipātaiś ca anyonyaṃ jaghnur ūrjitāḥ || 107.16\*1165:2 ||
 
-kiṃnaryo yakṣakanyāś ca nāgadaityeśakanyakāḥ | // 107.16x1165-3 //
+kiṃnaryo yakṣakanyāś ca nāgadaityeśakanyakāḥ | 107.16\*1165:3 ||
 
-apsarogaṇakanyāś ca uṣāyāḥ sakhitāṃ gataḥ || 107.16x1165-4 ||
+apsarogaṇakanyāś ca uṣāyāḥ sakhitāṃ gataḥ || 107.16\*1165:4 ||
 
-uktā ca tatra tābhiḥ sā bhartā tava varānane | // 107.16x1165-5 //
+uktā ca tatra tābhiḥ sā bhartā tava varānane | 107.16\*1165:5 ||
 
-bhaviṣyaty acireṇaiva devyā vacanakalpitaḥ || 107.16x1165-6 ||
+bhaviṣyaty acireṇaiva devyā vacanakalpitaḥ || 107.16\*1165:6 ||
 
-na hi devyā vaco mithyā bhaviṣyati kadācana | // 107.16x1165-7 //
+na hi devyā vaco mithyā bhaviṣyati kadācana | 107.16\*1165:7 ||
 
-rūpābhijanasaṃpannaḥ patiḥ saṃkalpitas tayā || 107.16x1165-8 ||
+rūpābhijanasaṃpannaḥ patiḥ saṃkalpitas tayā || 107.16\*1165:8 ||
 
-uṣā sakhīnāṃ tad vākyaṃ pratipūjya yathāvidhi | // 107.16x1165-9 //
+uṣā sakhīnāṃ tad vākyaṃ pratipūjya yathāvidhi | 107.16\*1165:9 ||
 
-dattaṃ manorathaṃ devyā bhāvayantī vyatiṣṭhata | // 107.16x1165-10 //
+dattaṃ manorathaṃ devyā bhāvayantī vyatiṣṭhata | 107.16\*1165:10 ||
 
 tataḥ krīḍāvihāraṃ tam anubhūya sahomayā[^1364]  
 jagāma bhagavān devaḥ svapuraṃ tripurāntakṛt |[^1365]  
 devadevo jagannātha upāraṃsīt tato haraḥ |  
 gate 'hani punaḥ sarvās tā nāryo jagmur adbhutāḥ //[^1366] 107.17 //
 
-yayuḥ svān ālayān sarvā devī cādarśaṇaṃ gatā | // 107.17x1168 //
+yayuḥ svān ālayān sarvā devī cādarśaṇaṃ gatā | 107.17\*1168 ||
 
 kāś cid aśvais tathā yānair gajair anyās tathā rathaiḥ  
 puraṃ praviviśur hṛṣṭāḥ kāścid ākāśam āsthitāḥ // 107.18 //
@@ -23056,15 +23056,15 @@ asakṛd devasahitaḥ śacībhartā sureśvaraḥ
 aprāpta eva nagaraṃ pitrā te mṛdito raṇe  
 ayaṃ devasamūhasya bhayadas te pitā raṇe //[^1367] 107.26 //
 
-airāvataḥ sa mṛdito gadayā cāsya bhāmini | // 107.26x1169-1 //
+airāvataḥ sa mṛdito gadayā cāsya bhāmini | 107.26\*1169:1 ||
 
-nirāśo jīvite so 'bhūd vajrapāṇiḥ sahāmaraiḥ |[^1368] // 107.26x1169-2 //
+nirāśo jīvite so 'bhūd vajrapāṇiḥ sahāmaraiḥ |[^1368] 107.26\*1169:2 ||
 
-mahāsuravaraḥ śrīmān baleḥ putro mahābalaḥ || 107.26x1170-1 ||
+mahāsuravaraḥ śrīmān baleḥ putro mahābalaḥ || 107.26\*1170:1 ||
 
-evaṃ sābhihitā sakhyā bāṇaputrī yaśasvinī | // 107.26x1170-2 //
+evaṃ sābhihitā sakhyā bāṇaputrī yaśasvinī | 107.26\*1170:2 ||
 
-svapnarūpaṃ yathā dṛṣtvaṃ nyavedayad aninditā | // 107.26x1170-3 //
+svapnarūpaṃ yathā dṛṣtvaṃ nyavedayad aninditā | 107.26\*1170:3 ||
 
 uṣovāca
 
@@ -23074,11 +23074,11 @@ pitaraṃ kiṃ nu vakṣyāmi devaśatrum ariṃdamam // 107.27 //
 evaṃ saṃdūṣaṇakarī vaṃśasyāsya mahaujasaḥ  
 śreyo hi maraṇaṃ manye na me śreyo 'dya jīvitam //[^1369] 107.28 //
 
-īpsito vā yatha ko 'pi puruṣo 'dhigato hi me | // 107.28x1171-1 //
+īpsito vā yatha ko 'pi puruṣo 'dhigato hi me | 107.28\*1171:1 ||
 
-jāgratīva yathāhaṃ syām avastheyaṃ kṛtā mama | // 107.28x1171-2 //
+jāgratīva yathāhaṃ syām avastheyaṃ kṛtā mama | 107.28\*1171:2 ||
 
-niśāyāṃ jāgratī vāhaṃ nītā kena daśām imām | // 107.28x1171-3 //
+niśāyāṃ jāgratī vāhaṃ nītā kena daśām imām | 107.28\*1171:3 ||
 
 katham evaṃ kṛtā nāma kanyā jīvitum utsahe  
 kulopakrośanakarī kulāṅgārā nirāśreyā  
@@ -23093,14 +23093,14 @@ anāthavattāṃ rudatīṃ sakhyaḥ sarvā vicetasaḥ
 duṣṭena manasā devi śubhaṃ yadi vāsubham  
 kriyate na ca te subhru kaccid duṣṭaṃ manas tava //[^1370] 107.32 //
 
-prasabhaṃ devi saṃyogād yadi bhuktāsi bhāmini | // 107.32x1172 //
+prasabhaṃ devi saṃyogād yadi bhuktāsi bhāmini | 107.32\*1172 ||
 
 svapnayogena kalyāṇi vratalopo na vidyate  
 vyabhicāreṇa te devi nāsti kaścid vyatikramaḥ //[^1371] 107.33 //
 
-na ca svapnakṛto doṣo martyaloke 'sti sundari | // 107.33x1173-1 //
+na ca svapnakṛto doṣo martyaloke 'sti sundari | 107.33\*1173:1 ||
 
-evaṃ viprarṣayo devi dharmajñāḥ kathayanti vai | // 107.33x1173-2 //
+evaṃ viprarṣayo devi dharmajñāḥ kathayanti vai | 107.33\*1173:2 ||
 
 manasā caiva vācā ca karmaṇā ca viśeṣataḥ  
 duṣṭā yā tribhir etais tu pāpā sā procyate bhuvi // 107.34 //
@@ -23120,9 +23120,9 @@ imām avasthāṃ nītāsi kālo hi duratikramaḥ // 107.38 //
 ity evaṃ uktāṃ rudatīṃ bāṣpeṇāvṛtalocanām  
 kumbhāṇḍaduhitā vākyaṃ paramaṃ tv idam abravīt //[^1372] 107.39 //
 
-tyaja śokaṃ viśālākṣi apāpā tvaṃ varānane | // 107.39x1174-1 //
+tyaja śokaṃ viśālākṣi apāpā tvaṃ varānane | 107.39\*1174:1 ||
 
-smṛtaṃ me yad idaṃ vākyaṃ yāthātathyena tac chṛṇu | // 107.39x1174-2 //
+smṛtaṃ me yad idaṃ vākyaṃ yāthātathyena tac chṛṇu | 107.39\*1174:2 ||
 
 uṣe yad uktā devyāsi bhartāraṃ dhyāyatī tadā  
 samīpe devadevasya smara bhāmini tad vacaḥ // 107.40 //
@@ -23139,7 +23139,7 @@ tattvaṃ kim idam atyarthaṃ rodiṣīndunibhānane // 107.43 //
 ity evam uktā vacanaṃ smṛtvā devīvacas tataḥ  
 abhavan naṣṭaśokā sā bāṇaputrī śubhekṣaṇā //[^1373] 107.44 //
 
-smṛtvā tu vacanaṃ devyāḥ pratyuvāca sakhīṃ tadā | // 107.44x1175 //
+smṛtvā tu vacanaṃ devyāḥ pratyuvāca sakhīṃ tadā | 107.44\*1175 ||
 
 uṣovāca
 
@@ -23167,16 +23167,16 @@ nagaraṃ lokavikhyātam ekaḥ śatrunibarhaṇaḥ // 107.51 //
 ādityā vasavo rudrā aśvinau ca mahaujasau  
 na śaktāḥ śoṇitapuraṃ praveṣṭuṃ bhīmavikramāḥ //[^1374] 107.52 //
 
-purīṃ śāsati bāṇe tu jitvā śakraṃ śacīpatim | // 107.52x1176 //
+purīṃ śāsati bāṇe tu jitvā śakraṃ śacīpatim | 107.52\*1176 ||
 
 so 'yam etaiḥ śataguṇo viśiṣṭaḥ śatrusūdanaḥ  
 praviṣṭaḥ śoṇitapuraṃ bāṇam ākramya mūrdhani //[^1375] 107.53 //
 
-ko nu nāma jagaty asmin manaḥ kartuṃ mahāsure | // 107.53x1177-1 //
+ko nu nāma jagaty asmin manaḥ kartuṃ mahāsure | 107.53\*1177:1 ||
 
-śāsaty etat puraṃ devi manuṣyo jīvitaspṛhaḥ | // 107.53x1177-2 //
+śāsaty etat puraṃ devi manuṣyo jīvitaspṛhaḥ | 107.53\*1177:2 ||
 
-praviśet tam avajñāya bāṇaṃ kiṃ vāpi dharṣaṇam | // 107.53x1177-3 //
+praviśet tam avajñāya bāṇaṃ kiṃ vāpi dharṣaṇam | 107.53\*1177:3 ||
 
 yasyā naivaṃvidho bhartā bhaved yuddhaviśāradaḥ  
 kas tasyā jīvitenārtho bhogair vā syāc chubhekṣaṇe // 107.54 //
@@ -23192,29 +23192,29 @@ taccharaiś ca samāviddhā bhrāntalocanaviklavā |
 daśām antyāṃ samāsthāya nidrāsukhavimohitā |  
 uvāca kumbhāṇḍasutāṃ kathaṃ jñāsyāmahe sakhi //[^1377] 107.57 //
 
-tvam eva cintaya sakhi nottaraṃ pratibhāti me | // 107.57x1179-1 //
+tvam eva cintaya sakhi nottaraṃ pratibhāti me | 107.57\*1179:1 ||
 
-svakārye muhyate loko yathā jīvaṃ labhāmy aham || 107.57x1179-2 ||
+svakārye muhyate loko yathā jīvaṃ labhāmy aham || 107.57\*1179:2 ||
 
-uṣāyā vacanaṃ śrutvā rāmā vākyam idaṃ punaḥ | // 107.57x1179-3 //
+uṣāyā vacanaṃ śrutvā rāmā vākyam idaṃ punaḥ | 107.57\*1179:3 ||
 
-uvāca rudatīṃ caiva kubhāṇḍatanayā sakhīm || 107.57x1179-4 ||
+uvāca rudatīṃ caiva kubhāṇḍatanayā sakhīm || 107.57\*1179:4 ||
 
-kuśalā te viśālākṣi sarvathā saṃdhivigrahe | // 107.57x1179-5 //
+kuśalā te viśālākṣi sarvathā saṃdhivigrahe | 107.57\*1179:5 ||
 
-apsarā citralekhā vai kṣipraṃ vijñāpyatāṃ sakhi || 107.57x1179-6 ||
+apsarā citralekhā vai kṣipraṃ vijñāpyatāṃ sakhi || 107.57\*1179:6 ||
 
-asyāḥ sarvam aśeṣeṇa trailokyaṃ viditaṃ sadā || 107.57x1179-7 ||
+asyāḥ sarvam aśeṣeṇa trailokyaṃ viditaṃ sadā || 107.57\*1179:7 ||
 
-evam uktā tadaivoṣā harṣeṇāgatavismayā | // 107.57x1179-8 //
+evam uktā tadaivoṣā harṣeṇāgatavismayā | 107.57\*1179:8 ||
 
-tām apsarasam ānāyya citralekhāṃ sakhīṃ priyām | // 107.57x1179-9 //
+tām apsarasam ānāyya citralekhāṃ sakhīṃ priyām | 107.57\*1179:9 ||
 
-kṛtāñjalipuṭā dīnā uṣā vacanam abravīt |[^1378] // 107.57x1179-10 //
+kṛtāñjalipuṭā dīnā uṣā vacanam abravīt |[^1378] 107.57\*1179:10 ||
 
-sā tac chrutvā tu vacanam uṣāyāḥ parikīrtitam | // 107.57x1180-1 //
+sā tac chrutvā tu vacanam uṣāyāḥ parikīrtitam | 107.57\*1180:1 ||
 
-āśvāsayām āsa sakhīṃ bāṇaputrīṃ yaśasvinīm | // 107.57x1180-2 //
+āśvāsayām āsa sakhīṃ bāṇaputrīṃ yaśasvinīm | 107.57\*1180:2 ||
 
 tataḥ sā cintayāviṣṭā vacanaṃ prāha durvacaḥ  
 citralekhām apsarasaṃ praṇayāt tāṃ sakhīṃ sakhī // 107.58 //
@@ -23228,16 +23228,16 @@ tyakṣyāmy ahaṃ priyān prāṇāṃs tataḥ kamalalocane // 107.60 //
 vikralekhābravīd vākyam uṣāṃ tāṃ hasatī śanaiḥ  
 naiṣo 'rthaḥ śakyate 'smābhir vettuṃ bhāmini suvrate //[^1379] 107.61 //
 
-na kulena na varṇena na śīlena na rūpataḥ | // 107.61x1181-1 //
+na kulena na varṇena na śīlena na rūpataḥ | 107.61\*1181:1 ||
 
-na deśataś ca vijñātaḥ sa hi coro mayā sakhi | // 107.61x1181-2 //
+na deśataś ca vijñātaḥ sa hi coro mayā sakhi | 107.61\*1181:2 ||
 
 kiṃ tu śakyam idaṃ kāryaṃ buddhipūrvaṃ mayā sakhi  
 prāptuṃ tac chṛṇu me vākyaṃ yathā kāmam avāpsyasi //[^1380] 107.62 //
 
-uṣāṃ harṣayatī śanaiḥ | // 107.62abcx1182-1 //
+uṣāṃ harṣayatī śanaiḥ | 107.62abc\*1182:1 ||
 
-yathā ca śakyate 'smābhir | // 107.62abcx1182-2 //
+yathā ca śakyate 'smābhir | 107.62abc\*1182:2 ||
 
 devadānavayakṣāṇāṃ gandharvoragarakṣasām  
 ye viśiṣṭāḥ prabhāvena rūpeṇābhijanena ca // 107.63 //
@@ -23248,13 +23248,13 @@ manuṣyaloke ye cāpi pravarā lokaviśrutāḥ // 107.64 //
 saptarātreṇa te bhīru darśayiṣyāmi tān aham  
 tato vijñāya paṭṭasthaṃ bhartāraṃ pratilapsyase //[^1381] 107.65 //
 
-na darśaye yadi sakhi tarhi vahnim ahaṃ viśe |[^1382] // 107.65x1183 //
+na darśaye yadi sakhi tarhi vahnim ahaṃ viśe |[^1382] 107.65\*1183 ||
 
-sā citralekhayā proktā uṣāhitacikīrṣayā | // 107.65x1184-1 //
+sā citralekhayā proktā uṣāhitacikīrṣayā | 107.65\*1184:1 ||
 
-kriyatām evam ity āha citralekhāṃ sakhīṃ priyām || 107.65x1184-2 ||
+kriyatām evam ity āha citralekhāṃ sakhīṃ priyām || 107.65\*1184:2 ||
 
-tataḥ kuśalahastatvād yathālekhyaṃ samantataḥ | // 107.65x1184-3 //
+tataḥ kuśalahastatvād yathālekhyaṃ samantataḥ | 107.65\*1184:3 ||
 
 ity uktvā saptarātreṇa kṛtvālekhyagatāṃs tu tān  
 citrapaṭṭagatān mukhyān ānayām āsa śobhanā // 107.66 //
@@ -23266,7 +23266,7 @@ uṣāyā darśayām āsa sakhīnāṃ ca viśeṣataḥ // 107.67 //
 ete deveṣu ye mukhyās tathā dānavavaṃśajāḥ  
 kiṃ naroragayakṣāṇāṃ rākṣasānāṃ ca sarvaśaḥ //[^1384] 107.68 //
 
-gandharvāsuradaityānāṃ ye cānye bhoginaḥ smṛtāḥ | // 107.68x1186 //
+gandharvāsuradaityānāṃ ye cānye bhoginaḥ smṛtāḥ | 107.68\*1186 ||
 
 manuṣyāṇāṃ ca sarveṣāṃ ye viśiṣṭatamā narāḥ  
 tad etān paśya sarvāṃs tvaṃ yathābhilikhitān mayā // 107.69 //
@@ -23278,13 +23278,13 @@ tataḥ krameṇa sarvāṃs tān dṛṣṭvā sā mattakāśinī[^1385]
 devadānavagandharva vidyādharagaṇān atha |  
 atītya ca yadūn sarvān dadarśa yadunandanam //[^1386] 107.71 //
 
-balabhadram atho dṛṣṭvā pradyumnam atha sātyakim | // 107.71x1188-1 //
+balabhadram atho dṛṣṭvā pradyumnam atha sātyakim | 107.71\*1188:1 ||
 
-dadarśa yadusiṃhaṃ taṃ pautraṃ viṣṇor mahātmanaḥ | // 107.71x1188-2 //
+dadarśa yadusiṃhaṃ taṃ pautraṃ viṣṇor mahātmanaḥ | 107.71\*1188:2 ||
 
-aniruddhaṃ raṇe ruddhaṃ pañcabāṇam iva sthitam || 107.71x1188-3 ||
+aniruddhaṃ raṇe ruddhaṃ pañcabāṇam iva sthitam || 107.71\*1188:3 ||
 
-paṭe sthitaṃ tato dṛṣṭvā vīraṃ citrātmanā yadum | // 107.71x1188-4 //
+paṭe sthitaṃ tato dṛṣṭvā vīraṃ citrātmanā yadum | 107.71\*1188:4 ||
 
 tatrāniruddhaṃ dṛṣṭvā sā vismayot phullalocanā  
 abravīc citralekhāṃ tām ayaṃ coraḥ sa vai sakhi // 107.72 //
@@ -23295,7 +23295,7 @@ so 'yaṃ vijñātarūpo me kutastyas taskaraḥ śubhe // 107.73 //
 citralekhe vadasvainaṃ tattvato mama śobhane  
 guṇaśīlābhijanato nāma kiṃ cāsya bhāmini //[^1387] 107.74 //
 
-tataḥ paścād vidhāsyāmi kāryasyāsya viniścayam | // 107.74x1189 //
+tataḥ paścād vidhāsyāmi kāryasyāsya viniścayam | 107.74\*1189 ||
 
 citralekhovāca
 
@@ -23336,17 +23336,17 @@ uṣāyā vacanaṃ śrutvā citralekhābravīd vacaḥ
 yathā bāṇasya nagaraṃ rakṣyate devi sarvataḥ  
 dvārakāpi tathā bhīru durādharṣā viśeṣataḥ //[^1391] 107.80 //
 
-ayasmayapraticchannā guptadvārā ca sā purī | // 107.80x1193-1 //
+ayasmayapraticchannā guptadvārā ca sā purī | 107.80\*1193:1 ||
 
-guptāvṛṣṇikumāraiś ca tathā dvārakavāsibhiḥ || 107.80x1193-2 ||
+guptāvṛṣṇikumāraiś ca tathā dvārakavāsibhiḥ || 107.80\*1193:2 ||
 
-prānte salilasaṃyuktā vihitā viśvakarmaṇā | // 107.80x1193-3 //
+prānte salilasaṃyuktā vihitā viśvakarmaṇā | 107.80\*1193:3 ||
 
-rakṣyate puruṣair ghoraiḥ padmanābhasya śāsanāt || 107.80x1193-4 ||
+rakṣyate puruṣair ghoraiḥ padmanābhasya śāsanāt || 107.80\*1193:4 ||
 
-śailaprākāraparikhā durgamārgapraveśinī | // 107.80x1193-5 //
+śailaprākāraparikhā durgamārgapraveśinī | 107.80\*1193:5 ||
 
-saptaprākāraracitā parvatair dhātumaṇḍitaiḥ | // 107.80x1193-6 //
+saptaprākāraracitā parvatair dhātumaṇḍitaiḥ | 107.80\*1193:6 ||
 
 na ca śakyam avijñātaiḥ praveṣṭuṃ dvārakāṃ purīm[^1392]  
 nānuyokṣyasi māṃ devi sāhase 'smiṃs tu karmaṇi |  
@@ -23360,22 +23360,22 @@ tava yogaprabhāveṇa śakyaṃ tatra praveśanam |
 kiṃ me bahuvilāpena śrūyatāṃ sakhi kāraṇam |  
 yady ahaṃ taṃ na paśyāmi yāsyāmi yamasādanam //[^1394] 107.82 //
 
-dūtam āsādya kāryāṇāṃ siddhir bhavati bhāmini | // 107.82x1196-1 //
+dūtam āsādya kāryāṇāṃ siddhir bhavati bhāmini | 107.82\*1196:1 ||
 
-tasmād dautyena me gaccha jīvantīṃ māṃ yadīcchasi | // 107.82x1196-2 //
+tasmād dautyena me gaccha jīvantīṃ māṃ yadīcchasi | 107.82\*1196:2 ||
 
 yadi tvaṃ me vijānāsi sakhyaṃ premṇā ca bhāṣitam  
 kṣipram ānaya me kāntaṃ prāṇāṃs tyakṣyāmi vā priyān //[^1395] 107.83 //
 
-jīvitasya hi saṃdehaṃ kṣayaṃ caiva kulasya ca | // 107.83x1197-1 //
+jīvitasya hi saṃdehaṃ kṣayaṃ caiva kulasya ca | 107.83\*1197:1 ||
 
-kāmārtā hi na paśyanti dūṣaṇaṃ vai kulasya ca || 107.83x1197-2 ||
+kāmārtā hi na paśyanti dūṣaṇaṃ vai kulasya ca || 107.83\*1197:2 ||
 
-prayatno yujyate kārye ṣviti śāstranidarśanam || 107.83x1197-3 ||
+prayatno yujyate kārye ṣviti śāstranidarśanam || 107.83\*1197:3 ||
 
-tvaṃ ca śaktā viśālākṣi dvārakāyāḥ praveśane | // 107.83x1197-4 //
+tvaṃ ca śaktā viśālākṣi dvārakāyāḥ praveśane | 107.83\*1197:4 ||
 
-saṃstutāsi mayā bhīru kuru me priyadarśanam | // 107.83x1197-5 //
+saṃstutāsi mayā bhīru kuru me priyadarśanam | 107.83\*1197:5 ||
 
 citralekhovāca
 
@@ -23384,13 +23384,13 @@ sarvathā saṃstutā te 'haṃ vākyair amṛtakalpakaiḥ |
 kāritā ca samudyogaṃ priyaiḥ kāntaiś ca bhāṣitaiḥ |  
 bhartāram ānayāmy adya tava vṛṣṇikulodvaham //[^1397] 107.84 //
 
-aniruddhaṃ mahābāhuṃ praviśya dvārakāṃ purīm | // 107.84x1199 //
+aniruddhaṃ mahābāhuṃ praviśya dvārakāṃ purīm | 107.84\*1199 ||
 
 sā vacas tathyam aśivaṃ dānavānāṃ bhayāvaham[^1398]  
 yādavānāṃ tathaivāhaṃ kulodbhūtasamudbhavam |  
 uktvā cāntarhitā kṣipraṃ citralekhā manojavā //[^1399] 107.85 //
 
-sakhībhiḥ sahitā hy ūṣā cintayantī sthitā tu sā | // 197.85x1201 //
+sakhībhiḥ sahitā hy ūṣā cintayantī sthitā tu sā | 197.85\*1201 ||
 
 tṛtīye tu muhūrte sā naṣṭā bāṇapurāt tadā[^1400]  
 sakhīpriyaṃ cikīrṣantī pūjayantī tapodhanān |  
@@ -23420,23 +23420,23 @@ krīḍāvihāre nārībhiḥ sevyamānam itas tataḥ
 pibantaṃ madhu mādhvīkaṃ śriyā paramayā yutam  
 varāsanagataṃ tatra yathaivailavilaṃ tathā //[^1406] 108.3 //
 
-vādyate samatālaṃ ca gīyate madhuraṃ tathā | // 108.3x1205-1 //
+vādyate samatālaṃ ca gīyate madhuraṃ tathā | 108.3\*1205:1 ||
 
-na ca tasya manas tatra tam evārtham acintayat || 108.3x1205-2 ||
+na ca tasya manas tatra tam evārtham acintayat || 108.3\*1205:2 ||
 
-striyaḥ sarvaguṇopetā nṛtyante tatra tatra vai | // 108.3x1205-3 //
+striyaḥ sarvaguṇopetā nṛtyante tatra tatra vai | 108.3\*1205:3 ||
 
-na cāsya manasas tuṣṭiṃ citralekhā prapaśyati | // 108.3x1205-4 //
+na cāsya manasas tuṣṭiṃ citralekhā prapaśyati | 108.3\*1205:4 ||
 
-na cābhiramate bhogair na cāpi madhu sevate | // 108.3x1205-5 //
+na cābhiramate bhogair na cāpi madhu sevate | 108.3\*1205:5 ||
 
-vyaktam asya hi tat svapnaṃ hṛdaye parivartate | // 108.3x1205-6 //
+vyaktam asya hi tat svapnaṃ hṛdaye parivartate | 108.3\*1205:6 ||
 
-iti tatraiva buddhyā ca niścitā gatasādhvasā | // 108.3x1205-7 //
+iti tatraiva buddhyā ca niścitā gatasādhvasā | 108.3\*1205:7 ||
 
-sā dṛṣṭvā paramastrīṇāṃ madhye śakradhvajopamam |[^1407] // 108.3x1205-8 //
+sā dṛṣṭvā paramastrīṇāṃ madhye śakradhvajopamam |[^1407] 108.3\*1205:8 ||
 
-priyāsu gīyamānāsu nṛtyamānāsu sarvaśaḥ | // 108x1205.3x1205A //
+priyāsu gīyamānāsu nṛtyamānāsu sarvaśaḥ | 108\*1205.3\*1205A ||
 
 cintayāviṣṭadehā sā citralekhā manasvinī  
 kathaṃ kāryam idaṃ kāryaṃ kathaṃ svasti bhaven mama // 108.4 //
@@ -23450,26 +23450,26 @@ utpapāta gṛhītvā sā prādyumniṃ yuddhadurmadam // 108.6 //
 sā tam adhvānam āgamya siddhacāraṇasevitam  
 sahasā śoṇitapuraṃ praviveśa manojavā //[^1408] 108.7 //
 
-adarśanaṃ tam ānīya māyayā kāmarūpiṇī | // 108.7x1206-1 //
+adarśanaṃ tam ānīya māyayā kāmarūpiṇī | 108.7\*1206:1 ||
 
-aniruddhaṃ mahābhāgā yatroṣā tatra gacchati || 108.7x1206-2 ||
+aniruddhaṃ mahābhāgā yatroṣā tatra gacchati || 108.7\*1206:2 ||
 
-uṣāyādarśayac cainaṃ citrābharaṇabhūṣitam || 108.7x1206-3 ||
+uṣāyādarśayac cainaṃ citrābharaṇabhūṣitam || 108.7\*1206:3 ||
 
-citrāmbaradharaṃ vīraṃ kandarpasamarūpiṇam |[^1409] // 108.7x1206-4 //
+citrāmbaradharaṃ vīraṃ kandarpasamarūpiṇam |[^1409] 108.7\*1206:4 ||
 
-tṛtīye tu muhūrte sā prāptā bāṇapuraṃ tadā | // 108.7x1207-1 //
+tṛtīye tu muhūrte sā prāptā bāṇapuraṃ tadā | 108.7\*1207:1 ||
 
-uṣāṃ tāṃ darśayām āsa paśyainaṃ yady asau bhavet || 108.7x1207-2 ||
+uṣāṃ tāṃ darśayām āsa paśyainaṃ yady asau bhavet || 108.7\*1207:2 ||
 
-evam uktā tadā kanyā bāṇasya duhitā tataḥ | // 108.7x1207-3 //
+evam uktā tadā kanyā bāṇasya duhitā tataḥ | 108.7\*1207:3 ||
 
 tatroṣā vismitā dṛṣṭvā harmyasthā sakhisaṃnidhau  
 praveśayām āsa tadā saṃprāptaṃ svagṛhaṃ tataḥ //[^1410] 108.8 //
 
-praveśite 'niruddhe tu prahṛṣṭā sahitā tayā | // 108.8x1208-1 //
+praveśite 'niruddhe tu prahṛṣṭā sahitā tayā | 108.8\*1208:1 ||
 
-sakhījanasamāyuktā lajjamānā śucismitā | // 108.8x1208-2 //
+sakhījanasamāyuktā lajjamānā śucismitā | 108.8\*1208:2 ||
 
 praharṣotphullanayanā priyaṃ dṛṣṭvārthakovidā[^1411]  
 sā harmyasthā tam arghyeṇa yādavaṃ samapūjayat |  
@@ -23479,51 +23479,51 @@ tvaritā kāminī prāha citralekhāṃ bhayāturā // 108.9 //
 sakhīdaṃ vai kathaṃ guhyaṃ kāryaṃ kāryaviśārade  
 guhye kṛte bhavet svasti prakāśe jīvitakṣayaḥ //[^1412] 108.10 //
 
-citralekhābravīd vākyaṃ śṛṇu tvaṃ niścayaṃ sakhi | // 108.10x1210-1 //
+citralekhābravīd vākyaṃ śṛṇu tvaṃ niścayaṃ sakhi | 108.10\*1210:1 ||
 
-kṛtaṃ puruṣakāraṃ hi daivaṃ nāśayate sakhi || 108.10x1210-2 ||
+kṛtaṃ puruṣakāraṃ hi daivaṃ nāśayate sakhi || 108.10\*1210:2 ||
 
-na vai devyāḥ prasādas te anukūlo bhaviṣyati | // 108.10x1210-3 //
+na vai devyāḥ prasādas te anukūlo bhaviṣyati | 108.10\*1210:3 ||
 
-apramādāt kṛtaṃ guhyaṃ na kaścij jñāsyate naraḥ || 108.10x1210-4 ||
+apramādāt kṛtaṃ guhyaṃ na kaścij jñāsyate naraḥ || 108.10\*1210:4 ||
 
-sakhyā vai evam uktā sā paryavasthitacetanā | // 108.10x1210-5 //
+sakhyā vai evam uktā sā paryavasthitacetanā | 108.10\*1210:5 ||
 
-evam etad iti prāha sāniruddham idaṃ vacaḥ || 108.10x1210-6 ||
+evam etad iti prāha sāniruddham idaṃ vacaḥ || 108.10\*1210:6 ||
 
-diṣṭyā svapnagataś coro dṛśyate subhago janaḥ | // 108.10x1210-7 //
+diṣṭyā svapnagataś coro dṛśyate subhago janaḥ | 108.10\*1210:7 ||
 
-yatkṛte tu vayaṃ khinnā durlabhapriyakāṅkṣayā || 108.10x1210-8 ||
+yatkṛte tu vayaṃ khinnā durlabhapriyakāṅkṣayā || 108.10\*1210:8 ||
 
-kaccit tava mahābāho kuśalaṃ sarvatogatam | // 108.10x1210-9 //
+kaccit tava mahābāho kuśalaṃ sarvatogatam | 108.10\*1210:9 ||
 
-hṛdayaṃ hi mṛdu strīṇāṃ tena pṛcchāmy ahaṃ tava || 108.10x1210-10 ||
+hṛdayaṃ hi mṛdu strīṇāṃ tena pṛcchāmy ahaṃ tava || 108.10\*1210:10 ||
 
-tasyās tad vacanaṃ śrutvā uṣāyāḥ ślakṣṇam arthavat | // 108.10x1210-11 //
+tasyās tad vacanaṃ śrutvā uṣāyāḥ ślakṣṇam arthavat | 108.10\*1210:11 ||
 
-so 'py āha yaduśārdūlaḥ śubhākṣarataraṃ vacaḥ || 108.10x1210-12 ||
+so 'py āha yaduśārdūlaḥ śubhākṣarataraṃ vacaḥ || 108.10\*1210:12 ||
 
-harṣaviplutanetrāyāḥ pāṇināśru pramṛjya ca | // 108.10x1210-13 //
+harṣaviplutanetrāyāḥ pāṇināśru pramṛjya ca | 108.10\*1210:13 ||
 
-prahasya sasmitaṃ prāha hṛdayagrāhakaṃ vacaḥ || 108.10x1210-14 ||
+prahasya sasmitaṃ prāha hṛdayagrāhakaṃ vacaḥ || 108.10\*1210:14 ||
 
-kuśalaṃ me varārohe sarvatra mitabhāṣiṇi | // 108.10x1210-15 //
+kuśalaṃ me varārohe sarvatra mitabhāṣiṇi | 108.10\*1210:15 ||
 
-tvatprasādena me devi priyam āvedayāmi te || 108.10x1210-16 ||
+tvatprasādena me devi priyam āvedayāmi te || 108.10\*1210:16 ||
 
-adṛṣṭapūrvaś ca mayā deśo 'yaṃ śubhadarśane | // 108.10x1210-17 //
+adṛṣṭapūrvaś ca mayā deśo 'yaṃ śubhadarśane | 108.10\*1210:17 ||
 
-niśi svapne mayā dṛṣṭaṃ sakṛt kanyāpuraṃ mahat || 108.10x1210-18 ||
+niśi svapne mayā dṛṣṭaṃ sakṛt kanyāpuraṃ mahat || 108.10\*1210:18 ||
 
-evam evam ahaṃ bhīru tvatprasādād ihāgataḥ | // 108.10x1210-19 //
+evam evam ahaṃ bhīru tvatprasādād ihāgataḥ | 108.10\*1210:19 ||
 
-na ca tad rudrapatnyā vai mithyā vākyaṃ bhaviṣyati || 108.10x1210-20 ||
+na ca tad rudrapatnyā vai mithyā vākyaṃ bhaviṣyati || 108.10\*1210:20 ||
 
-devyās tu prītim ājñāya tvatpriyārthaṃ ca bhāvini | // 108.10x1210-21 //
+devyās tu prītim ājñāya tvatpriyārthaṃ ca bhāvini | 108.10\*1210:21 ||
 
-anuprāpto 'smi cādyaiva prasīda śaraṇaṃ gataḥ |[^1413] // 108.10x1210-22 //
+anuprāpto 'smi cādyaiva prasīda śaraṇaṃ gataḥ |[^1413] 108.10\*1210:22 ||
 
-ity uktvā ramayām āsa so 'niruddho mahāyaśāḥ | // 108.10x1211 //
+ity uktvā ramayām āsa so 'niruddho mahāyaśāḥ | 108.10\*1211 ||
 
 ity uktvā tvaramāṇā sā guhyadeśe svalaṃkṛtā  
 kāntena saha saṃyuktā sthitā vai bhītabhītavat[^1414]  
@@ -23589,65 +23589,65 @@ iti bruvantaṃ taṃ dṛṣṭvā citralekhā vaco 'bravīt |
 api te kuśalaṃ vīra sarvatra yadunandana |  
 ramamāṇāniruddhena avijñātā tu sā tadā //[^1421] 108.11 //
 
-papau cāsyā mukhaṃ kāmī samāliṅgya dṛḍhaṃ yaduḥ | // 108.11x1215-1 //
+papau cāsyā mukhaṃ kāmī samāliṅgya dṛḍhaṃ yaduḥ | 108.11\*1215:1 ||
 
-parasparaṃ samāśliṣya parasparamukhaṃ papuḥ || 108.11x1215-2 ||
+parasparaṃ samāśliṣya parasparamukhaṃ papuḥ || 108.11\*1215:2 ||
 
-tayodyatāṃ tato mādhvīṃ papau śiṣṭām apāyayat | // 108.11x1215-3 //
+tayodyatāṃ tato mādhvīṃ papau śiṣṭām apāyayat | 108.11\*1215:3 ||
 
-tayor evaṃ tadā kāmo vavṛdhe janasaṃsadi || 108.11x1215-4 ||
+tayor evaṃ tadā kāmo vavṛdhe janasaṃsadi || 108.11\*1215:4 ||
 
-citralekhā tataḥ sādhvī bhūṣayām āsa bhūṣaṇaiḥ | // 108.11x1215-5 //
+citralekhā tataḥ sādhvī bhūṣayām āsa bhūṣaṇaiḥ | 108.11\*1215:5 ||
 
-vastrair ābharaṇaiś citrair mālyaiś ca bahugandhibhiḥ || 108.11x1215-6 ||
+vastrair ābharaṇaiś citrair mālyaiś ca bahugandhibhiḥ || 108.11\*1215:6 ||
 
-rarāja yaduvīras tu rohiṇyā candramā yathā | // 108.11x1215-7 //
+rarāja yaduvīras tu rohiṇyā candramā yathā | 108.11\*1215:7 ||
 
-saudhamārge tatas tau tu daṃpatī rematuś ciram | // 108.11x1215-8 //
+saudhamārge tatas tau tu daṃpatī rematuś ciram | 108.11\*1215:8 ||
 
-tāṃ tathā ramayām āsa yatheṣṭaṃ yadunandanaḥ |[^1422] // 108.11x1215-9 //
+tāṃ tathā ramayām āsa yatheṣṭaṃ yadunandanaḥ |[^1422] 108.11\*1215:9 ||
 
-parasparasya vadanaṃ papatus tau parasparam |[^1423] // 108.11x1215A //
+parasparasya vadanaṃ papatus tau parasparam |[^1423] 108.11\*1215A ||
 
-alaṃkṛtas tayā tatra saṃgataś coṣayā rahaḥ |[^1424] // 108.11x1215B //
+alaṃkṛtas tayā tatra saṃgataś coṣayā rahaḥ |[^1424] 108.11\*1215B ||
 
-papau tasya mukhaṃ sādhvī samāliṅgya yathākramam | // 108.11x1216-1 //
+papau tasya mukhaṃ sādhvī samāliṅgya yathākramam | 108.11\*1216:1 ||
 
-netre ca cumbito devī bāṇasya duhitā sakhī | // 108.11x1216-2 //
+netre ca cumbito devī bāṇasya duhitā sakhī | 108.11\*1216:2 ||
 
 tasminn eva kṣaṇe prāpte yadūnām ṛṣabho hi saḥ  
 divramālyāmbaradharo divyasraganulepanaḥ  
 uṣayā saha saṃyukto vijñāto bāṇarakṣibhiḥ //[^1425] 108.12 //
 
-damayantyā nalo yathā | // 108.12ex1217-1 //
+damayantyā nalo yathā | 108.12e\*1217:1 ||
 
-vijahāra yathākāmaṃ ramayaṃs tām uṣāṃ śubhām || 108.12ex1217-2 ||
+vijahāra yathākāmaṃ ramayaṃs tām uṣāṃ śubhām || 108.12e\*1217:2 ||
 
 [^1426]
 
 vaiśaṃpāyanaḥ
 
-atha tasyām avasthāyāṃ sthavirā vetrapāṇayaḥ | // 108.12ex1217-3 //
+atha tasyām avasthāyāṃ sthavirā vetrapāṇayaḥ | 108.12e\*1217:3 ||
 
-āmuktakañcukā rājan kañcukīyāḥ samantataḥ || 108.12ex1217-4 ||
+āmuktakañcukā rājan kañcukīyāḥ samantataḥ || 108.12e\*1217:4 ||
 
-aniruddhaṃ tato jñātvā sārdhaṃ kanyāpure sthitam | // 108.12ex1217-5 //
+aniruddhaṃ tato jñātvā sārdhaṃ kanyāpure sthitam | 108.12e\*1217:5 ||
 
-uṣayā bāṇasutayā ramayantaṃ yatheṣṭataḥ || 108.12ex1217-6 ||
+uṣayā bāṇasutayā ramayantaṃ yatheṣṭataḥ || 108.12e\*1217:6 ||
 
-rakṣiṇaḥ sahasā gatvā bhītā bāṇāntikaṃ tadā || 108.12ex1217-7 ||
+rakṣiṇaḥ sahasā gatvā bhītā bāṇāntikaṃ tadā || 108.12e\*1217:7 ||
 
-atha dīptāyudhodagrā nityaṃ suparirakṣakāḥ | // 108.12ex1217-8 //
+atha dīptāyudhodagrā nityaṃ suparirakṣakāḥ | 108.12e\*1217:8 ||
 
-te bhītāḥ kathayām āsur aniruddhasya ceṣṭitam || 108.12ex1217-9 ||
+te bhītāḥ kathayām āsur aniruddhasya ceṣṭitam || 108.12e\*1217:9 ||
 
-eṣa kaścin mahārāja uṣayā saha saṃgataḥ | // 108.12ex1217-10 //
+eṣa kaścin mahārāja uṣayā saha saṃgataḥ | 108.12e\*1217:10 ||
 
-sthitaḥ kanyāpure rājan kaś cāsau kuta ity api || 108.12ex1217-11 ||
+sthitaḥ kanyāpure rājan kaś cāsau kuta ity api || 108.12e\*1217:11 ||
 
-āyātaḥ sahasā rājan na vidmo 'sya gatiṃ vibho || 108.12ex1217-12 ||
+āyātaḥ sahasā rājan na vidmo 'sya gatiṃ vibho || 108.12e\*1217:12 ||
 
-śrutvaitad roṣayuktas tu balaṃ bāṇo nirīkṣya tat | // 108.12ex1217-13 //
+śrutvaitad roṣayuktas tu balaṃ bāṇo nirīkṣya tat | 108.12e\*1217:13 ||
 
 tatas taiś cārapuruṣair bāṇasyāveditaṃ tadā  
 yathādṛṣṭam aśeṣeṇa kanyāyās tadvyatikramam // 108.13 //
@@ -23664,76 +23664,76 @@ asaṃpradānādyo 'smābhiḥ svayaṃgrāham adharṣayat // 108.16 //
 aho vīryamaho dhairyam aho dhārṣṭyaṃ ca durmateḥ  
 yaḥ puraṃ bhavanaṃ cedaṃ praviṣṭo naḥ subāliśaḥ //[^1427] 108.17 //
 
-evam uktvā punas tāṃs tu kiṃkarāṃś codayad bhṛśam || 108.17x1218-1 ||
+evam uktvā punas tāṃs tu kiṃkarāṃś codayad bhṛśam || 108.17\*1218:1 ||
 
-te tasyājñām atho gṛhya susaṃnaddhā viniryayuḥ | // 108.17x1218-2 //
+te tasyājñām atho gṛhya susaṃnaddhā viniryayuḥ | 108.17\*1218:2 ||
 
-yatrāniruddho hy abhavat tatrāgacchan mahābalāḥ | // 108.17x1218-3 //
+yatrāniruddho hy abhavat tatrāgacchan mahābalāḥ | 108.17\*1218:3 ||
 
 nānāśastrodyatakarā nānārūpadharās tu te  
 dānavāḥ samabhikruddhāḥ prādyumnivadhakāṅkṣiṇaḥ //[^1428] 108.18 //
 
-rudate tadbalaṃ dṛṣṭvā bāṣpeṇāvṛtalocanā | // 108.18x1219-1 //
+rudate tadbalaṃ dṛṣṭvā bāṣpeṇāvṛtalocanā | 108.18\*1219:1 ||
 
-prādyumnivadhabhītā sā bāṇaputrī yaśasvinī || 108.18x1219-2 ||
+prādyumnivadhabhītā sā bāṇaputrī yaśasvinī || 108.18\*1219:2 ||
 
-tatas tu rudatīṃ dṛṣṭvā tām uṣāṃ mṛgalocanām | // 108.18x1219-3 //
+tatas tu rudatīṃ dṛṣṭvā tām uṣāṃ mṛgalocanām | 108.18\*1219:3 ||
 
-hā hā kānteti vepantīm aniruddho 'bhyabhāṣata || 108.18x1219-4 ||
+hā hā kānteti vepantīm aniruddho 'bhyabhāṣata || 108.18\*1219:4 ||
 
-abhayaṃ te 'stu saśroṇi mā bhais tvaṃ hi mayi sthite | // 108.18x1219-5 //
+abhayaṃ te 'stu saśroṇi mā bhais tvaṃ hi mayi sthite | 108.18\*1219:5 ||
 
-saṃprāpto harṣakālas te na te 'sti bhayakāraṇam || 108.18x1219-6 ||
+saṃprāpto harṣakālas te na te 'sti bhayakāraṇam || 108.18\*1219:6 ||
 
-kṛtsno 'yaṃ yadi bāṇasya bhṛṭyavargo yaśasvini | // 108.18x1219-7 //
+kṛtsno 'yaṃ yadi bāṇasya bhṛṭyavargo yaśasvini | 108.18\*1219:7 ||
 
-āgaccheta na me cintā bhīru paśyādya vikramam || 108.18x1219-8 ||
+āgaccheta na me cintā bhīru paśyādya vikramam || 108.18\*1219:8 ||
 
-tasya sainyasya ninadaṃ śrutvābhyāgacchatas tataḥ | // 108.18x1219-9 //
+tasya sainyasya ninadaṃ śrutvābhyāgacchatas tataḥ | 108.18\*1219:9 ||
 
-sahasaivotthitaḥ śrīmān prādyumniḥ kim iti bruvan || 108.18x1219-10 ||
+sahasaivotthitaḥ śrīmān prādyumniḥ kim iti bruvan || 108.18\*1219:10 ||
 
-athāsyāpaśyata balaṃ nānāpraharaṇodyatam | // 108.18x1219-11 //
+athāsyāpaśyata balaṃ nānāpraharaṇodyatam | 108.18\*1219:11 ||
 
-sthitaṃ samantatas tatra parivārya gṛhaṃ mahat || 108.18x1219-12 ||
+sthitaṃ samantatas tatra parivārya gṛhaṃ mahat || 108.18\*1219:12 ||
 
-tato 'bhyagacchat tvarito yatra tad veṣṭitaṃ balam | // 108.18x1219-13 //
+tato 'bhyagacchat tvarito yatra tad veṣṭitaṃ balam | 108.18\*1219:13 ||
 
-kruddhaḥ svabalam āsthāya saṃdaśya daśanacchadam || 108.18x1219-14 ||
+kruddhaḥ svabalam āsthāya saṃdaśya daśanacchadam || 108.18\*1219:14 ||
 
-tato yuddham apoḍhānāṃ bāṇeyānāṃ niśamya tu | // 108.18x1219-15 //
+tato yuddham apoḍhānāṃ bāṇeyānāṃ niśamya tu | 108.18\*1219:15 ||
 
-sā citralekhā sasmāra nāradaṃ devadarśanam || 108.18x1219-16 ||
+sā citralekhā sasmāra nāradaṃ devadarśanam || 108.18\*1219:16 ||
 
-tato nimeṣamātreṇa saṃprāpto munipuṃgavaḥ | // 108.18x1219-17 //
+tato nimeṣamātreṇa saṃprāpto munipuṃgavaḥ | 108.18\*1219:17 ||
 
-smṛto 'tha citralekhāyāḥ puraṃ śoṇitasāhvayam || 108.18x1219-18 ||
+smṛto 'tha citralekhāyāḥ puraṃ śoṇitasāhvayam || 108.18\*1219:18 ||
 
-antarikṣe sthitas tatra so 'niruddham athābravīt | // 108.18x1219-19 //
+antarikṣe sthitas tatra so 'niruddham athābravīt | 108.18\*1219:19 ||
 
-mā bhayaṃ svasti te vīra prāpto 'smy abhimatas tava || 108.18x1219-20 ||
+mā bhayaṃ svasti te vīra prāpto 'smy abhimatas tava || 108.18\*1219:20 ||
 
-tataś ca nāradaṃ dṛṣṭvā so 'bhivādya mahābalaḥ | // 108.18x1219-21 //
+tataś ca nāradaṃ dṛṣṭvā so 'bhivādya mahābalaḥ | 108.18\*1219:21 ||
 
-prahṛṣṭaḥ sumanā bhūtvā yuddhārtham abhyavartata |[^1429] // 108.18x1219-22 //
+prahṛṣṭaḥ sumanā bhūtvā yuddhārtham abhyavartata |[^1429] 108.18\*1219:22 ||
 
-vadhyatāṃ vadhyatām eṣa gṛhyatāṃ gṛhyatām ayam | // 108.18x1220-1 //
+vadhyatāṃ vadhyatām eṣa gṛhyatāṃ gṛhyatām ayam | 108.18\*1220:1 ||
 
-hanyatāṃ hanyatāṃ kṣipram ity ūcur dānavās tada | // 108.18x1220-2 //
+hanyatāṃ hanyatāṃ kṣipram ity ūcur dānavās tada | 108.18\*1220:2 ||
 
 tatas teṣāṃ svanaṃ śrutvā sarveṣām eva garjatām  
 sahasaivotthitaḥ śūras totrārdita iva dvipaḥ //[^1430] 108.19 //
 
-niruddho 'pi tayā tatra bahuśo yuddhadurmadaḥ | // 108.19x1221-1 //
+niruddho 'pi tayā tatra bahuśo yuddhadurmadaḥ | 108.19\*1221:1 ||
 
-bhītayā bhīta evāsau dhāvati sma tathāsurān | // 108.19x1221-2 //
+bhītayā bhīta evāsau dhāvati sma tathāsurān | 108.19\*1221:2 ||
 
 tam āpatantaṃ dṛṣṭvaiva saṃdaṣṭauṣṭhaṃ mahābhujam  
 prāsādāc cāvarohantaṃ bhayārtā vipradudruvuḥ //[^1431] 108.20 //
 
-nadantaṃ siṃhavat tadā | // 108.20cx1222-1 //
+nadantaṃ siṃhavat tadā | 108.20c\*1222:1 ||
 
-tasya nādena vai rājan | // 108.20cx1222-2 //
+tasya nādena vai rājan | 108.20c\*1222:2 ||
 
 antaḥpuradvāragataṃ parighaṃ gṛhya cātulam  
 vadhāya teṣāṃ cikṣepa nānāyudhaviśāradaḥ // 108.21 //
@@ -23748,14 +23748,14 @@ nākṣubhyat sarvabhūtātmā nadan megha ivoṣṇage // 108.23 //
 āvidhya parighaṃ ghoraṃ teṣāṃ madhye vyavasthitaḥ  
 sūryo divicaranmadhye meghānām iva sarvataḥ //[^1433] 108.24 //
 
-daṇḍakāṣṭhājinadharo nārado hraṣṭacetanaḥ | // 108.24x1224-1 //
+daṇḍakāṣṭhājinadharo nārado hraṣṭacetanaḥ | 108.24\*1224:1 ||
 
-sādhu sādhv iti vai tatra so 'niruddham abhāṣata | // 108.24x1224-2 //
+sādhu sādhv iti vai tatra so 'niruddham abhāṣata | 108.24\*1224:2 ||
 
 te hanyamānā raudreṇa parigheṇāmitaujasā  
 prādravanta bhayāt sarve megho vāteritā yathā //[^1434] 108.25 //
 
-vidrāvya dānavān vīraḥ parigheṇāśuvikramaḥ | // 108.25x1225 //
+vidrāvya dānavān vīraḥ parigheṇāśuvikramaḥ | 108.25\*1225 ||
 
 aniruddho nadan hṛṣṭaḥ siṃhanādaṃ vyarocata  
 gharmānte toyado vyomni nadann iva mahāsvanaḥ // 108.26 //
@@ -23772,7 +23772,7 @@ na śarma lebhire daityā bhayaviklavalocanāḥ // 108.29 //
 mā bhaiṣṭa mā bhaiṣṭa iti rājñā te tena coditāḥ  
 trāsaṃ visṛjya caikasthā yudhyadhvaṃ dānavarṣabhāḥ //[^1435] 108.30 //
 
-tān uvāca punar bāṇo bhayavitrastalocanān | // 108.30x1226 //
+tān uvāca punar bāṇo bhayavitrastalocanān | 108.30\*1226 ||
 
 kim idaṃ lokavikhyātaṃ yaśa utsṛjya dūrataḥ  
 bhavanto yānti vaiklavyaṃ klībā iva vicetasaḥ // 108.31 //
@@ -23798,7 +23798,7 @@ athāntarikṣe vyanadan gharmānteṣv iva toyadāḥ // 108.37 //
 tatas tat sumahad yuddhaṃ sametam abhavat punaḥ  
 tiṣṭha tiṣṭheti ca tadā vāco 'śrūyanta sarvaśaḥ //[^1436] 108.38 //
 
-aniruddho raṇe vīraḥ sa ca tān abhyavartata | // 108.38x1227 //
+aniruddho raṇe vīraḥ sa ca tān abhyavartata | 108.38\*1227 ||
 
 tad āścaryaṃ samabhavad yad ekas taiḥ samāgataḥ  
 ayudhyata mahāvīryair dānavaiḥ saha saṃyuge // 108.39 //
@@ -23806,16 +23806,16 @@ ayudhyata mahāvīryair dānavaiḥ saha saṃyuge // 108.39 //
 teṣām eva ca jagrāha parighāṃs tomarān api  
 tair eva ca mahāyuddhe nijaghāna mahābalaḥ //[^1437] 108.40 //
 
-parigṛhya ca tān eva cāyudhair ahanad raṇe | // 108.40x1228 //
+parigṛhya ca tān eva cāyudhair ahanad raṇe | 108.40\*1228 ||
 
 punaḥ sa parighaṃ ghoraṃ pragṛhya raṇamūrdhani  
 sa daityasaṃghān samare nijaghāna mahābalān //[^1438] 108.41 //
 
-aṣṭau trīṇi sahasrāṇi kiṃkarāṇāṃ tarasvinām | // 108.41x1229-1 //
+aṣṭau trīṇi sahasrāṇi kiṃkarāṇāṃ tarasvinām | 108.41\*1229:1 ||
 
-jaghāna samare caikaḥ sākṣāt pautras tu śārṅgiṇaḥ | // 108.41x1229-2 //
+jaghāna samare caikaḥ sākṣāt pautras tu śārṅgiṇaḥ | 108.41\*1229:2 ||
 
-nanāda vividhaṃ nādaṃ rodasī ca sa kampayan | // 108.41x1229-3 //
+nanāda vividhaṃ nādaṃ rodasī ca sa kampayan | 108.41\*1229:3 ||
 
 nistriṃśaṃ carma cotsṛṣṭaṃ jagrāha raṇamūrdhani  
 sa tena vyacaran mārgān ekaḥ śatrunibarhaṇaḥ // 108.42 //
@@ -23832,7 +23832,7 @@ punar bhagnāḥ prādravanta yatra bāṇaḥ sthito raṇe // 108.45 //
 gajavājirathaughais te uhyamānāḥ samantataḥ  
 kṛtvā cārtasvaraṃ ghoraṃ diśo jagmur hataujasaḥ //[^1439] 108.46 //
 
-evaṃ bhayam abhūt teṣāṃ dānavānāṃ mahāraṇe | // 108.46x1230 //
+evaṃ bhayam abhūt teṣāṃ dānavānāṃ mahāraṇe | 108.46\*1230 ||
 
 ekaikasyopari tadā te 'nyonyaṃ bhayapīḍitāḥ  
 vamantaḥ śoṇitaṃ jagmur viṣādād vimukhā raṇe // 108.47 //
@@ -23840,14 +23840,14 @@ vamantaḥ śoṇitaṃ jagmur viṣādād vimukhā raṇe // 108.47 //
 na babhūva bhayaṃ tādṛg gānavānāṃ purā raṇe  
 yādṛśaṃ yudhyamānānām aniruddhena saṃyuge //[^1440] 108.48 //
 
-yudhyatām aniruddhena yathāvartata dāruṇam |[^1441] // 108.48cdx1231 //
+yudhyatām aniruddhena yathāvartata dāruṇam |[^1441] 108.48cd\*1231 ||
 
-tādṛśaṃ na bhayaṃ teṣām abhavad devasaṃyuge | // 108.48x1232 //
+tādṛśaṃ na bhayaṃ teṣām abhavad devasaṃyuge | 108.48\*1232 ||
 
 kecid vamanto rudhiram apatan vasudhātale  
 dānavā giriśṛṅgābhā gadāśūlāsipāṇayaḥ //[^1442] 108.49 //
 
-kecin mathitamastiṣkāḥ kecid bhinnagalāntarāḥ | // 108.49x1233 //
+kecin mathitamastiṣkāḥ kecid bhinnagalāntarāḥ | 108.49\*1233 ||
 
 te bāṇam utsṛjya raṇe jagmur bhayasamākulāḥ  
 viśālam ākāśatalaṃ dānavā nirjitās tadā // 108.50 //
@@ -23855,11 +23855,11 @@ viśālam ākāśatalaṃ dānavā nirjitās tadā // 108.50 //
 niḥsaṅgabhagnāṃ mahatīṃ dṛṣṭvā tāṃ vāhinīṃ tadā  
 bāṇaḥ krodhāt prajajvāla samiddho 'gnir ivādhvare //[^1443] 108.51 //
 
-antarikṣacaro bhūtvā sādhuvādī samantataḥ | // 108.51x1234-1 //
+antarikṣacaro bhūtvā sādhuvādī samantataḥ | 108.51\*1234:1 ||
 
-nārado nṛtyati prīto hy aniruddhasya saṃyuge || 108.51x1234-2 ||
+nārado nṛtyati prīto hy aniruddhasya saṃyuge || 108.51\*1234:2 ||
 
-etasminn antare caiva bāṇaḥ paramakopana | // 108.51x1234-3 //
+etasminn antare caiva bāṇaḥ paramakopana | 108.51\*1234:3 ||
 
 kumbhāṇḍasaṃgṛhītaṃ tu ratham āsthāya vīryavān  
 yayau yatrāniruddho vai so 'sim udyamya dāruṇam // 108.52 //
@@ -23878,18 +23878,18 @@ abravīt tiṣṭha tiṣṭheti krodhasaṃraktalocanaḥ // 108.55 //
 vacanaṃ tasya saṃśrutya prādyumnir aparājitaḥ  
 bāṇasya vadataḥ saṃkhye udaikṣata tato 'hasat //[^1445] 108.56 //
 
-uṣā ca pitaraṃ dṛṣṭvā bhayavihvalalocanā | // 108.56x1236-1 //
+uṣā ca pitaraṃ dṛṣṭvā bhayavihvalalocanā | 108.56\*1236:1 ||
 
-prāsādamadhye saṃlīnā bhartāraṃ samudaikṣata || 108.56x1236-2 ||
+prāsādamadhye saṃlīnā bhartāraṃ samudaikṣata || 108.56\*1236:2 ||
 
-kartavyamūḍhā saṃbhrāntā citralekhā varāpsarāḥ | // 108.56x1236-3 //
+kartavyamūḍhā saṃbhrāntā citralekhā varāpsarāḥ | 108.56\*1236:3 ||
 
-babhūva vimanā bhūtvā mṛtāsmīti vyacintayat | // 108.56x1236-4 //
+babhūva vimanā bhūtvā mṛtāsmīti vyacintayat | 108.56\*1236:4 ||
 
 kiṃkiṇīśatanirghoṣaṃ raktadhvajapatākinam  
 ṛkṣacarmāvanaddhāṅgaṃ daśanalvaṃ mahāratham //[^1446] 108.57 //
 
-āruhya syandanaṃ vīro babhau bāhusahasravān | // 108.57x1237 //
+āruhya syandanaṃ vīro babhau bāhusahasravān | 108.57\*1237 ||
 
 tasya vājisahasraṃ tu rathe yuktaṃ mahātmanā[^1447]  
 purā devāsure yuddhe hiraṇyakaśipor iva ||  
@@ -23899,7 +23899,7 @@ asicarmadharo vīraḥ svasthaḥ saṃgrāmalālasaḥ |
 narasiṃho yathā pūrvam ādidaityavadhodyataḥ |  
 āpatantaṃ dadarśātha khaḍgacarmadharaṃ tadā //[^1448] 108.58 //
 
-rāgiṇaṃ cihnitaṃ rājan priyānakhapadais tathā | // 108.59abx1239 //
+rāgiṇaṃ cihnitaṃ rājan priyānakhapadais tathā | 108.59ab\*1239 ||
 
 khaḍgacarmadharaṃ taṃ tu dṛṣṭvā bāṇaḥ padātinam  
 praharṣam atulaṃ lebhe prādyumnivadhakāṅkṣayā // 108.59 //
@@ -23907,23 +23907,23 @@ praharṣam atulaṃ lebhe prādyumnivadhakāṅkṣayā // 108.59 //
 tanutreṇa vihīnaś ca khaḍgapāṇiś ca yādavaḥ  
 ajeyaś ceti matvā taṃ yuddhāyābhimukhe sthitam //[^1449] 108.60 //
 
-aniruddhaṃ raṇe bāṇo jitakāśī mahābalaḥ | // 108.60x1240-1 //
+aniruddhaṃ raṇe bāṇo jitakāśī mahābalaḥ | 108.60\*1240:1 ||
 
-vācaṃ covāca saṃkruddho gṛhyatāṃ hanyatām iti || 108.60x1240-2 ||
+vācaṃ covāca saṃkruddho gṛhyatāṃ hanyatām iti || 108.60\*1240:2 ||
 
-vācaṃ ca bruvatas tasya śrutvā prādyumnir āhave | // 108.60x1240-3 //
+vācaṃ ca bruvatas tasya śrutvā prādyumnir āhave | 108.60\*1240:3 ||
 
-bāṇasya bruvataḥ krodhād dhasamāno 'bhyudaikṣata || 108.60x1240-4 ||
+bāṇasya bruvataḥ krodhād dhasamāno 'bhyudaikṣata || 108.60\*1240:4 ||
 
-uṣā bhayaparitrastā rudatī tatra bhāminī | // 108.60x1240-5 //
+uṣā bhayaparitrastā rudatī tatra bhāminī | 108.60\*1240:5 ||
 
-aniruddhaḥ prahasyātha samāśvāsya ca tāṃ sthitām || 108.60x1240-6 ||
+aniruddhaḥ prahasyātha samāśvāsya ca tāṃ sthitām || 108.60\*1240:6 ||
 
-atha bāṇaḥ śaraughāṇi kṣudrakāṇāṃ samantataḥ | // 108.60x1240-7 //
+atha bāṇaḥ śaraughāṇi kṣudrakāṇāṃ samantataḥ | 108.60\*1240:7 ||
 
-cikṣepa samare kruddho hy aniruddhavadhepsayā || 108.60x1240-8 ||
+cikṣepa samare kruddho hy aniruddhavadhepsayā || 108.60\*1240:8 ||
 
-aniruddhas tu ciccheda kāṅkṣaṃs tasya parājayam | // 108.60x1240-9 //
+aniruddhas tu ciccheda kāṅkṣaṃs tasya parājayam | 108.60\*1240:9 ||
 
 vavarṣa śarajālāni kṣudrakāṇāṃ samantataḥ  
 bāṇo'niruddhaśirasi kāṅkṣaṃs tasya raṇe vadham // 108.61 //
@@ -23937,11 +23937,11 @@ siṃhaḥ pramukhato dṛṣṭvā gajam ekaṃ yathā vane // 108.63 //
 tato bāṇasahasraughair marmabhedibhir āśugaiḥ  
 vivyādha niśitais tīkṣṇaiḥ prādyumnim aparājitam //[^1450] 108.64 //
 
-tato vivyādha niśitair bāṇaiḥ prādyumnim āsthitaḥ |[^1451] // 108.64cdx1241 //
+tato vivyādha niśitair bāṇaiḥ prādyumnim āsthitaḥ |[^1451] 108.64cd\*1241 ||
 
-samāhatas tato bāṇaiḥ khaḍgacarmadharo nṛpa |[^1452] // 108.64x1242 //
+samāhatas tato bāṇaiḥ khaḍgacarmadharo nṛpa |[^1452] 108.64\*1242 ||
 
-tam āpatantaṃ niśitair abhyaghnan sāyakais tadā | // 108.64x1243 //
+tam āpatantaṃ niśitair abhyaghnan sāyakais tadā | 108.64\*1243 ||
 
 so 'tividdho mahābāhur bāṇaiḥ saṃnataparvabhiḥ  
 krodhenābhiprajajvāla cikīrṣuḥ karma duṣkaram // 108.65 //
@@ -23980,11 +23980,11 @@ sā bhittvā tasya dehaṃ tu jagāma vasudhātalam // 108.74 //
 
 vaiśaṃpāyanaḥ
 
-tato mūrchāṃ samāpede baliputraḥ pratāpavān | // 108.74x1246-1 //
+tato mūrchāṃ samāpede baliputraḥ pratāpavān | 108.74\*1246:1 ||
 
-rudhirāplutagātras tu svaśakyā pīḍito bhṛśam |[^1455] // 108.74x1246-2 //
+rudhirāplutagātras tu svaśakyā pīḍito bhṛśam |[^1455] 108.74\*1246:2 ||
 
-sa gāḍhaviddho vyathito dhvajayaṣṭiṃ samāśritaḥ | // 108.74x1247 //
+sa gāḍhaviddho vyathito dhvajayaṣṭiṃ samāśritaḥ | 108.74\*1247 ||
 
 tato mūrchābhibhūtaṃ taṃ kumbhāṇḍo vākyam abravīt  
 upekṣase dānavendra kim evaṃ śatrum udyatam // 108.75 //
@@ -23995,7 +23995,7 @@ māyām āśritya yudhyasva nāyaṃ vadhyo 'nyathā bhavet // 108.76 //
 ātmānaṃ māṃ ca rakṣasva pramādāt kim upekṣase  
 vadhyatām ayam adyaiva na naḥ sarvān vināśayet //[^1456] 108.77 //
 
-anyāṃś ca śataśo hatvā uṣāṃ nītvā vrajiṣyati | // 108.77x1248 //
+anyāṃś ca śataśo hatvā uṣāṃ nītvā vrajiṣyati | 108.77\*1248 ||
 
 kumbhāṇḍavacanair evaṃ dānavendraḥ pracoditaḥ  
 vācaṃ rūkṣām abhikruddhaḥ provāca vadatāṃ varaḥ // 108.78 //
@@ -24015,7 +24015,7 @@ mumoca viśikhāṃs tīkṣṇāṃś channo māyādharo balī // 108.82 //
 prādyumnir viśikhair baddhaḥ sarpabhūtaiḥ samantataḥ  
 veṣṭito bahudhā tasya dehaḥ pannagarāśibhiḥ //[^1457] 108.83 //
 
-dehaḥ saṃveṣṭitas tasya bahudhā śararāśibhiḥ | // 108.83x1249 //
+dehaḥ saṃveṣṭitas tasya bahudhā śararāśibhiḥ | 108.83\*1249 ||
 
 sa tu veṣṭitasarvāṅgo baddhaḥ prādyumnir āhave  
 niṣprayatnaḥ sthitaḥ svastho maināka iva parvataḥ // 108.84 //
@@ -24041,17 +24041,17 @@ kena vāyam ihānītaḥ śakratulyaparākramaḥ //[^1458] 108.90 //
 mayāyaṃ bahuśo yuddhe dṛṣṭo rājan mahāraṇe  
 krīḍann iva ca yuddheṣu dṛśyate devasūnuvat //[^1459] 108.91 //
 
-kulaśīlatapovīryaiḥ sarvair eva samanvitaḥ | // 108.91x1250-1 //
+kulaśīlatapovīryaiḥ sarvair eva samanvitaḥ | 108.91\*1250:1 ||
 
-sarvayuddhe 'py asaṃhāryo bhaved vīryādhikas tava | // 108.91x1250-2 //
+sarvayuddhe 'py asaṃhāryo bhaved vīryādhikas tava | 108.91\*1250:2 ||
 
 balavān sattvasaṃpannaḥ sarvaśāstraviśāradaḥ  
 nāyaṃ vadhakṛtaṃ doṣam arhate daityasattama  
 vijñāya ca vadhaṃ vāsya pūjāṃ vāpi kariṣyasi //[^1460] 108.92 //
 
-gāndharveṇa vivāhena kanyeyaṃ tava saṃgatā | // 108.92x1251-1 //
+gāndharveṇa vivāhena kanyeyaṃ tava saṃgatā | 108.92\*1251:1 ||
 
-adeyā hy apratigrāhyā ataś cintya vadhaṃ kuru | // 108.92x1251-2 //
+adeyā hy apratigrāhyā ataś cintya vadhaṃ kuru | 108.92\*1251:2 ||
 
 vadhe hy asya mahān doṣo rakṣaṇe sumahān guṇaḥ  
 ayaṃ hi puruṣotkarṣaḥ sarvathā mānam arhati // 108.93 //
@@ -24061,11 +24061,11 @@ kulaśauṇḍīryavīryaiś ca sattvena ca samanvitaḥ |
 paśya rājan yaśovīryair anvitaṃ puruṣottamam  
 na no gaṇayate sarvān vadhaṃ prāpto 'py ayaṃ balī //[^1462] 108.94 //
 
-yadi māyāprabhāvena nātra baddho bhaved ayam | // 108.94x1253-1 //
+yadi māyāprabhāvena nātra baddho bhaved ayam | 108.94\*1253:1 ||
 
-sarvāsuragaṇān saṃkhye yodhayen nātra saṃśayaḥ || 108.94x1253-2 ||
+sarvāsuragaṇān saṃkhye yodhayen nātra saṃśayaḥ || 108.94\*1253:2 ||
 
-sarvayuddheṣu mārgajño bhaved vīryādhikas tava | // 108.94x1253-3 //
+sarvayuddheṣu mārgajño bhaved vīryādhikas tava | 108.94\*1253:3 ||
 
 śoṇitaughaplutair gātrair nāgabhogaiś ca veṣṭitaḥ  
 triśikhāṃ bhrukuṭīṃ kṛtvā na cintayati naḥ sthitān // 108.95 //
@@ -24076,25 +24076,25 @@ na cintayati rājaṃs tvāṃ vīryavān ko 'py asau yuvā // 108.96 //
 sahasrabāhoḥ samare dvibāhuḥ samavasthitaḥ  
 rucitaṃ yadi te rājañ jñeyo vīryabalānvitaḥ //[^1463] 108.97 //
 
-kanyā ceyaṃ na cānyasya niryātyānena saṃgatā || 108.97x1254-1 ||
+kanyā ceyaṃ na cānyasya niryātyānena saṃgatā || 108.97\*1254:1 ||
 
-yadi ceṣṭatamaḥ kaścid ayaṃ vaṃśe mahātmanaḥ | // 108.97x1254-2 //
+yadi ceṣṭatamaḥ kaścid ayaṃ vaṃśe mahātmanaḥ | 108.97\*1254:2 ||
 
-tataḥ pūjām ayaṃ vīraḥ prāpsyaty evāsurottamaḥ || 108.97x1254-3 ||
+tataḥ pūjām ayaṃ vīraḥ prāpsyaty evāsurottamaḥ || 108.97\*1254:3 ||
 
-rakṣyatām iti coktvaiva tathāstv iti ca tasthivān |[^1464] // 108.97x1254-4 //
+rakṣyatām iti coktvaiva tathāstv iti ca tasthivān |[^1464] 108.97\*1254:4 ||
 
-bāḍham ity abravīd bāṇo hantuṃ vyavasitaḥ kila | // 108.97x1255-1 //
+bāḍham ity abravīd bāṇo hantuṃ vyavasitaḥ kila | 108.97\*1255:1 ||
 
-uṣāṃ babandha nigaḍair dṛḍhaiḥ pāśaiś ca saṃyataiḥ || 108.97x1255-2 ||
+uṣāṃ babandha nigaḍair dṛḍhaiḥ pāśaiś ca saṃyataiḥ || 108.97\*1255:2 ||
 
-vyādideśa tato bāṇo rakṣiṇaḥ kiṃkarān bahūn | // 108.97x1255-3 //
+vyādideśa tato bāṇo rakṣiṇaḥ kiṃkarān bahūn | 108.97\*1255:3 ||
 
-rakṣyatām eṣa duṣṭātmā sā ca rakṣyā kulādhamā || 108.97x1255-4 ||
+rakṣyatām eṣa duṣṭātmā sā ca rakṣyā kulādhamā || 108.97\*1255:4 ||
 
-iti sarvān samādiśya bāṇo madabalānvitaḥ | // 108.97x1255-5 //
+iti sarvān samādiśya bāṇo madabalānvitaḥ | 108.97\*1255:5 ||
 
-kumbhāṇḍena yayau sārdhaṃ svam eva bhavanaṃ balī | // 108.97x1255-6 //
+kumbhāṇḍena yayau sārdhaṃ svam eva bhavanaṃ balī | 108.97\*1255:6 ||
 
 kumbhāṇḍasya vacaḥ śrutvā śuddhānte pannagair bhṛśam[^1465]  
 evam ukte tu vacane kumbhāṇḍena mahātmanā |[^1466]  
@@ -24102,41 +24102,41 @@ tathety āha ca kumbhāṇḍaṃ bāṇaḥ śatruniṣūdanaḥ ||
 saṃrakṣiṇas tato dattvā aniruddhasya dhīmataḥ |  
 aniruddhaṃ yodhayitvā bāṇaḥ svagṛham āviśat //[^1467] 108.98 //
 
-yayau svam eva bhavanaṃ baleḥ putro mahāsuraḥ |[^1468] // 108.98cdx1258 //
+yayau svam eva bhavanaṃ baleḥ putro mahāsuraḥ |[^1468] 108.98cd\*1258 ||
 
-saṃyataṃ māyayā dṛṣṭvā aniruddhaṃ mahābalam | // 108.98x1259-1 //
+saṃyataṃ māyayā dṛṣṭvā aniruddhaṃ mahābalam | 108.98\*1259:1 ||
 
-ṛṣīṇāṃ nāradaḥ śreṣṭho 'brajad dvāravatīṃ prati || 108.98x1259-2 ||
+ṛṣīṇāṃ nāradaḥ śreṣṭho 'brajad dvāravatīṃ prati || 108.98\*1259:2 ||
 
-tato hy ākāśamārgeṇa munir dvāravatīṃ gataḥ || 108.98x1259-3 ||
+tato hy ākāśamārgeṇa munir dvāravatīṃ gataḥ || 108.98\*1259:3 ||
 
-gate ṛṣīṇāṃ pravare so 'niruddho vyacintayat | // 108.98x1259-4 //
+gate ṛṣīṇāṃ pravare so 'niruddho vyacintayat | 108.98\*1259:4 ||
 
-naṣṭo 'yaṃ dānavaḥ krūro yuddhaṃ prāpya na saṃśayaḥ || 108.98x1259-5 ||
+naṣṭo 'yaṃ dānavaḥ krūro yuddhaṃ prāpya na saṃśayaḥ || 108.98\*1259:5 ||
 
-sa gatvā nāradas tatra śaṅkhacakragadādharam | // 108.98x1259-6 //
+sa gatvā nāradas tatra śaṅkhacakragadādharam | 108.98\*1259:6 ||
 
-jñāpayiṣyati tattvena imam arthaṃ yathaiva tat || 108.98x1259-7 ||
+jñāpayiṣyati tattvena imam arthaṃ yathaiva tat || 108.98\*1259:7 ||
 
-nāgair viveṣṭitaṃ dṛṣṭvā uṣā prādyumnim āturā | // 108.98x1259-8 //
+nāgair viveṣṭitaṃ dṛṣṭvā uṣā prādyumnim āturā | 108.98\*1259:8 ||
 
-ruroda bāṣparaktākṣī tām āha rudatīṃ punaḥ || 108.98x1259-9 ||
+ruroda bāṣparaktākṣī tām āha rudatīṃ punaḥ || 108.98\*1259:9 ||
 
-kim idaṃ rudyeta bhīru mā bhais tvaṃ śubhalocane | // 108.98x1259-10 //
+kim idaṃ rudyeta bhīru mā bhais tvaṃ śubhalocane | 108.98\*1259:10 ||
 
-paśya suśroṇi saṃprāptaṃ matkṛte madhusūdanam || 108.98x1259-11 ||
+paśya suśroṇi saṃprāptaṃ matkṛte madhusūdanam || 108.98\*1259:11 ||
 
-yasya śaṅkhadhvaniṃ śrutvā bāhuśabdaṃ balasya ca | // 108.98x1259-12 //
+yasya śaṅkhadhvaniṃ śrutvā bāhuśabdaṃ balasya ca | 108.98\*1259:12 ||
 
-dānavā nāśam eṣyanti garbhāś cāsurayoṣitām || 108.98x1259-13 ||
+dānavā nāśam eṣyanti garbhāś cāsurayoṣitām || 108.98\*1259:13 ||
 
 vaiśaṃpāyana uvāca
 
-evam uktā niruddhena uṣā viśrambham āgatā | // 108.98x1259-14 //
+evam uktā niruddhena uṣā viśrambham āgatā | 108.98\*1259:14 ||
 
-nṛśaṃsaṃ cāpi pitaraṃ śocate sā sumadhyamā |[^1469] // 108.98x1259-15 //
+nṛśaṃsaṃ cāpi pitaraṃ śocate sā sumadhyamā |[^1469] 108.98\*1259:15 ||
 
-baddhaṃ nivedayām āsa prādyumniṃ garuḍadhvaje | // 108x1259.3x1259A //
+baddhaṃ nivedayām āsa prādyumniṃ garuḍadhvaje | 108\*1259.3\*1259A ||
 
 [^1470][^1471]
 
@@ -24247,11 +24247,11 @@ sānubandhasya tasyāhaṃ hariṣye jīvitaṃ raṇe // 109.31 //
 ity evam ukte kṛṣṇena sātyakir vākyam abravīt  
 carāḥ kṛṣṇa prayujyantām aniruddhasya mārgaṇe //[^1476] 109.32 //
 
-saparvatavanoddeśāṃ mārgantu vasudhām imām |[^1477] // 109.32x1264 //
+saparvatavanoddeśāṃ mārgantu vasudhām imām |[^1477] 109.32\*1264 ||
 
-atraiva prāyaśas tatra yadi syāt kenacid dhṛtaḥ | // 109.32x1265-1 //
+atraiva prāyaśas tatra yadi syāt kenacid dhṛtaḥ | 109.32\*1265:1 ||
 
-jñāte pratikariṣyāmi yat tu prāptam anantaram | // 109.32x1265-2 //
+jñāte pratikariṣyāmi yat tu prāptam anantaram | 109.32\*1265:2 ||
 
 āhukaṃ prāha kṛṣṇas tu smitaṃ kṛtvā vacas tadā  
 ābhyantarāś ca bāhyāś ca vyādiśyantāṃ carā nṛpa // 109.33 //
@@ -24260,14 +24260,14 @@ jñāte pratikariṣyāmi yat tu prāptam anantaram | // 109.32x1265-2 //
 
 vaiśaṃpāyana uvāca
 
-keśavasya vacaḥ śrutvā āhukas tvarito 'bravīt | // 109.33x1266-1 //
+keśavasya vacaḥ śrutvā āhukas tvarito 'bravīt | 109.33\*1266:1 ||
 
-anveṣaṇe 'niruddhasya carān vyādiṣṭavāṃs tadā | // 109.33x1266-2 //
+anveṣaṇe 'niruddhasya carān vyādiṣṭavāṃs tadā | 109.33\*1266:2 ||
 
 tataś carās tu vyādiṣṭāḥ pārthivena yaśasvinā  
 abhyantaraṃ ca mārgadhvaṃ bāhyataś ca samantataḥ //[^1479] 109.34 //
 
-hayā rathāś ca vyādiṣṭāḥ pārthivena mahātmanā | // 109.34x1267 //
+hayā rathāś ca vyādiṣṭāḥ pārthivena mahātmanā | 109.34\*1267 ||
 
 veṇumantaṃ latāveṣṭaṃ tathā raivatakaṃ girim  
 ṛkṣavantaṃ giriṃ caiva mārgadhvaṃ tvaritā hayaiḥ // 109.35 //
@@ -24288,9 +24288,9 @@ asilomā pulomā ca nisundanarakau hatau
 saubhaḥ sālvaś ca nihatau maindo dvivida eva ca  
 hayagrīvaś ca sumahān sānubandhas tvayā hataḥ //[^1480] 109.40 //
 
-kaṃsaś ca nihataḥ kṛṣṇa narakaś ca nipātitaḥ | // 109.40x1268-1 //
+kaṃsaś ca nihataḥ kṛṣṇa narakaś ca nipātitaḥ | 109.40\*1268:1 ||
 
-anye ca bahavas tatra sainyāḥ śatasahasraśaḥ | // 109.40x1268-2 //
+anye ca bahavas tatra sainyāḥ śatasahasraśaḥ | 109.40\*1268:2 ||
 
 tādṛśe vigrahe vṛtte devahetoḥ sudāruṇe  
 sarvāṇy etāni karmāṇi niḥśeṣāṇi raṇe raṇe  
@@ -24323,15 +24323,15 @@ kathaṃ pāpaṃ kariṣyanti vijñāyaivaṃvidhaṃ hi mām // 109.49 //
 akṣudrāḥ satyavantaś ca nityaṃ bhaktānuyāyinaḥ  
 na teṣu pāpaṃ vijñeyaṃ bāliśa tvaṃ prabhāṣase //[^1481] 109.50 //
 
-kadācid iha puṃścalyā aniruddho hṛto bhavet | // 109.50x1269-1 //
+kadācid iha puṃścalyā aniruddho hṛto bhavet | 109.50\*1269:1 ||
 
-deveṣu samahendreṣu naitatkarma vidhīyate || 109.50x1269-2 ||
+deveṣu samahendreṣu naitatkarma vidhīyate || 109.50\*1269:2 ||
 
 vaiśaṃpāyana uvāca
 
-evaṃ cintayamānasya kṛṣṇasyādbhutakarmaṇaḥ |[^1482] // 109.50x1269-3 //
+evaṃ cintayamānasya kṛṣṇasyādbhutakarmaṇaḥ |[^1482] 109.50\*1269:3 ||
 
-na vaktavyam idaṃ pāpaṃ tvadvidhena yadūttama | // 109.50x1270 //
+na vaktavyam idaṃ pāpaṃ tvadvidhena yadūttama | 109.50\*1270 ||
 
 kṛṣṇasya vacanaṃ śrutvā tadākrūro 'bravīd vacaḥ  
 madhuraṃ ślakṣṇayā vācā arthavākyaviśāradaḥ // 109.51 //
@@ -24342,7 +24342,7 @@ asmākaṃ cāpi yat kāryaṃ tac ca kāryaṃ śacīpateḥ // 109.52 //
 saṃrakṣyāś ca vayaṃ devair asmābhiś cāpi devatāḥ  
 devatārthe vayaṃ cāpi mānuṣatvam upāgatāḥ //[^1483] 109.53 //
 
-viṣṇur madhunihā vīro devadevaḥ sanātanaḥ | // 109.53x1271 //
+viṣṇur madhunihā vīro devadevaḥ sanātanaḥ | 109.53\*1271 ||
 
 evam akrūravacanaiś coditaḥ puruṣottamaḥ  
 snigdhagambhīrayā vācā punaḥ kṛṣṇo 'bhyabhāṣata // 109.54 //
@@ -24366,11 +24366,11 @@ te carāḥ sarvataḥ sarve sabhādvāram upāgatāḥ
 udyānāni śilāḥ śailā guhā nadyaḥ sarāṃsi ca  
 ekaikaṃ śataśo rājan mārgitaṃ na ca dṛśyeta //[^1485] 109.59 //
 
-anye kṛṣṇaṃ carā rājann upāgamya tadābruvan | // 109.59x1273-1 //
+anye kṛṣṇaṃ carā rājann upāgamya tadābruvan | 109.59\*1273:1 ||
 
-sarve no viditā deśāḥ prādyumnir na ca dṛśyate |[^1486] // 109.59x1273-2 //
+sarve no viditā deśāḥ prādyumnir na ca dṛśyate |[^1486] 109.59\*1273:2 ||
 
-te 'pi śāntimanaskā hi gamayeyuḥ kathaṃ ca naḥ | // 109.59x1274 //
+te 'pi śāntimanaskā hi gamayeyuḥ kathaṃ ca naḥ | 109.59\*1274 ||
 
 yad anyat saṃvidhātavyaṃ vidhānaṃ yadunandana  
 tadājñāpaya naḥ kṣipram aniruddhasya mārgaṇe // 109.60 //
@@ -24381,43 +24381,43 @@ anyonyam abhyabhāṣanta kim ataḥ kāryam uttaram // 109.61 //
 saṃdaṣṭauṣṭhapuṭāḥ kecit kecid bāṣpāvilekṣaṇāḥ  
 kecic cācintañ śūrā āsthāya bhrukuṭiṃ narāḥ //[^1487][^1488] 109.62 //
 
-evaṃ cintayatāṃ teṣāṃ bahvartham abhibhāṣatām |[^1489] // 109.62x1275 //
+evaṃ cintayatāṃ teṣāṃ bahvartham abhibhāṣatām |[^1489] 109.62\*1275 ||
 
-aniruddhaḥ kutaś ceti saṃbhramaḥ sumahān abhūt |[^1490] // 109.62x1276 //
+aniruddhaḥ kutaś ceti saṃbhramaḥ sumahān abhūt |[^1490] 109.62\*1276 ||
 
-anyonyam abhivīkṣante yādavā jātamanyavaḥ | // 109.62x1277-1 //
+anyonyam abhivīkṣante yādavā jātamanyavaḥ | 109.62\*1277:1 ||
 
-tāṃ niśāṃ vimanaskās te gamayeyuḥ kathaṃcana || 109.62x1277-2 ||
+tāṃ niśāṃ vimanaskās te gamayeyuḥ kathaṃcana || 109.62\*1277:2 ||
 
-aniruddho hṛtaś ceti punaḥ punar ariṃdama | // 109.62x1277-3 //
+aniruddho hṛtaś ceti punaḥ punar ariṃdama | 109.62\*1277:3 ||
 
-evaṃ ca bruvatāṃ teṣāṃ prabhātā rajanī tadā | // 109.62x1277-4 //
+evaṃ ca bruvatāṃ teṣāṃ prabhātā rajanī tadā | 109.62\*1277:4 ||
 
 tatas tūryaninādaiś ca śaṅkhānāṃ ca mahāsvanaiḥ  
 prabodhanaṃ mahābāhoḥ kṛṣṇasyākriyatālaye //[^1491] 109.63 //
 
-kṛṣṇo 'pi devadeveśaḥ kartavye mūḍhavat sthitaḥ || 109.63x1278-1 ||
+kṛṣṇo 'pi devadeveśaḥ kartavye mūḍhavat sthitaḥ || 109.63\*1278:1 ||
 
-kiṃ mayā kāryam ity eva kuto nu bhayam āgatam | // 109.63x1278-2 //
+kiṃ mayā kāryam ity eva kuto nu bhayam āgatam | 109.63\*1278:2 ||
 
-sarvathā yatnam āsthāya yatiṣye kāryam uttaram || 109.63x1278-3 ||
+sarvathā yatnam āsthāya yatiṣye kāryam uttaram || 109.63\*1278:3 ||
 
-diśām antaṃ gamiṣyāmi sāgaraṃ varuṇālayam | // 109.63x1278-4 //
+diśām antaṃ gamiṣyāmi sāgaraṃ varuṇālayam | 109.63\*1278:4 ||
 
-yatrāsau sthitavān pautro gamiṣyāmy aham adya vai || 109.63x1278-5 ||
+yatrāsau sthitavān pautro gamiṣyāmy aham adya vai || 109.63\*1278:5 ||
 
-prathamaṃ kāṃ diśaṃ yāsye kena syāc chrūyate 'khilam | // 109.63x1278-6 //
+prathamaṃ kāṃ diśaṃ yāsye kena syāc chrūyate 'khilam | 109.63\*1278:6 ||
 
-yadi kaścid vijānīyāt tadā tu sukṛtaṃ bhavet |[^1492] // 109.63x1278-7 //
+yadi kaścid vijānīyāt tadā tu sukṛtaṃ bhavet |[^1492] 109.63\*1278:7 ||
 
 tataḥ prabhāte vimale prādurbhūte divākare  
 praviveśa sabhām eko nāradaḥ prahasann iva //[^1493] 109.64 //
 
-dṛṣṭvā tu yādavān sarvān kṛṣṇena saha saṃgatān |[^1494] // 109.64x1279 //
+dṛṣṭvā tu yādavān sarvān kṛṣṇena saha saṃgatān |[^1494] 109.64\*1279 ||
 
-tataḥ sa jayaśabdena mādhavaṃ pratyapūjayat | // 109.64x1280-1 //
+tataḥ sa jayaśabdena mādhavaṃ pratyapūjayat | 109.64\*1280:1 ||
 
-ugrasenādayaste ca tam ṛṣiṃ pratyapūjayan | // 109.64x1280-2 //
+ugrasenādayaste ca tam ṛṣiṃ pratyapūjayan | 109.64\*1280:2 ||
 
 athābhyutthāya vimanāḥ kṛṣṇaḥ samitidurjayaḥ  
 madhuparkaṃ ca gāṃ caiva nāradāya dadau prabhuḥ // 109.65 //
@@ -24428,7 +24428,7 @@ sa viṣṭare sthitaḥ śubhre spardhyāstaraṇasaṃvṛte
 kim evaṃ cintayāviṣṭā niḥsaṅgaṃ tamasāvṛtāḥ  
 utsāhanāśāt sarve vai klībā iva vicetasaḥ //[^1495] 109.67 //
 
-atīte divase vīre yādavā adbhutaṃ mahat | // 109.67x1281 //
+atīte divase vīre yādavā adbhutaṃ mahat | 109.67\*1281 ||
 
 evam ukte tu vacane nāradena mahātmanā  
 vāsudevo 'bravīd vākyaṃ śrūyatāṃ bhagavann idam // 109.68 //
@@ -24436,9 +24436,9 @@ vāsudevo 'bravīd vākyaṃ śrūyatāṃ bhagavann idam // 109.68 //
 aniruddho hṛto brahman kenāpi niśi suvrata  
 tasyārthe sarva evāsma cintayāviṣṭacetasaḥ //[^1496] 109.69 //
 
-eṣa te yadi vṛttāntaḥ śruto dṛṣṭo 'pi vā mune || 109.69x1282-1 ||
+eṣa te yadi vṛttāntaḥ śruto dṛṣṭo 'pi vā mune || 109.69\*1282:1 ||
 
-bhagavan kathyatāṃ sādhu priyam etan mamānagha | // 109.69x1282-2 //
+bhagavan kathyatāṃ sādhu priyam etan mamānagha | 109.69\*1282:2 ||
 
 ity evam ukte vacane keśavena mahātmanā  
 prahasya nāradaḥ prāha śrūyatāṃ madhusūdana // 109.70 //
@@ -24452,44 +24452,44 @@ tasyārthe citralekhā vai jahārāśu tam apsarāḥ // 109.72 //
 ubhayor api tatrāsīn mahad yuddhaṃ sudāruṇam  
 prādyumnibāṇayoḥ saṃkhye balivāsavayor iva //[^1497] 109.73 //
 
-asmābhiś cāpi tad yuddhaṃ dṛṣṭaṃ sumahad adbhutam | // 109.73x1283 //
+asmābhiś cāpi tad yuddhaṃ dṛṣṭaṃ sumahad adbhutam | 109.73\*1283 ||
 
 aniruddho bhayāt tena saṃyugeṣv anivartinā  
 baṇena māyām āsthāya baddho nāgair mahābalaḥ //[^1498] 109.74 //
 
-hatvā dānavasaṃghāṃś ca koṭiśaḥ śataśas tathā | // 109.74x1284-1 //
+hatvā dānavasaṃghāṃś ca koṭiśaḥ śataśas tathā | 109.74\*1284:1 ||
 
-dṛṣṭam etan mayā viṣṇo prādyumner yuddham īdṛśam |[^1499] // 109.74x1284-2 //
+dṛṣṭam etan mayā viṣṇo prādyumner yuddham īdṛśam |[^1499] 109.74\*1284:2 ||
 
-vyādiṣṭas tu vadhas tasya bāṇena garuḍadhvaja | // 109.74x1285-1 //
+vyādiṣṭas tu vadhas tasya bāṇena garuḍadhvaja | 109.74\*1285:1 ||
 
-taṃ nivāritavān mantrī kumbhāṇḍo nāma tasya ha |[^1500] // 109.74x1285-2 //
+taṃ nivāritavān mantrī kumbhāṇḍo nāma tasya ha |[^1500] 109.74\*1285:2 ||
 
-kumārasyāniruddhasya tenāśaktena saṃyuge | // 109.74x1286-1 //
+kumārasyāniruddhasya tenāśaktena saṃyuge | 109.74\*1286:1 ||
 
-bāṇena māyām āsthāya sarpair niyamanaṃ kṛtam | // 109.74x1286-2 //
+bāṇena māyām āsthāya sarpair niyamanaṃ kṛtam | 109.74\*1286:2 ||
 
 uttiṣṭhatu bhavāñ śīghraṃ yaśase vijayāya ca  
 nāyaṃ saṃrakṣituṃ kālaḥ prāṇāṃs tāta jayaiṣiṇām //[^1501] 109.75 //
 
-prāṇaiḥ kiṃcid gatair vīro dhairyam ālambya tiṣṭhati | // 109.75x1287 //
+prāṇaiḥ kiṃcid gatair vīro dhairyam ālambya tiṣṭhati | 109.75\*1287 ||
 
 ity evam ukte vacane vāsudevaḥ pratāpavān  
 prāyātrikān vai saṃbhārān ājñāpayata vīryavān //[^1502] 109.76 //
 
-puṇyāhaghoṣaś ca tadā śuśruve brāhmaṇeritaḥ | // 109.76x1288 //
+puṇyāhaghoṣaś ca tadā śuśruve brāhmaṇeritaḥ | 109.76\*1288 ||
 
 tataś candanacūrṇaiś ca lājaiś cāpi samantataḥ  
 niryayau sa mahābāhuḥ kīryamāṇo janārdanaḥ //[^1503] 109.77 //
 
-gantum aichaj jagannātho bāṇaṃ hantuṃ mahāsuram | // 109.77x1289 //
+gantum aichaj jagannātho bāṇaṃ hantuṃ mahāsuram | 109.77\*1289 ||
 
 nārada uvāca
 
 smaraṇaṃ vainateyasya kṛṣṇa tvaṃ kartum arhasi  
 na hy anyena tam adhvānaṃ gantuṃ śakyaṃ mahābhuja //[^1504] 109.78 //
 
-śrūyatāṃ ca tad adhvānaṃ gantavyam atidurjayam | // 109.78x1290 //
+śrūyatāṃ ca tad adhvānaṃ gantavyam atidurjayam | 109.78\*1290 ||
 
 ekādaśa sahasrāṇi yojanānāṃ janārdana  
 taditaḥ śoṇitapuraṃ prādyumnir yatra sāṃpratam // 109.79 //
@@ -24525,7 +24525,7 @@ gamanāya matiṃ cakre vāsudevaḥ pratāpavān // 109.87 //
 āsthito garuḍaṃ devas tasya cānu halāyudhaḥ  
 pṛṣṭhato 'nu balasyāpi pradyumnaḥ śatrukarśanaḥ //[^1507] 109.88 //
 
-śrūyante sma tadā vācaḥ sūtamāgadhabandinām | // 109.88x1293 //
+śrūyante sma tadā vācaḥ sūtamāgadhabandinām | 109.88\*1293 ||
 
 jaya bāṇaṃ mahābāho ye cāsyānucarā raṇe  
 na hi te pramukhe sthātuṃ kaścic chakto mahāmṛdhe // 109.89 //
@@ -24543,33 +24543,33 @@ vaiśampāyana uvāca
 tatas tūryaninādaiś ca śaṅkhānāṃ ca mahāsvanaiḥ  
 bandimāgadhasūtānāṃ sarvaiś cāpi sahasraśaḥ //[^1510] 110.1 //
 
-jayājaya jagannātha jaya cakragadādhara | // 110.1x1294-1 //
+jayājaya jagannātha jaya cakragadādhara | 110.1\*1294:1 ||
 
-jaya lokatrayāvāsa jayāśeṣajaganmaya || 110.1x1294-2 ||
+jaya lokatrayāvāsa jayāśeṣajaganmaya || 110.1\*1294:2 ||
 
-jaya nābhisamutthābja+ +niṣaṇṇacaturānana | // 110.1x1294-3 //
+jaya nābhisamutthābja+ +niṣaṇṇacaturānana | 110.1\*1294:3 ||
 
-jaya kaustubharatnāṃśu+ +vibhāsitajagattraya || 110.1x1294-4 ||
+jaya kaustubharatnāṃśu+ +vibhāsitajagattraya || 110.1\*1294:4 ||
 
-jaya śrīkarapadmastha+ +caraṇāmbhoruhadvaya | // 110.1x1294-5 //
+jaya śrīkarapadmastha+ +caraṇāmbhoruhadvaya | 110.1\*1294:5 ||
 
-jaya tridhāmansarveśa jaya lokapitāmaha || 110.1x1294-6 ||
+jaya tridhāmansarveśa jaya lokapitāmaha || 110.1\*1294:6 ||
 
-jaya yajñapate deva jaya viśvaguro hare | // 110.1x1294-7 //
+jaya yajñapate deva jaya viśvaguro hare | 110.1\*1294:7 ||
 
-jaya cakragadāśaṅkha+ +padmadīptakarāmbuja || 110.1x1294-8 ||
+jaya cakragadāśaṅkha+ +padmadīptakarāmbuja || 110.1\*1294:8 ||
 
-jaya śārṅgādihetyudyat+ +sahasrabhujamaṇḍala | // 110.1x1294-9 //
+jaya śārṅgādihetyudyat+ +sahasrabhujamaṇḍala | 110.1\*1294:9 ||
 
-jaya cakrāgninirdagdha+ +nikhilāsuramaṇḍala || 110.1x1294-10 ||
+jaya cakrāgninirdagdha+ +nikhilāsuramaṇḍala || 110.1\*1294:10 ||
 
-jaya yogimanaḥpadma+ +bodhakṛccaraṇāmbuja | // 110.1x1294-11 //
+jaya yogimanaḥpadma+ +bodhakṛccaraṇāmbuja | 110.1\*1294:11 ||
 
-nijaikapādasaṃlīna+ +jagattraya hare jaya || 110.1x1294-12 ||
+nijaikapādasaṃlīna+ +jagattraya hare jaya || 110.1\*1294:12 ||
 
-jaya sthitilayotpatti+ +kāraṇāśeṣakāraṇa | // 110.1x1294-13 //
+jaya sthitilayotpatti+ +kāraṇāśeṣakāraṇa | 110.1\*1294:13 ||
 
-jaya viṣṇo hṛṣīkeśa jaya bāṇaṃ mahāsura | // 110.1x1294-14 //
+jaya viṣṇo hṛṣīkeśa jaya bāṇaṃ mahāsura | 110.1\*1294:14 ||
 
 sa tūnmukhair jayāśīrbhiḥ stūyamāno hi mānavaiḥ  
 babhāra rūpaṃ somārka+ +śakrāṇāṃ sadṛśaṃ hariḥ // 110.2 //
@@ -24577,9 +24577,9 @@ babhāra rūpaṃ somārka+ +śakrāṇāṃ sadṛśaṃ hariḥ // 110.2 //
 atīva śuśubhe rūpaṃ tasya cābhyutpatiṣyataḥ  
 vainateyasya bhadraṃ te bṛṃhitaṃ haritejasā //[^1511] 110.3 //
 
-smṛtvā smṛtvā ca tadrūpaṃ śaṅkhacakragadābhṛtaḥ | // 110.3x1295-1 //
+smṛtvā smṛtvā ca tadrūpaṃ śaṅkhacakragadābhṛtaḥ | 110.3\*1295:1 ||
 
-tṛptiṃ nādyāpi govinda prāpnuyāmo hareḥ sadā | // 110.3x1295-2 //
+tṛptiṃ nādyāpi govinda prāpnuyāmo hareḥ sadā | 110.3\*1295:2 ||
 
 athāṣṭabāhuḥ kṛṣṇas tu parvatākārasaṃnibhaḥ  
 vibabhau puṇḍarīkākṣo vikāṅkṣan bāṇasaṃkṣayam // 110.4 //
@@ -24610,9 +24610,9 @@ kim idaṃ brūhi nas tattvaṃ kiṃ meroḥ pārśvagā vayam // 110.12 //
 
 bhagavān uvāca[^1512]
 
-manye bāṇasya nagaram abhyāśastham ariṃdama | // 110.13x1296-1 //
+manye bāṇasya nagaram abhyāśastham ariṃdama | 110.13\*1296:1 ||
 
-rakṣārthaṃ tasya niyato vahnir eṣa sthito jvalan | // 110.13x1296-2 //
+rakṣārthaṃ tasya niyato vahnir eṣa sthito jvalan | 110.13\*1296:2 ||
 
 agner āhavanīyasya prabhayā sma samāhatāḥ  
 tena no varṇavairūpyam idaṃ jātaṃ halāyudha // 110.13 //
@@ -24632,24 +24632,24 @@ etac chrutvā tu garuḍo vāsudevasya bhāṣitam |[^1514]
 cakre mukhasahasraṃ hi kāmarūpī mahābalaḥ |  
 gaṅgām upāgamat tūrṇaṃ vainateyas tato balī //[^1515] 110.16 //
 
-āplutyākāśagaṅgāyām āpīya salilaṃ bahu | // 110.16x1299-1 //
+āplutyākāśagaṅgāyām āpīya salilaṃ bahu | 110.16\*1299:1 ||
 
-pravavarṣoparigato vaitaneyaḥ pratāpavān | // 110.16x1299-2 //
+pravavarṣoparigato vaitaneyaḥ pratāpavān | 110.16\*1299:2 ||
 
-tenāgniṃ śamayām āsa buddhimān vinatātmajaḥ |[^1516] // 110.16x1299-3 //
+tenāgniṃ śamayām āsa buddhimān vinatātmajaḥ |[^1516] 110.16\*1299:3 ||
 
-sa pakṣābhyām upādāya vavarṣa salilaṃ bahu | // 110.16x1299A //
+sa pakṣābhyām upādāya vavarṣa salilaṃ bahu | 110.16\*1299A ||
 
 gṛhītvā salilaṃ tatra tam agnim abhiṣecayat  
 agnir āhavanīyas tu tataḥ śāntim upāgamat //[^1517] 110.17 //
 
-taṃ dṛṣṭvāhavanīyaṃ tu śāntam ākāśagaṅgayā | // 110.17x1300-1 //
+taṃ dṛṣṭvāhavanīyaṃ tu śāntam ākāśagaṅgayā | 110.17\*1300:1 ||
 
-paramaṃ vismayaṃ gatvā suparṇo vākyam abravīt || 110.17x1300-2 ||
+paramaṃ vismayaṃ gatvā suparṇo vākyam abravīt || 110.17\*1300:2 ||
 
-aho vīryam athāgnes tu yo dahed yugasaṃkṣaye |[^1518] // 110.17x1300-3 //
+aho vīryam athāgnes tu yo dahed yugasaṃkṣaye |[^1518] 110.17\*1300:3 ||
 
-tad eva varṇavairūpyaṃ cakre kṛṣṇasya dhīmataḥ | // 110.17x1301 //
+tad eva varṇavairūpyaṃ cakre kṛṣṇasya dhīmataḥ | 110.17\*1301 ||
 
 trayas trayāṇāṃ lokānāṃ paryāptā iti me matiḥ  
 kṛṣṇaḥ saṃkarṣaṇaś caiva pradyumnaś ca mahābalaḥ // 110.18 //
@@ -24666,13 +24666,13 @@ kim artham iha saṃprāptāḥ ke vāpīme janās trayaḥ // 110.20 //
 niścayaṃ nādhyagacchanta te girivrajavahnayaḥ  
 prāvartayaṃś ca saṃgrāmaṃ tais tribhiḥ saha yādavaiḥ //[^1520] 110.21 //
 
-teṣāṃ yuddhe prasaktānāṃ saṃnādaḥ sumahān abhūt || 110.21x1303-1 ||
+teṣāṃ yuddhe prasaktānāṃ saṃnādaḥ sumahān abhūt || 110.21\*1303:1 ||
 
-taṃ ca śrutvā mahānādaṃ siṃhānām iva garjatām | // 110.21x1303-2 //
+taṃ ca śrutvā mahānādaṃ siṃhānām iva garjatām | 110.21\*1303:2 ||
 
-athāṅgirāḥ svapuruṣaṃ preṣayām āsa buddhimān | // 110.21x1303-3 //
+athāṅgirāḥ svapuruṣaṃ preṣayām āsa buddhimān | 110.21\*1303:3 ||
 
-yatra tad vartate yuddhaṃ tatra gacchasva māciram |[^1521] // 110.21x1303-4 //
+yatra tad vartate yuddhaṃ tatra gacchasva māciram |[^1521] 110.21\*1303:4 ||
 
 athājñaptas tu bāṇena puruṣo vai manojavaḥ  
 dṛṣṭvā tat sarvam āgacche+ +tyuktaḥ prahvas tatas tvaran // 110.22 //
@@ -24693,7 +24693,7 @@ jyotiṣṭomahavirbhāgau vaṣaṭkārāśrayau punaḥ
 dvāv agnī saṃprayudhyetāṃ mahātmānau mahādyutī  
 tayor madhye 'ṅgirāś caiva maharṣir vibabhau prabhuḥ //[^1523] 110.26 //
 
-āgneyaṃ ratham āsthāya śūlam udyamya bhāsvaram | // 110.26x1305 //
+āgneyaṃ ratham āsthāya śūlam udyamya bhāsvaram | 110.26\*1305 ||
 
 sthitam aṅgirasaṃ dṛṣṭvā syandane puruṣottamaḥ  
 kṛṣṇaḥ provāca vacanaṃ smayann iva punaḥ punaḥ // 110.27 //
@@ -24716,31 +24716,31 @@ viṣṭabdhagātraḥ sahasā papāta dharaṇītale // 110.32 //
 śeṣās tato 'gnayaḥ sarve catvāro brahmaṇaḥ sutāḥ  
 āvāhayaṃs tadā śīghraṃ bāṇasya puram antikāt //[^1524] 110.33 //
 
-avagāhat tataḥ kṛṣṇo yatra bāṇapuraṃ tataḥ | // 110.33x1306 //
+avagāhat tataḥ kṛṣṇo yatra bāṇapuraṃ tataḥ | 110.33\*1306 ||
 
 [^1525]
 
 vaiśaṃpāyana uvāca
 
-atha bāṇapuraṃ dṛṣṭvā dūrāt provāca nāradaḥ | // 110.33x1307-1 //
+atha bāṇapuraṃ dṛṣṭvā dūrāt provāca nāradaḥ | 110.33\*1307:1 ||
 
-etat tacchoṇitapuraṃ kṛṣṇa paśya mahābhuja || 110.33x1307-2 ||
+etat tacchoṇitapuraṃ kṛṣṇa paśya mahābhuja || 110.33\*1307:2 ||
 
-atra rudro mahātejā rudrāṇyā sahito 'vasat | // 110.33x1307-3 //
+atra rudro mahātejā rudrāṇyā sahito 'vasat | 110.33\*1307:3 ||
 
-guhaś ca bāṇaguptyarthaṃ satataṃ kṣemakāraṇāt || 110.33x1307-4 ||
+guhaś ca bāṇaguptyarthaṃ satataṃ kṣemakāraṇāt || 110.33\*1307:4 ||
 
-nāradasya vacaḥ śrutvā kṛṣṇas tv idam athābravīt | // 110.33x1307-5 //
+nāradasya vacaḥ śrutvā kṛṣṇas tv idam athābravīt | 110.33\*1307:5 ||
 
-kṣemaṃ cintayatām atra śrūyatāṃ ca mahāmune || 110.33x1307-6 ||
+kṣemaṃ cintayatām atra śrūyatāṃ ca mahāmune || 110.33\*1307:6 ||
 
-yadi vāvatared rudro bāṇasaṃrakṣaṇaṃ prati | // 110.33x1307-7 //
+yadi vāvatared rudro bāṇasaṃrakṣaṇaṃ prati | 110.33\*1307:7 ||
 
-śaktito vayam apy atra saha yotsyāma tena vai || 110.33x1307-8 ||
+śaktito vayam apy atra saha yotsyāma tena vai || 110.33\*1307:8 ||
 
-evaṃ vivadatos tatra kṛṣṇanāradayos tadā | // 110.33x1307-9 //
+evaṃ vivadatos tatra kṛṣṇanāradayos tadā | 110.33\*1307:9 ||
 
-prāptā nimeṣamātreṇa śīghratvād garuḍena te | // 110.33x1307-10 //
+prāptā nimeṣamātreṇa śīghratvād garuḍena te | 110.33\*1307:10 ||
 
 tataḥ śaṅkhaṃ samānīya vadane puṣkarekṣaṇaḥ[^1526][^1527]  
 pradadhmau samare kṛṣṇo nādenāpūrayan diśaḥ |  
@@ -24754,17 +24754,17 @@ praviveśa puraṃ kṛṣṇo bāṇasyādbhutakarmaṇaḥ // 110.35 //
 
 vaiśaṃpāyanaḥ
 
-tato bāṇapuraṃ prāpya śaṅkhaṃ dadhmau janārdanaḥ | // 110.35x1310-1 //
+tato bāṇapuraṃ prāpya śaṅkhaṃ dadhmau janārdanaḥ | 110.35\*1310:1 ||
 
-tato hi balabhadras tu dadhmau śaṅkham anuttamam || 110.35x1310-2 ||
+tato hi balabhadras tu dadhmau śaṅkham anuttamam || 110.35\*1310:2 ||
 
-pradyumnaś cāpi saṃkruddho dadhmau śaṅkham anuttamam | // 110.35x1310-3 //
+pradyumnaś cāpi saṃkruddho dadhmau śaṅkham anuttamam | 110.35\*1310:3 ||
 
-garuḍaḥ pakṣavātena bāṇasainyaṃ vyadhūnayat || 110.35x1310-4 ||
+garuḍaḥ pakṣavātena bāṇasainyaṃ vyadhūnayat || 110.35\*1310:4 ||
 
-caturṇāṃ ca mahārāja sāgarāṇāṃ yathā svanaḥ | // 110.35x1310-5 //
+caturṇāṃ ca mahārāja sāgarāṇāṃ yathā svanaḥ | 110.35\*1310:5 ||
 
-prādur babhūva tumulaḥ śabdo bāṇapuraṃ prati | // 110.35x1310-6 //
+prādur babhūva tumulaḥ śabdo bāṇapuraṃ prati | 110.35\*1310:6 ||
 
 tataḥ śaṅkhapraṇādena bherīṇāṃ ca mahāsvanaiḥ  
 bāṇānīkāni sahasā samanahyanta sarvaśaḥ // 110.36 //
@@ -24802,19 +24802,19 @@ vetāḷaiś ca piśācaiś ca bhakṣayadbhiś ca māṃsakam |
 vāhanaiḥ saṃghaśaḥ sarve yodhās tatrāvatasthire  
 vātoddhūtair iva ghanair viprakīrṇair ivācalaiḥ //[^1533] 110.45 //
 
-śuśubhe tatra bahulair anīkair bahudhānvibhiḥ | // 110.45x1314-1 //
+śuśubhe tatra bahulair anīkair bahudhānvibhiḥ | 110.45\*1314:1 ||
 
-musalair asibhiḥ śūlair gadābhiḥ parighais tathā || 110.45x1314-2 ||
+musalair asibhiḥ śūlair gadābhiḥ parighais tathā || 110.45\*1314:2 ||
 
-adhāvat tad asaṃkhyeyaṃ śuśubhe sarvato balam | // 110.45x1314-3 //
+adhāvat tad asaṃkhyeyaṃ śuśubhe sarvato balam | 110.45\*1314:3 ||
 
-tataḥ saṃkarṣaṇo devam uvāca madhusūdanam | // 110.45x1314-4 //
+tataḥ saṃkarṣaṇo devam uvāca madhusūdanam | 110.45\*1314:4 ||
 
 vainateyagato rāmas tān dṛṣṭvā kṛṣṇam abravīt  
 kṛṣṇa kṛṣṇa mahābāho yad etad dṛśyate balam  
 etaiḥ saha raṇe yoddhum icchāmi puruṣottama //[^1534] 110.46 //
 
-iti bruvāṇaṃ rāmaṃ taṃ kṛṣṇo vacanam abravīt | // 110.46x1315 //
+iti bruvāṇaṃ rāmaṃ taṃ kṛṣṇo vacanam abravīt | 110.46\*1315 ||
 
 mamāpy eṣaiva saṃjātā buddhir ity abravīc ca tam[^1535]  
 eṣo 'bhilaṣitaḥ kāmaḥ prāg eva hi mamābhavat |  
@@ -24826,9 +24826,9 @@ savye pārśve ca pradyumnas tathā me dakṣiṇe bhavān // 110.48 //
 rakṣitavyam athānyonyam asmin ghore mahāmṛdhe  
 evaṃ bruvantas te 'nyonyam adhirūḍhāḥ khagottamam //[^1536] 110.49 //
 
-tato yuddhaṃ mahac cakre lāṅgalenātha lāṅgalī | // 110.49x1317-1 //
+tato yuddhaṃ mahac cakre lāṅgalenātha lāṅgalī | 110.49\*1317:1 ||
 
-sahasram ayutaṃ rāmo jaghāna ditinandanān | // 110.49x1317-2 //
+sahasram ayutaṃ rāmo jaghāna ditinandanān | 110.49\*1317:2 ||
 
 giriśṛṅganibhair yuddhe gadāmusalalāṅgalaiḥ  
 yudhyato rauhiṇeyasya raudraṃ rūpam abhūt tadā  
@@ -24846,14 +24846,14 @@ pradhmāpya bahuśaḥ śaṅkham ayudhyata janārdanaḥ // 110.53 //
 pakṣaprahārābhihatāṃs tuṇḍāgranakhavikṣatān  
 akarot samare śatrūn vainateyaḥ pratāpavān //[^1537] 110.54 //
 
-nītā vaivasvatamukhaṃ vainateyena dhīmatā | // 110.54x1318 //
+nītā vaivasvatamukhaṃ vainateyena dhīmatā | 110.54\*1318 ||
 
 tair hanyamānaṃ daityānām anīkaṃ bhīmavikramaiḥ  
 abhajyata tadā saṃkhye bāṇavarṣasamāhatam //[^1538] 110.55 //
 
-nirjitya kaiṃkaraṃ sainyaṃ harir lokanamaskṛtaḥ | // 110.55x1319-1 //
+nirjitya kaiṃkaraṃ sainyaṃ harir lokanamaskṛtaḥ | 110.55\*1319:1 ||
 
-pāñcajānyaṃ mahāśaṅkhaṃ dadhmau daityabhayaṃkaram | // 110.55x1319-2 //
+pāñcajānyaṃ mahāśaṅkhaṃ dadhmau daityabhayaṃkaram | 110.55\*1319:2 ||
 
 bhajyamāneṣv anīkeṣu trātukāmaḥ samabhyayāt[^1539]  
 etasminn antare rājan nāradaḥ prayayau raṇāt |  
@@ -24907,7 +24907,7 @@ yugāntāgninibhair ghorair muṣṭibhir janayan bhayam // 110.59 //
 caratas tasya saṃgrāme maṇḍalāni sahasraśaḥ  
 rauhiṇeyasya śaighryeṇa nāvasthānam adṛśyata //[^1541] 110.60 //
 
-savyena bāhunā bhasma cikṣepa balavakṣasi | // 110.60x1322 //
+savyena bāhunā bhasma cikṣepa balavakṣasi | 110.60\*1322 ||
 
 tasya bhasma tadā kṣiptaṃ jvareṇāpratimaujasā  
 śaighryāl lakṣye nipatitaṃ śarīre parvatopame // 110.61 //
@@ -24931,9 +24931,9 @@ prahasya vacanaṃ prāha kṛṣṇaḥ praharatāṃ varaḥ |
 na bhetavyam itītyuktvā |  
 kṛṣṇena paramasnehāt tato dāhāt pramucyata //[^1543] 110.66 //
 
-kṛṣṇena sahasā yuddhe jvaraṃ bhasmapraśāntaye |[^1544] // 110.66cdx1324 //
+kṛṣṇena sahasā yuddhe jvaraṃ bhasmapraśāntaye |[^1544] 110.66cd\*1324 ||
 
-mokṣayitvā balaṃ tatra dāhāt tu madhusūdanaḥ | // 110.66x1325 //
+mokṣayitvā balaṃ tatra dāhāt tu madhusūdanaḥ | 110.66\*1325 ||
 
 provāca paramakruddho vāsudevo jvaraṃ tadā[^1545]  
 balabhadro hṛṣīkeśāc chāntiṃ prāptas tadā raṇe ||  
@@ -24942,14 +24942,14 @@ vyāvidhya sahasā bāhuṃ jvaram etad uvāca ha |
 ehy ehi jvara yudhyasva yā te śaktir mahāmṛdhe  
 tāṃ darśayasva samare mayi yuddhaviśārada //[^1546] 110.67 //
 
-yac ca te pauruṣaṃ sarvaṃ tad darśayatu no bhavān |[^1547] // 110.67efx1327 //
+yac ca te pauruṣaṃ sarvaṃ tad darśayatu no bhavān |[^1547] 110.67ef\*1327 ||
 
-tataḥ kruddho jvaro rājan duḥkhānām agraṇīr harim | // 110.67x1328 //
+tataḥ kruddho jvaro rājan duḥkhānām agraṇīr harim | 110.67\*1328 ||
 
 savyetarābhyāṃ bāhubhyām evam ukto jvaras tadā  
 cikṣepa cainaṃ tad bhasma jvālāgarbhaṃ mahāgadaḥ //[^1548] 110.68 //
 
-bhasmanā viddhadehas tu devadevo janārdanaḥ | // 110.68x1329 //
+bhasmanā viddhadehas tu devadevo janārdanaḥ | 110.68\*1329 ||
 
 tataḥ pradīptas tu vibhur muhūrtam abhavat tadā  
 kṛṣṇaḥ praharatāṃ śreṣṭhaḥ śamaṃ cāgnir gataḥ punaḥ // 110.69 //
@@ -24957,29 +24957,29 @@ kṛṣṇaḥ praharatāṃ śreṣṭhaḥ śamaṃ cāgnir gataḥ punaḥ //
 tatas tair bhujagākārair bāhubhis tu tribhis tadā  
 jaghāna kṛṣṇaṃ grīvāyāṃ muṣṭinaikena corasi //[^1549] 110.70 //
 
-tataḥ kruddho hṛṣīkeśo muṣṭinā nijaghāna tam | // 110.70x1330-1 //
+tataḥ kruddho hṛṣīkeśo muṣṭinā nijaghāna tam | 110.70\*1330:1 ||
 
-vakṣaḥsthale sa bhūtātmā mūrdhni caiva punaḥ punaḥ || 110.70x1330-2 ||
+vakṣaḥsthale sa bhūtātmā mūrdhni caiva punaḥ punaḥ || 110.70\*1330:2 ||
 
-tato jvaraḥ samāvidhya bāhū dhamanisaṃtatau | // 110.70x1330-3 //
+tato jvaraḥ samāvidhya bāhū dhamanisaṃtatau | 110.70\*1330:3 ||
 
-tābhyāṃ vakṣaḥ samāhatya dadaṃśa ca yadūttamam || 110.70x1330-4 ||
+tābhyāṃ vakṣaḥ samāhatya dadaṃśa ca yadūttamam || 110.70\*1330:4 ||
 
-tato 'sahañ jagannāthaḥ ānane samapothayat | // 110.70x1330-5 //
+tato 'sahañ jagannāthaḥ ānane samapothayat | 110.70\*1330:5 ||
 
 sa saṃprahāras tumulas tayoḥ puruṣasiṃhayoḥ  
 jvarasya ca mahān āsīt kṛṣṇasya ca mahātmanaḥ  
 parvateṣu patantīnām aśanīnām iva svanaḥ //[^1550] 110.71 //
 
-aṣṭābhiś ca tribhiś caiva bāhubhiś ca tadā raṇam | // 110.71x1331-1 //
+aṣṭābhiś ca tribhiś caiva bāhubhiś ca tadā raṇam | 110.71\*1331:1 ||
 
-prāvartata mahāghoraṃ devānāṃ tatra paśyatām | // 110.71x1331-2 //
+prāvartata mahāghoraṃ devānāṃ tatra paśyatām | 110.71\*1331:2 ||
 
 kṛṣṇajvarabhujaprāṇair yuddham āsīt sudāruṇam  
 naivam evaṃ prahartavyam iti tatrābhavat svanaḥ  
 muhūrtam abhavad yuddham anyonyaṃ sumahātmanoḥ //[^1551] 110.72 //
 
-hantum aicchat tadā viṣṇur jvaraṃ lokabhayaṃkaram | // 110.72x1332 //
+hantum aicchat tadā viṣṇur jvaraṃ lokabhayaṃkaram | 110.72\*1332 ||
 
 tato jvaraṃ kanakavicitrabhūṣaṇaṃ nyapīḍayad bhujavalayena saṃyuge  
 yam akṣayaṃ samupanayañ jagatpatiḥ śarīradhṛg gaganacaraṃ mahāmṛdhe // 110.73 //
@@ -24994,7 +24994,7 @@ kṛṣṇo bhujabalābhyāṃ taṃ cikṣepātha mahītale // 111.1 //
 muktamātras tu bāhubhyāṃ kṛṣṇadehaṃ viveśa saḥ  
 amuktvā vigrahaṃ tasya kṛṣṇasyāpratimaujasaḥ //[^1553] 111.2 //
 
-praviśya hṛdayaṃ tasya babādhe yadusattamam | // 111.2x1333 //
+praviśya hṛdayaṃ tasya babādhe yadusattamam | 111.2\*1333 ||
 
 sa hy āviṣṭas tadā tena jvareṇāpratimaujasā  
 kṛṣṇaḥ skhalann iva muhuḥ kṣitau samabhivartata // 111.3 //
@@ -25002,92 +25002,92 @@ kṛṣṇaḥ skhalann iva muhuḥ kṣitau samabhivartata // 111.3 //
 jṛmbhate ca tadā kṛṣṇaḥ punaś ca skhalate bhṛśam  
 romāñ cotthitagātras tu nidrayā cābhibhūyate //[^1554] 111.4 //
 
-tasya sthairyaṃ samālambya kṛṣṇaḥ parapuraṃjayaḥ | // 111.4x1334-1 //
+tasya sthairyaṃ samālambya kṛṣṇaḥ parapuraṃjayaḥ | 111.4\*1334:1 ||
 
-vikurvati mahāyogī jṛmbhamāṇaḥ punaḥ punaḥ | // 111.4x1334-2 //
+vikurvati mahāyogī jṛmbhamāṇaḥ punaḥ punaḥ | 111.4\*1334:2 ||
 
 jvarābhimṛṣṭam ātmānaṃ vijñāya puruṣottamaḥ  
 so 'sṛjaj jvaram anyaṃ tu pūrvajvaravināśanam //[^1555] 111.5 //
 
-sa vaiṣṇavajvaro gṛhya taṃ ca vai jvaram ojasā | // 111.5x1335-1 //
+sa vaiṣṇavajvaro gṛhya taṃ ca vai jvaram ojasā | 111.5\*1335:1 ||
 
-kṛṣṇāya na (?) saṃprayacchaṃs taṃ jagrāha punar hariḥ |[^1556] // 111.5x1335-2 //
+kṛṣṇāya na (?) saṃprayacchaṃs taṃ jagrāha punar hariḥ |[^1556] 111.5\*1335:2 ||
 
-ghoraṃ vaiṣṇavam atyugraṃ sarvaprāṇibhayaṃkaraṃ | // 111.5x1336-1 //
+ghoraṃ vaiṣṇavam atyugraṃ sarvaprāṇibhayaṃkaraṃ | 111.5\*1336:1 ||
 
-sṛṣṭavān atha tejasvī balavān bhīmavikramaḥ |[^1557] // 111.5x1336-2 //
+sṛṣṭavān atha tejasvī balavān bhīmavikramaḥ |[^1557] 111.5\*1336:2 ||
 
-jvaraḥ kṛṣṇavisṛṣṭas tu gṛhītvā taṃ jvaraṃ balāt | // 111.5x1337-1 //
+jvaraḥ kṛṣṇavisṛṣṭas tu gṛhītvā taṃ jvaraṃ balāt | 111.5\*1337:1 ||
 
-kṛṣṇāya hṛṣṭaḥ prāyacchat taṃ jagrāha tato hariḥ || 111.5x1337-2 ||
+kṛṣṇāya hṛṣṭaḥ prāyacchat taṃ jagrāha tato hariḥ || 111.5\*1337:2 ||
 
-tatas taṃ paramakruddho vāsudevo mahābalaḥ | // 111.5x1337-3 //
+tatas taṃ paramakruddho vāsudevo mahābalaḥ | 111.5\*1337:3 ||
 
-svagātrāt svajvareṇaiva niṣkrāmayata vīryavān || 111.5x1337-4 ||
+svagātrāt svajvareṇaiva niṣkrāmayata vīryavān || 111.5\*1337:4 ||
 
-āvidhya bhūtale cainaṃ śatadhā kartum udyataḥ | // 111.5x1337-5 //
+āvidhya bhūtale cainaṃ śatadhā kartum udyataḥ | 111.5\*1337:5 ||
 
-vyāghoṣayaj jvaras tatra bhoḥ paritrātum arhasi |[^1558] // 111.5x1337-6 //
+vyāghoṣayaj jvaras tatra bhoḥ paritrātum arhasi |[^1558] 111.5\*1337:6 ||
 
-māheśvaro vaiṣṇavaś ca yuyudhāte jvarāv ubhau | // 111.5x1337A-1 //
+māheśvaro vaiṣṇavaś ca yuyudhāte jvarāv ubhau | 111.5\*1337A:1 ||
 
-māheśvaraḥ samākrandan vaiṣṇavena balārditaḥ |[^1559] // 111.5x1337A-2 //
+māheśvaraḥ samākrandan vaiṣṇavena balārditaḥ |[^1559] 111.5\*1337A:2 ||
 
-kṛṣṇajvaro jvaraṃ pūrvaṃ gṛhītvā svena tejasā | // 111.5x1338-1 //
+kṛṣṇajvaro jvaraṃ pūrvaṃ gṛhītvā svena tejasā | 111.5\*1338:1 ||
 
-nanāda sumahānādaṃ vaiṣṇavaḥ sa mahābalaḥ | // 111.5x1338-2 //
+nanāda sumahānādaṃ vaiṣṇavaḥ sa mahābalaḥ | 111.5\*1338:2 ||
 
-caturbhujaś caturvaktraḥ sarvapraharaṇodyataḥ || 111.5x1338-3 ||
+caturbhujaś caturvaktraḥ sarvapraharaṇodyataḥ || 111.5\*1338:3 ||
 
-tayos tu tumulaṃ yuddhaṃ jvarayor bāhuśālinoḥ || 111.5x1338-4 ||
+tayos tu tumulaṃ yuddhaṃ jvarayor bāhuśālinoḥ || 111.5\*1338:4 ||
 
-tato devāḥ sagandharvā divisthā yuddhalālasāḥ | // 111.5x1338-5 //
+tato devāḥ sagandharvā divisthā yuddhalālasāḥ | 111.5\*1338:5 ||
 
-dadṛśuś ca mahad yuddhaṃ bhūtāni ca samantataḥ | // 111.5x1338-6 //
+dadṛśuś ca mahad yuddhaṃ bhūtāni ca samantataḥ | 111.5\*1338:6 ||
 
-tato māheśvaro yuddhe tāḍayām āsa vaiṣṇavam | // 111.5x1338-7 //
+tato māheśvaro yuddhe tāḍayām āsa vaiṣṇavam | 111.5\*1338:7 ||
 
-bāhunā tāḍitas tena nanāda bahuvistaram || 111.5x1338-8 ||
+bāhunā tāḍitas tena nanāda bahuvistaram || 111.5\*1338:8 ||
 
-sa gato vaiṣṇavaṃ rājan raudraṃ bhasmāyudhaṃ raṇe | // 111.5x1338-9 //
+sa gato vaiṣṇavaṃ rājan raudraṃ bhasmāyudhaṃ raṇe | 111.5\*1338:9 ||
 
-dvābhyām atha ca bāhubhyāṃ gṛhītvātāḍayad balī || 111.5x1338-10 ||
+dvābhyām atha ca bāhubhyāṃ gṛhītvātāḍayad balī || 111.5\*1338:10 ||
 
-itarābhyāṃ samāhatya bāhubhyāṃ vaiṣṇavo jvaraḥ | // 111.5x1338-11 //
+itarābhyāṃ samāhatya bāhubhyāṃ vaiṣṇavo jvaraḥ | 111.5\*1338:11 ||
 
-nanāda sumahānādaṃ sarvalokasya paśyataḥ || 111.5x1338-12 ||
+nanāda sumahānādaṃ sarvalokasya paśyataḥ || 111.5\*1338:12 ||
 
-tato raudro jvaro rājan muṣṭinātha jaghāna tam | // 111.5x1338-13 //
+tato raudro jvaro rājan muṣṭinātha jaghāna tam | 111.5\*1338:13 ||
 
-dadaṃśa dantair bahudhā jvaraṃ keśavam āhave || 111.5x1338-14 ||
+dadaṃśa dantair bahudhā jvaraṃ keśavam āhave || 111.5\*1338:14 ||
 
-bāhubhyām eva tau rājan yuyudhāte mahāgadau | // 111.5x1338-15 //
+bāhubhyām eva tau rājan yuyudhāte mahāgadau | 111.5\*1338:15 ||
 
-anyonyaṃ tāḍayantau ca muṣṭibhir jvarasattamau || 111.5x1338-16 ||
+anyonyaṃ tāḍayantau ca muṣṭibhir jvarasattamau || 111.5\*1338:16 ||
 
-cakratuś ca mahānādaṃ jvarau tau lokaviśrutau | // 111.5x1338-17 //
+cakratuś ca mahānādaṃ jvarau tau lokaviśrutau | 111.5\*1338:17 ||
 
-vaiṣṇavo 'tha jvaro rājan grahītuṃ raudrasaṃjñitam || 111.5x1338-18 ||
+vaiṣṇavo 'tha jvaro rājan grahītuṃ raudrasaṃjñitam || 111.5\*1338:18 ||
 
-yatate bahudhā tatra muṣṭinātha jaghāna tam | // 111.5x1338-19 //
+yatate bahudhā tatra muṣṭinātha jaghāna tam | 111.5\*1338:19 ||
 
-āhatya bāhunā bhūyo niṣpipeṣa punaḥ punaḥ || 111.5x1338-20 ||
+āhatya bāhunā bhūyo niṣpipeṣa punaḥ punaḥ || 111.5\*1338:20 ||
 
-niṣpiṣṭahṛdayas tūrṇaṃ śūlino jvarasattamaḥ | // 111.5x1338-21 //
+niṣpiṣṭahṛdayas tūrṇaṃ śūlino jvarasattamaḥ | 111.5\*1338:21 ||
 
-nanāda bahudhā nādaṃ bhūmau viparivartate || 111.5x1338-22 ||
+nanāda bahudhā nādaṃ bhūmau viparivartate || 111.5\*1338:22 ||
 
-gṛhītvā tu balād raudram ākṛṣya ca punaḥ punaḥ | // 111.5x1338-23 //
+gṛhītvā tu balād raudram ākṛṣya ca punaḥ punaḥ | 111.5\*1338:23 ||
 
-kṛṣnāya hṛṣtaḥ prāyacchat kiṃ kariṣyāmy ataḥ param || 111.5x1338-24 ||
+kṛṣnāya hṛṣtaḥ prāyacchat kiṃ kariṣyāmy ataḥ param || 111.5\*1338:24 ||
 
-haniṣye devadeveśa bhakṣayiṣye 'tha vā punaḥ | // 111.5x1338-25 //
+haniṣye devadeveśa bhakṣayiṣye 'tha vā punaḥ | 111.5\*1338:25 ||
 
-ity uktvā sumahānādaṃ cakāra raṇamūrdhani || 111.5x1338-26 ||
+ity uktvā sumahānādaṃ cakāra raṇamūrdhani || 111.5\*1338:26 ||
 
-utthāya ca hṛṣīkeśo jvaraṃ māheśvaraṃ raṇe | // 111.5x1338-27 //
+utthāya ca hṛṣīkeśo jvaraṃ māheśvaraṃ raṇe | 111.5\*1338:27 ||
 
-hantum aicchat tadā loko nirjvaro 'stv iti keśavaḥ | // 111.5x1338-28 //
+hantum aicchat tadā loko nirjvaro 'stv iti keśavaḥ | 111.5\*1338:28 ||
 
 vyāvidhyamāne tu tadā jvare tenāmitaujasā  
 aśarīrā tato vāṇī tam uvācāntarikṣagā // 111.6 //
@@ -25096,65 +25096,65 @@ kṛṣṇa kṛṣṇa mahābāho yadūnāṃ nandivardhana
 mā vadhīr jvaram etaṃ vai rakṣaṇīyas tvayānagha  
 ity evam ukte vacane taṃ mumoca hariḥ svayam //[^1560] 111.7 //
 
-bhūtabhavyabhaviṣyasya jagataḥ paramo guruḥ || 111.7x1339-1 ||
+bhūtabhavyabhaviṣyasya jagataḥ paramo guruḥ || 111.7\*1339:1 ||
 
-evam ukto hṛṣīkeśaṃ jvaro vākyam athābravīt | // 111.7x1339-2 //
+evam ukto hṛṣīkeśaṃ jvaro vākyam athābravīt | 111.7\*1339:2 ||
 
-kṛṣṇasya pādayor mūrdhnā śaraṇaṃ so 'gamaj jvaraḥ || 111.7x1339-3 ||
+kṛṣṇasya pādayor mūrdhnā śaraṇaṃ so 'gamaj jvaraḥ || 111.7\*1339:3 ||
 
-śṛṇuṣva mama govinda vijñāpyaṃ yadunandana | // 111.7x1339-4 //
+śṛṇuṣva mama govinda vijñāpyaṃ yadunandana | 111.7\*1339:4 ||
 
-yo me manorathā deva taṃ tvaṃ kuru mahābhuja |[^1561] // 111.7x1339-5 //
+yo me manorathā deva taṃ tvaṃ kuru mahābhuja |[^1561] 111.7\*1339:5 ||
 
-tam uvāca jvaro bhūyaḥ sākṣād viṣṇur iva svayam | // 111.7x1340-1 //
+tam uvāca jvaro bhūyaḥ sākṣād viṣṇur iva svayam | 111.7\*1340:1 ||
 
-praṇamya śirasā devaṃ kṛtāñjalipuṭaḥ sthitaḥ || 111.7x1340-2 ||
+praṇamya śirasā devaṃ kṛtāñjalipuṭaḥ sthitaḥ || 111.7\*1340:2 ||
 
 jvaraḥ
 
-namaḥ kṛṣṇāya haraye viṣṇave prabhaviṣṇave | // 111.7x1340-3 //
+namaḥ kṛṣṇāya haraye viṣṇave prabhaviṣṇave | 111.7\*1340:3 ||
 
-ādidevāya devāya purāṇāya gadābhṛte || 111.7x1340-4 ||
+ādidevāya devāya purāṇāya gadābhṛte || 111.7\*1340:4 ||
 
-namaḥ sahasraśirase sahasracaraṇāya ca | // 111.7x1340-5 //
+namaḥ sahasraśirase sahasracaraṇāya ca | 111.7\*1340:5 ||
 
-sahasrākṣa namo nityaṃ lokānām abhayaṃkara | // 111.7x1340-6 //
+sahasrākṣa namo nityaṃ lokānām abhayaṃkara | 111.7\*1340:6 ||
 
-udgīthāya namo deva yajñādhipataye namaḥ || 111.7x1340-7 ||
+udgīthāya namo deva yajñādhipataye namaḥ || 111.7\*1340:7 ||
 
-namas te cakriṇe nityam asihastāya te namaḥ || 111.7x1340-8 ||
+namas te cakriṇe nityam asihastāya te namaḥ || 111.7\*1340:8 ||
 
-anantāya virūpāya namas te madhusūdana | // 111.7x1340-9 //
+anantāya virūpāya namas te madhusūdana | 111.7\*1340:9 ||
 
-namas te devadeveśa tubhyaṃ deva kapardine || 111.7x1340-10 ||
+namas te devadeveśa tubhyaṃ deva kapardine || 111.7\*1340:10 ||
 
-namas te rākṣasaghnāya namo rāghavarūpiṇe | // 111.7x1340-11 //
+namas te rākṣasaghnāya namo rāghavarūpiṇe | 111.7\*1340:11 ||
 
-jñānajñeyāya devāya nama ādyāya viṣṇave || 111.7x1340-12 ||
+jñānajñeyāya devāya nama ādyāya viṣṇave || 111.7\*1340:12 ||
 
-namas te narasiṃhāya daityarājavihāriṇe | // 111.7x1340-13 //
+namas te narasiṃhāya daityarājavihāriṇe | 111.7\*1340:13 ||
 
-namas tubhyaṃ varāhāya daṃṣṭroddhṛtavasuṃdhara || 111.7x1340-14 ||
+namas tubhyaṃ varāhāya daṃṣṭroddhṛtavasuṃdhara || 111.7\*1340:14 ||
 
-trivikrama namas tubhyaṃ baliyajñavināśana | // 111.7x1340-15 //
+trivikrama namas tubhyaṃ baliyajñavināśana | 111.7\*1340:15 ||
 
-vāsudevāya devāya namaḥ kaṃsavināśana || 111.7x1340-16 ||
+vāsudevāya devāya namaḥ kaṃsavināśana || 111.7\*1340:16 ||
 
-namaḥ sarvātmane deva sarvakartre namo namaḥ || 111.7x1340-17 ||
+namaḥ sarvātmane deva sarvakartre namo namaḥ || 111.7\*1340:17 ||
 
-prasīda devadeveśa bhītānām abhayaṃkara || 111.7x1340-18 ||
+prasīda devadeveśa bhītānām abhayaṃkara || 111.7\*1340:18 ||
 
-namāmi devadeveśaṃ vareṇyam abhayapradam | // 111.7x1340-19 //
+namāmi devadeveśaṃ vareṇyam abhayapradam | 111.7\*1340:19 ||
 
-viṣṇo tvāṃ sakaleśeśa tvāṃ gadādharam avyayam || 111.7x1340-20 ||
+viṣṇo tvāṃ sakaleśeśa tvāṃ gadādharam avyayam || 111.7\*1340:20 ||
 
-namas te devadeveśa bhīto 'haṃ bhavanāśana | // 111.7x1340-21 //
+namas te devadeveśa bhīto 'haṃ bhavanāśana | 111.7\*1340:21 ||
 
-iti stutvā jagannāthaṃ nṛtyann iva tadā jvaraḥ | // 111.7x1340-22 //
+iti stutvā jagannāthaṃ nṛtyann iva tadā jvaraḥ | 111.7\*1340:22 ||
 
-papāta pādayor viṣṇor niḥśvasan bhītabhītavat || 111.7x1340-23 ||
+papāta pādayor viṣṇor niḥśvasan bhītabhītavat || 111.7\*1340:23 ||
 
-prasīda viṣṇo deveśa pīḍito 'smi janārdana | // 111.7x1340-24 //
+prasīda viṣṇo deveśa pīḍito 'smi janārdana | 111.7\*1340:24 ||
 
 tam uvāca jvaro bhūyas tv aham eko jvaro bhuvi[^1562]  
 aham eko jvaras tāta nānyo loke jvaro bhavet |  
@@ -25164,9 +25164,9 @@ tava prasādān nānyaḥ syāj jvaraḥ samitiśobhana // 111.8 //
 
 deva uvāca
 
-evaṃ bhavatu bhadraṃ te yathā tvaṃ jvara kāṅkṣase | // 111.8x1342-1 //
+evaṃ bhavatu bhadraṃ te yathā tvaṃ jvara kāṅkṣase | 111.8\*1342:1 ||
 
-varārthināṃ varo deyo bhavāṃś ca śaraṇaṃ gataḥ | // 111.8x1342-2 //
+varārthināṃ varo deyo bhavāṃś ca śaraṇaṃ gataḥ | 111.8\*1342:2 ||
 
 bhagavān uvāca
 
@@ -25180,115 +25180,115 @@ yo 'yaṃ mayā jvaro sṛṣṭo mayy evaiṣa pralīyatām // 111.9 //
 
 vaiśaṃpāyana uvāca
 
-evam ukte tu vacane jvaraṃ prati mahāyaśāḥ | // 111.9x1345-1 //
+evam ukte tu vacane jvaraṃ prati mahāyaśāḥ | 111.9\*1345:1 ||
 
-kṛṣṇaḥ praharatāṃ śreṣṭhaḥ punar vākyam uvāca ha || 111.9x1345-2 ||
+kṛṣṇaḥ praharatāṃ śreṣṭhaḥ punar vākyam uvāca ha || 111.9\*1345:2 ||
 
-śṛṇuṣva jvara saṃdeśaṃ yathā loke cariṣyasi | // 111.9x1345-3 //
+śṛṇuṣva jvara saṃdeśaṃ yathā loke cariṣyasi | 111.9\*1345:3 ||
 
-sarvajātiṣu vinyastas tathā sthāvarajaṅgame || 111.9x1345-4 ||
+sarvajātiṣu vinyastas tathā sthāvarajaṅgame || 111.9\*1345:4 ||
 
-tridhā vibhajya cātmānaṃ matpriyaṃ yadi kāṅkṣase | // 111.9x1345-5 //
+tridhā vibhajya cātmānaṃ matpriyaṃ yadi kāṅkṣase | 111.9\*1345:5 ||
 
-catuṣpādān bhajaikena dvitīyena ca sthāvarān || 111.9x1345-6 ||
+catuṣpādān bhajaikena dvitīyena ca sthāvarān || 111.9\*1345:6 ||
 
-tṛtīyo yaś ca te bhāgo mānuṣeṣūpapatsyate | // 111.9x1345-7 //
+tṛtīyo yaś ca te bhāgo mānuṣeṣūpapatsyate | 111.9\*1345:7 ||
 
-tridhābhūtaṃ vapuḥ kṛtvā pakṣiṣu tvaṃ bhava jvara || 111.9x1345-8 ||
+tridhābhūtaṃ vapuḥ kṛtvā pakṣiṣu tvaṃ bhava jvara || 111.9\*1345:8 ||
 
-caturdhā yas tṛtīyasya bhaviṣyati ca te dhruvam | // 111.9x1345-9 //
+caturdhā yas tṛtīyasya bhaviṣyati ca te dhruvam | 111.9\*1345:9 ||
 
-ekāntaraś caturbhāgaḥ khorakaś ca caturthakaḥ || 111.9x1345-10 ||
+ekāntaraś caturbhāgaḥ khorakaś ca caturthakaḥ || 111.9\*1345:10 ||
 
-mānuṣeṣv atha bhedane vasa tvaṃ pravibhajya vai | // 111.9x1345-11 //
+mānuṣeṣv atha bhedane vasa tvaṃ pravibhajya vai | 111.9\*1345:11 ||
 
-jātiṣv athāvaśeṣāsu nivasa tvaṃ śṛṇuṣva me || 111.9x1345-12 ||
+jātiṣv athāvaśeṣāsu nivasa tvaṃ śṛṇuṣva me || 111.9\*1345:12 ||
 
-vṛkṣeṣu kīṭarūpeṇa tathā saṃkocapatrakaḥ | // 111.9x1345-13 //
+vṛkṣeṣu kīṭarūpeṇa tathā saṃkocapatrakaḥ | 111.9\*1345:13 ||
 
-pāṇḍupatraś ca vikhyātaḥ phaleṣv āturyam eva ca || 111.9x1345-14 ||
+pāṇḍupatraś ca vikhyātaḥ phaleṣv āturyam eva ca || 111.9\*1345:14 ||
 
-apāṃ tu nīlikāṃ vidyāc chikhodbhedaś ca barhiṇām | // 111.9x1345-15 //
+apāṃ tu nīlikāṃ vidyāc chikhodbhedaś ca barhiṇām | 111.9\*1345:15 ||
 
-padminīṣu himo bhūtvā pṛthivyām api coṣaraḥ || 111.9x1345-16 ||
+padminīṣu himo bhūtvā pṛthivyām api coṣaraḥ || 111.9\*1345:16 ||
 
-gaurikaḥ parvateṣv eva matprasādād bhaviṣyasi | // 111.9x1345-17 //
+gaurikaḥ parvateṣv eva matprasādād bhaviṣyasi | 111.9\*1345:17 ||
 
-goṣv apasmārako bhūtvā khorakaś ca bhaviṣyasi || 111.9x1345-18 ||
+goṣv apasmārako bhūtvā khorakaś ca bhaviṣyasi || 111.9\*1345:18 ||
 
-evaṃ vividharūpeṇa bhaviṣyasi mahītale || 111.9x1345-19 ||
+evaṃ vividharūpeṇa bhaviṣyasi mahītale || 111.9\*1345:19 ||
 
-darśanāt sparśanāc cāpi prāṇināṃ vadham eṣyasi | // 111.9x1345-20 //
+darśanāt sparśanāc cāpi prāṇināṃ vadham eṣyasi | 111.9\*1345:20 ||
 
-ṛte devamanuṣyebhyo nānyas tvāṃ visahiṣyati || 111.9x1345-21 ||
+ṛte devamanuṣyebhyo nānyas tvāṃ visahiṣyati || 111.9\*1345:21 ||
 
 [^1568]
 
 vaiśaṃpāyana uvāca
 
-kṛṣṇasya vacanaṃ śrutvā jvaro hṛṣṭamanā hy abhūt | // 111.9x1345-22 //
+kṛṣṇasya vacanaṃ śrutvā jvaro hṛṣṭamanā hy abhūt | 111.9\*1345:22 ||
 
-provāca vacanaṃ kiṃcit praṇamitvā kṛtāñjaliḥ || 111.9x1345-23 ||
+provāca vacanaṃ kiṃcit praṇamitvā kṛtāñjaliḥ || 111.9\*1345:23 ||
 
-sarvajātiprabhutvena kṛto dhanyo 'smi mādhava | // 111.9x1345-24 //
+sarvajātiprabhutvena kṛto dhanyo 'smi mādhava | 111.9\*1345:24 ||
 
-bhūyaś ca te vacaḥ kartum icchāmi puruṣarṣabha | // 111.9x1345-25 //
+bhūyaś ca te vacaḥ kartum icchāmi puruṣarṣabha | 111.9\*1345:25 ||
 
-tad ājñāpaya govinda kiṃ karomi mahābhuja | // 111.9x1345-26 //
+tad ājñāpaya govinda kiṃ karomi mahābhuja | 111.9\*1345:26 ||
 
 [^1569]
 
 deva uvāca
 
-evaṃ bhavatu bhadraṃ te yathā tvaṃ jvara kākṣase |[^1570] // 111.9x1345A //
+evaṃ bhavatu bhadraṃ te yathā tvaṃ jvara kākṣase |[^1570] 111.9\*1345A ||
 
-aham asurakulapramāthinā | // 111.9x1346-1 //
+aham asurakulapramāthinā | 111.9\*1346:1 ||
 
-tripurahareṇa hareṇa nirmitaḥ | // 111.9x1346-2 //
+tripurahareṇa hareṇa nirmitaḥ | 111.9\*1346:2 ||
 
-raṇaśirasi vinirjitas tvayā | // 111.9x1346-3 //
+raṇaśirasi vinirjitas tvayā | 111.9\*1346:3 ||
 
-prabhur asi me 'dya tavāsmi kiṃkaraḥ || 111.9x1346-4 ||
+prabhur asi me 'dya tavāsmi kiṃkaraḥ || 111.9\*1346:4 ||
 
 vaiśaṃpāyana uvāca
 
-jvarasya vacanaṃ śrutvā vāsudevo 'bravīd vacaḥ | // 111.9x1346-5 //
+jvarasya vacanaṃ śrutvā vāsudevo 'bravīd vacaḥ | 111.9\*1346:5 ||
 
-abhisaṃdhiṃ śṛṇuṣvādya yat tvā vakṣyāmi niścayāt |[^1571] // 111.9x1346-6 //
+abhisaṃdhiṃ śṛṇuṣvādya yat tvā vakṣyāmi niścayāt |[^1571] 111.9\*1346:6 ||
 
-yuvāṃ jvarau ca bhavatāṃ pīḍāyāṃ maraṇe tathā | // 111.9x1347-1 //
+yuvāṃ jvarau ca bhavatāṃ pīḍāyāṃ maraṇe tathā | 111.9\*1347:1 ||
 
-pīḍāyāṃ ca bhavān svāmī maraṇe māmakas tathā || 111.9x1347-2 ||
+pīḍāyāṃ ca bhavān svāmī maraṇe māmakas tathā || 111.9\*1347:2 ||
 
-ihaiva līyatāṃ tāvaj jvaro māmaka eva hi | // 111.9x1347-3 //
+ihaiva līyatāṃ tāvaj jvaro māmaka eva hi | 111.9\*1347:3 ||
 
 jvara uvāca
 
 dhanyo 'smy anugṛhīto 'smi yat tvayā matpriyaṃ krṭaṃ  
 ājñāpaya priaṃ kiṃ te cakrāyudha karomy aham //[^1572] 111.10 //
 
-stuvan māṃ bhaktiyuktena stotreṇānena mānavaḥ | // 111.10x1348-1 //
+stuvan māṃ bhaktiyuktena stotreṇānena mānavaḥ | 111.10\*1348:1 ||
 
-jvaradevāvayoḥ samyak cintayan yuddham adbhutam | // 111.10x1348-2 //
+jvaradevāvayoḥ samyak cintayan yuddham adbhutam | 111.10\*1348:2 ||
 
-na tasya jvarasaṃjātā pīḍā bhuvi bhaviṣyati | // 111.10x1348-3 //
+na tasya jvarasaṃjātā pīḍā bhuvi bhaviṣyati | 111.10\*1348:3 ||
 
 bhagavān uvāca
 
 mahāmṛdhe tava mama ca dvayor imaṃ parākramaṃ bhujabalakevalāstrayoḥ  
 praṇamya mām ekamanāḥ paṭhet tu yaḥ sa vai bhavej jvara vigatajvaro naraḥ //[^1573] 111.11 //
 
-tripād bhasmapraharaṇas triśirā raktalocanaḥ | // 111.11x1349-1 //
+tripād bhasmapraharaṇas triśirā raktalocanaḥ | 111.11\*1349:1 ||
 
-sa me prītaḥ sukhaṃ dadyāt sarvāmayapatir jvaraḥ || 111.11x1349-2 ||
+sa me prītaḥ sukhaṃ dadyāt sarvāmayapatir jvaraḥ || 111.11\*1349:2 ||
 
-ādyantavantaḥ kavayaḥ purāṇāḥ | // 111.11x1349-3 //
+ādyantavantaḥ kavayaḥ purāṇāḥ | 111.11\*1349:3 ||
 
-sūkṣmā bṛhanto 'py anuśāsitāraḥ | // 111.11x1349-4 //
+sūkṣmā bṛhanto 'py anuśāsitāraḥ | 111.11\*1349:4 ||
 
-sarvāñ jvarān ghnantu mamāniruddha+ | // 111.11x1349-5 //
+sarvāñ jvarān ghnantu mamāniruddha+ | 111.11\*1349:5 ||
 
-+pradyumnasaṃkarṣaṇavāsudevāḥ | // 111.11x1349-6 //
++pradyumnasaṃkarṣaṇavāsudevāḥ | 111.11\*1349:6 ||
 
 evam uktas tu kṛṣṇena jvaraḥ sākṣān mahātmanā[^1574]  
 provāca yaduśārdūlam evam etad bhaviṣyati ||  
@@ -25296,9 +25296,9 @@ varaṃ labdhvā jvaro hṛṣṭaḥ kṛṣṇāc ca samayaṃ punaḥ |[^1575
 evam astv iti govindaṃ babhāṣe keśavaṃ tadā |  
 praṇamya śirasā kṛṣṇam apakrāntas tato raṇāt //[^1576] 111.12 //
 
-bhaktānām abhayaṃkaram | // 111.12cx1352-1 //
+bhaktānām abhayaṃkaram | 111.12c\*1352:1 ||
 
-vāsudevaṃ mahātmānaṃ | // 111.12cx1352-2 //
+vāsudevaṃ mahātmānaṃ | 111.12c\*1352:2 ||
 
 [^1577]
 
@@ -25319,13 +25319,13 @@ kṛṣṇabāṇāgnir udbhūto vivṛddhim upagacchati // 112.4 //
 sa dānavasahasrāṇi tasmin samaramūrdhani  
 yugāntāgnir ivārciṣmān dahamāno vyarājata //[^1578] 112.5 //
 
-tatrāśītisahasrāṇi nāgānāṃ nihatāni ca | // 112.5x1353-1 //
+tatrāśītisahasrāṇi nāgānāṃ nihatāni ca | 112.5\*1353:1 ||
 
-lakṣaṃ ca rathavṛndaṃ tu hataṃ keśavasāyakaiḥ || 112.5x1353-2 ||
+lakṣaṃ ca rathavṛndaṃ tu hataṃ keśavasāyakaiḥ || 112.5\*1353:2 ||
 
-aśvānāṃ śatasāhasram ayutaṃ pattināṃ tathā | // 112.5x1353-3 //
+aśvānāṃ śatasāhasram ayutaṃ pattināṃ tathā | 112.5\*1353:3 ||
 
-niḥśeṣitātha sā senā palāyanaparābhavat | // 112.5x1353-4 //
+niḥśeṣitātha sā senā palāyanaparābhavat | 112.5\*1353:4 ||
 
 tāṃ dīryamāṇāṃ mahatīṃ nānāpraharaṇodyatām  
 senāṃ bāṇaḥ samāsādya vārayan vākyam abravīt // 112.6 //
@@ -25351,75 +25351,75 @@ balaṃ bhagnaṃ samālokya vacanaṃ cedam abravīt // 112.12 //
 eṣa bāṇaḥ sthito yuddhe śaṃkaro 'yaṃ guhas tathā  
 kimarthaṃ yuddham utsṛjya bhavanto bhayamohitāḥ //[^1579] 112.13 //
 
-prāṇāṃs tyaktvā ca yudhyadhvaṃ sarve dānavapuṃgavāḥ |[^1580] // 112.13x1354 //
+prāṇāṃs tyaktvā ca yudhyadhvaṃ sarve dānavapuṃgavāḥ |[^1580] 112.13\*1354 ||
 
-evaṃ saṃstūyamānās te kumbhāṇḍena mahātmanā | // 112.13x1355-1 //
+evaṃ saṃstūyamānās te kumbhāṇḍena mahātmanā | 112.13\*1355:1 ||
 
-naiva tastambhire daityāḥ palāyanta samantataḥ |[^1581] // 112.13x1355-2 //
+naiva tastambhire daityāḥ palāyanta samantataḥ |[^1581] 112.13\*1355:2 ||
 
-evaṃ kumbhāṇḍavākyaṃ te śṛṇvanto bhayavihlavāḥ | // 112.13x1356-1 //
+evaṃ kumbhāṇḍavākyaṃ te śṛṇvanto bhayavihlavāḥ | 112.13\*1356:1 ||
 
-cakrāgnibhayavitrastāḥ sarve yānti diśo daśa || 112.13x1356-2 ||
+cakrāgnibhayavitrastāḥ sarve yānti diśo daśa || 112.13\*1356:2 ||
 
-bhagnaṃ balaṃ tato dṛṣṭvā kṛṣṇenāmitatejasā | // 112.13x1356-3 //
+bhagnaṃ balaṃ tato dṛṣṭvā kṛṣṇenāmitatejasā | 112.13\*1356:3 ||
 
-saṃraktanayanaḥ sthāṇur yuddhāya paryavartata || 112.13x1356-4 ||
+saṃraktanayanaḥ sthāṇur yuddhāya paryavartata || 112.13\*1356:4 ||
 
-bāṇasaṃrakṣaṇaṃ kartuṃ ratham āsthāya suprabham | // 112.13x1356-5 //
+bāṇasaṃrakṣaṇaṃ kartuṃ ratham āsthāya suprabham | 112.13\*1356:5 ||
 
-devaḥ kumāraś ca tathā rathenāgninibhena vai | // 112.13x1356-6 //
+devaḥ kumāraś ca tathā rathenāgninibhena vai | 112.13\*1356:6 ||
 
 [^1582]
 
 vaiśaṃpāyanaḥ
 
-tataḥ kruddho haraḥ sākṣād nadī khaṅgī paraśvadhī | // 112.13x1357-1 //
+tataḥ kruddho haraḥ sākṣād nadī khaṅgī paraśvadhī | 112.13\*1357:1 ||
 
-śūlī niṣaṅgī kavacī bāṇī kārmukavāñ śivaḥ | // 112.13x1357-2 //
+śūlī niṣaṅgī kavacī bāṇī kārmukavāñ śivaḥ | 112.13\*1357:2 ||
 
 nandīśvarasamāyuktaṃ ratham āsthāya vīryavān  
 saṃdaṣṭauṣṭhapuṭo rudraḥ pradhāvati yato hariḥ //[^1583] 112.14 //
 
-tasyānuyātā vetāḷāḥ piśācāś candramālinaḥ | // 112.14x1358-1 //
+tasyānuyātā vetāḷāḥ piśācāś candramālinaḥ | 112.14\*1358:1 ||
 
-pibantaḥ śoṇitaṃ bhūyaḥ karālā nirṇatodarāḥ | // 112.14x1358-2 //
+pibantaḥ śoṇitaṃ bhūyaḥ karālā nirṇatodarāḥ | 112.14\*1358:2 ||
 
 pibann iva tadākāśaṃ siṃhayukto mahāsvanaḥ  
 ratho bhāti ghanonmuktaḥ paurṇamāsyāṃ yathā śaśī //[^1584] 112.15 //
 
-tato gaṇasahasrais tu nānārūpair bhayāvahaiḥ | // 112.15x1359-1 //
+tato gaṇasahasrais tu nānārūpair bhayāvahaiḥ | 112.15\*1359:1 ||
 
-nadadbhir vividhān nādān ratho devasya so 'bhayāt || 112.15x1359-2 ||
+nadadbhir vividhān nādān ratho devasya so 'bhayāt || 112.15\*1359:2 ||
 
-ke cit siṃhamukhās tatra tathā vyāghramukhāś ca ha | // 112.15x1359-3 //
+ke cit siṃhamukhās tatra tathā vyāghramukhāś ca ha | 112.15\*1359:3 ||
 
-nāgāśvoṣṭramukhās tatra prāvepann abhipīḍitāḥ | // 112.15x1359-4 //
+nāgāśvoṣṭramukhās tatra prāvepann abhipīḍitāḥ | 112.15\*1359:4 ||
 
-vyālayajñopavītāś ca ke cit tatra mahābalāḥ || 112.15x1359-5 ||
+vyālayajñopavītāś ca ke cit tatra mahābalāḥ || 112.15\*1359:5 ||
 
-kharoṣṭragajavaktrāś ca aśvagrīvāś ca saṃsthitāḥ || 112.15x1359-6 ||
+kharoṣṭragajavaktrāś ca aśvagrīvāś ca saṃsthitāḥ || 112.15\*1359:6 ||
 
-chāgamārjāravaktrāś ca meṣavaktrās tathā pare | // 112.15x1359-7 //
+chāgamārjāravaktrāś ca meṣavaktrās tathā pare | 112.15\*1359:7 ||
 
-cīriṇaḥ śikhinaś cānye jaṭilordhvaśiroruhāḥ || 112.15x1359-8 ||
+cīriṇaḥ śikhinaś cānye jaṭilordhvaśiroruhāḥ || 112.15\*1359:8 ||
 
-bhagnāḥ paripatanti sma śaṅkhaduṃdubhinisvanaiḥ | // 112.15x1359-9 //
+bhagnāḥ paripatanti sma śaṅkhaduṃdubhinisvanaiḥ | 112.15\*1359:9 ||
 
-ke cit saumyamukhās tatra divyaiḥ śastrair alaṃkṛtāḥ || 112.15x1359-10 ||
+ke cit saumyamukhās tatra divyaiḥ śastrair alaṃkṛtāḥ || 112.15\*1359:10 ||
 
-nānāpuṣpakṛtāpīḍā nānāpraharaṇāyudhāḥ | // 112.15x1359-11 //
+nānāpuṣpakṛtāpīḍā nānāpraharaṇāyudhāḥ | 112.15\*1359:11 ||
 
-vāmanā vikaṭāś caiva siṃhavyāghraparicchadāḥ | // 112.15x1359-12 //
+vāmanā vikaṭāś caiva siṃhavyāghraparicchadāḥ | 112.15\*1359:12 ||
 
-rudhirārdramahādaṃṣṭrā mahāmāṃsabalipriyāḥ || 112.15x1359-13 ||
+rudhirārdramahādaṃṣṭrā mahāmāṃsabalipriyāḥ || 112.15\*1359:13 ||
 
-devaṃ saṃparivāryātha mahāśatrupramardanam | // 112.15x1359-14 //
+devaṃ saṃparivāryātha mahāśatrupramardanam | 112.15\*1359:14 ||
 
-līlāyamānās tiṣṭhanti saṃgrāmābhimukhonmukhāḥ || 112.15x1359-15 ||
+līlāyamānās tiṣṭhanti saṃgrāmābhimukhonmukhāḥ || 112.15\*1359:15 ||
 
-tato divyaṃ rathaṃ dṛṣṭvā rudrasyākliṣṭakarmaṇaḥ | // 112.15x1359-16 //
+tato divyaṃ rathaṃ dṛṣṭvā rudrasyākliṣṭakarmaṇaḥ | 112.15\*1359:16 ||
 
-kṛṣṇo garuḍam āsthāya yayau rudrāya saṃyuge | // 112.15x1359-17 //
+kṛṣṇo garuḍam āsthāya yayau rudrāya saṃyuge | 112.15\*1359:17 ||
 
 vainateyastham asyantam āyāntam agraṇīr haraḥ[^1585]  
 tiṣṭha tiṣṭheti covāca kruddho 'haṃkāragarvitaḥ ||  
@@ -25430,41 +25430,41 @@ hariṃ vivyādha kupito nārācānāṃ śatena saḥ // 112.16 //
 sa śarair arditas tena hareṇāmitraghātinā  
 harir jagrāha kupito hy āstraṃ pārjanyam uttamam //[^1586] 112.17 //
 
-pracacāla tato bhūmir viṣṇurudraprapīḍitā || 112.17x1361-1 ||
+pracacāla tato bhūmir viṣṇurudraprapīḍitā || 112.17\*1361:1 ||
 
-nāgāś cordhvamukhās tatra vicelur abhipīḍitāḥ | // 112.17x1361-2 //
+nāgāś cordhvamukhās tatra vicelur abhipīḍitāḥ | 112.17\*1361:2 ||
 
-parvatāḥ prastutās tatra jaladhārābhir āplutāḥ || 112.17x1361-3 ||
+parvatāḥ prastutās tatra jaladhārābhir āplutāḥ || 112.17\*1361:3 ||
 
-ke cin mumucire tatra śikharāṇi samantataḥ | // 112.17x1361-4 //
+ke cin mumucire tatra śikharāṇi samantataḥ | 112.17\*1361:4 ||
 
-diśaś ca vidiśaś caiva bhūmir ākāśam eva ca || 112.17x1361-5 ||
+diśaś ca vidiśaś caiva bhūmir ākāśam eva ca || 112.17\*1361:5 ||
 
-pradīptānīva dṛśyante sthāṇukṛṣṇasamāgame | // 112.17x1361-6 //
+pradīptānīva dṛśyante sthāṇukṛṣṇasamāgame | 112.17\*1361:6 ||
 
-samantataś ca nirghātāḥ patanti dharaṇītale || 112.17x1361-7 ||
+samantataś ca nirghātāḥ patanti dharaṇītale || 112.17\*1361:7 ||
 
-śivāś caivāśivān nādān nadante bhīmadarśanāḥ | // 112.17x1361-8 //
+śivāś caivāśivān nādān nadante bhīmadarśanāḥ | 112.17\*1361:8 ||
 
-vāsavaś cānadad ghoraṃ rudhiraṃ cāpy avarṣata || 112.17x1361-9 ||
+vāsavaś cānadad ghoraṃ rudhiraṃ cāpy avarṣata || 112.17\*1361:9 ||
 
-ulkā ca bāṇasainyasya mukhāny āvṛtya tiṣṭhati | // 112.17x1361-10 //
+ulkā ca bāṇasainyasya mukhāny āvṛtya tiṣṭhati | 112.17\*1361:10 ||
 
-na vavau mārutaś cāpi jyotīṃṣy ākulatām iyuḥ | // 112.17x1361-11 //
+na vavau mārutaś cāpi jyotīṃṣy ākulatām iyuḥ | 112.17\*1361:11 ||
 
-prabhāhīnāś ca oṣadhyo na caranty antarikṣagāḥ || 112.17x1361-12 ||
+prabhāhīnāś ca oṣadhyo na caranty antarikṣagāḥ || 112.17\*1361:12 ||
 
-etasminn antare brahmā sarvair devagaṇair vṛtaḥ | // 112.17x1361-13 //
+etasminn antare brahmā sarvair devagaṇair vṛtaḥ | 112.17\*1361:13 ||
 
-tripurāntakam udyantaṃ jñātvā rudram upāgamat || 112.17x1361-14 ||
+tripurāntakam udyantaṃ jñātvā rudram upāgamat || 112.17\*1361:14 ||
 
-gandharvāpsarasaś caiva yakṣā vidyādharās tathā | // 112.17x1361-15 //
+gandharvāpsarasaś caiva yakṣā vidyādharās tathā | 112.17\*1361:15 ||
 
-siddhacāraṇasaṃghāś ca paśyanto 'tha divi sthitāḥ || 112.17x1361-16 ||
+siddhacāraṇasaṃghāś ca paśyanto 'tha divi sthitāḥ || 112.17\*1361:16 ||
 
-tataḥ pārjanyam astraṃ tat kṣiptaṃ rudrāya viṣṇunā | // 112.17x1361-17 //
+tataḥ pārjanyam astraṃ tat kṣiptaṃ rudrāya viṣṇunā | 112.17\*1361:17 ||
 
-yayau jvalann atha tadā yato rudro rathe sthitaḥ | // 112.17x1361-18 //
+yayau jvalann atha tadā yato rudro rathe sthitaḥ | 112.17\*1361:18 ||
 
 tataḥ śatasahasrāṇi śarāṇāṃ nataparvaṇām  
 niṣpetuḥ sarvato digbhyo yato haratanus tataḥ // 112.18 //
@@ -25472,12 +25472,12 @@ niṣpetuḥ sarvato digbhyo yato haratanus tataḥ // 112.18 //
 athāgneyaṃ mahāraudram astram astravidāṃ varaḥ  
 mumoca ruṣito rudras tad adbhutam ivābhavat //[^1587] 112.19 //
 
-tato viśīrṇadehās te catvāro 'pi samantataḥ | // 112.19x1362 //
+tato viśīrṇadehās te catvāro 'pi samantataḥ | 112.19\*1362 ||
 
 tato viśīrṇadehās te catvāro 'pi samantataḥ  
 nādṛśyanta śaraiś channā dahyamānāś ca vahninā //[^1588] 112.20 //
 
-tato bhūtāni vitresur devāś ca bhayaviklavāḥ | // 112.20x1363 //
+tato bhūtāni vitresur devāś ca bhayaviklavāḥ | 112.20\*1363 ||
 
 siṃhanādaṃ tataś cakruḥ sarva evāsurottamāḥ  
 hato 'yam iti vijñāya āgneyāntarhite harau // 112.21 //
@@ -25490,12 +25490,12 @@ udyate vāruṇāstre tu vāsudevena dhīmatā[^1591]
 prayukte vāsudevena vāruṇāstre 'titejasi |  
 āgneyaṃ praśamaṃ yātam astraṃ vāruṇatejasā //[^1592] 112.23 //
 
-tasmin pratihate hy astre vāsudevena saṃyuge | // 112.23x1366 //
+tasmin pratihate hy astre vāsudevena saṃyuge | 112.23\*1366 ||
 
 paiśācaṃ rākṣasaṃ caiva raudram āṅgirasaṃ bhavaḥ  
 mumocāstrāṇi catvāri yugāntāgninibhāni saḥ //[^1593] 112.24 //
 
-vāsudevo 'pi cāstrāṇi dṛṣṭvā viprahitāni vai | // 112.24x1367 //
+vāsudevo 'pi cāstrāṇi dṛṣṭvā viprahitāni vai | 112.24\*1367 ||
 
 vāyavyam atha sāvitraṃ vāsavaṃ mohanaṃ tathā  
 atrāṇāṃ vāruṇārthāya vāsudevo mumoca ha // 112.25 //
@@ -25511,61 +25511,61 @@ diśaḥ pradudruvuḥ sarve bhayamohitalocanāḥ // 112.27 //
 
 vaiśaṃpāyana uvāca
 
-pramāthagaṇabhūyiṣṭhe sainye dīrṇe mahāsuraḥ | // 112.27x1369-1 //
+pramāthagaṇabhūyiṣṭhe sainye dīrṇe mahāsuraḥ | 112.27\*1369:1 ||
 
-nirjagāma tato bāṇo yuddhāyabhimukhas tvaran || 112.27x1369-2 ||
+nirjagāma tato bāṇo yuddhāyabhimukhas tvaran || 112.27\*1369:2 ||
 
-bhīmapraharaṇair ghorair daityendraiḥ sumahābalaiḥ | // 112.27x1369-3 //
+bhīmapraharaṇair ghorair daityendraiḥ sumahābalaiḥ | 112.27\*1369:3 ||
 
-vṛto mahārathair vīrair vajrīva surasattamaiḥ || 112.27x1369-4 ||
+vṛto mahārathair vīrair vajrīva surasattamaiḥ || 112.27\*1369:4 ||
 
-japyaiś ca mantraiś ca tathoṣadhībhir | // 112.27x1369-5 //
+japyaiś ca mantraiś ca tathoṣadhībhir | 112.27\*1369:5 ||
 
-mahātmanaḥ svastyayanaṃ pracakruḥ | // 112.27x1369-6 //
+mahātmanaḥ svastyayanaṃ pracakruḥ | 112.27\*1369:6 ||
 
-sa tatra vastrāṇi śubhāś ca gāvaḥ | // 112.27x1369-7 //
+sa tatra vastrāṇi śubhāś ca gāvaḥ | 112.27\*1369:7 ||
 
-phalāni puṣpāṇi tathaiva niṣkān || 112.27x1369-8 ||
+phalāni puṣpāṇi tathaiva niṣkān || 112.27\*1369:8 ||
 
-baleḥ suto brāhmaṇasattamebhyo | // 112.27x1369-9 //
+baleḥ suto brāhmaṇasattamebhyo | 112.27\*1369:9 ||
 
-dadau dhanāny āśu yathā dhaneśaḥ | // 112.27x1369-10 //
+dadau dhanāny āśu yathā dhaneśaḥ | 112.27\*1369:10 ||
 
-sahasrasūryo bahukiṃkiṇīkaḥ | // 112.27x1369-11 //
+sahasrasūryo bahukiṃkiṇīkaḥ | 112.27\*1369:11 ||
 
-parārdhyajāmbunadahemcitraḥ || 112.27x1369-12 ||
+parārdhyajāmbunadahemcitraḥ || 112.27\*1369:12 ||
 
-sahasracandrāyutatārakaś ca | // 112.27x1369-13 //
+sahasracandrāyutatārakaś ca | 112.27\*1369:13 ||
 
-ratho mahān agnir ivāvabhāti | // 112.27x1369-14 //
+ratho mahān agnir ivāvabhāti | 112.27\*1369:14 ||
 
-tam āsthito dānavasaṃgṛhītaṃ | // 112.27x1369-15 //
+tam āsthito dānavasaṃgṛhītaṃ | 112.27\*1369:15 ||
 
-mahādhvajaḥ kārmukadhṛk sa bāṇaḥ || 112.27x1369-16 ||
+mahādhvajaḥ kārmukadhṛk sa bāṇaḥ || 112.27\*1369:16 ||
 
-udvartayiṣyan yadupuṃgavānām | // 112.27x1369-17 //
+udvartayiṣyan yadupuṃgavānām | 112.27\*1369:17 ||
 
-atīva raudraṃ sa bibharti rūpaṃ | // 112.27x1369-18 //
+atīva raudraṃ sa bibharti rūpaṃ | 112.27\*1369:18 ||
 
-sa vegavān vīrarathaughasaṃkulo | // 112.27x1369-19 //
+sa vegavān vīrarathaughasaṃkulo | 112.27\*1369:19 ||
 
-viniryayau tān prati daityasāgaraḥ || 112.27x1369-20 ||
+viniryayau tān prati daityasāgaraḥ || 112.27\*1369:20 ||
 
-mahārṇavodbhūtataraṃgasaṃkulo | // 112.27x1369-21 //
+mahārṇavodbhūtataraṃgasaṃkulo | 112.27\*1369:21 ||
 
-yathārṇavo lokavināśanāya | // 112.27x1369-22 //
+yathārṇavo lokavināśanāya | 112.27\*1369:22 ||
 
-bhīmāni saṃtrāsakarair vapurbhis | // 112.27x1369-23 //
+bhīmāni saṃtrāsakarair vapurbhis | 112.27\*1369:23 ||
 
-tāny agrato bhānti balāni tasya || 112.27x1369-24 ||
+tāny agrato bhānti balāni tasya || 112.27\*1369:24 ||
 
-mahārathāny ucchritakārmukāṇi | // 112.27x1369-25 //
+mahārathāny ucchritakārmukāṇi | 112.27\*1369:25 ||
 
-saparvatānīva vanāni rājan | // 112.27x1369-26 //
+saparvatānīva vanāni rājan | 112.27\*1369:26 ||
 
-viniḥsṛtaḥ sāgaratoyavāsād | // 112.27x1369-27 //
+viniḥsṛtaḥ sāgaratoyavāsād | 112.27\*1369:27 ||
 
-atyadbhutaṃ cāhavaṃ draṣṭukāmaḥ || 112.27x1369-28 ||
+atyadbhutaṃ cāhavaṃ draṣṭukāmaḥ || 112.27\*1369:28 ||
 
 andhakārīkṛte loke pradīpte tryambake tadā  
 na nandī nāpi ca ratho na rudraḥ pratyadṛśyata // 112.28 //
@@ -25597,96 +25597,96 @@ vijñāyātha tadā viṣṇus tad evāstraṃ samādade ||
 dve hy astre praśamaṃ yāte dvābhyāṃ saṃdhārite tadā |  
 tripurāntakaraṃ bāṇaṃ jagrāha ca caturmukhaḥ //[^1597] 112.29 //
 
-agnimārutasomānāṃ viṣṇos tejaḥ samutthitam | // 112.29x1371-1 //
+agnimārutasomānāṃ viṣṇos tejaḥ samutthitam | 112.29\*1371:1 ||
 
-anenāhaṃ haniṣyāmi sabandhuṃ sasutaṃ raṇe || 112.29x1371-2 ||
+anenāhaṃ haniṣyāmi sabandhuṃ sasutaṃ raṇe || 112.29\*1371:2 ||
 
-iti matvā virūpākṣo dakṣayajñavināśanaḥ | // 112.29x1371-3 //
+iti matvā virūpākṣo dakṣayajñavināśanaḥ | 112.29\*1371:3 ||
 
 saṃdadhatkārmuke caiva kṣeptukāmas trilocanaḥ  
 vijñāto vāsudevena cittajñena mahātmanā //[^1598] 112.30 //
 
-bāṇenānena bhūteśo māṃ hantuṃ kila niścitaḥ | // 112.30x1372-1 //
+bāṇenānena bhūteśo māṃ hantuṃ kila niścitaḥ | 112.30\*1372:1 ||
 
-iti matvā tadā kṛṣṇaḥ pratikāraṃ samārabhat | // 112.30x1372-2 //
+iti matvā tadā kṛṣṇaḥ pratikāraṃ samārabhat | 112.30\*1372:2 ||
 
 jṛmbhaṇaṃ nām so 'py astraṃ jagrāha puruṣottamaḥ[^1599]  
 tenāstreṇa tadā kṛṣṇo mantrapūtena keśavaḥ |  
 haraṃ saṃjṛmbhayām āsa kṣiprakārī mahābalaḥ //[^1600] 112.31 //
 
-vijṛmbhaṇaṃ nāma tataḥ so 'straṃ jagrāha keśavaḥ | // 112.31x1374-1 //
+vijṛmbhaṇaṃ nāma tataḥ so 'straṃ jagrāha keśavaḥ | 112.31\*1374:1 ||
 
-vijṛmbhayām āsa haraṃ tenāstreṇa mahābalaḥ |[^1601] // 112.31x1374-2 //
+vijṛmbhayām āsa haraṃ tenāstreṇa mahābalaḥ |[^1601] 112.31\*1374:2 ||
 
-saśaraḥ sadhanuś caiva haras tenāśu jṛmbhitaḥ | // 112.31x1375-1 //
+saśaraḥ sadhanuś caiva haras tenāśu jṛmbhitaḥ | 112.31\*1375:1 ||
 
-saṃjñāṃ na lebhe bhagavān vijetāsurarakṣasām || 112.31x1375-2 ||
+saṃjñāṃ na lebhe bhagavān vijetāsurarakṣasām || 112.31\*1375:2 ||
 
-saśaraṃ sadhanuṣkaṃ ca dṛṣtvātmānaṃ vijṛmbhitam |[^1602][^1603] // 112.31x1375-3 //
+saśaraṃ sadhanuṣkaṃ ca dṛṣtvātmānaṃ vijṛmbhitam |[^1602][^1603] 112.31\*1375:3 ||
 
-balonmatto 'tha bāṇo 'sau śarvaṃ codayate 'sakṛt | // 112.31x1376-1 //
+balonmatto 'tha bāṇo 'sau śarvaṃ codayate 'sakṛt | 112.31\*1376:1 ||
 
-sṛṣṭim anyāṃ sṛjasveti tadā darpavivṛddhaye || 112.31x1376-2 ||
+sṛṣṭim anyāṃ sṛjasveti tadā darpavivṛddhaye || 112.31\*1376:2 ||
 
-śaktim anyāṃ sṛjann eva tadā darpavivṛddhaye |[^1604] // 112.31x1376-3 //
+śaktim anyāṃ sṛjann eva tadā darpavivṛddhaye |[^1604] 112.31\*1376:3 ||
 
-tato nanāda bhūtātmā snigdhagambhīranisvanaḥ | // 112.31x1377-1 //
+tato nanāda bhūtātmā snigdhagambhīranisvanaḥ | 112.31\*1377:1 ||
 
-pradhmāpayām āsa tadā kṛṣṇaḥ śaṅkhaṃ mahābalaḥ |[^1605] // 112.31x1377-2 //
+pradhmāpayām āsa tadā kṛṣṇaḥ śaṅkhaṃ mahābalaḥ |[^1605] 112.31\*1377:2 ||
 
-jṛmbhite ca hare tasmiñ śaṅkhaṃ dadhmau sa keśavaḥ |[^1606] // 112.31x1378-1 //
+jṛmbhite ca hare tasmiñ śaṅkhaṃ dadhmau sa keśavaḥ |[^1606] 112.31\*1378:1 ||
 
-śārṅgaṃ ca kūjayām āsa siṃhanādaṃ vyanīnadat || 112.31x1378-2 ||
+śārṅgaṃ ca kūjayām āsa siṃhanādaṃ vyanīnadat || 112.31\*1378:2 ||
 
-pāravaśyaṃ samāyātaḥ śūlī jṛmbhaṇatejasā | // 112.31x1378-3 //
+pāravaśyaṃ samāyātaḥ śūlī jṛmbhaṇatejasā | 112.31\*1378:3 ||
 
 pāñcajanyasya ghoṣeṇa śārṅgavisphūrjitena ca  
 devaṃ vijṛmbhitaṃ dṛṣṭvā sarvabhūtāni tatrasuḥ //[^1607] 112.32 //
 
-dānavāś ca tathā yānti diśo 'tha vidiśo 'pi ca | // 112.32x1379-1 //
+dānavāś ca tathā yānti diśo 'tha vidiśo 'pi ca | 112.32\*1379:1 ||
 
-bāṇaś cāpi tadā rājan bhītabhītaḥ samāśvasat || 112.32x1379-2 ||
+bāṇaś cāpi tadā rājan bhītabhītaḥ samāśvasat || 112.32\*1379:2 ||
 
-tato hāhākṛtaṃ sainyaṃ paśyataḥ śūlinas tadā | // 112.32x1379-3 //
+tato hāhākṛtaṃ sainyaṃ paśyataḥ śūlinas tadā | 112.32\*1379:3 ||
 
-kiṃ kurmaḥ kva gamiṣyāma iti dānavasattamāḥ | // 112.32x1379-4 //
+kiṃ kurmaḥ kva gamiṣyāma iti dānavasattamāḥ | 112.32\*1379:4 ||
 
-sthitāś ca vimukhā rājan kartavye mūḍhacetasaḥ || 112.32x1379-5 ||
+sthitāś ca vimukhā rājan kartavye mūḍhacetasaḥ || 112.32\*1379:5 ||
 
-atha rudro 'pi sahasā jṛmbhaṇāstreṇa mohitaḥ | // 112.32x1379-6 //
+atha rudro 'pi sahasā jṛmbhaṇāstreṇa mohitaḥ | 112.32\*1379:6 ||
 
-kṛtyākṛtyavimūḍhātmā na kiṃ cid pratyapadyata || 112.32x1379-7 ||
+kṛtyākṛtyavimūḍhātmā na kiṃ cid pratyapadyata || 112.32\*1379:7 ||
 
-dhyāthātho manasā tātaṃ bhaktigrāhyam atīndriyam | // 112.32x1379-8 //
+dhyāthātho manasā tātaṃ bhaktigrāhyam atīndriyam | 112.32\*1379:8 ||
 
-parāt parataraṃ viṣṇuṃ sarvalokeśvareśvaram | // 112.32x1379-9 //
+parāt parataraṃ viṣṇuṃ sarvalokeśvareśvaram | 112.32\*1379:9 ||
 
-nārāyaṇaṃ prabhuṃ kṛṣṇam anantaṃ puruṣottamam || 112.32x1379-10 ||
+nārāyaṇaṃ prabhuṃ kṛṣṇam anantaṃ puruṣottamam || 112.32\*1379:10 ||
 
-yadi dharmo bhavej jyāyān yuktaṃ madapasarpaṇam | // 112.32x1379-11 //
+yadi dharmo bhavej jyāyān yuktaṃ madapasarpaṇam | 112.32\*1379:11 ||
 
-iti dhyātvā haraḥ śīghraṃ tasmād deśād apākramat | // 112.32x1379-12 //
+iti dhyātvā haraḥ śīghraṃ tasmād deśād apākramat | 112.32\*1379:12 ||
 
 [^1608]
 
 janamejaya uvāca
 
-apayāte tato deve kṛṣṇe caiva mahātmani | // 112.32x1380-1 //
+apayāte tato deve kṛṣṇe caiva mahātmani | 112.32\*1380:1 ||
 
-punaś cāsīt kathaṃ yuddhaṃ pareṣāṃ lomaharṣaṇam | // 112.32x1380-2 //
+punaś cāsīt kathaṃ yuddhaṃ pareṣāṃ lomaharṣaṇam | 112.32\*1380:2 ||
 
 kumbhāṇḍasaṃgṛhītāśve rathe tiṣṭhan guhas tadā  
 abhidudrāva kṛṣṇaṃ ca balaṃ pradyumnam eva ca //[^1609] 112.33 //
 
-tataḥ śaraśatair ugrais tān vivyādha raṇe guhaḥ |[^1610] // 112.33x1381 //
+tataḥ śaraśatair ugrais tān vivyādha raṇe guhaḥ |[^1610] 112.33\*1381 ||
 
-amarṣaroṣasaṃkruddhaḥ kumārapravaro nadan |[^1611] // 112.33x1382 //
+amarṣaroṣasaṃkruddhaḥ kumārapravaro nadan |[^1611] 112.33\*1382 ||
 
-śarāṇāṃ śatasāhasrair vivyādha samare guhaḥ | // 112.33x1383-1 //
+śarāṇāṃ śatasāhasrair vivyādha samare guhaḥ | 112.33\*1383:1 ||
 
-vāsudevaṃ sahasreṇa śatena balam eva ca | // 112.33x1383-2 //
+vāsudevaṃ sahasreṇa śatena balam eva ca | 112.33\*1383:2 ||
 
-pradyumnaṃ bāṇasāhasrair jaghāna samare guhaḥ | // 112.33x1383-3 //
+pradyumnaṃ bāṇasāhasrair jaghāna samare guhaḥ | 112.33\*1383:3 ||
 
 śaraughācitagātrās te trayastraya ivāgnayaḥ  
 śoṇitaughaplutair gātraiḥ pratyayudhyan guhaṃ tadā // 112.34 //
@@ -25694,16 +25694,16 @@ pradyumnaṃ bāṇasāhasrair jaghāna samare guhaḥ | // 112.33x1383-3 //
 tatas te yuddhamārgajñās trayas tribhir anuttamaiḥ  
 vāyavyāgneyapārjanyair bibhidur dīptatejasaḥ //[^1612] 112.35 //
 
-tān astrāṃs tribhir evāstrair vinivārya sa pāvakiḥ | // 112.35x1384-1 //
+tān astrāṃs tribhir evāstrair vinivārya sa pāvakiḥ | 112.35\*1384:1 ||
 
-śailavāruṇasāvitrais tān sa vivyādha sāyakaiḥ | // 112.35x1384-2 //
+śailavāruṇasāvitrais tān sa vivyādha sāyakaiḥ | 112.35\*1384:2 ||
 
 tasya dīptaśaraughasya dīptacāpadharasya ca  
 śaraughān astramāyābhir grasanti sma mahātmanaḥ //[^1613] 112.36 //
 
-bāṇaughe vivṛte tasmin paramakrodhadīpitaḥ |[^1614] // 112.36x1385 //
+bāṇaughe vivṛte tasmin paramakrodhadīpitaḥ |[^1614] 112.36\*1385 ||
 
-yadā tadā guhaḥ kruddhaḥ prajvalann iva tejasā | // 112.36x1386 //
+yadā tadā guhaḥ kruddhaḥ prajvalann iva tejasā | 112.36\*1386 ||
 
 astraṃ brahmaśiro nāma kālakalpaṃ durāsadam  
 saṃdaṣṭauṣṭhapuṭaḥ saṃkhye jagrāha sa guhas tadā // 112.37 //
@@ -25711,7 +25711,7 @@ saṃdaṣṭauṣṭhapuṭaḥ saṃkhye jagrāha sa guhas tadā // 112.37 //
 prayukte brahmaśirasi sahasrāṃśusamaprabhe  
 ugre paramadurdharṣe lokakṣayakare tadā //[^1615] 112.38 //
 
-pradhāvan sarvabhūtāni dahyamānāni sarvataḥ | // 112.38x1387 //
+pradhāvan sarvabhūtāni dahyamānāni sarvataḥ | 112.38\*1387 ||
 
 mahābhūteṣu sarveṣu pradhāvatsu tatastataḥ[^1616]  
 astratejaḥpramūḍhe tu viṣaṇṇe jagati prabhuḥ |  
@@ -25726,25 +25726,25 @@ meghair ivātapāpāye savitur maṇḍalaṃ mahat // 112.41 //
 tato niṣprabhatāṃ yāte naṣṭavīrye mahaujasi  
 tasmin brahmaśirasy astre śaktiṃ jagrāha kāñcanīm //[^1617] 112.42 //
 
-krodhasaṃraktalocanaḥ | // 112.42cx1389-1 //
+krodhasaṃraktalocanaḥ | 112.42c\*1389:1 ||
 
-guhaḥ prajajvāla raṇe haviṣevāgnir ulbaṇaḥ || 112.42cx1389-2 ||
+guhaḥ prajajvāla raṇe haviṣevāgnir ulbaṇaḥ || 112.42c\*1389:2 ||
 
-śatrughīṃ jvalitāṃ divyāṃ |[^1618] // 112.42cx1389-3 //
+śatrughīṃ jvalitāṃ divyāṃ |[^1618] 112.42c\*1389:3 ||
 
-amoghāṃ dayitāṃ ghorāṃ sarvalokabhayāvahām | // 112.42x1390 //
+amoghāṃ dayitāṃ ghorāṃ sarvalokabhayāvahām | 112.42\*1390 ||
 
 maholkām iva tāṃ dīptāṃ yugāntāgnisamaprabhām  
 ghaṇṭāmālākulāṃ śaktiṃ cikṣepa ruṣito guhaḥ //[^1619] 112.43 //
 
-nanāda balavac cāpi nādaṃ śatrubhayaṃkaram || 112.43x1391-1 ||
+nanāda balavac cāpi nādaṃ śatrubhayaṃkaram || 112.43\*1391:1 ||
 
-sā ca kṣiptā tadā tena brahmaṇyena mahātmanā | // 112.43x1391-2 //
+sā ca kṣiptā tadā tena brahmaṇyena mahātmanā | 112.43\*1391:2 ||
 
 jṛmbhamāṇeva gagane saṃpradīptamukhī tataḥ  
 āghāvantī mahāśaktiḥ kṛṣṇasya vadhakāṅkṣiṇī //[^1620] 112.44 //
 
-tato vidyādharāḥ sarve gandharvā ṛṣayas tathā | // 112.44x1392 //
+tato vidyādharāḥ sarve gandharvā ṛṣayas tathā | 112.44\*1392 ||
 
 bhṛśaṃ viṣaṇṇāḥ sendrāś ca sarvāmarapurogamāḥ  
 śaktiṃ prajvalitāṃ dṛṣṭvā dagdhaḥ kṛṣṇa iti bruvan // 112.45 //
@@ -25758,9 +25758,9 @@ siṃhanādaṃ tataś cakruḥ sarve devāḥ savāsavāḥ // 112.47 //
 tato deveṣu nardatsu vāsudevaḥ pratāpavān  
 punaś cakraṃ sa jagrāha bhūtāntakaraṇaṃ tadā //[^1621] 112.48 //
 
-musalaṃ lāṅgalaṃ caiva jagrāha ruṣito balaḥ | // 112.48x1393-1 //
+musalaṃ lāṅgalaṃ caiva jagrāha ruṣito balaḥ | 112.48\*1393:1 ||
 
-tato bhīmo guho devaḥ kartavye vismṛto 'bhavat | // 112.48x1393-2 //
+tato bhīmo guho devaḥ kartavye vismṛto 'bhavat | 112.48\*1393:2 ||
 
 vyāvidhyamāne cakre tu kṛṣṇenāmitatejasā[^1622]  
 kumārarakṣaṇārthāya vibhajya svatanuṃ tadā |  
@@ -25775,108 +25775,108 @@ digvāsā vikaṭā dhūmrā karāḷā nirṇatodarī |
 bāhū prasārya sahasā grasantīvāmbaraṃ mahat |  
 apagacchāpagaccha tvaṃ dhigdhig ity eva so 'bravīt //[^1626] 112.49 //
 
-kim evaṃ kuruṣe vighnaṃ niścitasya vadhaṃ prati || 112.49x1398-1 ||
+kim evaṃ kuruṣe vighnaṃ niścitasya vadhaṃ prati || 112.49\*1398:1 ||
 
 vaiśaṃpāyana uvāca
 
-śrutvaiva vacanaṃ tasya kauṭavī tu tadā vibho | // 112.49x1398-2 //
+śrutvaiva vacanaṃ tasya kauṭavī tu tadā vibho | 112.49\*1398:2 ||
 
-naiva vāsaḥ samādhatte kumāraparirakṣaṇāt | // 112.49x1398-3 //
+naiva vāsaḥ samādhatte kumāraparirakṣaṇāt | 112.49\*1398:3 ||
 
 [^1627]
 
 bhagavān uvāca
 
-apavāhya guhaṃ śīghram apayāhi raṇājirāt | // 112.49x1399-1 //
+apavāhya guhaṃ śīghram apayāhi raṇājirāt | 112.49\*1399:1 ||
 
-svasti hy evaṃ bhaved adya mokṣyase yotsyatā mayā || 112.49x1399-2 ||
+svasti hy evaṃ bhaved adya mokṣyase yotsyatā mayā || 112.49\*1399:2 ||
 
-tāṃ ca dṛṣṭvā sthitāṃ devo hariḥ saṃgrāmamūrdhani | // 112.49x1399-3 //
+tāṃ ca dṛṣṭvā sthitāṃ devo hariḥ saṃgrāmamūrdhani | 112.49\*1399:3 ||
 
-saṃjahāra tataś cakraṃ bhagavān vāsavānujaḥ || 112.49x1399-4 ||
+saṃjahāra tataś cakraṃ bhagavān vāsavānujaḥ || 112.49\*1399:4 ||
 
-evam ukte tu vacane devadevena dhīmatā | // 112.49x1399-5 //
+evam ukte tu vacane devadevena dhīmatā | 112.49\*1399:5 ||
 
-apavāhya guhaṃ devī harasāṃnidhyam āgatā || 112.49x1399-6 ||
+apavāhya guhaṃ devī harasāṃnidhyam āgatā || 112.49\*1399:6 ||
 
-etasminn antare caiva vartamāne mahābhaye | // 112.49x1399-7 //
+etasminn antare caiva vartamāne mahābhaye | 112.49\*1399:7 ||
 
-kumāre rakṣite devyā bāṇas taṃ deśam āyayau || 112.49x1399-8 ||
+kumāre rakṣite devyā bāṇas taṃ deśam āyayau || 112.49\*1399:8 ||
 
-apayātaṃ guhaṃ dṛṣṭvā muktaṃ kṛṣṇena saṃyugāt | // 112.49x1399-9 //
+apayātaṃ guhaṃ dṛṣṭvā muktaṃ kṛṣṇena saṃyugāt | 112.49\*1399:9 ||
 
-bāṇas cintayate tatra svayaṃ yotsyāmi mādhavam |[^1628] // 112.49x1399-10 //
+bāṇas cintayate tatra svayaṃ yotsyāmi mādhavam |[^1628] 112.49\*1399:10 ||
 
-tasmād vaktrākṣi gacha tvaṃ yataḥ skandopagachati | // 112.49x1399A-1 //
+tasmād vaktrākṣi gacha tvaṃ yataḥ skandopagachati | 112.49\*1399A:1 ||
 
-etad eva paraṃ tasya bhaviṣyati na saṃśayaḥ | // 112.49x1399A-2 //
+etad eva paraṃ tasya bhaviṣyati na saṃśayaḥ | 112.49\*1399A:2 ||
 
 [^1629]
 
 vaiśaṃpāyana uvāca
 
-bhūtakṣayagaṇās tatra bāṇānīkaṃ ca sarvaśaḥ | // 112.49x1400-1 //
+bhūtakṣayagaṇās tatra bāṇānīkaṃ ca sarvaśaḥ | 112.49\*1400:1 ||
 
-diśaḥ pradudruvuḥ sarve bhayamohitalocanāḥ || 112.49x1400-2 ||
+diśaḥ pradudruvuḥ sarve bhayamohitalocanāḥ || 112.49\*1400:2 ||
 
-pramāthagaṇabhūyiṣṭhe sainye dīrṇe mahāsuraḥ | // 112.49x1400-3 //
+pramāthagaṇabhūyiṣṭhe sainye dīrṇe mahāsuraḥ | 112.49\*1400:3 ||
 
-nirjagāma tato bāṇo yuddhāyābhimukhas tvaran || 112.49x1400-4 ||
+nirjagāma tato bāṇo yuddhāyābhimukhas tvaran || 112.49\*1400:4 ||
 
-bhīmapraharaṇair ghorair daityendraiḥ sumahārathaiḥ | // 112.49x1400-5 //
+bhīmapraharaṇair ghorair daityendraiḥ sumahārathaiḥ | 112.49\*1400:5 ||
 
-mahābalair mahāvīrair vajrīva surasattamaiḥ || 112.49x1400-6 ||
+mahābalair mahāvīrair vajrīva surasattamaiḥ || 112.49\*1400:6 ||
 
-purohitāḥ śatruvadhaṃ vadantas | // 112.49x1400-7 //
+purohitāḥ śatruvadhaṃ vadantas | 112.49\*1400:7 ||
 
-tathaiva cānye śrutaśīlavṛddhāḥ | // 112.49x1400-8 //
+tathaiva cānye śrutaśīlavṛddhāḥ | 112.49\*1400:8 ||
 
-japaiś ca mantraiś ca tathauṣadhībhir | // 112.49x1400-9 //
+japaiś ca mantraiś ca tathauṣadhībhir | 112.49\*1400:9 ||
 
-mahātmanaḥ svastyayanaṃ pracakruḥ |[^1630] // 112.49x1400-10 //
+mahātmanaḥ svastyayanaṃ pracakruḥ |[^1630] 112.49\*1400:10 ||
 
-śaśāpa caināṃ ruṣito yaś ca māṃ bhaktisaṃyutaḥ | // 112.49x1401-1 //
+śaśāpa caināṃ ruṣito yaś ca māṃ bhaktisaṃyutaḥ | 112.49\*1401:1 ||
 
-dvādaśābdaṃ namas kuryāt tenābhūd yat phalaṃ mahat || 112.49x1401-2 ||
+dvādaśābdaṃ namas kuryāt tenābhūd yat phalaṃ mahat || 112.49\*1401:2 ||
 
-tadā saṃdarśanāt tasya tat phalaṃ naśyatāṃ mahat | // 112.49x1401-3 //
+tadā saṃdarśanāt tasya tat phalaṃ naśyatāṃ mahat | 112.49\*1401:3 ||
 
-sadā digambarā bhūyas tiṣṭha vā tvaṃ yatheṣṭataḥ || 112.49x1401-4 ||
+sadā digambarā bhūyas tiṣṭha vā tvaṃ yatheṣṭataḥ || 112.49\*1401:4 ||
 
-ity uktvā devadevo 'pi vihāya guham acyutaḥ | // 112.49x1401-5 //
+ity uktvā devadevo 'pi vihāya guham acyutaḥ | 112.49\*1401:5 ||
 
-parāvṛtya sthitas tūrṇaṃ sabalaḥ sasutas tadā |[^1631] // 112.49x1401-6 //
+parāvṛtya sthitas tūrṇaṃ sabalaḥ sasutas tadā |[^1631] 112.49\*1401:6 ||
 
-tadāprabhṛti rājendra digvāsāḥ sābhavat tadā |[^1632] // 112.49x1402 //
+tadāprabhṛti rājendra digvāsāḥ sābhavat tadā |[^1632] 112.49\*1402 ||
 
-apākrāmad guho yuddhād yuddhāyaiva ca keśavaḥ | // 112.49x1403-1 //
+apākrāmad guho yuddhād yuddhāyaiva ca keśavaḥ | 112.49\*1403:1 ||
 
-rāmapradyumnasaṃyukto garuḍe garuḍadhvajaḥ || 112.49x1403-2 ||
+rāmapradyumnasaṃyukto garuḍe garuḍadhvajaḥ || 112.49\*1403:2 ||
 
 vaiśaṃpāyanaḥ
 
-nirjite ca jvare tasmin hare caiva guhe tadā | // 112.49x1403-3 //
+nirjite ca jvare tasmin hare caiva guhe tadā | 112.49\*1403:3 ||
 
 tatas tūryapraṇādaiś ca bherīṇāṃ ca mahāsvanaiḥ  
 siṃhanādaiś ca daityānāṃ bāṇaḥ kṛṣṇam abhidravat //[^1633] 112.50 //
 
-śaktīś caiva gadāś caiva cāpāni vividhāni ca | // 112.50x1404-1 //
+śaktīś caiva gadāś caiva cāpāni vividhāni ca | 112.50\*1404:1 ||
 
-parighāṃś ca mahāghorāṃś cakrāṇi ca bahūni ca | // 112.50x1404-2 //
+parighāṃś ca mahāghorāṃś cakrāṇi ca bahūni ca | 112.50\*1404:2 ||
 
-bāṇānāṃ dhārayām āsa sahasram amitaujasām |[^1634] // 112.50x1404-3 //
+bāṇānāṃ dhārayām āsa sahasram amitaujasām |[^1634] 112.50\*1404:3 ||
 
-dṛṣṭvā bāṇaṃ tu niryātaṃ yuddhāyaiva vyavasthitam | // 112.50x1405-1 //
+dṛṣṭvā bāṇaṃ tu niryātaṃ yuddhāyaiva vyavasthitam | 112.50\*1405:1 ||
 
-āruhya garuḍaṃ kṛṣṇo bāṇāyābhimukho yayau | // 112.50x1405-2 //
+āruhya garuḍaṃ kṛṣṇo bāṇāyābhimukho yayau | 112.50\*1405:2 ||
 
 āyāntam atha taṃ dṛṣṭvā yadūnām ṛṣabhaṃ raṇe[^1635]  
 gatvātha kiṃ cid dṛṣṭvaiva svabalaṃ keśavaṃ tadā |  
 vainateyasamārūḍhaṃ kṛṣṇam apratimaujasam //[^1636] 112.51 //
 
-atha nāṇas tu taṃ dṛṣṭvā pramukhe pratyupasthitam | // 112.51x1407-1 //
+atha nāṇas tu taṃ dṛṣṭvā pramukhe pratyupasthitam | 112.51\*1407:1 ||
 
-uvāca vacanaṃ kruddho vāsudevaṃ tarasvinam | // 112.51x1407-2 //
+uvāca vacanaṃ kruddho vāsudevaṃ tarasvinam | 112.51\*1407:2 ||
 
 bāṇa uvāca
 
@@ -25896,9 +25896,9 @@ dvārakāṃ śoṇitapure nihataḥ saṃsmariṣyasi // 112.55 //
 nānāpraharaṇopetaṃ nānāṅgadavibhūṣitam  
 adya bāhusahasraṃ me koṭibhūtaṃ niśāmaya //[^1638] 112.56 //
 
-nāhaṃ guho na ca haro na jvaro nāpi cāgnayaḥ | // 112.56x1409-1 //
+nāhaṃ guho na ca haro na jvaro nāpi cāgnayaḥ | 112.56\*1409:1 ||
 
-baliputraṃ tu māṃ viddhi bāṇam apratimaṃ raṇe | // 112.56x1409-2 //
+baliputraṃ tu māṃ viddhi bāṇam apratimaṃ raṇe | 112.56\*1409:2 ||
 
 garjatas tasya vākyaughāḥ samudrād iva sindhavaḥ[^1639]  
 parākramarasopetā mattebhād iva śīkarāḥ |  
@@ -25907,11 +25907,11 @@ niścaranti mahāghorā vātoddhūtā ivormayaḥ // 112.57 //
 roṣaparyākule caiva netre tasya babhūvatuḥ  
 jagad didhakṣann iva khe mahāsūrya ivoditau //[^1640] 112.58 //
 
-apiban mṛtyunāviṣṭaḥ kṛṣṇo bāṇam abhidravat || 112.58x1411-1 ||
+apiban mṛtyunāviṣṭaḥ kṛṣṇo bāṇam abhidravat || 112.58\*1411:1 ||
 
-kṣobhavisphūrjite tasya raktanetre babhūvatuḥ | // 112.58x1411-2 //
+kṣobhavisphūrjite tasya raktanetre babhūvatuḥ | 112.58\*1411:2 ||
 
-jagad didhakṣū yugapan mahāsūryāvivoditau | // 112.58x1411-3 //
+jagad didhakṣū yugapan mahāsūryāvivoditau | 112.58\*1411:3 ||
 
 bhagavān uvāca
 
@@ -25924,12 +25924,12 @@ bhavān eva jayen nityaṃ bahvabaddhaṃ prabhāṣase // 112.60 //
 ehy ehi jaya māṃ bāṇa jito vā vasudhātale  
 cirāyāvāṅmukho dīnaḥ patitaḥ śeṣyase 'sura //[^1641] 112.61 //
 
-kākagṛdhrabaḷaiś caiva sarvataḥ pāṭito 'tha vā | // 112.61x1412 //
+kākagṛdhrabaḷaiś caiva sarvataḥ pāṭito 'tha vā | 112.61\*1412 ||
 
 ity evam uktvā vacanaṃ marmabhedibhir āśugaiḥ  
 nirbibheda raṇe kṛṣṇas tv amoghair dīptatejasaiḥ //[^1642] 112.62 //
 
-vinirbhinnas tu kṛṣṇena mārgaṇairmarmabhedibhiḥ | // 112.62x1413 //
+vinirbhinnas tu kṛṣṇena mārgaṇairmarmabhedibhiḥ | 112.62\*1413 ||
 
 smayan bāṇas tataḥ kṛṣṇaṃ śaravarṣair avākirat  
 jvaladbhir iva saṃsaktais tasmin yuddhe sudāruṇe // 112.63 //
@@ -25946,9 +25946,9 @@ tatas tu samare hantuṃ hiraṇyakaśipor yathā |[^1646]
 sahasrabāhunā sārdham aṣṭabāhur ayudhyata |  
 bāṇena saha saṃgamya śaṅkhacakragadādharaḥ //[^1647] 112.66 //
 
-lāghavaṃ vīkṣya kṛṣṇasya balisūnū ruṣānvitaḥ |[^1648] // 112.66x1418 //
+lāghavaṃ vīkṣya kṛṣṇasya balisūnū ruṣānvitaḥ |[^1648] 112.66\*1418 ||
 
-mumocāstraṃ tadā yuddhe kṛṣṇo bāṇaḥ pratāpavān | // 112.66x1419 //
+mumocāstraṃ tadā yuddhe kṛṣṇo bāṇaḥ pratāpavān | 112.66\*1419 ||
 
 yad astraṃ paramaṃ divyaṃ tapasā nirmitaṃ mahat  
 tad apratihitaṃ yuddhe sarvaśatrunibarhaṇam  
@@ -25957,9 +25957,9 @@ brahmaṇā vihitaṃ pūrvaṃ tan mumoca baleḥ sutaḥ // 112.67 //
 tasmin mukte diśaḥ sarvās tamopahatamaṇḍalāḥ  
 prādur āsaṃs tato raudrā na prājñāyata kiṃ cana //[^1649] 112.68 //
 
-... sughorāṇi ca sarvaśaḥ | // 112.68cx1420-1 //
+... sughorāṇi ca sarvaśaḥ | 112.68c\*1420:1 ||
 
-tamasā saṃvṛte loke ... | // 112.68cx1420-2 //
+tamasā saṃvṛte loke ... | 112.68c\*1420:2 ||
 
 sādhu sādhv iti bāṇaṃ tu pūjayanti sma dānavāḥ  
 aho dhig iti devānāṃ carate vāg udīritā // 112.69 //
@@ -25973,9 +25973,9 @@ astre vimukte bāṇena dahyamāne ca keśave // 112.71 //
 tato 'straṃ sumahāvegaṃ jagrāha madhusūdanaḥ  
 pārjanyaṃ nāma bhagavān yamāntakanibhaṃ raṇe //[^1650] 112.72 //
 
-tato vitimire loke sa cāgniḥ praśamaṃ gataḥ | // 112.72x1421-1 //
+tato vitimire loke sa cāgniḥ praśamaṃ gataḥ | 112.72\*1421:1 ||
 
-dānavā moghasaṃkalpāḥ sarve 'bhuvaṃs tadā bhṛśam | // 112.72x1421-2 //
+dānavā moghasaṃkalpāḥ sarve 'bhuvaṃs tadā bhṛśam | 112.72\*1421:2 ||
 
 dānavāstraṃ praśāntaṃ tu parjanyāstre 'bhimantrite  
 tato devagaṇāḥ sarve praṇedur jahṛṣus tadā // 112.73 //
@@ -25987,41 +25987,41 @@ musalaiḥ paṭṭisaiś caiva śūlam udgarakasmaraiḥ // 112.74 //
 tasya tāṃ tarasā sarvāṃ bāṇavṛṣṭiṃ samudyatām  
 punaḥ saṃvārayām āsa keśavaḥ śatrusūdanaḥ //[^1651] 112.75 //
 
-keśavasya tu bāṇena vartamāne mahāhave || 112.75x1422-1 ||
+keśavasya tu bāṇena vartamāne mahāhave || 112.75\*1422:1 ||
 
-tasya śārṅgavinirmuktaiḥ śarair aśanisaṃnibhaiḥ | // 112.75x1422-2 //
+tasya śārṅgavinirmuktaiḥ śarair aśanisaṃnibhaiḥ | 112.75\*1422:2 ||
 
-tilaśas tad rathaṃ cakre sāśvadhvajapatākinam || 112.75x1422-3 ||
+tilaśas tad rathaṃ cakre sāśvadhvajapatākinam || 112.75\*1422:3 ||
 
-ciccheda kavacaṃ kāyān mukuṭaṃ ca mahāprabham | // 112.75x1422-4 //
+ciccheda kavacaṃ kāyān mukuṭaṃ ca mahāprabham | 112.75\*1422:4 ||
 
-kārmukaṃ ca mahātejā hastāc cāpaṃ ca keśavaḥ || 112.75x1422-5 ||
+kārmukaṃ ca mahātejā hastāc cāpaṃ ca keśavaḥ || 112.75\*1422:5 ||
 
-vivyādha cainam urasi nārācena smayann iva || 112.75x1422-6 ||
+vivyādha cainam urasi nārācena smayann iva || 112.75\*1422:6 ||
 
-sa marmābhihataḥ saṃkhye pramumohālpacetanaḥ || 112.75x1422-7 ||
+sa marmābhihataḥ saṃkhye pramumohālpacetanaḥ || 112.75\*1422:7 ||
 
-taṃ dṛṣṭvā mūrchitaṃ bāṇaṃ prahāraparipīḍitam | // 112.75x1422-8 //
+taṃ dṛṣṭvā mūrchitaṃ bāṇaṃ prahāraparipīḍitam | 112.75\*1422:8 ||
 
-prāsādavaraśṛṅgastho nārado munipuṃgavaḥ || 112.75x1422-9 ||
+prāsādavaraśṛṅgastho nārado munipuṃgavaḥ || 112.75\*1422:9 ||
 
-utthāyāpaśyata tadā kakṣāsphoṭanatatparaḥ | // 112.75x1422-10 //
+utthāyāpaśyata tadā kakṣāsphoṭanatatparaḥ | 112.75\*1422:10 ||
 
-vādayāno nakhāṃś caiva diṣṭyā diṣṭyeti cābravīt || 112.75x1422-11 ||
+vādayāno nakhāṃś caiva diṣṭyā diṣṭyeti cābravīt || 112.75\*1422:11 ||
 
-aho me saphalaṃ janma jīvitaṃ ca sujīvitam | // 112.75x1422-12 //
+aho me saphalaṃ janma jīvitaṃ ca sujīvitam | 112.75\*1422:12 ||
 
-dṛṣṭaṃ me yad idaṃ citraṃ dāmodaraparākramam || 112.75x1422-13 ||
+dṛṣṭaṃ me yad idaṃ citraṃ dāmodaraparākramam || 112.75\*1422:13 ||
 
-jaya bāṇaṃ mahābāho daiteyaṃ devapūjita | // 112.75x1422-14 //
+jaya bāṇaṃ mahābāho daiteyaṃ devapūjita | 112.75\*1422:14 ||
 
-yad artham avatīrṇo 'si tat karma saphalaṃ kuru || 112.75x1422-15 ||
+yad artham avatīrṇo 'si tat karma saphalaṃ kuru || 112.75\*1422:15 ||
 
-evaṃ stutvā tadā devaṃ bāṇaiḥ khaṃ dyotayañ śitaiḥ | // 112.75x1422-16 //
+evaṃ stutvā tadā devaṃ bāṇaiḥ khaṃ dyotayañ śitaiḥ | 112.75\*1422:16 ||
 
-itas tataḥ saṃpatadbhir nārado vyacarad raṇe || 112.75x1422-17 ||
+itas tataḥ saṃpatadbhir nārado vyacarad raṇe || 112.75\*1422:17 ||
 
-prāyudhyetāṃ dhvajau tatra tāv anyonyam abhidrutau | // 112.75x1422-18 //
+prāyudhyetāṃ dhvajau tatra tāv anyonyam abhidrutau | 112.75\*1422:18 ||
 
 yuddhaṃ cābhūd vāhanayor ubhayor devadaityayoḥ  
 garuḍasya ca saṃgrāme mayūrasya ca yudhyataḥ // 112.76 //
@@ -26042,9 +26042,9 @@ mayūre pātite tasmin garuḍenātha pakṣiṇā[^1652]
 papāta tasmāt sahasā vegena mahatā balī |  
 bāṇaḥ paramasaṃvignaś cintayan kāryam ātmanaḥ //[^1653] 112.81 //
 
-mayātibalamattena na kṛtaṃ suhṛdāṃ vacaḥ | // 112.81x1424-1 //
+mayātibalamattena na kṛtaṃ suhṛdāṃ vacaḥ | 112.81\*1424:1 ||
 
-paśyatāṃ devadaityānāṃ prāpto 'smy āpadam uttamām | // 112.81x1424-2 //
+paśyatāṃ devadaityānāṃ prāpto 'smy āpadam uttamām | 112.81\*1424:2 ||
 
 taṃ dīnamanasaṃ jñātvā raṇe bāṇaṃ suviklavam  
 cintayad bhagavān rudro bāṇarakṣaṇam āturaḥ // 112.82 //
@@ -26052,9 +26052,9 @@ cintayad bhagavān rudro bāṇarakṣaṇam āturaḥ // 112.82 //
 tato nandiṃ mahādevaḥ prāha gambhīrayā girā  
 nandikeśvara saṃyāhi yato bāṇas tato ratham //[^1654] 112.83 //
 
-rathenānena divyena siṃhayuktena bhāsvatā | // 112.83x1425-1 //
+rathenānena divyena siṃhayuktena bhāsvatā | 112.83\*1425:1 ||
 
-bāṇaṃ saṃyojayāśu tvam alaṃ yuddhāya cānagha | // 112.83x1425-2 //
+bāṇaṃ saṃyojayāśu tvam alaṃ yuddhāya cānagha | 112.83\*1425:2 ||
 
 pramāthagaṇapārśve hi na hi me sthāsyate manaḥ  
 yāhi prabhavase tāta bāṇaṃ saṃrakṣa gamyatām // 112.84 //
@@ -26068,13 +26068,13 @@ sa nandinā tathoktaḥ san bāṇaḥ parabalārdanaḥ |[^1657]
 tato yudhyasva kṛṣṇaṃ vai dānavāntakaraṃ raṇe |  
 ārūḍhaḥ sa tathety uktvā mahādevasya taṃ ratham //[^1658] 112.86 //
 
-tathety uktvā bhavaratham āruroha sa dānavaḥ |[^1659] // 112.86cdx1429 //
+tathety uktvā bhavaratham āruroha sa dānavaḥ |[^1659] 112.86cd\*1429 ||
 
-āruḍhasya tu bāṇasya taṃ rathaṃ brahmanirmitam |[^1660] // 112.86x1430 //
+āruḍhasya tu bāṇasya taṃ rathaṃ brahmanirmitam |[^1660] 112.86\*1430 ||
 
-śuśubhe rūpam atyartham ādityasyeva cāmbare |[^1661] // 112.86x1431 //
+śuśubhe rūpam atyartham ādityasyeva cāmbare |[^1661] 112.86\*1431 ||
 
-rūpam āsīt purā yadvat tripuraṃ vai didhakṣataḥ | // 112.86x1432 //
+rūpam āsīt purā yadvat tripuraṃ vai didhakṣataḥ | 112.86\*1432 ||
 
 taṃ syandanam adhiṣṭhāya bhavasyāmitatejasaḥ  
 prāduś cakre tadā raudram astram astravidāṃ varaḥ  
@@ -26092,9 +26092,9 @@ ayam asmi sthito yuddhe yudhyasva puruṣo bhava // 112.90 //
 kārtavīryārjuno nāma pūrvam āsīn mahābalaḥ  
 sahasrabāhū rāmeṇa dvibāhuḥ samare kṛtaḥ //[^1662] 112.91 //
 
-... pūrvaṃ bāhusahasravān | // 112.91bcx1433-1 //
+... pūrvaṃ bāhusahasravān | 112.91bc\*1433:1 ||
 
-mahābalaḥ sa rāmeṇa ... | // 112.91bcx1433-2 //
+mahābalaḥ sa rāmeṇa ... | 112.91bc\*1433:2 ||
 
 tathā tavāpi darpo 'yaṃ bāhūnāṃ vīryasaṃbhavaḥ  
 cakraṃ te darpaśamanaṃ karoti raṇamūrdhani // 112.92 //
@@ -26103,13 +26103,13 @@ darpasaṃjananān yāvan nāśayiṣyāmi te bhujān[^1663]
 yāvat te darpaśamanaṃ karomy adya svabāhunā |  
 tiṣṭhedānīṃ na me 'dya tvaṃ mokṣyase raṇamūrdhani //[^1664] 112.93 //
 
-atha tad durlabhaṃ dṛṣṭvā yuddhaṃ paramadāruṇam | // 112.93x1435-1 //
+atha tad durlabhaṃ dṛṣṭvā yuddhaṃ paramadāruṇam | 112.93\*1435:1 ||
 
-tathā devāsurasamaṃ harṣān nṛtyati nāradaḥ || 112.93x1435-2 ||
+tathā devāsurasamaṃ harṣān nṛtyati nāradaḥ || 112.93\*1435:2 ||
 
-nirjitāś ca gaṇāḥ sarve pradyumnena mahātmanā | // 112.93x1435-3 //
+nirjitāś ca gaṇāḥ sarve pradyumnena mahātmanā | 112.93\*1435:3 ||
 
-nikṣiptavādā yudhyasva devadevaṃ gatāḥ punaḥ | // 112.93x1435-4 //
+nikṣiptavādā yudhyasva devadevaṃ gatāḥ punaḥ | 112.93\*1435:4 ||
 
 tataś cakraṃ sahasrāraṃ nadan megha ivoṣṇage  
 jagrāha puruṣavyāghro bāṇabāhupraśāntaye // 112.94 //
@@ -26118,45 +26118,45 @@ jyotiṣmataḥ pataṃgasya śaśinaś caiva yat tathā[^1665]
 tejo yaj jyotiṣāṃ caiva tejo vajrāśanes tathā |  
 prājāpatyaṃ ca yat tejas tac cakre paryavasthitam //[^1666] 112.95 //
 
-tretāgneś caiva yat tejo yac cāgner brahmacāriṇaḥ | // 112.95x1437-1 //
+tretāgneś caiva yat tejo yac cāgner brahmacāriṇaḥ | 112.95\*1437:1 ||
 
-ṛṣīṇāṃ ca tapo jñānaṃ tac cakre paryavasthitam || 112.95x1437-2 ||
+ṛṣīṇāṃ ca tapo jñānaṃ tac cakre paryavasthitam || 112.95\*1437:2 ||
 
-pativratānāṃ yat tejaḥ prāṇaṃ ca mṛgapakṣiṇām | // 112.95x1437-3 //
+pativratānāṃ yat tejaḥ prāṇaṃ ca mṛgapakṣiṇām | 112.95\*1437:3 ||
 
-yac ca cakradhareṣv asti tac cakre saṃniveśitam || 112.95x1437-4 ||
+yac ca cakradhareṣv asti tac cakre saṃniveśitam || 112.95\*1437:4 ||
 
-nāgarākṣasayakṣāṇāṃ gandharvāpsarasām api | // 112.95x1437-5 //
+nāgarākṣasayakṣāṇāṃ gandharvāpsarasām api | 112.95\*1437:5 ||
 
-trailokyasya ca yat tejaḥ sarvaṃ cakre vyavasthitam |[^1667] // 112.95x1437-6 //
+trailokyasya ca yat tejaḥ sarvaṃ cakre vyavasthitam |[^1667] 112.95\*1437:6 ||
 
-yac ca tejas tathā śaṃbhor yamasya varuṇasya ca | // 112.95x1438 //
+yac ca tejas tathā śaṃbhor yamasya varuṇasya ca | 112.95\*1438 ||
 
 tejasā tena saṃyuktaṃ bhāsvatā prajvalabhṛśam  
 vapuṣā teja ādatte bāṇasya pramukhe sthitam //[^1668] 112.96 //
 
-jñātvātitejasaṃ cakraṃ kṛṣṇenābhyudyataṃ raṇe | // 112.96x1439-1 //
+jñātvātitejasaṃ cakraṃ kṛṣṇenābhyudyataṃ raṇe | 112.96\*1439:1 ||
 
-aprameyaṃ hy avihitaṃ rudrāṇīm abravīc chivaḥ || 112.96x1439-2 ||
+aprameyaṃ hy avihitaṃ rudrāṇīm abravīc chivaḥ || 112.96\*1439:2 ||
 
-ajeyam etat trailokye cakraṃ kṛṣṇena dhāryate | // 112.96x1439-3 //
+ajeyam etat trailokye cakraṃ kṛṣṇena dhāryate | 112.96\*1439:3 ||
 
-bāṇaṃ trāyasva devi tvaṃ yāvac cakraṃ na muñcati || 112.96x1439-4 ||
+bāṇaṃ trāyasva devi tvaṃ yāvac cakraṃ na muñcati || 112.96\*1439:4 ||
 
-tatas tryakṣavacaḥ śrutvā devī lambām athābravīt | // 112.96x1439-5 //
+tatas tryakṣavacaḥ śrutvā devī lambām athābravīt | 112.96\*1439:5 ||
 
-gachaihi lambe tvaṃ śīghraṃ bāṇasaṃrakṣaṇaṃ prati || 112.96x1439-6 ||
+gachaihi lambe tvaṃ śīghraṃ bāṇasaṃrakṣaṇaṃ prati || 112.96\*1439:6 ||
 
-tato yogaṃ samādhāya adṛśyā himavatsutā | // 112.96x1439-7 //
+tato yogaṃ samādhāya adṛśyā himavatsutā | 112.96\*1439:7 ||
 
-kṛṣṇasyaikasya tad rūpaṃ darśayanty āgatāntikam | // 112.96x1439-8 //
+kṛṣṇasyaikasya tad rūpaṃ darśayanty āgatāntikam | 112.96\*1439:8 ||
 
 cakrodyatakaraṃ dṛṣṭvā bhagavantaṃ raṇājire  
 pramukhe vāsudevasya digvāsāḥ koṭavī sthitā //[^1669] 112.97 //
 
-tāṃ dṛṣṭvātha punaḥ prāptāṃ devīṃ rudrasya saṃgatām | // 112.97x1440-1 //
+tāṃ dṛṣṭvātha punaḥ prāptāṃ devīṃ rudrasya saṃgatām | 112.97\*1440:1 ||
 
-lambādvitīyāṃ tiṣṭhantīṃ kṛṣṇo vacanam abravīt | // 112.97x1440-2 //
+lambādvitīyāṃ tiṣṭhantīṃ kṛṣṇo vacanam abravīt | 112.97\*1440:2 ||
 
 antarghānam upāgamya tyaktvā sā vāsasī punaḥ  
 paritrāṇāya bāṇasya vijayādhiṣṭhitā tataḥ  
@@ -26173,36 +26173,36 @@ padmanābhaṃ hṛṣīkeśa lokānām ādisaṃbhavam |[^1673]
 devadeva jagannātha viṣṇo jiṣṇo jagatpate |  
 nārhase deva hantuṃ vai bāṇam apratimaṃ raṇe //[^1674] 112.99 //
 
-prayaccha hy abhayaṃ bāṇe jīvaputrītvam eva ca || 112.99x1445-1 ||
+prayaccha hy abhayaṃ bāṇe jīvaputrītvam eva ca || 112.99\*1445:1 ||
 
-mayā dattavaro hy eṣa bhūyaś ca parirakṣyate | // 112.99x1445-2 //
+mayā dattavaro hy eṣa bhūyaś ca parirakṣyate | 112.99\*1445:2 ||
 
-na me mithyā samudyogaṃ kartum arhasi mādhava || 112.99x1445-3 ||
+na me mithyā samudyogaṃ kartum arhasi mādhava || 112.99\*1445:3 ||
 
-evam ukte tu vacane kṛṣṇaḥ parapuraṃjayaḥ | // 112.99x1445-4 //
+evam ukte tu vacane kṛṣṇaḥ parapuraṃjayaḥ | 112.99\*1445:4 ||
 
-kruddhaḥ prabhāṣate vākyaṃ śṛṇu satyaṃ tu bhāminī || 112.99x1445-5 ||
+kruddhaḥ prabhāṣate vākyaṃ śṛṇu satyaṃ tu bhāminī || 112.99\*1445:5 ||
 
-bāṇo bāhusahasreṇa nardate darpam āśritaḥ | // 112.99x1445-6 //
+bāṇo bāhusahasreṇa nardate darpam āśritaḥ | 112.99\*1445:6 ||
 
-eteṣāṃ chedanaṃ tv adya kartavyaṃ nātra saṃśayaḥ || 112.99x1445-7 ||
+eteṣāṃ chedanaṃ tv adya kartavyaṃ nātra saṃśayaḥ || 112.99\*1445:7 ||
 
-dvibāhunā ca bāṇena jīvaputrī bhaviṣyasi | // 112.99x1445-8 //
+dvibāhunā ca bāṇena jīvaputrī bhaviṣyasi | 112.99\*1445:8 ||
 
-saṃtyajya cāsuraṃ darpaṃ na ca māṃ saṃśrayiṣyati || 112.99x1445-9 ||
+saṃtyajya cāsuraṃ darpaṃ na ca māṃ saṃśrayiṣyati || 112.99\*1445:9 ||
 
-evam ukte tu vacane kṛṣṇenākliṣṭakarmaṇā | // 112.99x1445-10 //
+evam ukte tu vacane kṛṣṇenākliṣṭakarmaṇā | 112.99\*1445:10 ||
 
-provāca devī bāṇo 'yaṃ devadevo bhaved iti || 112.99x1445-11 ||
+provāca devī bāṇo 'yaṃ devadevo bhaved iti || 112.99\*1445:11 ||
 
-atha tāṃ kārttikeyasya mātaraṃ so 'bhibhāṣya vai |[^1675] // 112.99x1445-12 //
+atha tāṃ kārttikeyasya mātaraṃ so 'bhibhāṣya vai |[^1675] 112.99\*1445:12 ||
 
-dhig dhig ity abravīt tāṃ tu duṣṭe dhvaṃseti keśavaḥ | // 112.99x1446 //
+dhig dhig ity abravīt tāṃ tu duṣṭe dhvaṃseti keśavaḥ | 112.99\*1446 ||
 
 tataḥ kruddho mahābāhuḥ kṛṣṇaḥ praharatāṃ varaḥ  
 provāca bāṇaṃ samare bhrāmayaṃś cakram uttamam //[^1676] 112.100 //
 
-tataḥ provāca vacanaṃ bāṇaṃ kaṃsārisūdanaḥ | // 112.100x1447 //
+tataḥ provāca vacanaṃ bāṇaṃ kaṃsārisūdanaḥ | 112.100\*1447 ||
 
 yudhyatāṃ yudhyatāṃ saṃkhye bhavatāṃ koṭavī sthitā  
 aśaktānām iva raṇe dhigbāṇa tava pauruṣam // 112.101 //
@@ -26210,17 +26210,17 @@ aśaktānām iva raṇe dhigbāṇa tava pauruṣam // 112.101 //
 evam uktvā tataḥ kṛṣṇas tac cakraṃ paramāstravit  
 nimīlitākṣo vyasṛjad bāṇaṃ prati mahābalaḥ //[^1677] 112.102 //
 
-kṣepaṇād yasya muhyanti lokāḥ sasthāṇujaṅgamāḥ | // 112.102x1448-1 //
+kṣepaṇād yasya muhyanti lokāḥ sasthāṇujaṅgamāḥ | 112.102\*1448:1 ||
 
-kravyādāni ca bhūtāni tṛptiṃ yānti mahāmṛdhe || 112.102x1448-2 ||
+kravyādāni ca bhūtāni tṛptiṃ yānti mahāmṛdhe || 112.102\*1448:2 ||
 
-tamapratimakarmāṇaṃ samānaṃ sūryavarcasā | // 112.102x1448-3 //
+tamapratimakarmāṇaṃ samānaṃ sūryavarcasā | 112.102\*1448:3 ||
 
-cakram udyamya samare kopadīpto gadādharaḥ || 112.102x1448-4 ||
+cakram udyamya samare kopadīpto gadādharaḥ || 112.102\*1448:4 ||
 
-sa muṣṇan dānavaṃ tejaḥ samare svena tejasā | // 112.102x1448-5 //
+sa muṣṇan dānavaṃ tejaḥ samare svena tejasā | 112.102\*1448:5 ||
 
-ciccheda bāhūṃś cakreṇa śrīdharaḥ paramaujasā | // 112.102x1448-6 //
+ciccheda bāhūṃś cakreṇa śrīdharaḥ paramaujasā | 112.102\*1448:6 ||
 
 alātacakravat tūrṇaṃ bhramamāṇaṃ raṇājire[^1678]  
 kṣiptaṃ tu vāsudevena bāṇasya raṇamūrdhani |[^1679]  
@@ -26230,40 +26230,40 @@ viṣṇor astraṃ sunābhaṃ vai śaighryayogān na dṛśyate // 112.103 //
 tasya bāhusahasrasya paryāyeṇa punaḥ punaḥ  
 bāṇasya chedanaṃ cakre tac cakraṃ raṇamūrdhani //[^1680] 112.104 //
 
-kṛtvā dvibāhuṃ taṃ bāṇaṃ chinnaśākham iva drumam | // 112.104x1451-1 //
+kṛtvā dvibāhuṃ taṃ bāṇaṃ chinnaśākham iva drumam | 112.104\*1451:1 ||
 
-punaḥ karāgraṃ kṛṣṇasya cakraṃ prāptaṃ sudarśanam || 112.104x1451-2 ||
+punaḥ karāgraṃ kṛṣṇasya cakraṃ prāptaṃ sudarśanam || 112.104\*1451:2 ||
 
 vaiśaṃpāyana uvāca
 
-kṛtakṛte tu saṃprāpte cakre daitye vipātite | // 112.104x1451-3 //
+kṛtakṛte tu saṃprāpte cakre daitye vipātite | 112.104\*1451:3 ||
 
 śarīreṇa prasravatā rudhiraughapariplutaḥ  
 abhavat parvatākāraś chinnabāhur mahāsuraḥ //[^1681] 112.105 //
 
-chinnaśākho yathā vṛkṣaś chinnapakṣo yathā khagaḥ || 112.105x1452-1 ||
+chinnaśākho yathā vṛkṣaś chinnapakṣo yathā khagaḥ || 112.105\*1452:1 ||
 
-chittvā bāhusahasraṃ tu bāṇasya ca sudarśanam | // 112.105x1452-2 //
+chittvā bāhusahasraṃ tu bāṇasya ca sudarśanam | 112.105\*1452:2 ||
 
-jagāma devadevasya pārśvaṃ ripunighātinaḥ || 112.105x1452-3 ||
+jagāma devadevasya pārśvaṃ ripunighātinaḥ || 112.105\*1452:3 ||
 
-provāca vadatāṃ śreṣṭhaṃ cakro medaḥsamākulaḥ | // 112.105x1452-4 //
+provāca vadatāṃ śreṣṭhaṃ cakro medaḥsamākulaḥ | 112.105\*1452:4 ||
 
-ājñāpaya jagannātha śiraś chettuṃ durātmanaḥ || 112.105x1452-5 ||
+ājñāpaya jagannātha śiraś chettuṃ durātmanaḥ || 112.105\*1452:5 ||
 
-tataḥ kṛṣṇo hṛṣīkeśas tad ādatte sudarśanam |[^1682] // 112.105x1452-6 //
+tataḥ kṛṣṇo hṛṣīkeśas tad ādatte sudarśanam |[^1682] 112.105\*1452:6 ||
 
-asṛṅmattaś ca vividhān nādān muñcan yathā ghanaḥ || 112.105x1453-1 ||
+asṛṅmattaś ca vividhān nādān muñcan yathā ghanaḥ || 112.105\*1453:1 ||
 
-tasya nādena mahatā keśavo ripusūdanaḥ |[^1683] // 112.105x1453-2 //
+tasya nādena mahatā keśavo ripusūdanaḥ |[^1683] 112.105\*1453:2 ||
 
-vyāvidhya sahasā kṛṣṇaḥ śiraś chettuṃ samārabhat | // 112.105x1454 //
+vyāvidhya sahasā kṛṣṇaḥ śiraś chettuṃ samārabhat | 112.105\*1454 ||
 
 cakraṃ bhūyaḥ kṣeptukāmaṃ bāṇanāśārtham acyutam[^1684]  
 cakraṃ bhūyaḥ kṣeptukāmo nāṇanāśārtham acyutaḥ |  
 tam upetya mahādevaḥ kumārasahito 'bravīt //[^1685] 112.106 //
 
-sahomayā haro devo jvareṇa ca samanvitaḥ | // 112.106x1456 //
+sahomayā haro devo jvareṇa ca samanvitaḥ | 112.106\*1456 ||
 
 kṛṣṇa kṛṣṇa mahādeva jāne tvāṃ puruṣottamam[^1686]  
 na hy enaṃ vadhakāmas tvaṃ yad icchet pārvatīhitam ||
@@ -26278,53 +26278,53 @@ avyadhyas tava vaṃśo 'stu daityaughāḥ satataṃ mayā ||
 iti pratiśrutaṃ pūrvam aparāghaparāya ca |  
 madhukaiṭabhahantāraṃ devadevaṃ sanātanam //[^1687] 112.107 //
 
-ādidevam ajaṃ viṣṇuṃ surādhyakṣaṃ purātanam | // 112.107x1458 //
+ādidevam ajaṃ viṣṇuṃ surādhyakṣaṃ purātanam | 112.107\*1458 ||
 
 lokānāṃ tvaṃ gatir deva tvatprasūtam idaṃ jagat  
 ajeyas tvaṃ tribhir lokaiḥ sadevāsuramānuṣaiḥ //[^1688] 112.108 //
 
-tava prasādajo brahmā tathāhaṃ krodhasaṃbhavaḥ |[^1689] // 112.108x1459 //
+tava prasādajo brahmā tathāhaṃ krodhasaṃbhavaḥ |[^1689] 112.108\*1459 ||
 
-vande 'haṃ tvāṃ jagannāthaṃ jagatām īśvaraṃ harim || 112.107x1460-1 ||
+vande 'haṃ tvāṃ jagannāthaṃ jagatām īśvaraṃ harim || 112.107\*1460:1 ||
 
-namāmi nirguṇaṃ viṣṇo tvām ādyam akhilaṃ raṇe | // 112.107x1460-2 //
+namāmi nirguṇaṃ viṣṇo tvām ādyam akhilaṃ raṇe | 112.107\*1460:2 ||
 
-niṣkalaṃ tvāṃ hare devaṃ namāmi puruṣottamam || 112.107x1460-3 ||
+niṣkalaṃ tvāṃ hare devaṃ namāmi puruṣottamam || 112.107\*1460:3 ||
 
-trayīmūrte purāṇātmann namāmi tvāṃ janārdanam | // 112.107x1460-4 //
+trayīmūrte purāṇātmann namāmi tvāṃ janārdanam | 112.107\*1460:4 ||
 
-ajeyo 'si sadā viṣṇo yāce tvāṃ nityam avyayam | // 112.107x1460-5 //
+ajeyo 'si sadā viṣṇo yāce tvāṃ nityam avyayam | 112.107\*1460:5 ||
 
 tasmāt saṃhara divyaṃ tvam idaṃ cakraṃ samudyatam  
 anivāryam asaṃhāryaṃ raṇe śatrubhayaṃkaram //[^1690] 112.109 //
 
-ye tvā deva prapadyante na te suvyaktimānavāḥ | // 112.109x1461-1 //
+ye tvā deva prapadyante na te suvyaktimānavāḥ | 112.109\*1461:1 ||
 
-bhaye mahati magnānāṃ trātā nityaṃ janārdanaḥ || 112.109x1461-2 ||
+bhaye mahati magnānāṃ trātā nityaṃ janārdanaḥ || 112.109\*1461:2 ||
 
-ye cāpy asmatkṛtaṃ stotram abhidhāsyanti bhaktitaḥ | // 112.109x1461-3 //
+ye cāpy asmatkṛtaṃ stotram abhidhāsyanti bhaktitaḥ | 112.109\*1461:3 ||
 
-te sarvabhayanirmuktā bhaviṣyanti nirāmayāḥ || 112.109x1461-4 ||
+te sarvabhayanirmuktā bhaviṣyanti nirāmayāḥ || 112.109\*1461:4 ||
 
-nāthas tvaṃ sarvalokānāṃ viśeṣeṇa mama prabho | // 112.109x1461-5 //
+nāthas tvaṃ sarvalokānāṃ viśeṣeṇa mama prabho | 112.109\*1461:5 ||
 
-kṣamyatāṃ deva bāṇasya matkṛte puruṣottama | // 112.109x1461-6 //
+kṣamyatāṃ deva bāṇasya matkṛte puruṣottama | 112.109\*1461:6 ||
 
 bāṇasyāsyābhayaṃ dattaṃ mayā keśiniṣūdana  
 tan me na syān mṛṣā vākyam atas tvāṃ kṣamayāmy aham //[^1691] 112.110 //
 
-na hy enaṃ vadhakāmasya yadīcchet pārvatīhitam |[^1692] // 112.110x1462 //
+na hy enaṃ vadhakāmasya yadīcchet pārvatīhitam |[^1692] 112.110\*1462 ||
 
-kṣantavyaṃ bhavatā bhūyo yat kṛtaṃ bhaktavatsala | // 112.110x1463 //
+kṣantavyaṃ bhavatā bhūyo yat kṛtaṃ bhaktavatsala | 112.110\*1463 ||
 
 bhagavān uvāca
 
 jīvatāṃ deva bāṇo 'yam etac cakraṃ nivartitam  
 mānyas tvaṃ deva devānām asurāṇāṃ ca sarvaśaḥ //[^1693] 112.111 //
 
-anyathā chedanaṃ kuryāṃ bāṇasyāsya durātmanaḥ | // 112.11x1464-1 //
+anyathā chedanaṃ kuryāṃ bāṇasyāsya durātmanaḥ | 112.11\*1464:1 ||
 
-yasmān mānyaḥ sadā deva tasmāj jīvatu bāṇakaḥ | // 112.11x1464-2 //
+yasmān mānyaḥ sadā deva tasmāj jīvatu bāṇakaḥ | 112.11\*1464:2 ||
 
 namas te 'stu gamiṣyāmi yat kāryaṃ tan maheśvara  
 na tāvat kriyate tasmān mām anujñātum arhasi // 112.112 //
@@ -26340,16 +26340,16 @@ apavāhya rathenaiva yato devas tato yayau ||
 tato nandī punar bāṇaṃ prāg uvācottaraṃ vacaḥ |  
 bāṇa bāṇa pranṛtyasva śreyas tava bhaviṣyati //[^1696] 112.114 //
 
-kṛttabāṇa mahādaitya tataḥ śreyas tvam āpsyasi |[^1697] // 112.114cdx1467 //
+kṛttabāṇa mahādaitya tataḥ śreyas tvam āpsyasi |[^1697] 112.114cd\*1467 ||
 
-eṣa devo mahādevaḥ prasādasumukhas tava | // 112.114x1468 //
+eṣa devo mahādevaḥ prasādasumukhas tava | 112.114\*1468 ||
 
 śoṇitaughaplutair gātrair nandivākyapracoditaḥ  
 jīvitārthī tato bāṇaḥ pramukhe śaṃkarasya vai //[^1698] 112.115 //
 
-etac chrutvā vaco nandeḥ śoṇitāṅgaḥ sa dānavaḥ | // 112.115x1469-1 //
+etac chrutvā vaco nandeḥ śoṇitāṅgaḥ sa dānavaḥ | 112.115\*1469:1 ||
 
-pravṛtto jīvitārthāya śaṃkaraṃ pramukhe sthitaḥ | // 112.115x1469-2 //
+pravṛtto jīvitārthāya śaṃkaraṃ pramukhe sthitaḥ | 112.115\*1469:2 ||
 
 prānṛtyata bhaye jāte dānavaḥ sa vicetanaḥ[^1699]  
 jaya deva jagannātha jayājeya harāvyaya |  
@@ -26359,32 +26359,32 @@ umāpate viśvapate jayājeyāvyaya prabho ||
 evamādi tadā bāṇo vilapan bhavatuṣṭaye |  
 avasthāṃ kṛpaṇāṃ prāpto bhayaviklavalocanaḥ //[^1700] 112.116 //
 
-tataḥ pranṛttaṃ bāṇaṃ ca cakram apratimaṃ raṇe | // 112.116x1471-1 //
+tataḥ pranṛttaṃ bāṇaṃ ca cakram apratimaṃ raṇe | 112.116\*1471:1 ||
 
-bāṇaṃ dvibāhuṃ kṛtvā tu svām eva prakṛtiṃ gatam |[^1701] // 112.116x1471-2 //
+bāṇaṃ dvibāhuṃ kṛtvā tu svām eva prakṛtiṃ gatam |[^1701] 112.116\*1471:2 ||
 
-taṃ dṛṣṭvā ca pranṛtyantaṃ bhayodvignaṃ punaḥ punaḥ | // 112.116x1472-1 //
+taṃ dṛṣṭvā ca pranṛtyantaṃ bhayodvignaṃ punaḥ punaḥ | 112.116\*1472:1 ||
 
-nandivākyaprajavitaṃ bhaktānugrahakṛd bhavaḥ | // 112.116x1472-2 //
+nandivākyaprajavitaṃ bhaktānugrahakṛd bhavaḥ | 112.116\*1472:2 ||
 
-karuṇāvaśam āpanno mahādevo 'bravīd vacaḥ |[^1702] // 112.116x1472-3 //
+karuṇāvaśam āpanno mahādevo 'bravīd vacaḥ |[^1702] 112.116\*1472:3 ||
 
-prānṛtyad bahuśo rājan yathā prīto bhaved bhava |[^1703] // 112.116x1473 //
+prānṛtyad bahuśo rājan yathā prīto bhaved bhava |[^1703] 112.116\*1473 ||
 
-tataḥ prīto 'bhavad rājan bāṇasyāsya sa līlayā | // 112.116x1474 //
+tataḥ prīto 'bhavad rājan bāṇasyāsya sa līlayā | 112.116\*1474 ||
 
 maheśvara uvāca
 
 varaṃ vṛṇīṣva bāṇa tvaṃ yat te manasi vartate  
 prasādasumukho 'haṃ te varakālo 'yam āgataḥ //[^1704] 112.117 //
 
-yat prārthyase varaṃ bāṇa cirāya manasepsitam | // 112.117x1475-1 //
+yat prārthyase varaṃ bāṇa cirāya manasepsitam | 112.117\*1475:1 ||
 
-tat te 'haṃ tvāṃ pradāsyāmi tridaśair api durlabham |[^1705] // 112.117x1475-2 //
+tat te 'haṃ tvāṃ pradāsyāmi tridaśair api durlabham |[^1705] 112.117\*1475:2 ||
 
-rudravākyaṃ tataḥ śrutvā bāṇo manasi harṣitaḥ | // 112.117x1476-1 //
+rudravākyaṃ tataḥ śrutvā bāṇo manasi harṣitaḥ | 112.117\*1476:1 ||
 
-varān manasi saṃdhārya pravaktum upacakrame | // 112.117x1476-2 //
+varān manasi saṃdhārya pravaktum upacakrame | 112.117\*1476:2 ||
 
 bāṇa uvāca
 
@@ -26406,9 +26406,9 @@ maheśvara uvāca
 nirāhārāḥ kṣamāyuktāḥ satyārjavaparāyaṇāḥ  
 madbhaktā ye hi nṛtyanti teṣām evaṃ bhaviṣyati //[^1706] 112.121 //
 
-tṛtīyaṃ tvam atho bāṇa varaṃ vara manogatam | // 112.121x1477-1 //
+tṛtīyaṃ tvam atho bāṇa varaṃ vara manogatam | 112.121\*1477:1 ||
 
-tad vidhāsyāmi te putra saphalo 'stu bhavān iha | // 112.121x1477-2 //
+tad vidhāsyāmi te putra saphalo 'stu bhavān iha | 112.121\*1477:2 ||
 
 bāṇa uvāca
 
@@ -26420,9 +26420,9 @@ maheśvara uvāca
 evaṃ bhavatu bhadraṃ te na rujā prabhaviṣyati  
 akṣataṃ tava gātraṃ ca svasthāvasthaṃ bhaviṣyati //[^1707][^1708] 112.123 //
 
-cakrapāṭanajā ghorā rujā te surasattama | // 112.123x1478-1 //
+cakrapāṭanajā ghorā rujā te surasattama | 112.123\*1478:1 ||
 
-na bhaviṣyati gātreṣu balavāṃś ca bhaviṣyasi | // 112.123x1478-2 //
+na bhaviṣyati gātreṣu balavāṃś ca bhaviṣyasi | 112.123\*1478:2 ||
 
 caturthaṃ te varaṃ dadmi vṛṇīṣvāsura kāṅkṣitaṃ  
 na te 'haṃ vimukhas tāta prasādasumukho hy aham // 112.124 //
@@ -26436,11 +26436,11 @@ mahākāla iti khyātaḥ khyātiṃ gaccheyam īśvara // 112.125 //
 
 vaiśampāyana uvāca
 
-evaṃ bhaviṣyatīty āha devo bāṇaṃ mahādyutiḥ | // 112.125x1479-1 //
+evaṃ bhaviṣyatīty āha devo bāṇaṃ mahādyutiḥ | 112.125\*1479:1 ||
 
-divyarūpo 'kṣato gātrair nīrujas tvaṃ mamāśrayāt || 112.125x1479-2 ||
+divyarūpo 'kṣato gātrair nīrujas tvaṃ mamāśrayāt || 112.125\*1479:2 ||
 
-mamātisargād bāṇa tvaṃ bhava caivākutobyahaḥ | // 112.125x1479-3 //
+mamātisargād bāṇa tvaṃ bhava caivākutobyahaḥ | 112.125\*1479:3 ||
 
 maheśvara uvāca
 
@@ -26457,14 +26457,14 @@ dvibāhutve 'pi me deho na virūpo bhaved bhava // 112.127 //
 
 hara uvāca
 
-bhavitā sarvam etat te yathecchasi mahāsura | // 112.127x1481-1 //
+bhavitā sarvam etat te yathecchasi mahāsura | 112.127\*1481:1 ||
 
-bhaktas tvaṃ me na cādeyaṃ bhaktānāṃ vidyate mama | // 112.127x1481-2 //
+bhaktas tvaṃ me na cādeyaṃ bhaktānāṃ vidyate mama | 112.127\*1481:2 ||
 
 tato 'bravīn mahādevo bāṇaṃ sthitam athāntike  
 evaṃ bhaviṣyate bāṇa yat tvayā samudāhṛtam //[^1713] 112.128 //
 
-tyaja mūḍhāṃ matiṃ bāṇa mā mohavaśago bhava | // 112.128abx1482 //
+tyaja mūḍhāṃ matiṃ bāṇa mā mohavaśago bhava | 112.128ab\*1482 ||
 
 etāvad uktvā bhagavāṃs trinetro gaṇasaṃvṛtaḥ  
 paśyatāṃ sarvabhūtānāṃ tatraivāntar adhīyata // 112.129 //
@@ -26512,9 +26512,9 @@ bhagavān uvāca
 āroha garuḍaṃ tūrṇaṃ gacchāma dvārakāṃ purīm  
 ityuktaḥ so 'dhirūḍhas tu saha dānavakanyayā //[^1719] 113.5 //
 
-gurubhiḥ samanujñātās tatas te prayayus tadā |[^1720] // 113.4x1487 //
+gurubhiḥ samanujñātās tatas te prayayus tadā |[^1720] 113.4\*1487 ||
 
-citralekhāsamāyukto yā priyā tasya nityaśaḥ | // 113.5x1488 //
+citralekhāsamāyukto yā priyā tasya nityaśaḥ | 113.5\*1488 ||
 
 tatas te dīrgham adhvānaṃ prayayuḥ puruṣarṣabhāḥ[^1721]  
 cakrāyudho gṛhya tadāniruddhaṃ |  
@@ -26529,9 +26529,9 @@ tato 'mbaratalasthās te vāruṇīṃ diśam āśritāḥ[^1722]
 apaśyanta mahātmāno gāvo divyapayaḥpradāḥ |  
 velāvanavicāriṇyo nānāvarṇāḥ sahasraśaḥ //[^1723] 113.7 //
 
-abhijñāya tadā rūpaṃ kumbhāṇḍavacanaśravāt | // 113.7x1491-1 //
+abhijñāya tadā rūpaṃ kumbhāṇḍavacanaśravāt | 113.7\*1491:1 ||
 
-kṛṣṇaḥ praharatāṃ śreṣṭhas tattvato 'rthaviśāradaḥ | // 113.7x1491-2 //
+kṛṣṇaḥ praharatāṃ śreṣṭhas tattvato 'rthaviśāradaḥ | 113.7\*1491:2 ||
 
 niśamya bāṇagāvas tu tāsu cakre manas tadā  
 āsthito garuḍaṃ devaḥ sarvalokādir avyayaḥ // 113.8 //
@@ -26540,19 +26540,19 @@ niśamya bāṇagāvas tu tāsu cakre manas tadā
 
 śrī bhagavān uvāca
 
-garuḍa prayāhi tatra tvaṃ yatra bāṇasya godhanam |[^1725] // 113.8x1492-1 //
+garuḍa prayāhi tatra tvaṃ yatra bāṇasya godhanam |[^1725] 113.8\*1492:1 ||
 
-yāsāṃ pītvā kila kṣīram amṛtatvam avāpnuyāt | // 113.8x1492-2 //
+yāsāṃ pītvā kila kṣīram amṛtatvam avāpnuyāt | 113.8\*1492:2 ||
 
 āha māṃ satyabhāmā ca bāṇagāvo mamānaya  
 yāsāṃ pītvā kila kṣīraṃ na jīryanti mahāsurāḥ //[^1726] 113.9 //
 
-vijarāś ca jarāṃ tyaktvā bhavanti kila jantavaḥ | // 113.9x1493 //
+vijarāś ca jarāṃ tyaktvā bhavanti kila jantavaḥ | 113.9\*1493 ||
 
 tā mamānaya bhadraṃ te yadi kāryaṃ na lupyate  
 atha kāryanirodhaḥ syān naiva tāsu manaḥ kṛthāḥ //[^1727] 113.10 //
 
-iti mām abravīt satyā tāś caitā viditā mama | // 113.10x1494 //
+iti mām abravīt satyā tāś caitā viditā mama | 113.10\*1494 ||
 
 dṛśyante gāva etās tā māṃ dṛṣṭvā varuṇālayam  
 viśanti sahitāḥ sarvāḥ kāryam atra vidhīyatām // 113.11 //
@@ -26560,16 +26560,16 @@ viśanti sahitāḥ sarvāḥ kāryam atra vidhīyatām // 113.11 //
 tathety uktvā tu garuḍaḥ pakṣavātena sāgaram  
 so 'vagāḍho hi sahasā varuṇālayam antikāt //[^1728] 113.12 //
 
-dṛṣṭvā javena garuḍaṃ prāptaṃ vai varuṇālayam | // 113.12x1495-1 //
+dṛṣṭvā javena garuḍaṃ prāptaṃ vai varuṇālayam | 113.12\*1495:1 ||
 
-vāruṇāś ca gaṇāḥ sarve vibhrāntāḥ prācalaṃs tadā | // 113.12x1495-2 //
+vāruṇāś ca gaṇāḥ sarve vibhrāntāḥ prācalaṃs tadā | 113.12\*1495:2 ||
 
 tatas tu vāruṇaṃ sainyam abhiyātaṃ sudāruṇam  
 pramukhe vāsudevasya nānāpraharaṇodyatam //[^1729] 113.13 //
 
-tad yuddham abhavad ghoraṃ vāruṇaiḥ pannagāriṇā |[^1730] // 113.13x1496 //
+tad yuddham abhavad ghoraṃ vāruṇaiḥ pannagāriṇā |[^1730] 113.13\*1496 ||
 
-tatas tu tasya pramukhe vāsudevasya dhīmataḥ | // 113.13x1497 //
+tatas tu tasya pramukhe vāsudevasya dhīmataḥ | 113.13\*1497 ||
 
 teṣām āpatatāṃ saṃkhye vāruṇānāṃ sahasraśaḥ[^1731]  
 dehā vidyotayanti sma kṛtsnaṃ vai varuṇālayam |  
@@ -26580,22 +26580,22 @@ te bhagnāḥ sahasā yānti tam eva varuṇālayam // 113.14 //
 ṣaṣṭiṃ rathasahasrāṇi ṣaṣṭiṃ rathaśatāni ca  
 varuṇena prayuktāni dīptaśastrāṇi saṃyuge //[^1733] 113.15 //
 
-tāny ayudhyanta kṛṣṇena pradyumnena balena ca | // 113.15x1500-1 //
+tāny ayudhyanta kṛṣṇena pradyumnena balena ca | 113.15\*1500:1 ||
 
-tāni sarvāṇi sahasā nijaghāna raṇe hariḥ | // 113.15x1500-2 //
+tāni sarvāṇi sahasā nijaghāna raṇe hariḥ | 113.15\*1500:2 ||
 
 tad balaṃ kṛṣṇabāṇaughair dahyamānaṃ samantataḥ  
 bhagnaṃ varuṇam āśritya naiva sthānam avindata //[^1734] 113.16 //
 
-tad balaṃ balibhiḥ śūrair baladevajanārdanaiḥ | // 113.16x1501-1 //
+tad balaṃ balibhiḥ śūrair baladevajanārdanaiḥ | 113.16\*1501:1 ||
 
-pradyumenāniruddhena garuḍena ca sarvaśaḥ | // 113.16x1501-2 //
+pradyumenāniruddhena garuḍena ca sarvaśaḥ | 113.16\*1501:2 ||
 
-śaraughair vividhais tīkṣṇair vadhyamānaṃ samantataḥ || 113.16x1501-3 ||
+śaraughair vividhais tīkṣṇair vadhyamānaṃ samantataḥ || 113.16\*1501:3 ||
 
-tato bhagnaṃ balaṃ dṛṣṭvā kṛṣṇenākliṣṭakarmaṇā | // 113.16x1501-4 //
+tato bhagnaṃ balaṃ dṛṣṭvā kṛṣṇenākliṣṭakarmaṇā | 113.16\*1501:4 ||
 
-varuṇas tv atha saṃkruddho niryayau yatra keśavaḥ | // 113.16x1501-5 //
+varuṇas tv atha saṃkruddho niryayau yatra keśavaḥ | 113.16\*1501:5 ||
 
 ṛṣibhir devagandharvais tathaivāpsarasāṃ gaṇaiḥ  
 saṃstūyamāno bahudhā varuṇaḥ paryavasthitaḥ // 113.17 //
@@ -26627,13 +26627,13 @@ vāruṇāstreṇa saṃyojya nanāda sa mahābalaḥ // 113.25 //
 tasyāstravitatā hy āpo varuṇāsyābhiniḥsṛtāḥ  
 vaiṣṇavāstrasya śamane vartante samitiṃjaya //[^1735] 113.26 //
 
-āpas tu vāruṇās tatra kṣiptāḥ kṣiptā jvalanti vai |[^1736] // 113.26x1502 //
+āpas tu vāruṇās tatra kṣiptāḥ kṣiptā jvalanti vai |[^1736] 113.26\*1502 ||
 
-tataś cakraṃ samādāya jvālāmālāsamākulam | // 113.26x1503-1 //
+tataś cakraṃ samādāya jvālāmālāsamākulam | 113.26\*1503:1 ||
 
-moktukāmo jagannātho vāruṇe pratyadṛśyata || 113.26x1503-2 ||
+moktukāmo jagannātho vāruṇe pratyadṛśyata || 113.26\*1503:2 ||
 
-tataḥ prajvalitāḥ sarve vāruṇāś cakratejasā | // 113.26x1503-3 //
+tataḥ prajvalitāḥ sarve vāruṇāś cakratejasā | 113.26\*1503:3 ||
 
 dahyante vāruṇāḥ sarve tato 'stre jvalite punaḥ  
 vaiṣṇave tu mahāvīrye diśo bhītāḥ pradudruvuḥ // 113.27 //
@@ -26678,64 +26678,64 @@ rajasā vāpi saṃduṣṭā tato mohaḥ pravartate // 113.39 //
 parāvarajñaḥ sarvajña aiśvaryavidhim āsthitaḥ  
 kiṃ mohayasi naḥ sarvān prajāpatir iva svayam //[^1737] 113.40 //
 
-varuṇenaivam uktas tu kṛṣṇo lokaparāyaṇaḥ | // 113.40x1504-1 //
+varuṇenaivam uktas tu kṛṣṇo lokaparāyaṇaḥ | 113.40\*1504:1 ||
 
-bhāvajñaḥ sarvavidvīras tataḥ prītimanā hy abhūt | // 113.40x1504-2 //
+bhāvajñaḥ sarvavidvīras tataḥ prītimanā hy abhūt | 113.40\*1504:2 ||
 
 ityevamuktaḥ prahasan kṛṣṇo vacanam abravīt  
 gāḥ saṃprayaccha me deva śāntyarthaṃ bhīmavikrama //[^1738] 113.41 //
 
-ityevam uktaḥ kṛṣṇena vākyaṃ vākyaviśāradaḥ | // 113.41x1505-1 //
+ityevam uktaḥ kṛṣṇena vākyaṃ vākyaviśāradaḥ | 113.41\*1505:1 ||
 
-varuṇo hy abravīd būyaḥ śṛṇu me madhusūdana | // 113.41x1505-2 //
+varuṇo hy abravīd būyaḥ śṛṇu me madhusūdana | 113.41\*1505:2 ||
 
 varuṇa uvāca
 
 bāṇena sārdhaṃ samayo mayā deva purā kṛtaḥ  
 kathaṃ ca samayaṃ kṛtvā kuryāṃ viphalam anyathā //[^1739] 113.42 //
 
-tvam eva deva sarvasya yathā samayabhedakaḥ | // 113.42x1506-1 //
+tvam eva deva sarvasya yathā samayabhedakaḥ | 113.42\*1506:1 ||
 
-cāritraṃ duṣyate tāta na ca sadbhiḥ praśasyate || 113.42x1506-2 ||
+cāritraṃ duṣyate tāta na ca sadbhiḥ praśasyate || 113.42\*1506:2 ||
 
-dharmabhāg īśvaro nityaṃ varjate madhusūdana | // 113.42x1506-3 //
+dharmabhāg īśvaro nityaṃ varjate madhusūdana | 113.42\*1506:3 ||
 
-na ca lokān avāpnoti pāpaḥ samayabhedakaḥ || 113.42x1506-4 ||
+na ca lokān avāpnoti pāpaḥ samayabhedakaḥ || 113.42\*1506:4 ||
 
-prasīda dharmalopaś ca mā bhūn me madhusūdana | // 113.42x1506-5 //
+prasīda dharmalopaś ca mā bhūn me madhusūdana | 113.42\*1506:5 ||
 
-na māṃ samayabhedena yoktum arhasi mādhava | // 113.42x1506-6 //
+na māṃ samayabhedena yoktum arhasi mādhava | 113.42\*1506:6 ||
 
 jīvan nāhaṃ pradāsyāmi gāvo vai vṛṣabhekṣaṇa  
 hatvā māṃ naya gāvas tvam eṣa me samayaḥ kṛtaḥ //[^1740][^1741] 113.43 //
 
-etac ca me samākhyātaṃ samayaṃ madhusūdana | // 113.43x1507-1 //
+etac ca me samākhyātaṃ samayaṃ madhusūdana | 113.43\*1507:1 ||
 
-satyam eva mahābāho na mithyā tu sureśvara || 113.43x1507-2 ||
+satyam eva mahābāho na mithyā tu sureśvara || 113.43\*1507:2 ||
 
-yady evāham anugrāhyo rakṣa māṃ madhusūdana | // 113.43x1507-3 //
+yady evāham anugrāhyo rakṣa māṃ madhusūdana | 113.43\*1507:3 ||
 
-atha vā goṣu nirbandho hatvā naya mahābhuja |[^1742] // 113.43x1507-4 //
+atha vā goṣu nirbandho hatvā naya mahābhuja |[^1742] 113.43\*1507:4 ||
 
-saṃbhāvayāmi dharmajñaṃ matto 'bhīṣṭo bhavān asi | // 113.43x1508-1 //
+saṃbhāvayāmi dharmajñaṃ matto 'bhīṣṭo bhavān asi | 113.43\*1508:1 ||
 
-satyaṃ prabhāṣase yat tvaṃ tasmān madbhāvabhāvitaḥ || 113.43x1508-2 ||
+satyaṃ prabhāṣase yat tvaṃ tasmān madbhāvabhāvitaḥ || 113.43\*1508:2 ||
 
-iti vijñāpitas tena kṛṣṇaḥ parapuraṃjayaḥ | // 113.43x1509-1 //
+iti vijñāpitas tena kṛṣṇaḥ parapuraṃjayaḥ | 113.43\*1509:1 ||
 
-bāṇavṛttāntam akhilaṃ śrāvayitvā tu pā.ne || 113.43x1509-2 ||
+bāṇavṛttāntam akhilaṃ śrāvayitvā tu pā.ne || 113.43\*1509:2 ||
 
-bāṇāsuraṃ puraskṛtya dattaṃ kṛṣnāya godhanam | // 113.43x1509-3 //
+bāṇāsuraṃ puraskṛtya dattaṃ kṛṣnāya godhanam | 113.43\*1509:3 ||
 
-varuṇena gṛhītvā tu yayau dvāravatīṃ hariḥ | // 113.43x1509-4 //
+varuṇena gṛhītvā tu yayau dvāravatīṃ hariḥ | 113.43\*1509:4 ||
 
-upāyād dvārakāṃ kṛṣṇaḥ śrīmān garuḍavāhanaḥ | // 113.43x1509-5 //
+upāyād dvārakāṃ kṛṣṇaḥ śrīmān garuḍavāhanaḥ | 113.43\*1509:5 ||
 
-avasad vṛṣṇibhiḥ sārdhaṃ stūyamānaḥ samāgataiḥ || 113.43x1509-6 ||
+avasad vṛṣṇibhiḥ sārdhaṃ stūyamānaḥ samāgataiḥ || 113.43\*1509:6 ||
 
-eṣa te bāṇaviṣayaḥ proktas te janamejaya | // 113.43x1509-7 //
+eṣa te bāṇaviṣayaḥ proktas te janamejaya | 113.43\*1509:7 ||
 
-pṛcchato bhavato rājan kiṃ bhūyaḥ śrotum icchasi | // 113.43x1509-8 //
+pṛcchato bhavato rājan kiṃ bhūyaḥ śrotum icchasi | 113.43\*1509:8 ||
 
 varuṇenaivam uktas tu muktvā gā vai mahāyaśāḥ[^1743]  
 evam ukto 'tha bāṇasya gāvo muktvā mahāyaśāḥ |[^1744]  
@@ -26761,7 +26761,7 @@ tvadarthaṃ dhenavo muktā bāṇasya tu durātmanaḥ |
 ity uktvā varuṇaṃ devo gā bāṇasya vimuñcata |  
 prayayau dvārakāṃ cāpi śakrādyair amarair vṛtaḥ //[^1749] 113.44 //
 
-dvārakāṃ prasthito devaḥ śacīpatisahāyavān | // 113.44efx1516 //
+dvārakāṃ prasthito devaḥ śacīpatisahāyavān | 113.44ef\*1516 ||
 
 tatra devāḥ samarutaḥ sasādhyāḥ samitiṃjaya[^1750]  
 gandharvāpsarasaś caiva kiṃnarāś cāntarikṣagāḥ |[^1751]  
@@ -26772,38 +26772,38 @@ anugacchanti viśveśaṃ sarvabhūtādim avyayam // 113.45 //
 vidyādharagaṇāś caiva ye cānye siddhacāraṇāḥ |  
 āyāntam anugacchanti yaśasā vijayena ca //[^1753] 113.46 //
 
-nāradaś ca mahābhāgaḥ prasthito dvārakāṃ prati | // 113.46x1520-1 //
+nāradaś ca mahābhāgaḥ prasthito dvārakāṃ prati | 113.46\*1520:1 ||
 
-tuṣṭo bāṇajayaṃ dṛṣṭvā varuṇaṃ ca kṛtapriyam || 113.46x1520-2 ||
+tuṣṭo bāṇajayaṃ dṛṣṭvā varuṇaṃ ca kṛtapriyam || 113.46\*1520:2 ||
 
-kailāsaśikharaprakhyair nīlagrīvadharaiś ca taiḥ | // 113.46x1520-3 //
+kailāsaśikharaprakhyair nīlagrīvadharaiś ca taiḥ | 113.46\*1520:3 ||
 
 durād eva tu tāṃ dṛṣṭvā dvārakāṃ dvāramālinīm  
 pāñcajanyasya nirghoṣaṃ cakre cakragadādharaḥ //[^1754] 113.47 //
 
-saṃjñāṃ prayacchate devo dvārakāpuravāsinām |[^1755] // 113.47x1521 //
+saṃjñāṃ prayacchate devo dvārakāpuravāsinām |[^1755] 113.47\*1521 ||
 
-tenādhmāto mahāśaṅkhaḥ pūrayām āsa rodasī | // 113.47x1522 //
+tenādhmāto mahāśaṅkhaḥ pūrayām āsa rodasī | 113.47\*1522 ||
 
 devānuyātranirghoṣaṃ pāñcajanyasya nisvanam  
 śrutvā dvāravatī sarvā praharṣam atulaṃ gatā //[^1756] 113.48 //
 
-pūrṇakumbhaiś ca lājaiś ca bahuvinyastavistaraiḥ | // 113.48x1523-1 //
+pūrṇakumbhaiś ca lājaiś ca bahuvinyastavistaraiḥ | 113.48\*1523:1 ||
 
-dvāropaśobhitāṃ kṛtvā sarvāṃ dvāravatīṃ purīm | // 113.48x1523-2 //
+dvāropaśobhitāṃ kṛtvā sarvāṃ dvāravatīṃ purīm | 113.48\*1523:2 ||
 
-suśliṣṭarathyāṃ suśrīkāṃ kṛtaratnopaśobhitāṃ || 113.48x1523-3 ||
+suśliṣṭarathyāṃ suśrīkāṃ kṛtaratnopaśobhitāṃ || 113.48\*1523:3 ||
 
-viprāś cārghaṃ samādāya tathaiva kulanaigamāḥ | // 113.48x1523-4 //
+viprāś cārghaṃ samādāya tathaiva kulanaigamāḥ | 113.48\*1523:4 ||
 
-jayaśabdaiś ca vividhaiḥ pūjayanti sma mādhavam | // 113.48x1523-5 //
+jayaśabdaiś ca vividhaiḥ pūjayanti sma mādhavam | 113.48\*1523:5 ||
 
 vainateyasamāsīnaṃ nīlāñjanacayopamam  
 avandanyādavāḥ kṛṣṇaṃ śriyā paramayā yutam //[^1757] 113.49 //
 
-trayo 'nupūrvyā varṇāś ca pūjayanti mahābalam | // 113.49x1524-1 //
+trayo 'nupūrvyā varṇāś ca pūjayanti mahābalam | 113.49\*1524:1 ||
 
-anantaṃ keśihantāraṃ śreṣṭhipūrvāś ca śreṇayaḥ | // 113.49x1524-2 //
+anantaṃ keśihantāraṃ śreṣṭhipūrvāś ca śreṇayaḥ | 113.49\*1524:2 ||
 
 ṛṣibhir devagandharvaiś cāraṇaiś ca samantataḥ  
 saṃstūyamāno govindo dvārakopari viṣṭhitaḥ // 113.50 //
@@ -26815,7 +26815,7 @@ bāṇaṃ jitvā mahādevam āyāntaṃ puruṣottamam // 113.51 //
 dvārakāvāsināṃ vācaś caranti bahudhā tadā  
 prāpte kṛṣṇe mahābhāge sātvatānāṃ mahārathe //[^1759] 113.52 //
 
-gatvā ca dūram adhvānaṃ suparṇo drutam āgataḥ | // 113.52x1526 //
+gatvā ca dūram adhvānaṃ suparṇo drutam āgataḥ | 113.52\*1526 ||
 
 dhanyāḥ smo 'nugṛhītāḥ smo yeṣāṃ no jagataḥ patiḥ  
 rakṣitā cāpi goptā ca dīrghabāhur janārdanaḥ // 113.53 //
@@ -26826,9 +26826,9 @@ prāpto 'yaṃ puṇḍarīkākṣo manāṃsy āhlādayann iva // 113.54 //
 evaṃ kathayatām eva dvārakāvāsināṃ tadā  
 vāsudevagṛhaṃ devā viviśus te mahārathāḥ //[^1760] 113.55 //
 
-avatīrya suparṇāt tu vāsudevo balas tadā | // 113.55x1527-1 //
+avatīrya suparṇāt tu vāsudevo balas tadā | 113.55\*1527:1 ||
 
-pradyumnaś cāniruddhaś ca gṛhān praviviśus tadā | // 113.55x1527-2 //
+pradyumnaś cāniruddhaś ca gṛhān praviviśus tadā | 113.55\*1527:2 ||
 
 tāni teṣāṃ vimānāni divi saṃcaratāṃ tadā  
 sthitāny eva pradṛśyante nānārūpāṇi sarvaśaḥ // 113.56 //
@@ -26836,42 +26836,42 @@ sthitāny eva pradṛśyante nānārūpāṇi sarvaśaḥ // 113.56 //
 siṃharṣabhamṛgair nāgair vājisārasabarhiṇaiḥ  
 bhāsvanti tāni dṛśyante vimānāni sahasraśaḥ //[^1761] 113.57 //
 
-atha kṛṣṇo 'bravīd vākyaṃ kumārāṃs tān sahasraśaḥ | // 113.57x1528-1 //
+atha kṛṣṇo 'bravīd vākyaṃ kumārāṃs tān sahasraśaḥ | 113.57\*1528:1 ||
 
-pradyumnādīn samastāṃs tu ślakṣṇaṃ madhurayā girā | // 113.57x1528-2 //
+pradyumnādīn samastāṃs tu ślakṣṇaṃ madhurayā girā | 113.57\*1528:2 ||
 
 ete rudrās tathādityā vasavo 'thāśvināv api  
 sādhyā devās tathānye cāpy avandaṃs tān yathākramam //[^1762] 113.58 //
 
-sahasrākṣaṃ mahābhāgaṃ dānavānāṃ bhayaṃkaram | // 113.58x1529-1 //
+sahasrākṣaṃ mahābhāgaṃ dānavānāṃ bhayaṃkaram | 113.58\*1529:1 ||
 
-vandadhvaṃ sahitāḥ śakraṃ sagaṇaṃ nāgavāhanam || 113.58x1529-2 ||
+vandadhvaṃ sahitāḥ śakraṃ sagaṇaṃ nāgavāhanam || 113.58\*1529:2 ||
 
-saptarṣayo mahābhāgā matpriyārtham ihāgatāḥ | // 113.58x1529-3 //
+saptarṣayo mahābhāgā matpriyārtham ihāgatāḥ | 113.58\*1529:3 ||
 
-ṛṣayaś ca mahātmāno vandadhvaṃ ca yathāsukham || 113.58x1529-4 ||
+ṛṣayaś ca mahātmāno vandadhvaṃ ca yathāsukham || 113.58\*1529:4 ||
 
-ete cakradharāś caiva etān vadanta sarvaśaḥ | // 113.58x1529-5 //
+ete cakradharāś caiva etān vadanta sarvaśaḥ | 113.58\*1529:5 ||
 
-sāgarāś ca hradāś caiva matpriyārtham ihāgatāḥ | // 113.58x1529-6 //
+sāgarāś ca hradāś caiva matpriyārtham ihāgatāḥ | 113.58\*1529:6 ||
 
-diśaś ca vidiśaś caiva vandadhvaṃ ca yathākramam || 113.58x1529-7 ||
+diśaś ca vidiśaś caiva vandadhvaṃ ca yathākramam || 113.58\*1529:7 ||
 
-vāsukipramukhāś caiva nāgā vai sumahābalāḥ | // 113.58x1529-8 //
+vāsukipramukhāś caiva nāgā vai sumahābalāḥ | 113.58\*1529:8 ||
 
-gāvaś ca matpriyārthaṃ vai vandadhvaṃ ca yathākramam || 113.58x1529-9 ||
+gāvaś ca matpriyārthaṃ vai vandadhvaṃ ca yathākramam || 113.58\*1529:9 ||
 
-jyotīṃṣi saha nakṣatrair yakṣarākṣasakiṃnaraiḥ | // 113.58x1529-10 //
+jyotīṃṣi saha nakṣatrair yakṣarākṣasakiṃnaraiḥ | 113.58\*1529:10 ||
 
-āgatā matpriyārthaṃ vai vandadhvaṃ ca yathākramam || 113.58x1529-11 ||
+āgatā matpriyārthaṃ vai vandadhvaṃ ca yathākramam || 113.58\*1529:11 ||
 
-vāsudevavacaḥ śrutvā kumārāḥ praṇatāḥ sthitāḥ | // 113.58x1529-12 //
+vāsudevavacaḥ śrutvā kumārāḥ praṇatāḥ sthitāḥ | 113.58\*1529:12 ||
 
-yathākrameṇa sarveṣāṃ devatānāṃ mahātmanām || 113.58x1529-13 ||
+yathākrameṇa sarveṣāṃ devatānāṃ mahātmanām || 113.58\*1529:13 ||
 
-sarvān divaukaso dṛṣṭvā paurā vismayam āgatāḥ | // 113.58x1529-14 //
+sarvān divaukaso dṛṣṭvā paurā vismayam āgatāḥ | 113.58\*1529:14 ||
 
-pūjārtham atha saṃbhārān pragṛhya drutam āgatāḥ | // 113.58x1529-15 //
+pūjārtham atha saṃbhārān pragṛhya drutam āgatāḥ | 113.58\*1529:15 ||
 
 aho vai mahad āścaryaṃ vāsudevasya saṃśrayāt  
 prāpyate yad ihāsmābhir iti vācaś caranti hi // 113.59 //
@@ -26885,7 +26885,7 @@ dvārakāvāsinaḥ sarve pūjayanti divaukasaḥ // 113.61 //
 āhukaṃ vasudevaṃ ca sāmbaṃ ca yadunandanam  
 sātyakiṃ colmukaṃ caiva vipṛthuṃ ca mahābalam //[^1763] 113.62 //
 
-akrūraṃ ca mahābhāgaṃ tathā niṣadham eva ca | // 113.62x1530 //
+akrūraṃ ca mahābhāgaṃ tathā niṣadham eva ca | 113.62\*1530 ||
 
 etān pariṣvajya tadā mūrdhni cāghrāya vīryavān[^1764]  
 atha śakro mahābhāgaḥ samakṣaṃ yadumaṇḍale |  
@@ -26895,7 +26895,7 @@ andhakaṃ ca śubhākṣaṃ ca tato vacanam abravīt // 113.63 //
 vāsavaḥ sātvatān sarvān eṣa vo yadunandanaḥ  
 yojayitvā raṇe caiva yaśasā pauruṣeṇa ca //[^1765] 113.64 //
 
-ramayaty atitejasvī divīva ca divaukasaḥ | // 113.64x1532 //
+ramayaty atitejasvī divīva ca divaukasaḥ | 113.64\*1532 ||
 
 mahādevasya miṣato guhasya ca tathaiva ca  
 eṣa bāṇaṃ raṇe jitvā dvārakāṃ punar āgatāḥ // 113.65 //
@@ -26929,7 +26929,7 @@ tataḥ kilakilāśabdaṃ nirvamantaḥ sahasraśaḥ |
 gacchanti kaumudīṃ draṣṭuṃ so 'naghaḥ priyayā saha |  
 dvārakāṃ prāpya kṛṣṇas tu reme yadugaṇair vṛtaḥ //[^1770] 113.70 //
 
-vividhān sarvakāmārthāñ śriyā paramayā yutaḥ | // 113.70x1536 //
+vividhān sarvakāmārthāñ śriyā paramayā yutaḥ | 113.70\*1536 ||
 
 evam eṣo 'vatīirṇo vai pṛthivyāṃ pṛthivīpate  
 viṣṇur yadukulaśreṣṭho vāsudeveti viśrutaḥ // 113.71 //
@@ -26952,7 +26952,7 @@ deveṣv api sadaityeṣu nāsti dhanyataro 'cyutāt // 113.76 //
 ādityā vasavo rudrā aśvinau marutas tathā  
 gaganaṃ bhūr diśaś caiva salilaṃ jyotir eva ca //[^1771] 113.77 //
 
-sarvam etaj jagaddhātā viṣṇur eva na cāparaḥ | // 113.77x1537 //
+sarvam etaj jagaddhātā viṣṇur eva na cāparaḥ | 113.77\*1537 ||
 
 eṣa dhātā vidhātā ca saṃhartā kāla eva ca  
 satyaṃ dharmas tapaś caiva brahma caiva sanātanam[^1772]  
@@ -26961,35 +26961,35 @@ jaṅgamājaṅgamaṃ caiva jagannārāyaṇodbhavaṃ |
 etasmāc ca jagat sarvaṃ prasūyeta janārdanāt |  
 jagac ca sarvaṃ deveśas taṃ namas kuru bhārata //[^1773] 113.78 //
 
-pūjyaś ca satataṃ sarvair devair eṣa sanātanaḥ |[^1774] // 113.78x1539 //
+pūjyaś ca satataṃ sarvair devair eṣa sanātanaḥ |[^1774] 113.78\*1539 ||
 
-pūjyo 'yaṃ devadeveśaḥ pūjyair api savāsavaiḥ | // 113.78x1540-1 //
+pūjyo 'yaṃ devadeveśaḥ pūjyair api savāsavaiḥ | 113.78\*1540:1 ||
 
-ijyaś ca devadeveśas taṃ namaskuru bhārata || 113.78x1540-2 ||
+ijyaś ca devadeveśas taṃ namaskuru bhārata || 113.78\*1540:2 ||
 
-ādikartā ca bhoktā ca bhūtādir bhūtir eva ca | // 113.78x1540-3 //
+ādikartā ca bhoktā ca bhūtādir bhūtir eva ca | 113.78\*1540:3 ||
 
-namaskuru jagannāthaṃ bhūyo bhūyaḥ prabho nṛpa || 113.78x1540-4 ||
+namaskuru jagannāthaṃ bhūyo bhūyaḥ prabho nṛpa || 113.78\*1540:4 ||
 
-namaskuru sadā viṣṇuṃ yādavaṃ bhūtabhāvanam | // 113.78x1540-5 //
+namaskuru sadā viṣṇuṃ yādavaṃ bhūtabhāvanam | 113.78\*1540:5 ||
 
-namasyāmo jagannāthaṃ devakīṃ ca hariṃ sadā || 113.78x1540-6 ||
+namasyāmo jagannāthaṃ devakīṃ ca hariṃ sadā || 113.78\*1540:6 ||
 
-dhyāhi nityaṃ jagannāthaṃ prayatnaparamo bhava | // 113.78x1540-7 //
+dhyāhi nityaṃ jagannāthaṃ prayatnaparamo bhava | 113.78\*1540:7 ||
 
-śreyas tava sadā viṣṇur vidhāsyati na saṃśayaḥ || 113.78x1540-8 ||
+śreyas tava sadā viṣṇur vidhāsyati na saṃśayaḥ || 113.78\*1540:8 ||
 
-namas tasmin samādhatsva mano 'nudhyāhi tat param | // 113.78x1540-9 //
+namas tasmin samādhatsva mano 'nudhyāhi tat param | 113.78\*1540:9 ||
 
-upāsyaś ca sadā viṣṇur manasā rājasattama | // 113.78x1540-10 //
+upāsyaś ca sadā viṣṇur manasā rājasattama | 113.78\*1540:10 ||
 
-namaskuru jagannāthaṃ bhūyo bhūyo jagatpate | // 113.78x1540-11 //
+namaskuru jagannāthaṃ bhūyo bhūyo jagatpate | 113.78\*1540:11 ||
 
-vāsudevaṃ sadā dhyāhi keśavaṃ keśisūdanam || 113.78x1540-12 ||
+vāsudevaṃ sadā dhyāhi keśavaṃ keśisūdanam || 113.78\*1540:12 ||
 
-nārāyaṇam aṇīyāṃsaṃ dhyāhi yatnena sattamam | // 113.78x1540-13 //
+nārāyaṇam aṇīyāṃsaṃ dhyāhi yatnena sattamam | 113.78\*1540:13 ||
 
-dhyāto hi sarvapāpāni nāśayiṣyaty asaṃśayam | // 113.78x1540-14 //
+dhyāto hi sarvapāpāni nāśayiṣyaty asaṃśayam | 113.78\*1540:14 ||
 
 ityuktaṃ bāṇayuddhaṃ te māhātmyaṃ keśavasya ca  
 vaṃśapratiṣṭhāṃ atulāṃ śravaṇādeva lapsyase // 113.79 //
@@ -26997,7 +26997,7 @@ vaṃśapratiṣṭhāṃ atulāṃ śravaṇādeva lapsyase // 113.79 //
 ye cedaṃ dhārayiṣyanti bāṇayuddham anuttamam  
 keśavasya ca māhātmyaṃ nādharmas tān bhajiṣyati //[^1775] 113.80 //
 
-teṣāṃ dharmo bhaved rājan nātra kāryā vicāraṇā | // 113.80cdx1541 //
+teṣāṃ dharmo bhaved rājan nātra kāryā vicāraṇā | 113.80cd\*1541 ||
 
 eṣā te vaiṣṇavī caryā mayā kārtsnyena kīrtitā  
 pṛcchatas tāta yajñe 'smin nivṛtte janamejaya // 113.81 //
@@ -27010,41 +27010,41 @@ brāhmaṇaḥ sarvavedī syāt kṣatriyo vijayī bhavet |
 vaiśyo dhanasamṛddhaḥ syāc chūdro gacchec ca sadgatim |  
 nāśubhaṃ prāpnuyāt kiṃcid dīrgham āyur avāpnuyāt //[^1777] 113.82 //
 
-harivaṃśam imaṃ puṇyaṃ yaḥ śṛṇoti mahīpatiḥ | // 113.82x1543-1 //
+harivaṃśam imaṃ puṇyaṃ yaḥ śṛṇoti mahīpatiḥ | 113.82\*1543:1 ||
 
-āyur ārogyam aiśvaryam atulām ṛddhim āpnuyāt |[^1778] // 113.82x1543-2 //
+āyur ārogyam aiśvaryam atulām ṛddhim āpnuyāt |[^1778] 113.82\*1543:2 ||
 
-aputro labhate putram adhano 'pi dhanaṃ vrajet | // 113.82x1544-1 //
+aputro labhate putram adhano 'pi dhanaṃ vrajet | 113.82\*1544:1 ||
 
-ariṣṭaśamanaṃ sarvaṃ prāpnoti śubhasaṃtatim || 113.82x1544-2 ||
+ariṣṭaśamanaṃ sarvaṃ prāpnoti śubhasaṃtatim || 113.82\*1544:2 ||
 
-vāsudeve parāṃ bhaktiṃ bhogān apy atulān bhuvi | // 113.82x1544-3 //
+vāsudeve parāṃ bhaktiṃ bhogān apy atulān bhuvi | 113.82\*1544:3 ||
 
-avyāhataṃ pratāpaṃ ca yaśo vindeta mānavaḥ || 113.82x1544-4 ||
+avyāhataṃ pratāpaṃ ca yaśo vindeta mānavaḥ || 113.82\*1544:4 ||
 
-harivaṃśam imaṃ śṛṇvan maṇḍalādhipatir bhavet | // 113.82x1544-5 //
+harivaṃśam imaṃ śṛṇvan maṇḍalādhipatir bhavet | 113.82\*1544:5 ||
 
-ācandratārakaṃ bhūmā+ +vaśeṣām ṛddhim āpnuyāt |[^1779] // 113.82x1544-6 //
+ācandratārakaṃ bhūmā+ +vaśeṣām ṛddhim āpnuyāt |[^1779] 113.82\*1544:6 ||
 
-ya idaṃ śṛṇuyān nityaṃ viṣṇubhaktād dvijarṣabhāt | // 113.82x1545-1 //
+ya idaṃ śṛṇuyān nityaṃ viṣṇubhaktād dvijarṣabhāt | 113.82\*1545:1 ||
 
-sadā digvijayī bhūyāc caturaṅgabalānvitaḥ || 113.82x1545-2 ||
+sadā digvijayī bhūyāc caturaṅgabalānvitaḥ || 113.82\*1545:2 ||
 
-vede rāmāyaṇe caiva harivaṃśe ca bhārata | // 113.82x1545-3 //
+vede rāmāyaṇe caiva harivaṃśe ca bhārata | 113.82\*1545:3 ||
 
-ādau madhye tathaivānte hariḥ sarvatra gīyate || 113.82x1545-4 ||
+ādau madhye tathaivānte hariḥ sarvatra gīyate || 113.82\*1545:4 ||
 
-tasmād dhariḥ sadā dhyeyaḥ śaṅkhacakragadādharaḥ | // 113.82x1545-5 //
+tasmād dhariḥ sadā dhyeyaḥ śaṅkhacakragadādharaḥ | 113.82\*1545:5 ||
 
-ādikartā mahībhartā śriyā sārdhaṃ jagatpatiḥ || 113.82x1545-6 ||
+ādikartā mahībhartā śriyā sārdhaṃ jagatpatiḥ || 113.82\*1545:6 ||
 
-tasya vaṃśam imaṃ puṇyam itihāsaṃ purātanam | // 113.82x1545-7 //
+tasya vaṃśam imaṃ puṇyam itihāsaṃ purātanam | 113.82\*1545:7 ||
 
-ye narāḥ kīrtayiṣyanti nāsti teṣāṃ parābhavaḥ |[^1780] // 113.82x1545-8 //
+ye narāḥ kīrtayiṣyanti nāsti teṣāṃ parābhavaḥ |[^1780] 113.82\*1545:8 ||
 
-asakṛt paṭha rājendra harivaṃśaṃ maharddhimat | // 113.82x1546-1 //
+asakṛt paṭha rājendra harivaṃśaṃ maharddhimat | 113.82\*1546:1 ||
 
-manas te niścalaṃ bhūyāt prasanno 'stu janārdanaḥ | // 113.82x1546-2 //
+manas te niścalaṃ bhūyāt prasanno 'stu janārdanaḥ | 113.82\*1546:2 ||
 
 sūta uvāca
 
@@ -27055,27 +27055,27 @@ evaṃ śaunaka saṃkṣepād vistareṇa tathaiva ca[^1781]
 saṃkṣepād vistareṇāpi tatra sarve tapodhanāḥ |  
 proktā vai sarvavaṃśās te kiṃ bhūyaḥ kathayāmi te //[^1782] 113.84 //
 
-śaunakādyās tu munayaḥ prītās tuṣṭās tadābhavan | // 113.84x1548-1 //
+śaunakādyās tu munayaḥ prītās tuṣṭās tadābhavan | 113.84\*1548:1 ||
 
-namaskurvanti deveśaṃ bhaktinamrā munīśvarāḥ | // 113.84x1548-2 //
+namaskurvanti deveśaṃ bhaktinamrā munīśvarāḥ | 113.84\*1548:2 ||
 
-ādidevaṃ hariṃ viṣṇuṃ namasyanti sma mādhavam |[^1783] // 113.84x1548-3 //
+ādidevaṃ hariṃ viṣṇuṃ namasyanti sma mādhavam |[^1783] 113.84\*1548:3 ||
 
-taṃ vedaśāstrapariniṣṭhitaśuddhabuddhiṃ | // 113.84x1549-1 //
+taṃ vedaśāstrapariniṣṭhitaśuddhabuddhiṃ | 113.84\*1549:1 ||
 
-carmāmbaraṃ suramunīndranutaṃ kavīndram | // 113.84x1549-2 //
+carmāmbaraṃ suramunīndranutaṃ kavīndram | 113.84\*1549:2 ||
 
-kṛṣṇatviṣaṃ kanakapiṅgajaṭākalāpaṃ | // 113.84x1549-3 //
+kṛṣṇatviṣaṃ kanakapiṅgajaṭākalāpaṃ | 113.84\*1549:3 ||
 
-vyāsaṃ namāmi śirasā tilakaṃ dvijānām || 113.84x1549-4 ||
+vyāsaṃ namāmi śirasā tilakaṃ dvijānām || 113.84\*1549:4 ||
 
-muniṃ snigdhāmbudābhāsaṃ vedavyāsam akalmaṣam | // 113.84x1549-5 //
+muniṃ snigdhāmbudābhāsaṃ vedavyāsam akalmaṣam | 113.84\*1549:5 ||
 
-vedāvāsaṃ sarasvatyā vāsaṃ vyāsaṃ namāmy aham || 113.84x1549-6 ||
+vedāvāsaṃ sarasvatyā vāsaṃ vyāsaṃ namāmy aham || 113.84\*1549:6 ||
 
-vande sarasvatīṃ devīṃ bhuvanatrayamātaram | // 113.84x1549-7 //
+vande sarasvatīṃ devīṃ bhuvanatrayamātaram | 113.84\*1549:7 ||
 
-yat prasādād ṛte snigdhaṃ jihvā na parivartate | // 113.84x1549-8 //
+yat prasādād ṛte snigdhaṃ jihvā na parivartate | 113.84\*1549:8 ||
 
 [^1784]
 
@@ -27085,9 +27085,9 @@ janamejayasya ke putrāḥ paṭhyante lomaharṣaṇe[^1785]
 harivaṃśasya śeṣasya kathāṃ pāpapraṇāśanīm |  
 kasmin pratiṣṭhito vaṃśaḥ pāṇḍavānāṃ mahātmanām //[^1786] 114.1 //
 
-etad icchāmy ahaṃ śrotuṃ paraṃ kautūhalaṃ mama | // 114.1x1551-1 //
+etad icchāmy ahaṃ śrotuṃ paraṃ kautūhalaṃ mama | 114.1\*1551:1 ||
 
-tvattaḥ kathayataḥ sarvaṃ vedmy ahaṃ taṃ parisphuṭam | // 114.1x1551-2 //
+tvattaḥ kathayataḥ sarvaṃ vedmy ahaṃ taṃ parisphuṭam | 114.1\*1551:2 ||
 
 sūta uvāca
 
@@ -27124,7 +27124,7 @@ dṛṣṭvā kṛpānvitau gṛhya taṃ prakṣālayatāṃ jale // 114.11 //
 vighṛṣṭe tasya te pārśve khelena rudhirasrave  
 ajaśyāmau ca pārśvau tāv ubhāv api samāhitau //[^1787] 114.12 //
 
-ājagamānayo pārśvaṃ pibann apy anayoḥ stanau | // 114.12x1552 //
+ājagamānayo pārśvaṃ pibann apy anayoḥ stanau | 114.12\*1552 ||
 
 tathaiva ca samārūḍhāv ajapārśvas tato 'bhavat[^1788]  
 ājaśyāmasya te pārśve rūḍhe vai saṃabhūvatuḥ |[^1789]  
@@ -27146,7 +27146,7 @@ jarāsaṃkramaṇe pūrvaṃ tadā prītena dhīmatā // 114.17 //
 acandrārkagrahā bhūmir bhaved api na saṃśayaḥ  
 apauravā na tu mahī bhaviṣyati kadācana //[^1791] 114.18 //
 
-tatas teṣūpaviṣṭeṣu sadasyaiḥ saha śaunakaḥ | // 114.18x1556 //
+tatas teṣūpaviṣṭeṣu sadasyaiḥ saha śaunakaḥ | 114.18\*1556 ||
 
 [^1792]
 
@@ -27158,12 +27158,12 @@ yathā puroktāni tathā vyāsaśiṣyeṇa dhīmatā // 115.1 //
 tat kathyamānam amṛtam itihāsasamanvitam  
 prīṇāty asmān amṛtavat sarvapāpapraṇāśanam //[^1793] 115.2 //
 
-sukhaśravyatayā dhīra mano hlādayatīva naḥ | // 115.2x1557 //
+sukhaśravyatayā dhīra mano hlādayatīva naḥ | 115.2\*1557 ||
 
 janamejayas tu nṛpatiḥ śrutvākhyānam anuttamam[^1794]  
 saute kim akarot paścāt sarpasatrād anantaram //[^1795] 115.3 //
 
-yad ārabhata pārikṣit tan me kathaya suvrata | // 115.3x1558 //
+yad ārabhata pārikṣit tan me kathaya suvrata | 115.3\*1558 ||
 
 sūta uvāca
 
@@ -27333,7 +27333,7 @@ yugānte prabhaviṣyanti svarakṣaṇaparāyaṇāḥ // 116.5 //
 akṣatriyāś ca rājāno viprāḥ śūdropajīvinaḥ  
 śūdrāś ca brāhmaṇācārā bhaviṣyanti yugakṣaye //[^1801] 116.6 //
 
-śūdrā dharmaṃ cariṣyanti yugānte janamejaya | // 116.6x1563 //
+śūdrā dharmaṃ cariṣyanti yugānte janamejaya | 116.6\*1563 ||
 
 kāṇḍapṛṣṭhāḥ śrotriyāś ca havīṃṣi bharatarṣabha  
 ekapaṅktyām aśiṣyanti yugānte janamejaya // 116.7 //
@@ -27342,7 +27342,7 @@ ekapaṅktyām aśiṣyanti yugānte janamejaya // 116.7 //
 paraṃ dharmaṃ haniṣyanti manuṣyā mandabuddhayaḥ |  
 bhāryāmitrā bhaviṣyanti yugānte janamejaya //[^1803] 116.8 //
 
-alpodakās tathā meghā alpasasyā ca medinī | // 116.8x1565 //
+alpodakās tathā meghā alpasasyā ca medinī | 116.8\*1565 ||
 
 rājavṛtte sthitāś corā rākānaś coraśīlinaḥ  
 bhṛtyā anirviṣṭabhujo bhaviṣyanti yugakṣaye // 116.9 //
@@ -27351,7 +27351,7 @@ dhanāni ślāghanīyāni satāṃ vṛttam apūjitam[^1804]
 nāryaś cāpi kariṣyanti kṛṣim eva kalau yuge |  
 akutsanā ca patite bhaviṣyati yugakṣaye //[^1805] 116.10 //
 
-aśāntās tāpasā nityaṃ bhaviṣyanti kalau yuge | // 116.10x1567 //
+aśāntās tāpasā nityaṃ bhaviṣyanti kalau yuge | 116.10\*1567 ||
 
 pranaṣṭacetanā martyā muktakeśā vicūlinaḥ  
 unaṣoḍaśavarṣāś ca prajāsyanti narās tadā // 116.11 //
@@ -27359,11 +27359,11 @@ unaṣoḍaśavarṣāś ca prajāsyanti narās tadā // 116.11 //
 aṭṭaśūlā janapadāḥ śivaśūlāś catuṣpathāḥ  
 pramadāḥ keśaśūlāś ca bhaviṣyanti yugakṣaye //[^1806] 116.12 //
 
-aṭṭam annam iti proktaṃ śūlo vikraya ucyate | // 116.12x1568-1 //
+aṭṭam annam iti proktaṃ śūlo vikraya ucyate | 116.12\*1568:1 ||
 
-catuṣpathā brāhmaṇa iti śivo veda udāhṛtaḥ | // 116.12x1568-2 //
+catuṣpathā brāhmaṇa iti śivo veda udāhṛtaḥ | 116.12\*1568:2 ||
 
-keśo bhaga iti khyāto rājan naivātra saṃśayaḥ | // 116.12x1568-3 //
+keśo bhaga iti khyāto rājan naivātra saṃśayaḥ | 116.12\*1568:3 ||
 
 sarve brahma vadiṣyanti sarve vājasaneyinaḥ  
 śūdrā bhovādinaś caiva bhaviṣyanti yugakṣaye // 116.13 //
@@ -27383,9 +27383,9 @@ yathānimnaṃ prajāḥ sarvā gamiṣyanti yugakṣaye // 116.17 //
 tathā dvihāyanā damyās tathā palvalakarṣakāḥ  
 citravarṣī ca parjanyo yuge kṣīṇe bhaviṣyati //[^1807] 116.18 //
 
-sarve corakule jātāś corayānāḥ parasaram | // 116.18x1569-1 //
+sarve corakule jātāś corayānāḥ parasaram | 116.18\*1569:1 ||
 
-svalpenāḍhyā bhaviṣyanti yat kiṃcit prāpya durgatāḥ | // 116.18x1569-2 //
+svalpenāḍhyā bhaviṣyanti yat kiṃcit prāpya durgatāḥ | 116.18\*1569:2 ||
 
 na te dharmaṃ cariṣyanti mānavā nirgate yuge  
 ūṣarābahulā bhūmiḥ panthāno nagarāntarā  
@@ -27394,9 +27394,9 @@ sarve vāṇijakāś caiva bhaviṣyanti kalau yuge // 116.19 //
 pitṛkṛtyāni deyāni vidhamantaḥ sutās tadā  
 haraṇāya prapatsyante lobhānṛtavirodhitāḥ //[^1808] 116.20 //
 
-pitṛdattāni vittāni nighnantas tanayāḥ sadā | // 116.20x1570-1 //
+pitṛdattāni vittāni nighnantas tanayāḥ sadā | 116.20\*1570:1 ||
 
-grahaṇāya pravartante lobhād anṛtavādinaḥ | // 116.20x1570-2 //
+grahaṇāya pravartante lobhād anṛtavādinaḥ | 116.20\*1570:2 ||
 
 saukumārye tathā rūpe ratne copakṣayaṃ gate  
 bhaviṣyanti yugasyānte nāryaḥ keśair alaṃkṛtāḥ // 116.21 //
@@ -27417,9 +27417,9 @@ sasyaniṣpattir aphalā taruṇā vṛddhaśīlinaḥ
 varṣāsu vātāḥ puruṣā nīcāḥ śarkaravarṣiṇaḥ  
 saṃdigdhaḥ paralokaś ca bhaviṣyati yugakṣaye //[^1810] 116.26 //
 
-ātmanaś ca durācārā brahmadūṣaṇatatparāḥ | // 116.26x1572-1 //
+ātmanaś ca durācārā brahmadūṣaṇatatparāḥ | 116.26\*1572:1 ||
 
-ātmānaṃ bahu manyante manyur evābhyayād dvijān | // 116.26x1572-2 //
+ātmānaṃ bahu manyante manyur evābhyayād dvijān | 116.26\*1572:2 ||
 
 vaiśyācārāś ca rājanyā dhanadhānyopajīvinaḥ  
 yugāpakramaṇe pūrvaṃ bhaviṣyanti dvijātayaḥ // 116.27 //
@@ -27495,7 +27495,7 @@ pratyakṣam anumānaṃ ca pramāṇam iti niścitāḥ
 pramāṇaṃ kiṃ kariṣyati neti paṇḍitamāninaḥ  
 apramāṇaṃ kariṣyanti vedoktam apare janāḥ //[^1817] 117.7 //
 
-tadā mukhabhagāś caiva bhaviṣyanti striyo 'parāḥ | // 117.7x1577 //
+tadā mukhabhagāś caiva bhaviṣyanti striyo 'parāḥ | 117.7\*1577 ||
 
 nāstikyaparamāś cāpi kecid dharmavilopakāḥ  
 bhaviṣyanti narā mūḍhā mandāḥ paṇḍitamāninaḥ // 117.8 //
@@ -27547,11 +27547,11 @@ corāś corakṣaye cāpi kṛte kṣemaṃ bhaviṣyati // 117.22 //
 niḥsāre kṣubhite loke niṣkriye vyantare sthite  
 narāḥ śrayiṣyanti vanaṃ karabhāraprapīḍitāḥ //[^1819] 117.23 //
 
-pitṝn ājñāpayiṣyanti putrāḥ karmāṇi sarvaśaḥ | // 117.23x1579-1 //
+pitṝn ājñāpayiṣyanti putrāḥ karmāṇi sarvaśaḥ | 117.23\*1579:1 ||
 
-snuṣāḥ śvaśrūs tathā caiva yugānte paryupasthite | // 117.23x1579-2 //
+snuṣāḥ śvaśrūs tathā caiva yugānte paryupasthite | 117.23\*1579:2 ||
 
-vākśarais tarjayiṣyanti gurūñ śiṣyāḥ samantataḥ | // 117.23x1579-3 //
+vākśarais tarjayiṣyanti gurūñ śiṣyāḥ samantataḥ | 117.23\*1579:3 ||
 
 yajñakarmaṇy uparate rakṣāṃsi śvāpadāni ca  
 koṭimūṣakasarpāś ca dharṣayiṣyanti mānavān // 117.24 //
@@ -27568,7 +27568,7 @@ narās tadā bhaviṣyanti sarve kālapratīkṣiṇaḥ // 117.27 //
 tadā skandhe samādāya kumārān pradrutā bhayāt  
 kauśikīṃ saṃśrayiṣyanti narāḥ kṣudbhayapīḍitāḥ //[^1820] 117.28 //
 
-pracariṣyanti durbhikṣa+ +vyādhibhiḥ paripīḍitāḥ | // 117.28x1580 //
+pracariṣyanti durbhikṣa+ +vyādhibhiḥ paripīḍitāḥ | 117.28\*1580 ||
 
 aṅgān vaṅgān kaliṅgāṃś ca kāśmīrān atha mekalān  
 ṛṣikāntagiridroṇīḥ saṃśrayiṣyanti mānavāḥ // 117.29 //
@@ -27604,9 +27604,9 @@ durbalā viṣayaglānā rajasā samabhiplutāḥ // 117.38 //
 bhaviṣyati tadā teṣāṃ rogair indriyasaṃkṣayaḥ  
 āyuḥprakṣayasaṃrodhādd hiṃsā coparamiṣyati //[^1822] 117.39 //
 
-evaṃ viplāvite loke pīḍitāḥ saṃkṣaye kāle | // 117.39x1582-1 //
+evaṃ viplāvite loke pīḍitāḥ saṃkṣaye kāle | 117.39\*1582:1 ||
 
-jñāninas te bhaviṣyanti pīḍayā viphalodyamāḥ | // 117.39x1582-2 //
+jñāninas te bhaviṣyanti pīḍayā viphalodyamāḥ | 117.39\*1582:2 ||
 
 śuśrūṣavo bhaviṣyanti sādhūnāṃ darśane ratāḥ  
 satyaṃ cāpi prapatsyanti vyavahārāpaśaṅkayā // 117.40 //
@@ -27642,7 +27642,7 @@ yuge yuge yathākālam ṛṣibhiḥ samudāhṛtā // 117.49 //
 iha dharmārthakāmānāṃ vedānāṃ ca pratikriyā  
 āśiṣaś ca śubhāḥ puṇyās tathaivāyur yuge yuge //[^1824] 117.50 //
 
-bhaviṣyanti mahārāja narā bahvāyuṣas tadā | // 117.50x1584 //
+bhaviṣyanti mahārāja narā bahvāyuṣas tadā | 117.50\*1584 ||
 
 yathā yugānāṃ parivartanāni cirapravṛttāni vidhisvabhāvāt  
 kṣaṇaṃ na saṃtiṣṭhati jīvalokaḥ kṣayodayābhyāṃ parivartamānaḥ // 117.51 //
@@ -27663,7 +27663,7 @@ ramaṇīyaṃ tad ākhyānaṃ kṛtsnaṃ pariṣadā śrutam // 118.3 //
 kecid aśrūṇi mumucuḥ śrutvā dadhyus tathāpare  
 itihāsaṃ tam ṛṣiṇā pārāśaryeṇa darśitam //[^1826] 118.4 //
 
-atītānāgataṃ yad vai muninoktaṃ dvijarṣabha | // 118.4x1585 //
+atītānāgataṃ yad vai muninoktaṃ dvijarṣabha | 118.4\*1585 ||
 
 sadasyānto 'bhyanujñāya kṛtvā cāpi pradakṣiṇam  
 punar drakṣyāma ity uktvā jagāma bhagavān ṛṣiḥ // 118.5 //
@@ -27723,7 +27723,7 @@ naināṃ draṣṭum apīcchāmi parikliṣṭām iva srajam // 118.21 //
 na svādu so 'śnāti naraḥ sukhaṃ svapiti vā rahaḥ  
 anvāste yaḥ priyāṃ bhāryāṃ pareṇa mṛditām iha //[^1829] 118.22 //
 
-punar naivopabhuñjanti śvāvalīḍhaṃ havir yathā | // 118.22x1587 //
+punar naivopabhuñjanti śvāvalīḍhaṃ havir yathā | 118.22\*1587 ||
 
 evam uccaiḥ prabhāṣantaṃ kruddhaṃ pārikṣitaṃ nṛpam  
 gandharvarājaḥ provāca viśvāvasur idaṃ vācaḥ // 118.23 //
@@ -27791,7 +27791,7 @@ vidhivihitam aśakyam anyathā hi kartum yad ṛṣir acintyatapāḥ purābrav�
 na ca tad aśakyam anyathā hi kartum |  
 iti narapatir ātmavāṃs tadāsau tad anuvicintya babhūva vītamanyuḥ //[^1831] 118.42 //
 
-iti nṛpatir adīnavikramas tad anuvicintya babhūva nirvṛtaḥ | // 118.42x1589 //
+iti nṛpatir adīnavikramas tad anuvicintya babhūva nirvṛtaḥ | 118.42\*1589 ||
 
 idaṃ mahākāvyam ṛṣer mahātmanaḥ paṭhan nṛṇāṃ pūjyatamo bhaven naraḥ  
 prakṛṣṭam āyuḥ samavāpya durlabhaṃ labheta sarvajñaphalaṃ ca kevalam // 118.43 //

@@ -45,54 +45,418 @@ Note: This database is quite a tentative one, and I must admit that there are a 
 
 E-mail: ono\@logos.tsukuba.ac.jp
 
-samyag-jñāna-pūrvikā sarva-puruṣa-artha-siddhir iti tad vyutpādyate. dvividhaṃ samyag-jñānam. pratyakṣam anumānaṃ ca iti. tatra pratyakṣaṃ kalpanā apoḍham abhrāntam. abhilāpa-saṃsarga-yogya-pratibhāsā pratītiḥ kalpanā. tayā rahitaṃ timira-āśubhramaṇa-nauyāna-saṃkṣobha-ādy-anāhita-vibhramaṃ jñānaṃ pratyakṣam. tat caturvidham. indriya-jñānam. sva-viṣaya-anantara-viṣaya-sahakāriṇā indriya-jñānena samanantarapratyayena janitaṃ tan manovijñānam. sarva-citta-caittānām ātma-saṃvedanam. bhūta-artha-bhāvanā-prakarṣa-paryantajaṃ yogijñānaṃ ca iti. tasya viṣayaḥ svalakṣaṇam. yasya arthasya saṃnidhāna-asaṃnidhānābhyāṃ jñāna-pratibhāsa-bhedas tat svalakṣaṇam.
+1.1 samyag-jñāna-pūrvikā sarva-puruṣa-artha-siddhir iti tad vyutpādyate.
 
-tad eva paramārthasat. arthakriyāsāmarthya-lakṣaṇatvād vastunaḥ. anyat sāmānyalakṣaṇam. so anumānasya viṣayaḥ. tad eva ca pratyakṣaṃ jñānaṃ pramāṇa-phalam. artha-pratīti-rūpatvāt. artha-sārūpyam asya pramāṇam. tad-vaśād artha-pratīti-siddher iti. anumānaṃ dvividhā. svārthaṃ parārthaṃ ca. tatra svārthaṃ trirūpāl liṅgād yad anumeye jñānaṃ tad anumānam. pramāṇa-phala-vyavasthā atra api pratyakṣa-vat. trairūpyaṃ punar liṅgasya anumeye sattvam eva, sapakṣa eva sattvam, asapakṣe ca asattvam eva niścitam. anumeyo atra jijñāṣita-viśeṣo dharmī. sādhya-dharma-sāmānyena samāno arthaḥ sapakṣaḥ. na sapakṣo asapakṣaḥ.
+1.2 dvividhaṃ samyag-jñānam.
 
-tato anyas tad-viruddhas tad-abhāvaś ca iti. trirūpāṇi ca trīṇy eva liṅgāni. anupalabdhiḥ svabhāvaḥ kāryaṃ ca iti. tatra anupalabdhir yathā, na pradeśa-viśeṣe kvacid ghaṭaḥ, upalabdhi-lakṣaṇa-prāptasya anupalabdher iti upalabdhi-lakṣaṇa-prāptir upalambha-pratyaya-antara-sākalyaṃ svabhāva-viśeṣaś ca. yaḥ svabhāvaḥ satsv anyeṣu upalambha-pratyayeṣu san pratyakṣa eva bhavati sa svabhāva-viśeṣaḥ. svabhāvaḥ sva-sattā-mātra-bhāvini sādhya-dharme hetuḥ. yathā vṛkṣo ayaṃ śiṃśapātvād iti. kāryaṃ yathā vahnir atra dhūmād iti. atra dvau vastu-sādhanau. ekaḥ pratiṣedha-hetuḥ svabhāvapratibandhe hi saty artho arthaṃ gamayet.
+1.3 pratyakṣam anumānaṃ ca iti.
 
-tad-apratibaddhasya tad-avyabhicāra-niyama-abhāvāt. sa ca pratibandhaḥ sādhye arthe liṅgasya. vastutas tādātmyāt tadutpatteś ca. atad-svabhāvasya atadutpatteś ca tatra apratibaddha-svabhāvatvāt. te ca tādātmya-tadupattī svabhāva-kāryayor eva iti tābhyām eva vastu-siddhiḥ. pratiṣedha-siddhir api yathoktāyā eva anupalabdheḥ. sati vastuni tasyā asambhavāt. anyathā ca anupalabdhi-lakṣaṇa-prāpteṣu deśa-kāla-svabhāva-viprakṛṣṭeṣv artheṣv ātma-pratyakṣa-nivṛtter abhāva-niścaya-abhāvāt. amūḍha-smṛti-saṃskārasya atītasya vartamānasya ca pratipattṛ-pratyakṣasya nivṛttir abhāva-vyavahāra-pravartanī. tasyā eva abhāva-niścayāt.
+1.4 tatra pratyakṣaṃ kalpanā apoḍham abhrāntam.
 
-sā ca prayoga-bhedād ekadaśa-prakārā. svabhāva-anupalabdhir yathā, na atra dhūma upalabdhi-lakṣaṇa-prāptasya anupalabdhir iti. kārya-anupalabdhir yathā, na iha apratibaddha-sāmarthyāni dhūma-kāraṇāni santi dhūma-abhāvād iti. vyāpaka-anupalabdhir yathā, na atra śiṃśapā, vṛkṣa-abhāvād iti. svabhāva-viruddha-upalabdhir yathā, na atra śīta-sparśo vahner iti. viruddha-kārya-upalabdhir yathā, na atra śīta-sparśo dhūmād iti. viruddha-vyāpta-upalabdhir yathā, na dhūma-bhāvī bhūtasya api bhāvasya vināśaḥ, hetv-antara-apekṣaṇād iti. kārya-viruddha-upalabdhir yathā, na iha apratibaddha-sāmarthyāni śīta-kāraṇāni santi, vahner iti.
+1.5 abhilāpa-saṃsarga-yogya-pratibhāsā pratītiḥ kalpanā.
 
-vyāpaka-viruddha-upalabdhir yathā, na atra tuṣāra-sparśo vahner iti. kāraṇa-anupalabdhir yathā, na atra dhūmo vahny-abhāvād iti. kāraṇa-viruddha-upalabdhir yathā, na asya roma-harṣa-ādi-viśeṣāḥ, saṃnihita-dahana-viśeṣatvād iti. kāraṇa-viruddha-kārya-upalabdhir yathā, na roma-harṣa-ādi-viśeṣa-yukta-puruṣavān ayaṃ pradeśaḥ, dhūmād iti. ime sarve kārya-anupalabdhy-ādayo daśa-anupalabdhi-prayogāḥ svabhāva-anupalabdhau saṃgraham upayānti. pāraṃparyeṇa arthāntara-vidhi-pratiṣedhāyāṃ prayoga-bhede api. prayoga-darśana-abhyāsāt svayam apy evaṃ vyavaccheda-pratītir bhavati iti svārthe apy anumāne asyāḥ prayoga-nirdeśaḥ.
+1.6 tayā rahitaṃ timira-āśubhramaṇa-nauyāna-saṃkṣobha-ādy-anāhita-vibhramaṃ jñānaṃ pratyakṣam.
 
-sarvatra ca asyām abhāva-vyavahāra-sādhanyām anupalabdhau yeṣāṃ svabhāva-viruddha-ādīnām upalabdhyā kāraṇa-ādīnām anupalabdhyā ca pratiṣedha uktas teṣām upalabdhi-lakṣaṇa-prāptānām. eva upalabdhir anupalabdhiś ca veditavyā. anyeṣāṃ virodha-kāryakāraṇabhāva-siddheḥ. pramāṇa-nivṛttav apy artha-abhāva-asiddher iti. trirūpa-liṅga-ākhyānaṃ parārtham anumānam. kāraṇe kārya-upacārāt. tad dvividham. prayoga-bhedāt. sādharmya-vaidharmya-vacana iti. na anayor arthataḥ kaścid bhedaḥ. anyatra prayoga-bhedāt. tatra sādharmyavat prayogaḥ: yad upalabdhi-lakṣaṇa-prāptaṃ sann na upalabhyate so asad-vyavahāra-viṣayaḥ siddhaḥ, yathā anyaḥ kaścid dṛṣṭaḥ śaśa-viṣāṇa-ādiḥ.
+1.7 tat caturvidham.
 
-na upalabhyate ca kaścit pradeśa-viśeṣa upalabdhi-lakṣaṇa-prāpto ghaṭa ity anupalabdhi-prayogaḥ. tathā svabhāvahetoḥ prayogaḥ: yat sat tat sarvam anityam, yathā ghaṭa-ādir iti śuddhasya svabhāvahetoḥ prayogaḥ. yad utpattimat tad anityam iti svabhāvabhūta-dharma-bhedena svabhāvasya prayogaḥ. yat kṛtakaṃ tad anityam ity upādhi-bhedena. apekṣita-para-vyāpāro hi bhāvaḥ svabhāva-niṣpattau kṛtaka iti. evaṃ pratyaya-bhedabheditva-ādayo api draṣṭavyāḥ. sann utpattimān kṛtako vā śabda iti pakṣa-dharma-upadarśanam. sarva ete sādhana-dharmā yathāsvaṃ pramāṇaiḥ. siddha-sādhana-dharma-mātra-anubandha eva sādhya-dharmo avagantavyāḥ.
+1.8 indriya-jñānam.
 
-tasya eva tat. svabhāvasya ca hetutvāt. vastutas tayos tādātmyam. tan-niṣpattāv aniṣpannasya tat-svabhāvatva-abhāvāt. vyabhicāra-sambhavāc ca. kāryahetoḥ prayogaḥ: yatra dhūmas tatra agniḥ, yathā mahānasa-ādau. asti ca iha dhūma iti. iha api siddha eva kāryakāraṇabhāve kāraṇe sādhye kāryahetur vaktavyaḥ. vaidharmyavataḥ prayogaḥ: yat sad upalabdhi-lakṣaṇa-prāptaṃ tad upalabhyata eva, yathā nīla-ādi-viśeṣaḥ. na ca evam iha upalabdhi-lakṣaṇa-prāptasya sata upalabdhir ghaṭasya ity anupalabdhi-prayogaḥ. asaty anityatve na asty eva sattvam utpattimattvaṃ kṛtakatvaṃ vā. saṃś ca śabda utpattimān kṛtako vā iti svabhāvahetoḥ prayogaḥ.
+1.9 sva-viṣaya-anantara-viṣaya-sahakāriṇā indriya-jñānena samanantarapratyayena janitaṃ tan manovijñānam.
 
-asaty agnau na bhavaty eva dhūmaḥ. atra ca asti dhūma iti kāryahetoḥ prayogaḥ. sādharmyeṇa api hi prayoge arthād vaidharmya-gatir iti. asati tasmin sādhyena hetor anvaya-abhāvāt. tathā vaidharmyeṇa apy anvaya-gatiḥ. asati tasmin sādhya-abhāve hetv-abhāvasya asiddheḥ. na hi svabhāvapratibandhe asaty ekasya nivṛttav aparasya niyamena nivṛttiḥ. sa ca dviprakāraḥ sarvasya. tādātmya-lakṣaṇas tadutpatti-lakṣaṇaś ca ity uktam. tena hi nivṛttiṃ kathayatā pratibandho darśanīyaḥ. tasmāt nivṛtti-vacanam ākṣipta-pratibandha-upadarśanam eva bhavati. yac ca pratibandha-upadarśanaṃ tad eva anvaya-vacanam ity ekena api vākyena anvaya-mukhena vyatireka-mukhena vā prayuktena sapakṣa-asapakṣayor liṅgasya sadasattva-khyāpanaṃ kṛtaṃ bhavati iti na avaśyaṃ vākya-dvaya-prayogaḥ.
+1.10 sarva-citta-caittānām ātma-saṃvedanam.
 
-anupalabdhāv api: yat sad upalabdhi-lakṣaṇa-prāptaṃ tad upalabhyata eva ity ukte, anupalabhyamānaṃ tādṛśam asad iti pratīter anvaya-siddheḥ. dvayor apy anayoḥ prayogayor na avaśyaṃ pakṣa-nirdeśaḥ. yasmāt sādharmyavat-prayoge api yad upalabdhi-lakṣaṇa-prāptaṃ san na upalabhyate so asad-vyavahāra-viṣayaḥ. na upalabhyate ca atra upalabdhi-lakṣaṇa-prāpto ghaṭa ity ukte sāmarthyād eva na iha ghaṭa iti bhavati. tathā vaidharmyavat-prayoge api: yaḥ sad-vyavahāra-viṣaya upalabdhi-lakṣaṇa-prāptaḥ, sa upalabhyata eva. na tathā atra tādṛśo ghaṭa upalabhyata ity ukte sāmarthyād eva na iha sad-vyavahāra-viṣaya iti bhavati.
+1.11 bhūta-artha-bhāvanā-prakarṣa-paryantajaṃ yogijñānaṃ ca iti.
 
-kīdṛśaḥ punaḥ pakṣa iti nirdeśyaḥ. svarūpeṇa eva svayam iṣṭo anirākṛtaḥ pakṣa iti. svarūpeṇa iti sādhyatvena iṣṭaḥ. svarūpeṇa eva iti sādhyatvena eva iṣṭo na sādhanatvena api. yathā śabdasya anityatve sādhye cākṣuṣatvaṃ hetuḥ, śabde asiddhatvāt sādhyam. na punas tad iha sādhyatvena eva iṣṭam, sādhanatvena abhidhānāt. svayam iti vādinā. yas tadā sādhanam āha. etena yady api kvacic śāstre sthitaḥ sādhanam āha: tac śāstrakāreṇa tasmin dharmiṇy aneka-dharma-abhyupagame api yas tadā tena vādinā dharmaḥ svayaṃ sādhayitum iṣṭaḥ, sa eva sādhyo na itara ity uktaṃ bhavati. iṣṭa iti yatra arthe vivādena sādhanam upanyastaṃ tasya siddhim icchatā so anukto api vacanena sādhyaḥ.
+1.12 tasya viṣayaḥ svalakṣaṇam.
 
-tad adhikaraṇatvād vivādasya. yathā parārthaś cakṣur-ādayaḥ saṃghātatvāc śayana-āsana-ādy-aṅga-vad iti. atra ātma-arthā ity anuktāv apy ātma-arthatā sādhyā. tena na ukta-mātram eva sādhyam ity uktaṃ bhavati. anirākṛta iti, etal-lakṣaṇa-yoge api yaḥ sādhayitum iṣṭo apy arthaḥ pratyakṣa-anumāna-pratīti-sva-vacanair nirākriyate, na sa pakṣa iti pradarśana-artham. tatra pratyakṣa-nirākṛto yathā, aśrāvaṇaḥ śabda iti. anumāna-nirākṛto yathā, nityaḥ śabda iti. pratīti-nirākṛto yathā, acandraḥ śaśī iti. sva-vacana-nirākṛto yathā, na anumānaṃ pramāṇam. iti catvāraḥ pakṣābhāsā nirākṛtā bhavanti. evaṃ siddhasya, asiddhasya api sādhanatvena abhimatasya, svayaṃ vādinā tadā sādhayitum aniṣṭasya, ukta-mātrasya ca viparyayeṇa sādhyaḥ.
+1.13 yasya arthasya saṃnidhāna-asaṃnidhānābhyāṃ jñāna-pratibhāsa-bhedas tat svalakṣaṇam.
 
-tena eva svarūpeṇa abhimato vādina iṣṭo anirākṛtaḥ pakṣa iti pakṣa-lakṣaṇam anavadyaṃ darśitaṃ bhavati. trirūpaliṅga-ākhyānaṃ parārtha-anumānam ity uktam. tatra trayāṇāṃ rūpāṇām ekasya api rūpasya anuktau sādhanābhāsaḥ. uktāv apy asiddhau sandehe vā pratipādya-pratipādakayoḥ. ekasya rūpasya dharmi-sambandhasya asiddhau sandehe vā asiddho hetvābhāsāḥ. yathā, anityaḥ śabda iti sādhye cākṣuṣatvam ubhaya-asiddham. cetanās tarava iti sādhye sarva-tvag-apaharaṇe maraṇaṃ prativādy-asiddham, vijñāna-indriya-āyur nirodha-lakṣaṇasya maraṇasya anena abhyupagamāt, tasya ca taruṣv asambhavāt. acetanāḥ sukha-ādaya iti sādhye utpattimatvaṃ vā sāṃkhyasya svayaṃ vādino asiddham.
+1.14 tad eva paramārthasat.
 
-tathā svayaṃ tad-āśrayaṇasya vā sandehe asiddhaḥ. yathā bāṣpa-ādi-bhāvena sandihyamāno bhūta-saṃghāto agni-siddhāv upadiśyamānaḥ sandigdha-asiddhaḥ. yathā iha nikuñje mayūraḥ kekāyitād iti. tad-āpāta-deśa-vibhrame. dharmy-asiddhāv apy asiddhaḥ, yathā sarvagata ātmā iti sādhye sarvatra upalambhamāna-guṇatvam. tathā ekasya rūpasya asapakṣe asattvasya asiddhāv anaikāntiko hetvābhāsaḥ. yathā śabdasya anityatva-ādike dharme sādhye prameyatva-ādiko dharmaḥ sapakṣa-vipakṣayoḥ sarvatra ekadeśe vā vartamānaḥ. tathā, asya eva rūpasya sandehe apy anaikāntika eva. yathā asarvajñaḥ kaścid vivakṣitaḥ puruṣo rāga-ādimān vā sādhye vaktṛtva-ādiko dharmaḥ sandigdha-vipakṣa-vyāvṛttikaḥ.
+1.15 arthakriyāsāmarthya-lakṣaṇatvād vastunaḥ.
 
-sarvajño vaktā na upalabhyate ity evaṃprakārasya anupalambhasya adṛśya-ātma-viṣayatvena sandeha-hetutvāt. tato asarvajña-viparyayād vaktṛtva-āder vyāvṛttiḥ sandigdhā. vaktṛtva-sarvajñatvayor virodha-abhāvāc ca yaḥ sarvajñaḥ sa vaktā na bhavati ity adarśane api vyatireko na sidhyati sandehāt. dvividho hi padārthānāṃ virodhaḥ. avikala-kāraṇasya bhavato anyabhāve abhāvād virodha-gatiḥ. śīta-uṣṇa-sparśa-vat. paraspara-parihāra-sthita-lakṣaṇatayā vā bhāva-abhāva-vat. sa ca dvividho api virodho vaktṛtva-sarvajñatvayor na sambhavati. na ca aviruddha-vidher anupalabdhāv apy abhāva-gatiḥ. rāga-ādīnāṃ vacana-ādeś ca kāryakāraṇabhāva-asiddheḥ.
+1.16 anyat sāmānyalakṣaṇam.
 
-arthāntarasya ca akāraṇasya nivṛttau na vacana-āder nivṛttiḥ. iti sandigdha-vyatireko anaikāntiko vacana-ādiḥ. dvayo rūpayor viparyaya-siddhau viruddhaḥ. kayor dvayoḥ. sapakṣe sattvasya, asapakṣe ca asattvasya, yathā kṛtakatvaṃ prayatnānantarīyakatvaṃ ca nityatve sādhye viruddho hetvābhāsaḥ. anayoḥ sapakṣe asattvam, asapakṣe ca sattvam iti viparyaya-siddhiḥ. etau ca sādhya-viparyaya-sādhanād viruddhau. nanu ca tṛtīyo api iṣṭa-vighāta-kṛd viruddhaḥ. yathā parārthāś cakṣur-ādayaḥ saṃghātatvāc śayana-āsana-ādy-aṅga-vad iti. tad iṣṭa-saṃhata-pārārthya-viparyaya-sādhanād viruddhaḥ. sa iha kasmān na uktaḥ.
+1.17 so anumānasya viṣayaḥ.
 
-anayor antarbhāvāt. na hy ayam ābhyāṃ sādhya-viparyaya-sādhanatvena bhidyate. na hi iṣṭa-uktayoḥ sādhyatvena kaścid viśeṣa iti. dvayo rūpayor ekasya asiddhāv aparasya ca sandehe anaikāntikaḥ. yathā vīta-rāgaḥ kaścit sarvajño vā, vaktṛtvād iti. vyatireko atra asiddhaḥ, sandigdho anvayaḥ. sarvajña-vīta-rāgayor viprakarṣād vacana-ādes tatra sattvam asattvaṃ vā sandigdham. anayor eva dvayo rūpayoḥ sandehe anaikāntikaḥ. yathā sātmakaṃ jīvaccharīraṃ prāṇa-ādimattvād iti. na hi sātmaka-nirātmakābhyām anyo rāśir asti yatra ayaṃ prāṇa-ādir vartate. ātmano vṛtti-vyavacchedābhyāṃ sarva-saṃgrahād. na apy anayor ekatra vṛtti-niścayaḥ.
+1.18 tad eva ca pratyakṣaṃ jñānaṃ pramāṇa-phalam.
 
-sātmakatvena anātmakatvena vā prasiddhe prāṇa-āder asiddheḥ. tasmāj jīvaccharīra-sambandhī prāṇa-ādiḥ sātmakād anātmakāc ca sarvasmād vyāvṛttatvena asiddhes tābhyāṃ na vyatiricyate. na tatra anveti. ekātmany apy asiddheḥ. na api sātmakād anātmakāc ca tasya anvaya-vyatirekayor abhāva-niścayaḥ. eka-abhāva-niścayasya apara-bhāva-niścaya-nāntarīyakatvāt. anvaya-vyatirekayor anyonya-vyavaccheda-rūpatvāt. tata eva anvaya-vyatirekayoḥ sandehād anaikāntikāḥ. sādhya-itarayor ato niścaya-abhāvāt. evam eṣāṃ trayāṇāṃ rūpāṇām ekaikasya dvayor dvayor vā rūpayor asiddhau sandehe vā yathāyogam asiddha-viruddha-anaikāntikās trayo hetvābhāsāḥ.
+1.19 artha-pratīti-rūpatvāt.
 
-viruddhāvyabhicāry api saṃśaya-hetur uktaḥ. sa iha kasmān na uktaḥ. anumāna-viṣaye asambhavāt. na hi sambhavo asti kārya-svabhāvayor ukta-lakṣaṇayor anupalambhasya ca viruddhatāyāḥ. na ca anyo avyabhicārī. tasmād avastu-darśana-bala-pravṛttam āgama-āśrayam anumānam āśritya tad-artha-vicāreṣu viruddhāvyabhicārī sādhana-doṣa uktaḥ. śāstrakārāṇām artheṣu bhrāntyā viparīta-svabhāva-upasaṃhāra-sambhavāt. na hy asya sambhavo yathāvasthita-vastu-sthitiṣv ātma-kārya-anupalambheṣu. tatra udāharaṇam: yat sarva-deśa-avasthitaiḥ sva-sambandhibhir yugapad abhisambadhyate tat sarvagatam, yathā ākāśam. abhisambadhyate ca sarva-deśa-avasthitaiḥ sva-sambandhibhir yugapat sāmānyam iti.
+1.20 artha-sārūpyam asya pramāṇam.
 
-tat-sambandhi-svabhāva-mātra-anubandhinī tad-deśa-saṃnihita-svabhāvatā. na hi yo yatra na asti tad-deśam ātmanā vyāpnoti iti svabhāvahetu-prayogaḥ. dvitīyo api prayogaḥ: yad upalabdhi-lakṣaṇa-prāptaṃ san na upalabhyate na tat tatra asti. tad yathā, kvacid avidyamāno ghaṭaḥ. na upalabhyate ca upalabdhi-lakṣaṇa-prāptaṃ sāmānyaṃ vyakty-antarāleṣv iti. ayam anupalambhaḥ svabhāvaś ca paraspara-viruddha-artha-sādhanād ekatra saṃśayaṃ janayataḥ. trirūpo hetur uktaḥ. tāvatā ca artha-pratītir iti na pṛthag dṛṣṭānto nāma sādhana-avayavaḥ kaścid. tena na asya lakṣaṇaṃ pṛthag ucyate gata-arthatvāt. hetoḥ sapakṣa eva sattvam asapakṣāc ca sarvato vyāvṛttī rūpam uktam abhedena.
+1.21 tad-vaśād artha-pratīti-siddher iti.
 
-punar viśeṣeṇa kārya-svabhāvayor ukta-lakṣaṇayor janma-tan-mātra-anubandhau darśanīya-avaktau. tac ca darśayatā, yatra dhūmas tatra agniḥ, asaty agnau na kvacid dhūmo yathā mahānasa-itarayoḥ, yatra kṛtakatvaṃ tatra anityatvam, anityatva-abhāvo kṛtakatva-asambhavo yathā ghaṭa-ākāśayoḥ, iti darśanīyam. na hy anyathā sapakṣa-vipakṣayoḥ sadasattve yathokta-prakāre śakye darśayitum. tat kāryatā-niyamaḥ kārya-liṅgasya svabhāva-liṅgasya ca svabhāvena vyāptiḥ. asmiṃś ca arthe darśite darśita eva dṛṣṭānto bhavati. etāvān mātra-rūpatvāt tasya iti. etena eva dṛṣṭānta-doṣā api nirastā bhavanti. yathā nityaḥ śabdo amūrtatvāt.
+2.1 anumānaṃ dvividhā.
 
-karma-vat paramāṇu-vad ghaṭa-vad iti. ete dṛṣṭāntābhāsāḥ sādhya-sādhana-dharma-ubhaya-vikalāḥ. tathā sandigdha-sādhya-dharma-ādayaś ca, yathā rāga-ādimān ayaṃ vacanād rathyā-puruṣa-vat. maraṇa-dharmo ayaṃ puruṣo rāga-ādimattvād rathyā-puruṣa-vat. asarvajño ayaṃ rāga-ādimatvād rathyā-puruṣa-vad iti. tathā ananvayo apradarśita-anvayaś ca, yathā yo uktā sa rāga-ādimān, iṣṭa-puruṣa-vat. anityaḥ śabdaḥ kṛtakatvād ghaṭa-vad iti. tathā viparīta-anvayaḥ, yad anityaṃ tat kṛtakam iti. sādharmyeṇa dṛṣṭānta-doṣāḥ. vaidharmyeṇa api, paramāṇu-vat karma-vat ākāśa-vad iti sādhya-ādy-avyatirekiṇaḥ. tathā sandigdha-sādhya-vyatireka-ādayaḥ, yathā asarvajñāḥ kapila-ādayo anāptā vā avidyamāna-sarvajñatā-āptatā-liṅgabhūta-pramāṇa-atiśaya-śāsanatvād iti.
+2.2 svārthaṃ parārthaṃ ca.
 
-atra vaidharmya-udāharaṇam, yaḥ sarvajña āpto vā sa jyotir-jñāna-ādikam upadiṣṭavān, yathā ṛṣabha-vardhamāna-ādir iti. tatra asarvajñatā anāptayoḥ sādhya-dharmayoḥ sandigdho vyatirekaḥ. sandigdha-sādhana-vyatireko yathā, na trayīvidā brāhmaṇena grāhya-vacanaḥ kaścid vivakṣitaḥ puruṣo rāga-ādimattvād iti. atra vaidharmya-udāharaṇam, ye grāhya-vacanā na te rāga-ādimantaḥ. tad yathā gautama-ādayo dharma-śāstrāṇāṃ praṇetāra iti. gautama-ādibhyo rāga-ādimattvasya sādhana-dharmasya vyāvṛttiḥ sandigdhā. sandigdha-ubhaya-vyatireko yathā, avīta-rāgāḥ kapila-ādayaḥ, parigraha-āgraha-yogād iti. atra vaidharmyeṇa udāharaṇam, yo vīta-rāgo na tasya parigraha-āgrahaḥ, yathā ṛṣabha-āder iti.
+2.3 tatra svārthaṃ trirūpāl liṅgād yad anumeye jñānaṃ tad anumānam.
 
-ṛṣabha-āder avīta-rāgatva-parigraha-āgraha-yogayoḥ sādhya-sādhana-dharmayoḥ sandigdho vyatirekaḥ. avyatireko yathā, avīta-rāgo ayaṃ vaktṛtvāt. vaidharmyeṇa udāharaṇam, yatra avīta-rāgatvaṃ na asti na sa vaktā, yathā upala-khaṇḍa iti. yady apy upala-khaṇḍād ubhayaṃ vyāvṛttaṃ tathā api sarvo vīta-rāgo na vaktā iti vyāptyā vyatireka-asiddher avyatirekaḥ. apradarśita-vyatireko yathā, anityaḥ śabdaḥ, kṛtakatvād ākāśa-vad iti vaidharmyeṇa. viparīta-vyatireko yathā, yad akṛtakaṃ tan nityaṃ bhavati iti. na hy ebhir dṛṣṭāntābhāsāir hetoḥ sāmānyalakṣaṇaṃ sapakṣa eva sattvaṃ vipakṣe ca sarvatra asattvam eva niścayena śakyaṃ darśayituṃ viśeṣa-lakṣaṇaṃ vā.
+2.4 pramāṇa-phala-vyavasthā atra api pratyakṣa-vat.
 
-tad arthāpattyā eṣāṃ nirāso draṣṭavyaḥ. dūṣaṇā nyūnatā-ādy-uktiḥ. ye pūrvaṃ nyūnatā-ādayaḥ sādhana-doṣā uktās teṣām udbhāvanaṃ dūṣaṇam. tena para-iṣṭa-artha-siddhi-pratibandhāt. dūṣaṇābhāsās tu jātayaḥ. abhūta-doṣa-udbhāvanāni jāty-uttarāṇi iti.
+2.5 trairūpyaṃ punar liṅgasya anumeye sattvam eva, sapakṣa eva sattvam, asapakṣe ca asattvam eva niścitam.
+
+2.6 anumeyo atra jijñāṣita-viśeṣo dharmī.
+
+2.7 sādhya-dharma-sāmānyena samāno arthaḥ sapakṣaḥ.
+
+2.8 na sapakṣo asapakṣaḥ.
+
+2.9 tato anyas tad-viruddhas tad-abhāvaś ca iti.
+
+2.10 trirūpāṇi ca trīṇy eva liṅgāni.
+
+2.11 anupalabdhiḥ svabhāvaḥ kāryaṃ ca iti.
+
+2.12 tatra anupalabdhir yathā, na pradeśa-viśeṣe kvacid ghaṭaḥ, upalabdhi-lakṣaṇa-prāptasya anupalabdher iti
+
+2.13 upalabdhi-lakṣaṇa-prāptir upalambha-pratyaya-antara-sākalyaṃ svabhāva-viśeṣaś ca.
+
+2.14 yaḥ svabhāvaḥ satsv anyeṣu upalambha-pratyayeṣu san pratyakṣa eva bhavati sa svabhāva-viśeṣaḥ.
+
+2.15 svabhāvaḥ sva-sattā-mātra-bhāvini sādhya-dharme hetuḥ.
+
+2.16 yathā vṛkṣo ayaṃ śiṃśapātvād iti.
+
+2.17 kāryaṃ yathā vahnir atra dhūmād iti.
+
+2.18 atra dvau vastu-sādhanau. ekaḥ pratiṣedha-hetuḥ
+
+2.19 svabhāvapratibandhe hi saty artho arthaṃ gamayet.
+
+2.20 tad-apratibaddhasya tad-avyabhicāra-niyama-abhāvāt.
+
+2.21 sa ca pratibandhaḥ sādhye arthe liṅgasya.
+
+2.22 vastutas tādātmyāt tadutpatteś ca.
+
+2.23 atad-svabhāvasya atadutpatteś ca tatra apratibaddha-svabhāvatvāt.
+
+2.24 te ca tādātmya-tadupattī svabhāva-kāryayor eva iti tābhyām eva vastu-siddhiḥ.
+
+2.25 pratiṣedha-siddhir api yathoktāyā eva anupalabdheḥ.
+
+2.26 sati vastuni tasyā asambhavāt.
+
+2.27 anyathā ca anupalabdhi-lakṣaṇa-prāpteṣu deśa-kāla-svabhāva-viprakṛṣṭeṣv artheṣv ātma-pratyakṣa-nivṛtter abhāva-niścaya-abhāvāt.
+
+2.28 amūḍha-smṛti-saṃskārasya atītasya vartamānasya ca pratipattṛ-pratyakṣasya nivṛttir abhāva-vyavahāra-pravartanī.
+
+2.29 tasyā eva abhāva-niścayāt.
+
+2.30 sā ca prayoga-bhedād ekadaśa-prakārā.
+
+2.31 svabhāva-anupalabdhir yathā, na atra dhūma upalabdhi-lakṣaṇa-prāptasya anupalabdhir iti.
+
+2.32 kārya-anupalabdhir yathā, na iha apratibaddha-sāmarthyāni dhūma-kāraṇāni santi dhūma-abhāvād iti.
+
+2.33 vyāpaka-anupalabdhir yathā, na atra śiṃśapā, vṛkṣa-abhāvād iti.
+
+2.34 svabhāva-viruddha-upalabdhir yathā, na atra śīta-sparśo vahner iti.
+
+2.35 viruddha-kārya-upalabdhir yathā, na atra śīta-sparśo dhūmād iti.
+
+2.36 viruddha-vyāpta-upalabdhir yathā, na dhūma-bhāvī bhūtasya api bhāvasya vināśaḥ, hetv-antara-apekṣaṇād iti.
+
+2.37 kārya-viruddha-upalabdhir yathā, na iha apratibaddha-sāmarthyāni śīta-kāraṇāni santi, vahner iti.
+
+2.38 vyāpaka-viruddha-upalabdhir yathā, na atra tuṣāra-sparśo vahner iti.
+
+2.39 kāraṇa-anupalabdhir yathā, na atra dhūmo vahny-abhāvād iti.
+
+2.40 kāraṇa-viruddha-upalabdhir yathā, na asya roma-harṣa-ādi-viśeṣāḥ, saṃnihita-dahana-viśeṣatvād iti.
+
+2.41 kāraṇa-viruddha-kārya-upalabdhir yathā, na roma-harṣa-ādi-viśeṣa-yukta-puruṣavān ayaṃ pradeśaḥ, dhūmād iti.
+
+2.42 ime sarve kārya-anupalabdhy-ādayo daśa-anupalabdhi-prayogāḥ svabhāva-anupalabdhau saṃgraham upayānti.
+
+2.43 pāraṃparyeṇa arthāntara-vidhi-pratiṣedhāyāṃ prayoga-bhede api.
+
+2.44 prayoga-darśana-abhyāsāt svayam apy evaṃ vyavaccheda-pratītir bhavati iti svārthe apy anumāne asyāḥ prayoga-nirdeśaḥ.
+
+2.45 sarvatra ca asyām abhāva-vyavahāra-sādhanyām anupalabdhau yeṣāṃ svabhāva-viruddha-ādīnām upalabdhyā kāraṇa-ādīnām anupalabdhyā ca pratiṣedha uktas teṣām upalabdhi-lakṣaṇa-prāptānām. eva upalabdhir anupalabdhiś ca veditavyā.
+
+2.46 anyeṣāṃ virodha-kāryakāraṇabhāva-siddheḥ.
+
+2.47 pramāṇa-nivṛttav apy artha-abhāva-asiddher iti.
+
+3.1 trirūpa-liṅga-ākhyānaṃ parārtham anumānam.
+
+3.2 kāraṇe kārya-upacārāt.
+
+3.3 tad dvividham.
+
+3.4 prayoga-bhedāt.
+
+3.5 sādharmya-vaidharmya-vacana iti.
+
+3.6 na anayor arthataḥ kaścid bhedaḥ.
+
+3.7 anyatra prayoga-bhedāt.
+
+3.8 tatra sādharmyavat prayogaḥ: yad upalabdhi-lakṣaṇa-prāptaṃ sann na upalabhyate so asad-vyavahāra-viṣayaḥ siddhaḥ, yathā anyaḥ kaścid dṛṣṭaḥ śaśa-viṣāṇa-ādiḥ. na upalabhyate ca kaścit pradeśa-viśeṣa upalabdhi-lakṣaṇa-prāpto ghaṭa ity anupalabdhi-prayogaḥ.
+
+3.9 tathā svabhāvahetoḥ prayogaḥ: yat sat tat sarvam anityam, yathā ghaṭa-ādir iti śuddhasya svabhāvahetoḥ prayogaḥ.
+
+3.10 yad utpattimat tad anityam iti svabhāvabhūta-dharma-bhedena svabhāvasya prayogaḥ.
+
+3.11 yat kṛtakaṃ tad anityam ity upādhi-bhedena.
+
+3.12 apekṣita-para-vyāpāro hi bhāvaḥ svabhāva-niṣpattau kṛtaka iti.
+
+3.13 evaṃ pratyaya-bhedabheditva-ādayo api draṣṭavyāḥ.
+
+3.14 sann utpattimān kṛtako vā śabda iti pakṣa-dharma-upadarśanam.
+
+3.15 sarva ete sādhana-dharmā yathāsvaṃ pramāṇaiḥ. siddha-sādhana-dharma-mātra-anubandha eva sādhya-dharmo avagantavyāḥ.
+
+3.16 tasya eva tat.
+
+3.17 svabhāvasya ca hetutvāt.
+
+3.18 vastutas tayos tādātmyam.
+
+3.19 tan-niṣpattāv aniṣpannasya tat-svabhāvatva-abhāvāt.
+
+3.20 vyabhicāra-sambhavāc ca.
+
+3.21 kāryahetoḥ prayogaḥ: yatra dhūmas tatra agniḥ, yathā mahānasa-ādau. asti ca iha dhūma iti.
+
+3.22 iha api siddha eva kāryakāraṇabhāve kāraṇe sādhye kāryahetur vaktavyaḥ.
+
+3.23 vaidharmyavataḥ prayogaḥ: yat sad upalabdhi-lakṣaṇa-prāptaṃ tad upalabhyata eva, yathā nīla-ādi-viśeṣaḥ. na ca evam iha upalabdhi-lakṣaṇa-prāptasya sata upalabdhir ghaṭasya ity anupalabdhi-prayogaḥ.
+
+3.24 asaty anityatve na asty eva sattvam utpattimattvaṃ kṛtakatvaṃ vā. saṃś ca śabda utpattimān kṛtako vā iti svabhāvahetoḥ prayogaḥ.
+
+3.25 asaty agnau na bhavaty eva dhūmaḥ. atra ca asti dhūma iti kāryahetoḥ prayogaḥ.
+
+3.26 sādharmyeṇa api hi prayoge arthād vaidharmya-gatir iti.
+
+3.27 asati tasmin sādhyena hetor anvaya-abhāvāt.
+
+3.28 tathā vaidharmyeṇa apy anvaya-gatiḥ.
+
+3.29 asati tasmin sādhya-abhāve hetv-abhāvasya asiddheḥ.
+
+3.30 na hi svabhāvapratibandhe asaty ekasya nivṛttav aparasya niyamena nivṛttiḥ.
+
+3.31 sa ca dviprakāraḥ sarvasya. tādātmya-lakṣaṇas tadutpatti-lakṣaṇaś ca ity uktam.
+
+3.32 tena hi nivṛttiṃ kathayatā pratibandho darśanīyaḥ. tasmāt nivṛtti-vacanam ākṣipta-pratibandha-upadarśanam eva bhavati. yac ca pratibandha-upadarśanaṃ tad eva anvaya-vacanam ity ekena api vākyena anvaya-mukhena vyatireka-mukhena vā prayuktena sapakṣa-asapakṣayor liṅgasya sadasattva-khyāpanaṃ kṛtaṃ bhavati iti na avaśyaṃ vākya-dvaya-prayogaḥ.
+
+3.33 anupalabdhāv api: yat sad upalabdhi-lakṣaṇa-prāptaṃ tad upalabhyata eva ity ukte, anupalabhyamānaṃ tādṛśam asad iti pratīter anvaya-siddheḥ.
+
+3.34 dvayor apy anayoḥ prayogayor na avaśyaṃ pakṣa-nirdeśaḥ.
+
+3.35 yasmāt sādharmyavat-prayoge api yad upalabdhi-lakṣaṇa-prāptaṃ san na upalabhyate so asad-vyavahāra-viṣayaḥ. na upalabhyate ca atra upalabdhi-lakṣaṇa-prāpto ghaṭa ity ukte sāmarthyād eva na iha ghaṭa iti bhavati.
+
+3.36 tathā vaidharmyavat-prayoge api: yaḥ sad-vyavahāra-viṣaya upalabdhi-lakṣaṇa-prāptaḥ, sa upalabhyata eva. na tathā atra tādṛśo ghaṭa upalabhyata ity ukte sāmarthyād eva na iha sad-vyavahāra-viṣaya iti bhavati.
+
+3.37 kīdṛśaḥ punaḥ pakṣa iti nirdeśyaḥ.
+
+3.38 svarūpeṇa eva svayam iṣṭo anirākṛtaḥ pakṣa iti.
+
+3.39 svarūpeṇa iti sādhyatvena iṣṭaḥ.
+
+3.40 svarūpeṇa eva iti sādhyatvena eva iṣṭo na sādhanatvena api.
+
+3.41 yathā śabdasya anityatve sādhye cākṣuṣatvaṃ hetuḥ, śabde asiddhatvāt sādhyam. na punas tad iha sādhyatvena eva iṣṭam, sādhanatvena abhidhānāt.
+
+3.42 svayam iti vādinā.
+
+3.43 yas tadā sādhanam āha.
+
+3.44 etena yady api kvacic śāstre sthitaḥ sādhanam āha: tac śāstrakāreṇa tasmin dharmiṇy aneka-dharma-abhyupagame api yas tadā tena vādinā dharmaḥ svayaṃ sādhayitum iṣṭaḥ, sa eva sādhyo na itara ity uktaṃ bhavati.
+
+3.45 iṣṭa iti yatra arthe vivādena sādhanam upanyastaṃ tasya siddhim icchatā so anukto api vacanena sādhyaḥ.
+
+3.46 tad adhikaraṇatvād vivādasya.
+
+3.47 yathā parārthaś cakṣur-ādayaḥ saṃghātatvāc śayana-āsana-ādy-aṅga-vad iti. atra ātma-arthā ity anuktāv apy ātma-arthatā sādhyā. tena na ukta-mātram eva sādhyam ity uktaṃ bhavati.
+
+3.48 anirākṛta iti, etal-lakṣaṇa-yoge api yaḥ sādhayitum iṣṭo apy arthaḥ pratyakṣa-anumāna-pratīti-sva-vacanair nirākriyate, na sa pakṣa iti pradarśana-artham.
+
+3.49 tatra pratyakṣa-nirākṛto yathā, aśrāvaṇaḥ śabda iti.
+
+3.50 anumāna-nirākṛto yathā, nityaḥ śabda iti.
+
+3.51 pratīti-nirākṛto yathā, acandraḥ śaśī iti.
+
+3.52 sva-vacana-nirākṛto yathā, na anumānaṃ pramāṇam.
+
+3.53 iti catvāraḥ pakṣābhāsā nirākṛtā bhavanti.
+
+3.54 evaṃ siddhasya, asiddhasya api sādhanatvena abhimatasya, svayaṃ vādinā tadā sādhayitum aniṣṭasya, ukta-mātrasya ca viparyayeṇa sādhyaḥ. tena eva svarūpeṇa abhimato vādina iṣṭo anirākṛtaḥ pakṣa iti pakṣa-lakṣaṇam anavadyaṃ darśitaṃ bhavati.
+
+3.55 trirūpaliṅga-ākhyānaṃ parārtha-anumānam ity uktam. tatra trayāṇāṃ rūpāṇām ekasya api rūpasya anuktau sādhanābhāsaḥ.
+
+3.56 uktāv apy asiddhau sandehe vā pratipādya-pratipādakayoḥ.
+
+3.57 ekasya rūpasya dharmi-sambandhasya asiddhau sandehe vā asiddho hetvābhāsāḥ.
+
+3.58 yathā, anityaḥ śabda iti sādhye cākṣuṣatvam ubhaya-asiddham.
+
+3.59 cetanās tarava iti sādhye sarva-tvag-apaharaṇe maraṇaṃ prativādy-asiddham, vijñāna-indriya-āyur nirodha-lakṣaṇasya maraṇasya anena abhyupagamāt, tasya ca taruṣv asambhavāt.
+
+3.60 acetanāḥ sukha-ādaya iti sādhye utpattimatvaṃ vā sāṃkhyasya svayaṃ vādino asiddham.
+
+3.61 tathā svayaṃ tad-āśrayaṇasya vā sandehe asiddhaḥ.
+
+3.62 yathā bāṣpa-ādi-bhāvena sandihyamāno bhūta-saṃghāto agni-siddhāv upadiśyamānaḥ sandigdha-asiddhaḥ.
+
+3.63 yathā iha nikuñje mayūraḥ kekāyitād iti.
+
+3.64 tad-āpāta-deśa-vibhrame.
+
+3.65 dharmy-asiddhāv apy asiddhaḥ, yathā sarvagata ātmā iti sādhye sarvatra upalambhamāna-guṇatvam.
+
+3.66 tathā ekasya rūpasya asapakṣe asattvasya asiddhāv anaikāntiko hetvābhāsaḥ.
+
+3.67 yathā śabdasya anityatva-ādike dharme sādhye prameyatva-ādiko dharmaḥ sapakṣa-vipakṣayoḥ sarvatra ekadeśe vā vartamānaḥ.
+
+3.68 tathā, asya eva rūpasya sandehe apy anaikāntika eva.
+
+3.69 yathā asarvajñaḥ kaścid vivakṣitaḥ puruṣo rāga-ādimān vā sādhye vaktṛtva-ādiko dharmaḥ sandigdha-vipakṣa-vyāvṛttikaḥ.
+
+3.70 sarvajño vaktā na upalabhyate ity evaṃprakārasya anupalambhasya adṛśya-ātma-viṣayatvena sandeha-hetutvāt. tato asarvajña-viparyayād vaktṛtva-āder vyāvṛttiḥ sandigdhā.
+
+3.71 vaktṛtva-sarvajñatvayor virodha-abhāvāc ca yaḥ sarvajñaḥ sa vaktā na bhavati ity adarśane api vyatireko na sidhyati sandehāt.
+
+3.72 dvividho hi padārthānāṃ virodhaḥ.
+
+3.73 avikala-kāraṇasya bhavato anyabhāve abhāvād virodha-gatiḥ.
+
+3.74 śīta-uṣṇa-sparśa-vat.
+
+3.75 paraspara-parihāra-sthita-lakṣaṇatayā vā bhāva-abhāva-vat.
+
+3.76 sa ca dvividho api virodho vaktṛtva-sarvajñatvayor na sambhavati.
+
+3.77 na ca aviruddha-vidher anupalabdhāv apy abhāva-gatiḥ.
+
+3.78 rāga-ādīnāṃ vacana-ādeś ca kāryakāraṇabhāva-asiddheḥ.
+
+3.79 arthāntarasya ca akāraṇasya nivṛttau na vacana-āder nivṛttiḥ.
+
+3.80 iti sandigdha-vyatireko anaikāntiko vacana-ādiḥ.
+
+3.81 dvayo rūpayor viparyaya-siddhau viruddhaḥ.
+
+3.82 kayor dvayoḥ.
+
+3.83 sapakṣe sattvasya, asapakṣe ca asattvasya, yathā kṛtakatvaṃ prayatnānantarīyakatvaṃ ca nityatve sādhye viruddho hetvābhāsaḥ.
+
+3.84 anayoḥ sapakṣe asattvam, asapakṣe ca sattvam iti viparyaya-siddhiḥ.
+
+3.85 etau ca sādhya-viparyaya-sādhanād viruddhau.
+
+3.86 nanu ca tṛtīyo api iṣṭa-vighāta-kṛd viruddhaḥ.
+
+3.87 yathā parārthāś cakṣur-ādayaḥ saṃghātatvāc śayana-āsana-ādy-aṅga-vad iti.
+
+3.88 tad iṣṭa-saṃhata-pārārthya-viparyaya-sādhanād viruddhaḥ.
+
+3.89 sa iha kasmān na uktaḥ.
+
+3.90 anayor antarbhāvāt.
+
+3.91 na hy ayam ābhyāṃ sādhya-viparyaya-sādhanatvena bhidyate.
+
+3.92 na hi iṣṭa-uktayoḥ sādhyatvena kaścid viśeṣa iti.
+
+3.93 dvayo rūpayor ekasya asiddhāv aparasya ca sandehe anaikāntikaḥ.
+
+3.94 yathā vīta-rāgaḥ kaścit sarvajño vā, vaktṛtvād iti. vyatireko atra asiddhaḥ, sandigdho anvayaḥ.
+
+3.95 sarvajña-vīta-rāgayor viprakarṣād vacana-ādes tatra sattvam asattvaṃ vā sandigdham.
+
+3.96 anayor eva dvayo rūpayoḥ sandehe anaikāntikaḥ.
+
+3.97 yathā sātmakaṃ jīvaccharīraṃ prāṇa-ādimattvād iti.
+
+3.98 na hi sātmaka-nirātmakābhyām anyo rāśir asti yatra ayaṃ prāṇa-ādir vartate.
+
+3.99 ātmano vṛtti-vyavacchedābhyāṃ sarva-saṃgrahād.
+
+3.100 na apy anayor ekatra vṛtti-niścayaḥ.
+
+3.101 sātmakatvena anātmakatvena vā prasiddhe prāṇa-āder asiddheḥ.
+
+3.102 tasmāj jīvaccharīra-sambandhī prāṇa-ādiḥ sātmakād anātmakāc ca sarvasmād vyāvṛttatvena asiddhes tābhyāṃ na vyatiricyate.
+
+3.103 na tatra anveti.
+
+3.104 ekātmany apy asiddheḥ.
+
+3.105 na api sātmakād anātmakāc ca tasya anvaya-vyatirekayor abhāva-niścayaḥ.
+
+3.106 eka-abhāva-niścayasya apara-bhāva-niścaya-nāntarīyakatvāt.
+
+3.107 anvaya-vyatirekayor anyonya-vyavaccheda-rūpatvāt. tata eva anvaya-vyatirekayoḥ sandehād anaikāntikāḥ.
+
+3.108 sādhya-itarayor ato niścaya-abhāvāt.
+
+3.109 evam eṣāṃ trayāṇāṃ rūpāṇām ekaikasya dvayor dvayor vā rūpayor asiddhau sandehe vā yathāyogam asiddha-viruddha-anaikāntikās trayo hetvābhāsāḥ.
+
+3.110 viruddhāvyabhicāry api saṃśaya-hetur uktaḥ. sa iha kasmān na uktaḥ.
+
+3.111 anumāna-viṣaye asambhavāt.
+
+3.112 na hi sambhavo asti kārya-svabhāvayor ukta-lakṣaṇayor anupalambhasya ca viruddhatāyāḥ.
+
+3.113 na ca anyo avyabhicārī.
+
+3.114 tasmād avastu-darśana-bala-pravṛttam āgama-āśrayam anumānam āśritya tad-artha-vicāreṣu viruddhāvyabhicārī sādhana-doṣa uktaḥ.
+
+3.115 śāstrakārāṇām artheṣu bhrāntyā viparīta-svabhāva-upasaṃhāra-sambhavāt.
+
+3.116 na hy asya sambhavo yathāvasthita-vastu-sthitiṣv ātma-kārya-anupalambheṣu.
+
+3.117 tatra udāharaṇam: yat sarva-deśa-avasthitaiḥ sva-sambandhibhir yugapad abhisambadhyate tat sarvagatam, yathā ākāśam. abhisambadhyate ca sarva-deśa-avasthitaiḥ sva-sambandhibhir yugapat sāmānyam iti.
+
+3.118 tat-sambandhi-svabhāva-mātra-anubandhinī tad-deśa-saṃnihita-svabhāvatā.
+
+3.119 na hi yo yatra na asti tad-deśam ātmanā vyāpnoti iti svabhāvahetu-prayogaḥ.
+
+3.120 dvitīyo api prayogaḥ: yad upalabdhi-lakṣaṇa-prāptaṃ san na upalabhyate na tat tatra asti. tad yathā, kvacid avidyamāno ghaṭaḥ. na upalabhyate ca upalabdhi-lakṣaṇa-prāptaṃ sāmānyaṃ vyakty-antarāleṣv iti. ayam anupalambhaḥ svabhāvaś ca paraspara-viruddha-artha-sādhanād ekatra saṃśayaṃ janayataḥ.
+
+3.121 trirūpo hetur uktaḥ. tāvatā ca artha-pratītir iti na pṛthag dṛṣṭānto nāma sādhana-avayavaḥ kaścid. tena na asya lakṣaṇaṃ pṛthag ucyate gata-arthatvāt.
+
+3.122 hetoḥ sapakṣa eva sattvam asapakṣāc ca sarvato vyāvṛttī rūpam uktam abhedena. punar viśeṣeṇa kārya-svabhāvayor ukta-lakṣaṇayor janma-tan-mātra-anubandhau darśanīya-avaktau. tac ca darśayatā, yatra dhūmas tatra agniḥ, asaty agnau na kvacid dhūmo yathā mahānasa-itarayoḥ, yatra kṛtakatvaṃ tatra anityatvam, anityatva-abhāvo kṛtakatva-asambhavo yathā ghaṭa-ākāśayoḥ, iti darśanīyam. na hy anyathā sapakṣa-vipakṣayoḥ sadasattve yathokta-prakāre śakye darśayitum. tat kāryatā-niyamaḥ kārya-liṅgasya svabhāva-liṅgasya ca svabhāvena vyāptiḥ. asmiṃś ca arthe darśite darśita eva dṛṣṭānto bhavati. etāvān mātra-rūpatvāt tasya iti.
+
+3.123 etena eva dṛṣṭānta-doṣā api nirastā bhavanti.
+
+3.124 yathā nityaḥ śabdo amūrtatvāt. karma-vat paramāṇu-vad ghaṭa-vad iti. ete dṛṣṭāntābhāsāḥ sādhya-sādhana-dharma-ubhaya-vikalāḥ.
+
+3.125 tathā sandigdha-sādhya-dharma-ādayaś ca, yathā rāga-ādimān ayaṃ vacanād rathyā-puruṣa-vat. maraṇa-dharmo ayaṃ puruṣo rāga-ādimattvād rathyā-puruṣa-vat. asarvajño ayaṃ rāga-ādimatvād rathyā-puruṣa-vad iti.
+
+3.126 tathā ananvayo apradarśita-anvayaś ca, yathā yo uktā sa rāga-ādimān, iṣṭa-puruṣa-vat. anityaḥ śabdaḥ kṛtakatvād ghaṭa-vad iti.
+
+3.127 tathā viparīta-anvayaḥ, yad anityaṃ tat kṛtakam iti.
+
+3.128 sādharmyeṇa dṛṣṭānta-doṣāḥ.
+
+3.129 vaidharmyeṇa api, paramāṇu-vat karma-vat ākāśa-vad iti sādhya-ādy-avyatirekiṇaḥ.
+
+3.130 tathā sandigdha-sādhya-vyatireka-ādayaḥ, yathā asarvajñāḥ kapila-ādayo anāptā vā avidyamāna-sarvajñatā-āptatā-liṅgabhūta-pramāṇa-atiśaya-śāsanatvād iti. atra vaidharmya-udāharaṇam, yaḥ sarvajña āpto vā sa jyotir-jñāna-ādikam upadiṣṭavān, yathā ṛṣabha-vardhamāna-ādir iti. tatra asarvajñatā anāptayoḥ sādhya-dharmayoḥ sandigdho vyatirekaḥ.
+
+3.131 sandigdha-sādhana-vyatireko yathā, na trayīvidā brāhmaṇena grāhya-vacanaḥ kaścid vivakṣitaḥ puruṣo rāga-ādimattvād iti. atra vaidharmya-udāharaṇam, ye grāhya-vacanā na te rāga-ādimantaḥ. tad yathā gautama-ādayo dharma-śāstrāṇāṃ praṇetāra iti. gautama-ādibhyo rāga-ādimattvasya sādhana-dharmasya vyāvṛttiḥ sandigdhā.
+
+3.132 sandigdha-ubhaya-vyatireko yathā, avīta-rāgāḥ kapila-ādayaḥ, parigraha-āgraha-yogād iti. atra vaidharmyeṇa udāharaṇam, yo vīta-rāgo na tasya parigraha-āgrahaḥ, yathā ṛṣabha-āder iti. ṛṣabha-āder avīta-rāgatva-parigraha-āgraha-yogayoḥ sādhya-sādhana-dharmayoḥ sandigdho vyatirekaḥ.
+
+3.133 avyatireko yathā, avīta-rāgo ayaṃ vaktṛtvāt. vaidharmyeṇa udāharaṇam, yatra avīta-rāgatvaṃ na asti na sa vaktā, yathā upala-khaṇḍa iti. yady apy upala-khaṇḍād ubhayaṃ vyāvṛttaṃ tathā api sarvo vīta-rāgo na vaktā iti vyāptyā vyatireka-asiddher avyatirekaḥ.
+
+3.134 apradarśita-vyatireko yathā, anityaḥ śabdaḥ, kṛtakatvād ākāśa-vad iti vaidharmyeṇa.
+
+3.135 viparīta-vyatireko yathā, yad akṛtakaṃ tan nityaṃ bhavati iti.
+
+3.136 na hy ebhir dṛṣṭāntābhāsāir hetoḥ sāmānyalakṣaṇaṃ sapakṣa eva sattvaṃ vipakṣe ca sarvatra asattvam eva niścayena śakyaṃ darśayituṃ viśeṣa-lakṣaṇaṃ vā. tad arthāpattyā eṣāṃ nirāso draṣṭavyaḥ.
+
+3.137 dūṣaṇā nyūnatā-ādy-uktiḥ.
+
+3.138 ye pūrvaṃ nyūnatā-ādayaḥ sādhana-doṣā uktās teṣām udbhāvanaṃ dūṣaṇam. tena para-iṣṭa-artha-siddhi-pratibandhāt.
+
+3.139 dūṣaṇābhāsās tu jātayaḥ.
+
+3.140 abhūta-doṣa-udbhāvanāni jāty-uttarāṇi iti.

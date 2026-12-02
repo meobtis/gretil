@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_larger-prajJApAramitA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_larger-prajJApAramitA.xml
-source_edition: 'Stefano Zacchetti: In Praise of the Light Ō A Critical Synoptic Edition with an Annotated Translation of Chapters 1-3 of Dharmarakṣa''s Guang zan jing, Being the Earliest Chinese Translation of the Larger Prajñāpāramitā, Tokyo 2005 (Bibliotheca Philologica et Philosophica Buddhica, 8).'
+source_edition: 'Stefano Zacchetti: In Praise of the Light — A Critical Synoptic Edition with an Annotated Translation of Chapters 1-3 of Dharmarakṣa''s Guang zan jing, Being the Earliest Chinese Translation of the Larger Prajñāpāramitā, Tokyo 2005 (Bibliotheca Philologica et Philosophica Buddhica, 8).'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

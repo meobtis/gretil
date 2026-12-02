@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_jaiminIyagRhyasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jaiminIyagRhyasUtra.xml
-source_edition: 'no source given; cf. the ed. by Willem Caland: The Jaiminigṛhyasūtra belonging to the Sāmaveda, Lahore : Moti Lal Banarsi Dass (Punjab Sanskrit Series, 2)'
+source_edition: 'no source given; cf. the ed. by Willem Caland: The Jaiminigṛhyasūtra belonging to the Sāmaveda, Lahore: Moti Lal Banarsi Dass (Punjab Sanskrit Series, 2)'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_bhaTTanArAyaNa-veNIsaMhAra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhaTTanArAyaNa-veNIsaMhAra.xml
 author: Bhaṭṭanārāyaṇa
-source_edition: 'Venisamhara: Die Ehrenrettung der Königin, Ein Drama in 6 Akten von Bhatta Narayana. Julius Grill (Ed.). Leipzig : Fues''s Verlag (R. Reisland) 1871. and Venisamhara of Bhatta Narayana. Edited with the commentary of Jagaddhara by M. R. Kale. Delhi : Motilal Banarsidass 1989.'
+source_edition: 'Venisamhara: Die Ehrenrettung der Königin, Ein Drama in 6 Akten von Bhatta Narayana. Julius Grill (Ed.). Leipzig: Fues''s Verlag (R. Reisland) 1871. and Venisamhara of Bhatta Narayana. Edited with the commentary of Jagaddhara by M. R. Kale. Delhi: Motilal Banarsidass 1989.'
 contributors:
 - 'data entry: Yves Codet'
 - 'contribution to GRETIL: Yves Codet'
@@ -179,11 +179,15 @@ tatprāvṛḍiva kṛṣṇeyaṃ nūnaṃ saṃvardhayiṣyati // 1.14 //
 
 \*tataḥ praviśati yathānirdiṣṭā draupadī ceṭī ca / draupadī sāsraṃ niśvasiti\*\*
 
-&ceṭī&: {2}samassasadu samassasadu bhaṭṭiṇī / abaṇaissadi de maṇṇuṃ ṇiccāṇubaddhakuruvelo kumālo bhīmaseṇo /
+&ceṭī&:
+
+{2}samassasadu samassasadu bhaṭṭiṇī / abaṇaissadi de maṇṇuṃ ṇiccāṇubaddhakuruvelo kumālo bhīmaseṇo /
 
 2: samāśvasitu samāśvasitu bhaṭṭinī / apaneṣyati te manyuṃ nityānubaddhakuruvairaḥ kumāro bhīmasenaḥ /
 
-&draupadī&: {3}hañje buddhimadie hodi edaṃ jai mahārāassa paḍiulo huvissadi /
+&draupadī&:
+
+{3}hañje buddhimadie hodi edaṃ jai mahārāassa paḍiulo huvissadi /
 
 3: hañje buddhimatike bhavatyetadyadi mahārājasya pratikūlo bhaviṣyati /
 
@@ -191,7 +195,9 @@ tatprāvṛḍiva kṛṣṇeyaṃ nūnaṃ saṃvardhayiṣyati // 1.14 //
 
 4: eṣa kumārastiṣṭhati / tadenamupasarpatu bhaṭṭinī /
 
-&draupadī&: {5}hañje evvaṃ karemha /
+&draupadī&:
+
+{5}hañje evvaṃ karemha /
 
 5: hañje evaṃ kurvaḥ /
 
@@ -207,7 +213,9 @@ tatprāvṛḍiva kṛṣṇeyaṃ nūnaṃ saṃvardhayiṣyati // 1.14 //
 
 7: bhaṭṭini parikupita iva kumāraḥ lakṣyate /
 
-&draupadī&: {8}hañje jai evvaṃ tā avahīraṇā bi esā maṃ assāsaadi / tā ettha ubaviṭṭhā bhavia suṇomi dāva ṇāhassa vavasidaṃ /
+&draupadī&:
+
+{8}hañje jai evvaṃ tā avahīraṇā bi esā maṃ assāsaadi / tā ettha ubaviṭṭhā bhavia suṇomi dāva ṇāhassa vavasidaṃ /
 
 8: hañje yadyevaṃ tadavadhīraṇāpyeṣā māmāśvāsayati / tadatropaviṣṭā bhūtvā śṛṇomi tāvannāthasya vyavasitam /
 
@@ -264,13 +272,17 @@ na lajjayati dārāṇāṃ sabhāyāṃ keśakarṣaṇam // 1.17 //
 
 &bhīmasenaḥ&: \*dṛṣṭvā sādarām\*\* devi samuddhatāmarṣairasmābhirāgatāpi bhavatī nopalakṣitā / ato na manyuṃ kartumarhasi /
 
-&draupadī&: {11}ṇāha udāsīṇesu tumhesu maṇṇū ṇa uṇa kubidesu /
+&draupadī&:
+
+{11}ṇāha udāsīṇesu tumhesu maṇṇū ṇa uṇa kubidesu /
 
 11: nātha udāsīneṣu yuṣmāsu manyurna punaḥ kupiteṣu /
 
 &bhīmasenaḥ&: yadyevamapagataparībhavamātmānaṃ samarthayasva\* /hastaṃ gṛhītvā pārśve samupaveśya mukhamavalokya\*\* kiṃ punaratrabhavatīmudvignāmivopalakṣayāmi /
 
-&draupadī&: {12}ṇāha kiṃ uvveakālaṇaṃ tumhesu saṇṇihidesu /
+&draupadī&:
+
+{12}ṇāha kiṃ uvveakālaṇaṃ tumhesu saṇṇihidesu /
 
 12: nātha kimudvegakāraṇaṃ yuṣmāsu saṃnihiteṣu /
 
@@ -279,11 +291,15 @@ na lajjayati dārāṇāṃ sabhāyāṃ keśakarṣaṇam // 1.17 //
 jīvatsu pāṇḍuputreṣu dūramaproṣiteṣu ca /  
 pāñcālarājatanayā vahate yadimāṃ daśām // 1.18 //
 
-&draupadī&: {13}hañje buddhimadie ṇivedehi dāva ṇāhassa / ko aṇṇo maha parihaveṇa khijjadi /
+&draupadī&:
+
+{13}hañje buddhimadie ṇivedehi dāva ṇāhassa / ko aṇṇo maha parihaveṇa khijjadi /
 
 13: hañje buddhimatike nivedaya tāvannāthasya / ko 'nyo mama parībhavena khidyate /
 
-&ceṭī&: {14}jaṃ devī āṇavedi\* /bhīmamupasṛtyāñjaliṃ baddhvā\*\* kumāla ido bi ahiaṃ ajja maṇṇukālaṇaṃ āsī devīe /
+&ceṭī&:
+
+{14}jaṃ devī āṇavedi\* /bhīmamupasṛtyāñjaliṃ baddhvā\*\* kumāla ido bi ahiaṃ ajja maṇṇukālaṇaṃ āsī devīe /
 
 14: yaddevyājñāpayati / kumāra ito 'pyadhikamadya manyukāraṇamāsīddevyāḥ /
 
@@ -292,19 +308,25 @@ pāñcālarājatanayā vahate yadimāṃ daśām // 1.18 //
 kauravyavaṃśadāve 'sminka eṣa śalabhāyate /  
 muktaveṇīṃ spṛśannenāṃ kṛṣṇāṃ dhūmaśikhāmiva // 1.19 //
 
-&ceṭī&: {15}suṇādu kumālo / ajja khu devī ambāsahidā subhaddappamuheṇa sabattivaggeṇa parivudā ajjāe gandhālīe pādavandaṇaṃ kāduṃ gadā āsī /
+&ceṭī&:
+
+{15}suṇādu kumālo / ajja khu devī ambāsahidā subhaddappamuheṇa sabattivaggeṇa parivudā ajjāe gandhālīe pādavandaṇaṃ kāduṃ gadā āsī /
 
 15: śṛṇotu kamāraḥ / adya khalu devyambāsahitā subhadrāpramukheṇa sapatnīvargeṇa parivṛtāryāyā gāndhāryāḥ pādavandanaṃ kartuṃ gatāsīt /
 
 &bhīmasenaḥ&: yuktametat / vandyāḥ khalu guravaḥ / tatastataḥ /
 
-&ceṭī&: {16}tado paḍiṇiuttamāṇā bhāṇumadīe diṭṭhā /
+&ceṭī&:
+
+{16}tado paḍiṇiuttamāṇā bhāṇumadīe diṭṭhā /
 
 16: tataḥ pratinivartamānā bhānumatyā dṛṣṭā /
 
 &bhīmasanaḥ&: \*sakrodham\*\* āḥ śatrorbhāryayā dṛṣṭā / hanta sthānaṃ krodhasya devyāḥ / tatastataḥ /
 
-&ceṭī&: {17}tado tāe deviṃ pekkhia sahīvaaṇadiṇṇadiṭṭhīe sagavvaṃ īsi vihasia bhaṇidaṃ /
+&ceṭī&:
+
+{17}tado tāe deviṃ pekkhia sahīvaaṇadiṇṇadiṭṭhīe sagavvaṃ īsi vihasia bhaṇidaṃ /
 
 17: tatastayā devīṃ prekṣya sakhīvadanadattadṛṣṭyā sagarvamīṣadvihasya bhaṇitam /
 
@@ -323,13 +345,17 @@ madhurāpi hi mūrcchayate viṣaviṭapisamāśritā vallī // 1.20 //
 
 &bhīmasenaḥ&: buddhimatike tato devyā kimabhihitam /
 
-&ceṭī&: {19}kumāla jai parijaṇahīṇā bhave tado devī bhaṇādi /
+&ceṭī&:
+
+{19}kumāla jai parijaṇahīṇā bhave tado devī bhaṇādi /
 
 19: kumāra yadi parijanahīnā bhavettadā devī bhaṇati /
 
 &bhīmasenaḥ&: kiṃ punarabhihitaṃ bhavatyā /
 
-&ceṭī&: {20}mae evvaṃ bhaṇidaṃ / ai bhāṇumadi tumhāṇaṃ amukkesu kesesu kahaṃ amhāṇaṃ devīe kesā saṃjamīanti tti /
+&ceṭī&:
+
+{20}mae evvaṃ bhaṇidaṃ / ai bhāṇumadi tumhāṇaṃ amukkesu kesesu kahaṃ amhāṇaṃ devīe kesā saṃjamīanti tti /
 
 20: mayā evaṃ bhaṇitam / ayi bhānumati yuṣmākamamukteṣu keśeṣu kathamasmākaṃ devyāḥ keśāḥ saṃyamyanta iti /
 
@@ -340,7 +366,9 @@ styānāvanaddhaghanaśoṇitaśoṇapāṇi- ē̃ ruttaṃsayiṣyati kacāṃs
 
 [saṃdhyaṅga / value="parinyāsa" resp="V 6.71" from="pl3"]
 
-&draupadī&: {21}kiṃ ṇāha dukkaraṃ tue parikubideṇa / aṇugeṇhantu edaṃ vavasidaṃ de bhādaro /
+&draupadī&:
+
+{21}kiṃ ṇāha dukkaraṃ tue parikubideṇa / aṇugeṇhantu edaṃ vavasidaṃ de bhādaro /
 
 21: kiṃ nātha duṣkaraṃ tvayā parikupitena / anugṛhṇantvetadvyavasitaṃ te bhrātaraḥ /
 
@@ -397,7 +425,9 @@ taddyūtāraṇisaṃbhṛtaṃ nṛpavadhūkeśāmbarākarṣaṇaiḥ ē̃ kro
 
 &bhīmasenaḥ&: \*ākarṇya / saharṣam\*\* jṛmbhatāṃ jṛmbhatāmapratihataprasaramāryasya krodhajyotiḥ /
 
-&draupadī&: {22}ṇāha kiṃ dāṇiṃ eso palaajalaharatthaṇidamaṃsalo khaṇe khaṇe samaradunduhī tāḍīadi /
+&draupadī&:
+
+{22}ṇāha kiṃ dāṇiṃ eso palaajalaharatthaṇidamaṃsalo khaṇe khaṇe samaradunduhī tāḍīadi /
 
 22: nātha kimidānīmeṣa pralayajaladharastanitamāṃsalaḥ kṣaṇe kṣaṇe samaradundubhistāḍyate /
 
@@ -422,7 +452,9 @@ kauravyāḥ paśavaḥ priyāparibhavakleśopaśāntiḥ phalaṃ ē̃ rājanyo
 
 &ubhau&: pratigṛhītaṃ maṅgalavacanamasmābhiḥ /
 
-&draupadī&: {25}aṇṇaṃ ca ṇāha puṇo bi tumhehiṃ samarādo āacchia ahaṃ samāsāsaidavvā /
+&draupadī&:
+
+{25}aṇṇaṃ ca ṇāha puṇo bi tumhehiṃ samarādo āacchia ahaṃ samāsāsaidavvā /
 
 25: anyacca nātha punarapi yuṣmābhiḥ samarādāgatyāhaṃ samāśvāsayitavyā /
 
@@ -431,7 +463,9 @@ kauravyāḥ paśavaḥ priyāparibhavakleśopaśāntiḥ phalaṃ ē̃ rājanyo
 bhūyaḥ paribhavaklāntilajjāvidhuritānanam /  
 aniḥśeṣitakauravyaṃ na paśyasi vṛkodaram // 1.26 //
 
-&draupadī&: {26}ṇāha mā khu mā khu jaṇṇaseṇīparihavuddībidakobāṇalā aṇavekkhidasarīrā saṃcarissaha / jado appamattasaṃcaraṇijjāiṃ riubalāiṃ suṇīanti /
+&draupadī&:
+
+{26}ṇāha mā khu mā khu jaṇṇaseṇīparihavuddībidakobāṇalā aṇavekkhidasarīrā saṃcarissaha / jado appamattasaṃcaraṇijjāiṃ riubalāiṃ suṇīanti /
 
 26: nātha mā khalu mā khalu yājñasenīparibhavoddīpitakopānalā anapekṣitaśarīrāḥ saṃcariṣyatha / yato 'pramattasaṃcaraṇīyāni ripubalāni śrūyante /
 
@@ -464,35 +498,51 @@ viṣkambhakaḥ /
 
 \*tataḥ praviśatyāsanasthā devī bhānumatī sakhī ceṭī ca\*\*
 
-&sakhī&: {27}sahi bhāṇumadi kīsa dāṇiṃ tumaṃ sibiṇaadaṃsaṇamettassa kide ahimāṇiṇo mahārāadujjohaṇassa mahisī bhavia evvaṃ vialiadhīrabhāvā adimettaṃ saṃtappasi /
+&sakhī&:
+
+{27}sahi bhāṇumadi kīsa dāṇiṃ tumaṃ sibiṇaadaṃsaṇamettassa kide ahimāṇiṇo mahārāadujjohaṇassa mahisī bhavia evvaṃ vialiadhīrabhāvā adimettaṃ saṃtappasi /
 
 27: sakhi bhānumati kasmādidānīṃ tvaṃ svapnadarśanamātrasya kṛte 'bhimānino mahārājaduryodhanasya mahiṣī bhūtvaivaṃ vigalitadhīrabhāvātimātraṃ saṃtapyase /
 
-&ceṭī&: {28}bhaṭṭiṇi sohaṇaṃ bhaṇādi suvaaṇā / sibiṇaanto jaṇo kiṃ ṇa khu palabadi /
+&ceṭī&:
+
+{28}bhaṭṭiṇi sohaṇaṃ bhaṇādi suvaaṇā / sibiṇaanto jaṇo kiṃ ṇa khu palabadi /
 
 28: bhaṭṭini śobhanaṃ vadati suvadanā / svapañjanaḥ kiṃ na khalu pralapati /
 
-&bhānumatī&: {29}hañje evvaṃ edaṃ / kiṃ du edaṃ sibiṇaaṃ adimettaṃ akusaladaṃsaṇaṃ me paḍibhādi /
+&bhānumatī&:
+
+{29}hañje evvaṃ edaṃ / kiṃ du edaṃ sibiṇaaṃ adimettaṃ akusaladaṃsaṇaṃ me paḍibhādi /
 
 29: hañje evametat / kiṃ tvayaṃ svapno 'timātramakuśaladarśano me pratibhāti /
 
-&sakhī&: {30}piasahi jai evvaṃ tā kahehi sibiṇaaṃ jeṇa amhe bi paḍiṭṭhābaantīo dhammappasaṃsāe devadāsaṃkittaṇeṇa duvvādipaḍiggaheṇa a paḍihaḍissāmo /
+&sakhī&:
+
+{30}piasahi jai evvaṃ tā kahehi sibiṇaaṃ jeṇa amhe bi paḍiṭṭhābaantīo dhammappasaṃsāe devadāsaṃkittaṇeṇa duvvādipaḍiggaheṇa a paḍihaḍissāmo /
 
 30: priyasakhi yadyevaṃ tatkathaya svapnaṃ yenāvāmapi pratiṣṭhāpayantyau dharmapraśaṃsayā devatāsaṃkīrtanena dūrvādiparigraheṇa ca parihariṣyāvaḥ /
 
-&ceṭī&: {31}sohaṇaṃ kkhu bhaṇādi suvaaṇā / akusaladaṃsaṇā sibiṇaā devadāṇaṃ pasaṃsāe kusalapariṇāmā honti tti suṇīadi /
+&ceṭī&:
+
+{31}sohaṇaṃ kkhu bhaṇādi suvaaṇā / akusaladaṃsaṇā sibiṇaā devadāṇaṃ pasaṃsāe kusalapariṇāmā honti tti suṇīadi /
 
 31: śobhanaṃ khalu bhaṇati suvadanā / akuśaladarśanāḥ svapnā devatānāṃ praśaṃsayā kuśalapariṇāmā bhavantīti śrūyate /
 
-&bhānumatī&: {32}jai evvaṃ tā kahaissaṃ / avahidā dāva hohi /
+&bhānumatī&:
+
+{32}jai evvaṃ tā kahaissaṃ / avahidā dāva hohi /
 
 32: yadyevaṃ tatkathayiṣye / avahitā tāvadbhava /
 
-&sakhī&: {33}avahidamhi / kahedu piasahī /
+&sakhī&:
+
+{33}avahidamhi / kahedu piasahī /
 
 33: avahitāsmi / kathayatu priyasakhī /
 
-&bhānumatī&: {34}halā bhaeṇa visumaridamhi / tā ciṭṭha jāva savvaṃ sumaria kahaissaṃ\* /iti cintāṃ nāṭayati\*\*
+&bhānumatī&:
+
+{34}halā bhaeṇa visumaridamhi / tā ciṭṭha jāva savvaṃ sumaria kahaissaṃ\* /iti cintāṃ nāṭayati\*\*
 
 34: halā bhayena vismṛtāsmi / tattiṣṭha yāvatsarvaṃ smṛtvā kathayiṣyāmi /
 
@@ -549,11 +599,15 @@ strībhiḥ sārdhaṃ ghanaparimalastokalakṣyāṅgarāgā ē̃ muñcantyete 
 
 &kañcukī&: eṣa kṛto devādeśaḥ\* /iti niṣkrāntaḥ\*\*
 
-&sakhī&: {35}piasahi abi sumaridaṃ tue /
+&sakhī&:
+
+{35}piasahi abi sumaridaṃ tue /
 
 35: priyasakhi api smṛtaṃ tvayā /
 
-&bhānumatī&: {36}sahi sumaridaṃ / ajja kila pamadavaṇe āsīṇāe mama aggado keṇa bi adisaidadivvarūbiṇā ṇauleṇa ahisadaṃ vābādidaṃ /
+&bhānumatī&:
+
+{36}sahi sumaridaṃ / ajja kila pamadavaṇe āsīṇāe mama aggado keṇa bi adisaidadivvarūbiṇā ṇauleṇa ahisadaṃ vābādidaṃ /
 
 36: sakhi smṛtam / adya kila pramadavana āsīnāyā mamāgrataḥ kenāpyatiśayitadivyarūpiṇā nakulenāhiśataṃ vyāpāditam /
 
@@ -561,13 +615,17 @@ strībhiḥ sārdhaṃ ghanaparimalastokalakṣyāṅgarāgā ē̃ muñcantyete 
 
 37: śāntaṃ pāpaṃ pratihatamamaṅgalam / tatastataḥ /
 
-&bhānumatī&: {38}adisaṃdābobagahīahiaāe visumaridaṃ mae / tā puṇo bi sumaria kahaissaṃ /
+&bhānumatī&:
+
+{38}adisaṃdābobagahīahiaāe visumaridaṃ mae / tā puṇo bi sumaria kahaissaṃ /
 
 38: atisaṃtāpopagṛhītahṛdayayā vismṛtaṃ mayā / tatpunarapi smṛtvā kathayiṣye /
 
 &rājā&: aho devī bhānumatī suvadanātaralikābhyāṃ saha kimapi mantrayamāṇā tiṣṭhati / bhavatu / anena latājālenāntaritaḥ śṛṇomi tāvadāsāṃ viśrabdhālāpam\* /iti tathā sthitaḥ\*\*
 
-&sakhī&: {39}sahi alaṃ saṃdābeṇa / kahedu piasahī /
+&sakhī&:
+
+{39}sahi alaṃ saṃdābeṇa / kahedu piasahī /
 
 39: sakhi alaṃ saṃtāpena / kathayatu priyasakhī /
 
@@ -583,7 +641,9 @@ niyataṃ kupitātivallabhatvātsvayamutprekṣya mamāparādhaleśam // 2.9 //
 
 tathāpi śṛṇumastāvatkiṃ vakṣyatīti /
 
-&bhānumatī&: {40}halā haṃ tado tassa adisaidadivvarūbiṇo ṇaulassa daṃsaṇeṇa ussuā jādā /
+&bhānumatī&:
+
+{40}halā haṃ tado tassa adisaidadivvarūbiṇo ṇaulassa daṃsaṇeṇa ussuā jādā /
 
 40: halā ahaṃ tatastasyātiśayitadivyarūpiṇo nakulasya darśanenotsukā jātā /
 
@@ -592,11 +652,15 @@ tathāpi śṛṇumastāvatkiṃ vakṣyatīti /
 tadbhīrutvaṃ tava mama puraḥ sāhasānīdṛśāni $ ślāghā sāsmadvapuṣi vinayavyutkrame 'pyeṣa rāgaḥ &  
 taccaudāryaṃ mayi jaḍamatau cāpale ko 'pi panthāḥ ē̃ khyāte tasminvitamasi kule janma kaulīnametat // 2.10 //
 
-&sakhī&: {41}tado tado /
+&sakhī&:
+
+{41}tado tado /
 
 41: tatastataḥ /
 
-&bhānumatī&: {42}tado ujjhia taṃ āsaṇaṭṭhāṇaṃ ladāmaṇḍabaṃ paviṭṭhā / tado so bi maṃ aṇusaranto evva ladāmaṇḍabaṃ paviṭṭho /
+&bhānumatī&:
+
+{42}tado ujjhia taṃ āsaṇaṭṭhāṇaṃ ladāmaṇḍabaṃ paviṭṭhā / tado so bi maṃ aṇusaranto evva ladāmaṇḍabaṃ paviṭṭho /
 
 42: tata ujjhitvā tadāsanasthānaṃ latāmaṇḍapaṃ praviṣṭā / tataḥ so 'pi māmanusaranneva latāmaṇḍapaṃ praviṣṭaḥ /
 
@@ -605,21 +669,29 @@ taccaudāryaṃ mayi jaḍamatau cāpale ko 'pi panthāḥ ē̃ khyāte tasminvi
 yasmiṃścirapraṇayanirbharabaddhabhāva- $ māvedito rahasi matsuratopabhogaḥ &  
 tatraiva duścaritamadya nivedayantī ē̃ hrīṇāsi pāpahṛdaye na sakhījane 'smin // 2.11 //
 
-&ubhe&: {43}tado tado /
+&ubhe&:
+
+{43}tado tado /
 
 43: tatastataḥ /
 
-&bhānumatī&: {44}tado teṇa sagavvaṃ pasāriakareṇa apahariaṃ me thaṇaṃsuaṃ /
+&bhānumatī&:
+
+{44}tado teṇa sagavvaṃ pasāriakareṇa apahariaṃ me thaṇaṃsuaṃ /
 
 44: tatastena sagarvaṃ prasāritakareṇāpahṛtaṃ me stanāṃśukam /
 
 &rājā&: \*vicintya\*\* sagarvaṃ prasāritakareṇāpahṛtaṃ me stanāṃśukam\* /sakrodham\*\* alamataḥ paraṃ śrutvā / bhavatu tāvattasya paravanitāskandanapragalbhasya mādrīsutahatakasya jīvitamapaharāmi\* /kiṃcidgatvā vicintya\*\* atha veyameva tāvatpāpaśīlā prathamamanuśāsanīyā\* /iti nivartate\*\*
 
-&ubhe&: {45}tado tado /
+&ubhe&:
+
+{45}tado tado /
 
 45: tatastataḥ /
 
-&bhānumatī&: {46}tado haṃ ajjauttassa pabhādamaṅgalatūraravamisseṇa vāravilāsiṇīsaṃgīdasaddeṇa paḍibodhidamhi /
+&bhānumatī&:
+
+{46}tado haṃ ajjauttassa pabhādamaṅgalatūraravamisseṇa vāravilāsiṇīsaṃgīdasaddeṇa paḍibodhidamhi /
 
 46: tato 'hamāryaputrasya prabhātamaṅgalatūryaravamiśreṇa vāravilāsinīsaṃgītaśabdena pratibodhitāsmi /
 
@@ -627,7 +699,9 @@ tatraiva duścaritamadya nivedayantī ē̃ hrīṇāsi pāpahṛdaye na sakhīja
 
 \*ubhe saviṣādamanyo 'nyaṃ paśyataḥ\*\*
 
-&suvadanā&: {47}jaṃ kiṃ bi ettha accāhidaṃ taṃ bhāīrahīppamuhāṇaṃ ṇaīṇaṃ salileṇa avaharīadu / bhaavadāṇaṃ bamhaṇāṇaṃ bi āsīsāe āhudihudeṇa pajjalideṇa bhaavadā hudāsaṇeṇa a ṇassadu /
+&suvadanā&:
+
+{47}jaṃ kiṃ bi ettha accāhidaṃ taṃ bhāīrahīppamuhāṇaṃ ṇaīṇaṃ salileṇa avaharīadu / bhaavadāṇaṃ bamhaṇāṇaṃ bi āsīsāe āhudihudeṇa pajjalideṇa bhaavadā hudāsaṇeṇa a ṇassadu /
 
 47: yatkimapyatrātyāhitaṃ tadbhāgīrathīpramukhāṇāṃ nadīnāṃ salilenāpahriyatām / bhagavatāṃ brāhmaṇānāmapyāśiṣāhutihutena prajvalitena bhagavatā hutāśanena ca naśyatu /
 
@@ -636,7 +710,9 @@ tatraiva duścaritamadya nivedayantī ē̃ hrīṇāsi pāpahṛdaye na sakhīja
 diṣṭyārdhaśrutivipralambhajanitakrodhādahaṃ no gato $ diṣṭyā no paruṣaṃ ruṣārdhakathane kiṃcinmayā vyāhṛtam &  
 māṃ pratyāyayituṃ vimūḍhahṛdayaṃ diṣṭyā kathāntaṃ gatā ē̃ mithyādūṣitayānayā virahitaṃ diṣṭyā na jātaṃ jagat // 2.12 //
 
-&bhānumatī&: {48}halā kahehi kiṃ ettha suhasūaaṃ /
+&bhānumatī&:
+
+{48}halā kahehi kiṃ ettha suhasūaaṃ /
 
 48: halā kathaya kimatra śubhasūcakam /
 
@@ -656,19 +732,27 @@ phalanti kākatālīyaṃ tebhyaḥ prājñā na bibhyati // 2.14 //
 
 tadbhānumatyāḥ strīsvabhāvasulabhāmalīkāśaṅkāmapanayāmi /
 
-&bhānumatī&: {50}halā suvaaṇe pekkha dāva udaagirisiharantaridavimukkarahavaro vialidasaṃjhārāappasaṇṇadurāloamaṇḍalo jādo bhaavaṃ diahaṇāho /
+&bhānumatī&:
+
+{50}halā suvaaṇe pekkha dāva udaagirisiharantaridavimukkarahavaro vialidasaṃjhārāappasaṇṇadurāloamaṇḍalo jādo bhaavaṃ diahaṇāho /
 
 50: halā suvadane paśya tāvadudayagiriśikharāntaritavimuktarathavaro vigalitasaṃdhyārāgaprasannadurālokamaṇḍalo jāto bhagavāndivasanāthaḥ /
 
-&sakhī&: {51}sahi rosāṇidakaṇaapattasariseṇa ladājālantarobahidakiraṇaṇivaheṇa piñjaridujjāṇabhūmibhāo duppekkhaṇijjo bhaavaṃ sahassarassī saṃvutto / tā samao de lohidacandaṇakusumagabbheṇa aggheṇa pajjubaṭṭhāduṃ /
+&sakhī&:
+
+{51}sahi rosāṇidakaṇaapattasariseṇa ladājālantarobahidakiraṇaṇivaheṇa piñjaridujjāṇabhūmibhāo duppekkhaṇijjo bhaavaṃ sahassarassī saṃvutto / tā samao de lohidacandaṇakusumagabbheṇa aggheṇa pajjubaṭṭhāduṃ /
 
 51: sakhi roṣāṇitakanakapatrasadṛśena latājālāntaropahitakiraṇanivahena piñjaritodyānabhūmibhāgo duḥprekṣaṇīyo bhagavānsahasraraśmiḥ saṃvṛttaḥ / tatsamayaste lohitacandanakusumagarbheṇārgheṇa paryupasthātum /
 
-&bhānumatī&: {52}hañje taralie ubaṇehi me agghabhāaṇaṃ jāva bhaavado sahassarassiṇo sabariaṃ ṇivvattemi /
+&bhānumatī&:
+
+{52}hañje taralie ubaṇehi me agghabhāaṇaṃ jāva bhaavado sahassarassiṇo sabariaṃ ṇivvattemi /
 
 52: hañje taralike upanaya me 'rghyabhājanaṃ yāvadbhagavataḥ sahasraraśmeḥ saparyāṃ nirvartayāmi /
 
-&ceṭī&: {53}jaṃ devī āṇabedi\* /iti niṣkrāntā\*\*
+&ceṭī&:
+
+{53}jaṃ devī āṇabedi\* /iti niṣkrāntā\*\*
 
 53: yaddevyājñāpayati /
 
@@ -676,7 +760,9 @@ tadbhānumatyāḥ strīsvabhāvasulabhāmalīkāśaṅkāmapanayāmi /
 
 \*praviśya\*\*
 
-&ceṭī&: {54}bhaṭṭiṇi edaṃ agghabhāaṇaṃ / tā ṇivvattīadu bhaavado sahassarassiṇo sabariā /
+&ceṭī&:
+
+{54}bhaṭṭiṇi edaṃ agghabhāaṇaṃ / tā ṇivvattīadu bhaavado sahassarassiṇo sabariā /
 
 54: bhaṭṭini idamarghyabhājanam / tannivartyatāṃ bhagavataḥ sahasraraśmeḥ saparyā /
 
@@ -705,13 +791,17 @@ tadbhānumatyāḥ strīsvabhāvasulabhāmalīkāśaṅkāmapanayāmi /
 vikira dhavaladīrghāpāṅgasaṃsarpi cakṣuḥ $ parijanapathavartinyatra kiṃ saṃbhrameṇa &  
 smitamadhuramudāraṃ devi māmālapoccaiḥ ē̃ prabhavati mama pāṇyorañjaliḥ sevituṃ tvām // 2.15 //
 
-&bhānumatī&: {58}ajjautta abbhaṇuṇṇādāe tue atthi me kassiṃ bi ṇiame ahilāso /
+&bhānumatī&:
+
+{58}ajjautta abbhaṇuṇṇādāe tue atthi me kassiṃ bi ṇiame ahilāso /
 
 58: āryaputra abhyanujñātāyāstvayāsti me kasminnapi niyame 'bhilāṣaḥ /
 
 &rājā&: śrutavistāra evāsmi bhavatyāḥ svapnavṛttāntaṃ prati / tadalamevaṃ prakṛtisukumāramātmānaṃ khedayitum /
 
-&bhānumatī&: {59}ajjautta adimettaṃ me saṅkā bāhei / tā aṇumaṇṇadu maṃ ajjautta /
+&bhānumatī&:
+
+{59}ajjautta adimettaṃ me saṅkā bāhei / tā aṇumaṇṇadu maṃ ajjautta /
 
 59: āryaputra atimātraṃ māṃ śaṅkā bādhate / tadanumanyatāṃ māmāryaputraḥ /
 
@@ -720,7 +810,9 @@ smitamadhuramudāraṃ devi māmālapoccaiḥ ē̃ prabhavati mama pāṇyorañj
 kiṃ no vyāptadiśāṃ prakampitabhuvāmakṣauhiṇīnāṃ phalaṃ $ kiṃ droṇena kimaṅgarājaviśikhairevaṃ yadi klāmyasi &  
 bhīru bhrātṛśatasya me bhujavanacchāyāṃ sukhopasthitā ē̃ tvaṃ duryodhanakesarīndragṛhiṇī śaṅkāspadaṃ kiṃ tava // 2.16 //
 
-&bhānumatī&: {60}ajjautta ṇa hu kiṃ bi me saṅkākālaṇaṃ tumhesu saṇṇihidesu / kiṃ tu ajjauttassa evva maṇorahasaṃpattiṃ abhiṇandāmi /
+&bhānumatī&:
+
+{60}ajjautta ṇa hu kiṃ bi me saṅkākālaṇaṃ tumhesu saṇṇihidesu / kiṃ tu ajjauttassa evva maṇorahasaṃpattiṃ abhiṇandāmi /
 
 60: āryaputra na khalu kimapi me śaṅkākāraṇaṃ yuṣmāsu saṃnihiteṣu / kiṃ tvāryaputrasyaiva manorathasaṃpattimabhinandāmi /
 
@@ -737,7 +829,9 @@ bhīru bhrātṛśatasya me bhujavanacchāyāṃ sukhopasthitā ē̃ tvaṃ dury
 dikṣu vyūḍhāṅghripāṅgastṛṇajaṭilacalatpāṃśudaṇḍo 'ntarikṣe $ jhāṃkārī śarkarālaḥ pathiṣu viṭapināṃ skandhakāṣaiḥ sadhūmaḥ &  
 prāsādānāṃ nikuñjeṣvabhinavajaladodgāragambhīradhīra- ē̃ ścaṇḍārambhaḥ samīro vahati paridiśaṃ bhīru kiṃ saṃbhrameṇa // 2.18 //
 
-&sakhī&: {62}mahārāo pavisadu edaṃ dārupavvaapāsādaṃ / uvveakārī khu aaṃ utthidaparusaraakalusīkidaṇaaṇo ummūlidataruvarasaddavittatthamandurāparibbhaṭṭhavallahatulaṃgamapajjāulīkidajaṇapaddhaī bhīsaṇo samīraṇāsāro /
+&sakhī&:
+
+{62}mahārāo pavisadu edaṃ dārupavvaapāsādaṃ / uvveakārī khu aaṃ utthidaparusaraakalusīkidaṇaaṇo ummūlidataruvarasaddavittatthamandurāparibbhaṭṭhavallahatulaṃgamapajjāulīkidajaṇapaddhaī bhīsaṇo samīraṇāsāro /
 
 62: mahārājaḥ praviśatvimaṃ dāruparvataprāsādam / udvegakārī khalvayamutthitaparuṣarajaḥkaluṣīkṛtanayana unmūlitataruvaraśabdavitrastamandurāparibhraṣṭavallabhaturaṃgamaparyākulīkṛtajanapaddhatirbhīṣaṇaḥ samīraṇāsāraḥ /
 
@@ -761,7 +855,9 @@ patasi bāhulatoparibandhanaṃ mama nipīḍaya gāḍhamuraḥsthalam // 2.20 
 
 63: diṣṭyeha tāvadutpātasamīraṇo na bādhate /
 
-&sakhī&: {64}mahārāa ārohaṇasaṃbhamaṇissahaṃ piasahīe ūrujualaṃ / tā kīsa dāṇiṃ mahārāo āsaṇavediṃ ṇa bhūsedi /
+&sakhī&:
+
+{64}mahārāa ārohaṇasaṃbhamaṇissahaṃ piasahīe ūrujualaṃ / tā kīsa dāṇiṃ mahārāo āsaṇavediṃ ṇa bhūsedi /
 
 64: mahārāja ārohaṇasaṃbhramaniḥsahaṃ priyasakhyā ūruyugalam / tatkasmādidānīṃ mahārāja āsanavedīṃ na bhūṣayati /
 
@@ -789,7 +885,9 @@ adhyāsituṃ tava ciraṃ jaghanasthalasya ē̃ paryāptameva karabhoru mamoruy
 
 &rājā&: āḥ kiṃ pralapasi /
 
-&bhānumatī&: {65}ajja kiṃ aṇatthaṃ mantesi /
+&bhānumatī&:
+
+{65}ajja kiṃ aṇatthaṃ mantesi /
 
 65: ārya kimanarthaṃ mantrayase /
 
@@ -806,7 +904,9 @@ patitaṃ kiṅkiṇīkvāṇabaddhākrandamiva kṣitau // 2.23 //
 
 &kañcukī&: deva na kiṃcit / kiṃ tu śamanārthamasyānimittasya vijñāpayitavyo deva iti svāmibhaktirmāṃ mukharayati /
 
-&bhānumatī&: {66}ajjautta pariharīadu edaṃ aṇimittaṃ pasaṇṇabamhaṇaveāṇughoseṇa homeṇa a /
+&bhānumatī&:
+
+{66}ajjautta pariharīadu edaṃ aṇimittaṃ pasaṇṇabamhaṇaveāṇughoseṇa homeṇa a /
 
 66: āryaputra parihāryatāmetadanimittaṃ prasannabrāhmaṇavedānughoṣeṇa homena ca /
 
@@ -822,13 +922,17 @@ patitaṃ kiṅkiṇīkvāṇabaddhākrandamiva kṣitau // 2.23 //
 
 &rājā&: \*kiṃcidvicintyātmagatam\*\* kiṃ jayadrathamātā duḥśalā ceti / kaccidabhimanyuvadhāmarṣitaiḥ pāṇḍuputrairna kiṃcidatyāhitamāceṣṭitaṃ bhavet\* /prakāśam\*\* gaccha / praveśaya śīghram /
 
-&pratīhārī&: {68}jaṃ mahārāo āṇabedi\* /iti niṣkrāntaḥ\*\*
+&pratīhārī&:
+
+{68}jaṃ mahārāo āṇabedi\* /iti niṣkrāntaḥ\*\*
 
 68: yanmahārāja ājñāpayati /
 
 \*tataḥ praviśati saṃbhrāntā jayadrathamātā duḥśalā ca / ubhe sāsraṃ duryodhanasya pādayoḥ patataḥ\*\*
 
-&mātā&: {69}parittāadu parittāadu kuluṇāho /
+&mātā&:
+
+{69}parittāadu parittāadu kuluṇāho /
 
 69: paritrāyatāṃ paritrāyatāṃ kurunāthaḥ /
 
@@ -836,7 +940,9 @@ patitaṃ kiṅkiṇīkvāṇabaddhākrandamiva kṣitau // 2.23 //
 
 &rājā&: \*sasaṃbhramamutthāpya\*\* amba samāśvasihi samāśvasihi / kimatyāhitam / api kuśalaṃ samarāṅgaṇeṣvapratirathasya jayadrathasya /
 
-&mātā&: {70}jāda kudo kusalaṃ /
+&mātā&:
+
+{70}jāda kudo kusalaṃ /
 
 70: jāta kutaḥ kuśalam /
 
@@ -848,7 +954,9 @@ patitaṃ kiṅkiṇīkvāṇabaddhākrandamiva kṣitau // 2.23 //
 
 &rājā&: \*sasmitam\*\* idaṃ tadaśrukāraṇamambāyā duḥśalāyāśca / putraśokādunmattasya kirīṭinaḥ pralāpairevamavasthā / aho mugdhatvamabalānām / amba kṛtaṃ viṣādena / vatse duḥśale alamaśrupātena / kutaścāyaṃ tasya dhanaṃjayasya prabhāvo duryodhanabāhuparigharakṣitasya mahārathajayadrathasya vipattimutpādayitum /
 
-&mātā&: {72}jāda puttabandhuvahāmarisuddībidakobāṇalā aṇavekkhidasarīrā vīrā parikkamanti /
+&mātā&:
+
+{72}jāda puttabandhuvahāmarisuddībidakobāṇalā aṇavekkhidasarīrā vīrā parikkamanti /
 
 72: jāta putrabandhuvadhāmarṣoddīpitakopānalā anapekṣitaśarīrā vīrāḥ parikrāmanti /
 
@@ -857,7 +965,9 @@ patitaṃ kiṅkiṇīkvāṇabaddhākrandamiva kṣitau // 2.23 //
 hastākṛṣṭavilolakeśavasanā duḥśāsanenājñayā $ pāñcālī mama rājacakrapurato gaurgauriti vyāhṛtā &  
 tasminneva sa kiṃ nu gāṇḍivadharo nāsītpṛthānandano ē̃ yūnaḥ kṣatriyavaṃśajasya kṛtinaḥ krodhāspadaṃ kiṃ na tat // 2.24 //
 
-&mātā&: {73}asamattapaḍiṇṇābharassa attavaho se paḍiṇṇādo /
+&mātā&:
+
+{73}asamattapaḍiṇṇābharassa attavaho se paḍiṇṇādo /
 
 73: asamāptapratijñābharasyātmavadho 'sya pratijñātaḥ /
 
@@ -866,11 +976,15 @@ tasminneva sa kiṃ nu gāṇḍivadharo nāsītpṛthānandano ē̃ yūnaḥ k�
 dharmātmajaṃ prati yamau ca kathaiva nāsti $ madhye vṛkodarakirīṭabhṛtorbalena &  
 eko 'pi visphuritamaṇḍalacāpacakraṃ ē̃ kaḥ sindhurājamabhiṣeṇayituṃ samarthaḥ // 2.25 //
 
-&bhānumatī&: {74}ajjautta jai bi evvaṃ taha bi gurukidapaḍiṇṇābharo dhaṇaṃjao ṇidāṇaṃ kkhu saṃkāe /
+&bhānumatī&:
+
+{74}ajjautta jai bi evvaṃ taha bi gurukidapaḍiṇṇābharo dhaṇaṃjao ṇidāṇaṃ kkhu saṃkāe /
 
 74: āryaputra yadyapyevaṃ tathāpi gurukṛtapratijñābharo dhanaṃjayaḥ nidānaṃ khalu śaṅkāyāḥ /
 
-&mātā&: {75}jāde sāhu kāloidaṃ tue mantidaṃ /
+&mātā&:
+
+{75}jāde sāhu kāloidaṃ tue mantidaṃ /
 
 75: jāte sādhu kālocitaṃ tvayā mantritam /
 
@@ -934,7 +1048,9 @@ luhilāśavapāṇamattie laṇahiṇḍaṇakhalantagattie /
 
 80: rudhirāsavapānamattike raṇahiṇḍanaskhaladgātrike / śabdāyase kasmānmāṃ priye puruṣasahasraṃ hataṃ śrūyate // 3 //
 
-&rākṣasī&: {81}ale luhilappiā edaṃ kkhu mae tuha kālaṇādo paccaggahadaśśa kaśśa bi lāeśiṇo pahūdavaśāśiṇehacikkaṇaṃ koṇhaṃ ṇavaluhilaṃ aggamaṃśaṃ a āṇīdaṃ / tā pibāhi ṇaṃ /
+&rākṣasī&:
+
+{81}ale luhilappiā edaṃ kkhu mae tuha kālaṇādo paccaggahadaśśa kaśśa bi lāeśiṇo pahūdavaśāśiṇehacikkaṇaṃ koṇhaṃ ṇavaluhilaṃ aggamaṃśaṃ a āṇīdaṃ / tā pibāhi ṇaṃ /
 
 81: are rudhirapriya idaṃ khalu mayā tava kāraṇātpratyagrahatasya kasyāpi rājarṣeḥ prabhūtavasāsnehacikkaṇaṃ koṣṇaṃ navarudhiramagramāṃsaṃ cānītam / tatpibaitat /
 
@@ -942,7 +1058,9 @@ luhilāśavapāṇamattie laṇahiṇḍaṇakhalantagattie /
 
 82: sādhu vasāgandhe sādhu / śobhanaṃ tvayā kṛtam / balavadasmi pipāsitaḥ / tadupanaya /
 
-&rākṣasī&: {83}ale luhilappiā ediśe hadaṇalagaatulaṃgamaśoṇiavaśāśamuddaduśśaṃcale śamalāṅgaṇe paḍibbhamante tumaṃ pibāśie śi tti accaliaṃ accaliaṃ /
+&rākṣasī&:
+
+{83}ale luhilappiā ediśe hadaṇalagaatulaṃgamaśoṇiavaśāśamuddaduśśaṃcale śamalāṅgaṇe paḍibbhamante tumaṃ pibāśie śi tti accaliaṃ accaliaṃ /
 
 83: are rudhirapriya īdṛśe hatanaragajaturaṃgamaśoṇitavasāsamudraduḥsaṃcare samarāṅgaṇe paribhramaṃstvaṃ pipāsito 'sītyāścaryamāścaryam /
 
@@ -950,15 +1068,21 @@ luhilāśavapāṇamattie laṇahiṇḍaṇakhalantagattie /
 
 84: ayi susthite nanu putraśokasaṃtaptahṛdayāṃ svāminīṃ hiḍimbādevīṃ prekṣituṃ gato 'smi /
 
-&rākṣasī&: {85}luhilappiā ajja bi śāmiṇīe hiḍimbādeīe ghaḍukkaaśoe ṇa ubaśammadi /
+&rākṣasī&:
+
+{85}luhilappiā ajja bi śāmiṇīe hiḍimbādeīe ghaḍukkaaśoe ṇa ubaśammadi /
 
 85: radhirapriya adyāpi svāminyā hiḍimbādevyā ghaṭotkacaśoko nopaśāmyati /
 
-&rākṣasaḥ&: {86}vaśāgandhe kudo śe ubaśame / kevalaṃ ahimaṇṇuvahaśoaśamāṇadukkhāe śubhaddādevīe jaṇṇaśeṇīe a kadhaṃ kadhaṃ vi śamāśāśīadi /
+&rākṣasaḥ&:
+
+{86}vaśāgandhe kudo śe ubaśame / kevalaṃ ahimaṇṇuvahaśoaśamāṇadukkhāe śubhaddādevīe jaṇṇaśeṇīe a kadhaṃ kadhaṃ vi śamāśāśīadi /
 
 86: vasāgandhe kuto 'syā upaśamaḥ / kevalamabhimanyuvadhaśokasamānaduḥkhayā subhadrādevyā yājñasenyā ca kathaṃ kathamapi samāśvāsyate /
 
-&rākṣasī&: {87}luhilappiā geṇha edaṃ hatthiśilakabālaśaṃciaṃ aggamaṃśobadaṃśaṃ / pibāhi ṇavaśoṇiāsavaṃ /
+&rākṣasī&:
+
+{87}luhilappiā geṇha edaṃ hatthiśilakabālaśaṃciaṃ aggamaṃśobadaṃśaṃ / pibāhi ṇavaśoṇiāsavaṃ /
 
 87: rudhirapriya gṛhāṇaitaddhastiśiraḥkapālasaṃcitamagramāṃsopadaṃśam / piba navaśoṇitāsavam /
 
@@ -966,7 +1090,9 @@ luhilāśavapāṇamattie laṇahiṇḍaṇakhalantagattie /
 
 88: vasāgandhe atha kiyatprabhūtaṃ tvayā saṃcitaṃ rudhiramagramāṃsaṃ ca /
 
-&rākṣasī&: {89}ale luhilappiā puvvaśaṃciaṃ jāṇāśi jevva tumaṃ / ṇavaśaṃciaṃ śiṇu dāva / bhaadattaśoṇiakumbhe śindhulāavaśākumbhe duve dubadamacchāhibabhūliśśavaśomadattabalhīappamuhāṇaṃ ṇalindāṇaṃ aṇṇāṇaṃ bi pākidapuliśāṇaṃ luhilavaśāmaṃśaśśa ghaḍā abiṇaddhamuhā śahaśśaśaṃkkhā śanti me gehe /
+&rākṣasī&:
+
+{89}ale luhilappiā puvvaśaṃciaṃ jāṇāśi jevva tumaṃ / ṇavaśaṃciaṃ śiṇu dāva / bhaadattaśoṇiakumbhe śindhulāavaśākumbhe duve dubadamacchāhibabhūliśśavaśomadattabalhīappamuhāṇaṃ ṇalindāṇaṃ aṇṇāṇaṃ bi pākidapuliśāṇaṃ luhilavaśāmaṃśaśśa ghaḍā abiṇaddhamuhā śahaśśaśaṃkkhā śanti me gehe /
 
 89: are rudhirapriya pūrvasaṃcitaṃ jānāsyeva tvam / navasaṃcitaṃ śṛṇu tāvat / bhagadattaśoṇitakumbhaḥ sindhurājavasākumbhau dvau drupadamatsyādhipabhūriśravaḥsomadattabālhīkapramukhāṇāṃ narendrāṇāmanyeṣāmapi prākṛtapuruṣāṇāṃ rudhiravasāmāṃsasya ghaṭā apinaddhamukhāḥ sahasrasaṃkhyāḥ santi me gehe /
 
@@ -974,19 +1100,27 @@ luhilāśavapāṇamattie laṇahiṇḍaṇakhalantagattie /
 
 90: sādhu sugṛhiṇi sādhu / anena te sugṛhiṇītvenādya punaḥ svāminyā hiḍimbādevyāḥ saṃvidhānena ca pranaṣṭaṃ me janmadāridryam /
 
-&rākṣasī&: {91}luhilappiā kediśe śāmiṇīe śaṃvihāṇe kide /
+&rākṣasī&:
+
+{91}luhilappiā kediśe śāmiṇīe śaṃvihāṇe kide /
 
 91: rudhirapriya kīdṛśaṃ svāminyā saṃvidhānaṃ kṛtam /
 
-&rākṣasaḥ&: {92}vaśāgandhe ajja kkhu ahaṃ śāmiṇīe hiḍimbādevīe śavahumāṇaṃ śaddābia āṇatte jaha luhilappiā ajja pahudi tue ajjauttaśśa bhīmaśeṇaśśa piṭṭhadoṇupiṭṭhaṃ śamale āhiṇḍidavvaṃ tti / tā taśśa aṇumaggagāmiṇo hadamāṇuśaśoṇiaṇaīdaṃśaṇappaṇaṭṭhabubhukkhāpibāśaśśa iha evva me śaggaloo huvīadi / tumaṃ bi viśśaddhā bhavia luhilavaśāhiṃ kumbhaśahaśśaṃ śaṃcehi /
+&rākṣasaḥ&:
+
+{92}vaśāgandhe ajja kkhu ahaṃ śāmiṇīe hiḍimbādevīe śavahumāṇaṃ śaddābia āṇatte jaha luhilappiā ajja pahudi tue ajjauttaśśa bhīmaśeṇaśśa piṭṭhadoṇupiṭṭhaṃ śamale āhiṇḍidavvaṃ tti / tā taśśa aṇumaggagāmiṇo hadamāṇuśaśoṇiaṇaīdaṃśaṇappaṇaṭṭhabubhukkhāpibāśaśśa iha evva me śaggaloo huvīadi / tumaṃ bi viśśaddhā bhavia luhilavaśāhiṃ kumbhaśahaśśaṃ śaṃcehi /
 
 92: vasāgandhe adya khalvahaṃ svāminyā hiḍimbādevyā sabahumānaṃ śabdāyyājñapto yathā rudhirapriya adya prabhṛti tvayāryaputrasya bhīmasenasya pṛṣṭhato 'nupṛṣṭhaṃ samara āhiṇḍitavyamiti / tattasyānumārgagāmino hatamānuṣaśoṇitanadīdarśanapranaṣṭabubhukṣāpipāsasyehaiva me svargaloko bhaviṣyati / tvamapi visrabdhā bhūtvā rudhiravasābhiḥ kumbhasahasraṃ saṃcinu /
 
-&rākṣasī&: {93}luhilappiā kiṃṇimittaṃ kumālabhīmaśeṇaśśa piṭṭhadoṇupiṭṭhaṃ āhiṇḍīadi /
+&rākṣasī&:
+
+{93}luhilappiā kiṃṇimittaṃ kumālabhīmaśeṇaśśa piṭṭhadoṇupiṭṭhaṃ āhiṇḍīadi /
 
 93: rudhirapriya kiṃnimittaṃ kumārabhīmasenasya pṛṣṭhato 'nupṛṣṭhamāhiṇḍyate /
 
-&rākṣasaḥ&: {94}vaśāgandhe teṇa hi śāmiṇā viodaleṇa duśśāśaṇaśśa luhilaṃ pāduṃ paḍiṇṇādaṃ / taṃ ca amhehiṃ lakkhaśehiṃ aṇuppaviśia pādavvaṃ tti /
+&rākṣasaḥ&:
+
+{94}vaśāgandhe teṇa hi śāmiṇā viodaleṇa duśśāśaṇaśśa luhilaṃ pāduṃ paḍiṇṇādaṃ / taṃ ca amhehiṃ lakkhaśehiṃ aṇuppaviśia pādavvaṃ tti /
 
 94: vasāgandhe tena hi svāminā vṛkodareṇa duḥśāsanasya rudhiraṃ pātuṃ pratijñātam / taccāsmābhī rākṣasairanupraviśya pātavyamiti /
 
@@ -1014,11 +1148,15 @@ luhilāśavapāṇamattie laṇahiṇḍaṇakhalantagattie /
 
 \*nepathye punaḥ kalakalaḥ\*\*
 
-&rākṣasī&: {100}luhilappiā puṇo bi eśe mahante kalaale śuṇīadi /
+&rākṣasī&:
+
+{100}luhilappiā puṇo bi eśe mahante kalaale śuṇīadi /
 
 100: rudhirapriya punarapyeṣa mahānkalakalaḥ śrūyate /
 
-&rākṣasaḥ&: {101}vaśāgandhe eśe kkhu aśśatthāme ākiṭṭhidāśibatte ido evva āacchadi / kadā bi dubadasudalośeṇa amhe bi vābādaiśśadi / tā ehi / atikkamamha /
+&rākṣasaḥ&:
+
+{101}vaśāgandhe eśe kkhu aśśatthāme ākiṭṭhidāśibatte ido evva āacchadi / kadā bi dubadasudalośeṇa amhe bi vābādaiśśadi / tā ehi / atikkamamha /
 
 101: vasāgandhe eṣa khalvaśvatthāmākṛṣṭāsipatra ita evāgacchati / kadāciddrupadasutaroṣeṇāvāmapi vyāpādayiṣyati / tadehi / atikramāvaḥ /
 
@@ -1559,7 +1697,9 @@ ghātitāśeṣabandhorme kiṃ rājyena jayena vā // 4.9 //
 
 \*tataḥ praviśati śaraprahāravraṇabaddhapaṭṭikālaṃkṛtakāyaḥ sundarakaḥ\*\*
 
-&sundarakaḥ&: {102}ajjā abi ṇāma imassiṃ uddese sārahidudīo diṭṭho tumhehiṃ mahārāadujjohaṇo ṇa vetti \*nirūpya\*\* kahaṃ ṇa ko bi mantedi / hodu / edāṇaṃ baddhapariarāṇaṃ purisāṇaṃ samūho dīsai / ettha gadua pucchissaṃ\* /parikramya vilokya ca\*\* kahaṃ ede kkhu sassāmiṇo gāḍhappahārahadassa ghaṇasaṃṇāhajāladubbhejjamuhehiṃ kaṅkavadaṇehiṃ hiaādo sallāiṃ uddharanti / tā ṇa kkhu ede jāṇanti / hodu / aṇṇado viciṇaissaṃ\* /agrato 'valokya kiṃcitparikramya\*\* ime kkhu abare pahūdadarā saṃgadā vīramaṇussā dīsanti / tā ettha gadua pucchissaṃ\* /upagamya\*\* haṃho jāṇaha tumhe kassiṃ uddese kuruṇāho vaṭṭai tti\* /dṛṣṭvā\*\* kahaṃ ede bi maṃ pekkhia ahiadaraṃ roanti /
+&sundarakaḥ&:
+
+{102}ajjā abi ṇāma imassiṃ uddese sārahidudīo diṭṭho tumhehiṃ mahārāadujjohaṇo ṇa vetti \*nirūpya\*\* kahaṃ ṇa ko bi mantedi / hodu / edāṇaṃ baddhapariarāṇaṃ purisāṇaṃ samūho dīsai / ettha gadua pucchissaṃ\* /parikramya vilokya ca\*\* kahaṃ ede kkhu sassāmiṇo gāḍhappahārahadassa ghaṇasaṃṇāhajāladubbhejjamuhehiṃ kaṅkavadaṇehiṃ hiaādo sallāiṃ uddharanti / tā ṇa kkhu ede jāṇanti / hodu / aṇṇado viciṇaissaṃ\* /agrato 'valokya kiṃcitparikramya\*\* ime kkhu abare pahūdadarā saṃgadā vīramaṇussā dīsanti / tā ettha gadua pucchissaṃ\* /upagamya\*\* haṃho jāṇaha tumhe kassiṃ uddese kuruṇāho vaṭṭai tti\* /dṛṣṭvā\*\* kahaṃ ede bi maṃ pekkhia ahiadaraṃ roanti /
 
 tā ṇa hu ede bi jāṇanti / hā adikaruṇaṃ kkhu ettha vaṭṭai / esā vīramādā samalaviṇihadaṃ puttaaṃ suṇia rattaṃsuaṇivasaṇāe samaggabhūsaṇāe vahūe saha aṇumaradi\* /saślāgham\*\* sāhu vīramāde sāhu / aṇṇassiṃ bi jammantare aṇihadaputtaā huvissasi / hodu / aṇṇado viciṇaissaṃ\* /anyato vilokya\*\* aaṃ abaro bahuppahāraṇihadakāo akidavvaṇappaḍīāro evva johasamūho imaṃ suṇṇāsaṇaṃ tulaṃgamaṃ ubālahia roidi / ṇūṇaṃ edāṇaṃ ettha evva sāmī vābādido / tā ṇa hu ede bi jāṇanti / hodu / aṇṇado gadua pucchissaṃ\* /sarvato vilokya\*\* kahaṃ savvo evva avatthāṇurūbaṃ visaṇaṃ aṇuhavanto bhāadheavimuhadāe pajjāulo jaṇo / tā kaṃ ettha pucchissaṃ /
 
@@ -1585,19 +1725,25 @@ yāvannirūpayāmi / kathamekādaśānāmakṣauhiṇīnāṃ nāyako bhūtvā m
 
 &duryodhanaḥ&: \*vilokya\*\* aye sundarakaḥ / sundaraka kaccitkuśalamaṅgarājasya /
 
-&sundarakaḥ&: {104}deva kusalaṃ sarīrametteṇa /
+&sundarakaḥ&:
+
+{104}deva kusalaṃ sarīrametteṇa /
 
 104: deva kuśalaṃ śarīramātreṇa /
 
 &duryodhanaḥ&: \*sasaṃbhramam\*\* sundaraka kiṃ kirīṭināsya nihatā dhaureyā hataḥ sārathirbhagno vā rathaḥ /
 
-&sundarakaḥ&: {105}deva ṇa bhaggo raho / se maṇoraho bi /
+&sundarakaḥ&:
+
+{105}deva ṇa bhaggo raho / se maṇoraho bi /
 
 105: deva na bhagno rathaḥ / asya manoratho 'pi /
 
 &duryodhanaḥ&: \*saroṣam\*\* kimavispaṣṭakathitairākulamapi paryākulayasi me hṛdayam / tadaśeṣato vispaṣṭaṃ kathyatām /
 
-&sundarakaḥ&: {106}jaṃ devo āṇabedi / ae devassa muuḍamaṇippahāveṇa abaṇīdā me raṇappahāraveaṇā\* /iti sāṭopaṃ parikramya\*\* suṇādu devo / atthi dāṇiṃ kumāladussāsaṇavaha\* /ityardhokte mukhamācchādya śaṅkāṃ nāṭayati\*\*
+&sundarakaḥ&:
+
+{106}jaṃ devo āṇabedi / ae devassa muuḍamaṇippahāveṇa abaṇīdā me raṇappahāraveaṇā\* /iti sāṭopaṃ parikramya\*\* suṇādu devo / atthi dāṇiṃ kumāladussāsaṇavaha\* /ityardhokte mukhamācchādya śaṅkāṃ nāṭayati\*\*
 
 106: yaddeva ājñāpayati / aye devasya mukuṭamaṇiprabhāveṇāpanītā me raṇaprahāravedanā / śṛṇotu devaḥ / astīdānīṃ kumāraduḥśāsanavadha /
 
@@ -1605,169 +1751,225 @@ yāvannirūpayāmi / kathamekādaśānāmakṣauhiṇīnāṃ nāyako bhūtvā m
 
 &duryodhanaḥ&: kathyatām / śrutamasmābhiḥ /
 
-&sundarakaḥ&: {107}saṇādu devo / ajja dāva kumāladussāsaṇavahāmarisideṇa sāmiṇā aṅgarāeṇa kuḍilabhiuḍībhaṅgabhīsaṇaṇiḍalabaṭṭeṇa aviṇṇādasaṃdhāṇamokkhasilīmuhasaṃghādavarisiṇā abhijutto so durāāro majjhamapaṇḍavo bhīmaseṇahadao /
+&sundarakaḥ&:
+
+{107}saṇādu devo / ajja dāva kumāladussāsaṇavahāmarisideṇa sāmiṇā aṅgarāeṇa kuḍilabhiuḍībhaṅgabhīsaṇaṇiḍalabaṭṭeṇa aviṇṇādasaṃdhāṇamokkhasilīmuhasaṃghādavarisiṇā abhijutto so durāāro majjhamapaṇḍavo bhīmaseṇahadao /
 
 107: śṛṇotu devaḥ / adya tāvatkumāraduḥśāsanavadhāmarṣitena svāmināṅgarājena kuṭilabhrukuṭībhaṅgabhīṣaṇaniṭalapaṭṭenāvijñātasaṃdhānamokṣaśilīmukhasaṃghātavarṣiṇābhiyuktaḥ sa durācāro madhyamapāṇḍavo bhīmasenahatakaḥ /
 
 &ubhau&: tatastataḥ /
 
-&sundarakaḥ&: {108}tado deva uhaabalamilantadippantakarituraapadādisamubbhūdadhūliṇiareṇa pallatthagaaghaḍāsaṃghādeṇa a vittharanteṇa andhaāreṇa andhīkidaṃ uhaabalaṃ / ṇa hu gagaṇatalaṃ lakkhīadi /
+&sundarakaḥ&:
+
+{108}tado deva uhaabalamilantadippantakarituraapadādisamubbhūdadhūliṇiareṇa pallatthagaaghaḍāsaṃghādeṇa a vittharanteṇa andhaāreṇa andhīkidaṃ uhaabalaṃ / ṇa hu gagaṇatalaṃ lakkhīadi /
 
 108: tato deva ubhayabalamiladdīpyamānakarituragapadātisamudbhūtadhūlinikareṇa paryastagajaghaṭāsaṃghātena ca vistīrṇamānenāndhakāreṇāndhīkṛtamubhayabalam / na khalu gaganatalaṃ lakṣyate /
 
 &ubhau&: tatastataḥ /
 
-&sundarakaḥ&: {109}tado deva dūrākaṭṭhiadhaṇugguṇācchoḍaṇaṭaṃkāreṇa gambhīrabhīsaṇeṇa jāṇīadi gajjidaṃ palaajalahareṇa tti /
+&sundarakaḥ&:
+
+{109}tado deva dūrākaṭṭhiadhaṇugguṇācchoḍaṇaṭaṃkāreṇa gambhīrabhīsaṇeṇa jāṇīadi gajjidaṃ palaajalahareṇa tti /
 
 109: tato deva dūrākṛṣṭadhanurguṇācchoṭanaṭaṃkāreṇa gambhīrabhīṣaṇena jñāyate garjitaṃ pralayajaladhareṇeti /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {110}tado deva doṇṇaṃ bi tāṇaṃ aṇṇoṇṇasiṃhaṇādagajjidapisuṇaṃ vivihaparimukkappaharaṇāhadakavaasaṃgalidajjalaṇavijjucchaḍābhāsuraṃ gambhīratthaṇiacāpajalaharaṃ ppasarantasaradhārāsahassavarisaṃ jādaṃ samaraduddiṇaṃ /
+&sundarakaḥ&:
+
+{110}tado deva doṇṇaṃ bi tāṇaṃ aṇṇoṇṇasiṃhaṇādagajjidapisuṇaṃ vivihaparimukkappaharaṇāhadakavaasaṃgalidajjalaṇavijjucchaḍābhāsuraṃ gambhīratthaṇiacāpajalaharaṃ ppasarantasaradhārāsahassavarisaṃ jādaṃ samaraduddiṇaṃ /
 
 110: tato deva dvayorapi tayoranyo 'nyasiṃhanādagarjitapiśunaṃ vividhaparimuktapraharaṇāhatakavacasaṃgalitajvalanavidyucchaṭābhāsuraṃ gambhīrastanitacāpajaladharaṃ prasaraccharadhārāsahasravarṣi jātaṃ samaradurdinam /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {111}tado a deva edassiṃ antare jeṭṭhassa bhāduṇo parābhavasaṅkiṇā dhaṇaṃjaeṇa vajjaṇigghādaṇigghosavisamarasidadhaaaggaṭṭhidamahāvāṇaro turaṃgamasaṃvāhaṇavāpidavāsudevasaṅkhacakkāsigadālañchidacaubbāhudaṇḍaduddaṃsaṇo āpūriapañcajaṇṇadeadattatārarasidappaḍiravabharidadasadisāmuhakuharo dhāvido taṃ uddesaṃ rahavaro /
+&sundarakaḥ&:
+
+{111}tado a deva edassiṃ antare jeṭṭhassa bhāduṇo parābhavasaṅkiṇā dhaṇaṃjaeṇa vajjaṇigghādaṇigghosavisamarasidadhaaaggaṭṭhidamahāvāṇaro turaṃgamasaṃvāhaṇavāpidavāsudevasaṅkhacakkāsigadālañchidacaubbāhudaṇḍaduddaṃsaṇo āpūriapañcajaṇṇadeadattatārarasidappaḍiravabharidadasadisāmuhakuharo dhāvido taṃ uddesaṃ rahavaro /
 
 111: tataśca deva etasminnantare jyeṣṭhasya bhrātuḥ parābhavaśaṅkinā dhanaṃjayena vajranirghātanirghoṣaviṣamarasitadhvajāgrasthitamahāvānarasturaṃgamasaṃvāhanavyāpṛtavāsudevaśaṅkhacakrāsigadālāñchitacaturbāhudaṇḍadurdarśana āpūritapāñcajanyadevadattatārarasitapratiravabharitadaśadiśāmukhakuharo dhāvitastamuddeśaṃ rathavaraḥ /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {112}tado bhīmaseṇadhanaṃjaehiṃ abhijuttaṃ pidaraṃ pekkhia sasaṃbhamaṃ vialiaṃ avadhūṇia raaṇasīsaaṃ ākaṇṇākaṭṭhidakaṭhiṇakodaṇḍajīo dāhiṇahatthukkhittasarapuṅkhavighaṭṭaṇatuvarāidasārahio taṃ desaṃ ubagado kumālavisaseṇo /
+&sundarakaḥ&:
+
+{112}tado bhīmaseṇadhanaṃjaehiṃ abhijuttaṃ pidaraṃ pekkhia sasaṃbhamaṃ vialiaṃ avadhūṇia raaṇasīsaaṃ ākaṇṇākaṭṭhidakaṭhiṇakodaṇḍajīo dāhiṇahatthukkhittasarapuṅkhavighaṭṭaṇatuvarāidasārahio taṃ desaṃ ubagado kumālavisaseṇo /
 
 112: tato bhīmasenadhanaṃjayābhyāmabhiyuktaṃ pitaraṃ prekṣya sasaṃbhramaṃ vigalitamavadhūya ratnaśīrṣakamākarṇākṛṣṭakaṭhinakodaṇḍajīvaḥ dakṣiṇahastotkṣiptaśarapuṅkhavighaṭṭanatvaritasārathistaṃ deśamupagataḥ kumāravṛṣasenaḥ /
 
 &duryodhanaḥ&: \*sāvaṣṭhambham\*\* tatastataḥ /
 
-&sundarakaḥ&: {113}tado a deva teṇa āacchanteṇa evva kumālavisaseṇeṇa vidalidāsiladāsāmalasiṇiddhapuṅkhehiṃ kaṭhiṇakaṅkabattehiṃ kisaṇavaṇṇehiṃ sāṇasilāṇisidasāmalasallabandhehiṃ kusumido via tarū muhuttaeṇa silīmuhehiṃ pacchādido dhaṇaṃjaassa rahavaro /
+&sundarakaḥ&:
+
+{113}tado a deva teṇa āacchanteṇa evva kumālavisaseṇeṇa vidalidāsiladāsāmalasiṇiddhapuṅkhehiṃ kaṭhiṇakaṅkabattehiṃ kisaṇavaṇṇehiṃ sāṇasilāṇisidasāmalasallabandhehiṃ kusumido via tarū muhuttaeṇa silīmuhehiṃ pacchādido dhaṇaṃjaassa rahavaro /
 
 113: tataśca deva tenāgacchataiva kumāravṛṣasenena vidalitāsilatāśyāmalasnigdhapuṅkhaiḥ kaṭhinakaṅkapatraiḥ kṛṣṇavarṇaiḥ śāṇaśilāniśitaśyāmalaśalyabandhaiḥ kusumita iva tarurmuhūrtena śilīmukhaiḥ pracchādito dhanaṃjayasya rathavaraḥ /
 
 &ubhau&: \*saharṣam\*\* tatastataḥ /
 
-&sundarakaḥ&: {114}tado deva tikkhavikkhittaṇisidabhallabāṇavarisiṇā dhaṇaṃjaeṇa īsi vihasia bhaṇidaṃ / are re visaseṇa piduṇo bi dāva de ṇa juttaṃ maha kubidassa abhimuhaṃ ṭhāduṃ / kiṃ uṇa bhavado bālassa / tā gaccha / abarehiṃ kumārehiṃ saha āodhehi tti / evvaṃ vāaṃ ṇisamia guraaṇāhikkhebeṇa uddībiakobobarattamuhamaṇḍalaviambhiabhiuḍībhaṅgabhīsaṇeṇa cābadhāriṇā kumālavisaseṇeṇa bi mammabhedaehiṃ parusavisamehiṃ sudivahakidappaṇaehiṃ ṇibbhacchido gaṇḍīvī bāṇehiṃ ṇa uṇa duṭṭhavaaṇehiṃ /
+&sundarakaḥ&:
+
+{114}tado deva tikkhavikkhittaṇisidabhallabāṇavarisiṇā dhaṇaṃjaeṇa īsi vihasia bhaṇidaṃ / are re visaseṇa piduṇo bi dāva de ṇa juttaṃ maha kubidassa abhimuhaṃ ṭhāduṃ / kiṃ uṇa bhavado bālassa / tā gaccha / abarehiṃ kumārehiṃ saha āodhehi tti / evvaṃ vāaṃ ṇisamia guraaṇāhikkhebeṇa uddībiakobobarattamuhamaṇḍalaviambhiabhiuḍībhaṅgabhīsaṇeṇa cābadhāriṇā kumālavisaseṇeṇa bi mammabhedaehiṃ parusavisamehiṃ sudivahakidappaṇaehiṃ ṇibbhacchido gaṇḍīvī bāṇehiṃ ṇa uṇa duṭṭhavaaṇehiṃ /
 
 114: tato deva tīkṣṇavikṣiptaniśitabhallabāṇavarṣiṇā dhanaṃjayeneṣadvihasya bhaṇitam / are re vṛṣasena piturapi tāvatte na yuktaṃ mama kupitasyābhimukhaṃ sthātum / kiṃ punarbhavato bālasya / tadgaccha / aparaiḥ kumāraiḥ sahāyudhyasveti / evaṃ vācaṃ niśamya gurujanādhikṣepeṇoddīpitakopoparaktamukhamaṇḍalavijṛmbhitabhrukuṭībhaṅgabhīṣaṇena cāpadhāriṇā kumāravṛṣasenenāpi marmabhedakaiḥ paruṣaviṣamaiḥ śrutipathakṛtapraṇayairnirbhartsito gāṇḍīvī bāṇairna punarduṣṭavacanaiḥ /
 
 &duryodhanaḥ&: sādhu vṛṣasena sādhu / sundaraka tatastataḥ /
 
-&sundarakaḥ&: {115}tado deva ṇisidasarābhighādaveaṇopajādamaṇṇuṇā kirīṭiṇā caṇḍagaṇḍīvajīāsaddaṇijjidavajjaṇigghādaghoseṇa bāṇaṇipadaṇapaḍisiddhadaṃsaṇappasareṇa patthudaṃ sikkhābalāṇurūbaṃ kiṃ bi accaliaṃ /
+&sundarakaḥ&:
+
+{115}tado deva ṇisidasarābhighādaveaṇopajādamaṇṇuṇā kirīṭiṇā caṇḍagaṇḍīvajīāsaddaṇijjidavajjaṇigghādaghoseṇa bāṇaṇipadaṇapaḍisiddhadaṃsaṇappasareṇa patthudaṃ sikkhābalāṇurūbaṃ kiṃ bi accaliaṃ /
 
 115: tato deva niśitaśarābhighātavedanopajātamanyunā kirīṭinā caṇḍagāṇḍīvajīvāśabdanirjitavajranirghātaghoṣeṇa bāṇanipatanapratiṣiddhadarśanaprasareṇa prastutaṃ śikṣābalānurūpaṃ kimapyāścaryam /
 
 &duryodhanaḥ&: \*sākūtam\*\* tatastataḥ /
 
-&sundarakaḥ&: {116}tado a deva taṃ tārisaṃ pekkhia sattuṇo samaravvābāracaurattaṇaṃ avibhāviatūṇīramuhadhaṇugguṇagamaṇāgamaṇasarasaṃdhāṇamokkhacaḍulakaraaleṇa kumālavisaseṇeṇa bi savisesaṃ patthudaṃ samalakamma /
+&sundarakaḥ&:
+
+{116}tado a deva taṃ tārisaṃ pekkhia sattuṇo samaravvābāracaurattaṇaṃ avibhāviatūṇīramuhadhaṇugguṇagamaṇāgamaṇasarasaṃdhāṇamokkhacaḍulakaraaleṇa kumālavisaseṇeṇa bi savisesaṃ patthudaṃ samalakamma /
 
 116: tataśca deva tattādṛśaṃ prekṣya śatroḥ samaravyāpāracaturatvamavibhāvitatūṇīramukhadhanurguṇagamanāgamanaśarasaṃdhānamokṣacaṭulakaratalena kumāravṛṣasenenāpi saviśeṣaṃ prastutaṃ samarakarma /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {117}tado deva etthantare vimukkasamaravvābāro muhuttavissamidaverāṇubandho doṇaṃ bi kururāapaṇḍavabalāṇaṃ sāhu kumālavisaseṇa sāhu tti kidakalaalo vīraloo avaloiduṃ pautto /
+&sundarakaḥ&:
+
+{117}tado deva etthantare vimukkasamaravvābāro muhuttavissamidaverāṇubandho doṇaṃ bi kururāapaṇḍavabalāṇaṃ sāhu kumālavisaseṇa sāhu tti kidakalaalo vīraloo avaloiduṃ pautto /
 
 117: tato deva atrāntare vimuktasamaravyāpāro muhūrtaviśramitavairānubandho dvayorapi kururājapāṇḍavabalayoḥ sādhu kumāravṛṣasena sādhviti kṛtakalakalo vīraloko 'valokayituṃ pravṛttaḥ /
 
 &duryodhanaḥ&: \*savismayam\*\* tatastataḥ /
 
-&sundarakaḥ&: {118}tado a deva avahīridasaaladhāṇukkacakkaparakkamasāliṇo sudassa tahāviheṇa samalakammālambheṇa harisarosakaruṇāsaṃkaḍe vaṭṭamāṇassa sāmiṇo aṅgarāassa ṇipaḍiā sarapaddhaī bhīmaseṇe bapphapajjāulā diṭṭhī kumālavisaseṇe /
+&sundarakaḥ&:
+
+{118}tado a deva avahīridasaaladhāṇukkacakkaparakkamasāliṇo sudassa tahāviheṇa samalakammālambheṇa harisarosakaruṇāsaṃkaḍe vaṭṭamāṇassa sāmiṇo aṅgarāassa ṇipaḍiā sarapaddhaī bhīmaseṇe bapphapajjāulā diṭṭhī kumālavisaseṇe /
 
 118: tataśca deva avadhīritasakaladhānuṣkacakraparākramaśālinaḥ sutasya tathāvidhena samarakarmārambheṇa harṣaroṣakaruṇāsaṃkaṭe vartamānasya svāmino 'ṅgarājasya nipatitā śarapaddhatirbhīmasene bāṣpaparyākulā dṛṣṭiḥ kumāravṛṣasene /
 
 &duryodhanaḥ&: \*sabhayam\*\* tatastataḥ /
 
-&sundarakaḥ&: {119}tado a deva uhaabalappauttasāhukārāmarisideṇa saravarisappajjalideṇa gaṇḍīviṇā turaesu sārahiṃ pi rahavare dhaṇuṃ pi jīāiṃ pi ṇalindalañchaṇe sidādabatte bi a vābārido samaṃ silīmuhāsāro /
+&sundarakaḥ&:
+
+{119}tado a deva uhaabalappauttasāhukārāmarisideṇa saravarisappajjalideṇa gaṇḍīviṇā turaesu sārahiṃ pi rahavare dhaṇuṃ pi jīāiṃ pi ṇalindalañchaṇe sidādabatte bi a vābārido samaṃ silīmuhāsāro /
 
 119: tataśca deva ubhayabalapravṛttasādhukārāmarṣitena śaravarṣaprajvalitena gāṇḍīvinā turageṣu sārathāvapi rathavare dhanuṣyapi jīvāyāmapi narendralāñchane sitātapatre 'pi ca vyāpāritaḥ samaṃ śilīmukhāsāraḥ /
 
 &duryodhanaḥ&: \*sabhayam\*\* tatastataḥ /
 
-&sundarakaḥ&: {120}tado deva viraho lūṇaguṇakodaṇḍo paribbhamaṇavvābāramettappaḍisiddhasarasaṃpādo maṇḍalehiṃ viariduṃ pautto kumālo /
+&sundarakaḥ&:
+
+{120}tado deva viraho lūṇaguṇakodaṇḍo paribbhamaṇavvābāramettappaḍisiddhasarasaṃpādo maṇḍalehiṃ viariduṃ pautto kumālo /
 
 120: tato deva viratho lūnaguṇakodaṇḍaḥ paribhramaṇavyāpāramātrapratiṣiddhaśarasaṃpāto maṇḍalairvicarituṃ pravṛttaḥ kamāraḥ /
 
 &duryodhanaḥ&: \*sāśaṅkam\*\* tatastataḥ /
 
-&sundarakaḥ&: {121}tado deva sudarahaviddhaṃsaṇāmarisuddībideṇa sāmiṇā aṅgarāeṇa agaṇiabhīmaseṇābhijoeṇa parimukko dhaṇaṃjaassa ubari silīmuhāsāro / kumālo bi parijaṇobaṇīdaṃ aṇṇaṃ rahaṃ āruhia puṇo bi pautto dhaṇaṃjaeṇa saha āodheduṃ /
+&sundarakaḥ&:
+
+{121}tado deva sudarahaviddhaṃsaṇāmarisuddībideṇa sāmiṇā aṅgarāeṇa agaṇiabhīmaseṇābhijoeṇa parimukko dhaṇaṃjaassa ubari silīmuhāsāro / kumālo bi parijaṇobaṇīdaṃ aṇṇaṃ rahaṃ āruhia puṇo bi pautto dhaṇaṃjaeṇa saha āodheduṃ /
 
 121: tato deva sutarathavidhvaṃsanāmarṣoddīpitena svāmināṅgarājenāgaṇitabhīmasenābhiyogena parimukto dhanaṃjayasyopari śilīmukhāsāraḥ / kumāro 'pi parijanopanītamanyaṃ rathamāruhya punarapi pravṛtto dhanaṃjayena sahāyoddhum /
 
 &ubhau&: sādhu vṛṣasena sādhu / tatastataḥ /
 
-&sundarakaḥ&: {122}tado deva bhaṇidaṃ a kumāleṇa re re tādāhikkhebamuhala majjhamapaṇḍava maha sarā tuha sarīraṃ ujjhia aṇṇassiṃ ṇa ṇibaḍanti / tti bhaṇia sarasahassehiṃ paṇḍavasarīraṃ pacchādia siṃhaṇādeṇa gajjiduṃ pautto /
+&sundarakaḥ&:
+
+{122}tado deva bhaṇidaṃ a kumāleṇa re re tādāhikkhebamuhala majjhamapaṇḍava maha sarā tuha sarīraṃ ujjhia aṇṇassiṃ ṇa ṇibaḍanti / tti bhaṇia sarasahassehiṃ paṇḍavasarīraṃ pacchādia siṃhaṇādeṇa gajjiduṃ pautto /
 
 122: tato deva bhaṇitaṃ ca kumāreṇa re re tātādhikṣepamukhara madhyamapāṇḍava mama śarāstava śarīramujjhitvānyasminna nipatanti / iti bhaṇitvā śarasahasraiḥ pāṇḍavaśarīraṃ pracchādya siṃhanādena garjituṃ pravṛttaḥ /
 
 &duryodhanaḥ&: \*savismayam\*\* aho bālasya parākramo mugdhasvabhāvo 'pi / tatastataḥ /
 
-&sundarakaḥ&: {123}tado a deva taṃ sarasaṃpādaṃ samavadhūṇia ṇisidasarābhighādajādamaṇṇuṇā kirīṭiṇā gahidā rahucchaṅgādo kaṇantakaṇaakiṅkiṇījālajhaṃkāravirāiṇī mehobarohavimukkaṇahatthalaṇimmalā ṇisidasāmalasiṇiddhamuhī viviharaaṇappahābhāsurabhīsaṇaramaṇīadaṃsaṇā sattī sobahāsaṃ vimukkā a kumālāhimuhī /
+&sundarakaḥ&:
+
+{123}tado a deva taṃ sarasaṃpādaṃ samavadhūṇia ṇisidasarābhighādajādamaṇṇuṇā kirīṭiṇā gahidā rahucchaṅgādo kaṇantakaṇaakiṅkiṇījālajhaṃkāravirāiṇī mehobarohavimukkaṇahatthalaṇimmalā ṇisidasāmalasiṇiddhamuhī viviharaaṇappahābhāsurabhīsaṇaramaṇīadaṃsaṇā sattī sobahāsaṃ vimukkā a kumālāhimuhī /
 
 123: tataśca deva taṃ śarasaṃpātaṃ samavadhūya niśitaśarābhighātajātamanyunā kirīṭinā gṛhītā rathotsaṅgātkvaṇatkanakakiṅkiṇījālajhaṃkāravirāviṇī meghoparodhavimuktanabhastalanirmalā niśitaśyāmalasnigdhamukhī vividharatnaprabhābhāsurabhīṣaṇaramaṇīyadarśanā śaktiḥ sopahāsaṃ vimuktā ca kumārābhimukhī /
 
 &duryodhanaḥ&: \*saviṣādam\*\* ahaha / tatastataḥ /
 
-&sundarakaḥ&: {124}tado a deva pajjalantiṃ sattiṃ pekkhia vialiaṃ aṅgarāassa hatthādo sasaraṃ dhaṇuṃ hiaādo vīrasulaho ucchāho ṇaaṇādo bāpphasalilaṃ vaaṇādo rasidaṃ / hasidaṃ a dhaṇaṃjaeṇa siṃhaṇādaṃ viṇādidaṃ viodaleṇa dukkalaṃ dukkalaṃ tti ākkandidaṃ kurubaleṇa /
+&sundarakaḥ&:
+
+{124}tado a deva pajjalantiṃ sattiṃ pekkhia vialiaṃ aṅgarāassa hatthādo sasaraṃ dhaṇuṃ hiaādo vīrasulaho ucchāho ṇaaṇādo bāpphasalilaṃ vaaṇādo rasidaṃ / hasidaṃ a dhaṇaṃjaeṇa siṃhaṇādaṃ viṇādidaṃ viodaleṇa dukkalaṃ dukkalaṃ tti ākkandidaṃ kurubaleṇa /
 
 124: tataśca deva prajvalantīṃ śaktiṃ prekṣya vigalitamaṅgarājasya hastātsaśaraṃ dhanurhṛdayādvīrasulabha utsāho nayanādbāṣpasalilaṃ vadanādrasitam / hasitaṃ ca dhanaṃjayena siṃhanādaṃ vināditaṃ vṛkodareṇa duṣkaraṃ duṣkaramityākranditaṃ kurubalena /
 
 &duryodhanaḥ&: \*saviṣādam\*\* tatastataḥ /
 
-&sundarakaḥ&: {125}tado deva kumālavisaseṇeṇa ākaṇṇākiṭṭhaṇisidakhurappehiṃ ciraṃ ṇijjhāia addhapahe evva bhāīrahī via bhaavadā visamaloaṇeṇa tidhā kidā sattī /
+&sundarakaḥ&:
+
+{125}tado deva kumālavisaseṇeṇa ākaṇṇākiṭṭhaṇisidakhurappehiṃ ciraṃ ṇijjhāia addhapahe evva bhāīrahī via bhaavadā visamaloaṇeṇa tidhā kidā sattī /
 
 125: tato deva kumāravṛṣasenenākarṇākṛṣṭaniśitakṣurapraiściraṃ nidhyāyārdhapatha eva bhāgīrathīva bhagavatā viṣamalocanena tridhā kṛtā śaktiḥ /
 
 &duryodhanaḥ&: sādhu vṛṣasena sādhu / tatastataḥ /
 
-&sundarakaḥ&: {126}tado a deva edassiṃ antare kidakalakalamuhareṇa vīraloasāhuvādeṇa antarido samaratūraravo / siddhacālaṇagaṇavimukkakusumappakareṇa pacchādidaṃ samalaṅgaṇaṃ /
+&sundarakaḥ&:
+
+{126}tado a deva edassiṃ antare kidakalakalamuhareṇa vīraloasāhuvādeṇa antarido samaratūraravo / siddhacālaṇagaṇavimukkakusumappakareṇa pacchādidaṃ samalaṅgaṇaṃ /
 
 126: tataśca deva etasminnantare kṛtakalakalamukhareṇa vīralokasādhuvādenāntaritaḥ samaratūryaravaḥ / siddhacāraṇagaṇavimuktakusumaprakareṇa pracchāditaṃ samarāṅgaṇam /
 
 &duryodhanaḥ&: aho bālasya parākramaḥ / tatastataḥ /
 
-&sundarakaḥ&: {127}tado a deva bhaṇiaṃ sāmiṇā aṅgarāeṇa / bho viodala asamatto tuha maha bi samalavvābāro / tā aṇumaṇṇa maṃ muhuttaaṃ / pekkhāma dāva vacchassa tuha bhāduṇo a dhaṇuvvedasikkhāṇiuṇattaṇaṃ / tuha bi edaṃ pekkhaṇīaṃ tti /
+&sundarakaḥ&:
+
+{127}tado a deva bhaṇiaṃ sāmiṇā aṅgarāeṇa / bho viodala asamatto tuha maha bi samalavvābāro / tā aṇumaṇṇa maṃ muhuttaaṃ / pekkhāma dāva vacchassa tuha bhāduṇo a dhaṇuvvedasikkhāṇiuṇattaṇaṃ / tuha bi edaṃ pekkhaṇīaṃ tti /
 
 127: tataśca deva bhaṇitaṃ svāmināṅgarājena / bho vṛkodara asamāptastava mamāpi samaravyāpāraḥ / tadanumanyasva māṃ muhūrtam / prekṣāvahe tāvadvatsasya tava bhrātuśca dhanurvedaśikṣānipuṇatvam / tavāpyetatprekṣaṇīyamiti /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {128}tado deva viradā raṇavvābāraṇibbandhādo muhuttaaṃ pasamidaverā duve bi pekkhaā jādā bhīmaseṇaṅgarāā /
+&sundarakaḥ&:
+
+{128}tado deva viradā raṇavvābāraṇibbandhādo muhuttaaṃ pasamidaverā duve bi pekkhaā jādā bhīmaseṇaṅgarāā /
 
 128: tato deva viratau raṇavyāpāranirbandhānmuhūrtaṃ praśamitavairau dvāvapi prekṣakau jātau bhīmasenāṅgarājau /
 
 &duryodhanaḥ&: \*sābhiprāyam\*\* tatastataḥ /
 
-&sundarakaḥ&: {129}tado a deva edassiṃ antare sattikhaṇḍaṇāmarisideṇa gaṇḍīviṇā bhaṇiaṃ / are re dujjohaṇappamuhā\* /ityardhokte lajjāṃ nāṭayati\*\*
+&sundarakaḥ&:
+
+{129}tado a deva edassiṃ antare sattikhaṇḍaṇāmarisideṇa gaṇḍīviṇā bhaṇiaṃ / are re dujjohaṇappamuhā\* /ityardhokte lajjāṃ nāṭayati\*\*
 
 129: tataśca deva etasminnantare śaktikhaṇḍanāmarṣitena gāṇḍīvinā bhaṇitam / are re duryodhanapramukhāḥ /
 
 &duryodhanaḥ&: sundaraka kathyatām / paravacanametat /
 
-&sundarakaḥ&: {130}suṇādu devo / are dujjohaṇappamuhā kurubalaseṇāpahuṇaā are aviṇaaṇokaṇṇadhāra kaṇṇa tumhehiṃ maha parokkhaṃ bahuhiṃ mahorahehiṃ parivāria eāī maha puttao ahimaṇṇū vābādido / ahaṃ uṇa tumhāṇaṃ pekkhantāṇaṃ evva edaṃ kumālavisaseṇaṃ sumaridavvasesaṃ karomi / tti bhaṇia sagavvaṃ āpphālidaṃ ṇeṇa vajjaṇigghādaṇigghosabhīsaṇajīāravaṃ gaṇḍīvaṃ / sāmiṇā bi sajjīkidaṃ kālapuṭṭhaṃ /
+&sundarakaḥ&:
+
+{130}suṇādu devo / are dujjohaṇappamuhā kurubalaseṇāpahuṇaā are aviṇaaṇokaṇṇadhāra kaṇṇa tumhehiṃ maha parokkhaṃ bahuhiṃ mahorahehiṃ parivāria eāī maha puttao ahimaṇṇū vābādido / ahaṃ uṇa tumhāṇaṃ pekkhantāṇaṃ evva edaṃ kumālavisaseṇaṃ sumaridavvasesaṃ karomi / tti bhaṇia sagavvaṃ āpphālidaṃ ṇeṇa vajjaṇigghādaṇigghosabhīsaṇajīāravaṃ gaṇḍīvaṃ / sāmiṇā bi sajjīkidaṃ kālapuṭṭhaṃ /
 
 130: śṛṇotu devaḥ / are duryodhanapramukhāḥ kurubalasenāprabhavaḥ are avinayanaukarṇadhāra karṇa yuṣmābhirmama parokṣaṃ bahubhirmahārathaiḥ parivṛtyaikākī mama putrako 'bhimanyurvyāpāditaḥ / ahaṃ punaryuṣmākaṃ prekṣamāṇānāmevaitaṃ kumāravṛṣasenaṃ smartavyaśeṣaṃ karomi / iti bhaṇitvā sagarvamāsphālitamanena vajranirghātanirghoṣabhīṣaṇajīvāravaṃ gāṇḍīvam / svāmināpi sajjīkṛtaṃ kālapṛṣṭham /
 
 &duryodhanaḥ&: \*sāvahittham\*\* tatastataḥ /
 
-&sundarakaḥ&: {131}tado a deva paḍisiddhabhīmaseṇasamalakammālambheṇa gaṇḍīviṇā viraidā aṅgarāavisaseṇarahakūlaṃkasāo duve bāṇaṇaīo / tehiṃ bi duvehiṃ aṇṇoṇṇasiṇehadaṃsidasikkhāvisesehiṃ ahijutto so durāāro majjhamapaṇḍao /
+&sundarakaḥ&:
+
+{131}tado a deva paḍisiddhabhīmaseṇasamalakammālambheṇa gaṇḍīviṇā viraidā aṅgarāavisaseṇarahakūlaṃkasāo duve bāṇaṇaīo / tehiṃ bi duvehiṃ aṇṇoṇṇasiṇehadaṃsidasikkhāvisesehiṃ ahijutto so durāāro majjhamapaṇḍao /
 
 131: tataśca deva pratiṣiddhabhīmasenasamarakarmārambheṇa gāṇḍīvinā viracite aṅgarājavṛṣasenarathakūlaṃkaṣe dve bāṇanadyau / tābhyāmapi dvābhyāmanyo 'nyasnehadarśitaśikṣāviśeṣābhyāmabhiyuktaḥ sa durācāro madhyamapāṇḍavaḥ /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {132}tado a deva gaṇḍīviṇā tārarasidajīāṇigghosamettaviṇṇādabāṇavariseṇa taha āaridaṃ pattihiṃ jaha ṇa ṇahatthalaṃ ṇa sāmī ṇa raho ṇa dharaṇī ṇa kumālo ṇa keduvaṃso ṇa balāiṃ ṇa sārahī ṇa tulaṃgamā ṇa disāo ṇa vīraloo a lakkhīadi /
+&sundarakaḥ&:
+
+{132}tado a deva gaṇḍīviṇā tārarasidajīāṇigghosamettaviṇṇādabāṇavariseṇa taha āaridaṃ pattihiṃ jaha ṇa ṇahatthalaṃ ṇa sāmī ṇa raho ṇa dharaṇī ṇa kumālo ṇa keduvaṃso ṇa balāiṃ ṇa sārahī ṇa tulaṃgamā ṇa disāo ṇa vīraloo a lakkhīadi /
 
 132: tataśca deva gāṇḍīvinā tārarasitajīvānirghoṣamātravijñātabāṇavarṣeṇa tathācaritaṃ patribhiryathā na nabhastalaṃ na svāmī na ratho na dharaṇī na kumāro na ketuvaṃśo na balāni na sārathirna turaṃgamā na diśo na vīralokaśca lakṣyate /
 
 &duryodhanaḥ&: \*savismayam\*\* tatastataḥ /
 
-&sundarakaḥ&: {133}tado a deva adikkante saravarise khaṇamettaṃ evva saharisasiṃhaṇāde paṇḍavaseṇṇe savisādamukkakkande koravabale samutthido mahanto kalaalo hā hado kumālavisaseṇo tti /
+&sundarakaḥ&:
+
+{133}tado a deva adikkante saravarise khaṇamettaṃ evva saharisasiṃhaṇāde paṇḍavaseṇṇe savisādamukkakkande koravabale samutthido mahanto kalaalo hā hado kumālavisaseṇo tti /
 
 133: tataśca deva atikrānte śaravarṣe kṣaṇamātrameva saharṣasiṃhanāde pāṇḍavasainye saviṣādamuktākrande kauravabale samutthito mahānkalakalo hā hataḥ kumāravṛṣasena iti /
 
 &duryodhanaḥ&: \*sabāṣparodham\*\* tatastataḥ /
 
-&sundarakaḥ&: {134}tado deva pekkhāmi kumālaṃ hadasārahitulaṃgaṃ lūṇādabattacābacāmarakeduvaṃsaṃ saggabbhaṭṭhaṃ via sulakumālaṃ ekkeṇa evva hiaamammabhediṇā silīmuheṇa bhiṇṇadehaṃ rahamajjhe pallatthaṃ /
+&sundarakaḥ&:
+
+{134}tado deva pekkhāmi kumālaṃ hadasārahitulaṃgaṃ lūṇādabattacābacāmarakeduvaṃsaṃ saggabbhaṭṭhaṃ via sulakumālaṃ ekkeṇa evva hiaamammabhediṇā silīmuheṇa bhiṇṇadehaṃ rahamajjhe pallatthaṃ /
 
 134: tato deva prekṣe kumāraṃ hatasārathituraṃgaṃ lūnātapatracāpacāmaraketuvaṃśaṃ svargabhraṣṭamiva surakumāramekenaiva hṛdayamarmabhedinā śilīmukhena bhinnadehaṃ rathamadhye paryastam /
 
@@ -1789,19 +1991,25 @@ hṛdayaṃ dahyate 'tyarthaṃ kuto duḥkhaṃ kuto vyathā // 4.11 //
 
 &duryodhanaḥ&: \*labdhasaṃjñaḥ\*\* bhadra sundaraka tato vayasyena kiṃ pratipannamaṅgarājena /
 
-&sundarakaḥ&: {135}tado a deva tahāvidhassa puttassa daṃsaṇeṇa saṃgalidaṃ assujalaṃ ujjhia aṇabekkhidaparappaharaṇābhioeṇa sāmiṇā aṅgarāeṇa abhijutto dhaṇaṃjao / taṃ a sudavahāmarisuddībidaparakkamaṃ vimukkajīvidāsaṃ taha parakkamantaṃ pekkhia bhīmaṇaulasahadevapañcālappamuhehiṃ antarido dhaṇaṃjaassa rahavaro /
+&sundarakaḥ&:
+
+{135}tado a deva tahāvidhassa puttassa daṃsaṇeṇa saṃgalidaṃ assujalaṃ ujjhia aṇabekkhidaparappaharaṇābhioeṇa sāmiṇā aṅgarāeṇa abhijutto dhaṇaṃjao / taṃ a sudavahāmarisuddībidaparakkamaṃ vimukkajīvidāsaṃ taha parakkamantaṃ pekkhia bhīmaṇaulasahadevapañcālappamuhehiṃ antarido dhaṇaṃjaassa rahavaro /
 
 135: tataśca deva tathāvidhasya putrasya darśanena saṃgalitamaśrujalamujjhitvānavekṣitaparapraharaṇābhiyogena svāmināṅgarājenābhiyukto dhanaṃjayaḥ / taṃ ca sutavadhāmarṣoddīpitaparākramaṃ vimuktajīvitāśaṃ tathā parākramantaṃ prekṣya bhīmanakulasahadevapāñcālapramukhairantarito dhanaṃjayasya rathavaraḥ /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {136}tado deva sallena bhaṇidaṃ / aṅgarāa kkhalidatulaṃgamo mathidacakkaṇemikūbaro de raho / tā ṇa juttaṃ bhīmajjuṇehiṃ saha ājujjiduṃ / tti bhaṇia ṇivattido raho odārido sāmī sandaṇādo bahuppaāraṃ a samassāsido /
+&sundarakaḥ&:
+
+{136}tado deva sallena bhaṇidaṃ / aṅgarāa kkhalidatulaṃgamo mathidacakkaṇemikūbaro de raho / tā ṇa juttaṃ bhīmajjuṇehiṃ saha ājujjiduṃ / tti bhaṇia ṇivattido raho odārido sāmī sandaṇādo bahuppaāraṃ a samassāsido /
 
 136: tato deva śalyena bhaṇitam / aṅgarāja skhalitaturaṃgamo mathitacakranemikūbaraste rathaḥ / tanna yuktaṃ bhīmārjunābhyāṃ sahāyoddhum / iti bhaṇitvā nirvartito ratho 'vatāritaḥ svāmī syandanādbahuprakāraṃ ca samāśvāsitaḥ /
 
 &duryodhanaḥ&: tatastataḥ /
 
-&sundarakaḥ&: {137}tado a sāmiṇā suiraṃ vilabia pariaṇobaṇīdaṃ aṇṇaṃ rahaṃ pekkhia dīhaṃ ṇissasia mai diṭṭhī viṇikkhittā / sundaraa ehi tti bhaṇidaṃ a / tado ahaṃ ubagado sāmisamībaṃ / tado abaṇīa sīsaṭṭhāṇādo paṭṭiaṃ sarīrasaṃgalidehiṃ soṇiabindūhiṃ littamuhaṃ bāṇaṃ kadua avalihia pesido devassa saṃdeso\* /iti paṭṭakāmarpayati\*\*
+&sundarakaḥ&:
+
+{137}tado a sāmiṇā suiraṃ vilabia pariaṇobaṇīdaṃ aṇṇaṃ rahaṃ pekkhia dīhaṃ ṇissasia mai diṭṭhī viṇikkhittā / sundaraa ehi tti bhaṇidaṃ a / tado ahaṃ ubagado sāmisamībaṃ / tado abaṇīa sīsaṭṭhāṇādo paṭṭiaṃ sarīrasaṃgalidehiṃ soṇiabindūhiṃ littamuhaṃ bāṇaṃ kadua avalihia pesido devassa saṃdeso\* /iti paṭṭakāmarpayati\*\*
 
 137: tataśca svāminā suciraṃ vilapya parijanopanītamanyaṃ rathaṃ prekṣya dīrghaṃ niḥśvasya mayi dṛṣṭirvinikṣiptā / sundaraka ehīti bhaṇitaṃ ca / tato 'hamupagataḥ svāmisamīpam / tato 'panīya śīrṣasthānātpaṭṭikāṃ śarīrasaṃgalitaiḥ śoṇitabindubhirliptamukhaṃ bāṇaṃ kṛtvābhilikhya preṣito devasya saṃdeśaḥ /
 
@@ -1812,7 +2020,9 @@ tvatsaṃbhāvita ityahaṃ na ca hato duḥśāsanārirmayā ē̃ tvaṃ duḥk
 
 vayasya karṇa kimidaṃ bhrātṛśatavadhaduḥkhitaṃ māmapareṇa vākśalyena ghaṭṭayasi / bhadra sundaraka athedānīṃ kimārambho 'ṅgarājaḥ /
 
-&sundarakaḥ&: {138}deva abaṇīdasarīrāvaraṇo attavahakidaṇiccao puṇo bi pattheṇa saha samalaṃ maggedi /
+&sundarakaḥ&:
+
+{138}deva abaṇīdasarīrāvaraṇo attavahakidaṇiccao puṇo bi pattheṇa saha samalaṃ maggedi /
 
 138: deva apanītaśarīrāvaraṇa ātmavadhakṛtaniścayaḥ punarapi pārthena saha samaraṃ mārgayate /
 
@@ -1826,7 +2036,9 @@ atha ca śokaṃ prati mayā na kiṃcitsaṃdeṣṭavyam /
 vṛṣaseno na te putro na me duḥśāsano 'nujaḥ /  
 tvāṃ bodhayāmi kimahaṃ tvaṃ māṃ saṃsthāpayiṣyasi // 4.14 //
 
-&sundarakaḥ&: {139}jaṃ devo āṇabedi\* /iti niṣkrāntaḥ\*\*
+&sundarakaḥ&:
+
+{139}jaṃ devo āṇabedi\* /iti niṣkrāntaḥ\*\*
 
 139: yaddeva ājñāpayati /
 
@@ -1859,7 +2071,9 @@ tathāpyavaśyaṃ vandanīyau gurū /
 
 &dhṛtarāṣṭraḥ&: vatsa saṃjaya kathaya kathaya kasminnuddeśe kurukulakānanaikapravālo vatso me duryodhanastiṣṭhati / kaccijjīvati vā na vā /
 
-&gāndhārī&: {140}jāda jai saccaṃ jīvadi me vaccho tā kadhehi kassiṃ dese vaṭṭadi /
+&gāndhārī&:
+
+{140}jāda jai saccaṃ jīvadi me vaccho tā kadhehi kassiṃ dese vaṭṭadi /
 
 140: jāta yadi satyaṃ jīvati me vatsastatkathaya kasmindeśe vartate /
 
@@ -1886,13 +2100,17 @@ dūrānnirjitasāntvitānnarapatīnālokayaṁllīlayā ē̃ sahyā putraka veda
 
 \*dhṛtarāṣṭro gāndhārī ca sparśenopetyāliṅgataḥ\*\*
 
-&gāndhārī&: {142}vaccha adigāḍhappahāraveaṇāpajjāulassa amhesu saṃṇihidesu bi ṇa pasaradi de vāṇī /
+&gāndhārī&:
+
+{142}vaccha adigāḍhappahāraveaṇāpajjāulassa amhesu saṃṇihidesu bi ṇa pasaradi de vāṇī /
 
 142: vatsa atigāḍhaprahāravedanāparyākulasyāsmāsu saṃnihiteṣvapi na prasarati te vāṇī /
 
 &dhṛtarāṣṭraḥ&: vatsa duryodhana kimakṛtapūrvaḥ saṃprati mayyapyayamavyāhāraḥ /
 
-&gāndhārī&: {143}vaccha jai tumaṃ bi amhe ṇālabasi tā kiṃ saṃpadaṃ vaccho dussāsaṇo ālabadu dummarisaṇo vā adha aṇṇo vā\* /iti roditi\*\*
+&gāndhārī&:
+
+{143}vaccha jai tumaṃ bi amhe ṇālabasi tā kiṃ saṃpadaṃ vaccho dussāsaṇo ālabadu dummarisaṇo vā adha aṇṇo vā\* /iti roditi\*\*
 
 143: vatsa yadi tvamapyasmānnālapasi tatkiṃ sāṃprataṃ vatso duḥśāsana ālapatu durmarṣaṇo vāthānyo vā /
 
@@ -1901,7 +2119,9 @@ dūrānnirjitasāntvitānnarapatīnālokayaṁllīlayā ē̃ sahyā putraka veda
 pāpo 'hamapratikṛtānujanāśadarśī $ tātasya bāṣpapayasāṃ tava cāmba hetuḥ &  
 durjātamatra vimale bharatānvavāye ē̃ kiṃ māṃ sutakṣayakaraṃ suta ityavaiṣi // 5.2 //
 
-&gāndhārī&: {144}jāda alaṃ paridevideṇa / tumaṃ bi dāva ekko imassa andhajualassa maggobadesao / tā ciraṃ jīva / kiṃ me rajjeṇa jaeṇa vā /
+&gāndhārī&:
+
+{144}jāda alaṃ paridevideṇa / tumaṃ bi dāva ekko imassa andhajualassa maggobadesao / tā ciraṃ jīva / kiṃ me rajjeṇa jaeṇa vā /
 
 144: jāta alaṃ paridevitena / tvamapi tāvadeko 'syāndhayugalasya mārgopadeśakaḥ / tacciraṃ jīva / kiṃ me rājyena jayena vā /
 
@@ -1923,7 +2143,9 @@ nūnaṃ viceṣṭitamidaṃ sutaśokasya /
 kuntyā saha yuvāmadya mayā nihataputrayā /  
 virājamānau śoke 'pi tanayānanuśocatam // 5.4 //
 
-&gāndhārī&: {145}jāda edaṃ evva saṃpadaṃ pabhūdaṃ jaṃ tumaṃ bi dāva ekko jīvasi / tā jāda akālo de samarassa / pasīda / eso de sīsañjalī / ṇivattīadu samaravvābārādo / apacchimaṃ karehi me vaaṇaṃ /
+&gāndhārī&:
+
+{145}jāda edaṃ evva saṃpadaṃ pabhūdaṃ jaṃ tumaṃ bi dāva ekko jīvasi / tā jāda akālo de samarassa / pasīda / eso de sīsañjalī / ṇivattīadu samaravvābārādo / apacchimaṃ karehi me vaaṇaṃ /
 
 145: jāta etadeva sāṃprataṃ prabhūtaṃ yattvamapi tāvadeko jīvasi / tajjāta akālaste samarasya / prasīda / eṣa te śīrṣāñjaliḥ / nivartyatāṃ samaravyāpārāt / apaścimaṃ kuru me vacanam /
 
@@ -1934,7 +2156,9 @@ vatsānāṃ nidhanena me tvayi ripuḥ śeṣapratijño 'dhunā ē̃ mānaṃ v
 
 &duryodhanaḥ&: samarātpratinivṛtya kiṃ mayā kartavyam /
 
-&gāndhārī&: {146}jāda jaṃ pidā de viuro vā bhaṇādi /
+&gāndhārī&:
+
+{146}jāda jaṃ pidā de viuro vā bhaṇādi /
 
 146: jāta yatpitā te viduro vā bhaṇati /
 
@@ -1965,7 +2189,9 @@ duḥśāsane hate 'hīnāḥ sānujāḥ pāṇḍavāḥ katham // 5.6 //
 
 &saṃjayaḥ&: evamidam /
 
-&gāndhārī&: {147}jāda upapattijuttaṃ paḍibajjassa piduṇo vaaṇaṃ /
+&gāndhārī&:
+
+{147}jāda upapattijuttaṃ paḍibajjassa piduṇo vaaṇaṃ /
 
 147: jāta upapattiyuktaṃ pratipadyasva piturvacanam /
 
@@ -1974,7 +2200,9 @@ duḥśāsane hate 'hīnāḥ sānujāḥ pāṇḍavāḥ katham // 5.6 //
 ekenāpi vinānujena maraṇaṃ pārthaḥ pratijñātavā- $ nbhrātḥṇāṃ nihate śate 'bhilaṣate duryodhano jīvitum &  
 taṃ duḥśāsanaśoṇitāśanamariṃ bhinnaṃ gadākoṭibhi- ē̃ rbhīmaṃ dikṣu na vikṣipāmi kṛpaṇaḥ saṃdhiṃ vidadhyāmaham // 5.7 //
 
-&gāndhārī&: {148}hā jāda dussāsaṇa hā madaṅkadullalita hā juarāa assudapuvvā kkhu kassa bi loe īdisī vipattī / hā vīrasadappasaviṇi hadagandhāri dukkhasadaṃ pasūdāsi ṇa uṇa sudasadaṃ /
+&gāndhārī&:
+
+{148}hā jāda dussāsaṇa hā madaṅkadullalita hā juarāa assudapuvvā kkhu kassa bi loe īdisī vipattī / hā vīrasadappasaviṇi hadagandhāri dukkhasadaṃ pasūdāsi ṇa uṇa sudasadaṃ /
 
 148: hā jāta duḥśāsana hā madaṅkadurlalita hā yuvarāja aśrutapūrvā khalu kasyāpi loka īdṛśī vipattiḥ / hā vīraśataprasavini hatagāndhāri duḥkhaśataṃ prasūtāsi na punaḥ sutaśatam /
 
@@ -2003,7 +2231,9 @@ viparyaye tvasyādhipaterullaṅghitaḥ kṣātradharmaḥ syāt /
 
 &duryodhanaḥ&: tāta prasīda / parāṅmukhaṃ khalu daivamasmākam / yāvadaparamapi kiṃcidatyāhitaṃ na śrāvayati tāvadevājñāpaya māṃ saṃgrāmāvataraṇāya /
 
-&gāndhārī&: {150}jāda muhuttaaṃ dāva maṃ mandabhāiṇiṃ samassāsehi /
+&gāndhārī&:
+
+{150}jāda muhuttaaṃ dāva maṃ mandabhāiṇiṃ samassāsehi /
 
 150: jāta muhūrtaṃ tāvanmāṃ mandabhāgyāṃ samāśvāsaya /
 
@@ -2013,7 +2243,9 @@ viparyaye tvasyādhipaterullaṅghitaḥ kṣātradharmaḥ syāt /
 
 5.9 pratyakṣaṃ hatabāndhavā mama pare hantuṃ na yogyā rahaḥ $ kiṃ vā tena kṛtena tairiva kṛtaṃ yanna prakāśaṃ raṇe &
 
-&gāndhārī&: {151}jāda eāī tumaṃ / ko de sahāattaṇaṃ karissadi /
+&gāndhārī&:
+
+{151}jāda eāī tumaṃ / ko de sahāattaṇaṃ karissadi /
 
 151: jāta ekākī tvam / kaste sāhāyyaṃ kariṣyati /
 
@@ -2042,7 +2274,9 @@ vārtāmaṅgapatervilocanajalairāvedayanpṛcchatāṃ ē̃ śūnyenaiva rathe
 
 &duryodhanaḥ&: hā vayasya karṇa\* /iti mohamupagataḥ\*\*
 
-&gāndhārī&: {152}jāda samassasa samassasa /
+&gāndhārī&:
+
+{152}jāda samassasa samassasa /
 
 152: jāta samāśvasihi samāśvasihi /
 
@@ -2079,7 +2313,9 @@ api ca
 śocāmi śocyamapi śatruhataṃ na vatsaṃ $ duḥśāsanaṃ tamadhunā na ca bandhuvargam &  
 yenātiduḥśravamasādhu kṛtaṃ tu karṇe ē̃ kartāsmi tasya nidhanaṃ samare kulasya // 5.16 //
 
-&gāndhārī&: {153}jāda siḍhilehi dāva khaṇamettaṃ bapphamokkhaṃ /
+&gāndhārī&:
+
+{153}jāda siḍhilehi dāva khaṇamettaṃ bapphamokkhaṃ /
 
 153: jāta śithilaya tāvatkṣaṇamātraṃ bāṣpamokṣam /
 
@@ -2112,7 +2348,9 @@ samānāyāṃ vipattau me varaṃ saṃśayito raṇaḥ // 5.20 //
 bhavati tanaya satyaṃ saṃśayaḥ sāhaseṣu $ dravati hṛdayametadbhīmamutprekṣya bhīmam &  
 anikṛtinipuṇaṃ te ceṣṭitaṃ mānaśauṇḍa ē̃ cchalabahulamarīṇāṃ saṃgaraṃ hā hato 'smi // 5.21 //
 
-&gāndhārī&: {154}jāda teṇa evva sudasadakadanteṇa viodaleṇa samaṃ samalaṃ maggesi /
+&gāndhārī&:
+
+{154}jāda teṇa evva sudasadakadanteṇa viodaleṇa samaṃ samalaṃ maggesi /
 
 154: jāta tenaiva sutaśatakṛtāntena vṛkodareṇa samaṃ samaraṃ mārgayase /
 
@@ -2129,7 +2367,9 @@ sūta alamidānīṃ kālātipātena / sajjaṃ me rathamupāhara / bhayaṃ cet
 
 &duryodhanaḥ&: nanvabhiṣikta eva /
 
-&gāndhārī&: {155}jāda kadaro uṇa so jahiṃ edaṃ hadāsaṃ olambissaṃ /
+&gāndhārī&:
+
+{155}jāda kadaro uṇa so jahiṃ edaṃ hadāsaṃ olambissaṃ /
 
 155: jāta kataraḥ punaḥ sa yatremāṃ hatāśāmavalambiṣye /
 
@@ -2168,7 +2408,9 @@ sa karṇāriḥ sa ca krūro vṛkakarmā vṛkodaraḥ // 5.25 //
 
 &duryodhanaḥ&: nanu saṃnihitaiveyaṃ gadā /
 
-&gāndhārī&: {157}hā hadamhi mandabhāiṇī /
+&gāndhārī&:
+
+{157}hā hadamhi mandabhāiṇī /
 
 157: hā hatāsmi mandabhāginī /
 
@@ -2270,7 +2512,9 @@ sparśaṃ smṛtvottamāṅge pituranavajitanyastaheterupetaḥ ē̃ kalpāgni�
 
 &dhṛtarāṣṭraḥ&: \*ākarṇya saharṣam\*\* vatsa duryodhana droṇavadhaparibhavoddīpitakrodhapāvakaḥ piturapi samadhikabalaḥ śikṣāvānamaropamaścāyamaśvatthāmā prāptaḥ / tatpratyupagamanena tāvadayaṃ saṃbhāvyatāṃ vīraḥ /
 
-&gāndhārī&: {158}jāda paccuggaccha edaṃ mahābhāaṃ /
+&gāndhārī&:
+
+{158}jāda paccuggaccha edaṃ mahābhāaṃ /
 
 158: jāta pratyudgacchainaṃ mahābhāgam /
 
@@ -2395,7 +2639,9 @@ badhyate keśapāśaste sa cāsyākarṣaṇakṣamaḥ // 6.6 //
 
 pāñcālaka kathaya kathaya kathamupalabdhaḥ sa durātmā kasminnuddeśe kiṃ vādhunā pravṛttamiti /
 
-&draupadī&: {161}bhadda kahehi kahehi /
+&draupadī&:
+
+{161}bhadda kahehi kahehi /
 
 161: bhadra kathaya kathaya /
 
@@ -2403,7 +2649,9 @@ pāñcālaka kathaya kathaya kathamupalabdhaḥ sa durātmā kasminnuddeśe ki�
 
 &yudhiṣṭhiraḥ&: tatastataḥ /
 
-&draupadī&: {162}ayi parado kahehi /
+&draupadī&:
+
+{162}ayi parado kahehi /
 
 162: ayi parataḥ kathaya /
 
@@ -2419,7 +2667,9 @@ api ca bho mānandha
 pāñcālyā manyuvahniḥ sphuṭamupaśamitaprāya eva prasahya $ vyāsaktaiḥ keśapāśairhatapatiṣu mayā kauravāntaḥpureṣu &  
 bhrāturduḥśāsanasya sravadasṛgurasaḥ pīyamānaṃ nirīkṣya ē̃ krodhātkiṃ bhīmasene vihitamasamaye yattvayāsto 'bhimānaḥ // 6.8 //
 
-&draupadī&: {163}ṇāha abaṇīdo me maṇṇū jai puṇo bi sulahaṃ daṃsaṇaṃ bhavissadi /
+&draupadī&:
+
+{163}ṇāha abaṇīdo me maṇṇū jai puṇo bi sulahaṃ daṃsaṇaṃ bhavissadi /
 
 163: nātha apanīto me manyuryadi punarapi sulabhaṃ darśanaṃ bhaviṣyati /
 
@@ -2436,7 +2686,9 @@ tyaktvotthitaḥ sarabhasaṃ sarasaḥ sa mūla- $ mudbhūtakopadahanograviṣa
 
 &yudhiṣṭhiraḥ&: sādhu sukṣatriya sādhu /
 
-&draupadī&: {164}paḍibaṇṇo samaro ṇa vā /
+&draupadī&:
+
+{164}paḍibaṇṇo samaro ṇa vā /
 
 164: pratipannaḥ samaro na vā /
 
@@ -2479,7 +2731,9 @@ rāme śātakuṭhārabhāsurakare kṣatradrumocchedini ē̃ krodhāndhe ca v�
 
 &kañcukī&: yadājñāpayati devaḥ\* /iti pāñcālakena saha niṣkrāntaḥ\*\*
 
-&draupadī&: {166}mahārāa kiṃṇimittaṃ uṇa ṇāhabhīmaseṇeṇa so durāāro bhaṇido / pañcāṇaṃ bi amhāṇaṃ majjhe jeṇa de roadi teṇa saha de saṃgāmo hodu tti / jai maddīsudāṇaṃ ekadareṇa saha saṃgāmo teṇa patthido bhave tado accāhidaṃ bhave /
+&draupadī&:
+
+{166}mahārāa kiṃṇimittaṃ uṇa ṇāhabhīmaseṇeṇa so durāāro bhaṇido / pañcāṇaṃ bi amhāṇaṃ majjhe jeṇa de roadi teṇa saha de saṃgāmo hodu tti / jai maddīsudāṇaṃ ekadareṇa saha saṃgāmo teṇa patthido bhave tado accāhidaṃ bhave /
 
 166: mahārāja kiṃnimittaṃ punarnāthabhīmasenena sa durācāro bhaṇitaḥ / pañcānāmapyasmākaṃ madhye yena te rocate tena saha te saṃgrāmo bhavatviti / yadi mādrīsutayorekatareṇa saha saṃgrāmastena prārthito bhavettato 'tyāhitaṃ bhavet /
 
@@ -2534,7 +2788,9 @@ tṛṣito 'smi bhostṛṣito 'smi / saṃbhāvayatu kaścitsalilacchāyāsaṃ
 
 &rākṣasaḥ&: sulabhaśca svajanavināśaḥ saṃgrāmeṣu pratidinamato nādeyaṃ bhavadbhyo jalādikam / bhavatu / chāyayaivānayā sarasvatīśiśirataraṃgaspṛśā marutā cānena vigataklamo bhaviṣyāmi /
 
-&draupadī&: {167}buddhimadie vīehi mahessiṃ imiṇā tālavinteṇa /
+&draupadī&:
+
+{167}buddhimadie vīehi mahessiṃ imiṇā tālavinteṇa /
 
 167: buddhimatike vījaya maharṣimanena tālavṛntena /
 
@@ -2568,7 +2824,9 @@ tṛṣito 'smi bhostṛṣito 'smi / saṃbhāvayatu kaścitsalilacchāyāsaṃ
 
 &kañcukī&: \*salilenāsicya\*\* samāśvasitu devo devī ca /
 
-&ceṭī&: {168}samassasidu samassasidu devī /
+&ceṭī&:
+
+{168}samassasidu samassasidu devī /
 
 168: samāśvasitu samāśvasitu devī /
 
@@ -2576,7 +2834,9 @@ tṛṣito 'smi bhostṛṣito 'smi / saṃbhāvayatu kaścitsalilacchāyāsaṃ
 
 &yudhiṣṭhiraḥ&: kiṃ kathayasi mune vṛttaṃ bhīmasuyodhanayorgadāyuddhamiti /
 
-&draupadī&: {169}bhaavaṃ kahehi kahehi kiṃ vuttaṃ tti /
+&draupadī&:
+
+{169}bhaavaṃ kahehi kahehi kiṃ vuttaṃ tti /
 
 169: bhagavankathaya kathaya kiṃ vṛttamiti /
 
@@ -2586,13 +2846,17 @@ tṛṣito 'smi bhostṛṣito 'smi / saṃbhāvayatu kaścitsalilacchāyāsaṃ
 
 &rākṣasaḥ&: āḥ dāruṇamupakrāntaṃ mayā nṛśaṃsena /
 
-&draupadī&: {170}hā ṇāha bhīmaseṇa\* /iti mohamupagatā\*\*
+&draupadī&:
+
+{170}hā ṇāha bhīmaseṇa\* /iti mohamupagatā\*\*
 
 170: hā nātha bhīmasena /
 
 &kañcukī&: kiṃ nāma kathitam /
 
-&ceṭī&: {171}samassasidu samassasidu devī /
+&ceṭī&:
+
+{171}samassasidu samassasidu devī /
 
 171: samāśvasitu samāśvasitu devī /
 
@@ -2623,7 +2887,9 @@ sīrī satvaramāgataściramabhūttasyāgrataḥ saṃgaraḥ /
 
 &yudhiṣṭhiraḥ&: hā vatsa vṛkodara\* /iti mohamupagataḥ\*\*
 
-&draupadī&: {173}hā ṇāha bhīmaseṇa hā maha paribhavapaḍiārapariccattajīvia jaḍāsurabaahiḍimbakimmīrakīcaajarāsaṃdhaṇisūdaṇa soandhiāharaṇacāḍuāra dehi me paḍivaaṇaṃ\* /iti mohamupagatā\*\*
+&draupadī&:
+
+{173}hā ṇāha bhīmaseṇa hā maha paribhavapaḍiārapariccattajīvia jaḍāsurabaahiḍimbakimmīrakīcaajarāsaṃdhaṇisūdaṇa soandhiāharaṇacāḍuāra dehi me paḍivaaṇaṃ\* /iti mohamupagatā\*\*
 
 173: hā nātha bhīmasena hā mama paribhavapratīkāraparityaktajīvita jaṭāsurabakahiḍimbakirmīrakīcakajarāsaṃdhaniṣūdana saugandhikāharaṇacāṭukāra dehi me prativacanam /
 
@@ -2643,7 +2909,9 @@ sīrī satvaramāgataściramabhūttasyāgrataḥ saṃgaraḥ /
 
 &yudhiṣṭhiraḥ&: sādhu bho arjuna tadaiva pratipannā vṛkodarapadavī gāṇḍīvaṃ parityajatā / ahaṃ punaḥ kenopāyena prāṇāpagamamahotsavamutsahiṣye /
 
-&draupadī&: {175}hā ṇāha bhīmasaṇa ṇa juttaṃ dāṇiṃ de kaṇīasaṃ bhādaraṃ asikkhidaṃ gadāe dāruṇassa sattuṇo ahimuhaṃ gacchantaṃ ubekkhiduṃ\* /mohamupagatā\*\*
+&draupadī&:
+
+{175}hā ṇāha bhīmasaṇa ṇa juttaṃ dāṇiṃ de kaṇīasaṃ bhādaraṃ asikkhidaṃ gadāe dāruṇassa sattuṇo ahimuhaṃ gacchantaṃ ubekkhiduṃ\* /mohamupagatā\*\*
 
 175: hā nātha bhīmasena na yuktamidānīṃ te kanīyāṃsaṃ bhrātaramaśikṣitaṃ gadāyāṃ dāruṇasya śatrorabhimukhaṃ gacchantamupekṣitum /
 
@@ -2663,7 +2931,9 @@ kiṃ nāmāpakṛtaṃ mayādhikamatastvayyadya yadgamyate ē̃ tyaktvā nātha
 sa kīcakaniṣūdano bakahiḍimbakirmīrahā $ madāndhamagadhādhipadviradasaṃdhibhedāśaniḥ &  
 gadāparighaśobhinā bhujayugena tenānvitaḥ ē̃ priyastava mamānujo 'rjunagururgato 'staṃ kila // 6.18 //
 
-&draupadī&: {177}ṇāha bhīmaseṇa tue kila me kesā saṃamidavvā / ṇa juttaṃ vīrassa khattiassa paḍiṇṇādaṃ siḍhileduṃ / tā paḍibālehi maṃ jāva ubasappāmi\* /punarmohamupagatā\*\*
+&draupadī&:
+
+{177}ṇāha bhīmaseṇa tue kila me kesā saṃamidavvā / ṇa juttaṃ vīrassa khattiassa paḍiṇṇādaṃ siḍhileduṃ / tā paḍibālehi maṃ jāva ubasappāmi\* /punarmohamupagatā\*\*
 
 177: nātha bhīmasena tvayā kila me keśāḥ saṃyamitavyāḥ / na yuktaṃ vīrasya kṣatriyasya pratijñātaṃ śithilayitum / tatpratipālaya māṃ yāvadupasarpāmi /
 
@@ -2709,7 +2979,9 @@ bhīmārjunau kṣititale praviceṣṭamānau ē̃ draṣṭuṃ tayośca nidha
 
 ayi pāñcālarājatanaye maddurnayaprāptaśocyadaśe yathā saṃdīpyate pāvakastathā sahitāveva bandhujanaṃ saṃbhāvayāvaḥ /
 
-&draupadī&: {179}ajja karehi dārusaṃcaaṃ / pajjalīadu aggī / tuvaradi me hiaaṃ ṇāhaṃ pekkhiduṃ\* /sarvato dṛṣṭvā\*\* kahaṃ ṇa ko bi mahārāassa vaaṇaṃ karedi / hā ṇāha bhīmaseṇa taṃ evva edaṃ rāaulaṃ tue virahidaṃ pariaṇo vi saṃpadaṃ pariharadi /
+&draupadī&:
+
+{179}ajja karehi dārusaṃcaaṃ / pajjalīadu aggī / tuvaradi me hiaaṃ ṇāhaṃ pekkhiduṃ\* /sarvato dṛṣṭvā\*\* kahaṃ ṇa ko bi mahārāassa vaaṇaṃ karedi / hā ṇāha bhīmaseṇa taṃ evva edaṃ rāaulaṃ tue virahidaṃ pariaṇo vi saṃpadaṃ pariharadi /
 
 179: ārya kuru dārusaṃcayam / prajvālyatāmagniḥ / tvarate me hṛdayaṃ nāthaṃ prekṣitum / kathaṃ na ko 'pi mahārājasya vacanaṃ karoti / hā nātha bhīmasena tadevedaṃ rājakulaṃ tvayā virahitaṃ parijano 'pi sāṃprataṃ pariharati /
 
@@ -2721,7 +2993,9 @@ ayi pāñcālarājatanaye maddurnayaprāptaśocyadaśe yathā saṃdīpyate pāv
 
 &yudhiṣṭhiraḥ&: kṛṣṇe na kaścidasmadvacanaṃ karoti / bhavatu / svayamevāhaṃ dārusaṃcayaṃ kṛtvā citāmādīpayāmi /
 
-&draupadī&: {180}tuvaradu tuvaradu mahārāo /
+&draupadī&:
+
+{180}tuvaradu tuvaradu mahārāo /
 
 180: tvaratāṃ tvaratāṃ mahārājaḥ /
 
@@ -2733,7 +3007,9 @@ ayi pāñcālarājatanaye maddurnayaprāptaśocyadaśe yathā saṃdīpyate pāv
 
 &yudhiṣṭhiraḥ&: na khalu vilambyate / uttiṣṭha\* /iti sarve parikrāmanti\*\* ayi pāñcāli ambāyāḥ sapatnījanasya ca kiṃcitsaṃdiśya nivartaya parijanam /
 
-&draupadī&: {182}mahārāa ambāe evvaṃ saṃdisissaṃ / jo so baahiḍimbakimmīrajaḍāsurajarāsaṃdhavijaamallo de majjhamaputto so mama hadāsāe pakkhabādeṇa paraloaṃ gado tti /
+&draupadī&:
+
+{182}mahārāa ambāe evvaṃ saṃdisissaṃ / jo so baahiḍimbakimmīrajaḍāsurajarāsaṃdhavijaamallo de majjhamaputto so mama hadāsāe pakkhabādeṇa paraloaṃ gado tti /
 
 182: mahārāja ambāyā evaṃ saṃdekṣyāmi / yaḥ sa bakahiḍimbakirmīrajaṭāsurajarāsaṃdhavijayamallaste madhyamaputraḥ sa mama hatāśāyāḥ pakṣapātena paralokaṃ gata iti /
 
@@ -2754,7 +3030,9 @@ dāyādānāmapi tu bhavane yādavānāṃ kule vā ē̃ kāntāre vā kṛtavas
 
 gaccha jayaṃdhara asmaccharīraspṛṣṭikayā śāpitena bhavatākālahīnamidamavaśyamāvedanīyam /
 
-&draupadī&: {183}halā buddhimadie bhaṇāhi mama vaaṇeṇa piasahiṃ subhaddaṃ / ajja vacchāe uttarāe cauttho māso paḍibaṇṇassa gabbhassa / tumaṃ evva edaṃ kulapaḍiṭṭhābaaṃ sāvahāṇaṃ rakkha / kadā bi ido paraloagadassa sasuraulassa amhāṇaṃ bi salilabindudo bhavissadi tti /
+&draupadī&:
+
+{183}halā buddhimadie bhaṇāhi mama vaaṇeṇa piasahiṃ subhaddaṃ / ajja vacchāe uttarāe cauttho māso paḍibaṇṇassa gabbhassa / tumaṃ evva edaṃ kulapaḍiṭṭhābaaṃ sāvahāṇaṃ rakkha / kadā bi ido paraloagadassa sasuraulassa amhāṇaṃ bi salilabindudo bhavissadi tti /
 
 183: halā buddhimatike bhaṇa mama vacanena priyasakhīṃ subhadrām / adya vatsāyā uttarāyāścaturtho māsaḥ pratipannasya garbhasya / tvamevaitaṃ kulapratiṣṭhāpakaṃ sāvadhānaṃ rakṣa / kadāpītaḥ paralokagatasya śvaśurakulasyāsmākamapi salilabindudo bhaviṣyatīti /
 
@@ -2787,25 +3065,33 @@ ataḥ krodhaḥ kāryo na khalu yadi ca prāṇiṣi tato ē̃ vanaṃ gaccherm
 
 &yudhiṣṭhiraḥ&: \*agniṃ dṛṣṭvā saharṣam\*\* kṛṣṇe nanūddhataśikhāhastāhūtāsmadvidhavyasanijanaḥ samiddho bhagavānhutāśanastatrendhanīkaromyātmānam /
 
-&draupadī&: {184}pasīdadu pasīdadu mahārāo mama imiṇā apacchimeṇa paṇaeṇa / ahaṃ dāva aggado pavisāmi /
+&draupadī&:
+
+{184}pasīdadu pasīdadu mahārāo mama imiṇā apacchimeṇa paṇaeṇa / ahaṃ dāva aggado pavisāmi /
 
 184: prasīdatu prasīdatu mahārājo mamānenāpaścimena praṇayena / ahaṃ tāvadagrataḥ praviśāmi /
 
 &yudhiṣṭhiraḥ&: yadyevaṃ sahitāvevābhyudayamupabhokṣyāvahe /
 
-&ceṭī&: {185}hā bhaavanto loabālā parittāaha parittāaha / eso kkhu somavaṃsarāesī rāasūasaṃtappidahavvavāho khaṇḍavasaṃtappidahudavahassa kirīḍiṇo jeṭṭho bhādā sugihīdaṇāmaheo mahārāajuhiṭṭhiro / esā bi pañcālarāataṇaā devī jaṇṇavedimajjhasaṃbhavā jaṇṇaseṇī / duve bi ṇikkaruṇajalaṇassa ppaveseṇa indhaṇīhonti / tā parittāaha ajjā parittāaha / kadhaṃ ṇa ko bi parittāadi\* /tayoragrataḥ patitvā\*\* kiṃ vavasidaṃ devīe deveṇa a /
+&ceṭī&:
+
+{185}hā bhaavanto loabālā parittāaha parittāaha / eso kkhu somavaṃsarāesī rāasūasaṃtappidahavvavāho khaṇḍavasaṃtappidahudavahassa kirīḍiṇo jeṭṭho bhādā sugihīdaṇāmaheo mahārāajuhiṭṭhiro / esā bi pañcālarāataṇaā devī jaṇṇavedimajjhasaṃbhavā jaṇṇaseṇī / duve bi ṇikkaruṇajalaṇassa ppaveseṇa indhaṇīhonti / tā parittāaha ajjā parittāaha / kadhaṃ ṇa ko bi parittāadi\* /tayoragrataḥ patitvā\*\* kiṃ vavasidaṃ devīe deveṇa a /
 
 185: hā bhagavanto lokapālāḥ paritrāyadhvaṃ paritrāyadhvam / eṣa khalu somavaṃśarājarṣī rājasūyasaṃtarpitahavyavāhaḥ khāṇḍavasaṃtarpitahutavahasya kirīṭino jyeṣṭho bhrātā sugṛhītanāmadheyo mahārājayudhiṣṭhiraḥ / eṣāpi pāñcālarājatanayā devī yajñavedimadhyasaṃbhavā yājñasenī / dvāvapi niṣkaruṇajvalanasya praveśenendhanībhavataḥ / tatparitrāyadhvamāryāḥ paritrāyadhvam / kathaṃ na ko 'pi paritrāyate / kiṃ vyavasitaṃ devyā devena ca /
 
 &yudhiṣṭhiraḥ&: ayi buddhimatike yadvatsalena priyānujena vinā sadṛśaṃ tat / uttiṣṭhottiṣṭha bhadre udakamupanaya /
 
-&ceṭī&: {186}jaṃ devo āṇabedi\* /iti niṣkramya punaḥ praviśya ca\*\* jedu jedu mahārāo /
+&ceṭī&:
+
+{186}jaṃ devo āṇabedi\* /iti niṣkramya punaḥ praviśya ca\*\* jedu jedu mahārāo /
 
 186: yaddeva ājñāpayati / jayatu jayatu mahārājaḥ /
 
 &yudhiṣṭhiraḥ&: pāñcāli tvamapi tāvatsvapakṣapātino vṛkodarasya priyasyārjunasyodakakriyāṃ kuru /
 
-&draupadī&: {187}mahārāo evva karedu / ahaṃ puṇo jalaṇaṃ pavisissaṃ /
+&draupadī&:
+
+{187}mahārāo evva karedu / ahaṃ puṇo jalaṇaṃ pavisissaṃ /
 
 187: mahārāja eva karotu / ahaṃ punarjvalanaṃ pravekṣyāmi /
 
@@ -2828,7 +3114,9 @@ vitāneṣvapyevaṃ tava mama ca some vidhirabhū- ē̃ nnivāpāmbhaḥ pūrva
 
 kṛṣṇe tvamapi dehi salilāñjalim /
 
-&draupadī&: {188}hañje buddhimadie ubaṇehi me salilaṃ /
+&draupadī&:
+
+{188}hañje buddhimadie ubaṇehi me salilaṃ /
 
 188: hañje buddhimatike upanaya me salilam /
 
@@ -2843,7 +3131,9 @@ kṛṣṇe tvamapi dehi salilāñjalim /
 tasmai dehi jalaṃ kṛṣṇe sahasā gacchate divam /  
 ambāpi yena gāndhāryā ruditena sakhī kṛtā // 6.32 //
 
-&draupadī&: {190}ṇāha bhīmaseṇa pariaṇobaṇīdaṃ udaaṃ saggagadassa de pādodaaṃ bhodu /
+&draupadī&:
+
+{190}ṇāha bhīmaseṇa pariaṇobaṇīdaṃ udaaṃ saggagadassa de pādodaaṃ bhodu /
 
 190: nātha bhīmasena parijanopanītamudakaṃ svargagatasya te pādodakaṃ bhavatu /
 
@@ -2852,13 +3142,17 @@ ambāpi yena gāndhāryā ruditena sakhī kṛtā // 6.32 //
 asamāptapratijñe 'staṃ yāte tvayi mahābhuje /  
 muktakeśyaiva dattaste priyayā salilāñjaliḥ // 6.33 //
 
-&draupadī&: {191}uṭṭhehi mahārāa dūraṃ gacchadi de bhādā /
+&draupadī&:
+
+{191}uṭṭhehi mahārāa dūraṃ gacchadi de bhādā /
 
 191: uttiṣṭha mahārāja dūraṃ gacchati te bhrātā /
 
 &yudhiṣṭhiraḥ&: \*dakṣiṇākṣispandanaṃ sūcayitvā\*\* pāñcāli nimittāni me kathayanti saṃbhāvayiṣyasi vṛkodaramiti /
 
-&draupadī&: {192}mahārāa suṇimittaṃ bhodu /
+&draupadī&:
+
+{192}mahārāa suṇimittaṃ bhodu /
 
 192: mahārāja sunimittaṃ bhavatu /
 
@@ -2870,7 +3164,9 @@ muktakeśyaiva dattaste priyayā salilāñjaliḥ // 6.33 //
 
 &yudhiṣṭhiraḥ&: hā daiva te nirṇayo jātaḥ / hā gāṇḍīvadhanvan\* /iti muhyati\*\*
 
-&draupadī&: {193}hā ajjautta hā mama saaṃvarasaaṃgāhadullalida piaṃ bhāduaṃ aṇugadosi ṇa uṇa mahārāaṃ imaṃ dāsajaṇaṃ a\* /iti mohamupagatā\*\*
+&draupadī&:
+
+{193}hā ajjautta hā mama saaṃvarasaaṃgāhadullalida piaṃ bhāduaṃ aṇugadosi ṇa uṇa mahārāaṃ imaṃ dāsajaṇaṃ a\* /iti mohamupagatā\*\*
 
 193: hā āryaputra hā mama svayaṃvarasvayaṃgrāhadurlalita priyaṃ bhrātaramanugato 'si na punarmahārājamimaṃ dāsajanaṃ ca /
 
@@ -2883,7 +3179,9 @@ etāṃ svayaṃvaravadhūṃ dayitāmadṛṣṭvā ē̃ dīrghapravāsamayi t�
 
 &kañcukī&: bhoḥ kaṣṭam / eṣa durātmā kauravādhamo yatheṣṭamita evābhivartate / sarvathā saṃpratyayameva kālocitaḥ pratīkāraḥ / citāsamīpamupanayāmyatrabhavatīṃ pāñcālarājatanayām / ahamapyevamevānugacchāmi\* /ceṭīṃ prati\*\* bhadre tvamapi devyā bhrātaraṃ dhṛṣṭadyumnaṃ nakulasahadevau vāvāpnuhi / atha vaivamavasthite mahārāje 'stamitayorbhīmārjunayoḥ kuto 'tra paritrāṇāśā /
 
-&ceṭī&: {194}parittāaha parittāaha ajjā /
+&ceṭī&:
+
+{194}parittāaha parittāaha ajjā /
 
 194: paritrāyadhvaṃ paritrāyadhvamāryāḥ /
 
@@ -2945,7 +3243,9 @@ kathayantu bhavantaḥ kasminnuddeśe pāñcālī tiṣṭhati /
 
 197: devi nivṛtyatāṃ nivṛtyatām / eṣa khalu pūritapratijñābhāro nāthaste veṇīsaṃhāraṃ kartuṃ tvāmevānviṣyati /
 
-&draupadī&: {198}hañje kiṃ maṃ alīavaaṇehiṃ āsāsesi /
+&draupadī&:
+
+{198}hañje kiṃ maṃ alīavaaṇehiṃ āsāsesi /
 
 198: hañje kiṃ māmalīkavacanairāśvāsayasi /
 
@@ -2988,7 +3288,9 @@ kānte rājñaḥ kurūṇāmapi sarasamidaṃ madgadācūrṇitoro- ē̃ raṅg
 
 buddhimatike kva sā saṃprati bhānumatī yopahasati pāṇḍavadārān / bhavati yajñavedisaṃbhave yājñaseni /
 
-&draupadī&: {199}āṇabedu ṇāho /
+&draupadī&:
+
+{199}āṇabedu ṇāho /
 
 199: ājñāpayatu nāthaḥ /
 
@@ -2996,13 +3298,17 @@ buddhimatike kva sā saṃprati bhānumatī yopahasati pāṇḍavadārān / bha
 
 smarati bhavatī yanmayoktam\* /cañcadbhujetyādiSee stanza 1.21. pūrvoktaṃ paṭhati\*\*
 
-&draupadī&: {200}ṇāha ṇa kevalaṃ sumarāmi / aṇuhavāmi a ṇāhassa pasādeṇa /
+&draupadī&:
+
+{200}ṇāha ṇa kevalaṃ sumarāmi / aṇuhavāmi a ṇāhassa pasādeṇa /
 
 200: nātha na kevalaṃ smarāmi / anubhavāmi ca nāthasya prasādena /
 
 &bhīmasenaḥ&: \*veṇīmavadhūya\*\* bhavati saṃyamyatāmidānīṃ dhārtarāṣṭrakulakālarātrirduḥśāsanaviluliteyaṃ veṇī /
 
-&draupadī&: {201}ṇāha visumaridamhi edaṃ vābāraṃ / ṇāhassa pasāeṇa puṇo bi sikkhissaṃ /
+&draupadī&:
+
+{201}ṇāha visumaridamhi edaṃ vābāraṃ / ṇāhassa pasāeṇa puṇo bi sikkhissaṃ /
 
 201: nātha vismṛtāsmyetaṃ vyāpāram / nāthasya prasādena punarapi śikṣiṣye /
 

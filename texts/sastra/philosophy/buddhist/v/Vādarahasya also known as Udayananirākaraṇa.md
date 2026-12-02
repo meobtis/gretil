@@ -108,7 +108,9 @@ nanu sati kṣaṇabhaṃga bhaṃgireṣāgurugariṣṭhopi śāstrakṛtaḥ 
 
 śabdamatha pratyāsīdantaṃ tadātmanā tulayati aparatrānyevaṃ viṣaye-(7)-'nuśāsanīyamiti tṛpañcatayī kalpanā pāramārthikī syāt grāhyārthaviṣayā upadravyaṃ bhāvayituṃ pāryante | svahetudattamaryādatayā yadekameva hi svahetuvihitaviśeṣa (8) pañca vā dhiyaṃ dhatte pañcaprapañcacakṣurādīndriyaprasādāditi tadanantaramaghātapariśīlinamapi (śīlanīyaṃ) ekaikaśaḥ kalitānvayavyatirekatvāt anyapariṇāmapraṇāśamā-(9)-śaṃsatāṃ pūrvāśivatātiḥ prativādasya prārabdhāpriyeṇa priyamanuṣṭhitam | karmmanirmāṇanaipuṇyaṃ na pramāṇayatā praṇetavyo vyomāntarjātoyo vījādi bhāva (grāmaḥ) tasya dṛṣṭābhiniviṣṭatve vā kāmaṃ anya pratīkṣo 'stu, niyamastu virudhyata iti guruprabādhakapramāṇaprahāraḥ prakṛṣṭa āste | vādādikathā navyasya kathane ca vikṣepanigrahaprasaṅgaḥ (2) syāt pakṣapūjāviṣkaraṇamātramantimasapakṣe lakṣyate na punaradhikaṃ kiñcit |
 
-tasmāt tathā tatkāraṇaṃ vastu tathaiva tadakāraṇam yathā tatkāraṇaṃ kena mataṃ neṣṭamakāraṇam | (3)
+tasmāt tathā tatkāraṇaṃ vastu tathaiva tadakāraṇam
+
+yathā tatkāraṇaṃ kena mataṃ neṣṭamakāraṇam | (3)
 
 svabhāvabhedena binā vyāpāro 'pi na yujyate |  
 nityasyādhyatirekitvāt sāmarthyañca duranvanyam ||
@@ -386,7 +388,8 @@ vināśasya vināśirtva syādutpattestataḥ punaḥ kāṣṭhasya darśanaṃ
 
 yathācāpyevamiti cet (7) hanturnāmaraṇatvajataḥ ananyatve vināśasya syānnāśaḥ kāṣṭhameva tu ||
 
-tasya sattvādahetutvaṃ nātī'nyo vidyate gatiḥ aheṃtutvepi nāśasya nityatvādbhāvanāśayoḥ || (8)
+tasya sattvādahetutvaṃ nātī'nyo vidyate gatiḥ  
+aheṃtutvepi nāśasya nityatvādbhāvanāśayoḥ || (8)
 
 sahabhāvaprasaṅgaśceda sato nityatā kutaḥ |  
 asatve 'bhāvanāśitva prasaṅgopi na saṅgataḥ ||
@@ -1023,7 +1026,7 @@ statrāpohastadguṇatvena gamyaḥ |
 arthaścaiko 'dhyāsato bhāsato 'nyaḥ,  
 sthāpyo vācyastattvato naiva kaścit ||
 
-etāvatyarthe vivakṣite svavodhavaidhuryaṃ bodhayannāhavarṇakṛtyakṣarākāra śūnyaṃgotvaṃ hivarṇyate ||
+etāvatyarthe vivakṣite svavodhavaidhuryaṃ bodhayannāha- varṇakṛtyakṣarākāra śūnyaṃgotvaṃ hivarṇyate ||
 
 iti etāvatyarthe vivakṣite svabodhavaidhuryaṃ bodhayannāha- 'yadapyatyantavilakṣaṇānāmityādi, tadapi sandigdhānaikāntikamm vidhināpi tathābhūtena sālakṣaṇyavyavahārasya nirvāhāt tathāhi ayaṃ vyavahāro na nirnimittaḥ, nāpyaneka nimittaḥ nāpyanekāsaṃsargyekanimittaḥ atiprasaṅgāt | tatau'neka saṃsaryekanimittaḥ pariśiṣyate ityādi, tadapi
 

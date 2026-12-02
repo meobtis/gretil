@@ -8,10 +8,10 @@ language: sa
 gretil_id: sa_dAmodaragupta-kuTTanImata
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dAmodaragupta-kuTTanImata.xml
 author: Dāmodaragupta
-source_edition: 'Dāmodaraguptaviracitaṃ Kuṭṭanīmatam : The Bawd''s Counsel, Being an eighth-century verse novel in Sanskrit by Dāmodaragupta Newly edited and translated into English by Csaba Dezso & Dominic Goodall. Groningen: Egbert Forsten, 2012. ISBN 978 90 6980 158 2'
+source_edition: 'Dāmodaraguptaviracitaṃ Kuṭṭanīmatam: The Bawd''s Counsel, Being an eighth-century verse novel in Sanskrit by Dāmodaragupta Newly edited and translated into English by Csaba Dezso & Dominic Goodall. Groningen: Egbert Forsten, 2012. ISBN 978 90 6980 158 2'
 contributors:
-- 'data entry: Csaba Dezso'
-- 'contribution to GRETIL: Csaba Dezso'
+- 'data entry: Csaba Dezso, Dominic Goodall'
+- 'contribution to GRETIL: Csaba Dezso, Dominic Goodall'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

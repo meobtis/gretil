@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_utpaladeva-IzvarapratyabhijJAkArikA-with-vRtti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_utpaladeva-IzvarapratyabhijJAkArikA-with-vRtti.xml
 author: Utpaladeva
-source_edition: Madhusudan Kaul Shastri, Srinagar 1921. (Kashmir Series of Texts and Studies ; 34); Revised according to the edition by Raffaele Torella, Roma 1994 (Serie Orientale Roma ; 71)
+source_edition: Madhusudan Kaul Shastri, Srinagar 1921. (Kashmir Series of Texts and Studies; 34); Revised according to the edition by Raffaele Torella, Roma 1994 (Serie Orientale Roma; 71)
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'
@@ -532,7 +532,7 @@ Ipv: sarvatrārthe vicitro 'vabhāsaḥ śūnyadehāder eva pramātuḥ kālakra
 deśakramo 'pi bhāveṣu bhāti mātur mitātmanaḥ  
 svātmeva svātmanā pūrṇā bhāvā bhānty amitasya tu // 2.1.7 //
 
-Ipv: parimitaṃ pramātaram apekṣya bhāvas tato 'nyonyaṃ ca bhinnā dūrādivyapadeśabhājaś ca, prakāśaikarūpatvena tv īśvarasya na kvāpy \\var{kvāpy\\lem \\em kvapy \\ed} aprakāśasaṃbhavāt paramāṇav api / prakāśaghanasya nātmano bhinnaṃ dūraṃ vānyānyato vā kiṃcid ābhāti //
+Ipv: parimitaṃ pramātaram apekṣya bhāvas tato 'nyonyaṃ ca bhinnā dūrādivyapadeśabhājaś ca, prakāśaikarūpatvena tv īśvarasya na kvāpy [^1] aprakāśasaṃbhavāt paramāṇav api / prakāśaghanasya nātmano bhinnaṃ dūraṃ vānyānyato vā kiṃcid ābhāti //
 
 kiṃ tu nirmāṇaśaktiḥ sāpy evaṃ viduṣa īśituḥ  
 tathā vijñātṛvijñeyabhedo yad avabhāsyate // 2.1.8 //
@@ -864,7 +864,7 @@ Ipv: vedyānuparaktabodhānām api pūrṇakartṛtvaśūnyatvāt svarūpānyatv
 bodhaikalakṣaṇaikye 'pi teṣām anyonyabhinnatā  
 tatheśvarecchābhedena te ca vijñānakevalāḥ // 3.2.7 //
 
-Ipv: śuddhabodhānāṃ bodhatvanityatvād\\var{#nityatvād\\lem \\corr; #nityatvādh# \\Ed} bhede 'py anyonyabhedas tathaiveśvareṇa nirmāṇān nānyathā / te ca sāṃkhyapuruṣaprāyā vijñānakevalā ity ucyate //
+Ipv: śuddhabodhānāṃ bodhatvanityatvād[^2] bhede 'py anyonyabhedas tathaiveśvareṇa nirmāṇān nānyathā / te ca sāṃkhyapuruṣaprāyā vijñānakevalā ity ucyate //
 
 śūnyādyabodharūpās tu kartāraḥ pralayākalāḥ  
 teṣāṃ kārmo malo 'py asti māyīyas tu vikalpitaḥ // 3.2.8 //
@@ -1028,3 +1028,7 @@ Ipv: sulabho 'yaṃ siddhimārgaḥ pradarśitaḥ //
 iti tattvasaṃgrahādhikāraḥ //
 
 //samāpteyam īśvarapratyabhijñāvṛttiḥ //
+
+[^1]: kvāpy] em. kvapy ed.
+
+[^2]: #nityatvād] corr.; #nityatvādh# Ed

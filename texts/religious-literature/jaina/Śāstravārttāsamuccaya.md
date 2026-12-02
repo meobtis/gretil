@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_haribhadrasUri-zAstravArttAsamuccaya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_haribhadrasUri-zAstravArttAsamuccaya.xml
 author: Haribhadrasūri
-source_edition: 'K. K. Dixit, Ahmedabad : Lalbhai Dalpatbhai Bharatiya 1969 (L. D. Series, 22)'
+source_edition: 'K. K. Dixit, Ahmedabad: Lalbhai Dalpatbhai Bharatiya 1969 (L. D. Series, 22)'
 contributors:
 - 'data entry: Yasunori Harada'
 - 'contribution to GRETIL: Yasunori Harada'
@@ -2212,7 +2212,7 @@ ihopanyastaśāstrāṇāṃ bhāvārtham adhigacchati // 11.4.698 //
 ācāryaharibhadreṇa śāstravārtāsamuccayam // 11.4.699 //
 
 kṛtvā prakaraṇam etad yad avāptaṃ kiñcid iha mayā kuśalam /  
-bhavavirahabījam anaghaṃ labhatāṃ bhavyo janas tena // 11.4.700 //
+bhavavirahabījam anaghaṃ labhatāṃ bhavyo janas tena // 11.4.700\* //
 
 yaṃ buddhaṃ bodhayantaḥ śikhijalamarutas tuṣṭuvur lokavṛttyai jñānaṃ yatrodapādi pratihatabhuvanālokavandhyatvahetu  
 sarvaprāṇisvabhāṣāpariṇatisubhagaṃ kauśalaṃ yasya vācāṃ tasmin devādhideve bhagavati bhavatādhīyatāṃ bhaktirāgaḥ // 11.4.701 //

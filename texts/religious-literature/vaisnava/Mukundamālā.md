@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_kulazekhara-mukundamAlA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kulazekhara-mukundamAlA.xml
 author: Kulaśekhara
-source_edition: 'Stotramālā, ed. P.B. Anangaracarya, Kanchipuram : Granthamala Office 1949, pp. 1-4.'
+source_edition: 'Stotramālā, ed. P.B. Anangaracarya, Kanchipuram: Granthamala Office 1949, pp. 1-4.'
 contributors:
 - 'data entry: Aleksandar Uskokov'
 - 'contribution to GRETIL: Aleksandar Uskokov'

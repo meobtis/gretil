@@ -33,7 +33,7 @@ namatānāgatasarvagaṃ sugataṃ namata samastāśeṣasarvaśūnyam //
 
 tantrecaturaśītisāhasre dharmaskandhe mahāmuneḥ / tattvaṃ vai ye na jānanti sarve te niṣphalāya vai // iti /
 
-ata āhaādikarmikasandhānaṃ paramārthāvatāraṇe / upāyaścaiva saṃbuddhaiḥ sopānamiva nirmitaḥ // iti /
+ata āha- ādikarmikasandhānaṃ paramārthāvatāraṇe / upāyaścaiva saṃbuddhaiḥ sopānamiva nirmitaḥ // iti /
 
 prabodhanamelāvaṇasaṃśayaparicchedaḥ prathamaḥ // 1 //
 
@@ -82,7 +82,7 @@ svakasvakā nityamadhiṣṭhitāste jñānatrayaṃ pañcasamāśritaṃ ca //
 
 khadhātumadhyagataṃ cintenmaṇḍalaṃ sarvavajrajam / saṃhāraṃ ca prakurvīta yadīcchecchāntavajradhṛg // iti / pañcātmakaṃ pañcabhireva bhūtairdṛṣṭaṃ narāṇāṃ niyataṃ śarīram / tabhdāvabhāvairniyataṃ svacittaṃ prabhāvayantaḥ prabhavanti buddhāḥ // iti /
 
-khasamatantre 'pyāhapañcabuddhātmaku sarvajago 'yaṃ paśyasu citraku nāṭaku divyam / yatra hi eku mahāsuhanāmā nṛtyati eku aneka rasena // iti /
+khasamatantre 'pyāha- pañcabuddhātmaku sarvajago 'yaṃ paśyasu citraku nāṭaku divyam / yatra hi eku mahāsuhanāmā nṛtyati eku aneka rasena // iti /
 
 "saṃkṣepeṇa tu pañcadhā"
 
@@ -443,9 +443,9 @@ kaukṛtyastyānamiddhādīn parityajya prayatnataḥ / anyathā naiva siddhiḥ
 upāyarahitaṃ jñānaṃ śikṣā cāpi hi deśitā /  
 śrāvakāṇāṃ mahāvīra avatā(dhā)raya teṣu vai //
 
-mūlasūtre 'pyāhadaśakuśalān karmapathānicchanti jñānavarjitāḥ // iti / śrāvakayānamaśikṣatha bhikṣo bodhicariyata tatra carīye / bodhicarīṃ cara buddhaguṇeṣu eṣa nidānabhaviṣya svayaṃbhūḥ // iti / duṣkarairniyamaistīrvrairmūrtiḥ śuṣyati duḥkhitā / duḥkhād vikṣipyate cittaṃ vikṣepāt siddhiranyathā // iti /
+mūlasūtre 'pyāha- daśakuśalān karmapathānicchanti jñānavarjitāḥ // iti / śrāvakayānamaśikṣatha bhikṣo bodhicariyata tatra carīye / bodhicarīṃ cara buddhaguṇeṣu eṣa nidānabhaviṣya svayaṃbhūḥ // iti / duṣkarairniyamaistīrvrairmūrtiḥ śuṣyati duḥkhitā / duḥkhād vikṣipyate cittaṃ vikṣepāt siddhiranyathā // iti /
 
-mūlasūtre 'pyāhaduṣkarairniyamaistīvraiḥ sevyamāno na siddhyati / sarvakāmopabhogaistu sevayaṃścāśu siddhyati // iti /
+mūlasūtre 'pyāha- duṣkarairniyamaistīvraiḥ sevyamāno na siddhyati / sarvakāmopabhogaistu sevayaṃścāśu siddhyati // iti /
 
 rāgo dveṣaśca mohaśca traya ete viṣaṅgatāḥ /  
 viṣatvamupayāntyeva viṣameṇa tu sevitā //

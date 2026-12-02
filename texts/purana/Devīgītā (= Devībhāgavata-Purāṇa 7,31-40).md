@@ -847,7 +847,8 @@ candrasūryāgnitejobhirjīvabrahmaikyarūpakam // 5.27 = DbhP_7,35.27 //
 tisraḥ koṭyastadardhena śarīre nāḍayo matāḥ /  
 tāsu mukhyā daśa proktāstābhyastisro vyavasthitāḥ // 5.28 = DbhP_7,35.28 //
 
-pradhānā merudaṇḍe 'tra candrasūryāgrarūpiṇī iḍā vāme sthitā nāḍī śubhrā tu candrarūpiṇī // 5.29 = DbhP_7,35.29 //
+pradhānā merudaṇḍe 'tra candrasūryāgrarūpiṇī  
+iḍā vāme sthitā nāḍī śubhrā tu candrarūpiṇī // 5.29 = DbhP_7,35.29 //
 
 śaktirūpā tu sā nāḍī sākṣādamṛtavigrahā /  
 dakṣiṇe yā piṅgalākhyā puṃrūpā sūryavigrahā // 5.30 = DbhP_7,35.30 //

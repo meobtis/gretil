@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_kSemarAja-bhairavAnukaraNastotra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemarAja-bhairavAnukaraNastotra.xml
 author: Kṣemarāja
+source_edition: Raniero Gnoli Miscellanea Indica. 3. The Bhairavānukaraṇastotra by Kṣemarāja East and West 9.3 451-455
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'

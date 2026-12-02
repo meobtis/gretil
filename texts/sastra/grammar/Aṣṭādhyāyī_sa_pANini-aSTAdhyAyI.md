@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_pANini-aSTAdhyAyI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pANini-aSTAdhyAyI.xml
 author: Pāṇini
-source_edition: 'Aryendra Sharma: Kasika - a commentary on Panini''s grammar by Vamana and Jayaditya. Hyderabad : Osmania University, Sanskrit Academy 1969-1985 (Samskrtaparisadgranthavali, 17-)'
+source_edition: 'Aryendra Sharma: Kasika - a commentary on Panini''s grammar by Vamana and Jayaditya. Hyderabad: Osmania University, Sanskrit Academy 1969-1985 (Samskrtaparisadgranthavali, 17-)'
 contributors:
 - 'data entry: Ms. Mari Minamino'
 - 'contribution to GRETIL: Ms. Mari Minamino'
@@ -1245,7 +1245,7 @@ dhātor eka-aco hala-ādeḥ kriyāsamabhihāre yaṅ || 3,1.22 ||
 
 nityaṃ kauṭilye gatau || 3,1.23 ||
 
-lupa-sada-cara-japa-jabha-daha-daśa-gṝbhyo bhāva-garhāyām || 3,1.24 ||
+lupa-sada-cara-japa-jabha-daha-daśa-gṝbhyo bhāva-garhāyām || 3,1.24 ||
 
 satyāpa-pāśa-rūpa-vīṇā-tūla-śloka-senā-loma-tvaca-varma-varṇa-cūrṇa-curādibhyo ṇic || 3,1.25 ||
 
@@ -1313,7 +1313,7 @@ sarti-śāsty-artibhyaś ca || 3,1.56 ||
 
 irito vā || 3,1.57 ||
 
-jṝ-stambhu-mrucu-mlucu-grucu-glucu-gluñcu-śvibhyaś ca || 3,1.58 ||
+jṝ-stambhu-mrucu-mlucu-grucu-glucu-gluñcu-śvibhyaś ca || 3,1.58 ||
 
 kṛ-mṛ-dṛ-ruhibhyaś chandasi || 3,1.59 ||
 
@@ -1589,7 +1589,7 @@ kṣema-priya-madre 'ṇ ca || 3,2.44 ||
 
 āśite bhuvaḥ karaṇa-bhāvayoḥ || 3,2.45 ||
 
-sañjñāyāṃ bhṛ-tṝ-vṛ-ji-dhāri-sahi-tapi-damaḥ || 3,2.46 ||
+sañjñāyāṃ bhṛ-tṝ-vṛ-ji-dhāri-sahi-tapi-damaḥ || 3,2.46 ||
 
 gamaś ca || 3,2.47 ||
 
@@ -1805,7 +1805,7 @@ na yaḥ || 3,2.152 ||
 
 sūda-dīpa-dīkṣaś ca || 3,2.153 ||
 
-laṣa-pata-pada-sthā-bhū-vṛṣa-hana-kama-gama-śṝbhya ukañ || 3,2.154 ||
+laṣa-pata-pada-sthā-bhū-vṛṣa-hana-kama-gama-śṝbhya ukañ || 3,2.154 ||
 
 jalpa-bhikṣa-kuṭṭa-luṇṭa-vṛṅaḥ ṣākan || 3,2.155 ||
 
@@ -1843,7 +1843,7 @@ kyāc chandasi || 3,2.170 ||
 
 svapitṛṣornajiṅ || 3,2.172 ||
 
-śṝ-vandyor āruḥ || 3,2.173 ||
+śṝ-vandyor āruḥ || 3,2.173 ||
 
 bhiyaḥ kru-klukanau || 3,2.174 ||
 
@@ -1851,7 +1851,7 @@ sthā-īśa-bhāsa-pisa-kaso varac || 3,2.175 ||
 
 yaś ca yaṅaḥ || 3,2.176 ||
 
-bhrāja-bhāsa-dhurvi-dyuta-urji-pṝ-jugrāvastuvaḥ kvip || 3,2.177 ||
+bhrāja-bhāsa-dhurvi-dyuta-urji-pṝ-jugrāvastuvaḥ kvip || 3,2.177 ||
 
 anyebhyo 'pi dṛśyate || 3,2.178 ||
 
@@ -1933,7 +1933,7 @@ nir-abhyoḥ pū-lvoḥ || 3,3.28 ||
 
 un-nyor graḥ || 3,3.29 ||
 
-kṝ dhānye || 3,3.30 ||
+kṝ dhānye || 3,3.30 ||
 
 yajñe sami stuvaḥ || 3,3.31 ||
 
@@ -1987,7 +1987,7 @@ prau bhuvo 'vajñāne || 3,3.55 ||
 
 er ac || 3,3.56 ||
 
-ṝdor ap || 3,3.57 ||
+ṝdor ap || 3,3.57 ||
 
 graha-vṛ-dṛ-niścigamaś ca || 3,3.58 ||
 
@@ -2113,7 +2113,7 @@ puṃsi sañjñāyāṃ ghaḥ prāyeṇa || 3,3.118 ||
 
 gocara-sañcara-vaha-vraja-vyaja-āpaṇa-nigamāś ca || 3,3.119 ||
 
-ave tṝ-stror ghañ || 3,3.120 ||
+ave tṝ-stror ghañ || 3,3.120 ||
 
 halaś ca || 3,3.121 ||
 
@@ -5983,7 +5983,7 @@ vā ṣapūrvasya nigame || 6,4.9 ||
 
 sāntamahataḥ saṃyogasya || 6,4.10 ||
 
-ap-tṛn-tṛc-svasṛ-naptṛ-neṣṭṛ-tvaṣṭṛ-kṣattṛ-hotṛ-potṛ-praśāstṝṇām || 6,4.11 ||
+ap-tṛn-tṛc-svasṛ-naptṛ-neṣṭṛ-tvaṣṭṛ-kṣattṛ-hotṛ-potṛ-praśāstṝṇām || 6,4.11 ||
 
 in-han-pūṣa-aryamṇāṃ śau || 6,4.12 ||
 
@@ -6165,7 +6165,7 @@ ghasi-bhasor hali ca || 6,4.100 ||
 
 hu-jhalbhyo her dhiḥ || 6,4.101 ||
 
-śru-śṛṇu-pṝ-kṛ-vṛbhyaś chandasi || 6,4.102 ||
+śru-śṛṇu-pṝ-kṛ-vṛbhyaś chandasi || 6,4.102 ||
 
 aṅitaś ca || 6,4.103 ||
 
@@ -6205,11 +6205,11 @@ ata ekahalmadhye 'nādeśāder liṭi || 6,4.120 ||
 
 thali ca seti || 6,4.121 ||
 
-tṝ-phala-bhaja-trapaś ca || 6,4.122 ||
+tṝ-phala-bhaja-trapaś ca || 6,4.122 ||
 
 radho hiṃsāyām || 6,4.123 ||
 
-vā jṝ-bhramu-trasām || 6,4.124 ||
+vā jṝ-bhramu-trasām || 6,4.124 ||
 
 phaṇāṃ ca saptānām || 6,4.125 ||
 
@@ -6511,7 +6511,7 @@ catur-anaḍuhor āmudāttaḥ || 7,1.98 ||
 
 am sambuddhau || 7,1.99 ||
 
-ṝta id-dhatoḥ || 7,1.100 ||
+ṝta id-dhatoḥ || 7,1.100 ||
 
 upadhāyāś ca || 7,1.101 ||
 
@@ -6593,7 +6593,7 @@ snu-kramor anātmanepadanimitte || 7,2.36 ||
 
 graho 'liṭi dīrghaḥ || 7,2.37 ||
 
-vṝto vā || 7,2.38 ||
+vṝto vā || 7,2.38 ||
 
 na liṅi || 7,2.39 ||
 
@@ -6627,7 +6627,7 @@ añceḥ pūjāyām || 7,2.53 ||
 
 lubho vimohane || 7,2.54 ||
 
-jṝ-vraścyoḥ ktvi || 7,2.55 ||
+jṝ-vraścyoḥ ktvi || 7,2.55 ||
 
 udito vā || 7,2.56 ||
 
@@ -7017,7 +7017,7 @@ dayater digi liṭi || 7,4.9 ||
 
 ṛcchaty-ṛ-ṛtām || 7,4.11 ||
 
-śṝ-dṝ-prāṃ hrasvo vā || 7,4.12 ||
+śṝ-dṝ-prāṃ hrasvo vā || 7,4.12 ||
 
 ke 'ṇaḥ || 7,4.13 ||
 
@@ -7183,7 +7183,7 @@ sanval laghuni caṅpare 'nag lope || 7,4.93 ||
 
 dīrgho laghoḥ || 7,4.94 ||
 
-at smṛ-dṝ-tvara-pratha-mrada-stṝ-spaśām || 7,4.95 ||
+at smṛ-dṝ-tvara-pratha-mrada-stṝ-spaśām || 7,4.95 ||
 
 vibhāṣā veṣṭiceṣṭyoḥ || 7,4.96 ||
 
@@ -7449,7 +7449,7 @@ anupasargāt phulla-kṣība-kṛśa-ullāghāḥ || 8,2.55 ||
 
 nuda-vida-unda-trā-ghrā-hrībhyo 'nyatarasyām || 8,2.56 ||
 
-na dhyā-khyā-pṝ-mūrcchi-madām || 8,2.57 ||
+na dhyā-khyā-pṝ-mūrcchi-madām || 8,2.57 ||
 
 vitto bhoga-pratyayayoḥ || 8,2.58 ||
 
@@ -7571,7 +7571,7 @@ ubhayatha rkṣu || 8,3.8 ||
 
 dīrghād aṭi samānapāde || 8,3.9 ||
 
-nṝn pe || 8,3.10 ||
+nṝn pe || 8,3.10 ||
 
 svatavān pāyau || 8,3.11 ||
 

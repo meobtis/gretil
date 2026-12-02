@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_haribhadrasUri-nyAyapravezapravRtti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_haribhadrasUri-nyAyapravezapravRtti.xml
 author: Haribhadrasūri
-source_edition: 'A.B. Dhruva: Nyāyapraveśapravṛtti. Delhi : Srisatguru Publications, 1987, 1-29.'
+source_edition: 'A.B. Dhruva: Nyāyapraveśapravṛtti. Delhi: Srisatguru Publications, 1987, 1-29.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

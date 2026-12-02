@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_tattvamImAMsA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_tattvamImAMsA.xml
-source_edition: 'Vindhyesvari Prasada Dvivedin in: Sāmkhyasaṅgrahaḥ Varanasi : The Chowkhamba Sanskrit Series Office 1920 (Chowkhamba Sanskrit Series, 50,1 [fasc. 286], pp. 179-196)'
+source_edition: 'Vindhyesvari Prasada Dvivedin in: Sāmkhyasaṅgrahaḥ Varanasi: The Chowkhamba Sanskrit Series Office 1920 (Chowkhamba Sanskrit Series, 50,1 [fasc. 286], pp. 179-196)'
 contributors:
 - 'data entry: Dhaval Patel'
 - 'contribution to GRETIL: Dhaval Patel'

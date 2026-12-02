@@ -3162,7 +3162,7 @@ vihāya saṃsāram anantaduḥkhaṃ jagāma tad viṣṇupadaṃ hi rājā // 
 
 śrīsūta uvāca:
 
-ikṣvākor vikukṣināmaputraḥ | // 26.2 //
+ikṣvākor vikukṣināmaputraḥ | 26.2 ||
 
 ## Adhyāya 26
 

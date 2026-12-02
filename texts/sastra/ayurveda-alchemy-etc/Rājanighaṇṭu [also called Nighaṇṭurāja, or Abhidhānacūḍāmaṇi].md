@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_narahari-rAjanighaNTu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_narahari-rAjanighaNTu.xml
 author: Narahari [alias Nṛsiṃha]
-source_edition: 'Calcutta 1933 : Siddheshvarayantra'
+source_edition: 'Calcutta 1933: Siddheshvarayantra'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
@@ -7461,7 +7461,13 @@ teṣāṃ rasānāṃ vasatiḥ kilāyaṃ vargaḥ prasiddho rasavarganāmnā 
 nisyandaṃ dugdhasindhāv amṛtamatha samastauṣadhīnāṃ na dohaṃ tāpāhaṃ no cikitsāmabhilaṣati rasaṃ nāpi doṣākarasya /  
 labdhvā yat sauhṛdayyaṃ jagati budhajanastena vargaḥ kṛto'smin pānīyādiḥ prasiddhiṃ vrajati manumito nāmagīrmauliratne // 14.159 //
 
-Rājanighaṇṭu, Kṣīrādivarga kṣīraṃ pīyūṣam ūdhasyaṃ dugdhaṃ stanyaṃ payo'mṛtam // 15.1 // kṣīrajaṃ dadhi tadrūpyaṃ viralaṃ mastu tajjalam // 15.2 // dadhijaṃ navanītaṃ syātsāro haiyaṃgavīnakam // 15.3 //
+Rājanighaṇṭu, Kṣīrādivarga
+
+kṣīraṃ pīyūṣam ūdhasyaṃ dugdhaṃ stanyaṃ payo'mṛtam // 15.1 //
+
+kṣīrajaṃ dadhi tadrūpyaṃ viralaṃ mastu tajjalam // 15.2 //
+
+dadhijaṃ navanītaṃ syātsāro haiyaṃgavīnakam // 15.3 //
 
 ghṛtamājyaṃ haviḥ sarpiḥ pavitraṃ navanītajam /  
 amṛtaṃ cābhighāraśca homyam āyuśca taijasam // 15.4 //
@@ -7803,7 +7809,9 @@ kuṣṭhārtikaṇḍūtivicarcikāpahaṃ lepena nānāvidhacarmadoṣanut // 
 snigdhaṃ syādiṅgudītailaṃ madhuraṃ pittanāśanam /  
 śītalaṃ kāntidaṃ balyaṃ śleṣmalaṃ keśavardhanam // 15.116 //
 
-nimbatailaṃ tu nātyuṣṇaṃ krimikuṣṭhakaphāpaham // 15.117 // ākṣaṃ svādu himaṃ keśyaṃ guru pittānilāpaham // 15.118 //
+nimbatailaṃ tu nātyuṣṇaṃ krimikuṣṭhakaphāpaham // 15.117 //
+
+ākṣaṃ svādu himaṃ keśyaṃ guru pittānilāpaham // 15.118 //
 
 śigrutailaṃ kaṭūṣṇaṃ ca vātajitkaphanāśanam /  
 tvagdoṣavraṇakaṇḍūtiśophahāri ca picchilam // 15.119 //

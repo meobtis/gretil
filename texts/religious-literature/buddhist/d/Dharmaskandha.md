@@ -613,91 +613,91 @@ evaṃ hy uktaṃ bhagavatā */*
 
 adattādāyī khalv ihaiko bhavati */* sa grāmagatam araṇyagataṃ vā pareṣām adattaṃ steyasaṃkhyātam ādatte */* idam ucyate *adattādānaṃ /*
 
-DhskM 21r1. adattādānaṃ */* yāvajjīvam adattādānād vairamaṇir upāsakasya śikṣāpadam iti tatra katarad adattaṃ katarad adattādānaṃ katamā adattādānād vairamaṇiḥ yā ucyate yāvajjīvam adattā*dā*nād vairamaṇir upāsakasya śikṣāpadam iti adattaṃ .. ///
+adattādānaṃ */* yāvajjīvam adattādānād vairamaṇir upāsakasya śikṣāpadam iti tatra katarad adattaṃ katarad adattādānaṃ katamā adattādānād vairamaṇiḥ yā ucyate yāvajjīvam adattā*dā*nād vairamaṇir upāsakasya śikṣāpadam iti adattaṃ .. ///
 
-DhskM 21r2. -te adattaṃ */* adattādānaṃ katamat\* āha paraparigṛhīte pariṣkāre paraparigṛhītasaṃjñino yat pāpacittaṃ cākuśalacittaṃ ca haraṇacittaṃ cāpaharaṇacittaṃ codgrahaṇacittaṃ ca grahaṇacittaṃ cādānacittam āsādīyanacittaṃ ca pratyupasthitaṃ bhavati tatra yat. ///
+-te adattaṃ */* adattādānaṃ katamat\* āha paraparigṛhīte pariṣkāre paraparigṛhītasaṃjñino yat pāpacittaṃ cākuśalacittaṃ ca haraṇacittaṃ cāpaharaṇacittaṃ codgrahaṇacittaṃ ca grahaṇacittaṃ cādānacittam āsādīyanacittaṃ ca pratyupasthitaṃ bhavati tatra yat. ///
 
-DhskM 21r3. -pahāram āgamya paraparigṛhīte pariṣkāre paraparigṛhītasaṃjñinaḥ yad grahaṇam udgrahaṇam ādīyanāsādīyanā haraṇāpaharaṇā saṃcintya sthānāt sthānasaṃkrāmaṇam iti yat tat karma yat prayogaṃ yā sā ūhā yad upakramaṃ yat parākramaṃ yat tad vā .. ///
+-pahāram āgamya paraparigṛhīte pariṣkāre paraparigṛhītasaṃjñinaḥ yad grahaṇam udgrahaṇam ādīyanāsādīyanā haraṇāpaharaṇā saṃcintya sthānāt sthānasaṃkrāmaṇam iti yat tat karma yat prayogaṃ yā sā ūhā yad upakramaṃ yat parākramaṃ yat tad vā .. ///
 
-DhskM 21r4. yat tat paraparigṛhīte pariṣkāre paraparigṛhītasaṃjñino grahaṇam udgrahaṇam ādīyanāsādīyanā saṃcintya sthānāt sthānasaṃkramaṇam idam ucyate adattādānaṃ */* adattādāyī bhavatīty asmād adattādānād anārato bhavaty avirato 'prativirataḥ tatrastha- ///
+yat tat paraparigṛhīte pariṣkāre paraparigṛhītasaṃjñino grahaṇam udgrahaṇam ādīyanāsādīyanā saṃcintya sthānāt sthānasaṃkramaṇam idam ucyate adattādānaṃ */* adattādāyī bhavatīty asmād adattādānād anārato bhavaty avirato 'prativirataḥ tatrastha- ///
 
-DhskM 21r5. -taṃ vety antaragataḥ prākārasya */* araṇyagataṃ veti bahiḥ prakārasya */* a*da*ttam iti paraparigṛ*hī*taṃ stenam ādatte ti paraparigṛhītam adattam ādatte atyantam amuktam aniḥsṛṣṭam apratiniḥsṛṣṭam api khalu steyam ucyate paracitto 'pahārakaḥ tena .. ///
+-taṃ vety antaragataḥ prākārasya */* araṇyagataṃ veti bahiḥ prakārasya */* a*da*ttam iti paraparigṛ*hī*taṃ stenam ādatte ti paraparigṛhītam adattam ādatte atyantam amuktam aniḥsṛṣṭam apratiniḥsṛṣṭam api khalu steyam ucyate paracitto 'pahārakaḥ tena .. ///
 
-DhskM 21r6. -sṛṣṭam apratiniḥsṛṣṭam api khalu yat paraparigṛhītaṃ pariṣkāram adattam api tat\* stainyam api tat\* saṃkhyātam api tat\* tad ucyate adattastainyaṃ saṃkhyātam ādatte // adattādānāt prativirato bhavatīty asmād adattādānād upāsakas*ya* + + + y. ///
+-sṛṣṭam apratiniḥsṛṣṭam api khalu yat paraparigṛhītaṃ pariṣkāram adattam api tat\* stainyam api tat\* saṃkhyātam api tat\* tad ucyate adattastainyaṃ saṃkhyātam ādatte // adattādānāt prativirato bhavatīty asmād adattādānād upāsakas*ya* + + + y. ///
 
-DhskM 21r7. -saṃkhyātaḥ saṃvṛtaḥ tatra yā akriyā akaraṇam anadhyācāro 'nadhyāpattir anadhyāpadanam\* velā setur vairamaṇī sthitir anatikramo 'vyatikramo 'vyatikramaṇatā tad ucyate yāvajjīvam adattādānād vairamaṇir upāsakasya ///
+-saṃkhyātaḥ saṃvṛtaḥ tatra yā akriyā akaraṇam anadhyācāro 'nadhyāpattir anadhyāpadanam\* velā setur vairamaṇī sthitir anatikramo 'vyatikramo 'vyatikramaṇatā tad ucyate yāvajjīvam adattādānād vairamaṇir upāsakasya ///
 
-DhskM 21r8. -mithyācārād vairamaṇir upāsakasya śikṣāpadam iti kāmamithyācāraḥ katamaḥ */* evaṃ hy uktaṃ bhagavatā kāmamithyācārī khalv ihaiko bhavati sa yās tā bhavanti parastriyaḥ parabhāryās tadyathā mātṛrakṣitā vā pitṛ*rākṣitā vā* ///
+-mithyācārād vairamaṇir upāsakasya śikṣāpadam iti kāmamithyācāraḥ katamaḥ */* evaṃ hy uktaṃ bhagavatā kāmamithyācārī khalv ihaiko bhavati sa yās tā bhavanti parastriyaḥ parabhāryās tadyathā mātṛrakṣitā vā pitṛ*rākṣitā vā* ///
 
-DhskM 21r9. śvaśrūrakṣitā vā ś*v*aśurarakṣitā vā jñātirakṣitā vā jātirakṣitā vā gotrarakṣitā vā sadaṇḍāḥ / sāvaraṇāḥ *sadaṇḍāvaraṇā* antato mālāguṇaparikṣiptā / api tadrūpāsu sahasā balenānupraskandya kāmeṣu cāritram āpadyaty ayam ucya*te* ///
+śvaśrūrakṣitā vā ś*v*aśurarakṣitā vā jñātirakṣitā vā jātirakṣitā vā gotrarakṣitā vā sadaṇḍāḥ / sāvaraṇāḥ *sadaṇḍāvaraṇā* antato mālāguṇaparikṣiptā / api tadrūpāsu sahasā balenānupraskandya kāmeṣu cāritram āpadyaty ayam ucya*te* ///
 
-DhskM 21r10. khalv ihaiko bhavatīty asmāt kāmamithyācārād anārato bhavaty anuparato 'virato 'prativirataḥ tad ucyate kāmamithyā*cā*rī khalu bhavatīti // yās tā bhavanti parastriyo parabhāryā iti sapta puruṣasya bhāryāḥ */* katamā sapta tadyathā ///
+khalv ihaiko bhavatīty asmāt kāmamithyācārād anārato bhavaty anuparato 'virato 'prativirataḥ tad ucyate kāmamithyā*cā*rī khalu bhavatīti // yās tā bhavanti parastriyo parabhāryā iti sapta puruṣasya bhāryāḥ */* katamā sapta tadyathā ///
 
-DhskM 21r11. paṭavāsinī samajīvikā tatkṣaṇikā ca */* udakadattā katamā yā strī kumārikā vā puruṣasya mātāpitṛbhyām udakenānupradattā bhavati iyaṃ te bhāryā bhaviṣyati prajāpatī iyam ucyate udakadattā // dhanakrītā ka*tamā* ///
+paṭavāsinī samajīvikā tatkṣaṇikā ca */* udakadattā katamā yā strī kumārikā vā puruṣasya mātāpitṛbhyām udakenānupradattā bhavati iyaṃ te bhāryā bhaviṣyati prajāpatī iyam ucyate udakadattā // dhanakrītā ka*tamā* ///
 
-DhskM 21r12. -nakrītā bhavati iyaṃ me bhāryā bhaviṣyati prajāpatī sā tasya bhāryā bhavati prajāpatī iyam ucyate dhanakrītā / dhvajāhṛtā yathā tāvac caurāḥ pararāṣṭraṃ paraviṣayaṃ gatvā svaṃ śirodhvajaṃ kṛtvā striyaṃ kumārikāṃ vāharanti ///
+-nakrītā bhavati iyaṃ me bhāryā bhaviṣyati prajāpatī sā tasya bhāryā bhavati prajāpatī iyam ucyate dhanakrītā / dhvajāhṛtā yathā tāvac caurāḥ pararāṣṭraṃ paraviṣayaṃ gatvā svaṃ śirodhvajaṃ kṛtvā striyaṃ kumārikāṃ vāharanti ///
 
-DhskM 21r13. -mi dhvajāhṛtā yathā tāvad rājā ajitaṃ jayaṃ jitam adhyāvasan yathā gṛhītikām utsṛjati / tatra puruṣo rājñaḥ śirodhvajaṃ kṛtvā striyaṃ kumārikāṃ vāharati iyaṃ me bhāryā bhaviṣyati prajāpatī sa tasya bhā*ryā* ///
+-mi dhvajāhṛtā yathā tāvad rājā ajitaṃ jayaṃ jitam adhyāvasan yathā gṛhītikām utsṛjati / tatra puruṣo rājñaḥ śirodhvajaṃ kṛtvā striyaṃ kumārikāṃ vāharati iyaṃ me bhāryā bhaviṣyati prajāpatī sa tasya bhā*ryā* ///
 
-DhskM 21v1. *ccha*ndavāsinī katamā yā strī svayā śraddhayā svena premṇā svena prasādena puruṣam upasaṃkramyaivam āha / āryaputro me svāmī bhavaty aham āryaputrasya bhāryā bhaviṣyāmi / prajāpatī iyam ucyate cchandavāsinī */* pa*ṭavāsinī* ///
+*ccha*ndavāsinī katamā yā strī svayā śraddhayā svena premṇā svena prasādena puruṣam upasaṃkramyaivam āha / āryaputro me svāmī bhavaty aham āryaputrasya bhāryā bhaviṣyāmi / prajāpatī iyam ucyate cchandavāsinī */* pa*ṭavāsinī* ///
 
-DhskM 21v2. -pasaṃkramyaivam āha āryaputro me bhaktācchādanam anuprayacchatv ahaṃ āryaputrasya bhāryā bhaviṣyāmi prajāpatī iyam ucyate paṭavāsinī */* samajīvikā katamā / yā strī puruṣam upasaṃkramyaiva*m āha* ///
+-pasaṃkramyaivam āha āryaputro me bhaktācchādanam anuprayacchatv ahaṃ āryaputrasya bhāryā bhaviṣyāmi prajāpatī iyam ucyate paṭavāsinī */* samajīvikā katamā / yā strī puruṣam upasaṃkramyaiva*m āha* ///
 
-DhskM 21v3. dhanaṃ tad ekadhye sannicayaṃ gacchatu ye cāsmākaṃ krīḍatāṃ ramatā*ṃ* paricārayatāṃ putrā bhaviṣyanti pautrā vā te 'smākaṃ mṛtānāṃ kālagatānāṃ śrāddham anupradāsyanti sā tasya bhāryā bhavati prajāpatī ///
+dhanaṃ tad ekadhye sannicayaṃ gacchatu ye cāsmākaṃ krīḍatāṃ ramatā*ṃ* paricārayatāṃ putrā bhaviṣyanti pautrā vā te 'smākaṃ mṛtānāṃ kālagatānāṃ śrāddham anupradāsyanti sā tasya bhāryā bhavati prajāpatī ///
 
-DhskM 21v4. .. .. .ikī // mātṛrakṣiteti yasyā striyāḥ kumārikāyā vā pitā svāmī vā unmatto bhavati kṣiptacittaḥ pararāṣṭraṃ paraviṣayaṃ vā niṣpalāno bhavati sā mātur antike prativasati sa mā*tṛ* ///
+.. .. .ikī // mātṛrakṣiteti yasyā striyāḥ kumārikāyā vā pitā svāmī vā unmatto bhavati kṣiptacittaḥ pararāṣṭraṃ paraviṣayaṃ vā niṣpalāno bhavati sā mātur antike prativasati sa mā*tṛ* ///
 
-DhskM 21v5. *go*pitā sugopitā mātrapare apratisaṃviditaṃ kāmeṣu cāritram āpatsya*n*ta iti iyam ucyate mātṛrakṣitā */* yathā mātṛrakṣitā evaṃ pitṛrakṣitā // bhrātṛrakṣitā katamā / yasya stri*yāḥ* ///
+*go*pitā sugopitā mātrapare apratisaṃviditaṃ kāmeṣu cāritram āpatsya*n*ta iti iyam ucyate mātṛrakṣitā */* yathā mātṛrakṣitā evaṃ pitṛrakṣitā // bhrātṛrakṣitā katamā / yasya stri*yāḥ* ///
 
-DhskM 21v6. *mātā*pitarau svāmī vā mṛto bhavati kālagataḥ unmatto vā bhavati kṣiptacittaḥ pararāṣṭraṃ paraviṣayaṃ niṣpalāno bhavati sā bhrātur antike prativasati sā bhrātrā rakṣitā ///
+*mātā*pitarau svāmī vā mṛto bhavati kālagataḥ unmatto vā bhavati kṣiptacittaḥ pararāṣṭraṃ paraviṣayaṃ niṣpalāno bhavati sā bhrātur antike prativasati sā bhrātrā rakṣitā ///
 
-DhskM 21v7. *sugo*pitā mātrapare apratisaṃviditaṃ kāmeṣu cāritram āpatsyanta iti iyam ucyate bhrātṛrakṣitā */* yathā bhrātṛrakṣitā evaṃ bhaginīrakṣitā // śvaśrūrakṣitā katamā + + ///
+*sugo*pitā mātrapare apratisaṃviditaṃ kāmeṣu cāritram āpatsyanta iti iyam ucyate bhrātṛrakṣitā */* yathā bhrātṛrakṣitā evaṃ bhaginīrakṣitā // śvaśrūrakṣitā katamā + + ///
 
-DhskM 21v8. p.ā mātāpitarau svāmī vā mṛto bhavati kālagata unmatto vā bhavati kṣiptacittaḥ pararāṣṭraṃ paraviṣayaṃ vā niṣpalāno bhavati sā śvaśrvā antike prativasati vasava- ///
+p.ā mātāpitarau svāmī vā mṛto bhavati kālagata unmatto vā bhavati kṣiptacittaḥ pararāṣṭraṃ paraviṣayaṃ vā niṣpalāno bhavati sā śvaśrvā antike prativasati vasava- ///
 
-DhskM 21v9. trasya sā śvaśrvā rakṣitā bhavati surakṣitā gopitā sugopitā mātrapare apratisaṃviditaṃ kāmeṣu cāritram āpatsyanta iti iyam ucyate śvaśrūrakṣitā // yathā ś*vaśrūrakṣitā* ///
+trasya sā śvaśrvā rakṣitā bhavati surakṣitā gopitā sugopitā mātrapare apratisaṃviditaṃ kāmeṣu cāritram āpatsyanta iti iyam ucyate śvaśrūrakṣitā // yathā ś*vaśrūrakṣitā* ///
 
-DhskM 21v10. *jñātira*kṣitā katamā / jñātaya ucyante yāvad ā saptamaṃ mātāmahaṃ pitāmahaṃ yugam upādāya yasyā striyaḥ kumārikāyā vā pūrva*va*t\* // jātirakṣitā katamā / jāta*ya ucyante* ///
+*jñātira*kṣitā katamā / jñātaya ucyante yāvad ā saptamaṃ mātāmahaṃ pitāmahaṃ yugam upādāya yasyā striyaḥ kumārikāyā vā pūrva*va*t\* // jātirakṣitā katamā / jāta*ya ucyante* ///
 
-DhskM 22r1. *vai*śyāḥ śūdrāḥ yasyā striyāḥ kumārikāyā vā pūrvavat\* // gotrarakṣitā katamā / gotrā ucyante kautsā vātsāś śāṇḍilyā bhāradvājā upapaṃcakāḥ yasyā striyāḥ kumārikāyā vā mā*tā* ///
+*vai*śyāḥ śūdrāḥ yasyā striyāḥ kumārikāyā vā pūrvavat\* // gotrarakṣitā katamā / gotrā ucyante kautsā vātsāś śāṇḍilyā bhāradvājā upapaṃcakāḥ yasyā striyāḥ kumārikāyā vā mā*tā* ///
 
-DhskM 22r2. *kā*lagataḥ unmattaḥ kṣiptacittaḥ vedanābhitunno vā pararāṣṭraṃ paraviṣayaṃ vā niṣpalāno bhavati sā gotrāṇām antike prativasati gotrai rakṣitā bhavati surakṣitā gopitā ///
+*kā*lagataḥ unmattaḥ kṣiptacittaḥ vedanābhitunno vā pararāṣṭraṃ paraviṣayaṃ vā niṣpalāno bhavati sā gotrāṇām antike prativasati gotrai rakṣitā bhavati surakṣitā gopitā ///
 
-DhskM 22r3. *apratisaṃvidi*taṃ kāme*ṣu* cāritram āpatsyanta iti iyam ucyate gotrarakṣitā // sadaṇḍā iti yā sā bhavati gūḍhikā na evaṃ yathā veśī nāpy evaṃ yathā kulastrī saced enaṃ rājā jānīyāt tāṃ + ///
+*apratisaṃvidi*taṃ kāme*ṣu* cāritram āpatsyanta iti iyam ucyate gotrarakṣitā // sadaṇḍā iti yā sā bhavati gūḍhikā na evaṃ yathā veśī nāpy evaṃ yathā kulastrī saced enaṃ rājā jānīyāt tāṃ + ///
 
-DhskM 22r4. -dhnīyād vā pravāsayed vā hiraṇyadaṇḍaṃ vānupradāpayed iyaṃ ucyate sadaṇḍāḥ */* sāvaraṇā iti yathā tāvad āryeṇa vā āryaputreṇa vā āvṛtā bhavaty api khalu yā etāḥ pa + + ///
+-dhnīyād vā pravāsayed vā hiraṇyadaṇḍaṃ vānupradāpayed iyaṃ ucyate sadaṇḍāḥ */* sāvaraṇā iti yathā tāvad āryeṇa vā āryaputreṇa vā āvṛtā bhavaty api khalu yā etāḥ pa + + ///
 
-DhskM 22r5. -varaṇāḥ sadaṇḍāvaraṇāḥ kiṃ kāraṇam atonidānaṃ hi puruṣo 'dhigacchati vadhaṃ vā bandhanaṃ vā jyāniṃ vā grahaṇaṃ vā // antato mālāguṇaparikṣiptā apīti yathā tāva- ///
+-varaṇāḥ sadaṇḍāvaraṇāḥ kiṃ kāraṇam atonidānaṃ hi puruṣo 'dhigacchati vadhaṃ vā bandhanaṃ vā jyāniṃ vā grahaṇaṃ vā // antato mālāguṇaparikṣiptā apīti yathā tāva- ///
 
-DhskM 22r6. *ka*ṇṭheguṇena vā candanacūrṇena vā vilepanapuṭena vā anyatamānyatamena vā kenacit pratigṛhītā bhavati iyam ucyate mālāguṇaparikṣiptā // api khalu sarv. + ///
+*ka*ṇṭheguṇena vā candanacūrṇena vā vilepanapuṭena vā anyatamānyatamena vā kenacit pratigṛhītā bhavati iyam ucyate mālāguṇaparikṣiptā // api khalu sarv. + ///
 
-DhskM 22r7. -riṇī bhikṣuṇikā carikā parivrājikā vratapadadharmajīvinī yathā tāvat puruṣaḥ svāṃ prajāpatīm anujānīte gaccha bhadre cara brahmacaraṃs (sic) tasyā tena vratasamādā .. ///
+-riṇī bhikṣuṇikā carikā parivrājikā vratapadadharmajīvinī yathā tāvat puruṣaḥ svāṃ prajāpatīm anujānīte gaccha bhadre cara brahmacaraṃs (sic) tasyā tena vratasamādā .. ///
 
-DhskM 22r8. -ya saṃsparśaṃ samāpadyate dvayadvayasamāpattiṃ vāpadyate kāmamithyācārāṃ svaṃ vā punar pāram anaṅge vijñapayann āpadyate kāmamithyācāraṃ */* asmāt kāmamithyācārā ///
+-ya saṃsparśaṃ samāpadyate dvayadvayasamāpattiṃ vāpadyate kāmamithyācārāṃ svaṃ vā punar pāram anaṅge vijñapayann āpadyate kāmamithyācāraṃ */* asmāt kāmamithyācārā ///
 
-DhskM 22r9. bhavaty uparato virataḥ saṃvṛtaḥ tatra yā akriyā akaraṇam anācāro 'nadhyāpattir anadhyāpadanaṃ velā setur vairamaṇī sthitir anatikramo 'vyatikramaṇatā tad ya ///
+bhavaty uparato virataḥ saṃvṛtaḥ tatra yā akriyā akaraṇam anācāro 'nadhyāpattir anadhyāpadanaṃ velā setur vairamaṇī sthitir anatikramo 'vyatikramaṇatā tad ya ///
 
-DhskM 22r10. -mithyācārād vairamaṇiḥ śikṣāpadam iti // ṛ // yāvajjīvaṃ mṛṣāvādād vairamaṇir upāsakasya śikṣāpadam iti mṛṣāvādaḥ katamaḥ evaṃ hy uktaṃ bhagavatā ///
+-mithyācārād vairamaṇiḥ śikṣāpadam iti // ṛ // yāvajjīvaṃ mṛṣāvādād vairamaṇir upāsakasya śikṣāpadam iti mṛṣāvādaḥ katamaḥ evaṃ hy uktaṃ bhagavatā ///
 
-DhskM 22v1. sa sabhāgato vā parṣanmadhyagato vā rājakulamadhyagato vā yuktakulamadhyagato vā jñātikulamadhyagato vā sākṣīpṛṣṭaḥ san haṃ bhoḥ puruṣa yaj jānīṣe tad vada yan na jānīṣe tan mā vo*caḥ* ///
+sa sabhāgato vā parṣanmadhyagato vā rājakulamadhyagato vā yuktakulamadhyagato vā jñātikulamadhyagato vā sākṣīpṛṣṭaḥ san haṃ bhoḥ puruṣa yaj jānīṣe tad vada yan na jānīṣe tan mā vo*caḥ* ///
 
-DhskM 22v2. tan mā vocaḥ so 'jānaka eva saṃjānāmīty āha / apaśyaka eva saṃpaśyāmīty āha / jānann ena san na jānāmīty āha paśyann eva san\* na paśyāmīty āha ity ātmaheto paraheto āmiṣakiṃci*tka* ///
+tan mā vocaḥ so 'jānaka eva saṃjānāmīty āha / apaśyaka eva saṃpaśyāmīty āha / jānann ena san na jānāmīty āha paśyann eva san\* na paśyāmīty āha ity ātmaheto paraheto āmiṣakiṃci*tka* ///
 
-DhskM 22v3. *mṛṣāvā*dād aprativirato bhavatīty asmān mṛṣāvādād anārato bhavaty anuparataḥ avirato 'prativirataḥ tatrasthas tena samanvāgataḥ tenāha mṛṣāvādī khalu bhavatīti */* sabhāgato veti ///
+*mṛṣāvā*dād aprativirato bhavatīty asmān mṛṣāvādād anārato bhavaty anuparataḥ avirato 'prativirataḥ tatrasthas tena samanvāgataḥ tenāha mṛṣāvādī khalu bhavatīti */* sabhāgato veti ///
 
-DhskM 22v4. -bhā rāṣṭrasabhā ca / tatrāsau gataś ca bhavati samāgataś ca / samavahitaḥ saṃmukhībhūtaḥ tenāha sabhāgata iti // parṣadgato veti catasraḥ parṣadaḥ tadyathā kṣatriyaparṣad brāhmaṇa ///
+-bhā rāṣṭrasabhā ca / tatrāsau gataś ca bhavati samāgataś ca / samavahitaḥ saṃmukhībhūtaḥ tenāha sabhāgata iti // parṣadgato veti catasraḥ parṣadaḥ tadyathā kṣatriyaparṣad brāhmaṇa ///
 
-DhskM 22v5. -rṣat tatrāsau gataś ca bhavati samāgataś ca samavahitaḥ saṃmukhībhūtaḥ tenāha parṣadgata iti // rājakulamadhyagato veti āha rājāmātyapariṣat sanniṣaṇṇā bhavati ///
+-rṣat tatrāsau gataś ca bhavati samāgataś ca samavahitaḥ saṃmukhībhūtaḥ tenāha parṣadgata iti // rājakulamadhyagato veti āha rājāmātyapariṣat sanniṣaṇṇā bhavati ///
 
-DhskM 22v6. -ti samāgataś ca samavahitaḥ saṃmukhībhūtaḥ tenāha rājakulamadhyagata iti // yuktakulamadhyagato veti yuktaparṣat sanniṣaṇṇā bhavati sannipatitā tatrāsau ///
+-ti samāgataś ca samavahitaḥ saṃmukhībhūtaḥ tenāha rājakulamadhyagata iti // yuktakulamadhyagato veti yuktaparṣat sanniṣaṇṇā bhavati sannipatitā tatrāsau ///
 
-DhskM 22v7. -hitaḥ saṃmukhībhūtaḥ tenāha yuktakulamadhyagata iti // jñātikulamadhyagato veti āha jñātayaḥ sanniṣaṇṇā bhavanti sannipatitā tatrāsau gataś ca bha*vati* ///
+-hitaḥ saṃmukhībhūtaḥ tenāha yuktakulamadhyagata iti // jñātikulamadhyagato veti āha jñātayaḥ sanniṣaṇṇā bhavanti sannipatitā tatrāsau gataś ca bha*vati* ///
 
-DhskM 22v8. saṃmukhībhūtaḥ tenāha jñātikulamadhyagata iti // sākṣīpṛṣṭaḥ sann iti sākṣī adhīṣṭaḥ sann āsādito vā nipātitaḥ */* haṃ bho puruṣa iti upaihi upagaccha yatne .. ///
+saṃmukhībhūtaḥ tenāha jñātikulamadhyagata iti // sākṣīpṛṣṭaḥ sann iti sākṣī adhīṣṭaḥ sann āsādito vā nipātitaḥ */* haṃ bho puruṣa iti upaihi upagaccha yatne .. ///
 
-DhskM 22v9. -ya prajñapaya prasthāpaya prakāśaya yatne na dṛṣṭaṃ na śrutaṃ na mataṃ na vijñātaṃ taṃ mā vakṣva mā deśaya mā prajñapaya mā prasthāpaya mā prakāśaya */* so 'jānann eva saṃjā + ///
+-ya prajñapaya prasthāpaya prakāśaya yatne na dṛṣṭaṃ na śrutaṃ na mataṃ na vijñātaṃ taṃ mā vakṣva mā deśaya mā prajñapaya mā prasthāpaya mā prakāśaya */* so 'jānann eva saṃjā + ///
 
-DhskM 22v10. -mīty āha / śrotravijñānānubhūtaṃ śrotravijñānaprativijñaptaṃ sa vinidhāya saṃjñāṃ vinidhāya kṣāntiṃ ruciṃ matiṃ prekṣāṃ dṛṣṭiṃ na me śrutam ity āha / evam ajānann eva sañjānāmīty ā*ha* ///
+-mīty āha / śrotravijñānānubhūtaṃ śrotravijñānaprativijñaptaṃ sa vinidhāya saṃjñāṃ vinidhāya kṣāntiṃ ruciṃ matiṃ prekṣāṃ dṛṣṭiṃ na me śrutam ity āha / evam ajānann eva sañjānāmīty ā*ha* ///
 
 18\. (maitrī cetaḥsamadhiḥ) + + + + + + payikaṃ pratirūpaṃ pradakṣiṇam ni + + + ṃga saṃbhāraṃ */* etac cittam eṣā tāvan maitrī cetaḥsamādhir iti vaktavyā */* tathā samāpannasya yac cittaṃ manovijñānam idam ucyate maitrīsahagata*m cittaṃ / yā cetanā saṃceta*nā abhisaṃcetanā cetitaṃ cetanāgataṃ cittābhisaṃskārā manaskarma idam ucyate maitrīsahabhuvaṃ karma */* yaś cetaso 'dhimokṣo 'dhimuktir adhimucyanatāyam ucyate maitrīsahabhuvo 'dhimokṣaḥ */* yad a*pi tathā samāpannasya* vedanā vā saṃjñā vā cchando vā sneho vā manasikāro vā smṛtir vā samādhir vā prajñā vā itīme 'pi dharmā maitrīsahabhuvaḥ */* tat sarva ime dharmā maitrī cetaḥsamādhir iti vaktavyāḥ */*
 
@@ -723,42 +723,42 @@ ime 'pi dharmā apramāṇamaitrīsahabhuvaḥ */* tat sarva ime dharmāḥ apra
 
 karuṇā katamā */* āha / duḥkhitā bata satvā iti + + + + + + + + yac caiveme pravivekajā adhyātmasamutthitāḥi pratisaṃkhyāya samutpannāḥ kuśalā rūpapratisaṃyuktā arttiarttīyanā duḥkhaduḥkhāyanā karuṇākaruṇāyanā + + + + + + + +
 
-DhskM 27r1. -ṇāsaṃprayuktā ca yā vedanā saṃjñā saṃskārā vijñānaṃ tataḥ samutthitaṃ kāyakarma vākkarma tatsamutthitāś cittaviprayuktāḥ saṃskārā iyam ucyate karuṇā ///
+-ṇāsaṃprayuktā ca yā vedanā saṃjñā saṃskārā vijñānaṃ tataḥ samutthitaṃ kāyakarma vākkarma tatsamutthitāś cittaviprayuktāḥ saṃskārā iyam ucyate karuṇā ///
 
-DhskM 27r2. -ś cāpramāṇaś ca */* katamaḥ prayogaḥ parīttasya karuṇācetaḥsamādheḥ kathaṃ prayuktaś ca punaḥ parīttaṃ karuṇaṃ cetaḥsamādhiṃ samāpadyate āha yathā khalv ihaikaty. ///
+-ś cāpramāṇaś ca */* katamaḥ prayogaḥ parīttasya karuṇācetaḥsamādheḥ kathaṃ prayuktaś ca punaḥ parīttaṃ karuṇaṃ cetaḥsamādhiṃ samāpadyate āha yathā khalv ihaikaty. ///
 
-DhskM 27r3. tadyathā mātā vā pitā vā bhrātā vā bhaginī vā anyatamānyatamo mitrajñātisālohito vā sa ebhiḥ parīttaiḥ parīttaṃ karuṇāsahagataṃ cittam āsthāpayati saṃsthāpaya*ti* ///
+tadyathā mātā vā pitā vā bhrātā vā bhaginī vā anyatamānyatamo mitrajñātisālohito vā sa ebhiḥ parīttaiḥ parīttaṃ karuṇāsahagataṃ cittam āsthāpayati saṃsthāpaya*ti* ///
 
-DhskM 27r4. -ti vyupaśamayati ekotīkurute samādhatte parīttaṃ duḥkhitā bata satvā iti tasyaibhiḥ parīttaiḥ parīttaṃ karuṇāsahagataṃ cittam upasthāpayataḥ damayataḥ śamayato ///
+-ti vyupaśamayati ekotīkurute samādhatte parīttaṃ duḥkhitā bata satvā iti tasyaibhiḥ parīttaiḥ parīttaṃ karuṇāsahagataṃ cittam upasthāpayataḥ damayataḥ śamayato ///
 
-DhskM 27r5. -taḥ tac cittaṃ vikṣipyate vistareṇa yathā maitrāyām uktaṃ // muditā katamā / āha modantāṃ bata satvā iti evaṃ manasikurvataḥ yān naiṣkramyapraviveka .. ///
+-taḥ tac cittaṃ vikṣipyate vistareṇa yathā maitrāyām uktaṃ // muditā katamā / āha modantāṃ bata satvā iti evaṃ manasikurvataḥ yān naiṣkramyapraviveka .. ///
 
-DhskM 27r6. kuśalā rūpapratisaṃyuktāḥ cetasa āmodanā pramodanābhipramodanā / muditā modanā āttamanaskatā sumanaskatā saumanasyaṃ ārabdhi .. ///
+kuśalā rūpapratisaṃyuktāḥ cetasa āmodanā pramodanābhipramodanā / muditā modanā āttamanaskatā sumanaskatā saumanasyaṃ ārabdhi .. ///
 
-DhskM 27r7. -m audbilyāyitatvaṃ prītiḥ prītyāyitatvaṃ ucyate muditā */* api khalu muditā muditāsaṃprayuktā ca yā vedanā saṃjñā saṃskārā vijñānaṃ tataḥ sa*mutthitaṃ* ///
+-m audbilyāyitatvaṃ prītiḥ prītyāyitatvaṃ ucyate muditā */* api khalu muditā muditāsaṃprayuktā ca yā vedanā saṃjñā saṃskārā vijñānaṃ tataḥ sa*mutthitaṃ* ///
 
-DhskM 27r8. -ttaviprayuktāḥ saṃskārā iyam ucyate muditā */* muditā khalu cetaḥsamādhiḥ dvividhaḥ parīttaś cāpramāṇaś ca */* kataraḥ prayogaḥ parīttasya muditasya cetaḥsa*mādheḥ* ///
+-ttaviprayuktāḥ saṃskārā iyam ucyate muditā */* muditā khalu cetaḥsamādhiḥ dvividhaḥ parīttaś cāpramāṇaś ca */* kataraḥ prayogaḥ parīttasya muditasya cetaḥsa*mādheḥ* ///
 
-DhskM 27r9. -samādhiṃ samāpadyate āha yathā khalv ihaikatyasya ye satvā bhavanti iṣṭāḥ kāntāḥ priyā manaāpās tadyathā mātā vā pitā vā bhrātā vā bhaginī vā anyata*mānyatamo* ///
+-samādhiṃ samāpadyate āha yathā khalv ihaikatyasya ye satvā bhavanti iṣṭāḥ kāntāḥ priyā manaāpās tadyathā mātā vā pitā vā bhrātā vā bhaginī vā anyata*mānyatamo* ///
 
-DhskM 27r10. ebhiḥ parīttaiḥ satvaiḥ parīttaṃ muditāsahabhuvaṃ cittam āsthāpayati saṃsthāpayaty upasthāpayati damayati śamayati vyupaśamayati ekotīkaroti samā ///
+ebhiḥ parīttaiḥ satvaiḥ parīttaṃ muditāsahabhuvaṃ cittam āsthāpayati saṃsthāpayaty upasthāpayati damayati śamayati vyupaśamayati ekotīkaroti samā ///
 
-DhskM 27v1. tasyaibhiḥ parīttaiḥ satvaiḥ parīttaṃ muditāsahagataṃ cittam āsthāpayataḥ saṃsthāpayataḥ *upasthāpayataḥ* damayataḥ śamayato vyupaśamayataḥ ekotīkurvataḥ samādadhataḥ tac cittaṃ vikṣipya*ti* ///
+tasyaibhiḥ parīttaiḥ satvaiḥ parīttaṃ muditāsahagataṃ cittam āsthāpayataḥ saṃsthāpayataḥ *upasthāpayataḥ* damayataḥ śamayato vyupaśamayataḥ ekotīkurvataḥ samādadhataḥ tac cittaṃ vikṣipya*ti* ///
 
-DhskM 27v2. -tamā āha satvā ity evaṃ manasikurvataḥ yan naiṣkramyapravivekadhyānasamutthitā pratisaṃkhyāya samutpannā kuśalā rūpapratisaṃyuktā cittasamatā cittaprasannatā cetaso 'nābho ///
+-tamā āha satvā ity evaṃ manasikurvataḥ yan naiṣkramyapravivekadhyānasamutthitā pratisaṃkhyāya samutpannā kuśalā rūpapratisaṃyuktā cittasamatā cittaprasannatā cetaso 'nābho ///
 
-DhskM 27v3. -lūpekṣāsaṃprayuktā ca yā vedanā saṃjñā saṃskārā vijñānaṃ tataḥ samutthitaṃ kāyakarma vākkarma tataḥ samutthitāś cittaviprayuktāḥ saṃskārā iyam ucyate upekṣā */* kataraḥ prayo*gaḥ* ///
+-lūpekṣāsaṃprayuktā ca yā vedanā saṃjñā saṃskārā vijñānaṃ tataḥ samutthitaṃ kāyakarma vākkarma tataḥ samutthitāś cittaviprayuktāḥ saṃskārā iyam ucyate upekṣā */* kataraḥ prayo*gaḥ* ///
 
-DhskM 27v4. -ś ca punar upekṣāṃ samādhiṃ samāpadyate āha / yathā khalv ihaikatyasya satvā bhavantīṣṭāḥ kāntāḥ priyā manaāpās tadyathā mātā vā pitā vā bhrātā vā bhaginī vā anyatamānyata*mo* ///
+-ś ca punar upekṣāṃ samādhiṃ samāpadyate āha / yathā khalv ihaikatyasya satvā bhavantīṣṭāḥ kāntāḥ priyā manaāpās tadyathā mātā vā pitā vā bhrātā vā bhaginī vā anyatamānyata*mo* ///
 
-DhskM 27v5. -syaivaṃ bhavati iyaṃ mātā vā pitā vā bhrātā vā bhaginī vā anyatamānyatamo vā mitrajñātisālohito vā kāmam anyatra satvaḥ satva ity adhimukto bhavati tadyathā ///
+-syaivaṃ bhavati iyaṃ mātā vā pitā vā bhrātā vā bhaginī vā anyatamānyatamo vā mitrajñātisālohito vā kāmam anyatra satvaḥ satva ity adhimukto bhavati tadyathā ///
 
-DhskM 27v6. -t sa tatra paśyet\* sālān vā tālān vā naktamālān vā aśvatthoduṃbaranyagrodhān vā tasya naivaṃ bhavati ime 'tra sālā vā tālā vā naktamālā vā aśvatthoduṃ*bara* ///
+-t sa tatra paśyet\* sālān vā tālān vā naktamālān vā aśvatthoduṃbaranyagrodhān vā tasya naivaṃ bhavati ime 'tra sālā vā tālā vā naktamālā vā aśvatthoduṃ*bara* ///
 
-DhskM 27v7. -mukto bhavati / evaṃ evaihaikatyasya ye satvā bhavanti iṣṭāḥ kāntā vistareṇa yāvaj jñātisālohitaḥ tasya naivaṃ bhavatīyaṃ mama mātā vā pitā vā bhrāta vā ///
+-mukto bhavati / evaṃ evaihaikatyasya ye satvā bhavanti iṣṭāḥ kāntā vistareṇa yāvaj jñātisālohitaḥ tasya naivaṃ bhavatīyaṃ mama mātā vā pitā vā bhrāta vā ///
 
-DhskM 27v8. -tisālohito vā kāmam anyatra satvaḥ satva ity adhimukto bhavati ayaṃ prayogaḥ upekṣasya cetaḥsamādher evaṃ prayuktaś ca punar upekṣaḥ cetaḥsamādhiḥ saṃpadyate ///
+-tisālohito vā kāmam anyatra satvaḥ satva ity adhimukto bhavati ayaṃ prayogaḥ upekṣasya cetaḥsamādher evaṃ prayuktaś ca punar upekṣaḥ cetaḥsamādhiḥ saṃpadyate ///
 
-DhskM 27v9. -ś cāpramāṇaś ca */* kataraḥ prayogaḥ parīttasyopekṣasya cetaḥsamādheḥ kathaṃ prayuktaś ca punaḥ parīttam upekṣācetaḥsamādhiṃ samāpadyate āha / yathā khalv ihaikatya*sya* ///
+-ś cāpramāṇaś ca */* kataraḥ prayogaḥ parīttasyopekṣasya cetaḥsamādheḥ kathaṃ prayuktaś ca punaḥ parīttam upekṣācetaḥsamādhiṃ samāpadyate āha / yathā khalv ihaikatya*sya* ///
 
-DhskM 27v10. vistareṇa yāvaj jñātisālohitaṃ sa ebhiḥ parīttaiḥ satvaiḥ parīttam upekṣāsahagataṃ cittam āsthāpayati saṃsthāpayaty upasthāpayati damayati śama*yati* ///
+vistareṇa yāvaj jñātisālohitaṃ sa ebhiḥ parīttaiḥ satvaiḥ parīttam upekṣāsahagataṃ cittam āsthāpayati saṃsthāpayaty upasthāpayati damayati śama*yati* ///

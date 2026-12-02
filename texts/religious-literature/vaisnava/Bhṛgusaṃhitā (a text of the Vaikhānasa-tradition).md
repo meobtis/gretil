@@ -3130,7 +3130,8 @@ dakṣiṇāgnau pradhānetu hautraśaṃsanamācaret // 15.53 //
 sadvṛtta'miti cāvāhya bharatasya viśeṣataḥ /  
 "śatrughnaṃ sumanaskaṃ ca lakṣmaṇānujameva ca // 15.56 //
 
-daśarathodbhava'mityeva śatrughnaṃ ca samāhvayet kapirājaṃ hanūmantaṃ śabdarāśiṃ mahāmatim, // 15.57 //
+daśarathodbhava'mityeva śatrughnaṃ ca samāhvayet  
+kapirājaṃ hanūmantaṃ śabdarāśiṃ mahāmatim, // 15.57 //
 
 juṣṭākārādisarvaṃ ca pūrvavatkārayedbudhaḥ /  
 "rāyāmī'śeti mantreṇa śatamaṣṭādhikaṃ yajet // 15.58 //
@@ -4059,7 +4060,8 @@ pātrābhimantraṇaṃ kuryāddasadigbandhanaṃ caret // 18.82 //
 viṣṇugāyatrīmuccārya tatrakāryaṃ samācaret /  
 ghaṇṭāyāṃ caiva brahmāṇaṃ nāde vedānsamarcayet // 18.83 //
 
-tajjihvāyāṃ ṣaḍāsyastusūtrenāgāntsamarcayet ūrdhvevīśaṃ ca śaṅkhārī pārśvayostasyacārcayet // 18.84 //
+tajjihvāyāṃ ṣaḍāsyastusūtrenāgāntsamarcayet  
+ūrdhvevīśaṃ ca śaṅkhārī pārśvayostasyacārcayet // 18.84 //
 
 nāle caiva mahādevamiti ghaṇṭādhidevatāḥ /  
 tripādasyottaresthāpya vimalantu patadgrahe // 18.85 //
@@ -11881,7 +11883,8 @@ dine pakṣe ca māse ca tathā saṃnatsare caret // 32.33 //
 yadyadrūpaṃ tathādhyāyettattadbiṃbeṣu yojayet /  
 tasmātsarvaprayatnena biṃbarakṣāṃ samācaret // 32.34 //
 
-pavitrāropaṇam atha vakṣye viśeṣaṇa pavitrāropaṇaṃ hareḥ // 32.35 //
+pavitrāropaṇam  
+atha vakṣye viśeṣaṇa pavitrāropaṇaṃ hareḥ // 32.35 //
 
 sarvadoṣopaśamanaṃ sarvayajñaphalapradam /  
 sarvakāmapradaṃ caiva sarvatuṣṭikaraṃ param // 32.36 //

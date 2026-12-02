@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_vAgIzvarakIrti-mRtyuvaJcanopadeza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAgIzvarakIrti-mRtyuvaJcanopadeza.xml
 author: Vāgīśvarakīrti
-source_edition: 'Johannes Schneider: Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische Lehrschrift zur Abwehr des Todes. Wien : Verlag der Österreichischen Akademie der Wissenschaften 2010. (Beiträge zur Kultur- und Geistesgeschichte Asiens ; 66) (Denkschriften der philosophisch-historischen Klasse ; 394) ISBN 978-3-7001-6722-8'
+source_edition: 'Johannes Schneider: Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische Lehrschrift zur Abwehr des Todes. Wien: Verlag der Österreichischen Akademie der Wissenschaften 2010. (Beiträge zur Kultur- und Geistesgeschichte Asiens; 66) (Denkschriften der philosophisch-historischen Klasse; 394) ISBN 978-3-7001-6722-8'
 contributors:
 - 'data entry: Johannes Schneider'
 - 'contribution to GRETIL: Johannes Schneider'

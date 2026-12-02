@@ -1299,7 +1299,8 @@ Mūrdhābhisamayādhikāraḥ pañcamaḥ
 
 prāptasarvākārabhisambodhasya prakarṣaparyanto 'dhigamo bhavatīti tatsukhāvabodhāya liṅgādyabhidhānapuraḥsaraṃ mūrdhābhisamayamāha -
 
-svapnāntare 'pi svapnābhasarvadharmekṣaṇādikam mūrdhaprāptasya yogasya liṅgaṃ dvādaśadhā matam // 5.1 //
+svapnāntare 'pi svapnābhasarvadharmekṣaṇādikam  
+mūrdhaprāptasya yogasya liṅgaṃ dvādaśadhā matam // 5.1 //
 
 iti / svapnāvasthāyāmapyatyabhyāsāt svapnasadṛśasarvadharmekṣaṇam, śrāvakādibhūmispṛhācittānutpādanam, tathāgatādidarśanam, buddharddhivikurvitopalabdhiḥ, dharmadeśanādicittotpādaḥ, nairayikasattvādīkṣaṇapuraḥsarasvabuddhakṣetrāpāyaprahāṇānusmaraṇam, nagarādidāhapraśamanasatyādhiṣṭhānasamṛddhiḥ, yakṣādyamanuṣyāpagamasatyavākyaniṣpattiḥ, svayamabhijñāparākramakalyāṇamitrasevanam, sarvaprakāraprajñāpāramitāśikṣaṇam, sarvadharmānabhiniveśaḥ, buddhabodhyāsannībhavanamiti dvādaśa prakārāṇi prāptābhisamayāvasthāyā viśeṣaliṅgāni /
 

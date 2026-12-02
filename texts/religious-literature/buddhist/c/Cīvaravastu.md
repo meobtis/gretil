@@ -400,7 +400,11 @@ kiṃ tat sarvaparapravādivijaya śiṣṭaṃ na vijñāyate // iti //
 
 bhagavān āha /
 
-ayoghanahatasyaiva jvalato jātavedasaḥ anupūrvopaśāntasya yathā na jñāyate gatiḥ /{cf. Uv 30.35} tathā samyagvimuktānāṃ kāmapaṅkaughatāriṇām\* prajñaptaṃ vā gatir nāsti prāptānām acalaṃ padam\* // iti //
+ayoghanahatasyaiva jvalato jātavedasaḥ
+
+anupūrvopaśāntasya yathā na jñāyate gatiḥ /{cf. Uv 30.35}
+
+tathā samyagvimuktānāṃ kāmapaṅkaughatāriṇām\* prajñaptaṃ vā gatir nāsti prāptānām acalaṃ padam\* // iti //
 
 evam ukte mṛgaśirā bhagavantam idam avocat\* / labheyāhaṃ bhadanta svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ bhikṣubhāvaṃ careyam ahaṃ bhagavato 'ntike brahmacaryam iti / tato bhagavatā pravrājita upasaṃpāditaḥ / pravrājyopasaṃpādya yathābhiramyaṃ rājagṛhe vihṛtya yena śrāvastī tena cārikāṃ prakrāntaḥ / anupūrveṇa cārikāṃ caran śrāvastīm anuprāptaḥ / śrāvastyāṃ viharati pūrvārāme mṛgāramatuḥ prāsāde / abhyavakāśe caṃkramyamāṇena nakṣatrāṇi viparītāni dṛṣṭāni / dṛṣṭvā ca punar āyuṣmantaṃ mṛgaśira*sa*m āmantrayate / samanvāhara mṛgaśiraḥ kiyac cireṇa devo varṣiṣyatīti / sa kathayati / naṣṭo 'yaṃ bhadanta lokaḥ pranaṣṭo 'yam\* /
 

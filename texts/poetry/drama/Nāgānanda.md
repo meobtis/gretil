@@ -414,7 +414,8 @@ grāvasvāpātaśīrṇaprasṛtatanukaṇāṃ kīṭakīrṇā sthalīṣu /
 durlakṣyāṃ dhātubhittau ghatanaruśikhare styānanīlasvarūpā-  
 menāṃ tākṣya didṛkṣurnipuṇamanusaran raktadhārāṃ vrajāmi // 5.9 //
 
-āvedaya mamātmīyaṃ putra ! dukhaṃ suduḥsaham mayi saṅkrāntametatte yena sahyaṃ bhaviṣyati // 5.10 //
+āvedaya mamātmīyaṃ putra ! dukhaṃ suduḥsaham  
+mayi saṅkrāntametatte yena sahyaṃ bhaviṣyati // 5.10 //
 
 vidyādhareṇa kenāpi karuṇāviṣṭacetasā /  
 mama saṃrakṣitāḥ prāṇā dattvātmānaṃ garutmatte // 5.11 //

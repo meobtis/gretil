@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_lakSmINkarA-advayasiddhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_lakSmINkarA-advayasiddhi.xml
 author: Yoginī Lakṣmīṅkarā
+source_edition: Yoginī Lakṣmīṅkarā Advayasiddhi Samdhong Rinpoche Vrajvallabh Dwivedi Guhyādi-aṣṭasiddhisaṅgraha Sarnath, Varanasi Central Institute of Higher Tibetan Studies 161-164 Rare Buddhist texts series 1
 contributors:
 - 'data entry: Peter Gäng'
 - 'contribution to GRETIL: Peter Gäng'

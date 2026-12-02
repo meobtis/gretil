@@ -166,33 +166,58 @@ ALTERNATIVE VERSION EXTRACTED FROM A SANSKNET FILE of the Sāṃkhyasūtras (cf.
 
 1\. Tattvapādaḥ
 
-aṣṭau prakṛtayaḥ | 1.1 |  
-ṣoḍaśa vikārāḥ | 1.2 |  
-puruṣaḥ | 1.3 |  
-traiguṇyaṃ | 1.4 |  
-saṃcaraḥ | 1.5 |  
-pratisaṃcaraḥ | 1.6 |  
-adhyātmam | 1.7 |  
-adhibhūtam | 1.8 |  
+aṣṭau prakṛtayaḥ | 1.1 |
+
+ṣoḍaśa vikārāḥ | 1.2 |
+
+puruṣaḥ | 1.3 |
+
+traiguṇyaṃ | 1.4 |
+
+saṃcaraḥ | 1.5 |
+
+pratisaṃcaraḥ | 1.6 |
+
+adhyātmam | 1.7 |
+
+adhibhūtam | 1.8 |
+
 adhidaivatam | 1.9 |
 
 2\. Prakīrṇapādaḥ
 
-pañcābhibuddhayaḥ | 2.1 |  
-pañca karmayonayaḥ | 2.2 |  
-pañca vāyavaḥ | 2.3 |  
-pañca karmātmānaḥ | 2.4 |  
-pañcaparvāvidyā | 2.5 |  
-aṣṭāviṃśatidhāśaktiḥ | 2.6 |  
-navadhā tuṣṭiḥ | 2.7 |  
-aṣṭadhā siddhiḥ | 2.8 |  
-daśa mūlikārthāḥ | 2.9 |  
-anugrahaḥ sargaḥ | 2.10 |  
-caturdaśavidho bhūtasargaḥ | 2.11 |  
-trividho bandhaḥ | 2.12 |  
-trividho mokṣaḥ | 2.13 |  
-trividhaṃ pramāṇaṃ | 2.14 |  
-trividhaṃ duḥkhaṃ | 2.15 |  
-etatparaṃ yāthātathyaṃ | 2.16 |  
-etatjñātvā kṛtakṛtyaḥ syāt | 2.17 |  
+pañcābhibuddhayaḥ | 2.1 |
+
+pañca karmayonayaḥ | 2.2 |
+
+pañca vāyavaḥ | 2.3 |
+
+pañca karmātmānaḥ | 2.4 |
+
+pañcaparvāvidyā | 2.5 |
+
+aṣṭāviṃśatidhāśaktiḥ | 2.6 |
+
+navadhā tuṣṭiḥ | 2.7 |
+
+aṣṭadhā siddhiḥ | 2.8 |
+
+daśa mūlikārthāḥ | 2.9 |
+
+anugrahaḥ sargaḥ | 2.10 |
+
+caturdaśavidho bhūtasargaḥ | 2.11 |
+
+trividho bandhaḥ | 2.12 |
+
+trividho mokṣaḥ | 2.13 |
+
+trividhaṃ pramāṇaṃ | 2.14 |
+
+trividhaṃ duḥkhaṃ | 2.15 |
+
+etatparaṃ yāthātathyaṃ | 2.16 |
+
+etatjñātvā kṛtakṛtyaḥ syāt | 2.17 |
+
 nāsau punaḥ trividhena duḥkhenābhibhūyate nābhibhīyate | 2.18 |

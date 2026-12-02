@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_liGgapurANa1-108
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_liGgapurANa1-108.xml
-source_edition: 'Bombay : Venkatesvara Steam Press 1906'
+source_edition: 'Bombay: Venkatesvara Steam Press 1906'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'

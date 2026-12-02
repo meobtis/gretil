@@ -44,11 +44,7 @@ tvatsaṅkalpaja eṣa viśvamahimā nāsty asya janmānyataḥ tasmāt tvaṃ v
 yat satyaṃ yad asatyam alpabahulaṃ nityaṃ na nityaṃ ca yat yan māyāmalinaṃ yad ātmavimalaṃ ciddarpaṇe rājate |  
 tat sarvaṃ svavimarśasaṃvidudayād rūpaprakāśātmakaṃ jñātvā svānubhavādhirūḍhamahimā viśveśvaratvaṃ bhaja || 8 ||
 
-|| iti śrīmadācāryābhinavaguptapādair viracitānuttarāṣṭikā samāptā ||
-
-[^1]
-
-[^2]
+|| iti śrīmadācāryābhinavaguptapādair viracitānuttarāṣṭikā samāptā ||[^1][^2]
 
 [^1]: [1] var. vilasa
 

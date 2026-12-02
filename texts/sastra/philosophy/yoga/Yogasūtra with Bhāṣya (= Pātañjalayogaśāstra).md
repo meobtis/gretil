@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_pataJjali-yogasUtra-with-bhASya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pataJjali-yogasUtra-with-bhASya.xml
 author: Patañjali
-source_edition: 'Kāśinātha Śāstrī Āgāśe: Vācaspatimiśraviracitaṭīkāsaṃvalitavyāsabhāṣyasametāni Pātañjalayogasūtrāṇi, tathā bhojadevaviracitarājamārtaṇḍābhidhavṛttisametāni pātañjalayogasūtrāṇi. sūtrapāṭhasūtravarṇānukramasūcībhyāṃ ca sanāthīkṛtāni ... Pune : Ānandāśramamudraṇālaye 1904 (Ānandāśrama Sanskrit Series, 47).'
+source_edition: 'Kāśinātha Śāstrī Āgāśe: Vācaspatimiśraviracitaṭīkāsaṃvalitavyāsabhāṣyasametāni Pātañjalayogasūtrāṇi, tathā bhojadevaviracitarājamārtaṇḍābhidhavṛttisametāni pātañjalayogasūtrāṇi. sūtrapāṭhasūtravarṇānukramasūcībhyāṃ ca sanāthīkṛtāni... Pune: Ānandāśramamudraṇālaye 1904 (Ānandāśrama Sanskrit Series, 47).'
 contributors:
 - 'data entry: Philipp A. Maas'
 - 'contribution to GRETIL: Philipp A. Maas'

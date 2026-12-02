@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_bhAmaha-kAvyAlaMkAra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhAmaha-kAvyAlaMkAra.xml
 author: Bhāmaha
-source_edition: ': Kāvyālaṅkāra of Bhāmaha, Paricchedas 1 to 6 With English Translation and Notes on Paricchedas 1 to 3 by C. Sankara Rama Sastri. Madras, Mylapore : Sri Balamanorama Press, 1956. (Sri Balamanorama Series, 54)'
+source_edition: 'Kāvyālaṅkāra of Bhāmaha, Paricchedas 1 to 6 With English Translation and Notes on Paricchedas 1 to 3 by C. Sankara Rama Sastri. Madras, Mylapore: Sri Balamanorama Press, 1956. (Sri Balamanorama Series, 54)'
 contributors:
 - 'data entry: Dominic Goodall'
 - 'contribution to GRETIL: Dominic Goodall'
@@ -751,7 +751,7 @@ tejastirayataḥ sauraṃ ghanān paśya divo 'bhitaḥ //[^106][^107][^108] 4.2
 yatiśchando 'dhirūḍhānāṃ śabdānāṃ yā vicāraṇā  
 tadapetaṃ yatibhraṣṭam iti nirdiśyate yathā //[^109] 4.24 //
 
-vidyutvantastamālāsitavapuṣa ime vārivāhā dhvananti //[^110][^111]
+vidyutvantastamālāsitavapuṣa ime vārivāhā dhvananti //[^110][^111] 4.25\* //
 
 gurorlaghośca varṇasya yo 'sthāne racanāvidhiḥ  
 tannyūnādhikatā vāpi bhinnavṛttamidaṃ yathā //[^112] 4.25 //
@@ -1248,65 +1248,65 @@ pañcāśatā doṣadṛṣṭiḥ saptatyā nyāyanirṇayaḥ // 6.65 //
 ṣaṣṭyā śabdasya śuddhiḥ syād ityevaṃ vastupañcakam  
 uktaṃ ṣaḍbhiḥ paricchedair bhāmahena krameṇa vaḥ //[^262] 6.66 //
 
-[^1]: kāvyahetavaḥ] Udbhaṭa's comm. (see GNOLI 1962, p.XL); kāvyagairhyamī \\edM; kāvyayairvaśī \\edB; kāvyayairamī? \\edBpc(\\edBvl?)
+[^1]: kāvyahetavaḥ] Udbhaṭa's comm. (see GNOLI 1962, p.XL); kāvyagairhyamī edM; kāvyayairvaśī edB; kāvyayairamī? edBpc(edBvl?)
 
-[^2]: tadvidupāsanam] \\edM; tadvidupāsanām \\edB
+[^2]: tadvidupāsanam] edM; tadvidupāsanām edB
 
-[^3]: nākavitvam] \\edM; akavitvam \\edB
+[^3]: nākavitvam] edM; akavitvam edB
 
 [^4]: Cited in Kāvyaprakāśa 6
 
-[^5]: mantra] \\edM\\edB; mantri \\edBKa
+[^5]: mantra] edM edB; mantri edBKa
 
 [^6]: nātivyākhyeyam---this theme famously returned to in 2:20 below
 
-[^7]: grahaṇastavau] \\edM\\edB; grahaṇaṃ stave \\edMGa
+[^7]: grahaṇastavau] edM edB; grahaṇaṃ stave edMGa
 
-[^8]: saṃskṛtā@] \\edM; prakṛtā@ \\edB; prasṛtā@ \\edBKha; prakṛtā(sṛtā) \\edBGha
+[^8]: saṃskṛtā@] edM; prakṛtā@ edB; prasṛtā@ edBKha; prakṛtā(sṛtā) edBGha
 
-[^9]: kathanaiḥ] \\edM; kathānaiḥ \\edB
+[^9]: kathanaiḥ] edM; kathānaiḥ edB
 
-[^10]: saṃskṛtāsaṃskṛtā] \\edM; saṃskṛtaṃ saṃskṛtā \\edB
+[^10]: saṃskṛtāsaṃskṛtā] edM; saṃskṛtaṃ saṃskṛtā edB
 
-[^11]: kathaṃ janaḥ] \\edM\\edB; kathaṃcana GNOLI
+[^11]: kathaṃ janaḥ] edM edB; kathaṃcana GNOLI
 
-[^12]: cāśmakavaṃśādi] \\edM\\edB; \* \* kavaṃśyādi GNOLI
+[^12]: cāśmakavaṃśādi] edM edB; \* \* kavaṃśyādi GNOLI
 
 [^13]: [ṣaṭ kāvyadoṣāḥ]
 
-[^14]: tāṃ nayanti] \\edM; tānniyanti \\edB
+[^14]: tāṃ nayanti] edM; tānniyanti edB
 
-[^15]: Several interpretations of this example are presented in \\msM, but it remains mysterious
+[^15]: Several interpretations of this example are presented in msM, but it remains mysterious
 
-[^16]: @nyārthaṃ vigame] \\edM\\edBGa; @nyarthavigame \\edB
+[^16]: @nyārthaṃ vigame] edM edBGa; @nyarthavigame edB
 
 [^17]: the anyārtha is \`\`effected by the vi [in vijahruḥ]". Apparently this would come under avācaka for Mammaṭa
 
 [^18]: Apparenlty this would come under kliṣṭa for Mammaṭa
 
-[^19]: @mārutendavaḥ] \\edM\\edB; @mātrakeṅaca \\edBGa; @mātra(ru?)teṣu ca \\edBKa
+[^19]: @mārutendavaḥ] edM edB; @mātrakeṅaca edBGa; @mātra(ru?)teṣu ca edBKa
 
-[^20]: tathā bhramara@] \\edM\\edB; tatrābhramarahārīta@ GNOLI
+[^20]: tathā bhramara@] edM edB; tatrābhramarahārīta@ GNOLI
 
-[^21]: asitartibhugadrikṣit svaḥ kitāṃ patiradvidṛk| amībhiḥ śubhradṛgvṛṣṭairdviṣo jeghnīyiṣīṣṭa vaḥ \\edBGha
+[^21]: asitartibhugadrikṣit svaḥ kitāṃ patiradvidṛk| amībhiḥ śubhradṛgvṛṣṭairdviṣo jeghnīyiṣīṣṭa vaḥ edBGha
 
-[^22]: Interpreted in \\msM\\ with the aid of Ratneśvarasūri's commentary on the Sarasvatīkaṇṭhābharaṇa
+[^22]: Interpreted in msM with the aid of Ratneśvarasūri's commentary on the Sarasvatīkaṇṭhābharaṇa
 
 [^23]: [apare catvāro doṣāḥ]
 
-[^24]: @klinnacchinna@] \\edM\\edB; @cchinnaklinna@ \\edBKa
+[^24]: @klinnacchinna@] edM edB; @cchinnaklinna@ edBKa
 
-[^25]: @hadayantritāḥ] \\edM\\edB; @hadayaṃtṛtāḥ \\edBGa
+[^25]: @hadayantritāḥ] edM edB; @hadayaṃtṛtāḥ edBGa
 
-[^26]: stabdhasya] \\edM\\edB; stambhasya \\edBGa
+[^26]: stabdhasya] edM edB; stambhasya edBGa
 
-[^27]: prakalpate] \\edM\\edB; pragalbhate \\edBKa; prakalpyate \\edBGha
+[^27]: prakalpate] edM edB; pragalbhate edBKa; prakalpyate edBGha
 
-[^28]: mada@] \\edM\\edB; muda@ \\edBGha
+[^28]: mada@] edM edB; muda@ edBGha
 
-[^29]: durdamānām] \\edM; durnayānām \\edB; durdayānām \\edBGa
+[^29]: durdamānām] edM; durnayānām edB; durdayānām edBGa
 
-[^30]: vāñchañjyāyastvaṃ chindhi muktānayastvam \\edM; vāñchantyā(ñjyā?)yastvaṃ chindhi muktāna(ma?)yastvam \\edB
+[^30]: vāñchañjyāyastvaṃ chindhi muktānayastvam edM; vāñchantyā(ñjyā?)yastvaṃ chindhi muktāna(ma?)yastvam edB
 
 [^31]: [pādābhyāsa]
 
@@ -1314,23 +1314,23 @@ uktaṃ ṣaḍbhiḥ paricchedair bhāmahena krameṇa vaḥ //[^262] 6.66 //
 
 [^33]: [samastapādayamakam]
 
-[^34]: duṣkaraṃ] \\edM; duṣkṛtam \\edB
+[^34]: duṣkaraṃ] edM; duṣkṛtam edB
 
-[^35]: madayantīme śakrakārmukavāraṇāḥ] \\edM(conj); maṇḍayantīme śakrakārmukakānanam \\edB; madayantīme śakrakārmukakāraṇam \\edBGa
+[^35]: madayantīme śakrakārmukavāraṇāḥ] edM(conj); maṇḍayantīme śakrakārmukakānanam edB; madayantīme śakrakārmukakāraṇam edBGa
 
-[^36]: taḍidvalaya@] \\edB; taṭidvalaya@ \\edM
+[^36]: taḍidvalaya@] edB; taṭidvalaya@ edM
 
-[^37]: sānaṅgaṃ] \\edM\\edB; sānalāṃ \\edBKa
+[^37]: sānaṅgaṃ] edM edB; sānalāṃ edBKa
 
-[^38]: cīrī@] \\edM\\edB; carī@ \\edBKa
+[^38]: cīrī@] edM edB; carī@ edBKa
 
-[^39]: śyāmaṃ] \\edM\\edB; śyāmā \\edBGha
+[^39]: śyāmaṃ] edM edB; śyāmā edBGha
 
-[^40]: śyāmālatā] \\edM\\edB; śyāmalatā \\edBGa\\edBGha
+[^40]: śyāmālatā] edM edB; śyāmalatā edBGa edBGha
 
 [^41]: cited by Namisādhu ad Kāvālaṅkāra of Rudraṭa 11:24 with śaśibhāsi śaṅkham (lectio facilior?)
 
-[^42]: vineśuḥ] \\edM\\edB; vineduḥ \\edBKa
+[^42]: vineśuḥ] edM edB; vineduḥ edBKa
 
 [^43]: This verse is cited by Vāmana in his Kāvyālaṅkārasūtravṛtti ad 4.2.10
 
@@ -1338,17 +1338,17 @@ uktaṃ ṣaḍbhiḥ paricchedair bhāmahena krameṇa vaḥ //[^262] 6.66 //
 
 [^45]: Note that, for Bhāmaha, liṅgabheda is not a problem in upamās if the genders are masculine and neuter, as he explains below (2:57).
 
-[^46]: \\edM\\ notes that the verse is cited in Keśavamiśra's Alaṅkāraśekhara (V.1)
+[^46]: edM notes that the verse is cited in Keśavamiśra's Alaṅkāraśekhara (V.1)
 
-[^47]: jalajo] \\edM; jalado \\edB
+[^47]: jalajo] edM; jalado edB
 
 [^48]: jalaja must refer here to the conch.
 
 [^49]: Bhāmaha might be intending to convey that he is not dogmatic on the point by suggesting that Rāmaśarman might have intended the imbalance.
 
-[^50]: nyāyyaṃ] \\edM\\edB; nyāyyā \\edBGha
+[^50]: nyāyyaṃ] edM edB; nyāyyā edBGha
 
-[^51]: ekenai@] \\edM\\edB; etenai@ \\edBGa
+[^51]: ekenai@] edM edB; etenai@ edBGa
 
 [^52]: No answer given to this objection.
 
@@ -1356,33 +1356,33 @@ uktaṃ ṣaḍbhiḥ paricchedair bhāmahena krameṇa vaḥ //[^262] 6.66 //
 
 [^54]: [apare ṣaḍalaṃkārāḥ]
 
-[^55]: ākṣepa iti] \\edM\\edB; ākṣepamiti GNOLI
+[^55]: ākṣepa iti] edM edB; ākṣepamiti GNOLI
 
-[^56]: tvāṃ] \\edM\\edB; tvā \\edBGa
+[^56]: tvāṃ] edM edB; tvā edBGa
 
-[^57]: iyadevāstvato 'nyena] \\edM\\edB; iyadevāstu vānyena \\GNOLI
+[^57]: iyadevāstvato 'nyena] edM edB; iyadevāstu vānyena GNOLI
 
 [^58]: [thus vakṣyamāṇaviṣaya ākṣepa]
 
-[^59]: svavikramākrānta@] \\edM; svavikramānta@ \\edB\\unmetrical
+[^59]: svavikramākrānta@] edM; svavikramānta@ edB[unmetrical]
 
-[^60]: ko vā heturalaṃ] \\edGnoli; ko vā seturalaṃ \\edM\\edB
+[^60]: ko vā heturalaṃ] edGnoli; ko vā seturalaṃ edM edB
 
 [^61]: CHECK Namisādhu on Rudraṭa's Kāvyālaṅkāra ad 8:24
 
-[^62]: saṃkṣiptārthatayā yathā] \\edM\\edB; saṃkṣiptārthā yathā tathā \\edBKa
+[^62]: saṃkṣiptārthatayā yathā] edM edB; saṃkṣiptārthā yathā tathā edBKa
 
-[^63]: @śukāni syuraṅge@] \\edM\\edB; @śukāny āsann aṅge@ GNOLI
+[^63]: @śukāni syuraṅge@] edM edB; @śukāny āsann aṅge@ GNOLI
 
 [^64]: Cited by Daṇḍin in Kāvyādarśa 2:244
 
-[^65]: maṇḍalai rudan] \\edM; maṇḍalairnudan \\edB
+[^65]: maṇḍalai rudan] edM; maṇḍalairnudan edB
 
-[^66]: sasyā@] \\edM; śasyā@ \\edB
+[^66]: sasyā@] edM; śasyā@ edB
 
-[^67]: virodhaṃ] \\edM; viśeṣaṃ \\edB
+[^67]: virodhaṃ] edM; viśeṣaṃ edB
 
-[^68]: saṃsṛṣṭimapi] \\edM; saṃsṛṣṭamapi \\edB
+[^68]: saṃsṛṣṭimapi] edM; saṃsṛṣṭamapi edB
 
 [^69]: Cited by Daṇḍin as Kāvyādarśa 2:276
 
@@ -1398,17 +1398,17 @@ uktaṃ ṣaḍbhiḥ paricchedair bhāmahena krameṇa vaḥ //[^262] 6.66 //
 
 [^75]: 05\*0417_02 sā kim ākhyāyate tubhyam antarātmāsi dehinām
 
-[^76]: @prasattyai] \\edM; @prasaktyai \\edB
+[^76]: @prasattyai] edM; @prasaktyai edB
 
-[^77]: udāttaṃ] \\edM; udātta@ \\edB
+[^77]: udāttaṃ] edM; udātta@ edB
 
-[^78]: vihāyopanataṃ] \\edM\\edB; vihāyopavanaṃ \\edBGa
+[^78]: vihāyopanataṃ] edM edB; vihāyopavanaṃ edBGa
 
-[^79]: kaṇaiḥ] \\edM; ga(ka?)ṇaiḥ \\edB
+[^79]: kaṇaiḥ] edM; ga(ka?)ṇaiḥ edB
 
 [^80]: Could iṣṭaḥ be a corruption of śliṣṭaḥ ?
 
-[^81]: @hetunirdeśāttrividhaṃ] \\edM; @hetunirdeśāt kramaśo \\edB; @heturnirdeśāt kramaśo \\edBGha
+[^81]: @hetunirdeśāttrividhaṃ] edM; @hetunirdeśāt kramaśo edB; @heturnirdeśāt kramaśo edBGha
 
 [^82]: [---a combination of śliṣṭa and sahokti]
 
@@ -1416,358 +1416,358 @@ uktaṃ ṣaḍbhiḥ paricchedair bhāmahena krameṇa vaḥ //[^262] 6.66 //
 
 [^84]: [---a combination of śliṣṭa and hetunirdeśa]
 
-[^85]: ayamākṛṣyamāṇasya] \\edM\\edB; ayamākrandamāṇasya \\edBGa
+[^85]: ayamākṛṣyamāṇasya] edM edB; ayamākrandamāṇasya edBGa
 
 [^86]: Contrast with vibhāvanā of 2:77.
 
 [^87]: Cited in the Dhvanyāloka
 
-[^88]: sālān] \\edM; sā(tā?)lān \\edB
+[^88]: sālān] edM; sā(tā?)lān edB
 
-[^89]: sādhayan] \\edM; sādhayat \\edB
+[^89]: sādhayan] edM; sādhayat edB
 
-[^90]: Is it that the foot is first "compared" to a measuring rod and then with a mirror for the faces of the celestial women that makes this upamārūpaka? \\edM\\ also puzzled.
+[^90]: Is it that the foot is first "compared" to a measuring rod and then with a mirror for the faces of the celestial women that makes this upamārūpaka? edM also puzzled.
 
-[^91]: yathoditam] \\edM; yathoditām \\edB
+[^91]: yathoditam] edM; yathoditām edB
 
 [^92]: (ādita is an aorist of ādā)
 
-[^93]: yaśodhanamādita] \\edM; yaśodhanamāditaḥ \\edB
+[^93]: yaśodhanamādita] edM; yaśodhanamāditaḥ edB
 
-[^94]: @lāvaṇya@] \\edM; @lāghava@ \\edB
+[^94]: @lāvaṇya@] edM; @lāghava@ edB
 
 [^95]: [---thus saṃsṛṣṭi of śliṣṭa and vyatireka]
 
-[^96]: niśākṛtaḥ] \\edM\\edB; niśākṛtaṃ \\edBGa
+[^96]: niśākṛtaḥ] edM edB; niśākṛtaṃ edBGa
 
 [^97]: [---thus saṃsṛṣṭi of vibhāvanā, upamā and arthāntaranyāsa]
 
-[^98]: svabhinītatā] \\edM\\edB; svavinītatā \\edBGha
+[^98]: svabhinītatā] edM edB; svavinītatā edBGha
 
-[^99]: hetūn] Testimonia (Ruyyaka and Indurāja's comm. on Udbhaṭa's Kāvyālaṅkārasaṅgraha); hetuṃ \\edM\\edB
+[^99]: hetūn] Testimonia (Ruyyaka and Indurāja's comm. on Udbhaṭa's Kāvyālaṅkārasaṅgraha); hetuṃ edM edB
 
-[^100]: sauhṛdayyā@] \\edM; sauhṛdayyā(syā?) \\edB
+[^100]: sauhṛdayyā@] edM; sauhṛdayyā(syā?) edB
 
-[^101]: viruddhārthaṃ] \\edM\\edBGa; niruddhārthaṃ \\edB
+[^101]: viruddhārthaṃ] edM edBGa; niruddhārthaṃ edB
 
-[^102]: na tadviduḥ] \\edM\\edBGa; ca tadviduḥ \\edB
+[^102]: na tadviduḥ] edM edBGa; ca tadviduḥ edB
 
-[^103]: yadatreti tajjñānaṃ] \\edM; yadekatra tajjñānaṃ \\edB; yadatraijjñānaṃ (yadekatra tajjñānaṃ ?) \\edBGa
+[^103]: yadatreti tajjñānaṃ] edM; yadekatra tajjñānaṃ edB; yadatraijjñānaṃ (yadekatra tajjñānaṃ ?) edBGa
 
-[^104]: dolāyeta] \\edM; velāyeti (velāyati?) \\edB
+[^104]: dolāyeta] edM; velāyeti (velāyati?) edB
 
-[^105]: tamāptaśrāvakāsiddheḥ] \\edM\\edBGha; tamāptaśrāvakāḥ siddheḥ \\edB
+[^105]: tamāptaśrāvakāsiddheḥ] edM edBGha; tamāptaśrāvakāḥ siddheḥ edB
 
-[^106]: sphurattaḍidvalayino] \\edB; sphurattaṭidvalayino \\edM
+[^106]: sphurattaḍidvalayino] edB; sphurattaṭidvalayino edM
 
-[^107]: divo 'bhitaḥ] \\edM\\edBGha; divābhitaḥ \\edB
+[^107]: divo 'bhitaḥ] edM edBGha; divābhitaḥ edB
 
 [^108]: Why is this śabdahīna? Is it perhaps that we have an -in suffix attached to what could be a bahuvrīhi (sphurattaḍidvalayinaḥ)?
 
-[^109]: yatiśchando 'dhirūḍhānāṃ] \\edM\\edBKa; yaticchando nirūḍhānāṃ \\edBGha; yatiśchando nirūḍhānāṃ \\edB
+[^109]: yatiśchando 'dhirūḍhānāṃ] edM edBKa; yaticchando nirūḍhānāṃ edBGha; yatiśchando nirūḍhānāṃ edB
 
 [^110]: This pāda of sragdharā lacks the yati after the first seven syllables (sragdharā should have a caesura after each group of 7 syllables).
 
-[^111]: This half-verse alone numbered 25 in \\edM
+[^111]: This half-verse alone numbered 25 in edM
 
-[^112]: 26 in \\edM
+[^112]: 26 in edM
 
 [^113]: line 1: a pāda of Mālinī
 
 [^114]: line 2: a pāda of kṣmā (not to be confused with kṣamā), according to Apte's "A Classified List of Sanskrit Dictionaries" (Appendix A, Part II).
 
-[^115]: 27 in \\edM
+[^115]: 27 in edM
 
-[^116]: 28 in \\edM
+[^116]: 28 in edM
 
-[^117]: 29 in \\edM
+[^117]: 29 in edM
 
-[^118]: 30 in \\edM
+[^118]: 30 in edM
 
-[^119]: 31 in \\edM
+[^119]: 31 in edM
 
-[^120]: udūḍha@] \\edM\\edBGha; upūḍha@ \\edB
+[^120]: udūḍha@] edM edBGha; upūḍha@ edB
 
-[^121]: 32 in \\edM
+[^121]: 32 in edM
 
-[^122]: saṅkalanā prajñā] \\edM; saṅkalanā prajñāḥ \\edBGha; saṅkalanāprajñā \\edB
+[^122]: saṅkalanā prajñā] edM; saṅkalanā prajñāḥ edBGha; saṅkalanāprajñā edB
 
-[^123]: 33 in \\edM
+[^123]: 33 in edM
 
-[^124]: pañcamastasmāt] \\edM; pañcamāttasmāt \\edB
+[^124]: pañcamastasmāt] edM; pañcamāttasmāt edB
 
-[^125]: 34 in \\edM
+[^125]: 34 in edM
 
-[^126]: madhyame pīḍitarṣabhaḥ] \\edM; madhyamotpīḍitarṣabhaḥ \\edB
+[^126]: madhyame pīḍitarṣabhaḥ] edM; madhyamotpīḍitarṣabhaḥ edB
 
-[^127]: anyathaivā@] \\edM\\edB; anyathevā@ \\edBGha
+[^127]: anyathaivā@] edM edB; anyathevā@ edBGha
 
-[^128]: 35 in \\edM
+[^128]: 35 in edM
 
-[^129]: 36 in \\edM
+[^129]: 36 in edM
 
-[^130]: 37 in \\edM
+[^130]: 37 in edM
 
-[^131]: 38 in \\edM
+[^131]: 38 in edM
 
-[^132]: 39 in \\edM
+[^132]: 39 in edM
 
-[^133]: 40 in \\edM
+[^133]: 40 in edM
 
-[^134]: @ccāra@] \\edM\\edB; @pā(ccā?)ra@ \\edBGa
+[^134]: @ccāra@] edM edB; @pā(ccā?)ra@ edBGa
 
-[^135]: @netṛkam] \\edM\\edB; @netrakam \\edBKa\\edBGa
+[^135]: @netṛkam] edM edB; @netrakam edBKa edBGa
 
-[^136]: antaryodha@] \\edM\\edB; antaryodhaṃ \\edBGha
+[^136]: antaryodha@] edM edB; antaryodhaṃ edBGha
 
-[^137]: 41 in \\edM
+[^137]: 41 in edM
 
-[^138]: 42 in \\edM
+[^138]: 42 in edM
 
-[^139]: 43 in \\edM
+[^139]: 43 in edM
 
-[^140]: 44 in \\edM
+[^140]: 44 in edM
 
-[^141]: 45 in \\edM
+[^141]: 45 in edM
 
-[^142]: 46 in \\edM
+[^142]: 46 in edM
 
-[^143]: 47 in \\edM
+[^143]: 47 in edM
 
-[^144]: kiṃ nu] \\edM\\edB; kiṃ tu \\edBKa
+[^144]: kiṃ nu] edM edB; kiṃ tu edBKa
 
-[^145]: 48 in \\edM
+[^145]: 48 in edM
 
-[^146]: 49 in \\edM
+[^146]: 49 in edM
 
-[^147]: 50 in \\edM
+[^147]: 50 in edM
 
-[^148]: 51 in \\edM
+[^148]: 51 in edM
 
-[^149]: samāsena] \\edB; samāsene \\edM
+[^149]: samāsena] edB; samāsene edM
 
-[^150]: @lavoccayaḥ] \\edM\\edB; @valoccayaḥ \\edBKa
+[^150]: @lavoccayaḥ] edM edB; @valoccayaḥ edBKa
 
-[^151]: tadvācyaṃ] \\edM\\edB; tadvākyaṃ \\edBKa
+[^151]: tadvācyaṃ] edM edB; tadvākyaṃ edBKa
 
-[^152]: pratijānate] \\edM\\edB; pratijanyate \\edBGha
+[^152]: pratijānate] edM edB; pratijanyate edBGha
 
-[^153]: vitathaṃ] \\edM\\edB; vitayaṃ \\edBGha
+[^153]: vitathaṃ] edM edB; vitayaṃ edBGha
 
-[^154]: vijñānamātra@] \\edM; vijñānamatra \\edB
+[^154]: vijñānamātra@] edM; vijñānamatra edB
 
-[^155]: .asya] \\edM\\edB; sa(sya?) \\edBGa
+[^155]: .asya] edM edB; sa(sya?) edBGa
 
-[^156]: nānyataḥ] \\edM\\edB; nyāyataḥ \\edBGa
+[^156]: nānyataḥ] edM edB; nyāyataḥ edBGa
 
-[^157]: anyathā] \\edM\\edB; anyadā \\edBKha\\edBGha
+[^157]: anyathā] edM edB; anyadā edBKha edBGha
 
-[^158]: kecana] \\edM\\edB; kena ca \\edBGa
+[^158]: kecana] edM edB; kena ca edBGa
 
-[^159]: vivādāspada@] \\edM; vividhāspada@ \\edB
+[^159]: vivādāspada@] edM; vividhāspada@ edB
 
-[^160]: prasiddhadharmā] \\edM\\edBGa; viruddhadharmā \\edB
+[^160]: prasiddhadharmā] edM edBGa; viruddhadharmā edB
 
-[^161]: @bādhinī] \\edM\\edB; @vādinī \\edBKha\\edBGha
+[^161]: @bādhinī] edM edB; @vādinī edBKha edBGha
 
-[^162]: astyātmā] \\edM\\edB; asyātmā \\edBGa
+[^162]: astyātmā] edM edB; asyātmā edBGa
 
-[^163]: taddharmo 'pi] \\edM\\edB; tadartho 'pi \\edBKa
+[^163]: taddharmo 'pi] edM edB; tadartho 'pi edBKa
 
-[^164]: vādinormithaḥ] \\edM\\edB; dhādino miśraḥ \\edBKa; vādino miśraḥ \\edBGha
+[^164]: vādinormithaḥ] edM edB; dhādino miśraḥ edBKa; vādino miśraḥ edBGha
 
-[^165]: śucastanustrīṇi pramāṇāni na santi vā] \\edM\\edBGa; śucistanuḥ straiṇī tatpramāṇāni santi vā \\edB; śuci \* sunu straiṇī \\lac \\GnoliMS
+[^165]: śucastanustrīṇi pramāṇāni na santi vā] edM edBGa; śucistanuḥ straiṇī tatpramāṇāni santi vā edB; śuci \* sunu straiṇī [lacuna] GnoliMS
 
-[^166]: rūpamuṣṇaḥ (?) kṣapākaraḥ] \\edM\\edB; kūpamuṣṇaḥ kṣapākaraḥ \\edBKa; \*ūpe uṣṇaścandramā \\GnoliMS\\unmetrical
+[^166]: rūpamuṣṇaḥ (?) kṣapākaraḥ] edM edB; kūpamuṣṇaḥ kṣapākaraḥ edBKa; \*ūpe uṣṇaścandramā GnoliMS[unmetrical]
 
-[^167]: dvayoḥ] \\edM; pakṣe \\edB; dvayo \\edBGa
+[^167]: dvayoḥ] edM; pakṣe edB; dvayo edBGa
 
-[^168]: @pādāne] \\edM; @pādānaṃ \\edB
+[^168]: @pādāne] edM; @pādānaṃ edB
 
-[^169]: @vṛttī lakṣmasādhutā] \\Gnoli; @vṛttirlakṣmasādhutā \\edM\\edB; @vṛttī lakṃsasādhunā \\edBGha
+[^169]: @vṛttī lakṣmasādhutā] Gnoli; @vṛttirlakṣmasādhutā edM edB; @vṛttī lakṃsasādhunā edBGha
 
 [^170]: See Gnoli 1962, p.XLI
 
 [^171]: Purport: anugati and vyāvṛtti are required respectively in 2 things (viz. pakṣa and sapakṣa) and in 1 thing (viz. vipakṣa).
 
-[^172]: hetvādinātha vā] \\edM; hetvādinātra ca \\edB; hetvādinātha ca \\edBGa
+[^172]: hetvādinātha vā] edM; hetvādinātra ca edB; hetvādinātha ca edBGa
 
-[^173]: dūṣaṇaṃ] \\edM; dūṣaṇa@ \\edB
+[^173]: dūṣaṇaṃ] edM; dūṣaṇa@ edB
 
-[^174]: @samādayaḥ] \\edM; @samādhayaḥ \\edB
+[^174]: @samādayaḥ] edM; @samādhayaḥ edB
 
-[^175]: nityaṃ cet] \\edM\\edB; nityaścet \\edBGha
+[^175]: nityaṃ cet] edM edB; nityaścet edBGha
 
-[^176]: @nena vartmanā] \\edM\\edBKa; @nekavartmanā \\edB
+[^176]: @nena vartmanā] edM edBKa; @nekavartmanā edB
 
-[^177]: @sādhanāsiddhyai] \\edM; @sādhanaṃ siddhyai \\edB
+[^177]: @sādhanāsiddhyai] edM; @sādhanaṃ siddhyai edB
 
-[^178]: tattvadarśinaḥ] \\edM\\edBGa; tattvaśaṃsinaḥ \\edB
+[^178]: tattvadarśinaḥ] edM edBGa; tattvaśaṃsinaḥ edB
 
-[^179]: sadaiva vāri] \\edM; tadeva vāpi \\edB
+[^179]: sadaiva vāri] edM; tadeva vāpi edB
 
-[^180]: naśyatīti ca] \\edM; naśvarīti yā \\edB
+[^180]: naśyatīti ca] edM; naśvarīti yā edB
 
-[^181]: 34ef in \\edM
+[^181]: 34ef in edM
 
-[^182]: 35ab in \\edM
+[^182]: 35ab in edM
 
-[^183]: 35cd in \\edM
+[^183]: 35cd in edM
 
-[^184]: 36ab in \\edM
+[^184]: 36ab in edM
 
-[^185]: 36cd in \\edM
+[^185]: 36cd in edM
 
-[^186]: @myamūmadya] \\edM; @myamumadya \\edB\\unmetrical
+[^186]: @myamūmadya] edM; @myamumadya edB[unmetrical]
 
-[^187]: parityāgaśca] \\edM; parityāgasya \\edB
+[^187]: parityāgaśca] edM; parityāgasya edB
 
-[^188]: nivarte 'haṃ] \\edM\\edBGa; nivarteya \\edB
+[^188]: nivarte 'haṃ] edM edBGa; nivarteya edB
 
-[^189]: yudhā] \\edM\\edB; yathā \\edBGha
+[^189]: yudhā] edM edB; yathā edBGha
 
-[^190]: nirākriyate] \\edM; nirākṛtaye \\edB
+[^190]: nirākriyate] edM; nirākṛtaye edB
 
-[^191]: @dviṣā] \\edM\\edB; @dviṣāṃ \\edBKa
+[^191]: @dviṣā] edM edB; @dviṣāṃ edBKa
 
-[^192]: 48cd in \\edB
+[^192]: 48cd in edB
 
-[^193]: 49ab in \\edB
+[^193]: 49ab in edB
 
-[^194]: kurarīṇāṃ] \\edM; kurarāṇāṃ \\edB
+[^194]: kurarīṇāṃ] edM; kurarāṇāṃ edB
 
-[^195]: 49cd in \\edB
+[^195]: 49cd in edB
 
-[^196]: 50ab in \\edB
+[^196]: 50ab in edB
 
-[^197]: 50cd in \\edB
+[^197]: 50cd in edB
 
-[^198]: 51ab in \\edB
+[^198]: 51ab in edB
 
-[^199]: vinaivārtha@] \\edM\\edB; vinaikārtha@ \\edBKa
+[^199]: vinaivārtha@] edM edB; vinaikārtha@ edBKa
 
-[^200]: 51cd in \\edB
+[^200]: 51cd in edB
 
-[^201]: 52ab in \\edB
+[^201]: 52ab in edB
 
-[^202]: hetuḥ] \\edM; hetu@ \\edB
+[^202]: hetuḥ] edM; hetu@ edB
 
-[^203]: 52cd in \\edB
+[^203]: 52cd in edB
 
-[^204]: 53ab in \\edB
+[^204]: 53ab in edB
 
-[^205]: @saurabhāt] \\edM\\edB; @sāhṛdāt \\edBKa
+[^205]: @saurabhāt] edM edB; @sāhṛdāt edBKa
 
-[^206]: 53cd in \\edB
+[^206]: 53cd in edB
 
-[^207]: 54ab in \\edB
+[^207]: 54ab in edB
 
-[^208]: śarārayaḥ] \\edM; śarāravaḥ \\edB
+[^208]: śarārayaḥ] edM; śarāravaḥ edB
 
-[^209]: 54cd in \\edB
+[^209]: 54cd in edB
 
-[^210]: 55ab in \\edB
+[^210]: 55ab in edB
 
-[^211]: dṛṣṭāntaḥ] \\edM; dṛṣṭāntaṃ \\edB; dṛṣṭānāṃ \\edBGha
+[^211]: dṛṣṭāntaḥ] edM; dṛṣṭāntaṃ edB; dṛṣṭānāṃ edBGha
 
-[^212]: 55cd in \\edB
+[^212]: 55cd in edB
 
-[^213]: 56ab in \\edB
+[^213]: 56ab in edB
 
-[^214]: nanūpamānumaivāstu] \\edM; nanūpamānamevāstu \\edB
+[^214]: nanūpamānumaivāstu] edM; nanūpamānamevāstu edB
 
-[^215]: 56cd in \\edB
+[^215]: 56cd in edB
 
-[^216]: 57ab in \\edB
+[^216]: 57ab in edB
 
-[^217]: kṛtayuge] \\edM; kārtayuge \\edB
+[^217]: kṛtayuge] edM; kārtayuge edB
 
-[^218]: nārvācīna@] \\edM; nārvācīnaṃ \\edB
+[^218]: nārvācīna@] edM; nārvācīnaṃ edB
 
-[^219]: varaṃ] \\edM; paraṃ \\edB
+[^219]: varaṃ] edM; paraṃ edB
 
-[^220]: @sunirbhedaṃ] \\edM; @subhi(ni?)rbhedaṃ \\edB
+[^220]: @sunirbhedaṃ] edM; @subhi(ni?)rbhedaṃ edB
 
-[^221]: kapitthamāmaṃ yat keṣāṃcittādṛśaṃ] \\edM; kapitthamāmraṃ vat(maṃca) keṣāñcitsadṛśaṃ \\edB
+[^221]: kapitthamāmaṃ yat keṣāṃcittādṛśaṃ] edM; kapitthamāmraṃ vat(maṃca) keṣāñcitsadṛśaṃ edB
 
-[^222]: @chirorcitāṃghreḥ] \\edM; @chirocitāṅghreḥ \\edB
+[^222]: @chirorcitāṃghreḥ] edM; @chirocitāṅghreḥ edB
 
-[^223]: @dhiṣṇya] \\edM\\edB; @dhiṣṇyaḥ \\edBGha
+[^223]: @dhiṣṇya] edM edB; @dhiṣṇyaḥ edBGha
 
-[^224]: ahighna@] \\edM\\edB; yahighna@ \\edBGha?
+[^224]: ahighna@] edM edB; yahighna@ edBGha?
 
-[^225]: kusumairanye] \\edM; kusumairanyair \\edB
+[^225]: kusumairanye] edM; kusumairanyair edB
 
-[^226]: @vṛkṣe] \\edM; @vṛtte \\edB
+[^226]: @vṛkṣe] edM; @vṛtte edB
 
-[^227]: @spandanāḍhyo muktākarpūracakrāgarukamanaśilāsthāsaka@] \\edM; @syandanāḍhyasṛkkākarpūracakrāgurumanaḥśilādhyāmakā@ \\edB\\unmetrical
+[^227]: @spandanāḍhyo muktākarpūracakrāgarukamanaśilāsthāsaka@] edM; @syandanāḍhyasṛkkākarpūracakrāgurumanaḥśilādhyāmakā@ edB[unmetrical]
 
-[^228]: @kulo 'ntastimimakara@] \\emend; @kulo 'ntastitimimakara@ \\edM\\unmetrical; @kulāntastimimakara@ \\edB
+[^228]: @kulo 'ntastimimakara@] emend; @kulo 'ntastitimimakara@ edM[unmetrical]; @kulāntastimimakara@ edB
 
-[^229]: @kumuda@] \\edM; @kumada@ \\edB
+[^229]: @kumuda@] edM; @kumada@ edB
 
-[^230]: svayaṃgamyam] \\edM; svayaṅgama(mya?)m \\edB
+[^230]: svayaṃgamyam] edM; svayaṅgama(mya?)m edB
 
-[^231]: vāgāvibhāti] \\edM; vāga - - - \\edB
+[^231]: vāgāvibhāti] edM; vāga - - - edB
 
-[^232]: anya@] \\edM\\edBGa; anye \\edB
+[^232]: anya@] edM edBGa; anye edB
 
-[^233]: kimanyatsadma kalpyate] \\edM\\edB; kimanyaṃ sat prakalpyate \\edBGha
+[^233]: kimanyatsadma kalpyate] edM edB; kimanyaṃ sat prakalpyate edBGha
 
-[^234]: anyāpohena] \\edM\\edB; anyāpohe tu \\edBGha
+[^234]: anyāpohena] edM edB; anyāpohe tu edBGha
 
-[^235]: nāmānyapadārthāpākṛtiḥ] \\edM\\edB; nāmānya vā(pa?)dārtho vā(pā?)kṛtiḥ \\edBGa
+[^235]: nāmānyapadārthāpākṛtiḥ] edM edB; nāmānya vā(pa?)dārtho vā(pā?)kṛtiḥ edBGa
 
-[^236]: ḍitthādiṃ] \\edM; ḍitthādi \\edB
+[^236]: ḍitthādiṃ] edM; ḍitthādi edB
 
-[^237]: śrautrādiṃ] \\edM; śrotrādiṃ \\edB
+[^237]: śrautrādiṃ] edM; śrotrādiṃ edB
 
-[^238]: @kṛṣṭaṃ sa hanti] \\edM; @kṛṣṭasaṃhati \\edB
+[^238]: @kṛṣṭaṃ sa hanti] edM; @kṛṣṭasaṃhati edB
 
-[^239]: @rthyam] \\edM\\edB; @thyam \\edBGa
+[^239]: @rthyam] edM edB; @thyam edBGa
 
-[^240]: tṛtīyaikavacaḥ ṣaṣṭhyām] \\edM\\edB; tṛtīyaiva catuḥ ṣaṣṭhyā \\edBKa
+[^240]: tṛtīyaikavacaḥ ṣaṣṭhyām] edM edB; tṛtīyaiva catuḥ ṣaṣṭhyā edBKa
 
-[^241]: @nibhe] \\edM\\edBGa; @nibhau \\edB
+[^241]: @nibhe] edM edBGa; @nibhau edB
 
-[^242]: kañcukaṃ stane] \\edM; kantuke stanau \\edB; kantukau stanau \\edBGha
+[^242]: kañcukaṃ stane] edM; kantuke stanau edB; kantukau stanau edBGha
 
-[^243]: @titarāṃ] \\edM; nitarāṃ \\edB
+[^243]: @titarāṃ] edM; nitarāṃ edB
 
-[^244]: @kaṇikāsadṛśaḥ setugandhavāṭ] \\edM; @kaṇikāṃ sadṛśaste tu kaṅgavat \\edB
+[^244]: @kaṇikāsadṛśaḥ setugandhavāṭ] edM; @kaṇikāṃ sadṛśaste tu kaṅgavat edB
 
-[^245]: tvāṃ vījayati] \\edM; saṃvījayati \\edB
+[^245]: tvāṃ vījayati] edM; saṃvījayati edB
 
-[^246]: eva tṛnādayaḥ] \\edM\\edB; evātra nādayaḥ \\edBGa
+[^246]: eva tṛnādayaḥ] edM edB; evātra nādayaḥ edBGa
 
-[^247]: viśeṣeṇa ca] \\edM\\edBGa; viśeṣeṇaiva \\edB
+[^247]: viśeṣeṇa ca] edM edBGa; viśeṣeṇaiva edB
 
-[^248]: yuckura@] \\edM; yutkura@ \\edB
+[^248]: yuckura@] edM; yutkura@ edB
 
-[^249]: śākārau] \\edM; śakārau \\edB
+[^249]: śākārau] edM; śakārau edB
 
-[^250]: aṇantādapi] \\edM; aṇṇāntādapi \\edB
+[^250]: aṇantādapi] edM; aṇṇāntādapi edB
 
-[^251]: añ] \\edM; aṇ \\edB
+[^251]: añ] edM; aṇ edB
 
-[^252]: tataśchamiṣṭyā] \\edM\\edB; tataścamiṣṭyā \\edBKa
+[^252]: tataśchamiṣṭyā] edM edB; tataścamiṣṭyā edBKa
 
-[^253]: matupprakaraṇe] \\edM; matupprakaraṇo \\edB
+[^253]: matupprakaraṇe] edM; matupprakaraṇo edB
 
-[^254]: matau] \\edM; matā \\edB
+[^254]: matau] edM; matā edB
 
-[^255]: ghubhṛñoḥ] \\edM; ca videḥ \\edB
+[^255]: ghubhṛñoḥ] edM; ca videḥ edB
 
-[^256]: na tavargaṃ śakāreṇa kvacit saṃyoginaṃ] \\edM; \\lacuna raṃ yoginaṃ \\edB
+[^256]: na tavargaṃ śakāreṇa kvacit saṃyoginaṃ] edM; [lacuna] raṃ yoginaṃ edB
 
-[^257]: sāvarṇyavajjhayo hasya] \\edM; sāvarṇyavatsayorbhasya \\edB
+[^257]: sāvarṇyavajjhayo hasya] edM; sāvarṇyavatsayorbhasya edB
 
-[^258]: brūyānnānyatra] \\edM\\edB; bhūyānnānyatra \\edBKa
+[^258]: brūyānnānyatra] edM edB; bhūyānnānyatra edBKa
 
-[^259]: tāsūktānna] \\edM\\edB; tāsūktāṃ na \\edBGa
+[^259]: tāsūktānna] edM edB; tāsūktāṃ na edBGa
 
-[^260]: rakrila@] \\edM\\edB; vakila@ \\edBKa\\unmetrical; raktrila@ \\edBGha
+[^260]: rakrila@] edM edB; vakila@ edBKa[unmetrical]; raktrila@ edBGha
 
-[^261]: Thus \\edB; \\edM\\ places its colophon after verse 66.
+[^261]: Thus edB; edM places its colophon after verse 66.
 
-[^262]: syādityevaṃ] \\edM\\edB; syādityeva \\edBGa
+[^262]: syādityevaṃ] edM edB; syādityeva edBGa

@@ -17,7 +17,7 @@ from .config import (
     RAW_XML_DIR,
     TEXTS_DIR,
 )
-from .converter import GRETILConverter
+from .converter import GRETILConverter, IncompleteCacheError
 from .indexer import GRETILIndexer
 from .selection import CATEGORIES
 from .scraper import GRETILScraper
@@ -117,7 +117,8 @@ def scrape(category: str, limit: Optional[int], concurrency: int, force: bool):
                 )
             console.print(
                 f"[bold green]✓[/bold green] Downloaded {stats['success']}/{stats['total']} files."
-                + (f" ([red]{stats['failed']} failed[/red])" if stats["failed"] else "")
+                + (f" ({stats['unavailable']} not served by GRETIL)" if stats["unavailable"] else "")
+                + (f" ([red]{stats['failed']} failed: run again[/red])" if stats["failed"] else "")
             )
 
     asyncio.run(run())
@@ -131,7 +132,8 @@ def scrape(category: str, limit: Optional[int], concurrency: int, force: bool):
     help="Category to convert.",
 )
 @click.option("--limit", type=int, default=None, help="Limit number of texts to convert.")
-def convert(category: str, limit: Optional[int]):
+@click.option("--prune", is_flag=True, help="Let a full conversion remove texts that the manifest no longer lists.")
+def convert(category: str, limit: Optional[int], prune: bool = False):
     """Convert cached TEI XML and legacy HTML texts to formatted Markdown."""
     console.print(
         Panel.fit(
@@ -151,9 +153,12 @@ def convert(category: str, limit: Optional[int]):
         TimeElapsedColumn(),
         console=console,
     ) as progress:
-        stats = converter.convert_all(
-            category=category, limit=limit, progress=progress
-        )
+        try:
+            stats = converter.convert_all(
+                category=category, limit=limit, progress=progress, prune=prune
+            )
+        except IncompleteCacheError as err:
+            raise click.ClickException(str(err))
 
     console.print(
         f"[bold green]✓[/bold green] Converted {stats['converted_entries']}/{stats['total_entries']} texts into [cyan]{TEXTS_DIR}[/cyan]"
@@ -166,7 +171,7 @@ def convert(category: str, limit: Optional[int]):
     "--category",
     type=click.Choice(CATEGORIES),
     default="sanskrit",
-    help="Category to process (default: rlbuddh).",
+    help="Category to process.",
 )
 @click.option("--limit", type=int, default=None, help="Limit number of texts to process.")
 @click.option(
@@ -211,8 +216,8 @@ def info():
     table.add_row("Cached TEI XML Files", str(xml_cached))
     table.add_row("Cached Legacy HTML Files", str(legacy_cached))
 
-    md_files = len(list(TEXTS_DIR.glob("**/*.md"))) if TEXTS_DIR.exists() else 0
-    table.add_row("Generated Markdown Files", str(md_files))
+    texts = [p for p in TEXTS_DIR.glob("**/*.md") if p.name != "CATALOG.md"] if TEXTS_DIR.exists() else []
+    table.add_row("Converted Texts", str(len(texts)))
 
     console.print(table)
 

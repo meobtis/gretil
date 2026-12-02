@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_yAjJavalkyasmRti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAjJavalkyasmRti.xml
+source_edition: Narayan Ram Acharya Yajnavalkyasmrti of Yogisvara Yajnavalkya. With the commentary Mitaksara of Vijñanesvara, Notes, Variant readings, etc Bombay Nirnayasagara Press
 contributors:
 - 'data entry: Muneo Tokunaga'
 - 'contribution to GRETIL: Muneo Tokunaga'

@@ -20,7 +20,7 @@ keywords:
 
 # Karmavibhaṅgopadeśa
 
-[^1]**Karmavibhaṅgopadeśaḥ |**
+**Karmavibhaṅgopadeśaḥ |**
 
 śaṅkhakṣīramṛṇālakumudaprasmerahāraprabhaiḥ sauvarṇāgarudhūpadurdinatalaiścañcatpatākādharaiḥ |  
 ślādhyairdhātuvaraidharanibhair (bhūryasya) saṃbhūṣitā  
@@ -136,5 +136,3 @@ bhagnapṛṣṭhakaṭigrīvastaptadṛṣṭiradhomukhaḥ | rakṣitavyaṃ p
 śreyo 'stu | saṃvat 531 mārgaśiromāse śuklapakṣe trayodaśyāṃ tithau | rohiṇīnakṣatre śubhaghaṭi 2 sukarmayoge 'ṅgāravāsare | tva anurādhāphalaprāptaṃ bhavatu ||
 
 śrīśrīrājādhirājaparameśvara paramabhaṭṭāraka vijayarājyāḥ | yajamānaśriyaṃ brūmo yā śṛṅgāṅgalage śrīśrī ṣaḍakṣarīmahāvihāre śākyabhikṣuśrī mama likhyate ||
-
-[^1]: **Vaidya 212**

@@ -1521,8 +1521,7 @@ bhāryāsya bhūyaḥ prāhedaṃ kriyatāṃ vacanaṃ mama // 8.46 //
 mā śāpānalanirdagdhaḥ pañcatvamupayāsyasi /  
 sa tathā codyamānastu rājā patnyā punaḥ punaḥ // 8.47 //
 
-prāha bhadre karomyeṣa vikrayaṃ tava nirghṛṇaḥ /
-
+prāha bhadre karomyeṣa vikrayaṃ tava nirghṛṇaḥ /  
 nṛśaṃsairapi yad kartuṃ na śakyaṃ tat karomyaham / 48/
 
 yadi me śakyate vāṇī vaktumīdṛk sudurvacaḥ /  
@@ -1792,7 +1791,8 @@ asmin śava idaṃ mūlyaṃ prāptaṃ prāpsyāmi cāpyuta // 8.122 //
 idaṃ mama idaṃ rājñe mukhyacaṇḍālake tvidam /  
 iti dhāvan diśo rājā jīvan yonyantaraṃ gataḥ // 8.123 //
 
-jīrṇakarpaṇṭasugranthi-kṛtakanthāparigrahaḥ citābhasmarajolipta-mukhabāhūdarāṅighrakaḥ // 8.124 //
+jīrṇakarpaṇṭasugranthi-kṛtakanthāparigrahaḥ  
+citābhasmarajolipta-mukhabāhūdarāṅighrakaḥ // 8.124 //
 
 nānāmedo-vasā-majjā liptapāṇyaṅguliḥ śvasan /  
 nānāśavodanakṛtā-hāratṛptiparāyaṇaḥ // 8.125 //
@@ -10244,8 +10244,7 @@ tatra muktā ca śarveṇa saptadhā dakṣiṇodadhim // 56.11 //
 praviveśa tridhā prācyāṃ plāvayantī mahānadī /  
 bhagīratharathasyānu strotasaikena dakṣiṇām // 56.12 //
 
-tathaiva paścime pāde vipule sā mahānadī /
-
+tathaiva paścime pāde vipule sā mahānadī /  
 sucakṣuriti vikhyātā vaibhrājaṃ sācalaṃ yayau / 56.13/
 
 śītodañca sarastasmāt plāvayantī mahānadī /  

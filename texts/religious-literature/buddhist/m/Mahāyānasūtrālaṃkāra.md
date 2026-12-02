@@ -38,7 +38,9 @@ arthajño 'rthavibhāvanāṃ prakurute.........[ityādi] koṣadeśamārabhya k
 
 tāmidānīṃ pañcātmikāmarthagatiṃ dvitīyena ślokena darśayati |
 
-ghaṭitamiva suvarṇaṃ vārijaṃ vā vibuddhaṃ sukṛtamiva subhojyaṃ bhujyamānaṃ kṣudhārtaiḥ | vidita iva sulekho ratnapeṭeva muktā vivṛta iha sa dharmaḥ prītimagryāṃ dadhāti || 1.2 ||
+ghaṭitamiva suvarṇaṃ vārijaṃ vā vibuddhaṃ sukṛtamiva subhojyaṃ bhujyamānaṃ kṣudhārtaiḥ | vidita iva sulekho ratnapeṭeva muktā
+
+vivṛta iha sa dharmaḥ prītimagryāṃ dadhāti || 1.2 ||
 
 anena ślokena pañcabhirdṛṣṭāntaiḥ sa hi dharmaḥ pañcavidhamarthamadhikṛtya deśitaḥ sādhyaṃ vyutpādyaṃ cintyamacintyaṃ pariniṣpannaṃ cādhigamārthaṃ pratyātmavedanīyaṃ bodhipakṣasvabhāvam | so 'nena sūtrālaṃkāreṇa vivṛtaḥ prītimagryāṃ dadhāti | yathākramaṃ ghaṭitasuvarṇādivat |
 
@@ -2168,7 +2170,8 @@ sūtrādināmni bandhīyāccittaṃ prathamato yatiḥ || 14.4 ||
 tataḥ padaprabhedeṣu vicaredanupūrvaśaḥ |  
 vicārayettadarthāṃśca pratyātmayoniśaśca saḥ || 14.5 ||
 
-avadhṛtya ca tānarthāndharme saṃkalayetpunaḥ tataḥ kuryātsamāśāstiṃ tadarthādhigamāya saḥ || 14.6 ||
+avadhṛtya ca tānarthāndharme saṃkalayetpunaḥ  
+tataḥ kuryātsamāśāstiṃ tadarthādhigamāya saḥ || 14.6 ||
 
 sūtrageyādike dharme yatsūtrādināma daśabhūmikamityevamādi tatra cittaṃ prathamato badhnīyāt | ebhistribhiḥ ślokaiḥ ṣaṭ cittānyupadiṣṭāni | mūlacittamanucaracittaṃ vicāraṇācittamavadhāraṇācittaṃ saṃkalanacittamāśāsticittaṃ ca | tatra mūlacittaṃ yatsūtrādīnāṃ dharmāṇāṃ nāmālambanaṃ | avavādaṃ śrutvā svayaṃ vā kalpayitvā | tadyathānityaṃ duḥkhaṃ śūnyamanātmyaṃ ya yoniśo na cetyādi | anucaracittaṃ yena sūtrādīnāṃ nāmata ālambitānāṃ padaprabhedamanugacchati | vicāraṇācittaṃ yenārthaṃ vyañjanaṃ ca vicārayati | tatrārthaṃ caturbhirākārairvicārayati gaṇanayā tulanayā mīmāṃsayā pratyavekṣaṇayā ca | tatra gaṇanā saṃgrahaṇaṃ tadyathā rūpaṃ daśāyatanānyekasya ca pradeśo vedanā ṣaḍ vedanākāyā ityevamādi |
 
@@ -2183,7 +2186,8 @@ jñeyo vipaśyanāmārgastadarthānāṃ vicāraṇā || 14.8 ||
 yuganaddhaśca vijñeyo mārgastatpiṇḍitaṃ punaḥ |  
 līnaṃ cittasya gṛhṇīyāduddhataṃ śamayetpunaḥ || 14.9 ||
 
-śa[sa]maprāptamupekṣeta tasminnālambane punaḥ sātatyenātha satkṛtya sarvasminyojayetpunaḥ || 14.10 ||
+śa[sa]maprāptamupekṣeta tasminnālambane punaḥ  
+sātatyenātha satkṛtya sarvasminyojayetpunaḥ || 14.10 ||
 
 ebhiścaturbhiḥ ślokairekādaśa manaskārā upadiṣṭāḥ | savitarkaḥ savicāraḥ | avitarko vicāramātraḥ | avitarko 'vicāraḥ | śamathamanaskāraḥ | vipaśyanā manaskāraḥ | yuganaddhamanaskāraḥ | [pragrahanimittamanaskāraḥ] śamathanimittamanaskāraḥ | upekṣānimitta manaskāraḥ | sātatyamanaskāraḥ | satkṛtyamanaskāraśca |
 
@@ -2354,7 +2358,8 @@ pañcadaśo 'dhikāraḥ
 
 uddānam
 
-adhimukterbahulatā dharmaparyeṣṭideśane pratipattistathā samyagavavādānuśāsanaṃ || 15.1 ||
+adhimukterbahulatā dharmaparyeṣṭideśane  
+pratipattistathā samyagavavādānuśāsanaṃ || 15.1 ||
 
 upāyasahitakarmavibhāge catvāraḥ ślokāḥ |
 

@@ -7,6 +7,8 @@ script: iast
 language: sa
 gretil_id: saivrliu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/saiva/saivrliu.htm
+contributors:
+- Dominic Goodall, Reinhold Gruenendahl, Oliver Hellwig, Harunaga Isaacson, Nibedita Rout, S.A.S. Sarma, R. Sathyanarayanan, Peter Schreiner, Somadeva Vasudeva, Mei Yang
 licence: GRETIL legacy reference
 keywords:
 - Sanskrit -- Religious Literature -- Saiva

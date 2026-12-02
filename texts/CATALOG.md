@@ -1,6 +1,6 @@
 # GRETIL Sanskrit texts: catalog
 
-All Sanskrit texts of [GRETIL (Göttingen Register of Electronic Texts in Indian Languages)](https://gretil.sub.uni-goettingen.de/gretil.html), by GRETIL's own sections.
+The Sanskrit texts of [GRETIL (Göttingen Register of Electronic Texts in Indian Languages)](https://gretil.sub.uni-goettingen.de/gretil.html) that [the manifest](../data/manifest.json) lists, by GRETIL's own sections.
 
 **Texts listed:** 781 (347 Buddhist: the sections *Religious Literature / Buddhist* and *Philosophy / Buddhist*). **Converted:** 766.
 

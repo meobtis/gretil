@@ -11,6 +11,7 @@ RAW_XML_DIR = RAW_DIR / "xml"
 RAW_LEGACY_DIR = RAW_DIR / "legacy"
 MANIFEST_PATH = DATA_DIR / "manifest.json"
 UNAVAILABLE_PATH = DATA_DIR / "unavailable.json"
+CORRECTIONS_PATH = DATA_DIR / "corrections.json"
 TEXTS_DIR = PROJECT_ROOT / "texts"
 
 # Request headers

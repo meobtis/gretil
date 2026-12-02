@@ -509,7 +509,9 @@ samabhiṣt[u]vantam akhilena cetasā || 9
 
 pratigṛhyatām tad anukampayā mama || 10
 
-sacarācare jagati nāsti tava guṇasamaḥ kuto 'dhi[kaḥ] | (12a-b)
+sacarācare jagati nāsti
+
+tava guṇasamaḥ kuto 'dhi[kaḥ] | (12a-b)
 
 x x x x x x x x x x  
 x x x x x x x x x x |  
@@ -790,7 +792,9 @@ vaktre rarāja vimale svavapur vahantī || 11
 
 "Brāhmaṇakṛtastava" (metre: Vaṃśastha; Schlingloff 1955: 33-34, 114-115)
 
-[pṛ]thaggaṇair apratigarjitaṃ kva cin mṛgendravad garjasi siṃhagarjitam || 48
+[pṛ]thaggaṇair apratigarjitaṃ kva cin
+
+mṛgendravad garjasi siṃhagarjitam || 48
 
 alaṃkṛtā samyag avandhy. x x x  
 x x x x x x x x x x x x |  
@@ -907,7 +911,9 @@ tvā vismito narapatiḥ satato x x x || 24
 
 Unknown stotra (metre: Śikhariṇī; Schlingloff 1955: 67, 115)
 
-vicitrair vyāsaṅgair urasi śatavarś[ai]r iva x x x x x x x x x x x x x x x x x x taḥ | janas tvā saṃprāpya vyasanaśatatapto daśapa x x x x x x x x x x x x vigāhyoṣṇavihataḥ | 7
+vicitrair vyāsaṅgair urasi śatavarś[ai]r iva x x x x x x x x x x x x x x x x x x taḥ | janas tvā saṃprāpya vyasanaśatatapto daśapa x
+
+x x x x x x x x x x x vigāhyoṣṇavihataḥ | 7
 
 madakrodhatrāsapra x x x x x x x x x x  
 [vimu]kto nirdvandvaś carasi satataṃ śītalamanā[ḥ] |  
@@ -920,7 +926,8 @@ Vasantatilakāstava (Schlingloff 1955: 116)
 x x x x x x x x x x x rabhās[ā]n  
 puṣpānvit[ā]n daśaguṇān varabodhisattvān || 35
 
-stutvāvalokiteśa[ṃ] yat [p]u[ṇ]y[a]m ārjitaṃ mayā tena jananamaraṇārṇavagataṃ lokam imaṃ tārayeyam aham iti || 36
+stutvāvalokiteśa[ṃ] yat [p]u[ṇ]y[a]m ārjitaṃ mayā tena  
+jananamaraṇārṇavagataṃ lokam imaṃ tārayeyam aham iti || 36
 
 va[sa]ntatilak[ā]stavaḥ samāptaḥ ||
 

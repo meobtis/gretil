@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_kAzyapaparivartasUtra-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kAzyapaparivartasUtra-alt.xml
-source_edition: 'A. von Staël-Holstein: The Kāśyapaparivarta. A Mahāyānasūtra of the Ratnakūṭa Class. Shanghai : The Commercial Press 1926.'
+source_edition: 'A. von Staël-Holstein: The Kāśyapaparivarta. A Mahāyānasūtra of the Ratnakūṭa Class. Shanghai: The Commercial Press 1926.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -159,7 +159,9 @@ kuśalāna dharmāṇa ca saṅgrahārthe catvāro dharmā sugatena proktā 2 //
 
 20 catvāra ime kāśyapa bodhisattvasyāprameyā puṇyasambhārāḥ katame catvāraḥ nirāmiṣacittasyā dharmadānaṃ duḥśīleṣu ca sattveṣu mahākaruṇā sarvasattveṣu bodhicittārocanatā durbaleṣu sattveṣu kṣāntyā sevanatā / ime kāśyapa catvāro bodhisattvasyāprameyā puṇyasambhārāḥ tatredamucyate // 19 //
 
-dānaṃ ca dharmasya jinapraśastaṃ cittena śuddhenā nirāmiṣeṇa apetaśīle karuṇā ca tīvrā pareṣu bodhāya janeti cittam / kṣāntyādhiseveti ca durbaleṣu dharmeṣva...... saṅgrahatā......coktā / etā niṣevitvā jinā bhavanti te bodhisattve sadā sevitavyāḥ catuṣkakā aṣṭa jahi........ kā / bodhāya ye āvaraṇaṃ karonti / tathāparā dvādaśa sevya paṇḍitā prāpnoti bodhim amṛtaṃ spṛśitv............... ye cāgrasattvā ima dhramanetrī dhārayanti vācayanti prakāśayanti / teṣāṃ jino puṇyam anantu bhāṣate ye...... m apramāṇaṃ jina varṇayanti 4 ye kṣetrakoṭyo yatha gaṅgāvālukā ratnāna pūritvana teṣu dadyāt yo vā ito gātha catuṣpadī paṭhed imasya puṇyasya na eti saṅkhyā / 5 //
+dānaṃ ca dharmasya jinapraśastaṃ cittena śuddhenā nirāmiṣeṇa apetaśīle karuṇā ca tīvrā pareṣu bodhāya janeti cittam / kṣāntyādhiseveti ca durbaleṣu dharmeṣva...... saṅgrahatā......coktā / etā niṣevitvā jinā bhavanti te bodhisattve sadā sevitavyāḥ catuṣkakā aṣṭa jahi........ kā / bodhāya ye āvaraṇaṃ karonti / tathāparā dvādaśa sevya paṇḍitā prāpnoti bodhim amṛtaṃ spṛśitv............... ye cāgrasattvā ima dhramanetrī dhārayanti vācayanti prakāśayanti / teṣāṃ jino puṇyam anantu bhāṣate ye...... m apramāṇaṃ jina varṇayanti 4 ye kṣetrakoṭyo yatha gaṅgāvālukā ratnāna pūritvana teṣu dadyāt yo vā ito gātha catuṣpadī paṭhed
+
+imasya puṇyasya na eti saṅkhyā / 5 //
 
 21 catvāra ime kāśyapa dharmā bodhisattvasya avidyābhāgīyākleśasamati kramāya saṃvartante / katame catvāraḥ śīlasaṃvaraḥ saddharmaparigrahaḥ pradīpadānam antamaśaḥ saṃstutebhyaḥ ime kāśyapa catvāro dharmā bodhisattvasya avidyābhāgīyākleśasamatikramāya saṃvartante //
 
@@ -475,7 +477,13 @@ buddhorasānāṃ parikarmaṇaṃ tathā āyo bahūnāṃ śrāvakānāṃ tath
 
 107 katham ca kāśyapa bhikṣurna śvaloṣṭvanujavanasadṛśo bhavati yaḥ kāśyapa bhikṣu ākruṣṭo na pratyākrośati tāḍito na pratitāḍayati paṃsito na pratipaṃsayati / bhaṇḍito na pratibhaṇḍayati / roṣito na pratiroṣayati / ādhyātmaṃ cittaniddhyaptiṃ pratyavekṣate / ko vākruṣṭo vā tāḍito vā / paṃsito vā bhaṇḍito vā roṣito vā / evaṃ hi kāśyapa bhikṣurna śvaloṣṭvanujavanasadṛśo bhavanasadṛśo bhavati / tatredamucyate //
 
-śvāno yathā loṣṭuna trāsyamāno anudhāvate loṣṭu na yena kṣiptaṃ em evihekai śramaṇā dvijā vā rūpādibhītā vanavāsam āśritā / // teṣāṃ ca tasmin vasatām araṇye rūpādayo daśanam eta iṣṭā / upekṣakādhyātmagate nabhijñā ādīnavān niḥsaraṇeḥkam eṣā ajānamānā puna grāmam āśritā / punepi rūpehi vihanyamānā śyutaśca devai manujaiśca kecit tatrāpi divyān upabhujya bhogā 3 apāyabhūmiḥ prapatanti kecit cyutā cyutā duḥkhamupaiti mūḍhāḥ evaṃ hi te duḥkhaśatānubaddhā śvaloṣṭatulyā sugatena deśitā / 4 ākruṣṭa nākrośati tāḍitastathā na paṃsitaḥ paṃsayateśca kecit na bhaṇḍito bhaṇḍayate tathānyān aroṣito roṣayate ca sūrataḥ 5 adhyātmacittaṃ pratiprakṣataśca gaveṣate śāntatavi smṛtīmān evaṃvidhaḥ śīlavratopapaṇnoḥ na śvānatulya kathito jinena / 6 //
+śvāno yathā loṣṭuna trāsyamāno anudhāvate loṣṭu na yena kṣiptaṃ em evihekai śramaṇā dvijā vā rūpādibhītā vanavāsam āśritā / // teṣāṃ ca tasmin vasatām araṇye rūpādayo daśanam eta iṣṭā / upekṣakādhyātmagate nabhijñā ādīnavān niḥsaraṇeḥkam eṣā ajānamānā puna grāmam āśritā / punepi rūpehi vihanyamānā śyutaśca devai manujaiśca kecit tatrāpi divyān upabhujya bhogā 3 apāyabhūmiḥ prapatanti kecit cyutā cyutā duḥkhamupaiti mūḍhāḥ
+
+evaṃ hi te duḥkhaśatānubaddhā śvaloṣṭatulyā sugatena deśitā / 4
+
+ākruṣṭa nākrośati tāḍitastathā na paṃsitaḥ paṃsayateśca kecit na bhaṇḍito bhaṇḍayate tathānyān aroṣito roṣayate ca sūrataḥ 5 adhyātmacittaṃ pratiprakṣataśca gaveṣate śāntatavi smṛtīmān
+
+evaṃvidhaḥ śīlavratopapaṇnoḥ na śvānatulya kathito jinena / 6 //
 
 108 tadyathāpi nāma kāśyapa kuśalo aśvadamaka suto / yatra yatra pṛthivīpradeśe aśva skhalati / utkumbhati vā khaḍuṅkakriyā vā karoti / tatra tatra caiva pṛthivīpradeśe nigṛhṇāti sa tathā tathā nigṛhṇāti yanna punarapi na prakupyate / evameva kāśyapa yogācāro bhikṣuryatrayatraivaṃ cittasya vikāraṃ paśyati / tatra tatraivāsya nigrahāya pratipadyate / sa tathā tathā cittaṃ nigṛhṇāti yathā na puna prakupyate tatredamucyate / //
 
@@ -548,7 +556,12 @@ yādutābhīkṣṇāpattiāpadyanatā / avyutthānatā ceti ime kāśyapa dvau 
 
 virāgato 'pi dharmaṃ nābhiniviśate kaḥ punarvāda uta vākpathodāharaṇena / asaṃskṛtamapi cāryasaṅghaṃ na vikalpayati / kaḥ punarvādo gaṇasaṃ nipātataḥ nāpi kasyaciddharmasya prarhāṇāyābhiyukto bhavati na bhāvanāyairna sākṣīkriyāya / na saṃsāre virohati / na nirvāṇam abhinandati / na mokṣaṃ paryeṣate / na bandhaṃ / prakṛtiparinirvṛtā ca sarvadharmān viditvā na saṃsarati na pariṇirvāyati / ayamucyate kāśyapa bhūtapratipattiḥ śramaṇaḥ // bhūtapratipattyā śrāmaṇyāyogaḥ karaṇīya na nāmahetena bhavitavyo ime kāśyapa catvāra śramaṇā / tatredamucyate //
 
-126 yo kāyavākcittamaneraśuddho adāntagupto avinīta lubdho muṇḍaḥśiraścīvarapātrapāṇī saṃsthānaliṅgā śramaṇeṣu vukto 1 ācāracaryāpsamanvito 'pi rūkṣānnabhojī kuhanādisevī caturāryavaṃśehi samanvito 'pi saṃsarga durāt parivarjayanto 2 te cāsya sarve na damāya bhonti na śāntaye nāpi ca nirvidāya / śūnyānimitteṣu prapātasañjñī ācāraguptiḥ kuhako dvitīyoḥ 3 dhutā guṇā śīla śrutaṃ samādhiḥ parasya visvāpanahetu kurvati / na śāntaye nāpi ca nirvidāya kīrtīyaślokaśramaṇostṛtīya / 4 kāyena yo arthika jīvitena vā yo lābhasatkāraparāmukhaśca vimokṣa utpādamukhaṃ ca śrutvā anarthikā sarvabhavadgatīṣu / 5 //
+126 yo kāyavākcittamaneraśuddho adāntagupto avinīta lubdho muṇḍaḥśiraścīvarapātrapāṇī saṃsthānaliṅgā śramaṇeṣu vukto 1 ācāracaryāpsamanvito 'pi rūkṣānnabhojī kuhanādisevī caturāryavaṃśehi samanvito 'pi saṃsarga durāt parivarjayanto 2 te cāsya sarve na damāya bhonti na śāntaye nāpi ca nirvidāya / śūnyānimitteṣu prapātasañjñī ācāraguptiḥ kuhako dvitīyoḥ 3 dhutā guṇā śīla śrutaṃ samādhiḥ parasya visvāpanahetu kurvati /
+
+na śāntaye nāpi ca nirvidāya kīrtīyaślokaśramaṇostṛtīya / 4
+
+kāyena yo arthika jīvitena vā yo lābhasatkāraparāmukhaśca  
+vimokṣa utpādamukhaṃ ca śrutvā anarthikā sarvabhavadgatīṣu / 5 //
 
 atyantaśūnyāśca parīkṣa dharmān na nirvṛtiṃ paśyati nāpyanirvṛtiṃ /  
 virāgato dharmamavekṣate sadā asaṃskṛtaṃ dharmam anitya nirvṛtaḥ 6 //
@@ -600,9 +613,24 @@ punaraparaṃ kāśyapa ihekatyo bhikṣuḥ maitrāvihāri bhavati sattvā.....
 
 136 atha bhagavāṃstasyāṃ velāyam imāṃ gāthām abhāṣataḥ //
 
-na śīlavantasya m............... na kiñcana na śīlavantasya mado na niśrayaḥ na śīlavantasya tamo na bandhanam / na śīlavantasya rajo na............... śāntapraśānta upaśāntamānaso kalpaḥ vikalpāpagato niraṅgaṇaḥ sarveñjanāmanyanavipramuktaḥ XśiXX n kāśyapa buddhaśāsaneḥ na kāyasāvekṣi na jīvitārthiko hyanarthikaḥ sarvabhavopapattibhiḥ samyaggat. ḥ s................... pratiṣṭhitaḥ sa śīlavān kāśyapa buddhaśāsane / 3 na lokalipto na ca lokaniśritoḥ ālokaprāpto amamo................... ñcanaḥ na cātmasañjñī na pareṣu sañjñī sañjñā parijñāya viśuddhaśīlaḥ 4 yasyā napāraṃ na ca pāramadhy. X pārapāre ca na jātu saktaḥ avabaddhāsakto akuho anāsravaḥ sa śīlavān kāśyapa buddhaśāsane / 5
+na śīlavantasya m............... na kiñcana na śīlavantasya mado na niśrayaḥ na śīlavantasya tamo na bandhanam / na śīlavantasya rajo na............... śāntapraśānta upaśāntamānaso kalpaḥ vikalpāpagato niraṅgaṇaḥ sarveñjanāmanyanavipramuktaḥ XśiXX n kāśyapa buddhaśāsaneḥ na kāyasāvekṣi na jīvitārthiko hyanarthikaḥ sarvabhavopapattibhiḥ samyaggat. ḥ s................... pratiṣṭhitaḥ
 
-137 nāme ca rūpe ca asaktamānasaḥ samāhitasso hi sudāntacittaḥ yasyeha ātmā na ca ātmanīyām etāvatā śīlasthito nirucyate / 6 na śikṣayā manyati prātimokṣe na cāpi tena bhavateha tanmayo / athottaraṃ margati āryamārge viśuddhaśīlasya ime nimittā 7 na śīlaparamo na samādhitannmayoḥ paryeṣate duttari prajñābhāvanā / anopalambham āryāṇa gotraṃ viśuddhaśīla sugataṃ praśastam / satkāyadṛṣṭe hi vimuktamānaso ahaṃ mamaitīha na tasya bhoti / adhimucyate śūnyatabuddhagocaramm imasya śīlasya samo na vidyate / 9 śīle pratiṣṭhāya samādhi śuddhaḥ samādhiprāptasya ca prajñabhāvanā / prajñāya jñānaṃ bhavate viśuddhaṃ viśuddhajñānasya ca śīlasampadā / 10 //
+sa śīlavān kāśyapa buddhaśāsane / 3
+
+na lokalipto na ca lokaniśritoḥ ālokaprāpto amamo................... ñcanaḥ na cātmasañjñī na pareṣu sañjñī sañjñā parijñāya viśuddhaśīlaḥ 4 yasyā napāraṃ na ca pāramadhy. X pārapāre ca na jātu saktaḥ avabaddhāsakto akuho anāsravaḥ
+
+sa śīlavān kāśyapa buddhaśāsane / 5
+
+137 nāme ca rūpe ca asaktamānasaḥ samāhitasso hi sudāntacittaḥ
+
+yasyeha ātmā na ca ātmanīyām etāvatā śīlasthito nirucyate / 6
+
+na śikṣayā manyati prātimokṣe na cāpi tena bhavateha tanmayo / athottaraṃ margati āryamārge viśuddhaśīlasya ime nimittā 7 na śīlaparamo na samādhitannmayoḥ paryeṣate duttari prajñābhāvanā / anopalambham āryāṇa gotraṃ viśuddhaśīla sugataṃ praśastam / satkāyadṛṣṭe hi vimuktamānaso ahaṃ mamaitīha na tasya bhoti /
+
+adhimucyate śūnyatabuddhagocaramm imasya śīlasya samo na vidyate / 9
+
+śīle pratiṣṭhāya samādhi śuddhaḥ samādhiprāptasya ca prajñabhāvanā /  
+prajñāya jñānaṃ bhavate viśuddhaṃ viśuddhajñānasya ca śīlasampadā / 10 //
 
 138 asmin khalu punargāthābhinirhāre bhāṣyamāṇe aṣṭānāṃ bhikṣuśatānām anupādāyāsravebhyaścittāni vimuktāni / dvātriṃśatināṃ ca prāṇasahasrāṇāṃ virajo vigatamalaṃ dharmeṣu dharmacakṣurviśuddhaṃ / pañca bhikṣuśatāni dhyānalābhī uthāyāsanebhyaḥ prakrāntāni imāṃ gambhīrā dharmadeśanām avataranto nāvagāhamānāḥ anadhimucyamānāḥ
 

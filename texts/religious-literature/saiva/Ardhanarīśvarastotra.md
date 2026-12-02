@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_kalhaNa-ardhanarIzvarastotra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kalhaNa-ardhanarIzvarastotra.xml
 author: Kalhaṇa
+source_edition: Walter Slaje Kalhaṇas Ode an den androgynen Gott (Ardhanārīśvarastotra) Zeitschrift der Deutschen Morgenländischen Gesellschaft 165 395-416
 contributors:
 - 'data entry: Walter Slaje'
 - 'contribution to GRETIL: Walter Slaje'

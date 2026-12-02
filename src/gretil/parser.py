@@ -1,16 +1,26 @@
 """Read a GRETIL TEI XML file or a legacy GRETIL HTML file into metadata and Units (see ir.py)."""
 
+import html
 import re
 from typing import Any, Dict, List, Optional
 
 from lxml import etree
 
-from .ir import BC, BO, IC, IO, L_MARK, OWN_LINE, SC, SO, Document, Unit, ledger
+from .ir import (BC, BO, BSC, BSO, FN_CLOSE, FN_OPEN, IC, IO, L_MARK, OWN_LINE, PC, PO, SC, SCRIPTS, SO, Document, Unit,
+                 ledger)
+from .repairs import NOTE_RE, repair
 
 TEI = "{http://www.tei-c.org/ns/1.0}"
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 LB_NUMBERED, LB_PLAIN = "", ""
 EMPH = {"bold": (BO, BC), "it": (IO, IC), "italic": (IO, IC), "strikethrough": (SO, SC)}
+SCRIPT = {"sup": (PO, PC), "sub": (BSO, BSC)}
+# Words that end with a dash introducing a quotation or an answer, not with a word divided at a line end.
+QUOTATIVE = re.compile(
+    r"(?:āha|āhuḥ|ukta[mṃ]|ucyate|ucyante|ucyeta|athocyeta|cet|tadyathā|brūte|brūmaḥ|vadati|vakṣyati|saṃdihyate|yojyate"
+    r"|upakramate|codayati|upasthāpayati|ślokaḥ|ślokāḥ|ślokam|ayamarthaḥ|atra|sūtram|kiñca|sūtre|dhāraṇyām|ityādi"
+    r"|lakṣaṇam|anyathā|hovāca|vyākhyātāḥ|punaḥ|ucyate-?)$"
+)
 
 
 def local(el) -> str:
@@ -19,6 +29,21 @@ def local(el) -> str:
 
 def plain(el) -> str:
     return " ".join("".join(el.itertext()).split()) if el is not None else ""
+
+
+def element_number(el, pada: bool = False, lines: int = 1) -> Optional[str]:
+    """The number an element carries as xml:id or n.
+
+    `n` is preferred where the id is only a form of it that XML allows (an asterisk written as "x" or "add"). Pāda
+    letters are taken off, but a single letter on a stanza of two or more lines numbers an inserted stanza (1.22a).
+    """
+    ident, n = el.get(XML_ID) or "", (el.get("n") or "").strip()
+    if "*" in n and re.search(r"x|add", ident):
+        ident = ""
+        n = n.lstrip("* ")  if re.match(r"\*+[^\W\d]", n) else n
+    if pada and lines > 1 and re.search(r"\d\.?[a-h]$", ident or n):
+        pada = False
+    return id_number(ident, pada) or id_number(n, pada)
 
 
 def id_number(value: str, pada: bool = False) -> Optional[str]:
@@ -40,6 +65,7 @@ def id_number(value: str, pada: bool = False) -> Optional[str]:
         if not m:
             return None
         rest = m.group(1)
+    rest = re.sub(r"(?<=\d)_[^\W\d_]{3,}(?:_[a-h]+)?$", "", rest)  # "10_uddānam_ab": the summary verses of 10
     rest = re.sub(r"/\d+$", "", rest) if re.search(r"\d.*\.\d.*/\d+$", rest) else rest
     if pada:
         rest = re.sub(r"(?<=\d)(?:[a-h]{1,4}|\.[a-h])$", "", rest)
@@ -56,6 +82,9 @@ def resolve_breaks(text: str) -> str:
     """<lb/>: join a hyphenated word; a numbered (manuscript) break inside a word joins it; otherwise a space."""
 
     def hyphen(m):
+        before = re.sub(rf"[{BO}-{SC}]", "", m.string[max(0, m.start() - 24) : m.start()])
+        if QUOTATIVE.search(before):  # a dash before a quotation stays
+            return f"-{m.group(1)} "
         ledger.remove("lb-hyphen", "-")
         return m.group(1)
 
@@ -65,20 +94,31 @@ def resolve_breaks(text: str) -> str:
 
 
 class TeiReader:
-    def __init__(self, page_note):
+    def __init__(self, page_note, wrapped: bool = False, notes: Optional[List[str]] = None, stanzas: bool = False):
         self.doc = Document()
         self.page_note = page_note  # says whether a note is only a printed page number
+        self.wrapped = wrapped  # the text has wrapped lines of prose tagged as verse lines
+        self.notes = notes or []  # footnotes that repairs.py made out of the text
+        self.stanzas = stanzas  # every line of the text is a line of verse
+
+    def raw(self, text: str) -> str:
+        """A piece of the source's text: the places where repairs.py cut out a note become footnote references."""
+
+        def ref(m):
+            return self.doc.ref([Unit("prose", [self.notes[ord(m.group(1)) - 0x100000]])])
+
+        return NOTE_RE.sub(ref, text)
 
     # -- inline content ---------------------------------------------------------------------------------------------
 
     def inline(self, el, out: List, depth: int, in_note: bool = False):
         """Append the content of el to out: strings, and Units for blocks found inside running text."""
         if el.text:
-            out.append(el.text)
+            out.append(self.raw(el.text))
         for child in el:
             self.node(child, out, depth, in_note)
             if child.tail:
-                out.append(child.tail)
+                out.append(self.raw(child.tail))
 
     def text_of(self, el, depth: int = 2, in_note: bool = True) -> str:
         out: List = []
@@ -114,12 +154,19 @@ class TeiReader:
                 out.append("\n")
             out.extend(self.block(el, depth, in_note))
         else:
-            mark = EMPH.get(el.get("rend", "")) if tag in ("hi", "foreign", "mentioned", "title", "del", "ref") else None
-            if mark:
-                out.append(mark[0])
-            self.inline(el, out, depth, in_note)
-            if mark:
-                out.append(mark[1])
+            rend = el.get("rend", "")
+            mark = EMPH.get(rend) if tag in ("hi", "foreign", "mentioned", "title", "del", "ref") else None
+            if rend in SCRIPT and "".join(el.itertext()).strip():
+                mark = SCRIPT[rend]
+            if not mark:
+                self.inline(el, out, depth, in_note)
+                return
+            inner: List = []
+            self.inline(el, inner, depth, in_note)
+            if all(isinstance(x, str) for x in inner):
+                out.extend([mark[0], *inner, mark[1]])
+            else:  # the emphasis stands around whole blocks: it goes to their lines
+                out.extend(emphasised(inner, mark))
 
     def choice(self, el, out, depth, in_note):
         kids = {local(c): c for c in el}
@@ -202,6 +249,8 @@ class TeiReader:
     def wrapped_lines(self, items: List) -> List:
         """GRETIL's conversion tagged some wrapped source lines of running prose as verse lines (<l>). Where such a
         line begins in the middle of a sentence, the <l> elements of that paragraph are read as source lines."""
+        if not self.wrapped:
+            return self.rejoin_halves(items)
         before = ""
         broken = False
         for item in items:
@@ -228,14 +277,33 @@ class TeiReader:
             if item.kind == "line" and len(item.lines) == 1:
                 text = "".join(buf)
                 lines = [x.strip() for x in text.split("\n")]
-                lines = [x for x in lines if re.sub(r"[\ue000-\ue005\s]|\ue100.\ue101", "", x)]
-                if len(lines) == 1:
+                lines = [x for x in lines if re.sub(r"[\ue000-\ue009\s]|\ue100.\ue101", "", x)]
+                if len(lines) == 1 or (self.stanzas and lines):
+                    others, lines = lines[:-1], lines[-1:]
                     first = re.sub(r"\ue100.\ue101", "", lines[0]).strip()
-                    if 8 < len(first) <= 130 and re.search(r"(?<![|/])[|/।]$", first) and item.lines[0].count(" ") > 1 \
-                            and re.search(r"(//|\|\||॥)", item.lines[0]):
-                        item = Unit("verse", [lines[0]] + item.lines, refs=item.refs,
+                    # a half-verse closed by a single danda or "&", or a quarter without any sign (but not a
+                    # heading, speaker or reference line)
+                    half = re.search(r"(?:(?<![|/])[|/।]|&)$", first) \
+                        or (self.stanzas and not re.search(r"\d\s*[|/]+$", first)) \
+                        or (len(first) <= 100 and re.search(r"[^\W\d_]$", first) and first[:1].islower()
+                            and not re.search(r"\d|uvāca$|ūcuḥ$", first))
+                    if 8 < len(first) <= 160 and half \
+                            and item.lines[0].count(" ") > 1 \
+                            and re.search(r"//|\|\||॥|[|/]\s*\d+(?:[.,]\d+)?\s*[|/]?\s*$", item.lines[0]):
+                        # the footnote marks of the lines that held only those stay with the verse
+                        marks = re.compile(f"{FN_OPEN}.{FN_CLOSE}")
+                        head, tail, seen = "", "", False
+                        for x in "".join(buf).split("\n"):
+                            if x.strip() == lines[0] and not seen:
+                                seen = True
+                            elif not re.sub(r"[\ue000-\ue009\s]|\ue100.\ue101", "", x):
+                                if seen:
+                                    tail += "".join(marks.findall(x))
+                                else:
+                                    head += "".join(marks.findall(x))
+                        item = Unit("verse", [head + lines[0] + tail] + item.lines, refs=item.refs,
                                     line_numbers=[None] + item.line_numbers)
-                        buf = []
+                        buf = ["\n".join(others)] if others else []
             out.extend(buf)
             out.append(item)
             buf = []
@@ -252,7 +320,7 @@ class TeiReader:
             buf.clear()
             if not text.strip():
                 return
-            if not re.sub(rf"[{BO}-{SC}\s]|.", "", text):
+            if not re.sub(rf"[{BO}-{SC}{SCRIPTS}\s]|.", "", text):
                 # only footnote marks between blocks: keep them with the block before
                 marks = "".join(re.findall(".", text))
                 if units and units[-1].lines:
@@ -306,8 +374,7 @@ class TeiReader:
             mark = EMPH.get(rend)
             if mark:
                 text = mark[0] + text + mark[1]
-            lines, nums = self.split_own_lines(text, None if in_note else
-                                               id_number(el.get(XML_ID) or el.get("n") or "", pada=True))
+            lines, nums = self.split_own_lines(text, None if in_note else element_number(el, pada=True))
             return [Unit("line", lines, refs=refs, line_numbers=nums)]
         if tag == "list":
             lines = []
@@ -315,9 +382,9 @@ class TeiReader:
                 if local(c):
                     lines.append(squash(self.text_of(c, depth, in_note)))
                 if c.tail and c.tail.strip():
-                    lines.append(squash(c.tail))
+                    lines.append(squash(self.raw(c.tail)))
             if el.text and el.text.strip():
-                lines.insert(0, squash(el.text))
+                lines.insert(0, squash(self.raw(el.text)))
             return [Unit("lines", [x for x in lines if x])]
         out: List = []
         self.inline(el, out, depth, in_note)
@@ -370,11 +437,11 @@ class TeiReader:
                 pending = ""
 
         if el.text and el.text.strip():
-            add(el.text)
+            add(self.raw(el.text))
         for c in el:
             tag = local(c)
             if tag == "l":
-                number = None if in_note else id_number(c.get(XML_ID) or c.get("n") or "", pada=True)
+                number = None if in_note else element_number(c, pada=True)
                 if c.get(XML_ID):
                     refs.append(c.get(XML_ID))
                 text = self.line_text(c, depth, in_note)
@@ -404,7 +471,7 @@ class TeiReader:
                     else:
                         add("\n".join(item.lines))
             if c.tail and c.tail.strip():
-                add(c.tail)
+                add(self.raw(c.tail))
         if pending:
             if lines:
                 lines[-1] += pending
@@ -413,7 +480,7 @@ class TeiReader:
                 nums.append(None)
         number = None
         if not in_note:
-            number = id_number(el.get(XML_ID) or "", pada=True) or id_number(el.get("n") or "", pada=True)
+            number = element_number(el, pada=True, lines=sum(1 for c in el if local(c) == "l"))
         unit = Unit("verse", lines, number=number, line_numbers=nums, refs=refs)
         extra = (el.get("n") or "").strip()
         if not in_note and re.match(r"^\(.*\)$|^\d+ \[.*\]$", extra) and lines:
@@ -426,7 +493,7 @@ class TeiReader:
         refs = [v for v in (el.get(XML_ID),) if v]
         out: List = []
         if el.text:
-            out.append(el.text)
+            out.append(self.raw(el.text))
         for c in el:
             if local(c) == "div":
                 out.extend(self.div(c, depth + 1))
@@ -435,7 +502,7 @@ class TeiReader:
             else:
                 self.node(c, out, depth, False)
             if c.tail:
-                out.append(c.tail)
+                out.append(self.raw(c.tail))
         units = self.group(out, refs)
         number = (el.get("n") or "").strip()
         if "_" in number:  # the attribute repeats the siglum
@@ -468,18 +535,47 @@ class TeiReader:
             if local(part) in ("front", "body"):
                 out: List = []
                 if part.text:
-                    out.append(part.text)
+                    out.append(self.raw(part.text))
                 for c in part:
                     if local(c) == "div":
                         out.extend(self.div(c, 2))
                     else:
                         self.node(c, out, 2, False)
                     if c.tail:
-                        out.append(c.tail)
+                        out.append(self.raw(c.tail))
                 self.doc.units.extend(self.group(out))
             elif local(part):
                 self.doc.units.extend(self.block(part, 2))
         return self.doc
+
+
+def emphasised(items: List, mark) -> List:
+    """Put the marks around the text of strings and around every line of the blocks among them."""
+    out: List = []
+    run: List[str] = []
+
+    def end_run():
+        text = "".join(run)
+        if re.sub(rf"[{BO}-{SC}{SCRIPTS}\s{LB_NUMBERED}{LB_PLAIN}]|\ue100.\ue101", "", text):
+            out.extend([mark[0], text, mark[1]])
+        else:
+            out.extend(run)
+        run.clear()
+
+    for item in items:
+        if isinstance(item, str):
+            run.append(item)
+            continue
+        end_run()
+        if item.kind != "head":
+            item.lines = [
+                "\n".join(mark[0] + x + mark[1] if x.strip() and not x.startswith(OWN_LINE) else x
+                          for x in line.split("\n"))
+                for line in item.lines
+            ]
+        out.append(item)
+    end_run()
+    return out
 
 
 def roman(n: int) -> str:
@@ -498,9 +594,81 @@ def has_number(head: str, number: str) -> bool:
     return bool(re.search(rf"\b{roman(int(last))}\b", head, re.I)) if int(last) < 400 else False
 
 
-def parse_tei_xml(xml_content: bytes, page_note=lambda el, text: False, text: bool = True) -> Dict[str, Any]:
-    """Parse a GRETIL TEI XML document into metadata and Units."""
+ENTITY = re.compile(r"&(?:#\d+|#[xX][0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);")
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]")
+
+
+def read_xml(xml_content: bytes):
+    """The XML tree, with character references that GRETIL escaped twice ("&amp;#167;") resolved."""
     root = etree.fromstring(xml_content, etree.XMLParser(recover=True, huge_tree=True))
+
+    def clean(value: str) -> str:
+        return CONTROL.sub("", ENTITY.sub(lambda m: html.unescape(m.group(0)), value))
+
+    for el in root.iter():
+        if isinstance(el.tag, str):
+            if el.text:
+                el.text = clean(el.text)
+            for name, value in el.attrib.items():
+                if "&" in value:
+                    el.set(name, clean(value))
+        if el.tail:
+            el.tail = clean(el.tail)
+    return root
+
+
+def squeeze(el) -> str:
+    """A header element's text as one line. Elements that stand next to each other are kept apart by a space."""
+    if el is None:
+        return ""
+    parts: List[str] = []
+
+    def walk(node):
+        if not isinstance(node.tag, str):
+            return
+        parts.append(node.text or "")
+        for child in node:
+            tail = parts[-1][-1:]
+            if tail and not tail.isspace() and tail not in "([“‘\"'-/":
+                first = "".join(child.itertext())[:1]
+                if first and first.isalnum():
+                    parts.append(" ")
+            walk(child)
+            rest = child.tail or ""
+            done = "".join(child.itertext())[-1:]
+            if rest[:1].isalnum() and done and (done.isalnum() or done in ".:;,"):
+                parts.append(" ")
+            parts.append(rest)
+
+    walk(el)
+    text = " ".join("".join(parts).split())
+    return re.sub(r" ([,;.:)\]])", r"\1", text)
+
+
+def source_edition(source_desc) -> str:
+    """The printed edition(s) of the header: <bibl>, or the biblStruct, list of witnesses or list that replaces it."""
+    if source_desc is None:
+        return ""
+    found: List[str] = []
+    for child in source_desc:
+        if not isinstance(child.tag, str):
+            continue
+        if local(child) in ("listBibl", "listWit", "list"):
+            entries = [c for c in child.iter() if local(c) in ("bibl", "biblStruct", "witness", "item")]
+            texts = [squeeze(c) for c in entries] or [squeeze(child)]
+        else:
+            texts = [squeeze(child)]
+        for text in texts:
+            text = re.sub(r"^[\s:;,.]+", "", text)  # an empty author before the title
+            if text and text not in found:
+                found.append(text)
+    return " | ".join(found)
+
+
+def parse_tei_xml(xml_content: bytes, page_note=lambda el, text: False, text: bool = True,
+                  profile=None) -> Dict[str, Any]:
+    """Parse a GRETIL TEI XML document into metadata and Units."""
+    root = read_xml(xml_content)
 
     def find(parent, name):
         return None if parent is None else parent.find(f".//{TEI}{name}")
@@ -513,16 +681,30 @@ def parse_tei_xml(xml_content: bytes, page_note=lambda el, text: False, text: bo
     contributors = []
     if title_stmt is not None:
         for resp in title_stmt.iter(f"{TEI}respStmt"):
-            r, n = find(resp, "resp"), find(resp, "name")
-            if r is not None and n is not None:
-                contributors.append(f"{stripped(r)}: {stripped(n)}")
-    profile = find(header, "profileDesc")
+            r = find(resp, "resp")
+            names = [squeeze(n) for n in resp.iter(f"{TEI}name")]
+            names = ", ".join(n for n in names if n)
+            if r is not None and names:
+                contributors.append(f"{squeeze(r)}: {names}")
+    licence = squeeze(find(find(header, "publicationStmt"), "licence"))
+    if not licence and header is not None:
+        licence = " ".join(squeeze(r) for r in header.iter(f"{TEI}ref") if r.get("type") == "licence")
+    keywords = find(header, "profileDesc")
+    document = None
+    if text:
+        wrapped, notes, stanzas = False, [], False
+        if profile is not None:
+            wrapped, stanzas = profile.wrapped, profile.mode == "stanza"
+            body = find(root, "text")
+            if body is not None:
+                notes = repair(body, profile)
+        document = TeiReader(page_note, wrapped, notes, stanzas).read(root)
     return {
         "title": stripped(find(title_stmt, "title")),
         "author": stripped(find(title_stmt, "author")),
-        "source_bibl": stripped(find(find(header, "sourceDesc"), "bibl")),
+        "source_bibl": source_edition(find(header, "sourceDesc")),
         "contributors": contributors,
-        "licence": stripped(find(find(header, "publicationStmt"), "licence")),
-        "keywords": [stripped(t) for t in profile.iter(f"{TEI}term")] if profile is not None else [],
-        "document": TeiReader(page_note).read(root) if text else None,
+        "licence": licence,
+        "keywords": [stripped(t) for t in keywords.iter(f"{TEI}term")] if keywords is not None else [],
+        "document": document,
     }

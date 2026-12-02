@@ -1400,7 +1400,9 @@ nāyaṃ kāmaguṇebhirarthiku punaḥ buddho ayaṃ bheṣyati
 pratyutthāya tataḥ kṛtāñjalipuṭo caraṇāvasau vandate  
 devaistvaṃ svabhipūjitaḥ subalavān ṛṣibhiśca saṃvarṇitaḥ // 7.73 //
 
-vande tvāṃ varasārthavāha tribhave sarve jage pūjitaṃ asitaḥ prāha ca bhāgineya muditaḥ saṃśrūyatāṃ bhāṣato / buddhā bodhi yadā śṛṇoṣi jagato varteti cakraṃ hyayaṃ śīghraṃ pravraja śāsane 'sya munaye tatprāpsyase nirvṛtim // 7.74 //
+vande tvāṃ varasārthavāha tribhave sarve jage pūjitaṃ asitaḥ prāha ca bhāgineya muditaḥ saṃśrūyatāṃ bhāṣato / buddhā bodhi yadā śṛṇoṣi jagato varteti cakraṃ hyayaṃ
+
+śīghraṃ pravraja śāsane 'sya munaye tatprāpsyase nirvṛtim // 7.74 //
 
 vanditvā caraṇau hyasau munivaraḥ kṛtvā ca prādakṣiṇaṃ  
 lābhā te nṛpate sulabdha vipulā yasyedṛśaste sutaḥ /  
@@ -2735,7 +2737,9 @@ nirghoṣaśca balasya tasya mahataḥ śabdo mahā śrūyate /
 nagaraṃ vyākulu bhītatrastamanaso mā smād vrajetsūrato  
 mā bhūcchākyakuloditasya gamane chidyeta vaṃśo hyayam // 14.17 //
 
-ājñapto yuvatījanaśca satataṃ saṃgīti mā chetsyathā vasthānaṃ prakarotha krīḍaratibhirnirbandhathā mānasam / ye vā istriyamāya nekavividhā darśetha ceṣṭāṃ bahuṃ ārakṣāṃ prakarotha vighna kuruthā mā khu vrajetsūrataḥ // 14.18 //
+ājñapto yuvatījanaśca satataṃ saṃgīti mā chetsyathā vasthānaṃ prakarotha krīḍaratibhirnirbandhathā mānasam / ye vā istriyamāya nekavividhā darśetha ceṣṭāṃ bahuṃ
+
+ārakṣāṃ prakarotha vighna kuruthā mā khu vrajetsūrataḥ // 14.18 //
 
 tasyā niṣkramikāli sārathivare pūrve nimittā ime  
 haṃsā kroñca mayūra sārika śukā no te ravaṃ muñciṣu /  
@@ -2767,7 +2771,9 @@ chatre daṇḍu sucitru śrīma ruciraṃ chinnā dṛśī pārthive /
 sarve ābharaṇā vikīrṇa patitā muhyanti te vāriṇā  
 bhartuścābharaṇā savastramukuṭā śayyāgatā vyākulā // 14.24 //
 
-ulkāṃ paśyati niṣkramanta nagarāttamasābhibhūtaṃ puraṃ chinnāṃ jālikamadṛśāti supine ratanāmikāṃ śobhanāṃ / muktāhāru pralambamānu patitaḥ kṣubhito mahāsāgaraṃ meruṃ parvatarājamadṛśi tadā sthānātu saṃkampitam // 14.25 //
+ulkāṃ paśyati niṣkramanta nagarāttamasābhibhūtaṃ puraṃ chinnāṃ jālikamadṛśāti supine ratanāmikāṃ śobhanāṃ / muktāhāru pralambamānu patitaḥ kṣubhito mahāsāgaraṃ
+
+meruṃ parvatarājamadṛśi tadā sthānātu saṃkampitam // 14.25 //
 
 etānīdṛśa śākyakanya supināṃ supināntare adṛśī  
 dṛṣṭvā sā pratibuddha ruṇṇanayanā svaṃ svāminaṃ abravīt /  
@@ -3006,7 +3012,8 @@ sarvasiddhi mama eti maṅgalā arthasiddhi dhruvamadya bheṣyate // 15.30 //
 
 atha chandaka idaṃ vacanaṃ śrutvā udvignamanā evamāha -
 
-kva gamiṣyase vikasitabhrū kamaladala śubhalocana nṛpasiṃha śaradindupūrṇa kumudaśaśāṅkamuditā // 15.31 //
+kva gamiṣyase vikasitabhrū kamaladala śubhalocana  
+nṛpasiṃha śaradindupūrṇa kumudaśaśāṅkamuditā // 15.31 //
 
 navanalinakomalavibuddhapadmavadanā
 
@@ -3056,7 +3063,9 @@ valkalādhāra śuṣkāṅga neke vratānāśritā
 kiṃ tu vaya bhavema śreṣṭhā viśiṣṭā jage cakravartivarā lokapālāstathā /  
 śakra vajraṃdharā yāma devādhipā nirmitā / brahmaloke ca dhyānāsukhākāṅkṣiṇaḥ // 15.42 //
 
-tadida naravariṣṭha rājyaṃ tava sphītamṛddhaṃ subhikṣaṃ tathā ārāmodyānaprāsādaucchrepitaṃ vaijayantāsamam / istrigārasvayaṃ veṇuvīṇāravai gītavādyai ratī nṛtyasaṃgīti saṃyogi saṃśikṣitaṃ bhuñja kāmānimān mā vrajā sūratā // 15.43 //
+tadida naravariṣṭha rājyaṃ tava sphītamṛddhaṃ subhikṣaṃ tathā ārāmodyānaprāsādaucchrepitaṃ vaijayantāsamam / istrigārasvayaṃ veṇuvīṇāravai gītavādyai ratī nṛtyasaṃgīti saṃyogi saṃśikṣitaṃ
+
+bhuñja kāmānimān mā vrajā sūratā // 15.43 //
 
 bodhisattva āha -
 
@@ -3168,7 +3177,8 @@ tatredamucyate -
 bhaumāntarīkṣāśca tathaiva pālāḥ śakraśca devādhipatiḥ sayakṣaḥ /  
 yāmāśca devāstuṣitāśca nirmitāḥ paranirmitodyukta tathaiva devāḥ // 15.61 //
 
-varuṇo manasvī api nāgarājā anāvataptaśca tathaiva māgaraḥ abhiyukta te cāpyabhipūjanārthaṃ naiṣkramyakāle narapuṃgavasya // 15.62 //
+varuṇo manasvī api nāgarājā anāvataptaśca tathaiva māgaraḥ  
+abhiyukta te cāpyabhipūjanārthaṃ naiṣkramyakāle narapuṃgavasya // 15.62 //
 
 ye cāpi rūpāvacareṣu devāḥ praśāntacārī saha dhyānagocarāḥ /  
 abhiyukta te cāpyabhipūjanārthaṃ trailokyapūjyasya narottamasya // 15.63 //
@@ -4093,7 +4103,8 @@ mahāprajñāprabhotsarjanakaraḥ mahāketurājaḥ aṣṭalokadharmānupalipt
 
 yasyā tejatu puṇyataśca śiriye brāhmaḥ patho jñāyate maitrī vā karuṇā upekṣa muditā dhyānānyabhijñāstathā /
 
-so 'yaṃ kalpasahasracīrṇacarito bodhidrumaṃ prasthitaḥ pūjāṃ sādhu karotha tasya munino āśivrate sādhanām // 19.1 //
+so 'yaṃ kalpasahasracīrṇacarito bodhidrumaṃ prasthitaḥ  
+pūjāṃ sādhu karotha tasya munino āśivrate sādhanām // 19.1 //
 
 yaṃ gatvā śaraṇaṃ na durgatibhayaṃ prāpnoti naivākṣaṇaṃ  
 deveṣviṣṭasukhaṃ ca prāpya vipulaṃ brahmālayaṃ gacchati /  
@@ -4372,7 +4383,9 @@ iti //
 
 atha khalu bhikṣavo dakṣiṇasyāṃ diśi ratnavyūhāyā lokadhāto ratnārciṣastathāgatasya buddhakṣetrādratnacchatrakūṭasaṃdarśano nāma bodhisattvo mahāsattvastayā prabhayā saṃcoditaḥ san gaṇanāsamatikrāntairbodhisattvaiḥ parivṛtaḥ puraskṛto yena bodhimaṇḍo yena ca bodhisattvastenopasaṃkrāmat / upasaṃkramya bodhisattvasya pūjākarmaṇe ekaratnachatreṇa taṃ sarvāvantaṃ maṇḍalamātraṃ saṃchādayati sma / tatra śakrabrahmalokapālāḥ parasparametadavocan - kasyedaṃ phalam, kenāyamevaṃrūpo ratnachatravyūhaḥ saṃdṛśyata iti / atha tasmādratnachatrādiyaṃ gāthā niścarati sma -
 
-yena cchatrasahasrakoṭinayutā gandhāna ratnāna ca dattā apratimeṣu maitramanasā tiṣṭhanti ke nirvṛte / so eṣo varalakṣaṇo hitakaro nārāyaṇasthāmavān bodhermūlamupāgato guṇadharastasyaiṣa pūjā kṛtā // 20.2 //
+yena cchatrasahasrakoṭinayutā gandhāna ratnāna ca dattā apratimeṣu maitramanasā tiṣṭhanti ke nirvṛte / so eṣo varalakṣaṇo hitakaro nārāyaṇasthāmavān
+
+bodhermūlamupāgato guṇadharastasyaiṣa pūjā kṛtā // 20.2 //
 
 iti //
 
@@ -4987,7 +5000,9 @@ mārasamīritāḥ sulalitā tvaritamupagatāḥ /
 vāyusamīhitā kisalayāstaruṇatarulatā  
 nṛttata lobhayaṃ nṛpasutaṃ drumaviṭapagatam // 21.111 //
 
-eṣa vasantakālasamayaḥ pravara ṛtuvaro nārinarāṇa harṣaṇakaro nihatatamarajaḥ / kokilahaṃsamoraraviśā dvijagaṇakalilaḥ kāla upasthito 'nubhavituṃ madanaguṇaratim // 21.112 //
+eṣa vasantakālasamayaḥ pravara ṛtuvaro nārinarāṇa harṣaṇakaro nihatatamarajaḥ / kokilahaṃsamoraraviśā dvijagaṇakalilaḥ
+
+kāla upasthito 'nubhavituṃ madanaguṇaratim // 21.112 //
 
 kalpasahasraśīlanirato vratatapacarito  
 niścala śailarājasadṛśastaruṇaravivapuḥ /  
@@ -5461,7 +5476,9 @@ anena bahukalpakoṭyo dhyānā abhijñajñānaiḥ saṃpūjitā munīndrastena
 anena bahukalpakoṭyaḥ prajñāśratasaṃcayena pragṛhīta sattvakoṭyastena laghu bodhi prāptā /  
 anena jitu skandhamārastatha mṛtyu kleśamāraḥ anena jitu devaputramārastenāsya nāsti śokaḥ // 22.9 //
 
-eṣo hi devadevo (devairapi pūjanīyaḥ) pūjārahastriloke puṇyārthikāna kṣetraṃ amṛtāphalasya dātā / eṣa varadakṣiṇīyo utpātu dakṣiṇāhi nāstyuttarasya nāśo yā ca varabodhi labdhā // 22.10 //
+eṣo hi devadevo (devairapi pūjanīyaḥ) pūjārahastriloke puṇyārthikāna kṣetraṃ amṛtāphalasya dātā / eṣa varadakṣiṇīyo utpātu dakṣiṇāhi
+
+nāstyuttarasya nāśo yā ca varabodhi labdhā // 22.10 //
 
 ūrṇā virājate 'sya spharati bahukṣetrakoṭyo jihmikṛta candrasūryā andhakārālokaprāptā /  
 eva hi surūparūpo vararūpa sādhurūpo varalakṣaṇo hitaiṣī trailokyapūjanīyaḥ // 22.11 //
@@ -5726,7 +5743,9 @@ jaramaraṇanighāti vaidyottamā lokacakṣurdadā /
 trimalakhilaprahīṇa śāntendriyā śāntacittā mune  
 śaraṇu tavamupema śākyarṣabhā dharmarājā jage // 23.47 //
 
-bodhicarī anantatulyā abhūdvīryasthāmodgatā prajñābala upāya maitrābalaṃ brāhmapuṇyaṃ balam / eti balamanantatulyā bhavaṃ bodhi saṃprasthite daśabalabaladhārī adyā punarbodhimaṇḍe bhuto // 23.48 //
+bodhicarī anantatulyā abhūdvīryasthāmodgatā prajñābala upāya maitrābalaṃ brāhmapuṇyaṃ balam / eti balamanantatulyā bhavaṃ bodhi saṃprasthite
+
+daśabalabaladhārī adyā punarbodhimaṇḍe bhuto // 23.48 //
 
 dṛṣṭva camu anantasattve surā bhītatrastābhavan  
 mā khu śramaṇarāju bādhiṣyate bodhimaṇḍe sthitaḥ /  
@@ -6284,7 +6303,8 @@ putrā pi tasya bahavaḥ ekanāmā vicakṣaṇāḥ /
 aśītirdaśa caikaśca indranāmā mahābalāḥ /  
 te 'pi va adhipālentu ārogyena śivena ca // 24.134 //
 
-paścime 'smin diśo bhāge aṣṭau devakumārikāḥ alambuśā miśrakeśī puṇḍarīkā tathāruṇā // 24.135 //
+paścime 'smin diśo bhāge aṣṭau devakumārikāḥ  
+alambuśā miśrakeśī puṇḍarīkā tathāruṇā // 24.135 //
 
 ekādaśā navamikā śītā kṛṣṇā ca draupadī /  
 tā pi va adhipālentu ārogyena śivena ca // 24.136 //

@@ -7,13 +7,12 @@ script: iast
 language: sa
 gretil_id: avs___u
 source_url: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm
-source_edition: 'Based on the ed.: Gli inni dell'' Atharvaveda (Saunaka),'
+source_edition: 'Gli inni dell'' Atharvaveda (Saunaka), trasliterazione a cura di Chatia Orlandi, Pisa 1991, collated with the ed. R. Roth and WḌ. Whitney: Atharva Veda Sanhita, Berlin 1856.'
 contributors:
 - Input by Vladimir Petr and Petr Vavrousek.
 - TITUS redaction by Jost Gippert (31 January 1997).
-- Text of Books 11-20 improved by
+- Text of Books 11-20 improved by Arlo Griffiths, Leiden 18 May 2000 and Philipp Kubisch, Bonn 13 March 2007.
 - Revised by Arlo Griffiths, August 2009.
-- 'Numbering in [...] follows the ed. by Vishva Bandhu: Atharvaveda (Saunaka),'
 licence: GRETIL legacy reference
 keywords:
 - Sanskrit -- Veda -- Samhita -- Atharvaveda

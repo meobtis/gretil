@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nAgArjuna-pratItyasamutpAdahRdayavyAkhyAna
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-pratItyasamutpAdahRdayavyAkhyAna.xml
 author: Nāgārjuna
-source_edition: 'Gyaltsen Namdrol: Pratityasamutpadahrdaya and Aryadharmadhatugarbhavivarana. Sarnath : (CIHTS), 1997, 30-34'
+source_edition: 'Gyaltsen Namdrol: Pratityasamutpadahrdaya and Aryadharmadhatugarbhavivarana. Sarnath: (CIHTS), 1997, 30-34'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -29,7 +29,8 @@ iha kaścit śuśrūṣamāṇaḥ śramaṇaḥ śravaṇa dhāraṇohāpohaśa
 
 dvādaśa ye 'ṅgaviśeṣā muninoddiṣṭāḥ pratītyasambhūtāḥ / kva teṣāṃ saṅgraha iti śrotumicchāmi / iti /
 
-tasya teṣāṃ dharmāṇāṃ tattvavubhutsāmavetya ācārya idamuktavān teṃ kleśakarmaduḥkheṣu saṅgṛhītāstriṣu[yathāvan] // 1 //
+tasya teṣāṃ dharmāṇāṃ tattvavubhutsāmavetya ācārya idamuktavān  
+teṃ kleśakarmaduḥkheṣu saṅgṛhītāstriṣu[yathāvan] // 1 //
 
 tatra daśa ca dvau ca dvādaśa / aṅgānyeva viśeṣā aṅgaviśeṣāḥ / rathāṅgavadaṅgabhāva uktaḥ / kāyavāṅamanomaunānmuniḥ / tena muninoddiṣṭāḥ kathitāḥ prakāśitā iti paryāyāḥ / te ca na prakṛtiniyatipuruṣaparādhīnakarmaīśvarakālasvabhāvayathecchāprajāpatiyadṛcchādikāraṇaprasūtāḥ / kiṃ tarhi pratītyasambhūtāḥ / te dvādaśāṅgaviśeṣāḥ kleśakarmaduḥkhā anyonyaṃ pratītya naḍakalāpayogena triṣu yathāvat saṃkṣiptāḥ / yathāvaditi aśeṣeṇetyarthaḥ // 1 //
 

@@ -5016,7 +5016,7 @@ atha khalv āyuṣmān subhūtir āyuṣmantaṃ śāriputram etad avocat: eva�
 
 atha khalu tatra pariṣadi keṣāṃcid devaputrāṇām etad abhavat: yāni tāni yakṣāṇāṃ yakṣarutāni yakṣapadāni yakṣamantritāni yakṣapravyāhṛtāni prajñāyante tāni jalpyamānāni. idaṃ punar na vijñāyate yad āryasthaviraḥ subhūtiḥ prajñāpāramitāṃ bhāṣate pravyāharati deśayaty upadiśati.
 
-atha khalv āyuṣmān subhūtis teṣāṃ devaputrāṇāṃ cetasaiva cetaḥiparivitarkam ājñāya tān devaputrān āmantrayāmāsa: na vijñāyate devaputrā yan mantryate? 
+atha khalv āyuṣmān subhūtis teṣāṃ devaputrāṇāṃ cetasaiva cetaḥiparivitarkam ājñāya tān devaputrān āmantrayāmāsa: na vijñāyate devaputrā yan mantryate?
 
 devaputrā āhuh: na vijñāyate āryasubhūte.
 

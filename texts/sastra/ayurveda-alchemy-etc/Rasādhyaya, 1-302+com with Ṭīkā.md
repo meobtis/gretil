@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_rasAdhyaya1-302-com
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rasAdhyaya1-302-com.xml
-source_edition: 'Ramakrsna Sarma Benares : Chowkhamba Sanskrit Series, north of Gopal Mandir, 1930 (Kashi Sanskrit Series, 79 [Haridas Sanskrit Granthamala], Ayurveda Section, 2)'
+source_edition: 'Ramakrsna Sarma Benares: Chowkhamba Sanskrit Series, north of Gopal Mandir, 1930 (Kashi Sanskrit Series, 79 [Haridas Sanskrit Granthamala], Ayurveda Section, 2)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
@@ -712,7 +712,7 @@ karkoṭīphaṇinetrābhyāṃ viñcikāmbujamārkavaiḥ
 niyamyo 'sau tataḥ samyak capalatvaṃ nivartayet // 111 //
 
 mardanamūrchanapātaiḥ kadarthito bhavati mandavīryastu /  
-sṛṣṭyāmbujair nirodhāt taladvayaprāyo na khaṇḍaḥ syāt // 112x //
+sṛṣṭyāmbujair nirodhāt taladvayaprāyo na khaṇḍaḥ syāt // 112\* //
 
 itthaṃkadarthitatanurgalitātmavīryaḥ sṛṣṭyāṃ citaś chagaṇakaiḥ puṭito valī syāt  
 bhūṭaṅkaṇoṣaṇasvayāsuriśigrupiṣṭaiḥ svinnastryahe tuṣajale'thabhavetsudīptaḥ // 113 //
@@ -724,7 +724,7 @@ tenaiva madhyagaṃ kṛtvā niyamyo'sau punaḥ punaḥ
 trayodaśe 'hṇi samprāpte jāyate dīpanaṃ śubham // 115 //
 
 bhūkhagaṭaṅkaṇamanaḥśilalavaṇāsuriśigrukāñcikais tridinam /  
-svedena dīnadīpto'sau grāsārthī jāyate sūtaḥ //[^24] 116x //
+svedena dīnadīpto'sau grāsārthī jāyate sūtaḥ //[^24] 116\* //
 
 iti dīpto viśuddhaḥ prabalataravidyucchaṭāsahasrābhaḥ sutarāṃ bhavati || 1
 
@@ -941,13 +941,13 @@ iti jīrṇalohasūtasyāyaḥ prakāśarājijāraṇaṃ tṛtīyam || 8
 rājisvarūpaṃ cāgre svayaṃ sa ca vyākhyāsyati || 9
 
 lohakhalvacatuṣpāde saṃjīrṇāyaḥprakāśikam  
-pāradaṃ hemarājeśca catuḥṣaṣṭyaṃśacūrṇakam // 154xx53x //
+pāradaṃ hemarājeśca catuḥṣaṣṭyaṃśacūrṇakam // 154\*[53] //
 
 thūthāviḍena sampiṣya mṛdvagniṃ jvālayedadhaḥ  
-sūtādaṣṭaguṇā jāryā hemarājiśca kovidaiḥ // 155xx54x //
+sūtādaṣṭaguṇā jāryā hemarājiśca kovidaiḥ // 155\*[54] //
 
 jīrṇāyāṃ hemarājau ca raktatā jāyate dhruvam  
-svarṇasyotpādanārthaṃ ca jāryaḥ śuddho hi gandhakaḥ //[^29] 156xx55x //
+svarṇasyotpādanārthaṃ ca jāryaḥ śuddho hi gandhakaḥ //[^29] 156\*[55] //
 
 yathā ayaḥprakāśarājirjāraṇā tathāhemarājerapi jāraṇā jñeyā || 1
 
@@ -956,22 +956,22 @@ pāradādaṣṭaguṇā ca śeṣaṃ spaṣṭam || 2
 iti jīrṇāyaḥprakāśakarājisūtasya hemarājijāraṇaṃ caturtham || 3
 
 loṣṭagartaḥ sudhāliptaś cūrṇena saguḍena vā  
-gāḍhaṃ liptasvasaṃśuṣko yantro 'yaṃ bhūdharo mataḥ // 157xx56x //
+gāḍhaṃ liptasvasaṃśuṣko yantro 'yaṃ bhūdharo mataḥ // 157\*[56] //
 
 jīrṇahemākhyarājiśca sūtaṃ yantre ca bhūdhare  
-kṣiptvā vai ṣoḍaśāṃśena śuddhagandhakacūrṇakam // 158xx57x //
+kṣiptvā vai ṣoḍaśāṃśena śuddhagandhakacūrṇakam // 158\*[57] //
 
 mukhe koḍīyakaṃ dadyād adhovakraṃ pidhānake  
-vastramṛttikayā limpet haṭhāgniṃ jvālayettathā // 159xx58x //
+vastramṛttikayā limpet haṭhāgniṃ jvālayettathā // 159\*[58] //
 
 ṣoḍaśāṃśaṃ muhurdadyāt muhuḥ koḍīyakaṃ tathā  
-pāradāt ṣaḍguṇo yāvaj jīryate śuddhagandhakaḥ // 160xx59x //
+pāradāt ṣaḍguṇo yāvaj jīryate śuddhagandhakaḥ // 160\*[59] //
 
 bhaved dārḍhyaṃ ca rāgena jīrṇe sūtena gandhake  
-rūpyaṃ tāmraṃ tathā lohaṃ vaṅgaṃ nāgaṃ ca pittalam // 161xx60x //
+rūpyaṃ tāmraṃ tathā lohaṃ vaṅgaṃ nāgaṃ ca pittalam // 161\*[60] //
 
 kāṃsyaṃ ca saptalohāni rasenābhyañjya gālayet  
-tithivarṇaṃ bhavaty evaṃ suvarṇaṃ naiva saṃśayaḥ //[^30] 162xx61x //
+tithivarṇaṃ bhavaty evaṃ suvarṇaṃ naiva saṃśayaḥ //[^30] 162\*[61] //
 
 iha kūpavahmoṣṭabandhaḥ kāñcikahastamāno garte sudhāyāś chohayā lipto yadi vāguḍaṃ sahitena cūrṇena liptaḥ śuṣkaḥ san || 1
 
@@ -996,19 +996,19 @@ tena ca rasena rūpyaṃ tāmraṃ lohaṃ vaṅgaṃ nāgaṃ pittalaṃ kāṃ
 iti jīrṇahemarājisūtasya gandhakajāraṇaṃ pañcamam || 11
 
 khaṭikā 1 lavaṇam 2 tūrī 2 gairikadhātur 4 jīkakam 5  
-saṃśodhane suvarṇasya tv imāḥ syuḥ pañca mṛttikāḥ // 163xx62x //
+saṃśodhane suvarṇasya tv imāḥ syuḥ pañca mṛttikāḥ // 163\*[62] //
 
 prakṣipya bhūdhare yantre pāradaṃ jīrṇagandhakam  
-kṣiptvā manaḥśilāsattvaṃ sūtād dvātriṃśadaṃśakam // 164xx63x //
+kṣiptvā manaḥśilāsattvaṃ sūtād dvātriṃśadaṃśakam // 164\*[63] //
 
 mukhe koḍīyakaṃ dadyād adhovaktre pidhānakam  
-vastramṛttikayā limpet haṭhāgniṃ jvālayettataḥ // 165xx64x //
+vastramṛttikayā limpet haṭhāgniṃ jvālayettataḥ // 165\*[64] //
 
 jīrṇe jīrṇe muhurdadyād aktāṃśaṃ sūtaśodhakaḥ  
-sūtatulyaṃ tv idaṃ jāryaṃ na tu hīnaṃ na cādhikam // 166xx65x //
+sūtatulyaṃ tv idaṃ jāryaṃ na tu hīnaṃ na cādhikam // 166\*[65] //
 
 jīrṇe manaḥśilāsattve pañca vakṣyāmi mṛttikāḥ  
-dādhīcheda 2 kaṣā 3 vartta 4 śodhane hema śudhyati //[^31] 167xx66x //
+dādhīcheda 2 kaṣā 3 vartta 4 śodhane hema śudhyati //[^31] 167\*[66] //
 
 iha khaṭikā || 1
 
@@ -1067,13 +1067,13 @@ ataḥ paraṃ ca ye saṃskārā yāni ca jāraṇāni tāni dehalohasādhakān
 tatra saptamaṃ khāparasattvajāraṇam āha || 28
 
 sūtaṃ jīrṇaśilāsattvaṃ lohakhalve catuṣpade  
-kṣiptvā khāparasattvasya catuḥṣaṣṭyaṃśacūrṇakam // 168xx67x //
+kṣiptvā khāparasattvasya catuḥṣaṣṭyaṃśacūrṇakam // 168\*[67] //
 
 thūthāviḍena sampiṣya mṛdvagniṃ jvālayed adhaḥ  
-jīrṇe jīrṇe muhuḥ kṣiptvā jāryam aṣṭaguṇaṃ rasāt // 169xx68x //
+jīrṇe jīrṇe muhuḥ kṣiptvā jāryam aṣṭaguṇaṃ rasāt // 169\*[68] //
 
 jīrṇe puṣpākṣasattve ca sasneho jāyate rasaḥ  
-jīryate 'nnapathaṃ vaktraṃ sampratyūrdhvaṃ ca pāradaḥ //[^32] 170xx69x //
+jīryate 'nnapathaṃ vaktraṃ sampratyūrdhvaṃ ca pāradaḥ //[^32] 170\*[69] //
 
 catuṣpāde lohaṣairaleṣāparasūtvaṃ tasmāccatuḥṣaṣṭiguṇaṃ jīrṇamanaḥśilāsattvaṃ pāradaṃ ca kṣiptvā thūthāviḍena saṃpiṣann adho mṛduvahnir jvālayet || 1
 
@@ -1086,13 +1086,13 @@ tataḥ pāradaḥ sasneho vā saṃgratyūrdhvam annapathahīrakaṃ jīryati |
 iti jīrṇaśilāsattvasya tasya khāparasattvajāraṇaṃ saptamam || 5
 
 tridhānnapathavakrāṇāṃ madhyād ekaṃ ca hīrakam  
-yena sūtena saṃjīrṇaṃ sattvaṃ puṣpākṣasambhavam // 171xx70x //
+yena sūtena saṃjīrṇaṃ sattvaṃ puṣpākṣasambhavam // 171\*[70] //
 
 prakṣipya lohasattve tau catuṣpāda ubhāv api  
-thūthāviḍena saṃpiṣyan mṛdvagniṃ jvālayedadhaḥ // 172xx71x //
+thūthāviḍena saṃpiṣyan mṛdvagniṃ jvālayedadhaḥ // 172\*[71] //
 
 jvālyo 'gnistāvatā yāvaj jīryate sa ca hīrakaḥ  
-hīrake 'nnapathe jīrṇe sarvavyāpī bhavedrasaḥ //[^33] 173xx72x //
+hīrake 'nnapathe jīrṇe sarvavyāpī bhavedrasaḥ //[^33] 173\*[72] //
 
 ilāgre tribhiḥ prakārairannapathahīrakāṇāṃ niṣpattiṃ bhaṇiṣyati || 1
 
@@ -1105,79 +1105,79 @@ tato hīrake jīrṇe sati rasaḥ sarvavyāpīti dehalohavyāpako bhavati || 4
 iti jīrṇakhāparasattvasūtasyānnapathahīrake jāraṇamaṣṭamam || 5
 
 evaṃbhūtastu sūto 'yaṃ raudrasaṃhārakārakaḥ  
-yatkiṃciddīyate tasya rasoparasavātakaḥ // 174xx73x //
+yatkiṃciddīyate tasya rasoparasavātakaḥ // 174\*[73] //
 
 tatsarvaṃ grasate vegāt yathā devo maheśvaraḥ  
-kṣaṇena jāyate jīrṇaṃ tanmukhe patitaṃ tu yat // 175xx74x //
+kṣaṇena jāyate jīrṇaṃ tanmukhe patitaṃ tu yat // 175\*[74] //
 
 sphāṭikāntāni ratnāni jīryante cātivegataḥ  
-tataḥ koṭiguṇe jīrṇe śaṅkhavedhī bhavedrasaḥ // 176xx75x //
+tataḥ koṭiguṇe jīrṇe śaṅkhavedhī bhavedrasaḥ // 176\*[75] //
 
 tatkṣaṇād amaratvaṃ ca khecaratvaṃ dadāti ca  
 ajīrṇaṃ tumbābījaṃ tu sūtakaṃ yastu vātayet  
-brahmahā sa durācāro mama drohī maheśvari // 177xx76x //
+brahmahā sa durācāro mama drohī maheśvari // 177\*[76] //
 
 tasmātsarvaprayatnena jāritaṃ mārayedrasam  
-saṃsthāpya gomayaṃ bhūmau paścāt mūṣāṃ tadopari // 178xx77x //
+saṃsthāpya gomayaṃ bhūmau paścāt mūṣāṃ tadopari // 178\*[77] //
 
 tanmadhye kaṭutumbyotthaṃ tailaṃ dattvā rasaṃ kṣipet  
-kākamācīraso deyas tailatulyastataḥ punaḥ // 179xx78x //
+kākamācīraso deyas tailatulyastataḥ punaḥ // 179\*[78] //
 
 gandhakaṃ vrīhimātraṃ ca kṣiptvā taṃ ca nirodhayet  
-tatpṛṣṭhe śrāvakaṃ dattvā pūrṇatāvadbhiṣak param // 180xx79x //
+tatpṛṣṭhe śrāvakaṃ dattvā pūrṇatāvadbhiṣak param // 180\*[79] //
 
 svāṅgaśītaṃ ca taṃ jñātvā jīrṇaṃ tailaṃ ca gandhakam  
-kākamācīdravaṃ cāgniṃ dattvā dattvā tu jārayet // 181xx80x //
+kākamācīdravaṃ cāgniṃ dattvā dattvā tu jārayet // 181\*[80] //
 
 mūṣāyāṃ gomayaṃ sārdraṃ dattvā cādho'tha pāvakam  
-ṣaḍguṇaṃ gandhakaṃ jāryaṃ sūtasyaivaṃ muṣaṃ bhavet // 182xx81x //
+ṣaḍguṇaṃ gandhakaṃ jāryaṃ sūtasyaivaṃ muṣaṃ bhavet // 182\*[81] //
 
 tatsūtaṃ mardayet khalve jambīrotthadravairdinam  
-catuḥṣaṣṭyaṃśakaṃ pūrvaṃ dvātriṃśāṃśaṃ tataḥ punaḥ // 183xx82x //
+catuḥṣaṣṭyaṃśakaṃ pūrvaṃ dvātriṃśāṃśaṃ tataḥ punaḥ // 183\*[82] //
 
 ṣoḍaśāṃśaṃ śuddhahemapattraṃ sūteṣu jārayet  
-sāgre sāgre tu tanmardyaṃ jambīrāṇāṃ dravairdṛḍham // 184xx83x //
+sāgre sāgre tu tanmardyaṃ jambīrāṇāṃ dravairdṛḍham // 184\*[83] //
 
 mūlikā lavaṇaṃ gandham abhāve pittatailayoḥ  
 piṣyo jambīranīreṇa hemapattraṃ pralepayet  
-ityevaṃ jāraṇā kāryā tataḥ sūtaṃ vimārayet // 185xx84x //
+ityevaṃ jāraṇā kāryā tataḥ sūtaṃ vimārayet // 185\*[84] //
 
 atha vā nirmuṣaṃ cemaṃ viḍayogena jārayet  
-viḍam atra pravakṣyāmi sādhayedbhiṣaguttamaḥ // 186xx85x //
+viḍam atra pravakṣyāmi sādhayedbhiṣaguttamaḥ // 186\*[85] //
 
 śaṅkhacūrṇaṃ ravikṣīrair ātape bhāvayeddinam  
-tadvajjambīrajair dravair dinaikaṃ dhūmasārakam // 187xx86x //
+tadvajjambīrajair dravair dinaikaṃ dhūmasārakam // 187\*[86] //
 
 sauvarcalamajāmūtraiḥ kvāthaṃ yāmacatuṣṭayam  
-kaṇṭakārīrasaṃ kvāthaṃ dinaikaṃ naramūtrake // 188xx87x //
+kaṇṭakārīrasaṃ kvāthaṃ dinaikaṃ naramūtrake // 188\*[87] //
 
 sājīkṣāraṃ ca kāsīsaṃ tintiṇīkaṃ śilājatu  
-jambīrotthadravair bhāvyaṃ pṛthak yāmacatuṣṭayam // 189xx88x //
+jambīrotthadravair bhāvyaṃ pṛthak yāmacatuṣṭayam // 189\*[88] //
 
 jepālabījaṃ tvagghīnaṃ mūlakānāṃ dravair dinam  
-saindhavaṃ ṭaṅkaṇaṃ guñjā śigrumūladravairdinam // 190xx89x //
+saindhavaṃ ṭaṅkaṇaṃ guñjā śigrumūladravairdinam // 190\*[89] //
 
 etatsarvaṃ samāṃśaṃ tu mardyaṃ jambīrajairdravaiḥ  
-tadgolaṃ rakṣayedyatnāt viḍo 'yaṃ vaḍabānalaḥ // 191xx90x //
+tadgolaṃ rakṣayedyatnāt viḍo 'yaṃ vaḍabānalaḥ // 191\*[90] //
 
 anena mardayetsūtaṃ grasate taptakhalvake  
-svarṇābhrasarvalohāni sattvāni grasate kṣaṇāt //[^34] 192xx91x //
+svarṇābhrasarvalohāni sattvāni grasate kṣaṇāt //[^34] 192\*[91] //
 
 athānyamate viḍāni || 1
 
 atha jāryavastūnāṃ jīrṇājīrṇatvajñānopāyam āha || 2
 
 ādyo garbhaparaḥ piṇḍaḥ pariṇāmastṛtīyakaḥ  
-sūtātaḥ sarvajāryāṇāṃ jāraṇastrividho vidhiḥ // 193xx92x //
+sūtātaḥ sarvajāryāṇāṃ jāraṇastrividho vidhiḥ // 193\*[92] //
 
 jārye tu jārite sūte vastreṇa gālite sati  
-vastre tiṣṭhati cet sarvam ādyo vai garbhasaṃjñakaḥ // 194xx93x //
+vastre tiṣṭhati cet sarvam ādyo vai garbhasaṃjñakaḥ // 194\*[93] //
 
 punarjāritajārye tu vastrān niḥśeṣanirgate  
-khyāto'lpādadhike sūte soparipiṇḍasaṃjñakaḥ // 195xx94x //
+khyāto'lpādadhike sūte soparipiṇḍasaṃjñakaḥ // 195\*[94] //
 
 jālaṃ kārayatā sute vastrānniḥsarate punaḥ  
-saṃsthite ca nije laulye jīrṇajāryas tṛtīyakaḥ //[^35] 196xx95x //
+saṃsthite ca nije laulye jīrṇajāryas tṛtīyakaḥ //[^35] 196\*[95] //
 
 atrāpyayamāmnāyaḥ || 1
 
@@ -1209,25 +1209,25 @@ iti sāraṇasamāptaḥ || 13
 ityevam aṣṭabhiḥ saṃskārair ekādaśo jāraṇāsaṃskāraḥ || 14
 
 kumbhasyādhaḥ kṛte chidre dvigranthiṃ dorakaṃ kṣipet  
-ekaṃ madhye paraṃ bāhye kumbhe kāryo galadghaṭī // 197xx96x //
+ekaṃ madhye paraṃ bāhye kumbhe kāryo galadghaṭī // 197\*[96] //
 
 mahoḍākasya mūlānāṃ śrīkhaṇḍena ghaṭe tataḥ  
-kṣiptvāyaḥsthālikāmadhye pāradaṃ jīrṇāhīrakam // 198xx97x //
+kṣiptvāyaḥsthālikāmadhye pāradaṃ jīrṇāhīrakam // 198\*[97] //
 
 sacchidrāṃ ḍhaṅkaṇīṃ dattvā kumbhaṃ śrīkhaṇḍasaṃbhṛtam  
-pradhvarāyāṃ ca ḍhaṅkaṇyāṃ kṣiptvāgniṃ jvālayeddhaṭhāt // 199xx98x //
+pradhvarāyāṃ ca ḍhaṅkaṇyāṃ kṣiptvāgniṃ jvālayeddhaṭhāt // 199\*[98] //
 
 sthālikādhaścaturyāmaṃ ḍhaṅkaṇīchidramadhyataḥ  
-śrīpiṇḍo dorakāccyutvā muhuḥ patati pārade // 200xx99x //
+śrīpiṇḍo dorakāccyutvā muhuḥ patati pārade // 200\*[99] //
 
 taddagdhasūtasammiśraṃ śvetabhasma prajāyate  
-tat kṣiped andhamūṣāyāṃ sākaṃ madhvājyaṭaṅkaṇaiḥ // 201xx100x //
+tat kṣiped andhamūṣāyāṃ sākaṃ madhvājyaṭaṅkaṇaiḥ // 201\*[100] //
 
 dhmātaṃ satkurute bandhaṃ pāradasya na saṃśayaḥ  
-na kṣīyate muhurdhmāte 'tīvaniścalatāṃ gataḥ // 202xx101x //
+na kṣīyate muhurdhmāte 'tīvaniścalatāṃ gataḥ // 202\*[101] //
 
 jāryamāṇaśca yaḥ sūtaḥ svayameva nibadhyate  
-sa hi siddharasānāṃ hi dehaloho nibadhyati //[^36] 203xx102x //
+sa hi siddharasānāṃ hi dehaloho nibadhyati //[^36] 203\*[102] //
 
 iha kumbhasya tale chidram aṅgulipraveśayogyaṃ kṛtvā tatra davarakaṃ kṣiptvā madhye bahirapi ca davarake granthiṃ dattvā tathā kāryaṃ yathā satkumbho galadghaṭī bhavati || 1
 
@@ -1256,16 +1256,16 @@ tadedaṃ pūrvoktayuktyāsau siddharaso niṣpannaḥ || 12
 atha siddharasasya phalamāha || 13
 
 mṛgasyākṛṣṇanetre ca prarohatyandhacakṣuṣi  
-rasābhyakte tayoḥ pīḍā naśyatyandhaśca paśyati // 204xx103x //
+rasābhyakte tayoḥ pīḍā naśyatyandhaśca paśyati // 204\*[103] //
 
 devadānavagandharvasiddhaguhyakakhecaraiḥ  
-raso vaktre sthito yasya tadgatiḥ khe na hanyate // 205xx104x //
+raso vaktre sthito yasya tadgatiḥ khe na hanyate // 205\*[104] //
 
 mriyate na viṣeṇāpi dahyate naiva vahninā  
-ākāśe siddhavidyasya mṛto jīvati tatkṣaṇāt // 206xx105x //
+ākāśe siddhavidyasya mṛto jīvati tatkṣaṇāt // 206\*[105] //
 
 maṇimantrauṣadhebhyo 'pi prabhāvātiśayo mahān  
-mṛtasaṃjīvano nāma rasabandhaḥ prakīrtitaḥ //[^37] 207xx106x //
+mṛtasaṃjīvano nāma rasabandhaḥ prakīrtitaḥ //[^37] 207\*[106] //
 
 mṛgasya netre akṛṣṇarasenābhyete || 1
 
@@ -1294,10 +1294,10 @@ sarpadaṃśavahnidāhajalaplāvaśastraghātaviṣādiduṣṭaprayogair mūrch
 iti jīrṇavajrasūtasya bandhasaṃskāro dvādaśaḥ || 13
 
 baddhasūtacatuḥṣaṣṭipalāny āvartayet sudhīḥ  
-hemarājicatuḥṣaṣṭipalāny āvartayet pṛthak // 208xx107x //
+hemarājicatuḥṣaṣṭipalāny āvartayet pṛthak // 208\*[107] //
 
 ḍhālayeddhemarājiṃ tāṃ baddhasūtadravopari  
-raktaṣoṭo bhavatyevaṃ saṃskāraḥ sāraṇo mataḥ //[^38] 209xx108x //
+raktaṣoṭo bhavatyevaṃ saṃskāraḥ sāraṇo mataḥ //[^38] 209\*[108] //
 
 pūrvoktayuktyā baddhasūtasya catuḥṣaṣṭipalāni gālayitvā tato dvitīyamuṣāyāṃ hemarājicatuḥṣaṣṭipalāni gālayet || 1
 
@@ -1310,23 +1310,23 @@ evameṣa sāraṇasaṃskāraḥ procyate || 4
 iti baddhasūtasya sāraṇasaṃskārastrayodaśaḥ || 5
 
 tāramadhyagataṃ kṛtvā pūrvavatpātayedrasam  
-hemapiṣṭānusaṃpiṣṭaṃ kumārīrasamarditam // 210xx109x //
+hemapiṣṭānusaṃpiṣṭaṃ kumārīrasamarditam // 210\*[109] //
 
 uparisthasya bhāṇḍasya budhnasaṃlepitaṃ dhruvam  
 evaṃ tu gandhakaṃ tāmrarajate hāṭake tathā  
-punaḥ punastathā pātyaṃ cetthaṃ saṃsārayettataḥ // 211xx110x //
+punaḥ punastathā pātyaṃ cetthaṃ saṃsārayettataḥ // 211\*[110] //
 
 raktaṣoṭasya yāvanto gadyāṇāḥ sāraṇe kṛte  
-dvighnāḥ śuddhaśilāyāste bhṛśaṃ cūrṇīkṛtā muhuḥ // 212xx111x //
+dvighnāḥ śuddhaśilāyāste bhṛśaṃ cūrṇīkṛtā muhuḥ // 212\*[111] //
 
 vistīrṇakācakūpyāṃ tad deyaṃ cūrṇamuparyadhaḥ  
-raktaṣoṭaṃ ca tadgarbhe kṣiptvāsya cābhracācikam // 213xx112x //
+raktaṣoṭaṃ ca tadgarbhe kṣiptvāsya cābhracācikam // 213\*[112] //
 
 kūpikāyāṃ veṣṭanāni sapta deyāni ca mṛdaḥ  
-narapramāṇikaṃ gartaṃ khanitvā chaṇakair bhṛtam // 214xx113x //
+narapramāṇikaṃ gartaṃ khanitvā chaṇakair bhṛtam // 214\*[113] //
 
 tadgarbhe kūpikāṃ kṣiptvā haṭhāgniṃ jvālayet tataḥ  
-svāṅgaśītaṃ ca tad grāhyam etanmāraṇam ucyate //[^39] 215xx114x //
+svāṅgaśītaṃ ca tad grāhyam etanmāraṇam ucyate //[^39] 215\*[114] //
 
 iha sāraṇasaṃskāre kṛte yāvanto raktaṣoṭasya gadyāṇā bhavanti tebhyo dviguṇāttu śuddhamanaḥśilāgadyāṇān gāḍhaṃ sūkṣmacūrṇarūpān kṛtvā prauḍhakācakūpīmadhye 'rdhacūrṇaṃ kṣiptvā tato raktaṣoṭaṃ muktvā punarupari śeṣaṃ manaḥśilācūrṇam adhaḥ kṣiptvā kūpīmadhye'dhaścūrṇaṃ kṣiptvā tato raktaṣoṭaṃ muktvā punarupari śeṣaṃ manaḥśilācūrṇamadhaḥ liptvā kūpīdvāre 'bhrasya cātikāṃ dattvā saptatāraṃ tasyāṃ kūpikāyāṃ paritaḥ karpaṭamṛttikāṃ dattvāraṇyachāṇakaiḥ pūrṇāyāṃ puruṣapramāṇakhanitagartāyāṃ madhye kūpīṃ muktvā haṭhāgnir jvālanīyaḥ || 1
 
@@ -1341,7 +1341,7 @@ khaḍḍāyām ardhaṃ yāvacchaṇakāni muktvopari kūpī mucyate tataḥ p�
 iti sāritasūtasya māraṇasaṃskāraś caturdaśaḥ || 6
 
 saṃskārair manusaṃkhyaiśca sūtaḥ saṃskṛtya māritaḥ  
-khalve kṣiptvā sa sampiṣṭaḥ procyate pratisāraṇam //[^40] 216xx115x //
+khalve kṣiptvā sa sampiṣṭaḥ procyate pratisāraṇam //[^40] 216\*[115] //
 
 iha manusaṃkhyaiś caturdaśabhiḥ saṃskārair anantaroktaiḥ saṃskṛtya yo māritasūtaḥ sukhalve kṣiptvātyarthaṃ piṣyate || 1
 
@@ -1350,7 +1350,7 @@ etat pratisāraṇaṃ bhaṇyate || 2
 iti māritasūtasya pratisāraṇasaṃskāraḥ pañcadaśaḥ || 3
 
 māritaṃ mṛtanāgena hema tasyāpi cūrṇakam  
-yatpratisāraṇe kṣipyam etat krāmaṇam ucyate //[^41] 217xx116x //
+yatpratisāraṇe kṣipyam etat krāmaṇam ucyate //[^41] 217\*[116] //
 
 iha mṛtasīsakena kāñcanaṃ sārayitvā tasya mṛtakāñcanasya cūrṇaṃ yat pratisāritarase kṣipyate || 1
 
@@ -1361,10 +1361,10 @@ iti pratisāritasūtasya krāmaṇasaṃskāraḥ ṣoḍaśaḥ || 3
 nāgakāñcanamāraṇavidhiś cāgre svayameva vakṣyati || 4
 
 nāgavallyāśca patreṇa tadataṃttāmitaram(?)  
-ratimātraṃ kṣipet kuryān nāgapatrasya veḍhanīm // 218xx117x //
+ratimātraṃ kṣipet kuryān nāgapatrasya veḍhanīm // 218\*[117] //
 
 gālayitvātha taccūrṇaṃ sarvaloheṣu nikṣipet  
-gālyamāneṣu tāyeta sahasrasya pravedhakam //[^42] 219xx118x //
+gālyamāneṣu tāyeta sahasrasya pravedhakam //[^42] 219\*[118] //
 
 iha prathamaṃ śuddhanāgasyaikena patrevadyena patraṃ kṛtvā tatra ratimātraṃ kramitaṃ rasaṃ kṣiptvā nārāpatrasthātanugālayitvā veḍhanīṃ ca kṛtvā tāṃ veḍhanīṃ gālayet |
 
@@ -1378,19 +1378,19 @@ tatas tale saktaṃ suvarṇaṃ grāhyam |
 \* iti krāmitasūtasya vedhakasaṃskāraḥ saptadaśaḥ || 1 ||
 
 gālite nāgagadyāṇe sūtagadyāṇakaṃ kṣipet  
-taccūrṇamadhye kṣeptavyo gadyāṇo gaṃdhakasya ca // 220xx119x //
+taccūrṇamadhye kṣeptavyo gadyāṇo gaṃdhakasya ca // 220\*[119] //
 
 sarjikāyāśca gadyāṇe milite syāccatuṣṭayam  
-cūrṇaṃ sampiṣya kartavyaṃ jalenāloḍayettataḥ // 221xx120x //
+cūrṇaṃ sampiṣya kartavyaṃ jalenāloḍayettataḥ // 221\*[120] //
 
 śarāvasampuṭe kṣiptvā nīrandhravastramṛtsnayā  
-hastapramāṇikaṃ gartaṃ khanitvā chāṇakairbhṛtam // 222xx121x //
+hastapramāṇikaṃ gartaṃ khanitvā chāṇakairbhṛtam // 222\*[121] //
 
 śarāvasampuṭaṃ garte kṣiptvāgnirjvālayettataḥ  
-svāṅgaśītaṃ gṛhītvā tat kartavyaṃ sūkṣmacūrṇakam // 223xx122x //
+svāṅgaśītaṃ gṛhītvā tat kartavyaṃ sūkṣmacūrṇakam // 223\*[122] //
 
 gālite viddhasūte'tha kṣiptvā sarṣapamātrakam  
-evaṃ kṛte ca sūtasyodghāṭanaṃ jāyate dhruvam //[^43] 224xx123x //
+evaṃ kṛte ca sūtasyodghāṭanaṃ jāyate dhruvam //[^43] 224\*[123] //
 
 tatastasya cūrṇasya madhye gandhakasya gadyāṇakaḥ || 1
 
@@ -1421,25 +1421,25 @@ udghāṭanaṃ nāma sarvadhātuvedhe sarvarogāpahāre ca || 13
 ityaṣṭādaśaḥ saṃskāraḥ || 14
 
 jīvaśulvasya bhāgaikaṃ dvau bhāgau śuddhahemajau  
-bhāgatrayaṃ samāvartapattraṃ kuryāt sujadukam // 225xx124x //
+bhāgatrayaṃ samāvartapattraṃ kuryāt sujadukam // 225\*[124] //
 
 nimbukānāṃ rasaiḥ kṣuttvā yannāttaṃ śilayāmṛtam  
-tena lepaḥ pradātavyo jaḍapattrasya pakṣayoḥ // 226xx125x //
+tena lepaḥ pradātavyo jaḍapattrasya pakṣayoḥ // 226\*[125] //
 
 citrakūṭasya ṣaḍbhāgaṃ bhāgaikaṃ lavaṇasya ca  
-samabhāgena saṃcūrṇya bhartavyā sthālikā tataḥ // 227xx126x //
+samabhāgena saṃcūrṇya bhartavyā sthālikā tataḥ // 227\*[126] //
 
 liptaṃ pattraṃ ca tanmadhye bruḍantaṃ cordhvagaṃ kṣipet  
-śarāve'dhomukhe datte kaṇṭhaṃ nīrandhrayenmṛdā // 228xx127x //
+śarāve'dhomukhe datte kaṇṭhaṃ nīrandhrayenmṛdā // 228\*[127] //
 
 tato hy adhomukhīṃ dadyāc charāvopari ḍhaṅkaṇīm  
-sthālikādhaścaturyāmaṃ haṭhāgniṃ jvālayedadhaḥ // 229xx128x //
+sthālikādhaścaturyāmaṃ haṭhāgniṃ jvālayedadhaḥ // 229\*[128] //
 
 vidhinā hi ca tenaivaṃ pattraṃ phāḍītrayaṃ bhavet  
-gṛhītvā madhyamāṃ phāḍīṃ pakṣaphāḍīdvayaṃ tyajet // 230xx129x //
+gṛhītvā madhyamāṃ phāḍīṃ pakṣaphāḍīdvayaṃ tyajet // 230\*[129] //
 
 madhyaphāḍyāśca cūrṇena hemarājir bhaved dhruvam  
-catuḥṣaṣṭyaṃśadānena jāryaścāṣṭaguṇo rasāt //[^44] 231xx130x //
+catuḥṣaṣṭyaṃśadānena jāryaścāṣṭaguṇo rasāt //[^44] 231\*[130] //
 
 iha mānaśulbaṃ mārayitvā punar jīvyate taṃ jīvantaṃ śulvaṃ kathayanti || 1
 
@@ -1460,19 +1460,19 @@ evaṃ tāvadyāvadaṣṭaguṇo hemarājiṃ dattvā pūrvoktarītyā jāritā
 iti sarvotkṛṣṭā hemarājiḥ samāptaḥ || 9
 
 nāgarājistu sāmānyā mākṣakī madhyamā smṛtā  
-uttamā ghoṣarājiśca yaḥ prakāśāttaduttamā // 232xx131x //
+uttamā ghoṣarājiśca yaḥ prakāśāttaduttamā // 232\*[131] //
 
 palaikaṃ tīkṣṇalohasya kāṃsyasyāpi paladvayam  
-palāni nava tāmrasya pittalasya palatrayam // 233xx132x //
+palāni nava tāmrasya pittalasya palatrayam // 233\*[132] //
 
 śilayā mṛtanāgasya tithisaṃkhyāpalāni ca  
-triṃśatpalāni mūṣāyāḥ prakṣipyāvartayet sudhīḥ // 234xx133x //
+triṃśatpalāni mūṣāyāḥ prakṣipyāvartayet sudhīḥ // 234\*[133] //
 
 tataḥ suvarṇamākṣīkaṃ sārdhasaptapalāni ca  
-stoke stokena kṣiptvātha śanaiścāvartayet sudhīḥ // 235xx134x //
+stoke stokena kṣiptvātha śanaiścāvartayet sudhīḥ // 235\*[134] //
 
 yāvatastāmrabhāgasya tatsamānaṃ yadā bhavet  
-stokaḥ prakāśarājiḥ syāt prathamā parikīrtitā //[^45] 236xx135x //
+stokaḥ prakāśarājiḥ syāt prathamā parikīrtitā //[^45] 236\*[135] //
 
 iha yā nāgarājiḥ sā sāmānyā svalpakāryakārī || 1
 
@@ -1503,10 +1503,10 @@ tataḥ sarvo rasa āvartayitvā yadā navapalapramāṇo bhavati tadā pratham�
 iti sarvottamāyaḥprakāśarājiḥ kathyate || 14
 
 tīkṣṇalohasya cūrṇena samānaṃ kāṃsyacūrṇakam  
-prakṣipyāvartya mūṣāyāṃ kriyate caikapiṇḍakam // 237xx136x //
+prakṣipyāvartya mūṣāyāṃ kriyate caikapiṇḍakam // 237\*[136] //
 
 piṇḍādardhaguṇaṃ nāgaṃ kṣiptvā jāryaṃ punaḥ punaḥ  
-vyoṣarājirbhavejjīrṇe nāge kāṃsyācca ṣaḍguṇe //[^46] 238xx137x //
+vyoṣarājirbhavejjīrṇe nāge kāṃsyācca ṣaḍguṇe //[^46] 238\*[137] //
 
 sāralohacūrṇaṃ kāṃsyacūrṇaṃ ca samamātrayā mūṣāyāṃ kṣiptvā tata āvartya ekapiṇḍaṃ kriyate || 1
 
@@ -1521,10 +1521,10 @@ tadā vyoṣarājir jāyate || 5
 iti vyoṣarājiḥ kāṃsyarājir ityarthaḥ || 6
 
 śuddhatāmrasya catvāri palānyāvartayet pṛthak  
-thūthāpalāni catvāri mākṣikaṃ ca catuḥpalam // 239xx138x //
+thūthāpalāni catvāri mākṣikaṃ ca catuḥpalam // 239\*[138] //
 
 palāṣṭānāṃ kṛtaṃ cūrṇaṃ stoke stokena prakṣipet  
-tāmraśeṣaṃ bhavedyāvad rājirmākṣīkajā matā //[^47] 240xx139x //
+tāmraśeṣaṃ bhavedyāvad rājirmākṣīkajā matā //[^47] 240\*[139] //
 
 prathamaṃ śuddhatāmrasya catvāri palāni pṛthag āvartayitvā tatastanmadhye thūthāpalāni catvāri catvāri mākṣīkapalānyevamaṣṭau palāni cūrṇīkṛtya stokena stokena kṣiptvā punaḥ punarāvartya tāvajjārayet || 1
 
@@ -1535,13 +1535,13 @@ sarvamauṣadhaṃ catvāri palāni jāryata ityarthaḥ || 3
 iti mākṣikarājis tṛtīyā || 4
 
 yāvacchulvasya bhāgaikaṃ śanairāvartayetpṛthak  
-śilayā mṛtanāgāṣṭau thūthābhāgacatuṣṭayam // 241xx140x //
+śilayā mṛtanāgāṣṭau thūthābhāgacatuṣṭayam // 241\*[140] //
 
 piṣṭvā cūrṇīkṛte śulbe stokastokena prakṣipet  
-nāgarājir bhavecceyaṃ [.... ....] // 242xx141x //
+nāgarājir bhavecceyaṃ [.... ....] // 242\*[141] //
 
 rājyabhyucchritalohānāṃ cūrṇaṃ kāryaṃ sadā budhaiḥ  
-tajjaiśca rājirekaikā jāryā cāṣṭaguṇā rasāt //[^48] 243xx142x //
+tajjaiśca rājirekaikā jāryā cāṣṭaguṇā rasāt //[^48] 243\*[142] //
 
 śuddhatāmrasya bhāgamekaṃ mūṣāyāṃ gālayitvā tato manaḥśilāyā bhāgāś catvāro mṛtanāgasya bhāgāstathā catvāraḥ tathā catvāraḥ thūthābhāgāḥ || 1
 
@@ -1558,25 +1558,25 @@ iti nāgarājiścaturthī || 6
 atha khāparasattvapātanavidhiḥ
 
 maṇaikaṃ rasakasyātha nṛmūtreṇa dinatrayam  
-kvāthayitvātape śuṣkaṃ yāmaṃ dugdhena pācayet // 244xx143x //
+kvāthayitvātape śuṣkaṃ yāmaṃ dugdhena pācayet // 244\*[143] //
 
 śuṣkaṃ cūrṇīkṛtaṃ tasmin kṣepyo'ṣṭāṃśaḥ khalasya ca  
-ṭaṅkaṇakṣāraturyāṃśo 'ṣṭāṃśaḥ pūrvaguḍasya ca // 245xx144x //
+ṭaṅkaṇakṣāraturyāṃśo 'ṣṭāṃśaḥ pūrvaguḍasya ca // 245\*[144] //
 
 sādhite ye mṛdo mūṣe kacūlākāravartule  
-ekasyāścāntare kṣiptvā mūṣāṃ cūrṇasya vartatām // 246xx145x //
+ekasyāścāntare kṣiptvā mūṣāṃ cūrṇasya vartatām // 246\*[145] //
 
 aparasyāṃ punarnālaṃ mūrdhaṃ caturdaśāṅgulam  
-mṛnmayaṃ chidraraṃ budhne vinyasettāmadhomukhīm // 247xx146x //
+mṛnmayaṃ chidraraṃ budhne vinyasettāmadhomukhīm // 247\*[146] //
 
 niraghnatat samastaṃ ca parito vastramṛtsnayā  
-yantras tumbīnalīnāṃ vai kartavyaḥ sattvapātane // 248xx147x //
+yantras tumbīnalīnāṃ vai kartavyaḥ sattvapātane // 248\*[147] //
 
 koṭhīmadhye kṣipedyantraṃ babbūlakhadirāvalīm  
-prabhṛtīnāṃ mṛtāṅgāraiḥ pūrṇaṃ pūrṇaṃ dhamenmuhuḥ // 249xx148x //
+prabhṛtīnāṃ mṛtāṅgāraiḥ pūrṇaṃ pūrṇaṃ dhamenmuhuḥ // 249\*[148] //
 
 sadṛśaiśca vidhṛtyāstumbīnalīmadhyato mukhīm  
-mūṣāmadhyād dhṛtaṃ yāvat sarvaṃ veṣāparīyakam //[^49] 250xx149x //
+mūṣāmadhyād dhṛtaṃ yāvat sarvaṃ veṣāparīyakam //[^49] 250\*[149] //
 
 rasakasya khāparasya maṇamekaṃ naramūtreṇa dinatrayaṃ kvāthayitvā ātape dattvā śoṣayitvā praharamekaṃ dugdhena pācayitvā punaḥ śoṣayitvā cūrṇīkṛtya tanmadhye'ṣṭabhāgena khalaścaturthabhāgena ṭaṅkaṇakṣāro'ṣṭamabhāgena pūrvaguḍa etāni trīṇi kṣipet || 1
 
@@ -1589,16 +1589,16 @@ iti khāparasattvapātanavidhiḥ || 4
 atha manaḥśilāsattvapātanavidhiḥ
 
 śreṣṭhā kaṇayarī khalve peṣyā manaḥśilā budhaiḥ  
-pidadhyād abhrakeṇāsyaṃ tāṃ kṣiptvā kācakumpake // 251xx150x //
+pidadhyād abhrakeṇāsyaṃ tāṃ kṣiptvā kācakumpake // 251\*[150] //
 
 dadyātsalavaṇaṃ dagdhāśmacūrṇaṃ mastakopari  
-vastramṛttikayā limpet samagramapi kumpakam // 252xx151x //
+vastramṛttikayā limpet samagramapi kumpakam // 252\*[151] //
 
 bhaṅktvā pakvaghaṭaṃ kaṇṭhe muktvā mṛlliptakumpakam  
-haṭhāgnir jvālanīyo 'dho yāmaṃ dvādaśakaṃ maṇe // 253xx152x //
+haṭhāgnir jvālanīyo 'dho yāmaṃ dvādaśakaṃ maṇe // 253\*[152] //
 
 kumpodaraṃ bhavedriktaṃ sattvaṃ galati kaṇṭhake  
-kumpaṃ bhaṅktvā śilāsattvaṃ grāhyaṃ yatnena dhīmatā //[^50] 254xx153x //
+kumpaṃ bhaṅktvā śilāsattvaṃ grāhyaṃ yatnena dhīmatā //[^50] 254\*[153] //
 
 sarvottamā kaṇayarī manaḥśilā kharale piṣṭvā kumpe kṣiptvā abhrakeṇa kumpamukhaṃ pidhāya lavaṇasahitaṃ dagdhapāṣāṇacūrṇaṃ mastake dattvā vastramṛttikayā sarvāṃ kumpāṃ muktvādho manaḥśilāṃ prati praharadvādaśakaṃ yāvat haṭhāgnir jvālanīyaḥ || 1
 
@@ -1611,34 +1611,34 @@ iti śilāsattvapātanavidhiḥ || 4
 atha triprakāraṃ ṣaḍlohadrutikaraṇaṃ yathā || 5
 
 bhāvenāpi mṛto bheko yatra kutrāpi labhyate  
-sphaṭikaṣṭaṅkaṇakṣāras tasya khoṭā tu sūkṣmakā // 255xx154x //
+sphaṭikaṣṭaṅkaṇakṣāras tasya khoṭā tu sūkṣmakā // 255\*[154] //
 
 bhekodaraṃ vidāryātha te kṣepyāḥ sūkṣmakhoṭakāḥ  
-ghṛtatailādinā digdhaṃ sthālyā bhekaṃ kṣipecca tat // 256xx155x //
+ghṛtatailādinā digdhaṃ sthālyā bhekaṃ kṣipecca tat // 256\*[155] //
 
 pradhvarāṃ ḍhaṅkaṇīṃ dattvā sthālī bhūmau nikhanyate  
-bhuvaḥ sthālīṃ samākṛṣya hy atītaiḥ ṣaṣṭivāsaraiḥ // 257xx156x //
+bhuvaḥ sthālīṃ samākṛṣya hy atītaiḥ ṣaṣṭivāsaraiḥ // 257\*[156] //
 
 sthālyā madhyād viśudhyaivaṃ grāhyaṃ tacca samagrakam  
-kharle prakṣipya tatsarvaṃ peṣṭavyaṃ cātisūkṣmakam // 258xx157x //
+kharle prakṣipya tatsarvaṃ peṣṭavyaṃ cātisūkṣmakam // 258\*[157] //
 
 gālayitvātha gadyāṇaṃ himajaṃ tithivarṇakam  
-tanmadhye bhekacūrṇasya vallaḥ kṣepyo vicakṣaṇaiḥ // 259xx158x //
+tanmadhye bhekacūrṇasya vallaḥ kṣepyo vicakṣaṇaiḥ // 259\*[158] //
 
 na bandho jāyate hemno jātaṃ taddravarūpitam  
-iyaṃ hemadrutir jātā tajjñairniṣpāditā kila // 260xx159x //
+iyaṃ hemadrutir jātā tajjñairniṣpāditā kila // 260\*[159] //
 
 hemāntarnihite valle yathā syātkāñcanī drutiḥ  
-kāntalohe tathā rūpye vaṅge nāge tathaiva ca // 261xx160x //
+kāntalohe tathā rūpye vaṅge nāge tathaiva ca // 261\*[160] //
 
 tāmre ṣaṭsvapi loheṣu cūrṇaṃ ṣoḍaśavedhakam  
-ṣaṇṇāṃ madhyācca lohāṇāṃ kasyāpyekasya gālite // 262xx161x //
+ṣaṇṇāṃ madhyācca lohāṇāṃ kasyāpyekasya gālite // 262\*[161] //
 
 gadyāṇe vastramātraṃ ca prakṣiped bhekacūrṇakam  
-tallohaṃ dravarūpaṃ syāt tannāmnaiva drutirbhavet // 263xx162x //
+tallohaṃ dravarūpaṃ syāt tannāmnaiva drutirbhavet // 263\*[162] //
 
 ṣaḍlohadrutistajjñaiḥ kṛtā bhavetsakarmaṇā  
-anayā yāni karmāṇi vakṣyante tāni dhātuṣu //[^51] 264xx163x //
+anayā yāni karmāṇi vakṣyante tāni dhātuṣu //[^51] 264\*[163] //
 
 svabhāvena mṛtasya bhekasyodaraṃ vidārya sphāṭikojjvalaṭaṅkaṇakṣārasyātisūkṣmāḥ khoṭāṃs tatra kṣiptvā tato ghṛtatailādinā digdhvā madhye sthāli bhekaṃ muktvopari pradhvarāṃ ḍhaṅkaṇīyaṃ dattvā bhūmimadhye sthālī nikhanyate || 1
 
@@ -1659,16 +1659,16 @@ lohadrutiḥ rūpyadrutiḥ vaṅgadrutiḥ nāgadrutis tāmradrutiśceti || 8
 iti ṣaḍlohadrutikaraṇaṃ prathamam || 9
 
 pītāṅgādeva dālīṃ ca pañcāṅgāṃ kuru khaṇḍaśaḥ  
-karpare jvālayitvā ca kartavyaṃ bhasma sūkṣmakam // 265xx164x //
+karpare jvālayitvā ca kartavyaṃ bhasma sūkṣmakam // 265\*[164] //
 
 śeṣānte eva pañcāṅgāṃ niśāhvāyāṃ ca vartayet  
-tadrasenaiva dātavyā bhāvanāsyaiva bhasmanaḥ // 266xx165x //
+tadrasenaiva dātavyā bhāvanāsyaiva bhasmanaḥ // 266\*[165] //
 
 gālite caikagadyāṇe tithivarṇe ca hemaje  
-prakṣipte bhasmano vallaṃ vallaṃ ca prakṣipet punaḥ // 267xx166x //
+prakṣipte bhasmano vallaṃ vallaṃ ca prakṣipet punaḥ // 267\*[166] //
 
 evaṃ gadyāṇamadhye ca jāryo gadyāṇakaḥ sadā  
-itthaṃ hemadrutirjātā sarvaloheṣvayaṃ vidhiḥ //[^52] 268xx167x //
+itthaṃ hemadrutirjātā sarvaloheṣvayaṃ vidhiḥ //[^52] 268\*[167] //
 
 pañcāṅgapītadevadālīkhaṇḍāni kṛtvā karpare jvālayitvā gāḍhaṃ bhasma kriyate tatastasyā eva devadālyā rasena bhāvanā tasya bhasmano dātavyā || 1
 
@@ -1681,10 +1681,10 @@ evaṃ lohādiṣvapi devadālībhasmajāraṇena tattannāmnī drutirbhavati ||
 iti ṣaḍlohadrutikaraṇaṃ dvitīyam || 5
 
 jvālayetkarpare śvetaṃ devadālyaṅgapañcakam  
-gomūtrairbhāvanā deyā bhasmanastvekaviṃśatiḥ // 269xx168x //
+gomūtrairbhāvanā deyā bhasmanastvekaviṃśatiḥ // 269\*[168] //
 
 tataḥ ṣaṭsvapi loheṣu kāryaḥ prāgudito vidhiḥ  
-jāyate ṣaṭsu loheṣu drutirevaṃ na saṃśayaḥ //[^53] 270xx169x //
+jāyate ṣaṭsu loheṣu drutirevaṃ na saṃśayaḥ //[^53] 270\*[169] //
 
 śvetadevadālipañcāṅgakhaṇḍāni kṛtvā karpare jvālayitvā bhasma kṛtvaikaviṃśatibhāvanāṃ gomūtreṇa bhasmano dattvā pūrvavat ṣaḍlohamadhye śvetadevadālībhasma lepyam || 1
 
@@ -1695,26 +1695,26 @@ iti ṣaḍlohadrutikaraṇaṃ tṛtīyam || 3
 evaṃ lohadrutikaraṇasya trayo bhedāḥ || 4
 
 nāgaṃ manaḥśilā hanti haritālaṃ ca vaṅgakam  
-hiṅgulena tathā lohaṃ tāmraṃ ca śuddhagandhakam // 271xx170x //
+hiṅgulena tathā lohaṃ tāmraṃ ca śuddhagandhakam // 271\*[170] //
 
 rūpyaṃ ca tilamākṣīkaṃ svarṇaṃ nāgena hanyate  
-yathā tāmravidhiḥ proktaḥ sa vidhiḥ pañcamāraṇe //[^54] 272xx171x //
+yathā tāmravidhiḥ proktaḥ sa vidhiḥ pañcamāraṇe //[^54] 272\*[171] //
 
 manaḥśilayā nāgaṃ haritālena vaṅgaṃ hiṅgulena lohaṃ śuddhagandhakena tāmraṃ tilamākṣikeṇa rūpyaṃ nāgena suvarṇaṃ ca mriyate || 1
 
 tato yena vidhineti || 2
 
 pattraṃ tāmrasya cūrṇaṃ vā kṛtvā muñcetpṛthak sudhīḥ  
-śuddhagandhakacūrṇaṃ ca tāmrācca dviguṇīkṛtam // 273xx172x //
+śuddhagandhakacūrṇaṃ ca tāmrācca dviguṇīkṛtam // 273\*[172] //
 
 kṣuṇṇaṃ rasena kumāryā dugdhena tadasaṃbhave  
-tasya pūpāddvayasyāntaḥ prakṣipet tāmrapattrakam // 274xx173x //
+tasya pūpāddvayasyāntaḥ prakṣipet tāmrapattrakam // 274\*[173] //
 
 śarāvasampuṭasyāntas tat kṣiptvā lipya mṛtsnayā  
-saṃdhivastramṛdā liptvā kaṭāhe tatkṣipet puṭam // 275xx174x //
+saṃdhivastramṛdā liptvā kaṭāhe tatkṣipet puṭam // 275\*[174] //
 
 chāṇakāni kaṭāhītat kṣiptvāgniṃ jvālayettataḥ  
-jvalite śītalībhūte tāmraṃ grāhyaṃ mṛtaṃ budhaiḥ //[^55] 276xx175x //
+jvalite śītalībhūte tāmraṃ grāhyaṃ mṛtaṃ budhaiḥ //[^55] 276\*[175] //
 
 tāmrasya pattraṃ vā cūrṇaṃ kṛtvā tatastāmraṃ dviguṇaṃ śuddhaṃ gandhakacūrṇaṃ kumārīrase nāgo dugdhena vā gāḍhaṃ mṛditvā pūpādvayaṃ ca kṛtvā madhye pūrvakṛtatāmrapattracūrṇaṃ vā kṣiptvā pūpādvayaṃ śarāvasampuṭe muktvā saṃdhau vastramṛttikayā liptvā sarvato mṛttikayā liptvā kaṭāhamadhye śarāvasampuṭe kṣiptvā chāṇakaiśca kaṭāhaṃ bhṛtvā nirjvālanīyaḥ || 1
 
@@ -1729,40 +1729,40 @@ iti ṣaḍlohamāraṇavidhiḥ || 5
 atha tridhānnapathyahīrakakaraṇaṃ pañcadhāmāraṇam
 
 bījapūrasya yadvṛntaṃ kuryāduttārya randhrakam  
-tanmadhye hīrakaṃ jātyaṃ kṣiptvā vṛntena chādayet // 277xx176x //
+tanmadhye hīrakaṃ jātyaṃ kṣiptvā vṛntena chādayet // 277\*[176] //
 
 bījapūraṃ samagraṃ tu veṣṭayedvastramṛtsnayā  
-dairghye cādhastathā vyāse gartaṃ hastapramāṇakam // 278xx177x //
+dairghye cādhastathā vyāse gartaṃ hastapramāṇakam // 278\*[177] //
 
 chāṇakaiḥ sthāpitaiḥ pūrṇe tadgarte bījapūrakam  
-pidadhyātkarpareṇāsyaṃ madhye vahniṃ kṣipettataḥ // 279xx178x //
+pidadhyātkarpareṇāsyaṃ madhye vahniṃ kṣipettataḥ // 279\*[178] //
 
 jvalitvā śītalībhūte navanavairbījapūrakaiḥ(?)  
-punaḥ punaḥ prakartavyo navavelamayaṃ vidhiḥ // 280xx179x //
+punaḥ punaḥ prakartavyo navavelamayaṃ vidhiḥ // 280\*[179] //
 
 nisāhāyāṃ ca saṃvartya susūkṣmā vaḍhavā ikā  
-tatpiṇḍāntaḥ kṣipedvarjaṃ piṇḍaḥ śarāvasampuṭe // 281xx180x //
+tatpiṇḍāntaḥ kṣipedvarjaṃ piṇḍaḥ śarāvasampuṭe // 281\*[180] //
 
 bhartavyā prākkṛtā gartā chāṇakaiḥ sthāpitaiḥ punaḥ  
-tatpṛṣṭhaṃ vastramṛlliptaṃ gartāṃ garbhe pacet sudhīḥ // 282xx181x //
+tatpṛṣṭhaṃ vastramṛlliptaṃ gartāṃ garbhe pacet sudhīḥ // 282\*[181] //
 
 nūnnābhir vaḍavāibhir navadhā saṃpacenmuhuḥ  
-tato rājabadaryāśca śākhā kisalayātmikā // 283xx182x //
+tato rājabadaryāśca śākhā kisalayātmikā // 283\*[182] //
 
 tāṃ gṛhītvātha tadgarbhe randhraṃ kuryādvicakṣaṇaḥ  
-nesahiṅgum adhaścordhvaṃ dattvā taṃ hīrakaṃ kṣipet // 284xx183x //
+nesahiṅgum adhaścordhvaṃ dattvā taṃ hīrakaṃ kṣipet // 284\*[183] //
 
 vastramṛdātha nīrandhraśākhākisalayaṃ tataḥ  
-prākpramuktagartāyāṃ navadhā pūrvarītijā // 285xx184x //
+prākpramuktagartāyāṃ navadhā pūrvarītijā // 285\*[184] //
 
 nesahiṅgumaye khoṭe randhraṃ kṛtvātha hīrakam  
-kṣiptvāsyaṃ hiṅgunācchādya muṣarimāṣapīṭhikā // 286xx185x //
+kṣiptvāsyaṃ hiṅgunācchādya muṣarimāṣapīṭhikā // 286\*[185] //
 
 kṣiptvā tattailasampūrṇe pātre'gniṃ jvālayedadhaḥ  
-yuktyaivaṃ navadhā kāryaṃ hiṅgukhoṭe nave nave // 287xx186x //
+yuktyaivaṃ navadhā kāryaṃ hiṅgukhoṭe nave nave // 287\*[186] //
 
 vidhinā tripatho jātyo hīrako jāyate sphuṭam  
-thūthāviḍena sampiṣya rase jārayate sudhīḥ //[^56] 288xx187x //
+thūthāviḍena sampiṣya rase jārayate sudhīḥ //[^56] 288\*[187] //
 
 bījapūrasya vṛntam utpāṭya madhye utkīrya randhraṃ kṛtvā tatra hīrakaṃ jātyaṃ kṣiptvopari vṛntenācchādya vastramṛttikayā samagraṃ bījapūrakaṃ veṣṭayitvā tato hastamātraṃ dīrghā hastamātraṃ pṛthulā hastamātraṃ cādha evaṃ gartāṃ kṛtvā sthāpitaiḥ chāṇakaiḥ pūrayitvā tatra bījapūrakaṃ muktvopari mukhe karparaṃ dattvā chāṇakeṣu vahnir deyaḥ |
 
@@ -1791,16 +1791,16 @@ evaṃ navavāraṃ navanavair nesahiṅgukhoṭaiḥ sa eva hīrakaḥ pacanīy
 \* ityannapathyahīrakajāraṇaṃ prathamam || 7 ||
 
 karṇebhyo mahiṣīnāṃ ca malā grāhyāḥ samagrakāḥ  
-taiśca sampattido hīrān jātyān saṃveṣṭayet sudhīḥ // 289xx188x //
+taiśca sampattido hīrān jātyān saṃveṣṭayet sudhīḥ // 289\*[188] //
 
 sūraṇakṣudrakandeṣu tat kṣiptvā vastramṛtsnayā  
-veṣṭayitvā puṭaṃ deyaṃ bhūmau kurkuṭasaṃnibham // 290xx189x //
+veṣṭayitvā puṭaṃ deyaṃ bhūmau kurkuṭasaṃnibham // 290\*[189] //
 
 vāraṃ vāraṃ śrutimalaiḥ sūraṇakṣudrakandakaiḥ  
-vastramṛdbhirnavīnābhir dātavyāni puṭāni ca // 291xx190x //
+vastramṛdbhirnavīnābhir dātavyāni puṭāni ca // 291\*[190] //
 
 ekaviṃśativāraiśca bhūmau kurkuṭakaiḥ puṭaiḥ  
-vidhīyante sukhenaiva hīrāś cānnapathā budhaiḥ //[^57] 292xx191x //
+vidhīyante sukhenaiva hīrāś cānnapathā budhaiḥ //[^57] 292\*[191] //
 
 mahiṣīṇāṃ karṇamalān gṛhītvā jātyān hīrān veṣṭayitvā tair malaistato malaveṣṭitāṃstān sūraṇakṣudrakandeṣu chidrāṇi kṛtvā tatra ca kṣiptvā sarvataḥ karpaṭamṛttikayā liptvā bhūmau kurkuṭapuṭo dātavyaḥ || 1
 
@@ -1811,13 +1811,13 @@ evaṃ punaḥ punarekaviṃśativārān mahiṣīkarṇamalena veṣṭayitvā 
 iti hīrakānnapathyakaraṇo dvitīyo vidhiḥ || 4
 
 yā bhūmyā mardakī tasyā mṛdupattrāṇi vartayet  
-tatpiṇḍyāntar vinikṣipya hīrakān kurugolakam // 294xx192x //
+tatpiṇḍyāntar vinikṣipya hīrakān kurugolakam // 294\*[192] //
 
 taṃ śarāvapuṭe kṣiptvā saṃdhikarpaṭamṛtsnayā  
-veṣṭayitvā puṭo deyo bhūmau kurkuṭasaṃnibhaḥ // 294xx193x //
+veṣṭayitvā puṭo deyo bhūmau kurkuṭasaṃnibhaḥ // 294\*[193] //
 
 nūtnair nūtnairmuhuḥ sarvaiś catuḥṣaṣṭipuṭāni ca  
-kurkuṭānyeva deyāni hīrāścānnapathīkṛtāḥ //[^58] 295xx194x //
+kurkuṭānyeva deyāni hīrāścānnapathīkṛtāḥ //[^58] 295\*[194] //
 
 yā bhūmyā mardakī bhūmiphoḍī tasyāḥ pattrāṇi komalāni vartayitvā piṇḍīṃ ca kṛtvā madhye jātyahīrakān kṣiptvā golakān kṛtvā tān śarāvasampuṭamadhye muktvā saṃdhau karpaṭamṛttikāṃ ca dattvā bhūmau kurkuṭapuṭaṃ dātavyam || 1
 
@@ -1832,25 +1832,25 @@ annavatpakvā bhavanti rase ca jīryante || 5
 iti hīrakānnapathakaraṇe tṛtīyo vidhiḥ || 6
 
 agninā dahyate naiva bhajyate na hato ghanaiḥ  
-jale bruḍati naivāyaṃ duḥśakyo hi parīkṣitum // 296xx195x //
+jale bruḍati naivāyaṃ duḥśakyo hi parīkṣitum // 296\*[195] //
 
 līlakaṃ hastayoḥ kṣiptvā hīrakānāṃ ca viṃśatiḥ  
-hastābhyāṃ mardanīyāste na syur nistejasaśca ye // 297xx196x //
+hastābhyāṃ mardanīyāste na syur nistejasaśca ye // 297\*[196] //
 
 yeṣvekā na bhavedrekhā te jātyā hīrakāḥ smṛtāḥ  
-karparaṃ pakvam ānīya gartāḥ kāryāstvanekaśaḥ // 298xx197x //
+karparaṃ pakvam ānīya gartāḥ kāryāstvanekaśaḥ // 298\*[197] //
 
 jātyahīrān kṣipetteṣu tatastu mṛtajīvibhiḥ  
-dhmātvā dhmātvā śikhivarṇaṃ kāryaṃ tajjñaiśca karparam // 299xx198x //
+dhmātvā dhmātvā śikhivarṇaṃ kāryaṃ tajjñaiśca karparam // 299\*[198] //
 
 nṛmūtraṃ thauharaṃ dugdhaṃ tulyamekatra miśritam  
-tābhyāṃ vidhyāpayed dhmātaṃ karparaṃ ca muhurmuhuḥ // 300xx199x //
+tābhyāṃ vidhyāpayed dhmātaṃ karparaṃ ca muhurmuhuḥ // 300\*[199] //
 
 karpareṣu navīneṣu gartānkṛtvātha hīrakān  
-tāneva dhmāpayet kṣiptvā dhmātān miśreṇa chaṇṭayet // 301xx200x //
+tāneva dhmāpayet kṣiptvā dhmātān miśreṇa chaṇṭayet // 301\*[200] //
 
 yuktyānayā saptavāraṃ dhmātvā vidhyāpayenmuhuḥ  
-tādṛśāḥ prathame dhmāne jāmbulāḥ syur dvitīyake //[^59] 302xx201x //
+tādṛśāḥ prathame dhmāne jāmbulāḥ syur dvitīyake //[^59] 302\*[201] //
 
 [^1]: Komm. zum Rasādhyāya
 

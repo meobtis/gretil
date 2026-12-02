@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_kAlidAsa-meghadUta-acc-vallabhadeva
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kAlidAsa-meghadUta-acc-vallabhadeva.xml
 author: Kālidāsa
-source_edition: 'Eugen Hultzsch: Kalidasa''s Meghaduta, ed. from Manuscripts with the commentary of Vallabhadeva. London: Royal Asiatic Society 1911 (Prize Publication Fund ; 4)'
+source_edition: 'Eugen Hultzsch: Kalidasa''s Meghaduta, ed. from Manuscripts with the commentary of Vallabhadeva. London: Royal Asiatic Society 1911 (Prize Publication Fund; 4)'
 contributors:
 - 'data entry: Asko Parpola'
 - 'contribution to GRETIL: Asko Parpola'

@@ -8,7 +8,8 @@ language: sa
 gretil_id: sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi.xml
 author: Śūnyasamādhipāda
-source_edition: 'Janardan Pandey: Tattvajñanasamsiddhih, with Marmakalikapanjika of Viryasrimitra. Sarnath, Varanasi : Rare Buddhist Texts Research Unit, 2000 (Rare Buddhist Text Series, 23)'
+source_edition: 'Janardan Pandey: Tattvajñanasamsiddhih, with Marmakalikapanjika of Viryasrimitra. Sarnath, Varanasi: Rare Buddhist Texts Research Unit, 2000 (Rare Buddhist Text Series, 23)'
+content_note: The text opens with five introductory verses (0.1–0.5) in which a commentator announces his work; the same verses open the commentaries (Digital Sanskrit Buddhist Canon, books 800 and 834).
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

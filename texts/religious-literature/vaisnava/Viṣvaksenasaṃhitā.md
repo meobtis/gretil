@@ -3122,18 +3122,30 @@ viṣṇave namaḥ hrāṃ om | 12.44,16 |
 
 oṃ oṃ namo bhagavate keśavāya| āṃ om | 12.44,17 |
 
-oṃ namo bhagavate nārāyaṇāya om | 12.44,18 |  
-oṃ namaḥ puruṣāya mādhavāya viṣṇave vāsudevāya kṣuṃ om | 12.44,19 |  
-āṃ oṃ namo bhagavate govindāya āṃ om | 12.44,20 |  
-namo bhagavate viṣṇave bhūṃ om | 12.44,21 |  
-āṃ oṃ namo bhagavate madhusūdanāya āṃ om | 12.44,22 |  
-oṃ aṃ namo bhagavate...devāya itīda uparivratāya trivikramāya aṃ nama om | 12.44,23 |  
-oṃ aṃ namo bhagavate viṣṇave vāmanāya aṃ om | 12.44,24 |  
-oṃ aṃ bhagavate viṣṇave vāsudevāya śrīdharāya aṃ om | 12.44,25 |  
-oṃ aḥ oṃ namo bhagavate viṣṇave hṛṣīkeśāya aṃ om | 12.44,26 |  
-oṃ namo bhagavate viṣṇave padmanābhāya padmahastāya oṃ ām | 12.44,27 |  
-aḥ oṃ namo bhagavate dāmodarāya aṃ om | 12.44,28 |  
-oṃ tatsat namo brahmaṇe tatsa om | 12.44,29 |  
+oṃ namo bhagavate nārāyaṇāya om | 12.44,18 |
+
+oṃ namaḥ puruṣāya mādhavāya viṣṇave vāsudevāya kṣuṃ om | 12.44,19 |
+
+āṃ oṃ namo bhagavate govindāya āṃ om | 12.44,20 |
+
+namo bhagavate viṣṇave bhūṃ om | 12.44,21 |
+
+āṃ oṃ namo bhagavate madhusūdanāya āṃ om | 12.44,22 |
+
+oṃ aṃ namo bhagavate...devāya itīda uparivratāya trivikramāya aṃ nama om | 12.44,23 |
+
+oṃ aṃ namo bhagavate viṣṇave vāmanāya aṃ om | 12.44,24 |
+
+oṃ aṃ bhagavate viṣṇave vāsudevāya śrīdharāya aṃ om | 12.44,25 |
+
+oṃ aḥ oṃ namo bhagavate viṣṇave hṛṣīkeśāya aṃ om | 12.44,26 |
+
+oṃ namo bhagavate viṣṇave padmanābhāya padmahastāya oṃ ām | 12.44,27 |
+
+aḥ oṃ namo bhagavate dāmodarāya aṃ om | 12.44,28 |
+
+oṃ tatsat namo brahmaṇe tatsa om | 12.44,29 |
+
 oṃ khaṃ namo bhagavate viṣṇave vāsudevāya viśvarūpāya sarvāya sarva ane sarvabhūtavyavasthitāya om |30|  
 oṃ oṃ namo bhagavate viṣṇave vāsudevāya yajñāya yajñanetrāya yajñabhoktre namo namaḥ | 12.44,31 |
 

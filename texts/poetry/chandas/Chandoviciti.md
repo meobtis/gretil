@@ -41,13 +41,12 @@ daśadaśaṣaṭmacchandaṃ \_ \_ \_ \_ ^ \_ \_ **.i** / 2 // = I_A_2
 *gurulaghumiśraṃ vṛttaṃ sama \_ \_ \_ ^ \_ ^ viṣamañ ca /*  
 *pāde \_ \_ \_ \_ \_ \_ ^ yujāyujau viṣamau / 8 // = I_A_8*  
 *samaviṣamā \_ \_ \_ \_ \_ \_ \_* ***da***​*rūparūpārddaiḥ /*  
-*y. \_ \_ \_ \_ \_ \_ .iñ ga sa syāt padasamāptau / 9 // = I_A_9*  
-*@b: Chen: darūparūpārddhaiḥ@@*  
+*y. \_ \_ \_ \_ \_ \_ .iñ ga sa syāt padasamāptau / 9 // = I_A_9[^1]*  
 *yukpāde \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ /*  
 *\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ / 10 // = I_A_10*  
-*\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ /*
+*\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ /*  
+*\_ svaravasusvasaṃkhyā \_ \_ \_ \_ ^ \_ \_ \_ / 11 // = I_A_11*
 
-\_ sv*a*r*a*v*a*susvasaṃkh*yā* \_ \_ \_ \_ ^ \_ \_ \_ */ 11 //* = I_A_11  
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ khamaddhyanaidha \_ */*  
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ \_ */ 12 //* = I_A_12  
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ catuṣṭaye prathame /  
@@ -75,8 +74,7 @@ I_B_4-5 nicht erhalten
 mahataḥ parā ^ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ */*  
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ gatāv ante / 9 *//* = I_B_9  
 .i \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ */*  
-\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ padbhiḥ 10 // = I_B_10  
-@d: Chen: paṅ[k]\(t)iḥ@@
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ padbhiḥ 10 // = I_B_10[^2]
 
 I_B_11-21 nicht erhalten
 
@@ -97,8 +95,7 @@ mātrāḥ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ */*
 na ca niyatākṣa**ḥ** gatayo l. \_ \_ \_ m imāḥ saṃjñāḥ 29 //
 
 pra-parā-ṇi-nir-ud-duḥ-saṃ vy-av-ānu-*pa*ryy-abhy-adhiḥ prat*i*-sv-*aṃ*t*a*  
-aty-apy- ... .. .. hi tair gītikapūrvair yathāsaṃkhyam / 30 // = I_B_30  
-@d: Chen: yyathāŚ@@  
+aty-apy- ... .. .. hi tair gītikapūrvair yathāsaṃkhyam / 30 // = I_B_30[^3]  
 caturbhir api yat pādaiḥ saṃkhyāgativi \_ ^ \_ */*  
 X X X .āptabhi \_ .i padekārthair vigadyate / 31 // = I_B_31
 
@@ -111,8 +108,7 @@ mitradhareṇa ^ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ /
 .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. yat /  
 tad vṛttaṃ jā*ti* .. .. .. .. .. .. .. .. .. .. .. */ 1 //* = II_1_1  
 \_ \_ \_ \_ tubh.ḥ .ū .y. .. .. dve nakhenam aṣṭau ca /  
-\_ \_ \_ \_ \_ \_ \_ \_ tā \_ ^ \_ \_ \_m 2 // = II_1_2  
-@ab: Chen: [tu]bhy*a*ḥ .ū .y. .. .. dve navainam aṣṭau ca@@  
+\_ \_ \_ \_ \_ \_ \_ \_ tā \_ ^ \_ \_ \_m 2 // = II_1_2[^4]  
 aṅguly*aḥ* pādgulyas sarvāḥ samyakpratiṣṭhi**t**​*ā* bhūm*au* /  
 \_ *suvṛ*tt*a*nābhiḥ kanyā*nā*m ādir āryyāṇām / 3 // = II_1_3  
 raktamadhupadmanetrā snigdhāsitabahulasūkṣma**mṛ**dukeśī /  
@@ -122,11 +118,10 @@ raktamadhupadmanetrā snigdhāsitabahulasūkṣma**mṛ**dukeśī /
 *\_ \_ ^ locanā citralocanā k. ^ \_ ^ \_ \_* ***ddhyā*** */*  
 *kanyā vihāramadyā miṣapriyā sarvataś capalā / 6 // = II_1_6*  
 *abhyunnatauttarauṣṭhī prahāsa \_ \_ ^ \_ ^ \_ \_ \_ /*  
-*rūkṣakapilāgrakeśīṃ mukhacapalāṃ tādṛśīṃ vindyāt / 7 // = II_1_7*  
-*@d: Chen: viṃdyāt@@*
+*rūkṣakapilāgrakeśīṃ mukhacapalāṃ tādṛśīṃ vindyāt / 7 // = II_1_7[^5]*  
+*śaśamṛgavarā ^ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ /*  
+*\_ \_ ^ \_ ^ gītapriyā sadā jaghanacapalā sā / 8 // = II_1_8*
 
-śaśamṛgavarā ^ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ /  
-\_ \_ ^ \_ ^ gītapriyā sadā jaghanacapalā sā / 8 *//* = II_1_8  
 ... ca gaṇe yadi viśeṣa ... = II_1_9  
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ /  
 \_ \_ \_ \_ \_ \_ ^ pavindyāt saptamaṃ ^ \_ \_ \_ */ 10 //* = II_1_10  
@@ -137,15 +132,10 @@ su .ty. c. .. ñ c*ai*kagaṇe kanyā laghu \_ ^ \_ \_ \_ */ 11 //* = II_1_11
 durvvākisalaya \_ \_ \_ \_ \_ **.āṃ** viśālavedīmadhyām /  
 kṛṣṇām avāpya \_ \_ \_ \_ \_ \_ .ṛtā laghubharā pṛthi*vī / 13* // = II_1_13  
 \_ \_ \_ \_ ṣṭatālukai*r* jaṅghe sthūle sirātate /  
-kheṭāḍi*r* yasya lakṣaṇaṃ kanyānām etaj jugupsi*tam / 14* // = II_1_14  
-@ab: Chen: *pādāv utkṛ*ṣṭatāl*a*k[au] jaṅghe {ca} sthūle 'nirātate@@  
-@c: Chen: vaitāḍīyasya lakṣaṇaṃ@@  
-\_ \_ ślakṣṇair ghanāṅgulīkaiḥ susnighdopacitair 'bhigūḍhagulphaiḥ /  
-@Read vigūḍhagulphaiḥ?@@  
-sūtāmranakhaiḥ samunna \_ \_ \_ \_ \_ \_ \_ ^ \_**ṃ** labhante / 15  
-@cd: Chen: ātāmranakhaiḥ samunna*tāgraiḥ aupacchandasikaṃ vana*ṃ labhante@@  
-govṛṣanetro jagatīndraḥ upacitamāṃsahanuḥ su ^ \_ \_ /
-
+kheṭāḍi*r* yasya lakṣaṇaṃ kanyānām etaj jugupsi*tam / 14* // = II_1_14[^6][^7]  
+\_ \_ ślakṣṇair ghanāṅgulīkaiḥ susnighdopacitair 'bhigūḍhagulphaiḥ /[^8]  
+sūtāmranakhaiḥ samunna \_ \_ \_ \_ \_ \_ \_ ^ \_**ṃ** labhante / 15[^9]  
+govṛṣanetro jagatīndraḥ upacitamāṃsahanuḥ su ^ \_ \_ /  
 *\_ \_ \_ \_ ^ ^ \_ \_ \_ \_ \_ āpātalikāyām / 16 // = ChV 16*
 
 Hs. im folgenden andere Reihenfolge  
@@ -154,26 +144,21 @@ karṇo vaikarttanī vṛṣa*ḥ prācyavṛttināṃ* \_ ^ .***ā***​**bha**
 viśālajaghanā sahodarā hariṇākṣāḥ kalamandabhāṣi*ṇaḥ /*  
 ^ \_ ^ \_ sannibhānanās sadṛśā strībhir udīcyavṛttibhiḥ / 20 // = II_1_20  
 pralambabahuśaṅkhapiṇḍikaṃ \_ ^ \_ ^ \_ \_ **lya**nāsikam /  
-mukhaṃ viṣamadantalocanaṃ pāpakarmaṇi sadā pravṛttakam / 21 // = II_1_21  
-@a: Chen: pralambahanuśaṅkhapiṇḍikaṃ@@  
+mukhaṃ viṣamadantalocanaṃ pāpakarmaṇi sadā pravṛttakam / 21 // = II_1_21[^10]  
 ^ \_ ^ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ \_ /  
 ^ \_ ^ \_ *cāruhā*s*i*nī priyā bhavat*i* \_ ^ \_ ^ \_ */ 18 //* = II_1_18  
 dīrghasūkṣmamṛdubhiḥ śi*khā* ^ \_ \_ ^ \_ ^ \_ \_ ^ \_ ^ \_ /  
-\_ ^ \_ ^ \_ \_ ^ \_ ^ \_ \_ ^ \_ d y*u*vatim āparāṃ*t*i*kām / 17 // = II_1_17*  
-*@a: Chen: dīrghasūkṣmamṛdubhiś śi(khā)@@*  
+\_ ^ \_ ^ \_ \_ ^ \_ ^ \_ \_ ^ \_ d y*u*vatim āparāṃ*t*i*kām / 17 // = II_1_17[^11]*  
 *aśmaśrumukho viralair da*n**taiḥ** gambhīrākṣo valināsāgraḥ  
-*nirmāṃsahanuḥ kapilaiḥ keśair mātrāsamakaṃ labhate duḥkham / 22 // = ChV.22*  
-*@b: Chen: gaṃbhīrākṣo valināsāgraḥ@@*  
+*nirmāṃsahanuḥ kapilaiḥ keśair mātrāsamakaṃ labhate duḥkham / 22 // = ChV.22[^12]*  
 *\_ \_ ^ raskavidāritāsyaṃ pīnaskandhorudīrghabāhum /*  
-*rājānaṃ viddhi govṛrṣākṣam bhartāraṃ vānavāsikānāṃ / 23 // = II_1_23*  
-*@c: Chen: viddhi govṛṣākṣam@@*  
-*strī piṅgala ^ \_ ^ n. y. .e \_ \_ ntaromaśamahāgrakaṭim /*
-
-tīkṣṇāgranāsam u ^ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ */ 24 // = II_1_24*  
-*@a: Chen: (str)ī piṃgala@@*  
+*rājānaṃ viddhi govṛrṣākṣam bhartāraṃ vānavāsikānāṃ / 23 // = II_1_23[^13]*  
+*strī piṅgala ^ \_ ^ n. y. .e \_ \_ ntaromaśamahāgrakaṭim /*  
+*tīkṣṇāgranāsam u ^ \_ \_ \_ \_ \_ ^ \_ ^ \_ \_ \_ \_ / 24 // = II_1_24[^14]*  
 *\_ \_ ^ .orujaghanā vipulā pakvapriyaṅgunibhavarṇā \_ /*  
 *\_ \_ ^ \_ ^ ^ ^ \_ \_ \_ \_ \_ ^ \_ ^ ^ ^ \_ \_ \_ / 25 // = II_1_25*  
-*\_ \_ \_ ^ payodharanetrā ghana \_ \_ \_ \_ \_ \_ \_ /*  
+*\_ \_ \_ ^ payodharanetrā ghana \_ \_ \_ \_ \_ \_ \_ /*
+
 *\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ / 26 // = II_1_26*
 
 /// gītyāryā ///
@@ -192,8 +177,7 @@ pṛthukaṭhinam urasi samavipulaśirasam asitagha*narav*inadasamavacasam /
 asthirāṇi loca*nāni* \_ ^ \_ ^ **ma**ṇḍalāni /  
 tat samāni cānanāni dh*ṛ*ṣ*ya*lubdhadāruṇāni / 4 // = II_2_4  
 ati pramāṇy adhaḥ kṛśā ^ \_ ^ \_ ^ \_ ^ \_ /  
-narasya gan*tu* \_ ^ \_ sa ś*a*straghātam āpnuyāt / 5 // = II_2_5  
-@a: Chen: ati prāmāṇy adhaḥ kṛśā@@  
+narasya gan*tu* \_ ^ \_ sa ś*a*straghātam āpnuyāt / 5 // = II_2_5[^15]  
 ājyamahi ^ ^ \_ \_ \_ ^ ^ \_ ^ ^ \_ \_ */*  
 \_ ^ ^ \_ *ma*ṇi*c*i*tra*ṃ dhāryati m*ū*rdh*n*i vitānam / 6 // = II_2_6  
 anudbaddhaka \_ \_ \_ X X X X ^ \_ \_ \_ /  
@@ -213,8 +197,7 @@ kṛpanāḍhyaṃ hrasvamukhaṃ catu \_ \_ṃ \_ rtamukham / 12 // = II_2_12
 
 ra-Vipula *\_ ^ \_*  
 \_ \_ \_ \_ \_ ^ \_ \_ \_ \_ \_ \_ \_ ^ \_ \_ /  
-\_ \_ \_ \_ \_ ^ \_ ṇḍaṃ krūrānāryaṃ \_ ^ \_ṃ syāt / 13 // = II_2_13  
-@d: Chen: krūrānaryaṃ@@
+\_ \_ \_ \_ \_ ^ \_ ṇḍaṃ krūrānāryaṃ \_ ^ \_ṃ syāt / 13 // = II_2_13[^16]
 
 na-Vipula *^ ^ ^*  
 pāṭi \_ \_ ^ ^ ^ \_ \_ ^ \_ \_ ^ ^ ^ \_ /  
@@ -222,8 +205,7 @@ pāṭi \_ \_ ^ ^ ^ \_ \_ ^ \_ \_ ^ ^ ^ \_ /
 
 ta-Vipulā *\_ \_ ^*  
 snigdha ^ \_ \_ \_ ^ \_ \_ \_ ^ \_ \_ \_ ^ \_ /  
-\_ \_ dyayaṃ devaiḥ svayaṃ skando vṛtaḥ senāpa*tiḥ / 15* // = II_2_15  
-@c: Chen: dyayaṃ devais svayaṃ@@
+\_ \_ dyayaṃ devaiḥ svayaṃ skando vṛtaḥ senāpa*tiḥ / 15* // = II_2_15[^17]
 
 *// āpīḍaḥ //*  
 *samavimalalalāṭaḥ pṛthu*mṛdukaratalasukumāraḥ /  
@@ -526,3 +508,37 @@ Padacaturūrdhva
 pratipādaṃ caturv*ṛ*ddhyā X X X X X X X X X X X X /  
 X X X X X X X X X X X X X X X X  
 X X X X X X X X X X X X X X X X X X X X */ 5 //* = III_2_5
+
+[^1]: b: Chen: darūparūpārddhaiḥ
+
+[^2]: d: Chen: paṅ[k]\(t)iḥ
+
+[^3]: d: Chen: yyathāŚ
+
+[^4]: ab: Chen: [tu]bhyaḥ .ū .y. .. .. dve navainam aṣṭau ca
+
+[^5]: d: Chen: viṃdyāt
+
+[^6]: ab: Chen: pādāv utkṛṣṭatālak[au] jaṅghe {ca} sthūle 'nirātate
+
+[^7]: c: Chen: vaitāḍīyasya lakṣaṇaṃ
+
+[^8]: Read vigūḍhagulphaiḥ?
+
+[^9]: cd: Chen: ātāmranakhaiḥ samunnatāgraiḥ aupacchandasikaṃ vanaṃ labhante
+
+[^10]: a: Chen: pralambahanuśaṅkhapiṇḍikaṃ
+
+[^11]: a: Chen: dīrghasūkṣmamṛdubhiś śi(khā)
+
+[^12]: b: Chen: gaṃbhīrākṣo valināsāgraḥ
+
+[^13]: c: Chen: viddhi govṛṣākṣam
+
+[^14]: a: Chen: (str)ī piṃgala
+
+[^15]: a: Chen: ati prāmāṇy adhaḥ kṛśā
+
+[^16]: d: Chen: krūrānaryaṃ
+
+[^17]: c: Chen: dyayaṃ devais svayaṃ

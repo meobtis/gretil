@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_somadeva-rasendracUDAmaNi-3-57-16
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_somadeva-rasendracUDAmaNi-3-57-16.xml
 author: Somadeva
-source_edition: 'Siddhinandan Misra, Benares : Chaukhamba Orientalia, 1999'
+source_edition: 'Siddhinandan Misra, Benares: Chaukhamba Orientalia, 1999'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
@@ -161,7 +161,9 @@ viśvāsaghātināṃ puṃsāṃ na śuddhirmaraṇaṃ vinā // 4.5 //
 dhātubhir gandhakādyaiśca nirdravairmardito rasaḥ /  
 suślakṣṇaḥ kajjalābhāsaḥ kajjalītyabhidhīyate // 4.6 //
 
-{rasapaṅka} sadravā marditā saiva rasapaṅka iti smṛtaḥ // 4.7 //
+{rasapaṅka}
+
+sadravā marditā saiva rasapaṅka iti smṛtaḥ // 4.7 //
 
 {navanītapiṣṭī}  
 arkāṃśatulyādrasato'tha gandhānniṣkārdhatulyāttruṭiśo 'bhikhalve /  
@@ -247,7 +249,9 @@ nirvāpaṇaṃ tu yatproktaṃ vaidyairnirvāhaṇaṃ khalu // 4.28 //
 kṣepyaṃ nirvāhaṇaṃ dravyaṃ nirvāhye samabhāgikam /  
 āvāpyaṃ vāpanīye ca bhāge diṣṭe ca diṣṭavat // 4.29 //
 
-{vāritara} mṛtaṃ tarati tattoye lohaṃ vāritaraṃ hi tat // 4.30 //
+{vāritara}
+
+mṛtaṃ tarati tattoye lohaṃ vāritaraṃ hi tat // 4.30 //
 
 {rekhāpūrṇa}  
 aṅguṣṭhatarjanīghṛṣṭaṃ tattadrekhāntare viśet /  
@@ -1113,7 +1117,9 @@ vinyaset kumudīṃ tatra puṭanadravyapūritām // 5.151 //
 pūrvacchagaṇato'rdhāni giriṇḍāni vinikṣipet /  
 etadgajapuṭaṃ proktaṃ mahāguṇavidhāyakam // 5.152 //
 
-{vārāhapuṭa} itthaṃ cāratnike kuṇḍe puṭaṃ vārāhamucyate // 5.153 //
+{vārāhapuṭa}
+
+itthaṃ cāratnike kuṇḍe puṭaṃ vārāhamucyate // 5.153 //
 
 {kukkuṭapuṭa}  
 puṭaṃ bhūmitale yattadvitastidvitayocchrayam /  
@@ -2345,7 +2351,9 @@ pāṣāṇagairikaṃ caikaṃ dvitīyaṃ svarṇagairikam /
 {pāṣāṇagairika:: phys. properties}  
 pāṣāṇagairikaṃ proktaṃ kaṭhinaṃ tāmravarṇakam // 11.85 //
 
-{pāṣāṇagairika:: medic. properties} svādu snigdhaṃ himaṃ netryaṃ kaṣāyaṃ raktapittanut // 11.86 //
+{pāṣāṇagairika:: medic. properties}
+
+svādu snigdhaṃ himaṃ netryaṃ kaṣāyaṃ raktapittanut // 11.86 //
 
 {svarṇagairika:: medic. properties}  
 hidhmāvamiviṣaghnaṃ ca raktaghnaṃ svarṇagairikam /  

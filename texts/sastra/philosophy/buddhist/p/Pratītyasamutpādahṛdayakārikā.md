@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nAgArjuna-pratItyasamutpAdahRdayakArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-pratItyasamutpAdahRdayakArikA.xml
 author: Nāgārjuna
-source_edition: 'Gyaltsen Namdrol: Pratityasamutpadahrdaya and Aryadharmadhatugarbhavivarana. Sarnath : CIHTS 1997, p. 29'
+source_edition: 'Gyaltsen Namdrol: Pratityasamutpadahrdaya and Aryadharmadhatugarbhavivarana. Sarnath: CIHTS 1997, p. 29'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

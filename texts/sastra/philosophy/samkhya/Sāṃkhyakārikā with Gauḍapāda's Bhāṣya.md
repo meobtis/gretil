@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_IzvarakRSNa-sAMkhyakArikA-comm2
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzvarakRSNa-sAMkhyakArikA-comm2.xml
 author: Īśvarakṛṣṇa
-source_edition: 'The Sankhya Karika. By Iswara Krishna; Translated from the Sanscrit by Henry Thomas Colebrooke, also the Bhashya, or, Commentary of Gaudapada; Translated, and Illustrated by an Original Comment, by Horace Hayman Wilson. Bombay : Tookaram Tatya 1887.'
+source_edition: 'The Sankhya Karika. By Iswara Krishna; Translated from the Sanscrit by Henry Thomas Colebrooke, also the Bhashya, or, Commentary of Gaudapada; Translated, and Illustrated by an Original Comment, by Horace Hayman Wilson. Bombay: Tookaram Tatya 1887.'
 contributors:
 - 'data entry: Dhaval Patel'
 - 'contribution to GRETIL: Dhaval Patel'

@@ -7,8 +7,16 @@ For a text (id without "sa_"):
   sub      other rewritings of a reference code (pattern, replacement)
   tail     per-line codes at the start of a line that number a verse: the number goes once to the verse's end
   section  per-line codes that name the section: a heading where it changes
+  heads    per-line codes at the start of a line that number a passage: the number stays at the start, as a paragraph
+  merge_tail  source paragraphs whose `tail` codes have one number are one stanza
   mode     "join": lines are manuscript or printed-edition lines, joined into paragraphs; "lines": every line is an entry;
            "stanza": verse lines, a stanza ending with its number
+  indented  a number indented in the source is a section number, not a manuscript line number
+  page_join  a code at the start of a paragraph that stands where a printed page begins: the broken verse or sentence
+           is put together again
+  wrapped  the source tags wrapped lines of running prose as verse lines
+  title    the text's title, where GRETIL's header has it damaged
+  chars, drop, at_notes, tex, comments, bhela  repairs to the source text (see repairs.py)
 """
 
 import re
@@ -32,6 +40,18 @@ class Profile:
     echo: str = ""  # a line holding only a verse number that the verse repeats at its end
     mode: str = ""
     verbatim: bool = False
+    heads: List[str] = field(default_factory=list)
+    merge_tail: bool = False
+    indented: bool = False
+    page_join: str = ""
+    wrapped: bool = False
+    title: str = ""
+    chars: List[tuple] = field(default_factory=list)
+    drop: List[str] = field(default_factory=list)
+    at_notes: bool = False
+    tex: bool = False
+    comments: str = ""
+    bhela: bool = False
 
 
 def P(**kw):
@@ -71,7 +91,7 @@ PROFILES = {
     "ajitasenavyAkaraNa-alt": pg(r"Asv \d+"),
     "amRtAkara-catuHstavasamAsArtha": pg(r"Css \d+"),
     "asaGga-abhidharmasamuccaya": pg(r"Abhidh-s \d+"),
-    "asaGga-mahAyAnasUtrAlaMkAra-comm": pg(r"Msa \d+", r"MSA \d+"),
+    "asaGga-mahAyAnasUtrAlaMkAra-comm": pg(r"Msa \d+"),
     "asaGga-mahAyAnasUtrAlaMkAra": pg(r"MSA_Bagchi \d+"),
     "asaGga-zrAvakabhUmi-edshukla": pg(r"Śbh_Sh:? ?\d+"),
     "azokAvadAna": pg(r"A-av \d+"),
@@ -81,15 +101,15 @@ PROFILES = {
     "bhikSuNIkarmavAcanA": pg(r"BhīKaVā \d+[ab]\d*"),
     "buddhabalAdhAnaprAtihAryavikurvANanirdezasUtra": pg(r"BuBal \d+"),
     "carmavastu": pg(*MSV, remove=[FOLIO_GBM, r"\(\d+[rv] = GBM[^()]*\)"]),
-    "cIvaravastu": pg(*MSV, r"Cīv-v \d+", remove=[FOLIO_GBM]),
+    "cIvaravastu": pg(*MSV, remove=[FOLIO_GBM]),
     "karmavastu": pg(*MSV, remove=[FOLIO_GBM]),
-    "kozAmbakavastu": pg(*MSV, r"Kośāmb-v \d+", remove=[FOLIO_GBM]),
-    "pArivAsikavastu": pg(*MSV, r"Pāriv-v \d+", remove=[FOLIO_GBM]),
+    "kozAmbakavastu": pg(*MSV, remove=[FOLIO_GBM]),
+    "pArivAsikavastu": pg(*MSV, remove=[FOLIO_GBM]),
     "poSadhavastu": pg(*MSV, r"Poṣ-v \d{2,}", remove=[FOLIO_GBM], sub=[(r"Poṣ-v (?=\d+\.)", "")]),
     "poSadhasthApanavastu": pg(*MSV, remove=[FOLIO_GBM]),
-    "pudgalavastu": pg(*MSV, r"Pudg-v \d+", remove=[FOLIO_GBM]),
+    "pudgalavastu": pg(*MSV, remove=[FOLIO_GBM]),
     "pANDulohitakavastu": pg(*MSV, r"Pāṇḍ-v \d+", remove=[FOLIO_GBM], sub=[(r"Pāṇḍ-v (?=§)", "")]),
-    "kaThinavastu": pg(*MSV, r"Matsumura \d+", r"Kaṭh-v \d+", remove=[FOLIO_GBM]),
+    "kaThinavastu": pg(*MSV, r"Matsumura \d+", remove=[FOLIO_GBM]),
     "zayanAsanavastu": pg(*MSV, r"Śay-v \d+", remove=[FOLIO_GBM]),
     "adhikaraNavastu": pg(*MSV, r"Adhik-v \d+", remove=[FOLIO_GBM], start=[r"\d{1,2}\s+(?=\.)"]),
     "pravAraNAvastu": pg(*MSV, r"Pravā-v \d+", remove=[FOLIO_GBM], sub=[(r"Pravā-v (?=J? ?\d+\.)", "")]),
@@ -103,7 +123,7 @@ PROFILES = {
     "dvAviMzatyavadAnakathA": pg(r"Dak: ?\d+", sub=[(r"Dak[._](\d+)_(?=\d)", r"\1.")]),
     "divyAvadAna": dict(start=[r"\d{3}\.\d{3}\.\s*"], remove=[r"<\d+>"]),
     "ekAdazamukha": pg(r"Em \d+"),
-    "ekAdazamukhahRdaya": dict(sub=[(r"^ñ(?=\d)", "")]),
+    "ekAdazamukhahRdaya": dict(heads=[r"^ñ(?P<num>\d+\.\d+)\s+"], tex=True, comments="inline"),
     "gaNDavyUhasUtra": pg(r"Gv \d+"),
     "jJAnAlokAlaMkArasUtra": pg(r"JĀA \d+", remove=[r"(?<=\d)\s+Ms\.\s?[\d\-].*$"]),
     "jayarakSita-sphuTArthA-zrIghanAcArasaMgrahaTIkA": pg(r"SŚ \d+"),
@@ -113,7 +133,7 @@ PROFILES = {
     "karmavibhaGgopadeza": pg(r"KVU, Vaidya \d+"),
     "karuNApuNDarIkasUtra": pg(r"KpSū \d+"),
     "kAzyapaparivartasUtra": pg(r"KP-SI P/\d+[AB]?", remove=[r"^fol\.\s*\d+[rv](?:\s*\(KP-SI P/\d+[AB]?\))?;?"],
-                                **MSLINE),
+                                indented=True, **MSLINE),
     "kAzyapaparivartasUtra-alt": dict(sub=[(r"^KP\.(?=\d)", "")]),
     "lalitavistara": pg(r"Vaidya \d+"),
     "larger-prajJApAramitA": pg(r"LPG \d+[rv]"),
@@ -149,7 +169,7 @@ PROFILES = {
     "suvikrAntavikrAmiparipRcchA": pg(r"Vaidya \d+"),
     "tarkazAstra": pg(r"Tś \d+"),
     "vidyAkarazAnti-tarkasopAna": pg(r"Ts \d+"),
-    "vinayasUtra": pg(r"VinSū \d+", remove=[r"\[\d+[ab]\d+\]"]),
+    "vinayasUtra": dict(remove=[r"\[\d+[ab]\d+\]"]),
     "vinayasUtra-1pravrajyAvastu": pg(r"VinSū \d+", remove=[r"\[\d+[ab]\d+\]"]),
     "vizvantarAvadAna": pg(r"Viśv \d+"),
     "zrImahAdevIvyAkaraNa": pg(r"Śmdv \d+"),
@@ -174,10 +194,11 @@ PROFILES = {
     "arcaTa-hetubinduTIkA-edsanghavi": dict(remove=[r"\{p\. ?[\d.]+\}", r"\[[ST]\. ?\d+[ab]\.?\]"]),
     "arcaTa-hetubinduTIkA": pg(r"Hbṭ \d+"),
     "dharmakIrti-hetubindu-edsteinkellner": LINE5,
-    "dharmakIrti-nyAyabindu": LINE5,
-    "dharmakIrti-pramANavArttikakArikA": dict(start=LINE5["start"], mode="lines"),
+    # in the Pramāṇavārttika, Nyāyabindu and Sambandhaparīkṣā the five figures are chapter and kārikā or sūtra
+    "dharmakIrti-nyAyabindu": dict(heads=[r"^0(?P<ch>[1-9])(?P<v>\d{3})\s+"]),
+    "dharmakIrti-pramANavArttikakArikA": dict(tail=[r"^0(?P<ch>[1-9])(?P<v>\d{3})\s+"], merge_tail=True),
     "dharmakIrti-pramANavArttisvavRtti": LINE5,
-    "dharmakIrti-subandhaparIkSA-1-25": dict(start=LINE5["start"], mode="lines"),
+    "dharmakIrti-subandhaparIkSA-1-25": dict(tail=[r"^000(?P<v>\d\d)\s+"], merge_tail=True),
     "dharmakIrti-vAdanyAya": LINE5,
     "buddhist-yoga-manual": dict(remove=[r"^YL \d+[RV]\d+(?: - \d+ Akṣaras -)?\s*"], **MSLINE),
     "fragments-of-prajJApAramitA-texts": MSLINE,
@@ -191,8 +212,8 @@ PROFILES = {
     "prAtimokSasUtra-of-the-mahAsAMghikas": dict(sub=[(r"PrMoSū\(Mā\)_", "")]),
     "prAtimokSasUtra-of-the-lokottaravAdimahAsaGghika": dict(sub=[(r"PrMoSū\(Mā-L\)_?", "")]),
     "prAtimokSasUtra-of-the-sarvAstivAdins": dict(sub=[(r"PrMoSū_(?=[^\W\d_])", "")]),
-    "mahAvastu-avAdana": dict(sub=[(r"\[_?Mvu?_([^\]]*?)_*\]_*", r"[\1]")]),
-    "pravAraNAvastu-end": {},
+    # the codes are the pages of Senart's three volumes
+    "mahAvastu-avAdana": dict(remove=[r"\[_?Mvu?_[\d.]*_?\]_*", r"_{2,}"], page_join=r"\[_?Mvu?_"),
     # other texts
     "AnandabhaTTa-vallAlacarita": dict(remove=[r"\[\[\d+\]\]"]),
     "ApastambadharmasUtra": dict(sub=[(r"^Ap(\d+(?:\.\d+)*(?:-\d+)?)/\s*", r"\1 ")]),
@@ -208,14 +229,17 @@ PROFILES = {
     "amarasiMha-nAmaliGgAnuzAsana": dict(section=[r"^\((?P<num>\d+\.\d+)\.\d+\)\s*"], mode="lines"),
     "paJcaviMzabrAhmaNa": dict(sub=[(r"\(PB (?=\d)", "(")]),
     "bhagavadgItA-4comm": dict(sub=[(r"^BhG (?=\d)", "")]),
-    "zArdUlakarNAvadAna": dict(tail=[r"^(?P<num>(?:u|p\.)\d+(?:\.\d+)?)(?P<pada>ab|cd|ef)/\.\s*"], remove=[r"\(p\.\d+\)"]),
+    # "p.4.1ab/." numbers the passages of the first part, "u1.13ab/." those of the second
+    "zArdUlakarNAvadAna": dict(tail=[r"^(?:p\.|(?=u\d))(?P<num>u?\d+\.\d+)(?P<pada>[a-f]+)\.?/\.?\s*"],
+                               heads=[r"^(?:p\.|(?=u\d))(?P<num>u?\d+\.\d+)\.?/?\.\s*"], merge_tail=True,
+                               remove=[r"\(p\.\d+\)"], comments="rubric"),
     "mAlinIvijayottaratantra": dict(tail=[r"^(?P<num>\d+\.\d+)(?P<pada>ab|cd|ef):\s*"], mode="stanza"),
     "pANini-aSTAdhyAyI-alt": dict(mode="lines"),
     "bhaTTanArAyaNa-veNIsaMhAra": dict(echo=r"^VERSE_(?P<num>\d+(?:\.\d+)*)$"),
     "sAmavedasaMhitA": dict(tail=[r"^(?P<num>\d \d \d \d\d \d\d)(?P<pada>[a-z]) "], mode="stanza"),
     "chandoviciti": dict(mode="lines", sub=[(r"ChV_(?=[IVX])", "")]),
     "kAlidAsa-raghuvaMza-kashm1-6": dict(sub=[(r"Ragh\(K\)_(?=\d)", "")]),
-    "viSNudharma": dict(line_end=[r"__Vdha[_ ]?(?P<num>[\w.*,\-]*[\w*])"]),
+    "viSNudharma": dict(line_end=[r"__Vdha[_ ]?(?P<num>[\w.*,\-]*[\w*])"], mode="stanza"),
     "pataJjali-vyAkaraNamahAbhASya": dict(remove=[r"K[AĀ]_[IVX]+,[\d.\-]+ Ro_[IVX]+,[\d\-]+\s*(?:\{\d+/\d+\})?",
                                                   r"\{\d+/\d+\}"],
                                           section=[r"^\((?P<num>(?:P|Pas|Śs)_[\d.,\-]+)\)\s*"]),
@@ -232,7 +256,6 @@ MORE = {
     "vAtsyAyana-kAmasUtra-ednirnaya": dict(page=[r"p\.\s?\d+"]),
     "bower-manuscript": dict(remove=[r"Fol\.\s*\d+[rv]?\s*:\s*"]),
     "fragments-of-prajJApAramitA-texts": dict(remove=[r"\s+fol\.\s*\d+[ab]?(?=\))"]),
-    "vajracchedikA-prajJApAramitA-gilgit": dict(remove=[r"^Folio \d+[ab]$"]),
     "vajracchedikA-prajJApAramitA-frag": dict(remove=[r"[;,]?\s*folio [\drv\-]+"]),
     "chandoviciti": dict(remove=[r"\bfol\.\s*\d+[rv]\d*"]),
     "vasudhArAdhAraNI-gilgit": dict(remove=[r"\[?GBM \d+\s*\(fol\.\s*\(?\d+\)?[rv]\)\s*\d*\]?"]),
@@ -256,6 +279,179 @@ MORE = {
     **{name: dict(remove=[r"MSV II \d+\)\s*\(\d+[rv]\d* = GBM [\d.]+\)?"]) for name in ("kozAmbakavastu", "pArivAsikavastu")},
 }
 
+
+
+def removes(*patterns):
+    return dict(remove=list(patterns))
+
+
+def characters(*pairs):
+    return dict(chars=list(pairs))
+
+
+# Further page, folio and siglum references.
+REFERENCES = {
+    "ratnamAlAvadAna": pg(r"Rm \d+"),
+    "guNakAraNDavyUhasUtra": pg(r"Gkv \d+"),
+    "bodhisattvabhUmi": pg(r"Dutt \d+"),
+    "mahAvadAnasUtra": pg(r"MAV \d+"),
+    "nAgArjuna-vigrahavyAvartanI": pg(r"Vv \d+"),
+    "stUpalakSaNakArikAvivecana": removes(r"Slkv p\. ?\d+"),
+    "grahamAtRkAdhAraNI": pg(r"Gmdh \d+"),
+    "anityatAsUtra": pg(r"As \d+"),
+    "sukhAvatIvyUhasaMkSiptamAtRkA": removes(r"\(?#(?:[^\W\d_]+, )?Vaidya \d+#\)"),
+    "nairAtmyaparipRcchAmahAyAnasUtra": removes(r"\(?#(?:[^\W\d_]+, )?Vaidya \d+#\)"),
+    "suvarNavarNAvadAna": removes(r"Sva Roy \d+(?:,\d+)?(?:\s*-\s*\d+(?:,\d+)?)?"),
+    "dharmaskandha": removes(r"DhskM \d+[rv]\d+\.?"),
+    "tarkarahasya": removes(r"\[P ?\d?[AB](?:[/ ]\d+)*\]"),
+    "aSTAdazasAhasrikA-prajJApAramitA55-82": dict(drop=[r"\[f\.\s*[\dlO]+\s*[abAB]?\??\]\s*"]),
+    "zatasAhasrikA-prajJApAramitA-2": removes(r"\[K\.[^\]]*\]"),
+    "haribhaTTa-jAtakamAlA1-8--11-12--19-20--22--24--26--32--35": removes(r"\(\d{1,3}[ab]\)"),
+    "gopadatta-jAtakamAlA": removes(r"\(\d{1,3}[ab]\)"),
+    "vasudhArAdhAraNI-gilgit": removes(r"\[?GBM \d+\s*\(fol\.\s*(?:\(\d+\)[rv]\)|\d+[rv]\)|\d+\)[rv])\s*\d*\]?"),
+    "poSadhavastu": removes(r"\(\s*\d+[rv]\d* = G(?:BM|MB) [\d.]+\)?"),
+    "pravAraNAvastu": removes(r"\(\s*\d+[rv]\d* = G(?:BM|MB) [\d.]+\)?"),
+    "pANDulohitakavastu": removes(r"Pāṇḍ-v (?=\d+\.)"),
+    "zrAvakabhUmi": removes(r"\s*\bMsG\.[^\n]*?\bCh\.\s?\d{3}[a-d]\d*"),
+    # "% p.25" and "% variant] p.25": pages of the printed edition, and variant readings as "%" comments
+    "gautama-nyAyasUtra-comm": dict(
+        drop=[r"(?:ü@)?p\.[ \t]?\d+(?:\(\d+\))?(?: \(corr\.; \d+, ed\.\))?"], comments="inline"),
+    # the text's own siglum before its section numbers
+    "vimalakIrtinirdeza": removes(r"Vkn (?=\d)"),
+    "nidAnasaMyukta": removes(r"NidSa (?=\d)"),
+    "ekottarAgamafragments": removes(r"EĀ\.Trip (?=\d)"),
+    "prAtimokSasUtra-of-the-mUlasarvAstivAdins": removes(r"\s*\(PrMoSū_Mū-Banerjee(?: \d+)?\)"),
+    "prAtimokSasUtrafragments": removes(r"\(PrMoSū(?:_Mū)?-LCh\)"),
+    "varSAvastu": removes(r"Var-v section: (?=\d)"),
+    "dazabalasUtra-1-4": removes(r"DbSū(?=\()"),
+    "upasaMpadAjJapti": removes(r"Uj (?=[IVX]+\b)"),
+    "nagaropamasUtra": removes(r"NagSū (?=[IVX]+\.)"),
+    "kaThinavastu": removes(r"Kaṭhina-v (?=\d)"),
+    "AyuHparyantasUtra": removes(r"Āps\.? (?=\d)"),
+    "rASTrapAlasUtra": removes(r"RāṣṭraP (?=\d)"),
+    "vajracchedikA-prajJApAramitA-frag": removes(r"Vaj (?=\d)"),
+    "adhsatpu": removes(r"AśP (?=\d)"),
+    "saMghATasUtra": removes(r"SaSū (?=\d)"),
+    "saMghATasUtra-alt": removes(r"SaSū(?:\(C\))? (?=\d)"),
+    "vAsiSThadharmasUtra": removes(r"^Va\.(?=\d)"),
+    "kauTilya-arthazAstra": dict(tail=[r"^(?P<num>\d+\.\d+\.\d+)(?P<pada>ab|cd|ef)/\.?\s*"],
+                                 heads=[r"^(?P<num>\d+\.\d+\.\d+[a-z]*)/\.?\s*"], merge_tail=True,
+                                 remove=[r"KAZ(?=[\d/])"]),
+    "timirodghATana": dict(tail=[r"^Tim?Udgh(?P<num>\d+\.\d+)(?P<pada>ab|cd|ef):\s*"], merge_tail=True),
+    "varAhamihira-bRhatsaMhitA": dict(tail=[r"^(?P<num>\d+\.\d+)(?P<pada>ab|cd|ef|[a-f])(?:/\.?\s*|\s+|(?=\[))"],
+                                      merge_tail=True),
+    "sUryasiddhAnta": dict(tail=[r"^(?P<num>\d+\.\d+)(?P<pada>[a-f]):\s*"], merge_tail=True),
+    "vAtsyAyana-kAmasUtra-ednirnaya": dict(tail=[r"^(?P<num>\d+\.\d+\.\d+)(?P<pada>[a-z])/\.?\s*"],
+                                           heads=[r"^(?P<num>\d+\.\d+\.\d+)/\.?\s*"], merge_tail=True),
+}
+
+# Wrapped lines of prose that the source tags as verse lines.
+WRAPPED = [
+    "abhisamAcArikadharma", "smaller-sukhAvatIvyUha", "jiva-gosvami-satsamdarbha",
+    "bhAskara-bhagavadAzayAnusaraNabhAsya", "kuDaka-samanvayadiz", "rAdhAkRSNadAsagosvAmin-sAdhanadIpikA",
+    "AryabhaTa-AryabhaTIya-comm", "agnipurANa", "brahmasaMhitA-5-comm",
+]
+
+# What GRETIL's Suvarṇaprabhāsa has in chapters 20 and 21 where a j is missing, and the reading restored.
+SUVARNA_J = [
+    ('kṛtāñ alibhūtāni', 'kṛtāñjalibhūtāni'),
+    ('inatyaktakāya', 'jinatyaktakāya'),
+    ('suvicitravyañ anavicitritāṅga', 'suvicitravyañjanavicitritāṅga'),
+    ('suvirā itaṃ', 'suvirājitaṃ'),
+    ('gar itameghaghoṣam', 'garjitameghaghoṣam'),
+    ('mayūrakalaviṅkarutasvarā itam', 'mayūrakalaviṅkarutasvarājitam'),
+    ('suvimalate asuprabhaṃ', 'suvimalatejasuprabhaṃ'),
+    ('śatalakṣaṇasamalaṃkṛtaṃ inam', 'śatalakṣaṇasamalaṃkṛtaṃ jinam'),
+    ('suvimalasunirmalasāgaraṃ inaṃ', 'suvimalasunirmalasāgaraṃ jinaṃ'),
+    ('sumerusarvasugaṇācitaṃ inam', 'sumerusarvasugaṇācitaṃ jinam'),
+    ('paramārthasya sudeśakaṃ inaṃ', 'paramārthasya sudeśakaṃ jinaṃ'),
+    ('dakṣiṃṇa ānu', 'dakṣiṃṇa jānu'),
+    ('bhagavāṃstenāñ aliṃ', 'bhagavāṃstenāñjaliṃ'),
+    ('anekaraśmi valanākulaprabhaṃ', 'anekaraśmijvalanākulaprabhaṃ'),
+    ('va ramivendraparvatān', 'vajramivendraparvatān'),
+    ('ātaptarūpa anakāntarūpa', 'ātaptarūpa janakāntarūpa'),
+    ('vira o virā ase', 'virajo virājase'),
+    ('vicitrapūrṇairanuvyañ anārcitaṃ', 'vicitrapūrṇairanuvyañjanārcitaṃ'),
+    ('virā ase', 'virājase'),
+    ('yatho valaṃ', 'yathojjvalaṃ'),
+    ('virā ate', 'virājate'),
+    ('sadrā ahaṃsairiva', 'sadrājahaṃsairiva'),
+    ('suvarṇaprabhāsottamasūtrendrarā e', 'suvarṇaprabhāsottamasūtrendrarāje'),
+    ('śrīsuvarṇaprabhāsottamasūtrendrarā e', 'śrīsuvarṇaprabhāsottamasūtrendrarāje'),
+    ('buddhamanakṣate asaṃ', 'buddhamanakṣatejasaṃ'),
+    ('vira ā samādhiḥ', 'virajā samādhiḥ'),
+    ('inabuddhagocare', 'jinabuddhagocare'),
+    ('na ātu vidyate', 'na jātu vidyate'),
+    ('ca ina smarāmi', 'ca jina smarāmi'),
+    ('inasya', 'jinasya'),
+    ('dharaṇīṣu ānu', 'dharaṇīṣu jānu'),
+    ('pra valito', 'prajvalito'),
+    ('trātā agadeva', 'trātā jagadeva'),
+]
+
+# An old encoding's characters that were not converted, each read from its context.
+DASHES = [(r"(?<=\d)Ō(?=\d)", "–"), ("Ō", "—")]
+APOSTROPHE = ("æ", "'")
+LONG_U = (r"(?<=[^\W\d_])”(?=[^\W\d_])", "ū")
+CHARACTERS = {
+    "zAntarakSita-tattvasaMgraha": characters((r"”(?= ?[^\W\d_])", "√")),
+    "candrakIrti-prasannapada": characters(("Ōṣ", "ī")),
+    "kauTilya-arthazAstra": characters((r"KAZ[OUYu](?=\d)", "KAZ0")),
+    **{name: characters(*DASHES) for name in (
+        "bower-manuscript", "bhikSukarmavAkya", "mahAvastu-avAdana", "gopadatta-jAtakamAlA", "carmavastu",
+        "vasudhArAdhAraNI-gilgit", "vimalakIrtinirdeza", "kozAmbakavastu", "larger-prajJApAramitA", "pravAraNAvastu",
+        "pANDulohitakavastu", "prAtimokSasUtra-of-the-lokottaravAdimahAsaGghika", "poSadhavastu", "pravrajyAvastu")},
+    **{name: characters(("ġy", "jñ"), ("(?<=u)ġ(?=kh)", "ḥ"), ("(?<=a)ġ(?=r)", "g")) for name in (
+        "kamalazIla-madhyamakAloka", "pramANavArttika")},
+    "guNakAraNDavyUhasUtra": characters(("ġy", "jñ"), ("(?<=u)ġ(?=kh)", "ḥ"), ("[\uf148\uf157]", "")),
+    "dazabhUmikasUtra": characters(("[\uf148\uf157]", "")),
+    "vimalakIrtinirdezasUtra": characters(("[\uf148\uf157]", "")),
+    "buddhaghoSa-siddhArthacaritrakAvya": characters(("æ", "“"), ("Æ", "”")),
+    "jiva-gosvami-satsamdarbha": characters(("yācæā", "yācñā"), APOSTROPHE, LONG_U),
+    "bhagavadgItA-4comm": characters(APOSTROPHE, LONG_U),
+    **{name: characters(LONG_U) for name in (
+        "rAdhAkRSNadAsagosvAmin-sAdhanadIpikA", "rUpagosvAmin-laghubhAgavatAmRta")},
+    **{name: characters(APOSTROPHE) for name in (
+        "jIvagosvAmin-gopAlacampUp1-33u1-3u5-6u29", "rUpagosvAmin-ujjvalanIlamaNi",
+        "gopAlabhaTTa-haribhaktivilAsa-1-11", "raghunAthadAsagosvAmin-muktAcarita", "siMhabhUpAla-rasArNavasudhAkara",
+        "viSNuzarman-paJcatantra", "nArAyaNa-hitopadeza")},
+    "vAgbhaTa-aSTAGgahRdayasUtra": characters(("ō\u0303", "l\u0310"), (r"”(?=ā)", "Ś")),
+    "govindabhagavatpAda-rasahRdayatantra-comm": characters((r"Ō(?=nderung)", "Ä")),
+    "ratnamAlAvadAna": characters((r"XXXIṃ(?= Kṣemāvadāna)", "XXXIII")),
+    # ō in Japanese names, written ḥ
+    "fragments-of-prajJApAramitA-texts": characters(
+        (r"Shūkyḥkai", "Shūkyōkai"), (r"Shḥgo", "Shōgo"), (r"Bukkyḥ", "Bukkyō"), (r"Tḥkai", "Tōkai"),
+        (r"Kiyḥ", "Kiyō"), (r"(?<=Shin'ichir)ḥ", "ō")),
+    # chapters 20 and 21 lack every j (checked against the DSBC text of the same chapters)
+    "suvarNaprabhAsasUtra": characters(*[(rf"(?<![^\W\d_]){re.escape(a)}", b) for a, b in SUVARNA_J]),
+}
+
+# Markup typed into the text.
+TEX = [
+    "amaru-amaruzataka", "abhinavagupta-mAlinIzlokavArttika", "bhAmaha-kAvyAlaMkAra", "bhallaTa-bhallaTazataka",
+    "cakrapANinAtha-bhAvopahArastotra", "kiraNatantra1-6", "mRgendrAgama", "padmagupta-navasAhasAGkacarita",
+    "parAtriMzikA-comm", "ruyyaka-sahRdayalIlA", "svacchandatantra", "timirodghATana",
+    "utpaladeva-IzvarapratyabhijJAkArikA-with-vRtti", "utpaladeva-zivastotrAvali", "varAhamihira-yogayAtrA-edpingree",
+]
+REMARKS = [  # "@ … @@"
+    "anityatAsUtra", "mArIcInAmadhAraNI", "mahAsaMnipAtaratnaketudhAraNIsUtra", "pAMzupradAna-avadAna",
+    "dramatic-fragments-buddhist", "chandoviciti",
+]
+CONVERTER_MESSAGE = r"IN REE NICHT ZULÄSSIGE ZEICHEN:(?:\s*(?:-\s*)?\S+ #\d+)*"
+MARKUP = {
+    **{name: dict(comments="inline") for name in ("mRgendrAgama", "parAtriMzikA-comm", "timirodghATana")},
+    "ajitasenavyAkaraNa": dict(chars=[(r"[$&%][ \t]*", "\ue304")]),  # pāda markers
+    "mAdhva-mahAbhAratatAtparyanirNaya": dict(mode="stanza"),
+    **{name: dict(drop=[CONVERTER_MESSAGE]) for name in (
+        "chAndogyopaniSad-comm", "kUrmapurANa", "vAmanapurANa1-69")},
+    "azvaghoSa-buddhacarita": dict(bhela=True),
+    # GRETIL's own headers read "autoentary": "-comm" was lost from "auto-commentary" (see their catalogue titles).
+    "vimalamitra-abhidharmadIpa-comm": dict(title="Abhidharmadīpa with auto(?)-commentary Vibhāṣāprabhāvṛtti"),
+    "jagannAtha-prANAbharaNa-comm": dict(title="Prāṇābharaṇa with auto-commentary"),
+    "annaMbhaTTa-tarkasaMgraha-comm": dict(
+        title="Tarkasaṃgraha with auto-commentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā"),
+}
+
 # Page and folio references recognised in every text.
 GENERIC_REMOVE = [
     r"\[(?:Page|page|PAGE|p\.|pp\.|f\.|fol\.|Fol\.|folio)\s*[\dIVXivx]+[abrv]?\d?(?:\s*[.,\-]\s*\d+[abrv]?)?\.?\]",
@@ -271,8 +467,14 @@ GENERIC_REMOVE = [
 def profile_for(file_id: str) -> Profile:
     key = file_id[3:] if file_id.startswith("sa_") else file_id
     spec = dict(PROFILES.get(key, {}))
-    for name, values in MORE.get(key, {}).items():
-        spec[name] = spec.get(name, []) + values
+    for table in (MORE, REFERENCES, CHARACTERS, MARKUP):
+        for name, values in table.get(key, {}).items():
+            spec[name] = spec.get(name, []) + values if isinstance(values, list) else values
+    for name, wanted in (("wrapped", WRAPPED), ("tex", TEX), ("at_notes", REMARKS)):
+        if key in wanted:
+            spec[name] = True
+    spec["drop"] = spec.get("drop", []) + [r"%{4,}"]  # separator lines
+    spec["page"] = spec.get("page", []) + [r"(?:[^\W\d_]+, )?Vaidya,? \d+"]
     prof = Profile(key, **spec)
     prof.own = OWN.get(key, "").split()
     for sig in PAGED.get(key, "").split():

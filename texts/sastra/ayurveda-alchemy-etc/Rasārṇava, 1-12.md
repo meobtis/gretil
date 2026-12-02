@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_rasArNava1-12
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rasArNava1-12.xml
-source_edition: 'Praphulla Chandra Ray Calcutta : Asiatic Society 1908-1910 (Bibliotheca Indica, 175)'
+source_edition: 'Praphulla Chandra Ray Calcutta: Asiatic Society 1908-1910 (Bibliotheca Indica, 175)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

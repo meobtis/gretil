@@ -199,8 +199,4 @@ yad avāptaṃ mayā puṇyaṃ tenāstu tvatsamaṃ jagat || 59 ||
 
 || ity acintyastavaḥ samāptaḥ ||
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 Copyright (C) 2003 by Chr. Lindtner - Denmark
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

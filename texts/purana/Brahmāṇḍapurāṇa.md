@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_brahmANDapurANa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmANDapurANa.xml
-source_edition: 'Bombay : Venkatesvara Steam Press (or a reprint thereof)'
+source_edition: 'Bombay: Venkatesvara Steam Press (or a reprint thereof)'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -3928,7 +3928,9 @@ mahā bhūtapramāṇaṃ ca lokālokaṃ tathaiva ca /
 paryāyaṃ parimāṇaṃ ca gatiṃ candrārkayostathā /  
 etatprabūhi naḥ sarvaṃ vistareṇa yathārthataḥ // 1,15.3 //
 
-sūta uvāca hanta vo 'haṃ pravakṣyāmi pṛthivyāyāmavistaram // 1,15.4 //
+sūta uvāca
+
+hanta vo 'haṃ pravakṣyāmi pṛthivyāyāmavistaram // 1,15.4 //
 
 saṃkhyāṃ caiva samudrāṇāṃ dvīpānāṃ caiva vistaram /  
 dvīpabhedasahasrāṇi saptasvantargatāni ca // 1,15.5 //
@@ -6341,7 +6343,8 @@ pramlocā iti vikhyātānumloceti ca te ubhe // 1,23.10 //
 yātudhānastadā sarpo vyāghraścava tu tāvubhau /  
 nabhonabhasyayoreṣa gāṇo vasati bhāskare // 1,23.11 //
 
-śaradyanyāḥ punaḥ śubhrā vasaṃti munidevatāḥ parjanyaścaiva pūṣā ca bhāradvājaḥ sagautamaḥ // 1,23.12 //
+śaradyanyāḥ punaḥ śubhrā vasaṃti munidevatāḥ  
+parjanyaścaiva pūṣā ca bhāradvājaḥ sagautamaḥ // 1,23.12 //
 
 parāvasuśca gandharvastathaiva suruciśca yaḥ /  
 viśvācī ca ghṛtācī ca ubhe te śubhalakṣaṇe // 1,23.13 //
@@ -13841,7 +13844,9 @@ cakravarttī mahāprājñe vālī ca kathitastvayā /
 mārta ḍasya tu no brūhi kathaṃ mārttaṇḍatā smṛtā /  
 niruktamasya tu vibho yāthātathyena suvrata // 2,7.275 //
 
-sūta uvāca sṛtyamāneṣu bhūteṣu prajāpatiratha svayam // 2,7.276 //
+sūta uvāca
+
+sṛtyamāneṣu bhūteṣu prajāpatiratha svayam // 2,7.276 //
 
 trailokyādyatparaṃ tejastadāhṛtyāditertdṛdi /  
 praveśāyāmāsa tadā yogena mahatā vṛtāḥ // 2,7.277 //
@@ -14999,7 +15004,8 @@ bhāvayansarvalokānvai sthita eṣa gaṇaḥ sadā // 2,9.75 //
 ata ūrdhvaṃ pravakṣyāmi sarvānapi gaṇānpunaḥ /  
 saṃtatiṃ saṃsthitiṃ caiva bhāvanāṃ ca yathākramam // 2,9.76 //
 
-eti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde pitṛkalpo nāma navamo 'dhyāyaḥ // 9//
+eti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāde pitṛkalpo nāma navamo 'dhyāyaḥ // 9//
 
 bṛhaspatiruvāca  
 saptaite jayatāṃ śreṣṭhāḥ svarge pitṛgaṇāḥ smṛtāḥ /  
@@ -15711,7 +15717,8 @@ anyāṃścaivaṃvidhānsarvānnayajñīyāṃśca varjayet /
 svadheti caiva mantrāṇāṃ pitṝṇāṃ vacanaṃ yathā /  
 svāheti caiva devānāṃ yajñakarmaṇyudāhṛtam // 2,11.116 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīye upoddhātapāde śrāddhakalpe samidvarṇana nāmaikādaśo 'dhyāyaḥ // 11//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīye  
+upoddhātapāde śrāddhakalpe samidvarṇana nāmaikādaśo 'dhyāyaḥ // 11//
 
 sūta uvāca  
 devāścapitaraścaiva anyonyaṃ niyatāḥ smṛtāḥ /  
@@ -15851,7 +15858,8 @@ annaśeṣamanujñāpya satkṛtya dvijasattamān // 2,12.45 //
 
 prāñjaliḥ prayataścaiva anugamya visarjayet // 2,12.46 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīye upoddhātapāde śrāddhakalpe dvādaśo 'dhyāyaḥ // 12//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīye  
+upoddhātapāde śrāddhakalpe dvādaśo 'dhyāyaḥ // 12//
 
 bṛhaspatiruvāca  
 sakṛdabhyarcitāḥ prītā bhavanti pitaro 'vyayāḥ /  
@@ -17030,7 +17038,8 @@ trailokyasyā dhipatyaṃ hi dānenaiva dhruvaṃ sthitam /
 arājā labhate rājyamadhanaścottamaṃ dhanam /  
 kṣīṇāyurlabhate cāyuḥ pitṛbhaktaḥ sadā naraḥ // 2,16.59 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde śrāddhakalpe dānapraśaṃsā nāma ṣoḍaśo 'dhyāyaḥ // 16//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde  
+śrāddhakalpe dānapraśaṃsā nāma ṣoḍaśo 'dhyāyaḥ // 16//
 
 bṛhaspatiruvāca  
 ata ūrddhvaṃ pravakṣyāmi śrāddhakarmaṇi pūjitam /  
@@ -17099,7 +17108,8 @@ maghāsu kurvañchrāddhāni sarvakāmānavāpnuyāt // 2,17.21 //
 pratyakṣamarcitāstena bhavanti pitarastadā /  
 pitṛdavā maghā yasmāttasmāttāsvakṣayaṃ smṛtam // 2,17.22 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde śrāddhakalpe tithiśrāddhavarṇanaṃ nāma saptadaśo 'dhyāyaḥ // 17//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde  
+śrāddhakalpe tithiśrāddhavarṇanaṃ nāma saptadaśo 'dhyāyaḥ // 17//
 
 bṛhaspatiruvāca  
 yamastu yāni śrāddhāni provāca śaśabindave /  
@@ -17147,7 +17157,8 @@ aśvānaśvayujā bhakto bharaṇyāṃ sādhusattamaḥ // 2,18.14 //
 imaṃ śrāddhavidhiṃ kurvañchaśabindurmahīmimām /  
 kṛtsnāṃ balena so 'kliṣṭho labhdhvā ca praśaśāsa ha // 2,18.15 //
 
-iti śrī brahāmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde śrāddhakalpe nakṣatraśrāddhaṃ nāma aṣṭādaśo 'dhyāyaḥ // 18//
+iti śrī brahāmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde  
+śrāddhakalpe nakṣatraśrāddhaṃ nāma aṣṭādaśo 'dhyāyaḥ // 18//
 
 śaṃyuruvāca  
 kiṃ sviddattaṃ pitṝṇāṃ tu tṛptidaṃ vadatāṃ vara /  
@@ -17380,7 +17391,8 @@ apatyabhāgī ca pareṇa tejasā divaukasāṃ sa vrajate salokatām // 2,19.73
 yena proktastvayaṃ kalpo namastasmai svayaṃbhuve /  
 mahāyogeśvarebhyaśca sadā ca praṇato 'smyaham // 2,19.74 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde śrāddhakalpe brahmaṇaparīkṣā nāma ekonaviṃśo 'dhyāyaḥ // 19//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde  
+śrāddhakalpe brahmaṇaparīkṣā nāma ekonaviṃśo 'dhyāyaḥ // 19//
 
 bṛhaspatiruvāca  
 ityete pitaro devā devānāmapi devatāḥ /  
@@ -17457,7 +17469,8 @@ sūta uvāca
 evaṃ bṛhaspatiḥ pūrvaṃ pṛṣṭaḥ putreṇa dhīmatā /  
 provāca pitṛsargaṃ tu yaścaiva samudāhṛta // 2,20.23 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde śrāddhakalpo nāma viṃśatitamo 'dhyāyaḥ // 20//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde  
+śrāddhakalpo nāma viṃśatitamo 'dhyāyaḥ // 20//
 
 samāptaścāyaṃ śrāddhakalpaḥ /
 
@@ -18761,7 +18774,8 @@ kiṃ kṛtaṃ putra ko vāyaṃ kutra vā tvamupasthitaḥ // 2,25.90 //
 kathaṃ saha sakāśe tvamāsthito vātra vāgataḥ /  
 tvayetadakhilaṃ vatsa kathyatāṃ tathyamāvayoḥ // 2,25.91 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāder'junopākhyāne bhārgavacarite pañcaviṃśatitamo 'dhyāyaḥ // 25//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāder'junopākhyāne bhārgavacarite pañcaviṃśatitamo 'dhyāyaḥ // 25//
 
 vaśiṣṭha uvāca  
 iti pṛṣṭastadā tābhyāṃ rāmo rājankṛtāñjaliḥ /  
@@ -18952,7 +18966,8 @@ sa bhakṣyabhojyādibhi rannapānairupetabhāṇḍopagataikadeśaiḥ // 2,26.
 gṛhairamartyocitasarvasaṃpatsamanvitairnetramano 'bhirāmaiḥ /  
 tasyāśramaṃ sannagaropamānaṃ babhau vadhūbhiścamanoharābhiḥ // 2,26.62 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāder'junopākhyāne ṣaḍviṃśatitamo 'dhyāyaḥ // 26//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāder'junopākhyāne ṣaḍviṃśatitamo 'dhyāyaḥ // 26//
 
 vasiṣṭha uvāca  
 tasminpure santulitāmaredrapurīprabhāve munivaryadhenuḥ /  
@@ -19091,7 +19106,8 @@ anyonyamūcuriti gehadhanādibhirvā kiṃ sādhyate vayamihaiva vasāma sarve /
 rājāpi śārvaravidhānamatho vidhāya nirvartya vāsabhavane śayanīyamagryam /  
 adhyāsya ratnanikarairati śaibhi bhadraṃ nidrāmasevata naredra ciraṃ pratītaḥ // 2,27.45 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāder'junopākhyāne saptaviṃśatitamo 'dhyāyaḥ // 27//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāder'junopākhyāne saptaviṃśatitamo 'dhyāyaḥ // 27//
 
 vasiṣṭha uvāca  
 svapantametya rājānaṃ sūtamāgadhavandinaḥ /  
@@ -19332,7 +19348,8 @@ vasiṣṭha uvāca
 ityevamuktaḥ saṃkruddhaḥ sa mantrī pāpacetanaḥ /  
 prasahya netumārebhe munestasya payasvinīm // 2,28.75 //
 
-iti śrībrahmāṇḍe mahāpurāṇe voyuprokte madhyabhāge tṛtīya upoddhātapāde 'ṣṭāviṃśatitamo 'dhyāyaḥ // 28//
+iti śrībrahmāṇḍe mahāpurāṇe voyuprokte madhyabhāge tṛtīya  
+upoddhātapāde 'ṣṭāviṃśatitamo 'dhyāyaḥ // 28//
 
 vasiṣṭha uvāca  
 jamadagnistato bhūyastamuvāca ruṣānvitaḥ /  
@@ -19407,7 +19424,8 @@ sa pāpastarasā rājñaḥ sannidhiṃ samupāgamat // 2,29.23 //
 gatvā samīpaṃ nṛpateḥ praṇamyāsmai praśaṃsakṛt /  
 tadvrattāntamaśeṣeṇa vyācacakṣe sasādhvasaḥ // 2,29.24 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya upoddhātapāder'junopākhyāne ekonatriṃśattamo 'dhyāyaḥ // 29//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya  
+upoddhātapāder'junopākhyāne ekonatriṃśattamo 'dhyāyaḥ // 29//
 
 vāsiṣṭha uvāca  
 śrusvaitatsakalaṃ rājā jamadagnivadhādikam /  
@@ -19596,7 +19614,9 @@ samuttasthāvathārcīkaḥ sākṣādgrarurivāparaḥ // 2,30.60 //
 dṛṣṭvā tatra sthitaṃ vandyaṃ bhṛguṃ svasya pitāmaham /  
 nanāma bhaktyā nṛpate kṛtāñjaliruvāca ha // 2,30.61 //
 
-jamadagniruvāca dhanyo 'haṃ kṛtakṛtyo 'haṃ saphalaṃ jīvitaṃ ca me // 2,30.62 //
+jamadagniruvāca
+
+dhanyo 'haṃ kṛtakṛtyo 'haṃ saphalaṃ jīvitaṃ ca me // 2,30.62 //
 
 yatpaśye caraṇau te 'dya surāsuranamaskṛtau /  
 bhagavankiṃ karomyadya śuśrūṣāṃ tava mānada // 2,30.63 //
@@ -19643,7 +19663,8 @@ sākṣādbhakto mahātmā ca tadvadhe pātakaṃ bhavet /
 evamuktvā mahārāja sa bhṛgurbrahmaṇaḥ sutaḥ /  
 yathāgataṃ yayau vidvānbhaviṣyatkālaparyayāt // 2,30.76 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyābhāge tṛtīya upoddhātapāde bhārgavacarite triṃśattamo 'dhyāyaḥ // 30//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyābhāge tṛtīya  
+upoddhātapāde bhārgavacarite triṃśattamo 'dhyāyaḥ // 30//
 
 sagara uvāca  
 brahmaputra mahābhāga vada bhārgavaceṣṭitam /  
@@ -19770,7 +19791,8 @@ yathākathaṃ ca vijñāpya śaṅkaraṃ labhadurlabham // 2,31.38 //
 prasannaḥ sa guṇaistubhyaṃ kṛpālurdīnavatsalaḥ /  
 divyapāśupataṃ cāpi dāsyatyeva na saṃśayaḥ // 2,31.39 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde bhārgavacarite ekatriṃśattamo 'dhyāyaḥ // 31//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāde bhārgavacarite ekatriṃśattamo 'dhyāyaḥ // 31//
 
 vasiṣṭha uvāca  
 brahmaṇo vacanaṃ śrutvā sa praṇamya jagadgurum /  
@@ -20215,7 +20237,9 @@ mṛgyuvāca
 sādhukānta mahābhāga vacaste 'laukikaṃ priya /  
 rhadṛg jñānaṃ tava kathaṃ saṃjātaṃ tadvadādhunā // 2,34.43 //
 
-mṛga uvāca śṛṇu priye mahābhāge jñānaṃ puṇyena jāyate // 2,34.44 //
+mṛga uvāca
+
+śṛṇu priye mahābhāge jñānaṃ puṇyena jāyate // 2,34.44 //
 
 tatpuṇyamadya saṃjātaṃ bhārgavasyāsya darśanāt /  
 puṇyātmā bhārgavaścāyaṃ kṛṣṇābhakto jitendriyaḥ // 2,34.45 //
@@ -20251,7 +20275,8 @@ vasiṣṭha uvāca
 evamuktvā mṛgo rājanvirarāma mṛgīṃ tataḥ /  
 ātmano mṛgabhāvasya kāraṇaṃ jñātavāṃśca ha // 2,34.55 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde bhārgavacarite catustriṃśattamo 'dhyāyaḥ // 34//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāde bhārgavacarite catustriṃśattamo 'dhyāyaḥ // 34//
 
 sagara uvāca  
 mune paramatattvajñadhyānajñānārthakovida /  
@@ -20436,7 +20461,8 @@ mṛgaṃ cāpi samāyātaṃ mṛgyā saha nijāśrame /
 śrotuṃ kṛṣṇāmṛtaṃ stotraṃ sarvaṃ tatkāraṇa muniḥ /  
 vicāryāśvāsayāmāsa bhārgavaḥ svavacomṛtaiḥ // 2,35.59 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya upoddhātapāde bhārgavaca rite pañcatriṃśattamo 'dhyāyaḥ // 35//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya  
+upoddhātapāde bhārgavaca rite pañcatriṃśattamo 'dhyāyaḥ // 35//
 
 vasiṣṭha uvāca  
 avagatya sa vai sarvaṃ kāraṇaṃ prītamānasaḥ /  
@@ -20632,7 +20658,8 @@ divyadehadharau bhūtvā saṃkhacakrādicihnitau /
 gatau ca vaiṣṇavaṃ lokaṃ sarva devana maskṛtam /  
 paśyatāṃ sarvabhūtānāṃ bhārgavāgastyayostathā // 2,36.61 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde bhārgavacarite ṣaṭtriṃśattamo 'dhyāyaḥ // 36//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāde bhārgavacarite ṣaṭtriṃśattamo 'dhyāyaḥ // 36//
 
 vasiṣṭha uvāca  
 dṛṣṭvā paraśurāmastu tadāścaryaṃ mahādbhutam /  
@@ -20742,7 +20769,8 @@ vasiṣṭha uvāca
 kṛṣṇa evaṃ samadiśya jāmadagnyaṃ taponidhim /  
 paśyatoṃ'tardadhe tatra rāmasya mumahātmanaḥ // 2,37.33 //
 
-iti śrībrahāmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde bhargavacarite saptatriṃśattamo 'dhyāyaḥ // 37//
+iti śrībrahāmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāde bhargavacarite saptatriṃśattamo 'dhyāyaḥ // 37//
 
 vasiṣṭha uvāca  
 antarddhānaṃ gate kṛṣṇe rāmastu sumahāyaśāḥ /  
@@ -20898,7 +20926,8 @@ tasminnipatite rājñi candravaṃśasamudbhave // 2,38.50 //
 
 maṅgale nṛpatiśreṣṭhe rāmo harṣamupāgataḥ // 2,38.51 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyama bhāge tṛtīya upoddhātapāde bhārgavacarite aṣṭātriṃśattamo 'dhyāyaḥ // 38//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyama bhāge tṛtīya  
+upoddhātapāde bhārgavacarite aṣṭātriṃśattamo 'dhyāyaḥ // 38//
 
 vasiṣṭha uvāca  
 matsyarāje nipatite rājā yuddhaviśāradaḥ /  
@@ -21065,7 +21094,8 @@ tatastu rāmeṇa kṛtapraṇāmā sā bhadrakālo jagadādikartrī // 2,39.52 
 
 antarhitābhūdatha jāmadagnyastasthau raṇebhūpavadhābhikāṅkṣī // 2,39.53 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde bhārgavacarite ekonacatvāriṃśattamo 'dhyāyaḥ // 39//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāde bhārgavacarite ekonacatvāriṃśattamo 'dhyāyaḥ // 39//
 
 vasiṣṭha uvāca  
 sucandre patite rājan rājendrāṇāṃ śiromaṇau /  
@@ -21267,7 +21297,8 @@ sadyaḥ saṃhṛtavāṃstattu kārttavīryaṃ mahābalam /
 sa rājā dattabhaktastu viṣṇoścakraṃ sudarśanam /  
 praviṣṭo bhasmasājjātaṃ śarīraṃ bāhunandana // 2,40.66 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya upoddhātapāde bhārgavacarite kārttavīryavadho nāma catvāriṃśattamo 'dhyāyaḥ // 40//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya  
+upoddhātapāde bhārgavacarite kārttavīryavadho nāma catvāriṃśattamo 'dhyāyaḥ // 40//
 
 vasiṣṭha uvāca  
 dṛṣṭvā piturvadhaṃ ghoraṃ tatputrāste śataṃ tvarā /  
@@ -21614,7 +21645,8 @@ atha śaṃbhurapi prītaḥ śrīdāmānam pasthitam // 2,42.55 //
 
 svotsaṃge sthāpayāmāsa premṇā matkṛtya mānadaḥ // 2,42.56 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya upoddhātapāde bhārgavacarite dvicatvāriṃśattamo 'dhyāyaḥ // 42//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyabhāge tṛtīya  
+upoddhātapāde bhārgavacarite dvicatvāriṃśattamo 'dhyāyaḥ // 42//
 
 vasiṣṭha uvāca  
 evaṃ susnigdhacitteṣu teṣu tiṣṭhatsu bhūpate /  
@@ -21723,7 +21755,8 @@ akṛtavraṇasaṃyukto niścakrāma gṛhāntarāt // 2,43.31 //
 niṣkramyamāṇo rāmastu nandīśvaramukhairgaṇaiḥ /  
 namaskṛto yayau rājansvagṛhaṃ parayā mudā // 2,43.32 //
 
-iti śrī brahmāṇḍe mahāpurāṇe vāyuprokte madhyamābhāge tṛtīya upoddhātapāde bhārgavacarite tricatvāriṃśattamo 'dhyāyaḥ // 43//
+iti śrī brahmāṇḍe mahāpurāṇe vāyuprokte madhyamābhāge tṛtīya  
+upoddhātapāde bhārgavacarite tricatvāriṃśattamo 'dhyāyaḥ // 43//
 
 vasiṣṭha uvāca  
 rājannevaṃ bhṛgurvidvānpaśyañjanapadānbahūn /  
@@ -21842,7 +21875,8 @@ kṛtvā'śramapadaṃ tasmiṃstapastepe suduścaram // 2,44.36 //
 vrataistapobhirniyamairdevatārādhanairapi /  
 ninye varṣāṇi kati cidrāmastasminmahāmanāḥ // 2,44.37 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya upoddhātapāde sagaropākhyāne bhārgavacarite catuścatvāriṃśattamo 'dhyāyaḥ // 44//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya upoddhātapāde  
+sagaropākhyāne bhārgavacarite catuścatvāriṃśattamo 'dhyāyaḥ // 44//
 
 vasiṣṭha uvāca  
 tataḥ kadācidvipine caturaṅgabalānvitaḥ /  
@@ -21896,7 +21930,8 @@ pitrormaraṇaduḥkhena pīḍyamānā divāniśam // 2,45.16 //
 tataḥ kāle gate rāmaḥ samānāṃ dvādaśāvadhau /  
 nivṛttastapasaḥ sakhyā sahāgādāśramaṃ pituḥ // 2,45.17 //
 
-iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge sagaropākhyāne bhārgavacarite pañcacatvāriṃśattamodhyāyaḥ // 45//
+iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge sagaropākhyāne  
+bhārgavacarite pañcacatvāriṃśattamodhyāyaḥ // 45//
 
 vasiṣṭha uvāca  
 sagacchanpathi śuśrāva munibhyasta ttvamāditaḥ /  
@@ -22290,7 +22325,9 @@ bhavatyabhīpsitaṃ kiñciddarllabhaṃ bhuvanatraye /
 saṃkṣepeṇa mayākhyātaṃ vrataṃ haihayabhūbhujaḥ /  
 jāmadagnyasya ca mune kimanyatkathayāmi te // 2,47.92 //
 
-jaiminiruvāca tataḥ sa sagaro rājā kṛtāñjalipuṭo munim // 2,47.93 //
+jaiminiruvāca
+
+tataḥ sa sagaro rājā kṛtāñjalipuṭo munim // 2,47.93 //
 
 uvāca bhagavannetatkartumicchāmyahaṃ vratam /  
 samyaktamupadeśena tatrānujñāṃ prayaccha me // 2,47.94 //
@@ -23524,7 +23561,9 @@ ataḥ paramanuṣṭheyamabravītkiṃ mayeti ca // 2,54.56 //
 
 iti śrībrahmāṇḍe mahāpurāṇe vāyuprokte madhyamabhāge tṛtīya upoddhātapāde kapilāśramasthāśvānayanaṃ nāma catuṣpañcāśattamo 'dhyāyaḥ // 54//
 
-Äḥ abhinandyāśiṣātyarthaṃ lālayanpraśaśaṃsa ha // 2,55.1 //
+Äḥ
+
+abhinandyāśiṣātyarthaṃ lālayanpraśaśaṃsa ha // 2,55.1 //
 
 atha ṛtviksadasyaiśca sahito rājasattamaḥ /  
 upākramata taṃ yajñe vidhivadvedapāragaiḥ // 2,55.2 //
@@ -23687,7 +23726,9 @@ tatraiva cāvasankṛcchrātprasthitānyatra vā tataḥ /
 kiyatā caiva kālena saṃpūrṇo 'bhūdapāṃnidhiḥ /  
 kena vāpi prakāreṇa brahmannetadvadasva me // 2,56.26 //
 
-jaiminiruvāca anūpeṣu pradeśeṣu nāśiteṣu durātmabhiḥ // 2,56.27 //
+jaiminiruvāca
+
+anūpeṣu pradeśeṣu nāśiteṣu durātmabhiḥ // 2,56.27 //
 
 janāstannilayāḥ sarve saṃprayātā itastataḥ /  
 tatraiva cāvasankṛcchrātkecitkṣetranivāsinaḥ // 2,56.28 //
@@ -25898,7 +25939,9 @@ viśvāmitrasya putrāṇāṃ śunaḥśepho 'grajaḥ smṛtaḥ // 2,66.74 //
 dṛṣadvatī sutaścāpi viśvāmitrāttathāṣṭakaḥ /  
 aṣṭakasya suto lauhiḥ prokto jahnugaṇo mayā // 2,66.75 //
 
-ṛṣaya ūcuḥ kiṃlakṣaṇena dharmeṇa tapaseha śrutena vā // 2,66.76 //
+ṛṣaya ūcuḥ
+
+kiṃlakṣaṇena dharmeṇa tapaseha śrutena vā // 2,66.76 //
 
 brāhmaṇyaṃ samanuprāptaṃ viśvāmitrādibhirnṛpaiḥ /  
 yenayenābhidhānena brāhmaṇyaṃ kṣatriyā gatāḥ // 2,66.77 //
@@ -26407,7 +26450,9 @@ piśitāśiṣu cānyeṣu mūḍha rājā bhaviṣyasi /
 gurudāraprasakteṣu tiryagyonigateṣu vā /  
 vāsaste pāpa mleccheṣu bhaviṣyati na saṃśayaḥ // 2,68.44 //
 
-sūta uvāca evaṃ tu turvasuṃśaptvā yayātiḥ sutamātmanaḥ // 2,68.45 //
+sūta uvāca
+
+evaṃ tu turvasuṃśaptvā yayātiḥ sutamātmanaḥ // 2,68.45 //
 
 śarmiṣṭhāyāḥ sutaṃ druhyumidaṃ vacanamabravīt /  
 druhyo tvaṃ pratipadyasva varṇarūpavināśinīm // 2,68.46 //
@@ -26421,7 +26466,9 @@ druhyuruvāca
 nāroheta rathaṃ nāśvaṃ jīrṇo bhuṅkte na ca striyam /  
 na sukhaṃ cāsya bhavati na jarāṃ tena kāmaye // 2,68.48 //
 
-yayātiruvāca yastvaṃ me hṛdayājjāto vayaḥ svaṃ na prayacchasi // 2,68.49 //
+yayātiruvāca
+
+yastvaṃ me hṛdayājjāto vayaḥ svaṃ na prayacchasi // 2,68.49 //
 
 tasmāddruhyo priyaḥ kāmo na te saṃpatsyate kvacit /  
 nauplavottarasaṃcārastava nityaṃ bhaviṣyati // 2,68.50 //
@@ -26520,7 +26567,9 @@ yadurjyeṣṭhastava suto jātastamanudaturvasuḥ // 2,68.78 //
 kathaṃ jyeṣṭhānatikramya kanīyānrājyamarhati /  
 sutaḥ saṃbodhayāmastvāṃ dharmaṃ samanupālaya // 2,68.79 //
 
-yayātiruvāca brāhmaṇapramukhā varṇāḥ sarve śṛṇvantu me vacaḥ // 2,68.80 //
+yayātiruvāca
+
+brāhmaṇapramukhā varṇāḥ sarve śṛṇvantu me vacaḥ // 2,68.80 //
 
 jyeṣṭhaṃ prati yathā rājyaṃ na deyaṃ me kathañcana /  
 mātāpitrorvacanakṛdvīraḥ putraḥ praśasyate // 2,68.81 //
@@ -26915,7 +26964,9 @@ mahatyantarbile vāṇīṃ śaśrāva pramaderitām /
 dhātryā kumāramādāya sutaṃ jāṃbavato dvijāḥ /  
 krīḍayantyātha maṇinā mārodīrityudīritam // 2,71.42 //
 
-dhātryuvāca prasenamavadhītsiṃhaḥ siṃho jāṃbavatā hataḥ // 2,71.43 //
+dhātryuvāca
+
+prasenamavadhītsiṃhaḥ siṃho jāṃbavatā hataḥ // 2,71.43 //
 
 sukumāraka māro dīstava hyeṃ syamantakaḥ /  
 vyaktīkṛtaśca śabdaḥ sa tūrṇaṃ cāpi yayau bilam // 2,71.44 //
@@ -27776,7 +27827,9 @@ etadāścaryamākhyātaṃ kathyatāṃ vai sukhāvaham /
 prakhyātabalavīryasya prādurbhāvanmahātmanaḥ /  
 karmaṇāścaryabhūtasya viṣṇoḥ sattvamihocyate // 2,72.61 //
 
-sūta uvāca ahaṃ vaḥ kīrttayiṣyāmi prādurbhāvaṃ mahātmanaḥ // 2,72.62 //
+sūta uvāca
+
+ahaṃ vaḥ kīrttayiṣyāmi prādurbhāvaṃ mahātmanaḥ // 2,72.62 //
 
 yathā babhūva bhagavānmānuṣeṣu mahātapāḥ /  
 bhṛgustrīvadhadoṣeṇa bhṛguśāpena mānuṣe // 2,72.63 //
@@ -27792,7 +27845,9 @@ bhṛgoḥ śāpanimittena devāsurakṛtena ca // 2,72.65 //
 kathaṃ devāsurakṛte tadvyāhāramavāptavān /  
 etadveditumicchāmo vṛttaṃ devāsuraṃ katham // 2,72.66 //
 
-sūta uvāca devāsuraṃ yathāvṛttaṃ bruvatastannibodhata // 2,72.67 //
+sūta uvāca
+
+devāsuraṃ yathāvṛttaṃ bruvatastannibodhata // 2,72.67 //
 
 hiraṇyakaśipurdaityastrailokyaṃ prākpraśāsati /  
 balinādhiṣṭhitaṃ rājyaṃ punarlokatraye kramāt // 2,72.68 //
@@ -28247,7 +28302,9 @@ vibhrāntaprekṣite sādhvi trivarṇāyatalocane /
 evamuktābravīddevī bhaja bhaktāṃ mahāvrata /  
 eṣa brahmansatāṃ dharmo na dharmaṃ lopayāmi te // 2,73.21 //
 
-sūta uvāca tato gatvā surāndṛṣṭvā devācāryeṇa dhīmatā // 2,73.22 //
+sūta uvāca
+
+tato gatvā surāndṛṣṭvā devācāryeṇa dhīmatā // 2,73.22 //
 
 vañcitānkāvyarūpeṇa vacasā punarabravīt /  
 kāvyaṃ māmanujānīdhvameṣa hyāṅgiraso muniḥ // 2,73.23 //
@@ -29763,7 +29820,9 @@ eko vaivasvataścaiva sāvarṇo manurucyate /
 raucyo bhautyaśca yau tau tu matau paulahabhārgavau /  
 bhautyasyaivādhipatye tu tūrṇaṃ kalpastu pūryate // 3,1.116 //
 
-sūta uvāca niḥśeṣeṣu tu sarveṣu tadā manvantareṣviha // 3,1.117 //
+sūta uvāca
+
+niḥśeṣeṣu tu sarveṣu tadā manvantareṣviha // 3,1.117 //
 
 ante 'nekayuge tasminkṣīṇe saṃhāra ucyate /  
 saptaite bhārgavā devā ante manvantare tadā // 3,1.118 //
@@ -30165,7 +30224,9 @@ taistathākāribhiryuktaiḥ śraddhāvadbhiradarpitaiḥ /
 varṇāśramāṇāndharmeṣu śrautasmārtteṣu saṃsthitaiḥ /  
 vinivṛttādhikārāste yāvanmanvantarakṣayaḥ // 3,2.5 //
 
-ṛṣaya ūcuḥ maharlloketi yatproktaṃ mātariśvaṃstvayā vibhoḥ // 3,2.6 //
+ṛṣaya ūcuḥ
+
+maharlloketi yatproktaṃ mātariśvaṃstvayā vibhoḥ // 3,2.6 //
 
 pratiloke tu karttavyaṃ tatrakiṃ samadhiṣṭhitam /  
 provāca madhuraṃ vākyaṃ yathā tattvena tattvavit // 3,2.7 //
@@ -30289,7 +30350,9 @@ taṣāṃ tu mānasī jñeyā śuddhā siddhiḥ parasparāt /
 uktā lokāstu catvāro janasyānuvidhistathā /  
 samāsena mayā viprā bhūyastaṃ varttayāmi vaḥ // 3,2.46 //
 
-vāyuruvāca marīciḥ kaśyapo dakṣo vasiṣṭhaścāṅgirā bhṛguḥ // 3,2.47 //
+vāyuruvāca
+
+marīciḥ kaśyapo dakṣo vasiṣṭhaścāṅgirā bhṛguḥ // 3,2.47 //
 
 pulastyaḥ pulahaschaiva kraturityevāmādayaḥ /  
 pūrvaṃ te saṃprasūyante brahmaṇo mānasā iha // 3,2.48 //
@@ -30423,7 +30486,9 @@ yatra gatvā na śocanti hyamarā brahmaṇā saha // 3,2.89 //
 kasmādeṣu parārddhaṃśca kaścaiva para ucyate /  
 etadveditumicchāmastanno nigada sattama // 3,2.90 //
 
-sūta uvāca śṛṇudhvaṃ me parārddhasya parisaṃkhyāṃ parasyaca // 3,2.91 //
+sūta uvāca
+
+śṛṇudhvaṃ me parārddhasya parisaṃkhyāṃ parasyaca // 3,2.91 //
 
 ekaṃ daśaśataṃ caiva sahasraṃ caiva saṃkhyāyā /  
 vijñeyamāsahasraṃ tu sahasrāṇi daśāyutam // 3,2.92 //
@@ -30794,7 +30859,9 @@ lokāntaraṃ ca yādṛk ca tanno brūhi yathā tathā /
 teṣāṃ tadvacana śrutvā ṛṣīṇāmūrddhvaretasām /  
 sa vāyurdṛṣṭatattvārtha idaṃ tattvamuvāca ha // 3,2.212 //
 
-vāyuruvāca vyaktaṃ tarkeṇa paśyanti yogātpratyakṣadarśinaḥ // 3,2.213 //
+vāyuruvāca
+
+vyaktaṃ tarkeṇa paśyanti yogātpratyakṣadarśinaḥ // 3,2.213 //
 
 pratyāhāreṇa dhyānena tapasā kṣayamātmanaḥ /  
 ṛbhuḥ sanatkumārādyāḥ saṃbuddhāḥ śuddhabuddhayaḥ // 3,2.214 //
@@ -32999,7 +33066,9 @@ agastya uvāca
 kathaṃ bhaṇḍāsuro jātaḥ kathaṃ vā tripurāṃbikā /  
 kathaṃ babhañja taṃ saṃkhye tatsarvaṃ vada vistarāt // 3,11.1 //
 
-hayagrīva uvāca purā dākṣāyaṇīṃ tyaktvā pituryajñavināśanam // 3,11.2 //
+hayagrīva uvāca
+
+purā dākṣāyaṇīṃ tyaktvā pituryajñavināśanam // 3,11.2 //
 
 ātmānamātmanā paśyañjñānānandarasātmakaḥ /  
 upāsyamāno munibhiradvandvaguṇalakṣaṇaḥ // 3,11.3 //
@@ -38574,7 +38643,9 @@ pālakatvaṃ śrutaṃ tvattaścakradevyastu na śrutāḥ // 3,32.41 //
 ata eva vasantādicakrāvaraṇadevatāḥ /  
 krameṇa brūhi bhagavansarvajño 'si yato mahān // 3,32.42 //
 
-hayagrīva uvāca ākarṇaya muniśreṣṭa tattaccakrasthadevatāḥ // 3,32.43 //
+hayagrīva uvāca
+
+ākarṇaya muniśreṣṭa tattaccakrasthadevatāḥ // 3,32.43 //
 
 kālacakraṃ purā proktaṃ vāsantaṃ cakramucyate /  
 trikoṇaṃ pañcakoṇaṃ ca nāgacchadasaroruham /  
@@ -40480,7 +40551,9 @@ agastyenaivamuktaḥ sanparānandādṛtekṣaṇaḥ /
 dhyāyaṃstacca paraṃ tejo hayagrīvo mahāmanāḥ /  
 iti dhyātvā namaskṛtya tamagastyamathābravīt // 3,39.7 //
 
-hayagrīva uvāca rahasyaṃ saṃpravakṣyāmi lopāmudrāpate śṛṇu // 3,39.8 //
+hayagrīva uvāca
+
+rahasyaṃ saṃpravakṣyāmi lopāmudrāpate śṛṇu // 3,39.8 //
 
 ādyā yāṇutarā sā syāccitparā tvādikāraṇam /  
 antākhyeti tathā proktā svarūpāttattvacintakaiḥ // 3,39.9 //

@@ -370,7 +370,8 @@ prāpnoti daśadhā lābhaḥ sammukhībhūtapudgalān || 3,2.49 ||
 anādheyaṃ [gurudravyaṃ] sāṃghikaṃ śayanāsanaṃ |  
 vikretavyaṃ na bhoktavyaṃ kṛtvā paudgalikaṃ na ca || 3,2.50 ||
 
-cāturdiśāya buddhāya sammukhībhūtasāṃghike yatirdravyāntare datte tatra tatropanāmayet || 3,2.51 ||
+cāturdiśāya buddhāya sammukhībhūtasāṃghike  
+yatirdravyāntare datte tatra tatropanāmayet || 3,2.51 ||
 
 tūṣṇīṃ datvā gate deyaṃ buddhe muktāphalādikaṃ |  
 cāturdiksammukhībhūte śayanāsanamaṃśukaṃ || 3,2.52 ||

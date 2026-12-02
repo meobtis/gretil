@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_abhinavagupta-IzvarapratyabhijJAvimarzinI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhinavagupta-IzvarapratyabhijJAvimarzinI.xml
 author: Abhinavagupta
-source_edition: 'Īśvara-pratyabhijñā-Vimarśinī of Abhinavagupta : doctrine of devine recognition, Sanskrit Text with the commentary Bhāskarī. vol.1-2 / edited by K.A. Subramania Iyer and K.C.Pandey. Delhi, etc. : Motilal Banarsidass , 1986 (repr.) (First Edition: The Princess of Wales Saraswati Bahvana , 1938(text no. 70) and 1950 (text no. 83).'
+source_edition: 'Īśvara-pratyabhijñā-Vimarśinī of Abhinavagupta: doctrine of devine recognition, Sanskrit Text with the commentary Bhāskarī. vol.1-2 / edited by K.A. Subramania Iyer and K.C.Pandey. Delhi, etc.: Motilal Banarsidass, 1986 (repr.) (First Edition: The Princess of Wales Saraswati Bahvana, 1938(text no. 70) and 1950 (text no. 83).'
 contributors:
 - 'data entry: Masahiro Takano'
 - 'contribution to GRETIL: Masahiro Takano'

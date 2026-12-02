@@ -70,8 +70,4 @@ pratītya jātaṃ cājātam āha tattvavidāṃ varaḥ // 48 //
 bālāḥ sajjanti rūpeṣu vairāgyaṃ yānti madhyamāḥ |  
 svabhāvajñā vimucyante rūpasyottamabuddhayaḥ // 55 //
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 Copyright (C) 2003 by Chr. Lindtner - Denmark
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

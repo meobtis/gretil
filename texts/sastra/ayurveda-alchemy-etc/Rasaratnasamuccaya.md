@@ -10,8 +10,8 @@ source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAgbhaTa-ra
 author: Vāgbhaṭa
 source_edition: Krsnaravasarman Vinayaka Bapata, Poona 1890. (Anandasrama Sanskrit Series edition, vol. 19)
 contributors:
-- 'data entry: Wieslaw Mical'
-- 'contribution to GRETIL: Wieslaw Mical'
+- 'data entry: Wieslaw Mical, Somadeva Vasudeva, Anne Glazier, Oliver Hellwig'
+- 'contribution to GRETIL: Wieslaw Mical, Somadeva Vasudeva, Anne Glazier, Oliver Hellwig'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

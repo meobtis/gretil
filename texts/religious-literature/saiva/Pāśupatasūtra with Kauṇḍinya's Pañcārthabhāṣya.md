@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_pAzupatasUtra-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pAzupatasUtra-comm.xml
-source_edition: 'R. Anantakrishna Shastri Trivandrum: The Oriental Manuscripts Library of the University of Travancore, 1940 (Trivandrum Sanskrit Series ; 143)'
+source_edition: 'R. Anantakrishna Shastri Trivandrum: The Oriental Manuscripts Library of the University of Travancore, 1940 (Trivandrum Sanskrit Series; 143)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

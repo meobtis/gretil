@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_jJAnazrImitra-vRttamAlAstuti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jJAnazrImitra-vRttamAlAstuti.xml
 author: Jñānaśrīmitra
-source_edition: 'M. Hahn: "The Sanskrit Text of Jñānaśrīmitra''s Vṛttamālāstuti", in: Bauddhasāhityastabakāvalī : Essays and Studies on Buddhist Sanskrit Literature Dedicated to Claus Vogel by Colleagues, Students, and Friends, ed. by Dragomir Dimitrov, Michael Hahn and Roland Steiner. Marburg 2008 (Indica et Tibetica 36), pp. 93-170.'
+source_edition: 'M. Hahn: "The Sanskrit Text of Jñānaśrīmitra''s Vṛttamālāstuti", in: Bauddhasāhityastabakāvalī: Essays and Studies on Buddhist Sanskrit Literature Dedicated to Claus Vogel by Colleagues, Students, and Friends, ed. by Dragomir Dimitrov, Michael Hahn and Roland Steiner. Marburg 2008 (Indica et Tibetica 36), pp. 93-170.'
 contributors:
 - 'data entry: Michael Hahn'
 - 'contribution to GRETIL: Michael Hahn'

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_dIpaMkara-satyadvayAvatAranAma
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkara-satyadvayAvatAranAma.xml
 author: Dīpaṃkara
-source_edition: 'Sonam Rabten: Satyadvayavataradigrantha catustayam. Sarnath : Central Institute of High Tibetan Studies (CIHTS), 2000, pp. 91-94.'
+source_edition: 'Sonam Rabten: Satyadvayavataradigrantha catustayam. Sarnath: Central Institute of High Tibetan Studies (CIHTS), 2000, pp. 91-94.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -73,7 +73,8 @@ nāgāntevāsicandro hi dharmatāsatyadarśakaḥ // 15 //
 tataḥ paramparāmnāyairdharmatāsatyagamyatā /  
 dharmaskandhasahasrāṇi catvāryuktānyaśīti ca // 16 //
 
-dharmatāntargataṃ sarvam muktistu śūnyatābodhes tadarthā śeṣabhāvanā tathyasaṃvṛtimādhūya // 17 //
+dharmatāntargataṃ sarvam muktistu śūnyatābodhes  
+tadarthā śeṣabhāvanā tathyasaṃvṛtimādhūya // 17 //
 
 śūnyatābhyasane sati saṃvṛtihetoḥpuṇyādeḥ /  
 paralokācca vañcyate viviktārthamajānānaḥ // 18 //

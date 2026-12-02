@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_dazasAhasrikA-prajJApAramitA1-and-2-translated-from-tibetan
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dazasAhasrikA-prajJApAramitA1-and-2-translated-from-tibetan.xml
-source_edition: 'Sten Konow: The Two First Chapters of the Daśasāhasrikā Prajñāpāramitā. Restoration of the Sanskrit Text, Analysis and Index. Oslo : 1941 (Avhandlinger utgitt av det Norske Videnskaps-Akademi i Oslo II. Hist.-Filos. klasse 1941, no.1).'
+source_edition: 'Sten Konow: The Two First Chapters of the Daśasāhasrikā Prajñāpāramitā. Restoration of the Sanskrit Text, Analysis and Index. Oslo: 1941 (Avhandlinger utgitt av det Norske Videnskaps-Akademi i Oslo II. Hist.-Filos. klasse 1941, no.1).'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

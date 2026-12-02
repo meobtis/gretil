@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_parAzarasmRti-AcAra-prAyazcitta
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_parAzarasmRti-AcAra-prAyazcitta.xml
+source_edition: Vāman Śāstri Islāmpurkar The Parâśara Dharma Saṃhitâ or Parâśara Smṛiti with the commentary of Sâyaṇa Mâdhavâchârya Bombay Government Central Book Depot I,1 Bombay Sanskrit Series 47 | Vāman Śāstri Islāmpurkar The Parâśara Dharma Saṃhitâ or Parâśara Smṛiti with the commentary of Sâyaṇa Mâdhavâchârya Bombay Government Central Book Depot I,2 Bombay Sanskrit Series 48 | Vāman Śāstri Islāmpurkar The Parâśara Dharma Saṃhitâ or Parâśara Smṛiti with the commentary of Sâyaṇa Mâdhavâchârya Bombay Government Central Book Depot II,1 Bombay Sanskrit Series 59 | Vāman Śāstri Islāmpurkar The Parâśara Dharma Saṃhitâ or Parâśara Smṛiti with the commentary of Sâyaṇa Mâdhavâchârya Bombay Government Central Book Depot II,2 Bombay Sanskrit Series 64 | Candrakānta Tarkālaṅkāra Parāśara-Smṛti Calcutta The Asiatic Society I Bibliotheca Indica 94 | Candrakānta Tarkālaṅkāra Parāśara-Smṛti Calcutta The Asiatic Society II Bibliotheca Indica 298
 contributors:
 - 'data entry: Muneo Tokunaga'
 - 'contribution to GRETIL: Muneo Tokunaga'

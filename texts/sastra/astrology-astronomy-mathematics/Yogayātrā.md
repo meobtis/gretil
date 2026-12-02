@@ -384,7 +384,7 @@ anupacayagato 'haḥ śastam apy apraśastaṃ śubham upacayasaṃsthaḥ pāpa
 ## chap.6 muhūrta
 
 garavaṇijaviṣṭiparivarjitāni karaṇāni yātur iṣṭāni/  
-garam api kaiś cic chastaṃ vaṇijaṃ ca vaṇikkriyāsv eva/ // 6.1 //
+garam api kaiś cic chastaṃ vaṇijaṃ ca vaṇikkriyāsv eva/ 6.1 //
 
 śivabhujagamitrapitṛvasujalaviśvaviriñcipaṅkajaprabhavāḥ/  
 indrāgnīndraniśācaravaruṇāryamayonayaś cāhni// 6.2 //
@@ -746,7 +746,7 @@ pākeśvarādhimitre tadvarge vā vilagnage yātuḥ/
 svayam arir upaiti vaśyaṃ praṇataśirāḥ sārvabhaumo 'pi// 11.33 //
 
 pakeśvarārilagne varge vā tasya bhūpatir gacchan/  
-vinihataśūranarāśvaḥ śatror āyāti vaśyatvam/ // 11.34 //
+vinihataśūranarāśvaḥ śatror āyāti vaśyatvam/ 11.34 //
 
 mūrtyarthayodhavāhanamantryarimārganaidhanamanāṃsi/  
 karmāgamavyayāścodayādayaḥ kīrtitā bhāvāḥ// 11.35 //
@@ -842,7 +842,7 @@ athāyanena yugapad ekasaṃsthayor dyunaktayo raviśaśinor vrajet tadā//E25
 ## chap.13 dehaspandana
 
 dakṣiṇapārśvaspandanam abhidhāsye tatphalakṣayo vāme/  
-pṛthivīlābhaḥ śirasi sthānavivṛddhir lalāṭe syāt/ // 13.1 //
+pṛthivīlābhaḥ śirasi sthānavivṛddhir lalāṭe syāt/ 13.1 //
 
 bhrūnāsikāntare priyasamāgamo bhṛtyalabdhir akṣiṇos tu/  
 dṛkparyante 'rthāptiḥ pūrve jñeyātra cotkaṇṭhā// 13.2 //
@@ -1241,11 +1241,11 @@ nimittamātraṃ kathayāmy ato 'haṃ prayāṇakālopayikaṃ nṛpāṇām// 
 tāmrauṣṭhatāluvadanāḥ kalaviṅkanetrāḥ snigdhonnatāgradaśanāḥ pṛthulāyatāsyāḥ/  
 cāponnatāyatanigūḍhanimagnavaṃśās tanvekaromacitakūrmasamānakumbhāḥ// 21.2 //
 
-vistīrṇakarṇahanunābhilalāṭaguhyāḥ kūrmonnatair\\footnote{Bṣ 66.7b kūrmonnata-} dvinavaviṃśatibhir nakhaiś ca/  
-rekhātrayopacitavṛttakarāḥ sajalāmbhodaninādavṛṃhiṇaḥ\\footnote{Bṣ 66.7d dhanyāḥ sugandhimadapuṣkaramārutāś ca}/ // 21.3 //
+vistīrṇakarṇahanunābhilalāṭaguhyāḥ kūrmonnatair[^1] dvinavaviṃśatibhir nakhaiś ca/  
+rekhātrayopacitavṛttakarāḥ sajalāmbhodaninādavṛṃhiṇaḥ[^2]/ 21.3 //
 
 dīrghāṅguliraktapuṣkarāḥ sajalāmbhodaninādavṛṃhiḥaḥ/  
-bṛhadāyatavṛttakaṃdharā dhanyā bhūmipater matāṅgajāḥ\\footnote{Bṣ 66.8d mataṅgajāḥ}// 21.4 //
+bṛhadāyatavṛttakaṃdharā dhanyā bhūmipater matāṅgajāḥ[^3]// 21.4 //
 
 nirmadābhyadhikahīnanakhāṅgān kubjavāmanakameṣaviṣāṇām/  
 dṛśyakośaphalapuṣkarahīnān śyāvanīlaśavalasitatālūn// 21.5 //
@@ -1271,7 +1271,7 @@ vāmataḥ sutapurohitebhayān hanti sāṭavikadāranāyakān// 21.11 //
 ādiśed ubhayabhaṅgadarśanāt pārthivasya sakalaṃ kulakṣayam/  
 saumyalagnatithibhādibhiḥ śubhaṃ vardhate 'śubham ato 'nyathā bhavet// 21.12 //
 
-kṣīravṛkṣaphalapuṣpapādapeṣv āpagātaṭavighaṭṭanena\\footnote{Bṣ 93.11béġvighaṭṭitena} vā/  
+kṣīravṛkṣaphalapuṣpapādapeṣv āpagātaṭavighaṭṭanena[^4] vā/  
 vāmamadhyaradabhaṅgakhaṇḍane śatrunāśakṛd ato 'nyathāparam// 21.13 //
 
 skhalitagatir akasmāt trastakarṇo 'tidīnaḥ śvasiti mṛdu sudīrghaṃ nyastahastaḥ pṛthivyām/  
@@ -1291,7 +1291,7 @@ aśrupātahanugaṇḍahṛdgalaprothaśaṅkhakaṭivastijānuṣu/
 muṣkanābhikakude tathā gude savyakukṣicaraneṣu cāśubhāḥ// 22.2 //
 
 ye prapānagalakarṇasaṃsthitāḥ pṛṣṭhamadhyanayanoparisthitāḥ/  
-oṣṭhavaṅkri\\footnote{Bṣ 65.céġsakthi}bhujakukṣipārśvagās te lalāṭasahitāḥ suśobhanāḥ// 22.3 //
+oṣṭhavaṅkribhujakukṣipārśvagās[^5] te lalāṭasahitāḥ suśobhanāḥ// 22.3 //
 
 vālāvakiraṇaheṣitadhūmajvālādi codyame lakṣyam/  
 turagāṇām atrāryāḥ prakīrtitā viṣṇuguptakṛtāḥ// 22.4 //
@@ -1349,35 +1349,35 @@ vaktreṇa vā spṛśati dakṣiṇam ātmapārśvaṃ yo 'śvaḥ sa bhartur a
 
 ## chap.23 śakunaśubhāśubha
 
-anyajanmāntarakṛtaṃ puṃsāṃ karma\\footnote{Bṣ 85.5b karma puṃsāṃ} śubhāśubham/  
+anyajanmāntarakṛtaṃ puṃsāṃ karma[^6] śubhāśubham/  
 yat tasya śukunaḥ pākaṃ nivedayati gacchatām// 23.1 //
 
 grāmyāraṇyāmbubhūvyomadyuniśobhayacāriṇaḥ/  
-rutayātekṣitokteṣu grāhyaḥ puṃstrīnapuṃsakāḥ/ // 23.2 //
+rutayātekṣitokteṣu grāhyaḥ puṃstrīnapuṃsakāḥ/ 23.2 //
 
-pṛthagjāty anavasthānād eṣāṃ vyaktir na labhyate\\footnote{Bṣ 85.7d lakṣyate}/  
+pṛthagjāty anavasthānād eṣāṃ vyaktir na labhyate[^7]/  
 sāmānyalakṣaṇoddśe ślokāv ṛṣikṛtāv imau// 23.3 //
 
-pīnonnatavikṛṣṭāṅgāḥ\\footnote{Bṣ 85.8a -aṅgāḥ} pṛthugrīvāḥ savakṣasaḥ\\footnote{Bṣ 85.8b sthiravikramāḥ}/  
+pīnonnatavikṛṣṭāṅgāḥ[^8] pṛthugrīvāḥ savakṣasaḥ[^9]/  
 svalpagambhīravirutāḥ pumāṃsaḥ sthiravikramāḥ// 23.4 //
 
-tanugrīvaśironāsāḥ\\footnote{Bṣ 85.9a tanūraskaśirogrīvāḥ} sūkṣmāsyapadavikramāḥ/  
-prasanna\\footnote{Bṣ 85.9c prasakta-}mṛdubhāṣiṇyaḥ striyo 'to 'nyaṃ napuṃsakam// 23.5 //
+tanugrīvaśironāsāḥ[^10] sūkṣmāsyapadavikramāḥ/  
+prasannamṛdubhāṣiṇyaḥ[^11] striyo 'to 'nyaṃ napuṃsakam// 23.5 //
 
 grāmyāraṇyapracārādyaṃ lokād evopalakṣayet/  
 saṃvikṣipsur ahaṃ vacmi yātrāmātraprayojanam// 23.6 //
 
 pathyātmānaṃ nṛpaṃ sainye pure coddiśya devatām/  
-sārthe prdhānaṃ sāmye tu\\footnote{Bṣ 85.11d syāj} jātividyāvayodhikam// 23.7 //
+sārthe prdhānaṃ sāmye tu[^12] jātividyāvayodhikam// 23.7 //
 
-muktaprāptaiṣyasūryāsu\\footnote{Bṣ 85.12a -arkāsu} phalaṃ dikṣu tathāvidham/  
+muktaprāptaiṣyasūryāsu[^13] phalaṃ dikṣu tathāvidham/  
 aṅgāradīptadhūminyas tāś ca śāntās tato 'parāḥ// 23.8 //
 
-tatpañcamadiśāṃ tulyaṃ phalaṃ\\footnote{Bṣ 85.13b śubhaṃ} traikālyam ādiśet/  
+tatpañcamadiśāṃ tulyaṃ phalaṃ[^14] traikālyam ādiśet/  
 pariśeṣadiśor vācyaṃ yathāsannaṃ śubhāśubham// 23.9 //
 
 śīghram āsannanimnasthaiś cirād unnatadūragaiḥ/  
-sthānavṛdhyupaghātāś ca tadvad brūyāt phalaṃ budhaḥ\\footnote{Bṣ 85.14d punaḥ}// 23.10 //
+sthānavṛdhyupaghātāś ca tadvad brūyāt phalaṃ budhaḥ[^15]// 23.10 //
 
 kṣaṇatithyuḍuvātārkair daivadīpto yathottaram/  
 kriyādīpto gatisthānabhāvasvaraviceṣṭitaiḥ// 23.11 //
@@ -1385,16 +1385,16 @@ kriyādīpto gatisthānabhāvasvaraviceṣṭitaiḥ// 23.11 //
 daśadhaivaṃ praśānto 'pi saumyas tṛṇaphalāśanaḥ/  
 māṃsāmedhyāśano raudro vimiśro 'nnāśanaḥ smṛtaḥ// 23.12 //
 
-harmyaprāsādamāṅgalya\\footnote{Bṣ 85.17a -maṅgalya-}manojñasthānasaṃsthitāḥ/  
+harmyaprāsādamāṅgalyamanojñasthānasaṃsthitāḥ[^16]/  
 śreṣṭhā madhurasakṣīraphalapuṣpadrumeṣu ca// 23.13 //
 
 svakāle giritoyasthā balino dyuniśācarāḥ/  
 klīvastrīpuruṣāś caiva balinaḥ syur yathottaram// 23.14 //
 
-javajātibalasthānaharṣasattvair balānvitāḥ\\footnote{Bṣ 85.19b svarānvitāḥ}/  
+javajātibalasthānaharṣasattvair balānvitāḥ[^17]/  
 svabhūmāv anulomāś ca tadūnāḥ syur vivarjitāḥ// 23.15 //
 
-ka(ms.ku)kkuṭebhacirillyaś\\footnote{Bṣ -pirilyaś} ca śikhivañjulacchikkarāḥ/  
+ka(ms.ku)kkuṭebhacirillyaś[^18] ca śikhivañjulacchikkarāḥ/  
 balinaḥ siṃhanādāś ca kūṭapūrī ca pūrvataḥ// 23.16 //
 
 kroṣṭukolūkahārītakākakokarkṣapiṅgalāḥ/  
@@ -1415,7 +1415,7 @@ dvandvarogārditatrastakalahāmiṣakāṃkṣiṇaḥ/
 rohitāśvājavāleyakuraṅgoṣṭramṛgāḥ śaśāḥ/  
 niṣphalāḥ śiśire jñeyā vasnate kākakokilau// 23.22 //
 
-na tu bhrādrapade grāhyāḥ sūkarāś ca\\footnote{Bṣ 85.27b sva} vṛkādaya/  
+na tu bhrādrapade grāhyāḥ sūkarāś ca[^19] vṛkādaya/  
 śarady abjādagokrauñcāḥ śrāvaṇe hasticātakau// 23.23 //
 
 vyāghrarkṣavānaradvīpimahiṣāḥ savileśayāḥ/  
@@ -1428,10 +1428,10 @@ kośādhyakṣānalājīvitapoyuktāḥ pradakṣiṇam// 23.25 //
 parataś cāpi mātaṅgagopadharmasamāśrayāḥ// 23.26 //
 
 nairṛtīvāruṇīmadhye pramadāḥ sūtitaskarāḥ/  
-śāktikaḥ\\footnote{Bṣ 85.31c śauṇḍikaḥ} śākunir hiṃsro vāyavīpaścimāntare// 23.27 //
+śāktikaḥ[^20] śākunir hiṃsro vāyavīpaścimāntare// 23.27 //
 
 viṣaghātakagosvāmikuhakajñās tataḥ param/  
-dhanavānīkṣaṇīkaś ca mālākāras tataḥ param\\footnote{Bṣ 85.23d paraṃ tataḥ}// 23.28 //
+dhanavānīkṣaṇīkaś ca mālākāras tataḥ param[^21]// 23.28 //
 
 vaiṣṇavaś carakaś caiva vājinām rakṣaṇe rataḥ/  
 evaṃ dvātriṃśato bhedāḥ pūrvadigbhiḥ sahoditāḥ// 23.29 //
@@ -1466,7 +1466,7 @@ rutasaṃdarśanaṃ neṣṭaṃ pratīpaṃ vānararkṣayoḥ// 23.38 //
 ojāḥ pradakṣiṇaṃ śastā mṛgāḥ sanakulāṇḍajāḥ/  
 cāṣaṃ sanakulaṃ vāmaṃ bhṛgur āhāparāhnataḥ// 23.39 //
 
-chitkaraḥ\\footnote{Bṣ 85.44a chikkaraḥ} kūṭapūrī ca pirilī(?) cāhni dakṣiṇāḥ/  
+chitkaraḥ[^22] kūṭapūrī ca pirilī(?) cāhni dakṣiṇāḥ/  
 apasavyaṃ sadā śastā daṃṣṭriṇaḥ savileśayāḥ// 23.40 //
 
 śreṣṭhe hayasite prācyāṃ śavamāṃse ca dakṣiṇe/  
@@ -1476,7 +1476,7 @@ jālaśvacaraṇau neṣṭau prāg yāmye śastraghātakau/
 paścād āsavaṣaṇḍau ca khalāsanahalāny udak// 23.42 //
 
 karmasaṅgamayuddheṣu praveśe naṣṭamārgane/  
-yānavyatyastagā grāhyā viśeṣaś cātra kathyate\\footnote{Bṣ 85.47d vakṣyate}// 23.43 //
+yānavyatyastagā grāhyā viśeṣaś cātra kathyate[^23]// 23.43 //
 
 divā prasthānavad grāhyāḥ kuraṅgaruruvānarāḥ/  
 ahnas tu prathame bhāge cāṣavañjulakukkuṭāh// 23.44 //
@@ -1503,10 +1503,10 @@ pūrvaṃ prāveśiko bhūtvā punaḥ prāsthāniko bhavet/
 sukhena siddhim ācaṣṭe praveśe tadviparyayāt// 23.51 //
 
 visṛjya śakunaḥ pūrvaṃ sa eva niruṇaddhi cet/  
-prāha yātur arer mṛtyuṃ samaraṃ\\footnote{Bṣ 85.56d ḍamaraṃ} rogam eva ca// 23.52 //
+prāha yātur arer mṛtyuṃ samaraṃ[^24] rogam eva ca// 23.52 //
 
 apasavyās tu śakunā dīptā bhayanivedinaḥ/  
-ārambhe śakuno dīpto vṛṣānte\\footnote{Bṣ 85.57d varṣāntas} tadbhayaṃkaraḥ// 23.53 //
+ārambhe śakuno dīpto vṛṣānte[^25] tadbhayaṃkaraḥ// 23.53 //
 
 tithivāyuarkabhasthānaceṣṭādīptā yathākramam/  
 dhanasainyabalāṅgeṣṭakarmaṇāṃ syur bhayaṃkarāḥ// 23.54 //
@@ -1520,13 +1520,13 @@ kaṇṭakīkāṣṭhabhasmasthāḥ kalahāyāsaduḥkhadāḥ// 23.56 //
 aprasiddhiṃ bhayaṃ vāpi niḥsārāśmavyavasthitāh/  
 kurvanti śakunā dīptāḥ śāntā yāpyaphalās tu te// 23.57 //
 
-āsiddhisiddhidau\\footnote{Bṣ 85.62a asiddhisiddhidau, āsiddhisiddhidauéīéġôṅé“éK‍h̲éóéṝéīüCBṣéḵÅ]éŚéŌôṅé—üB} jñeyau nirhārāhārakāriṇau/  
-sthānāt krośan\\footnote{Bṣ 85.62c ruvan} vrajed yātrāṃ śaṃsate tv anyathāgamam// 23.58 //
+āsiddhisiddhidau[^26] jñeyau nirhārāhārakāriṇau/  
+sthānāt krośan[^27] vrajed yātrāṃ śaṃsate tv anyathāgamam// 23.58 //
 
 kalahaḥ svaradīpteṣu sthānadīpteṣu vigrahaḥ/  
-uccam ādau dhvaniṃ\\footnote{Bṣ 85.63c svaraṃ} kṛtvā nīcaṃ paścāc ca doṣakṛt// 23.59 //
+uccam ādau dhvaniṃ[^28] kṛtvā nīcaṃ paścāc ca doṣakṛt// 23.59 //
 
-ekasthāne ruvan dīptaḥ saptāhād grāmanāśakṛt\\footnote{Bṣ grāmaghātakaḥ}/  
+ekasthāne ruvan dīptaḥ saptāhād grāmanāśakṛt[^29]/  
 puradeśanṛpāṇāṃ ca ṛtvardhāyanavatsarāt// 23.60 //
 
 sarve durbhikṣakartāraḥ svajātipiśitāśanāḥ/  
@@ -1535,7 +1535,7 @@ sarpamūṣikamārjārapṛthuromavivarjitāḥ// 23.61 //
 parayoniṣu gacchanto maithunam deśanāśanāḥ/  
 anyatra veśarotpatter nṛṇāṃ vājātimaithunāt// 23.62 //
 
-bandhaghātavadhāni\\footnote{Bṣ 85.67a -bhayāni} syuḥ pādorumastakābhigaiḥ\\footnote{Bṣ 85.67b pādorūmastakāntigaiḥ}/  
+bandhaghātavadhāni[^30] syuḥ pādorumastakābhigaiḥ[^31]/  
 apsasyapiśitānnaādair vargamoṣakṣatagrahāḥ// 23.63 //
 
 iṣṭaṃ vā gorasānnaṃ vā bhāradvājasya darśane/  
@@ -1570,20 +1570,20 @@ gajādhyakṣaś ca pūrvādyāḥ kṣatriyādyāś caturdiśam//] // 24.3 //
 sarvadikṣv aśubhā dīptā viśeṣeṇāhnyaśobhanā/  
 pure sainye 'pasavyā ca kaṣṭā pūrvonmukhā śivā// 24.4 //
 
-yāhīty agnibhayaṃ śāsti ṭāṭeti mṛticoditā\\footnote{Bṣ 89.6b mṛtavedikā}/  
+yāhīty agnibhayaṃ śāsti ṭāṭeti mṛticoditā[^32]/  
 dhigdhik duṣkṛtam ācaKṣe sajvālā deśanāśinī// 24.5 //
 
-naiva dāruṇatām eke svajvālāyāḥ\\footnote{Bṣ 89.7b sajvālāyāḥ} pracakṣate/  
-arkādyanalavat tasyā vaktrāj jvālā svabhāvataḥ\\footnote{Bṣ 89.7d vaktraṃ lālāsvabhāvataḥ}// 24.6 //
+naiva dāruṇatām eke svajvālāyāḥ[^33] pracakṣate/  
+arkādyanalavat tasyā vaktrāj jvālā svabhāvataḥ[^34]// 24.6 //
 
-anyapratirutā yāmyā sā bandahavadhaśaṃsinī/\\footnote{Bṣ 89.8b sodbandhamṛtaśaṃsinī}  
-vāruṇyābhirutā\\footnote{Bṣ 89.8c anurutā} saiva saṃsate salile mṛtim// 24.7 //
+anyapratirutā yāmyā sā bandahavadhaśaṃsinī/[^35]  
+vāruṇyābhirutā[^36] saiva saṃsate salile mṛtim// 24.7 //
 
 akṣobhyaśravaṇaṃ ceṣṭaṃ dhanaprāptiḥ priyāgamaḥ/  
-kṣobhāt pradhānabhedaś ca vāhanānām asampadaḥ\\footnote{Bṣ 89.9d ca sampadaḥ}/ // 24.8 //
+kṣobhāt pradhānabhedaś ca vāhanānām asampadaḥ[^37]/ 24.8 //
 
 phalam ā saptamād etad agrāhyaṃ parato rute/  
-yāmyāyāṃ tadviparyastaṃ phalaṃ ṣaṭpañcamād rute\\footnote{Bṣ 89.10d ṛte}// 24.9 //
+yāmyāyāṃ tadviparyastaṃ phalaṃ ṣaṭpañcamād rute[^38]// 24.9 //
 
 yā romāṃcaṃ manuṣyāṇāṃ śakṛnmūtraṃ ca vājinām/  
 rāvāt trāsaṃ ca janayet sā śivā na śivapradā// 24.10 //
@@ -1655,7 +1655,7 @@ yātrākāle sārameyasya śastaṃ padbhyāṃ mūrdhanaḥ svasya kaṇḍūya
 ## chap.27 maṅgalāmaṅgala
 
 siddhārthakādarśapayoṃjanāni baddhaikapaścāmiṣapūrṇakumbhāḥ/  
-uṣṇīṣabhṛṅgāranṛvarddhamānapuṃyānavīṇātapavāraṇāni/ // 27.1 //
+uṣṇīṣabhṛṅgāranṛvarddhamānapuṃyānavīṇātapavāraṇāni/ 27.1 //
 
 dadhimadhughṛtarocanākumāryo dhvajakanakāmbujabhadrapīṭhaśaṃkhāḥ/  
 sitavṛṣakusumāmbarāṇi mīnā dvijagaṇakāptajanāś ca cāruveṣāḥ// 27.2 //
@@ -1677,7 +1677,7 @@ pracurakusumatoyaśāntareṇuṃ surabhisuveṣajanaṃ vrajec ca mārgam//E6
 ## chap.28 dhvajātapatrādiśakuna
 
 dhvajātapatrāyudhasannipātaḥ kṣitau prayāṇe yadi mānavānām/  
-uttiṣṭhato vāmbaram eti saṅgaṃ patec ca vā tannṛpateḥ kṣayāya/ // 28.1 //
+uttiṣṭhato vāmbaram eti saṅgaṃ patec ca vā tannṛpateḥ kṣayāya/ 28.1 //
 
 dadrupratiśyāmavicarcikāḥ syuḥ karṇākṣirogā piṭakodbhavo vā/  
 prāyo bale netari vā nṛpe vā jānīta rājño bhayakāraṇaṃ tat// 28.2 //
@@ -1833,7 +1833,7 @@ krūrodaye tadahani vyatipātayoge rikte tithāv ṛtusamāptiṣu vaidhṛte v�
 tīkṣṇograbheṣu ca hutāśaviṣābhighātaraudrāṇi siddhim upayāny asite ca pakṣe// 33.2 //
 
 ketūlkārkajarāhukīlakakujā bimbapraviṣṭā yataḥ  
-sūryendvoḥ pariveṣakhaṇḍam athavā dṛśyeta yasyāṃ diśi/ // 33.3 //
+sūryendvoḥ pariveṣakhaṇḍam athavā dṛśyeta yasyāṃ diśi/ 33.3 //
 
 kroṣṭuśvāhipipīlikāśaśamṛgādhvāṃkṣādayo vā pure  
 sainye vāpi yato viśanti hi tataḥ śastroḥ puraṃ ghātayet// 33.4 //
@@ -1847,7 +1847,7 @@ digdāhakṣatajarajośmavṛṣṭipātair nirghātakṣiticalanād ivaikṛtai
 yuddhānte mṛgaśakunaiś ca dīptanādair no bhadraṃ bhavati jaye 'pi pārthivasya// 34.1 //
 
 śubhā mṛgapatatriṇo mṛdusamīraṇo hlādakṛt  
-grahāḥ sphuṭamarīcayo vigatareṇudiṅmaṇḍalam/ // 34.2 //
+grahāḥ sphuṭamarīcayo vigatareṇudiṅmaṇḍalam/ 34.2 //
 
 yadānyad api vaikṛtaṃ na vijayāvasāne bhavet  
 tadā sukham akaṇṭakaṃ nṛpatir atti deśaṃ ripoḥ/  
@@ -1863,6 +1863,82 @@ svaviṣayam upagamya mānavendro 'valim upayācitakāni cādhikāni/
 nigaditavidhinaiva saṃpradadyāt prathamagaṇāsurabhūtadaivatebhyaḥ// 34.5 //
 
 iti manujapatir yathopadeśaṃ bhagaṇavidāṃ prakaroti yo vacāṃsi/  
-sa sakalanṛpamaṇḍalādhipatyaṃ vrajati diviva purandaro 'cireṇa//E6[^1]
+sa sakalanṛpamaṇḍalādhipatyaṃ vrajati diviva purandaro 'cireṇa//E6[^39]
 
-[^1]: End of Bṛhadyātrā
+[^1]: Bṣ 66.7b kūrmonnata-
+
+[^2]: Bṣ 66.7d dhanyāḥ sugandhimadapuṣkaramārutāś ca
+
+[^3]: Bṣ 66.8d mataṅgajāḥ
+
+[^4]: Bṣ 93.11béġvighaṭṭitena
+
+[^5]: Bṣ 65.céġsakthi
+
+[^6]: Bṣ 85.5b karma puṃsāṃ
+
+[^7]: Bṣ 85.7d lakṣyate
+
+[^8]: Bṣ 85.8a -aṅgāḥ
+
+[^9]: Bṣ 85.8b sthiravikramāḥ
+
+[^10]: Bṣ 85.9a tanūraskaśirogrīvāḥ
+
+[^11]: Bṣ 85.9c prasakta-
+
+[^12]: Bṣ 85.11d syāj
+
+[^13]: Bṣ 85.12a -arkāsu
+
+[^14]: Bṣ 85.13b śubhaṃ
+
+[^15]: Bṣ 85.14d punaḥ
+
+[^16]: Bṣ 85.17a -maṅgalya-
+
+[^17]: Bṣ 85.19b svarānvitāḥ
+
+[^18]: Bṣ -pirilyaś
+
+[^19]: Bṣ 85.27b sva
+
+[^20]: Bṣ 85.31c śauṇḍikaḥ
+
+[^21]: Bṣ 85.23d paraṃ tataḥ
+
+[^22]: Bṣ 85.44a chikkaraḥ
+
+[^23]: Bṣ 85.47d vakṣyate
+
+[^24]: Bṣ 85.56d ḍamaraṃ
+
+[^25]: Bṣ 85.57d varṣāntas
+
+[^26]: Bṣ 85.62a asiddhisiddhidau, āsiddhisiddhidauéīéġôṅé“éK‍h̲éóéṝéīüCBṣéḵÅ]éŚéŌôṅé—üB
+
+[^27]: Bṣ 85.62c ruvan
+
+[^28]: Bṣ 85.63c svaraṃ
+
+[^29]: Bṣ grāmaghātakaḥ
+
+[^30]: Bṣ 85.67a -bhayāni
+
+[^31]: Bṣ 85.67b pādorūmastakāntigaiḥ
+
+[^32]: Bṣ 89.6b mṛtavedikā
+
+[^33]: Bṣ 89.7b sajvālāyāḥ
+
+[^34]: Bṣ 89.7d vaktraṃ lālāsvabhāvataḥ
+
+[^35]: Bṣ 89.8b sodbandhamṛtaśaṃsinī
+
+[^36]: Bṣ 89.8c anurutā
+
+[^37]: Bṣ 89.9d ca sampadaḥ
+
+[^38]: Bṣ 89.10d ṛte
+
+[^39]: End of Bṛhadyātrā

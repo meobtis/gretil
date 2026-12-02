@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_rAva-mithyAgrahaNa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAva-mithyAgrahaNa.xml
 author: Kṣamā Rāva
+source_edition: 'Kṣamā Rāva Kathāmuktāvalī. 15 laghukathānāṃ saṃgraḥaḥ Mumbāpurī Na. Mā. Tripāṭhī | Beate Guttandin ‚Missverständnis‘ – eine Novelle aus Indien von Kṣamā Rāva: Aus dem Sanskrit mit Vorbemerkungen und Sprachanalyse Orientierungen. Zeitschrift zur Kultur Asiens 29 1-45'
 contributors:
 - 'data entry: Beate Guttandin'
 - 'contribution to GRETIL: Beate Guttandin'

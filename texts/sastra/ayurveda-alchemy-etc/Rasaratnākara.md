@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nityanAthasiddha-rasaratnAkara
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nityanAthasiddha-rasaratnAkara.xml
 author: Nityanāthasiddha [alias Nemanatha]
-source_edition: 'Vaidya Jadavji Tricumji Acarya Benares : Caukhamba Sanskrit Office, 1939'
+source_edition: 'Vaidya Jadavji Tricumji Acarya Benares: Caukhamba Sanskrit Office, 1939'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'
@@ -1995,7 +1995,9 @@ vṛṣyo mārgaviśodhane 'tiviśadastīkṣṇo vikāśī saraḥ // 1,10.79 /
 sāyuṣyaḥ svaradastridoṣaśamano medhāsmṛtiśrīkaraḥ /  
 dhanyaḥ pāpanisūdano'gnijanano hṛtkaṇṭhaśodhīpunaḥ // 1,10.80 //
 
-{guggulu:: śodhana} daśamūlakvāthe uṣṇe pūte gugguluṃ parikṣipyāloḍya ca vastrapūtaṃ vidhāya caṇḍātape viśoṣya ghṛtaṃ dattvā piṇḍitavyam // 1,10.81 //
+{guggulu:: śodhana}
+
+daśamūlakvāthe uṣṇe pūte gugguluṃ parikṣipyāloḍya ca vastrapūtaṃ vidhāya caṇḍātape viśoṣya ghṛtaṃ dattvā piṇḍitavyam // 1,10.81 //
 
 {conch:: śodhana}  
 śaṃkhanābhiṃ tathāmlena saptavāraṃ hi bhāvayet /  
@@ -5570,7 +5572,9 @@ nāgavallīdravaiścaiva veṣṭitaṃ dhānyarāśigam /
 māsānte tatsamuddhṛtya nāgavallyā dravairlipet /  
 taddalairveṣṭitaṃ jānumadhyasthaṃ mṛdutāṃ vrajet // 3,3.55 //
 
-{vajramṛdūkaraṇam (4)} kāntapāṣāṇavajraṃ vā cūrṇaṃ vā kāntalohajam // 3,3.56 //
+{vajramṛdūkaraṇam (4)}
+
+kāntapāṣāṇavajraṃ vā cūrṇaṃ vā kāntalohajam // 3,3.56 //
 
 sasūtam amlayogena dinamekaṃ vimardayet /  
 tadgole nikṣipedvajraṃ nimbakārpāsakolajaiḥ // 3,3.57 //
@@ -5615,7 +5619,9 @@ tadādāya ghṛtaistulyaṃ lohapātre kṣaṇaṃ pacet // 3,3.67 //
 laghvagninā drutaṃ tadvai ajākṣīre vinikṣipet /  
 ityevaṃ saptadhā kuryācchuddhimāyāti gandhakam // 3,3.68 //
 
-{gandhakaśodhanam (2)} karañjairaṇḍatailaṃ ca chāgīdugdhaṃ ca bhāṇḍake // 3,3.69 //
+{gandhakaśodhanam (2)}
+
+karañjairaṇḍatailaṃ ca chāgīdugdhaṃ ca bhāṇḍake // 3,3.69 //
 
 kṣiptvā tasya mukhaṃ ruddhvā svacchavastreṇa buddhimān /  
 gandhakaṃ dhūrtajair drāvairdinaṃ bhāvyaṃ viśoṣayet // 3,3.70 //
@@ -5723,7 +5729,9 @@ tato vaṭajaṭākvāthairmardyaṃ daśapuṭaiḥ pacet // 3,3.100 //
 saghṛtair mahiṣīkṣīrairmardyaṃ deyaṃ puṭatrayam /  
 niścandraṃ jāyate hyabhraṃ yojanīyaṃ rasāyane // 3,3.101 //
 
-{abhrakabhasma (2)} punarnavādyauṣadhāni khyātāni hyabhraśodhane // 3,3.102 //
+{abhrakabhasma (2)}
+
+punarnavādyauṣadhāni khyātāni hyabhraśodhane // 3,3.102 //
 
 dhānyābhrakaṃ tu taireva tridinaṃ tu puṭe pacet /  
 pūrvavatkramayogena mriyate pañcabhiḥ puṭaiḥ // 3,3.103 //
@@ -5754,7 +5762,9 @@ svāṅgaśītaṃ punaḥ piṣṭvā viṃśatyaṃśaśilāyutam /
 amlena yāmamātraṃ ca ruddhvā pacecca pūrvavat /  
 evaṃ ṣaṣṭipuṭaiḥ pakvo mṛto bhavati pannagaḥ // 3,3.110 //
 
-{iron (gen.):: māraṇa} nārīstanyena sampiṣṭaṃ hiṅgūlaṃ palapañcakam // 3,3.111 //
+{iron (gen.):: māraṇa}
+
+nārīstanyena sampiṣṭaṃ hiṅgūlaṃ palapañcakam // 3,3.111 //
 
 tena lohasya patrāṇi lepayet palapañcakam /  
 ruddhvā gajapuṭe pacyāt kaṣāyaistraiphalaiḥ punaḥ // 3,3.112 //
@@ -5776,7 +5786,9 @@ uddhṛtya daśamāṃśena tālena saha mardayet /
 pūrvadrāvaistu yāmaikaṃ ruddhvā gajapuṭe pacet /  
 catvāriṃśatpuṭairevaṃ pakvaṃ syānmṛtavaṅgakam // 3,3.117 //
 
-{copper:: māraṇa} kaṇṭavedhīkṛtaṃ tāmrapatraṃ tulyāṃśagandhakaiḥ // 3,3.118 //
+{copper:: māraṇa}
+
+kaṇṭavedhīkṛtaṃ tāmrapatraṃ tulyāṃśagandhakaiḥ // 3,3.118 //
 
 amlapiṣṭaiḥ pralipyātha ruddhvā gajapuṭe pacet /  
 uddhṛtya cūrṇayettasmin pādāṃśaṃ gandhakaṃ kṣipet // 3,3.119 //
@@ -7008,7 +7020,9 @@ unmattanīlijair drāvairmardyaḥ syānnigaḍottamaḥ /
 abhrakaṃ saindhavaṃ tāpyaṃ vālūmṛllohakiṭṭakam /  
 snuhyarkapayasā piṣṭaṃ yāmānte nigaḍo bhavet // 3,7.12 //
 
-{piṣṭigola:: nigaḍa} vākucībrahmadhattūrabījāni cāmlavetasam // 3,7.13 //
+{piṣṭigola:: nigaḍa}
+
+vākucībrahmadhattūrabījāni cāmlavetasam // 3,7.13 //
 
 kākaviṭkadalīkandatālagandhamanaḥśilā /  
 gugguluṃ pañcaloṇāni gojihvā kokilākṣakam // 3,7.14 //
@@ -8305,7 +8319,9 @@ svarṇaṃ pītābhrasattvaṃ ca tulyāṃśaṃ dvaṃdvitaṃ dhamet /
 tāpyaṃ tālakavāpena svarṇaśeṣaṃ samāharet /  
 evaṃ daśaguṇaṃ sattvaṃ vāhyaṃ syātpakvabījakam // 3,10.5 //
 
-{pakvabīja (4)} rasakābhrakayoḥ sattvaṃ tāmraṃ nāgaṃ kramottaram // 3,10.6 //
+{pakvabīja (4)}
+
+rasakābhrakayoḥ sattvaṃ tāmraṃ nāgaṃ kramottaram // 3,10.6 //
 
 cūrṇitaṃ dvaṃdvaliptāyāṃ mūṣāyāṃ cāndhitaṃ dhamet /  
 tatkhoṭaṃ mākṣikaṃ tuttham amlaiḥ piṣṭvā puṭe pacet // 3,10.7 //
@@ -8356,7 +8372,9 @@ pakvabījasya vārāṃstrīn rañjitaṃ jāyate śubham // 3,10.20 //
 dalānāṃ caiva bījānāṃ piṣṭīstambhe viśeṣataḥ /  
 uccāṭe krāmaṇe yojyaṃ pūrvoktaṃ mṛtanāgakam // 3,10.21 //
 
-{bīja:: pakva:: rañjana} mañjiṣṭhā brahmapuṣpaṃ ca puṣpaṃ ca karavīrakam // 3,10.22 //
+{bīja:: pakva:: rañjana}
+
+mañjiṣṭhā brahmapuṣpaṃ ca puṣpaṃ ca karavīrakam // 3,10.22 //
 
 sarvāsāṃ vṛkṣajātīnāṃ raktapuṣpāṇi cāharet /  
 khādiraṃ devadāruṃ ca dviniśā raktacandanam // 3,10.23 //
@@ -8401,7 +8419,9 @@ dvaṃdvamūṣāgataṃ dhāmyaṃ tritayaṃ cūrṇitaṃ samam // 3,10.33 //
 vāhyaṃ daśaguṇaṃ tāre tāramākṣikavāpataḥ /  
 tattāraṃ jāyate bījaṃ sarvakāryakarakṣamam // 3,10.34 //
 
-{tārabījarañjana} yathāprāptaiḥ śvetapuṣpair nānāvṛkṣasamudbhavaiḥ // 3,10.35 //
+{tārabījarañjana}
+
+yathāprāptaiḥ śvetapuṣpair nānāvṛkṣasamudbhavaiḥ // 3,10.35 //
 
 rasaṃ caturguṇaṃ yojyaṃ kaṅguṇītailavāpataḥ /  
 pacettailāvaśeṣaṃ tu tasmiṃstaile niṣecayet // 3,10.36 //
@@ -8645,7 +8665,9 @@ vandhyākarkoṭakī cātha vyastaṃ vātha samastakam /
 kvāthayedāranālena tena mardyaṃ tryahaṃ rasam /  
 prakṣālya kāñjikenaiva samādāya vimūrchayet // 3,11.13 //
 
-{mūrchanam} meṣaśṛṅgī kṛṣṇadhūrto balā śvetāparājitā // 3,11.14 //
+{mūrchanam}
+
+meṣaśṛṅgī kṛṣṇadhūrto balā śvetāparājitā // 3,11.14 //
 
 kanyāgnitriphalā caiva sarpākṣī sūraṇaṃ vacā /  
 gojihvā cāṅgulī nīlī muruṇḍī kṣīrakandakam // 3,11.15 //
@@ -9106,7 +9128,9 @@ bhāvitaṃ mardayedyāmaṃ dinaṃ vātāritailakaiḥ /
 mṛdvagninā pacedyāmaṃ yāvadbhavati golakam /  
 sattvaṃ kiṃśukapuṣpābhaṃ vyomavaddhamanād bhavet // 3,13.32 //
 
-{vimala:: sattva:: pātana} vimalānāṃ ca śuddhānāṃ samyaksyāttāpyavadvidhiḥ // 3,13.33 //
+{vimala:: sattva:: pātana}
+
+vimalānāṃ ca śuddhānāṃ samyaksyāttāpyavadvidhiḥ // 3,13.33 //
 
 {mākṣika:: sattva:: dhautasattva}  
 suśuddhaṃ mākṣikaṃ cūrṇaṃ mardyamamlena kenacit /  
@@ -9144,7 +9168,9 @@ bhāgāḥ ṣoḍaśa tālasya viṣaṃ pāradaṭaṃkaṇam /
 sarvaṃ snuhyarkapayasā mardayeddivasatrayam /  
 śilāvad grāhayetsattvaṃ tālakātsphaṭikopamam // 3,13.43 //
 
-{haritāla:: sattva:: pātana} snukkṣīrakaṭutumbyutthais tālaṃ bhāvyaṃ dvisaptadhā // 3,13.44 //
+{haritāla:: sattva:: pātana}
+
+snukkṣīrakaṭutumbyutthais tālaṃ bhāvyaṃ dvisaptadhā // 3,13.44 //
 
 tilasarṣapaśigrūṇi lavaṇaṃ mitrapaṃcakam /  
 ebhistulyaṃ pūrvatālaṃ dinamekaṃ vimardayet // 3,13.45 //
@@ -9271,7 +9297,9 @@ khadirāṃgārasaṃyogāt koṣṭhyāṃ sattvaṃ vimuñcati // 3,13.78 //
 valmīkaśikharākāraṃ bhaṅge nīlotpaladyuti /  
 gharṣaṇe gairikacchāyaṃ srotoṃjanamidaṃ bhavet // 3,13.79 //
 
-{srotoñjana:: sattva:: pātana} rājāvartakavatsattvaṃ grāhyaṃ srotoṃjanādapi // 3,13.80 //
+{srotoñjana:: sattva:: pātana}
+
+rājāvartakavatsattvaṃ grāhyaṃ srotoṃjanādapi // 3,13.80 //
 
 {dvandvam. of vyomasattva and minerals}  
 vyomasattvasya cūrṇaṃ tu yatkiṃciddhātucūrṇakam /  
@@ -10743,7 +10771,9 @@ tiṣṭhanti rasarūpāṇi sarvalohāni nānyathā // 3,17.59 //
 eraṃḍotthena tailena guṃjākṣaudraṃ ca ṭaṃkaṇam /  
 marditaṃ tasya vāpena satvaṃ mākṣikajaṃ dravet // 3,17.60 //
 
-{sarvaratnānāṃ sarvalohānāṃ drutiḥ} kṣāratrayaṃ rāmaṭhaṃ ca caṇakāmlāmlavetasam // 3,17.61 //
+{sarvaratnānāṃ sarvalohānāṃ drutiḥ}
+
+kṣāratrayaṃ rāmaṭhaṃ ca caṇakāmlāmlavetasam // 3,17.61 //
 
 jvālāmukhī cekṣurakaṃ sthalakumbhīphalāni ca /  
 snuhyarkapayasā ślakṣṇaṃ piṣṭvā tadgolakaṃ kṣipet // 3,17.62 //
@@ -11829,7 +11859,9 @@ pūrvavatkramayogena khoṭabaddho bhavedrasaḥ // 3,20.31 //
 palaṃ sūtaṃ palaṃ tāraṃ piṣṭamamlena kenacit /  
 dvābhyāṃ tulyā śilā yojyā pūrvayogena pācayet // 3,20.32 //
 
-{mercury:: bandhana} tāravat svarṇapiṣṭīṃ ca gaṃdhakena ca pūrvavat // 3,20.33 //
+{mercury:: bandhana}
+
+tāravat svarṇapiṣṭīṃ ca gaṃdhakena ca pūrvavat // 3,20.33 //
 
 {mercury:: bandhana}  
 kṛṣṇābhrakasya satvaṃ ca tīkṣṇaṃ kāṃtaṃ ca hāṭakam /  

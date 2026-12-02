@@ -5001,7 +5001,7 @@ vikalaḥ karmapathāṃgataḥ. prādeśiko 'pi syāt. ekasyāpy aṃgasya avir
 
 (IV.38) tatkulīnair iti. āsaṃvarikakulīnaiḥ.
 
-**kṣetrādānādarehanād** 
+**kṣetrādānādarehanād**
 
 iti. ādareṇa īhanaṃ kriyāraṃbhaḥ. kṣetraṃ cādānaṃ cādarehanaṃ ceti samāsaḥ. tasmād avijñaptir utpadyate. tithīti vistaraḥ. tithibhaktaṃ. yāvad ardhamāsabhaktam ity arthagatiḥ. ādiśabdena maṇḍalakaraṇādi gṛhyate. ādareṇa vā tadrūpeṇeti.tīvrakleśatayā. tīvraprasādatayā cety arthaḥ.
 

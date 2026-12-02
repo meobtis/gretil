@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_maNDanamizra-vibhramaviveka
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maNDanamizra-vibhramaviveka.xml
 author: Maṇḍanamiśra
-source_edition: 'L. Schmithausen: Maṇḍanamiśra''s Vibhramavivekaḥ : mit einer Studie zur Entwicklung der indischen Irrtumslehre. Wien 1965 (Sitzungsberichte der Österreichischen Akademie der Wissenschaften, Phil.-Hist. Klasse, 247,1; Veröffentlichungen der Kommission für Sprachen und Kulturen Süd- und Ostasiens, 2)'
+source_edition: 'L. Schmithausen: Maṇḍanamiśra''s Vibhramavivekaḥ: mit einer Studie zur Entwicklung der indischen Irrtumslehre. Wien 1965 (Sitzungsberichte der Österreichischen Akademie der Wissenschaften, Phil.-Hist. Klasse, 247,1; Veröffentlichungen der Kommission für Sprachen und Kulturen Süd- und Ostasiens, 2)'
 contributors:
 - 'data entry: Takahiro Kato'
 - 'contribution to GRETIL: Takahiro Kato'

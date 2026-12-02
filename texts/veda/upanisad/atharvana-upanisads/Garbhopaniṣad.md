@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_garbhopaniSad
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_garbhopaniSad.xml
-source_edition: 'Ramamaya Tarkaratna In: The Atharvana-Upanishads, Calcutta : Ganesha Press, 1872 (Bibliotheca Indica ; 76)'
+source_edition: 'Ramamaya Tarkaratna In: The Atharvana-Upanishads, Calcutta: Ganesha Press, 1872 (Bibliotheca Indica; 76)'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

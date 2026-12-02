@@ -1,0 +1,105 @@
+{
+ "comment": "Corrections to what GRETIL's header says of a text, and notes on what a file holds, by GRETIL id. 'set' replaces a front matter field (an empty value removes it), 'replace' changes part of one ([old, new] pairs), 'evidence' says why. Damaged characters in the text itself are repaired by the tables in src/gretil/profiles.py.",
+ "texts": {
+  "sa_vinayasUtra": {
+   "set": {"content_note": "In GRETIL's file the divisions of vastus 3–17 are empty and their text stands outside them, so only 'Vastu 1' and 'Vastu 2' appear as division headings; each later vastu opens with its own heading. Headings reading only 'Chapter' and a number are GRETIL's chapter divisions."},
+   "evidence": "The TEI file closes each div type=\"vastu\" from the third on before its chapters."
+  },
+  "sa_svayaMbhupurANa": {
+   "replace": {"source_edition": [["Min Bahadu Shakyar & Shanta Harsa Bajracharya", "Min Bahadur Shakya & Shanta Harsha Bajracharya"]]},
+   "evidence": "Misspelt names."
+  },
+  "sa_vasubandhu-abhidharmakozabhASya": {
+   "replace": {"source_edition": [["s of (1) P. Pradhan", "(1) P. Pradhan"]]},
+   "evidence": "GRETIL's legacy header reads 'Based on the editions of: (1) P. Pradhan …'; the TEI <bibl> kept only the end of 'editions of'."
+  },
+  "sa_grahamAtRkAdhAraNI": {
+   "replace": {"source_edition": [[" = Gmdh", ""]]},
+   "evidence": "'= Gmdh' is GRETIL's siglum for the edition, not part of its description."
+  },
+  "sa_ahorAtravratacaityasevAnuzaMsAvadAna": {
+   "replace": {"source_edition": [[" ḥ In Relation", ": In Relation"]]},
+   "evidence": "A visarga stands for the colon of the book's subtitle."
+  },
+  "sa_ahoratravratakathA": {
+   "replace": {"source_edition": [[" ḥ In Relation", ": In Relation"]]},
+   "evidence": "A visarga stands for the colon of the book's subtitle."
+  },
+  "sa_ahoratravratakathA-prose": {
+   "replace": {"source_edition": [[" ḥ In Relation", ": In Relation"]]},
+   "evidence": "A visarga stands for the colon of the book's subtitle."
+  },
+  "sa_zatasAhasrikAprajJApAramitA-1": {
+   "replace": {"source_edition": [[" | Kimura, Takayasu Pañcaviṃśatisāhasrikā Prajñāpāramitā Tokyo Sankibo Busshorin Publishing Co. 1986-2009", ""]]},
+   "evidence": "The TEI header also lists Kimura's edition of the Pañcaviṃśatisāhasrikā, a different work; the text of this file is the Śatasāhasrikā (Ghoṣa's edition)."
+  },
+  "sa_karuNApuNDarIkasUtra": {
+   "replace": {"source_edition": [["Mahakarunapundarika Sutra", "Karuṇāpuṇḍarīka"]]},
+   "evidence": "Yamada's book is Karuṇāpuṇḍarīka, edited with introduction and notes (London: SOAS, 1968), as library catalogues record it; the Mahākaruṇāpuṇḍarīka is another sūtra."
+  },
+  "sa_gaNapatihRdaydhAraNI": {
+   "set": {"title": "Gaṇapatihṛdayadhāraṇī"},
+   "evidence": "GRETIL's title and id drop the a of hṛdaya."
+  },
+  "sa_dharmakIrti-subandhaparIkSA-1-25": {
+   "set": {"title": "Sambandhaparīkṣā 1-25"},
+   "evidence": "The work is Dharmakīrti's Sambandhaparīkṣā, as the file's own source description calls it; GRETIL's title and id read 'Subandha'."
+  },
+  "sa_nAropa-sekoddeza": {
+   "set": {"author": "", "content_note": "The root text, a dialogue of King Sucandra and the Buddha. GRETIL enters Nāropa as its author; Nāropa wrote a commentary on it."},
+   "evidence": "The text is spoken by Sucandra and the Bhagavān; Nāropa is the author of the Sekoddeśaṭīkā."
+  },
+  "sa_azvaghoSa-buddhacarita": {
+   "set": {"source_edition": "E. H. Johnston: The Buddhacarita: Or, Acts of the Buddha, Part I. Calcutta: Baptist Mission Press, 1935 (Panjab University Oriental Publications, 31) | E. B. Cowell: The Buddha-Karita, or Life of Buddha, by Asvaghosha. Oxford 1893 (reprinted Amsterdam 1970; Anecdota Oxoniensia, Aryan Series, VII)"},
+   "evidence": "The TEI <bibl> is empty; GRETIL's legacy header gives these two source descriptions."
+  },
+  "sa_kSemendra-avadAnakalpalatA": {
+   "set": {"content_note": "The file holds pallavas 1–48 only, although the source description names both volumes of Vaidya's edition."},
+   "evidence": "The text ends with the colophon of the forty-eighth pallava."
+  },
+  "sa_suvarNaprabhAsasUtra": {
+   "set": {"content_note": "In chapters 20 and 21 GRETIL's file lacks every letter j (inatyakta for jinatyakta). The letters are restored here from the Digital Sanskrit Buddhist Canon's text of the same chapters."},
+   "evidence": "Aligned with dsbc, Suvarṇaprabhāsasūtram, chapters 20–21: the only differences restored are the missing j."
+  },
+  "sa_fragments-of-prajJApAramitA-texts": {
+   "set": {"content_note": "GRETIL's list of sources in the header breaks off after the third; the publication of each fragment is given in the text before it."},
+   "evidence": "The TEI <bibl> ends 'und auch in Konow'."
+  },
+  "sa_adhikaraNavastu": {
+   "set": {"content_note": "Pairs of the letter ḥ around a word or passage (ḥdarśanāyaḥ) stand in GRETIL's file for editorial marks that were damaged there; they are left as they are. After the closing colophon come an appendix of the printed volume (a leaf of the Bhaiṣajyavastu) and the editor's index of English section titles."},
+   "evidence": "GRETIL's earlier HTML file (vinv16_u.htm) has the same characters."
+  },
+  "sa_zayanAsanavastu": {
+   "set": {"content_note": "Pairs of the letter ḥ around a word or passage (ḥkati … ḥ) stand in GRETIL's file for editorial marks that were damaged there; they are left as they are."},
+   "evidence": "Word-initial visarga is impossible in Sanskrit; the pairs are as in GRETIL's TEI file."
+  },
+  "sa_upasaMpadAjJapti": {
+   "set": {"content_note": "Sigla in the references, from GRETIL's header: Upj(J) = Upasaṃpadājñaptiḥ, ed. B. Jinananda, Patna 1961 (Tibetan Sanskrit Works Series, 6); Skt.C = Bhikṣukarmavākya, ed. A. C. Banerjee, Indian Historical Quarterly 25 (1949), pp. 19–30; Kṣudr-v(Bhī) = M. Schmidt, 'Bhikṣuṇī-Karmavācanā', Indica et Tibetica 22 (Bonn 1993), pp. 239–288; KaVā(Bhī) = C. Bendall, 'Fragment of a Buddhist Ordination-Ritual in Sanskrit', Album-Kern (Leiden 1903), pp. 373–376."},
+   "evidence": "The list stands in the header of the TEI file."
+  },
+  "sa_kamalazIla-madhyamakAloka": {
+   "set": {"content_note": "The Sanskrit is a restoration from the Tibetan translation: it ends with the colophon of the Tibetan translators, Śīlendrabodhi and dPal brtsegs."},
+   "evidence": "Closing colophon of the text."
+  },
+  "sa_kamalazIla-vajracchedikATIkA": {
+   "set": {"content_note": "The Sanskrit is a restoration from the Tibetan translation, as the closing colophon says."},
+   "evidence": "Closing colophon: bhoṭabhāṣātaḥ saṃskṛtabhāṣāyāṃ punaruddhṛtā."
+  },
+  "sa_zrAvakabhUmi": {
+   "set": {"content_note": "Besides parts of the Śrāvakabhūmi the file holds the Asamāhitā, Śrutamayī and Cintāmayī bhūmis and the Ābhiprāyikārthagāthās."},
+   "evidence": "Section headings and colophons of the text, and the source description (Śbh II)."
+  },
+  "sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi": {
+   "set": {"content_note": "The text opens with five introductory verses (0.1–0.5) in which a commentator announces his work; the same verses open the commentaries (Digital Sanskrit Buddhist Canon, books 800 and 834)."},
+   "evidence": "Verses compared with dsbc books 800 and 834."
+  },
+  "sa_zAntarakSita-tattvasaMgraha": {
+   "set": {"content_note": "Not the running verse text: a grammatical analysis by Tim Cahill and Elliot Stern, which gives all the words of each verse, in random order, with their grammatical description."},
+   "evidence": "GRETIL's legacy header."
+  },
+  "sa_mahAmaNivipulavimAnavizvasupratiSThitaguhyaparamarahasyakalparAjadhAraNI": {
+   "set": {"content_note": "The opening of the chapter on the painted image (paṭavidhāna) stands twice, as in GRETIL's file."},
+   "evidence": "Two successive paragraphs of the TEI file begin alike."
+  }
+ }
+}

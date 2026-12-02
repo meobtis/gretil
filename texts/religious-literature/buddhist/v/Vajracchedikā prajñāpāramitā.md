@@ -20,7 +20,7 @@ keywords:
 
 # Vajracchedikā prajñāpāramitā
 
-[^1]**Vajracchedikā nāma triśatikā prajñāpāramitā |**
+**Vajracchedikā nāma triśatikā prajñāpāramitā |**
 
 | namo bhagavatyā āryaprajñāpāramitāyai ||
 
@@ -176,5 +176,3 @@ tathā prakāśayet, tenocyate saṃprakāśayediti ||
 idamavocadbhagavān āttamanāḥ | sthavirasubhūtiste ca bhikṣubhikṣuṇyupāsakopāsikāste ca bodhisattvāḥ sadevamānuṣāsuragandharvaśca loko bhagavato bhāṣitamabhyanandanniti || 32 ||
 
 || āryavajracchedikā bhagavatī prajñāpāramitā samāptā ||
-
-[^1]: **Vaidya 75**

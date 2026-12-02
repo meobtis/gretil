@@ -308,7 +308,8 @@ yathā-
 pratyāvartayati prasādya lalanāṃ krīḍā-kali-prasthitāṃ  
 śayyāṃ kuñja-gṛhe karoty agha-bhidaḥ kandarpa-līlocitām ||
 
-svinnaṃ bījayati priyā-hṛdi parisrastāṅgam uccair amuṃ kva śrīmān adhikāritāṃ na subalaḥ sevā-vidhau vindati // 2.14 //
+svinnaṃ bījayati priyā-hṛdi parisrastāṅgam uccair amuṃ  
+kva śrīmān adhikāritāṃ na subalaḥ sevā-vidhau vindati // 2.14 //
 
 yathā vā-
 
@@ -457,11 +458,11 @@ jagau pāramahaṃsyāṃ ca saṃhitāyāṃ svayaṃ śukaḥ // 3.22 //
 
 yathā śrī-daśame (10.33.19)-  
 kṛtvā tāvantam ātmānaṃ yāvatīr gopayoṣitaḥ |  
-reme sa bhagavāṃs tābhir ātmārāmo æpi līlayā // 3.23 //
+reme sa bhagavāṃs tābhir ātmārāmo 'pi līlayā // 3.23 //
 
 tathā ca tatraiva (10.33.31, 36)-  
 naitat samācarej jātu manasāpi hy anīśvaraḥ |  
-vinaśyaty ācaran mauṭhyād yathārudro æbdhi-jaṃ viṣam // 3.26 //
+vinaśyaty ācaran mauṭhyād yathārudro 'bdhi-jaṃ viṣam // 3.26 //
 
 anugrahāya bhaktānāṃ mānuṣaṃ deham āśritaḥ |  
 bhajate tādṛśīḥ krīḍā yāḥ śrutvā tat-paro bhavet // 3.27 //
@@ -470,7 +471,7 @@ bhajate tādṛśīḥ krīḍā yāḥ śrutvā tat-paro bhavet // 3.27 //
 
 yathā tatraiva (10.32.22)-
 
-na pāraye æhaṃ niravadya-saṃyujāṃ  
+na pāraye 'haṃ niravadya-saṃyujāṃ  
 sva-sādhu-kṛtyaṃ vibudhāyuṣāpi vaḥ |  
 yām ābhajan durjara-geha-śṛṅkhalāḥ  
 saṃvṛścya tad vaḥ pratiyātu sādhunā // 3.29 //
@@ -521,9 +522,9 @@ ramādibhyo'py uru-prema-mādhurya-bhara-bhūṣitāḥ // 3.39 //
 
 tathā śrī-daśame (10.47.60)-
 
-nāyaṃ śriyo æṅga u nitānta-rateḥ prasādaḥ  
-svar-yoṣitāṃ nalina-gandha-rucāṃ kuto ænyāḥ |  
-rāsotsave æsya bhuja-daṇḍa-gṛhīta-kaṇṭha-  
+nāyaṃ śriyo 'ṅga u nitānta-rateḥ prasādaḥ  
+svar-yoṣitāṃ nalina-gandha-rucāṃ kuto 'nyāḥ |  
+rāsotsave 'sya bhuja-daṇḍa-gṛhīta-kaṇṭha-  
 labdhāśiṣāṃ ya udagād vraja-vallabhīnām // 3.40 //
 
 tās tridhā sādhana-parā devyo nitya-priyās tathā // 3.41 //
@@ -600,7 +601,7 @@ sarvā yūthādhipā etā rādhādyāḥ kuṅkumāntimāḥ |
 viśākhāṃ lalitāṃ padmāṃ śaibyāñca prohya kīrtitāḥ // 3.60 //
 
 kintu saubhāgya-dhaureyā aṣṭau rādhādayo matāḥ |  
-yūthādhipātve æpy aucityaṃ dadhānā lalitādayaḥ |  
+yūthādhipātve 'py aucityaṃ dadhānā lalitādayaḥ |  
 sveṣṭa-rādhādi-bhāvasya lobhāt sakhya-ruciṃ dadhuḥ // 3.61 //
 
 iti śrī-śrī-ujjvala-nīlamaṇau śrī-hari-priyā-prakaraṇam ||3||
@@ -646,7 +647,9 @@ rādhālaktojjvalāṅghriḥ sphuriti tilakinī ṣoḍaśā-kalpinīyam // 4.9
 
 atha dvādaśābharaṇāśritā-
 
-divyaś cūḍā-maṇīndraḥ puraṭa-viracitāḥ kuṇḍala-dvandva-kāñci-niṣkāś cakrī-śalākā-yuga-valaya-ghaṭāḥ kaṇṭha-bhūṣormikāś ca | hārās tārānukāra bhuja-kaṭaka-tulākoṭayo ratna-k ptās tuṅgā pādāṅgurīya-cchavir iti ravibhir bhūṣaṇair bhāti rādhā // 4.10 //|
+divyaś cūḍā-maṇīndraḥ puraṭa-viracitāḥ kuṇḍala-dvandva-kāñci-niṣkāś cakrī-śalākā-yuga-valaya-ghaṭāḥ kaṇṭha-bhūṣormikāś ca | hārās tārānukāra bhuja-kaṭaka-tulākoṭayo ratna-k ptās
+
+tuṅgā pādāṅgurīya-cchavir iti ravibhir bhūṣaṇair bhāti rādhā // 4.10 //|
 
 atha vṛndāvaneśvaryāḥ kīrtyante pravarā guṇāḥ |  
 madhureyaṃ nava-vayāś calāpāṅgojjvala-smitā // 4.11 //
@@ -997,7 +1000,9 @@ sukumārīṃ tvayi nārpayāmy amum |
 kalabhendra-kare navodayāṃ  
 nalinīṃ kaḥ kurute janaḥ kṛtī // 5.20 //
 
-yathā vā-na svīkṛtā sakhi mayā srag ihāsti kaundī kiṃ dīrgha-roṣa-vikaṭāṃ bhru-kuṭīṃ tanoṣi | kṣipteyam atra mama maṇḍana-peṭikāyāṃ ced vṛndayā caṭulayā kim ahaṃ kariṣye || 5.21 ||
+yathā vā-na svīkṛtā sakhi mayā srag ihāsti kaundī kiṃ dīrgha-roṣa-vikaṭāṃ bhru-kuṭīṃ tanoṣi | kṣipteyam atra mama maṇḍana-peṭikāyāṃ
+
+ced vṛndayā caṭulayā kim ahaṃ kariṣye || 5.21 ||
 
 savrīḍa-rata-prayatnā, yathā-
 
@@ -1754,7 +1759,7 @@ pratisvam iti kīrtitaṃ savayasā tavaivāmunā |
 ihāpi bhuvi viśrutā priya-sakhī mahārghyety asau  
 kathaṃ tad api sāhasī śaṭha! jighṛkṣur enām asi // 8.36 //
 
-yūthe ætra vāma-prakharā lalitādyāḥ prakīrtitāḥ // 8.37 //
+yūthe 'tra vāma-prakharā lalitādyāḥ prakīrtitāḥ // 8.37 //
 
 atha dakṣiṇā-  
 asahā māna-nirbandhe nāyake yukta-vādinī |  
@@ -2116,7 +2121,7 @@ paraṃ parama-durlabhā milatu kasya sā me sakhī // 8.102 //
 
 tasyāṃ tasya guṇotkīrtiḥ, yathā lalita-mādhave (1.49)- mahendra-maṇi-maṇḍalī[#1]-mada-viḍambi-deha-dyutir
 
-vrajendra-kula-candramāḥ[#2] sphurati ko æpi navyo yuvā  
+vrajendra-kula-candramāḥ[#2] sphurati ko 'pi navyo yuvā  
 sakhi sthira-[#3]kulāṅganā-nikara-nīvi-bandhārgala-  
 cchidākaraṇa-kautukī jayati yasya vaṃśī-dhvaniḥ // 8.103 //
 
@@ -2273,7 +2278,7 @@ sneham anyūnatādhikyaṃ sama-snehās tu bhūriśaḥ // 8.135 //
 yathā-
 
 vinā kṛṣṇaṃ rādhā vyathayati samantān mama mano  
-vinā rādhāṃ kṛṣṇo æpy ahaha sakhi māṃ viklavayati |  
+vinā rādhāṃ kṛṣṇo 'py ahaha sakhi māṃ viklavayati |  
 janiḥ sā me mā bhūt kṣaṇam api na yatra kṣaṇaduhau  
 yugenākṣṇor lihyāṃ yugapad anayor vaktra-śaśinau // 8.136 //
 
@@ -2483,7 +2488,9 @@ dakṣānalpa-kalā vayo-ghana-ruciṃ tanvā muhus tanvatī |
 sarvānuttama-sādhu-tāpada-kṛtir bhavye bhavatyāḥ sakhī  
 nāsau bhāgya-bharāt kadāpi viratiṃ prāpnoti saudāminī // 9.35 //
 
-yathā vā-samasta-jana-locanotsava-vinoda-niṣpādinī vilakṣaṇa-gati-kriyā-vicalitāṅga-hāra-sthitiḥ | nirasya haritālajaṃ ruci-taraṅgam ātmorjitaiḥ sakhī naṭati te rasa-skhalitam atra khelāvatī || 9.36 ||
+yathā vā-samasta-jana-locanotsava-vinoda-niṣpādinī vilakṣaṇa-gati-kriyā-vicalitāṅga-hāra-sthitiḥ | nirasya haritālajaṃ ruci-taraṅgam ātmorjitaiḥ
+
+sakhī naṭati te rasa-skhalitam atra khelāvatī || 9.36 ||
 
 yās tu yūthābhināthāḥ syuḥ sākṣān nerṣyanti tāḥ sphuṭam |  
 vipakṣāya sva-gāmbhīrya-maryādādi-guṇodayāt // 9.37 //
@@ -3029,7 +3036,7 @@ atha barha-guñje, yathā vidagdha-mādhave (2.16)-
 agre vīkṣya śikhaṇḍa-khaṇḍam acirād utkampam ālambate  
 guñjānāṃ ca vilokanān muhur asau sāsraṃ parikrośati |  
 no jāne janayann apūrva-naṭana-krīḍā-camatkāritāṃ  
-bālāyāḥ kila citta-bhūmim aviśat ko æyaṃ navīna-grahaḥ // 10.79 //
+bālāyāḥ kila citta-bhūmim aviśat ko 'yaṃ navīna-grahaḥ // 10.79 //
 
 adri-dhātur, yathā-
 
@@ -3669,7 +3676,7 @@ cāṭu-priyoktir ālāpaḥ // 11.80 //
 yathā śrī-daśame(10.29.40)-
 
 kā stry aṅga te kala-padāyata-mūrcchitena  
-sammohitā æryapadavīṃ na calet trilokyām |  
+sammohitā 'ryapadavīṃ na calet trilokyām |  
 trailokya-saubhagam idaṃ ca nirīkṣya rūpaṃ  
 yad go-dvija-druma-mṛgān pulakāny abibhrat // 11.81 //
 
@@ -4109,7 +4116,7 @@ kathaya rahasi karṇe mad-daśāṃ nanda-sūnoḥ // 13.12 //
 
 yathā vā, śrī-daśame (10.29.38)-
 
-tan naḥ prasīda vṛjinārdana te æṅghrimūlaṃ  
+tan naḥ prasīda vṛjinārdana te 'ṅghrimūlaṃ  
 prāptā visṛjya vasatīs tvadupāsanāśāḥ |  
 tvat-sundara-smita-nirīkṣaṇa-tīvra-kāma-  
 taptātmanāṃ puruṣa-bhūṣaṇa dehi dāsyam // 13.13 //
@@ -4215,7 +4222,7 @@ yathā vā śrī-daśame (10.83.29)-
 unnīya vaktram uru-kuntala-kuṇḍala-tviḍ-  
 gaṇḍa-sthalaṃ śiśira-hāsa-kaṭākṣa-mokṣaiḥ |  
 rājño nirīkṣya paritaḥ śanakair murārer  
-aṃse ænurakta-hṛdayā nidadhe sva-mālām // 13.29 //
+aṃse 'nurakta-hṛdayā nidadhe sva-mālām // 13.29 //
 
 atha śaṅkā, sā cauryeṇa, yathā-
 
@@ -4573,7 +4580,7 @@ rādhāyāḥ kim apekṣaṇīyam aparaṃ padme kṣitau vartate // 13.82 //
 
 atha harṣaḥ | so'bhīṣṭekṣaṇena, yathā śrī-daśame (10.32.3)-
 
-taṃ vilokyāgataṃ preṣṭhaṃ prīty-utphulla-dṛśo æbalāḥ |  
+taṃ vilokyāgataṃ preṣṭhaṃ prīty-utphulla-dṛśo 'balāḥ |  
 uttasthur yug the kārikās of rasārṇava-sudhākara // 13.83 //
 
 yathā vā lalita-mādhave (1.53)-
@@ -4638,7 +4645,7 @@ yāthā vā tatraiva (10.21.9)-
 gopyaḥ kim ācarad ayaṃ kuśalaṃ sma veṇur  
 dāmodarādhara-sudhām api gopikānām |  
 bhuṅkte svayaṃ yad avaśiṣṭa-rasaṃ hradinyo  
-hṛṣyat-tvaco æśru mumucus taravo yathāryāḥ // 13.93 //
+hṛṣyat-tvaco 'śru mumucus taravo yathāryāḥ // 13.93 //
 
 yathā vā,  
 kṛṣṇādhara-madhu-mugdhe pibasi sadeti tvam unmadā mā bhūḥ |  
@@ -6817,10 +6824,10 @@ kva mandra-muralī-ravaḥ kva nu surendra-nīla-dyutiḥ
 kva rāsa-rasa-tāṇḍavī kva sakhi jīva-rakṣauṣadhir  
 nidhir mama suhṛttamaḥ kva bata hanta hā dhig-vidhim // 15.173 //
 
-atha vyādhiḥ, yathā tatraiva (3.28) uttāpī puṭa-pākato æpi garala-grāmād api kṣobhaṇo
+atha vyādhiḥ, yathā tatraiva (3.28) uttāpī puṭa-pākato 'pi garala-grāmād api kṣobhaṇo
 
 dambholer api duḥsahaḥ kaṭur alaṃ hṛn-magna-śūlyād api  
-tīvraḥ prauḍha-visūcikāni-cayato æpy uccair mamāyaṃ balī  
+tīvraḥ prauḍha-visūcikāni-cayato 'py uccair mamāyaṃ balī  
 marmāṇy adya bhinatti gokula-pater viśleṣa-janmā jvaraḥ // 15.174 //
 
 atha unmādaḥ-

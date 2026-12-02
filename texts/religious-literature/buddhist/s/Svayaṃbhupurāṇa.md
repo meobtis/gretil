@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_svayaMbhupurANa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_svayaMbhupurANa.xml
-source_edition: 'Min Bahadu Shakyar & Shanta Harsa Bajracharya (trans.). Svayambhu Purāṇa. Nepal: Nagarjuna Institute of Exact Methods, 2001.'
+source_edition: 'Min Bahadur Shakya & Shanta Harsha Bajracharya (trans.). Svayambhu Purāṇa. Nepal: Nagarjuna Institute of Exact Methods, 2001.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

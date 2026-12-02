@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_mahAmantrAnusAriNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAmantrAnusAriNI.xml
-source_edition: 'Peter Skilling: Mahāsūtras : Great Discourses of the Buddha, Vol. I: Texts, Oxford 1994 (PTS), pp. 608-622.'
+source_edition: 'Peter Skilling: Mahāsūtras: Great Discourses of the Buddha, Vol. I: Texts, Oxford 1994 (PTS), pp. 608-622.'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_kAtyAyanasmRti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kAtyAyanasmRti.xml
+source_edition: Pandurang Vaman Kane Kātyāyanasmṛtisāroddhāraḥ or Kātyāyanasmṛti on vyavahāra (law and procedure). Text (reconstructed), translation, notes and introduction Bombay
 contributors:
 - 'data entry: Akihiko Akamatsu'
 - 'contribution to GRETIL: Akihiko Akamatsu'

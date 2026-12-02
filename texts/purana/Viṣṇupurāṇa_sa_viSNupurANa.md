@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_viSNupurANa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNupurANa.xml
-source_edition: 'Bombay : Venkatesvara Steam Press 1910'
+source_edition: 'Bombay: Venkatesvara Steam Press 1910'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -8871,7 +8871,9 @@ yaḥ karoti kṛtaṃ tena śrāddhaṃ bhavati pārthiva // 3,14.31 //
 
 iti śrīviṣṇumahāpurāṇe tṛtīyāṃśe caturdaśo 'dhyāyaḥ (14)
 
-aureva uvāca brāhmaṇānbhojayecchraddhe yadguṇāṃstānnibhodha me // 3,15.1 //
+aureva uvāca
+
+brāhmaṇānbhojayecchraddhe yadguṇāṃstānnibhodha me // 3,15.1 //
 
 triṇāciketastrimadhustrisuparmaḥṣajaṅgavit /  
 vedavicchrotriyo yogī tathā vai jyeṣṭhasāmagaḥ // 3,15.2 //
@@ -9581,7 +9583,8 @@ tanmahyaṃ guruṇākhyātaṃ nityanaimittikātmakam // 4,1.1 //
 varmadharmāstathākhyātā dharmā ye cāśrameṣu ca /  
 śrotumicchāmyahaṃ vaṃśaṃ rājñāṃ tadbrūhi me guro // 4,1.2 //
 
-śrīparāśara vāca maitreya śrūyatāmayamanekayajśuravīradhīrabhūpālālaṅkṛto brahmādirmānavo vaṃśaḥ // 4,1.3 //
+śrīparāśara vāca  
+maitreya śrūyatāmayamanekayajśuravīradhīrabhūpālālaṅkṛto brahmādirmānavo vaṃśaḥ // 4,1.3 //
 
 tadasya vaṃśasyanupūrvīmaśeṣavaṃśapāpapraṇāśanāya maitreyaitāṃ kathaṃ śṛṇu // 4,1.4 //
 
@@ -9793,7 +9796,9 @@ dattvātha sa nṛpo jagāma hemālayaṃ vai tapase dhṛtātmā // 4,1.96 //
 
 iti śrīviṣṇumahāpurāṇe caturthāśe prathamodhyāyaḥ (1)
 
-śrīparāśara uvāca yāvacca brahmalokātsa kakudmī raivato nābhyeti tāvatpuṇyajanasaṃjñā rākṣasāstāmasya purīṃ kuśasthalīṃ najaghnuḥ // 4,2.1 //
+śrīparāśara uvāca
+
+yāvacca brahmalokātsa kakudmī raivato nābhyeti tāvatpuṇyajanasaṃjñā rākṣasāstāmasya purīṃ kuśasthalīṃ najaghnuḥ // 4,2.1 //
 
 taccāsya bhrātṛśataṃ puṇyajanatrāsāddiśo bheje // 4,2.2 //
 
@@ -9959,15 +9964,21 @@ kiṃ tvarthināmarthitadānadīkṣākṛtavrataślāghyamidaṃ kulaṃ te // 
 śatārdhasaṃkhyā stava saṃti kanyāstāsāṃ mamaikāṃ nṛpate prayaccha /  
 yatprārthanābhaṅgabhayādbibhemi tasmādahaṃ rājavarādiduḥkhāt // 4,2.79 //
 
-śrīparāśara uvāca iti ṛṣivacanamākarṇya sa rājā jarārjaritadehamṛṣimālokya pratyākhyānakātarastasmāccaca śāpabhīto bibhyatkiñcidadhomukhaściraṃ dadhyau ca // 4,2.80 //
+śrīparāśara uvāca
+
+iti ṛṣivacanamākarṇya sa rājā jarārjaritadehamṛṣimālokya pratyākhyānakātarastasmāccaca śāpabhīto bibhyatkiñcidadhomukhaściraṃ dadhyau ca // 4,2.80 //
 
 saubhariruvāca  
 naredrakasmātsumupaiṣi cīntāmahyamuktaṃ na mayātra kiñcit /  
 yāvaśyadeyā tanayā tayaiva kṛtārthatā no yadi kiṃ na labdhā // 4,2.81 //
 
-śrīparāśara uvāca atha tasya bhagavataḥ śāpabhītaḥsapraśrayastamuvācāsau rājā // 4,2.82 //
+śrīparāśara uvāca
 
-rājovāca bhagavan asmatkulasthitiriyaṃ ya eva kanyābhir ucito 'bhijavānvarastasmai kanyā pradīyate bhagavadyācñā cāsmanmanorathānāmapyatigocajaravartinī kathamapyeṣā saṃjātā tadevamupasthite na vidmaḥ kiṃ kurma ityetanmayācintyata ityabhihite ca tena bhūbhujā muniracintayat // 4,2.83 //
+atha tasya bhagavataḥ śāpabhītaḥsapraśrayastamuvācāsau rājā // 4,2.82 //
+
+rājovāca
+
+bhagavan asmatkulasthitiriyaṃ ya eva kanyābhir ucito 'bhijavānvarastasmai kanyā pradīyate bhagavadyācñā cāsmanmanorathānāmapyatigocajaravartinī kathamapyeṣā saṃjātā tadevamupasthite na vidmaḥ kiṃ kurma ityetanmayācintyata ityabhihite ca tena bhūbhujā muniracintayat // 4,2.83 //
 
 ayamanyo 'smatpratyākhyānopāyo vṛddhoyamanabhimataḥ strīṇāṃ kimata kanyākānāmityamunā saṃcintyaitadabhihitamevamastu tathā kariṣyāmīti saṃcintya māndhātāramuvāca // 4,2.84 //
 
@@ -9995,7 +10006,9 @@ mayā mayotikṣitipātmajānāṃ tadarthamatyarthakalirbabhūva // 4,2.93 //
 yadā munis tābhir atīvahārdāddhṛtaḥsa kanyābhir anindyakīrtiḥ /  
 tadā sa kanyādhikṛto nṛpāya yathāvajācaṣṭa vinamramūrtiḥ // 4,2.94 //
 
-śrīparāśara uvāca tadavagamātkiṅkibhetatkathadhametatkiṃ kiṃ karomi kiṃ mayābhihitamityākulamatiranicchannapi kathamapi rājānumene // 4,2.95 //
+śrīparāśara uvāca
+
+tadavagamātkiṅkibhetatkathadhametatkiṃ kiṃ karomi kiṃ mayābhihitamityākulamatiranicchannapi kathamapi rājānumene // 4,2.95 //
 
 kṛtānurūpavivāhaś ca maharṣiḥsakalā eva tāḥ kanyāḥsvamāśramamanayat // 4,2.96 //
 
@@ -10077,7 +10090,9 @@ mamācalaṃ cittamapetadoṣaṃ sadāstu viṣṇāvamavāya bhūyaḥ // 4,2.
 samastabhūtādamalādanantātsarveśvarādanyadanādimadhyāt /  
 yasmānna kiñcittamahaṃ gurūṇāṃ paraṃ guruṃ saṃśrayamemi viṣṇumā // 4,2.128 //
 
-śrīparāśara uvāca ityātmānimātmanaivābidāyāsau saubharirapahāya putragṛhāsanaparigrahādikamaśeṣamarthajātaṃ sakalabhāryāsamanvitoṃ vanaṃ praviveśa // 4,2.129 //
+śrīparāśara uvāca
+
+ityātmānimātmanaivābidāyāsau saubharirapahāya putragṛhāsanaparigrahādikamaśeṣamarthajātaṃ sakalabhāryāsamanvitoṃ vanaṃ praviveśa // 4,2.129 //
 
 tatrāpyanudinaṃ vaikhānasaniṣpādyamaśeṣakriyākalāpaṃ niṣpādya kṣapitasakalapāpaḥ paripakvamanovṛttirātmanyagnīnsamāropya bhikṣurabhavat // 4,2.103 //
 
@@ -10189,7 +10204,9 @@ sagaropi smadhiṣṭhānamāgamya askhalitacakraḥsaptadvīpavatīmimāmurvī�
 
 iti śrīviṣṇumahāpurāṇecaturthāṃśe tṛtīyo 'dhyāyaḥ (3)
 
-śrīparāśara uvāca kāśyapaduhitā mumatirvidarbharājatanayā keśinī ca dve bhārye sagarasyāstām // 4,4.1 //
+śrīparāśara uvāca
+
+kāśyapaduhitā mumatirvidarbharājatanayā keśinī ca dve bhārye sagarasyāstām // 4,4.1 //
 
 tābhyāṃ cāpatyārthamaurvaḥ parameṇa samādhinārādhito varamadāt // 4,4.2 //
 
@@ -10418,7 +10435,9 @@ eteṣāṃ caritaṃ śṛṇvan sarvapāpaiḥ pramucyate // 4,4.113 //
 
 iti śrīviṣṇumahāpurāṇe caturthaṃśe caturatho 'dhyāyaḥ (4)
 
-śrīparāśara uvāca ikṣvākutinayo yosau nimirnāmnā sahasraṃ vatsaraṃ satramārebhe // 4,5.1 //
+śrīparāśara uvāca
+
+ikṣvākutinayo yosau nimirnāmnā sahasraṃ vatsaraṃ satramārebhe // 4,5.1 //
 
 vasiṣṭhiṃ ca hotāraṃ varayāmāsa // 4,5.2 //
 
@@ -10682,7 +10701,9 @@ eko 'gnirādāvabhavat ekena tvatra manvantare tredhā pravartitāḥ // 4,6.94 
 
 iti śriviṣṇumahāpurāṇe caturthāṃśe ṣaṣṭho 'dhyāyaḥ (6)
 
-śrīparāśara uvāca tasyāpyāyurdhīmānamāvasurvaniśvāvasuḥśrutāyuḥ śayurayutāyuritisaṃjñāḥ ṣaṭ putrā abhavan // 4,7.1 //
+śrīparāśara uvāca
+
+tasyāpyāyurdhīmānamāvasurvaniśvāvasuḥśrutāyuḥ śayurayutāyuritisaṃjñāḥ ṣaṭ putrā abhavan // 4,7.1 //
 
 tathāmāvasorbhīmanāmā putro 'bhavat // 4,7.2 //
 
@@ -10762,7 +10783,9 @@ teṣāṃ ca bahūni kauśikagotrāṇi ṛṣyantareṣu vivāhyānyabhavat //
 
 iti śrīviṣṇumahāpurāṇe caturthaṃśe saptamo 'dhyāyaḥ (7)
 
-śrīparāśara uvāca purūravaso jyeṣṭhaḥ putro yastvāyurnāmā sa rāhorduhitaramupayeme // 4,8.1 //
+śrīparāśara uvāca
+
+purūravaso jyeṣṭhaḥ putro yastvāyurnāmā sa rāhorduhitaramupayeme // 4,8.1 //
 
 tasyāṃ ca pañca putrānutpādayāmāsa // 4,8.2 //
 
@@ -10807,7 +10830,9 @@ rajestu saṃtatiḥ śruyatām // 4,8.21 //
 
 iti śrīviṣṇumāhāpurāṇe caturthāṃśe 'ṣṭamo 'dhyāya (8)
 
-śrīparāśara uvāca rajostu pañca putraśatānyatulabalaparākramasārāmāyasan // 4,9.1 //
+śrīparāśara uvāca
+
+rajostu pañca putraśatānyatulabalaparākramasārāmāyasan // 4,9.1 //
 
 devāsurasaṃgrāmāraṃbhe ca parasparavadhepsavo devāścāsurāś ca brahmaṇāmupetya papracchuḥ // 4,9.2 //
 
@@ -10865,7 +10890,9 @@ tato nahuṣavaṃśaṃ pravakṣyāmi // 4,9.28 //
 
 iti śrīviṣṇumāhāpurāṇe caturthāṃśe navamo 'dhyāyaḥ (9)
 
-śrīparāśara uvāca yatiyayātisaṃyātyāyātiviyātikṛtisaṃjñā nahuṣasya ṣaṭ putrā mahābalaparākramā babhūvuḥ // 4,10.1 //
+śrīparāśara uvāca
+
+yatiyayātisaṃyātyāyātiviyātikṛtisaṃjñā nahuṣasya ṣaṭ putrā mahābalaparākramā babhūvuḥ // 4,10.1 //
 
 yatistu rājyaṃ naicchat // 4,10.2 //
 
@@ -10944,7 +10971,9 @@ sarvapṛthvīpatiṃ puruṃ sobhiṣicya vanaṃ yayau // 4,10.32 //
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśe daśamo 'dhyāyaḥ (10)
 
-śrīparāśara uvāca ataḥ paraṃ yayāteḥ prathamaputrasya yadorvaṃśamahaṃ kathayāmi // 4,11.1 //
+śrīparāśara uvāca
+
+ataḥ paraṃ yayāteḥ prathamaputrasya yadorvaṃśamahaṃ kathayāmi // 4,11.1 //
 
 yatrāśeṣalokanivāso manuṣyasiddhagandharvayakṣarākṣasaguhyakakiṃpuruṣāpsaroragavihagadaityadānavādityarudravasvaśvimaruddevarṣibhir mumukṣubhir dharmārthakāmamokṣārthibhiś ca tattatphalalābhāya sadābhiṣṭuto 'paricchedyamāhātmyāṃśena bhagavānanādinidhano viṣṇuravatatāra // 4,11.2 //
 
@@ -11006,7 +11035,9 @@ yādavāś ca yadunāmopalakṣaṇāditi // 4,11.30 //
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśa ekādaśo 'dhyāyaḥ (11)
 
-śrīparāśara uvāca kroṣṭostu yaduputrasyātmajo dhvajinīvān // 4,12.1 //
+śrīparāśara uvāca
+
+kroṣṭostu yaduputrasyātmajo dhvajinīvān // 4,12.1 //
 
 tataś ca svātiḥ tato ruśaṅkuḥ ruśaṅkościtrarathaḥ // 4,12.2 //
 
@@ -11067,7 +11098,9 @@ athainaṃ śaivyovāca // 4,12.28 //
 nāhaṃ prasūtā putreṇa nānyā patnyabhavattava /  
 snuṣāsaṃbandhatā hyoṣā katamena sutena te // 4,12.29 //
 
-śrīparāśara uvāca ityātmerṣyākopakaluṣitavacanamuṣitaviveko bhayādduruktāparihārārthamidamavanīpatirāha // 4,12.30 //
+śrīparāśara uvāca
+
+ityātmerṣyākopakaluṣitavacanamuṣitaviveko bhayādduruktāparihārārthamidamavanīpatirāha // 4,12.30 //
 
 yaste janiṣyatyātmajastasyeyamanāgatasyaiva bhāryā nirūpitetyākarṇyodbhūtamṛduhāsā tathetyāha // 4,12.31 //
 
@@ -11101,7 +11134,9 @@ ityetāṃ jyāmaghasya saṃtatiṃ samyakchraddhāsamanvitaḥ śrutvā pumān
 
 iti śrīviṣṇumāhāpurāṇe caturthāṃśe dvādaśo 'dhyāyaḥ (12)
 
-śrīparāśara uvāca bhajanabhajamānadivyāndhakadevāvṛdhamahābhojavṛṣṇisaṃjñāḥsatvatasya putrā babhūvuḥ // 4,13.1 //
+śrīparāśara uvāca
+
+bhajanabhajamānadivyāndhakadevāvṛdhamahābhojavṛṣṇisaṃjñāḥsatvatasya putrā babhūvuḥ // 4,13.1 //
 
 bhajamānasya nimikṛkaṇavṛṣmayastathānye dvaimātrāḥ śatajitsahasrajidayutajitsaṃjñāstrayaḥ // 4,13.2 //
 
@@ -11428,7 +11463,9 @@ ityetadbhagavato mithyābhiśastikṣālanaṃ yaḥ smarati na tasya kadācidal
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśe trayodaśo 'dhyāyaḥ (13)
 
-śrīparāśara uvāca anamitrasya putraḥ śinirnāmābhavat // 4,14.1 //
+śrīparāśara uvāca
+
+anamitrasya putraḥ śinirnāmābhavat // 4,14.1 //
 
 tasyāpi satyakaḥ satyakātsātyakiryuyudhānāparanāmā // 4,14.2 //
 
@@ -11546,7 +11583,9 @@ saṃprāptaḥ śiśupālatve sāyujyaṃ śāśvate harau // 4,15.2 //
 etadicchāmyahaṃ śrotuṃ sarvadharmabhṛttāṃ vara /  
 kautūhalapareṇaitatpṛṣṭo me vaktumarhasi // 4,15.3 //
 
-śrīparāśara uvāca daityeśvarasya vadhāyāśilalokotpattisthitivināśakāriṇā pūrvaṃ tanugrahaṇaṃ kurvatā nṛsiṃha rūpamāviṣkṛtam // 4,15.4 //
+śrīparāśara uvāca
+
+daityeśvarasya vadhāyāśilalokotpattisthitivināśakāriṇā pūrvaṃ tanugrahaṇaṃ kurvatā nṛsiṃha rūpamāviṣkṛtam // 4,15.4 //
 
 tatra ca hiraṇyakaśiporviṣṇurayamityetanna manasyabhūt // 4,15.5 //
 
@@ -11643,7 +11682,9 @@ sa sarvaiḥ pātakair mukto viṣṇulokaṃ prapadyate // 4,15.50 //
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśe pañcadaśo 'dhyāyaḥ (15)
 
-śrīparāśara uvāca ityeṣa samāsataste yadorvaṃśaḥ kathitaḥ // 4,16.1 //
+śrīparāśara uvāca
+
+ityeṣa samāsataste yadorvaṃśaḥ kathitaḥ // 4,16.1 //
 
 atha durvasorvaśamavadhāraya // 4,16.2 //
 
@@ -11657,7 +11698,9 @@ evaṃ yayātiśāpāttadvaṃśaḥ pauravameva vaṃśaṃ samāśritavān // 
 
 iti śrīviṣṇumahāpurāme cuturthāṃśe ṣoḍaśo 'dhyāyaḥ (16)
 
-śrīparāśara uvāca druhyostu tanayo babhruḥ // 4,17.1 //
+śrīparāśara uvāca
+
+druhyostu tanayo babhruḥ // 4,17.1 //
 
 babhroḥsetuḥ // 4,17.2 //
 
@@ -11729,7 +11772,9 @@ ataś ca puruvaṃśaṃ śrotumarhasi // 4,18.30 //
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśe 'ṣṭādaśo 'dhyāyaḥ (18)
 
-śrīparāśara uvāca pūrorjanamejayastasyāpi pracinvān pracinvataḥ pravīraḥ pravīrānmanasyurmanasyoścābhayadaḥ tasyāpi sudyuḥsudyor bahugataḥ tasyāpi saṃyātiḥsaṃyāterahaṃyātiḥ tato raudrāśvaḥ // 4,19.1 //
+śrīparāśara uvāca
+
+pūrorjanamejayastasyāpi pracinvān pracinvataḥ pravīraḥ pravīrānmanasyurmanasyoścābhayadaḥ tasyāpi sudyuḥsudyor bahugataḥ tasyāpi saṃyātiḥsaṃyāterahaṃyātiḥ tato raudrāśvaḥ // 4,19.1 //
 
 ṛteṣukakṣeṣusthaṇḍileṣukṛteṣujaleṣudharmedhṛteṣusthaleṣusannateṣunāmāno raudrāśvasya daśa putrā babhūvuḥ // 4,19.2 //
 
@@ -11901,7 +11946,9 @@ ityete mayā māgadhā bhūpālāḥ kathitāḥ // 4,19.85 //
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśa ekonaviṃśo 'dhyāyaḥ (19)
 
-śrīparāśara uvāca parīkṣitaś ca janamejayaśrutasenograsenabhīmasenāścātvāraḥ putrāḥ // 4,20.1 //
+śrīparāśara uvāca
+
+parīkṣitaś ca janamejayaśrutasenograsenabhīmasenāścātvāraḥ putrāḥ // 4,20.1 //
 
 jahnostu surathonāmātmajo babhūva // 4,20.2 //
 
@@ -12010,7 +12057,9 @@ yo 'yaṃ sāṃpratamedadbhūmaṇḍalamakhaṇḍitāyatidharmeṇa pālayat�
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśe viṃśo 'dhyāyaḥ (20 )
 
-śrīparāśara uvāca ataḥ paraṃ bhaviṣyānahaṃ bhūpālānkīrtayiṣyāmi // 4,21.1 //
+śrīparāśara uvāca
+
+ataḥ paraṃ bhaviṣyānahaṃ bhūpālānkīrtayiṣyāmi // 4,21.1 //
 
 yo 'yaṃ sāṃpratamavanīpatiḥ parīkṣittasyāpi janamejayaśrutasenograsenabhīmasenāścatvāraḥ putrā bhaviṣyanti // 4,21.2 //
 
@@ -12049,7 +12098,9 @@ kṣemakaṃ prāpya rājānaṃ saṃsthānaṃ prāpyate kalau // 4,21.18 //
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśa evaviṃśo 'dhyāyaḥ (21)
 
-śrīparāśara uvāca ataścekṣvākavo bhaviṣyāḥ pārthivāḥ kathyante // 4,22.1 //
+śrīparāśara uvāca
+
+ataścekṣvākavo bhaviṣyāḥ pārthivāḥ kathyante // 4,22.1 //
 
 bṛhadbalasya putro bṛhatkṣaṇaḥ // 4,22.2 //
 
@@ -12078,7 +12129,9 @@ yatastaṃ prāpya rājānaṃ saṃsthāṃ prāpsyati vai kalau // 4,22.13 //
 
 iti śrīmahāviṣṇupurāṇe cuturthāṃśe dvāviṃśo 'dhyāyaḥ (22)
 
-śrīparāśara uvāca māgadhānāṃ bārhadrathānāṃ bhāvināmanukramaṃ kathayiṣyāmi // 4,23.1 //
+śrīparāśara uvāca
+
+māgadhānāṃ bārhadrathānāṃ bhāvināmanukramaṃ kathayiṣyāmi // 4,23.1 //
 
 atra hi vaṃśe mahābalaparākramā jarāṃsaṃdhapradhānā babhūvuḥ // 4,23.2 //
 
@@ -12106,7 +12159,9 @@ ityete bārhadrathā bhūpatayo varṣasahasramekaṃ bhaviṣyanti // 4,23.13 /
 
 iti śrīviṣṇumahāpurāṇe caturthāṃśe trayoviṃśo 'dhyāyaḥ (23)
 
-śrīparāśara uvāca yo 'yaṃ ripuñjayo nāma bārhadrathontyaḥ tasyāmātyo muniko nāma bhaviṣyati // 4,24.1 //
+śrīparāśara uvāca
+
+yo 'yaṃ ripuñjayo nāma bārhadrathontyaḥ tasyāmātyo muniko nāma bhaviṣyati // 4,24.1 //
 
 sa cainaṃ svāminaṃ hatvā svuputraṃ pradyotanāmānamabhiṣekṣyati // 4,24.2 //
 

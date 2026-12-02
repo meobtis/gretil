@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_zrAvakabhUmi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zrAvakabhUmi.xml
 source_edition: Srāvakabhūmi, The First Chapter, Revised Sanskrit Text and Japanese Translation, ed. Śrāvakabhūmi Study Group (The Institute for Comprehensive Studies of Buddhism, Taisho University), Tokyo 1998 (Taisho University Sogo Bukkyo Kenyujo, 4). = Śbh I and Srāvakabhūmi, The Second Chapter with Asamāhitā bhūmiḥ, Śrutamayī bhūmiḥ, Cintāmayī bhūmiḥ, Revised Sanskrit Text and Japanese Translation, ed. Śrāvakabhūmi Study Group (The Institute for Comprehensive Studies of Buddhism, Taisho University), Tokyo 2007 (Taisho Daigaku Sogobukkyo Kenyujo, 18). = Śbh II
+content_note: Besides parts of the Śrāvakabhūmi the file holds the Asamāhitā, Śrutamayī and Cintāmayī bhūmis and the Ābhiprāyikārthagāthās.
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -2786,7 +2787,7 @@ mūlasāmantakaiḥ śuddhaṃ brahmacaryaṃ cared api // iti //
 
 mandakaukṛtyāsthānakaukṛtyavivarjanayā smṛtisaṃpramoṣavivarjanayā ca niṣṭhākālaprayogakālayor brahmacaryaśuddhiṃ paridīpayati //
 
-A. V-1-c, MsG.26b8L, P.249b7, D.216b2, N.233a3, Ch.368d  
+A. V-1-c,  
 (24) bhaved ārabdhavīryaś ca nityaṃ dṛḍhaparākramaḥ /  
 niṣevetāpramādaṃ ca pañcāṅgaṃ supratiṣṭhitaḥ // iti //
 

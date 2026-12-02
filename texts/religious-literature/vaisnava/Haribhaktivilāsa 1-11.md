@@ -3393,7 +3393,8 @@ samasta-pāpa-nirmukto viṣṇu-loke sa modate // 4.8 //
 saṃmārjanaṃ tu yaḥ kuryāt puruṣaḥ keśavālaye |  
 rajas-tamobhyāṃ nirmuktaḥ sa bhaven nātra saṃśayaḥ // 4.9 //
 
-pāṃśūnāṃ yāvatāṃ rājan kuryāt saṃmārjanaṃ naraḥ tāvanty abdāni sa sukhī nākam āsādya modate // 4.10 //
+pāṃśūnāṃ yāvatāṃ rājan kuryāt saṃmārjanaṃ naraḥ  
+tāvanty abdāni sa sukhī nākam āsādya modate // 4.10 //
 
 śrī-vārāhe-  
 yāvatkāni prahārāṇi bhūmi-saṃmārjane daduḥ |  
@@ -5594,7 +5595,9 @@ vinidra-sarasī-ruhodara-rajaś-cayoddhūsaraiḥ |
 pradīpita-manobhava-vraja-vilāsinī-vāsasāṃ  
 vilolana-vihāribhiḥ satata-sevitaṃ mārutaiḥ // 5.170 //
 
-pravāla-nava-pallavaṃ marakata-cchadaṃ vajra-mauktika-prakara-korakaṃ kamala-rāga-nānā-phalam | sthaviṣṭham akhila-rtubhiḥ satata-sevitaṃ kāmadaṃ tad-antar api kalpakāṅghripam udañcitaṃ cintayet // 5.171 //
+pravāla-nava-pallavaṃ marakata-cchadaṃ vajra-mauktika-prakara-korakaṃ kamala-rāga-nānā-phalam | sthaviṣṭham akhila-rtubhiḥ satata-sevitaṃ kāmadaṃ
+
+tad-antar api kalpakāṅghripam udañcitaṃ cintayet // 5.171 //
 
 suhema-śikharāvaler udita-bhānuvad bhāsvaram  
 adho 'sya kanaka-sthalīm amṛta-śīkarāsāriṇaḥ |  
@@ -6451,7 +6454,7 @@ dattaṃ devena tuṣṭena sva-sthānaṃ mama bhaktitaḥ // 5.394 //
 padma-koṭi-sahasrais tu pūjite mayi yat phalam |  
 tat phalaṃ koṭi-guṇitaṃ śālagrāma-śilārcane // 5.395 //
 
-pūjito æhaṃ na tair martyair namito 'haṃ na tair naraiḥ |  
+pūjito 'haṃ na tair martyair namito 'haṃ na tair naraiḥ |  
 na kṛtaṃ martya-loke yaiḥ śālagrāma-śilārcanam // 5.396 //
 
 śālagrāma-śilāgre tu yaḥ karoti mamārcanam |  
@@ -8180,7 +8183,8 @@ atha dhūpeṣu niṣiddhaṃ
 
 na dhūparthe jīva-jatam // 8.10 //
 
-tatraivāpavādaḥ vinā mṛgamadaṃ dhūpe jīva-jātaṃ vivarjayet // 8.11 //
+tatraivāpavādaḥ  
+vinā mṛgamadaṃ dhūpe jīva-jātaṃ vivarjayet // 8.11 //
 
 kālikā-purāṇe --
 
@@ -12822,7 +12826,7 @@ syāt saṅgamo 'nugraha eṣa nas tava // 10.291 //
 yāvat te māyayā spṛṣṭā bhramāma iha karmabhiḥ |  
 tāvad bhavat-prasaṅgānāṃ saṅgaḥ syān no bhave bhave // 10.292 //
 
-śrī-prahlādenāpi saptama-skandhe [BhP 7.9.24] -- tasmād amūs tanu-bhṛtām aham āśiṣo æjña āyuḥ śriyaṃ vibhavam aindriyam āviriñcyāt | necchāmi te vilulitān uruvikrameṇa kālātmanopanaya māṃ nija-bhṛtya-pārśvam // 10.293 // iti |
+śrī-prahlādenāpi saptama-skandhe [BhP 7.9.24] -- tasmād amūs tanu-bhṛtām aham āśiṣo 'jña āyuḥ śriyaṃ vibhavam aindriyam āviriñcyāt | necchāmi te vilulitān uruvikrameṇa kālātmanopanaya māṃ nija-bhṛtya-pārśvam // 10.293 // iti |
 
 athāsat-saṅga-doṣāḥ | śrī-kātyāyana-vākye --
 
@@ -13109,7 +13113,7 @@ skānde śrī-brahma-nārada-saṃvāde -
 vaiṣṇavāni tu śāstrāṇī ye śṛṇvanti paṭhanti ca |  
 dhanyās te mānavā loke tesāṃ kṛṣṇaḥ prasīdati // 10.368 //
 
-vaiṣṇavāni tu śāstrāṇī ye ærcayanti gṛhe narāḥ |  
+vaiṣṇavāni tu śāstrāṇī ye 'rcayanti gṛhe narāḥ |  
 sarva-pāpa-vinirmuktā bhavanti sura-vanditāḥ // 10.369 //
 
 sarvasvenāpi viprendra kartavyaḥ śāstra-saṅgrahaḥ |  
@@ -13708,7 +13712,8 @@ dārān sutān gṛhān prāṇān yat parasmai nivedanam // 10.503 //
 evaṃ kṛṣṇātma-nātheṣu manuṣyeṣu ca sauhṛdam |  
 paricaryāṃ cobhayatra mahatsu nṛṣu sādhuṣu // 10.504 //
 
-parasparānukathanaṃ pāvanaṃ bhagavad-yaśaḥ mitho ratir mithas tuṣṭir nivṛttir mitha ātmanaḥ // 10.505 //
+parasparānukathanaṃ pāvanaṃ bhagavad-yaśaḥ  
+mitho ratir mithas tuṣṭir nivṛttir mitha ātmanaḥ // 10.505 //
 
 śrī-bhagavatā ca [BhP 11.11.34-41] -  
 mal-liṅga-mad-bhakta-jana- darśana-sparśanārcanam |  
@@ -16667,7 +16672,8 @@ gāruḍāni ca ratnāni vibhṛyāt prayato naraḥ // 11.682 //
 prasnigdhāmala-keśaś ca sugandhaś cāru-veśa-dhṛk |  
 kiṃcit parasvaṃ na haret nālpam apy apriyaṃ vadet // 11.683 //
 
-priyaṃ ca nānṛtaṃ brūyān nānya-doṣān udīrayet nānya-striyaṃ tathā vairaṃ rocayet puruṣarṣabha // 11.684 //
+priyaṃ ca nānṛtaṃ brūyān nānya-doṣān udīrayet  
+nānya-striyaṃ tathā vairaṃ rocayet puruṣarṣabha // 11.684 //
 
 na duṣṭaṃ yānam ārohet kula-cchāyāṃ na saṃśrayet // 11.685 //
 

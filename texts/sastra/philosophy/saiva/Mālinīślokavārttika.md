@@ -1075,7 +1075,7 @@ deśakālakriyākārakalpanāpathavarjitaḥ /
 devadevas tathaivāsya śaktiḥ sā viśvarūpiṇī // 1.350 //
 
 tad viśvam api kālādikalaṅkāṅkakalojjhitam /  
-\\hspace{3cm} bhairavābhedavartinam // 1.351 //
+bhairavābhedavartinam // 1.351 //
 
 tatsvātantryāt svatantraṃ tat svātmani procchalat sthitam /  
 yato bhāti tato 'py astaśivāveśabahiṣkṛtam // 1.352 //
@@ -1489,7 +1489,7 @@ bandhāśrayavighātena tadanugrahas tathā // 1.487 //
 akṣaṃ svāvayaveṣv eva x x x samavāyinaḥ /  
 viśeṣeṇa nabho naiva kvāpy āśritam iti sthitiḥ // 1.488 //
 
-saṃyogitā tu \\ldots sākaṃ bhāvena vartate /  
+saṃyogitā tu … sākaṃ bhāvena vartate /  
 tadanugrahaghātābhyām api vikriyatāṃ tataḥ // 1.489 //
 
 yad anugrahas tad anugrahaḥ sa tadāśrayaḥ /  
@@ -1684,7 +1684,7 @@ tāvān asāv eka eva svarūpaprasphuṭātmakaḥ // 1.614 //
 
 śivaprakāśa āyāti. /
 
-\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ vicitro 'yaṃ na vastutaḥ /  
+vicitro 'yaṃ na vastutaḥ /  
 tatrātadrūpasaṃveśād vaicityraṃ paricarcyate // 1.615 //
 
 śivaprakāśe 'tadrūpapraveśas tu na saṃgataḥ /  
@@ -2593,7 +2593,7 @@ saṃvid ādheyatāṃ prāptā punar ādhāratāṃ gatā // 1.916 //
 
 uktaṃ cānuttare yāge punar evāsanaṃ /
 
-\\hspace{3cm} tataḥ /  
+tataḥ /  
 atra tu pravivikṣūṇāṃ jñaptikramavaśān muniḥ // 1.917 //
 
 ūcivān bhagavān eva viśvaṃ tan nānyatheti yat /  
@@ -3600,8 +3600,8 @@ yāvat tu viniyamyante tāvat tāvad vikurvate // 2.112 //
 pratyāhāro 'pi nāmāyaṃ yo 'kṣajāle pravartyate /  
 bandhasyārūḍhavṛttes tad vajralepena bandhanam // 2.113 //
 
-artheṣu tadbhogavidhau tadutthe \\ \\ duḥkhe sukhe vā galitābhiśaṅkam /  
-anāviśanto 'pi nimagnacittā \\ \\ jānanti vṛttikṣayasaukhyam antaḥ // 2.114 //
+artheṣu tadbhogavidhau tadutthe duḥkhe sukhe vā galitābhiśaṅkam /  
+anāviśanto 'pi nimagnacittā jānanti vṛttikṣayasaukhyam antaḥ // 2.114 //
 
 saty evātmani citsvabhāvamahasi svānte tathopakriyāṃ tasmai kurvati tatpracāracature saty akṣavarge 'pi ca /  
 satsv artheṣu rasādiṣu sphuṭataraṃ yad bhedavandhyodayaṃ yogī tiṣṭhati pūrṇaraśmikhacitas tat tattvam ādīyatām // 2.115 //
@@ -3715,8 +3715,8 @@ nissaranti mahollāsāḥ saṃkhyā yeṣu na vidyate /
 teṣāṃ ca prakaṭīkārāḥ kṛtāḥ prāg eva vistarāt /  
 atrābhinavagupte tu tattve ke 'py eva niścitāḥ // 2.150 //
 
-ketakīkusumasaurabhe bhṛśaṃ \\ \\ bhṛṅga eva rasiko na makṣikā /  
-bhairavīyaparamādvayārcane \\ \\ ko 'pi rajyati na bhedamohitaḥ // 2.151 //
+ketakīkusumasaurabhe bhṛśaṃ bhṛṅga eva rasiko na makṣikā /  
+bhairavīyaparamādvayārcane ko 'pi rajyati na bhedamohitaḥ // 2.151 //
 
 nātra rūḍhasya kāryā syāc chuddhiḥ kācana kutracit /  
 aśuddhaṃ hi jagaty eva bhairavātmani kiṃ bhavet // 2.152 //
@@ -3727,11 +3727,11 @@ anavasthā bhaved itthaṃ vyarthānyonyāśritis tathā // 2.153 //
 aśuddhasya tirodhāne śuddhaṃ nāma pralīyate /  
 pratiyogikṛtaṃ tad dhi na svabhāvena nīlavat // 2.154 //
 
-ata eva na kaścid āgraho \\ \\ viṣayāṇāṃ grahaṇe 'py apohane /  
-parabhairavasaṃvidātmanaḥ \\ \\ svayam evocchalitā hi bhoktṛtā // 2.155 //
+ata eva na kaścid āgraho viṣayāṇāṃ grahaṇe 'py apohane /  
+parabhairavasaṃvidātmanaḥ svayam evocchalitā hi bhoktṛtā // 2.155 //
 
-sarvam atra vihitaṃ yato 'munā \\ \\ vartmanā sakalam eva yujyate /  
-mārgam evam apahastya kiṃcana \\ \\ kāpi naiva nanu yāti yuktatām // 2.156 //
+sarvam atra vihitaṃ yato 'munā vartmanā sakalam eva yujyate /  
+mārgam evam apahastya kiṃcana kāpi naiva nanu yāti yuktatām // 2.156 //
 
 tathāhi dīkṣā nāmeyaṃ yā malānāṃ nikartanī /  
 sa bhedavādināṃ pakṣe kathaṃ nāmopapadyate // 2.157 //
@@ -4092,7 +4092,7 @@ tattatrākālakalitaṃ svātantryādvaitasundaram // 2.273 //
 tām avasthitim ātmīyāṃ garbhīkṛtyānapāyinīm /  
 śrīkaṇṭhanāthaḥ provāca śrīmatkiraṇaśāsane // 2.274 //
 
-sarvam etat pravṛttyarthaṃ śrot\\rr ṇāṃ tu vibhedataḥ /  
+sarvam etat pravṛttyarthaṃ śrot ṝ ṇāṃ tu vibhedataḥ /  
 arthabhedāt tu bhedo 'yam upacārāt prakalpate // 2.275 //
 
 phalabhedo na kalpyo 'tra kalpyaś ced ayathātatham /  

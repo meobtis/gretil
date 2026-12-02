@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_saddharmapuNDarIkasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saddharmapuNDarIkasUtra.xml
-source_edition: 'P.L. Vaidya, Darbhanga : The Mithila Institute, 1960 (Buddhist Sanskrit Texts, 6)'
+source_edition: 'P.L. Vaidya, Darbhanga: The Mithila Institute, 1960 (Buddhist Sanskrit Texts, 6)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -345,7 +345,8 @@ aśīti so antarakalpa pūrṇāṃ tahi śāsane bhāṣati agradharmān // 1.8
 aṣṭāśataṃ tasya abhūṣi śiṣyāḥ paripācitā ye tada tena sarve /  
 dṛṣṭā ca tebhirbahubuddhakoṭyaḥ satkāru teṣāṃ ca kṛto maharṣiṇām // 1.87 //
 
-caryāṃ caritvā tada ānulomikīṃ buddhā abhūvan bahulokadhātuṣu parasparaṃ te ca anantareṇa anyonya vyākarṣu tadāgrabodhaye // 1.88 //
+caryāṃ caritvā tada ānulomikīṃ buddhā abhūvan bahulokadhātuṣu  
+parasparaṃ te ca anantareṇa anyonya vyākarṣu tadāgrabodhaye // 1.88 //
 
 teṣāṃ ca buddhāna paraṃpareṇa dīpaṃkaraḥ paścimako abhūṣi /  
 devātidevo ṛṣisaṃghapūjito vinītavān prāṇisahasrakoṭyaḥ // 1.89 //

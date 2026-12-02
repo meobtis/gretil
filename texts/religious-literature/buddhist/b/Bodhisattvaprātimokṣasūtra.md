@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_bodhisattvaprAtimokSasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bodhisattvaprAtimokSasUtra.xml
-source_edition: 'Nalinaksa Dutt: Bodhisattva-prātimokṣa-sūtram. Calcutta : Calcutta Oriental Press, 1931, p 11-19.'
+source_edition: 'Nalinaksa Dutt: Bodhisattva-prātimokṣa-sūtram. Calcutta: Calcutta Oriental Press, 1931, p 11-19.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

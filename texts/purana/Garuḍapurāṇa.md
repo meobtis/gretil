@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_garuDapurANa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_garuDapurANa.xml
-source_edition: 'Bombay : Venkatesvara Steam Press (or a reprint thereof)'
+source_edition: 'Bombay: Venkatesvara Steam Press (or a reprint thereof)'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -11694,7 +11694,8 @@ snānadānādikaṃ sarvamasyāmakṣayyamucyate // 1,130.1 //
 saptamyāṃ prāśayeccapi bhojyaṃ viprānraviṃ yajet /  
 oṃ khakholkāyamṛtatvaṃ (tantaṃ) priyasaṅgamo bhava sada svāhā // 1,130.2 //
 
-aṣṭamyāṃ pāraṇaṃ kuryānmarīcaṃ prāśya svargabhāk saptamyāṃ niyataḥ snātvā pūjayitvā divākaram // 1,130.3 //
+aṣṭamyāṃ pāraṇaṃ kuryānmarīcaṃ prāśya svargabhāk  
+saptamyāṃ niyataḥ snātvā pūjayitvā divākaram // 1,130.3 //
 
 dadyātphalāni viprebhyo mārtaṇḍaḥ prīyatāmiti /  
 kharjūraṃ nārikelaṃ vā prāśayenmātuluṅgakam // 1,130.4 //

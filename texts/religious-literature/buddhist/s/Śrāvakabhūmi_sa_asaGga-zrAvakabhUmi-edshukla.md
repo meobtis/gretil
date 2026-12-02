@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_asaGga-zrAvakabhUmi-edshukla
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-zrAvakabhUmi-edshukla.xml
 author: Asaṅga
-source_edition: 'Karunesha Shukla: Sravakabhumi of Acarya Asanga, Patna : K.P. Jayaswal Research Institute, 1973 (Tibetan Sanskrit Works Series, 14 and 28)'
+source_edition: 'Karunesha Shukla: Sravakabhumi of Acarya Asanga, Patna: K.P. Jayaswal Research Institute, 1973 (Tibetan Sanskrit Works Series, 14 and 28)'
 contributors:
 - 'data entry: Ms. Anula Shakya'
 - 'contribution to GRETIL: Ms. Anula Shakya'

@@ -7,6 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_amoghapAzahRdayasUtra-mz
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra-mz.xml
+source_edition: Meisezahl, R. O. The Amoghapāśahṛdaya-dhāraṇī. The Early Sanskrit Manuscript of the Reiunji Critically Edited and Translated Monumenta Nipponica 17 265-328 | Fragmentary Nepalese palm-leaf Ms. (University Library Cambridge Or. Ms. 152), as edited by Meisezahl.
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

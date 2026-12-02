@@ -305,7 +305,7 @@ etāsām sampātas draṣṭā yasmin @bhavet deśe// 4.20 //
 ūrdhvam adhastāt draṣṭur jñeyam dṛś-maṇḍalam graha-abhimukham/  
 dṛś-kṣepa-maṇḍalam api prāc-lagnam @syāt %tri-rāśi-ūnam// 4.21 //
 
-kāṣṭha-mayam sama-vṛttam samantatas sama-gurum laghum golam/ // 2.22 //
+kāṣṭha-mayam sama-vṛttam samantatas sama-gurum laghum golam/ 2.22 //
 
 pārata-taila-jalais tam @bhramayet sva-dhiyā ca kāla-samam// 4.22 //
 
@@ -340,7 +340,7 @@ kṣiti-jāt unnata-bhāgānām yā jyā sā paras @bhavet śaṅkus/
 madhyāt nata-bhāga-jyā chāyā śaṅkos tu tasya eva// 4.32 //
 
 madhya-jyā-udaya-jīvā-saṃvarge vyāsa-#dala-hṛte yat @syāt/  
-tad-madhya-jyā-kṛtyos viśeṣa-mūlam sva-dṛś-kṣepas/ // 4.33 //
+tad-madhya-jyā-kṛtyos viśeṣa-mūlam sva-dṛś-kṣepas/ 4.33 //
 
 dṛś-dṛś-kṣepa-kṛti-viśeṣitasya mūlam sva-dṛś-gatis ku-vaśāt/  
 kṣiti-je svā dṛś-chāyā bhū-vyāsa-%ardham nabhas-madhyāt// 4.34 //

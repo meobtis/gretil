@@ -21433,7 +21433,7 @@ NYĀYASUDHĀ:
 eteṣāṃ brahmādīnām /  
 paramaprameyamāha- sa eveti //
 
-*... sa evaikaḥ svatantraḥ pūrṇasadguṇaḥ //* 
+*... sa evaikaḥ svatantraḥ pūrṇasadguṇaḥ //*
 
 NYĀYASUDHĀ: upasaṃharati- itīti //
 
@@ -23055,7 +23055,9 @@ tatastadviruddhasyāgamāderevāprāmāṇyaṃ yuktamiti /
 na kevalamupajīvyatvādiguṇenānyataḥ prabalaṃ pratyakṣam /  
 kintu svabhāvato 'pītyāśayavānāha- kva ceti //
 
-\*9,264\* *kva ca pratyakṣataḥ prāptamanumāgamabādhitam //*
+\*9,264\*
+
+*kva ca pratyakṣataḥ prāptamanumāgamabādhitam //*
 
 NYĀYASUDHĀ: pratyakṣataḥ prāptamiti sākṣātkārasiddham / anumānāgamaśabdau liṅgavacanavacanau / prāmāṇyanirṇayasyedānīṃ kriyamāṇatvāt / dṛṣṭamiti śeṣaḥ / yadi hi pratyakṣaprāptaṃ kvacidanumānāgamābhyāṃ bādhitamupalabdhavantaḥ tadā pratīmo 'numāditaḥ pratyakṣasya daurbalyam / naca tathā / īśvare doṣagrāhipratyakṣamāgamādibādhitaṃ dṛṣṭamiti cet / satyam / tatrāgamāderupajīvyatayā bādhakatvamiti vakṣyāmaḥ / "prābalyamāgamasyaiva jātyā teṣu triṣu smṛtam'; ityasya vaidikārtaviṣayatvādatra ca pṛthivyādiprapañcasya prastutatvānna virodhaḥ /
 
@@ -27252,9 +27254,7 @@ NYĀYASUDHĀ: smṛtiviruddhaṃ ca dveṣiṇāṃ mokṣakathanamityāśayavā
 *yo dviṣṭād vibudhaśreṣṭhaṃ devaṃ nārāyaṇaṃ prabhum /*  
 *kathaṃ sa na bhaved dveṣya ālokāntasya kasyacit // 3,3.113 //*
 
-*yo dviṣṭād vibudhaśreṣṭhaṃ devaṃ nārāyaṇaṃ prabhum /*  
-*majjanti pitarastasya narake śāśvatīḥ samāḥ /*  
-*ityādivākyasandohād dveṣiṇastama eva tu //*
+*yo dviṣṭād vibudhaśreṣṭhaṃ devaṃ nārāyaṇaṃ prabhum / majjanti pitarastasya narake śāśvatīḥ samāḥ / ityādivākyasandohād dveṣiṇastama eva tu //*
 
 \*10,173\*
 
@@ -29570,8 +29570,7 @@ NYĀYASUDHĀ:
 *akṣaṇvantaḥ karṇavantaḥ sakhāyo manojaveṣvasamā babhūvuḥ /*  
 *ādaghnāsa upakakṣāsa u tve hradā iva snātvā u tve dadṛśre // 3,4.43 //*
 
-*ityādīni ca vākyāni tāratamyaṃ vimuktigam /*  
-*vyaktaṃ vadanti ... //*
+*ityādīni ca vākyāni tāratamyaṃ vimuktigam / vyaktaṃ vadanti ... //*
 
 NYĀYASUDHĀ: sampadyogyatā / vimokṣo viśiṣyamokṣaḥ / nibandho nīcasthāne 'ndhe tamasi bandhaḥ / tādarthye caturthī / caśabda evārthe / bhagavatā svayamevokta iti sampadyate / anyathā vītyupasargasya vaiyarthyāpatteḥ /
 

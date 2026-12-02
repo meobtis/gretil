@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nAgArjuna-zAlistambakakArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-zAlistambakakArikA.xml
 author: Nāgārjuna
-source_edition: 'Sonam Rabten: Aryasalistambhakarika. Sarnath : Central Institute of Higher Tibetan Studies, 2004, 255-261.'
+source_edition: 'Sonam Rabten: Aryasalistambhakarika. Sarnath: Central Institute of Higher Tibetan Studies, 2004, 255-261.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

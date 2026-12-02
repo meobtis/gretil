@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_bilhaNa-caurapaJcAzikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bilhaNa-caurapaJcAzikA.xml
 author: Bilhaṇa
-source_edition: 'S.N. Tadpatrikar. Poona : Oriental Book Agency, 1966 (Poona Oriental Series, 86)'
+source_edition: 'S.N. Tadpatrikar. Poona: Oriental Book Agency, 1966 (Poona Oriental Series, 86)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'
@@ -154,7 +154,7 @@ adyāpi sā mama manastaṭinī sadāste romāñcavīcivilasadvipulasvabhāvā%
 kādambakeśararuciḥ kṣatavīkṣaṇaṃ māṃ gātraklamaṃ kathayatī priyarājahaṃsī // 44 //[^44]
 
 adyāpi sā hi navayauvanasundarāṅgī romāñcavīcivilasaccapalāṅgayaṣṭiḥ  
-matsvāntasārasacaladvirahoccapaṃkāt+ kim+cidgamaṃ prathayati priyarājahaṃsī // 44x //[^45]
+matsvāntasārasacaladvirahoccapaṃkāt+ kim+cidgamaṃ prathayati priyarājahaṃsī // 44\* //[^45]
 
 adyāpi tāṃ nṛpatī śekhararājaputrīṃ saṃpūrṇayauvanamadālasaghūrṇanetrīm  
 gandharvayakṣasurakiṃnaranāgakanyāṃ svargād aho nipatitām iva cintayāmi // 45 //[^46]

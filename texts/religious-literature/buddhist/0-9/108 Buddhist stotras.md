@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_108-buddhist-stotras
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_108-buddhist-stotras.xml
-source_edition: 'Janardan Shastri Pandey: Bauddha stotra Samgrahah, Varanasi : Motilal Banarsidass, 1994'
+source_edition: 'Janardan Shastri Pandey: Bauddha stotra Samgrahah, Varanasi: Motilal Banarsidass, 1994'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -3693,7 +3693,7 @@ yo 'līnāṃ pānadānādakṛta dhṛtamudaṃ saṃhatiṃ sevakānāṃ yasm
 deyādvo laukanāthiściramamaraśiraḥśāyireṇūtkaro 'sau śreyaḥ śrīvāsabhūmirnakhakiraṇahasatkeśaraḥ pādapadmaḥ // 39.33 //
 
 dehadrohāvahogrāhitahativihito dehināṃ hetirīhāsiddherāhūtirāho hṛtiratimahato bṛṃhatāṃhomahimnaḥ /  
-kleśavyūhāhitehāhutivihitabṛhaddrohiduḥkhāgnidāhavyāpohā vāhinī stādvahuvihitahitā padmahastāṅaghribhāvaḥ // 39.34 //
+kleśavyūhāhitehāhutivihitabṛhaddrohiduḥkhāgnidāha- vyāpohā vāhinī stādvahuvihitahitā padmahastāṅaghribhāvaḥ // 39.34 //
 
 buddhālaṃkāramauleravikalakamalabhrāntibhṛdbhṛṅgamālā vācālā nirvicārā racayatu caraṇotsarpiṇī saṃpadaṃ vaḥ /  
 sattvatrāṇaikakāryā sthiratarasucirāvasthitisthāpanārthaṃ vinyastā śṛṅkhaleva pracurakaruṇayā sthūlakālāyasasya // 39.35 //

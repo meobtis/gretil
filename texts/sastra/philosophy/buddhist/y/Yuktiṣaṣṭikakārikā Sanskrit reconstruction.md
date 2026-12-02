@@ -104,8 +104,7 @@ moṣadharmacayaścaiva vivikta iti dṛśyate || 25 ||
 amūlatvāt sthitirnaiva nirālambo nirāśrayaḥ |  
 avidyāhetusambhūta ādimadhyāntavarjitaḥ || 26 ||
 
-kadalīvasāram yadgandharvanagaram yathā |
-
+kadalīvasāram yadgandharvanagaram yathā |  
 mohapuryāmivivannau yo māyāvat paśyati jagat | 27
 
 atra brahmādiloko vai satya ivāvabhāsane |  

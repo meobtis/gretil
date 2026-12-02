@@ -7,8 +7,8 @@ script: iast
 language: sa
 gretil_id: sa_nAropa-sekoddeza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAropa-sekoddeza.xml
-author: Nāropa
-source_edition: 'Raniero Gnoli in: Orofino, Giacomella: Sekoddeśa : a critical edition of the Tibetan translations, with an appendix by Raniero Gnoli "On the Sanskrit text". Roma : Ist. Italiano per il Medio ed Estremo Oriente, 1994 (Serie orientale Roma, 72)'
+source_edition: 'Raniero Gnoli in: Orofino, Giacomella: Sekoddeśa: a critical edition of the Tibetan translations, with an appendix by Raniero Gnoli "On the Sanskrit text". Roma: Ist. Italiano per il Medio ed Estremo Oriente, 1994 (Serie orientale Roma, 72)'
+content_note: The root text, a dialogue of King Sucandra and the Buddha. GRETIL enters Nāropa as its author; Nāropa wrote a commentary on it.
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

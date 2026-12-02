@@ -26,7 +26,8 @@ Sudhanakinnaryavadāna from: Kṣemendra: Avadānakalpalatā (Avadāna 64) = // 
 abhinavakisalayakomalamanasām api kuliśakaṭhinadhairyāṇām /  
 mahatāṃ maṇivimalānāṃ api bhavati na rāgasaṃkrāntiḥ // 64.1 //
 
-śākyālaye darśanam eva pitrā sarvānukampī bhṛśam arthyamānaḥ yadā yadānandasudhārasendur viveśa śāstā nijarājadhānīṃ // 64.2 //
+śākyālaye darśanam eva pitrā sarvānukampī bhṛśam arthyamānaḥ  
+yadā yadānandasudhārasendur viveśa śāstā nijarājadhānīṃ // 64.2 //
 
 tadā tadā harmyagatā mṛgākṣī karṇāvataṃsīkṛtanetrakāntiḥ /  
 kāntyā diśāṃ vismayam ullikhantaṃ yaśodharā taṃ dayitaṃ vilokya // 64.3 //
@@ -606,7 +607,12 @@ tatsaṃgamāya rakṣantī yatnāt priyataraṃ vapuḥ // 64.192 //
 śvaśrvā dattaṃ samādāya baddhvā mūrdhni śikhāmaṇim /  
 nṛpāhūtā kratukṣetraṃ gatvā vyoma vyagāhata // 64.193 //
 
-rājan naitat tava samucitaṃ yat priyasyāpi sūnor vadhyā patnī nijapadam iyaṃ svasti tubhyaṃ gatāham / rakṣyaś cāsau pratihatadhṛtir madviyoge kumāras tatrety uktvā tanutaratadidvibhramaiḥ sā jagāma // 64.194 // / tasyāṃ gatāyāṃ nṛpatir yajñavighnena śaṅkitaḥ purohitas tam avadad deva mā saṃśayaṃ kṛthāḥ // 64.195 //
+rājan naitat tava samucitaṃ yat priyasyāpi sūnor vadhyā patnī nijapadam iyaṃ svasti tubhyaṃ gatāham / rakṣyaś cāsau pratihatadhṛtir madviyoge kumāras
+
+tatrety uktvā tanutaratadidvibhramaiḥ sā jagāma // 64.194 // /
+
+tasyāṃ gatāyāṃ nṛpatir yajñavighnena śaṅkitaḥ  
+purohitas tam avadad deva mā saṃśayaṃ kṛthāḥ // 64.195 //
 
 mantrair mayā samākṛṣṭaḥ krūrākhyo brahmarākṣasaḥ /  
 nirvighnas te kratuḥ siddhaḥ sā hatā tena kinnarī // 64.196 //
@@ -1029,9 +1035,12 @@ saṃtoṣaśītalavivekasukhābhirāmāṃ chāyām asevata nṛpaḥ praśamad
 
 prāptābhiṣekaṃ sudhanam prabhāte taṃ saptaratnāni pṛthupratāpam / navaprabhāvaprabhubhāvabhītyā sevānivāsārtham ivopajagmuḥ // 64.335 //
 
-sa bodhisattvaḥ sudhano 'ham eva yaśodharā sāpi manoharābhūt tadviprayogavyasanānalārtiḥ kāmānubandhād iyatī mayāptā // 64.336 //
+sa bodhisattvaḥ sudhano 'ham eva yaśodharā sāpi manoharābhūt  
+tadviprayogavyasanānalārtiḥ kāmānubandhād iyatī mayāptā // 64.336 //
 
-tasmāt kāmaḥ kamalavadanānetraparyantavāsī varjyaḥ sadbhiḥ śamaṃrgavadhūbandhakeliḥ kirātaḥ / sphūrjatpuṣpaprasarajarajaḥpuñjahālāhalāgrair lokaḥ śokavyasanaviśikhair mohanair yena viddhaḥ // 64.337 //
+tasmāt kāmaḥ kamalavadanānetraparyantavāsī varjyaḥ sadbhiḥ śamaṃrgavadhūbandhakeliḥ kirātaḥ / sphūrjatpuṣpaprasarajarajaḥpuñjahālāhalāgrair
+
+lokaḥ śokavyasanaviśikhair mohanair yena viddhaḥ // 64.337 //
 
 iti bhikṣugaṇaḥ svayaṃ jinena svakathāṃ tāṃ viniveditāṃ niśamya /  
 sarasaṃ pṛthumūlam eva mene śataśākhasya manobhavam bhavasya // 64.338 //

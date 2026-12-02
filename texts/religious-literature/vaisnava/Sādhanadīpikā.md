@@ -195,7 +195,7 @@ pūjito nanda-gopādyaiḥ kṛṣṇenāpi supūjitaḥ ||
 cīra-hartā vraja-strīṇāṃ vrata-pūrti-vidhāyakaḥ |  
 cid-ānanda-śilākāro vyāpako vraja-maṇḍale ||
 
-tatra-candrāvalī-durādharṣaṃ rādhā-saubhāgya-mandiram ||
+tatra- candrāvalī-durādharṣaṃ rādhā-saubhāgya-mandiram ||
 
 tathā hi atharva-vede-gokulāraṇye mathurā-maṇḍale vṛndāvana-madhye sahasra-dala-padme ṣoḍaśa-dala-madhye'ṣṭa-dala-keśare govindo'pi śyāmaḥ pītāmbaro dvibhujo mayūra-puccha-śiro veṇu-vetra-hasto nirguṇaḥ sa-guṇo nirākāraḥ sākāro nirīhaḥ sa-ceṣṭo virājate iti | dve pārśve candrāvalī rādhā ca ity ādi |
 
@@ -1883,7 +1883,7 @@ vaiśākha-kṛtyaṃ bṛhad-gautamīye-
 anena lakṣa-jāpena kṛṣṇaṃ paśyati cakṣuṣā |  
 vaiśākha-kṛṣṇa-pratipady ārabhya paurṇamāsī-paryantam ||
 
-atha pañca-divasī-prayogam āha-caitre'thavā vaiśākhe śuklaikādaśyām ārabhya paurṇamāsī-paryantam | japa-niyamam ayuta-dvayaṃ manau tathā catvariṃśat sahasraṃ daśārṇe || iti |
+atha pañca-divasī-prayogam āha- caitre'thavā vaiśākhe śuklaikādaśyām ārabhya paurṇamāsī-paryantam | japa-niyamam ayuta-dvayaṃ manau tathā catvariṃśat sahasraṃ daśārṇe || iti |
 
 pūrva-sevākhya-puraścaraṇa-prayogam āha krama-dīpikāyāṃ (5.49-69)-
 
@@ -3595,7 +3595,7 @@ kuraṅga-śāvakāṃś cāpi ratna-daṇḍān manoharān |
 dharmaṃ jñānaṃ ca vairāgyam aiśvaryaṃ cāṃsakoruṣu ||9||
 
 adharmādīn nyased vaktre vāma-pārśve ca nābhitaḥ |  
-dakṣa-pārśve tathā divya-gopī-r”pān vicintya ca ||10||
+dakṣa-pārśve tathā divya-gopī-rūpān vicintya ca ||10||
 
 ānanda-maya-kandaṃ ca nālaṃ caitanya-rūpakam |  
 sarvātmakaṃ tathā pādmaṃ parṇān prakṛti-rūpiṇaḥ ||11||
@@ -5233,7 +5233,7 @@ tatra śrī-kṛṣṇa-dāsa-kavirāja-mahānubhāvānāṃ-
 
 hā rādhe kva nu kṛṣṇa kva lalite kva tvaṃ viśākhe'si hā hā caitanya-mahāprabho kva nu bhavān hā śrī-svarūpa kva vā | hā śrī-rūpa-sanātanety anudinam ity ādi |
 
-tatra-śivānanda senera putra kavi karṇapūra duṅhāra milana granthe likhiyāchena pracura
+tatra- śivānanda senera putra kavi karṇapūra duṅhāra milana granthe likhiyāchena pracura
 
 tasya caitanya-candrodaya-nāṭake dvayor milanaṃ, yathā (9.38)-
 

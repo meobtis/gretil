@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_madhusUdanasarasvatI-siddhAntabindu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_madhusUdanasarasvatI-siddhAntabindu.xml
 author: Madhusūdanasarasvatī
-source_edition: 'Divānji. Baroda : Oriental Institute 1933.'
+source_edition: 'Divānji. Baroda: Oriental Institute 1933.'
 contributors:
 - 'data entry: Takahiro Kato'
 - 'contribution to GRETIL: Takahiro Kato'

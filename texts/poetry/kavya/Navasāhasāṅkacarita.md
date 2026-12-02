@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_padmagupta-navasAhasAGkacarita
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_padmagupta-navasAhasAGkacarita.xml
 author: Padmagupta
-source_edition: 'Vamanasastri Islampurakara, Bombay : Govt. Central Book Depot (Bombay Sanskrit Series, 53)'
+source_edition: 'Vamanasastri Islampurakara, Bombay: Govt. Central Book Depot (Bombay Sanskrit Series, 53)'
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'
@@ -2164,7 +2164,7 @@ mandrakaṇṭhaninado 'tivegavān ūrdhvavāladhir udagralocanaḥ
 kuṇḍalīkṛtakaras tam abhyagāt saḥ krudhā nibhṛtakarṇapallavaḥ // 8.54 //[^755]
 
 yāvad aṅkuritamatsaro 'bhavat tasya saṃmukham adhijyakārmukaḥ  
-tāvad aikṣata na saḥ kva cid dvipaṃ rājagandhamadagandhakesarī (\\ed emends ? gandhamada to gandhavaha) // 8.55 //[^756]
+tāvad aikṣata na saḥ kva cid dvipaṃ rājagandhamadagandhakesarī (ed. emends ? gandhamada to gandhavaha) // 8.55 //[^756]
 
 utpatan nipatad agrato muhur muñcad aṭṭahasitaṃ sahārciṣā  
 kevalaṃ kapilakuntalaṃ śiraḥ paśyato 'sya na camatkṛtaṃ manaḥ // 8.56 //[^757]
@@ -5190,7 +5190,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^66]: sa-helam abhyuddharatā dharitrīṃ magnāṃ dviṣad-vāri-nidhāv agādhe  
     yena atra nītā pṛthu-vikrameṇa vyaktiṃ jagaty ādi-varāha-līlā //
 
-[^67]: VAR 1.61a: #hāse\\lem \\conj; #bhāso \\ed, #hāso
+[^67]: VAR 1.61a: #hāse] conj.; #bhāso ed., #hāso
 
 [^68]: uddāma-dugdha-abdhi-taraṅga-hāse yasya ari-kāntā-kuca-maṇḍalāni  
     hārāḥ patat-sa-añjana-bāṣpa-paṅkakalaṅka-bhītya īva parityajanti //
@@ -5264,7 +5264,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^91]: yatra pratāpa-ūrjita-rāja-cakrakirīṭa-ratna-dyuti-cumbita-aṅghrau  
     yathā-arthatāṃ yāti yayāti-pāṇḍudilīpa-tulya-ojasi rāja-śabdaḥ //
 
-[^92]: VAR 1.85c: {kalikuñjarasya\\lem \\ed; hyaghakuñjarasya \\k (agha must be masc.)}
+[^92]: VAR 1.85c: {kalikuñjarasya] ed.; hyaghakuñjarasya k (agha must be masc.)}
 
 [^93]: ucchindataḥ kṣmā-sarasīṃ vigāhya dharma-kriyā-paṅkajinī-vanāni  
     svaira-pracāraḥ kali-kuñjarasya yena aṅkuśena iva balān niruddhaḥ //
@@ -5285,17 +5285,17 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 
 [^99]: kula-rāja-dhānī-varṇanam
 
-[^100]: VAR 1.90d: {tasya\\lem \\k\\b; yasya \\ed}
+[^100]: VAR 1.90d: {tasya] k b; yasya ed.}
 
 [^101]: vijitya laṅkām api vartate yā yasyāś ca nā ayāty alaka āpi sāmyam  
     jetuḥ purī sa āpy apara āsti tasya dhāra īti nāmnā kula-rāja-dhānī //
 
-[^102]: VAR 1.91d: {#sulabha#\\lem \\k; #lalilta# \\ed}
+[^102]: VAR 1.91d: {#sulabha#] k; #lalilta# ed.}
 
 [^103]: tasyāṃ sa sāhasa-jita-avani-pāla-mauliratna-aṃśu-pallavita-kāñcana-pāda-pīṭhaḥ  
     devaḥ kṣamā-valayam etad udañcita-ekalīlā-ātapatra-sulabha-ābharaṇaṃ bhunakti //
 
-[^104]: VAR 2.1: {bhṛśam\\lem \\k; hṛdi \\ed}
+[^104]: VAR 2.1: {bhṛśam] k; hṛdi ed.}
 
 [^105]: kadā cil locana-atithyam āptenā alekhya-veśmani  
     sa mṛgavya-avinodena paspṛśe pārthivo bhṛśam //
@@ -5312,7 +5312,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^109]: tasya upari vibho nīlam ātapatraṃ vyarājata  
     vāridher iva pīta-ambhaśśyāmalaṃ megha-maṇḍalam //
 
-[^110]: VAR 2.6a: {vyādhūti#\\lem \\ed (not attested); c: {#gṛhāt\\lem \\ed; #grahāt \\em?}
+[^110]: VAR 2.6a: {vyādhūti#] ed. (not attested); c: {#gṛhāt] ed.; #grahāt em.?}
 
 [^111]: vyādhūti-mukta-marutā vyarucac cāmareṇa saḥ  
     bandi-gṛhān niḥśvasatā yaśasa īvā adi-bhū-bhujām //
@@ -5418,7 +5418,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^145]: dūrād eva sa tena atha śaravyatvam anīyata  
     sva-nāma-dheyasya cihnasya hema-puṅkhasya patriṇaḥ //
 
-[^146]: VAR 2.40a: {śilābheda#\\lem \\ed; sirābheda \\em?}
+[^146]: VAR 2.40a: {śilābheda#] ed.; sirābheda em.?}
 
 [^147]: śilā-bheda-kṣamena api kim api ślatha-muṣṭinā  
     abhūd viddhaḥ saḥ sāraṅgas tena tvaci ca marmaṇi //
@@ -5435,7 +5435,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^151]: tatas tirohite tasminn a-samāpta-kutūhalaḥ  
     sva-bāṇa iva sa prāpa pṛthivīṃ durvilakṣatām //
 
-[^152]: VAR 2.45a: {#jyotsnayā\\lem \\em; #jotsnayā \\ed}
+[^152]: VAR 2.45a: {#jyotsnayā] em.; #jotsnayā ed.}
 
 [^153]: daśana-jyotsnayā kurvan latāḥ stabakitā iva  
     iti pārśva-gataṃ smitvā sa jagāda ramāṅgadam //
@@ -5498,7 +5498,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^173]: nava-ambu-dhara-nīlo 'yaṃ dāva-dhūma-latā-udgamaḥ  
     nīla-kaṇṭhair itas tarṣāt sa-utkaṇṭhair avalokyate //
 
-[^174]: VAR 2.64c: {#paṅka#\\lem \\em; #paṅkta# \\ed}
+[^174]: VAR 2.64c: {#paṅka#] em.; #paṅkta# ed.}
 
 [^175]: anayā vidruma-stambabhaṅga-piṅgalayā dṛśā  
     itaḥ palvala-paṅka-anto vyaktim abhyeti sairibhaḥ //
@@ -5555,7 +5555,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^193]: tatas taraṅga-nirdhautam adhyāsya sa śilā-talam  
     yaśaḥ-snapita-dik-sīmā devaḥ sasnau yathā-vidhi //
 
-[^194]: VAR 2.81d: {#kautukam\\lem \\k; #maṅgalam \\ed}
+[^194]: VAR 2.81d: {#kautukam] k; #maṅgalam ed.}
 
 [^195]: tasya a-virala-matta-aliniḥsvanac-chadmanā vane  
     agīyata iva devasya latābhiḥ snāna-kautukam //
@@ -5618,7 +5618,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^215]: ramāṅgada-āstṛta-snigdhapallava-prastare tataḥ  
     vane rāja-indunā ninye tena indu-tilakā niśā //
 
-[^216]: VAR 2.100c: {niśānte\\lem \\k; vanānte \\ed}
+[^216]: VAR 2.100c: {niśānte] k; vanānte ed.}
 
 [^217]: atha mukhara-khaga-apanīta-nidraḥ kva-cid api padma-sarasy upāsya sandhyām  
     puno 'pi tam avekṣituṃ niśā-ante nṛpatir iyeṣṭa mṛgaṃ mṛga-indra-kalpaḥ //
@@ -5629,7 +5629,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^219]: atha bahu carato 'sya cāpa-pāṇeś cakita-valan-mṛga-yūtha-vīkṣitasya  
     vana-bhuvi sulabhaḥ pariśramo 'bhūn na tu hariṇaḥ sa hṛta-indra-cāpa-śobhaḥ //
 
-[^220]: VAR 3.2c: {#kalaṅkitena\\lem \\k\\b; #lavāṅkitena \\ed}
+[^220]: VAR 3.2c: {#kalaṅkitena] k b; #lavāṅkitena ed.}
 
 [^221]: dhanuṣi tanu-bharaṃ nidhāya kiṃcit taruṇa-tamāla-vane vinīta-khedaḥ  
     mṛga-rudhira-kalaṅkitena devaḥ sama-viṣameṇa pathā puraḥ pratasthe //
@@ -5639,12 +5639,12 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^223]: atha sa caṭula-ṣaṭpada-upagītaṃ vana-gaja-dāna-sugandhi-gandha-vāham  
     parisaram abhinṛtta-nīlakaṇṭhaṃ nyaviśata vindhya-naga-indra-kandarasya //
 
-[^224]: VAR 3.4a: {caṭula#\\lem \\ed; catura# \\ed}
+[^224]: VAR 3.4a: {caṭula#] ed.; catura# ed.}
 
 [^225]: caṭula-kṛta-kaca-grahaḥ sa gacchan vana-latayā parihāsa-lolaya īva  
     nara-patir avaśaḥ kṛtaḥ sa kāmaṃ viyati mukha-indum udañcayāṃ cakāra //
 
-[^226]: VAR 3.5c: {manyu#\\lem \\conj; mañju# \\ed}\\var{guñjad\\lem \\k; mukta \\ed}
+[^226]: VAR 3.5c: {manyu#] conj.; mañju# ed.}[^1755]
 
 [^227]: namad avani-patiḥ patiḥ prajānām ayi! capale nu vikṛṣyate kaceṣu  
     virama muhur iti iva manyu-guñjaddhvanibhir asāv alibhir lata ābhyadhāyi //
@@ -5831,7 +5831,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^290]: śaśi-kara-rucā sa tena reje mṛdu-kara-puṣkara-vartinā nara-indraḥ  
     amara-pura-dhunī-samuddhṛtena tridaśa-kari īva mṛṇāla-kandalena //
 
-[^291]: VAR 3.62: {kaṭākṣaḥ\\lem \\em; kadākṣaḥ \\ed}
+[^291]: VAR 3.62: {kaṭākṣaḥ] em.; kadākṣaḥ ed.}
 
 [^292]: urasi nara-pateḥ pataṃś cakāśe kanaka-śilā-vipule tad-aṃśu-pūraḥ  
     akhila-bhuvana-kośa-rāja-lakṣmyā nihita iva adhikam utkyā kaṭa-akṣaḥ //
@@ -5903,7 +5903,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 
 [^315]: nāyaka-vākyam
 
-[^316]: VAR 4.10d: {sasmitam\\lem % K\\tr\\i; saspṛham \\ed}
+[^316]: VAR 4.10d: {sasmitam] % K tr i; saspṛham ed.}
 
 [^317]: atha eṣa dīrghā darśana-arciṣaḥ kiran mukha-amṛta-aṃśoḥ kiraṇa-cchaṭā iva  
     nirīkṣya tām unmada-haṃsa-gāminīṃ ramāṅgadaṃ sa-smitam ity avocat //
@@ -6079,7 +6079,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^376]: evaṃ nisarga-madhureṇa sudhā-rasa-ekaniṣyandinā phaṇi-vadhūr atha sā hasantī  
     candra-aṃśunā kumudini īva dina-uṣma-taptā vīta-klamā narapater vacasā babhūva //
 
-[^377]: VAR 5.1a: {#kānti#\\lem \\em; #kānti# \\ed}
+[^377]: VAR 5.1a: {#kānti#] em.; #kānti# ed.}
 
 [^378]: atha sā vadane nava-indu-kāntismitam aṅke viniveśya cāmaraṃ ca  
     jagatīpatim evam ā babhāṣe masṛṇaṃ mūrtimatī vidagdhata īva //
@@ -6144,7 +6144,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^399]: api datta-kutūhalāḥ surāṇām api vāñcchā-padam eka-piṅgalasya  
     api nirviṣayā manorathānām uragān yatra vibhūtayaḥ śrayante //
 
-[^400]: VAR 5.20c: {smaram ūrdhva#\\lem \\k; smaramūrdha# \\ed}
+[^400]: VAR 5.20c: {smaram ūrdhva#] k; smaramūrdha# ed.}
 
 [^401]: vasati svayam eva yatra devaḥ sadā kalpita-hāṭakeśvara-ākhyaḥ  
     smaram ūrdhva-vilocana-arciṣi iva tripuraṃ yaḥ śara-pāvake juhāva //
@@ -6437,7 +6437,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^501]: tasya avani-pradīpasya te te naisargikā guṇāḥ  
     kva nāma na prakāśante raver iva marīcayaḥ //
 
-[^502]: VAR 6.27b: {amareṣv atha\\lem \\k; amareṣu ca \\ed}
+[^502]: VAR 6.27b: {amareṣv atha] k; amareṣu ca ed.}
 
 [^503]: na nāgeṣu na siddheṣu na nareṣv amareṣv atha  
     avāpi kva api saṃvādas tad-rūpa-ullekha-lekhayā //
@@ -6937,7 +6937,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^672]: imāṃ tvad-ākāra-nirūpiṇe sakhīm avetya paryutsuka-locanām iva  
     tato mayā viśva-vilocana-utsavas tvam eva citre likhito 'si pārthiva ! //
 
-[^673]: VAR 7.66d: {tvayaitayā\\lem \\em; tvayetayā \\ed}
+[^673]: VAR 7.66d: {tvayaitayā] em.; tvayetayā ed.}
 
 [^674]: udañcita-vyāyata-pakṣmaṇā tataḥ sakhī-samakṣaṃ nibhṛtena cakṣuṣā  
     ciraṃ nipīta-sa-tṛṣa īva mugdhayā tvaya aitayā madhyama-loka-vāsasaḥ //
@@ -7175,7 +7175,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
     kuṇḍalī-kṛta-karas tam abhyagāt saḥ krudhā nibhṛta-karṇa-pallavaḥ //
 
 [^756]: yāvad aṅkurita-matsaro 'bhavat tasya saṃmukham adhijya-kārmukaḥ  
-    tāvad aikṣata na saḥ kva cid dvipaṃ rāja-gandha-mada-gandha-kesarī (\\ed emends ? gandhamada to gandhavaha) //
+    tāvad aikṣata na saḥ kva cid dvipaṃ rāja-gandha-mada-gandha-kesarī (ed. emends ? gandhamada to gandhavaha) //
 
 [^757]: utpatan nipatad agrato muhur muñcad aṭṭahasitaṃ saha-arciṣā  
     kevalaṃ kapila-kuntalaṃ śiraḥ paśyato 'sya na camatkṛtaṃ manaḥ //
@@ -7387,7 +7387,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^830]: yada aiva sā tarjita-candra-kāntir ajāyata indīvara-patra-netrā  
     citra-sthitānāṃ gṛha-devatānām iti sphuranti sma tada aiva vācaḥ //
 
-[^831]: 9.37a: read: ratnākarastvaṃ bhujagendra jātā? or follow \\k?
+[^831]: 9.37a: read: ratnākarastvaṃ bhujagendra jātā? or follow k?
 
 [^832]: ratnākaratvaṃ, bhujaga-indra jātaṃ kanyā tava śrīḥ śubha-lakṣaṇa īyam  
     vakṣaḥ-sthalaṃ madhyama-loka-bhartur vibhūṣayitrī puruṣottamasya //
@@ -7650,7 +7650,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^922]: tvam aphalgu neṣyasi śaśiprabhā-antikaṃ navasāhasāṅka-nṛpater yadā vacaḥ  
     niyataṃ bhaviṣyati tadā kumāra te śuka-rūpa-rūpa-parivartana-utsavaḥ //
 
-[^923]: VAR 10.49a: {#śaraṃ\\lem \\em; #śara \\ed}
+[^923]: VAR 10.49a: {#śaraṃ] em.; #śara ed.}
 
 [^924]: tad anaṅga-ṣaṣṭha-śaraṃ saṃdiśa svayaṃ śanakaiḥ kim apy uraga-bālikāṃ prati  
     hṛdi yan nidhāya sahasa aiva yāmy ahaṃ phaṇinām anamra-maṇi-toraṇāṃ purīm //
@@ -7935,7 +7935,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1021]: ati-svādhīna-nīvāraphala-mūla-samit-kuśam  
     munis tapo-vanaṃ cakre tatra-ikṣvāku-purohitaḥ //
 
-[^1022]: VAR 11.65a: {hṛtā\\lem \\ed; hṛtvā \\buh}; 11.65d: {-sarga+\\buh#\\lem -sūrga+\\ed; }
+[^1022]: VAR 11.65a: {hṛtā] ed.; hṛtvā buh}; 11.65d: {-sarga+buh#] -sūrga+ed.; }
 
 [^1023]: hṛtā tasya-ekadā dhenuḥ kāma-sarga-adhisūnunā  
     kārtavīryārjunena-iva jamadagner anīyata //
@@ -7943,7 +7943,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1024]: sthūla-aśru-dhārā-saṃtānasnapita-stana-valkalā  
     amarṣa-pāvakasya abhūd bhartuḥ samid arundhatī //
 
-[^1025]: VAR 11.67c: {-vikaṭa-\\lem \\ed; -vikala+\\buh}
+[^1025]: VAR 11.67c: {-vikaṭa-] ed.; -vikala+buh}
 
 [^1026]: atha atharvavidām ādyaḥ sa-mantrām āhutiṃ dadau  
     vikasad-vikaṭa-jvālājaṭile jātavedasi //
@@ -7954,14 +7954,14 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1028]: dūraṃ saṃtamasena iva viśvāmitreṇa sā hṛtā  
     tena-āninye muner dhenur dina-śrīr iva bhānunā //
 
-[^1029]: VAR 11.70d: {sā1śru-lekhāt-\\lem \\ed; sādhu-pūjyāt \\buh}
+[^1029]: VAR 11.70d: {sā1śru-lekhāt-] ed.; sādhu-pūjyāt buh}
 
 [^1030]: tatas tāpasa-kanyābhir ānanda-aśru-lava-aṅkitaḥ  
     kapolaḥ pāṇi-paryaṅkāt sa-aśru-lekhād apāsyata //
 
 [^1031]: paramāra-vaṃśa-varṇanam
 
-[^1032]: VAR 11.71d: {ātapatraṃ\\lem \\ed; adhipatyaṃ \\buh}
+[^1032]: VAR 11.71d: {ātapatraṃ] ed.; adhipatyaṃ buh}
 
 [^1033]: paramāra iti prapāt sa muner nāma ca-arthavat  
     mīlita-anya-nṛpa-cchatram ātapatraṃ ca bhū-tale //
@@ -8620,7 +8620,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1260]: tena upapāditam atho ratham utpātakam adhyāsya kārmuka-sa-nātha-karo narendraḥ  
     vajrāṅkuśaṃ prati sa vaṅku-muni-prayuktaḥ prasthāna-maṅgala-vidhir masṛṇaṃ pratasthe //
 
-[^1261]: VAR 13.70c: {#vidher\\lem \\k; #mahā# \\ed}
+[^1261]: VAR 13.70c: {#vidher] k; #mahā# ed.}
 
 [^1262]: lagnena aṅge yugapad uṭaja-dvāra-deśād adūre paśyantīnāṃ muni-mṛga-dṛśāṃ locana-aṃśu-utkareṇa  
     uddāma-āji-kratu-makha-vidher dīkṣayā saḥ kṣiti-īśo medhyām eṇa-tvacam iva dadhan saḥ kṣaṇaṃ lakṣyate sma //
@@ -8710,7 +8710,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1292]: pātālam etan nayana-utsavena vicintya śūnyaṃ śaśalāñchanena  
     iha aṅganābhiḥ sva-mukha-chalena kṛto 'mbare candra-mayi īva sṛṣṭiḥ //
 
-[^1293]: VAR 14.24b: {#vallyaḥ\\em; #vallayaḥ \\ed \\unmetrical}
+[^1293]: VAR 14.24b: {#vallyaḥ em.; #vallayaḥ ed. [unmetrical]}
 
 [^1294]: ito rasaṃ pallavayanti vīraṃ vidyādharāṇāṃ karavāla-vallyaḥ  
     etāś ca śṛṅgāram ito 'ṅganānāṃ dṛśo nava-indīvara-dāma-dīrghās //
@@ -8804,7 +8804,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1324]: vimuñcatī cakṣuṣi puṣpa-dhūlim eṣā gate taṃ prati vallabhasya  
     citraṃ jhaṭity aśru-lava-avakīrṇe dṛśau sapatnyāḥ kaluṣīkaroti //
 
-[^1325]: VAR 14.54c: {asyāḥ\\lem \\em; asyā# \\ed}
+[^1325]: VAR 14.54c: {asyāḥ] em.; asyā# ed.}
 
 [^1326]: madhya-cyute bibhrati kiṃśuke 'sminn asra-aruṇasyā akṛtim aṅkuśasya  
     asyāḥ stanābhyām adhunā dhṛta īyam anaṅga-matta-dvipa-kumbha-lakṣmīḥ //
@@ -8863,7 +8863,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1344]: āsāṃ pṛthu-sveda-kaṇa-aṅkitāni vaktrāṇi netra-utsavam arpayanti  
     pratyupta-muktāphala-danturāṇi hiraṇya-mayāni iva saroruhāṇi //
 
-[^1345]: VAR 14.73b: {sauṣṭhavāni\\lem \\em; sauṣṭavāni \\ed}
+[^1345]: VAR 14.73b: {sauṣṭhavāni] em.; sauṣṭavāni ed.}
 
 [^1346]: etāni paśya cyuta-puṣpa-dhūlivyālupta-pakṣma-āvali-sauṣṭhavāni  
     śrameṇa kiṃ cin mukulībhavanti sīmantinīnāṃ nayana-utpalāni //
@@ -8947,7 +8947,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1373]: nava-kuṅkuma-aruṇa-purandhrikuca-kalaśa-tāḍitaṃ payaḥ  
     rāgam abhajata na kasya bhavet sulabha-aṅga-khelad abalasya vikriyā //
 
-[^1374]: VAR 15.12b: {pṛṣṭhataḥ\\lem \\em; pṛṣṭataḥ \\ed}
+[^1374]: VAR 15.12b: {pṛṣṭhataḥ] em.; pṛṣṭataḥ ed.}
 
 [^1375]: vikiran vihasya maṇi-śṛṅgadhṛtam udakam etya pṛṣṭhataḥ  
     sāci-mukulita-dṛśā dadṛśe dayito muhur valita-kaṇṭham ekayā //
@@ -9071,7 +9071,7 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
 [^1415]: maṇi-śuktiṣu kṣaṇam upoḍhakuvalaya-sugandhi-sīdhuṣu  
     nyasyad asama-śara-yantram iva bhramati sma bhṛṅga-kulam utsuka-utsukam //
 
-[^1416]: VAR 15.52b: {kamala#\\lem \\em; kamaka# \\ed}
+[^1416]: VAR 15.52b: {kamala#] em.; kamaka# ed.}
 
 [^1417]: ruruce 'li-maṇḍalam udaṃśukamala-caṣaka-upari sthitam  
     ekam iva ratipater uditaṃ tapanīya-daṇḍam asita-uṣṇa-vāraṇam //
@@ -10040,3 +10040,5 @@ iti navasāhasāṅkacaritaṃ saṃpūrṇam[^1754]
     ājña aiva hetur iha te śayanīkṛta-ugrarājanya-mauli-kusumā na kavitva-darpaḥ //
 
 [^1754]: iti navasāhasāṅka-caritaṃ saṃpūrṇam
+
+[^1755]: guñjad] k; mukta ed.

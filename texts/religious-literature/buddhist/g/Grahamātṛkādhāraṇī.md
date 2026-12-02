@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_grahamAtRkAdhAraNI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_grahamAtRkAdhAraNI.xml
-source_edition: ': Āryagrahamātṛkā nāma dhāraṇī, Dhīḥ 39 (2005), pp. 169-176. = Gmdh'
+source_edition: Āryagrahamātṛkā nāma dhāraṇī, Dhīḥ 39 (2005), pp. 169-176.
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -20,7 +20,7 @@ keywords:
 
 # Grahamātṛkādhāraṇī
 
-Grahamātṛkānāmadhāraṇī[^1]
+Grahamātṛkānāmadhāraṇī
 
 āryagrahamātṛkā nāma dhāraṇī
 
@@ -30,7 +30,7 @@ evaṃ mayā śrutam ekasmin samaye bhagavān aḍakavatyāṃ mahānagaryām an
 
 vajravikurvitena ca nāma bodhisattvena mahāsattvena / vajrādhipatinā ca nāma bodhisattvena mahāsattvena / vajrālaṅkāreṇa ca nāma bodhisattvena mahāsattvena / vajravikrameṇa ca nāma bodhisattvena mahāsattvena / jyotivajreṇa ca nāma bodhisattvena mahāsattvena / avalokiteśvareṇa ca nāma bodhisattvena mahāsattvena / samantabhadreṇa ca nāma bodhisattvena mahāsattvena / samantāvalokiteśvareṇa ca nāma bodhisattvena mahāsattvena / lokaśriyā ca nāma bodhisattvena mahāsattvena / padmaketunā ca nāma bodhisattvena mahāsattvena / ratnaketunā ca nāma bodhisattvena mahāsattvena / vikasitavaktreṇa ca nāma bodhisattvena mahāsattvena / padmagarbheṇa ca nāma bodhisattvena mahāsattvena / padmanetreṇa ca nāma bodhisattvena mahāsattvena / mañjuśriyā ca nāma bodhisattvena mahāsattvena / maitreyeṇa ca nāma bodhisattvena mahāsattvena /
 
-evaṃ pramukhair bodhisattvair mahāsattvaiḥ śatasahasraiḥ sārdhaṃ parivṛtaḥ puraskṛto bhagavān dharmaṃ deśayati sma / ādau kalyāṇaṃ madhye kalyāṇaṃ paryavasāne kalyāṇaṃ svarthaṃ (**Gmdh 172**) suvyañjanaṃ kevalaṃ paripūrṇaṃ pariśuddhaparyavadātaṃ brahmacaryaṃ saṃprakāśayati sma / cintāmaṇimahāvyūhālaṅkāraṃ nāma dharmaparyāyaṃ deśayati sma / atha khalu vajrapāṇir bodhisattvo mahāsattvas tat parṣanmaṇḍalam avalokyāsanād utthāya svaṛddhyādhiṣṭhānena bhagavantam anekaśatasahasraṃ pradakṣiṇīkṛtya praṇamya purato niṣadya sagarveṇa paryaṅkam ābhujya līlayā tat parṣanmaṇḍalam avalokya vajrāñjalī svahṛdaye pratiṣṭhāpya bhagavantam etad avocat\* /
+evaṃ pramukhair bodhisattvair mahāsattvaiḥ śatasahasraiḥ sārdhaṃ parivṛtaḥ puraskṛto bhagavān dharmaṃ deśayati sma / ādau kalyāṇaṃ madhye kalyāṇaṃ paryavasāne kalyāṇaṃ svarthaṃ suvyañjanaṃ kevalaṃ paripūrṇaṃ pariśuddhaparyavadātaṃ brahmacaryaṃ saṃprakāśayati sma / cintāmaṇimahāvyūhālaṅkāraṃ nāma dharmaparyāyaṃ deśayati sma / atha khalu vajrapāṇir bodhisattvo mahāsattvas tat parṣanmaṇḍalam avalokyāsanād utthāya svaṛddhyādhiṣṭhānena bhagavantam anekaśatasahasraṃ pradakṣiṇīkṛtya praṇamya purato niṣadya sagarveṇa paryaṅkam ābhujya līlayā tat parṣanmaṇḍalam avalokya vajrāñjalī svahṛdaye pratiṣṭhāpya bhagavantam etad avocat\* /
 
 grahāś ca bhagavann ugrānugrarūpāś ca raudrāraudrarūpās ca krūrākrūrarūpāś ca sattvān viheṭhayanti / keṣāñcit prāṇam apaharanti keṣāñcid upadravāś ca kurvanti keṣāñcid ojohārāṃś ca kurvanti keṣāñcid dravyam apaharanti keṣāñcid dīrghāyuṣsattvānām alpāyuṣaṃ kurvanti / evaṃ sarvasattvānām upadraveṇa vāhayanti / tad deśayatu bhagavan dharmaparyāyaṃ yena sarvasattvānāṃ sarvopadravebhyo rakṣā bhaviṣyati /
 
@@ -45,7 +45,7 @@ yakṣāś ca rākṣasāś caiva manuṣāś caivāmānuṣāḥ // 2 //
 śamayanti ca kruddhāś ca mahānugrāś ca tejasā /  
 pūjāṃ teṣāṃ pravakṣāmi mantrāṃś cāpi yathākramam\* // 3 //
 
-atha khalu bhagavāñ chākyamuniḥ samyaksaṃbuddhaḥ svahṛdayāt karuṇāvikrīḍitaṃ nāma raśmijvālaṃ niścārya grahāṇāṃ mūrdhni praveśayati sma / atha tatkṣaṇād eva te sarve ādityādayo grahā utthāya bhagavantaṃ śākyamuniṃ tathāgatam arhantaṃ samyaksaṃbuddhaṃ sarvābhir divyapūjābhiḥ pūjayitvā praṇamya jānubhir nipatya kṛtāñjalipuṭā bhūtvā bhagavantam etad avocan\*[^2]
+atha khalu bhagavāñ chākyamuniḥ samyaksaṃbuddhaḥ svahṛdayāt karuṇāvikrīḍitaṃ nāma raśmijvālaṃ niścārya grahāṇāṃ mūrdhni praveśayati sma / atha tatkṣaṇād eva te sarve ādityādayo grahā utthāya bhagavantaṃ śākyamuniṃ tathāgatam arhantaṃ samyaksaṃbuddhaṃ sarvābhir divyapūjābhiḥ pūjayitvā praṇamya jānubhir nipatya kṛtāñjalipuṭā bhūtvā bhagavantam etad avocan\*
 
 anugṛhītā vayaṃ bhagavatā tathāgatenārhato samyaksaṃbuddhena tad deśayatu bhagavan tādṛśaṃ dharmaparyāyaṃ yena vayaṃ sāmagrībhūtasya dharmabhāṇakasya rakṣāṃ kuryāmaḥ / guptiṃ paritrāṇaṃ parigrahaṃ paripālanaṃ śāntiṃ svastyayanaṃ daṇḍaparihāraṃ śastraparihāraṃ viṣadūṣaṇaṃ viṣanāśanaṃ sīmābandhanaṃ dharaṇībandhaṃ ca kuryāmaḥ /
 
@@ -57,7 +57,7 @@ dakṣiṇasyāṃ diśi śuklakamalopari candanagandhamaṇḍalake bhikṣurū
 
 paścimāyām diśi raktapadmopari kṛṣṇāgarugandhamaṇḍalake brahmacārī budhaḥ syāt pītavarṇo raktaśmaśruḥ akṣasūtrakamaṇḍaludharaḥ / bhojanaṃ mudrabhāṣakṛṣaraḥ / dhūpo gandharasaḥ / oṃ rājaputrapītavarṇāya namaḥ / budhāya svāhā /
 
-uttarasyāṃ diśi sitakamalopari devadārugandhamaṇḍalake parivrājako gurus taptakāñcanavarṇābho raktaśmaśruḥ akṣasūtrakamaṇḍaludharaḥ / asya deyaṃ dadhibhaktodanakṣīraṃ vā madhudhṛtadhūpaḥ / oṃ lohitavarṇanigamāya namaḥ bhogāspadāya svāhā /[^3]
+uttarasyāṃ diśi sitakamalopari devadārugandhamaṇḍalake parivrājako gurus taptakāñcanavarṇābho raktaśmaśruḥ akṣasūtrakamaṇḍaludharaḥ / asya deyaṃ dadhibhaktodanakṣīraṃ vā madhudhṛtadhūpaḥ / oṃ lohitavarṇanigamāya namaḥ bhogāspadāya svāhā /
 
 āgneyāṃ diśi raktapadmopari candanagandhamaṇḍalake śukrapāśupatadhāri gokṣīravarṇadhavalāmbho jaṭāmukutākṣasūtrakamaṇḍaludharaḥ / asya deyaṃ kṣīrabhojanaṃ karpūradhūpaḥ / oṃ namaḥ śukrādhipataye asurottamāya śuddhavigrahe svāhā /
 
@@ -69,7 +69,7 @@ aiśānyāṃ diśi raktasaroruhopari spṛkkāgandhamaṇḍalake cāṇḍāla
 
 maṇḍalasya pūrvadvāre buddho bhagavān dakṣiṇadvāre vajrapāṇiḥ paścimadvāre lokanāthaḥ uttaradvāre mañjuśrīkumāraḥ / pūrvottarakoṇe sarve grahāḥ pūrvadakṣiṇakoṇe sarve rāśinakṣatrāḥ dakṣiṇapaścimakoṇe sarvopadravāḥ paścimottarakoṇe bhaṭṭārikā mahāvidyā / śvetā nīlāruṇatrimukhā hastadvayena vyākhyānamudrā dakṣiṇe ratnachatrā vāme pāśaśaktidharā ratnamukuṭīvajraparyaṅkopaviṣṭā candāsanasamāsīnā ṣoḍaśavarṣākārā sarvālaṅkārabhūṣitā /
 
-bāhyapūrvadvāre dhṛtarāṣṭrasya dadhibhaktaṃ dakṣiṇe virūḍhakasya dadhimāṣabhaktaṃ paścime virūpākṣasya kṣīrabhatam uttare kuberasya dadhimāṣabhaktaṃ sindūramastakam\* / yathānukramabhedena puṣpādipūjā kartavyā / pratyekam dīpo deyaḥ / dhṛtamadhubhyāṃ śaṃkhaṃ pūrayitvā pañcaratnaṃ prakṣipyārgho deyaḥ / sarveṣāṃ mukhapaṭo deyam iti / evaṃ varṇabhujāsanamudrācihnāni bhavanti /[^4]
+bāhyapūrvadvāre dhṛtarāṣṭrasya dadhibhaktaṃ dakṣiṇe virūḍhakasya dadhimāṣabhaktaṃ paścime virūpākṣasya kṣīrabhatam uttare kuberasya dadhimāṣabhaktaṃ sindūramastakam\* / yathānukramabhedena puṣpādipūjā kartavyā / pratyekam dīpo deyaḥ / dhṛtamadhubhyāṃ śaṃkhaṃ pūrayitvā pañcaratnaṃ prakṣipyārgho deyaḥ / sarveṣāṃ mukhapaṭo deyam iti / evaṃ varṇabhujāsanamudrācihnāni bhavanti /
 
 oṃ namaḥ sarvatathāgatebhyaḥ sarvāśāparipūrakebhyaḥ sarvathā bhaktine svāhā / ratnatrayasya mantraṃ evaṃ pratyekaṃ japet saptasaptāṣṭaśataṃ mantram ekaikaśaḥ / evaṃ pūjitāḥ sarve grahā vividharūpiṇo dadati vipulān bhogān saubhāgyān\* janayanty api /
 
@@ -88,11 +88,3 @@ imāni vajrapāṇe grahamātṛkānāma dhāraṇīmantrapadāni sarvasiddhikar
 atha te sarve grahāḥ sādhu bhagavann iti kṛtvā praṇamyāntarhitābhūvann iti / idam avocad bhagavān āttamanās te ca bhikṣavas te ca bodhisattvā mahāsattvāḥ sā ca sarvāvatīparṣat sadevamānuṣāsuragaruḍagandharvaś ca loko bhagavato bhāṣitam abhyanandann iti /
 
 āryagrahamātṛkānāma dhāraṇī samāptā //
-
-[^1]: **Gmdh 171**
-
-[^2]: **Gmdh 173**
-
-[^3]: **Gmdh 174**
-
-[^4]: **Gmdh 175**

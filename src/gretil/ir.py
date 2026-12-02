@@ -11,13 +11,19 @@ from typing import List, Optional
 BO, BC, IO, IC, SO, SC = "", "", "", "", "", ""
 EMPHASIS = BO + BC + IO + IC + SO + SC
 PAIRS = {BO: (BC, "**"), IO: (IC, "*"), SO: (SC, "~~")}
+# superscript and subscript (note numbers and sigla that must not run into the word)
+PO, PC, BSO, BSC = "\ue006", "\ue007", "\ue008", "\ue009"
+SCRIPTS = PO + PC + BSO + BSC
+SCRIPT_TAGS = {PO: "<sup>", PC: "</sup>", BSO: "<sub>", BSC: "</sub>"}
 FN_OPEN, FN_CLOSE = "", ""  # footnote reference: FN_OPEN, chr(BASE + n), FN_CLOSE
 LB_OPEN, LB_CLOSE = "", ""  # reference label, resolved by labels.resolve
 OWN_LINE = ""  # a line that must stay a line of its own (speaker)
+HALF = "\ue303"  # a line whose repeated number was taken off: it does not end its verse
+VERSE = "\ue304"  # stands where the source marks a pāda: the lines of the paragraph are lines of verse
 L_MARK = "\ue302"  # a source line inside running prose that the source tags as a verse line
 BASE = 0xF0000
 
-MARKS_RE = f"[{EMPHASIS}{L_MARK}]|{FN_OPEN}.{FN_CLOSE}|{OWN_LINE}"
+MARKS_RE = f"[{EMPHASIS}{SCRIPTS}{L_MARK}{HALF}{VERSE}]|{FN_OPEN}.{FN_CLOSE}|{OWN_LINE}"
 
 
 @dataclass

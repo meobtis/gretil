@@ -20,7 +20,7 @@ keywords:
 
 # Bhaiṣajyaguruvaidūryaprabharājasūtra
 
-[^1]**Bhaiṣajyaguruvaidūryaprabharājasūtram |**
+**Bhaiṣajyaguruvaidūryaprabharājasūtram |**
 
 oṃ namaḥ sarvajñāya | namo bhagavate bhaiṣajyaguruvaidūryaprabharājāya tathāgatāya ||
 
@@ -99,5 +99,3 @@ athāyuṣmān ānando bhagavantam etad avocat - ko nāmāyaṃ bhagavan dharmap
 idam avocad bhagavān | āttamanā mañjuśrīḥ kumārabhūtaḥ, āyuṣmāṃś ca ānandaḥ, trāṇamukto bodhisattvaḥ, te ca bodhisattvāḥ, te ca mahāśrāvakāḥ, te ca rājāmātyabrāhmaṇagṛhapatayaḥ, sarvāvatī parṣat, sadevamānuṣāsuragandharvaś ca loko bhagavato bhāṣitam abhyanandan ||
 
 āryabhaiṣajyaguruvaidūryaprabharājaṃ nāma mahāyānasūtram ||
-
-[^1]: **Vaidya 165**

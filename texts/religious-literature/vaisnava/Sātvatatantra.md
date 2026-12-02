@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_sAtvatatantra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sAtvatatantra.xml
-source_edition: 'A. Phadke, Benares : Chowkhamba Sanskrit Series Office, 1934'
+source_edition: 'A. Phadke, Benares: Chowkhamba Sanskrit Series Office, 1934'
 contributors:
 - 'data entry: Oliver Hellwig'
 - 'contribution to GRETIL: Oliver Hellwig'

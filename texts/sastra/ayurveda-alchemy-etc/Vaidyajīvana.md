@@ -8,8 +8,9 @@ language: sa
 gretil_id: sa_lolimbarAja-vaidyajIvana
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_lolimbarAja-vaidyajIvana.xml
 author: Lolimbarāja
+source_edition: Jürgen Hanneder Thomas Schäfer Āyurveda und Poesie. Lolimbarājas Lehrgedicht »Leben des Arztes« Marburg Indica et Tibetica Verlag
 contributors:
-- 'data entry: Jürgen Hanneder'
+- 'data entry: Jürgen Hanneder, Thomas Schäfer'
 - 'contribution to GRETIL: Jürgen Hanneder'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -72,7 +73,7 @@ kaṣāyakam amuṃ pibet pavanajajvaravyākulaḥ pumān daśaśatacchadacchada
 pīyūṣalokapāñcālīcaraṇānāṃ kaṣāyakam /  
 pīyamānaḥ priye hanti hanumajjanakajvaram // 1.17 //
 
-chinnodbhavāparpaṭavārivāhabhūnimbaśuṇṭhījanitaḥ kaṣāyaḥ /  
+chinnodbhavāparpaṭavārivāha- bhūnimbaśuṇṭhījanitaḥ kaṣāyaḥ /  
 samīrapittajvarajarjarāṇāṃ karoti bhadraṃ khalu pañcabhadraḥ // 1.18 //
 
 eka eva khalu pittakajvaraṃ hanti parpaṭakṛtaḥ kaṣāyakaḥ /  
@@ -85,7 +86,7 @@ aho kimarthaṃ bahavaḥ kaṣāyāḥ parāśarādyair munibhir pradiṣṭā�
 chinnāśivāparpaṭatoyapānāt pittajvaraḥ kiṃ na sarīsarīti // 1.21 //
 
 jalajalajapayodareṇuviśvauṣadhaśiśiraiḥ sahitaṃ ṣaḍaṅgam etat /  
-sapadi sukhakaraṃ sadā sadāhajvaratṛṣi yojyam idaṃ navajvare 'pi // 1.22 //
+sapadi sukhakaraṃ sadā sadāha- jvaratṛṣi yojyam idaṃ navajvare 'pi // 1.22 //
 
 lohitacandanapadmakadhānyachinnaruhāpicumandakaṣāyaḥ /  
 pittakaphajvaradāhapipāsāvāntivināśahutāśaharaḥ syāt // 1.23 //
@@ -314,7 +315,7 @@ kṛtaḥ kaṣāyaḥ śamayed aśeṣān durnāmagulmagrahaṇīvikārān // 2
 śuṇṭhīkalkaśṛtaṃ ghṛtaṃ prapibataḥ pāṇḍvāmakāsāpahaṃ syād vāyor anulomanaṃ grahaṇikā vegena jaṅgamyate // 2.21 //
 
 pāṭhāviṣākuṭajavṛkṣaphalatvagabdatiktāmadārasajanāgarabilvacūrṇam /  
-sakṣaudrataṇḍulajalaṃ grahaṇīpravāharaktapravāhagudaruggudajeṣu dadyāt // 2.22 //
+sakṣaudrataṇḍulajalaṃ grahaṇīpravāha- raktapravāhagudaruggudajeṣu dadyāt // 2.22 //
 
 tulyāṃśaṃ sakalaṃ kirātakaṭukāmustendrajatryūṣaṇaṃ bhāgaś candrakalāmitaḥ kuṭajato bhāgadvayaṃ citrakāt /  
 cūrṇaṃ ratnakalābhidhaṃ guḍapayoyuktaṃ ca pāṇḍujvarātīsārārucikāmilāgrahaṇikāgulmapramehāpaham // 2.23 //

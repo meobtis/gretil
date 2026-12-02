@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_maitreya-madhyAntavibhAgakArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maitreya-madhyAntavibhAgakArikA.xml
 author: Maitreya (attrib.)
-source_edition: 'Ramchandra Pandeya: Madhyantavibhagashastram. Delhi : Motilal Banarsidass, 1971.'
+source_edition: 'Ramchandra Pandeya: Madhyantavibhagashastram. Delhi: Motilal Banarsidass, 1971.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

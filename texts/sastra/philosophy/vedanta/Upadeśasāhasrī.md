@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_zaMkara-upadezasAhasrI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zaMkara-upadezasAhasrI.xml
 author: Śaṃkara
-source_edition: 'the critical edition by Sengaku Mayeda: Śaṅkara''s Upadeśasāhasrī, Volume I, Introduction, text & Indices. Delhi : Motilal Banarsidass, 2006. First edition: Tokyo : The Hokuseido Press, 1973.'
+source_edition: 'the critical edition by Sengaku Mayeda: Śaṅkara''s Upadeśasāhasrī, Volume I, Introduction, text & Indices. Delhi: Motilal Banarsidass, 2006. First edition: Tokyo: The Hokuseido Press, 1973.'
 contributors:
 - 'data entry: Ivan Andrijanić'
 - 'contribution to GRETIL: Ivan Andrijanić'
@@ -32,7 +32,8 @@ brahmavidyām athedānīṃ vaktuṃ vedaḥ pracakrame // I,1.2 //
 karmāṇi dehayogārthaṃ dehayoge priyāpriye /  
 dhruve syātāṃ tato rāgo dveṣaś caiva tataḥ kriyāḥ // I,1.3 //
 
-dharmādharmau tato 'jñasya dehayogas tathā punaḥ evaṃ nityapravṛtto 'yaṃ saṃsāraś cakravad bhṛśam // I,1.4 //
+dharmādharmau tato 'jñasya dehayogas tathā punaḥ  
+evaṃ nityapravṛtto 'yaṃ saṃsāraś cakravad bhṛśam // I,1.4 //
 
 ajñānaṃ tasya mūlaṃ syād iti taddhānam iṣyate /  
 brahmavidyāta ārabdhā tato niḥśreyasaṃ bhavet // I,1.5 //
@@ -861,7 +862,8 @@ hitvātmānaṃ paraṃ brahma vidyān muktaṃ sadābhayam // I,16.17 //
 jāgratsvapnau tayor bījaṃ suṣuptākhyaṃ tamomayam /  
 anyonyasminn asattvāc ca nāstīty etat trayaṃ tyajet // I,16.18 //
 
-ātmabuddhimanaścakṣurālokārthādisaṃkarāt bhrāntiḥ syād ātmakarmeti kriyāṇāṃ saṃnipātataḥ // I,16.19 //
+ātmabuddhimanaścakṣurālokārthādisaṃkarāt  
+bhrāntiḥ syād ātmakarmeti kriyāṇāṃ saṃnipātataḥ // I,16.19 //
 
 nimīlonmīlane sthāne vāyavye te na cakṣuṣaḥ /  
 prakāśatvān manasy evaṃ buddhau na staḥ prakāśataḥ // I,16.20 //

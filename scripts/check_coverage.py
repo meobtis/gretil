@@ -1,6 +1,6 @@
 """Check that nothing was lost in the conversion.
 
-Usage: uv run python scripts/check_coverage.py [text id ...]
+Usage: uv run python scripts/check_coverage.py [--texts DIR] [text id ...]
 
 For every text, the converter records what it takes out of the source (page, folio and line references, sigla,
 repeated numbers) and what it adds (numbers and headings that the source gives only as attributes, footnote labels).
@@ -17,7 +17,6 @@ import unicodedata
 from pathlib import Path
 
 import yaml
-from lxml import etree
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -25,8 +24,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from gretil.config import RAW_LEGACY_DIR, RAW_XML_DIR, TEXTS_DIR  # noqa: E402
 from gretil.converter import GRETILConverter  # noqa: E402
 from gretil.ir import ledger  # noqa: E402
-
-TEI = "{http://www.tei-c.org/ns/1.0}"
+from gretil.parser import TEI, read_xml  # noqa: E402
 
 
 def letters(text: str) -> collections.Counter:
@@ -46,8 +44,7 @@ def source_text(entry: dict) -> str:
         page = re.sub(r"(?s)<!--.*?-->", " ", page)
         page = re.sub(r"(?i)<br\s*/?>|</?(p|div|tr|table|h\d)\b[^>]*>", "\n", page)
         return html.unescape(re.sub(r"(?s)</?[A-Za-z][^<>]*>", "", page))
-    root = etree.fromstring((RAW_XML_DIR / f"{entry['id']}.xml").read_bytes(),
-                            etree.XMLParser(recover=True, huge_tree=True))
+    root = read_xml((RAW_XML_DIR / f"{entry['id']}.xml").read_bytes())
     parts = []
 
     def walk(el):
@@ -69,7 +66,7 @@ def check(item):
     ledger.clear()
     parsed = converter.parse_entry(entry)
     markdown, renderer = converter.render(entry, parsed)
-    body = re.sub(r"(?<!\\)\[\^\d+\]:?", "", markdown.split("---\n", 2)[2])
+    body = re.sub(r"(?<!\\)\[\^\d+\]:?|</?su[pb]>", "", markdown.split("---\n", 2)[2])
     source = source_text(entry)
     problems = []
     if Path(path).read_text(encoding="utf-8") != markdown:
@@ -92,12 +89,15 @@ def check(item):
 
 def main() -> None:
     entries = {e["id"]: e for e in GRETILConverter().load_manifest()}
+    arguments, texts_dir = sys.argv[1:], TEXTS_DIR
+    if arguments[:1] == ["--texts"]:
+        texts_dir, arguments = Path(arguments[1]), arguments[2:]
     items = []
-    for path in sorted(TEXTS_DIR.glob("**/*.md")):
+    for path in sorted(texts_dir.glob("**/*.md")):
         if path.name == "CATALOG.md":
             continue
         gretil_id = yaml.safe_load(path.read_text(encoding="utf-8").split("---\n", 2)[1])["gretil_id"]
-        if not sys.argv[1:] or gretil_id in sys.argv[1:]:
+        if not arguments or gretil_id in arguments:
             items.append((entries[gretil_id], str(path)))
     totals, joins, hyphens, bad = collections.Counter(), 0, 0, 0
     with multiprocessing.Pool() as pool:
@@ -111,6 +111,7 @@ def main() -> None:
     print("taken out, by rule:", dict(sorted(totals.items())))
     print(f"manuscript lines joined: {joins} with a space, {hyphens} at a hyphen")
     print(f"{len(items)} texts checked; {bad} with problems")
+    sys.exit(1 if bad else 0)
 
 
 if __name__ == "__main__":

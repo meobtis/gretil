@@ -3938,7 +3938,7 @@ kuhuka-cakito lokaḥ satye'py apāyam apekṣate // 4.109 //
 durjana-dūṣita-manasaḥ sujaneṣv api nāsti viśvāsaḥ |  
 bālaḥ pāyasa-dagdho dadhy api phūtkṛtya bhakṣayati // 4.110 //
 
-tad deva ! yathā-śakti tat-pūjārthaṃ ratnopahārādi-sāmagrī susajjīkriyatām | tathānuṣṭhite sati sa gṛdhro durga-dvārāc cakravākeṇopagamya, satkṛtyānīya rāja-darśanaṃ kārito dattāsane copaviṣṭaḥ | cakravāka uvāca-mantrin ! yuṣmad-āyattaṃ sarvaṃ svecchayopabhujyatām idaṃ rājyam æ
+tad deva ! yathā-śakti tat-pūjārthaṃ ratnopahārādi-sāmagrī susajjīkriyatām | tathānuṣṭhite sati sa gṛdhro durga-dvārāc cakravākeṇopagamya, satkṛtyānīya rāja-darśanaṃ kārito dattāsane copaviṣṭaḥ | cakravāka uvāca-mantrin ! yuṣmad-āyattaṃ sarvaṃ svecchayopabhujyatām idaṃ rājyam '
 
 rājahaṃso brūte-evam eva |
 

@@ -187,8 +187,7 @@ svayam eva na te parāparaṃ viditaṃ sarvam avedi vidyayā // 7
 priyadarśanasādhudarśanapriyasādhupriyapaṇḍitapriyaḥ /  
 samam eva hi te priyāpriyaṃ satataṃ prītikaras tatheryase // 8
 
-madhurapratibhānavānasi smitavākyaḥ smṛtimān viśāradaḥ /
-
+madhurapratibhānavānasi smitavākyaḥ smṛtimān viśāradaḥ /  
 vividānumataṃ prabhāṣase triṣu lokeṣu ca te stṛtaṃ yaśaḥ / 9
 
 nṛsurāsurayakṣarākṣasā bahavas tvām ihalokapaṇḍitāḥ /  
@@ -1207,8 +1206,8 @@ tato mātrābhihitaḥ / putra santy asminn antaḥpure tatprativiśiṣṭatar�
 
 *sa evaṃ viklavo 'nupūrveṇa tasya ṛṣer āśramapadam anuprāptaḥ / sa tam ṛṣiṃ savinayaṃ praṇipatyovāca /*
 
-cīrājināmbaradhara kṣamayā viśiṣṭa mūlāṅkurāmalakavilvakapitthabhaktaḥ /  
-vande ṛṣe nataśirā vada me laghu tvaṃ dṛṣṭā tvayā mama manoharanāmadheyā //
+*cīrājināmbaradhara kṣamayā viśiṣṭa mūlāṅkurāmalakavilvakapitthabhaktaḥ /*  
+*vande ṛṣe nataśirā vada me laghu tvaṃ dṛṣṭā tvayā mama manoharanāmadheyā //*
 
 *tataḥ sa ṛṣiḥ sudhanaṃ kumāraṃ svāgatavacanāsanadānakriyādipuraḥsaraḥ pratisaṃmodyovāca /*
 

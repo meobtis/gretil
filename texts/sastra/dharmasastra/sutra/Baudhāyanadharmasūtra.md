@@ -1396,7 +1396,7 @@ gava.arthe brāhmaṇa.arthe vā varṇānāṃ vā^api saṃkare /
 
 2.2.4.20 prāk prātar.āśāt karṣī (syāt //
 
-2.2.4.21 asyūta.nāsikābhyāṃ samuṣkābhyām atudann ārayāmuhur.muhur abhyucchandayan // [2.2.4.20-21 = // 3.2.3] // 2.2.4.22 bhāryā.ādir agniḥ / tasmin karma.karaṇaṃ prāg agnyādheyāt //
+2.2.4.21 asyūta.nāsikābhyāṃ samuṣkābhyām atudann ārayāmuhur.muhur abhyucchandayan // [2.2.4.20-21 = 3.2.3] 2.2.4.22 bhāryā.ādir agniḥ / tasmin karma.karaṇaṃ prāg agnyādheyāt //
 
 2.2.4.23 agnyādheya.prabhṛty atha^imāny ajasrāṇi (bhavanti yathā^etadagnyādheyam agnihotraṃ darśapūrṇamāsāv āgrayaṇamudagayana.dakṣiṇāyanayoḥ paśuś cāturmāsyāny ṛtumukhe ṣaḍḍhotā vasantejyotiṣtoma ity evaṃ kṣema.prāpaṇam //
 
@@ -1741,7 +1741,7 @@ oṃ [K omits oṃ] yajurvedaṃ(tarpayāmi / oṃ [K omits oṃ] (sāmavedaṃ 
 
 2.6.11.29 adṛṣṭatvāt / ye catvāra iti / karma.vādaaiṣṭika.pāśuka.saumika.dārvihomāṇām [K .dārvīhomāṇām] //
 
-2.6.11.30-1 tad eṣā^(abhyanūcyate / eṣa nityo mahimā brāhmaṇasya na karmaṇā (vardhate na^ukanīyān / tasya^eva^ātmā padavit taṃ (viditvā na karmaṇā (lipyatepāpakena // iti // (cf. // 2.10.17.7) // 2.6.11.31-1 sa (brūyāt / // 2.6.11.30-2 // yena sūryas (tapati tejasā^iddhaḥ pitā putreṇa pitṛmānyoni.yonau / na^avedavin (manute taṃ bṛhantaṃ sarva.anubhūm [K:sarvānubhum] ātmānaṃ saṃparāye [K: sāmparāye] // iti // 2.6.11.31-2 //
+2.6.11.30-1 tad eṣā^(abhyanūcyate / eṣa nityo mahimā brāhmaṇasya na karmaṇā (vardhate na^ukanīyān / tasya^eva^ātmā padavit taṃ (viditvā na karmaṇā (lipyatepāpakena // iti // (cf. // 2.10.17.7) // 2.6.11.31-1 sa (brūyāt / 2.6.11.30-2 // yena sūryas (tapati tejasā^iddhaḥ pitā putreṇa pitṛmānyoni.yonau / na^avedavin (manute taṃ bṛhantaṃ sarva.anubhūm [K:sarvānubhum] ātmānaṃ saṃparāye [K: sāmparāye] // iti // 2.6.11.31-2 //
 
 ime ye na^arvāṅ na paraś (caranti na brāhmaṇāso nasutekarāsaḥ /  
 ta ete vācam (abhipadya pāpayā sirīs tantraṃ (tanvateaprajajñaye // iti // 2.6.11.32 //
@@ -1771,7 +1771,7 @@ ya etāni (kurvate tair it saha (smo rajo (bhūtvā(dhvaṃsate^anyat praśaṃs
 2.7.12.10 amṛta.apidhānam (asi^iti / upariṣṭād apaḥ (pītvā^ācāntohṛdaya.deśam (abhimṛśati / prāṇānāṃ granthir (asi rudro mā(viśa^antakaḥ / tena^annena^(āpyāyasva^iti //
 
 2.7.12.11-1 punar (ācamya dakṣiṇe pāda.aṅguṣṭhe pāṇī (nisrāvayati /  
-aṅguṣṭha.mātraḥ puruṣo^aṅguṣṭhaṃ ca samāśritaḥ / // 2.7.12.11-2 //
+aṅguṣṭha.mātraḥ puruṣo^aṅguṣṭhaṃ ca samāśritaḥ / 2.7.12.11-2 //
 
 īśaḥ sarvasya jagataḥ prabhuḥ (prīṇāti viśva.bhuk // iti // 2.7.12.11-3 //
 
@@ -2148,7 +2148,7 @@ agnir vāyuś ca sūryaś ca (pāntu māṃ pathi devatāḥ // iti // 3.2.8-2 /
 mṛgaiḥ saha parispandaḥ saṃvāsas tebhir[!] eva ca /  
 tair eva sadṛśī vṛttiḥ pratyakṣaṃ svarga.lakṣaṇam // 3.2.19-2 //
 
-3.2.19-3 pratyakṣaṃ svarga.lakṣaṇam iti // [3.2.19 = // 3.3.22] // 3.3.1 atha vānaprastha.dvaividhyam [K: vānaprasthasya dvaividhyam] //
+3.2.19-3 pratyakṣaṃ svarga.lakṣaṇam iti // [3.2.19 = 3.3.22] 3.3.1 atha vānaprastha.dvaividhyam [K: vānaprasthasya dvaividhyam] //
 
 3.3.2 pacamānakā apacamānakāś ca^iti //
 
@@ -2199,7 +2199,7 @@ vana.vāsam (upāśritya brāhmaṇo na^(avasīdati // 3.3.21-2 //
 mṛgaiḥ saha parispandaḥ saṃvāsas tebhir[!] eva ca /  
 tair eva sadṛśī vṛttiḥ pratyakṣaṃ svarga.lakṣaṇam // 3.3.22-1 //
 
-3.3.22-2 pratyakṣaṃ svarga.lakṣaṇam iti // [3.3.22 = // 3.2.19] // 3.4.1 atha yadi brahmacāry avratyam iva (caret^māṃsaṃ vā^(aśnīyātstriyaṃ vā^(upeyāt sarvāsv eva^ārtiṣu //
+3.3.22-2 pratyakṣaṃ svarga.lakṣaṇam iti // [3.3.22 = 3.2.19] 3.4.1 atha yadi brahmacāry avratyam iva (caret^māṃsaṃ vā^(aśnīyātstriyaṃ vā^(upeyāt sarvāsv eva^ārtiṣu //
 
 3.4.2 antar.āgāre^agnim (upasamādhāya (saṃparistīrya^ā^agnimukhāt(kṛtvā[cf. 2.8.14.7]^atha^ājya.āhutīr (upajuhoti / kāmena kṛtaṃkāmaḥ (karoti kāmāya^eva^idaṃ sarvaṃ yo mā (kārayati tasmai svāhā /manasā kṛtaṃ manaḥ (karoti manasa eva^idaṃ sarvaṃ yo mā (kārayati tasmaisvāhā / rajasā kṛtaṃ rajaḥ (karoti rajasa eva^idaṃ sarvaṃ yo mā(kārayati tasmai svāhā / tamasā kṛtaṃ tamaḥ (karoti tamasa eva^idaṃsarvaṃ yo mā (kārayati tasmai svāhā / pāpmanā kṛtaṃ pāpmā (karotipāpmana eva^idaṃ sarvaṃ yo mā (kārayati tasmai svāhā / manyunā kṛtaṃmanyuḥ (karoti manyava eva^idaṃ sarvaṃ yo mā (kārayati tasmai svāhā^iti//
 
@@ -2792,7 +2792,7 @@ yo^abda.āyana.ṛtu.pakṣa.ahān^(juhoty aṣṭau gaṇān imān /
 (punāti ca^ātmano vaṃśyān daśa pūrvān daśa^avarān [K:daśāparān] // 4.8.6 //
 
 (jñāyate ca^amarair dyu.sthaiḥ puṇya.karmā^iti bhū.sthitaḥ /  
-deva.vat^(modate bhūyaḥ svarga.loke^api puṇya.kṛt // [K putsthis verse after // 4.8.12] // 4.8.7 //
+deva.vat^(modate bhūyaḥ svarga.loke^api puṇya.kṛt // [K putsthis verse after 4.8.12] // 4.8.7 //
 
 etān aṣṭau gaṇān (hotuṃ na (śaknoti yadi dvijaḥ /  
 eko^api tena hotavyo rajas tena^asya (naśyati // 4.8.8 //

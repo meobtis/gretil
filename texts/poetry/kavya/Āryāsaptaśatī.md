@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_govardhana-AryAsaptazatI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_govardhana-AryAsaptazatI.xml
 author: 'Govardhana (c. 12th cent.):'
-source_edition: 'Ramakant Tripathi, Varanasi : Chowkhamba Vidyabhawan, 1965 (Vidyabhawan Sanskrit Granthamala 127)'
+source_edition: 'Ramakant Tripathi, Varanasi: Chowkhamba Vidyabhawan, 1965 (Vidyabhawan Sanskrit Granthamala 127)'
 contributors:
 - 'data entry: Jan Brzezinski'
 - 'contribution to GRETIL: Jan Brzezinski'

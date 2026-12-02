@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_devIkAlottarAgama
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_devIkAlottarAgama.xml
-source_edition: 'Vrajavallabha Dwivedi: Devīkālottarāgamaḥ : Commentary in Sanskrit by Nirañjanasiddha, edited with Hindi Translation. Varanasi: Shaiva Bharati Shodha Pratishthanam, 2000. (Research Publication Series, 21)'
+source_edition: 'Vrajavallabha Dwivedi: Devīkālottarāgamaḥ: Commentary in Sanskrit by Nirañjanasiddha, edited with Hindi Translation. Varanasi: Shaiva Bharati Shodha Pratishthanam, 2000. (Research Publication Series, 21)'
 contributors:
 - 'data entry: Dominic Goodall'
 - 'contribution to GRETIL: Dominic Goodall'

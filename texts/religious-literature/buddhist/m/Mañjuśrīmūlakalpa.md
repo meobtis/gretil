@@ -14700,7 +14700,8 @@ kāṣṭhāḥ sarve tu nirdiṣṭāḥ pratimālakṣaṇamiṣyate // 48.90 
 nauyāna ca samārūḍhā devyākārasubhūṣitāḥ /  
 kumāryākāracihnastu pañcacīrakamūrdhajāḥ // 48.91 //
 
-tathaiva karavinyastau maṇḍale 'smi hi bodhitāḥ tumburuḥ sārthavāho vai karṇadhāro mahādyutiḥ // 48.92 //
+tathaiva karavinyastau maṇḍale 'smi hi bodhitāḥ  
+tumburuḥ sārthavāho vai karṇadhāro mahādyutiḥ // 48.92 //
 
 karavālakaranyasto vāhamanto 'tha savyake /  
 tiryagnāvagatā mantrā tryaṅguladvyaṅgulodbhavā // 48.93 //

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_ruyyaka-alaMkArasarvasva-1-34
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ruyyaka-alaMkArasarvasva-1-34.xml
 author: Ruyyaka
-source_edition: 'R. P. Dvivedi: Alamkara Sarvasva of Sri Rajanaka Ruyyaka & Mankha, with the Vimarsini of Jayaratha and with the translation and explanation of both in Hindi, Varanasi : Chowkhamba 1971 (Kashi Sanskrit Series, 206), pp. 1-352'
+source_edition: 'R. P. Dvivedi: Alamkara Sarvasva of Sri Rajanaka Ruyyaka & Mankha, with the Vimarsini of Jayaratha and with the translation and explanation of both in Hindi, Varanasi: Chowkhamba 1971 (Kashi Sanskrit Series, 206), pp. 1-352'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -494,7 +494,7 @@ aṇudiṇamaṇaṇṇaambhā aṅgaṃ taṇuaṃpi taṇuei' //
 ('mahilāsahasrabharite tava hṛdaye subhaga sā amāntī /  
 anudinamananyakarmā aṅgaṃ tanakamapi tanayati' //) //
 
-atraamāantītyavartamāneveti tanūkaraṇahetutvenotprekṣitam / evaṃ bhedāntareṣvapi jñeyam /
+atra- amāantītyavartamāneveti tanūkaraṇahetutvenotprekṣitam / evaṃ bhedāntareṣvapi jñeyam /
 
 śliṣṭaśabdaheturyathā - 'ananyasāmānyatayā prasiddhasttayāgīti gīto jagatītale yaḥ /  
 abhūdahaṃpūrvikayā gatānāmatīva bhūmiḥ smaramārgaṇānām' //

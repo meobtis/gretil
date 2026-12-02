@@ -99,7 +99,8 @@ yāni saṃkīrtya manujāḥ samyak te syur dhaneśvarāḥ // 23 //
 sarvavyādhivinirmuktāḥ sarvaiśvaryaguṇānvitāḥ /  
 akālamṛtyunirdagdhāś cyutā yānti sukhāvatīm // 24 //
 
-tāny ahaṃ saṃpravakṣyāmi devasaṃghāḥ śṛṇudhva me anumodeta saddharme bhaviṣyadhvaṃ sunirvṛtāḥ // 25 //
+tāny ahaṃ saṃpravakṣyāmi devasaṃghāḥ śṛṇudhva me  
+anumodeta saddharme bhaviṣyadhvaṃ sunirvṛtāḥ // 25 //
 
 oṃ locane sulocane tāre tārotsave sarvasatvānukampini /  
 sarvasatvottāriṇi sahasrabhuje sahasranetre // 26 //
@@ -152,7 +153,8 @@ sarvārthasādhanī bhadrā goptrī dhātrī dhanaṃjayā // 41 //
 abhayā gautamī puṇyā śrīmallokeśvarātmajā /  
 tārā nāmaguṇānantā sarvāśāparipūraṇī // 42 //
 
-nāmāṣṭottaraśatakaṃ tat kīrtitaṃ hitena vaḥ / rahasyam adbhutaṃ guhyaṃ devānām api durlabham / 43
+nāmāṣṭottaraśatakaṃ tat kīrtitaṃ hitena vaḥ /  
+rahasyam adbhutaṃ guhyaṃ devānām api durlabham / 43
 
 saubhāgyaṃ bhāgyakaraṇaṃ sarvakīlbiṣanāśanam /  
 sarvavyādhipraśamanaṃ sarvasatvasukhāvaham // 44 //
@@ -187,7 +189,9 @@ duṣṭasatvā na vādhante vyādhayo nākramanti ca // 53 //
 devāsuram api saṃgrāmam anubhavanti maharddhikāḥ /  
 sarvaiśvaryaguṇair yuktaḥ putrapautraiś ca vardhate // 54 //
 
-jātismaro bhaved dhīmān kulīnaḥ priyadarśanaḥ // 55 // prītimāṃś ca mahāvāgmī sarvaśāstraviśāradaḥ // 56 //
+jātismaro bhaved dhīmān kulīnaḥ priyadarśanaḥ // 55 //
+
+prītimāṃś ca mahāvāgmī sarvaśāstraviśāradaḥ // 56 //
 
 kalyāṇamitrasaṃsevī bodhicittavibhūṣitaḥ /  
 sadāvirahito buddhair yatra yatropapadyate // 57 //

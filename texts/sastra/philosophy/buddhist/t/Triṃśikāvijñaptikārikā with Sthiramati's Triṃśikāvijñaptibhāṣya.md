@@ -10,8 +10,8 @@ source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-
 author: Vasubandhu
 source_edition: 'Hartmut Buescher: Sthiramati''s Triṃśikāvijñaptibhāṣya, Critical Editions of the Sanskrit Text and its Tibetan Translation, Wien 2007 (Österreichische Akademie der Wissenschaften, Phil.-hist. Kl., Sitzungsberichte, 786; Beiträge zur Kultur- und Geistesgeschichte Asiens, 57).'
 contributors:
-- 'data entry: Takamichi Fukita'
-- 'contribution to GRETIL: Takamichi Fukita'
+- 'data entry: Takamichi Fukita, Klaus Wille'
+- 'contribution to GRETIL: Takamichi Fukita, Klaus Wille'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -447,7 +447,9 @@ idam īdānīṃ vaktavyam | kiṃ manovijñānaṃ cakṣurādivijñānaiḥ sa
 
 iti | sarvadeti sarvakālaṃ cakṣurādivijñānaiḥ saha vinā cety arthaḥ | asyotsargasyemam apavādam ārabhate |
 
-āsaṃjñikād ṛte samāpattidvayān middhān mūrcchanād apy acittakād iti | (16bd)
+āsaṃjñikād ṛte
+
+samāpattidvayān middhān mūrcchanād apy acittakād iti | (16bd)
 
 tatrāsaṃjñikam asaṃjñisattveṣu deveṣūpapannasya yaś cittacaitasikānāṃ dharmāṇāṃ nirodhaḥ |
 

@@ -56,7 +56,9 @@ vihṛtya ceto'khilabandhanāc cyutaḥ /
 śāntendriyaś cāpy upaśāntamānaso  
 nimantrayāmāsa jinaḥ svaśiṣyān //
 
-8.b śrāvastyāṃ mahānagaryāṃ jetavane 'nāthapiṇḍadasyārāme śubhe surabhidhūpadhūpite sugandhipuṣpaprakaropaśobhite śuciparisare mahārham mahadāsana-m-āsīnaṃ viśuddhabodhiṃ vidhvastasamastadḥsaṃ mahākāruṇikaṃ bhagavantaṃ samyaksaṃbuddhaṃ śākyamunīndraṃ mahatpariṣadgaṇaiḥ sārdhaṃ viharati sma / atha bhagavān tūṣṇībhāvenāvasthitaḥ san sattvārthaṃ prati daśavidhabuddhakṛtyakaraṇāya laukikaṃ cittam etc., v. 22
+8.b
+
+śrāvastyāṃ mahānagaryāṃ jetavane 'nāthapiṇḍadasyārāme śubhe surabhidhūpadhūpite sugandhipuṣpaprakaropaśobhite śuciparisare mahārham mahadāsana-m-āsīnaṃ viśuddhabodhiṃ vidhvastasamastadḥsaṃ mahākāruṇikaṃ bhagavantaṃ samyaksaṃbuddhaṃ śākyamunīndraṃ mahatpariṣadgaṇaiḥ sārdhaṃ viharati sma / atha bhagavān tūṣṇībhāvenāvasthitaḥ san sattvārthaṃ prati daśavidhabuddhakṛtyakaraṇāya laukikaṃ cittam etc., v. 22
 
 9\. tataḥ tīrthikaparivrājakacoditāyās tathāgataṃ prati duṣkṛtaṃ karma saṃsmṛtya saṃjātasaṃvegāḥ sthavirasthāvirā bhikṣavaḥ śirasi vinihitāñjalayo mahadāsanāsīnaṃ mahākāruṇikaṃ buddhaṃ bhagavantaṃ praṇipatyedam abrūvan /
 

@@ -142,7 +142,9 @@ yan me 'rpitaḥ śirasi padma-karaḥ prasādaḥ || (BhP 7.9.26)
 
 tatraiva śrī-nṛsiṃha-vākyam --
 
-bhavanti puruṣā loke mad-bhaktās tvām anuvratāḥ | bhavān me khalu bhaktānāṃ sarveṣāṃ pratirūpa-dhṛk ||22|||
+bhavanti puruṣā loke mad-bhaktās tvām anuvratāḥ | bhavān me khalu bhaktānāṃ
+
+sarveṣāṃ pratirūpa-dhṛk ||22|||
 
 sarvataḥ pāṇḍavaḥ śreṣṭhāḥ prahlādādīdṛśād api |  
 śrīmad-bhāgavataṃ samyak pramāṇaṃ sphuṭam īkṣate ||23||
@@ -309,7 +311,9 @@ tathā jñāna-tat-pravaraka-lakṣaṇa-vṛtti-dvayakayātma-vidyayā tad-vṛ
 
 ete eva viṣṇu-purāṇe lakṣmī-stave spaṣṭīkṛte -
 
-yajña-vidyā mahā-vidyā guhya-vidyā ca śobhate | ātma-vidyā ca devi tvaṃ vimukti-phala-dāyinī || [ViP 1.9.118] iti |
+yajña-vidyā mahā-vidyā guhya-vidyā ca śobhate | ātma-vidyā ca devi tvaṃ
+
+vimukti-phala-dāyinī || [ViP 1.9.118] iti |
 
 yajña-vidyā karma | mahā-vidyā aṣṭāṅga-yogaḥ | guhya-vidyā bhaktiḥ | ātma-vidyā jñānam | tat-tat-sarvāśrayatvāt tvam eva tat-tad-rūpā vividhānāṃ muktīnām anyeṣāṃ ca vividhānāṃ phalānāṃ dātrī bhavasīty arthaḥ |k [\*NOTE: k. This section can be found in RKAD 12-13.] śrutiś ca parāsya śaktir vividhaiva śrūyate svābhākiī jñāna-bala-kriyā ceti |
 
@@ -483,7 +487,8 @@ deva-kanyāś ca rājendra na mānuṣyaḥ kadācana ||
 
 gopa-kanyā eva nityāḥ | na mānuṣaḥ kathañcaneti praākṛta-mānuṣya-niṣedhāt | atas tāsāṃ svarūpa-śaktitvād eva śrī-bhagavatas tābhiḥ saha riraṃsā jātā | yathā śrī-śukaḥ |
 
-bhagavān api tā rātrīḥ śaradotphullamallikāḥ vīkṣya rantuṃ manaścakre yogamāyām upāśritaḥ || (BhP 10.29.1)
+bhagavān api tā rātrīḥ śaradotphullamallikāḥ  
+vīkṣya rantuṃ manaścakre yogamāyām upāśritaḥ || (BhP 10.29.1)
 
 tā rātrīr vīkṣya uddīpanatvenānubhūyeti kaumutyenālambana-rūpāṇāṃ tāsāṃ prema-mahimā darśitaḥ | ātmārāmāś ca munayaḥ ity ādau itthambhūta-guṇo harir itivat itthambhūta-guṇās tāḥ yena tādṛśy api tasya ramaṇcchā jāyate iti | ataiva vyavahārārthaṃ tasya kaiśoram api mānitaṃ jātam iti śrī-viṣṇu-purāṇe darśitam |
 
@@ -654,7 +659,9 @@ gopyaḥ papracchur uṣasi kṛṣṇānucaram uddhavam | hari-līlā-vihārā�
 
 anayārādhito nūnaṃ bhagavān harir īśvaraḥ yan no vihāya govindaḥ prīto 'yam anayad rahaḥ ||121|| (BhP 10.30.28) apy eṇapatny upagataḥ priyayeha gātrais tanvan dṛśāṃ sakhi sunirvṛtim acyuto vaḥ | kāntāṅga-saṅga-kuca-kuṅkuma-rañjitāyāḥ kundasrajaḥ kulapater iha vāti gandhaḥ ||122|| (BhP 10.30.11)
 
-bāhuṃ priyāṃsa upadhāya gṛhītapadmo rāmānujas tulasikālikulair madāndhaiḥ anvīyamāna iha vas taravaḥ praṇāmaṃ kiṃ vābhinandati caran praṇayāvalokaiḥ || (BhP 10.30.12) iti |
+bāhuṃ priyāṃsa upadhāya gṛhītapadmo rāmānujas tulasikālikulair madāndhaiḥ anvīyamāna iha vas taravaḥ praṇāmaṃ
+
+kiṃ vābhinandati caran praṇayāvalokaiḥ || (BhP 10.30.12) iti |
 
 kiṃ bahunā asyāḥ saubhāgya-vāñchā dvārakā-mahiṣīṇām api śrūyate | tatas tāsāṃ tādṛśa-vacanaṃ śrī-śukadevenāpy uditaṃ - yathā na vayaṃ sādhvi sāmrājyam ity ādy uktvā āhuḥ ----
 

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_bhikSukarmavAkya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhikSukarmavAkya.xml
-source_edition: 'A.C. Banerjee: Bhikṣukarmavākya. Indian Historical Quarterly 25 (1949), pp. 19-30; 2nd ed. in: Two Buddhist Vinaya Texts in Sanskrit, Prātimokṣa Sūtra and Bhikṣukarmavākya. Calcutta 1977, pp. 57Ō77.'
+source_edition: 'A.C. Banerjee: Bhikṣukarmavākya. Indian Historical Quarterly 25 (1949), pp. 19-30; 2nd ed. in: Two Buddhist Vinaya Texts in Sanskrit, Prātimokṣa Sūtra and Bhikṣukarmavākya. Calcutta 1977, pp. 57–77.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

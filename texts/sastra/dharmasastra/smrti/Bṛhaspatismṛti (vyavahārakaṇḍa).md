@@ -7,9 +7,10 @@ script: iast
 language: sa
 gretil_id: sa_bRhaspatismRti-vyavahArakANDa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bRhaspatismRti-vyavahArakANDa.xml
+source_edition: K. V. Rangaswami Aiyangar Bṛhaspatismṛti (Reconstructed) Baroda Oriental Institute Gaekwad Oriental Series 85
 contributors:
-- 'data entry: Yasuke Ikari'
-- 'contribution to GRETIL: Yasuke Ikari'
+- 'data entry: Yasuke Ikari, Akihiko Akamatsu'
+- 'contribution to GRETIL: Yasuke Ikari, Akihiko Akamatsu'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

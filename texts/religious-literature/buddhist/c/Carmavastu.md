@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_carmavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_carmavastu.xml
-source_edition: 'N. Dutt, Gilgit Manuscript, vol. III: Mūlasarvāstivādavinayavastu, part IV (Calcutta 1950), pp. 159-210: Carmavastu (second edition: Delhi 1984). GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959Ō1974 (Śata-Piṭaka Series 10). (Some parts of the folios of the Anavaptagāthās of the Bhaiṣajyavastu and some Prajñāpāramitā texts are not reproduced), repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection are not reproduced anymore)'
+source_edition: 'N. Dutt, Gilgit Manuscript, vol. III: Mūlasarvāstivādavinayavastu, part IV (Calcutta 1950), pp. 159-210: Carmavastu (second edition: Delhi 1984). GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Śata-Piṭaka Series 10). (Some parts of the folios of the Anavaptagāthās of the Bhaiṣajyavastu and some Prajñāpāramitā texts are not reproduced), repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection are not reproduced anymore)'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

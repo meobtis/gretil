@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_hetvAbhAsadazaka
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_hetvAbhAsadazaka.xml
 author: Prince of Koṭiliṅgapura
+source_edition: V. Varadachari Hetvābhāsa-daśakam by a Prince of Koṭiliṅgapura Rasiklal C. Parikh Ratilal M. Trivedi Umashankar J. Joshi Acharya Dhruva Smaraka Grantha Ahmedabad Gujarat Vidya Sabha 3 213-221
 contributors:
 - 'data entry: Venkata Raghavan'
 - 'contribution to GRETIL: Venkata Raghavan'

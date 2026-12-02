@@ -602,7 +602,8 @@ dvitīyo vilāsaḥ
 
 camatkāracandrikā viśveśvarakavicandraviracitā dvitīyo vilāsaḥ
 
-atha vākyam **samanvitapadaṃ vākyaṃ lakṣakaṃ vyañjakañca tat // 2.1 //**
+atha vākyam  
+**samanvitapadaṃ vākyaṃ lakṣakaṃ vyañjakañca tat // 2.1 //**
 
 lakṣakavākyaṃ yathā  
 uccairāśritavatsaloyamamṛṣābhāṣīti yad gīyase śrīsiṅgakṣitināyakaitadadhunā nivyūḍhemetacvayā /  
@@ -1013,7 +1014,7 @@ asmannūlamidaṃ tanutvamiti kiṃ lajjālasai locane prāpte pakṣmapuṭāv�
 
 atra mīnavijṛmbhaṇakathanasya prakṛtāvasthānupayogitvenāprayojakatve 'pi loke prāyeṇa paribhūtānāṃ parābhaviturāpadaṃ vinā vijṛmbhaṇaṃ na saṃbhavatīti locanayorapunarunmīlanasūcanena navamāvasthāyāḥ parākāṣṭhā pratīyata iti guṇatvam /
 
-**uktābhinnārthamekārthaṃ** 
+**uktābhinnārthamekārthaṃ**
 
 yathā  
 saṃrakṣitāṃ vetanamānanābhyāṃ karoti senāṃ vinihatya śatrūn /  
@@ -1207,7 +1208,9 @@ mandasmerakapolakāntilaharīsaṃkrāntavaktrekṣaṇā sāsvinnāṅguli śā
 
 atra śārikāstryupari śārikāropaṇena pumbhāvakelirūpasyāślīlasya pratīteraślīlatve 'pi kavibhirevaṃvidhasyāslīlasyāṅgīkārād guṇatvam / kutra kavibhirevamurarīkṛtamiti cettarhi sādhu sarvato nidarśayāmaḥ /
 
-tathā hi tadānanaṃ mṛtsurabhi kṣitīśvaro rahasyupāghrāya na tṛptimāyayau // 3.\*41 //
+tathā hi
+
+tadānanaṃ mṛtsurabhi kṣitīśvaro rahasyupāghrāya na tṛptimāyayau // 3.\*41 //
 
 --iti raghuvaṃśe  
 kliṣṭacandramadayaiḥ kacagrahairutpathāhitanakhaṃ samatsaram /  
@@ -1460,7 +1463,8 @@ camatkāracandrikā viśveśvarakavicandraviracitā caturtho vilāsaḥ /
 
 gatyuktirītayaḥ kāvye te trāyoviṃśatirmatāḥ /
 
-tatra śleṣaḥ **masṛṇaśliṣṭapadatā śleṣa ityabhidhīyate // 4.4 //**
+tatra śleṣaḥ  
+**masṛṇaśliṣṭapadatā śleṣa ityabhidhīyate // 4.4 //**
 
 yathā  
 avyājasundaramaninditasacvasāra- mājānuvāhumaravindadalāyatākṣam /  

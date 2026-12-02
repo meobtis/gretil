@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_AdizeSa-paramArthasAra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AdizeSa-paramArthasAra.xml
 author: Ādiśeṣa
+source_edition: Henry Danielson The Essence of Supreme Truth (Paramārthasāra). Sanskrit text with translation and notes Leiden Brill Nisaba 10
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'

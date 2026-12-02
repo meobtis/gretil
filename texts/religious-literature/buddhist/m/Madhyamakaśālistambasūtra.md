@@ -20,7 +20,7 @@ keywords:
 
 # Madhyamakaśālistambasūtra
 
-[^1]**Madhyamaka - śālistambasūtram |**
+**Madhyamaka - śālistambasūtram |**
 
 namo buddhāya ||
 
@@ -108,5 +108,3 @@ yaḥ śūnyatāṃ jānati so 'pramattaḥ ||
 iti vacanaṃ dhāryaṃ manasikāryaṃ sarvathā sarvadā sarvadarśibhiḥ ||
 
 (madhyamaka - śālistambasūtraṃ samāptam ||)
-
-[^1]: **Vaidya 108**

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_advayazatikA-prajJApAramitA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_advayazatikA-prajJApAramitA.xml
-source_edition: 'M.B. Shakya: Buddhist Himalaya 1.2, Nepal : Nagarjuna Institute of Exact Methods, 1988, 82-84.'
+source_edition: 'M.B. Shakya: Buddhist Himalaya 1.2, Nepal: Nagarjuna Institute of Exact Methods, 1988, 82-84.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

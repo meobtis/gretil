@@ -959,7 +959,7 @@ lalitā - brahma-gṛhiṇī-sāvitrī-prabhṛti-devy-ādibhir dundubhi-vāditr
 
 tataḥ subalaḥ - lalite! etat tu tāvad anyathātvena nirūpya priya-vayasyo yuṣmān apy ātmasāt kartuṃ virājamāno vartate |
 
-lalitā - subala! etac ced bhavad-dvipada-gopa-priya-vayasyaḥ satyam eva vakti tarhi vṛndāvana-rājye æbhiṣiktāyā mahā-siṃhāsana-sthāyā ity ādi tathaitasyāś caraṇānujīvino mamety ādi vyāhṛtya svāmy asau sāmpratam api kathaṃ tac caraṇa-paricaraṇa-mātraika-lābhāya tan-mantra-rājam ādātum āgraheṇādhyavasyann astīty ādi sarvaṃ kiṃ bhavādṛgbhir vismṛtam ?
+lalitā - subala! etac ced bhavad-dvipada-gopa-priya-vayasyaḥ satyam eva vakti tarhi vṛndāvana-rājye 'bhiṣiktāyā mahā-siṃhāsana-sthāyā ity ādi tathaitasyāś caraṇānujīvino mamety ādi vyāhṛtya svāmy asau sāmpratam api kathaṃ tac caraṇa-paricaraṇa-mātraika-lābhāya tan-mantra-rājam ādātum āgraheṇādhyavasyann astīty ādi sarvaṃ kiṃ bhavādṛgbhir vismṛtam ?
 
 nāndīmukhī smitvā - lalite! asya vilāsino rāja-putrasya madana-modaka-bhojino mahā-kāmukasya yat pralapitaṃ tat kim atra pramāṇaṃ syāt ? anyac ced gāḍhaṃ pramāṇaṃ syād darśaya |
 
@@ -1188,7 +1188,9 @@ lalitā smitam apavarya - viśākhe! kim asau mānasa-jāhnavīṃ na jānāti ?
 
 viśākhā - sarvatra bhramaṇa-śīlo'yam atiprasiddhāṃ tāṃ kathaṃ na jñāsyati ?
 
-lalitā - tad vāyavya-tīre sarvataś-calā kācid apūrva-padmā sphuṭam ekā vallarī vartate | tasyā madhya-bhāge parama-manoharaṃ ahrasvaṃ tumbī-phala-dvandvaṃ tathāgre ca akṣīṇam akaṭu-bimbīphala-yugalam asti | (199)
+lalitā - tad vāyavya-tīre sarvataś-calā kācid apūrva-padmā sphuṭam ekā vallarī vartate | tasyā madhya-bhāge parama-manoharaṃ ahrasvaṃ tumbī-phala-dvandvaṃ
+
+tathāgre ca akṣīṇam akaṭu-bimbīphala-yugalam asti | (199)
 
 viśākhā - gosvāmin! tvaritam eva tatra gatvā tva-yogya-tad-anuttama-phalopabhogena sādhvī-dhana-lobham apahāya sva-dharmaṃ pālayatā bhavatā parama-sukhinā bhūyatām |
 

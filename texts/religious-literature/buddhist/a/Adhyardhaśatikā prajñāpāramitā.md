@@ -20,7 +20,9 @@ keywords:
 
 # Adhyardhaśatikā prajñāpāramitā
 
-naya[^1] - dvyardhaśatikā - ardhaśatikādyaparaparyāyā **Adhyardhaśatikā prajñāpāramitā |**
+naya - dvyardhaśatikā - ardhaśatikādyaparaparyāyā
+
+**Adhyardhaśatikā prajñāpāramitā |**
 
 om namo bhagavatyai prajñāpāramitāyai namaḥ |
 
@@ -32,7 +34,7 @@ atha bhagavān vairocanastathāgataḥ punarapīdaṃ prajñāpāramitānayaṃ 
 
 atha bhagavān sarvaduṣṭavinayaśākyamunistathāgataḥ punarapi sarvadharmasamatāvijayasaṃgrahaṃ nāma prajñāpāramitānirhāraṃ deśayāmāsa - rāgāprapañcatayā\* \* \* | dveṣāprapañcatayā\* \* \* mohāprapañcatā, mohāprapañcatayā sarvadharmāprapañcatā, sarvadharmāprapañcatayā prajñāpāramitāprapañcatā veditavyā iti ||
 
-(**Adhś, Vaidya 91**) atha bhagavān svabhāvaśuddhastathāgataḥ punarapīdaṃ sarvadharmasamatāvalokiteśvarajñānamudraṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvarāgaviśuddhitā loke dveṣaviśuddhitāyai saṃvartate | sarvamalaviśuddhitā loke dveṣavi[śu]ddhitāyai saṃvartate | sarvamalaviśuddhitā loke sarvapāpaviśuddhitāyai saṃvartate | sarvadharmaviśuddhitā loke sarvasattvaviśuddhitāyai saṃvartate | sarvajñānaviśuddhitā loke prajñāpāramitāviśuddhyai saṃvartate iti ||
+atha bhagavān svabhāvaśuddhastathāgataḥ punarapīdaṃ sarvadharmasamatāvalokiteśvarajñānamudraṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvarāgaviśuddhitā loke dveṣaviśuddhitāyai saṃvartate | sarvamalaviśuddhitā loke dveṣavi[śu]ddhitāyai saṃvartate | sarvamalaviśuddhitā loke sarvapāpaviśuddhitāyai saṃvartate | sarvadharmaviśuddhitā loke sarvasattvaviśuddhitāyai saṃvartate | sarvajñānaviśuddhitā loke prajñāpāramitāviśuddhyai saṃvartate iti ||
 
 atha bhagavān sarvatraidhātukādhipatistathāgataḥ punarapi sarvatathāgatābhiṣekasaṃbhavajñānagarbhaṃ nāma prajñāpāramitānayaṃ deśayāmāsa - abhiṣekadānaṃ sarvatraidhātukarājyapratilambhāya saṃvartate | arthadānaṃ sarvāśāparipūraye saṃvartate | dharmadānaṃ sarvadharmatāprāptaye saṃvartate | āmiṣadānaṃ sarvakāyavākcittasukhapratilambhāya saṃvartate iti ||
 
@@ -46,7 +48,7 @@ atha bhagavān sarvapūjāvidhivistarabhājanastathāgataḥ punarapi sarvapūj�
 
 atha khalu bhagavān sarvavinayasamarthastathāgataḥ punarapīdaṃ jñānamuṣṭiparigrahaṃ sarva[sa]ttvavinayajñānagarbhaṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvasattvasamatāyāṃ krodhasamatā, sarvasattvavinayanatāyāṃ krodhavinayanatā, sarvasattvadharmatāyāṃ krodhadharmatā, sarvasattvavajratāyāṃ krodhavajratā | tatkasya hetoḥ? sarvasattvavinayo bodhiriti ||
 
-(**Adhś, Vaidya 92**) atha bhagavān sarvadharmasamatāpratiṣṭhitastathāgataḥ punarapīdaṃ sarvadharmāgryaṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvasamatayā prajñāpāramitāsamatā, sarvārthatayā prajñāpāramitārthatā, sarvadharmatayā prajñāpāramitādharmatā, sarvakarmatayā prajñāpāramitākarmatā veditavyā iti ||
+atha bhagavān sarvadharmasamatāpratiṣṭhitastathāgataḥ punarapīdaṃ sarvadharmāgryaṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvasamatayā prajñāpāramitāsamatā, sarvārthatayā prajñāpāramitārthatā, sarvadharmatayā prajñāpāramitādharmatā, sarvakarmatayā prajñāpāramitākarmatā veditavyā iti ||
 
 atha bhagavāṃstathāgato vairocanaḥ punarapi sarvasattvādhiṣṭhānaṃ nāma prajñāpāramitānayaṃ deśayāmāsa - sarvasattvāstathāgatagarbhāḥ samantabhadramahābodhisattvasarvātmatayo(yā?) | vajragarbhā sarvasattvā vajragarbhābhiṣiktatayā, dharmagarbhāḥ sarvasattvāḥ sarvavākpravartanatayā, karmagarbhāḥ sarvasattvāḥ sarvasattvakaraṇatāprayogatayā iti ||
 
@@ -70,5 +72,3 @@ mahārāgaviśuddhāstu mahāsaukhyā mahādhanāḥ |
 tridhātvīśvaratāṃ prāptā arthaṃ kurvantu taṃ dṛḍham || 5 ||iti ||
 
 adhyardhaśatikā prajñāpāramitā samāptā ||
-
-[^1]: **Vaidya 90**

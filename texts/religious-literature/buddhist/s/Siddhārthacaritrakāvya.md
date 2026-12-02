@@ -488,7 +488,7 @@ puṇyātmanastasya namaskriyārthaṃ bhujaṅgalokā iva śeṣavaśyāḥ // 
 amuṣya sarvatra vitāyamānairākāśaṅgāsalilāvadātaiḥ /  
 yaśaḥpravāhairiva lipyamānā diśaḥ samastāḥ viśadībabhūvuḥ // 3.17 //
 
-æjātaḥ pṛthivyāmadhipo munīnāmÆ iti bruvāṇā iva viṣṭapānām /  
+“jātaḥ pṛthivyāmadhipo munīnām” iti bruvāṇā iva viṣṭapānām /  
 maṅgalyaśaṅkhānakamardalādyavādyaprabhedāḥ svayameva reṇuḥ // 3.18 //
 
 mahānubhāvasya mahābhiṣekasambhāvanāṃ kartumiva pravṛttāḥ /  
@@ -961,7 +961,7 @@ pracaṇḍadhārāhataratnasūdaraprakīrṇaratnopalakhaṇḍakāntayaḥ // 
 śaranniśākāśatalodaraprabhāsahodare nūtanaśādvalasthale /  
 patanti vajrāyudhagopakīṭakāḥ samagrandhyāruṇatārakopamāḥ // 5.21 //
 
-æviyatpṛthivyoḥ kiyadantaraṃ bhavetÆ iti pramātuṃ prathamena vedhasā /  
+“viyatpṛthivyoḥ kiyadantaraṃ bhavet” iti pramātuṃ prathamena vedhasā /  
 prasāryamāṇā iva mānarajjavaḥ patanti dhārāḥ paritaḥ payomucām // 5.22 //
 
 iyaṃ cakorākṣi! payodamālikā prakāmavācāṭabakoṭamaṇḍalī /  

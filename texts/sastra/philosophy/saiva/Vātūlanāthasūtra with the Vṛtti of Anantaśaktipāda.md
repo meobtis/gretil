@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_vAtUlanAtha-vAtUlanAthasUtra-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAtUlanAtha-vAtUlanAthasUtra-comm.xml
 author: Vātūlanātha
-source_edition: Madhusudana Kaul Sastri, Srinagar 1923 (Kashmir Series of Texts and Studies ; 39)
+source_edition: Madhusudana Kaul Sastri, Srinagar 1923 (Kashmir Series of Texts and Studies; 39)
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'

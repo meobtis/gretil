@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nagnajit-citralakSaNam
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nagnajit-citralakSaNam.xml
 author: Nagnajit
-source_edition: 'Asoke Chatterjee Sastri: The Citralakṣaṇa : An Old Text of Indian Art, Sanskrit, Tibetan and English Version. Calcutta 1987 (Bibliotheca Indica Series, 315)'
+source_edition: 'Asoke Chatterjee Sastri: The Citralakṣaṇa: An Old Text of Indian Art, Sanskrit, Tibetan and English Version. Calcutta 1987 (Bibliotheca Indica Series, 315)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

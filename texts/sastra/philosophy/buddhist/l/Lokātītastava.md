@@ -106,8 +106,4 @@ nimittabandhanāpetaṃ bhūyāt tenākhilaṃ yagat || 28 ||
 
 || iti lokātītastavaḥ samāptaḥ ||
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 Copyright (C) 2003 by Chr. Lindtner - Denmark
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_yogazataka
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yogazataka.xml
-source_edition: 'Heinz Helmuth Michael Schmidt: Das Yogaśata : Ein Zeugnis altindischer Medizin, Sanskrit und Tibetisch, Bonn 1978 (Diss.).'
+source_edition: 'Heinz Helmuth Michael Schmidt: Das Yogaśata: Ein Zeugnis altindischer Medizin, Sanskrit und Tibetisch, Bonn 1978 (Diss.).'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

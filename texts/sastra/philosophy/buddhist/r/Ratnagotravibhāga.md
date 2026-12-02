@@ -106,7 +106,9 @@ tatraiṣāmeva yathākramaṃ ṣaṇṇāṃ tathāgataguṇānāmādyaistribh
 
 ato buddharatnāddharmaratnaprabhāvaneti tadanantaraṃ tadadhikṛtya ślokaḥ /
 
-yo nāsanna ca sanna cāpi sadasannānyaḥ sato nāsato 'sakyastarkayituṃ niruktyapagataḥ pratyātmavedyaḥ śivaḥ / tasmai dharmadivākarāya vimalajñānāvabhāsatviṣe sarvāramvaṇa rāgadoṣatimiravyāghātakartre namaḥ // 9 //
+yo nāsanna ca sanna cāpi sadasannānyaḥ sato nāsato 'sakyastarkayituṃ niruktyapagataḥ pratyātmavedyaḥ śivaḥ / tasmai dharmadivākarāya vimalajñānāvabhāsatviṣe
+
+sarvāramvaṇa rāgadoṣatimiravyāghātakartre namaḥ // 9 //
 
 anena kiṃ darśitam /
 
@@ -324,7 +326,8 @@ tatra sarvopakleśasaṃniśrayabhūtāyā avidyāvāsabhūmeraprahīṇātvāda
 
 eṣa ca grantho vistareṇa yathāsūtramanugantavyaḥ / syādyathāpi nāma bhagavannupādānapratyayāḥ sāsravakarmahetukāstrayo bhavāḥ saṃbhavanti / evameva bhagavannavidyāvāsabhūmipratyayā anāsravakarmahetukā arhatāṃ pratyekabuddhānāṃ vaśitāprāptānāṃ ca bodhisattvānāṃ manomayāstrayaḥ kāyāḥ saṃbhavanti / āsu bhagavan tisṛṣu bhūmipveṣāṃ trayāṇāṃ manomayānāṃ kāyānāṃ saṃbhavāyānāsravasya ca karmaṇo 'bhinirvṛttaye pratyayobhavatyavidyāvāsabhūmiriti vistaraḥ / yata eteṣu triṣu manomayeṣvarhatpratyekabuddhabodhisattvakāyeṣu subhātmasukhanityatvaguṇapāramitā na saṃvidyante tasmāt tathāgatadharmakāya eva nityapāramitā sukhapāramitātmapāramitā śubhapāramitetyukatam /
 
-sa hi prakṛtiśuddhatvādvāsanāpagamācchuciḥ paramātmātmanairātmyaprapañcakṣayaśāntitaḥ // 37 //
+sa hi prakṛtiśuddhatvādvāsanāpagamācchuciḥ  
+paramātmātmanairātmyaprapañcakṣayaśāntitaḥ // 37 //
 
 sukho manomayaskandhataddhetuvinivṛttitaḥ /  
 nityaḥ saṃsāranirvāṇasamatāprativedhataḥ // 38 //
@@ -453,7 +456,8 @@ cittasya yāsau prakṛtiḥ prabhāsvarā na jātu sā dyauriva yāti vikriyām
 
 kathamanenākāśadṛṣṭāntena tathāgatadhātoraśuddhāvasthāyāmavikāradharmatā paridīpitā / taducyate /
 
-nābhinirvartayatyenaṃ karmakleśāmbusaṃcayaḥ na nirdahatyudīrṇo 'pi mṛtyuvyādhijarānalaḥ // 64 //
+nābhinirvartayatyenaṃ karmakleśāmbusaṃcayaḥ  
+na nirdahatyudīrṇo 'pi mṛtyuvyādhijarānalaḥ // 64 //
 
 yadvadayoniśomanaskāravātamaṇḍalasaṃbhūta karmakleśodakarāśiṃ pratītya skandhadhātvāyatanalokanirvṛttyā cittaprakṛtivyomadhātorvivarto na bhavati / tadvadayoniśomanaskārakarmakleśavāyvapskandhapratiṣṭhitasya skandhadhātvāyatanalokasyāstaṃgamāya mṛtyuvyādhijarāgniskandhasamudayādapi tadasaṃvarto veditavyaḥ / ityevamaśuddhāvasthāyāṃ bhājanalokavadaśeṣakleśakarmajanmasaṃkleśasamudayāstagamaṃ'pyākāśavadasaṃskṛtasya tathāgatadhātoranutpādānirodhādatyantamavikāradharmatā paridīpitā / eṣa ca prakṛtiviśuddhimukhaṃ dharmālokamukhamārabhyākāśadṛṣṭānto vistareṇa yathāsūtramanugantavyaḥ / kavirmārṣā kleśāḥ /
 
@@ -643,7 +647,9 @@ vilokya tadvat sugataḥ svadharmatāmavīcisaṃstheṣvapi buddhacakṣuṣā 
 
 yadvat syādvijugupsitaṃ jalaruhaṃ saṃmiñji taṃ divyadṛk tadgarbhasthitamabhyudīkṣya sugataṃ patrāṇi saṃchedayet /
 
-rāgadveṣamalādikośanivṛtaṃ saṃbuddhagarbhaṃ jagat kāruṇyādavalokya tannivaraṇaṃ nirhanti tadvanmuniḥ // 101 //
+rāgadveṣamalādikośanivṛtaṃ saṃbuddhagarbhaṃ jagat
+
+kāruṇyādavalokya tannivaraṇaṃ nirhanti tadvanmuniḥ // 101 //
 
 kṣudraprāṇākasadṛśāḥ kleśāḥ / kṣaudravattathāgatadhāturiti /
 
@@ -668,7 +674,8 @@ saṃbuddhakāryaṃ tribhave na yāvadvimucyate kleśamalopasargāt // 106 //
 
 yadvat kaṅgukaśālikodravayavavrīhiṣvamuktaṃ tuṣāt sāraṃ khāḍyasusaṃskṛtaṃ na bhavati svādūpabhojyaṃ nṛṇām //
 
-tadvat kleśatuṣādaniḥsṛtavapuḥ sattveṣu dharmeśvaro dharmaprītirasaprado na bhavati kleśakṣudhārte jane // 107 //
+tadvat kleśatuṣādaniḥsṛtavapuḥ sattveṣu dharmeśvaro  
+dharmaprītirasaprado na bhavati kleśakṣudhārte jane // 107 //
 
 aśucisaṃkāradhānasadṛśāḥ kleśāḥ / suvarṇavattathāgatadhāturiti /
 
@@ -720,7 +727,9 @@ dṛṣṭvavojjhitaṃ vartmani devatāsya muktyai vadedadhvagametamartham // 1
 nānāvidhakleśamalopagūḍhamasaṅgacakṣuḥ sugatātmabhāvam /  
 vilokya tiryakṣvapi advimuktiṃ pratyabhyupāyaṃ vidadhāti tadvat // 119 //
 
-yadvadratnamayaṃ tathāgatavapurdurgandhavastrāvṛtaṃ vartmanyujjñitamekṣya divyanayano muktyai nṛṇāṃ darśayet / tadvat kleśavipūtivastranivṛtaṃ saṃsāravartmojjhitaṃ tiryakṣu vyavalokya dhātumavadaddharmaṃ vimuktyai jinaḥ // 120 //
+yadvadratnamayaṃ tathāgatavapurdurgandhavastrāvṛtaṃ vartmanyujjñitamekṣya divyanayano muktyai nṛṇāṃ darśayet / tadvat kleśavipūtivastranivṛtaṃ saṃsāravartmojjhitaṃ
+
+tiryakṣu vyavalokya dhātumavadaddharmaṃ vimuktyai jinaḥ // 120 //
 
 āpannasattvanārisadṛśāḥ kleśāḥ / kalalamahābhūtagatacakravartivattathāgatadhāturiti /
 
@@ -916,7 +925,8 @@ pañcadoṣaprahāṇāya dhātvastitvaṃ prakāśitam // 160 //
 tathā hyaśravaṇādasya bodhau cittaṃ na jāyate /  
 keṣāṃcinnīcacittānāmātmāvajñānadoṣataḥ // 161 //
 
-bodhicittodaye 'pyasya śreyānasmīti manyataḥ bodhyanutpannacitteṣu hīnasaṃjñā pravartate // 162 //
+bodhicittodaye 'pyasya śreyānasmīti manyataḥ  
+bodhyanutpannacitteṣu hīnasaṃjñā pravartate // 162 //
 
 tasyaivaṃmatinaḥ samyagjñānaṃ notpadyate tataḥ /  
 abhūtaṃ parigṛhṇāti bhūtamarthaṃ na vindate // 163 //
@@ -1261,7 +1271,9 @@ saṃjñā na svarasādhyupekṣaṇamṛṣerhānirna ca cchandataḥ /
 vīryācca smṛtito viśuddhavimalaprajñāvimukteḥ sadā  
 mukti jñānanirdaśanācca nikhilajñeyārthasaṃdarśanāt // 14 //
 
-sarvajñānupurojavānuparivartyartheṣu karmatrayaṃ triṣvadhvasvaparāhata suvipulajñānapravṛttirdhruvam / ityeṣā jinatā mahākaruṇayā yuktāvabuddhā jinair yadbodhājjagati pravṛttamabhayadaṃ saddharmacakraṃ mahat // 15 //
+sarvajñānupurojavānuparivartyartheṣu karmatrayaṃ triṣvadhvasvaparāhata suvipulajñānapravṛttirdhruvam / ityeṣā jinatā mahākaruṇayā yuktāvabuddhā jinair
+
+yadbodhājjagati pravṛttamabhayadaṃ saddharmacakraṃ mahat // 15 //
 
 ākāśavaditi /
 
@@ -1301,7 +1313,9 @@ dvātriṃśadetānyamitadyutīni narendracinhāni vadanti śāstuḥ // 25 //
 
 dakacandravaditi /
 
-vyabhre yathā nabhasi candramaso vibhūtiṃ paśyanti nīlaśaradambumahāhrade ca / saṃbuddhamaṇḍalataleṣu vibhorvibhūtiṃ tadvijjinātmajagaṇā vyavalokayanti // 26 //
+vyabhre yathā nabhasi candramaso vibhūtiṃ paśyanti nīlaśaradambumahāhrade ca / saṃbuddhamaṇḍalataleṣu vibhorvibhūtiṃ
+
+tadvijjinātmajagaṇā vyavalokayanti // 26 //
 
 itīmāni daśa tathāgatabalāni catvāri vaiśāradyānyaṣṭādaśāveṇikā buddhadharmā dvātriṃśacca mahāpuruṣalakṣaṇānyakenābhisaṃkṣipya catuḥṣaṣṭirbhavanti /
 
@@ -1529,7 +1543,9 @@ nirapekṣapravṛttau /
 yānāgre 'bhiprasannānāṃ madhyānāṃ pratighātinām /  
 manuṣyacātakapretasadṛśāṃ rāśayastrayaḥ // 47 //
 
-grīṣmānte 'mbudhareṣvasatsu manujā vyomnyapracārāḥ khagā varṣāsvapyativarṣaṇaprapatanātpretāḥ kṣiptau duḥkhitāḥ / aprādurbhavanodaye 'pi karuṇāmeghābhradharmāmbhaso dharmākāṅkṣiṇi dharmatāpratihate loke ca saivopamā // 48 //
+grīṣmānte 'mbudhareṣvasatsu manujā vyomnyapracārāḥ khagā varṣāsvapyativarṣaṇaprapatanātpretāḥ kṣiptau duḥkhitāḥ / aprādurbhavanodaye 'pi karuṇāmeghābhradharmāmbhaso
+
+dharmākāṅkṣiṇi dharmatāpratihate loke ca saivopamā // 48 //
 
 sthūlairbindunipātanairaśanibhirvajrāgnisaṃpātanaiḥ  
 sūkṣmaprāṇakaśailadeśagamikānnāpekṣate toyadaḥ /  

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nIlakaNThadIkSita-kaliviDambana
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nIlakaNThadIkSita-kaliviDambana.xml
 author: Nīlakaṇṭhadīkṣita
-source_edition: PIFI 36 , Pondichery 1967; 5 Nīl 1 (Trivandrum ed.); 5 misc 34 NSP ed.; Vani Vilas Press, Srirangaṃ; ed. Sankararama Sastri, Balamanorama Series 35, Madras 1942; ed. Kalyanasundara Sastri, Sastra Sanjeevinee Press Madras 1920; ed. Vaidika Vardhini Press Kumbakonam; L = lithograph Bod. 5.D.8, ed. by Keralavarma, Trivandrum 1886
+source_edition: PIFI 36, Pondichery 1967; 5 Nīl 1 (Trivandrum ed.); 5 misc 34 NSP ed.; Vani Vilas Press, Srirangaṃ; ed. Sankararama Sastri, Balamanorama Series 35, Madras 1942; ed. Kalyanasundara Sastri, Sastra Sanjeevinee Press Madras 1920; ed. Vaidika Vardhini Press Kumbakonam; L = lithograph Bod. 5.D.8, ed. by Keralavarma, Trivandrum 1886
 contributors:
 - 'data entry: Somadeva Vasudeva'
 - 'contribution to GRETIL: Somadeva Vasudeva'

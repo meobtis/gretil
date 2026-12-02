@@ -1639,7 +1639,8 @@ na svārthena vinā prītiryasmādbālasya jāyate // 8.24 //
 svārthadvāreṇa yā prītirātmārthaṃ prītireva sā /  
 dravyanāśe yathodvegaḥ sukhahānikṛto hi saḥ // 8.25 //
 
-nāvadhyāyanti taravo na cārādhyāḥ prayatnataḥ kadā taiḥ sukhasaṃvāsaiḥ saha vāso bhavenmama // 8.26 //
+nāvadhyāyanti taravo na cārādhyāḥ prayatnataḥ  
+kadā taiḥ sukhasaṃvāsaiḥ saha vāso bhavenmama // 8.26 //
 
 śūnyadevakule sthitvā vṛkṣamūle guhāsu vā /  
 kadānapekṣo yāsyāmi pṛṣṭhato 'navalokayan // 8.27 //

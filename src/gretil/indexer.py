@@ -37,8 +37,10 @@ class GRETILIndexer:
     """Indexes the Sanskrit texts of GRETIL (https://gretil.sub.uni-goettingen.de/gretil.html).
 
     The index page is an outline: language > section > subsection, each with a list of texts. The manifest records,
-    for every text that GRETIL offers as TEI XML or as a legacy .htm file, its section path and where it lives in the
-    repository, so that texts/ follows the same structure.
+    for every TEI XML and legacy .htm file that an entry links to, its section path and where it lives in the
+    repository, so that texts/ follows the same structure. An entry's first TEI file (or, without one, its first .htm
+    file) stands for the entry; each of its other files is an entry of its own, marked "further_file": further parts,
+    recensions and versions.
     """
 
     def __init__(self, client: GRETILClient):
@@ -62,9 +64,31 @@ class GRETILIndexer:
             node = node.parent
         return list(reversed(chain))
 
+    @staticmethod
+    def link_label(link: Tag) -> str:
+        """What the index page says about one link of an entry: the link's own words, or the words before it."""
+
+        def words(node) -> str:
+            text = node.get_text(" ", strip=True) if isinstance(node, Tag) else str(node).strip()
+            return " ".join(text.split()).strip(" :,()")
+
+        generic = re.compile(r"(?i)^(TEI-conformant XML|(Analytic|Plain) Transformation.*|Download from|)$")
+        if not generic.match(words(link)):
+            return words(link)
+        node = link
+        while node is not None and node.name != "li":
+            for sibling in node.previous_siblings:
+                if isinstance(sibling, Tag) and sibling.name in ("a", "br", "img"):
+                    continue
+                if not generic.match(words(sibling)):
+                    return words(sibling)
+            node = node.parent
+        return ""
+
     def extract_entries(self, soup: BeautifulSoup) -> List[Dict[str, Any]]:
         entries: "OrderedDict[str, Dict[str, Any]]" = OrderedDict()
         positions: Dict[str, int] = {}
+        further: List[Tuple[str, str, Tag, Dict[str, Any]]] = []  # first file's id, url, link, shared fields
 
         for text_div in soup.find_all("div", class_=re.compile(r"outline-text-\d")):
             chain = self.section_chain(text_div)
@@ -78,38 +102,71 @@ class GRETILIndexer:
 
             for lst in text_div.find_all(["ol", "ul"], recursive=False):
                 for li in lst.find_all("li", recursive=False):
-                    links = [a.get("href") for a in li.find_all("a") if a.get("href")]
-                    xml_links = [l for l in links if TEI_RE.search(l)]
-                    htm_links = [l for l in links if l.endswith(".htm") and "1_sanskr" in l and "transformations" not in l]
+                    anchors: "OrderedDict[str, Tag]" = OrderedDict()
+                    for a in li.find_all("a"):
+                        href = a.get("href")
+                        # an icon and a text often link to the same file: keep the one with words
+                        if href and (href not in anchors or not anchors[href].get_text(strip=True)):
+                            anchors[href] = a
+                    xml_links = [l for l in anchors if TEI_RE.search(l)]
+                    htm_links = [l for l in anchors
+                                 if l.endswith(".htm") and "1_sanskr" in l and "transformations" not in l]
                     if xml_links:
-                        url, file_type = xml_links[0], "tei_xml"
+                        url = xml_links[0]
                     elif htm_links:
-                        url, file_type = htm_links[0], "legacy_htm"
+                        url = htm_links[0]
                     else:
                         continue  # a cross-reference, or a text that lives elsewhere (e.g. TITUS)
 
                     positions[section_id] = positions.get(section_id, 0) + 1
                     file_id = Path(url).stem
-                    full_url = url if url.startswith("http") else f"{BASE_URL}/{url.lstrip('/')}"
                     section_name = " / ".join(names)
                     if file_id in entries:  # listed in several sections: keep the first, note the others
                         entries[file_id].setdefault("also_in", []).append(section_name)
                         continue
-                    entries[file_id] = {
-                        "id": file_id,
+                    shared = {
                         "index": positions[section_id],
                         "catalog_title": li.get_text().splitlines()[0].strip(),
-                        "relative_url": url,
-                        "source_url": full_url,
-                        "file_type": file_type,
                         "section_id": section_id,
                         "category": category,
                         "section": section_name,
                         "folder": "/".join(slug(n) for n in names),
                         "buddhist": section_id in BUDDHIST_SECTIONS,
-                        "language": "sa",
                     }
-        return list(entries.values())
+                    entries[file_id] = self.entry(url, shared)
+                    further.extend((file_id, other, anchors[other], shared)
+                                   for other in xml_links + htm_links if other != url)
+
+        extra: Dict[str, List[Dict[str, Any]]] = {}
+        seen = set(entries)
+        titles = set()
+        for first, url, link, shared in further:
+            file_id = Path(url).stem
+            if file_id in seen:
+                continue
+            seen.add(file_id)
+            label = self.link_label(link) or file_id
+            record = self.entry(url, shared)
+            title = f"{shared['catalog_title']} [{label}]"
+            if title in titles:
+                title = f"{shared['catalog_title']} [{label}: {file_id}]"
+            titles.add(title)
+            record.update(catalog_title=title, further_file=True)
+            extra.setdefault(first, []).append(record)
+        return [x for file_id, e in entries.items() for x in [e, *extra.get(file_id, [])]]
+
+    @staticmethod
+    def entry(url: str, shared: Dict[str, Any]) -> Dict[str, Any]:
+        return {
+            "id": Path(url).stem,
+            "index": shared["index"],
+            "catalog_title": shared["catalog_title"],
+            "relative_url": url,
+            "source_url": url if url.startswith("http") else f"{BASE_URL}/{url.lstrip('/')}",
+            "file_type": "tei_xml" if TEI_RE.search(url) else "legacy_htm",
+            **{k: shared[k] for k in ("section_id", "category", "section", "folder", "buddhist")},
+            "language": "sa",
+        }
 
     async def build_manifest(
         self,

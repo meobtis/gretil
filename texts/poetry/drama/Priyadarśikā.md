@@ -8,10 +8,10 @@ language: sa
 gretil_id: sa_harSadeva-priyadarzikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_harSadeva-priyadarzikA.xml
 author: Harṣadeva
-source_edition: 'M.R. Kale''s edition: Priyadarśikā of Śrī Harṣadeva, edited with an exhaustive introduction, a short Sanskrit commentary, various readings, a literal English translation, copious notes and useful appendices, Bombay : Gopal Narayana & Co 1928 (repr. Delhi et al. : Motilal Banarsidass 1977).'
+source_edition: 'M.R. Kale''s edition: Priyadarśikā of Śrī Harṣadeva, edited with an exhaustive introduction, a short Sanskrit commentary, various readings, a literal English translation, copious notes and useful appendices, Bombay: Gopal Narayana & Co 1928 (repr. Delhi et al.: Motilal Banarsidass 1977).'
 contributors:
-- 'data entry: a Paris-3 Sorbonne-Nouvelle University group of Master students in Indology: Pilar Altinier'
-- 'contribution to GRETIL: a Paris-3 Sorbonne-Nouvelle University group of Master students in Indology: Pilar Altinier'
+- 'data entry: a Paris-3 Sorbonne-Nouvelle University group of Master students in Indology: Pilar Altinier, Dominique Fradkine, Clémentine Peroumal-Delavigne, Carmen Sylvia Spiers'
+- 'contribution to GRETIL: a Paris-3 Sorbonne-Nouvelle University group of Master students in Indology: Pilar Altinier, Dominique Fradkine, Clémentine Peroumal-Delavigne, Carmen Sylvia Spiers'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -29,7 +29,9 @@ paśyantī varam utsukānata-mukhī bhūyo hriyā brahmaṇaḥ /
 serṣyā pāda-nakhendu-darpaṇa-gate Gaṅgāṃ dadhāne hare  
 sparśād-utpulakā kara-graha-vidhau Gaurī śivāyāstu vaḥ // 1.1 //
 
-api ca | Kailāsādrāv udaste paricalati gaṇeṣūllasat-kautukeṣu kroḍaṃ mātuḥ Kumāre viśati viṣa-muci prekṣamāṇe sa-roṣam / pādāvaṣṭambha-sīdad-vapuṣi Daśamukhe yāti pātāla-mūlaṃ kruddho 'py āśliṣṭa-mūrtir bhaya-ghanam Umayā pātu tuṣṭaḥ Śivo naḥ // 1.2 //
+api ca | Kailāsādrāv udaste paricalati gaṇeṣūllasat-kautukeṣu kroḍaṃ mātuḥ Kumāre viśati viṣa-muci prekṣamāṇe sa-roṣam / pādāvaṣṭambha-sīdad-vapuṣi Daśamukhe yāti pātāla-mūlaṃ
+
+kruddho 'py āśliṣṭa-mūrtir bhaya-ghanam Umayā pātu tuṣṭaḥ Śivo naḥ // 1.2 //
 
 (nāndy-ante sūtradhāraḥ parikramya) | adyāhaṃ vasantotsave sa-bahu-mānam āhūya nānā-dig-deśād āgatena rājñaḥ śrī-Harṣadevasya pāda-padmopajīvinā rāja-samūhenoktaḥ yathāsmat-svāminā śrīHarṣadevenāpūrva-vastu-racanālaṃkṛtā Priyadarśikā nāma  nāṭikā kṛtety asmābhiḥ śrotra-paraṃparayā śrutam | na tu prayogato dṛṣṭā | tat tasyaiva rājñaḥ sarva-jana-hṛdayāhlādino bahu-mānād asmāsu cānugraha-buddhyā yathāvat prayogena tvayā nāṭayitavyeti | tad yāvan nepathya-racanāṃ kṛtvā yathābhilaṣitaṃ saṃpādayāmi | parito 'valokya | āvarjitāni sāmājika-manāṃsīti me niścayaḥ | kutaḥ |
 
@@ -121,7 +123,9 @@ rājā - sādhu Vindhyaketo | sādhu sādhu |
 
 Vijayasenaḥ - kiṃ vā varṇyate deva | saṃkṣepato vijñāpayāmi |
 
-pādātaṃ pātter eva prathamataram uraḥ-peṣa-mātreṇa piṣṭvā dūrān nītvā śaraughair hariṇa-kulam iva trastam aśvīyam āśāḥ / sarvatrotsṛṣṭa-sarva-praharaṇa-nivahas tūrṇam utkhāya khaḍgaṃ paścāt kartuṃ pravṛttaḥ kari-kara-kadalī-kānana-ccheda-līlām // 1.9 //
+pādātaṃ pātter eva prathamataram uraḥ-peṣa-mātreṇa piṣṭvā dūrān nītvā śaraughair hariṇa-kulam iva trastam aśvīyam āśāḥ / sarvatrotsṛṣṭa-sarva-praharaṇa-nivahas tūrṇam utkhāya khaḍgaṃ
+
+paścāt kartuṃ pravṛttaḥ kari-kara-kadalī-kānana-ccheda-līlām // 1.9 //
 
 evaṃ bala-tritayam ākulam eka eva  
 kurvan kṛpāṇa-kiraṇa-cchuritāṃsa-kūṭaḥ /  
@@ -149,7 +153,9 @@ utkṣiptāpara-śātakumbha-kalaśevālaṃkṛtā snāna-bhūḥ // 1.11 //
 
 rājā - (ūrdhvam avalokya) | aye kathaṃ nabho-madhyam adhyāste bhagavān sahasra-dīdhitiḥ | saṃprati hi |
 
-ābhāty arkāṃśu-tāpa-kvathad iva śapharodvartanair dīrghikāmbhaś chatrābhaṃ nṛtta-līlā-śithilam api śikhī barha-bhāraṃ tanoti / chāyā-cakraṃ tarūṇāṃ hariṇa-śiśur upaityālavālāmbu-lubdhaḥ sadyas tyaktvā kapolaṃ viśati madhu-karaḥ karṇa-pālīṃ gajasya // 1.12 //
+ābhāty arkāṃśu-tāpa-kvathad iva śapharodvartanair dīrghikāmbhaś chatrābhaṃ nṛtta-līlā-śithilam api śikhī barha-bhāraṃ tanoti / chāyā-cakraṃ tarūṇāṃ hariṇa-śiśur upaityālavālāmbu-lubdhaḥ
+
+sadyas tyaktvā kapolaṃ viśati madhu-karaḥ karṇa-pālīṃ gajasya // 1.12 //
 
 Rumaṇvan | uttiṣṭhottiṣṭha | praviśyābhyantaram eva kṛta-yathocita-kriyāḥ sat-kṛtya Vijayasenaṃ Kaliṅgocchittaye preṣayāmaḥ |
 
@@ -325,7 +331,9 @@ vidūṣakaḥ - jāṇidaṃ evva ko ettha mukkho tti | tā kiṃ edeṇa | att
 
 rājā - (vilokya) aye pariṇata-prāyo divasaḥ | ahaha | saṃprati hi
 
-hṛtvā padma-vana dyutiṃ priyatameveyaṃ dina-śrīr gatā rāgo 'smin mama cetasīva savitur bimbe 'dhikaṃ lakṣyate / cakrāhvo 'ham iva stithaḥ saha-carīṃ dhyāyan nalinyāṣ taṭe saṃjātā sahasā mameva bhuvanasyāpy andhakārā diśaḥ // 2.10 //
+hṛtvā padma-vana dyutiṃ priyatameveyaṃ dina-śrīr gatā rāgo 'smin mama cetasīva savitur bimbe 'dhikaṃ lakṣyate / cakrāhvo 'ham iva stithaḥ saha-carīṃ dhyāyan nalinyāṣ taṭe
+
+saṃjātā sahasā mameva bhuvanasyāpy andhakārā diśaḥ // 2.10 //
 
 (iti niṣkrāntāḥ sarve |) (iti dvitīyo 'ṅkaḥ) ||
 
@@ -425,7 +433,9 @@ Vāsavadattā - Āraṇṇie edehiṃ evva mad-anga-piṇaddhehiṃ ābharaṇeh
 
 Indīvarikā - edaṃ āsaṇaṃ | uvavisadu bhaṭṭiṇī | [*idam āsanam | upaviśatu bhaṭṭiṇī |*]
 
-Vāsavadattā -(āsanaṃ nirdiśya |) uvavisadu bhaavadī | [*upaviśatu bhagavatī* |] (ubhe upaviśataḥ |) (tataḥ praviśati gṛhīta-nepathyaḥ kañcukī |) kañcukī - antaḥpurāṇāṃ vihita-vyavasthaḥ pade pade 'haṃ skhalitāni rakṣan / jarāturaḥ samprati daṇḍa-nītyā sarvaṃ nṛpasyānukaromi vṛttam // 3.3 //
+Vāsavadattā -(āsanaṃ nirdiśya |) uvavisadu bhaavadī | [*upaviśatu bhagavatī* |] (ubhe upaviśataḥ |) (tataḥ praviśati gṛhīta-nepathyaḥ kañcukī |) kañcukī - antaḥpurāṇāṃ vihita-vyavasthaḥ pade pade 'haṃ skhalitāni rakṣan / jarāturaḥ samprati daṇḍa-nītyā
+
+sarvaṃ nṛpasyānukaromi vṛttam // 3.3 //
 
 bhoḥ ājñāpito 'smi vimānitāśeṣa-śatru-sainyena yathārtha-nāmnā Mahāsenena samādiśyatām antaḥpureṣu yathā - śvo vayam Udayanotsavam anubhavāmaḥ | ato yuṣmābhir utsavānurūpa-veṣojjvalena parijanena saha Manmathodyānaṃ gantavyam iti |
 

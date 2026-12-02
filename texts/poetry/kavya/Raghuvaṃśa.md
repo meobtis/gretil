@@ -547,13 +547,13 @@ athepsitaṃ bhartur upasthitodayaṃ sakhījanodvīkṣaṇakaumudīmukham
 nidānam ikṣvākukulasya saṃtateḥ sudakṣiṇā daurhṛdalakṣaṇaṃ dadhau //[^144][^145] 3.1 //
 
 śarīrasādād asamagrabhūṣaṇā mukhena sālakṣyata lodhrapāṇḍunā  
-tanuprakāśena viceyatārakā prabhātakalpā śaśineva śarvarī //[^146][^147]
+tanuprakāśena viceyatārakā prabhātakalpā śaśineva śarvarī //[^146][^147] 3.2 //
 
 tato viśāṃpatyur ananyasaṃtater manorathaṃ kiṃcid ivodayonmukham  
-ananyasauhārdarasasya dohadaṃ priyā prapede prakṛtipriyaṃvadā //
+ananyasauhārdarasasya dohadaṃ priyā prapede prakṛtipriyaṃvadā // 3.2a //
 
 mukhena sā ketakapattrapāṇḍunā kṛśāṅgayaṣṭiḥ parimeyabhūṣaṇā  
-sthitālpatārāṃ karuṇendumaṇḍalāṃ vibhātakalpāṃ rajanīṃ vyaḍambayat // 3.2 //
+sthitālpatārāṃ karuṇendumaṇḍalāṃ vibhātakalpāṃ rajanīṃ vyaḍambayat // 3.2b //
 
 tadānanaṃ mṛtsurabhi kṣitīśvaro rahasy upāghrāya na tṛptim āyayau  
 karīva siktaṃ pṛṣataiḥ payomucāṃ śucivyapāye vanarājipalvalam //[^148] 3.3 //
@@ -2359,13 +2359,13 @@ itthaṃ gate gataghṛṇaḥ kim ayaṃ vidhattāṃ vadhyas tavety abhitite v
 edhān hutāśanavataḥ sa munir yayāce putraṃ parāsum anugantumanāḥ sadāraḥ //[^744] 9.81 //
 
 prātānugaḥ sapadi śāsanam asya rājā saṃpādya pātakaviluptadhṛtir nivṛttaḥ  
-antarniviṣṭapadam ātmavināśahetuṃ śāpaṃ dadhaj jvalanam aurvam ivāmburāśiḥ //
+antarniviṣṭapadam ātmavināśahetuṃ śāpaṃ dadhaj jvalanam aurvam ivāmburāśiḥ // 9.82 //
 
 tadartham arthajñagate gatatrapaḥ kim eṣa te vadhyajano 'nusiṣṭhatu  
-sa vahnisaṃskāram ayācatātmanaḥ sadārasūnor vidadhe ca tan nṛpaḥ //
+sa vahnisaṃskāram ayācatātmanaḥ sadārasūnor vidadhe ca tan nṛpaḥ // 9.82a //
 
 sameyivān raghuvṛṣabhaḥ svasainikaiḥ svamandiraṃ śithiladhṛtir nivartitaḥ  
-manogataṃ guruṃ ṛṣiśāpam udvahan kṣayānalaṃ jaladhir ivāntakāspadam // 9.82 //
+manogataṃ guruṃ ṛṣiśāpam udvahan kṣayānalaṃ jaladhir ivāntakāspadam // 9.82b //
 
 ## Sarga 10
 
@@ -3163,13 +3163,13 @@ sa mārutisamānīta-mahauṣadhihatavyathaḥ
 laṅkāstrīṇāṃ punaś cakre vilāpācāryakaṃ śaraiḥ //[^975][^976] 12.78 //
 
 sa nādaṃ meghanādasya dhanuś cendrāyudhaprabham  
-meghasyeva śaratkālo na kiṃcit paryaśeṣayat //[^977]
+meghasyeva śaratkālo na kiṃcit paryaśeṣayat //[^977] 12.79 //
 
 kleśena mahatā nidrāṃ tyājitaṃ raṇadurjayam  
-rāvaṇaḥ preṣayām āsa yuddhāyānujam ātmanaḥ //
+rāvaṇaḥ preṣayām āsa yuddhāyānujam ātmanaḥ // 12.79a //
 
 jaghāna sa tadādeśāt kapīn ugrān anekaśaḥ  
-viveśa ca purīṃ laṅkāṃ samādāya harīśvaram // 12.79 //
+viveśa ca purīṃ laṅkāṃ samādāya harīśvaram // 12.79b //
 
 kumbhakarṇaḥ kapīndreṇa tulyāvasthaḥ svasuḥ kṛtaḥ  
 rurodha rāmaṃ śṛṅgīva ṭaṅkacchinnamanaḥśilaḥ // 12.80 //
@@ -3393,7 +3393,7 @@ eṣā prasannastimitapravāhā sarid vidūrāntarabhāvatanvī
 mandākinī bhāti nagopakaṇṭhe muktāvalī kaṇṭhagateva bhūmeḥ // 13.48 //
 
 ayaṃ sujāto 'nugiraṃ tamālaḥ pravālam ādāya sugandhi yasya  
-karṇārpiten' T ākaravaṃ kapolam apārthyakālāgurupattralekham Vt //[^1042][^1043][^1044] 13.49 //
+karṇārpiten' T ākaravaṃ kapolam apārthyakālāgurupattralekham V<sup>t</sup> //[^1042][^1043][^1044] 13.49 //
 
 anigrahatrāsavinītasattvam apuṣpaliṅgāt phalabandhivṛkṣam  
 vanaṃ tapaḥsādhanam etad atrer āviṣkṛtodagrataraprabhāvam //[^1045] 13.50 //
@@ -3417,19 +3417,19 @@ kvacit prabhā cāndramasī tamobhiś chāyāvilīnaiḥ śabalīkṛteva
 anyatra śubhrā śaradabhralekhā randhreṣv ivālakṣyanabhaḥpradeśā //[^1053] 13.56 //
 
 kvacic ca kṛṣṇoragabhūṣaṇeva bhasmāṅgarāgā tanur īśvarasya  
-paśyānavadyāṅgi vibhāti gaṅgā bhinnapravāhā yamunātaraṅgaiḥ //
+paśyānavadyāṅgi vibhāti gaṅgā bhinnapravāhā yamunātaraṅgaiḥ // 13.57 //
 
 tamisrayā śubhraniśeva bhinnā kundasrag indīvaramālayeva  
-kṛttir hareḥ kṛṣṇamṛgatvaceva bhūtiḥ smarārer iva kaṇṭhabhāsā //[^1054][^1055]
+kṛttir hareḥ kṛṣṇamṛgatvaceva bhūtiḥ smarārer iva kaṇṭhabhāsā //[^1054][^1055] 13.57a //
 
 dṛśyārdhayā śāradameghalekhā nirdhūtanistriṃśarucā viśeva  
-gavākṣakālāgurudhūmarājyā harmyasthalīlepasudhā naveva //[^1056]
+gavākṣakālāgurudhūmarājyā harmyasthalīlepasudhā naveva //[^1056] 13.57b //
 
 tuṣārasaṃghātaśilā himādrer jātyāñjanaprastaraśobhayeva  
-patatriṇāṃ manasagocarāṇāṃ T śreṇīva kādambavihaṃgapaṅktyā //
+patatriṇāṃ manasagocarāṇāṃ T śreṇīva kādambavihaṃgapaṅktyā // 13.57c //
 
 nitāntaśuddhasphuṭikāśayogād vaiḍūryakāntyā raśanāvalīva  
-gaṅgā raver ātmajayā sametā puṣpyaty udāraṃ parabhāgalekhā //[^1057] 13.57 //
+gaṅgā raver ātmajayā sametā puṣpyaty udāraṃ parabhāgalekhā //[^1057] 13.57d //
 
 samudrapatnyor jalasaṃnipāte pūtātmanām atra kilābhiṣekāt  
 tattvāvabodhena vināpi bhūyas tanutyajāṃ nāsti śarīrabandhaḥ // 13.58 //
@@ -4996,11 +4996,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1]: a: (prepsur C)
 
-[^2]: c: (mohād ct C St V)
+[^2]: c: (mohād ct C S<sup>t</sup> V)
 
 [^3]: d: (^ṇoditaḥ N P)(^tāritaḥ C)
 
-[^4]: c: (^bhṛtām Vp Ak)
+[^4]: c: (^bhṛtām V<sup>p</sup> Ak)
 
 [^5]: a: (śuddhamatiḥ C)
 
@@ -5012,19 +5012,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^9]: d: (prārambha^ S V)
 
-[^10]: c: (^ādhi C Vn)
+[^10]: c: (^ādhi C V<sup>n</sup>)
 
 [^11]: b: (ātmano C V)
 
-[^12]: a: (bhṛty^ Ct)
+[^12]: a: (bhṛty^ C<sup>t</sup>)
 
 [^13]: d: (ān C)
 
-[^14]: a: (ā^ C S Vn)
+[^14]: a: (ā^ C S V<sup>n</sup>)
 
-[^15]: c: (^eṣu vyāvṛtā V)(^eṣu vyāpṛtā Mv)(e c'; āvyāhatā C)
+[^15]: c: (^eṣu vyāvṛtā V)(^eṣu vyāpṛtā M<sup>v</sup>)(e c'; āvyāhatā C)
 
-[^16]: c: (ān C V Kd Kk12 Kn Sd12)
+[^16]: c: (ān C V Kd Kk<sup>12</sup> Kn Sd<sup>12</sup>)
 
 [^17]: a: (praṇayato daṇḍaṃ C)
 
@@ -5038,19 +5038,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^22]: d: (niveśitā C)
 
-[^23]: a: (^aiva Vn)
+[^23]: a: (^aiva V<sup>n</sup>)
 
-[^24]: c: (īpsitā Vn)
+[^24]: c: (īpsitā V<sup>n</sup>)
 
-[^25]: d: (kausalāḥ Vn)
+[^25]: d: (kausalāḥ V<sup>n</sup>)
 
-[^26]: b: (a^ S Vn)
+[^26]: b: (a^ S V<sup>n</sup>)
 
-[^27]: b: (āśritau Ns2)
+[^27]: b: (āśritau Ns<sup>2</sup>)
 
-[^28]: d: (^gatāv C Vn)
+[^28]: d: (^gatāv C V<sup>n</sup>)
 
-[^29]: c: (^ūtkarair C Vn)
+[^29]: c: (^ūtkarair C V<sup>n</sup>)
 
 [^30]: c: (^nihrādaiḥ S)
 
@@ -5058,11 +5058,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^32]: d: (^niśvās'^ C)
 
-[^33]: b: (skandhāsaktasamitkuṣaiḥ C Vn Am)
+[^33]: b: (skandhāsaktasamitkuṣaiḥ C V<sup>n</sup> Am)
 
-[^34]: c: (agnipratyudgamāt pūtaiḥ C Vn Am)
+[^34]: c: (agnipratyudgamāt pūtaiḥ C V<sup>n</sup> Am)
 
-[^35]: d: (pūryamāṇaṃ tapasvibhiḥ C Vn Am)
+[^35]: d: (pūryamāṇaṃ tapasvibhiḥ C V<sup>n</sup> Am)
 
 [^36]: b: (viviktīkṛta^ C)
 
@@ -5070,9 +5070,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^38]: d: (ṇ C S)
 
-[^39]: a: (^uddhut^ C)(^uddhṛt^ Vn)
+[^39]: a: (^uddhut^ C)(^uddhṛt^ V<sup>n</sup>)
 
-[^40]: b: (ā ct Vn)
+[^40]: b: (ā ct V<sup>n</sup>)
 
 [^41]: c: (h ct)
 
@@ -5092,13 +5092,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^49]: d: (^lakṣa^ ct)
 
-[^50]: c: (yai Ct Vn)
+[^50]: c: (yai C<sup>t</sup> V<sup>n</sup>)
 
 [^51]: c: (tatra C S V)
 
 [^52]: c: (e C V)
 
-[^53]: c: (sva^niḥśvāsa^ S)(sva^niḥśvāsa^ Ct)(sa^niḥśvāsaṃ V)
+[^53]: c: (sva^niḥśvāsa^ S)(sva^niḥśvāsa^ C<sup>t</sup>)(sa^niḥśvāsaṃ V)
 
 [^54]: d: (^bhuñjate C V)
 
@@ -5130,9 +5130,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^68]: d: (sā vāṃ kāmaṃ vidhāsyati C)
 
-[^69]: c: (prasnaven^ ct Ns1)
+[^69]: c: (prasnaven^ ct Ns<sup>1</sup>)
 
-[^70]: c: (^saṃśuddhim Vn)
+[^70]: c: (^saṃśuddhim V<sup>n</sup>)
 
 [^71]: d: (^pateḥ C)(^bhṛtaḥ V)
 
@@ -5148,11 +5148,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^77]: b: (samyagārādhanena C)
 
-[^78]: b: (sthānam Ct V)
+[^78]: b: (sthānam C<sup>t</sup> V)
 
 [^79]: c: (^yātāṃ C)
 
-[^80]: c: (bhūyāḥ Vn)
+[^80]: c: (bhūyāḥ V<sup>n</sup>)
 
 [^81]: d: (orjita^ C N P)
 
@@ -5160,73 +5160,73 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^83]: c: (eḥ C)
 
-[^84]: b: (^vān sa Ct)
+[^84]: b: (^vān sa C<sup>t</sup>)
 
 [^85]: c: (ādadānāṃ ct Sk)
 
-[^86]: a: (saṃ^ Vn)
+[^86]: a: (saṃ^ V<sup>n</sup>)
 
-[^87]: a: (rājya^ Vn)
+[^87]: a: (rājya^ V<sup>n</sup>)
 
 [^88]: c: (^d guru^ C)
 
-[^89]: b: (iḥ C S Vn)
+[^89]: b: (iḥ C S V<sup>n</sup>)
 
 [^90]: b: (āt C V)
 
-[^91]: c: (matena satāṃ tena Ns2)
+[^91]: c: (matena satāṃ tena Ns<sup>2</sup>)
 
 [^92]: c: (anu^ C S)
 
-[^93]: a: (pālayataḥ C S Vn)
+[^93]: a: (pālayataḥ C S V<sup>n</sup>)
 
 [^94]: c: (^ni^ N P)
 
-[^95]: c: (^dattāṃ Vn)
+[^95]: c: (^dattāṃ V<sup>n</sup>)
 
-[^96]: d: (r S Vn)
+[^96]: d: (r S V<sup>n</sup>)
 
-[^97]: d: -(tam Mv)
+[^97]: d: -(tam M<sup>v</sup>)
 
-[^98]: c: (p C S Mv V)
+[^98]: c: (p C S M<sup>v</sup> V)
 
 [^99]: d: (bhūpālasiṃhaṃ C S V)
 
 [^100]: d: (^tulyam C S V Cm)
 
-[^101]: b: ('yaṃ Vn)
+[^101]: b: ('yaṃ V<sup>n</sup>)
 
-[^102]: d: (iḥ C Vn)
+[^102]: d: (iḥ C V<sup>n</sup>)
 
 [^103]: b: (au C)
 
-[^104]: c: (^rakṣyaṃ C Vn)
+[^104]: c: (^rakṣyaṃ C V<sup>n</sup>)
 
-[^105]: d: (kṣaṇoti Vn)
+[^105]: d: (kṣaṇoti V<sup>n</sup>)
 
 [^106]: b: (^bhaṅge J M Ns)
 
 [^107]: c: (^vikṣitena C N P S)
 
-[^108]: 2.42\*: (Vn pāṭhāntaram)
+[^108]: 2.42\*: (V<sup>n</sup> pāṭhāntaram)
 
-[^109]: a: (a[ḥ sa C][s tu Vn)
+[^109]: a: (a[ḥ sa C][s tu V<sup>n</sup>)
 
-[^110]: b: (^pratyupahāra^ Vn)
+[^110]: b: (^pratyupahāra^ V<sup>n</sup>)
 
 [^111]: b: (yatasva Sk)
 
 [^112]: d: (^mucyatāṃ C V Sk)
 
-[^113]: a: (^kandarāṇāṃ Vc)
+[^113]: a: (^kandarāṇāṃ V<sup>c</sup>)
 
 [^114]: a: (^daṇḍād C V)
 
-[^115]: c: (^bhinnamātram Vt)
+[^115]: c: (^bhinnamātram V<sup>t</sup>)
 
 [^116]: b: (ātma^ C)
 
-[^117]: c: (^adhyāsana^ Vn)
+[^117]: c: (^adhyāsana^ V<sup>n</sup>)
 
 [^118]: b: (^ād anya^ C S V)
 
@@ -5234,63 +5234,63 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^120]: b: (prayatnas C)
 
-[^121]: c: (yad aśakyam S Vn)
+[^121]: c: (yad aśakyam S V<sup>n</sup>)
 
 [^122]: b: (jātaḥ C)
 
-[^123]: c: (saṃnyasta^ Ns2 S Vn)
+[^123]: c: (saṃnyasta^ Ns<sup>2</sup> S V<sup>n</sup>)
 
-[^124]: c: (adho^ Vt)
+[^124]: c: (adho^ V<sup>t</sup>)
 
 [^125]: d: (aḥ C)
 
-[^126]: b: (vatsa C Vn)
+[^126]: b: (vatsa C V<sup>n</sup>)
 
-[^127]: a: (samānit'^ Ct Vn)
+[^127]: a: (samānit'^ C<sup>t</sup> V<sup>n</sup>)
 
-[^128]: c: (iḥ Vn)
+[^128]: c: (iḥ V<sup>n</sup>)
 
-[^129]: d: (^yuṅkṣv' Mv)
+[^129]: d: (^yuṅkṣv' M<sup>v</sup>)
 
-[^130]: b: (guror C S Vn)
+[^130]: b: (guror C S V<sup>n</sup>)
 
 [^131]: c: (au C J M)
 
-[^132]: d: (''; aiva Vn)
+[^132]: d: (''; aiva V<sup>n</sup>)
 
 [^133]: c: (mukhaprasād^ C)
 
 [^134]: b: (^nipītaśeṣam C \*V)
 
-[^135]: d: (śuddhaṃ C \*Vn)
+[^135]: d: (śuddhaṃ C \*V<sup>n</sup>)
 
-[^136]: d: (bhūya \*Vn)
+[^136]: d: (bhūya \*V<sup>n</sup>)
 
-[^137]: d: (ātritṛptaḥ C)(ādhitṛṣṇaḥ \*Vn)
+[^137]: d: (ātritṛptaḥ C)(ādhitṛṣṇaḥ \*V<sup>n</sup>)
 
 [^138]: d: (saṃpreṣayām V)
 
-[^139]: b: (tataś ca hotāram Ct)
+[^139]: b: (tataś ca hotāram C<sup>t</sup>)
 
-[^140]: d: (^ānubhāvaḥ Vt)
+[^140]: d: (^ānubhāvaḥ V<sup>t</sup>)
 
 [^141]: c: (^rayeṇa C)
 
-[^142]: d: (aiva Vn)
+[^142]: d: (aiva V<sup>n</sup>)
 
 [^143]: b: (^karṣit'^ C)
 
-[^144]: b: (^maham Mv)
+[^144]: b: (^maham M<sup>v</sup>)
 
-[^145]: d: (dohada^ C S Vn)
+[^145]: d: (dohada^ C S V<sup>n</sup>)
 
 [^146]: b: (ro^ S V)
 
-[^147]: d: (vi^ Vn)
+[^147]: d: (vi^ V<sup>n</sup>)
 
 [^148]: b: (^haḥ samā^ V)
 
-[^149]: a: (mahīṃ Ct Vn)
+[^149]: a: (mahīṃ C<sup>t</sup> V<sup>n</sup>)
 
 [^150]: b: (mat^ C)
 
@@ -5298,23 +5298,23 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^152]: c: (ās C S V)
 
-[^153]: a: (madhūkapāṇḍuraṃ VnSā)
+[^153]: a: (madhūkapāṇḍuraṃ V<sup>n</sup>Sā)
 
-[^154]: b: (^śyāma^ VnSā)
+[^154]: b: (^śyāma^ V<sup>n</sup>Sā)
 
 [^155]: c: (^āvalīḍhayoḥ C)
 
-[^156]: c: (samudgayor vāraṇadantakośayor Vn Sā)
+[^156]: c: (samudgayor vāraṇadantakośayor V<sup>n</sup> Sā)
 
-[^157]: d: (babhāra kāntiṃ gavalāpidhānayoḥ Vn Sā)
+[^157]: d: (babhāra kāntiṃ gavalāpidhānayoḥ V<sup>n</sup> Sā)
 
 [^158]: d: (śruteś C)
 
 [^159]: a: (adhi^ C \*V)
 
-[^160]: b: (^veśmani C \*V)(^karmaṇi Mv)
+[^160]: b: (^veśmani C \*V)(^karmaṇi M<sup>v</sup>)
 
-[^161]: b: (hutam Ct S)
+[^161]: b: (hutam C<sup>t</sup> S)
 
 [^162]: c: (dvayam C)
 
@@ -5326,29 +5326,29 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^166]: d: (c' C V)
 
-[^167]: b: (^mocayed C Vt)
+[^167]: b: (^mocayed C V<sup>t</sup>)
 
 [^168]: c: (e na V)
 
 [^169]: d: (paryahīyata V)(na vyahīyata C)
 
-[^170]: a: (yad āha Sd12)
+[^170]: a: (yad āha Sd<sup>12</sup>)
 
-[^171]: d: (śiśus tatāna saḥ Vn)
+[^171]: d: (śiśus tatāna saḥ V<sup>n</sup>)
 
-[^172]: a: (^cū[l ct][ḍ C Vn]aś)
+[^172]: a: (^cū[l ct][ḍ C V<sup>n</sup>]aś)
 
 [^173]: c: (atra te ct)
 
-[^174]: b: (^vit Vn)
+[^174]: b: (^vit V<sup>n</sup>)
 
-[^175]: d: (gambhīra^ Vn SK)
+[^175]: d: (gambhīra^ V<sup>n</sup> SK)
 
 [^176]: d: (^'pahaṃ C V)
 
-[^177]: b: (anudgatam Vt)
+[^177]: b: (anudgatam V<sup>t</sup>)
 
-[^178]: a: (ataḥ Vn)
+[^178]: a: (ataḥ V<sup>n</sup>)
 
 [^179]: c: (atāṃ V)
 
@@ -5356,7 +5356,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^181]: a: (inaṃ C)
 
-[^182]: d: (^saṃyutam Vt)
+[^182]: d: (^saṃyutam V<sup>t</sup>)
 
 [^183]: a: (inaṃ C)
 
@@ -5366,7 +5366,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^186]: a: (satāṃ C)(satā TV)
 
-[^187]: d: (ī Vn)
+[^187]: d: (ī V<sup>n</sup>)
 
 [^188]: c: (śucer CSTV)
 
@@ -5374,13 +5374,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^190]: a: (^ānusāriṇā N P)
 
-[^191]: c: (kṛthāḥ C Vn)('nugāḥ Vtp)
+[^191]: c: (kṛthāḥ C V<sup>n</sup>)('nugāḥ V<sup>tp</sup>)
 
-[^192]: d: (āḥ C Vtp)
+[^192]: d: (āḥ C V<sup>tp</sup>)
 
 [^193]: c: (garva C V)
 
-[^194]: d: (et Vt)
+[^194]: d: (et V<sup>t</sup>)
 
 [^195]: b: (kṣito T)
 
@@ -5388,13 +5388,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^197]: c: (^latākriyocite V)
 
-[^198]: d: (mārgaṇam Vt)
+[^198]: d: (mārgaṇam V<sup>t</sup>)
 
 [^199]: a: (^lāñchanam C)(^pakṣmaṇa V)(^lakṣaṇaṃ T)
 
-[^200]: b: (am Ct)
+[^200]: b: (am C<sup>t</sup>)
 
-[^201]: c: (a Vn)
+[^201]: c: (a V<sup>n</sup>)
 
 [^202]: d: (sāyakaiḥ C)
 
@@ -5406,19 +5406,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^206]: c: (^oddhataṃ V)
 
-[^207]: c: (ca Ns2T Vn)
+[^207]: c: (ca Ns<sup>2</sup>T V<sup>n</sup>)
 
 [^208]: d: (niḥ^ S Kn)
 
-[^209]: b: (sthiram Vn)
+[^209]: b: (sthiram V<sup>n</sup>)
 
 [^210]: a: (asahyam C)
 
 [^211]: b: (um C)
 
-[^212]: d: (varaṃ vṛṇīsveti tam C S Vt)
+[^212]: d: (varaṃ vṛṇīsveti tam C S V<sup>t</sup>)
 
-[^213]: a: (a^niḥsṛtaṃ Vt)
+[^213]: a: (a^niḥsṛtaṃ V<sup>t</sup>)
 
 [^214]: c: (dilīpa^ T)
 
@@ -5426,17 +5426,17 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^216]: d: (puraṃdaraṃ pratyavadat priyaṃvadaḥ C)
 
-[^217]: c: (asya Vt)
+[^217]: c: (asya V<sup>t</sup>)
 
-[^218]: c: (me C T Vn)(^)
+[^218]: c: (me C T V<sup>n</sup>)(^)
 
 [^219]: d: (dev'^ C S V)
 
-[^220]: c: (^calena St \*V T?)
+[^220]: c: (^calena S<sup>t</sup> \*V T?)
 
 [^221]: c: (e \*V)
 
-[^222]: d: (su^ Vn)
+[^222]: d: (su^ V<sup>n</sup>)
 
 [^223]: d: (ca mahīkṣitām Sd)
 
@@ -5444,33 +5444,33 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^225]: c: (nātiśīto na cātyuṣṇaḥ C)
 
-[^226]: a: (^vadbhir Vn)
+[^226]: a: (^vadbhir V<sup>n</sup>)
 
-[^227]: d: (aḥ Vn)
+[^227]: d: (aḥ V<sup>n</sup>)
 
-[^228]: a: (^aṃ Vn)
+[^228]: a: (^aṃ V<sup>n</sup>)
 
 [^229]: a: (^sthyam C)
 
-[^230]: b: (durutsahaḥ Vn)
+[^230]: b: (durutsahaḥ V<sup>n</sup>)
 
-[^231]: b: (durutsahaḥ Vn)
+[^231]: b: (durutsahaḥ V<sup>n</sup>)
 
-[^232]: d: (^odyamaviśramau S Mv)
+[^232]: d: (^odyamaviśramau S M<sup>v</sup>)
 
-[^233]: b: (vilasat^ T Vp)
+[^233]: b: (vilasat^ T V<sup>p</sup>)
 
 [^234]: a: (iṣu N P T)
 
-[^235]: a: (yā^ C Mv V)
+[^235]: a: (yā^ C M<sup>v</sup> V)
 
-[^236]: a: (tasya gopur dvirephāṇāṃ Vn)
+[^236]: a: (tasya gopur dvirephāṇāṃ V<sup>n</sup>)
 
-[^237]: b: (karṇotpalanipātinām Vn)
+[^237]: b: (karṇotpalanipātinām V<sup>n</sup>)
 
-[^238]: c: (^odbhūtaṃ C Mv)(^odgītaṃ Vt])
+[^238]: c: (^odbhūtaṃ C M<sup>v</sup>)(^odgītaṃ V<sup>t</sup>])
 
-[^239]: c: (svarasaṃvādibhiḥ kaṇṭhaiḥ Vn)
+[^239]: c: (svarasaṃvādibhiḥ kaṇṭhaiḥ V<sup>n</sup>)
 
 [^240]: c: (os tv C)
 
@@ -5486,49 +5486,49 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^246]: b: (purogās \*V)
 
-[^247]: c: (^ānīkaṃ C Mv V)
+[^247]: c: (^ānīkaṃ C M<sup>v</sup> V)
 
-[^248]: a: (marut^ Vn)
+[^248]: a: (marut^ V<sup>n</sup>)
 
-[^249]: b: (asmāt Vt)
+[^249]: b: (asmāt V<sup>t</sup>)
 
-[^250]: a: (uddhṛtya Vt)
+[^250]: a: (uddhṛtya V<sup>t</sup>)
 
 [^251]: b: (^odyatān ct)
 
 [^252]: a: (^pravaṇāḥ V)
 
-[^253]: a: (karabhāṃ Mv)
+[^253]: a: (karabhāṃ M<sup>v</sup>)
 
-[^254]: c: (utkalair darśita^ Vn)
+[^254]: c: (utkalair darśita^ V<sup>n</sup>)
 
 [^255]: d: (aṃ C)
 
 [^256]: c: (nārikel'^ ct)
 
-[^257]: d: (v[ā] C Vn)
+[^257]: d: (v[ā] C V<sup>n</sup>)
 
-[^258]: d: (yaśaḥ papuḥ C Vn)
+[^258]: d: (yaśaḥ papuḥ C V<sup>n</sup>)
 
-[^259]: c: (marīc'^ Vn)(mārīc'^ ct)
+[^259]: c: (marīc'^ V<sup>n</sup>)(mārīc'^ ct)
 
 [^260]: c: (^otsṛśṭa^ C)
 
 [^261]: a: (jj C)
 
-[^262]: c: (aṃ Vn)
+[^262]: c: (aṃ V<sup>n</sup>)
 
-[^263]: b: (ālīḍha^ C Tl)(ādhīna^ Vn)
+[^263]: b: (ālīḍha^ C Tl)(ādhīna^ V<sup>n</sup>)
 
-[^264]: d: (^durdurau N P)(^durdarau Vt)
+[^264]: d: (^durdurau N P)(^durdarau V<sup>t</sup>)
 
 [^265]: c: (^eṣūt^ T)
 
 [^266]: a: (marulā^ N P)
 
-[^267]: b: (^sañjitaiḥ Mv \*Vn)
+[^267]: b: (^sañjitaiḥ M<sup>v</sup> \*V<sup>n</sup>)
 
-[^268]: c: (marmar[aḥ C \*V][aiḥ Mv])
+[^268]: c: (marmar[aḥ C \*V][aiḥ M<sup>v</sup>])
 
 [^269]: a: (a S)
 
@@ -5538,35 +5538,35 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^272]: b: (^śriyam T)
 
-[^273]: b: (vaṅkṣṇa^ Vn)(vaṅkū^ Vp)
+[^273]: b: (vaṅkṣṇa^ V<sup>n</sup>)(vaṅkū^ V<sup>p</sup>)
 
 [^274]: b: (itaiḥ C)
 
-[^275]: c: (^pāṭan'^ T Vn)
+[^275]: c: (^pāṭan'^ T V<sup>n</sup>)
 
 [^276]: d: (akṣoḍaiḥ C V)(aṅkolaiḥ N P)
 
 [^277]: b: (a^ N P)
 
-[^278]: c: (viviśus taṃ viśāṃnātham C T Mn)
+[^278]: c: (viviśus taṃ viśāṃnātham C T M<sup>n</sup>)
 
-[^279]: d: (aḥ Vn)
+[^279]: d: (aḥ V<sup>n</sup>)
 
-[^280]: d: (udanvantam ivāpagāḥ C T Mn)
+[^280]: d: (udanvantam ivāpagāḥ C T M<sup>n</sup>)
 
 [^281]: d: (^dhatair C)
 
 [^282]: c: (^gatānāṃ T)
 
-[^283]: b: (ām Vt)
+[^283]: b: (ām V<sup>t</sup>)
 
-[^284]: b: ('^opacita^ Vt)
+[^284]: b: ('^opacita^ V<sup>t</sup>)
 
-[^285]: c: (au Vn)
+[^285]: c: (au V<sup>n</sup>)
 
-[^286]: c: (tasya Vt)
+[^286]: c: (tasya V<sup>t</sup>)
 
-[^287]: b: (^kṣita^ Vt)
+[^287]: b: (^kṣita^ V<sup>t</sup>)
 
 [^288]: a: (ghoraṃ C)
 
@@ -5574,9 +5574,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^290]: b: (a ct)
 
-[^291]: b: (guṇair Vn)
+[^291]: b: (guṇair V<sup>n</sup>)
 
-[^292]: d: (aḥ Vt)
+[^292]: d: (aḥ V<sup>t</sup>)
 
 [^293]: b: (karadān kṛtī T)
 
@@ -5586,15 +5586,15 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^296]: a: (asya C V)
 
-[^297]: d: (śriyam T Vn)
+[^297]: d: (śriyam T V<sup>n</sup>)
 
 [^298]: a: (o V)
 
-[^299]: b: (^varṣi^ Vn)
+[^299]: b: (^varṣi^ V<sup>n</sup>)
 
 [^300]: b: (anabhramaya^ T)
 
-[^301]: c: (^vega^ Ct)
+[^301]: c: (^vega^ C<sup>t</sup>)
 
 [^302]: b: (pāda^ C)
 
@@ -5604,7 +5604,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^305]: b: (kratuṃ T)
 
-[^306]: b: (anargha^ ct Vn)
+[^306]: b: (anargha^ ct V<sup>n</sup>)
 
 [^307]: a: (ayy C V)
 
@@ -5624,51 +5624,51 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^315]: c: (avy C V)
 
-[^316]: a: (argha^ Ct)
+[^316]: a: (argha^ C<sup>t</sup>)
 
 [^317]: d: (pratyavocad V)
 
-[^318]: d: (am C Mv)
+[^318]: d: (am C M<sup>v</sup>)
 
-[^319]: b: (^bhāgyatayā Vt)
+[^319]: b: (^bhāgyatayā V<sup>t</sup>)
 
 [^320]: c: (aṃ T)
 
-[^321]: a: (tvad^ Vn)
+[^321]: a: (tvad^ V<sup>n</sup>)
 
-[^322]: c: (ṃ^ Vn)
+[^322]: c: (ṃ^ V<sup>n</sup>)
 
-[^323]: a: (av^ Vn)
+[^323]: a: (av^ V<sup>n</sup>)
 
-[^324]: a: (aḥ Vn)
+[^324]: a: (aḥ V<sup>n</sup>)
 
-[^325]: a: (āṃ C Vt)(a^ Vn)
+[^325]: a: (āṃ C V<sup>t</sup>)(a^ V<sup>n</sup>)
 
-[^326]: a: (^pratijñaḥ Vn)
+[^326]: a: (^pratijñaḥ V<sup>n</sup>)
 
-[^327]: b: (tāṃ giram C Mv V)
+[^327]: b: (tāṃ giram C M<sup>v</sup> V)
 
 [^328]: c: (āya ct)
 
-[^329]: d: (śṛṅgaṃ C Mv Vn)
+[^329]: d: (śṛṅgaṃ C M<sup>v</sup> V<sup>n</sup>)
 
-[^330]: a: (^hārit'^ Vt)
+[^330]: a: (^hārit'^ V<sup>t</sup>)
 
 [^331]: b: (manīṣī C V)
 
-[^332]: d: (vākyam Ct)
+[^332]: d: (vākyam C<sup>t</sup>)
 
 [^333]: d: (o C V)
 
-[^334]: d: (caitanyam Mv)
+[^334]: d: (caitanyam M<sup>v</sup>)
 
-[^335]: d: (agrya^ C Vp)(agra^ \*Vn)
+[^335]: d: (agrya^ C V<sup>p</sup>)(agra^ \*V<sup>n</sup>)
 
-[^336]: b: (tath^ Ct)
+[^336]: b: (tath^ C<sup>t</sup>)
 
 [^337]: c: (^ḥ sābhilāṣā^ ct)
 
-[^338]: a: (a Vn)
+[^338]: a: (a V<sup>n</sup>)
 
 [^339]: a: (^opacārā ct)
 
@@ -5682,33 +5682,33 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^344]: c: (^galla^ V)
 
-[^345]: a: (e Ct)
+[^345]: a: (e C<sup>t</sup>)
 
-[^346]: a: (^vallarīṇāṃ Vn)
+[^346]: a: (^vallarīṇāṃ V<sup>n</sup>)
 
-[^347]: b: (tarasā C Vn)
+[^347]: b: (tarasā C V<sup>n</sup>)
 
 [^348]: b: (hrad^ V)
 
-[^349]: d: (ī^ S Vn)
+[^349]: d: (ī^ S V<sup>n</sup>)
 
-[^350]: d: (a S Vn)
+[^350]: d: (a S V<sup>n</sup>)
 
 [^351]: d: (^cāpaḥ C V)
 
-[^352]: d: (nāma Vt)
+[^352]: d: (nāma V<sup>t</sup>)
 
-[^353]: a: (sa Vn)
+[^353]: a: (sa V<sup>n</sup>)
 
-[^354]: c: (^kriyaṃ Vt)
+[^354]: c: (^kriyaṃ V<sup>t</sup>)
 
-[^355]: c: (ādatsva ct Vt)
+[^355]: c: (ādatsva ct V<sup>t</sup>)
 
-[^356]: d: (^rūkṣam Vt)
+[^356]: d: (^rūkṣam V<sup>t</sup>)
 
 [^357]: b: (um C)
 
-[^358]: c: (a Vn)
+[^358]: c: (a V<sup>n</sup>)
 
 [^359]: a: (i^ C V)
 
@@ -5716,25 +5716,25 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^361]: d: (ī^ S)
 
-[^362]: c: (vaitālikāḥ Mv)
+[^362]: c: (vaitālikāḥ M<sup>v</sup>)
 
 [^363]: c: (vaitālikā lalitabhandhamanoharābhiḥ C V)
 
-[^364]: c: (yām C Vt)
+[^364]: c: (yām C V<sup>t</sup>)
 
-[^365]: a: (hy C Vk Mv V)
+[^365]: a: (hy C Vk M<sup>v</sup> V)
 
-[^366]: a: (anavekṣ[a ct][ya Mv V]māṇā)
+[^366]: a: (anavekṣ[a ct][ya M<sup>v</sup> V]māṇā)
 
 [^367]: a: (^a^śl^ V)
 
 [^368]: a: (druma^ CV)
 
-[^369]: b: (nirdhūta^ Vn)
+[^369]: b: (nirdhūta^ V<sup>n</sup>)
 
 [^370]: b: (ṭ S)
 
-[^371]: b: (^ya^ Vn)
+[^371]: b: (^ya^ V<sup>n</sup>)
 
 [^372]: b: (^ujās te C)
 
@@ -5744,25 +5744,25 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^375]: a: (^sāya C)
 
-[^376]: b: (^añjit' Ct)
+[^376]: b: (^añjit' C<sup>t</sup>)
 
 [^377]: c: (^ānurūpa^ C V)
 
 [^378]: a: (atho C V)
 
-[^379]: c: (bhūmnā Mv)
+[^379]: c: (bhūmnā M<sup>v</sup>)
 
 [^380]: c: (u ct)
 
 [^381]: b: (śikhaṇḍinām C V)
 
-[^382]: a: (^aṅga^ Vn)
+[^382]: a: (^aṅga^ V<sup>n</sup>)
 
-[^383]: c: (aḥ^ ct Kn2)
+[^383]: c: (aḥ^ ct Kn<sup>2</sup>)
 
-[^384]: c: (prāvāram C Mv \* V)
+[^384]: c: (prāvāram C M<sup>v</sup> \* V)
 
-[^385]: c: (^kṣipya C \* Vn)
+[^385]: c: (^kṣipya C \* V<sup>n</sup>)
 
 [^386]: c: (^pradeśaṃ C \*V)
 
@@ -5770,39 +5770,39 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^388]: b: (a C)
 
-[^389]: b: (^pattram Vn)
+[^389]: b: (^pattram V<sup>n</sup>)
 
-[^390]: b: (a^ Vn)
+[^390]: b: (a^ V<sup>n</sup>)
 
-[^391]: c: (^bhinn'^ C Vt)
+[^391]: c: (^bhinn'^ C V<sup>t</sup>)
 
 [^392]: b: (t^ ct)
 
-[^393]: b: (ā Vn)
+[^393]: b: (ā V<sup>n</sup>)
 
 [^394]: a: (i C V)
 
-[^395]: c: (^saṃsthitānāṃ Vn)
+[^395]: c: (^saṃsthitānāṃ V<sup>n</sup>)
 
-[^396]: a: (^rājaḥ Vn)
+[^396]: a: (^rājaḥ V<sup>n</sup>)
 
 [^397]: c: (^bhāgaḥ V)
 
-[^398]: c: (sattra^ Vn Vp?)
+[^398]: c: (sattra^ V<sup>n</sup> V<sup>p?</sup>)
 
-[^399]: a: (^aśrayatā Vt)
+[^399]: a: (^aśrayatā V<sup>t</sup>)
 
 [^400]: a: (^śrubindūn ct)
 
-[^401]: d: (unmocya Vn)(ākṣipya C Vv)(ākṣepa^ Sd)
+[^401]: d: (unmocya V<sup>n</sup>)(ākṣipya C V<sup>v</sup>)(ākṣepa^ Sd)
 
-[^402]: b: (yāt' eti C Mv \*V Vk)
+[^402]: b: (yāt' eti C M<sup>v</sup> \*V Vk)
 
-[^403]: b: (janyān C Mv Vt)(yānyān \*V)
+[^403]: b: (janyān C M<sup>v</sup> V<sup>t</sup>)(yānyān \*V)
 
 [^404]: a: (pareṣāṃ V)
 
-[^405]: c: (^kāntam Vn)
+[^405]: c: (^kāntam V<sup>n</sup>)
 
 [^406]: d: (āḥ T)
 
@@ -5812,17 +5812,17 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^409]: d: (yantr'^ C Ar)
 
-[^410]: b: (uddhatāni Vn)(uddhṛtāni Vt)
+[^410]: b: (uddhatāni V<sup>n</sup>)(uddhṛtāni V<sup>t</sup>)
 
-[^411]: b: (e Vt)
+[^411]: b: (e V<sup>t</sup>)
 
-[^412]: b: (viniḥ^ ct Kk2)
+[^412]: b: (viniḥ^ ct Kk<sup>2</sup>)
 
 [^413]: b: (īm C)
 
 [^414]: b: (deś^ C \*V)
 
-[^415]: d: (īm Vn)
+[^415]: d: (īm V<sup>n</sup>)
 
 [^416]: a: (^dehe V)
 
@@ -5842,45 +5842,45 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^424]: c: (aḥ C V)
 
-[^425]: c: (^sikte Ct)
+[^425]: c: (^sikte C<sup>t</sup>)
 
 [^426]: d: (āyā C V)
 
-[^427]: a: (^viṣṭaṃ Ct V)
+[^427]: a: (^viṣṭaṃ C<sup>t</sup> V)
 
-[^428]: b: (taṭeṣu Vt)
+[^428]: b: (taṭeṣu V<sup>t</sup>)
 
-[^429]: c: (up'^ Vt)
+[^429]: c: (up'^ V<sup>t</sup>)
 
-[^430]: a: (athoru Vt)
+[^430]: a: (athoru V<sup>t</sup>)
 
-[^431]: a: (^ākṣasya Vn)
+[^431]: a: (^ākṣasya V<sup>n</sup>)
 
 [^432]: b: (^svarūpam M)(^samānam C V)
 
 [^433]: a: (i^ V)
 
-[^434]: b: (nava^ Cm Kv2)
+[^434]: b: (nava^ Cm Kv<sup>2</sup>)
 
-[^435]: a: (a Vn)
+[^435]: a: (a V<sup>n</sup>)
 
-[^436]: b: (^nāthaḥ Vn)
+[^436]: b: (^nāthaḥ V<sup>n</sup>)
 
 [^437]: b: (āpa^ C)
 
 [^438]: b: (sṛṣṭaḥ T)
 
-[^439]: d: (āyāḥ Vt)
+[^439]: d: (āyāḥ V<sup>t</sup>)
 
 [^440]: a: ('yaṃ Sk)
 
-[^441]: b: (avetya Vt)
+[^441]: b: (avetya V<sup>t</sup>)
 
-[^442]: b: (a^ Vt)
+[^442]: b: (a^ V<sup>t</sup>)
 
-[^443]: d: (galla^ Vn)
+[^443]: d: (galla^ V<sup>n</sup>)
 
-[^444]: d: (sth Vn)
+[^444]: d: (sth V<sup>n</sup>)
 
 [^445]: d: (ābharāṇāya Pv V)
 
@@ -5888,13 +5888,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^447]: c: (ānāṃ V)
 
-[^448]: a: (pra^ Ct V)
+[^448]: a: (pra^ C<sup>t</sup> V)
 
-[^449]: d: (īṃ Vn)
+[^449]: d: (īṃ V<sup>n</sup>)
 
-[^450]: c: (imaṃ Ct)
+[^450]: c: (imaṃ C<sup>t</sup>)
 
-[^451]: b: (mṛdu^ Vt Sk)
+[^451]: b: (mṛdu^ V<sup>t</sup> Sk)
 
 [^452]: b: (^vatī Tl)(^bhṛd ā^ ct)
 
@@ -5902,17 +5902,17 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^454]: b: (śirodharāyāṃ T)
 
-[^455]: c: (^rājaḥ C Vt)
+[^455]: c: (^rājaḥ C V<sup>t</sup>)
 
-[^456]: a: (^bhṛto Ct Vt)
+[^456]: a: (^bhṛto C<sup>t</sup> V<sup>t</sup>)
 
-[^457]: c: (ālokya Vt)
+[^457]: c: (ālokya V<sup>t</sup>)
 
-[^458]: d: (prāpat Vt)
+[^458]: d: (prāpat V<sup>t</sup>)
 
 [^459]: a: (satva[rāṇāṃ] T)
 
-[^460]: c: (banddhuṃ ct Ns1 T)
+[^460]: c: (banddhuṃ ct Ns<sup>1</sup> T)
 
 [^461]: d: (ca ct)
 
@@ -5920,17 +5920,17 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^463]: a: (^āñcitā ct)
 
-[^464]: a: (taṃ Vt)
+[^464]: a: (taṃ V<sup>t</sup>)
 
 [^465]: c: (yāt'' V)
 
-[^466]: a: (tatrāva^ C Vn)
+[^466]: a: (tatrāva^ C V<sup>n</sup>)
 
-[^467]: b: (arghaṃ Vt)
+[^467]: b: (arghaṃ V<sup>t</sup>)
 
 [^468]: b: (^mac ca gavyam Vn)
 
-[^469]: d: (aṃ Vn)
+[^469]: d: (aṃ V<sup>n</sup>)
 
 [^470]: b: (babhāse C V)
 
@@ -5940,13 +5940,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^473]: d: (ena ct V)
 
-[^474]: a: (upānta^ Vt)
+[^474]: a: (upānta^ V<sup>t</sup>)
 
 [^475]: a: (^pravicāritāni Sk)
 
 [^476]: b: (^tni^ ct)(^tvi^ V])
 
-[^477]: b: (^tiṣu kātarāṇi Vt)
+[^477]: b: (^tiṣu kātarāṇi V<sup>t</sup>)
 
 [^478]: b: (^eva Sk)
 
@@ -5954,29 +5954,29 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^480]: a: (ī ct)
 
-[^481]: a: (^kṣobha^ Ct)
+[^481]: a: (^kṣobha^ C<sup>t</sup>)
 
-[^482]: c: (^galla^ Vn)
+[^482]: c: (^galla^ V<sup>n</sup>)
 
-[^483]: b: (samar^ Ct Mv Vt)
+[^483]: b: (samar^ C<sup>t</sup> M<sup>v</sup> V<sup>t</sup>)
 
 [^484]: b: (samareṇa labhyam V)
 
-[^485]: c: (śakty'' Vn)
+[^485]: c: (śakty'' V<sup>n</sup>)
 
 [^486]: c: (^ābharaṇī^ V)
 
 [^487]: a: (a^ ct)
 
-[^488]: c: (^pratiṣṭhāṃ Vn)
+[^488]: c: (^pratiṣṭhāṃ V<sup>n</sup>)
 
 [^489]: d: (bhāgīrathīṃ ct)
 
 [^490]: a: (^abhibhāvya^ C)
 
-[^491]: c: (aṃ te Ct)
+[^491]: c: (aṃ te C<sup>t</sup>)
 
-[^492]: b: (^vṛnda^ Ct Vn)
+[^492]: b: (^vṛnda^ C<sup>t</sup> V<sup>n</sup>)
 
 [^493]: d: (iti^ C)(anu^ V)
 
@@ -5988,31 +5988,31 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^497]: b: (kṣurapaiḥ \* V)
 
-[^498]: c: (hṛtāny ct Ns1 Pt)(kṛttāna Ct)
+[^498]: c: (hṛtāny ct Ns<sup>1</sup> P<sup>t</sup>)(kṛttāna C<sup>t</sup>)
 
-[^499]: a: (carma^ Vn)
+[^499]: a: (carma^ V<sup>n</sup>)
 
-[^500]: d: (up'^ Vt)
+[^500]: d: (up'^ V<sup>t</sup>)
 
 [^501]: b: (o^ C)
 
 [^502]: d: (at^ ct)
 
-[^503]: d: (^vimardana^ṣṭhau Vt)
+[^503]: d: (^vimardana^ṣṭhau V<sup>t</sup>)
 
-[^504]: a: (eṇa C)(^otthaṃ P S Vn)
+[^504]: a: (eṇa C)(^otthaṃ P S V<sup>n</sup>)
 
 [^505]: c: (yeta ct)
 
 [^506]: d: (^as tu ct)
 
-[^507]: b: (aṃ Vn)
+[^507]: b: (aṃ V<sup>n</sup>)
 
 [^508]: c: (viloḍayām C V)
 
 [^509]: d: (^odvṛttam ct)
 
-[^510]: a: (e na^(?) Vn)
+[^510]: a: (e na^(?) V<sup>n</sup>)
 
 [^511]: a: (sa^ Śp)
 
@@ -6026,29 +6026,29 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^516]: d: (hūṃ^ ct)
 
-[^517]: a: (chinna^ Vt)
+[^517]: a: (chinna^ V<sup>t</sup>)
 
-[^518]: a: ([atho C][atha Vt] priyārhaḥ) (atho kumāraḥ Vn)
+[^518]: a: ([atho C][atha V<sup>t</sup>] priyārhaḥ) (atho kumāraḥ V<sup>n</sup>)
 
-[^519]: c: (iḥ Ct)
+[^519]: c: (iḥ C<sup>t</sup>)
 
-[^520]: b: (^jātam Vn)
+[^520]: b: (^jātam V<sup>n</sup>)
 
 [^521]: c: (tena ct V)
 
-[^522]: c: (a^vīraśabdaḥ Vn)
+[^522]: c: (a^vīraśabdaḥ V<sup>n</sup>)
 
-[^523]: c: (saṃyati C Vn)
+[^523]: c: (saṃyati C V<sup>n</sup>)
 
 [^524]: a: (etān C)
 
-[^525]: d: (prāpyase Vt)
+[^525]: d: (prāpyase V<sup>t</sup>)
 
 [^526]: b: (o^ C)
 
 [^527]: c: (niḥ^ ct)
 
-[^528]: c: (^ṣiktā Vt)
+[^528]: c: (^ṣiktā V<sup>t</sup>)
 
 [^529]: d: (^jālam V)
 
@@ -6058,13 +6058,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^532]: c: (^kriyo C)
 
-[^533]: d: (anantarān Ct \*V)
+[^533]: d: (anantarān C<sup>t</sup> \*V)
 
 [^534]: b: (^vit^ N P)
 
-[^535]: c: (i^ Vn)
+[^535]: c: (i^ V<sup>n</sup>)
 
-[^536]: c: (iṣu Ct V)
+[^536]: c: (iṣu C<sup>t</sup> V)
 
 [^537]: d: (yaminaḥ C)
 
@@ -6076,19 +6076,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^541]: c: (a^ V)
 
-[^542]: c: (itaro ct Vt)
+[^542]: c: (itaro ct V<sup>t</sup>)
 
 [^543]: d: (dhyāna^ V)
 
-[^544]: c: (agamad Vn)
+[^544]: c: (agamad V<sup>n</sup>)
 
 [^545]: c: (^sṛtāv V)
 
-[^546]: c: (vitatāna samaṃ purodhasā \*Vn)
+[^546]: c: (vitatāna samaṃ purodhasā \*V<sup>n</sup>)
 
-[^547]: d: (^vit Vn])
+[^547]: d: (^vit V<sup>n</sup>])
 
-[^548]: d: (kratum antyaṃ pṛthivīśatakratoḥ \*Vn)
+[^548]: d: (kratum antyaṃ pṛthivīśatakratoḥ \*V<sup>n</sup>)
 
 [^549]: a: (vidadhe C)
 
@@ -6096,43 +6096,43 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^551]: c: (samākhyayā At)
 
-[^552]: d: (jagur Ct)
+[^552]: d: (jagur C<sup>t</sup>)
 
-[^553]: b: (saṃmataye C Sd)(saṃgataye Vt)(satkṛtaye J M Ns)
+[^553]: b: (saṃmataye C Sd)(saṃgataye V<sup>t</sup>)(satkṛtaye J M Ns)
 
 [^554]: c: vibhor (na kevalaṃ ct)
 
-[^555]: d: (am Ct Vn Sd)
+[^555]: d: (am C<sup>t</sup> V<sup>n</sup> Sd)
 
-[^556]: b: (śruta^ Vn)
+[^556]: b: (śruta^ V<sup>n</sup>)
 
 [^557]: d: (uday'^ ct V)
 
-[^558]: b: (vini^ St V)
+[^558]: b: (vini^ S<sup>t</sup> V)
 
 [^559]: d: (^oraśchada^ C)
 
-[^560]: d: (\[^oru^ Vt] \[^oraḥ^ Vn]^sthala^koṭiṣu sthit[im Vn][am Vt])
+[^560]: d: (\[^oru^ V<sup>t</sup>] \[^oraḥ^ V<sup>n</sup>]^sthala^koṭiṣu sthit[im V<sup>n</sup>][am V<sup>t</sup>])
 
-[^561]: c: (^eśvara^ Vt)
+[^561]: c: (^eśvara^ V<sup>t</sup>)
 
 [^562]: c: (narendrasundarī Sk)
 
 [^563]: d: (śarvarī Sk)
 
-[^564]: d: (tanu^ Sd1)(nanu Sd2)
+[^564]: d: (tanu^ Sd<sup>1</sup>)(nanu Sd<sup>2</sup>)
 
-[^565]: a: (paripārśva^ C Vt)
+[^565]: a: (paripārśva^ C V<sup>t</sup>)
 
 [^566]: b: (a P S)
 
 [^567]: c: (^āśrayāḥ C V)
 
-[^568]: b: (ca Vt)
+[^568]: b: (ca V<sup>t</sup>)
 
-[^569]: a: (sa^ Ct Sd1)(^)
+[^569]: a: (sa^ C<sup>t</sup> Sd<sup>1</sup>)(^)
 
-[^570]: b: (ava^ Sd1)
+[^570]: b: (ava^ Sd<sup>1</sup>)
 
 [^571]: c: (ati^ Sd)
 
@@ -6140,15 +6140,15 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^573]: d: (gatā C V)
 
-[^574]: a: (suramālyarūpabhāg \* Vn)
+[^574]: a: (suramālyarūpabhāg \* V<sup>n</sup>)
 
-[^575]: b: (nirmita \* Vn)
+[^575]: b: (nirmita \* V<sup>n</sup>)
 
 [^576]: c: (na pātitas taruḥ N P S)
 
 [^577]: d: (^āśrayā N P S)
 
-[^578]: d: (amuṃ C Vn)
+[^578]: d: (amuṃ C V<sup>n</sup>)
 
 [^579]: b: (kalitaḥ Sk)
 
@@ -6156,27 +6156,27 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^581]: d: (anāmantrya Sk)
 
-[^582]: d: (āṃ nu Vn)
+[^582]: d: (āṃ nu V<sup>n</sup>)
 
-[^583]: c: (v'' Vn)
+[^583]: c: (v'' V<sup>n</sup>)
 
-[^584]: b: (tu Vn)
+[^584]: b: (tu V<sup>n</sup>)
 
-[^585]: c: (svayam Vn)
+[^585]: c: (svayam V<sup>n</sup>)
 
-[^586]: d: (kṣayiṇāṃ Vn)
+[^586]: d: (kṣayiṇāṃ V<sup>n</sup>)
 
-[^587]: d: (^bhṛtām Vn)
+[^587]: d: (^bhṛtām V<sup>n</sup>)
 
-[^588]: d: (ā Vn)
+[^588]: d: (ā V<sup>n</sup>)
 
-[^589]: a: (^otkhacitān ct)(^odgrathitān Vt)
+[^589]: a: (^otkhacitān ct)(^odgrathitān V<sup>t</sup>)
 
 [^590]: a: (^bhṛtaś ct)
 
-[^591]: d: (au Vn)
+[^591]: d: (au V<sup>n</sup>)
 
-[^592]: c: (^sādi^ Ct)
+[^592]: c: (^sādi^ C<sup>t</sup>)
 
 [^593]: d: (tv'' C)
 
@@ -6184,23 +6184,23 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^595]: c: (hariṇīṣu C)
 
-[^596]: d: (^oddhūta^ C Vn)
+[^596]: d: (^oddhūta^ C V<sup>n</sup>)
 
 [^597]: d: (āḥ ct V)
 
-[^598]: a: (^dauhṛdas Vt)
+[^598]: a: (^dauhṛdas V<sup>t</sup>)
 
 [^599]: a: (ni^ N)
 
 [^600]: a: (^ānuvādibhir V)
 
-[^601]: b: (ātmanaḥ Vt)
+[^601]: b: (ātmanaḥ V<sup>t</sup>)
 
 [^602]: a: (gatiś Sk)
 
 [^603]: b: (^gataṃ Sk)
 
-[^604]: d: (cira^ Vn)
+[^604]: d: (cira^ V<sup>n</sup>)
 
 [^605]: a: (ī^ At)
 
@@ -6210,13 +6210,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^608]: d: (tvaṃ At)
 
-[^609]: d: (bata Kk1 Śp)
+[^609]: d: (bata Kk<sup>1</sup> Śp)
 
 [^610]: d: (tvad^ ct)
 
-[^611]: a: (^eśvaraḥ Ct)
+[^611]: a: (^eśvaraḥ C<sup>t</sup>)
 
-[^612]: d: (cyuta^ Vt)
+[^612]: d: (cyuta^ V<sup>t</sup>)
 
 [^613]: d: (^dūṣitān ct)
 
@@ -6224,41 +6224,41 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^615]: d: (a N P)
 
-[^616]: a: (aṃ Vt)
+[^616]: a: (aṃ V<sup>t</sup>)
 
 [^617]: b: (apa^ ct)
 
-[^618]: b: (sundarīm C)(bhāminīm ct Vt)
+[^618]: b: (sundarīm C)(bhāminīm ct V<sup>t</sup>)
 
-[^619]: d: (vitenire C Vn)
+[^619]: d: (vitenire C V<sup>n</sup>)
 
 [^620]: b: ('^āśritaḥ C V)
 
-[^621]: b: (śoka^ C Vt)
+[^621]: b: (śoka^ C V<sup>t</sup>)
 
 [^622]: d: ([pathaś ct][tataś N P] cyutam)
 
 [^623]: b: (sphuṭa^ V)
 
-[^624]: c: (^pratimena Vt)
+[^624]: c: (^pratimena V<sup>t</sup>)
 
 [^625]: c: (pratibhena sa cakṣuṣā munis C)
 
-[^626]: a: (^pratighāta^ Vt)
+[^626]: a: (^pratighāta^ V<sup>t</sup>)
 
 [^627]: d: (bhuvi ct)
 
-[^628]: b: (sahasva Vp)
+[^628]: b: (sahasva V<sup>p</sup>)
 
-[^629]: b: (vyavasthitā Vt)
+[^629]: b: (vyavasthitā V<sup>t</sup>)
 
 [^630]: a: (yad avācyam C V)
 
-[^631]: b: (\[^vat ct][nas Vn] tvayā)
+[^631]: b: (\[^vat ct][nas V<sup>n</sup>] tvayā)
 
 [^632]: c: (sam^ N P S)
 
-[^633]: b: (e ca Vt)
+[^633]: b: (e ca V<sup>t</sup>)
 
 [^634]: b: (ānumṛter avāpyate Vk)
 
@@ -6266,37 +6266,37 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^636]: c: (itaras C)
 
-[^637]: b: (śruti^ S)(kṣaṇa^ C Vt)
+[^637]: b: (śruti^ S)(kṣaṇa^ C V<sup>t</sup>)
 
-[^638]: b: (smṛta^ Vp)
+[^638]: b: (smṛta^ V<sup>p</sup>)
 
-[^639]: b: (smṛtau Vn)
+[^639]: b: (smṛtau V<sup>n</sup>)
 
 [^640]: c: (kam V)
 
 [^641]: d: (nṛpa C)
 
-[^642]: d: (cāpalāḥ Vt)
+[^642]: d: (cāpalāḥ V<sup>t</sup>)
 
-[^643]: d: (a^ ct Vn)
+[^643]: d: (a^ ct V<sup>n</sup>)
 
 [^644]: b: (^nyāsād Dl)
 
-[^645]: c: (^caturayā ct Vn)
+[^645]: c: (^caturayā ct V<sup>n</sup>)
 
 [^646]: d: (na kṣamābhyantareṣu Kn)
 
-[^647]: a: (āṃ Vv)
+[^647]: a: (āṃ V<sup>v</sup>)
 
 [^648]: c: (^tatparaṃ S V)
 
 [^649]: c: (kṛṣir C V)
 
-[^650]: c: (āḥ Vn)
+[^650]: c: (āḥ V<sup>n</sup>)
 
-[^651]: d: (ā[ḥ] Vn)
+[^651]: d: (ā[ḥ] V<sup>n</sup>)
 
-[^652]: d: (an Vn)
+[^652]: d: (an V<sup>n</sup>)
 
 [^653]: c: (api V)
 
@@ -6308,7 +6308,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^657]: d: (ām iva tāṃ C)
 
-[^658]: b: (^cāraṇaḥ Vn)
+[^658]: b: (^cāraṇaḥ V<sup>n</sup>)
 
 [^659]: c: (śriyam avekṣya sa randhracalām ct \*V)
 
@@ -6316,17 +6316,17 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^661]: a: ('pi jit'^ V)
 
-[^662]: a: (^odvahaṃ Vp)
+[^662]: a: (^odvahaṃ V<sup>p</sup>)
 
-[^663]: b: (^bhavaṃ ct Vp)
+[^663]: b: (^bhavaṃ ct V<sup>p</sup>)
 
 [^664]: b: (^bhujaḥ C)
 
-[^665]: c: (ūrjitaṃ Vt)
+[^665]: c: (ūrjitaṃ V<sup>t</sup>)
 
-[^666]: a: (eva hitena Vn)
+[^666]: a: (eva hitena V<sup>n</sup>)
 
-[^667]: c: (malaya^ Vn)
+[^667]: c: (malaya^ V<sup>n</sup>)
 
 [^668]: a: (mahendrasamaṃ C)
 
@@ -6334,27 +6334,27 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^670]: c: (^nigraihair ct)
 
-[^671]: b: (u^ C Vn)
+[^671]: b: (u^ C V<sup>n</sup>)
 
 [^672]: b: (kusuma^ C)
 
 [^673]: c: (śataśo C)
 
-[^674]: b: (^kesara^ Ct)
+[^674]: b: (^kesara^ C<sup>t</sup>)
 
 [^675]: a: (^manoharaṃ C)
 
-[^676]: c: (madam Vn)
+[^676]: c: (madam V<sup>n</sup>)
 
-[^677]: a: (^vilocanāḥ Sc)
+[^677]: a: (^vilocanāḥ S<sup>c</sup>)
 
-[^678]: c: (sadṛśam iṣṭasamāgamanivṛtiṃ Vv)
+[^678]: c: (sadṛśam iṣṭasamāgamanivṛtiṃ V<sup>v</sup>)
 
-[^679]: c: (śamayituṃ priyasaṃjanitāṃ śucam \*Vn)
+[^679]: c: (śamayituṃ priyasaṃjanitāṃ śucam \*V<sup>n</sup>)
 
-[^680]: d: (vanitayā 'nitayā rajanīvadhūḥ Vv)
+[^680]: d: (vanitayā 'nitayā rajanīvadhūḥ V<sup>v</sup>)
 
-[^681]: d: (asahayā saha yāmavatī striyā \*Vn)
+[^681]: d: (asahayā saha yāmavatī striyā \*V<sup>n</sup>)
 
 [^682]: b: (^saṅga^ ct)
 
@@ -6362,11 +6362,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^684]: b: (^saṃgata^rāgayā \*Vn)
 
-[^685]: c: (^bhāra^natā Ct)
+[^685]: c: (^bhāra^natā C<sup>t</sup>)
 
-[^686]: d: (aḥ \* Vn)
+[^686]: d: (aḥ \* V<sup>n</sup>)
 
-[^687]: a: (^niṣevibhir Vn)
+[^687]: a: (^niṣevibhir V<sup>n</sup>)
 
 [^688]: a: (a^mṛdustavaṃ Ak)
 
@@ -6374,25 +6374,25 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^690]: b: (aiti J M)
 
-[^691]: b: (^aṅkita^ Vn)
+[^691]: b: (^aṅkita^ V<sup>n</sup>)
 
 [^692]: c: (i sā V)
 
-[^693]: c: (^oddhura^ Vn)
+[^693]: c: (^oddhura^ V<sup>n</sup>)
 
-[^694]: d: (sa vitānam ct Mc)
+[^694]: d: (sa vitānam ct M<sup>c</sup>)
 
-[^695]: b: (nava^ C)(^tanu Vt)
+[^695]: b: (nava^ C)(^tanu V<sup>t</sup>)
 
-[^696]: a: (taru^ C Vn)
+[^696]: a: (taru^ C V<sup>n</sup>)
 
-[^697]: a: (^guṇa Vn)(^guṇi^ Vt)
+[^697]: a: (^guṇa V<sup>n</sup>)(^guṇi^ V<sup>t</sup>)
 
-[^698]: a: (^āśritaṃ C Vn)
+[^698]: a: (^āśritaṃ C V<sup>n</sup>)
 
 [^699]: b: (^saṃgatam C N P)
 
-[^700]: d: (vāyv^īrit'^ Vn)
+[^700]: d: (vāyv^īrit'^ V<sup>n</sup>)
 
 [^701]: d: (ārdraiḥ ct)
 
@@ -6404,11 +6404,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^705]: a: (sapadi ct)
 
-[^706]: b: (guñjā^ V)(gundrā^ Vt)
+[^706]: b: (guñjā^ V)(gundrā^ V<sup>t</sup>)
 
 [^707]: b: (uddhṛta^ J M Ns)
 
-[^708]: d: (^āśriteṣu Vn)
+[^708]: d: (^āśriteṣu V<sup>n</sup>)
 
 [^709]: b: (vandyasya At)
 
@@ -6422,19 +6422,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^714]: b: (vāta^ C Sm)
 
-[^715]: b: (^bhagnān C Vn)
+[^715]: b: (^bhagnān C V<sup>n</sup>)
 
 [^716]: c: ('sau Kn Vk)
 
-[^717]: d: (āṇām Ct V Mv Kn Vk)
+[^717]: d: (āṇām C<sup>t</sup> V M<sup>v</sup> Kn Vk)
 
-[^718]: a: (vi^ Ct V)
+[^718]: a: (vi^ C<sup>t</sup> V)
 
-[^719]: a: (drutam anvayata kvacic ca yūthaṃ Vv)
+[^719]: a: (drutam anvayata kvacic ca yūthaṃ V<sup>v</sup>)
 
-[^720]: b: (^ni^ Vn]
+[^720]: b: (^ni^ V<sup>n</sup>]
 
-[^721]: b: (camarāṇāṃ śaralagnavāladhīnām Vv)
+[^721]: b: (camarāṇāṃ śaralagnavāladhīnām V<sup>v</sup>)
 
 [^722]: c: (nināya śāntiṃ V)
 
@@ -6448,41 +6448,41 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^727]: c: (anubaddha^ Sk)
 
-[^728]: a: (sulaltia^ Ct Vn)
+[^728]: a: (sulaltia^ C<sup>t</sup> V<sup>n</sup>)
 
-[^729]: a: (ca Ct Vn)
+[^729]: a: (ca C<sup>t</sup> V<sup>n</sup>)
 
 [^730]: b: (vidhūta^ C)
 
 [^731]: c: (a^svarāṇi C V)
 
-[^732]: a: (yat C Vn)
+[^732]: a: (yat C V<sup>n</sup>)
 
-[^733]: b: (tat C Vn)
+[^733]: b: (tat C V<sup>n</sup>)
 
 [^734]: b: (a^ N P S)
 
 [^735]: c: (vīkṣya C)
 
-[^736]: c: (aḥ C Vn)
+[^736]: c: (aḥ C V<sup>n</sup>)
 
 [^737]: a: (^n noditaḥ C V)
 
-[^738]: a: (sa Ns2)
+[^738]: a: (sa Ns<sup>2</sup>)
 
-[^739]: a: (diṣṭy^ Vn)
+[^739]: a: (diṣṭy^ V<sup>n</sup>)
 
 [^740]: b: (antye ct)
 
 [^741]: d: (^āparādhaḥ C V)
 
-[^742]: c: (kakṣaṃ Vt)
+[^742]: c: (kakṣaṃ V<sup>t</sup>)
 
 [^743]: d: (dahanaḥ C Ku)
 
 [^744]: b: (o ct)
 
-[^745]: c: (yat'^ Vn)
+[^745]: c: (yat'^ V<sup>n</sup>)
 
 [^746]: d: (bibhrataṃ V)
 
@@ -6490,53 +6490,53 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^748]: c: (āt C V)
 
-[^749]: a: (^galla^ Vt)
+[^749]: a: (^galla^ V<sup>t</sup>)
 
-[^750]: b: (^odgāra^ Vt)
+[^750]: b: (^odgāra^ V<sup>t</sup>)
 
-[^751]: c: (āyudhaiś Ct)
+[^751]: c: (āyudhaiś C<sup>t</sup>)
 
-[^752]: d: (garutmanā Vn)
+[^752]: d: (garutmanā V<sup>n</sup>)
 
-[^753]: b: (avalokitaiḥ Vt)
+[^753]: b: (avalokitaiḥ V<sup>t</sup>)
 
-[^754]: d: (saukhya^ Vn)
+[^754]: d: (saukhya^ V<sup>n</sup>)
 
-[^755]: d: (u St Vn)
+[^755]: d: (u S<sup>t</sup> V<sup>n</sup>)
 
 [^756]: c: (^a^dayā^ \*V)
 
-[^757]: c: (^cakṣuḥ Vn)
+[^757]: c: (^cakṣuḥ V<sup>n</sup>)
 
-[^758]: b: (āś ct Vn)
+[^758]: b: (āś ct V<sup>n</sup>)
 
-[^759]: b: (āḥ ct Vn)
+[^759]: b: (āḥ ct V<sup>n</sup>)
 
 [^760]: d: (ārthyaṃ ct)
 
-[^761]: a: (tvad^ Ct V)
+[^761]: a: (tvad^ C<sup>t</sup> V)
 
-[^762]: a: (āpi Ct V)
+[^762]: a: (āpi C<sup>t</sup> V)
 
-[^763]: b: (yadā C Vn)
+[^763]: b: (yadā C V<sup>n</sup>)
 
 [^764]: a: (toyāni C)
 
 [^765]: d: (āṇi ct)
 
-[^766]: b: (^cin na Vn)
+[^766]: b: (^cin na V<sup>n</sup>)
 
-[^767]: d: (^cakṣur Vn)
+[^767]: d: (^cakṣur V<sup>n</sup>)
 
 [^768]: b: (vādinā N P)
 
 [^769]: c: (pada^ V)
 
-[^770]: a: (babhāse Vt)
+[^770]: a: (babhāse V<sup>t</sup>)
 
 [^771]: d: (anī C)
 
-[^772]: a: (tu Vn)
+[^772]: a: (tu V<sup>n</sup>)
 
 [^773]: b: (nāsmi C)
 
@@ -6544,7 +6544,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^775]: a: (ca C N P S)
 
-[^776]: c: (sahyaṃ Mn V)
+[^776]: c: (sahyaṃ M<sup>n</sup> V)
 
 [^777]: a: (sura^ C V)
 
@@ -6554,7 +6554,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^780]: c: (pravṛttiṃ C)(nivṛttiṃ V)
 
-[^781]: b: (ām Vn)
+[^781]: b: (ām V<sup>n</sup>)
 
 [^782]: a: (hi ct V)
 
@@ -6562,119 +6562,119 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^784]: a: (^pattra^ C V)
 
-[^785]: a: (a^ ct Vn)
+[^785]: a: (a^ ct V<sup>n</sup>)
 
-[^786]: b: (itam Vn)
+[^786]: b: (itam V<sup>n</sup>)
 
-[^787]: c: (maha^ Vtp)
+[^787]: c: (maha^ V<sup>tp</sup>)
 
-[^788]: b: ('pi S)('tha C Vn)
+[^788]: b: ('pi S)('tha C V<sup>n</sup>)
 
 [^789]: a: (āgrya^ J M Ns)
 
-[^790]: b: (^ābhimata^ Vn)
+[^790]: b: (^ābhimata^ V<sup>n</sup>)
 
-[^791]: b: (^ābhimata^ Vn)
+[^791]: b: (^ābhimata^ V<sup>n</sup>)
 
-[^792]: b: (vīrya^ Vn)
+[^792]: b: (vīrya^ V<sup>n</sup>)
 
 [^793]: c: (^ārādhitā ct)
 
-[^794]: b: (diva^ C Vt)
+[^794]: b: (diva^ C V<sup>t</sup>)
 
-[^795]: a: (ānāṃ Vp)
+[^795]: a: (ānāṃ V<sup>p</sup>)
 
 [^796]: b: (tasya C V)
 
-[^797]: b: (^stana^ Vn)
+[^797]: b: (^stana^ V<sup>n</sup>)
 
 [^798]: b: (ām Vk)
 
-[^799]: a: (prītir Ct)
+[^799]: a: (prītir C<sup>t</sup>)
 
 [^800]: d: (^vān ct V)
 
 [^801]: d: caturbhiḥ (cakāśe C)
 
-[^802]: a: (so 'bhigamya kila gādhisūnunā Vn)
+[^802]: a: (so 'bhigamya kila gādhisūnunā V<sup>n</sup>)
 
-[^803]: b: (rāmam adhvaravighātaśāntaye Vn)
+[^803]: b: (rāmam adhvaravighātaśāntaye V<sup>n</sup>)
 
-[^804]: c: (yācitaḥ śiśum api prajeśvaras Vn)
+[^804]: c: (yācitaḥ śiśum api prajeśvaras V<sup>n</sup>)
 
 [^805]: a: (medinīpatis C V)
 
 [^806]: b: (^saṃskriyām J M Ns)
 
-[^807]: c: (vihitā C Vt)
+[^807]: c: (vihitā C V<sup>t</sup>)
 
 [^808]: d: (sāndra^ C V)
 
 [^809]: b: (ikāv V)
 
-[^810]: d: (itāv Vn)
+[^810]: d: (itāv V<sup>n</sup>)
 
-[^811]: c: (ū Mv)
+[^811]: c: (ū M<sup>v</sup>)
 
-[^812]: b: (vāśitaiḥ Vn)
+[^812]: b: (vāśitaiḥ V<sup>n</sup>)
 
 [^813]: a: (vikacapadma^śobhināṃ C)
 
-[^814]: b: (ca na ct Vn)
+[^814]: b: (ca na ct V<sup>n</sup>)
 
-[^815]: a: (abhigṛhṇatī Vn Cm)
+[^815]: a: (abhigṛhṇatī V<sup>n</sup> Cm)
 
-[^816]: b: (^kṣipā^ Vt)
+[^816]: b: (^kṣipā^ V<sup>t</sup>)
 
-[^817]: a: (vega^viprakṛta^ Vn)
+[^817]: a: (vega^viprakṛta^ V<sup>n</sup>)
 
 [^818]: b: (am C V)
 
 [^819]: d: (^otsuka^ C)
 
-[^820]: b: (nṛpasutau śitaiḥ C Vn)
+[^820]: b: (nṛpasutau śitaiḥ C V<sup>n</sup>)
 
-[^821]: c: (^odyatau Vn)
+[^821]: c: (^odyatau V<sup>n</sup>)
 
-[^822]: c: (up'^ Vt)
+[^822]: c: (up'^ V<sup>t</sup>)
 
 [^823]: c: (apāharat C)
 
 [^824]: d: (pakṣiṇāṃ C V)
 
-[^825]: d: (^jitasya Vt)
+[^825]: d: (^jitasya V<sup>t</sup>)
 
 [^826]: b: (a^pluto V)
 
-[^827]: a: (nivāsa^ Ct)
+[^827]: a: (nivāsa^ C<sup>t</sup>)
 
-[^828]: a: (asya Ct)
+[^828]: a: (asya C<sup>t</sup>)
 
-[^829]: c: (sakala^ Vnp ^kalmaṣa^ Vn)
+[^829]: c: (sakala^ V<sup>np</sup> ^kalmaṣa^ V<sup>n</sup>)
 
-[^830]: d: (^vantam Ct)
+[^830]: d: (^vantam C<sup>t</sup>)
 
-[^831]: c: (durāsadaṃ Vt)
+[^831]: c: (durāsadaṃ V<sup>t</sup>)
 
 [^832]: d: (sāhasam C)
 
 [^833]: c: (^vimarda^ C)
 
-[^834]: b: (vīryato Vt)
+[^834]: b: (vīryato V<sup>t</sup>)
 
-[^835]: b: (girā (kṛtam ct Vn)
+[^835]: b: (girā (kṛtam ct V<sup>n</sup>)
 
 [^836]: a: (ittham T V)
 
-[^837]: a: (ā^ Vn)
+[^837]: a: (ā^ V<sup>n</sup>)
 
 [^838]: a: (o 'tha ct)
 
 [^839]: b: (prekṣya C V)
 
-[^840]: a: (ca C Vn)
+[^840]: a: (ca C V<sup>n</sup>)
 
-[^841]: d: (komalaṃ C Vt)
+[^841]: d: (komalaṃ C V<sup>t</sup>)
 
 [^842]: b: (tat svanena gaganspṛśā C T)
 
@@ -6688,15 +6688,15 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^847]: d: (iṣyatāṃ C \*V)
 
-[^848]: d: (^sama^ Vt)
+[^848]: d: (^sama^ V<sup>t</sup>)
 
 [^849]: c: (balī V)
 
 [^850]: b: (air C V)
 
-[^851]: a: (e ct Vt)
+[^851]: a: (e ct V<sup>t</sup>)
 
-[^852]: a: (maithilīm Vt)
+[^852]: a: (maithilīm V<sup>t</sup>)
 
 [^853]: c: ([ava]gatau svamitrayā T)
 
@@ -6714,23 +6714,23 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^860]: a: (ucchritaḥ C)
 
-[^861]: b: (^saṃśrayeṇa Vt)
+[^861]: b: (^saṃśrayeṇa V<sup>t</sup>)
 
 [^862]: d: (vivyathe daśaratho daśācyutaḥ C)
 
 [^863]: a: (nāma rāma ct)
 
-[^864]: b: (^apekṣya Sd2)
+[^864]: b: (^apekṣya Sd<sup>2</sup>)
 
-[^865]: d: (am Vn)
+[^865]: d: (am V<sup>n</sup>)
 
-[^866]: a: (^niyukta^ Vt)
+[^866]: a: (^niyukta^ V<sup>t</sup>)
 
 [^867]: a: (a^ ct T)
 
 [^868]: d: (utthito V)
 
-[^869]: b: (akṣiṇoḥ C T Vtp)
+[^869]: b: (akṣiṇoḥ C T V<sup>tp</sup>)
 
 [^870]: c: (yan T)
 
@@ -6740,29 +6740,29 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^873]: c: (^vatsa^ ct)
 
-[^874]: a: (^rasam Vt)
+[^874]: a: (^rasam V<sup>t</sup>)
 
 [^875]: a: (cod C)
 
-[^876]: c: (^vimarda^ Ct T?)
+[^876]: c: (^vimarda^ C<sup>t</sup> T?)
 
 [^877]: b: (^śubha^ V)
 
 [^878]: a: (inā C T V)
 
-[^879]: c: (tatkṣaṇaṃ Vn)
+[^879]: c: (tatkṣaṇaṃ V<sup>n</sup>)
 
-[^880]: c: (prāpa varṇavikṛtiṃ ca bhārgavo C \* Vn)
+[^880]: c: (prāpa varṇavikṛtiṃ ca bhārgavo C \* V<sup>n</sup>)
 
-[^881]: d: (vṛṣṭidhauta iva vāsavadhvajaḥ C \* Vn)
+[^881]: d: (vṛṣṭidhauta iva vāsavadhvajaḥ C \* V<sup>n</sup>)
 
-[^882]: a: (aṃ Vn)
+[^882]: a: (aṃ V<sup>n</sup>)
 
 [^883]: c: (a^sāyakaṃ Kn Vk)
 
-[^884]: d: (atha C Vn)
+[^884]: d: (atha C V<sup>n</sup>)
 
-[^885]: b: (vipra^ Ct V)
+[^885]: b: (vipra^ C<sup>t</sup> V)
 
 [^886]: b: (aṃ C V)
 
@@ -6770,15 +6770,15 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^888]: d: (śobhate T)
 
-[^889]: b: (padaṃ Vn)
+[^889]: b: (padaṃ V<sup>n</sup>)
 
-[^890]: b: (yataḥ Ct)
+[^890]: b: (yataḥ C<sup>t</sup>)
 
-[^891]: c: (mayi C Vn)
+[^891]: c: (mayi C V<sup>n</sup>)
 
-[^892]: a: (śādhi \* Vn)(sādhayāmy ct)
+[^892]: a: (śādhi \* V<sup>n</sup>)(sādhayāmy ct)
 
-[^893]: a: (iti Vt)
+[^893]: a: (iti V<sup>t</sup>)
 
 [^894]: a: (ramya^ kḷpt'^ Ac)
 
@@ -6786,43 +6786,43 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^896]: d: (udgatānām Ac)
 
-[^897]: c: (āsa Vt)
+[^897]: c: (āsa V<sup>t</sup>)
 
 [^898]: d: (nayan'^ C)
 
-[^899]: b: (^saṃśritau Vn)
+[^899]: b: (^saṃśritau V<sup>n</sup>)
 
-[^900]: c: (tasyāḥ Vn)
+[^900]: c: (tasyāḥ V<sup>n</sup>)
 
-[^901]: b: (kathitān Vt)
+[^901]: b: (kathitān V<sup>t</sup>)
 
-[^902]: b: (gadita^ Vn)
+[^902]: b: (gadita^ V<sup>n</sup>)
 
 [^903]: b: (nideśāt ct)
 
 [^904]: c: (bharataḥ ct T \*V)
 
-[^905]: c: (bhrāntaḥ [ca N P St][san V])
+[^905]: c: (bhrāntaḥ [ca N P S<sup>t</sup>][san V])
 
-[^906]: a: (a C Ns2)
+[^906]: a: (a C Ns<sup>2</sup>)
 
 [^907]: a: (^vi^ C)
 
-[^908]: d: (^ollalita^ Vn)(^ollasita^ Vt)
+[^908]: d: (^ollalita^ V<sup>n</sup>)(^ollasita^ V<sup>t</sup>)
 
 [^909]: a: (tasya ct)
 
-[^910]: a: (āt Vn)
+[^910]: a: (āt V<sup>n</sup>)
 
 [^911]: a: (atho V)
 
-[^912]: d: (a Vn)
+[^912]: d: (a V<sup>n</sup>)
 
-[^913]: c: (prati^ Vt)
+[^913]: c: (prati^ V<sup>t</sup>)
 
 [^914]: a: (bhadre C)
 
-[^915]: b: (a^ ct Ct)
+[^915]: b: (a^ ct C<sup>t</sup>)
 
 [^916]: c: (yā C)(ī^ \*V Tl)
 
@@ -6830,109 +6830,109 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^918]: d: (aḥ C \*V)
 
-[^919]: b: (aṃ N P S Vn)
+[^919]: b: (aṃ N P S V<sup>n</sup>)
 
-[^920]: b: (ni^ ct Vn)
+[^920]: b: (ni^ ct V<sup>n</sup>)
 
 [^921]: c: (ā ct)
 
-[^922]: b: (^vādinīm ct Vn)
+[^922]: b: (^vādinīm ct V<sup>n</sup>)
 
 [^923]: c: (^svarāṃ C V)
 
 [^924]: b: (vikṛṣṭ^ J M Ns)(vivṛt'^ N P)
 
-[^925]: c: (^punaruktena Vn)
+[^925]: c: (^punaruktena V<sup>n</sup>)
 
 [^926]: d: (yojayām āsa rākṣasīm C)
 
-[^927]: a: (cakra^ Vn)
+[^927]: a: (cakra^ V<sup>n</sup>)
 
 [^928]: b: (ā V)
 
-[^929]: d: ('^āgamam Vn)
+[^929]: d: ('^āgamam V<sup>n</sup>)
 
-[^930]: c: (^gāmināṃ Vt)
+[^930]: c: (^gāmināṃ V<sup>t</sup>)
 
-[^931]: c: (vi^ Ct)
+[^931]: c: (vi^ C<sup>t</sup>)
 
 [^932]: a: (^iḥ kāmaṃ ct)
 
-[^933]: d: (tāvaddhā C Vn Sk)
+[^933]: d: (tāvaddhā C V<sup>n</sup> Sk)
 
-[^934]: a: (śatair Vt)
+[^934]: a: (śatair V<sup>t</sup>)
 
 [^935]: b: (aṃ C)
 
 [^936]: d: (ca C)
 
-[^937]: c: (ucchritaṃ Ct Vn)
+[^937]: c: (ucchritaṃ C<sup>t</sup> V<sup>n</sup>)
 
-[^938]: c: (cānyat V)('nyatra Vt)
+[^938]: c: (cānyat V)('nyatra V<sup>t</sup>)
 
-[^939]: c: (^hitaṃ ct Vn)
+[^939]: c: (^hitaṃ ct V<sup>n</sup>)
 
 [^940]: b: (ākhyāya C V)
 
-[^941]: c: (tu Vn)
+[^941]: c: (tu V<sup>n</sup>)
 
-[^942]: b: (^duḥkhayoḥ Vn)
+[^942]: b: (^duḥkhayoḥ V<sup>n</sup>)
 
 [^943]: d: ([parā nivavṛte S][punar āvavṛte V] kriyā)
 
-[^944]: d: (\[^ān] antarā vavṛte kriyā Vt)
+[^944]: d: (\[^ān] antarā vavṛte kriyā V<sup>t</sup>)
 
-[^945]: a: (aṃ Vt Sd1 Sk)
+[^945]: a: (aṃ V<sup>t</sup> Sd<sup>1</sup> Sk)
 
-[^946]: a: (^o 'pi St)(^o 'tha Ct Vn)
+[^946]: a: (^o 'pi S<sup>t</sup>)(^o 'tha C<sup>t</sup> V<sup>n</sup>)
 
 [^947]: b: (^noditāḥ C V)
 
-[^948]: c: (celur Vn)
+[^948]: c: (celur V<sup>n</sup>)
 
-[^949]: c: (utkasya C Vt)
+[^949]: c: (utkasya C V<sup>t</sup>)
 
 [^950]: b: (hariḥ C V)
 
-[^951]: b: (rakṣo^ Vn)
+[^951]: b: (rakṣo^ V<sup>n</sup>)
 
-[^952]: b: (^oddhuraḥ C Vn)
+[^952]: b: (^oddhuraḥ C V<sup>n</sup>)
 
-[^953]: c: (āṃ ct Vp)
+[^953]: c: (āṃ ct V<sup>p</sup>)
 
-[^954]: b: (a^samarpitaḥ \* Vn)
+[^954]: b: (a^samarpitaḥ \* V<sup>n</sup>)
 
 [^955]: c: (bhuvaḥ ct)
 
 [^956]: d: (khe 'pi C V)
 
-[^957]: d: (^vartma[bhiḥ C N P] [ni \* Vn])
+[^957]: d: (^vartma[bhiḥ C N P] [ni \* V<sup>n</sup>])
 
 [^958]: a: (ni^ ct)
 
-[^959]: d: (āviśya ct Vn)
+[^959]: d: (āviśya ct V<sup>n</sup>)
 
 [^960]: d: (noditaḥ C V)
 
 [^961]: b: (^jajñe raghūdvahaḥ C)
 
-[^962]: b: (^aṃgair Vt)
+[^962]: b: (^aṃgair V<sup>t</sup>)
 
-[^963]: b: (^āmbudhau C)(^odadhau Vn)
+[^963]: b: (^āmbudhau C)(^odadhau V<sup>n</sup>)
 
 [^964]: c: (aḥ V)
 
-[^965]: c: (ottīrṇam Vt)
+[^965]: c: (ottīrṇam V<sup>t</sup>)
 
 [^966]: d: (aḥ V)
 
 [^967]: d: (svāpāya V)
 
-[^968]: d: (iṇām Vt)
+[^968]: d: (iṇām V<sup>t</sup>)
 
 [^969]: d: (^bhagna^ C V)
 
-[^970]: b: (^cetas[am C][ām Vt])
+[^970]: b: (^cetas[am C][ām V<sup>t</sup>])
 
 [^971]: a: (^viśleṣi C \*V)
 
@@ -6948,7 +6948,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^977]: a: (nādaṃ sa N P S)
 
-[^978]: b: (vṛtānujaḥ V)(niśācaraḥ Ct)
+[^978]: b: (vṛtānujaḥ V)(niśācaraḥ C<sup>t</sup>)
 
 [^979]: c: (vairaṃ C \*V)
 
@@ -6958,15 +6958,15 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^982]: c: (^pūrvaṃ T)
 
-[^983]: c: (sa yathā^pūrvam Vn)
+[^983]: c: (sa yathā^pūrvam V<sup>n</sup>)
 
-[^984]: b: (mukhair abhyarcit'^ Vn)
+[^984]: b: (mukhair abhyarcit'^ V<sup>n</sup>)
 
-[^985]: d: (tam ariṃ Ct)
+[^985]: d: (tam ariṃ C<sup>t</sup>)
 
 [^986]: a: (eva N P)
 
-[^987]: c: (e Ct)
+[^987]: c: (e C<sup>t</sup>)
 
 [^988]: c: (ā^ C)
 
@@ -6974,77 +6974,77 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^990]: b: (aḥ C V)
 
-[^991]: d: (īm iva C Vn)
+[^991]: d: (īm iva C V<sup>n</sup>)
 
-[^992]: a: (rāmo C St)
+[^992]: a: (rāmo C S<sup>t</sup>)
 
 [^993]: a: (śatadhā ct)
 
-[^994]: b: (apāharat Vn)
+[^994]: b: (apāharat V<sup>n</sup>)
 
 [^995]: d: (ajāta^ T)
 
 [^996]: d: (ḥ^ ct)
 
-[^997]: b: (galla^ Vn)
+[^997]: b: (galla^ V<sup>n</sup>)
 
 [^998]: c: (aviniyamitaratne T)
 
 [^999]: c: (^ācita^ T)
 
-[^1000]: d: (a^ Ct)
+[^1000]: d: (a^ C<sup>t</sup>)
 
-[^1001]: d: (^yutaṃ Vn)
+[^1001]: d: (^yutaṃ V<sup>n</sup>)
 
 [^1002]: b: (^kramayya C V)
 
-[^1003]: a: (madhye Vt)
+[^1003]: a: (madhye V<sup>t</sup>)
 
 [^1004]: a: (prabhinn'^ Sd)
 
-[^1005]: a: (o C Vn)
+[^1005]: a: (o C V<sup>n</sup>)
 
 [^1006]: a: (^o bhayārthāḥ C V)
 
-[^1007]: d: (^ābharaṇaṃ ct \*Vn)
+[^1007]: d: (^ābharaṇaṃ ct \*V<sup>n</sup>)
 
-[^1008]: b: (am St V)
+[^1008]: b: (am S<sup>t</sup> V)
 
-[^1009]: d: (e Vt)
+[^1009]: d: (e V<sup>t</sup>)
 
-[^1010]: b: (ita^ C Vn)
+[^1010]: b: (ita^ C V<sup>n</sup>)
 
-[^1011]: c: (itaḥ C Vn)
+[^1011]: c: (itaḥ C V<sup>n</sup>)
 
 [^1012]: d: (^rekhā ct)
 
-[^1013]: b: (am Vn)
+[^1013]: b: (am V<sup>n</sup>)
 
-[^1014]: d: (niḥsarat' C Vn)
+[^1014]: d: (niḥsarat' C V<sup>n</sup>)
 
 [^1015]: b: (marutāṃ C V)
 
-[^1016]: a: (sur^ Vt)
+[^1016]: a: (sur^ V<sup>t</sup>)
 
-[^1017]: a: (is J M Ns Vnt)
+[^1017]: a: (is J M Ns V<sup>nt</sup>)
 
 [^1018]: c: (antyaḥ ct)
 
 [^1019]: b: (i^ C)
 
-[^1020]: c: (ghanaṃ Vn)
+[^1020]: c: (ghanaṃ V<sup>n</sup>)
 
-[^1021]: c: (abhūvan Vn)(tvayā me C)
+[^1021]: c: (abhūvan V<sup>n</sup>)(tvayā me C)
 
 [^1022]: d: (vinā duṣprasahāny abhūvan C)
 
 [^1023]: a: (rātrau C \*V)
 
-[^1024]: b: (akṣaṇod Vn)
+[^1024]: b: (akṣaṇod V<sup>n</sup>)
 
 [^1025]: b: (^āva^ C \*V)
 
-[^1026]: c: (parirabdhukāmaḥ ct Sc)
+[^1026]: c: (parirabdhukāmaḥ ct S<sup>c</sup>)
 
 [^1027]: d: (sāśrur ct)
 
@@ -7052,7 +7052,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1029]: c: (ānandayaty ct)
 
-[^1030]: c: (unmada^ Vn)
+[^1030]: c: (unmada^ V<sup>n</sup>)
 
 [^1031]: a: (^nimmitaṃ Rp)
 
@@ -7060,45 +7060,45 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1033]: c: (^niṣaṅga^ V)(^niṣakta^ Cmk)
 
-[^1034]: d: (am C St Vn Cmk Rg Tl)(im Al2)
+[^1034]: d: (am C S<sup>t</sup> V<sup>n</sup> Cmk Rg Tl)(im Al<sup>2</sup>)
 
-[^1035]: a: (^bhaṅga^ C Vt)
+[^1035]: a: (^bhaṅga^ C V<sup>t</sup>)
 
-[^1036]: b: (gh S Vn)
+[^1036]: b: (gh S V<sup>n</sup>)
 
-[^1037]: c: (ābhi^ Vn)
+[^1037]: c: (ābhi^ V<sup>n</sup>)
 
 [^1038]: b: (^yukta^ V)
 
-[^1039]: b: (^nādaḥ Vn)
+[^1039]: b: (^nādaḥ V<sup>n</sup>)
 
 [^1040]: d: (prāṃśv V)
 
-[^1041]: c: (e Vn)
+[^1041]: c: (e V<sup>n</sup>)
 
-[^1042]: a: (priyaṃ Vt)
+[^1042]: a: (priyaṃ V<sup>t</sup>)
 
-[^1043]: a: (^rūḍho Vt)
+[^1043]: a: (^rūḍho V<sup>t</sup>)
 
-[^1044]: b: (tava pravālopacayena T Vt)
+[^1044]: b: (tava pravālopacayena T V<sup>t</sup>)
 
 [^1045]: d: (^odagra^tapaḥ^ T)
 
-[^1046]: c: (a C Ns2)
+[^1046]: c: (a C Ns<sup>2</sup>)
 
 [^1047]: a: (dhīr'^ T)
 
 [^1048]: b: (samadhyāsita^ ct)
 
-[^1049]: b: (^vandhāḥ Vt)
+[^1049]: b: (^vandhāḥ V<sup>t</sup>)
 
-[^1050]: c: (nirvāta^ Ct J M)
+[^1050]: c: (nirvāta^ C<sup>t</sup> J M)
 
 [^1051]: b: (prakāśaḥ C V)
 
-[^1052]: d: (utkacit'^ Vn)
+[^1052]: d: (utkacit'^ V<sup>n</sup>)
 
-[^1053]: b: (^'bhilīnaiḥ Vn)
+[^1053]: b: (^'bhilīnaiḥ V<sup>n</sup>)
 
 [^1054]: a: ([śu]kla^ T)
 
@@ -7108,13 +7108,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1057]: a: (a T)
 
-[^1058]: a: (air Ct V)
+[^1058]: a: (air C<sup>t</sup> V)
 
 [^1059]: b: (puṇyaiḥ C)
 
 [^1060]: c: ('pi santaṃ T \*V)
 
-[^1061]: a: (^paruṣaṃ Vt At Cm)
+[^1061]: a: (^paruṣaṃ V<sup>t</sup> At Cm)
 
 [^1062]: b: (yathā V At)
 
@@ -7126,23 +7126,23 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1066]: a: (vi^ ct)
 
-[^1067]: c: (nitāntakaṣṭam Vt)
+[^1067]: c: (nitāntakaṣṭam V<sup>t</sup>)
 
 [^1068]: c: (jyotis^ ct V)
 
-[^1069]: d: (u Vn)
+[^1069]: d: (u V<sup>n</sup>)
 
-[^1070]: b: (sa^ Ct J M)
+[^1070]: b: (sa^ C<sup>t</sup> J M)
 
 [^1071]: b: (argha^ V)
 
 [^1072]: a: (^ākṛti^ N P)
 
-[^1073]: a: (tān Ct)
+[^1073]: a: (tān C<sup>t</sup>)
 
-[^1074]: b: (^putrān Vn)
+[^1074]: b: (^putrān V<sup>n</sup>)
 
-[^1075]: c: (^dānair Vtp)
+[^1075]: c: (^dānair V<sup>tp</sup>)
 
 [^1076]: a: (duḥkhaika^ C V)(ajñāta^ Sk)
 
@@ -7156,7 +7156,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1081]: c: (yas V)
 
-[^1082]: d: (niḥspandanais Vn)
+[^1082]: d: (niḥspandanais V<sup>n</sup>)
 
 [^1083]: d: (aḥ V)
 
@@ -7166,9 +7166,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1086]: d: (abhy^ V)
 
-[^1087]: c: (kaṣṭaṃ Vn)
+[^1087]: c: (kaṣṭaṃ V<sup>n</sup>)
 
-[^1088]: c: (ni^ Vn)
+[^1088]: c: (ni^ V<sup>n</sup>)
 
 [^1089]: a: (^haribhiḥ sasainyas ct)
 
@@ -7176,37 +7176,37 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1091]: d: (^vṛttaḥ V)
 
-[^1092]: c: (^ūttamena ct Vt)
+[^1092]: c: (^ūttamena ct V<sup>t</sup>)
 
-[^1093]: c: (vimāna^ Vt)
+[^1093]: c: (vimāna^ V<sup>t</sup>)
 
-[^1094]: a: (a C Ns2)
+[^1094]: a: (a C Ns<sup>2</sup>)
 
-[^1095]: a: (^aiva ct)(tatraiva Vn)
+[^1095]: a: (^aiva ct)(tatraiva V<sup>n</sup>)
 
 [^1096]: c: (i^ C)
 
 [^1097]: d: (aḥ V)
 
-[^1098]: a: (tath'' Ct)
+[^1098]: a: (tath'' C<sup>t</sup>)
 
-[^1099]: b: (pūtaṃ Vn)
+[^1099]: b: (pūtaṃ V<sup>n</sup>)
 
 [^1100]: a: (^vāsa^duḥkhaṃ C)
 
-[^1101]: c: (aṃ Vt)
+[^1101]: c: (aṃ V<sup>t</sup>)
 
-[^1102]: a: (vilokya Vt)
+[^1102]: a: (vilokya V<sup>t</sup>)
 
-[^1103]: c: (aṃ Ct)
+[^1103]: c: (aṃ C<sup>t</sup>)
 
 [^1104]: c: (u^ C)
 
 [^1105]: a: (am V)
 
-[^1106]: d: (sukhī^babhūvuḥ St V)
+[^1106]: d: (sukhī^babhūvuḥ S<sup>t</sup> V)
 
-[^1107]: a: (^sneha^ Vn)
+[^1107]: a: (^sneha^ V<sup>n</sup>)
 
 [^1108]: d: (^daurhṛdena J M N P)
 
@@ -7214,9 +7214,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1110]: a: (^phalāni V)
 
-[^1111]: b: (samṛddha^ Vn)
+[^1111]: b: (samṛddha^ V<sup>n</sup>)
 
-[^1112]: b: (vipādyamānāṃ Vt)
+[^1112]: b: (vipādyamānāṃ V<sup>t</sup>)
 
 [^1113]: b: (tadīyam J M)
 
@@ -7224,31 +7224,31 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1115]: b: (ni N P)
 
-[^1116]: c: (a Ct)
+[^1116]: c: (a C<sup>t</sup>)
 
 [^1117]: c: (e C V)
 
 [^1118]: d: (nirūpitā C V)
 
-[^1119]: a: (^ārtho Vt)
+[^1119]: a: (^ārtho V<sup>t</sup>)
 
 [^1120]: c: (^gata^ C V)
 
-[^1121]: d: (atā Vn)
+[^1121]: d: (atā V<sup>n</sup>)
 
-[^1122]: d: (^modituṃ ct)(^nodituṃ Vn)
+[^1122]: d: (^modituṃ ct)(^nodituṃ V<sup>n</sup>)
 
-[^1123]: c: (aḥ Vn)
+[^1123]: c: (aḥ V<sup>n</sup>)
 
-[^1124]: a: (dauhṛda^ Vp)(daurhṛda^ Vt)
+[^1124]: a: (dauhṛda^ V<sup>p</sup>)(daurhṛda^ V<sup>t</sup>)
 
-[^1125]: b: (ebhyaḥ Ct Vt)
+[^1125]: b: (ebhyaḥ C<sup>t</sup> V<sup>t</sup>)
 
-[^1126]: c: (aḥ Vn)
+[^1126]: c: (aḥ V<sup>n</sup>)
 
-[^1127]: b: (nideśāt Ct V)
+[^1127]: b: (nideśāt C<sup>t</sup> V)
 
-[^1128]: d: (tv Vp)
+[^1128]: d: (tv V<sup>p</sup>)
 
 [^1129]: c: (sumantu^ C)
 
@@ -7260,45 +7260,45 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1133]: c: (i^ C)
 
-[^1134]: d: (^cumbanena Vt)
+[^1134]: d: (^cumbanena V<sup>t</sup>)
 
 [^1135]: a: (^opagamād V)
 
-[^1136]: b: (ḥ^ Ns2)
+[^1136]: b: (ḥ^ Ns<sup>2</sup>)
 
-[^1137]: d: (viśaṅkaiḥ Vt)
+[^1137]: d: (viśaṅkaiḥ V<sup>t</sup>)
 
 [^1138]: a: (bhrātur \*V)
 
 [^1139]: a: (nideśād C \*V)
 
-[^1140]: a: (api tāṃ C \*Vn)(dayitāṃ Vtp)
+[^1140]: a: (api tāṃ C \*Vn)(dayitāṃ V<sup>tp</sup>)
 
-[^1141]: c: (nyavāryat' Vt)
+[^1141]: c: (nyavāryat' V<sup>t</sup>)
 
-[^1142]: c: (occhrita^ C)(oddhṛta^ \*Vt)
+[^1142]: c: (occhrita^ C)(oddhṛta^ \*V<sup>t</sup>)
 
-[^1143]: c: (aṃ ct Vn)
+[^1143]: c: (aṃ ct V<sup>n</sup>)
 
-[^1144]: b: (samadahyat' Ct Vt)
+[^1144]: b: (samadahyat' C<sup>t</sup> V<sup>t</sup>)
 
-[^1145]: a: (sa sītām Ct V)
+[^1145]: a: (sa sītām C<sup>t</sup> V)
 
-[^1146]: c: (^raukṣaṃ C)(^rūkṣaṃ Vn)
+[^1146]: c: (^raukṣaṃ C)(^rūkṣaṃ V<sup>n</sup>)
 
-[^1147]: b: (vatsa Ct V)
+[^1147]: b: (vatsa C<sup>t</sup> V)
 
 [^1148]: b: (eḥ C V)
 
 [^1149]: c: (tvayy C \*V)
 
-[^1150]: c: (ā nu roṣāt C)(ā 'nuroṣāt Vtp)(ā tu roṣāt \*Vn)
+[^1150]: c: (ā nu roṣāt C)(ā 'nuroṣāt V<sup>tp</sup>)(ā tu roṣāt \*V<sup>n</sup>)
 
 [^1151]: c: (aṃ ct \*V)
 
-[^1152]: b: (apeksāṃ Vn)
+[^1152]: b: (apeksāṃ V<sup>n</sup>)
 
-[^1153]: d: (^hitam Vt)
+[^1153]: d: (^hitam V<sup>t</sup>)
 
 [^1154]: a: (^nibaddha^ \*V)
 
@@ -7308,7 +7308,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1157]: d: (dattvā C V)
 
-[^1158]: b: (avikatthamāne Vt)
+[^1158]: b: (avikatthamāne V<sup>t</sup>)
 
 [^1159]: a: (oru^ ct)
 
@@ -7316,35 +7316,35 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1161]: b: (kale yad v)
 
-[^1162]: b: (am Ct)
+[^1162]: b: (am C<sup>t</sup>)
 
-[^1163]: b: (āśvāsya Ct)
+[^1163]: b: (āśvāsya C<sup>t</sup>)
 
 [^1164]: b: (vibudh'^ V)
 
-[^1165]: b: (ity ct Vn)
+[^1165]: b: (ity ct V<sup>n</sup>)
 
-[^1166]: b: (ni^ S Vn)(^)
+[^1166]: b: (ni^ S V<sup>n</sup>)(^)
 
-[^1167]: c: (^paridevit'^ Vn)
+[^1167]: c: (^paridevit'^ V<sup>n</sup>)
 
 [^1168]: a: (sapadi C V)
 
-[^1169]: a: (pra^ C Vt)
+[^1169]: a: (pra^ C V<sup>t</sup>)
 
 [^1170]: a: (tasy' aika^ C \*V)
 
-[^1171]: c: (asaṃbādha^ \*Vn)
+[^1171]: c: (asaṃbādha^ \*V<sup>n</sup>)
 
-[^1172]: d: (reme Ct \*V)
+[^1172]: d: (reme C<sup>t</sup> \*V)
 
-[^1173]: a: (hitvā sītāṃ Ct Sk)
+[^1173]: a: (hitvā sītāṃ C<sup>t</sup> Sk)
 
-[^1174]: b: (ājuhāva Vt)
+[^1174]: b: (ājuhāva V<sup>t</sup>)
 
-[^1175]: d: (durvāra^vyatham Ct \*V Sk)
+[^1175]: d: (durvāra^vyatham C<sup>t</sup> \*V Sk)
 
-[^1176]: d: (am Vt)
+[^1176]: d: (am V<sup>t</sup>)
 
 [^1177]: c: ('^ārth'' ct)
 
@@ -7356,19 +7356,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1181]: c: (^praṣṭhair ct)
 
-[^1182]: c: (^otkarṇa^ C Vn)
+[^1182]: c: (^otkarṇa^ C V<sup>n</sup>)
 
 [^1183]: d: (viṣaya^ V)
 
-[^1184]: c: (ā Ct St V)
+[^1184]: c: (ā C<sup>t</sup> S<sup>t</sup> V)
 
-[^1185]: a: (ālokya Ct V)
+[^1185]: a: (ālokya C<sup>t</sup> V)
 
 [^1186]: b: (vetanam V)
 
 [^1187]: a: ([ni^ C][vi^ V]^śānaṃ svasya śūlasya)
 
-[^1188]: b: (taṃ ca Vn)
+[^1188]: b: (taṃ ca V<sup>n</sup>)
 
 [^1189]: c: (^tvād api ct)
 
@@ -7382,31 +7382,31 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1194]: b: (aṃ C V)
 
-[^1195]: a: (sā Vp)
+[^1195]: a: (sā V<sup>p</sup>)
 
-[^1196]: c: (a^nisyanda^ Ct)
+[^1196]: c: (a^nisyanda^ C<sup>t</sup>)
 
 [^1197]: d: (a viniveśitā V)
 
-[^1198]: c: (haima^ Ct)
+[^1198]: c: (haima^ C<sup>t</sup>)
 
-[^1199]: c: (^mayīṃ Vn)
+[^1199]: c: (^mayīṃ V<sup>n</sup>)
 
 [^1200]: d: (sa veṇīm C V)
 
 [^1201]: a: (āpi ct)
 
-[^1202]: a: (sutau Vn)
+[^1202]: a: (sutau V<sup>n</sup>)
 
-[^1203]: a: (^otsṛṣṭa^ Vn)
+[^1203]: a: (^otsṛṣṭa^ V<sup>n</sup>)
 
-[^1204]: d: (viḥ p Vn)
+[^1204]: d: (viḥ p V<sup>n</sup>)
 
 [^1205]: d: (adhi^ C V)
 
 [^1206]: d: (īkṣito 'tyantagauravam Ct)
 
-[^1207]: b: (upāsitam Vn)
+[^1207]: b: (upāsitam V<sup>n</sup>)
 
 [^1208]: a: (am ct)
 
@@ -7414,13 +7414,13 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1210]: c: (prakhyāpayiṣyataḥ V)
 
-[^1211]: a: (kaścin mṛtaṃ C Vn)
+[^1211]: a: (kaścin mṛtaṃ C V<sup>n</sup>)
 
 [^1212]: b: (putram C V)
 
 [^1213]: c: (^śayyāyā[ḥ] V)
 
-[^1214]: c: (anu prāptā Ct Vn)
+[^1214]: c: (anu prāptā C<sup>t</sup> V<sup>n</sup>)
 
 [^1215]: a: (kṣamasv' ct)
 
@@ -7438,7 +7438,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1222]: d: (^noditau C V)
 
-[^1223]: b: (^svarau C Vn)
+[^1223]: b: (^svarau C V<sup>n</sup>)
 
 [^1224]: d: (nir^ ct)
 
@@ -7454,21 +7454,21 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1230]: c: (ūrī^ Ns)(dūrī^ C V)
 
-[^1231]: d: (tasmai Ct)
+[^1231]: d: (tasmai C<sup>t</sup>)
 
-[^1232]: a: (asya Ct V)
+[^1232]: a: (asya C<sup>t</sup> V)
 
-[^1233]: b: (tav' Ct V)
+[^1233]: b: (tav' C<sup>t</sup> V)
 
 [^1234]: a: (^vatyā ca P)(^vaty'; āsau ct)
 
 [^1235]: b: (atha ct)
 
-[^1236]: c: (te 'dho^ Ct)(urvī^ V)
+[^1236]: c: (te 'dho^ C<sup>t</sup>)(urvī^ V)
 
 [^1237]: c: (mātar C)
 
-[^1238]: b: (^niṣādinī Vn)
+[^1238]: b: (^niṣādinī V<sup>n</sup>)
 
 [^1239]: c: (^vasanā V)
 
@@ -7476,19 +7476,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1241]: a: (rasāyāṃ C V)
 
-[^1242]: d: (vi^ Vn)
+[^1242]: d: (vi^ V<sup>n</sup>)
 
 [^1243]: a: (^taś ca ct])(^tasya V)
 
-[^1244]: b: (svaṃ Ct)
+[^1244]: b: (svaṃ C<sup>t</sup>)
 
-[^1245]: c: (dṛṣṭa^ Ct)
+[^1245]: c: (dṛṣṭa^ C<sup>t</sup>)
 
-[^1246]: c: (jetuṃ saputrāya Vn)
+[^1246]: c: (jetuṃ saputrāya V<sup>n</sup>)
 
 [^1247]: d: (bhṛta^ ct)
 
-[^1248]: a: (rau Vn)
+[^1248]: a: (rau V<sup>n</sup>)
 
 [^1249]: d: (tārā^ C)
 
@@ -7500,11 +7500,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1253]: c: (śrāvastyāṃ ca V)
 
-[^1254]: a: (vṛtta^ Ct)
+[^1254]: a: (vṛtta^ C<sup>t</sup>)
 
 [^1255]: a: (^pratāra^ C)
 
-[^1256]: c: ('^ārthaṃ C S Vn)
+[^1256]: c: ('^ārthaṃ C S V<sup>n</sup>)
 
 [^1257]: a: (^bhay^occhedi V)
 
@@ -7512,19 +7512,19 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1259]: a: (ānapoḍh^ ct)
 
-[^1260]: b: (dṛśyate Vn)
+[^1260]: b: (dṛśyate V<sup>n</sup>)
 
-[^1261]: a: (tava dyām Vn)
+[^1261]: a: (tava dyām V<sup>n</sup>)
 
 [^1262]: b: (^ramy'^ C)
 
-[^1263]: a: (^kalp^ Mv)
+[^1263]: a: (^kalp^ M<sup>v</sup>)
 
-[^1264]: a: (^talpo gṛhasaṃniveśaḥ St V)
+[^1264]: a: (^talpo gṛhasaṃniveśaḥ S<sup>t</sup> V)
 
-[^1265]: d: (āsu Ct Vn)
+[^1265]: d: (āsu C<sup>t</sup> V<sup>n</sup>)
 
-[^1266]: c: (tanū^ Vn)
+[^1266]: c: (tanū^ V<sup>n</sup>)
 
 [^1267]: d: (^paṭyaḥ C J M)
 
@@ -7534,41 +7534,41 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1270]: c: (eṣu T)
 
-[^1271]: d: (^taṭāni Ct)
+[^1271]: d: (^taṭāni C<sup>t</sup>)
 
-[^1272]: b: (etuṃ ct Ns2)
+[^1272]: b: (etuṃ ct Ns<sup>2</sup>)
 
-[^1273]: c: (odgatena C Vn)
+[^1273]: c: (odgatena C V<sup>n</sup>)
 
-[^1274]: b: (vā Vn)
+[^1274]: b: (vā V<sup>n</sup>)
 
-[^1275]: d: (^padaṃ Ct)
+[^1275]: d: (^padaṃ C<sup>t</sup>)
 
 [^1276]: a: (aiḥ C)
 
-[^1277]: d: (bhūyaḥ Ct Cm)
+[^1277]: d: (bhūyaḥ C<sup>t</sup> Cm)
 
 [^1278]: a: (^eṣiṇī V)
 
 [^1279]: b: (vindhyeṣu V)
 
-[^1280]: b: (^bhaktā Ct)
+[^1280]: b: (^bhaktā C<sup>t</sup>)
 
-[^1281]: b: (u^ Ct)
+[^1281]: b: (u^ C<sup>t</sup>)
 
 [^1282]: b: (tīraṃ V)
 
 [^1283]: d: (^vātaḥ C V)
 
-[^1284]: c: (punar^ C Vn)
+[^1284]: c: (punar^ C V<sup>n</sup>)
 
-[^1285]: c: (nisargair Vt)
+[^1285]: c: (nisargair V<sup>t</sup>)
 
-[^1286]: d: (^plavitām Vn)
+[^1286]: d: (^plavitām V<sup>n</sup>)
 
 [^1287]: b: (punaḥ T)
 
-[^1288]: b: (^gatāyāḥ Vn)
+[^1288]: b: (^gatāyāḥ V<sup>n</sup>)
 
 [^1289]: d: (ni^ V)
 
@@ -7576,51 +7576,51 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1291]: b: (^gṛha^ C V)
 
-[^1292]: c: (aiḥ Vt)
+[^1292]: c: (aiḥ V<sup>t</sup>)
 
-[^1293]: c: (cakāra Vn)
+[^1293]: c: (cakāra V<sup>n</sup>)
 
 [^1294]: c: (ni^ V)
 
-[^1295]: d: (ā^ ct Vn)
+[^1295]: d: (ā^ ct V<sup>n</sup>)
 
 [^1296]: c: (^bhaktau C)
 
-[^1297]: a: (naveṣu C Vn)
+[^1297]: a: (naveṣu C V<sup>n</sup>)
 
 [^1298]: b: (ṭ P)
 
-[^1299]: b: (bhūyiṣṭhasaṃdaṣṭa^ ct Vn]\[^saṃdiṣṭa^ Vp])
+[^1299]: b: (bhūyiṣṭhasaṃdaṣṭa^ ct V<sup>n</sup>]\[^saṃdiṣṭa^ V<sup>p</sup>])
 
-[^1300]: c: (māninīnāṃ Ct)
+[^1300]: c: (māninīnāṃ C<sup>t</sup>)
 
 [^1301]: a: (anu Sm)
 
 [^1302]: d: (padam Sm)
 
-[^1303]: b: (ruruce Ct Vt)
+[^1303]: b: (ruruce C<sup>t</sup> V<sup>t</sup>)
 
-[^1304]: c: (paścāt Ct)
+[^1304]: c: (paścāt C<sup>t</sup>)
 
-[^1305]: d: (nav'^ C Vtp)
+[^1305]: d: (nav'^ C V<sup>tp</sup>)
 
 [^1306]: d: (au ct)
 
-[^1307]: a: (^māl^ Ct)
+[^1307]: a: (^māl^ C<sup>t</sup>)
 
-[^1308]: a: (vihat'^ Vp)
+[^1308]: a: (vihat'^ V<sup>p</sup>)
 
 [^1309]: d: (vilagna^ V)
 
-[^1310]: a: (^ākṣepaṇa^ Ct V)
+[^1310]: a: (^ākṣepaṇa^ C<sup>t</sup> V)
 
-[^1311]: b: (lulit'^ Ct)
+[^1311]: b: (lulit'^ C<sup>t</sup>)
 
 [^1312]: b: (atyaḥ ct)
 
-[^1313]: b: (^sparśiṣu Ct)
+[^1313]: b: (^sparśiṣu C<sup>t</sup>)
 
-[^1314]: b: (bhaṅgo Ct J M Ns)
+[^1314]: b: (bhaṅgo C<sup>t</sup> J M Ns)
 
 [^1315]: b: ('^āṅganānām J M)
 
@@ -7628,31 +7628,31 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1317]: b: (^tulyāḥ ct)
 
-[^1318]: a: (^daṇḍadhār[āṃ Vn][ā Vp])
+[^1318]: a: (^daṇḍadhār[āṃ V<sup>n</sup>][ā V<sup>p</sup>])
 
 [^1319]: b: (harṣat C V)
 
 [^1320]: a: (udbandha^ ct)
 
-[^1321]: a: (a^ Ct)
+[^1321]: a: (a^ C<sup>t</sup>)
 
 [^1322]: a: (^lekho ct)
 
-[^1323]: b: (^karṇa^ Vn)
+[^1323]: b: (^karṇa^ V<sup>n</sup>)
 
 [^1324]: b: (mālaḥ C)(^mālyaḥ V)
 
-[^1325]: c: (^āvalamb'^ Vt)
+[^1325]: c: (^āvalamb'^ V<sup>t</sup>)
 
 [^1326]: c: (^oddhata^ P)
 
-[^1327]: a: (ābhi^ C Vn)(ādhi^ Vtp)
+[^1327]: a: (ābhi^ C V<sup>n</sup>)(ādhi^ V<sup>tp</sup>)
 
 [^1328]: a: (^saṃsthais C V)
 
-[^1329]: d: (apoḍha^ ct Vt)
+[^1329]: d: (apoḍha^ ct V<sup>t</sup>)
 
-[^1330]: d: (iṃ Vt)
+[^1330]: d: (iṃ V<sup>t</sup>)
 
 [^1331]: a: (saṃjananaṃ C)
 
@@ -7660,11 +7660,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1333]: d: (a^ ct)
 
-[^1334]: d: (^dam Vp])
+[^1334]: d: (^dam V<sup>p</sup>])
 
 [^1335]: d: ('^āravind[āḥ S][am C])
 
-[^1336]: d: (^dadhe Vn)
+[^1336]: d: (^dadhe V<sup>n</sup>)
 
 [^1337]: c: (i ni^ ct)
 
@@ -7674,17 +7674,17 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1340]: c: (^nandya J M)
 
-[^1341]: a: (^occhrita^ Vn)
+[^1341]: a: (^occhrita^ V<sup>n</sup>)
 
-[^1342]: c: (hradāt ct Ns2 Mc)(padāt Ns1)
+[^1342]: c: (hradāt ct Ns<sup>2</sup> M<sup>c</sup>)(padāt Ns<sup>1</sup>)
 
 [^1343]: c: (ī C)
 
 [^1344]: c: (autpātikaṃ V)
 
-[^1345]: b: (^lekhā^ Ct V)
+[^1345]: b: (^lekhā^ C<sup>t</sup> V)
 
-[^1346]: b: (^sthira^ N P Vn)
+[^1346]: b: (^sthira^ N P V<sup>n</sup>)
 
 [^1347]: a: (upahit'^ C)
 
@@ -7692,25 +7692,25 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1349]: b: (abhi^ V)
 
-[^1350]: c: (viṣadhara^ C Vn)
+[^1350]: c: (viṣadhara^ C V<sup>n</sup>)
 
 [^1351]: b: (prāpa N Ns S)
 
 [^1352]: b: (prāpa N Ns S)
 
-[^1353]: b: (sahāyikam Vn)
+[^1353]: b: (sahāyikam V<sup>n</sup>)
 
 [^1354]: d: (cāvadhi ct)
 
 [^1355]: d: (^bhājinī V)
 
-[^1356]: d: (a^niveśitam Vn)
+[^1356]: d: (a^niveśitam V<sup>n</sup>)
 
 [^1357]: d: (eḥ V)
 
-[^1358]: c: (a^ Vp)
+[^1358]: c: (a^ V<sup>p</sup>)
 
-[^1359]: a: (te Ct)
+[^1359]: a: (te C<sup>t</sup>)
 
 [^1360]: b: (vyarājata C)
 
@@ -7720,15 +7720,15 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1363]: a: (tan^ J)
 
-[^1364]: c: (ad eṣāṃ Ct)(at''; aiṣaṃ ct)
+[^1364]: c: (ad eṣāṃ C<sup>t</sup>)(at''; aiṣaṃ ct)
 
 [^1365]: b: (airayan ct)
 
 [^1366]: a: (kakṣyā^ ct)
 
-[^1367]: b: (iḥ Ns1)
+[^1367]: b: (iḥ Ns<sup>1</sup>)
 
-[^1368]: d: (ikāḥ Vn)
+[^1368]: d: (ikāḥ V<sup>n</sup>)
 
 [^1369]: a: (tasya V)
 
@@ -7742,7 +7742,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1374]: d: (^bhujām V)
 
-[^1375]: d: (e Vn)
+[^1375]: d: (e V<sup>n</sup>)
 
 [^1376]: b: (adhirājyam C J M V)
 
@@ -7750,7 +7750,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1378]: b: (aṇam V)
 
-[^1379]: b: (am Vn)
+[^1379]: b: (am V<sup>n</sup>)
 
 [^1380]: c: (^oṣmā C)
 
@@ -7758,11 +7758,11 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1382]: a: (ā C V)
 
-[^1383]: c: (ā Vn)
+[^1383]: c: (ā V<sup>n</sup>)
 
-[^1384]: d: (^oḍupam C Vtp)
+[^1384]: d: (^oḍupam C V<sup>tp</sup>)
 
-[^1385]: b: (^a^ Vn)
+[^1385]: b: (^a^ V<sup>n</sup>)
 
 [^1386]: c: (^cchedān V)
 
@@ -7774,15 +7774,15 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1390]: d: (ur C V)
 
-[^1391]: b: (sadā Vn)
+[^1391]: b: (sadā V<sup>n</sup>)
 
 [^1392]: a: (^a-sumukhe C V)
 
 [^1393]: c: (^lekh'' C T V)
 
-[^1394]: a: (āṃ Ct)
+[^1394]: a: (āṃ C<sup>t</sup>)
 
-[^1395]: a: (ena Ct V)
+[^1395]: a: (ena C<sup>t</sup> V)
 
 [^1396]: a: (ni^ S)(vi^ C)
 
@@ -7790,7 +7790,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1398]: d: (^phelire C)
 
-[^1399]: a: (pravṛttena Vt)
+[^1399]: a: (pravṛttena V<sup>t</sup>)
 
 [^1400]: c: (eva V)
 
@@ -7798,9 +7798,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1402]: b: (satyaṃ T)
 
-[^1403]: d: (opadāayet C St)
+[^1403]: d: (opadāayet C S<sup>t</sup>)
 
-[^1404]: c: (ca Vn)
+[^1404]: c: (ca V<sup>n</sup>)
 
 [^1405]: c: (arīn ba^ C)
 
@@ -7810,9 +7810,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1408]: d: (^gamyate C V)
 
-[^1409]: d: (e ca Vn)
+[^1409]: d: (e ca V<sup>n</sup>)
 
-[^1410]: d: (prāharad Vn)
+[^1410]: d: (prāharad V<sup>n</sup>)
 
 [^1411]: d: (dviṣaḥ C)(dviṣām V)
 
@@ -7820,7 +7820,7 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1413]: c: (tadīyeṣu C V)
 
-[^1414]: d: (iva Ct V)
+[^1414]: d: (iva C<sup>t</sup> V)
 
 [^1415]: c: (cetanaṃ S)
 
@@ -7830,215 +7830,215 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1418]: d: (^bhagn'^ C V)
 
-[^1419]: a: (o C Mv V Cm)
+[^1419]: a: (o C M<sup>v</sup> V Cm)
 
-[^1420]: c: (^vṛttiś Vn)
+[^1420]: c: (^vṛttiś V<sup>n</sup>)
 
-[^1421]: d: (yayau Vt)
+[^1421]: d: (yayau V<sup>t</sup>)
 
-[^1422]: d: (am Vt)
+[^1422]: d: (am V<sup>t</sup>)
 
 [^1423]: d: (ām V)
 
 [^1424]: c: (paprathe C V)
 
-[^1425]: a: (e nighnaṃs Vp)
+[^1425]: a: (e nighnaṃs V<sup>p</sup>)
 
 [^1426]: c: (vitamasaś V)
 
-[^1427]: b: (yad Vt)
+[^1427]: b: (yad V<sup>t</sup>)
 
-[^1428]: d: (dharmam Vn)
+[^1428]: d: (dharmam V<sup>n</sup>)
 
 [^1429]: d: (rājā rājñāṃ S V)
 
-[^1430]: b: (ūcuḥ sādharmya^ Ns1 Sc ct)
+[^1430]: b: (ūcuḥ sādharmya^ Ns<sup>1</sup> S<sup>c</sup> ct)
 
-[^1431]: d: (śeṣaṃ Vn)
+[^1431]: d: (śeṣaṃ V<sup>n</sup>)
 
 [^1432]: a: (ādhi^ Sk)
 
 [^1433]: c: (nar'^ Sk)
 
-[^1434]: a: (^kāryeṇa Vn)
+[^1434]: a: (^kāryeṇa V<sup>n</sup>)
 
-[^1435]: b: (kariṣyamāṇena Vn)
+[^1435]: b: (kariṣyamāṇena V<sup>n</sup>)
 
 [^1436]: b: (tutoṣa C)
 
-[^1437]: c: (sad^ Vn)
+[^1437]: c: (sad^ V<sup>n</sup>)
 
 [^1438]: d: (^onmukhena J M Ns)
 
-[^1439]: a: (^ākhyaḥ Ct)
+[^1439]: a: (^ākhyaḥ C<sup>t</sup>)
 
-[^1440]: a: (tasmin Vn)
+[^1440]: a: (tasmin V<sup>n</sup>)
 
-[^1441]: b: (sa pra^ Sc)(tat^prabhavaḥ Vn)
+[^1441]: b: (sa pra^ S<sup>c</sup>)(tat^prabhavaḥ V<sup>n</sup>)
 
-[^1442]: d: (mano Vn)
+[^1442]: d: (mano V<sup>n</sup>)
 
-[^1443]: c: (aṃ Vn)
+[^1443]: c: (aṃ V<sup>n</sup>)
 
 [^1444]: d: (iva śritā ct)
 
-[^1445]: d: (kṣāma^tanuś C Vn)
+[^1445]: d: (kṣāma^tanuś C V<sup>n</sup>)
 
 [^1446]: c: (ātmaja^ ct)
 
-[^1447]: c: ('hīna^ Ct)
+[^1447]: c: ('hīna^ C<sup>t</sup>)
 
-[^1448]: b: (yātari T Vn)
+[^1448]: b: (yātari T V<sup>n</sup>)
 
 [^1449]: b: (śalaḥ Ar)
 
 [^1450]: d: (āvrajad Ar)
 
-[^1451]: b: ('yuvānaṃ Vn)
+[^1451]: b: ('yuvānaṃ V<sup>n</sup>)
 
-[^1452]: c: (a^prarodhi Vn)
+[^1452]: c: (a^prarodhi V<sup>n</sup>)
 
-[^1453]: d: (vārttaṃ Vn)
+[^1453]: d: (vārttaṃ V<sup>n</sup>)
 
-[^1454]: c: (āsīt sutaḥ C Vn)
+[^1454]: c: (āsīt sutaḥ C V<sup>n</sup>)
 
 [^1455]: d: (vyuṣitāśvam ct)
 
-[^1456]: b: (^samo Vn)
+[^1456]: b: (^samo V<sup>n</sup>)
 
-[^1457]: c: (^sahaḥ Vn)
+[^1457]: c: (^sahaḥ V<sup>n</sup>)
 
 [^1458]: b: (vi^ ct)
 
-[^1459]: b: (āṃ C Vn)
+[^1459]: b: (āṃ C V<sup>n</sup>)
 
-[^1460]: a: (^padaṃ Vn)
+[^1460]: a: (^padaṃ V<sup>n</sup>)
 
 [^1461]: b: (spast'^ ct T)
 
-[^1462]: c: (aṃ Ct)
+[^1462]: c: (aṃ C<sup>t</sup>)
 
-[^1463]: c: (apa^ Vn)
+[^1463]: c: (apa^ V<sup>n</sup>)
 
-[^1464]: d: (triṣu śāntim Vn)
+[^1464]: d: (triṣu śāntim V<sup>n</sup>)
 
-[^1465]: a: (^padma^ Vn) (^puṣpabāṇaṃ C)
+[^1465]: a: (^padma^ V<sup>n</sup>) (^puṣpabāṇaṃ C)
 
-[^1466]: b: (puṣpam Vn)
+[^1466]: b: (puṣpam V<sup>n</sup>)
 
 [^1467]: c: (tasminn ct)
 
-[^1468]: d: (puṣpa Vn)
+[^1468]: d: (puṣpa V<sup>n</sup>)
 
 [^1469]: c: (sa yogyād C)
 
-[^1470]: a: (aṃ Vn)
+[^1470]: a: (aṃ V<sup>n</sup>)
 
-[^1471]: b: (am Vn)
+[^1471]: b: (am V<sup>n</sup>)
 
-[^1472]: b: (im Vn)
+[^1472]: b: (im V<sup>n</sup>)
 
-[^1473]: b: (ī Vn)
+[^1473]: b: (ī V<sup>n</sup>)
 
-[^1474]: d: (nṛpāṇām Vn)
+[^1474]: d: (nṛpāṇām V<sup>n</sup>)
 
-[^1475]: a: (ekamatyā[ḥ] Vn)
+[^1475]: a: (ekamatyā[ḥ] V<sup>n</sup>)
 
 [^1476]: c: (ṭ C P)
 
 [^1477]: c: (^puṣkareṇa ct)
 
-[^1478]: b: (maula^ Vn)
+[^1478]: b: (maula^ V<sup>n</sup>)
 
-[^1479]: a: (atihastayantam Vn) (adhihasti yantam C)
+[^1479]: a: (atihastayantam V<sup>n</sup>) (adhihasti yantam C)
 
-[^1480]: b: (a^\[^madhyadeśam C]\[^pūrvakāyam Vn])
+[^1480]: b: (a^\[^madhyadeśam C]\[^pūrvakāyam V<sup>n</sup>])
 
-[^1481]: c: (āvitānaṃ Vn)
+[^1481]: c: (āvitānaṃ V<sup>n</sup>)
 
-[^1482]: c: (prayuktas C)(prasiddhaḥ Vn)
+[^1482]: c: (prayuktas C)(prasiddhaḥ V<sup>n</sup>)
 
-[^1483]: a: (ni^ Vn)
+[^1483]: a: (ni^ V<sup>n</sup>)
 
-[^1484]: a: (^bandhe C N P Vn)
+[^1484]: a: (^bandhe C N P V<sup>n</sup>)
 
-[^1485]: a: (^opama^ Vn)
+[^1485]: a: (^opama^ V<sup>n</sup>)
 
-[^1486]: b: (atha Vn)
+[^1486]: b: (atha V<sup>n</sup>)
 
 [^1487]: c: (so 'nu^ ct)
 
-[^1488]: d: (cakāra Vn)
+[^1488]: d: (cakāra V<sup>n</sup>)
 
-[^1489]: c: (tāvat phalāni ś^ C Vn)
+[^1489]: c: (tāvat phalāni ś^ C V<sup>n</sup>)
 
-[^1490]: d: (sarvāṇy C)(pakvāny Vn)
+[^1490]: d: (sarvāṇy C)(pakvāny V<sup>n</sup>)
 
-[^1491]: a: (^bhogāt Vn)
+[^1491]: a: (^bhogāt V<sup>n</sup>)
 
 [^1492]: b: (alabdha^ Sk)
 
 [^1493]: a: (^uhya C)
 
-[^1494]: d: (eṣu J M Ns1)
+[^1494]: d: (eṣu J M Ns<sup>1</sup>)
 
-[^1495]: a: (^nirveśa^peyaṃ C T Vn)
+[^1495]: a: (^nirveśa^peyaṃ C T V<sup>n</sup>)
 
-[^1496]: b: (^bandhi^ Vn)
+[^1496]: b: (^bandhi^ V<sup>n</sup>)
 
-[^1497]: a: (dūta^ Vn)
+[^1497]: a: (dūta^ V<sup>n</sup>)
 
-[^1498]: c: (aiḥ sa Vn)
+[^1498]: c: (aiḥ sa V<sup>n</sup>)
 
-[^1499]: c: (^smaran C Vn)
+[^1499]: c: (^smaran C V<sup>n</sup>)
 
-[^1500]: a: (adhipaḥ C Vn)
+[^1500]: a: (adhipaḥ C V<sup>n</sup>)
 
 [^1501]: c: (saṃ^ ct T)
 
 [^1502]: c: (antar eva ct)
 
-[^1503]: b: (^āṃśu^ C Vn)
+[^1503]: b: (^āṃśu^ C V<sup>n</sup>)
 
-[^1504]: b: (^bhūṣitam C Vn)
+[^1504]: b: (^bhūṣitam C V<sup>n</sup>)
 
 [^1505]: d: (^prakṛta^ J M Ns)
 
-[^1506]: b: (^vṛtaḥ C Vn)
+[^1506]: b: (^vṛtaḥ C V<sup>n</sup>)
 
 [^1507]: c: (praty^ C)
 
 [^1508]: a: (^gandhinaṃ T)
 
-[^1509]: d: (mañju^ C Vn)
+[^1509]: d: (mañju^ C V<sup>n</sup>)
 
-[^1510]: b: ('haran Vn)
+[^1510]: b: ('haran V<sup>n</sup>)
 
 [^1511]: a: (u^ S)
 
-[^1512]: c: (aṃ Vn)
+[^1512]: c: (aṃ V<sup>n</sup>)
 
-[^1513]: d: (anv^ Vn)(aty^ ct)
+[^1513]: d: (anv^ V<sup>n</sup>)(aty^ ct)
 
-[^1514]: a: (^dṛṣṭi^ Ct)
+[^1514]: a: (^dṛṣṭi^ C<sup>t</sup>)
 
 [^1515]: d: (^mukta^ J)
 
 [^1516]: a: (^gaditaṃ C)
 
-[^1517]: d: (grahaṇa^ Vn)
+[^1517]: d: (grahaṇa^ V<sup>n</sup>)
 
-[^1518]: b: (ate Vn)
+[^1518]: b: (ate V<sup>n</sup>)
 
 [^1519]: c: (nanu J M Ns)
 
-[^1520]: b: (tu C Vn)
+[^1520]: b: (tu C V<sup>n</sup>)
 
 [^1521]: a: (eṣu pari^ Pr ŚP Suk)
 
 [^1522]: b: (^saṃśrayaḥ C)
 
-[^1523]: d: (^dṛśaś C Vn)
+[^1523]: d: (^dṛśaś C V<sup>n</sup>)
 
 [^1524]: c: (i C)
 
@@ -8048,85 +8048,85 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1527]: c: (yuvā yathā C)
 
-[^1528]: d: (a^paribhoga^ maṇḍalam St)
+[^1528]: d: (a^paribhoga^ maṇḍalam S<sup>t</sup>)
 
-[^1529]: a: (upa^ Vn)
+[^1529]: a: (upa^ V<sup>n</sup>)
 
-[^1530]: c: (te C Vn)
+[^1530]: c: (te C V<sup>n</sup>)
 
-[^1531]: b: (^vidhya Vn)
+[^1531]: b: (^vidhya V<sup>n</sup>)
 
-[^1532]: d: (^kuṅkuman Vn)
+[^1532]: d: (^kuṅkuman V<sup>n</sup>)
 
 [^1533]: b: (o^ ct)
 
-[^1534]: c: (na nas C Vn)
+[^1534]: c: (na nas C V<sup>n</sup>)
 
-[^1535]: c: (āḥ Vn)
+[^1535]: c: (āḥ V<sup>n</sup>)
 
 [^1536]: b: (av'^ ct)
 
-[^1537]: b: (^orasaḥ C Vn)
+[^1537]: b: (^orasaḥ C V<sup>n</sup>)
 
-[^1538]: d: (^alokayan C Vn)
+[^1538]: d: (^alokayan C V<sup>n</sup>)
 
-[^1539]: d: (^jaharṣa Vn)
+[^1539]: d: (^jaharṣa V<sup>n</sup>)
 
-[^1540]: c: (^klam'^ C Vn)
+[^1540]: c: (^klam'^ C V<sup>n</sup>)
 
-[^1541]: c: (ā[ḥ] Vn?)
+[^1541]: c: (ā[ḥ] V<sup>n</sup>?)
 
-[^1542]: d: (āḥ Vn)
+[^1542]: d: (āḥ V<sup>n</sup>)
 
-[^1543]: d: (āḥ Vn)
+[^1543]: d: (āḥ V<sup>n</sup>)
 
-[^1544]: b: (ām Ct Vn)
+[^1544]: b: (ām C<sup>t</sup> V<sup>n</sup>)
 
-[^1545]: a: (^dhūma^dhūpitaiḥ Vn)
+[^1545]: a: (^dhūma^dhūpitaiḥ V<sup>n</sup>)
 
 [^1546]: c: (ud^ C)
 
-[^1547]: c: (^kīrṇa^ C Vn)
+[^1547]: c: (^kīrṇa^ C V<sup>n</sup>)
 
-[^1548]: b: (preṣayan Vn)
+[^1548]: b: (preṣayan V<sup>n</sup>)
 
-[^1549]: b: (a^prabaddhayā Vn)
+[^1549]: b: (a^prabaddhayā V<sup>n</sup>)
 
 [^1550]: a: (^niṣikta^ ct)
 
-[^1551]: d: (aiḥ ct Sc)
+[^1551]: d: (aiḥ ct S<sup>c</sup>)
 
 [^1552]: a: (lagna^ ct)
 
-[^1553]: d: (^mohitaḥ C Vn)
+[^1553]: d: (^mohitaḥ C V<sup>n</sup>)
 
-[^1554]: b: (anāśrayam Vn)
+[^1554]: b: (anāśrayam V<sup>n</sup>)
 
-[^1555]: c: (ca Vn)
+[^1555]: c: (ca V<sup>n</sup>)
 
-[^1556]: d: (hi vāryate S Vn)
+[^1556]: d: (hi vāryate S V<sup>n</sup>)
 
 [^1557]: c: ('ṅga^ C)
 
 [^1558]: c: (rājayakṣma^ ct)
 
-[^1559]: a: (^vat Vn)
+[^1559]: a: (^vat V<sup>n</sup>)
 
-[^1560]: a: (gūḍham C Vn)
+[^1560]: a: (gūḍham C V<sup>n</sup>)
 
 [^1561]: a: (eṣa ct)
 
-[^1562]: c: (upa^ Vn)
+[^1562]: c: (upa^ V<sup>n</sup>)
 
 [^1563]: c: (u^ C S)
 
-[^1564]: c: (^ostthitena Vn)
+[^1564]: c: (^ostthitena V<sup>n</sup>)
 
 [^1565]: d: (vaṃy'^ C)
 
-[^1566]: d: (^payasā C Vn)
+[^1566]: d: (^payasā C V<sup>n</sup>)
 
-[^1567]: a: (bhāvārthaṃ J M Ns)(bhūtyarthaṃ C Vn)
+[^1567]: a: (bhāvārthaṃ J M Ns)(bhūtyarthaṃ C V<sup>n</sup>)
 
 [^1568]: b: (nabho^ ct)
 
@@ -8160,9 +8160,9 @@ tadātmajaḥ sāgaradhīracetāḥ śaśāsa pṛthvīṃ sakalāṃ nṛsoma�
 
 [^1583]: c: (^deśitāṃ)
 
-[^1584]: b: (^rāji^ Nv)
+[^1584]: b: (^rāji^ N<sup>v</sup>)
 
-[^1585]: d: (^rāji^ Nv)
+[^1585]: d: (^rāji^ N<sup>v</sup>)
 
 [^1586]: a: (vacas tasya)
 

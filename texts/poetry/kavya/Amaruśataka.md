@@ -400,7 +400,7 @@ likhannāste bhūmiṃ bahiravanataḥ prāṇadayito nirāhārāḥ skahyaḥ s
 
 nāryastanvi haṭhāddharanti ramaṇaṃ tiṣṭhanti no vāritās tatkiṃ tāmyasi kiṃ ca rodiṣi mudhā tāsāṃ priyaṃ mā kṛthāḥ | kāntaḥ keliruciryuvā sahṛdayastādṛkpatiḥ kātarae kiṃ no barkarakarkaraiḥ priyaśatairākramya vikrīyate ||7||(8)
 
-\\footnote{motīlāla-banārsīdāsa-sampādane (1983): nāryo mugdhaśaṭhā haranti ramaṇaṃ tiṣṭhanti no vāritās
+footnote{motīlāla-banārsīdāsa-sampādane (1983): nāryo mugdhaśaṭhā haranti ramaṇaṃ tiṣṭhanti no vāritās
 
 kopātkomalalolabāhulatikāpāśena baddhā dṛḍhaṃ nītvā keliniketanaṃ dayitayā sāyaṃ sakhīnāṃ puraḥ | bhūyo'pyevamiti skhalan mṛdugirā saṃsūcya duśceṣṭitaṃ dhanyo hanyata eva nihnutiparaḥ preyān rudatyā hasan ||8||(9)
 
@@ -531,7 +531,7 @@ aṅgānāmatitānavaṃ kathamidaṃ kampaśca kasmātkuto mugdhe pāṇḍukap
 
 purastanvyā gotraskhalanacakito'haṃ natamukhaḥ pravṛtto vailakṣyātkimapi likhituṃ daivahatakaḥ | sphuṭo rekhānyāsaḥ kathamapi sa tādṛk pariṇato gatā yena vyaktaṃ punaravayavaiḥ saiva taruṇī ||46||(51)
 
-\\footnote{asya ślokasya parārdhaḥ:
+footnote{asya ślokasya parārdhaḥ:
 
 tataścābhijñāya sphuradaruṇagaṇḍasthalarucā  
 manasvinyā rūḍhapraṇayasahasodgadgadagirā |  
@@ -547,35 +547,35 @@ vegadhvastakuṭīrakāntaragatacchidreṣu labdhāntarāḥ |
 karmavyagrakuṭumbinīkucataṭasvedacchidaḥ prāvṛṣaḥ  
 prārambhe nipatanti kandaladalollāsāḥ payobindavaḥ ||48||
 
-\\footnote{prakṣipto'yaṃ śloka iti arjunavarmadevapādāḥ|
+footnote{prakṣipto'yaṃ śloka iti arjunavarmadevapādāḥ|
 
 pītastuṣārakiraṇo madhunaiva sārdham  
 antaḥ praviśya caṣake pratibimbavartī |  
 mānāndhakāramapi mānavatījanasya  
 nūnaṃ bibheda yad asau prasasāda sadyaḥ ||49||
 
-\\footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko dṛśyate| (madhupānam, sad. 1089, subh. 2022, śā. 3648)
+footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko dṛśyate| (madhupānam, sad. 1089, subh. 2022, śā. 3648)
 
 nabhasi jaladalakṣmīṃ sambhṛtāṃ vīkṣya diṣṭyā  
 prasarasi yadi kāntetyardhamuktvā kathañcit |  
 mama paṭamavalambya prollikhantī dharitrīṃ  
 tadanukṛtavatī sā yatra vāco nivṛttāḥ ||50||
 
-\\footnote{vemabhūpālasya ṭīkāyāmapyeṣa śloko dṛśyate|
+footnote{vemabhūpālasya ṭīkāyāmapyeṣa śloko dṛśyate|
 
 iyamasau taralāyatalocanā  
 gurusamunnatapīnapayodharā |  
 pṛthunitambabharālasagāminī  
 priyatamā mama jīvitahāriṇī ||51||
 
-\\footnote{prakṣipto'yaṃ śloka iti arjunavarmadevamahāśayāḥ|
+footnote{prakṣipto'yaṃ śloka iti arjunavarmadevamahāśayāḥ|
 
 sālaktakena navapallavakomalena  
 pādena nūpuravatā madanālasena |  
 yastāḍyate dayitayā praṇayārādhāt  
 so'ṅgīkṛto bhagavatā makaradhvajena ||52||
 
-\\footnote{vemabhūpālasya ṭīkāyāmeṣa ślokaḥ kevalaṃ labhyate| (anukūlanāyakaḥ, sad. 873, sū. 85.1)
+footnote{vemabhūpālasya ṭīkāyāmeṣa ślokaḥ kevalaṃ labhyate| (anukūlanāyakaḥ, sad. 873, sū. 85.1)
 
 bāle nātha vimuñca mānini ruṣaṃ roṣān mayā kiṃ kṛtaṃ khedo'smāsu na me'parādhyati bhavān sarve'parādhā mayi | tatkiṃ rodiṣi gadgadena vacasā kasyāgrato rudyate nanvetan mama kā tavāsmi dayitā nāsmītyato rudyate ||53||(57)
 
@@ -583,14 +583,14 @@ bāle nātha vimuñca mānini ruṣaṃ roṣān mayā kiṃ kṛtaṃ khedo'sm�
 
 nītvoccairvikṣipantaḥ kṛtatuhinakaṇāsārasaṅgān parāgān kaundān ānanditālīn atitarasurabhīn bhūriśo diṅmukheṣu | ete te kuṅkumāktastanakalasabharāsphālanād ucchalantaḥ pītvā śītkārivaktraṃ śiśuharidṛśāṃ haimanā vānti vātāḥ||54||
 
-\\footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko dṛśyate|
+footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko dṛśyate|
 
 śrutvā tanvyā niśīthe navaghanarasitaṃ viślathāṅkaṃ patitvā  
 śayyāyāṃ bhūmipṛṣṭhe karataladhṛtayā duḥkhitālījanena |  
 sotkaṇṭhaṃ muktakaṇṭhaṃ kaṭhinakucataṭāghātaśīrṇāśrubindu  
 smṛtvā smṛtvā priyasya skhalitamṛduvaco rudyate pānthabadhvā ||55||
 
-\\footnote{rudramadevakumārasya ṭīkāyāmeṣa ślokaḥ kevalaṃ dṛśyate|
+footnote{rudramadevakumārasya ṭīkāyāmeṣa ślokaḥ kevalaṃ dṛśyate|
 
 śliṣṭaḥ kaṇṭhe kimiti na mayā mūḍhayā prāṇanāthaś cumbatyasmin vadanavidhutiḥ kiṃ kṛtā kiṃ na dṛṣṭaḥ | noktaḥ kasmād iti navavadhūceṣṭitaṃ cintayantī paścāttāpaṃ vahati taruṇī premṇi jāte rasajñā ||56||(58)
 
@@ -603,21 +603,21 @@ vyālolālakavallarīṃ pracalayan dhunvan nitambāmbaram |
 prātarvāti madhau prakāmavikasadrājīvarājīrajo  
 jālāmodamanoharo ratirasaglāniṃ haranmārutaḥ ||58||
 
-\\footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko vartate| (prābhātikavātaḥ; sad. 459)
+footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko vartate| (prābhātikavātaḥ; sad. 459)
 
 aṅgaṃ candanapāṇḍupallavamṛdustāmbūlatāmrādharo  
 dhārāyantrajalābhiṣekakaluṣe dhautāñjane locane |  
 antaḥpuṣpasugandhirārdrakavarī sarvāṅgalagnāmbaraṃ  
 romāṇāṃ ramaṇīyatāṃ vidadhati grīṣmāparāhvāgame ||59||
 
-\\footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko dṛśyate|
+footnote{rudramadevakumārasya ṭīkāyāmapyeṣa śloko dṛśyate|
 
 varamasau divaso na punarniśā  
 nanu niśaiva varaṃ na punardivā |  
 ubhayametad upaitvathavā kṣayaṃ  
 priyajanena na yatra samāgamaḥ ||60||
 
-\\footnote{rudramadevakumārasya ṭīkāyāmeṣa ślokaḥ kevalaṃ labhyate|
+footnote{rudramadevakumārasya ṭīkāyāmeṣa ślokaḥ kevalaṃ labhyate|
 
 lolairlocanavāribhiḥ saśapathaiḥ pādapraṇāmaiḥ priyair anyāstā vinivārayanti kṛpaṇāḥ prāṇeśvaraṃ prasthitam | puṇyāhaṃ vraja maṅgalaṃ sudivasaṃ prātaḥ prayātasya te yatsnehocitamīhitaṃ priyatama tvaṃ nirgataḥ śroṣyasi ||61||(61)
 
@@ -647,7 +647,7 @@ tasyā mayādhararasaḥ pracuraḥ priyāyāḥ |
 tṛṣṇā tataḥ prabhṛti me dviguṇatvameti  
 tāvaṇyamasti bahu tatra kimapi citram ||68||
 
-\\footnote{prakṣipto'yaṃ śloka iti arjunavarmadevamahāśayāḥ|
+footnote{prakṣipto'yaṃ śloka iti arjunavarmadevamahāśayāḥ|
 
 kva prasthitāsi karabhoru ghane niśīthe prāṇādhiko vasati yatra janaḥ priyo me | ekākinī vada kathaṃ na bibheṣi bāle nanvasti puṅkhitaśaro madanaḥ sahāyaḥ ||69||(71)
 
@@ -694,7 +694,7 @@ ratnaughadhāmanikarāruṇanūpuraṃ ca |
 kṣiptaṃ bhṛśaṃ kupitayā taralotpalākṣyā  
 saubhāgyacihnamiva mūrdhni padaṃ vireje ||86||
 
-\\footnote{prakṣipto'yaṃ śloka iti arjunavarmadevamahāśayāḥ|
+footnote{prakṣipto'yaṃ śloka iti arjunavarmadevamahāśayāḥ|
 
 kapole patrālī karatalanirodhena mṛditā nipīto niḥśvāsairayamamṛtahṛdyo'dhararasaḥ | muhuḥ kaṇṭhe lagnastaralayati bāṣpaḥ stanataṭaṃ priyo manyurjātastava niranurodhe na tu vayam ||87||(81)
 
@@ -710,7 +710,7 @@ tanvaṅgyā gurusannidhau nayanajaṃ yad vāri saṃstambhitaṃ tenāntargali
 
 bhrūbhedo racitaḥ ciraṃ nayanayorabhyastamāmīlanaṃ roddhuṃ śikṣitamādareṇa hasitaṃ maune'bhiyogaḥ kṛtaḥ | dhairyaṃ kartumapi sthirīkṛtamidaṃ cetaḥ kathañcin mayā baddho mānaparigrahe parikaraḥ siddhistu daivasthitā ||92||(97)
 
-\\footnote{rūpagosvāmipādasya padyāvalyām (231) etasya ślokasyaiṣa rūpaḥ:
+footnote{rūpagosvāmipādasya padyāvalyām (231) etasya ślokasyaiṣa rūpaḥ:
 
 bhrūbhaṅgo guṇitaściraṃ nayanayorabhyastamāmīlanaṃ  
 roddhuṃ śikṣitamādareṇa hasitaṃ maune'bhiyogaḥ kṛtaḥ |  

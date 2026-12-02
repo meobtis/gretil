@@ -2257,7 +2257,8 @@ athābhipārago 'mātyastena rājño 'vasthānena prasāditamanāḥ praṇamya 
 aho prajānāmatibhāgyasampadyāsāṃ tvamevaṃ naradeva goptā /  
 dharmānurāgo hi sukhānapekṣastapovanastheṣvapi mṛgya eva // 13.42 //
 
-mahacchabdo mahārāja tvayyevāyaṃ virājate viguṇeṣu guṇoktirhi kṣeparūkṣatarākṣarā // 13.43 //
+mahacchabdo mahārāja tvayyevāyaṃ virājate  
+viguṇeṣu guṇoktirhi kṣeparūkṣatarākṣarā // 13.43 //
 
 vismayo 'nibhṛtatvaṃ vā kiṃ mamaitāvatā tvayi /  
 samudra iva ratnānāṃ guṇānāṃ yastvamākaraḥ // 13.44 //
@@ -2601,7 +2602,9 @@ kiṃ vā vinimaye prāpyamasmattastvādṛśairapi // 17.11 //
 
 śakra uvāca - śrūyatāṃ mahārāja
 
-nāyaṃ toyadavicyutasya payasaḥ pūrṇo na tīrthāmbhasaḥ kaiñjalkasya sugandhino na madhunaḥ sarpirviśeṣasya vā / na kṣīrasya vijṛmbhamāṇakumudavyabhrendupādacchaveḥ pūrṇaḥ pāpamayasya yasya tu ghaṭastasya prabhāvaṃ śṛṇu // 17.12 //
+nāyaṃ toyadavicyutasya payasaḥ pūrṇo na tīrthāmbhasaḥ kaiñjalkasya sugandhino na madhunaḥ sarpirviśeṣasya vā / na kṣīrasya vijṛmbhamāṇakumudavyabhrendupādacchaveḥ
+
+pūrṇaḥ pāpamayasya yasya tu ghaṭastasya prabhāvaṃ śṛṇu // 17.12 //
 
 yatpītvā madadoṣavihvalatayā svatantraścaran  
 deśeṣvaprapateṣvapi prapatito mandaprabhāvasmṛtiḥ /  
@@ -4665,7 +4668,9 @@ ataḥ prayatnena sa pāpabhīruṇā janena varjyaḥ pratipakṣaśaṃśrayā
 yathā sametya jvalito 'pi pāvakastaṭāntasaṃsaktajalāṃ mahānadīm /  
 praśāntimāyātimanojvalastathā śritasya lokadvitayakṣamāṃ kṣamām // 28.23 //
 
-iti kṣāntyā pāpaṃ pariharati taddhetvabhibhavād ataścāyaṃ vairaṃ na janayati maitryāśrayabalāt / priyaḥ pūjyaścāsmādbhavati sukhabhāgeva ca tataḥ prayātyante ca dyāṃ svagṛhamiva puṇyāśrayaguṇāt // 28.24 //
+iti kṣāntyā pāpaṃ pariharati taddhetvabhibhavād ataścāyaṃ vairaṃ na janayati maitryāśrayabalāt / priyaḥ pūjyaścāsmādbhavati sukhabhāgeva ca tataḥ
+
+prayātyante ca dyāṃ svagṛhamiva puṇyāśrayaguṇāt // 28.24 //
 
 api ca bhavatyaḥ kṣāntirnāmaiṣā -
 

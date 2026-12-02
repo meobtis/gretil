@@ -20,7 +20,7 @@ keywords:
 
 # Kośāmbakavastu
 
-kośāmbakavastu[^1]
+kośāmbakavastu
 
 *kośāmbakavastuni* uddānam\* //
 
@@ -50,7 +50,7 @@ atha bhagavān utkṣiptakaṃ bhikṣum utkṣiptakānuvartakān bhikṣūn utk
 
 bahavaś cāsya bhikṣavaḥ sahāyakā vyāḍā vikrāntāḥ sūtradharā vinayadharā mātṛkādharāḥ / ahaṃ ced enam akāmaṃ codayeyaṃ smārayeyaṃ tena saṃghaḥ kalahajāto vihared bhaṇḍanajāto vigṛhīto vivādam āpannaḥ / yanv ahaṃ tenākāmakaṃ *na* codayeyaṃ *na* smārayeyam iti / utkṣiptako bhikṣur yathāprajñaptānām āsamudācārikān dharmān *na* samādāya vartate sātisāro bhavati / evam ucyamānā api te bhikṣavo bhagavatā kalahajātā eva viharanti bhaṇḍanajātā vigṛhītā vivādam āpannāḥ / apīdānīṃ poṣadhe 'py apoṣadham āgamayanti / etat prakaraṇaṃ bhikṣavo bhagavata ārocayanti /
 
-atha bhagavān utkṣiptakaṃ bhikṣum utkṣiptakānuvartakāṃś ca bhikṣūn utkṣiptakānuvartakānuvartakāṃś ca dūtena prakrośyedam avocat\* / satyaṃ yūyaṃ bhikṣava evam ucyamānā api mayā kalahajātā eva viharatha bhaṇḍanajātā vigṛhītā vivādam āpannāḥ / apīdānīṃ poṣadhe 'py apoṣadham āgamayatha / satyaṃ bhadanta / mā bhikṣavaḥ kalaho mā bhaṇḍanaṃ mā vigraho mā vivādaḥ / kalahajātānāṃ yuṣmākaṃ bhikṣavo viharatāṃ bhaṇḍanajātānāṃ vigṛhītānāṃ vivādam āpannānāṃ yāni karmāṇi kriyante Ō poṣadhaḥ pravāraṇā jñaptir jñaptidvitīyaṃ jñapticaturthaṃ karmaṃ Ō kṛtāny akṛtāni bhavanti kopyāni /
+atha bhagavān utkṣiptakaṃ bhikṣum utkṣiptakānuvartakāṃś ca bhikṣūn utkṣiptakānuvartakānuvartakāṃś ca dūtena prakrośyedam avocat\* / satyaṃ yūyaṃ bhikṣava evam ucyamānā api mayā kalahajātā eva viharatha bhaṇḍanajātā vigṛhītā vivādam āpannāḥ / apīdānīṃ poṣadhe 'py apoṣadham āgamayatha / satyaṃ bhadanta / mā bhikṣavaḥ kalaho mā bhaṇḍanaṃ mā vigraho mā vivādaḥ / kalahajātānāṃ yuṣmākaṃ bhikṣavo viharatāṃ bhaṇḍanajātānāṃ vigṛhītānāṃ vivādam āpannānāṃ yāni karmāṇi kriyante — poṣadhaḥ pravāraṇā jñaptir jñaptidvitīyaṃ jñapticaturthaṃ karmaṃ — kṛtāny akṛtāni bhavanti kopyāni /
 
 nānāsaṃvāsikā yūyaṃ bhikṣavas teṣāṃ bhikṣūṇām\* / te ca yuṣmākam\* / tat kasya hetoḥ / dvāv imau bhikṣavo nānāsaṃvāsikau / kaś caivātmani cātmānaṃ nānāsaṃvāsikaṃ sthāpayati / yo vā saṃghena dharmatayā sthāpyate / katham ātmanaivātmānaṃ nānāsaṃvāsikaṃ sthāpayati / yathāpi tad bhikṣubhir bhikṣūṇāṃ kalahajātānāṃ viharatāṃ bhaṇḍanajātānāṃ vigṛhītānāṃ vivādam āpannānāṃ pakṣāparapakṣavyavasthitānāṃ saṃcintya dharmapakṣād adharmapakṣaṃ saṃkrāmati evam ātmanaivātmānaṃ nānāsaṃvāsikaṃ sthāpayati / kathaṃ saṃghena sthāpyaḥ / yathāpi tat saṃghenātmanā*darśanā*yotkṣipyate / apratikarmaṇi apratinisṛṣṭe pāpake dṛṣṭigate utkṣipyate / evaṃ saṃghena dharmatayā /
 
@@ -109,7 +109,7 @@ caraṃś cen nādhigaccheta śreyaḥ sadṛśam ātmanaḥ /
 ekacaryāṃ dṛḍhāṃ kuryān nāsti bāle sahāyatā //
 
 ekasya caritaṃ śreyo na tu bāle sahāyatā /  
-alpotsukaś cared eko mātaṅgāraṇyanāgavat\* //[^2]
+alpotsukaś cared eko mātaṅgāraṇyanāgavat\* //
 
 evam ukte kośāmbakā bhikṣavo bhagavantam idam avocan\* / dharmasvāmī bhagavān dharmasvāmī sugataḥ / ete 'smākaṃ vakṣyanti duruktāni durbhāṣitāni / vayam eṣāṃ kimarthaṃ marṣayāma iti / atha bhagavāṃs teṣāṃ bhikṣūṇāṃ tayā īryayā caryayā vipratipattyā anāttamanā anabhirāddhas tata eva ṛddhyā upari vihāyasā pra*krānto* yena śrāvastī tena cārikāṃ prakrānto 'nupūrveṇa śrāvastīm anuprāptaḥ / śrāvastyāṃ viharati jetavane 'nāthapiṇḍadasyārāme / tatra svid bhagavati prakrānte kośāmbakānāṃ bhikṣūṇāṃ vaiśālakānāṃ ca bhikṣūṇām evaṃrūpaḥ īryāpathaḥ saṃvṛttaḥ / pūrvabhakte 'pi piṇḍapātaṃ praviśanti paścādbhakte dvāraṃ baddhvā kalahaṃ kurvanti /
 
@@ -166,7 +166,3 @@ saṃghasāmagrīdattakasyāhaṃ bhikṣor āsamudācārikān dharmān prajñap
 yasya saṃghena sāmagrīdattakasya bhikṣoḥ sāmagrīpoṣadho datto bhavati tena sārdhaṃ saṃghenaikatye niṣadya poṣadhaḥ kartavyaḥ pravāraṇā jñaptiḥ jñaptidvitīyaṃ jñapticaturthaṃ karma / nātra kaukṛtyaṃ karaṇīyam\* / vyagrāḥ kurvanti sātisārā bhavanti / na ca punar bhikṣuṇā apoṣadhe poṣadham āgamayati / sātisāro bhavati / sthāpayitvā maṅgalyapoṣadhaṃ sāmagrīpoṣadhaṃ vā /
 
 kośāmbakavastu samāptam\* //
-
-[^1]: 
-
-[^2]: 

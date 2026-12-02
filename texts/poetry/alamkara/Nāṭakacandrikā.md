@@ -725,7 +725,8 @@ vidūre kaṃsārir mukuṭita-śikhaṇḍāvalir asau pure gaurāṅgībhiḥ 
 
 (iti sābhyasūyaṃ punar nirūpya, sakhedam)
 
-na kānto'yaṃ śaṅke surapatidhanur dhāma-madhuras taḍil-lekhāhārī girim avalalambe jaladharaḥ || (3.40)
+na kānto'yaṃ śaṅke surapatidhanur dhāma-madhuras  
+taḍil-lekhāhārī girim avalalambe jaladharaḥ || (3.40)
 
 atra punar jaladharatayā viśeṣa-jñānāt puṣpam |
 
@@ -1139,7 +1140,9 @@ yathā tatraivāṣṭame -
 
 kṛṣṇaḥ (savismayam) ko'yaṃ mādhuryeṇa mamāpi mano haran maṇi-kuḍyam avaṣṭambya puro virājate | (punar nibhālya) hanta katham atrāham eva pratibimbito'smi | (iti sautsukyam)
 
-aparikalita-pūrvaḥ kaś camatkāra-kārī sphurati mama garīyān eṣa mādhurya-pūraḥ | ayam aham api hanta prekṣya yaṃ lubdha-cetāḥ sarabhasam upabhoktuṃ kāmaye rādhikeva ||8.34|
+aparikalita-pūrvaḥ kaś camatkāra-kārī sphurati mama garīyān eṣa mādhurya-pūraḥ | ayam aham api hanta prekṣya yaṃ lubdha-cetāḥ
+
+sarabhasam upabhoktuṃ kāmaye rādhikeva ||8.34|
 
 atra vismayena nija-rūpa-ślāghanaṃ vivalanam |
 
@@ -1537,9 +1540,13 @@ iṣṭārtha-siddhi-paryantā cintā dhīr iti kathyate // 137 //
 
 yathā dvitīye --
 
-rādhikā - kundalade! ppasīda anukampehi | ajja sā kkhu sāmalā komudī jeṇa pīdā | tā jebba puṇṇavantaṃ appaṇo vāmaloaṇaṃcalaṃ ettha khiṇṇe manda-bhāiṇi jaṇe khaṇaṃ appehi | [kundalate! prasīda anukampaya | adya sā khalu śyāmalā kaumudī yena pītā | tam eva puṇyavantam ātmano vāmalocanāñcalam etasmin khinne manda-bhāgini jane kṣaṇam arpaya |] 38
+rādhikā - kundalade! ppasīda anukampehi | ajja sā kkhu sāmalā komudī jeṇa pīdā | tā jebba puṇṇavantaṃ appaṇo vāmaloaṇaṃcalaṃ ettha khiṇṇe manda-bhāiṇi jaṇe khaṇaṃ appehi | [kundalate! prasīda anukampaya | adya sā khalu śyāmalā kaumudī yena pītā | tam eva puṇyavantam ātmano vāmalocanāñcalam etasmin
 
-kundalatā - (sāsūyam ivālokya) alaṃ para-purise giñcantīhiṃ tumhehiṃ saṃbhāsaṇeṇa (iti dhāvantī jaṭilām upetya) ajje! kahaṃ paḍhamaṃ brahmaṇaṃ ṇa maggesi, jo kkhu suraṃ puābaissadi | [alaṃ para-puruṣe gṛdhyantībhir yuṣmābhiḥ sambhāṣaṇena | ārye kathaṃ prathamaṃ brāhmaṇaṃ na mṛgayase, yaḥ khalu sūryaṃ pūjāpayiṣyati |] 39
+khinne manda-bhāgini jane kṣaṇam arpaya |] 38
+
+kundalatā - (sāsūyam ivālokya) alaṃ para-purise giñcantīhiṃ tumhehiṃ saṃbhāsaṇeṇa (iti dhāvantī jaṭilām upetya) ajje! kahaṃ paḍhamaṃ brahmaṇaṃ ṇa maggesi, jo kkhu suraṃ puābaissadi | [alaṃ para-puruṣe gṛdhyantībhir yuṣmābhiḥ sambhāṣaṇena | ārye kathaṃ prathamaṃ brāhmaṇaṃ na mṛgayase, yaḥ khalu sūryaṃ
+
+pūjāpayiṣyati |] 39
 
 jaṭilā - bacche, saccaṃ kahesi | tā pasīda | āṇehi ekkaṃ biakkhaṇaṃ bamhaṇam | [vatse, satyaṃ kathayasi | tasmāt prasīda | ānayaikaṃ vicakṣaṇaṃ brāhmaṇam |] 40
 
@@ -1564,7 +1571,9 @@ svajīvita-nirākāṅkṣo vyāpāraḥ sāhasaṃ bhavet // 139 //
 
 yathā daśame -
 
-rādhikā (sakhedam ātmagatam) sāhu re kīra sāhu | bāṭṭhaṃ aṇuggahidamhi, tā dāṇiṃ dullahā-hiṭṭhadāṇadacchiṇaṃ titthavaraṃ kāliadehaṃ ppavisiya appāṇaṃ sappāṇaṃ turiaṃ ubahirassam | [sādhu re kīra sādhu | bāḍhaṃ anugṛhītāsmi, tad idānīṃ durlabhābhīṣṭha-dāna-dakṣiṇaṃ tīrtha-varaṃ kāliya-hradaṃ praviśya ātmānaṃ sarpebhyas tvaritam upahariṣyāmi |] 98
+rādhikā (sakhedam ātmagatam) sāhu re kīra sāhu | bāṭṭhaṃ aṇuggahidamhi, tā dāṇiṃ dullahā-hiṭṭhadāṇadacchiṇaṃ titthavaraṃ kāliadehaṃ ppavisiya appāṇaṃ sappāṇaṃ turiaṃ ubahirassam | [sādhu re kīra sādhu | bāḍhaṃ anugṛhītāsmi, tad idānīṃ durlabhābhīṣṭha-dāna-dakṣiṇaṃ tīrtha-varaṃ kāliya-hradaṃ praviśya
+
+ātmānaṃ sarpebhyas tvaritam upahariṣyāmi |] 98
 
 atra rādhāyāḥ kāliya-hrada-praveśaḥ sāhasam |
 
@@ -1795,11 +1804,15 @@ vākyaṃ yad-gūḍha-tulyārthaṃ tad udāharaṇaṃ matam // 158 //
 
 yathā dvitīye -
 
-kundalatā (sasmitam) rāhi, dehi me pāritosiaṃ, yaṃ suṭṭhu dullahaṃ de abbhatthidaṃ mae ṇibbāhidam | [rādhe, dehi me pāritoṣikam | yat suṣṭhu durlabhaṃ te'bhyarthitaṃ mayā nirvāhitam |] 80
+kundalatā (sasmitam) rāhi, dehi me pāritosiaṃ, yaṃ suṭṭhu dullahaṃ de abbhatthidaṃ mae ṇibbāhidam | [rādhe, dehi me pāritoṣikam | yat suṣṭhu durlabhaṃ
+
+te'bhyarthitaṃ mayā nirvāhitam |] 80
 
 rādhikā (vakram avekṣya) kundaladie, kiṃ me abbhatthidaṃ? [kundalate, kiṃ me'bhyarthitam?] 81
 
-kundalatā - aī, kīsa bhuaṃ bhaṃguresi, jaa sūrārāhaṇaṃ bhaṇāmi | [ayi, kasmād bhruvaṃ bhaṅgurayasi, yat sūryārādhanaṃ bhaṇāmi |] 82
+kundalatā - aī, kīsa bhuaṃ bhaṃguresi, jaa sūrārāhaṇaṃ bhaṇāmi | [ayi, kasmād
+
+bhruvaṃ bhaṅgurayasi, yat sūryārādhanaṃ bhaṇāmi |] 82
 
 atra kundalatā bhaṇitasya sābhiprāya-gūḍhārthatayā udāharaṇam |
 
@@ -1962,7 +1975,9 @@ udeti hari-vaktrendau syandate katham anyathā || 9.13
 
 atra syandanānyathānupapattyā netrasya candrakāntamayatvaa-kalpanād iyam arthāpattiḥ | yathā vā daśame -
 
-candrāvalī - dea! tuhma vilāsa sokkhāṇaṃ bāhādeṇa kida mahāparāhamhi | tā kāruṇṇeṇa āṇabehi jadhā goṭhṭhabaiṇo goṭṭhaṃ gadua basaṃtī tumaṃ suhiṇaṃ karemi | [deva! tava vilāsasaukhyānāṃ vyāghātena kṛta-mahāparādhāsmi | tat kāruṇyena ājñāpaya yathā goṣṭhapater goṣṭhaṃ gatvā vasantī tvāṃ sukhinaṃ karomi | 102
+candrāvalī - dea! tuhma vilāsa sokkhāṇaṃ bāhādeṇa kida mahāparāhamhi | tā kāruṇṇeṇa āṇabehi jadhā goṭhṭhabaiṇo goṭṭhaṃ gadua basaṃtī tumaṃ suhiṇaṃ karemi | [deva! tava vilāsasaukhyānāṃ vyāghātena kṛta-mahāparādhāsmi | tat kāruṇyena ājñāpaya yathā goṣṭhapater goṣṭhaṃ gatvā vasantī tvāṃ sukhinaṃ
+
+karomi | 102
 
 atra goṣṭha-gamanārthasyānupapattyā satyā-saṅgama-niṣedhaḥ prakalpyate |
 
@@ -2113,13 +2128,18 @@ guṇān vā kīrtayan doṣaṃ darśayed garhaṇaṃ hi tat // 174 //
 
 trtrādyaṃ yathā saptame,
 
-mādhavī - dea, kaṭorappā esā bhaṭṭi-dāriā suṭṭhu tābaṃ soḍhuṃ pāredi jaṃ tumha paccakkhaṃ ccea caṃdabhāāmaṃdire jalaṃtaṃ jalana-kuṃḍaṃ jala-keli-kuṇḍaṃ biṇṇādabadī | [deva, kaṭhorātmaiṣā bhartṛdārikā suṣṭhu tāpaṃ soḍhuṃ pārayati tat tava pratyakṣam eva candrabhāgā-mandire jvalantaṃ jvalanta-kuṇḍaṃ jala-keli-kuṇḍaṃ vijñātavatī |] 149
+mādhavī - dea, kaṭorappā esā bhaṭṭi-dāriā suṭṭhu tābaṃ soḍhuṃ pāredi jaṃ tumha paccakkhaṃ ccea caṃdabhāāmaṃdire jalaṃtaṃ jalana-kuṃḍaṃ jala-keli-kuṇḍaṃ biṇṇādabadī | [deva, kaṭhorātmaiṣā bhartṛdārikā suṣṭhu tāpaṃ soḍhuṃ pārayati tat tava pratyakṣam eva candrabhāgā-mandire jvalantaṃ jvalanta-kuṇḍaṃ
 
-kṛṣṇaḥ (svagatam) - mādhavi, sādhu sādhu yad atra snehātirekaṃ sūcayantī samaye sakhya-sevāṃ vitanoṣi | 150
+jala-keli-kuṇḍaṃ vijñātavatī |] 149
+
+kṛṣṇaḥ (svagatam) - mādhavi, sādhu sādhu yad atra snehātirekaṃ sūcayantī samaye  
+sakhya-sevāṃ vitanoṣi | 150
 
 atra kaṭhorādi-rūpasya doṣasya kathanam api kṛṣṇa-viṣayānurāga-guṇa-kīrtanatayā paryavasitam | dvitīyaṃ yathā caturthe -
 
-kundalatā - bīrāhimaṇṇo, puṇṇabadī me sahī rāhā | jāe dakkhiṇā saccabādiṇī siṇiddhā tumha mādā sussū laddhā | [vīrābhimanyo! puṇyavatī me sakhī rādhā, yayā dakṣiṇā satyavādinī snigdhā tava mātā śvaśrūr labdhā |] 133
+kundalatā - bīrāhimaṇṇo, puṇṇabadī me sahī rāhā | jāe dakkhiṇā saccabādiṇī siṇiddhā tumha mādā sussū laddhā | [vīrābhimanyo! puṇyavatī me sakhī rādhā,
+
+yayā dakṣiṇā satyavādinī snigdhā tava mātā śvaśrūr labdhā |] 133
 
 atra guṇakīrtanam apy arthato doṣa iti garhaṇam |
 
@@ -2203,7 +2223,9 @@ anukta-siddhir eṣā syād ity āha bharato muniḥ // 178 //
 
 yathā caturthe - rādhā
 
-halā labaṃga-kuḍuṅge āharantī tumaṃ buṃdāaṇa-bāsiṇā matta-kalahindeṇa āadua hattheṇa gahīdahatthāsi saṃbuttā | tado saṃbhamena ghusmantīe tuha haḍheṇa oṭṭha-pallaaṃ ḍaṃsanteṇa tinā bāme tthabaasmi phurantatikkhakāmaṅkusaṃ kara-pukkharaṃ | [halā lavaṅga-kuñje āharantī tvaṃ vṛndāvana-vāsinā matta-kalabhendreṇa āgatya hastena gṛhīta-hastāsi saṃvṛttā | tataḥ sambhramena ghūrṇantyas tava haṭheṇa oṣṭha-pallavaṃ daṃśatā tena vāme stavake sphurat-tīkṣṇa-kāmāṅkuśaṃ kara-puṣkaram |] 91
+halā labaṃga-kuḍuṅge āharantī tumaṃ buṃdāaṇa-bāsiṇā matta-kalahindeṇa āadua hattheṇa gahīdahatthāsi saṃbuttā | tado saṃbhamena ghusmantīe tuha haḍheṇa oṭṭha-pallaaṃ ḍaṃsanteṇa tinā bāme tthabaasmi phurantatikkhakāmaṅkusaṃ kara-pukkharaṃ | [halā lavaṅga-kuñje āharantī tvaṃ vṛndāvana-vāsinā matta-kalabhendreṇa āgatya hastena gṛhīta-hastāsi saṃvṛttā | tataḥ sambhramena ghūrṇantyas tava haṭheṇa oṣṭha-pallavaṃ daṃśatā tena vāme stavake
+
+sphurat-tīkṣṇa-kāmāṅkuśaṃ kara-puṣkaram |] 91
 
 atrānuktasyāpi stane nakharārpaṇasya bodhād anukta-siddhiḥ |
 
@@ -2482,7 +2504,8 @@ vrīḍā-heturbhir anyaiś ca bībhataiś ca vinā kṛtaḥ // 217 //
 
 anta-niṣkrānta-nikhila-pātro'ṅka iti kīrtitaḥ |
 
-atha garbhāṅkaḥ aṅka-prasaṅgād garbhāṅka-lakṣaṇaṃ vakṣyate mayā // 218 //
+atha garbhāṅkaḥ  
+aṅka-prasaṅgād garbhāṅka-lakṣaṇaṃ vakṣyate mayā // 218 //
 
 aṅkasya madhye yo'ṅkaḥ syād asau garbhāṅka īritaḥ |  
 vastu-sūcaka-nāndīko diṅ-mātra-mukha-saṅgataḥ // 219 //

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_dhanaMjaya-dazarUpaka-1-4
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dhanaMjaya-dazarUpaka-1-4.xml
 author: Dhanaṃjaya
-source_edition: 'Fitz-Edward Hall: The Daśa-rūpa, or Hindu canons of dramaturgy, by Dhanañjaya ; with the exposition of Dhanika, the Avaloka. Calcutta : Baptist Mission Press 1865 (Bibliotheca Indica, 36)'
+source_edition: 'Fitz-Edward Hall: The Daśa-rūpa, or Hindu canons of dramaturgy, by Dhanañjaya; with the exposition of Dhanika, the Avaloka. Calcutta: Baptist Mission Press 1865 (Bibliotheca Indica, 36)'
 contributors:
 - 'data entry: Masahiro Takano'
 - 'contribution to GRETIL: Masahiro Takano'

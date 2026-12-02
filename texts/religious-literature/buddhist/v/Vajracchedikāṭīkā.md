@@ -9,6 +9,7 @@ gretil_id: sa_kamalazIla-vajracchedikATIkA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kamalazIla-vajracchedikATIkA.xml
 author: Kamalaśīla
 source_edition: 'Pema Tendzin: Prajñāpāramitāvajracchedikāsūtram, with Prajñāpāramitāvajracchedikāṭīkā of Acārya Kamalaśīla. Sarnath 1994 (Bibliotheca Indo-Tibetica, 29).'
+content_note: The Sanskrit is a restoration from the Tibetan translation, as the closing colophon says.
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

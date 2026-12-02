@@ -9,8 +9,8 @@ gretil_id: sa_vAgbhaTa-aSTAGgahRdayasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAgbhaTa-aSTAGgahRdayasUtra.xml
 author: Vāgbhaṭa
 contributors:
-- 'data entry: R. P. Das'
-- 'contribution to GRETIL: R. P. Das'
+- 'data entry: R. P. Das, R. E. Emmerick'
+- 'contribution to GRETIL: R. P. Das, R. E. Emmerick'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -174,7 +174,9 @@ granthy-ādau kṣudra-rogeṣu guhya-roge pṛthag dvayam || 47 ||
 viṣe bhujaṅge kīṭeṣu mūṣakeṣu rasāyane |  
 catvāriṃśo 'n-apatyānām adhyāyo bīja-poṣaṇaḥ || 48 ||
 
-1.48dv adhyāyo bīja-poṣaṇe ity adhyāya-śataṃ viṃśaṃ ṣaḍbhiḥ sthānair udīritam || 48ū̆ ||
+1.48dv adhyāyo bīja-poṣaṇe
+
+ity adhyāya-śataṃ viṃśaṃ ṣaḍbhiḥ sthānair udīritam || 48ū̆ ||
 
 Sūtrasthāna  
 brāhme muhūrta uttiṣṭhet svastho rakṣārtham āyuṣaḥ |  
@@ -530,7 +532,9 @@ nityaṃ sarva-rasābhyāsaḥ sva-svādhikyam ṛtāv ṛtau || 57 ||
 ṛtvor antyādi-saptāhāv ṛtu-saṃdhir iti smṛtaḥ |  
 tatra pūrvo vidhis tyājyaḥ sevanīyo 'paraḥ kramāt || 58 ||
 
-3.58av ṛtvor antyādi-saptāhād a-sātmya-jā hi rogāḥ syuḥ sahasā tyāga-śīlanāt || 58ū̆ ||
+3.58av ṛtvor antyādi-saptāhād
+
+a-sātmya-jā hi rogāḥ syuḥ sahasā tyāga-śīlanāt || 58ū̆ ||
 
 Sūtrasthāna  
 vegān na dhārayed vāta-viṇ-mūtra-kṣava-tṛṭ-kṣudhām |  
@@ -1114,7 +1118,7 @@ vesavāro guruḥ snigdho balopacaya-vardhanaḥ |
 mudgādi-jās tu guravo yathā-dravya-guṇānugāḥ || 41 ||
 
 kukūla-karpara-bhrāṣṭra-kandv-aṅgāra-vipācitān |  
-eka-yonīō̃ laghūn vidyād apūpān uttarottaram || 42 ||
+eka-yonīl̐ laghūn vidyād apūpān uttarottaram || 42 ||
 
 6.42av kukūla-kharpara-bhrāṣṭra- 6.42bv -kaṭv-aṅgāra-vipācitān 6.42dv
 
@@ -2694,7 +2698,7 @@ pūrva-jāḥ pūrva-rūpākhyā jātāḥ paścād upadravāḥ || 60 ||
 yathā-sva-janmopaśayāḥ sva-tantrāḥ spaṣṭa-lakṣaṇāḥ |  
 viparītās tato 'nye tu vidyād evaṃ malān api || 61 ||
 
-tāō̃ lakṣayed avahito vikurvāṇān prati-jvaram |  
+tāl̐ lakṣayed avahito vikurvāṇān prati-jvaram |  
 teṣāṃ pradhāna-praśame praśamo '-śāmyatas tathā || 62 ||
 
 paścāc cikitset tūrṇaṃ vā bala-vantam upadravam |  
@@ -2753,9 +2757,13 @@ bhedā dvi-ṣaṣṭir nirdiṣṭās tri-ṣaṣṭiḥ svāsthya-kāraṇam |
 
 saṃsargād rasa-rudhirādibhis tathaiṣāṃ || 78c ||
 
-12.78cv saṃsargād rasa-rudhirādibhis tathaitān doṣāṃs tu kṣaya-sama-tā-vivṛddhi-bhedaiḥ || 78d ||
+12.78cv saṃsargād rasa-rudhirādibhis tathaitān
 
-12.78dv doṣāṇāṃ kṣaya-sama-tā-vivṛddhi-bhedaiḥ ānantyaṃ tara-tama-yogataś ca yātān || 78e ||
+doṣāṃs tu kṣaya-sama-tā-vivṛddhi-bhedaiḥ || 78d ||
+
+12.78dv doṣāṇāṃ kṣaya-sama-tā-vivṛddhi-bhedaiḥ
+
+ānantyaṃ tara-tama-yogataś ca yātān || 78e ||
 
 jānīyād avahita-mānaso yathā-svam || 78f ||
 
@@ -3230,11 +3238,15 @@ plakṣāmra-vañjula-piyāla-palāśa-nandī-kolī-kadamba-viralā-madhukaṃ m
 nyagrodhādir gaṇo vraṇyaḥ saṃgrāhī bhagna-sādhanaḥ |  
 medaḥ-pittāsra-tṛḍ-dāha-yoni-roga-nibarhaṇaḥ || 42 ||
 
-15.42av nyagrodhādir gaṇo varṇyaḥ 15.42dv -yoni-doṣa-nibarhaṇaḥ elā-yugma-turuṣka-kuṣṭha-phalinī-māṃsī-jala-dhyāmakaṃ || 43a ||
+15.42av nyagrodhādir gaṇo varṇyaḥ 15.42dv -yoni-doṣa-nibarhaṇaḥ
+
+elā-yugma-turuṣka-kuṣṭha-phalinī-māṃsī-jala-dhyāmakaṃ || 43a ||
 
 spṛkkā-coraka-coca-pattra-tagara-sthauṇeya-jātī-rasāḥ || 43b ||
 
-15.43bv -spṛkkā-coraka-coca-pattra-tagara-sthauṇeya-jātī-rasāḥ śuktir vyāghranakho 'marāhvam aguruḥ śrīvāsakaḥ kuṅkumaṃ || 43c ||
+15.43bv -spṛkkā-coraka-coca-pattra-tagara-sthauṇeya-jātī-rasāḥ
+
+śuktir vyāghranakho 'marāhvam aguruḥ śrīvāsakaḥ kuṅkumaṃ || 43c ||
 
 15.43cv śuktir vyāghranakho 'marāhvam aguruḥ śrīvāsakaṃ kuṅkumaṃ  
 15.43cv śukti-vyāghranakhau surāhvam aguruḥ śrīveṣṭakaḥ kuṅkumaṃ  
@@ -3253,7 +3265,9 @@ varṇa-prasādanaḥ kaṇḍū-piṭikā-koṭha-nāśanaḥ || 44 ||
 
 bastāntrī vyādhighāto bahala-bahu-rasas tīkṣṇavṛkṣāt phalāni || 45c ||
 
-15.45cv bastāntrī vyādhighāto bahula-bahu-rasas tīkṣṇavṛkṣāt phalāni śyāmādyo hanti gulmaṃ viṣama-ruci-kaphau hṛd-rujaṃ mūtra-kṛcchram || 45d ||
+15.45cv bastāntrī vyādhighāto bahula-bahu-rasas tīkṣṇavṛkṣāt phalāni
+
+śyāmādyo hanti gulmaṃ viṣama-ruci-kaphau hṛd-rujaṃ mūtra-kṛcchram || 45d ||
 
 trayas-triṃśad iti proktā vargās teṣu tv a-lābhataḥ |  
 yuñjyāt tad-vidham anyac ca dravyaṃ jahyād a-yaugikam || 46 ||
@@ -3592,7 +3606,9 @@ brahma-dakṣāśvi-rudrendra-bhū-candrārkānilānalāḥ |
 rasāyanam ivarṣīṇām a-marāṇām ivāmṛtam |  
 sudhevottama-nāgānāṃ bhaiṣajyam idam astu te || 17 ||
 
-18.17av rasāyanam ivarṣīṇāṃ 18.17bv devānām amṛtaṃ yathā namo bhaga-vate bhaiṣajya-gurave vaiḍūrya-prabha-rājāya || 17+1 ||
+18.17av rasāyanam ivarṣīṇāṃ 18.17bv devānām amṛtaṃ yathā
+
+namo bhaga-vate bhaiṣajya-gurave vaiḍūrya-prabha-rājāya || 17+1 ||
 
 tathā-gatāyārhate samyak-saṃbuddhāya || 17+2 ||
 
@@ -3758,7 +3774,9 @@ malo hi dehād utkleśya hriyate vāsaso yathā || 58 ||
 sneha-svedais tathotkliṣṭaḥ śodhyate śodhanair malaḥ |  
 sneha-svedāv an-abhyasya kuryāt saṃśodhanaṃ tu yaḥ || 59 ||
 
-18.59av sneha-svedais tathotkleśya 18.59bv hriyate śodhanair malaḥ dāru śuṣkam ivān-āme śarīraṃ tasya dīryate || 59ū̆ab ||
+18.59av sneha-svedais tathotkleśya 18.59bv hriyate śodhanair malaḥ
+
+dāru śuṣkam ivān-āme śarīraṃ tasya dīryate || 59ū̆ab ||
 
 buddhi-prasādaṃ balam indriyāṇāṃ dhātu-sthira-tvaṃ jvalanasya dīptim |  
 cirāc ca pākaṃ vayasaḥ karoti saṃśodhanaṃ samyag-upāsyamānam || 60ū̆ ||
@@ -4081,7 +4099,9 @@ nāsā hi śiraso dvāraṃ tena tad vyāpya hanti tān || 1 ||
 virecanaṃ bṛṃhaṇaṃ ca śamanaṃ ca tri-dhāpi tat |  
 virecanaṃ śiraḥ-śūla-jāḍya-syanda-galāmaye || 2 ||
 
-20.2bv śamanaṃ ca tri-dhā bhavet marśa-dhmānāvapīḍākhyais tat punaḥ ṣaḍ-vidhaṃ smṛtam || 2.1+1 ||
+20.2bv śamanaṃ ca tri-dhā bhavet
+
+marśa-dhmānāvapīḍākhyais tat punaḥ ṣaḍ-vidhaṃ smṛtam || 2.1+1 ||
 
 20.2.1+1av marśa-dhmānāvapīḍākhyāt  
 śopha-gaṇḍa-kṛmi-granthi-kuṣṭhāpasmāra-pīnase |  
@@ -4553,7 +4573,9 @@ dakṣiṇāṅguṣṭhakenākṣi tato vāmaṃ sa-vāsasā |
 vartma-prāpto 'ñjanād doṣo rogān kuryād ato 'nya-thā |  
 kaṇḍū-jāḍye 'ñjanaṃ tīkṣṇaṃ dhūmaṃ vā yojayet punaḥ || 30 ||
 
-23.30av vartma-prāptāñjanād doṣo 23.30bv rogān kuryāt tato 'nya-thā tīkṣṇāñjanābhitapte tu cūrṇaṃ pratyañjanaṃ himam || 30ū̆ab ||
+23.30av vartma-prāptāñjanād doṣo 23.30bv rogān kuryāt tato 'nya-thā
+
+tīkṣṇāñjanābhitapte tu cūrṇaṃ pratyañjanaṃ himam || 30ū̆ab ||
 
 23.30ū̆av tīkṣṇāñjanāti-tapte tu 23.30ū̆av tīkṣṇāñjanāti-yoge tu 23.30ū̆bv cūrṇaṃ pratyañjanaṃ hitam
 
@@ -5559,7 +5581,7 @@ bhojanair upanāhaiś ca nāti-vraṇa-virodhibhiḥ || 48 ||
 
 29.48dv nāti-vraṇa-viśodhibhiḥ  
 sadyaḥ sadyo-vraṇān sīvyed vivṛtān abhighāta-jān |  
-medo-jāō̃ likhitān granthīn hrasvāḥ pālīś ca karṇayoḥ || 49 ||
+medo-jāl̐ likhitān granthīn hrasvāḥ pālīś ca karṇayoḥ || 49 ||
 
 śiro-'kṣi-kūṭa-nāsauṣṭha-gaṇḍa-karṇoru-bāhuṣu |  
 grīvā-lalāṭa-muṣka-sphiṅ-meḍhra-pāyūdarādiṣu || 50 ||
@@ -5894,7 +5916,7 @@ atrārthāḥ sūtritāḥ sūkṣmāḥ pratanyante hi sarvataḥ || 53 ||
 
 30.53cv atrārthāḥ sūcitāḥ sūkṣmāḥ
 
-”ārīrasthāna  
+Śārīrasthāna  
 śuddhe śukrārtave sat-tvaḥ sva-karma-kleśa-coditaḥ |  
 garbhaḥ saṃpadyate yukti-vaśād agnir ivāraṇau || 1 ||
 
@@ -6005,9 +6027,13 @@ prāg dakṣiṇena pādena śayyāṃ mauhūrtikājñayā || 31 ||
 ārohet strī tu vāmena tasya dakṣiṇa-pārśvataḥ |  
 taila-māṣottarāhārā tatra mantr aṃ prayojayet || 32 ||
 
-1.32av ārohet strī ca vāmena āhir asy āyur asi sarvataḥ pratiṣṭhāsi || 32+1a ||
+1.32av ārohet strī ca vāmena
 
-1.32+1av ahir asi sarvataḥ pratiṣṭhāsi dhātā tvāṃ dadhātu vidhātā tvāṃ dadhātu || 32+1b ||
+āhir asy āyur asi sarvataḥ pratiṣṭhāsi || 32+1a ||
+
+1.32+1av ahir asi sarvataḥ pratiṣṭhāsi
+
+dhātā tvāṃ dadhātu vidhātā tvāṃ dadhātu || 32+1b ||
 
 brahma-varcasā bhaveti || 32+1c ||
 
@@ -6252,7 +6278,7 @@ evaṃ ca māsād adhy-ardhān muktāhārādi-yantraṇā || 100 ||
 
 gata-sūtābhidhānā syāt punar ārtava-darśanāt || 100ū̆ab ||
 
-”ārīrasthāna  
+Śārīrasthāna  
 garbhiṇyāḥ parihāryāṇāṃ sevayā rogato 'tha-vā |  
 puṣpe dṛṣṭe 'tha-vā śūle bāhyāntaḥ snigdha-śītalam || 1 ||
 
@@ -6465,7 +6491,7 @@ garbhākṛti-tvāt kaṭukoṣṇa-tīkṣṇaiḥ srute punaḥ kevala eva rak
 garbhaṃ jaḍā bhūta-hṛtaṃ vadanti mūrter na dṛṣṭaṃ haraṇaṃ yatas taiḥ |  
 ojo-'śana-tvād atha-vā-vyavasthair bhūtair upekṣyeta na garbha-mātā || 62 ||
 
-”ārīrasthāna  
+Śārīrasthāna  
 śiro 'ntar-ādhir dvau bāhū sakthinīti samāsataḥ |  
 ṣaḍ-aṅgam aṅgaṃ pratyaṅgaṃ tasyākṣi-hṛdayādikam || 1 ||
 
@@ -6889,7 +6915,7 @@ sat-tva-vāṃs tapyamānas tu rājaso naiva tāmasaḥ || 119 ||
 dāna-śīla-dayā-satya-brahma-carya-kṛta-jña-tāḥ |  
 rasāyanāni maitrī ca puṇyāyur-vṛddhi-kṛd gaṇaḥ || 120 ||
 
-”ārīrasthāna  
+Śārīrasthāna  
 saptottaraṃ marma-śataṃ teṣām ekā-daśādiśet |  
 pṛthak sakthnos tathā bāhvos trīṇi koṣṭhe navorasi || 1 ||
 
@@ -7145,7 +7171,7 @@ rogā marmāśrayās tad-vat prakrāntā yatnato 'pi ca || 70 ||
 
 4.70cv rogā marmāśritās tad-vat
 
-”ārīrasthāna  
+Śārīrasthāna  
 puṣpaṃ phalasya dhūmo 'gner varṣasya jala-dodayaḥ |  
 yathā bhaviṣyato liṅgaṃ riṣṭaṃ mṛtyos tathā dhruvam || 1 ||
 
@@ -7551,7 +7577,9 @@ yo vāta-jo na śūlāya syān na dāhāya pitta-jaḥ || 114 ||
 candanośīra-madirā-kuṇapa-dhvāṅkṣa-gandhayaḥ |  
 śaivāla-kukkuṭa-śikhā-kuṅkumāla-maṣī-prabhāḥ || 114.1+(1) ||
 
-5.114.1+(1)dv -naktamāla-maṣī-prabhāḥ 5.114.1+(1)dv -kunda-śāli-maya-prabhāḥ antar-dāhā nir-ūṣmaṇaḥ prāṇa-nāśa-karā vraṇāḥ || 114.1+(2)ab ||
+5.114.1+(1)dv -naktamāla-maṣī-prabhāḥ 5.114.1+(1)dv -kunda-śāli-maya-prabhāḥ
+
+antar-dāhā nir-ūṣmaṇaḥ prāṇa-nāśa-karā vraṇāḥ || 114.1+(2)ab ||
 
 kapha-jo na ca pūyāya marma-jaś ca ruje na yaḥ |  
 a-cūrṇaś cūrṇa-kīrṇābho yatrākasmāc ca dṛśyate || 115 ||
@@ -7612,7 +7640,7 @@ riṣṭa-jñānādṛtas tasmāt sarva-daiva bhaved bhiṣak || 131 ||
 maraṇaṃ prāṇināṃ dṛṣṭam āyuḥ-puṇyobhaya-kṣayāt |  
 tayor apy a-kṣayād dṛṣṭaṃ viṣamā-parihāriṇām || 132 ||
 
-”ārīrasthāna  
+Śārīrasthāna  
 pāṣaṇḍāśrama-varṇānāṃ sa-varṇāḥ karma-siddhaye |  
 ta eva viparītāḥ syur dūtāḥ karma-vipattaye || 1 ||
 
@@ -9446,7 +9474,9 @@ dhāraṇeraṇa-bhārādhva-viṣamāṅga-pravartanaiḥ || 28 ||
 kṣobhaṇaiḥ kṣubhito 'nyaiś ca kṣudrāntrāvayavaṃ yadā |  
 pavano vi-guṇī-kṛtya sva-niveśād adho nayet || 29 ||
 
-11.29cv pavano dvi-guṇī-kṛtya kuryād vaṅkṣaṇa-saṃdhi-stho granthy-ābhaṃ śvayathuṃ tadā || 30ab ||
+11.29cv pavano dvi-guṇī-kṛtya
+
+kuryād vaṅkṣaṇa-saṃdhi-stho granthy-ābhaṃ śvayathuṃ tadā || 30ab ||
 
 upekṣyamāṇasya ca muṣka-vṛddhim ādhmāna-ruk-stambha-vatīṃ sa vāyuḥ || 30cd ||
 
@@ -12035,7 +12065,7 @@ anu śāly-odanaṃ peyam vāta-pittānubandhini |
 catur-guṇāmbu-siddhaṃ vā chāgaṃ sa-guḍa-nāgaram || 36 ||
 
 pippalī-mūla-madhuka-guḍa-go-'śva-śakṛd-rasān |  
-hidhmābhiṣyanda-kāsa-ghnāō̃ lihyān madhu-ghṛtānvitān || 37 ||
+hidhmābhiṣyanda-kāsa-ghnāl̐ lihyān madhu-ghṛtānvitān || 37 ||
 
 go-gajāśva-varāhoṣṭra-khara-meṣāja-viḍ-rasam |  
 sa-madhv ekaika-śo lihyād bahu-śleṣmātha-vā pibet || 38 ||
@@ -12105,7 +12135,9 @@ sarveṣāṃ bṛṃhaṇe hy alpaḥ śakyaś ca prāya-śo bhavet || 58 ||
 nāty-arthaṃ śamane 'pāyo bhṛśo '-śakyaś ca karṣaṇe |  
 śamanair bṛṃhaṇaiś cāto bhūyiṣṭhaṃ tān upācaret || 59 ||
 
-4.59bv bhṛśo '-śakyaś ca karśane kāsa-śvāsa-kṣaya-cchardi-hidhmāś cānyo-'nya-bheṣajaiḥ || 59ū̆ab ||
+4.59bv bhṛśo '-śakyaś ca karśane
+
+kāsa-śvāsa-kṣaya-cchardi-hidhmāś cānyo-'nya-bheṣajaiḥ || 59ū̆ab ||
 
 Cikitsāsthāna  
 balino bahu-doṣasya snigdha-svinnasya śodhanam |  
@@ -12381,7 +12413,9 @@ gandha-mālyādikāṃ bhūṣām a-lakṣmī-nāśanīṃ bhajet || 82 ||
 suhṛdāṃ darśanaṃ gīta-vāditrotsava-saṃśrutiḥ |  
 vastayaḥ kṣīra-sarpīṃṣi madya-māṃsa-su-śīla-tā || 83 ||
 
-5.83dv madyaṃ māṃsaṃ su-śīla-tā daiva-vyapāśrayaṃ tat tad atharvoktaṃ ca pūjitam || 83ū̆ab ||
+5.83dv madyaṃ māṃsaṃ su-śīla-tā
+
+daiva-vyapāśrayaṃ tat tad atharvoktaṃ ca pūjitam || 83ū̆ab ||
 
 Cikitsāsthāna  
 āmāśayotkleśa-bhavāḥ prāyaś chardyo hitaṃ tataḥ |  
@@ -12467,7 +12501,9 @@ stambhana-bṛṃhaṇīyam
 sarpir-guḍā māṃsa-rasā ghṛtāni kalyāṇaka-try-ūṣaṇa-jīvanāni |  
 payāṃsi pathyopahitāni lehāś chardiṃ prasaktāṃ praśamaṃ nayanti || 24 ||
 
-6.24av sarpir guḍo māṃsa-rasā ghṛtāni iti chardi-cikitsitam atha hṛd-roga-cikitsitam || 24+1 ||
+6.24av sarpir guḍo māṃsa-rasā ghṛtāni
+
+iti chardi-cikitsitam atha hṛd-roga-cikitsitam || 24+1 ||
 
 hṛd-roge vāta-je tailaṃ mastu-sauvīra-takra-vat || 25 ||
 
@@ -12687,7 +12723,9 @@ tṛṣyan pūrvāmaya-kṣīṇo na labheta jalaṃ yadi || 83 ||
 maraṇaṃ dīrgha-rogaṃ vā prāpnuyāt tvaritaṃ tataḥ |  
 sātmyānna-pāna-bhaiṣajyais tṛṣṇāṃ tasya jayet purā || 84 ||
 
-6.84dv tṛṣṇāṃ tasya jayet puras tasyāṃ jitāyām anyo 'pi vyādhiḥ śakyaś cikitsitum || 84ū̆ab ||
+6.84dv tṛṣṇāṃ tasya jayet puras
+
+tasyāṃ jitāyām anyo 'pi vyādhiḥ śakyaś cikitsitum || 84ū̆ab ||
 
 Cikitsāsthāna  
 yaṃ doṣam adhikaṃ paśyet tasyādau pratikārayet |  
@@ -12963,7 +13001,9 @@ maṇi-kanaka-samutthair āvaneyair vicitraiḥ || 78a ||
 maṇi-kanaka-samutthaiḥ pāna-pātrair vicitraiḥ  
 sa-jala-vividha-lekha-kṣauma-vastrāvṛtāṅgaiḥ || 78b ||
 
-7.78bv sa-jala-vividha-bhakti-kṣauma-vastrāvṛtāṅgaiḥ api muni-jana-citta-kṣobha-saṃpādinībhiś || 78c ||
+7.78bv sa-jala-vividha-bhakti-kṣauma-vastrāvṛtāṅgaiḥ
+
+api muni-jana-citta-kṣobha-saṃpādinībhiś || 78c ||
 
 cakita-hariṇa-lola-prekṣaṇībhiḥ priyābhiḥ || 78d ||
 
@@ -13013,7 +13053,9 @@ pulakita-tanuṃ jāta-svedāṃ sa-kampa-payo-dharām || 87b ||
 
 yadi sa-rabhasaṃ sīdhor vāraṃ na pāyayate kṛtī || 87c ||
 
-7.87cv yadi sa-rabhasaṃ sīdhūdgāraṃ na pāyayate kṛtī kim anubhavati kleśa-prāyaṃ tato gṛha-tantra-tām || 87d ||
+7.87cv yadi sa-rabhasaṃ sīdhūdgāraṃ na pāyayate kṛtī
+
+kim anubhavati kleśa-prāyaṃ tato gṛha-tantra-tām || 87d ||
 
 7.87dv kim anubhavati kleśa-prāyāṃ vṛthā gṛha-tantra-tām  
 7.87dv kim anubhavati kleśa-prāyāṃ tadā gṛha-tantra-tām  
@@ -13607,7 +13649,9 @@ sarvaṃ ca kuryād yat proktam arśasāṃ gāḍha-varcasām || 144ab ||
 
 droṇe 'pāṃ pūti-valka-dvi-tulam atha pacet pāda-śeṣe ca tasmin || 144c ||
 
-8.144cv droṇe 'pāṃ pūti-valkaṃ dvi-tulam atha pacet pāda-śeṣe ca tasmin deyāśītir guḍasya pratanuka-rajaso vyoṣato 'ṣṭau palāni || 144d ||
+8.144cv droṇe 'pāṃ pūti-valkaṃ dvi-tulam atha pacet pāda-śeṣe ca tasmin
+
+deyāśītir guḍasya pratanuka-rajaso vyoṣato 'ṣṭau palāni || 144d ||
 
 etan māsena jātaṃ janayati paramām ūṣmaṇaḥ pakti-śaktiṃ || 144e ||
 
@@ -13631,7 +13675,9 @@ yuñjīta dvi-palair madā-madhuphalā-kharjūra-dhātrī-phalaiḥ || 149b ||
 
 pāṭhā-mādri-durālabhāmla-vidula-vyoṣa-tvag-elollakaiḥ || 149c ||
 
-8.149cv pāṭhā-mādri-durālabhāmla-vidula-vyoṣa-tvag-ellāllakaiḥ spṛkkā-kola-lavaṅga-vella-capalā-mūlāgnikaiḥ pālikaiḥ || 149d ||
+8.149cv pāṭhā-mādri-durālabhāmla-vidula-vyoṣa-tvag-ellāllakaiḥ
+
+spṛkkā-kola-lavaṅga-vella-capalā-mūlāgnikaiḥ pālikaiḥ || 149d ||
 
 guḍa-pala-śata-yojitaṃ nivāte nihitam idaṃ prapibaṃś ca pakṣa-mātrāt |  
 niśamayati gudāṅkurān sa-gulmān anala-balaṃ prabalaṃ karoti cāśu || 150 ||
@@ -13692,9 +13738,9 @@ sanne 'nale santi na santi dīpte rakṣed atas teṣu viśeṣato 'gnim || 164 
 
 Cikitsāsthāna  
 atīsāro hi bhūyiṣṭhaṃ bhavaty āmāśayānvayaḥ |  
-hatvāgniṃ vāta-je 'py asmāt prāk tasmiō̃ laṅghanaṃ hitam || 1 ||
+hatvāgniṃ vāta-je 'py asmāt prāk tasmil̐ laṅghanaṃ hitam || 1 ||
 
-9.1dv prāg asmiō̃ laṅghanaṃ hitam  
+9.1dv prāg asmil̐ laṅghanaṃ hitam  
 śūlānāha-prasekārtaṃ vāmayed atisāriṇam |  
 doṣāḥ saṃnicitā ye ca vidagdhāhāra-mūrchitāḥ || 2 ||
 
@@ -13848,7 +13894,9 @@ tad dhi vāta-jitām agryaṃ śūlaṃ ca vi-guṇo 'nilaḥ || 45 ||
 dhātv-antaropamardeddhaś calo vyāpī sva-dhāma-gaḥ |  
 tailaṃ mandānalasyāpi yuktyā śarma-karaṃ param || 46 ||
 
-9.46av dhātv-antaropamardād vai 9.46av dhātv-antaropamardena vāyv-āśaye sa-taile hi bimbiśir nāvatiṣṭhate || 46ū̆ab ||
+9.46av dhātv-antaropamardād vai 9.46av dhātv-antaropamardena
+
+vāyv-āśaye sa-taile hi bimbiśir nāvatiṣṭhate || 46ū̆ab ||
 
 kṣīṇe male svāyatana-cyuteṣu doṣāntareṣv īraṇa eka-vīre |  
 ko niṣṭanan prāṇiti koṣṭha-śūlī nāntar-bahis-taila-paro yadi syāt || 47 ||
@@ -15127,9 +15175,13 @@ sama-dharaṇa-ghṛtānām aṣṭamo hiṅgu-bhāgaḥ || 35b ||
 
 prathama-kavaḍa-bhojyaḥ sarpiṣā saṃprayukto || 35c ||
 
-14.35cv prathama-kavaḍa-bhojyaḥ sarpiṣā cūrṇako 'yaṃ janayati jaṭharāgniṃ vāta-gulmaṃ nihanti || 35d ||
+14.35cv prathama-kavaḍa-bhojyaḥ sarpiṣā cūrṇako 'yaṃ
 
-14.35dv janayati bhṛśam agniṃ vāta-gulmaṃ nihanti hiṅgūgrā-viḍa-śuṇṭhy-ajāji-vijayā-vāṭyābhidhānāmayaiś || 36a ||
+janayati jaṭharāgniṃ vāta-gulmaṃ nihanti || 35d ||
+
+14.35dv janayati bhṛśam agniṃ vāta-gulmaṃ nihanti
+
+hiṅgūgrā-viḍa-śuṇṭhy-ajāji-vijayā-vāṭyābhidhānāmayaiś || 36a ||
 
 cūrṇaḥ kumbha-nikumbha-mūla-sahitair bhāgottaraṃ vardhitaiḥ || 36b ||
 
@@ -15153,7 +15205,9 @@ dagdhvā vicūrṇya dadhi-mastu-yutaṃ prayojyaṃ || 38c ||
 
 gulmodara-śvayathu-pāṇḍu-gudodbhaveṣu || 38d ||
 
-14.38dv gulmodara-śvayathu-pāṇḍu-gadodbhaveṣu hiṅgu-tri-guṇaṃ saindhavam asmāt tri-guṇaṃ ca tailam airaṇḍam || 39ab ||
+14.38dv gulmodara-śvayathu-pāṇḍu-gadodbhaveṣu
+
+hiṅgu-tri-guṇaṃ saindhavam asmāt tri-guṇaṃ ca tailam airaṇḍam || 39ab ||
 
 tat tri-guṇa-laśuna-rasaṃ gulmodara-vardhma-śūla-ghnam |  
 mātuluṅga-raso hiṅgu dāḍimaṃ viḍa-saindhavam || 40 ||
@@ -16211,7 +16265,9 @@ grāmyāb-jānūpaṃ piśitam a-balaṃ śuṣka-śākaṃ tilānnaṃ || 42a |
 
 gauḍaṃ piṣṭānnaṃ dadhi sa-lavaṇaṃ vijjalaṃ madyam amlam || 42b ||
 
-17.42bv gauḍaṃ piṣṭānnaṃ dadhi sa-lavaṇaṃ nir-jalaṃ madyam amlam dhānā vallūraṃ samaśanam atho gurv a-sātmyaṃ vidāhi || 42c ||
+17.42bv gauḍaṃ piṣṭānnaṃ dadhi sa-lavaṇaṃ nir-jalaṃ madyam amlam
+
+dhānā vallūraṃ samaśanam atho gurv a-sātmyaṃ vidāhi || 42c ||
 
 svapnaṃ cā-rātrau śvayathu-gada-vān varjayen maithunaṃ ca || 42d ||
 
@@ -16487,9 +16543,13 @@ mehī śophī pāṇḍura-jīrṇī kṛmi-māṃś ca || 40d ||
 
 lākṣā-dantī-madhurasa-varā-dvīpi-pāṭhā-viḍaṅga- || 41a ||
 
-19.41av lākṣā-dantī-madhurasa-varā-dvīpi-pāṭhā-viḍaṅgaṃ -pratyakpuṣpī-tri-kaṭu-rajanī-saptaparṇāṭarūṣam || 41b ||
+19.41av lākṣā-dantī-madhurasa-varā-dvīpi-pāṭhā-viḍaṅgaṃ
 
-19.41bv pratyakpuṣpī-tri-kaṭu-rajanī-saptaparṇāṭarūṣam raktā nimbaṃ surataru kṛtaṃ pañca-mūlyau ca cūrṇaṃ || 41c ||
+-pratyakpuṣpī-tri-kaṭu-rajanī-saptaparṇāṭarūṣam || 41b ||
+
+19.41bv pratyakpuṣpī-tri-kaṭu-rajanī-saptaparṇāṭarūṣam
+
+raktā nimbaṃ surataru kṛtaṃ pañca-mūlyau ca cūrṇaṃ || 41c ||
 
 pītvā māsaṃ jayati hita-bhug gavya-mūtreṇa kuṣṭham || 41d ||
 
@@ -16676,7 +16736,9 @@ doṣe hy ati-mātra-hṛte vāyur hanyād a-balam āśu || 95 ||
 pakṣāt pakṣāc chardanāny abhyupeyān māsān māsāc chodhanāny apy adhas-tāt |  
 śuddhir mūrdhni syāt tri-rātrāt tri-rātrāt ṣaṣṭhe ṣaṣṭhe māsy asṛṅ-mokṣaṇaṃ ca || 96 ||
 
-19.96dv ṣaṣṭhe ṣaṣṭhe māsy asṛṅ-mokṣaṇāni yo dur-vānto dur-virikto 'tha-vā syāt || 97a ||
+19.96dv ṣaṣṭhe ṣaṣṭhe māsy asṛṅ-mokṣaṇāni
+
+yo dur-vānto dur-virikto 'tha-vā syāt || 97a ||
 
 kuṣṭhī doṣair uddhatair vyāpyate 'sau || 97b ||
 
@@ -16690,7 +16752,9 @@ dvi-ja-sura-guru-pūjā sarva-sat-tveṣu maitrī || 98b ||
 
 śiva-śiva-suta-tārā-bhās-karārādhanāni || 98c ||
 
-19.98cv jina-jina-suta-tārā-bhās-karārādhanāni prakaṭita-mala-pāpaṃ kuṣṭham unmūlayanti || 98d ||
+19.98cv jina-jina-suta-tārā-bhās-karārādhanāni
+
+prakaṭita-mala-pāpaṃ kuṣṭham unmūlayanti || 98d ||
 
 Cikitsāsthāna  
 kuṣṭhād api bībhatsaṃ yac chīghra-taraṃ ca yāty a-sādhya-tvam |  
@@ -16925,7 +16989,9 @@ sairaṇḍa-siṃhī-trivṛtaṃ ghaṭe 'pāṃ paktvā pacet pāda-śṛtena
 dadhnaḥ pātre yāva-śūkāt tri-bilvaiḥ sarpiḥ-prasthaṃ hanti tat sevyamānam |  
 duṣṭān vātān eka-sarvāṅga-saṃsthān yoni-vyāpad-gulma-vardhmodaraṃ ca || 33 ||
 
-21.33av dadhnaḥ pātre yāva-śūka-tri-bilvaiḥ vidhis tilvaka-vaj jñeyo ramyakāśokayor api || 34ab ||
+21.33av dadhnaḥ pātre yāva-śūka-tri-bilvaiḥ
+
+vidhis tilvaka-vaj jñeyo ramyakāśokayor api || 34ab ||
 
 21.34bv śamyākāśokayor api  
 cikitsitam idaṃ kuryāc chuddha-vātāpatānake |  
@@ -17654,7 +17720,9 @@ tila-taila-trivṛc-cūrṇa-bhāgau cāṣṭa-palonmitau || 18 ||
 dhātrī-phala-rasa-prasthāṃs trīn guḍārdha-tulānvitān |  
 paktvā mṛdv-agninā khādet tato mātrām a-yantraṇaḥ || 19 ||
 
-2.19bv trīn guḍārdha-tulonmitān 2.19dv tato mātrām a-yantritaḥ mandāgni-tvaṃ jvaraṃ mūrchāṃ mūtra-kṛcchram a-rocakam || 19+1ab ||
+2.19bv trīn guḍārdha-tulonmitān 2.19dv tato mātrām a-yantritaḥ
+
+mandāgni-tvaṃ jvaraṃ mūrchāṃ mūtra-kṛcchram a-rocakam || 19+1ab ||
 
 kuṣṭhārśaḥ-kāmalā-gulma-mehodara-bhagandarān |  
 grahaṇī-pāṇḍu-rogāṃś ca hanti puṃ-savanaś ca saḥ || 20 ||
@@ -17665,7 +17733,9 @@ vyoṣa-tri-jātakāmbhoda-kṛmighnāmalakais trivṛt || 21 ||
 sarvaiḥ samā sama-sitā kṣaudreṇa guṭikāḥ kṛtāḥ |  
 mūtra-kṛcchra-jvara-cchardi-kāsa-śoṣa-bhrama-kṣaye || 22 ||
 
-2.22av sarvaiḥ samānā sa-sitā 2.22bv kṣaudreṇa guṭikī-kṛtā bhakṣayet prātar utthāya śītaṃ cānu pibej jalam || 22.1+1ab ||
+2.22av sarvaiḥ samānā sa-sitā 2.22bv kṣaudreṇa guṭikī-kṛtā
+
+bhakṣayet prātar utthāya śītaṃ cānu pibej jalam || 22.1+1ab ||
 
 tāpe pāṇḍv-āmaye 'lpe 'gnau śastāḥ sarva-viṣeṣu ca |  
 a-vipattir ayaṃ yogaḥ praśastaḥ pitta-rogiṇām || 23 ||
@@ -17809,7 +17879,9 @@ ete niṣ-parihārāḥ syuḥ sarva-vyādhi-nibarhaṇāḥ || 60 ||
 viśeṣād grahaṇī-pāṇḍu-kaṇḍū-koṭhārśasāṃ hitāḥ |  
 alpasyāpi mahārtha-tvaṃ prabhūtasyālpa-karma-tām || 61 ||
 
-2.61bv -kaṇḍū-koṣṭhāṛśasāṃ hitāḥ 2.61bv -kaṇḍū-kuṣṭhāṛśasāṃ hitāḥ kuryāt saṃśleṣa-viśleṣa-kāla-saṃskāra-yuktibhiḥ || 61ū̆ab ||
+2.61bv -kaṇḍū-koṣṭhāṛśasāṃ hitāḥ 2.61bv -kaṇḍū-kuṣṭhāṛśasāṃ hitāḥ
+
+kuryāt saṃśleṣa-viśleṣa-kāla-saṃskāra-yuktibhiḥ || 61ū̆ab ||
 
 2.61ū̆bv -kāla-saṃskāra-yuktitaḥ  
 tvak-kesarāmrātaka-dāḍimailā-sitopalā-mākṣika-mātuluṅgaiḥ |  
@@ -18492,7 +18564,9 @@ avagāḍha-mahā-mūlam udīcīṃ diśam āśritam || 4 ||
 mahendra-rāma-kṛṣṇānāṃ brāhmaṇānāṃ gavām api |  
 tapasā tejasā vāpi praśāmyadhvaṃ śivāya vai || 4+(1) ||
 
-6.4+(1)cv tapasāṃ tejasāṃ vāpi 6.4+(1)dv praśāmyadhvaṃ śamāya vai mantreṇānena mati-mān sarvam apy auṣadhaṃ nayet || 4+(2)ab ||
+6.4+(1)cv tapasāṃ tejasāṃ vāpi 6.4+(1)dv praśāmyadhvaṃ śamāya vai
+
+mantreṇānena mati-mān sarvam apy auṣadhaṃ nayet || 4+(2)ab ||
 
 atha kalyāṇa-caritaḥ śrāddhaḥ śucir upoṣitaḥ |  
 gṛhṇīyād auṣadhaṃ su-sthaṃ sthitaṃ kāle ca kalpayet || 5 ||
@@ -18585,7 +18659,9 @@ dvau śāṇau vaṭakaḥ kolo
 ṣaḍ vaṃśyas tu marīciḥ syāt ṣaṇ marīcyas tu sarṣapaḥ |  
 taṇḍulaḥ sarṣapās tv aṣṭau dhānya-māṣas tu tau yavaḥ || 25.1+(1) ||
 
-6.25.1+(1)dv dhānya-māṣaś ca tau yavaḥ tāv aṇḍikā caturbhis tair māṣakaḥ śāṇakas tathā || 25.1+(2)ab ||
+6.25.1+(1)dv dhānya-māṣaś ca tau yavaḥ
+
+tāv aṇḍikā caturbhis tair māṣakaḥ śāṇakas tathā || 25.1+(2)ab ||
 
 6.25.1+(2)av tāvanto gaditā māṣāḥ 6.25.1+(2)av tais turyair guñjakā māṣas
 
@@ -18605,7 +18681,9 @@ dve pale prasṛtas tau dvāv añjalis tau tu mānikā |
 tulā pala-śataṃ tāni viṃśatir bhāra ucyate |  
 himavad-vindhya-śailābhyāṃ prāyo vyāptā vasundharā || 29 ||
 
-6.29av tulā pala-śataṃ tāsāṃ saumyaṃ pathyaṃ ca tatrādyam āgneyaṃ vaindhyam auṣadham || 29ū̆ab ||
+6.29av tulā pala-śataṃ tāsāṃ
+
+saumyaṃ pathyaṃ ca tatrādyam āgneyaṃ vaindhyam auṣadham || 29ū̆ab ||
 
 6.29ū̆av saumyaṃ tatrādyam āgneyaṃ 6.29ū̆bv vaindhyam auṣadham īritam
 
@@ -19201,7 +19279,9 @@ basta-gandho jvaraḥ śoṣaḥ purīṣaṃ haritaṃ dravam || 28 ||
 jāyate śuṣka-revatyāṃ kramāt sarvāṅga-saṃkṣayaḥ |  
 keśa-śāto 'nna-vidveṣaḥ svara-dainyaṃ vi-varṇa-tā || 29 ||
 
-3.29av jāyate śuṣka-revatyā nānā-varṇa-purīṣa-tvam udare granthayaḥ sirāḥ || 29+1ab ||
+3.29av jāyate śuṣka-revatyā
+
+nānā-varṇa-purīṣa-tvam udare granthayaḥ sirāḥ || 29+1ab ||
 
 rodanaṃ gṛdhra-gandha-tvaṃ dīrgha-kālānuvartanam |  
 udare granthayo vṛttā yasya nānā-vidhaṃ śakṛt || 30 ||
@@ -19333,7 +19413,9 @@ tumbī-viśālāraluka-śamī-bilva-kapitthataḥ || 59 ||
 utkvāthya toyaṃ tad rātrau bālānāṃ snapanaṃ śivam |  
 anubandhān yathā-kṛcchraṃ grahāpāye 'py upadravān || 60 ||
 
-3.60dv graha-vyāpady upadravān bālāmaya-niṣedhokta-bheṣajaiḥ samupācaret || 60ū̆ab ||
+3.60dv graha-vyāpady upadravān
+
+bālāmaya-niṣedhokta-bheṣajaiḥ samupācaret || 60ū̆ab ||
 
 3.60ū̆bv -bhaiṣajyaiḥ samupācaret
 
@@ -19612,15 +19694,20 @@ ayaiḥ || 19a ||
 
 sita-laśuna-phala-trayośīra-tiktā-vacā-tuttha-yaṣṭī-balā-lohitailā-śilā-padmakaiḥ || 19b ||
 
-dadhi-tagara-madhūka-sāra-priyāhvā-viṣākhyā-viṣā-tārkṣya-śailaiḥ sa-cavyāmayaiḥ kalkitaiḥ || 19c ||
+dadhi-tagara-madhūka-sāra-priyāhvā-viṣākhyā-viṣā-tārkṣya-śailaiḥ sa-cavyāmayaiḥ  
+kalkitaiḥ || 19c ||
 
-ghṛtam a-navam a-śeṣa-mūtrāṃśa-siddhaṃ mataṃ bhūta-rāvāhvayaṃ pānatas tad graha-ghnaṃ param || 19d ||
+ghṛtam a-navam a-śeṣa-mūtrāṃśa-siddhaṃ mataṃ bhūta-rāvāhvayaṃ pānatas tad  
+graha-ghnaṃ param || 19d ||
 
-nata-madhuka-karañja-lākṣā-paṭolī-samaṅgā-vacā-pāṭalī-hiṅgu-siddhārtha-siṃhī-niśā-yug -latā-rohiṇī- || 20a ||
+nata-madhuka-karañja-lākṣā-paṭolī-samaṅgā-vacā-pāṭalī-hiṅgu-siddhārtha-siṃhī-niśā-yug  
+-latā-rohiṇī- || 20a ||
 
 5.20av nata-madhuka-karañja-lākṣā-paṭolī-samaṅgā-vacā-pāṭalā-hiṅgu-siddhārtha-siṃhī-niśā-yug -latā-rohiṇī-
 
--badara-kaṭu-phala-trikā-kāṇḍa-dāru-kṛmighnājagandhāmarāṅkolla-kośātakī-śigru-nimbā mbu dendrāhvayaiḥ || 20b ||
+-badara-kaṭu-phala-trikā-kāṇḍa-dāru-kṛmighnājagandhāmarāṅkolla-kośātakī-śigru-nimbā
+
+mbu dendrāhvayaiḥ || 20b ||
 
 5.20bv -badara-kaṭu-phala-trikā-kāṇḍa-dāru-kṛmighnājagandhā-surāṅkolla-kośātakī-śigru-nimbā mbudendrāhvayaiḥ 5.20bv -madana-kaṭu-phala-trikā-kāṇḍa-dāru-kṛmighnājagandhāmarāṅkolla-kośātakī-śigru-nimbā mbudendrāhvayaiḥ 5.20bv madana-kaṭu-phala-trikā-kāṇḍa-dāru-kṛmighnājagandhā-surāṅkolla-kośātakī-śigru-nimbā mbudendrāhvayaiḥ 5.20bv -madana-kaṭu-phala-trikā-kāṇḍa-dāru-kṛmighnājagandhāmṛtā-kola-kośātakī-śigru-nimbā
 
@@ -19628,7 +19715,8 @@ mbudendrāhvayaiḥ
 gada-śukataru-puṣpa-bījogra-yaṣṭy-adrikarṇī-nikumbhāgni-bilvaiḥ samaiḥ kalkitair  
 mūtra-vargeṇa siddhaṃ ghṛtaṃ || 20c ||
 
-vidhi-vinihitam āśu sarvaiḥ kramair yojitaṃ hanti sarva-grahonmāda-kuṣṭha-jvarāṃs tan mahā-bhūta- rāvaṃ smṛtam || 20d ||
+vidhi-vinihitam āśu sarvaiḥ kramair yojitaṃ hanti sarva-grahonmāda-kuṣṭha-jvarāṃs  
+tan mahā-bhūta- rāvaṃ smṛtam || 20d ||
 
 5.20dv vidhi-van nihitam āśu sarvaiḥ kramair yojitaṃ hanti sarva-grahonmāda-kuṣṭha-jvarāṃs tan mahā-bhūta- rāvaṃ smṛtam 5.20dv cira-vinihitam āśu sarvaiḥ kramair yojitaṃ hanti
 
@@ -20498,7 +20586,9 @@ yasya vā liṅga-nāśo 'ntaḥ śyāvaṃ yad vā sa-lohitam || 30 ||
 aty-utsedhāvagāḍhaṃ vā sāśru nāḍī-vraṇāvṛtam |  
 purāṇaṃ viṣamaṃ madhye vicchinnaṃ yac ca śukrakam || 31 ||
 
-10.31bv sāsra-nāḍī-vraṇāvṛtam pañcety uktā gadāḥ kṛṣṇe sādhyā-sādhya-vibhāgataḥ || 31ū̆ab ||
+10.31bv sāsra-nāḍī-vraṇāvṛtam
+
+pañcety uktā gadāḥ kṛṣṇe sādhyā-sādhya-vibhāgataḥ || 31ū̆ab ||
 
 Uttarasthāna  
 upanāhaṃ bhiṣak svinnaṃ bhinnaṃ vrīhi-mukhena ca |  
@@ -20704,7 +20794,9 @@ sapta-rātrād vraṇe rūḍhe kṛṣṇa-bhāge same sthire || 56 ||
 snehāñjanaṃ ca kartavyaṃ nasyaṃ ca kṣīra-sarpiṣā |  
 tathāpi punar-ādhmāne bheda-cchedādikāṃ kriyām || 57 ||
 
-11.57cv tathāpi punar-ādhmāte yuktyā kuryād yathā nāti-cchedena syāt nimajjanam || 57ū̆ab ||
+11.57cv tathāpi punar-ādhmāte
+
+yuktyā kuryād yathā nāti-cchedena syāt nimajjanam || 57ū̆ab ||
 
 11.57ū̆av yuktyā yuñjyād yathā nāti-  
 nityaṃ ca śukreṣu śṛtaṃ yathā-svaṃ pāne ca marśe ca ghṛtaṃ vidadhyāt |  
@@ -20832,7 +20924,9 @@ aupasargika ity eṣa liṅga-nāśo 'tra varjayet || 32 ||
 vinā kaphāl liṅga-nāśān gambhīrāṃ hrasva-jām api |  
 ṣaṭ kācā nakulāndhaś ca yāpyāḥ śeṣāṃs tu sādhayet || 33 ||
 
-12.33cv ṣaṭ kācā nakulāndhyaś ca dvā-daśeti gadā dṛṣṭau nirdiṣṭāḥ sapta-viṃśatiḥ || 33ū̆ab ||
+12.33cv ṣaṭ kācā nakulāndhyaś ca
+
+dvā-daśeti gadā dṛṣṭau nirdiṣṭāḥ sapta-viṃśatiḥ || 33ū̆ab ||
 
 Uttarasthāna  
 timiraṃ kāca-tāṃ yāti kāco 'py āndhyam upekṣayā |  
@@ -20953,11 +21047,17 @@ triṃśad-bhāgā bhujaṅgasya gandha-pāṣāṇa-pañcakam || 31 ||
 śulba-tālakayor dvau dvau vaṅgasyaiko 'ñjanāt trayam |  
 andha-mūṣī-kṛtaṃ dhmātaṃ pakvaṃ vi-malam añjanam || 32 ||
 
-13.32av śulba-tārakayor dvau dvau 13.32cv andha-mūṣā-gataṃ dhmātaṃ timirānta-karaṃ loke dvitīya iva bhās-karaḥ || 33ab ||
+13.32av śulba-tārakayor dvau dvau 13.32cv andha-mūṣā-gataṃ dhmātaṃ
 
-13.33av timirāpaharaṃ loke go-mūtre chagaṇa-rase 'mla-kāñjike ca strī-stanye || 33c ||
+timirānta-karaṃ loke dvitīya iva bhās-karaḥ || 33ab ||
 
-13.33cv go-mūtre chagala-rase 'mla-kāñjike ca haviṣi viṣe ca mākṣike ca || 33d ||
+13.33av timirāpaharaṃ loke
+
+go-mūtre chagaṇa-rase 'mla-kāñjike ca strī-stanye || 33c ||
+
+13.33cv go-mūtre chagala-rase 'mla-kāñjike ca
+
+haviṣi viṣe ca mākṣike ca || 33d ||
 
 yat tutthaṃ jvalitam aneka-śo niṣiktaṃ || 33e ||
 
@@ -21590,7 +21690,9 @@ rekaḥ snigdhe punar drākṣā-pathyā-kvātha-trivṛd-ghṛtaiḥ |
 uṣṇāmbunā vimṛditaṃ sekaḥ śūla-haraḥ param |  
 dārvī-prapauṇḍarīkasya kvātho vāścyotane hitaḥ || 33 ||
 
-16.33cv dārvyāḥ prapauṇḍarīkasya yaṣṭī-himotpala-kṣīraiḥ kuryān mūrdhasya lepanam || 33+1ab ||
+16.33cv dārvyāḥ prapauṇḍarīkasya
+
+yaṣṭī-himotpala-kṣīraiḥ kuryān mūrdhasya lepanam || 33+1ab ||
 
 saṃdhāvāṃś ca prayuñjīta gharṣa-rāgāśru-rug-gharān || 33ū̆ab ||
 
@@ -21687,7 +21789,9 @@ niṣevito 'yaṃ
 lākṣā-nirguṇḍī-bhṛṅga-dārvī-rasena śreṣṭhaṃ kārpāsaṃ bhāvitaṃ sapta-kṛtvaḥ |  
 dīpaḥ prajvālyaḥ sarpiṣā tat-samutthā śreṣṭhā pillānāṃ ropaṇārthe maṣī sā || 57 ||
 
-16.57dv śreṣṭhā pillānāṃ ropaṇārthaṃ maṣī sā vartmāvalekhaṃ bahu-śas tad-vac choṇita-mokṣaṇam || 58ab ||
+16.57dv śreṣṭhā pillānāṃ ropaṇārthaṃ maṣī sā
+
+vartmāvalekhaṃ bahu-śas tad-vac choṇita-mokṣaṇam || 58ab ||
 
 punaḥ punar virekaṃ ca nityam āścyotanāñjanam |  
 nāvanaṃ dhūma-pānaṃ ca pilla-rogāturo bhajet || 59 ||
@@ -21858,7 +21962,7 @@ laśunārdraka-śigrūṇāṃ muraṅgyā mūlakasya ca |
 kadalyāḥ sva-rasaḥ śreṣṭhaḥ kad-uṣṇaḥ karṇa-pūraṇe || 12 ||
 
 18.12bv suraṅgyā mūlakasya ca 18.12bv bhṛṅgasya mūlakasya ca  
-arkāṅkurān amla-piṣṭāṃs tailāktāō̃ lavaṇānvitān |  
+arkāṅkurān amla-piṣṭāṃs tailāktāl̐ lavaṇānvitān |  
 saṃnidhāya snuhī-kāṇḍe korite tac-chadāvṛtān || 13 ||
 
 18.13dv korite tac chadāvṛte  
@@ -22431,7 +22535,9 @@ jihvāvasāne kaṇṭhādāv a-pākaṃ śvayathuṃ malāḥ || 52 ||
 
 janayanti sthiraṃ raktaṃ nī-rujaṃ tad galārbudam || 53ab ||
 
-21.53bv nī-rujaṃ taṃ galārbudam pavana-śleṣma-medobhir gala-gaṇḍo bhaved bahiḥ || 53cd ||
+21.53bv nī-rujaṃ taṃ galārbudam
+
+pavana-śleṣma-medobhir gala-gaṇḍo bhaved bahiḥ || 53cd ||
 
 vardhamānaḥ sa kālena muṣka-val lambate 'ti-ruk || 53ef ||
 
@@ -22776,7 +22882,9 @@ vamite pūti-vadane dhūmas tīkṣṇaḥ sa-nāvanaḥ || 79 ||
 samaṅgā-dhātakī-lodhra-phalinī-padmakair jalam |  
 dhāvanaṃ vadanasyāntaś cūrṇitair avacūrṇitam || 80 ||
 
-22.80dv cūrṇitair avacūrṇanam śītādopa-kuśoktaṃ ca nāvanādi ca śīlayet || 81ab ||
+22.80dv cūrṇitair avacūrṇanam
+
+śītādopa-kuśoktaṃ ca nāvanādi ca śīlayet || 81ab ||
 
 phala-traya-dvīpi-kirātatikta-yaṣṭy-āhva-siddhārtha-kaṭu-trikāṇi || 81cd ||
 
@@ -23495,11 +23603,15 @@ nyagrodha-padmakādyau tu tad-vat pitta-pradūṣite |
 ebhiḥ prakṣālanaṃ lepo ghṛtaṃ tailaṃ rasa-kriyā |  
 cūrṇo vartiś ca saṃyojya vraṇe sapta yathā-yatham || 66 ||
 
-25.66av ebhiḥ prakṣālanālepa- 25.66bv -ghṛta-taila-rasa-kriyāḥ jātī-nimba-paṭola-pattra-kaṭukā-dārvī-niśā-śārivā- || 67a ||
+25.66av ebhiḥ prakṣālanālepa- 25.66bv -ghṛta-taila-rasa-kriyāḥ
+
+jātī-nimba-paṭola-pattra-kaṭukā-dārvī-niśā-śārivā- || 67a ||
 
 -mañjiṣṭhābhaya-siktha-tuttha-madhukair naktāhva-bījānvitaiḥ || 67b ||
 
-25.67bv -mañjiṣṭhābhaya-siktha-tuttha-madhukair naktāhva-bījais tathā sarpiḥ sādhyam anena sūkṣma-vadanā marmāśritāḥ kledino || 67c ||
+25.67bv -mañjiṣṭhābhaya-siktha-tuttha-madhukair naktāhva-bījais tathā
+
+sarpiḥ sādhyam anena sūkṣma-vadanā marmāśritāḥ kledino || 67c ||
 
 25.67cv sarpiḥ sādhyam anena sūkṣma-vadanā marmāśritāḥ srāviṇo  
 25.67cv sarpiḥ siddham anena sūkṣma-vadanā marmāśritāḥ kledino  
@@ -24196,9 +24308,13 @@ ghana-picchila-saṃsrāvā kaṇḍūlā kaṭhinā kaphāt || 30 ||
 pītoṣṇa-pūti-pūyāsrur  
 niśi cābhyadhika-kledā sarvaiḥ sarvākṛtiṃ tyajet || 31ab ||
 
-29.31bv sarvaiḥ sarvākṛtis tyajet antaḥ-sthitaṃ śalyam an-āhṛtaṃ tu karoti nāḍīṃ vahate ca sāsya || 31cd ||
+29.31bv sarvaiḥ sarvākṛtis tyajet
 
-29.31dv karoti nāḍīṃ vahate ca sāsyāt phenānuviddhaṃ tanum alpam uṣṇaṃ sāsraṃ ca pūyaṃ sa-rujaṃ ca nityam || 31ef ||
+antaḥ-sthitaṃ śalyam an-āhṛtaṃ tu karoti nāḍīṃ vahate ca sāsya || 31cd ||
+
+29.31dv karoti nāḍīṃ vahate ca sāsyāt
+
+phenānuviddhaṃ tanum alpam uṣṇaṃ sāsraṃ ca pūyaṃ sa-rujaṃ ca nityam || 31ef ||
 
 29.31ev phenānuviddhaṃ tanum accham uṣṇaṃ
 
@@ -24499,7 +24615,9 @@ maṇḍalāny ati-kaṇḍūni rāga-vanti bahūni ca || 32 ||
 utkoṭhaḥ so 'nubaddhas tu koṭha ity abhidhīyate |  
 proktāḥ ṣaṭ-triṃśad ity ete kṣudra-rogā vibhāga-śaḥ || 33 ||
 
-31.33av utkoṭhaḥ so 'nubandhas tu yān a-vijñāya muhyeta cikitsāyāṃ cikitsakaḥ || 33+(1)ab ||
+31.33av utkoṭhaḥ so 'nubandhas tu
+
+yān a-vijñāya muhyeta cikitsāyāṃ cikitsakaḥ || 33+(1)ab ||
 
 Uttarasthāna  
 visrāvayej jalaukobhir a-pakvām ajagallikām |  
@@ -24517,9 +24635,13 @@ nimbāmbu-vānto nimbāmbu-sādhitaṃ padma-kaṇṭake || 4 ||
 
 pibet kṣaudrānvitaṃ sarpir nimbāragvadha-lepanam || 5ab ||
 
-32.5bv nimbāragvadha-lepanaḥ vivṛtādīṃs tu jālāntāṃś cikitset serivellikān || 5cd ||
+32.5bv nimbāragvadha-lepanaḥ
 
-32.5dv cikitsed irivellikām pitta-visarpa-vat tad-vat pratyākhyāyāgni-rohiṇīm || 5ef ||
+vivṛtādīṃs tu jālāntāṃś cikitset serivellikān || 5cd ||
+
+32.5dv cikitsed irivellikām
+
+pitta-visarpa-vat tad-vat pratyākhyāyāgni-rohiṇīm || 5ef ||
 
 vilaṅghanaṃ rakta-vimokṣaṇaṃ ca virūkṣaṇaṃ kāya-viśodhanaṃ ca |  
 dhātrī-prayogāñ chiśira-pradehān kuryāt sadā jālaka-gardabhasya || 6 ||
@@ -24611,7 +24733,9 @@ mañjiṣṭhā śabarodbhavas tubarikā lākṣā haridrā-dvayaṃ || 31a ||
 
 nepālī haritāla-kuṅkuma-gadā go-rocanā gairikam || 31b ||
 
-32.31bv nepālī haritāla-kuṅkuma-gadaṃ go-rocanā gairikam pattraṃ pāṇḍu vaṭasya candana-yugaṃ kālīyakaṃ pāradaṃ || 31c ||
+32.31bv nepālī haritāla-kuṅkuma-gadaṃ go-rocanā gairikam
+
+pattraṃ pāṇḍu vaṭasya candana-yugaṃ kālīyakaṃ pāradaṃ || 31c ||
 
 pattaṅgaṃ kanaka-tvacaṃ kamala-jaṃ bījaṃ tathā kesaram || 31d ||
 
@@ -24621,7 +24745,9 @@ siddhaṃ siddhaṃ vyaṅga-nīly-ādi-nāśe vaktre chāyām aindavīṃ cāś
 mārkava-sva-rasa-kṣīra-toyānīṣṭāni nāvane |  
 prasuptau vāta-kuṣṭhoktaṃ kuryād dāhaṃ ca vahninā || 33 ||
 
-32.33bv -toya-piṣṭāni nāvane utkoṭhe kapha-pittoktaṃ koṭhe sarvaṃ ca kauṣṭhikam || 33ū̆ab ||
+32.33bv -toya-piṣṭāni nāvane
+
+utkoṭhe kapha-pittoktaṃ koṭhe sarvaṃ ca kauṣṭhikam || 33ū̆ab ||
 
 Uttarasthāna  
 strī-vyavāya-nivṛttasya sahasā bhajato 'tha-vā |  
@@ -25210,9 +25336,13 @@ yathāsau nābhijānāti raṇe kṛṣṇa-parājayam || 28 ||
 etena satya-vākyena a-gado me prasidhyatu |  
 namo vaiḍūryamāte hulu hulu rakṣa māṃ sarva-viṣebhyaḥ || 29 ||
 
-35.29dv hulu kulu rakṣa māṃ sarva-viṣebhyaḥ gauri gāndhāri cāṇḍāli mātaṅgi svāhā piṣṭe ca dvitīyo mantraḥ || 30ab ||
+35.29dv hulu kulu rakṣa māṃ sarva-viṣebhyaḥ
 
-35.30av gauri gāndhāri caṇḍāli mātaṅgi svāhā harimāyi svāhā || 30c ||
+gauri gāndhāri cāṇḍāli mātaṅgi svāhā piṣṭe ca dvitīyo mantraḥ || 30ab ||
+
+35.30av gauri gāndhāri caṇḍāli mātaṅgi svāhā
+
+harimāyi svāhā || 30c ||
 
 35.30cv hāritamāyi svāhā  
 a-śeṣa-viṣa-vetāla-graha-kārmaṇa-pāpmasu |  
@@ -25221,7 +25351,9 @@ maraka-vyādhi-dur-bhikṣa-yuddhāśani-bhayeṣu ca || 31 ||
 pāna-nasyāñjanālepa-maṇi-bandhādi-yojitaḥ |  
 eṣa candrodayo nāma śānti-svasty-ayanaṃ param || 32 ||
 
-35.32dv śāntiḥ svasty-ayanaṃ param vāsavo vṛtram avadhīt samāliptaḥ kilāmunā || 32+(1)ab ||
+35.32dv śāntiḥ svasty-ayanaṃ param
+
+vāsavo vṛtram avadhīt samāliptaḥ kilāmunā || 32+(1)ab ||
 
 35.32+(1)bv samālipto 'munā kila  
 jīrṇaṃ viṣa-ghnauṣadhibhir hataṃ vā dāvāgni-vātātapa-śoṣitaṃ vā |  
@@ -26588,7 +26720,9 @@ pakṣaṃ māṃsa-rasāhāraṃ karoti dvi-śatāyuṣam || 94 ||
 tad eva nasye pañcāśad divasān upayojitam |  
 vapuṣ-mataṃ śruta-dharaṃ karoti tri-śatāyuṣam || 95 ||
 
-39.95cv vapuṣ-mataṃ śruti-dharaṃ valī-palita-nirmuktaṃ sthira-smṛti-kaca-dvi-jam || 95.1+(1)ab ||
+39.95cv vapuṣ-mataṃ śruti-dharaṃ
+
+valī-palita-nirmuktaṃ sthira-smṛti-kaca-dvi-jam || 95.1+(1)ab ||
 
 pañcāṣṭau sapta daśa vā pippalīr madhu-sarpiṣā |  
 rasāyana-guṇānveṣī samām ekāṃ prayojayet || 96 ||
@@ -26895,7 +27029,9 @@ upacita-pṛthu-gātra-śrotra-netrādi-yuktas taruṇa iva samānāṃ pañca j
 
 gāyatrī-śikhi-śiṃśipāsana-śivā-vellākṣakāruṣkarān || 169a ||
 
-39.169av gāyatrī-śikhi-śiṃśipāsana-śivā-vellākṣakāruṣkaraṃ piṣṭvāṣṭā-daśa-saṃguṇe 'mbhasi dhṛtān khaṇḍaiḥ sahāyo-mayaiḥ || 169b ||
+39.169av gāyatrī-śikhi-śiṃśipāsana-śivā-vellākṣakāruṣkaraṃ
+
+piṣṭvāṣṭā-daśa-saṃguṇe 'mbhasi dhṛtān khaṇḍaiḥ sahāyo-mayaiḥ || 169b ||
 
 39.169bv piṣṭvāṣṭā-daśa-saṃguṇe 'mbhasi dhṛtān khaṇḍaiḥ sahāyo-malaiḥ
 
@@ -26903,7 +27039,9 @@ gāyatrī-śikhi-śiṃśipāsana-śivā-vellākṣakāruṣkarān || 169a ||
 39.169bv piṣṭvāṣṭau daśa-ṣaḍ-guṇe 'mbhasi dhṛtaṃ khaṇḍaiḥ sahāyo-mayaiḥ  
 pātre loha-maye try-ahaṃ ravi-karair āloḍayan pācayed || 169c ||
 
-39.169cv pātre loha-kṛte try-ahaṃ ravi-karair āloḍayan pācayed agnau cānu mṛdau sa-loha-śakalaṃ pāda-sthitaṃ tat pacet || 169d ||
+39.169cv pātre loha-kṛte try-ahaṃ ravi-karair āloḍayan pācayed
+
+agnau cānu mṛdau sa-loha-śakalaṃ pāda-sthitaṃ tat pacet || 169d ||
 
 pūtasyāṃśaḥ kṣīrato 'ṃśas tathāṃśau bhārgān niryāsād dvau varāyās trayo 'ṃśāḥ |  
 aṃśāś catvāraś ceha haiyaṅgavīnād ekī-kṛtyaitat sādhayet kṛṣṇa-lauhe || 170 ||
@@ -26920,9 +27058,13 @@ pariśīlayet
 
 keśair bhṛṅgāṅga-nīlair madhu-surabhi-mukho naika-yoṣin-niṣevī || 172b ||
 
-39.172bv keśair bhṛṅgāti-nīlair madhu-surabhi-mukho naika-yoṣin-niṣevī vāṅ-medhā-dhī-samṛddhaḥ su-paṭu-huta-vaho māsa-mātropayogād || 172c ||
+39.172bv keśair bhṛṅgāti-nīlair madhu-surabhi-mukho naika-yoṣin-niṣevī
 
-39.172cv vāṅ-medhāvī samṛddhaḥ su-paṭu-huta-vaho māsa-mātropayogād dhatte 'sau nārasiṃhaṃ vapur anala-śikhā-tapta-cāmīkarābham || 172d ||
+vāṅ-medhā-dhī-samṛddhaḥ su-paṭu-huta-vaho māsa-mātropayogād || 172c ||
+
+39.172cv vāṅ-medhāvī samṛddhaḥ su-paṭu-huta-vaho māsa-mātropayogād
+
+dhatte 'sau nārasiṃhaṃ vapur anala-śikhā-tapta-cāmīkarābham || 172d ||
 
 attāraṃ nārasiṃhasya vyādhayo na spṛśanty api |  
 cakrojjvala-bhujaṃ bhītā nārasiṃham ivāsurāḥ || 173 ||
@@ -27138,7 +27280,9 @@ kusuma-caya-mano-ramā ca śayyā kisalayinī latikeva puṣpitāgrā || 46 ||
 deśe śarīre ca na kā-cid artir artheṣu nālpo 'pi mano-vidhānaḥ |  
 vājī-karāḥ saṃnihitāś ca yogāḥ kāmasya kāmaṃ paripūrayanti || 47 ||
 
-40.47av deśe śarīre na kadā-cid artir 40.47bv artheṣu nālpo 'pi mano-'bhighātaḥ mustā parpaṭakaṃ jvare tṛṣi jalaṃ mṛd-bhṛṣṭa-loṣṭodbhavaṃ || 48a ||
+40.47av deśe śarīre na kadā-cid artir 40.47bv artheṣu nālpo 'pi mano-'bhighātaḥ
+
+mustā parpaṭakaṃ jvare tṛṣi jalaṃ mṛd-bhṛṣṭa-loṣṭodbhavaṃ || 48a ||
 
 lājāś chardiṣu vasti-jeṣu girijaṃ meheṣu dhātrī-niśe || 48b ||
 

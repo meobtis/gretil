@@ -1,8 +1,11 @@
 from collections import Counter, defaultdict
 import json
 import logging
+import multiprocessing
+import os
 import re
 import shutil
+import tempfile
 import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -10,7 +13,7 @@ import yaml
 from rich.progress import Progress
 
 from . import readable
-from .config import MANIFEST_PATH, RAW_LEGACY_DIR, RAW_XML_DIR, TEXTS_DIR
+from .config import CORRECTIONS_PATH, MANIFEST_PATH, RAW_LEGACY_DIR, RAW_XML_DIR, TEXTS_DIR, UNAVAILABLE_PATH
 from .ir import ledger
 from .labels import process
 from .legacy import parse_legacy_html
@@ -58,11 +61,55 @@ def bucket_of(title: str) -> str:
     return "0-9" if first.isdigit() else "_"
 
 
+def corrected(frontmatter: Dict[str, Any], correction: Dict[str, Any]) -> Dict[str, Any]:
+    """The front matter with the corrections that data/corrections.json lists for the text."""
+    for key, pairs in correction.get("replace", {}).items():
+        for old, new in pairs:
+            if old not in str(frontmatter.get(key, "")):
+                logger.warning(f"{frontmatter['gretil_id']}: nothing to correct in '{key}': {old!r}")
+                continue
+            frontmatter[key] = frontmatter[key].replace(old, new)
+    for key, value in correction.get("set", {}).items():
+        if value == "":
+            frontmatter.pop(key, None)
+        elif key in frontmatter:
+            frontmatter[key] = value
+        else:  # a new field goes before the credits
+            items = list(frontmatter.items())
+            at = next((i for i, (k, _) in enumerate(items) if k in ("contributors", "licence", "keywords")), len(items))
+            items.insert(at, (key, value))
+            frontmatter = dict(items)
+    return frontmatter
+
+
+def load_corrections() -> Dict[str, Any]:
+    if not CORRECTIONS_PATH.exists():
+        return {}
+    return json.loads(CORRECTIONS_PATH.read_text(encoding="utf-8"))["texts"]
+
+
+class IncompleteCacheError(RuntimeError):
+    """A full conversion would lose texts, so it does not start."""
+
+
+def read_front_matter(path: Path) -> Dict[str, Any]:
+    text = path.read_text(encoding="utf-8", errors="ignore")
+    if not text.startswith("---\n"):
+        return {}
+    try:
+        fm = yaml.safe_load(text[4:].split("\n---\n", 1)[0])
+    except yaml.YAMLError as err:
+        logger.warning(f"Error parsing frontmatter in {path}: {err}")
+        return {}
+    return fm if isinstance(fm, dict) else {}
+
+
 class GRETILConverter:
     """Converts cached GRETIL TEI XML and legacy HTML into clean Markdown, in folders that follow GRETIL's sections."""
 
     def __init__(self, output_dir: Path = TEXTS_DIR):
         self.output_dir = output_dir
+        self.corrections = load_corrections()
 
     def load_manifest(self) -> List[Dict[str, Any]]:
         if not MANIFEST_PATH.exists():
@@ -80,12 +127,18 @@ class GRETILConverter:
             return None
         profile = profile_for(file_id)
         if is_tei:
-            parsed = parse_tei_xml(path.read_bytes(), page_note(profile), text)
+            parsed = parse_tei_xml(path.read_bytes(), page_note(profile), text, profile)
         else:
             parsed = parse_legacy_html(path.read_text(encoding="utf-8", errors="ignore"), profile.file_id)
             # The legacy parser does not know the section; the manifest does.
             parsed["keywords"] = ["Sanskrit -- " + entry["section"].replace(" / ", " -- ")]
         parsed["title"] = parsed["title"].lstrip("% ").strip() or entry.get("catalog_title", file_id)  # legacy titles can start "% "
+        parsed["file_title"] = parsed["title"]  # a title put right does not rename the file: others link to it
+        correction = self.corrections.get(file_id, {}).get("set", {})
+        parsed["title"] = correction.get("title") or profile.title or parsed["title"]
+        for pattern, repl in profile.chars:  # damaged characters in the header too
+            parsed["source_bibl"] = re.sub(pattern, repl, parsed["source_bibl"])
+            parsed["contributors"] = [re.sub(pattern, repl, x) for x in parsed["contributors"]]
         return parsed
 
     def render(self, entry: Dict[str, Any], parsed: Dict[str, Any]) -> Tuple[str, Renderer]:
@@ -96,6 +149,8 @@ class GRETILConverter:
         renderer = Renderer(document, profile)
         blocks = renderer.render()
         text = readable.document(self.front_matter(entry, parsed, script_of(blocks)), parsed["title"], blocks)
+        # NFC, and no single space left at the end of a line (two spaces are a line break)
+        text = re.sub(r"(?<=[^ \n]) (?=\n)", "", unicodedata.normalize("NFC", text))
         return text, renderer
 
     def front_matter(self, entry: Dict[str, Any], parsed: Dict[str, Any], script: str) -> Dict[str, Any]:
@@ -121,82 +176,161 @@ class GRETILConverter:
             frontmatter["keywords"] = parsed["keywords"]
         if entry.get("also_in"):
             frontmatter["also_in"] = entry["also_in"]
-        return frontmatter
+        return corrected(frontmatter, self.corrections.get(entry["id"], {}))
+
+    def placements(self) -> List[Tuple[Dict[str, Any], Path, str]]:
+        """Folder and file name of every cached text of the manifest.
+
+        They are always worked out over the whole manifest, so that a partial run writes each text where a full one
+        would.
+        """
+        parsed: List[Tuple[Dict[str, Any], str]] = []  # with the title that names the file
+        for e in self.load_manifest():
+            p = self.parse_entry(e, text=False)  # the text is read when it is written, one at a time
+            if p is not None:
+                parsed.append((e, p["file_title"]))
+
+        # Folder of each text: the manifest's section folder, split by first letter if it is large.
+        per_folder = Counter(e["folder"] for e, _ in parsed)
+        placed: List[Tuple[Dict[str, Any], str, Path, str]] = []
+        for e, title in parsed:
+            folder = Path(e["folder"])
+            if per_folder[e["folder"]] > BUCKET_LIMIT:
+                folder = folder / bucket_of(title)
+            placed.append((e, title, folder, sanitize_filename(title)))
+
+        # Two texts with one title in one folder (e.g. several recensions): add the GRETIL id to each. A further
+        # file of an index entry ("further_file") never renames the entry's first file.
+        clashes: Dict[Tuple[Path, str], List[Dict[str, Any]]] = defaultdict(list)
+        for e, _, folder, name in placed:
+            clashes[(folder, name)].append(e)
+        result = []
+        for e, title, folder, name in placed:
+            group = clashes[(folder, name)]
+            first = [x for x in group if not x.get("further_file")]
+            if len(group) > 1 and not (len(first) == 1 and first[0] is e):
+                name = sanitize_filename(f"{title}_{e['id']}")
+            result.append((e, folder, name))
+        return result
+
+    def write_text(self, job: Tuple[Dict[str, Any], str]) -> str:
+        """Convert one text and write it to the path given."""
+        entry, path = job
+        ledger.clear()
+        text, _ = self.render(entry, self.parse_entry(entry))
+        target = Path(path)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding="utf-8")
+        return entry["id"]
+
+    def existing_ids(self) -> Dict[str, Path]:
+        """The texts that the output folder already holds, by GRETIL id."""
+        found: Dict[str, Path] = {}
+        for md_file in self.output_dir.glob("**/*.md"):
+            if md_file.name == "CATALOG.md":
+                continue
+            fm = read_front_matter(md_file)
+            found[fm.get("gretil_id") or md_file.relative_to(self.output_dir).as_posix()] = md_file
+        return found
 
     def convert_all(
         self,
         category: str = "sanskrit",
         limit: Optional[int] = None,
         progress: Optional[Progress] = None,
+        prune: bool = False,
+        jobs: Optional[int] = None,
     ) -> Dict[str, Any]:
-        entries = select(self.load_manifest(), category)
+        """Convert the cached texts.
+
+        A full run replaces the output folder, but only once every text has been written to a new folder beside it. It
+        refuses to start if the cache lacks a file of the manifest (other than those GRETIL does not serve), or if a
+        text that is there now would be gone afterwards (unless `prune` is set).
+        """
+        manifest = self.load_manifest()
+        entries = select(manifest, category)
         if limit:
             entries = entries[:limit]
+        full = category == "sanskrit" and not limit
+
+        placed = self.placements()
+        cached = {e["id"] for e, _, _ in placed}
+        missing = [e["id"] for e in entries if e["id"] not in cached]
+        if full:
+            unavailable = set()
+            if UNAVAILABLE_PATH.exists():
+                unavailable = {e["id"] for e in json.loads(UNAVAILABLE_PATH.read_text(encoding="utf-8"))}
+            absent = [i for i in missing if i not in unavailable]
+            if not placed or absent:
+                raise IncompleteCacheError(
+                    f"{len(absent)} of the manifest's files are not in the cache (data/raw), for example "
+                    f"{', '.join(absent[:5]) or 'all of them'}. Nothing was changed; run 'gretil scrape' first."
+                )
+            lost = sorted(set(self.existing_ids()) - cached) if self.output_dir.exists() else []
+            if lost and not prune:
+                raise IncompleteCacheError(
+                    f"{len(lost)} texts now in {self.output_dir} would be removed, for example {', '.join(lost[:5])}. "
+                    "Nothing was changed; use --prune if they are meant to go."
+                )
+        else:
+            for i in missing:
+                logger.warning(f"Raw file missing for {i}")
+
+        wanted = {e["id"] for e in entries}
+        todo = [(e, folder, name) for e, folder, name in placed if e["id"] in wanted]
 
         task_id = None
         if progress:
-            task_id = progress.add_task(f"[yellow]Converting {len(entries)} texts to Markdown...", total=len(entries))
+            task_id = progress.add_task(f"[yellow]Converting {len(todo)} texts to Markdown...", total=len(todo))
 
-        parsed: List[Tuple[Dict[str, Any], Dict[str, Any]]] = []
-        for e in entries:
-            p = self.parse_entry(e, text=False)  # the text is read when it is written, one at a time
-            if p is None:
-                logger.warning(f"Raw file missing for {e['id']}")
-                if progress and task_id is not None:
-                    progress.advance(task_id)
+        target = self.output_dir
+        if full:
+            self.output_dir.parent.mkdir(parents=True, exist_ok=True)
+            target = Path(tempfile.mkdtemp(prefix=f".{self.output_dir.name}-new-", dir=self.output_dir.parent))
+            target.chmod(0o755)
+        try:
+            work = [(e, str(target / folder / f"{name}.md")) for e, folder, name in todo]
+            jobs = jobs or min(len(work), os.cpu_count() or 1) or 1
+            if jobs > 1:
+                with multiprocessing.Pool(jobs) as pool:
+                    for _ in pool.imap_unordered(self.write_text, work):
+                        if progress and task_id is not None:
+                            progress.advance(task_id)
             else:
-                parsed.append((e, p))
+                for job in work:
+                    self.write_text(job)
+                    if progress and task_id is not None:
+                        progress.advance(task_id)
+            self.generate_catalog(target)
+        except BaseException:
+            if full:
+                shutil.rmtree(target, ignore_errors=True)
+            raise
 
-        # Folder of each text: the manifest's section folder, split by first letter if it is large.
-        per_folder = Counter(e["folder"] for e, _ in parsed)
-        placed: List[Tuple[Dict[str, Any], Dict[str, Any], Path, str]] = []
-        for e, p in parsed:
-            folder = Path(e["folder"])
-            if per_folder[e["folder"]] > BUCKET_LIMIT:
-                folder = folder / bucket_of(p["title"])
-            placed.append((e, p, folder, sanitize_filename(p["title"])))
+        if full:  # swap the folders: files move when GRETIL's sections or titles change
+            old = None
+            if self.output_dir.exists():
+                old = Path(tempfile.mkdtemp(prefix=f".{self.output_dir.name}-old-", dir=self.output_dir.parent))
+                self.output_dir.rename(old / self.output_dir.name)
+            target.rename(self.output_dir)
+            if old:
+                shutil.rmtree(old)
+        return {"total_entries": len(entries), "converted_entries": len(work)}
 
-        # Two texts with one title in one folder (e.g. several recensions): add the GRETIL id to each.
-        clashes = Counter((folder, name) for _, _, folder, name in placed)
-
-        if category == "sanskrit" and not limit and self.output_dir.exists():
-            shutil.rmtree(self.output_dir)  # start clean: files move when GRETIL's sections or titles change
-
-        written = 0
-        for e, p, folder, name in placed:
-            if clashes[(folder, name)] > 1:
-                name = sanitize_filename(f"{p['title']}_{e['id']}")
-            target_dir = self.output_dir / folder
-            target_dir.mkdir(parents=True, exist_ok=True)
-            ledger.clear()
-            text, _ = self.render(e, self.parse_entry(e))
-            (target_dir / f"{name}.md").write_text(text, encoding="utf-8")
-            written += 1
-            if progress and task_id is not None:
-                progress.advance(task_id)
-
-        self.generate_catalog()
-        return {"total_entries": len(entries), "converted_entries": written}
-
-    def generate_catalog(self):
+    def generate_catalog(self, output_dir: Optional[Path] = None):
         """Generate texts/CATALOG.md: all texts by GRETIL section, with links to the Markdown and to GRETIL."""
+        output_dir = output_dir or self.output_dir
         if not MANIFEST_PATH.exists():
             return
         manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
 
         id_to_file: Dict[str, str] = {}
-        for md_file in self.output_dir.glob("**/*.md"):
+        for md_file in output_dir.glob("**/*.md"):
             if md_file.name == "CATALOG.md":
                 continue
-            head = md_file.read_text(encoding="utf-8", errors="ignore")[:6000]
-            if head.startswith("---"):
-                try:
-                    fm = yaml.safe_load(head.split("---", 2)[1])
-                except yaml.YAMLError as err:
-                    logger.warning(f"Error parsing frontmatter in {md_file}: {err}")
-                    continue
-                if isinstance(fm, dict) and fm.get("gretil_id"):
-                    id_to_file[fm["gretil_id"]] = md_file.relative_to(self.output_dir).as_posix()
+            fm = read_front_matter(md_file)
+            if fm.get("gretil_id"):
+                id_to_file[fm["gretil_id"]] = md_file.relative_to(output_dir).as_posix()
 
         by_section: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
         for e in manifest:
@@ -206,8 +340,9 @@ class GRETILConverter:
 
         lines = [
             "# GRETIL Sanskrit texts: catalog\n",
-            "All Sanskrit texts of [GRETIL (Göttingen Register of Electronic Texts in Indian Languages)]"
-            "(https://gretil.sub.uni-goettingen.de/gretil.html), by GRETIL's own sections.\n",
+            "The Sanskrit texts of [GRETIL (Göttingen Register of Electronic Texts in Indian Languages)]"
+            "(https://gretil.sub.uni-goettingen.de/gretil.html) that [the manifest](../data/manifest.json) lists, "
+            "by GRETIL's own sections.\n",
             f"**Texts listed:** {len(manifest)} ({buddhist} Buddhist: the sections *Religious Literature / Buddhist* and "
             f"*Philosophy / Buddhist*). **Converted:** {converted}.\n",
             "## Sections\n",
@@ -230,6 +365,6 @@ class GRETILConverter:
                 )
             lines.append("\n---\n")
 
-        catalog_path = self.output_dir / "CATALOG.md"
+        catalog_path = output_dir / "CATALOG.md"
         catalog_path.parent.mkdir(parents=True, exist_ok=True)
         catalog_path.write_text("\n".join(lines), encoding="utf-8")

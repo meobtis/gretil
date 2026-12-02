@@ -21,13 +21,13 @@ keywords:
 
 # Sahṛdayalīlā
 
-śrīmatām utkarṣaparijñānād vaidagdhyena sahṛdayatvān nāgarikatāsiddhiḥ / yuvatyādīnām utkarṣo dehe\\var{dehe\\lem \\ed; deha# \\ka} guṇālaṅkārajīvitaparikarebhyaḥ / tatra śobhāvidhāyino dharmā guṇāḥ /
+śrīmatām utkarṣaparijñānād vaidagdhyena sahṛdayatvān nāgarikatāsiddhiḥ / yuvatyādīnām utkarṣo dehe[^1] guṇālaṅkārajīvitaparikarebhyaḥ / tatra śobhāvidhāyino dharmā guṇāḥ /
 
 1ab: rūpaṃ varṇaḥ prabhā rāga & ābhijātyaṃ vilāsitā 1cd: lāvaṇyaṃ lakṣaṇaṃ chāyā & saubhāgyaṃ cety amī guṇāḥ
 
-avayavānāṃ rekhāspāṣṭyaṃ rūpaṃ / gauratādidharmaviśeṣo varṇaḥ / kācakācyarūpā\\var{kācakācya#\\lem \\ed; kācakacya# \\kha} ravivatkāntiḥ prabhā / naisargika\\var{naisargika#\\lem \\ed; naisargikaḥ \\kha}smeratvamukhaprasādādiḥ sarveṣām eva cakṣurbandhako dharmo rāgaḥ / kusumadharmā mārdavādir lālanādirūpaḥ sparśaviśeṣaḥ peśalatākhya ābhijātyam / aṅgopāṅgānāṃ yauvanodbhedī manmathavāsanāprayuktaḥ kaṭākṣādivadvibhramākhyaś ceṣṭāviśeṣo vilāsitā / taraṅgidravasvabhāvāpyāyinetrapeyavyāpisnigdhamadhura iva pītimotkarṣaikasāra iva pūrṇenduvadāhlādako dharmaḥ saṃsthānamugdhimavyaṅgyo lāvaṇyam / aṅgopāṅgānām asādhāraṇaśobhāprāśastyahetur aucityātmā sthāyī dharmo lakṣaṇam /
+avayavānāṃ rekhāspāṣṭyaṃ rūpaṃ / gauratādidharmaviśeṣo varṇaḥ / kācakācyarūpā[^2] ravivatkāntiḥ prabhā / naisargikasmeratvamukhaprasādādiḥ[^3] sarveṣām eva cakṣurbandhako dharmo rāgaḥ / kusumadharmā mārdavādir lālanādirūpaḥ sparśaviśeṣaḥ peśalatākhya ābhijātyam / aṅgopāṅgānāṃ yauvanodbhedī manmathavāsanāprayuktaḥ kaṭākṣādivadvibhramākhyaś ceṣṭāviśeṣo vilāsitā / taraṅgidravasvabhāvāpyāyinetrapeyavyāpisnigdhamadhura iva pītimotkarṣaikasāra iva pūrṇenduvadāhlādako dharmaḥ saṃsthānamugdhimavyaṅgyo lāvaṇyam / aṅgopāṅgānām asādhāraṇaśobhāprāśastyahetur aucityātmā sthāyī dharmo lakṣaṇam / tasya yuktapramāṇatādoṣasparśasnigdhavaktraniyatalomāṅgasuśliṣṭasaṃdhānatānāhapariṇāhaucityacakrapadmādilekhāṅkanāyogebhyaḥ prasiddhāṅgapūrṇatādoṣavaikalyadharmasaundaryapramāṇaucityalokāprasiddhaviśiṣṭāṅgayogākhyāḥ krameṇa ṣaḍ bhedāḥ /
 
-tasya yuktapramāṇatādoṣasparśasnigdhavaktraniyatalomāṅgasuśliṣṭasaṃdhānatānāhapariṇāhaucityacakrapadmādilekhāṅkanāyogebhyaḥ prasiddhāṅgapūrṇatādoṣavaikalyadharmasaundaryapramāṇaucityalokāprasiddhaviśiṣṭāṅgayogākhyāḥ krameṇa ṣaḍ bhedāḥ / agrāmyatayā vakrimatvakhyāpinī tāmbūlaparidhānanṛttabhaṇitigamanādisthānakeṣu sūkṣmā bhaṅgiś chāyā / sphurallakṣmyupabhogaparimalādigamyo 'ntaḥsāro rañjakatayā vaśīkartā sahṛdayasaṃvedyadharmabhedaś ca saubhāgyam / tatrādye smaramadapulakādayo bhedāḥ antye tu maṇita+rūpa+paribhoga+adhara+āsvāda+saurabha+ādibhir yugapad+rasavattvāt pañca+indriya+sukha+lābhaḥ //
+agrāmyatayā vakrimatvakhyāpinī tāmbūlaparidhānanṛttabhaṇitigamanādisthānakeṣu sūkṣmā bhaṅgiś chāyā / sphurallakṣmyupabhogaparimalādigamyo 'ntaḥsāro rañjakatayā vaśīkartā sahṛdayasaṃvedyadharmabhedaś ca saubhāgyam / tatrādye smaramadapulakādayo bhedāḥ antye tu maṇita+rūpa+paribhoga+adhara+āsvāda+saurabha+ādibhir yugapad+rasavattvāt pañca+indriya+sukha+lābhaḥ //
 
 iti śrīrājānakaruyyakaviracitāyāṃ sahṛdayalīlāyāṃ guṇollekhaḥ prathamaḥ
 
@@ -50,3 +50,9 @@ iti śrīrājānakaruyyakaviracitāyāṃ sahṛdayalīlāyāṃ jīvitollekhas 
 iti śrīrājānakaruyyakaviracitāyāṃ sahṛdayalīlāyāṃ parikarollekhaś caturthaḥ //
 
 samāpteyaṃ sahṛdayalīlā //
+
+[^1]: dehe] ed.; deha# ka
+
+[^2]: kācakācya#] ed.; kācakacya# kha
+
+[^3]: naisargika#] ed.; naisargikaḥ kha

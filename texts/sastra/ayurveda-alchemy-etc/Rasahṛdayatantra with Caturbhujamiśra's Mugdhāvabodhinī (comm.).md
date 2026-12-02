@@ -1980,7 +1980,9 @@ athavā samuccaye avyayo rekārthasambandhāt pakṣāntare ca // 3.21-23:18 //
 
 ### 3.24-25
 
-\<mercury:: māraṇa, compound with gold> athavā gandhakapiṣṭiṃ paktvā drutagandhakasya madhye tu // 3.24 //
+\<mercury:: māraṇa, compound with gold>
+
+athavā gandhakapiṣṭiṃ paktvā drutagandhakasya madhye tu // 3.24 //
 
 sā cāpi hemapiṣṭirvipacyate gandhake bhūyaḥ /  
 itthaṃ hemnā sūto milati dvaṃdve tathā kṣaṇānmriyate // 3.25 //
@@ -3494,7 +3496,7 @@ kiṃ kṛtvā pañcabhiḥ pūrvoktaiḥ grāsaiścāru yathā syāttathā ghan
 
 ### 6.14-15
 
-<Ōnderung von phys. Eig. von Hg nach jāraṇa>  
+<Änderung von phys. Eig. von Hg nach jāraṇa>  
 dhūmraściṭiciṭiśabdo maṇḍūkagatistathā sakampaśca /  
 niṣkampo bhavati raso vijñātavyo'bhrajīrṇastu // 6.14 //
 
@@ -4043,7 +4045,9 @@ kimidaṃ gandhakagairikaśilālakṣitikhecaram iti gandhakaṃ pratītaṃ gai
 
 ### 9.5-6
 
-\<sāraloha> uparasasaṃjñakamidaṃ syāt śikhiśaśinau sāralohākhyau // 9.5 //
+\<sāraloha>
+
+uparasasaṃjñakamidaṃ syāt śikhiśaśinau sāralohākhyau // 9.5 //
 
 \<pūtiloha>  
 tāmrāratīkṣṇakāntābhrasattvalohāni vaṅganāgau ca /  
@@ -4071,7 +4075,9 @@ kāni sauvarcalasaindhavakacūlikasāmudraromakabiḍānīti sauvarcalaṃ rucak
 
 ### 9.7
 
-\<trikṣāra> ṣaṭ lavaṇānyetāni tu svarjīṭaṅkaṇayavakṣārāḥ // 9.7 //
+\<trikṣāra>
+
+ṣaṭ lavaṇānyetāni tu svarjīṭaṅkaṇayavakṣārāḥ // 9.7 //
 
 \*Comm. Mugdhāvabodhinī:
 
@@ -4106,7 +4112,9 @@ sakṣārāmlairvaikrāntakaṃ svinnaṃ dolābhidhānena sveditaṃ kuryāt ta
 
 ### 9.10-11
 
-\<kānta (= cumbaka):: śodhana> tad drutamātraṃ śudhyati kāntaṃ śaśaraktabhāvanayā // 9.10 //
+\<kānta (= cumbaka):: śodhana>
+
+tad drutamātraṃ śudhyati kāntaṃ śaśaraktabhāvanayā // 9.10 //
 
 \<sasyaka:: śodhana>  
 sasyakamapi raktagaṇaiḥ subhāvitaṃ sneharāgasaṃsiktam /  
@@ -4476,7 +4484,9 @@ tasmin satve śulbe milati sati kiṭṭatāṃ yāti lohamalasadṛśaṃ syāt
 
 ### 11.2
 
-\<passende Stoffe für svarṇa-, tārakriyā> hemakriyāsu kariṇā trapuṇā tārakriyāsu nirvyūḍham // 11.2 //
+\<passende Stoffe für svarṇa-, tārakriyā>
+
+hemakriyāsu kariṇā trapuṇā tārakriyāsu nirvyūḍham // 11.2 //
 
 \*Comm. Mugdhāvabodhinī:
 
@@ -4793,7 +4803,9 @@ iti // 12.9:8 //
 
 ### 12.10
 
-\<melāpana of abhrasattva with diff. substances> raviśaśitīkṣṇairevaṃ milanti gaganādisatvāni // 12.10 //
+\<melāpana of abhrasattva with diff. substances>
+
+raviśaśitīkṣṇairevaṃ milanti gaganādisatvāni // 12.10 //
 
 \*Comm. Mugdhāvabodhinī:
 
@@ -5051,7 +5063,9 @@ paścāt triguṇasīsakadānānantaraṃ hemnā kanakena saha rasabījaṃ mah�
 
 ### 14.8-9
 
-\<mercury:: māraṇa> tālakasūtenāpi ca kṛtvā vaṭikāṃ niyāmakauṣadhibhiḥ // 14.8 //
+\<mercury:: māraṇa>
+
+tālakasūtenāpi ca kṛtvā vaṭikāṃ niyāmakauṣadhibhiḥ // 14.8 //
 
 evaṃ nigṛhya dhūmaṃ sudhiyā rasamāraṇaṃ kāryam /  
 rasabandhakaraṃ pāradabandhapradaṃ ca punaḥ tālakaṃ haritālaṃ sūto rasaḥ tenāpi niyāmakauṣadhibhiśca śatāvaryādibhiḥ pūrvoktābhir guṭikāṃ kṛtvā nigṛhya dhūmaṃ rundhitadhūmaṃ yathā syāttathā sudhiyā matimatā rasajñena evamamunā vidhinā rasamāraṇaṃ kāryaṃ pāradabandhaḥ kārya ityarthaḥ // 14.8:1 //
@@ -6055,7 +6069,9 @@ sāritasya uktavidhānena sāraṇākṛtasya vedhādi krāmaṇaṃ karma vedha
 
 ### 18.9
 
-\<lepavedha/pattrarañjana> pādādijīrṇabījo yujyate patralepena // 18.9 //
+\<lepavedha/pattrarañjana>
+
+pādādijīrṇabījo yujyate patralepena // 18.9 //
 
 \*Comm. Mugdhāvabodhinī:
 
@@ -6496,7 +6512,9 @@ pakvaṃ yanmākṣikacūrṇaṃ taddhemnā kṛtvā // 18.56:5 //
 
 ### 18.57-63
 
-\<gold:: rañjana (??)> pādādijīrṇasūte lihyāt patrāṇi hemakṛṣṭīnām // 18.57 //
+\<gold:: rañjana (??)>
+
+pādādijīrṇasūte lihyāt patrāṇi hemakṛṣṭīnām // 18.57 //
 
 krāmaṇayogena tato vilipya vidhinā nidhāya tulyādhaḥ /  
 paścāddhemnā sahitaṃ dhmātaṃ mūṣodare samāvartya // 18.58 //

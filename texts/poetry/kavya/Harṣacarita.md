@@ -8,10 +8,10 @@ language: sa
 gretil_id: sa_bANa-harSacarita
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bANa-harSacarita.xml
 author: Bāṇa
-source_edition: 'Parab: The Harṣacharita of Bāṇabhaṭṭa. 7th ed. Bombay : Nirnaya-Sagar Press 1946'
+source_edition: 'Parab: The Harṣacharita of Bāṇabhaṭṭa. 7th ed. Bombay: Nirnaya-Sagar Press 1946'
 contributors:
-- 'data entry: Jens Thomas'
-- 'contribution to GRETIL: Jens Thomas'
+- 'data entry: Jens Thomas, Willem Bollée'
+- 'contribution to GRETIL: Jens Thomas, Willem Bollée'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

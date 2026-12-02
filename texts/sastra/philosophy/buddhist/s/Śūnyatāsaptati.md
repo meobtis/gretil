@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_nAgArjuna-zUnyatAsaptati
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-zUnyatAsaptati.xml
 author: Nāgārjuna
-source_edition: 'Acarya Sempa Dorje: Sunyata Saptati. Sarnath : Central Institute of High Tibetan Studies (CIHTS), 1985'
+source_edition: 'Acarya Sempa Dorje: Sunyata Saptati. Sarnath: Central Institute of High Tibetan Studies (CIHTS), 1985'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

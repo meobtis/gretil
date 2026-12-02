@@ -20,1421 +20,1515 @@ keywords:
 
 # Sūryasiddhānta
 
-1.01a: acintyāvyaktarūpāya nirguṇāya guṇātmane/  
-1.01b: samastajagadādhāramūrtaye brahmaṇe namaH//
+acintyāvyaktarūpāya nirguṇāya guṇātmane/  
+samastajagadādhāramūrtaye brahmaṇe namaH// 1.01 //
 
-1.02a: alpāvaśiṣṭe tu kṛte \*mayo nāma mahāsuraH/(B mayanāma) 1.02b: rahasyaṃ paramaṃ puṇyaṃ jijñāsur jñānam uttamam//
+alpāvaśiṣṭe tu kṛte \*mayo nāma mahāsuraH/(B mayanāma)  
+rahasyaṃ paramaṃ puṇyaṃ jijñāsur jñānam uttamam// 1.02 //
 
-1.03a: vedāṅgam agryam akhilaṃ jyotiṣāṃ gatikāraṇam/  
-1.03b: ārādhayan vivasvantaṃ tapas tepe suduścaram//
+vedāṅgam agryam akhilaṃ jyotiṣāṃ gatikāraṇam/  
+ārādhayan vivasvantaṃ tapas tepe suduścaram// 1.03 //
 
-1.04a: toṣitas tapasā tena prītas tasmai varārthine/  
-1.04b: grahāṇāṃ caritaṃ prādān mayāya savitā svayam//
+toṣitas tapasā tena prītas tasmai varārthine/  
+grahāṇāṃ caritaṃ prādān mayāya savitā svayam// 1.04 //
 
-1.05a: viditas te \*mayā bhāvas toṣitas tapasā hy aham/ (ḍ mayābhāvas) 1.05b: dadyāṃ kālāśrayaṃ jñānaṃ grahāṇāṃ caritaṃ mahat//
+viditas te \*mayā bhāvas toṣitas tapasā hy aham/ (ḍ mayābhāvas)  
+dadyāṃ kālāśrayaṃ jñānaṃ grahāṇāṃ caritaṃ mahat// 1.05 //
 
-1.06a: na me tejaHsahaH kaścid ākhyātuṃ nāsti me kṣaṇaH/  
-1.06b: madaṃśaH puruṣo +ayaṃ te niHśeṣaṃ kathayiṣyati//
+na me tejaHsahaH kaścid ākhyātuṃ nāsti me kṣaṇaH/  
+madaṃśaH puruṣo +ayaṃ te niHśeṣaṃ kathayiṣyati// 1.06 //
 
-1.07a: ity uktvāntardadhe devaH samādiśyāṃśam ātmanaH/  
-1.07b: sa pumān mayam āhedaṃ praṇataṃ prāñjalisthitam//
+ity uktvāntardadhe devaH samādiśyāṃśam ātmanaH/  
+sa pumān mayam āhedaṃ praṇataṃ prāñjalisthitam// 1.07 //
 
-1.08a: śṛṇuṣvaikamanāH pūrvaṃ yad uktaṃ jñānam uttamam/  
-1.08b: yuge yuge maharṣīṇāṃ svayam eva vivasvatā//
+śṛṇuṣvaikamanāH pūrvaṃ yad uktaṃ jñānam uttamam/  
+yuge yuge maharṣīṇāṃ svayam eva vivasvatā// 1.08 //
 
-1.09a: śāstram ādyaṃ tad evedaṃ yat pūrvaṃ prāha bhāskaraH/ 1.09b: yugānāṃ parivartena kālabhedo +atra \*kevalaH//(B kevalam)
+śāstram ādyaṃ tad evedaṃ yat pūrvaṃ prāha bhāskaraH/  
+yugānāṃ parivartena kālabhedo +atra \*kevalaH//(B kevalam) // 1.09 //
 
-1.10a: lokānām antakṛt kālaH kālo +anyaH kalanātmakaH/  
-1.10b: sa dvidhā sthūlasūkṣmatvān mūrtaś cāmūrta ucyate//
+lokānām antakṛt kālaH kālo +anyaH kalanātmakaH/  
+sa dvidhā sthūlasūkṣmatvān mūrtaś cāmūrta ucyate// 1.10 //
 
-1.11a: prāṇādiH kathito mūrtas truṭyādyo +amūrtasaṃjñakaH/  
-1.11b: ṣaḍbhiH prāṇair vināḍī syāt tatṣaṣṭyā nāḍikā smṛtā//
+prāṇādiH kathito mūrtas truṭyādyo +amūrtasaṃjñakaH/  
+ṣaḍbhiH prāṇair vināḍī syāt tatṣaṣṭyā nāḍikā smṛtā// 1.11 //
 
-1.12a: nāḍīṣaṣṭyā tu nākṣatram ahorātraṃ prakīrtitam/  
-1.12b: tattriṃśatā bhaven māsaH sāvano +arkodayais tathā//
+nāḍīṣaṣṭyā tu nākṣatram ahorātraṃ prakīrtitam/  
+tattriṃśatā bhaven māsaH sāvano +arkodayais tathā// 1.12 //
 
-1.13a: aindavas tithibhis tadvat saṃkrāntyā saura ucyate/  
-1.13b: māsair dvādaśabhir varṣaṃ divyaṃ tad aha ucyate//
+aindavas tithibhis tadvat saṃkrāntyā saura ucyate/  
+māsair dvādaśabhir varṣaṃ divyaṃ tad aha ucyate// 1.13 //
 
-1.14a: surāsurāṇām anyonyam ahorātraṃ viparyayāt/  
-1.14b: tatṣaṣṭiH ṣaḍguṇā divyaṃ varṣam āsuram eva ca//
+surāsurāṇām anyonyam ahorātraṃ viparyayāt/  
+tatṣaṣṭiH ṣaḍguṇā divyaṃ varṣam āsuram eva ca// 1.14 //
 
-1.15a: taddvādaśasahasrāṇi caturyugam udāhṛtam/  
-1.15b: sūryābdasaṃkhyayā dvitrisāgarair ayutāhataiH//
+taddvādaśasahasrāṇi caturyugam udāhṛtam/  
+sūryābdasaṃkhyayā dvitrisāgarair ayutāhataiH// 1.15 //
 
-1.16a: sandhyāsandhyāṃśasahitaṃ vijñeyaṃ taccaturyugam/  
-1.16b: kṛtādīnāṃ vyavastheyaṃ dharmapādavyavasthayā//
+sandhyāsandhyāṃśasahitaṃ vijñeyaṃ taccaturyugam/  
+kṛtādīnāṃ vyavastheyaṃ dharmapādavyavasthayā// 1.16 //
 
-1.17a: yugasya daśamo bhāgaś catustridvyekasaṅguṇaH/  
-1.17b: kramāt kṛtayugādīnāṃ ṣaṣṭhāṃśaH sandhyayoH svakaH//
+yugasya daśamo bhāgaś catustridvyekasaṅguṇaH/  
+kramāt kṛtayugādīnāṃ ṣaṣṭhāṃśaH sandhyayoH svakaH// 1.17 //
 
-1.18a: yugānāṃ saptatiH saikā manvantaram ihocyate/ 1.18b: \*kṛtābdasaṃkhyās tasyānte sandhiH prokto jalaplavaH//(B ṛtābdasaṃkhyā)
+yugānāṃ saptatiH saikā manvantaram ihocyate/  
+\*kṛtābdasaṃkhyās tasyānte sandhiH prokto jalaplavaH//(B ṛtābdasaṃkhyā) // 1.18 //
 
-1.19a: sasandhayas te manavaH kalpe jñeyās caturdaśa/  
-1.19b: kṛtapramāṇaH kalpādau sandhiH pañcadaśaH smṛtaH//
+sasandhayas te manavaH kalpe jñeyās caturdaśa/  
+kṛtapramāṇaH kalpādau sandhiH pañcadaśaH smṛtaH// 1.19 //
 
-1.20a: ittham yugasahasreṇa bhūtasaṃhārakārakaH/  
-1.20b: kalpo brāhmam ahaH proktaṃ śarvarī tasya tāvatī//
+ittham yugasahasreṇa bhūtasaṃhārakārakaH/  
+kalpo brāhmam ahaH proktaṃ śarvarī tasya tāvatī// 1.20 //
 
-1.21a: paramāyuH śataṃ tasya tayāhorātrasaṃkhyayā/  
-1.21b: āyuṣo +ardhamitaṃ tasya śeṣakalpo +ayam ādimaH//
+paramāyuH śataṃ tasya tayāhorātrasaṃkhyayā/  
+āyuṣo +ardhamitaṃ tasya śeṣakalpo +ayam ādimaH// 1.21 //
 
-1.22a: kalpād asmāc ca manavaH ṣaḍ vyatītāH sasandhayaH/ 1.22b: vaivasvatasya ca \*manor yugānāṃ trighano gataH//(B manoyugānāṃ)
+kalpād asmāc ca manavaH ṣaḍ vyatītāH sasandhayaH/  
+vaivasvatasya ca \*manor yugānāṃ trighano gataH//(B manoyugānāṃ) // 1.22 //
 
-1.23a: aṣṭāviṃśād yugād asmād yātam etat kṛtaṃ yugam/  
-1.23b: ataH kālaṃ prasaṃkhyāya saṃkhyām ekatra piṇḍayet//
+aṣṭāviṃśād yugād asmād yātam etat kṛtaṃ yugam/  
+ataH kālaṃ prasaṃkhyāya saṃkhyām ekatra piṇḍayet// 1.23 //
 
-1.24a: graharkṣadevadaityādi sṛjato +asya carācaram/  
-1.24b: kṛtādrivedā divyābdāH śataghnā vedhaso gatāH//
+graharkṣadevadaityādi sṛjato +asya carācaram/  
+kṛtādrivedā divyābdāH śataghnā vedhaso gatāH// 1.24 //
 
-1.25a: paścād vrajanto +atijavān nakṣatraiH satataṃ grahāH/  
-1.25b: jīyamānās tu lambante tulyam eva svamārgagāH//
+paścād vrajanto +atijavān nakṣatraiH satataṃ grahāH/  
+jīyamānās tu lambante tulyam eva svamārgagāH// 1.25 //
 
-1.26a: prāggatitvam atas teṣāṃ bhagaṇaiH pratyahaṃ gatiH/  
-1.26b: pariṇāhavaśād bhinnā tadvaśād bhāni bhuñjate//
+prāggatitvam atas teṣāṃ bhagaṇaiH pratyahaṃ gatiH/  
+pariṇāhavaśād bhinnā tadvaśād bhāni bhuñjate// 1.26 //
 
-1.27a: śīghragas tāny athālpena kālena mahatālpagaH/  
-1.27b: teṣāṃ tu parivartena pauṣṇānte bhagaṇaH smṛtaH//
+śīghragas tāny athālpena kālena mahatālpagaH/  
+teṣāṃ tu parivartena pauṣṇānte bhagaṇaH smṛtaH// 1.27 //
 
-1.28a: vikalānāṃ kalā ṣaṣṭyā tatṣaṣṭyā bhāga ucyate/  
-1.28b: tattriṃśatā bhaved rāśir bhagaṇo dvādaśaiva te//
+vikalānāṃ kalā ṣaṣṭyā tatṣaṣṭyā bhāga ucyate/  
+tattriṃśatā bhaved rāśir bhagaṇo dvādaśaiva te// 1.28 //
 
-1.29a: yuge sūryajñaśukrāṇām khacatuṣkaradārṇavāH/  
-1.29b: kujārkiguruśīghrāṇāṃ bhagaṇāH pūrvayāyinām//
+yuge sūryajñaśukrāṇām khacatuṣkaradārṇavāH/  
+kujārkiguruśīghrāṇāṃ bhagaṇāH pūrvayāyinām// 1.29 //
 
-1.30a: indo rasāgnitritrīṣusaptabhūdharamārgaṇāH/(57753336) 1.30b: dasratryaṣṭarasāṅkākṣilocanāni kujasya tu//(2296832) checked
+indo rasāgnitritrīṣusaptabhūdharamārgaṇāH/(57753336)  
+dasratryaṣṭarasāṅkākṣilocanāni kujasya tu//(2296832) checked // 1.30 //
 
-1.31a: budhaśīghrasya śūnyartukhādritryaṅkanagendavaH/(17937060) 1.31b: bṛhaspateH khadasrākṣivedaṣaḍvahnayas tathā//(364220)
+budhaśīghrasya śūnyartukhādritryaṅkanagendavaH/(17937060)  
+bṛhaspateH khadasrākṣivedaṣaḍvahnayas tathā//(364220) // 1.31 //
 
-1.32a: sitaśīghrasya ṣaṭsaptatriyamāśvikhabhūdharāH/(7022376) 1.32b: śaner bhujaṅgaṣaṭpañcarasavedaniśākarāH//(146568)
+sitaśīghrasya ṣaṭsaptatriyamāśvikhabhūdharāH/(7022376)  
+śaner bhujaṅgaṣaṭpañcarasavedaniśākarāH//(146568) // 1.32 //
 
-1.33a: candroccasyāgniśūnyāśvivasusarpārṇavā yuge/(488203) 1.33b: vāmaṃ pātasya vasvagniyamāśviśikhidasrakāH//(232238)
+candroccasyāgniśūnyāśvivasusarpārṇavā yuge/(488203)  
+vāmaṃ pātasya vasvagniyamāśviśikhidasrakāH//(232238) // 1.33 //
 
-1.34a: bhānām aṣṭākṣivasvadritridvidvyaṣṭaśarendavaH/(1582237828) 1.34b: bhodayā bhagaṇaiH svaiH svair ūnāH svasvodayā yuge//
+bhānām aṣṭākṣivasvadritridvidvyaṣṭaśarendavaH/(1582237828)  
+bhodayā bhagaṇaiH svaiH svair ūnāH svasvodayā yuge// 1.34 //
 
-1.35a: bhavanti śaśino māsāH sūryendubhagaṇāntaram/  
-1.35b: ravimāsonitās te tu śeṣāH syur adhimāsakāH//
+bhavanti śaśino māsāH sūryendubhagaṇāntaram/  
+ravimāsonitās te tu śeṣāH syur adhimāsakāH// 1.35 //
 
-1.36a: sāvahāhāni cāndrebhyo dyubhyaH projjhya tithikṣayāH/  
-1.36b: udayād udayaṃ bhānor bhūmisāvanavāsaraH//
+sāvahāhāni cāndrebhyo dyubhyaH projjhya tithikṣayāH/  
+udayād udayaṃ bhānor bhūmisāvanavāsaraH// 1.36 //
 
-1.37a: vasudvyaṣṭādrirūpāṅkasaptādritithayo yuge/(1577917828) 1.37b: cāndrāH khāṣṭakhakhavyomakhāgnikhartuniśākarāH//(1603000080)
+vasudvyaṣṭādrirūpāṅkasaptādritithayo yuge/(1577917828)  
+cāndrāH khāṣṭakhakhavyomakhāgnikhartuniśākarāH//(1603000080) // 1.37 //
 
-1.38a: ṣaḍvahnitrihutāśāṅkatithayaś cādhimāsakāH/(1593336) 1.38b: tithikṣayā yamārthāśvidvyaṣṭavyomaśarāśvinaH//(25082252)
+ṣaḍvahnitrihutāśāṅkatithayaś cādhimāsakāH/(1593336)  
+tithikṣayā yamārthāśvidvyaṣṭavyomaśarāśvinaH//(25082252) // 1.38 //
 
-1.39a: khacatuṣkasamudrāṣṭakupañca ravimāsakāH/(51840000) 1.39b: bhavanti bhodayā bhānubhagaṇair ūnitāH kvahāH//
+khacatuṣkasamudrāṣṭakupañca ravimāsakāH/(51840000)  
+bhavanti bhodayā bhānubhagaṇair ūnitāH kvahāH// 1.39 //
 
-1.40a: adhimāsonarātryārkṣacāndrasāvanavāsarāH/  
-1.40b: ete sahasraguṇitāH kalpe syur bhagaṇādayaH//
+adhimāsonarātryārkṣacāndrasāvanavāsarāH/  
+ete sahasraguṇitāH kalpe syur bhagaṇādayaH// 1.40 //
 
-1.41a: prāggateH sūryamandasya kalpe saptāṣṭavahnayaH/(387) 1.41b: kaujasya vedakhayamā baudhasyāṣṭartuvahnayaH//(204, 368)
+prāggateH sūryamandasya kalpe saptāṣṭavahnayaH/(387)  
+kaujasya vedakhayamā baudhasyāṣṭartuvahnayaH//(204, 368) // 1.41 //
 
-1.42a: khakharandhrāṇi jaivasya śaukrasyārthaguṇeṣavaH/(900, 535) 1.42b: go +agnayaH śanimandasya pātānām atha vāmataH//(39)
+khakharandhrāṇi jaivasya śaukrasyārthaguṇeṣavaH/(900, 535)  
+go +agnayaH śanimandasya pātānām atha vāmataH//(39) // 1.42 //
 
-1.43a: manudasrās tu kaujasya baudhasyāṣṭāṣṭasāgarāH/ (214, 488) 1.43b: kṛtādricandrā jaivasya trikhāṅkāś ca tathā bhṛgos //(ḍ bhṛgos tathā)(174, 903)
+manudasrās tu kaujasya baudhasyāṣṭāṣṭasāgarāH/ (214, 488)  
+kṛtādricandrā jaivasya trikhāṅkāś ca tathā bhṛgos //(ḍ bhṛgos tathā)(174, 903) // 1.43 //
 
-1.44a: śanipātasya bhagaṇāH kalpe yamarasartavaH/(662) 1.44b: bhagaṇāH pūrvam evātra proktāś candroccapātayoH//
+śanipātasya bhagaṇāH kalpe yamarasartavaH/(662)  
+bhagaṇāH pūrvam evātra proktāś candroccapātayoH// 1.44 //
 
-1.45a: ṣaṇmanūnāṃ tu sampīḍya kālaṃ tatsandhibhiH saha/  
-1.45b: kalpādisandhinā sārdhaṃ vaivasvatamanos tathā//
+ṣaṇmanūnāṃ tu sampīḍya kālaṃ tatsandhibhiH saha/  
+kalpādisandhinā sārdhaṃ vaivasvatamanos tathā// 1.45 //
 
-1.46a: yugānām trighanaṃ yātaṃ tathā kṛtayugaṃ tv idam/  
-1.46b: projjhya sṛṣṭes tataH kālaṃ pūrvoktaṃ divyasaṃkhyayā//
+yugānām trighanaṃ yātaṃ tathā kṛtayugaṃ tv idam/  
+projjhya sṛṣṭes tataH kālaṃ pūrvoktaṃ divyasaṃkhyayā// 1.46 //
 
-1.47a: sūryābdasaṃkhyayā jñeyāH kṛtasyānte gatā amī/  
-1.47b: khacatuṣkayamādryagniśararandhraniśākarāH//(1953720000)
+sūryābdasaṃkhyayā jñeyāH kṛtasyānte gatā amī/  
+khacatuṣkayamādryagniśararandhraniśākarāH//(1953720000) // 1.47 //
 
-1.48a: ata ūrdhvam amī yuktā gatakālābdasaṃkhyayā/  
-1.48b: māsīkṛtā yutā māsair madhuśuklādibhir gataiH//
+ata ūrdhvam amī yuktā gatakālābdasaṃkhyayā/  
+māsīkṛtā yutā māsair madhuśuklādibhir gataiH// 1.48 //
 
-1.49a: pṛthakṣthās te +adhimāsaghnāH sūryamāsavibhājitāH/  
-1.49b: labdhādhimāsakair yuktā dinīkṛtya dinānvitāH//
+pṛthakṣthās te +adhimāsaghnāH sūryamāsavibhājitāH/  
+labdhādhimāsakair yuktā dinīkṛtya dinānvitāH// 1.49 //
 
-1.50a: dviṣṭhās tithikṣayābhyastāś cāndravāsarabhājitāH/  
-1.50b: labdhonarātrirahitā laṅkāyām ārdharātrikaH//
+dviṣṭhās tithikṣayābhyastāś cāndravāsarabhājitāH/  
+labdhonarātrirahitā laṅkāyām ārdharātrikaH// 1.50 //
 
-1.51a: sāvano dyugaṇaH sūryād dinamāsābdapās tataH/  
-1.51b: saptabhiH kṣayitaH śeṣaH sūryādyo vāsareśvaraH//
+sāvano dyugaṇaH sūryād dinamāsābdapās tataH/  
+saptabhiH kṣayitaH śeṣaH sūryādyo vāsareśvaraH// 1.51 //
 
-1.52a: māsābdadinasaṃkhyāptaṃ dvitrighnaṃ rūpasaṃyutam/  
-1.52b: saptoddhṛtāvaśeṣau tu vijñeyau māsavarṣau//
+māsābdadinasaṃkhyāptaṃ dvitrighnaṃ rūpasaṃyutam/  
+saptoddhṛtāvaśeṣau tu vijñeyau māsavarṣau// 1.52 //
 
-1.53a: yathā svabhaganābhyasto dinarāśiH kuvāsaraiH/  
-1.53b: vibhājito madhyagatyā bhagaṇādir graho bhavet//
+yathā svabhaganābhyasto dinarāśiH kuvāsaraiH/  
+vibhājito madhyagatyā bhagaṇādir graho bhavet// 1.53 //
 
-1.54a: evaṃ svaśīghramandoccā ye proktāH pūrvayāyinaH/  
-1.54b: vilomagatayaH pātās tadvac cakrād viśodhitāH//
+evaṃ svaśīghramandoccā ye proktāH pūrvayāyinaH/  
+vilomagatayaH pātās tadvac cakrād viśodhitāH// 1.54 //
 
-1.55a: dvādaśaghnā guror yātā bhagaṇā vartamānakaiH/  
-1.55b: rāśibhiH sahitāH śuddhāH ṣaṣṭyā syur vijayādayaH//
+dvādaśaghnā guror yātā bhagaṇā vartamānakaiH/  
+rāśibhiH sahitāH śuddhāH ṣaṣṭyā syur vijayādayaH// 1.55 //
 
-1.56a: vistareṇaitad uditaṃ saṃkṣepād vyāvahārikam/  
-1.56b: madhyamānayanaṃ kāryaṃ grahāṇām iṣṭato yugāt//
+vistareṇaitad uditaṃ saṃkṣepād vyāvahārikam/  
+madhyamānayanaṃ kāryaṃ grahāṇām iṣṭato yugāt// 1.56 //
 
-1.57a: asmin kṛtayugasyānte sarve madhyagatā grahāH/  
-1.57b: \*vinā tu pātamandoccān meṣādau tulyatām itāH (ḍ vinendu)//
+asmin kṛtayugasyānte sarve madhyagatā grahāH/  
+\*vinā tu pātamandoccān meṣādau tulyatām itāH (ḍ vinendu)// 1.57 //
 
-1.58a: makarādau śaśāṅkoccaṃ tatpātas tu tulādigaH/  
-1.58b: niraṃśatvam gatāś cānye noktās te mandacāriṇaH//
+makarādau śaśāṅkoccaṃ tatpātas tu tulādigaH/  
+niraṃśatvam gatāś cānye noktās te mandacāriṇaH// 1.58 //
 
-1.59a: yojanāni śatāny aṣṭau bhūkarṇo dviguṇāni tu/  
-1.59b: tadvargato daśaguṇāt padaṃ bhūparidhir bhavet//
+yojanāni śatāny aṣṭau bhūkarṇo dviguṇāni tu/  
+tadvargato daśaguṇāt padaṃ bhūparidhir bhavet// 1.59 //
 
-1.60a: lambajyāghnas trijīvāptaH sphuṭo bhūparidhiH svakaH/  
-1.60b: tena deśāntarābhyastā grahabhuktir vibhājitā//
+lambajyāghnas trijīvāptaH sphuṭo bhūparidhiH svakaH/  
+tena deśāntarābhyastā grahabhuktir vibhājitā// 1.60 //
 
-1.61a: kalādi tat phalaṃ prācyāṃ grahebhyaH pariśodhayet/  
-1.61b: rekhāpratīcīsaṃsthāne prakṣipet syuH svadeśajā//
+kalādi tat phalaṃ prācyāṃ grahebhyaH pariśodhayet/  
+rekhāpratīcīsaṃsthāne prakṣipet syuH svadeśajā// 1.61 //
 
-1.62a: rākṣasālayadevaukaHśailayor madhyasūtragāH/  
-1.62b: rohītakam avantī ca yathā sannihitaṃ saraH//
+rākṣasālayadevaukaHśailayor madhyasūtragāH/  
+rohītakam avantī ca yathā sannihitaṃ saraH// 1.62 //
 
-1.63a: atītyonmīlanād indoH paścāt tadgaṇitāgatāt/(C atītyonmīlanād indor dṛkṣiddhir gaṇitāgatāt/) 1.63b: yadā bhavet tadā prācyāṃ svasthānaṃ madhyato bhavet//
+atītyonmīlanād indoH paścāt tadgaṇitāgatāt/(C atītyonmīlanād indor dṛkṣiddhir gaṇitāgatāt/)  
+yadā bhavet tadā prācyāṃ svasthānaṃ madhyato bhavet// 1.63 //
 
-1.64a: aprāpya ca bhavet paścād evaṃ vāpi nimīlanāt/  
-1.64b: tayor antaranāḍībhir hanyād bhūparidhiṃ sphuṭam//
+aprāpya ca bhavet paścād evaṃ vāpi nimīlanāt/  
+tayor antaranāḍībhir hanyād bhūparidhiṃ sphuṭam// 1.64 //
 
-1.65a: ṣaṣṭyā vibhajya labdhais tu yojanaiH prāg athāparaiH/  
-1.65b: svadeśaH paridhau jñeyaH kuryād deśāntaraṃ hi taiH//
+ṣaṣṭyā vibhajya labdhais tu yojanaiH prāg athāparaiH/  
+svadeśaH paridhau jñeyaH kuryād deśāntaraṃ hi taiH// 1.65 //
 
-1.66a: vārapravṛttiH prāgdeśe kṣapārdhe +abhyadhike bhavet/  
-1.66b: taddeśāntaranāḍībhiH paścād ūne vinirdiśet//
+vārapravṛttiH prāgdeśe kṣapārdhe +abhyadhike bhavet/  
+taddeśāntaranāḍībhiH paścād ūne vinirdiśet// 1.66 //
 
-1.67a: iṣṭanāḍīguṇā bhuktiH ṣaṣṭyā bhaktā kalādikam/  
-1.67b: gate śodhyaṃ yutaṃ gamye kṛtvā tātkāliko bhavet//
+iṣṭanāḍīguṇā bhuktiH ṣaṣṭyā bhaktā kalādikam/  
+gate śodhyaṃ yutaṃ gamye kṛtvā tātkāliko bhavet// 1.67 //
 
-1.68a: bhacakraliptāśītyaṃśaṃ paramaṃ dakṣiṇottaram/  
-1.68b: vikṣipyate svapātena svakrāntyantād anuṣṇaguH//
+bhacakraliptāśītyaṃśaṃ paramaṃ dakṣiṇottaram/  
+vikṣipyate svapātena svakrāntyantād anuṣṇaguH// 1.68 //
 
-1.69a: tannavāṃśaṃ dviguṇitaṃ jīvas triguṇitaṃ kujaH/  
-1.69b: budhaśukrārkajāH pātair vikṣipyante caturguṇam//
+tannavāṃśaṃ dviguṇitaṃ jīvas triguṇitaṃ kujaH/  
+budhaśukrārkajāH pātair vikṣipyante caturguṇam// 1.69 //
 
-1.70a: evam trighanarandhrārkarasārkārkā daśāhatāH/  
-1.70b: candrādīnāṃ kramād uktā madhyavikeṣepaliptikāH//
+evam trighanarandhrārkarasārkārkā daśāhatāH/  
+candrādīnāṃ kramād uktā madhyavikeṣepaliptikāH// 1.70 //
 
-[spaṣṭādhikāraH] 2.01a: adṛśyarūpāH kālasya mūrtayo bhagaṇāśritāH/ 2.01b: śīghramandoccapātākhyā grahāṇāṃ gatihetavaH//
+[spaṣṭādhikāraH]  
+adṛśyarūpāH kālasya mūrtayo bhagaṇāśritāH/  
+śīghramandoccapātākhyā grahāṇāṃ gatihetavaH// 2.01 //
 
-2.02a: tadvātaraśmibhir \*baddhās tais savyetarapāṇibhiH/ (C naddhās) 2.02b: prāk paścād apakṛṣyante yathāsannaṃ svadiṅmukham//
+tadvātaraśmibhir \*baddhās tais savyetarapāṇibhiH/ (C naddhās)  
+prāk paścād apakṛṣyante yathāsannaṃ svadiṅmukham// 2.02 //
 
-2.03a: pravahākhyo marut tāṃs tu svoccābhimukham īrayet/ 2.03b: pūrvāparākṛṣṭās te \*gatiṃ yānti pṛthagvidhāH//(C gatīr, pṛthagvidhām)
+pravahākhyo marut tāṃs tu svoccābhimukham īrayet/  
+pūrvāparākṛṣṭās te \*gatiṃ yānti pṛthagvidhāH//(C gatīr, pṛthagvidhām) // 2.03 //
 
-2.04a: grahāt prāgbhagaṇārdhasthaH prāṅmukhaṃ karṣati graham/  
-2.04b: uccasaṃjño +aparārdhasthas tadvat paścānmukhaṃ graham//
+grahāt prāgbhagaṇārdhasthaH prāṅmukhaṃ karṣati graham/  
+uccasaṃjño +aparārdhasthas tadvat paścānmukhaṃ graham// 2.04 //
 
-2.05a: svoccāpakṛṣṭā \*bhagaṇaiH prāṅmukhaṃ yānti yad grahāH/ (C bhagaṇāt) 2.05b: tat teṣu dhanam ity uktam ṛṇaṃ paścānmukheṣu \*ca// (tu)
+svoccāpakṛṣṭā \*bhagaṇaiH prāṅmukhaṃ yānti yad grahāH/ (C bhagaṇāt)  
+tat teṣu dhanam ity uktam ṛṇaṃ paścānmukheṣu \*ca// (tu) // 2.05 //
 
-2.06a: \*dakṣiṇottarato +apy evaṃ pāto \*rāhuH svaraṃhasā/(C dakṣiṇottarayor, rāhuś ca raṃhasā) 2.06b: vikṣipaty eṣa vikṣepaṃ candrādīnām apakramāt//
+\*dakṣiṇottarato +apy evaṃ pāto \*rāhuH svaraṃhasā/(C dakṣiṇottarayor, rāhuś ca raṃhasā)  
+vikṣipaty eṣa vikṣepaṃ candrādīnām apakramāt// 2.06 //
 
-2.07a: uttarābhimukhaṃ pāto vikṣipaty aparārdhagaH/  
-2.07b: grahaṃ prāgbhagaṇārdhastho yāmyāyām apakarṣati//
+uttarābhimukhaṃ pāto vikṣipaty aparārdhagaH/  
+grahaṃ prāgbhagaṇārdhastho yāmyāyām apakarṣati// 2.07 //
 
-2.08a: budhabhārgavayoH śīghrāt tadvat pāto \*yadā sthitaH/ (C yathāsthitaH) 2.08b: tacchīghrākarṣaṇāt tau tu vikṣipyete yathoktavat//
+budhabhārgavayoH śīghrāt tadvat pāto \*yadā sthitaH/ (C yathāsthitaH)  
+tacchīghrākarṣaṇāt tau tu vikṣipyete yathoktavat// 2.08 //
 
-2.09a: mahatvān maṇḍalasyārkaH svalpam evāpakṛṣyate/ 2.09b: maṇḍalālpatayā candras tato bahv apakṛṣyate/
+mahatvān maṇḍalasyārkaH svalpam evāpakṛṣyate/  
+maṇḍalālpatayā candras tato bahv apakṛṣyate/ 2.09 //
 
-2.10a: bhaumādayo +alpamūrtitvāc chīghramandoccasañjñakaiH/ (C saṃjñitaiH) 2.10b: daivatair apakṛṣyante sudūram ativegitāH//
+bhaumādayo +alpamūrtitvāc chīghramandoccasañjñakaiH/ (C saṃjñitaiH)  
+daivatair apakṛṣyante sudūram ativegitāH// 2.10 //
 
-2.11a: ato dhanarṇaṃ sumahat teṣāṃ gativaśād bhavet/  
-2.11b: ākṛṣyamāṇās tair evaṃ vyomni yānty anilāhatāH//
+ato dhanarṇaṃ sumahat teṣāṃ gativaśād bhavet/  
+ākṛṣyamāṇās tair evaṃ vyomni yānty anilāhatāH// 2.11 //
 
-2.12a: \*vakrātivakrā vikalā mandā mandatarā samā/ (C vakrānuvakrā) 2.12b: tathā śīghratarā śīghrā grahāṇām aṣṭadhā gatiH//
+\*vakrātivakrā vikalā mandā mandatarā samā/ (C vakrānuvakrā)  
+tathā śīghratarā śīghrā grahāṇām aṣṭadhā gatiH// 2.12 //
 
-2.13a: tatrātiśīghrā śīghrākhyā mandā mandatarā samā/ 2.13b: ṛjvīti pañcadhā jñeyā \*yā vakrā sātivakragā//(C +anyā vakrādikā matā)
+tatrātiśīghrā śīghrākhyā mandā mandatarā samā/  
+ṛjvīti pañcadhā jñeyā \*yā vakrā sātivakragā//(C +anyā vakrādikā matā) // 2.13 //
 
-2.14a: tattadgativaśān nityaṃ yathā dṛktulyatāṃ grahāH/  
-2.14b: prayānti tat pravakṣyāmi sphuṭīkaraṇam ādarāt//
+tattadgativaśān nityaṃ yathā dṛktulyatāṃ grahāH/  
+prayānti tat pravakṣyāmi sphuṭīkaraṇam ādarāt// 2.14 //
 
-2.15a: rāśiliptāṣṭamo bhāgaH prathamaṃ jyārdham ucyate/  
-2.15b: tat tadvibhaktalabdhonamiśritaṃ tad dvitīyakam//
+rāśiliptāṣṭamo bhāgaH prathamaṃ jyārdham ucyate/  
+tat tadvibhaktalabdhonamiśritaṃ tad dvitīyakam// 2.15 //
 
-2.16a: ādyenaivaṃ kramāt piṇḍān bhaktvā \*labdhonasaṃyutāH/(C labdhonitair yutaiH) 2.16b: \*khaṇḍakāH syuś caturviṃśajyārdhapiṇḍāH kramād amī//(C khaṇḍakais)
+ādyenaivaṃ kramāt piṇḍān bhaktvā \*labdhonasaṃyutāH/(C labdhonitair yutaiH)  
+\*khaṇḍakāH syuś caturviṃśajyārdhapiṇḍāH kramād amī//(C khaṇḍakais) // 2.16 //
 
-2.17a: tattvāśvino +aṅkābdhikṛtā rūpabhūmidharartavaH/(224, 449, 691) 2.17b: khāṅkāṣṭau pañcaśūnyeśā bāṇarūpaguṇendavaH//(890, 1105, 1315)
+tattvāśvino +aṅkābdhikṛtā rūpabhūmidharartavaH/(224, 449, 691)  
+khāṅkāṣṭau pañcaśūnyeśā bāṇarūpaguṇendavaH//(890, 1105, 1315) // 2.17 //
 
-2.18a: śūnyalocanapañcaikāś chidrarūpamunīndavaH/(1520, 1719) 2.18b: viyaccandrātidhṛtayo guṇarandhrāmbarāśvinaH//(1910, 2093)
+śūnyalocanapañcaikāś chidrarūpamunīndavaH/(1520, 1719)  
+viyaccandrātidhṛtayo guṇarandhrāmbarāśvinaH//(1910, 2093) // 2.18 //
 
-2.19a: muniṣaḍyamanetrāṇi candrāgnikṛtadasrakāH/(2267, 2431) 2.19b: pañcāṣṭaviṣayākṣīṇi kuñjarāśvinagāśvinaH//(2585, 2728)
+muniṣaḍyamanetrāṇi candrāgnikṛtadasrakāH/(2267, 2431)  
+pañcāṣṭaviṣayākṣīṇi kuñjarāśvinagāśvinaH//(2585, 2728) // 2.19 //
 
-2.20a: randhrapañcāṣṭakayamā vasvadryaṅkayamās tathā/(2859, 2978) 2.20b: kṛtāṣṭaśūnyajvalanā nagādriśaśivahnayaH//(3084, 3179)
+randhrapañcāṣṭakayamā vasvadryaṅkayamās tathā/(2859, 2978)  
+kṛtāṣṭaśūnyajvalanā nagādriśaśivahnayaH//(3084, 3179) // 2.20 //
 
-2.21a: ṣaṭpañcalocanaguṇāś candranetrāgnivahnayaH/(3256, 3321) 2.21b: yamādrivahnijvalanā randhraśūnyārnavāgnayaH//(3372), 3401)
+ṣaṭpañcalocanaguṇāś candranetrāgnivahnayaH/(3256, 3321)  
+yamādrivahnijvalanā randhraśūnyārnavāgnayaH//(3372), 3401) // 2.21 //
 
-2.22a: rūpāgnisāgaraguṇā vasvagnikṛtavahnayaH/(3431, 3438) 2.22b: projjhyotkrameṇa vyāsārdhād utkramajyārdhapiṇḍikāH//
+rūpāgnisāgaraguṇā vasvagnikṛtavahnayaH/(3431, 3438)  
+projjhyotkrameṇa vyāsārdhād utkramajyārdhapiṇḍikāH// 2.22 //
 
-2.23a: munayo randhrayamalā rasaṣaṭkā munīśvarāH/(7, 29, 66, 117) 2.23b: dvyaṣṭaikā rūpaṣaḍdasrāH sāgarārthahutāśanāH/(182, 261, 354)
+munayo randhrayamalā rasaṣaṭkā munīśvarāH/(7, 29, 66, 117)  
+dvyaṣṭaikā rūpaṣaḍdasrāH sāgarārthahutāśanāH/(182, 261, 354) // 2.23 //
 
-2.24a: khartuvedā navādryarthā diṅnāgās tryarthakuñjarāH/(460, 710, 853) 2.24b: nagāmbaraviyaccandrā rūpabhūdharaśaṅkarāH//(1007, 1171)
+khartuvedā navādryarthā diṅnāgās tryarthakuñjarāH/(460, 710, 853)  
+nagāmbaraviyaccandrā rūpabhūdharaśaṅkarāH//(1007, 1171) // 2.24 //
 
-2.25a: śarārṇavahutāśaikā bhujaṅgākṣiśarendavaH/(1345, 1528) 2.25b: navarūpamahīdhraikā gajaikāṅkaniśākarāH//1719, 1918)
+śarārṇavahutāśaikā bhujaṅgākṣiśarendavaH/(1345, 1528)  
+navarūpamahīdhraikā gajaikāṅkaniśākarāH//1719, 1918) // 2.25 //
 
-2.26a: guṇāśvirūpanetrāṇi pāvakāgniguṇāśvinaH/(2123, 2333) 2.26b: vasvarṇavārthayamalās turaṅgartunagāśvinaH//(2548, 2767)
+guṇāśvirūpanetrāṇi pāvakāgniguṇāśvinaH/(2123, 2333)  
+vasvarṇavārthayamalās turaṅgartunagāśvinaH//(2548, 2767) // 2.26 //
 
-2.27a: navāṣṭanavanetrāṇi pāvakaikayamāgnayaH/(2989, 3293) 2.27b: gajāgnisāgaraguṇā utkramajyārdhapiṇḍakāH//(3438)
+navāṣṭanavanetrāṇi pāvakaikayamāgnayaH/(2989, 3293)  
+gajāgnisāgaraguṇā utkramajyārdhapiṇḍakāH//(3438) // 2.27 //
 
-2.28a: paramāpakramajyā tu saptarandhraguṇendavaH/(1397) 2.28b: tadguṇā jyā trijīvāptā taccāpaṃ krāntir ucyate//(C iṣyate)
+paramāpakramajyā tu saptarandhraguṇendavaH/(1397)  
+tadguṇā jyā trijīvāptā taccāpaṃ krāntir ucyate//(C iṣyate) // 2.28 //
 
-2.29a: grahaṃ saṃśodhya mandoccāt tathā śīghrād viśodhya ca/ 2.29b: śeṣaṃ kendrapadaṃ tasmād bhujajyā koṭir eva ca//(C kendraṃ padaṃ)
+grahaṃ saṃśodhya mandoccāt tathā śīghrād viśodhya ca/  
+śeṣaṃ kendrapadaṃ tasmād bhujajyā koṭir eva ca//(C kendraṃ padaṃ) // 2.29 //
 
-2.30a: gatād bhujajyā viṣame gamyāt koṭiH pade bhavet/ 2.30b: \*yugme tu gamyād bāhujyā koṭijyā tu gatād bhavet//(C same)
+gatād bhujajyā viṣame gamyāt koṭiH pade bhavet/  
+\*yugme tu gamyād bāhujyā koṭijyā tu gatād bhavet//(C same) // 2.30 //
 
-2.31a: liptās tattvayamair bhaktā \*labdhaṃ jyāpiṇḍikaṃ gatām/(C labdhā jyāpiṇḍikā gatāH) 2.31b: gatagamyāntarābhyastaṃ vibhajet tattvalocanaiH//(225)
+liptās tattvayamair bhaktā \*labdhaṃ jyāpiṇḍikaṃ gatām/(C labdhā jyāpiṇḍikā gatāH)  
+gatagamyāntarābhyastaṃ vibhajet tattvalocanaiH//(225) // 2.31 //
 
-2.32a: tadavāptaphalaṃ yojyaṃ jyāpiṇḍe \*gatasaṃjñake/(C gatasaṃjñite) 2.32b: syāt kramajyāvidhir ayaṃ utkramajyāsv api smṛtaH//
+tadavāptaphalaṃ yojyaṃ jyāpiṇḍe \*gatasaṃjñake/(C gatasaṃjñite)  
+syāt kramajyāvidhir ayaṃ utkramajyāsv api smṛtaH// 2.32 //
 
-2.33a: jyāṃ \*projjhya śeṣaṃ tattvāśvihataṃ tadvivaroddhṛtam/(C projjhyānyattattvayamair hatvā)(225) 2.33b: saṃkhyātattvāśvisaṃvarge \*saṃyojya dhanur ucyate//(C saṃyojyaṃ) (225)
+jyāṃ \*projjhya śeṣaṃ tattvāśvihataṃ tadvivaroddhṛtam/(C projjhyānyattattvayamair hatvā)(225)  
+saṃkhyātattvāśvisaṃvarge \*saṃyojya dhanur ucyate//(C saṃyojyaṃ) (225) // 2.33 //
 
-2.34a: raver mandaparidhyaṃśā manavaH śītago radāH/ (14, 32) 3.34b: yugmānte viṣamānte tu nakhaliptonitās tayoH//
+raver mandaparidhyaṃśā manavaH śītago radāH/ (14, 32) // 2.34 //  
+yugmānte viṣamānte tu nakhaliptonitās tayoH// 3.34 //
 
-2.35a: yugmānte +arthādrayaH \*khāgnisurāH sūryā navārṇavāH/(C khāgniH surās)(75, 30, 33, 12, 49) 2.35b: oje dvyagā vasuyamā radā rudrā gajābdayaH//
+yugmānte +arthādrayaH \*khāgnisurāH sūryā navārṇavāH/(C khāgniH surās)(75, 30, 33, 12, 49)  
+oje dvyagā vasuyamā radā rudrā gajābdayaH// 2.35 //
 
-2.36a: kujādīnāṃ \*ataH śīghrā yugmānte +arthāgnidasrakāH/(C tataś śaighryā)(235) 2.36b: guṇāgnicandrāH \*khanagā dvirasākṣīṇi go+agnayaH//(C khāgāś ca)(133, 70, 262, 39)
+kujādīnāṃ \*ataH śīghrā yugmānte +arthāgnidasrakāH/(C tataś śaighryā)(235)  
+guṇāgnicandrāH \*khanagā dvirasākṣīṇi go+agnayaH//(C khāgāś ca)(133, 70, 262, 39) // 2.36 //
 
-2.37a: ojānte \*dvitriyamalā dviviśve yamaparvatāH/(C dvitrikayamāH)(132, 72) 2.37b: khartudasrā viyadvedāH śīghrakarmaṇi kīrtitāH//(260,40)
+ojānte \*dvitriyamalā dviviśve yamaparvatāH/(C dvitrikayamāH)(132, 72)  
+khartudasrā viyadvedāH śīghrakarmaṇi kīrtitāH//(260,40) // 2.37 //
 
-2.38a: ojayugmāntaraguṇā bhujajyā trijyayoddhṛtā/ 2.38b: \*yugme vṛtte dhanarṇaṃ syād ojād ūnādhike sphuṭam// (C yugmavṛtte)
+ojayugmāntaraguṇā bhujajyā trijyayoddhṛtā/  
+\*yugme vṛtte dhanarṇaṃ syād ojād ūnādhike sphuṭam// (C yugmavṛtte) // 2.38 //
 
-2.39a: tadguṇe bhujakoṭijye bhagaṇāṃśavibhājite/  
-2.39b: tadbhujajyāphaladhanur māndaṃ liptādikaṃ phalam//
+tadguṇe bhujakoṭijye bhagaṇāṃśavibhājite/  
+tadbhujajyāphaladhanur māndaṃ liptādikaṃ phalam// 2.39 //
 
-2.40a: \*śaighryaṃ koṭiphalaṃ kendre makarādau dhanaṃ smṛtam/(C śaighre) 2.40b: saṃśodhyaṃ tu \*trijīvāyāṃ karkyādau koṭijaṃ phalam//(C trijīvātaH)
+\*śaighryaṃ koṭiphalaṃ kendre makarādau dhanaṃ smṛtam/(C śaighre)  
+saṃśodhyaṃ tu \*trijīvāyāṃ karkyādau koṭijaṃ phalam//(C trijīvātaH) // 2.40 //
 
-2.41a: tadbāhuphalavargaikyān mūlaṃ karṇaś calābhidhaH/  
-2.41b: trijyābhyastaṃ bhujaphalaṃ calakarṇavibhājitam//
+tadbāhuphalavargaikyān mūlaṃ karṇaś calābhidhaH/  
+trijyābhyastaṃ bhujaphalaṃ calakarṇavibhājitam// 2.41 //
 
-2.42a: labdhasya cāpaṃ liptādiphalaṃ \*śaighryam idaṃ smṛtam/ (C śaighram) 2.42b: etad ādye kujādīnāṃ caturthe caiva karmaṇi//
+labdhasya cāpaṃ liptādiphalaṃ \*śaighryam idaṃ smṛtam/ (C śaighram)  
+etad ādye kujādīnāṃ caturthe caiva karmaṇi// 2.42 //
 
-2.43a: māndaṃ karmaikam arkendor bhaumādīnām athocyate/ 2.43b: \*śaighryaṃ māndaṃ punar māndaṃ śaighryaṃ catvāry anukramāt//(C śaighraṃ)
+māndaṃ karmaikam arkendor bhaumādīnām athocyate/  
+\*śaighryaṃ māndaṃ punar māndaṃ śaighryaṃ catvāry anukramāt//(C śaighraṃ) // 2.43 //
 
-2.44a: madhye śīghraphalasyārdhaṃ māndam ardhaphalaṃ tathā/ 2.44b: madhyagrahe \*mandaphalaṃ sakalaṃ śaighryam eva ca//(C punar māndaṃ)
+madhye śīghraphalasyārdhaṃ māndam ardhaphalaṃ tathā/  
+madhyagrahe \*mandaphalaṃ sakalaṃ śaighryam eva ca//(C punar māndaṃ) // 2.44 //
 
-2.45a: ajādikendre sarveṣāṃ \*śaighrye mānde ca karmaṇi/(C mānde śaighre) 2.45b: dhanaṃ grahāṇāṃ liptādi tulādāv rṇam eva ca//
+ajādikendre sarveṣāṃ \*śaighrye mānde ca karmaṇi/(C mānde śaighre)  
+dhanaṃ grahāṇāṃ liptādi tulādāv rṇam eva ca// 2.45 //
 
-2.46a: arkabāhuphalābhyastā grahabhuktir vibhājitā/  
-2.46b: bhacakrakalikābhis tu liptāH karyā grahe +arkavat//
+arkabāhuphalābhyastā grahabhuktir vibhājitā/  
+bhacakrakalikābhis tu liptāH karyā grahe +arkavat// 2.46 //
 
-2.47a: svamandabhuktisaṃśuddhā madhyabhuktir niśāpateH/  
-2.47b: dorjyāntarādikaṃ kṛtvā bhuktāv ṛṇadhanaṃ bhavet//
+svamandabhuktisaṃśuddhā madhyabhuktir niśāpateH/  
+dorjyāntarādikaṃ kṛtvā bhuktāv ṛṇadhanaṃ bhavet// 2.47 //
 
-2.48a: grahabhukteH phalaṃ kāryaṃ grahavan mandakarmaṇi/  
-2.48b: dorjyāntaraguṇā bhuktis tattvanetroddhṛtā punaH// (225)
+grahabhukteH phalaṃ kāryaṃ grahavan mandakarmaṇi/  
+dorjyāntaraguṇā bhuktis tattvanetroddhṛtā punaH// (225) // 2.48 //
 
-2.49a: svamandaparidhikṣuṇṇā bhagaṇāṃśoddhṛtā kalāH/] 2.49b: karkyādau tu dhanaṃ tatra makarādāv ṛṇaṃ smṛtam//
+svamandaparidhikṣuṇṇā bhagaṇāṃśoddhṛtā kalāH/]  
+karkyādau tu dhanaṃ tatra makarādāv ṛṇaṃ smṛtam// 2.49 //
 
-2.50a: mandasphuṭīkṛtāṃ bhuktiṃ projjhya śīghroccabhuktitaH/  
-2.50b: taccheśaṃ vivareṇātha hanyāt trijyāntyakarṇayoH//
+mandasphuṭīkṛtāṃ bhuktiṃ projjhya śīghroccabhuktitaH/  
+taccheśaṃ vivareṇātha hanyāt trijyāntyakarṇayoH// 2.50 //
 
-2.51a: calakarṇahṛtaṃ bhuktau karṇe trijyādhike dhanam/  
-2.51b: ṛṇam ūne +adhike projjhya śeṣaṃ vakragatir bhavet//
+calakarṇahṛtaṃ bhuktau karṇe trijyādhike dhanam/  
+ṛṇam ūne +adhike projjhya śeṣaṃ vakragatir bhavet// 2.51 //
 
-2.52a: dūrasthitaH svaśīghroccād grahaH śithilaraśmibhiH/  
-2.52b: savyetarākṛṣtatanur bhavet vakragatis tadā//
+dūrasthitaH svaśīghroccād grahaH śithilaraśmibhiH/  
+savyetarākṛṣtatanur bhavet vakragatis tadā// 2.52 //
 
-2.53a: kṛtartucandrair vedendraiH śūnyatryekair guṇāṣṭabhiH/(164, 144, 130, 83) 2.53b: śararudraiś caturtheṣu kendrāṃśair bhūsutādayaH//(115)
+kṛtartucandrair vedendraiH śūnyatryekair guṇāṣṭabhiH/(164, 144, 130, 83)  
+śararudraiś caturtheṣu kendrāṃśair bhūsutādayaH//(115) // 2.53 //
 
-2.54a: bhavanti vakriṇas tais tu svaiH svaiś cakrād viśodhitaiH/  
-2.54b: avaśiṣṭāṃśatulyaiH svaiH kendrair ujjhanti vakratām//
+bhavanti vakriṇas tais tu svaiH svaiś cakrād viśodhitaiH/  
+avaśiṣṭāṃśatulyaiH svaiH kendrair ujjhanti vakratām// 2.54 //
 
-2.55a: mahattvāc chīghraparidheH saptame bhṛgubhūsutau/  
-2.55b: aṣṭame jīvaśaśaijau navame tu śanaiścaraH//
+mahattvāc chīghraparidheH saptame bhṛgubhūsutau/  
+aṣṭame jīvaśaśaijau navame tu śanaiścaraH// 2.55 //
 
-2.56a: kujārkigurupātānāṃ grahavac chīghrajaṃ phalam/  
-2.56b: vāmaṃ tṛtīyakaṃ māndaṃ budhabhārgavayoH phalam//
+kujārkigurupātānāṃ grahavac chīghrajaṃ phalam/  
+vāmaṃ tṛtīyakaṃ māndaṃ budhabhārgavayoH phalam// 2.56 //
 
-2.57a: svapātonād grahāj jīvā śīghrād bhṛgujasaumyayoH/  
-2.57b: vikṣepaghny antyakarṇāptā vikṣepas trijyayā vidhoH//
+svapātonād grahāj jīvā śīghrād bhṛgujasaumyayoH/  
+vikṣepaghny antyakarṇāptā vikṣepas trijyayā vidhoH// 2.57 //
 
-2.58a: vikṣepāpakramaikatve krāntir vikṣepasaṃyutā/  
-2.58b: digbhede viyutā spaṣṭā bhāskarasya yathāgatā//
+vikṣepāpakramaikatve krāntir vikṣepasaṃyutā/  
+digbhede viyutā spaṣṭā bhāskarasya yathāgatā// 2.58 //
 
-2.59a: grahodayaprāṇahatā khakhāṣṭaikoddhṛtā gatiH/  
-2.59b: cakrāsavo labdhayutā svāhorātrāsavaH smṛtāH//
+grahodayaprāṇahatā khakhāṣṭaikoddhṛtā gatiH/  
+cakrāsavo labdhayutā svāhorātrāsavaH smṛtāH// 2.59 //
 
-2.60a: krānteH kramotkrammajye dve kṛtvā tatrotkramajyayā/  
-2.60b: hīnā trijyā dinavyāsadalaṃ taddakṣiṇottaram//
+krānteH kramotkrammajye dve kṛtvā tatrotkramajyayā/  
+hīnā trijyā dinavyāsadalaṃ taddakṣiṇottaram// 2.60 //
 
-2.61a: krāntijyā viṣuvadbhāghnī kṣitijyā dvādaśoddhṛtā/  
-2.61b: trijyāguṇāhorātrārdhakarṇāptā carajāsavaH//
+krāntijyā viṣuvadbhāghnī kṣitijyā dvādaśoddhṛtā/  
+trijyāguṇāhorātrārdhakarṇāptā carajāsavaH// 2.61 //
 
-2.62a: tatkārmukam udakkrāntau \*dhanaśanī pṛthakṣthite/(C dhanahānī) 2.62b: svāhorātracaturbhāge dinarātridale smṛte//
+tatkārmukam udakkrāntau \*dhanaśanī pṛthakṣthite/(C dhanahānī)  
+svāhorātracaturbhāge dinarātridale smṛte// 2.62 //
 
-2.63a: yāmyakrāntau viparyaste dviguṇe tu dinakṣape/  
-2.63b: vikṣepayuktonitayā krāntyā bhānām api svake//
+yāmyakrāntau viparyaste dviguṇe tu dinakṣape/  
+vikṣepayuktonitayā krāntyā bhānām api svake// 2.63 //
 
-2.64a: bhabhogo +aṣṭaśatīliptāH khāśviśailās tathā titheH/  
-2.64b: grahaliptābhabhogāptā bhāni bhuktyā dinādikam//
+bhabhogo +aṣṭaśatīliptāH khāśviśailās tathā titheH/  
+grahaliptābhabhogāptā bhāni bhuktyā dinādikam// 2.64 //
 
-2.65a: ravīnduyogaliptābhyo yogā bhabhogabhājitāH/  
-2.65b: gatā gamyāś ca ṣaṣṭighnyo bhuktiyogāptanāḍikāH//
+ravīnduyogaliptābhyo yogā bhabhogabhājitāH/  
+gatā gamyāś ca ṣaṣṭighnyo bhuktiyogāptanāḍikāH// 2.65 //
 
-2.66a: arkonacandraliptābhyas tithayo bhogabhājitāH/  
-2.66b: gatā gamyāś ca ṣaṣṭighnyo nāḍyo bhuktyantaroddhṛtāH//
+arkonacandraliptābhyas tithayo bhogabhājitāH/  
+gatā gamyāś ca ṣaṣṭighnyo nāḍyo bhuktyantaroddhṛtāH// 2.66 //
 
-2.67a: dhruvāṇi śakunir nāgaṃ tṛtīyaṃ tu catuṣpadam/  
-2.67b: kiṃstughnaṃ tu caturdaśyāH kṛṣṇāyāś cāparārdhataH//
+dhruvāṇi śakunir nāgaṃ tṛtīyaṃ tu catuṣpadam/  
+kiṃstughnaṃ tu caturdaśyāH kṛṣṇāyāś cāparārdhataH// 2.67 //
 
-2.68a: bavādīni tataH sapta carākhyakaraṇāni ca/  
-2.68b: māse +aṣṭakṛtva ekaikaṃ karaṇānāṃ pravartate//
+bavādīni tataH sapta carākhyakaraṇāni ca/  
+māse +aṣṭakṛtva ekaikaṃ karaṇānāṃ pravartate// 2.68 //
 
-2.69a: tithyardhabhogaṃ sarveṣāṃ karaṇānāṃ prakalpayet/  
-2.69b: eṣā sphutagatiH proktā sūryādīnāṃ khacāriṇām//
+tithyardhabhogaṃ sarveṣāṃ karaṇānāṃ prakalpayet/  
+eṣā sphutagatiH proktā sūryādīnāṃ khacāriṇām// 2.69 //
 
-3.01a: śilātale +ambusaṃśuddhe vajralepe +api vā same/  
-3.01b: tatra śaṅkvaṅgulair iṣṭaiH samaṃ maṇḍalam ālikhet//
+śilātale +ambusaṃśuddhe vajralepe +api vā same/  
+tatra śaṅkvaṅgulair iṣṭaiH samaṃ maṇḍalam ālikhet// 3.01 //
 
-3.02a: tanmadhye sthāpayec chaṅkuṃ kalpanādvādaśāṅgulam/  
-3.02b: tacchāyāgraṃ spṛśed yatra vṛtte pūrvāparārdhayoH//
+tanmadhye sthāpayec chaṅkuṃ kalpanādvādaśāṅgulam/  
+tacchāyāgraṃ spṛśed yatra vṛtte pūrvāparārdhayoH// 3.02 //
 
-3.03a: tatra bindū vidhāyobhau vṛtte pūrvāparābhidhau/  
-3.03b: tanmadhye timinā rekhā kartavyā dakṣiṇottarā//
+tatra bindū vidhāyobhau vṛtte pūrvāparābhidhau/  
+tanmadhye timinā rekhā kartavyā dakṣiṇottarā// 3.03 //
 
-3.04a: yāmyottaradiśor madhye timinā pūrvapaścimā/  
-3.04b: diṅmadhyamatsyaiH saṃsādhyā vidiśas tadvad eva hi//
+yāmyottaradiśor madhye timinā pūrvapaścimā/  
+diṅmadhyamatsyaiH saṃsādhyā vidiśas tadvad eva hi// 3.04 //
 
-3.05a: caturasraṃ bahiH kuryāt sūtrair madhyād vinirgataiH/  
-3.05b: bhujasūtrāṅgulais tatra dattair iṣṭaprabhā smṛtā//
+caturasraṃ bahiH kuryāt sūtrair madhyād vinirgataiH/  
+bhujasūtrāṅgulais tatra dattair iṣṭaprabhā smṛtā// 3.05 //
 
-3.06a: prākpaścimāśritā rekhā procyate samamaṇḍale/  
-3.06b: unaṇḍale ca viṣuvanmaṇḍale parikīrtyate//
+prākpaścimāśritā rekhā procyate samamaṇḍale/  
+unaṇḍale ca viṣuvanmaṇḍale parikīrtyate// 3.06 //
 
-3.07a: rekhā prācyaparā sādhyā viṣuvadbhāgragā tathā/  
-3.07b: iṣṭacchāyāviṣuvator madhyam agrābhidhīyate//
+rekhā prācyaparā sādhyā viṣuvadbhāgragā tathā/  
+iṣṭacchāyāviṣuvator madhyam agrābhidhīyate// 3.07 //
 
-3.08a: śaṅkucchāyākṛtiyuter mūlaṃ karṇo +asya vargataH/  
-3.08b: projjhya śaṅkukṛtiṃ mūlaṃ chāyā śaṅkur viparyayāt//
+śaṅkucchāyākṛtiyuter mūlaṃ karṇo +asya vargataH/  
+projjhya śaṅkukṛtiṃ mūlaṃ chāyā śaṅkur viparyayāt// 3.08 //
 
-3.09a: triṃśatkṛtyo yuge bhānāṃ cakraṃ prāk parilambate/  
-3.09b: tadguṇād bhūdinair bhaktād dyugaṇād yad avāpyate//
+triṃśatkṛtyo yuge bhānāṃ cakraṃ prāk parilambate/  
+tadguṇād bhūdinair bhaktād dyugaṇād yad avāpyate// 3.09 //
 
-3.10a: taddos trighnā daśāptāṃśā vijñeyā ayanābhidhāH/  
-3.10b: tatsaṃskṛtād grahāt krānticchāyācaradalādikam//
+taddos trighnā daśāptāṃśā vijñeyā ayanābhidhāH/  
+tatsaṃskṛtād grahāt krānticchāyācaradalādikam// 3.10 //
 
-3.11a: sphuṭaṃ dṛktulyatāṃ gacched ayane viṣuvadvaye/  
-3.11b: prāk cakraṃ calitaṃ hīne chāyārkāt karaṇāgate//
+sphuṭaṃ dṛktulyatāṃ gacched ayane viṣuvadvaye/  
+prāk cakraṃ calitaṃ hīne chāyārkāt karaṇāgate// 3.11 //
 
-3.12a: antarāṃśair athāvṛtya paścāc cheṣais tathādhike/  
-3.12b: evaṃ viṣuvatī chāyā svadeśe yā dinārdhajā//
+antarāṃśair athāvṛtya paścāc cheṣais tathādhike/  
+evaṃ viṣuvatī chāyā svadeśe yā dinārdhajā// 3.12 //
 
-3.13a: dakṣiṇottararekhāyāṃ sā tatra viṣuvatprabhā//
+dakṣiṇottararekhāyāṃ sā tatra viṣuvatprabhā//  
+śaṅkucchāyāhate trijye viṣuvatkarṇabhājite/ 3.13 //
 
-3.13b: śaṅkucchāyāhate trijye viṣuvatkarṇabhājite/
+lambākṣajye tayoś cāpe lambākṣau dakṣiṇau sadā/  
+madhyacchāyā bhujas tena guṇitā tribhamaurvikā// 3.14 //
 
-3.14a: lambākṣajye tayoś cāpe lambākṣau dakṣiṇau sadā/  
-3.14b: madhyacchāyā bhujas tena guṇitā tribhamaurvikā//
+svakarṇāptā dhanurliptā natās tā dakṣiṇe bhuje/  
+uttarāś cottare yāmyās tāH sūryakrāntiliptikāH// 3.15 //
 
-3.15a: svakarṇāptā dhanurliptā natās tā dakṣiṇe bhuje/  
-3.15b: uttarāś cottare yāmyās tāH sūryakrāntiliptikāH//
+digbhede miśritāH sāmye viśliṣṭāś cākṣaliptikāH/  
+tābhyo +akṣajyā ca tadvargaṃ projjhya trijyākṛteH padam// 3.16 //
 
-3.16a: digbhede miśritāH sāmye viśliṣṭāś cākṣaliptikāH/  
-3.16b: tābhyo +akṣajyā ca tadvargaṃ projjhya trijyākṛteH padam//
+lambajyārkaguṇākṣajyā viṣuvadbhātha lambayā/  
+svākṣārkanatabhāgānāṃ dikṣāmye +antaram anyathā// 3.17 //
 
-3.17a: lambajyārkaguṇākṣajyā viṣuvadbhātha lambayā/  
-3.17b: svākṣārkanatabhāgānāṃ dikṣāmye +antaram anyathā//
+digbhede +apakramaH śeṣas tasya jyā trijyayā hatā/  
+paramāpakramajyāptā cāpaṃ meṣādigo raviH// 3.18 //
 
-3.18a: digbhede +apakramaH śeṣas tasya jyā trijyayā hatā/  
-3.18b: paramāpakramajyāptā cāpaṃ meṣādigo raviH//
+karkyādau projjhya cakrārdhāt tulādau bhārdhasaṃyutāt/  
+mṛgādau projjhya bhagaṇān madhyāhne +arkaH sphuṭo bhavet// 3.19 //
 
-3.19a: karkyādau projjhya cakrārdhāt tulādau bhārdhasaṃyutāt/  
-3.19b: mṛgādau projjhya bhagaṇān madhyāhne +arkaH sphuṭo bhavet//
+tanmāndam asakṛd vāmaṃ phalaṃ madhyo divākaraH/  
+svākṣārkāpakramayutir dikṣāmye +antaram anyathā// 3.20 //
 
-3.20a: tanmāndam asakṛd vāmaṃ phalaṃ madhyo divākaraH/  
-3.20b: svākṣārkāpakramayutir dikṣāmye +antaram anyathā//
+śeṣaṃ natāṃśāH sūryasya tadbāhujyā ca koṭijyā/  
+śaṅkumānāṅgulābhyaste bhujatrijye yathākramam// 3.21 //
 
-3.21a: śeṣaṃ natāṃśāH sūryasya tadbāhujyā ca koṭijyā/  
-3.21b: śaṅkumānāṅgulābhyaste bhujatrijye yathākramam//
+koṭijyayā vibhajyāpte chāyākarṇāv ahardale/  
+krāntijyā viṣuvatkarṇaguṇāptā śaṅkujīvayā// 3.22 //
 
-3.22a: koṭijyayā vibhajyāpte chāyākarṇāv ahardale/  
-3.22b: krāntijyā viṣuvatkarṇaguṇāptā śaṅkujīvayā//
+arkāgrā sveṣṭakarṇaghnī madhyakarṇoddhṛtā svakā/  
+viṣuvadbhāyutārkāgrā yāmye syād uttaro bhujaH// 3.23 //
 
-3.23a: arkāgrā sveṣṭakarṇaghnī madhyakarṇoddhṛtā svakā/  
-3.23b: viṣuvadbhāyutārkāgrā yāmye syād uttaro bhujaH//
+viṣuvatyām viśodhyodaggole syād bāhur uttaraH/  
+viparyayād bhujo yāmyo bhavet prācyaparāntare// 3.24 //
 
-3.24a: viṣuvatyām viśodhyodaggole syād bāhur uttaraH/  
-3.24b: viparyayād bhujo yāmyo bhavet prācyaparāntare//
+mādhyāhniko bhujo nityaṃ chāyā mādhyāhnikī smṛtā/  
+lambākṣajīve viṣuvacchāyādvādaśasaṅguṇe// 3.25 //
 
-3.25a: mādhyāhniko bhujo nityaṃ chāyā mādhyāhnikī smṛtā/  
-3.25b: lambākṣajīve viṣuvacchāyādvādaśasaṅguṇe//
+krāntijyāpte tu tau karṇau samamaṇḍalage ravau/  
+saumyākṣonā yadā kāntiH syāt tadā dyudalaśravaH// 3.26 //
 
-3.26a: krāntijyāpte tu tau karṇau samamaṇḍalage ravau/  
-3.26b: saumyākṣonā yadā kāntiH syāt tadā dyudalaśravaH//
+viṣuvacchāyayābhyastaH karṇo madhyāgrayoddhṛtaH/  
+svakrāntijyā trijīvāghnī lambajyāptāgramaurvikā// 3.27 //
 
-3.27a: viṣuvacchāyayābhyastaH karṇo madhyāgrayoddhṛtaH/  
-3.27b: svakrāntijyā trijīvāghnī lambajyāptāgramaurvikā//
+sveṣṭakarṇahatā bhaktā trijyayāgrāṅgulādikā/  
+trijyāvargārdhato +agrajyāvargonād dvādaśāhatāt// 3.28 //
 
-3.28a: sveṣṭakarṇahatā bhaktā trijyayāgrāṅgulādikā/  
-3.28b: trijyāvargārdhato +agrajyāvargonād dvādaśāhatāt//
+punar dvādaśanighnāc ca labhyate yat phalaṃ budhaiH/  
+śaṅkuvargārdhasaṃyuktaviṣuvadvargabhājitāt// 3.29 //
 
-3.29a: punar dvādaśanighnāc ca labhyate yat phalaṃ budhaiH/  
-3.29b: śaṅkuvargārdhasaṃyuktaviṣuvadvargabhājitāt//
+tadeva karaṇī nāma tāṃ pṛthak sthāpayed budhaH/  
+arkaghnī viṣuvacchāyāgrajyayā guṇitā tathā// 3.30 //
 
-3.30a: tadeva karaṇī nāma tāṃ pṛthak sthāpayed budhaH/  
-3.30b: arkaghnī viṣuvacchāyāgrajyayā guṇitā tathā//
+bhaktā phalākhyaṃ tadvargasaṃyuktakaraṇīpadam/  
+phalena hīnasaṃyuktaṃ dakṣiṇottaragolayoH// 3.31 //
 
-3.31a: bhaktā phalākhyaṃ tadvargasaṃyuktakaraṇīpadam/  
-3.31b: phalena hīnasaṃyuktaṃ dakṣiṇottaragolayoH//
+yāmyayor vidiśoH śaṅkur evaṃ yāmyottare ravau/  
+paribhramati śaṅkos tu śaṅkur uttarayos tu saH// 3.32 //
 
-3.32a: yāmyayor vidiśoH śaṅkur evaṃ yāmyottare ravau/  
-3.32b: paribhramati śaṅkos tu śaṅkur uttarayos tu saH//
+tattrijyāvargaviśleṣān mūlaṃ dṛgjyābhidhīyate/  
+svaśaṅkunā vibhajyāpte dṛktrijye dvādaśāhate// 3.33 //
 
-3.33a: tattrijyāvargaviśleṣān mūlaṃ dṛgjyābhidhīyate/  
-3.33b: svaśaṅkunā vibhajyāpte dṛktrijye dvādaśāhate//
+chāyākarṇau tu koṇeṣu yathāsvaṃ deśakālayoH/  
+trijyodakcarajāyuktā yāmyāyāṃ tadvivarjitā// 3.34 //
 
-3.34a: chāyākarṇau tu koṇeṣu yathāsvaṃ deśakālayoH/  
-3.34b: trijyodakcarajāyuktā yāmyāyāṃ tadvivarjitā//
+antyā natotkramajyonā svahorātrārdhasaṅguṇā/  
+trijyābhaktā bhavec chedo lambajyāghno +atha bhājitaH// 3.35 //
 
-3.35a: antyā natotkramajyonā svahorātrārdhasaṅguṇā/  
-3.35b: trijyābhaktā bhavec chedo lambajyāghno +atha bhājitaH//
+tribhajyayā bhavec chaṅkus tadvargaṃ pariśodhayet/  
+trijyāvargāt padaṃ dṛgjyā chāyākarṇau tu pūrvavat// 3.36 //
 
-3.36a: tribhajyayā bhavec chaṅkus tadvargaṃ pariśodhayet/  
-3.36b: trijyāvargāt padaṃ dṛgjyā chāyākarṇau tu pūrvavat//
+abhīṣṭacchāyayābhyastā trijyā tatkarṇabhājitā/  
+dṛgjyā tadvargasaṃśuddhāt trijyāvargāc ca yat padam/ 3.37 //
 
-3.37a: abhīṣṭacchāyayābhyastā trijyā tatkarṇabhājitā/ 3.37b: dṛgjyā tadvargasaṃśuddhāt trijyāvargāc ca yat padam/
+śaṅkuH sa tribhajīvāghnaH svalambajyāvibhājitaH/  
+chedaH sa trijyayābhyastaH svāhorātrārdhabhājitaH// 3.38 //
 
-3.38a: śaṅkuH sa tribhajīvāghnaH svalambajyāvibhājitaH/  
-3.38b: chedaH sa trijyayābhyastaH svāhorātrārdhabhājitaH//
+unnatajyā tayā hīnā svāntyā śeṣasya kārmukam/  
+utkramajyābhir evaṃ syuH prākpaścārdhanatāsavaH// 3.39 //
 
-3.39a: unnatajyā tayā hīnā svāntyā śeṣasya kārmukam/  
-3.39b: utkramajyābhir evaṃ syuH prākpaścārdhanatāsavaH//
+iṣṭāgrāghnī tu lambajyā svakarṇāṅgulabhājitā/  
+krāntijyā sā trijīvāghnī paramāpakramoddhṛtā// 3.40 //
 
-3.40a: iṣṭāgrāghnī tu lambajyā svakarṇāṅgulabhājitā/  
-3.40b: krāntijyā sā trijīvāghnī paramāpakramoddhṛtā//
+taccāpaṃ bhādikaṃ kṣetraṃ padais tatra bhavo raviH/  
+iṣṭe +ahni madhye prākpaścād dhṛte bāhutrayāntare// 3.41 //
 
-3.41a: taccāpaṃ bhādikaṃ kṣetraṃ padais tatra bhavo raviH/  
-3.41b: iṣṭe +ahni madhye prākpaścād dhṛte bāhutrayāntare//
+matsyadvayāntarayutes trispṛkṣūtreṇa bhābhramaH/  
+tribhadyukarṇārdhaguṇāH svāhorātrārdhabhājitāH// 3.42 //
 
-3.42a: matsyadvayāntarayutes trispṛkṣūtreṇa bhābhramaH/  
-3.42b: tribhadyukarṇārdhaguṇāH svāhorātrārdhabhājitāH//
+kramād ekadvitribhajyās taccāpāni pṛthak pṛthak/  
+svādho +adhaH pariśodhyātha meṣāl laṅkodayāsavaH// 3.43 //
 
-3.43a: kramād ekadvitribhajyās taccāpāni pṛthak pṛthak/  
-3.43b: svādho +adhaH pariśodhyātha meṣāl laṅkodayāsavaH//
+khāgāṣṭayo +arthago +agaikāH śaratryaṅkahimāṃśavaH/  
+svadeśacarakhaṇḍonā bhavantīṣṭodayāsavaH// 3.44 //
 
-3.44a: khāgāṣṭayo +arthago +agaikāH śaratryaṅkahimāṃśavaH/  
-3.44b: svadeśacarakhaṇḍonā bhavantīṣṭodayāsavaH//
+vyastā vyastair yutāH svaiH svaiH karkaṭādyās tatas trayaH/  
+utkrameṇa ṣaḍevaite bhavantīṣṭās tulādayaH// 3.45 //
 
-3.45a: vyastā vyastair yutāH svaiH svaiH karkaṭādyās tatas trayaH/  
-3.45b: utkrameṇa ṣaḍevaite bhavantīṣṭās tulādayaH//
+gatabhogyāsavaH kāryā bhāskarād iṣṭakālikāt/  
+svodayāsuhatā bhuktabhogyā bhaktāH khavahnibhiH// 3.46 //
 
-3.46a: gatabhogyāsavaH kāryā bhāskarād iṣṭakālikāt/  
-3.46b: svodayāsuhatā bhuktabhogyā bhaktāH khavahnibhiH//
+abhīṣṭaghaṭikāsubhyo bhogyāsūn praviśodhayet/  
+tadvat tadeṣyalagnāsūn evaṃ yātāt tathotkramāt// 3.47 //
 
-3.47a: abhīṣṭaghaṭikāsubhyo bhogyāsūn praviśodhayet/  
-3.47b: tadvat tadeṣyalagnāsūn evaṃ yātāt tathotkramāt//
+śeṣaṃ cet triṃśatābhyastam aśuddhena vibhājitam/  
+bhāgair yuktaṃ ca hīnaṃ ca tallagnaṃ kṣitije tadā// (C bhāgahīnaṃ ca yuktaṃ ca) // 3.48 //
 
-3.48a: śeṣaṃ cet triṃśatābhyastam aśuddhena vibhājitam/ 3.48b: bhāgair yuktaṃ ca hīnaṃ ca tallagnaṃ kṣitije tadā// (C bhāgahīnaṃ ca yuktaṃ ca)
+prākpaścān natanāḍībhis tasmāl laṅkodayāsubhiH/  
+bhānau kṣayadhane kṛtvā madhyalagnaṃ tadā bhavet// 3.49 //
 
-3.49a: prākpaścān natanāḍībhis tasmāl laṅkodayāsubhiH/  
-3.49b: bhānau kṣayadhane kṛtvā madhyalagnaṃ tadā bhavet//
+bhogyāsūn ūnakasyātha bhuktāsūn adhikasya ca/  
+sampīṇḍyāntaralagnāsūn evaṃ syāt kālasādhanam// 3.50 //
 
-3.50a: bhogyāsūn ūnakasyātha bhuktāsūn adhikasya ca/  
-3.50b: sampīṇḍyāntaralagnāsūn evaṃ syāt kālasādhanam//
+sūryād ūne niśāśeṣe lagne +arkād adhike divā/  
+bhacakrārdhayutād bhānor adhikke +astamayāt param// 3.51 //
 
-3.51a: sūryād ūne niśāśeṣe lagne +arkād adhike divā/  
-3.51b: bhacakrārdhayutād bhānor adhikke +astamayāt param//
+[candragrahaṇa]  
+sārdhāni ṣaṭsahasrāṇi yojanāni vivasvataH/  
+viṣkambho maṇḍalasyendoH sahāśītyā catuśśatam// 4.01 //
 
-[candragrahaṇa] 4.01a: sārdhāni ṣaṭsahasrāṇi yojanāni vivasvataH/ 4.01b: viṣkambho maṇḍalasyendoH sahāśītyā catuśśatam//
+sphuṭasvabhuktyā guṇitau madhyabhuktyoddhṛtau sphuṭau/  
+raveH svabhagaṇābhyastaH śaśāṅkabhagaṇoddhṛtaH// 4.02 //
 
-4.02a: sphuṭasvabhuktyā guṇitau madhyabhuktyoddhṛtau sphuṭau/  
-4.02b: raveH svabhagaṇābhyastaH śaśāṅkabhagaṇoddhṛtaH//
+śaśāṅkakakṣāguṇito bhājito vā +arkakakṣayā/  
+viṣkambhaś candrakakṣāyāṃ tithyāptā mānaliptikā// 4.03 //
 
-4.03a: śaśāṅkakakṣāguṇito bhājito vā +arkakakṣayā/  
-4.03b: viṣkambhaś candrakakṣāyāṃ tithyāptā mānaliptikā//
+sphuṭendubhuktir bhūvyāsaguṇitā madhyayoddhṛtā/  
+labdhaṃ sūcī mahīvyāsasphuṭārkaśravaṇāntaram// 4.04 //
 
-4.04a: sphuṭendubhuktir bhūvyāsaguṇitā madhyayoddhṛtā/  
-4.04b: labdhaṃ sūcī mahīvyāsasphuṭārkaśravaṇāntaram//
+madhyenduvyāsaguṇitaṃ madhyārkavyāsabhājitam/  
+viśodhya labdhaṃ sūcyāṃ tu tamo liptās tu pūrvavat// 4.05 //
 
-4.05a: madhyenduvyāsaguṇitaṃ madhyārkavyāsabhājitam/  
-4.05b: viśodhya labdhaṃ sūcyāṃ tu tamo liptās tu pūrvavat//
+bhānor bhārdhe mahīcchāyā tattulye +arkasame +api/  
+śaśāṅkapāte grahaṇaṃ kiyadbhāgādhikonake// 4.06 //
 
-4.06a: bhānor bhārdhe mahīcchāyā tattulye +arkasame +api/  
-4.06b: śaśāṅkapāte grahaṇaṃ kiyadbhāgādhikonake//
+tulyau rāśyādibhiH syātām amāvāsyāntakālikau/  
+sūryendū paurṇamāsyante bhārdhe bhāgādikau samau// 4.07 //
 
-4.07a: tulyau rāśyādibhiH syātām amāvāsyāntakālikau/  
-4.07b: sūryendū paurṇamāsyante bhārdhe bhāgādikau samau//
+gataiṣyaparvanāḍīnāṃ svaphalenonasaṃyutau/  
+samaliptau bhavetāṃ tau pātas tātkāliko +anyathā// 4.08 //
 
-4.08a: gataiṣyaparvanāḍīnāṃ svaphalenonasaṃyutau/  
-4.08b: samaliptau bhavetāṃ tau pātas tātkāliko +anyathā//
+chādako bhāskarasyendur adhaHstho ghanavad bhavet/  
+bhūcchāyāṃ prāṅmukhaś candro viśaty asya bhaved asau// 4.09 //
 
-4.09a: chādako bhāskarasyendur adhaHstho ghanavad bhavet/  
-4.09b: bhūcchāyāṃ prāṅmukhaś candro viśaty asya bhaved asau//
+tātkālikenduvikṣepaṃ chādyacchādakamānayoH/  
+yogārdhāt projjhya yaccheṣaṃ tāvac channaṃ tad ucyate// 4.10 //
 
-4.10a: tātkālikenduvikṣepaṃ chādyacchādakamānayoH/  
-4.10b: yogārdhāt projjhya yaccheṣaṃ tāvac channaṃ tad ucyate//
+yad grāhyam adhike tasmin sakalaṃ nyūnam anyathā/  
+yogārdhād adhike na syād vikṣepe grāsasambhavaH// 4.11 //
 
-4.11a: yad grāhyam adhike tasmin sakalaṃ nyūnam anyathā/  
-4.11b: yogārdhād adhike na syād vikṣepe grāsasambhavaH//
+grāhyagrāhakasaṃyogaviyogau dalitau pṛthak/  
+vikṣepavargahīnābhyāṃ tadvargābhyām ubhe pade// 4.12 //
 
-4.12a: grāhyagrāhakasaṃyogaviyogau dalitau pṛthak/  
-4.12b: vikṣepavargahīnābhyāṃ tadvargābhyām ubhe pade//
+ṣaṣṭhyā saṃguṇya sūryendvor bhuktyantaravibhājite/  
+syātāṃ sthitivimardārdhe nāḍikādiphale tayoH// 4.13 //
 
-4.13a: ṣaṣṭhyā saṃguṇya sūryendvor bhuktyantaravibhājite/  
-4.13b: syātāṃ sthitivimardārdhe nāḍikādiphale tayoH//
+sthityardhanāḍikābhyastā gatayaH ṣaṣṭhibhājitāH/  
+liptādi pragrahe śodhyaṃ mokṣe deyaṃ punaH punaH// 4.14 //
 
-4.14a: sthityardhanāḍikābhyastā gatayaH ṣaṣṭhibhājitāH/  
-4.14b: liptādi pragrahe śodhyaṃ mokṣe deyaṃ punaH punaH//
+tadvikṣepaiH sthitidalaṃ vimardārdhe tathā +asakṛt/  
+saṃsādhyam anyathā pāte talliptādiphalaṃ svakam// 4.15 //
 
-4.15a: tadvikṣepaiH sthitidalaṃ vimardārdhe tathā +asakṛt/  
-4.15b: saṃsādhyam anyathā pāte talliptādiphalaṃ svakam//
+sphuṭatithyavasāne tu madhyagrahaṇam ādiśet/  
+sthityardhanāḍikāhīne grāso mokṣas tu saṃyute// 4.16 //
 
-4.16a: sphuṭatithyavasāne tu madhyagrahaṇam ādiśet/  
-4.16b: sthityardhanāḍikāhīne grāso mokṣas tu saṃyute//
+tadvad eva vimardārdhanāḍikāhīnasaṃyute/  
+nimīlanonmīlanākhye bhavetāṃ sakalagrahe// 4.17 //
 
-4.17a: tadvad eva vimardārdhanāḍikāhīnasaṃyute/  
-4.17b: nimīlanonmīlanākhye bhavetāṃ sakalagrahe//
+iṣṭanāḍīvihīnena sthityardhenārkacandrayoH/  
+bhuktyantaraṃ samāhanyāt ṣaṣṭyāptāH koṭiliptikāH// 4.18 //
 
-4.18a: iṣṭanāḍīvihīnena sthityardhenārkacandrayoH/  
-4.18b: bhuktyantaraṃ samāhanyāt ṣaṣṭyāptāH koṭiliptikāH//
+bhānor grahe koṭiliptā madhyasthityardhasaṃguṇāH/  
+sphuṭasthityardhasaṃbhaktāH sphuṭāH koṭikalāH smṛtā// 4.19 //
 
-4.19a: bhānor grahe koṭiliptā madhyasthityardhasaṃguṇāH/  
-4.19b: sphuṭasthityardhasaṃbhaktāH sphuṭāH koṭikalāH smṛtā//
+kṣepo bhujas tayor vargayuter mūlaṃ śravas tu tat/  
+mānayogārdhataH projjhya grāsas tātkāliko bhavet// 4.20 //
 
-4.20a: kṣepo bhujas tayor vargayuter mūlaṃ śravas tu tat/  
-4.20b: mānayogārdhataH projjhya grāsas tātkāliko bhavet//
+madhyagrahaṇataś cordhvam iṣṭanāḍīr viśodhayet/  
+sthityardhān maukṣikāc cheṣaṃ prāgvac ccheṣaṃ tu maukṣike// 4.21 //
 
-4.21a: madhyagrahaṇataś cordhvam iṣṭanāḍīr viśodhayet/  
-4.21b: sthityardhān maukṣikāc cheṣaṃ prāgvac ccheṣaṃ tu maukṣike//
+grāhyagrāhakayogārdhāc chodhyāH svacchannaliptikāH/  
+tādvargāt projjhya tatkālavikṣepasya kṛtiṃ padam// 4.22 //
 
-4.22a: grāhyagrāhakayogārdhāc chodhyāH svacchannaliptikāH/  
-4.22b: tādvargāt projjhya tatkālavikṣepasya kṛtiṃ padam//
+koṭiliptā raveH spaṣṭasthityardhenāhatā hṛtāH/  
+madhyena liptās tannāḍyaH sthitivad grāsanāḍikāH// 4.23 //
 
-4.23a: koṭiliptā raveH spaṣṭasthityardhenāhatā hṛtāH/  
-4.23b: madhyena liptās tannāḍyaH sthitivad grāsanāḍikāH//
+natajyā +akṣajyayābhyastā trijyāptā tasya kārmukam/  
+valanāṃśā saumyayāmyāH pūrvāparakapālayoH// 4.24 //
 
-4.24a: natajyā +akṣajyayābhyastā trijyāptā tasya kārmukam/  
-4.24b: valanāṃśā saumyayāmyāH pūrvāparakapālayoH//
+rāśitrayayutād grāhyāt krāntyaṃśair dikṣamair yutāH/  
+bhede +antarāj jyā valanā saptatyaṅgulabhājitā// 4.25 //
 
-4.25a: rāśitrayayutād grāhyāt krāntyaṃśair dikṣamair yutāH/  
-4.25b: bhede +antarāj jyā valanā saptatyaṅgulabhājitā//
+sonnataṃ dinamadhyārdhaṃ dinārdhāptaṃ phalena tu/  
+chindyād vikṣepamānāni tāny eṣām aṅgulāni tu// 4.26 //
 
-4.26a: sonnataṃ dinamadhyārdhaṃ dinārdhāptaṃ phalena tu/  
-4.26b: chindyād vikṣepamānāni tāny eṣām aṅgulāni tu//
+[sūryagrahaṇa]  
+madhyalagnasame bhānau harijasya na sambhavaH/  
+akṣodaṅmadhyabhakrāntisāmye nāvanater api// 5.01 //
 
-[sūryagrahaṇa] 5.01a: madhyalagnasame bhānau harijasya na sambhavaH/ 5.01b: akṣodaṅmadhyabhakrāntisāmye nāvanater api//
+deśakālaviśeṣeṇa yathāvanatisambhavaH/  
+lambanasyāpi pūrvānyadigvaśāc ca tathocyate// 5.02 //
 
-5.02a: deśakālaviśeṣeṇa yathāvanatisambhavaH/  
-5.02b: lambanasyāpi pūrvānyadigvaśāc ca tathocyate//
+lagnaṃ parvāntanāḍīnāṃ kuryāt svair udayāsubhiH/  
+tajjyāntyāpakramajyāghnī lambajyāptodayābhidhā// 5.03 //
 
-5.03a: lagnaṃ parvāntanāḍīnāṃ kuryāt svair udayāsubhiH/  
-5.03b: tajjyāntyāpakramajyāghnī lambajyāptodayābhidhā//
+tadā laṅkodayair lagnaṃ madhyasaṃjñaṃ yathoditam/  
+tatkrāntyakṣāṃśasaṃyogo dikṣāmye +antaram anyathā// 5.04 //
 
-5.04a: tadā laṅkodayair lagnaṃ madhyasaṃjñaṃ yathoditam/  
-5.04b: tatkrāntyakṣāṃśasaṃyogo dikṣāmye +antaram anyathā//
+śeṣaṃ natāṃśās tanmaurvī madhyajyā sābhidhīyate/  
+madhyodayajyayābhyastā trijyāptā vargitaṃ phalam// 5.05 //
 
-5.05a: śeṣaṃ natāṃśās tanmaurvī madhyajyā sābhidhīyate/  
-5.05b: madhyodayajyayābhyastā trijyāptā vargitaṃ phalam//
+madhyajyāvargaviśliṣṭaṃ dṛkkṣepaH śeṣataH padam/  
+tattrijyāvargaviśleṣān mūlaṃ śaṅkuH sa dṛggatiH// 5.06 //
 
-5.06a: madhyajyāvargaviśliṣṭaṃ dṛkkṣepaH śeṣataH padam/  
-5.06b: tattrijyāvargaviśleṣān mūlaṃ śaṅkuH sa dṛggatiH//
+natāṃśabāhukoṭijye +asphuṭe dṛkkṣepadṛggatī/  
+ekajyārdhagataś chedo labdhaṃ dṛggatijīvayā// 5.07 //
 
-5.07a: natāṃśabāhukoṭijye +asphuṭe dṛkkṣepadṛggatī/  
-5.07b: ekajyārdhagataś chedo labdhaṃ dṛggatijīvayā//
+madhyalagnārkaviśleṣajyā chedena vibhājitā/  
+ravīndvor lambanaṃ jñeyaṃ prākpaścād ghaṭikādikam// 5.08 //
 
-5.08a: madhyalagnārkaviśleṣajyā chedena vibhājitā/  
-5.08b: ravīndvor lambanaṃ jñeyaṃ prākpaścād ghaṭikādikam//
+madhyalagnādhike bhānau tithyantāt praviśodhayet/  
+dhanam ūne +asakṛt karma yāvat sarvaṃ sthirībhavet// 5.09 //
 
-5.09a: madhyalagnādhike bhānau tithyantāt praviśodhayet/  
-5.09b: dhanam ūne +asakṛt karma yāvat sarvaṃ sthirībhavet//
+dṛkkṣepaH śītatigmāṃśvor madhyabhuktyantarāhataH/  
+tithighnatrijyayā bhakto labdhaṃ sāvanatir bhavet// 5.10 //
 
-5.10a: dṛkkṣepaH śītatigmāṃśvor madhyabhuktyantarāhataH/  
-5.10b: tithighnatrijyayā bhakto labdhaṃ sāvanatir bhavet//
+dṛkkṣepāt saptatihṛtād bhaved vāvanatiH phalam/  
+athavā trijyayā bhaktāt saptasaptakasaṅguṇāt// 5.11 //
 
-5.11a: dṛkkṣepāt saptatihṛtād bhaved vāvanatiH phalam/  
-5.11b: athavā trijyayā bhaktāt saptasaptakasaṅguṇāt//
+madhyajyādigvaśāt sā ca vijñeyā dakṣiṇottarā/  
+senduvikṣepadikṣāmye yuktā viśleṣitānyathā// 5.12 //
 
-5.12a: madhyajyādigvaśāt sā ca vijñeyā dakṣiṇottarā/  
-5.12b: senduvikṣepadikṣāmye yuktā viśleṣitānyathā//
+tayā sthitivimardārdhagrāsādyaṃ tu yathoditam/  
+pramāṇaṃ valanābhīṣṭagrāsādi himaraśmivat// 5.13 //
 
-5.13a: tayā sthitivimardārdhagrāsādyaṃ tu yathoditam/  
-5.13b: pramāṇaṃ valanābhīṣṭagrāsādi himaraśmivat//
+sthityardhonādhikāt prāgvat tithyā(?)ntalāl lambanaṃ punaH/  
+grāsamokṣodbhavaṃ sādhyaṃ tanmadhyaharijāntaram// 5.14 //
 
-5.14a: sthityardhonādhikāt prāgvat tithyā(?)ntalāl lambanaṃ punaH/  
-5.14b: grāsamokṣodbhavaṃ sādhyaṃ tanmadhyaharijāntaram//
+prākkapāle +adhikaṃ madhyād bhavet prāgrahaṇaṃ yadi/  
+maukṣikaṃ lambanaṃ hīnaṃ paścārdhe tu viparyayaH// 5.15 //
 
-5.15a: prākkapāle +adhikaṃ madhyād bhavet prāgrahaṇaṃ yadi/  
-5.15b: maukṣikaṃ lambanaṃ hīnaṃ paścārdhe tu viparyayaH//
+tadā mokṣasthitidale deyaṃ pragrahaṇe tathā/  
+harijāntarakaṃ śodhyaṃ yatraitat syād viparyayaH// 5.16 //
 
-5.16a: tadā mokṣasthitidale deyaṃ pragrahaṇe tathā/  
-5.16b: harijāntarakaṃ śodhyaṃ yatraitat syād viparyayaH//
+etad uktaṃ kapālaikye tadbhede lambanaikatā/  
+sve sve sthitidale yojyā vimardārdhe +api coktavat// 5.17 //
 
-5.17a: etad uktaṃ kapālaikye tadbhede lambanaikatā/  
-5.17b: sve sve sthitidale yojyā vimardārdhe +api coktavat//
+[chedyaka]  
+na chedyakam ṛte yasmād bhedā grahaṇayoH sphuṭāH/  
+jñāyante tat pravakṣyāmi chedyakajñānam uttamam// 6.01 //
 
-[chedyaka] 6.01a: na chedyakam ṛte yasmād bhedā grahaṇayoH sphuṭāH/ 6.01b: jñāyante tat pravakṣyāmi chedyakajñānam uttamam//
+susādhitāyām avanau binduṃ kṛtvā tato likhet/  
+saptavargāṅgulenādau maṇḍalaṃ valanāśritam// 6.02 //
 
-6.02a: susādhitāyām avanau binduṃ kṛtvā tato likhet/  
-6.02b: saptavargāṅgulenādau maṇḍalaṃ valanāśritam//
+grāhyagrāhakayogārdhasammitena dvitīyakam/  
+maṇḍalaṃ tat samāsākhyaṃ grāhyārdhena tṛtīyakam// 6.03 //
 
-6.03a: grāhyagrāhakayogārdhasammitena dvitīyakam/  
-6.03b: maṇḍalaṃ tat samāsākhyaṃ grāhyārdhena tṛtīyakam//
+yāmyottarāprācyaparāsādhanaṃ pūrvavad diśām/  
+prāg indor grahaṇaṃ paścān mokṣo +arkasya viparyayāt// 6.04 //
 
-6.04a: yāmyottarāprācyaparāsādhanaṃ pūrvavad diśām/  
-6.04b: prāg indor grahaṇaṃ paścān mokṣo +arkasya viparyayāt//
+yathādiśaṃ prāgrahaṇaṃ valanaṃ himadīdhiteH/  
+maukṣikaṃ tu viparyastaṃ viparītam idaṃ raveH// 6.05 //
 
-6.05a: yathādiśaṃ prāgrahaṇaṃ valanaṃ himadīdhiteH/  
-6.05b: maukṣikaṃ tu viparyastaṃ viparītam idaṃ raveH//
+valanāgrān nayen madhyaṃ sūtraṃ yady atra saṃspṛśet/  
+tatsamāse tato deyau vikṣepau grāsamaukṣikau// 6.06 //
 
-6.06a: valanāgrān nayen madhyaṃ sūtraṃ yady atra saṃspṛśet/  
-6.06b: tatsamāse tato deyau vikṣepau grāsamaukṣikau//
+vikṣepāgrāt punaH sūtraṃ madhyabinduṃ praveśayet/  
+tadgrāhyabindusaṃsparśād grāsamokṣau vinirdiśet// 6.07 //
 
-6.07a: vikṣepāgrāt punaH sūtraṃ madhyabinduṃ praveśayet/  
-6.07b: tadgrāhyabindusaṃsparśād grāsamokṣau vinirdiśet//
+nityaśo +arkasya vikṣepāH parilekhe yathādiśam/  
+viparītāH śaśāṅkasya tadvaśād atha madhyamam// 6.08 //
 
-6.08a: nityaśo +arkasya vikṣepāH parilekhe yathādiśam/  
-6.08b: viparītāH śaśāṅkasya tadvaśād atha madhyamam//
+valanaṃ prāṅmukhaṃ deyaṃ tadvikṣepaikatā yadi/  
+bhede paścān mukhaṃ deyam indor bhānor viparyayāt// 6.09 //
 
-6.09a: valanaṃ prāṅmukhaṃ deyaṃ tadvikṣepaikatā yadi/  
-6.09b: bhede paścān mukhaṃ deyam indor bhānor viparyayāt//
+valanāgrāt punaH sūtraṃ madhyabinduṃ praveśayet/  
+madhyasūtreṇa vikṣepaṃ valanābhimukhaṃ nayet// 6.10 //
 
-6.10a: valanāgrāt punaH sūtraṃ madhyabinduṃ praveśayet/  
-6.10b: madhyasūtreṇa vikṣepaṃ valanābhimukhaṃ nayet//
+vikṣepāgrāl likhed vṛttaṃ grāhakārdhena tena yat/  
+grāhyavṛttaṃ samākrāntaṃ tadgrastaṃ tamasā bhavet// 6.11 //
 
-6.11a: vikṣepāgrāl likhed vṛttaṃ grāhakārdhena tena yat/  
-6.11b: grāhyavṛttaṃ samākrāntaṃ tadgrastaṃ tamasā bhavet//
+chedyakaṃ likhatā bhūmau phalake vā vipaścitā/  
+viparyayo diśāṃ kāryaH pūrvāparakapālayoH// 6.12 //
 
-6.12a: chedyakaṃ likhatā bhūmau phalake vā vipaścitā/  
-6.12b: viparyayo diśāṃ kāryaH pūrvāparakapālayoH//
+svacchatvād dvādaśāṃśo +api grastaś candrasya dṛśyate/  
+liptātrayam api grastaṃ tīkṣṇatvān na vivasvataH// 6.13 //
 
-6.13a: svacchatvād dvādaśāṃśo +api grastaś candrasya dṛśyate/  
-6.13b: liptātrayam api grastaṃ tīkṣṇatvān na vivasvataH//
+svasaṃjñitās trayaH kāryā vikṣepāgreṣu bindavaH/  
+tatra prāṅmadhyayor madhye tathā maukṣikamadhyayoH// 6.14 //
 
-6.14a: svasaṃjñitās trayaH kāryā vikṣepāgreṣu bindavaH/  
-6.14b: tatra prāṅmadhyayor madhye tathā maukṣikamadhyayoH//
+likhen matsyau tayor madhyān mukhapucchaviniHsṛtam/  
+prasārya sūtradvitayaṃ tayor yatra yutir bhavet// 6.15 //
 
-6.15a: likhen matsyau tayor madhyān mukhapucchaviniHsṛtam/  
-6.15b: prasārya sūtradvitayaṃ tayor yatra yutir bhavet//
+tatra sūtreṇa vilikhec cāpaṃ bindutrayaspṛśā/  
+sa panthā grāhakasyoktā yenāsau samprayāsyati// 6.16 //
 
-6.16a: tatra sūtreṇa vilikhec cāpaṃ bindutrayaspṛśā/  
-6.16b: sa panthā grāhakasyoktā yenāsau samprayāsyati//
+grāhyagrāhakayogārdhāt projjhyeṣṭagrāsam āgatam/  
+avaśiṣṭāṅgulasamāṃ śalākāṃ madhyabindutaH// 6.17 //
 
-6.17a: grāhyagrāhakayogārdhāt projjhyeṣṭagrāsam āgatam/  
-6.17b: avaśiṣṭāṅgulasamāṃ śalākāṃ madhyabindutaH//
+tayor mārgonmukhīṃ dadyād grāsataH prāggrahāśritām/  
+vimuñcato mokṣadiśi grāhakādhvānam eva sā// 6.18 //
 
-6.18a: tayor mārgonmukhīṃ dadyād grāsataH prāggrahāśritām/  
-6.18b: vimuñcato mokṣadiśi grāhakādhvānam eva sā//
+spṛśed yatra tato vṛttaṃ grāhakārdhena saṃlikhet/  
+tena grāhyaṃ yadākrāntaṃ tat tamograstam ādiśet// 6.19 //
 
-6.19a: spṛśed yatra tato vṛttaṃ grāhakārdhena saṃlikhet/  
-6.19b: tena grāhyaṃ yadākrāntaṃ tat tamograstam ādiśet//
+mānāntarārdhena mitāṃ śalākāṃ grāsadiṅmukhīm/  
+nimīlanākhyāṃ dadyāt sā tanmārge yatra saṃspṛśet// 6.20 //
 
-6.20a: mānāntarārdhena mitāṃ śalākāṃ grāsadiṅmukhīm/  
-6.20b: nimīlanākhyāṃ dadyāt sā tanmārge yatra saṃspṛśet//
+tato grāhakakhaṇḍena prāgvan maṇḍalam ālikhet/  
+tadgrāhyamaṇḍalayutir yatra tatra nimīlanam// 6.21 //
 
-6.21a: tato grāhakakhaṇḍena prāgvan maṇḍalam ālikhet/  
-6.21b: tadgrāhyamaṇḍalayutir yatra tatra nimīlanam//
+evam unmīlane mokṣadiṅmukhīṃ samprasārayet/  
+vilikhen maṇḍalaṃ prāgvad unmīlanam athoktavat// 6.22 //
 
-6.22a: evam unmīlane mokṣadiṅmukhīṃ samprasārayet/  
-6.22b: vilikhen maṇḍalaṃ prāgvad unmīlanam athoktavat//
+ardhād ūne sadhūṃraṃ syāt kṛṣṇam ardhādhikaṃ bhavet/  
+vimuñcataH kṛṣṇatāṃraṃ kapilaṃ sakalagrahe// 6.23 //
 
-6.23a: ardhād ūne sadhūṃraṃ syāt kṛṣṇam ardhādhikaṃ bhavet/  
-6.23b: vimuñcataH kṛṣṇatāṃraṃ kapilaṃ sakalagrahe//
+rahasyam etad devānāṃ na deyaṃ yasya kasyacit/  
+suparīkṣitaśiṣyāya deyaṃ vatsaravāsine// 6.24 //
 
-6.24a: rahasyam etad devānāṃ na deyaṃ yasya kasyacit/  
-6.24b: suparīkṣitaśiṣyāya deyaṃ vatsaravāsine//
+[grahayuti]  
+tārāgrahāṇām anyonyaṃ syātāṃ yuddhasamāgamau/  
+samāgamaH śaśāṅkena sūryeṇāstamanaṃ saha// 7.01 //
 
-[grahayuti] 7.01a: tārāgrahāṇām anyonyaṃ syātāṃ yuddhasamāgamau/ 7.01b: samāgamaH śaśāṅkena sūryeṇāstamanaṃ saha//
+śīghre mandādhike +atītaH saṃyogo bhavitānyathā/  
+dvayoH prāgyāyinor evaṃ vakriṇos tu viparyayāt// 7.02 //
 
-7.02a: śīghre mandādhike +atītaH saṃyogo bhavitānyathā/  
-7.02b: dvayoH prāgyāyinor evaṃ vakriṇos tu viparyayāt//
+prāgyāyiny adhike +atīto vakriṇy eṣyaH samāgamaH/  
+grahāntarakalāH svasvabhuktiliptāH samāhatāH// 7.03 //
 
-7.03a: prāgyāyiny adhike +atīto vakriṇy eṣyaH samāgamaH/  
-7.03b: grahāntarakalāH svasvabhuktiliptāH samāhatāH//
+bhuktyantareṇa vibhajed anulomavilomayoH/  
+dvayor vakriṇy athaikasmin bhuktiyogena bhājayet// 7.04 //
 
-7.04a: bhuktyantareṇa vibhajed anulomavilomayoH/  
-7.04b: dvayor vakriṇy athaikasmin bhuktiyogena bhājayet//
+labdhaṃ liptādikaṃ śodhyaṃ gate deyaṃ bhaviṣyati/  
+viparyayād vakragatyor ekasmiṃs tu dhanavyayau// 7.05 //
 
-7.05a: labdhaṃ liptādikaṃ śodhyaṃ gate deyaṃ bhaviṣyati/  
-7.05b: viparyayād vakragatyor ekasmiṃs tu dhanavyayau//
+samāliptau bhavetāṃ tau grahau bhagaṇasaṃsthitau/  
+vivaraṃ tadvad uddhṛtya dinādiphalam iṣyate// 7.06 //
 
-7.06a: samāliptau bhavetāṃ tau grahau bhagaṇasaṃsthitau/  
-7.06b: vivaraṃ tadvad uddhṛtya dinādiphalam iṣyate//
+kṛtvā dinakṣapāmānaṃ tathā vikṣepaliptikāH/  
+natonnataṃ sādhayitvā svakāl lagnavaśāt tayoH// 7.07 //
 
-7.07a: kṛtvā dinakṣapāmānaṃ tathā vikṣepaliptikāH/  
-7.07b: natonnataṃ sādhayitvā svakāl lagnavaśāt tayoH//
+viṣuvacchāyayāmyas tadvikṣepād dvādaśoddhṛtāt/  
+phalaṃ svanatanāḍīghnaṃ svadinārdhavibhājitam// 7.08 //
 
-7.08a: viṣuvacchāyayāmyas tadvikṣepād dvādaśoddhṛtāt/  
-7.08b: phalaṃ svanatanāḍīghnaṃ svadinārdhavibhājitam//
+labdhaṃ prācyām ṛṇaṃ saumyād vikṣepāt paścime dhanam/  
+dakṣiṇe prākkapāle svaṃ paścime tu tathā kṣamaH// 7.09 //
 
-7.09a: labdhaṃ prācyām ṛṇaṃ saumyād vikṣepāt paścime dhanam/  
-7.09b: dakṣiṇe prākkapāle svaṃ paścime tu tathā kṣamaH//
+satribhagrahajakrāntibhāgaghnāH kṣepaliptikāH/  
+vikalāH svam ṛṇaṃ krāntikṣepayor bhinnatulyayoH// 7.10 //
 
-7.10a: satribhagrahajakrāntibhāgaghnāH kṣepaliptikāH/  
-7.10b: vikalāH svam ṛṇaṃ krāntikṣepayor bhinnatulyayoH//
+nakṣatragrahayogeṣu grahāstodayasādhane/  
+śṛṅgonnatau tu candrasya dṛkkarmādāv idaṃ smṛtam// 7.11 //
 
-7.11a: nakṣatragrahayogeṣu grahāstodayasādhane/  
-7.11b: śṛṅgonnatau tu candrasya dṛkkarmādāv idaṃ smṛtam//
+tātkālikau punaH kāryau vikṣepau ca tayos tataH/  
+diktulye tv antaraṃ bhede yogaH śiṣṭaṃ grahāntaram// 7.12 //
 
-7.12a: tātkālikau punaH kāryau vikṣepau ca tayos tataH/  
-7.12b: diktulye tv antaraṃ bhede yogaH śiṣṭaṃ grahāntaram//
+kujārkijñāmarejyānāṃ triṃśadardhārdhavardhitāH/  
+viṣkambhāś candrakakṣāyāṃ bhṛgoH ṣaṣṭir udāhṛtā// 7.13 //
 
-7.13a: kujārkijñāmarejyānāṃ triṃśadardhārdhavardhitāH/  
-7.13b: viṣkambhāś candrakakṣāyāṃ bhṛgoH ṣaṣṭir udāhṛtā//
+tricatuH karṇayutyāptās te dvighnās trijyayā hatāH/  
+sphuṭāH svakarṇās tithyāptā bhaveyur mānaliptikāH// 7.14 //
 
-7.14a: tricatuH karṇayutyāptās te dvighnās trijyayā hatāH/  
-7.14b: sphuṭāH svakarṇās tithyāptā bhaveyur mānaliptikāH//
+chāyābhūmau viparyaste svacchāyāgre tu darśayet/  
+grahaH svadarpaṇāntaHsthaH śaṅkvagre sampradiśyate// 7.15 //
 
-7.15a: chāyābhūmau viparyaste svacchāyāgre tu darśayet/  
-7.15b: grahaH svadarpaṇāntaHsthaH śaṅkvagre sampradiśyate//
+pañcahastocchritau śaṅkū yathādig bhramasaṃsthitau/  
+grahāntreṇa vikṣiptāv adho hastanikhātagau// 7.16 //
 
-7.16a: pañcahastocchritau śaṅkū yathādig bhramasaṃsthitau/  
-7.16b: grahāntreṇa vikṣiptāv adho hastanikhātagau//
+chāyākarṇau tato dadyāc chāyāgrāc chaṅkumūrdhagau/  
+chāyākarṇāgrasaṃyoge saṃsthitasya pradarśayet// 7.17 //
 
-7.17a: chāyākarṇau tato dadyāc chāyāgrāc chaṅkumūrdhagau/  
-7.17b: chāyākarṇāgrasaṃyoge saṃsthitasya pradarśayet//
+svaśaṅkumūrdhagau vyomni grahau dṛktulyatām itau/  
+ullekhaṃ tārakāsparśād bhede bhedaH prakīrtyate// 7.18 //
 
-7.18a: svaśaṅkumūrdhagau vyomni grahau dṛktulyatām itau/  
-7.18b: ullekhaṃ tārakāsparśād bhede bhedaH prakīrtyate//
+yuddham aṃśuvimardākhyam aṃśuyoge parasparam/  
+aṃśād ūne +apasavyākhyaṃ yuddham eko +atra ced aṇuh// 7.19 //
 
-7.19a: yuddham aṃśuvimardākhyam aṃśuyoge parasparam/  
-7.19b: aṃśād ūne +apasavyākhyaṃ yuddham eko +atra ced aṇuh//
+samāgamo +aṃśād adhike bhavataś ced valānvitau/  
+apasavye jito yuddhe pihito +aṇur adīptitān// 7.20 //
 
-7.20a: samāgamo +aṃśād adhike bhavataś ced valānvitau/  
-7.20b: apasavye jito yuddhe pihito +aṇur adīptitān//
+rūkṣo vivarṇo vidhvasto vijito dakṣiṇāśritaH/  
+udakṣtho dīptimān sthūlo jayī yāmye +api yo balī// 7.21 //
 
-7.21a: rūkṣo vivarṇo vidhvasto vijito dakṣiṇāśritaH/  
-7.21b: udakṣtho dīptimān sthūlo jayī yāmye +api yo balī//
+āsannāv apy ubhau dīptau bhavataś cet samāgamaH/  
+svalpau dvāv api vidhvastau bhavetāṃ kūṭavigrahau// 7.22 //
 
-7.22a: āsannāv apy ubhau dīptau bhavataś cet samāgamaH/  
-7.22b: svalpau dvāv api vidhvastau bhavetāṃ kūṭavigrahau//
+udakṣtho dakṣiṇastho vā bhārgavaH prāyaśo jayī/  
+śaśāṅkenaivam eteṣāṃ kuryāt saṃyogasādhanam// 7.23 //
 
-7.23a: udakṣtho dakṣiṇastho vā bhārgavaH prāyaśo jayī/  
-7.23b: śaśāṅkenaivam eteṣāṃ kuryāt saṃyogasādhanam//
+bhāvābhāvāya lokānāṃ kalpaneyaṃ pradarśitā/  
+svamārgagāH prayānty ete dūram anyonyam āśritāH// 7.24 //
 
-7.24a: bhāvābhāvāya lokānāṃ kalpaneyaṃ pradarśitā/  
-7.24b: svamārgagāH prayānty ete dūram anyonyam āśritāH//
+[nakṣatragrahayuti]  
+procyante liptikā bhānāṃ svabhogo +atha daśāhataH/  
+bhavanty atītadhiṣṇyānāṃ bhogaliptāyutā dhruvāH// 8.01 //
 
-[nakṣatragrahayuti] 8.01a: procyante liptikā bhānāṃ svabhogo +atha daśāhataH/ 8.01b: bhavanty atītadhiṣṇyānāṃ bhogaliptāyutā dhruvāH//
+aṣṭārṇavāH śūnyakṛtāH pañcaṣaṣṭir nageṣavaH/  
+aṣṭārthā abdhayo +aṣṭāgā aṅgāgā manavas tathā// 8.02 //
 
-8.02a: aṣṭārṇavāH śūnyakṛtāH pañcaṣaṣṭir nageṣavaH/  
-8.02b: aṣṭārthā abdhayo +aṣṭāgā aṅgāgā manavas tathā//
+kṛteṣavo yugarasāH śūnyavāṇā viyadrasāH/  
+khavedāH sāgaranagā gajāgāH sāgarartavaH// 8.03 //
 
-8.03a: kṛteṣavo yugarasāH śūnyavāṇā viyadrasāH/  
-8.03b: khavedāH sāgaranagā gajāgāH sāgarartavaH//
+manavo +atha rasā vedā vaiśvam āpyārdhabhogagam/  
+āpyasyaivābhijit prānte vaiśvānte śravaṇasthitiH/ 8.04 //
 
-8.04a: manavo +atha rasā vedā vaiśvam āpyārdhabhogagam/ 8.04b: āpyasyaivābhijit prānte vaiśvānte śravaṇasthitiH/
+tricatuH pādayoH sandhau śraviṣṭhā śravaṇasya tu/  
+svabhogato viyan nāgāH ṣaṭkṛtir yamalāśvinaH// 8.05 //
 
-8.05a: tricatuH pādayoH sandhau śraviṣṭhā śravaṇasya tu/  
-8.05b: svabhogato viyan nāgāH ṣaṭkṛtir yamalāśvinaH//
+randhrādrayaH kramād eṣāṃ vikṣepāH svād apakramāt/  
+diṅmāsaviṣayāH saumye yāmye pañca diśo nava// 8.06 //
 
-8.06a: randhrādrayaH kramād eṣāṃ vikṣepāH svād apakramāt/  
-8.06b: diṅmāsaviṣayāH saumye yāmye pañca diśo nava//
+saumye rasāH khaṃ yāmye +agāH saumye khārkās trayodaśa/  
+dakṣiṇe rudrayamalāH saptatriṃśad athottare// 8.07 //
 
-8.07a: saumye rasāH khaṃ yāmye +agāH saumye khārkās trayodaśa/  
-8.07b: dakṣiṇe rudrayamalāH saptatriṃśad athottare//
+yāmya +adhyardhatrikakṛtā nava sārdhaśareṣavaH/  
+uttarasyāṃ tathā ṣaṣṭis triṃśat ṣaṭtriṃśad eva hi// 8.08 //
 
-8.08a: yāmya +adhyardhatrikakṛtā nava sārdhaśareṣavaH/  
-8.08b: uttarasyāṃ tathā ṣaṣṭis triṃśat ṣaṭtriṃśad eva hi//
+dakṣiṇe tv ardhabhāgas tu caturviṃśatir uttare/  
+bhāgāH ṣaḍviṃśatiH khaṃ ca dāsrādīnāṃ yathākramam// 8.09 //
 
-8.09a: dakṣiṇe tv ardhabhāgas tu caturviṃśatir uttare/  
-8.09b: bhāgāH ṣaḍviṃśatiH khaṃ ca dāsrādīnāṃ yathākramam//
+aśītibhāgair yāmyāyām agastyo mithunāntagaH/  
+viṃśe ca mithunasyāṃśe mṛgavyādho vyavasthitaH// 8.10 //
 
-8.10a: aśītibhāgair yāmyāyām agastyo mithunāntagaH/  
-8.10b: viṃśe ca mithunasyāṃśe mṛgavyādho vyavasthitaH//
+vikṣepo dakṣiṇe bhāgaiH khārṇavaiH svād apakramāt/  
+hutabhugbrahmahṛdayau vṛṣe dvāviṃśabhāgagau// 8.11 //
 
-8.11a: vikṣepo dakṣiṇe bhāgaiH khārṇavaiH svād apakramāt/  
-8.11b: hutabhugbrahmahṛdayau vṛṣe dvāviṃśabhāgagau//
+aṣṭābhis triṃśatā caiva vikṣiptāv uttareṇa tau/  
+golaṃ labdhvā parīkṣeta vikṣepaṃ dhruvakaṃ sphuṭam// 8.12 //
 
-8.12a: aṣṭābhis triṃśatā caiva vikṣiptāv uttareṇa tau/  
-8.12b: golaṃ labdhvā parīkṣeta vikṣepaṃ dhruvakaṃ sphuṭam//
+vṛṣe saptadaśe bhāge yasya yāmyo +aṃśakadvayāt/  
+vikṣepo +abhyadhiko bhindyād rohiṇyāH śakataṃ tu saH// 8.13 //
 
-8.13a: vṛṣe saptadaśe bhāge yasya yāmyo +aṃśakadvayāt/  
-8.13b: vikṣepo +abhyadhiko bhindyād rohiṇyāH śakataṃ tu saH//
+grahavad dyuniśe bhānāṃ kuryād dṛkkarma pūrvavat/  
+grahamelakavac cheṣaṃ grahabhuktyā dināni ca// 8.14 //
 
-8.14a: grahavad dyuniśe bhānāṃ kuryād dṛkkarma pūrvavat/  
-8.14b: grahamelakavac cheṣaṃ grahabhuktyā dināni ca//
+eṣyo hīne gṛhe yogo dhruvakād adhike tataH/  
+viparyayād vakragate grahe jñeyaH samāgamaH// 8.15 //
 
-8.15a: eṣyo hīne gṛhe yogo dhruvakād adhike tataH/  
-8.15b: viparyayād vakragate grahe jñeyaH samāgamaH//
+phālgunyor bhādrapadayos tathaivāṣāḍhayor dvayoH/  
+viśākhāśvinisaumyānāṃ yogatārottarā smṛtā// 8.16 //
 
-8.16a: phālgunyor bhādrapadayos tathaivāṣāḍhayor dvayoH/  
-8.16b: viśākhāśvinisaumyānāṃ yogatārottarā smṛtā//
+paścimottaratārāyā dvitīyā paścime sthitā/  
+hastasya yogatārā sā śraviṣṭhāyāś ca paścimā// 8.17 //
 
-8.17a: paścimottaratārāyā dvitīyā paścime sthitā/  
-8.17b: hastasya yogatārā sā śraviṣṭhāyāś ca paścimā//
+jyeṣṭhāśravaṇamaitrāṇāṃ bārhaspatyasya madhyamā/  
+bharaṇyāgneyapitryāṇāṃ revatyāś caiva dakṣiṇā// 8.18 //
 
-8.18a: jyeṣṭhāśravaṇamaitrāṇāṃ bārhaspatyasya madhyamā/  
-8.18b: bharaṇyāgneyapitryāṇāṃ revatyāś caiva dakṣiṇā//
+rohiṇyādityamūlānāṃ prācī sārpasya caiva hi/  
+yathā pratyavaśeṣāṇāṃ sthūlā syād yogatārakā// 8.19 //
 
-8.19a: rohiṇyādityamūlānāṃ prācī sārpasya caiva hi/  
-8.19b: yathā pratyavaśeṣāṇāṃ sthūlā syād yogatārakā//
+pūrvasyāṃ brahmahṛdayād aṃśakaiH pañcabhiH sthitaH/  
+prajāpatir vṛṣānte +asau saumye +aṣṭatriṃśadaṃśakaiH// 8.20 //
 
-8.20a: pūrvasyāṃ brahmahṛdayād aṃśakaiH pañcabhiH sthitaH/  
-8.20b: prajāpatir vṛṣānte +asau saumye +aṣṭatriṃśadaṃśakaiH//
+apāṃvatsas tu citrāyā uttare +aṃśais tu pañcabhiH/  
+bṛhat kiñcid ato bhāgair āpaH ṣaḍbhis tathottare// 8.21 //
 
-8.21a: apāṃvatsas tu citrāyā uttare +aṃśais tu pañcabhiH/  
-8.21b: bṛhat kiñcid ato bhāgair āpaH ṣaḍbhis tathottare//
+[udayāsta]  
+athodayastamayayoH parijñānaṃ prakīrtyate/  
+divākarakarākrāntamūrtinām aplatejasām// 9.01 //
 
-[udayāsta] 9.01a: athodayastamayayoH parijñānaṃ prakīrtyate/ 9.01b: divākarakarākrāntamūrtinām aplatejasām//
+sūryād abhyadhikāH paścād astaṃ jīvakujārjajāH/  
+ūnāH prāgudayaṃ yānti śukrajñau vakriṇau tathā// 9.02 //
 
-9.02a: sūryād abhyadhikāH paścād astaṃ jīvakujārjajāH/  
-9.02b: ūnāH prāgudayaṃ yānti śukrajñau vakriṇau tathā//
+ūnā vivasvataH prācyām astaṃ candrajñabhārgavāH/  
+vrajanty abhyadhikāH pascād udayaṃ śīghrayāyinaH// 9.03 //
 
-9.03a: ūnā vivasvataH prācyām astaṃ candrajñabhārgavāH/  
-9.03b: vrajanty abhyadhikāH pascād udayaṃ śīghrayāyinaH//
+sūryāstakālikau paścāt prācyām udayakālikau/  
+divā cārkagrahau kuryād dṛkkarmātha grahasya tu// 9.04 //
 
-9.04a: sūryāstakālikau paścāt prācyām udayakālikau/  
-9.04b: divā cārkagrahau kuryād dṛkkarmātha grahasya tu//
+tato lagnāntaraprāṇāḥ kālāṃśāH ṣaṣṭibhājitāH/  
+pratīcyāṃ ṣaḍbhayutayos tadval lagnāntarāsavaH// 9.05 //
 
-9.05a: tato lagnāntaraprāṇāḥ kālāṃśāH ṣaṣṭibhājitāH/  
-9.05b: pratīcyāṃ ṣaḍbhayutayos tadval lagnāntarāsavaH//
+ekādaśāmarejyasya tithisaṅkhyārkajasya ca/  
+astāṃśā bhūmiputrasya daśa saptādhikās tataH// 9.06 //
 
-9.06a: ekādaśāmarejyasya tithisaṅkhyārkajasya ca/  
-9.06b: astāṃśā bhūmiputrasya daśa saptādhikās tataH//
+paścād astamayo +aṣṭābhir udayaH prāṅmahattayā/  
+prāg astam udayaH paścād alpatvād daśabhir bhṛgoH// 9.07 //
 
-9.07a: paścād astamayo +aṣṭābhir udayaH prāṅmahattayā/  
-9.07b: prāg astam udayaH paścād alpatvād daśabhir bhṛgoH//
+evaṃ budho dvādaśabhiś caturdaśabhir aṃśakaiH/  
+vakrī śīghragatiś cārkāt karoty astmayodayau// 9.08 //
 
-9.08a: evaṃ budho dvādaśabhiś caturdaśabhir aṃśakaiH/  
-9.08b: vakrī śīghragatiś cārkāt karoty astmayodayau//
+ebhyo +adhikaiH kālabhāgair dṛśyā nyūnair adarśanāH/  
+bhavanti loke khacarā bhānubhāgrastamūrtayaH// 9.09 //
 
-9.09a: ebhyo +adhikaiH kālabhāgair dṛśyā nyūnair adarśanāH/  
-9.09b: bhavanti loke khacarā bhānubhāgrastamūrtayaH//
+tatkālāṃśāntarakalā bhuktyantaravibhājitāH/  
+dinādi tatphalaṃ labdhaṃ bhuktiyogena vakriṇaH// 9.10 //
 
-9.10a: tatkālāṃśāntarakalā bhuktyantaravibhājitāH/  
-9.10b: dinādi tatphalaṃ labdhaṃ bhuktiyogena vakriṇaH//
+tallagnāsuhate bhuktī aṣṭādaśaśatoddhṛte/  
+syātāṃ kālagatī tābhyāṃ dinādi gatagamyayoH// 9.11 //
 
-9.11a: tallagnāsuhate bhuktī aṣṭādaśaśatoddhṛte/  
-9.11b: syātāṃ kālagatī tābhyāṃ dinādi gatagamyayoH//
+svātyagastyamṛgavyādhacitrājyeṣṭhāH punarvasuH/  
+abhijid brahmahṛdayaṃ trayodaśabhir aṃśakaiH// 9.12 //
 
-9.12a: svātyagastyamṛgavyādhacitrājyeṣṭhāH punarvasuH/  
-9.12b: abhijid brahmahṛdayaṃ trayodaśabhir aṃśakaiH//
+hastaśravaṇaphālgunyaH śraviṣṭā rohiṇīmaghāH/  
+caturdaśāṃśakair dṛśyā viśākhāśvinidaivatam// 9.13 //
 
-9.13a: hastaśravaṇaphālgunyaH śraviṣṭā rohiṇīmaghāH/  
-9.13b: caturdaśāṃśakair dṛśyā viśākhāśvinidaivatam//
+kṛttikāmaitramūlāni sārpaṃ raudrarkṣam eva ca/  
+dṛśyante pañcadaśabhir āṣāḍhād dvitayaṃ tathā// 9.14 //
 
-9.14a: kṛttikāmaitramūlāni sārpaṃ raudrarkṣam eva ca/  
-9.14b: dṛśyante pañcadaśabhir āṣāḍhād dvitayaṃ tathā//
+bharaṇītiṣyasaumyāni saukṣmyāt triHsaptakāṃśakaiH/  
+śeṣāṇi saptadaśabhir dṛśyādṛśyāni bhāni tu// 9.15 //
 
-9.15a: bharaṇītiṣyasaumyāni saukṣmyāt triHsaptakāṃśakaiH/  
-9.15b: śeṣāṇi saptadaśabhir dṛśyādṛśyāni bhāni tu//
+aṣṭādaśaśatābhyastā dṛśyāṃśāH svodayāsubhiH/  
+vibhajya labdhāH kṣetrāṃśās tair dṛśyādṛśyatāthavā// 9.16 //
 
-9.16a: aṣṭādaśaśatābhyastā dṛśyāṃśāH svodayāsubhiH/  
-9.16b: vibhajya labdhāH kṣetrāṃśās tair dṛśyādṛśyatāthavā//
+prāg eṣām udayaH paścād asto dṛkkarma pūrvavat/  
+gataiṣyadivasaprāptir bhānubhuktyā sadaiva hi// 9.17 //
 
-9.17a: prāg eṣām udayaH paścād asto dṛkkarma pūrvavat/  
-9.17b: gataiṣyadivasaprāptir bhānubhuktyā sadaiva hi//
+abhijid brahmahṛdayaṃ svātīvaiṣṇavavāsavāH/  
+ahirbudhnyam udakṣthatvān na lupyante +arkaraśmibhiH// 9.18 //
 
-9.18a: abhijid brahmahṛdayaṃ svātīvaiṣṇavavāsavāH/  
-9.18b: ahirbudhnyam udakṣthatvān na lupyante +arkaraśmibhiH//
+[candraśṛṅgonna]  
+udayāstavidhiH prāgvat kartavyaH śītagor api/  
+bhāgair dvādaśabhiH paścād dṛśyaH prāg yāty adṛśyatām// 10.01 //
 
-[candraśṛṅgonna] 10.01a: udayāstavidhiH prāgvat kartavyaH śītagor api/ 10.01b: bhāgair dvādaśabhiH paścād dṛśyaH prāg yāty adṛśyatām//
+ravīndvoH ṣaḍbhayutayoH prāgval lagnāntarāsavaH/  
+ekarāśau ravīndvoś ca kāryā vivaraliptikāH// 10.02 //
 
-10.02a: ravīndvoH ṣaḍbhayutayoH prāgval lagnāntarāsavaH/  
-10.02b: ekarāśau ravīndvoś ca kāryā vivaraliptikāH//
+tannāḍikāhate bhuktī ravīndvoH ṣaṣṭibhājite/  
+tatphalānvitayor bhūyaH kartavyā vivarāsavaH// 10.03 //
 
-10.03a: tannāḍikāhate bhuktī ravīndvoH ṣaṣṭibhājite/  
-10.03b: tatphalānvitayor bhūyaH kartavyā vivarāsavaH//
+evaṃ yāvat sthirībhūtā ravīndvor antarāsavaH/  
+taiH prāṇair astametīnduH śukle +arkāstamayāt param// 10.04 //
 
-10.04a: evaṃ yāvat sthirībhūtā ravīndvor antarāsavaH/  
-10.04b: taiH prāṇair astametīnduH śukle +arkāstamayāt param//
+bhagaṇārdhaṃ raver dattvā kāryās tadvivarāsavaH/  
+taiH prāṇaiH kṛṣṇapakṣe tu śītāṃśur udayaṃ vrajet// 10.05 //
 
-10.05a: bhagaṇārdhaṃ raver dattvā kāryās tadvivarāsavaH/  
-10.05b: taiH prāṇaiH kṛṣṇapakṣe tu śītāṃśur udayaṃ vrajet//
+arkendvoH krāntiviśleṣo dikṣāmye yutir anyathā/  
+tajjyendur arkād yatrāsau vijñeyā dakṣiṇottarā// 10.06 //
 
-10.06a: arkendvoH krāntiviśleṣo dikṣāmye yutir anyathā/  
-10.06b: tajjyendur arkād yatrāsau vijñeyā dakṣiṇottarā//
+madhyāhnenduprabhākarṇasaṅguṇā yadi sottarā/  
+tadārkaghnākṣajīvāyāṃ śodhyā yojyā ca dakṣiṇā// 10.07 //
 
-10.07a: madhyāhnenduprabhākarṇasaṅguṇā yadi sottarā/  
-10.07b: tadārkaghnākṣajīvāyāṃ śodhyā yojyā ca dakṣiṇā//
+śeṣaṃ lambajyayā bhaktaṃ labdho bāhuH svadiṅmukhaH/  
+koṭiH śaṅkus tayor vargayuter mūlaṃ śrutir bhavet// 10.08 //
 
-10.08a: śeṣaṃ lambajyayā bhaktaṃ labdho bāhuH svadiṅmukhaH/  
-10.08b: koṭiH śaṅkus tayor vargayuter mūlaṃ śrutir bhavet//
+sūryonaśītagor liptāH śuklaṃ navaśatoddhṛtāH/  
+candrabimbāṅgulābhyastaṃ hṛtaṃ dvādaśabhiH sphuṭam// 10.09 //
 
-10.09a: sūryonaśītagor liptāH śuklaṃ navaśatoddhṛtāH/  
-10.09b: candrabimbāṅgulābhyastaṃ hṛtaṃ dvādaśabhiH sphuṭam//
+dattvārkasaṃjñitaṃ binduṃ tato bāhuṃ svadiṅmukham/  
+tataH paścān mukhī koṭiṃ karṇaṃ koṭyagramadhyagam// 10.10 //
 
-10.10a: dattvārkasaṃjñitaṃ binduṃ tato bāhuṃ svadiṅmukham/  
-10.10b: tataH paścān mukhī koṭiṃ karṇaṃ koṭyagramadhyagam//
+koṭikarṇayutād bindor bimbaṃ tātkālikaṃ likhet/  
+karṇasūtreṇa dikṣiddhiṃ prathamaṃ parikalpayet// 10.11 //
 
-10.11a: koṭikarṇayutād bindor bimbaṃ tātkālikaṃ likhet/  
-10.11b: karṇasūtreṇa dikṣiddhiṃ prathamaṃ parikalpayet//
+śuklaṃ karṇena tadbimbayogād antarmukhaṃ nayet/  
+śuklāgrayāmyottarayor madhye matsyau prasādhayet// 10.12 //
 
-10.12a: śuklaṃ karṇena tadbimbayogād antarmukhaṃ nayet/  
-10.12b: śuklāgrayāmyottarayor madhye matsyau prasādhayet//
+tanmadkhyasūtrasaṃyogād bindutrispṛg likhed dhanuH//  
+prāgbimbaṃ yādṛg eva syāt tādṛk tatra dine śaśī// 10.13 //
 
-10.13a: tanmadkhyasūtrasaṃyogād bindutrispṛg likhed dhanuH//
+koṭyā dik sādhanāt tiryakṣūtrānte śṛṅgam unnatam/  
+darśayed unnatāṃ koṭiṃ kṛtvā candrasya sākṛtiH// 10.14 //
 
-10.13b: prāgbimbaṃ yādṛg eva syāt tādṛk tatra dine śaśī//
+kṛṣṇe ṣaḍbhayutaṃ sūryaṃ viśodhyendos tathāsitam/  
+dadyād vāmaṃ bhujaṃ tatra paścimaṃ maṇḍalaṃ vidhoH// 10.15 //
 
-10.14a: koṭyā dik sādhanāt tiryakṣūtrānte śṛṅgam unnatam/  
-10.14b: darśayed unnatāṃ koṭiṃ kṛtvā candrasya sākṛtiH//
+[pāta]  
+ekāyanagatau syātāṃ sūryacandramasau yadā/  
+tadyutau maṇḍale krāntyos tulyatve vaidhṛtābhidhaH// 11.01 //
 
-10.15a: kṛṣṇe ṣaḍbhayutaṃ sūryaṃ viśodhyendos tathāsitam/  
-10.15b: dadyād vāmaṃ bhujaṃ tatra paścimaṃ maṇḍalaṃ vidhoH//
+viparītāyanagatau candrārkau krāntiliptikā/  
+samās tadā vyatīpāto bhagaṇārdhe tayor yutau// 11.02 //
 
-[pāta] 11.01a: ekāyanagatau syātāṃ sūryacandramasau yadā/ 11.01b: tadyutau maṇḍale krāntyos tulyatve vaidhṛtābhidhaH//
+tulyāṃśujālasamparkāt tayos tu pravahāhataH/  
+taddṛkkrodhabhavo vahnir lokābhāvāya jāyate// 11.03 //
 
-11.02a: viparītāyanagatau candrārkau krāntiliptikā/  
-11.02b: samās tadā vyatīpāto bhagaṇārdhe tayor yutau//
+vināśayati pāto +asmin lokānām asakṛd yataH/  
+vyatīpātaH prasiddho +ayaṃ sañjñābhedena vaidhṛtaH// 11.04 //
 
-11.03a: tulyāṃśujālasamparkāt tayos tu pravahāhataH/  
-11.03b: taddṛkkrodhabhavo vahnir lokābhāvāya jāyate//
+sa kṛṣṇo dāruṇavapur lohitākṣo mahodaraH/  
+sarvāniṣṭakaro raudro bhūyo bhūyaH prajāyate// 11.05 //
 
-11.04a: vināśayati pāto +asmin lokānām asakṛd yataH/  
-11.04b: vyatīpātaH prasiddho +ayaṃ sañjñābhedena vaidhṛtaH//
+bhāskarendvor bhacakrāntaś cakrārdhāvadhisaṃsthayoH/  
+dṛktulyasādhitāṃśādiyuktayoH svāv apakramau// 11.06 //
 
-11.05a: sa kṛṣṇo dāruṇavapur lohitākṣo mahodaraH/  
-11.05b: sarvāniṣṭakaro raudro bhūyo bhūyaH prajāyate//
+athaujapadagasyendoH krāntir vikṣepasaṃskṛtā/  
+yadi syād adhikā bhānoH krānteH pāto gatas tadā// 11.07 //
 
-11.06a: bhāskarendvor bhacakrāntaś cakrārdhāvadhisaṃsthayoH/  
-11.06b: dṛktulyasādhitāṃśādiyuktayoH svāv apakramau//
+ūnā cet syāt tadā bhāvī vāmaṃ yugmapadasya ca/  
+padānyatvaṃ vidhoH krāntivikṣepāc ced viśudhyati// 11.08 //
 
-11.07a: athaujapadagasyendoH krāntir vikṣepasaṃskṛtā/  
-11.07b: yadi syād adhikā bhānoH krānteH pāto gatas tadā//
+krāntyor jye trijyayābhyaste parakrāntijyayoddhṛte/  
+taccāpāntaram ardhaṃ vā yojyaṃ bhāvini śītagau// 11.09 //
 
-11.08a: ūnā cet syāt tadā bhāvī vāmaṃ yugmapadasya ca/  
-11.08b: padānyatvaṃ vidhoH krāntivikṣepāc ced viśudhyati//
+śodhyaṃ candrād gate pāte tatsūryagatitāḍitam/  
+candrabhuktyā hṛtaṃ bhānau liptādi śaśivat phalam// 11.10 //
 
-11.09a: krāntyor jye trijyayābhyaste parakrāntijyayoddhṛte/  
-11.09b: taccāpāntaram ardhaṃ vā yojyaṃ bhāvini śītagau//
+tadvacchaśāṅkapātasya phalaṃ deyaṃ viparyayāt/  
+karmaitad asakṛt tāvad yāvad krāntī same tayoH// 11.11 //
 
-11.10a: śodhyaṃ candrād gate pāte tatsūryagatitāḍitam/  
-11.10b: candrabhuktyā hṛtaṃ bhānau liptādi śaśivat phalam//
+krāntyoH samatve pāto +atha prakṣiptāṃśonite vidhau/  
+hīne +ardharātrikād yāto bhāvī tātkālike +adhike// 11.12 //
 
-11.11a: tadvacchaśāṅkapātasya phalaṃ deyaṃ viparyayāt/  
-11.11b: karmaitad asakṛt tāvad yāvad krāntī same tayoH//
+sthirīkṛtārdharātrendvor dvayor vivaraliptikāH/  
+ṣaṣṭighnyaś candrabhuktyāptāH pātakālasya nāḍikāH// 11.13 //
 
-11.12a: krāntyoH samatve pāto +atha prakṣiptāṃśonite vidhau/  
-11.12b: hīne +ardharātrikād yāto bhāvī tātkālike +adhike//
+ravīndumānayogārdhaṃ ṣaṣṭyā saṅguṇya bhājayet/  
+tayor bhuktyantareṇāptaṃ sthityardhaṃ nāḍikādi tat// 11.14 //
 
-11.13a: sthirīkṛtārdharātrendvor dvayor vivaraliptikāH/  
-11.13b: ṣaṣṭighnyaś candrabhuktyāptāH pātakālasya nāḍikāH//
+pātakālaH sphuṭo madhyaH so +api sthityardhavarjitaH/  
+tasya sambhavakālaH syāt tat saṃyukto +antyasāṃjñitaH// 11.15 //
 
-11.14a: ravīndumānayogārdhaṃ ṣaṣṭyā saṅguṇya bhājayet/  
-11.14b: tayor bhuktyantareṇāptaṃ sthityardhaṃ nāḍikādi tat//
+ādyantakālayor madhyaH kālo jñeyo +atidāruṇaH/  
+prajvalaj jvalanākāraH sarvakarmasu garhitaH// 11.16 //
 
-11.15a: pātakālaH sphuṭo madhyaH so +api sthityardhavarjitaH/  
-11.15b: tasya sambhavakālaH syāt tat saṃyukto +antyasāṃjñitaH//
+ekāyanagataṃ yāvad arkendvor maṇḍalāntaram/  
+sambhavas tāvad evāsya sarvakarmavināśakṛt// 11.17 //
 
-11.16a: ādyantakālayor madhyaH kālo jñeyo +atidāruṇaH/  
-11.16b: prajvalaj jvalanākāraH sarvakarmasu garhitaH//
+snānadānajapaśrāddhavratahomādikarmabhiH/  
+prāpyata sumahacchreyas tatkālajñānatas tathā// 11.18 //
 
-11.17a: ekāyanagataṃ yāvad arkendvor maṇḍalāntaram/  
-11.17b: sambhavas tāvad evāsya sarvakarmavināśakṛt//
+ravīndvos tulyatā krāntyor viṣuvatsannidhau yadā/  
+dvir bhaved dhi tadā pātaH syād abhāvo viparyayāt// 11.19 //
 
-11.18a: snānadānajapaśrāddhavratahomādikarmabhiH/  
-11.18b: prāpyata sumahacchreyas tatkālajñānatas tathā//
+śasāṅkārkayuter liptā bhabhogena vibhājitāH/  
+labdhaṃ saptadaśānto +anyo vyatīpātas tṛtīyakaH// 11.20 //
 
-11.19a: ravīndvos tulyatā krāntyor viṣuvatsannidhau yadā/  
-11.19b: dvir bhaved dhi tadā pātaH syād abhāvo viparyayāt//
+sārpendrapauṣṇyadhiṣṇyānām antyāH pādā bhasandhayaH/  
+tadagrabheṣv ādyapādo gaṇḍāntaṃ nāma kīrtyate// 11.21 //
 
-11.20a: śasāṅkārkayuter liptā bhabhogena vibhājitāH/  
-11.20b: labdhaṃ saptadaśānto +anyo vyatīpātas tṛtīyakaH//
+vyatīpātatrayaṃ ghoraṃ gaṇḍāntatritayaṃ tathā/  
+etad bhasandhitritayaṃ sarvakarmasu varjayet// 11.22 //
 
-11.21a: sārpendrapauṣṇyadhiṣṇyānām antyāH pādā bhasandhayaH/  
-11.21b: tadagrabheṣv ādyapādo gaṇḍāntaṃ nāma kīrtyate//
+ity etat paramaṃ puṇyaṃ jyotiṣāṃ caritaṃ hitam/  
+rhasyaṃ mahad ākhyātaṃ kim anyacchrotum icchasi// 11.23 //
 
-11.22a: vyatīpātatrayaṃ ghoraṃ gaṇḍāntatritayaṃ tathā/  
-11.22b: etad bhasandhitritayaṃ sarvakarmasu varjayet//
+[bhūgola]  
+athārkāṃśasamudbhūtaṃ praṇipatya kṛtāñjaliH/  
+bhaktyā paramayābhyarcya papracchedaṃ mayāsuraH// 12.01 //
 
-11.23a: ity etat paramaṃ puṇyaṃ jyotiṣāṃ caritaṃ hitam/  
-11.23b: rhasyaṃ mahad ākhyātaṃ kim anyacchrotum icchasi//
+bhagavan kimpramāṇā bhūH kim ākārā kim āśrayā/  
+kiṃvibhāgā kathaṃ cātra saptapātālabhūmayaH// 12.02 //
 
-[bhūgola] 12.01a: athārkāṃśasamudbhūtaṃ praṇipatya kṛtāñjaliH/ 12.01b: bhaktyā paramayābhyarcya papracchedaṃ mayāsuraH//
+ahorātravyavasthāṃ ca vidadhāti kathaṃ raviH/  
+kathaṃ paryeti vasudhāṃ bhuvanāni vibhāvayan// 12.03 //
 
-12.02a: bhagavan kimpramāṇā bhūH kim ākārā kim āśrayā/  
-12.02b: kiṃvibhāgā kathaṃ cātra saptapātālabhūmayaH//
+devāsurāṇām anyonyam ahorātraṃ viparyayāt/  
+kim atha tat kathaṃ vā syād bhānor bhagaṇapūraṇāt// 12.04 //
 
-12.03a: ahorātravyavasthāṃ ca vidadhāti kathaṃ raviH/  
-12.03b: kathaṃ paryeti vasudhāṃ bhuvanāni vibhāvayan//
+pitryaṃ māsena bhavati nāḍīṣaṣṭyā tu mānuṣam/  
+tad eva kila sarvatra na bhavet kena hetunā// 12.05 //
 
-12.04a: devāsurāṇām anyonyam ahorātraṃ viparyayāt/  
-12.04b: kim atha tat kathaṃ vā syād bhānor bhagaṇapūraṇāt//
+dinābdamāsahorāṇām adhipā na samāH kutaH/  
+kathaṃ paryeti bhagaṇaH sagraho +ayaṃ kim āśrayaH// 12.06 //
 
-12.05a: pitryaṃ māsena bhavati nāḍīṣaṣṭyā tu mānuṣam/  
-12.05b: tad eva kila sarvatra na bhavet kena hetunā//
+bhūmer uparyuparyūrdhvāH kim utsedhāH kim antarāH/  
+graharkṣakakṣāH kiṃmātrāH sthitāH kena krameṇa tāH// 12.07 //
 
-12.06a: dinābdamāsahorāṇām adhipā na samāH kutaH/  
-12.06b: kathaṃ paryeti bhagaṇaH sagraho +ayaṃ kim āśrayaH//
+grīṣme tīvrakaro bhānur na hemante tathāvidhaH/  
+kiyatī tatkaraprāptir mānāni kati kiṃ ca taiH// 12.08 //
 
-12.07a: bhūmer uparyuparyūrdhvāH kim utsedhāH kim antarāH/  
-12.07b: graharkṣakakṣāH kiṃmātrāH sthitāH kena krameṇa tāH//
+evaṃ me saṃśayaṃ chindhi bhagavan bhūtabhāvana/  
+anyo na tvām ṛte chettā vidyate sarvadarśivān// 12.09 //
 
-12.08a: grīṣme tīvrakaro bhānur na hemante tathāvidhaH/  
-12.08b: kiyatī tatkaraprāptir mānāni kati kiṃ ca taiH//
+iti bhaktyoditaṃ śrutvā mayoktaṃ vākyam asya hi/  
+rahasyaṃ param adhyāyaṃ tataH prāha punaH sa tam// 12.10 //
 
-12.09a: evaṃ me saṃśayaṃ chindhi bhagavan bhūtabhāvana/  
-12.09b: anyo na tvām ṛte chettā vidyate sarvadarśivān//
+śṛṇuṣvaikamanā bhūtvā guhyam adhyātma saṃjñitam/  
+pravakṣyāmy atibhaktānāṃ nādeyaṃ vidyate mama// 12.11 //
 
-12.10a: iti bhaktyoditaṃ śrutvā mayoktaṃ vākyam asya hi/  
-12.10b: rahasyaṃ param adhyāyaṃ tataH prāha punaH sa tam//
+vāsudevaH paraṃ brahma tanmūrtiH puruṣaH paraH/  
+avyakto nirguṇaH śāntaH pañcaviṃśāt paro +avyayaH// 12.12 //
 
-12.11a: śṛṇuṣvaikamanā bhūtvā guhyam adhyātma saṃjñitam/  
-12.11b: pravakṣyāmy atibhaktānāṃ nādeyaṃ vidyate mama//
+prakṛtyantargato devo bahir antaś ca sarvagaH/  
+saṅkarṣaṇo +apaH sṛṣṭvādau tāsu vīryam avāsṛjat// 12.13 //
 
-12.12a: vāsudevaH paraṃ brahma tanmūrtiH puruṣaH paraH/  
-12.12b: avyakto nirguṇaH śāntaH pañcaviṃśāt paro +avyayaH//
+tadaṇḍam abhavad dhaimaṃ sarvatra tamasāvṛtam/  
+tatrāniruddhaH prathamaṃ vyaktībhūtaH sanātanaH// 12.14 //
 
-12.13a: prakṛtyantargato devo bahir antaś ca sarvagaH/  
-12.13b: saṅkarṣaṇo +apaH sṛṣṭvādau tāsu vīryam avāsṛjat//
+hiraṇyagarbho bhagavān eṣa chandasi paṭhyate/  
+ādityo hy ādibhūtatvāt prasūtyā sūrya ucyate// 12.15 //
 
-12.14a: tadaṇḍam abhavad dhaimaṃ sarvatra tamasāvṛtam/  
-12.14b: tatrāniruddhaH prathamaṃ vyaktībhūtaH sanātanaH//
+paraṃ jyotis tamaH pāre sūryo +ayaṃ saviteti ca/  
+paryeti bhuvanān eṣa bhāvayan bhūtabhāvanaH// 12.16 //
 
-12.15a: hiraṇyagarbho bhagavān eṣa chandasi paṭhyate/  
-12.15b: ādityo hy ādibhūtatvāt prasūtyā sūrya ucyate//
+prakāśātmā tamohantā mahān ity eṣa viśrutaH/  
+ṛco +asya maṇḍalaṃ sāmānyustrāmūrtir yajūṃṣi ca// 12.17 //
 
-12.16a: paraṃ jyotis tamaH pāre sūryo +ayaṃ saviteti ca/  
-12.16b: paryeti bhuvanān eṣa bhāvayan bhūtabhāvanaH//
+trayīmaho +ayaṃ bhagavāṇ kālātmā kālakṛd vibhuH/  
+sarvātmā sarvagaH sūkṣmaH sarvam asmin pratiṣṭhitam// 12.18 //
 
-12.17a: prakāśātmā tamohantā mahān ity eṣa viśrutaH/  
-12.17b: ṛco +asya maṇḍalaṃ sāmānyustrāmūrtir yajūṃṣi ca//
+rathe viśvamaye cakraṃ kṛtvā saṃvatsarātmakam/  
+chandāṃsy aśvāH sapta yuktāH paryaṭaty eṣa sarvadā// 12.19 //
 
-12.18a: trayīmaho +ayaṃ bhagavāṇ kālātmā kālakṛd vibhuH/  
-12.18b: sarvātmā sarvagaH sūkṣmaH sarvam asmin pratiṣṭhitam//
+tripādam amṛtaṃ guhyaṃ pādo +ayaṃ prakaṭo +abhavat/  
+so +ahaṅkāraṃ jagatsṛṣṭyai brahmāṇam asṛjat prabhuH// 12.20 //
 
-12.19a: rathe viśvamaye cakraṃ kṛtvā saṃvatsarātmakam/  
-12.19b: chandāṃsy aśvāH sapta yuktāH paryaṭaty eṣa sarvadā//
+tasmai vedān varān dattvā sarvalokapitāmaham/  
+pratiṣṭhāpyāṇḍamadhye +atha svayaṃ paryeti bhāvayan// 12.21 //
 
-12.20a: tripādam amṛtaṃ guhyaṃ pādo +ayaṃ prakaṭo +abhavat/  
-12.20b: so +ahaṅkāraṃ jagatsṛṣṭyai brahmāṇam asṛjat prabhuH//
+atha sṛṣṭyāṃ manaś cakre brahmāhaṅkāramūrtibhṛt/  
+manasaś candramā jajñe sūryo +akṣṇos tejasāṃ nidhiH// 12.22 //
 
-12.21a: tasmai vedān varān dattvā sarvalokapitāmaham/  
-12.21b: pratiṣṭhāpyāṇḍamadhye +atha svayaṃ paryeti bhāvayan//
+manasaH khaṃ tato vāyur agnir āpo dharā kramāt/  
+guṇaikavṛddhyā pañcaiva mahābhūtāni jajñire// 12.23 //
 
-12.22a: atha sṛṣṭyāṃ manaś cakre brahmāhaṅkāramūrtibhṛt/  
-12.22b: manasaś candramā jajñe sūryo +akṣṇos tejasāṃ nidhiH//
+agnīṣomau bhānucandrau tatas tv aṅgārakādayaH/  
+tejobhūkhāmbuvātebhyaH kramaśaH pañca jajñire// 12.24 //
 
-12.23a: manasaH khaṃ tato vāyur agnir āpo dharā kramāt/  
-12.23b: guṇaikavṛddhyā pañcaiva mahābhūtāni jajñire//
+punar dvādaśadhātmānaṃ vyabhajad rāśisañjñakam/  
+nakṣatrarūpiṇaṃ bhūyaH saptaviṃśātmakaṃ vaśī// 12.25 //
 
-12.24a: agnīṣomau bhānucandrau tatas tv aṅgārakādayaH/  
-12.24b: tejobhūkhāmbuvātebhyaH kramaśaH pañca jajñire//
+tataś carācaraṃ viśvaṃ nirmame devapūrvakam/  
+ūrdhvamadhyādharebhyo +atha srotobhyaH prakṛtīH sṛjan// 12.26 //
 
-12.25a: punar dvādaśadhātmānaṃ vyabhajad rāśisañjñakam/  
-12.25b: nakṣatrarūpiṇaṃ bhūyaH saptaviṃśātmakaṃ vaśī//
+guṇakarmavibhāgena sṛṣṭvā prāgvad anukramāt/  
+vibhāgaṃ kalpayāmāsa yathāsvaṃ vedadarśanāt// 12.27 //
 
-12.26a: tataś carācaraṃ viśvaṃ nirmame devapūrvakam/  
-12.26b: ūrdhvamadhyādharebhyo +atha srotobhyaH prakṛtīH sṛjan//
+grahanakṣatratārānāṃ bhūmer viśvasya vā vibhuH/  
+devāsuramanuṣyāṇāṃ siddhānāṃ ca yathākramam// 12.28 //
 
-12.27a: guṇakarmavibhāgena sṛṣṭvā prāgvad anukramāt/  
-12.27b: vibhāgaṃ kalpayāmāsa yathāsvaṃ vedadarśanāt//
+brahmāṇḍam etat suṣiraṃ tatredaṃ bhūrbhuvādikam/  
+kaṭāhadvitayasyeva sampuṭaṃ golakākṛti// 12.29 //
 
-12.28a: grahanakṣatratārānāṃ bhūmer viśvasya vā vibhuH/  
-12.28b: devāsuramanuṣyāṇāṃ siddhānāṃ ca yathākramam//
+brahmāṇḍamadhye paridhir vyomakakṣābhidhīyate/  
+tanmadhye bhramaṇaṃ bhānām adho +adhaH kramaśas tathā// 12.30 //
 
-12.29a: brahmāṇḍam etat suṣiraṃ tatredaṃ bhūrbhuvādikam/  
-12.29b: kaṭāhadvitayasyeva sampuṭaṃ golakākṛti//
+mandāmarejyabhūputrasūryaśukrendujendavaH/  
+paribhramanty adho+adhaHsthāH siddhhavidyādharā ghanāH// 12.31 //
 
-12.30a: brahmāṇḍamadhye paridhir vyomakakṣābhidhīyate/  
-12.30b: tanmadhye bhramaṇaṃ bhānām adho +adhaH kramaśas tathā//
+madhye samantād aṇḍasya bhūgolo vyomni tiṣṭhati/  
+bibhrānaH paramāṃ śaktiṃ brahmaṇo dhāraṇātmakām// 12.32 //
 
-12.31a: mandāmarejyabhūputrasūryaśukrendujendavaH/  
-12.31b: paribhramanty adho+adhaHsthāH siddhhavidyādharā ghanāH//
+tadantarapuṭāH sapta nāgāsurasamāśrayāH/  
+divyauṣadhirasopetā ramyāH pātālabhūmayaH// 12.33 //
 
-12.32a: madhye samantād aṇḍasya bhūgolo vyomni tiṣṭhati/  
-12.32b: bibhrānaH paramāṃ śaktiṃ brahmaṇo dhāraṇātmakām//
+anekaratnanicayo jāmbūnadamayo giriH/  
+bhūgolamadhyago merur ubhayatra vinirgataH// 12.34 //
 
-12.33a: tadantarapuṭāH sapta nāgāsurasamāśrayāH/  
-12.33b: divyauṣadhirasopetā ramyāH pātālabhūmayaH//
+upariṣṭāt sthitās tasya sendrā devā maharṣayaH/  
+adhastād asurās tadvad dviṣanto +anyonyam āśritāH// 12.35 //
 
-12.34a: anekaratnanicayo jāmbūnadamayo giriH/  
-12.34b: bhūgolamadhyago merur ubhayatra vinirgataH//
+tataH samantāt paridhiH krameṇāyaṃ mahārṇavaH/  
+mekhaleva sthito dhātryā devāsuravibhāgakṛt// 12.36 //
 
-12.35a: upariṣṭāt sthitās tasya sendrā devā maharṣayaH/  
-12.35b: adhastād asurās tadvad dviṣanto +anyonyam āśritāH//
+samantān merumadhyāt tu tulyabhāgeṣu toyadheH/  
+dvīpiṣu dikṣu pūrvādinagaryo devanirmitāH// 12.37 //
 
-12.36a: tataH samantāt paridhiH krameṇāyaṃ mahārṇavaH/  
-12.36b: mekhaleva sthito dhātryā devāsuravibhāgakṛt//
+bhūvṛttapāde pūrvasyāṃ yamakoṭīti viśrutā/  
+bhadrāśvavarṣe nagarī svarṇaprākāratoraṇā// 12.38 //
 
-12.37a: samantān merumadhyāt tu tulyabhāgeṣu toyadheH/  
-12.37b: dvīpiṣu dikṣu pūrvādinagaryo devanirmitāH//
+yāmyāyāṃ bhārate varṣe laṅkā tadvan mahāpurī/  
+paścime ketumālākhye romakākhyā prakīrtitā// 12.39 //
 
-12.38a: bhūvṛttapāde pūrvasyāṃ yamakoṭīti viśrutā/  
-12.38b: bhadrāśvavarṣe nagarī svarṇaprākāratoraṇā//
+udak siddhapurī nāma kuruvarṣe prakīrtitā/  
+tasyāṃ siddhā mahātmāno nivasanti gatavyathāH// 12.40 //
 
-12.39a: yāmyāyāṃ bhārate varṣe laṅkā tadvan mahāpurī/  
-12.39b: paścime ketumālākhye romakākhyā prakīrtitā//
+bhūvṛttapādavivarās tāś cānyonyaṃ pratiṣṭhitāH/  
+tābhyaś cottarago merus tāvān eva surāśrayaH// 12.41 //
 
-12.40a: udak siddhapurī nāma kuruvarṣe prakīrtitā/  
-12.40b: tasyāṃ siddhā mahātmāno nivasanti gatavyathāH//
+tāsām uparigo yāti viṣuvastho divākaraH/  
+na tāsu viṣuvacchāyā nākṣasyonnatir iṣyate// 12.42 //
 
-12.41a: bhūvṛttapādavivarās tāś cānyonyaṃ pratiṣṭhitāH/  
-12.41b: tābhyaś cottarago merus tāvān eva surāśrayaH//
+meror ubhayato madhye dhruvatāre nabhaH sthite/  
+nirakṣadeśasaṃsthānām ubhaye kṣitijāśraye// 12.43 //
 
-12.42a: tāsām uparigo yāti viṣuvastho divākaraH/  
-12.42b: na tāsu viṣuvacchāyā nākṣasyonnatir iṣyate//
+ato nākṣatrocchrayas tāsu dhruvayoH kṣitijasthayoH/  
+navatir lambakāṃśās tu merāvakṣāṃśakās tathā/ 12.44 //
 
-12.43a: meror ubhayato madhye dhruvatāre nabhaH sthite/  
-12.43b: nirakṣadeśasaṃsthānām ubhaye kṣitijāśraye//
+meṣādau devabhāgasthe devānāṃ yāti darśanam/  
+asurāṇāṃ tulādau tu sūryas tadbhāgasañcaraH// 12.45 //
 
-12.44a: ato nākṣatrocchrayas tāsu dhruvayoH kṣitijasthayoH/ 12.44b: navatir lambakāṃśās tu merāvakṣāṃśakās tathā/
+atyāsannatayā tena grīṣme tīvrakarā raveH/  
+devabhāge surāṇāṃ tu hemante mandatānyathā// 12.46 //
 
-12.45a: meṣādau devabhāgasthe devānāṃ yāti darśanam/  
-12.45b: asurāṇāṃ tulādau tu sūryas tadbhāgasañcaraH//
+devāsurā viṣuvati kṣitijasthaṃ divākaram/  
+paśyanty anyonyam eteṣāṃ vāmasavye dinakṣape// 12.47 //
 
-12.46a: atyāsannatayā tena grīṣme tīvrakarā raveH/  
-12.46b: devabhāge surāṇāṃ tu hemante mandatānyathā//
+meṣādāv uditaH sūryas trīn rāśīn udaguttaram/  
+sañcaran prāgaharmadhyaṃ pūrayen meruvāsinām// 12.48 //
 
-12.47a: devāsurā viṣuvati kṣitijasthaṃ divākaram/  
-12.47b: paśyanty anyonyam eteṣāṃ vāmasavye dinakṣape//
+\*karkyādīn sañcaraṃś tadvad ahnaH paścārdham eva saH/(C karkādīn)  
+tulādīṃs trīn mṛgādīṃś ca tadvad eva suradviṣām// 12.49 //
 
-12.48a: meṣādāv uditaH sūryas trīn rāśīn udaguttaram/  
-12.48b: sañcaran prāgaharmadhyaṃ pūrayen meruvāsinām//
+ato dinakṣape teṣām anyonyaṃ hi viparyayāt/  
+ahorātrapramāṇaṃ ca bhānor bhagaṇapūraṇāt// 12.50 //
 
-12.49a: \*karkyādīn sañcaraṃś tadvad ahnaH paścārdham eva saH/(C karkādīn) 12.49b: tulādīṃs trīn mṛgādīṃś ca tadvad eva suradviṣām//
+dinakṣapārdham eteṣām ayanānte viparyayāt/  
+uparyātmānam anyonyaṃ kalpayanti surāsurāH// 12.51 //
 
-12.50a: ato dinakṣape teṣām anyonyaṃ hi viparyayāt/  
-12.50b: ahorātrapramāṇaṃ ca bhānor bhagaṇapūraṇāt//
+anye +api samasūtrasthā manyante +adhaH parasparam/  
+bhadrāśvaketumālasthā laṅkāsiddhapurāśritāH// 12.52 //
 
-12.51a: dinakṣapārdham eteṣām ayanānte viparyayāt/  
-12.51b: uparyātmānam anyonyaṃ kalpayanti surāsurāH//
+sarvatraiva mahīgole svasthānam upari sthitam/  
+manyante khe yato golas tasya kvordhavaṃ kva vādhaH// 12.53 //
 
-12.52a: anye +api samasūtrasthā manyante +adhaH parasparam/  
-12.52b: bhadrāśvaketumālasthā laṅkāsiddhapurāśritāH//
+alpakāyatayā lokāH svasthānāt sarvato mukham/  
+paśyanti vṛttām apy etāṃ cakrākārāṃ vasundharām// 12.54 //
 
-12.53a: sarvatraiva mahīgole svasthānam upari sthitam/  
-12.53b: manyante khe yato golas tasya kvordhavaṃ kva vādhaH//
+savyaṃ bhramati devānām apasavyaṃ suradviṣām/  
+upariṣṭād bhagolo +ayaṃ vyakṣe paścān mukhaH sadā// 12.55 //
 
-12.54a: alpakāyatayā lokāH svasthānāt sarvato mukham/  
-12.54b: paśyanti vṛttām apy etāṃ cakrākārāṃ vasundharām//
+atas tatra dinaṃ triṃśannāḍikaṃ śarvadī tathā/  
+hānivṛddhī sadā vāmaṃ surāsuravibhāgayoH// 12.56 //
 
-12.55a: savyaṃ bhramati devānām apasavyaṃ suradviṣām/  
-12.55b: upariṣṭād bhagolo +ayaṃ vyakṣe paścān mukhaH sadā//
+meṣādau tu sadā vṛddhir udaguttarato +adhikā/  
+devāṃśe ca kṣapāhānir viparītaṃ tathāsure// 12.57 //
 
-12.56a: atas tatra dinaṃ triṃśannāḍikaṃ śarvadī tathā/  
-12.56b: hānivṛddhī sadā vāmaṃ surāsuravibhāgayoH//
+tulādau dyuniśor vāmaṃ kṣayavṛddhī tayor ubhe/  
+deśakrāntivaśān nityaṃ tadvijñānaṃ puroditam// 12.58 //
 
-12.57a: meṣādau tu sadā vṛddhir udaguttarato +adhikā/  
-12.57b: devāṃśe ca kṣapāhānir viparītaṃ tathāsure//
+bhūvṛttaṃ krāntibhāgaghnaṃ bhagaṇāṃśavibhājitam/  
+avāptayojanair arko vyakṣād yāty uparisthitaH// 12.59 //
 
-12.58a: tulādau dyuniśor vāmaṃ kṣayavṛddhī tayor ubhe/  
-12.58b: deśakrāntivaśān nityaṃ tadvijñānaṃ puroditam//
+paramāpakramād evaṃ yojanāni viśodhayet/  
+bhūvṛttapādāc cheṣāṇi yāni syur yojanāni taiH// 12.60 //
 
-12.59a: bhūvṛttaṃ krāntibhāgaghnaṃ bhagaṇāṃśavibhājitam/  
-12.59b: avāptayojanair arko vyakṣād yāty uparisthitaH//
+ayanānte vilomena devāsuravibhāgayoH/  
+nāḍīṣaṣṭyā sakṛd aharniśāpy asmin sakṛt tathā// 12.61 //
 
-12.60a: paramāpakramād evaṃ yojanāni viśodhayet/  
-12.60b: bhūvṛttapādāc cheṣāṇi yāni syur yojanāni taiH//
+tadantare +api ṣaṣṭyante kṣayavṛddhī aharniśoH/  
+parato viparīto +ayaṃ bhagolaH parivartate// 12.62 //
 
-12.61a: ayanānte vilomena devāsuravibhāgayoH/  
-12.61b: nāḍīṣaṣṭyā sakṛd aharniśāpy asmin sakṛt tathā//
+ūne bhūvṛttapāde tu dvijyāpakramayojanaiH/  
+dhanur mṛgasthaH savitā devabhāge na dṛśyate// 12.63 //
 
-12.62a: tadantare +api ṣaṣṭyante kṣayavṛddhī aharniśoH/  
-12.62b: parato viparīto +ayaṃ bhagolaH parivartate//
+tathā cāsurabhāge tu mithune karkaṭe sthitaH/  
+naṣṭacchāyā mahīvṛttapāde darśanam ādiśet// 12.64 //
 
-12.63a: ūne bhūvṛttapāde tu dvijyāpakramayojanaiH/  
-12.63b: dhanur mṛgasthaH savitā devabhāge na dṛśyate//
+ekajyāpakramānītair yojanaiH parivarjite/  
+bhūmikakṣācaturthāṃśe vyakṣāc cheṣais tu yojanaiH// 12.65 //
 
-12.64a: tathā cāsurabhāge tu mithune karkaṭe sthitaH/  
-12.64b: naṣṭacchāyā mahīvṛttapāde darśanam ādiśet//
+dhanur mṛgālikumbheṣu saṃsthito +arko na dṛśyate/  
+devabhāge +asurāṇāṃ tu vṛṣādye bhacatuṣṭaye// 12.66 //
 
-12.65a: ekajyāpakramānītair yojanaiH parivarjite/  
-12.65b: bhūmikakṣācaturthāṃśe vyakṣāc cheṣais tu yojanaiH//
+merau \*meṣādicakrārdhe devāH paśyanti bhāskaram/(ḍ -cakārdhe)  
+sakṛd evoditaṃ tadvad asurāś ca tulādigam// 12.67 //
 
-12.66a: dhanur mṛgālikumbheṣu saṃsthito +arko na dṛśyate/  
-12.66b: devabhāge +asurāṇāṃ tu vṛṣādye bhacatuṣṭaye//
+bhūmaṇḍalāt pañcadaśe bhāge deve +atha vāsure/  
+upariṣṭād vrajaty arkaH saumyayāmyāyanāntagaH// 12.68 //
 
-12.67a: merau \*meṣādicakrārdhe devāH paśyanti bhāskaram/(ḍ -cakārdhe) 12.67b: sakṛd evoditaṃ tadvad asurāś ca tulādigam//
+tadantarālayoś cchāyā yāmyodak sambhavaty api/  
+meror abhimukhaṃ yāti parataH svavibhāgayoH// 12.69 //
 
-12.68a: bhūmaṇḍalāt pañcadaśe bhāge deve +atha vāsure/  
-12.68b: upariṣṭād vrajaty arkaH saumyayāmyāyanāntagaH//
+bhadrāśvoparigaH kuryād bhārate tūdayaṃ raviH/  
+rātryardhaṃ ketumāle tu kurāv astamayaṃ tadā// 12.70 //
 
-12.69a: tadantarālayoś cchāyā yāmyodak sambhavaty api/  
-12.69b: meror abhimukhaṃ yāti parataH svavibhāgayoH//
+bhāratādiṣu varṣeṣu tadvad eva paribhraman/  
+madhyodayārdharātryastakālān kuryāt pradakṣiṇam// 12.71 //
 
-12.70a: bhadrāśvoparigaH kuryād bhārate tūdayaṃ raviH/  
-12.70b: rātryardhaṃ ketumāle tu kurāv astamayaṃ tadā//
+dhruvonnatir bhacakrasya natir meruṃ prayāsyataH/  
+nirakṣābhimukhaṃ yātur viparīte natonnate// 12.72 //
 
-12.71a: bhāratādiṣu varṣeṣu tadvad eva paribhraman/  
-12.71b: madhyodayārdharātryastakālān kuryāt pradakṣiṇam//
+bhacakraṃ dhruvayor baddham ākṣiptaṃ pravahānilaiH/  
+paryety ajasraṃ tannaddhā grahakakṣā yathākramam// 12.73 //
 
-12.72a: dhruvonnatir bhacakrasya natir meruṃ prayāsyataH/  
-12.72b: nirakṣābhimukhaṃ yātur viparīte natonnate//
+sakṛd udgatam abdārdhaṃ paśyanty arkaṃ surāsurāH/  
+pitaraH śaśigāH pakṣaṃ svadinaṃ ca narā bhuvi// 12.74 //
 
-12.73a: bhacakraṃ dhruvayor baddham ākṣiptaṃ pravahānilaiH/  
-12.73b: paryety ajasraṃ tannaddhā grahakakṣā yathākramam//
+\*upariṣṭasya mahatī kakṣālpādhaHsthitasya ca/(C upariṣṭhasya)  
+mahatyā kakṣayā bhāgā mahānto +alpās tathālpayā// 12.75 //
 
-12.74a: sakṛd udgatam abdārdhaṃ paśyanty arkaṃ surāsurāH/  
-12.74b: pitaraH śaśigāH pakṣaṃ svadinaṃ ca narā bhuvi//
+kālenālpena bhagaṇaṃ bhuṅkte +alpabhramaṇāśritaH/  
+grahaH kālena mahatā maṇḍale mahati bhraman// 12.76 //
 
-12.75a: \*upariṣṭasya mahatī kakṣālpādhaHsthitasya ca/(C upariṣṭhasya) 12.75b: mahatyā kakṣayā bhāgā mahānto +alpās tathālpayā//
+svalpayāto bahūn bhuṅkte bhagaṇān śītadīdhitiH/  
+mahatyā kakṣayā gacchan tataH svalpaṃ śanaiścaraH// 12.77 //
 
-12.76a: kālenālpena bhagaṇaṃ bhuṅkte +alpabhramaṇāśritaH/  
-12.76b: grahaH kālena mahatā maṇḍale mahati bhraman//
+mandād adhaH krameṇa syuś caturthā divasādhipāH/  
+varṣādhipatayas tadvat tṛtīyāś ca prakīrtitāH// 12.78 //
 
-12.77a: svalpayāto bahūn bhuṅkte bhagaṇān śītadīdhitiH/  
-12.77b: mahatyā kakṣayā gacchan tataH svalpaṃ śanaiścaraH//
+ūrdhvakrameṇa śaśino \*māsānām adhipāH smṛtāH/(ḍ masānām)  
+horeśāH sūryatanayād adho+adhaH kramaśas tathā// 12.79 //
 
-12.78a: mandād adhaH krameṇa syuś caturthā divasādhipāH/  
-12.78b: varṣādhipatayas tadvat tṛtīyāś ca prakīrtitāH//
+bhaved bhakakṣā tīkṣṇāṃśor bhramaṇaṃ ṣaṣṭitāḍitam/  
+sarvopariṣṭād bhramati yojanais tair bhamaṇḍalam// 12.80 //
 
-12.79a: ūrdhvakrameṇa śaśino \*māsānām adhipāH smṛtāH/(ḍ masānām) 12.79b: horeśāH sūryatanayād adho+adhaH kramaśas tathā//
+kalpoktacandrabhagaṇā guṇitāH śaśikakṣayā/  
+ākāśakakṣā sā jñeyā karavyāptis tathā raveH// 12.81 //
 
-12.80a: bhaved bhakakṣā tīkṣṇāṃśor bhramaṇaṃ ṣaṣṭitāḍitam/  
-12.80b: sarvopariṣṭād bhramati yojanais tair bhamaṇḍalam//
+saiva yatkalpabhagaṇair bhaktā tadbhramaṇaṃ bhavet/  
+kuvāsarair vibhajyāhnaH sarveṣāṃ prāggatiH smṛtā// 12.82 //
 
-12.81a: kalpoktacandrabhagaṇā guṇitāH śaśikakṣayā/  
-12.81b: ākāśakakṣā sā jñeyā karavyāptis tathā raveH//
+bhuktiyojanajā saṅkhyā sendor bhramaṇasaṅguṇā/  
+svakakṣāptā tu sā tasya tithyāptā gatiliptikā// 12.83 //
 
-12.82a: saiva yatkalpabhagaṇair bhaktā tadbhramaṇaṃ bhavet/  
-12.82b: kuvāsarair vibhajyāhnaH sarveṣāṃ prāggatiH smṛtā//
+kakṣā bhūkarṇaguṇitā mahīmaṇḍalabhājitā/  
+tatkarṇā bhūmikarṇonā grahoccyaṃ svaṃ dalīkṛtāH// 12.84 //
 
-12.83a: bhuktiyojanajā saṅkhyā sendor bhramaṇasaṅguṇā/  
-12.83b: svakakṣāptā tu sā tasya tithyāptā gatiliptikā//
+khatrayābdhidvidahanāH kakṣā tu himadīdhiteH/(32430  
+jñaśīghrasyāṅkakhadvitritkṛtaśūnyendavas tathā//(1043209) // 12.85 //
 
-12.84a: kakṣā bhūkarṇaguṇitā mahīmaṇḍalabhājitā/  
-12.84b: tatkarṇā bhūmikarṇonā grahoccyaṃ svaṃ dalīkṛtāH//
+śukraśīghrasya saptāgnirasābdhirasaṣaḍyamāH/(2664637)  
+tato +arkabudhaśukrāṇāṃ khakhārthaikasurārṇavāH//(4331500) // 12.86 //
 
-12.85a: khatrayābdhidvidahanāH kakṣā tu himadīdhiteH/(32430 12.85b: jñaśīghrasyāṅkakhadvitritkṛtaśūnyendavas tathā//(1043209)
+kujasyāpy aṅkaśūnyāṅkaṣaḍvedaikabhujaṅgamāH/(8146909)  
+candroccasya kṛtāṣṭābdhivasudvitryaṣṭavahnayaH//(38328484) // 12.87 //
 
-12.86a: śukraśīghrasya saptāgnirasābdhirasaṣaḍyamāH/(2664637) 12.86b: tato +arkabudhaśukrāṇāṃ khakhārthaikasurārṇavāH//(4331500)
+kṛtartumunipañcādriguṇenduviṣayā guroH/(51375764)  
+svarbhānor vedatarkāṣṭadviśailārthakhakuñjarāH//(80572864) // 12.88 //
 
-12.87a: kujasyāpy aṅkaśūnyāṅkaṣaḍvedaikabhujaṅgamāH/(8146909) 12.87b: candroccasya kṛtāṣṭābdhivasudvitryaṣṭavahnayaH//(38328484)
+pañcavāṇākṣināgarturasādryarkāH śanes tataH/(127668255)  
+bhānāṃ ravikhaśūnyāṅkavasurandhraśarāśvinaH//(25980012) // 12.89 //
 
-12.88a: kṛtartumunipañcādriguṇenduviṣayā guroH/(51375764) 12.88b: svarbhānor vedatarkāṣṭadviśailārthakhakuñjarāH//(80572864)
+khavyomakhatrayakhasāgraṣaṭkanāgavyomāṣṭaśūnyayamarūpanagāṣṭacandrāH/(18712080864000000)  
+brahmāṇḍasampuṭaparibhramaṇaṃ samantād abhyantare dinakarasya karaprasāraH// 12.90 //
 
-12.89a: pañcavāṇākṣināgarturasādryarkāH śanes tataH/(127668255) 12.89b: bhānāṃ ravikhaśūnyāṅkavasurandhraśarāśvinaH//(25980012)
+[jyotiṣopaniṣad]  
+atha gupte śucau deśe snātaH śucir alaṅkṛtaH/  
+sampūjya bhāskaraṃ bhaktyā grahān bhāny atha guhyakān// 13.01 //
 
-12.90a: khavyomakhatrayakhasāgraṣaṭkanāgavyomāṣṭaśūnyayamarūpanagāṣṭacandrāH/(18712080864000000) 12.90b: brahmāṇḍasampuṭaparibhramaṇaṃ samantād abhyantare dinakarasya karaprasāraH//
+pāramparyopadeśena yathājñānaṃ guror mukhāt/  
+ācāryaH śiṣyabodhārthaṃ sarvaṃ pratyakṣadarśivān// 13.02 //
 
-[jyotiṣopaniṣad] 13.01a: atha gupte śucau deśe snātaH śucir alaṅkṛtaH/ 13.01b: sampūjya bhāskaraṃ bhaktyā grahān bhāny atha guhyakān//
+bhūbhagolasya racanāṃ kuryād āścaryakāriṇīm/  
+abhīṣṭaṃ pṛthivīgolaṃ kārayitvā tu dāravam// 13.03 //
 
-13.02a: pāramparyopadeśena yathājñānaṃ guror mukhāt/  
-13.02b: ācāryaH śiṣyabodhārthaṃ sarvaṃ pratyakṣadarśivān//
+daṇḍaṃ tanmadhyagaṃ meror ubhayatra vinirgatam/  
+ādhārakakṣādvitayaṃ kakṣā vaiṣuvatī tathā// 13.04 //
 
-13.03a: bhūbhagolasya racanāṃ kuryād āścaryakāriṇīm/  
-13.03b: abhīṣṭaṃ pṛthivīgolaṃ kārayitvā tu dāravam//
+bhagaṇāṃśāṅgulaiH kāryā dalitais tisra eva tāH/  
+svāhorātrārdhakarṇaiś ca tatpramāṇānumānataH// 13.05 //
 
-13.04a: daṇḍaṃ tanmadhyagaṃ meror ubhayatra vinirgatam/  
-13.04b: ādhārakakṣādvitayaṃ kakṣā vaiṣuvatī tathā//
+krāntivikṣepabhāgaiś ca dalitair dakṣiṇottaraiH/  
+svaiH svair apakramais tisro meṣādīnām apakramāt// 13.06 //
 
-13.05a: bhagaṇāṃśāṅgulaiH kāryā dalitais tisra eva tāH/  
-13.05b: svāhorātrārdhakarṇaiś ca tatpramāṇānumānataH//
+kakṣāH prakalpayet tāś ca karkyādīnāṃ viparyayāt/  
+tadvat tisras tulādīnāṃ mṛgādīnāṃ vilomataH// 13.07 //
 
-13.06a: krāntivikṣepabhāgaiś ca dalitair dakṣiṇottaraiH/  
-13.06b: svaiH svair apakramais tisro meṣādīnām apakramāt//
+yāmyagolāśritāH kāryāH kakṣādhārād dvayor api/  
+yāmyodaggolasaṃsthānāṃ bhānām abhijitas tathā// 13.08 //
 
-13.07a: kakṣāH prakalpayet tāś ca karkyādīnāṃ viparyayāt/  
-13.07b: tadvat tisras tulādīnāṃ mṛgādīnāṃ vilomataH//
+saptarṣīṇām agastyasya brahmādīnāṃ ca kalpayet/  
+madhye vaiṣuvatī kakṣā sarveṣām eva saṃsthitā// 13.09 //
 
-13.08a: yāmyagolāśritāH kāryāH kakṣādhārād dvayor api/  
-13.08b: yāmyodaggolasaṃsthānāṃ bhānām abhijitas tathā//
+tadādhārayuter ūrdhvam ayane viṣuvadvayam/  
+viṣuvatsthānato bhāgaiH sphuṭair bhagaṇasañcarāt// 13.10 //
 
-13.09a: saptarṣīṇām agastyasya brahmādīnāṃ ca kalpayet/  
-13.09b: madhye vaiṣuvatī kakṣā sarveṣām eva saṃsthitā//
+kṣetrāṇy evam ajādīnāṃ tiryagjyābhiH prakalpayet/  
+ayanād ayanaṃ caiva kakṣā tiryak tathāparā// 13.11 //
 
-13.10a: tadādhārayuter ūrdhvam ayane viṣuvadvayam/  
-13.10b: viṣuvatsthānato bhāgaiH sphuṭair bhagaṇasañcarāt//
+krāntisañjñā tayā sūryaH sadā paryeti bhāsayan/  
+candrādyāś ca svakaiH pātair apamaṇḍalam āśritaiH// 13.12 //
 
-13.11a: kṣetrāṇy evam ajādīnāṃ tiryagjyābhiH prakalpayet/  
-13.11b: ayanād ayanaṃ caiva kakṣā tiryak tathāparā//
+tato +apakṛṣṭā dṛśyante vikṣepānteṣv apakramāt/  
+udayakṣitije lagnam astaṃ gacchac ca tadvaśāt// 13.13 //
 
-13.12a: krāntisañjñā tayā sūryaH sadā paryeti bhāsayan/  
-13.12b: candrādyāś ca svakaiH pātair apamaṇḍalam āśritaiH//
+laṅkodayair yathāsiddhaṃ khamadhyopari madhyamam/  
+madhyakṣitijayor madhye yā jyā sāntyābhidhīyate// 13.14 //
 
-13.13a: tato +apakṛṣṭā dṛśyante vikṣepānteṣv apakramāt/  
-13.13b: udayakṣitije lagnam astaṃ gacchac ca tadvaśāt//
+jñeyā caradalajyā ca viṣuvat kṣitijāntaram/  
+kṛtvopari svakaṃ sthānaṃ madhye kṣitijamaṇḍalam// 13.15 //
 
-13.14a: laṅkodayair yathāsiddhaṃ khamadhyopari madhyamam/  
-13.14b: madhyakṣitijayor madhye yā jyā sāntyābhidhīyate//
+vastracchannaṃ bahis cāpi lokālokena veṣṭitam/  
+amṛtasrāvayogena kālabhramaṇasādhanam// 13.16 //
 
-13.15a: jñeyā caradalajyā ca viṣuvat kṣitijāntaram/  
-13.15b: kṛtvopari svakaṃ sthānaṃ madhye kṣitijamaṇḍalam//
+tuṅgabījasamāyuktaṃ golayantraṃ prasādhayet/  
+gopyam etat prakāśoktaṃ sarvagamyaṃ bhaved iha// 13.17 //
 
-13.16a: vastracchannaṃ bahis cāpi lokālokena veṣṭitam/  
-13.16b: amṛtasrāvayogena kālabhramaṇasādhanam//
+tasmād gurūpadeśena racayed golam uttamam/  
+yuge yuge samucchinnā racaneyaṃ vivasvataH// 13.18 //
 
-13.17a: tuṅgabījasamāyuktaṃ golayantraṃ prasādhayet/  
-13.17b: gopyam etat prakāśoktaṃ sarvagamyaṃ bhaved iha//
+prasādāt kasyacid bhūyaH prādur bhavati kāmataH/  
+kālasaṃsādhanārthāya tathā yantrāṇi sādhayet// 13.19 //
 
-13.18a: tasmād gurūpadeśena racayed golam uttamam/  
-13.18b: yuge yuge samucchinnā racaneyaṃ vivasvataH//
+ekākī yojayed bījaṃ yantre vismayakāriṇi/  
+śaṅkuyaṣṭidhanuścakraiś chāyāyantrair anekadhā// 13.20 //
 
-13.19a: prasādāt kasyacid bhūyaH prādur bhavati kāmataH/  
-13.19b: kālasaṃsādhanārthāya tathā yantrāṇi sādhayet//
+gurūpadeśād vijñeyaṃ kālajñānam atandritaiH/  
+toyayantrakapālādyair mayūranaravānaraiH//  
+sasūtrareṇugarbhaiś ca samyak kālaṃ prasādhayet// 13.21 //
 
-13.20a: ekākī yojayed bījaṃ yantre vismayakāriṇi/  
-13.20b: śaṅkuyaṣṭidhanuścakraiś chāyāyantrair anekadhā//
+pāradārāmbusūtrāṇi śulvatailajalāni ca/  
+bījāni pāṃsavas teṣu prayogās te +api durlabhāH// 13.22 //
 
-13.21a: gurūpadeśād vijñeyaṃ kālajñānam atandritaiH/  
-13.21b: toyayantrakapālādyair mayūranaravānaraiH//
+tāṃrapātram adhaśchidraṃ nyastaṃ kuṇḍe +amalāmbhasi/  
+ṣaṣṭir majjaty ahorātre sphuṭaṃ yantraṃ kapālakam// 13.23 //
 
-13.21c: sasūtrareṇugarbhaiś ca samyak kālaṃ prasādhayet//
+narayantraṃ tathā sādhu divā ca vimale ravau/  
+chāyāsaṃsādhanaiH proktaṃ kālasādhanam uttamam// 13.24 //
 
-13.22a: pāradārāmbusūtrāṇi śulvatailajalāni ca/  
-13.22b: bījāni pāṃsavas teṣu prayogās te +api durlabhāH//
+grahanakṣatracaritaṃ jñātvā golaṃ ca tattvataH/  
+grahalokam avāpnoti paryāyeṇātmavān naraH// 13.25 //
 
-13.23a: tāṃrapātram adhaśchidraṃ nyastaṃ kuṇḍe +amalāmbhasi/  
-13.23b: ṣaṣṭir majjaty ahorātre sphuṭaṃ yantraṃ kapālakam//
+[māna]  
+brāhmaṃ divyaṃ tathā pitryaṃ prājāpatyaṃ guros tathā/  
+sauraṃ ca sāvanaṃ cāndram ārkṣaṃ mānāni vai nava// 14.01 //
 
-13.24a: narayantraṃ tathā sādhu divā ca vimale ravau/  
-13.24b: chāyāsaṃsādhanaiH proktaṃ kālasādhanam uttamam//
+caturbhir vyavahāro +atra sauracāndrārkṣasāvanaiH/  
+bārhaspatyena ṣaṣṭyabdaṃ jñeyaṃ nānyais tu nityaśaH// 14.02 //
 
-13.25a: grahanakṣatracaritaṃ jñātvā golaṃ ca tattvataH/  
-13.25b: grahalokam avāpnoti paryāyeṇātmavān naraH//
+saureṇa dyuniśor mānaṃ ṣaḍaśītimukhāni ca/  
+ayanaṃ viṣuvaccaiva saṃkrānteH puṇyakālatā// 14.03 //
 
-[māna] 14.01a: brāhmaṃ divyaṃ tathā pitryaṃ prājāpatyaṃ guros tathā/ 14.01b: sauraṃ ca sāvanaṃ cāndram ārkṣaṃ mānāni vai nava//
+tulādi ṣaḍaśītyahnāṃ ṣaḍaśītimukhaṃ kramāt/  
+taccatuṣṭayam eva syād dvisvabhāveṣu rāśiṣu// 14.04 //
 
-14.02a: caturbhir vyavahāro +atra sauracāndrārkṣasāvanaiH/  
-14.02b: bārhaspatyena ṣaṣṭyabdaṃ jñeyaṃ nānyais tu nityaśaH//
+ṣaḍviṃśe dhanuṣo bhāge dvāviṃśe nimiṣasya ca/  
+mithunāṣṭādaśe bhāge kanyāyās tu caturdaśa// 14.05 //
 
-14.03a: saureṇa dyuniśor mānaṃ ṣaḍaśītimukhāni ca/  
-14.03b: ayanaṃ viṣuvaccaiva saṃkrānteH puṇyakālatā//
+tataH śeṣāṇi kanyāyā yāny ahāni tu ṣoḍaśa/  
+kratubhis tāni tulyāni pitṝṇāṃ dattam akṣayam// 14.06 //
 
-14.04a: tulādi ṣaḍaśītyahnāṃ ṣaḍaśītimukhaṃ kramāt/  
-14.04b: taccatuṣṭayam eva syād dvisvabhāveṣu rāśiṣu//
+bhacakranābhau viṣuvaddvitayaṃ samasūtragam/  
+ayanadvitayaṃ caiva catasraH prathitās tu tāH// 14.07 //
 
-14.05a: ṣaḍviṃśe dhanuṣo bhāge dvāviṃśe nimiṣasya ca/  
-14.05b: mithunāṣṭādaśe bhāge kanyāyās tu caturdaśa//
+tadantareṣu saṃkrāntidvitayaṃ dvitayaṃ punaH/  
+nairantaryāt tu saṃkrānter jñeyaṃ viṣṇupadīdvayam// 14.08 //
 
-14.06a: tataH śeṣāṇi kanyāyā yāny ahāni tu ṣoḍaśa/  
-14.06b: kratubhis tāni tulyāni pitṝṇāṃ dattam akṣayam//
+bhānor makarasaṅkrānteH ṣaṇmāsā uttarāyaṇam/  
+karkyādes tu tathaiva syāt ṣaṇmāsā dakṣiṇāyanam// 14.09 //
 
-14.07a: bhacakranābhau viṣuvaddvitayaṃ samasūtragam/  
-14.07b: ayanadvitayaṃ caiva catasraH prathitās tu tāH//
+dvirāśinātha ṛtavas tato +api śiśirādayaH/  
+meṣādayo dvādaśaite māsās tair eva vatsaraH// 14.10 //
 
-14.08a: tadantareṣu saṃkrāntidvitayaṃ dvitayaṃ punaH/  
-14.08b: nairantaryāt tu saṃkrānter jñeyaṃ viṣṇupadīdvayam//
+arkamānakalāH ṣaṣṭyā guṇitā bhuktibhājitāH/  
+tadardhanāḍyaH saṅkrānter arvāk puṇyaṃ tathā pare// 14.11 //
 
-14.09a: bhānor makarasaṅkrānteH ṣaṇmāsā uttarāyaṇam/  
-14.09b: karkyādes tu tathaiva syāt ṣaṇmāsā dakṣiṇāyanam//
+arkād viniHsṛtaH prācīṃ yad yāty aharahaH śaśī/  
+tac cāndramānam aṃśais tu jñeyā dvādaśabhis tithiH// 14.12 //
 
-14.10a: dvirāśinātha ṛtavas tato +api śiśirādayaH/  
-14.10b: meṣādayo dvādaśaite māsās tair eva vatsaraH//
+tithiH karaṇam udvāhaH kṣauraṃ sarvakriyās tathā/  
+vratopavāsayātrāṇāṃ kriyā cāndreṇa gṛhyate// 14.13 //
 
-14.11a: arkamānakalāH ṣaṣṭyā guṇitā bhuktibhājitāH/  
-14.11b: tadardhanāḍyaH saṅkrānter arvāk puṇyaṃ tathā pare//
+triṃśatā tithibhir māsaś cāndraH pitryam ahaH smṛtam/  
+niśā ca māsapakṣāntau tayor madhye vibhāgataH// 14.14 //
 
-14.12a: arkād viniHsṛtaH prācīṃ yad yāty aharahaH śaśī/  
-14.12b: tac cāndramānam aṃśais tu jñeyā dvādaśabhis tithiH//
+bhacakrabhramaṇaṃ nityaṃ nākṣatraṃ dinam ucyate/  
+nakṣatranāmnā māsās tu jñeyāH parvāntayogataH// 14.15 //
 
-14.13a: tithiH karaṇam udvāhaH kṣauraṃ sarvakriyās tathā/  
-14.13b: vratopavāsayātrāṇāṃ kriyā cāndreṇa gṛhyate//
+kārtikyādiṣu saṃyoge kṛttikādi dvayaṃ dvayam/  
+antyopāntyau pañcamaś ca tridhā māsatrayaṃ smṛtam// 14.16 //
 
-14.14a: triṃśatā tithibhir māsaś cāndraH pitryam ahaH smṛtam/  
-14.14b: niśā ca māsapakṣāntau tayor madhye vibhāgataH//
+vaiśākhādiṣu kṛṣṇe ca yogaH pañcadaśe tithau/  
+kārttikādīni varṣāṇi guror astodayāt tathā// 14.17 //
 
-14.15a: bhacakrabhramaṇaṃ nityaṃ nākṣatraṃ dinam ucyate/  
-14.15b: nakṣatranāmnā māsās tu jñeyāH parvāntayogataH//
+udayād udayaṃ bhānoH sāvanaṃ tat prakīrtitam/  
+sāvanāni syur \*etena yajñakālavidhis tu taiH//(ḍ etana) // 14.18 //
 
-14.16a: kārtikyādiṣu saṃyoge kṛttikādi dvayaṃ dvayam/  
-14.16b: antyopāntyau pañcamaś ca tridhā māsatrayaṃ smṛtam//
+sūtakādiparicchedo dinamāsābdapās tathā/  
+madhyamā grahabhuktis tu sāvanenaiva gṛhyate// 14.19 //
 
-14.17a: vaiśākhādiṣu kṛṣṇe ca yogaH pañcadaśe tithau/  
-14.17b: kārttikādīni varṣāṇi guror astodayāt tathā//
+surāsurāṇām anyonyam ahorātraṃ viparyayāt/  
+yatproktaṃ tad bhaved divyaṃ bhānor bhagaṇapūraṇāt// 14.20 //
 
-14.18a: udayād udayaṃ bhānoH sāvanaṃ tat prakīrtitam/ 14.18b: sāvanāni syur \*etena yajñakālavidhis tu taiH//(ḍ etana)
+manvantaravyavasthā ca prājāpatyam udāhṛtam/  
+na tatra dyuniśor bhedo brāhmaṃ kalpaH prakīrtitam// 14.21 //
 
-14.19a: sūtakādiparicchedo dinamāsābdapās tathā/  
-14.19b: madhyamā grahabhuktis tu sāvanenaiva gṛhyate//
+etat te paramākhyātaṃ rahasyaṃ paramādbhutam/  
+brahmaitat paramaṃ puṇyaṃ sarvapāpapraṇāśanam// 14.22 //
 
-14.20a: surāsurāṇām anyonyam ahorātraṃ viparyayāt/  
-14.20b: yatproktaṃ tad bhaved divyaṃ bhānor bhagaṇapūraṇāt//
+divyaṃ cārkṣaṃ grahāṇāṃ ca darśitaṃ jñānam uttamam/  
+vijñāyārkādilokeṣu sthānaṃ prāpnoti śāsvatam// 14.23 //
 
-14.21a: manvantaravyavasthā ca prājāpatyam udāhṛtam/  
-14.21b: na tatra dyuniśor bhedo brāhmaṃ kalpaH prakīrtitam//
+ity uktvā mayam āmantrya samyak tenābhipūjitaH/  
+divam ācakrame +arkāṃśaH praviveśa svamaṇḍalam// 14.24 //
 
-14.22a: etat te paramākhyātaṃ rahasyaṃ paramādbhutam/  
-14.22b: brahmaitat paramaṃ puṇyaṃ sarvapāpapraṇāśanam//
+mayo +atha divyaṃ tajñānaṃ jñātvā sākṣād vivasvataH/  
+kṛtakṛtyam ivātmānaṃ mene nirdhūtakalmaṣam// 14.25 //
 
-14.23a: divyaṃ cārkṣaṃ grahāṇāṃ ca darśitaṃ jñānam uttamam/  
-14.23b: vijñāyārkādilokeṣu sthānaṃ prāpnoti śāsvatam//
+jñātvā tam ṛṣayaś cātha sūryalabdhavaraṃ mayam/  
+paribabrur upetyātho jñānaṃ papracchur ādarāt// 14.26 //
 
-14.24a: ity uktvā mayam āmantrya samyak tenābhipūjitaH/  
-14.24b: divam ācakrame +arkāṃśaH praviveśa svamaṇḍalam//
-
-14.25a: mayo +atha divyaṃ tajñānaṃ jñātvā sākṣād vivasvataH/  
-14.25b: kṛtakṛtyam ivātmānaṃ mene nirdhūtakalmaṣam//
-
-14.26a: jñātvā tam ṛṣayaś cātha sūryalabdhavaraṃ mayam/  
-14.26b: paribabrur upetyātho jñānaṃ papracchur ādarāt//
-
-14.27a: sa tebhyaH pradadau prīto grahāṇāṃ caritaṃ mahat/  
-14.27b: atyadbhutatamaṃ loke rahasyaṃ brahmasammitam//
+sa tebhyaH pradadau prīto grahāṇāṃ caritaṃ mahat/  
+atyadbhutatamaṃ loke rahasyaṃ brahmasammitam// 14.27 //

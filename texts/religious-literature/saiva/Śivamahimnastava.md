@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_zivamahimnastava
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zivamahimnastava.xml
-source_edition: ': The Mahimnastava or Praise of Shiva''s Greatness. Edited, translated, and presented in illustrations by W.\ Norman Brown. Poona: American Institute of Indian Studies 1965.'
+source_edition: 'The Mahimnastava or Praise of Shiva''s Greatness. Edited, translated, and presented in illustrations by W.\ Norman Brown. Poona: American Institute of Indian Studies 1965.'
 contributors:
 - 'data entry: Harunaga Isaacson'
 - 'contribution to GRETIL: Harunaga Isaacson'

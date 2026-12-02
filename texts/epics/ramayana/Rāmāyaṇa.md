@@ -8,11 +8,12 @@ language: sa
 gretil_id: sa_rAmAyaNa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml
 author: Vālmīki
+source_edition: 'John Smith''s Rāmāyaṇa-Page (last comparison: 2020-04-16)'
 contributors:
 - 'data entry: Muneo Tokunaga'
 - 'first revision: John Smith'
 - 'contribution to GRETIL: John Smith'
-- 'proof-reading: Robert Chen'
+- 'proof-reading: Robert Chen, Yves Codet, James L. Fitzgerald, Giulio Geymonat, Arlo Griffiths, Krešimir Krnic, Kirti Kulkarni, Christopher Minkowski, Sven Sellmer, Michael Slouber'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

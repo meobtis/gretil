@@ -1251,15 +1251,20 @@ kṣīrodamanthodbhavakālakūṭaṃ kaṇṭhe vṛtaṃ kena haraṃ vihāya 
 ekena dagdhaṃ tripuraṃ śareṇa kāmo lalāṭākṣinirīkṣaṇena /  
 bhinno 'ndhakaḥ śūlavareṇa yena kas tena sārddhaṃ kurute virodham // 6.29 //
 
-jalaughakallolataraṅgabhaṅgā gaṅgā dhṛtā yena jaṭāgrabhāge pādāmbujāṅguṣṭhanipīḍanena papāta laṅkādhipatir visaṃjñaḥ // 6.30 //
+jalaughakallolataraṅgabhaṅgā gaṅgā dhṛtā yena jaṭāgrabhāge  
+pādāmbujāṅguṣṭhanipīḍanena papāta laṅkādhipatir visaṃjñaḥ // 6.30 //
 
-surāsurāṇāmiha yat samakṣaṃ vidhvaṃsito dakṣamakhaḥ kṣaṇena praṇamya dakṣaḥ kṣayakārakasya lebhe varaṃ tārakamārakasya // 6.31 //
+surāsurāṇāmiha yat samakṣaṃ vidhvaṃsito dakṣamakhaḥ kṣaṇena  
+praṇamya dakṣaḥ kṣayakārakasya lebhe varaṃ tārakamārakasya // 6.31 //
 
-sarvasya pūjyaṃ hi varottamāṅgaṃ sampūjyate liṅgavaraṃ harasya anena paryāptam atīva mūḍhaḥ prāptuṃ padaṃ yacchati yat karoti // 6.32 //
+sarvasya pūjyaṃ hi varottamāṅgaṃ sampūjyate liṅgavaraṃ harasya  
+anena paryāptam atīva mūḍhaḥ prāptuṃ padaṃ yacchati yat karoti // 6.32 //
 
-brahmātra vṛddho harir atra liṅgaṃ surā 'surāś caiva samarcayanti tathāpi nūnaṃ suvicārayānti ko vā 'dhiko vā 'sti samo hareṇa // 6.33 //
+brahmātra vṛddho harir atra liṅgaṃ surā 'surāś caiva samarcayanti  
+tathāpi nūnaṃ suvicārayānti ko vā 'dhiko vā 'sti samo hareṇa // 6.33 //
 
-tenaiva cakrāṅkasaroruhāṅkau liṅgāṅkitaṃ yasya jagad bhagāṅkam haste prabaddhe navakaṅkaṇe vai paśyanti mūḍhāḥ khalu darpaṇena // 6.34 //
+tenaiva cakrāṅkasaroruhāṅkau liṅgāṅkitaṃ yasya jagad bhagāṅkam  
+haste prabaddhe navakaṅkaṇe vai paśyanti mūḍhāḥ khalu darpaṇena // 6.34 //
 
 puṇyaṃ pavitraṃ stavanaṃ vyāsenoktaṃ mahātmanā /  
 kṛtaṃ devādhināthasya sarvakalmaṣanāśanam // 6.35 //
@@ -3604,7 +3609,9 @@ rudraḥ kālāgnirūpeṇa haratyante sa eva hi // 19.41 //
 tanmayā kathitaṃ sarvaṃ kim anyat paripṛcchasi /  
 iḍā nāma kalā hyeṣā śambhor vai saptakalpagā // 19.42 //
 
-akṣayā tena loke /# aṣṭau yugasahasrāṇi ahorātraṃ prajāpateḥ // 19.43 //
+akṣayā tena loke /#
+
+aṣṭau yugasahasrāṇi ahorātraṃ prajāpateḥ // 19.43 //
 
 anenaiva tu mānena śataṃ brahmā sa jīvati /  
 pitāmahaśatenaiva viṣṇor mānaṃ vidhīyate // 19.44 //

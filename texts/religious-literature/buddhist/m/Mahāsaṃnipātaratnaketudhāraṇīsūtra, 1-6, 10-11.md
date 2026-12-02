@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_mahAsaMnipAtaratnaketudhAraNIsUtra1-610-11
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAsaMnipAtaratnaketudhAraNIsUtra1-610-11.xml
-source_edition: 'Nalinaksa Dutt: Gilgit Manuscripts Vol IV, Calcutta 1959 (reprint: Delhi : Sri Satguru Publications, 1984), pp. 1-138'
+source_edition: 'Nalinaksa Dutt: Gilgit Manuscripts Vol IV, Calcutta 1959 (reprint: Delhi: Sri Satguru Publications, 1984), pp. 1-138'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -550,7 +550,9 @@ svairaṃ śākyasutaṃ samālapayata ṛddhiprabhāvānvitam /
 tāṃ māyāṃ na vidarśayet svaviṣayāṃ mārorudarpo mahān  
 nityaṃ snigdhavacaḥ sa śiṣyaniyato māteva putreṣu ca // 3.18 //
 
-śiṣyāstasya hi ye prahīṇa[pra]madāścaryāṃ caranti dhruvaṃ pūrvāṇhe nagaraṃ krameṇa nibhṛtaṃ svaireṇa tāvadvayam / gṛṇhīmo druta nṛtyagītamadhuraprādhānyabhāvairyathā śrutvaitāṃ prakṛtiṃ manovirasatāṃ yāyāt sa śākyarṣabhaḥ // 3.19 //
+śiṣyāstasya hi ye prahīṇa[pra]madāścaryāṃ caranti dhruvaṃ pūrvāṇhe nagaraṃ krameṇa nibhṛtaṃ svaireṇa tāvadvayam / gṛṇhīmo druta nṛtyagītamadhuraprādhānyabhāvairyathā
+
+śrutvaitāṃ prakṛtiṃ manovirasatāṃ yāyāt sa śākyarṣabhaḥ // 3.19 //
 
 aparo māra evamāha /
 
@@ -613,9 +615,12 @@ pāpaṃ prahāya vayamādarabhaktijātā buddhaṃ gatādya śaraṇaṃ varadh
 
 sarve te pañcāśānmārakumārakā vīthīmadhye āyuṣmato mahāmaudgalyāyanasya pādau śirasābhivandya tasyaiva purato niṣedurdharmaśravaṇāya /
 
-athāyuṣmān pūrṇo maitrāyaṇīputraḥ uttareṇa nagaradvāreṇa piṇḍāya prāviśat / yāvad vīthyāṃ dhāvamāno gītasvareṇaivamāha / alameva hi sparśakṛtehi vañcitā vayaṃ sparśakṛtehi āghatanāni hi sparśakṛtāni antu karomyahu sparśakṛtānām // 3.31 //
+athāyuṣmān pūrṇo maitrāyaṇīputraḥ uttareṇa nagaradvāreṇa piṇḍāya prāviśat / yāvad vīthyāṃ dhāvamāno gītasvareṇaivamāha / alameva hi sparśakṛtehi vañcitā vayaṃ sparśakṛtehi
 
-alameva hi āghipatehi vañcitā vayam ādhipatehi āghatanāni hi ādhipatīni antu karomyahu ādhipatonām // 3.32 //
+āghatanāni hi sparśakṛtāni antu karomyahu sparśakṛtānām // 3.31 //
+
+alameva hi āghipatehi vañcitā vayam ādhipatehi  
+āghatanāni hi ādhipatīni antu karomyahu ādhipatonām // 3.32 //
 
 alameva hi saṃsaritehi vañcitā vayaṃ saṃsaritehi /  
 āghatanāni hi saṃsaritāni antu karomyahu saṃsaritānām // 3.33 //
@@ -696,7 +701,8 @@ athāyuṣmān subhūtirdhāvan gītasvareṇa imā gāthā imāni ca mantrapad�
 aśrutvā hīdṛśān dharmān pāpamitravaśānugaiḥ /  
 yat kṛtaṃ pāpakaṃ karma [mohenājñānatastathā] // 3.54 //
 
-pratideśaya taccaiva vayaṃ sākṣāj jinātmajāḥ praṇidhānaṃ śubhaṃ kurmo buddhatvāya jagaddhite // 3.55 //
+pratideśaya taccaiva vayaṃ sākṣāj jinātmajāḥ  
+praṇidhānaṃ śubhaṃ kurmo buddhatvāya jagaddhite // 3.55 //
 
 sarva te pañcāśanmārakumārakā āyuṣmataḥ subhūteḥ pādau śirasā vanditvā tasyaiva purato vīthīmadhye niṣedurdharmaśravaṇāya /
 
@@ -713,7 +719,9 @@ nītijñau upatiṣyakaulitavarau śāstre vinītāviha /
 vidvān sarvajagaddhitārthakuśalaḥ saddharmavādī mahān  
 neṣyatyadya sa sarvalokamahito vādipradhāno muniḥ // 3.58 //
 
-trayadhvajñānasudeśakaḥ śramaṇarāṭ śikṣātrayodbhāvakastrātā vai sanarāmarasya jagato dharmāprameyārthavit / lokasyātha hitapracārakuśalo jñānapradīpo mahān sadvādī trimalaprahīṇa iha so adyaiva saṃgāsyati // 3.59 //
+trayadhvajñānasudeśakaḥ śramaṇarāṭ śikṣātrayodbhāvakastrātā vai sanarāmarasya jagato dharmāprameyārthavit / lokasyātha hitapracārakuśalo jñānapradīpo mahān
+
+sadvādī trimalaprahīṇa iha so adyaiva saṃgāsyati // 3.59 //
 
 lokārthamabhrāntamatiścacāra duḥkhārditaṃ sarva jagad vimocayan /  
 avidyayā nīvṛtalocanānāṃ saddharmacakṣuḥ pradadau yathāvat // 3.60 //
@@ -856,7 +864,9 @@ atha mārasya pāpīmata etadabhavat / yattvahaṃ santoṣavacanena śramaṇag
 
 ath māraḥ pāpīmān yasyāṃ diśi bhagavān vijahāra tenāñjaliṃ praṇamyaivamāha / namastasmai varapudgalāya jarāvyādhiparimocakāya / evamahaṃ tsaṃ buddhaṃ bhagavantaṃ śaraṇaṃ gacchāmi / evaṃ cāha /
 
-asmānnātha mahābhayāt suviṣamāt kṣipraṃ munerbandhanāt mucyeyaṃ śaraṇāgato 'smi sugatasyādyaprabhṛtyagraṇīḥ / mohāndhena mayā tvayi prakupitenoccaiḥ pradoṣaḥ kṛtaḥ tat sarvaṃ pratideśayāmi puratastvāṃ sākṣiṇaṃ sthāpya tu // 3.90 //(="89") //
+asmānnātha mahābhayāt suviṣamāt kṣipraṃ munerbandhanāt mucyeyaṃ śaraṇāgato 'smi sugatasyādyaprabhṛtyagraṇīḥ / mohāndhena mayā tvayi prakupitenoccaiḥ pradoṣaḥ kṛtaḥ
+
+tat sarvaṃ pratideśayāmi puratastvāṃ sākṣiṇaṃ sthāpya tu // 3.90 //(="89") //
 
 yadā ca māraḥ pāpīmān santoṣavacanena buddhaṃ bhagavantaṃ śaraṇaṃ gatastadā muktamātmānaṃ saṃjānīte / yadā punarasyaivaṃ bhavati prakrameyamiti parṣada iti punareva kaṇṭhe pañcabandhanabaddhamātmānaṃ saṃjānīte / yadā punarna kvacid gantuṃ śaśāka tadā bhagavato 'ntike trāṇaśaraṇacittamutpādayāmāsa / punarmuktamatmānaṃ saṃjānīte yavat saptakṛtvo baddhamuktamātmānaṃ saṃjānīte sma tatraiva niṣaṇṇaḥ /
 
@@ -939,7 +949,9 @@ tvacchāśanasya vilayaṃ vihitaṃ sametya /
 bhītā dravanti bhagavan jitamāra mārān  
 māyāvṛtānativikūlamukhāṃśca bhūyaḥ // 4.13 //
 
-saddharmasya vilopanāṃ ca mahatīṃ lokasya copaplavaṃ nakṣatradyutināśitaṃ ca gaganaṃ candrārkayorvibhramam / saṃpaśyan vata sajjano 'dya virasaḥ proccaiḥ śirastāḍito hā kaṣṭaṃ kathayatyatīva svagatabhraṃśaṃ samāśaṅkayan // 4.14 //
+saddharmasya vilopanāṃ ca mahatīṃ lokasya copaplavaṃ nakṣatradyutināśitaṃ ca gaganaṃ candrārkayorvibhramam / saṃpaśyan vata sajjano 'dya virasaḥ proccaiḥ śirastāḍito
+
+hā kaṣṭaṃ kathayatyatīva svagatabhraṃśaṃ samāśaṅkayan // 4.14 //
 
 naśyate dṛṣṭasūryo 'yaṃ dharmolkā yāti saṃkṣayam /  
 mṛgdāti mṛtyu saṃbuddhaṃ dharmatoyaṃ viśuṣyate // 4.15 //
@@ -1007,7 +1019,8 @@ ayaṃ punargacchatu yatra tatra mā khalvavasthāṃ samavāpsyate 'dya // 4.33
 
 athāparāpi devatā evamāha /
 
-kāruṇyahetoriha sārthavāha cacāra sattvārthamatīva kurvan sa kevalaṃ tvadya pure 'tra mā vai nāśaṃ prayāyāditi me vitarkaḥ // 4.34 //
+kāruṇyahetoriha sārthavāha cacāra sattvārthamatīva kurvan  
+sa kevalaṃ tvadya pure 'tra mā vai nāśaṃ prayāyāditi me vitarkaḥ // 4.34 //
 
 tena khalu punaḥ samayena tāni bahūni devanāgayakṣarākṣasāsuragaruḍakinnaramahoragakoṭīnayutaśatasahasrāṇi sāśrudinavadanāni gaganatalapathādavatirya bhagavataḥ purataḥ sthitvā anekaprakārān ātmano viprakārāṃścakruḥ / kecit keśān vilumpanti sma / kecidābharaṇāni mumucuḥ / kecicchatradhvajapatākāḥ prapātayāmāsuḥ / kecit svaśarīreṇa bhūmau nipetuḥ / kecid bhagavataścaraṇau jagṛhuḥ / kecidatikaṣṭaṃ ruruduḥ / kecidurasi pāṇibhiḥ parājaghnuḥ / kecid bhagavataḥ padamūle sthitva madguvat parāvartante sma / kecid bhagavataḥ purataḥ prāñjalayo bhūtvā stutinamaskārān cakruḥ / kecid bhagavantaṃ puṣpadhūgandhamālyavilepanavastrābharaṇasuvarṇasūtramuktāhārapuṣpairavakiranti sma /
 
@@ -1115,7 +1128,9 @@ bhāsitaste sarva [loka jñānanetrajyotiṣā] /
 [sadā sattvahitāya te vīrya maitryabhyudgatā  
 namaste ']dya sattvasārakṣīṇāsaṃganāyaka // 4.[59] //
 
-svarṇavarṇakāñcanābha śītalā[ste aṃśavaḥ sarvasattva bodhilābha hetuguṇa-yojaka] / [dharmacakravartanena dhvasta] kleśaparvata paścimā te caryaniṣṭhā bodhijñānakāraṇam // 4.[60] //
+svarṇavarṇakāñcanābha śītalā[ste aṃśavaḥ sarvasattva bodhilābha hetuguṇa-yojaka] / [dharmacakravartanena dhvasta] kleśaparvata
+
+paścimā te caryaniṣṭhā bodhijñānakāraṇam // 4.[60] //
 
 mahābhi[ṣak sattvasāra lakṣaṇairalaṅkṛtaḥ deśanāya  
 buddha bhūtvā nāyakādya yācitaḥ] /  

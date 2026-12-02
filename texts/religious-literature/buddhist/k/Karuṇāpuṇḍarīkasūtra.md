@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_karuNApuNDarIkasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_karuNApuNDarIkasUtra.xml
-source_edition: 'Isshi, Yamada, Mahakarunapundarika Sutra. London: School of Oriental and African Studies, 1968, 1-420.'
+source_edition: 'Isshi, Yamada, Karuṇāpuṇḍarīka. London: School of Oriental and African Studies, 1968, 1-420.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

@@ -330,13 +330,17 @@ tathā dāni karotha yathā | buddhaśobhanā ca bhotha | dharmaśobhanā ca sa�
 
 buddha guru ca | dharma guru ca saṃgha guru ca | upādhyāyinī guru ca | ācārya guru ca | tathā dāni karotha yathā | ārāgayitvā na virāgayatha | durlabhā kṣaṇasampadā |
 
-yasyārthāya pravrajyā yasyārthāya upasaṃpadā tacchīlam anurakṣadhvaṃ bālāgraṃ camarī yathā || [1]
+yasyārthāya pravrajyā yasyārthāya upasaṃpadā  
+tacchīlam anurakṣadhvaṃ bālāgraṃ camarī yathā || [1]
 
 yaṃ manāpam abhipretaṃ buddhasyādityabandhuno |  
 śrāvikānāṃ ca vijñānāṃ nipuṇānām arthadarśināṃ |  
 so vo 'rtho anuprāpto labdhā vo upasaṃpadā || [2]
 
-aśokaṃ virajaṃ kṣemaṃ dvīpaṃ lenaṃ parāyaṇaṃ taṃ prāpuṇatha nirvāṇaṃ eṣā vo sarvasaṃpadā || [3] śeṣaṃ pūrvavad yojyaṃ |
+aśokaṃ virajaṃ kṣemaṃ dvīpaṃ lenaṃ parāyaṇaṃ  
+taṃ prāpuṇatha nirvāṇaṃ eṣā vo sarvasaṃpadā || [3]
+
+śeṣaṃ pūrvavad yojyaṃ |
 
 evaṃ gautami aṣṭādaśavarṣāye kumārī bhūtāye ubhayataḥsaṃghe upasaṃpadā pratyāśaṃsitavyā | ayaṃ gautami bhikṣuṇīnāṃ dvitīyo gurudharmo yo bhikṣuṇīhi yāvajjīvaṃ satkartavyo yāvad velāmiva mahāsamudreṇa |
 
@@ -802,7 +806,8 @@ atra ramatha kanyāyo śmaśāne kiṃ kariṣyatha || [25] ||
 
 kumāryo āhaṃsuḥ |
 
-vayaṃ pi tāta jānāmo śmaśāne bhayabhairave durgandhaṃ kuṇapaṃ caiva kovidāraṃ ca puṣpitaṃ || [1] ||
+vayaṃ pi tāta jānāmo śmaśāne bhayabhairave  
+durgandhaṃ kuṇapaṃ caiva kovidāraṃ ca puṣpitaṃ || [1] ||
 
 vayam api tātaṃ jahiṣyāmo tato 'py asmāṃ jahiṣyati |  
 nānābhāvo vinā bhāvo na cireṇa bhaviṣyati || [2] ||
@@ -1632,7 +1637,8 @@ bhavāmi muditā [ḥ ḥ] dattvā ṛṣisya āhāraṃ | [11] ||
 
 ito cyavitvā upapadyiṣyaṃ nandane ramye tatra pravicāriṣyaṃ devagaṇasamākule | ||
 
-bhaktaṃ samaye dānaṃ dattaṃ mayā suvihitasya duḥkhaprahāṇāya || [12] ||
+bhaktaṃ samaye dānaṃ dattaṃ mayā  
+suvihitasya duḥkhaprahāṇāya || [12] ||
 
 atha śreṣṭhinā sā bhāryā avasāditā | sā daridrā strī bhaṭṭārikā sthāpitā |
 
@@ -1698,7 +1704,8 @@ putrakā mahyaṃ kahiṃ gamiṣyanti || [23] ||
 śakunīva muktā puruṣasya hastāt |  
 ajātapakṣā bālā putrakā ajānakāḥ || [24] ||
 
-pravrajitam anupravrajāmi carantam anucarāmy ahaṃ || [25] ||
+pravrajitam anupravrajāmi  
+carantam anucarāmy ahaṃ || [25] ||
 
 nimī rājā bodhisattvaḥ kaliṅga pi śārisutaḥ |  
 ugrasenaś ca maudgalyo ānando āsi bhārgavo |  

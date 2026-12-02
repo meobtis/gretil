@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_kSemendra-sevyasevakopadeza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemendra-sevyasevakopadeza.xml
 author: Kṣemendra
+source_edition: kṣemendrakṛtaḥ sevyasevakopadeśaḥ Paṇḍit Durgāprasād Kāśīnāth Pāṇḍuraṅg Parab Vāsudev Laxman Shāstrī Panshīkar Kāvyamālā Part 2 Bombay Nirnaya Sagar Press 79-85
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'

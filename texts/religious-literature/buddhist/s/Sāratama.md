@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_ratnAkarazAnti-sAratama
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ratnAkarazAnti-sAratama.xml
 author: Ratnākaraśānti
-source_edition: 'Padmanabha S. Jaini: Sāratamā. A Pañjikā on the Aṣṭasāhasrikā Prajñāpāramitā Sūtra by Ratnākaraśānti. Patna : Kashi Prasad Jayaswal Research Institute, 1979. (Tibetan Sanskrit Works Series, 18).'
+source_edition: 'Padmanabha S. Jaini: Sāratamā. A Pañjikā on the Aṣṭasāhasrikā Prajñāpāramitā Sūtra by Ratnākaraśānti. Patna: Kashi Prasad Jayaswal Research Institute, 1979. (Tibetan Sanskrit Works Series, 18).'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

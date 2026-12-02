@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_parazurAmakalpasUtra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_parazurAmakalpasUtra.xml
-source_edition: 'A. Mahadeva Sastri, Baroda : Central Library 1923 (Gaekwad''s Oriental Series, 22)'
+source_edition: 'A. Mahadeva Sastri, Baroda: Central Library 1923 (Gaekwad''s Oriental Series, 22)'
 contributors:
 - 'data entry: Claudia Weber'
 - 'contribution to GRETIL: Claudia Weber'

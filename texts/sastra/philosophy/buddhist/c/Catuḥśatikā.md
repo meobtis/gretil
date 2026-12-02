@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_Aryadeva-catuHzatikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Aryadeva-catuHzatikA.xml
 author: Āryadeva
-source_edition: 'Bhagchandra Jain: Catuhsataka of Arya Deva. Nagpur : Alok Prakashan 1971, pp. 159-160'
+source_edition: 'Bhagchandra Jain: Catuhsataka of Arya Deva. Nagpur: Alok Prakashan 1971, pp. 159-160'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

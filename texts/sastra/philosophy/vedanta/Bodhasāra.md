@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_narahari-bodhasAra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_narahari-bodhasAra.xml
 author: Narahari
-source_edition: 'Swâmî Dayânand [Dayānanda Svāmī]: Bodhasâr [Bodhasāraḥ], A Treatise on Vedânta, With a Commentary by the Author''s Pupil, Paṇḍit Divâkar. Benares : Chowkhamba Sanskrit Book Depot 1905 (Benares Sanskrit series, 23) [commentary not included].'
+source_edition: 'Swâmî Dayânand [Dayānanda Svāmī]: Bodhasâr [Bodhasāraḥ], A Treatise on Vedânta, With a Commentary by the Author''s Pupil, Paṇḍit Divâkar. Benares: Chowkhamba Sanskrit Book Depot 1905 (Benares Sanskrit series, 23) [commentary not included].'
 contributors:
 - 'data entry: Jennifer Cover'
 - 'contribution to GRETIL: Jennifer Cover'
@@ -1898,7 +1898,8 @@ saṃcareta tathā naiva prāyaścittīyate yathā // 16,14.2 //
 atha karmātipātaḥ syāddurgatvādbrahmakarmaṇaḥ /  
 prāyaścittavidhiṃ jñātvā tacca sadyaḥ samācaret // 16,14.3 //
 
-karmātipāte prāyaścitaṃ tatkālamiti vacanātprāyaścittāni // 16,14.4 //
+karmātipāte prāyaścitaṃ  
+tatkālamiti vacanātprāyaścittāni // 16,14.4 //
 
 atha prāyaścittāni |  
 kṣamayaiva jayetkrodhaṃ satyenaivānṛtaṃ jayet /  

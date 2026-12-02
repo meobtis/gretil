@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_dharmakIrti-vAdanyAya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-vAdanyAya.xml
 author: Dharmakīrti
-source_edition: ': M.T. MUCH, Dharmakirtis Vadanyaya Teil I. Wien 1991.'
+source_edition: M.T. MUCH, Dharmakirtis Vadanyaya Teil I. Wien 1991.
 contributors:
 - 'data entry: Motoi Ono'
 - 'contribution to GRETIL: Motoi Ono'
@@ -220,7 +220,7 @@ yathā vā yad yasmin bhavati bhavati, na bhavati na bhavati, tat tasya kāryam,
 
 na ca idam adhikād bhidyata iti na pṛthag vācyam. viniyata-pada-prayoge hi sādhana-vākye ādhikya-doṣa iti punarvacane api gata-arthasya-ādhikyam eva padasya iti. prapañca-kathāyām apy akathita-eka-artha-sādhana-adhikaraṇāyāṃ nānā-artha-sādhana-īpsāyāṃ nānā-sādhana-īpsāyāṃ vā śrotur hetv-ādi-bāhulasya punarvacanasya adoṣatvāt pratīta-pratyaya-abhāvād hetv-ādi-bāhulyaṃ vacana-bāhulyaṃ ca sādhana-doṣa iti ādhikya-punarvacanayos tulya-doṣa iti saṃgraha-vacanaṃ nyāyyam, doṣa-abhāvād eva guṇa-abhāvāt, evaṃprakārānāṃ bhedānāṃ vacane ca atiprasaṅgād ity uktam. paryāya-śabda-kalpo hy aparo hetur eka-hetu-pratipādite viṣaye vartamānaḥ pratipādyasya viśeṣa-abhāvāt.
 
-arthaḥ punaḥ-pratipādanān na bhidyate. yat punar uktam, anuvāde tv apunaruktaṃ śabda-abhyāsād artha-viśeṣa-upapatteḥ, yathā hetv-apadeśāt pratijñāyāḥ punarvacanaṃ nigamanam iti, pratijñāyā eva gamyamāna-arthāyā vacanaṃ punarvacanam, kiṃ punar asyāḥ punarvacanam ity ayuktaṃ nigamanam. vijñātasya parṣadā trir-abhihitasya apratyuccāraṇam ananubhāṣaṇam. vijñāta-vākya-arthasya parṣadā prativādinā trir-abhihitasya yad apratyuccāraṇam, tad ananubhāṣaṇaṃ nāma nigrahasthānam. apratyuccārayan kim-āśrayaṃ para-pakṣa-pratiṣedhaṃ kuryād iti. uttareṇa avasānān na idaṃ nigrahasthānam iti cet, syād etat, uttareṇa guṇa-doṣavatā mūḍha-amūḍhatvaṃ gamyata iti kiṃ punar-uccāritena.
+arthaḥ punaḥ- pratipādanān na bhidyate. yat punar uktam, anuvāde tv apunaruktaṃ śabda-abhyāsād artha-viśeṣa-upapatteḥ, yathā hetv-apadeśāt pratijñāyāḥ punarvacanaṃ nigamanam iti, pratijñāyā eva gamyamāna-arthāyā vacanaṃ punarvacanam, kiṃ punar asyāḥ punarvacanam ity ayuktaṃ nigamanam. vijñātasya parṣadā trir-abhihitasya apratyuccāraṇam ananubhāṣaṇam. vijñāta-vākya-arthasya parṣadā prativādinā trir-abhihitasya yad apratyuccāraṇam, tad ananubhāṣaṇaṃ nāma nigrahasthānam. apratyuccārayan kim-āśrayaṃ para-pakṣa-pratiṣedhaṃ kuryād iti. uttareṇa avasānān na idaṃ nigrahasthānam iti cet, syād etat, uttareṇa guṇa-doṣavatā mūḍha-amūḍhatvaṃ gamyata iti kiṃ punar-uccāritena.
 
 asti hi kaścid uttare samartho na pratyuccāraṇe, na asau tāvatā nigraham arhed iti. na, uttara-viṣaya-aparijñānāt. yady ayaṃ na pratyuccārayati, nirviṣayam uttaraṃ prasajyeta. atha uttaraṃ bravīti, kathaṃ na uccārayati. tad idaṃ vyāhatam ucyate, na uccārayaty uttaraṃ ca bravīti iti. apratijñānāc ca. na ca idaṃ pratijñāyate, pūrvaṃ sarvam uccārayitavyam, paścād uttaram abhidhātavyam iti, api tu yathākathaṃcid uttaraṃ vācyam, uttaraṃ ca āśraya-abhāve ayuktam iti, yuktam apratyuccāraṇaṃ nigrahasthānam iti. yadi nāma vādī sva-sādhana-artha-vivaraṇa-vyājena prasaṅgād aparāparaṃ ghoṣayet, vivāda-āspadaṃ ca jijñāsitam artha-mātram uktvā pratijñā-ādiṣv artha-viśeṣa-paraṃparayā aparān arthān upakṣipya kathāṃ vistārayet, tac ca sarvaṃ yadā na anuvaktuṃ śaknuyāt, kas tasya vivāda-āśraya-artha-mātra-uttara-vacane sāmarthya-vighātaḥ, yena vādi-vacana-ananubhāṣaṇaṃ nigrahasthānam ucyate.
 

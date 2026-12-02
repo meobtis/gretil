@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_candrakIrti-bodhisattvayogAcAracatuHzatakaTIkA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_candrakIrti-bodhisattvayogAcAracatuHzatakaTIkA.xml
 author: Candrakīrti
+source_edition: Kōshin Suzuki Sanskrit Fragments and Tibetan Translation of Candrakīrti's Bodhisattvayogācāracatuḥśatakaṭīkā Tokyo The Sankibo Press | Manuscript edited by Suzuki.
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -422,7 +423,7 @@ buddhā bhagavantaḥ sarvajagadanugrahāśayakṣiptakarmanirmitatvād yathāpr
 
 āstāṃ jñānapūrvikā tāvac ceṣṭā / yo 'py ayaṃ prerakacetanāviśeṣākṣepanirapekṣaḥ svarasavāhī janmanaḥ prabhṛty āmaraṇād aharniśam anuvartate niśvāsaḥ so 'pi nāmaiṣāṃ pravartate janmabhṛtāṃ hitāyaiva / tathā hy eṣāṃ buddhānāṃ bhagavatāṃ niśvāsā vinirgatyopari narakabhājanānāṃ mahāntaḥ kālameghā vipariṇamante kajjalāñjanarāśaya iva nārakajanamanoharāḥ saṃchāditāśeṣanarakabhājanamaṇḍalāḥ paṭumadhuranirantarasvanitair āhlādayanto nārakān svacchasvāduśītonmuktavāryoghair nivārayanto nārakāgniṃ tatpratyayam apetaduḥkhānāṃ nārakāṇāṃ kasyānubhāvād idam upanatam asmākam iti mīmāṃsāparigatahṛdayāṇāṃ manaḥprasādāyatanatathāgatācintyarūpakāyasandarśanenāvarjitacittasantānānāṃ buddhe bhagavaty abhiprasādānvayakṣayitāśeṣākuśalakarmarāśīnāṃ tadanvayam eva ca samākṣiptamokṣabhāgīyānām atyantopakārān
 
-niśvāso 'pi hitāyaiva prāṇināṃ sampravartate / // 5.1 //
+niśvāso 'pi hitāyaiva prāṇināṃ sampravartate / 5.1 //
 
 evam anyatrāpi yojyam / [^13]
 
@@ -604,7 +605,7 @@ kambojabhaikṣacaraṇavat / kaścid bhikṣuḥ kambojeṣu janapadeṣu bhik�
 
 atrāha / yady api viṣayasya kutsitatvād viṣayasādhano dharmo niṣprayojanas tathāpy ājñārasāsvādasukhagurūṇi rājyānīti tadarthaṃ rājñādhipatyeṣu pravartitavyam iti / ucyate / naiva hi sarveṣām ājñayā kāryaṃ sambhavati / tataś ca //
 
-kāryaṃ nāsty ājñayā yasya tasya dharmo nirarthakaḥ / // 7.21 //
+kāryaṃ nāsty ājñayā yasya tasya dharmo nirarthakaḥ / 7.21 //
 
 yasya hi samīhitārthasaṃsiddhir anyathā na sambhavati sa [...]
 
@@ -778,7 +779,7 @@ ibhyakulacaurāsaddharmanimantraṇavat / kaścic cauro 'bhīkṣṇaṃ vihāra
 atha kutaścit pratyayavaikalyāt //
 
 iha yady api tattvajño nirvāṇaṃ nādhigacchati /  
-prāpnoty ayatnato 'vaśyaṃ punarjanmani karmavat / // 8.22 //
+prāpnoty ayatnato 'vaśyaṃ punarjanmani karmavat / 8.22 //
 
 yady apīha janmani tattvadarśanābhiyukto virāgāvasānaṃ na labhate / paramārthajñānaniṣyandād aprayatnād avaśyam eva punarjanmani sa nirvāṇaṃ prāpnoti karmavat / yathā nāmeha kṛtasya niyatasya karmaṇaḥ phalaṃ yady apy asmiñ janmani nāsti / tasya tv avaśyam evānyajanmani phalaṃ bhavati /
 
@@ -869,7 +870,7 @@ tena nityaṃ na vidyate /
 
 svabhāvaśūnyaṃ sarvam ityarthaḥ / sā ceyaṃ śunyata tathāgatetaraśāstṛpravacanānupadiṣṭety āha /
 
-tasmān munim ṛte nāsti yathābhāvas tathāgataḥ / // 9.1 //
+tasmān munim ṛte nāsti yathābhāvas tathāgataḥ / 9.1 //
 
 iti /
 
@@ -877,7 +878,7 @@ tārkikās tu vyācakṣate / pareṇa yat kāryārtham anutpannatvenābhyupagat
 
 api cākāśasyāpi cakṣurvijñānāṅkurotpattau kāraṇatvābhidhānāt sūtrānte ṣaḍdhātupāṭhāc ca pudgalaprajnaptinimittatvād anaikāntikatvam eva syāt kāryārthatvasya //
 
-kāraṇaṃ vikṛtiṃ gacchaj jāyate 'nyasya kāraṇam / // 9.9 //
+kāraṇaṃ vikṛtiṃ gacchaj jāyate 'nyasya kāraṇam / 9.9 //
 
 iti nyāyān nāsty ākāśasya kāraṇatvam iti cen naitad evam / tatra hi kriyate yena tat kāraṇam iti janaka eva hetur abhisamīhitaḥ kāraṇatvenāṅkurasyeva bījam / nimittabhāvamātreṇa tv ākāśasyāpīṣyata eva kāraṇatvam / evaṃ hy aniṣyamāṇe sūtraśāstrayor avirodho nodbhāvitaḥ syāt / na cācāryaḥ sarvathā niḥsvabhāvabhāvavāditvād dhy utpattimukhenānityatāṃ pratipādayati / tattvādhikārād uttaratra tasyā api nityatāvat pratiṣidhyamānatvāt / vakṣyati hi /
 
@@ -990,7 +991,7 @@ laukike vidyate kiṃcit paramārthe na vidyate //
 
 naiva hy ātmakāmo locanāmayasampātaśaṅkayākṣṇor utpāṭanam anutiṣṭhati karoti tv āmayopaghātam eva / tathā saṃsāraduḥkhodvignasya duḥkhamātratyāga eva jyāyān / na tu sarvathā sarvābhāvaḥ / sarvābhāve hi sati sarvathā sukhasyāpy ucchittyā na kiṃcid anenātmana upakṛtaṃ bhavati / tataś ca
 
-varam laukikam evedam / // 9.25 //
+varam laukikam evedam / 9.25 //
 
 laukike hi tvayā kiṃcid aṅgīkriyate y at pratītyasamutpannam upādāya ca prajñaptam / kiṃcin nāṅgīkriyate yat tīrthikair abhūtam āropitaṃ sasvābhāvyaṃ ca bhāvānām / athavā yad adattaphalam atītaṃ karma tatphalaṃ cānāgataṃ pratyutpannāś ca saṃskārā ity etat tava laukike 'sti / tadavaśiṣṭaṃ nāstīti varam etal laukikaṃ yatra na sarvābhāvaḥ / paramārthas tu sarvathā na śreyān sarvathāpy ātmano 'py asadbhāvād iti //
 
@@ -1067,7 +1068,7 @@ yathā vṛkṣādayaś calanakriyāprārambhāt prāgavasthāyāṃ vṛkṣād
 
 tataś ca puruṣaḥ saṃvidyate na caitanyam iti na yujyate / yac ca caitanyaśaktisadbhāvāt puruṣasyāstitvaṃ kalpyeta tad apy ayuktam / nirādhārāyāḥ śakter asadbhāvāt / yathā caitanyavṛttivyatiriktaḥ pumān na sambhavaty evaṃ śaktyavasthāyām api caitanyaśaktimātravyatiriktaḥ puruṣo nāsti / tataś ca nirāśrayā nāsti śaktiḥ śaktyabhāvāc ca śakter vyaktirūpabhāvopayogitvena yac cakṣurādīnāṃ sopayogitvaṃ kalpitaṃ tad ayuktam evety avicalam etat /
 
-karaṇaṃ jāyate mithyācaitanyaṃ śāśvataṃ yadi / // 10.10 //
+karaṇaṃ jāyate mithyācaitanyaṃ śāśvataṃ yadi / 10.10 //
 
 iti /
 
@@ -1342,7 +1343,7 @@ balavan nairātmyadarśanaṃ sarvāsaddarśanonmūlanasamarthatvāt / durbalam 
 
 nanu copadeṣṭavya evāyaṃ dharmaḥ sakalakudarśanapramāthitvāt / tathā hy avaśyaṃ parapravādinaḥ saha dharmeṇa nigrahītavyāḥ / tataś ca vādārthinā satā paramatavijigīṣuṇāyaṃ dharmo 'pātreṣv apy upadeṣṭavya iti / ucyate / naitad evam / yasmāt //
 
-vādasya kṛtaśo dharmo nāyam uktas tathāgataiḥ / // 12.15 //
+vādasya kṛtaśo dharmo nāyam uktas tathāgataiḥ / 12.15 //
 
 yadi cāyaṃ dharmo vādasya kṛtenopadiṣṭaḥ syāt syād etad evam / na tv ayaṃ vādārtham upadiṣṭo vimokṣamukhenopadeśāt / yady apy evam // [...]
 
@@ -1417,7 +1418,7 @@ navadravyakatvāc ca śabdaparamāṇoḥ / na caiti kevalaḥ śabdaḥ / bhava
 
 atha yad etad uktaṃ
 
-prāptaś ced gṛhyate śabdas tasyādiḥ kena gṛhyate / // 12.19 //
+prāptaś ced gṛhyate śabdas tasyādiḥ kena gṛhyate / 12.19 //
 
 iti yadi tasyādir na gṛhītas tadā ko doṣa iti / ayaṃ doṣo yad asya śabdatvam eva viśīryate / tathā hi //
 
@@ -1545,7 +1546,7 @@ na yad eva rūpaṃ sa eva ghaṭa iti rūpaghaṭayor aikyaṃ sambhavati / yad
 
 athaitaddoṣaparijihīrṣayā rūpād anyo ghaṭo rūpavān parikalpyeta tadyathārthāntarabhūtair gobhir gomān devadatta ity etad apy ayuktam is / yasmād
 
-ghaṭo nānyo 'sti rūpavān / // 14.2 //
+ghaṭo nānyo 'sti rūpavān / 14.2 //
 
 yadi rūpād anyo ghaṭaḥ syāt so rūpanirapekṣo gṛhyeta / na hi gobhyo vyatirikto devadatto govyatirekeṇa na gṛhyate / tadvad ghaṭo 'pi rūpanirapekṣo gṛhyeta / na ca gṛhyata ity ato rūpavyatirikto ghaṭo nāsti / [^38]
 
@@ -1553,7 +1554,7 @@ yadā ca nāsti tadā katham asaṃvidyamānas tadvattayā gṛhyeta / na hy avi
 
 anyatvāsambhavād eva ca rūpaghaṭayor ādhārādheyakalpanāyā api nāsti siddhir iti /
 
-na vidyate ghaṭe rūpaṃ na rūpe vidyate ghaṭaḥ / // 12.2 //
+na vidyate ghaṭe rūpaṃ na rūpe vidyate ghaṭaḥ / 12.2 //
 
 rūpaghaṭayor anyatve sati ghaṭe rūpam iti syāt kuṇḍa iva dadhi / rūpe 'pi ghaṭa iti syāt kaṭa iva devadattaḥ / na caitat sambhavatīti nāsti ghaṭaḥ svabhāvataḥ / yasya ca nāsti svabhāva upalabhyate ca tad alātacakrādivat svabhāvaśūnyam /
 
@@ -1707,7 +1708,7 @@ samūhasyāsti naikatvam apṛthaktvād dhi lakṣaṇaiḥ /
 
 ity evaṃ
 
-samūhasyaikatā tena ghaṭasyeva na yujyate / // 14.14 //
+samūhasyaikatā tena ghaṭasyeva na yujyate / 14.14 //
 
 tataś ca samūhasyāsambhavād rūpādisamūhe 'pi ghaṭakalpanā na yuktā / yathopavarṇitena ca vicāreṇa //
 
@@ -1723,7 +1724,7 @@ nāsti tenendhanaṃ nāma tadṛte 'gnir na vidyate //
 
 ihāgnir dagdhā bhūtatrayaṃ dāhyam / tad etad indhanākhyaṃ bhūtatrayam agnir eva dahati nānyaḥ / indhanam eva ca dahyate nānyat / tatrendhanaṃ yady agnir uṣṇaṃ dahati tadāgnir eva tad uṣṇaṃ bhavati nendhanam / anuṣṇasyāpi dāhāsambhavād anuṣṇam api nendhanam / tad evaṃ sarvathāpi dāhyasyāsambhavān nāsti tenendhanaṃ nāma yad bhūtatrayātmakaṃ syāt / yadā caivam agnivyatirekeṇendhanaṃ nāparaṃ sambhavati tadendhanābhāve nirhetuko 'py agnir na sambhavatīti
 
-tadṛte 'gnir na vidyate / // 14.16 //
+tadṛte 'gnir na vidyate / 14.16 //
 
 atrāha / anuṣṇātmakam evendhanaṃ kāṭhinyādirūpatvāt / tac coṣṇasvabhāvenāgninābhibhavād uṣṇaṃ bhavati / uṣṇaṃ ca sad dahyata iti / evam api kalpyamāna indhanākhyo 'rthaḥ //
 
@@ -1879,7 +1880,7 @@ tad evaṃ kenacid dhetunā svabhāvarahitam api vastv evāśūnyaṃ yeṣāṃ
 
 yady evamartham eṣāṃ prakaraṇānām ārambho nanv ata evāśūnyatvaṃ siddhaṃ bhāvānām / tathā hy eṣāṃ prakaraṇānāṃ vaktā tāvad bhavān asti / prakaraṇānām abhidhyo 'rtho 'śūnyatāhetuvyāvartako hetur asti / vacanaṃ cedaṃ prativiśiṣṭārthakṛtāvadhidhvanisamudāyarūpaṃ pañcadaśaprakaraṇātmakam astīti vaktṛvācyavacanānāṃ sadbhāvāt siddham aśūnyatvaṃ bhāvānām iti vyartha eva bhavataḥ sarvaprakaraṇaprārambhapariśramāyāsa iti pratipādayann āha //
 
-yadā vaktāsti vācyañ ca na śūnya[...] / // 15.2 //
+yadā vaktāsti vācyañ ca na śūnya[...] / 15.2 //
 
 [^1]: Tib. adhamasattvās
 

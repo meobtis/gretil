@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_fragments-of-prajJApAramitA-texts
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_fragments-of-prajJApAramitA-texts.xml
 source_edition: '(1) Konow, Sten: Central Asian fragments of the Ashṭādaśasāhasrikā Prajñāpāramitā and of an unidentified text, Calcutta 1942 (Memoirs of the Archaeological Survey of India, 69). = AṣṭāK, unidentified = Praj(U1); (2) Bidyabinod, B. B.: "Fragment of a Prajnaparamita Manuscript from Central Asia", Memoirs of the Archaeological Survey of India 32 (1927), pp. 1-11. = AṣṭāB; (3) AṣṭāH = 1 Bl. von S. Hedin; ed. von H. Smith in Montell, G.: Sven Hedin''s Archaeological Collections from Khotan, 2 vols., Stockholm 1938 und auch in Konow'
+content_note: GRETIL's list of sources in the header breaks off after the third; the publication of each fragment is given in the text before it.
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -92,7 +93,7 @@ yāvad aṣṭādaśāvedanikabuddhadharmadṛṣṭir bhavati | tatropāyakuśa
 
 *yad apy ārya* sarvākārajñatācittam a**nā**sravam aparyāpannaṃ traidhātuke | tatrāpy eṣa citte na saktas tasmād eṣā bodhisatvo mahāsatva ity ucyate | athāyuṣmāṃ *śāradvatīputro* āyuṣmantaṃ subhūtim etad avo**ca**t katamā subhūte bodhisatvasya mahāsatvasyāsamasamacittam asādhāraṇacittaṃ | sarvaśrāvakapratyekabuddhair evam uktā*yuṣmāṃ subhūtir āyuṣma*ntaṃ śāradvatīputram etad a**vo**cat ihāvusa śāradvatīputra bodhisatvo mahāsatvaḥ prathamacittotpādam upādāya | na kasyacid dharmasyotpādaṃ vā nirodhaṃ vā samanupaśyati | nāpi kaścid dharmo hāniṃ vā vṛddhiṃ vā gacchati | nāpi kasyacid dharmasya saṃkleśo vā vyavadānaṃ vā saṃvidyate |
 
-yatra cāvusa śāradvatīputra notpādo na nirodho na hānir na vṛddhir na saṃkleśo na vyavadānaṃ ta**tra** na śrāvakacittaṃ vā pratyekabuddhacittaṃ vā | bodhisatvacittaṃ vā | samyaksaṃbuddhacittaṃ veti | ataḥ ā*vusa* sāradvatīputra bodhisatvasya mahāsatvasyāsamasamacittam asādhāra**ṇa**cittaṃ | sarvaśrāvakapratyekabuddhair iti | athāyuṣmāṃ śāradvatīputrāyuṣmantaṃ subhūtim etad avocat yad apy āvusa subhūtir evam āha : tatrāpi śrāvakapratyekabuddha*cittaṃ|* 
+yatra cāvusa śāradvatīputra notpādo na nirodho na hānir na vṛddhir na saṃkleśo na vyavadānaṃ ta**tra** na śrāvakacittaṃ vā pratyekabuddhacittaṃ vā | bodhisatvacittaṃ vā | samyaksaṃbuddhacittaṃ veti | ataḥ ā*vusa* sāradvatīputra bodhisatvasya mahāsatvasyāsamasamacittam asādhāra**ṇa**cittaṃ | sarvaśrāvakapratyekabuddhair iti | athāyuṣmāṃ śāradvatīputrāyuṣmantaṃ subhūtim etad avocat yad apy āvusa subhūtir evam āha : tatrāpi śrāvakapratyekabuddha*cittaṃ|*
 
 (AṣṭāB, Pl. I, 1/2) *bhagavān āha iha subhūtir bodhisatvo* ***ma***​*hāsatvaḥ sarvākārajñatāpratisaṃyuktaiś cittotpādair ātmanā copāyakauśalyena dhyānāni samāpadyate na ca teṣāṃ va*śenopapadyati parāṃś ca dhyāneṣu *smādāpa*​***ya***​*tīyaṃ subhūte bodhisatvasya mahāsatvasya dhyānapāramitā | subhūtir āha katamā bhagavan bodhisatvasya mahāsatvas*ya prajñāpāramiteha subhūte bodhisatvo ma***hā***​*satvaḥ sarvākārajñatāpratisaṃyuktaiś cittotpādaiḥ sarvadharmān nābhiniviśati sarvadharmaprakṛtiṃ ca pratyavekṣate 'nupalaṃbha*yogena sarvadharmā*nabhi*niveśe ca sarva***dha***​*rmaprakṛtipratyavekṣatāyāṃ cānyān samādāpayati niveśayati pratiṣṭhāpayaty anupalaṃbhayogeneyaṃ bodhisatva*sya *mahāsatvasya* prajñāpāramitā |
 
@@ -210,7 +211,7 @@ f /// *prajñāp*ā*ramitāṃ parig*ṛhṇe ḥ ///
 
 g /// *mānayitukāmo na pūjay*ituk*āmo* ///
 
-G.M. Bongard-Levin und Shin'ichirḥ Hori: "A Fragment of the Larger Prajñāpāramitā from Central Asia", *JIABS* 19.1 (1996), pp. 19-60; SI P/19.3
+G.M. Bongard-Levin und Shin'ichirō Hori: "A Fragment of the Larger Prajñāpāramitā from Central Asia", *JIABS* 19.1 (1996), pp. 19-60; SI P/19.3
 
 /// .. *mārgakā*rajñatā sarv*ākārajñatā* ///
 
@@ -218,7 +219,7 @@ G.M. Bongard-Levin und Shin'ichirḥ Hori: "A Fragment of the Larger Prajñāpā
 
 p /// bhaviṣyate sr*o*ta*āpat*t*iphala*sya loke prādu***rbhā***​*vaṃ* q /// *tathāgata*sya araha*ta* samyaksaṃbuddhasya loke prādurbhāvaṃ bha***vi***​*ṣyati* r /// kauśika prajñāpāramitā tat kasya heto yadā s /// *saṃ*grāmayiṣyāma tadā tvaṃ kauśika imāṃ prajñāpā***ra***​*mitāṃ* t /// *c*ittotpādaṃ bhaviṣyate yeṣāṃ ca devaputrāṇāṃ u /// *ka*rohi te tena kuśalamūlena prajñāpāramitaśrava***ṇa*** v /// *ka*syacit kauśika kulaputrasya vā kuladuhitarāya w /// *anutta*rāṃ samyaksaṃbodhim abh*isaṃ*b*u*d. + + + + + + x /// ṣanirvāṇadhātuve para + + + + + + + + + y /// *prajñāpārami*tāya śikṣitvā anutta + + + + + + + z /// *bodhisa*tvadharmā śa*kra āha* + .. + + + + + + + + +
 
-Watanabe, Kaikyoku: "Uten hakken no Daibon-hannya danpen" [Fragments of the Larger Prajñāpāramitāsūtra from Khotan], *Shūkyḥkai* 8.6 (1912); repr. in *Kogetsu Zenshū*, vol. 1 (Tokyo 1977), pp. 539-54; Hoernle 150 vii.2+25+27
+Watanabe, Kaikyoku: "Uten hakken no Daibon-hannya danpen" [Fragments of the Larger Prajñāpāramitāsūtra from Khotan], *Shūkyōkai* 8.6 (1912); repr. in *Kogetsu Zenshū*, vol. 1 (Tokyo 1977), pp. 539-54; Hoernle 150 vii.2+25+27
 
 *recto*? pattiphalaṃ nopalabhyate 'tyantaviśuddhitām upādāya evaṃ sakṛdāgāmiphalam anāgāmiphalam arhantvaṃ pratyekabodhir anuttarā samyaksaṃbodhir nopalabhyate 'tyantaviśuddhitām upādāya yā tathā sarvajña sarvākārajña ... nopalabhyate 'tyantaviśuddhitām upādāya | tathā nirodha saṃkleśo vyavadānam anabhisaṃskāro nopalabhyate 'tyanta**vi**śuddhitām upādāya | pūrvānto nopalabhyate 'tyantaviśuddhitām upādāya | evam aparāntaḥ vartamāno nopalabhyate 'tyantaviśuddhitām upādāya | pūrvānto nopalabhyate 'tyantaviśuddhi**tā**m upādāya | evam aparāntaḥ vartamāno nopalabhyate 'tyantaviśuddhitām upādāya | tathāgatir gatiḥ sthitiḥ upapattir nopalabhyate 'tyantaviśuddhitām upādāya |
 
@@ -230,7 +231,7 @@ asaṃmoṣadharmatā | satatā upekṣaviharitā | aparyāpannā kāmadhātau r
 
 yad rūpam aparyāpanna kāmadhātau rūpadhā**tav** ārūpyadhātau | na tad atītān nānāgatan na pratyutpanna na ca tac chakyan nimittayogena vā upalaṃbhayo**ge**na vā pariṇāmayitum evaṃ vedanāsaṃjñāsaṃskārā vijñānam iti | tat kasmād dhetor na hi tasya rūpasya saṃbhavaḥ saṃvidyate | yasya ca saṃbhavo saṃvidyate sa khalv abhāvo na cābhāvam abhāve śakate | pariṇāma
 
-G.M. Bongard-Levin und Shḥgo Watanabe, "A fragment of the Sanskrit text of the Śīlapāramitā", *WZKS* 41 (1997), pp. 93-98; SI P/146; \~ Pañcapāramitānirdeśasūtra
+G.M. Bongard-Levin und Shōgo Watanabe, "A fragment of the Sanskrit text of the Śīlapāramitā", *WZKS* 41 (1997), pp. 93-98; SI P/146; \~ Pañcapāramitānirdeśasūtra
 
 *a*​**thā**vusa pūrṇa kaścid eva puruṣaḥ sphāṭiṣakaḥ puruṣa ādāyāgacchetaḥ yaś ca punar harati | tat sphāṭikapuruṣas taraivābhibhavati varṇena ca saṃsthānena ca prabhayā ca evam evāvusa pūrṇa ye trisahasramahāsahasrai lokadhāto gaṃgānadyāḥ tatra yāvā lokā nāntakā śrāvakā bhaveyuḥ te bodhisatvaḥ 'vadeyuḥ anuśāṃseyuḥ yad idaṃ śīlapāramitāyai sarve sarvebhi bhavati śīlapāramitāyaiḥ ya**d** idaṃ sarvajñatā pariṇāmanatāyaḥ yadā yadā 'vasiṣyanti | anuśāsiṣyanti tadā tadā te sarvaśrāvakā abhibhavati | saced ga**ṅgā**nadīvālikāsamā kalpā tiṣṭhantas te śrāvakā bodhisatvā 'vadeyu anuśāseyu nāntakā te caiva śīlena bodhisatvaśī**laṃ** ca punar divase divase vivardhatiḥ śīlapāramitāyaiḥ yad idaṃ sarvajñatā pariṇāmatāyaiḥ tad yathāvusa pūrṇaḥ yadā suvarṇa dāmyate āvadyate |
 
@@ -470,7 +471,7 @@ E. Benveniste: *Textes Sogdiens, Mission Pelliot en Asie Centrale, III*, Paris 1
 
 yāvan na manovijñānadhātuḥ / nāvidyā nāvidyākṣayo yāvan na jarāma**ra**ṇakṣayo na duḥkhasamudayanirodhamārgā na jñānaṃ na prāpti**ś** ca tasmād aprāptitvād bodhisatvaprajñāpāramitāṃ niśṛtya viharati cittāvaraṇaḥ / cittāvaraṇanāstitvād atrastho viparyā**sā**tikrānto niṣṭhanirvāṇaḥ / tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpā**ra**mitāṃ niśṛtyānuttarasamyaksaṃbuddhā abhisaṃbuddhāḥ / tasmā**j** jñātavyo prajñāpāramitāmahāmantro vidyāmantro 'samasama**ma**ntraḥ sarvaduḥkhapraśamamantraḥ satyam amithyatvāt prajñāpārami**tā**yām ukto mantraḥ // tadyathā oṃ gate gate pāragate pārasaṃ**ga**te bodhi svāhā //
 
-Akira Sadakata: "Girugitto shutsudo oyobi Bāmiyan shutsudo no Bukkyḥ kankei no Moji shinyḥ (Buddhist Manuscripts and Inscriptions Found in Gilgit and in Bamiyan)", *Tḥkai Daigaku Kiyḥ Bungakubu* 71 (1999), pp. 55-74.
+Akira Sadakata: "Girugitto shutsudo oyobi Bāmiyan shutsudo no Bukkyō kankei no Moji shinyḥ (Buddhist Manuscripts and Inscriptions Found in Gilgit and in Bamiyan)", *Tōkai Daigaku Kiyō Bungakubu* 71 (1999), pp. 55-74.
 
 I. Prajñāpāramitāsūtra (pp. 56ff.) A. AdP (Conze 38) ... ye ākāśānantyāyatanasamāpattyā vijñānānantyāyatanasamāpattyā .... ye karuṇayā ye muditayā ye upekṣayānugrahītavyās tān upekṣayānugṛhṇāti āryāṣṭāṃgena mārgeṇānugrahītavyā ye śūnyatayā samādhinā ye ānimittena samādhinā ye apraṇihitena saṃadhinā anugṛhṇāti / bhagavān āha / iha subhūte bodhisatvo mahāsatvaḥ prajñāpāramitāyāṃ caran dānaṃ dadāti ... vastraṃ vastrārthikebhyaḥ śayāsanaṃ śayāsanārthikebhyo yāvad anyatarānyatarān manuṣyakān ... srotaāpannebhyaḥ samyaggatebhyaḥ samyakpratipannebhyaḥ tathaiva manuṣyabhūtebhyaḥ tathaiva tiryagyonigatebhyaḥ 8
 
@@ -482,9 +483,9 @@ C. AdP (Conze 71) ātmanā cāṣṭāṅgasamanvāgataṃ poṣadham upavasti /
 
 yāvad āryāṣṭāṅgaṃ mārgaṃ trīṇi vimokṣamukhāny aṣṭau vimokṣān navānupūrvasamāpattī daśatathāgatabalāni catvāri vaiśāradyāni catasraḥ pratisaṃvido mahāmaitrīṃ mahākaruṇām aṣṭādaśāveṇikāṃ buddhadharmān aśītim anuvyañjanāni bhāvayati / paraṃ cāśītyāṃ anuvyañjaneṣu samādāpayati | aśītir anuvyañjanānāṃ varṇaṃ bhāṣate ye 'py anye satvā aśītim anuvyañjanāni bhāvayanti teṣāṃ ca varṇavādī bhavati samanujñaḥ // yadi subhūte dharmadhātur yathā pūrveṇa tathā paścān na tathā madhye nābhaviṣyat na bodhisatvo mahāsatvaḥ prajñāpāramitāyāṃ carann upāyakauśalena satvānān dharmadhātum a sūcayiṣyate buddhakṣetraṃ ca pariśodhayiṣyate yasmād dhi subhūte dharmadhātur yathā pūrveṇa tathā paścāt tathā madhye tasmād bodhisatvo mahāsatvaḥ prajñāpāramitāyāṃ carann upāyakauśalena satvānāṃ dharmadhātuṃ sūcayati satvānām arthāya bodhisatvacārikāṃ carati satvāṃś ca paripācayati // sarvadharmasamatānirdeśaparivartaḥ // 74 //
 
-D(i). AdP (Vaidya 255) khalu punas tathāgatānām anāgatyagamananirdeśe bhāṣyamāṇe mahān bhūmicālo 'bhūt ... ḥ acalat prācalat saṃprācala ... te sarve yena dharmodgato bodhisatvo mahāsatvas tena praṇatā abhūvan ... catvāraś ca mahārājānaḥ sadāpraru ... paramārthanirjātā kathā deśyamānā śrutā sarvalokavipratyanīkā ... kaḥ punar atra kulaputra hetuḥ kaḥ pratyayo ... aṣṭānāṃ prāṇino sahasrāṇām anutpattikadharmakṣāntipratilaṃbho 'būt ... dharmacakṣūṃṣi viśuddhāni / atha khalu ...
+D(i). AdP khalu punas tathāgatānām anāgatyagamananirdeśe bhāṣyamāṇe mahān bhūmicālo 'bhūt ... ḥ acalat prācalat saṃprācala ... te sarve yena dharmodgato bodhisatvo mahāsatvas tena praṇatā abhūvan ... catvāraś ca mahārājānaḥ sadāpraru ... paramārthanirjātā kathā deśyamānā śrutā sarvalokavipratyanīkā ... kaḥ punar atra kulaputra hetuḥ kaḥ pratyayo ... aṣṭānāṃ prāṇino sahasrāṇām anutpattikadharmakṣāntipratilaṃbho 'būt ... dharmacakṣūṃṣi viśuddhāni / atha khalu ...
 
-D(ii). AdP (Vaidya 255) ... buddhā bhagavantaḥ saṃmukhībhūtā bhavanti tatra tatropapadyate / ... sarve cānenākṣaṇāpavivarjitā kṣaṇasaṃpadaś cāvāśīteti / tad anena tvayā subhūte paryāyenaivaṃ veditavya ... tasmāt tarhi subhūte bodhisatvena mahāsatvena ṣaṭsu pāramitāsu śikṣitukāmena buddhaviṣayaṃ sarvākārajñatā ... tyā dhārayitavyā paryavāptavyāḥ pravartayitavyā vācayitavyāḥ deśayitavyāḥ evaṃ satkartavyāḥ gurukartavyā ... patākābhir dīpamālābhir bahuvidhābhiś ca pūjābhiḥ pūjayitavyāḥ / iyam asmākam antikād anuśāsanī / tat kasya hetoḥ ... myaksaṃbodhir iti // ṛ // prajñāpāramitāyā dharmodgataparivartaḥ // ṛ //
+D(ii). AdP ... buddhā bhagavantaḥ saṃmukhībhūtā bhavanti tatra tatropapadyate / ... sarve cānenākṣaṇāpavivarjitā kṣaṇasaṃpadaś cāvāśīteti / tad anena tvayā subhūte paryāyenaivaṃ veditavya ... tasmāt tarhi subhūte bodhisatvena mahāsatvena ṣaṭsu pāramitāsu śikṣitukāmena buddhaviṣayaṃ sarvākārajñatā ... tyā dhārayitavyā paryavāptavyāḥ pravartayitavyā vācayitavyāḥ deśayitavyāḥ evaṃ satkartavyāḥ gurukartavyā ... patākābhir dīpamālābhir bahuvidhābhiś ca pūjābhiḥ pūjayitavyāḥ / iyam asmākam antikād anuśāsanī / tat kasya hetoḥ ... myaksaṃbodhir iti // ṛ // prajñāpāramitāyā dharmodgataparivartaḥ // ṛ //
 
 Noriyuki Kudo, "A Sanskrit Fragment of the *Larger Prajñāpāramitā* in the Stein Collection", *The British Library Sanskrit Fragments*, vol. I, ed. S. Karashima and K. Wille, Tokyo 2006 (Buddhist Manuscripts from Central Asia), pp. 255-259.
 

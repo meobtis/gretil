@@ -123,7 +123,7 @@ anu.hy.enam.jarā.hanti.vyādhir.vā.yadi.vā.antakaḥ // 1.30 //
 sadā.vrajanti.hy.anivartamānā.divā.ca.rātrau.ca.vilujyamānāḥ /  
 matsyā;iva.atīva.hi.tapyamānā.duhkhena.jāti.maraṇena.yuktāḥ //  
 .......... /  
-.......... / // 1.31 //
+.......... / 1.31 //
 
 āyur.divā.ca.rātrau.ca.caratas.tiṣṭhatas.tathā /  
 nadīnām.vā.yathā.sroto.gacchate.na.nivartate // 1.32 //
@@ -203,7 +203,7 @@ tato.nivṛttim.pratipaśyamānās.te.vai.tṛptāḥ.prajñayā.ye.sutṛptā�
 prajñayā.puruṣam.tṛptam.tṛṣṇā.na.kurute.vaśam // 2.14 //
 
 gṛddhā.hi.kāmeṣu.narāḥ.pramattā.hy.adharme.bata.te.ratāḥ /  
-antarāyam.na.te.paśyanty.alpake.jīvite.sati / // 2.15 //
+antarāyam.na.te.paśyanty.alpake.jīvite.sati / 2.15 //
 
 durmedhasam.hanti.bhogo.na.tv.iha.ātma.gaveṣiṇam /  
 durmedhā.bhoga.tṛṣṇābhir.hanty.ātmānam.atho.parān // 2.16 //
@@ -427,7 +427,7 @@ priyam.mṛtam.kāla.gatam.jñātayaḥ.sahitāḥ.sthitāḥ /
 śocanti.dīrgham.adhvānam.duhkho.hi.priya.saṃgamaḥ // 5.7 //
 
 tasmāt.priyam.na.kurvīta.priya.bhāvo.hi.pāpakaḥ /  
-granthās.teṣām.na.vidyante.yeṣām.na.asti.priya.apriyam / // 5.8 //
+granthās.teṣām.na.vidyante.yeṣām.na.asti.priya.apriyam / 5.8 //
 
 ayuge.yujya.ca.ātmānam.yuge.ca.ayujya.sarvadā /  
 artham.hitvā.priya.grāhī.spṛhayaty.artha.yogine // 5.9 //
@@ -519,7 +519,7 @@ vipaśyanāyām.śikṣec.ca.samprajāna.pratismṛtaḥ // 6.9 //
 sa.tu.vikṣīṇa.samyogaḥ.kṣīṇa.māno.niraupadhiḥ /  
 kāyasya.bhedat.saprajñaḥ.saṃkhyān.na.upaiti.nirvṛtaḥ // 6.10 //
 
-śīlam.samādhiḥ.prajñā.ca.yasya.hy.ete.subhāvitāḥ / // 6.111 //
+śīlam.samādhiḥ.prajñā.ca.yasya.hy.ete.subhāvitāḥ / 6.111 //
 
 so.atyanta.niṣṭho.vimalas.tv.aśokaḥ.kṣīṇa.sambhavaḥ // 6.11 //
 
@@ -542,7 +542,7 @@ tagarāc.candanāc.ca.api.vārṣikāyās.tathā.utpalāt /
 etebhyo.gandha.jātebhyaḥ.śīla.gandhas.tv.anuttaraḥ // 6.17 //
 
 alpa.mātro.hy.ayam.gandho.yo.ayam.tagara.candanāt /  
-yas.tu.śīlavatām.gandho.vāti.deveṣv.api.iha.saḥ / // 6.18 //
+yas.tu.śīlavatām.gandho.vāti.deveṣv.api.iha.saḥ / 6.18 //
 
 teṣām.viśuddha.śīlānām.apramāda.vihāriṇām /  
 samyag.ājñā.vimuktānām.māro.mārgam.na.vindati // 6.19 //
@@ -611,7 +611,7 @@ asatam.hi.vadanti.pāpa.cittā.narakam.vardhayate.vadhāya.nityam /
 anavadya.balas.titīkṣate.tām.manaso.hy.āvilatām.vivarjayitvā //[.titikṣate.] // 8.6 //
 
 yaḥ.śāsanam.hy.arhatām.āryāṇām.dharma.jīvinām /  
-pratikrośati.durmedhā.dṛṣṭim.nihśritya.pāpikām / // 8.7 //
+pratikrośati.durmedhā.dṛṣṭim.nihśritya.pāpikām / 8.7 //
 
 kalyāṇikām.vimuñceta.na.eva.muñceta.pāpikām /  
 muktā.kalyāṇikī.śreyo.muktā.tapati.pāpikā // 8.8 //
@@ -657,7 +657,7 @@ kṛṣṇa.śuklāni.karmāṇi.na.praṇaśyanti.dehinaḥ /
 kālam.prā - - - iṣyante.kṛtāny.upa---nāni.ca // 9.5 //
 
 yat.pareṣām.vigarheta.karma.dṛṣṭvā.iha.pāpakam /  
-ātmanā.tan.na.kurvīta.karma.baddho.hi.pāpakaḥ / // 9.6 //
+ātmanā.tan.na.kurvīta.karma.baddho.hi.pāpakaḥ / 9.6 //
 
 ye.kūṭa.māna.yogena.viṣameṇa.ca.karmaṇā /  
 manuṣyān.upahiṃsanti.parato.upakrameṇa.vā /[.paratopakrameṇa.vā.]  
@@ -752,9 +752,8 @@ acchodakam.viprasannam.śīta.toyam.anāvilam /[.accha.udakam.] // 10.15 //
 na.anuraktā;iti.rajyeta.hy.atra.vai.dīryate.janaḥ /  
 aprasannām.varjayitvā.prasannān.upasevate //[10 śraddhāvargah] // 10.16 //
 
-anitya.kāma.tṛṣṇā.ca;apramādas.tathā.priyaḥ / // 10_uddānam_ab //
-
-śīlam.sucaritam.vāca.karma.śraddhā.ca.te.daśaḥ // 10_uddānam_cd //
+anitya.kāma.tṛṣṇā.ca;apramādas.tathā.priyaḥ /  
+śīlam.sucaritam.vāca.karma.śraddhā.ca.te.daśaḥ // 10 //
 
 ## 11 śramaṇavarga
 
@@ -783,7 +782,7 @@ duṣpravrajyam.durabhiramam.duradhyāvasitā.gṛhāḥ /
 duhkhā.asamāna.saṃvāsā.duhkhāś.ca.upacitā.bhavāḥ //[.duhkhāsamāna.saṃvāsā.] // 11.8 //
 
 kāṣāya.kaṇṭhā.bahavaḥ.pāpa.dharmā.hy.asamyatāḥ /  
-pāpā.hi.karmabhiḥ.pāpair.ito.gacchanti.durgatim / // 11.9 //
+pāpā.hi.karmabhiḥ.pāpair.ito.gacchanti.durgatim / 11.9 //
 
 yo.asāv.atyanta.duhśīlaḥ.sālavān.mālutā.yathā /  
 karoty.asau.tathā.ātmānam.yathā.enam.dviṣad.icchati // 11.10 //
@@ -1286,7 +1285,7 @@ yasya.indriyāṇi.samatām.gatāni.aśvo.yathā.sārathinā.sudāntaḥ /
 prahīṇa.doṣāya.nirāsravāya.devā.api.tasmai.spṛhayanti.nityam // 19.3 //
 
 apramattaḥ.pramatteṣu.supteṣu.bahu.jāgaraḥ /  
-abala.aśva;iva.bhadra.aśvam.hitvā.yāti.sumedhasam / // 19.4 //
+abala.aśva;iva.bhadra.aśvam.hitvā.yāti.sumedhasam / 19.4 //
 
 hrī.niṣevī.hi.puruṣaḥ.prājño.yaḥ.susamāhitaḥ /  
 sarva.pāpam.jahāty.eṣa.bhadra.aśvo.hi.kaśām.iva // 19.5 //
@@ -1839,12 +1838,12 @@ dharmo.gatir.vibhāgīnām.nirvāṇam.tv.arhatām.gatiḥ //
 ....... /  
 ....... /  
 ..........na.saṃvaset /  
-................... / // 26.10 //
+................... / 26.10 //
 
 na.hi.idam.hīna.vīryeṇa.mandena.apy.avijānatā /  
 nirvāṇam.śakyam.adhigantum.sarva.grantha.pradālanam //  
 ..taḥ.kāmeṣu.ni............ /  
-........................... / // 26.11 //
+........................... / 26.11 //
 
 siñca.bhikṣor.imām.nāvam.siktā.laghvī.bhaviṣyati /  
 hitvā.rāgam.ca.doṣam.ca.tato.nirvāṇam.eṣyasi // 26.12 //
@@ -1970,14 +1969,14 @@ paśyata.imam.sadā.kāyam.citram.rāja.ratha.upamam /
 yatra.bālā.viṣīdanti.yathā.paṅke.jaradgavaḥ // 27.18 //
 
 paśyata.imam.sadā.kāyam.citram.rāja.ratha.upamam /  
-yatra.bālāḥ.pramuhyante.paṇḍito.atra.virajyate / // 27.19 //
+yatra.bālāḥ.pramuhyante.paṇḍito.atra.virajyate / 27.19 //
 
 paśya.citra.kṛtam.bimbam.arukam.kāya.saṃjñitam /  
 āturam.moṣa.saṃkalpam.yasya.na.asti.dhruva.sthitiḥ //  
 ................ /  
 ..........saṅgo.na.asti.prajānatām //  
 ................. /  
-................. / // 27.20 //
+................. / 27.20 //
 
 paśya.citra.kṛtam.bimbam.maṇibhiḥ.kuṇḍalais.tathā /  
 alam.bālasya.mohāya.na.tu.pāra.gaveṣiṇām // 27.21 //
@@ -1994,7 +1993,7 @@ alam.bālasya.mohāya.paṇḍito.atra.virajyate //
 paśya.citra.kṛtam.bimbam.maṇibhiḥ.kuṇḍalais.tathā /  
 alam.bālasya.mohāya................ /  
 paśya.citra.kṛtam.bimbam.maṇibhiḥ.kuṇḍalais.tathā /  
-alam.bālasya.mohāya................ / // 27.22 //
+alam.bālasya.mohāya................ / 27.22 //
 
 aṣṭāpadī.kṛtāḥ.keśā.netre.ca.añjana.rañjite /  
 alam.bālasya.mohāya.na.tu.pāra.gaveṣiṇām // 27.23 //
@@ -2610,7 +2609,7 @@ visaṃskāra.gate.citte;iha.eva.kṣayam.adhyagāḥ // 31.7 //
 spandanam.capalam.cittam.durakṣyam.durnivāraṇam /[.dūrakṣyam.]  
 ṛjum.karoti.medhāvī;iṣu.kāra;iva.tejasā //  
 dūram.gamam.eka.caram.aśarīram.guhāśayam /  
-ye.cittam.damayiṣyanti.vimokṣyante.mahā.bhayāt / // 31.8 //
+ye.cittam.damayiṣyanti.vimokṣyante.mahā.bhayāt / 31.8 //
 
 na.dveṣī.dveṣiṇaḥ.kuryād.vairī.vā.vairiṇo.hitam /  
 mithyā.praṇihitam.cittam.yat.kuryād.ātmanā.ātmanaḥ // 31.9 //
@@ -2655,7 +2654,7 @@ yathā.agāram.succhannam.vṛṣṭir.na.vyatibhindati /
 evam.subhāvitam.cittam.tṛṣṇā.na.vyatibhindati // 31.22 //
 
 manaḥ.pūrvam.gamā.dharmā.manaḥ.śreṣṭhā.mano.javāḥ /  
-manasā.hi.praduṣṭena.bhāṣate.vā.karoti.vā / // 31.23 //
+manasā.hi.praduṣṭena.bhāṣate.vā.karoti.vā / 31.23 //
 
 manaḥ.pūrvam.gamā.dharmā.manaḥ.śreṣṭhā.mano.javāḥ /  
 manasā.hi.prasannena.bhāṣate.vā.karoti.vā /  
@@ -2830,7 +2829,7 @@ yathā.api.parvataḥ.śailo.vāyunā.na.prakampate /
 evam.tṛṣṇā.kṣayād.bhikṣuḥ.śailavan.na.prakampate // 32.16 //
 
 yasya.samnicayo.na.asti.yasya.na.asti.mamāyitam /  
-asantam.śocate.na.eva.sa.vai.bhikṣur.nirucyate / // 32.17 //
+asantam.śocate.na.eva.sa.vai.bhikṣur.nirucyate / 32.17 //
 
 bhikṣur.na.tāvatā.bhavati.yāvatā.bhikṣate.parān /  
 veṣmān.dharmān.samādāya.bhikṣur.bhavati.na.tāvatā // 32.18 //
@@ -3239,7 +3238,7 @@ arūpam.anidarśanam.anantam.asudarśanam /
 sūkṣmam.padam.abhijñāya.ye.caranti.sadā.smṛtāḥ /  
 kṣīṇa.samyojanā.buddhās.te.loke.brāhmaṇā;iha //  
 ............................. /  
-............................. / // 33.57 //
+............................. / 33.57 //
 
 chittvā.naddhrīn.varatrān.ca.saṃtānam.duratikramam /  
 utkṣipta.parikham.buddham.bravīmi.brāhmaṇam.hi.tam //  
@@ -3265,7 +3264,7 @@ vyāghram.ca.pañcamam.hatvā.śuddha;ity.ucyate.naraḥ // 33.62 //
 na.brāhmaṇasya.praharen.na.ca.muñceta.brāhmaṇaḥ /  
 dhig.brāhmaṇasya.hantāram.dhik.tam.yaś.ca.pramuñcati //  
 .............................. /  
-.............................. / // 33.63 //
+.............................. / 33.63 //
 
 yasya.dharmam.vijānīyād.vṛddhasya.daharasya.vā /  
 satkṛtya.enam.namasyeta.hy.agni.hotram.iva.dvijaḥ // 33.64 //

@@ -2063,7 +2063,9 @@ yavakṣāraṃ ca dagdhorṇāṃ sarjakṣāraṃ ca guggulum // 1,4.186 //
 ajāpañcāṅgasaṃyuktam amlamūtragaṇairyutam /  
 mardayetpūrvavatsatvaṃ pātayenmṛdu nirmalam // 1,4.187 //
 
-\<dvandvamelāpanāya mūṣālepaḥ: prathamaḥ prakāraḥ> dvandvamelāpane mūṣālepaṃ vakṣyāmi pārvati // 1,4.188 //
+\<dvandvamelāpanāya mūṣālepaḥ: prathamaḥ prakāraḥ>
+
+dvandvamelāpane mūṣālepaṃ vakṣyāmi pārvati // 1,4.188 //
 
 meṣaśṛṅgaṃ khuraṃ guñjā ṭaṅkaṇaṃ ca viṣaṃ samam /  
 sthūlabhekasya vasayā piṣṭvā mūṣāṃ pralepayet // 1,4.189 //
@@ -14579,7 +14581,9 @@ tadutthāpanamityuktaṃ mūrcchāvyāpattināśanam /
 uktauṣadhairmarditapāradasya yantrasthitasyordhvamadhaśca tiryak /  
 niryāpanaṃ pātanasaṃjñayoktaṃ vaṅgāhisaṃparkajakañcukaghnam // 1,25.86 //
 
-\<rodhanam> jalasaindhavayuktasya rasasya divasatrayam // 1,25.87 //
+\<rodhanam>
+
+jalasaindhavayuktasya rasasya divasatrayam // 1,25.87 //
 
 sthitirāpyāyinī kumbhe yo'sau rodhanamucyate /  
 \<niyamanam>  
@@ -16425,7 +16429,9 @@ saurāṣṭradeśakhanijaḥ sa hi kampillako mataḥ /
 pittavraṇādhmānavibandhanaghnaḥ śleṣmodarārtikrimigulmahārī /  
 mūlāmaśūlajvaraśophahārī kaṃpillako ricya malāpahārī // 2,1.260 //
 
-\<vatsanābhiḥ> utpatyādi viṣasyādau kathitaṃ hi rasāyanam // 2,1.261 //
+\<vatsanābhiḥ>
+
+utpatyādi viṣasyādau kathitaṃ hi rasāyanam // 2,1.261 //
 
 amṛtaṃ syādvatsanābho viṣam ugraṃ mahauṣadham /  
 garalaṃ maraṇaṃ nāgaḥ stokakaṃ prāṇahārakam // 2,1.262 //
@@ -16793,7 +16799,9 @@ kārtasvarāpiñjaravarṇabhūritejāṃsi dīptāmaladīpipītakāni // 2,2.2 
 maṅgalyasaumeravaśātakumbhaśṛṅgāracandrārajajāmbavāni /  
 āgneyaniṣkāgniśikhāni ceti netrābdhinirdhāritahemanāma // 2,2.3 //
 
-\<svarṇabhedāḥ> prākṛtaṃ sahajaṃ vahnisambhūtaṃ khanisambhavam // 2,2.4 //
+\<svarṇabhedāḥ>
+
+prākṛtaṃ sahajaṃ vahnisambhūtaṃ khanisambhavam // 2,2.4 //
 
 rasendravedhasaṃjātaṃ svarṇaṃ pañcavidhaṃ smṛtam /  
 brahmāṇḍaṃ saṃvṛtaṃ yena rajoguṇabhuvā khalu // 2,2.5 //
@@ -18098,7 +18106,9 @@ dāhatṛḍbhramamūrcchāsṛkpittajvaraviṣāpaham /
 cakṣuṣyaṃ pavanāsrapittaviṣajit sarvendriyāhlādanaṃ tṛḍdāhajvaraśokamohaśamanaṃ śītaṃ śramaghnaṃ hitam /  
 dhanyaṃ maṅgalamāyuṣaḥ sthitikaraṃ saubhāgyakāntipradaṃ muktā hāravibhūṣaṇaṃ tad akhilaṃ mūlaṃ śaśī prīyate // 2,8.21 //
 
-\<coral:: synonyms> pravālo'ṅgārakamaṇirvidrumo 'mbhodhipallavaḥ // 2,8.22 //
+\<coral:: synonyms>
+
+pravālo'ṅgārakamaṇirvidrumo 'mbhodhipallavaḥ // 2,8.22 //
 
 bhaumaratnaṃ ca raktāṅgo raktāṅkuralatāmaṇiḥ /  
 \<coral:: place of origin>  
@@ -18584,7 +18594,9 @@ pañcaratnaiḥ sahaitāni navaratnāni nirdiśet /
 atha bhavati sūryakāntaḥ tapanamaṇistāpanaśca ravikāntaḥ /  
 dīptopalo'gnigarbho jvalanāśmārkopalaśca vasunāmā // 2,8.166 //
 
-\<sphaṭika> śvetābhrakasamaṃ varṇairhimādrau candrasannibham // 2,8.167 //
+\<sphaṭika>
+
+śvetābhrakasamaṃ varṇairhimādrau candrasannibham // 2,8.167 //
 
 nirmalaṃ ca prabhāyuktaṃ sphaṭikaṃ śreṣṭhamucyate /  
 himālaye siṃhale ca vindhye revātaṭe tathā // 2,8.168 //
@@ -18673,7 +18685,9 @@ saptāhaṃ svedayettasminvaikrāntaṃ dravatāṃ vrajet /
 āyuḥpradaśca balavarṇakaro'tivṛṣyaḥ prajñāpradaḥ sakaladoṣamadāpahārī /  
 dīptāgnikṛt pavisamānaguṇastarasvī vaikrāntakaḥ khalu vapurbalalohakārī // 2,8.193 //
 
-\<rājāvarta> āvartamaṇirāvarto rājāvarto'nalāhvayaḥ // 2,8.194 //
+\<rājāvarta>
+
+āvartamaṇirāvarto rājāvarto'nalāhvayaḥ // 2,8.194 //
 
 rājāvartarasasyātha lakṣaṇaṃ kathayāmyaham /  
 varṇena bhramarābhaḥ syād dviḥprakāraḥ prakarmataḥ // 2,8.195 //
@@ -19177,7 +19191,9 @@ tumbī ca kaṭutiktāditumbīparyāyagā smṛtā /
 jyotiṣmatī nāma latānalaprabhā jyotirlatā sā kaṭabhī supiṅgalā /  
 dīpyā ca medhyā matidā ca durjarā sārasvatī syādamṛtārkasaṃkhyā // 2,10.7 //
 
-\<liṅginī> liṅginī bahuputrī syādīśvarī śaivavallarī // 2,10.8 //
+\<liṅginī>
+
+liṅginī bahuputrī syādīśvarī śaivavallarī // 2,10.8 //
 
 svayambhūr liṅgasambhūtā laiṅgī citraphalānvitā /  
 ayaḥstambhakarī liṅgabījā ca śivavallarī // 2,10.9 //
@@ -19203,7 +19219,9 @@ nīlapuṣpā mahānīlā syānnīlagirikarṇikā /
 nīlādrikarṇī śiśirā satiktā raktātisārajvaradāhahantrī /  
 pratardikonmādamadaśramārtiśvāsārtihā syādviṣahāriṇī ca // 2,10.15 //
 
-<ākhukarṇī> ākhukarṇī bhūmicarā dravantī bahupādikā // 2,10.16 //
+<ākhukarṇī>
+
+ākhukarṇī bhūmicarā dravantī bahupādikā // 2,10.16 //
 
 sutaśreṇī dravantī ca nyagrodhā mākṣikāhvayā /  
 citrā mūṣakapucchī ca pratyakśreṇī ca śabarī // 2,10.17 //

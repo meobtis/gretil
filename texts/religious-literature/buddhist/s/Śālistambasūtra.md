@@ -20,7 +20,7 @@ keywords:
 
 # Śālistambasūtra
 
-[^1]**Śālistambasūtram |**
+**Śālistambasūtram |**
 
 evaṃ mayā śrutam | ekasmin samaye bhagavān rājagṛhe viharati sma gṛdhrakūṭe parvate mahatā bhikṣusaṃghena sārdhamardhatrayodaśabhirbhikṣusahasraiḥ saṃbahulaiśca bodhisattvamahāsattvaiḥ | athāyuṣmān śāriputro yena maitreyasya bodhisattvasya mahāsattvasya caṃkramaḥ, tenopasamakramīt | upasaṃkramya anyonyaṃ saṃmodanīyāṃ kathāṃ bahuvidhāṃ vyatisārayitvā ubhau śilātale upāviśatām ||
 
@@ -99,5 +99,3 @@ yo bhadanta śāriputra evaṃvidhadharmakṣāntisamanvitaḥ pratītyasamutpā
 atha khalvāyuṣmān śāriputro maitreyasya bodhisattvasya mahāsattvasya bhāṣitamabhinandya anupramodya utthāyāsanāt prakrāntaḥ | prakrāntāste ca bhikṣavaḥ ||
 
 āryaśālistambaṃ nāma mahāyānasūtraṃ saṃpūrṇam ||
-
-[^1]: **Vaidya 100**

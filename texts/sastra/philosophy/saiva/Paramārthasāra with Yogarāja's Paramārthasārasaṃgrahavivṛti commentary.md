@@ -8,10 +8,10 @@ language: sa
 gretil_id: sa_abhinavagupta-paramArthasAra-comm
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhinavagupta-paramArthasAra-comm.xml
 author: Abhinavagupta
-source_edition: 'Srinagar : Research Dept. Jammu and Kashmir State 1916 (The Kashmir Series of Texts and Studies edition, 7). The text of this edition has been revised after nine manuscripts [see L. Bansat-Boudon - K. D. Tripathi, An Introduction to Tantric Philosophy: The Paramārthasāra of Abhinavagupta with the Commentary of Yogarāja. Translated by Lyne Bansat-Boudon and Kamaleshadatta Tripathi. Introduction, notes, critically revised Sanskrit text, appendix, indices by Lyne Bansat-Boudon. London / New York : Routledge 2011 (Routledge Studies in Tantric Traditions, 3), pp. 347 ff.]'
+source_edition: 'Srinagar: Research Dept. Jammu and Kashmir State 1916 (The Kashmir Series of Texts and Studies edition, 7). The text of this edition has been revised after nine manuscripts [see L. Bansat-Boudon - K. D. Tripathi, An Introduction to Tantric Philosophy: The Paramārthasāra of Abhinavagupta with the Commentary of Yogarāja. Translated by Lyne Bansat-Boudon and Kamaleshadatta Tripathi. Introduction, notes, critically revised Sanskrit text, appendix, indices by Lyne Bansat-Boudon. London / New York: Routledge 2011 (Routledge Studies in Tantric Traditions, 3), pp. 347 ff.]'
 contributors:
-- 'data entry: Lyne Bansat-Boudon'
-- 'contribution to GRETIL: Lyne Bansat-Boudon'
+- 'data entry: Lyne Bansat-Boudon, Yves Codet, Judit Törzsök'
+- 'contribution to GRETIL: Lyne Bansat-Boudon, Yves Codet, Judit Törzsök'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.

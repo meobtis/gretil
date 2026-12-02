@@ -29,7 +29,7 @@ vyaktasya kṛtsnasya tad eka-bījam avyaktam īśam gaṇitam ca vande//[upajā
 pūrvam proktam vyaktam avyakta-bījam prāyas praśnās no vinā avyakta-yuktyā/  
 jñātum śakyās manda-dhībhis nitāntam yasmāt tasmāt vacmi bīja-kriyām ca//[śālinī] // 2 //
 
-yoge yutis syāt kṣayayos svayos vā dhana-ṛṇayos antaram eva yogas/ // 3 //
+yoge yutis syāt kṣayayos svayos vā dhana-ṛṇayos antaram eva yogas/ 3 //
 
 rūpa-trayam rūpa-catuṣṭayam ca kṣayam dhanam vā sahitam vada āśu//[upajāti]  
 sva-ṛṇam kṣayam svam ca pṛthak-pṛthaktve dhana-ṛṇayos sṃkalanām avaiṣi//[upajāti-ab; cd=7] // 4 //
@@ -53,7 +53,7 @@ rūpa-aṣṭakam rūpa-catuṣṭayena dhanam dhanena ṛṇam ṛṇena bhakta
 
 kṛtis sva-ṛṇayos svam sva-mūle dhana-ṛṇe na mūlam kṣayasya asti tasya akṛtitvāt//[bhujaṅgaprayāta-cd; a=9; b=11] // 13 //
 
-dhanasya rūpa-tritayasya vargam kṣayasya ca brūhi sakhe mama āśu/ // 14 //
+dhanasya rūpa-tritayasya vargam kṣayasya ca brūhi sakhe mama āśu/ 14 //
 
 dhana-ātmakānām adhana-ātmakānām mūlam navānām ca pṛthak vada āśu//[upajāti] // 15 //
 
@@ -190,13 +190,13 @@ bhavati yas yuti-bhājakayos punar sas ca bhavet apavartana-saṃguṇas//[druta
 yoga-je takṣaṇāt śuddhe guṇa-āptī stas viyoga-je/  
 dhana-bhājya-udbhave tad-vat bhavetām ṛṇa-bhājya-je//[anuṣṭubh] // 54 //
 
-guṇa-labdhyos samam grāhyam dhīmatā takṣaṇe phalam/ // 55 //
+guṇa-labdhyos samam grāhyam dhīmatā takṣaṇe phalam/ 55 //
 
 hara-taṣṭe dhana-kṣepe guṇa-labdhī tu pūrva-vat//[anuṣṭubh]  
-kṣepa-takṣaṇa-lābha-āḍhyā labdhis śuddhau tu varjitā/ // 56 //
+kṣepa-takṣaṇa-lābha-āḍhyā labdhis śuddhau tu varjitā/ 56 //
 
 atha vā bhāga-hāreṇa taṣṭayos kṣepa-bhājyayos//[anuṣṭubh]  
-guṇas prāk-vat tatas labdhis bhājyāt hata-yuta-uddhṛtāt/ // 57 //
+guṇas prāk-vat tatas labdhis bhājyāt hata-yuta-uddhṛtāt/ 57 //
 
 kṣepa=abhāvas atha vā yatra kṣepas śudhyet hara-uddhṛtas//[anuṣṭubh]  
 jñeyas śūnyam guṇas tatra kṣepas hara-hṛtas phalam//[anuṣṭubh-ab; cd=63ab] // 58 //
@@ -213,7 +213,7 @@ yad-guṇā akṣaya-ga-ṣaṣṭis anvitā varjitā ca yadi vā tribhis tatas/
 syāt trayodaśa-hṛtā nir-agrakā tam guṇam gaṇaka me pṛthak vada//[rathoddhatā] // 62 //
 
 aṣṭādaśa guṇās kena daśa-āḍhyās vā daśa-ūnitās//[anuṣṭubh-cd; ab=58cd]  
-śuddham bhāgam prayacchanti kṣaya-ga-ekādaśa-uddhṛtās/ // 63 //
+śuddham bhāgam prayacchanti kṣaya-ga-ekādaśa-uddhṛtās/ 63 //
 
 yena saṃguṇitās pañca trayoviṃśati-saṃyutās//[anuṣṭubh]  
 varjitās vā tribhis bhaktās nir-agrakās syus sas kas guṇas//[anuṣṭubh-ab; cd=73ab] // 64 //
@@ -222,7 +222,7 @@ yena pañca guṇitās kha-saṃyutās pañcaṣaṣṭi-sahitās ca te atha vā
 syus trayodaśa hṛtā nir-agrakās tam guṇam gaṇaka kīrtaya āśu me//[rathoddhatā] // 65 //
 
 kṣepam viśuddhim parikalpya rūpam pṛthak tayos ye guṇa-kāra-labdhī//[upajāti-cd; ab=59]  
-abhīpsita-kṣepa-viśuddhi-nighne sva-hāra-taṣṭe bhavatas tayos te/ // 66 //
+abhīpsita-kṣepa-viśuddhi-nighne sva-hāra-taṣṭe bhavatas tayos te/ 66 //
 
 kaalpyā atha śuddhis vikalā-avaśeṣam ṣaṣṭis ca bhājyas ku-dināni hāras//[upajāti]  
 tad-jam phalam syus vikalās guṇas tu liptā-agram asmāt ca kalā-lava-agram/  
@@ -267,7 +267,7 @@ catur-dvi-kṣepa-mūlābhyām rūpa-kṣepa-artha-bhāvanā//[anuṣṭubh] // 
 kā saptaṣaṣṭi-guṇitā kṛtis eka-yutā kā ca ekaṣaṣṭi-nihatā ca sakhe sa-rūpā/  
 syāt mūla-dā yadi kṛti-prakṛtis nitāntam tvad-cetasi pravada tāta tatā-latā-vat//[vasantatilakā] // 76 //
 
-rūpa-śuddhau khila uddiṣṭam varga-yogas guṇas na ced/ // 77 //
+rūpa-śuddhau khila uddiṣṭam varga-yogas guṇas na ced/ 77 //
 
 akhile kṛti-mūlābhyām dvidhā rūpam vibhājitam//[anuṣṭubh]  
 dvidhā hrasva-padam jyeṣṭham tatas rūpa-viśodhane/  
@@ -282,7 +282,7 @@ yutas vā pañcasaptatyā triśatyā vā kṛtis bhavet//[anuṣṭubh] // 80 //
 sva-buddhyā eva pade jñeye bahu-kṣepa-viśodhane/  
 tayos bhāvanayā ānantyam rūpa-kṣepa-pada-utthayā//[anuṣṭubh] // 81 //
 
-varga-chinne guṇe hrasvam tad-padena vibhājayet/ // 82 //
+varga-chinne guṇe hrasvam tad-padena vibhājayet/ 82 //
 
 dvātriṃśat-guṇitas vargas kas sa-ekas mūla-das vada//[anuṣṭubh] // 83 //
 

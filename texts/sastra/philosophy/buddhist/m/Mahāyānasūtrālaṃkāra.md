@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_asaGga-mahAyAnasUtrAlaMkAra-alt
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-mahAyAnasUtrAlaMkAra-alt.xml
 author: Asaṅga
-source_edition: 'S. Bagchi: Mahayana sutralankara of Asanga with its Svavrtti. Darbhanga : The Mithila Institute, 1970, 1-180 (karika only).'
+source_edition: 'S. Bagchi: Mahayana sutralankara of Asanga with its Svavrtti. Darbhanga: The Mithila Institute, 1970, 1-180 (karika only).'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
@@ -76,7 +76,8 @@ yathākhyānaṃ nārthādbhagavati ca bhāvātigahanāt na dharme 'smiṃsrāso
 
 śrutaṃ niśrityādau prabhavati manaskāra iha yo manaskārājñānaṃ prabhavati ca tatvārthaviṣayam /
 
-tato dharmaprāptiḥ prabhavati ca tasminmatirato yadā pratyātmaṃ sā kathamasati tasminvyavasitiḥ // 1.16 //
+tato dharmaprāptiḥ prabhavati ca tasminmatirato  
+yadā pratyātmaṃ sā kathamasati tasminvyavasitiḥ // 1.16 //
 
 ahaṃ na boddhā na gabhīraboddhā buddhau gabhīraṃ kimatarkagamyam /  
 kasmād gabhīrārthavidāṃ na mokṣa ityetaduttrāsapadaṃ na yuktam // 1.17 //

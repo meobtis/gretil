@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_taittirIyopaniSad-zaMkarabhASya
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml
-source_edition: 'Ten Principal Upaniṣads with Śaṅkarabhāṣya, Works of Śaṅkarācārya in original Sanskrit, vol. 1, Delhi: Motilal Banarsidass (first edition 1964, reprint 2007)'
+source_edition: 'Ten Principal Upaniṣads with Śaṅkarabhāṣya, Works of Śaṅkarācārya in original Sanskrit, vol. 1, Delhi: Motilal Banarsidass (first edition 1964, reprint 2007) | Aitareya-Āraṇyaka | Aitareya-Brāhmaṇa | Aitareya-Upaniṣad | Bṛhadāraṇyaka-Upaniṣad | Bhagavad-Gītā | Chāndogya-Upaniṣad | Īśā-upaniśad | Kaṭha-Upaniṣad | Kauṣītaki-Upaniṣad | Mānava-Dharma-Śastra | Mahābhārata | Muṇḍaka-Upaniṣad | Praśna-Upaniśad | Śatapatha-Brāhmaṇa | Taittirīya-Upaniṣad | Taittirīya-Upaniṣad-Bhāṣya | Viṣṇu-Purāṇa'
 contributors:
 - 'data entry: Ivan Andrijanić'
 - 'contribution to GRETIL: Ivan Andrijanić'

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_zrImahAdevIvyAkaraNa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zrImahAdevIvyAkaraNa.xml
-source_edition: 'N. Dutt. Gilgit Manuscript, vol. I, Delhi : Sri Satguru Publ. 1984, pp. 91-100.'
+source_edition: 'N. Dutt. Gilgit Manuscript, vol. I, Delhi: Sri Satguru Publ. 1984, pp. 91-100.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

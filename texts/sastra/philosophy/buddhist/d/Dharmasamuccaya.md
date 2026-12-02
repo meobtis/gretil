@@ -2695,7 +2695,8 @@ pañcaskandhāsuraiḥ proktaḥ śubhai riktaḥ svabhāvataḥ // 7.149 //
 anyathā viṣavad vijñaḥ kāmeṣu ca prasahyate /  
 sa budhaḥ pāragaḥ śāntaḥ sattvānāmanukampakaḥ // 7.150 //
 
-nirvāṇonmukha eva doṣācchāntimadhigacchati hitvā kleśamayaṃ pāśaṃ nirvāṇasyāntike sthitaḥ // 7.151 //
+nirvāṇonmukha eva doṣācchāntimadhigacchati  
+hitvā kleśamayaṃ pāśaṃ nirvāṇasyāntike sthitaḥ // 7.151 //
 
 kāmavibhrāntasya śāntikathā vṛthā
 
@@ -5654,7 +5655,8 @@ ihopabhokṣyase karma yattvayā kukṛtaṃ kṛtam // 17.13 //
 svakṛtaṃ bhujyate bāla! pareṣāṃ naiva bhujyate /  
 ākṛṣyamāṇa eṣo 'tra pāparajjvā sughorayā // 17.14 //
 
-analaḥ pretalokasya kṣutpipāsāmayo mahān nāgniśastraviṣāṇāṃ hi nipātastādṛśaḥ kaṭuḥ // 17.15 //
+analaḥ pretalokasya kṣutpipāsāmayo mahān  
+nāgniśastraviṣāṇāṃ hi nipātastādṛśaḥ kaṭuḥ // 17.15 //
 
 kṣutpipāsāmayāgneśca nipāto yādṛśaḥ (kaṭuḥ) /  
 na kṣaṇo nāpi hi lavo na muhūrto na śarvarī // 17.16 //
@@ -5756,7 +5758,8 @@ kṣuttarṣavyasanāḥ pretāḥ kāraṇātte ca nārakāḥ // 18.5 //
 
 ke tiryagyoniparāyaṇāḥ?
 
-parasparabadhātyuktāstiryagyoniparāyaṇāḥ evaṃ bahuvidhaistaistairvyasanairākulaṃ jagat // 18.6 //
+parasparabadhātyuktāstiryagyoniparāyaṇāḥ  
+evaṃ bahuvidhaistaistairvyasanairākulaṃ jagat // 18.6 //
 
 mātsaryopahato duṣkṛta na kuryāt
 
@@ -6790,7 +6793,8 @@ nirupamaṃ dhyānajaṃ sukham
 (tatra sthitāḥ narāḥ śreṣṭhāḥ śraddhāvanto manīṣiṇaḥ) /  
 prayānti paramaṃ sthānamaśokaṃ hatakilviṣam // 26.12 //
 
-nirviṣaskasya tuṣṭasya nirāgasyāpi dhīmataḥ yat sukhaṃ dhyānajaṃ bhāti kutastasyopamā parā // 26.13 //
+nirviṣaskasya tuṣṭasya nirāgasyāpi dhīmataḥ  
+yat sukhaṃ dhyānajaṃ bhāti kutastasyopamā parā // 26.13 //
 
 dhyānaiḥ paramaṃ padaṃ prāpyate
 
@@ -7222,7 +7226,8 @@ bhikṣorguṇānāṃ māhātmyam
 prahāya doṣān yo bhikṣurasti darśanatattvavit /  
 rūpādiskandhatattvajño mokṣāya yatate sadā // 30.68 //
 
-dharmāvabodhābhirato dhyānārāmavihāravān tattvalakṣaṇasambodhāt prāpnuyāt padamavyayam // 30.69 //
+dharmāvabodhābhirato dhyānārāmavihāravān  
+tattvalakṣaṇasambodhāt prāpnuyāt padamavyayam // 30.69 //
 
 maitryārāmo hi satatamudyukto dharmagocare /  
 tattvalakṣaṇatattvajño bhikṣurbhavati tādṛśaḥ // 30.70 //

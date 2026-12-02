@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_azvaghoSa-vajrasUcI
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_azvaghoSa-vajrasUcI.xml
 author: Aśvaghoṣa (attrib.)
-source_edition: 'Ramayana Prasad Dvivedi: Vajrasuchi. Varanasi : Chaukhamba Amarbharati Prakasan, 1985.'
+source_edition: 'Ramayana Prasad Dvivedi: Vajrasuchi. Varanasi: Chaukhamba Amarbharati Prakasan, 1985.'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

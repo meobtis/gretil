@@ -200,58 +200,58 @@ tasmāt vivāhasamaye na kena cit saṅgataḥ śaśī dhanyaḥ// 54 //
 
 sapta te śaśiyogā saumyā [U. saumyaiḥ] saha sarvakarmasiddhikarāḥ/  
 aśubhaphaladās tu pāpaiḥ patyudvahane vivarjyās te//  
-tasmād etān yogān matimāṃ[sic.] sañcivtya [U. yuñjīta] sarvakāryeṣu/ // 55 //
+tasmād etān yogān matimāṃ[sic.] sañcivtya [U. yuñjīta] sarvakāryeṣu/ 55 //
 
 ūḍhā nande kanyā devīśabdaṃ samāpnuyād acirāt//  
-bhavati narendrajananī bhartuḥ prāṇaiḥ priyā caiva/ // 56 //
+bhavati narendrajananī bhartuḥ prāṇaiḥ priyā caiva/ 56 //
 
 bhadre pāṇigrahaṇe yadi nāma kumārikā samupayāti//  
-sā tvaritān nṛpaśabdaṃ karoti bhārtuḥ kulasyāpi/ // 57 //
+sā tvaritān nṛpaśabdaṃ karoti bhārtuḥ kulasyāpi/ 57 //
 
 pariṇītā jīvākhye kanyā vijayāya kīrtyate bhartuḥ//  
-prāpnoti sā trivargaṃ kuladvayaṃ cāpi nandayati/ // 58 //
+prāpnoti sā trivargaṃ kuladvayaṃ cāpi nandayati/ 58 //
 
 jīmūte pariṇītā vipulān bhogān mahāphalān bhuktvā//  
-dṛṣdvā ca naptṛtanayān sahabhartā devatvam/ // 59 //
+dṛṣdvā ca naptṛtanayān sahabhartā devatvam/ 59 //
 
 sthāvarayoge kanyā pāṇigraham etya vipulam aiśvaryam//  
-bhartur nidhānalābhān prāpya kulasyonnatiṃ kurute/ // 60 //
+bhartur nidhānalābhān prāpya kulasyonnatiṃ kurute/ 60 //
 
 pāṇigraham etya jaye jaghanyakulajāpi bhartur aiśvaryam//  
-āvahati sadā kanyā niṣevyamānā sapatnībhiḥ/ // 61 //
+āvahati sadā kanyā niṣevyamānā sapatnībhiḥ/ 61 //
 
 vijayāṃ prāpyodvāhaṃ prāpnoti sutān yaśo 'rthalābhaṃ ca//  
-vaṃśasya ca pratiṣṭhāṃ parato maraṇāc ca suralokam/ // 62 //
+vaṃśasya ca pratiṣṭhāṃ parato maraṇāc ca suralokam/ 62 //
 
 vyāle vyālākārā pāṇigraham eti kanyakā daivāt//  
-dāridryāmayayuktā naikasmin puṃsi sā ramate/ // 63 //
+dāridryāmayayuktā naikasmin puṃsi sā ramate/ 63 //
 
 pātālanāmani gatā pāṇigrahaṇe ca pañcamān māsāt//  
-sā prāpya doṣam atulaṃ paraḥ prāṇān parityajati/ // 64 //
+sā prāpya doṣam atulaṃ paraḥ prāṇān parityajati/ 64 //
 
 kṣayam āsādyodvāhaṃ kanyā pakṣadvayāt patiṃ hatvā//  
-nīcena tu saha bhartrā kṣapayati jārāgninā gotram/ // 65 //
+nīcena tu saha bhartrā kṣapayati jārāgninā gotram/ 65 //
 
 pāṇigrahas tamasi cel lakṣaṇaguṇavittato 'pi sampannā//  
-saptati rātrāt kṣapayati yady api jātā surendreṇa/ // 66 //
+saptati rātrāt kṣapayati yady api jātā surendreṇa/ 66 //
 
 yadi khalu kṛtāntayoge pariṇayam āyati kanyakā daivāt//  
-sā śvasurabandhuvargaṃ kṣapayaty acireṇa kālena/ // 67 //
+sā śvasurabandhuvargaṃ kṣapayaty acireṇa kālena/ 67 //
 
 ātmopekṣakapoṣakavadhakā iti rāśayo 'rthato 'bhihitaḥ//  
-ebhyaḥ śubham aśubhaṃ vā nirdeśyā janmalagnābhyām/ // 68 //
+ebhyaḥ śubham aśubhaṃ vā nirdeśyā janmalagnābhyām/ 68 //
 
 ātmeti janmalagnaṃ pañcama navamaṃ ca kīrtitaṃ tasmāt//  
 dviṣaṭkadaśamabhavanam upekṣakākhyaṃ vinirdiṣṭam// 69 //
 
 duścikyaṃ jāmitraṃ caikādaśakaṃ ca poṣakaṃ jñeyam//  
-dvādaśanidhanacaturthaṃ vadhakākhyaṃ śāstranirdiṣṭam/ // 70 //
+dvādaśanidhanacaturthaṃ vadhakākhyaṃ śāstranirdiṣṭam/ 70 //
 
 hitvā śaśāṅkaṃ yadi sapta saumyaiḥ pañcāśubhaiḥ kiṃ kathitā na saptā//  
-dvitryādiyogān parihṛtya kasmān noktaṃ śataṃ trighanaṃ vilagne/ // 71 //
+dvitryādiyogān parihṛtya kasmān noktaṃ śataṃ trighanaṃ vilagne/ 71 //
 
 deśācāras tāvad ādau vicintyo deśe deśe yā sthiti saiva kāryā//  
-lokadviṣṭāṃ paṇḍitā varjayanti daivajño 'pi lokamārgeṇa yāyāt/ // 72 //
+lokadviṣṭāṃ paṇḍitā varjayanti daivajño 'pi lokamārgeṇa yāyāt/ 72 //
 
 bṛhaspatau gocaraśobhanasthe vivāham icchanti ca dakṣiṇātyāḥ/  
 ravau śubhasthe ca vadanti gauḍā na gocaro mālavake pramāṇam// 73 //
@@ -260,48 +260,48 @@ harau prasupte na ca dakṣiṇāyane na caitramāse na ca puṣyasaṃjñite/
 tithau ca rikte śaśini kṣayaṅgate ravīndubhaumārkidineṣu cāśubham// 74 //
 
 vyatipātahataṃ dinatrayaṃ vyatipātena samaṃ ca vaidhṛtim//  
-tad api sphuṭapātadarśane dviguṇaṃ yadi vā na niścitam/ // 75 //
+tad api sphuṭapātadarśane dviguṇaṃ yadi vā na niścitam/ 75 //
 
 vyatipātavyāghātaḥ ṣaṣṭhe daśame ca vaidhṛtaṃ dhiṣṇye//  
-vikṣobhaṇagaṇḍāntāv atidhṛtisaṃkhye ca vyāghātaḥ/ // 76 //
+vikṣobhaṇagaṇḍāntāv atidhṛtisaṃkhye ca vyāghātaḥ/ 76 //
 
 tad idaṃ vyatipātaṃ ca kathayanti uttaradiksthitājanāḥ//  
-vyatipātavad ākulasthitaṃ bahusiddhāntaviśeṣakāraṇe/ // 77 //
+vyatipātavad ākulasthitaṃ bahusiddhāntaviśeṣakāraṇe/ 77 //
 
 tathottarāḥ sākalasannikṛṣṭā māṇḍavyamātīyatusārddhakeṣu//  
-khaśeṣu hūṇeṣu na bāhlikeṣu vā na, kāṇadeśeṣu na gopabhojāḥ/ // 78 //
+khaśeṣu hūṇeṣu na bāhlikeṣu vā na, kāṇadeśeṣu na gopabhojāḥ/ 78 //
 
 ekādaśoktāni śubhāni bhāni śeṣāṇy aniṣṭāni vivāhakāle//  
-tatrāgni [U. tatrāpi] tārā śaśivīryayuktā triṃśan muhūrtāś ca vicintanīyāḥ/ // 79 //
+tatrāgni [U. tatrāpi] tārā śaśivīryayuktā triṃśan muhūrtāś ca vicintanīyāḥ/ 79 //
 
 tulādharastrīmithunād vivāha [U. vihāya] lagne sthitā pāpaphalā na cānye//  
-triṃśāṃśakadvādaśabhāgabhedair dreṣkāṇahorāpramukhair vicintyaḥ/ // 80 //
+triṃśāṃśakadvādaśabhāgabhedair dreṣkāṇahorāpramukhair vicintyaḥ/ 80 //
 
 māse nāṣṭāu viṣṭiduṣṭāni bhāni tatrāpy eke rātrim āhur dinaṃ ca//  
-tithyarddhe 'ntye prāptināśau ca viṣṭe [U. viṣṭeḥ] cāndraṃ mānaṃ viṣṭihetu na śeṣam/ // 81 //
+tithyarddhe 'ntye prāptināśau ca viṣṭe [U. viṣṭeḥ] cāndraṃ mānaṃ viṣṭihetu na śeṣam/ 81 //
 
 prācyāḥ prāyoḥ nyūnavarṇāḥ sagopāḥ saṃdhyākālaṃ prāhur iṣṭaṃ na śeṣam//  
-yāvac chāntaṃ gorajo nābhyupeti tāvat teṣāṃ cittaśuddhir vivāhe/ // 82 //
+yāvac chāntaṃ gorajo nābhyupeti tāvat teṣāṃ cittaśuddhir vivāhe/ 82 //
 
 gopair yaṣṭayāhatānāṃ [U. yaṣṭyāhatānāṃ] khurapuṭadalitā yā tu dhūlir dinānte  
 sodvāhe sundarīṇāṃ vipuladhanasutāś cāyurārogyasaṃpat//  
 tasmin kāle na ca rkṣaṃ na ca tithikaraṇaṃ naiva lagnaṃ na yogaḥ  
-khyātaḥ puṃsāṃ sukhārthaṃ śamayati duritāni utthitaṃ gorajas tu/ // 83 //
+khyātaḥ puṃsāṃ sukhārthaṃ śamayati duritāni utthitaṃ gorajas tu/ 83 //
 
 kulasya deśasya ca cittavṛttir na khaṇḍaniyā [U. khaṇḍanīyā] viduṣā kadācit//  
-dosaḥ pratisyāyakṛto 'pi yo 'tra saṃbhāvyate jyautiṣikasya so 'jñaiḥ/ // 84 //
+dosaḥ pratisyāyakṛto 'pi yo 'tra saṃbhāvyate jyautiṣikasya so 'jñaiḥ/ 84 //
 
 śāstraśarīram abudhvā bahudhā jalpanti yady api nānumatam//  
-kāṇānāṃ viṣayagataḥ prājño nimilayen netram/ // 85 //
+kāṇānāṃ viṣayagataḥ prājño nimilayen netram/ 85 //
 
 evaṃ vivāhasamaye gamane praveśe kāryeṣu maṅgalayuteṣv athavā pareṣu//  
-doṣaṃ kuśikṣitakudaivavido vadanti rāgeṇa vā paṭudhiyo namo 'stu tebhyaḥ/ // 86 //
+doṣaṃ kuśikṣitakudaivavido vadanti rāgeṇa vā paṭudhiyo namo 'stu tebhyaḥ/ 86 //
 
 gocaraśuddhāv induṃ kanyāyā yatnataḥ śubhaṃ vīkṣya//  
-tigmakiraṇaś ca puṃsaḥ śeṣair avarṇair api vivāhaḥ/ // 87 //
+tigmakiraṇaś ca puṃsaḥ śeṣair avarṇair api vivāhaḥ/ 87 //
 
 na sakalaguṇasaṃpal labhyate 'lpair ahobhir bahutaraguṇayogaṃ yojayet maṅgaleṣu//  
-prabhavati na hi doṣo bhūribhāve guṇānāṃ salilalava ivāgneḥ saṃpradīptendhanasya/ // 88 //
+prabhavati na hi doṣo bhūribhāve guṇānāṃ salilalava ivāgneḥ saṃpradīptendhanasya/ 88 //
 
 guṇaśatam api doṣaḥ kaścid eko 'pi vṛddhaḥ kṣapayati yadi nānyat tadvirodhiguṇo 'sti/  
 ghaṭam api paripūrṇaṃ pañcagavyasya śaktyā malinayati surāyā bindur eko 'pi sarvam// 89 //

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_ahorAtravratacaityasevAnuzaMsAvadAna
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ahorAtravratacaityasevAnuzaMsAvadAna.xml
-source_edition: R. Handurukande, Three Sanskrit Texts on Caitya Worship ḥ In Relation to the Ahorātravrata, Tokyo 2000 (Studia Philologica Buddhica, Monograph Series, 16).
+source_edition: 'R. Handurukande, Three Sanskrit Texts on Caitya Worship: In Relation to the Ahorātravrata, Tokyo 2000 (Studia Philologica Buddhica, Monograph Series, 16).'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

@@ -331,7 +331,7 @@ L Pramāṇavārttikaṭīkā /// .. .. .. .. .. .. .. .. sarvasyopayogād akār
 
 /// .. .. kiṃtu tayor api bhedasāmānyayor bhedo bhaved yadi / kvacid bhede sāmānye vā asya sāṃkhyasya bhedo 'bhedo vā aikāntiko na hīti saṃbandhaḥ / ekatvavāditvāt parasya bheda aikāntiko nāstīti gamyata evābhedas tu katham aikāntiko nety atra kāraṇam āha / vivekenetyādi / sāmānyaṃ śaktiḥ vyaktayo viśeṣā ity evaṃ bhedena vyavasthānāt\* / yenetyādy ā .. .. ///
 
-/// .. .. .. sāmānyam ity etad yenātmanā vyavasthāpyate yadi .. .. tmanā sāmānyaviśeṣayor bhedās tadā bheda evātyantaṃ yadītyādinā vyācaṣṭe / yam ātmānam iti śaktivyaktyātmakaṃ / tenātmanā sāmānyaviśeṣayor yadi bheda iti saṃbandhaḥ / etad eva sphuṭayann āha yasmād ityādi / tau hi bhedavyasthāpakāv ātmānau tayor iti sāmāny. ///
+1 /// .. .. .. sāmānyam ity etad yenātmanā vyavasthāpyate yadi .. .. tmanā sāmānyaviśeṣayor bhedās tadā bheda evātyantaṃ yadītyādinā vyācaṣṭe / yam ātmānam iti śaktivyaktyātmakaṃ / tenātmanā sāmānyaviśeṣayor yadi bheda iti saṃbandhaḥ / etad eva sphuṭayann āha yasmād ityādi / tau hi bhedavyasthāpakāv ātmānau tayor iti sāmāny. ///
 
 /// bhūtau tau ced vyatirekiṇau parasparabhinnau tadā vyatireka e + + bheda eva / kiṃ kāraṇaṃ svabhāvabhedāt\* / syāt matam avasthāvasthātror bhedavyavasthāpako bhāva eva bhidyate na svabhāva ity āha / svabhāvo hītyādi / svabhāva eva bhāva ity arthaḥ / tathā ceti bhedasāmānyayo{r iti sāmānyaviśeṣayoḥ svātmanau svabhāvabhūtau tau ced vyatirekiṇau paraspa ///
 

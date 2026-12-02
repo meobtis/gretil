@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_avadAnazataka
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_avadAnazataka.xml
-source_edition: 'the following editions: (1) Ed. P.L. Vaidya, Darbhanga 1958 (Buddhist Sanskrit Texts ; 19) and (2) Ed. J.S. Speyer, St. Petersbourg, 2 vols., 1906-1909 (Bibliotheca Buddhica ; 3)'
+source_edition: 'the following editions: (1) Ed. P.L. Vaidya, Darbhanga 1958 (Buddhist Sanskrit Texts; 19) and (2) Ed. J.S. Speyer, St. Petersbourg, 2 vols., 1906-1909 (Bibliotheca Buddhica; 3)'
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
@@ -617,7 +617,9 @@ bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayacchettāraṃ buddhaṃ bhagava
 
 ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca;
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{sonst: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 14.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{sonst: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 14.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani candro nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | atha candraḥ samyaksaṃbuddho janapadacārikāṃ carann anyatamāṃ rājadhānīm anuprāptaḥ | aśrauṣīd rājā kṣatriyo mūrdhābhiṣiktaḥ: candraḥ samyaksaṃbuddho 'smākaṃ vijitam anuprāpta iti | śrutvā ca punar mahatyā rājarddhyā mahatā rājānubhāvena samanvāgato yena candraḥ samyaksaṃbuddhas tenopasaṃkrāntaḥ | upasaṃkramya candrasya samyaksaṃbuddhasya pādau śirasā vanditvaikānte nyaṣīdat\* | ekāntaniṣaṇṇaṃ rājānaṃ kṣatriyaṃ mūrdhābhiṣiktaṃ candraḥ samyaksaṃbuddho bodhikarakair dharmaiḥ samādāpayati |
 
@@ -646,7 +648,9 @@ ekasamūhenoktavantaḥ: ehy ehi bhagavan, svāgataṃ bhagavata iti | tato bhag
 
 tato bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayacchettāraṃ buddhaṃ bhagavantaṃ papracchuḥ: āścaryaṃ bhadanta yāvad ebhir brāhmaṇair bhagavantam āgatya satyadarśanaṃ kṛtam\*, anekaiś ca prāṇiśatasahasrair mahān prasādo 'dhigata iti | bhagavān āha: tathāgatenaitāni bhikṣavaḥ pūrvam anyāsu jātiṣu karmāṇi kṛtāny upacitāni labdhasaṃbhārāṇi pariṇatapratyayāni oghavat pratyupasthitāny avaśyaṃbhāvīni | mayaitāni karmāṇi kṛtāny upacitāni | ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca;
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 15.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 15.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani indradamano nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | sa janapadacārikāṃ carann anyatamāṃ rājadhānīm anuprāptaḥ | sā rājadhānī tīrthikāvaṣṭabdhā | aśrauṣīd anyatamo rājā kṣatriyo mūrdhābhiṣiktaḥ: indradamanaḥ samyaksaṃbuddho 'smākaṃ vijitam anuprāpta iti | śrutvā ca punar mahatyā rājarddhyā mahatā rājānubhāvena samanvāgato yenendradamanaḥ samyaksaṃbuddhas tenopasaṃkrāntaḥ | upasaṃkramya bhagavata indradamanasya samyaksaṃbuddhasya pādau śirasā vanditvaikānte niṣaṇṇaḥ |
 
@@ -678,7 +682,9 @@ bhikṣavo bhagavataḥ pūjāṃ dṛṣṭvā saṃśayajātā buddhaṃ bhaga
 
 na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca;
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 16.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 16.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani ratnaśailo nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | sa janapadacārikāṃ carann anyatamāṃ rājadhānīm anuprāptaḥ | tasyāṃ ca rājadhānyāṃ dharmabuddhir nāma rājā rājyaṃ kārayati tasyāṃ ca rājadhānyāṃ mahatī ītiḥ | tatas tena rājñā ītipraśamanahetor bhagavān śrāvakasaṃghatraimāsye bhaktenopanimantritaḥ |trāyāṇāṃ māsānām atyayena sā ītiḥ praśāntā | tato rājño nāgaraiś cāvarjitamānasais tathāgatasya saśrāvakasaṃghasya pañcavārṣikaṃ kṛtam\* | āha ca:
 
@@ -747,7 +753,9 @@ bhagavān āha: evam etad ānanda, evam etat | nāhetvapratyayam ānanda tathāg
 
 bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayānāṃ chettāraṃ buddhaṃ bhagavantaṃ papracchuḥ: kāni bhadanta bhagavatā kuśalamūlāni kṛtāni yeṣām ayam anubhāva iti | bhagavān āha: tathāgatenaitāni bhikṣavaḥ pūrvam anyāsu jātiṣu karmāṇi kṛtāny upacitāni labdhasaṃbhārāṇi pariṇatapratyayāni oghavat pratyupasthitāny avaśyaṃbhāvīni | mayaitāni karmāṇi kṛtāny upacitāni | ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca;
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 17.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 17.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani prabodhano nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | sa janapadacārikāṃ carann anyatamāṃ rājadhānīm anuprāptaḥ | atha rājña udyānaṃ sarvakuśalasaṃpannaṃ babhūva | atha sa bhagavāṃs tad udyānaṃ praviśya rājānugrahārtham anyatamaṃ vṛkṣam upaniśritya niṣaṇṇaḥ | tataḥ saṃstaraṃ prajñapya tejodhātuṃ samāpannaḥ | atha rājā kṣatriyo mūrdhābhiṣiktaḥ strīmayena tūryeṇa vādyamānenodyānaṃ praviṣṭaḥ | atha sa rājā tad udyānam anuvicaran dadarśa bhagavantaṃ prabodhanaṃ samyaksaṃbuddhaṃ prāsādikaṃ prasādanīyaṃ śāntamānasaṃ parameṇa cittadamavyupaśamena samanvāgataṃ suvarṇayūpam iva śriyā jvalantam\* | dṛṣṭvā ca punaḥ prasādajātaḥ sa rājā sāntaḥpuro vividhena vādyena vādyamānena bhagavantaṃ tataḥ samādheḥ prabodhayāmāsa, praṇītena cāhareṇa pratipāditavān\*, anuttarāyāṃ ca samyaksaṃbodhau kṛtavān\* ||
 
@@ -776,7 +784,9 @@ bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayānāṃ chettāraṃ buddhaṃ 
 
 jātiṣu karmāṇi kṛtāny upacitāni labdhasaṃbhārāṇi pariṇatapratyayāni oghavat pratyupasthitāny avaśyaṃbhāvīni | mayaitāni karmāṇi kṛtāny upacitāni | ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca;
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 18.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 18.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani indradhvajo nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | sa janapadacārikāṃ carann anyatamāṃ rājadhānīm anuprāptaḥ | tasyāṃ rājadhānyāṃ brāhmaṇo vedavedāṅgapārago rājño 'grāsanikaḥ | athendradhvajaḥ samyaksaṃbuddhāḥ pūrvāhṇe nivāsya pātracīvaram ādāya tāṃ rājadhānīṃ piṇḍāya prāvikṣat\* | adrākṣīt sa brāhmaṇa indradhvajaṃ samyaksaṃbuddhaṃ dvātriṃśatā mahāpuruṣalakṣaṇaiḥ samalaṃkṛtam aśītyā cānuvyaṃjanair virājitagātraṃ vyāmaprabhālaṃkṛtaṃ sūryasahasrātirekaprabhaṃ jaṅgamam iva ratnaparvataṃ samantato bhadrakam\* |
 
@@ -802,7 +812,9 @@ tato bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayacchettāraṃ buddhaṃ bh
 
 bhagavān āha: tathāgatenaivaitāni bhikṣavaḥ pūrvam anyāsu jātiṣu karmāṇi kṛtāny upacitāni labdhasaṃbhārāṇi pariṇatapratyayāni oghavat pratyupasthitāny avaśyaṃbhāvīni | mayaitāni karmāṇi kṛtāny upacitāni | ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca |
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 19.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 19.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani kṣemaṃkaro nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | sa janapadacārikāṃ carann anyatamāṃ rājadhānīm anuprāptaḥ | aśrauṣīd rājā kṣatriyo mūrdhābhiṣiktaḥ: kṣemaṃkaraḥ samyaksaṃbuddho janapadacārikāṃ carann asmākaṃ rājadhānīm anuprāpta iti | śrutvā ca mahatyā rājarddhyā mahatā rājānubhāvena samanvāgataḥ | yena bhagavān kṣemaṃkaraḥ samyaksaṃbuddhas tenopasaṃkrāntaḥ | upasaṃkramya kṣemaṃkarasya samyaksaṃbuddhasya pādau śirasā vanditvaikānte niṣaṇṇaḥ | ekānte niṣaṇṇaṃ rājānaṃ kṣatriyaṃ mūrdhābhiṣiktam kṣemaṃkaraḥ samyaksaṃbuddho bodhikarakair dharmaiḥ samādāpayati | atha sa rājā labdhaprasādaḥ kṣemaṃkaraṃ samyaksaṃbuddhaṃ rājakule nimantrya śatarasenāhāreṇa pratipādayāmāsa | śatasāhasreṇa ca vastreṇācchādayāmāsa | parinirvṛtasya ca samantayojanaṃ stūpaṃ kāritavān krośam uccatvena ||
 
@@ -858,7 +870,9 @@ bhagavān āha: evam etad ānanda, evam etat | nāhetvapratyayam ānanda tathāg
 
 bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayacchettāraṃ buddhaṃ bhagavantaṃ papracchuḥ: paśya bhagavan yāvad anena gṛhapatinā bhagavān saśrāvakasaṃgho divyamānuṣībhir ṛddhibhir abhyarcita iti || bhagavān āha: tathāgatenaivaitāni bhikṣavaḥ pūrvam anyāsu jātiṣu karmāṇi kṛtāny upacitāni labdhasaṃbhārāṇi pariṇatapratyayāni oghavat pratyupasthitāny avaśyaṃbhāvīni | mayaitāni karmāṇi kṛtāny upacitāni | ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca;
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 20.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 20.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani pūrṇo nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | atha pūrṇaḥ samyaksaṃbuddho janapadacārikāṃ carann anyatamāṃ rājadhānīm anuprāptaḥ | aśrauṣīd rājā kṣatriyo mūrdhābhiṣiktaḥ: pūrṇaḥ samyaksaṃbuddho janapadacārikāṃ carann asmākaṃ rājadhānīm anuprāpta iti | śrutvā ca punar mahatyā rājarddhyā mahatā rājānubhāvena samanvāgato yena bhagavān pūrṇaḥ samyaksaṃbuddhas tenopasaṃkrāntaḥ | upasaṃkramya pūrṇasya samyaksaṃbuddhasya pādau śirasā vanditvaikānte niṣaṇṇaḥ |
 
@@ -1002,7 +1016,9 @@ yāvat pitrānujñātaḥ keśaśmaśru avatārya kāṣāyāṇi vastrāṇy ā
 
 atha bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayacchettāraṃ buddhaṃ bhagavantaṃ papracchuḥ: kāni bhadanta daśaśirasā karmāṇi kṛtāni, yena mātuḥ kukṣau nopapannaḥ, padma upapanna iti || bhagavān āha: daśaśirasaiva bhikṣavaḥ karmāṇi kṛtāny upacitāni labdhasaṃbhārāṇi pariṇatapratyayāni oghavat pratyupasthitāny avaśyaṃbhāvīni | daśaśirasā karmāṇi kṛtāny upacitāni ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca |
 
-na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 24.1 ||
+na praṇaśyanti karmāṇi kalpakoṭiśatair api | \*{auch: karmāṇy api kalpaśatair api |}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 24.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani ekanavate kalpe vipaśyī nāma samyaksaṃbuddho loka udapādi tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\* | sa bandhumatīṃ rājadhānīm upaniśritya viharati | atha vipaśyī samyaksaṃbuddhaḥ pūrvāhṇe nivāsya pātracīvaram ādāya bhikṣugaṇaparivṛto bhikṣusaṃghapuraskṛto bandhumatīṃ rājadhānīṃ piṇḍāya prāvikṣat\* | anyataraś ca sārthavāhaḥ padmam ādāya vīthīṃ pratipannaḥ | athāsau paśyati vipaśyinaṃ samyaksaṃbuddhaṃ dvātriṃśatā mahāpuruṣalakṣaṇaiḥ samalaṃkṛtam aśītyānuvyañjanair virājitagātraṃ vyāmaprabhālaṃkṛtaṃ sūryasahasrātirekaprabhaṃ jaṅgamam iva ratnaparvataṃ samantato bhadrakam\* |
 
@@ -1119,7 +1135,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 27.1 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇaś ca duḥkhārṇavapāram asmi || 27.2 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇaś ca duḥkhārṇavapāram asmi || 27.2 ||
 
 naravarendra narāmarapūjita vigatajanmajarāmaraṇāmayam\* | (Speyer: vigatajanmajarāmaraṇāmaya) bhavasahasrasudurlabhadarśana saphalam adya mune tava darśanam\* || 27.3 || iti
 
@@ -1317,7 +1335,9 @@ buddho bhagavān satkṛto gurukṛto mānitaḥ pūjito rājabhī rājamātrair
 
 bhagavān āha: tathāgatenaivaitāni bhikṣavaḥ pūrvam anyāsu jātiṣu karmāṇi kṛtāny upacitāni labdhasaṃbhārāṇi pariṇatapratyayāni oghavat pratyupasthitāny avaśyaṃbhāvīni | mayaitāni karmāṇi kṛtāny upacitāni | ko 'nyaḥ pratyanubhaviṣyati? na bhikṣavaḥ karmāṇi kṛtāny upacitāni bāhye pṛthivīdhātau vipacyante, nābdhātau, na tejodhātau, na vāyudhātau, api tūpātteṣv eva skandhadhātvāyataneṣu karmāṇi kṛtāni vipacyante śubhāny aśubhāni ca;
 
-na praṇaśyanti karmāṇy api kalpaśatair api | \*{auch: karmāṇi kalpakoṭiśatair api|}\* sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 31.1 ||
+na praṇaśyanti karmāṇy api kalpaśatair api | \*{auch: karmāṇi kalpakoṭiśatair api|}\*
+
+sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām\* || 31.1 ||
 
 bhūtapūrvaṃ bhikṣavo 'tīte 'dhvani vārāṇasyāṃ nagaryāṃ padmako nāma rājā rājyaṃ kārayati ṛddhaṃ ca sphītaṃ ca kṣemaṃ ca subhikṣaṃ ca ākīrṇabahujanamanuṣyaṃ ca praśāntakalikalahaḍimbaḍamaraṃ taskararogāpagataṃ śālīkṣugomahiṣīsaṃpannam akhilam akaṇṭakam (Speyer: akaṇṭhakam) ekaputram iva rājyaṃ kārayati | sa ca rājā śrāddho bhadraḥ kalyāṇāśaya ātmahitaparahitapratipannaḥ kāruṇiko mahātmā dharmakāmaḥ prajāvatsalaḥ sarvapradaḥ sarvaparityāgī niḥsaṅgaparityāgī ca mahatī tyāge vartate | tasmiṃś ca samaye vārāṇasyāṃ kālavaiṣamyād dhātuvaiṣamyād vā vyādhir utapannaḥ | prāyaḥ satvānāṃ pāṇḍurogaḥ saṃvṛttaḥ | tato rājñā tān dṛṣṭvā kāruṇikam utpāditam: mayā hy eṣāṃ paritrāṇaṃ karaṇīyaṃ cikitsā ceti | tataḥ sa rājā sarvaviṣayanivāsino vaidyān saṃnipātya teṣāṃ satvānāṃ nidānam āśayānuśayaṃ copalakṣya
 
@@ -1743,7 +1763,9 @@ svakeśasaṃchannamukhī digambarā susūkṣmasūcīsadṛśānanā kṛśā |
 nagnā svakeśasaṃchannā asthiyantravaducchritā |  
 kapālapāṇinī ghorā krandantī paridhāvati || 42.2 ||
 
-bubhukṣayā pipāsayā krāntā vyasanapīḍitā | \*{sonst: pipāsayā klānta vyasanapīḍitā}\* ārtasvaraṃ krandamānā duḥkhāṃ vindanti vedanām\* || 42.3 ||
+bubhukṣayā pipāsayā krāntā vyasanapīḍitā | \*{sonst: pipāsayā klānta vyasanapīḍitā}\*
+
+ārtasvaraṃ krandamānā duḥkhāṃ vindanti vedanām\* || 42.3 ||
 
 kiṃ tayā prakṛtaṃ pāpaṃ martyaloke sudāruṇam\* | yena evaṃvidhaṃ duḥkham anubhavati bhayānakam\* || 42.4 || iti
 
@@ -1779,7 +1801,9 @@ etam ārthaṃ buddhaṃ bhagavantaṃ pṛccha | sa te asmākīnāṃ karmaplot
 
 tena khalu punaḥ samayena bhagavān pratisaṃlayanād vyutthāya catasṛṇāṃ parṣadāṃ madhuramadhuraṃ dharmaṃ deśayati kṣaudraṃ madhv ivāneḍakam\* | anekaśatā ca parṣad bhagavataḥ sakāśān {madhura}madhuraṃ dharmaṃ śṛṇoty anijyamānair indriyaiḥ | tato buddhā bhagavantaḥ pūrvālāpinaḥ priyālāpinaḥ ehīti svāgatavādinaḥ smitapūrvaṃgamāś ca | tatra bhagavān āyuṣmantaṃ mahāmaudgalyāyanam idam avocat\*: ehi maudgalyāyana svāgataṃ te, kutas tvam etarhy āgacchasīti | maudgalyāyana āha: āgacchāmy ahaṃ bhadanta pretacārikāyāḥ | tatrāhaṃ pretīm adrākṣaṃ dagdhasthūṇāsadṛśīṃ nagnāṃ svakeśasaṃchannāṃ sūcīchidropamamukhīṃ parvatopamakukṣim ādīptāṃ pradīptāṃ prajvalitām ekajvālībhūtām ārtasvaraṃ krandantīṃ duḥkhāṃ tīvrāṃ kharāṃ kaṭukām amanāpāṃ vedanāṃ vedayamānām\* | darśanamātreṇa cāsyā nadyudapānāni śuṣyanti | yadā devo varṣati, tadā tasyā upari savisphuliṅgam aṅgāravarṣaṃ patati, durgandhāṃ paramadurgandhāṃ varcaḥsadṛśāṃ ca varcāhārāṃ tad api kṛcchreṇāsādayantīm\* | āha ca:
 
-{nagnā svakeśasaṃchannā asthiyantravaducchritā |} ārtasvaraṃ krandamānā duḥkhāṃ vindati vedanām\* || 44.1 ||
+{nagnā svakeśasaṃchannā asthiyantravaducchritā |}
+
+ārtasvaraṃ krandamānā duḥkhāṃ vindati vedanām\* || 44.1 ||
 
 yena hi varcadhānāni tena dhāvati duḥkhitā |  
 varcaḥ pāsyāmi bhokṣye ca tac ca duḥkhena labhyate || 44.2 ||
@@ -2141,7 +2165,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 53.5 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇā ca duḥkhārṇavapāram asmi || 53.6 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇā ca duḥkhārṇavapāram asmi || 53.6 ||
 
 naravarendra narāmarapūjita vigatajanmajarāmaraṇāmayaṃ | bhavasahasrasudurlabhadarśana saphalam adya mune tava darśanam\* || 53.7 || iti
 
@@ -2205,7 +2231,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 54.7 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇā ca duḥkhārṇavapāram asmi || 54.8 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇā ca duḥkhārṇavapāram asmi || 54.8 ||
 
 naravarendra narāmarapūjita  
 vigatajanmajarāmaraṇāmayaṃ |  
@@ -2246,7 +2274,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 55.1 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer:suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇā ca duḥkhārṇavapāram asmi || 55.2 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer:suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇā ca duḥkhārṇavapāram asmi || 55.2 ||
 
 naravarendra narāmarapūjita  
 vigatajanmajarāmaraṇāmayaṃ |  
@@ -2290,7 +2320,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 56.2 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇaś ca duḥkhārṇavapāram asmi || 56.3 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇaś ca duḥkhārṇavapāram asmi || 56.3 ||
 
 naravarendra narāmarapūjita  
 vigatajanmajarāmaraṇāmayaṃ |  
@@ -2343,7 +2375,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 57.2 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇaś ca duḥkhārṇavapāram asmi || 57.3 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇaś ca duḥkhārṇavapāram asmi || 57.3 ||
 
 naravarendra narāmarapūjita  
 vigatajanmajarāmaraṇāmayaṃ |  
@@ -2392,7 +2426,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 58.3 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇaś ca duḥkhārṇavapāram asmi || 58.4 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇaś ca duḥkhārṇavapāram asmi || 58.4 ||
 
 naravarendra narāmarapūjita  
 vigatajanmajarāmaraṇāmayam\* |  
@@ -2430,7 +2466,9 @@ hy apāyamārgo bahudoṣayuktaḥ |
 apāvṛtā svargagatiḥ supuṇyā  
 nirvāṇamārgaś ca mayopalabdhaḥ || 59.1 ||
 
-tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ tīrṇaś ca duḥkhārṇavapāram asmi || 59.2 ||
+tvadāśrayāc cāptam apetadoṣaṃ mayādya śuddhaṃ suviśuddhacakṣuḥ | (Speyer: suviśuddha cakṣuḥ) prāptaṃ ca śāntaṃ padam āryakāntaṃ
+
+tīrṇaś ca duḥkhārṇavapāram asmi || 59.2 ||
 
 naravarendra narāmarapūjita  
 vigatajanmajarāmaraṇāmayam\* |  

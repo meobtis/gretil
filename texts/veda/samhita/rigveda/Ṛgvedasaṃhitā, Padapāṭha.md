@@ -983,7 +983,9 @@ triḥ | vartiḥ | yātam | triḥ | anu-vrate | jane | triḥ | supra-avye | t
 
 triḥ | naḥ | rayim | vahatam | aśvinā | yuvam | triḥ | devatātā | triḥ | uta | avatam | dhiyaḥ | triḥ | saubhaga-tvam | triḥ | uta | śravāṃsi | naḥ | triḥ-stham | vām | sūre | duhitā | ruhat | ratham // 1,34.5 //
 
-triḥ | naḥ | aśvinā | divyāni | bheṣajā | triḥ | pārthivān | triḥ | oṃ iti | dattam | at-bhyaḥ | omānam | śam-yoḥ | mamakāya | sūnave | tri-dhātu | śamar | vahatam | śubhaḥ | patī iti // 1,34.6 //
+triḥ | naḥ | aśvinā | divyāni | bheṣajā | triḥ | pārthivān | triḥ | oṃ iti | dattam | at-bhyaḥ | omānam | śam-yoḥ | mamakāya | sūnave | tri-dhātu | śamar | vahatam | śubhaḥ | patī
+
+iti // 1,34.6 //
 
 //4//.
 
@@ -2769,9 +2771,13 @@ amī iti | ye | devaḥ | sthana | triṣu | ā | rocane | divaḥ | kat | vaḥ
 
 -1:7/21- kat | vaḥ | ṛtasya | dharṇasi | kat | varuṇasya | cakṣaṇam | kat | aryamṇaḥ | mahaḥ | pathā | ati | krāmema | duḥ-ḍhyaḥ | vittam | me | asya | rodasī iti // 1,105.6 //
 
-aham | saḥ | asmi | yaḥ | purā | sute | vadāmi | kāni | cit | tam | mā | vyanti | ādhyaḥ | vṛkaḥ | na | tṛṣṇa-jam | mṛgam | vittam | me | asya | rodasī iti // 1,105.7 //
+aham | saḥ | asmi | yaḥ | purā | sute | vadāmi | kāni | cit | tam | mā | vyanti | ādhyaḥ | vṛkaḥ | na | tṛṣṇa-jam | mṛgam | vittam | me | asya | rodasī
 
-sam | mā | tapanti | abhitaḥ sapatnīḥ-iva | parśavaḥ | mūṣaḥ | na | śiśnā | vi | adanti | mā | ādhyaḥ | stotāram | te | śata-krato itiśata-krato | vittam | me | asya | rodasī iti // 1,105.8 //
+iti // 1,105.7 //
+
+sam | mā | tapanti | abhitaḥ sapatnīḥ-iva | parśavaḥ | mūṣaḥ | na | śiśnā | vi | adanti | mā | ādhyaḥ | stotāram | te | śata-krato itiśata-krato | vittam | me | asya | rodasī
+
+iti // 1,105.8 //
 
 amī iti | ye | sapta | raśmayaḥ | tatra | me | nābhiḥ | ātatā | tritaḥ | tat | veda | āptyaḥ | saḥ | jāmi-tvāya | rebhati | vittam | me | asya | rodasī iti // 1,105.9 //
 
@@ -11643,7 +11649,9 @@ viśaḥ-viśaḥ | īḍyam | adhvareṣu | adṛpta-kratum | aratim | yuvatyo�
 
 aruṣasya | duhitarā | virūpeitivi-rūpe | stṛ-bhiḥ | anyā pipiśe | sūraḥ | anyā | mithaḥ-turā | vicarantī itivi-carantī | pāvake iti | manma | śrutam | nakṣata | ṛcyamāneiti // 6,49.3 //
 
-pra | vāyum | accha | bṛhatī | manīṣā | bṛhat-rayim | viśva-vāram | ratha-prām | dyutad-yāmā | ni-yutaḥ | patyamānaḥ | kaviḥ | kavim | iyakṣasi | prayajyo itipra-yajyo // 6,49.4 //
+pra | vāyum | accha | bṛhatī | manīṣā | bṛhat-rayim | viśva-vāram | ratha-prām | dyutad-yāmā | ni-yutaḥ | patyamānaḥ | kaviḥ | kavim | iyakṣasi | prayajyo
+
+itipra-yajyo // 6,49.4 //
 
 saḥ | me | vapuḥ | chadayat | aśvinoḥ | yaḥ | rathaḥ | virukmān | manasā | yujānaḥ | yena | narā | nāsatyā | iṣayadhyai | vartiḥ | yāthaḥ | tanayāya | tmane | ca // 6,49.5 //
 
@@ -14095,7 +14103,8 @@ tam | ā | naḥ | arkam | amṛtāya | juṣṭam | ime | dhāsuḥ | amṛtās
 
 saḥ | hi | śuciḥ | śata-patraḥ | saḥ | śundhyuḥ | hiraṇya-vāśīḥ | iṣiraḥ | svaḥ-sāḥ | bṛhaspatiḥ | saḥ | su-āveśaḥ | ṛṣvaḥ | puru | sakhi-bhyaḥ | āsuti m | kariṣṭhaḥ // 7,97.7 //
 
-devī | devasya | rodasī iti | janitrī iti | bṛhaspatim | vāvṛdhatur mahitvā | dakṣāyyāya dakṣatā sakhāyahk karad brahmaṇe sutarāsugādhā // 7,97.8 //
+devī | devasya | rodasī iti | janitrī iti | bṛhaspatim | vāvṛdhatur mahitvā | dakṣāyyāya  
+dakṣatā sakhāyahk karad brahmaṇe sutarāsugādhā // 7,97.8 //
 
 iyam | vām | brahmaṇaḥ | pate | su-vṛktiḥ | brahma | indrāya | vajriṇe | akāri | aviṣṭam | dhiyaḥ | jigṛtam | puram-dhīḥ | jajastam | aryaḥ | vanuṣām | arātīḥ // 7,97.9 //
 

@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_samantabhadra-AptamImAMsA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_samantabhadra-AptamImAMsA.xml
 author: Samantabhadra
-source_edition: 'of Gajādhara Lal Jain. Benares : Jain Siddhant Prakashini Sanstha, 1914.'
+source_edition: 'of Gajādhara Lal Jain. Benares: Jain Siddhant Prakashini Sanstha, 1914.'
 contributors:
 - 'data entry: Diwakar Acharya'
 - 'contribution to GRETIL: Diwakar Acharya'

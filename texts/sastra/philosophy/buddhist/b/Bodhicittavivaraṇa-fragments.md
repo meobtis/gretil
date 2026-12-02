@@ -67,8 +67,4 @@ bhidyante bahudhā loka upāyair bahubhiḥ punaḥ // 98 //
 gambhīrottānabhedena kva cid vobhayalakṣaṇā |  
 binnāpi deśanābhinnā śūnyatādvayalakṣanā // 99 //
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 Copyright (C) 2003 by Chr. Lindtner - Denmark
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

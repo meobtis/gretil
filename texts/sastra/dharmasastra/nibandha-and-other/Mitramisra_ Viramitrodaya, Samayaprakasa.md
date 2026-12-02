@@ -7,9 +7,8 @@ script: iast
 language: sa
 gretil_id: mvir_sau
 source_url: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/4_dharma/smrti/mvir_sau.htm
-source_edition: Based on the ed. by Vishnu Prasada Bhandari, Benares 1935
+source_edition: Vishnu Prasada Bhandari (ed.), Benares 1935 (Chowkhamba Sanskrit Series; 30, XIII)
 contributors:
-- Based on the ed. by Vishnu Prasada Bhandari, Benares 1935
 - Input by members of the Sansknet project
 licence: GRETIL legacy reference
 keywords:

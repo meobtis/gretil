@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_ruyyaka-alaMkArasarvasva
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ruyyaka-alaMkArasarvasva.xml
 author: Ruyyaka
-source_edition: 'S.S. Janaki: Alamkara-sarvasva of Ruyyaka, with Sanjivani Commentary of Vidyacakravartin - Text and Study, Delhi : Meharchand Lachhmandas 1965'
+source_edition: 'S.S. Janaki: Alamkara-sarvasva of Ruyyaka, with Sanjivani Commentary of Vidyacakravartin - Text and Study, Delhi: Meharchand Lachhmandas 1965'
 contributors:
 - 'data entry: members of the Sansknet Project'
 - 'contribution to GRETIL: members of the Sansknet Project'
@@ -335,7 +335,7 @@ pāyādavyācceti tu tiṅantāpekṣayā ita ityapāyaviśeṣaṇatvena paryav
 punaruktavadābhāso yatretyevaṃ hi saṃskriyā /  
 alaṅkāryaikanidhnatvavyaktye samupāśritā //
 
-atha śabdapaunaruktyaprastāvāya sūtramśabdapaunaruktyaṃ vyañjanamātrapaunaruktyaṃ svaravyañjanasamudāyapaunaruktyaṃ ca / atrādyaṃ padamuddeśyaṃ caramaṃ tu dvayaṃ vidheyam / śabdapaunaruktayaṃ vyañjanamātraniṣṭatayā, svaravyañjanasamudāyaniṣṭhatayā ca dviprakāramityarthaḥ / nanu kevalasvarapaunaruktyasya kiṃ vṛttamityata āha-alaṅkāraprastāva ityādi / alaṅkāro hi vicchrittiḥ, tatprastāve kevalasvarapaunaruktyama cārutvāt na gaṇanāmarhatīti bhāvaḥ / tatra vyañjanamātramadhikṛtya sūtram-
+atha śabdapaunaruktyaprastāvāya sūtram- śabdapaunaruktyaṃ vyañjanamātrapaunaruktyaṃ svaravyañjanasamudāyapaunaruktyaṃ ca / atrādyaṃ padamuddeśyaṃ caramaṃ tu dvayaṃ vidheyam / śabdapaunaruktayaṃ vyañjanamātraniṣṭatayā, svaravyañjanasamudāyaniṣṭhatayā ca dviprakāramityarthaḥ / nanu kevalasvarapaunaruktyasya kiṃ vṛttamityata āha-alaṅkāraprastāva ityādi / alaṅkāro hi vicchrittiḥ, tatprastāve kevalasvarapaunaruktyama cārutvāt na gaṇanāmarhatīti bhāvaḥ / tatra vyañjanamātramadhikṛtya sūtram-
 
 **saṅkhyāniyame pūrvaṃ chekānuprāsaḥ // 4 //**
 
@@ -367,7 +367,7 @@ itthaṃ varṇālaṅkāro dvidhā darśitaḥ //
 
 atha śabdālaṅkāraprastāvaḥ / tatra yamakalakṣaṇāya sūtram /
 
-**svaravyañjanasamudāyapaunaruktyaṃ yamakam // 6 //** 
+**svaravyañjanasamudāyapaunaruktyaṃ yamakam // 6 //**
 
 svaravyañjanātmakasya śabdasamudāyasya yattenaiva rūpeṇa punarvacanaṃ tadyamanādyamakam / tasya pādāvṛttyardhāvṛttādayo bhedāścirantanaireva bahudhā prapañcitāḥ / te kāvyagaḍubhūtā iti nehapratanyante / kintu sarveṣāmevaiṣāṃ bhedānāmetadvaicitryatrayam āvahatīti abhiprāyeṇāha-atra kacidbhinnārthetyādi / yamyamānayoḥ samudāyayordvayorapi kacidbhinnārthatā, kvacidanarthakatakā, kvacidekasasyārtha vattvamaparasya anarthakatvamiti kroḍīkṛtasakalaviśeṣametadbhedatrayam /
 

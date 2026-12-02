@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_divyAvadAna
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_divyAvadAna.xml
-source_edition: L. Vaidya, Mithila 1959 (Buddhist Sanskrit Texts ; 20)
+source_edition: L. Vaidya, Mithila 1959 (Buddhist Sanskrit Texts; 20)
 contributors:
 - 'data entry: Kensuke Okamoto'
 - 'contribution to GRETIL: Kensuke Okamoto'

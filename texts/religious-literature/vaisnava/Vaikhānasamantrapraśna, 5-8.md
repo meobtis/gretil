@@ -24,11 +24,11 @@ keywords:
 
 Śrī-vaikhānasa-mantra-praśnāṣṭake Pañcama praśna prārambhaḥ
 
-5.1.1.1 hariḥ oṃ príyátāṃ bhágavān viṣṇus sarvá-deveśvaró hariḥ śrīvatsāṅkás[\*1] sahasrākṣas sahásra-caraṇás tathā 5.1.1.2 jitán te puṇḍarīkākṣa namás te viśva-bhā́vana námas te 'stú hr̥ṣīkeśa mahā́-puruṣa pū́rva-ja 5.1.1.3 bhávantu sárvāḥ[\*2] puṇyākhyā nimíttāś śobhanā́nvitāḥ tvat-prasādā́d vayaṃ viṣṇo tavá dāsās samā́gatāḥ 5.1.1.4 sādhayāmó vimānaṃ te prasā́daṃ kuru nó bhavān sāhāyyáṃ sárva-bhr̥tyās te kurvántu tava śā́sanāt 5.1.1.5 śāntá-vīśā́ri-bhūtādīn[\*3] visŕ̥jāsmābhir éva tu anapāyī́ prayātv agre chitvā́ vighnaṃ punáḥ-punaḥ [\*1] Irregular bahu-vrīhi accentuation. cf. A Vedic Grammar for Students, A.A. MacDonell, page 455a. [\*2] Underlined syllables receive a “double svarita,” two parallel vertical lines above the syllable, in the published text. [\*3] cf. Kāśyapa Jñāna Kāṇḍaḥ, chapter 34, vīśa-hīne ripu-vr̥ddhiḥ.
+5.1.1.1 hariḥ oṃ príyátāṃ bhágavān viṣṇus sarvá-deveśvaró hariḥ śrīvatsāṅkás[\*1] sahasrākṣas sahásra-caraṇás tathā 5.1.1.2 jitán te puṇḍarīkākṣa namás te viśva-bhā́vana námas te 'stú hr̥ṣīkeśa mahā́-puruṣa pū́rva-ja 5.1.1.3 bhávantu sárvāḥ[\*2] puṇyākhyā nimíttāś śobhanā́nvitāḥ tvat-prasādā́d vayaṃ viṣṇo tavá dāsās samā́gatāḥ 5.1.1.4 sādhayāmó vimānaṃ te prasā́daṃ kuru nó bhavān sāhāyyáṃ sárva-bhr̥tyās te kurvántu tava śā́sanāt 5.1.1.5 śāntá-vīśā́ri-bhūtādīn[\*3] visŕ̥jāsmābhir éva tu anapāyī́ prayātv agre chitvā́ vighnaṃ punáḥ-punaḥ [\*1] Irregular bahu-vrīhi accentuation. cf. A Vedic Grammar for Students, A.A. MacDonell, page 455a. [\*2] Underlined syllables receive a “double svarita,” two parallel vertical lines above the syllable, in the published text. [\*3] cf. Kāśyapa Jñāna Kāṇḍaḥ, chapter 34, vīśa-hīne ripu-vr̥ddhiḥ.
 
-5.1.2.1 pŕ̥ṣṭhe ca nándako yātu gadā́ vāmaṃ surákṣatu śaṅkha-śaktītáre pārśve yatétāṃ kārya-síddhaye 5.1.2.2 śéṣā gacchántu cāsmābhiḥ prasā́dāt tava sárvaśaḥ tvat-prasādā́d vayaṃ vīra karíṣyāmó gr̥háṃ tava 5.1.2.3 yáthopaláṃ dahat sūrya-tanúm uṣṇatvam ā́śritaḥ[\*4] táthā vayáṃ hi tvad-vīryā́c chuśrū́ṣām anupālaya 5.1.2.4 asti cét káruṇā tvattáś cāsmā́kaṃ dāsa-kármaṇām anumantā́ bhava prītas sarvé yācāmahé vayam 5.1.2.5 índraś śatá-kratur vīrás sarvá-rājaś śacī́-patiḥ príyátā́ṃ bhágavān viṣṇuḥ sarvá-loka-śubhá-pradaḥ [\*4] The published text gives the following variant which I have translated in the English: yáthopaláṃ dáhyate sūryād anúṣṇám uṣṇatvam ā́śritam.
+5.1.2.1 pŕ̥ṣṭhe ca nándako yātu gadā́ vāmaṃ surákṣatu śaṅkha-śaktītáre pārśve yatétāṃ kārya-síddhaye 5.1.2.2 śéṣā gacchántu cāsmābhiḥ prasā́dāt tava sárvaśaḥ tvat-prasādā́d vayaṃ vīra karíṣyāmó gr̥háṃ tava 5.1.2.3 yáthopaláṃ dahat sūrya-tanúm uṣṇatvam ā́śritaḥ[\*4] táthā vayáṃ hi tvad-vīryā́c chuśrū́ṣām anupālaya 5.1.2.4 asti cét káruṇā tvattáś cāsmā́kaṃ dāsa-kármaṇām anumantā́ bhava prītas sarvé yācāmahé vayam 5.1.2.5 índraś śatá-kratur vīrás sarvá-rājaś śacī́-patiḥ príyátā́ṃ bhágavān viṣṇuḥ sarvá-loka-śubhá-pradaḥ [\*4] The published text gives the following variant which I have translated in the English: yáthopaláṃ dáhyate sūryād anúṣṇám uṣṇatvam ā́śritam.
 
-5.1.3.1 agnir agryáḥ pavitrāṇāṃ devā́nām agra-gó hariḥ príyátā́ṃ bhágavān viṣṇus sarvá-bhoktā sukhā́vahaḥ 5.1.3.2 sarva-lokódbhavo viṣṇúr yamó yama-karáḥ prajāḥ príyátā́ṃ dáṇḍa-bhr̥n netā dharmā́tmā dharma-pā́lakaḥ 5.1.3.3 prájā rakṣan vinighnan vai yātúdhānān ajáḥ prabhuḥ nírŕ̥tíḥ príyatāṃ nīlo nīlótpala-dalá[\*5]-prabhaḥ 5.1.3.4 várúṇáḥ prácetā bhagavān vikrámī yajña-pā́lakaḥ ráktāmbará-dharo vīraḥ priyátām prabhur ávyayaḥ 5.1.3.5 vā́yus sarvā́tmako bhadra udā́no javanó marut príyátā́ṃ bhágavān prāṇaś śacī́-pati-sakhā́ prabhuḥ 5.1.3.6 rāja-rājó dhanādhyakṣaḥ kubéro viśravás-sutaḥ príyátā́ṃ nídhí-sáṃyukta īśvárasya sakhā́ prabhuḥ 5.1.3.7 īśas tri-lócanaś śūlī vr̥ṣábha-dhvaja-vā́hanaḥ príyátā́ṃ gáṇa-bhr̥n nityaṃ try-ambáko 'mbara-sánnibhaḥ 5.1.3.8 bráhmā pitā́maho vīro vedá-vaktā vr̥ṣā́-kapiḥ príyátā́ṃ pádma-garbhābho viṣṇú-putro virā́ṭ svarāṭ 5.1.3.9 diṅ-nāgā́ nā́ga-saṅghāś ca sarvā́ś cāntara-dévatāḥ rávy-ādayó grahā bhūtā r̥ṣáyas siddha-cā́raṇāḥ príyátā́ṃ gáṇa-saṃyuktā́ḥ kurvántu ca sahā́yatām [\*5] Text: daḷá
+5.1.3.1 agnir agryáḥ pavitrāṇāṃ devā́nām agra-gó hariḥ príyátā́ṃ bhágavān viṣṇus sarvá-bhoktā sukhā́vahaḥ 5.1.3.2 sarva-lokódbhavo viṣṇúr yamó yama-karáḥ prajāḥ príyátā́ṃ dáṇḍa-bhr̥n netā dharmā́tmā dharma-pā́lakaḥ 5.1.3.3 prájā rakṣan vinighnan vai yātúdhānān ajáḥ prabhuḥ nírŕ̥tíḥ príyatāṃ nīlo nīlótpala-dalá[\*5]-prabhaḥ 5.1.3.4 várúṇáḥ prácetā bhagavān vikrámī yajña-pā́lakaḥ ráktāmbará-dharo vīraḥ priyátām prabhur ávyayaḥ 5.1.3.5 vā́yus sarvā́tmako bhadra udā́no javanó marut príyátā́ṃ bhágavān prāṇaś śacī́-pati-sakhā́ prabhuḥ 5.1.3.6 rāja-rājó dhanādhyakṣaḥ kubéro viśravás-sutaḥ príyátā́ṃ nídhí-sáṃyukta īśvárasya sakhā́ prabhuḥ 5.1.3.7 īśas tri-lócanaś śūlī vr̥ṣábha-dhvaja-vā́hanaḥ príyátā́ṃ gáṇa-bhr̥n nityaṃ try-ambáko 'mbara-sánnibhaḥ 5.1.3.8 bráhmā pitā́maho vīro vedá-vaktā vr̥ṣā́-kapiḥ príyátā́ṃ pádma-garbhābho viṣṇú-putro virā́ṭ svarāṭ 5.1.3.9 diṅ-nāgā́ nā́ga-saṅghāś ca sarvā́ś cāntara-dévatāḥ rávy-ādayó grahā bhūtā r̥ṣáyas siddha-cā́raṇāḥ príyátā́ṃ gáṇa-saṃyuktā́ḥ kurvántu ca sahā́yatām [\*5] Text: daḷá
 
 5.1.0.1 punáḥ punaś śubhá-pradaḥ prabhur náva ca
 
@@ -149,17 +149,17 @@ keywords:
 
 5.1.0.4 marúṭa āvāyahayāmy astv āsanáṃ náva ca
 
-5.1.14.1 āyā́tú bhágavān divyo dāntáś śānto[\*21] janá-priyaḥ várṣíṣṭhás sárva-bhaktānāṃ sarvá-dā dhana-dó varaḥ[\*22] 5.1.14.2 dhārāsu saptasú 5.1.14.3 áto devā́ kánikradaj janúṣam 5.1.14.4 priyatā́ṃ[\*23] medínī devī́ yená śr̥ṅgeṇa códdhr̥tā vīra-patnī́ viśālākṣī tasyā́yaṃ sthāna-nírṇaye ávighnenaíva tam pātvā sādháyemaṃ varā́nane 5.1.14.5 medínī devī́ 5.1.14.6 námo váruṇaḥ 5.1.14.7 akṣaír mā́ dīvyaḥ kr̥ṣim ít kŕ̥ṣásvá vitté rámasva bahu mányamānaḥ[\*24] [\*21] The 1946 published edition gives the variant reading śānto dānto. [\*22] Compare the unusual accents here with 5.1.1.1, príyátāṃ bhágavān viṣṇus. [\*23] Here priyatā́ṃ has only one accent. [\*24] RV 10.34.13ab
+5.1.14.1 āyā́tú bhágavān divyo dāntáś śānto[\*21] janá-priyaḥ várṣíṣṭhás sárva-bhaktānāṃ sarvá-dā dhana-dó varaḥ[\*22] 5.1.14.2 dhārāsu saptasú 5.1.14.3 áto devā́ kánikradaj janúṣam 5.1.14.4 priyatā́ṃ[\*23] medínī devī́ yená śr̥ṅgeṇa códdhr̥tā vīra-patnī́ viśālākṣī tasyā́yaṃ sthāna-nírṇaye ávighnenaíva tam pātvā sādháyemaṃ varā́nane 5.1.14.5 medínī devī́ 5.1.14.6 námo váruṇaḥ 5.1.14.7 akṣaír mā́ dīvyaḥ kr̥ṣim ít kŕ̥ṣásvá vitté rámasva bahu mányamānaḥ[\*24] [\*21] The 1946 published edition gives the variant reading śānto dānto. [\*22] Compare the unusual accents here with 5.1.1.1, príyátāṃ bhágavān viṣṇus. [\*23] Here priyatā́ṃ has only one accent. [\*24] RV 10.34.13ab
 
-5.1.15.1 tátra gā́vaḥ kítava tátra jā́yā tán me ví caṣṭe savitā́yam áryaḥ[\*25] 5.1.15.2 tváṃ vr̥ṣabhas tváṃ purātanas tváṃ vai paurāṇikás tváṃ vaídikas tváṃ cátuś-śr̥ṅgaḥ[\*26] 5.1.15.3 tvā́ṃ evā́ha mánu[r] yokṣye váhasva[\*27] devārthaṃ vī́ra dhuráṃ vī́ras tvám 5.1.15.4 śaúrabheya suréśa-vāhana vī́śasyāṃśa vī́śa-sakha gópate 5.1.15.5 víṣṇor imā́ṃ bhū́miṃ bhavanārthaṃ kr̥ṣasva 5.1.15.6 yúgaṃ yúga-śr̥ṅgaṃ yúñjāmi yógārtham[\*28] 5.1.15.7 ŕ̥ṣiṃ gr̥hṇāmi kraṣṭúṃ múnīnā́ṃ śā́sanāt[\*29] 5.1.15.8 víṣṇur mā́ṃ rakṣatu 5.1.15.9 yé 'smin deśé jīvantáḥ prā́ṇino rakṣā(g)ṃsi bhū́tāḥ. píśācinyo 'nya-devá-yutāś śruṇudhva(g)ṃ sárveśasyedáṃ sthā́naṃ bhávanāya kálpitam 5.1.15.10 gácchantu yathéṣṭam asmā́d rámaṇīyam anyad bhadráṃ vo astu svastí bhavatu 5.1.15.11 hála-kr̥ṣṭā́ diváṃ gacchantu márditā vāyú-lokam. śramā́rtā amártyatām 5.1.15.12 yathā́vac cāhared vīryam 5.1.15.13 sárveṣāṃ cákṣur ādityáḥ príyatā(g)ṃ śubhā́ny eva kriyatā́m daítyārir bhágavān itáḥ [\*25] RV 10.34.13cd Our text differs from the RV in the accentuation of the following words: kitava, jāyā, āyam, and aryaḥ. [\*26] cf. RV 4.58.2; BhP 5.20.15 [\*27] cj RV 8.26.23 [\*28] Text: yógārdham [\*29] The published text gives here as an additional reading at the bottom of the page: (rudram anyaṃ try-ambakam iti marīciḥ). The words “the published text” indicate both the 1946 and 1984 editions.
+5.1.15.1 tátra gā́vaḥ kítava tátra jā́yā tán me ví caṣṭe savitā́yam áryaḥ[\*25] 5.1.15.2 tváṃ vr̥ṣabhas tváṃ purātanas tváṃ vai paurāṇikás tváṃ vaídikas tváṃ cátuś-śr̥ṅgaḥ[\*26] 5.1.15.3 tvā́ṃ evā́ha mánu[r] yokṣye váhasva[\*27] devārthaṃ vī́ra dhuráṃ vī́ras tvám 5.1.15.4 śaúrabheya suréśa-vāhana vī́śasyāṃśa vī́śa-sakha gópate 5.1.15.5 víṣṇor imā́ṃ bhū́miṃ bhavanārthaṃ kr̥ṣasva 5.1.15.6 yúgaṃ yúga-śr̥ṅgaṃ yúñjāmi yógārtham[\*28] 5.1.15.7 ŕ̥ṣiṃ gr̥hṇāmi kraṣṭúṃ múnīnā́ṃ śā́sanāt[\*29] 5.1.15.8 víṣṇur mā́ṃ rakṣatu 5.1.15.9 yé 'smin deśé jīvantáḥ prā́ṇino rakṣā(g)ṃsi bhū́tāḥ. píśācinyo 'nya-devá-yutāś śruṇudhva(g)ṃ sárveśasyedáṃ sthā́naṃ bhávanāya kálpitam 5.1.15.10 gácchantu yathéṣṭam asmā́d rámaṇīyam anyad bhadráṃ vo astu svastí bhavatu 5.1.15.11 hála-kr̥ṣṭā́ diváṃ gacchantu márditā vāyú-lokam. śramā́rtā amártyatām 5.1.15.12 yathā́vac cāhared vīryam 5.1.15.13 sárveṣāṃ cákṣur ādityáḥ príyatā(g)ṃ śubhā́ny eva kriyatā́m daítyārir bhágavān itáḥ [\*25] RV 10.34.13cd Our text differs from the RV in the accentuation of the following words: kitava, jāyā, āyam, and aryaḥ. [\*26] cf. RV 4.58.2; BhP 5.20.15 [\*27] cj RV 8.26.23 [\*28] Text: yógārdham [\*29] The published text gives here as an additional reading at the bottom of the page: (rudram anyaṃ try-ambakam iti marīciḥ). The words “the published text” indicate both the 1946 and 1984 editions.
 
 5.1.0.5 mányamāno bhávanāya kálpita(g)ṃ sapta ca
 
-5.1.16.1 imé bījā́ vrī́hi-yavā́ ruhantūṣṇā́ṃśu-prasādā́t sómenā́rpitā grahaír nirvyā́dhikāś śuddhā́ś śubhā́ bhavantu 5.1.16.2 prároha-bījā́n nírvapāmi bhūmaú yé brahma-sr̥ṣṭā́ dáśa sapta caíva. té vardhitā vr̥ṣṭi-váśena sárve saṃpā́lyamānā hy amŕ̥tena lokā́n 5.1.16.3 saptá grāmyās sáptá cāraṇyakā́ś ca yé gharma-naṣṭā́ himá-varṣa-sr̥ṣṭā́s té vr̥ṣṭi-bhūtā́ hy amŕ̥taṃ rakṣantu 5.1.16.4 dīrṇā́rdra-saṃśuṣká-vivárdhamānā mū́laiḥ phalaíś śā́kais sámr̥ddha[\*30]-rūpaíḥ annéná martyānāṃ[\*31] havíṣā surāṇā́n té vai ruhantā́ṃ tr̥ṇávat paśúbhyaḥ 5.1.16.5 tā́n bhūmi-śuddhyaí nírvapāmi bījā́n devá-sthiti-kā́raṇāya 5.1.16.6 yé vyoma-bhūmy-agni[\*32]-jalásya vāyós sáṃyoga-bhūtā́ḥ práruhanti sárve tā́n daivike śuddhi-kárāya bījā́n nírvapāmi devá-sthiti-kā́raṇāya [\*30] 1946 edition shows the incorrect reading pamr̥ddhaiḥ which was corrected in the 1984 edition. In Telegu script, pa and sa are very similar. [\*31] 1946 text reads martyānṃ. The 1984 text reads martyān, assuming that what appears to be a second r is actually a symbol for final n with one loop broken off. Otherwise as it stands, the 1984 edition would read marrtyā. I have corrected all these unintelligible forms to martyānāṃ, which combined with annena provides an intelligible reading parallel to haviṣā surāṇān. [\*32] The text places an anudatta under the ū of bhūmy and then a svarita over the a in agni, seemingly an impossible feat of recitation.
+5.1.16.1 imé bījā́ vrī́hi-yavā́ ruhantūṣṇā́ṃśu-prasādā́t sómenā́rpitā grahaír nirvyā́dhikāś śuddhā́ś śubhā́ bhavantu 5.1.16.2 prároha-bījā́n nírvapāmi bhūmaú yé brahma-sr̥ṣṭā́ dáśa sapta caíva. té vardhitā vr̥ṣṭi-váśena sárve saṃpā́lyamānā hy amŕ̥tena lokā́n 5.1.16.3 saptá grāmyās sáptá cāraṇyakā́ś ca yé gharma-naṣṭā́ himá-varṣa-sr̥ṣṭā́s té vr̥ṣṭi-bhūtā́ hy amŕ̥taṃ rakṣantu 5.1.16.4 dīrṇā́rdra-saṃśuṣká-vivárdhamānā mū́laiḥ phalaíś śā́kais sámr̥ddha[\*30]-rūpaíḥ annéná martyānāṃ[\*31] havíṣā surāṇā́n té vai ruhantā́ṃ tr̥ṇávat paśúbhyaḥ 5.1.16.5 tā́n bhūmi-śuddhyaí nírvapāmi bījā́n devá-sthiti-kā́raṇāya 5.1.16.6 yé vyoma-bhūmy-agni[\*32]-jalásya vāyós sáṃyoga-bhūtā́ḥ práruhanti sárve tā́n daivike śuddhi-kárāya bījā́n nírvapāmi devá-sthiti-kā́raṇāya [\*30] 1946 edition shows the incorrect reading pamr̥ddhaiḥ which was corrected in the 1984 edition. In Telegu script, pa and sa are very similar. [\*31] 1946 text reads martyānṃ. The 1984 text reads martyān, assuming that what appears to be a second r is actually a symbol for final n with one loop broken off. Otherwise as it stands, the 1984 edition would read marrtyā. I have corrected all these unintelligible forms to martyānāṃ, which combined with annena provides an intelligible reading parallel to haviṣā surāṇān. [\*32] The text places an anudatta under the ū of bhūmy and then a svarita over the a in agni, seemingly an impossible feat of recitation.
 
-5.1.17.1 yád bīja-bhūtám idám antárikṣaṃ, yád bījáṃ cāgníḥ pr̥thivī́ rásaś ca tád bīja-rohā́ya váhantu vā́tās, saṃvárdhamānā rúhantāṃ praróhāḥ 5.1.17.2 nírītikās te bahávo rúhantas saṃpā́lyamānā hy amŕ̥tá-vāyunā cá kā́lena bījā́ḥ práruhanti coptā́ bījā́d aháṃ prácariṣyāmi dhármam 5.1.17.3 éte bījā́ rasá-bhūtā vahantu sómena sr̥ṣṭā́ amŕ̥távat paśúbhyaḥ etā́n prárohān rasá-bhūta-jātā́n dattā́n me bhúktvā prácarantu gā́vaḥ 5.1.17.4 tásmān mámaitā́n právapāmi gehé té me paśūnām amŕ̥tā vahantu etáṃ stutā́ me právahantv amútra té puṇya-loké máma dehá-bhūtāḥ 5.1.17.5 samudrávátī śŕ̥ṅge-śr̥ṅge 5.1.17.6 deví tvayi vā́payāmy amū́n kuruṣva tva(g)ṃ sasyá-sáṃpattim
+5.1.17.1 yád bīja-bhūtám idám antárikṣaṃ, yád bījáṃ cāgníḥ pr̥thivī́ rásaś ca tád bīja-rohā́ya váhantu vā́tās, saṃvárdhamānā rúhantāṃ praróhāḥ 5.1.17.2 nírītikās te bahávo rúhantas saṃpā́lyamānā hy amŕ̥tá-vāyunā cá kā́lena bījā́ḥ práruhanti coptā́ bījā́d aháṃ prácariṣyāmi dhármam 5.1.17.3 éte bījā́ rasá-bhūtā vahantu sómena sr̥ṣṭā́ amŕ̥távat paśúbhyaḥ etā́n prárohān rasá-bhūta-jātā́n dattā́n me bhúktvā prácarantu gā́vaḥ 5.1.17.4 tásmān mámaitā́n právapāmi gehé té me paśūnām amŕ̥tā vahantu etáṃ stutā́ me právahantv amútra té puṇya-loké máma dehá-bhūtāḥ 5.1.17.5 samudrávátī śŕ̥ṅge-śr̥ṅge 5.1.17.6 deví tvayi vā́payāmy amū́n kuruṣva tva(g)ṃ sasyá-sáṃpattim
 
-5.1.18.1 kā́ma-dúhe duhā́mi tvāṃ kā́ma-dúhe sasyá-vatse dhána-rā́śiṃ prápūraya 5.1.18.2 duhatā́ṃ[\*33] dívam índraḥ 5.1.18.3 dharā sā yā[\*34] púrā yena dhŕ̥tā yā śóbhanaṃ padám káriṣyāmy ásya sā́ prītā́ bháva tva(g)ṃ śubha-lákṣaṇe 5.1.18.4 daiviké tú táthā śaucé góbhiḥ kartúm ihá prabho kartúm árhasi nítye tu vídye vaí tvát-prasādataḥ 5.1.18.5 sasyā́ imé su-havíṣas su-śuddhā yáthā́ cā́hutír yajñá-mukhé sámr̥ddhāḥ śuddhā́mr̥tās sūríbhir agra-peyā́s sárvāṅga-devā́ áváyavaiś śubhā́nām 5.1.18.6 śúbhā bhavantu prábhavantu púṣṭyai 5.1.18.7 śuddhā́ imé paśáva éṣā(g)ṃ śŕ̥ṅgā́v índrā-viṣṇū bráhmā śíraḥ 5.1.19.1 pr̥ṣṭhó rudrá ŕ̥ṣayo rómā́ṇy uró gúhas tī́rthā lāṅgū́lam kúkṣir médinī cákṣuṣī cándrādityaú vā́lā vidyā́dharāḥ 5.1.19.2 ū́dhas sāgarā́ḥ[\*35] stanā́ nadyó gā́traṃ bhū́-dharāḥ ásthīni párvatā rúdhiraṃ mitrā́-váruṇau māṃsam agnír jā́hnavī mūtrám 5.1.19.3 khurá úragā jyeṣṭhā́[\*36] nā́síkā dántā marutáḥ jíhvā sarasvatī́ karṇáḥ kavī́ndraś śakŕ̥t púṇya-déśam[\*37] 5.1.19.4 etā́s sa-vátsā gā́vas sá-vŕ̥ṣāḥ yathā-sukháṃ cárantu kāmáṃ carantām yathā-sukháṃ vrajantu kāmáṃ vrajantām yathā-sukháṃ mudantu kāmáṃ mudantām 5.1.19.5 gā́vo hi me mātáras santu sárvā mé gó-vr̥ṣāḥ pitáraḥ santu sárve vatsā́ máma bhrātára eva santu tasmād iḷā́ śuddhi-karā́ bhavantu 5.1.19.6 imā́ṃ siñcāmīmā́m ánugacchāmīmā́ṃ śodhayāmīmā́ṃ mudantu devā́ vítatā vareśā́m[\*38] 5.1.19.7 bhuñjántu dattáṃ bálim adya vīrā́ś śvaḥ śrā́vaye[\*39] yūyám aśeṣam asmā́d gácchadhvam āryā́s su-mánasā ca yúktāḥ [\*33] Normal accent dúhatā́ṃ.
+5.1.18.1 kā́ma-dúhe duhā́mi tvāṃ kā́ma-dúhe sasyá-vatse dhána-rā́śiṃ prápūraya 5.1.18.2 duhatā́ṃ[\*33] dívam índraḥ 5.1.18.3 dharā sā yā[\*34] púrā yena dhŕ̥tā yā śóbhanaṃ padám káriṣyāmy ásya sā́ prītā́ bháva tva(g)ṃ śubha-lákṣaṇe 5.1.18.4 daiviké tú táthā śaucé góbhiḥ kartúm ihá prabho kartúm árhasi nítye tu vídye vaí tvát-prasādataḥ 5.1.18.5 sasyā́ imé su-havíṣas su-śuddhā yáthā́ cā́hutír yajñá-mukhé sámr̥ddhāḥ śuddhā́mr̥tās sūríbhir agra-peyā́s sárvāṅga-devā́ áváyavaiś śubhā́nām 5.1.18.6 śúbhā bhavantu prábhavantu púṣṭyai 5.1.18.7 śuddhā́ imé paśáva éṣā(g)ṃ śŕ̥ṅgā́v índrā-viṣṇū bráhmā śíraḥ 5.1.19.1 pr̥ṣṭhó rudrá ŕ̥ṣayo rómā́ṇy uró gúhas tī́rthā lāṅgū́lam kúkṣir médinī cákṣuṣī cándrādityaú vā́lā vidyā́dharāḥ 5.1.19.2 ū́dhas sāgarā́ḥ[\*35] stanā́ nadyó gā́traṃ bhū́-dharāḥ ásthīni párvatā rúdhiraṃ mitrā́-váruṇau māṃsam agnír jā́hnavī mūtrám 5.1.19.3 khurá úragā jyeṣṭhā́[\*36] nā́síkā dántā marutáḥ jíhvā sarasvatī́ karṇáḥ kavī́ndraś śakŕ̥t púṇya-déśam[\*37] 5.1.19.4 etā́s sa-vátsā gā́vas sá-vŕ̥ṣāḥ yathā-sukháṃ cárantu kāmáṃ carantām yathā-sukháṃ vrajantu kāmáṃ vrajantām yathā-sukháṃ mudantu kāmáṃ mudantām 5.1.19.5 gā́vo hi me mātáras santu sárvā mé gó-vr̥ṣāḥ pitáraḥ santu sárve vatsā́ máma bhrātára eva santu tasmād iḷā́ śuddhi-karā́ bhavantu 5.1.19.6 imā́ṃ siñcāmīmā́m ánugacchāmīmā́ṃ śodhayāmīmā́ṃ mudantu devā́ vítatā vareśā́m[\*38] 5.1.19.7 bhuñjántu dattáṃ bálim adya vīrā́ś śvaḥ śrā́vaye[\*39] yūyám aśeṣam asmā́d gácchadhvam āryā́s su-mánasā ca yúktāḥ [\*33] Normal accent dúhatā́ṃ.
 
 [\*34] I read this as dharā sā yā. In his English translation of the KJK, Goudriaan (p. 319) lists an alternative reading dhārāyāsāya from a group of manuscripts which he calls L. Goudriaan is unable to translate these letters either as dhārāsāyā (which he incorrectly lists as dhārāsāya) or as dhārāyāsāya. [\*35] I have added visarga to correct the text. [\*36] The 1946 edition correctly gives jyeṣṭhā, however the 1984 edition has corrupted the word to jeṣṭhā. [\*37] The older edition correctly gives puṇya-, however the 1984 edition of the text has corrupted it to r̥uṇya-. In Telegu script, p and r̥, when following a consonant, are similar.
 
@@ -170,7 +170,7 @@ keywords:
 5.1.20.1 bráhmā́ṇam ā́vāhayāmi  
 5.1.20.2 aryámṇam ā́vāhayāmi  
 5.1.20.3 dáṇḍá-dháram ā́vāhayāmi  
-5.1.20.4 pā́śá-bhŕ̥tam ā́vāhayāmi  
+5.1.20.4 pā́śá-bhŕ̥tam ā́vāhayāmi  
 5.1.20.5 dháná-dam ā́vāhayāmi  
 5.1.20.6 sávítr̥m[\*40] ā́vāhayāmi  
 5.1.20.7 sā́vítram ā́vāhayāmi  
@@ -189,7 +189,7 @@ keywords:
 5.1.21.7 ā́dítyam ā́vāhayāmi  
 5.1.21.8 mā́héndram ā́vāhayāmi[\*43]  
 5.1.21.9 sátyákam ā́vāhayāmi  
-5.1.21.10 bhŕ̥śam ā́vāhayāmi  
+5.1.21.10 bhŕ̥śam ā́vāhayāmi  
 [\*42] The word ap, “water”, is here used in the singular accusative. The singular form of this word is normally found only in Vedic Sanskrit.  
 [\*43] mahendram āvaha: TB 3.5.3.2, ŚŚ 1.5.3.
 
@@ -197,12 +197,12 @@ keywords:
 5.1.22.2 ágnim ā́vāhayāmi[\*44]  
 5.1.22.3 pū́ṣáṇam ā́vāhayāmi  
 5.1.22.4 vítátham ā́vāhayāmi  
-5.1.22.5 gŕ̥há-kṣátam ā́vāhayāmi  
+5.1.22.5 gŕ̥há-kṣátam ā́vāhayāmi  
 5.1.22.6 yámam ā́vāhayāmi  
 5.1.22.7 gándhárvam ā́vāhayāmi  
-5.1.22.8 bhŕ̥ṃgá-rā́jam ā́vāhayāmi  
+5.1.22.8 bhŕ̥ṃgá-rā́jam ā́vāhayāmi  
 5.1.22.9 r̥ṣim ā́vāhayāmi  
-5.1.22.10 nírŕ̥tim ā́vāhayāmi  
+5.1.22.10 nírŕ̥tim ā́vāhayāmi  
 [\*44] agnim ā vaha: KB 8.8; ŚB 1.4.2.16, 2.6.1.22; TB 3.5.3.2; ŚŚ 1.5.3, 5.11.4.
 
 5.1.23.1 daúvā́ríkam ā́vāhayāmi  
@@ -237,7 +237,7 @@ keywords:
 5.1.25.6 vápúṣām ā́vāhayāmi  
 5.1.25.7 rā́kṣásam ā́vāhayāmi  
 5.1.25.8 jáyam ā́vāhayāmi  
-5.1.25.9 kŕ̥ṣṇam ā́vāhayāmi  
+5.1.25.9 kŕ̥ṣṇam ā́vāhayāmi  
 5.1.25.10 muruṇḍam ā́vāhayāmi
 
 5.1.26.1 śivam ā́vāhayāmi[\*47]  
@@ -248,7 +248,7 @@ keywords:
 5.1.26.6 víṃdyām ā́vāhayāmi  
 5.1.26.7 yáśásam ā́vāhayāmi  
 5.1.26.8 bhádrām ā́vāhayāmi  
-5.1.26.9 védá-bhŕ̥tam ā́vāhayāmi  
+5.1.26.9 védá-bhŕ̥tam ā́vāhayāmi  
 5.1.26.10 tāpásam ā́vāhayāmi  
 [\*47] śivam āvāhayāmy aham: MS 2.9.1: 119.6.
 
@@ -294,7 +294,7 @@ keywords:
 5.1.29.18 hítá-dam ā́vāhayāmi[\*48]  
 [\*48] été áṣṭa-śátākhyā devā íti káśyapaḥ
 
-5.1.0.7 rúdram ā́vāhayāmi bhŕ̥śam ā́vāhayāmi nírŕ̥tim ā́vāhayāmi múkhyam ā́vāhayāmi nā́gam ā́vāhayāmi múrúṇḍam ā́vāhayāmi tā́pásam ā́vāhayāmi gárbham ā́vāhayāmi vétram ā́vāhayāmi tī́rtham ā́vāhayāmy aṣṭāú ca.
+5.1.0.7 rúdram ā́vāhayāmi bhŕ̥śam ā́vāhayāmi nírŕ̥tim ā́vāhayāmi múkhyam ā́vāhayāmi nā́gam ā́vāhayāmi múrúṇḍam ā́vāhayāmi tā́pásam ā́vāhayāmi gárbham ā́vāhayāmi vétram ā́vāhayāmi tī́rtham ā́vāhayāmy aṣṭāú ca.
 
 5.1.30.1 yó 'jaḥ purā́ vī́ra-váro váreṇyo bhūtādhipó bhū́ta-sámasta-vāhaḥ yó vr̥tra-hr̥d vīra-púras sá-dhūma-ketúḥ 5.1.30.2 pariṣadā yamó dharmas sa-surā́ri-saṅghaḥ nirr̥tís sá-sámudro varuṇás sá-vāyū́[\*49] rā́jā kubéro 'śani-pāṇi-yuktaḥ 5.1.30.3 surá-vr̥nda[\*50]-saṅghā́s sahá-kārtikeyā́ gaṇá-mukhya-yuktāḥ práviśantv idáṃ sthā́nam imé hárer ye pariṣát-práyuktāḥ kurvántv ídáṃ víghna-vinā́śanī yāḥ 5.1.30.4 sárvaṃ vyápaitu kalmáṣam ávasiñcāmi pū́rvaṃ sthitā́ yathéṣṭaṃ gacchantu carámaṃ cárāmaḥ [\*49] Text: vāyú, corrected to vāyū́, from, presumably, an original sa-vāyúḥ rājā. [\*50] Text: br̥nda, corrected to vr̥nda.
 
@@ -311,7 +311,7 @@ váruṇaṃ pāśa-bhr̥táṃ vīrám údaka-pám
 
 5.1.32.1 tvā́ṃ khanāmi pr̥thiví tvád-bhartúś śā́sanān mudā́ yuktā bháva  
 5.1.32.2 devā́nām devásya tásyedáṃ vaíṣṇavaṃ bhávanaṃ deva-vā́hinī  
-5.1.32.3 pāṃsū́n préṣyāmi bhávantv imé 'bhivŕ̥ddhaye  
+5.1.32.3 pāṃsū́n préṣyāmi bhávantv imé 'bhivŕ̥ddhaye  
 5.1.32.4 yás sakhā víṣṇor várado varānā́ṃ kártā camūnā́ṃ śúciś śucī́nām  
 vīró vīrā́ṇām ā́gamiṣyatu[\*51]  
 5.1.32.5 tva(g)ṃ sarvaṃ kāráya várado varásya  
@@ -322,12 +322,12 @@ tvat-prasādā́t siddhó 'haṃ siddhíṃ gacchāmi
 5.1.32.9 pātu mā́ṃ váruṇo nityo raktā́mbaro jaléśvaraḥ  
 5.1.32.10 amíta tvat-prasādéna sárve devā́ḥ prásīdantu  
 5.1.32.11 ā́yā́tú bhágavān brahmā asmín lóke hitáṅ-karaḥ  
-nítyo 'smín nírmale padmé rámyatām ŕ̥ṣibhis sahá.  
+nítyo 'smín nírmale padmé rámyatām ŕ̥ṣibhis sahá.  
 5.1.32.12 idáṃ bráhmaṇā pūrṇáṃ tú tam ā́ruhya devā́s sūcáyantu śubhā́śubham  
 5.1.32.13 upagatā́s sūcáyantu devā́ḥ  
 5.1.32.14 ā́yā́tú bhágavān viśvá-karmā viśatu  
 5.1.32.15 búddhiṃ mamā́viśatu sá evá nírṇáyatāṃ kárma prathamáṃ virā́ḍ badhnātu  
-5.1.32.16 dvitī́ya(g)ṃ[\*52] sápta-ŕ̥ṣayas téṣāṃ prasādā́d ávighnam astu  
+5.1.32.16 dvitī́ya(g)ṃ[\*52] sápta-ŕ̥ṣayas téṣāṃ prasādā́d ávighnam astu  
 5.1.32.17 asyā́ṅga-devā́ḥ práviśantv idáṃ puṣṭyaí bhavantu só 'haṃ karómi dívyaṃ kárma kāráyantu devā́ḥ
 
 [\*51] This is a rare future imperative form. cf. Whitney's Grammar, 938  
@@ -420,14 +420,14 @@ nā́gá-rājā́ya svā́hā
 5.1.38.7 śríye jātó medínī devī́[\*55]  
 5.1.38.8 nārāyaṇā́ya  
 5.1.38.9 sóma(g)ṃ rā́jānaṃ váruṇam agním anvā́rabhāmahe  
-ādityā́n víṣṇu(g)ṃ sū́ryaṃ brahmā́ṇaṃ ca bŕ̥haspátim  
+ādityā́n víṣṇu(g)ṃ sū́ryaṃ brahmā́ṇaṃ ca bŕ̥haspátim  
 5.1.38.10 rathantarám asi  
 [\*55] In the left-hand margin of the manuscript here is written: dāru-samgrahaṇaṃ, “the taking of the wood”.
 
-5.1.0.11 námo bŕ̥haspátim ékañ ca
+5.1.0.11 námo bŕ̥haspátim ékañ ca
 
 5.1.39.1 prá tad víṣṇuḥ  
-5.1.39.2 vŕ̥kṣa-rājāya námaḥ  
+5.1.39.2 vŕ̥kṣa-rājāya námaḥ  
 5.1.39.3 devāvāsāya námaḥ  
 5.1.39.4 suśā́khine námáḥ  
 5.1.39.5 viriṃci-nirmítā́ya námaḥ  
@@ -474,7 +474,7 @@ nā́gá-rājā́ya svā́hā
 5.1.43.11 námo váruṇaś śuddháḥ  
 5.1.43.12 víṣṇur mā́ṃ rakṣatu[\*56]  
 5.1.43.13 sóma(g)ṃ rā́jānam  
-[\*56] The text here inserts this footnote: bhavé bhavenā́ti-bhave bhajasva mā́ṃ bhavódbhávā́ya námaḥ sóma(g)ṃ rā́jānam = = bŕ̥haspátim nā̀tha-pālā́ || prásasāhiṣe puru-hūta = = revátīnām || kāśyapena pratipāditam
+[\*56] The text here inserts this footnote: bhavé bhavenā́ti-bhave bhajasva mā́ṃ bhavódbhávā́ya námaḥ sóma(g)ṃ rā́jānam = = bŕ̥haspátim nā̀tha-pālā́ || prásasāhiṣe puru-hūta = = revátīnām || kāśyapena pratipāditam
 
 5.1.0.12 víṣṇur víṣṇus tvā(g)ṃ rakṣatu bhū́s svā́hā bráhmaṇe svā́hā try-ambakaṃ trī́ṇi ca
 
@@ -488,7 +488,7 @@ nā́gá-rājā́ya svā́hā
 
 5.1.0.13 híraṇya-varṇās sápta ca
 
-5.1.45.1 pávamānas súvar-jánaḥ 5.1.45.2 nārāyaṇā́ya 5.1.45.3 vásoḥ pavítram asi śáṃ no devī́r námo váruṇaḥ 5.1.45.4 mádhu vā́tā r̥tāyaté 5.1.45.5 r̥tám amítaṃ mádhu na ihá sántá bhū́yā́(g)ṃsi 5.1.45.6 idáṃ mádhukāya ca plavāmahe 5.1.45.7 idáṃ mádhu cācamya prácaratām 5.1.45.8 śáṃ no devy ágna ā́ yāhy agním īle[\*57] pūtás tasya pāré bhúvanasya mádhye imā́[\*58] óṣadhayas sambabhūvúr abhí tvā śūra catvā́ri vā́k 5.1.45.9 vā́rīś cátasraḥ 5.1.45.10 ā́pyāyasva sám etu te viśvátas soma vŕ̥ṣṇiyam[\*59] bhávā vā́jasya saṃgathé[\*60] [\*57] l denotes ā́ in the RV [\*58] Text: mā́ which I have corrected to imā́. [\*59] The VMP here gives the metrical form vŕ̥ṣṇiyam rather than vŕ̥ṣṇyam. [\*60] VMP divides this verse, making the second line the first of chapter 46. The numbering has been adjusted to reflect the complete verse, which now appears here at the end of chapter 45.
+5.1.45.1 pávamānas súvar-jánaḥ 5.1.45.2 nārāyaṇā́ya 5.1.45.3 vásoḥ pavítram asi śáṃ no devī́r námo váruṇaḥ 5.1.45.4 mádhu vā́tā r̥tāyaté 5.1.45.5 r̥tám amítaṃ mádhu na ihá sántá bhū́yā́(g)ṃsi 5.1.45.6 idáṃ mádhukāya ca plavāmahe 5.1.45.7 idáṃ mádhu cācamya prácaratām 5.1.45.8 śáṃ no devy ágna ā́ yāhy agním īle[\*57] pūtás tasya pāré bhúvanasya mádhye imā́[\*58] óṣadhayas sambabhūvúr abhí tvā śūra catvā́ri vā́k 5.1.45.9 vā́rīś cátasraḥ 5.1.45.10 ā́pyāyasva sám etu te viśvátas soma vŕ̥ṣṇiyam[\*59] bhávā vā́jasya saṃgathé[\*60] [\*57] l denotes ā́ in the RV [\*58] Text: mā́ which I have corrected to imā́. [\*59] The VMP here gives the metrical form vŕ̥ṣṇiyam rather than vŕ̥ṣṇyam. [\*60] VMP divides this verse, making the second line the first of chapter 46. The numbering has been adjusted to reflect the complete verse, which now appears here at the end of chapter 45.
 
 5.1.46.1 sahásra-śīrṣā púruṣaḥ 5.1.46.2 ékākṣara(g)ṃ víṣṇor nú kaṃ vīryāṇi 5.1.46.3 dhārāsu saptásu[\*61] 5.1.46.4 svastí no mimītāṃ svasti-dā́ viśás pátiḥ 5.1.46.5 asthíbhyo námaḥ 5.1.46.6 védāhám etáṃ púruṣaṃ mahā́ntam ādityá-varṇaṃ támasas tú pāré sárvāṇi rūpā́ṇi vicítya dhī́ro nā́māni kr̥tvā́bhivádan yádā́ste 5.1.46.7 yád vaiṣṇavá(g)ṃ śáyane śayānáṃ tát saha devaís sahárṣibhiḥ tát sarva-devā́ anumanyatāṃ proktó vaiṣṇavo 'há(g)ṃ śáyitaṃ karomi [\*61] cf. 5.1.12.2 Here the accent is irregularly placed on the penultimate syllable of saptasu, rather than the last syllable as usual.
 
@@ -531,7 +531,7 @@ nā́gá-rājā́ya svā́hā
 5.1.49.14 jalā́ya svā́hā  
 5.1.49.15 bhū́s svā́hā
 
-5.1.0.14 vŕ̥ṣṇiyam karómi janúṣam yajñá-mū́rtaye svā́hā khyātīśā́ya svā́hā pañca ca
+5.1.0.14 vŕ̥ṣṇiyam karómi janúṣam yajñá-mū́rtaye svā́hā khyātīśā́ya svā́hā pañca ca
 
 5.1.50.1 médase námaḥ  
 5.1.50.2 víṣṇor nú kam  
@@ -563,7 +563,7 @@ nā́gá-rājā́ya svā́hā
 5.1.53.1 śríyai svā́hā  
 5.1.53.2 háríṇyai svā́hā  
 5.1.53.3 mārkaṇdeyā́ya svā́hā  
-5.1.53.4 bhŕ̥gave svā́hā  
+5.1.53.4 bhŕ̥gave svā́hā  
 5.1.53.5 suparṇā́ya svā́hā  
 5.1.53.6 śéṣāya svā́hā  
 5.1.53.7 nadī́bhyas svā́hā  
@@ -629,7 +629,7 @@ nā́gá-rājā́ya svā́hā
 5.1.59.12 asmād upāsyo  
 gándhá-dvārā́m  
 5.1.59.13 medínī devī́  
-5.1.59.14 cirāyuṣaṃ yáṃ yátas svám āsīd dhŕ̥dayāt
+5.1.59.14 cirāyuṣaṃ yáṃ yátas svám āsīd dhŕ̥dayāt
 
 5.1.0.20 vátsyāvaś catvā́ri ca
 
@@ -647,11 +647,11 @@ gándhá-dvārā́m
 5.1.61.1 sátyákam ā́vāhayāmi  
 5.1.61.2 ágnim ā́vāhayāmi  
 5.1.61.3 vítátham ā́vāhayāmi  
-5.1.61.4 gŕ̥há-kṣátam ā́vāhayāmi  
+5.1.61.4 gŕ̥há-kṣátam ā́vāhayāmi  
 5.1.61.5 yámam ā́vāhayāmi  
 5.1.61.6 gándhárvam ā́vāhayāmi  
-5.1.61.7 bhŕ̥ṅgá-rā́jam ā́vāhayāmi  
-5.1.61.8 nírŕ̥tim ā́vāhayāmi  
+5.1.61.7 bhŕ̥ṅgá-rā́jam ā́vāhayāmi  
+5.1.61.8 nírŕ̥tim ā́vāhayāmi  
 5.1.61.9 daúvā́rikam ā́vāhayāmi  
 5.1.61.10 sugrī́vam ā́vāhayāmi
 
@@ -680,7 +680,7 @@ gándhá-dvārā́m
 5.1.64.5 cákram ā́vāhayāmi súdárśánam ā́vāhayāmi sáhásrá-víkácam ā́vāhayāmi
 
 5.1.65.1 ánápā́yínam ā́vāhayāmi  
-5.1.65.2 ŕ̥co yájū́(g)ṃṣí  
+5.1.65.2 ŕ̥co yájū́(g)ṃṣí  
 5.1.65.3 páṅktī́śam ā́vāhayāmi mítram ā́vāhayāmi várádam ā́vāhayāmi bhū́tánā́yákam ā́vāhayāmi  
 5.1.65.4 tán mā yaśo 'gré  
 5.1.65.5 śáṅkham ā́vāhayāmi pā́ñcájányam ā́vāhayāmi ambujam ā́vāhayāmi
@@ -693,7 +693,7 @@ gándhá-dvārā́m
 5.1.66.6 ámítam ā́vāhayāmi  
 5.1.66.7 jáyām ā́vāhayāmi  
 5.1.66.8 súkhá-prádām ā́vāhayāmi  
-5.1.66.9 sámŕ̥ddhínīm ā́vāhayāmi  
+5.1.66.9 sámŕ̥ddhínīm ā́vāhayāmi  
 5.1.66.10 bhadrā́m ā́vāhayāmi
 
 5.1.67.1 víjáyām ā́vāhayāmi  
@@ -716,7 +716,7 @@ gándhá-dvārā́m
 5.1.68.7 kúmúdvátīm ā́vāhayāmi  
 5.1.68.8 súsáhām ā́vāhayāmi  
 5.1.68.9 súsáṃbhárām ā́vāhayāmi  
-5.1.68.10 nívŕ̥ttīm ā́vāhayāmi
+5.1.68.10 nívŕ̥ttīm ā́vāhayāmi
 
 5.1.69.1 útpálákām ā́vāhayāmi  
 5.1.69.2 súgándhínīm ā́vāhayāmi  
@@ -741,7 +741,7 @@ gándhá-dvārā́m
 5.1.71.3 mádhyá-stham ā́vāhayāmi  
 5.1.71.4 námas te nírr̥taye  
 5.1.71.5 ā́rámbhā́dhípátim ā́vāhayāmi  
-5.1.71.6 nírŕ̥tim ā́vāhayāmi  
+5.1.71.6 nírŕ̥tim ā́vāhayāmi  
 5.1.71.7 nī́lam ā́vāhayāmi  
 5.1.71.8 sárvá-rákṣó-ídhípátim ā́vāhayāmi  
 5.1.71.9 yé te śatám  
@@ -791,7 +791,7 @@ tā́bhir no 'vitā́ bháva
 5.1.75.9 hítá-dām ā́vāhayāmi  
 5.1.75.10 púṇyá-dām ā́vāhayāmi  
 5.1.75.11 sóma(g)ṃ rā́jānaṃ váruṇam agním anvā́rabhāmahe  
-ādityā́n víṣṇu(g)ṃ sū́ryaṃ brahmā́ṇaṃ ca bŕ̥haspátim  
+ādityā́n víṣṇu(g)ṃ sū́ryaṃ brahmā́ṇaṃ ca bŕ̥haspátim  
 5.1.75.12 óṃ sómam ā́vāhayāmi  
 5.1.75.13 dhārāsu saptású  
 5.1.75.14 sóma(g)ṃ rā́jānam  
@@ -799,7 +799,7 @@ tā́bhir no 'vitā́ bháva
 5.1.75.16 víṣṇor nú kam  
 5.1.75.17 yé te śatám óm
 
-5.1.0.21 ā́dítyam ā́vāhayāmi súgrī́vam ā́vāhayāmi bráhma jajñānáṃ víkáṭam ā́vāhayāmi víkácam ā́vāhayāmy ámbújam ā́vāhayāmi bhadrā́m ā́vāhayāmi mádhú-jánánīm ā́vāhayāmi nívŕ̥ttīm ā́vāhayāmīndram ā́vāhayāmi yámam ā́vāhayāmi várúṇam ā́vāhayāmi kúbéram ā́vāhayāmi no 'vitā́ bhava[\*70] máhīm ā́vāhayāmi púṇyá-dām ā́vāhayāmy aṣṭaú ca [\*70] The 1984 edition gives avitā́ bhava instead of no 'vitā́ bhava.
+5.1.0.21 ā́dítyam ā́vāhayāmi súgrī́vam ā́vāhayāmi bráhma jajñānáṃ víkáṭam ā́vāhayāmi víkácam ā́vāhayāmy ámbújam ā́vāhayāmi bhadrā́m ā́vāhayāmi mádhú-jánánīm ā́vāhayāmi nívŕ̥ttīm ā́vāhayāmīndram ā́vāhayāmi yámam ā́vāhayāmi várúṇam ā́vāhayāmi kúbéram ā́vāhayāmi no 'vitā́ bhava[\*70] máhīm ā́vāhayāmi púṇyá-dām ā́vāhayāmy aṣṭaú ca [\*70] The 1984 edition gives avitā́ bhava instead of no 'vitā́ bhava.
 
 5.1.76.1 ā́cā́ryáṃ tvā́m ahaṃ vr̥ṇé  
 5.1.76.2 ákṣí-mócáná-hómā́rtháṃ tvā́m ahaṃ vr̥ṇé  
@@ -943,7 +943,7 @@ tā́bhir no 'vitā́ bháva
 5.1.88.9 ahaṅkārā́ya svā́hā  
 5.1.88.10 cittā́ya svā́hā
 
-5.1.89.1 hŕ̥t-puṇḍarīkāya svā́hā  
+5.1.89.1 hŕ̥t-puṇḍarīkāya svā́hā  
 5.1.89.2 prāṇa-púṇḍarīkā́ya svā́hā  
 5.1.89.3 vā́yave svā́hā  
 5.1.89.4 jīvā́ya svā́hā  
@@ -1005,7 +1005,7 @@ tā́bhir no 'vitā́ bháva
 5.1.94.4 bhūs svā́hā  
 5.1.94.5 táyādityā́ tat trīṇy[\*81] eṣā́  
 5.1.94.6 ā́po víśvaṃ cā́turyam  
-5.1.94.7 vŕ̥ṣākaper ojo-íbhimānī́  
+5.1.94.7 vŕ̥ṣākaper ojo-íbhimānī́  
 5.1.94.8 prakramyātha[\*82] ū́rdhvaṃ yó mātaríśvā  
 5.1.94.9 sa eko 'bhū́d yas traíṣṭubhaś[\*83] ca  
 5.1.94.10 víṣṇor nú kam  
@@ -1108,7 +1108,7 @@ r̥tā-ṣā́ṭ
 5.1.101.3 ā́-go-dā́nāt  
 5.1.101.4 sā́má-védam ā́vāhayāmi  
 5.1.101.5 yájúr-védam ā́vāhayāmi  
-5.1.101.6 ŕ̥g-védam ā́vāhayāmi  
+5.1.101.6 ŕ̥g-védam ā́vāhayāmi  
 5.1.101.7 áthárvá-védam ā́vāhayāmi  
 5.1.101.8 vā́yum ā́vāhayāmi  
 5.1.101.9 máhīm ā́vāhayāmi  
@@ -1198,7 +1198,7 @@ r̥tā-ṣā́ṭ
 5.1.108.7 samudrébhyas svā́hā  
 5.1.108.8 parvatébhyas svā́hā  
 5.1.108.9 devébhyas svāha  
-5.1.108.10 ŕ̥ṣibhyas svāḥa
+5.1.108.10 ŕ̥ṣibhyas svāḥa
 
 5.1.109.1 pítr̥bhyas svā́hā  
 5.1.109.2 nāgébhyas svā́hā  
@@ -1233,9 +1233,9 @@ r̥tā-ṣā́ṭ
 5.1.111.9 músálam ā́vāhayāmi  
 5.1.111.10 váná-mā́lām ā́vāhayāmi
 
-5.1.112.1 índram ā́vāhayāmi 5.1.112.2 yámam ā́vāhayāmi 5.1.112.3 várúṇam ā́vāhayāmi 5.1.112.4 kúbéram ā́vāhayāmi 5.1.112.5 ágnim ā́vāhayāmi 5.1.112.6 nírŕ̥tim ā́vāhayāmi 5.1.112.7 vā́yum ā́vāhayāmi 5.1.112.8 ī́śā́nam ā́vāhayāmi 5.1.112. 9 śéṣam ā́vāhayāmi 5.1.112.10 ā́po hí ṣṭhā́ mayo-bhúvaḥ 5.1.112.11 dhātā́ dadātu na imám me varuṇa prájā-pate ná tvád agnír bhūtā́nām r̥tā-ṣā́ṭ 5.1.112.12 agnír mūrdhā́yam agnír yád asya kármaṇó 'ty árīricam 5.1.112.13 yé bhūtā́ḥ pracáranti
+5.1.112.1 índram ā́vāhayāmi 5.1.112.2 yámam ā́vāhayāmi 5.1.112.3 várúṇam ā́vāhayāmi 5.1.112.4 kúbéram ā́vāhayāmi 5.1.112.5 ágnim ā́vāhayāmi 5.1.112.6 nírŕ̥tim ā́vāhayāmi 5.1.112.7 vā́yum ā́vāhayāmi 5.1.112.8 ī́śā́nam ā́vāhayāmi 5.1.112. 9 śéṣam ā́vāhayāmi 5.1.112.10 ā́po hí ṣṭhā́ mayo-bhúvaḥ 5.1.112.11 dhātā́ dadātu na imám me varuṇa prájā-pate ná tvád agnír bhūtā́nām r̥tā-ṣā́ṭ 5.1.112.12 agnír mūrdhā́yam agnír yád asya kármaṇó 'ty árīricam 5.1.112.13 yé bhūtā́ḥ pracáranti
 
-5.1.0.27 ávyáktam ā́vāhayāmi bhūtébhyas svā́hāgneyó yásmāt púṇyam ā́vāhayāmi ŕ̥ṣibhyas svā́hā víṣṇor nú kam ā́vāhayāmi váná-mā́lām ā́vāhayāmi máyo-bhúvaś catvā́ri ca
+5.1.0.27 ávyáktam ā́vāhayāmi bhūtébhyas svā́hāgneyó yásmāt púṇyam ā́vāhayāmi ŕ̥ṣibhyas svā́hā víṣṇor nú kam ā́vāhayāmi váná-mā́lām ā́vāhayāmi máyo-bhúvaś catvā́ri ca
 
 5.1.113.1 agním īle  
 5.1.113.2 iṣé tvorjé tvā  
@@ -1289,11 +1289,11 @@ r̥tā-ṣā́ṭ
 
 5.1.0.29 víśvān devā́n ā́vāhayāmi víṣṇum ā́vāhayāmi devā́n ā́vāhayāmy ékañ ca
 
-5.1.118.1 iṣé tvorjé tvā svasti-dā́ viśás-pátiḥ 5.1.118.2 índraṃ náro nemádhitā havante yát pā́ryā yunájate dhíyas tā́ḥ śū́ro nŕ̥-ṣātā śávasaś cakāná ā́ gó-mati vrajé bhajā tváṃ naḥ 5.1.118.3 śúcī vo havyā́ 5.1.118.4 imé dhūpā́s surabhíno[\*95] divyá-dhūpādhivā́sitāḥ 5.1.118.5 pūtā́ brahma-pavítreṇa pūtā́s sū́ryasya raśmíbhiḥ 5.1.118.6 ā́dyam abhígr̥hṇāmīdám āpaś śivā́ḥ 5.1.118.7 viśvátaś cakṣur utá viśváto mukho viśváto hasta utá víśvátas pāt sáṃ bāhúbhyāṃ námati sáṃpátatrair dyā́vā pr̥thivī́ janáyan devá ékaḥ 5.1.118.8 námas sulomá sulomí dhārāsu saptásu 5.1.118.9 ā́pa undantu jīváse dīrghāyutvā́ya várcasa óṣadhe tráyas vaina(gg)ṃ svádhite maína(g)ṃ hi(g)ṃsīr deva-śrū́r etā́ni právape svasty úttarāṇy aśī yā́po asmā́n mātáraś śúndhantu ghr̥téna no ghr̥ta-púvaḥ punantu víśvam asmát právahantu riprám údābhyaś śúcirā pūtá emi sómasya tanū́r asi tanúvaṃ me pā́hi mahīnā́ṃ páyo 'si várco-dhā́ asi várcomáyi dhehi vr̥trásya kanī́nikāsi cakṣuṣ-pā́ asi cákṣur me pāhi cit-pátis tvā púnātu vāk-pátis tvā punātu devás tvā savitā́ punātv ácchidreṇa pavítreṇa vásos sū́ryasya raśmíbhis tásya te pavitra-pate pavítreṇa yásmai káṃ puné tác chakeyam ā vo devāsa īmahe sátya-dharmāṇo adhvaré yád vo devāsa āguré yájñiyāso hávāmaha índrāgnī dyā́vā-pr̥thivī ā́pa oṣadhīs tváṃ dīkṣā́ṇām ádhipatir asīhá mā sántaṃ pāhi [\*95] After surabhino the text again has dhūpā, which has been removed in conformity with VMP 5.1.131.10 and 8.1.79.1.
+5.1.118.1 iṣé tvorjé tvā svasti-dā́ viśás-pátiḥ 5.1.118.2 índraṃ náro nemádhitā havante yát pā́ryā yunájate dhíyas tā́ḥ śū́ro nŕ̥-ṣātā śávasaś cakāná ā́ gó-mati vrajé bhajā tváṃ naḥ 5.1.118.3 śúcī vo havyā́ 5.1.118.4 imé dhūpā́s surabhíno[\*95] divyá-dhūpādhivā́sitāḥ 5.1.118.5 pūtā́ brahma-pavítreṇa pūtā́s sū́ryasya raśmíbhiḥ 5.1.118.6 ā́dyam abhígr̥hṇāmīdám āpaś śivā́ḥ 5.1.118.7 viśvátaś cakṣur utá viśváto mukho viśváto hasta utá víśvátas pāt sáṃ bāhúbhyāṃ námati sáṃpátatrair dyā́vā pr̥thivī́ janáyan devá ékaḥ 5.1.118.8 námas sulomá sulomí dhārāsu saptásu 5.1.118.9 ā́pa undantu jīváse dīrghāyutvā́ya várcasa óṣadhe tráyas vaina(gg)ṃ svádhite maína(g)ṃ hi(g)ṃsīr deva-śrū́r etā́ni právape svasty úttarāṇy aśī yā́po asmā́n mātáraś śúndhantu ghr̥téna no ghr̥ta-púvaḥ punantu víśvam asmát právahantu riprám údābhyaś śúcirā pūtá emi sómasya tanū́r asi tanúvaṃ me pā́hi mahīnā́ṃ páyo 'si várco-dhā́ asi várcomáyi dhehi vr̥trásya kanī́nikāsi cakṣuṣ-pā́ asi cákṣur me pāhi cit-pátis tvā púnātu vāk-pátis tvā punātu devás tvā savitā́ punātv ácchidreṇa pavítreṇa vásos sū́ryasya raśmíbhis tásya te pavitra-pate pavítreṇa yásmai káṃ puné tác chakeyam ā vo devāsa īmahe sátya-dharmāṇo adhvaré yád vo devāsa āguré yájñiyāso hávāmaha índrāgnī dyā́vā-pr̥thivī ā́pa oṣadhīs tváṃ dīkṣā́ṇām ádhipatir asīhá mā sántaṃ pāhi [\*95] After surabhino the text again has dhūpā, which has been removed in conformity with VMP 5.1.131.10 and 8.1.79.1.
 
 5.1.0.30.1 saptasv ékañ ca
 
-5.1.119.1 ā́po vā́ idá(g)ṃ sárvaṃ víśvā bhūtā́ny ā́paḥ prāṇā́ vā́ ā́paḥ paśáva ā́po 'mŕ̥tam ā́pó ínnam ā́pas samrā́ḍ ā́po virā́ḍ ā́pas svarā́ḍ ā́paś chándā(g)ṃsy ā́po jyótī(g)ṃṣy ā́pas satyám ā́pas sárvā devátā ā́po bhū́r bhúvas súvar ā́pa óṃ  
+5.1.119.1 ā́po vā́ idá(g)ṃ sárvaṃ víśvā bhūtā́ny ā́paḥ prāṇā́ vā́ ā́paḥ paśáva ā́po 'mŕ̥tam ā́pó ínnam ā́pas samrā́ḍ ā́po virā́ḍ ā́pas svarā́ḍ ā́paś chándā(g)ṃsy ā́po jyótī(g)ṃṣy ā́pas satyám ā́pas sárvā devátā ā́po bhū́r bhúvas súvar ā́pa óṃ  
 5.1.119.2 tejovát syāvaḥ  
 5.1.119.3 óṃ námó víṣṇave  
 5.1.119.4 óṃ námó nārāyaṇāyá  
@@ -1316,17 +1316,17 @@ r̥tā-ṣā́ṭ
 
 5.1.0.31 vidmáhe 'ṣṭāú ca
 
-5.1.120.1 ā́tmātmā páramāntarātmā́ máhy-antarātmā́ yáś cātirātmā́ satáno 'ntarātmā́ vyā́veṣṭi víśva(g)ṃ sákalaṃ bibhárti yó vyakta-puṇyás sá-tunaḥ pradhā́naḥ 5.1.120.2 prāṇáḥ práṇītis sa udāna ā́dir vára-do varāho vyānaś ca me syā́t tapásāñ ca mūrtíḥ kapílo munīndró yaś cā́pānó háyaśīrṣo naḥ 5.1.120.3 yát sarvam aśnā́ty[\*99] ajáras samagrá(g)ṃ śríyam ū́rja-yuktāṃ sá tu me samā́naḥ 5.1.120.4 bálam āsuráṃ yát satátaṃ nihantā bráhmā buddhír me gópa īśvaráḥ 5.1.120.5 savitā́ ca vīryám índuś ca dhātú[\*100]-rasá-bhūta-bhūtā́ bhū́tās sa-bhūtā́ḥ 5.1.120.6 dyaúr me ástu mūrdhódara-nābhó[\*101] vā bhū́mir yathāṅghrír[\*102] vávr̥dhe 'ham ī́śaḥ 5.1.120.7 ásthīni me syúr athá parvatākhyā́ bhujágāś ca keśā́ dívi ye cárantaḥ 5.1.120.8 dvaú netra-rūpaú víthu pr̥ścni [?] múkhyau rúdhirañ ca sā́ra(g)ṃ sákalañ ca tóyam 5.1.120.9 snāyavo mé ā́sánnā dyaúr bhr̥gúr me hŕ̥dayam astu sárve anyé munáyo 'ṅga-bhūtā́ vedā́ me ā́syaṃ jihvā́ me sárasvatī 5.1.120.10 dántā marutá upájihvā upaśrutíḥ 5.1.120.11 vŕ̥ṣaṇau mitrā́-váruṇāv upastháḥ prajā́-patir āntrā́ me védāś śrúti[\*103]-smr̥tī́ medā́dhā́raṇe 5.1.120.12 svedám me várṣaṃ mūtra kóśá(g)ṃ samudráṃ púrīṣaṃ kā́ñcanam 5.1.120.13 sāvitrī́ gāyatrī́ máryādā védi-hŕ̥t-puṇḍarīké vimále praviṣṭás sákalas sa-lakṣmī́s sa-víbhūtikāṅgó yát sarvaṃ púṇyaṃ máyy adhiṣṭhā́nam astu 5.1.120.14 sárveṣāṃ devā́nām ā́tmakas sárveṣāṃ munī́nām ā́tmakas tápo-mū́rtir ihá púṇya-mū́rtir ā́san[\*104] 5.1.120.15 sahásra-śīrṣā púruṣaḥ [\*99] Text: aśñchāty [\*100] Text: thātú [\*101] The 1946 edition reads: mūrdhódaran nabhó [\*102] Text: yadhāṅghrír [\*103] Text: śrútis [\*104] Text: ā́sann
+5.1.120.1 ā́tmātmā páramāntarātmā́ máhy-antarātmā́ yáś cātirātmā́ satáno 'ntarātmā́ vyā́veṣṭi víśva(g)ṃ sákalaṃ bibhárti yó vyakta-puṇyás sá-tunaḥ pradhā́naḥ 5.1.120.2 prāṇáḥ práṇītis sa udāna ā́dir vára-do varāho vyānaś ca me syā́t tapásāñ ca mūrtíḥ kapílo munīndró yaś cā́pānó háyaśīrṣo naḥ 5.1.120.3 yát sarvam aśnā́ty[\*99] ajáras samagrá(g)ṃ śríyam ū́rja-yuktāṃ sá tu me samā́naḥ 5.1.120.4 bálam āsuráṃ yát satátaṃ nihantā bráhmā buddhír me gópa īśvaráḥ 5.1.120.5 savitā́ ca vīryám índuś ca dhātú[\*100]-rasá-bhūta-bhūtā́ bhū́tās sa-bhūtā́ḥ 5.1.120.6 dyaúr me ástu mūrdhódara-nābhó[\*101] vā bhū́mir yathāṅghrír[\*102] vávr̥dhe 'ham ī́śaḥ 5.1.120.7 ásthīni me syúr athá parvatākhyā́ bhujágāś ca keśā́ dívi ye cárantaḥ 5.1.120.8 dvaú netra-rūpaú víthu pr̥ścni [?] múkhyau rúdhirañ ca sā́ra(g)ṃ sákalañ ca tóyam 5.1.120.9 snāyavo mé ā́sánnā dyaúr bhr̥gúr me hŕ̥dayam astu sárve anyé munáyo 'ṅga-bhūtā́ vedā́ me ā́syaṃ jihvā́ me sárasvatī 5.1.120.10 dántā marutá upájihvā upaśrutíḥ 5.1.120.11 vŕ̥ṣaṇau mitrā́-váruṇāv upastháḥ prajā́-patir āntrā́ me védāś śrúti[\*103]-smr̥tī́ medā́dhā́raṇe 5.1.120.12 svedám me várṣaṃ mūtra kóśá(g)ṃ samudráṃ púrīṣaṃ kā́ñcanam 5.1.120.13 sāvitrī́ gāyatrī́ máryādā védi-hŕ̥t-puṇḍarīké vimále praviṣṭás sákalas sa-lakṣmī́s sa-víbhūtikāṅgó yát sarvaṃ púṇyaṃ máyy adhiṣṭhā́nam astu 5.1.120.14 sárveṣāṃ devā́nām ā́tmakas sárveṣāṃ munī́nām ā́tmakas tápo-mū́rtir ihá púṇya-mū́rtir ā́san[\*104] 5.1.120.15 sahásra-śīrṣā púruṣaḥ [\*99] Text: aśñchāty [\*100] Text: thātú [\*101] The 1946 edition reads: mūrdhódaran nabhó [\*102] Text: yadhāṅghrír [\*103] Text: śrútis [\*104] Text: ā́sann
 
 5.1.0.32 sárasvatī ṣáṭ ca
 
-5.1.121.1[\*105] aṇór áṇīyān maható máhīyān ātmā́ gúhāyāṃ níhito 'sya jantóḥ tám akratuṃ paśyati vīta-śokó dhātúḥ prasā́dān mahimā́nam īśam 5.1.121.2[\*106] saptá-prāṇā́ḥ prabhávanti tasmāt[\*107] saptā́rciṣas samídhas saptájihvā́ḥ saptá imé lokā́ yéṣu cáranti prāṇā́ guhā́śayāṃ[\*108] níhitās saptá-sapta 5.1.121.3[\*109] átas samudrā́ giráyaś ca sárve 'smā́t[\*110] syándante síndhavas sárva-rūpāḥ átaś ca víśvā óṣadhayo rásāś[\*111] ca yénaiṣa bhūtás[\*112] tiṣṭhaty[\*113] antarātmā́ 5.1.121.4[\*114] brahmā́ devā́nāṃ padavī́ḥ kavīnā́m ŕ̥ṣir víprāṇāṃ mahiṣó mr̥gā́ṇām śyenó gŕ̥dhrāṇā(g)ṃ svádhitir vánānā(g)ṃ sómaḥ pavítram áty eti rébhan[\*115] 5.1.121.5[\*116] ajā́m ékāṃ lóhita-śukla-kr̥ṣṇā́ṃ bahvī́ṃ prajā́ṃ janáyantī(g)ṃ sá-rūpām ajó hy éko juṣámāṇo 'nuśéte jáhāty enāṃ bhuktá-bhogām ájo 'nyaḥ [\*105] MahānU US 8.3; SwV 12.1 [\*106] MahānU US 8.4; SwV 12.2 [\*107] Text: tasmāth [\*108] US guhāśayā; SwV guhāśayāt [\*109] MahānU US 8.5; SwV 12.3 [\*110] Text: 'smā́th; US asmāt [\*111] US rasaś [\*112] US bhūtais [\*113] US tiṣṭhate hy [\*114] MahānU US 9.1; SwV 12.4 [\*115] Text: rébhann [\*116] MahānU US 9.2; SwV 12.5
+5.1.121.1[\*105] aṇór áṇīyān maható máhīyān ātmā́ gúhāyāṃ níhito 'sya jantóḥ tám akratuṃ paśyati vīta-śokó dhātúḥ prasā́dān mahimā́nam īśam 5.1.121.2[\*106] saptá-prāṇā́ḥ prabhávanti tasmāt[\*107] saptā́rciṣas samídhas saptájihvā́ḥ saptá imé lokā́ yéṣu cáranti prāṇā́ guhā́śayāṃ[\*108] níhitās saptá-sapta 5.1.121.3[\*109] átas samudrā́ giráyaś ca sárve 'smā́t[\*110] syándante síndhavas sárva-rūpāḥ átaś ca víśvā óṣadhayo rásāś[\*111] ca yénaiṣa bhūtás[\*112] tiṣṭhaty[\*113] antarātmā́ 5.1.121.4[\*114] brahmā́ devā́nāṃ padavī́ḥ kavīnā́m ŕ̥ṣir víprāṇāṃ mahiṣó mr̥gā́ṇām śyenó gŕ̥dhrāṇā(g)ṃ svádhitir vánānā(g)ṃ sómaḥ pavítram áty eti rébhan[\*115] 5.1.121.5[\*116] ajā́m ékāṃ lóhita-śukla-kr̥ṣṇā́ṃ bahvī́ṃ prajā́ṃ janáyantī(g)ṃ sá-rūpām ajó hy éko juṣámāṇo 'nuśéte jáhāty enāṃ bhuktá-bhogām ájo 'nyaḥ [\*105] MahānU US 8.3; SwV 12.1 [\*106] MahānU US 8.4; SwV 12.2 [\*107] Text: tasmāth [\*108] US guhāśayā; SwV guhāśayāt [\*109] MahānU US 8.5; SwV 12.3 [\*110] Text: 'smā́th; US asmāt [\*111] US rasaś [\*112] US bhūtais [\*113] US tiṣṭhate hy [\*114] MahānU US 9.1; SwV 12.4 [\*115] Text: rébhann [\*116] MahānU US 9.2; SwV 12.5
 
 5.1.122.1[\*117] ha(g)ṃsáś śuci-ṣád vásur antarikṣa-sád dhótā vedi-ṣád átithir duroṇa-sát nr̥-ṣád vara-sád r̥ta-sád vyoma-sád ab-jā́ go-jā́ r̥ta-jā́ adri-jā́ r̥táṃ br̥hát 5.1.122.2[\*118] yásmāj[\*119] jātā́ ná parā́ naíva kíñcanā́sa[\*120] yá āvivéśa bhúvanāni víśvā prajā́-patiḥ prajáyā saṃvidānás trī́ṇi jyótī(g)ṃṣi sacate sá ṣoḍaśī́ 5.1.122.3[\*121] vidhartā́ra(g)ṃ havāmahe vásoḥ kuvíd vanā́ti naḥ savitā́raṃ nr̥-cákṣasam 5.1.122.4[\*122] adyā́ no deva savitaḥ prajā́vat[\*123] sāvīs saúbhagam párā duṣvápniya(g)ṃ[\*124] suva 5.1.122.5[\*125] víśvāni deva savitar duritā́ni párā suva yád bhadráṃ tán ma[\*126] ā́ suva [\*117] MahānU US 9.3; SwV 12.6 [\*118] MahānU US 9.4; SwV 12.6a [\*119] US yasmān [\*120] US na jātaḥ paro anyo asti replaces jātṉ ná parā́ naíva kíñcanṉsa [\*121] MahānU US 9.5; SwV 12.6b [\*122] MahānU US 9.6; SwV 39.2 [\*123] Text: prajā́vath [\*124] US duḥṣvapniyaṃ; SwV duḥsvapniyaṃ [\*125] MahānU US 9.7; SwV 39.3 [\*126] US, RV, etc. na
 
-5.1.123.1[\*127] mádhu vā́tā r̥tāyaté mádhu kṣaranti síndhavaḥ[\*128] mā́dhvīr nas santv óṣadhīḥ 5.1.123.2[\*129] mádhu náktam utóṣási[\*130] mádhu-mat pā́rthiva(g)ṃ rájaḥ mádhu dyaúr astu naḥ pitā́ 5.1.123.3[\*131] mádhumān no vánas-pátir mádhumā(g)ṃ astu sū́ryaḥ mā́dhvīr gā́vo bhavantu naḥ 5.1.123.4[\*132] ghr̥táṃ mimikṣe[\*133] ghr̥tám asya yónir ghr̥té śritó ghr̥tám uv[\*134] asya dhā́ma anuṣvadhám ā́ vaha mādáyasva svā́hā-kr̥taṃ vr̥ṣabha vakṣi havyám 5.1.123.5[\*135] samudrā́d ūrmír mádhumā(g)ṃ úd ārad úpā(g)ṃśúnā sám amr̥tatvám ā́naṭ ghr̥tásya nā́ma gúhyaṃ yád ásti jihvā́ devā́nām amŕ̥tasya nā́bhiḥ [\*127] MahānU US 9.8; SwV 39.4 [\*128] Text: sínthavaḥ [\*129] MahānU US 9.9; SwV 39.5 [\*130] US, RV utoṣaso; TS utoṣasi [\*131] MahānU US 9.10; SwV 39.6 [\*132] MahānU US 9.11; SwV 12.7 [\*133] SwV mimikṣire. This text here follows the TA, which is also mimikṣire. [\*134] US, RV v [\*135] MahānU US 9.12; SwV 12.8
+5.1.123.1[\*127] mádhu vā́tā r̥tāyaté mádhu kṣaranti síndhavaḥ[\*128] mā́dhvīr nas santv óṣadhīḥ 5.1.123.2[\*129] mádhu náktam utóṣási[\*130] mádhu-mat pā́rthiva(g)ṃ rájaḥ mádhu dyaúr astu naḥ pitā́ 5.1.123.3[\*131] mádhumān no vánas-pátir mádhumā(g)ṃ astu sū́ryaḥ mā́dhvīr gā́vo bhavantu naḥ 5.1.123.4[\*132] ghr̥táṃ mimikṣe[\*133] ghr̥tám asya yónir ghr̥té śritó ghr̥tám uv[\*134] asya dhā́ma anuṣvadhám ā́ vaha mādáyasva svā́hā-kr̥taṃ vr̥ṣabha vakṣi havyám 5.1.123.5[\*135] samudrā́d ūrmír mádhumā(g)ṃ úd ārad úpā(g)ṃśúnā sám amr̥tatvám ā́naṭ ghr̥tásya nā́ma gúhyaṃ yád ásti jihvā́ devā́nām amŕ̥tasya nā́bhiḥ [\*127] MahānU US 9.8; SwV 39.4 [\*128] Text: sínthavaḥ [\*129] MahānU US 9.9; SwV 39.5 [\*130] US, RV utoṣaso; TS utoṣasi [\*131] MahānU US 9.10; SwV 39.6 [\*132] MahānU US 9.11; SwV 12.7 [\*133] SwV mimikṣire. This text here follows the TA, which is also mimikṣire. [\*134] US, RV v [\*135] MahānU US 9.12; SwV 12.8
 
-5.1.124[\*136].1[\*137] vayáṃ nā́ma prá bravāmā ghr̥ténāsmín[\*138] yajñé dhārayāmā[\*139] námobhiḥ úpa brahmā́ śr̥ṇavac chasyámānaṃ cátuś-śr̥ṅgo 'vamīd gaurá etát 5.1.124.2[\*140] catvā́ri śŕ̥ṅgā tráyo asya pā́dā dvé śīrṣé saptá hástāso asyá trídhā baddhó vr̥ṣabhó roravīti mahó devó mártyā(g)ṃ ā́ viveśa 5.1.124.3[\*141] trídhā hitáṃ paṇíbhir guhyámānaṃ gaví devā́so ghr̥tám ánv avindan[\*142] índra éka(g)ṃ sū́rya ékaṃ jajāna venā́d éka(gg)ṃ svadháyā níṣ ṭatakṣuḥ 5.1.124.4[\*143] yó devā́nāṃ prathamáṃ purástād víśvādhíko rudró mahárṣiḥ hiraṇya-garbháṃ paśyata jā́yamāna(g)ṃ sá no deváś śubháyā smr̥tyā sáṃyunaktu[\*144] 5.1.124.5[\*145] yásmāt páraṃ nā́param ásti kíṃcid yásmān nā́ṇīyo ná jyā́yo 'sti káścit vr̥kṣá iva stabdho diví tiṣṭhaty ékas ténedáṃ pūrṇáṃ púruṣena sárvam 5.1.124.6[\*146] ná kármaṇā na prajayā[\*147] dhánena tyā́genaike amr̥tatvám ānaśúḥ páreṇa nā́kaṃ níhitaṃ gúhāyāṃ vibhrā́jate yád yátayo viśánti 5.1.124.7[\*148] vedānta-vijñā́na-súniścitārthā́s[\*149] sáṃnyāsa-yogā́d yátayaś śuddha-sáttvāḥ té brahma-loké tu[\*150] párānta-kāle párāmr̥tāt[\*151] párimucyánti sárve 5.1.124.8[\*152] daharaṃ[\*153] vipāpmáṃ[\*154] pará-veśma-bhūtaṃ[\*155] yát puṇḍarīkáṃ purá--madhya-sa(gg)ṃsthám tátrāpi daharaṃ[\*156] gagánaṃ viśokas[\*157] tásmin yadantás tád úpāsitavyám 5.1.124.9[\*158] yád[\*159] vedādaú svaraḥ prokto vedā́nte ca pratíṣṭhitaḥ tásya prakŕ̥ti-līnasya yaḥ páras sa mahéśvaraḥ [\*136] VMP text incorrectly numbers this section as 114. [\*137] MahānU US 9.13;
+5.1.124[\*136].1[\*137] vayáṃ nā́ma prá bravāmā ghr̥ténāsmín[\*138] yajñé dhārayāmā[\*139] námobhiḥ úpa brahmā́ śr̥ṇavac chasyámānaṃ cátuś-śr̥ṅgo 'vamīd gaurá etát 5.1.124.2[\*140] catvā́ri śŕ̥ṅgā tráyo asya pā́dā dvé śīrṣé saptá hástāso asyá trídhā baddhó vr̥ṣabhó roravīti mahó devó mártyā(g)ṃ ā́ viveśa 5.1.124.3[\*141] trídhā hitáṃ paṇíbhir guhyámānaṃ gaví devā́so ghr̥tám ánv avindan[\*142] índra éka(g)ṃ sū́rya ékaṃ jajāna venā́d éka(gg)ṃ svadháyā níṣ ṭatakṣuḥ 5.1.124.4[\*143] yó devā́nāṃ prathamáṃ purástād víśvādhíko rudró mahárṣiḥ hiraṇya-garbháṃ paśyata jā́yamāna(g)ṃ sá no deváś śubháyā smr̥tyā sáṃyunaktu[\*144] 5.1.124.5[\*145] yásmāt páraṃ nā́param ásti kíṃcid yásmān nā́ṇīyo ná jyā́yo 'sti káścit vr̥kṣá iva stabdho diví tiṣṭhaty ékas ténedáṃ pūrṇáṃ púruṣena sárvam 5.1.124.6[\*146] ná kármaṇā na prajayā[\*147] dhánena tyā́genaike amr̥tatvám ānaśúḥ páreṇa nā́kaṃ níhitaṃ gúhāyāṃ vibhrā́jate yád yátayo viśánti 5.1.124.7[\*148] vedānta-vijñā́na-súniścitārthā́s[\*149] sáṃnyāsa-yogā́d yátayaś śuddha-sáttvāḥ té brahma-loké tu[\*150] párānta-kāle párāmr̥tāt[\*151] párimucyánti sárve 5.1.124.8[\*152] daharaṃ[\*153] vipāpmáṃ[\*154] pará-veśma-bhūtaṃ[\*155] yát puṇḍarīkáṃ purá--madhya-sa(gg)ṃsthám tátrāpi daharaṃ[\*156] gagánaṃ viśokas[\*157] tásmin yadantás tád úpāsitavyám 5.1.124.9[\*158] yád[\*159] vedādaú svaraḥ prokto vedā́nte ca pratíṣṭhitaḥ tásya prakŕ̥ti-līnasya yaḥ páras sa mahéśvaraḥ [\*136] VMP text incorrectly numbers this section as 114. [\*137] MahānU US 9.13;
 
 SwV 12.9 [\*138] US, RV ghr̥tasyāsmin; SwV ghr̥tenāsmin [\*139] Text: dhārāyāmā corrected to dhārayāmā. US, SwV dhārayāmā [\*140] MahānU US 10.1; SwV 12.10 [\*141] MahānU US 10.2; SwV 12.11 [\*142] Text: avindann [\*143] MahānU US 10.3; SwV 12.12 [\*144] US saṃyunakti [\*145] MahānU US 10.4; SwV 12.13 [\*146] MahānU US 10.5; SwV 12.14 [\*147] Text: prayā [\*148] MahānU US 10.6; SwV 12.15 [\*149] SwV -viniścitārthā́s replaces -súniścitārthā́s [\*150] US -lokeṣu replaces -loké tu [\*151] US parāmr̥tāḥ [\*152] MahānU US 10.7; SwV 12.16 [\*153] US, SwV dahraṃ [\*154] SwV vipāpaṃ [\*155] US varaṃ veśma-bhūtaṃ replaces pará-veśma-bhūtaṃ [\*156] US dahraṃ;
 
@@ -1358,7 +1358,7 @@ SwV dahre [\*157] SwV viśokaṃ [\*158] MahānU US 10.8; SwV 12.17 [\*159] US, 
 5.1.128.2 aśvínāv ā́vāhayāmi  
 5.1.128.3 sā́má-védam ā́vāhayāmi  
 5.1.128.4 vátsárān ā́vāhayāmi  
-5.1.128.5 ŕ̥g-védam ā́vāhayāmi  
+5.1.128.5 ŕ̥g-védam ā́vāhayāmi  
 5.1.128.6 vā́yum ā́vāhayāmi  
 5.1.128.7 ā́dítyam ā́vāhayāmi  
 5.1.128.8 ápsárása ā́vāhayāmi  
@@ -1367,8 +1367,8 @@ SwV dahre [\*157] SwV viśokaṃ [\*158] MahānU US 10.8; SwV 12.17 [\*159] US, 
 
 5.1.129.1 múnīnā́m ā́vāhayāmi  
 5.1.129.2 tákṣákam ā́vāhayāmi  
-5.1.129.3 ŕ̥tūn ā́vāhayāmi  
-5.1.129.4 bŕ̥haspátim ā́vāhayāmi  
+5.1.129.3 ŕ̥tūn ā́vāhayāmi  
+5.1.129.4 bŕ̥haspátim ā́vāhayāmi  
 5.1.129.5 śáṃ no devī́ḥ  
 5.1.129.6 agna ā́ yāhi  
 5.1.129.7 agním īle  
@@ -1376,7 +1376,7 @@ SwV dahre [\*157] SwV viśokaṃ [\*158] MahānU US 10.8; SwV 12.17 [\*159] US, 
 5.1.129.9 mahádbhis soṃbhasór bhúvanayór gámanayór medhyayór vibhavayór dévam abhísaṃjātam ápi brahmā́  
 5.1.129.10 sádā́ vedā́s tú yáśo mahā́n yáśo maha-dyutír maha-matír mahā́n púruṣo 'stu sadā-śiváḥ
 
-5.1.130.1 imā́ óṣadhayas saṃbabhūvús tā́s tāḥ sárvāḥ pávamāne 5.1.130.2 ánugatāś śā́ntiṃ kurvantu naḥ 5.1.130.3 abhí tvā śūra nonumó dugdhā ívá dhenávaḥ ī́śānam asyá jágatas súvardŕ̥śam ī́śānam indra tasthúṣaḥ 5.1.130.4 catvā́ri vā́k párimitā padā́ni tā́ni vidur brāhmaṇā́ yé manīṣíṇaḥ gúhā trī́ṇi níhitā néṅgayanti turī́yaṃ vācó manuṣyā vadanti 5.1.130.5 vā́rīś cátasras sadŕ̥śaḥ kavīnā́ṃ patyuḥ pratyā́varitā kṣadáṃś ca bhūyo bhūtyaí bhúvanasya púṣṭyai snā́yīta yas sáṃgataṃ snāpayāmi 5.1.130.6 ā́po hí ṣṭhā́ mayo-bhúvaḥ 5.1.130.7 iṣé tvorjé tvā
+5.1.130.1 imā́ óṣadhayas saṃbabhūvús tā́s tāḥ sárvāḥ pávamāne 5.1.130.2 ánugatāś śā́ntiṃ kurvantu naḥ 5.1.130.3 abhí tvā śūra nonumó dugdhā ívá dhenávaḥ ī́śānam asyá jágatas súvardŕ̥śam ī́śānam indra tasthúṣaḥ 5.1.130.4 catvā́ri vā́k párimitā padā́ni tā́ni vidur brāhmaṇā́ yé manīṣíṇaḥ gúhā trī́ṇi níhitā néṅgayanti turī́yaṃ vācó manuṣyā vadanti 5.1.130.5 vā́rīś cátasras sadŕ̥śaḥ kavīnā́ṃ patyuḥ pratyā́varitā kṣadáṃś ca bhūyo bhūtyaí bhúvanasya púṣṭyai snā́yīta yas sáṃgataṃ snāpayāmi 5.1.130.6 ā́po hí ṣṭhā́ mayo-bhúvaḥ 5.1.130.7 iṣé tvorjé tvā
 
 5.1.131.1 ā́pa undantu  
 5.1.131.2 mitrás suvarṇáḥ  
@@ -1390,7 +1390,7 @@ SwV dahre [\*157] SwV viśokaṃ [\*158] MahānU US 10.8; SwV 12.17 [\*159] US, 
 5.1.131.10 imé dhūpā́s surabhíno divyá-dhūpādhivā́sitāḥ  
 5.1.131.11 pūtā́ brahma-pavítreṇa pūtā́s sū́ryasya rasmíbhiḥ  
 5.1.131.12 śubhrā́ jyótiś ca devā́nāṃ tejáś ca satata-prabháḥ  
-prabhās-karó mahā-tejā dīpó 'yaṃ pratigŕ̥hyātām
+prabhās-karó mahā-tejā dīpó 'yaṃ pratigŕ̥hyātām
 
 5.1.0.36 ā́vāhayāmi śivórjé tvādhivā́sitās trī́ṇi ca
 
@@ -1398,9 +1398,9 @@ prabhās-karó mahā-tejā dīpó 'yaṃ pratigŕ̥hyātām
 
 5.1.133.1 sá te jānāti sumatíṃ yaviṣṭha yá ī́vate bráhmaṇe gātúm aírat víśvāny asmai sudínāni rāyó dyumnā́ny aryó ví dúro abhí dyaut 5.1.133.2 séd agne astu subhágas sudā́nur yás tvā nítyena havíṣā yá ukthaíḥ píprīṣati svá ā́yuṣi duroṇé víśvéd asmai sudínā sā́sad iṣṭíḥ 5.1.133.3 árcāmi te sumatíṃ ghóṣy arvā́k sáṃ te vāvā́tā jaratām iyáṃ gī́ḥ sváśvās tvā suráthā marjayemāsmé kṣatrā́ṇi dhārayer ánu dyū́n 5.1.133.4 ihá tvā bhū́ry ā cared úpa tmán dóṣā-vastar dīdivā́(g)ṃsam ánu dyū́n krī́ḍantas tvā sumánasas sapemābhí dyumnā́ tasthivā́(g)ṃso jánānām 5.1.133.5 yás tvā sváśvas suhiraṇyó agna upayāti vásumatā ráthena tásya trātā́ bhavasi tásya sákhā yás ta ātithyám ānuṣág jújoṣat[\*196] [\*196] The VMP text divides this verse between two sections, making the second line of this verse the first line of chapter 134. The numbering has been adjusted so that the complete verse now comes at the end of chapter 133.
 
-5.1.134.1 mahó rujāmi bandhútā vácobhis tán mā pitúr gótamād ánv iyāya tván no asyá vácasaś cikiddhi hótar yaviṣṭha sukrato dámūnāḥ 5.1.134.2 ásvapnajas taráṇayas suśévā[\*197] átandrāso 'vr̥kā́ áśramiṣṭhāḥ té pāyávas sadhríyañco niṣádyā́gne táva naḥ pāntv amūra 5.1.134.3 yé pāyávo māmateyán te agne páśyanto andháṃ duritā́d árakṣan rarákṣa tānt[\*198] sukŕ̥to viśvá-vedā dípsanta íd ripávo nā́ha debhuḥ 5.1.134.4 tváyā vayá(g)ṃ sadhanyas tvotās táva práṇīty aśyāma[\*199] vā́jān ubhā́ śá(g)ṃsā sūdaya satyatāte 'nuṣṭhuyā́ kr̥ṇuhy ahrayāṇa 5.1.134.5 ayā́ te agne samídhā vidhema práti stóma(g)ṃ śasyámānaṃ gr̥bhāya dáhāśáso rakṣásaḥ pāhy asmā́n druhó nidó mitramaho avadyā́t[\*200] [\*197] Text: suśśévā [\*198] Text: tānth; TS tānt; RV tān [\*199] TS āśyāma; RV aśyāma [\*200] The VMP text divides this verse between two sections, making the second line of this verse the first line of chapter 135. The numbering has been adjusted so that the complete verse now comes at the end of chapter 134.
+5.1.134.1 mahó rujāmi bandhútā vácobhis tán mā pitúr gótamād ánv iyāya tván no asyá vácasaś cikiddhi hótar yaviṣṭha sukrato dámūnāḥ 5.1.134.2 ásvapnajas taráṇayas suśévā[\*197] átandrāso 'vr̥kā́ áśramiṣṭhāḥ té pāyávas sadhríyañco niṣádyā́gne táva naḥ pāntv amūra 5.1.134.3 yé pāyávo māmateyán te agne páśyanto andháṃ duritā́d árakṣan rarákṣa tānt[\*198] sukŕ̥to viśvá-vedā dípsanta íd ripávo nā́ha debhuḥ 5.1.134.4 tváyā vayá(g)ṃ sadhanyas tvotās táva práṇīty aśyāma[\*199] vā́jān ubhā́ śá(g)ṃsā sūdaya satyatāte 'nuṣṭhuyā́ kr̥ṇuhy ahrayāṇa 5.1.134.5 ayā́ te agne samídhā vidhema práti stóma(g)ṃ śasyámānaṃ gr̥bhāya dáhāśáso rakṣásaḥ pāhy asmā́n druhó nidó mitramaho avadyā́t[\*200] [\*197] Text: suśśévā [\*198] Text: tānth; TS tānt; RV tān [\*199] TS āśyāma; RV aśyāma [\*200] The VMP text divides this verse between two sections, making the second line of this verse the first line of chapter 135. The numbering has been adjusted so that the complete verse now comes at the end of chapter 134.
 
-5.1.135.1 rakṣo-háṇaṃ vājínam ā́ jigharmi mitráṃ práthiṣṭham úpa yāmi śárma śíśāno agníḥ krátubhis sámiddhas sá no dívā sá riṣáḥ pātu náktam 5.1.135.2 ví jyótiṣā br̥hatā́ bhāty agnír āvír víśvāni kr̥ṇute mahītvā́ prā́devīr māyā́s sahate durévāś śíśīte śŕ̥ṅge rákṣase viníkṣe 5.1.135.3 utá svānā́so diví ṣantv agnés tigmā́yudhā rákṣase hántavā́ u máde cid asya prá rujanti bhā́mā ná varante paribādhó ádevīḥ 5.1.135.4 mahā́(g)ṃ índro nr̥vád ā́ carṣaṇiprāḥ 5.1.135.5 trātā́ram índram 5.1.135.6 agnír ā́yuṣmān 5.1.135.7 svasti-dā́ viśás-pátiḥ
+5.1.135.1 rakṣo-háṇaṃ vājínam ā́ jigharmi mitráṃ práthiṣṭham úpa yāmi śárma śíśāno agníḥ krátubhis sámiddhas sá no dívā sá riṣáḥ pātu náktam 5.1.135.2 ví jyótiṣā br̥hatā́ bhāty agnír āvír víśvāni kr̥ṇute mahītvā́ prā́devīr māyā́s sahate durévāś śíśīte śŕ̥ṅge rákṣase viníkṣe 5.1.135.3 utá svānā́so diví ṣantv agnés tigmā́yudhā rákṣase hántavā́ u máde cid asya prá rujanti bhā́mā ná varante paribādhó ádevīḥ 5.1.135.4 mahā́(g)ṃ índro nr̥vád ā́ carṣaṇiprāḥ 5.1.135.5 trātā́ram índram 5.1.135.6 agnír ā́yuṣmān 5.1.135.7 svasti-dā́ viśás-pátiḥ
 
 5.1.0.37 ágne ráthena gr̥bhā́yā́yuṣmān ékañ ca
 
@@ -1465,7 +1465,7 @@ prabhās-karó mahā-tejā dīpó 'yaṃ pratigŕ̥hyātām
 5.1.140.2 várúṇam ā́vāhayāmi  
 5.1.140.3 kúbéram ā́vāhayāmi  
 5.1.140.4 ágnim ā́vāhayāmi  
-5.1.140.5 nírŕ̥tim ā́vāhayāmi  
+5.1.140.5 nírŕ̥tim ā́vāhayāmi  
 5.1.140.6 vā́yum ā́vāhayāmi  
 5.1.140.7 ī́śā́nam ā́vāhayāmi  
 5.1.140.8 súbhádram ā́vāhayāmi  
@@ -1491,14 +1491,14 @@ prabhās-karó mahā-tejā dīpó 'yaṃ pratigŕ̥hyātām
 5.1.142.6 várúṇam ā́vāhayāmi  
 5.1.142.7 kúbéram ā́vāhayāmi  
 5.1.142.8 ágnim ā́vāhayāmi  
-5.1.142.9 nírŕ̥tim ā́vāhayāmi  
+5.1.142.9 nírŕ̥tim ā́vāhayāmi  
 5.1.142.10 vā́yum ā́vāhayāmi
 
 5.1.143.1 ī́śā́nam ā́vāhayāmi  
 5.1.143.2 brahmā́nam ā́vāhayāmi  
 5.1.143.3 mā́rkáṇḍéyam ā́vāhayāmi  
 5.1.143.4 śáṃkáram ā́vāhayāmi  
-5.1.143.5 bhŕ̥gum ā́vāhayāmi  
+5.1.143.5 bhŕ̥gum ā́vāhayāmi  
 5.1.143.6 dhā́tā́ram ā́vāhayāmi  
 5.1.143.7 vídhā́tā́ram ā́vāhayāmi  
 5.1.143.8 bhúváṅgam ā́vāhayāmi  
@@ -1530,7 +1530,7 @@ prabhās-karó mahā-tejā dīpó 'yaṃ pratigŕ̥hyātām
 [\*203] 1946 edition omits this verse  
 [\*204] In the 1984 edition this verse is the first verse of the next section, i.e. 5.1.146.1.
 
-5.1.146.1 sáptá-róhíṇīr ā́vāhayāmi 5.1.146.2 sáptá-mā́tr̥̄r ā́vāhayāmi 5.1.146.3 nírŕ̥tim ā́vāhayāmi 5.1.146.4 bŕ̥háspátím ā́vāhayāmi[\*205] 5.1.146.5 dhā́trī́m ā́vāhayāmi[\*206] 5.1.146.6 máhā́-kā́lim[\*207] ā́vāhayāmi 5.1.146.7 púrúṣam ā́vāhayāmi 5.1.146.8 várúṇam ā́vāhayāmi 5.1.146.9 búdham ā́vāhayāmi 5.1.146.10 jyéṣṭhām ā́vāhayāmi 5.1.146.11 púṣpá-rákṣákam ā́vāhayāmi[\*208] 5.1.146.12 vā́yum ā́vāhayāmi [\*205] 1946 edition omits this verse [\*206] 1946 edition omits this verse [\*207] Text: kāḷim. This verse is omitted in the 1984 edition. (mahā-kālī ?) [\*208] In the 1984 edition this verse is the first verse of the next section, i.e. 5.1.147.1.
+5.1.146.1 sáptá-róhíṇīr ā́vāhayāmi 5.1.146.2 sáptá-mā́tr̥̄r ā́vāhayāmi 5.1.146.3 nírŕ̥tim ā́vāhayāmi 5.1.146.4 bŕ̥háspátím ā́vāhayāmi[\*205] 5.1.146.5 dhā́trī́m ā́vāhayāmi[\*206] 5.1.146.6 máhā́-kā́lim[\*207] ā́vāhayāmi 5.1.146.7 púrúṣam ā́vāhayāmi 5.1.146.8 várúṇam ā́vāhayāmi 5.1.146.9 búdham ā́vāhayāmi 5.1.146.10 jyéṣṭhām ā́vāhayāmi 5.1.146.11 púṣpá-rákṣákam ā́vāhayāmi[\*208] 5.1.146.12 vā́yum ā́vāhayāmi [\*205] 1946 edition omits this verse [\*206] 1946 edition omits this verse [\*207] Text: kāḷim. This verse is omitted in the 1984 edition. (mahā-kālī ?) [\*208] In the 1984 edition this verse is the first verse of the next section, i.e. 5.1.147.1.
 
 5.1.147.1 śúkram ā́vāhayāmi  
 5.1.147.2 sáptárṣīn[\*209] ā́vāhayāmi  
@@ -1542,7 +1542,7 @@ prabhās-karó mahā-tejā dīpó 'yaṃ pratigŕ̥hyātām
 5.1.147.8 nyákṣam ā́vāhayāmi  
 5.1.147.9 vívásvátam ā́vāhayāmi  
 5.1.147.10 mitrám ā́vāhayāmi  
-[\*209] 1984 edition: bhŕ̥gv-ā́dí-sáptárṣīn
+[\*209] 1984 edition: bhŕ̥gv-ā́dí-sáptárṣīn
 
 5.1.148.1 kṣattāram ā́vāhayāmi  
 5.1.148.2 śrī́-bhū́tam ā́vāhayāmi  
@@ -1573,7 +1573,7 @@ At this point the accents resume with an udātta over mā́m, the last word of t
 Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \`O Brahman', he says, for he is a Brahman. \`O Bhārata', he says, for he bears the sacrifice to the gods. \`Kindled by the gods', he says, for the gods kindled him. \`Kindled by Manu', he says, for Manu kindled him after the gods. \`Praised by the R̥ṣis', he says, for the R̥ṣis praised him. \`Rejoiced in by sages', he says, for learned people are sages. \`Celebrated by the poets', he says, for learned people are the poets. \`Quickened by the holy power (Brahman)', he says, for he is quickened by the holy power (Brahman). \`With ghee offering', he says, for ghee is his dearest offering. \`Leader of the sacrifices', he says, for he is the leader of the sacrifices. \`Charioteer of the rites', he says, for he is the chariot of the gods. \`The Hotr̥ unsurpassed', he says, for no one surpasses him. \`Surpassing, bearing the oblation', he says, for he surpasses all. \`The mouth dish, the ladle of the gods', he says, for he is the ladle of the gods. \`The bowl from which the gods drink', he says, for he is the bowl from which the gods drink. \`O Agni, like a felly the spokes, thou dost surround the gods', he says, for he surrounds the gods. If he were to say, \`Bring hither the gods to the pious sacrificer', he would produce an enemy for him. \`Bring hither the gods to the sacrificer', he says; verily with that he makes the sacrificer to grow great.” [\*247] This verse is in parentheses in the Sanskrit text.
 
 5.1.153.1 devéddho mánv-iddhaḥ[\*248]  
-5.1.153.2 ŕ̥ṣi-ṣṭuto víprānumaditaḥ kavi-śastó bráhma-sa(g)ṃśito ghr̥tā́havanaḥ  
+5.1.153.2 ŕ̥ṣi-ṣṭuto víprānumaditaḥ kavi-śastó bráhma-sa(g)ṃśito ghr̥tā́havanaḥ  
 5.1.153.3 praṇī́r yajñā́nām  
 5.1.153.4 ráthīr[\*249] adhvarā́ṇām  
 5.1.153.5 atū́rto hótā  
@@ -1600,7 +1600,7 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.155.2 āyātu bhagavatī śrīs svarṇa-varṇā sa-gaṇā sa-sainyā śrī-parama-puruṣa-sahāyā saha-devatābhir anumanyatām  
 5.1.155.3 yā padmāsanā padma-hastā haṃsa-niryākhya-vāhinī nityam r̥ṣibhiś cānugāminī tām ajāṃ padma-netrīṃ bhagavatīṃ śrī́m  
 5.1.155.4 śríyam ā́vaha  
-5.1.155.5 dhŕ̥tīm ā́vaha  
+5.1.155.5 dhŕ̥tīm ā́vaha  
 5.1.155.6 pávítrīm ā́vaha  
 5.1.155.7 prámódā́yínīm ā́vaha  
 5.1.155.8 medínī devī́  
@@ -1618,7 +1618,7 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.156.8 ácyutāya júṣṭaṃ nírvapāmi  
 5.1.156.9 ániruddhāya júṣṭaṃ nírvapāmi  
 5.1.156.10 śríyai júṣṭaṃ nírvapāmi  
-5.1.156.11 dhŕ̥tyai júṣṭaṃ nírvapāmi  
+5.1.156.11 dhŕ̥tyai júṣṭaṃ nírvapāmi  
 5.1.156.12 pavítryai júṣṭaṃ nírvapāmi  
 5.1.156.13 prámódā́yínyai júṣṭaṃ nírvapāmi  
 5.1.156.14 háríṇyai júṣṭaṃ nírvapāmi  
@@ -1635,7 +1635,7 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.157.4 ácyutāya svā́hā  
 5.1.157.5 ániruddhāya svā́hā  
 5.1.157.6 śríyai svā́hā  
-5.1.157.7 dhŕ̥tyaí svā́hā  
+5.1.157.7 dhŕ̥tyaí svā́hā  
 5.1.157.8 pavítryai svā́hā  
 5.1.157.9 pramódā́yinyai svā́hā  
 5.1.157.10 haríṇyai svā́hā
@@ -1652,7 +1652,7 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.158.10 khyātīśā́ya svā́hā  
 [\*254] Text: dhātr̥-nādhāya
 
-5.1.159.1 bhŕ̥gave svā́hā  
+5.1.159.1 bhŕ̥gave svā́hā  
 5.1.159.2 bráhmaṇe svā́hā  
 5.1.159.3 prajā́-pataye svā́hā  
 5.1.159.4 pitāmahā́ya svā́hā  
@@ -1769,7 +1769,7 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.169.3 pīta-varṇā́ya svā́hā  
 5.1.169.4 gúrave svā́hā  
 5.1.169.5 taiṣyā́ya svā́hā  
-5.1.169.6 bŕ̥haspátaye svā́hā  
+5.1.169.6 bŕ̥haspátaye svā́hā  
 5.1.169.7 budhā́ya svā́hā  
 5.1.169.8 śyāmā́ya svā́hā  
 5.1.169.9 saumyā́ya svā́hā  
@@ -1856,11 +1856,11 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.176.10 árvavátyai svā́hā
 
 5.1.177.1 gaṅgā-vā́ṇyai svā́hā  
-5.1.177.2 sŕ̥jantyai svā́hā  
+5.1.177.2 sŕ̥jantyai svā́hā  
 5.1.177.3 pádmā-pitre svā́hā  
 5.1.177.4 dhātr̥-nāthā́ya[\*260] svā́hā  
 5.1.177.5 khyātīśā́ya svā́hā  
-5.1.177.6 bhŕ̥gave svā́hā  
+5.1.177.6 bhŕ̥gave svā́hā  
 5.1.177.7 saṃbhūtīśā́ya svā́hā  
 5.1.177.8 marī́caye svā́hā  
 5.1.177.9 śocíṣmate svā́hā  
@@ -1916,7 +1916,7 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.182.3 bhr̥gu-pátnyai svā́hā  
 5.1.182.4 sárásvátyai svā́hā  
 5.1.182.5 śríyai svā́hā  
-5.1.182.6 dhŕ̥tyai svā́hā  
+5.1.182.6 dhŕ̥tyai svā́hā  
 5.1.182.7 pávitryai svā́hā  
 5.1.182.8 pramódā́yínyai svā́hā  
 5.1.182.9 nyakṣā́ya svā́hā  
@@ -1973,7 +1973,7 @@ Keith's translation: “\`O Agni, thou art great', he says, for Agni is great. \
 5.1.187.2 ghanāghanányai svā́hā  
 5.1.187.3 kā́lyai[\*264] svā́hā  
 5.1.187.4 nā́līka[\*265]-daṃṣṭryai svā́hā  
-5.1.187.5 vŕ̥ṣabha-vāhanā́yai svā́hā  
+5.1.187.5 vŕ̥ṣabha-vāhanā́yai svā́hā  
 5.1.187.6 veda-dhāríṇyai svā́hā  
 5.1.187.7 puṣpa-rakṣakā́ya svā́hā  
 5.1.187.8 harítā́ya svā́hā  
@@ -2060,7 +2060,7 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.2.4 sátyā́tmakā́ya svā́hā  
 5.2.2.5 jñā́ná-mayā́ya svā́hā  
 5.2.2.6 sárva-saṃhārāya svā́hā  
-5.2.2.7 dhŕ̥tyai svā́hā  
+5.2.2.7 dhŕ̥tyai svā́hā  
 5.2.2.8 paúṣṇyai svā́hā  
 5.2.2.9 ácyutāya svā́hā  
 5.2.2.10 áparímitā́ya svā́hā
@@ -2191,7 +2191,7 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.13.10 mahā́-devā́ya svā́hā
 
 5.2.14.1 śríyai svā́hā  
-5.2.14.2 dhŕ̥tyai svā́hā  
+5.2.14.2 dhŕ̥tyai svā́hā  
 5.2.14.3 pavítryai svā́hā  
 5.2.14.4 pramódā́yínyai svā́hā  
 5.2.14.5 haríṇyai svā́hā  
@@ -2309,7 +2309,7 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.24.5 pádmā-pitre svā́hā  
 5.2.24.6 dhātr̥-nāthā́ya[\*279] svā́hā  
 5.2.24.7 khyātīśā́ya svā́hā  
-5.2.24.8 bhŕ̥gave svā́hā  
+5.2.24.8 bhŕ̥gave svā́hā  
 5.2.24.9 dhā́tre svā́hā  
 5.2.24.10 daṃbhíne svā́hā  
 [\*278] cf. 5.1.159.7, r̥ṣabha-vāhanāya, which occurs in a similar sequences of verses (i.e. 5.1.159.6-9 cf. 5.2.24.1-4).  
@@ -2423,7 +2423,7 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.34.3 śátru-hantre svā́hā  
 5.2.34.4 varā́yudhāya svā́hā  
 5.2.34.5 śáṅkha-cūline[\*284] svā́hā  
-5.2.34.6 vŕ̥kṣa-daṇḍā́ya svā́hā  
+5.2.34.6 vŕ̥kṣa-daṇḍā́ya svā́hā  
 5.2.34.6 śvétā́bhāya svā́hā  
 5.2.34.7 ghora-rūpā́ya svā́hā  
 5.2.34.8 cákra-cūline[\*285] svā́hā  
@@ -2485,7 +2485,7 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.41.2 pīta-varṇā́ya svā́hā  
 5.2.41.3 gúrave svā́hā  
 5.2.41.4 taiṣyā́ya svā́hā  
-5.2.41.5 bŕ̥haspátaye svā́hā  
+5.2.41.5 bŕ̥haspátaye svā́hā  
 5.2.41.6 śukrā́ya svā́hā  
 5.2.41.7 kāvyā́ya svā́hā  
 5.2.41.8 bhārgavā́ya svā́hā  
@@ -2766,9 +2766,9 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.65.6 kumúdvatyai svā́hā  
 5.2.65.7 susahā́yai svā́hā  
 5.2.65.8 susaṃbharā́yai svā́hā  
-5.2.65.9 nivŕ̥ttyai[\*308] svā́hā  
+5.2.65.9 nivŕ̥ttyai[\*308] svā́hā  
 5.2.65.10 utpalakā́yai svā́hā  
-[\*308] Text: nivŕ̥tyai
+[\*308] Text: nivŕ̥tyai
 
 5.2.66.1 sugandhínyai svā́hā  
 5.2.66.2 sarva-modā́yai svā́hā  
@@ -2804,13 +2804,13 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.69.6 pádmā-pitre svā́hā  
 5.2.69.7 dhātr̥-nāthā́ya[\*314] svā́hā  
 5.2.69.8 khyātīśā́ya svā́hā  
-5.2.69.9 bhŕ̥gave svā́hā  
+5.2.69.9 bhŕ̥gave svā́hā  
 5.2.69.10 sambhūtīśā́ya svā́hā  
 [\*314] Text: -nādhā́ya
 
 5.2.70.1 marī́caye svā́hā  
 5.2.70.2 śocíṣmate svā́hā  
-5.2.70.3 paurṇamāsá-bhŕ̥tā́ya svā́hā  
+5.2.70.3 paurṇamāsá-bhŕ̥tā́ya svā́hā  
 5.2.70.4 kṣamādhavā́ya svā́hā  
 5.2.70.5 pulahā́ya svā́hā  
 5.2.70.6 kardamāya[\*315] svā́hā  
@@ -3008,7 +3008,7 @@ príyátā́ṃ bhágavān viṣṇu-bhūtā́ya svā́hā “háriḥ óṃ tat
 5.2.88.3 yakṣā́ya svā́hā  
 5.2.88.4 ādityā́ya svā́hā  
 5.2.88.5 satyakā́ya svā́hā  
-5.2.88.6 bhŕ̥śāntā́ya svā́hā  
+5.2.88.6 bhŕ̥śāntā́ya svā́hā  
 5.2.88.7 antárikṣāya svā́hā  
 5.2.88.8 durgā́yai svā́hā  
 5.2.88.9 ghóṭa-mukhyai svā́hā  
@@ -3076,25 +3076,25 @@ háriḥ óṃ tatth sat
 
 6.0.1 cákṣur ā́tata(gg)ṃ svā́hā dvé ca
 
-6.2.1[\*328] sahásra-śīrṣā púruṣas sahasrākṣás sáhásra-pāt sá bhū́miṃ viśváto vr̥tvā́ty atiṣṭad daśāṅgulá(gg)ṃ svā́hā 6.2.2 púruṣa evédá(g)ṃ sárvaṃ yád bhūtáṃ yác ca bhávyam utā́mr̥tatvásyéśāno yad ánnenātiróhati svā́hā 6.2.3 etā́vān asya mahimā́to jyā́yā́(g)ṃś ca pū́ruṣaḥ pā́do 'sya víśvā bhūtā́ni tri-pā́d asyāmŕ̥taṃ diví svā́hā 6.2.4 tri-pā́d ūrdhvá úd ait púruṣaḥ pā́do 'syehā́bhávāt púnaḥ táto víṣvaṅ vy akrāmat sāśanānaśané abhí svā́hā 6.2.5 tásmād virā́ḍ[\*329] ajāyata virā́jo ádhí pū́ruṣaḥ sá jāto áty aricyata paścā́d bhū́mim átho purás svā́hā [\*328] Begin TA 3.12 [\*329] RV: virā́l
+6.2.1[\*328] sahásra-śīrṣā púruṣas sahasrākṣás sáhásra-pāt sá bhū́miṃ viśváto vr̥tvā́ty atiṣṭad daśāṅgulá(gg)ṃ svā́hā 6.2.2 púruṣa evédá(g)ṃ sárvaṃ yád bhūtáṃ yác ca bhávyam utā́mr̥tatvásyéśāno yad ánnenātiróhati svā́hā 6.2.3 etā́vān asya mahimā́to jyā́yā́(g)ṃś ca pū́ruṣaḥ pā́do 'sya víśvā bhūtā́ni tri-pā́d asyāmŕ̥taṃ diví svā́hā 6.2.4 tri-pā́d ūrdhvá úd ait púruṣaḥ pā́do 'syehā́bhávāt púnaḥ táto víṣvaṅ vy akrāmat sāśanānaśané abhí svā́hā 6.2.5 tásmād virā́ḍ[\*329] ajāyata virā́jo ádhí pū́ruṣaḥ sá jāto áty aricyata paścā́d bhū́mim átho purás svā́hā [\*328] Begin TA 3.12 [\*329] RV: virā́l
 
-6.3.1 yát púruṣena havíṣā devā́ yajñám átanvata vasantó asyāsīd ā́jyam grīṣmá idhmáś śarád dhavís svā́hā 6.3.2 saptā́syāsan paridháyas trís saptá samídhaḥ kr̥tā́ḥ devā́ yád yajñáṃ tánvānā́ ábadhnan púruṣaṃ paśú(gg)ṃ svā́hā[\*330] 6.3.3 táṃ yajñáṃ barhíṣi praúkṣan púruṣaṃ jātám agratáḥ téna devā́ áyajanta sādhyā́ r̥ṣayaś ca yé svā́hā 6.3.4 tásmād yajñā́th[\*331] sarva-hútas sáṃbhr̥taṃ pŕ̥ṣádājyáṃ paśū́(g)ṃs tā́(g)ṃś cakre vāyavyā́n ā́raṇyā́n grāmyā́ś ca yé svā́hā 6.3.5 tásmād yajñā́th[\*332] sarva-húto[\*333] ŕ̥cas sā́māni jajñire chándā́(g)ṃsi jajñire tásmād yájus tásmād ajāyata svā́hā [\*330] RV 10.90.15 [out of order]; TA; (VC p. 973) [\*331] RV: yajñā́t [\*332] RV: yajñā́t [\*333] RV: sarva-húta
+6.3.1 yát púruṣena havíṣā devā́ yajñám átanvata vasantó asyāsīd ā́jyam grīṣmá idhmáś śarád dhavís svā́hā 6.3.2 saptā́syāsan paridháyas trís saptá samídhaḥ kr̥tā́ḥ devā́ yád yajñáṃ tánvānā́ ábadhnan púruṣaṃ paśú(gg)ṃ svā́hā[\*330] 6.3.3 táṃ yajñáṃ barhíṣi praúkṣan púruṣaṃ jātám agratáḥ téna devā́ áyajanta sādhyā́ r̥ṣayaś ca yé svā́hā 6.3.4 tásmād yajñā́th[\*331] sarva-hútas sáṃbhr̥taṃ pŕ̥ṣádājyáṃ paśū́(g)ṃs tā́(g)ṃś cakre vāyavyā́n ā́raṇyā́n grāmyā́ś ca yé svā́hā 6.3.5 tásmād yajñā́th[\*332] sarva-húto[\*333] ŕ̥cas sā́māni jajñire chándā́(g)ṃsi jajñire tásmād yájus tásmād ajāyata svā́hā [\*330] RV 10.90.15 [out of order]; TA; (VC p. 973) [\*331] RV: yajñā́t [\*332] RV: yajñā́t [\*333] RV: sarva-húta
 
-6.4.1 tásmād áśvā ajāyanta yé ké cobhayā́dataḥ gā́vo ha jajñire tásmāt tásmāj jātā́ ajāváyas svā́hā 6.4.2 yát púruṣam vy adadhuḥ katidhā́ vy kalpayan múkhaṃ kím asya kaú bāhū́ kā́ ūrū́ pā́dāv[\*334] ucyete svā́hā 6.4.3 brāhmaṇó 'sya múkham āsīd bāhū́ rājanyáḥ kr̥táḥ ūrū́ tád asya yád vaíśyaḥ padbhyā́(g)ṃ śūdró ajāyata svā́hā 6.4.4 candrámā mánaso jātáś cákṣos sū́ryo ajāyata múkhād índraś cāgníś ca prāṇā́d vāyur ajāyata svā́hā 6.4.5 nā́bhyā āsīd antárikṣaṃ śīrṣṇó dyáus sám avartata padbhyā́ṃ bhū́mir díśaś śrótrāt táthā lokā́(g)ṃ akalpayan[\*335] svā́hā 6.4.6 védāhám etáṃ púruṣaṃ mahā́ntam ādityá-varṇaṃ támasas tú pāré sárvāṇi rūpā́ṇi vicítya dhī́ro[\*336] nā́māni kr̥tvā́bhivádan yádā́ste svā́hā 6.4.7 dhātā́ purástād yám udājahā́ra śakráh právidvā́n pradíśaś cátasraḥ tám eváṃ vidvā́n amŕ̥ta ihá bhavati nā́nyáh pánthā áyanāya vidyate svā́hā[\*337] 6.4.8 yajñéna yajñám ayajanta devā́s tā́ni dhármāṇi práthamā́ny āsan[\*338] té ha nā́kaṃ mahimā́nas sacante[\*339] yatra pū́rve sādhyā́s sánti devā́s svā́hā[\*340] [\*334] RV: pā́dā; TA: pādāv [\*335] TA: akalpayann [\*336] TA: dhī́raḥ [\*337] cf. p. 407 tam eva vi...; TA 3.12.7 (VC p. 518) [\*338] TA: āsann [\*339] RV: sacanta [\*340] End TA 3.12
+6.4.1 tásmād áśvā ajāyanta yé ké cobhayā́dataḥ gā́vo ha jajñire tásmāt tásmāj jātā́ ajāváyas svā́hā 6.4.2 yát púruṣam vy adadhuḥ katidhā́ vy kalpayan múkhaṃ kím asya kaú bāhū́ kā́ ūrū́ pā́dāv[\*334] ucyete svā́hā 6.4.3 brāhmaṇó 'sya múkham āsīd bāhū́ rājanyáḥ kr̥táḥ ūrū́ tád asya yád vaíśyaḥ padbhyā́(g)ṃ śūdró ajāyata svā́hā 6.4.4 candrámā mánaso jātáś cákṣos sū́ryo ajāyata múkhād índraś cāgníś ca prāṇā́d vāyur ajāyata svā́hā 6.4.5 nā́bhyā āsīd antárikṣaṃ śīrṣṇó dyáus sám avartata padbhyā́ṃ bhū́mir díśaś śrótrāt táthā lokā́(g)ṃ akalpayan[\*335] svā́hā 6.4.6 védāhám etáṃ púruṣaṃ mahā́ntam ādityá-varṇaṃ támasas tú pāré sárvāṇi rūpā́ṇi vicítya dhī́ro[\*336] nā́māni kr̥tvā́bhivádan yádā́ste svā́hā 6.4.7 dhātā́ purástād yám udājahā́ra śakráh právidvā́n pradíśaś cátasraḥ tám eváṃ vidvā́n amŕ̥ta ihá bhavati nā́nyáh pánthā áyanāya vidyate svā́hā[\*337] 6.4.8 yajñéna yajñám ayajanta devā́s tā́ni dhármāṇi práthamā́ny āsan[\*338] té ha nā́kaṃ mahimā́nas sacante[\*339] yatra pū́rve sādhyā́s sánti devā́s svā́hā[\*340] [\*334] RV: pā́dā; TA: pādāv [\*335] TA: akalpayann [\*336] TA: dhī́raḥ [\*337] cf. p. 407 tam eva vi...; TA 3.12.7 (VC p. 518) [\*338] TA: āsann [\*339] RV: sacanta [\*340] End TA 3.12
 
 6.0.2 pura svā́hā 'jāyáta svā́hā 'kalpayan svā́hā ṣaṭ ca
 
 6.5.1 híraṇya-varṇāṃ háriṇīṃ suvárṇa rajatás rajām candrā́ṃ hiráṇmayīṃ lakṣmī́ṃ jā́tavedo mam ā́vaha svā́hā[\*341] 6.5.2 tāṃ ma ā́vaha jā́ta vedo lakṣmī́m ánapagāmínīm yásyāṃ híraṇyaṃ vindéyaṃ gā́máśvaṃ púrúṣā́n aháṃ svā́hā[\*342] 6.5.3 aśva-pūrvā́ṃ[\*343] ratha-madhyā́ṃ hastínād aprabódhinīm śríyaṃ devī́m úpa hvaye śrī́r mā devī́ juṣatāṃ svā́hā[\*344] 6.5.4 kāṃsosmi tā́ṃ híraṇya prākā́rā mārdrā́ṃ jválantīṃ tr̥ptā́ṃ tarpáyantīm padme sthítā́ṃ padmá-varṇāṃ tvā́m ihópa-hvaye śríyaṃ svā́hā[\*345] 6.5.5 candrā́ṃ prabhāsā́ṃ yaśás ā jválantīṃ śríyaṃ loké devá-juṣṭām udārā́m tā́ṃ padmánemīṃ śáraṇam aháṃ prápadye 'lakṣmī́r me naśyatāṃ tvā́ṃ vr̥ṇomi svā́hā[\*346] [\*341] Beginning here with verse 6.5.1 and ending with 6.7.7 we find the “Śrī-sūkta” of the R̥g Veda Khilas. The verse numbers given are from Scheftelowitz, pp. 72-73, RVKh 2.6.1-15. The verse numbers in parentheses are from Bloomfield. RVKh 2.6.1 (5.87.1) (VC p. 1069) [\*342] RVKh 2.6.2 (5.87.2) (VC p. 462) [\*343] RVKh/VC: aśvapūrṇāṃ [\*344] RVKh 2.6.3 (5.87.3) (VC p. 127) [\*345] RVKh 2.6.4 (5.87.4) (VC p. 323) [\*346] RVKh 2.6.5 (5.87.5) (VC p. 366)
 
-6.6.1 ādityá-varṇe tápasó 'dhí-jātó vánas-páti stáva vr̥kṣó 'thá[\*347] bilváḥ tásya phálāni tápasā́ nudantu māyā́ntarā yā́ś ca bāhyā́ alakṣmī́s svā́hā[\*348] 6.6.2 úpaitu mā́ṃ deva-sakháḥ kīrtíś ca máṇinā sahá prādur bhutó 'smi rāṣṭre 'smín kīrtím r̥ddhiṃ dadā́tu me svā́hā[\*349] 6.6.3 kṣút pipāsā́m alāṃ jyeṣṭā́m alakṣmī́ṃ nāśayāmy áhám ábhūtim ásamr̥ddhiṃ cá sarvā́ṃ nír ṇudame gŕ̥hāt svā́hā[\*350] 6.6.4 gándha-dvārā́ṃ durādharṣān nityá puṣṭāṃ karīṣiṇim īśvárī́(g)ṃ sarva-bhūtānāṃ tā́m ihópa hvaye śríyam svā́hā[\*351] 6.6.5 manasaḥ kā́mam ā́kutiṃ vācás satyám aśīmahi paśūnā́ṃ rūpám annasya máyi śrī́ś śrayatāṃ yáśas svā́hā[\*352] [\*347] Text: 'dhá [\*348] RVKh 2.6.6 (5.87.6) (VC p. 163) [\*349] RVKh 2.6.7 (5.87.7) (VC p. 272) [\*350] RVKh 2.6.8 (5.87.8) cf. TAA 10.33 (VC p. 340) [\*351] RVKh 2.6.9 (5.87.9) cf. TA 10.1.10; MahānU 4.8 (VC p. 343) [\*352] RVKh 2.6.10 (5.87.10) cf. VS 39.4; ŚB 14.3.2.19; KŚ 26.7.49 [These references for first line of verse.] (VC p.683) cf. VS 39.4; ŚB 14.3.2.20; TB 2.4.6.6 [These references for second line of verse.] (VC p. 578)
+6.6.1 ādityá-varṇe tápasó 'dhí-jātó vánas-páti stáva vr̥kṣó 'thá[\*347] bilváḥ tásya phálāni tápasā́ nudantu māyā́ntarā yā́ś ca bāhyā́ alakṣmī́s svā́hā[\*348] 6.6.2 úpaitu mā́ṃ deva-sakháḥ kīrtíś ca máṇinā sahá prādur bhutó 'smi rāṣṭre 'smín kīrtím r̥ddhiṃ dadā́tu me svā́hā[\*349] 6.6.3 kṣút pipāsā́m alāṃ jyeṣṭā́m alakṣmī́ṃ nāśayāmy áhám ábhūtim ásamr̥ddhiṃ cá sarvā́ṃ nír ṇudame gŕ̥hāt svā́hā[\*350] 6.6.4 gándha-dvārā́ṃ durādharṣān nityá puṣṭāṃ karīṣiṇim īśvárī́(g)ṃ sarva-bhūtānāṃ tā́m ihópa hvaye śríyam svā́hā[\*351] 6.6.5 manasaḥ kā́mam ā́kutiṃ vācás satyám aśīmahi paśūnā́ṃ rūpám annasya máyi śrī́ś śrayatāṃ yáśas svā́hā[\*352] [\*347] Text: 'dhá [\*348] RVKh 2.6.6 (5.87.6) (VC p. 163) [\*349] RVKh 2.6.7 (5.87.7) (VC p. 272) [\*350] RVKh 2.6.8 (5.87.8) cf. TAA 10.33 (VC p. 340) [\*351] RVKh 2.6.9 (5.87.9) cf. TA 10.1.10; MahānU 4.8 (VC p. 343) [\*352] RVKh 2.6.10 (5.87.10) cf. VS 39.4; ŚB 14.3.2.19; KŚ 26.7.49 [These references for first line of verse.] (VC p.683) cf. VS 39.4; ŚB 14.3.2.20; TB 2.4.6.6 [These references for second line of verse.] (VC p. 578)
 
-6.7.1 kardámena prajā bhūtā mayi sámbhava kardámá śríyaṃ vāsáya me kulé[\*353] mātáraṃ padma-mā́linīṃ svā́hā[\*354] 6.7.2 ā́pas sr̥jántu snigdhāni[\*355] ciklī́tá vasa me gŕ̥hé ní ca devī́ṃ mātáraṃ śríyaṃ vāsaya me kulé svā́hā[\*356] 6.7.3 ārdrā́ṃ[\*357] puṣkáriṇīṃ puṣṭíṃ piṅgálā́ṃ[\*358] padma-mālínī́m[\*359] 6.7.4 candrā́ṃ hiráṇmayīṃ lakṣmī́ṃ jā́tavedo ma ā́vaha svā́hā[\*360] 6.7.5 ā́rdrā́ṃ yaṣkáriṇīṃ[\*361] yaṣṭiṃ suvarṇā́ṃ hema-mālínī́m[\*362] 6.7.6 sūryā́ṃ hiráṇmayīṃ lakṣmī́ṃ jā́tavedo ma ā́ vaha[\*363] svā́hā[\*364] 6.7.7 tā́ṃ ma ā́ vaha játavedo lakṣmī́m ánapagāmánīm yásyāṃ híraṇyaṃ prábhūtaṃ gāvo dāsyó 'śvān vindéyaṃ púruṣān aháṃ svā́hā[\*365] 6.7.8 mahā-devyaí ca vidmáhe viṣṇu-patnyaí ca dhīmahi tán no lakṣmīḥ pracodáyāt svā́hā [\*353] RVKh/VC: gr̥he [\*354] RVKh 2.6.11 (5.87.11) (VC p. 320) [\*355] Text: sigdhāni [\*356] RVKh 2.6.12 (5.87.12) (VC p. 172) [\*357] RVKh/IS: pakvā́m; RVKh/VC: ārdrā́ṃ [\*358] Text: piṅgáḷā́ṃ [\*359] RVKh 2.6.13a (5.87.14a) (VC p. 186) [\*360] RVKh 2.6.14b (5.87.14c) (VC p. 366) [\*361] RVKh: puṣkáriṇīṃ [\*362] RVKh 2.6.14a (5.87.13a) (VC p. 186) [\*363] RVKh: mámā́ vaha replaces ma ā́ vaha [\*364] RVKh 2.6.13b (5.87.13c) (VC p. 1027) In the above four verses, 5.6.7.5-8, note the variation between IS and VC in the order of corresponding verse numbers. IS: 2.6.13a, 14b. 14a, 13b. VC: 5.87.14a, 14c, 13a, 13c. [\*365] RVKh 2.6.15 (5.87.15)
+6.7.1 kardámena prajā bhūtā mayi sámbhava kardámá śríyaṃ vāsáya me kulé[\*353] mātáraṃ padma-mā́linīṃ svā́hā[\*354] 6.7.2 ā́pas sr̥jántu snigdhāni[\*355] ciklī́tá vasa me gŕ̥hé ní ca devī́ṃ mātáraṃ śríyaṃ vāsaya me kulé svā́hā[\*356] 6.7.3 ārdrā́ṃ[\*357] puṣkáriṇīṃ puṣṭíṃ piṅgálā́ṃ[\*358] padma-mālínī́m[\*359] 6.7.4 candrā́ṃ hiráṇmayīṃ lakṣmī́ṃ jā́tavedo ma ā́vaha svā́hā[\*360] 6.7.5 ā́rdrā́ṃ yaṣkáriṇīṃ[\*361] yaṣṭiṃ suvarṇā́ṃ hema-mālínī́m[\*362] 6.7.6 sūryā́ṃ hiráṇmayīṃ lakṣmī́ṃ jā́tavedo ma ā́ vaha[\*363] svā́hā[\*364] 6.7.7 tā́ṃ ma ā́ vaha játavedo lakṣmī́m ánapagāmánīm yásyāṃ híraṇyaṃ prábhūtaṃ gāvo dāsyó 'śvān vindéyaṃ púruṣān aháṃ svā́hā[\*365] 6.7.8 mahā-devyaí ca vidmáhe viṣṇu-patnyaí ca dhīmahi tán no lakṣmīḥ pracodáyāt svā́hā [\*353] RVKh/VC: gr̥he [\*354] RVKh 2.6.11 (5.87.11) (VC p. 320) [\*355] Text: sigdhāni [\*356] RVKh 2.6.12 (5.87.12) (VC p. 172) [\*357] RVKh/IS: pakvā́m; RVKh/VC: ārdrā́ṃ [\*358] Text: piṅgáḷā́ṃ [\*359] RVKh 2.6.13a (5.87.14a) (VC p. 186) [\*360] RVKh 2.6.14b (5.87.14c) (VC p. 366) [\*361] RVKh: puṣkáriṇīṃ [\*362] RVKh 2.6.14a (5.87.13a) (VC p. 186) [\*363] RVKh: mámā́ vaha replaces ma ā́ vaha [\*364] RVKh 2.6.13b (5.87.13c) (VC p. 1027) In the above four verses, 5.6.7.5-8, note the variation between IS and VC in the order of corresponding verse numbers. IS: 2.6.13a, 14b. 14a, 13b. VC: 5.87.14a, 14c, 13a, 13c. [\*365] RVKh 2.6.15 (5.87.15)
 
 6.0.3 vr̥ṇomi svā́hā yaśa svā́hā nahaṃ svā́hā dvé ca
 
-6.8.1 bhūmir bhūmnā́ dyáur variṇā́ntarikṣaṃ mahitvā́ upásthe te devy adite 'gním annādám annā́dyāyā́dadhe svā́hā[\*366] 6.8.2 āyáṃ gáuḥ pŕ̥śnir akramīd asanan mātáraṃ punaḥ pitáraṃ ca prayán sthúvás[\*367] svā́hā[\*368] 6.8.3 tri(g)ṃśád dhā́ma ví rājati vā́k pataṅgā́ya śiśríye práty asya vaha dyúbhis svā́hā[\*369] 6.8.4 asyá prāṇā́d apānaty antaś carati rocanā́ vyakhyan mahíṣás súvas svā́hā[\*370] 6.8.5 yá[\*371] tvā kruddháḥ paro vápa manyúnā yád ávartyā sukálpam agne tát táva púnas tvód dīpayāmasi svā́hā[\*372] [\*366] TS 1.5.3.1; 4.1 (VC p. 672) [\*367] TS: prayánt súvaḥ replaces prayán sthúvás [\*368] TS 1.5.3.2 [\*369] TS 1.5.3.3 [\*370] TS 1.5.3.4 [\*371] TS: yat [\*372] TS 1.5.3.5
+6.8.1 bhūmir bhūmnā́ dyáur variṇā́ntarikṣaṃ mahitvā́ upásthe te devy adite 'gním annādám annā́dyāyā́dadhe svā́hā[\*366] 6.8.2 āyáṃ gáuḥ pŕ̥śnir akramīd asanan mātáraṃ punaḥ pitáraṃ ca prayán sthúvás[\*367] svā́hā[\*368] 6.8.3 tri(g)ṃśád dhā́ma ví rājati vā́k pataṅgā́ya śiśríye práty asya vaha dyúbhis svā́hā[\*369] 6.8.4 asyá prāṇā́d apānaty antaś carati rocanā́ vyakhyan mahíṣás súvas svā́hā[\*370] 6.8.5 yá[\*371] tvā kruddháḥ paro vápa manyúnā yád ávartyā sukálpam agne tát táva púnas tvód dīpayāmasi svā́hā[\*372] [\*366] TS 1.5.3.1; 4.1 (VC p. 672) [\*367] TS: prayánt súvaḥ replaces prayán sthúvás [\*368] TS 1.5.3.2 [\*369] TS 1.5.3.3 [\*370] TS 1.5.3.4 [\*371] TS: yat [\*372] TS 1.5.3.5
 
-6.9.1 yát te manyúparoptasya pr̥thivī́m ánu dadhvase ādityā́ víśve tád devā́ vásavaś ca samā́bharan svāhā[\*373] 6.9.2 máno jyótir juṣatām ā́jyaṃ vícchinnaṃ yajñá(g)ṃ sam imáṃ dadhātu bŕ̥haspátis tanutām imáṃ no víśve devā́ ihá mādayantā(g)ṃ svā́hā[\*374] 6.9.3 saptá te agne samídhas saptá jihvā́s saptá ŕ̥ṣayas saptá dhā́ma priyā́ṇi sapta hótrās saptadhā́ tvā yajanti saptá yónīr ā́ pr̥ṇasvā ghr̥téna svā́hā[\*375] 6.9.4 púnar ūrjā́ ní vartasva púnar agna iṣā́yuṣā púnar naḥ pāhi viśvátas svā́hā[\*376] 6.9.5 saha rayyā́ ní vártasvā́gne pínvasva dhā́rayā viśvá-phsniyā viśvátas pári svā́hā[\*377] [\*373] TS 1.5.3.6 [\*374] TS 1.5.3.7 [\*375] TS 1.5.3.8 [\*376] TS 1.5.3.9 [\*377] TS 1.5.3.10
+6.9.1 yát te manyúparoptasya pr̥thivī́m ánu dadhvase ādityā́ víśve tád devā́ vásavaś ca samā́bharan svāhā[\*373] 6.9.2 máno jyótir juṣatām ā́jyaṃ vícchinnaṃ yajñá(g)ṃ sam imáṃ dadhātu bŕ̥haspátis tanutām imáṃ no víśve devā́ ihá mādayantā(g)ṃ svā́hā[\*374] 6.9.3 saptá te agne samídhas saptá jihvā́s saptá ŕ̥ṣayas saptá dhā́ma priyā́ṇi sapta hótrās saptadhā́ tvā yajanti saptá yónīr ā́ pr̥ṇasvā ghr̥téna svā́hā[\*375] 6.9.4 púnar ūrjā́ ní vartasva púnar agna iṣā́yuṣā púnar naḥ pāhi viśvátas svā́hā[\*376] 6.9.5 saha rayyā́ ní vártasvā́gne pínvasva dhā́rayā viśvá-phsniyā viśvátas pári svā́hā[\*377] [\*373] TS 1.5.3.6 [\*374] TS 1.5.3.7 [\*375] TS 1.5.3.8 [\*376] TS 1.5.3.9 [\*377] TS 1.5.3.10
 
 6.10.1 medínī devī́ vasúṃdharī syād vásudhā devī́ vāsávī brahma-varcasáḥ pitr̥ṇā́(g)ṃ śrótraṃ víṣṇur mánas svā́hā 6.10.2 deví híraṇya-garbhiṇī devī́ prasodárī rásane satyā́yane sīda svā́hā 6.10.3 samudrávatī sāvitrī́há no devī́ mahyákī mahā́-dháraṇī mahódhya tiṣṭha svā́hā 6.10.4 śr̥ṅgé-śr̥ṅge yajñé-yajñe vibhīṣáṇī índra-patnī vyājánī súrasita ihá svā́hā[\*378] 6.10.5 vāyú-párī jala-śáyanī svayán-dhā́rā satyántho párimedínī sopári dhattaṃgāya svā́hā 6.10.6 dhanur-dharā́yai vidmáhe sarva-siddhyaí ca dhīmahi tán no dharāḥ pracodáyāt svā́hā [\*378] cf. VC p. 211
 
@@ -3102,37 +3102,37 @@ háriḥ óṃ tatth sat
 
 6.11.1 svastí caivéha svā́hā 6.11.2 prajā́-pataye svā́hā 6.11.3 ágnir dhī-mataye svā́hā 6.11.4 ādityébhyas svā́hā 6.11.5 víśvebhyo devébhyas svā́hā 6.11.6 marud-gaṇébhyas svā́hā 6.11.7 bhū́r agnáye ca pr̥thivyaí ca mahaté ca svā́hā bhúvo vāyáve cāntárikṣāya ca mahaté ca svā́hā súvar ādityā́ya ca divé ca mahaté ca svā́hā bhū́r bhúvas súvaś candrámase ca nákṣatrebhyaś ca digbhyáś ca mahaté ca svā́hā
 
-6.12.1 imám me varuṇa prájā-pate ná tvac cittáṃ cāgnír bhūtā́nām r̥tā-ṣā́ṭ 6.12.2 yád devā yád devā yád ádīvyan[\*380] ā́yuṣ ṭe vaiśvānarā́ya 6.12.3 cirāyuṣaṃ yáṃ právadanti dhī́rās sámasta-vedā́rtha-vídāṃ varāya mārkaṇḍeyā́ya mahā́-munaye svā́hā 6.12.4 púṇyaugha-niṣṭhā́ya púrātanāya nítyātmane brahmá-vidā́ṃ várā́ya svā́hā 6.12.5 pádmā-pitre véda-bhŕ̥tāṃ varāya mahā-vīryā́yāmíta-tejase svā́hā 6.12.6 bhŕ̥gave mahā́-munaye bráhma-nityāyá bráhmātmane brahmá-sutāya svā́ḥā [\*380] cf. VMP 5.1.77.8
+6.12.1 imám me varuṇa prájā-pate ná tvac cittáṃ cāgnír bhūtā́nām r̥tā-ṣā́ṭ 6.12.2 yád devā yád devā yád ádīvyan[\*380] ā́yuṣ ṭe vaiśvānarā́ya 6.12.3 cirāyuṣaṃ yáṃ právadanti dhī́rās sámasta-vedā́rtha-vídāṃ varāya mārkaṇḍeyā́ya mahā́-munaye svā́hā 6.12.4 púṇyaugha-niṣṭhā́ya púrātanāya nítyātmane brahmá-vidā́ṃ várā́ya svā́hā 6.12.5 pádmā-pitre véda-bhŕ̥tāṃ varāya mahā-vīryā́yāmíta-tejase svā́hā 6.12.6 bhŕ̥gave mahā́-munaye bráhma-nityāyá bráhmātmane brahmá-sutāya svā́ḥā [\*380] cf. VMP 5.1.77.8
 
-6.13.1 bráhma jajñānáṃ prathamáṃ purástād vísīmatás surúco vená āvaḥ sá budhníyā upamā́ ásya viṣṭhā́s satáś ca yónim ásataś ca vívas svā́hā 6.13.2 híraṇya-garbhás sám avartatā́gre bhūtásya jātáḥ pátir éka āsīt sá dādhāra pr̥thivī́ṃ dyā́m utémā́ṃ kásmai devā́ya havíṣā vidhema svā́hā 6.13.3 rúdram anyáṃ bahutó hutaṃ vr̥ṣabháṃ námas te astu tán me astu bāhúbhyāṃ vītáye svā́hā 6.13.4 try-ambakaṃ yajāmahe sugandhíṃ puṣṭi-várdhanam urvārukám iva bándhanān mr̥tyór mukṣīya mā́ 'mŕ̥tāt svā́hā 6.13.5 dyā́vā-pr̥thivyóś śug áśuk sanniyoktróḥ sámmānyayoḥ khyātī́ tu kaúram etā(g)ṃ svā́hā
+6.13.1 bráhma jajñānáṃ prathamáṃ purástād vísīmatás surúco vená āvaḥ sá budhníyā upamā́ ásya viṣṭhā́s satáś ca yónim ásataś ca vívas svā́hā 6.13.2 híraṇya-garbhás sám avartatā́gre bhūtásya jātáḥ pátir éka āsīt sá dādhāra pr̥thivī́ṃ dyā́m utémā́ṃ kásmai devā́ya havíṣā vidhema svā́hā 6.13.3 rúdram anyáṃ bahutó hutaṃ vr̥ṣabháṃ námas te astu tán me astu bāhúbhyāṃ vītáye svā́hā 6.13.4 try-ambakaṃ yajāmahe sugandhíṃ puṣṭi-várdhanam urvārukám iva bándhanān mr̥tyór mukṣīya mā́ 'mŕ̥tāt svā́hā 6.13.5 dyā́vā-pr̥thivyóś śug áśuk sanniyoktróḥ sámmānyayoḥ khyātī́ tu kaúram etā(g)ṃ svā́hā
 
-6.14.1 yasyāś śriyo vā́ ánujā agra-jāyā́ yām évājásra(g)ṃ súhutaṃ viśva-vídbhyām tābhyā́ṃ prasannā́bhyā(g)ṃ hrā́sa-vr̥ddhī bhavetā(g)ṃ svā́hā 6.14.2 tásthuṣo dhŕ̥tyā dhárate yāni śaṃsáḥ yásyehá tasmai bhúva eváṃ juhomi svā́hā 6.14.3 yá eṣá bibhraty úru tejaḥ pataṅgáḥ dívas pári stho bhávato yásya vettú svā́hā 6.14.4 ví tatyá viśvaṃ vídadhāty r̥taṃn náḥ[\*381] vr̥tyā vr̥ttáṃ tasyá nītaṃ tam etat svā́hā 6.14.5 yó no 'bhírakṣaty ávamāya nas tu[\*382] yás trayyā́ saṃvárdhayan pū́rayati tásmai sárva-chándaso sáṃvyayan tā(g)ṃ sā́ no devī́ mānásī́m ānam etā(g)ṃ svā́hā [\*381] 1984 edition: ná [\*382] 1946 edition: ávamānayan tu
+6.14.1 yasyāś śriyo vā́ ánujā agra-jāyā́ yām évājásra(g)ṃ súhutaṃ viśva-vídbhyām tābhyā́ṃ prasannā́bhyā(g)ṃ hrā́sa-vr̥ddhī bhavetā(g)ṃ svā́hā 6.14.2 tásthuṣo dhŕ̥tyā dhárate yāni śaṃsáḥ yásyehá tasmai bhúva eváṃ juhomi svā́hā 6.14.3 yá eṣá bibhraty úru tejaḥ pataṅgáḥ dívas pári stho bhávato yásya vettú svā́hā 6.14.4 ví tatyá viśvaṃ vídadhāty r̥taṃn náḥ[\*381] vr̥tyā vr̥ttáṃ tasyá nītaṃ tam etat svā́hā 6.14.5 yó no 'bhírakṣaty ávamāya nas tu[\*382] yás trayyā́ saṃvárdhayan pū́rayati tásmai sárva-chándaso sáṃvyayan tā(g)ṃ sā́ no devī́ mānásī́m ānam etā(g)ṃ svā́hā [\*381] 1984 edition: ná [\*382] 1946 edition: ávamānayan tu
 
 6.15.1 munī́ndráṃ bráhma-nityāyá várotkr̥ṣṭā́ya dauvāriká-prádhānāya máṇikāya svā́hā 6.15.2 sandhyā́yai múni-patnyai prabhā́vatyai dr̥ḍhá-vratāyai svā́hā 6.15.3 vaíkhānasāyā́cyúta-sa(gg)ṃśrayā́ya tápo-ígra-niṣṭhā́ya ca bráhma-darśine svā́hā 6.15.4 tāpasā́ya síddhi-rājāyá sa(g)ṃhitā́ya sahásrā́śvamedhine svā́hā 6.15.5 kíṣkindhāya báhu-mardanā́ya bahu-senā́ya dr̥ḍhá-vrátāya svā́hā 6.15.6 tīrthā́ya sárva-sukhāvahā́ya sarva-yogyā́ya sárva-darśine svā́hā
 
 6.0.5 mahaté ca svā́hā bráhmá-sutāya svā́hā kauram etā(g)ṃ svā́hā mānam etā(g)ṃ svā́hā dr̥dhá-vratāya svā́hā dvé ca
 
-6.16.1 trātā́ram índram avitā́ram índra(g)ṃ háve-have suháva(g)ṃ śū́ram índram huvé nú[\*383] śakráṃ puru-hūtám índrá(gg)ṃ svastí no maghávā dhātv índras svā́hā[\*384] 6.16.2 mahā́(g)ṃ índro yá ójasā parjányo vr̥ṣṭimā́(g)ṃ iva stómair vatsásya[\*385] vāvr̥dhe svā́hā[\*386] 6.16.3 mahā́(g)ṃ índro nr̥vád ā́ carṣaṇiprā́ utá dvibárhā aminás sáhobhiḥ asmádríyag vāvr̥dhe vīryāyorúḥ pr̥thús súkr̥taḥ kartŕ̥bhir bhūt svā́hā[\*387] 6.16.4 bhúvas tvám indra bráhmaṇā mahā́n bhúvo víśveṣu sávaneṣu yajñíyaḥ bhúvo nr̥̄́(g)ṃś cyautnó víśvasmin bháre jyéṣṭhaś ca mántro viśva-carṣaṇe svā́hā[\*388] 6.16.5 éndra sānasí(g)ṃ rayí(g)ṃ sajítvāna(g)ṃ sadāsáham várṣiṣṭham ūtáye bhara svā́hā[\*389] [\*383] AV, TS: huvé nú; RV, VS (M), KS: hváyāmi [\*384] RV 6.47.11; TS 1.6.12.5 (VC p. 448) [\*385] TB: vathsásya [\*386] RV 8.6.1; TS 1.4.20.1; TB 3.5.7.4 (VC p. 695) [\*387] RV 6.19.1; TS 1.4.21.1; TB 3.5.7.4 (VC p. 695) [\*388] RV 10.50.4; TS 3.4.11.4; AŚ 1.6.1; 4.11.6; 9.5.16 (VC p. 670) [\*389] RV 1.8.1; TS 3.4.11.3; TB 3.5.7.3; AŚ 1.6.1 (VC p. 302)
+6.16.1 trātā́ram índram avitā́ram índra(g)ṃ háve-have suháva(g)ṃ śū́ram índram huvé nú[\*383] śakráṃ puru-hūtám índrá(gg)ṃ svastí no maghávā dhātv índras svā́hā[\*384] 6.16.2 mahā́(g)ṃ índro yá ójasā parjányo vr̥ṣṭimā́(g)ṃ iva stómair vatsásya[\*385] vāvr̥dhe svā́hā[\*386] 6.16.3 mahā́(g)ṃ índro nr̥vád ā́ carṣaṇiprā́ utá dvibárhā aminás sáhobhiḥ asmádríyag vāvr̥dhe vīryāyorúḥ pr̥thús súkr̥taḥ kartŕ̥bhir bhūt svā́hā[\*387] 6.16.4 bhúvas tvám indra bráhmaṇā mahā́n bhúvo víśveṣu sávaneṣu yajñíyaḥ bhúvo nr̥̄́(g)ṃś cyautnó víśvasmin bháre jyéṣṭhaś ca mántro viśva-carṣaṇe svā́hā[\*388] 6.16.5 éndra sānasí(g)ṃ rayí(g)ṃ sajítvāna(g)ṃ sadāsáham várṣiṣṭham ūtáye bhara svā́hā[\*389] [\*383] AV, TS: huvé nú; RV, VS (M), KS: hváyāmi [\*384] RV 6.47.11; TS 1.6.12.5 (VC p. 448) [\*385] TB: vathsásya [\*386] RV 8.6.1; TS 1.4.20.1; TB 3.5.7.4 (VC p. 695) [\*387] RV 6.19.1; TS 1.4.21.1; TB 3.5.7.4 (VC p. 695) [\*388] RV 10.50.4; TS 3.4.11.4; AŚ 1.6.1; 4.11.6; 9.5.16 (VC p. 670) [\*389] RV 1.8.1; TS 3.4.11.3; TB 3.5.7.3; AŚ 1.6.1 (VC p. 302)
 
-6.17.1 prá sasāhiṣe puru-hūta śátrūñ jyéṣṭhas te śúṣma ihá rātír astu índrā́ bhara dákṣiṇenā vásūni pátis síndhūnām asi revátīnā(g)ṃ svā́hā[\*390] 6.17.2 asmā́kam índras sámr̥teṣu dhvajéṣv[\*391] asmā́kaṃ yā́ íṣavas tā́ jayantu asmā́kaṃ vīrā́ úttare bhavantv asmā́n u devā avatā háveṣu svā́hā[\*392] 6.17.3 índro 'bhūd asyá bhúvanasya rājéndro dādhāra pr̥thivī́n dyā́m uté mā́m indro ha víśvāni bhūtā́ni bhúvánāśritā́ni svā́hā 6.17.4 índro dyaúr vyóma bhū́r indrás sámudbháva no vírāṭ páśca urv-antarikṣa-svargá-pavanam índrād índraṃ mánye pitáraṃ mātáraṃ ca svā́hā 6.17.5 índraṃ práṇayantaṃ vápur índra(gg)ṃ srávanta(g)ṃ savitā́ram índraṃ dadhātu śákras sukŕ̥tasya lokám índraṃ manye pitáraṃ mātáraṃ ca svā́hā [\*390] RV 10.180.1; TS 3.4.11.4; MS 4.12.3: 184.15; 4.14.18: 248.17; TB 2.6.9.1; 3.5.7.4; AŚ 1.6.1; 3.7.11; 4.11.6; etc. (VC p. 631) [\*391] Text: thvajéṣv [\*392] RV 10.103.11; TS 4.6.4.3; MS 2.10.4: 136.11; 4.14.14: 238.11 (VC p. 140)
+6.17.1 prá sasāhiṣe puru-hūta śátrūñ jyéṣṭhas te śúṣma ihá rātír astu índrā́ bhara dákṣiṇenā vásūni pátis síndhūnām asi revátīnā(g)ṃ svā́hā[\*390] 6.17.2 asmā́kam índras sámr̥teṣu dhvajéṣv[\*391] asmā́kaṃ yā́ íṣavas tā́ jayantu asmā́kaṃ vīrā́ úttare bhavantv asmā́n u devā avatā háveṣu svā́hā[\*392] 6.17.3 índro 'bhūd asyá bhúvanasya rājéndro dādhāra pr̥thivī́n dyā́m uté mā́m indro ha víśvāni bhūtā́ni bhúvánāśritā́ni svā́hā 6.17.4 índro dyaúr vyóma bhū́r indrás sámudbháva no vírāṭ páśca urv-antarikṣa-svargá-pavanam índrād índraṃ mánye pitáraṃ mātáraṃ ca svā́hā 6.17.5 índraṃ práṇayantaṃ vápur índra(gg)ṃ srávanta(g)ṃ savitā́ram índraṃ dadhātu śákras sukŕ̥tasya lokám índraṃ manye pitáraṃ mātáraṃ ca svā́hā [\*390] RV 10.180.1; TS 3.4.11.4; MS 4.12.3: 184.15; 4.14.18: 248.17; TB 2.6.9.1; 3.5.7.4; AŚ 1.6.1; 3.7.11; 4.11.6; etc. (VC p. 631) [\*391] Text: thvajéṣv [\*392] RV 10.103.11; TS 4.6.4.3; MS 2.10.4: 136.11; 4.14.14: 238.11 (VC p. 140)
 
 6.18.1 índro vr̥tráṃ vájreṇāvadhīd índro vyáyas sámudra-śuṣkaḥ índraṃ manye pitáraṃ mātáraṃ ca svā́hā 6.18.2 índro babhūva bráhmaṇo gambhīrám ā́bhūti-párituṣṭiḥ índro bhaviṣyád utá bhūtám índraṃ manye pitáraṃ mātáraṃ ca svā́hā 6.18.3 índro 'smā́n avatu vájra-bāhur índro bhūtā́ni bhúvanāni índro 'smā́kam avatu vájra-prasādam índraṃ manye pitáraṃ mātáraṃ ca svā́hā[\*393] 6.18.4 agnír mūrdhā́ diváḥ kakút-pátiḥ pr̥thivyā́ ayám apā́(g)ṃ rétā́(g)ṃsi jinvati svā́hā 6.18.5 ayám agnís sahasríṇo vā́jasya śatínas pátiḥ mūrdhā́ kavī́ rayīṇā́(g)ṃ svā́hā [\*393] MS 4.14.7: 225.13-14 (VC p.229)
 
 6.19.1 yamó dādhāra pr̥thivī́ṃ yamó dyā́m utá sū́ryaḥ[\*394] yamás sárva-mr̥tyus stenáḥ[\*395] prāṇā́nāṃ vāyūnā́(g)ṃ svā́hā 6.19.2 námas te nírr̥taye ghána-tejāya tásmai vísr̥ja bándhanāt 6.19.3 yáma naya tvá(g)ṃ sávitā́ devá uttamā́n ánīke abhírócaya yāyinā́(g)ṃ svā́hā 6.19.4 vásavaḥ prathamó devátānā(g)ṃ so 'sya prajā́ṃ paśū́n pāhi 6.19.5 áto devébhyaḥ paśúbhir yó vaí vásavas svasty ástu svā́hā 6.19.6 sahasrākṣó vā́ ayám agníḥ pitaro devátānām 6.19.7 vásūn yátra vásavo bhūtā́nāṃ pā́layanti tásmā ánya-vasubhya svā́hā 6.19.8 yé te śatáṃ váruṇa yé sahásraṃ yajñíyāḥ pā́śā vítatāḥ púrutrā́ tébhyo na índras savitótá víṣṇur víśvedevā́ muñcantu marútas svastyā́ svā́hā [\*394] KS: sūryam [\*395] cf. VMP 8.1.151.6: te náḥ instead of stenáḥ
 
-6.20.1 úd uttamáṃ varuṇa pā́śam asmád ávādhámáṃ ví madhyamá(gg)ṃ śrathāya áthā vayám āditya vraté távā́nāgaso áditaye syāma svā́hā 6.20.2 ayā́ś cāgné 'sy anabhíśastī́ś cāyā́taḥ yajñáṃ vahatu sadā́ dhehi bheṣajá(gg)ṃ svā́hā 6.20.3 ā́pas sr̥jántu[\*396] snigdhāni ciklītá vasa me gŕ̥hé ní ca devī́ṃ mātáraṃ śríyaṃ vāsáya me kulé svā́hā 6.20.4 marútaḥ paramātmā́ páramā gatíḥ páraṃ bráhma páraṃ yógam paramātmā́naṃ manye ajáraṃ yo 'gnir ahám ánnaṃ vāyáve svā́hā 6.20.5 marúto gaṇā́nāṃ prathamás saptádhānāṃ mūrdhā́ vāyo ányam ajárá(gg)ṃ śriyám hótāraṃ vaí ráyan tvā́hur ágne havyáṃ marúdbhyas svā́hā 6.20.6 miśrá-vāsasaḥ kauberakā́ rakṣo-rājéna préṣitāḥ grā́ma(g)ṃ sá-jānayo gacchántīcchánto paridā́kr̥tā́nt[\*397] svā́hā 6.20.7 etā́n ghnataitā́n gr̥hṇītéty ayáṃ bráhmaṇas putráḥ tā́n agníḥ páryasarat tā́n índras tā́n bŕ̥haspátiḥ tā́n aháṃ veda brāhmaṇáḥ pramr̥śatáḥ kūṭa-dantā́n vikeśā́ṇ lambana-stanā́nth[\*398] svā́hā 6.20.8 ī́śānas sárva-lokānā́ṃ try-ambakas sárva-vidyānā́m ná dvitīyo bhavodbhavāya svā́hā 6.20.9 ī́śa ī́śitre bhū́r bhúvas súvar ī́śāya lokā́nām bhīmā́ya vāmadevā́ya svā́hā [\*396] RVKh: sravantu [\*397] Text: 'paridā́kr̥tā́nth [\*398] ApMB: -stanā́nt
+6.20.1 úd uttamáṃ varuṇa pā́śam asmád ávādhámáṃ ví madhyamá(gg)ṃ śrathāya áthā vayám āditya vraté távā́nāgaso áditaye syāma svā́hā 6.20.2 ayā́ś cāgné 'sy anabhíśastī́ś cāyā́taḥ yajñáṃ vahatu sadā́ dhehi bheṣajá(gg)ṃ svā́hā 6.20.3 ā́pas sr̥jántu[\*396] snigdhāni ciklītá vasa me gŕ̥hé ní ca devī́ṃ mātáraṃ śríyaṃ vāsáya me kulé svā́hā 6.20.4 marútaḥ paramātmā́ páramā gatíḥ páraṃ bráhma páraṃ yógam paramātmā́naṃ manye ajáraṃ yo 'gnir ahám ánnaṃ vāyáve svā́hā 6.20.5 marúto gaṇā́nāṃ prathamás saptádhānāṃ mūrdhā́ vāyo ányam ajárá(gg)ṃ śriyám hótāraṃ vaí ráyan tvā́hur ágne havyáṃ marúdbhyas svā́hā 6.20.6 miśrá-vāsasaḥ kauberakā́ rakṣo-rājéna préṣitāḥ grā́ma(g)ṃ sá-jānayo gacchántīcchánto paridā́kr̥tā́nt[\*397] svā́hā 6.20.7 etā́n ghnataitā́n gr̥hṇītéty ayáṃ bráhmaṇas putráḥ tā́n agníḥ páryasarat tā́n índras tā́n bŕ̥haspátiḥ tā́n aháṃ veda brāhmaṇáḥ pramr̥śatáḥ kūṭa-dantā́n vikeśā́ṇ lambana-stanā́nth[\*398] svā́hā 6.20.8 ī́śānas sárva-lokānā́ṃ try-ambakas sárva-vidyānā́m ná dvitīyo bhavodbhavāya svā́hā 6.20.9 ī́śa ī́śitre bhū́r bhúvas súvar ī́śāya lokā́nām bhīmā́ya vāmadevā́ya svā́hā [\*396] RVKh: sravantu [\*397] Text: 'paridā́kr̥tā́nth [\*398] ApMB: -stanā́nt
 
 6.0.6 bhára svā́hā mātáraṃ ca svā́hā rayīṇā́(g)ṃ svā́hā svastyā́ svā́hā marúdbhyas svā́hā náva ca
 
-6.21.1 úd u tyáṃ jātá-vedasaṃ deváṃ vahanti ketávaḥ dr̥śé víśvāya sū́rya(gg)ṃ svā́hā 6.21.2 citrán devā́nām úd agād ánīkaṃ cákṣur mitrásya váruṇasyāgnéḥ ā́prā dyā́vā-pr̥thivī́ antárikṣa(g)ṃ sū́rya ātmā́ jágatas tasthúṣapaś[\*399] ca svā́hā 6.21.3 mámāgne várco vihavéṣv astu vayán tvéndhānās tanúvaṃ puṣema máhyaṃ namantām pradíśaś cátasras tváyā́dhyakṣeṇa pŕ̥tanā jayema svā́hā[\*400] 6.21.4 ahám agner agníṃ gr̥hṇāmi mámāgne 'gnír mámāntárikṣam mā́rgo 'hám asmín prámadān kāmáye túbhyaṃ mánasā prajā́-pátaye svā́hā 6.21.5 ágna ā́ yāhi vītáye gr̥ṇānó havyádātaye ní hótā sathsi[\*401] barhíṣi svā́hā [\*399] RV: tasthúṣaś [\*400] This text is an example of how the 1946 edition is more reliable for accents. In this instance it more accurately reflects the RV than the 1984 edition. [\*401] RV: satsi
+6.21.1 úd u tyáṃ jātá-vedasaṃ deváṃ vahanti ketávaḥ dr̥śé víśvāya sū́rya(gg)ṃ svā́hā 6.21.2 citrán devā́nām úd agād ánīkaṃ cákṣur mitrásya váruṇasyāgnéḥ ā́prā dyā́vā-pr̥thivī́ antárikṣa(g)ṃ sū́rya ātmā́ jágatas tasthúṣapaś[\*399] ca svā́hā 6.21.3 mámāgne várco vihavéṣv astu vayán tvéndhānās tanúvaṃ puṣema máhyaṃ namantām pradíśaś cátasras tváyā́dhyakṣeṇa pŕ̥tanā jayema svā́hā[\*400] 6.21.4 ahám agner agníṃ gr̥hṇāmi mámāgne 'gnír mámāntárikṣam mā́rgo 'hám asmín prámadān kāmáye túbhyaṃ mánasā prajā́-pátaye svā́hā 6.21.5 ágna ā́ yāhi vītáye gr̥ṇānó havyádātaye ní hótā sathsi[\*401] barhíṣi svā́hā [\*399] RV: tasthúṣaś [\*400] This text is an example of how the 1946 edition is more reliable for accents. In this instance it more accurately reflects the RV than the 1984 edition. [\*401] RV: satsi
 
-6.22.1 prabhur devó mando 'sitáś cāvyáyaḥ púruṣo víśvāya sū́ryāya svā́hā 6.22.2 grahā́dhipatiḥ pr̥thivī́ cāntárikṣaṃ ca 6.22.3 sū́rya ātmā́ jágatas tasthúṣaś ca svā́hā 6.22.4 bŕ̥haspatir devā́nām imáṃ yajñáṃ br̥ható me dadhātu bŕ̥haspáti-vītaye svā́hā 6.22.5 bŕ̥haspátis sóman dadhātu bŕ̥haspátir yajñáṃ dadhātu bŕ̥haspáti-vītaye svā́hā 6.22.6 bŕ̥haspáte áti yád aryó árhād dyumád vibhā́ti krátumaj jáneṣu yád dīdáyac chávasarta-prajāta tád asmā́su dráviṇaṃ dhehi citrá(gg)ṃ svā́hā
+6.22.1 prabhur devó mando 'sitáś cāvyáyaḥ púruṣo víśvāya sū́ryāya svā́hā 6.22.2 grahā́dhipatiḥ pr̥thivī́ cāntárikṣaṃ ca 6.22.3 sū́rya ātmā́ jágatas tasthúṣaś ca svā́hā 6.22.4 bŕ̥haspatir devā́nām imáṃ yajñáṃ br̥ható me dadhātu bŕ̥haspáti-vītaye svā́hā 6.22.5 bŕ̥haspátis sóman dadhātu bŕ̥haspátir yajñáṃ dadhātu bŕ̥haspáti-vītaye svā́hā 6.22.6 bŕ̥haspáte áti yád aryó árhād dyumád vibhā́ti krátumaj jáneṣu yád dīdáyac chávasarta-prajāta tád asmā́su dráviṇaṃ dhehi citrá(gg)ṃ svā́hā
 
-6.23.1 upayāmá-gr̥hīto 'si bŕ̥haspate tveṣáte yóniḥ bŕ̥haspáti-vītaye svā́hā 6.23.2 śraviṣṭhá-jó yaḥ páramo nu goptā́ prajā́-pateḥ prathamá(g)ṃ hūyámānaḥ 6.23.3 prajā́-pataye 'sū́yamāna suṣúve yam bha-pas svā́hā 6.23.4 tád víṣṇoḥ paramáṃ tád víprāsaḥ 6.23.5 prájā-pate ná tvád etāny anyó víśvā jātā́ni pári tā́ babhūva yat kāmās te juhumás tán no astu vayá(gg)ṃ syāma pátayo rayīṇā́(g)ṃ svā́hā 6.23.6 subhū́s sváyam-bhū́ḥ prathamáṃ[\*402] mahaty arṇavé dadhe ha gárbham r̥tvíyam yáto jātáḥ prajā́-patis svā́hā 6.23.7 bhū bhā́minī bhúve-bhuve 6.23.8 bhū́r bhúvas súvar lóka-pāvanyai svā́hā 6.23.9 íṣṭa-gāminy aniṣṭa-ghnī́ nalíny[\*403] eka-mūrdhní tásthur jāhnavyaí svā́hā 6.23.10 sóma yā́s te máyo-bhúva ūtáyas sánti dāśúṣe tā́bhir no 'vitā́ bhava svā́hā 6.23.11 yā́ te dhā́māni diví yā́ pr̥thivyā́ṃ yā́ párvateṣv óṣadhīṣv apsú tébhir no víśvais sumánā áhedan[\*404] rā́janth[\*405] soma práti havyā́ gr̥bhāya svā́hā 6.23.12 rúdram anyáṃ try-ambakam [\*402] VS: prathamo 'ntar [\*403] Text: naḷíny [\*404] RV: áhelan [\*405] RV: rājan
+6.23.1 upayāmá-gr̥hīto 'si bŕ̥haspate tveṣáte yóniḥ bŕ̥haspáti-vītaye svā́hā 6.23.2 śraviṣṭhá-jó yaḥ páramo nu goptā́ prajā́-pateḥ prathamá(g)ṃ hūyámānaḥ 6.23.3 prajā́-pataye 'sū́yamāna suṣúve yam bha-pas svā́hā 6.23.4 tád víṣṇoḥ paramáṃ tád víprāsaḥ 6.23.5 prájā-pate ná tvád etāny anyó víśvā jātā́ni pári tā́ babhūva yat kāmās te juhumás tán no astu vayá(gg)ṃ syāma pátayo rayīṇā́(g)ṃ svā́hā 6.23.6 subhū́s sváyam-bhū́ḥ prathamáṃ[\*402] mahaty arṇavé dadhe ha gárbham r̥tvíyam yáto jātáḥ prajā́-patis svā́hā 6.23.7 bhū bhā́minī bhúve-bhuve 6.23.8 bhū́r bhúvas súvar lóka-pāvanyai svā́hā 6.23.9 íṣṭa-gāminy aniṣṭa-ghnī́ nalíny[\*403] eka-mūrdhní tásthur jāhnavyaí svā́hā 6.23.10 sóma yā́s te máyo-bhúva ūtáyas sánti dāśúṣe tā́bhir no 'vitā́ bhava svā́hā 6.23.11 yā́ te dhā́māni diví yā́ pr̥thivyā́ṃ yā́ párvateṣv óṣadhīṣv apsú tébhir no víśvais sumánā áhedan[\*404] rā́janth[\*405] soma práti havyā́ gr̥bhāya svā́hā 6.23.12 rúdram anyáṃ try-ambakam [\*402] VS: prathamo 'ntar [\*403] Text: naḷíny [\*404] RV: áhelan [\*405] RV: rājan
 
 6.0.7 barhíṣi svā́hā citrá(gg)ṃ svā́hā suveṣṭaú ca
 
-6.24.1[\*406] jágad-bhuvaṃ bahutó hutaṃ yájad-bhuvan námas te astu víśva-bhúve svā́hā 6.24.2 jágad-bhavó 'dhipatis senā-nī́r máyūra-priyáṣ ṣáḍ ānana āṅgāráḥ sáñjáyā́ há námas te 'stu sukhā́vahāya svā́hā 6.24.3 subrahmaṇyó[\*407] bŕ̥haspátes sutā́yāsya padma-yonéḥ yásyātmā́ váhane vahati svā́hā 6.24.4 subrahmaṇyó rúdra-bhuvo bráhma-bhuvaḥ bhavódbhavo mámāmŕ̥tāya svā́hā 6.24.5 jágad-bhuvas subrahmaṇyáḥ kŕ̥ttikā-sutáḥ ṣaṣṭikā́ya svā́hā [\*406] 25 in book. [\*407] 1946 edition: subahaṇyo
+6.24.1[\*406] jágad-bhuvaṃ bahutó hutaṃ yájad-bhuvan námas te astu víśva-bhúve svā́hā 6.24.2 jágad-bhavó 'dhipatis senā-nī́r máyūra-priyáṣ ṣáḍ ānana āṅgāráḥ sáñjáyā́ há námas te 'stu sukhā́vahāya svā́hā 6.24.3 subrahmaṇyó[\*407] bŕ̥haspátes sutā́yāsya padma-yonéḥ yásyātmā́ váhane vahati svā́hā 6.24.4 subrahmaṇyó rúdra-bhuvo bráhma-bhuvaḥ bhavódbhavo mámāmŕ̥tāya svā́hā 6.24.5 jágad-bhuvas subrahmaṇyáḥ kŕ̥ttikā-sutáḥ ṣaṣṭikā́ya svā́hā [\*406] 25 in book. [\*407] 1946 edition: subahaṇyo
 
 6.25.1 jágad-bhuvo yó yájad-bhuva skánda-viśākha-netā́ hávyam asmā́t ṣáṇ-mukhāya svā́hā 6.25.2 áto devā́ idáṃ víṣṇuḥ 6.25.3 yā́ brahmacāríṇy ámarāṇām údagrāyās sannámitā agra etā́ ramante tásyā ānaya tváṃ havíṣo mātariśvanth svā́hā 6.25.4 sā́ cāru-janmā́ 'malā kasya jātā́ bhūtaís súmānyā vividhaíś śáṅkaraiṣā hr̥ṣādhr̥ṣyā́ bahír antar vasū́nā(g)ṃ svā́hā 6.25.5 eṣā́marāṇā́ṅ gúrave satyám ādádhāti yā́ prā́dadhac cā́vani-gopā́m sádasyā́ rameta sā́ rakṣatu nas sadā́ vai svā́hā 6.25.6 yā́myā niyamyā́ páramā kāla[\*408]-randhrā́ kā́kānibhā sū́ninī sā́ rametām dattáṃ japtáṃ pū́jitaṃ vā hután nas tasyā́ agnā́v etu pātu sadā nas svā́hā[\*409] [\*408] Text: kāḷa [\*409] VMP divides this verse making the second line the first line of chapter 26. The numbering is adjusted so that the complete verse comes at the end of chapter 25.
 
@@ -3144,15 +3144,15 @@ háriḥ óṃ tatth sat
 
 6.28.1 pravidyutāyā́ súmano-dharā cā́muṃ virañjáty[\*416] atá eṣa panthā́ḥ tasyābhavat víndu-karānuráñjo juhomi sā́ no śiva-dā́ vidheyā svā́hā 6.28.2 gaṅgā-vā́ṇī sárasvatī phalaty ūrdhvá(g)ṃ śivā́ya nas sádābhayā bhavet táta ādā́nam emi dhā́tus samastáṃ vísr̥jantīha devyā́s tasyā́ agnā́v etu pātu sadā nas svā́hā 6.28.3 vidyā́ṃ nno mā́tu vítanotu māná(g)ṃ sómena saumyā́ṃ ávatārayantu táyā pratyáṅgaṃ vívr̥taṃ yad viśāmó 'mógháṃ vídma prajáyā brahmá etát svā́hā 6.28.4 mātā́ hy améyā máhī mūrtimatyā́ yáyā satváṃ[\*417] vítanotīndriyéṣu yásyā́ asyā́ váśa-niṣṭham ajāyata svaíriṇyā sā bhū́taye me bhavetā(g)ṃ svā́hā 6.28.5 ā́yām ahan tvā́ jánanīṃ prāṇina[s] syúḥ prājñā́ḥ prajñā́tām etyā́dhyavasthā́ṃ mamá dhiyo niyogám pravāhiṇy ánaíṣi mama dhehi[\*418] priyá(g)ṃ sā mā na hí(g)ṃsī svā́hā [\*416] 1984 edition: vīrañjáty; 1946, 1926 eds.: virañjáty [\*417] 1946 edition: sasatvaṃ [\*418] Text: thehi
 
-6.29.1 yáyā satas satyáṃ várata uditaṃ jyāyó jāyā́yai jarasáṃ vidhatte táta újjihānāṃ tanúbhiś catúrbhir ímām agacchat svakáyā mahimnā svā́hā 6.29.2 prasaviṇy aṅgé mánavo vicakṣávo yáyā tu vr̥ddhíṃ várdhayanto viyāntáḥ súbodham ānínyuḥ prásavaṃ prajā́nāṃ tádā ta ebhír vahantu puṣṭí(gg)ṃ svā́hā 6.29.3 yābhyo hi taptáṅ kr̥nvánto[\*419] ínujātā́ yā́bhyo[\*420] bhavaty árcir harā ca dhūrtíḥ devyáḥ prasannā́ dhava-sammatā́ yā́ vahantu naś śá(g)ṃ súyaśaḥ kriyāsu svā́hā 6.29.4 yā́ mānasā vā́dhigátānuṣaṅgā́ḥ kriyā́su satyáḥ prasávas svávaitu sánnīyate yā́bhir avantu devyó yájāmahe[\*421] tád dhavíṣo tatābhyas svā́hā 6.29.5 yátas svám ā́sīd dhŕ̥dayād anādér ŕ̥ṣis tviṣādī́pya jágad dadhāra khyātér īśase dhr̥g-agnaú juhomi svā́hā [\*419] Present stem in older form: kr̥ṇu. [\*420] Text: 'yā́bhyo [\*421] 1946 edition: yájāmaho
+6.29.1 yáyā satas satyáṃ várata uditaṃ jyāyó jāyā́yai jarasáṃ vidhatte táta újjihānāṃ tanúbhiś catúrbhir ímām agacchat svakáyā mahimnā svā́hā 6.29.2 prasaviṇy aṅgé mánavo vicakṣávo yáyā tu vr̥ddhíṃ várdhayanto viyāntáḥ súbodham ānínyuḥ prásavaṃ prajā́nāṃ tádā ta ebhír vahantu puṣṭí(gg)ṃ svā́hā 6.29.3 yābhyo hi taptáṅ kr̥nvánto[\*419] ínujātā́ yā́bhyo[\*420] bhavaty árcir harā ca dhūrtíḥ devyáḥ prasannā́ dhava-sammatā́ yā́ vahantu naś śá(g)ṃ súyaśaḥ kriyāsu svā́hā 6.29.4 yā́ mānasā vā́dhigátānuṣaṅgā́ḥ kriyā́su satyáḥ prasávas svávaitu sánnīyate yā́bhir avantu devyó yájāmahe[\*421] tád dhavíṣo tatābhyas svā́hā 6.29.5 yátas svám ā́sīd dhŕ̥dayād anādér ŕ̥ṣis tviṣādī́pya jágad dadhāra khyātér īśase dhr̥g-agnaú juhomi svā́hā [\*419] Present stem in older form: kr̥ṇu. [\*420] Text: 'yā́bhyo [\*421] 1946 edition: yájāmaho
 
-6.30.1 asmā́ asmād[\*422] ā́dadānó[\*423] 'da éno[\*424] búddhinā yó svá-tápasaḥ āyá māṃ bhū́yo bhū́yas sr̥té[\*425] ghr̥té svā́hā 6.30.2 kásyā́ṅgirā abhūc chíraso yáṃ mánanti śréṣṭháṃ víbhor vītī́ hotre dadeya(gg)ṃ svā́hā 6.30.3 vísmāpayaty átra múdā babhāse pópuṣyate syā́t prabháyāgamo nas svā́hā 6.30.4 vyā́vartate yó vibúdho vyāna eṣá vyā́pūrayan nó dharáté[\*426] sarvam arvā́k tásmād eváṃ juhutaś śá(g)ṃ sametu svā́hā 6.30.5 sá smā[\*427] rasó 'gre asr̥jac cátasraḥ kanyās sa ukthyaṃ ca sá kīrtimantáḥ smŕ̥tyā tásmād itá etu hótus svā́hā [\*422] cf. RV 6.42.4 (VC p. 138) [\*423] 1984 edition: ā́dadau nó [\*424] Text: éna [\*425] 1984 edition: pr̥te [\*426] 1946 edition: vyā́pūrayan nó tharáté [\*427] cf. RV 5.7.4 (VC p. 999)
+6.30.1 asmā́ asmād[\*422] ā́dadānó[\*423] 'da éno[\*424] búddhinā yó svá-tápasaḥ āyá māṃ bhū́yo bhū́yas sr̥té[\*425] ghr̥té svā́hā 6.30.2 kásyā́ṅgirā abhūc chíraso yáṃ mánanti śréṣṭháṃ víbhor vītī́ hotre dadeya(gg)ṃ svā́hā 6.30.3 vísmāpayaty átra múdā babhāse pópuṣyate syā́t prabháyāgamo nas svā́hā 6.30.4 vyā́vartate yó vibúdho vyāna eṣá vyā́pūrayan nó dharáté[\*426] sarvam arvā́k tásmād eváṃ juhutaś śá(g)ṃ sametu svā́hā 6.30.5 sá smā[\*427] rasó 'gre asr̥jac cátasraḥ kanyās sa ukthyaṃ ca sá kīrtimantáḥ smŕ̥tyā tásmād itá etu hótus svā́hā [\*422] cf. RV 6.42.4 (VC p. 138) [\*423] 1984 edition: ā́dadau nó [\*424] Text: éna [\*425] 1984 edition: pr̥te [\*426] 1946 edition: vyā́pūrayan nó tharáté [\*427] cf. RV 5.7.4 (VC p. 999)
 
-6.31.1 yá éṣódāná[\*428] údítaḥ pulastyá upoṣa[\*429] viśváṃ prábháyāham asmaí júhomi ŕ̥ṣaye só 'vatu[\*430] śárma svā́hā 6.31.2 ānándá rodaítya saraḥ púlastyáḥ prītyā́ tráyan tát sahate dvitīyáḥ tásyāsti sānnidhyán níyata(g)ṃ rakṣatu svā́hā 6.31.3 prá prāyáśo pā́na[\*431] idaṃ vapur yás te pā́pam ágryáḥ krátu-kīrti-kāmáḥ tám ā́hutīr yó 'juhuta pretá eṣás svā́hā 6.31.4 yé níṣyantā ájāyanta patánty arka-pathā́ api tántus tárhi tásmai yajāni svā́hā 6.31.5 yó no vásiṣṭhas sá sa-māna-jātáḥ kasyā́śéṣa(g)ṃ sárvam ídan tatāra tásmai yaja ī́śāya munáya idán tu svā́hā 6.31.6 saptóttámā yé múnayo vásiṣṭha ū́rjā tú tébhyas sá hi tebhyas sujātáḥ nityám asmā́d ámudajāni svā́hā 6.31.7 yá ānasūyéśo nídadhan nirakṣás sa(gg)ṃsā́rá-velā́m údíto rarakṣa bhū́yād áya(g)ṃ váṃśa-karo 'sya vaṃśás svā́hā 6.31.8 yá eṣá digbhyó vavŕ̥dhe 'trī rā́jā asmaí tásyedáṃ juhutó rātú sóma(gg)ṃ svā́hā [\*428] Text: éṣó 'dāná [\*429] 1984, 1946 editions: uṣopa; 1926 edition: upoṣa [\*430] 1926 edition here inserts the word yātu [\*431] cf. RV 7.8.4; TS 2.5.12.4 (VC p. 625)
+6.31.1 yá éṣódāná[\*428] údítaḥ pulastyá upoṣa[\*429] viśváṃ prábháyāham asmaí júhomi ŕ̥ṣaye só 'vatu[\*430] śárma svā́hā 6.31.2 ānándá rodaítya saraḥ púlastyáḥ prītyā́ tráyan tát sahate dvitīyáḥ tásyāsti sānnidhyán níyata(g)ṃ rakṣatu svā́hā 6.31.3 prá prāyáśo pā́na[\*431] idaṃ vapur yás te pā́pam ágryáḥ krátu-kīrti-kāmáḥ tám ā́hutīr yó 'juhuta pretá eṣás svā́hā 6.31.4 yé níṣyantā ájāyanta patánty arka-pathā́ api tántus tárhi tásmai yajāni svā́hā 6.31.5 yó no vásiṣṭhas sá sa-māna-jātáḥ kasyā́śéṣa(g)ṃ sárvam ídan tatāra tásmai yaja ī́śāya munáya idán tu svā́hā 6.31.6 saptóttámā yé múnayo vásiṣṭha ū́rjā tú tébhyas sá hi tebhyas sujātáḥ nityám asmā́d ámudajāni svā́hā 6.31.7 yá ānasūyéśo nídadhan nirakṣás sa(gg)ṃsā́rá-velā́m údíto rarakṣa bhū́yād áya(g)ṃ váṃśa-karo 'sya vaṃśás svā́hā 6.31.8 yá eṣá digbhyó vavŕ̥dhe 'trī rā́jā asmaí tásyedáṃ juhutó rātú sóma(gg)ṃ svā́hā [\*428] Text: éṣó 'dāná [\*429] 1984, 1946 editions: uṣopa; 1926 edition: upoṣa [\*430] 1926 edition here inserts the word yātu [\*431] cf. RV 7.8.4; TS 2.5.12.4 (VC p. 625)
 
 6.0.9 samyág u tarpayā́mi svā́hā na hí(g)ṃsī svā́hā juhomi svā́hā hotus svā́hā idán tu svā́hā ṣaṭ ca
 
-6.32.1 sa eko 'bhū́d divā́-niśaṃ nas sáñcāri-bhavódbhavaḥ sraṣṭús sr̥ṣṭéś ca sáñcita svā́hā 6.32.2 yas traíṣṭubhaś cā́gra imá(g)ṃ sisr̥kṣus sásmāra sārvaṃ mánasā makheṣṭā puṣpáṃ vimānáṃ vibúdhasya hetus svā́hā 6.32.3 prakramyā́tha ū́rdhvaṃ púruṣa-jo vivéśa prájāsu vr̥tyā́ya ásun dadāti so 'ham asmín yájāni sámāpātu svā́hā 6.32.4 yó mātaríśvā víyaj-jātó 'ṃśako vr̥to hūyáte yásya satá(g)ṃ sametu svā́hā 6.32.5 vŕ̥ṣākaper[\*432] ihá úpoṣa-vr̥ttyā́[\*433] yám ādattá déva āste tásyābhám agne suhutá(g)ṃ harasva svā́hā [\*432] cf. RV 10.86.2; AV 20.126.2 (VC p. 900) [\*433] 1984, 1946 editions: -vr̥tyā; 1926 edition: -vr̥ttyā
+6.32.1 sa eko 'bhū́d divā́-niśaṃ nas sáñcāri-bhavódbhavaḥ sraṣṭús sr̥ṣṭéś ca sáñcita svā́hā 6.32.2 yas traíṣṭubhaś cā́gra imá(g)ṃ sisr̥kṣus sásmāra sārvaṃ mánasā makheṣṭā puṣpáṃ vimānáṃ vibúdhasya hetus svā́hā 6.32.3 prakramyā́tha ū́rdhvaṃ púruṣa-jo vivéśa prájāsu vr̥tyā́ya ásun dadāti so 'ham asmín yájāni sámāpātu svā́hā 6.32.4 yó mātaríśvā víyaj-jātó 'ṃśako vr̥to hūyáte yásya satá(g)ṃ sametu svā́hā 6.32.5 vŕ̥ṣākaper[\*432] ihá úpoṣa-vr̥ttyā́[\*433] yám ādattá déva āste tásyābhám agne suhutá(g)ṃ harasva svā́hā [\*432] cf. RV 10.86.2; AV 20.126.2 (VC p. 900) [\*433] 1984, 1946 editions: -vr̥tyā; 1926 edition: -vr̥ttyā
 
 6.33.1 ojo-íbhimānī́ nídadhāra víśvaṃ trí-kośa-gair yád daśábhir yad agré jātébhya ebhyás sa-hávo yajāni svā́hā 6.33.2 ā́po víśvan dadhāty ásūn divó dadhé 'dhaś cá kháṃ caran cátuś-śr̥ṅgiṇa étu hótu svā́hā 6.33.3 cā́turyam[\*434] asmín dádhati prajās tā́ḥ cā́tur-guṇānā́m áta adbhya etát svā́hā 6.33.4 táyādityā́ nírviśanti bhū́tā víśve guṇānā́ṃ havíṣo vahantyā́ várāṃbarāyā́[\*435] súhutan nidhattā(g)ṃ svā́hā 6.33.5 tat trīṇy[\*436] eṣā́ dhárate sarvam arvā́g yā́m āyāntás sūráyo dyā́ṃ vrajantaḥ tasyā́ agnā́v únnīyante juhomi svā́hā [\*434] caturyam= dexterity (MW p. 392) [\*435] 1946 edition: párāṃbarāyā́ [\*436] 1984, 1946 editions: tatrīṇy; 1926 edition: tat trīṇy
 
@@ -3160,13 +3160,13 @@ háriḥ óṃ tatth sat
 
 6.34.1 pāvakā́ nas sárasvatī vā́jebhir vājínīvatī yajñáṃ vaṣṭu dhiyā́vasus svā́hā 6.34.2 mahó árṇas sárasvatī prá cetayati ketúnā dhíyo víśvā ví rājati svā́hā 6.34.3 śa(g)ṃ sā́niyaccháty[\*437] ániśaṃ naḥ pavitrī́ yáyā sva-rā́jā sáṃvirājo virājáḥ séhā hrāse púṣṭi-vardhane dhattā(g)ṃ svā́hā 6.34.4 bhūyá ā́tma-vr̥ttyā́[\*438] bála-tejo-jananyā́ devópavāhyā́ mánasā yayā́sánn dākṣāyaṇyā́ dhanyaí yajeya(gg)ṃ svā́hā 6.34.5 yá úttámó mū́rtímáto 'dhidhāmā́ śréṣṭhārpitaṃ tvā́hur ato yajāni svā́hā [\*437] 1984 edition: sā́niyaścháty [\*438] 1926 edition: vr̥ttyā; 1946, 1984 eds.: vr̥tyā
 
-6.35.1 agnéḥ pathā[\*439] yáṃ práviśanti bhā́bhih havī́(g)ṃṣi tasmā́ abhíto dadhātu svā́hā 6.35.2 yám arpáyanty átra kalā[\*440] nidhāné diśā́sv ādityáḥ pítaro 'paras yā́ḥ r̥kṣā nr̥̄ṇā́ṃ samprásaras sudhā́ṃ tásmai marīcaye súhutan nidhattā(g)ṃ svā́hā 6.35.3 yás saṃharaty éṣa sr̥jaty ahar náḥ nénekti sañjī́vati[\*441] mā́ nametā(g)ṃ svā́hā 6.35.4 ŕ̥cām adhīśó vísr̥jaṃś catásraḥ prájāh prajéśo rámate rathé 'sya svā́hā 6.35.5 nī́tāṃ dhr̥tíṃ cétasi tāsu nityám prajā́sv anáparo bibharti svā́hā 6.35.6 yéneṣṭe rása agra agrim ā́sate áṃbhasi tásya havír juhomi svā́hā 6.35.7 samūhyate 'mbā́ sahá saptalokā́ḥ dívi sthitā yé ca dharā́dharé ca bhūs svā́hā 6.35.8 cáruṃ paced yás sahá sapta-loké rákṣā́(g)ṃsi rakṣánn ihá jīva-loké svā́hā 6.35.9 culyā́(g)ṃ haví rakṣan pácanaṃ bibharti tásmai yaja īśā́ya bubhúkṣitāya svā́hā [\*439] 1984 edition: padhā; 1946 edition: pathā [\*440] Text: kaḷā [\*441] 1926 edition: sañjī́vati; 1946, 1984 eds.: sañjī́vatī
+6.35.1 agnéḥ pathā[\*439] yáṃ práviśanti bhā́bhih havī́(g)ṃṣi tasmā́ abhíto dadhātu svā́hā 6.35.2 yám arpáyanty átra kalā[\*440] nidhāné diśā́sv ādityáḥ pítaro 'paras yā́ḥ r̥kṣā nr̥̄ṇā́ṃ samprásaras sudhā́ṃ tásmai marīcaye súhutan nidhattā(g)ṃ svā́hā 6.35.3 yás saṃharaty éṣa sr̥jaty ahar náḥ nénekti sañjī́vati[\*441] mā́ nametā(g)ṃ svā́hā 6.35.4 ŕ̥cām adhīśó vísr̥jaṃś catásraḥ prájāh prajéśo rámate rathé 'sya svā́hā 6.35.5 nī́tāṃ dhr̥tíṃ cétasi tāsu nityám prajā́sv anáparo bibharti svā́hā 6.35.6 yéneṣṭe rása agra agrim ā́sate áṃbhasi tásya havír juhomi svā́hā 6.35.7 samūhyate 'mbā́ sahá saptalokā́ḥ dívi sthitā yé ca dharā́dharé ca bhūs svā́hā 6.35.8 cáruṃ paced yás sahá sapta-loké rákṣā́(g)ṃsi rakṣánn ihá jīva-loké svā́hā 6.35.9 culyā́(g)ṃ haví rakṣan pácanaṃ bibharti tásmai yaja īśā́ya bubhúkṣitāya svā́hā [\*439] 1984 edition: padhā; 1946 edition: pathā [\*440] Text: kaḷā [\*441] 1926 edition: sañjī́vati; 1946, 1984 eds.: sañjī́vatī
 
 6.0.11 yajāni svā́ḥā bibharti svā́hāṣtáu ca
 
 6.36.1 catur-mukhī́ loká-ramī ca kuṇḍínī devī́ vívartínī virájo vidhātus svā́hā 6.36.2 yó loka-bhartrī́ rámatā prajā́nām jātā́bhis sárvaṃ mánasā priyā́bhis svā́hā 6.36.3 tri-nétra-dhārī́ tápaso-dhi-devī́ víśveṣu devéṣu gáṇeṣu mukhyā svā́hā 6.36.4 cíhnaṃ ca raudráṃ dadhatī gaṇa-mukhyā́ bhasmā́ṅga-dhautī́ gaṇá-kāla-hāriṇī svā́hā 6.36.5 jvālā mālā́[\*442] gumbhínī guha-jātā́ raudráṃ gaṇaṃ yā́ bíbhr̥yāt surūpī svā́hā [\*442] cf. TA 10.11.2 (VC p. 385)
 
-6.37.1 bālā́n harī rakṣíṇī śr̥ṅgi-patrī́ ákṣeṣu śaktíṣu marī́ci-ramī́ ca devī́ svā́hā 6.37.2 yuge-yúge sámparirakṣitā́ ca strī́ rūpa-dhārī́ púruṣasya cāriṇī svā́hā 6.37.3 sárvaṃ ramā rákṣíṇī loka-dhātrī́ viśváṅ gaṇai rákṣitā yā́s tu bhū́tyai svā́hā 6.37.4 kálpeṣu kalpéṣu súsaṃplaveṣu alpī́ bhavitrī́ sahá goṣu bhūṣu svā́hā 6.37.5 ánteṣu ghoréṣu vā́rāha-lolā́ mándhī[\*443] karṣī kŕ̥ṣṭa-mukhī́ ca devī́ svā́hā 6.37.6 sā́ sarva-devéṣu márud-gaṇeṣu sámbhāvitā yā́ trí-daśādhipā́ ca svā́hā 6.37.7 mālā-dharī yā́ trí-daśādhipā́ ca sándhyā daśī sá(g)ṃhita-sapta-dhātús svā́hā 6.37.8 caṇḍī́ harī bhī́ṣáṇī rudra-rūpī́ dhātrī́ dharitrī rasá-hārī ca loké śūlī́ jaṭī mukta-keśī vikeśī svā́hā 6.37.9 mohī́ vimohī́ vimúhī guha-dhā́riṇī ca nídrā ca devī́ vírajās tu bhū́tyai svā́hā [\*443] 1926 edition: mánthī
+6.37.1 bālā́n harī rakṣíṇī śr̥ṅgi-patrī́ ákṣeṣu śaktíṣu marī́ci-ramī́ ca devī́ svā́hā 6.37.2 yuge-yúge sámparirakṣitā́ ca strī́ rūpa-dhārī́ púruṣasya cāriṇī svā́hā 6.37.3 sárvaṃ ramā rákṣíṇī loka-dhātrī́ viśváṅ gaṇai rákṣitā yā́s tu bhū́tyai svā́hā 6.37.4 kálpeṣu kalpéṣu súsaṃplaveṣu alpī́ bhavitrī́ sahá goṣu bhūṣu svā́hā 6.37.5 ánteṣu ghoréṣu vā́rāha-lolā́ mándhī[\*443] karṣī kŕ̥ṣṭa-mukhī́ ca devī́ svā́hā 6.37.6 sā́ sarva-devéṣu márud-gaṇeṣu sámbhāvitā yā́ trí-daśādhipā́ ca svā́hā 6.37.7 mālā-dharī yā́ trí-daśādhipā́ ca sándhyā daśī sá(g)ṃhita-sapta-dhātús svā́hā 6.37.8 caṇḍī́ harī bhī́ṣáṇī rudra-rūpī́ dhātrī́ dharitrī rasá-hārī ca loké śūlī́ jaṭī mukta-keśī vikeśī svā́hā 6.37.9 mohī́ vimohī́ vimúhī guha-dhā́riṇī ca nídrā ca devī́ vírajās tu bhū́tyai svā́hā [\*443] 1926 edition: mánthī
 
 6.0.12 surūpī svā́hā devī́ svā́hāṣṭáu ca
 
@@ -3174,7 +3174,7 @@ háriḥ óṃ tatth sat
 
 6.39.1 praíṣām adhīśó víbudhānām anādíḥ yā́ me śastā́ṃ dhánitān dadhātu svā́hā 6.39.2 śatá-dhāra(g)ṃ hiraṇmáya(g)ṃ sómo 'gham āsté járad udvahán naḥ víśvaṃ nó nú dadāt sadaína(gg)ṃ svā́hā 6.39.3 kadā́pí sr̥jate prajā́ ávigiraty ayán no gopāyatí naḥ yajāmahe vípāpmā́ bhūyāma járato 'griyāya svā́hā 6.39.4 dhármaugha-mātā́ vídadhe samástam dháran dhariṣyate sáha saptama(gg)ṃ svā́hā 6.39.5 yógan dháraṃ nu prásuva(g)ṃs tu jántū́n júgopa gopa-gárbhaṃ surādis svā́hā
 
-6.40.1 yám arpáyanti múnayo havír yó 'jo 'hijānír víbudhā virā́jánn táṃ mayi doṣā́ yásyānanāgnaú vípināni patantu svā́hā 6.40.2 śáṃ no nídhattāṃ tápaso jíhartām svayambhúr ágre mŕ̥taye 'mŕ̥tāya svā́hā 6.40.3 bhū́mān anto 'gré bhúvanasya goptā́ vāmábhya ī́śanty amárā márāś ca kurvate 'gnaú súhutáṅ ghr̥tena svā́hā 6.40.4 vándyo na eṣá vasúṣu nidadhyā́t tri-dhā́ tri-dhāmā́ bíbhr̥yād adīnānth svā́hā 6.40.5 ā́sāgra agré súhutāñ jitaítā́n ŕ̥ṣīn avāpyógra íto jayāya svā́hā
+6.40.1 yám arpáyanti múnayo havír yó 'jo 'hijānír víbudhā virā́jánn táṃ mayi doṣā́ yásyānanāgnaú vípināni patantu svā́hā 6.40.2 śáṃ no nídhattāṃ tápaso jíhartām svayambhúr ágre mŕ̥taye 'mŕ̥tāya svā́hā 6.40.3 bhū́mān anto 'gré bhúvanasya goptā́ vāmábhya ī́śanty amárā márāś ca kurvate 'gnaú súhutáṅ ghr̥tena svā́hā 6.40.4 vándyo na eṣá vasúṣu nidadhyā́t tri-dhā́ tri-dhāmā́ bíbhr̥yād adīnānth svā́hā 6.40.5 ā́sāgra agré súhutāñ jitaítā́n ŕ̥ṣīn avāpyógra íto jayāya svā́hā
 
 6.41.1 ójo-bálāyāsy ámr̥tāya śambhó pácasy ayo no 'pácayan na hi(g)ṃsī svā́hā 6.41.2 tán mā yaśo 'gré tā́vake vasū́nāṃ yájāmahe syā́d bhávataḥ prasánnaḥ tádā vadaty úttama-gaṃ jayán te svā́hā 6.41.3 asmād upāsyó sy éhi hi vr̥ddhi śarma bhávatodarā́t[\*444] svā́hā 6.41.4 bhūtā́nām ágraṇyam aháṃ juhomi bhūtā́nām ī́śaṃ bhúvanasya gopám bhūtā́nāṃ pátim átyúgra-vīryaṃ bhūtā́nāṃ pátaye námas svā́hā 6.41.5 bhūtó bhūtéṣu carati práviṣṭas sá bhūtā́nām ádhipatir babhūva 6.41.6 sárveṣāṃ bhūtā́nāṃ ádhipatis tásmai víṣṇu-bhūtākṣa-hantā́ya svā́hā 6.41.7 ákṣa-hante níhitās sahāyā́ḥ sárveṣāṃ prāṇínā(g)ṃ śā́ntaye svā́hā 6.41.8 yé bhūtā́ḥ pracáranti dívā náktaṃ bálim icchánto vitúdasya préṣyāḥ tébhyo balíṃ puṣṭi-kā́mo harāmi máyi púṣṭíṃ púṣṭi-patir dadhātu svā́hā [\*444] 1926, 1946 editions: bhávatodarā́t; 1984 edition: bhávatodharā́t
 
@@ -3194,11 +3194,11 @@ háriḥ óṃ tatth sat
 
 hariḥ oṃ[\*449] 7.1.1.1[\*450] [1.1] víṣṇus sárveṣām ádhipatiḥ paramáḥ purāṇáḥ paró lokā́nām ájito 'jitātmán[\*451] bhávate 'bhavāya[\*452] svā́hā 7.1.1.2 [1.2] sú-sū́kṣmas sā́rvas[\*453] sárveṣām antarātmā́ tásthus tásthusāṃ jáṃgámo jaṃgamānā́m vibhur vibhū́ṇāṃ vibhavódbhavāya svā́hā 7.1.1.3 [1.3] jyótir vā́ pā́ramātmikaṃ sā́rvaṃ víśva-bhavám bhavāya prábhūtaṃ[\*454] prāhiṇván páramparāya súkr̥taṃ kr̥tāya tásmai várāyá[\*455] ī́śiṣe svā́hā 7.1.1.4 [1.4] īśó yásmād vítataṃ vitatyá káṃ kaṃ[\*456] dhr̥táṃ kā́ma-hutó juhoti kákúdaṅ kakuc chitvā́ bhū́yaḥ parāya svā́hā 7.1.1.5 [1.5] rāyā́m īśó 'ráhita[\*457] ābharantyā́[\*458] rā́ṃ rāṃ váhantyām ahítaḥ[\*459] rāyā́ṃ patiṃ rā́ṃ rā́ṃ dhárate dharitryai rā́ṃ váhatodvahāya svā́hā [\*449] pā́rámā́tmíkópáníṣád íti prásíddhám pā́rā́yáṇé námóntáḥ hómé svā́hā́ntá ítí [\*450] VMP 7.1 tends to follow Bhaṭṭa-bhāskara. [\*451] US jitātman [\*452] US bhavāya [\*453] US has the normal visarga before an initial \`s' of the following word, thus: sārvaḥ. [\*454] US prābhūtaṃ [\*455] US parāya [\*456] US omits second kam [\*457] US rahito [\*458] US bharantyai [\*459] US vahantyāhitaḥ
 
-7.1.2.1 [1.6] yó brahma-śabdáḥ práṇavaḥ pradhāná-śabdáś[\*460] śábdāntarātmā́ nítyo[\*461] viyattáḥ[\*462] prátaran prakāmam prājāpatyáṃ prátaran prakurván bhū́yó bhūtyaí vícaráñ[\*463] carāya svā́hā 7.1.2.2 [1.7] yó vā trí-mūrtíḥ páramaḥ paraś cá trí-guṇaṃ juṣāṇás sákalaṃ vidhatté trís-tris tri-dhātmā́[\*464]trí-dhā́ tri-dhā́ vā vídadhe samástaṃ tri-dhā́ tri-rūpáṃ sákalan-dharāya svā́hā 7.1.2.3 [1.8] yad vā́ kr̥tám amárañ[\*465] cárāṇāṃ yát sarva-niṣṭám[\*466] amŕ̥taṃ[\*467] sámastam yát páśyamānam ātmā́bhijuṣāṇám ántas sudhr̥tyā́nabhígamyamānāya[\*468] svā́hā 7.1.2.4 [1.9] kaḥ kośam aṅgé kúśalaṃ vidhāya sā́kūtáṅ[\*469] kr̥ṇute[\*470] 'grá ida[g]ṃ su-kāntám kákudvaté kā́ma-caráñ carāya svā́hā 7.1.2.5 [1.10] yáṃ yajñaír múnayo juṣánti yán devā́ḥ páramaṃ pavítraṃ bhajiṣyánty[\*471] ā́rtiṣu práṇatāḥ pradhānā́ḥ yaṃ sū́rayo japantó yóginás sū́kṣmais súpradarśanaiḥ páśyantīśvarāya svā́hā. [\*460] US pradhānaḥ śabdaḥ [\*461] US śabdāntarātma-nityo [\*462] US viyantaḥ yattaḥ [\*463] US acaram [\*464] US omits tris-tris tri-dhātmā [\*465] US amr̥tam [\*466] US sarva-niṣṭham which seems correct. [\*467] US ajaram [\*468] US suṣuptyānabhigamyamānāya [\*469] US sākr̥tam [\*470] US kr̥ṇvate [\*471] US bhaviṣyanti
+7.1.2.1 [1.6] yó brahma-śabdáḥ práṇavaḥ pradhāná-śabdáś[\*460] śábdāntarātmā́ nítyo[\*461] viyattáḥ[\*462] prátaran prakāmam prājāpatyáṃ prátaran prakurván bhū́yó bhūtyaí vícaráñ[\*463] carāya svā́hā 7.1.2.2 [1.7] yó vā trí-mūrtíḥ páramaḥ paraś cá trí-guṇaṃ juṣāṇás sákalaṃ vidhatté trís-tris tri-dhātmā́[\*464]trí-dhā́ tri-dhā́ vā vídadhe samástaṃ tri-dhā́ tri-rūpáṃ sákalan-dharāya svā́hā 7.1.2.3 [1.8] yad vā́ kr̥tám amárañ[\*465] cárāṇāṃ yát sarva-niṣṭám[\*466] amŕ̥taṃ[\*467] sámastam yát páśyamānam ātmā́bhijuṣāṇám ántas sudhr̥tyā́nabhígamyamānāya[\*468] svā́hā 7.1.2.4 [1.9] kaḥ kośam aṅgé kúśalaṃ vidhāya sā́kūtáṅ[\*469] kr̥ṇute[\*470] 'grá ida[g]ṃ su-kāntám kákudvaté kā́ma-caráñ carāya svā́hā 7.1.2.5 [1.10] yáṃ yajñaír múnayo juṣánti yán devā́ḥ páramaṃ pavítraṃ bhajiṣyánty[\*471] ā́rtiṣu práṇatāḥ pradhānā́ḥ yaṃ sū́rayo japantó yóginás sū́kṣmais súpradarśanaiḥ páśyantīśvarāya svā́hā. [\*460] US pradhānaḥ śabdaḥ [\*461] US śabdāntarātma-nityo [\*462] US viyantaḥ yattaḥ [\*463] US acaram [\*464] US omits tris-tris tri-dhātmā [\*465] US amr̥tam [\*466] US sarva-niṣṭham which seems correct. [\*467] US ajaram [\*468] US suṣuptyānabhigamyamānāya [\*469] US sākr̥tam [\*470] US kr̥ṇvate [\*471] US bhaviṣyanti
 
 7.1.0.1 udvahāya svā́heśvarāya svā́hā
 
-7.1.3.1 [2.1] yó vā gáviṣṭhaḥ páramaḥ pradhānáḥ padáṃ vā yásya satvám[\*472] āsīt yásyopáritvaṃ múnayo 'núpaśyanti[\*473] tásmai mukhyā́ya víṣṇave svā́hā 7.1.3.2 [2.2] yó vā vā́yur dví-guṇo 'ntarātmā́ sárveṣām antáś caratīhá víṣṇo[\*474] sa tvaṃ devā́n manuṣyān dr̥tān prátisaṃjīvase svā́hā[\*475] 7.1.3.3 [2.3] tvám agnis[\*476] trí-guṇo variṣṭháḥ páraṃ brahma paraṃ jyótiḥ sárveṣāṃ tváṃ pā́lanāya hutám amŕ̥taṃ vahiṣyase svā́hā 7.1.3.4 [2.4] tváñ jī́vas tvám ā́pas sárveṣāṃ jánitā́ tvam ā́hāraḥ[\*477] tváṃ víṣṇo śramā́pánudāya cátur-guṇāya svāhā 7.1.3.5 [2.5] bhū́mer vítanván prádarān pradhānó bóbhūyamānáḥ[\*478] pañcábhis svá-guṇaiḥ prasannais sárvān imā́n[\*479] dhārayiṣyasi svā́hā [\*472] US sattvam [\*473] US na paśyanti [\*474] US viṣṇoḥ [\*475] US mr̥tān [\*476] US agne [\*477] US āharaḥ [\*478] US prataran prakāmaḥ popūyamānaḥ [\*479] US sarvāṇi māṃ
+7.1.3.1 [2.1] yó vā gáviṣṭhaḥ páramaḥ pradhānáḥ padáṃ vā yásya satvám[\*472] āsīt yásyopáritvaṃ múnayo 'núpaśyanti[\*473] tásmai mukhyā́ya víṣṇave svā́hā 7.1.3.2 [2.2] yó vā vā́yur dví-guṇo 'ntarātmā́ sárveṣām antáś caratīhá víṣṇo[\*474] sa tvaṃ devā́n manuṣyān dr̥tān prátisaṃjīvase svā́hā[\*475] 7.1.3.3 [2.3] tvám agnis[\*476] trí-guṇo variṣṭháḥ páraṃ brahma paraṃ jyótiḥ sárveṣāṃ tváṃ pā́lanāya hutám amŕ̥taṃ vahiṣyase svā́hā 7.1.3.4 [2.4] tváñ jī́vas tvám ā́pas sárveṣāṃ jánitā́ tvam ā́hāraḥ[\*477] tváṃ víṣṇo śramā́pánudāya cátur-guṇāya svāhā 7.1.3.5 [2.5] bhū́mer vítanván prádarān pradhānó bóbhūyamānáḥ[\*478] pañcábhis svá-guṇaiḥ prasannais sárvān imā́n[\*479] dhārayiṣyasi svā́hā [\*472] US sattvam [\*473] US na paśyanti [\*474] US viṣṇoḥ [\*475] US mr̥tān [\*476] US agne [\*477] US āharaḥ [\*478] US prataran prakāmaḥ popūyamānaḥ [\*479] US sarvāṇi māṃ
 
 7.1.4.1 [2.6] mánas tváṃ bhūtvā́ prátaras sato[\*480] 'gré tvátto bhūtáṃ sámbhāváyiṣyasi sárveṣāṅ kāyā́nām árham arhate svā́hā 7.1.4.2 [2.7] tváṃ buddhír bhūtā́nām antarātmā́ púṇyavatāṃ púṇyéṣu sájjamānaḥ tváṃ buddhyā́[\*481] vícínvamānaḥ puṇya-rūpā́ya svā́hā 7.1.4.3 [2.8] yás sūkṣmā́n sañcáramāṇān bhāva-bhāvitā́n[\*482] bhavyābhavyā́n kúrvann ā́tmīyam ámito dhunoti dhuráṃ vahite[\*483] svā́hā 7.1.4.4 [2.9] yásya vā[\*484] bháyād bhágavān uttasthé[\*485] svayáṃ sū́ryas satyáṃ[\*486] kā́laṃ váhamānaḥ yásmā́t téja ātmī́yaṅ kr̥tvā́ sarvān asmā́n pālayiṣyati[\*487] svā́hā 7.1.4.5 [2.10] yaṃ tvā́ṃ[\*488] sarváṃ pā́lanāyā́bhíbhūtáṃ devā́s sárve pásyé[\*489] vícaranti té devā́s tvam evá sárve māyā́ māyaíṣā[\*490] te svā́hā [\*480] US manaḥ-prado [\*481] US buddhvā [\*482] US bhāvābhāvān [\*483] US vahiṣyase [\*484] US yasyādau [\*485] US uttaste [\*486] US sūryasya tvam [\*487] US pālayiṣyasi [\*488] US tvaṃ [\*489] US omits [\*490] US māyaiṣate
 
@@ -3224,7 +3224,7 @@ hariḥ oṃ[\*449] 7.1.1.1[\*450] [1.1] víṣṇus sárveṣām ádhipatiḥ p
 
 7.1.11.1 [6.1] svayam ādis sárvāntarātmā́ devás[\*573] sváyáṃ krīḍā́tmakaṃ vā́sr̥jat[\*574] yás svayáṃ lokám ávadhā́rám[\*575] ávadhārayan svā́hā 7.1.11.2 [6.2] yás svayáṃ sr̥ṣtám ātmánā guptám ánu taṃ vitānám[\*576] ácaraṃ carantam svayáṃ krī́ḍan[\*577] krīḍáyan krīḍā́ntaram ánuprā́viśan[\*578] svā́hā 7.1.11.3 [6.3] svaújasā sárvam ā́dadhāti yáḥ pā́pīyāṃsam ánupádam ā́hí[g]ṃsat supuṇyaṃ púṇyātmakaṃ púṇya-vitānán[\*579] dadhāra[\*580] devā́ya svā́hā 7.1.11.4 [6.4] kṣmā́m ekā́ṃ sálilāvasannā́ṃ śrutvā́[\*581] svanantī́m ánusaṃpátantīm[\*582] svayam bhūtvā́ varāhó vára[\*583] újjahāra[\*584] tásmai devā́ya súkr̥tāya pitre svā́hā 7.1.11.5 [6.5] yáḥ kun dháramāṇaḥ kún-dharatāṃ kún-dharatām íty avocat tā́n[\*585] sānumato[\*586] vídadhat sva-tejasā tásmai devā́ya[\*587] vára-dāya[\*588] pitre svā́hā [\*573] US devasya [\*574] US avāsr̥jat [\*575] Text: avathāram [\*576] US anusaṃditānam replaces ánutaṃ vitānám [\*577] US krīḍaṃ [\*578] US anuprāviśat [\*579] US puṇyaṃ vitānaṃ [\*580] US dādhāra. Text: dathāra. [\*581] Text: śr̥tvā́. US śrutvā. [\*582] US anu svayam [\*583] US omits [\*584] US jahāra [\*585] US tāṃ [\*586] US sānumanto [\*587] US inserts here variṣṭhāya [\*588] US vara-pradāya
 
-7.1.12.1 [6.6] yó vā[\*589] pr̥thām práskhalantīṃ prámr̥jyāmr̥tāṅgī́m[\*590] yá ūrvór úpadadhāt[\*591] tásmai variṣṭhā́ya[\*592] váradāya pitre svā́hā 7.1.12.2 [6.7] dyā́ṅ[\*593] gā́m úśantī́m úśanābhipūrṇā́m[\*594] ā́rakta-nīlā́m ámr̥taṃ[\*595] carántīm[\*596] ā́lālayan lā́lita-kaṃkaṇāṃkī́ṃ[\*597] tásmai prajeśā́ya váradāya pitre svā́hā 7.1.12.3 [6.8] prájā-pate ná tvád etā́ny anyó víśvā jātā́ni pári tā́ babhūva yát-kāmās te juhumás tán no astu vayá[gg]ṃ syāma pátayo rayīṇā́[g]ṃ svā́hā 7.1.12.4 [6.9] yó dū́r-dhúraṃ[\*598] dhū́r-varaṃ[\*599] dhūr-varāṇā́m sudhū́r dhū́r asi dhūr dhurāṇā́ṃ dhū́r asi dhū́r-váṅga me tva[gg]ṃ[\*600] svā́hā 7.1.12.5 [6.10] yó vā vyahiṃsī́j[\*601] járayājarantáṃ tán daitya-mukhyám aṃŕ̥tātma-rūpám súkhuraṃ khurāṇā́ṃ kíñcit svanántaṃ tásmai nr̥siṃhā́ya súreśa-pitre svā́hā [\*589] US omits yó vā [\*590] US pramr̥jyāmr̥jāṅgīm [\*591] US upādadhāt. Text: upadathāṭ. [\*592] US mukhyāya [\*593] US yāṃ [\*594] US uśannabhipūrṇām [\*595] US amr̥tām [\*596] US rajantīm [\*597] US lālita-kaṅkaṇāṅgīm [\*598] US dhūr-dhuraṃ [\*599] US dhūr-dharam [\*600] US omits [\*601] US vāpy ahiṃsīj replaces vā vyahiṃsī́j
+7.1.12.1 [6.6] yó vā[\*589] pr̥thām práskhalantīṃ prámr̥jyāmr̥tāṅgī́m[\*590] yá ūrvór úpadadhāt[\*591] tásmai variṣṭhā́ya[\*592] váradāya pitre svā́hā 7.1.12.2 [6.7] dyā́ṅ[\*593] gā́m úśantī́m úśanābhipūrṇā́m[\*594] ā́rakta-nīlā́m ámr̥taṃ[\*595] carántīm[\*596] ā́lālayan lā́lita-kaṃkaṇāṃkī́ṃ[\*597] tásmai prajeśā́ya váradāya pitre svā́hā 7.1.12.3 [6.8] prájā-pate ná tvád etā́ny anyó víśvā jātā́ni pári tā́ babhūva yát-kāmās te juhumás tán no astu vayá[gg]ṃ syāma pátayo rayīṇā́[g]ṃ svā́hā 7.1.12.4 [6.9] yó dū́r-dhúraṃ[\*598] dhū́r-varaṃ[\*599] dhūr-varāṇā́m sudhū́r dhū́r asi dhūr dhurāṇā́ṃ dhū́r asi dhū́r-váṅga me tva[gg]ṃ[\*600] svā́hā 7.1.12.5 [6.10] yó vā vyahiṃsī́j[\*601] járayājarantáṃ tán daitya-mukhyám aṃŕ̥tātma-rūpám súkhuraṃ khurāṇā́ṃ kíñcit svanántaṃ tásmai nr̥siṃhā́ya súreśa-pitre svā́hā [\*589] US omits yó vā [\*590] US pramr̥jyāmr̥jāṅgīm [\*591] US upādadhāt. Text: upadathāṭ. [\*592] US mukhyāya [\*593] US yāṃ [\*594] US uśannabhipūrṇām [\*595] US amr̥tām [\*596] US rajantīm [\*597] US lālita-kaṅkaṇāṅgīm [\*598] US dhūr-dhuraṃ [\*599] US dhūr-dharam [\*600] US omits [\*601] US vāpy ahiṃsīj replaces vā vyahiṃsī́j
 
 7.1.0.6 váradāya pitre svā́hā súréśá-pítre svā́hā
 
@@ -3234,7 +3234,7 @@ hariḥ oṃ[\*449] 7.1.1.1[\*450] [1.1] víṣṇus sárveṣām ádhipatiḥ p
 
 7.1.0.7 yádā́sté svā́hā bhádre svā́hā
 
-7.1.15.1 [8.1] yát sāra-bhūtáṃ sákalaṃ dharítraṃ[\*630] móda-prāyeṇā́nubhūtam ánuviddham sūkṣmás sureśás sákalaṃ bibhárti[\*631] tásmai sureśā́ya sakálaṃ supuṇya[gg]ṃ svā́hā 7.1.15.2 [8.2] phálo vā́ eṣá lokā́nām ájaro mahātmā viśvám yáḥ pāti vímalo 'malākhyaḥ tásmai kakutré váradāya[\*632] púṣṭyai svā́hā 7.1.15.3 [8.3] dhū́r no vahantáṃ rátaye ramantáṃ[\*633] bhū́-bhūtim[\*634] antás sámayaṃ suṣúmnam[\*635] áṃ rājimantáṃ sákalasya gúptyai svā́hā 7.1.15.4 [8.4] víśvaṃ bibhárti prásuro rudantáṃ[\*636] sáṃrājimantáṃ[\*637] sákalaṃ prarūḍhám sá no vitatya práhiṇotu patre svā́hā 7.1.15.5 [8.5] só vā sva-rū́pas sáma-dr̥k samágro vídhunan tu dhányo[\*638] vídadhat padáṃ vā víyati prakāśáṃ bŕ̥hate 'rhe táṃ[\*639] biṃbavantáṃ samá-daṃ samagra[gg]ṃ svā́hā [\*630] US dharitrīṃ [\*631] Accentuation in the 1946 edition: bibhartí [\*632] US varadasya [\*633] US ramantām [\*634] US prabhūtim [\*635] US suṣumnā [\*636] US abhūd antaṃ replaces rudantáṃ [\*637] US saṃrājavantaṃ [\*638] US vidhudaṃ tudan yo replaces vídhunan tu dhányo [\*639] US guhena taṃ
+7.1.15.1 [8.1] yát sāra-bhūtáṃ sákalaṃ dharítraṃ[\*630] móda-prāyeṇā́nubhūtam ánuviddham sūkṣmás sureśás sákalaṃ bibhárti[\*631] tásmai sureśā́ya sakálaṃ supuṇya[gg]ṃ svā́hā 7.1.15.2 [8.2] phálo vā́ eṣá lokā́nām ájaro mahātmā viśvám yáḥ pāti vímalo 'malākhyaḥ tásmai kakutré váradāya[\*632] púṣṭyai svā́hā 7.1.15.3 [8.3] dhū́r no vahantáṃ rátaye ramantáṃ[\*633] bhū́-bhūtim[\*634] antás sámayaṃ suṣúmnam[\*635] áṃ rājimantáṃ sákalasya gúptyai svā́hā 7.1.15.4 [8.4] víśvaṃ bibhárti prásuro rudantáṃ[\*636] sáṃrājimantáṃ[\*637] sákalaṃ prarūḍhám sá no vitatya práhiṇotu patre svā́hā 7.1.15.5 [8.5] só vā sva-rū́pas sáma-dr̥k samágro vídhunan tu dhányo[\*638] vídadhat padáṃ vā víyati prakāśáṃ bŕ̥hate 'rhe táṃ[\*639] biṃbavantáṃ samá-daṃ samagra[gg]ṃ svā́hā [\*630] US dharitrīṃ [\*631] Accentuation in the 1946 edition: bibhartí [\*632] US varadasya [\*633] US ramantām [\*634] US prabhūtim [\*635] US suṣumnā [\*636] US abhūd antaṃ replaces rudantáṃ [\*637] US saṃrājavantaṃ [\*638] US vidhudaṃ tudan yo replaces vídhunan tu dhányo [\*639] US guhena taṃ
 
 7.1.16.1 [8.6] bhūr bhuvaṃ vá bhuvo vā́ suvar[\*640] vā́ kíñcit svanántaṃ súṣuve samástam sárvasya dātā́ram ajáraṃ janitre svā́hā 7.1.16.2 [8.7] dākṣāyaṇyā́ṃ prásr̥taṃ samástaṃ sáṃkocayitvā́ sákalaṃ vitānam sáṃvāsayan me[\*641] sákalaṃ varíṣṭhaṃ[\*642] tásmai prajeśā́ya dhuráṃ-dharāya svā́hā 7.1.16.3 [8.8] ā́śās samástāḥ prátaran nuvantás[\*643] tā́s vāva nadyā́ṃ[\*644] kámalā samástā́ tā́m[\*645] me grahe vā́ sámadhatta puṣṭi[gg]ṃ svā́hā 7.1.16.4 [8.9] yó jaṃgamānā́ṃ sákalaṃ bibhárti[\*646] sárvaṃ viyad vā́[\*647] vícareta[\*648] śákṣyán tán naḥ[\*649] kule[\*650] vā́va puṣṇan[\*651] tv[\*652] ajásra[gg]ṃ svā́hā 7.1.16.5 [8.10] yó vā daśānā́ṃ práhr̥tās[\*653] samástās tāṃs tān dadhānás[\*654] sámayāt subī́jān[\*655] śábdātiriktás[\*656] svá-balam balāya svā́hā [\*640] US suvo [\*641] US yaḥ [\*642] US variṣṭhaṃ; Text: variṣṭha [\*643] US pratarann anu tam antas replaces prátaran nuvantás [\*644] US tā vased dyauḥ replaces tā́s vāva nadyā́m [\*645] US sā [\*646] US bibharṣi [\*647] US omits [\*648] US vicarate [\*649] US nau [\*650] US kūle [\*651] US vāntike replaces vā́va puṣṇan [\*652] US omits [\*653] US prasr̥tāḥ [\*654] US dadhānās [\*655] US subījāḥ [\*656] US śabdātirītyai
 
@@ -3248,7 +3248,7 @@ hariḥ oṃ[\*449] 7.1.1.1[\*450] [1.1] víṣṇus sárveṣām ádhipatiḥ p
 
 7.1.19.1 [10.1] yā́ gā[\*698] váríṣṭhās sáhasūr dharitré[\*699] vásan vasan[\*700] vaí vásunīha bhadrā́ḥ[\*701] rérīhayanto[\*702] rájatáṃ rejante[\*703] svā́hā 7.1.19.2 [10.2] vāyáv[\*704] antarātmā́ váhate[\*705] samástaṃ[\*706] sú-puṇya-devéti sa sūri-muktáḥ sūrís surāṇā́ṃ súraso 'py asún-das sámūhya devā́ya[\*707] vára-dāya pitre svā́hā 7.1.19.3 [10.3] sárvopáriṣṭād[\*708] ádhitiṣṭhat[\*709] ātmā́ tásyopariṣṭā́t[\*710] páramas[\*711] sa-múktaḥ[\*712] tán nīrajantaṃ[\*713] sútanu vrajántam[\*714] ánusáṃparāya svā́hā 7.1.19.4 [10.4] támas sárva-bhūtam ádhunod vareṇyás[\*715] tváṃ[\*716] satva-rūpáṃ[\*717] sákalaṃ[\*718] prakāśya[\*719] sáṅkleśayan sr̥ṣṭi-nímittaye[\*720] yás[\*721] tásmai pára-bráhmaṇe páraṃ-jyótiṣe svā́hā 7.1.19.5 [10.5] jyótir jyótir jyótiṣāṃ jyótir[\*722] ójo vā́[\*723] bálam ā́haran[\*724] satváṃ[\*725] satvā́tmakaṃ sá-jyotir[\*726] uktáṃ[\*727] tásmai sū́kṣma-sūkṣmāya téjase svā́hā [\*698] US gaur [\*699] US sahasor dharitrī replaces sáhasūr dharitré [\*700] US vasuṃ vasuṃ replaces vásan vasan [\*701] US bhadrā [\*702] US rerījayanto [\*703] US rajataṃ [\*704] US vāyor [\*705] US vahati [\*706] US samastaḥ [\*707] US devā [\*708] US yasyopariṣṭad [\*709] US adhitiṣṭhad [\*710] US sarvopariṣṭāt [\*711] US paramātmā [\*712] US muktaṃ [\*713] US virajaṃ nityam replaces nīrajantaṃ [\*714] US omits sútanu vrajántam [\*715] US adhunādhvareṇa replaces ádhunod vareṇyás [\*716] US taṃ [\*717] US sattva-rūpaṃ [\*718] US omits [\*719] US anupraviśya [\*720] US -nimittāya [\*721] US omits [\*722] US jenātir jenātiṣāṃ jenātir replaces jyótir jyótir jyótiṣāṃ jyótir [\*723] US omits [\*724] US āharat [\*725] US omits [\*726] US saṃ jenātir replaces sá-jyotir [\*727] US itthaṃ
 
-7.1.20.1 [10.6] satváṃ satvā́tmako[\*728] rájo rájasa ātmakás támas támasa ādhāráḥ sākr̥táṃ tam īśvaram[\*729] īśvárāya svā́hā 7.1.20.2 [10.7] ánirbhiṇṇaṃ yasyedám āsīd ā́sīd[\*730] údakam ātmakám[\*731] yásyo dā́vodán-artham[\*732] uccam uccaír úrugāyā svā́hā 7.1.20.3 [10.8][\*733] yásyecchā́ lóké vā prájā yateta lokáṃ dhatté vāsī tán ná cāsīt yád vā saṃjātáṃ yát sárvam īśam īśíṣe svā́hā[\*734] 7.1.20.4 [10.9][\*735] yó védādíḥ párámáḥ páro brahmā́ tráyī-mātrakas tráyī-mūrtikáḥ śabdáś śabdādikáḥ paraṃ-bráhmaṇe páraṃ-jyótiṣe svā́hā 7.1.20.5 [10.10][\*736] yó vā 'vyaktáṃ sákalaṃ pravŕ̥ddhyā́ yád idáṃ sárvam āsīt sānandáṃ sā́kr̥táṃ harán parāya svā́hā [\*728] US sattvaṃ sattvātmakaṃ vā replaces satváṃ satvā́tmako [\*729] US nirīśvaram replaces tam īśvaram [\*730] US omits second āsīd [\*731] US udakātmakam replaces údakam ātmākám [\*732] US 'yanutham; Bb dāvo dahed anartham [\*733] US this verse reads: yasyecchā loke vā prajāyatir loke yasmai vāsi tasmai / vāsīt yad vās saṃjātaṃ [?] yat sarvam īśam āśiṣe svāhā [\*734] US adds mātr̥kāyām etāvad evopalabdham “In the source only this much available.” [\*735] Missing in US. [\*736] Missing in US.
+7.1.20.1 [10.6] satváṃ satvā́tmako[\*728] rájo rájasa ātmakás támas támasa ādhāráḥ sākr̥táṃ tam īśvaram[\*729] īśvárāya svā́hā 7.1.20.2 [10.7] ánirbhiṇṇaṃ yasyedám āsīd ā́sīd[\*730] údakam ātmakám[\*731] yásyo dā́vodán-artham[\*732] uccam uccaír úrugāyā svā́hā 7.1.20.3 [10.8][\*733] yásyecchā́ lóké vā prájā yateta lokáṃ dhatté vāsī tán ná cāsīt yád vā saṃjātáṃ yát sárvam īśam īśíṣe svā́hā[\*734] 7.1.20.4 [10.9][\*735] yó védādíḥ párámáḥ páro brahmā́ tráyī-mātrakas tráyī-mūrtikáḥ śabdáś śabdādikáḥ paraṃ-bráhmaṇe páraṃ-jyótiṣe svā́hā 7.1.20.5 [10.10][\*736] yó vā 'vyaktáṃ sákalaṃ pravŕ̥ddhyā́ yád idáṃ sárvam āsīt sānandáṃ sā́kr̥táṃ harán parāya svā́hā [\*728] US sattvaṃ sattvātmakaṃ vā replaces satváṃ satvā́tmako [\*729] US nirīśvaram replaces tam īśvaram [\*730] US omits second āsīd [\*731] US udakātmakam replaces údakam ātmākám [\*732] US 'yanutham; Bb dāvo dahed anartham [\*733] US this verse reads: yasyecchā loke vā prajāyatir loke yasmai vāsi tasmai / vāsīt yad vās saṃjātaṃ [?] yat sarvam īśam āśiṣe svāhā [\*734] US adds mātr̥kāyām etāvad evopalabdham “In the source only this much available.” [\*735] Missing in US. [\*736] Missing in US.
 
 7.1.0.10 téjase svā́hā parāya svā́hā
 
@@ -3260,17 +3260,17 @@ hariḥ oṃ[\*449] 7.1.1.1[\*450] [1.1] víṣṇus sárveṣām ádhipatiḥ p
 
 hariḥ oṃ 7.2.1.1 [1.1] víṣṇus sárveṣām ádhipatiḥ paramáḥ purāṇáḥ paró lokā́nām ájito jitātmán bhávate 'bhavāya svā́hā 7.2.1.2 [1.2] su-sū́kṣmas sā́rvas[\*739] sárveṣām antarātmā́[\*740] tásthus tásthuṣāṃ jáṃgámo jaṃgamānā́m vibhur vibhū́ṇāṃ vibhavódbhavāya svā́hā 7.2.1.3 [1.3] jyótir vā́ pā́ramātmikaṃ sā́rvaṃ víśva-bhaváṃ bhavāya prábhūtaṃ prāhiṇván[\*741] páramparāya sú-kr̥taṃ kr̥tāya tásmai várāyá ī́śiṣe svā́hā 7.2.1.4 [1.4] īśó yásmād vítataṃ vitatyá káṃ kaṃ dhr̥táṃ kā́ma-hutó juhoti kákúdaṃ kakuc chitvā́ bhū́yaḥ parāya svā́hā 7.2.1.5 [1.5] rāyām īśó ráhito bharantyaí rā́ṃ rāṃ váhantyā āhitáḥ rāyā́ṃ patiṃ rā́ṃ rāṃ dhárate dharitryaí rā́ṃ váhatodvahāya svā́hā [\*739] Text: sā́rva [\*740] Text: anmarātmā́ [\*741] Text: prāhiṇván
 
-7.2.2.1 [1.6] yó brahma-śabdáḥ práṇavaḥ pradhānáś śabdáś śábdāntarātmā́ nítyo viyattáḥ prátaran prakāmám prājāpatyáṃ prátaraṃ prakurván bhūyó bhūtyaí acaráṃ carāya svā́hā 7.2.2.2 [1.7] yó vā trí-mūrtíḥ páramaḥ paraś cá trí-guṇaṃ juṣāṇás sákalaṃ vídatte trís-tris tri-dhātmā́ tri-dhā́ tri-dhā́ vā vídadhe samástaṃ tri-dhā́ tri-rūpáṃ sákalaṃ-dharāya svā́hā 7.2.2.3 [1.8] yad vā́ kr̥tám amŕ̥taṃ cárāṇāṃ yát sarva-niṣṭhám ajáraṃ samastám yát páśyamānam ātmā́bhijuṣāṇám ántas suṣuptyā́n[\*742]abhígamyamānāya svā́hā 7.2.2.4 [1.9] kaḥ[\*743] kośam aṅgé kúśalaṃ vidhāya sā́kr̥táṃ kr̥ṇvate 'grá idaṃ sukāntám kákudvaté kā́ma-caráṃ carāya svā́hā 7.2.2.5 [1.10] yám yajñaír múnayo juṣánti yáṃ devā́ḥ páramaṃ pavítraṃ bhaviṣyánty ā́rtiṣu práṇatāḥ pradhānā́ḥ ya(g)ṃ sū́rayo japantó yóginás sū́kṣmais súpradarśanaiḥ páśyantīśvarāya svā́hā [\*742] VMP text 1984 edition: suṣuptyā́g. 1946 edition: suṣuptyā́n. [\*743] Text: kaṃ
+7.2.2.1 [1.6] yó brahma-śabdáḥ práṇavaḥ pradhānáś śabdáś śábdāntarātmā́ nítyo viyattáḥ prátaran prakāmám prājāpatyáṃ prátaraṃ prakurván bhūyó bhūtyaí acaráṃ carāya svā́hā 7.2.2.2 [1.7] yó vā trí-mūrtíḥ páramaḥ paraś cá trí-guṇaṃ juṣāṇás sákalaṃ vídatte trís-tris tri-dhātmā́ tri-dhā́ tri-dhā́ vā vídadhe samástaṃ tri-dhā́ tri-rūpáṃ sákalaṃ-dharāya svā́hā 7.2.2.3 [1.8] yad vā́ kr̥tám amŕ̥taṃ cárāṇāṃ yát sarva-niṣṭhám ajáraṃ samastám yát páśyamānam ātmā́bhijuṣāṇám ántas suṣuptyā́n[\*742]abhígamyamānāya svā́hā 7.2.2.4 [1.9] kaḥ[\*743] kośam aṅgé kúśalaṃ vidhāya sā́kr̥táṃ kr̥ṇvate 'grá idaṃ sukāntám kákudvaté kā́ma-caráṃ carāya svā́hā 7.2.2.5 [1.10] yám yajñaír múnayo juṣánti yáṃ devā́ḥ páramaṃ pavítraṃ bhaviṣyánty ā́rtiṣu práṇatāḥ pradhānā́ḥ ya(g)ṃ sū́rayo japantó yóginás sū́kṣmais súpradarśanaiḥ páśyantīśvarāya svā́hā [\*742] VMP text 1984 edition: suṣuptyā́g. 1946 edition: suṣuptyā́n. [\*743] Text: kaṃ
 
 7.2.0.1 ud vahāya svā́heśvarā́ya svā́hā
 
-7.2.3.1 [2.1] yó vā gáviṣṭhaḥ páramaḥ pradhānáḥ padáṃ vā yásya satvám āsīt yásyopáritvaṃ múnayo 'núpaśyanti tásmai mukhyā́ya víṣṇave svā́hā 7.2.3.2 [2.2] yó vā vā́yur dví-guṇo 'ntarātmā́ sárveṣām antáś caratīhá víṣṇo sa tváṃ devā́n manuṣyān mr̥tān párisaṃjīvase svā́hā 7.2.3.3 [2.3] tvám agne trí-guṇo variṣṭháḥ paraṃ brahma páraṃ jyótiḥ sárveṣāṃ tváṃ pā́lanāya hutám amŕ̥taṃ vahiṣyaṣe svā́hā 7.2.3.4 [2.4] tváṃ[\*744] jī́vas tvám ā́pas sárveṣāṃ jánitā́ tvam ā́hāraḥ tváṃ víṣṇo śramā́pánudāya cátur-guṇāya svā́hā 7.2.3.5 [2.5] bhū́mer vítanván prátaran prakāmáḥ pópūyamānáḥ pañcábhis svá-guṇaiḥ prasannaís sárvāṇi mā́n dhārayiṣyasi svā́hā [\*744] 1946 edition: taṃ
+7.2.3.1 [2.1] yó vā gáviṣṭhaḥ páramaḥ pradhānáḥ padáṃ vā yásya satvám āsīt yásyopáritvaṃ múnayo 'núpaśyanti tásmai mukhyā́ya víṣṇave svā́hā 7.2.3.2 [2.2] yó vā vā́yur dví-guṇo 'ntarātmā́ sárveṣām antáś caratīhá víṣṇo sa tváṃ devā́n manuṣyān mr̥tān párisaṃjīvase svā́hā 7.2.3.3 [2.3] tvám agne trí-guṇo variṣṭháḥ paraṃ brahma páraṃ jyótiḥ sárveṣāṃ tváṃ pā́lanāya hutám amŕ̥taṃ vahiṣyaṣe svā́hā 7.2.3.4 [2.4] tváṃ[\*744] jī́vas tvám ā́pas sárveṣāṃ jánitā́ tvam ā́hāraḥ tváṃ víṣṇo śramā́pánudāya cátur-guṇāya svā́hā 7.2.3.5 [2.5] bhū́mer vítanván prátaran prakāmáḥ pópūyamānáḥ pañcábhis svá-guṇaiḥ prasannaís sárvāṇi mā́n dhārayiṣyasi svā́hā [\*744] 1946 edition: taṃ
 
 7.2.4.1 [2.6] mánas tváṃ bhūtvā́ prátaran prado 'gré tvátto bhūtáṃ sáṃbhāváyiṣyasi sárveṣāṃ kā́yānām árham arhate svā́hā 7.2.4.2 [2.7] tváṃ buddhír bhūtā́nām antarātmā́ púṇyavatāṃ púṇyéṣu sájjamānaḥ tváṃ buddhyā́ vicínvamānaḥ puṇya-rūpā́ya svā́hā 7.2.4.3 [2.8] yás sūkṣmā́n saṃcáramāṇān bhāvā́bhāvā́n bhavyābhavyā́n kúrvann ā́tmīyam ámito dhunoti dhuráṃ vahiṣyase svā́hā 7.2.4.4 [2.9] yásya vā bháyād bhágavān uttasthé svayáṃ sū́ryas satyáṃ kā́laṃ váhamānaḥ yásmāt téja ātmíyaṃ kr̥tvā́ sarvān asmā́n pālayiṣyasi svā́hā 7.2.4.5 [2.10] yaṃ tvā́ṃ sarváṃ pā́lanāyābhibhūtáṃ devā́s sárve páśye vícaranti té devā́s tvam evá sárve māyā́ māyaíṣā te svā́hā
 
 7.2.0.2 yiṣyasi svā́hā māyaíṣā te svā́hā
 
-7.2.5.1 [3.1] yás tváṃ bhūtvā́ parjányo bibheti randhré prajā́bhir ākr̥ṣyámāṇaḥ satyáṃ kālaṃ vraténa pāláyan hlā́dayiṣyase svā́hā 7.2.5.2 [3.2] kāmó bhūtvā́ prajā́nām antarā sthitás sárvā lokān hlādáyañ jī́vamānaḥ sandárpaṇāya haráye varāya svā́hā 7.2.5.3 [3.3] áṅgād aṅgād ánuprā́viśat sárvān lokā́n saṃrakṣaṇāya yó vā vasán devó mātaríśvā sá yo 'smā́kaṃ bhū́tyai bhū́taye svā́hā 7.2.5.4 [3.4] yó mohayan bhūtā́nā(g)ṃ[\*745] sargā́dhirákṣaṇāya yás saṃkócas saṃkócanāya bhávatāt svā́hā 7.2.5.5 [3.5] yó vā daśātmā́ úpari spr̥śan vā́ devā́nāṃ jyótir jyótiṣām úttaraḥ svayáṃ vā spŕ̥śan jyótir jyótiṣe svā́hā [\*745] 1946 edition bhūtā́nāṃ
+7.2.5.1 [3.1] yás tváṃ bhūtvā́ parjányo bibheti randhré prajā́bhir ākr̥ṣyámāṇaḥ satyáṃ kālaṃ vraténa pāláyan hlā́dayiṣyase svā́hā 7.2.5.2 [3.2] kāmó bhūtvā́ prajā́nām antarā sthitás sárvā lokān hlādáyañ jī́vamānaḥ sandárpaṇāya haráye varāya svā́hā 7.2.5.3 [3.3] áṅgād aṅgād ánuprā́viśat sárvān lokā́n saṃrakṣaṇāya yó vā vasán devó mātaríśvā sá yo 'smā́kaṃ bhū́tyai bhū́taye svā́hā 7.2.5.4 [3.4] yó mohayan bhūtā́nā(g)ṃ[\*745] sargā́dhirákṣaṇāya yás saṃkócas saṃkócanāya bhávatāt svā́hā 7.2.5.5 [3.5] yó vā daśātmā́ úpari spr̥śan vā́ devā́nāṃ jyótir jyótiṣām úttaraḥ svayáṃ vā spŕ̥śan jyótir jyótiṣe svā́hā [\*745] 1946 edition bhūtā́nāṃ
 
 7.2.6.1 [3.6] yó brahmā́ bráhma-vídām ātmā syād ātmá-cakṣuṣām bhū́tir bhū́timatāṃ súkr̥taṃ kr̥tāya svā́hā 7.2.6.2 [3.7] sārasvato vā́ eṣá devó 'yáṃ na vā́ hayaḥ pā́ramātmikaḥ bhayó 'bhayó vā́ sárvaṃ sáṃdhuṣe svāhā 7.2.6.3 [3.8] yó vā páraṃ jyotiḥ páraṃ sándadhānaḥ paramātmā́ púruṣaṃ sáñjánáyíṣyase svā́hā 7.2.6.4 [3.9] yó doṣáś catúraś caturtháś catúraḥ pádārthā́n sarváṃ lokásya sándadhānas sáte sátvam ādádhānāya svā́hā 7.2.6.5 [3.10] yásyaitā́ bráhma-mū́rtayo br̥hád-brahmā́ṇaṃ brahma ā́dadhānaḥ yáṃ bráhma brahma-gúptaye páraṃparāya svā́hā
 
@@ -3290,7 +3290,7 @@ hariḥ oṃ 7.2.1.1 [1.1] víṣṇus sárveṣām ádhipatiḥ paramáḥ pur�
 
 7.2.11.1 [6.1] svayam ādis sárvāntarātmā́ devás sa sváyaṃ krīḍā́tmakam ávāsr̥jat yás svayáṃ lokám ávadhāram avadhārayant svā́hā 7.2.11.2 [6.2] yás svayáṃ sr̥ṣṭám ātmánā guptám ánu saṃvitānám ácaraṃ carantam svayáṃ krī́ḍan krīḍáyan krīḍā́ntaram ánuprā́viśat svā́hā́ 7.2.11.3 [6.3] svaújasā sárvám ā́dadhāti yáḥ pā́pīyā(g)ṃsam ánupádam ā́hí(g)ṃsat supuṇyaṃ púṇyātmakaṃ[\*749] púṇya-vitānán dádhāra devā́ya svā́hā 7.2.11.4 [6.4] kṣmā́m ekā́ṃ sálilāvasannā́ṃ śrutvā́ svanantī́m ánu supátantīm svayáṃ bhūtvā́ varāhó vára újjahāra tásmai devā́ya súkr̥tā́ya pítre svā́hā 7.2.11.5 [6.5] yáḥ kundháramāṇaḥ kún-dharān kúṃ-dharatām íty avocat tā́ṃ sānumato vídadhat sva-téjasā tásmai variṣṭhā́ya váradāya pítre svā́hā [\*749] 1946 edition: súpúṇyātmakam
 
-7.2.12.1 [6.6] yó vā pr̥thāṃ práskhalantīṃ prámr̥jyāmr̥jāṃgī́m yá ūrvór úpadadhāt tásmai mukhyā́ya váradāya pitre svā́hā 7.2.12.2 [6.7] yā́ṃ gām uśantī́m úśanābhipūrṇā́m ā́rakta-nīlā́m amŕ̥tā́ṃ rajantī́m ā́lālayan[\*750] lā́lita[\*751]-kaṃkaṇāṃ tā́ṃ tásmai prajeśā́ya váradāya pítre svā́hā 7.2.12.3 [6.8] prájā-pate ná tvad etā́ny anyó víśvā jātā́ni pári tā́ babhūva yát-kāmās te juhumás tán no astu vayá(gg)ṃ syāma pátayo rayīṇā́(g)ṃ svā́hā 7.2.12.4 [6.9] yó dhū́r dhuraṃ dhū́r dhuraṃ dhūr varāṇā́m sudhū́r dhū́r asi dhūr dhurāṇā́ṃ dhū́r asi dhū́r-váṃga me[\*752] svā́hā 7.2.12.5 [6.10] yó vā vyahiṃṣī́j járayājarantáṃ tán daitya-mukhyám amŕ̥tātma-rūpám súkhuraṃ khurāṇā́ṃ kíñcit svánántaṃ tásmai nr̥siṃhā́ya súreśa-pitre svā́hā [\*750] Text: ā́lāḷayan [\*751] Text: lā́ḷita [\*752] Text: mes
+7.2.12.1 [6.6] yó vā pr̥thāṃ práskhalantīṃ prámr̥jyāmr̥jāṃgī́m yá ūrvór úpadadhāt tásmai mukhyā́ya váradāya pitre svā́hā 7.2.12.2 [6.7] yā́ṃ gām uśantī́m úśanābhipūrṇā́m ā́rakta-nīlā́m amŕ̥tā́ṃ rajantī́m ā́lālayan[\*750] lā́lita[\*751]-kaṃkaṇāṃ tā́ṃ tásmai prajeśā́ya váradāya pítre svā́hā 7.2.12.3 [6.8] prájā-pate ná tvad etā́ny anyó víśvā jātā́ni pári tā́ babhūva yát-kāmās te juhumás tán no astu vayá(gg)ṃ syāma pátayo rayīṇā́(g)ṃ svā́hā 7.2.12.4 [6.9] yó dhū́r dhuraṃ dhū́r dhuraṃ dhūr varāṇā́m sudhū́r dhū́r asi dhūr dhurāṇā́ṃ dhū́r asi dhū́r-váṃga me[\*752] svā́hā 7.2.12.5 [6.10] yó vā vyahiṃṣī́j járayājarantáṃ tán daitya-mukhyám amŕ̥tātma-rūpám súkhuraṃ khurāṇā́ṃ kíñcit svánántaṃ tásmai nr̥siṃhā́ya súreśa-pitre svā́hā [\*750] Text: ā́lāḷayan [\*751] Text: lā́ḷita [\*752] Text: mes
 
 7.2.0.6 váradāya pitre svā́hā sureśa-pitre svā́hā
 
@@ -3300,19 +3300,19 @@ hariḥ oṃ 7.2.1.1 [1.1] víṣṇus sárveṣām ádhipatiḥ paramáḥ pur�
 
 7.2.0.7 yádā́ste svā́hā bhadre svā́hā
 
-7.2.15.1 [8.1] yát sāra-bhūtáṃ sákalaṃ dharítraṃ móda-prāyeṇā́nubhūtam ánuviddham sūkṣmás sureśás sákalaṃ bibhárti tásmai súreśā́ya sakálaṃ supuṇya(gg)ṃ svā́hā 7.2.15.2 [8.2] phálo vā́ eṣá lokā́nām ájaro mahātmā́ víśvaṃ yáḥ pāti vímalo 'malākhyaḥ tásmai varatré váradasya púṣṭyai svā́hā 7.2.15.3 [8.3] dhū́r no vahantā́ṃ ratáye ramantā́ṃ púṃ-bhūtimantás sámayas suṣúmnā áṃ rājimantáṃ sákalasya gúptyai svā́hā 7.2.15.4 [8.4] víśvaṃ bibhárṣi prásuro rudantáṃ sáṃrājimantáṃ sákalaṃ prarūḍhám sá no vitatya práhiṇotu pátre svā́hā 7.2.15.5 [8.5] só vā́ sva-rū́pas sámadr̥k samágro vídhu-daṃ tudán yo vídadhat padáṃ vā víyati prakā́śaṃ bŕ̥hate ruhéṇa táṃ biṃbavantáṃ samádaṃ samagra(gg)ṃ svā́hā
+7.2.15.1 [8.1] yát sāra-bhūtáṃ sákalaṃ dharítraṃ móda-prāyeṇā́nubhūtam ánuviddham sūkṣmás sureśás sákalaṃ bibhárti tásmai súreśā́ya sakálaṃ supuṇya(gg)ṃ svā́hā 7.2.15.2 [8.2] phálo vā́ eṣá lokā́nām ájaro mahātmā́ víśvaṃ yáḥ pāti vímalo 'malākhyaḥ tásmai varatré váradasya púṣṭyai svā́hā 7.2.15.3 [8.3] dhū́r no vahantā́ṃ ratáye ramantā́ṃ púṃ-bhūtimantás sámayas suṣúmnā áṃ rājimantáṃ sákalasya gúptyai svā́hā 7.2.15.4 [8.4] víśvaṃ bibhárṣi prásuro rudantáṃ sáṃrājimantáṃ sákalaṃ prarūḍhám sá no vitatya práhiṇotu pátre svā́hā 7.2.15.5 [8.5] só vā́ sva-rū́pas sámadr̥k samágro vídhu-daṃ tudán yo vídadhat padáṃ vā víyati prakā́śaṃ bŕ̥hate ruhéṇa táṃ biṃbavantáṃ samádaṃ samagra(gg)ṃ svā́hā
 
 7.2.16.1 [8.6] bhūr bhuvaṃ vā́ bhuvo vā́ suvo vā́ kíñcit svanántaṃ súṣuve samastám sárvasya dātā́ram ajáraṃ jaritre svā́ḥa 7.2.16.2 [8.7] dākṣāyaṇyā́ṃ prásr̥taṃ samástaṃ sámkocayitvā́ sákalaṃ vitānám sáṃvāsayan me sákalaṃ varíṣṭaṃ tásmai prajeśā́ya dhuráṃ-dharāya svā́hā 7.2.16.3 [8.8] ā́śās samástāḥ prátaran v antás tā́s tā́ vased yā́ kámalā samástā sā́ me gr̥he vā́ sámadatta puṣṭí(gg)ṃ svā́hā 7.2.16.4 [8.9] yó jaṃgamānā́ṃ sákalaṃ bibharṣi[\*757] sárvaṃ viyad vā́ vícareta śákṣyán tán naur jale vapuṣy ánty ajásra(gg)ṃ svā́hā 7.2.16.5 [8.10] yó vā daśānā́ṃ prásr̥tās samástās tāṃs tā́n dadhānā́s sámayāt sa-bī́jāḥ śabdā́tiriktyaí sva-baláṃ balāya svā́hā [\*757] Text: bibhirṣi
 
 7.2.0.8 sámágra(gg)ṃ svā́hā balā́ya svā́hā
 
-7.2.17.1 [9.1] catvā́ro dóṣāḥ práharanti yásya sárvasya goptré sá-rasāya dhā́mne sómasya puṇyáṃ ráyimat-pravŕ̥ddhyai svā́hā 7.2.17.2 [9.2] vákṣo vasaty ásya várāṃ variṣṭháṃ vā́kan dadhānā́ vávr̥dhe samástam tásmai variṣṭhā́ya vára-pravr̥ddhyai svā́hā 7.2.17.3 [9.3] aṇór áṇīyān maható máhīyān ātmā́ gúhāyāṃ níhito 'sya jantóḥ tám akratuṃ paśyati vīta-śokó dhātúḥ prasā́dān mahimā́nam īśa(gg)ṃ svā́hā 7.2.17.4 [9.4] víṣṇur váriṣṭho vára-dāna-mukhyó yó viśva-r̥ṣī́n dhyā́yan nu kurván víśvaṃ hī́ṣad[\*758] vyádadhat tam átra tád víṣṇave yāḥ prabhavíṣṇave yā amítaṃ bharatre svā́hā 7.2.17.5 [9.5] ábjo juṣantáḥ právadat patántaḥ pūṃ pū́ṃ[\*759] puṣantáḥ púnar yaḥ pravā́laḥ[\*760] káṃ kaṃ janitré sáma-tejasan te svā́hā [\*758] Text: hī́hiṣad [\*759] Text: pū́ṃ [\*760] Text: pravā́ḷaḥ
+7.2.17.1 [9.1] catvā́ro dóṣāḥ práharanti yásya sárvasya goptré sá-rasāya dhā́mne sómasya puṇyáṃ ráyimat-pravŕ̥ddhyai svā́hā 7.2.17.2 [9.2] vákṣo vasaty ásya várāṃ variṣṭháṃ vā́kan dadhānā́ vávr̥dhe samástam tásmai variṣṭhā́ya vára-pravr̥ddhyai svā́hā 7.2.17.3 [9.3] aṇór áṇīyān maható máhīyān ātmā́ gúhāyāṃ níhito 'sya jantóḥ tám akratuṃ paśyati vīta-śokó dhātúḥ prasā́dān mahimā́nam īśa(gg)ṃ svā́hā 7.2.17.4 [9.4] víṣṇur váriṣṭho vára-dāna-mukhyó yó viśva-r̥ṣī́n dhyā́yan nu kurván víśvaṃ hī́ṣad[\*758] vyádadhat tam átra tád víṣṇave yāḥ prabhavíṣṇave yā amítaṃ bharatre svā́hā 7.2.17.5 [9.5] ábjo juṣantáḥ právadat patántaḥ pūṃ pū́ṃ[\*759] puṣantáḥ púnar yaḥ pravā́laḥ[\*760] káṃ kaṃ janitré sáma-tejasan te svā́hā [\*758] Text: hī́hiṣad [\*759] Text: pū́ṃ [\*760] Text: pravā́ḷaḥ
 
 7.2.18.1 [9.6] mā́m ātma-guptā́ṃ váhate sma bhū́tyaitā́ṃ rājimantā́ṃ sudhū́r dhū́rayantīm dhū́r asi dhruvā́ya svā́hā 7.2.18.2 [9.7] yáṃ cintayantó nigámānta-rūpáṃ yáṃ viśva-rūpáṃ parámātma-rūpám táṃ vindamānā́ṃ sákalaṃ vrajántīṃ táṃ deva-mukhyáṃ surátaṃ bhavā́ya svā́hā 7.2.18.3 [9.8] puṇyā́ṃ ca púṇyaḥ púruṣe pur-agré tā́ṃ rājimantā́ṃ níśi coditā́nām vídadhāti púṣṭyai harán-parāya svā́hā 7.2.18.4 [9.9] só no bhūtó yó vāmr̥tātmā́ supúṣṭim ásmat pítaraṃ pavítram só no 'stu bhū́tyai kamalā́-varāya svā́hā 7.2.18.5 [9.10] sa tv eva nityáṃ sákalās sa-mūrtáyas sá-ratās tv anántāḥ té jījayanto víyati kṣayā́ṇāṃ tát-tat-śavitré hárate harāya svā́hā
 
 7.2.0.9 sánte svā́hā harāya svā́hā
 
-7.2.19.1 [10.1] yā́ gā váriṣṭhā sáhasūr dharitrī́ vasúṃ vasuṃ vaí vásunīha bhádrā rérījayanto rájitáṃ rajate svā́hā 7.2.19.2 [10.2.] vāyúr antarātmā́ váhatī samástas sá-puṇya devéti sá sūri-muktáḥ sū́ris súrāṇāṃ súraso 'py asun-dás samū́hya devā́ya vára-dāya pítre svā́hā 7.2.19.3 [10.3] sárvopáriṣṭād ádhi tiṣṭhat ātmā́ yásyopáriṣṭāt páramas sa-muktáḥ táṃ nī́rajantam ánusáṃparāya svā́hā 7.2.19.4 [10.4] támas sárva-bhūtam ádhunod vareṇyás táṃ satva-rūpáṃ sákalaṃ prakāśya sáṃkleśayant sŕ̥ṣṭi-nímittaye yás tásmai páraṃ-bráhmaṇe páraṃ-jyótiṣe svā́hā 7.2.19.5 [10.5] jyótir jyótiṣāṃ jyótir ójo bálaṃ satváṃ satvā́tmakaṃ sáṃjyótir itthám tásmai sūkṣma-sūkṣmā́ya téjase svā́hā
+7.2.19.1 [10.1] yā́ gā váriṣṭhā sáhasūr dharitrī́ vasúṃ vasuṃ vaí vásunīha bhádrā rérījayanto rájitáṃ rajate svā́hā 7.2.19.2 [10.2.] vāyúr antarātmā́ váhatī samástas sá-puṇya devéti sá sūri-muktáḥ sū́ris súrāṇāṃ súraso 'py asun-dás samū́hya devā́ya vára-dāya pítre svā́hā 7.2.19.3 [10.3] sárvopáriṣṭād ádhi tiṣṭhat ātmā́ yásyopáriṣṭāt páramas sa-muktáḥ táṃ nī́rajantam ánusáṃparāya svā́hā 7.2.19.4 [10.4] támas sárva-bhūtam ádhunod vareṇyás táṃ satva-rūpáṃ sákalaṃ prakāśya sáṃkleśayant sŕ̥ṣṭi-nímittaye yás tásmai páraṃ-bráhmaṇe páraṃ-jyótiṣe svā́hā 7.2.19.5 [10.5] jyótir jyótiṣāṃ jyótir ójo bálaṃ satváṃ satvā́tmakaṃ sáṃjyótir itthám tásmai sūkṣma-sūkṣmā́ya téjase svā́hā
 
 7.2.20.1[\*761] [10.6] satváṃ satvā́tmakaṃ vā́ rájo rájasa ātmakám támas támasa ādhārás sā́kr̥táṃ táṃ nirīśvaram īśvárā́ya svā́hā 7.2.20.2 [10.7] ánirbhiṇṇaṃ yásyedám āsīd ā́sīd údakam ātmakám yásyo dā́vodan-artham[\*762] uccam uccaír úrugāya svā́hā 7.2.20.3 [10.8] yásyecchā́ loké vā prájāyatir loké yán naivā́sīt tán naivāsīt yád vā saṃjātáṃ yát sarvám ī́śam īśíṣe svā́hā 7.2.20.4 [10.9][\*763] yó védādíḥ páramaḥ paro brahmā́ tri-mā́tras tráyī-mūrtikáḥ śabdáś śabdātigáḥ paraṃ-bráhmaṇe páraṃ-jyótiṣe svā́hā 7.2.20.5 [10.10][\*764] yó vā 'vyaktáṃ sákaláṃ právr̥ddhyai yád idáṃ sárvam āsīt sānandáṃ sākr̥táṃ taṃ harán parāya svā́hā [\*761] 21 in book [\*762] Text: dā́vodhan-ardham [\*763] Missing in US [\*764] Missing in US
 
@@ -3328,19 +3328,19 @@ háriḥ om tatth sat śrī śrīnivāsārpaṇam astu
 
 Śrī Śrī Śrī-nivāsāya namaḥ Śrī-vaikhānasa-mantra-praśnāṣṭake aṣṭama-praśnaḥ
 
-8.1.1.1 tam éka-nemíṃ trí-vŕ̥ttá(g)ṃ ṣoḍaśāntá(g)ṃ śátā́rdhā́ráṃ víṃśátí prátyátárā́bhír áṣṭákaíṣ ṣáḍbhír víśvá-rū́paika-pāśám trí-mā́rgá-bhédáṃ dví-nímíttaika-mohám 8.1.1.2 prajā́-patiṃ prathamáṃ yajñíyānāṃ devā́nām ágre yajatáṃ yajadhvam sá no dadātu dráviṇa(g)ṃ suvī́rya(g)ṃ rāyás póṣaṃ víṣyatu nā́bhim asmé 8.1.1.3 raúkmáṃ kūrmáṃ bráhma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.1.4 tam eka-nemím gájáṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.1.5 śatá-dhāra(g)ṃ hiraṇmáyam gárúḍáṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.1.6 brahmā́ devā́nām bráhmaṇa imáṃ bráhmá-máṇíṃ bráhma-sthāne 'hám prátiṣṭhāpayāmy óṃ námaḥ
+8.1.1.1 tam éka-nemíṃ trí-vŕ̥ttá(g)ṃ ṣoḍaśāntá(g)ṃ śátā́rdhā́ráṃ víṃśátí prátyátárā́bhír áṣṭákaíṣ ṣáḍbhír víśvá-rū́paika-pāśám trí-mā́rgá-bhédáṃ dví-nímíttaika-mohám 8.1.1.2 prajā́-patiṃ prathamáṃ yajñíyānāṃ devā́nām ágre yajatáṃ yajadhvam sá no dadātu dráviṇa(g)ṃ suvī́rya(g)ṃ rāyás póṣaṃ víṣyatu nā́bhim asmé 8.1.1.3 raúkmáṃ kūrmáṃ bráhma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.1.4 tam eka-nemím gájáṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.1.5 śatá-dhāra(g)ṃ hiraṇmáyam gárúḍáṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.1.6 brahmā́ devā́nām bráhmaṇa imáṃ bráhmá-máṇíṃ bráhma-sthāne 'hám prátiṣṭhāpayāmy óṃ námaḥ
 
-8.1.2.1 índraṃ práṇayantaṃ índrā́yemáṃ vájrá-máṇím índra-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.2.2 agnā́v agníś carati práviṣṭa ŕ̥ṣīṇāṃ putró adhirājá eṣáḥ sāhākŕ̥tya bráhmaṇā te juhomi[\*768] mā́ devā́nāṃ mithuyā́ kar bhāgadhéyam 8.1.2.3 ágnaya imáṃ maúktíkám ágni-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.2.4 yamó dādhāra yamā́yemáṃ vaíḍū́ryá-máṇíṃ yáma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.2.5 vásavaḥ prathamáḥ nírr̥taya imáṃ śáṅkhá-jáṃ nírŕ̥ti-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ [\*768] Text: jahomi
+8.1.2.1 índraṃ práṇayantaṃ índrā́yemáṃ vájrá-máṇím índra-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.2.2 agnā́v agníś carati práviṣṭa ŕ̥ṣīṇāṃ putró adhirājá eṣáḥ sāhākŕ̥tya bráhmaṇā te juhomi[\*768] mā́ devā́nāṃ mithuyā́ kar bhāgadhéyam 8.1.2.3 ágnaya imáṃ maúktíkám ágni-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.2.4 yamó dādhāra yamā́yemáṃ vaíḍū́ryá-máṇíṃ yáma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.2.5 vásavaḥ prathamáḥ nírr̥taya imáṃ śáṅkhá-jáṃ nírŕ̥ti-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ [\*768] Text: jahomi
 
-8.1.3.1 yé te śatám váruṇāyemáṃ spháṭíká-máṇíṃ várúṇa-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.2 marútaḥ paramātmā́ vā́yava imáṃ púṣyá-kā́ntá-máṇíṃ vā́yu-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.3 sóma(g)ṃ rā́jānam sómā́yemáṃ cándrá-kā́ntá-máṇíṃ sóma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.4 ī́śānas sárva-lokānā́m ī́śā́nā́yemáṃ nī́lá-máṇím ī́śā́na-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.5 śáṃ no nídhattām vā́sukaya imám ámŕ̥tā́śmáká-máṇíṃ vā́súki-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námáḥ
+8.1.3.1 yé te śatám váruṇāyemáṃ spháṭíká-máṇíṃ várúṇa-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.2 marútaḥ paramātmā́ vā́yava imáṃ púṣyá-kā́ntá-máṇíṃ vā́yu-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.3 sóma(g)ṃ rā́jānam sómā́yemáṃ cándrá-kā́ntá-máṇíṃ sóma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.4 ī́śānas sárva-lokānā́m ī́śā́nā́yemáṃ nī́lá-máṇím ī́śā́na-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.3.5 śáṃ no nídhattām vā́sukaya imám ámŕ̥tā́śmáká-máṇíṃ vā́súki-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námáḥ
 
-8.1.4.1 dhātā́ dhātr̥ṇā́ṃ bhúvanasya yás patir devá(g)ṃ savitā́ram[\*769] abhimātiṣā́ham imáṃ yajñám aśvínobhā́ bŕ̥haspátir devā́ḥ pāntu yájamānaṃ nyarthā́t 8.1.4.2 sā́dhyébhyá ímáṃ lóhítā́śmáká-máṇíṃ sā́dhya-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.4.3 víśve-devásya víśvébhyó dévébhyá ímám útpálá-máṇíṃ víśvé-déva-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.4.4 ádhi brahmā́ yatatām eṣá devó divás-pátyāṃ vādhi marúto vóbhayeṣā́m 8.1.4.5 tápo-yogī́ yogá ekás svādhiṣṭhā́ ninīhi víśvaṃ bhúvanasya bhū́yaḥ 8.1.4.6 síddhébhyá ímáṃ právā́lá[\*770]-máṇíṃ síddha-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.4.7 ímā́ṃ mūrdhanyā́ máma vāṇy asū́nāṃ páter indriyā́ṇāṃ máteḥ priyā́ṇām vā́co rucīnā́m[\*771] právarāya gā́yan nídhiṃ nídadhyan prajáyā astu bhū́tyai [\*769] RV: trātāram; TS, VMP: savitā́ram [\*770] Text: právā́ḷá [\*771] 1926, '46, '84 editions: r̥cīnā́m
+8.1.4.1 dhātā́ dhātr̥ṇā́ṃ bhúvanasya yás patir devá(g)ṃ savitā́ram[\*769] abhimātiṣā́ham imáṃ yajñám aśvínobhā́ bŕ̥haspátir devā́ḥ pāntu yájamānaṃ nyarthā́t 8.1.4.2 sā́dhyébhyá ímáṃ lóhítā́śmáká-máṇíṃ sā́dhya-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.4.3 víśve-devásya víśvébhyó dévébhyá ímám útpálá-máṇíṃ víśvé-déva-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.4.4 ádhi brahmā́ yatatām eṣá devó divás-pátyāṃ vādhi marúto vóbhayeṣā́m 8.1.4.5 tápo-yogī́ yogá ekás svādhiṣṭhā́ ninīhi víśvaṃ bhúvanasya bhū́yaḥ 8.1.4.6 síddhébhyá ímáṃ právā́lá[\*770]-máṇíṃ síddha-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.4.7 ímā́ṃ mūrdhanyā́ máma vāṇy asū́nāṃ páter indriyā́ṇāṃ máteḥ priyā́ṇām vā́co rucīnā́m[\*771] právarāya gā́yan nídhiṃ nídadhyan prajáyā astu bhū́tyai [\*769] RV: trātāram; TS, VMP: savitā́ram [\*770] Text: právā́ḷá [\*771] 1926, '46, '84 editions: r̥cīnā́m
 
 8.1.5.1 gándhárvébhyá ímā́ṃ mánáś-śílā́ṃ gándhárva-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.5.2 apsarássu yó gandhó gandharvéṣu ca yád yáśaḥ daívo yó mānuṣó gandhás sá mā gandhás surabhír juṣatām 8.1.5.3 ápsáróbhyá ímáṃ śúktí-jám ápsára-sthāne 'háṃ prátiṣṭāpayāmy óṃ námaḥ 8.1.5.4 yáṅ kādraveyā́[\*772] ádhigās samū́he śérate vīrā́s tásya páribarhi víśvam táṃ vāsuke bhūta-sáhasra-mūrte túbhyaṃ námaḥ pratháye bhū́taye tvā 8.1.5.5 nā́gébhyá ímáṃ vímálá-máṇíṃ nā́ga-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.5.6 aryamṇáḥ kumbhī́ śátruḥ pātra-pāṇír nipuṇáḥ áryámṇá ímáṃ kúrvíndám áryáma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.5.7 índraṃ práṇayantam índrā́yemáṃ gaíríkám índra-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ [\*772] 1926 edition: kādraveyā́; 1946, '84 eds.: kārdraveyā́
 
-8.1.6.1 agnā́v agníḥ ágnaya imáṃ hárítā́lákám[\*773] ágni-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.2 yamó dādhāra yámā́yemā́ṃ mánáś-śílā́ṃ yáma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.3 vásavaḥ prathamáḥ nírr̥taya imám áṃjánáṃ nírŕ̥ti-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.4 yé te śatáṃ váruṇāyemáṃ kā́sī́sáṃ várúṇa-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.5 marútaḥ paramātmā́ vā́yava imáṃ pā́rádáṃ vā́yu-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ [\*773] Text: hárítā́ḷákám
+8.1.6.1 agnā́v agníḥ ágnaya imáṃ hárítā́lákám[\*773] ágni-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.2 yamó dādhāra yámā́yemā́ṃ mánáś-śílā́ṃ yáma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.3 vásavaḥ prathamáḥ nírr̥taya imám áṃjánáṃ nírŕ̥ti-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.4 yé te śatáṃ váruṇāyemáṃ kā́sī́sáṃ várúṇa-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.6.5 marútaḥ paramātmā́ vā́yava imáṃ pā́rádáṃ vā́yu-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ [\*773] Text: hárítā́ḷákám
 
-8.1.7.1 sóma(g)ṃ rā́jānam sómā́yemáṃ saúrā́ṣṭrá(g)ṃ sóma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.7.2 ī́śānas sárva-lokānā́m ī́śā́nā́yemáṃ gó-rócánám ī́śā́na-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.7.3 brahmā́ devā́nāṃ padavī́ḥ kavīnā́m ŕ̥ṣir víprāṇāṃ mahiṣó mr̥gā́ṇām śyenó gŕ̥ddhrāṇā(g)ṃ[\*774] svádhitir vánānā(g)ṃ sómaḥ pavítram áty eti rébhán[\*775] 8.1.7.4 bráhmáṇá ímā́ní sárvá-gándhā́ní bráhma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.7.5 índraṃ práṇayantam índrā́yémā́ní[\*776] ṣáṣtíkā́n vrī́hī́nī́ndra-sthāne 'háṃ prátiṣṭhāpáyāmy óṃ námaḥ [\*774] RV: gŕ̥dhrāṇā(g)ṃ [\*775] Text: rébhánn [\*776] Text: índā́yémā́ní
+8.1.7.1 sóma(g)ṃ rā́jānam sómā́yemáṃ saúrā́ṣṭrá(g)ṃ sóma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.7.2 ī́śānas sárva-lokānā́m ī́śā́nā́yemáṃ gó-rócánám ī́śā́na-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.7.3 brahmā́ devā́nāṃ padavī́ḥ kavīnā́m ŕ̥ṣir víprāṇāṃ mahiṣó mr̥gā́ṇām śyenó gŕ̥ddhrāṇā(g)ṃ[\*774] svádhitir vánānā(g)ṃ sómaḥ pavítram áty eti rébhán[\*775] 8.1.7.4 bráhmáṇá ímā́ní sárvá-gándhā́ní bráhma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.7.5 índraṃ práṇayantam índrā́yémā́ní[\*776] ṣáṣtíkā́n vrī́hī́nī́ndra-sthāne 'háṃ prátiṣṭhāpáyāmy óṃ námaḥ [\*774] RV: gŕ̥dhrāṇā(g)ṃ [\*775] Text: rébhánn [\*776] Text: índā́yémā́ní
 
 8.1.8.1 agnā́v agníḥ ágnaya imaú kúlúddhá-mā́ṣā́v[\*777] ágni-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.8.2 yamó dādhāra yamā́yemaú gó-dhū́má-múdgaú yáma-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.8.3 vásavaḥ prathamáḥ nírr̥taya imau tila-tilvau nirr̥ti-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.8.4 yé té śatám váruṇāyemaú vaṃśá-yávaú[\*778] várúṇa-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ 8.1.8.5 marútaḥ paramātmā́ vā́yava imaú nī́vā́rá-príyā́ṃgū́ vā́yu-sthāne 'háṃ prátiṣṭhāpayāmy óṃ námaḥ [\*777] Text: kúḷúddhámā́ṣā́v [\*778] 1946 edition: yavá-vaṃśá-yávaú
 
@@ -3403,13 +3403,13 @@ sá céttā devátā padám
 8.1.15.8 úddīpyasva jātavedo 'paghnáṃ nírr̥tiṃ máma  
 paśū́(g)ṃś ca máhyam ā́vaha jī́vanañ ca díśodiśa
 
-8.1.16.1 śā́myantú ghorāṇi 8.1.16.2 śā́myantú pāpāni 8.1.16.3 śā́myantú ītayaḥ 8.1.16.4 bhágávató bálena bhagavató vī́ryeṇa bhagavatás téjasā[\*785] bhagavatáḥ kármaṇā 8.1.16.5 bhágávatā́nugr̥hīto bhagavatā́nuddhyāto bhagavad dhyā́tvā[\*786] bhagavat-kárma kariṣyāmi tád bhagavā́n ánumanyatām 8.1.16.6 nárya-prajā́ṃ me gopāya 8.1.16.7 amr̥tatvā́ya jīváse jātā́ṃ janiṣyámāṇāñ ca amŕ̥te satyé prátiṣṭhitām 8.1.16.8 átharva pitúṃ me gopāya rásam ánnam ihā́yuṣe[\*787] [\*785] Text: tséjasā [\*786] 1984 edition: bhagavaṃ ddhyā́tvā; 1926, 1946 eds.: bhagavad dhyā́tvā [\*787] VMP divides this verse making the second line the first line of chapter 17. The numbering is adjusted so that the complete verse comes at the end of chapter 16.
+8.1.16.1 śā́myantú ghorāṇi 8.1.16.2 śā́myantú pāpāni 8.1.16.3 śā́myantú ītayaḥ 8.1.16.4 bhágávató bálena bhagavató vī́ryeṇa bhagavatás téjasā[\*785] bhagavatáḥ kármaṇā 8.1.16.5 bhágávatā́nugr̥hīto bhagavatā́nuddhyāto bhagavad dhyā́tvā[\*786] bhagavat-kárma kariṣyāmi tád bhagavā́n ánumanyatām 8.1.16.6 nárya-prajā́ṃ me gopāya 8.1.16.7 amr̥tatvā́ya jīváse jātā́ṃ janiṣyámāṇāñ ca amŕ̥te satyé prátiṣṭhitām 8.1.16.8 átharva pitúṃ me gopāya rásam ánnam ihā́yuṣe[\*787] [\*785] Text: tséjasā [\*786] 1984 edition: bhagavaṃ ddhyā́tvā; 1926, 1946 eds.: bhagavad dhyā́tvā [\*787] VMP divides this verse making the second line the first line of chapter 17. The numbering is adjusted so that the complete verse comes at the end of chapter 16.
 
 8.1.17.1 ádabdhāyó 'śītano 8.1.17.2 áviṣan naḥ pitúṃ kr̥ṇu 8.1.17.3 śá(gg)ṃsya paśū́n me gopāya 8.1.17.4 dvi-pā́do yé cátuṣ-padaḥ aṣṭā́ śaphāś ca yá ihā́gne ye caika-śaphā āśu-gā́ḥ[\*788] 8.1.17.5 sá-pratha sabhā́ṃ me gopāya 8.1.17.6 yé ca sábhyās sábhā-sádaḥ tā́n indriyā́vataḥ kuru [\*788] 1946 edition: aśu-gā́ḥ
 
-8.1.18.1 sárvam ā́yur úpāsatām 8.1.18.2 áhe budhniya mántram me gopāya yám ŕ̥ṣayas traividā́ vidúḥ ŕ̥cas sāmāni yájū́(g)ṃṣi 8.1.18.3 sā́ hí[\*789] śrī́r amŕ̥tā satā́m 8.1.18.4 mā́ no hi(g)ṃsīj jātavedo gā́m áśvaṃ púruṣaṃ jágat ábibhrad ágna ā́gahi śriyā́ mā páripātaya 8.1.18.5 samrā́jaṃ ca virā́jaṃ cābhi śrī́r yā́ ca no gr̥hé lakṣmī́ rāṣṭrásya yā́ múkhe táyā mā sá(g)ṃ sr̥jāmasi [\*789] VMP text: hiś; TB: hi
+8.1.18.1 sárvam ā́yur úpāsatām 8.1.18.2 áhe budhniya mántram me gopāya yám ŕ̥ṣayas traividā́ vidúḥ ŕ̥cas sāmāni yájū́(g)ṃṣi 8.1.18.3 sā́ hí[\*789] śrī́r amŕ̥tā satā́m 8.1.18.4 mā́ no hi(g)ṃsīj jātavedo gā́m áśvaṃ púruṣaṃ jágat ábibhrad ágna ā́gahi śriyā́ mā páripātaya 8.1.18.5 samrā́jaṃ ca virā́jaṃ cābhi śrī́r yā́ ca no gr̥hé lakṣmī́ rāṣṭrásya yā́ múkhe táyā mā sá(g)ṃ sr̥jāmasi [\*789] VMP text: hiś; TB: hi
 
-8.1.19.1 índrasya tvā́ vájreṇābhy úpa viśāmi váha kāle váha śríyaṃ mābhivaha[\*790] 8.1.19.2 áśvo 'si háyo 'sy áto 'si náro 'sy árvāsi sáptir asi vā́jy asi vŕ̥ṣāsi nr̥máṇā asi yáyur nā́māsy ādityā́nāṃ pátvā́nvihi 8.1.19.3 ā́-go-dā́nāt páṭhed idám 8.1.19.4 devásya tvā bráhma jajñāná(g)ṃ 8.1.19.5 híraṇya-garbháḥ 8.1.19.6 bhū́ḥ prápadye bhúvaḥ prápadye súvaḥ prápadye bhū́r bhúvas súvaḥ prápadye virā́jamānaṃ tám ajaṃ prápadye 8.1.19.7 téjo-mayaṃ téjasām ápy agámya(g)ṃ sárvātmā́naṃ támasaḥ pā́rabhūtaṃ bhūtyā́ viśváṃ pāti yás táṃ prápadye 8.1.19.8 víṣṇuṃ prápadye 8.1.19.9 púrúṣaṃ prápadye [\*790] Text: mābhīrvaha
+8.1.19.1 índrasya tvā́ vájreṇābhy úpa viśāmi váha kāle váha śríyaṃ mābhivaha[\*790] 8.1.19.2 áśvo 'si háyo 'sy áto 'si náro 'sy árvāsi sáptir asi vā́jy asi vŕ̥ṣāsi nr̥máṇā asi yáyur nā́māsy ādityā́nāṃ pátvā́nvihi 8.1.19.3 ā́-go-dā́nāt páṭhed idám 8.1.19.4 devásya tvā bráhma jajñāná(g)ṃ 8.1.19.5 híraṇya-garbháḥ 8.1.19.6 bhū́ḥ prápadye bhúvaḥ prápadye súvaḥ prápadye bhū́r bhúvas súvaḥ prápadye virā́jamānaṃ tám ajaṃ prápadye 8.1.19.7 téjo-mayaṃ téjasām ápy agámya(g)ṃ sárvātmā́naṃ támasaḥ pā́rabhūtaṃ bhūtyā́ viśváṃ pāti yás táṃ prápadye 8.1.19.8 víṣṇuṃ prápadye 8.1.19.9 púrúṣaṃ prápadye [\*790] Text: mābhīrvaha
 
 8.1.20.1 sátyaṃ prápadye  
 8.1.20.2 ácyútaṃ prápadye  
@@ -3429,9 +3429,9 @@ paśū́(g)ṃś ca máhyam ā́vaha jī́vanañ ca díśodiśa
 8.1.21.5 ávadhūta(g)ṃ rákṣó 'vadhūtā árātayaḥ  
 8.1.21.6 ávadhūtas so 'stu yo 'smān dveṣṭi yáñ ca vayáṃ dviṣmáḥ  
 8.1.21.7 ā́śā́sú sáptásv ápí kañja-rekhā ā́pas samagrā́s samudā́vahāmi  
-8.1.21.8 sómā́gní-sū́ryā́mŕ̥tá-puṣkarīṇā́m āpas samāvā́hya púras-kariṣye  
+8.1.21.8 sómā́gní-sū́ryā́mŕ̥tá-puṣkarīṇā́m āpas samāvā́hya púras-kariṣye  
 8.1.21.9 sóma(g)ṃ rā́jānaṃ váruṇam agním anvā́rabhāmahe  
-ādityā́n víṣṇu(g)ṃ sū́ryaṃ brahmā́ṇaṃ ca bŕ̥haspátim
+ādityā́n víṣṇu(g)ṃ sū́ryaṃ brahmā́ṇaṃ ca bŕ̥haspátim
 
 8.1.22.1 ā́ mā vā́jasya śúcī vo havyā́  
 8.1.22.2 duhatā́n dívam índras savitemā́ṃ duhatā́ṃ medínīm  
@@ -3462,7 +3462,7 @@ asikniyā́ marudvr̥dhe vitástayā́rjīkīye śr̥ṇuhyā́ suṣómayā
 8.1.24.5 oṃ áníruddhāya námaḥ  
 8.1.24.6 udyántaṃ vā́vā́dityám agnír ánusamā́rohati  
 8.1.24.7 tásmād dhūmá evā́gnér dívā dadr̥śe  
-8.1.24.8 bhū́r anílayā bhū́tayā bhū́tayā páriṣiñcāmi bhúvas suṣumnáyā prāṇávatyā páriṣiñcāmi svár amŕ̥távatyā jyótiṣmatyā ca páriṣiñcāmi  
+8.1.24.8 bhū́r anílayā bhū́tayā bhū́tayā páriṣiñcāmi bhúvas suṣumnáyā prāṇávatyā páriṣiñcāmi svár amŕ̥távatyā jyótiṣmatyā ca páriṣiñcāmi  
 8.1.24.9 tā́(g)ṃ savitúr váreṇyasya citrā́m aháṃ[\*793] vr̥ṇe sumatíṃ viśvá-janyāṃ yā́m asya káṇvo áduhat[\*794] prápīnā(g)ṃ sahásra-dhārāṃ páyasā mahī́ṃ gā́m  
 8.1.24.10 ā́gneyó yásmāt praíṣām adhīśáḥ  
 [\*793] 1984 edition: ahaṃ; 1946 edition: āhaṃ  
@@ -3482,7 +3482,7 @@ asikniyā́ marudvr̥dhe vitástayā́rjīkīye śr̥ṇuhyā́ suṣómayā
 8.1.26.2 sómā́ya námaḥ  
 8.1.26.3 áṅgārakāya námaḥ  
 8.1.26.4 saúmyā́ya námaḥ  
-8.1.26.5 bŕ̥haspátaye námaḥ  
+8.1.26.5 bŕ̥haspátaye námaḥ  
 8.1.26.6 bhā́rgavāya námaḥ  
 8.1.26.7 sauráye námaḥ  
 8.1.26.8 rā́have námaḥ  
@@ -3584,8 +3584,8 @@ asikniyā́ marudvr̥dhe vitástayā́rjīkīye śr̥ṇuhyā́ suṣómayā
 
 8.1.35.1 kā́śyápam ā́vāhayāmi  
 8.1.35.2 phúllam ā́vāhayāmi  
-8.1.35.3 pŕ̥thívīm ā́vāhayāmi  
-8.1.35.4 bŕ̥haspátim ā́vāhayāmi  
+8.1.35.3 pŕ̥thívīm ā́vāhayāmi  
+8.1.35.4 bŕ̥haspátim ā́vāhayāmi  
 8.1.35.5 śríyam ā́vāhayāmi  
 8.1.35.6 śáśá-dháram ā́vāhayāmi  
 8.1.35.7 sā́má-védam ā́vāhayāmi  
@@ -3616,7 +3616,7 @@ asikniyā́ marudvr̥dhe vitástayā́rjīkīye śr̥ṇuhyā́ suṣómayā
 8.1.37.10 váhnim ā́vāhayāmi
 
 8.1.38.1 rúdram ā́vāhayāmi  
-8.1.38.2 ŕ̥g-védam ā́vāhayāmi  
+8.1.38.2 ŕ̥g-védam ā́vāhayāmi  
 8.1.38.3 vā́súkim ā́vāhayāmi  
 8.1.38.4 trí-mū́rtīr ā́vāhayāmi  
 8.1.38.5 kraúñcá-nándánam ā́vāhayāmi  
@@ -3633,7 +3633,7 @@ asikniyā́ marudvr̥dhe vitástayā́rjīkīye śr̥ṇuhyā́ suṣómayā
 8.1.39.5 máhā́-dévam ā́vāhayāmi  
 8.1.39.6 kálā́[\*799]-nídhim ā́vāhayāmi  
 8.1.39.7 várúṇam ā́vāhayāmi  
-8.1.39.8 pŕ̥thívīm ā́vāhayāmi  
+8.1.39.8 pŕ̥thívīm ā́vāhayāmi  
 8.1.39.9 sárvá-tī́rthāny ā́vāhayāmi  
 8.1.39.10 nā́gá-rā́jam ā́vāhayāmi  
 [\*799] Text: káḷā́
@@ -3647,7 +3647,7 @@ asikniyā́ marudvr̥dhe vitástayā́rjīkīye śr̥ṇuhyā́ suṣómayā
 8.1.40.7 índum ā́vāhayāmi  
 8.1.40.8 cándram ā́vāhayāmi  
 8.1.40.9 vímálam ā́vāhayāmi  
-8.1.40.10 mŕ̥gā́ṅkam ā́vāhayāmi  
+8.1.40.10 mŕ̥gā́ṅkam ā́vāhayāmi  
 8.1.40.11 divā́-káram ā́vāhayāmi  
 8.1.40.12 kámálā́sánam ā́vāhayāmi  
 8.1.40.13 sū́ryam ā́vāhayāmi  
@@ -3656,7 +3656,7 @@ asikniyā́ marudvr̥dhe vitástayā́rjīkīye śr̥ṇuhyā́ suṣómayā
 8.1.40.16 híráṇyá-gárbham ā́vāhayāmi  
 8.1.40.17 nā́rā́yáṇam ā́vāhayāmi
 
-8.0.3 dhármam ā́vāhayāmi. pásántam ā́vāhayāmi. vā́yum ā́vāhayāmi. śárvam ā́vāhayāmi. váhnim ā́vāhayāmi. śáḍ-ā́nánam ā́vāhayāmi. nā́gá-rā́jam ā́vāhayāmi. mŕ̥gā́ṅkam ā́vāhayāmi. saptá cá.
+8.0.3 dhármam ā́vāhayāmi. pásántam ā́vāhayāmi. vā́yum ā́vāhayāmi. śárvam ā́vāhayāmi. váhnim ā́vāhayāmi. śáḍ-ā́nánam ā́vāhayāmi. nā́gá-rā́jam ā́vāhayāmi. mŕ̥gā́ṅkam ā́vāhayāmi. saptá cá.
 
 8.1.41.1 agníś śúci-vratatamaś śúcir vípraś śúciḥ kavíḥ śúcī rocata ā́hutaḥ úd agne śúcayas táva śukrā́ brā́janta īrate táva jyótī(g)ṃṣy arcáyaḥ 8.1.41.2 tátth savitúr váreṇyam 8.1.41.3 dhārāsu saptásu 8.1.41.4 idám ā́paś śivā́ḥ 8.1.41.5 nārāyaṇā́ya 8.1.41.6 bhū́ḥ prápadye 8.1.41.7 vaíkhāṇasāyā́cyúta-sa(gg)ṃśrayā́ya tápo-ígra niṣṭhā́ya ca bráhma-darṣine[\*800] [\*800] VMP divides this verse making the second line the first line of chapter 42. The numbering is adjusted so that the complete verse comes at the end of chapter 41.
 
@@ -3690,10 +3690,10 @@ tán no dharā pracodáyāt
 8.1.44.6 ó(g)ṃ satyám  
 8.1.44.7 óṃ táth savitúr váreṇyaṃ bhárgo devásya dhīmahi  
 dhíyo yó naḥ pracodáyāt  
-8.1.44.8 óm ā́po jyótī ráso 'mŕ̥taṃ bráhma bhū́r bhúvas súvar óm  
+8.1.44.8 óm ā́po jyótī ráso 'mŕ̥taṃ bráhma bhū́r bhúvas súvar óm  
 8.1.44.9 bhū́mer vítanván prátaran prakāmáḥ pópūyamānáḥ páñcabhis svá-guṇaiḥ prasannais sárvāṇi mā́n dhārayiṣyasi svā́hā
 
-8.1.45.1 pŕ̥thivyaí húṃ phaṭ svāhā́  
+8.1.45.1 pŕ̥thivyaí húṃ phaṭ svāhā́  
 8.1.45.2 apsú pr̥thívī́ṃ právílāpayāmí  
 8.1.45.3 aniruddha-mūrtíṃ dhyā́yā́mi  
 8.1.45.4 tváṃ jī́vas tvám ā́pas sárveṣāṃ janitā́ tvam ā́hāraḥ  
@@ -3702,11 +3702,11 @@ tváṃ víṣṇo śramā́pánudāya cátur-guṇāya svā́hā
 8.1.45.6 agnā́v apáh právílāpayāmi  
 8.1.45.7 acyuta-mūrtíṃ dhyāyāmi  
 8.1.45.8 tvám agne trí-guṇo variṣṭháḥ páraṃ brahma páraṃ jyótiḥ  
-sárveṣāṃ tváṃ pā́lanāya hutám amŕ̥táṃ vahiṣyase svā́hā
+sárveṣāṃ tváṃ pā́lanāya hutám amŕ̥táṃ vahiṣyase svā́hā
 
 8.1.46.1 agnáyé húṃ phaṭ svāhā́ 8.1.46.2 vāyā́v agníṃ právílāpayāmí 8.1.46.3 satya-mūrtíṃ dhyāyāmí 8.1.46.4 yó vā vā́yur dví-guṇo 'ntarātmā́ sárveṣām antáś caratīhá víṣṇo sa tvaṃ devā́n manuṣyān mr̥tān párisaṃjīvase svā́hā 8.1.46.5 vāyávé húṃ phaṭ svāhā́ 8.1.46.6 ā́kā́śé vāyúṃ právílāpayāmí 8.1.46.7 puruṣa-mūrtíṃ dhyāyāmí 8.1.46.8 yó vā gáviṣṭhaḥ páramaḥ pradhānáḥ[\*802] padáṃ vā yásya satvám āsīt yásyopáritvaṃ múnayo 'núpaśyanti tásmai mukhyā́ya víṣṇave svā́hā[\*803] [\*802] Text: prathānáḥ [\*803] VMP divides this verse making the second line the first line of chapter 47. The numbering is adjusted so that the complete verse comes at the end of chapter 46.
 
-8.1.47.1 ā́kā́śám ahaṅkāré právílāpayāmí 8.1.47.2 ahaṅkāráṃ mahat-tatvé právílāpayāmí 8.1.47.3 mahat-tatváṃ prákŕ̥taú právílāpayāmí 8.1.47.4 tā́ṃ prakŕ̥tiṃ pára-brahmaṇi právílāpayāmí 8.1.47.5 víṣṇu-mūrtíṃ dhyāyāmi 8.1.47.6 ā́ vāta vāhi bheṣajáṃ ví vāta vāhi yád rápaḥ tvá(g)ṃ hí viśvá-bheṣajo devā́nāṃ dūtá ī́yase 8.1.47.7 ágne rákṣā ṇo á(g)ṃhasaḥ prati ṣma devá rī́ṣataḥ tápiṣṭhair ajáro daha[\*804] [\*804] VMP divides this verse making the second line the first line of chapter 48. The numbering is adjusted so that the complete verse comes at the end of chapter 47.
+8.1.47.1 ā́kā́śám ahaṅkāré právílāpayāmí 8.1.47.2 ahaṅkāráṃ mahat-tatvé právílāpayāmí 8.1.47.3 mahat-tatváṃ prákŕ̥taú právílāpayāmí 8.1.47.4 tā́ṃ prakŕ̥tiṃ pára-brahmaṇi právílāpayāmí 8.1.47.5 víṣṇu-mūrtíṃ dhyāyāmi 8.1.47.6 ā́ vāta vāhi bheṣajáṃ ví vāta vāhi yád rápaḥ tvá(g)ṃ hí viśvá-bheṣajo devā́nāṃ dūtá ī́yase 8.1.47.7 ágne rákṣā ṇo á(g)ṃhasaḥ prati ṣma devá rī́ṣataḥ tápiṣṭhair ajáro daha[\*804] [\*804] VMP divides this verse making the second line the first line of chapter 48. The numbering is adjusted so that the complete verse comes at the end of chapter 47.
 
 8.1.48.1 ágne há(g)ṃsi ny atriṇam 8.1.48.2 yád adó vāta te gr̥he 'mr̥tásya nídhir hitáḥ táto no dehi jīváse táto no dhehi bheṣajám 8.1.48.3 syonā́ pr̥thivī bhávānr̥kṣarā nivéśanī yáccā naś śárma sapráthāḥ 8.1.48.4 yó vā gáviṣṭhaḥ 8.1.48.5 ātmana ākā́śas sámbhūtaḥ 8.1.48.6 paramātmánaḥ prakr̥tíṃ trí-gúṇā́tmíkā́ṃ prátiṣṭhāpayāmí 8.1.48.7 prakr̥tér mahā́ntám útpādayāmí
 
@@ -3714,12 +3714,12 @@ sárveṣāṃ tváṃ pā́lanāya hutám amŕ̥táṃ vahiṣyase svā́hā
 
 8.1.50.1 ásunīte púnar asmā́su cákṣuḥ púnaḥ prāṇám ihá no dhehi bhógam  
 jyók paśyema sūryám uccáraṃtam ánumate mr̥láyā nas svastí  
-8.1.50.2 amr̥taṃ vaí prānā́ amŕ̥tam ā́paḥ prāṇā́n evá yathā-sthānám úpahvayate  
+8.1.50.2 amr̥taṃ vaí prānā́ amŕ̥tam ā́paḥ prāṇā́n evá yathā-sthānám úpahvayate  
 8.1.50.3 mámá prā́ṇá íhá prāṇáḥ  
 8.1.50.4 mámá jī́vá íhá jī́vás sthitáḥ  
 8.1.50.5 mámá sárvéndríyā́ṇí vā́ṅ-mánó-búddhy-áháṃkā́rá-kā́ma-rāgāntáṃ  
-8.1.50.6 pŕ̥thívy-áp-téjó-vā́yv-ā́kā́śá-śábdá-spárśá-rū́pá-rásá-gándhá-tvák cákṣúś-śrótrá-jíhvā́-ghrā́ṇá-vā́k-pā́ṇí-pā́dá-pā́yū́pásthá-prā́ṇā́ ihaivā́gátyá súkháṃ círaṃ tiṣṭhantú hrī́ṃ svāhā́  
-8.1.50.7 máma hŕ̥daye páramātmanas sakākā́j jī́vā́tmā́náṃ prátiṣṭhāpayāmy ón námaḥ  
+8.1.50.6 pŕ̥thívy-áp-téjó-vā́yv-ā́kā́śá-śábdá-spárśá-rū́pá-rásá-gándhá-tvák cákṣúś-śrótrá-jíhvā́-ghrā́ṇá-vā́k-pā́ṇí-pā́dá-pā́yū́pásthá-prā́ṇā́ ihaivā́gátyá súkháṃ círaṃ tiṣṭhantú hrī́ṃ svāhā́  
+8.1.50.7 máma hŕ̥daye páramātmanas sakākā́j jī́vā́tmā́náṃ prátiṣṭhāpayāmy ón námaḥ  
 8.1.50.8 haṃsa-haṃsā́ya vidmáhe parama-haṃsā́ya dhīmahi  
 táṃn no haṃsaḥ pracodáyāt
 
@@ -3737,13 +3737,13 @@ táṃn no haṃsaḥ pracodáyāt
 8.1.52.9 parā́ya nívr̥ty-ātmane ácyutāyadbhyó námaḥ
 
 8.1.53.1 bhū́mer vítanvánn  
-8.1.53.2 parāya sárvātmane 'níruddhāya pŕ̥thivyai námaḥ  
+8.1.53.2 parāya sárvātmane 'níruddhāya pŕ̥thivyai námaḥ  
 8.1.53.3 bráhmá bráhmāntarātmā́ bráhmá-pū́tāntarātmā́ bráhmaṇi bráhma-niṣṭhó bráhma-gupto gupto 'ham asmi  
 8.1.53.4 dyaúr dyaúr asi sárva imé prāṇā́ sthāṇáva āsann  
 8.1.53.5 śikhé udvártayāmi  
 8.1.53.6 sá-védās sa-mantrās sā́rṣās sá-sómā devā́ḥ parivartáyantām  
 8.1.53.7 devā́nām ayudhaíḥ[\*808] páribādhayāmi  
-8.1.53.8 bráhmaṇo mántrair ī́śasyójasā bhŕ̥gūṇām áṅgirasāṃ tápasā sárvam ā́tanomi  
+8.1.53.8 bráhmaṇo mántrair ī́śasyójasā bhŕ̥gūṇām áṅgirasāṃ tápasā sárvam ā́tanomi  
 8.1.53.9 nārāyaṇā́ya vidmáhe vāsudévā́ya dhīmahi  
 tán no viṣṇuḥ pracodáyāt  
 [\*808] Text: ayuthaíḥ
@@ -3757,7 +3757,7 @@ tán no viṣṇuḥ pracodáyāt
 8.1.54.7 ā́bhuraṇyaṃ vídhiṃ yajñáṃ brahmā́ṇaṃ devendrám  
 8.1.54.8 antár asminn imé lokā́ḥ  
 8.1.54.9 áto devā́ idáṃ víṣṇus trī́ṇi padā́ víṣṇoḥ kármāṇi tád víṣṇoḥ paramáṃ tád víprāsaḥ  
-8.1.54.10 jñā́nā́yá hŕ̥dayāya námaḥ
+8.1.54.10 jñā́nā́yá hŕ̥dayāya námaḥ
 
 8.1.55.1 śáktyaí śírase svāhā́  
 8.1.55.2 bálā́yá śíkhāyai vaṣáṭ  
@@ -3769,7 +3769,7 @@ tán no viṣṇuḥ pracodáyāt
 8.1.55.8 nārāyaṇā́ya námaḥ  
 8.1.55.9 mādhavā́ya námaḥ  
 8.1.55.10 govindā́ya námaḥ  
-[\*809] śrī́ṃ óṃ hŕ̥dayāya námáḥ | drā́ṃ óṃ śírase svāhā | ā́ṃ óṃ śíkhāyai vaṣáṭ | hrā́ṃ óṃ kávacāya húm | klī́ṃ óṃ nétrá-tráyāya vauṣáṭ | rā́ṃ óṃ ástrāya pháṭ | bhū́r bhúvas súvár óm | áṃ ā́ṃ íṃ ī́ṃ úṃ ū́ṃ ŕ̥ṃ r̥̄́ṃ l̥'ṃ l̥̄'ṃ éṃ aíṃ óṃ aúṃ ā́ṃ ā́ḥ | govindā́ya námaḥ | mahīdharā́ya námaḥ | hr̥ṣīkeśā́ya námaḥ || trivikramā́ya námaḥ | víṣṇave námaḥ | mādhavā́ya námaḥ ||
+[\*809] śrī́ṃ óṃ hŕ̥dayāya námáḥ | drā́ṃ óṃ śírase svāhā | ā́ṃ óṃ śíkhāyai vaṣáṭ | hrā́ṃ óṃ kávacāya húm | klī́ṃ óṃ nétrá-tráyāya vauṣáṭ | rā́ṃ óṃ ástrāya pháṭ | bhū́r bhúvas súvár óm | áṃ ā́ṃ íṃ ī́ṃ úṃ ū́ṃ ŕ̥ṃ r̥̄́ṃ l̥'ṃ l̥̄'ṃ éṃ aíṃ óṃ aúṃ ā́ṃ ā́ḥ | govindā́ya námaḥ | mahīdharā́ya námaḥ | hr̥ṣīkeśā́ya námaḥ || trivikramā́ya námaḥ | víṣṇave námaḥ | mādhavā́ya námaḥ ||
 
 8.1.56.1 víṣṇave námaḥ  
 8.1.56.2 madhusūdanā́ya námaḥ  
@@ -3797,9 +3797,9 @@ tán no viṣṇuḥ pracodáyāt
 8.1.58.2 víśve nímagnaḥ  
 8.1.58.3 prāṇáḥ prásūtir  
 8.1.58.4 vitátya bāṇáṃ  
-8.1.58.5 tvám vajra-bhŕ̥d  
+8.1.58.5 tvám vajra-bhŕ̥d  
 8.1.58.6 dhātā́ vidhātā́  
-8.1.58.7 ŕ̥co yájū́(g)ṃṣi  
+8.1.58.7 ŕ̥co yájū́(g)ṃṣi  
 8.1.58.8 sá éṣá devás  
 8.1.58.9 sá sárvá-vettā́  
 8.1.58.10 sāmaíś cá sāṅgáṃ[\*810]  
@@ -3828,7 +3828,7 @@ tán no viṣṇuḥ pracodáyāt
 8.1.59.5 taruṇāditya-sánnibhā́ya vajra-dharā́ya vā́manāya námaḥ  
 8.1.59.6 puṇḍarīkā́kṣā́ya paṭṭasa-dharā́ya śrī́dharāya svāhā́  
 8.1.59.7 indīvara-dála[\*812]-śyā́māya kaumodakī-dharā́ya gádā-dharāya váṣáṭ  
-8.1.59.8 vidyut-prabhā́ya mudgara-dharā́ya hŕ̥śīkeśāya húm  
+8.1.59.8 vidyut-prabhā́ya mudgara-dharā́ya hŕ̥śīkeśāya húm  
 8.1.59.9 citra-varṇa-dharā́ya pāśa-hastā́ya víṣṇave vauṣáṭ  
 8.1.59.10 indra-nīla-prabhā́yā́parājitāya vyāpi-nārāyaṇā́ya pháṭ  
 [\*811] Text: -tharā́ya  
@@ -3852,12 +3852,12 @@ tán no viṣṇuḥ pracodáyāt
 8.1.61.5 sátyam ā́vāhayāmi  
 8.1.61.6 ácyútam ā́vāhayāmi  
 8.1.61.7 ánírúddham ā́vāhayāmi  
-8.1.61.8 śriyé jātáś śriyá ā́ nír iyāya śríyaṃ váyo jaritŕ̥bhyo dadhāti  
+8.1.61.8 śriyé jātáś śriyá ā́ nír iyāya śríyaṃ váyo jaritŕ̥bhyo dadhāti  
 śríyaṃ vásānā amr̥tatvám āyan bhávanti satyā́ samidhā́ mitádrau  
 8.1.61.9[\*813] āyātu bhagavatī śrīs svarṇa-varṇā sa-gaṇā sa-sainya śrī parama-puruṣa-sahāyā saha devatābhir anumanyatām  
 [\*813] There are no accent marks in the text from 8.1.61.9 through 8.1.62.1.
 
-8.1.62.1 yā padmāsanā padma-hastā haṃsa-niryākhya-vāhinī nityam r̥ṣibhiś cānugāminī tām ajāṃ puṇḍarīka-netrīṃ bhagavatīṃ śrīm 8.1.62.2 óṃ śríyam ā́vāhayāmi 8.1.62.3 dhŕ̥tim ā́vāhayāmi 8.1.62.4 pavítrīm ā́vāhayāmi 8.1.62.5 pramódā́yínīm ā́vāhayāmi 8.1.62.6 medínī devī́ vasúndharī syād vásudhā devī́ vāsávī brahma-varcasáḥ pitr̥̄ṇā́(g)ṃ śrótraṃ víṣṇur mánaḥ 8.1.62.7[\*814] āyātu bhagavatī hariṇī śyāma-varṇā sa-gaṇā sa-sainyā śrī parama-puruṣa-sahāyā saha devatābhir anumanyatām 8.1.62.8 yā nīlotpalāsanā nīlotpala-hastā mahā-cātaka-vāhinī nityam r̥ṣibhiś cānugāminī tām ajāṃ nīlotpala-netrīm bhagavatīṃ[\*815] lam 8.1.62.9 óṃ háríṇīm ā́vāhayāmi [\*814] There are no accent marks in the text from 8.1.62.8 through 8.1.62.9. [\*815] Text: bhagavatī
+8.1.62.1 yā padmāsanā padma-hastā haṃsa-niryākhya-vāhinī nityam r̥ṣibhiś cānugāminī tām ajāṃ puṇḍarīka-netrīṃ bhagavatīṃ śrīm 8.1.62.2 óṃ śríyam ā́vāhayāmi 8.1.62.3 dhŕ̥tim ā́vāhayāmi 8.1.62.4 pavítrīm ā́vāhayāmi 8.1.62.5 pramódā́yínīm ā́vāhayāmi 8.1.62.6 medínī devī́ vasúndharī syād vásudhā devī́ vāsávī brahma-varcasáḥ pitr̥̄ṇā́(g)ṃ śrótraṃ víṣṇur mánaḥ 8.1.62.7[\*814] āyātu bhagavatī hariṇī śyāma-varṇā sa-gaṇā sa-sainyā śrī parama-puruṣa-sahāyā saha devatābhir anumanyatām 8.1.62.8 yā nīlotpalāsanā nīlotpala-hastā mahā-cātaka-vāhinī nityam r̥ṣibhiś cānugāminī tām ajāṃ nīlotpala-netrīm bhagavatīṃ[\*815] lam 8.1.62.9 óṃ háríṇīm ā́vāhayāmi [\*814] There are no accent marks in the text from 8.1.62.8 through 8.1.62.9. [\*815] Text: bhagavatī
 
 8.1.63.1 paúṣṇīm ā́vāhayāmi  
 8.1.63.2 kṣónīm ā́vāhayāmi  
@@ -3899,7 +3899,7 @@ tán no viṣṇuḥ pracodáyāt
 
 8.0.5 trī́ṇi padā́ śáṃ no devī́ś catvā́ri ca
 
-8.1.66.1 bhū́ḥ prápadye 8.1.66.2 védāhám etáṃ púruṣaṃ mahā́ntam ādityá-varṇaṃ támasas tú pāré sárvāṇi rūpā́ṇi vicítya dhī́raḥ nā́māni kr̥tvā́bhivádan yádā́ste 8.1.66.3 trī́ṇi padā́ 8.1.66.4 ā́ mā vā́jasya prasavó jagamyād ā́ dyāvā-pŕ̥thivī́ viśvá-śambhū ā́ mā gantāṃ pitárā mātárā cā́ mā sómo amŕ̥tatvā́ya gamyāt 8.1.66.5 śáṃ no devī́ḥ 8.1.66.6 upānáhāv adhyávarohāmi
+8.1.66.1 bhū́ḥ prápadye 8.1.66.2 védāhám etáṃ púruṣaṃ mahā́ntam ādityá-varṇaṃ támasas tú pāré sárvāṇi rūpā́ṇi vicítya dhī́raḥ nā́māni kr̥tvā́bhivádan yádā́ste 8.1.66.3 trī́ṇi padā́ 8.1.66.4 ā́ mā vā́jasya prasavó jagamyād ā́ dyāvā-pŕ̥thivī́ viśvá-śambhū ā́ mā gantāṃ pitárā mātárā cā́ mā sómo amŕ̥tatvā́ya gamyāt 8.1.66.5 śáṃ no devī́ḥ 8.1.66.6 upānáhāv adhyávarohāmi
 
 8.1.67.1 svastí no mimītām  
 8.1.67.2 páraṃ raṃha ā́sthāsye  
@@ -3923,7 +3923,7 @@ dr̥ḍhā́ cid ārúje vásu
 8.1.68.8 námo váruṇaś śuddháś śuddho 'ham asmi  
 8.1.68.9 śuddhó bráhma-vīró hárir yáthā śuddháḥ páñca-bhūtās táthā śuddhā́ś śuddho 'ham asmi
 
-8.1.69.1 bráhmāhám asmi hárir asmi 8.1.69.2 īśá īśo 'smi bhávaṃ bhávāmahe 8.1.69.3 sínīvāli-pŕ̥thuṣṭuke yā́ devā́nām ási svásā juṣásva havyám ā́hutaṃ prajā́ṃ devi didiḍḍhi naḥ 8.1.69.4 bhū́r anílayā bhū́tayā bhū́tayā páriṣiñcāmi bhúvas suṣumnáyā prāṇávatyā páriṣiñcāmi svar amŕ̥távatyā jyótiṣmatyā ca páriṣiñcāmi 8.1.69.5 tā́(g)ṃ savitúr váreṇyasya citrā́m aháṃ[\*821] vr̥ṇe sumatíṃ viśvá-janyām yā́m asya káṇvo áduhat prápīnā(g)ṃ sahásra-dhārāṃ páyasā mahī́ṃ gā́m 8.1.69.6 ágním īḷa iṣé tvorjé tvā gándha-dvārā́ṃ sahásra-śīrṣā púruṣaḥ 8.1.69.7 sahasra-śī́rṣaṃ devám áto devā́ [\*821] 1984, 1946 editions: āháṃ, corrected to aháṃ.
+8.1.69.1 bráhmāhám asmi hárir asmi 8.1.69.2 īśá īśo 'smi bhávaṃ bhávāmahe 8.1.69.3 sínīvāli-pŕ̥thuṣṭuke yā́ devā́nām ási svásā juṣásva havyám ā́hutaṃ prajā́ṃ devi didiḍḍhi naḥ 8.1.69.4 bhū́r anílayā bhū́tayā bhū́tayā páriṣiñcāmi bhúvas suṣumnáyā prāṇávatyā páriṣiñcāmi svar amŕ̥távatyā jyótiṣmatyā ca páriṣiñcāmi 8.1.69.5 tā́(g)ṃ savitúr váreṇyasya citrā́m aháṃ[\*821] vr̥ṇe sumatíṃ viśvá-janyām yā́m asya káṇvo áduhat prápīnā(g)ṃ sahásra-dhārāṃ páyasā mahī́ṃ gā́m 8.1.69.6 ágním īḷa iṣé tvorjé tvā gándha-dvārā́ṃ sahásra-śīrṣā púruṣaḥ 8.1.69.7 sahasra-śī́rṣaṃ devám áto devā́ [\*821] 1984, 1946 editions: āháṃ, corrected to aháṃ.
 
 8.1.70.1 mitrás suparṇáś cándra índro 'tha rudrás tváṣtā víṣṇus savitā́ gó-patis tvám tváṃ víṣṇur bhūtā́ni tatrā́si daítyas tváyā vr̥taṃ jágad úlbena garbháḥ 8.1.70.2 áthā vayám āditya vraté távā́nāgaso áditaye syāma 8.1.70.3 yuváṃ vástrāṇi pīvasā́ vasāthe yuvór ácchidrā mántavo ha sárgāḥ ávātiratam ánr̥tāni víśvā r̥téna mitrā varuṇā sacethe 8.1.70.4 trī́ṇi padā́ śáṃ no devī́ḥ 8.1.70.5 bhū́r asi bhūḥ pratiṣṭhityai trír deváḥ 8.1.70.6 áto devā́ óṃ námó nā́rāyaṇāyá
 
@@ -3965,7 +3965,7 @@ asyá yajñásya sukrátum
 8.1.73.10 puṇyā́ya námáḥ
 
 8.1.74.1 śríyai námaḥ  
-8.1.74.2 dhŕ̥tyai námáḥ  
+8.1.74.2 dhŕ̥tyai námáḥ  
 8.1.74.3 pavítryai námáḥ  
 8.1.74.4 prámódā́yínyai námáḥ  
 8.1.74.5 haríṇyai námáḥ  
@@ -4017,14 +4017,14 @@ asyá yajñásya sukrátum
 8.1.78.7 vāyáve námáḥ  
 8.1.78.8 ī́śā́nāya námáḥ  
 8.1.78.9 páro mā́trayā  
-8.1.78.10 bŕ̥haspátir devā́nām  
+8.1.78.10 bŕ̥haspátir devā́nām  
 [\*823] VMP omits numeral 78 for section 78.
 
 8.1.79.1 imé dhūpā́s surabhíno divyá-dhūpādhivā́sitāḥ  
 8.1.79.2 pūtā́ brahma-pavítreṇa pūtā́s sū́ryasya raśmíbhiḥ  
 8.1.79.3 víṣṇoḥ kármāṇi  
 8.1.79.4 śubhrā́ jyótiś ca devā́nāṃ tejáś ca satata-prabháḥ  
-prabhās-káró mahā-tejā dīpó 'yaṃ pratigŕ̥hyatām  
+prabhās-káró mahā-tejā dīpó 'yaṃ pratigŕ̥hyatām  
 8.1.79.5 trír deváḥ  
 8.1.79.6 índriyā́ṇi śata-krato trī́ṇi padā́ yóge-yoge śáṃ no devī́ḥ  
 8.1.79.7 śúcī vo havyā́ḥ  
@@ -4041,7 +4041,7 @@ prabhās-káró mahā-tejā dīpó 'yaṃ pratigŕ̥hyatām
 8.1.80.8 víṣṇus tvā́(g)ṃ rakṣatu śubhrā́ jyótir yóge-yoge śáṃ no devī́ḥ  
 8.1.80.9 óṃ námo bhágáváté vā́sudevāyá óṃ námó nā́rāyaṇāyá
 
-8.1.81.1 devásya tvā 8.1.81.2 marútaḥ paramātmā́ páramā gatíḥ páraṃ bráhma páraṃ yógam páramātmā́naṃ manye ajáraṃ yo 'gnir ahám annaṃ vāyáve 8.1.81.3 sóma(g)ṃ rā́jānam 8.1.81.4 marúto gaṇā́nāṃ prathamás saptádhānāṃ[\*824] mūrdhā́ vāyo ányam ajárá(gg)ṃ śriyám hótāraṃ vaí ráyan tvā́hur[\*825] ágne havyáṃ marúdbhyaḥ 8.1.81.5 áśvo 'si háyo 'sy áto[\*826] 'si náro 'sy árvāsi sáptir asi vājy ási vŕ̥ṣāsi nr̥máṇā asi yáyur nā́māsy ādityā́nāṃ pátvā́nvihi 8.1.81.6 áto devā́ agním īḷe iṣé tvorjé tvāgna ā́ yāhi śáṃ no devī́ḥ 8.1.81.7 sóma(g)ṃ rā́jānam 8.1.81.8 ghr̥tā́t pári maṇḍa ivā́psu snehás sárvā́dhikas sarva-dhátteṣu śarváḥ 8.1.81.9 sá cetánáś cetáyate sva-śaktyā́ 8.1.81.10 éko lokā́n gárbhavat pātu sárvān 8.1.81.11 ā́ vāta vāhi bheṣajáṃ ví vāta vāhi yád rápaḥ tvá(g)ṃ hí viśvá-bheṣajo devā́nāṃ dūtá ī́yase 8.1.81.12 devásya tvā 8.1.81.13 óṃ námó bhágáváté vā́sudevāyá 8.1.81.14 óṃ námó nā́rāyaṇāyá [\*824] 1984 edition: saptáthānāṃ [\*825] 1984 edition: vā́hur [\*826] 1946, 1984 editions: atyo corrected to ato. cf. VMP 8.1.19.3
+8.1.81.1 devásya tvā 8.1.81.2 marútaḥ paramātmā́ páramā gatíḥ páraṃ bráhma páraṃ yógam páramātmā́naṃ manye ajáraṃ yo 'gnir ahám annaṃ vāyáve 8.1.81.3 sóma(g)ṃ rā́jānam 8.1.81.4 marúto gaṇā́nāṃ prathamás saptádhānāṃ[\*824] mūrdhā́ vāyo ányam ajárá(gg)ṃ śriyám hótāraṃ vaí ráyan tvā́hur[\*825] ágne havyáṃ marúdbhyaḥ 8.1.81.5 áśvo 'si háyo 'sy áto[\*826] 'si náro 'sy árvāsi sáptir asi vājy ási vŕ̥ṣāsi nr̥máṇā asi yáyur nā́māsy ādityā́nāṃ pátvā́nvihi 8.1.81.6 áto devā́ agním īḷe iṣé tvorjé tvāgna ā́ yāhi śáṃ no devī́ḥ 8.1.81.7 sóma(g)ṃ rā́jānam 8.1.81.8 ghr̥tā́t pári maṇḍa ivā́psu snehás sárvā́dhikas sarva-dhátteṣu śarváḥ 8.1.81.9 sá cetánáś cetáyate sva-śaktyā́ 8.1.81.10 éko lokā́n gárbhavat pātu sárvān 8.1.81.11 ā́ vāta vāhi bheṣajáṃ ví vāta vāhi yád rápaḥ tvá(g)ṃ hí viśvá-bheṣajo devā́nāṃ dūtá ī́yase 8.1.81.12 devásya tvā 8.1.81.13 óṃ námó bhágáváté vā́sudevāyá 8.1.81.14 óṃ námó nā́rāyaṇāyá [\*824] 1984 edition: saptáthānāṃ [\*825] 1984 edition: vā́hur [\*826] 1946, 1984 editions: atyo corrected to ato. cf. VMP 8.1.19.3
 
 8.0.7 súkrátuṃ bhágāya ca puṇyā́ya námó nā́ra-siṃhāya námáḥ kúberāya námás súkhā́vahā́ya námás sanáṃdánaṃ prápadye devānāṃ vā́rā́ham ā́vāhayāmi nā́rāyaṇāyá sárva-dhátteṣu śarvás saptá ca
 
@@ -4063,11 +4063,11 @@ hótāraṃ ratna-dhā́tamam
 8.1.83.6 devásya tvā  
 8.1.83.7 amr̥topastáraṇam asi  
 8.1.83.8 nārā́yaṇā́ya  
-8.1.83.9 yát te susīmé hŕ̥dayaṃ diví candrámasi śritám  
+8.1.83.9 yát te susīmé hŕ̥dayaṃ diví candrámasi śritám  
 8.1.83.10 tásyā́mr̥tatvásyéśāno  
 8.1.83.11 mā́háṃ paútram ágha(g)ṃ rudam
 
-8.1.84.1 veda te bhūmi hŕ̥dayaṃ diví candrámasi śritám 8.1.84.2 táthā́mr̥tatvásyéśāno 8.1.84.3 mā́háṃ paútram ághá(g)ṃ rudam 8.1.84.4 óṃ námó nā́rāyaṇāyá 8.1.84.5 tát savitúr váreṇyam ahám asmi prathama-jā́[\*827] 8.1.84.6 tád asya priyám abhí pā́tho áśyāṃ náro yátra devayávo mádanti urukramásya sá hí bándhur itthā́ víṣṇoḥ padé paramé mádhva úthsaḥ 8.1.84.7 subhū́s svayam-bhū́ḥ prathamáṃ[\*828] mahaty arṇavé dadhé ha gárbham r̥tvíyam yáto jātáḥ prajā́-patiḥ 8.1.84.8 viśvá-bheṣaja(g)ṃ subheṣajám 8.1.48.9 yáthā sthíta idáṃ me viśvá-bheṣajám [\*827] TU 3.10.6; TB 2.8.8.1; TA 9.10.6.1 (VC p. 149) [\*828] VS: prathamo 'ntar
+8.1.84.1 veda te bhūmi hŕ̥dayaṃ diví candrámasi śritám 8.1.84.2 táthā́mr̥tatvásyéśāno 8.1.84.3 mā́háṃ paútram ághá(g)ṃ rudam 8.1.84.4 óṃ námó nā́rāyaṇāyá 8.1.84.5 tát savitúr váreṇyam ahám asmi prathama-jā́[\*827] 8.1.84.6 tád asya priyám abhí pā́tho áśyāṃ náro yátra devayávo mádanti urukramásya sá hí bándhur itthā́ víṣṇoḥ padé paramé mádhva úthsaḥ 8.1.84.7 subhū́s svayam-bhū́ḥ prathamáṃ[\*828] mahaty arṇavé dadhé ha gárbham r̥tvíyam yáto jātáḥ prajā́-patiḥ 8.1.84.8 viśvá-bheṣaja(g)ṃ subheṣajám 8.1.48.9 yáthā sthíta idáṃ me viśvá-bheṣajám [\*827] TU 3.10.6; TB 2.8.8.1; TA 9.10.6.1 (VC p. 149) [\*828] VS: prathamo 'ntar
 
 8.1.85.1 áśvinā prā́vátaṃ yuvám idám ahá(g)ṃ sénāyā abhī́tvaryai 8.1.85.2 tváṃ júṣaja[\*829] bheṣajáṃ vaiśvānarā́ya[\*830] bheṣajám átho asmábhyaṃ bheṣajá(g)ṃ súbheṣajam 8.1.85.3 idáṃ víṣṇur vícakrame yóge-yoge trir deváḥ 8.1.85.4 trī́ṇi padā́ 8.1.85.5 sámāné vr̥kṣé púruṣo nimagnó ínīśatayā śócati múhyamānaḥ júṣṭaṃ yádā́ paśyaty anyám īśáṃ tádā́bhīmā́nam éti[\*831] vīta-śokáḥ 8.1.85.6 yóge-yoge śán no devī́r vícakrame pr̥thivī́ 8.1.85.7 óṃ námó bhágáváté vā́sudevāyá [\*829] TS: táṃ juṣasva replaces tváṃ júṣaja [\*830] TS: gávé 'śvāya púruṣāya replaces vaiśvānarā́ya [\*831] ŚvetU, MuṇḍU: asya mahimānam iti replaces tádā́bhīmā́nam éti
 
@@ -4076,8 +4076,8 @@ hótāraṃ ratna-dhā́tamam
 8.1.86.3 upā́varoha jātavedaḥ púnas tváṃ devébhyo havyaṃ vaha naḥ prajānán  
 ā́yuḥ prajā́(g)ṃ rayím asmā́su dhehy ájasro dīdihi no duroṇé  
 8.1.86.4 táth savitúr váreṇyam  
-8.1.86.5 catvā́ri śŕ̥ṅgā tráyo asya pā́dā dvé śīrṣé saptá hástāso asyá  
-trī́dhā baddhó vŕ̥ṣabhó roravīti mahó devó mártyā́(g)ṃ ā́ viveśa  
+8.1.86.5 catvā́ri śŕ̥ṅgā tráyo asya pā́dā dvé śīrṣé saptá hástāso asyá  
+trī́dhā baddhó vŕ̥ṣabhó roravīti mahó devó mártyā́(g)ṃ ā́ viveśa  
 8.1.86.6 indrā́ya námáḥ  
 8.1.86.7 bráhmaṇe námáḥ  
 8.1.86.8 sómā́ya námáḥ
@@ -4109,7 +4109,7 @@ tásmād báli(g)ṃ rakṣatu bhū́taye
 8.1.88.8 śatá-dhāra(g)ṃ hiraṇmáyam  
 8.1.88.9 gárúḍam ā́vāhayāmi
 
-8.1.89.1 rathantarám asi vāmadevyám asi br̥hád asi 8.1.89.2 áṅkaú nyaṅkā́v abhíto ráthaṃ yaú dhvāntáṃ vātāgrám ánu sañcárantau dūré hetir indriyā́vān patatrī́ té no 'gnáyaḥ páprayaḥ pārayantu 8.1.89.3 ayáṃ vām aśvínau[\*832] rátho mā́ duḥkhé mā́ sukhé riṣat áriṣṭa svastí gacchatu vivighnán pŕ̥tanā yatáḥ 8.1.89.4 ihá dhŕ̥tir ihá vídhr̥tir ihá rántir ihá rámatiḥ 8.1.89.5 svastí no mimītām 8.1.89.6 yógéśam ā́vāhayāmi 8.1.89.7 párá-bráhmā́ṇám ā́vāhayāmi 8.1.89.8 párámā́tmā́nam ā́vāhayāmi [\*832] ApMB: aśvínā
+8.1.89.1 rathantarám asi vāmadevyám asi br̥hád asi 8.1.89.2 áṅkaú nyaṅkā́v abhíto ráthaṃ yaú dhvāntáṃ vātāgrám ánu sañcárantau dūré hetir indriyā́vān patatrī́ té no 'gnáyaḥ páprayaḥ pārayantu 8.1.89.3 ayáṃ vām aśvínau[\*832] rátho mā́ duḥkhé mā́ sukhé riṣat áriṣṭa svastí gacchatu vivighnán pŕ̥tanā yatáḥ 8.1.89.4 ihá dhŕ̥tir ihá vídhr̥tir ihá rántir ihá rámatiḥ 8.1.89.5 svastí no mimītām 8.1.89.6 yógéśam ā́vāhayāmi 8.1.89.7 párá-bráhmā́ṇám ā́vāhayāmi 8.1.89.8 párámā́tmā́nam ā́vāhayāmi [\*832] ApMB: aśvínā
 
 8.1.90.1 bháktá-vátsálam ā́vāhayāmi  
 8.1.90.2 áto devā́ udyántaṃ vā́vā́dityáṃ devásya tvā viṣṇus tvā́(g)ṃ rakṣatu  
@@ -4138,7 +4138,7 @@ tébhyo balíṃ puṣṭi-kā́mo harāmi máyi púṣṭiṃ púṣṭi-patir 
 8.1.92.2 sáhásrá-śī́rṣam ā́vāhayāmi  
 8.1.92.3 ánántam ā́vāhayāmi  
 8.1.92.4 nā́gá-rā́jam ā́vāhayāmi  
-8.1.92.5 yád vaiṣṇavá(g)ṃ śáyane śayānáṃ tát saha devaís saháŕ̥ṣibhiḥ  
+8.1.92.5 yád vaiṣṇavá(g)ṃ śáyane śayānáṃ tát saha devaís saháŕ̥ṣibhiḥ  
 tát sarva-devā́ ánumanyatāṃ proktó vaiṣṇavo 'há(g)ṃ śáyitaṃ karomi  
 8.1.92.6 tá(g)ṃ śáyane devéśaṃ daítya-nāśāya tát sarva-devaír ánumanyatām  
 8.1.92.7 avíghnaṃ púṇya(g)ṃ sámpadyatāṃ tad bhagavā́n ánumanyatām  
@@ -4167,9 +4167,9 @@ cakra-pāṇé mahā-bāho yathéṣṭaṃ vasa óṃ námaḥ
 8.1.95.9 óṃ námó bhágáváté vā́sudevāyá  
 8.1.95.10 sū́ryas tvā purástāt pātu kásyāś cid abhíśastyāḥ
 
-8.0.10 vípināni patantu śírasā vahāmy amúṃ kuruṣva bŕ̥haté karomi vā́sudevāyaíkañ ca
+8.0.10 vípināni patantu śírasā vahāmy amúṃ kuruṣva bŕ̥haté karomi vā́sudevāyaíkañ ca
 
-8.1.96.1 āśāsu saptásu 8.1.96.2 sóma(g)ṃ rā́jānam 8.1.96.3 sv-āsa-stháṃ devébhyaḥ 8.1.96.4 tátth savitúḥ 8.1.96.5 sumitrā́ na ā́pa óṣadhayas santu durmitrā́s tásmai bhūyāsur yo 'smān dveṣṭi yáñ ca vayáṃ dviṣmáḥ 8.1.96.6 híraṇya-pāṇim ūtáye savitā́ram úpa hvaye sá céttā devátā padám 8.1.96.7 devásya tvā 8.1.96.8 óṃ bhū́r bhúvas súvaḥ 8.1.96.9 índraṃ náro nemádhitā havante yát pā́ryā yunájate dhíyas tā́ḥ śū́ro nŕ̥-ṣātā śávasaś cakāná ā́ gó-mati vrajé bhajā tváṃ naḥ[\*835] [\*835] VMP divides this verse making the second line the first line of chapter 97. The numbering is adjusted so that the complete verse comes at the end of chapter 96.
+8.1.96.1 āśāsu saptásu 8.1.96.2 sóma(g)ṃ rā́jānam 8.1.96.3 sv-āsa-stháṃ devébhyaḥ 8.1.96.4 tátth savitúḥ 8.1.96.5 sumitrā́ na ā́pa óṣadhayas santu durmitrā́s tásmai bhūyāsur yo 'smān dveṣṭi yáñ ca vayáṃ dviṣmáḥ 8.1.96.6 híraṇya-pāṇim ūtáye savitā́ram úpa hvaye sá céttā devátā padám 8.1.96.7 devásya tvā 8.1.96.8 óṃ bhū́r bhúvas súvaḥ 8.1.96.9 índraṃ náro nemádhitā havante yát pā́ryā yunájate dhíyas tā́ḥ śū́ro nŕ̥-ṣātā śávasaś cakāná ā́ gó-mati vrajé bhajā tváṃ naḥ[\*835] [\*835] VMP divides this verse making the second line the first line of chapter 97. The numbering is adjusted so that the complete verse comes at the end of chapter 96.
 
 8.1.97.1 iṣé tvorjé tvā  
 8.1.97.2 śúcī vo havyā́ imé dhūpā́ḥ  
@@ -4179,19 +4179,19 @@ cakra-pāṇé mahā-bāho yathéṣṭaṃ vasa óṃ námaḥ
 8.1.97.6 ā́po vā́ idá(g)ṃ sárvam  
 8.1.97.7 dhārāsu saptasu  
 8.1.97.8 úd u tyáṃ citrám  
-8.1.97.9 índrā-viṣṇū havíṣā vāvŕ̥dhānā́grādhvānā námasā rātahavyā  
-ghŕ̥tāsutī dráviṇaṃ dhattam asmé samudrá-sthaḥ kaláśas soma-dhā́naḥ[\*836]  
+8.1.97.9 índrā-viṣṇū havíṣā vāvŕ̥dhānā́grādhvānā námasā rātahavyā  
+ghŕ̥tāsutī dráviṇaṃ dhattam asmé samudrá-sthaḥ kaláśas soma-dhā́naḥ[\*836]  
 [\*836] VMP divides this verse making the second line the first line of chapter 98. The numbering is adjusted so that the complete verse comes at the end of chapter 97.
 
-8.1.98.1 śukrán te anyád yajatam te anyád víṣu-rūpe áhanī dyaúr ivāsi víśvā hí māyā́ ávasi svádhā́vó bhadrā́ te pū́ṣann ihá rātír astu 8.1.98.2 sóma óṣadhīnāṃ váruṇo bŕ̥haspátiḥ 8.1.98.3 prájā-pate ná tvád etā́ni...[\*837] 8.1.98.4 anyé devā́ nī́radāḥ 8.1.98.5 śa(g)ṃ sā́ ni[yacchaty] námas sulomá sá éko 'bhū́d devásya tvā 8.1.98.6 áto devā́ kṣmā́m ekā́n tán mā yaśo 'gré brahmā́ devā́nām 8.1.98.7 idáṃ víṣṇuḥ 8.1.98.8 śukrám asi jyótir asi téjo 'si devó vas savitótpunātv ácchidreṇa pavítreṇa vásos sū́ryasya raśmíbhiś śukrán tvā śukrā́yāṃ dhā́mne-dhāmne devébhyo yájuṣe-yajuṣe gr̥hṇāmi jyótis tvā jyótiṣy arcís tvārcíṣi dhā́mne-dhāmne devébhyo yájuṣe-yajuṣe grhṇāmi [\*837] Text: etā́n corrected to etā́ni
+8.1.98.1 śukrán te anyád yajatam te anyád víṣu-rūpe áhanī dyaúr ivāsi víśvā hí māyā́ ávasi svádhā́vó bhadrā́ te pū́ṣann ihá rātír astu 8.1.98.2 sóma óṣadhīnāṃ váruṇo bŕ̥haspátiḥ 8.1.98.3 prájā-pate ná tvád etā́ni...[\*837] 8.1.98.4 anyé devā́ nī́radāḥ 8.1.98.5 śa(g)ṃ sā́ ni[yacchaty] námas sulomá sá éko 'bhū́d devásya tvā 8.1.98.6 áto devā́ kṣmā́m ekā́n tán mā yaśo 'gré brahmā́ devā́nām 8.1.98.7 idáṃ víṣṇuḥ 8.1.98.8 śukrám asi jyótir asi téjo 'si devó vas savitótpunātv ácchidreṇa pavítreṇa vásos sū́ryasya raśmíbhiś śukrán tvā śukrā́yāṃ dhā́mne-dhāmne devébhyo yájuṣe-yajuṣe gr̥hṇāmi jyótis tvā jyótiṣy arcís tvārcíṣi dhā́mne-dhāmne devébhyo yájuṣe-yajuṣe grhṇāmi [\*837] Text: etā́n corrected to etā́ni
 
-8.1.99.1 dadhíkrā́vṇo[\*838] akāriṣaṃ jiṣṇór áśvasya vājínaḥ surabhí no múkhā karat prá ṇa ā́yū(g)ṃṣi tāriṣat 8.1.99.2 ā́ pyāyasva sám etu té viśvátas soma vŕ̥ṣṇiyam[\*839] bhávā vā́jasya saṅgathé[\*840] 8.1.99.3 gandha-dvārā́n durādharṣāṃ nityá-puṣṭāṃ karī́ṣiṇīm īśvarī́(g)ṃ sárva-bhūtānāṃ tā́m ihópa hvaye śríyám 8.1.99.4 táth savitúr váreṇyam 8.1.99.5 try-ambakam 8.1.99.6 svā́diṣṭhayā mádíṣṭhayā pávasva soma dhā́rayā índrāya pā́tave sutáḥ [\*838] Text: dadhikrāvṇṇo [\*839] VMP has metrical i. [\*840] Text: saṅgadhé
+8.1.99.1 dadhíkrā́vṇo[\*838] akāriṣaṃ jiṣṇór áśvasya vājínaḥ surabhí no múkhā karat prá ṇa ā́yū(g)ṃṣi tāriṣat 8.1.99.2 ā́ pyāyasva sám etu té viśvátas soma vŕ̥ṣṇiyam[\*839] bhávā vā́jasya saṅgathé[\*840] 8.1.99.3 gandha-dvārā́n durādharṣāṃ nityá-puṣṭāṃ karī́ṣiṇīm īśvarī́(g)ṃ sárva-bhūtānāṃ tā́m ihópa hvaye śríyám 8.1.99.4 táth savitúr váreṇyam 8.1.99.5 try-ambakam 8.1.99.6 svā́diṣṭhayā mádíṣṭhayā pávasva soma dhā́rayā índrāya pā́tave sutáḥ [\*838] Text: dadhikrāvṇṇo [\*839] VMP has metrical i. [\*840] Text: saṅgadhé
 
-8.1.100.1 ghr̥tá-pratīko ghr̥tá-yonir agnír ghr̥taís sámiddho ghr̥tám asyā́nnam ghr̥ta-pŕ̥ṣas tvā saríto vahanti ghr̥táṃ píbanth suyájā yakṣi devā́n 8.1.100.2 yán mádhuno madhavyam paramám annā́d yaṃ vīryam ténāháṃ mádhuno madhavyena paraméṇānnā́dyena vīryeṇa paramo 'nnādó madhavyo 'sāni 8.1.100.3 dadhikrā́vṇaḥ[\*841] 8.1.100.4 śáṃ no devī́r ā́ pyāyasva 8.1.100.5 gandha-dvārā́m imā́ óṣadhayaḥ 8.1.100.6 sóma(g)ṃ rā́jānam 8.1.100.7 yátas[\*842] svám ā́sīd áto devā́ 8.1.100.8 brahmā́ devā́nām [\*841] Text: dadhikrā́vṇṇaḥ [\*842] Text: yáta
+8.1.100.1 ghr̥tá-pratīko ghr̥tá-yonir agnír ghr̥taís sámiddho ghr̥tám asyā́nnam ghr̥ta-pŕ̥ṣas tvā saríto vahanti ghr̥táṃ píbanth suyájā yakṣi devā́n 8.1.100.2 yán mádhuno madhavyam paramám annā́d yaṃ vīryam ténāháṃ mádhuno madhavyena paraméṇānnā́dyena vīryeṇa paramo 'nnādó madhavyo 'sāni 8.1.100.3 dadhikrā́vṇaḥ[\*841] 8.1.100.4 śáṃ no devī́r ā́ pyāyasva 8.1.100.5 gandha-dvārā́m imā́ óṣadhayaḥ 8.1.100.6 sóma(g)ṃ rā́jānam 8.1.100.7 yátas[\*842] svám ā́sīd áto devā́ 8.1.100.8 brahmā́ devā́nām [\*841] Text: dadhikrā́vṇṇaḥ [\*842] Text: yáta
 
 8.1.101.1 citrán devā́nām imā́s sumánasaḥ 8.1.101.2 vándyo[\*843] na eṣá vasúṣu nidadhyā́t tri-dhā́ tri-dhāmā́ bíbhr̥yād adīnā́n 8.1.101.3 yé te śatáṃ vā́rīś cátasraḥ 8.1.101.4 rúdram anyáṃ sínīvālīmé gandhā́ḥ 8.1.101.5 tát-púruṣāya vidmáhe mahā-devā́ya dhīmahi tán no rudraḥ pracodáyāt 8.1.101.6 nārāyaṇā́ya 8.1.101.7 óṃ jáyām ā́vāhayāmi 8.1.101.8 índráṃ práṇayantam [\*843] 1984 edition: vándhyo
 
-8.1.102.1 ŕ̥co yájū́(g)ṃṣi praíṣām adhīśáś śatá-dhāra(g)ṃ hiraṇmáyam  
+8.1.102.1 ŕ̥co yájū́(g)ṃṣi praíṣām adhīśáś śatá-dhāra(g)ṃ hiraṇmáyam  
 8.1.102.2 kánikradaj januṣam  
 8.1.102.3 páraṃ raṃha ā́sthāsye  
 8.1.102.4 óṃ súvar bhúvar bhū́ḥ  
@@ -4255,7 +4255,7 @@ yé agni-jihvā́ utá vā yájatrā āsádyāsmín barhíṣi mādayadhvam
 8.1.107.6 víśvá-pútrān ā́vāhayāmi  
 8.1.107.7 dhármá-sū́núkān ā́vāhayāmi  
 8.1.107.8 ágna ā́ yāhi  
-8.1.107.9 ghŕ̥tam ā́vāhayāmi
+8.1.107.9 ghŕ̥tam ā́vāhayāmi
 
 8.1.108.1 sā́má-védam ā́vāhayāmi  
 8.1.108.2 vájram ā́vāhayāmi  
@@ -4269,7 +4269,7 @@ idvathsaro 'si vathsáro 'si tásya te vasantáś śíraḥ
 8.1.108.9 agním īḷe
 
 8.1.109.1 mádhu ā́vāhayāmi  
-8.1.109.2 ŕ̥g-védam ā́vāhayāmi  
+8.1.109.2 ŕ̥g-védam ā́vāhayāmi  
 8.1.109.3 sómam ā́vāhayāmi  
 8.1.109.4 krátum ā́vāhayāmi  
 8.1.109.5 marútaḥ paramātmā́  
@@ -4300,7 +4300,7 @@ sváṃ nákṣatra(g)ṃ havíṣā yájantau madhvā sáṃpr̥ktau yájuṣā
 8.1.111.7 márútā́v ā́vāhayāmi  
 8.1.111.8 yúgmám ā́vāhayāmi
 
-8.1.112.1 tvā́ṣṭrá[\*844]-pútrāv ā́vāhayāmi 8.1.112.2 vasanténartúnā devā́ḥ vásavas tri-vŕ̥tā stutám rathantaréṇa téjásā havír índre váyo dadhuḥ[\*845] 8.1.112.3 śáḍ ŕ̥tūn ā́vāhayāmi 8.1.112.4 sáhá-rā́śīn ā́vāhayāmi 8.1.112.5 gándhān ā́vāhayāmi 8.1.112.6 tī́rthān ā́vāhayāmi 8.1.112.7 ā́ vāyo bhūṣa śucipā úpa nas sahásran te niyúto viśva-vāra úpo te ándho[\*846] mádyam ayāmi yásya deva dadhiṣé pūrva-péyam [\*844] 1946 edition: tvā́ṣṭrī́ [\*845] Text: dathuḥ [\*846] Text: ántho
+8.1.112.1 tvā́ṣṭrá[\*844]-pútrāv ā́vāhayāmi 8.1.112.2 vasanténartúnā devā́ḥ vásavas tri-vŕ̥tā stutám rathantaréṇa téjásā havír índre váyo dadhuḥ[\*845] 8.1.112.3 śáḍ ŕ̥tūn ā́vāhayāmi 8.1.112.4 sáhá-rā́śīn ā́vāhayāmi 8.1.112.5 gándhān ā́vāhayāmi 8.1.112.6 tī́rthān ā́vāhayāmi 8.1.112.7 ā́ vāyo bhūṣa śucipā úpa nas sahásran te niyúto viśva-vāra úpo te ándho[\*846] mádyam ayāmi yásya deva dadhiṣé pūrva-péyam [\*844] 1946 edition: tvā́ṣṭrī́ [\*845] Text: dathuḥ [\*846] Text: ántho
 
 8.1.113.1 marútān ā́vāhayāmi  
 8.1.113.2 lóká-dhárān ā́vāhayāmi  
@@ -4311,9 +4311,9 @@ sváṃ nákṣatra(g)ṃ havíṣā yájantau madhvā sáṃpr̥ktau yájuṣā
 8.1.113.7 kā́śyapam ā́vāhayāmi  
 8.1.113.8 ánántam ā́vāhayāmi  
 8.1.113.9 víśvá-mū́rtim ā́vāhayāmi  
-8.1.113.10 bŕ̥haspate áti yát
+8.1.113.10 bŕ̥haspate áti yát
 
-8.1.114.1 bŕ̥háspátim ā́vāhayāmi  
+8.1.114.1 bŕ̥háspátim ā́vāhayāmi  
 8.1.114.2 pī́tá-várṇam ā́vāhayāmi  
 8.1.114.3 gúrum ā́vāhayāmi  
 8.1.114.4 taíṣyam ā́vāhayāmi  
@@ -4406,7 +4406,7 @@ púṣpāṇi rakṣánn ihá jīva-loké
 8.1.122.2 óṣádhī́śān ā́vāhayāmi  
 8.1.122.3 try-ámbákam ā́vāhayāmi  
 8.1.122.4 kápā́línam ā́vāhayāmi  
-8.1.122.5 sínīvāli-pŕ̥thuṣṭuke  
+8.1.122.5 sínīvāli-pŕ̥thuṣṭuke  
 8.1.122.6 sínī́vā́lim ā́vāhayāmi  
 8.1.122.7 gábhástínīm ā́vāhayāmi  
 8.1.122.8 hítá-dām ā́vāhayāmi  
@@ -4450,7 +4450,7 @@ tébhir no víśvais sumánā áhedan rā́janth[\*851] soma práti havyā́ gr�
 
 8.1.126.1 ā́tréyam ā́vāhayāmi  
 8.1.126.2 índum ā́vāhayāmi  
-8.1.126.3 jágad-bhuvas subrahmaṇyáḥ kŕ̥ttikā-sutáḥ ṣaṣṭikā́ya  
+8.1.126.3 jágad-bhuvas subrahmaṇyáḥ kŕ̥ttikā-sutáḥ ṣaṣṭikā́ya  
 8.1.126.4 kúmā́ram ā́vāhayāmi  
 8.1.126.5 śáktí-dháram ā́vāhayāmi  
 8.1.126.6 śíkhí-vā́ham ā́vāhayāmi  
@@ -4474,7 +4474,7 @@ náva-dvayá-gaṇaiḥ pūjyaṃ purúṣāya samā́naya
 8.1.128.3 víṣṇúṃ dhānyaís snāpayāmí  
 8.1.128.4 vitátya bānám  
 8.1.128.5 víṣṇúm aṅkúraír árcayāmí  
-8.1.128.6 tváṃ vajra-bhŕ̥t  
+8.1.128.6 tváṃ vajra-bhŕ̥t  
 8.1.128.7 víṣṇúṃ maṃgáléná[\*852] prádákṣíṇáṃ kārayāmí  
 8.1.128.8 vásoḥ pavítram asi  
 8.1.128.9 víṣṇúṃ pañcá-gávyéná snāpayāmí  
@@ -4507,11 +4507,11 @@ karmaṇy ándha mā́ndho nínatu
 8.1.131.2 víṣṇúṃ ratnódákéná snāpayāmí  
 8.1.131.3 pūtás tasya  
 8.1.131.4 víṣṇúṃ japyódákéná snāpayāmí  
-8.1.131.5 catvā́ri śŕ̥ṅgā tráyo asya pā́dāḥ  
+8.1.131.5 catvā́ri śŕ̥ṅgā tráyo asya pā́dāḥ  
 8.1.131.6 víṣṇúṃ sarvaúśádhy-údákéná snāpayāmí  
 8.1.131.7 dhātā́ vidhātā́  
 8.1.131.8 víṣṇúṃ puṇyá-púṣpaír arcayāmí  
-8.1.131.9 ŕ̥co yájū(g)ṃṣi  
+8.1.131.9 ŕ̥co yájū(g)ṃṣi  
 8.1.131.10 víṣṇúṃ jātī́-phálā́dí-cū́rnéná snāpayāmí
 
 8.1.132.1 sa eṣa devó 'mbára-yāna-cákre víṣṇúṃ kaṣā́ya-cū́rṇénódvartayāmí  
@@ -4539,7 +4539,7 @@ karmaṇy ándha mā́ndho nínatu
 8.1.133.13 víṣṇúṃ dhātúbhír álaṅkaromí  
 8.1.133.14 kánikradaj janúṣam
 
-8.0.11 dhíyas tā́ rātahavyā́ yájuṣe gr̥hṇāmi pā́tave sutár dévā́nāṃ práṇayantaṃ súvar-jána ágne náya supáthā rāyé asmā́n vā́yum ā́vāhayāmīndram ā́vāhayāmi śivam ā́vāhayāmi ghŕ̥tam ā́vāhayāmy agním īḷe samānam ā́vāhayāmi mahā-devam ā́vāhayāmi yugmam ā́vāhayāmi pūrva-péyam ati yác cháṃ no nídhattāṃ yám arpáyanti yaśaś śuddham ā́vāhayāmi sūryam ā́vāhayāmi sura-jyeṣṭham ā́vāhayāmi pracetasam ā́vāhayāmi rúdram anyáṃ trātā́ram índraṃ prajā́nāṃ vaiṣṇavīm ā́vāhayāmi candram ā́vāhayāmy agním ā́vāhayāmi víśve nímagna vārīś cátasraś śáṃ no devī́ḥ kuśódákéná snāpayāmí cū́rṇéná snāpayāmí gándhénódvartayāmy agníṃ dūtáṃ pañca ca
+8.0.11 dhíyas tā́ rātahavyā́ yájuṣe gr̥hṇāmi pā́tave sutár dévā́nāṃ práṇayantaṃ súvar-jána ágne náya supáthā rāyé asmā́n vā́yum ā́vāhayāmīndram ā́vāhayāmi śivam ā́vāhayāmi ghŕ̥tam ā́vāhayāmy agním īḷe samānam ā́vāhayāmi mahā-devam ā́vāhayāmi yugmam ā́vāhayāmi pūrva-péyam ati yác cháṃ no nídhattāṃ yám arpáyanti yaśaś śuddham ā́vāhayāmi sūryam ā́vāhayāmi sura-jyeṣṭham ā́vāhayāmi pracetasam ā́vāhayāmi rúdram anyáṃ trātā́ram índraṃ prajā́nāṃ vaiṣṇavīm ā́vāhayāmi candram ā́vāhayāmy agním ā́vāhayāmi víśve nímagna vārīś cátasraś śáṃ no devī́ḥ kuśódákéná snāpayāmí cū́rṇéná snāpayāmí gándhénódvartayāmy agníṃ dūtáṃ pañca ca
 
 8.1.134.1 vā́stoṣ-pate dadbhyás svā́hā  
 8.1.134.2 śatá-dhāraṃ kadā́pí sr̥jate  
@@ -4605,7 +4605,7 @@ táṃ no garuḍaḥ pracodáyāt
 
 8.1.139.1 sáptá-mā́tr̥̄r ā́vāhayāmi  
 8.1.139.2 bhū́mim ā́vāhayāmi  
-8.1.139.3 vŕ̥ṣábham ā́vāhayāmi  
+8.1.139.3 vŕ̥ṣábham ā́vāhayāmi  
 8.1.139.4 índram ā́vāhayāmi  
 8.1.139.5 vā́cás-pátim ā́vāhayāmi  
 8.1.139.6 náṃdī́śam ā́vāhayāmi  
@@ -4618,41 +4618,41 @@ táṃ no garuḍaḥ pracodáyāt
 
 8.0.13 cándram ā́vāhayāmi bhū́s svā́hā yajñásya ghoṣád asi
 
-8.1.141.1 udyántaṃ bŕ̥haspate áti yát  
+8.1.141.1 udyántaṃ bŕ̥haspate áti yát  
 8.1.141.2 mā́rkaṇḍeyāya námáḥ  
-8.1.141.3 bhŕ̥gave námáḥ  
+8.1.141.3 bhŕ̥gave námáḥ  
 8.1.141.4 bráhma jajñānám  
 8.1.141.5 pitā́ virā́jāṃ bráhma devā́ antár asmin bráhman devā́ś cátasra ā́śāḥ
 
 8.0.14 udyántaṃ páñca ca
 
-8.1.142.1 hiraṇya-garbhás sám avartatā́gre bhūtásya jātáḥ pátir éka āsīt sá dādhāra pr̥thivī́n dyā́m utémā́ṃ kásmai devā́ya havíṣā vidhema 8.1.142.2 yáḥ prāṇató nimiṣató mahitvaíka íd rā́jā jágato babhū́va yá ī́śe asyá dvi-pádaś cátuṣ-padaḥ kásmai devā́ya havíṣā vidhema 8.1.142.3 yá ātma-dā́ bala-dā́ yásya víśva upā́sate praśíṣáṃ yásya devā́ḥ yásya chāyā́mŕ̥taṃ yásya mr̥tyúḥ kásmai devā́ya havíṣā vidhema 8.1.142.4 yásyemé himávanto mahitvā́ yásya samudrá(g)ṃ rasáyā sahā́húḥ yásyemā́ḥ pradíśo yásya bāhū́ kásmai devā́ya havíṣā vidhema 8.1.142.5 yáṃ krándasī ávasā tastabhāné abhy aíkṣetāṃ mánasā réjamāne yátrā́dhi sū́ra úditau vyéti[\*855] kásmai devā́ya havíṣā vidhema 8.1.142.6 yéna dyaúr ugrā́ pr̥thivī́ ca dr̥ḍhé[\*856] yéna súvas stabhitáṃ yéna nā́kaḥ yó antárikṣe rájaso vimā́naḥ kásmai devā́ya havíṣā vidhema 8.1.142.7 ā́po ha yán mahátī́r[\*857] víśvam ā́yan dákṣaṃ[\*858] dádhānā janáyantīr agním táto devā́nāṃ níravartatā́sur[\*859] ékaḥ kásmai devā́ya havíṣā vidhema 8.1.142.8 yáś cid ā́po mahinā́ paryápaśyad dákṣaṃ dádhānā janáyantīr agním[\*860] yó devéṣv ádhi devá éka ā́sīt kásmai devā́ya havíṣā vidhema [\*855] RV: údito vibhā́ti replaces úditau vyéti [\*856] RV: dr̥dhā́ [\*857] RV: yád br̥hatīr replaces yán mahátī́r [\*858] RV: garbham [\*859] RV: samavartatā́sur [\*860] RV: yajñám
+8.1.142.1 hiraṇya-garbhás sám avartatā́gre bhūtásya jātáḥ pátir éka āsīt sá dādhāra pr̥thivī́n dyā́m utémā́ṃ kásmai devā́ya havíṣā vidhema 8.1.142.2 yáḥ prāṇató nimiṣató mahitvaíka íd rā́jā jágato babhū́va yá ī́śe asyá dvi-pádaś cátuṣ-padaḥ kásmai devā́ya havíṣā vidhema 8.1.142.3 yá ātma-dā́ bala-dā́ yásya víśva upā́sate praśíṣáṃ yásya devā́ḥ yásya chāyā́mŕ̥taṃ yásya mr̥tyúḥ kásmai devā́ya havíṣā vidhema 8.1.142.4 yásyemé himávanto mahitvā́ yásya samudrá(g)ṃ rasáyā sahā́húḥ yásyemā́ḥ pradíśo yásya bāhū́ kásmai devā́ya havíṣā vidhema 8.1.142.5 yáṃ krándasī ávasā tastabhāné abhy aíkṣetāṃ mánasā réjamāne yátrā́dhi sū́ra úditau vyéti[\*855] kásmai devā́ya havíṣā vidhema 8.1.142.6 yéna dyaúr ugrā́ pr̥thivī́ ca dr̥ḍhé[\*856] yéna súvas stabhitáṃ yéna nā́kaḥ yó antárikṣe rájaso vimā́naḥ kásmai devā́ya havíṣā vidhema 8.1.142.7 ā́po ha yán mahátī́r[\*857] víśvam ā́yan dákṣaṃ[\*858] dádhānā janáyantīr agním táto devā́nāṃ níravartatā́sur[\*859] ékaḥ kásmai devā́ya havíṣā vidhema 8.1.142.8 yáś cid ā́po mahinā́ paryápaśyad dákṣaṃ dádhānā janáyantīr agním[\*860] yó devéṣv ádhi devá éka ā́sīt kásmai devā́ya havíṣā vidhema [\*855] RV: údito vibhā́ti replaces úditau vyéti [\*856] RV: dr̥dhā́ [\*857] RV: yád br̥hatīr replaces yán mahátī́r [\*858] RV: garbham [\*859] RV: samavartatā́sur [\*860] RV: yajñám
 
 8.0.15 vídhéma ṣáṭ ca
 
-8.1.143.1 índraṃ vo viśvátas pári hávāmahe jánebhyaḥ asmā́kam astu kévalaḥ 8.1.143.2 índraṃ náro nemádhitā havante yát pā́ryā yunájate dhíyas tā́ḥ śū́ro nŕ̥-ṣātā śávasaś cakāná ā́ gó-mati vrajé bhajā tváṃ naḥ 8.1.143.3 indriyā́ṇi śata-krato yā́ te jáneṣu pañcásu índra tā́ni ta ā́ vr̥ṇe 8.1.143.4 ánu te dāyi mahá índriyā́ya satrā́ te víśvam ánuvr̥tra hátyai[\*861] ánu kṣatrám ánu sáho yajatréndra devébhir án ute nr̥ṣáhye 8.1.143.5 yujé ráthaṃ gavéṣaṇa(g)ṃ háribhyām úpa bráhmāṇi jujuṣāṇám asthuḥ ví bādhiṣṭā[\*862] syá ródasī mahitvā́ índro vr̥trā́ṇy ápratī́ jaghanvā́n[\*863] [\*861] RV, TS, TB: hátye [\*862] RV, AV: bādhiṣṭa; TB: bādhiṣṭā [\*863] VMP divides this verse making the second line the first line of chapter 144. The numbering is adjusted so that the complete verse comes at the end of chapter 143.
+8.1.143.1 índraṃ vo viśvátas pári hávāmahe jánebhyaḥ asmā́kam astu kévalaḥ 8.1.143.2 índraṃ náro nemádhitā havante yát pā́ryā yunájate dhíyas tā́ḥ śū́ro nŕ̥-ṣātā śávasaś cakāná ā́ gó-mati vrajé bhajā tváṃ naḥ 8.1.143.3 indriyā́ṇi śata-krato yā́ te jáneṣu pañcásu índra tā́ni ta ā́ vr̥ṇe 8.1.143.4 ánu te dāyi mahá índriyā́ya satrā́ te víśvam ánuvr̥tra hátyai[\*861] ánu kṣatrám ánu sáho yajatréndra devébhir án ute nr̥ṣáhye 8.1.143.5 yujé ráthaṃ gavéṣaṇa(g)ṃ háribhyām úpa bráhmāṇi jujuṣāṇám asthuḥ ví bādhiṣṭā[\*862] syá ródasī mahitvā́ índro vr̥trā́ṇy ápratī́ jaghanvā́n[\*863] [\*861] RV, TS, TB: hátye [\*862] RV, AV: bādhiṣṭa; TB: bādhiṣṭā [\*863] VMP divides this verse making the second line the first line of chapter 144. The numbering is adjusted so that the complete verse comes at the end of chapter 143.
 
-8.1.144.1 índraṃ náro yujé rátham 8.1.144.2 jagŕ̥bhṇā́[\*864] te dákṣiṇam indra hástam vasūyávo vasu-pate vásūnām vidmā́ hí tvā gó-pati(g)ṃ śūra gónām asmábhyaṃ citráṃ vŕ̥ṣaṇa(g)ṃ rayíṃ dāḥ 8.1.144.3 távedáṃ víśvam abhítaḥ paśavyam yát páśyasi cákṣuṣā sū́ryasya gávām asi gó-patir éka indraḥ bhakṣīmáhi te práyatasya vásvaḥ[\*865] [\*864] RV: jagr̥bhmā; TB: jagr̥bhṇā [\*865] VMP divides this verse making the second line the first line of chapter 145. The numbering is adjusted so that the complete verse comes at the end of chapter 144.
+8.1.144.1 índraṃ náro yujé rátham 8.1.144.2 jagŕ̥bhṇā́[\*864] te dákṣiṇam indra hástam vasūyávo vasu-pate vásūnām vidmā́ hí tvā gó-pati(g)ṃ śūra gónām asmábhyaṃ citráṃ vŕ̥ṣaṇa(g)ṃ rayíṃ dāḥ 8.1.144.3 távedáṃ víśvam abhítaḥ paśavyam yát páśyasi cákṣuṣā sū́ryasya gávām asi gó-patir éka indraḥ bhakṣīmáhi te práyatasya vásvaḥ[\*865] [\*864] RV: jagr̥bhmā; TB: jagr̥bhṇā [\*865] VMP divides this verse making the second line the first line of chapter 145. The numbering is adjusted so that the complete verse comes at the end of chapter 144.
 
-8.1.145.1 sám indra ṇo mánasā neṣi góbhiḥ sá(g)ṃ sūríbhir maghavanth[\*866] sá(gg)ṃ svastyā́[\*867] sáṃ bráhmaṇā devá-kr̥taṃ[\*868] yád ásti sáṃ devā́nā́(g)ṃ sumatyā́ yajñíyānām 8.1.145.2 ārā́c chátrum ápa bādhasva dūrám úgró yáś śámbaḥ[\*869] puruhūta téna asmé dhehi yávamad gómád índrá kr̥dhī́ dhíyaṃ jaritré vā́ja-ratnām 8.1.145.3 índra śréṣṭhāni dráviṇāni dhehi cíttiṃ dákṣasya subhagatvám asmé póṣaṃ rayīṇā́m áriṣṭiṃ tanū́nāṃ svādmā́naṃ vācás sudinatvám áhnām 8.1.145.4 bhúvas tvám indra bráhmaṇā mahā́n bhúvo víśveṣu sávaneṣu yajñíyaḥ bhúvo nr̥̄́(g)ṃś cyautnó víśvasmin bháre jyéṣṭhaś ca mántro viśva-carṣaṇe 8.1.145.5 índraṃ práṇayantaṃ vápur índra(gg)ṃ srávanta(g)ṃ savitā́ram índraṃ dadhātu śákras sukŕ̥taṣya lokám índraṃ manye pitáraṃ mātā́rañ ca 8.1.145.6 éndra sānasí(g)ṃ rayí(g)ṃ sajítvāna(g)ṃ sadāsáham[\*870] várṣiṣṭham ūtáye bhara [\*866] RV: harivaḥ [\*867] RV: svasti [\*868] RV: -hitam [\*869] 1984 edition: śámbhuḥ; 1946 edition, RV: śámbaḥ [\*870] RV, TS: sadāsáham; VMP: sadāsaham
+8.1.145.1 sám indra ṇo mánasā neṣi góbhiḥ sá(g)ṃ sūríbhir maghavanth[\*866] sá(gg)ṃ svastyā́[\*867] sáṃ bráhmaṇā devá-kr̥taṃ[\*868] yád ásti sáṃ devā́nā́(g)ṃ sumatyā́ yajñíyānām 8.1.145.2 ārā́c chátrum ápa bādhasva dūrám úgró yáś śámbaḥ[\*869] puruhūta téna asmé dhehi yávamad gómád índrá kr̥dhī́ dhíyaṃ jaritré vā́ja-ratnām 8.1.145.3 índra śréṣṭhāni dráviṇāni dhehi cíttiṃ dákṣasya subhagatvám asmé póṣaṃ rayīṇā́m áriṣṭiṃ tanū́nāṃ svādmā́naṃ vācás sudinatvám áhnām 8.1.145.4 bhúvas tvám indra bráhmaṇā mahā́n bhúvo víśveṣu sávaneṣu yajñíyaḥ bhúvo nr̥̄́(g)ṃś cyautnó víśvasmin bháre jyéṣṭhaś ca mántro viśva-carṣaṇe 8.1.145.5 índraṃ práṇayantaṃ vápur índra(gg)ṃ srávanta(g)ṃ savitā́ram índraṃ dadhātu śákras sukŕ̥taṣya lokám índraṃ manye pitáraṃ mātā́rañ ca 8.1.145.6 éndra sānasí(g)ṃ rayí(g)ṃ sajítvāna(g)ṃ sadāsáham[\*870] várṣiṣṭham ūtáye bhara [\*866] RV: harivaḥ [\*867] RV: svasti [\*868] RV: -hitam [\*869] 1984 edition: śámbhuḥ; 1946 edition, RV: śámbaḥ [\*870] RV, TS: sadāsáham; VMP: sadāsaham
 
 8.0.16 jujuṣāṇám asthur éka indro 'sme saptá ca
 
-8.1.146.1 ágne náya supáthā rāyé asmā́n víśvāni deva vayúnāni vidvā́n yuyodhy asmaj juhurāṇám éno bhū́yiṣṭhān te námá-úktíṃ vídhémá 8.1.146.2 prá vaś śukrā́ya bhānáve bharadhva(g)ṃ havyáṃ matíṃ cāgnáye súpūtam yó daívyāni mā́nuṣā janū́(g)ṃṣy antár víśvāni vidmánā jígāti 8.1.146.3 ácchā[\*871] gíro matáyo devayántīr agníṃ yanti dráviṇaṃ bhíkṣamāṇāḥ susaṃdŕ̥śa(g)ṃ suprátīka(gg)ṃ sváñcá(g)ṃ havyavā́ham[\*872] aratíṃ mā́nuṣāṇām 8.1.146.4 ágne tvám asmád yuyodhy ámīvā ánagnitrā abhyamanta kr̥ṣṭī́ḥ púnar asmábhyá(g)ṃ suvitā́ya deva kṣā́ṃ víśvebhir ajárebhir yajatra 8.1.146.5 ágne tváṃ pārayā návyo asmā́n svastíbhir áti durgā́ṇi víśvā pū́ś ca pr̥thvī́ bahulā́ na urvī́ bhávā tokā́ya tánayāya śáṃ yóḥ [\*871] RV: áchā; TB: ácchā [\*872] RV, TB: havyavā́ha; VMP: havyamā́ha
+8.1.146.1 ágne náya supáthā rāyé asmā́n víśvāni deva vayúnāni vidvā́n yuyodhy asmaj juhurāṇám éno bhū́yiṣṭhān te námá-úktíṃ vídhémá 8.1.146.2 prá vaś śukrā́ya bhānáve bharadhva(g)ṃ havyáṃ matíṃ cāgnáye súpūtam yó daívyāni mā́nuṣā janū́(g)ṃṣy antár víśvāni vidmánā jígāti 8.1.146.3 ácchā[\*871] gíro matáyo devayántīr agníṃ yanti dráviṇaṃ bhíkṣamāṇāḥ susaṃdŕ̥śa(g)ṃ suprátīka(gg)ṃ sváñcá(g)ṃ havyavā́ham[\*872] aratíṃ mā́nuṣāṇām 8.1.146.4 ágne tvám asmád yuyodhy ámīvā ánagnitrā abhyamanta kr̥ṣṭī́ḥ púnar asmábhyá(g)ṃ suvitā́ya deva kṣā́ṃ víśvebhir ajárebhir yajatra 8.1.146.5 ágne tváṃ pārayā návyo asmā́n svastíbhir áti durgā́ṇi víśvā pū́ś ca pr̥thvī́ bahulā́ na urvī́ bhávā tokā́ya tánayāya śáṃ yóḥ [\*871] RV: áchā; TB: ácchā [\*872] RV, TB: havyavā́ha; VMP: havyamā́ha
 
 8.1.147.1 prá kāravo mananā́ vacyámānā devadrī́cīṃ nayatha[\*873] devayántaḥ dakṣiṇāvā́ḍ vājínī prā́cy eti havír bháranty agnáye ghr̥tā́cī 8.1.147.2 ágna ā́ yāhi vītáye gr̥ṇānó havyádātaye ní hótā satsi barhíṣi 8.1.147.3 agním īḷe puróhitaṃ yajñásya devám r̥tvíjam hótāraṃ ratna-dhā́tamam 8.1.147.4 agníḥ pū́rvebhir r̥ṣibhir ī́ḍyo nū́tanir utá sá devā́ṃ éhá vakṣati 8.1.147.5 agnínā rayím aśnavat póṣam evá divé-dive yaśásaṃ vīrávattamam [\*873] RV: nayata
 
-8.1.148.1 ágne yáṃ yajñám adhvaráṃ viśvátaḥ paribhū́r ási sá íd devéṣu gacchati 8.1.148.2 agnír hótā kaví-kratus satyáś citrá-śravastamaḥ devó devébhir ā́g amat 8.1.148.3 agnír ŕ̥ṣiḥ pávamānaḥ pā́ñcajanyaḥ puróhitaḥ tám īmahe mahā-gayám 8.1.148.4 ágne pávasva svápā asmé várcas suvī́ryam dádhad rayíṃ máyi póṣam 8.1.148.5 agnír mūrdhā́ diváḥ kakút pátiḥ pr̥thivyā́ ayám apā́(g)ṃ rétā́(g)ṃsi jinvati 8.1.148.6 úd buddhyasvāgne práti jāgr̥hy enam iṣṭā-pūrté sá(g)ṃsr̥jethā mayáṃ ca púnaḥ kr̥ṇvá(gg)ṃs tvā pitáraṃ yúvānam anvā́tā́(g)ṃsīt tváyi tántum etám
+8.1.148.1 ágne yáṃ yajñám adhvaráṃ viśvátaḥ paribhū́r ási sá íd devéṣu gacchati 8.1.148.2 agnír hótā kaví-kratus satyáś citrá-śravastamaḥ devó devébhir ā́g amat 8.1.148.3 agnír ŕ̥ṣiḥ pávamānaḥ pā́ñcajanyaḥ puróhitaḥ tám īmahe mahā-gayám 8.1.148.4 ágne pávasva svápā asmé várcas suvī́ryam dádhad rayíṃ máyi póṣam 8.1.148.5 agnír mūrdhā́ diváḥ kakút pátiḥ pr̥thivyā́ ayám apā́(g)ṃ rétā́(g)ṃsi jinvati 8.1.148.6 úd buddhyasvāgne práti jāgr̥hy enam iṣṭā-pūrté sá(g)ṃsr̥jethā mayáṃ ca púnaḥ kr̥ṇvá(gg)ṃs tvā pitáraṃ yúvānam anvā́tā́(g)ṃsīt tváyi tántum etám
 
 8.0.17 śáṃ yór vīrávattamaṃ jinvati dvé ca
 
-8.1.149.1 ā́yātu devás sumánābhir ūtíbhir yamó havehá práyatābhir aktā́ ā́ sīdatā(g)ṃ suprayáte ha barhíṣy ū́rjāya jātyaí máma śatru-hátyai 8.1.149.2 yamé iva yátamāne yád aítaṃ prá vām bharan mā́nuṣā devayántaḥ ā́ sīdata(gg)ṃ svám u lokáṃ vídāne svāsasthé bhavatam índave naḥ 8.1.149.3 yamā́ya sóma(g)ṃ sunuta yamā́ya juhutā havíḥ yamá(g)ṃ ha yajñó gacchaty agní-dūto áraṃ-kr̥taḥ 8.1.149.4 yamā́ya ghr̥távad dhavír juhóta prá ca tiṣṭhata só no devéṣv ā́ yamad dīrghám ā́yuḥ prá jīváse 8.1.149.5 yamā́ya mádhumattama(g)ṃ rā́jñe havyáṃ juhotana idáṃ náma ŕ̥ṣibhyaḥ pūrvajébhyaḥ pū́rvebhyaḥ pathikŕ̥dbhyaḥ
+8.1.149.1 ā́yātu devás sumánābhir ūtíbhir yamó havehá práyatābhir aktā́ ā́ sīdatā(g)ṃ suprayáte ha barhíṣy ū́rjāya jātyaí máma śatru-hátyai 8.1.149.2 yamé iva yátamāne yád aítaṃ prá vām bharan mā́nuṣā devayántaḥ ā́ sīdata(gg)ṃ svám u lokáṃ vídāne svāsasthé bhavatam índave naḥ 8.1.149.3 yamā́ya sóma(g)ṃ sunuta yamā́ya juhutā havíḥ yamá(g)ṃ ha yajñó gacchaty agní-dūto áraṃ-kr̥taḥ 8.1.149.4 yamā́ya ghr̥távad dhavír juhóta prá ca tiṣṭhata só no devéṣv ā́ yamad dīrghám ā́yuḥ prá jīváse 8.1.149.5 yamā́ya mádhumattama(g)ṃ rā́jñe havyáṃ juhotana idáṃ náma ŕ̥ṣibhyaḥ pūrvajébhyaḥ pū́rvebhyaḥ pathikŕ̥dbhyaḥ
 
-8.1.150.1 yó 'sya kaúṣṭhya jágataḥ pā́rthivasyaíka idvaśī́ yamáṃ bhaṅgyaśravó gāya yó rā́jā anaparódhyaḥ 8.1.150.2 yamáṃ gā́ya bhaṅgyaśrávo yó rā́jā anaparódhyaḥ yénāpó nadyó dhanvāni yéna dyaúḥ pr̥thivī́ dr̥ḍhā́ 8.1.150.3 hiraṇya-kakṣyā́nth sudhúrān hiraṇyākṣā́n ayaś-śaphā́n áśvān anáśyato dānaṃ yamó rājā abhitíṣṭhati 8.1.150.4 yamó dādhāra pr̥thivī́ṃ yamó víśvam idáṃ jágat yamā́ya sárvam ít trasthe[\*874] yát prāṇád vāyú-rakṣitám 8.1.150.5 yáthā páñca yáthā ṣáḍ yathā́ páñcadaśárṣayaḥ yamáṃ yó vidyāth sá brūyād yathaíká ŕ̥ṣir vijā́nate [\*874] TA: trasthe; KS: tasthe; VMP: rasthe
+8.1.150.1 yó 'sya kaúṣṭhya jágataḥ pā́rthivasyaíka idvaśī́ yamáṃ bhaṅgyaśravó gāya yó rā́jā anaparódhyaḥ 8.1.150.2 yamáṃ gā́ya bhaṅgyaśrávo yó rā́jā anaparódhyaḥ yénāpó nadyó dhanvāni yéna dyaúḥ pr̥thivī́ dr̥ḍhā́ 8.1.150.3 hiraṇya-kakṣyā́nth sudhúrān hiraṇyākṣā́n ayaś-śaphā́n áśvān anáśyato dānaṃ yamó rājā abhitíṣṭhati 8.1.150.4 yamó dādhāra pr̥thivī́ṃ yamó víśvam idáṃ jágat yamā́ya sárvam ít trasthe[\*874] yát prāṇád vāyú-rakṣitám 8.1.150.5 yáthā páñca yáthā ṣáḍ yathā́ páñcadaśárṣayaḥ yamáṃ yó vidyāth sá brūyād yathaíká ŕ̥ṣir vijā́nate [\*874] TA: trasthe; KS: tasthe; VMP: rasthe
 
 8.1.151.1 tríkadrukebhiḥ pátati[\*875] ṣáḍ urvī́r ékam íd br̥hát gāyatrī́ triṣṭúp[\*876] chándā́(g)ṃsi sárvā tā́ yamá ā́hitā 8.1.151.2 áhar-ahar náyamāno gā́m áśvaṃ púruṣaṃ jágat vaívasvato ná tr̥pyati páñcabhir mā́navair yamáḥ 8.1.151.3 vaívasvate vívicyante yáme rā́jani te janā́ḥ yé cehá satyénécchante yá u cā́nr̥ta-vādináḥ 8.1.151.4 té rājann ihá vívicyante 'thā́yanti[\*877] tvām úpa devā́(g)ṃś ca yé namasyánti brā́hmaṇā(g)ṃś cāpacítyati 8.1.151.5 yásmin vr̥kṣé supalāśé devaís saṃpíbate yamáḥ átrā no viś-pátiḥ pitā́ purāṇā́[\*878] ánu venati 8.1.151.6 yamó dādhāra pr̥thivī́ṃ yamó dyā́m utá sū́ryaḥ[\*879] yamás sárva-mr̥tyus te náḥ[\*880] prāṇā́nāṃ vāyūnā́m [\*875] RV patati; TA: pátati [\*876] RV: triṣṭúp gāyatrī́ [\*877] Text: yantit [\*878] RV: purāṇā́ṃ [\*879] KS: sūryam [\*880] cf. VMP 6.19.1: stenáḥ instead of te náḥ
 
-8.0.18 pathikŕ̥dbhyo vijānaté ínuvenati dvé ca
+8.0.18 pathikŕ̥dbhyo vijānaté ínuvenati dvé ca
 
 8.1.152.1 námas súte nirr̥te víśvarūpe 'yas-máyaṃ ví cr̥tā bandhám etám yaména tváṃ yamyā saṃvidānóttamán nā́kam ádhi rohayemám 8.1.152.2 yát te devī́ nír̥r̥tir ābabándha dā́ma grīvā́sv avicartyám idáṃ te tád ví ṣyāmy ā́yuṣo ná mádhyād áthā jīváḥ pitúm addhi prámuktaḥ 8.1.152.3 yásyāste asyā́ḥ krūrá āsáñ juhómy eṣā́ṃ bandhā́nām avasárjanāya bhū́mir íti tvā jánā vidúr nírr̥tir íti tvāháṃ pári veda viśvátaḥ 8.1.152.4 ásunvantam áyajamānam iccha stenásyetyā́ṃ táskarasyā́nveṣi anyám asmád iccha sā́ ta ityā́ námo devi nirr̥te túbhyam astu 8.1.152.5 devī́m aháṃ nírr̥tiṃ vándamānaḥ pitéva putráṃ dasaye vácobhiḥ víśvasya yā́ jā́yamānasya véda śíraś-śiraḥ práti sūrī́ vícaṣte 8.1.152.6 nivéśanas saṃgámano vásūnāṃ víśvā rūpā́bhícaṣṭe śácībhiḥ durgā́narātīr ápānuda vīrá-patnī 8.1.152.7 yaména yamy ā́yuṣā sáṃvídānā́[\*881] pitéva putrám abhírakṣatan naḥ 8.1.152.8 námas te nírr̥taye ghána-tejāya tásmaí vísr̥ja bándhanāt 8.1.152.9 yáma naya tvá(g)ṃ savitā́ devá uttamā́n ánīke abhírocaya yāyinā́m 8.1.152.10 vásavaḥ prathamó devátānā(g)ṃ so 'sya prajā́ṃ paśū́n pāhi 8.1.152.11 áto devébhyaḥ paśúbhir yó vaí vásavas svásty astu 8.1.152.12 sahasrākṣó vā́ ayám agníḥ pitaro devátānām 8.1.152.13 vásūn yátra vásavo bhūtā́nā́ṃ pā́layanti tásmā ánya-vasubhyaḥ [\*881] 1984 edition: sáṃvídhānā́; 1946 edition, : sáṃvídānā́
 
@@ -4664,7 +4664,7 @@ táṃ no garuḍaḥ pracodáyāt
 
 8.0.20 kr̥tā́ny edhi catvā́ri ca
 
-8.1.155.1 pī́vonnā(g)ṃ[\*887] rayi-vŕ̥dhas sumedhā́ś śvetás siṣakti niyútām abhiśrī́ḥ té vāyáve sámanaso ví tasthur víśvén náras svapatyā́ni cakruḥ 8.1.155.2 rāyé ínú yáṃ jájñátū ródasī[\*888] ubhé rāyé devī́ dhiṣáṇā dhāti devám ádhā[\*889] vāyúṃ niyútas saścata svā́ utá śvetáṃ vásudhitiṃ nireké[\*890] 8.1.155.3 ā́ vāyo bhūṣa śucipā úpa nas sahásraṃ te niyúto viśva-vāra úpo te ándho mádyam ayāmi yásya deva dadhiṣé pūrva-péyam 8.1.155.4 prá yā́bhir yā́si dāśvā́(g)ṃsam ácchā niyúdbhir vāyav iṣṭáye duroṇé ní no rayí(g)ṃ subhójasaṃ yuvehá ni vīrávad[\*891] gávyam áśviyaṃ ca rā́dhaḥ 8.1.155.5 prá vāyúm ácchā br̥hatī́ manīṣā́ br̥hád-rayiṃ viśvávārā(g)ṃ[\*892] rathaprā́m dutádyāmā niyútaḥ pátyamānaḥ kavíḥ kavím iyakṣasi prayajyo [\*887] RV: pī́voannāṃ [\*888] RV: ródasīme [\*889] RV: ádha [\*890] VMP follows TB [\*891] RV: yuvasva ní vīrám replaces yuvehá ni vīrávad [\*892] RV: viśvávāraṃ; TB: viśvávārāṃ
+8.1.155.1 pī́vonnā(g)ṃ[\*887] rayi-vŕ̥dhas sumedhā́ś śvetás siṣakti niyútām abhiśrī́ḥ té vāyáve sámanaso ví tasthur víśvén náras svapatyā́ni cakruḥ 8.1.155.2 rāyé ínú yáṃ jájñátū ródasī[\*888] ubhé rāyé devī́ dhiṣáṇā dhāti devám ádhā[\*889] vāyúṃ niyútas saścata svā́ utá śvetáṃ vásudhitiṃ nireké[\*890] 8.1.155.3 ā́ vāyo bhūṣa śucipā úpa nas sahásraṃ te niyúto viśva-vāra úpo te ándho mádyam ayāmi yásya deva dadhiṣé pūrva-péyam 8.1.155.4 prá yā́bhir yā́si dāśvā́(g)ṃsam ácchā niyúdbhir vāyav iṣṭáye duroṇé ní no rayí(g)ṃ subhójasaṃ yuvehá ni vīrávad[\*891] gávyam áśviyaṃ ca rā́dhaḥ 8.1.155.5 prá vāyúm ácchā br̥hatī́ manīṣā́ br̥hád-rayiṃ viśvávārā(g)ṃ[\*892] rathaprā́m dutádyāmā niyútaḥ pátyamānaḥ kavíḥ kavím iyakṣasi prayajyo [\*887] RV: pī́voannāṃ [\*888] RV: ródasīme [\*889] RV: ádha [\*890] VMP follows TB [\*891] RV: yuvasva ní vīrám replaces yuvehá ni vīrávad [\*892] RV: viśvávāraṃ; TB: viśvávārāṃ
 
 8.1.156.1 ā́ no niyúdbhiś śatínībhir adhvará(g)ṃ sahasríṇībhir úpa yāhi yajñám vā́yo asmín havíṣi mādayasva yūyáṃ pāta svastíbhis sádā naḥ 8.1.156.2 vā́yo śatá(g)ṃ hárīṇāṃ yuvásva póṣyāṇām utá vā te sahasríṇo rátha ā́ yātu pā́jasā 8.1.156.3 prá yā́ vā́jaṃ ná héṣantaṃ perúm ásyasy arjuni r̥dūdáreṇa sákhyā saceya yó mā ná ríṣyed dharyaśva pītáḥ 8.1.156.4 prakramyātha[\*893] ū́rdhvaṃ púruṣa-jo vivéśa prájāsu vr̥tyā́ya ásūn dadāti so 'ham asmín yájāni sámāpātu 8.1.156.5 yo mātaríśvā víyaj jātó[\*894] 'ṃśako vr̥to hūyáte yásya satá(g)ṃ sametu 8.1.156.6 marútaḥ paramātmā́ páramā gatíḥ páraṃ bráhma páraṃ yógam paramātmā́naṃ manye ajáraṃ yo 'gnir ahám ánnaṃ vāyáve 8.1.156.7 marúto gaṇā́nāṃ prathamás saptádhānāṃ mūrdhā́ vāyo ányam ajára(g)ṃ śriyam hotāraṃ vaí ráyan tvā́hur ágne havyáṃ marúdbhyaḥ [\*893] Text: prakramyādha [\*894] 1984 edition: viyajñātó instead of víyaj jātó
 
@@ -4672,19 +4672,19 @@ táṃ no garuḍaḥ pracodáyāt
 
 8.1.157.1[\*895] adbhyás tírodhā́jāyata táva vaiśravaṇás sadā tírodhehi sapatnā́n no yé ápo áśnánti kecaná 8.1.157.2 tvāṣṭrī́ṃ māyā́ṃ vaiśravaṇó ráthá(g)ṃ sahasra-vándhuram puruścakrá(g)ṃ sáhasrāśvam ā́sthāyā́yāhi no balím 8.1.157.3 yásmai bhūtā́ni balím ā́vahanti dhánaṃ gā́vo hásti híraṇyam áśvā́n ásāma sumataú yajñíyasya śríyaṃ bíbhrató ínna-mukhīṃ virā́jam 8.1.157.4 sudarśané ca krauñcé ca maināgé ca mahā́-girau satá dvāṭṭā́ra-gamantā́ sa(g)ṃhā́ryaṃ nágaraṃ táva 8.1.157.5 ítí mantrā́ḥ. kálpo 'ta ūrdhvám 8.1.157.6 yádi báli(g)ṃ háred dhiraṇya-nābháye vitudáye kauberā́yāyáṃ baliḥ [\*895] All of 8.1.157 is a continuous quote from TA 1.31.1-2 only.
 
-8.1.158.1 sárvá-bhū́tā́dhípátáyé nama ity áthá bálí(g)ṃ hŕ̥tvópatiṣṭheta kṣatráṃ kṣatráṃ vaiśravaṇó brā́hmáṇā vaya(gg)ṃ smáḥ 8.1.158.2 námas te astu mā́ mā hi(g)ṃsīr ásmā́t právíśyā́nnam addhītī́ áthá tám ágním ādadhītá yásmínn étát kármá prayuñjītá 8.1.158.3 tiródhā bhū́s tiródhā bhúvaḥ tiródhās[\*896] svas tiródhā bhū́r bhúvas svaḥ 8.1.158.4 sárvéṣā́ṃ lókā́nā́m ā́dhípátye sīdety áthá tám ágnim indhītá yásmínn étát kármá prayuñjītá tiródhā bhū́s svā́hā 8.1.158.5 tiródhā bhúvas svā́hā tiródhā svas svāhā tiródhā bhū́r bhúvas svas svāhā yásmínn ásyá kā́lé sárvā́ ā́hútī́r hútā bhaveyúḥ [\*896] VMP: tiródhā, corrected to tiródhās, the version in TA.
+8.1.158.1 sárvá-bhū́tā́dhípátáyé nama ity áthá bálí(g)ṃ hŕ̥tvópatiṣṭheta kṣatráṃ kṣatráṃ vaiśravaṇó brā́hmáṇā vaya(gg)ṃ smáḥ 8.1.158.2 námas te astu mā́ mā hi(g)ṃsīr ásmā́t právíśyā́nnam addhītī́ áthá tám ágním ādadhītá yásmínn étát kármá prayuñjītá 8.1.158.3 tiródhā bhū́s tiródhā bhúvaḥ tiródhās[\*896] svas tiródhā bhū́r bhúvas svaḥ 8.1.158.4 sárvéṣā́ṃ lókā́nā́m ā́dhípátye sīdety áthá tám ágnim indhītá yásmínn étát kármá prayuñjītá tiródhā bhū́s svā́hā 8.1.158.5 tiródhā bhúvas svā́hā tiródhā svas svāhā tiródhā bhū́r bhúvas svas svāhā yásmínn ásyá kā́lé sárvā́ ā́hútī́r hútā bhaveyúḥ [\*896] VMP: tiródhā, corrected to tiródhās, the version in TA.
 
-8.1.159.1 ápí brā́hmaṇa-mukhīnā́s tásmínn áhnáḥ kā́lé prayuñjītá páras suptá-jánā́d vepí mā́ smá prámā́dyántam ādhyāpáyét[\*897] 8.1.159.2 sárvā́rthās siddhyanté yá evaṃ vedá kṣúdhyánn ídam ajānátā́ṃ sárvā́thā́ na siddhyanté[\*898] 8.1.159.3 yás te vighā́tuko bhrātā́ mámā́ntár hr̥daye śrítáḥ tásmā imám agra-píṇḍaṃ juhomi sá me 'rthān mā́ vívadhīn máyi svā́hā[\*899] 8.1.159.4 rājādhirājā́ya prasahya-sāhíne námo vayáṃ vaiśravaṇā́ya kurmahe sá me kā́mān kā́ma-kā́māya máhyaṃ kāmeśvaró vaiśravaṇó dadātu[\*900] 8.1.159.5 kuberā́ya vaiśravaṇā́ya mahā-rājā́ya námaḥ[\*901] 8.1.159.6 rāyás póṣāyā́yuṣā tvā nidhī́śo bhrā́tr̥vyāṇāṃ mahásāṃ cā́dhipatyai[\*902] 8.1.159.7 miśrá-vāsasaḥ kauberakā́ rakṣo-rājéna préṣitāḥ grā́ma(g)ṃ sá-jānayo gacchántīchánto paridā́kŕ̥tā́n 8.1.159.8 etā́n ghnataitā́n gr̥hṇītéty ayáṃ bráhmaṇas putráḥ tā́n agníḥ páryasarat tā́n índras tā́n bŕ̥haspátiḥ tā́n aháṃ veda brāhmaṇáḥ pramr̥śatáḥ kūṭa-dantā́n vikeśā́n lambana-stanā́n [\*897] TA 1.31.5 only (not in VC) [\*898] TA 1.31.5 only (not in VC) [\*899] TA 1.31.5-6 only (VC p. 771) [\*900] TA 1.31.6 only (VC p. 821) [\*901] TA 1.31.6 only (VC p. 328) [\*902] In VC pp. 824-825, there are two columns of rāyas poṣ... but no match to this verse.
+8.1.159.1 ápí brā́hmaṇa-mukhīnā́s tásmínn áhnáḥ kā́lé prayuñjītá páras suptá-jánā́d vepí mā́ smá prámā́dyántam ādhyāpáyét[\*897] 8.1.159.2 sárvā́rthās siddhyanté yá evaṃ vedá kṣúdhyánn ídam ajānátā́ṃ sárvā́thā́ na siddhyanté[\*898] 8.1.159.3 yás te vighā́tuko bhrātā́ mámā́ntár hr̥daye śrítáḥ tásmā imám agra-píṇḍaṃ juhomi sá me 'rthān mā́ vívadhīn máyi svā́hā[\*899] 8.1.159.4 rājādhirājā́ya prasahya-sāhíne námo vayáṃ vaiśravaṇā́ya kurmahe sá me kā́mān kā́ma-kā́māya máhyaṃ kāmeśvaró vaiśravaṇó dadātu[\*900] 8.1.159.5 kuberā́ya vaiśravaṇā́ya mahā-rājā́ya námaḥ[\*901] 8.1.159.6 rāyás póṣāyā́yuṣā tvā nidhī́śo bhrā́tr̥vyāṇāṃ mahásāṃ cā́dhipatyai[\*902] 8.1.159.7 miśrá-vāsasaḥ kauberakā́ rakṣo-rājéna préṣitāḥ grā́ma(g)ṃ sá-jānayo gacchántīchánto paridā́kŕ̥tā́n 8.1.159.8 etā́n ghnataitā́n gr̥hṇītéty ayáṃ bráhmaṇas putráḥ tā́n agníḥ páryasarat tā́n índras tā́n bŕ̥haspátiḥ tā́n aháṃ veda brāhmaṇáḥ pramr̥śatáḥ kūṭa-dantā́n vikeśā́n lambana-stanā́n [\*897] TA 1.31.5 only (not in VC) [\*898] TA 1.31.5 only (not in VC) [\*899] TA 1.31.5-6 only (VC p. 771) [\*900] TA 1.31.6 only (VC p. 821) [\*901] TA 1.31.6 only (VC p. 328) [\*902] In VC pp. 824-825, there are two columns of rāyas poṣ... but no match to this verse.
 
 8.0.22 ayáṃ balir bhaveyúś cā́dhipatyai páñca ca
 
-8.1.160.1 stuhí śrutáṃ garta-sádaṃ yúvānaṃ mr̥gáṃ ná bhīmám upahatnúm ugrám mr̥ḍā́ jaritré rudra stávāno anyáṃ te asmán ní vapantu sénāḥ 8.1.160.2 pári ṇo rudrásya hetír vr̥ṇaktu pári tveṣásya durmatír aghāyóḥ áva sthirā́ maghávadbhyas tanuṣva mī́ḍhvas tokā́ya tánayāya mr̥ḍaya 8.1.160.3 mī́ḍhuṣṭama śívatama[\*903] śivó nas sumánā bhava paramé vr̥kṣá ā́yudhaṃ nidhā́ya kŕ̥ttiṃ vásāna ā́ cara pínākaṃ bíbhradā́ gahi 8.1.160.4 árhan bibharṣi sā́yakāni dhánvā́rhan niṣkáṃ yajatáṃ viśvá-rūpam árhann idáṃ dayase víśvam ábbhuvaṃ[\*904] ná vā́ ójīyo rudra tvád asti 8.1.160.5 tvám agne rudró ásuro mahó divás tvá(g)ṃ śárdho mā́rutaṃ pr̥kṣá īśiṣe tváṃ vā́tair aruṇaír yāsi śaṃgayás tváṃ pūṣā́[\*905] vidhatáḥ pāsi nú tmánā [\*903] VMP: śívatamaś; TS: śívatama [\*904] RV: ábhvaṃ [\*905] Text: pūṃṣā́
+8.1.160.1 stuhí śrutáṃ garta-sádaṃ yúvānaṃ mr̥gáṃ ná bhīmám upahatnúm ugrám mr̥ḍā́ jaritré rudra stávāno anyáṃ te asmán ní vapantu sénāḥ 8.1.160.2 pári ṇo rudrásya hetír vr̥ṇaktu pári tveṣásya durmatír aghāyóḥ áva sthirā́ maghávadbhyas tanuṣva mī́ḍhvas tokā́ya tánayāya mr̥ḍaya 8.1.160.3 mī́ḍhuṣṭama śívatama[\*903] śivó nas sumánā bhava paramé vr̥kṣá ā́yudhaṃ nidhā́ya kŕ̥ttiṃ vásāna ā́ cara pínākaṃ bíbhradā́ gahi 8.1.160.4 árhan bibharṣi sā́yakāni dhánvā́rhan niṣkáṃ yajatáṃ viśvá-rūpam árhann idáṃ dayase víśvam ábbhuvaṃ[\*904] ná vā́ ójīyo rudra tvád asti 8.1.160.5 tvám agne rudró ásuro mahó divás tvá(g)ṃ śárdho mā́rutaṃ pr̥kṣá īśiṣe tváṃ vā́tair aruṇaír yāsi śaṃgayás tváṃ pūṣā́[\*905] vidhatáḥ pāsi nú tmánā [\*903] VMP: śívatamaś; TS: śívatama [\*904] RV: ábhvaṃ [\*905] Text: pūṃṣā́
 
-8.1.161.1 ā́ vo rā́jānam adhvarásya rudrá(g)ṃ hótāra(g)ṃ sátya-yája(g)ṃ ródasyoḥ agníṃ purā́ tanayitnór acíttād dhíraṇya-rūpam ávase kr̥ṇudhvam 8.1.161.2 námas te rudra manyáva utó ta íṣave námaḥ námas te astu dhánvane bāhúbhyām utá te námaḥ 8.1.161.3 yā́ ta íṣuś śivátamā śiváṃ babhū́va te dhánuḥ śivā́ śaravyā́ yā́ táva táyā no rudra mr̥ḍaya 8.1.161.4 rúdram anyáṃ bahutó hutaṃ vr̥ṣabháṃ námas te astu tán me astu bāhúbhyāṃ vītáye 8.1.161.5 try-ambakaṃ yajāmahe sugandhíṃ[\*906] puṣṭi-várdhanam urvārukám iva bándhanān mr̥tyór mukṣīya mā́mŕ̥tāt 8.1.161.6 ī́śānas sárva-lokānā́ṃ tryambakas sárva-vidyānā́m ná dvitīyo bhavódbhavāya 8.1.161.7 ī́śa ī́śitre bhū́r bhúvas súvar ī́śāya lokā́nām bhīmā́ya vāmadevā́ya námaḥ [\*906] RV: sugándhiṃ; TS: sugandhíṃ
+8.1.161.1 ā́ vo rā́jānam adhvarásya rudrá(g)ṃ hótāra(g)ṃ sátya-yája(g)ṃ ródasyoḥ agníṃ purā́ tanayitnór acíttād dhíraṇya-rūpam ávase kr̥ṇudhvam 8.1.161.2 námas te rudra manyáva utó ta íṣave námaḥ námas te astu dhánvane bāhúbhyām utá te námaḥ 8.1.161.3 yā́ ta íṣuś śivátamā śiváṃ babhū́va te dhánuḥ śivā́ śaravyā́ yā́ táva táyā no rudra mr̥ḍaya 8.1.161.4 rúdram anyáṃ bahutó hutaṃ vr̥ṣabháṃ námas te astu tán me astu bāhúbhyāṃ vītáye 8.1.161.5 try-ambakaṃ yajāmahe sugandhíṃ[\*906] puṣṭi-várdhanam urvārukám iva bándhanān mr̥tyór mukṣīya mā́mŕ̥tāt 8.1.161.6 ī́śānas sárva-lokānā́ṃ tryambakas sárva-vidyānā́m ná dvitīyo bhavódbhavāya 8.1.161.7 ī́śa ī́śitre bhū́r bhúvas súvar ī́śāya lokā́nām bhīmā́ya vāmadevā́ya námaḥ [\*906] RV: sugándhiṃ; TS: sugandhíṃ
 
-8.0.23 vídhatáḥ pāsi sú tmánāmŕ̥tāc catvā́ri ca
+8.0.23 vídhatáḥ pāsi sú tmánāmŕ̥tāc catvā́ri ca
 
-8.1.162.1 kánikradaj janúṣam svasti-dā́ viśás-pátiḥ 8.1.162.2 suparṇo 'si garútmān tri-vŕ̥tte śíro gāyatráṃ cákṣus stóma ātmā́ sā́ma te tanū́r vāmadevyáṃ br̥had-rathantaré pakṣaú yajñāyajñíyaṃ púcchaṃ chándā(g)ṃsy áṅgāni dhíṣṇiyāś śaphā́ yájū́(g)ṃṣi nā́ma 8.1.162.3 suparṇo 'si garútmān dívaṃ gaccha súvaḥ pata 8.1.162.4 havíṣmatīr imā́ ā́po havíṣmān devó adhvaró havíṣmā(g)ṃ ā́ vivāsati havíṣmā(g)ṃ astu sū́ryaḥ 8.1.162.5 agnér vó 'panna-gr̥hasya sádasi sādayāmi sumnā́ya sumninīs sumné mā dhattendrāgniyór bhāgadhéyīs stha mitrā́-váruṇayor bhāgadhéyīs stha víśveṣāṃ devā́nāṃ bhāgadhéyīs stha yajñé jāgr̥ta 8.1.162.6 bhū́r asi bhū́ḥ prátiṣṭhityai 8.1.162.7 dhvajáṃ prátiṣṭhāpayāmí 8.1.162.8 jayā́ya námaḥ atyucchritā́ya námaḥ
+8.1.162.1 kánikradaj janúṣam svasti-dā́ viśás-pátiḥ 8.1.162.2 suparṇo 'si garútmān tri-vŕ̥tte śíro gāyatráṃ cákṣus stóma ātmā́ sā́ma te tanū́r vāmadevyáṃ br̥had-rathantaré pakṣaú yajñāyajñíyaṃ púcchaṃ chándā(g)ṃsy áṅgāni dhíṣṇiyāś śaphā́ yájū́(g)ṃṣi nā́ma 8.1.162.3 suparṇo 'si garútmān dívaṃ gaccha súvaḥ pata 8.1.162.4 havíṣmatīr imā́ ā́po havíṣmān devó adhvaró havíṣmā(g)ṃ ā́ vivāsati havíṣmā(g)ṃ astu sū́ryaḥ 8.1.162.5 agnér vó 'panna-gr̥hasya sádasi sādayāmi sumnā́ya sumninīs sumné mā dhattendrāgniyór bhāgadhéyīs stha mitrā́-váruṇayor bhāgadhéyīs stha víśveṣāṃ devā́nāṃ bhāgadhéyīs stha yajñé jāgr̥ta 8.1.162.6 bhū́r asi bhū́ḥ prátiṣṭhityai 8.1.162.7 dhvajáṃ prátiṣṭhāpayāmí 8.1.162.8 jayā́ya námaḥ atyucchritā́ya námaḥ
 
 8.1.163.1 dhanyā́ya námaḥ  
 8.1.163.2 dhvajā́ya námaḥ  
@@ -4809,33 +4809,33 @@ táṃ no garuḍaḥ pracodáyāt
 
 8.0.25 vyānā́ya svā́hā nivekṣyaté svā́hā nipádyamānāya svā́hā suptā́ya svā́hā vīkṣiṣyaté svā́hottíṣṭhate svā́hā caṅkramitā́ya svā́hā karóti tásmai svā́hā catvā́ri ca
 
-8.1.173.1 ā́-go-dā́nāt páṭhed idáṃ brāhmīyáṃ bráhma-nirmitam sūktáṃ tát pāramātmíkam ātmā́ devā́nām ájaro 'mareśaḥ[\*911] 8.1.173.2 sáṃphullāgré puṇḍarīké níviṣṭas tālā́rdhā́yā́mó[\*912] rakta-netráḥ śaṅkhá-spháṭíká-saṅkāśás téṣā́ṃ dévā́nā́m antar āsī́d antarātmā́ 8.1.173.3 ajitó devó yakṣā́ṇāṃ vidyā́dharāṇā́ṃ gandharvāṇā́m antarātmā́ brahmaṇaś cāntarātmā́ brāhmīkó raudriká udānakás sa manuṣyā́ṇāṃ raukmó rukmó vā 8.1.173.4 áṅgúṣṭhá-mā́tró hŕ̥dáyé sanniviṣṭás tásthúṣā́m antarātmā́ agnír ā́viṣṭo yád rūpáṃ tásya pravā́ asi sá jīva ity abhíśasyate [\*911] Full verse for pratīka ā-go-dānāt. Note full verse comes after, not before, the pratīka. [\*912] Text: tālā́rthā́yā́mó
+8.1.173.1 ā́-go-dā́nāt páṭhed idáṃ brāhmīyáṃ bráhma-nirmitam sūktáṃ tát pāramātmíkam ātmā́ devā́nām ájaro 'mareśaḥ[\*911] 8.1.173.2 sáṃphullāgré puṇḍarīké níviṣṭas tālā́rdhā́yā́mó[\*912] rakta-netráḥ śaṅkhá-spháṭíká-saṅkāśás téṣā́ṃ dévā́nā́m antar āsī́d antarātmā́ 8.1.173.3 ajitó devó yakṣā́ṇāṃ vidyā́dharāṇā́ṃ gandharvāṇā́m antarātmā́ brahmaṇaś cāntarātmā́ brāhmīkó raudriká udānakás sa manuṣyā́ṇāṃ raukmó rukmó vā 8.1.173.4 áṅgúṣṭhá-mā́tró hŕ̥dáyé sanniviṣṭás tásthúṣā́m antarātmā́ agnír ā́viṣṭo yád rūpáṃ tásya pravā́ asi sá jīva ity abhíśasyate [\*911] Full verse for pratīka ā-go-dānāt. Note full verse comes after, not before, the pratīka. [\*912] Text: tālā́rthā́yā́mó
 
 8.0.26 ā́-go-dā́nāt páṭhed aṣṭaú ca
 
-8.1.174.1 ómāsaś carṣaṇī-dhr̥to víśve devāsa ā́ gata dāśvā́ṃso dāśúṣas sutám 8.1.174.2 víśve devā́so aptúras sutám ā́ gaṃta tū́rṇayaḥ usrā́ iva svásarāṇi 8.1.174.3 víśve devā́so asrídha[\*913] éhi māyāso adrúhaḥ médhaṃ juṣanta váhnayaḥ 8.1.174.4 pāvakā́ nas sárasvatī vā́jebhir vājínīvatī yajñáṃ vaṣṭu dhiyā́vasuḥ 8.1.174.5 codayitrī́ sūnŕ̥tānāṃ cétantī sumatīnā́m yajñáṃ dadhe sáraśvatī 8.1.174.6 mahó árṇas sárasvatī prá cetayati ketúnā dhiyo víśvā ví rājati [\*913] RV: asrídha; MS: asridhā. Note VMP=RV, not MS.
+8.1.174.1 ómāsaś carṣaṇī-dhr̥to víśve devāsa ā́ gata dāśvā́ṃso dāśúṣas sutám 8.1.174.2 víśve devā́so aptúras sutám ā́ gaṃta tū́rṇayaḥ usrā́ iva svásarāṇi 8.1.174.3 víśve devā́so asrídha[\*913] éhi māyāso adrúhaḥ médhaṃ juṣanta váhnayaḥ 8.1.174.4 pāvakā́ nas sárasvatī vā́jebhir vājínīvatī yajñáṃ vaṣṭu dhiyā́vasuḥ 8.1.174.5 codayitrī́ sūnŕ̥tānāṃ cétantī sumatīnā́m yajñáṃ dadhe sáraśvatī 8.1.174.6 mahó árṇas sárasvatī prá cetayati ketúnā dhiyo víśvā ví rājati [\*913] RV: asrídha; MS: asridhā. Note VMP=RV, not MS.
 
 8.0.27 sárasvatī dvé ca
 
 8.1.175.1 rā́trī vy akhyad āyatī́ purutrā́ devyā 1 'kṣábhiḥ[\*914] víśvā ádhi śríyo 'dhita 8.1.175.2 órv aprā ámartyā niváto devyū1dvátaḥ jyótiṣā bādhate támaḥ 8.1.175.3 nír u svásāram askr̥toṣásaṃ devyā́yatī́ ápéd u hāsate támaḥ 8.1.175.4 sā́ no adyá yásyā vayáṃ ní te yā́mann ávikṣmahi vr̥kṣé ná vasatíṃ váyaḥ 8.1.175.5 ní grā́māso avikṣata ní padváṃto ní pakṣíṇaḥ ní śyenā́saś cid arthínaḥ [\*914] RV: devy 1 kṣabhiḥ; TB: devy akṣabhiḥ
 
-8.1.176.1 yāváyā vr̥kyaṃ[\*915] 1 vŕ̥kaṃ yaváya stenám ūrmye áthā nas sutárā bhava 8.1.176.2 úpa mā pépiśat támaḥ kr̥ṣṇáṃ vyaktam asthita úṣa r̥ṇéva yātaya 8.1.176.3 úpa te gā́[\*916] ivā́karaṃ vr̥ṇīṣvá duhitar divaḥ rā́tri stómaṃ ná jigyúṣe 8.1.176.4[\*917] ā́ rātri pā́rthivaṃ rájaḥ pitúr aprāyi[\*918] dhā́mabhiḥ divás sádāṃsi br̥hatī́ ví tiṣṭhasa ā́ tveṣáṃ vartate támaḥ 8.1.176.5 yé te rātrī nr̥cákṣaso yuktā́so[\*919] navatír náva aśī́tis saṃtv[\*920] aṣṭā́ utó te sapta sáptatīḥ 8.1.176.6 rā́trīṃ prá padye janánīṃ sarvá-bhūta-nivéśanīm bhadrā́ṃ bhagávatīṃ kr̥ṣṇā́ṃ viśvásya jagató niśām 8.1.176.7 saṃveśinī́ṃ[\*921] saṃyaminī́ṃ[\*922] grahá-nakṣatra-mā́linīm prápanno 'hám śivāṃ rātrī́ṃ bhadré pāram aśī́mahi bhadré pāram aśī́mahy óṃ námaḥ [\*915] Text: vr̥kyāṃ [\*916] VMP: vā́; RV, TB, etc: gā́ [\*917] Verses 8.1.176.4-7 correspond to verses 4.2.1-4 of the R̥g Veda Khila, the “Rātrī Khila”. Verses 8.1.176.4-5 also correspond to AV 19.47.1 and 19.47.3 respectively. In Coburn's Devi Māhātmya, p. 265, he says that the sole variant between RVKh and AV is the AV's reading of draṣṭāro for yuktāso. However in Whitney's Atharva Veda Saṃhitā, vol. 2, p. 975, he indicates another variant is AV's reading of santi for santu. [\*918] VMP: pitáraḥ prā́yu; AV, RVKh: pitúr aprāyi [\*919] AV: draṣṭāro [\*920] AV: santi [\*921] RVKh: veśanī́ṃ [\*922] RVKh: saṃyamanī́ṃ
+8.1.176.1 yāváyā vr̥kyaṃ[\*915] 1 vŕ̥kaṃ yaváya stenám ūrmye áthā nas sutárā bhava 8.1.176.2 úpa mā pépiśat támaḥ kr̥ṣṇáṃ vyaktam asthita úṣa r̥ṇéva yātaya 8.1.176.3 úpa te gā́[\*916] ivā́karaṃ vr̥ṇīṣvá duhitar divaḥ rā́tri stómaṃ ná jigyúṣe 8.1.176.4[\*917] ā́ rātri pā́rthivaṃ rájaḥ pitúr aprāyi[\*918] dhā́mabhiḥ divás sádāṃsi br̥hatī́ ví tiṣṭhasa ā́ tveṣáṃ vartate támaḥ 8.1.176.5 yé te rātrī nr̥cákṣaso yuktā́so[\*919] navatír náva aśī́tis saṃtv[\*920] aṣṭā́ utó te sapta sáptatīḥ 8.1.176.6 rā́trīṃ prá padye janánīṃ sarvá-bhūta-nivéśanīm bhadrā́ṃ bhagávatīṃ kr̥ṣṇā́ṃ viśvásya jagató niśām 8.1.176.7 saṃveśinī́ṃ[\*921] saṃyaminī́ṃ[\*922] grahá-nakṣatra-mā́linīm prápanno 'hám śivāṃ rātrī́ṃ bhadré pāram aśī́mahi bhadré pāram aśī́mahy óṃ námaḥ [\*915] Text: vr̥kyāṃ [\*916] VMP: vā́; RV, TB, etc: gā́ [\*917] Verses 8.1.176.4-7 correspond to verses 4.2.1-4 of the R̥g Veda Khila, the “Rātrī Khila”. Verses 8.1.176.4-5 also correspond to AV 19.47.1 and 19.47.3 respectively. In Coburn's Devi Māhātmya, p. 265, he says that the sole variant between RVKh and AV is the AV's reading of draṣṭāro for yuktāso. However in Whitney's Atharva Veda Saṃhitā, vol. 2, p. 975, he indicates another variant is AV's reading of santi for santu. [\*918] VMP: pitáraḥ prā́yu; AV, RVKh: pitúr aprāyi [\*919] AV: draṣṭāro [\*920] AV: santi [\*921] RVKh: veśanī́ṃ [\*922] RVKh: saṃyamanī́ṃ
 
 8.0.28 arthínas sáptatīś catvā́ri ca
 
-8.1.177.1 hiraṇya-garbhá ā́po ha yát prájāpate 8.1.177.2 sá veda putráḥ pitára(g)ṃ sá mātára(g)ṃ sá sūnúr bhuvat sá bhuvat púnar-maghaḥ sá dyā́m aúrṇod antárikṣa(g)ṃ sá súvas sá víśvā bhúvo abhavat sá ā́ bhavat 8.1.177.3 sá pratnaván návīyasā́gne dyumnéna saṃyátā[\*923] br̥hát tatantha bhānúnā 8.1.177.4 ní kā́vyā vedhásaś[\*924] śáśvatas kar háste dádhāno náryā purū́ṇi agnír bhuvad rayipátī rayīṇā́(g)ṃ satrā́ cakrāṇó amŕ̥tāni víśvā 8.1.177.5 híraṇya-pāṇim ūtáye savitā́ram úpa hvaye sá céttā devátā padám 8.1.177.6 vāmám adyá savitar vāmám u śvó divé-dive vāmám asmábhya(g)ṃ sāvīḥ vāmásya hí kṣáyasya deva bhū́rer ayā́ dhiyá vāma-bhā́jas syama 8.1.177.7 báḍ itthā́ párvatānāṃ khidráṃ bibharṣi pr̥thiví prá yā́ bhūmi pravatvati mahnā́ jinóṣi mahini[\*925] [\*923] The 1946 and 1984 editions of the VMP text here insert a footnote that reads: údutyáṃ citrám, which is the only part missing in an otherwise continuous quote from TS 2.2.12. Keith's translation for this pratīka (his TS 2.2.12f) is: “The radiant.” [\*924] Text: vethásaś [\*925] VMP divides this verse making the second line the first line of chapter 178. The numbering is adjusted so that the complete verse comes at the end of chapter 177.
+8.1.177.1 hiraṇya-garbhá ā́po ha yát prájāpate 8.1.177.2 sá veda putráḥ pitára(g)ṃ sá mātára(g)ṃ sá sūnúr bhuvat sá bhuvat púnar-maghaḥ sá dyā́m aúrṇod antárikṣa(g)ṃ sá súvas sá víśvā bhúvo abhavat sá ā́ bhavat 8.1.177.3 sá pratnaván návīyasā́gne dyumnéna saṃyátā[\*923] br̥hát tatantha bhānúnā 8.1.177.4 ní kā́vyā vedhásaś[\*924] śáśvatas kar háste dádhāno náryā purū́ṇi agnír bhuvad rayipátī rayīṇā́(g)ṃ satrā́ cakrāṇó amŕ̥tāni víśvā 8.1.177.5 híraṇya-pāṇim ūtáye savitā́ram úpa hvaye sá céttā devátā padám 8.1.177.6 vāmám adyá savitar vāmám u śvó divé-dive vāmám asmábhya(g)ṃ sāvīḥ vāmásya hí kṣáyasya deva bhū́rer ayā́ dhiyá vāma-bhā́jas syama 8.1.177.7 báḍ itthā́ párvatānāṃ khidráṃ bibharṣi pr̥thiví prá yā́ bhūmi pravatvati mahnā́ jinóṣi mahini[\*925] [\*923] The 1946 and 1984 editions of the VMP text here insert a footnote that reads: údutyáṃ citrám, which is the only part missing in an otherwise continuous quote from TS 2.2.12. Keith's translation for this pratīka (his TS 2.2.12f) is: “The radiant.” [\*924] Text: vethásaś [\*925] VMP divides this verse making the second line the first line of chapter 178. The numbering is adjusted so that the complete verse comes at the end of chapter 177.
 
-8.1.178.1 stómāsas tvā vicāriṇi práti ṣṭobhanty aktúbhiḥ prá yā́ vā́jaṃ ná héṣantaṃ perúm ásyasy arjuni 8.1.178.2 r̥dūdáreṇa sákhyā saceya yó mā ná ríṣyed dhary-aśva pītáḥ ayáṃ yás sómo nyádhāyy asmé tásmā índraṃ pratíram emy áccha 8.1.178.3 ā́pānta-manyus tr̥pála-prabharmā dhúniś śímīvāñ chárumā(g)ṃ r̥jīṣī́ sómo víśvāny atasā́ vánāni nā́rvā́g índraṃ pratimā́nāni debhuḥ 8.1.178.4 prá suvānás sóma r̥ta-yúś ciketéndrāya bráhma jamádagnir árcann vŕ̥ṣāyantā́si śávasas turásyā́ntár yaccha gr̥ṇaté dhartráṃ dŕ̥(g)ṃha 8.1.178.5 sa-bā́dhas te mádaṃ ca śuṣmayáṃ ca bráhma náro brahma-kŕ̥tas saparyan arkó vā yát turáte sóma-cakṣās tátréd índro dadhate pr̥tsú[\*926] turyā́m[\*927] [\*926] Text: pr̥thsú [\*927] VMP divides this verse making the second line the first line of chapter 179. The numbering is adjusted so that the complete verse comes at the end of chapter 178.
+8.1.178.1 stómāsas tvā vicāriṇi práti ṣṭobhanty aktúbhiḥ prá yā́ vā́jaṃ ná héṣantaṃ perúm ásyasy arjuni 8.1.178.2 r̥dūdáreṇa sákhyā saceya yó mā ná ríṣyed dhary-aśva pītáḥ ayáṃ yás sómo nyádhāyy asmé tásmā índraṃ pratíram emy áccha 8.1.178.3 ā́pānta-manyus tr̥pála-prabharmā dhúniś śímīvāñ chárumā(g)ṃ r̥jīṣī́ sómo víśvāny atasā́ vánāni nā́rvā́g índraṃ pratimā́nāni debhuḥ 8.1.178.4 prá suvānás sóma r̥ta-yúś ciketéndrāya bráhma jamádagnir árcann vŕ̥ṣāyantā́si śávasas turásyā́ntár yaccha gr̥ṇaté dhartráṃ dŕ̥(g)ṃha 8.1.178.5 sa-bā́dhas te mádaṃ ca śuṣmayáṃ ca bráhma náro brahma-kŕ̥tas saparyan arkó vā yát turáte sóma-cakṣās tátréd índro dadhate pr̥tsú[\*926] turyā́m[\*927] [\*926] Text: pr̥thsú [\*927] VMP divides this verse making the second line the first line of chapter 179. The numbering is adjusted so that the complete verse comes at the end of chapter 178.
 
 8.1.179.1 váṣaṭ te viṣṇav āsá ā́ kr̥ṇomi tán me juṣasva śipi-viṣṭa havyám várdhantu tvā suṣṭutáyo gíro me yūyáṃ pāta svastíbhis sádā naḥ 8.1.179.2 prá tát te adyá śipi-viṣṭa nā́māryáś śa(g)ṃsāmi vayúnāni vidvā́n táṃ tvā gr̥ṇāmi tavásam átavīyān kṣáyantam asyá rájasaḥ parāké 8.1.179.3 kím ít te viṣṇo paricákṣyaṃ bhūt prá yád vavakṣé śipi-viṣṭó asmi mā́ várpo asmád ápa gūha etád yád anyá-rūpas samithé babhū́tha 8.1.179.4 ágne dā́ daśúṣe rayíṃ vīrávantaṃ párīṇasaṃ śiśīhí nas sūnumátaḥ 8.1.179.5 dā́ no agne śatíno dā́s sahasríṇo duró ná vā́ja(gg)ṃ śrútyā ápā vr̥dhi prā́cī dyā́vā-pr̥thivī́ bráhmaṇā kr̥dhi súvarṇá śukrám uṣáso ví didyutuḥ
 
-8.1.180.1 agnír dā dráviṇaṃ vīrá-peśā agnír ŕ̥ṣiṃ yás sahásrā sanóti agnír diví havyám ā́ ta tanāgnér dhā́māni víbhr̥tā purutrā́ 8.1.180.2 mā́ no márdhīr ā́ tū́ bhara 8.1.180.3 ghr̥táṃ ná pūtáṃ tanū́r arepā́ś śúci híraṇyam tát te rukmó ná rocata svadhāvaḥ 8.1.180.4 ubhé suścandra sarpíṣo dárvī śrīṇīṣa āsáni utó na útpupūryā ukthéṣu śávásás páta íṣa(gg)ṃ stotŕ̥bhya ā́ bhara 8.1.180.5 vā́yo śatá(g)ṃ hárīṇāṃ yuvásva póṣyāṇām utá vā te sahasríṇo rátha ā́ yātu pā́jasā 8.1.180.6 prá yā́bhir yā́si dāśvā́(g)ṃsam ácchā niyúdbhir vāyav iṣṭáye duroṇé ní no rayí(g)ṃ subhójasaṃ yuvehá ní vīrávad gávyam áśviyaṃ ca rā́dhaḥ 8.1.180.7 revátīr nas sadha-mā́da índre santu tuví-vājāḥ kṣumánto yā́bhir mádema 8.1.180.8 revā́(g)ṃ íd revátas stotā́ syā́t tvā́vato maghónaḥ préd u harivas śrutásya
+8.1.180.1 agnír dā dráviṇaṃ vīrá-peśā agnír ŕ̥ṣiṃ yás sahásrā sanóti agnír diví havyám ā́ ta tanāgnér dhā́māni víbhr̥tā purutrā́ 8.1.180.2 mā́ no márdhīr ā́ tū́ bhara 8.1.180.3 ghr̥táṃ ná pūtáṃ tanū́r arepā́ś śúci híraṇyam tát te rukmó ná rocata svadhāvaḥ 8.1.180.4 ubhé suścandra sarpíṣo dárvī śrīṇīṣa āsáni utó na útpupūryā ukthéṣu śávásás páta íṣa(gg)ṃ stotŕ̥bhya ā́ bhara 8.1.180.5 vā́yo śatá(g)ṃ hárīṇāṃ yuvásva póṣyāṇām utá vā te sahasríṇo rátha ā́ yātu pā́jasā 8.1.180.6 prá yā́bhir yā́si dāśvā́(g)ṃsam ácchā niyúdbhir vāyav iṣṭáye duroṇé ní no rayí(g)ṃ subhójasaṃ yuvehá ní vīrávad gávyam áśviyaṃ ca rā́dhaḥ 8.1.180.7 revátīr nas sadha-mā́da índre santu tuví-vājāḥ kṣumánto yā́bhir mádema 8.1.180.8 revā́(g)ṃ íd revátas stotā́ syā́t tvā́vato maghónaḥ préd u harivas śrutásya
 
-8.0.29 pŕ̥thívís sápáryán vídidyutuś ca rā́dháś catvā́ri ca
+8.0.29 pŕ̥thívís sápáryán vídidyutuś ca rā́dháś catvā́ri ca
 
 8.1.181.1 viśva-jíte dhana-jíte svar-jíte satrā-jíte nr̥-jíta urvarā-jíte aśva-jíte go-jíte ab-jíte bharéndrāya sómaṃ yajatā́ya haryatám 8.1.181.2 abhibhúve 'bhibhaṃgā́ya vanvaté 'ṣālhāya sáhamānāya vedháse tuvigráye váhnaye duṣṭárītave satrā-sā́he náma índrāya vocata 8.1.181.3 satrā-sāhó jana-bhakṣó janaṃ-saháś cyavano yudhmó ánu jóṣam ukṣitáḥ vr̥taṃ-cayás sáhurir vikṣvāritá[\*928] índrasya vocaṃ prá kr̥tā́ni vīryā 8.1.181.4 anānudó vr̥ṣabhó dódhato vadhó gaṃbhīrá r̥ṣvó ásamaṣṭa-kāvyaḥ radhra-codáś śnáthano vīlitás pr̥thúr índras suyajñá uṣásas svar janat 8.1.181.5 yajñéna gātúm aptúro vividrire dhíyo hinvānā́ uśíjo manīṣíṇaḥ abhisvárā niṣádā gā́ avasyáva índre hinvānā́ dráviṇāny āśata [\*928] Text: ikṣvāritá
 
-8.1.182.1 índra śréṣṭhāni dráviṇāni dhéhi cíttiṃ dákṣasya subhagatvám asmé póṣaṃ rayīṇā́m áriṣṭiṃ tanū́nāṃ svādmā́naṃ vācás sudinatvám áhnām 8.1.182.2 trí-kadrukeṣu mahiṣó yávāśiraṃ tuvi-śúṣmas tr̥pátsómam apibad víṣṇunā sutáṃ yáthā́vaśat sá īṃ mamāda máhi kárma kártave mahā́m urúṃ saínaṃ saścad devó deváṃ satyám índraṃ satyá índuḥ 8.1.182.3 ádha tvíṣīmāṃ[\*929] abhyójasā kríviṃ yudhā́bhavad ā́ ródasī apr̥ṇad asya majmánā prá vāvr̥dhe ádhattānyáṃ jaṭháre prém aricyata saínaṃ saścad devó devám satyám índraṃ[\*930] satyá índuḥ 8.1.182.4 sākáṃ jātáḥ krátunā sākám ójasā vavakṣitha sākáṃ vr̥ddhó vīryais sāsahír mŕ̥dho vícarṣaṇiḥ dā́tā rā́dhas stuvaté kā́myaṃ vásu saínaṃ sáścad devó devám satyám índraṃ[\*931] satyá índuḥ 8.1.182.5 táva tyán náryaṃ[\*932] nr̥tó 'pa indra prathamáṃ pūrvyáṃ diví pravā́cyaṃ kr̥tám yád devásya śávasā prā́riṇā ásuṃ riṇáṃn apáḥ bhuvad víśvam abhy ā́devam ójasā vidā́d ū́rjaṃ śatá-kratu vidā́d íṣam [\*929] Text: tvíṣīṃmāṃ [\*930] VMP omits saścad devó devám satyám índraṃ, which is in RV, and has = in its place in the text. [\*931] VMP omits devó devám satyám índraṃ, which is in RV, and has = in its place in the text. [\*932] Text: nárya
+8.1.182.1 índra śréṣṭhāni dráviṇāni dhéhi cíttiṃ dákṣasya subhagatvám asmé póṣaṃ rayīṇā́m áriṣṭiṃ tanū́nāṃ svādmā́naṃ vācás sudinatvám áhnām 8.1.182.2 trí-kadrukeṣu mahiṣó yávāśiraṃ tuvi-śúṣmas tr̥pátsómam apibad víṣṇunā sutáṃ yáthā́vaśat sá īṃ mamāda máhi kárma kártave mahā́m urúṃ saínaṃ saścad devó deváṃ satyám índraṃ satyá índuḥ 8.1.182.3 ádha tvíṣīmāṃ[\*929] abhyójasā kríviṃ yudhā́bhavad ā́ ródasī apr̥ṇad asya majmánā prá vāvr̥dhe ádhattānyáṃ jaṭháre prém aricyata saínaṃ saścad devó devám satyám índraṃ[\*930] satyá índuḥ 8.1.182.4 sākáṃ jātáḥ krátunā sākám ójasā vavakṣitha sākáṃ vr̥ddhó vīryais sāsahír mŕ̥dho vícarṣaṇiḥ dā́tā rā́dhas stuvaté kā́myaṃ vásu saínaṃ sáścad devó devám satyám índraṃ[\*931] satyá índuḥ 8.1.182.5 táva tyán náryaṃ[\*932] nr̥tó 'pa indra prathamáṃ pūrvyáṃ diví pravā́cyaṃ kr̥tám yád devásya śávasā prā́riṇā ásuṃ riṇáṃn apáḥ bhuvad víśvam abhy ā́devam ójasā vidā́d ū́rjaṃ śatá-kratu vidā́d íṣam [\*929] Text: tvíṣīṃmāṃ [\*930] VMP omits saścad devó devám satyám índraṃ, which is in RV, and has = in its place in the text. [\*931] VMP omits devó devám satyám índraṃ, which is in RV, and has = in its place in the text. [\*932] Text: nárya
 
 8.0.30 dráviṇāny āśatāpá ékañ ca
 
@@ -5077,11 +5077,11 @@ Bhágávác-chátā́ṣṭákám
 8.3.2.1 śrī-dévyai svā́hā  
 8.3.2.2 jñāna-rūpā́yai svā́hā  
 8.3.2.3 sukha-dā́yai svā́hā  
-8.3.2.4 sutŕ̥ptikāyai svā́hā  
+8.3.2.4 sutŕ̥ptikāyai svā́hā  
 8.3.2.5 púṣṭi-pradāyai svā́hā  
 8.3.2.6 mahā́-lákṣmyai svā́hā  
 8.3.2.7 lakṣmī́-pū́rvāyai svā́hā  
-8.3.2.8 abhivŕ̥ddhi-dāyai svā́hā  
+8.3.2.8 abhivŕ̥ddhi-dāyai svā́hā  
 8.3.2.9 pramoda-sambhavā́yai svā́hā  
 8.3.2.10 lakṣmī́ṃ-bharāyai svā́hā
 
@@ -5096,7 +5096,7 @@ Bhágávác-chátā́ṣṭákám
 8.3.3.9 udváhāyai svā́hā  
 8.3.3.10 satyákā́yai svā́hā
 
-8.3.4.1 puṇyātmá-hŕ̥dayāvāsāyai svā́hā  
+8.3.4.1 puṇyātmá-hŕ̥dayāvāsāyai svā́hā  
 8.3.4.2 púṇyá-vákṣá-sthálā́láyāyai svā́hā  
 8.3.4.3 puṇyá-netrā́yai svā́hā  
 8.3.4.4 puṇyá-dā́tryai svā́hā  
@@ -5156,7 +5156,7 @@ Bhágávác-chátā́ṣṭákám
 8.3.9.1 vibhū́tyai svā́hā  
 8.3.9.2 háṃsa-vāhinyai svā́hā  
 8.3.9.3 prahlādínyai svā́hā  
-8.3.9.4 prakŕ̥tyai svā́hā  
+8.3.9.4 prakŕ̥tyai svā́hā  
 8.3.9.5 cid-rūpā́yai svā́hā  
 8.3.9.6 cítta-vāsinyai svā́hā  
 8.3.9.7 sarvāyuṣā́ṇā́m-ā́yur-me pāhi svā́hā  
@@ -5167,7 +5167,7 @@ Bhágávác-chátā́ṣṭákám
 8.3.10.1 dhārā́ṅgyai[\*936] svā́hā  
 8.3.10.2 prayojaná-karāyai svā́hā  
 8.3.10.3 pradhāna-kā́riṇyai svā́hā  
-8.3.10.4 samŕ̥ddhyai svā́hā  
+8.3.10.4 samŕ̥ddhyai svā́hā  
 8.3.10.5 púṇya-vardhinyai svā́hā  
 8.3.10.6 śrī-vaíṣṇávyai svā́hā  
 8.3.10.7 jayā́yai svā́hā  
@@ -5193,7 +5193,7 @@ Máhī́-śátā́ṣṭákám
 8.4.1.2 kamálāvāsāyai svā́hā  
 8.4.1.3 kañja-netrā́yai svā́hā  
 8.4.1.4 mátyai svā́hā  
-8.4.1.5 dhŕ̥tyai svā́hā  
+8.4.1.5 dhŕ̥tyai svā́hā  
 8.4.1.6 viśokā́yai svā́hā  
 8.4.1.7 haríṇyai svā́hā  
 8.4.1.8 paúṣṇyai svā́hā  
@@ -5213,8 +5213,8 @@ Máhī́-śátā́ṣṭákám
 
 8.4.3.1 lóka-rūpāyai svā́hā  
 8.4.3.2 upasaṃhitā́yai svā́hā  
-8.4.3.3 prakŕ̥tyai svā́hā  
-8.4.3.4 vikŕ̥tyai svā́hā  
+8.4.3.3 prakŕ̥tyai svā́hā  
+8.4.3.4 vikŕ̥tyai svā́hā  
 8.4.3.5 viśva-rūpā́yai svā́hā  
 8.4.3.6 víśva-sādhinyai svā́hā  
 8.4.3.7 dharítryai svā́hā  
@@ -5242,7 +5242,7 @@ Máhī́-śátā́ṣṭákám
 8.4.5.7 citta-rūpíṇyai svā́hā  
 8.4.5.8 ahaṅkārá-rū́piṇyai svā́hā  
 8.4.5.9 bhūta-pañcáká-rū́pāyai svā́hā  
-8.4.5.10 pŕ̥thvyai svā́hā
+8.4.5.10 pŕ̥thvyai svā́hā
 
 8.4.6.1 sāgara-rūpíṇyai svā́hā  
 8.4.6.2 ambhúdhi-vardhinyai svā́hā  
@@ -5286,7 +5286,7 @@ Máhī́-śátā́ṣṭákám
 8.4.9.6 abdhí-mékhalāyai svā́hā  
 8.4.9.7 iṣṭa-pradā́yai svā́hā  
 8.4.9.8 yajñā́ṅgyai svā́hā  
-8.4.9.9 prakŕ̥tyai svā́hā  
+8.4.9.9 prakŕ̥tyai svā́hā  
 8.4.9.10 íṣṭa-sādhinyai svā́hā
 
 8.4.10.1 ātmám-bhárā́yai svā́hā  
@@ -5327,7 +5327,7 @@ Máhī́-śátā́ṣṭákám
 
 8.1.197.1 deva-rājā́ya vidmáhe vajra-hastā́ya dhīmahi tán naś śakraḥ pracodáyāt 8.1.197.2 ruda-netrā́ya vidmáhe śakti-hastā́ya dhīmahi tán no vahniḥ pracodáyāt 8.1.197.3 vaivasvatā́ya vidmáhe daṇḍa-hastā́ya dhīmahi tán no yamaḥ pracodáyāt 8.1.197.4 niśā-carā́ya vidmáhe khaḍga-hastā́ya dhīmahi tán no nirr̥tiḥ pracodáyāt 8.1.197.5 sudhīśvarā́ya vidmáhe pāśa-hastā́ya dhīmahi tán no varuṇaḥ pracodáyāt 8.1.197.6 jagat-prāṇā́ya vidmáhe yaṣṭi-hastā́ya dhīmahi tán no vāyuḥ pracodáyāt 8.1.197.7 rāja-rājā́ya vidmáhe dhanādhyakṣyā́ya dhīmahi tán nas somaḥ pracodáyāt 8.1.197.8 ruda-sakhā́ya vidmáhe vaiśravaṇā́ya dhīmahi tán naḥ kuberaḥ pracodáyāt 8.1.197.9 yakṣeśvarā́ya vidmáhe gadā-hastā́ya dhīmahi tán no yakṣaḥ pracodáyāt[\*951] [\*951] mahā́-devā́ya vidmáhe śūla-hastā́ya dhīmahi tán naś śivaḥ pracodáyāt
 
-8.0.32 prácodáyāt tán no ha(g)ṃsaḥ pracodáyāt kŕ̥ṣṇáḥ prácodáyād dántíḥ prácodáyād dhíyo yó naḥ prácodáyāc chrī́-bhū́táḥ prácodáyāt tán no varuṇaḥ prácodáyād aṣṭaú ca
+8.0.32 prácodáyāt tán no ha(g)ṃsaḥ pracodáyāt kŕ̥ṣṇáḥ prácodáyād dántíḥ prácodáyād dhíyo yó naḥ prácodáyāc chrī́-bhū́táḥ prácodáyāt tán no varuṇaḥ prácodáyād aṣṭaú ca
 
 8.1.198.1 námo bráhmaṇe námo ástv agnáye námaḥ pr̥thivyaí náma óṣadhībhyaḥ námo vācé námo vācás-pátaye námo víṣṇave br̥haté karomi 8.1.198.2 óṃ śā́ntiś śā́ntiś śā́ntiḥ
 
@@ -5335,14 +5335,14 @@ Máhī́-śátā́ṣṭákám
 
 8.1.199.1 tác chaṃ yór[\*952] ā́ vr̥ṇīmahe gātúṃ yajñā́ya gātúṃ yajñá-pataye daívī svastír astu naḥ svastír mā́nuṣebhyaḥ ūrdhváṃ jigātu bheṣajám, śáṃ no astu dvi-páde śaṃ catus-pade, óṃ śā́ntiś śā́ntiś śā́ntiḥ [\*952] RVKh: chaṃyyor
 
-8.0.34 tác chaṃyór ā́ vŕ̥ṇī́máhe náva
+8.0.34 tác chaṃyór ā́ vŕ̥ṇī́máhe náva
 
-8.1.200.1 námo vācé yā́ coditā́ yā́ cā́nūditā tásyai vācé námo námo vācé námo vācás-pátaye náma ŕ̥ṣibhyo mantra-kŕ̥dbhyo mántra-patibhyo mā́ mā́m ŕ̥ṣayo mantra-kŕ̥to mantra-pátayaḥ párādur mā́hám ŕ̥ṣīn mantra-kŕ̥to mantra-patīs párādāṃ vaiśvadevī́ṃ vā́cam udyāsa(g)ṃ śivā́m ádastāṃ júṣṭāṃ devébhyaś śárma me dyaúś śárma pr̥thivī́ śárma víśvam idáṃ jágat śárma candráś ca sū́ryaś ca śárma brahma-prajā-patī́ 8.1.200.2 bhūtáṃ vadiṣye bhúvanaṃ vadiṣye téjo vadiṣye yáśo vadiśye tápo vadiṣye bráhma vadiṣye satyáṃ vadiṣye tásmā ahám idám upastáraṇam úpastr̥ṇa upastáraṇaṃ me prajā́yai paśūnā́ṃ bhūyād upastáraṇam aháṃ prajā́yai paśūnā́ṃ bhūyāsaṃ prā́ṇāpānau mr̥tyór mā pātaṃ prā́ṇāpānau mā́ mā hāsiṣṭaṃ mádhu maniṣye mádhu janiṣye mádhu vakṣyāmi mádhu vadiṣyāmi mádhumatīṃ devébhyo vā́cam udyāsa(g)ṃ śúśrūṣéṇyāṃ manuṣyebhyas táṃ mā devā́ avantu śobhā́yai pitáró ínu madantu óṃ śā́ntiś śā́ntiś śā́ntiḥ
+8.1.200.1 námo vācé yā́ coditā́ yā́ cā́nūditā tásyai vācé námo námo vācé námo vācás-pátaye náma ŕ̥ṣibhyo mantra-kŕ̥dbhyo mántra-patibhyo mā́ mā́m ŕ̥ṣayo mantra-kŕ̥to mantra-pátayaḥ párādur mā́hám ŕ̥ṣīn mantra-kŕ̥to mantra-patīs párādāṃ vaiśvadevī́ṃ vā́cam udyāsa(g)ṃ śivā́m ádastāṃ júṣṭāṃ devébhyaś śárma me dyaúś śárma pr̥thivī́ śárma víśvam idáṃ jágat śárma candráś ca sū́ryaś ca śárma brahma-prajā-patī́ 8.1.200.2 bhūtáṃ vadiṣye bhúvanaṃ vadiṣye téjo vadiṣye yáśo vadiśye tápo vadiṣye bráhma vadiṣye satyáṃ vadiṣye tásmā ahám idám upastáraṇam úpastr̥ṇa upastáraṇaṃ me prajā́yai paśūnā́ṃ bhūyād upastáraṇam aháṃ prajā́yai paśūnā́ṃ bhūyāsaṃ prā́ṇāpānau mr̥tyór mā pātaṃ prā́ṇāpānau mā́ mā hāsiṣṭaṃ mádhu maniṣye mádhu janiṣye mádhu vakṣyāmi mádhu vadiṣyāmi mádhumatīṃ devébhyo vā́cam udyāsa(g)ṃ śúśrūṣéṇyāṃ manuṣyebhyas táṃ mā devā́ avantu śobhā́yai pitáró ínu madantu óṃ śā́ntiś śā́ntiś śā́ntiḥ
 
 8.0.35 námo vācé catvā́ri
 
 8.1.201.1 śáṃ no mitráś śáṃ váruṇaḥ śáṃ no bhavatv aryamā́  
-śáṃ na índro bŕ̥haspátiḥ śáṃ no víṣṇur urukramáḥ  
+śáṃ na índro bŕ̥haspátiḥ śáṃ no víṣṇur urukramáḥ  
 8.1.201.2 námo brahmaṇe  
 8.1.201.3 námas te vāyo  
 8.1.201.4 tvám evá pratyákṣaṃ bráhmāsi  
@@ -5355,20 +5355,20 @@ Máhī́-śátā́ṣṭákám
 8.1.201.11 ávatu vaktā́ram  
 8.1.201.12 óṃ śā́ntiś śántiś śā́ntiḥ
 
-8.0.36 satyáṃ vadiṣyāmi páñca ca 8.1.202.1 śáṃ no vā́taḥ pavatāṃ mātaríśvā[\*953] śáṃ nas tapatu sū́ryaḥ 8.1.202.2 áhāni śáṃ bhavantu naś śá(g)ṃ rā́triḥ práti dhīyatām 8.1.202.3 śám uṣā́ no vyucchatu śám ādityá údetu naḥ 8.1.202.4 śivā́ naś śántamā bhava sumr̥ḍīkā́ sárasvatī mā́ te vyoma saṃdŕ̥śi 8.1.202.5 íḍāyai vā́stv asi vā́stumád vāstumánto bhūyāsma mā́ vā́stoś cith sma hy avāstús sá bhuyād yo 'smān dveṣṭi yáñ ca vayáṃ dviṣmáḥ 8.1.202.6 pratiṣṭhā́si pratiṣṭhā́vanto bhūyāsma mā́ pratiṣṭhā́yāś cith sma hy apratiṣṭhás sá bhūyād yo 'smān dveṣṭi yáñ ca vayáṃ dviṣmáḥ 8.1.202.7 ā́ vāta vāhi bheṣajáṃ ví vāta vāhi yád rápaḥ tvá(g)ṃ hí viśvá-bheṣajo devā́nāṃ dūtá ī́yase 8.1.202.8 dvā́v imaú vā́tau vāta ā́ síndhor ā́ parāvátaḥ dákṣaṃ me[\*954] anyá ā vā́tu párānyó vātu yád rápaḥ[\*955] [\*953] VS omits [\*954] RV: te [\*955] VMP divides this verse making the second line the first line of chapter 203. The numbering is adjusted so that the complete verse comes at the end of chapter 202.
+8.0.36 satyáṃ vadiṣyāmi páñca ca 8.1.202.1 śáṃ no vā́taḥ pavatāṃ mātaríśvā[\*953] śáṃ nas tapatu sū́ryaḥ 8.1.202.2 áhāni śáṃ bhavantu naś śá(g)ṃ rā́triḥ práti dhīyatām 8.1.202.3 śám uṣā́ no vyucchatu śám ādityá údetu naḥ 8.1.202.4 śivā́ naś śántamā bhava sumr̥ḍīkā́ sárasvatī mā́ te vyoma saṃdŕ̥śi 8.1.202.5 íḍāyai vā́stv asi vā́stumád vāstumánto bhūyāsma mā́ vā́stoś cith sma hy avāstús sá bhuyād yo 'smān dveṣṭi yáñ ca vayáṃ dviṣmáḥ 8.1.202.6 pratiṣṭhā́si pratiṣṭhā́vanto bhūyāsma mā́ pratiṣṭhā́yāś cith sma hy apratiṣṭhás sá bhūyād yo 'smān dveṣṭi yáñ ca vayáṃ dviṣmáḥ 8.1.202.7 ā́ vāta vāhi bheṣajáṃ ví vāta vāhi yád rápaḥ tvá(g)ṃ hí viśvá-bheṣajo devā́nāṃ dūtá ī́yase 8.1.202.8 dvā́v imaú vā́tau vāta ā́ síndhor ā́ parāvátaḥ dákṣaṃ me[\*954] anyá ā vā́tu párānyó vātu yád rápaḥ[\*955] [\*953] VS omits [\*954] RV: te [\*955] VMP divides this verse making the second line the first line of chapter 203. The numbering is adjusted so that the complete verse comes at the end of chapter 202.
 
 8.1.203.1 yád adó vāta te gr̥he 'mr̥tasya nidhír hitáḥ táto no dehi jīváse táto no dhehi bheṣajám 8.1.203.2 táto no máha ā́vaha vā́ta ā́ vātu bheṣajám śaṃbhū́r mayobhū́r nó hr̥dé prá ṇa ā́yū(g)ṃṣi tāriṣat 8.1.203.3 índrasya gr̥ho 'si táṃ tvā prápadye ságus sā́śvaḥ sahá yán me ásti téna 8.1.203.4 bhū́ḥ prápadye bhuvaḥ prápadye súvaḥ prápadye bhū́r bhúvas súvaḥ prápadye vāyúṃ prápadyé ínārtāṃ devátāṃ prápadyé 'śmānam ākhaṇáṃ prápadye prajā́-pater brahma-kośáṃ bráhma prápadya óṃ prápadye 8.1.203.5 antárikṣaṃ ma urv antaraṃ br̥hád agnáyaḥ párvatāś ca yáyā vā́tas svastyā́ svastimā́n táyā svastyā́ svastimā́n asāni 8.1.203.6 prā́ṇāpānau mr̥tyór mā pātaṃ prā́ṇāpānau mā́ mā hāsiṣṭaṃ 8.1.203.7 máyi medhā́ṃ máyi[\*956] prajā́ṃ máyy agnís téjo dadhātu máyi medhā́ṃ máyi prajā́ṃ máyī́ndra indriyáṃ dadhātu máyi medhā́ṃ máyi prajā́ṃ máyi sū́ryo bhrā́jo dadhātu [\*956] TS omits
 
-8.1.204.1 dyubhír aktúbhiḥ pári pātam asmā́n áriṣṭebhir aśvinā saúbhagebhiḥ tán no mitró váruṇo māmahantām áditis síndhuḥ pr̥thivī́ utá dyaúḥ 8.1.204.2 káyā naś citrá ā́ bhuvad ūtī́ sadā́vr̥dhas sákhā káyā śáciṣṭhayāvr̥tā́ 8.1.204.3 kás tvā satyó mádānāṃ má(g)ṃhiṣṭho mathsad[\*957] ándhasaḥ dr̥ḍhā́ cid ārúje vásu 8.1.204.4 abhī́ ṣú ṇas sákhīnām avitā́ jaritr̥̄ṇā́m śatáṃ bhavāsy ūtíbhiḥ 8.1.204.5 váyas suparṇā́ úpa sedur índraṃ priyá-medhā ŕ̥ṣayo nā́dhamānāḥ ápa dhvāntám ūrṇuhí pūrdhí cákṣur mumugdhy asmān nidháyeva baddhā́n [\*957] RV: matsad
+8.1.204.1 dyubhír aktúbhiḥ pári pātam asmā́n áriṣṭebhir aśvinā saúbhagebhiḥ tán no mitró váruṇo māmahantām áditis síndhuḥ pr̥thivī́ utá dyaúḥ 8.1.204.2 káyā naś citrá ā́ bhuvad ūtī́ sadā́vr̥dhas sákhā káyā śáciṣṭhayāvr̥tā́ 8.1.204.3 kás tvā satyó mádānāṃ má(g)ṃhiṣṭho mathsad[\*957] ándhasaḥ dr̥ḍhā́ cid ārúje vásu 8.1.204.4 abhī́ ṣú ṇas sákhīnām avitā́ jaritr̥̄ṇā́m śatáṃ bhavāsy ūtíbhiḥ 8.1.204.5 váyas suparṇā́ úpa sedur índraṃ priyá-medhā ŕ̥ṣayo nā́dhamānāḥ ápa dhvāntám ūrṇuhí pūrdhí cákṣur mumugdhy asmān nidháyeva baddhā́n [\*957] RV: matsad
 
 8.1.205.1 śáṃ no devī́r abhíṣṭaya āpo bhavantu pītáye śáṃ yór abhí sravantu naḥ 8.1.205.2 ī́śānā vā́ryāṇāṃ kṣáyantīś carṣaṇīnā́m apó yācāmi bheṣajám 8.1.205.3 sumitrā́ na ā́pa óṣadhayas santu durmitrā́s tásmai bhūyāsur yo 'smān dveṣṭi yáṃ ca vayáṃ dviṣmáḥ 8.1.205.4 ā́po hí ṣṭhā́ mayo-bhúvas tā́ na ūrjé dadhātana mahé ráṇāya cákṣase 8.1.205.5 yó vaś śivátamo rásas tásya bhājayatehá naḥ uśatī́r iva mātáraḥ 8.1.205.6 tásmā áraṃ gamāma vo yásya kṣáyāya jínvatha ā́po janáyathā ca naḥ[\*958] [\*958] VMP divides this verse making the second line the first line of chapter 206. The numbering is adjusted so that the complete verse comes at the end of chapter 205.
 
-8.1.206.1 pr̥thivī́ śāntā́ sāgnínā śāntā́ sā́ me śāntā́ śúca(g)ṃ śamayatu antárikṣa(g)ṃ śāntáṃ tád vāyúnā śāntáṃ tán me śāntá(g)ṃ śúca(g)ṃ śámayatu 8.1.206.2 dyaúś śāntā́ sā́dityéna śāntā́ sā́ me śāntā́ śúca(g)ṃ śamayatu 8.1.206.3 pr̥thivī́ śā́ntir antárikṣa(g)ṃ śā́ntir dyaúś śā́ntir 8.1.206.4 díśaś śā́ntir avāntara-diśā́ś śā́ntir agníś śā́ntir vāyúś śā́ntir ādityáś śā́ntiś candrámāś śā́ntir nákṣatrāṇi śā́ntir 8.1.206.5 ā́paś śā́ntir óṣadhayaś śā́ntir vánas-pátayaś śā́ntir 8.1.206.6 gaúś śā́ntir ajā́ śāntir áśvaś śā́ntiḥ púruṣaś śā́ntir bráhmā śā́ntir brāhmanáś śā́ntiś śā́ntir evá śā́ntiś śā́ntir me astu śā́ntiḥ 8.1.206.7 táyāhá(g)ṃ śāntyā́ sarva-śāntyā́ máhyaṃ dvi-páde cátuṣ-pade ca śā́ntiṃ karomi śā́ntir me astu śā́ntiḥ 8.1.206.8 éha śrī́ś ca hrī́ś ca dhŕ̥tiś ca tápo medhā́ pratiṣṭhā́ śraddhā́ satyáṃ dhármaś caitā́ni móttiṣṭhantam ánū́ttiṣṭhantu mā́ mā(g)ṃ śrī́ś ca hrī́ś ca dhŕ̥tiś ca tápo medhā́ pratiṣṭhā́ śraddhā́ satyáṃ dhármaś caitā́ni mā mā́ hāsiṣuḥ 8.1.206.9 údā́yuṣā svāyúṣód óṣadhīnā(g)ṃ rásenótparjányasya śúṣmeṇódasthām amŕ̥tā(g)ṃ ánu 8.1.206.10 tác cákṣur devá-hitaṃ purástāc[\*959] chukrám uccárat páśyema śarádaś śatáṃ jī́vema śarádaś śatáṃ nándāma śarádaś śatáṃ módāma śarádaś śatáṃ bhávāma śarádaś śatá(g)ṃ śr̥ṇávāma śarádaś śatáṃ prábravāma śarádaś śatám ájītās syāma śarádaś śatáṃ jyók ca sū́ryaṃ dr̥śé 8.1.206.11 yá údagān maható 'rṇávād vibhrā́jamānas sarirásya mádhyāth sá mā vr̥ṣabhó lohitākṣás sū́ryo vipaścín mánasā punātu 8.1.206.12 bráhmaṇaś ścótany[\*960] asi bráhmaṇa āṇī́ stho bráhmaṇa āvápanam asi dhāritéyáṃ pr̥thivī́ bráhmaṇā mahī́ dhāritám enena mahád antárikṣaṃ dívaṃ dādhāra pr̥thivī́(g)ṃ sá-devāṃ yád aháṃ véda tád aháṃ dhārayāṇi mā́ mád védó 'dhi vísrasat 8.1.206.13 medhā-manīṣé mā́viśatā(g)ṃ samī́cī bhūtásya bhávyasyā́varuddhyai sárvam ā́yur ayāṇi sárvam ā́yur ayāṇi 8.1.206.14 ābhír gīrbhír yád áto na ūnám ā́pyāyaya harivo várdhamānaḥ yadā́ stotŕ̥bhyo máhi gotrā́ rujā́si bhūyiṣṭha-bhā́jo ádha te syāma 8.1.206.15 bráhma prā́vādiṣma tán no mā́ hāsīt óṃ śā́ntiś śā́ntiś śā́ntiḥ [\*959] RV omits [\*960] VMP: bráhmaṇa ścótany
+8.1.206.1 pr̥thivī́ śāntā́ sāgnínā śāntā́ sā́ me śāntā́ śúca(g)ṃ śamayatu antárikṣa(g)ṃ śāntáṃ tád vāyúnā śāntáṃ tán me śāntá(g)ṃ śúca(g)ṃ śámayatu 8.1.206.2 dyaúś śāntā́ sā́dityéna śāntā́ sā́ me śāntā́ śúca(g)ṃ śamayatu 8.1.206.3 pr̥thivī́ śā́ntir antárikṣa(g)ṃ śā́ntir dyaúś śā́ntir 8.1.206.4 díśaś śā́ntir avāntara-diśā́ś śā́ntir agníś śā́ntir vāyúś śā́ntir ādityáś śā́ntiś candrámāś śā́ntir nákṣatrāṇi śā́ntir 8.1.206.5 ā́paś śā́ntir óṣadhayaś śā́ntir vánas-pátayaś śā́ntir 8.1.206.6 gaúś śā́ntir ajā́ śāntir áśvaś śā́ntiḥ púruṣaś śā́ntir bráhmā śā́ntir brāhmanáś śā́ntiś śā́ntir evá śā́ntiś śā́ntir me astu śā́ntiḥ 8.1.206.7 táyāhá(g)ṃ śāntyā́ sarva-śāntyā́ máhyaṃ dvi-páde cátuṣ-pade ca śā́ntiṃ karomi śā́ntir me astu śā́ntiḥ 8.1.206.8 éha śrī́ś ca hrī́ś ca dhŕ̥tiś ca tápo medhā́ pratiṣṭhā́ śraddhā́ satyáṃ dhármaś caitā́ni móttiṣṭhantam ánū́ttiṣṭhantu mā́ mā(g)ṃ śrī́ś ca hrī́ś ca dhŕ̥tiś ca tápo medhā́ pratiṣṭhā́ śraddhā́ satyáṃ dhármaś caitā́ni mā mā́ hāsiṣuḥ 8.1.206.9 údā́yuṣā svāyúṣód óṣadhīnā(g)ṃ rásenótparjányasya śúṣmeṇódasthām amŕ̥tā(g)ṃ ánu 8.1.206.10 tác cákṣur devá-hitaṃ purástāc[\*959] chukrám uccárat páśyema śarádaś śatáṃ jī́vema śarádaś śatáṃ nándāma śarádaś śatáṃ módāma śarádaś śatáṃ bhávāma śarádaś śatá(g)ṃ śr̥ṇávāma śarádaś śatáṃ prábravāma śarádaś śatám ájītās syāma śarádaś śatáṃ jyók ca sū́ryaṃ dr̥śé 8.1.206.11 yá údagān maható 'rṇávād vibhrā́jamānas sarirásya mádhyāth sá mā vr̥ṣabhó lohitākṣás sū́ryo vipaścín mánasā punātu 8.1.206.12 bráhmaṇaś ścótany[\*960] asi bráhmaṇa āṇī́ stho bráhmaṇa āvápanam asi dhāritéyáṃ pr̥thivī́ bráhmaṇā mahī́ dhāritám enena mahád antárikṣaṃ dívaṃ dādhāra pr̥thivī́(g)ṃ sá-devāṃ yád aháṃ véda tád aháṃ dhārayāṇi mā́ mád védó 'dhi vísrasat 8.1.206.13 medhā-manīṣé mā́viśatā(g)ṃ samī́cī bhūtásya bhávyasyā́varuddhyai sárvam ā́yur ayāṇi sárvam ā́yur ayāṇi 8.1.206.14 ābhír gīrbhír yád áto na ūnám ā́pyāyaya harivo várdhamānaḥ yadā́ stotŕ̥bhyo máhi gotrā́ rujā́si bhūyiṣṭha-bhā́jo ádha te syāma 8.1.206.15 bráhma prā́vādiṣma tán no mā́ hāsīt óṃ śā́ntiś śā́ntiś śā́ntiḥ [\*959] RV omits [\*960] VMP: bráhmaṇa ścótany
 
 8.0.37 parāváto dadhātu baddhā́ñ jínvatha dr̥śé saptá ca
 
 8.0.38[\*961] tam eka-nemím úd vayán támasa dhārāsu saptāgníś śúci-vratatamaś śúciḥ prá tád víṣṇur bhū́ḥ prápadye téjovát syāvas savitúr agním īḷe trir devá víṣṇor nú kam ā́śā́sú sáptásu vā́stoṣ-pate śúcī vo havyodyántaṃ vā́ híráṇyá-garbhás sám avartaténdraṃ vo 'gne náya ā́yātu deva námas súte 'stabhnād yā́ pī́vonnā madbhyás tírodhā́stú[\*962] hí śrutáṃ kánikradad īṅ-kārā́yā́-go-dā́nād ómāsa rā́trī vyakhyad āyatī́ híráṇyá-garbhá víśva-jíte víṣṇave svā́hā nārāyaṇā́ya námo bráhmaṇe tác chaṃ yór námo vācé śáṃ no mitráś śáṃ no vā́taḥ pavatā(g)ṃ sáptá-tri(g)ṃśat [\*961] 37 in book [\*962] Text: thírodhā́stú
 
-8.0.39[\*963] tam eka-nemíṃ śáṅkháṃ prátiṣṭhāpayāmí pūtáḥ pū́tāntar bali rakṣakā́y[]āgníś śúci-vratatama yó vā sáṃyoga idáṃ víṣṇus tejovát syāvas savitúr devásya tvā víṣṇor nú kaṃ citrán devā́nā(g)ṃ śáṃ no devī́ ráktā́mbárá-dháram ā́vāhayāmi nārāyaṇā́yodyántaṃ vā́ trí-kadrukebhir ā́ vo rā́jā́ nótthitāya svā́hā viśva-jíte nārāyaṇā́ya śáṃ no mitrá(g)ṃ ṣáḍ úttárá-dví-śatatamám tam eka-nemín trí-vŕ̥tá(g)ṃ ṣoḍaśāntám óṃ śā́ntiś śā́ntiś śā́ntiḥ hariḥ oṃ tatth sat śrī kr̥ṣnārpaṇam astu [\*963] 206 in book
+8.0.39[\*963] tam eka-nemíṃ śáṅkháṃ prátiṣṭhāpayāmí pūtáḥ pū́tāntar bali rakṣakā́y[]āgníś śúci-vratatama yó vā sáṃyoga idáṃ víṣṇus tejovát syāvas savitúr devásya tvā víṣṇor nú kaṃ citrán devā́nā(g)ṃ śáṃ no devī́ ráktā́mbárá-dháram ā́vāhayāmi nārāyaṇā́yodyántaṃ vā́ trí-kadrukebhir ā́ vo rā́jā́ nótthitāya svā́hā viśva-jíte nārāyaṇā́ya śáṃ no mitrá(g)ṃ ṣáḍ úttárá-dví-śatatamám tam eka-nemín trí-vŕ̥tá(g)ṃ ṣoḍaśāntám óṃ śā́ntiś śā́ntiś śā́ntiḥ hariḥ oṃ tatth sat śrī kr̥ṣnārpaṇam astu [\*963] 206 in book
 
 Vaikhānasa-mantra-praśna (c) H.J. Resnick

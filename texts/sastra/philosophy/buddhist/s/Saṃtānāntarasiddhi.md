@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_dharmakIrti-saMtAnAntarasiddhi
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-saMtAnAntarasiddhi.xml
 author: Dharmakīrti
-source_edition: 'J.S. Negi. Santānāntarasiddhi kārikā ṭīkā. Sarnath : Central Institute of Higher Tibetan Studies, 1997, pp. 1-30. (Reconstructed)'
+source_edition: 'J.S. Negi. Santānāntarasiddhi kārikā ṭīkā. Sarnath: Central Institute of Higher Tibetan Studies, 1997, pp. 1-30. (Reconstructed)'
 contributors:
 - 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
 - 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'

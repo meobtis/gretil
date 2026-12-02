@@ -8,10 +8,10 @@ language: sa
 gretil_id: sa_somadeva-kathAsaritsAgara
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_somadeva-kathAsaritsAgara.xml
 author: Somadeva
-source_edition: 'Durgaprasad and Parab, Bombay : Nirnaya-Sagar Press 1915'
+source_edition: 'Durgaprasad and Parab, Bombay: Nirnaya-Sagar Press 1915'
 contributors:
-- 'data entry: James Mallinson'
-- 'contribution to GRETIL: James Mallinson'
+- 'data entry: James Mallinson, Elena Artesani, Rabi Acharya, Nirajan Kafle, Tyler Neill'
+- 'contribution to GRETIL: James Mallinson, Elena Artesani, Rabi Acharya, Nirajan Kafle, Tyler Neill'
 - 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
@@ -118974,7 +118974,8 @@ kiṃ trivikramasenena na prāptaṃ bhūbhujā purā // 12,8.20 //
 % -| v - v v - - v| % C pathyā  
 % -| - -| - v -| v - % D correct
 
-tathā ca kathayāmy etāṃ tadīyāṃ te kathāṃ śṛṇu pratiṣṭhānābhidhāno 'sti deśo godāvarītaṭe // 12,8.21 // (0.1) //
+tathā ca kathayāmy etāṃ tadīyāṃ te kathāṃ śṛṇu  
+pratiṣṭhānābhidhāno 'sti deśo godāvarītaṭe // 12,8.21 // (0.1) //
 
 % v -| v| v v -| - -| % A pathyā  
 % v - -| -| v -| v - % B correct  

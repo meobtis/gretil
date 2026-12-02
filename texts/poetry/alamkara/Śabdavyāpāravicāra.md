@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_mammaTa-zabdavyApAravicAra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mammaTa-zabdavyApAravicAra.xml
 author: Mammaṭa
-source_edition: 'Mangesh Ramkrishna Telang: Abhidhâvrittimâtrikâ of Mukula Bhatta and Shabdavyâpâra-vichâra of Râjânaka Mammatâchârya. Abhidhāvṛttimātṛkā Mukulabhaṭṭapraṇītā tathā Śabdavyāpāravicāraḥ Rājānakamammaṭācāryaviracitaḥ. Bombay : Nirnaya Sagara Press, 1916.'
+source_edition: 'Mangesh Ramkrishna Telang: Abhidhâvrittimâtrikâ of Mukula Bhatta and Shabdavyâpâra-vichâra of Râjânaka Mammatâchârya. Abhidhāvṛttimātṛkā Mukulabhaṭṭapraṇītā tathā Śabdavyāpāravicāraḥ Rājānakamammaṭācāryaviracitaḥ. Bombay: Nirnaya Sagara Press, 1916.'
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'

@@ -7,8 +7,9 @@ script: iast
 language: sa
 gretil_id: sa_zatasAhasrikAprajJApAramitA-1
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zatasAhasrikAprajJApAramitA-1.xml
+source_edition: Pratāpacandra Ghoṣa Śatasāhasrikā Prajñāpāramitā Calcutta Asiatic Society of Bengal 1902-1913 Bibliotheca Indica
 contributors:
-- 'data entry: Reinhold Grünendahl'
+- 'data entry: Reinhold Grünendahl, Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'
 - 'conversion from Nāgarī edition: Reinhold Grünendahl'
 - 'proof reading: Klaus Wille'

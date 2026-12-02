@@ -8,7 +8,7 @@ language: sa
 gretil_id: sa_kedArabhaTTa-vRttaratnAkara
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kedArabhaTTa-vRttaratnAkara.xml
 author: Kedārabhaṭṭa
-source_edition: 'Śrī Kedāra Nātha Śarmā: Vṛttaratnākara : with a commentary of Bhaṭṭa Nārāyaṇa Bhaṭṭ and notes etc. by Vaidya Nātha Śāstrī Varakale, edited with the Maṇimayī Hindī Commentary. -- 6th ed. Varanasi : Chaukhambha Sanskrit Sansthan , 1980. (The Kashi Sanskrit Series ; 55)'
+source_edition: 'Śrī Kedāra Nātha Śarmā: Vṛttaratnākara: with a commentary of Bhaṭṭa Nārāyaṇa Bhaṭṭ and notes etc. by Vaidya Nātha Śāstrī Varakale, edited with the Maṇimayī Hindī Commentary. -- 6th ed. Varanasi: Chaukhambha Sanskrit Sansthan, 1980. (The Kashi Sanskrit Series; 55)'
 contributors:
 - 'data entry: Masahiro Takano'
 - 'contribution to GRETIL: Masahiro Takano'
@@ -478,11 +478,13 @@ pañcamo 'dhyāyaḥ
 
 mukhavādo 'ṣṭabhirvarṇaiḥ pare syurmakarālayaiḥ kramād vṛddhaiḥ //
 
-satataṃ yasya vicitraiḥ pādaiḥ sampannasaundaryaṃ taduditamamalamatibhiḥ padacaturūrdhvābhidhaṃ vṛttam // 5.1 //
+satataṃ yasya vicitraiḥ pādaiḥ sampannasaundaryaṃ  
+taduditamamalamatibhiḥ padacaturūrdhvābhidhaṃ vṛttam // 5.1 //
 
 prathamamuditavṛtte viracitaviṣamacaraṇabhāji //
 
-gurukayugalanidhana iha sahita āṅā laghuviratapadavitatiyatiriti bhavati pīḍaḥ // 5.2 //
+gurukayugalanidhana iha sahita āṅā  
+laghuviratapadavitatiyatiriti bhavati pīḍaḥ // 5.2 //
 
 prathamamitaracaraṇasamutthaṃ śrayati sa yadi lakṣma /  
 itaraditaragatitamapi yadi ca turyaṃ  

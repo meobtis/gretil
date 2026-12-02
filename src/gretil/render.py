@@ -5,13 +5,18 @@ import unicodedata
 from typing import List
 
 from . import readable
-from .ir import BASE, BC, BO, EMPHASIS, FN_CLOSE, FN_OPEN, IC, IO, L_MARK, OWN_LINE, PAIRS, Document, Unit
+from .ir import (BASE, BC, BO, EMPHASIS, FN_CLOSE, FN_OPEN, HALF, IC, IO, L_MARK, VERSE, OWN_LINE, PAIRS, SCRIPT_TAGS, SCRIPTS,
+                 Document, Unit)
 from .labels import START_MARK, bare, plain
+from .parser import QUOTATIVE
 from .profiles import Profile
 
 CLOSERS = {v[0]: k for k, v in PAIRS.items()}
 ZWSP = "\u200b"
 VERSE_MAX = 110  # characters: longer source lines are lines of running prose
+LONG_BLOCK = 8  # lines: a longer run of verse lines is divided where a stanza ends
+# the ends of stanzas that the shared rule does not know: passages marked with "*" and sūtra numbers in single dandas
+FURTHER_ENDS = re.compile(r"(?://|\|\||॥)\s*[\d.,]+\*\d+\s*(?://|\|\||॥)\s*$|[|/।]\s*\d+(?:[.,]\d+)+\s*[|/।]\s*$")
 
 
 class Renderer:
@@ -35,13 +40,13 @@ class Renderer:
 
     def markdown(self, text: str) -> str:
         """Escape source text and write the converter's own marks as Markdown."""
-        text = text.replace(START_MARK, "").replace(OWN_LINE, "").replace(L_MARK, "")
+        text = text.replace(START_MARK, "").replace(OWN_LINE, "").replace(L_MARK, "").replace(HALF, "").replace(VERSE, "")
         text = re.sub(r"\s+", " ", text).strip()
         # a footnote reference stands after the word, not inside it
         previous = None
         while previous != text:
             previous = text
-            text = re.sub(rf"({FN_OPEN}.{FN_CLOSE})((?:[^\s.,;:|/!?()\[\]{{}}\"'{FN_OPEN}{EMPHASIS}।॥<>=*-]|-(?=\w))+)",
+            text = re.sub(rf"({FN_OPEN}.{FN_CLOSE})((?:[^\s.,;:|/!?()\[\]{{}}\"'{FN_OPEN}{EMPHASIS}{SCRIPTS}।॥<>=*-]|-(?=\w))+)",
                           r"\2\1", text)
         if BO in text and IO in text:
             text = self.flat_emphasis(text)
@@ -53,6 +58,9 @@ class Renderer:
         text = re.sub(r"(?<=[\w.+-])@(?=[\w-]+\.\w)", r"\\@", text)
         for opener, (closer, mark) in PAIRS.items():
             text = text.replace(opener, mark).replace(closer, mark)
+        for token, tag in SCRIPT_TAGS.items():
+            text = text.replace(token, tag)
+        text = text.replace("<sup></sup>", "").replace("<sub></sub>", "")
 
         def ref(m):
             k = ord(m.group(1)) - BASE
@@ -143,6 +151,14 @@ class Renderer:
 
     def join(self, lines: List[str]) -> str:
         lines = [x.strip() for x in lines if x.strip()]
+        # a dash before a quotation does not divide a word: the line break after it stays a space
+        pieces: List[str] = []
+        for line in lines:
+            if pieces and re.search(r"-$", pieces[-1]) and QUOTATIVE.search(plain(pieces[-1])[:-1]):
+                pieces[-1] = f"{pieces[-1]} {line}"
+            else:
+                pieces.append(line)
+        lines = pieces
         if self.keep_hyphens:
             text = ""
             for line in lines:
@@ -174,10 +190,15 @@ class Renderer:
         """The source lines of a paragraph: running prose is joined, verse and listed lines keep their own lines."""
         if self.profile.mode == "lines" or is_list(lines):
             return [self.verse(lines[i : i + 20]) for i in range(0, len(lines), 20)]
-        if self.profile.mode == "stanza":
+        if self.profile.mode == "stanza" or any(VERSE in x for x in lines):
             return [self.verse(x.split("\n")) for x in grouped(lines)]
         if self.profile.mode == "join" and line_numbered:
-            return self.prose(lines)
+            sections: List[List[str]] = [[]]
+            for line in lines:
+                if line.startswith(START_MARK) and sections[-1]:
+                    sections.append([])
+                sections[-1].append(line)
+            return [block for section in sections for block in self.prose(section)]
         blocks: List[str] = []
         running: List[str] = []
         segment: List[str] = []
@@ -215,7 +236,7 @@ class Renderer:
                 end_segment()
                 end_prose()
             segment.append(line)
-            if readable.ends_stanza(text):
+            if ends_stanza(line):
                 end_segment()
         end_segment()
         end_prose()
@@ -228,9 +249,10 @@ class Renderer:
 
         def end_loose():
             group: List[str] = []
+            long = len(loose) > LONG_BLOCK  # such as a list of sūtras, each closed by its number in single dandas
             for line in loose:
                 group.append(line)
-                if readable.ends_stanza(bare(line)):
+                if ends_stanza(line, further=long):
                     out.append(self.verse(group))
                     group = []
             if group:
@@ -250,11 +272,11 @@ class Renderer:
                 if text:
                     out.append("#" * u.level + " " + text)
             elif u.kind == "verse":
-                if len(u.lines) > 8:
+                if len(u.lines) > LONG_BLOCK:
                     group = []
                     for line in u.lines:
                         group.append(line)
-                        if readable.ends_stanza(bare(line)):
+                        if ends_stanza(line, further=True):
                             out.append(self.verse(group))
                             group = []
                     if group:
@@ -283,12 +305,20 @@ class Renderer:
         return self.blocks(self.doc.units) + self.footnotes()
 
 
+def ends_stanza(line: str, further: bool = False) -> bool:
+    """Whether a verse line closes its stanza; `further` also knows the ends that the shared rule does not."""
+    if HALF in line:
+        return False
+    text = bare(line)
+    return readable.ends_stanza(text) or bool(further and FURTHER_ENDS.search(text))
+
+
 def grouped(lines: List[str]) -> List[str]:
     """Lines cut into stanzas after each line that closes with a double danda and number."""
     result, current = [], []
     for line in lines:
         current.append(line)
-        if readable.ends_stanza(bare(line)):
+        if ends_stanza(line, further=True):
             result.append("\n".join(current))
             current = []
     if current:
@@ -299,13 +329,13 @@ def grouped(lines: List[str]) -> List[str]:
 def is_verse(lines: List[str]) -> bool:
     """Whether the source lines of a stanza closed by a double danda are verse lines, not wrapped prose."""
     texts = [bare(x) for x in lines]
-    if not 2 <= len(texts) <= 8 or not readable.ends_stanza(texts[-1]):
+    if not 2 <= len(texts) <= 8 or not ends_stanza(lines[-1]):
         return False
     lengths = [len(x) for x in texts]
     longest = 2 * VERSE_MAX if any(L_MARK in x for x in lines) else VERSE_MAX  # tagged verse lines may be long
     if max(lengths) > longest or min(lengths) < 8 or max(lengths) > 2.2 * min(lengths):
         return False
-    return all(re.search(r"(\||/|।|॥|[;,])$", x) for x in texts[:-1])
+    return all(re.search(r"(\||/|।|॥|[;,&])$", x) for x in texts[:-1])
 
 
 def is_list(lines: List[str]) -> bool:

@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_kalpadrumAvadAnamAlA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kalpadrumAvadAnamAlA.xml
-source_edition: the text appended to P.L. Vaidya's edition of the Avadanasataka (Darbhanga 1958, Buddhist Sanskrit Texts ; 19)
+source_edition: the text appended to P.L. Vaidya's edition of the Avadanasataka (Darbhanga 1958, Buddhist Sanskrit Texts; 19)
 contributors:
 - 'data entry: Klaus Wille'
 - 'contribution to GRETIL: Klaus Wille'

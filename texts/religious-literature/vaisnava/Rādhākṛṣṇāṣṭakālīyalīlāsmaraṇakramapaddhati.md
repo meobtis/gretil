@@ -361,14 +361,17 @@ atha pradoṣa-sevā--
 tan-mātuḥ prārthanāt pūrvaṃ rādhayāpi tadaiva hi /  
 prasthāpyante sakhī-dvārā pakvānnāni tad-ālayam // 100 //
 
-ślāghayaṃś ca haris tāni bhuktvā pitrādibhiḥ saha sabhā-gṛhaṃ vrajet taiś ca juṣṭaṃ vandi-janādibhiḥ // 101 //
+ślāghayaṃś ca haris tāni bhuktvā pitrādibhiḥ saha  
+sabhā-gṛhaṃ vrajet taiś ca juṣṭaṃ vandi-janādibhiḥ // 101 //
 
 pakvānnāni gṛhītvā yāḥ sakhyas tatra samāgatāḥ /  
 bahūni ca punas tāni pradattāni yaśodayā // 102 //
 
-sakhyā tatra tayā dattaṃ kṛṣṇocchiṣṭaṃ tathā rahaḥ sarvaṃ tābhiḥ samānīya rādhikāyai nivedyate // 103 //
+sakhyā tatra tayā dattaṃ kṛṣṇocchiṣṭaṃ tathā rahaḥ  
+sarvaṃ tābhiḥ samānīya rādhikāyai nivedyate // 103 //
 
-sāpi bhuktvā sakhī-varga-yutā tad-anupūrvaśaḥ sakhībhir maṇḍita tiṣṭhed abhisartuṃ mudānvitā // 104 //
+sāpi bhuktvā sakhī-varga-yutā tad-anupūrvaśaḥ  
+sakhībhir maṇḍita tiṣṭhed abhisartuṃ mudānvitā // 104 //
 
 prasthāpyate 'nayā kācid ita eva tataḥ sakhī /  
 tayābhisāritā sā 'tha yamunāyāḥ samīpataḥ // 105 //

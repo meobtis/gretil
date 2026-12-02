@@ -7,7 +7,7 @@ script: iast
 language: sa
 gretil_id: sa_viSNupurANa-crit
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNupurANa-crit.xml
-source_edition: 'The Critical Edition of the Viṣṇupurāṇam, critically edited by M. M. Pathak. Vadodara : Oriental Institute 1997-1999'
+source_edition: 'The Critical Edition of the Viṣṇupurāṇam, critically edited by M. M. Pathak. Vadodara: Oriental Institute 1997-1999'
 contributors:
 - 'data entry: Peter Schreiner'
 - 'contribution to GRETIL: Peter Schreiner'

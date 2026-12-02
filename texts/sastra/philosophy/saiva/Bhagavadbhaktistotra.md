@@ -8,6 +8,7 @@ language: sa
 gretil_id: sa_avadhUtasiddha-bhagavadbhaktistotra
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_avadhUtasiddha-bhagavadbhaktistotra.xml
 author: Avadhūtasiddha
+source_edition: Raniero Gnoli Miscellanea Indica East and West 9.3 451-455
 contributors:
 - 'data entry: Daniele Cuneo'
 - 'contribution to GRETIL: Daniele Cuneo'
