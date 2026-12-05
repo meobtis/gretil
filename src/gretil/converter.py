@@ -88,6 +88,11 @@ def load_corrections() -> Dict[str, Any]:
     return json.loads(CORRECTIONS_PATH.read_text(encoding="utf-8"))["texts"]
 
 
+def output_id(entry: Dict[str, Any]) -> str:
+    """The GRETIL id of the Markdown file: the entry's own, or that of the work split out of its source file."""
+    return entry["part"]["id"] if "part" in entry else entry["id"]
+
+
 class IncompleteCacheError(RuntimeError):
     """A full conversion would lose texts, so it does not start."""
 
@@ -133,9 +138,11 @@ class GRETILConverter:
             # The legacy parser does not know the section; the manifest does.
             parsed["keywords"] = ["Sanskrit -- " + entry["section"].replace(" / ", " -- ")]
         parsed["title"] = parsed["title"].lstrip("% ").strip() or entry.get("catalog_title", file_id)  # legacy titles can start "% "
-        parsed["file_title"] = parsed["title"]  # a title put right does not rename the file: others link to it
+        file_title = parsed["title"]
         correction = self.corrections.get(file_id, {}).get("set", {})
         parsed["title"] = correction.get("title") or profile.title or parsed["title"]
+        # a title put right does not rename the file, as others link to it; a further file of an entry takes its own
+        parsed["file_title"] = parsed["title"] if entry.get("further_file") else file_title
         for pattern, repl in profile.chars:  # damaged characters in the header too
             parsed["source_bibl"] = re.sub(pattern, repl, parsed["source_bibl"])
             parsed["contributors"] = [re.sub(pattern, repl, x) for x in parsed["contributors"]]
@@ -148,10 +155,33 @@ class GRETILConverter:
         process(document, profile)
         renderer = Renderer(document, profile)
         blocks = renderer.render()
-        text = readable.document(self.front_matter(entry, parsed, script_of(blocks)), parsed["title"], blocks)
+        title = parsed["title"]
+        if "part" in entry:
+            title, blocks = entry["part"]["title"], self.part_of(entry, blocks)
+        front = self.front_matter(entry, dict(parsed, title=title), script_of(blocks))
+        text = readable.document(front, title, blocks)
         # NFC, and no single space left at the end of a line (two spaces are a line break)
         text = re.sub(r"(?<=[^ \n]) (?=\n)", "", unicodedata.normalize("NFC", text))
         return text, renderer
+
+    def splits(self, file_id: str) -> List[Dict[str, str]]:
+        """The works that data/corrections.json says one source file holds, each to be a file of its own."""
+        return self.corrections.get(file_id, {}).get("split", [])
+
+    def omitted(self, file_id: str) -> str:
+        """Why data/corrections.json says that a file of the manifest is no text, if it does."""
+        return self.corrections.get(file_id, {}).get("omit", "")
+
+    def part_of(self, entry: Dict[str, Any], blocks: List[str]) -> List[str]:
+        """The blocks of one of those works: what follows its heading line, up to the next work's."""
+        headings = [p["heading"] for p in self.splits(entry["id"])]
+        at = [blocks.index(h) for h in headings]
+        if at[0] != 0 or at != sorted(at) or any(b.startswith("[^") for b in blocks):
+            raise ValueError(f"{entry['id']}: the file cannot be split at {headings}")
+        for heading in headings:
+            ledger.remove("split-heading", heading)
+        i = headings.index(entry["part"]["heading"])
+        return blocks[at[i] + 1 : (at + [len(blocks)])[i + 1]]
 
     def front_matter(self, entry: Dict[str, Any], parsed: Dict[str, Any], script: str) -> Dict[str, Any]:
         frontmatter: Dict[str, Any] = {
@@ -161,7 +191,7 @@ class GRETILConverter:
             "buddhist": bool(entry.get("buddhist")),
             "script": script,
             "language": entry.get("language", "sa"),
-            "gretil_id": entry["id"],
+            "gretil_id": output_id(entry),
             "source_url": entry["source_url"],
         }
         if parsed.get("author"):
@@ -186,8 +216,14 @@ class GRETILConverter:
         """
         parsed: List[Tuple[Dict[str, Any], str]] = []  # with the title that names the file
         for e in self.load_manifest():
+            if self.omitted(e["id"]):
+                continue
             p = self.parse_entry(e, text=False)  # the text is read when it is written, one at a time
-            if p is not None:
+            if p is None:
+                continue
+            if self.splits(e["id"]):
+                parsed.extend((dict(e, part=part), part["title"]) for part in self.splits(e["id"]))
+            else:
                 parsed.append((e, p["file_title"]))
 
         # Folder of each text: the manifest's section folder, split by first letter if it is large.
@@ -255,6 +291,7 @@ class GRETILConverter:
 
         placed = self.placements()
         cached = {e["id"] for e, _, _ in placed}
+        entries = [e for e in entries if not self.omitted(e["id"])]
         missing = [e["id"] for e in entries if e["id"] not in cached]
         if full:
             unavailable = set()
@@ -266,7 +303,7 @@ class GRETILConverter:
                     f"{len(absent)} of the manifest's files are not in the cache (data/raw), for example "
                     f"{', '.join(absent[:5]) or 'all of them'}. Nothing was changed; run 'gretil scrape' first."
                 )
-            lost = sorted(set(self.existing_ids()) - cached) if self.output_dir.exists() else []
+            lost = sorted(set(self.existing_ids()) - {output_id(e) for e, _, _ in placed}) if self.output_dir.exists() else []
             if lost and not prune:
                 raise IncompleteCacheError(
                     f"{len(lost)} texts now in {self.output_dir} would be removed, for example {', '.join(lost[:5])}. "
@@ -315,7 +352,7 @@ class GRETILConverter:
             target.rename(self.output_dir)
             if old:
                 shutil.rmtree(old)
-        return {"total_entries": len(entries), "converted_entries": len(work)}
+        return {"total_entries": len(entries), "converted_entries": len({e["id"] for e, _, _ in todo})}
 
     def generate_catalog(self, output_dir: Optional[Path] = None):
         """Generate texts/CATALOG.md: all texts by GRETIL section, with links to the Markdown and to GRETIL."""
@@ -335,7 +372,11 @@ class GRETILConverter:
         by_section: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
         for e in manifest:
             by_section[e["section"]].append(e)
-        converted = sum(1 for e in manifest if e["id"] in id_to_file)
+        def files(e: Dict[str, Any]) -> List[str]:
+            ids = [p["id"] for p in self.splits(e["id"])] or [e["id"]]
+            return [id_to_file[i] for i in ids if i in id_to_file]
+
+        converted = sum(1 for e in manifest if files(e))
         buddhist = sum(1 for e in manifest if e.get("buddhist"))
 
         lines = [
@@ -344,7 +385,8 @@ class GRETILConverter:
             "(https://gretil.sub.uni-goettingen.de/gretil.html) that [the manifest](../data/manifest.json) lists, "
             "by GRETIL's own sections.\n",
             f"**Texts listed:** {len(manifest)} ({buddhist} Buddhist: the sections *Religious Literature / Buddhist* and "
-            f"*Philosophy / Buddhist*). **Converted:** {converted}.\n",
+            f"*Philosophy / Buddhist*). **Converted:** {converted}.\n\n"
+            "The others are linked on GRETIL's index page but not served by it, or hold no text.\n",
             "## Sections\n",
         ]
         for section, items in by_section.items():
@@ -357,8 +399,8 @@ class GRETILConverter:
             lines.append("| # | Title | GRETIL ID | Type | Markdown Link | Source |")
             lines.append("|---|---|---|---|---|---|")
             for e in items:
-                rel = id_to_file.get(e["id"])
-                link = f"[{Path(rel).stem}]({rel.replace(' ', '%20')})" if rel else "*(not available)*"
+                link = ", ".join(f"[{Path(rel).stem}]({rel.replace(' ', '%20')})" for rel in files(e)) or (
+                    "*(not a text)*" if self.omitted(e["id"]) else "*(not available)*")
                 lines.append(
                     f"| {e['index']} | {readable.escape(e['catalog_title']).replace('|', chr(92) + '|')} | `{e['id']}` | `{e['file_type']}` | {link} | "
                     f"[Source]({e['source_url']}) |"

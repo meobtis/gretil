@@ -61,18 +61,23 @@ def source_text(entry: dict) -> str:
 
 
 def check(item):
-    entry, path = item
+    """Check one source file against the Markdown file or files made of it: ``item`` is (entry, [(part, path)])."""
+    entry, outputs = item
     converter = GRETILConverter()
-    ledger.clear()
-    parsed = converter.parse_entry(entry)
-    markdown, renderer = converter.render(entry, parsed)
-    body = re.sub(r"(?<!\\)\[\^\d+\]:?|</?su[pb]>", "", markdown.split("---\n", 2)[2])
+    problems, body, titles = [], "", []
+    for part, path in outputs:
+        ledger.clear()  # every part is made from the whole source, so the last record stands for all
+        parsed = converter.parse_entry(entry)
+        markdown, renderer = converter.render(dict(entry, part=part) if part else entry, parsed)
+        body += re.sub(r"(?<!\\)\[\^\d+\]:?|</?su[pb]>", "", markdown.split("---\n", 2)[2])
+        titles.append(part["title"] if part else parsed["title"])
+        if Path(path).read_text(encoding="utf-8") != markdown:
+            problems.append("the file differs from a new conversion")
+    if len(outputs) != max(1, len(converter.splits(entry["id"]))):
+        problems.append("not all works of the source file have a Markdown file")
     source = source_text(entry)
-    problems = []
-    if Path(path).read_text(encoding="utf-8") != markdown:
-        problems.append("the file differs from a new conversion")
     for name, count in (("letters", letters), ("figures", figures)):
-        expected = count(source) + count(parsed["title"])
+        expected = count(source) + count(" ".join(titles))
         for texts in ledger.added.values():
             for text in texts:
                 expected.update(count(text))
@@ -88,17 +93,23 @@ def check(item):
 
 
 def main() -> None:
-    entries = {e["id"]: e for e in GRETILConverter().load_manifest()}
+    converter = GRETILConverter()
+    entries = {}  # GRETIL id of a Markdown file -> (manifest entry, the work split out of its source, if so)
+    for e in converter.load_manifest():
+        for part in converter.splits(e["id"]) or [None]:
+            entries[part["id"] if part else e["id"]] = (e, part)
     arguments, texts_dir = sys.argv[1:], TEXTS_DIR
     if arguments[:1] == ["--texts"]:
         texts_dir, arguments = Path(arguments[1]), arguments[2:]
-    items = []
+    found = {}
     for path in sorted(texts_dir.glob("**/*.md")):
         if path.name == "CATALOG.md":
             continue
         gretil_id = yaml.safe_load(path.read_text(encoding="utf-8").split("---\n", 2)[1])["gretil_id"]
-        if not arguments or gretil_id in arguments:
-            items.append((entries[gretil_id], str(path)))
+        entry, part = entries[gretil_id]
+        if not arguments or gretil_id in arguments or entry["id"] in arguments:
+            found.setdefault(entry["id"], (entry, []))[1].append((part, str(path)))
+    items = list(found.values())
     totals, joins, hyphens, bad = collections.Counter(), 0, 0, 0
     with multiprocessing.Pool() as pool:
         for gretil_id, problems, removed, spaced, hyphened in pool.imap(check, items):

@@ -18,9 +18,17 @@ SCRIPT = {"sup": (PO, PC), "sub": (BSO, BSC)}
 # Words that end with a dash introducing a quotation or an answer, not with a word divided at a line end.
 QUOTATIVE = re.compile(
     r"(?:āha|āhuḥ|ukta[mṃ]|ucyate|ucyante|ucyeta|athocyeta|cet|tadyathā|brūte|brūmaḥ|vadati|vakṣyati|saṃdihyate|yojyate"
-    r"|upakramate|codayati|upasthāpayati|ślokaḥ|ślokāḥ|ślokam|ayamarthaḥ|atra|sūtram|kiñca|sūtre|dhāraṇyām|ityādi"
+    r"|upakramate|codayati|upasthāpayati|ślokaḥ|ślokāḥ|ślokam|ayamarthaḥ|(?<![lpsṣh])atra|sūtram|kiñca|sūtre|dhāraṇyām|ityādi"
     r"|lakṣaṇam|anyathā|hovāca|vyākhyātāḥ|punaḥ|ucyate-?)$"
 )
+# "anyathā-" before one of these is the first member of a compound, not a word before a dash.
+COMPOUND = re.compile(r"(?:rūp|yukt|yojan|siddh|khyāt)")
+
+
+def quoting_dash(before: str, after: str) -> bool:
+    """Whether the hyphen between ``before`` and ``after``, at a line end, is a dash before a quotation or answer."""
+    m = QUOTATIVE.search(before)
+    return bool(m) and not (m.group(0) == "anyathā" and COMPOUND.match(after))
 
 
 def local(el) -> str:
@@ -51,6 +59,10 @@ def id_number(value: str, pada: bool = False) -> Optional[str]:
     if not value:
         return None
     value = value.strip()
+    m = re.match(r"^(\*+)HV_(App.*)$", value)  # the starred passages of the Harivaṃśa's appendix
+    if m:
+        return m.group(1) + m.group(2)
+    value = re.sub(r"^YamS-\d+v_", "", value)  # a siglum with figures of its own
     if re.search(r"(^|_)p\d{3,}$", value):  # generated paragraph ids
         return None
     m = re.match(r"^[^\d_*]*?_+(.*)$", value)
@@ -83,7 +95,7 @@ def resolve_breaks(text: str) -> str:
 
     def hyphen(m):
         before = re.sub(rf"[{BO}-{SC}]", "", m.string[max(0, m.start() - 24) : m.start()])
-        if QUOTATIVE.search(before):  # a dash before a quotation stays
+        if quoting_dash(before, m.string[m.end() : m.end() + 8]):  # a dash before a quotation stays
             return f"-{m.group(1)} "
         ledger.remove("lb-hyphen", "-")
         return m.group(1)
@@ -144,6 +156,7 @@ class TeiReader:
             self.note(el, out, depth, in_note)
         elif tag == "milestone":
             name = (el.get("n") or "").strip()
+            name = re.sub(r"(?<= )(\**)HV_(?=App)", r"\1", name)  # the line code after a speaker, without the siglum
             if name:
                 ledger.add("speaker", name)
                 out.append(f"\n{OWN_LINE}{name}\n")

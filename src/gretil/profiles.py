@@ -249,7 +249,13 @@ PROFILES = {
     "mvir_sau": dict(remove=[r"\{MV-S_\d+(?: ?\(\"\d+\"\))?\}"]),
     "jvkasipu": dict(remove=[r"\[#\d+\]"], sub=[(r"JKv_(?=\d)", "")]),
     "saivrliu": dict(verbatim=True, mode="lines"),
+    "hv_cumiu": dict(verbatim=True, mode="lines"),
+    "gorst_iu": dict(verbatim=True, mode="lines"),
+    "mrgt14iu": dict(verbatim=True, mode="lines"),
 }
+# the same texts with accents, and without the analysis
+PROFILES["avs_acu"] = PROFILES["avs___u"]
+PROFILES["maitrs_pu"] = PROFILES["maitrs_au"]
 
 # Further page and folio references, added to what a text's profile already says.
 MORE = {
@@ -344,6 +350,17 @@ REFERENCES = {
     "vAtsyAyana-kAmasUtra-ednirnaya": dict(tail=[r"^(?P<num>\d+\.\d+\.\d+)(?P<pada>[a-z])/\.?\s*"],
                                            heads=[r"^(?P<num>\d+\.\d+\.\d+)/\.?\s*"], merge_tail=True),
 }
+
+# GRETIL's further files (other versions and parts)
+REFERENCES.update({
+    "sukhAvatIvyUha": removes(r"(?<![\w\-])P\d{1,2}(?!\w)"),  # 67 page numbers, in order
+    "sukhAvatIvyUhavistaramAtRkA": dict(sub=[(r"Sukhv_vs_(?=\d)", "")], page=[r"Vaidya \d+"]),
+    "dharmakIrti-vAdanyAya-alt": pg(r"Vn \d+"),
+    "dharmakIrti-nyAyabinduprakaraNakArikA": dict(heads=[r"^(?P<num>\d/\d+)\s+"]),
+    # one source paragraph for every printed line
+    "zAntideva-zikSAsamuccaya-alt": dict(mode="printed-lines",
+                                         remove=[r"\[ (?:Bendall ed p|Cambridge MS f)\d+[ab]? ?---> ?\]"]),
+})
 
 # Wrapped lines of prose that the source tags as verse lines.
 WRAPPED = [

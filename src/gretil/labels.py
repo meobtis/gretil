@@ -539,10 +539,62 @@ def join_pages(units: List[Unit], code: re.Pattern) -> List[Unit]:
     return out
 
 
+QUOTES = re.compile(r"(?:āha|uktam|ucyate|sūtre|tadyathā)\s*[|]+$")
+
+
+def printed_lines(units: List[Unit], removals: List[str]) -> List[Unit]:
+    """A source with a paragraph for every printed line: page marks go, divided words are joined, and a few short
+    lines that end in a double danda are a stanza."""
+    lines: List[Unit] = []
+    for u in units:
+        if u.kind == "prose":
+            text = "\n".join(u.lines)
+            for pattern in removals:
+                text = cut(text, re.compile(pattern), "reference")
+            if not plain(text).strip() and FN_OPEN not in text:
+                continue
+            u.lines = [text]
+            previous = lines[-1] if lines else None
+            if previous and previous.kind == "prose" and re.search(r"[^\W\d_]-$", previous.lines[-1]):
+                ledger.remove("lb-hyphen", "-")
+                previous.lines[-1] = previous.lines[-1][:-1] + text
+                continue
+        lines.append(u)
+    out: List[Unit] = []
+    run: List[Unit] = []
+
+    def close():
+        texts = [bare(x.lines[0]) for x in run]
+        if (2 <= len(run) <= 8 and texts[-1].endswith("||") and all(14 <= len(x) <= 95 for x in texts)
+                and max(map(len, texts)) <= 3 * min(map(len, texts))):
+            out.append(Unit("verse", [x.lines[0] for x in run], refs=[r for x in run for r in x.refs]))
+        else:
+            out.extend(run)
+        run.clear()
+
+    for u in lines:
+        if u.kind != "prose" or len(u.lines) != 1 or "\n" in u.lines[0]:
+            close()
+            out.append(u)
+            continue
+        text = bare(u.lines[0])
+        if QUOTES.search(text):
+            close()
+            out.append(u)
+            continue
+        run.append(u)
+        if text.endswith("||"):
+            close()
+    close()
+    return out
+
+
 def process(doc: Document, profile: Profile) -> Labeller:
     lab = Labeller(doc, profile)
     if profile.page_join:
         doc.units = join_pages(doc.units, re.compile(profile.page_join))
+    if profile.mode == "printed-lines":
+        doc.units = printed_lines(doc.units, profile.remove)
     units = [x for u in doc.units for x in lab.unit(u, False)]
     if profile.merge_tail:
         units = lab.join_verses(units)

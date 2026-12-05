@@ -6,6 +6,10 @@ text and is left as it is.
 """
 
 OWN = {
+    'AryazUra-jAtakamAlA-1-15': 'AJm',
+    'mANDUkyopaniSatkArikA': 'MandUpK',
+    'sukhAvatIvyUhavistaramAtRkA': 'Sukhv',
+    'vAmanapurANasaromAhAtmya': 'VamPSm',
     'baudhAyanadharmasUtra': 'Baudh',
     '108-buddhist-stotras': 'BuSto',
     'AlambanaparIkSA': 'Āp',

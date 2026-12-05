@@ -8,7 +8,7 @@ from . import readable
 from .ir import (BASE, BC, BO, EMPHASIS, FN_CLOSE, FN_OPEN, HALF, IC, IO, L_MARK, VERSE, OWN_LINE, PAIRS, SCRIPT_TAGS, SCRIPTS,
                  Document, Unit)
 from .labels import START_MARK, bare, plain
-from .parser import QUOTATIVE
+from .parser import quoting_dash
 from .profiles import Profile
 
 CLOSERS = {v[0]: k for k, v in PAIRS.items()}
@@ -154,7 +154,7 @@ class Renderer:
         # a dash before a quotation does not divide a word: the line break after it stays a space
         pieces: List[str] = []
         for line in lines:
-            if pieces and re.search(r"-$", pieces[-1]) and QUOTATIVE.search(plain(pieces[-1])[:-1]):
+            if pieces and re.search(r"-$", pieces[-1]) and quoting_dash(plain(pieces[-1])[:-1], plain(line)):
                 pieces[-1] = f"{pieces[-1]} {line}"
             else:
                 pieces.append(line)

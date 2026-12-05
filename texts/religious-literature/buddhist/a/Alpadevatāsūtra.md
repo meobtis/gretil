@@ -22,4 +22,4 @@ keywords:
 
 evaṃ mayā śrutam ekasmiṃ samaye bhagavāṃ cchrā**va**styāṃ viharati sma jetavane anāthapiṇḍadasyārāme athānyatamā devatā atikrāntavarṇā atikrāntāyāṃ rātryāṃ yena **bha**gavāṃs tenopasaṃkrāntā upasaṃkramya bhagavataḥ pādau śirasā vanditvaikānte niṣaṇṇā apīdānīṃ tasyā devatāyā varṇā**nu**bhāvena sarvaṃ jetavanaṃ udāreṇāvabhāsena sphuṭam abhūt / ekānte niṣaṇṇā sā devatā tasyāṃ velāyāṃ gāthām abhāṣata //
 
-kiṃ**śī**lāḥ kiṃsamācārāḥ ke guṇāḥ kena karmaṇā / ke .e .ihādi .. prājñāḥ ke janā svargagāminaḥ 1 tasyā śāstā vyākārṣī devatā **..** .. .. .. ..ḥ śrūyatāṃ devate mahyaṃ ye janā svargagāminaḥ 2 prāṇātipātād viratā suśīlāḥ saṃyame ratāḥ yena hiṃsanti bhūtāni te janā svargagāminaḥ 3
+kiṃ**śī**lāḥ kiṃsamācārāḥ ke guṇāḥ kena karmaṇā / ke .e .ihādi .. prājñāḥ ke janā svargagāminaḥ 1 tasyā śāstā vyākārṣī devatā **..** .. .. .. ..ḥ śrūyatāṃ devate mahyaṃ ye janā svargagāminaḥ 2 prāṇātipātād viratā suśīlāḥ saṃyame ratāḥ yena hiṃsanti bhūtāni te janāḥ svargagāminaḥ 3

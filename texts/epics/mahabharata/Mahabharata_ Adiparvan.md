@@ -80,7 +80,7 @@ vande bhavaghnam asurāsurasiddhavandyam || 01,000.000\*0017 ||
 nārāyaṇaṃ namaskṛtya naraṃ caiva narottamam  
 devīṃ sarasvatīṃ caiva tato jayam udīrayet || 01,001.000 ||
 
-01,001.001A lomaharṣaṇaputra ugraśravāḥ sūtaḥ paurāṇiko naimiṣāraṇye śaunakasya kulapater dvādaśavārṣike satre
+lomaharṣaṇaputra ugraśravāḥ sūtaḥ paurāṇiko naimiṣāraṇye śaunakasya kulapater dvādaśavārṣike satre || 01,001.001 ||
 
 samāsīnān abhyagacchad brahmarṣīn saṃśitavratān  
 vinayāvanato bhūtvā kadā cit sūtanandanaḥ || 01,001.002 ||
@@ -325,7 +325,7 @@ upākhyānair vinā tāvad bhārataṃ procyate budhaiḥ || 01,001.061 ||
 tato 'dhyardhaśataṃ bhūyaḥ saṃkṣepaṃ kṛtavān ṛṣiḥ  
 anukramaṇim adhyāyaṃ vṛttāntānāṃ saparvaṇām || 01,001.062 ||
 
-01,001.062d@001=0057 sūtaḥ
+sūtaḥ
 
 tasyākhyānavariṣṭhasya kṛtvā dvaipāyanaḥ prabhuḥ  
 katham adhyāpayānīha śiṣyān ittham acintayat  
@@ -923,7 +923,7 @@ kālaḥ saṃkṣipate sarvāḥ prajā visṛjate punaḥ || 01,001.189 ||
 
 kālaḥ supteṣu jāgarti kālo hi duratikramaḥ || 01,001.189d\*0061 ||
 
-01,001.189d\*0062=00 saṃjaya uvāca
+saṃjaya uvāca
 
 atītān āgatān vāpi vartamānās tathā budhāḥ  
 nānuśocanti rājendra kālo hi jagadantakaḥ || 01,001.189d\*0062 ||
@@ -1020,7 +1020,7 @@ niruktam asya yo veda sarvapāpaiḥ pramucyate || 01,001.209 ||
 tapo na kalko 'dhyayanaṃ na kalkaḥ; svābhāviko vedavidhir na kalkaḥ  
 prasahya vittāharaṇaṃ na kalkas; tāny eva bhāvopahatāni kalkaḥ || 01,001.210 ||
 
-01,001.210d@003=0000 śrīsūtaḥ
+śrīsūtaḥ
 
 kṛṣṇadvaipāyanaṃ vyāsaṃ viddhi nārāyaṇaṃ vibhum  
 ko hy anyaḥ puṇḍarīkākṣān mahābhāratakṛd bhavet  
@@ -1077,7 +1077,7 @@ pitṝn saṃtarpayām āsa rudhireṇeti naḥ śrutam || 01,002.005 ||
 
 atharcīkādayo 'bhyetya pitaro brāhmaṇarṣabham || 01,002.006 ||
 
-01,002.006b\*0071=04 rāma uvāca
+rāma uvāca
 
 rāma rāma mahābhāga prītāḥ sma tava bhārgava  
 anayā pitṛbhaktyā ca vikrameṇa ca te vibho  
@@ -1660,74 +1660,45 @@ vrīhidrauṇikam ākhyānam aindradyumnaṃ tathaiva ca || 01,002.125 ||
 sāvitryauddālakīyaṃ ca vainyopākhyānam eva ca  
 rāmāyaṇam upākhyānam atraiva bahuvistaram || 01,002.126 ||
 
-01,002.126d\*0128_01(127ab) karṇasya parimoṣo 'tra kuṇḍalābhyāṃ puraṃdarāt
-
-tathā yajñavibhūtiś ca gayasyātra prakīrtitā || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_03(114) āgastyam api cākhyānaṃ yatra vātāpibhakṣaṇam
-
-01,002.126d\*0128_04(114) lopāmudrābhigamanam apatyārtham ṛṣer api
-
-01,002.126d\*0128_05(116) ṛśyaśṛṅgasya caritaṃ kaumārabrahmacāriṇaḥ
-
-01,002.126d\*0128_06(116) jāmadagnyasya rāmasya caritaṃ bhūritejasaḥ
-
-01,002.126d\*0128_07(117ab) kārtavīryavadho yatra haihayānāṃ ca varṇyate
-
-prabhāsatīrthe pāṇḍūnāṃ vṛṣṇibhiś ca samāgamaḥ || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_09(117cd) saukanyam api cākhyānaṃ cyavano yatra bhārgavaḥ
-
-01,002.126d\*0128_10(118) śaryātiyajñe nāsatyau kṛtavān somapīthinau
-
-01,002.126d\*0128_11(118) tābhyāṃ ca yatra sa munir yauvanaṃ pratipāditaḥ
-
-māndhātuś cāpy upākhyānaṃ rājño 'traiva prakīrtitam || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_13(119) jantūpākhyānam atraiva yatra putreṇa somakaḥ
-
-01,002.126d\*0128_14(119) putrārtham ayajad rājā lebhe putraśataṃ ca saḥ
-
-01,002.126d\*0128_15(115) tataḥ śyenakapotīyam upākhyānam anantaram
-
-01,002.126d\*0128_16(115) indro 'gnir yatra dharmaś ca ajijñāsañ śibiṃ nṛpam
-
-01,002.126d\*0128_17(120ab) aṣṭāvakrīyam atraiva vivādo yatra bandinā
-
+(127ab) karṇasya parimoṣo 'tra kuṇḍalābhyāṃ puraṃdarāt  
+tathā yajñavibhūtiś ca gayasyātra prakīrtitā  
+(114) āgastyam api cākhyānaṃ yatra vātāpibhakṣaṇam  
+(114) lopāmudrābhigamanam apatyārtham ṛṣer api  
+(116) ṛśyaśṛṅgasya caritaṃ kaumārabrahmacāriṇaḥ  
+(116) jāmadagnyasya rāmasya caritaṃ bhūritejasaḥ  
+(117ab) kārtavīryavadho yatra haihayānāṃ ca varṇyate  
+prabhāsatīrthe pāṇḍūnāṃ vṛṣṇibhiś ca samāgamaḥ  
+(117cd) saukanyam api cākhyānaṃ cyavano yatra bhārgavaḥ  
+(118) śaryātiyajñe nāsatyau kṛtavān somapīthinau  
+(118) tābhyāṃ ca yatra sa munir yauvanaṃ pratipāditaḥ  
+māndhātuś cāpy upākhyānaṃ rājño 'traiva prakīrtitam  
+(119) jantūpākhyānam atraiva yatra putreṇa somakaḥ  
+(119) putrārtham ayajad rājā lebhe putraśataṃ ca saḥ  
+(115) tataḥ śyenakapotīyam upākhyānam anantaram  
+(115) indro 'gnir yatra dharmaś ca ajijñāsañ śibiṃ nṛpam  
+(120ab) aṣṭāvakrīyam atraiva vivādo yatra bandinā  
 aṣṭāvakrasya viprarṣer janakasyādhvare 'bhavat  
 naiyāyikānāṃ mukhyena varuṇasyātmajena hi  
-parājito yatra bandī vāde tena mahātmanā || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_21(120cd) vijitya sāgaraṃ prāptaṃ pitaraṃ labdhavān ṛṣiḥ
-
+parājito yatra bandī vāde tena mahātmanā  
+(120cd) vijitya sāgaraṃ prāptaṃ pitaraṃ labdhavān ṛṣiḥ  
 yavakrītasya cākhyānaṃ raibhyasya ca mahātmanaḥ  
-gandhamādanayātrā ca vāso nārāyaṇāśrame || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_24(112ab) niyukto bhīmasenaś ca draupadyā gandhamādane
-
+gandhamādanayātrā ca vāso nārāyaṇāśrame  
+(112ab) niyukto bhīmasenaś ca draupadyā gandhamādane  
 vrajan pathi mahābāhur dṛṣṭavān pavanātmajam  
-kadalīkhaṇḍamadhyasthaṃ hanūmantaṃ mahābalam || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_27(112cd) yatra mandārapuṣpārthaṃ nalinīṃ tām adharṣayat
-
-01,002.126d\*0128_28(113) yatrāsya yuddham abhavat sumahad rākṣasaiḥ saha
-
-01,002.126d\*0128_29(113) yakṣaiś caiva mahāvīryair maṇimatpramukhais tathā
-
-01,002.126d\*0128_30(111cd) jaṭāsurasya ca vadho rākṣasasya vṛkodarāt
-
+kadalīkhaṇḍamadhyasthaṃ hanūmantaṃ mahābalam  
+(112cd) yatra mandārapuṣpārthaṃ nalinīṃ tām adharṣayat  
+(113) yatrāsya yuddham abhavat sumahad rākṣasaiḥ saha  
+(113) yakṣaiś caiva mahāvīryair maṇimatpramukhais tathā  
+(111cd) jaṭāsurasya ca vadho rākṣasasya vṛkodarāt  
 vṛṣaparvaṇaś ca rājarṣes tato 'bhigamanaṃ smṛtam  
 ārṣṭiṣeṇāśrame caiṣāṃ gamanaṃ vāsa eva ca  
 protsāhanaṃ ca pāñcālyā bhīmasyātra mahātmanaḥ  
 kailāsārohaṇaṃ proktaṃ yatra yakṣair balotkaṭaiḥ  
 yuddham āsīn mahāghoraṃ maṇimatpramukhaiḥ saha  
 samāgamaś ca pāṇḍūnāṃ yatra vaiśravaṇena ca  
-samāgamaś cārjunasya tatraiva bhrātṛbhiḥ saha || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_38(121) avāpya divyāny astrāṇi gurvarthe savyasācinā
-
-01,002.126d\*0128_39(121) nivātakavacair yuddhaṃ hiraṇyapuravāsibhiḥ
-
+samāgamaś cārjunasya tatraiva bhrātṛbhiḥ saha  
+(121) avāpya divyāny astrāṇi gurvarthe savyasācinā  
+(121) nivātakavacair yuddhaṃ hiraṇyapuravāsibhiḥ  
 nivātakavacair ghorair dānavaiḥ suraśatrubhiḥ  
 paulomaiḥ kālakeyaiś ca yatra yuddhaṃ kirīṭinaḥ  
 vadhaś caiṣāṃ samākhyāto rājñas tenaiva dhīmatā  
@@ -1739,40 +1710,28 @@ bhujagendreṇa balinā tasmin sugahane vane
 amokṣayad yatra cainaṃ praśnān uktvā yudhiṣṭhiraḥ  
 kāmyakāgamanaṃ caiva punas teṣāṃ mahātmanām  
 tatrasthāṃś ca punar draṣṭuṃ pāṇḍavān puruṣarṣabhān  
-vāsudevasyāgamanam atraiva parikīrtitam || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_52(124cd) mārkaṇḍeyasamasyāyām upākhyānāni sarvaśaḥ
-
+vāsudevasyāgamanam atraiva parikīrtitam  
+(124cd) mārkaṇḍeyasamasyāyām upākhyānāni sarvaśaḥ  
 pṛthor vainyasya cākhyānaṃ yatroktaṃ paramarṣiṇā  
 saṃvādaś ca sarasvatyās tārkṣyarṣeḥ sumahātmanaḥ  
 matsyopākhyānam atraiva procyate tadanantaram  
 mārkaṇḍeyasamasyā ca purāṇaṃ parikīrtyate  
 aindradyumnam upākhyānaṃ dhaundhumāraṃ tathaiva ca  
-pativratāyāś cākhyānaṃ tathaivāṅgirasaṃ smṛtam || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_59(125ab) draupadyāḥ kīrtitaś cātra saṃvādaḥ satyabhāmayā
-
-01,002.126d\*0128_60(123ab) punar dvaitavanaṃ caiva pāṇḍavāḥ samupāgatāḥ
-
-01,002.126d\*0128_61(122cd) ghoṣayātrā ca gandharvair yatra baddhaḥ suyodhanaḥ
-
+pativratāyāś cākhyānaṃ tathaivāṅgirasaṃ smṛtam  
+(125ab) draupadyāḥ kīrtitaś cātra saṃvādaḥ satyabhāmayā  
+(123ab) punar dvaitavanaṃ caiva pāṇḍavāḥ samupāgatāḥ  
+(122cd) ghoṣayātrā ca gandharvair yatra baddhaḥ suyodhanaḥ  
 hriyamāṇas tu mandātmā mokṣito 'sau kirīṭinā  
 dharmarājasya cātraiva mṛgasvapnanidarśanam  
 kāmyake kānanaśreṣṭhe punargamanam ucyate  
 vrīhidrauṇikam ākhyānam atraiva bahuvistaram  
-durvāsaso 'py upākhyānam atraiva parikīrtitam || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_67(123cd) jayadrathenāpaharo draupadyāś cāśramāntarāt
-
-01,002.126d\*0128_68(124ab) yatrainam anvayād bhīmo vāyuvegasamo jave
-
-cakre cainaṃ pañcaśikhaṃ yatra bhīmo mahābalaḥ || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_70(126cd) rāmāyaṇam upākhyānam atraiva bahuvistaram
-
-yatra rāmeṇa vikramya nihato rāvaṇo yudhi || 01,002.126d\*0128 ||
-
-01,002.126d\*0128_72(126ab) sāvitryāś cāpy upākhyānam atraiva parikīrtyate
+durvāsaso 'py upākhyānam atraiva parikīrtitam  
+(123cd) jayadrathenāpaharo draupadyāś cāśramāntarāt  
+(124ab) yatrainam anvayād bhīmo vāyuvegasamo jave  
+cakre cainaṃ pañcaśikhaṃ yatra bhīmo mahābalaḥ  
+(126cd) rāmāyaṇam upākhyānam atraiva bahuvistaram  
+yatra rāmeṇa vikramya nihato rāvaṇo yudhi  
+(126ab) sāvitryāś cāpy upākhyānam atraiva parikīrtyate || 01,002.126d\*0128 ||
 
 mārkaṇḍeyasya ca tathā devarṣer nāradasya ca || 01,002.126d\*0129 ||
 
@@ -2468,303 +2427,217 @@ tulyaṃ phalaṃ bhavati tasya ca tasya caiva || 01,002.242d\*0191 ||
 
 sūta uvāca
 
-01,003.001A janamejayaḥ pārikṣitaḥ saha bhrātṛbhiḥ kurukṣetre dīrghasatram upāste
+janamejayaḥ pārikṣitaḥ saha bhrātṛbhiḥ kurukṣetre dīrghasatram upāste  
+tasya bhrātaras trayaḥ śrutasena ugraseno bhīmasena iti || 01,003.001 ||
 
-01,003.001B tasya bhrātaras trayaḥ śrutasena ugraseno bhīmasena iti
+teṣu tat satram upāsīneṣu tatra śvābhyāgacchat sārameyaḥ  
+sa janamejayasya bhrātṛbhir abhihato rorūyamāṇo mātuḥ samīpam upāgacchat || 01,003.002 ||
 
-01,003.002A teṣu tat satram upāsīneṣu tatra śvābhyāgacchat sārameyaḥ
+taṃ mātā rorūyamāṇam uvāca  
+kiṃ rodiṣi  
+kenāsy abhihata iti || 01,003.003 ||
 
-01,003.002B sa janamejayasya bhrātṛbhir abhihato rorūyamāṇo mātuḥ samīpam upāgacchat
+sa evam ukto mātaraṃ pratyuvāca  
+janamejayasya bhrātṛbhir abhihato 'smīti || 01,003.004 ||
 
-01,003.003A taṃ mātā rorūyamāṇam uvāca
+taṃ mātā pratyuvāca  
+vyaktaṃ tvayā tatrāparāddhaṃ yenāsy abhihata iti || 01,003.005 ||
 
-01,003.003B kiṃ rodiṣi
+sa tāṃ punar uvāca  
+nāparādhyāmi kiṃ cit  
+nāvekṣe havīṃṣi nāvaliha iti || 01,003.006 ||
 
-01,003.003C kenāsy abhihata iti
-
-01,003.004A sa evam ukto mātaraṃ pratyuvāca
-
-01,003.004B janamejayasya bhrātṛbhir abhihato 'smīti
-
-01,003.005A taṃ mātā pratyuvāca
-
-01,003.005B vyaktaṃ tvayā tatrāparāddhaṃ yenāsy abhihata iti
-
-01,003.006A sa tāṃ punar uvāca
-
-01,003.006B nāparādhyāmi kiṃ cit
-
-01,003.006C nāvekṣe havīṃṣi nāvaliha iti
-
-01,003.007A tac chrutvā tasya mātā saramā putraśokārtā tat satram upāgacchad yatra sa janamejayaḥ saha bhrātṛbhir dīrghasatram upāste
+tac chrutvā tasya mātā saramā putraśokārtā tat satram upāgacchad yatra sa janamejayaḥ saha bhrātṛbhir dīrghasatram upāste || 01,003.007 ||
 
 na kiṃ cid uktavantas te | sā tān uvāca | || 01,003.008\*0192 ||
 
-01,003.008A sa tayā kruddhayā tatroktaḥ
+sa tayā kruddhayā tatroktaḥ  
+ayaṃ me putro na kiṃ cid aparādhyati  
+kimartham abhihata iti  
+yasmāc cāyam abhihato 'napakārī tasmād adṛṣṭaṃ tvāṃ bhayam āgamiṣyatīti || 01,003.008 ||
 
-01,003.008B ayaṃ me putro na kiṃ cid aparādhyati
+sa janamejaya evam ukto devaśunyā saramayā dṛḍhaṃ saṃbhrānto viṣaṇṇaś cāsīt || 01,003.009 ||
 
-01,003.008C kimartham abhihata iti
+sa tasmin satre samāpte hāstinapuraṃ pratyetya purohitam anurūpam anvicchamānaḥ paraṃ yatnam akarod yo me pāpakṛtyāṃ śamayed iti || 01,003.010 ||
 
-01,003.008D yasmāc cāyam abhihato 'napakārī tasmād adṛṣṭaṃ tvāṃ bhayam āgamiṣyatīti
+sa kadā cin mṛgayāṃ yātaḥ pārikṣito janamejayaḥ kasmiṃś cit svaviṣayoddeśe āśramam apaśyat || 01,003.011 ||
 
-01,003.009A sa janamejaya evam ukto devaśunyā saramayā dṛḍhaṃ saṃbhrānto viṣaṇṇaś cāsīt
+tatra kaś cid ṛṣir āsāṃ cakre śrutaśravā nāma  
+tasyābhimataḥ putra āste somaśravā nāma || 01,003.012 ||
 
-01,003.010A sa tasmin satre samāpte hāstinapuraṃ pratyetya purohitam anurūpam anvicchamānaḥ paraṃ yatnam akarod yo me pāpakṛtyāṃ śamayed iti
+tasya taṃ putram abhigamya janamejayaḥ pārikṣitaḥ paurohityāya vavre || 01,003.013 ||
 
-01,003.011A sa kadā cin mṛgayāṃ yātaḥ pārikṣito janamejayaḥ kasmiṃś cit svaviṣayoddeśe āśramam apaśyat
+sa namaskṛtya tam ṛṣim uvāca  
+bhagavann ayaṃ tava putro mama purohito 'stv iti || 01,003.014 ||
 
-01,003.012A tatra kaś cid ṛṣir āsāṃ cakre śrutaśravā nāma
+sa evam uktaḥ pratyuvāca  
+bho janamejaya putro 'yaṃ mama sarpyāṃ jātaḥ  
+mahātapasvī svādhyāyasaṃpanno mattapovīryasaṃbhṛto macchukraṃ pītavatyās tasyāḥ kukṣau saṃvṛddhaḥ  
+samartho 'yaṃ bhavataḥ sarvāḥ pāpakṛtyāḥ śamayitum antareṇa mahādevakṛtyām  
+asya tv ekam upāṃśuvratam  
+yad enaṃ kaś cid brāhmaṇaḥ kaṃ cid artham abhiyācet taṃ tasmai dadyād ayam  
+yady etad utsahase tato nayasvainam iti || 01,003.015 ||
 
-01,003.012B tasyābhimataḥ putra āste somaśravā nāma
+tenaivam utko janamejayas taṃ pratyuvāca  
+bhagavaṃs tathā bhaviṣyatīti || 01,003.016 ||
 
-01,003.013A tasya taṃ putram abhigamya janamejayaḥ pārikṣitaḥ paurohityāya vavre
+sa taṃ purohitam upādāyopāvṛtto bhrātṝn uvāca  
+mayāyaṃ vṛta upādhyāyaḥ  
+yad ayaṃ brūyāt tat kāryam avicārayadbhir iti || 01,003.017 ||
 
-01,003.014A sa namaskṛtya tam ṛṣim uvāca
+tenaivam uktā bhrātaras tasya tathā cakruḥ  
+sa tathā bhrātṝn saṃdiśya takṣaśilāṃ pratyabhipratasthe  
+taṃ ca deśaṃ vaśe sthāpayām āsa || 01,003.018 ||
 
-01,003.014B bhagavann ayaṃ tava putro mama purohito 'stv iti
+etasminn antare kaś cid ṛṣir dhaumyo nāmāyodaḥ  
+tasya śiṣyās trayo babhūvur upamanyur āruṇir vedaś ceti || 01,003.019 ||
 
-01,003.015A sa evam uktaḥ pratyuvāca
+sa ekaṃ śiṣyam āruṇiṃ pāñcālyaṃ preṣayām āsa  
+gaccha kedārakhaṇḍaṃ badhāneti || 01,003.020 ||
 
-01,003.015B bho janamejaya putro 'yaṃ mama sarpyāṃ jātaḥ
+sa upādhyāyena saṃdiṣṭa āruṇiḥ pāñcālyas tatra gatvā tat kedārakhaṇḍaṃ baddhuṃ nāśaknot || 01,003.021 ||
 
-01,003.015C mahātapasvī svādhyāyasaṃpanno mattapovīryasaṃbhṛto macchukraṃ pītavatyās tasyāḥ kukṣau saṃvṛddhaḥ
+sa kliśyamāno 'paśyad upāyam  
+bhavatv evaṃ kariṣyāmīti || 01,003.022 ||
 
-01,003.015D samartho 'yaṃ bhavataḥ sarvāḥ pāpakṛtyāḥ śamayitum antareṇa mahādevakṛtyām
+sa tatra saṃviveśa kedārakhaṇḍe  
+śayāne tasmiṃs tad udakaṃ tasthau || 01,003.023 ||
 
-01,003.015E asya tv ekam upāṃśuvratam
+tataḥ kadā cid upādhyāya āyodo dhaumyaḥ śiṣyān apṛcchat  
+kva āruṇiḥ pāñcālyo gata iti || 01,003.024 ||
 
-01,003.015F yad enaṃ kaś cid brāhmaṇaḥ kaṃ cid artham abhiyācet taṃ tasmai dadyād ayam
+te pratyūcuḥ  
+bhagavataiva preṣito gaccha kedārakhaṇḍaṃ badhāneti || 01,003.025 ||
 
-01,003.015G yady etad utsahase tato nayasvainam iti
+sa evam uktas tāñ śiṣyān pratyuvāca  
+tasmāt sarve tatra gacchāmo yatra sa iti || 01,003.026 ||
 
-01,003.016A tenaivam utko janamejayas taṃ pratyuvāca
+sa tatra gatvā tasyāhvānāya śabdaṃ cakāra  
+bho āruṇe pāñcālya kvāsi  
+vatsaihīti || 01,003.027 ||
 
-01,003.016B bhagavaṃs tathā bhaviṣyatīti
+sa tac chrutvā āruṇir upādhyāyavākyaṃ tasmāt kedārakhaṇḍāt sahasotthāya tam upādhyāyam upatasthe  
+provāca cainam  
+ayam asmy atra kedārakhaṇḍe niḥsaramāṇam udakam avāraṇīyaṃ saṃroddhuṃ saṃviṣṭo bhagavacchabdaṃ śrutvaiva sahasā vidārya kedārakhaṇḍaṃ bhavantam upasthitaḥ  
+tad abhivādaye bhagavantam  
+ājñāpayatu bhavān  
+kiṃ karavāṇīti || 01,003.028 ||
 
-01,003.017A sa taṃ purohitam upādāyopāvṛtto bhrātṝn uvāca
+tam upādhyāyo 'bravīt  
+yasmād bhavān kedārakhaṇḍam avadāryotthitas tasmād bhavān uddālaka eva nāmnā bhaviṣyatīti || 01,003.029 ||
 
-01,003.017B mayāyaṃ vṛta upādhyāyaḥ
+sa upādhyāyenānugṛhītaḥ  
+yasmāt tvayā madvaco 'nuṣṭhitaṃ tasmāc chreyo 'vāpsyasīti  
+sarve ca te vedāḥ pratibhāsyanti sarvāṇi ca dharmaśāstrāṇīti || 01,003.030 ||
 
-01,003.017C yad ayaṃ brūyāt tat kāryam avicārayadbhir iti
+sa evam ukta upādhyāyeneṣṭaṃ deśaṃ jagāma || 01,003.031 ||
 
-01,003.018A tenaivam uktā bhrātaras tasya tathā cakruḥ
+athāparaḥ śiṣyas tasyaivāyodasya dhaumyasyopamanyur nāma || 01,003.032 ||
 
-01,003.018B sa tathā bhrātṝn saṃdiśya takṣaśilāṃ pratyabhipratasthe
+tam upādhyāyaḥ preṣayām āsa  
+vatsopamanyo gā rakṣasveti || 01,003.033 ||
 
-01,003.018C taṃ ca deśaṃ vaśe sthāpayām āsa
+sa upādhyāyavacanād arakṣad gāḥ  
+sa cāhani gā rakṣitvā divasakṣaye 'bhyāgamyopādhyāyasyāgrataḥ sthitvā namaścakre || 01,003.034 ||
 
-01,003.019A etasminn antare kaś cid ṛṣir dhaumyo nāmāyodaḥ
+tam upādhyāyaḥ pīvānam apaśyat  
+uvāca cainam  
+vatsopamanyo kena vṛttiṃ kalpayasi  
+pīvān asi dṛḍham iti || 01,003.035 ||
 
-01,003.019B tasya śiṣyās trayo babhūvur upamanyur āruṇir vedaś ceti
-
-01,003.020A sa ekaṃ śiṣyam āruṇiṃ pāñcālyaṃ preṣayām āsa
-
-01,003.020B gaccha kedārakhaṇḍaṃ badhāneti
-
-01,003.021A sa upādhyāyena saṃdiṣṭa āruṇiḥ pāñcālyas tatra gatvā tat kedārakhaṇḍaṃ baddhuṃ nāśaknot
-
-01,003.022A sa kliśyamāno 'paśyad upāyam
-
-01,003.022B bhavatv evaṃ kariṣyāmīti
-
-01,003.023A sa tatra saṃviveśa kedārakhaṇḍe
-
-01,003.023B śayāne tasmiṃs tad udakaṃ tasthau
-
-01,003.024A tataḥ kadā cid upādhyāya āyodo dhaumyaḥ śiṣyān apṛcchat
-
-01,003.024B kva āruṇiḥ pāñcālyo gata iti
-
-01,003.025A te pratyūcuḥ
-
-01,003.025B bhagavataiva preṣito gaccha kedārakhaṇḍaṃ badhāneti
-
-01,003.026A sa evam uktas tāñ śiṣyān pratyuvāca
-
-01,003.026B tasmāt sarve tatra gacchāmo yatra sa iti
-
-01,003.027A sa tatra gatvā tasyāhvānāya śabdaṃ cakāra
-
-01,003.027B bho āruṇe pāñcālya kvāsi
-
-01,003.027C vatsaihīti
-
-01,003.028A sa tac chrutvā āruṇir upādhyāyavākyaṃ tasmāt kedārakhaṇḍāt sahasotthāya tam upādhyāyam upatasthe
-
-01,003.028B provāca cainam
-
-01,003.028C ayam asmy atra kedārakhaṇḍe niḥsaramāṇam udakam avāraṇīyaṃ saṃroddhuṃ saṃviṣṭo bhagavacchabdaṃ śrutvaiva sahasā vidārya kedārakhaṇḍaṃ bhavantam upasthitaḥ
-
-01,003.028D tad abhivādaye bhagavantam
-
-01,003.028E ājñāpayatu bhavān
-
-01,003.028F kiṃ karavāṇīti
-
-01,003.029A tam upādhyāyo 'bravīt
-
-01,003.029B yasmād bhavān kedārakhaṇḍam avadāryotthitas tasmād bhavān uddālaka eva nāmnā bhaviṣyatīti
-
-01,003.030A sa upādhyāyenānugṛhītaḥ
-
-01,003.030B yasmāt tvayā madvaco 'nuṣṭhitaṃ tasmāc chreyo 'vāpsyasīti
-
-01,003.030C sarve ca te vedāḥ pratibhāsyanti sarvāṇi ca dharmaśāstrāṇīti
-
-01,003.031A sa evam ukta upādhyāyeneṣṭaṃ deśaṃ jagāma
-
-01,003.032A athāparaḥ śiṣyas tasyaivāyodasya dhaumyasyopamanyur nāma
-
-01,003.033A tam upādhyāyaḥ preṣayām āsa
-
-01,003.033B vatsopamanyo gā rakṣasveti
-
-01,003.034A sa upādhyāyavacanād arakṣad gāḥ
-
-01,003.034B sa cāhani gā rakṣitvā divasakṣaye 'bhyāgamyopādhyāyasyāgrataḥ sthitvā namaścakre
-
-01,003.035A tam upādhyāyaḥ pīvānam apaśyat
-
-01,003.035B uvāca cainam
-
-01,003.035C vatsopamanyo kena vṛttiṃ kalpayasi
-
-01,003.035D pīvān asi dṛḍham iti
-
-01,003.036A sa upādhyāyaṃ pratyuvāca
-
-01,003.036B bhaikṣeṇa vṛttiṃ kalpayāmīti
+sa upādhyāyaṃ pratyuvāca  
+bhaikṣeṇa vṛttiṃ kalpayāmīti || 01,003.036 ||
 
 sa tathety uktvā bhaikṣaṃ caritvopādhyāyāya nyavedayat |  
 sa tasmād upādhyāyaḥ sarvam eva bhaikṣam agṛhṇāt | || 01,003.037\*0193 ||
 
-01,003.037A tam upādhyāyaḥ pratyuvāca
+tam upādhyāyaḥ pratyuvāca  
+mamānivedya bhaikṣaṃ nopayoktavyam iti || 01,003.037 ||
 
-01,003.037B mamānivedya bhaikṣaṃ nopayoktavyam iti
+sa tathety uktvā punar arakṣad gāḥ  
+rakṣitvā cāgamya tathaivopādhyāyasyāgrataḥ sthitvā namaścakre || 01,003.038 ||
 
-01,003.038A sa tathety uktvā punar arakṣad gāḥ
+tam upādhyāyas tathāpi pīvānam eva dṛṣṭvovāca  
+vatsopamanyo sarvam aśeṣatas te bhaikṣaṃ gṛhṇāmi  
+kenedānīṃ vṛttiṃ kalpayasīti || 01,003.039 ||
 
-01,003.038B rakṣitvā cāgamya tathaivopādhyāyasyāgrataḥ sthitvā namaścakre
+sa evam ukta upādhyāyena pratyuvāca  
+bhagavate nivedya pūrvam aparaṃ carāmi  
+tena vṛttiṃ kalpayāmīti || 01,003.040 ||
 
-01,003.039A tam upādhyāyas tathāpi pīvānam eva dṛṣṭvovāca
+tam upādhyāyaḥ pratyuvāca  
+naiṣā nyāyyā guruvṛttiḥ  
+anyeṣām api vṛttyuparodhaṃ karoṣy evaṃ vartamānaḥ  
+lubdho 'sīti || 01,003.041 ||
 
-01,003.039B vatsopamanyo sarvam aśeṣatas te bhaikṣaṃ gṛhṇāmi
+sa tathety uktvā gā arakṣat  
+rakṣitvā ca punar upādhyāyagṛham āgamyopādhyāyasyāgrataḥ sthitvā namaścakre || 01,003.042 ||
 
-01,003.039C kenedānīṃ vṛttiṃ kalpayasīti
+tam upādhyāyas tathāpi pīvānam eva dṛṣṭvā punar uvāca  
+ahaṃ te sarvaṃ bhaikṣaṃ gṛhṇāmi na cānyac carasi  
+pīvān asi  
+kena vṛttiṃ kalpayasīti || 01,003.043 ||
 
-01,003.040A sa evam ukta upādhyāyena pratyuvāca
+sa upādhyāyaṃ pratyuvāca  
+bho etāsāṃ gavāṃ payasā vṛttiṃ kalpayāmīti || 01,003.044 ||
 
-01,003.040B bhagavate nivedya pūrvam aparaṃ carāmi
+tam upādhyāyaḥ pratyuvāca  
+naitan nyāyyaṃ paya upayoktuṃ bhavato mayānanujñātam iti || 01,003.045 ||
 
-01,003.040C tena vṛttiṃ kalpayāmīti
+sa tatheti pratijñāya gā rakṣitvā punar upādhyāyagṛhān etya guror agrataḥ sthitvā namaścakre || 01,003.046 ||
 
-01,003.041A tam upādhyāyaḥ pratyuvāca
+tam upādhyāyaḥ pīvānam evāpaśyat  
+uvāca cainam  
+bhaikṣaṃ nāśnāsi na cānyac carasi  
+payo na pibasi  
+pīvān asi  
+kena vṛttiṃ kalpayasīti || 01,003.047 ||
 
-01,003.041B naiṣā nyāyyā guruvṛttiḥ
+sa evam ukta upādhyāyaṃ pratyuvāca  
+bhoḥ phenaṃ pibāmi yam ime vatsā mātṝṇāṃ stanaṃ pibanta udgirantīti || 01,003.048 ||
 
-01,003.041C anyeṣām api vṛttyuparodhaṃ karoṣy evaṃ vartamānaḥ
+tam upādhyāyaḥ pratyuvāca  
+ete tvadanukampayā guṇavanto vatsāḥ prabhūtataraṃ phenam udgiranti  
+tad evam api vatsānāṃ vṛttyuparodhaṃ karoṣy evaṃ vartamānaḥ  
+phenam api bhavān na pātum arhatīti || 01,003.049 ||
 
-01,003.041D lubdho 'sīti
+sa tatheti pratijñāya nirāhāras tā gā arakṣat  
+tathā pratiṣiddho bhaikṣaṃ nāśnāti na cānyac carati  
+payo na pibati  
+phenaṃ nopayuṅkte || 01,003.050 ||
 
-01,003.042A sa tathety uktvā gā arakṣat
+sa kadā cid araṇye kṣudhārto 'rkapatrāṇy abhakṣayat || 01,003.051 ||
 
-01,003.042B rakṣitvā ca punar upādhyāyagṛham āgamyopādhyāyasyāgrataḥ sthitvā namaścakre
-
-01,003.043A tam upādhyāyas tathāpi pīvānam eva dṛṣṭvā punar uvāca
-
-01,003.043B ahaṃ te sarvaṃ bhaikṣaṃ gṛhṇāmi na cānyac carasi
-
-01,003.043C pīvān asi
-
-01,003.043D kena vṛttiṃ kalpayasīti
-
-01,003.044A sa upādhyāyaṃ pratyuvāca
-
-01,003.044B bho etāsāṃ gavāṃ payasā vṛttiṃ kalpayāmīti
-
-01,003.045A tam upādhyāyaḥ pratyuvāca
-
-01,003.045B naitan nyāyyaṃ paya upayoktuṃ bhavato mayānanujñātam iti
-
-01,003.046A sa tatheti pratijñāya gā rakṣitvā punar upādhyāyagṛhān etya guror agrataḥ sthitvā namaścakre
-
-01,003.047A tam upādhyāyaḥ pīvānam evāpaśyat
-
-01,003.047B uvāca cainam
-
-01,003.047C bhaikṣaṃ nāśnāsi na cānyac carasi
-
-01,003.047D payo na pibasi
-
-01,003.047E pīvān asi
-
-01,003.047F kena vṛttiṃ kalpayasīti
-
-01,003.048A sa evam ukta upādhyāyaṃ pratyuvāca
-
-01,003.048B bhoḥ phenaṃ pibāmi yam ime vatsā mātṝṇāṃ stanaṃ pibanta udgirantīti
-
-01,003.049A tam upādhyāyaḥ pratyuvāca
-
-01,003.049B ete tvadanukampayā guṇavanto vatsāḥ prabhūtataraṃ phenam udgiranti
-
-01,003.049C tad evam api vatsānāṃ vṛttyuparodhaṃ karoṣy evaṃ vartamānaḥ
-
-01,003.049D phenam api bhavān na pātum arhatīti
-
-01,003.050A sa tatheti pratijñāya nirāhāras tā gā arakṣat
-
-01,003.050B tathā pratiṣiddho bhaikṣaṃ nāśnāti na cānyac carati
-
-01,003.050C payo na pibati
-
-01,003.050D phenaṃ nopayuṅkte
-
-01,003.051A sa kadā cid araṇye kṣudhārto 'rkapatrāṇy abhakṣayat
-
-01,003.052A sa tair arkapatrair bhakṣitaiḥ kṣārakaṭūṣṇavipākibhiś cakṣuṣy upahato 'ndho 'bhavat
-
-01,003.052B so 'ndho 'pi caṅkramyamāṇaḥ kūpe 'patat
+sa tair arkapatrair bhakṣitaiḥ kṣārakaṭūṣṇavipākibhiś cakṣuṣy upahato 'ndho 'bhavat  
+so 'ndho 'pi caṅkramyamāṇaḥ kūpe 'patat || 01,003.052 ||
 
 nāyāty upamanyuḥ | ta ūcuḥ | vanaṃ gato gā rakṣitum iti |  
 tān āha upādhyāyaḥ | || 01,003.053\*0194 ||
 
-01,003.053A atha tasminn anāgacchaty upādhyāyaḥ śiṣyān avocat
+atha tasminn anāgacchaty upādhyāyaḥ śiṣyān avocat  
+mayopamanyuḥ sarvataḥ pratiṣiddhaḥ  
+sa niyataṃ kupitaḥ  
+tato nāgacchati ciragataś ceti || 01,003.053 ||
 
-01,003.053B mayopamanyuḥ sarvataḥ pratiṣiddhaḥ
+sa evam uktvā gatvāraṇyam upamanyor āhvānaṃ cakre  
+bho upamanyo kvāsi  
+vatsaihīti || 01,003.054 ||
 
-01,003.053C sa niyataṃ kupitaḥ
+sa tadāhvānam upādhyāyāc chrutvā pratyuvācoccaiḥ  
+ayam asmi bho upādhyāya kūpe patita iti || 01,003.055 ||
 
-01,003.053D tato nāgacchati ciragataś ceti
+tam upādhyāyaḥ pratyuvāca  
+katham asi kūpe patita iti || 01,003.056 ||
 
-01,003.054A sa evam uktvā gatvāraṇyam upamanyor āhvānaṃ cakre
+sa taṃ pratyuvāca  
+arkapatrāṇi bhakṣayitvāndhībhūto 'smi  
+ataḥ kūpe patita iti || 01,003.057 ||
 
-01,003.054B bho upamanyo kvāsi
+tam upādhyāyaḥ pratyuvāca  
+aśvinau stuhi  
+tau tvāṃ cakṣuṣmantaṃ kariṣyato devabhiṣajāv iti || 01,003.058 ||
 
-01,003.054C vatsaihīti
-
-01,003.055A sa tadāhvānam upādhyāyāc chrutvā pratyuvācoccaiḥ
-
-01,003.055B ayam asmi bho upādhyāya kūpe patita iti
-
-01,003.056A tam upādhyāyaḥ pratyuvāca
-
-01,003.056B katham asi kūpe patita iti
-
-01,003.057A sa taṃ pratyuvāca
-
-01,003.057B arkapatrāṇi bhakṣayitvāndhībhūto 'smi
-
-01,003.057C ataḥ kūpe patita iti
-
-01,003.058A tam upādhyāyaḥ pratyuvāca
-
-01,003.058B aśvinau stuhi
-
-01,003.058C tau tvāṃ cakṣuṣmantaṃ kariṣyato devabhiṣajāv iti
-
-01,003.059A sa evam ukta upādhyāyena stotuṃ pracakrame devāv aśvinau vāgbhir ṛgbhiḥ
+sa evam ukta upādhyāyena stotuṃ pracakrame devāv aśvinau vāgbhir ṛgbhiḥ || 01,003.059 ||
 
 pra pūrvagau pūrvajau citrabhānū; girā vā śaṃsāmi tapanāv anantau  
 divyau suparṇau virajau vimānāv; adhikṣiyantau bhuvanāni viśvā || 01,003.060 ||
@@ -2809,395 +2682,276 @@ yuvāṃ śaraṇyau śaraṇaṃ prapadye || 01,003.070\*0196 ||
 mukhena garbhaṃ labhatāṃ yuvānau; gatāsur etat prapadena sūte  
 sadyo jāto mātaram atti garbhas; tāv aśvinau muñcatho jīvase gāḥ || 01,003.070 ||
 
-01,003.071A evaṃ tenābhiṣṭutāv aśvināv ājagmatuḥ
+evaṃ tenābhiṣṭutāv aśvināv ājagmatuḥ  
+āhatuś cainam  
+prītau svaḥ  
+eṣa te 'pūpaḥ  
+aśānainam iti || 01,003.071 ||
 
-01,003.071B āhatuś cainam
+sa evam uktaḥ pratyuvāca  
+nānṛtam ūcatur bhavantau  
+na tv aham etam apūpam upayoktum utsahe anivedya gurava iti || 01,003.072 ||
 
-01,003.071C prītau svaḥ
+tatas tam aśvināv ūcatuḥ  
+āvābhyāṃ purastād bhavata upādhyāyenaivam evābhiṣṭutābhyām apūpaḥ prītābhyāṃ dattaḥ  
+upayuktaś ca sa tenānivedya gurave  
+tvam api tathaiva kuruṣva yathā kṛtam upādhyāyeneti || 01,003.073 ||
 
-01,003.071D eṣa te 'pūpaḥ
+sa evam uktaḥ punar eva pratyuvācaitau  
+pratyanunaye bhavantāv aśvinau  
+notsahe 'ham anivedyopādhyāyāyopayoktum iti || 01,003.074 ||
 
-01,003.071E aśānainam iti
+tam aśvināv āhatuḥ  
+prītau svas tavānayā guruvṛttyā  
+upādhyāyasya te kārṣṇāyasā dantāḥ  
+bhavato hiraṇmayā bhaviṣyanti  
+cakṣuṣmāṃś ca bhaviṣyasi  
+śreyaś cāvāpsyasīti || 01,003.075 ||
 
-01,003.072A sa evam uktaḥ pratyuvāca
+sa evam ukto 'śvibhyāṃ labdhacakṣur upādhyāyasakāśam āgamyopādhyāyam abhivādyācacakṣe  
+sa cāsya prītimān abhūt || 01,003.076 ||
 
-01,003.072B nānṛtam ūcatur bhavantau
+āha cainam  
+yathāśvināv āhatus tathā tvaṃ śreyo 'vāpsyasīti  
+sarve ca te vedāḥ pratibhāsyantīti || 01,003.077 ||
 
-01,003.072C na tv aham etam apūpam upayoktum utsahe anivedya gurava iti
+eṣā tasyāpi parīkṣopamanyoḥ || 01,003.078 ||
 
-01,003.073A tatas tam aśvināv ūcatuḥ
+athāparaḥ śiṣyas tasyaivāyodasya dhaumyasya vedo nāma || 01,003.079 ||
 
-01,003.073B āvābhyāṃ purastād bhavata upādhyāyenaivam evābhiṣṭutābhyām apūpaḥ prītābhyāṃ dattaḥ
+tam upādhyāyaḥ saṃdideśa  
+vatsa veda ihāsyatām  
+bhavatā madgṛhe kaṃ cit kālaṃ śuśrūṣamāṇena bhavitavyam  
+śreyas te bhaviṣyatīti || 01,003.080 ||
 
-01,003.073C upayuktaś ca sa tenānivedya gurave
+sa tathety uktvā gurukule dīrghakālaṃ guruśuśrūṣaṇaparo 'vasat  
+gaur iva nityaṃ guruṣu dhūrṣu niyujyamānaḥ śītoṣṇakṣuttṛṣṇāduḥkhasahaḥ sarvatrāpratikūlaḥ || 01,003.081 ||
 
-01,003.073D tvam api tathaiva kuruṣva yathā kṛtam upādhyāyeneti
+tasya mahatā kālena guruḥ paritoṣaṃ jagāma  
+tatparitoṣāc ca śreyaḥ sarvajñatāṃ cāvāpa  
+eṣā tasyāpi parīkṣā vedasya || 01,003.082 ||
 
-01,003.074A sa evam uktaḥ punar eva pratyuvācaitau
+sa upādhyāyenānujñātaḥ samāvṛttas tasmād gurukulavāsād gṛhāśramaṃ pratyapadyata  
+tasyāpi svagṛhe vasatas trayaḥ śiṣyā babhūvuḥ || 01,003.083 ||
 
-01,003.074B pratyanunaye bhavantāv aśvinau
+sa śiṣyān na kiṃ cid uvāca  
+karma vā kriyatāṃ guruśuśrūṣā veti  
+duḥkhābhijño hi gurukulavāsasya śiṣyān parikleśena yojayituṃ neyeṣa || 01,003.084 ||
 
-01,003.074C notsahe 'ham anivedyopādhyāyāyopayoktum iti
+atha kasya cit kālasya vedaṃ brāhmaṇaṃ janamejayaḥ pauṣyaś ca kṣatriyāv upetyopādhyāyaṃ varayāṃ cakratuḥ || 01,003.085 ||
 
-01,003.075A tam aśvināv āhatuḥ
+sa kadā cid yājyakāryeṇābhiprasthita uttaṅkaṃ nāma śiṣyaṃ niyojayām āsa  
+bho uttaṅka yat kiṃ cid asmadgṛhe parihīyate tad icchāmy aham aparihīṇaṃ bhavatā kriyamāṇam iti || 01,003.086 ||
 
-01,003.075B prītau svas tavānayā guruvṛttyā
+sa evaṃ pratisamādiśyottaṅkaṃ vedaḥ pravāsaṃ jagāma || 01,003.087 ||
 
-01,003.075C upādhyāyasya te kārṣṇāyasā dantāḥ
+athottaṅko guruśuśrūṣur guruniyogam anutiṣṭhamānas tatra gurukule vasati sma || 01,003.088 ||
 
-01,003.075D bhavato hiraṇmayā bhaviṣyanti
-
-01,003.075E cakṣuṣmāṃś ca bhaviṣyasi
-
-01,003.075F śreyaś cāvāpsyasīti
-
-01,003.076A sa evam ukto 'śvibhyāṃ labdhacakṣur upādhyāyasakāśam āgamyopādhyāyam abhivādyācacakṣe
-
-01,003.076B sa cāsya prītimān abhūt
-
-01,003.077A āha cainam
-
-01,003.077B yathāśvināv āhatus tathā tvaṃ śreyo 'vāpsyasīti
-
-01,003.077C sarve ca te vedāḥ pratibhāsyantīti
-
-01,003.078A eṣā tasyāpi parīkṣopamanyoḥ
-
-01,003.079A athāparaḥ śiṣyas tasyaivāyodasya dhaumyasya vedo nāma
-
-01,003.080A tam upādhyāyaḥ saṃdideśa
-
-01,003.080B vatsa veda ihāsyatām
-
-01,003.080C bhavatā madgṛhe kaṃ cit kālaṃ śuśrūṣamāṇena bhavitavyam
-
-01,003.080D śreyas te bhaviṣyatīti
-
-01,003.081A sa tathety uktvā gurukule dīrghakālaṃ guruśuśrūṣaṇaparo 'vasat
-
-01,003.081B gaur iva nityaṃ guruṣu dhūrṣu niyujyamānaḥ śītoṣṇakṣuttṛṣṇāduḥkhasahaḥ sarvatrāpratikūlaḥ
-
-01,003.082A tasya mahatā kālena guruḥ paritoṣaṃ jagāma
-
-01,003.082B tatparitoṣāc ca śreyaḥ sarvajñatāṃ cāvāpa
-
-01,003.082C eṣā tasyāpi parīkṣā vedasya
-
-01,003.083A sa upādhyāyenānujñātaḥ samāvṛttas tasmād gurukulavāsād gṛhāśramaṃ pratyapadyata
-
-01,003.083B tasyāpi svagṛhe vasatas trayaḥ śiṣyā babhūvuḥ
-
-01,003.084A sa śiṣyān na kiṃ cid uvāca
-
-01,003.084B karma vā kriyatāṃ guruśuśrūṣā veti
-
-01,003.084C duḥkhābhijño hi gurukulavāsasya śiṣyān parikleśena yojayituṃ neyeṣa
-
-01,003.085A atha kasya cit kālasya vedaṃ brāhmaṇaṃ janamejayaḥ pauṣyaś ca kṣatriyāv upetyopādhyāyaṃ varayāṃ cakratuḥ
-
-01,003.086A sa kadā cid yājyakāryeṇābhiprasthita uttaṅkaṃ nāma śiṣyaṃ niyojayām āsa
-
-01,003.086B bho uttaṅka yat kiṃ cid asmadgṛhe parihīyate tad icchāmy aham aparihīṇaṃ bhavatā kriyamāṇam iti
-
-01,003.087A sa evaṃ pratisamādiśyottaṅkaṃ vedaḥ pravāsaṃ jagāma
-
-01,003.088A athottaṅko guruśuśrūṣur guruniyogam anutiṣṭhamānas tatra gurukule vasati sma
-
-01,003.089A sa vasaṃs tatropādhyāyastrībhiḥ sahitābhir āhūyoktaḥ
-
-01,003.089B upādhyāyinī te ṛtumatī
-
-01,003.089C upādhyāyaś ca proṣitaḥ
-
-01,003.089D asyā yathāyam ṛtur vandhyo na bhavati tathā kriyatām
-
-01,003.089E etad viṣīdatīti
+sa vasaṃs tatropādhyāyastrībhiḥ sahitābhir āhūyoktaḥ  
+upādhyāyinī te ṛtumatī  
+upādhyāyaś ca proṣitaḥ  
+asyā yathāyam ṛtur vandhyo na bhavati tathā kriyatām  
+etad viṣīdatīti || 01,003.089 ||
 
 tasya strīvākyaṃ na kāryam iti dharmalopabhayād evam avadat | || 01,003.090\*0197 ||
 
-01,003.090A sa evam uktas tāḥ striyaḥ pratyuvāca
+sa evam uktas tāḥ striyaḥ pratyuvāca  
+na mayā strīṇāṃ vacanād idam akāryaṃ kāryam  
+na hy aham upādhyāyena saṃdiṣṭaḥ  
+akāryam api tvayā kāryam iti || 01,003.090 ||
 
-01,003.090B na mayā strīṇāṃ vacanād idam akāryaṃ kāryam
-
-01,003.090C na hy aham upādhyāyena saṃdiṣṭaḥ
-
-01,003.090D akāryam api tvayā kāryam iti
-
-01,003.091A tasya punar upādhyāyaḥ kālāntareṇa gṛhān upajagāma tasmāt pravāsāt
-
-01,003.091B sa tadvṛttaṃ tasyāśeṣam upalabhya prītimān abhūt
+tasya punar upādhyāyaḥ kālāntareṇa gṛhān upajagāma tasmāt pravāsāt  
+sa tadvṛttaṃ tasyāśeṣam upalabhya prītimān abhūt || 01,003.091 ||
 
 sa uvāca | sarvaṃ kṛtam iti | upādhyāyaḥ pratyuvāca | || 01,003.092\*0198 ||
 
-01,003.092A uvāca cainam
+uvāca cainam  
+vatsottaṅka kiṃ te priyaṃ karavāṇīti  
+dharmato hi śuśrūṣito 'smi bhavatā  
+tena prītiḥ paraspareṇa nau saṃvṛddhā  
+tad anujāne bhavantam  
+sarvām eva siddhiṃ prāpsyasi  
+gamyatām iti || 01,003.092 ||
 
-01,003.092B vatsottaṅka kiṃ te priyaṃ karavāṇīti
+sa evam uktaḥ pratyuvāca  
+kiṃ te priyaṃ karavāṇīti  
+evaṃ hy āhuḥ || 01,003.093 ||
 
-01,003.092C dharmato hi śuśrūṣito 'smi bhavatā
+yaś cādharmeṇa vibrūyād yaś cādharmeṇa pṛcchati || 01,003.094 ||
 
-01,003.092D tena prītiḥ paraspareṇa nau saṃvṛddhā
+tayor anyataraḥ praiti vidveṣaṃ cādhigacchati  
+so 'ham anujñāto bhavatā icchāmīṣṭaṃ te gurvartham upahartum iti || 01,003.095 ||
 
-01,003.092E tad anujāne bhavantam
+tenaivam ukta upādhyāyaḥ pratyuvāca  
+vatsottaṅka uṣyatāṃ tāvad iti || 01,003.096 ||
 
-01,003.092F sarvām eva siddhiṃ prāpsyasi
-
-01,003.092G gamyatām iti
-
-01,003.093A sa evam uktaḥ pratyuvāca
-
-01,003.093B kiṃ te priyaṃ karavāṇīti
-
-01,003.093C evaṃ hy āhuḥ
-
-01,003.094A yaś cādharmeṇa vibrūyād yaś cādharmeṇa pṛcchati
-
-01,003.095A tayor anyataraḥ praiti vidveṣaṃ cādhigacchati
-
-01,003.095B so 'ham anujñāto bhavatā icchāmīṣṭaṃ te gurvartham upahartum iti
-
-01,003.096A tenaivam ukta upādhyāyaḥ pratyuvāca
-
-01,003.096B vatsottaṅka uṣyatāṃ tāvad iti
-
-01,003.097A sa kadā cit tam upādhyāyam āhottaṅkaḥ
-
-01,003.097B ājñāpayatu bhavān
-
-01,003.097C kiṃ te priyam upaharāmi gurvartham iti
+sa kadā cit tam upādhyāyam āhottaṅkaḥ  
+ājñāpayatu bhavān  
+kiṃ te priyam upaharāmi gurvartham iti || 01,003.097 ||
 
 tenaivam ukta upādhyāyaḥ pratyuvāca | kimartham upahareyam iti | || 01,003.098\*0199 ||
 
-01,003.098A tam upādhyāyaḥ pratyuvāca
+tam upādhyāyaḥ pratyuvāca  
+vatsottaṅka bahuśo māṃ codayasi gurvartham upahareyam iti  
+tad gaccha  
+enāṃ praviśyopādhyāyinīṃ pṛccha kim upaharāmīti  
+eṣā yad bravīti tad upaharasveti || 01,003.098 ||
 
-01,003.098B vatsottaṅka bahuśo māṃ codayasi gurvartham upahareyam iti
+sa evam ukta upādhyāyenopādhyāyinīm apṛcchat  
+bhavaty upādhyāyenāsmy anujñāto gṛhaṃ gantum  
+tad icchāmīṣṭaṃ te gurvartham upahṛtyānṛṇo gantum  
+tad ājñāpayatu bhavatī  
+kim upaharāmi gurvartham iti || 01,003.099 ||
 
-01,003.098C tad gaccha
+saivam uktopādhyāyiny uttaṅkaṃ pratyuvāca  
+gaccha pauṣyaṃ rājānam  
+bhikṣasva tasya kṣatriyayā pinaddhe kuṇḍale  
+te ānayasva  
+itaś caturthe 'hani puṇyakaṃ bhavitā  
+tābhyām ābaddhābhyāṃ brāhmaṇān pariveṣṭum icchāmi  
+śobhamānā yathā tābhyāṃ kuṇḍalābhyāṃ tasminn ahani saṃpādayasva  
+śreyo hi te syāt kṣaṇaṃ kurvata iti || 01,003.100 ||
 
-01,003.098D enāṃ praviśyopādhyāyinīṃ pṛccha kim upaharāmīti
+sa evam ukta upādhyāyinyā prātiṣṭhatottaṅkaḥ  
+sa pathi gacchann apaśyad ṛṣabham atipramāṇaṃ tam adhirūḍhaṃ ca puruṣam atipramāṇam eva || 01,003.101 ||
 
-01,003.098E eṣā yad bravīti tad upaharasveti
+sa puruṣa uttaṅkam abhyabhāṣata  
+uttaṅkaitat purīṣam asya ṛṣabhasya bhakṣayasveti || 01,003.102 ||
 
-01,003.099A sa evam ukta upādhyāyenopādhyāyinīm apṛcchat
+sa evam ukto naicchat || 01,003.103 ||
 
-01,003.099B bhavaty upādhyāyenāsmy anujñāto gṛhaṃ gantum
+tam āha puruṣo bhūyaḥ  
+bhakṣayasvottaṅka  
+mā vicāraya  
+upādhyāyenāpi te bhakṣitaṃ pūrvam iti || 01,003.104 ||
 
-01,003.099C tad icchāmīṣṭaṃ te gurvartham upahṛtyānṛṇo gantum
+sa evam ukto bāḍham ity uktvā tadā tad ṛṣabhasya purīṣaṃ mūtraṃ ca bhakṣayitvottaṅkaḥ pratasthe yatra sa kṣatriyaḥ pauṣyaḥ || 01,003.105 ||
 
-01,003.099D tad ājñāpayatu bhavatī
+tam upetyāpaśyad uttaṅka āsīnam  
+sa tam upetyāśīrbhir abhinandyovāca  
+arthī bhavantam upagato 'smīti || 01,003.106 ||
 
-01,003.099E kim upaharāmi gurvartham iti
+sa enam abhivādyovāca  
+bhagavan pauṣyaḥ khalv aham  
+kiṃ karavāṇīti || 01,003.107 ||
 
-01,003.100A saivam uktopādhyāyiny uttaṅkaṃ pratyuvāca
-
-01,003.100B gaccha pauṣyaṃ rājānam
-
-01,003.100C bhikṣasva tasya kṣatriyayā pinaddhe kuṇḍale
-
-01,003.100D te ānayasva
-
-01,003.100E itaś caturthe 'hani puṇyakaṃ bhavitā
-
-01,003.100F tābhyām ābaddhābhyāṃ brāhmaṇān pariveṣṭum icchāmi
-
-01,003.100G śobhamānā yathā tābhyāṃ kuṇḍalābhyāṃ tasminn ahani saṃpādayasva
-
-01,003.100H śreyo hi te syāt kṣaṇaṃ kurvata iti
-
-01,003.101A sa evam ukta upādhyāyinyā prātiṣṭhatottaṅkaḥ
-
-01,003.101B sa pathi gacchann apaśyad ṛṣabham atipramāṇaṃ tam adhirūḍhaṃ ca puruṣam atipramāṇam eva
-
-01,003.102A sa puruṣa uttaṅkam abhyabhāṣata
-
-01,003.102B uttaṅkaitat purīṣam asya ṛṣabhasya bhakṣayasveti
-
-01,003.103A sa evam ukto naicchat
-
-01,003.104A tam āha puruṣo bhūyaḥ
-
-01,003.104B bhakṣayasvottaṅka
-
-01,003.104C mā vicāraya
-
-01,003.104D upādhyāyenāpi te bhakṣitaṃ pūrvam iti
-
-01,003.105A sa evam ukto bāḍham ity uktvā tadā tad ṛṣabhasya purīṣaṃ mūtraṃ ca bhakṣayitvottaṅkaḥ pratasthe yatra sa kṣatriyaḥ pauṣyaḥ
-
-01,003.106A tam upetyāpaśyad uttaṅka āsīnam
-
-01,003.106B sa tam upetyāśīrbhir abhinandyovāca
-
-01,003.106C arthī bhavantam upagato 'smīti
-
-01,003.107A sa enam abhivādyovāca
-
-01,003.107B bhagavan pauṣyaḥ khalv aham
-
-01,003.107C kiṃ karavāṇīti
-
-01,003.108A tam uvācottaṅkaḥ
-
-01,003.108B gurvarthe kuṇḍalābhyām arthy āgato 'smīti ye te kṣatriyayā pinaddhe kuṇḍale te bhavān dātum arhatīti
+tam uvācottaṅkaḥ  
+gurvarthe kuṇḍalābhyām arthy āgato 'smīti ye te kṣatriyayā pinaddhe kuṇḍale te bhavān dātum arhatīti || 01,003.108 ||
 
 tasyās tat strīdhanaṃ iṃdreṇa yajñe tuṣṭena dattam āsīt | || 01,003.109\*0200 ||
 
-01,003.109A taṃ pauṣyaḥ pratyuvāca
+taṃ pauṣyaḥ pratyuvāca  
+praviśyāntaḥpuraṃ kṣatriyā yācyatām iti || 01,003.109 ||
 
-01,003.109B praviśyāntaḥpuraṃ kṣatriyā yācyatām iti
+sa tenaivam uktaḥ praviśyāntaḥpuraṃ kṣatriyāṃ nāpaśyat || 01,003.110 ||
 
-01,003.110A sa tenaivam uktaḥ praviśyāntaḥpuraṃ kṣatriyāṃ nāpaśyat
+sa pauṣyaṃ punar uvāca  
+na yuktaṃ bhavatā vayam anṛtenopacaritum  
+na hi te kṣatriyāntaḥpure saṃnihitā  
+naināṃ paśyāmīti || 01,003.111 ||
 
-01,003.111A sa pauṣyaṃ punar uvāca
+sa evam uktaḥ pauṣyas taṃ pratyuvāca  
+saṃprati bhavān ucchiṣṭaḥ  
+smara tāvat  
+na hi sā kṣatriyā ucchiṣṭenāśucinā vā śakyā draṣṭum  
+pativratātvād eṣā nāśucer darśanam upaitīti || 01,003.112 ||
 
-01,003.111B na yuktaṃ bhavatā vayam anṛtenopacaritum
+athaivam ukta uttaṅkaḥ smṛtvovāca  
+asti khalu mayocchiṣṭenopaspṛṣṭaṃ śīghraṃ gacchatā ceti || 01,003.113 ||
 
-01,003.111C na hi te kṣatriyāntaḥpure saṃnihitā
+taṃ pauṣyaḥ pratyuvāca  
+etat tad evaṃ hi  
+na gacchatopaspṛṣṭaṃ bhavati na sthiteneti || 01,003.114 ||
 
-01,003.111D naināṃ paśyāmīti
+athottaṅkas tathety uktvā prāṅmukha upaviśya suprakṣālitapāṇipādavadano 'śabdābhir hṛdayaṃgamābhir adbhir upaspṛśya triḥ pītvā dviḥ parimṛjya khāny adbhir upaspṛśyāntaḥpuraṃ praviśya tāṃ kṣatriyām apaśyat || 01,003.115 ||
 
-01,003.112A sa evam uktaḥ pauṣyas taṃ pratyuvāca
+sā ca dṛṣṭvaivottaṅkam abhyutthāyābhivādyovāca  
+svāgataṃ te bhagavan  
+ājñāpaya kiṃ karavāṇīti || 01,003.116 ||
 
-01,003.112B saṃprati bhavān ucchiṣṭaḥ
+sa tām uvāca  
+ete kuṇḍale gurvarthaṃ me bhikṣite dātum arhasīti || 01,003.117 ||
 
-01,003.112C smara tāvat
+sā prītā tena tasya sadbhāvena pātram ayam anatikramaṇīyaś ceti matvā te kuṇḍale avamucyāsmai prāyacchat || 01,003.118 ||
 
-01,003.112D na hi sā kṣatriyā ucchiṣṭenāśucinā vā śakyā draṣṭum
+āha cainam  
+ete kuṇḍale takṣako nāgarājaḥ prārthayati  
+apramatto netum arhasīti || 01,003.119 ||
 
-01,003.112E pativratātvād eṣā nāśucer darśanam upaitīti
+sa evam uktas tāṃ kṣatriyāṃ pratyuvāca  
+bhavati sunirvṛtā bhava  
+na māṃ śaktas takṣako nāgarājo dharṣayitum iti || 01,003.120 ||
 
-01,003.113A athaivam ukta uttaṅkaḥ smṛtvovāca
+sa evam uktvā tāṃ kṣatriyām āmantrya pauṣyasakāśam āgacchat || 01,003.121 ||
 
-01,003.113B asti khalu mayocchiṣṭenopaspṛṣṭaṃ śīghraṃ gacchatā ceti
+sa taṃ dṛṣṭvovāca  
+bhoḥ pauṣya prīto 'smīti || 01,003.122 ||
 
-01,003.114A taṃ pauṣyaḥ pratyuvāca
+taṃ pauṣyaḥ pratyuvāca  
+bhagavaṃś cirasya pātram āsādyate  
+bhavāṃś ca guṇavān atithiḥ  
+tat kariṣye śrāddham  
+kṣaṇaḥ kriyatām iti || 01,003.123 ||
 
-01,003.114B etat tad evaṃ hi
+tam uttaṅkaḥ pratyuvāca  
+kṛtakṣaṇa evāsmi  
+śīghram icchāmi yathopapannam annam upahṛtaṃ bhavateti || 01,003.124 ||
 
-01,003.114C na gacchatopaspṛṣṭaṃ bhavati na sthiteneti
+sa tathety uktvā yathopapannenānnenainaṃ bhojayām āsa || 01,003.125 ||
 
-01,003.115A athottaṅkas tathety uktvā prāṅmukha upaviśya suprakṣālitapāṇipādavadano 'śabdābhir hṛdayaṃgamābhir adbhir upaspṛśya triḥ pītvā dviḥ parimṛjya khāny adbhir upaspṛśyāntaḥpuraṃ praviśya tāṃ kṣatriyām apaśyat
-
-01,003.116A sā ca dṛṣṭvaivottaṅkam abhyutthāyābhivādyovāca
-
-01,003.116B svāgataṃ te bhagavan
-
-01,003.116C ājñāpaya kiṃ karavāṇīti
-
-01,003.117A sa tām uvāca
-
-01,003.117B ete kuṇḍale gurvarthaṃ me bhikṣite dātum arhasīti
-
-01,003.118A sā prītā tena tasya sadbhāvena pātram ayam anatikramaṇīyaś ceti matvā te kuṇḍale avamucyāsmai prāyacchat
-
-01,003.119A āha cainam
-
-01,003.119B ete kuṇḍale takṣako nāgarājaḥ prārthayati
-
-01,003.119C apramatto netum arhasīti
-
-01,003.120A sa evam uktas tāṃ kṣatriyāṃ pratyuvāca
-
-01,003.120B bhavati sunirvṛtā bhava
-
-01,003.120C na māṃ śaktas takṣako nāgarājo dharṣayitum iti
-
-01,003.121A sa evam uktvā tāṃ kṣatriyām āmantrya pauṣyasakāśam āgacchat
-
-01,003.122A sa taṃ dṛṣṭvovāca
-
-01,003.122B bhoḥ pauṣya prīto 'smīti
-
-01,003.123A taṃ pauṣyaḥ pratyuvāca
-
-01,003.123B bhagavaṃś cirasya pātram āsādyate
-
-01,003.123C bhavāṃś ca guṇavān atithiḥ
-
-01,003.123D tat kariṣye śrāddham
-
-01,003.123E kṣaṇaḥ kriyatām iti
-
-01,003.124A tam uttaṅkaḥ pratyuvāca
-
-01,003.124B kṛtakṣaṇa evāsmi
-
-01,003.124C śīghram icchāmi yathopapannam annam upahṛtaṃ bhavateti
-
-01,003.125A sa tathety uktvā yathopapannenānnenainaṃ bhojayām āsa
-
-01,003.126A athottaṅkaḥ śītam annaṃ sakeśaṃ dṛṣṭvā aśucy etad iti matvā pauṣyam uvāca
-
-01,003.126B yasmān me aśucy annaṃ dadāsi tasmad andho bhaviṣyasīti
+athottaṅkaḥ śītam annaṃ sakeśaṃ dṛṣṭvā aśucy etad iti matvā pauṣyam uvāca  
+yasmān me aśucy annaṃ dadāsi tasmad andho bhaviṣyasīti || 01,003.126 ||
 
 tam uttaṅkaḥ pratyuvāca | na yuktaṃ bhavatānnam aśuci dattvā  
 pratiśāpaṃ dātum | tasmād annam eva pratyakṣīkuru | || 01,003.127\*0201 ||
 
-01,003.127A taṃ pauṣyaḥ pratyuvāca
+taṃ pauṣyaḥ pratyuvāca  
+yasmāt tvam apy aduṣṭam annaṃ dūṣayasi tasmād anapatyo bhaviṣyasīti || 01,003.127 ||
 
-01,003.127B yasmāt tvam apy aduṣṭam annaṃ dūṣayasi tasmād anapatyo bhaviṣyasīti
+so 'tha pauṣyas tasyāśucibhāvam annasyāgamayām āsa || 01,003.128 ||
 
-01,003.128A so 'tha pauṣyas tasyāśucibhāvam annasyāgamayām āsa
+atha tadannaṃ muktakeśyā striyopahṛtaṃ sakeśam aśuci matvottaṅkaṃ prasādayām āsa  
+bhagavann ajñānād etad annaṃ sakeśam upahṛtaṃ śītaṃ ca  
+tat kṣāmaye bhavantam  
+na bhaveyam andha iti || 01,003.129 ||
 
-01,003.129A atha tadannaṃ muktakeśyā striyopahṛtaṃ sakeśam aśuci matvottaṅkaṃ prasādayām āsa
+tam uttaṅkaḥ pratyuvāca  
+na mṛṣā bravīmi  
+bhūtvā tvam andho nacirād anandho bhaviṣyasīti  
+mamāpi śāpo na bhaved bhavatā datta iti || 01,003.130 ||
 
-01,003.129B bhagavann ajñānād etad annaṃ sakeśam upahṛtaṃ śītaṃ ca
-
-01,003.129C tat kṣāmaye bhavantam
-
-01,003.129D na bhaveyam andha iti
-
-01,003.130A tam uttaṅkaḥ pratyuvāca
-
-01,003.130B na mṛṣā bravīmi
-
-01,003.130C bhūtvā tvam andho nacirād anandho bhaviṣyasīti
-
-01,003.130D mamāpi śāpo na bhaved bhavatā datta iti
-
-01,003.131A taṃ pauṣyaḥ pratyuvāca
-
-01,003.131B nāhaṃ śaktaḥ śāpaṃ pratyādātum
-
-01,003.131C na hi me manyur adyāpy upaśamaṃ gacchati
-
-01,003.131D kiṃ caitad bhavatā na jñāyate yathā
+taṃ pauṣyaḥ pratyuvāca  
+nāhaṃ śaktaḥ śāpaṃ pratyādātum  
+na hi me manyur adyāpy upaśamaṃ gacchati  
+kiṃ caitad bhavatā na jñāyate yathā || 01,003.131 ||
 
 nāvanītaṃ hṛdayaṃ brāhmaṇasya; vāci kṣuro nihitas tīkṣṇadhāraḥ  
 viparītam etad ubhayaṃ kṣatriyasya; vāṅ nāvanītī hṛdayaṃ tīkṣṇadhāram || 01,003.132 ||
 
 mama śāpo bhaviṣyatīti | || 01,003.133\*0202 ||
 
-01,003.133A iti
+iti  
+tad evaṃ gate na śakto 'haṃ tīkṣṇahṛdayatvāt taṃ śāpam anyathā kartum  
+gamyatām iti || 01,003.133 ||
 
-01,003.133B tad evaṃ gate na śakto 'haṃ tīkṣṇahṛdayatvāt taṃ śāpam anyathā kartum
+tam uttaṅkaḥ pratyuvāca  
+bhavatāham annasyāśucibhāvam āgamayya pratyanunītaḥ  
+prāk ca te 'bhihitam  
+yasmād aduṣṭam annaṃ dūṣayasi tasmād anapatyo bhaviṣyasīti  
+duṣṭe cānne naiṣa mama śāpo bhaviṣyatīti || 01,003.134 ||
 
-01,003.133C gamyatām iti
+sādhayāmas tāvad ity uktvā prātiṣṭhatottaṅkas te kuṇḍale gṛhītvā || 01,003.135 ||
 
-01,003.134A tam uttaṅkaḥ pratyuvāca
-
-01,003.134B bhavatāham annasyāśucibhāvam āgamayya pratyanunītaḥ
-
-01,003.134C prāk ca te 'bhihitam
-
-01,003.134D yasmād aduṣṭam annaṃ dūṣayasi tasmād anapatyo bhaviṣyasīti
-
-01,003.134E duṣṭe cānne naiṣa mama śāpo bhaviṣyatīti
-
-01,003.135A sādhayāmas tāvad ity uktvā prātiṣṭhatottaṅkas te kuṇḍale gṛhītvā
-
-01,003.136A so 'paśyat pathi nagnaṃ śramaṇam āgacchantaṃ muhur muhur dṛśyamānam adṛśyamānaṃ ca
-
-01,003.136B athottaṅkas te kuṇḍale bhūmau nikṣipyodakārthaṃ pracakrame
+so 'paśyat pathi nagnaṃ śramaṇam āgacchantaṃ muhur muhur dṛśyamānam adṛśyamānaṃ ca  
+athottaṅkas te kuṇḍale bhūmau nikṣipyodakārthaṃ pracakrame || 01,003.136 ||
 
 kṛtodakakāryaḥ śuciḥ prayato namo devebhyo gurubhyaś ca  
 kṛtvā mahatā javena tam anvayāt | tasya takṣako dṛḍham āsannaḥ |  
 sa taṃ jagrāha | || 01,003.137\*0203 ||
 
-01,003.137A etasminn antare sa śramaṇas tvaramāṇa upasṛtya te kuṇḍale gṛhītvā prādravat
-
-01,003.137B tam uttaṅko 'bhisṛtya jagrāha
-
-01,003.137C sa tad rūpaṃ vihāya takṣakarūpaṃ kṛtvā sahasā dharaṇyāṃ vivṛtaṃ mahābilaṃ viveśa
+etasminn antare sa śramaṇas tvaramāṇa upasṛtya te kuṇḍale gṛhītvā prādravat  
+tam uttaṅko 'bhisṛtya jagrāha  
+sa tad rūpaṃ vihāya takṣakarūpaṃ kṛtvā sahasā dharaṇyāṃ vivṛtaṃ mahābilaṃ viveśa || 01,003.137 ||
 
 athottaṅkas tasyāḥ kṣatriyāyā vacaḥ smṛtvā taṃ takṣakam anvagacchat |  
 sa tadbilaṃ daṇḍakāṣṭhena cakhāna | na cāśakat | taṃ  
@@ -3208,11 +2962,9 @@ tadbilam adārayat | || 01,003.138\*0204 ||
 taṃ nāgalokam aparyantam anekavidhaprāsādaharmyavalabhīniryūhaśatasaṃkulam  
 uccāvacakrīḍāścaryasthānāvakīrṇam apaśyat | sa tatra | || 01,003.138\*0205 ||
 
-01,003.138A praviśya ca nāgalokaṃ svabhavanam agacchat
-
-01,003.138B tam uttaṅko 'nvāviveśa tenaiva bilena
-
-01,003.138C praviśya ca nāgān astuvad ebhiḥ ślokaiḥ
+praviśya ca nāgalokaṃ svabhavanam agacchat  
+tam uttaṅko 'nvāviveśa tenaiva bilena  
+praviśya ca nāgān astuvad ebhiḥ ślokaiḥ || 01,003.138 ||
 
 ya airāvatarājānaḥ sarpāḥ samitiśobhanāḥ  
 varṣanta iva jīmūtāḥ savidyutpavaneritāḥ || 01,003.139 ||
@@ -3251,15 +3003,13 @@ karavāṇi sadā cāhaṃ namas tasmai mahātmane || 01,003.146 ||
 tadā vai cintayām āsa upādhyāyyā yad īritam  
 kāle ca samatikrānte śāpaṃ dāsyati manyunā || 01,003.147\*0210 ||
 
-01,003.147A evaṃ stuvann api nāgān yadā te kuṇḍale nālabhad athāpaśyat striyau tantre adhiropya paṭaṃ vayantyau
+evaṃ stuvann api nāgān yadā te kuṇḍale nālabhad athāpaśyat striyau tantre adhiropya paṭaṃ vayantyau || 01,003.147 ||
 
-01,003.148A tasmiṃś ca tantre kṛṣṇāḥ sitāś ca tantavaḥ
+tasmiṃś ca tantre kṛṣṇāḥ sitāś ca tantavaḥ  
+cakraṃ cāpaśyat ṣaḍbhiḥ kumāraiḥ parivartyamānam  
+puruṣaṃ cāpaśyad darśanīyam || 01,003.148 ||
 
-01,003.148B cakraṃ cāpaśyat ṣaḍbhiḥ kumāraiḥ parivartyamānam
-
-01,003.148C puruṣaṃ cāpaśyad darśanīyam
-
-01,003.149A sa tān sarvāṃs tuṣṭāva ebhir mantravādaślokaiḥ
+sa tān sarvāṃs tuṣṭāva ebhir mantravādaślokaiḥ || 01,003.149 ||
 
 trīṇy arpitāny atra śatāni madhye; ṣaṣṭiś ca nityaṃ carati dhruve 'smin  
 cakre caturviṃśatiparvayoge; ṣaḍ yat kumārāḥ parivartayanti || 01,003.150 ||
@@ -3273,147 +3023,101 @@ kṛṣṇe vasāno vasane mahātmā; satyānṛte yo vivinakti loke || 01,003.1
 yo vājinaṃ garbham apāṃ purāṇaṃ; vaiśvānaraṃ vāhanam abhyupetaḥ  
 namaḥ sadāsmai jagadīśvarāya; lokatrayeśāya puraṃdarāya || 01,003.153 ||
 
-01,003.154A tataḥ sa enaṃ puruṣaḥ prāha
+tataḥ sa enaṃ puruṣaḥ prāha  
+prīto 'smi te 'ham anena stotreṇa  
+kiṃ te priyaṃ karavāṇīti || 01,003.154 ||
 
-01,003.154B prīto 'smi te 'ham anena stotreṇa
+sa tam uvāca  
+nāgā me vaśam īyur iti || 01,003.155 ||
 
-01,003.154C kiṃ te priyaṃ karavāṇīti
+sa enaṃ puruṣaḥ punar uvāca  
+etam aśvam apāne dhamasveti || 01,003.156 ||
 
-01,003.155A sa tam uvāca
+sa tam aśvam apāne 'dhamat  
+athāśvād dhamyamānāt sarvasrotobhyaḥ sadhūmā arciṣo 'gner niṣpetuḥ || 01,003.157 ||
 
-01,003.155B nāgā me vaśam īyur iti
+tābhir nāgaloko dhūpitaḥ || 01,003.158 ||
 
-01,003.156A sa enaṃ puruṣaḥ punar uvāca
+atha sasaṃbhramas takṣako 'gnitejobhayaviṣaṇṇas te kuṇḍale gṛhītvā sahasā svabhavanān niṣkramyottaṅkam uvāca  
+ete kuṇḍale pratigṛhṇātu bhavān iti || 01,003.159 ||
 
-01,003.156B etam aśvam apāne dhamasveti
+sa te pratijagrāhottaṅkaḥ  
+kuṇḍale pratigṛhyācintayat  
+adya tat puṇyakam upādhyāyinyāḥ  
+dūraṃ cāham abhyāgataḥ  
+kathaṃ nu khalu saṃbhāvayeyam iti || 01,003.160 ||
 
-01,003.157A sa tam aśvam apāne 'dhamat
+tata enaṃ cintayānam eva sa puruṣa uvāca  
+uttaṅka enam aśvam adhiroha  
+eṣa tvāṃ kṣaṇād evopādhyāyakulaṃ prāpayiṣyatīti || 01,003.161 ||
 
-01,003.157B athāśvād dhamyamānāt sarvasrotobhyaḥ sadhūmā arciṣo 'gner niṣpetuḥ
+sa tathety uktvā tam aśvam adhiruhya pratyājagāmopādhyāyakulam  
+upādhyāyinī ca snātā keśān āvapayanty upaviṣṭottaṅko nāgacchatīti śāpāyāsya mano dadhe || 01,003.162 ||
 
-01,003.158A tābhir nāgaloko dhūpitaḥ
+athottaṅkaḥ praviśya upādhyāyinīm abhyavādayat  
+te cāsyai kuṇḍale prāyacchat || 01,003.163 ||
 
-01,003.159A atha sasaṃbhramas takṣako 'gnitejobhayaviṣaṇṇas te kuṇḍale gṛhītvā sahasā svabhavanān niṣkramyottaṅkam uvāca
+sā cainaṃ pratyuvāca  
+uttaṅka deśe kāle 'bhyāgataḥ  
+svāgataṃ te vatsa  
+manāg asi mayā na śaptaḥ  
+śreyas tavopasthitam  
+siddhim āpnuhīti || 01,003.164 ||
 
-01,003.159B ete kuṇḍale pratigṛhṇātu bhavān iti
+athottaṅka upādhyāyam abhyavādayat  
+tam upādhyāyaḥ pratyuvāca  
+vatsottaṅka svāgataṃ te  
+kiṃ ciraṃ kṛtam iti || 01,003.165 ||
 
-01,003.160A sa te pratijagrāhottaṅkaḥ
+tam uttaṅka upādhyāyaṃ pratyuvāca  
+bhos takṣakeṇa nāgarājena vighnaḥ kṛto 'smin karmaṇi  
+tenāsmi nāgalokaṃ nītaḥ || 01,003.166 ||
 
-01,003.160B kuṇḍale pratigṛhyācintayat
+tatra ca mayā dṛṣṭe striyau tantre 'dhiropya paṭaṃ vayantyau  
+tasmiṃś ca tantre kṛṣṇāḥ sitāś ca tantavaḥ  
+kiṃ tat || 01,003.167 ||
 
-01,003.160C adya tat puṇyakam upādhyāyinyāḥ
+tatra ca mayā cakraṃ dṛṣṭaṃ dvādaśāram  
+ṣaṭ cainaṃ kumārāḥ parivartayanti  
+tad api kim || 01,003.168 ||
 
-01,003.160D dūraṃ cāham abhyāgataḥ
+puruṣaś cāpi mayā dṛṣṭaḥ  
+sa punaḥ kaḥ || 01,003.169 ||
 
-01,003.160E kathaṃ nu khalu saṃbhāvayeyam iti
+aśvaś cātipramāṇayuktaḥ  
+sa cāpi kaḥ || 01,003.170 ||
 
-01,003.161A tata enaṃ cintayānam eva sa puruṣa uvāca
+pathi gacchatā mayā ṛṣabho dṛṣṭaḥ  
+taṃ ca puruṣo 'dhirūḍhaḥ  
+tenāsmi sopacāram uktaḥ  
+uttaṅkāsya ṛṣabhasya purīṣaṃ bhakṣaya  
+upādhyāyenāpi te bhakṣitam iti  
+tatas tadvacanān mayā tadṛṣabhasya purīṣam upayuktam  
+tad icchāmi bhavatopadiṣṭaṃ kiṃ tad iti || 01,003.171 ||
 
-01,003.161B uttaṅka enam aśvam adhiroha
-
-01,003.161C eṣa tvāṃ kṣaṇād evopādhyāyakulaṃ prāpayiṣyatīti
-
-01,003.162A sa tathety uktvā tam aśvam adhiruhya pratyājagāmopādhyāyakulam
-
-01,003.162B upādhyāyinī ca snātā keśān āvapayanty upaviṣṭottaṅko nāgacchatīti śāpāyāsya mano dadhe
-
-01,003.163A athottaṅkaḥ praviśya upādhyāyinīm abhyavādayat
-
-01,003.163B te cāsyai kuṇḍale prāyacchat
-
-01,003.164A sā cainaṃ pratyuvāca
-
-01,003.164B uttaṅka deśe kāle 'bhyāgataḥ
-
-01,003.164C svāgataṃ te vatsa
-
-01,003.164D manāg asi mayā na śaptaḥ
-
-01,003.164E śreyas tavopasthitam
-
-01,003.164F siddhim āpnuhīti
-
-01,003.165A athottaṅka upādhyāyam abhyavādayat
-
-01,003.165B tam upādhyāyaḥ pratyuvāca
-
-01,003.165C vatsottaṅka svāgataṃ te
-
-01,003.165D kiṃ ciraṃ kṛtam iti
-
-01,003.166A tam uttaṅka upādhyāyaṃ pratyuvāca
-
-01,003.166B bhos takṣakeṇa nāgarājena vighnaḥ kṛto 'smin karmaṇi
-
-01,003.166C tenāsmi nāgalokaṃ nītaḥ
-
-01,003.167A tatra ca mayā dṛṣṭe striyau tantre 'dhiropya paṭaṃ vayantyau
-
-01,003.167B tasmiṃś ca tantre kṛṣṇāḥ sitāś ca tantavaḥ
-
-01,003.167C kiṃ tat
-
-01,003.168A tatra ca mayā cakraṃ dṛṣṭaṃ dvādaśāram
-
-01,003.168B ṣaṭ cainaṃ kumārāḥ parivartayanti
-
-01,003.168C tad api kim
-
-01,003.169A puruṣaś cāpi mayā dṛṣṭaḥ
-
-01,003.169B sa punaḥ kaḥ
-
-01,003.170A aśvaś cātipramāṇayuktaḥ
-
-01,003.170B sa cāpi kaḥ
-
-01,003.171A pathi gacchatā mayā ṛṣabho dṛṣṭaḥ
-
-01,003.171B taṃ ca puruṣo 'dhirūḍhaḥ
-
-01,003.171C tenāsmi sopacāram uktaḥ
-
-01,003.171D uttaṅkāsya ṛṣabhasya purīṣaṃ bhakṣaya
-
-01,003.171E upādhyāyenāpi te bhakṣitam iti
-
-01,003.171F tatas tadvacanān mayā tadṛṣabhasya purīṣam upayuktam
-
-01,003.171G tad icchāmi bhavatopadiṣṭaṃ kiṃ tad iti
-
-01,003.172A tenaivam ukta upādhyāyaḥ pratyuvāca
-
-01,003.172B ye te striyau dhātā vidhātā ca
-
-01,003.172C ye ca te kṛṣṇāḥ sitāś ca tantavas te rātryahanī
+tenaivam ukta upādhyāyaḥ pratyuvāca  
+ye te striyau dhātā vidhātā ca  
+ye ca te kṛṣṇāḥ sitāś ca tantavas te rātryahanī || 01,003.172 ||
 
 dvādaśāraṃ dvādaśa māsāḥ | || 01,003.173\*0211 ||
 
-01,003.173A yad api tac cakraṃ dvādaśāraṃ ṣaṭ kumārāḥ parivartayanti te ṛtavaḥ ṣaṭ saṃvatsaraś cakram
+yad api tac cakraṃ dvādaśāraṃ ṣaṭ kumārāḥ parivartayanti te ṛtavaḥ ṣaṭ saṃvatsaraś cakram  
+yaḥ puruṣaḥ sa parjanyaḥ  
+yo 'śvaḥ so 'gniḥ || 01,003.173 ||
 
-01,003.173B yaḥ puruṣaḥ sa parjanyaḥ
+ya ṛṣabhas tvayā pathi gacchatā dṛṣṭaḥ sa airāvato nāgarājaḥ  
+yaś cainam adhirūḍhaḥ sa indraḥ  
+yad api te purīṣaṃ bhakṣitaṃ tasya ṛṣabhasya tad amṛtam || 01,003.174 ||
 
-01,003.173C yo 'śvaḥ so 'gniḥ
+tena khalv asi na vyāpannas tasmin nāgabhavane  
+sa cāpi mama sakhā indraḥ || 01,003.175 ||
 
-01,003.174A ya ṛṣabhas tvayā pathi gacchatā dṛṣṭaḥ sa airāvato nāgarājaḥ
+tadanugrahāt kuṇḍale gṛhītvā punar abhyāgato 'si  
+tat saumya gamyatām  
+anujāne bhavantam  
+śreyo 'vāpsyasīti || 01,003.176 ||
 
-01,003.174B yaś cainam adhirūḍhaḥ sa indraḥ
-
-01,003.174C yad api te purīṣaṃ bhakṣitaṃ tasya ṛṣabhasya tad amṛtam
-
-01,003.175A tena khalv asi na vyāpannas tasmin nāgabhavane
-
-01,003.175B sa cāpi mama sakhā indraḥ
-
-01,003.176A tadanugrahāt kuṇḍale gṛhītvā punar abhyāgato 'si
-
-01,003.176B tat saumya gamyatām
-
-01,003.176C anujāne bhavantam
-
-01,003.176D śreyo 'vāpsyasīti
-
-01,003.177A sa upādhyāyenānujñāta uttaṅkaḥ kruddhas takṣakasya praticikīrṣamāṇo hāstinapuraṃ pratasthe
+sa upādhyāyenānujñāta uttaṅkaḥ kruddhas takṣakasya praticikīrṣamāṇo hāstinapuraṃ pratasthe || 01,003.177 ||
 
 sa hāstinapuraṃ prāpya nacirād dvijasattamaḥ  
 samāgacchata rājānam uttaṅko janamejayam || 01,003.178 ||
@@ -3472,22 +3176,18 @@ samāpte parvaṇi tadā svaśaktyā tarpayed dvijān || 01,003.195\*0212 ||
 tadaiva hi sa rājendro duḥkhaśokāpluto 'bhavat  
 yadaiva pitaraṃ vṛttam uttaṅkād aśṛṇot tadā || 01,003.195 ||
 
-01,004.001A lomaharṣaṇaputra ugraśravāḥ sūtaḥ paurāṇiko naimiṣāraṇye śaunakasya kulapater dvādaśavārṣike satre ṛṣīn abhyāgatān upatasthe
+lomaharṣaṇaputra ugraśravāḥ sūtaḥ paurāṇiko naimiṣāraṇye śaunakasya kulapater dvādaśavārṣike satre ṛṣīn abhyāgatān upatasthe || 01,004.001 ||
 
 mayodaṅkasya caritam aśeṣam uktam | janamejayasya sarpasatrasya  
 nimittāntaram idam api | || 01,004.002\*0213 ||
 
-01,004.002A paurāṇikaḥ purāṇe kṛtaśramaḥ sa tān kṛtāñjalir uvāca
+paurāṇikaḥ purāṇe kṛtaśramaḥ sa tān kṛtāñjalir uvāca  
+kiṃ bhavantaḥ śrotum icchanti  
+kim ahaṃ bruvāṇīti || 01,004.002 ||
 
-01,004.002B kiṃ bhavantaḥ śrotum icchanti
-
-01,004.002C kim ahaṃ bruvāṇīti
-
-01,004.003A tam ṛṣaya ūcuḥ
-
-01,004.003B paramaṃ lomaharṣaṇe prakṣyāmas tvāṃ vakṣyasi ca naḥ śuśrūṣatāṃ kathāyogam
-
-01,004.003C tad bhagavāṃs tu tāvac chaunako 'gniśaraṇam adhyāste
+tam ṛṣaya ūcuḥ  
+paramaṃ lomaharṣaṇe prakṣyāmas tvāṃ vakṣyasi ca naḥ śuśrūṣatāṃ kathāyogam  
+tad bhagavāṃs tu tāvac chaunako 'gniśaraṇam adhyāste || 01,004.003 ||
 
 yo 'sau divyāḥ kathā veda devatāsurasaṃkathāḥ  
 manuṣyoragagandharvakathā veda ca sarvaśaḥ || 01,004.004 ||
@@ -3648,7 +3348,7 @@ asatyaṃ ced ahaṃ brūve patiṣye narakān kramāt || 01,005.026b\*0219 ||
 
 bhīto 'nṛtāc ca śāpāc ca bhṛgor ity abravīc chanaiḥ || 01,005.026 ||
 
-01,005.026d\*0220=00 agnir uvāca
+agnir uvāca
 
 tvayā vṛtā pulomeyaṃ pūrvaṃ dānavanandana  
 kiṃ tv iyaṃ vidhinā pūrvaṃ mantravan na vṛtā tvayā  
@@ -4078,7 +3778,7 @@ evam uktas tu tenāham uragatvam avāptavān || 01,011.010d\*0240 ||
 
 sa tvaṃ rurur iti khyātaḥ pramater ātmajaḥ śuciḥ || 01,011.011 ||
 
-śāpamokṣaś ca bhavitā na cirād dvijasattama || 01,011.011b\*0240 ||
+śāpamokṣaś ca bhavitā na cirād dvijasattama || 01,011.011b\*0240a ||
 
 svarūpaṃ pratilabhyāham adya vakṣyāmi te hitam || 01,011.011 ||
 
@@ -4086,7 +3786,7 @@ sa ḍauṇḍubhaṃ parityajya rūpaṃ viprarṣabhas tadā
 svarūpaṃ bhāsvaraṃ bhūyaḥ pratipede mahāyaśāḥ  
 idaṃ covāca vacanaṃ rurum apratimaujasam || 01,011.011d\*0241 ||
 
-01,011.011d\*0242=00 sūtaḥ
+sūtaḥ
 
 iti svarūpaṃ gṛhyāśu tam ṛṣiṃ vākyam abravīt || 01,011.011d\*0242 ||
 
@@ -4537,7 +4237,7 @@ ananto bhagavān devo yato nārāyaṇas tataḥ
 vāsuker atha nāgasya sahasākṣipyataḥ suraiḥ  
 sadhūmāḥ sārciṣo vātā niṣpetur asakṛn mukhāt || 01,016.015 ||
 
-01,016.015d@009=0020 sūtaḥ
+sūtaḥ
 
 vāsuker mathyamānasya niḥsṛtena viṣeṇa ca  
 abhavan miśritaṃ toyaṃ tadā bhārgavanandana  
@@ -4936,7 +4636,7 @@ vistīrṇaṃ dadṛśatur ambaraprakāśaṃ; te 'gādhaṃ nidhim urum ambhas
 ity evaṃ jhaṣamakarormisaṃkulaṃ taṃ; gambhīraṃ vikasitam ambaraprakāśam  
 pātālajvalanaśikhāvidīpitaṃ taṃ; paśyantyau drutam abhipetatus tadānīm || 01,019.017 ||
 
-01,019.017d@012=0000 sautir uvāca
+sautir uvāca
 
 tatas te paṇitaṃ kṛtvā bhaginyau dvijasattama  
 jagmatuḥ paramaprīte paraṃ pāraṃ mahodadheḥ  
@@ -5065,21 +4765,21 @@ tvaṃ pāhi sarvāṃś ca surān mahātmanaḥ || 01,020.014d\*0302 ||
 evaṃ stutaḥ suparṇas tu devaiḥ sarṣigaṇais tadā  
 tejasaḥ pratisaṃhāram ātmanaḥ sa cakāra ha || 01,020.015 ||
 
-01,020.015d@014=0000 sautir uvāca
+sautir uvāca
 
-01,020.015d@014=0003 suparṇa uvāca
+suparṇa uvāca
 
-01,020.015d@014=0005 sautir uvāca
+sautir uvāca
 
-01,020.015d@014=0010 rurur uvāca
+rurur uvāca
 
-01,020.015d@014=0012 pramatir uvāca
+pramatir uvāca
 
-01,020.015d@014=0024 devā ūcuḥ
+devā ūcuḥ
 
-01,020.015d@014=0027 pitāmaha uvāca
+pitāmaha uvāca
 
-01,020.015d@014=0034 pramatir uvāca
+pramatir uvāca
 
 sa śrutvāthātmano dehaṃ suparṇaḥ prekṣya ca svayam  
 śarīrapratisaṃhāram ātmanaḥ saṃpracakrame  
@@ -5373,7 +5073,7 @@ aspṛśyā yājināṃ nityaṃ satyaṃ ca vada me dvija || 01,025.002d@016 ||
 
 bruvāṇam evaṃ garuḍaṃ brāhmaṇaḥ samabhāṣata || 01,025.003 ||
 
-01,025.003b@016=0003 brāhmaṇa uvāca
+brāhmaṇa uvāca
 
 madhyadeśāt samāyāto dhanārthī medinīṃ bhraman  
 tato niṣādān saṃprāpto ratiṃ cāpy atra labdhavān  
@@ -5411,7 +5111,7 @@ vavande patatāṃ śreṣṭho brahma brahmavidāṃ prabhum
 pṛṣṭaś ca pitrā balavān vainateyaḥ pratāpavān  
 kva gantāsīti vegena mama tvaṃ vaktum arhasi || 01,025.007b\*0326 ||
 
-01,025.007b\*0327=00 garuḍa uvāca
+garuḍa uvāca
 
 mātā me kuśalā śaśvat tathā bhrātā tathā hy aham  
 na hi me kuśalaṃ tāta bhojane bahule sadā || 01,025.007b\*0327 ||
@@ -5774,9 +5474,9 @@ jagāma śaraṇaṃ tatra kaśyapaṃ saṃśitavratam || 01,027.015 ||
 tac chrutvā devarājasya kaśyapo 'tha prajāpatiḥ  
 vālakhilyān upāgamya karmasiddhim apṛcchata || 01,027.016 ||
 
-01,027.016d\*0348=00 kāśyapaḥ
+kāśyapaḥ
 
-01,027.016d\*0348=03 vālakhilyāḥ
+vālakhilyāḥ
 
 kena kāmena cārabdhaṃ bhavadbhir homakarma ca  
 yāthātathyena me brūta śrotuṃ kautūhalaṃ hi me  
@@ -6062,7 +5762,7 @@ sūta uvāca
 ity uktavacanaṃ vīraṃ kirīṭī śrīmatāṃ varaḥ  
 āha śaunaka devendraḥ sarvabhūtahitaḥ prabhuḥ || 01,030.006 ||
 
-01,030.006d\*0366=00 śakra uvāca
+śakra uvāca
 
 evam eva yathāttha tvaṃ sarvaṃ saṃbhāvyate tvayi || 01,030.006d\*0366 ||
 
@@ -6101,9 +5801,9 @@ hariṣyāmi vinikṣiptaṃ somam ity anubhāṣya tam || 01,030.013 ||
 
 ājagāma tatas tūrṇaṃ suparṇo mātur antikam || 01,030.014 ||
 
-01,030.014b\*0368=02 garuḍaḥ
+garuḍaḥ
 
-01,030.014b\*0368=04 vinatā
+vinatā
 
 vinayāvanato bhūtvā vacanaṃ cedam abravīt  
 idam ānītam amṛtaṃ devānāṃ bhavanān mayā  
@@ -6604,7 +6304,7 @@ jaratkārur iti brahman vāsuker bhaginī tathā || 01,036.004 ||
 evam uktas tu dharmātmā śaunakaḥ prāhasat tadā  
 ugraśravasam āmantrya upapannam iti bruvan || 01,036.005 ||
 
-01,036.005d\*0392=00 śaunaka uvāca
+śaunaka uvāca
 
 uktaṃ nāma yathāpūrvaṃ sarvaṃ tac chrutavān aham  
 yathā tu jāto hy āstīka etad icchāmi veditum  
@@ -6978,7 +6678,7 @@ tato vṛkṣaṃ mayā daṣṭam imaṃ jīvaya kāśyapa || 01,039.001 ||
 paraṃ mantrabalaṃ yat te tad darśaya yatasva ca  
 nyagrodham enaṃ dhakṣyāmi paśyatas te dvijottama || 01,039.002 ||
 
-01,039.002d\*0407=00 sūtaḥ
+sūtaḥ
 
 evam uktas takṣakeṇa kāśyapaḥ punar abravīt || 01,039.002d\*0407 ||
 
@@ -7267,7 +6967,7 @@ sūta uvāca
 etac chrutvā jaratkārur duḥkhaśokaparāyaṇaḥ  
 uvāca svān pitṝn duḥkhād bāṣpasaṃdigdhayā girā || 01,042.001 ||
 
-01,042.001d\*0415=00 jaratkārur uvāca
+jaratkārur uvāca
 
 mama pūrve bhavanto vai pitaraḥ sapitāmahāḥ  
 tad brūta yan mayā kāryaṃ bhavatāṃ priyakāmyayā || 01,042.001d\*0415 ||
@@ -7362,7 +7062,7 @@ sanāmā tava kanyeyaṃ svasā me tapasānvitā || 01,043.001 ||
 bhariṣyāmi ca te bhāryāṃ pratīcchemāṃ dvijottama  
 rakṣaṇaṃ ca kariṣye 'syāḥ sarvaśaktyā tapodhana || 01,043.002 ||
 
-01,043.002d\*0419=02 ṛṣir uvāca
+ṛṣir uvāca
 
 tvadarthaṃ rakṣyate caiṣā mayā munivarottama  
 na bhariṣye 'ham etāṃ vai eṣa me samayaḥ kṛtaḥ  
@@ -7773,9 +7473,9 @@ asmābhir nikhilaṃ sarvaṃ kathitaṃ te sudāruṇam || 01,046.024 ||
 śrutvā caitaṃ nṛpaśreṣṭha pārthivasya parābhavam  
 asya carṣer uttaṅkasya vidhatsva yad anantaram || 01,046.025 ||
 
-01,046.025d\*0430=00 sautir uvāca
+sautir uvāca
 
-01,046.025d\*0430=03 janamejaya uvāca
+janamejaya uvāca
 
 etasminn eva kāle tu sa rājā janamejayaḥ  
 uvāca mantriṇaḥ sarvān idaṃ vākyam ariṃdamaḥ  
@@ -8268,7 +7968,7 @@ tam indreṇaiva sahitaṃ pātayadhvaṃ vibhāvasau || 01,051.011 ||
 
 na tyajed yadi taṃ cendraḥ sa nāgaṃ takṣakaṃ tathā || 01,051.011d\*0445 ||
 
-01,051.011d\*0446=00 sūta uvāca
+sūta uvāca
 
 janamejayena rājñā tu coditas takṣakaṃ prati  
 hotā juhāva tatrasthaṃ takṣakaṃ pannagaṃ tathā  
@@ -8512,7 +8212,7 @@ guṇavān vai mahātejā kāryakartā mahāyaśāḥ || 01,053.022b\*0461 ||
 
 āstīkenoragaiḥ sārdhaṃ yaḥ purā samayaḥ kṛtaḥ || 01,053.022d\*0462 ||
 
-01,053.022d\*0463=06 sūta uvāca
+sūta uvāca
 
 taṃ smarantaṃ mahābhāgā na māṃ hiṃsitum arhatha  
 sarpāpasarpa bhadraṃ te gaccha sarpa mahāviṣa  
@@ -8690,9 +8390,9 @@ pravakṣyāmi mataṃ kṛtsnaṃ vyāsasyāmitatejasaḥ || 01,055.002 ||
 śrotuṃ pātraṃ ca rājaṃs tvaṃ prāpyemāṃ bhāratīṃ kathām  
 guror vaktuṃ parispando mudā protsāhatīva mām || 01,055.003 ||
 
-01,055.003d@031=0000 śaunaka uvāca
+śaunaka uvāca
 
-01,055.003d@031=0005 sūta uvāca
+sūta uvāca
 
 janamejayena rājñā vai kimarthaṃ sūtanandana  
 sarpasatrāntare pṛṣṭo vyāsaśiṣyo mahātapāḥ  
@@ -10932,7 +10632,7 @@ aṃśāvataraṇaṃ samyag gandharvāpsarasāṃ tathā || 01,062.001 ||
 dharmārthakāmasahitaṃ rājarṣīṇāṃ prakīrtitam  
 pavitraṃ kīrtyamānaṃ me nibodhedaṃ manīṣiṇām || 01,062.002\*0570 ||
 
-01,062.002\*0571=00 janamejayaḥ
+janamejayaḥ
 
 bhagavan vistareṇeha bharatasya mahātmanaḥ  
 janma karma ca śuśrūṣus tan me śaṃsitum arhasi || 01,062.002\*0571 ||
@@ -10980,7 +10680,7 @@ akṣubdhatve 'rṇavasamaḥ sahiṣṇutve dharāsamaḥ || 01,062.013 ||
 saṃmataḥ sa mahīpālaḥ prasannapurarāṣṭravān  
 bhūyo dharmaparair bhāvair viditaṃ janam āvasat || 01,062.014 ||
 
-01,063.000\*0573=00 janamejaya uvāca
+janamejaya uvāca
 
 saṃbhavaṃ bharatasyāhaṃ caritaṃ ca mahāmateḥ  
 śakuntalāyāś cotpattiṃ śrotum icchāmi tattvataḥ  
@@ -11282,7 +10982,7 @@ kas tvam adyeha saṃprāpto maharṣer āśramaṃ śubham || 01,065.006d\*0588
 tām abravīt tato rājā kanyāṃ madhurabhāṣiṇīm  
 dṛṣṭvā sarvānavadyāṅgīṃ yathāvat pratipūjitaḥ || 01,065.007 ||
 
-01,065.007d\*0589=00 duḥṣantaḥ
+duḥṣantaḥ
 
 rājarṣer asmi putro 'ham ililasya mahīpateḥ  
 duḥṣanta iti me nāma satyaṃ puṣkaralocane || 01,065.007d\*0589 ||
@@ -11541,7 +11241,7 @@ vivāhānāṃ hi rambhoru gāndharvaḥ śreṣṭha ucyate || 01,067.004 ||
 phalāhāro gato rājan pitā me ita āśramāt  
 taṃ muhūrtaṃ pratīkṣasva sa māṃ tubhyaṃ pradāsyati || 01,067.005 ||
 
-01,067.005d\*0605=07 duḥṣantaḥ
+duḥṣantaḥ
 
 pitā hi me prabhur nityaṃ daivataṃ paramaṃ mama  
 yasya māṃ dāsyati pitā sa me bhartā bhaviṣyati  
@@ -11629,9 +11329,9 @@ mama jāyeta yaḥ putraḥ sa bhavet tvadanantaram || 01,067.016 ||
 yuvarājo mahārāja satyam etad bravīhi me  
 yady etad evaṃ duḥṣanta astu me saṃgamas tvayā || 01,067.017 ||
 
-01,067.017d\*0609=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,067.017d\*0609=03 śakuntalā
+śakuntalā
 
 tasyās tu sarvaṃ saṃśrutya yathoktaṃ sa viśāṃ patiḥ  
 duḥṣantaḥ punar evāha yad yad icchasi tad vada  
@@ -11673,7 +11373,7 @@ sahitā kañcukivarair vāhinī sūtamāgadhaiḥ
 
 tayā tvām ānayiṣyāmi nivāsaṃ svaṃ śucismite || 01,067.020 ||
 
-01,067.020f\*0612=03 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 anyathā tvāṃ na neṣyāmi svaniveśam asatkṛtām  
 sarvamaṅgalasatkārair ahaṃ satyaṃ bravīmi te  
@@ -11774,9 +11474,9 @@ ity evam uktvā sahasā praṇidhāya manasvinī || 01,067.033\*0620 ||
 tato dharmiṣṭhatāṃ vavre rājyāc cāskhalanaṃ tathā  
 śakuntalā pauravāṇāṃ duḥṣantahitakāmyayā || 01,067.033 ||
 
-01,067.033d\*0621=03 kaṇvaḥ
+kaṇvaḥ
 
-01,067.033d\*0621=05 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 evam astv iti tāṃ prāha kaṇvo dharmabhṛtāṃ varaḥ  
 pasparśa cāpi pāṇibhyāṃ sutāṃ śrīm iva rūpiṇīm  
@@ -11885,21 +11585,21 @@ lambālakāṃ kṛśāṃ dīnāṃ tathā malinavāsasam
 taṃ kumāram ṛṣir dṛṣṭvā karma cāsyātimānuṣam  
 samayo yauvarājyāyety abravīc ca śakuntalām || 01,068.009 ||
 
-01,068.009d@046=0002 kaṇvaḥ
+kaṇvaḥ
 
-01,068.009d@046=0016 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,068.009d@046=0025 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,068.009d@046=0033 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,068.009d@046=0039 śakuntalā
+śakuntalā
 
-01,068.009d@046=0048 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,068.009d@046=0051 kaṇvaḥ
+kaṇvaḥ
 
-01,068.009d@046=0057 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 śakuntalāṃ samāhūya kaṇvo vacanam abravīt  
 śṛṇu bhadre mama sute mama vākyaṃ śucismite  
@@ -11971,7 +11671,7 @@ bhartre prāpayatādyaiva sarvalakṣaṇapūjitām || 01,068.010 ||
 nārīṇāṃ ciravāso hi bāndhaveṣu na rocate  
 kīrticāritradharmaghnas tasmān nayata māciram || 01,068.011 ||
 
-01,068.011d@047=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 dharmābhipūjitaṃ putraṃ kāśyapena niśāmya tu  
 kāśyapāt prāpya cānujñāṃ mumude ca śakuntalā  
@@ -12008,15 +11708,15 @@ tathety uktvā tu te sarve prātiṣṭhantāmitaujasaḥ
 gṛhītvāmaragarbhābhaṃ putraṃ kamalalocanam  
 ājagāma tataḥ śubhrā duḥṣantaviditād vanāt || 01,068.013 ||
 
-01,068.013d@048=0031 ṛṣayaḥ
+ṛṣayaḥ
 
-01,068.013d@048=0034 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,068.013d@048=0041 nāgarāḥ
+nāgarāḥ
 
-01,068.013d@048=0043 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,068.013d@048=0065 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 śakuntalāṃ samādāya munayo dharmavatsalāḥ  
 te vanāni nadīḥ śailān giriprasravaṇāni ca  
@@ -12128,7 +11828,7 @@ siṃhāsanasthaṃ rājānaṃ mahendrasadṛśadyutim
 
 pūjayitvā yathānyāyam abravīt taṃ śakuntalā || 01,068.015 ||
 
-01,068.015b\*0634=09 śakuntalā
+śakuntalā
 
 abhivādaya rājānaṃ pitaraṃ te dṛḍhavratam  
 evam uktvā sutaṃ tatra lajjānatamukhī sthitā  
@@ -12148,7 +11848,7 @@ yathāsamayam etasmin vartasva puruṣottama || 01,068.016 ||
 yathā samāgame pūrvaṃ kṛtaḥ sa samayas tvayā  
 taṃ smarasva mahābhāga kaṇvāśramapadaṃ prati || 01,068.017 ||
 
-01,068.017d\*0635=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 tasyopabhogasaktasya strīṣu cānyāsu bhārata  
 śakuntalā saputrā ca manasy antaradhīyata || 01,068.017d\*0635 ||
@@ -12649,7 +12349,7 @@ abhūtir eṣā kas tyajyāj jīvañ jīvantam ātmajam
 bhartavyo 'yaṃ tvayā yasmād asmākaṃ vacanād api  
 tasmād bhavatv ayaṃ nāmnā bharato nāma te sutaḥ || 01,069.033 ||
 
-01,069.033d\*0675=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 evam uktvā tato devā ṛṣayaś ca tapodhanāḥ  
 pativrateti saṃhṛṣṭāḥ puṣpavṛṣṭiṃ vavarṣire || 01,069.033d\*0675 ||
@@ -13065,9 +12765,10 @@ vaiśaṃpāyana uvāca
 tataḥ saṃjīvanīṃ vidyāṃ prayujya kacam āhvayat  
 āhūtaḥ prādurabhavat kaco 'riṣṭo 'tha vidyayā || 01,071.031 ||
 
-kasmāc cirāyito 'sīti pṛṣṭas tām āha bhārgavīm || 01,071.031d\*0699 ||
+kasmāc cirāyito 'sīti pṛṣṭas tām āha bhārgavīm || 01,071.031d\*0699a ||
 
-kacaḥ  
+kacaḥ
+
 samidhaś ca kuśādīni kāṣṭhabhāraṃ ca bhāmini  
 gṛhītvā śramabhārārto vaṭavṛkṣaṃ samāśritaḥ  
 gāvaś ca sahitāḥ sarvā vṛkṣacchāyām upāśritāḥ  
@@ -13106,7 +12807,7 @@ sā sāyaṃtanavelāyām agopā gāḥ samāgatāḥ || 01,071.033d\*0705 ||
 
 devayāny atha bhūyo 'pi vākyaṃ pitaram abravīt || 01,071.034 ||
 
-01,071.034b\*0706=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 śrutvā putrīvacaḥ kāvyo mantreṇāhūtavān kacam  
 jñātvā bahiṣṭham ajñātvā svakukṣisthaṃ kacaṃ nṛpa || 01,071.034b\*0706 ||
@@ -13155,13 +12856,13 @@ samārabhat saṃrambhāc caiva kāvyaḥ || 01,071.040d\*0710 ||
 kaco 'pi rājan sumahānubhāvo  
 vidyābalāl labdhamatir mahātmā || 01,071.040d\*0711 ||
 
-01,071.040d\*0712=00 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 akārayām āsa tadā devayānyāḥ kṛte vibhuḥ || 01,071.040d\*0712 ||
 
 guror bhīto vidyayā copahūtaḥ; śanair vācaṃ jaṭhare vyājahāra || 01,071.041 ||
 
-01,071.041b\*0713=00 kacaḥ
+kacaḥ
 
 prasīda bhagavan mahyaṃ kaco 'ham abhivādaye  
 yathā bahumataḥ putras tathā manyatu māṃ bhavān || 01,071.041b\*0713 ||
@@ -13424,9 +13125,9 @@ devayāny uvāca
 yo 'sau devair hatān daityān utthāpayati vidyayā  
 tasya śukrasya kanyāhaṃ sa māṃ nūnaṃ na budhyate || 01,073.019 ||
 
-01,073.019d\*0729=03 yayātiḥ
+yayātiḥ
 
-01,073.019d\*0729=05 devayānī
+devayānī
 
 pṛcchase māṃ kas tvam asi rūpavīryabalānvitaḥ  
 brūhy atrāgamanaṃ kiṃ vā śrotum icchāmi tattvataḥ  
@@ -13446,9 +13147,9 @@ gṛhītvā dakṣiṇe pāṇāv ujjahāra tato 'vaṭāt || 01,073.022 ||
 
 uddhṛtya caināṃ tarasā tasmāt kūpān narādhipaḥ || 01,073.023 ||
 
-01,073.023b\*0730=00 yayātiḥ
+yayātiḥ
 
-01,073.023b\*0730=09 devayānī
+devayānī
 
 gaccha bhadre yathākāmaṃ na bhayaṃ vidyate tava  
 ity ucyamānā nṛpatiṃ devayānīdam uttaram  
@@ -13465,7 +13166,7 @@ tvām eva varaye pitrā paścāj jñāsyasi gaccha hi || 01,073.023b\*0730 ||
 
 gate tu nāhuṣe tasmin devayāny apy aninditā || 01,073.023d\*0731 ||
 
-01,073.023d\*0732=07 dhātrī
+dhātrī
 
 kva cid ārtā ca rudatī vṛkṣam āśritya tiṣṭhatī  
 tataś cirāyamāṇāyāṃ duhitary āha bhārgavaḥ  
@@ -13554,7 +13255,7 @@ mama vidyā hi nirdvandvā || 01,073.036c\*0742 ||
 
 dainyaṃ śāṭhyaṃ ca jaihmyaṃ ca nāsti me tattvataḥ śubhe || 01,073.036d\*0743 ||
 
-01,073.036d\*0744=05 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 yac ca kiṃ cit sarvagataṃ bhūmau vā yadi vā divi  
 tasyāham īśvaro nityaṃ tuṣṭenoktaḥ svayaṃbhuvā  
@@ -13681,7 +13382,7 @@ mā śocīr vṛṣaparvas tvaṃ mā krudhyasva viśāṃ pate || 01,075.004d\*
 
 sthātuṃ tvadviṣaye rājan na śakṣyāmi tvayā saha || 01,075.004 ||
 
-01,075.004f\*0760=02 vṛṣaparvā
+vṛṣaparvā
 
 asyā gatir gatir mahyaṃ priyam asyāḥ priyaṃ mama  
 yadi brahman ghātayāmi yadi copadiśāmy aham  
@@ -13723,17 +13424,17 @@ bhuvi hastigavāśvaṃ vā tasya tvaṃ mama ceśvaraḥ || 01,075.010 ||
 yat kiṃ cid asti draviṇaṃ daityendrāṇāṃ mahāsura  
 tasyeśvaro 'smi yadi te devayānī prasādyatām || 01,075.011 ||
 
-01,075.011d\*0764=00 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 tatas tu tvaritaṃ śukras tena rājñā samaṃ yayau  
 uvāca caināṃ subhage pratipannaṃ vacas tava || 01,075.011d\*0764 ||
 
-01,075.011d\*0765=00 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 evam uktas tathety āha vṛṣaparvā mahākaviḥ  
 devayānyantikaṃ gatvā tam arthaṃ prāha bhārgavaḥ || 01,075.011d\*0765 ||
 
-01,075.011d\*0766=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 śukrasya vacanaṃ śrutvā vṛṣaparvā sabāndhavaḥ  
 devayānīṃ prasīdeti papāta bhuvi pādayoḥ || 01,075.011d\*0766 ||
@@ -13901,7 +13602,7 @@ devayāny uvāca
 dvābhyāṃ kanyāsahasrābhyāṃ dāsyā śarmiṣṭhayā saha  
 tvadadhīnāsmi bhadraṃ te sakhā bhartā ca me bhava || 01,076.016 ||
 
-01,076.016d\*0778=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 asurendrasutām īkṣya tasyāṃ saktena cetasā  
 śarmiṣṭhā mahiṣī mahyam iti matvā vaco 'bravīt || 01,076.016d\*0778 ||
@@ -13978,9 +13679,9 @@ sarvaṃ nivedayām āsa dhātrī tasmai yathātatham || 01,076.027b\*0784 ||
 
 śrutvaiva ca sa rājānaṃ darśayām āsa bhārgavaḥ || 01,076.027 ||
 
-01,076.027d\*0785=05 śukraḥ
+śukraḥ
 
-01,076.027d\*0785=07 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 tato dhātreyikā gatvā śīghraṃ tūśanasaṃ prati  
 dṛṣṭvā cainaṃ yathānyāyam abhivādyedam abravīt  
@@ -14096,7 +13797,7 @@ yathā tayā vṛto bhartā tathaivāhaṃ vṛṇomi tam || 01,077.008 ||
 rājñā putraphalaṃ deyam iti me niścitā matiḥ  
 apīdānīṃ sa dharmātmā iyān me darśanaṃ rahaḥ || 01,077.009 ||
 
-01,077.009d\*0796=02 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 keśe baddhvā tu rājānaṃ yāce 'haṃ sadṛśaṃ patim  
 gṛhe mudā devayānīputram īkṣya punaḥ punaḥ  
@@ -14209,9 +13910,9 @@ kumāraṃ devagarbhābhaṃ rājīvanibhalocanam || 01,077.027 ||
 
 vaiśaṃpāyana uvāca
 
-01,078.001\*0808=03 yayātiḥ
+yayātiḥ
 
-01,078.001\*0808=07 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 tasmin nakṣatrasaṃyoge śukle puṇyarkṣagendunā  
 sa rājā mumude samrāṭ tayā śarmiṣṭhayā saha  
@@ -14326,7 +14027,7 @@ buddhvā ca tattvato devī śarmiṣṭhām idam abravīt || 01,078.017 ||
 prativaktum aśakto 'bhūt tūṣṇīṃbhūto 'bhavan nṛpaḥ  
 gṛhītvā tu kare roṣāc charmiṣṭhāṃ punar abravīt || 01,078.017d\*0818 ||
 
-01,078.017d\*0819=00 devayāny uvāca
+devayāny uvāca
 
 abhyāgacchati māṃ kaś cid ṛṣir ity evam abravīt  
 yayātim eva nūnaṃ tvaṃ protsāhayasi bhāmini  
@@ -14546,47 +14247,32 @@ jarādoṣas tvayokto 'yaṃ tasmāt tvaṃ pratipatsyase || 01,079.022 ||
 prajāś ca yauvanaprāptā vinaśiṣyanty ano tava  
 agnipraskandanaparas tvaṃ cāpy evaṃ bhaviṣyasi || 01,079.023 ||
 
-01,079.023d\*0830=00 druhyuḥ
+druhyuḥ
 
-01,079.023d\*0830=04 yayātiḥ
+yayātiḥ
 
-01,079.023d\*0830=12 anuḥ
+anuḥ
 
-01,079.023d\*0830=14 yayātiḥ
+yayātiḥ
 
-01,079.023d\*0830=20 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,079.023d\*0830_01(cf. 21ab) jīrṇaḥ śiśuvad ādatte 'kāle 'nnam aśucir yathā
-
-01,079.023d\*0830_02(21c) na juhoti ca kāle 'gniṃ na budhyati ca kālataḥ
-
-01,079.023d\*0830_03(21d) na ca kṛtyaṃ karoty eṣa tāṃ jarāṃ nābhikāmaye
-
-01,079.023d\*0830_04(22ab) yo me tvaṃ hṛdayāj jāto vayaḥ svaṃ na prayacchasi
-
-01,079.023d\*0830_05(22cd) jarādoṣas tvayokto 'yaṃ tasmāt tvaṃ nābhipadyase
-
-01,079.023d\*0830_06(23ab) prajāś ca yauvanaṃ prāptā vinaśiṣyanty atas tava
-
-01,079.023d\*0830_07(23cd) agnipraskandanaparas tvaṃ cāpy evaṃ bhaviṣyasi
-
-01,079.023d\*0830_08(20ab) ano tvaṃ pratipadyasva pāpmānaṃ jarayā saha
-
-01,079.023d\*0830_09(20cd) ekaṃ varṣasahasraṃ vai careyaṃ tava rūpadhṛk
-
+(cf. 21ab) jīrṇaḥ śiśuvad ādatte 'kāle 'nnam aśucir yathā  
+(21c) na juhoti ca kāle 'gniṃ na budhyati ca kālataḥ  
+(21d) na ca kṛtyaṃ karoty eṣa tāṃ jarāṃ nābhikāmaye  
+(22ab) yo me tvaṃ hṛdayāj jāto vayaḥ svaṃ na prayacchasi  
+(22cd) jarādoṣas tvayokto 'yaṃ tasmāt tvaṃ nābhipadyase  
+(23ab) prajāś ca yauvanaṃ prāptā vinaśiṣyanty atas tava  
+(23cd) agnipraskandanaparas tvaṃ cāpy evaṃ bhaviṣyasi  
+(20ab) ano tvaṃ pratipadyasva pāpmānaṃ jarayā saha  
+(20cd) ekaṃ varṣasahasraṃ vai careyaṃ tava rūpadhṛk  
 pūrṇe varṣasahasre tu punas te yauvanaṃ tv aham  
-dattvā ca pratipatsye vai pātmānaṃ jarayā saha || 01,079.023d\*0830 ||
-
-01,079.023d\*0830_12(17ab) na hastinaṃ naro nāśvaṃ jīrṇo bhuṅkte na pīṭhakam
-
-01,079.023d\*0830_13(17cd) vāg durbhagāsya bhavati tāṃ jarāṃ naiva kāmaye
-
-01,079.023d\*0830_14(18ab) yo me tvaṃ hṛdayāj jāto vayaḥ svaṃ na prayacchasi
-
-{hastyaśvarathayugyānām adhvā na syāt kadā cana || 01,079.023d\*0830 ||
-
-01,079.023d\*0830_16(\*829) { hastināṃ pīṭhakānāṃ vā gardabhānāṃ tathaiva ca
-
+dattvā ca pratipatsye vai pātmānaṃ jarayā saha  
+(17ab) na hastinaṃ naro nāśvaṃ jīrṇo bhuṅkte na pīṭhakam  
+(17cd) vāg durbhagāsya bhavati tāṃ jarāṃ naiva kāmaye  
+(18ab) yo me tvaṃ hṛdayāj jāto vayaḥ svaṃ na prayacchasi  
+{hastyaśvarathayugyānām adhvā na syāt kadā cana  
+(\*829) { hastināṃ pīṭhakānāṃ vā gardabhānāṃ tathaiva ca  
 {uṣṭrāṇāṃ ca gavāṃ caiva śibikāyās tathaiva ca  
 yad vānyad vāhanaṃ kiṃ cid devo hanyāt kva cit kva cit  
 arājā tava jātaś ca bhaviṣyati ca durmate  
@@ -14797,7 +14483,7 @@ phalamūlāśano dānto yathā svargam ito gataḥ || 01,081.002 ||
 sa gataḥ suravāsaṃ taṃ nivasan muditaḥ sukham  
 kālasya nātimahataḥ punaḥ śakreṇa pātitaḥ || 01,081.003 ||
 
-01,081.003d\*0852=02 janamejayaḥ
+janamejayaḥ
 
 sādhubhiḥ saṃgatiṃ labdhvā punaḥ svargam upeyivān  
 svargataś ca punar brahman nivasan devaveśmani  
@@ -14878,7 +14564,7 @@ yayātir uvāca
 gaṅgāyamunayor madhye kṛtsno 'yaṃ viṣayas tava  
 madhye pṛthivyās tvaṃ rājā bhrātaro 'ntyādhipās tava || 01,082.005 ||
 
-01,082.005d\*0856=16 indraḥ
+indraḥ
 
 na ca kuryān naro dainyaṃ śāṭhyaṃ krodhaṃ tathaiva ca  
 jaihmyaṃ ca matsaraṃ vairaṃ sarvatraitan na kārayet  
@@ -15022,7 +14708,7 @@ tathāśmānas tṛṇakāṣṭhaṃ ca sarvaṃ; diṣṭakṣaye svāṃ prak
 anityatāṃ sukhaduḥkhasya buddhvā; kasmāt saṃtāpam aṣṭakāhaṃ bhajeyam  
 kiṃ kuryāṃ vai kiṃ ca kṛtvā na tapye; tasmāt saṃtāpaṃ varjayāmy apramattaḥ || 01,084.011 ||
 
-01,084.011d\*0859=00 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 evaṃ bruvāṇaṃ nṛpatiṃ yayātim  
 athāṣṭakaḥ punar evānvapṛcchat || 01,084.011d\*0859 ||
@@ -15241,9 +14927,9 @@ atha lokam imaṃ jitvā lokaṃ vijayate param || 01,086.016 ||
 āsyena tu yadāhāraṃ govan mṛgayate muniḥ  
 athāsya lokaḥ pūrvo yaḥ so 'mṛtatvāya kalpate || 01,086.017 ||
 
-01,086.017d\*0862=04 aṣṭakaḥ
+aṣṭakaḥ
 
-01,086.017d\*0862=06 yayātiḥ
+yayātiḥ
 
 sāmānyadharmaḥ sarveṣāṃ krodhalobhau druhākṣame  
 vihāya matsaraṃ stainyaṃ darpaṃ dambhaṃ ca paiśunam  
@@ -15413,19 +15099,19 @@ aṣṭaka uvāca
 kasyaite pratidṛśyante rathāḥ pañca hiraṇmayāḥ  
 uccaiḥ santaḥ prakāśante jvalanto 'gniśikhā iva || 01,088.012 ||
 
-01,088.012d@052=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,088.012d@052=0017 vasumanāḥ
+vasumanāḥ
 
-01,088.012d@052=0019 mādhavī
+mādhavī
 
-01,088.012d@052=0023 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,088.012d@052=0026 mādhavī
+mādhavī
 
-01,088.012d@052=0030 yayātiḥ
+yayātiḥ
 
-01,088.012d@052=0042 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 aśvamedhe mahāyajñe svayaṃbhuvihite purā  
 hayasya yāni cāṅgāni saṃnikṛtya yathākramam  
@@ -15852,133 +15538,98 @@ avyaktaprabhavo brahmā śāśvato nitya (!) avyayaḥ
 tasmān marīciḥ saṃjajñe dakṣaś caiva prajāpatiḥ  
 marīceḥ kaśyapaḥ putro dakṣasya duhitāditiḥ || 01,090.007\*0897 ||
 
-01,090.007A dakṣasyāditiḥ
+dakṣasyāditiḥ  
+aditer vivasvān  
+vivasvato manuḥ  
+manor ilā  
+ilāyāḥ purūravāḥ  
+purūravasa āyuḥ  
+āyuṣo nahuṣaḥ  
+nahuṣasya yayātiḥ || 01,090.007 ||
 
-01,090.007B aditer vivasvān
+aṅguṣṭhād dakṣam asṛjac cakṣurbhyāṃ ca marīcinam || 01,090.007H\*0898 ||
 
-01,090.007C vivasvato manuḥ
-
-01,090.007D manor ilā
-
-01,090.007E ilāyāḥ purūravāḥ
-
-01,090.007F purūravasa āyuḥ
-
-01,090.007G āyuṣo nahuṣaḥ
-
-01,090.007H nahuṣasya yayātiḥ
-
-01,090.007H\*0898_01 aṅguṣṭhād dakṣam asṛjac cakṣurbhyāṃ ca marīcinam
-
-01,090.008A yayāter dve bhārye babhūvatuḥ
-
-01,090.008B uśanaso duhitā devayānī vṛṣaparvaṇaś ca duhitā śarmiṣṭhā nāma
-
-01,090.008C atrānuvaṃśo bhavati
+yayāter dve bhārye babhūvatuḥ  
+uśanaso duhitā devayānī vṛṣaparvaṇaś ca duhitā śarmiṣṭhā nāma  
+atrānuvaṃśo bhavati || 01,090.008 ||
 
 yaduṃ ca turvasuṃ caiva devayānī vyajāyata  
 druhyuṃ cānuṃ ca pūruṃ ca śarmiṣṭhā vārṣaparvaṇī || 01,090.009 ||
 
-01,090.010A tatra yador yādavāḥ
+tatra yador yādavāḥ  
+pūroḥ pauravāḥ || 01,090.010 ||
 
-01,090.010B pūroḥ pauravāḥ
+pūror bhāryā kausalyā nāma  
+tasyām asya jajñe janamejayo nāma  
+yas trīn aśvamedhān ājahāra  
+viśvajitā ceṣṭvā vanaṃ praviveśa || 01,090.011 ||
 
-01,090.011A pūror bhāryā kausalyā nāma
+janamejayaḥ khalv anantāṃ nāmopayeme mādhavīm  
+tasyām asya jajñe prācinvān  
+yaḥ prācīṃ diśaṃ jigāya yāvat sūryodayāt  
+tatas tasya prācinvatvam || 01,090.012 ||
 
-01,090.011B tasyām asya jajñe janamejayo nāma
+prācinvān khalv aśmakīm upayeme  
+tasyām asya jajñe saṃyātiḥ || 01,090.013 ||
 
-01,090.011C yas trīn aśvamedhān ājahāra
+saṃyātiḥ khalu dṛṣadvato duhitaraṃ varāṅgīṃ nāmopayeme  
+tasyām asya jajñe ahaṃpātiḥ || 01,090.014 ||
 
-01,090.011D viśvajitā ceṣṭvā vanaṃ praviveśa
+ahaṃpātis tu khalu kṛtavīryaduhitaram upayeme bhānumatīṃ nāma  
+tasyām asya jajñe sārvabhaumaḥ || 01,090.015 ||
 
-01,090.012A janamejayaḥ khalv anantāṃ nāmopayeme mādhavīm
+sārvabhaumaḥ khalu jitvājahāra kaikeyīṃ sunandāṃ nāma  
+tasyām asya jajñe jayatsenaḥ || 01,090.016 ||
 
-01,090.012B tasyām asya jajñe prācinvān
+jayatsenaḥ khalu vaidarbhīm upayeme suṣuvāṃ nāma  
+tasyām asya jajñe arācīnaḥ || 01,090.017 ||
 
-01,090.012C yaḥ prācīṃ diśaṃ jigāya yāvat sūryodayāt
+arācīno 'pi vaidarbhīm evāparām upayeme maryādāṃ nāma  
+tasyām asya jajñe mahābhaumaḥ || 01,090.018 ||
 
-01,090.012D tatas tasya prācinvatvam
+tasyām asya jajñe arihaḥ | arihaḥ khalvāṅgīm upayeme | || 01,090.018B\*0899 ||
 
-01,090.013A prācinvān khalv aśmakīm upayeme
+mahābhaumaḥ khalu prāsenajitīm upayeme suyajñāṃ nāma  
+tasyām asya jajñe ayutanāyī  
+yaḥ puruṣamedhānām ayutam ānayat  
+tad asyāyutanāyitvam || 01,090.019 ||
 
-01,090.013B tasyām asya jajñe saṃyātiḥ
+ayutanāyī khalu pṛthuśravaso duhitaram upayeme bhāsāṃ nāma  
+tasyām asya jajñe akrodhanaḥ || 01,090.020 ||
 
-01,090.014A saṃyātiḥ khalu dṛṣadvato duhitaraṃ varāṅgīṃ nāmopayeme
+akrodhanaḥ khalu kāliṅgīṃ karaṇḍuṃ nāmopayeme  
+tasyām asya jajñe devātithiḥ || 01,090.021 ||
 
-01,090.014B tasyām asya jajñe ahaṃpātiḥ
+devātithiḥ khalu vaidehīm upayeme maryādāṃ nāma  
+tasyām asya jajñe ṛcaḥ || 01,090.022 ||
 
-01,090.015A ahaṃpātis tu khalu kṛtavīryaduhitaram upayeme bhānumatīṃ nāma
+ṛcaḥ khalv āṅgeyīm upayeme sudevāṃ nāma  
+tasyāṃ putram ajanayad ṛkṣam || 01,090.023 ||
 
-01,090.015B tasyām asya jajñe sārvabhaumaḥ
+ṛkṣaḥ khalu takṣakaduhitaram upayeme jvālāṃ nāma  
+tasyāṃ putraṃ matināraṃ nāmotpādayām āsa || 01,090.024 ||
 
-01,090.016A sārvabhaumaḥ khalu jitvājahāra kaikeyīṃ sunandāṃ nāma
+matināraḥ khalu sarasvatyāṃ dvādaśavārṣikaṃ satram ājahāra || 01,090.025 ||
 
-01,090.016B tasyām asya jajñe jayatsenaḥ
+nivṛtte ca satre sarasvaty abhigamya taṃ bhartāraṃ varayām āsa  
+tasyāṃ putram ajanayat taṃsuṃ nāma || 01,090.026 ||
 
-01,090.017A jayatsenaḥ khalu vaidarbhīm upayeme suṣuvāṃ nāma
-
-01,090.017B tasyām asya jajñe arācīnaḥ
-
-01,090.018A arācīno 'pi vaidarbhīm evāparām upayeme maryādāṃ nāma
-
-01,090.018B tasyām asya jajñe mahābhaumaḥ
-
-01,090.018B\*0899_01 tasyām asya jajñe arihaḥ | arihaḥ khalvāṅgīm upayeme |
-
-01,090.019A mahābhaumaḥ khalu prāsenajitīm upayeme suyajñāṃ nāma
-
-01,090.019B tasyām asya jajñe ayutanāyī
-
-01,090.019C yaḥ puruṣamedhānām ayutam ānayat
-
-01,090.019D tad asyāyutanāyitvam
-
-01,090.020A ayutanāyī khalu pṛthuśravaso duhitaram upayeme bhāsāṃ nāma
-
-01,090.020B tasyām asya jajñe akrodhanaḥ
-
-01,090.021A akrodhanaḥ khalu kāliṅgīṃ karaṇḍuṃ nāmopayeme
-
-01,090.021B tasyām asya jajñe devātithiḥ
-
-01,090.022A devātithiḥ khalu vaidehīm upayeme maryādāṃ nāma
-
-01,090.022B tasyām asya jajñe ṛcaḥ
-
-01,090.023A ṛcaḥ khalv āṅgeyīm upayeme sudevāṃ nāma
-
-01,090.023B tasyāṃ putram ajanayad ṛkṣam
-
-01,090.024A ṛkṣaḥ khalu takṣakaduhitaram upayeme jvālāṃ nāma
-
-01,090.024B tasyāṃ putraṃ matināraṃ nāmotpādayām āsa
-
-01,090.025A matināraḥ khalu sarasvatyāṃ dvādaśavārṣikaṃ satram ājahāra
-
-01,090.026A nivṛtte ca satre sarasvaty abhigamya taṃ bhartāraṃ varayām āsa
-
-01,090.026B tasyāṃ putram ajanayat taṃsuṃ nāma
-
-01,090.027A atrānuvaṃśo bhavati
+atrānuvaṃśo bhavati || 01,090.027 ||
 
 taṃsuṃ sarasvatī putraṃ matinārād ajījanat  
 ilinaṃ janayām āsa kālindyāṃ taṃsur ātmajam || 01,090.028 ||
 
-01,090.029A ilinas tu rathaṃtaryāṃ duḥṣantādyān pañca putrān ajanayat
+ilinas tu rathaṃtaryāṃ duḥṣantādyān pañca putrān ajanayat || 01,090.029 ||
 
-01,090.029A\*0900_01 janamejayam utpādayām āsa | janamejayas tu khalu lakṣmaṇāṃ
+janamejayam utpādayām āsa | janamejayas tu khalu lakṣmaṇāṃ  
+nāma bhāgīrathīm upayeme | tasyāṃ || 01,090.029A\*0900 ||
 
-01,090.029A\*0900_02 nāma bhāgīrathīm upayeme | tasyāṃ
+duḥṣantas tu khalu lakṣaṇāṃ nāma bhāgīrathīm upayeme |  
+tasyām asya jajñe janamejayaḥ | || 01,090.029A\*0901 ||
 
-01,090.029A\*0901_01 duḥṣantas tu khalu lakṣaṇāṃ nāma bhāgīrathīm upayeme |
-
-01,090.029A\*0901_02 tasyām asya jajñe janamejayaḥ |
-
-01,090.030A duḥṣantaḥ khalu viśvāmitraduhitaraṃ śakuntalāṃ nāmopayeme
-
-01,090.030B tasyām asya jajñe bharataḥ
-
-01,090.030C tatra ślokau bhavataḥ
+duḥṣantaḥ khalu viśvāmitraduhitaraṃ śakuntalāṃ nāmopayeme  
+tasyām asya jajñe bharataḥ  
+tatra ślokau bhavataḥ || 01,090.030 ||
 
 mātā bhastrā pituḥ putro yena jātaḥ sa eva saḥ  
 bharasva putraṃ duḥṣanta māvamaṃsthāḥ śakuntalām || 01,090.031 ||
@@ -15986,280 +15637,213 @@ bharasva putraṃ duḥṣanta māvamaṃsthāḥ śakuntalām || 01,090.031 ||
 retodhāḥ putra unnayati naradeva yamakṣayāt  
 tvaṃ cāsya dhātā garbhasya satyam āha śakuntalā || 01,090.032 ||
 
-01,090.033A tato 'sya bharatatvam
+tato 'sya bharatatvam || 01,090.033 ||
 
-01,090.034A bharataḥ khalu kāśeyīm upayeme sārvasenīṃ sunandāṃ nāma
+bharataḥ khalu kāśeyīm upayeme sārvasenīṃ sunandāṃ nāma  
+tasyām asya jajñe bhumanyuḥ || 01,090.034 ||
 
-01,090.034B tasyām asya jajñe bhumanyuḥ
+bhumanyuḥ khalu dāśārhīm upayeme jayāṃ nāma  
+tasyām asya jajñe suhotraḥ || 01,090.035 ||
 
-01,090.035A bhumanyuḥ khalu dāśārhīm upayeme jayāṃ nāma
+suhotraḥ khalv ikṣvākukanyām upayeme suvarṇāṃ nāma  
+tasyām asya jajñe hastī  
+ya idaṃ hāstinapuraṃ māpayām āsa  
+etad asya hāstinapuratvam || 01,090.036 ||
 
-01,090.035B tasyām asya jajñe suhotraḥ
+hastī khalu traigartīm upayeme yaśodharāṃ nāma  
+tasyām asya jajñe vikuṇṭhanaḥ || 01,090.037 ||
 
-01,090.036A suhotraḥ khalv ikṣvākukanyām upayeme suvarṇāṃ nāma
+vikuṇṭhanaḥ khalu dāśārhīm upayeme sudevāṃ nāma  
+tasyām asya jajñe 'jamīḍhaḥ || 01,090.038 ||
 
-01,090.036B tasyām asya jajñe hastī
+ajamīḍhasya caturviṃśaṃ putraśataṃ babhūva kaikeyyāṃ nāgāyāṃ gāndhāryāṃ vimalāyām ṛkṣāyāṃ ceti  
+pṛthak pṛthag vaṃśakarā nṛpatayaḥ  
+tatra vaṃśakaraḥ saṃvaraṇaḥ || 01,090.039 ||
 
-01,090.036C ya idaṃ hāstinapuraṃ māpayām āsa
+saṃvaraṇaḥ khalu vaivasvatīṃ tapatīṃ nāmopayeme  
+tasyām asya jajñe kuruḥ || 01,090.040 ||
 
-01,090.036D etad asya hāstinapuratvam
+kuruḥ khalu dāśārhīm upayeme śubhāṅgīṃ nāma  
+tasyām asya jajñe viḍūrathaḥ || 01,090.041 ||
 
-01,090.037A hastī khalu traigartīm upayeme yaśodharāṃ nāma
+viḍūrathas tu māgadhīm upayeme saṃpriyāṃ nāma  
+tasyām asya jajñe 'rugvān nāma || 01,090.042 ||
 
-01,090.037B tasyām asya jajñe vikuṇṭhanaḥ
+arugvān khalu māgadhīm upayeme 'mṛtāṃ nāma  
+tasyām asya jajñe parikṣit || 01,090.043 ||
 
-01,090.038A vikuṇṭhanaḥ khalu dāśārhīm upayeme sudevāṃ nāma
+parikṣit khalu bāhudām upayeme suyaśāṃ nāma  
+tasyām asya jajñe bhīmasenaḥ || 01,090.044 ||
 
-01,090.038B tasyām asya jajñe 'jamīḍhaḥ
+bhīmasenaḥ khalu kaikeyīm upayeme sukumārīṃ nāma  
+tasyām asya jajñe paryaśravāḥ  
+yam āhuḥ pratīpaṃ nāma || 01,090.045 ||
 
-01,090.039A ajamīḍhasya caturviṃśaṃ putraśataṃ babhūva kaikeyyāṃ nāgāyāṃ gāndhāryāṃ vimalāyām ṛkṣāyāṃ ceti
+pratīpaḥ khalu śaibyām upayeme sunandāṃ nāma  
+tasyāṃ putrān utpādayām āsa devāpiṃ śaṃtanuṃ bāhlīkaṃ ceti || 01,090.046 ||
 
-01,090.039B pṛthak pṛthag vaṃśakarā nṛpatayaḥ
-
-01,090.039C tatra vaṃśakaraḥ saṃvaraṇaḥ
-
-01,090.040A saṃvaraṇaḥ khalu vaivasvatīṃ tapatīṃ nāmopayeme
-
-01,090.040B tasyām asya jajñe kuruḥ
-
-01,090.041A kuruḥ khalu dāśārhīm upayeme śubhāṅgīṃ nāma
-
-01,090.041B tasyām asya jajñe viḍūrathaḥ
-
-01,090.042A viḍūrathas tu māgadhīm upayeme saṃpriyāṃ nāma
-
-01,090.042B tasyām asya jajñe 'rugvān nāma
-
-01,090.043A arugvān khalu māgadhīm upayeme 'mṛtāṃ nāma
-
-01,090.043B tasyām asya jajñe parikṣit
-
-01,090.044A parikṣit khalu bāhudām upayeme suyaśāṃ nāma
-
-01,090.044B tasyām asya jajñe bhīmasenaḥ
-
-01,090.045A bhīmasenaḥ khalu kaikeyīm upayeme sukumārīṃ nāma
-
-01,090.045B tasyām asya jajñe paryaśravāḥ
-
-01,090.045C yam āhuḥ pratīpaṃ nāma
-
-01,090.046A pratīpaḥ khalu śaibyām upayeme sunandāṃ nāma
-
-01,090.046B tasyāṃ putrān utpādayām āsa devāpiṃ śaṃtanuṃ bāhlīkaṃ ceti
-
-01,090.047A devāpiḥ khalu bāla evāraṇyaṃ praviveśa
-
-01,090.047B śaṃtanus tu mahīpālo 'bhavat
-
-01,090.047C atrānuvaṃśo bhavati
+devāpiḥ khalu bāla evāraṇyaṃ praviveśa  
+śaṃtanus tu mahīpālo 'bhavat  
+atrānuvaṃśo bhavati || 01,090.047 ||
 
 yaṃ yaṃ karābhyāṃ spṛśati jīrṇaṃ sa sukham aśnute  
 punar yuvā ca bhavati tasmāt taṃ śaṃtanuṃ viduḥ || 01,090.048 ||
 
-01,090.049A tad asya śaṃtanutvam
+tad asya śaṃtanutvam || 01,090.049 ||
 
-01,090.050A śaṃtanuḥ khalu gaṅgāṃ bhāgīrathīm upayeme
+śaṃtanuḥ khalu gaṅgāṃ bhāgīrathīm upayeme  
+tasyām asya jajñe devavrataḥ  
+yam āhur bhīṣma iti || 01,090.050 ||
 
-01,090.050B tasyām asya jajñe devavrataḥ
+bhīṣmaḥ khalu pituḥ priyacikīrṣayā satyavatīm udavahan mātaram  
+yām āhur gandhakālīti || 01,090.051 ||
 
-01,090.050C yam āhur bhīṣma iti
+tasyāṃ kānīno garbhaḥ parāśarād dvaipāyanaḥ  
+tasyām eva śaṃtanor dvau putrau babhūvatuḥ  
+citrāṅgado vicitravīryaś ca || 01,090.052 ||
 
-01,090.051A bhīṣmaḥ khalu pituḥ priyacikīrṣayā satyavatīm udavahan mātaram
+tayor aprāptayauvana eva citrāṅgado gandharveṇa hataḥ  
+vicitravīryas tu rājā samabhavat || 01,090.053 ||
 
-01,090.051B yām āhur gandhakālīti
+vicitravīryaḥ khalu kausalyātmaje 'mbikāmbālike kāśirājaduhitarāv upayeme || 01,090.054 ||
 
-01,090.052A tasyāṃ kānīno garbhaḥ parāśarād dvaipāyanaḥ
+vicitravīryas tv anapatya eva videhatvaṃ prāptaḥ || 01,090.055 ||
 
-01,090.052B tasyām eva śaṃtanor dvau putrau babhūvatuḥ
+tataḥ satyavatī cintayām āsa  
+dauḥṣanto vaṃśa ucchidyate iti || 01,090.056 ||
 
-01,090.052C citrāṅgado vicitravīryaś ca
+sā dvaipāyanam ṛṣiṃ cintayām āsa || 01,090.057 ||
 
-01,090.053A tayor aprāptayauvana eva citrāṅgado gandharveṇa hataḥ
+sa tasyāḥ purataḥ sthitaḥ kiṃ karavāṇīti || 01,090.058 ||
 
-01,090.053B vicitravīryas tu rājā samabhavat
+sā tam uvāca  
+bhrātā tavānapatya eva svaryāto vicitravīryaḥ  
+sādhv apatyaṃ tasyotpādayeti || 01,090.059 ||
 
-01,090.054A vicitravīryaḥ khalu kausalyātmaje 'mbikāmbālike kāśirājaduhitarāv upayeme
+sa param ity uktvā trīn putrān utpādayām āsa dhṛtarāṣṭraṃ pāṇḍuṃ viduraṃ ceti || 01,090.060 ||
 
-01,090.055A vicitravīryas tv anapatya eva videhatvaṃ prāptaḥ
+tatra dhṛtarāṣṭrasya rājñaḥ putraśataṃ babhūva gāndhāryāṃ varadānād dvaipāyanasya || 01,090.061 ||
 
-01,090.056A tataḥ satyavatī cintayām āsa
+teṣāṃ dhṛtarāṣṭrasya putrāṇāṃ catvāraḥ pradhānā babhūvur duryodhano duḥśāsano vikarṇaś citrasena iti || 01,090.062 ||
 
-01,090.056B dauḥṣanto vaṃśa ucchidyate iti
+pāṇḍos tu dve bhārye babhūvatuḥ kuntī mādrī cety ubhe strīratne || 01,090.063 ||
 
-01,090.057A sā dvaipāyanam ṛṣiṃ cintayām āsa
+atha pāṇḍur mṛgayāṃ caran maithunagatam ṛṣim apaśyan mṛgyāṃ vartamānam  
+tathaivāplutam anāsāditakāmarasam atṛptaṃ bāṇenābhijaghāna || 01,090.064 ||
 
-01,090.058A sa tasyāḥ purataḥ sthitaḥ kiṃ karavāṇīti
+sa bāṇaviddha uvāca pāṇḍum  
+caratā dharmam imaṃ yena tvayābhijñena kāmarasasyāham anavāptakāmaraso 'bhihatas tasmāt tvam apy etām avasthām āsādyānavāptakāmarasaḥ pañcatvam āpsyasi kṣipram eveti || 01,090.065 ||
 
-01,090.059A sā tam uvāca
+yo 'kṛtārthaṃ hi māṃ krūra bāṇenāhan mṛgavratam  
+tvām apy etādṛśo bhāvaḥ kṣipram evāgamiṣyati || 01,090.065B\*0902 ||
 
-01,090.059B bhrātā tavānapatya eva svaryāto vicitravīryaḥ
+sa vivarṇarūpaḥ pāṇḍuḥ śāpaṃ pariharamāṇo nopāsarpata bhārye || 01,090.066 ||
 
-01,090.059C sādhv apatyaṃ tasyotpādayeti
+vākyaṃ covāca  
+svacāpalyād idaṃ prāptavān aham  
+śṛṇomi ca nānapatyasya lokā santīti || 01,090.067 ||
 
-01,090.060A sa param ity uktvā trīn putrān utpādayām āsa dhṛtarāṣṭraṃ pāṇḍuṃ viduraṃ ceti
+sā tvaṃ madarthe putrān utpādayeti kuntīm uvāca || 01,090.068 ||
 
-01,090.061A tatra dhṛtarāṣṭrasya rājñaḥ putraśataṃ babhūva gāndhāryāṃ varadānād dvaipāyanasya
+sā tatra putrān utpādayām āsa dharmād yudhiṣṭhiraṃ mārutād bhīmasenaṃ śakrād arjunam iti || 01,090.069 ||
 
-01,090.062A teṣāṃ dhṛtarāṣṭrasya putrāṇāṃ catvāraḥ pradhānā babhūvur duryodhano duḥśāsano vikarṇaś citrasena iti
+sa tāṃ hṛṣṭarūpaḥ pāṇḍur uvāca  
+iyaṃ te sapatnyanapatyā  
+sādhv asyām apatyam utpādyatām iti || 01,090.070 ||
 
-01,090.063A pāṇḍos tu dve bhārye babhūvatuḥ kuntī mādrī cety ubhe strīratne
+sa evam astv ity uktaḥ kuntyā || 01,090.071 ||
 
-01,090.064A atha pāṇḍur mṛgayāṃ caran maithunagatam ṛṣim apaśyan mṛgyāṃ vartamānam
+tato mādryām aśvibhyāṃ nakulasahadevāv utpāditau || 01,090.072 ||
 
-01,090.064B tathaivāplutam anāsāditakāmarasam atṛptaṃ bāṇenābhijaghāna
+mādrīṃ khalv alaṃkṛtāṃ dṛṣṭvā pāṇḍur bhāvaṃ cakre || 01,090.073 ||
 
-01,090.065A sa bāṇaviddha uvāca pāṇḍum
+sa tāṃ spṛṣṭvaiva videhatvaṃ prāptaḥ || 01,090.074 ||
 
-01,090.065B caratā dharmam imaṃ yena tvayābhijñena kāmarasasyāham anavāptakāmaraso 'bhihatas tasmāt tvam apy etām avasthām āsādyānavāptakāmarasaḥ pañcatvam āpsyasi kṣipram eveti
+tatrainaṃ citāsthaṃ mādrī samanvāruroha || 01,090.075 ||
 
-01,090.065B\*0902_01 yo 'kṛtārthaṃ hi māṃ krūra bāṇenāhan mṛgavratam
+uvāca kuntīm  
+yamayor āryayāpramattayā bhavitavyam iti || 01,090.076 ||
 
-01,090.065B\*0902_02 tvām apy etādṛśo bhāvaḥ kṣipram evāgamiṣyati
+tatas te pañca pāṇḍavāḥ kuntyā sahitā hāstinapuram ānīya tāpasair bhīṣmasya vidurasya ca niveditāḥ || 01,090.077 ||
 
-01,090.066A sa vivarṇarūpaḥ pāṇḍuḥ śāpaṃ pariharamāṇo nopāsarpata bhārye
+sarvavarṇānāṃ ca nivedyāntarhitās tāpasā babhūvuḥ prekṣamāṇānām  
+eva teṣām | tac ca vākyam upaśrutya bhagavatām antarikṣāt puṣpavṛṣṭiḥ  
+papāta devadundubhayaś ca praṇeduḥ | pratigṛhītāś ca pāṇḍavāḥ  
+pitur nidhanam āvedayan | tasyaurdhvadehikaṃ nyāyataḥ kṛtavantaḥ | tāṃs tatra  
+nivasataḥ pāṇḍavān bālyāt prabhṛti duryodhano nāmarṣayat | pāpācāro  
+rākṣasīṃ buddhim āśrito 'nekair upāyair uddhartuṃ ca vyavasito bhāvitvāc  
+cārthasya na śakitāḥ samuddhartum | tataś ca dhṛtarāṣṭreṇa vyājena  
+vāraṇāvatam anu prahitā gamanam arocayan | || 01,090.077A\*0903 ||
 
-01,090.067A vākyaṃ covāca
+tatrāpi jatugṛhe dagdhuṃ samārabdhā na śakitā viduramantritena || 01,090.078 ||
 
-01,090.067B svacāpalyād idaṃ prāptavān aham
+tataś ca hiḍimbam antarā hatvā ekacakrāṃ gatāḥ || 01,090.079 ||
 
-01,090.067C śṛṇomi ca nānapatyasya lokā santīti
+tasyām apy ekacakrāyāṃ bakaṃ nāma rākṣasaṃ hatvā pāñcālanagaram abhigatāḥ || 01,090.080 ||
 
-01,090.068A sā tvaṃ madarthe putrān utpādayeti kuntīm uvāca
+tasmād draupadīṃ bhāryām avindan svaviṣayaṃ cājagmuḥ kuśalinaḥ || 01,090.081 ||
 
-01,090.069A sā tatra putrān utpādayām āsa dharmād yudhiṣṭhiraṃ mārutād bhīmasenaṃ śakrād arjunam iti
+putrāṃś cotpādayām āsuḥ  
+prativindhyaṃ yudhiṣṭhiraḥ  
+sutasomaṃ vṛkodaraḥ  
+śrutakīrtim arjunaḥ  
+śatānīkaṃ nakulaḥ  
+śrutakarmāṇaṃ sahadeva iti || 01,090.082 ||
 
-01,090.070A sa tāṃ hṛṣṭarūpaḥ pāṇḍur uvāca
+yudhiṣṭhiras tu govāsanasya śaibyasya devikāṃ nāma kanyāṃ svayaṃvare lebhe  
+tasyāṃ putraṃ janayām āsa yaudheyaṃ nāma || 01,090.083 ||
 
-01,090.070B iyaṃ te sapatnyanapatyā
+bhīmaseno 'pi kāśyāṃ baladharāṃ nāmopayeme vīryaśulkām  
+tasyāṃ putraṃ sarvagaṃ nāmotpādayām āsa || 01,090.084 ||
 
-01,090.070C sādhv asyām apatyam utpādyatām iti
+arjunaḥ khalu dvāravatīṃ gatvā bhaginīṃ vāsudevasya subhadrāṃ nāma bhāryām udavahat  
+tasyāṃ putram abhimanyuṃ nāma janayām āsa || 01,090.085 ||
 
-01,090.071A sa evam astv ity uktaḥ kuntyā
+so 'rjunas tu nāgakanyāyām ulūpyām irāvantaṃ nāma putraṃ  
+janayām āsa | maṇalūrapatikanyāyāṃ citrāṅgadāyām arjunaḥ putram  
+utpādayām āsa babhruvāhanaṃ nāma | || 01,090.085B\*0904 ||
 
-01,090.072A tato mādryām aśvibhyāṃ nakulasahadevāv utpāditau
+nakulas tu caidyāṃ kareṇuvatīṃ nāma bhāryām udavahat  
+tasyāṃ putraṃ niramitraṃ nāmājanayat || 01,090.086 ||
 
-01,090.073A mādrīṃ khalv alaṃkṛtāṃ dṛṣṭvā pāṇḍur bhāvaṃ cakre
+sahadevo 'pi mādrīm eva svayaṃvare vijayāṃ nāmopayeme  
+tasyāṃ putram ajanayat suhotraṃ nāma || 01,090.087 ||
 
-01,090.074A sa tāṃ spṛṣṭvaiva videhatvaṃ prāptaḥ
+bhīmasenas tu pūrvam eva hiḍimbāyāṃ rākṣasyāṃ ghaṭotkacaṃ nāma putraṃ janayām āsa || 01,090.088 ||
 
-01,090.075A tatrainaṃ citāsthaṃ mādrī samanvāruroha
+ity ete ekādaśa pāṇḍavānāṃ putrāḥ || 01,090.089 ||
 
-01,090.076A uvāca kuntīm
+ity eta ekādaśa pāṇḍavānāṃ  
+putrā mayā te kathitā narendra  
+teṣām abhūd vaṃśakaro mahātmā  
+vīraḥ subhadrātanayo 'bhimanyuḥ || 01,090.089A\*0905 ||
 
-01,090.076B yamayor āryayāpramattayā bhavitavyam iti
+virāṭasya duhitaram uttarāṃ nāmābhimanyur upayeme  
+tasyām asya parāsur garbho 'jāyata || 01,090.090 ||
 
-01,090.077A tatas te pañca pāṇḍavāḥ kuntyā sahitā hāstinapuram ānīya tāpasair bhīṣmasya vidurasya ca niveditāḥ
+tam utsaṅgena pratijagrāha pṛthā niyogāt puruṣottamasya vāsudevasya  
+ṣāṇmāsikaṃ garbham aham enaṃ jīvayiṣyāmīti || 01,090.091 ||
 
-01,090.077A\*0903_01 sarvavarṇānāṃ ca nivedyāntarhitās tāpasā babhūvuḥ prekṣamāṇānām
+sa bhagavatā vāsudevenāsaṃjātabalavīryaparākramo 'kālajāto 'strāgninā  
+dagdhas tejasā svena saṃjīvitaḥ | || 01,090.091B\*0906 ||
 
-01,090.077A\*0903_02 eva teṣām | tac ca vākyam upaśrutya bhagavatām antarikṣāt puṣpavṛṣṭiḥ
+vāsudeva uvāca | ahaṃ jīvayāmi kumāram anantavīryam |  
+jāta evāyam abhimanyoḥ | satyena ceyaṃ pṛthivī dhārayatv iti |  
+vāsudevasya pādasparśāt sajīvo 'jāyata | || 01,090.091B\*0907 ||
 
-01,090.077A\*0903_03 papāta devadundubhayaś ca praṇeduḥ | pratigṛhītāś ca pāṇḍavāḥ
+saṃjīvayitvā cainam uvāca  
+parikṣīṇe kule jāto bhavatv ayaṃ parikṣin nāmeti || 01,090.092 ||
 
-01,090.077A\*0903_04 pitur nidhanam āvedayan | tasyaurdhvadehikaṃ nyāyataḥ kṛtavantaḥ | tāṃs tatra
+parikṣīṇe kule jāta uttarāyāṃ paraṃtapaḥ  
+parikṣid abhavat tasmāt saubhadrāt tu yaśasvinaḥ || 01,090.092B\*0908 ||
 
-01,090.077A\*0903_05 nivasataḥ pāṇḍavān bālyāt prabhṛti duryodhano nāmarṣayat | pāpācāro
+parikṣit tu khalu mādravatīṃ nāmopayeme  
+tasyām asya janamejayaḥ || 01,090.093 ||
 
-01,090.077A\*0903_06 rākṣasīṃ buddhim āśrito 'nekair upāyair uddhartuṃ ca vyavasito bhāvitvāc
+janamejayāt tu vapuṣṭamāyāṃ dvau putrau śatānīkaḥ śaṅkuś ca || 01,090.094 ||
 
-01,090.077A\*0903_07 cārthasya na śakitāḥ samuddhartum | tataś ca dhṛtarāṣṭreṇa vyājena
-
-01,090.077A\*0903_08 vāraṇāvatam anu prahitā gamanam arocayan |
-
-01,090.078A tatrāpi jatugṛhe dagdhuṃ samārabdhā na śakitā viduramantritena
-
-01,090.079A tataś ca hiḍimbam antarā hatvā ekacakrāṃ gatāḥ
-
-01,090.080A tasyām apy ekacakrāyāṃ bakaṃ nāma rākṣasaṃ hatvā pāñcālanagaram abhigatāḥ
-
-01,090.081A tasmād draupadīṃ bhāryām avindan svaviṣayaṃ cājagmuḥ kuśalinaḥ
-
-01,090.082A putrāṃś cotpādayām āsuḥ
-
-01,090.082B prativindhyaṃ yudhiṣṭhiraḥ
-
-01,090.082C sutasomaṃ vṛkodaraḥ
-
-01,090.082D śrutakīrtim arjunaḥ
-
-01,090.082E śatānīkaṃ nakulaḥ
-
-01,090.082F śrutakarmāṇaṃ sahadeva iti
-
-01,090.083A yudhiṣṭhiras tu govāsanasya śaibyasya devikāṃ nāma kanyāṃ svayaṃvare lebhe
-
-01,090.083B tasyāṃ putraṃ janayām āsa yaudheyaṃ nāma
-
-01,090.084A bhīmaseno 'pi kāśyāṃ baladharāṃ nāmopayeme vīryaśulkām
-
-01,090.084B tasyāṃ putraṃ sarvagaṃ nāmotpādayām āsa
-
-01,090.085A arjunaḥ khalu dvāravatīṃ gatvā bhaginīṃ vāsudevasya subhadrāṃ nāma bhāryām udavahat
-
-01,090.085B tasyāṃ putram abhimanyuṃ nāma janayām āsa
-
-01,090.085B\*0904_01 so 'rjunas tu nāgakanyāyām ulūpyām irāvantaṃ nāma putraṃ
-
-01,090.085B\*0904_02 janayām āsa | maṇalūrapatikanyāyāṃ citrāṅgadāyām arjunaḥ putram
-
-01,090.085B\*0904_03 utpādayām āsa babhruvāhanaṃ nāma |
-
-01,090.086A nakulas tu caidyāṃ kareṇuvatīṃ nāma bhāryām udavahat
-
-01,090.086B tasyāṃ putraṃ niramitraṃ nāmājanayat
-
-01,090.087A sahadevo 'pi mādrīm eva svayaṃvare vijayāṃ nāmopayeme
-
-01,090.087B tasyāṃ putram ajanayat suhotraṃ nāma
-
-01,090.088A bhīmasenas tu pūrvam eva hiḍimbāyāṃ rākṣasyāṃ ghaṭotkacaṃ nāma putraṃ janayām āsa
-
-01,090.089A ity ete ekādaśa pāṇḍavānāṃ putrāḥ
-
-01,090.089A\*0905_01 ity eta ekādaśa pāṇḍavānāṃ
-
-01,090.089A\*0905_02 putrā mayā te kathitā narendra
-
-01,090.089A\*0905_03 teṣām abhūd vaṃśakaro mahātmā
-
-01,090.089A\*0905_04 vīraḥ subhadrātanayo 'bhimanyuḥ
-
-01,090.090A virāṭasya duhitaram uttarāṃ nāmābhimanyur upayeme
-
-01,090.090B tasyām asya parāsur garbho 'jāyata
-
-01,090.091A tam utsaṅgena pratijagrāha pṛthā niyogāt puruṣottamasya vāsudevasya
-
-01,090.091B ṣāṇmāsikaṃ garbham aham enaṃ jīvayiṣyāmīti
-
-01,090.091B\*0906_01 sa bhagavatā vāsudevenāsaṃjātabalavīryaparākramo 'kālajāto 'strāgninā
-
-01,090.091B\*0906_02 dagdhas tejasā svena saṃjīvitaḥ |
-
-01,090.091B\*0907_01 vāsudeva uvāca | ahaṃ jīvayāmi kumāram anantavīryam |
-
-01,090.091B\*0907_02 jāta evāyam abhimanyoḥ | satyena ceyaṃ pṛthivī dhārayatv iti |
-
-01,090.091B\*0907_03 vāsudevasya pādasparśāt sajīvo 'jāyata |
-
-01,090.092A saṃjīvayitvā cainam uvāca
-
-01,090.092B parikṣīṇe kule jāto bhavatv ayaṃ parikṣin nāmeti
-
-01,090.092B\*0908_01 parikṣīṇe kule jāta uttarāyāṃ paraṃtapaḥ
-
-01,090.092B\*0908_02 parikṣid abhavat tasmāt saubhadrāt tu yaśasvinaḥ
-
-01,090.093A parikṣit tu khalu mādravatīṃ nāmopayeme
-
-01,090.093B tasyām asya janamejayaḥ
-
-01,090.094A janamejayāt tu vapuṣṭamāyāṃ dvau putrau śatānīkaḥ śaṅkuś ca
-
-01,090.095A śatānīkas tu khalu vaidehīm upayeme
-
-01,090.095B tasyām asya jajñe putro 'śvamedhadattaḥ
+śatānīkas tu khalu vaidehīm upayeme  
+tasyām asya jajñe putro 'śvamedhadattaḥ || 01,090.095 ||
 
 ity eṣa pūror vaṃśas tu pāṇḍavānāṃ ca kīrtitaḥ  
 pūror vaṃśam imaṃ śrutvā sarvapāpaiḥ pramucyate || 01,090.096 ||
@@ -17106,7 +16690,7 @@ dhyāyann iva ca kiṃ rājan nābhibhāṣasi kiṃ cana || 01,094.055 ||
 na cāśvena viniryāsi vivarṇo hariṇaḥ kṛśaḥ  
 vyādhim icchāmi te jñātuṃ pratikuryāṃ hi tatra vai || 01,094.055f\*0977 ||
 
-01,094.055f\*0978=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 sa taṃ kāmam avācyaṃ vai dāśakanyāṃ pratīdṛśam  
 vivṛtaṃ nāśakat tasmai pitā putrāya śaṃsitum || 01,094.055f\*0978 ||
@@ -17152,9 +16736,9 @@ iti te kāraṇaṃ tāta duḥkhasyoktam aśeṣataḥ || 01,094.063 ||
 tatas tat kāraṇaṃ jñātvā kṛtsnaṃ caivam aśeṣataḥ  
 devavrato mahābuddhiḥ prayayāv anucintayan || 01,094.064 ||
 
-01,094.064d@054=0008 sūtaḥ
+sūtaḥ
 
-01,094.064d@054=0014 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 apatyaphalasaṃyuktam etac chrutvā pitur vacaḥ  
 sūtaṃ bhūyo 'pi saṃtapta āhvayām āsa vai pituḥ  
@@ -17184,7 +16768,7 @@ abhigamya dāśarājānaṃ kanyāṃ vavre pituḥ svayam || 01,094.067 ||
 taṃ dāśaḥ pratijagrāha vidhivat pratipūjya ca  
 abravīc cainam āsīnaṃ rājasaṃsadi bhārata || 01,094.068 ||
 
-01,094.068d\*0983=00 uccaiḥśravāḥ
+uccaiḥśravāḥ
 
 rājyaśulkā pradātavyā kanyeyaṃ yācatāṃ vara  
 apatyaṃ yad bhaved asyāḥ sa rājāstu pituḥ param || 01,094.068d\*0983 ||
@@ -17382,7 +16966,7 @@ vaṅgāḥ puṇḍrāḥ kaliṅgāś ca te jagmus tāṃ purīṃ prati || 01
 
 kīrtyamāneṣu rājñāṃ tu nāmasv atha sahasraśaḥ || 01,096.006 ||
 
-01,096.006b\*0998=09 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 ekākinaṃ tadā bhīṣmaṃ vṛddhaṃ śāṃtanunandanam  
 sodvegā iva taṃ dṛṣṭvā kanyāḥ paramaśobhanāḥ  
@@ -17620,27 +17204,27 @@ bhīṣmo vicitravīryāya vidhidṛṣṭena karmaṇā || 01,096.052 ||
 tayoḥ pāṇiṃ gṛhītvā sa rūpayauvanadarpitaḥ  
 vicitravīryo dharmātmā kāmātmā samapadyata || 01,096.053 ||
 
-01,096.053e@055=0003 vicitravīryaḥ
+vicitravīryaḥ
 
-01,096.053e@055=0005 bhīṣmaḥ
+bhīṣmaḥ
 
-01,096.053e@055=0014 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,096.053e@055=0061 ambā
+ambā
 
-01,096.053e@055=0066 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,096.053e@055=0072 ambā
+ambā
 
-01,096.053e@055=0082 yajñasenaḥ
+yajñasenaḥ
 
-01,096.053e@055=0090 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,096.053e@055=0094 ambā
+ambā
 
-01,096.053e@055=0098 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,096.053e@055=0123 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 nainām aicchat kathaṃ cana  
 ambām anyasya kīrtyantīm abravīc cārudarśanām  
@@ -17981,15 +17565,15 @@ aho 'yaṃ bhinnamaryādo nāśrame vastum arhati
 tasmād enaṃ vayaṃ sarve pāpātmānaṃ tyajāmahe  
 ity anyonyaṃ samābhāṣya te dīrghatamasaṃ munim || 01,098.017d\*1038 ||
 
-01,098.017d@056=0003 patnī
+patnī
 
-01,098.017d@056=0006 bhīṣmaḥ
+bhīṣmaḥ
 
-01,098.017d@056=0009 patnī
+patnī
 
-01,098.017d@056=0011 dīrghatamāḥ
+dīrghatamāḥ
 
-01,098.017d@056=0018 bhīṣmaḥ
+bhīṣmaḥ
 
 putralābhāc ca sā patnī na tutoṣa patiṃ tadā  
 pradviṣantīṃ patir bhāryāṃ kiṃ māṃ dveṣṭīti cābravīt  
@@ -18088,15 +17672,15 @@ vaiśaṃpāyana uvāca
 tataḥ satyavatī bhīṣmaṃ vācā saṃsajjamānayā  
 vihasantīva savrīḍam idaṃ vacanam abravīt || 01,099.003 ||
 
-01,099.003d@057=0003 satyavatī
+satyavatī
 
-01,099.003d@057=0013 bhīṣmaḥ
+bhīṣmaḥ
 
-01,099.003d@057=0027 satyavatī
+satyavatī
 
-01,099.003d@057=0031 bhīṣmaḥ
+bhīṣmaḥ
 
-01,099.003d@057=0037 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 bhīṣmasya tu vacaḥ śrutvā dharmyaṃ hetvarthasaṃhitam  
 mātā satyavatī bhīṣmaṃ punar evābhyabhāṣata  
@@ -18138,7 +17722,7 @@ yathā na jahyāṃ satyaṃ ca na sīdec ca kulaṃ hi naḥ || 01,099.003d@057
 satyam etan mahābāho yathā vadasi bhārata  
 viśvāsāt te pravakṣyāmi saṃtānāya kulasya ca || 01,099.004 ||
 
-01,099.004d\*1043=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 evam uktvā tato bhīṣmaṃ taṃ mātā pratyabhāṣata  
 rocate me vacas tubhyaṃ mamāpi vacanaṃ śṛṇu || 01,099.004d\*1043 ||
@@ -18481,26 +18065,18 @@ tataḥ kumāraṃ sā devī prāptakālam ajījanat
 pāṇḍuṃ lakṣaṇasaṃpannaṃ dīpyamānam iva śriyā  
 tasya putrā maheṣvāsā jajñire pañca pāṇḍavāḥ || 01,100.021 ||
 
-01,100.021f\*1084_01(21ef) tasya putrā maheṣvāsā janiṣyantīha pañca vai
-
+(21ef) tasya putrā maheṣvāsā janiṣyantīha pañca vai  
 ity uktvā mātaraṃ tatra so 'bhivādya jagāma ha  
 munau yāte 'mbikā putraṃ mahābhāgam asūyata  
-dhṛtarāṣṭraṃ mahāprājñaṃ prajñācakṣuṣam īśvaram || 01,100.021f\*1084 ||
-
-01,100.021f\*1084_05(21ab) anujāmbālikā tatra putraṃ kāle vyajāyata
-
-01,100.021f\*1084_06(21cd) pāṇḍuṃ lakṣaṇasaṃpannaṃ dīpyamānaṃ śriyāvṛtam
-
+dhṛtarāṣṭraṃ mahāprājñaṃ prajñācakṣuṣam īśvaram  
+(21ab) anujāmbālikā tatra putraṃ kāle vyajāyata  
+(21cd) pāṇḍuṃ lakṣaṇasaṃpannaṃ dīpyamānaṃ śriyāvṛtam  
 tayor janmakriyāḥ sarvā yathāvad anupūrvaśaḥ  
 kārayām āsa vai bhīṣmo brāhmaṇair vedapāragaiḥ  
-andhaṃ dṛṣṭvāmbikāputraṃ jātaṃ satyavatī sutam || 01,100.021f\*1084 ||
-
-01,100.021f\*1084_10(20ab) kausalyārthe samāhūya putram anyam ayācata
-
-andho 'yam anyam icchāmi kausalyātanayaṃ śubham || 01,100.021f\*1084 ||
-
-01,100.021f\*1084_12(20cd) evam ukto maharṣis tāṃ mātaraṃ pratyabhāṣata
-
+andhaṃ dṛṣṭvāmbikāputraṃ jātaṃ satyavatī sutam  
+(20ab) kausalyārthe samāhūya putram anyam ayācata  
+andho 'yam anyam icchāmi kausalyātanayaṃ śubham  
+(20cd) evam ukto maharṣis tāṃ mātaraṃ pratyabhāṣata  
 niyatā yadi kausalyā bhaviṣyati punaḥ śubhā  
 bhaviṣyati kumāro 'syāṃ dharmaśāstrārthatattvavit  
 tāṃ samādhāya vai bhūyaḥ snuṣāṃ satyavatī tadā || 01,100.021f\*1084 ||
@@ -18662,7 +18238,7 @@ karmaṇas tasya te prāptaṃ phalam etat tapodhana || 01,101.024 ||
 svalpam eva yathā dattaṃ dānaṃ bahuguṇaṃ bhavet  
 adharma evaṃ viprarṣe bahuduḥkhaphalapradaḥ || 01,101.024d\*1099 ||
 
-01,101.024d\*1100=00 āṇimāṇḍavyaḥ
+āṇimāṇḍavyaḥ
 
 kasmin kāle mayā tat tu kṛtaṃ brūhi yathātatham  
 tenokto dharmarājo 'tha bālabhāve tvayā kṛtam || 01,101.024d\*1100 ||
@@ -18687,7 +18263,7 @@ dharmo vidurarūpeṇa śūdrayonāv ajāyata || 01,101.027 ||
 dharme cārthe ca kuśalo lobhakrodhavivarjitaḥ  
 dīrghadarśī śamaparaḥ kurūṇāṃ ca hite rataḥ || 01,101.028 ||
 
-01,101.028d\*1102=00 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 sarvato balavān dharmas tato 'pi brāhmaṇo mahān  
 itīha kathayām āsa bhagavān bādarāyaṇaḥ || 01,101.028d\*1102 ||
@@ -18751,32 +18327,21 @@ dhṛtarāṣṭraś ca pāṇḍuś ca viduraś ca mahāmatiḥ
 janmaprabhṛti bhīṣmeṇa putravat paripālitāḥ || 01,102.015 ||
 
 vaidikādhyayane yukto nītiśāstreṣu pāragaḥ  
-bhīṣmeṇa rājā kauravyo dhṛtarāṣṭro 'bhiṣecitaḥ || 01,102.015d\*1106 ||
-
-01,102.015d\*1106_03(cf.17) dhanurvede 'śvapṛṣṭhe ca gadāyuddhe 'sicarmaṇi
-
-01,102.015d\*1106_04(cf.17) tathaiva gajaśikṣāyām astreṣu vividheṣu ca
-
+bhīṣmeṇa rājā kauravyo dhṛtarāṣṭro 'bhiṣecitaḥ  
+(cf.17) dhanurvede 'śvapṛṣṭhe ca gadāyuddhe 'sicarmaṇi  
+(cf.17) tathaiva gajaśikṣāyām astreṣu vividheṣu ca  
 arthadharmapradhānāsu vidyāsu vividhāsu ca  
-gataḥ pāraṃ yadā pāṇḍus tadā senāpatiḥ kṛtaḥ || 01,102.015d\*1106 ||
-
-01,102.015d\*1106_07(23) dhṛtarāṣṭras tv acakṣuṣṭvād rājyaṃ na pratyapadyata
-
-01,102.015d\*1106_08(23) avaratvāc ca viduraḥ pāṇḍuś cāsīn mahīpatiḥ
-
+gataḥ pāraṃ yadā pāṇḍus tadā senāpatiḥ kṛtaḥ  
+(23) dhṛtarāṣṭras tv acakṣuṣṭvād rājyaṃ na pratyapadyata  
+(23) avaratvāc ca viduraḥ pāṇḍuś cāsīn mahīpatiḥ  
 amātyo manujendrasya bāla eva yaśasvinaḥ  
 praṇetā sarvadharmāṇāṃ bhīṣmeṇa viduraḥ kṛtaḥ  
 sarvaśāstrārthatattvajño buddhimedhāpaṭur yuvā  
-bhāvenāgamayuktena sarvaṃ vedayate jagat || 01,102.015d\*1106 ||
-
-01,102.015d\*1106_13(21) pranaṣṭaḥ śaṃtanor vaṃśaḥ bhīṣmeṇa punar uddhṛtaḥ
-
-01,102.015d\*1106_14(21) tato nirvacanaṃ satsu tad idaṃ paripaṭhyate
-
-01,102.015d\*1106_15(22) kausalyā vīrasūḥ strīṇāṃ deśānāṃ kurujāṅgalam
-
-01,102.015d\*1106_16(22) bhīṣmo dharmabhṛtāṃ śreṣṭhaḥ purāṇāṃ gajasāhvayam
-
+bhāvenāgamayuktena sarvaṃ vedayate jagat  
+(21) pranaṣṭaḥ śaṃtanor vaṃśaḥ bhīṣmeṇa punar uddhṛtaḥ  
+(21) tato nirvacanaṃ satsu tad idaṃ paripaṭhyate  
+(22) kausalyā vīrasūḥ strīṇāṃ deśānāṃ kurujāṅgalam  
+(22) bhīṣmo dharmabhṛtāṃ śreṣṭhaḥ purāṇāṃ gajasāhvayam  
 te trayaḥ kālayogena kumārā janamejaya  
 avardhanta mahātmāno nandayantaḥ suhṛjjanam || 01,102.015d\*1106 ||
 
@@ -18937,11 +18502,11 @@ avatīrya svamārgāc ca divyamūrtidharaḥ svayam || 01,104.008d\*1118 ||
 sā dadarśa tam āyāntaṃ bhāskaraṃ lokabhāvanam  
 vismitā cānavadyāṅgī dṛṣṭvā tan mahad adbhutam || 01,104.009 ||
 
-01,104.009d@058=0003 kunty uvāca
+kunty uvāca
 
-01,104.009d@058=0007 sūrya uvāca
+sūrya uvāca
 
-01,104.009d@058=0011 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 tāṃ samāsādya devas tu vivasvān idam abravīt  
 ayam asmy asitāpāṅge brūhi kiṃ karavāṇi te  
@@ -18960,17 +18525,17 @@ tām arkaḥ punar evedam abravīd bharatarṣabha
 matprasādān na te rājñi bhavitā doṣa ity uta  
 evam uktvā tu bhagavān kuntibhojasutāṃ tadā || 01,104.009d@058 ||
 
-01,104.009d@059=0002 sūryaḥ
+sūryaḥ
 
-01,104.009d@059=0010 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,104.009d@059=0012 sūryaḥ
+sūryaḥ
 
-01,104.009d@059=0016 kuntī
+kuntī
 
-01,104.009d@059=0018 sūryaḥ
+sūryaḥ
 
-01,104.009d@059=0020 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 sābravīd bhagavan kas tvaṃ prādurbhūto mamāgrataḥ  
 āhūtopasthitaṃ bhadre ṛṣimantreṇa coditam  
@@ -19027,11 +18592,11 @@ loke caiva hi vikhyātaḥ sarvaśastrabhṛtāṃ varaḥ || 01,104.016b\*1121 
 yasmin kāle japann āste sa vīraḥ satyasaṃgaraḥ  
 nādeyaṃ brāhmaṇeṣv āsīt tasmin kāle mahātmanaḥ || 01,104.017 ||
 
-01,104.017d@060=0007 karṇaḥ
+karṇaḥ
 
-01,104.017d@060=0011 sūryaḥ
+sūryaḥ
 
-01,104.017d@060=0013 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 tataḥ kāle tu kasmiṃś cit svapnānte karṇam abravīt  
 ādityo brāhmaṇo bhūtvā śṛṇu vīra vaco mama  
@@ -19060,7 +18625,7 @@ karṇas tu kuṇḍale chittvā prāyacchat sa kṛtāñjaliḥ || 01,104.019 |
 
 pratigṛhya tu deveśas tuṣṭas tenāsya karmaṇā || 01,104.019d\*1124 ||
 
-01,104.019d\*1125=05 karṇaḥ
+karṇaḥ
 
 aho sāhasam ity āha manasā vāsavo hasan  
 devadānavayakṣāṇāṃ gandharvoragarakṣasām  
@@ -19128,7 +18693,7 @@ goptā bharatavaṃśasya śrīmān sarvāstrakovidaḥ || 01,105.007b\*1132 ||
 
 jigīṣamāṇo vasudhāṃ yayau śatrūn anekaśaḥ || 01,105.007 ||
 
-01,105.007d@061=0008 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 kuntyāḥ pāṇḍoś ca rājendra kuntibhojo mahīpatiḥ  
 kṛtvodvāhaṃ tadā taṃ tu nānāvasubhir arcitam  
@@ -19476,13 +19041,13 @@ yuyutsuś ca mahātejā vaiśyāputraḥ pratāpavān || 01,107.037d\*1149 ||
 
 dhṛtarāṣṭrasya rājendra yathā te kathitaṃ mayā || 01,107.037d\*1150 ||
 
-01,107.037d@063=0000 janamejaya uvāca
+janamejaya uvāca
 
-01,107.037d@063=0011 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,107.037d@063=0031 vyāsa uvāca
+vyāsa uvāca
 
-01,107.037d@063=0034 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 dhṛtarāṣṭrasya putrāṇām āditaḥ kathitaṃ tvayā  
 ṛṣeḥ prasādāt tu śataṃ na ca kanyā prakīrtitā  
@@ -19921,11 +19486,11 @@ keṣāṃ cid abhavad bhrātā keṣāṃ cid abhavat sakhā
 sa tu kālena mahatā prāpya niṣkalmaṣaṃ tapaḥ  
 brahmarṣisadṛśaḥ pāṇḍur babhūva bharatarṣabha || 01,111.004 ||
 
-01,111.004d\*1171=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,111.004d\*1171=05 ṛṣayaḥ
+ṛṣayaḥ
 
-01,111.004d\*1171=08 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 amāvāsyāṃ tu sahitā ṛṣayaḥ saśitavratāḥ  
 brahmāṇaṃ draṣṭukāmās te saṃpratasthur maharṣayaḥ  
@@ -20017,7 +19582,7 @@ vaiśaṃpāyana uvāca
 tac chrutvā tāpasavacaḥ pāṇḍuś cintāparo 'bhavat  
 ātmano mṛgaśāpena jānann upahatāṃ kriyām || 01,111.021 ||
 
-01,111.021d\*1181=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 sa samānīya kuntīṃ ca mādrīṃ ca bharatarṣabha  
 ācaṣṭa putralābhasya vyuṣṭiṃ sarvakriyādhikām  
@@ -20239,11 +19804,11 @@ babhūvoddālako nāma maharṣir iti naḥ śrutam
 maryādeyaṃ kṛtā tena mānuṣeṣv iti naḥ śrutam  
 kopāt kamalapatrākṣi yadarthaṃ tan nibodha me || 01,113.010 ||
 
-01,113.010d@064=0015 uddālakaḥ
+uddālakaḥ
 
-01,113.010d@064=0021 brāhmaṇaḥ
+brāhmaṇaḥ
 
-01,113.010d@064=0025 pāṇḍuḥ
+pāṇḍuḥ
 
 śvetaketoḥ pitā devi tapa ugraṃ samāsthitaḥ  
 grīṣme pañcatapā bhūtvā varṣāsv ākāśago 'bhavat  
@@ -20394,7 +19959,7 @@ brāhmaṇena vacas tathyaṃ tasya kālo 'yam āgataḥ || 01,113.036 ||
 anujñātā tvayā devam āhvayeyam ahaṃ nṛpa  
 tena mantreṇa rājarṣe yathā syān nau prajā vibho || 01,113.037 ||
 
-01,113.037d\*1197=03 kuntī
+kuntī
 
 yāṃ me vidyāṃ mahārāja adadāt sa mahāyaśāḥ  
 tayāhūtaḥ suraḥ putraṃ pradāsyati suropamam  
@@ -20409,9 +19974,9 @@ devāt putraphalaṃ sadyo viprāt kālāntare bhavet || 01,113.037d\*1197 ||
 āvāhayāmi kaṃ devaṃ brūhi tattvavidāṃ vara  
 tvatto 'nujñāpratīkṣāṃ māṃ viddhy asmin karmaṇi sthitām || 01,113.038 ||
 
-01,113.038d\*1198=00 pāṇḍuḥ
+pāṇḍuḥ
 
-01,113.038d\*1198=06 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 dhanyo 'smy anugṛhīto 'smi tvaṃ no dhātrī kulasya hi  
 namo maharṣaye tasmai yena datto varas tava  
@@ -20428,7 +19993,7 @@ dharmam āvāhaya śubhe sa hi deveṣu puṇyabhāk || 01,113.039 ||
 
 adharmeṇa na no dharmaḥ saṃyujyeta kathaṃ cana || 01,113.040 ||
 
-01,113.040b@066=0039 bhīṣma uvāca
+bhīṣma uvāca
 
 yathāsau nīyate daṇḍaḥ satataṃ pāpakāriṣu  
 daṇḍasya nayanāt sā hi daṇḍanītir ihocyate  
@@ -20575,9 +20140,9 @@ tathā manyuparītāṅgo bhīmo bhīmaparākramaḥ || 01,114.010d\*1207 ||
 idam atyadbhutaṃ cāsīj jātamātre vṛkodare  
 yad aṅkāt patito mātuḥ śilāṃ gātrair acūrṇayat || 01,114.011 ||
 
-01,114.011d\*1208=00 janamejaya uvāca
+janamejaya uvāca
 
-01,114.011d\*1208=05 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 kathaṃ sa vajrasaṃghātaḥ kumāro nyapatad girau  
 kathaṃ tu tena patatā śilā gātrair vicūrṇitā  
@@ -20668,7 +20233,7 @@ durādharṣaṃ kriyāvantam atīvādbhutadarśanam || 01,114.025 ||
 putraṃ janaya suśroṇi dhāma kṣatriyatejasām  
 labdhaḥ prasādo devendrāt tam āhvaya śucismite || 01,114.026 ||
 
-01,114.026d\*1215=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 jāteṣu dhṛtarāṣṭrasya kumāreṣu mahātmasu || 01,114.026d\*1215 ||
 
@@ -20867,7 +20432,7 @@ ataḥ paraṃ cāriṇī syāt pañcame bandhakī bhavet || 01,114.065 ||
 sa tvaṃ vidvan dharmam imaṃ buddhigamyaṃ kathaṃ nu mām  
 apatyārthaṃ samutkramya pramādād iva bhāṣase || 01,114.066 ||
 
-01,114.066d\*1232=00 pāṇḍuḥ
+pāṇḍuḥ
 
 evam etad dharmaśāstraṃ yathā vadasi tat tathā || 01,114.066d\*1232 ||
 
@@ -20999,7 +20564,7 @@ vismayaṃ janayām āsur maharṣīṇāṃ sameyuṣām || 01,115.027 ||
 te ca pañca śataṃ caiva kuruvaṃśavivardhanāḥ  
 sarve vavṛdhur alpena kālenāpsv iva nīrajāḥ || 01,115.028 ||
 
-01,115.028d@067=0047 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 jātamātrān upādāya śataśṛṅganivāsinaḥ  
 pāṇḍoḥ putrān amanyanta tāpasāḥ svān ivātmajān  
@@ -21161,7 +20726,7 @@ kathaṃ tvam abhyatikrāntaḥ śāpaṃ jānan vanaukasaḥ || 01,116.018 ||
 nanu nāma tvayā mādri rakṣitavyo janādhipaḥ  
 sā kathaṃ lobhitavatī vijane tvaṃ narādhipam || 01,116.019 ||
 
-01,116.019d\*1258=00 mādrī
+mādrī
 
 vidhinā coditasyāsya māṃ dṛṣṭvā vijane vane  
 acintayitvā tac chāpaṃ praharṣaḥ samajāyata || 01,116.019d\*1258 ||
@@ -21177,25 +20742,25 @@ mādry uvāca
 vilobhyamānena mayā vāryamāṇena cāsakṛt  
 ātmā na vārito 'nena satyaṃ diṣṭaṃ cikīrṣuṇā || 01,116.022 ||
 
-01,116.022d@068=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,116.022d@068=0019 kuntī
+kuntī
 
-01,116.022d@068=0032 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,116.022d@068=0037 yudhiṣṭhiraḥ
+yudhiṣṭhiraḥ
 
-01,116.022d@068=0045 bhīmaḥ
+bhīmaḥ
 
-01,116.022d@068=0052 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,116.022d@068=0053 arjunaḥ
+arjunaḥ
 
-01,116.022d@068=0057 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,116.022d@068=0058 yamau
+yamau
 
-01,116.022d@068=0061 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 tasyās tad vacanaṃ śrutvā kuntī śokāgnidīpitā  
 papāta sahasā bhūmau chinnamūla iva drumaḥ  
@@ -21267,7 +20832,7 @@ avaśyaṃ bhāvino bhāvān mā māṃ mādri nivartaya || 01,116.023 ||
 anveṣyāmīha bhartāram ahaṃ pretavaśaṃ gatam  
 uttiṣṭha tvaṃ visṛjyainam imān rakṣasva dārakān || 01,116.024 ||
 
-01,116.024d\*1259=02 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 avāpya putrāṃl labdhātmā vīrapatnītvam arthaye  
 madrarājasutā kuntīm idaṃ vacanam abravīt || 01,116.024d\*1259 ||
@@ -21311,13 +20876,13 @@ ehy ehi kunti mā rodīḥ darśayāmi svakautukam
 pādayoḥ patitā kuntī punar utthāya bhūmipam  
 raktacandanadigdhāṅgaṃ mahārajatavāsasam || 01,116.030d\*1263 ||
 
-01,116.030d@069=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,116.030d@069=0016 kuntī
+kuntī
 
-01,116.030d@069=0020 mādrī
+mādrī
 
-01,116.030d@069=0028 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 ṛṣayas tān samāśvāsya pāṇḍavān satyavikramān  
 ūcuḥ kuntīṃ ca mādrīṃ ca samāśvāsya tapasvinaḥ  
@@ -21575,7 +21140,7 @@ gandharvanagarākāraṃ tatraivāntarhitaṃ punaḥ
 
 kauravāḥ sahasotpatya sādhu sādhv iti vismitāḥ || 01,117.033d\*1286 ||
 
-01,118.000\*1287=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 kuravaś ca tadā sarve pāṇḍoḥ śrutvā tathā vidhim  
 bhīṣmaprabhṛtayo mātrā jagṛhus tān sutān saha || 01,118.000\*1287 ||
@@ -21929,11 +21494,11 @@ tvacaṃ naivāsya bibhiduḥ sāratvāt pṛthuvakṣasaḥ || 01,119.037 ||
 
 pratibuddhas tu bhīmas tān sarvān sarpān apothayat || 01,119.038 ||
 
-01,119.038b@072=0027 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,119.038b@072=0059 vidura uvāca
+vidura uvāca
 
-01,119.038b@072=0063 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 hatāvaśeṣā bhīmena sarpā vāsukim abhyayuḥ  
 ūcuś ca sarparājānaṃ vāsukiṃ vāsavopamam  
@@ -22070,11 +21635,11 @@ rājñā niveditās tasmai te ca sarve hy adhiṣṭhitāḥ || 01,119.043d\*132
 
 adhijagmuś ca kuravo dhanurvedaṃ kṛpāt tu te || 01,119.043d\*1323 ||
 
-01,119.043d@073=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,119.043d@073=0107 viduraḥ
+viduraḥ
 
-01,119.043d@073=0111 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 tatas te mantrayām āsur duryodhanapurogamāḥ  
 prāṇahā vikramī cāpi śaurye ca mahati sthitaḥ  
@@ -22314,9 +21879,9 @@ pratijagrāha tān sarvāñ śiṣyatvena mahāyaśāḥ
 te 'cireṇaiva kālena sarvaśastraviśāradāḥ  
 babhūvuḥ kauravā rājan pāṇḍavāś cāmitaujasaḥ || 01,121.002d\*1330 ||
 
-01,121.002d\*1331=00 janamejaya uvāca
+janamejaya uvāca
 
-01,121.002d\*1331=05 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 kathaṃ samabhavad droṇaḥ kathaṃ cāstrāṇy avāptavān  
 kathaṃ cāgāt kurūn brahman kasya putraḥ sa vīryavān  
@@ -22445,7 +22010,7 @@ saprayogarahasyāni dātum arhasy aśeṣataḥ || 01,121.021 ||
 
 etad vasu vasūnāṃ hi sarveṣāṃ viprasattama || 01,121.021d\*1347 ||
 
-01,121.021d@074=0003 rāma uvāca
+rāma uvāca
 
 prayaccha bhagavan mahyaṃ varam etan mayā vṛtam  
 kṛtārthaṃ ca bhaviṣyāmi varaṃ labdhvā dvijottama  
@@ -22693,25 +22258,16 @@ sa māṃ nirākāram iva prahasann idam abravīt || 01,122.034 ||
 akṛteyaṃ tava prajñā brahman nātisamañjasī  
 yad āttha māṃ tvaṃ prasabhaṃ sakhā te 'ham iti dvija || 01,122.035 ||
 
-01,122.035d\*1373_01(Cf. 4) saṃgatānīha jīryanti kālena parijīryataḥ
-
-01,122.035d\*1373_02(Cf. 4) sauhṛdaṃ me tvayā hy āsīt pūrvaṃ sāmarthyabandhanam
-
-01,122.035d\*1373_03(=9ab) nāśrotriyaḥ śrotriyasya nārathī rathinaḥ sakhā
-
-sāmyād dhi sakhyaṃ bhavati vaiṣamyān nopapadyate || 01,122.035d\*1373 ||
-
-01,122.035d\*1373_05(Cf. 5) na sakhyam ajaraṃ loke vidyate jātu kasya cit
-
-01,122.035d\*1373_06(Cf. 5) kālo vainaṃ viharati krodho vainaṃ haraty uta
-
-01,122.035d\*1373_07(6) maivaṃ jīrṇam upāssva tvaṃ sakhyaṃ bhavad upākṛdhi
-
-01,122.035d\*1373_08(6) āsīt sakhyaṃ dvijaśreṣṭha tvayā me 'rthanibandhanam
-
-01,122.035d\*1373_09(7) na hy anāḍhyaḥ sakhāḍhyasya nāvidvān viduṣaḥ sakhā
-
-01,122.035d\*1373_10(7) na śūrasya sakhā klībaḥ sakhipūrvaṃ kim iṣyate
+(Cf. 4) saṃgatānīha jīryanti kālena parijīryataḥ  
+(Cf. 4) sauhṛdaṃ me tvayā hy āsīt pūrvaṃ sāmarthyabandhanam  
+(=9ab) nāśrotriyaḥ śrotriyasya nārathī rathinaḥ sakhā  
+sāmyād dhi sakhyaṃ bhavati vaiṣamyān nopapadyate  
+(Cf. 5) na sakhyam ajaraṃ loke vidyate jātu kasya cit  
+(Cf. 5) kālo vainaṃ viharati krodho vainaṃ haraty uta  
+(6) maivaṃ jīrṇam upāssva tvaṃ sakhyaṃ bhavad upākṛdhi  
+(6) āsīt sakhyaṃ dvijaśreṣṭha tvayā me 'rthanibandhanam  
+(7) na hy anāḍhyaḥ sakhāḍhyasya nāvidvān viduṣaḥ sakhā  
+(7) na śūrasya sakhā klībaḥ sakhipūrvaṃ kim iṣyate || 01,122.035d\*1373 ||
 
 nārājā pārthivasyāpi sakhipūrvaṃ kim iṣyate || 01,122.035d\*1374 ||
 
@@ -22731,9 +22287,9 @@ nārājā pārthivasyāpi sakhipūrvaṃ kim iṣyate || 01,122.037 ||
 drupadenaivam ukto 'haṃ manyunābhipariplutaḥ  
 abhyāgacchaṃ kurūn bhīṣma śiṣyair arthī guṇānvitaiḥ || 01,122.038 ||
 
-01,122.038d\*1377=03 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,122.038d\*1377=04 bhīṣma uvāca
+bhīṣma uvāca
 
 tato 'haṃ bhavataḥ kāmaṃ saṃvardhayitum āgataḥ  
 idaṃ nāgapuraṃ ramyaṃ brūhi kiṃ karavāṇi te  
@@ -22750,7 +22306,7 @@ kurūṇāṃ saphalaṃ karma droṇaprāptau tadābhavat
 astraṃ caturvidhaṃ kṛtsnaṃ kumārān pratyapādayat  
 tatra kṣatrasya loke 'smin rājaputrā mahābalāḥ || 01,122.038d\*1378 ||
 
-01,122.038d\*1379=00 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 tataḥ saṃpūjito droṇo bhīṣmeṇa dvipadāṃ varaḥ  
 viśaśrāma mahātejāḥ pūjitaḥ kuruveśmani  
@@ -23015,7 +22571,7 @@ prajñānityaṃ khecarāś cocur etau
 droṇaṃ pārthaṃ cātra dhī . . . .  
 . . . tyā gacchatāṃ svaṃ niveśanam || 01,123.039d\*1400 ||
 
-01,123.039d\*1401=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 droṇas tataḥ parāṃ pūjāṃ kuruṣu prāpnuvan dhanam  
 catuṣpādaṃ kṛtsnam astraṃ kumārān pratyavedayat  
@@ -23573,7 +23129,7 @@ atyantaṃ sakhyam icchāmīty āha taṃ sa suyodhanaḥ || 01,126.038 ||
 
 evam uktas tataḥ karṇas tatheti pratyabhāṣata || 01,126.039 ||
 
-01,126.039b\*1427=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 aṅgarājasya yuktāṃś ca dattvā rājaparicchadān || 01,126.039b\*1427 ||
 
@@ -23693,9 +23249,9 @@ tathety uktvā tu te sarve rathais tūrṇaṃ prahāriṇaḥ
 
 tato 'bhijagmuḥ pāñcālān nighnantas te nararṣabhāḥ || 01,128.004 ||
 
-01,128.004b@078=0116 arjunaḥ
+arjunaḥ
 
-01,128.004b@078=0118 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 duryodhanaś ca karṇaś ca yuyutsuś ca mahābalaḥ  
 duḥśāsano vikarṇaś ca jalasaṃdhaḥ sulocanaḥ  
@@ -23867,19 +23423,19 @@ ahicchatraṃ ca viṣayaṃ droṇaḥ samabhipadyata || 01,128.017 ||
 evaṃ rājann ahicchatrā purī janapadāyutā  
 yudhi nirjitya pārthena droṇāya pratipāditā || 01,128.018 ||
 
-01,128.018d@079=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,128.018d@079=0100 pṛṣatī
+pṛṣatī
 
-01,128.018d@079=0102 yājaḥ
+yājaḥ
 
-01,128.018d@079=0104 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,128.018d@079=0148 janamejayaḥ
+janamejayaḥ
 
-01,128.018d@079=0152 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,128.018d@079=0191 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 droṇena vairaṃ drupado na suṣvāpa smaraṃs tadā  
 kṣātreṇa ca balenāsya nāśaśaṃse parājayam  
@@ -24076,7 +23632,7 @@ yudhiṣṭhiram ajānād vai samarthaṃ rājyadhāraṇe
 yauvarājye 'bhiṣekārtham amantrayata mantribhiḥ  
 te tu buddhvānvatapyanta dhṛtarāṣṭrātmajās tadā || 01,128.018d@079 ||
 
-01,128.018d@080=0000 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 tataḥ saṃvatsarasyānte yauvarājyāya pārthiva  
 sthāpito dhṛtarāṣṭreṇa pāṇḍuputro yudhiṣṭhiraḥ  
@@ -24134,41 +23690,41 @@ tato balam abhikhyātaṃ vijñāya dṛḍhadhanvinām
 dūṣitaḥ sahasā bhāvo dhṛtarāṣṭrasya pāṇḍuṣu  
 sa cintāparamo rājā na nidrām alabhan niśi || 01,128.018d@080 ||
 
-01,128.018d@081=0000 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,128.018d@081=0005 dhṛtarāṣṭra uvāca
+dhṛtarāṣṭra uvāca
 
-01,128.018d@081=0008 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,128.018d@081=0009 kaṇika uvāca
+kaṇika uvāca
 
-01,128.018d@081=0049 dhṛtarāṣṭra uvāca
+dhṛtarāṣṭra uvāca
 
-01,128.018d@081=0051 kaṇika uvāca
+kaṇika uvāca
 
-01,128.018d@081=0057 jambuka uvāca
+jambuka uvāca
 
-01,128.018d@081=0062 kaṇika uvāca
+kaṇika uvāca
 
-01,128.018d@081=0070 vyāghra uvāca
+vyāghra uvāca
 
-01,128.018d@081=0072 jambuka uvāca
+jambuka uvāca
 
-01,128.018d@081=0076 vyāghra uvāca
+vyāghra uvāca
 
-01,128.018d@081=0081 jambuka uvāca
+jambuka uvāca
 
-01,128.018d@081=0095 nakula uvāca
+nakula uvāca
 
-01,128.018d@081=0098 kaṇika uvāca
+kaṇika uvāca
 
-01,128.018d@081=0191 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,128.018d@081=0193 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,128.018d@081=0225 janamejaya uvāca
+janamejaya uvāca
 
-01,128.018d@081=0229 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 śrutvā pāṇḍusutān vīrān balodriktān mahaujasaḥ  
 dhṛtarāṣṭro mahīpālaś cintām agamad āturaḥ  
@@ -24480,13 +24036,13 @@ vayaṃ caiva yatiṣyāmo hy agādhe niraye 'śucau || 01,129.018d\*1442 ||
 sa tathā kuru kauravya rakṣyā vaṃśyā yathā vayam  
 saṃprāpnuma svayaṃ rājyaṃ mantrayasva sahānugaiḥ || 01,129.018d\*1443 ||
 
-01,129.018d@083=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,129.018d@083=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,129.018d@083=0003 dhṛtarāṣṭraḥ
+dhṛtarāṣṭraḥ
 
-01,129.018d@083=0018 duryodhanaḥ
+duryodhanaḥ
 
 dhṛtarāṣṭras tu putrasya śrutvā vacanam īdṛśam  
 prāṇādhikaṃ bhīmasenaṃ kṛtavidyaṃ dhanaṃjayam  
@@ -24554,9 +24110,9 @@ dhruvaṃ lapsyāmahe rājyaṃ vayam apy avaśena te
 sa tathā kuru kauravya rakṣyā vaṃśyā yathā vayam  
 saṃprāpnumaḥ svayaṃ rājyaṃ mantrayasva sahānugaiḥ || 01,129.018d@083 ||
 
-01,130.000@082=0022 duryodhanaḥ
+duryodhanaḥ
 
-01,130.000@082=0036 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 dhṛtarāṣṭras tu vacanaṃ śrutvā sumahad apriyam  
 uvāca matimān vākyaṃ duryodhanam ariṃdamam  
@@ -25269,7 +24825,7 @@ sa jagāmāśu tejasvī vātaraṃhā vṛkodaraḥ || 01,136.019 ||
 
 avyaktavanamārgaḥ san bhañjan gulmalatāgurūn || 01,136.019d\*1484 ||
 
-01,136.019d@085=0000 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 etasminn eva kāle tu yathāsaṃpraty ayaṃ kaviḥ  
 viduraḥ preṣayām āsa tadvanaṃ puruṣaṃ śucim  
@@ -25361,7 +24917,7 @@ mama dagdhā mahātmānaḥ kulavaṃśavivardhanāḥ || 01,137.013d\*1489 ||
 evaṃgate mayā śakyaṃ yad yat kārayituṃ hitam  
 pāṇḍavānāṃ ca kuntyāś ca tat sarvaṃ kriyatāṃ dhanaiḥ || 01,137.014 ||
 
-01,137.014d\*1490=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 sametās tu tataḥ sarve bhīṣmeṇa saha kauravāḥ  
 dhṛtarāṣṭraḥ saputraś ca gaṅgām abhimukhā yayuḥ  
@@ -25387,13 +24943,13 @@ ity evaṃ bahu bhāṣanto rurudur nāgarā bhṛśam || 01,137.016b\*1493 ||
 
 viduras tv alpaśaś cakre śokaṃ veda paraṃ hi saḥ || 01,137.016 ||
 
-01,137.016d@086=0040 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,137.016d@086=0047 bhīṣmaḥ
+bhīṣmaḥ
 
-01,137.016d@086=0051 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,137.016d@086=0053 viduraḥ
+viduraḥ
 
 tataḥ pravyathito bhīṣmaḥ pāṇḍurājasutān mṛtān  
 mātrā saheti tāñ śrutvā vilalāpa ruroda ca  
@@ -25800,9 +25356,9 @@ parityajeta ko nv adya prabhavann iva rākṣasi || 01,139.027 ||
 ko hi suptān imān bhrātṝn dattvā rākṣasabhojanam  
 mātaraṃ ca naro gacchet kāmārta iva madvidhaḥ || 01,139.028 ||
 
-01,139.028d\*1525=00 rākṣasī
+rākṣasī
 
-01,139.028d\*1525=03 bhīmaḥ
+bhīmaḥ
 
 ekaṃ tvāṃ mokṣayiṣyāmi saha mātrā paraṃtapa  
 sodarān utsṛjaitāṃs tvam āroha jaghanaṃ mama  
@@ -26199,7 +25755,7 @@ nadūre nagaraṃ manye vanād asmād ahaṃ prabho
 tataḥ sarve tathety uktvā saha mātrā paraṃtapāḥ  
 prayayuḥ puruṣavyāghrā hiḍimbā caiva rākṣasī || 01,142.034 ||
 
-01,143.000\*1552=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 sā tato nyapatat tūrṇaṃ bhaginī tasya rakṣasaḥ  
 abruvāṇā hiḍimbā tu rākṣasī pāṇḍavān prati  
@@ -26280,7 +25836,7 @@ vyasanaṃ hy eva dharmasya dharmiṇām āpad ucyate || 01,143.014 ||
 puṇyaṃ prāṇān dhārayati puṇyaṃ prāṇadam ucyate  
 yena yenācared dharmaṃ tasmin garhā na vidyate || 01,143.015 ||
 
-01,143.015d@087=0017 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 mahato 'tra striyaṃ kāmād bādhitāṃ trāhi mām api  
 dharmārthakāmamokṣeṣu dayāṃ kurvanti sādhavaḥ  
@@ -26318,7 +25874,7 @@ bhīmasenaṃ bhajethās tvaṃ prāg astagamanād raveḥ || 01,143.017 ||
 ahaḥsu viharānena yathākāmaṃ manojavā  
 ayaṃ tv ānayitavyas te bhīmasenaḥ sadā niśi || 01,143.018 ||
 
-01,143.018d@088=0005 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 prāk saṃdhyāto vimoktavyo rakṣitavyaś ca nityaśaḥ  
 evaṃ ramasva bhīmena yāvad garbhasya vedanam  
@@ -26399,7 +25955,7 @@ guhyakānāṃ nivāseṣu tāpasāyataneṣu ca || 01,143.025 ||
 sarvartuphalapuṣpeṣu mānaseṣu saraḥsu ca  
 bibhratī paramaṃ rūpaṃ ramayām āsa pāṇḍavam || 01,143.026 ||
 
-01,143.026d\*1565=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 gate bhagavati vyāse pāṇḍavā vigatajvarāḥ  
 ūṣus tatra ca ṣaṇmāsān vaṭavṛkṣe yathāsukham  
@@ -26463,7 +26019,7 @@ purataḥ pāṇḍavānāṃ ca tena cāsau ghaṭotkacaḥ || 01,143.035b\*156
 
 teṣāṃ ca dayito nityam ātmabhūto babhūva saḥ || 01,143.035 ||
 
-01,143.035d\*1569=07 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 ghaṭotkaco mahākāyaḥ pāṇḍavān pṛthayā saha  
 abhivādya yathānyāyam abravīc ca prabhāṣya tān  
@@ -26477,7 +26033,7 @@ varṣmavīryasamo loke viśiṣṭaś cābhavaṃ nṛṣu || 01,143.035d\*1569
 
 saṃvāsasamayo jīrṇa ity abhāṣata taṃ tataḥ || 01,143.036 ||
 
-01,143.036b\*1570=02 hiḍimbā
+hiḍimbā
 
 punar drakṣyasi rājyasthān ity abhāṣata tāṃ tadā  
 yadā me tvaṃ smareḥ kānta riraṃsū rahasi prabho  
@@ -26526,7 +26082,7 @@ nītiśāstraṃ ca dharmajñā dadṛśus te pitāmaham || 01,144.005 ||
 te 'bhivādya mahātmānaṃ kṛṣṇadvaipāyanaṃ tadā  
 tasthuḥ prāñjalayaḥ sarve saha mātrā paraṃtapāḥ || 01,144.006 ||
 
-01,144.006d\*1576=00 vyāsaḥ
+vyāsaḥ
 
 tadāśramān nirgamanaṃ mayā jñātaṃ nararṣabhāḥ  
 ghaṭotkacasya cotpattiṃ jñātvā prītir avardhata || 01,144.006d\*1576 ||
@@ -26568,7 +26124,7 @@ snuṣe mā roda mā rodety evaṃ vyāso 'bravīd vacaḥ || 01,144.012d\*1580 
 
 punar eva ca dharmātmā idaṃ vacanam abravīt || 01,144.012d\*1581 ||
 
-01,144.012d\*1582=00 vyāsaḥ
+vyāsaḥ
 
 kuryān na kevalaṃ dharmaṃ duṣkṛtaṃ ca tathā naraḥ  
 sukṛtaṃ duṣkṛtaṃ loke na kartā nāsti śobhane  
@@ -26629,7 +26185,7 @@ bhaikṣaṃ carantas tu sadā jaṭilā brahmacāriṇaḥ || 01,145.004b\*1586
 
 babhūvur nāgarāṇāṃ ca svair guṇaiḥ priyadarśanāḥ || 01,145.004 ||
 
-01,145.004d\*1587=00 nāgarāḥ
+nāgarāḥ
 
 darśanīyā dvijāḥ śuddhā devagarbhopamāḥ śubhāḥ  
 bhaikṣārhā na ca rājyārhāḥ sukumārās tapasvinaḥ  
@@ -26762,11 +26318,11 @@ bandhupraṇāśaḥ saṃprāpto bhṛśaṃ duḥkhakaro mama || 01,145.029 ||
 
 upasthitaṃ tu kalyāṇi yatheṣṭam anubhūyatām || 01,145.029d\*1598 ||
 
-01,145.029d\*1599=00 brāhmaṇī
+brāhmaṇī
 
 mām eva preṣaya tvaṃ tu bakāya karam adya vai || 01,145.029d\*1599 ||
 
-01,145.029d\*1600=00 dvijaḥ
+dvijaḥ
 
 tyāgo 'yaṃ mama saṃprāpto mama vā me sutasya vā  
 tava vā tava putryāś ca atra vāsasya tat phalam  
@@ -27392,7 +26948,7 @@ mucyate brahmahatyāyā goptāro brāhmaṇasya ca || 01,150.026f\*1645 ||
 yathā tv idaṃ na vindeyur narā nagaravāsinaḥ  
 tathāyaṃ brāhmaṇo vācyaḥ parigrāhyaś ca yatnataḥ || 01,150.027 ||
 
-01,150.027d\*1647=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 yudhiṣṭhireṇa saṃmantrya brāhmaṇārtham ariṃdama  
 kuntī praviśya tān sarvān sāntvayām āsa bhārata || 01,150.027d\*1647 ||
@@ -27402,11 +26958,11 @@ vaiśaṃpāyana uvāca
 tato rātryāṃ vyatītāyām annam ādāya pāṇḍavaḥ  
 bhīmaseno yayau tatra yatrāsau puruṣādakaḥ || 01,151.001 ||
 
-01,151.001d@092=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,151.001d@092=0003 bhīmasenaḥ
+bhīmasenaḥ
 
-01,151.001d@092=0009 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 atha rātryāṃ vyatītāyāṃ bhīmaseno mahābalaḥ  
 brāhmaṇaṃ samupāgamya vākyaṃ cedam uvāca ha  
@@ -27503,7 +27059,7 @@ sthitvā muhūrtaṃ viśramya vīrāsanam upāśritaḥ
 bhrāmayantaṃ mahāvṛkṣam āyāntaṃ bhīmadarśanam  
 dṛṣṭvotthāyāhave vīraḥ siṃhanādaṃ vyanādayat || 01,151.013d\*1650 ||
 
-01,151.013d\*1651=09 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 bhujavegaṃ tathā sphoṭaṃ kṣveḍitaṃ ca mahāsvanam  
 kṛtvāhvayata saṃkruddho bhīmaseno 'tha rākṣasam  
@@ -27518,9 +27074,11 @@ evam uktvā susaṃkruddhaḥ pārtho bakajighāṃsayā
 upadhāvad bakaś cāpi pārthaṃ pārthivasattama  
 mahākāyo mahāvego dārayann iva medinīm  
 virūparūpaḥ piṅgākṣo bhīmasenam abhidravat  
-triśikhāṃ bhṛkuṭiṃ kṛtvā daṣṭvā ca daśanacchadam  
-uvācāśaniśabdena dhvaninā bhīṣayann iva  
-dvipaccatuṣpanmāṃsaiś ca bahubhiś caudanācalaiḥ || 01,151.013d\*1651 ||
+triśikhāṃ bhṛkuṭiṃ kṛtvā daṣṭvā ca daśanacchadam || 01,151.013d\*1651 ||
+
+uvācāśaniśabdena dhvaninā bhīṣayann iva || 01,151.013d\*1651a ||
+
+dvipaccatuṣpanmāṃsaiś ca bahubhiś caudanācalaiḥ || 01,151.013d\*1651b ||
 
 śakaṭānnaṃ tato bhuktvā rakṣasaḥ pāṇinā saha  
 gṛhṇann eva mahāvṛkṣaṃ niḥśeṣaṃ parvatopamam  
@@ -27612,9 +27170,9 @@ tad rakṣo dviguṇaṃ cakre nadantaṃ bhairavān ravān || 01,151.023 ||
 tato 'sya rudhiraṃ vaktrāt prādurāsīd viśāṃ pate  
 bhajyamānasya bhīmena tasya ghorasya rakṣasaḥ || 01,151.024 ||
 
-01,151.052d@094=0000 brāhmaṇa uvāca
+brāhmaṇa uvāca
 
-01,151.052d@094=0015 jñānasāgara uvāca
+jñānasāgara uvāca
 
 tataḥ sā vavṛdhe bālā yājñasenī dvijottama  
 krameṇa yauvanaṃ prāptā manmathānaladīpikā  
@@ -27648,9 +27206,9 @@ ahaṃ tadutsavaṃ draṣṭuṃ yāmi dravyārjanāya ca
 bhavatāṃ gamane buddhiḥ prayatadhvaṃ dvijottamāḥ  
 iti vaḥ sarvam ākhyātaṃ yathādṛṣṭaṃ yathāśrutam || 01,151.052d@094 ||
 
-01,151.052d@095=0000 brāhmaṇaḥ
+brāhmaṇaḥ
 
-01,151.052d@095=0074 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 śrutvā jatugṛhe vṛttaṃ brāhmaṇāḥ sapurohitāḥ  
 pāñcālarājaṃ drupadam idaṃ vacanam abruvan  
@@ -27970,7 +27528,7 @@ prāptāya pradadau bhīṣmaḥ śiṣyān droṇāya dhīmate || 01,154.017 ||
 droṇaḥ śiṣyāṃs tataḥ sarvān idaṃ vacanam abravīt  
 samānīya tadā vidvān drupadasyāsukhāya vai || 01,154.018 ||
 
-01,154.018d\*1678=00 droṇaḥ
+droṇaḥ
 
 guruśuśrūṣaṇaṃ caiva tathaiva gurudakṣiṇām || 01,154.018d\*1678 ||
 
@@ -28353,13 +27911,13 @@ rājyaṃ caivāgataṃ pārthā indraprasthaṃ praviśya ha || 01,157.015d\*17
 evam uktvā mahābhāgaḥ pāṇḍavānāṃ pitāmahaḥ  
 pārthān āmantrya kuntīṃ ca prātiṣṭhata mahātapāḥ || 01,157.016 ||
 
-01,157.016d@096=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,157.016d@096=0005 yudhiṣṭhiraḥ
+yudhiṣṭhiraḥ
 
-01,157.016d@096=0009 brāhmaṇāḥ
+brāhmaṇāḥ
 
-01,157.016d@096=0039 yudhiṣṭhiraḥ
+yudhiṣṭhiraḥ
 
 te prayātā naravyāghrā mātrā saha paraṃtapāḥ  
 brāhmaṇān gacchato 'paśyan pāñcālān sagaṇān bahūn  
@@ -28999,11 +28557,11 @@ vasiṣṭho 'ham iti prītyā sa cātmānaṃ nyavedayat || 01,162.017 ||
 tam uvāca mahātejā vivasvān munisattamam  
 maharṣe svāgataṃ te 'stu kathayasva yathecchasi || 01,162.018 ||
 
-01,162.018d\*1737=00 gandharvaḥ
+gandharvaḥ
 
-01,162.018d\*1737=03 vasiṣṭhaḥ
+vasiṣṭhaḥ
 
-01,162.018d\*1737=11 sūryaḥ
+sūryaḥ
 
 yojanānāṃ catuḥṣaṣṭiṃ nimeṣāt triṃśataṃ tathā  
 aśvair gacchati nityaṃ yas tatpārśvastho 'bravīd idam  
@@ -29440,7 +28998,7 @@ apibac ca sutaṃ somam indreṇa saha kauśikaḥ || 01,165.044 ||
 
 evaṃvīryas tu rājarṣir viprarṣiḥ saṃbabhūva ha || 01,165.044f\*1773 ||
 
-01,166.000\*1774=00 arjunaḥ
+arjunaḥ
 
 ṛṣyos tu yatkṛte vairaṃ viśvāmitravasiṣṭhayoḥ  
 babhūva gandharvapate brūhi tat sarvam eva ca  
@@ -30091,7 +29649,7 @@ uttare himavatpārśve utsasarja mahāvane || 01,172.016 ||
 sa tatrādyāpi rakṣāṃsi vṛkṣān aśmāna eva ca  
 bhakṣayan dṛśyate vahniḥ sadā parvaṇi parvaṇi || 01,172.017 ||
 
-01,173.000\*1795=00 gandharvaḥ
+gandharvaḥ
 
 punaś caiva mahātejā viśvāmitrajighāṃsayā  
 agniṃ saṃbhṛtavān ghoraṃ śākteyaḥ sumahātapāḥ  
@@ -30990,7 +30548,7 @@ utpāṭya dorbhyāṃ drumam ekavīro; niṣpatrayām āsa yathā gajendraḥ |
 taṃ vṛkṣam ādāya ripupramāthī; daṇḍīva daṇḍaṃ pitṛrāja ugram  
 tasthau samīpe puruṣarṣabhasya; pārthasya pārthaḥ pṛthudīrghabāhuḥ || 01,180.016 ||
 
-01,180.016d\*1859=00 bhīma uvāca
+bhīma uvāca
 
 re bhūbhujo yadi bhuvollasitaṃ na kiṃ cit  
 tat kiṃ spṛhājani sutāṃ prati pārṣatasya  
@@ -31361,9 +30919,9 @@ sarveṣāṃ draupadī bhāryā bhaviṣyati hi naḥ śubhā || 01,182.015 ||
 pratyagṛhṇaṃs tato vāṇīṃ bhrātur jyeṣṭhasya pāṇḍavāḥ  
 anyonyaṃ cānupaghnanto dharmārthaṃ kāmam īpsitam || 01,182.015d\*1890 ||
 
-01,182.015d\*1891=00 janamejayaḥ
+janamejayaḥ
 
-01,182.015d\*1891=05 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 satāpi śaktena ca keśavena  
 sajjaṃ dhanus tan na kṛtaṃ kimartham  
@@ -31612,10 +31170,8 @@ saṃgīyamānāḥ prayayuḥ prahṛṣṭā
 dīpair jvaladbhiḥ sahitāś ca vipraiḥ || 01,186.003d\*1902 ||
 
 sa vai tathoktas tu yudhiṣṭhireṇa  
-pāñcālarājasya purohitāgryaḥ || 01,186.003d\*1903 ||
-
-01,186.003d\*1903_03sarvaṃ yathoktaṃ kurunandanena
-
+pāñcālarājasya purohitāgryaḥ  
+sarvaṃ yathoktaṃ kurunandanena  
 nivedayām āsa nṛpāya gatvā || 01,186.003d\*1903 ||
 
 śrutvā tu vākyāni purohitasya; yāny uktavān bhārata dharmarājaḥ  
@@ -31874,39 +31430,39 @@ tato dvaipāyanas tasmai narendrāya mahātmane
 yathā devā daduś caiva rājaputryāḥ purā varam  
 dharmādyās tapasā tuṣṭāḥ pañcapatnītvam īśvarāḥ || 01,188.022d\*1912 ||
 
-01,188.022d@100=0000 vyāsaḥ
+vyāsaḥ
 
-01,188.022d@100=0017 ṛṣiḥ
+ṛṣiḥ
 
-01,188.022d@100=0021 vyāsaḥ
+vyāsaḥ
 
-01,188.022d@100=0023 nāḷāyanī
+nāḷāyanī
 
-01,188.022d@100=0026 vyāsaḥ
+vyāsaḥ
 
-01,188.022d@100=0057 drupadaḥ
+drupadaḥ
 
-01,188.022d@100=0059 vyāsaḥ
+vyāsaḥ
 
-01,188.022d@100=0071 indrasenā
+indrasenā
 
-01,188.022d@100=0075 ṛṣiḥ
+ṛṣiḥ
 
-01,188.022d@100=0081 vyāsaḥ
+vyāsaḥ
 
-01,188.022d@100=0091 nāḷāyanī
+nāḷāyanī
 
-01,188.022d@100=0093 maheśvaraḥ
+maheśvaraḥ
 
-01,188.022d@100=0095 nāḷāyanī
+nāḷāyanī
 
-01,188.022d@100=0105 maheśvaraḥ
+maheśvaraḥ
 
-01,188.022d@100=0107 nāḷāyanī
+nāḷāyanī
 
-01,188.022d@100=0111 maheśvaraḥ
+maheśvaraḥ
 
-01,188.022d@100=0117 vyāsaḥ
+vyāsaḥ
 
 mā bhūd rājaṃs tava tāpo manaḥsthaḥ; pañcānāṃ bhāryā duhitā mameti  
 mātur eṣā pārthiva prārthitā syāt; pañcānāṃ bhāryā duhitā mameti  
@@ -32260,7 +31816,7 @@ seha taptvā tapo ghoraṃ duhitṛtvaṃ tavāgatā || 01,189.048 ||
 saiṣā devī rucirā devajuṣṭā; pañcānām ekā svakṛtena karmaṇā  
 sṛṣṭā svayaṃ devapatnī svayambhuvā; śrutvā rājan drupadeṣṭaṃ kuruṣva || 01,189.049 ||
 
-01,189.049d@101=0000 vyāsaḥ
+vyāsaḥ
 
 idaṃ cāpi purāvṛttaṃ tan nibodha ca bhūmipa  
 kīrtyamānaṃ nṛparṣīṇāṃ pūrveṣāṃ dārakarmaṇi  
@@ -32502,13 +32058,13 @@ punarjātān iti smaitān manyante sarvapārthivāḥ || 01,192.006 ||
 dhik kurvantas tadā bhīṣmaṃ dhṛtarāṣṭraṃ ca kauravam  
 karmaṇā sunṛśaṃsena purocanakṛtena vai || 01,192.007 ||
 
-01,192.007d@103=0003 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,192.007d@103=0005 śakuniḥ
+śakuniḥ
 
-01,192.007d@103=0027 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,192.007d@103=0072 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 dhārmikān vṛttasaṃpannān mātuḥ priyahite ratān  
 yadā tān īdṛśān pārthān utsādayitum arhati  
@@ -32780,7 +32336,7 @@ vrīḍitān dhārtarāṣṭrāṃś ca bhagnadarpān upāgatān || 01,192.016 
 tataḥ prītamanāḥ kṣattā dhṛtarāṣṭraṃ viśāṃ pate  
 uvāca diṣṭyā kuravo vardhanta iti vismitaḥ || 01,192.017 ||
 
-01,192.017d\*1945=03 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 sarvāpadbhyo vimuktāś ca vimuktā rājasaṃgarāt  
 kṛṣṇayā saṃvṛtāś caiva vīralakṣmyā tathaiva ca  
@@ -32882,7 +32438,7 @@ teṣāṃ balavighāto hi kartavyas tāta nityaśaḥ || 01,192.028 ||
 te vayaṃ prāptakālasya cikīrṣāṃ mantrayāmahe  
 yathā no na graseyus te saputrabalabāndhavān || 01,192.029 ||
 
-01,193.000\*1959=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 duryodhanenaivam uktaḥ karṇena ca viśāṃ pate  
 putraṃ ca sūtaputraṃ ca dhṛtarāṣṭro 'bravīd idam || 01,193.000\*1959 ||
@@ -33313,7 +32869,7 @@ adharmayuktā duṣprajñā bālā maiṣāṃ vacaḥ kṛthāḥ || 01,197.028
 uktam etan mayā rājan purā guṇavatas tava  
 duryodhanāparādhena prajeyaṃ vinaśiṣyati || 01,197.029 ||
 
-01,197.029d@104=0027 dhṛtarāṣṭraḥ
+dhṛtarāṣṭraḥ
 
 ajayyāḥ pāṇḍavā yuddhe hareṇa hariṇāpi vā  
 trailokyenāpi bhūpāla kim u taiḥ khalu mānavaiḥ  
@@ -33485,13 +33041,13 @@ tathaiva vāsudevasya pāṇḍuputrā na saṃśayaḥ || 01,199.008 ||
 na tad dhyāyati kaunteyo dharmaputro yudhiṣṭhiraḥ  
 yad eṣāṃ puruṣavyāghraḥ śreyo dhyāyati keśavaḥ || 01,199.009 ||
 
-01,199.009d@105=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,199.009d@105=0004 kuntī
+kuntī
 
-01,199.009d@105=0013 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,199.009d@105=0015 viduraḥ
+viduraḥ
 
 pṛthāyās tu tathā veśma praviveśa mahādyutiḥ  
 pādau spṛṣṭvā pṛthāyās tu śirasā ca mahīṃ gataḥ  
@@ -33577,7 +33133,7 @@ anyeṣāṃ ca tadarhāṇāṃ cakruḥ pādābhivandanam || 01,199.021 ||
 kṛtvā tu kuśalapraśnaṃ sarveṇa nagareṇa te  
 samāviśanta veśmāni dhṛtarāṣṭrasya śāsanāt || 01,199.022 ||
 
-01,199.022d@107=0000 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 duryodhanasya mahiṣī kāśirājasutā tadā  
 dhṛtarāṣṭrasya putrāṇāṃ vadhūbhiḥ sahitā tadā  
@@ -33621,17 +33177,18 @@ na ca vo vasatas tatra kaś cic chaktaḥ prabādhitum
 saṃrakṣyamāṇān pārthena tridaśān iva vajriṇā  
 ardhaṃ rājyasya saṃprāpya khāṇḍavaprastham āviśa || 01,199.025 ||
 
-01,199.025f@108=0002 dhṛtarāṣṭraḥ
+dhṛtarāṣṭraḥ
 
-01,199.025f@108=0021 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,199.025f@108=0022 śrīvāsudevaḥ
+śrīvāsudevaḥ
 
-01,199.025f@108=0024 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,199.025f@108=0059 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-keśavo yadi manyeta tat kartavyam asaṃśayam  
+keśavo yadi manyeta tat kartavyam asaṃśayam
+
 vāsudevena saṃmantrya pāṇḍavāḥ samupāviśan  
 abhiṣekasya saṃbhārān kṣattar ānaya māciram  
 abhiṣiktaṃ kariṣyāmi adyaiva kurunandanam  
@@ -33843,13 +33400,13 @@ pāṇḍavāḥ samapadyanta khāṇḍavaprasthavāsinaḥ || 01,199.048 ||
 pañcabhis tair maheṣvāsair indrakalpaiḥ samanvitam  
 śuśubhe tat puraśreṣṭhaṃ nāgair bhogavatī yathā || 01,199.049 ||
 
-01,199.049d@110=0010 śrīvāsudevaḥ
+śrīvāsudevaḥ
 
-01,199.049d@110=0017 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,199.049d@110=0019 kuntī
+kuntī
 
-01,199.049d@110=0025 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 tatas tu viśvakarmāṇaṃ pūjayitvā visṛjya ca  
 dvaipāyanaṃ ca saṃpūjya visṛjya ca narādhipa  
@@ -34284,7 +33841,7 @@ tilottamety atas tasyā nāma cakre pitāmahaḥ || 01,203.017 ||
 brahmāṇaṃ sā namaskṛtya prāñjalir vākyam abravīt  
 kiṃ kāryaṃ mayi bhūteśa yenāsmy adyeha nirmitā || 01,203.017d\*2004 ||
 
-01,203.017d\*2005=00 nārada uvāca
+nārada uvāca
 
 tatas tāṃ cārusarvāṅgīṃ manaḥprahlādinīṃ śubhām  
 uvāca bhagavān devaḥ kāryam etat prasādhyatām || 01,203.017d\*2005 ||
@@ -35024,11 +34581,11 @@ sarvāṇy evānupūrvyeṇa jagāmāmitavikramaḥ || 01,210.001 ||
 samudre paścime yāni tīrthāny āyatanāni ca  
 tāni sarvāṇi gatvā sa prabhāsam upajagmivān || 01,210.002 ||
 
-01,210.002d@113=0020 satyabhāmā
+satyabhāmā
 
-01,210.002d@113=0024 śrībhagavān
+śrībhagavān
 
-01,210.002d@113=0036 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 cintayām āsa rātrau tu gadena kathitāṃ kathām  
 subhadrāyāś ca mādhuryaṃ rūpasaṃpadguṇāni ca  
@@ -35244,37 +34801,37 @@ vaiśaṃpāyana uvāca
 tataḥ saṃvādite tasminn anujñāto dhanaṃjayaḥ  
 gatāṃ raivatake kanyāṃ viditvā janamejaya || 01,212.001 ||
 
-01,212.001d@114=0025 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0039 śrībhagavān
+śrībhagavān
 
-01,212.001d@114=0041 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0047 vāsudevaḥ
+vāsudevaḥ
 
-01,212.001d@114=0052 baladevaḥ
+baladevaḥ
 
-01,212.001d@114=0058 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0172 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0205 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0222 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0260 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0312 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0323 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0335 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0371 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0396 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
-01,212.001d@114=0459 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 cintayānas tato bhadrām upaviṣṭaḥ śilātale  
 ramaṇīye vanoddeśe bahupādapasaṃvṛte  
@@ -35906,7 +35463,7 @@ pitṛṣvasāyāḥ putro me saṃbandhaṃ nārhati dviṣām || 01,213.011d\*
 
 tac chrutvā vāsudevasya tathā cakrur janādhipa || 01,213.012 ||
 
-01,213.012b@115=0046 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 udyogaṃ kṛtavantas te bherīṃ saṃnādya yādavāḥ  
 arjunas tu tadā śrutvā bherīsaṃnādanaṃ mahat  
@@ -36053,7 +35610,7 @@ kuntī ca paramaprītā babhūva janamejaya || 01,213.021 ||
 yudhiṣṭhiramukhāḥ prītā babhūvur janamejaya  
 kuntī ca paramaprītā kṛṣṇā ca satataṃ tathā || 01,213.021d\*2073 ||
 
-01,213.021d\*2074=00 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 atha śuśrāva nirvṛtte vṛṣṇīnāṃ paramotsave  
 arjunena hṛtāṃ bhadrāṃ śaṅkhacakragadādharaḥ  
@@ -36542,15 +36099,15 @@ daheyaṃ khāṇḍavaṃ dāvam etad annaṃ vṛtaṃ mayā || 01,215.010 ||
 yuvāṃ hy udakadhārās tā bhūtāni ca samantataḥ  
 uttamāstravido samyak sarvato vārayiṣyathaḥ || 01,215.011 ||
 
-01,215.011d@118=0000 janamejaya uvāca
+janamejaya uvāca
 
-01,215.011d@118=0007 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,215.011d@118=0062 rudra uvāca
+rudra uvāca
 
-01,215.011d@118=0065 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
-01,215.011d@118=0124 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 kimarthaṃ bhagavān agniḥ khāṇḍavaṃ dagdhum icchati  
 rakṣyamāṇaṃ mahendreṇa nānāsattvasamāyutam  
@@ -36887,9 +36444,9 @@ vaiśaṃpāyana uvāca
 tau rathābhyāṃ naravyāghrau dāvasyobhayataḥ sthitau  
 dikṣu sarvāsu bhūtānāṃ cakrāte kadanaṃ mahat || 01,217.001 ||
 
-01,217.001d@120=0000 janamejayaḥ
+janamejayaḥ
 
-01,217.001d@120=0003 vaiśaṃpāyanaḥ
+vaiśaṃpāyanaḥ
 
 kimarthaṃ bhagavān agniḥ khāṇḍavaṃ dagdhum icchati  
 etad icchāmy ahaṃ śrotuṃ vada brāhmaṇasattama  
@@ -37298,7 +36855,7 @@ taṃ na bhetavyam ity āha mayaṃ pārtho dayāparaḥ || 01,219.038d\*2137 ||
 taṃ pārthenābhaye datte namucer bhrātaraṃ mayam  
 na hantum aicchad dāśārhaḥ pāvako na dadāha ca || 01,219.039 ||
 
-01,219.039d\*2138=00 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 tad vanaṃ pāvako dhīmān dināni daśa pañca ca  
 dadāha kṛṣṇapārthābhyāṃ rakṣitaḥ pākaśāsanāt || 01,219.039d\*2138 ||
@@ -37849,9 +37406,9 @@ varān vṛṇītaṃ tuṣṭo 'smi durlabhān apy amānuṣān || 01,225.008 |
 
 pārthas tu varayām āsa śakrād astrāṇi sarvaśaḥ || 01,225.009 ||
 
-01,225.009b\*2159=00 arjuna uvāca
+arjuna uvāca
 
-01,225.009b\*2159=03 devarāja uvāca
+devarāja uvāca
 
 astraṃ pāśupataṃ deva vṛṇomi vadatāṃ vara  
 divyāny astrāṇi cānyāni dadasva harivāhana  
@@ -37898,9 +37455,9 @@ ramaṇīye nadīkūle sahitāḥ samupāviśan || 01,225.019 ||
 tato 'bravīn mayaḥ pārthaṃ vāsudevasya saṃnidhau  
 prāñjaliḥ ślakṣṇayā vācā pūjayitvā punaḥ punaḥ || 01,225.019d\*2161 ||
 
-01,225.019d@121=0000 janamejaya uvāca
+janamejaya uvāca
 
-01,225.019d@121=0005 vaiśaṃpāyana uvāca
+vaiśaṃpāyana uvāca
 
 dadāha bhagavān vahniḥ kimarthaṃ khāṇḍavaṃ ca tat  
 kasya vā vipriyaṃ kurvan kasya vā priyakāmyayā  

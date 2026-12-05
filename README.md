@@ -8,21 +8,21 @@ Indian Languages)](https://gretil.sub.uni-goettingen.de/gretil.html) into struct
 
 ## 1. What is in this repository
 
-This repository holds Sanskrit texts of GRETIL, not only the Buddhist ones. It is **not yet complete**.
-[`data/manifest.json`](data/manifest.json) lists **781** entries of GRETIL's index, one file for each; **766** are converted
-here (757 from TEI XML, 9 from the older HTML format). The other **15** are listed on GRETIL's index page, but its server
-did not have the files (404); they are recorded in [`data/unavailable.json`](data/unavailable.json) and listed at the end
-of this README.
-
-Many index entries link to more than one file (further parts, recensions and versions, for example *Mahābhārata* 2-18 and
-*Śatapatha-Brāhmaṇa* 2-11, 13 and 14). Earlier versions of the indexer took only the first file of each entry, so **62
-linked files (26 TEI, 36 HTML; 11 in the Buddhist sections) have not been downloaded**. The indexer now lists them all
-(marked `further_file`); the next `gretil index` and `gretil scrape` will add them to the manifest and fetch them. A few of
-them are indexes or other versions of a text that is already here.
+This repository holds Sanskrit texts of GRETIL, not only the Buddhist ones: every Sanskrit file that GRETIL's index links
+to and its server serves.
+[`data/manifest.json`](data/manifest.json) lists **843** files that GRETIL's index links to: the first file of each entry
+and **62** further ones (further parts, recensions and versions, marked `further_file`; for example *Mahābhārata* 2-18
+and *Śatapatha-Brāhmaṇa* 2-11, 13 and 14). **825** of them are converted, into **826** Markdown files (one source file
+holds two sūtras): 781 from TEI XML and 44 from the older HTML format. **17** are linked on GRETIL's index page, but its
+server did not have the files (404); they are recorded in [`data/unavailable.json`](data/unavailable.json) and listed at
+the end of this README. One file, `mahabharata.htm`, is a page of frames and a script without any text, and gets no
+Markdown file. Some further files are indexes of verse quarters (for the *Harivaṃśa*, the *Gorakṣaśataka* and the
+*Mṛgendrāgama*) or another version of a text that is also here (for example the accented *Atharvaveda*, the plain-text
+*Maitrāyaṇī Saṃhitā* and older editions of several Buddhist works).
 
 Each text says in its front matter whether it is Buddhist (`buddhist: true` or `false`), so that a website or tool can
 choose what to show. **MEOBTIS lists only the Buddhist texts.** The flag follows GRETIL's own classification: `true` for
-the two sections *Religious Literature / Buddhist* (221 texts) and *Philosophy / Buddhist* (126), and `false` for
+the two sections *Religious Literature / Buddhist* (228 texts) and *Philosophy / Buddhist* (130), and `false` for
 everything else. GRETIL files a few Buddhist works under other sections, for example Aśvaghoṣa's *Buddhacarita* and
 *Saundarananda* under *Poetry / Kāvya*; they are `buddhist: false` here, and a website that wants them can add them.
 
@@ -38,40 +38,40 @@ list. A folder with more than 60 texts (only the two Buddhist ones) is split by 
 ```
 texts/
 ├── CATALOG.md              every text by section, with links to the Markdown and to GRETIL
-├── epics/  (7)
-│   ├── mahabharata/  (5)
-│   ├── ramayana/  (2)
+├── epics/  (28)
+│   ├── mahabharata/  (25)
+│   ├── ramayana/  (3)
 ├── later-works/  (1)
 │   ├── 20th-century/  (1)
-├── poetry/  (114)
+├── poetry/  (115)
 │   ├── alamkara/  (27)
 │   ├── chandas/  (4)
 │   ├── drama/  (10)
 │   ├── historical/  (2)
-│   ├── kavya/  (55)
+│   ├── kavya/  (56)
 │   ├── narrative-literature/  (7)
 │   ├── natya/  (2)
 │   ├── subhasita/  (7)
-├── purana/  (18)
-├── religious-literature/  (281)
-│   ├── buddhist/  (221)
+├── purana/  (19)
+├── religious-literature/  (291)
+│   ├── buddhist/  (228)
 │   ├── jaina/  (1)
-│   ├── saiva/  (31)
+│   ├── saiva/  (34)
 │   ├── vaisnava/  (28)
-├── sastra/  (298)
+├── sastra/  (310)
 │   ├── arthasastra/  (1)
-│   ├── astrology-astronomy-mathematics/  (12)
+│   ├── astrology-astronomy-mathematics/  (13)
 │   ├── ayurveda-alchemy-etc/  (20)
-│   ├── dharmasastra/  (17)
+│   ├── dharmasastra/  (20)
 │   ├── grammar/  (8)
 │   ├── kamasastra/  (5)
 │   ├── lexicography/  (1)
-│   ├── philosophy/  (234)
-├── veda/  (47)
+│   ├── philosophy/  (242)
+├── veda/  (62)
 │   ├── aranyaka/  (1)
-│   ├── brahmana/  (4)
-│   ├── samhita/  (7)
-│   ├── upanisad/  (17)
+│   ├── brahmana/  (16)
+│   ├── samhita/  (9)
+│   ├── upanisad/  (18)
 │   ├── vedanga/  (18)
 ```
 
@@ -97,11 +97,11 @@ When two texts in one folder have the same title (for example several recensions
 
 ## 3. Licences
 
-GRETIL's TEI texts state their licence in the header, recorded in the `licence` field: for 756 of the 766 texts it is
+GRETIL's TEI texts state their licence in the header, recorded in the `licence` field: for 781 of the 826 files it is
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (attribution, non-commercial, share-alike), and for one
-(the *Mitākṣarā*) [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The `licence` field of the 9 texts
+(the *Mitākṣarā*) [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The `licence` field of the 44 texts
 converted from GRETIL's older HTML format begins `GRETIL legacy reference` (they are subject to GRETIL's own terms); where
-such a page states more (the *Maitrāyaṇī Saṃhitā* and *Mahābhārata* 1), the field repeats it. Each file also credits the
+such a page states more (the *Maitrāyaṇī Saṃhitā* and the *Mahābhārata*), the field repeats it. Each file also credits the
 people named in the header (`contributors`).
 Please keep these, and cite the printed edition named in `source_edition`, when you reuse a text.
 
@@ -175,13 +175,14 @@ What is specific to this repository:
   lacks the closing bracket of a variant, its signs are left as they stand.
 - **Header corrections.** Where GRETIL's header is wrong or damaged (a title, an author, the description of the source),
   or where a reader needs to know what a file holds, [`data/corrections.json`](data/corrections.json) gives the
-  correction and its evidence, by GRETIL id; notes appear in the front matter as `content_note`.
+  correction and its evidence, by GRETIL id; notes appear in the front matter as `content_note`. It also names the source
+  files that hold two works, which become a file each (`split`), and those that hold no text (`omit`).
 - **Superscripts.** Note numbers and manuscript sigla that the source marks as raised or lowered are written with
   `<sup>` and `<sub>`.
 - **Footnotes.** Original spellings, variant readings, GRETIL's word-by-word analyses of verses and other notes are
   Markdown footnotes. Speaker lines are lines of their own.
-- **Not reworked.** The *Cumulative Pāda Index of Epigraphically Attested Śaiva Texts* is an index of reference codes
-  and keeps all of them. `texts/CATALOG.md` is a table of the texts.
+- **Not reworked.** The indexes of verse quarters (the *Cumulative Pāda Index of Metric Śaiva Texts* and those of the
+  *Harivaṃśa*, the *Gorakṣaśataka* and the *Mṛgendrāgama*) are indexes of reference codes and keep all of them. `texts/CATALOG.md` is a table of the texts.
 - **Emphasis.** Bold and italic follow the source. Where both meet inside a word, an invisible zero-width space separates
   the two sets of asterisks.
 - The shared layout rules are in [`src/gretil/readable.py`](src/gretil/readable.py), kept identical in every MEOBTIS
@@ -208,6 +209,8 @@ a new conversion writes.
 - `sa_gopathabrAhmaNa-1`: Gopatha-Brahmana 1,1.1-1,3.6 [alternative version] (input by Oliver Hellwig) (Veda / Brahmana)
 - `sa_khaNDadeva-bhATTadIpikA1-3`: Khandadeva: Bhattadipika, with Sambhubhatta's Prabhavali (input by members of the Sansknet Project) (Sastra / Philosophy / Mimamsa)
 - `sa_kumArila-tantravArttika-2`: Kumarila Bhatta: Tantravarttika (ad Mimamsa-Sutra 2,1.2-4) (input by Kei Kataoka) (Sastra / Philosophy / Mimamsa)
+- `sa_liGgapurANa2`: Linga-Purana (input by members of the Sansknet Project) [sa_liGgapurANa2] (Purana)
+- `sa_mRgendrAgama1`: Mrgendragama ( = Mrgendra-Tantra) [MrgT_1,1 - 1,7.23, with Narayanakantha's Vrtti (input by Oliver Hellwig] (Religious Literature / Saiva)
 - `sa_nAgArjuna-ratnAvali1`: Nagarjuna: Ratnavali 1, 2 & 4 (input by Richard Mahoney) (Sastra / Philosophy / Buddhist)
 - `sa_rAmAnuja-zrIbhASya-1`: Ramanuja: Sribhasya 1,1.3 (input by Sadanori Ishitobi) (Sastra / Philosophy / Visistadvaita-Vedanta)
 - `sa_skandapurANa1-31`: Skanda-Purana (input by R. Adriaensen, H.T. Bakker and H. Isaacson) (Purana)

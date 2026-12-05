@@ -2,37 +2,39 @@
 
 The Sanskrit texts of [GRETIL (Göttingen Register of Electronic Texts in Indian Languages)](https://gretil.sub.uni-goettingen.de/gretil.html) that [the manifest](../data/manifest.json) lists, by GRETIL's own sections.
 
-**Texts listed:** 781 (347 Buddhist: the sections *Religious Literature / Buddhist* and *Philosophy / Buddhist*). **Converted:** 766.
+**Texts listed:** 843 (358 Buddhist: the sections *Religious Literature / Buddhist* and *Philosophy / Buddhist*). **Converted:** 825.
+
+The others are linked on GRETIL's index page but not served by it, or hold no text.
 
 ## Sections
 
 - Veda / Samhita / Rigveda (3)
-- Veda / Samhita / Atharvaveda (2)
+- Veda / Samhita / Atharvaveda (3)
 - Veda / Samhita / Samaveda (1)
-- Veda / Samhita / Black Yajurveda (1)
-- Veda / Brahmana (5)
+- Veda / Samhita / Black Yajurveda (2)
+- Veda / Brahmana (17)
 - Veda / Aranyaka (1)
-- Veda / Upanisad (12)
+- Veda / Upanisad (13)
 - Veda / Upanisad / Atharvana-Upanisads (5)
 - Veda / Vedanga / Srauta-Sutras (3)
 - Veda / Vedanga / Sulba-Sutras (1)
 - Veda / Vedanga / Grhya-Sutras (9)
 - Veda / Vedanga / Parisistas (3)
 - Veda / Vedanga / Pratisakhyas (2)
-- Epics / Mahabharata (1)
-- Epics / Mahabharata / Mahabharata: Bhagavad-Gita (2)
+- Epics / Mahabharata (19)
+- Epics / Mahabharata / Mahabharata: Bhagavad-Gita (3)
 - Epics / Mahabharata / Mahabharata: Narayaniya (1)
-- Epics / Mahabharata / Harivamsa (1)
-- Epics / Ramayana (2)
-- Purana (22)
+- Epics / Mahabharata / Harivamsa (3)
+- Epics / Ramayana (3)
+- Purana (24)
 - Religious Literature / Vaisnava (28)
-- Religious Literature / Saiva (31)
-- Religious Literature / Buddhist (221)
+- Religious Literature / Saiva (35)
+- Religious Literature / Buddhist (227)
 - Religious Literature / Jaina (1)
 - Poetry / Alamkara (27)
 - Poetry / Natya (2)
 - Poetry / Chandas (4)
-- Poetry / Kavya (56)
+- Poetry / Kavya (57)
 - Poetry / Drama (10)
 - Poetry / Narrative Literature (7)
 - Poetry / Subhasita (7)
@@ -43,22 +45,22 @@ The Sanskrit texts of [GRETIL (Göttingen Register of Electronic Texts in Indian
 - Sastra / Philosophy / Mimamsa (10)
 - Sastra / Philosophy / Vedanta (19)
 - Sastra / Philosophy / Dvaita-Vedanta (3)
-- Sastra / Philosophy / Visistadvaita-Vedanta (8)
-- Sastra / Philosophy / Advaita (1)
+- Sastra / Philosophy / Visistadvaita-Vedanta (10)
+- Sastra / Philosophy / Advaita (2)
 - Sastra / Philosophy / Samkhya (18)
 - Sastra / Philosophy / Yoga (6)
 - Sastra / Philosophy / Nyaya (13)
 - Sastra / Philosophy / Vaisesika (4)
 - Sastra / Philosophy / Saiva (30)
-- Sastra / Philosophy / Buddhist (126)
+- Sastra / Philosophy / Buddhist (131)
 - Sastra / Philosophy / Other (2)
 - Sastra / Dharmasastra / Sutra (6)
-- Sastra / Dharmasastra / Smrti (9)
+- Sastra / Dharmasastra / Smrti (12)
 - Sastra / Dharmasastra / Nibandha and other (2)
 - Sastra / Arthasastra (1)
 - Sastra / Kamasastra (5)
 - Sastra / Ayurveda, alchemy etc. (21)
-- Sastra / Astrology, astronomy, mathematics (12)
+- Sastra / Astrology, astronomy, mathematics (13)
 - Later Works / 20th century (1)
 
 ---
@@ -77,11 +79,12 @@ Total: 3 texts. Folder: `veda/samhita/rigveda/`
 
 ## Veda / Samhita / Atharvaveda
 
-Total: 2 texts. Folder: `veda/samhita/atharvaveda/`
+Total: 3 texts. Folder: `veda/samhita/atharvaveda/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
 | 1 | Atharvaveda-Samhita, Saunaka recension (input by Vladimir Petr and Petr Vavrousek, in cooperation with Jost Gippert, Arlo Griffiths and Philipp Kubisch) | `avs___u` | `legacy_htm` | [Atharvaveda-Samhita, Saunaka recension, UNACCENTED TEXT](veda/samhita/atharvaveda/Atharvaveda-Samhita,%20Saunaka%20recension,%20UNACCENTED%20TEXT.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm) |
+| 1 | Atharvaveda-Samhita, Saunaka recension (input by Vladimir Petr and Petr Vavrousek, in cooperation with Jost Gippert, Arlo Griffiths and Philipp Kubisch) [Accented text] | `avs_acu` | `legacy_htm` | [Atharvaveda-Samhita, Saunaka recension, ACCENTED TEXT](veda/samhita/atharvaveda/Atharvaveda-Samhita,%20Saunaka%20recension,%20ACCENTED%20TEXT.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs_acu.htm) |
 | 2 | Atharvaveda-Samhita, Paippalada recension (input by Arlo Griffiths, Thomas Zehnder, Philipp Kubisch, Duccio Lelli, Alexander Lubotsky, Carmen Spiers, and Michael Witzel) | `sa_paippalAdasaMhitA` | `tei_xml` | [Paippalāda-Saṃhitā](veda/samhita/atharvaveda/Paippalāda-Saṃhitā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paippalAdasaMhitA.xml) |
 
 ---
@@ -98,17 +101,18 @@ Total: 1 texts. Folder: `veda/samhita/samaveda/`
 
 ## Veda / Samhita / Black Yajurveda
 
-Total: 1 texts. Folder: `veda/samhita/black-yajurveda/`
+Total: 2 texts. Folder: `veda/samhita/black-yajurveda/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
 | 1 | Maitrayani-Samhita (input by TITUS) | `maitrs_au` | `legacy_htm` | [Maitrayani-Samhita, analytic text](veda/samhita/black-yajurveda/Maitrayani-Samhita,%20analytic%20text.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/maitrs_au.htm) |
+| 1 | Maitrayani-Samhita (input by TITUS) [Plain text] | `maitrs_pu` | `legacy_htm` | [Maitrayani-Samhita, plain text](veda/samhita/black-yajurveda/Maitrayani-Samhita,%20plain%20text.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/maitrs_pu.htm) |
 
 ---
 
 ## Veda / Brahmana
 
-Total: 5 texts. Folder: `veda/brahmana/`
+Total: 17 texts. Folder: `veda/brahmana/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -117,6 +121,18 @@ Total: 5 texts. Folder: `veda/brahmana/`
 | 3 | Kausitaki-Brahmana [or Sankhayana-Brahmana] (input by Muneo Tokunaga) | `sa_kauSItakibrAhmaNa` | `tei_xml` | [Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa)](veda/brahmana/Kauṣītakibrāhmaṇa%20(or%20Śāṅkhāyanabrāhmaṇa).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml) |
 | 4 | Pancavimsa-Brahmana [Tandya-Maha-Brahmana] (input by Martin Kümmel, Arlo Griffiths and Masato Kobayashi) | `sa_paJcaviMzabrAhmaNa` | `tei_xml` | [Pañcaviṃśabrāhmaṇa](veda/brahmana/Pañcaviṃśabrāhmaṇa.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml) |
 | 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) | `sb_01_u` | `legacy_htm` | [Satapatha-Brahmana 1](veda/brahmana/Satapatha-Brahmana%201.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_01_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_2] | `sb_02_u` | `legacy_htm` | [Satapatha-Brahmana 2](veda/brahmana/Satapatha-Brahmana%202.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_02_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_3] | `sb_03_u` | `legacy_htm` | [Satapatha-Brahmana 3](veda/brahmana/Satapatha-Brahmana%203.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_03_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_4] | `sb_04_u` | `legacy_htm` | [Satapatha-Brahmana 4](veda/brahmana/Satapatha-Brahmana%204.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_04_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_5] | `sb_05_u` | `legacy_htm` | [Satapatha-Brahmana 5](veda/brahmana/Satapatha-Brahmana%205.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_05_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_6] | `sb_06_u` | `legacy_htm` | [Satapatha-Brahmana 6](veda/brahmana/Satapatha-Brahmana%206.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_06_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_7] | `sb_07_u` | `legacy_htm` | [Satapatha-Brahmana 7](veda/brahmana/Satapatha-Brahmana%207.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_07_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_8] | `sb_08_u` | `legacy_htm` | [Satapatha-Brahmana 8](veda/brahmana/Satapatha-Brahmana%208.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_08_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr\_\_9] | `sb_09_u` | `legacy_htm` | [Satapatha-Brahmana 9](veda/brahmana/Satapatha-Brahmana%209.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_09_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr_10] | `sb_10_u` | `legacy_htm` | [Satapatha-Brahmana 10](veda/brahmana/Satapatha-Brahmana%2010.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_10_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr_11] | `sb_11_u` | `legacy_htm` | [Satapatha-Brahmana 11](veda/brahmana/Satapatha-Brahmana%2011.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_11_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr_13] | `sb_13_u` | `legacy_htm` | [Satapatha-Brahmana 13](veda/brahmana/Satapatha-Brahmana%2013.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_13_u.htm) |
+| 5 | Satapatha-Brahmana, Madhyamdina recension (input by John Robert Gardner) [SatBr_14] | `sb_14_u` | `legacy_htm` | [Satapatha-Brahmana 14](veda/brahmana/Satapatha-Brahmana%2014.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_14_u.htm) |
 
 ---
 
@@ -132,7 +148,7 @@ Total: 1 texts. Folder: `veda/aranyaka/`
 
 ## Veda / Upanisad
 
-Total: 12 texts. Folder: `veda/upanisad/`
+Total: 13 texts. Folder: `veda/upanisad/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -142,6 +158,7 @@ Total: 12 texts. Folder: `veda/upanisad/`
 | 4 | Isa-Upanisad [YV/Sukla], with comm. ascribed to Samkara (input by members of the Sansknet project) | `sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm` | `tei_xml` | [Īśopaniṣad (or Īśāvāsyopaniṣad), Kāṇva recension with the commentary ascribed to Śaṃkara](veda/upanisad/Īśopaniṣad%20(or%20Īśāvāsyopaniṣad),%20Kāṇva%20recension%20with%20the%20commentary%20ascribed%20to%20Śaṃkara.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml) |
 | 5 | Katha-Upanisad [YV/Krsna] (input by Vienna University Student Team) | `sa_kathopaniSad` | `tei_xml` | [Kathopaniṣad](veda/upanisad/Kathopaniṣad.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kathopaniSad.xml) |
 | 6 | Mandukya-Upanisad [AV], with Gaudapada's Karika and comm. (input by members of the Sansknet project) | `sa_mANDUkyopaniSad-comm` | `tei_xml` | [Māṇḍūkyopaniṣad with Māṇḍūkyamūlamantrabhāṣya, Māṇḍūkyopaniṣatkārikā, and Āgamaśāstrabhāṣya](veda/upanisad/Māṇḍūkyopaniṣad%20with%20Māṇḍūkyamūlamantrabhāṣya,%20Māṇḍūkyopaniṣatkārikā,%20and%20Āgamaśāstrabhāṣya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-comm.xml) |
+| 6 | Mandukya-Upanisad [AV], with Gaudapada's Karika and comm. (input by members of the Sansknet project) [Texts extracted from the commented version] | `sa_mANDUkyopaniSatkArikA` | `tei_xml` | [Māṇḍūkyopaniṣatkārikā (also known as Gauḍapādakārikā, Māṇḍūkyakārikā or Āgamaśāstra)](veda/upanisad/Māṇḍūkyopaniṣatkārikā%20(also%20known%20as%20Gauḍapādakārikā,%20Māṇḍūkyakārikā%20or%20Āgamaśāstra).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSatkArikA.xml) |
 | 7 | Mandukya-Upanisad [AV], alternative version (input by Jeff Samuels) | `sa_mANDUkyopaniSad-alt` | `tei_xml` | [Māṇḍūkyopaniṣad](veda/upanisad/Māṇḍūkyopaniṣad.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml) |
 | 8 | Prasna-Upanisad [AV/Pai], with comm. ascribed to Samkara (input by members of the Sansknet project) | `sa_praznopaniSad-comm` | `tei_xml` | [Praśnopaniṣad with the commentary ascribed to Śaṃkara](veda/upanisad/Praśnopaniṣad%20with%20the%20commentary%20ascribed%20to%20Śaṃkara.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml) |
 | 9 | Sivasamkalpa-Upanisad (input by Maximilian Mehner) | `sa_zivasaMkalpopaniSad` | `tei_xml` | [Śivasaṃkalpopaniṣad](veda/upanisad/Śivasaṃkalpopaniṣad.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zivasaMkalpopaniSad.xml) |
@@ -230,21 +247,40 @@ Total: 2 texts. Folder: `veda/vedanga/pratisakhyas/`
 
 ## Epics / Mahabharata
 
-Total: 1 texts. Folder: `epics/mahabharata/`
+Total: 19 texts. Folder: `epics/mahabharata/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
 | 1 | Mahabharata (input by Muneo Tokunaga) | `mbh_01_u` | `legacy_htm` | [Mahabharata_ Adiparvan](epics/mahabharata/Mahabharata_%20Adiparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_2] | `mbh_02_u` | `legacy_htm` | [Mahabharata_ Sabhaparvan](epics/mahabharata/Mahabharata_%20Sabhaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_3] | `mbh_03_u` | `legacy_htm` | [Mahabharata_ Aranyakaparvan](epics/mahabharata/Mahabharata_%20Aranyakaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_03_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_4] | `mbh_04_u` | `legacy_htm` | [Mahabharata_ Virataparvan](epics/mahabharata/Mahabharata_%20Virataparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_04_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_5] | `mbh_05_u` | `legacy_htm` | [Mahabharata_ Udyogaparvan](epics/mahabharata/Mahabharata_%20Udyogaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_05_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_6] | `mbh_06_u` | `legacy_htm` | [Mahabharata_ Bhismaparvan](epics/mahabharata/Mahabharata_%20Bhismaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_06_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_7] | `mbh_07_u` | `legacy_htm` | [Mahabharata_ Dronaparvan](epics/mahabharata/Mahabharata_%20Dronaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_07_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_8] | `mbh_08_u` | `legacy_htm` | [Mahabharata_ Karnaparvan](epics/mahabharata/Mahabharata_%20Karnaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_08_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh\_\_9] | `mbh_09_u` | `legacy_htm` | [Mahabharata_ Salyaparvan](epics/mahabharata/Mahabharata_%20Salyaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_10] | `mbh_10_u` | `legacy_htm` | [Mahabharata_ Sauptikaparvan](epics/mahabharata/Mahabharata_%20Sauptikaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_10_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_11] | `mbh_11_u` | `legacy_htm` | [Mahabharata_ Striparvan](epics/mahabharata/Mahabharata_%20Striparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_12] | `mbh_12_u` | `legacy_htm` | [Mahabharata_ Santiparvan](epics/mahabharata/Mahabharata_%20Santiparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_13] | `mbh_13_u` | `legacy_htm` | [Mahabharata_ Anusasanaparvan](epics/mahabharata/Mahabharata_%20Anusasanaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_14] | `mbh_14_u` | `legacy_htm` | [Mahabharata_ Asvamedhikaparvan](epics/mahabharata/Mahabharata_%20Asvamedhikaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_14_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_15] | `mbh_15_u` | `legacy_htm` | [Mahabharata_ Asramavasikaparvan](epics/mahabharata/Mahabharata_%20Asramavasikaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_15_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_16] | `mbh_16_u` | `legacy_htm` | [Mahabharata_ Mausalaparvan](epics/mahabharata/Mahabharata_%20Mausalaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_16_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_17] | `mbh_17_u` | `legacy_htm` | [Mahabharata_ Mahaprasthanikaparvan](epics/mahabharata/Mahabharata_%20Mahaprasthanikaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_17_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) [MBh_18] | `mbh_18_u` | `legacy_htm` | [Mahabharata_ Svargarohanaparvan](epics/mahabharata/Mahabharata_%20Svargarohanaparvan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_18_u.htm) |
+| 1 | Mahabharata (input by Muneo Tokunaga) ["The Mahabharata Online"] | `mahabharata` | `legacy_htm` | *(not a text)* | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/mahabharata.htm) |
 
 ---
 
 ## Epics / Mahabharata / Mahabharata: Bhagavad-Gita
 
-Total: 2 texts. Folder: `epics/mahabharata/mahabharata-bhagavad-gita/`
+Total: 3 texts. Folder: `epics/mahabharata/mahabharata-bhagavad-gita/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
 | 1 | Mahabharata: Bhagavadgita | `bhgce__u` | `legacy_htm` | [Bhagavadgita](epics/mahabharata/mahabharata-bhagavad-gita/Bhagavadgita.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm) |
+| 1 | Mahabharata: Bhagavadgita [old version] | `bhagvg_u` | `legacy_htm` | [Bhagavadgita (old version)](epics/mahabharata/mahabharata-bhagavad-gita/Bhagavadgita%20(old%20version).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhagvg_u.htm) |
 | 2 | Mahabharata: Bhagavadgita | `sa_bhagavadgItA-4comm` | `tei_xml` | [Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha and Baladeva](epics/mahabharata/mahabharata-bhagavad-gita/Bhagavadgītā-4comm%20with%20the%20commentaries%20of%20Śrīdhara,%20Madhusūdana,%20Viśvanātha%20and%20Baladeva.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhagavadgItA-4comm.xml) |
 
 ---
@@ -261,28 +297,31 @@ Total: 1 texts. Folder: `epics/mahabharata/mahabharata-narayaniya/`
 
 ## Epics / Mahabharata / Harivamsa
 
-Total: 1 texts. Folder: `epics/mahabharata/harivamsa/`
+Total: 3 texts. Folder: `epics/mahabharata/harivamsa/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
 | 1 | Harivamsa | `sa_harivaMza` | `tei_xml` | [Harivaṃśa constituted text with star passages](epics/mahabharata/harivamsa/Harivaṃśa%20constituted%20text%20with%20star%20passages.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_harivaMza.xml) |
+| 1 | Harivamsa [App. I] | `sa_harivaMza-app1` | `tei_xml` | [Harivaṃśa, Appendix I](epics/mahabharata/harivamsa/Harivaṃśa,%20Appendix%20I.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_harivaMza-app1.xml) |
+| 1 | Harivamsa [hv_cumiu.htm] | `hv_cumiu` | `legacy_htm` | [Harivamsa, Cumulative Pada Index](epics/mahabharata/harivamsa/Harivamsa,%20Cumulative%20Pada%20Index.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/hv_cumiu.htm) |
 
 ---
 
 ## Epics / Ramayana
 
-Total: 2 texts. Folder: `epics/ramayana/`
+Total: 3 texts. Folder: `epics/ramayana/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
 | 1 | Valmiki (trad.): Ramayana (input by Muneo Tokunaga) | `sa_rAmAyaNa` | `tei_xml` | [Rāmāyaṇa](epics/ramayana/Rāmāyaṇa.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml) |
+| 1 | Valmiki (trad.): Ramayana (input by Muneo Tokunaga) [Khanda 2 and 3] | `sa_vAlmIki-rAmAyaNa-rev-2-3` | `tei_xml` | [Rāmāyaṇa, Kāṇḍas 2–3](epics/ramayana/Rāmāyaṇa,%20Kāṇḍas%202–3.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAlmIki-rAmAyaNa-rev-2-3.xml) |
 | 2 | Ramayana, Southern recension (input by Oliver Hellwig) | `sa_vAlmIki-rAmAyaNa-southern-2` | `tei_xml` | [Rāmāyaṇa-southern-2](epics/ramayana/Rāmāyaṇa-southern-2.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAlmIki-rAmAyaNa-southern-2.xml) |
 
 ---
 
 ## Purana
 
-Total: 22 texts. Folder: `purana/`
+Total: 24 texts. Folder: `purana/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -295,6 +334,7 @@ Total: 22 texts. Folder: `purana/`
 | 7 | Garuda-Purana (input by members of the Sansknet Project) | `sa_garuDapurANa` | `tei_xml` | [Garuḍapurāṇa](purana/Garuḍapurāṇa.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_garuDapurANa.xml) |
 | 8 | Kurma-Purana (input by members of the Sansknet Project) | `sa_kUrmapurANa` | `tei_xml` | [Kūrmapurāṇa](purana/Kūrmapurāṇa.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kUrmapurANa.xml) |
 | 9 | Linga-Purana (input by members of the Sansknet Project) | `sa_liGgapurANa1-108` | `tei_xml` | [Liṅgapurāṇa, 1-108](purana/Liṅgapurāṇa,%201-108.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_liGgapurANa1-108.xml) |
+| 9 | Linga-Purana (input by members of the Sansknet Project) [sa_liGgapurANa2] | `sa_liGgapurANa2` | `tei_xml` | *(not available)* | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_liGgapurANa2.xml) |
 | 10 | Markandeya-Purana (input by members of the Sansknet Project) | `sa_mArkaNDeyapurANa1-93` | `tei_xml` | [Mārkaṇḍeyapurāṇa, 1-93](purana/Mārkaṇḍeyapurāṇa,%201-93.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mArkaNDeyapurANa1-93.xml) |
 | 11 | Matsya-Purana, Adhy. 1-176 (input by Oliver Hellwig) | `sa_matsyapurANa1-176` | `tei_xml` | [Matsyapurāṇa, 1-176](purana/Matsyapurāṇa,%201-176.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_matsyapurANa1-176.xml) |
 | 12 | Narada-Purana (input by members of the Sansknet Project) | `sa_nAradapurANa` | `tei_xml` | [Nāradapurāṇa (or Nāradīyapurāṇa)](purana/Nāradapurāṇa%20(or%20Nāradīyapurāṇa).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAradapurANa.xml) |
@@ -303,6 +343,7 @@ Total: 22 texts. Folder: `purana/`
 | 15 | Skanda-Purana (input by R. Adriaensen, H.T. Bakker and H. Isaacson) | `sa_skandapurANa1-31` | `tei_xml` | *(not available)* | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_skandapurANa1-31.xml) |
 | 16 | Skanda-Purana, Revakhanda (input by Jürgen Neuss) | `sa_skandapurANa-revAkhaNDa-rks` | `tei_xml` | [Skandapurāṇa_ Revākhaṇḍa (RKS)](purana/Skandapurāṇa_%20Revākhaṇḍa%20(RKS).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_skandapurANa-revAkhaNDa-rks.xml) |
 | 17 | Vamana-Purana (input by members of the Sansknet project) | `sa_vAmanapurANa1-69` | `tei_xml` | [Vāmanapurāṇa, 1-69](purana/Vāmanapurāṇa,%201-69.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmanapurANa1-69.xml) |
+| 17 | Vamana-Purana (input by members of the Sansknet project) [sa_vAmanapurANasaromAhAtmya] | `sa_vAmanapurANasaromAhAtmya` | `tei_xml` | [Vāmanapurāṇa, Saromāhātmya](purana/Vāmanapurāṇa,%20Saromāhātmya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmanapurANasaromAhAtmya.xml) |
 | 18 | Vayu-Purana, Revakhanda [wrongly incorporated into the Skanda-Purana] (input by Jürgen Neuss) | `sa_revAkhANDa-of-the-vAyupurANa-rkv` | `tei_xml` | [Revākhāṇḍa of the Vāyupurāṇa (RKV)](purana/Revākhāṇḍa%20of%20the%20Vāyupurāṇa%20(RKV).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_revAkhANDa-of-the-vAyupurANa-rkv.xml) |
 | 19 | Visnudharmottara-Purana, Adhy. 2,127: Atharvavidhikathana [ = Atharvavidhana] (input by Shilpa Sumant) | `sa_viSNudharmottarapurANa-2` | `tei_xml` | *(not available)* | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNudharmottarapurANa-2.xml) |
 | 20 | Visnudharmottara-Purana, Adhy. 3,343-353 (input by Reinhold Grünendahl) | `sa_viSNudharmottarapurANa3` | `tei_xml` | *(not available)* | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNudharmottarapurANa3.xml) |
@@ -350,7 +391,7 @@ Total: 28 texts. Folder: `religious-literature/vaisnava/`
 
 ## Religious Literature / Saiva
 
-Total: 31 texts. Folder: `religious-literature/saiva/`
+Total: 35 texts. Folder: `religious-literature/saiva/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -361,6 +402,8 @@ Total: 31 texts. Folder: `religious-literature/saiva/`
 | 5 | Devikalottara-Agama [Devikalottaragama] (input by Dominic Goodall) | `sa_devIkAlottarAgama` | `tei_xml` | [Devīkālottarāgama](religious-literature/saiva/Devīkālottarāgama.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_devIkAlottarAgama.xml) |
 | 6 | Goraksanatha ( = Gorakhnath): Amaraughasasana, with commentary (input by Oliver Hellwig) | `sa_gorakSanAtha-AmaraughazAsana-comm` | `tei_xml` | [Āmaraughaśāsana](religious-literature/saiva/Āmaraughaśāsana.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gorakSanAtha-AmaraughazAsana-comm.xml) |
 | 7 | Goraksanatha ( = Gorakhnath): Goraksasataka, 2 versions! (input by …) | `sa_gorakSanAtha-gorakSazataka` | `tei_xml` | [Gorakṣaśataka](religious-literature/saiva/Gorakṣaśataka.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gorakSanAtha-gorakSazataka.xml) |
+| 7 | Goraksanatha ( = Gorakhnath): Goraksasataka, 2 versions! (input by …) [Based on ed. by G. W. Briggs] | `sa_gorakSazataka-alt` | `tei_xml` | [Gorakṣaśataka (Briggs edition)](religious-literature/saiva/Gorakṣaśataka%20(Briggs%20edition).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gorakSazataka-alt.xml) |
+| 7 | Goraksanatha ( = Gorakhnath): Goraksasataka, 2 versions! (input by …) [gorst_iu.htm] | `gorst_iu` | `legacy_htm` | [Goraksasataka, pada index](religious-literature/saiva/Goraksasataka,%20pada%20index.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/saiva/gorst_iu.htm) |
 | 8 | Jnanasambhu: Sivapujastava (input by Dominic Goodall) | `sa_jJAnazambhu-zivapUjAstava` | `tei_xml` | [Śivapūjāstava](religious-literature/saiva/Śivapūjāstava.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jJAnazambhu-zivapUjAstava.xml) |
 | 9 | Karatoyamahatmya (input by Arlo Griffiths) | `sa_karatoyAmAhAtmya` | `tei_xml` | [Karatoyāmāhātmya](religious-literature/saiva/Karatoyāmāhātmya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_karatoyAmAhAtmya.xml) |
 | 10 | Kalhana: Ardhanarisvarastotra (input by Walter Slaje) | `sa_kalhaNa-ardhanarIzvarastotra` | `tei_xml` | [Ardhanarīśvarastotra](religious-literature/saiva/Ardhanarīśvarastotra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kalhaNa-ardhanarIzvarastotra.xml) |
@@ -369,6 +412,8 @@ Total: 31 texts. Folder: `religious-literature/saiva/`
 | 13 | Malinivijayottaratantra (input by Somadeva Vasudeva) | `sa_mAlinIvijayottaratantra` | `tei_xml` | [Mālinīvijayottaratantra](religious-literature/saiva/Mālinīvijayottaratantra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mAlinIvijayottaratantra.xml) |
 | 14 | Matrkabhedatantra (input by Oliver Hellwig) | `sa_mAtRkAbhedatantra` | `tei_xml` | [Mātṛkābhedatantra](religious-literature/saiva/Mātṛkābhedatantra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mAtRkAbhedatantra.xml) |
 | 15 | Mrgendragama ( = Mrgendra-Tantra) | `sa_mRgendrAgama` | `tei_xml` | [Mṛgendrāgama (= Mrgendratantra)](religious-literature/saiva/Mṛgendrāgama%20(=%20Mrgendratantra).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mRgendrAgama.xml) |
+| 15 | Mrgendragama ( = Mrgendra-Tantra) [MrgT_1,1 - 1,7.23, with Narayanakantha's Vrtti (input by Oliver Hellwig] | `sa_mRgendrAgama1` | `tei_xml` | *(not available)* | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mRgendrAgama1.xml) |
+| 15 | Mrgendragama ( = Mrgendra-Tantra) [Pada index] | `mrgt14iu` | `legacy_htm` | [Mrgendragama, pada index](religious-literature/saiva/Mrgendragama,%20pada%20index.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/saiva/mrgt14iu.htm) |
 | 16 | Parasuramakalpasutra (input by Claudia Weber) | `sa_parazurAmakalpasUtra` | `tei_xml` | [Paraśurāmakalpasūtra (a digest of Śrīvidyā, as system of worship of the Divine Mother)](religious-literature/saiva/Paraśurāmakalpasūtra%20(a%20digest%20of%20Śrīvidyā,%20as%20system%20of%20worship%20of%20the%20Divine%20Mother).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_parazurAmakalpasUtra.xml) |
 | 17 | Pasupatasutra (input by Reinhold Grünendahl) | `sa_pAzupatasUtra` | `tei_xml` | [Pāśupatasūtra](religious-literature/saiva/Pāśupatasūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pAzupatasUtra.xml) |
 | 18 | Pasupatasutra with Kaundinya's Pancarthabhasya (input by Oliver Hellwig) | `sa_pAzupatasUtra-comm` | `tei_xml` | [Pāśupatasūtra with Kauṇḍinya's Pañcārthabhāṣya](religious-literature/saiva/Pāśupatasūtra%20with%20Kauṇḍinya's%20Pañcārthabhāṣya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pAzupatasUtra-comm.xml) |
@@ -390,7 +435,7 @@ Total: 31 texts. Folder: `religious-literature/saiva/`
 
 ## Religious Literature / Buddhist
 
-Total: 221 texts. Folder: `religious-literature/buddhist/`
+Total: 227 texts. Folder: `religious-literature/buddhist/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -407,6 +452,8 @@ Total: 221 texts. Folder: `religious-literature/buddhist/`
 | 11 | Ajitasenavyakarana (input by Klaus Wille) | `sa_ajitasenavyAkaraNa` | `tei_xml` | [Ajitasenavyākaraṇa_sa_ajitasenavyAkaraNa](religious-literature/buddhist/a/Ajitasenavyākaraṇa_sa_ajitasenavyAkaraNa.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ajitasenavyAkaraNa.xml) |
 | 12 | Ajitasenavyakarana [alternative version] (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_ajitasenavyAkaraNa-alt` | `tei_xml` | [Ajitasenavyākaraṇa_sa_ajitasenavyAkaraNa-alt](religious-literature/buddhist/a/Ajitasenavyākaraṇa_sa_ajitasenavyAkaraNa-alt.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ajitasenavyAkaraNa-alt.xml) |
 | 13 | Amoghapasahrdayasutra | `sa_amoghapAzahRdayasUtra-mz` | `tei_xml` | [Amoghapāśanāmahṛdayaṃ mahāyānasūtram](religious-literature/buddhist/a/Amoghapāśanāmahṛdayaṃ%20mahāyānasūtram.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra-mz.xml) |
+| 13 | Amoghapasahrdayasutra [Ed. Dhih (input by Klaus Wille] | `sa_amoghapAzahRdayasUtra` | `tei_xml` | [Amoghapāśahṛdayasūtra (Dhīḥ edition)](religious-literature/buddhist/a/Amoghapāśahṛdayasūtra%20(Dhīḥ%20edition).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra.xml) |
+| 13 | Amoghapasahrdayasutra [Ed. M.B. Shakya (input by members of the Sanskrit Buddhist Canon Input Project] | `sa_amoghapAzahRdayasUtra-alt` | `tei_xml` | [Amoghapāśahṛdayasūtra (Shakya edition)](religious-literature/buddhist/a/Amoghapāśahṛdayasūtra%20(Shakya%20edition).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra-alt.xml) |
 | 14 | Amrtakara: Catuhstavasamasartha (input by Klaus Wille) | `sa_amRtAkara-catuHstavasamAsArtha` | `tei_xml` | [Catuḥstavasamāsārtha](religious-literature/buddhist/c/Catuḥstavasamāsārtha.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amRtAkara-catuHstavasamAsArtha.xml) |
 | 15 | Anityatasutra (input by Klaus Wille) | `sa_anityatAsUtra` | `tei_xml` | [Anityatāsūtra](religious-literature/buddhist/a/Anityatāsūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_anityatAsUtra.xml) |
 | 16 | Aparimitayuhsutra (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_aparimitAyuHsUtra` | `tei_xml` | [Aparimitāyuḥsūtra](religious-literature/buddhist/a/Aparimitāyuḥsūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aparimitAyuHsUtra.xml) |
@@ -414,6 +461,7 @@ Total: 221 texts. Folder: `religious-literature/buddhist/`
 | 18 | Aryacaturdharmanirdesasutra (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_caturdharmanirdezasUtra` | `tei_xml` | [Caturdharmanirdeśasūtra](religious-literature/buddhist/c/Caturdharmanirdeśasūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_caturdharmanirdezasUtra.xml) |
 | 19 | Aryanityatasutra (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_AryAnityatAsUtra` | `tei_xml` | [Āryānityatāsūtra](religious-literature/buddhist/a/Āryānityatāsūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryAnityatAsUtra.xml) |
 | 20 | Aryasura: Jatakamala | `sa_AryazUra-jAtakamAlA` | `tei_xml` | [Jātakamālā_sa_AryazUra-jAtakamAlA](religious-literature/buddhist/j/Jātakamālā_sa_AryazUra-jAtakamAlA.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryazUra-jAtakamAlA.xml) |
+| 20 | Aryasura: Jatakamala [2. Ed. Hanisch, revised text 1-15 (input by Albrecht Hanisch, Mitsuyo Demoto] | `sa_AryazUra-jAtakamAlA-1-15` | `tei_xml` | [Jātakamālā 1-15](religious-literature/buddhist/j/Jātakamālā%201-15.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryazUra-jAtakamAlA-1-15.xml) |
 | 21 | Asanga: Mahayanasutralankara, with Vasubandhu's Bhasya (input by Jens Braarvig) | `sa_asaGga-mahAyAnasUtrAlaMkAra-comm` | `tei_xml` | [Mahāyānasūtrālaṃkāra with Vasubandhu's commentary (Bhāṣya) = Msa](religious-literature/buddhist/m/Mahāyānasūtrālaṃkāra%20with%20Vasubandhu's%20commentary%20(Bhāṣya)%20=%20Msa.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-mahAyAnasUtrAlaMkAra-comm.xml) |
 | 22 | Asanga: Mahayanasutralankara (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_asaGga-mahAyAnasUtrAlaMkAra` | `tei_xml` | [Mahāyānasūtrālaṃkāra](religious-literature/buddhist/m/Mahāyānasūtrālaṃkāra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-mahAyAnasUtrAlaMkAra.xml) |
 | 23 | Asanga: Sravakabhumi [based on Tokyo ed.] (input by Klaus Wille) | `sa_zrAvakabhUmi` | `tei_xml` | [Śrāvakabhūmi_sa_zrAvakabhUmi](religious-literature/buddhist/s/Śrāvakabhūmi_sa_zrAvakabhUmi.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zrAvakabhUmi.xml) |
@@ -443,7 +491,7 @@ Total: 221 texts. Folder: `religious-literature/buddhist/`
 | 47 | Dasabalasutra 1-4 (input by Jin-il Chung and Klaus Wille) | `sa_dazabalasUtra-1-4` | `tei_xml` | [Daśabalasūtra 1-4](religious-literature/buddhist/d/Daśabalasūtra%201-4.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dazabalasUtra-1-4.xml) |
 | 48 | Dasabhumikasutra (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_dazabhUmikasUtra` | `tei_xml` | [Daśabhūmikasūtra](religious-literature/buddhist/d/Daśabhūmikasūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dazabhUmikasUtra.xml) |
 | 49 | Dasasahasrika Prajnaparamita, chapter 1 and 2 translated from the Tibetan (input by Klaus Wille) | `sa_dazasAhasrikA-prajJApAramitA1-and-2-translated-from-tibetan` | `tei_xml` | [Daśasāhasrikā prajñāpāramitā, 1 and 2 translated from Tibetan](religious-literature/buddhist/d/Daśasāhasrikā%20prajñāpāramitā,%201%20and%202%20translated%20from%20Tibetan.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dazasAhasrikA-prajJApAramitA1-and-2-translated-from-tibetan.xml) |
-| 50 | Devatasutra (input by Klaus Wille) | `sa_devatAsUtra-and-alpadevatAsUtra` | `tei_xml` | [Devatāsūtra and Alpadevatāsūtra](religious-literature/buddhist/d/Devatāsūtra%20and%20Alpadevatāsūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_devatAsUtra-and-alpadevatAsUtra.xml) |
+| 50 | Devatasutra (input by Klaus Wille) | `sa_devatAsUtra-and-alpadevatAsUtra` | `tei_xml` | [Devatāsūtra](religious-literature/buddhist/d/Devatāsūtra.md), [Alpadevatāsūtra](religious-literature/buddhist/a/Alpadevatāsūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_devatAsUtra-and-alpadevatAsUtra.xml) |
 | 51 | Davuldena Jnanesvara Mahasthavira: Yasodharacarita (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_davuldeNa-jJAnezvara-mahAsthavira-yazodharAcarita` | `tei_xml` | [Yaśodharācarita](religious-literature/buddhist/y/Yaśodharācarita.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_davuldeNa-jJAnezvara-mahAsthavira-yazodharAcarita.xml) |
 | 52 | Patna Dharmapada (input by Tatsushi Tamai) | `sa_patna-dharmapada` | `tei_xml` | [Patna Dharmapada](religious-literature/buddhist/p/Patna%20Dharmapada.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_patna-dharmapada.xml) |
 | 53 | Dharmaskanda (input by Klaus Wille) | `sa_dharmaskandha` | `tei_xml` | [Dharmaskandha](religious-literature/buddhist/d/Dharmaskandha.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmaskandha.xml) |
@@ -547,6 +595,7 @@ Total: 221 texts. Folder: `religious-literature/buddhist/`
 | 151 | Pratimoksasutra [fragments] (input by Klaus Wille) | `sa_prAtimokSasUtrafragments` | `tei_xml` | [Prātimokṣasūtra, fragments](religious-literature/buddhist/p/Prātimokṣasūtra,%20fragments.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prAtimokSasUtrafragments.xml) |
 | 152 | Pratisarakalpadharani (input by Klaus Wille) | `sa_pratisarAkalpadhAraNI` | `tei_xml` | [Pratisarākalpadhāraṇī](religious-literature/buddhist/p/Pratisarākalpadhāraṇī.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratisarAkalpadhAraNI.xml) |
 | 153 | Pratityasamutpadavibhangasutra | `sa_pratItyasamutpAdavibhaGgasUtra` | `tei_xml` | [Pratītyasamutpādavibhaṅgasūtra](religious-literature/buddhist/p/Pratītyasamutpādavibhaṅgasūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdavibhaGgasUtra.xml) |
+| 153 | Pratityasamutpadavibhangasutra [Edition Vaidya, as "Pratityasamutpadadivibhanganirdesasutra" (input by members of the Sanskrit Buddhist Canon Input Project] | `sa_pratItyasamutpAdAdivibhaGganirdezasUtra` | `tei_xml` | [Pratītyasamutpādādivibhaṅganirdeśasūtra](religious-literature/buddhist/p/Pratītyasamutpādādivibhaṅganirdeśasūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdAdivibhaGganirdezasUtra.xml) |
 | 154 | Pratityasamutpadamahayanasutra (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_pratItyasamutpAdamahAyAnasUtra` | `tei_xml` | [Pratītyasamutpādamahāyānasūtra](religious-literature/buddhist/p/Pratītyasamutpādamahāyānasūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdamahAyAnasUtra.xml) |
 | 155 | Pravaranavastu [ = Vinayavastu, 3] (input by Jin-il Chung & Klaus Wille) | `sa_pravAraNAvastu` | `tei_xml` | [Pravāraṇāvastu](religious-literature/buddhist/p/Pravāraṇāvastu.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pravAraNAvastu.xml) |
 | 156 | Pravrajyavastu [ = Vinayavastu, 1] (input by Klaus Wille) | `sa_pravrajyAvastu` | `tei_xml` | [Pravrajyāvastu](religious-literature/buddhist/p/Pravrajyāvastu.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pravrajyAvastu.xml) |
@@ -586,7 +635,9 @@ Total: 221 texts. Folder: `religious-literature/buddhist/`
 | 190 | Stupalaksanakarikavivecana (input by Klaus Wille) | `sa_stUpalakSaNakArikAvivecana` | `tei_xml` | [Stūpalakṣaṇakārikāvivecana](religious-literature/buddhist/s/Stūpalakṣaṇakārikāvivecana.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_stUpalakSaNakArikAvivecana.xml) |
 | 191 | Subhasitaratnakarandakatha (input by Klaus Wille) | `sa_subhASitaratnakaraNDakathA` | `tei_xml` | [Subhāṣitaratnakaraṇḍakathā](religious-literature/buddhist/s/Subhāṣitaratnakaraṇḍakathā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_subhASitaratnakaraNDakathA.xml) |
 | 192 | Sukhavativyuha (input by Yoshimichi Fujita) | `sa_smaller-sukhAvatIvyUha` | `tei_xml` | [Smaller Sukhāvatīvyūha](religious-literature/buddhist/s/Smaller%20Sukhāvatīvyūha.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_smaller-sukhAvatIvyUha.xml) |
+| 192 | Sukhavativyuha (input by Yoshimichi Fujita) [sa_sukhAvatIvyUha] | `sa_sukhAvatIvyUha` | `tei_xml` | [Sukhāvatīvyūha](religious-literature/buddhist/s/Sukhāvatīvyūha.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sukhAvatIvyUha.xml) |
 | 193 | Sukhavativyuha [alternative version] (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_sukhAvatIvyUhasaMkSiptamAtRkA` | `tei_xml` | [Sukhāvatīvyūha, saṃkṣiptamātṛkā](religious-literature/buddhist/s/Sukhāvatīvyūha,%20saṃkṣiptamātṛkā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sukhAvatIvyUhasaMkSiptamAtRkA.xml) |
+| 193 | Sukhavativyuha [alternative version] (input by members of the Sanskrit Buddhist Canon Input Project) [sa_sukhAvatIvyUhavistaramAtRkA] | `sa_sukhAvatIvyUhavistaramAtRkA` | `tei_xml` | [Sukhāvatīvyūha, vistaramātṛkā](religious-literature/buddhist/s/Sukhāvatīvyūha,%20vistaramātṛkā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sukhAvatIvyUhavistaramAtRkA.xml) |
 | 194 | Sumagadha-Avadana (input by Klaus Wille) | `sa_sumAgadhAvadAna` | `tei_xml` | [Sumāgadhāvadāna](religious-literature/buddhist/s/Sumāgadhāvadāna.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sumAgadhAvadAna.xml) |
 | 195 | Suvarnaprabhasasutra [ = Suvarnabhasottamasutra] (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_suvarNaprabhAsasUtra` | `tei_xml` | [Suvarṇaprabhāsasūtra](religious-literature/buddhist/s/Suvarṇaprabhāsasūtra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_suvarNaprabhAsasUtra.xml) |
 | 196 | Suvarnavarnavadana (input by Jens Braarvig) | `sa_suvarNavarNAvadAna` | `tei_xml` | [Suvarṇavarṇāvadāna](religious-literature/buddhist/s/Suvarṇavarṇāvadāna.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_suvarNavarNAvadAna.xml) |
@@ -690,7 +741,7 @@ Total: 4 texts. Folder: `poetry/chandas/`
 
 ## Poetry / Kavya
 
-Total: 56 texts. Folder: `poetry/kavya/`
+Total: 57 texts. Folder: `poetry/kavya/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -704,6 +755,7 @@ Total: 56 texts. Folder: `poetry/kavya/`
 | 8 | Asvaghosa: Saundarananda-mahakavya (input by N.N.) | `sa_azvaghoSa-saundarAnanda-edmatsunami` | `tei_xml` | [Saundarānanda_sa_azvaghoSa-saundarAnanda-edmatsunami](poetry/kavya/Saundarānanda_sa_azvaghoSa-saundarAnanda-edmatsunami.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_azvaghoSa-saundarAnanda-edmatsunami.xml) |
 | 9 | Asvaghosa: Saundarananda-mahakavya [alternative version] (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_azvaghoSa-saundarAnanda` | `tei_xml` | [Saundarānanda_sa_azvaghoSa-saundarAnanda](poetry/kavya/Saundarānanda_sa_azvaghoSa-saundarAnanda.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_azvaghoSa-saundarAnanda.xml) |
 | 10 | Bana: Harsacarita | `sa_bANa-harSacarita` | `tei_xml` | [Harṣacarita](poetry/kavya/Harṣacarita.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bANa-harSacarita.xml) |
+| 10 | Bana: Harsacarita [Ucchvasas 1-4, 6-8 (input by members of the Sansknet Project] | `sa_bANa-harSacaritapariziSTa` | `tei_xml` | [Harṣacarita, Pariśiṣṭa](poetry/kavya/Harṣacarita,%20Pariśiṣṭa.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bANa-harSacaritapariziSTa.xml) |
 | 11 | Bana: Kadambari, Purvabhaga [partly] (input by members of the Sansknet Project) | `sa_bANa-kAdambarI-1` | `tei_xml` | *(not available)* | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bANa-kAdambarI-1.xml) |
 | 12 | Bhallata: Bhallatasataka (input by Somadeva Vasudeva) | `sa_bhallaTa-bhallaTazataka` | `tei_xml` | [Bhallaṭaśataka](poetry/kavya/Bhallaṭaśataka.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhallaTa-bhallaTazataka.xml) |
 | 13 | Bharavi: Kiratarjuniya (input by Harunaga Isaacson) | `sa_bhAravi-kirAtArjunIya` | `tei_xml` | [Kirātārjunīya](poetry/kavya/Kirātārjunīya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhAravi-kirAtArjunIya.xml) |
@@ -914,7 +966,7 @@ Total: 3 texts. Folder: `sastra/philosophy/dvaita-vedanta/`
 
 ## Sastra / Philosophy / Visistadvaita-Vedanta
 
-Total: 8 texts. Folder: `sastra/philosophy/visistadvaita-vedanta/`
+Total: 10 texts. Folder: `sastra/philosophy/visistadvaita-vedanta/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -926,16 +978,19 @@ Total: 8 texts. Folder: `sastra/philosophy/visistadvaita-vedanta/`
 | 6 | Yamuna: Samvitsiddhi (input by Somadeva Vasudeva) | `sa_yAmuna-saMvitsiddhi` | `tei_xml` | [Saṃvitsiddhi_sa_yAmuna-saMvitsiddhi](sastra/philosophy/visistadvaita-vedanta/Saṃvitsiddhi_sa_yAmuna-saMvitsiddhi.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAmuna-saMvitsiddhi.xml) |
 | 7 | Yamuna: Samvitsiddhi (alternative version; input by Sadanori Ishitobi) | `sa_yAmuna-saMvitsiddhi-alt` | `tei_xml` | [Saṃvitsiddhi_sa_yAmuna-saMvitsiddhi-alt](sastra/philosophy/visistadvaita-vedanta/Saṃvitsiddhi_sa_yAmuna-saMvitsiddhi-alt.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAmuna-saMvitsiddhi-alt.xml) |
 | 8 | Yamuna: Siddhitraya, with commentary (input by members of the Sansknet project) | `sa_yAmuna-Atmasiddhi` | `tei_xml` | [Ātmasiddhi](sastra/philosophy/visistadvaita-vedanta/Ātmasiddhi.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAmuna-Atmasiddhi.xml) |
+| 8 | Yamuna: Siddhitraya, with commentary (input by members of the Sansknet project) [sa_yAmuna-Izvarasiddhi-alt] | `sa_yAmuna-Izvarasiddhi-alt` | `tei_xml` | [Īśvarasiddhi with commentary](sastra/philosophy/visistadvaita-vedanta/Īśvarasiddhi%20with%20commentary.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAmuna-Izvarasiddhi-alt.xml) |
+| 8 | Yamuna: Siddhitraya, with commentary (input by members of the Sansknet project) [sa_yAmuna-saMvitsiddhi-comm] | `sa_yAmuna-saMvitsiddhi-comm` | `tei_xml` | [Saṃvitsiddhi with commentary](sastra/philosophy/visistadvaita-vedanta/Saṃvitsiddhi%20with%20commentary.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAmuna-saMvitsiddhi-comm.xml) |
 
 ---
 
 ## Sastra / Philosophy / Advaita
 
-Total: 1 texts. Folder: `sastra/philosophy/advaita/`
+Total: 2 texts. Folder: `sastra/philosophy/advaita/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
 | 1 | Moksopaya [ = "Yogavasistha"] | `sa_mokSopAya` | `tei_xml` | [Mokṣopāya](sastra/philosophy/advaita/Mokṣopāya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mokSopAya.xml) |
+| 1 | Moksopaya [ = "Yogavasistha"] [Mula-Text with Bhaskarakantha's Tika, Prakaranas 1-4 (input by Walter Slaje] | `sa_bhAskarakaNTha-mokSopAyaTIkA` | `tei_xml` | [Mokṣopāyaṭīkā](sastra/philosophy/advaita/Mokṣopāyaṭīkā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhAskarakaNTha-mokSopAyaTIkA.xml) |
 
 ---
 
@@ -1057,7 +1112,7 @@ Total: 30 texts. Folder: `sastra/philosophy/saiva/`
 
 ## Sastra / Philosophy / Buddhist
 
-Total: 126 texts. Folder: `sastra/philosophy/buddhist/`
+Total: 131 texts. Folder: `sastra/philosophy/buddhist/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -1083,14 +1138,18 @@ Total: 126 texts. Folder: `sastra/philosophy/buddhist/`
 | 20 | Candrakirti: Prasannapada [or Madhyamakasastravrtti] (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_candrakIrti-prasannapada` | `tei_xml` | [Prasannapada](sastra/philosophy/buddhist/p/Prasannapada.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_candrakIrti-prasannapada.xml) |
 | 21 | Candrakirti: Bodhisattvayogacaracatuhsatakatika (input by Klaus Wille) | `sa_candrakIrti-bodhisattvayogAcAracatuHzatakaTIkA` | `tei_xml` | [Bodhisattvayogācāracatuḥśatakaṭīkā](sastra/philosophy/buddhist/b/Bodhisattvayogācāracatuḥśatakaṭīkā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_candrakIrti-bodhisattvayogAcAracatuHzatakaTIkA.xml) |
 | 22 | Dharmakirti: Hetubindu | `sa_dharmakIrti-hetubindu-edsteinkellner` | `tei_xml` | [Hetubindu](sastra/philosophy/buddhist/h/Hetubindu.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-hetubindu-edsteinkellner.xml) |
+| 22 | Dharmakirti: Hetubindu [Sastra, 71] | `sa_dharmakIrti-hetubindu` | `tei_xml` | [Hetubindu (Gokhale edition)](sastra/philosophy/buddhist/h/Hetubindu%20(Gokhale%20edition).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-hetubindu.xml) |
 | 23 | Dharmakirti: Nyayabindu | `sa_dharmakIrti-nyAyabindu` | `tei_xml` | [Nyāyabindu](sastra/philosophy/buddhist/n/Nyāyabindu.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabindu.xml) |
+| 23 | Dharmakirti: Nyayabindu [sa_dharmakIrti-nyAyabinduprakaraNakArikA] | `sa_dharmakIrti-nyAyabinduprakaraNakArikA` | `tei_xml` | [Nyāyabinduprakaraṇakārikā](sastra/philosophy/buddhist/n/Nyāyabinduprakaraṇakārikā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabinduprakaraNakArikA.xml) |
 | 24 | Dharmakirti: Nyayabinduprakarana (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_dharmakIrti-nyAyabinduprakaraNa-comm` | `tei_xml` | [Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā](sastra/philosophy/buddhist/n/Nyāyabinduprakaraṇa%20with%20Vinītadeva's%20Nyāyabinduvistaraṭīkā%20(Śiṣyahita)%20and%20Dharmottara's%20Nyāyabinduṭīkā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabinduprakaraNa-comm.xml) |
 | 25 | Dharmakirti: Pramanavarttikakarika (input by Motoi Ono) | `sa_dharmakIrti-pramANavArttikakArikA` | `tei_xml` | [Pramāṇavārttikakārikā (without the svārthānumāna-chapter)](sastra/philosophy/buddhist/p/Pramāṇavārttikakārikā%20(without%20the%20svārthānumāna-chapter).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-pramANavArttikakArikA.xml) |
 | 26 | Dharmakirti: Pramanavarttikasvavrtti (input by Motoi Ono) | `sa_dharmakIrti-pramANavArttisvavRtti` | `tei_xml` | [Pramāṇavārttisvavṛtti](sastra/philosophy/buddhist/p/Pramāṇavārttisvavṛtti.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-pramANavArttisvavRtti.xml) |
 | 27 | Dharmakirti: Pramanaviniscaya (fragment) (input by Klaus Wille) | `sa_dharmakIrti-pramANavinizcaya-fragment` | `tei_xml` | [Pramāṇaviniścaya-fragment](sastra/philosophy/buddhist/p/Pramāṇaviniścaya-fragment.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-pramANavinizcaya-fragment.xml) |
 | 28 | Dharmakirti: Sambandhapariksa, with Prabhacandra's commentary | `sa_dharmakIrti-subandhaparIkSA-1-25` | `tei_xml` | [Subandhaparīkṣā 1-25](sastra/philosophy/buddhist/s/Subandhaparīkṣā%201-25.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-subandhaparIkSA-1-25.xml) |
+| 28 | Dharmakirti: Sambandhapariksa, with Prabhacandra's commentary [Sastra, 63] | `sa_dharmakIrti-saMbandhaparIkSA-comm` | `tei_xml` | [Sambandhaparīkṣā with Prabhācandra's commentary](sastra/philosophy/buddhist/s/Sambandhaparīkṣā%20with%20Prabhācandra's%20commentary.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-saMbandhaparIkSA-comm.xml) |
 | 29 | Dharmakirti: Samtanantarasiddhi (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_dharmakIrti-saMtAnAntarasiddhi` | `tei_xml` | [Saṃtānāntarasiddhi](sastra/philosophy/buddhist/s/Saṃtānāntarasiddhi.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-saMtAnAntarasiddhi.xml) |
 | 30 | Dharmakirti: Vadanyaya | `sa_dharmakIrti-vAdanyAya` | `tei_xml` | [Vādanyāya](sastra/philosophy/buddhist/v/Vādanyāya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-vAdanyAya.xml) |
+| 30 | Dharmakirti: Vadanyaya [Sastra, 64] | `sa_dharmakIrti-vAdanyAya-alt` | `tei_xml` | [Vādanyāya (Gokhale edition)](sastra/philosophy/buddhist/v/Vādanyāya%20(Gokhale%20edition).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-vAdanyAya-alt.xml) |
 | 31 | Dharmasamuccaya (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_dharmasamuccaya` | `tei_xml` | [Dharmasamuccaya](sastra/philosophy/buddhist/d/Dharmasamuccaya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmasamuccaya.xml) |
 | 32 | Dignaga [ = Dinnaga]: Prajnaparamitapindartha (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_dignAga-prajJApAramitApiNDArtha` | `tei_xml` | [Prajñāpāramitāpiṇḍārtha](sastra/philosophy/buddhist/p/Prajñāpāramitāpiṇḍārtha.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dignAga-prajJApAramitApiNDArtha.xml) |
 | 33 | Dignaga [ = Dinnaga]: Yogavatara (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_dignAga-yogAvatAra` | `tei_xml` | [Yogāvatāra](sastra/philosophy/buddhist/y/Yogāvatāra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dignAga-yogAvatAra.xml) |
@@ -1161,6 +1220,7 @@ Total: 126 texts. Folder: `sastra/philosophy/buddhist/`
 | 98 | Santideva: Bodhicaryavatara (input by Richard Mahoney) | `sa_zAntideva-bodhicaryAvatAra` | `tei_xml` | [Bodhicaryāvatāra_sa_zAntideva-bodhicaryAvatAra](sastra/philosophy/buddhist/b/Bodhicaryāvatāra_sa_zAntideva-bodhicaryAvatAra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zAntideva-bodhicaryAvatAra.xml) |
 | 99 | Santideva: Bodhicaryavatara [alternative version] (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_zAntideva-bodhicaryAvatAra-alt` | `tei_xml` | [Bodhicaryāvatāra_sa_zAntideva-bodhicaryAvatAra-alt](sastra/philosophy/buddhist/b/Bodhicaryāvatāra_sa_zAntideva-bodhicaryAvatAra-alt.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zAntideva-bodhicaryAvatAra-alt.xml) |
 | 100 | Santideva: Siksasamuccaya (input by Mirek Rozehnahl and Jens Braarvig) | `sa_zAntideva-zikSAsamuccaya` | `tei_xml` | [Śikṣāsamuccaya](sastra/philosophy/buddhist/s/Śikṣāsamuccaya.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zAntideva-zikSAsamuccaya.xml) |
+| 100 | Santideva: Siksasamuccaya (input by Mirek Rozehnahl and Jens Braarvig) [Old version] | `sa_zAntideva-zikSAsamuccaya-alt` | `tei_xml` | [Śikṣāsamuccaya (old version)](sastra/philosophy/buddhist/s/Śikṣāsamuccaya%20(old%20version).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zAntideva-zikSAsamuccaya-alt.xml) |
 | 101 | Siksasamuccayakarika (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_zikSAsamuccayakArikA` | `tei_xml` | [Śikṣāsamuccayakārikā](sastra/philosophy/buddhist/s/Śikṣāsamuccayakārikā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zikSAsamuccayakArikA.xml) |
 | 102 | Sunyasamadhipada: Tattvajnanasamsiddhi (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi` | `tei_xml` | [Tattvajñānasaṃsiddhi](sastra/philosophy/buddhist/t/Tattvajñānasaṃsiddhi.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi.xml) |
 | 103 | Tarkabhasa (input by members of the Sanskrit Buddhist Canon Input Project) | `sa_tarkabhASA` | `tei_xml` | [Tarkabhāṣā](sastra/philosophy/buddhist/t/Tarkabhāṣā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_tarkabhASA.xml) |
@@ -1218,7 +1278,7 @@ Total: 6 texts. Folder: `sastra/dharmasastra/sutra/`
 
 ## Sastra / Dharmasastra / Smrti
 
-Total: 9 texts. Folder: `sastra/dharmasastra/smrti/`
+Total: 12 texts. Folder: `sastra/dharmasastra/smrti/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -1231,6 +1291,9 @@ Total: 9 texts. Folder: `sastra/dharmasastra/smrti/`
 | 7 | Visnu-Smrti (input by I. Shima, collated by T. Hayashi) | `sa_viSNusmRti` | `tei_xml` | [Viṣṇusmṛti](sastra/dharmasastra/smrti/Viṣṇusmṛti.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml) |
 | 8 | Yajnavalkya-Smrti (input by Muneo Tokunaga, checked by Yasuke Ikari) | `sa_yAjJavalkyasmRti` | `tei_xml` | [Yājñavalkyasmṛti](sastra/dharmasastra/smrti/Yājñavalkyasmṛti.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAjJavalkyasmRti.xml) |
 | 9 | Yama-Smrti (input by Jürgen Neuss) | `sa_yamasmRti-78v` | `tei_xml` | [Yamasmṛti (78-verse version)](sastra/dharmasastra/smrti/Yamasmṛti%20(78-verse%20version).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yamasmRti-78v.xml) |
+| 9 | Yama-Smrti (input by Jürgen Neuss) [99-verse version = Laghuyamasmrti] | `sa_yamasmRti-99v` | `tei_xml` | [Laghuyamasmṛti (Yamasmṛti, 99-verse version)](sastra/dharmasastra/smrti/Laghuyamasmṛti%20(Yamasmṛti,%2099-verse%20version).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yamasmRti-99v.xml) |
+| 9 | Yama-Smrti (input by Jürgen Neuss) [182-verse version = Brhadyamasmrti] | `sa_yamasmRti-182v` | `tei_xml` | [Bṛhadyamasmṛti (Yamasmṛti, 182-verse version)](sastra/dharmasastra/smrti/Bṛhadyamasmṛti%20(Yamasmṛti,%20182-verse%20version).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yamasmRti-182v.xml) |
+| 9 | Yama-Smrti (input by Jürgen Neuss) [South Indian recension] | `sa_yamasmRti-s` | `tei_xml` | [Yamasmṛti (South Indian recension)](sastra/dharmasastra/smrti/Yamasmṛti%20(South%20Indian%20recension).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yamasmRti-s.xml) |
 
 ---
 
@@ -1301,7 +1364,7 @@ Total: 21 texts. Folder: `sastra/ayurveda-alchemy-etc/`
 
 ## Sastra / Astrology, astronomy, mathematics
 
-Total: 12 texts. Folder: `sastra/astrology-astronomy-mathematics/`
+Total: 13 texts. Folder: `sastra/astrology-astronomy-mathematics/`
 
 | # | Title | GRETIL ID | Type | Markdown Link | Source |
 |---|---|---|---|---|---|
@@ -1317,6 +1380,7 @@ Total: 12 texts. Folder: `sastra/astrology-astronomy-mathematics/`
 | 10 | Varahamihira: Tikanikayatra (input by Mizue Sugita) | `sa_varAhamihira-tikanikayAtra` | `tei_xml` | [Tikanikayātra](sastra/astrology-astronomy-mathematics/Tikanikayātra.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_varAhamihira-tikanikayAtra.xml) |
 | 11 | Varahamihira: Vivahapatala (input by Mizue Sugita) | `sa_varAhamihira-vivAhapaTala` | `tei_xml` | [Vivāhapaṭala](sastra/astrology-astronomy-mathematics/Vivāhapaṭala.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_varAhamihira-vivAhapaTala.xml) |
 | 12 | Varahamihira: Yogayatra (input by Mizue Sugita) | `sa_varAhamihira-yogayAtrA-edpingree` | `tei_xml` | [Yogayātrā](sastra/astrology-astronomy-mathematics/Yogayātrā.md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_varAhamihira-yogayAtrA-edpingree.xml) |
+| 12 | Varahamihira: Yogayatra (input by Mizue Sugita) [sa_varAhamihira-yogayAtrA-edjha] | `sa_varAhamihira-yogayAtrA-edjha` | `tei_xml` | [Yogayātrā (Jha edition)](sastra/astrology-astronomy-mathematics/Yogayātrā%20(Jha%20edition).md) | [Source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_varAhamihira-yogayAtrA-edjha.xml) |
 
 ---
 

@@ -1,6 +1,13 @@
 {
- "comment": "Corrections to what GRETIL's header says of a text, and notes on what a file holds, by GRETIL id. 'set' replaces a front matter field (an empty value removes it), 'replace' changes part of one ([old, new] pairs), 'evidence' says why. Damaged characters in the text itself are repaired by the tables in src/gretil/profiles.py.",
+ "comment": "Corrections to what GRETIL's header says of a text, and notes on what a file holds, by GRETIL id. 'set' replaces a front matter field (an empty value removes it), 'replace' changes part of one ([old, new] pairs), 'omit' says why a file of the manifest is no text and gets no Markdown file, 'split' makes a file of each work that one source file holds ('heading' is the line that opens it), 'evidence' says why. Damaged characters in the text itself are repaired by the tables in src/gretil/profiles.py.",
  "texts": {
+  "sa_devatAsUtra-and-alpadevatAsUtra": {
+   "split": [
+    {"id": "sa_devatAsUtra", "title": "Devatāsūtra", "heading": "Devatāsūtra"},
+    {"id": "sa_alpadevatAsUtra", "title": "Alpadevatāsūtra", "heading": "Alpadevatāsūtra = Ads"}
+   ],
+   "evidence": "GRETIL's file holds two sūtras, each in a division of its own."
+  },
   "sa_vinayasUtra": {
    "set": {"content_note": "In GRETIL's file the divisions of vastus 3–17 are empty and their text stands outside them, so only 'Vastu 1' and 'Vastu 2' appear as division headings; each later vastu opens with its own heading. Headings reading only 'Chapter' and a number are GRETIL's chapter divisions."},
    "evidence": "The TEI file closes each div type=\"vastu\" from the third on before its chapters."
@@ -100,6 +107,102 @@
   "sa_mahAmaNivipulavimAnavizvasupratiSThitaguhyaparamarahasyakalparAjadhAraNI": {
    "set": {"content_note": "The opening of the chapter on the painted image (paṭavidhāna) stands twice, as in GRETIL's file."},
    "evidence": "Two successive paragraphs of the TEI file begin alike."
+  },
+  "mahabharata": {
+   "omit": "A page of frames and a script (a trial interface, “The Mahabharata Online”): it holds no text.",
+   "evidence": "The file is a frameset that points to pages b01/… elsewhere on the server."
+  },
+  "bhagvg_u": {
+   "set": {"title": "Bhagavadgita (old version)"},
+   "evidence": "GRETIL's index lists the file as 'old version'."
+  },
+  "mbh_03_u": {
+   "set": {"content_note": "Appendix 21A is not included."},
+   "evidence": "GRETIL's header."
+  },
+  "sb_02_u": {
+   "set": {"content_note": "The original encoding of this e-text emulates Nagari script, so word boundaries are not always spaced."},
+   "evidence": "GRETIL's header."
+  },
+  "sb_13_u": {
+   "set": {"content_note": "Signs such as >, ! and \\ stand in GRETIL's file where characters were damaged; they are left as they are."},
+   "evidence": "Same signs in the source page."
+  },
+  "sb_14_u": {
+   "set": {"content_note": "Signs such as >, : and = stand in GRETIL's file where characters were damaged; they are left as they are. The header of an e-mail that stood inside the text of 14.3.2.28 is taken out."},
+   "evidence": "Same signs in the source page."
+  },
+  "avs_acu": {
+   "set": {"content_note": "Accented text. The numbering of books 11–20 follows the edition of Roth and Whitney; numbers in square brackets follow Vishva Bandhu's edition (Hoshiarpur 1960–1964)."},
+   "evidence": "GRETIL's header."
+  },
+  "gorst_iu": {
+   "set": {"content_note": "A combined index of the verse quarters (pādas) of GRETIL's two versions of the Gorakṣaśataka."},
+   "evidence": "GRETIL's header."
+  },
+  "mrgt14iu": {
+   "set": {"content_note": "An index of the verse quarters (pādas) of GRETIL's mūla text of pādas 1, 3 and 4. The text is not proofread."},
+   "evidence": "GRETIL's header."
+  },
+  "hv_cumiu": {
+   "set": {"content_note": "A cumulative index of the verse quarters (pādas) of the constituted text, the *-passages and Appendix I with its **-passages."},
+   "evidence": "GRETIL's header."
+  },
+  "sa_amoghapAzahRdayasUtra": {
+   "set": {"title": "Amoghapāśahṛdayasūtra (Dhīḥ edition)"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_amoghapAzahRdayasUtra-alt": {
+   "set": {"title": "Amoghapāśahṛdayasūtra (Shakya edition)"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_dharmakIrti-hetubindu": {
+   "set": {"title": "Hetubindu (Gokhale edition)"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_dharmakIrti-vAdanyAya-alt": {
+   "set": {"title": "Vādanyāya (Gokhale edition)"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_zAntideva-zikSAsamuccaya-alt": {
+   "set": {"title": "Śikṣāsamuccaya (old version)"},
+   "evidence": "GRETIL's index lists the file as 'Old version'."
+  },
+  "sa_varAhamihira-yogayAtrA-edjha": {
+   "set": {"title": "Yogayātrā (Jha edition)"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_gorakSazataka-alt": {
+   "set": {"title": "Gorakṣaśataka (Briggs edition)", "author": "Gorakṣanātha (= Gorakhnāth)"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_yAmuna-Izvarasiddhi-alt": {
+   "set": {"title": "Īśvarasiddhi with commentary"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_yAmuna-saMvitsiddhi-comm": {
+   "set": {"title": "Saṃvitsiddhi with commentary"},
+   "evidence": "GRETIL has another file under the same title; this one is named by its edition, as its source description gives it."
+  },
+  "sa_vAlmIki-rAmAyaNa-rev-2-3": {
+   "set": {"title": "Rāmāyaṇa, Kāṇḍas 2–3"},
+   "evidence": "GRETIL's index: 'Khanda 2 and 3'."
+  },
+  "sa_dharmakIrti-saMbandhaparIkSA-comm": {
+   "set": {"title": "Sambandhaparīkṣā with Prabhācandra's commentary"},
+   "evidence": "GRETIL's title has a final full stop."
+  },
+  "sb_06_u": {
+   "set": {"content_note": "Signs such as > stand in GRETIL's file where characters were damaged; they are left as they are."},
+   "evidence": "Same signs in the source page."
+  },
+  "sb_07_u": {
+   "set": {"content_note": "Signs such as \\ stand in GRETIL's file where characters were damaged; they are left as they are."},
+   "evidence": "Same signs in the source page."
+  },
+  "sb_10_u": {
+   "set": {"content_note": "Signs such as = and \\ stand in GRETIL's file where characters were damaged; they are left as they are."},
+   "evidence": "Same signs in the source page."
   }
  }
 }

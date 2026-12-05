@@ -53,6 +53,21 @@ def plain_units(text: str) -> List[Unit]:
     return units
 
 
+def numbered_verses(text: str) -> List[Unit]:
+    """A text whose stanzas are set off by blank lines and end with their number, sometimes on a line of its own."""
+    units = []
+    for chunk in chunks(text):
+        lines = [" ".join(x.split()) for x in chunk]
+        if re.search(r"(?:^|\s)\d+\.\d+$", lines[-1]):
+            if len(lines) > 1 and re.fullmatch(r"\d+\.\d+", lines[-1]):
+                number = lines.pop()
+                lines[-1] = f"{lines[-1]} {number}"
+            units.append(Unit("verse", lines))
+        else:
+            units.append(Unit("prose", lines))
+    return units
+
+
 def verse_codes(text: str, pattern: re.Pattern, build) -> List[Unit]:
     """Texts whose every line carries a verse-and-line code: lines of one verse form a stanza, numbered once."""
     units: List[Unit] = []
@@ -80,6 +95,8 @@ def verse_codes(text: str, pattern: re.Pattern, build) -> List[Unit]:
             continue
         words, number, after, speaker = build(m, line)
         ledger.remove("line-code", m.group(0))
+        if not words:  # a code with no text on its line
+            continue
         if speaker:
             flush()
             units.append(Unit("prose", [OWN_LINE + words]))
@@ -93,7 +110,12 @@ def verse_codes(text: str, pattern: re.Pattern, build) -> List[Unit]:
 
 
 BHG = re.compile(r"\s*Bhg_(\d+\.\d+)([a-z]*)\s*(?:\[=\s*(MBh_[\d,.]+?)([a-z]*)\])?\s*$")
-MBH = re.compile(r"^(\d\d,\d{3}\.\d{3}(?:[a-z]?[*@]\d+)?)([a-z]*)(?:_\d+)?\s+")
+# "02,001.001a", prose "01,001.001A", inserted passages "04,005.029d@004A_0001" or "08,051.030d*0761A_01", their
+# speakers "01,001.062d@001=0057" or "…_0000", and the few codes that are mistyped ("083.082d013_0001")
+MBH = re.compile(
+    r"^(?P<verse>\d\d,\d{3}\.\d+(?:[A-Za-z]?[*@]\d+(?:[A-Z]|[a-z](?=_))?|[a-z]\d+(?=_))?)"
+    r"(?P<pada>[A-Za-z]*)(?P<sub>(?:[_=\-]\d+)?)\s*"
+)
 
 
 def bhg(m, line):
@@ -104,7 +126,8 @@ def bhg(m, line):
 
 def mbh(m, line):
     words = line[m.end():].strip()
-    return words, m.group(1), "", not m.group(2) and bool(SPEAKER.search(words))
+    speaker = bool(re.fullmatch(r"=\d+|_0+", m.group("sub"))) or not m.group("pada") and bool(SPEAKER.search(words))
+    return words, m.group("verse"), "", speaker and bool(words)
 
 
 LICENCE = "GRETIL legacy reference"
@@ -172,8 +195,46 @@ HEADERS: Dict[str, Dict[str, Any]] = {
     },
 }
 
+BORI = LICENCE + ". Electronic text (C) Bhandarkar Oriental Research Institute, Pune, India, 1999"
+for n in range(2, 19):
+    HEADERS[f"mbh_{n:02d}_u"] = HEADERS["mbh_01_u"]
+HEADERS["avs_acu"] = HEADERS["avs___u"]
+HEADERS["maitrs_pu"] = dict(HEADERS["maitrs_au"], contributors=[
+    "Input by Thesaurus Indogermanischer Text- und Sprachmaterialien (TITUS)",
+    "Electronically prepared by Makoto Fushimi, Osaka, 2015",
+    "TITUS version by Jost Gippert, Frankfurt a/M, 5.5.2016"])
+HEADERS.update({
+    "hv_cumiu": {
+        "contributors": ["Input by Atul Agarwala, J. Wayne Bass, Julie Bélanger, Peter Bisschop, Horst Brinkhaus, John "
+                         "Brockington, Eva De Clercq, André Couture, James Fitzgerald, Arlo Griffiths, N. Hanemann, "
+                         "Petteri Koskikallio, Kreshimir Krnic, Anne Mossner, Luther Obrock, François Painchaud, Utz "
+                         "Podzeit, Peter Schreiner, Sandra Smets, Renate Söhnen-Thieme, Christophe Vielle, Andreas "
+                         "Viethsen"],
+        "source_bibl": "Based on the ed. by Parashuram Lakshman Vaidya, Poona : Bhandarkar Oriental Research Institute 1969",
+    },
+    "gorst_iu": {"contributors": [], "source_bibl": ""},
+    "mrgt14iu": {
+        "contributors": ["Input by Dominic Goodall"],
+        "source_bibl": "Padas 1 and 4 based on the edition by Madhusudan Kaul Shastri, Bombay (Srinagar) : Nirnayasagara "
+                       "Press, 1930 (Kashmir Series of Texts and Studies, 50). Pada 3 based on the edition by N.R. "
+                       "Bhatt: Mṛgendrāgama (Kriyāpāda et Caryāpāda), avec le commentaire de Bhaṭṭa-Nārāyaṇakaṇṭha, "
+                       "Pondicherry : Institut Français d'Indologie, 1962 (Publications de l'Institut Français "
+                       "d'Indologie, 23).",
+    },
+    "bhagvg_u": {"contributors": [], "source_bibl": ""},
+})
+for n in range(2, 15):
+    HEADERS[f"sb_{n:02d}_u"] = HEADERS["sb_01_u"]
+
+# Indexes of verse quarters: every line is an entry with its reference.
+INDEXES = {"saivrliu", "hv_cumiu", "gorst_iu", "mrgt14iu"}
+
+# What stands in a page's text but is no part of it, and is taken out: in Śatapatha-Brāhmaṇa 14 the header of an
+# e-mail, in the middle of a word.
+NOT_TEXT = {"sb_14_u": r"(?s)(?<=tadru)\s*(?:<BR>\s*)+=====.*?-status:\s*(?:<BR>\s*)+(?=cito)"}
+
 # Damaged characters of single legacy pages.
-CHARACTERS = {"maitrs_au": [("π", "ṝ")]}
+CHARACTERS = {"maitrs_au": [("π", "ṝ")], "maitrs_pu": [("π", "ṝ")]}
 
 
 def header_fields(lines: List[str]) -> Dict[str, Any]:
@@ -199,6 +260,11 @@ def parse_legacy_html(html_content: str, file_id: str = "") -> Dict[str, Any]:
     text_part = raw_parts[-1]
 
     doc = Document()
+    if file_id in NOT_TEXT:
+        for m in re.finditer(NOT_TEXT[file_id], text_part):
+            ledger.remove("not-text", html.unescape(re.sub(r"(?s)</?[A-Za-z][^<>]*>", "", m.group(0))))
+        text_part = re.sub(NOT_TEXT[file_id], "", text_part)
+    text_part = text_part.replace("<>", " ")  # the separator after the references of Mahābhārata 10
     for old, new in CHARACTERS.get(file_id, []):
         found = text_part.count(old)
         for _ in range(found):
@@ -210,7 +276,9 @@ def parse_legacy_html(html_content: str, file_id: str = "") -> Dict[str, Any]:
         doc.units = verse_codes(text, BHG, bhg)
     elif re.fullmatch(r"mbh_\d\d_u", file_id):
         doc.units = verse_codes(text, MBH, mbh)
-    elif file_id == "saivrliu":  # an index of verse quarters: every line is an entry with its reference
+    elif file_id == "bhagvg_u":
+        doc.units = numbered_verses(text)
+    elif file_id in INDEXES:
         doc.units = [Unit("lines", [" ".join(x.split()) for x in c]) for c in chunks(text)]
     else:
         doc.units = plain_units(text)
