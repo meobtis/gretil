@@ -180,6 +180,8 @@ class GRETILIndexer:
         # The manifest always has every Sanskrit text, so that the repository stays complete;
         # `category` only narrows what a run of the tool is reported on.
         all_entries = self.extract_entries(soup)
+        if not all_entries:
+            raise RuntimeError("GRETIL's index page is empty or unreadable; data/manifest.json is left as it is.")
 
         MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
         MANIFEST_PATH.write_text(json.dumps(all_entries, ensure_ascii=False, indent=2), encoding="utf-8")

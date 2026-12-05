@@ -843,4 +843,4 @@ pūṣāyāṃ pūṣṇadivase sarvvānanda samāpta kṛt ||
 
 [^2]: 2\. Calcutta Manuscript (incomplete), ed. Lévi Sylvain Lévi, "Maitreya le consolateur", Études d'orientalisme publiées par le Musée Guimet a la mémoire de Raymonde Linossier, Paris 1932, pp. 384-389 The first two folios of the Skt. text containing verses 1-25ab are missing. All the sandhis are standardized.
 
-[^3]: 3\. Kathmandu Manuscript (complete), ed. Ishigami Ishigami, Zenno (1989), "Nepāru bon 'Maitreyavyākaraṇa'," Fujita Kḥtatsu Hakushi Kanreki Kinen Ronbunshū: Indotetsugaku to Bukkyḥ, Kyoto, 295-310. To facilitate searching, sandhis are standardized, misprints removed, some mistakes corrected.
+[^3]: 3\. Kathmandu Manuscript (complete), ed. Ishigami Ishigami, Zenno (1989), "Nepāru bon 'Maitreyavyākaraṇa'," Fujita Kōtatsu Hakushi Kanreki Kinen Ronbunshū: Indotetsugaku to Bukkyō, Kyoto, 295-310. To facilitate searching, sandhis are standardized, misprints removed, some mistakes corrected.

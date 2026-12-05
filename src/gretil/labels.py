@@ -1,6 +1,7 @@
 """Take line, page and folio references out of the Units of a text and keep its section and verse numbers once."""
 
 import re
+import unicodedata
 from collections import defaultdict
 from dataclasses import dataclass
 from typing import List, Optional
@@ -540,11 +541,44 @@ def join_pages(units: List[Unit], code: re.Pattern) -> List[Unit]:
 
 
 QUOTES = re.compile(r"(?:āha|uktam|ucyate|sūtre|tadyathā)\s*[|]+$")
+# a short line ending in a danda that introduces the stanza after it
+INTRODUCES = re.compile(r"(?:āh[aāu]ḥ?|ukta[mṃḥ]|ucyate|sūtre(?:ṣu)?|tadyathā|yad uta|tathâtrâiva|yāvat|tathā|"
+                        r"saṃvarṇitā|udbhāvitam|paṭhyate|adhikṛtyâha)\s*\|+$")
+
+
+def syllables(text: str) -> int:
+    """The syllables of a piece of IAST, in which a circumflex marks vowels fused by sandhi."""
+    return len(re.findall(r"ai|au|[aāiīuūṛṝḷeoâêîôûáàéíóú]", unicodedata.normalize("NFC", text.lower())))
+
+
+def is_stanza(lines: List[str]) -> bool:
+    """Whether printed lines that end in a double danda are metrical: the pieces between their dandas are pādas of
+    one length, or fall into two half-verses of matching length (each piece a half or a quarter of the whole)."""
+    if not 2 <= len(lines) <= 9:
+        return False
+    pieces = [x.strip() for x in re.split(r"\|+", " ".join(lines)) if x.strip()]
+    if pieces and re.fullmatch(r"iti( vistaraḥ)?", pieces[-1]):
+        pieces.pop()
+    counts = [syllables(x) for x in pieces]
+    if not 2 <= len(counts) <= 6 or min(counts) < 7:
+        return False
+    if (len(counts) >= 3 and min(counts) >= 9 or len(counts) == 2 and min(counts) >= 10) and max(counts) <= 13:
+        return True
+    if len(counts) > 4:
+        return False
+    for i in range(1, len(counts)):
+        first, second = sum(counts[:i]), sum(counts[i:])
+        half = (first + second) / 2
+        if (14 <= min(first, second) and max(first, second) <= 48
+                and abs(first - second) <= max(4, 0.2 * max(first, second))):
+            return all(abs(x - half) <= 0.2 * half or abs(x - half / 2) <= 0.2 * half for x in counts)
+    return False
 
 
 def printed_lines(units: List[Unit], removals: List[str]) -> List[Unit]:
-    """A source with a paragraph for every printed line: page marks go, divided words are joined, and a few short
-    lines that end in a double danda are a stanza."""
+    """A source with a paragraph for every printed line: page marks go, divided words are joined, and the lines up to
+    a double danda (or to a line that introduces a quotation) are one block: a stanza where they are metrical, after
+    any lines that introduce it, and otherwise a paragraph."""
     lines: List[Unit] = []
     for u in units:
         if u.kind == "prose":
@@ -563,13 +597,23 @@ def printed_lines(units: List[Unit], removals: List[str]) -> List[Unit]:
     out: List[Unit] = []
     run: List[Unit] = []
 
+    def unit(kind: str, members: List[Unit]) -> Unit:
+        text = [x.lines[0] for x in members]
+        return Unit(kind, text if kind == "verse" else [" ".join(text)], refs=[r for x in members for r in x.refs])
+
     def close():
+        if not run:
+            return
         texts = [bare(x.lines[0]) for x in run]
-        if (2 <= len(run) <= 8 and texts[-1].endswith("||") and all(14 <= len(x) <= 95 for x in texts)
-                and max(map(len, texts)) <= 3 * min(map(len, texts))):
-            out.append(Unit("verse", [x.lines[0] for x in run], refs=[r for x in run for r in x.refs]))
+        start = 0
+        while len(texts) - start > 1 and len(texts[start]) < 60 and INTRODUCES.search(texts[start]):
+            start += 1
+        if texts[-1].endswith("||") and is_stanza(texts[start:]):
+            if start:
+                out.append(unit("prose", run[:start]))
+            out.append(unit("verse", run[start:]))
         else:
-            out.extend(run)
+            out.append(unit("prose", run))
         run.clear()
 
     for u in lines:
@@ -577,13 +621,9 @@ def printed_lines(units: List[Unit], removals: List[str]) -> List[Unit]:
             close()
             out.append(u)
             continue
-        text = bare(u.lines[0])
-        if QUOTES.search(text):
-            close()
-            out.append(u)
-            continue
         run.append(u)
-        if text.endswith("||"):
+        text = bare(u.lines[0])
+        if text.endswith("||") or QUOTES.search(text):
             close()
     close()
     return out

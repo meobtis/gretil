@@ -21,3 +21,7 @@ data/raw/
 .DS_Store
 .idea/
 .vscode/
+
+# Folders a full conversion works in (left behind only if a run is killed)
+.texts-new-*/
+.texts-old-*/

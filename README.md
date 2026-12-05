@@ -156,6 +156,7 @@ The files are written to be read as they stand, in the same way in every MEOBTIS
 
 ```bash
 uv run gretil convert        # rewrites texts/ from data/manifest.json and data/raw (no network; needs the whole cache)
+                             # a full run builds a new folder beside texts/ and removes any that a killed run left
 ```
 
 What is specific to this repository:
@@ -176,7 +177,11 @@ What is specific to this repository:
 - **Header corrections.** Where GRETIL's header is wrong or damaged (a title, an author, the description of the source),
   or where a reader needs to know what a file holds, [`data/corrections.json`](data/corrections.json) gives the
   correction and its evidence, by GRETIL id; notes appear in the front matter as `content_note`. It also names the source
-  files that hold two works, which become a file each (`split`), and those that hold no text (`omit`).
+  files that hold two works, which become a file each (`split`), and those that hold no text (`omit`). Under `marks` it
+  restores editorial brackets that GRETIL's file has as the letter ḥ (Adhikaraṇavastu, Śayanāsanavastu), as DSBC's
+  e-text of the same edition shows them.
+- **A paragraph for every printed line** (the old version of the Śikṣāsamuccaya): the lines up to a double danda are
+  one block, a stanza where their syllables show metre and otherwise a paragraph.
 - **Superscripts.** Note numbers and manuscript sigla that the source marks as raised or lowered are written with
   `<sup>` and `<sub>`.
 - **Footnotes.** Original spellings, variant readings, GRETIL's word-by-word analyses of verses and other notes are

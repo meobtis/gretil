@@ -82,6 +82,23 @@ def corrected(frontmatter: Dict[str, Any], correction: Dict[str, Any]) -> Dict[s
     return frontmatter
 
 
+def restore_marks(text: str, pairs: List[List[str]], gretil_id: str) -> str:
+    """The Markdown with the editorial marks that data/corrections.json lists restored in the text (after the front
+    matter). A pair that begins with ḥ matches only where no visarga can stand: after no letter."""
+    if not pairs:
+        return text
+    end = text.index("\n---\n", 4) + 5
+    head, body = text[:end], text[end:]
+    for old, new in pairs:
+        pattern = (r"(?<![^\W\d_])" if old.startswith("ḥ") else "") + re.escape(old)
+        body, count = re.subn(pattern, lambda m: new, body)
+        for _ in range(count):
+            ledger.remove("damaged-mark", "ḥ" * (old.count("ḥ") - new.count("ḥ")))
+        if not count:
+            logger.warning(f"{gretil_id}: no mark to restore: {old!r}")
+    return head + body
+
+
 def load_corrections() -> Dict[str, Any]:
     if not CORRECTIONS_PATH.exists():
         return {}
@@ -91,6 +108,17 @@ def load_corrections() -> Dict[str, Any]:
 def output_id(entry: Dict[str, Any]) -> str:
     """The GRETIL id of the Markdown file: the entry's own, or that of the work split out of its source file."""
     return entry["part"]["id"] if "part" in entry else entry["id"]
+
+
+def running(pid: int) -> bool:
+    """Whether a process with this id is running."""
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+    return True
 
 
 class IncompleteCacheError(RuntimeError):
@@ -162,6 +190,7 @@ class GRETILConverter:
         text = readable.document(front, title, blocks)
         # NFC, and no single space left at the end of a line (two spaces are a line break)
         text = re.sub(r"(?<=[^ \n]) (?=\n)", "", unicodedata.normalize("NFC", text))
+        text = restore_marks(text, self.corrections.get(entry["id"], {}).get("marks", []), entry["id"])
         return text, renderer
 
     def splits(self, file_id: str) -> List[Dict[str, str]]:
@@ -288,6 +317,8 @@ class GRETILConverter:
         if limit:
             entries = entries[:limit]
         full = category == "sanskrit" and not limit
+        if full:
+            self.remove_stale_folders()
 
         placed = self.placements()
         cached = {e["id"] for e, _, _ in placed}
@@ -323,7 +354,7 @@ class GRETILConverter:
         target = self.output_dir
         if full:
             self.output_dir.parent.mkdir(parents=True, exist_ok=True)
-            target = Path(tempfile.mkdtemp(prefix=f".{self.output_dir.name}-new-", dir=self.output_dir.parent))
+            target = Path(tempfile.mkdtemp(prefix=self.staging_prefix("new"), dir=self.output_dir.parent))
             target.chmod(0o755)
         try:
             work = [(e, str(target / folder / f"{name}.md")) for e, folder, name in todo]
@@ -347,12 +378,36 @@ class GRETILConverter:
         if full:  # swap the folders: files move when GRETIL's sections or titles change
             old = None
             if self.output_dir.exists():
-                old = Path(tempfile.mkdtemp(prefix=f".{self.output_dir.name}-old-", dir=self.output_dir.parent))
+                old = Path(tempfile.mkdtemp(prefix=self.staging_prefix("old"), dir=self.output_dir.parent))
                 self.output_dir.rename(old / self.output_dir.name)
             target.rename(self.output_dir)
             if old:
                 shutil.rmtree(old)
         return {"total_entries": len(entries), "converted_entries": len({e["id"] for e, _, _ in todo})}
+
+    def staging_prefix(self, kind: str) -> str:
+        """The start of the name of a folder that a full run works in; it says which process made it."""
+        return f".{self.output_dir.name}-{kind}-{os.getpid()}-"
+
+    def remove_stale_folders(self) -> None:
+        """Remove the folders that an interrupted run left beside the output folder.
+
+        Only folders with the names this converter gives are touched, and only those whose process has ended. While
+        the output folder itself is missing, a folder of the old texts is the only copy of them and is put back.
+        """
+        name = re.compile(rf"\.{re.escape(self.output_dir.name)}-(new|old)-(\d+)-\w+")
+        if not self.output_dir.parent.is_dir():
+            return
+        for folder in sorted(self.output_dir.parent.iterdir()):
+            match = name.fullmatch(folder.name)
+            if not match or folder.is_symlink() or not folder.is_dir() or running(int(match.group(2))):
+                continue
+            kept = folder / self.output_dir.name
+            if match.group(1) == "old" and kept.is_dir() and not self.output_dir.exists():
+                logger.warning(f"Putting back {self.output_dir} from {folder}, left by an interrupted run")
+                kept.rename(self.output_dir)
+            logger.info(f"Removing {folder}, left by an interrupted run")
+            shutil.rmtree(folder)
 
     def generate_catalog(self, output_dir: Optional[Path] = None):
         """Generate texts/CATALOG.md: all texts by GRETIL section, with links to the Markdown and to GRETIL."""

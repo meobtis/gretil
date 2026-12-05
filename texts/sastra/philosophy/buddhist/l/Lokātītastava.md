@@ -102,7 +102,7 @@ animittam anāgamya mokṣo nāsti tvam uktavān |
 atas tvayā mahāyāne tat sākalyena deśitam || 27 ||
 
 yad avāptaṃ mayā puṇyaṃ stutvā tvāṃ stutibhājanam |  
-nimittabandhanāpetaṃ bhūyāt tenākhilaṃ yagat || 28 ||
+nimittabandhanāpetaṃ bhūyāt tenākhilaṃ jagat || 28 ||
 
 || iti lokātītastavaḥ samāptaḥ ||
 

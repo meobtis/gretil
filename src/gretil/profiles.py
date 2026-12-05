@@ -434,8 +434,17 @@ CHARACTERS = {
         "viSNuzarman-paJcatantra", "nArAyaNa-hitopadeza")},
     "vAgbhaTa-aSTAGgahRdayasUtra": characters(("ō\u0303", "l\u0310"), (r"”(?=ā)", "Ś")),
     "govindabhagavatpAda-rasahRdayatantra-comm": characters((r"Ō(?=nderung)", "Ä")),
+    # verse 28 ends "akhilaṃ yagat"; DSBC's Lokātītastava and GRETIL's "108 Buddhist stotras" read "jagat" there
+    "nAgArjuna-lokAtItastava": characters((r"(?<![^\W\d_])yagat(?![^\W\d_])", "jagat")),
+    # avadāna 33: GRETIL's Śārdūlakarṇāvadāna reads "bahvṛcānām ete" in the same passage
+    "divyAvadAna": characters((r"ba ṛ\?\?\? cānāmete", "bahvṛcānāmete")),
     "ratnamAlAvadAna": characters((r"XXXIṃ(?= Kṣemāvadāna)", "XXXIII")),
     # ō in Japanese names, written ḥ
+    # (Idykutšari: Pischel's article of 1904, where the same damaged sign stands for š)
+    "saMyuktAgama-966-972-according-to-the-chinese-canon": characters(
+        ("Kyḥto", "Kyōto"), ("Zḥagongyḥ", "Zōagongyō"), ("Gedḥsḥḥ", "Gedōsōō"), ("Idykutḥari", "Idykutšari")),
+    "gopadatta-jAtakamAlA": characters(("Bukkyḥ", "Bukkyō"), ("Kiyḥ", "Kiyō")),
+    "maitreyavyAkaraNa": characters(("Kḥtatsu", "Kōtatsu"), ("Bukkyḥ", "Bukkyō")),
     "fragments-of-prajJApAramitA-texts": characters(
         (r"Shūkyḥkai", "Shūkyōkai"), (r"Shḥgo", "Shōgo"), (r"Bukkyḥ", "Bukkyō"), (r"Tḥkai", "Tōkai"),
         (r"Kiyḥ", "Kiyō"), (r"(?<=Shin'ichir)ḥ", "ō")),
