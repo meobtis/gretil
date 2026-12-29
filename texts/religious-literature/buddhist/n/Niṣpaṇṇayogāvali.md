@@ -28,7 +28,7 @@ intro_updated: 2026-12-30
 
 ### Background
 
-The *Niṣpannayogāvalī* ("Garland of Completed Yogas") is a Vajrayāna iconographic and meditative manual composed by the Indian master Abhayākaragupta, who served at Vikramaśīla monastery in Magadha under the Pāla ruler Rāmapāla. In her chronological study of Abhayākaragupta's writings, Gudrun Bühnemann dates his active period to the late eleventh and early twelfth centuries (c. 1100–1125 CE), drawing on colophons tied to Rāmapāla's regnal years.[^buhnemann1992]
+The *Niṣpannayogāvalī* ("Garland of Completed Yogas") is a Vajrayāna iconographic and visualisation manual composed by the Indian master Abhayākaragupta, who served at Vikramaśīla monastery in Magadha under the Pāla ruler Rāmapāla. In her chronological study of Abhayākaragupta's writings, Gudrun Bühnemann dates his active period to the late eleventh and early twelfth centuries (c. 1100–1125 CE), drawing on colophons tied to Rāmapāla's regnal years.[^buhnemann1992]
 
 As a complete work, the *Niṣpannayogāvalī* describes twenty-six *maṇḍala*s drawn from major tantric cycles and forms a pair with Abhayākaragupta's ritual compendium, the *Vajrāvalī*. Yong-Hyun Lee notes that while the *Vajrāvalī* sets out the general procedures for consecrating, constructing, and initiating into *maṇḍala*s, the *Niṣpannayogāvalī* supplies the precise visual blueprint for each—laying out hundreds of deities with their directional positions, colours, faces, arms, hand emblems, and seed syllables, and incorporating Hindu and Vedic gods as subordinate guardians in the outer tiers.[^lee2004] Together with the *Vajrāvalī*, the work became a standard iconographic reference for Tibetan and Newar painters and sculptors.[^buhnemann1991][^lee2004]
 

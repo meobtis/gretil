@@ -52,7 +52,7 @@ The *Navaślokī* has no narrative setting or dialogue and runs to fourteen vers
   - The body, devoid of self, performs varied movements just like a mechanical puppet (*māyāyantra*).
   - Diverse perceptions arising moment by moment, seen and vanishing, are like mirages.
   - What is apprehended, arising from beginningless mind, resembles a reflection, and consciousness bearing its image is like two mutual reflections.
-  - The moon of knowledge arising in the clear continuum of meditators is like a moon in water, not found as an actually existing object.
+  - The moon of knowledge arising in the clear continuum of practitioners is like a moon in water, not found as an actually existing object.
   - The knowledge even of yogins has the mark of space; therefore both knowledge and what is known are wholly like space.
 - **Closing aspiration (v. 14):** One who reflects in this way on reality, unsupported in any phenomenon, with the mind aspiring to awakening (*bodhipraṇidhicitta*), will attain supreme knowledge.
 
