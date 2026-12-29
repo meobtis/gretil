@@ -7,18 +7,73 @@ script: iast
 language: sa
 gretil_id: sa_nidAnasaMyukta
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nidAnasaMyukta.xml
-source_edition: 'C. Tripāṭhī: Fünfundzwanzig Sūtras des Nidānasaṃyukta. Berlin 1962 (Sanskrittexte aus den Turfanfunden, VIII).'
+source_edition: "C. Tripāṭhī: Fünfundzwanzig Sūtras des Nidānasaṃyukta. Berlin 1962 (Sanskrittexte aus den Turfanfunden, VIII)."
 contributors:
-- 'data entry: Seishi Karashima'
-- 'contribution to GRETIL: Seishi Karashima'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Seishi Karashima"
+  - "contribution to GRETIL: Seishi Karashima"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: Connected Discourses on Causation
+summary: Twenty-five discourses from the Sanskrit Saṃyuktāgama in which the Buddha and senior disciples explain contingent coarising, its twelve links, its cessation, and the middle way through similes and dialogues.
+intro_updated: 2026-12-30
+parallels:
+  - tradition: pali
+    ref: SN 12
+    title: Nidānasaṃyutta
+    url: https://tipitaka2500.github.io/tipitaka/12S2/1.html
+  - tradition: pali
+    ref: SN 12
+    title: Nidānasaṃyutta, translated by Chris Tham
+    url: https://tidipa.github.io/samyuttanikaya/nidanasamyutta/
+  - tradition: chinese
+    ref: SA 283–303 (T 99)
+    title: 雜阿含經
+    url: https://cbetaonline.dila.edu.tw/en/T0099_012
+  - tradition: tibetan
+    ref: Toh 211 (Sūtra 16)
+    title: rten cing ’brel bar ’byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba’i mdo
+    url: https://84000.co/translation/toh211
 ---
 
 # Nidānasaṃyukta
+
+## Introduction
+
+### Background
+
+The *Nidānasaṃyukta* ("Connected Discourses on Causation") is the section of the Sanskrit *Saṃyuktāgama* devoted to discourses on causation (*nidāna*), belonging to the *Sūtrapiṭaka* of the Sarvāstivāda and Mūlasarvāstivāda traditions.[^chung2008][^analayo2015] It has direct counterparts in the *Nidānasaṃyutta* of the Pāli *Saṃyutta Nikāya* (SN 12) and in the Chinese *Saṃyuktāgama* (*Za ahan jing*, T 99, including fascicle 12, sūtras 283–303), translated by Guṇabhadra during the Liu Song dynasty (435–443 CE).[^choong2000][^analayo2015] Individual discourses from this section are also quoted in Tibetan translation in Śamathadeva's *Abhidharmakośopāyikā-ṭīkā*, a handbook that preserves canonical passages cited briefly in Vasubandhu's *Abhidharmakośabhāṣya*.[^chung2008]
+
+Scholars comparing the early canons use the *Nidānasaṃyukta* to trace how different Buddhist lineages arranged and handed down their teachings on causation. Jin-il Chung's survey of the Sanskrit *Saṃyuktāgama* texts alongside Guṇabhadra's Chinese translation shows that the Sanskrit tradition closely matches the Mūlasarvāstivāda recension preserved in Chinese, and that its structure can be cross-checked against both Śamathadeva's *Abhidharmakośopāyikā-ṭīkā* and the *Vastusaṃgrahaṇī* of the Yogācāra *Yogācārabhūmi*, which preserves topical outlines corresponding to the *Saṃyuktāgama*.[^chung2008] Comparing the Pāli *Saṃyutta Nikāya* with the Chinese *Saṃyuktāgama* along the structural lines developed by Yinshun, Choong Mun-keat shows how the causation discourses sit beside parallel groups on the collections (*skandha*), sense bases (*āyatana*), and path, reflecting a shared early framework that diverged in sequence and detail across schools.[^choong2000] Bhikkhu Anālayo similarly reads the Mūlasarvāstivāda *Saṃyuktāgama* against its Pāli parallels, arguing that oral transmission produced shifts in wording and arrangement while preserving alternative ways of expressing the same underlying teachings.[^analayo2015]
+
+Discourses from the *Nidānasaṃyukta* also carried weight in later Indian Buddhist philosophy, especially in Madhyamaka. In *Mūlamadhyamakakārikā* 15.7, Nāgārjuna explicitly appeals to the discourse to Kātyāyana (*Kātyāyanāvavāda*, Sūtra 19) to reject both existence and non-existence, and Candrakīrti later quotes the discourse in his *Prasannapadā*.[^salvini2011] Mattia Salvini examines the relationship between the *Nidānasaṃyukta* and the *Mūlamadhyamakakārikā*, arguing that the early presentation of the middle way—avoiding both eternalism and annihilationism—directly informed Nāgārjuna's critique of intrinsic nature (*svabhāva*).[^salvini2011]
+
+### Summary
+
+The text consists of twenty-five numbered discourses (Sūtras 1–25) set at Śrāvastī (including Jetavana), Rājagṛha (at Veṇuvana and Mount Gṛdhrakūṭa), Nādikā, Magadha, and among the Kurus. Most are spoken by the Bhagavān to the bhikṣus, with individual dialogues involving āyuṣmān Sandhākātyāyana, Acelakāśyapa, the renunciant Timburuka, āyuṣmān Śāriputra, āyuṣmān Ānanda, an unnamed bhikṣu, and an unnamed brāhmaṇa. Three discourses feature exchanges led by senior disciples: Śāriputra and āyuṣmān Mahākoṣṭhila in Sūtras 6 and 23, and āyuṣmān Bhūmika with renunciants of other sects in Sūtra 22.
+
+- **Gratification, impermanence, and the causal chain (Sūtras 1–4):** The Bhagavān explains that contemplating gratification in phenomena that provide fuel (*upādāna*) increases craving and lets consciousness take hold in phenomenal objects (*nāmarūpa*), bringing about the whole collection of dissatisfaction (*duḥkhaskandha*), like a tended or well-rooted tree that keeps growing. Contemplating impermanence, passing away, dispassion, cessation, and relinquishment stops craving and ends the chain, like a tree cut off at the root. In Sūtras 3–4, recalling his own reflection before full awakening, he traces this same arising and cessation backwards from ageing and death through birth, existence, fuel, and craving.
+- **The twelve links and the ancient city (Sūtra 5):** Recounting his pre-awakening inquiry in full, the Bhagavān follows ageing and death step by step back to ignorance (*avidyā*), and then traces both the arising and the cessation of all twelve links. He compares finding the eightfold path of the liberated—right view, right intention, right speech, right action, right livelihood, right effort, right awareness, and right focus—to a forest traveller discovering an overgrown ancient road that leads to an abandoned royal capital.
+- **Mutual dependence of consciousness and phenomenal objects (Sūtra 6):** Questioned by Śāriputra, Mahākoṣṭhila states that ageing and death and each preceding link are not made by oneself, made by another, made by both, or arisen without a primary cause (*hetu*), but each arises from its preceding cause (*pratyaya*). Reaching phenomenal objects and consciousness, he explains that each serves as the cause of the other, like two sheaves of reeds standing upright by leaning against one another.
+- **Consciousness, contact, feeling, and thorough investigation (Sūtras 7–10):** Comparing mind (*citta*) or consciousness to a monkey seizing one branch and letting go of another, the Bhagavān remarks that an ordinary person would sooner take the physical body as a self than recognise how rapidly consciousness arises and ceases. A learned disciple instead sees that feelings arise and cease with their respective contacts, like fire produced by rubbing two sticks together and cooling once they are separated (Sūtras 7–8). In Sūtras 9–10, he contrasts seeing pleasant things as permanent and self with seeing them as impermanent, empty, and not-self, and traces dissatisfaction step by step back through acquisition, craving, feeling, contact, the six sense bases, phenomenal objects, consciousness, mental constructions (*saṃskāra*) of merit, demerit, and the imperturbable, and ignorance. Once ignorance fades away and knowledge arises, feelings cool without remainder like a hot pot set down on level ground.
+- **Constructed and unconstructed, body and sense bases (Sūtras 11–13):** The Bhagavān contrasts the constructed (*saṃskṛta*)—where arising, passing away, and change while enduring are discerned—with the unconstructed (*asaṃskṛta*), or extinguishment (*nirvāṇa*), where none of these occurs (Sūtra 11). Both a fool and a wise person have a conscious body alongside external phenomenal objects and six sense bases of contact, yet the fool leaves ignorance and craving unremoved and goes on to another body after death, while the wise person follows the optimal life (*brahmacarya*), gives up both, and is freed from dissatisfaction (Sūtra 12). The body and its six sense bases of contact are neither one's own nor another's, but past action (*karman*) from which the world originates and ceases contingently (Sūtra 13).
+- **Lawfulness, Great Emptiness, and analysis of the twelve links (Sūtras 14–17):** The Bhagavān distinguishes contingent coarising (*pratītyasamutpāda*)—the enduring lawfulness of phenomena that holds whether or not Tathāgatas arise, made neither by himself nor by others (Sūtras 14, 17)—from the twelve contingently coarisen phenomena themselves, noting that seeing both removes perplexity about past, future, and self. In the discourse called Great Emptiness (Sūtra 15), he sets aside questions about who or whose ageing and death are, and rejects both extremes that the life-force and body are identical or separate, teaching the middle way of contingent coarising in their place. Sūtra 16 defines each of the twelve links in turn, from ignorance and the three kinds of mental construction down to the six consciousnesses, phenomenal objects (the four formless collections together with form made of the four great components), the six internal sense bases, contact, three feelings, three cravings, four fuels, three existences, birth, ageing, and death.
+- **The middle way beyond extremes (Sūtras 18–22):** In dialogues with a brāhmaṇa (Sūtra 18), Sandhākātyāyana (Sūtra 19), Acelakāśyapa (Sūtra 20), Timburuka (Sūtra 21), and renunciants of other sects answered by Bhūmika, Śāriputra, and Ānanda (Sūtra 22), the Buddha and his disciples leave undeclared extreme claims: that the same one acts and experiences (eternalism) or another does (annihilationism), that things exist or do not exist, or that happiness and dissatisfaction are self-made, other-made, both, or causeless. Instead, the Tathāgata teaches the middle way: seeing the origin of the world removes the view of non-existence, seeing its cessation removes the view of existence, and happiness and dissatisfaction are contingently coarisen with contact as their cause.
+- **Right view, trainees and liberated ones, and abandoning hindrances (Sūtras 23–25):** Asked by Mahākoṣṭhila what makes a disciple endowed with right view, Śāriputra outlines several equivalent ways: knowing wholesome and unwholesome bodily, verbal, and mental action with their roots (greed, hatred, and delusion versus their opposites), or knowing the four nutriments (edible food, contact, mental volition, and consciousness), the three defilements (*āsrava*), dissatisfaction, or each link from ageing and death back to mental constructions, along with their origin, cessation, and the eightfold path (Sūtra 23). Explaining a verse from the *Questions of Ajita* in the *Parāyaṇa*, Śāriputra defines trainees as bhikṣus striving for disenchantment with, fading away of, and cessation of what has come to be from nutriment, and those who have reckoned the teachings as bhikṣus whose minds are liberated from the defilements without taking fuel (Sūtra 24). The closing discourse states that Tathāgatas arise in the world because of illness, ageing, and death, and traces a chain of nine triads of qualities—from passion, hatred, and delusion back to shamelessness, lack of fear of blame, and heedlessness—before beginning the converse sequence of abandoning them to escape illness, ageing, and death (Sūtra 25).
+
+### About this edition
+
+Based on Tripāṭhī's 1962 Berlin edition, *Fünfundzwanzig Sūtras des Nidānasaṃyukta*, in the series Sanskrittexte aus den Turfanfunden. The text was keyed by Seishi Karashima, normalised by Reinhold Grünendahl, and converted to TEI markup by Maximilian Mehner, with a revision dated 31 July 2020.[^gretil-nidsa]
+
+[^chung2008]: Chung, J.-i. (2008). *A survey of the Sanskrit fragments corresponding to the Chinese Saṃyuktāgama*. Sankibō Busshorin.
+[^analayo2015]: Anālayo. (2015). *Saṃyukta-āgama studies*. Dharma Drum Publishing Corporation.
+[^choong2000]: Choong, M.-K. (2000). *The fundamental teachings of early Buddhism: A comparative study based on the Sūtrāṅga portion of the Pāli Saṃyutta-Nikāya and the Chinese Saṃyuktāgama* (Beiträge zur Indologie, Vol. 32). Otto Harrassowitz Verlag.
+[^salvini2011]: Salvini, M. (2011). The Nidānasamyukta and the Mūlamadhyamakakārikā: Understanding the Middle Way through comparison and exegesis. *Thai International Journal of Buddhist Studies*, 2, 57–95.
+[^gretil-nidsa]: Göttingen State and University Library. (n.d.). *Nidānasaṃyukta* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nidAnasaMyukta.xml
+
+## Text
 
 Sūtra 1: vṛkṣa I (Baum)
 

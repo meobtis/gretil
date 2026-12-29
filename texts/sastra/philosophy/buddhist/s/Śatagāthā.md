@@ -8,18 +8,47 @@ language: sa
 gretil_id: sa_vararuci-zatagAthA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vararuci-zatagAthA.xml
 author: Vararuci
-source_edition: 'Losang Norbu Shastri: Śatagāthā. Sarnath: Central Institute of Higher Tibetan Studies, 2001, pp. 59-158.'
+source_edition: "Losang Norbu Shastri: Śatagāthā. Sarnath: Central Institute of Higher Tibetan Studies, 2001, pp. 59-158."
 contributors:
-- 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Śāstra -- Philosophy -- Buddhist
+  - Sanskrit -- Śāstra -- Philosophy -- Buddhist
+english_title: One Hundred Verses
+summary: A collection of 107 Sanskrit aphoristic verses (nīti) attributed to Vararuci, offering maxims on learning, character, friendship, governance, avoiding deceitful people, and turning toward the Dharma in the face of impermanence and death.
+intro_updated: 2026-12-30
 ---
 
 # Śatagāthā
+
+## Introduction
+
+### Background
+
+The *Śatagāthā* ("One Hundred Verses") is a Sanskrit collection of *nīti*—aphoristic maxims on worldly wisdom and ethical conduct—belonging to the Indian *subhāṣita* ("well-spoken verse") tradition.[^sternbach1974] Its colophon attributes the compilation to the teacher (*ācārya*) Vararuci, a name linked in classical Indian tradition with grammar, poetry, and gnomic collections.[^sternbach1974]
+
+The work did not survive intact in Indian Sanskrit transmission and was preserved in the Tibetan Tengyur (Toh 4332, *Tshigs su bcad pa brgya pa*), where it is classed among treatises on worldly norms (*lugs kyi bstan bcos*); its colophon records that it was translated and settled in Tibetan by the Indian preceptor Vinayacandra and the Tibetan translator-bhikṣu Dharmaprajña (Chos kyi shes rab).[^sternbach1974] Surveying Indian gnomic and didactic literature, Ludwik Sternbach showed how anthologies such as Vararuci's *Śatagāthā* circulated alongside collections attributed to Cāṇakya and Nāgārjuna, sharing a common stock of Indian proverbs while framing them within Buddhist ethical and soteriological perspectives, and feeding into later didactic anthologies across Tibet and Southeast Asia.[^sternbach1974]
+
+### Summary
+
+The *Śatagāthā* consists of 107 numbered Sanskrit verses in varied metres with no narrative frame, dialogue, or chapter divisions, followed by a brief colophon naming Ācārya Vararuci as author and Vinayacandra and Dharmaprajña as translators.
+
+- **Learning and genuine qualities (verses 1–9, 42–43, 80–81):** Advises studying in youth—and even in old age, since such an opportunity is hard to find in another birth—and cultivating real qualities rather than empty display, since cows without milk are not sold for their bells. Contrasts a learned person, honoured everywhere, with a king honoured only in his own country, and notes that wise people do not shine among the unlettered, like a swan among herons or a lion among jackals.
+- **Companionship, forbearance, and restraint (verses 10–30, 82–94):** Urges avoiding idle proliferation (*prapañca*) and keeping the company of the good, praises compassion toward all creatures above matted hair, ashes, or robes, and calls patience the best armour. States that conquering anger destroys all enemies at once, warns against envy, arrogance, and ingratitude, and observes that upright people keep their word like lines carved in stone and grow humble with wealth like ripened grain.
+- **Governance, discernment, and practical caution (verses 31–41, 49–79):** Counsels kings to gather resources gently like a gardener picking flowers rather than a charcoal-burner uprooting trees, and warns against corrupt rulers, incompetent ministers, greedy friends, and deceitful companions. Praises contentment as the highest treasure and arranges human conduct into compact numerical groups—such as five pains that burn without fire, five false practitioners (including an arrogant, wealth-seeking *bhikṣu*), five benefactors, and sets of three blameworthy or praiseworthy types.
+- **Impermanence, death, and turning to the Dharma (verses 12–13, 95–107):** Warns that wealth, youth, family, and life are unstable, and that death (*antaka*) stands overhead without waiting for tasks to be finished. Urges doing tomorrow's work today and turning away from sense-desires toward the true Dharma—or, if unable to abandon all striving, directing oneself toward extinguishment (*nirvāṇa*)—since wisdom is the highest eye, delusion the deepest darkness, illness the worst enemy, and death the greatest fear.
+
+### About this edition
+
+The GRETIL text names Vararuci as author and is keyed from Losang Norbu Shastri's edition (Sarnath: Central Institute of Higher Tibetan Studies, 2001, pp. 59–158). The data entry was done by members of the Digital Sanskrit Buddhist Canon Input Project, with normalisation by Reinhold Grünendahl and TEI conversion by Maximilian Mehner.[^gretil-satagatha]
+
+[^sternbach1974]: Sternbach, L. (1974). *Subhāṣita, gnomic and didactic literature* (A History of Indian Literature, Vol. 4, Fasc. 1). Otto Harrassowitz.
+[^gretil-satagatha]: Göttingen State and University Library. (n.d.). *Śatagāthā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vararuci-zatagAthA.xml
+
+## Text
 
 Śatagāthā
 

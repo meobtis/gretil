@@ -7,19 +7,57 @@ script: iast
 language: sa
 gretil_id: sa_zayanAsanavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zayanAsanavastu.xml
-source_edition: 'R. Gnoli: The Gilgit Manuscript of the Śayanāsanavastu and the Adhikaraṇavastu, Being the 15th and 16th Sections of the Vinaya of the Mūlasarvāstivādin, Roma 1978 (Serie Orientale Roma, 50)'
+source_edition: "R. Gnoli: The Gilgit Manuscript of the Śayanāsanavastu and the Adhikaraṇavastu, Being the 15th and 16th Sections of the Vinaya of the Mūlasarvāstivādin, Roma 1978 (Serie Orientale Roma, 50)"
 content_note: GRETIL's file has the letter ḥ for each editorial angle bracket (ḥdaśa?ḥ for ⟨daśa?⟩); the brackets are restored from DSBC's e-text of the same edition.
 contributors:
-- 'data entry: Seishi Karashima'
-- 'contribution to GRETIL: Seishi Karashima'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Seishi Karashima"
+  - "contribution to GRETIL: Seishi Karashima"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: The Chapter on Lodgings
+summary: The fifteenth chapter of the Mūlasarvāstivāda Vinayavastu, combining narratives of seniority, Anāthapiṇḍada's gift of the Jetavana, and Upananda's misconduct with rules for assigning monastic lodgings, seats, and twelve administrative offices.
+parallels:
+  - tradition: pali
+    ref: Vin Cv 6
+    title: Senāsanakkhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/4V/6.html
+intro_updated: 2026-12-30
 ---
 
 # Śayanāsanavastu
+
+## Introduction
+
+### Background
+
+The *Śayanāsanavastu* ("The Chapter on Lodgings") is the fifteenth of the seventeen chapters of the *Vinayavastu*, the first of the four main divisions of the Mūlasarvāstivāda Vinaya alongside the *Vinayavibhaṅga*, *Vinayakṣudraka*, and *Uttaragrantha*.[^clarke2015] As Shayne Clarke notes in his survey of Buddhist legal literature, the Mūlasarvāstivāda Vinaya is far larger than the other surviving Vinayas and characteristically weaves extended narrative cycles into its procedural rulings.[^clarke2015] Drawing on epigraphic and institutional evidence from northern and northwestern India, Gregory Schopen places the compilation of this corpus across the Kuṣāṇa and early Gupta periods—roughly the early centuries of the Common Era through the fifth or sixth century—arguing that its detailed rules reflect the practical legal, social, and economic realities of settled Indian monasteries rather than simple recollections of the Buddha's lifetime.[^schopen2004]
+
+In studies of monastic administration and hierarchy drawing directly on the *Śayanāsanavastu* alongside other chapters of the same Vinaya, Schopen argues that these rules document how Indian monasteries functioned as settled, property-holding institutions with clear lines of seniority, formal office-holders, and ongoing ties to lay patrons.[^schopen2004] Like several other chapters of the *Vinayavastu*, the *Śayanāsanavastu* shares narrative material with Sanskrit *avadāna* collections, and Satoshi Hiraoka has shown from embedded technical phrasing and structural transitions that compilers of works such as the *Divyāvadāna* drew shared stories out of the Mūlasarvāstivāda Vinaya rather than the other way round.[^hiraoka1998]
+
+Outside India, the complete chapter survives in the Tibetan Kangyur as Toh 1-15, translated during the imperial translation period by Indian scholars including Sarvajñādeva working with Tibetan translators such as dPal gyi lhun po.[^clarke2015] Around the turn of the eighth century, Yijing translated only seven of the seventeen chapters of the *Vinayavastu* into Chinese and left the *Śayanāsanavastu* without a standalone Chinese parallel, though related disciplinary material appears elsewhere in his Vinaya translations, such as the *Kṣudrakavastu* (T 1451).[^clarke2015] In the Pāli Vinaya, its counterpart is the *Senāsanakkhandhaka* (*Cullavagga* 6), which shares the core topics of monastery construction, Anāthapiṇḍada's gift of the Jetavana, respect by seniority, and monastic offices while presenting a shorter narrative frame.[^clarke2015]
+
+### Summary
+
+The *Śayanāsanavastu* opens and closes with topical summary verses (*uddāna*), alternates narrative sequences with disciplinary rulings mostly set at Śrāvastī, Rājagṛha, Vārāṇasī, and Kiṭāgiri, and includes an internal *uddāna* midway through. Principal participants are the Buddha Bhagavān, āyuṣmān Śāriputra, Maudgalyāyana, Upālin, Upananda, the group of six bhikṣus (*ṣaḍvargika*), Aśvaka and Punarvasuka, the householders Kalyāṇabhadra and Anāthapiṇḍada (Sudatta), Prince Jeta, King Prasenajit of Kosala, King Bimbisāra, non-Buddhist wanderers (*tīrthya*) including Raktākṣa, and the devaputra Madhuskandha.
+
+- **Seniority and respect:** When bhikṣus debate who deserves the foremost seat, water, and alms-food, the Buddha rules that seniority by higher ordination (*yathāvṛddhikāya*)—not family, wealth, appearance, learning, or ascetic observances—governs respect, excluding householders, non-Buddhist wanderers, novices, and suspended offenders, and reserving higher respect from bhikṣuṇīs to bhikṣus. He illustrates respectful order with the past-life story of a francoline, hare, monkey, and elephant in Kāśī who honour one another by age, undertake the five training rules, spread them across the animal realm and King Brahmadatta's court, and lead beings to rebirth in the Trayastriṃśa heaven; he adds that without respectful conduct, a bhikṣu cannot fulfil customary duties, trainee qualities, the five collections (*śīla*, *samādhi*, *prajñā*, *vimukti*, and *vimuktijñānadarśana*), or attain extinguishment without fuel.
+- **Vihāras and Anāthapiṇḍada's offering of the Jetavana:** Seeing that past buddhas' disciples used *vihāras*, the Buddha permits Kalyāṇabhadra of Vārāṇasī to build them and specifies layouts with a central *gandhakuṭī* and surrounding cells (up to five storeys for bhikṣus and three for bhikṣuṇīs). Sudatta of Śrāvastī—called Anāthapiṇḍada for feeding the destitute—visits Rājagṛha on a marriage arrangement for his son Sujāta, hears of the Buddha, is guided through the night by his deceased friend Madhuskandha to Śītavana, realises the four realisations (*āryasatya*), and invites the Buddha to Śrāvastī. Accompanied by Śāriputra, he purchases Prince Jeta's park by covering the ground with gold (leaving the gatehouse site to Jeta), proceeds after Śāriputra defeats Raktākṣa in a public contest and converts the rival *tīrthyas*, builds sixteen large vihāras, sixty huts, and roadside rest-houses, and receives the Buddha in Śrāvastī. The Buddha explains Anāthapiṇḍada's past gifts of the same park to six previous buddhas (and future gift to Maitreya), as well as his past offering to a pratyekabuddha that explains his ability to see hidden treasures, teaching that wholly dark, wholly bright, and mixed actions ripen in one's own collections, components, and sense bases.
+- **Allocation of lodgings, Upananda, and sick bhikṣus:** The Buddha sets rules for lay shrines built in Jetavana, unallocated quarters for visiting bhikṣus, a second rains-entry for bhikṣus fleeing danger, occupying empty *vihāras*, sharing crowded cells, storing forest bhikṣus' belongings, assigning cleaning duties to whoever receives a monastery's gains, guarding dwellings against thieves (including keeping watchdogs and cleaning after them), providing roadside refectory and water facilities while regulating how water is given to women, and protecting genuinely sick bhikṣus' quarters from displacement while barring malingerers. Paired episodes trace Upananda's greed—losing cloth at two monasteries just as a greedy dog lost both meals in a past life—and the group of six bhikṣus demanding night-time allocations and taking choice trees in Kosala, prompting the rule that trees, open grounds, and grassy spots are also assigned by seniority.
+- **Quarrelsome visitors, Vinaya study, and twelve officers:** Answering Upālin, the Buddha permits residents expecting quarrelsome bhikṣus to appoint three lodging assigners and six receivers covering every area of the monastery until the visitors settle down, while forbidding Aśvaka and Punarvasuka at Kiṭāgiri from using that procedure against well-behaved bhikṣus. Because Vinaya is deep and avoided, he sets out six sets of five benefits for masters of Vinaya, prescribes respectful postures and accuracy for Upālin and others giving and receiving Vinaya instruction, and lays down five disqualifications (acting from partiality, hatred, delusion, fear, or ignorance of assigned versus unassigned quarters) and five qualifications, along with the formal motion and act, for appointing twelve monastic officers from the lodging assigner (*vihāroddeśaka*) to the hall-attendant (*prāsādavārika*).
+
+### About this edition
+
+Based on Raniero Gnoli's edition of the Gilgit manuscript of the Śayanāsanavastu and the Adhikaraṇavastu (Serie Orientale Roma 50, Rome, 1978). The data entry was done by Seishi Karashima, with normalisation and conversion by Reinhold Grünendahl and Maximilian Mehner.[^gretil-sayan] In places pairs of the letter *ḥ* stand around a word or passage, apparently for damaged editorial marks.[^gretil-sayan]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawai‘i Press.
+[^hiraoka1998]: Hiraoka, S. (1998). The relation between the *Divyāvadāna* and the *Mūlasarvāstivāda Vinaya*. *Journal of Indian Philosophy*, *26*(5), 419–434.
+[^gretil-sayan]: Göttingen State and University Library. (n.d.). *Śayanāsanavastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zayanAsanavastu.xml
+
+## Text
 
 Śayanāsanavastu
 

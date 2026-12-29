@@ -9,16 +9,75 @@ gretil_id: sa_vajracchedikA-prajJApAramitA-gilgit
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vajracchedikA-prajJApAramitA-gilgit.xml
 source_edition: 'G. Schopen, "The Manuscript of the Vajracchedikā Found at Gilgit", in: Studies in the Literature of the Great Vehicle, Three Mahāyāna Buddhist Texts, ed. L.O. Gomez and J.A. Silk, Ann Arbor 1989, pp. 89-141.'
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+summary_override: true
+summary: The Gilgit manuscript of the Vajracchedikā Prajñāpāramitā, preserving the second half from folio 5 (section 13) through the final colophon.
+english_title: The Diamond Sūtra
+parallels:
+  - tradition: chinese
+    ref: T 235
+    title: 金剛般若波羅蜜經 (Kumārajīva, 402 CE)
+    url: https://cbetaonline.dila.edu.tw/en/T0235_001
+  - tradition: chinese
+    ref: T 236a
+    title: 金剛般若波羅蜜經 (Bodhiruci, 509 CE)
+    url: https://cbetaonline.dila.edu.tw/en/T0236a001
+  - tradition: chinese
+    ref: T 237
+    title: 金剛般若波羅蜜經 (Paramārtha, 558–569 CE)
+    url: https://cbetaonline.dila.edu.tw/en/T0237_001
+  - tradition: chinese
+    ref: T 238
+    title: 金剛能斷般若波羅蜜經 (Dharmagupta, 605–616 CE)
+    url: https://cbetaonline.dila.edu.tw/en/T0238_001
+  - tradition: chinese
+    ref: T 220 (9)
+    title: 大般若波羅蜜多經 第九會能斷金剛分 (Xuanzang, 660–663 CE)
+    url: https://cbetaonline.dila.edu.tw/en/T0220_577
+  - tradition: chinese
+    ref: T 239
+    title: 佛說能斷金剛般若波羅蜜多經 (Yijing, 703 CE)
+    url: https://cbetaonline.dila.edu.tw/en/T0239_001
+intro_updated: 2026-12-30
 ---
 
 # Vajracchedikā Prajñāpāramitā-Gilgit
+
+## Introduction
+
+### Background
+
+The *Vajracchedikā Prajñāpāramitā* ("The Diamond Sūtra", more literally "The Diamond Cutter Perfection of Wisdom") is a short Mahāyāna sūtra belonging to the Perfection of Wisdom (*prajñāpāramitā*) literature, where it is also known by its traditional length as the *Triśatikā*, the version in three hundred lines.[^tucci1956] In his 2006 study and translation, Paul Harrison showed that the text circulating in Greater Gandhāra—across present-day Afghanistan and northern Pakistan—during the sixth and seventh centuries preserved an older, shorter Sanskrit recension that stays much closer to Kumārajīva's early Chinese translation than to later expanded Sanskrit versions.[^harrison2006]
+
+In East Asia, the sūtra was translated into Chinese six times between the early fifth and early eighth centuries.[^cbeta-vajra] The earliest rendering, made by Kumārajīva in the early fifth century (T 235, traditionally dated to 402 CE), was followed by translations from Bodhiruci (T 236a, 509 CE), Paramārtha (T 237, 558–569 CE), Dharmagupta (T 238, 605–616 CE), Xuanzang—who included a more literal version as the ninth assembly of his six-hundred-fascicle *Mahāprajñāpāramitā* compilation (T 220, fascicle 577, 660–663 CE)—and Yijing (T 239, 703 CE).[^cbeta-vajra]
+
+In India, the sūtra attracted classical commentaries from both Yogācāra and Madhyamaka thinkers, preserved across Sanskrit, Chinese, and Tibetan translations.[^tucci1956][^saccone2023] On the Yogācāra side, a set of seventy root verses known as the *Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ*, attributed to Asaṅga (and linked by tradition to Maitreya), maps out the sūtra's structure, and Vasubandhu composed a prose commentary expanding on those verses; Giuseppe Tucci examined this paired commentarial tradition in his 1956 study, noting how it reads the sūtra's negations through Yogācāra ideas such as representation-only (*vijñaptimātra*) and the overcoming of subject-object duality.[^tucci1956] Later, the eighth-century Madhyamaka thinker Kamalaśīla wrote the *Vajracchedikāṭīkā*. Studying Kamalaśīla's commentary, Margherita Serena Saccone shows how he weaves formal Buddhist logic and epistemology directly into scriptural exegesis of the bodhisattva path—for instance, inserting a philosophical refutation of the self (*ātman*) that engages Nyāya and Vaiśeṣika opponents, including Uddyotakara's claim that the self is perceptible, while commenting on the sūtra.[^saccone2023]
+
+A major modern debate around the *Vajracchedikā* centres on how to interpret its recurring claim that any spot of earth where the discourse is spoken or taught becomes like a shrine (*caitya*) worthy of veneration.[^schopen1975][^drewes2007] In 1975, Gregory Schopen argued that this formula points to an early Mahāyāna "cult of the book", in which localised groups built their religious identity and ritual worship around written sūtras enshrined much like bodily relics.[^schopen1975] Three decades later, David Drewes re-examined the same formula and questioned Schopen's sociological conclusion: Drewes argued that comparing the site of a sūtra's recitation to a shrine functions primarily as a literary simile praising sacred speech—echoing similar expressions across Indian and non-Mahāyāna literature—rather than evidence of communities organised around worshipping physical books, especially given how fluid and oral early Mahāyāna sūtra transmission remained.[^drewes2007]
+
+### Summary
+
+This witness preserves the second half of the *Vajracchedikā Prajñāpāramitā* from folio 5 (section 13) through the final colophon, covering the title of the sūtra, the comparison of giving bodies or treasures with upholding a four-line verse, past, present and future mind, the thirty-two marks, the closing verse comparing constructed phenomena to a star, darkness, a lamp, an illusion, dew, a bubble, a dream, a flash of lightning and a cloud, and the assembly’s rejoicing.
+
+### About this edition
+
+A transcription of the Gilgit manuscript as edited by Gregory Schopen in "The Manuscript of the Vajracchedikā Found at Gilgit" (in Gómez & Silk (Eds.), Studies in the Literature of the Great Vehicle, Ann Arbor, 1989, pp. 89–141). It marks the folios of the manuscript and gives concordances to other editions. Klaus Wille keyed it for GRETIL.[^gretil-gilgit]
+
+[^tucci1956]: Tucci, G. (1956). *Minor Buddhist texts, part I* (Serie Orientale Roma, Vol. 9, Part 1). Istituto Italiano per il Medio ed Estremo Oriente.
+[^harrison2006]: Harrison, P. (2006). Vajracchedikā Prajñāpāramitā: A new English translation of the Sanskrit text based on two manuscripts from Greater Gandhāra. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 3, pp. 133–159). Hermes Publishing. https://hermesorder.no/docs/BMSC_3_2006.pdf
+[^cbeta-vajra]: Chinese Buddhist Electronic Text Association (CBETA). (n.d.). *Taishō shinshū daizōkyō* (entries T 220 [fasc. 577], T 235, T 236a, T 237, T 238, and T 239). CBETA Online. https://cbetaonline.dila.edu.tw/en/T0235_001
+[^saccone2023]: Saccone, M. S. (2023). The *Vajracchedikā*, the self, and the path: Kamalaśīla on logic and scriptures. *Asiatische Studien – Études Asiatiques, 77*(1), 89–115. https://doi.org/10.1515/asia-2023-0001
+[^schopen1975]: Schopen, G. (1975). The phrase "sa pṛthivīpradeśaś caityabhūto bhavet" in the *Vajracchedikā*: Notes on the cult of the book in Mahāyāna. *Indo-Iranian Journal, 17*(3–4), 147–181. https://doi.org/10.1163/000000075790079574
+[^drewes2007]: Drewes, D. (2007). Revisiting the phrase "sa pṛthivīpradeśaś caityabhūto bhavet" and the Mahāyāna cult of the book. *Indo-Iranian Journal, 50*(2), 101–143. https://doi.org/10.1163/000000007790085815
+[^gretil-gilgit]: Göttingen State and University Library. (n.d.). *Vajracchedikā Prajñāpāramitā-Gilgit* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vajracchedikA-prajJApAramitA-gilgit.xml
+
+## Text
 
 TRANSCRIPTION OF THE GILGIT TEXT
 

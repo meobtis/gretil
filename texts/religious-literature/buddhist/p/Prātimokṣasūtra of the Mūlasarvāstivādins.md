@@ -7,18 +7,65 @@ script: iast
 language: sa
 gretil_id: sa_prAtimokSasUtra-of-the-mUlasarvAstivAdins
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prAtimokSasUtra-of-the-mUlasarvAstivAdins.xml
-source_edition: 'Anukul Chandra Banerjee: Prātimokṣa-sūtra (Mūlasarvāstivāda), Calcutta 1954. [First published in IHQ 29 (1953), pp. 162-174.] Reprinted with slight modifications (not indicated) as: Prātimokṣa Sūtra, in: Two Buddhist Vinaya Texts in Sanskrit, Prātimokṣa Sūtra and Bhikṣukarmavākya, ed. Anukul Chandra Banerjee, Calcutta 1977, pp. 1-56. Faks. in GBM 17-60'
+source_edition: "Anukul Chandra Banerjee: Prātimokṣa-sūtra (Mūlasarvāstivāda), Calcutta 1954. [First published in IHQ 29 (1953), pp. 162-174.] Reprinted with slight modifications (not indicated) as: Prātimokṣa Sūtra, in: Two Buddhist Vinaya Texts in Sanskrit, Prātimokṣa Sūtra and Bhikṣukarmavākya, ed. Anukul Chandra Banerjee, Calcutta 1977, pp. 1-56. Faks. in GBM 17-60"
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: The Mūlasarvāstivāda Prātimokṣasūtra
+summary: The fortnightly disciplinary code for Mūlasarvāstivāda bhikṣus, opening with verses and poṣadha preliminaries, setting out 258 rules across eight classes—from four pārājika offences to 108 śaikṣa trainings and seven dispute-settlement procedures—and ending with closing verses.
+parallels:
+  - tradition: chinese
+    ref: T 1454
+    title: 根本說一切有部戒經 (Genben Shuoyiqieyoubu jie jing)
+    url: https://cbetaonline.dila.edu.tw/en/T1454_001
+  - tradition: chinese
+    ref: T 1442
+    title: 根本說一切有部毘奈耶 (Genben Shuoyiqieyoubu pinaiye)
+    url: https://cbetaonline.dila.edu.tw/en/T1442_001
+intro_updated: 2026-12-30
 ---
 
 # Prātimokṣasūtra of the Mūlasarvāstivādins
+
+## Introduction
+
+### Background
+
+The *Prātimokṣasūtra of the Mūlasarvāstivādins* is the disciplinary code recited every fortnight by fully ordained *bhikṣu*s of the Mūlasarvāstivāda school at their *poṣadha* ceremony, and it serves as the structural core around which the *Vinayavibhaṅga* builds its legal commentary.[^clarke2015] Drawing on epigraphic and institutional evidence from northern and north-western India, Gregory Schopen dates the redaction of the Mūlasarvāstivāda Vinaya corpus from the early centuries of the Common Era through roughly the fifth or sixth century, arguing that its detailed rules reflect the practical legal and administrative realities of settled Indian monasteries.[^schopen2004]
+
+Outside India, the code passed into both Chinese and Tibetan canons. Yijing translated the *bhikṣu* code into Chinese in 710 CE as the *Genben Shuoyiqieyoubu jie jing* (T 1454) alongside the full *Vinayavibhaṅga* (T 1442).[^clarke2015][^cbeta-t1454] In Tibet, the Mūlasarvāstivāda Vinaya became the sole canonical ordination lineage, where the *Prātimokṣasūtra* (*So sor thar pa'i mdo*) stands at the head of the Kangyur's Discipline section, accompanied in the Tengyur by Indian exegetical works such as Vimalamitra's *Prātimokṣasūtraṭīkāvinayasamuccaya* and Guṇaprabha's *Vinayasūtra*.[^clarke2015]
+
+In comparative Vinaya scholarship, this code sits alongside the Pāli *Bhikkhupātimokkha* and the codes of other early Indian schools such as the Sarvāstivādins and Mahāsāṃghikas. Comparing the Sanskrit *Prātimokṣasūtra*s of the Mahāsāṃghikas and the Mūlasarvāstivādins, Charles S. Prebish notes that while both share the same major offence classes, the Mūlasarvāstivāda recension expands the minor training rules (*śaikṣa*) considerably to 108 alongside its own framing verses and wording.[^prebish1975] W. Pachow's cross-tradition comparison across Sanskrit, Pāli, Chinese, and Tibetan versions likewise treats the Mūlasarvāstivāda code as one of the fullest surviving Sthavira-derived recensions, showing how later traditions elaborated everyday etiquette while keeping the main legal categories stable.[^pachow1955]
+
+### Summary
+
+The *Prātimokṣasūtra of the Mūlasarvāstivādins* has no narrative frame story. It sets out the liturgy recited at the fortnightly *poṣadha* assembly on the fourteenth or fifteenth day, with a presiding *bhikṣu* addressing the gathered community (*āyuṣmān*s) and inviting silent affirmation of purity after each section:
+
+- **Opening verses and *poṣadha* preliminaries:** Begins with homage to the Omniscient One and seventeen verses praising the *prātimokṣa* as the heart of the Vinaya ocean, an antidote to poor virtue, a raft across the cycle of rebirth, and the teacher after the Buddha's extinguishment. A prose exhortation notes how much of the hot season remains, warns that ageing and death draw near, urges diligent practice since awakening is reached through heedfulness, and calls for proxies (*chanda*) and declarations of purity from absent *bhikṣu*s. After further verses likening the *prātimokṣa* to a sharp bridle for the mind, the presiding *bhikṣu* moves the formal resolution (*jñapti*) to hold the *poṣadha*, warning that anyone who remembers an offence during the triple announcement and stays silent incurs a deliberate lie, an obstructive factor (*antarāyika dharma*).
+- **Four offences entailing expulsion (*pārājika*):** Sexual intercourse (including with animals), taking what is not given of value sufficient for royal arrest, binding, or banishment, intentionally taking human life or inciting or aiding someone to die, and falsely claiming superhuman attainments (*uttaramanuṣyadharma*) when not merely mistaken through conceit. Offenders permanently lose communion and shared enjoyment with the saṅgha.
+- **Thirteen offences entailing community suspension (*saṃghāvaśeṣa*):** Intentional emission of semen, lustful bodily contact with a woman, lewd speech, inviting sexual service, acting as a go-between, building a personal hut beyond set dimensions (twelve by seven *sugata*-spans) or on a contested or inaccessible site without assembly inspection, building a large monastery without site approval, making groundless or contrived *pārājika* accusations out of malice, persisting in splitting the saṅgha (after three admonitions), supporting a schismatic (after three admonitions), corrupting lay families while accusing the saṅgha of bias (after three admonitions), and refusing lawful correction (*durvācya*, after three admonitions). Nine take effect at once and four upon a third admonition; offenders undergo involuntary penance (*akāmaparivāsa*), six nights of *mānatva*, and rehabilitation by a saṅgha of at least twenty *bhikṣu*s.
+- **Two undetermined cases (*aniyata*) and thirty rules entailing forfeiture and expiation (*naisargika-pāyantika*):** The *aniyata* rules cover sitting alone with a woman in a concealed seat—either suitable or unsuitable for sexual misconduct—when charged by a trustworthy female lay follower (*upāsikā*). The thirty *naisargika-pātayantika* rules govern holding extra robes beyond ten days, spending a night apart from one's three robes, keeping unfinished out-of-season robe-cloth beyond a month, having an unrelated *bhikṣuṇī* wash, dye, or beat old robes or accept robes from her, asking laypeople for robes outside loss or theft emergencies, influencing donors or messengers handling robe-funds, silk and pure-black woollen mats, six-year mat durability, patching new sitting-cloths, carrying wool beyond three *yojana*s, accepting gold or silver, trading and money dealings, extra bowls and replacing a bowl with fewer than five mends, begging thread or influencing weavers, reclaiming given robes, storing rains-cloth or forest robes improperly, diverting saṅgha gains to oneself, and keeping ghee, oil, honey, or molasses beyond seven days.
+- **Ninety expiatory rules (*pāyantika*) and four rules of confession (*pratideśanīya*):** The ninety *pāyantika* rules regulate false speech, belittling others, slander, reviving settled disputes, teaching women or the unordained improperly, disclosing grave offences or true attainments to the unordained, disparaging the *prātimokṣa* recitation, harming seeds or plants, disrespecting communal furniture or lodging, pouring water containing living beings onto grass or earth, instructing *bhikṣuṇī*s without authorisation or after sunset, travelling or boating with *bhikṣuṇī*s, eating in excess or at the wrong time or storing food, consuming unoffered food or water with living creatures, giving food to naked renunciants, visiting armies, hitting or threatening a *bhikṣu*, hiding a grave offence, holding and refusing to renounce the view that obstructive factors do not obstruct (with a parallel rule for a *śramaṇoddeśa*), handling valuables, bathing too often outside season or illness, killing animals, tickling or water-play, hiding a *bhikṣu*'s bowl or robe, travelling with unescorted women or thieves, ordaining anyone under twenty, digging earth, rejecting senior Vinaya teachers, eavesdropping on quarrels, drinking alcohol, entering a village or royal inner quarters unseasonably, feigning ignorance of the rules, and making bone or horn needle-cases or oversized seats, mats, and robes. Four *pratideśanīya* rules require formal confession outside the monastery for taking food from an unrelated *bhikṣuṇī*, failing to restrain a *bhikṣuṇī* directing a meal, taking uninvited food from trainee households, or eating improperly in dangerous forest dwellings.
+- **108 training rules (*śaikṣa*) and seven dispute-settlement procedures (*adhikaraṇaśamatha*):** The 108 *śaikṣa* trainings cover wearing robes evenly without awkward folds, entering and sitting calmly in lay homes with lowered gaze and restrained posture, receiving and eating alms-food respectfully without slurping, puffing, licking fingers or bowl, or spilling grains, teaching Dharma only to respectful listeners (never to those standing, seated higher, wearing headgear, riding vehicles, or carrying weapons), and refraining from relieving oneself or spitting on green grass, in water, or while standing unless ill, or climbing trees higher than a person's height except in danger. Seven *adhikaraṇaśamatha* procedures settle disputes by resolution in presence, recollection, non-delusion, majority decision, investigating the person's nature, covering over as with grass, and confession.
+- **Closing prose and verses:** A prose recapitulation confirms the eight classes and urges the assembly to practise harmoniously with keen guarding of the mind, awareness, and heedfulness. Eighteen closing verses—including patience as the highest austerity, non-harming, guarding body, speech, and mind, and the *prātimokṣa* proclaimed by the seven Buddhas from Vipaśyin to Śākyamuni Gautama—bring the *poṣadha* recitation to a close.
+
+### About this edition
+
+The GRETIL text follows Anukul Chandra Banerjee's edition (first published in the *Indian Historical Quarterly* 29, 1953; Calcutta, 1954; reprinted in *Two Buddhist Vinaya Texts in Sanskrit*, Calcutta, 1977), whose record also points to a facsimile of the manuscript in the Gilgit Buddhist Manuscripts series. Klaus Wille keyed the text; Reinhold Grünendahl and Maximilian Mehner later normalised it and converted it to TEI XML, and GRETIL published the TEI file on 31 July 2020.[^gretil-pratimoksa]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawai‘i Press.
+[^cbeta-t1454]: Yijing (Trans.). (n.d.). *Genben Shuoyiqieyoubu jie jing* [根本說一切有部戒經, Taishō Tripiṭaka No. 1454, Vol. 24]. CBETA Online. https://cbetaonline.dila.edu.tw/en/T1454_001
+[^prebish1975]: Prebish, C. S. (1975). *Buddhist monastic discipline: The Sanskrit Prātimokṣa Sūtras of the Mahāsāṃghikas and Mūlasarvāstivādins*. Pennsylvania State University Press.
+[^pachow1955]: Pachow, W. (1955). *A comparative study of the Prātimokṣa: On the basis of its Chinese, Tibetan, Sanskrit, and Pāli versions*. Sino-Indian Cultural Society.
+[^gretil-pratimoksa]: Göttingen State and University Library. (n.d.). *Prātimokṣasūtra of the Mūlasarvāstivādins* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prAtimokSasUtra-of-the-mUlasarvAstivAdins.xml
+
+## Text
 
 namaḥ sarvajñāya //
 

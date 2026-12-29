@@ -7,18 +7,66 @@ script: iast
 language: sa
 gretil_id: sa_pravAraNAvastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pravAraNAvastu.xml
-source_edition: 'Jin-il Chung, Die Pravāraṇā in den kanonischen Vinaya-Texten der Mūlasarvāstivādin und der Sarvāstivādin, Göttingen 1998 (Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-Funden, Beiheft 7). = Pravā-v; Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mūlasarvāstivādavinayavastu, part IV (Calcutta 1950), pp. 119-130: Pravāraṇāvastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Śata-Piṭaka Series 10). (Some parts of the folios of the Anavaptagāthās of the Bhaiṣajyavastu and some Prajñāpāramitā texts are not reproduced); repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection are not reproduced anymore); MSV IV = Gilgit Manuscript, ed. N. Dutt, vol. III, part IV, Calcutta 1950. MSV,Wi = K. Wille: Die handschriftliche Überlieferung des Vinayavastu der Mūlasarvāstivādin, Stuttgart 1990 (Verzeichnis der orientalischen Handschriften in Deutschland, Suppl.-Bd. 30) [= Diss., 1987]; SHT = Sanskrithandschriften aus den Turfanfunden, ed. E. Waldschmidt et al., vol. 1ff., Wiesbaden/Stuttgart 1965ff. (Verzeichnis der orientalischen Handschriften in Deutschland, X,1ff.).'
+source_edition: "Jin-il Chung, Die Pravāraṇā in den kanonischen Vinaya-Texten der Mūlasarvāstivādin und der Sarvāstivādin, Göttingen 1998 (Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-Funden, Beiheft 7). = Pravā-v; Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mūlasarvāstivādavinayavastu, part IV (Calcutta 1950), pp. 119-130: Pravāraṇāvastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Śata-Piṭaka Series 10). (Some parts of the folios of the Anavaptagāthās of the Bhaiṣajyavastu and some Prajñāpāramitā texts are not reproduced); repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection are not reproduced anymore); MSV IV = Gilgit Manuscript, ed. N. Dutt, vol. III, part IV, Calcutta 1950. MSV,Wi = K. Wille: Die handschriftliche Überlieferung des Vinayavastu der Mūlasarvāstivādin, Stuttgart 1990 (Verzeichnis der orientalischen Handschriften in Deutschland, Suppl.-Bd. 30) [= Diss., 1987]; SHT = Sanskrithandschriften aus den Turfanfunden, ed. E. Waldschmidt et al., vol. 1ff., Wiesbaden/Stuttgart 1965ff. (Verzeichnis der orientalischen Handschriften in Deutschland, X,1ff.)."
 contributors:
-- 'data entry: Jin-il Chung & Klaus Wille'
-- 'contribution to GRETIL: Jin-il Chung & Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Jin-il Chung & Klaus Wille"
+  - "contribution to GRETIL: Jin-il Chung & Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: The Chapter on Lifting Restrictions
+summary: The third chapter of the Mūlasarvāstivāda Vinayavastu, setting out the legal procedures, formulas, and exceptions for the pravāraṇā invitation ceremony held at the end of the three-month rains retreat.
+parallels:
+  - tradition: pali
+    ref: Vin Mv 4
+    title: Pavāraṇākkhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/3V/4.html
+  - tradition: chinese
+    ref: T 1446
+    title: 根本說一切有部毘奈耶隨意事
+    url: https://cbetaonline.dila.edu.tw/en/T1446_001
+  - tradition: tibetan
+    ref: Toh 1-3
+    title: Dgag dbye'i gzhi
+    url: https://84000.co/translation/toh1-3
+intro_updated: 2026-12-30
 ---
 
 # Pravāraṇāvastu
+
+## Introduction
+
+### Background
+
+The *Pravāraṇāvastu* ("The Chapter on Lifting Restrictions") is the third of the seventeen chapters of the *Vinayavastu*, the opening division of the Mūlasarvāstivāda Vinaya alongside the *Vinayavibhaṅga*, *Vinayakṣudraka*, and *Uttaragrantha*.[^clarke2015] As Shayne Clarke notes in his survey of Buddhist legal literature, the Mūlasarvāstivāda Vinaya is far larger than the other surviving Vinaya codes and characteristically combines formal communal procedures (*karmavācanā*) with detailed casuistic rulings.[^clarke2015] Drawing on epigraphic and institutional evidence from northern and north-western India, Gregory Schopen places the compilation of this corpus across the Kuṣāṇa and Gupta periods—roughly the early centuries of the Common Era through the fifth or sixth century—arguing that its detailed rules reflect the practical legal administration of settled Indian monasteries rather than simple memories of the Buddha's lifetime.[^schopen2004]
+
+Comparing the *pravāraṇā* regulations across the Mūlasarvāstivāda and Sarvāstivāda Vinayas, Jin-il Chung shows how both traditions preserve a shared core of ceremonial formulas and legal exceptions—covering shortened procedures in emergencies, proxy declarations, and disputed halts—while arranging and phrasing them differently within their respective disciplinary collections.[^chung1998] Outside India, Yijing translated the chapter into Chinese around the turn of the eighth century as the *Genben Shuoyiqieyoubu pinaiye suiyi shi* (T 1446).[^clarke2015][^t1446] In the Tibetan Kangyur, it survives in the Discipline section as *Dgag dbye'i gzhi* (Toh 1-3), translated in the late eighth or early ninth century by the Kashmiri and Indian preceptors Sarvajñādeva, Vidyākaraprabha, and Dharmākara together with the Tibetan translator dPal gyi lhun po, and later revised by Vidyākaraprabha and sKa ba dPal brtsegs.[^clarke2015][^eimer1983] Its counterpart in the Pāli Vinaya is the *Pavāraṇākkhandhaka* (*Mahāvagga* 4), which likewise sets out the procedures for the invitation ceremony closing the rains retreat.[^clarke2015][^chung1998]
+
+### Summary
+
+Preserved in numbered sections (2.3.2–13.4, with the opening sections 1.1–2.3.1, section 8.2, and the closing section 14 missing in the surviving Sanskrit text, and interspersed with topical summary verses, *uddāna*), the *Pravāraṇāvastu* records procedural dialogues and rulings rather than extended narrative episodes. Principal speakers are the Buddha Bhagavān, āyuṣmān Upāli (who raises legal questions throughout), and an unnamed bhikṣu who asks how to handle a sick fellow bhikṣu.
+
+- **Appointing the *pravāraka* and the invitation formula (2.3.2–3.2):** The saṅgha may not appoint a bhikṣu to conduct *pravāraṇā* if he acts out of desire, hatred, delusion, or fear, or does not know what counts as valid or invalid *pravāraṇā*; it must appoint one free of those faults who knows both. After preparing seats and obtaining his consent, a bhikṣu puts forward a formal motion (*jñapti*) and act (*karman*) for the appointment. On the fifteenth day, each bhikṣu invites admonition three times regarding anything seen, heard, or suspected and undertakes to make amends according to Dharma and Vinaya (with bhikṣuṇīs inviting afterwards). Answering Upāli, the Buddha defines four combinations of lawful or unlawful acts by a united or divided saṅgha, stating that only a lawful *pravāraṇā* carried out by a united saṅgha is valid.
+- **Proxy *pravāraṇā* for an ill bhikṣu (4.1–4.7):** When a bhikṣu asks what to do for a severely ill bhikṣu in another residence, the Buddha permits one messenger (*pravāraṇāgrāhaka*) to convey the *pravāraṇā* of one, two, or as many ill bhikṣus as can be named in the assembly. The giver (*pravāraṇādāyaka*) removes his sandals, arranges his upper robe over one shoulder, sits squatting with joined palms, and declares his purity three times by bodily or verbal intimation (failing which the whole saṅgha must go to him or bring him into the assembly). The messenger must travel decorously—never running, leaping over ditches, stepping two rungs at a time, leaving the boundary, sleeping, or entering meditative attainment—and announce the sick bhikṣu's consent and invitation before the assembly; if the messenger dies on the way or before speaking, or declares himself to have returned to lay life, a novice, excluded, guilty of a grave offence, or of a separate community, the proxy does not count and must be fetched again.
+- **Quorums by number of resident bhikṣus (5.1–5.3):** Answering Upāli on how a single bhikṣu living alone observes the fifteenth day, the Buddha instructs him to sweep and prepare the monastery, arrange seats, give a Dharma recitation, and look in the four directions from higher ground; if pure, like-minded bhikṣus arrive he invites admonition before them, and if none arrive he takes his seat and resolves *pravāraṇā* alone. Where two or three bhikṣus reside they declare it to each other in seniority order; where four reside they perform a formal motion without appointing a *pravāraka*; where five reside they appoint a *pravāraka* without taking a sick bhikṣu's proxy; and where six or more reside they both appoint a *pravāraka* and take a sick bhikṣu's proxy.
+- **Halting *pravāraṇā* and shortened procedures (6.1–8.1):** The text lists lawful and unlawful halts (*sthāpana*) in one-fold, two-fold, and three-fold *pravāraṇā*: halting before the spoken formula finishes is lawful, whereas halting after the final statement concludes is unlawful. Alongside the standard three-fold procedure, the Buddha allows a one-fold *pravāraṇā* in pressing situations—when many bhikṣus are gathered, rain threatens bedding left outdoors, a king and retinue bring abundant cloth and food, bandits raid a settlement and threaten the monastery, an unwise bhikṣu insults or touches a woman and angry townsfolk threaten forced royal service, an unhygienic bhikṣu provokes non-humans, wild beasts, or nāgas, or wildfire or mountain flood threatens the monastery—a two-fold procedure when there is no room for a third, and a group *pravāraṇā* (*gaṇapravāraṇā*) when road turmoil forces bhikṣus to pack robes and bowls and depart together. Answering Upāli, the Buddha confirms that a pre-retreat agreement regarding visiting relatives does not override the duty to grant proxy *pravāraṇā*.
+- **Improper halts, captured bhikṣus, offences, and accusers (9.1–10.3):** Attempts to halt *pravāraṇā* over an issue without a person, a person without an issue, or both without grounds are disallowed because *pravāraṇā* is for self-purification. If a bhikṣu is held by a king, bandits, or enemies, the saṅgha sends messengers twice to seek his release as a fellow practitioner of the optimal life; if unsuccessful, they hold *pravāraṇā* within a smaller boundary (*maṇḍalaka*) and strive for his release the next day. A bhikṣu who recalls an offence remedies it according to its class—expulsion, formal resolve, or confession—before *pravāraṇā*. When one bhikṣu accuses another during *pravāraṇā*, the saṅgha checks whether the accuser is restrained in body and speech, learned in Sūtra, Vinaya, and Mātṛkā, and truthful in distinguishing Dharma from non-Dharma; an unqualified accuser is restrained or instructed, while a qualified accuser is questioned closely on the offence, time, place, and posture.
+- **Incomplete assemblies, quarrelsome visitors, and illness (11.1–13.4):** Resident bhikṣus who perform *pravāraṇā* early without waiting for absent companions incur an offence, and a later smaller group must repeat the procedure. Asked how residents should respond when quarrelsome incoming bhikṣus arrive intending to disrupt *pravāraṇā*, the Buddha allows them to postpone the ceremony past two or three observance days, form emergency small circles, welcome the visitors politely to take their robes and bowls, offer Dharma talks, or explain that they are holding an observance day for a four-month *pravāraṇā* until the visitors calm down. Finally, neither an ill bhikṣu nor a healthy bhikṣu acting on or against an ill bhikṣu—directly or by messenger—may halt *pravāraṇā*, because the ill bhikṣu is unfit for the procedure.
+
+### About this edition
+
+The GRETIL text follows Jin-il Chung's study and edition, *Die Pravāraṇā in den kanonischen Vinaya-Texten der Mūlasarvāstivādin und der Sarvāstivādin* (Göttingen, 1998; Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-Funden, Beiheft 7), and refers to Nalinaksha Dutt's edition in Gilgit Manuscripts, vol. III, part 4 (Calcutta, 1950). Data entry was by Jin-il Chung and Klaus Wille; the text was later normalised and converted to TEI markup by Reinhold Grünendahl and Maximilian Mehner. Passages that are lost in Sanskrit are marked as such, and some are supplied from Turfan fragments (SHT 4473).[^gretil-prava]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawai‘i Press.
+[^chung1998]: Chung, J.-I. (1998). *Die Pravāraṇā in den kanonischen Vinaya-Texten der Mūlasarvāstivādin und der Sarvāstivādin* (Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-Funden, Beiheft 7). Vandenhoeck & Ruprecht.
+[^t1446]: Yijing (Trans.). (n.d.). *Genben Shuoyiqieyoubu pinaiye suiyi shi* [根本說一切有部毘奈耶隨意事, Taishō Tripiṭaka No. 1446, Vol. 23]. CBETA Online. https://cbetaonline.dila.edu.tw/en/T1446_001
+[^eimer1983]: Eimer, H. (1983). *Rab tu ’byuṅ ba’i gźi: Die tibetische Übersetzung des Pravrajyāvastu im Vinaya der Mūlasarvāstivādins* (Asiatische Forschungen, Vol. 82). Otto Harrassowitz.
+[^gretil-prava]: Göttingen State and University Library. (n.d.). *Pravāraṇāvastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pravAraNAvastu.xml
+
+## Text
 
 Pravāraṇāvastu
 

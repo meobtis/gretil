@@ -7,18 +7,52 @@ script: iast
 language: sa
 gretil_id: sa_ahorAtravratacaityasevAnuzaMsAvadAna
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ahorAtravratacaityasevAnuzaMsAvadAna.xml
-source_edition: 'R. Handurukande, Three Sanskrit Texts on Caitya Worship: In Relation to the Ahorātravrata, Tokyo 2000 (Studia Philologica Buddhica, Monograph Series, 16).'
+source_edition: "R. Handurukande, Three Sanskrit Texts on Caitya Worship: In Relation to the Ahorātravrata, Tokyo 2000 (Studia Philologica Buddhica, Monograph Series, 16)."
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: Avadāna on the Benefits of Serving Caityas in the Day-and-Night Vow
+summary: A 356-verse avadāna in which Upagupta, answering King Aśoka at the Kukkuṭārāma, recounts the Buddha’s teaching at Jetavana on the rules, ritual procedures, and benefits of the day-and-night vow (ahorātravrata) and caitya worship.
+intro_updated: 2026-12-30
 ---
 
 # Ahorātravratacaityasevānuśaṃsāvadāna
+
+## Introduction
+
+### Background
+
+The *Ahorātravratacaityasevānuśaṃsāvadāna* (“Avadāna on the Benefits of Serving Caityas in the Day-and-Night Vow”) belongs to the medieval Nepalese Sanskrit *avadānamālā* and *vrata* traditions of the Kathmandu Valley.[^handurukande2000] Within that literary corpus, it is transmitted as the tenth chapter of the *Aśokāvadānamālā*, a verse anthology structured around dialogues between King Aśoka and the elder Upagupta.[^handurukande2000] It also forms part of a small group of closely related Sanskrit texts on *stūpa* (*caitya*) devotion centred on the *ahorātravrata*, alongside the prose and mixed prose-and-verse versions of the *Ahorātravratakathā*.[^handurukande2000]
+
+In her study of these three works, Ratna Handurukande examines how the *Ahorātravratacaityasevānuśaṃsāvadāna* blends *avadāna* storytelling with prescriptive ritual instructions for keeping a continuous day-and-night vigil at a *caitya*.[^handurukande2000] Anthropological and textual studies of Newar Buddhism in Nepal shed further light on how such texts worked in practice. Todd Lewis explains that lay *vratas*—structured fasts and *caitya* devotions overseen by *vajrācārya* priests—and their accompanying *avadāna* narratives form a single ritual system: devotees undertake the observance to generate merit and counter negative action, while the *avadāna* is recited to connect everyday devotional acts with the path to awakening.[^lewis2000] Alexander von Rospatt likewise situates *caitya* worship within the Kathmandu Valley’s broader Vajrayāna ritual economy, where the *stūpa* serves as the focal monument for consecration, merit-making, and communal rites.[^rospatt1999]
+
+### Summary
+
+The *Ahorātravratacaityasevānuśaṃsāvadāna* opens with homage to the Three Jewels and unfolds through a nested dialogue in 356 verses. At the Kukkuṭārāma, King Aśoka asks Upagupta to explain the rules and merits of the *caitya* vow and the *ahorātravrata*. Upagupta answers by recounting what the Buddha once taught at Jetavana—before an assembly of bhikṣus, bhikṣuṇīs, bodhisattvas, devas, nāgas, yakṣas, and laypeople of all social classes—when questioned by the elder Subhūti. Within the Buddha’s reply, the teacher Vasubandhu instructs King Indrapṛṣṭa of Gandhavatī in Pūrvavideha on the vow as he himself heard it from the past buddha Vipaśyin.
+
+The text presents the following teachings, ritual rules, and precedents:
+
+- **Nature and value of the vow:** Vasubandhu states that all past, present, and future buddhas, as well as bodhisattvas and devas, have practised the *ahorātravrata*. Anyone who observes it with confidence and devotion—or even sees, hears of, or rejoices in it—avoids bad destinations, exhausts grave misdeeds, arouses the mind of awakening, and eventually attains buddhahood.
+- **Time, place, and preparation:** The vow may be observed at a *svayaṃbhūcaitya* site, a monastery, a river confluence, a pilgrimage place, a park, or a clean dwelling, especially on the full-moon day of Āśvina and under the *aśvinī* and *puṣya* conjunction on a Sunday. After purifying the ground, setting up a *dharmaśālā* with four banners and a canopy, and having a *vajrācārya* (*vajrin*) establish a *dharmadhātu maṇḍala*, participants fast, bathe, and purify themselves with *pañcagavya* across the thirteenth, fourteenth, and full-moon days.
+- **Day-and-night worship and closing rites:** Keeping the vigil through an unbroken day and night without sleep, rest, or weariness, participants worship Vajrasattva, the Three Jewels, the *dharmadhātu maṇḍala*, and the *caitya* image with the three *samādhis*, offerings, hymns, music, dance, and circumambulation. At the close, the *vajrācārya* performs a fire offering (*yajña*), bestows consecration (*abhiṣeka*) with the five-thread pot, dismisses the *maṇḍala*, feeds a young girl (*kumārī*) and a *gaṇacakra* assembly, and receives offerings from the participants.
+- **Fruits of specific offerings and social roles:** The verses detail the results of individual acts of *caitya* service—such as bathing the monument with the five ambrosias, offering incense, lamps, food, medicine, banners, canopies, music, and dance, sweeping the courtyard, and circumambulating—and assign particular offerings across the four *varṇas*, while instructing marginalised groups (*carmakāras*, *mlecchas*, hunters, and others) to honour the monument from a distance by circumambulating. The merit of the rite is divided into seven shares: one for the king, one for all beings, one for the ritualists, and four for the vow-takers.
+- **Past practitioners:** Asked by the bhikṣus who else kept the vow in the past, the Buddha recounts that King Indrapṛṣṭa built a monastery and *caitya* at Vārāṇasī and observed the vow there; that Śakra, the daitya king Nirghoṣadamana, and nāga kings each practised it; and that eight nāga maidens in Magadha, cursed by sages to become snails, remembered to circumambulate rice stalks as a *caitya*, were reborn as eight daughters of a *caṇḍāla* family who released live fish and built sand *caityas*, met a pratyekabuddha, were reborn as daughters of King Kṛki in Vārāṇasī, and through their eldest sister Vratī led King Dharmadakṣa to observe the *ahorātravrata*.
+
+### About this edition
+
+The text follows Ratna Handurukande's edition in *Three Sanskrit Texts on Caitya Worship* (Tokyo, 2000; Studia Philologica Buddhica, Monograph Series 16).[^handurukande2000] The GRETIL record credits Klaus Wille with data entry, Reinhold Grünendahl with initial conversion and Maximilian Mehner with TEI markup.[^gretil-ahoratra]
+
+[^handurukande2000]: Handurukande, R. (2000). *Three Sanskrit texts on caitya worship: In relation to the Ahorātravrata: An edition and synopses in English (with an introduction)* (Studia Philologica Buddhica, Monograph Series 16). International Institute for Buddhist Studies.
+[^lewis2000]: Lewis, T. T. (2000). *Popular Buddhist texts from Nepal: Narratives and rituals of Newar Buddhism*. State University of New York Press.
+[^rospatt1999]: von Rospatt, A. (1999). On the conception of the stūpa in Vajrayāna Buddhism: The example of the Svayambhūcaitya of Kathmandu. *Journal of the Nepal Research Centre, 11*, 121–147.
+[^gretil-ahoratra]: Göttingen State and University Library. (n.d.). *Ahorātravratacaityasevānuśaṃsāvadāna* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ahorAtravratacaityasevAnuzaMsAvadAna.xml
+
+## Text
 
 Ahorātravratacaityasevānuśaṃsāvadāna
 

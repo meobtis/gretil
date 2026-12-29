@@ -7,18 +7,47 @@ script: iast
 language: sa
 gretil_id: sa_dvAviMzatyavadAnakathA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dvAviMzatyavadAnakathA.xml
-source_edition: 'Mamiko Okada: Dvāviṃśatyavadānakathā. Ein mittelalterlicher buddhistische Text zur Spendenfrömmigkeit (Indica et Tibetica 24). Bonn: 1993'
+source_edition: "Mamiko Okada: Dvāviṃśatyavadānakathā. Ein mittelalterlicher buddhistische Text zur Spendenfrömmigkeit (Indica et Tibetica 24). Bonn: 1993"
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: Account of the Twenty-Two Avadānas
+summary: A medieval Sanskrit prose-and-verse collection on the merit of giving and shrine worship, framed as the elder Upagupta recounting twenty-two discourses of the Buddha to King Aśoka, followed by additional giving stories and a closing sūtra.
+intro_updated: 2026-12-30
 ---
 
 # Dvāviṃśatyavadānakathā
+
+## Introduction
+
+### Background
+
+The *Dvāviṃśatyavadānakathā* ("Account of the Twenty-Two Avadānas") is an anonymous medieval Sanskrit compilation belonging to the Nepalese *avadānamālā* tradition.[^okada1993] In her study of the work, Mamiko Okada characterises it as a text of devotional piety expressed through giving and shrine service (*Spendenfrömmigkeit*), transmitted in the Kathmandu Valley through Nepalese manuscripts whose earliest dated copies go back to around 1800 CE.[^okada1993]
+
+Okada shows that the compiler drew extensively on older Indian narrative collections—such as the *Avadānaśataka* and the *Divyāvadāna*—while taking the *Subhāṣitaratnakaraṇḍakakathā*, a late didactic treatise on merit studied by Michael Hahn, as a direct structural model.[^hahn1982][^okada1993] Although its title promises twenty-two chapters, the work as transmitted adds extra closing narratives on giving and a final exhortatory sūtra after the summary verses that round off the original twenty-two.[^okada1993]
+
+### Summary
+
+Composed in alternating verse and prose, the *Dvāviṃśatyavadānakathā* opens with homage to Śrīguṇasāgara and Gautama Buddha, followed by a frame dialogue in which King Aśoka asks the elder Upagupta, staying at Kukkuṭārāma, to recount twenty-two stories on the merit of serving shrines (*caityasevā*). Within Upagupta's narration, the setting shifts to Bhagavān staying on Vulture Peak near Rājagṛha with 1,200 bhikṣus, 80,000 bodhisattvas, and devas and other beings, where Ānanda and the bodhisattva Maitreya act as the main questioners alongside stories set in Vaiśālī, Kapilavastu, Śrāvastī, and Vārāṇasī.
+
+- **Merit, listening to the Dharma, and human birth (chapters I–V):** Bhagavān answers Ānanda's questions on the ten unwholesome deeds of body, speech, and mind and rebirth across the six realms, and then answers Maitreya's request for twenty-two topics on merit and giving. The first five chapters urge making merit, listening to the Dharma, valuing the extreme rarity of human birth (likened to a blind turtle putting its neck through a yoke in the ocean), and practising giving; chapter V features King Ratnavyūha of Vaiśālī arriving in a flying palace to hear verses on guarding the mind, overcoming anger, and ruling by Dharma, and receiving a prediction of buddhahood as Ratnākara.
+- **Worship and offerings at shrines (chapters VI–XIX):** Fourteen chapters take up specific acts of shrine service and offering, weaving past-life explanations into verse praises of their rewards: repairing ruined stūpas and images (chapter VI, recounting Ratnavyūha's earlier life as a ship captain who repaired a ruined stūpa and saved three hundred merchants from a storm, as well as a disabled bhikṣu whose past mistreatment of his mother caused his affliction), bathing images (VII), offering saffron and fragrances (VIII), parasols (IX), enshrining relics (X), making maṇḍalas (XI, where Bhagavān also recites the twelve links of contingent coarising), food (XII), drink (XIII, contrasted with a miserly girl reborn as a hungry ghost), clothing (XIV), flowers (XV), reverent salutation (XVI), lamps and illumination (XVII–XVIII), and monasteries (XIX, where Śakra builds a sandalwood monastery on Vulture Peak to win over hostile brahmins during Ajātaśatru's reign).
+- **Individual avadānas and closing chapters (chapters XX–XXIV):** Three named *avadāna*s follow: *Suvarṇābhāvadāna* (chapter XX, a Śākya youth who attains the arhat state after having restored a fallen golden mirror on Vipaśyin's stūpa in a former life), *Vapuṣmānavadāna* (chapter XXI, formerly a poor man who swept Vipaśyin's stūpa), and *Candanāvadāna* (chapter XXII, a lotus-born pratyekabuddha of Vārāṇasī who had honoured Kāśyapa's hair-and-nail stūpa). After three summary verses (*saṃgrahaślokāḥ*) recapping the twenty-two chapters, chapter XXIII (*dānakathā*) adds three giving narratives—a poor woman offering her single garment during Anāthapiṇḍada's collection at Jetavana, King Śibi giving his flesh and eyes to Śakra in disguise, and King Surūpa offering his son, wife, and own body to a yakṣa in exchange for a Dharma verse—and chapter XXIV (*Puṇyotsāhāvadānasūtra*) closes with Bhagavān urging the assembly to fulfil the six perfections and the four brahmavihāras to reach full awakening.
+
+### About this edition
+
+The GRETIL text is based on Mamiko Okada's 1993 edition in the series Indica et Tibetica (vol. 24, Bonn). Klaus Wille keyed the data and contributed it to GRETIL; Reinhold Grünendahl normalised it and converted it to legacy GRETIL formats, and Maximilian Mehner converted it to TEI markup, with a header dated 31 July 2020.[^gretil-dvavimsati]
+
+[^okada1993]: Okada, M. (1993). *Dvāviṃśatyavadānakathā: Ein mittelalterlicher buddhistischer Text zur Spendenfrömmigkeit* (Indica et Tibetica, Vol. 24). Indica et Tibetica Verlag.
+[^hahn1982]: Hahn, M. (1982). *Die Subhāṣitaratnakaraṇḍakakathā: Ein spätbuddhistischer Text zur Verdienstlehre* (Nachrichten der Akademie der Wissenschaften in Göttingen, I. Philologisch-Historische Klasse, 1982, Nr. 9, pp. 315–374). Vandenhoeck & Ruprecht.
+[^gretil-dvavimsati]: Göttingen State and University Library. (n.d.). *Dvāviṃśatyavadānakathā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dvAviMzatyavadAnakathA.xml
+
+## Text
 
 Oṃ namo bhagavate śrīguṇasāgarāya //
 

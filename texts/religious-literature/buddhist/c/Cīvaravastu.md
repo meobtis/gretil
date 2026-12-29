@@ -7,18 +7,57 @@ script: iast
 language: sa
 gretil_id: sa_cIvaravastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_cIvaravastu.xml
-source_edition: 'N. Dutt: Gilgit Manuscript, vol. III: Mūlasarvāstivādavinayavastu, Part 2 (Srinagar 1942), pp. 1-148: Cīvaravastu (second edition: Delhi 1984).'
+source_edition: "N. Dutt: Gilgit Manuscript, vol. III: Mūlasarvāstivādavinayavastu, Part 2 (Srinagar 1942), pp. 1-148: Cīvaravastu (second edition: Delhi 1984)."
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: The Chapter on Robes
+summary: The seventh chapter of the Mūlasarvāstivāda Vinayavastu, combining extended narratives about Khaṇḍa, Āmrapālī, Jīvaka, Viśākhā, and Upananda with rules on allowable robes, sickness care, communal gifts, and dividing a deceased bhikṣu's belongings.
+parallels:
+  - tradition: pali
+    ref: Vin Mv 8
+    title: Cīvarakkhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/3V/8.html
+intro_updated: 2026-12-30
 ---
 
 # Cīvaravastu
+
+## Introduction
+
+### Background
+
+The *Cīvaravastu* ("The Chapter on Robes") is the seventh of the seventeen chapters of the *Vinayavastu*, one of the four main divisions of the Mūlasarvāstivāda Vinaya alongside the *Vinayavibhaṅga*, *Vinayakṣudraka*, and *Uttaragrantha*.[^clarke2015] As Shayne Clarke notes in his survey of Buddhist legal literature, the Mūlasarvāstivāda Vinaya is far larger than the other surviving Vinayas and regularly weaves long narrative cycles into its disciplinary rulings.[^clarke2015] Drawing on epigraphic and institutional evidence from northern and northwestern India, Gregory Schopen places the compilation of this corpus across the Kuṣāṇa and early Gupta periods—roughly the early centuries of the Common Era through the fifth or sixth century—arguing that its provisions reflect the practical legal, economic, and administrative realities of settled Indian monasteries rather than simple memories of the Buddha's lifetime.[^schopen2004]
+
+In a dedicated study of the *Cīvaravastu*, Schopen examines its detailed rules for nursing sick colleagues, conducting funeral rites, and dividing a dead bhikṣu's possessions, arguing that these procedures challenge the idealised image of Indian bhikṣus living wholly outside property ownership and civil inheritance law; on this reading, a bhikṣu's right to share in an estate is tied to performing the proper funerary duties.[^schopen2004] Like several other chapters of the *Vinayavastu*, the *Cīvaravastu* shares narrative material with Sanskrit *avadāna* anthologies, and Satoshi Hiraoka has shown from embedded technical phrasing and structural transitions that compilers of works such as the *Divyāvadāna* drew those stories out of the Mūlasarvāstivāda Vinaya rather than the reverse.[^hiraoka1998]
+
+In the Tibetan Kangyur, the complete chapter survives in the Discipline section as *Gos kyi gzhi* (Toh 1-7).[^clarke2015] Yijing did not translate a standalone *Cīvaravastu* into Chinese around the turn of the eighth century, though related material on robes and communal property appears in his translations of the *Vinayavibhaṅga* (T 1442) and *Kṣudrakavastu* (T 1451).[^clarke2015] Its counterpart in the Pāli Vinaya is the *Cīvarakkhandhaka* (*Mahāvagga* 8), which shares the core regulations on robe cloth, Jīvaka's and Viśākhā's episodes, care for a sick bhikṣu, and the division of a deceased bhikṣu's gear, while the Mūlasarvāstivāda chapter expands the opening political narratives and inheritance procedures.[^clarke2015]
+
+### Summary
+
+The *Cīvaravastu* opens with summary verses (*piṇḍoddāna* and *uddāna*) indexing its topics, moves through a long narrative sequence set in Videha, Vaiśālī, and Rājagṛha, shifts to Śrāvastī and Vaiśālī for robe regulations, Viśākhā's donations, and disputes involving Upananda, and closes with rules on dividing a deceased bhikṣu's estate and robes sent through a messenger. Principal participants are the Buddha, āyuṣmān Ānanda, Upālin, Śāriputra, and Upananda, the minister Khaṇḍa and his sons Gopa and Siṃha, the courtesan Āmrapālī, King Bimbisāra and Prince Abhaya, the royal physician Jīvaka Kumārabhṛta, King Prasenajit of Kosala, the minister Mṛgāra and his daughter-in-law Viśākhā, and Śakra.
+
+- **Khaṇḍa, Jīvaka, and the physician's four qualities:** Extended opening narratives trace the flight of Videha's chief minister Khaṇḍa to Vaiśālī, the careers of his sons Gopa and Siṃha, Āmrapālī's birth and union with King Bimbisāra, and the birth and medical training of Abhaya's son Jīvaka at Takṣaśilā. When Jīvaka grows proud of his medical mastery, the Buddha takes him to Mount Himavat and teaches that just as a royal physician knows illness, its origin, its cure, and how to prevent its return, the Tathāgata teaches the four realisations (*āryasatya*) of dissatisfaction, its origin, its cessation, and the path leading to its cessation—clearing Jīvaka's Dhamma Eye so he takes refuge as a lay follower.
+- **Robe materials, patchwork pattern, and the three robes:** After Jīvaka offers a costly robe received from the king of Videha, the Buddha permits bhikṣus to accept householder-donated cloth once cut with a blade and dyed an unappealing colour. At King Bimbisāra's request to distinguish Buddhist wanderers from Ājīvikas, the Buddha models the cut-and-sewn patchwork robe on the gridded fields of Magadha, fixes the standard three robes (*tricīvara*: inner, upper, and outer *saṅghāṭī*), and forbids cutting five thick materials (such as felt, cloaks, and rugs), allowing patched reinforcement instead.
+- **Viśākhā's requests and King Prasenajit's grief:** Following accounts of Viśākhā's marriage into Mṛgāra's household at Śrāvastī, her offering of the Pūrvārāma monastery, and the birth and later execution of her thirty-two sons, she asks the Buddha for eight ongoing donations—including rains-retreat bathing robes (*varṣāśāṭīcīvara*) for bhikṣus and bathing cloths (*udakaśāṭikā*) for bhikṣuṇīs—which the Buddha praises as seven merit-making foundations. When Prasenajit arrives after killing her sons, the Buddha uses the simile of huge mountains rolling in from all four directions to teach that ageing and death crush everyone alike, leaving Dharma practice as the only refuge.
+- **Permitted and prohibited garments:** Answering Upālin and individual bhikṣus, the Buddha allows silk, hemp, and linen robes under the usual regulations while forbidding garments worn by rival wanderers or householders (such as bark-cloth, hair-garments, animal hides, nudity, fringed edges, and unmixed bright dyes), and sets rules for sleeping mats, itch-cloths, isolating a bhikṣu with leprosy, and accepting robe shares on behalf of absent colleagues.
+- **Communal gifts, caring for the sick, and a deceased bhikṣu's estate:** Addressing Upananda's manoeuvres and Upālin's questions, the Buddha defines eight kinds of communal gift (*lābha*), forbids attending distributions uninvited, and sets out five formal steps for dividing a dead bhikṣu's belongings (*gaṇḍī*, *tridaṇḍaka*, *caitya*, *śīlākā*, and formal motion *jñapti*). After tending a neglected, soiled bhikṣu himself alongside Śakra, he instructs bhikṣus to nurse one another, perform funeral rites and Dharma teaching before dividing belongings, and distribute specific kinds of property appropriately—keeping land, buildings, and Dharma books common to the saṅgha of the four directions, dividing ordinary cloth and tools, and splitting gold, silver, and gems among the Buddha, the Dharma, and the saṅgha—closing with seven rulings on robes sent through an intermediary.
+
+### About this edition
+
+The GRETIL text is based on Nalinaksha Dutt's edition in the Gilgit Manuscripts, vol. III, part 2 (Srinagar, 1942, pp. 1–148; second edition Delhi, 1984). The data entry was done by Klaus Wille, and the text was later normalised and converted to TEI markup by Reinhold Grünendahl and Maximilian Mehner.[^gretil-civara]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawai‘i Press.
+[^hiraoka1998]: Hiraoka, S. (1998). The relation between the *Divyāvadāna* and the *Mūlasarvāstivāda Vinaya*. *Journal of Indian Philosophy*, *26*(5), 419–434.
+[^gretil-civara]: Göttingen State and University Library. (n.d.). *Cīvaravastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_cIvaravastu.xml
+
+## Text
 
 Cīvaravastu
 

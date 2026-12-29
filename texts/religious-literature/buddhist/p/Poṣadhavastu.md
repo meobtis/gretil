@@ -7,18 +7,62 @@ script: iast
 language: sa
 gretil_id: sa_poSadhavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_poSadhavastu.xml
-source_edition: 'Hai-yan Hu-von Hinüber: Posadhavastu, Vorschriften für die buddhistische Beichtfeier im Vinaya der Mulasarvastivadins, Reinbek 1994 (Studien zur Indologie und Iranistik, Monographie 13). = Poṣ-v; Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mulasarvastivadavinayavastu, part IV (Calcutta 1950), pp. 69-116: Posadhavastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Sata-Pitaka Series 10). (Some parts of the folios of the Anavaptagathas of the Bhaisajyavastu and some Prajnaparamita texts are not reproduced); dto.: repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection [Pravrajyāvastu/Poṣadhavastu] are not reproduced anymore)'
+source_edition: "Hai-yan Hu-von Hinüber: Posadhavastu, Vorschriften für die buddhistische Beichtfeier im Vinaya der Mulasarvastivadins, Reinbek 1994 (Studien zur Indologie und Iranistik, Monographie 13). = Poṣ-v; Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mulasarvastivadavinayavastu, part IV (Calcutta 1950), pp. 69-116: Posadhavastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Sata-Pitaka Series 10). (Some parts of the folios of the Anavaptagathas of the Bhaisajyavastu and some Prajnaparamita texts are not reproduced); dto.: repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2; the folios 43-53 of the Stein collection [Pravrajyāvastu/Poṣadhavastu] are not reproduced anymore)"
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: The Chapter on the Restoration Rite
+summary: The second chapter of the Mūlasarvāstivāda Vinayavastu, setting out rules for meditation practice, meditation halls, monastic boundaries, and the fortnightly poṣadha recitation of the Prātimokṣasūtra.
+parallels:
+  - tradition: pali
+    ref: Vin Mv 2
+    title: Uposathakkhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/3V/2.html
+  - tradition: tibetan
+    ref: Toh 1-2
+    title: གསོ་སྦྱོང་གི་གཞི།
+    url: https://84000.co/translation/toh1-2
+intro_updated: 2026-12-30
 ---
 
 # Poṣadhavastu
+
+## Introduction
+
+### Background
+
+The *Poṣadhavastu* ("The Chapter on the Restoration Rite") is the second of the seventeen chapters of the *Vinayavastu*, the first of the four main divisions of the Mūlasarvāstivāda Vinaya alongside the *Vinayavibhaṅga*, *Vinayakṣudraka*, and *Uttaragrantha*.[^clarke2015] As Shayne Clarke notes in his survey of Buddhist legal literature, the Mūlasarvāstivāda Vinaya is far larger than the other surviving Vinayas and routinely pairs detailed monastic regulations with narrative frame episodes.[^clarke2015] Drawing on epigraphic and institutional evidence from northern and north-western India, Gregory Schopen places the compilation of this corpus across the Kuṣāṇa and early Gupta periods—roughly the early centuries of the Common Era through the fifth or sixth century—arguing that its detailed rules reflect the practical legal and administrative realities of settled Indian monasteries rather than simple memories of the Buddha's lifetime.[^schopen2004]
+
+In the Tibetan Kangyur, the complete chapter survives in the Discipline section as *Gso sbyong gi gzhi* (Toh 1-2), translated during the imperial translation period in the late eighth and early ninth centuries by Indian masters including Jinamitra and Vidyākaraprabha working alongside Tibetan translators such as Cog ro Klu'i rgyal mtshan.[^clarke2015] Unlike the seven chapters of the *Vinayavastu* that Yijing translated independently into Chinese around the turn of the eighth century, no standalone Chinese translation of the *Poṣadhavastu* survives, though related procedural formulas (*karmavācanā*) for the *poṣadha* appear in Yijing's compendium of monastic procedures, the *Ekottarakarmaśataka* (T 1453).[^clarke2015][^t1453]
+
+Its counterpart in the Pāli Vinaya is the *Uposathakkhandhaka* (*Mahāvagga* 2), which likewise governs the fortnightly recitation of the monastic code, boundary demarcation (*sīmā*), and attendance rules.[^huvonhinuber1994] Comparing the Sanskrit *Poṣadhavastu* systematically with the Pāli *Uposathakkhandhaka* and Tibetan parallels, Haiyan Hu-von Hinüber examines how the Mūlasarvāstivāda tradition sets out its own procedural formulas—for instance, in the formal dialogue used when one bhikṣu conveys a declaration of purity (*pāriśuddhi*) on behalf of an ill colleague who cannot attend the assembly in person.[^huvonhinuber1994]
+
+### Summary
+
+The *Poṣadhavastu* opens with a root summary verse (*piṇḍoddāna*) and topical verses (*uddāna*), and is set at Rājagṛha in the Veṇuvana (Kalandakanivāpa) with the Bhagavān, lay followers of Rājagṛha, non-Buddhist wanderers (*anyatīrthikaparivrājaka*), āyuṣmān Brāhmaṇakapphiṇa at the Senikā cave, āyuṣmān Upāli, and the assembled bhikṣus.
+
+- **Establishing *niṣadyā*, *kriyā*, and *poṣadha* (1–27):** After Rājagṛha lay followers hear non-Buddhist wanderers claim that only they observe seated practice (*niṣadyā*), formal action (*kriyā*), and *poṣadha*, they ask the Bhagavān to institute these for his followers as well. The Bhagavān defines *niṣadyā* as yoga—contemplating the body from the soles of the feet to the hair of the head as filled with thirty-six impure bodily parts—and sets out practical rules for practice: forbidding yoga while going for alms, in gatehouses, upper storeys, living cells, or wild forests, and instead prescribing fenced grounds and effort halls (*prahāṇaśālā*, small or large) with shuttered windows, woven seats, cushions, devices to stay awake (such as an ear-corded pot, a staff, a ball, and a lamp), and walking practice without sandals. He institutes an appointed hall-steward (*prahāṇapratijāgraka*) selected by formal motion and proclamation, specifies five kinds of wooden gong (*gaṇḍī*) signals, defines *kriyā* as formal communal acts (motion, twofold, and fourfold acts), and defines *poṣadha* as the fortnightly recitation of the *Prātimokṣasūtra* by the saṅgha elder.
+- **Assembly hall (*poṣadhāmukha*) and monastic boundaries (*sīmā*, 28–60):** When bhikṣus cannot fit into a single cell or upper storey, the Bhagavān allows designating an assembly site (*poṣadhāmukha*). On a fifteenth-day observance, when āyuṣmān Brāhmaṇakapphiṇa wonders whether someone already pure needs to attend, the Bhagavān appears before him and directs him to join the saṅgha, then institutes binding a large boundary (*mahatī sīmā*) around fixed landmarks in the four directions excluding villages and their outskirts, together with an exemption (*avipravāsasaṃvṛti*) so bhikṣus need not carry all three robes within it. To allow four-, five-, and ten-bhikṣu acts without summoning the entire community, he sets out how to release the large boundary, bind a small boundary (*khuḍḍalikā sīmā*) and circular zone (*maṇḍalaka*), and rebind the large boundary. Answering Upāli's questions, he defines the natural boundary where none is bound (an enclosure wall, or one *krośa* in an uninhabited forest), the single-act procedure for expanding or contracting boundaries, the four types of *poṣadha* act (lawful only when united), and five abridgements of the *Prātimokṣa* recitation.
+- **Locating a reciter, greeting learned visitors, and travelling (61–64):** Where no resident knows the *Prātimokṣa*, bhikṣus must seek out a reciter by offering dwelling, bedding, act, gain, and attendant privileges, and otherwise may not spend the rains or await another *poṣadha* there (apart from a two-month allowance in the later rains entry). Resident bhikṣus must go out with parasols and banners to welcome visiting masters of Sūtra, Vinaya, or Mātṛkā and grant them those same privileges, and teachers may not permit pupils to travel on the *poṣadha* day unless directed to a dwelling with an elder and *Prātimokṣa*.
+- **Conveying purity (*pāriśuddhi*) and handling arrivals (65–97):** When a bhikṣu is ill and unable to attend, his declaration of purity (*pāriśuddhi*) is brought by another bhikṣu using set formulas and postures, under strict rules forbidding the carrier to run, jump, leave the boundary, sleep, or enter meditative attainment, and invalidating the purity if the carrier dies or loses standing before delivering it. After instructions for a lone bhikṣu (cleaning the dwelling, preparing seats, and listening to Dharma) and a missing stretch in the surviving Sanskrit text, the text sets out rules for resident and visiting bhikṣus arriving before or after an assembly finishes—requiring fresh recitations or holding *poṣadha* in the *maṇḍalaka* depending on numbers and timing, having smaller groups follow the lunar calendar dates of larger ones, and distinguishing faults when signs of absent bhikṣus (such as bowls, robes, staffs, or footsteps) are ignored versus diligently searched for.
+- **Travel permissions on the observance day (98):** The closing section sets out when a bhikṣu may or may not travel on the *poṣadha* day between inhabited and uninhabited dwellings, permitting travel where bhikṣus are pure and harmonious in view and prohibiting travel to quarrelsome or faction-ridden communities except in emergencies or with the entire saṅgha.
+
+### About this edition
+
+The GRETIL text is based on Hai-yan Hu-von Hinüber's edition, *Posadhavastu: Vorschriften für die buddhistische Beichtfeier im Vinaya der Mulasarvastivadins* (Reinbek, 1994; Studien zur Indologie und Iranistik, Monographie 13), and refers to Nalinaksha Dutt's earlier edition in Gilgit Manuscripts, vol. III, part 4 (Calcutta, 1950). Data entry was by Klaus Wille; the text was later normalised and converted to TEI markup by Reinhold Grünendahl and Maximilian Mehner.[^gretil-posadha]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawai‘i Press.
+[^t1453]: Yijing (Trans.). (n.d.). *Genben Shuoyiqieyoubu baiyi jiemo* [根本說一切有部百一羯磨, Taishō Tripiṭaka No. 1453, Vol. 24]. CBETA Online. https://cbetaonline.dila.edu.tw/en/T1453_001
+[^huvonhinuber1994]: Hu-von Hinüber, H. (1994). *Das Poṣadhavastu: Vorschriften für die buddhistische Beichtfeier im Vinaya der Mūlasarvāstivādins* (Studien zur Indologie und Iranistik, Monographie 13). Verlag für Orientalistische Fachpublikationen.
+[^gretil-posadha]: Göttingen State and University Library. (n.d.). *Poṣadhavastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_poSadhavastu.xml
+
+## Text
 
 Poṣadhavastu
 

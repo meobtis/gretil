@@ -8,18 +8,49 @@ language: sa
 gretil_id: sa_ratnAkarazAnti-bhramaharanAma-hevajrasAdhana
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ratnAkarazAnti-bhramaharanAma-hevajrasAdhana.xml
 author: Ratnākaraśānti
-source_edition: 'Harunaga Isaacson, "Ratnākaraśānti''s Bhramaharanāma Hevajrasādhana: Critical Edition (Studies in Ratnākaraśānti''s tantric works III)",Journal of the International College for Advanced Buddhist Studies 5 (March 2002), Akira Hirakawa Memorial Volume, pp. 151-176.'
+source_edition: "Harunaga Isaacson, \"Ratnākaraśānti's Bhramaharanāma Hevajrasādhana: Critical Edition (Studies in Ratnākaraśānti's tantric works III)\",Journal of the International College for Advanced Buddhist Studies 5 (March 2002), Akira Hirakawa Memorial Volume, pp. 151-176."
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: Hevajra Sādhana Called Dispeller of Delusion
+summary: A tantric meditation manual by Ratnākaraśānti setting out the generation-stage practice of the eight-faced, sixteen-armed Hevajra in union with Nairātmyā, from preliminary protection and mind-only contemplation to the deity mandala, mantra repetition, and daily and nightly conduct.
+intro_updated: 2026-12-30
 ---
 
 # Bhramaharanāma Hevajrasādhana
+
+## Introduction
+
+### Background
+
+The *Bhramaharanāma Hevajrasādhana* ("The Hevajra Sādhana Called Dispeller of Delusion") is a Sanskrit ritual and meditation manual (*sādhana*) belonging to the *Hevajra Tantra* cycle, composed by the Indian scholar and tantric master Ratnākaraśānti (also known as Śāntipa).[^isaacson2002] Ratnākaraśānti flourished around the late tenth to mid-eleventh century CE and served as a gatekeeper scholar (*dvārapaṇḍita*) at the monastery of Vikramaśīla, writing extensively on both Mahāyāna philosophy—where he defended a non-aspectarian (*nirākāra*) Yogācāra position—and tantric exegesis, including his *Hevajra Tantra* commentary *Muktāvalī*.[^isaacson2002][^isaacson2007]
+
+The work was translated into Tibetan and preserved in the Tengyur under the title *'Khrul pa spong ba zhes bya ba'i sgrub pa'i thabs* (Toh 1245).[^isaacson2002] Studying its opening meditative section (*ādiyoga*), Harunaga Isaacson shows how Ratnākaraśānti integrates his Yogācāra epistemology directly into the generation-stage (*utpattikrama*) liturgy: before visualising the protective sphere and deity mandala, the practitioner establishes ultimate *bodhicitta* through a contemplative analysis of phenomena as mind-only and empty of any duality between grasped object and grasping subject (*grāhyagrāhakaśūnyatā*).[^isaacson2007]
+
+### Summary
+
+The *Bhramaharanāma Hevajrasādhana* is a concise manual combining Sanskrit prose instructions with summary verses and Apabhraṃśa *vajra* songs, spoken in the first person by Ratnākaraśānti for an initiated practitioner (*mantrī*). It opens with a verse praising Heruka's dance and stating the author's intention to compose a *sādhana* of the eight-faced, three-eyed, sixteen-armed, four-legged Hevajra, and closes with two dedication verses wishing that all beings attain the state of Vajradhara.
+
+- **Preliminaries, refuge, and mind-only contemplation:** Rising at dawn, the practitioner places a seed syllable on a sun disc at the heart, establishes self-protection with the *rakṣa* mantra, enters a fragrant meditation space, and honours Bhagavān with offerings presented by eight goddesses (Gaurī through Ḍombī). After confessing wrongdoing, rejoicing in merit, taking refuge in the Buddha, Mahāyāna Dharma, and irreversible bodhisattva community, generating *bodhicitta*, and cultivating the four immeasurables (goodwill, compassion, happiness for others, and equanimity), the practitioner reflects that all *dharmas* are dream-like appearances of mind devoid of external object and perceiving subject, resting in non-dual cognition likened to clear crystal and an autumn midday sky.
+- **Protective enclosure and palace:** From that non-dual wisdom, the practitioner visualises a blazing *viśvavajra* fence, canopy, and ground, then the triangular *dharmodayā* and the four element mandalas (earth, water, fire, and wind) supporting a four-gated jewelled palace surrounded by eight charnel grounds. Inside rests a lotus with seats occupied by Brahmā, Indra, Upendra, Rudra, Yama, Kubera, Nirṛti, and Vemacitra, with the four Māras at the centre.
+- **First *samādhi* (*Ādiyoga* / *Svābhāvika* body):** Through the fivefold awakening (*pañcākārābhisaṃbodhi*) over moon and sun discs and after being roused from emptiness by the four *vajra* songs of Pukkasī, Śabarī, Caṇḍālī, and Ḍombī, the practitioner arises as Śrī Heruka in union with Nairātmyā, holding sixteen skull-cups containing animals and cosmic forces and trampling the four Māras. The practitioner then purifies the five collections (*skandha*), sense bases (*āyatana*), components (*dhātu*), and bodily constituents as deities and receives empowerment from the Tathāgatas.
+- **Second *samādhi* (*Maṇḍalarājāgrī* / *Sāṃbhogika* body):** Blessing the *padma* and *vajra*, the practitioner emanates the eight gate- and corner-goddesses (Gaurī, Caurī, Vettālī, Ghasmarī, Pukkasī, Śabarī, Caṇḍālī, and Ḍombī), draws in and merges the wisdom mandala with the pledge mandala (*samayamaṇḍala*), offers praise, and transforms substances in a skull-cup into wisdom nectar (*jñānāmṛta*).
+- **Third *samādhi* (*Karmarājāgrī* / *Nairmāṇika* body) and daily cycle:** Emitting and reabsorbing the mandala to establish beings in the state of Mahāvajradhara, the practitioner practises six-limbed yoga (*ṣaḍaṅgayoga*), recites the thirteen-syllable mantra (*oṃ deva picuvajra hūṃ hūṃ hūṃ phaṭ svāhā*) visualised on the heart-sun, makes aspirational vows (*praṇidhāna*), repeats the meditation at midday and twilight, and goes to sleep in six-limbed or innate-bliss yoga (*sahajānandayoga*), waking to the goddesses' songs until signs of accomplishment appear.
+
+### About this edition
+
+The GRETIL text is based on Harunaga Isaacson's critical edition published in the Journal of the International College for Advanced Buddhist Studies in 2002 (pp. 151–176). Klaus Wille keyed in the text, and it was later normalised and converted for GRETIL by Reinhold Grünendahl and Maximilian Mehner.[^gretil-bhrhe][^isaacson2002]
+
+[^isaacson2002]: Isaacson, H. (2002). Ratnākaraśānti's Bhramaharanāma Hevajrasādhana: Critical edition (Studies in Ratnākaraśānti's tantric works III). *Journal of the International College for Advanced Buddhist Studies*, *5*, 151–176. https://icabs.repo.nii.ac.jp/record/251/files/5%20Isaacson.pdf
+[^isaacson2007]: Isaacson, H. (2007). First Yoga: A commentary on the ādiyoga section of Ratnākaraśānti's *Bhramahara* (Studies in Ratnākaraśānti's tantric works IV). In B. Kellner, H. Krasser, H. Lasic, M. T. Much, & H. Tauscher (Eds.), *Pramāṇakīrtiḥ: Papers dedicated to Ernst Steinkellner on the occasion of his 70th birthday* (Part 1, pp. 285–314). Arbeitskreis für Tibetische und Buddhistische Studien, Universität Wien.
+[^gretil-bhrhe]: Göttingen State and University Library. (n.d.). *Ratnākaraśānti: Bhramaharanāma Hevajrasādhana* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ratnAkarazAnti-bhramaharanAma-hevajrasAdhana.xml
+
+## Text
 
 Ratnākaraśānti: Bhramaharanāma Hevajrasādhana
 

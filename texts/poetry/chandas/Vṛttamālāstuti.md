@@ -8,18 +8,50 @@ language: sa
 gretil_id: sa_jJAnazrImitra-vRttamAlAstuti
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jJAnazrImitra-vRttamAlAstuti.xml
 author: Jñānaśrīmitra
-source_edition: 'M. Hahn: "The Sanskrit Text of Jñānaśrīmitra''s Vṛttamālāstuti", in: Bauddhasāhityastabakāvalī: Essays and Studies on Buddhist Sanskrit Literature Dedicated to Claus Vogel by Colleagues, Students, and Friends, ed. by Dragomir Dimitrov, Michael Hahn and Roland Steiner. Marburg 2008 (Indica et Tibetica 36), pp. 93-170.'
+source_edition: "M. Hahn: \"The Sanskrit Text of Jñānaśrīmitra's Vṛttamālāstuti\", in: Bauddhasāhityastabakāvalī: Essays and Studies on Buddhist Sanskrit Literature Dedicated to Claus Vogel by Colleagues, Students, and Friends, ed. by Dragomir Dimitrov, Michael Hahn and Roland Steiner. Marburg 2008 (Indica et Tibetica 36), pp. 93-170."
 contributors:
-- 'data entry: Michael Hahn'
-- 'contribution to GRETIL: Michael Hahn'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Michael Hahn"
+  - "contribution to GRETIL: Michael Hahn"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Poetry -- Chandas
+  - Sanskrit -- Poetry -- Chandas
+english_title: Praise in the Form of a Garland of Metres
+summary: A 154-verse hymn to Mañjuśrī by Jñānaśrīmitra that illustrates 150 Sanskrit metres by weaving each metre's name into the praise, accompanied by Śākyarakṣita's commentary.
+intro_updated: 2026-12-30
 ---
 
 # Vṛttamālāstuti
+
+## Introduction
+
+### Background
+
+The *Vṛttamālāstuti* ("Praise in the Form of a Garland of Metres") is a Sanskrit devotional hymn to the bodhisattva Mañjuśrī that doubles as a practical manual of Sanskrit prosody, composed by the Indian Buddhist philosopher Jñānaśrīmitra.[^hahn1971] Jñānaśrīmitra—whose lay name is recorded in Indo-Tibetan sources as Gaṅgadatta, son of Daśabala—flourished around the late tenth and early eleventh centuries (c. 975–1025 CE) as a gate-scholar (*dvārapaṇḍita*) at the Vikramaśīla monastery.[^mccrea2010][^itlr] While he is best known in Buddhist philosophy for epistemological treatises written in the tradition of Dignāga and Dharmakīrti, the *Vṛttamālāstuti* shows how late Indian Buddhist scholastics also worked within refined Sanskrit poetic and metrical traditions.[^mccrea2010][^hahn1971]
+
+As Michael Hahn has shown in his studies of the text and its reception, Jñānaśrīmitra structured the hymn around a double-edged design: each verse after the four-verse prologue exemplifies a distinct syllable-counted metre (*varṇavṛtta*) while naturally embedding the name of that metre into the devotional praise itself.[^hahn1971][^hahn2008] Because many Sanskrit metre names are ordinary descriptive words—such as *Tanumadhyā* ("slender-waisted") or *Udgatā* ("risen up")—the embedded term works simultaneously as a technical label and as an epithet or image of Mañjuśrī.[^hahn1971]
+
+The verses circulated alongside a detailed Sanskrit commentary, the *Vṛttamālāstutivivṛti*, composed by Śākyarakṣita, a later Indian scholar who unpacks every stanza on two separate planes: once as a theological and iconographic tribute to Mañjuśrī's conduct (*vṛtta*), and once as an illustration of poetic metre.[^hahn2008] Outside India, the work was translated into Tibetan for the Tengyur as *Sdeb sbyor gyi phreng ba'i bstod pa* (Toh 4305), where it served as a standard source for studying Indian Sanskrit prosody across the Tibetan and Mongolian traditions.[^hahn1971]
+
+### Summary
+
+The *Vṛttamālāstuti* consists of 154 verses with no narrative setting or dialogue, spoken in the first person as direct praise addressed to Mañjuśrī (also invoked as Vāgīśa, Vāgīśvara, and Mañjughoṣa). When accompanied by Śākyarakṣita's prose commentary (*vivṛti*), every verse is explained twice—first in terms of the bodhisattva's qualities and forms, and second as a metrical specimen (*vṛttapakṣe*).
+
+- **Prologue on *vṛtta* (vv. 1–4):** Following an opening homage to Mañjuśrī, the four introductory verses divide *vṛtta*—understood both as the bodhisattva's conduct and as poetic metre—into equal (*sama*), half-equal (*ardhasama*), and unequal (*viṣama*) kinds. They state that contemplating Mañjuśrī's conduct dispels mental confusion (*vibhrama*), while metrical arrangement serves as a natural ornament for speech.
+- **Equal metres and *daṇḍaka* verses (vv. 5–124):** Starting with a one-syllable-per-quarter metre (*Śrī*, v. 5) and advancing one syllable at a time through longer metres up to twenty-six syllables and long multi-foot *daṇḍaka* metres (vv. 119–124), these stanzas praise Mañjuśrī's wisdom, compassion, peaceful and fierce manifestations, and the destruction of the twenty-fold view of a self (*satkāyadṛṣṭi*). In the commentary on verse 121, the author's lay name Gaṅgadatta and his father Daśabala are noted alongside an aspiration to lead all beings to extinguishment.
+- **Half-equal metres (vv. 125–140):** These sixteen verses shift to metres whose odd and even quarters differ in pattern, opening with *Upacitra* (v. 125) and closing with *Ākhyānikā* and *Viparītākhyānikā* (vv. 139–140), continuing the praise of Mañjuśrī's compassion and inconceivable qualities.
+- **Unequal metres and dedication (vv. 141–154):** The final fourteen verses demonstrate unequal metres such as *Padacaturūrdhva* and variants of *Udgatā* before closing with general unequal forms (*sarvaviṣama*, *ardhaviṣama*, and *pādaviṣama*). The concluding stanzas dedicate the wholesome merit generated by composing the hymn so that the darkness of existence may vanish for all embodied beings and the whole world may be freed from sorrow.
+
+### About this edition
+
+The verses without commentary, from Michael Hahn's "The Sanskrit text of Jñānaśrīmitra's *Vṛttamālāstuti*" in *Bauddhasāhityastabakāvalī* (Marburg, 2008; Indica et Tibetica 36, pp. 93–170). Hahn keyed the text and contributed it to GRETIL; Reinhold Grünendahl and Maximilian Mehner converted it. Metre names within the verses are set off.[^gretil-vms]
+
+[^hahn1971]: Hahn, M. (1971). *Jñānaśrīmitras Vṛttamālāstuti: Eine Beispielsammlung zur altindischen Metrik* (Asiatische Forschungen, Vol. 33). Otto Harrassowitz.
+[^mccrea2010]: McCrea, L. J., & Patil, P. G. (2010). *Buddhist philosophy of language in India: Jñānaśrīmitra on exclusion*. Columbia University Press.
+[^itlr]: Austrian Academy of Sciences. (n.d.). *Gaṅgadatta / Jñānaśrīmitra*. In *Indo-Tibetan Lexical Resource (ITLR)*. Retrieved December 30, 2026, from https://www.itlr.net/
+[^hahn2008]: Hahn, M. (2008). The Sanskrit text of Jñānaśrīmitra's *Vṛttamālāstuti*. In D. Dimitrov, M. Hahn, & R. Steiner (Eds.), *Bauddhasāhityastabakāvalī: Essays and studies on Buddhist Sanskrit literature dedicated to Claus Vogel by colleagues, students, and friends* (Indica et Tibetica, Vol. 36, pp. 93–170). Indica et Tibetica Verlag.
+[^gretil-vms]: Göttingen State and University Library. (n.d.). *Vṛttamālāstuti* [TEI XML]. GRETIL. Retrieved December 2, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jJAnazrImitra-vRttamAlAstuti.xml
 
 ## || Vṛttamālāstutiḥ ||
 

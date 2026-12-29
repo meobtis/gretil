@@ -7,18 +7,60 @@ script: iast
 language: sa
 gretil_id: sa_pANDulohitakavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pANDulohitakavastu.xml
-source_edition: 'Nobuyuki Yamagiwa: Das Pāṇḍulohitakavastu, Über die verschiedenen Verfahrensweisen der Bestrafung in der buddhistischen Gemeinde, Neuausgabe der Sanskrit-Handschrift aus Gilgit, tibetischer Text und deutsche Übersetzung, Marburg 2001 (Indica et Tibetica, 41). Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mūlasarvāstivādavinayavastu, part III (Srinagar 1943), pp. 5-58: Pāṇḍulohitakavastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Śata-Piṭaka Series 10). (The Vinayavastu manuscript is reproduced in vol. 6) repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2)'
+source_edition: "Nobuyuki Yamagiwa: Das Pāṇḍulohitakavastu, Über die verschiedenen Verfahrensweisen der Bestrafung in der buddhistischen Gemeinde, Neuausgabe der Sanskrit-Handschrift aus Gilgit, tibetischer Text und deutsche Übersetzung, Marburg 2001 (Indica et Tibetica, 41). Cf. Gilgit Manuscript, ed. N. Dutt, vol. III: Mūlasarvāstivādavinayavastu, part III (Srinagar 1943), pp. 5-58: Pāṇḍulohitakavastu; dto.: second edition, Delhi 1984. GBM = Gilgit Buddhist Manuscripts (Facsimile Edition), ed. by Raghu Vira and Lokesh Chandra, 10 pts., New Delhi 1959–1974 (Śata-Piṭaka Series 10). (The Vinayavastu manuscript is reproduced in vol. 6) repr. in 3 parts Delhi 1995. (The Vinayavastu manuscript is reproduced in vol. 2)"
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: The Chapter on the Pāṇḍulohitaka Bhikṣus
+summary: The eleventh chapter of the Mūlasarvāstivāda Vinayavastu, detailing formal procedures for disciplinary acts—censure, chastisement, banishment, reconciliation, and suspension—as well as probation and reinstatement, in cases involving seven bhikṣus or groups.
+parallels:
+  - tradition: pali
+    ref: Vin Cv 1
+    title: Kammakkhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/4V/1.html
+intro_updated: 2026-12-30
 ---
 
 # Pāṇḍulohitakavastu
+
+## Introduction
+
+### Background
+
+The *Pāṇḍulohitakavastu* ("The Chapter on the Pāṇḍulohitaka Bhikṣus") is the eleventh of the seventeen chapters of the *Vinayavastu*, the opening division of the Mūlasarvāstivāda Vinaya alongside the *Vinayavibhaṅga*, *Vinayakṣudraka*, and *Uttaragrantha*.[^clarke2015] Drawing on epigraphic and institutional evidence from northwest India, Gregory Schopen places the compilation of this Vinaya across the Kuṣāṇa and early Gupta periods—roughly the early centuries of the Common Era through the fifth or sixth century—arguing that its detailed rules reflect the practical legal and administrative concerns of settled Indian monasteries.[^schopen2004] As Shayne Clarke notes in his survey of Buddhist legal literature, the Mūlasarvāstivāda Vinaya is far larger than the other surviving Vinayas and characteristically weaves extended narrative episodes into its procedural regulations.[^clarke2015]
+
+In the Tibetan Kangyur, the complete chapter survives in the Discipline section as *Dmar ser can gyi gzhi* (Toh 1-11), translated during the late eighth and ninth centuries by Sarvajñādeva, Vidyākaraprabha, Dharmākara, and dPal gyi lhun po and later revised by Vidyākaraprabha and sKa ba dPal brtsegs.[^clarke2015][^eimer1983] Unlike several other chapters of the *Vinayavastu*, the *Pāṇḍulohitakavastu* was not translated by Yijing as a standalone Chinese text, though related Mūlasarvāstivāda procedural formulas appear in his late seventh- or early eighth-century translation of the *Ekottarakarmaśataka* (T 1453).[^clarke2015][^t1453]
+
+Its structural counterpart in the Pāli Vinaya is the *Kammakkhandhaka* (*Cullavagga* 1), which treats the same sequence of formal disciplinary acts against disruptive or unrepentant bhikṣus.[^yamagiwa2001] Comparing the Sanskrit and Tibetan texts with the Pāli and other Vinaya parallels, Nobuyuki Yamagiwa shows how the Mūlasarvāstivāda version codifies each formal act through fixed fivefold validity conditions, standardised motion-and-announcement formulas, and an expanded narrative frame—particularly in the accounts of Uttara's breach with the householder Citra and the five-stage penance and reinstatement of Udāyin.[^yamagiwa2001]
+
+### Summary
+
+The *Pāṇḍulohitakavastu* opens with two summary verses (*uddāna*): the first situates this chapter ahead of the remaining sections of the *Vinayavastu* (on persons, probation, suspending the *poṣadha*, lodgings, legal disputes, and schism), while the second indexes the seven disciplinary cases covered inside the chapter. Most cases are framed in Śrāvastī at Jetavana (with Chanda's case set in Kauśāmbī at Ghoṣilārāma), where bhikṣus report an issue to the Buddha, who prescribes a formal communal act (*karma*), five conditions distinguishing an unlawful act from a lawful one, a motion (*jñapti*) and three announcements (*karmavācanā*), the behavioural restrictions placed on a disciplined bhikṣu, and—where applicable—the conditions and wording for lifting the sanction (*osāraṇa*).
+
+- **Act of censure (*tarjanīyakarma*) against the Pāṇḍulohitaka bhikṣus (§ 1):** For the Pāṇḍulohitaka bhikṣus of Śrāvastī, who repeatedly stir up quarrels and legal disputes in the saṅgha, the Buddha prescribes an act of censure. Performed without accusation, reminder, factual basis, acknowledgement, or the bhikṣu's presence, the act is invalid and incurs a fault for the saṅgha; performed with all five, it is lawful. A bhikṣu under censure must observe specific restrictions (*āsamudācārika dharma*): he may not ordain novices, confer higher ordination, grant dependence, keep a novice attendant, exhort bhikṣuṇīs or be appointed as their instructor, accuse or remind other bhikṣus of failings in virtue, view, conduct, or livelihood, or take part in *poṣadha*, *pravāraṇā*, and formal acts. Reinstatement requires four sets of five qualifying conditions—including remorseful submission within the boundary, ceasing quarrels, relying on the saṅgha rather than royal or non-Buddhist patrons, avoiding lay or non-Buddhist emblems, and refraining from abusing bhikṣus or harming the saṅgha's welfare.
+- **Act of chastisement (*nigarhaṇīyakarma*) against Śreyaka (§ 2):** Because Śreyaka repeatedly commits *saṃghāvaśeṣa* offences and keeps the bhikṣus occupied granting him probation (*parivāsa*), base-probation (*mūlaparivāsa*), and penance (*mānāpya*) at the expense of study and mental calm, the Buddha prescribes the act of chastisement, governed by the same fivefold validity rule, behavioural restrictions, and conditions for lifting the sanction once he desists.
+- **Act of banishment (*pravāsanīyakarma*) against Aśvaka and Punarvasuka (§ 3):** Living at Kiṭāgiri, Aśvaka and Punarvasuka corrupt lay families through unrestrained behaviour—including mingling playfully with women, drinking intoxicants, making garlands, dancing, singing, playing music, and staging animal and human fights—until visiting bhikṣus stay away and āyuṣmān Ānanda receives no alms-food on his round. Informed by the lay follower Udakaplotika, Ānanda reports the matter to the Buddha, who instructs the saṅgha to appoint a formal accuser and enact banishment from Kiṭāgiri.
+- **Act of reconciliation (*pratisaṃharaṇīyakarma*) against Uttara (§ 4):** After Uttara, who lives at Mrakṣaṣaṇḍa supported by the householder Citra, speaks slightingly to Citra out of resentment when Citra invites āyuṣmān Upasena Valgantīputra and five hundred bhikṣus for a meal, the Buddha prescribes an act of reconciliation requiring Uttara to return and ask Citra's pardon. Having made his apology, Uttara withdraws to the bank of the Gaṅgā, lives in silence for two rains retreats, and attains the state of an *arhat* in the third, speaking three closing verses.
+- **Acts of suspension (*utkṣepaṇīyakarma*) against Chanda and Ariṣṭa (§§ 5–6):** At Kauśāmbī, Chanda commits an offence and neither sees it nor makes amends, for which the Buddha prescribes two acts of suspension—for not seeing an offence (*āpatter adarśanāya*) and for not making amends (*āpatter apratikarmāya*). At Śrāvastī, Ariṣṭa refuses to relinquish a harmful view that things the Buddha declared obstacles are not obstacles when practised, and is suspended until he renounces that view and requests reinstatement.
+- **Five acts concerning Udāyin and reinstatement (*āvarhaṇa*) (§ 7):** Having committed a concealed *saṃghāvaśeṣa* offence of intentional emission for half a month, then a second concealed offence while on probation and a third during base-probation, Udāyin undergoes five sequential acts: half-month probation (*parivāsa*), base-probation (*mūlaparivāsa*), drawing back to the beginning (*mūlāpakarṣa*), six-night penance (*mānāpya*), and final reinstatement (*āvarhaṇa*). At reinstatement, the saṅgha first admonishes him that concealing offences extinguishes the Dharma-torch and bars a bhikṣu from perceptions of impermanence, the four mental dispositions, the four immeasurables, and the fruits of the path, warning of rebirth in hells or among animals; once he confesses openly, the saṅgha encourages him with the converse praise that open confession restores capacity for the entire path and leads to rebirth among devas or humans.
+
+### About this edition
+
+The GRETIL text is based on Nobuyuki Yamagiwa's edition of the Gilgit manuscript with Tibetan text and German translation (Marburg, 2001; Indica et Tibetica 41), and refers to Nalinaksha Dutt's earlier edition in Gilgit Manuscripts, vol. III, part 3 (Srinagar, 1943). The data entry was done by Klaus Wille, and the text was later normalised and converted to TEI markup by Reinhold Grünendahl and Maximilian Mehner.[^gretil-pandu]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawai‘i Press.
+[^eimer1983]: Eimer, H. (1983). *Rab tu ’byuṅ ba’i gźi: Die tibetische Übersetzung des Pravrajyāvastu im Vinaya der Mūlasarvāstivādins* (Asiatische Forschungen, Vol. 82). Otto Harrassowitz.
+[^t1453]: Yijing (Trans.). (n.d.). *Genben Shuoyiqieyoubu baiyijiemo* [根本說一切有部百一羯磨, Taishō Tripiṭaka No. 1453, Vol. 24]. CBETA Online. https://cbetaonline.dila.edu.tw/en/T1453_001
+[^yamagiwa2001]: Yamagiwa, N. (2001). *Das Pāṇḍulohitakavastu: Über die verschiedenen Verfahrensweisen der Bestrafung in der buddhistischen Gemeinde*. Indica et Tibetica Verlag.
+[^gretil-pandu]: Göttingen State and University Library. (n.d.). *Pāṇḍulohitakavastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pANDulohitakavastu.xml
+
+## Text
 
 Pāṇḍulohitakavastu
 

@@ -7,18 +7,55 @@ script: iast
 language: sa
 gretil_id: sa_karmavastu
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_karmavastu.xml
-source_edition: 'N. Dutt: Gilgit Manuscript, vol. III: Mūlasarvāstivādavinayavastu, part 2 (Srinagar 1942), pp. 199-211: Karmavastu (second edition: Delhi 1984).'
+source_edition: "N. Dutt: Gilgit Manuscript, vol. III: Mūlasarvāstivādavinayavastu, part 2 (Srinagar 1942), pp. 199-211: Karmavastu (second edition: Delhi 1984)."
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: The Chapter on Formal Acts
+summary: The tenth chapter of the Mūlasarvāstivāda Vinayavastu, setting out the rules, quorums, qualified participants, and procedural proclamations that make formal communal acts of the saṅgha valid.
+parallels:
+  - tradition: pali
+    ref: Vin Mv 9
+    title: Campeyyakkhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/3V/9.html
+intro_updated: 2026-12-30
 ---
 
 # Karmavastu
+
+## Introduction
+
+### Background
+
+The *Karmavastu* ("The Chapter on Formal Acts") is the tenth of the seventeen chapters of the *Vinayavastu*, the first of the four main divisions of the Mūlasarvāstivāda Vinaya alongside the *Vinayavibhaṅga*, *Vinayakṣudraka*, and *Uttaragrantha*.[^clarke2015] As Shayne Clarke observes in his survey of Buddhist monastic legal literature, the Mūlasarvāstivāda Vinaya is much longer than other surviving Vinayas and regularly weaves narrative episodes into its procedural rules.[^clarke2015] Drawing on epigraphic and institutional evidence from north-western India, Gregory Schopen dates the compilation of this Vinaya across the Kuṣāṇa and early Gupta periods—roughly the early centuries of the Common Era through the fifth or sixth century—arguing that its detailed regulations reflect the practical administrative realities of settled Indian monasteries rather than simple records from the Buddha's lifetime.[^schopen2004]
+
+In the Tibetan Kangyur, the complete chapter is preserved in the Discipline section as *Las kyi gzhi* (Toh 1-10), translated during the imperial translation period by Sarvajñādeva, Vidyākaraprabha, Dharmākara, dPal gyi lhun po, and sKa ba dPal brtsegs.[^clarke2015] Around the turn of the eighth century, Yijing did not produce a standalone Chinese translation of the *Karmavastu* itself, though material on formal community procedures appears in his *Vinayakṣudrakavastu* (T 1451) and his liturgical manual *Genbenshuoyiqieyoubu baiyijiemo* (T 1453).[^clarke2015] Its counterpart in the Pāli Vinaya is the *Campeyyakkhandhaka* (*Mahāvagga* 9), which shares the Campā setting and the core analysis of lawful and unlawful acts performed by united or divided assemblies, while Jampa Losang Panglung's survey maps the chapter's narrative and structural parallels across the Mūlasarvāstivāda tradition.[^clarke2015][^panglung1981]
+
+### Summary
+
+The *Karmavastu* opens with mnemonic summary verses (*uddāna*), moves from an initial episode at Vāsavagrāmaka in Kāśī and Śrāvastī to Campā on the bank of the Gargā pond, and concludes with a series of questions asked by āyuṣmān Upālin. Principal participants are the Buddha Bhagavān, the bhikṣu Senāñjaya, the group of six bhikṣus (including Upananda and Nanda), visiting bhikṣus, and āyuṣmān Upālin.
+
+- **Unlawful suspension of Senāñjaya:** At Vāsavagrāmaka, local brahmins and householders support the bhikṣu Senāñjaya and honour the Triple Gem, while he supplies visiting bhikṣus and arranges their meals in lay homes. Learning of this hospitality from a former resident at the Jetavana gate, the group of six bhikṣus travel there; when Senāñjaya offers them requisites without sending them to lay homes for meals while sending a newly arrived junior bhikṣu, they grow angry and forcibly perform an act of suspension (*utkṣepaṇīyakarman*) against him without charging or reminding him. Reporting the matter at Śrāvastī, the Buddha forbids a divided assembly from carrying out a suspension without prior charging and reminding.
+- **United and divided acts, and the five quorums (*saṅgha*):** At Campā by the Gargā pond, after the group of six perform unlawful acts both united and divided, the Buddha forbids acts contrary to Dharma (whether united or divided), acts in accord with Dharma carried out by a divided assembly, and acts attempted by one, two, or several bhikṣus for themselves or another group. He defines five valid quorums of four, five, ten, twenty, or more bhikṣus: a four-bhikṣu saṅgha may perform all lawful acts except the five-bhikṣu invitation (*pravāraṇā*), the ten-bhikṣu higher ordination (*upasaṃpadā*), and the twenty-bhikṣu rehabilitation (*āvarhaṇa*); five may perform all except higher ordination and rehabilitation; ten all except rehabilitation; and twenty or more all acts.
+- **Incomplete or disqualified quorums:** Any act is contrary to Dharma and Vinaya—leaving the community at fault—if carried out by fewer than the required four, five, ten, or twenty bhikṣus, or if its fourth, fifth, tenth, or twentieth member is a householder, novice (*śrāmaṇera*), sexual-category or disqualified person (*ṣaṇḍhapaṇḍaka*), violator of a bhikṣuṇī, matricide, patricide, arhat-killer, community-splitter, one who maliciously shed a Tathāgata's blood, sectarian (*tīrthika*), person entered by stealth, person of separate or no communion, or one undergoing probation (*pārivāsika*).
+- **Procedural validity and matching measures to cases:** Formal acts must observe proper timing, proper proclamation, the required motion (*jñapti*) with one or three announcements (*jñaptidvitīya*, *jñapticaturtha*) for that specific act, physical presence (*saṃmukha*), and genuine acknowledgement (*pratijñā*). Cycling systematically through the disciplinary and settling measures—settlement in presence, memory-innocence, past-insanity, acting-according-to-nature, majority vote, acknowledgement-maker, covering-with-grass, censure, subordination, banishment, reconciliation, three forms of suspension, probation, penance (*mānāpya*), and rehabilitation—the chapter declares an act unlawful whenever a measure is applied to a case requiring another or out of sequence.
+- **Valid objections and readmission:** Defining a divided act (*vyagrakarman*) as one carried out when a qualified bhikṣu within the boundary voices an effective objection and a united act (*samagrakarman*) as one without such objection, the Buddha answers Upālin by listing ten persons whose objection does not hold (including the shameless, immature, confused, unlearned, one outside the boundary, one deviating from deportment, and one unrestrained in speech) and four whose objection holds (one of sound standing, inside the boundary, keeping proper deportment, and restrained in speech), concluding that only suspension or readmission carried out in accord with Dharma by a united saṅgha is valid.
+
+### About this edition
+
+The text follows Nalinaksha Dutt's edition of the Gilgit manuscript in *Gilgit Manuscripts*, vol. 3, part 2 (Srinagar, 1942, pp. 199–211; second edition Delhi, 1984). Klaus Wille keyed it and contributed it to GRETIL, Reinhold Grünendahl normalised it and Maximilian Mehner converted it to TEI markup.[^gretil-karmavastu]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawaiʻi Press.
+[^panglung1981]: Panglung, J. L. (1981). *Die Erzählstoffe des Mūlasarvāstivāda-Vinaya: Analysiert auf Grund der tibetischen Übersetzung*. Reiyukai Library.
+[^gretil-karmavastu]: Göttingen State and University Library. (n.d.). *Karmavastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_karmavastu.xml
+
+## Text
 
 karmavastu
 

@@ -7,18 +7,51 @@ script: iast
 language: sa
 gretil_id: sa_buddhist-yoga-manual
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_buddhist-yoga-manual.xml
-source_edition: 'Dieter Schlingloff: Ein buddhistisches Yogalehrbuch. Berlin 1964 (Sanskrittexte aus den Turfanfunden, 7) and ders., Ein buddhistisches Yogalehrbuch. Tafelband. Berlin 1966 (Sanskrittexte aus den Turfanfunden, 7a). = YL<[Cf. D. Schlingloff: Ein buddhistisches Yogalehrbuch. Unveränderter Nachdruck der Ausgabe von 1964 unter Beigabe aller seither bekannt gewordenen Fragmente, hg. J.-U. Hartmann und H.-J. Röllicke. München 2006 (Buddhismus-Studien, 5).]'
+source_edition: "Dieter Schlingloff: Ein buddhistisches Yogalehrbuch. Berlin 1964 (Sanskrittexte aus den Turfanfunden, 7) and ders., Ein buddhistisches Yogalehrbuch. Tafelband. Berlin 1966 (Sanskrittexte aus den Turfanfunden, 7a). = YL<[Cf. D. Schlingloff: Ein buddhistisches Yogalehrbuch. Unveränderter Nachdruck der Ausgabe von 1964 unter Beigabe aller seither bekannt gewordenen Fragmente, hg. J.-U. Hartmann und H.-J. Röllicke. München 2006 (Buddhismus-Studien, 5).]"
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+summary: A fragmentary meditation manual on breath awareness, the six components, the five collections, the twelve sense bases, contingent coarising, goodwill, compassion, empathetic joy, equanimity, and recollection of the Buddha, Dharma, Saṅgha, virtue, and devas.
+intro_updated: 2026-12-30
 ---
 
 # Buddhist yoga manual
+
+## Introduction
+
+### Background
+
+Known in scholarship as the *Yogalehrbuch* ("yoga manual"), this anonymous, fragmentary meditation treatise survives from Qizil near Kucha on the northern Silk Road of Central Asia and is generally placed between the fifth and seventh centuries CE.[^schlingloff1964][^abe2024] Dieter Schlingloff argued that the work belongs to a pre-Mahāyāna Sarvāstivāda milieu and combines standard doctrinal taxonomy with detailed visual meditation exercises, noting also that no parallel translation survives in Chinese or Tibetan.[^schlingloff1964]
+
+In comparing its sixteen-step breath-awareness (*ānāpānasmṛti*) instructions with other canonical traditions, Anālayo observes that the final four contemplations—impermanence, abandonment, fading away, and cessation—follow the sequence found in the Chinese *Saṃyukta-āgama* and the *Śrāvakabhūmi* rather than the sequence in the Pāli *Ānāpānasati-sutta*.[^analayo2011] Takako Abe similarly points out that while the manual adopts a Sarvāstivāda Abhidharma framework for breath awareness, it does not follow a rigid scholastic scheme; comparing its imagery—such as oil, royal consecration (*abhiṣeka*), past Buddhas, and Maitreya—with early Chinese meditation manuals like the *Chan miyao fa jing*, she argues that the text arose in a Central Asian environment that shared early roots with esoteric Buddhism before *dhāraṇī* formulas became widespread.[^abe2024]
+
+### Summary
+
+The surviving fragments present systematic meditation exercises (*prayoga*) for a practitioner (*yogācāra*), pairing doctrinal analysis with mental visualisations of bodily breakdown, light, water, jewels, lotuses, and Buddhas.
+
+- **Opening fragments and breath awareness (*ānāpānasmṛti*):** Following broken opening passages on cremation-ground imagery, a beryl banner emerging from the nose, light illuminating the eight great hells, and the four great components compared to venomous snakes, the manual sets out the sixteen steps of breath awareness—from short and long breaths, experiencing the whole body, and calming bodily constructions, through joy, happiness, mental constructions, and freeing the mind, to contemplating impermanence, abandonment, fading away, and cessation—alongside visualisations of the future Buddha Maitreya and past Buddhas from Kāśyapa back to Vipaśyin.
+- **The six components (*dhātuyoga*):** Practised as an antidote to ignorance, this section directs attention from the big toenail through bodily impurity, breakdown into dust, embryonic development, ageing, and death, examining earth, water, fire, air, space, and consciousness both internally and throughout the world.
+- **The five collections (*skandhaparīkṣā*):** Practised as an antidote to the view of self, it examines form, feeling, apperception, mental constructions, and consciousness through the images of a lump of foam, water bubbles, mirages, banana-trunk layers, and illusions, and reviews them under eight aspects: as disease, boil, dart, calamity, impermanent, dissatisfactory, empty, and non-self.
+- **The twelve sense bases (*āyatanaparīkṣā*):** Practised as an antidote to craving for existence, it contemplates the six internal sense faculties and their six external objects, with visions of impurities flowing from the sense-doors before dissolving into emptiness and calm.
+- **Contingent coarising (*pratītyasamutpādaparīkṣā*):** Practised as an antidote to delusion, it examines contingent coarising in both its external forms and its twelve-linked internal cycle.
+- **The four immeasurables (*apramāṇa*):** Goodwill (*maitrī*, opposing anger), compassion (*karuṇā*, opposing harming), empathetic joy (*muditā*, opposing envy and discontent), and equanimity (*upekṣā*, opposing sensual desire and ill will) are each defined by their mental factors, sphere, and meditative practice; equanimity is divided into six types, ending with an immeasurable equanimity in which the practitioner approaches the city of *nirvāṇa* but turns back out of compassion to rescue beings in distress.
+- **The six recollections (*anusmṛti*):** The surviving text concludes with recollections of the Buddha (recounting his career and qualities), the Dharma (the thirty-seven factors of awakening), the Saṅgha, virtue (including the refuge verse and *prātimokṣa* restraint), and devas, where the text breaks off.
+
+### About this edition
+
+The text follows Dieter Schlingloff's *Ein buddhistisches Yogalehrbuch* (Berlin, 1964; plate volume 1966; Sanskrittexte aus den Turfanfunden 7 and 7a), and the header also refers to the reprint of 2006, which adds the fragments identified since. Klaus Wille keyed the data, Reinhold Grünendahl normalised it for legacy GRETIL formats, and Maximilian Mehner converted it to TEI markup on 31 July 2020.[^gretil-yoga]
+
+[^schlingloff1964]: Schlingloff, D. (1964). *Ein buddhistisches Yogalehrbuch*. Akademie-Verlag.
+[^abe2024]: Abe, T. (2024). Ānāpānasmṛti in the *Yogalehrbuch*: Its structure and visualization. *Religions*, *15*(10), 1209. https://doi.org/10.3390/rel15101209
+[^analayo2011]: Anālayo. (2011). *A comparative study of the Majjhima-nikāya* (Vol. 2). Dharma Drum Publishing Corporation.
+[^gretil-yoga]: Göttingen State and University Library. (n.d.). *Buddhist yoga manual* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_buddhist-yoga-manual.xml
+
+## Text
 
 /// .uvana evā ///
 

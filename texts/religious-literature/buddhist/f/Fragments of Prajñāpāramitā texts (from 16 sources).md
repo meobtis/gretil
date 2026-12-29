@@ -7,19 +7,50 @@ script: iast
 language: sa
 gretil_id: sa_fragments-of-prajJApAramitA-texts
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_fragments-of-prajJApAramitA-texts.xml
-source_edition: '(1) Konow, Sten: Central Asian fragments of the Ashṭādaśasāhasrikā Prajñāpāramitā and of an unidentified text, Calcutta 1942 (Memoirs of the Archaeological Survey of India, 69). = AṣṭāK, unidentified = Praj(U1); (2) Bidyabinod, B. B.: "Fragment of a Prajnaparamita Manuscript from Central Asia", Memoirs of the Archaeological Survey of India 32 (1927), pp. 1-11. = AṣṭāB; (3) AṣṭāH = 1 Bl. von S. Hedin; ed. von H. Smith in Montell, G.: Sven Hedin''s Archaeological Collections from Khotan, 2 vols., Stockholm 1938 und auch in Konow'
+source_edition: "(1) Konow, Sten: Central Asian fragments of the Ashṭādaśasāhasrikā Prajñāpāramitā and of an unidentified text, Calcutta 1942 (Memoirs of the Archaeological Survey of India, 69). = AṣṭāK, unidentified = Praj(U1); (2) Bidyabinod, B. B.: \"Fragment of a Prajnaparamita Manuscript from Central Asia\", Memoirs of the Archaeological Survey of India 32 (1927), pp. 1-11. = AṣṭāB; (3) AṣṭāH = 1 Bl. von S. Hedin; ed. von H. Smith in Montell, G.: Sven Hedin's Archaeological Collections from Khotan, 2 vols., Stockholm 1938 und auch in Konow"
 content_note: GRETIL's list of sources in the header breaks off after the third; the publication of each fragment is given in the text before it.
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: Fragments of Prajñāpāramitā Texts
+summary: A modern compilation of Sanskrit fragments from Central Asia representing several Perfection of Wisdom scriptures—chiefly the Eighteen-Thousand-Line, Twenty-Five-Thousand-Line, and Eight-Thousand-Line versions—alongside the Heart Sūtra and the Prajñāpāramitāstotra.
+intro_updated: 2026-12-30
 ---
 
 # Fragments of Prajñāpāramitā texts (from 16 sources)
+
+## Introduction
+
+### Background
+
+Rather than a single work, *Fragments of Prajñāpāramitā texts* gathers Central Asian Sanskrit witnesses from several Perfection of Wisdom (*prajñāpāramitā*) compositions—principally the Eighteen-Thousand-Line (*Aṣṭādaśasāhasrikā*), Twenty-Five-Thousand-Line (*Pañcaviṃśatisāhasrikā*), and Eight-Thousand-Line (*Aṣṭasāhasrikā*) sūtras—alongside a witness of the *Prajñāpāramitāhṛdayasūtra* (Heart Sūtra), verses from the *Prajñāpāramitāstotra*, and unidentified *Prajñāpāramitā* prose.
+
+As Edward Conze mapped out in his bio-bibliographical survey of the genre, the Perfection of Wisdom tradition expanded from the eight-thousand-line sūtra into massive compilations of eighteen thousand, twenty-five thousand, and one hundred thousand lines, while also condensing the same teaching into short sūtras and praise poems.[^conze1978] Witnesses recovered from Silk Road oasis centres across the Tarim Basin preserve early readings and linguistic features that often predate later medieval standardisations. Comparing early Chinese translations against Central Asian Sanskrit witnesses, Stefano Zacchetti shows that the larger *Prajñāpāramitā* texts circulated in fluid, overlapping recensions before settling under fixed canonical line-count titles.[^zacchetti2005] Seishi Karashima likewise notes in his study of Central Asian *Pañcaviṃśatisāhasrikā* material that these Sanskrit witnesses retain Middle Indic and Buddhist Hybrid Sanskrit usages and preserve donor notes and chapter titles illustrating how the texts were copied and studied across Central Asia.[^karashima2005]
+
+### Summary
+
+The compilation consists of broken Sanskrit passages drawn from multiple Perfection of Wisdom works—largely prose dialogues between the Bhagavān, Subhūti, Śāradvatīputra (Śāriputra), Śakra, Pūrṇa, and Ānanda—followed by the dialogue between Avalokiteśvara and Śāriputra in the Heart Sūtra and verses of praise.
+
+- **Non-apprehension, emptiness, and the bodhisattva path (*Aṣṭādaśasāhasrikā* and *Pañcaviṃśatisāhasrikā* passages):** Subhūti and Śāradvatīputra discuss how a bodhisattva practises the six perfections, the four foundations of awareness, and the eighteen unshared Buddha-dharmas by way of non-apprehension (*anupalambha*), because self, collections, sense bases, and *dharmas* are empty of intrinsic nature and do not arise or cease in ultimate purity. Extended passages define eighteen aspects of emptiness—from internal and external emptiness to the emptiness of non-existent intrinsic nature (*abhāvasvabhāvaśūnyatā*)—and list over a hundred named meditative states (*samādhi*, closing chapter 15, *Samādhiparivarta*), followed by the thirty-seven principles conducive to awakening, the ten Tathāgata powers, the four fearlessnesses, and the ten stages (*bhūmi*).
+- **Skill in means, spiritual friends, and Māra's obstructions:** The Bhagavān explains to Subhūti that a newly set-out bodhisattva avoids fear upon hearing emptiness through skill in means (*upāyakauśalya*) and spiritual friends (*kalyāṇamitra*) who teach impermanence, dissatisfaction, not-self, and emptiness without apprehending them and dedicate every root of merit to all-aspect knowledge (*sarvākārajñatā*). By contrast, bad friends (*pāpamitra*) fail to expose Māra when Māra appears in disguise to turn a bodhisattva away from the six perfections or toward śrāvaka or pratyekabuddha paths. Other passages describe an irreversible bodhisattva's diamond-like resolve, boundless giving without measuring limits (in a dialogue with Pūrṇa), and Śakra pledging constant protection to bodhisattvas because śrāvakas, pratyekabuddhas, and Buddhas all appear in dependence on them.
+- **Illusion, sameness, and Sadāprarudita:** Further sections compare all constructed *dharmas*—including the paths and fruits—to dreams, illusions, and magical creations (*nirmita*) in contrast to unconstructed extinguishment (chapter 84, *Śūnyatāparivarta*, alongside the passage on Sadāprarudita seeking the perfection of wisdom under Bhīṣmagarjitasvara). Later fragments cover dedicating and rejoicing in roots of merit, refraining from discriminating form and emptiness, practising and praising the ten wholesome courses of action and the eightfold *poṣadha*, and teachings from chapter 74 (*Sarvadharmasamatānirdeśaparivarta*) and the *Dharmodgataparivarta*.
+- **Heart Sūtra and Praise of Perfection of Wisdom:** The compilation also preserves the *Prajñāpāramitāhṛdayasūtra*, where Ārya Avalokiteśvara tells Śāriputra that the five collections are empty of intrinsic nature, identifies form with emptiness, gives the six characteristics of all *dharmas* (unarisen, unceased, unstained, not pure, not deficient, not complete), negates the collections, sense bases, twelve links, four realisations, knowledge, and attainment, and closes with the *mantra* (*gate gate pāragate pārasaṃgate bodhi svāhā*). Finally, verses from the *Prajñāpāramitāstotra* address the perfection of wisdom as mother and procreator, deep, renowned, and hard to fathom.
+
+### About this edition
+
+The file gathers transcriptions announced as coming from sixteen sources. The source field of its record names Sten Konow's edition of Central Asian fragments of the Aṣṭādaśasāhasrikā Prajñāpāramitā (Calcutta, 1942), B. B. Bidyabinod's 1927 article on a fragment from Central Asia and a leaf from Sven Hedin's collection published in 1938; further sources are cited within the text. Klaus Wille keyed the text, and it was converted to GRETIL formats by Reinhold Grünendahl and to TEI markup by Maximilian Mehner.[^gretil-fragments]
+
+[^conze1978]: Conze, E. (1978). *The Prajñāpāramitā literature* (2nd ed., Bibliographia Philologica Buddhica, Series Maior 1). The Reiyukai.
+[^zacchetti2005]: Zacchetti, S. (2005). *In praise of the light: A critical synoptic edition with an annotated translation of chapters 1–3 of Dharmarakṣa's Guang zan jing 光讚經, being the earliest Chinese translation of the Larger Prajñāpāramitā* (Bibliotheca Philologica et Philosophica Buddhica 8). International Research Institute for Advanced Buddhology, Soka University.
+[^karashima2005]: Karashima, S. (2005). Two Sanskrit fragments of the *Pañcaviṃśatisāhasrikā Prajñāpāramitā* in the Mannerheim Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, *8*, 81–104.
+[^gretil-fragments]: Göttingen State and University Library. (n.d.). *Fragments of Prajñāpāramitā texts (from 16 sources)* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_fragments-of-prajJApAramitA-texts.xml
+
+## Text
 
 (AṣṭāK, A) samādhiḥ araṇasaraṇasarvasamavasaraṇo nāma samādhiḥ anilāniketaratir nāma samādhiḥ tathatāsthitaniścitto nāma samādhiḥ kāyakalipramathano nāma samādhiḥ *vākkalividhavaṃsana*​**ga**ganakalpo nāma samādhiḥ ākāśasaṃgamvimuktanirupalepo nāma samādhiḥ ime te hy āvusa śāradvatīputra samādhayo bodhisatvānāṃ mahāsatvānāṃ yeṣu khalu *samādhiṣu viharamāṇo* bodhisatvo mahāsatvo kṣipram anuttarāṃ saṃyaksaṃbodhim abhisaṃbotsyati | anyāni cāprameyāṇy asaṃkhyeyāni samādhimukhāni dhāraṇimukhāni ca | yatra śikṣamāṇāḥ bodhisatvā *mahāsatvāḥ* kṣipram anuttarāṃ samyaksaṃbodhim abhisaṃbuddhyanti | athāyuṣmāṃ subhūtir āyuṣmantaṃ śāradvatīputram etad avocat\* vyākṛto batāyam āvusa śāradvatīputra bodhisatvo mahāsatvo *veditavyaḥ* pūrvakair arhadbhiḥ samyaksaṃbuddhair anuttarāyāṃ samyaksaṃbodhau ye 'py etarhi daśasu dikṣu gaṅgānadīvālikāsameṣu lokadhātuṣu tathāgatāḥ arhantaḥ samyaksaṃbuddhās tiṣṭhanti *yāpaya*​**nti** te 'pi tathāgatās taṃ bodhisatvaṃ mahāsatvaṃ idānīṃ vyākurvanti |
 

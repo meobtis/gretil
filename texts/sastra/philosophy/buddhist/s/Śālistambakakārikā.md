@@ -8,18 +8,48 @@ language: sa
 gretil_id: sa_nAgArjuna-zAlistambakakArikA
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-zAlistambakakArikA.xml
 author: Nāgārjuna
-source_edition: 'Sonam Rabten: Aryasalistambhakarika. Sarnath: Central Institute of Higher Tibetan Studies, 2004, 255-261.'
+source_edition: "Sonam Rabten: Aryasalistambhakarika. Sarnath: Central Institute of Higher Tibetan Studies, 2004, 255-261."
 contributors:
-- 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Śāstra -- Philosophy -- Buddhist
+  - Sanskrit -- Śāstra -- Philosophy -- Buddhist
+english_title: Verses on the Rice Seedling
+summary: A seventy-verse Sanskrit summary of the Śālistamba Sūtra on contingent coarising, ascribed to Nāgārjuna, tracing external coarising through a rice seed and internal coarising through the twelve links.
+intro_updated: 2026-12-30
 ---
 
 # Śālistambakakārikā
+
+## Introduction
+
+### Background
+
+The *Śālistambakakārikā* ("Verses on the Rice Seedling", Tibetan *Sā lu ljang pa'i tshig le'ur byas pa*) is a concise verse digest of the *Śālistambasūtra* ("The Discourse on the Rice Seedling"), an early Mahāyāna scripture devoted to contingent coarising (*pratītyasamutpāda*).[^schoening1995] Studying the root sūtra, N. Ross Reat places the *Śālistambasūtra* among the earliest Mahāyāna sūtras, noting that its prose overlaps closely with early Pāli discourses—especially on the twelve links—while lacking the technical vocabulary of later Mahāyāna schools.[^reat1993]
+
+No ancient Sanskrit original of the *Śālistambakakārikā* has survived, and the work is preserved in the Tibetan Tengyur (Toh 3985) alongside two prose commentaries on the sūtra: an extensive commentary by the eighth-century scholar Kamalaśīla (Toh 4001) and the *Śālistambakamahāyānasūtraṭīkā* (Toh 3986), which comments directly on these seventy verses.[^schoening1995] Tibetan colophons ascribe both the *Śālistambakakārikā* and its companion *ṭīkā* to Nāgārjuna and credit the Tibetan translation to the Indian preceptor Dharmaśrībhadra working with Tibetan revisers.[^schoening1995] In his critical edition and study of the Tibetan commentarial corpus, Jeffrey D. Schoening notes that, as with many later digests and treatises placed under Nāgārjuna's name, attribution to the early Madhyamaka master remains uncertain, and the commentarial tradition surrounding the verses weaves together Madhyamaka and later Yogācāra perspectives.[^schoening1995]
+
+### Summary
+
+The *Śālistambakakārikā* consists of seventy verses, opening with homage to Ārya Mañjuśrī and a bow to the compassion-natured Awakened One of limitless qualities, then condensing the dialogue of the *Śālistamba Sūtra*. The setting is Vulture Peak near Rājagṛha, where the sage (*muni*) is staying with assemblies of *bhikṣus* and bodhisattvas. Looking at a rice stalk arisen from primary causes and causes, he tells the *bhikṣus* that whoever sees contingent coarising sees the Dharma and the Buddha, and then enters silence. The *bhikṣu* Śāriputra approaches Maitreya (*Ajita*) to ask what that saying means and what contingent coarising, the Dharma, and the Buddha are; Maitreya's reply fills the rest of the poem.
+
+- **Contingent coarising, the Dharma, and the Buddha (vv. 8–12):** Maitreya defines contingent coarising as the twelve links running in order from ignorance to death, from which only collections of dissatisfaction arise. The Dharma is the eightfold path whose fruit is extinguishment (*nirvāṇa*), and whoever sees contingent coarising with clear understanding as free of any life-principle and ending in stillness sees both the Dharma and the Buddha—a lawful order that persists whether Buddhas appear or not.
+- **External contingent coarising (vv. 13–21):** Primary causes and causes are twofold, external and internal. External primary causes proceed from seed through sprout and stalk to fruit, while the six causes are earth, water, fire, wind, space, and season, performing support, moistening, ripening, growth, non-obstruction, and transformation; without the complete concurrence of causes no sprout comes from a seed, and without a seed the causes yield nothing. Neither primary causes nor causes harbour any notion of a self, and production happens neither from itself, from another, from both, from a creator or time, from Īśvara, from intrinsic nature, nor without a primary cause; external coarising proceeds in five aspects—not eternal, not annihilation, not transmigration, a great fruit from a small primary cause, and matching like with like, with ceasing and arising balanced like the two arms of a scale.
+- **Internal contingent coarising and the twelve links (vv. 22–41):** Internal contingent coarising likewise has primary causes—beginning with ignorance and ending in death—and six internal causes: earth (hardness), water (cohesion), fire (digestion), wind (breathing and growth), space (non-obstruction), and consciousness (knowing forms together with the five sense consciousnesses and afflicted mind). The body arises from the meeting of these components without any notion of "I" or "mine", and none of them is a self or anything else. The verses define each of the twelve links from ignorance (mistaking an assemblage for a unitary self, from which passion, hatred, and delusion arise) through mental constructions, consciousness, the four formless collections arising with it, phenomenal objects (*nāmarūpa*), sense bases, contact, feeling, craving, fuel (*upādāna*), existence, birth, ageing, death, sorrow, lamentation, bodily pain, mental displeasure, and secondary defilements, explaining the sense of each name and comparing this beginningless stream to a flowing river.
+- **Assembling primary causes, similes, and release (vv. 42–70):** Four links—ignorance, craving, action, and consciousness—serve as assembling primary causes: consciousness is the seed, action the field, and craving and ignorance the moisture and scattering that bring forth the sprout of phenomenal objects in a mother's womb without any "I" making it. Visual consciousness likewise arises from five factors—eye, form, light, space, and attention—without any notion of agency. Similes of a face reflected in a clean mirror, the moon seen in a small bowl of water without migrating, and a fire ceasing when its fuel is spent show how actions bear fruit across worlds without transmigration, while conventional action belongs to conceptualisation, internal dependence to the five sensory consciousnesses, and the ultimate to the perfected nature arisen with primary causes and causes. Seeing contingent coarising with wisdom as empty and without substance ends all questioning about who, how, or whence; when the fire of knowledge burns up the seeds of defilement, no further fruit arises. Maitreya concludes that whoever bears this suchness reaches Buddhahood, and Śāriputra, praised by the assembly of *devas*, rises rejoicing and relates the teaching to the *bhikṣus*.
+
+### About this edition
+
+The text is keyed from Sonam Rabten's edition of the *Āryaśālistambakakārikā* (Sarnath: Central Institute of Higher Tibetan Studies, 2004), pp. 255–261, and was contributed to GRETIL by members of the Digital Sanskrit Buddhist Canon Input Project.[^gretil-salistamba]
+
+[^schoening1995]: Schoening, J. D. (1995). *The Śālistamba sūtra and its Indian commentaries* (2 vols., Wiener Studien zur Tibetologie und Buddhismuskunde, Vol. 35). Arbeitskreis für Tibetische und Buddhistische Studien, Universität Wien.
+[^reat1993]: Reat, N. R. (1993). *The Śālistamba sūtra: Tibetan original, Sanskrit reconstruction, English translation, critical notes (including Pali parallels, Chinese version, and ancient Tibetan fragments)*. Motilal Banarsidass.
+[^gretil-salistamba]: Göttingen State and University Library. (n.d.). *Śālistambakakārikā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-zAlistambakakArikA.xml
+
+## Text
 
 Nāgārjuna: Āryaśālistambakakārikā
 

@@ -9,16 +9,59 @@ gretil_id: sa_dharmaskandha
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmaskandha.xml
 source_edition: 'Siglinde Dietz: Fragmente des Dharmaskandha - Ein Abhidharma-Text in Sanskrit aus Gilgit. Göttingen 1984 (Abhandlungen der Akademie der Wissenschaften in Göttingen, 142) = DhskD: fols. 3-20, 26, and Kazunobu Matsuda: "Newly Identified Sanskrit Fragments of the Dharmaskandha in the Gilgit manuscripts" (1), Sanskrit Fragments Transliterated, with an Appendix by Hajime Sakurabe, Kyoto 1986. GBM 151-156; DhskM = fols. 21, 22, 27; Ed. also in: K. Sankarnarayan, K. Matsuda, M. Yoritomi: Lokaprajñapti, A Critical Exposition of Buddhist Cosmology, Mumbai/New Delhi 2002. pp. 15-24.'
 contributors:
-- 'data entry: Klaus Wille'
-- 'contribution to GRETIL: Klaus Wille'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Klaus Wille"
+  - "contribution to GRETIL: Klaus Wille"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: Collection of Dharmas
+summary: Surviving portions of a Sarvāstivāda Abhidharma treatise that analyse the links of contingent coarising, the five fears, faults, and enmities, the qualities and five training rules of a lay follower, and focus of mind on goodwill, compassion, happiness for others, and equanimity.
+parallels:
+  - tradition: chinese
+    ref: T 1537
+    title: 阿毘達磨法蘊足論 (Apidamo fayun zu lun)
+    url: https://cbetaonline.dila.edu.tw/en/T1537_001
+intro_updated: 2026-12-30
 ---
 
 # Dharmaskandha
+
+## Introduction
+
+### Background
+
+The *Dharmaskandha* ("Collection of Dharmas") is one of the seven canonical Abhidharma treatises of the Sarvāstivāda school.[^willemen1998] In the school's traditional arrangement, the *Jñānaprasthāna* serves as the central "body" (*śarīra*) of the Abhidharma, while the *Dharmaskandha* and five other treatises act as its "six feet" (*ṣaṭpāda*).[^willemen1998] Although the Sanskrit text survives only in part, the full twenty-one-chapter work was preserved in Chinese when Xuanzang translated it at the Great Ci'en Monastery in Chang'an in 659 CE as the *Apidamo fayun zu lun* (Taishō 1537) in twelve fascicles.[^willemen1998]
+
+Traditional accounts do not agree on who compiled it. Chinese sources attribute the treatise to Mahāmaudgalyāyana, whereas Sanskrit and Tibetan sources—including Yaśomitra's *Sphuṭārthā* commentary on Vasubandhu's *Abhidharmakośa* and the Tibetan historian Bu ston—attribute it to Śāriputra.[^willemen1998]
+
+Modern scholars treat the *Dharmaskandha* as one of the earliest surviving Abhidharma works. Erich Frauwallner argued that its core dates from before King Aśoka's missions and showed that its topics and method closely match the discourse-based sections of the Pāli *Vibhaṅga* in the Theravāda Abhidhamma.[^frauwallner1995] In Frauwallner's view, both treatises grew out of a single pre-sectarian work built around early summary lists (*mātṛkā*) before the Sarvāstivāda and Theravāda lineages separated, with the *Dharmaskandha* keeping closer to that older pattern of quoting brief passages from the discourses and explaining them one by one.[^frauwallner1995]
+
+Building on Frauwallner's comparison, Johannes Bronkhorst traced how early lists of meditative and doctrinal categories grew across the discourses and Vinayas before entering the Abhidharma.[^bronkhorst1985] He argued that both the *Dharmaskandha* and the Pāli *Vibhaṅga* expanded on a shared pre-canonical framework from before roughly 200 BCE, turning memorisable teaching lists into structured commentary before the separate schools developed their own philosophical systems.[^bronkhorst1985] In their survey of the school's literature, Charles Willemen, Bart Dessein, and Collett Cox likewise place the *Dharmaskandha* alongside the *Saṃgītiparyāya* in the earliest phase of Sarvāstivāda Abhidharma, when compilers were still gathering and organising discourse material topically rather than setting out the full philosophical system found in later works such as the *Jñānaprasthāna* and the *Mahāvibhāṣā*.[^willemen1998]
+
+### Summary
+
+The surviving Sanskrit text consists of nineteen numbered sections that move from a link-by-link analysis of contingent coarising (sections 1–14) to a discourse on five fears, faults, and enmities (section 15), an account of the lay follower (*upāsaka*) and the five training rules (sections 16–17), and a guide to developing focus of mind through the four immeasurables (sections 18–19), where the text breaks off. There is no single framing narrative; instead, most sections open with a summary verse (*uddāna*) or a guiding question, quote passages spoken by Bhagavān or āyuṣmān Ānanda, and explain each term in turn. Within those quoted passages, Bhagavān addresses the bhikṣus—with section 15 set in Śrāvastī, at Jetavana in the park of Anāthapiṇḍada—and speaks with āyuṣmān Ānanda, Phalguna, Mahānāman Licchavi, and Nādikā, as well as speaking about the bhikṣu Svāti, formerly a fisherman; in section 8, āyuṣmān Ānanda instructs the householder Ghoṣila.
+
+- **Ignorance and mental constructions (section 1):** Ignorance is defined as utter delusion and linked to passion, hatred, shamelessness, lack of scruple, and the eightfold wrong path. Quoting the discourse with the simile of the pot, the text divides mental constructions into three kinds: non-meritorious actions leading to arising in the hells, among animals, or among hungry ghosts; meritorious actions—good conduct, the mental dispositions (*dhyāna*), and the attainment without apperception—leading to arising among humans or devas; and immovable mental constructions (the four formless states) leading to the four formless sense bases.
+- **Consciousness, phenomenal objects, and the six sense bases (sections 2–5):** Consciousness arises with mental constructions as cause—whether accompanied by greed, hatred, or delusion, produced through the sense faculties and their objects, or directed toward meritorious, non-meritorious, or immovable destinations. Phenomenal objects (*nāmarūpa*) and consciousness are analysed as mutual causes through quotations from the discourses to Nādikā, Phalguna, Svāti, and the Great Cause discourse to Ānanda: the final mind-consciousness of an incoming being acts as the immediate antecedent for an embryo to coagulate in the womb (when mother and father unite, the mother is fertile, and an incoming being is present), and consciousness in turn requires a footing in phenomenal objects. The six sense bases arise with phenomenal objects as cause, illustrated by bodily changes from cold, heat, food, drink, anointing, and bathing in a cool lotus pond, as well as by the formation of the six faculties in the womb and across different realms.
+- **Contact, feeling, craving, and fuel (sections 6–10):** Contact is defined as the coming together of sense faculty, object, and consciousness, examined both with phenomenal objects (including appellation-contact and resistance-contact from the Great Cause discourse) and with the six sense bases as its cause. Feeling arises with contact as cause as pleasant, dissatisfactory, or neither, illustrated by Ānanda's dialogue with the householder Ghoṣila. Craving arises with feeling as cause when settled non-aversion toward the gratification in the five collections of fuel and the six sense bases builds into passion and longing, supported by quotations including the discourses to Mahānāman Licchavi and Ānanda. Fuel (*upādāna*) arises with craving as cause when an initial obsession grows more intense and extensive; it is divided into four kinds: fuel of sensual enjoyments, fuel of views (views of personal identity, holding to extremes such as whether the world is eternal or finite, false views denying the Buddha, Dharma, Sangha, or the four realisations, and adherence to views), fuel of virtue and observances, and fuel of the doctrine of self.
+- **Existence, birth, ageing and death, and the collection of dissatisfaction (sections 11–14):** Existence (*bhava*) is explained under three designations: the five collections belonging to the sensual, form, and formless realms; action that brings about appearing again; and the five collections as factors of arising. Birth is traced from unwholesome and wholesome action-existence across the states of deprivation, the human and sensual deva realms, the Brahmā and form realms reached through the four mental dispositions and non-apperception, and the four formless sense bases. Ageing, death, sorrow, lamentation, dissatisfaction (unpleasant feeling linked to the five sense consciousnesses), displeasure (unpleasant feeling linked to mind-consciousness), and despair are each defined in detail with birth as their cause, followed by a brief chain presenting each link as a collection of dissatisfaction giving rise to the next.
+- **Five fears, faults, and enmities (section 15):** In a discourse set at Jetavana in Śrāvastī and rounded off with verses, Bhagavān states that a person who does not abstain from taking life, taking what is not given, sexual misconduct, false speech, and intoxicants that lead to heedlessness lives with five unappeased fears, faults, and enmities, incurs blame and remorse, and arises in the hells, whereas one who abstains from all five is praised by the wise, feels no remorse, and arises in a heavenly realm.
+- **The lay follower and the five training rules (sections 16–17):** A lay follower (*upāsaka*) is defined as a white-clad householder who goes to the Buddha, Dharma, and Sangha for refuge, and is graded across five levels according to how many of the five trainings are kept. Numerical sets of qualities (5, 10, and 15; 8, 16, and 24; and 10, 20, 30, and 40) distinguish a lay follower who practises only for personal welfare from one who also encourages others, delights in their practice, and praises it, alongside the ten unwholesome and ten wholesome courses of action. Section 17 then analyses the lay follower's lifelong training rules word by word—covering intentional killing and what counts as a breathing being, taking what belongs to another, wrong conduct in sensual pleasures (including seven kinds of wives and the categories of protected women), and false speech when questioned as a witness in a council, assembly, royal court, or family gathering—breaking off before the fifth rule.
+- **Focus of mind on the four immeasurables (sections 18–19):** The closing sections explain focus of mind (*samādhi*) accompanied by goodwill (*maitrī*), compassion (*karuṇā*), happiness for others (*muditā*), and equanimity (*upekṣā*), listing the mental factors that co-arise with each. Each practice is divided into a limited stage directed toward dear relatives and friends, where the practitioner repeatedly brings back a wandering mind until it settles into unity, and a measureless stage pervading the eastern, southern, western, and northern directions. Under equanimity, the practitioner resolves to view close relatives simply as "a being", just as one looks at different trees without distinguishing among them; the surviving text breaks off midway through the account of limited equanimity.
+
+### About this edition
+
+The text is based on Siglinde Dietz's edition of the Gilgit fragments (Göttingen, 1984), supplemented by fragments identified by Kazunobu Matsuda (Kyoto, 1986). It was keyed in by Klaus Wille, normalised by Reinhold Grünendahl and converted to TEI markup by Maximilian Mehner in 2020.[^gretil-dhskandha]
+
+[^willemen1998]: Willemen, C., Dessein, B., & Cox, C. (1998). *Sarvāstivāda Buddhist scholasticism* (pp. 181–189). Brill.
+[^frauwallner1995]: Frauwallner, E. (1995). *Studies in Abhidharma literature and the origins of Buddhist philosophical systems* (S. F. Kidd, Trans.; E. Steinkellner, Ed.). State University of New York Press.
+[^bronkhorst1985]: Bronkhorst, J. (1985). Dharma and Abhidharma. *Bulletin of the School of Oriental and African Studies*, 48(2), 305–320.
+[^gretil-dhskandha]: Göttingen State and University Library. (n.d.). *Dharmaskandha* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmaskandha.xml
+
+## Text
 
 1\. (avidyāpratyayāḥ saṃskārāḥ)
 

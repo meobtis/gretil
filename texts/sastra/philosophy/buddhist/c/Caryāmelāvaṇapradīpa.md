@@ -9,16 +9,47 @@ gretil_id: sa_Aryadeva-caryAmelAvaNapradIpa
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Aryadeva-caryAmelAvaNapradIpa.xml
 author: Āryadeva
 contributors:
-- 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Śāstra -- Philosophy -- Buddhist
+  - Sanskrit -- Śāstra -- Philosophy -- Buddhist
+english_title: Lamp that Integrates the Practices
+summary: An eleven-chapter Vajrayāna treatise attributed to Āryadeva in the Noble Guhyasamāja tradition, setting out the gradual completion-stage path across the isolation of body, speech, and mind, the two truths, and non-elaborated conduct.
+intro_updated: 2026-12-30
 ---
 
 # Caryāmelāvaṇapradīpa
+
+## Introduction
+
+### Background
+
+The *Caryāmelāpakapradīpa* ("Lamp that Integrates the Practices", also transmitted under the title *Caryāmelāvaṇapradīpa*) is a Sanskrit tantric treatise attributed to Āryadeva and placed within the Noble (*ārya*) exegetical lineage of the *Guhyasamāja Tantra* associated with Nāgārjuna.[^wedemeyer2007] Alongside Nāgārjuna's *Pañcakrama* ("Five Stages"), it serves as a systematic manual of the *Guhyasamāja* completion stage (*niṣpannakrama*), correlating tantric yogic practices with Mahāyāna sūtra and śāstra teachings.[^wedemeyer2007]
+
+Although traditional Tibetan historians often identified its author with the third-century Madhyamaka philosopher Āryadeva, modern scholarship distinguishes this tantric author from the earlier philosopher.[^wedemeyer2007] Examining the treatise's citations of figures such as Buddhajñānapāda and Padmavajra alongside its relationship to Nāgārjuna's *Pañcakrama*, Christian K. Wedemeyer places the *Caryāmelāpakapradīpa* after the mid-ninth century, noting that it is among the earliest surviving Sanskrit prose works to lay out the gradual stages of the mantra path.[^wedemeyer2007]
+
+In Tibet, Śraddhākaravarman and Rin chen bzang po (958–1055) translated the treatise into Tibetan for the Tengyur (*Spyod pa bsdus pa'i sgron ma*, Toh 1803) during the later propagation of Buddhism, and Chag Lo-tsā-ba also made a translation.[^wedemeyer2007] Wedemeyer shows that the text subsequently shaped *Guhyasamāja* exegesis across Tibetan traditions, particularly in the Gelug lineage, where Tsongkhapa drew closely upon it in his *Rim lnga gsal sgron* ("Lamp Thoroughly Illuminating the Five Stages").[^wedemeyer2007]
+
+### Summary
+
+The *Caryāmelāpakapradīpa* opens with a salutation to Śrī Vajrasattva and two homage verses to the empty, unconditioned reality beyond words, then proceeds through eleven chapters (*pariccheda*) structured largely as a dialogue between a *vajra* pupil (*vajraśiṣya*) and a *vajra* teacher (*vajraguru*). The author states that in the present degenerate age people cannot fathom teachings wrapped in erotic or cryptic literary language, so—having received the completion-stage focus through the generation stage in the lineage of Nāgārjuna—he sets out a plain synthesis (*sūtramelāpaka*) clarifying the five stages and the truths of mantra, *mudrā*, self, and deity for both prepared and unprepared students (1.1–1.4). The extant Sanskrit text ends mid-sentence at the close of chapter eleven (11.77).
+
+- **Gradual training and the five stages (chapter 1):** Defines truth (*tattva*) through the *Vajroṣṇīṣa Tantra* as the union of conventional truth (illusion-like focus rooted in the four divine abidings) and ultimate truth (free from conceptual extremes), and cites the *Laṅkāvatāra* and *Śūraṅgama* sūtras to argue that practitioners train sequentially rather than all at once—progressing from the Buddha-vehicle disposition and preliminary yogas through the isolation of body, speech, and mind, conventional and ultimate truth, and the union (*yuganaddha*) of the completion stage.
+- **Isolation of body, speech, and mind (chapters 2–4):** Chapter 2 (*kāyaviveka*) analyses the body as a heap of physical constituents, five collections (*skandha*), four components (*dhātu*), six sense bases, and sense objects, then correlates their hundredfold subdivisions with the five buddhas and their consorts (Locanā, Māmakī, Pāṇḍarā, Tārā) so the pupil learns to view the body as buddha-natures. Chapter 3 (*vāgviveka*) moves from coarse deity yoga to the subtle yoga of breath-control (*prāṇāyāma*) and *vajra* recitation (*vajrajāpa*) using the three syllables and vowels and consonants (*ālikāli*). Chapter 4 (*cittaviveka*) cites the *Tattvasaṅgraha*, *Vairocanābhisambodhi*, *Laṅkāvatāra*, and *Bhadrapāliparipṛcchā* sūtras to explain the three luminances (*vijñānatraya*), natural manifestations (*prakṛtyābhāsa*), and how deluded beings driven by karma cycle through the intermediate state (*antarābhava*).
+- **Action, conventional truth, ultimate truth, and non-abiding extinguishment (chapters 5–8):** Chapter 5 (*karmāntavibhāga*) explains how non-material mind and wind carry wholesome and unwholesome actions across lives, classifying the ten paths of action via the *Vajroṣṇīṣa Tantra* and showing mental constructions arising from the three emptinesses and dissolving back into clear light (*prabhāsvara*). Chapter 6 (*saṃvṛtisatya*) explains how a mind-made, rainbow-like *vajra* body arises from mind and wind alone, illustrated by the *Vijñānasaṅkrānti Sūtra* and dream states. Chapter 7 (*paramārthasatya*) explains that ultimate truth is formless and known directly through the teacher's instruction and tantric consecration rites. Chapter 8 (*apratiṣṭhitanirvāṇadhātu*) describes emerging from clear light into the union (*yuganaddha*) of non-abiding extinguishment, freed from cyclic bondage.
+- **Three grades of conduct (chapters 9–11):** Chapter 9 (*bodhisattvacarita* / *prapañcatā*) explains why non-dual realisation still requires disciplined conduct (*vratacaryā*), contrasts hearer (*śrāvaka*), Mahāyāna, and mantra-vehicle paths, and sets out elaborated ritual conduct with a consort and assembly. Chapter 10 (*niṣprapañcacaryā*) describes unelaborated practice in secluded groves or mountains, engaging the five sense qualities or a single partner while setting aside external *mudrā*, *maṇḍala*, and image-worship. Chapter 11 (*atyantaniṣprapañcacaryā*) describes solitary conduct in mountain retreats or charnel grounds—renouncing worldly desires and minor powers (*siddhi*), dissolving mind and mental factors into clear light, practising the *bhusuku* and *unmatta* observances, and watching for dream signs of attainment—closing with the teaching that seeing reality directly (*bhūtadarśana*) frees the practitioner from views of eternalism, annihilationism, and transmigration.
+
+### About this edition
+
+The GRETIL file, titled Caryāmelāvaṇapradīpa, was keyed by members of the Digital Sanskrit Buddhist Canon Input Project and contributed by them to GRETIL; its header names Reinhold Grünendahl for the initial normalisation and Maximilian Mehner for the conversion to TEI markup. Its record names no printed edition. The file is far shorter than Wedemeyer's text, consisting mainly of the verses of the eleven chapters with their colophons and without most of the prose.[^gretil-carya]
+
+[^wedemeyer2007]: Wedemeyer, C. K. (2007). *Āryadeva’s Lamp that Integrates the Practices (Caryāmelāpakapradīpa): The gradual path of Vajrayāna Buddhism according to the Esoteric Community Noble Tradition*. American Institute of Buddhist Studies.
+[^gretil-carya]: Göttingen State and University Library. (n.d.). *Caryāmelāvaṇapradīpa* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Aryadeva-caryAmelAvaNapradIpa.xml
+
+## Text
 
 Caryāmelāvaṇapradīpaḥ
 

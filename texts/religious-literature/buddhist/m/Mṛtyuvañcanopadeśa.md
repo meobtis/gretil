@@ -8,18 +8,48 @@ language: sa
 gretil_id: sa_vAgIzvarakIrti-mRtyuvaJcanopadeza
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAgIzvarakIrti-mRtyuvaJcanopadeza.xml
 author: Vāgīśvarakīrti
-source_edition: 'Johannes Schneider: Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische Lehrschrift zur Abwehr des Todes. Wien: Verlag der Österreichischen Akademie der Wissenschaften 2010. (Beiträge zur Kultur- und Geistesgeschichte Asiens; 66) (Denkschriften der philosophisch-historischen Klasse; 394) ISBN 978-3-7001-6722-8'
+source_edition: "Johannes Schneider: Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische Lehrschrift zur Abwehr des Todes. Wien: Verlag der Österreichischen Akademie der Wissenschaften 2010. (Beiträge zur Kultur- und Geistesgeschichte Asiens; 66) (Denkschriften der philosophisch-historischen Klasse; 394) ISBN 978-3-7001-6722-8"
 contributors:
-- 'data entry: Johannes Schneider'
-- 'contribution to GRETIL: Johannes Schneider'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: Johannes Schneider"
+  - "contribution to GRETIL: Johannes Schneider"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: Treatise on Cheating Death
+summary: A four-chapter verse treatise of 380 stanzas by Vāgīśvarakīrti detailing external and internal signs of approaching death and outer ritual and inner meditative methods for lengthening life.
+intro_updated: 2026-12-30
 ---
 
 # Mṛtyuvañcanopadeśa
+
+## Introduction
+
+### Background
+
+The *Mṛtyuvañcanopadeśa* ("Treatise on Cheating Death") is a Sanskrit tantric verse treatise by Vāgīśvarakīrti, an Indian scholar and tantric master active in the tenth or eleventh century.[^schneider2010] Counting him among the six "doorkeepers" (*dvārapaṇḍita*) of the Vikramaśīla monastery, Johannes Schneider describes the *Mṛtyuvañcanopadeśa* as his major surviving work and notes that Tibetan tradition regards the practice of White Tārā taught inside it as a personal revelation to him.[^schneider2010]
+
+The treatise belongs to the late Indian tantric tradition of longevity and death-averting rites (*mṛtyuvañcana*), drawing on earlier tantras and ritual manuals while bringing external omens, breath diagnostics, merit-making observances, mantras, alchemy, and emptiness meditation together in one handbook. Shortly after its composition, Atiśa Dīpaṃkaraśrījñāna and the Tibetan translator Rin chen bzang po carried the method to Tibet and translated the treatise into Tibetan as *'Chi ba bslu ba'i man ngag* (Toh 1748 in the Tengyur).[^schneider2010]
+
+### Summary
+
+The *Mṛtyuvañcanopadeśa* is arranged in four chapters (*pariccheda*) totalling 380 stanzas, with chapter colophons attributing the work to *paṇḍita* and *ācārya* Vāgīśvarakīrti. Opening with homage to the Buddha who took birth from Tuṣita as Śākyaketu and attained agelessness and deathlessness, the treatise first sets out how approaching death is diagnosed before prescribing outer and inner ways to ward it off.
+
+- **Purpose and definition of cheating death:** Death is defined as the cessation of life-force, sense faculties, and mind, and "cheating death" (*mṛtyuvañcana*) as prolonging life through skilful means. Only those who are liberated cheat death completely, yet anyone else can postpone it; because a practitioner of Dharma who has mastered the senses continues to gather the requisites of merit that bring awakening, extending life is worthwhile. Death is said to arise from three kinds of disturbance—divine (such as lightning), elemental (such as bile, fire, or water), or both combined.
+- **Chapter 1 — External signs of approaching death:** A person in sound health examines outer omens (*ariṣṭa*) at fixed times such as solstices and full moons as well as at unfixed times. The chapter catalogues deviations in midday shadow length from Āṣāḍha to Puṣya, piercing pains along bodily points, failure to see one's pupil or full reflection in a mirror or the sky, bodily coldness or colour changes, visual anomalies (daytime stars, night rainbows, altered sun or moon), breath and ear-humming tests, and predictive dreams (such as climbing red-flowered trees or riding southward on an ass or monkey).
+- **Chapter 2 — Internal breath diagnostics:** Internal omens are read from the flow of breath (*vāyu*) through the left ("moon") and right ("sun") nostrils or the mouth. In a balanced body, breath shifts rhythmically between the two channels by half-watches and three-day cycles across the lunar fortnights; disruptions to that rhythm, mouth-breathing, or unbroken solar-nostril flow during solstices or at the *pauṣṇa* conjunction (when the sun stands in the seventh sign from birth and the moon in one's birth asterism) are mapped onto remaining lifespans ranging from eighteen years down to a single day, tracked on a thirty-seven-house diagram.
+- **Chapter 3 — Outer remedies:** Grounded first in firm confidence (*śraddhā*), compassion, and non-harming (*ahiṃsā*), outer remedies pair ethical and devotional acts—freeing animals marked for slaughter, aiding prisoners and the poor, respecting parents and teachers, repairing stūpas, feeding the saṅgha, reciting sūtras and tantras (including the *Mahāsamāja*, *Āṭānāṭīya*, *Mahāmegha*, *Gaṇḍavyūha*, and *Pañcarakṣā*), and performing *maṇḍala*, *homa*, and *gaṇacakra* rites—with wearing auspicious gems, reciting longevity mantras (including Trailokyavijaya, Lokeśvara, White Tārā, Siddhalocanā, the hundred-syllable Tathāgata heart mantra, Mahāpratisarā, and the ten-syllable Mṛtyuñjaya mantra), and taking rejuvenating herbal and alchemical preparations (*rasāyana*).
+- **Chapter 4 — Inner meditative remedies and emptiness:** Turning to secluded practice, moderate diet and sleep, and obstacle-clearing Vighnāri rites, the final chapter teaches deity yogas—white Vairocana, the five Tathāgatas, nested Lokeśvara visualisations, White Tārā with an eight-spelled white wheel in her heart, and Heruka—alongside moon-nectar body-flooding, palate-tongue practice, silent counting of the 21,600 daily breaths, three-stage breath-retention (*kumbhaka*), and *ākāśadohana* visualisation. Ultimately, it identifies emptiness (*śūnyatā*) free of conceptual thought (*vikalpa*) as the surest defeat of death, since death itself is a conceptual construction where phenomena lack intrinsic existence, and closes by urging immediate practice rather than scholarly delay and citing earlier tantras and treatises consulted.
+
+### About this edition
+
+The GRETIL text is based on Johannes Schneider's edition, *Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische Lehrschrift zur Abwehr des Todes* (Vienna: Verlag der Österreichischen Akademie der Wissenschaften, 2010; Beiträge zur Kultur- und Geistesgeschichte Asiens 66; Denkschriften der philosophisch-historischen Klasse 394). Schneider keyed the text and contributed it to GRETIL; Reinhold Grünendahl made the initial conversion and Maximilian Mehner the TEI-conformant version.[^gretil-mrtyu]
+
+[^schneider2010]: Schneider, J. (2010). *Vāgīśvarakīrtis Mṛtyuvañcanopadeśa, eine buddhistische Lehrschrift zur Abwehr des Todes* (Beiträge zur Kultur- und Geistesgeschichte Asiens, Nr. 66; Denkschriften der philosophisch-historischen Klasse, Bd. 394). Verlag der Österreichischen Akademie der Wissenschaften.
+[^gretil-mrtyu]: Göttingen State and University Library. (n.d.). *Mṛtyuvañcanopadeśa* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAgIzvarakIrti-mRtyuvaJcanopadeza.xml
+
+## Text
 
 || oṃ namaḥ sarvajñāya ||
 

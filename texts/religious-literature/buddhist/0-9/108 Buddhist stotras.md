@@ -7,18 +7,54 @@ script: iast
 language: sa
 gretil_id: sa_108-buddhist-stotras
 source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_108-buddhist-stotras.xml
-source_edition: 'Janardan Shastri Pandey: Bauddha stotra Samgrahah, Varanasi: Motilal Banarsidass, 1994'
+source_edition: "Janardan Shastri Pandey: Bauddha stotra Samgrahah, Varanasi: Motilal Banarsidass, 1994"
 contributors:
-- 'data entry: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project'
-- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
-- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+  - "data entry: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "contribution to GRETIL: members of the Digital Sanskrit Buddhist Canon Input Project"
+  - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
+  - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 keywords:
-- Sanskrit -- Religious Literature -- Buddhist
+  - Sanskrit -- Religious Literature -- Buddhist
+english_title: 108 Buddhist Hymns
+summary: An anthology of 108 Sanskrit Buddhist praise poems (stotra) dedicated to Buddhas, bodhisattvas, deities, and Buddhist teachings, spanning early devotional hymns, philosophical praises, and tantric litanies.
+intro_updated: 2026-12-30
 ---
 
 # 108 Buddhist stotras
+
+## Introduction
+
+### Background
+
+The *108 Buddhist stotras* is a modern compilation of 108 Sanskrit hymns of praise (*stotra*, *stava*, or *stuti*) drawn from across the Indian and Himalayan Buddhist tradition. In Indian Buddhism, the *stotra* developed alongside doctrinal treatises as a compact poetic medium for devotion, liturgical chanting, and recollection of the Buddha (*buddhānusmṛti*), adapting the metres and imagery of classical Sanskrit *kāvya* to Buddhist themes.
+
+The earliest layer represented in the anthology is Mātṛceṭa's *Śatapañcāśatka* ("Hundred and Fifty Verses"), whose author scholars place roughly in the first or second century CE, though his exact date remains uncertain.[^bailey1951] D. R. Shackleton Bailey, who studied the Sanskrit text alongside its Tibetan and Chinese translations, pointed to the poem's restrained diction and clear structure as reasons for its wide reception across Buddhist Asia.[^bailey1951] Writing in the late seventh century, the Chinese pilgrim Yijing reported that Indian monasteries treated Mātṛceṭa's hymns as models of both poetic craft and devotion, with new entrants reciting them before moving on to longer treatises.[^yijing2000] Jens-Uwe Hartmann likewise notes that surviving Central Asian fragments corroborate Yijing's account of how widely Mātṛceṭa's *stotra*s circulated.[^hartmann2002]
+
+Later centuries broadened the genre to cover Mahāyāna philosophy, regional devotion, and tantric ritual. Hymns of praise on emptiness and dependent reality came to be attributed to Nāgārjuna and Candrakīrti, while in mid-eighth-century Kashmir the bhikṣu Sarvajñamitra—whom Satis Chandra Vidyabhusana dated through Kalhaṇa's *Rājataraṅgiṇī*—composed the *Sragdharāstotra* to Tārā.[^vidyabhusana1908] Tantric praise literature is represented by litanies and deity hymns culminating in the *Mañjuśrīnāmasaṃgīti*, which Ronald M. Davidson analysed as a pivotal work linking Yoga Tantra and later Yoginītantra circles, and which Anthony Tribe situates in early medieval Indian tantric meditation through Vilāsavajra's eighth-to-ninth-century commentary.[^davidson1981][^tribe2016] The tradition continued well into the second millennium, extending as far as the fifteenth-century *Bhaktiśataka*, composed in Sri Lanka by the Bengali scholar Rāmacandra Bhāratī.[^haricand1918]
+
+### Summary
+
+The anthology contains 108 numbered Sanskrit hymns, with items 1 to 107 arranged alphabetically by title and item 108 closing the collection. Each piece begins with its number and title—many also naming an attributed author or ritual source—and consists of metrical verses, sometimes preceded by a brief homage or interspersed with mantra syllables.
+
+- **Hymns to Śākyamuni and the Buddhas:** The collection opens with Mātṛceṭa's *Adhyardhaśataka* (equated in its heading with the *Prasādapratibhodbhava* or *Śatapañcāśatka*), praising the Buddha's freedom from faults, compassion, and speech. Other Buddha hymns include the *Ādibuddhadvādaśakastotra*, *Buddhabhaṭṭārakastotra*, *Buddhagaṇḍīstava* (attributed to Aśvaghoṣa), *Rūpastava*, *Saptabuddhastotra*, *Pañcatathāgatastotra*, *Suprabhātastotra* (attributed to Harṣadeva), Rāmacandra Bhāratī's *Bhaktiśataka*, and an eight-part series of *Śākyasiṃhastotra*s attributed to Brahmā, Viṣṇu, Śaṅkara, Surapati, the nine planets, Yaśodharā, and the *Durgatipariśodhana* tradition.
+- **Praises of bodhisattvas, goddesses, and protectors:** Numerous hymns and 108-name litanies address Avalokiteśvara or Lokeśvara—including pieces attributed to Candrakāntā Bhikṣuṇī, Carapatipāda, Vāsukināgarāja, and Vajradatta's hundred-verse *Lokeśvaraśataka*—alongside Mañjuśrī or Vāgīśvara, Ākāśagarbha, and Vajrapāṇi. Others praise Tārā (such as the twenty-one homages of the *Tārānamaskāraikaviṃśatistotra*, Sarvajñamitra's *Tārāsragdharāstotra*, and Candradāsa's *Tārāstuti*), Prajñāpāramitā, Vasudhārā, Mahākāla, Gaṇeśa, Hāratī, and the *Pañcarakṣā* protectors.
+- **Philosophical, liturgical, and aspiration verses:** Several pieces celebrate emptiness, the perfection of wisdom, and Madhyamaka reasoning—among them the *Lokātītastava*, *Niraupamyastava*, *Paramārthastava*, and Candrakīrti's *Madhyamakaśāstrastuti*—while others provide verses for worship, confession, and aspiration, including the *Bhadracarīpraṇidhānastotra*, *Caityavandanāstotra*, *Daśabhūmīśvarastotra*, *Gaṇḍīstava* (attributed to Āryadeva), *Ṣaṭpāramitāstotra*, and *Saptavidhānuttarastotra*.
+- **Tantric hymns and the closing litany:** Tantric praises address deities and maṇḍalas such as Cakrasaṃvara, Dharmadhātuvāgīśvara, Nairātmā, Vajradevī (attributed to Nāgārjuna), Vajravilāsinī (one attributed to Vibhūticandra), and Vajrayoginī (two hymns attributed to Virūpā). Item 108, the *Advayaparamārthā nāmasaṅgītiḥ*, closes the anthology with a 162-verse dialogue in which Vajradhara (also called Vajrapāṇi) asks Śākyamuni to recite the names of Mañjuśrī Jñānasattva, arranged under the buddha knowledges (*jñāna*).
+
+### About this edition
+
+The text is based on Janardan Shastri Pandey's *Bauddha Stotra Saṃgraha* (Varanasi: Motilal Banarsidass, 1994), keyed in by members of the Digital Sanskrit Buddhist Canon Input Project, who also contributed it to GRETIL; the GRETIL record credits Reinhold Grünendahl with the initial normalisation and Maximilian Mehner with the TEI conversion.[^gretil-108] The Digital Sanskrit Buddhist Canon names the same Pandey volume as the source of its separate text of one of these hymns, the *Rūpastava*.[^dsbc133]
+
+[^bailey1951]: Bailey, D. R. S. (Ed. & Trans.). (1951). *The Śatapañcāśatka of Mātṛceṭa: Sanskrit text, Tibetan translation & commentary and Chinese translation*. Cambridge University Press.
+[^yijing2000]: Yijing. (2000). *Buddhist monastic traditions of Southern Asia: A record of the inner law sent home from the South Seas* (R. Li, Trans.). Numata Center for Buddhist Translation and Research.
+[^hartmann2002]: Hartmann, J.-U. (2002). Buddhastotras by Mātṛceṭa. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 2, pp. 305–311). Hermes Publishing.
+[^vidyabhusana1908]: Vidyabhusana, S. C. (Ed.). (1908). *Bauddha-stotra-saṃgrahaḥ* (Vol. 1: *Sragdharā-stotram*). The Asiatic Society of Bengal.
+[^davidson1981]: Davidson, R. M. (1981). The litany of names of Mañjuśrī: Text and translation of the *Mañjuśrīnāmasaṃgīti*. In M. Strickmann (Ed.), *Tantric and Taoist studies in honour of R. A. Stein* (*Mélanges Chinois et Bouddhiques*, Vols. 20–21). Institut Belge des Hautes Études Chinoises.
+[^tribe2016]: Tribe, A. (2016). *Tantric Buddhist practice in India: Vilāsavajra's commentary on the Mañjuśrī-nāmasaṃgīti — A critical edition and annotated translation of chapters 1–5 with introductions*. Routledge.
+[^haricand1918]: Rāmacandra Bhāratī. (1918). *Bhaktiśatakam* (H. Shastri, Ed.). Baptist Mission Press.
+[^gretil-108]: Göttingen State and University Library. (n.d.). *108 Buddhist stotras* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_108-buddhist-stotras.xml
+[^dsbc133]: University of the West. (n.d.). *Rūpastavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://dsbcproject.org/canon-text/book/133
 
 ## List of stotras
 
