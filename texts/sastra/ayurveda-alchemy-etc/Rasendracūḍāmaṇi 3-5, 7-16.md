@@ -493,7 +493,7 @@ samukhā nirmukhā ceti jāraṇā dvividhā punaḥ // 4.93 //
 
 {jāraṇa:: nirmukhajāraṇā}  
 nirmukhā jāraṇā proktā bījādānena bhāgataḥ /  
-{bīja (-> jāraṇā)}  
+{bīja (→ jāraṇā)}  
 śuddhaṃ svarṇaṃ ca rūpyaṃ ca bījamityabhidhīyate // 4.94 //
 
 {mukha/samukhajāraṇā}
@@ -4074,7 +4074,7 @@ sukarā sulabhadravyā kṛtapūrvā nigadyate // 16.1 //
 iha niṣpattrakagrāsaṃ yo rasāya prayacchati /  
 toṣitastena gaurīśo jagattritayadānataḥ // 16.2 //
 
-{pakṣaccheda => bandhana}  
+{pakṣaccheda ⇒ bandhana}  
 pakṣacchedamakṛtvā yo rasabandhaṃ samīhate /  
 bījaiḥ sa viṣayāsaktyā muktimicchati duṣṭadhīḥ // 16.3 //
 
@@ -4218,7 +4218,7 @@ amunā kramayogena grāso deyastṛtīyakaḥ /
 pañcamādhyāyanirdiṣṭe yantre caivāntarālike /  
 nirudhya jāraṇāṃ kuryāt dravyasya vārttikaḥ // 16.43 //
 
-{3. grāsa => jalaukā(bandha?) => ūrdhvapātana => pakṣaccheda}  
+{3. grāsa ⇒ jalaukā(bandha?) ⇒ ūrdhvapātana ⇒ pakṣaccheda}  
 pariphalaghanayuktas triṃśatā tulyavārair grasati yadi rasendro yo jalaukākṛtiḥ saḥ /  
 nikhilanihitamūrtiḥ niṣpatedudgato'sau punarapi nijapātre chinnapakṣaḥ sa sūtaḥ // 16.44 //
 

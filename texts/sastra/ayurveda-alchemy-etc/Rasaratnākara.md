@@ -5853,7 +5853,7 @@ punaḥ punaḥ samaṃ gandhaṃ dattvā jāryaṃ śanaiḥ śanaiḥ // 3,4.7
 niḥśeṣaṃ naiva kartavyaṃ pramādādyāti sūtakaḥ /  
 evaṃ śataguṇe jīrṇe yantrāduddhṛtya piṣṭikām // 3,4.8 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 tattulye saṃpuṭe hemni ruddhvā bāhye ca veṣṭayet /  
 kumārīdravapiṣṭena kācenāṅgulamātrakam // 3,4.9 //
 
@@ -5961,7 +5961,7 @@ dinaikaṃ bhūdhare pacyādūrdhvādhaḥ parivartayet // 3,4.39 //
 samuddhṛtya punarmardyaṃ pūrvadrāvaistu pūrvavat /  
 puṭāntaṃ kārayed evaṃ daśavāraṃ punaḥ punaḥ // 3,4.40 //
 
-{gandhapiṣṭi:: vedha:: silver => gold}  
+{gandhapiṣṭi:: vedha:: silver ⇒ gold}  
 mriyate nātra saṃdeho gandhapiṣṭyās tataḥ punaḥ /  
 mṛtapiṣṭipalaikaṃ tu peṣayedvāsakadravaiḥ // 3,4.41 //
 
@@ -5986,7 +5986,7 @@ tattāraṃ jāyate svarṇaṃ jāmbūnadasamaprabham // 3,4.47 //
 yayā kayā gandhapiṣṭyā stambhanaṃ jāraṇaṃ vinā /  
 pūrvavatkramayogena divyaṃ bhavati kāñcanam // 3,4.48 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 arjunasya tvaco bhasma vāsābhasma samaṃ samam /  
 gṛhakanyādravairmardyaṃ dinaikaṃ tena lepayet // 3,4.49 //
 
@@ -6000,7 +6000,7 @@ tenaiva tārapatrāṇi madhuliptāni lepayet /
 ruddhvā gajapuṭe paktvā punarliptvā puṭe pacet // 3,4.52 //
 
 ityevaṃ tu tridhā kuryāttāramāyāti kāñcanam /  
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 lohapātre drute nāge cūrṇitaṃ rasakaṃ samam // 3,4.53 //
 
 kṣiptvā cullyāṃ pacedyāmaṃ cālyaṃ pāṣāṇamuṣṭinā /  
@@ -6012,7 +6012,7 @@ paceccaṇḍāgninā tāvaddinānāmekaviṃśatim // 3,4.55 //
 jāyate kuṅkumābhaṃ tu tāraṃ tenaiva vedhayet /  
 catuḥṣaṣṭitamāṃśena divyaṃ bhavati kāñcanam // 3,4.56 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 drāvayetkharpare nāgaṃ pādāṃśaṃ tatra nikṣipet /  
 ciñcāśvatthatvacaḥ kṣāraṃ lohadarvyā vimardayet // 3,4.57 //
 
@@ -6026,7 +6026,7 @@ rātrau pācyaṃ divā mardyaṃ yāvat ṣaṇmāsameva ca /
 yathā na patate tasmiñjalaṃ dhūlistu rakṣayet /  
 sahasrāṃśe dhṛte śare vedhe datte sukāñcanam // 3,4.60 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 śilāgandhakakarpūrakuṅkumaṃ mardayetsamam /  
 jambīrotthadravairyāmaṃ tatsamaṃ nāgapatrakam // 3,4.61 //
 
@@ -6034,7 +6034,7 @@ liptvā liptvā puṭaiḥ pacyād yāvacchaṣṭipuṭī bhavet // 3,4.62 //
 
 tannāgaṃ vidyudābhāsaṃ jāyate tena vedhayet / catuḥṣaṣṭitamāṃśena tāramāyāti kāñcanam /
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 tīkṣṇaṃ śulbaṃ nāgavaṅgau drutaṃ nāgaṃ tu tutthakam /  
 cūrṇitaṃ bhāgamekaikaṃ dvau bhāgau hemamākṣikam // 3,4.63 //
 
@@ -6061,7 +6061,7 @@ mardanādipuṭāntāni tārāriṣṭakarāṇi vai // 3,4.69 //
 pūrvavallepayogena pratyekena tu kārayet /  
 tārāriṣṭasya tasyaiva svarṇīkaraṇamucyate // 3,4.70 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 śuddhavaikrāntabhāgaikaṃ kiṃvā vaikrāntasattvakam /  
 nāgacūrṇaṃ ca bhāgaikamandhamūṣāgataṃ dhamet // 3,4.71 //
 
@@ -6073,7 +6073,7 @@ madhunā yāmamātraṃ tu tena lepaṃ tu kārayet /
 
 ruddhvā gajapuṭe pacyād divyaṃ bhavati kāñcanam /
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 mūlapatraphalaṃ bilvācchākavṛkṣācca tattrayam /  
 śigrumūlaṃ rasaṃ caitanmardayetkiṃśukadravaiḥ // 3,4.74 //
 
@@ -6084,7 +6084,7 @@ tenaiva tārapatrāṇi madhuliptāni lepayet /
 ruddhvā gajapuṭe pacyādevaṃ vāratraye kṛte // 3,4.76 //
 
 tattāraṃ jāyate divyaṃ jāmbūnadasamaprabham /  
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 rājāvartaṃ hiṃgulakaṃ kaṃkuṣṭhaṃ ca pravālakam // 3,4.77 //
 
 pratyekaṃ karṣamātraṃ syādrasakasya palaṃ tathā /  
@@ -6096,7 +6096,7 @@ pūrvavat kārayetpaścānmadhunā saha miśrayet // 3,4.79 //
 tārāriṣṭasya patrāṇi lepayitvā puṭe pacet /  
 evaṃ vāratrayaṃ kuryād divyaṃ bhavati kāñcanam // 3,4.80 //
 
-{vedha:: silver => gold (with tārāriṣṭa)}  
+{vedha:: silver ⇒ gold (with tārāriṣṭa)}  
 mākṣikaṃ daradaṃ tutthaṃ rājāvartaṃ pravālakam /  
 etāni samabhāgāni dvibhāgaṃ rasakaṃ bhavet // 3,4.81 //
 
@@ -6109,14 +6109,14 @@ prathamaṃ samakalkena ruddhvā gajapuṭe pacet // 3,4.83 //
 ardhakalkena lepyātha pādakalkena vā punaḥ /  
 evaṃ puṭatrayaṃ deyaṃ divyaṃ bhavati kāñcanam // 3,4.84 //
 
-{vedha:: silver => gold (with tārāriṣṭa)}  
+{vedha:: silver ⇒ gold (with tārāriṣṭa)}  
 rasakaṃ nāgasaṃtulyaṃ ruddhvā khoṭaṃ prakārayet /  
 siddhacūrṇena saṃyuktaṃ puṭāntaṃ pūrvavat kṛtam // 3,4.85 //
 
 tenaiva madhunoktena tārāriṣṭaṃ pralepayet /  
 ruddhvā ruddhvā puṭe pacyāt tridhā bhavati kāñcanam // 3,4.86 //
 
-{vedha:: silver => gold (with lead)}  
+{vedha:: silver ⇒ gold (with lead)}  
 gaṃdhakaṃ tālakaṃ śulvaṃ samahiṃgulapeṣitam /  
 mātuluṅgadravaiḥ sārdhaṃ nāgapatrāṇi tena vai // 3,4.87 //
 
@@ -6128,7 +6128,7 @@ ruddhvā tīvrāgninā dhāmyamevaṃ vāratraye kṛte // 3,4.89 //
 
 tattāraṃ jāyate divyaṃ jāmbūnadasamaprabham /
 
-{vedha:: lead => gold}  
+{vedha:: lead ⇒ gold}  
 lāṅgalī girikarṇyagniḥ karavīrajamūlakam /  
 sauvīraṃ ṭaṅkaṇaṃ stanyaiḥ piṣṭvā piṇḍaṃ prakalpayet // 3,4.90 //
 
@@ -6143,7 +6143,7 @@ tannāgena śatāṃśena drutaṃ śulbaṃ tu vedhayet /
 tatkhoṭaṃ śatamāṃśena drutaṃ nāgaṃ tu vedhayet /  
 jāyate kanakaṃ divyaṃ devābharaṇamuttamam // 3,4.93 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 pāradaṃ kuṅkumaṃ gandhaṃ strīpuṣpeṇa dināvadhi /  
 mardayettulyatulyāṃśaṃ tena kalkena sādhayet // 3,4.94 //
 
@@ -6156,7 +6156,7 @@ tatastasyaiva patrāṇi tena kalkena lepayet // 3,4.96 //
 udghāṭaṃ drāvayettaṃ ca drutamājye vinikṣipet /  
 saptāhaṃ dhārayettasmindivyaṃ bhavati kāñcanam // 3,4.97 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 kuṅkumaṃ gandhakaṃ sūtaṃ mañjiṣṭhā tatsamaṃ samam /  
 śākavṛkṣaphaladrāvaiḥ supakvair mardayed dinam // 3,4.98 //
 
@@ -6166,7 +6166,7 @@ tena tārasya patrāṇi praliptāni viśoṣayet /
 evaṃ punaḥ punaḥ kuryādekaviṃśativārakam /  
 tattāraṃ jāyate svarṇaṃ samyagdvādaśavarṇakam // 3,4.100 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 pāradaṃ kāntapāṣāṇaṃ gandhakaṃ raktacandanam /  
 rudantīdravasaṃyuktaṃ dinamekaṃ vimardayet // 3,4.101 //
 
@@ -6199,7 +6199,7 @@ siddhacūrṇamidaṃ khyātaṃ bhavet pādādikaṃ palam // 3,4.109 //
 yatra yatra milatyetattatra cūrṇaṃ palaṃ palam /  
 yojayellohavādeṣu tadidānīṃ nigadyate // 3,4.110 //
 
-{vedha, rañjana:: silver => gold}  
+{vedha, rañjana:: silver ⇒ gold}  
 tāmratīkṣṇārakāntānāṃ cūrṇam ekasya cāharet /  
 yathā lohe palaikaṃ tu siddhacūrṇena saṃyutam // 3,4.111 //
 
@@ -6219,7 +6219,7 @@ jāyate kanakaṃ divyaṃ siddho'yaṃ tārarañjakaḥ /
 ityevaṃ sarvayogānāmatratyānāṃ pṛthak pṛthak // 3,4.116 //
 
 siddhacūrṇena saṃyuktaṃ kartavyaṃ vidhinā budhaiḥ /  
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 śulbaṃ nāgaṃ samaṃ dhāmyaṃ samaṃ vā śulvavaṅgakam // 3,4.117 //
 
 āvartate tu taccūrṇaṃ siddhacūrṇena pūrvavat /  
@@ -6239,7 +6239,7 @@ ruddhvā dhmātaṃ ca taccūrṇya siddhacūrṇena pūrvavat /
 siddhacūrṇatrayo bhāgā bhāgaikaṃ hemagairikam // 3,4.122 //
 
 ruddhvā dhmātaṃ punaścūrṇya siddhacūrṇena pūrvavat /  
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 gandhakena hataṃ śulvaṃ mākṣikaṃ ca samaṃ samam // 3,4.123 //
 
 haṃsapāccitrakadrāvair dinamekaṃ vimardayet /  
@@ -6260,13 +6260,13 @@ siddhacūrṇena saṃyuktaṃ pūrvavat tārarañjanam /
 mṛtanāgasamaṃ tutthaṃ dvābhyāṃ tulyaṃ ca mākṣikam // 3,4.128 //
 
 kevalaṃ mṛtanāgaṃ vā siddhacūrṇena pūrvavat /  
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 nāgābhraṃ vātha vaṅgābhramandhayitvā dhameddhaṭhāt // 3,4.129 //
 
 tatkhoṭaṃ sūkṣmacūrṇaṃ tu siddhacūrṇena saṃyutam /  
 pūrvavat kramayogena tāramāyāti kāñcanam // 3,4.130 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 tīkṣṇaṃ śulbaṃ nāgavaṅgaṃ mṛtaṃ nāgaṃ tu tutthakam /  
 cūrṇitaṃ bhāgamekaikaṃ dvau bhāgau hemamākṣikam // 3,4.131 //
 
@@ -6290,11 +6290,11 @@ ete yogāstu catvāraḥ pṛthak cūrṇāni kārayet // 3,4.136 //
 pṛthagdhmātāni khoṭāni siddhacūrṇayutāni ca /  
 mardanādipuṭāntāni tārāriṣṭakarāṇi vai // 3,4.137 //
 
-{vedha:: silver => gold (with tārāriṣṭa)}  
+{vedha:: silver ⇒ gold (with tārāriṣṭa)}  
 pūrvavallepayogena pratyekena tu kārayet /  
 tārāriṣṭasya tasyaiva svarṇīkaraṇamucyate // 3,4.138 //
 
-{vedha:: silver => gold (with tārāriṣṭa)}  
+{vedha:: silver ⇒ gold (with tārāriṣṭa)}  
 śuddhavaikrāntabhāgaikaṃ kiṃvā vaikrāntasattvakam /  
 nāgacūrṇaṃ tu bhāgaikamandhamūṣāgataṃ dhamet // 3,4.139 //
 
@@ -6305,7 +6305,7 @@ madhunā yāmamātraṃ tu tena lepaṃ tu kārayet /
 śatāṃśena tu patrāṇāṃ tārāriṣṭasya yatnataḥ // 3,4.141 //
 
 ruddhvā gajapuṭe paktvā divyaṃ bhavati kāñcanam /  
-{vedha:: silver => gold (with tārāriṣṭa)}  
+{vedha:: silver ⇒ gold (with tārāriṣṭa)}  
 rājāvartaṃ hiṅgulakaṃ kaṃkuṣṭhaṃ ca pravālakam // 3,4.142 //
 
 pratyekaṃ karṣamātraṃ syādrasakasya palaṃ tathā /  
@@ -6317,7 +6317,7 @@ pūrvavat kārayetpaścānmadhunā saha miśrayet // 3,4.144 //
 tārāriṣṭasya patrāṇi lepayitvā puṭe pacet /  
 evaṃ vāratrayaṃ kuryāddivyaṃ bhavati kāñcanam // 3,4.145 //
 
-{vedha:: silver => gold (with tārāriṣṭa)}  
+{vedha:: silver ⇒ gold (with tārāriṣṭa)}  
 mākṣikaṃ daradaṃ tutthaṃ rājāvartaṃ pravālakam /  
 etāni samabhāgāni dvibhāgo rasako bhavet // 3,4.146 //
 
@@ -6330,14 +6330,14 @@ prathamaṃ samakalkena ruddhvā gajapuṭe pacet // 3,4.148 //
 ardhakalkena lepyo'tha pādakalkena vai punaḥ /  
 evaṃ puṭatraye datte divyaṃ bhavati kāṃcanam // 3,4.149 //
 
-{vedha:: silver => gold (with tārāriṣṭa)}  
+{vedha:: silver ⇒ gold (with tārāriṣṭa)}  
 rasakaṃ nāgasaṃtulyaṃ ruddhvā khoṭaṃ prakārayet /  
 siddhacūrṇena saṃyuktaṃ puṭānte pūrvavatkṛtam // 3,4.150 //
 
 tenaiva madhunāktena tārāriṣṭaṃ pralepayet /  
 ruddhvā ruddhvā puṭaiḥ pacyāttridhā bhavati kāñcanam // 3,4.151 //
 
-{vedha:: silver => gold (with copper)}  
+{vedha:: silver ⇒ gold (with copper)}  
 śulbapatrāṇi taptāni āranāle vinikṣipet /  
 punaḥ pācyaṃ punaḥ kṣepyaṃ yāvattatraiva śīryate // 3,4.152 //
 
@@ -6350,7 +6350,7 @@ madhvājyaṃ ṭaṅkaṇaḥ paścātpacyādruddhvā dhameddhaṭhāt // 3,4.1
 tacchulbaṃ kālikāhīnaṃ jāyate śukatuṇḍavat /  
 tacchulbaṃ triguṇaṃ tāre nirvāpyaṃ kāñcanaṃ bhavet // 3,4.155 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 śigrupatrasamaiḥ patrairmūlaiḥ pravālasaṃnibhaiḥ /  
 jñeyā divyauṣadhī siddhā nāmnā sā kīṭamāriṇī // 3,4.156 //
 
@@ -6360,7 +6360,7 @@ tenaiva tārapatrāṇi praliptāni viśoṣayet // 3,4.157 //
 ruddhvā gajapuṭe pacyādevaṃ kuryāttrisaptadhā /  
 jāyate kanakaṃ divyaṃ purā nāgārjunoditam // 3,4.158 //
 
-{vedha:: silver => gold}  
+{vedha:: silver ⇒ gold}  
 śuddhasūtasamā rājī sūtapādaṃ ca gandhakam /  
 mṛdbhāṇḍe pācayeccullyāṃ dhattūradravasaṃyutam // 3,4.159 //
 
@@ -6401,14 +6401,14 @@ evaṃ vimalanāgābhyāṃ pṛthagyoga udāhṛtaḥ /
 nāgavaikrāntayogena madhūcchiṣṭena lepayet // 3,5.7 //
 
 sahasrāṃśe site heme divyaṃ bhavati kāñcanam /  
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 meṣīkṣīrāmlavargābhyāṃ daradaṃ gharmabhāvitam // 3,5.8 //
 
 śatadhā tatprayatnena śoṣyaṃ peṣyaṃ punaḥ punaḥ /  
 anena sitasvarṇasya patraṃ liptvā puṭe pacet // 3,5.9 //
 
 evaṃ trisaptadhā kuryāddivyaṃ bhavati kāñcanam /  
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 nāgacūrṇaṃ tāpyacūrṇaṃ nāgavaikrāntameva vā // 3,5.10 //
 
 aṃdhamūṣāgataṃ khoṭaṃ siddhacūrṇena saṃyutam /  
@@ -6420,30 +6420,30 @@ liptvā liptvā puṭaiḥ pacyādyāvat kuṅkumasaṃnibham // 3,5.12 //
 etatsvarṇaśatāṃśena sitasvarṇaṃ tu vedhayet /  
 jāyate kanakaṃ divyaṃ raktavargeṇa secayet // 3,5.13 //
 
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 vaikrāntaṃ nāgacūrṇaṃ ca puṭāntaṃ pūrvavatkṛtam /  
 śatāṃśe naiva vedhaṃtu sitahemena pūrvavat // 3,5.14 //
 
 lepanātpuṭapākācca divyaṃ bhavati kāṃcanam /  
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 mākṣikasya samāṃśena rājāvartaṃ dinatrayam // 3,5.15 //
 
 mātuluṅgadravairmardya tena patrāṇi lepayet /  
 pūrvāktasitasvarṇasya ruddhvā gajapuṭe pacet // 3,5.16 //
 
 punarlepyaṃ punaḥ pācyaṃ saptadhā kāṃcanaṃ bhavet /  
-{silver => gold}  
+{silver ⇒ gold}  
 rājāvartaṃ ca sindūraṃ pārāvatamalaṃ samam // 3,5.17 //
 
 aśītyaṃśena kurute svarṇaṃ raupyaṃ ca pūrvavat /  
-{mixture of gold and silver => gold}  
+{mixture of gold and silver ⇒ gold}  
 rasaiḥ śirīṣapuṣpasya ārdrakasya rasaiḥ samaiḥ // 3,5.18 //
 
 bhāvayetsaptavārāṇi rājāvartaṃ sucūrṇitam /  
 tenaiva śatamāṃśena svarṇatāraṃ drutaṃ samam // 3,5.19 //
 
 vedhayetpūrvavat siddhaṃ divyaṃ bhavati kāñcanam /  
-{mixture of gold and silver => gold}  
+{mixture of gold and silver ⇒ gold}  
 kaṅkuṣṭhaṃ vimalā tāpyaṃ rasakaṃ daradaṃ śilā // 3,5.20 //
 
 rājāvartaṃ pravālaṃ ca kāṅkṣīgairikaṭaṅkaṇam /  
@@ -6468,7 +6468,7 @@ pūrvavat pūrvakalkena ruddhvā deyaṃ puṭaṃ punaḥ // 3,5.26 //
 evaṃ catuḥpuṭaiḥ pakvaṃ svarṇaṃ guñjānibhaṃ bhavet /  
 pakvabījamidaṃ siddhaṃ tattatkarmaṇi yojayet // 3,5.27 //
 
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 anena ṣoḍaśāṃśena sitasvarṇaṃ tu vedhayet /  
 secayet kuṅkuṇītaile raktavargeṇa vāpitam // 3,5.28 //
 
@@ -6490,11 +6490,11 @@ ekaikaṃ niṣkamātraṃ tu mūṣāmadhye dinaṃ dhamet /
 jīrṇe jīrṇe punardeyā evaṃ sarvāḥ pradāpayet // 3,5.33 //
 
 guñjāvarṇaṃ bhavetsvarṇaṃ khyāteyaṃ hemaraktikā /  
-{gold:: rañjana:: aṣṭavarṇa => daśavarṇa}  
+{gold:: rañjana:: aṣṭavarṇa ⇒ daśavarṇa}  
 aṣṭavarṇasuvarṇasya drāvitasya daśāṃśataḥ // 3,5.34 //
 
 kṣipettajjāyate satyaṃ daśavarṇaṃ tu śobhanam /  
-{gold:: rañjana:: aṣṭavarṇa => daśavarṇa}  
+{gold:: rañjana:: aṣṭavarṇa ⇒ daśavarṇa}  
 tāmratulyena nāgena śodhayeddhamanena ca // 3,5.35 //
 
 tāmratulyaṃ śuddhahema samāvartya tu pattrayet /  
@@ -6513,7 +6513,7 @@ tatsarvaṃ jāyate divyaṃ padmarāgasamaprabham /
 ṣaṭtriṃśāṃśena tenaiva aṣṭavarṇaṃ tu vedhayet // 3,5.40 //
 
 tatsvarṇaṃ jāyate divyaṃ daśavarṇaṃ na saṃśayaḥ /  
-{gold:: rañjana:: aṣṭavarṇa => daśavarṇa}  
+{gold:: rañjana:: aṣṭavarṇa ⇒ daśavarṇa}  
 samaṃ tāpyaṃ tāmracūrṇaṃ tāpyārdhaṃ lohacūrṇakam // 3,5.41 //
 
 kanyādrāvaiḥ kṣaṇaṃ mardya gharme tenaiva bhāvayet /  
@@ -6522,7 +6522,7 @@ evaṃ vārāṃścatuḥṣaṣṭis tataḥ śuṣkaṃ vicūrṇayet // 3,5.4
 ṣoḍaśāṃśena tenaiva aṣṭavarṇaṃ tu vedhayet /  
 tatsvarṇaṃ jāyate divyaṃ daśavarṇaṃ na saṃśayaḥ // 3,5.43 //
 
-{gold:: rañjana:: aṣṭavarṇa => daśavarṇa}  
+{gold:: rañjana:: aṣṭavarṇa ⇒ daśavarṇa}  
 rasakaṃ ghoṣatāmraṃ ca kācaṃ śvetaṃ nṛkeśakam /  
 palāni pañcapañcaiva pratyekaṃ cūrṇayet pṛthak // 3,5.44 //
 
@@ -6546,7 +6546,7 @@ kuṣmāṇḍasya rasenaiva saptavāraṃ tu ḍhālanam /
 niśāyuktena takreṇa saptavāraṃ tu ḍhālanam /  
 evaṃ tāmraṃ drutaṃ ḍhālyaṃ kālikārahitaṃ bhavet // 3,5.50 //
 
-{copper, silver, gold => gold}  
+{copper, silver, gold ⇒ gold}  
 etattāmraṃ tribhāgaṃ syādbhāgāḥ pañcaiva hāṭakam /  
 raupyaṃ bhāgadvayaṃ śuddhaṃ sarvamāvartayettataḥ // 3,5.51 //
 
@@ -6587,7 +6587,7 @@ dinaikaṃ pātanāyantre pācayellaghunāgninā /
 punarmardyaṃ punaḥ pācyaṃ yāvadūrdhvaṃ na gacchati // 3,6.5 //
 
 adhoyantre yadā tiṣṭhettadā syād raktapāradaḥ /  
-{lead => gold}  
+{lead ⇒ gold}  
 raktapāradabhāgaikaṃ dvayaṃ kṛṣṇābhrasattvakam // 3,6.6 //
 
 ṭaṅkaṇasya ca bhāgaikaṃ sarvaṃ mardyaṃ dināvadhi /  
@@ -6597,14 +6597,14 @@ punarmardyaṃ punaḥ pācyamevaṃ vārāṃścaturdaśa /
 ṣoḍaśāṃśena nāgasya vedhe datte ca kāñcanam // 3,6.8 //
 
 jāyate divyarūpāḍhyaṃ devābharaṇamuttamam /  
-{lead => gold}  
+{lead ⇒ gold}  
 śākakiṃśukakoraṇṭadravaiḥ kaṅguṇitailataḥ // 3,6.9 //
 
 mardayennāgacūrṇaṃ tu dinaṃ saṃpuṭagaṃ pacet /  
 samyaggajapuṭenaiva mardya pācyaṃ punaḥ punaḥ // 3,6.10 //
 
 catvāriṃśatpuṭaiḥ sidhyaṃ divyaṃ bhavati kāñcanam /  
-{lead => gold}  
+{lead ⇒ gold}  
 rasakaṃ kuṅkumaṃ tutthaṃ bālavatsapurīṣakam // 3,6.11 //
 
 pītābhrakaṃ viṣaṃ tulyaṃ mātuluṅgadravairdinam /  
@@ -6623,7 +6623,7 @@ secanaṃ drāvaṇaṃ caiva saptavārāṇi kārayet /
 ityevaṃ saptadhā kuryāllepādi drāvaṇāntakam // 3,6.16 //
 
 tannāgaṃ jāyate divyaṃ jāmbūnadasamaprabham /  
-{lead => gold}  
+{lead ⇒ gold}  
 dagdhaṃ tu cunnapāṣāṇam āranāle vinikṣipet // 3,6.17 //
 
 mṛtpātre lolitaṃ sthāpyaṃ divārātraṃ prayatnataḥ /  
@@ -6638,7 +6638,7 @@ ityevaṃ daśadhā kuryāttadgolaṃ nikṣipetpunaḥ /
 mṛdā liptaṃ tu tacchuṣkaṃ samyaggajapuṭe pacet /  
 samuddhṛtya bhavet pītaṃ stambhanaṃ cāsya kathyate // 3,6.21 //
 
-{lead => gold}  
+{lead ⇒ gold}  
 gomūtraiḥ kṣālayed ādau bhūnāgāñjīvasaṃyutān /  
 sauvīrāñjanameteṣu tulyaṃ kṣiptvā vimardayet // 3,6.22 //
 
@@ -6649,7 +6649,7 @@ tasmiṃstaile pūrvanāgamathavā śuddhanāgakam /
 drāvitaṃ drāvitaṃ kṣepyamekaviṃśativārakam // 3,6.24 //
 
 tannāgaṃ jāyate divyaṃ jāmbūnadasamaprabham /  
-{lead => gold}  
+{lead ⇒ gold}  
 śuddhanāgasya cūrṇaṃ tu samaṃ bhūnāgacūrṇakam // 3,6.25 //
 
 śākakiṃśukakoraṇṭapuṣpāṇāṃ grāhayedrasam /  
@@ -6659,7 +6659,7 @@ aṃdhamūṣāgataṃ dhāmyaṃ tataścūrṇaṃ tu kārayet /
 pūrvavanmarditaṃ dhāmyamevaṃ kuryāttrisaptadhā // 3,6.27 //
 
 jāyate kanakaṃ divyaṃ tannāgaṃ devabhūṣaṇam /  
-{copper => gold}  
+{copper ⇒ gold}  
 śuddhanāgapalaikena mūṣā kāryā suvartulā // 3,6.28 //
 
 palaṃ śuddharasaṃ tasyāṃ kṣipedgandhaṃ paladvayam /  
@@ -6704,7 +6704,7 @@ svāṅgaśītaṃ samuddhṛtya baliṃ pūjāṃ ca kārayet // 3,6.41 //
 catuḥṣaṣṭitamāṃśena drutaṃ śulbaṃ tu vedhayet /  
 svarṇaṃ bhavati rūpāḍhyaṃ siddhayoga udāhṛtaḥ // 3,6.42 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 palāni daśa gandhasya sūtakasyaikaviṃśatiḥ /  
 mahākālasya bījotthatailaṃ pañcapalaṃ bhavet // 3,6.43 //
 
@@ -6714,7 +6714,7 @@ māṣapiṣṭapralepena yathā dhūmo na gacchati // 3,6.44 //
 sa sūto jāyate khoṭaścandrārke drāvite kṣipet /  
 sahasrāṃśena tenaiva divyaṃ bhavati kāñcanam // 3,6.45 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 pāradaṃ gaṃdhakaṃ tulyaṃ devadālīdravairdinam /  
 marditaṃ tena tāmrasya patralepaṃ tu kārayet // 3,6.46 //
 
@@ -6724,7 +6724,7 @@ marditaṃ tena tāmrasya patralepaṃ tu kārayet // 3,6.46 //
 taddrave pūrvaśulbaṃ tu drāvitaṃ drāvitaṃ kṣipet /  
 ityevaṃ śatadhā kuryāddivyaṃ bhavati kāñcanam // 3,6.48 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 pītagandhakacūrṇaṃ tu nāgavallyā dravaistryaham /  
 bhāvitaṃ tena tāmrasya patralepaṃ tu kārayet // 3,6.49 //
 
@@ -6735,7 +6735,7 @@ pūrvatāmrasya patrāṇi kalkenānena lepayet /
 ruddhvā tīvrāgninā dhāmyamevaṃ vāraśate kṛte // 3,6.51 //
 
 tattāmraṃ jāyate svarṇaṃ jāmbūnadasamaprabham /  
-{copper => gold}  
+{copper ⇒ gold}  
 kāñcanīmūlacūrṇaṃ tu haritālaṃ manaḥśilā // 3,6.52 //
 
 ṭaṅkaṇaṃ mākṣikaṃ tulyaṃ vāsāpuṣpadravais tryaham /  
@@ -6745,14 +6745,14 @@ marditaṃ lepayettena tāmrapātraṃ suśodhitam // 3,6.53 //
 punastāpyaṃ punarlepyaṃ saptadhetthaṃ prayatnataḥ // 3,6.54 //
 
 tatastīvrāgninā dhāmyaṃ jāyate kāñcanaṃ śubham /  
-{copper, silver => gold}  
+{copper, silver ⇒ gold}  
 tālaṃ tāpyaṃ daradakunaṭīṃ sūtakaṃ sārdhabhāgam // 3,6.55 //
 
 khalve kṛtvā tridinamathitaṃ kākamācyā dravet /  
 tenālepyaṃ raviśaśidalaṃ kharpare vahnipakvam // 3,6.56 //
 
 śulbātītaṃ bhavati kanakaṃ saubalaṃ pānthikānām /  
-{copper => gold}  
+{copper ⇒ gold}  
 jvālāmukhīdravairmardyaṃ palaikaṃ śuddhapāradam // 3,6.57 //
 
 dinānte nikṣipettasminpādāṃśaṃ mṛtamabhrakam /  
@@ -6768,7 +6768,7 @@ drāvyaṃ prakaṭamūṣāyāṃ putrajīvotthatailake /
 ḍhālayecca punardrāvyamevaṃ kuryāttrisaptadhā // 3,6.61 //
 
 jāyate kanakaṃ divyaṃ nātra kāryā vicāraṇā /  
-{copper => gold}  
+{copper ⇒ gold}  
 gandhakaṃ śvetapālāśaphaladrāvairvibhāvayet // 3,6.62 //
 
 śatavāraṃ prayatnena śoṣyaṃ peṣyaṃ punaḥ punaḥ /  
@@ -6780,7 +6780,7 @@ samuddhṛtya punardhāmyaṃ tataḥ patrāṇi kārayet // 3,6.64 //
 punarlepyaṃ punaḥ pācyaṃ punarāvartayet kramāt /  
 evaṃ trisaptadhā kuryāddivyaṃ bhavati kāñcanam // 3,6.65 //
 
-{silver, copper => aṣṭavarṇa gold}  
+{silver, copper ⇒ aṣṭavarṇa gold}  
 bhāgā dvādaśa tārasya śulvasya bhāgaṣoḍaśa /  
 āvartya kārayetpatraṃ liptvā ruddhvā puṭe pacet // 3,6.66 //
 
@@ -6793,7 +6793,7 @@ liptvā ruddhvā dhamedgāḍhaṃ punaḥ patraṃ ca kārayet // 3,6.68 //
 punarlepyaṃ punaḥpācyaṃ yāvatkāṃsyaṃ kṣayaṃ vrajet /  
 aṣṭavarṇaṃ bhaveddhema nātra kāryā vicāraṇā // 3,6.69 //
 
-{mercury => gold}  
+{mercury ⇒ gold}  
 auṣadhī karuṇī nāma prāvṛṭkāle prajāyate /  
 nīlapuṣpā śvetapatrā picchilātirasā tu sā // 3,6.70 //
 
@@ -6801,7 +6801,7 @@ taddravaṃ pārade śuddhe dhāmyamāne vinikṣipet /
 vajramūṣāsthite caiva yāvatsaptadināvadhi // 3,6.71 //
 
 jāyate kanakaṃ divyaṃ rasa eva na saṃśayaḥ /  
-{mercury, lead, gold => gold}  
+{mercury, lead, gold ⇒ gold}  
 palaṃ sūtaṃ palaṃ gandhaṃ kṛṣṇonmattadravais tryaham // 3,6.72 //
 
 marditaṃ vajramūṣāyāṃ ruddhvā vaktraṃ pidhāya ca /  
@@ -6816,7 +6816,7 @@ gartāmadhye rasamūṣā bāhyagarte sarvato'gniḥ // 3,6.75 //
 
 cakrayantramidaṃ proktaṃ sarvaśāstrārthakovidaiḥ /
 
-{copper => gold}  
+{copper ⇒ gold}  
 mākṣikaṃ rasakaṃ tulyaṃ rasakārdhaṃ ca saindhavam /  
 mātuluṅgairdinaṃ mardyaṃ mṛdbhāṇḍe pācayed dinam // 3,6.76 //
 
@@ -6836,7 +6836,7 @@ anayā pūrvaśulbaṃ tu patraṃ kṛtvā pralepayet /
 andhamūṣāgataṃ dhmātaṃ kaṅguṇītailake kṣipet // 3,6.81 //
 
 ityevaṃ tu tridhā kuryāddivyaṃ bhavati kāñcanam /  
-{tārāriṣṭa => gold}  
+{tārāriṣṭa ⇒ gold}  
 anenaiva prakāreṇa tārāriṣṭaṃ tu rañjayet // 3,6.82 //
 
 jāyate kanakaṃ divyaṃ jāmbūnadasamaprabham /  
@@ -6846,7 +6846,7 @@ jāyate kanakaṃ divyaṃ jāmbūnadasamaprabham /
 snigdhakhalve vinikṣipya devadālīrasaplutam /  
 mardayettu karāṅgulyā jāyate gandhapiṣṭikā // 3,6.84 //
 
-{mercury (khoṭa), candrārka => gold}  
+{mercury (khoṭa), candrārka ⇒ gold}  
 dhānyābhrakasya bhāgaikaṃ bhāgāṣṭau śuddhapāradam /  
 kuṇḍagolakasaṃyuktaṃ mardanātpiṣṭikā bhavet // 3,6.85 //
 
@@ -6869,7 +6869,7 @@ mūṣāyāṃ dhāmyamānaṃ tacchatavāraṃ punaḥ punaḥ /
 dattvā dattvābhrakaṃ kṛṣṇaṃ rañjito jāyate dhruvam // 3,6.91 //
 
 sahasrāṃśena tenaiva candrārkaṃ kāñcanaṃ bhavet /  
-{mercury (khoṭa), lead => gold}  
+{mercury (khoṭa), lead ⇒ gold}  
 stambhitā gandhapiṣṭī yā gandhajāraṇavarjitā // 3,6.92 //
 
 palaikaṃ mardayettasyā jambīrāṇāṃ dravairdinam /  
@@ -6905,7 +6905,7 @@ punardviguṇahemnā tu triguṇena tataḥ punaḥ // 3,6.102 //
 tridhaiva sāritaḥ sūtaḥ sahasrāṃśena vidhyate /  
 drutaṃ śulbaṃ na saṃdeho divyaṃ bhavati kāñcanam // 3,6.103 //
 
-{gold:: rañjana:: sitasvarṇa => ṣaḍvarṇa}  
+{gold:: rañjana:: sitasvarṇa ⇒ ṣaḍvarṇa}  
 pūrvaṃ yacchodhitaṃ khoṭam āvartyaṃ svarṇatulyakam /  
 sūkṣmacūrṇaṃ tataḥ kṛtvā triguṇe śuddhapārade // 3,6.104 //
 
@@ -6919,14 +6919,14 @@ tridinaṃ dolikāyantre arkapatraiśca veṣṭitam /
 kāñjikaiḥ svedayettaṃ tu andhamūṣāgataṃ dhamet // 3,6.107 //
 
 svarṇaṃ bhavati rūpāḍhyaṃ ṣaḍvarṇotkarṣaṇaṃ param /  
-{gold:: rañjana:: => ṣaḍvarṇa}  
+{gold:: rañjana:: ⇒ ṣaḍvarṇa}  
 śodhitaṃ sūtakhoṭaṃ ca bhāgamekaṃ samāharet // 3,6.108 //
 
 svarṇaṃ ṣoḍaśabhāgaṃ syādandhamūṣāgataṃ dhamet /  
 pūrvavatkramayogena vedhayedrasagarbhakaḥ // 3,6.109 //
 
 tenaiva śatamāṃśena ṣaḍvarṇaṃ pūrvavadbhavet /  
-{rañjana:: lead => copper => silver => gold}  
+{rañjana:: lead ⇒ copper ⇒ silver ⇒ gold}  
 arkakṣīreṇa dhānyābhraṃ yāmaṃ piṣṭvā tathāndhrayet // 3,6.110 //
 
 kapotākhye puṭe pacyātpunarmardyaṃ punaḥ pacet /  
@@ -7073,7 +7073,7 @@ evaṃ daśaguṇaṃ hema jārayettatkrameṇa tu // 3,7.27 //
 
 prakāśamūṣāgarbhe tu grasate vaḍavānalaḥ /
 
-{mercury:: rañjana, => śatavedhin}  
+{mercury:: rañjana, ⇒ śatavedhin}  
 mākṣikaṃ daradaṃ gandhaṃ rājāvartaṃ pravālakam /  
 śilā tutthaṃ ca kaṅkuṣṭhaṃ samaṃ cūrṇaṃ prakalpayet // 3,7.28 //
 
@@ -7121,7 +7121,7 @@ mārjārī ceśvarī guñjā kukkuṭī kṣīrakandakam // 3,7.41 //
 eteṣāṃ piṇḍamadhye tu pūrvavadbhāvayedrasam /  
 drutasūtamidaṃ khyātaṃ sarvakarmasu yojayet // 3,7.42 //
 
-{candrārka => gold (with drutasūta)}  
+{candrārka ⇒ gold (with drutasūta)}  
 drutasūtasya bhāgau dvāvekaṃ kṛṣṇābhrasattvakam /  
 bhāgaṃ rasakasattvasya kṛṣṇonmattadravairdinam // 3,7.43 //
 
@@ -7140,11 +7140,11 @@ tenaiva śatabhāgena kṣaudreṇa saha peṣayet // 3,7.47 //
 candrārkajātapatrāṇi andhamūṣāgataṃ dhamet /  
 svarṇaṃ bhavati rūpāḍhyaṃ jāmbūnadasamaprabham // 3,7.48 //
 
-{lead => gold}  
+{lead ⇒ gold}  
 tadbhasma gandhakaṃ tulyamandhamūṣāgataṃ dhamet /  
 vedhyaṃ tena śatāṃśena nāgaṃ bhavati kāñcanam // 3,7.49 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 rasakābhrakayoḥ sattvaṃ drutaṃ sattvaṃ samaṃ samam /  
 trayāṇāṃ palamekaṃ tu siddhacūrṇena saṃyutam // 3,7.50 //
 
@@ -7157,7 +7157,7 @@ mardyaṃ mardyaṃ pacedruddhvā āraṇyotpalakaiḥ kramāt // 3,7.52 //
 candrārkaśatabhāgena madhunāktena tena vai /  
 liptvā ruddhvā dhamedgāḍhaṃ svarṇaṃ bhavati śobhanam // 3,7.53 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 rasakābhrakayoḥ sattvaṃ drutasūtaṃ ca ṭaṅkaṇam /  
 sarvametatsamaṃ mardya kṛṣṇonmattadravair dinam // 3,7.54 //
 
@@ -7171,7 +7171,7 @@ dhamanprakaṭamūṣāyāṃ yāvatsūtāvaśeṣitam /
 tataḥ śuddhasuvarṇena sārayetsāraṇātrayam // 3,7.57 //
 
 vedhyaṃ tena śatāṃśena śulvaṃ bhavati kāñcanam /  
-{silver => gold}  
+{silver ⇒ gold}  
 bhāgaikaṃ drutasūtasya sāraṇāyantrake kṣipet // 3,7.58 //
 
 tasmāccaturguṇaṃ nāgaṃ śuddhaṃ taddrāvitaṃ pṛthak /  
@@ -7192,7 +7192,7 @@ ruddhvā dhāmyaṃ punarlepyaṃ tribhirvāraistu kāñcanam // 3,7.63 //
 jāyate divyarūpāḍhyaṃ satyaṃ śaṃkarabhāṣitam /  
 mākṣikasya tvabhāve tu vaikrāntaṃ vātra yojayet // 3,7.64 //
 
-{mṛta lead, silver => gold}  
+{mṛta lead, silver ⇒ gold}  
 drutasūtaṃ hiṅgulaṃ ca kaṅkuṣṭhaṃ gandhakaṃ śilā /  
 ekadvitricatuḥpañcapalāni kramato bhavet // 3,7.65 //
 
@@ -7205,7 +7205,7 @@ samena pūrvakalkena ruddhvā tadvatpuṭe pacet // 3,7.67 //
 evaṃ śatapuṭaiḥ pakvo mriyate pannago dhruvam /  
 anena śatabhāgena tāravedhāttu kāñcanam // 3,7.68 //
 
-{silver (+ mṛtanāga and gold) => gold}  
+{silver (+ mṛtanāga and gold) ⇒ gold}  
 tena vā mṛtanāgena hyamlapiṣṭena lepayet /  
 samāṃśaṃ svarṇapatraṃ tu ruddhvā gajapuṭe pacet // 3,7.69 //
 
@@ -7223,7 +7223,7 @@ gostanākāramūṣāyāṃ kṣiptvā mṛdvagninā pacet /
 vālukāyantramadhye tu jīrṇe vāpaṃ punaḥ kṣipet /  
 ityevaṃ jārayettulyaṃ khoṭabaddho bhavedrasaḥ // 3,7.73 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 asya baddhasya māṣaikaṃ māṣārdhaṃ śuddhahāṭakam /  
 śuddhasūtasya māṣārdhaṃ sarvamekatra mardayet // 3,7.74 //
 
@@ -7247,7 +7247,7 @@ karīṣāgnau divārātrau tridinaṃ vā tuṣāgninā /
 samuddhṛtya punarmardyaṃ tadvadruddhvātha pācayet // 3,7.80 //
 
 tadvanmardyaṃ punaḥ pācyaṃ mriyate pāṇḍuro rasaḥ /  
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 ārdrakaṃ tuvarī sindhukaṅguṇītailakaṃ madhu // 3,7.81 //
 
 amlavetasametaistu tadrasaṃ mardayeddinam /  
@@ -7271,7 +7271,7 @@ ityevaṃ hāṭakaṃ yāvajjāritaṃ triguṇaṃ bhavet // 3,7.87 //
 svarṇena ca samāvartya sāraṇātrayasāritam /  
 candrārkaṃ vedhayettena śatāṃśāt kāṃcanaṃ bhavet // 3,7.88 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 piṣṭīkhoṭasamaṃ svarṇaṃ svarṇatulyaṃ ca pannagam /  
 kāntalohaṃ vyomasattvam ekaikaṃ pannagārdhakam // 3,7.89 //
 
@@ -7299,7 +7299,7 @@ drutasūtaṃ krameṇaiva mardanaṃ ca puṭaṃ tathā // 3,7.95 //
 tadbhasma gaṃdhatulyaṃ ca hyaṃdhamūṣāgataṃ dhamet /  
 jāyate khoṭabaddhaṃ tu rañjanaṃ cāsya kathyate // 3,7.96 //
 
-{tārāriṣṭa, candrārka, mākṣika => gold}  
+{tārāriṣṭa, candrārka, mākṣika ⇒ gold}  
 kṛṣṇābhrasattvaṃ vaṅgaṃ ca dvaṃdvaṃ melāpayed drutam /  
 tulyāṃśamaṃdhamūṣāyāṃ dhmātaṃ khoṭaṃ bhavettu tat // 3,7.97 //
 
@@ -7315,7 +7315,7 @@ suvarṇena samāvartya sārayetsāraṇātrayam // 3,7.100 //
 sahasrāṃśena tenaiva tārāriṣṭaṃ ca vedhayet /  
 candrārkaṃ tāpyaśulbaṃ tu divyaṃ bhavati kāṃcanam // 3,7.101 //
 
-{lead, silber => gold}  
+{lead, silber ⇒ gold}  
 tīkṣṇaṃ śulbaṃ samaṃ cūrṇya vajramūṣāndhitaṃ dhamet /  
 tatkhoṭaṃ palamekaṃ tu siddhacūrṇena saṃyutam // 3,7.102 //
 
@@ -7340,7 +7340,7 @@ puṭaṃ deyaṃ prayatnena jāyate sindūraprabham // 3,7.108 //
 sahasrāṃśena nāgasya drutasya rajatasya ca /  
 deyo vedho bhavetsvarṇaṃ divyābharaṇamuttamam // 3,7.109 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 gaṃdhakaṃ sūkṣmacūrṇaṃ tu caṇakāmlena bhāvayet /  
 śatavāraṃ prayatnena strīpuṣpeṇa tu saptadhā // 3,7.110 //
 
@@ -7362,7 +7362,7 @@ tulyāṃśe saṃpuṭe hemni liptvā mūṣāndhitaṃ dhamet // 3,7.115 //
 anena cāṣṭamāṃśena tāre vedhaṃ pradāpayet /  
 tattāraṃ jāyate divyaṃ jāmbūnadasamaprabham // 3,7.116 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 athavā stambhitaṃ golaṃ svarṇaṃ saṃpuṭavarjitam /  
 tasyaiva bhāgāścatvāro bhāgaikaṃ mṛtavajrakam // 3,7.117 //
 
@@ -7384,7 +7384,7 @@ jāyate pannagaṃ svarṇaṃ trayotthaṃ jāyate kramāt // 3,7.122 //
 sārayecca tridhā hema candrārkaṃ vedhayettataḥ /  
 sahasrāṃśena tenaiva divyaṃ bhavati kāñcanam // 3,7.123 //
 
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 hemārkatīkṣṇacūrṇaṃ ca samaṃ ruddhvā dhamed dṛḍham /  
 tatkhoṭaṃ bhāgamekaṃ tu tribhāgaṃ drutasūtakam // 3,7.124 //
 
@@ -7417,7 +7417,7 @@ tadvaṅgaṃ malanirmuktaṃ stambhakarmaṇi yojayet // 3,8.4 //
 tīkṣṇapāṣāṇasattvaṃ ca drutavaṅge drutaṃ kṣipet /  
 catuḥṣaṣṭitamāṃśena stambhamāyāti niścitam // 3,8.5 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 śvetābhraṃ śvetakācaṃ ca ṭaṃkaṇaṃ śaṅkhapuṣpikā /  
 viṣaṃ ca tulyatulyāṃśaṃ cūrṇaṃ bhāvyaṃ trisaptadhā // 3,8.6 //
 
@@ -7427,7 +7427,7 @@ drute vaṅge pradātavyaṃ prativāpaṃ ca secayet // 3,8.7 //
 putrajīvotthatailena saptavāraṃ punaḥ punaḥ /  
 tattāraṃ jāyate divyaṃ yāvaccandrārkatārakam // 3,8.8 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 śvetābhraṃ śvetakācaṃ ca viṣasaindhavaṭaṃkaṇam /  
 snuhīkṣīrairdinaṃ mardyaṃ śvetavaṅgasya patrakam // 3,8.9 //
 
@@ -7437,7 +7437,7 @@ lepyaṃ pādāṃśakalkena cāṃdhamūṣāgataṃ dhamet /
 patrādilepasekaṃ ca saptavārāṇi secayet /  
 tad vaṅgaṃ jāyate tāraṃ śaṃkhakundendusannibham // 3,8.11 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 samaṃ tālaṃ śilāṃ piṣṭvā devadālyā dravairdinam /  
 dravair īśvaraliṅgyāśca dinamekaṃ vimardayet // 3,8.12 //
 
@@ -7449,7 +7449,7 @@ bhavetṣaṣṭipuṭaiḥ siddhaṃ vaṅgastambhakaraṃ param // 3,8.14 //
 
 śatamāṃśena dātavyaṃ vedhāttāraṃ karotyalam // 3,8.15 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 sūtakaṃ tālamekaikaṃ nṛkapālaṃ dvibhāgakam /  
 sarvatulyaṃ viṣaṃ yojyaṃ pañcāṅgaṃ raktacitrakāt // 3,8.16 //
 
@@ -7458,7 +7458,7 @@ māsamātraṃ divārātrau tadvāpaṃ ṣoḍaśāṃśataḥ // 3,8.17 //
 
 datte vāratrayaṃ vaṅge tāraṃ bhavati śobhanam // 3,8.18 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 gorambhā hyauṣadhī nāma naramūtreṇa peṣayet /  
 tena piṇḍadvayaṃ kṛtvā tatraikasyopari kṣipet // 3,8.19 //
 
@@ -7474,26 +7474,26 @@ tasyā madhyamakāṇḍārdhe śvetakārpāsavadbhavet // 3,8.22 //
 vasantapuṣpikāṃ vāpi tadabhāve niyojayet /  
 bālā nāma samākhyātā kaṭyā dhūlīsamā tathā // 3,8.23 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 śvetapālāśapuṣpāṇi chāyāśuṣkāṇi cūrṇayet /  
 ekaviṃśativāreṇa meṣīkṣīreṇa bhāvayet // 3,8.24 //
 
 taccūrṇaṃ ṣoḍaśāṃśena drute vaṅge pradāpayet /  
 tāraṃ bhavati rūpāḍhyaṃ śaṃkhakundendusannibham // 3,8.25 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 tatpuṣpaṃ haritālaṃ ca meṣīdugdhena peṣayet /  
 tadvāpaṃ ṣoḍaśāṃśena drute vaṅge pradāpayet // 3,8.26 //
 
 tāraṃ bhavati rūpāḍhyaṃ śaṃkhakundendusannibham /  
-{tin => silver}  
+{tin ⇒ silver}  
 takreṇa tāni puṣpāṇi bhāvayitvā trisaptadhā // 3,8.27 //
 
 tena kalkena vaṅgasya patrāṇi parilepayet /  
 aṃdhamūṣāgataṃ dhāmyamevaṃ kuryāttrisaptadhā // 3,8.28 //
 
 tattāraṃ jāyate divyaṃ dharmakāmaphalapradam /  
-{tin => silver}  
+{tin ⇒ silver}  
 raso mūṣakapāṣāṇaṃ phaṭkirī nīlam añjanam // 3,8.29 //
 
 agastipatraniryāsaiḥ sarvaṃ mardyaṃ dināvadhi /  
@@ -7503,7 +7503,7 @@ agastipatraniryāsaṃ jīrṇe jīrṇe pradāpayet /
 dinānte tatsamuddhṛtya drute vaṅge pradāpayet // 3,8.31 //
 
 triṃśadaṃśena tattāraṃ jāyate devabhūṣaṇam /  
-{tin => silver}  
+{tin ⇒ silver}  
 tāreṇa dvaṃdvayedvajraṃ svarṇena dvaṃdvitaṃ yathā // 3,8.32 //
 
 asya dvaṃdvasya bhāgau dvau tribhāgaṃ śuddhapāradam /  
@@ -7524,7 +7524,7 @@ dattvā samaṃ samaṃ jāryaṃ tridhā tāreṇa sārayet // 3,8.37 //
 idameva sahasrāṃśaṃ drute vaṅge vinikṣipet /  
 tad vaṅgaṃ jāyate tāraṃ vaṅgastambhaṃ śivoditam // 3,8.38 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 raktapāradabhāgaikaṃ bhāgaikaṃ śaṃkhacūrṇakam /  
 śvetābhrakasya sattvaṃ ca samyagbhāgadvayaṃ bhavet // 3,8.39 //
 
@@ -7534,7 +7534,7 @@ vajrīkṣīreṇa saṃmardyamevaṃ vārāṃścaturdaśa // 3,8.40 //
 anena śatamāṃśena drutaṃ vaṅgaṃ ca vedhayet /  
 stambhate nātra saṃdehastāraṃ bhavati śobhanam // 3,8.41 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 hemasūtādyathā jātaṃ piṣṭīkhoṭaṃ tu śobhanam /  
 tathaiva tārasūtena piṣṭīkhoṭaṃ tu kārayet // 3,8.42 //
 
@@ -7544,7 +7544,7 @@ jāryaṃ viḍavaṭīṃ dattvā yāvatkhoṭāvaśeṣitam // 3,8.43 //
 jāraṇena tridhā sāryaṃ drute śulbe niyojayet /  
 śatāṃśena tu tattāraṃ jāyate śaṃbhubhāṣitam // 3,8.44 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 drutaṃ sūtaṃ tīkṣṇacūrṇaṃ samāṃśaṃ taptakhalvake /  
 ṭeṇṭūchallīdravair mardyaṃ yāvadbhavati golakam // 3,8.45 //
 
@@ -7560,7 +7560,7 @@ drutasūtaṃ pradātavyaṃ mardanaṃ ca puṭaṃ kramāt // 3,8.48 //
 anena ṣoḍaśāṃśena drutaṃ vaṅgaṃ tu vedhayet /  
 jāyate divyarūpāḍhyaṃ tāraṃ kundendusannibham // 3,8.49 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 ṣoḍaśāṃśena yaddattaṃ vaṅgaṃ tasyāparo vidhiḥ /  
 tattulyaṃ gaṃdhakaṃ ruddhvā dhmāte khoṭaṃ prajāyate // 3,8.50 //
 
@@ -7583,7 +7583,7 @@ taṃ khoṭaṃ sārayetpaścātkṣāreṇaiva tridhā kramāt /
 lakṣāṃśenaiva tenaiva vaṅgavedhaṃ pradāpayet /  
 śaṃkhakundendusaṃkāśaṃ tāraṃ bhavati śobhanam // 3,8.56 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 madhusaṃjīvanīṃ piṣṭvā gardabhasya tu mūtrataḥ /  
 saptāhaṃ tena mūtreṇa bhāvayitvā tataḥ punaḥ // 3,8.57 //
 
@@ -7610,7 +7610,7 @@ sārayetsāraṇāstisraḥ sahasrāṃśena vedhayet // 3,8.64 //
 
 drutaṃ śulbaṃ bhavettāraṃ śaṃkhakundendusannibham // 3,8.65 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 śvetābhrakasya sattvaṃ tu kāntasattvaṃ tathāyasam /  
 vaṅgaṃ tāraṃ ca vaikrāṃtaṃ kadambaṃ nāgameva ca // 3,8.66 //
 
@@ -7628,7 +7628,7 @@ sahasrāṃśena śulbasya drutasyopari dāpayet // 3,8.70 //
 
 tattāraṃ jāyate divyaṃ puṭe datte na hīyate // 3,8.71 //
 
-{copper OR tin => silver}  
+{copper OR tin ⇒ silver}  
 vajreṇa sāritaṃ yattu sūtabhasma purā kṛtam /  
 tenaiva cāmlapiṣṭena tārapatraṃ caturguṇam // 3,8.72 //
 
@@ -7639,11 +7639,11 @@ evaṃ catuḥpuṭaiḥ pakvaṃ tattāraṃ mriyate dhruvam /
 tenaiva ṣoḍaśāṃśena drutaṃ tāmraṃ tu vedhayet /  
 athavā drāvitaṃ vaṅgaṃ tāraṃ bhavati śobhanam // 3,8.74 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 tāravanmārayed vaṅgaṃ tena tāmraṃ tu vedhayet /  
 tattāraṃ jāyate divyaṃ ṣoḍaśāṃśe na saṃśayaḥ // 3,8.75 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 śuddhasūtasamāṃ rājīṃ mardayetkanyakādravaiḥ /  
 tridinaṃ taptakhalve tu tatsūtaṃ kharparodare // 3,8.76 //
 
@@ -7666,7 +7666,7 @@ sacchidravālukāyantre haṇḍīṃ mandāgninā pacet // 3,8.81 //
 svāṅgaśītaṃ samuddhṛtya drutaṃ śulbaṃ tu vedhayet /  
 catuḥṣaṣṭitamāṃśena tāraṃ bhavati śobhanam // 3,8.82 //
 
-{tin + silver + copper => silver}  
+{tin + silver + copper ⇒ silver}  
 palaṃ sūtaṃ palaṃ tālaṃ tālasthāne'thavā śilā /  
 kṛṣṇonmattadravairmardyaṃ tridinānte samuddharet // 3,8.83 //
 
@@ -7676,7 +7676,7 @@ punarmardyaṃ punaḥ pācyamevaṃ saptavidhe kṛte // 3,8.84 //
 tanmṛtaṃ vaṅgatārārkaiḥ krameṇāveṣṭayetsamaiḥ /  
 ruddhvā tīvrāgninā dhāmyaṃ tāraṃ bhavati śobhanam // 3,8.85 //
 
-{copper + silver => silver}  
+{copper + silver ⇒ silver}  
 śuddhasūtatrayo bhāgā bhāgaikaṃ tāmrapatrakam /  
 strīstanye mardayedyāmaṃ jāyate tārapiṣṭikā // 3,8.86 //
 
@@ -7689,7 +7689,7 @@ ityevaṃ saptadhā pācyaṃ piṣṭīstambho bhaved dṛḍhaḥ // 3,8.88 //
 dvātriṃśāṃśena tenaiva śulbe vedhaṃ pradāpayet /  
 daśāṃśaṃ ca kṣipettāraṃ raupyaṃ bhavati śobhanam // 3,8.89 //
 
-{copper + silver => silver}  
+{copper + silver ⇒ silver}  
 śṛṅgāṭī śaṃkhacūrṇaṃ tu gomūtraiḥ sāranālakaiḥ /  
 piṣṭvā tatkalkamadhye tu taptaṃ taptaṃ niṣiñcayet // 3,8.90 //
 
@@ -7714,7 +7714,7 @@ tāmrapatrāṇi saṃlipya drāvayetpattrayetpunaḥ // 3,8.96 //
 
 ityevaṃ saptadhā kuryāddalayogyaṃ bhavettu tat // 3,8.97 //
 
-{copper + silver => silver}  
+{copper + silver ⇒ silver}  
 suśuddhaṃ tālakaṃ sūtaṃ sāmudralavaṇaṃ samam /  
 dviyāmaṃ mardayetkhalve navabhāṇḍagataṃ pacet // 3,8.98 //
 
@@ -7786,7 +7786,7 @@ svāṃgaśītaṃ samuddhṛtya sphoṭayetkācakūpikām /
 
 tataḥ śuddhena tāreṇa samāvartya samena tu /  
 tattāraṃ jāyate śuddhaṃ himakundendusannibham /  
-{copper => silver}  
+{copper ⇒ silver}  
 tālakaṃ sābuṇītulyaṃ piṣṭvā bhraṣṭaṃ ca kharpare // 3,8.118 //
 
 cālayanneva laghvagnau yāvatkṛṣṇaṃ bhavettu tat /  
@@ -7808,7 +7808,7 @@ catuḥṣaṣṭitamāṃśena drutaṃ śulbaṃ tu vedhayet /
 vedhayet kuntavedhena ḍhālayeddadhigomaye /  
 pādāṃśaṃ dāpayed bījaṃ tāraṃ bhavati śobhanam // 3,8.124 //
 
-{silver:: śodhana (?); copper + silver => silver (?)}  
+{silver:: śodhana (?); copper + silver ⇒ silver (?)}  
 ṭaṃkaṇaṃ śuddhatālasya daśāṃśena dāpayet /  
 meṣīkṣīraistathājyaiśca khalve mardyaṃ dinatrayam // 3,8.125 //
 
@@ -7820,7 +7820,7 @@ grāhyaṃ ṣoḍaśayāmānte sattvaṃ mṛdutaraṃ mahat /
 
 tārārdhaṃ ca drutaṃ drāvyaṃ śuddhaṃ bhavati pūrvavat // 3,8.128 //
 
-{copper + silver => silver}  
+{copper + silver ⇒ silver}  
 ṣaṇ niṣkaṃ tāmramāvartya ākhupāṣāṇaniṣkakam /  
 pradeyaṃ kuṃtavedhena hyardhabījaṃ bhaveddalam // 3,8.129 //
 
@@ -7831,7 +7831,7 @@ anena cārdhabhāgena tāmrapatrāṇi lepayet /
 aṃdhamūṣāgataṃ dhmātam evaṃ vāratraye kṛte /  
 tārārdhena samāvartya śuddhatāraṃ bhavettu tat // 3,8.131 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 guṃjākārpāsaśigrūṇāṃ tailamekasya cāharet /  
 tasmiṃstaile drutaṃ tāmraṃ ḍhālayecca trisaptadhā // 3,8.132 //
 
@@ -7941,7 +7941,7 @@ liptvā mūṣāṃ dhamettadevaṃ mūṣāsu saptasu // 3,9.18 //
 hemnā milati tadvajram ityevaṃ melayetpunaḥ /  
 yāvanmilati pādāṃśaṃ suvarṇe mṛtavajrakam // 3,9.19 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 dvibhāgaṃ dvaṃdvakhoṭasya tribhāgaṃ drutasūtakam /  
 mardayedamlayogena dinānte taṃ ca golakam // 3,9.20 //
 
@@ -7961,7 +7961,7 @@ svarṇena tu samāvartya sāraṇātrayayogataḥ /
 tenaiva vedhayecchulbaṃ sahasrāṃśena kāṃcanam /  
 jāyate divyarūpāḍhyaṃ jāṃbūnadasamaprabham // 3,9.25 //
 
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 vajramūṣāgataṃ dhmātaṃ dvaṃdvakhoṭaṃ haṭhāgninā /  
 mākṣikāddhautasattvaṃ vā sattvaṃ vā mākṣikodbhavam // 3,9.26 //
 
@@ -7971,7 +7971,7 @@ yāvattatkuṃkumābhaṃ syāttāvadvajraṃ samuddharet // 3,9.27 //
 lakṣāṃśena tu tenaiva sitahemaṃ tu vedhayet /  
 jāyate kanakaṃ divyaṃ devābharaṇamuttamam // 3,9.28 //
 
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 vaikrāṃtaṃ mākṣikaṃ tutthaṃ rasakāñjanagairikam /  
 vimalā caiva vaiḍūryam eteṣvekaṃ palārdhakam // 3,9.29 //
 
@@ -8046,7 +8046,7 @@ tanmadhye nikṣipetsūtaṃ tatpṛṣṭhe cābhrakaṃ punaḥ /
 somavallīdravaiḥ pūrvaṃ tatpātraṃ cātape khare // 3,9.52 //
 
 dhārayeccarate dīrghaṃ jāyate vyomapiṣṭikā /  
-{copper => gold; koṭivedha}  
+{copper ⇒ gold; koṭivedha}  
 pūrvoktā gandhapiṣṭī yā stambhitā jāraṇaṃ vinā // 3,9.53 //
 
 tathā hyabhrakapiṣṭī ca abhrasattvaṃ tṛtīyakam /  
@@ -8068,7 +8068,7 @@ tenaiva vajradvaṃdvena sārayetsāraṇātrayam /
 anena koṭibhāgena drutaṃ śulbaṃ tu vedhayet /  
 jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // 3,9.59 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 bhāgaikaṃ mṛtavajrasya śuddhasūtasya ṣoḍaśa /  
 mardayedamlavargeṇa taptakhalve dināvadhi // 3,9.60 //
 
@@ -8085,7 +8085,7 @@ madhunā mardayetkiṃcit tatastena śatāṃśataḥ /
 liptvā candrārkapatrāṇi hyaṃdhamūṣāgataṃ dhamet /  
 svarṇaṃ bhavati rūpāḍhyaṃ satyaṃ śaṃkarabhāṣitam // 3,9.64 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 mṛtavajrasya bhāgaikaṃ bhāgaikaṃ hāṭakasya ca /  
 tribhāgaṃ drutasūtasya sarvaṃ stanyena mardayet // 3,9.65 //
 
@@ -8098,7 +8098,7 @@ ekaviṃśaguṇe jīrṇe sārayetsāraṇātrayam // 3,9.67 //
 sahasrāṃśena tenaiva śulbe vedhaṃ pradāpayet /  
 jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // 3,9.68 //
 
-{silver, copper => gold}  
+{silver, copper ⇒ gold}  
 śuddhasūtaṃ mṛtaṃ vajraṃ haṃsapādyā dravaiḥ samam /  
 mardayettaptakhalve tu tridinānte samuddharet // 3,9.69 //
 
@@ -8129,7 +8129,7 @@ samyaggajapuṭe pacyāttato mūṣāgataṃ dhamet // 3,9.77 //
 śatamāṃśena tenaiva candrārkau vedhayed drutam /  
 jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // 3,9.78 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 athavā bhasmasūtaṃ tatkāryaṃ ṭaṃkaṇasaṃyutam /  
 aṃdhamūṣāgataṃ dhmātaṃ khoṭaṃ bhavati śobhanam // 3,9.79 //
 
@@ -8173,7 +8173,7 @@ jāyate kanakaṃ divyaṃ puṭe datte na hīyate // 3,9.91 //
 athavā tārapatrāṇi madhunāktena lepayet /  
 catuḥṣaṣṭitamāṃśena divyaṃ bhavati kāṃcanam // 3,9.92 //
 
-{candrārka => gold (śatavedhikalkaḥ)}  
+{candrārka ⇒ gold (śatavedhikalkaḥ)}  
 catuḥṣaṣṭiguṇaṃ sūtaṃ bhāgaikaṃ mṛtavajrakam /  
 mardayedamlavargeṇa taptakhalve dinatrayam // 3,9.93 //
 
@@ -8188,7 +8188,7 @@ anena śatamāṃśena caṃdrārkaṃ madhunā saha // 3,9.96 //
 
 liptvā ruddhvā dhamed gāḍhaṃ divyaṃ bhavati kāñcanam // 3,9.97 //
 
-{silver => gold (ṣoḍaśavedhikalkaḥ)}  
+{silver ⇒ gold (ṣoḍaśavedhikalkaḥ)}  
 pūrvoktabhasmasūtena amlapiṣṭena lepayet /  
 caturguṇaṃ svarṇapatraṃ ruddhvā gajapuṭe pacet /  
 pādāṃśena punastasmin bhasmasūtaṃ niyojayet // 3,9.98 //
@@ -8199,7 +8199,7 @@ evaṃ catuḥpuṭaiḥ pakvaṃ mriyate hāṭakaṃ śubham // 3,9.99 //
 tenaiva ṣoḍaśāṃśena drutaṃ tāraṃ tu vedhayet /  
 athavā patralepena divyaṃ bhavati kāṃcanam // 3,9.100 //
 
-{copper => gold; śatavedhikalkaḥ}  
+{copper ⇒ gold; śatavedhikalkaḥ}  
 mṛtavajrasya bhāgaikaṃ śuddhasūtasya ṣoḍaśa /  
 devadālīśaṅkhapuṣpīrasair mardyaṃ dinatrayam // 3,9.101 //
 
@@ -8224,7 +8224,7 @@ daśavāreṇa tat khoṭaṃ jāyate kuṃkumaprabham // 3,9.107 //
 svarṇena ca tridhā sāryaṃ śatavedhī bhavecca tat /  
 drutaśulbe pradātavyaṃ divyaṃ bhavati kāṃcanam // 3,9.108 //
 
-{tārāriṣṭa => gold (sahasravedhikalkaḥ)}  
+{tārāriṣṭa ⇒ gold (sahasravedhikalkaḥ)}  
 pūrvoktaṃ bhasmasūtaṃ tu palaikaṃ samapannagam /  
 kāṃtapātragataṃ mardyaṃ dinaikaṃ lohamuṣṭinā // 3,9.109 //
 
@@ -8244,7 +8244,7 @@ nāgasthāne yadā baṃgaṃ pūrvavatkramayogataḥ /
 tāracūrṇena saṃyuktaṃ śulbe vedhaṃ pradāpayet /  
 sahasrāṃśena tattāraṃ bhavetkuṃdendusannibham // 3,9.114 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 drutasūtena vajreṇa vajraiḥ śuddharasena vā /  
 mṛtasūtena vajreṇa vajraiḥ śuddharasena vā // 3,9.115 //
 
@@ -8286,7 +8286,7 @@ uccaṭā mīnanayanā sarpākṣī raktacitrakam // 3,9.126 //
 etāsāṃ nikṣiped drāvaṃ drute mūṣāgate rase /  
 indranīlaṃ kṣipettatra dravatyeva na saṃśayaḥ // 3,9.127 //
 
-{sapphire:: => khecarī}  
+{sapphire:: ⇒ khecarī}  
 pūrvavatsvedanenaiva viḍayogena jārayet /  
 ityevaṃ triguṇaṃ jāryam indranīlaṃ krameṇa tu // 3,9.128 //
 
@@ -8818,7 +8818,7 @@ tatkhoṭaṃ ṭaṃkaṇaiḥ kācaiḥ śodhayedvai dhamandhaman // 3,12.21 /
 
 tejaḥpuñjo raso baddho bālārkasadṛśo bhavet // 3,12.22 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 tadrasaṃ sikthakenaiva veṣṭayitvā prapūjayet /  
 śatāṃśaṃ tu drute tāre krāmaṇenaiva saṃyutam // 3,12.23 //
 
@@ -9517,7 +9517,7 @@ mukhaṃ ca baṃdhanaṃ kṛtvā vedhāyāntaṃ pradāpayet /
 krāmaṇena samāyuktaṃ caṃdrārkaṃ kāṃcanaṃ bhavet /  
 sahasrāṃśena tatsatyaṃ raso'yaṃ kāmarūpakaḥ // 3,14.37 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 pūrvavat śuddhasūtasya pūrvasaṃskṛtagaṃdhakam /  
 jārayet ṣaḍguṇaṃ samyak tulāyaṃtreṇa pūrvavat // 3,14.38 //
 
@@ -9592,7 +9592,7 @@ dhametprakaṭamūṣāyāṃ yāvaddaśaguṇaṃ śanaiḥ // 3,14.59 //
 tāpyacūrṇaṃ pradātavyaṃ kiṃcitkiṃcittu vāpayet /  
 svarṇaśeṣaṃ samuddhṛtya syādidaṃ svarṇabījakam // 3,14.60 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 svarṇabījaṃ samaṃ sūte jārayedabhrasattvavat /  
 tatastena śatāṃśena madhunāktena lepayet // 3,14.61 //
 
@@ -9613,7 +9613,7 @@ mūṣāyāṃ dvaṃdvaliptāyāṃ ruddhvā tīvrāgninā dhamet // 3,14.65 //
 tatkhoṭaṃ drāvite svarṇe vāhyaṃ daśaguṇaiḥ śanaiḥ /  
 pūrvavattāpyacūrṇena svarṇabījamidaṃ param // 3,14.66 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 yatheṣṭaṃ svarṇabījaikaṃ pādāṃśaṃ jārayedrase /  
 pūrvavatkramayogena sattvabījena sārayet // 3,14.67 //
 
@@ -9623,7 +9623,7 @@ pratisārya tato jāryaṃ mukhaṃ baddhvā ca bandhayet // 3,14.68 //
 pañcāṃśaṃ daśayogena tāre vedhaṃ pradāpayet /  
 krāmaṇena samāyuktaṃ divyaṃ bhavati kāṃcanam // 3,14.69 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 nāgaṃ rasakasattvaṃ ca tāmraṃ bhāgaṃ kramottaram /  
 dhmāpitaṃ vāhayetsvarṇe ṣaḍguṇaṃ vāpayecchanaiḥ // 3,14.70 //
 
@@ -9632,7 +9632,7 @@ yathāpūrvaṃ māraṇādibaṃdhanāntaṃ ca kārayet // 3,14.71 //
 
 anena ṣaṣṭibhāgena pūrvavatkāṃcanaṃ bhavet // 3,14.72 //
 
-{candrārka => svarṇa}  
+{candrārka ⇒ svarṇa}  
 tāpyena mārayecchulbaṃ yathāgaṃdhena māritam /  
 tattāmraṃ vāhayennāge mūṣāmadhye dhaman dhaman // 3,14.73 //
 
@@ -9646,7 +9646,7 @@ pūrvavat kramayogena baṃdhanāntaṃ ca kārayet /
 krāmaṇena samāyuktaṃ sahasrāṃśena vedhayet /  
 caṃdrārkaṃ jāyate svarṇaṃ devābharaṇamuttamam // 3,14.76 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 rasakābhrakayoḥ sattvaṃ tāmracūrṇaṃ kramottaram /  
 mūṣāyāṃ dvaṃdvaliptāyāṃ ruddhvā dhmāte samuddharan // 3,14.77 //
 
@@ -9661,7 +9661,7 @@ jāraṇaṃ sāraṇaṃ caiva baṃdhanāntaṃ ca pūrvavat // 3,14.80 //
 
 kṛtvātha lakṣabhāgena tāraṃ bhavati kāṃcanam // 3,14.81 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 abhrasattvaṃ raviṃ nāgaṃ kramavṛddhyā vicūrṇayet /  
 mūṣāyāṃ dvaṃdvaliptāyāṃ ruddhvā tīvrāgninā dhamet // 3,14.82 //
 
@@ -9674,7 +9674,7 @@ yuktyā śataguṇaṃ yāvattridhānenaiva sārayet // 3,14.84 //
 sārite jāraṇaṃ kuryād baṃdhanāntaṃ ca pūrvavat /  
 ayutāṃśena tenaiva tāraṃ bhavati kāṃcanam // 3,14.85 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 athavā pūrvacūrṇaṃ tu sahasraguṇitaṃ drute /  
 svarṇe vāhyaṃ krameṇaiva tadbījaṃ jārayedrase // 3,14.86 //
 
@@ -9685,7 +9685,7 @@ saptaśṛṅkhalikāyogātsāritaṃ jārayed budhaḥ /
 mukhaṃ baddhvā rasaṃ baddhvā koṭivedhī bhavedrasaḥ /  
 krāmaṇena samāyuktaṃ caṃdrārkaṃ kāṃcanaṃ bhavet // 3,14.88 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 vimalā tālakaṃ tīkṣṇaṃ bhāgavṛddhyā vicūrṇayet /  
 mūṣāyāṃ dvaṃdvaliptāyāṃ tatkhoṭaṃ suvicūrṇayet // 3,14.89 //
 
@@ -9698,7 +9698,7 @@ tatastu tārabījena sārayetsāraṇātrayam // 3,14.91 //
 tenaiva tu śatāṃśena drutaṃ tāmraṃ tu vedhayet /  
 śaṃkhakuṃdendusaṃkāśaṃ tāraṃ bhavati śobhanam // 3,14.92 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 mṛtabaṃgaṃ tālasattvaṃ samaṃ cūrṇaṃ prakalpayet /  
 dviraṣṭaguṇitaṃ tāre vāhayettaṃ dhaman dhaman // 3,14.93 //
 
@@ -9721,7 +9721,7 @@ taccūrṇaṃ vāhayettāre yāvaddaśaguṇaṃ dhamet // 3,14.98 //
 tattāraṃ rasarājasya samaṃ jāryaṃ krameṇa vai /  
 pūrvavacca tridhā sāryaṃ śatavedhī bhavedrasaḥ // 3,14.99 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 evaṃ sattvābhrasattvaṃ ca cūrṇaṃ dvaṃdvaṃ ca pūrvavat /  
 pādāṃśaṃ tālakaṃ dattvā amlaiḥ piṣṭvā nirudhya ca // 3,14.100 //
 
@@ -9832,7 +9832,7 @@ pūrvadvaṃdvitakhoṭasya drāvitasya punaḥ punaḥ // 3,15.24 //
 
 daśavāraṃ kṛte vāpe rañjako'yaṃ rasasya ca // 3,15.25 //
 
-{lead => gold}  
+{lead ⇒ gold}  
 yavaciñcārasairbhāvyā raktavarṇā manaḥśilā /  
 viṃśavāraṃ prayatnena tena kalkena lepayet // 3,15.26 //
 
@@ -9846,7 +9846,7 @@ mūṣāgarbhe kṣipettatra pūrvanāgaṃ kṣipettataḥ /
 drutaṃ yāvatsamuddhṛtya liptvā mūṣāṃ punardhamet // 3,15.29 //
 
 ityevaṃ saptadhā dhāmyaṃ nāgaṃ svarṇanibhaṃ bhavet /  
-{tārāriṣṭa, lead, copper => gold}  
+{tārāriṣṭa, lead, copper ⇒ gold}  
 pītābhrakasya sattvaṃ tu pūrvanāgaṃ ca tatsamam // 3,15.30 //
 
 dvaṃdvitaṃ pūrvayogena hyabhiṣiktaṃ ca kārayet /  
@@ -9864,7 +9864,7 @@ sāraṇāditrayeṇāntaṃ pūrvavatkārayet kramāt // 3,15.34 //
 tārāriṣṭamahiṃ śulbaṃ yatheṣṭaikaṃ tu vedhayet /  
 sahasrāṃśena tenaiva divyaṃ bhavati kāṃcanam // 3,15.35 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 svarṇena dvaṃdvitaṃ vajraṃ pūrvavaccābhiṣekitam /  
 jārayetsamukhe sūte samāṃśam abhrasattvavat // 3,15.36 //
 
@@ -9970,7 +9970,7 @@ mardayedamlavargeṇa garbhadrāvaṇakena vā // 3,15.65 //
 taptakhalve caturyāmaṃ mūṣāyantre'tha jārayet /  
 anena kramayogena jārayettaṃ kalāguṇam // 3,15.66 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 mṛtaṃ śulbaṃ mṛtaṃ tīkṣṇaṃ svarṇe vāhyaṃ tu ṣaḍguṇam /  
 etad bījaṃ tato jāryaṃ kramād yāvaccaturguṇam // 3,15.67 //
 
@@ -9987,7 +9987,7 @@ tatastasya mukhaṃ baddhvā pūrvavad bandhayecca tam /
 krāmaṇena samāyuktaṃ koṭibhāgena vedhayet /  
 drutaṃ tāmraṃ tu taddivyaṃ bhavetsvarṇaṃ na saṃśayaḥ // 3,15.71 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 hiṃgulotthitasūtaṃ ca bhūnāgairmardayet tryaham /  
 taptakhalve tataḥ pātyam ūrdhvalagnaṃ samāharet // 3,15.72 //
 
@@ -10027,7 +10027,7 @@ athavā gaṃdhatulyaṃ tu jāryaṃ tena rasasya tu // 3,15.83 //
 
 jārayetpūrvayogena kācakūpyantare'pi vā // 3,15.84 //
 
-{copper, lead => gold}  
+{copper, lead ⇒ gold}  
 asyaiva rasarājasya samāṃśaṃ vyomasattvakam /  
 dvaṃdvitaṃ pūrvavajjāryaṃ mātrāyuktiśca pūrvavat // 3,15.85 //
 
@@ -10090,7 +10090,7 @@ pūrvavad drāvayed garbhe mūṣāyantre'tha jārayet /
 anena kramayogena drāvyaṃ jāryaṃ punaḥ punaḥ /  
 dviraṣṭaguṇitaṃ yāvad rasabījaṃ rasasya vai // 3,15.104 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 bhāgadvayaṃ śuddhatāraṃ bhāgaikaṃ śuddhahāṭakam /  
 samāvartya tu tatpatraṃ kṛtvā pūrvarasena vai // 3,15.105 //
 
@@ -10112,7 +10112,7 @@ samaṃ jāryaṃ punaḥ jāryaṃ pakvabījena vai kramāt // 3,15.110 //
 saptaśṛṃkhalikāyogānmukhaṃ ruddhvātha bandhayet /  
 krāmaṇena samāyuktaṃ koṭivedhī bhavedrasaḥ // 3,15.111 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 nāgavajjārayed baṃgaṃ ṣaṭtriṃśaguṇitaṃ kramāt /  
 pūrvavaddrāvitaṃ garbhe tārabījaṃ tu jārayet // 3,15.112 //
 
@@ -10122,7 +10122,7 @@ saptaśṛṅkhalikāyogānmukhaṃ baddhvātha bandhayet // 3,15.113 //
 krāmaṇena samāyuktaṃ tāmre vedhaṃ pradāpayet /  
 koṭibhāgena tattāraṃ bhavetkuṃdendusannibham // 3,15.114 //
 
-{silver, copper, lead => gold}  
+{silver, copper, lead ⇒ gold}  
 samukhe nirmukhe vātha sūtarāje tu jārayet /  
 dvaṃdvitaṃ vyomasatvaṃ tu yāvad aṣṭaguṇaṃ tathā // 3,15.115 //
 
@@ -10147,7 +10147,7 @@ sāraṇādikrāmaṇāntaṃ pūrvavatkārayet kramāt // 3,15.121 //
 tāre tāmre bhujaṃge vā koṭibhāgena yojayet /  
 karoti kanakaṃ divyaṃ devābharaṇamuttamam // 3,15.122 //
 
-{mercury:: dhūmavedhin; copper => gold}  
+{mercury:: dhūmavedhin; copper ⇒ gold}  
 samukhe sūtarājendre jārayedabhrasatvavat /  
 svarṇādimuṇḍaparyantam aṣṭalohaṃ pṛthak kramāt // 3,15.123 //
 
@@ -10239,7 +10239,7 @@ grasate sarvalohāni satvāni vividhāni ca /
 vajrādisarvalohāni dattāni ca mṛtāni ca /  
 guhyasūtamidaṃ khyātaṃ vakṣyate cāsya jāraṇam // 3,16.20 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 asyaiva ṣoḍaśāṃśena dattvā bhūnāgasattvakam /  
 taptakhalve dinaṃ mardyaṃ tataḥ siddhaviḍānvitam // 3,16.21 //
 
@@ -10260,7 +10260,7 @@ sāraṇaṃ jāraṇaṃ kuryānmukhaṃ baddhvā tu bandhayet // 3,16.26 //
 
 anena koṭibhāgena caṃdrārkaṃ kāṃcanaṃ bhavet // 3,16.27 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 guhyasūtaṃ suvarṇaṃ ca tulyamamlena mardayet /  
 yāvad golaṃ tu taṃ kṛtvā sāraṇāyāṃ tu madhyataḥ // 3,16.28 //
 
@@ -10288,7 +10288,7 @@ tatsāryaṃ pakvabījena yathā pūrvaṃ krameṇa vai // 3,16.35 //
 saptaśṛṅkhalikāyogānmukhaṃ baddhvātha bandhayet /  
 koṭibhāgena tenaiva tāmraṃ bhavati kāṃcanam // 3,16.36 //
 
-{candrārka => gold}  
+{candrārka ⇒ gold}  
 bhūnāgasatvasaṃtulyaṃ guhyasūtaṃ tu mardayet /  
 divyauṣadhīdravairmardyaṃ taptakhalve dinatrayam // 3,16.37 //
 
@@ -10305,7 +10305,7 @@ mardayetsvedayettadvat kuryād bandhaṃ ca pūrvavat /
 tulyena kāṃjikenaiva sārayeccātha tena vai /  
 vedhayecchatabhāgena caṃdrārkaṃ kāṃcanaṃ bhavet // 3,16.41 //
 
-{candrārka, copper, lead => gold}  
+{candrārka, copper, lead ⇒ gold}  
 raktavarṇaṃ tu vaikrāṃtaṃ suśuddhaṃ palamātrakam /  
 vyāghrīkaṃdodare pacyād dolāyāṃ hayamūtrakaiḥ // 3,16.42 //
 
@@ -10372,7 +10372,7 @@ tatrasthaṃ pakvabījena jārayetsaptaśṛṅkhalaiḥ // 3,16.62 //
 
 mukhaṃ baddhvā rasaṃ baddhvā koṭivedhī bhaved rasaḥ // 3,16.63 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 kṛṣṇavarṇaṃ tu vaikrāṃtaṃ vyāghrīkaṃdodare kṣipet /  
 aśvamūtrairdinaṃ svedyaṃ tadbhāgaikaṃ vicūrṇayet // 3,16.64 //
 
@@ -10395,7 +10395,7 @@ anena kramayogena saptadhā pācayetpuṭaiḥ /
 anena vedhayettāmraṃ drāvitaṃ śatamāṃśataḥ /  
 pūrvavat krāmaṇaṃ dattvā tāraṃ bhavati śobhanam // 3,16.70 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 śvetavarṇaṃ tu vaikrāṃtaṃ suśuddhaṃ pūrvavat kramāt /  
 raktavaikrāṃtayogena tāraṃ tenaiva mārayet // 3,16.71 //
 
@@ -10407,7 +10407,7 @@ mukhaṃ baddhvā rasaṃ baddhvā lakṣavedhī bhavedrasaḥ // 3,16.73 //
 
 drute tāmre pradātavyaṃ tattāraṃ jāyate śubham // 3,16.74 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 tāmravarṇaṃ tu vaikrāṃtaṃ śuddhahiṃgulasaṃyutam /  
 mardayedamlavargeṇa taptakhalve dinatrayam // 3,16.75 //
 
@@ -10425,7 +10425,7 @@ ruddhvā liptvā dhamed gāḍhaṃ baṃdhamāyāti niścitam // 3,16.79 //
 
 anena śatamāṃśena tāraṃ bhavati kāṃcanam // 3,16.80 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 raktavaikrāṃtasatvaṃ tu saha hemnā tu cūrṇayet /  
 dvaṃdvamelāpaliptāyāṃ mūṣāyāṃ cāndhitaṃ dhamet // 3,16.81 //
 
@@ -10437,7 +10437,7 @@ tadvacca jāraṇā kāryā mukhaṃ baddhvātha bandhayet // 3,16.83 //
 
 sahasrāṃśena tenaiva tāraṃ bhavati kāṃcanam // 3,16.84 //
 
-{silver, copper, lead => gold}  
+{silver, copper, lead ⇒ gold}  
 raktavaikrāṃtasatvaṃ ca śuddhasūtaṃ samaṃ samam /  
 mardyaṃ divyauṣadhīdrāvaistaptakhalve dinatrayam // 3,16.85 //
 
@@ -10483,7 +10483,7 @@ sahasrāṃśena tenaiva tāraṃ bhavati kāṃcanam // 3,16.97 //
 suśuddhaṃ vedhayennāgaṃ bhavedguṃjānibhaṃ ca tat /  
 nāgenānena śulbaṃ tu śatāṃśenaiva vedhayet // 3,16.98 //
 
-{lead => copper => silver => gold}  
+{lead ⇒ copper ⇒ silver ⇒ gold}  
 ṣaḍbhāgaṃ capalācūrṇaṃ tāraṃ syātsaptabhāgakam /  
 bhāgāṣṭakaṃ suvarṇaṃ ca navabhāgaṃ ca pāradam // 3,16.99 //
 
@@ -10499,7 +10499,7 @@ tenaiva tu śatāṃśena nāge vedhaṃ pradāpayet // 3,16.102 //
 tena nāgena śulbaṃ ca śatāṃśenaiva vedhayet /  
 tāmreṇa vedhayettāraṃ pūrvavatkāṃcanaṃ bhavet // 3,16.103 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 palaikaṃ śuddhasūtaṃ ca kācapātre vinikṣipet /  
 pūrvavajjāritaṃ gaṃdhaṃ kṣipettasminpalatrayam // 3,16.104 //
 
@@ -10527,7 +10527,7 @@ pūrvavanmarditaṃ ruddhvā dhamed baddho bhavedrasaḥ // 3,16.111 //
 catuḥṣaṣṭitamāṃśena datte tāramanena vai /  
 vedhayejjārayed divyaṃ kāṃcanaṃ siddhasaṃmatam // 3,16.112 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 śataniṣkaṃ śuddhasūtaṃ daśaniṣkaṃ tu gaṃdhakam /  
 kṣaṇaṃ kanyādravair mardyaṃ pātanāyaṃtragaṃ pacet // 3,16.113 //
 
@@ -10860,7 +10860,7 @@ milanti drutayaḥ sarvā mīlitā jārayettataḥ // 3,18.12 //
 drutayo mīlitā yena mūṣāṃ tenaiva lepayet /  
 tathā ca jīvayogena khyāte'yaṃ liptamūṣikā // 3,18.57 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 hemakāṃtadrutiṃ tulyāṃ melayetsamukhe rase /  
 ṣoḍaśāṃśaṃ rasātsarvaṃ liptamūṣāndhitaṃ puṭet // 3,18.58 //
 
@@ -10875,7 +10875,7 @@ tārāre tāmrasaṃyukte śatāṃśena niyojayet // 3,18.61 //
 
 krāmaṇena samāyuktaṃ divyaṃ bhavati kāṃcanam // 3,18.62 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 hemābhraśulbadrutayo dviguṇaṃ jārayedrase /  
 pūrvavatkramayogena tato raṃjakabījakam // 3,18.63 //
 
@@ -10883,7 +10883,7 @@ mūṣāyantre samaṃ jāryaṃ sārayetsāraṇātrayam /
 mukhaṃ baddhvā rasaṃ baddhvā sahasrāṃśena vedhayet /  
 tārāraṃ tāmrasaṃyuktaṃ divyaṃ bhavati kāṃcanam // 3,18.64 //
 
-{=> gold}  
+{=⟩ gold}  
 kāṃtaśulbasuvarṇānāṃ drutayaḥ samukhe rase /  
 jārayetpūrvayogena pratyekaṃ dviguṇaṃ kramāt // 3,18.65 //
 
@@ -10935,7 +10935,7 @@ tāre ca tāmrasaṃyukte krāmaṇāntaṃ niyojayet // 3,18.78 //
 jāryāḥ samā yathāpūrvaṃ tārabījena sārayet /  
 tridhā taṃ pūrvavajjāryaṃ mukhaṃ baddhvātha bandhayet // 3,18.79 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 kāṃtatārāradrutayo dviguṇāḥ samukhe rase /  
 jārayettriguṇā yāvat pakvabījena cāthavā // 3,18.80 //
 
@@ -11947,7 +11947,7 @@ karīṣāgnau dinaṃ pacyānmardyāt pūrvadravais tryaham /
 dinaṃ tadvatpuṭe pacyātpunarmardyaṃ ca pācayet /  
 jāyate bhasmasūto'yaṃ sarvakāryakarakṣamaḥ // 3,20.57 //
 
-{mukhakaraṇam; silver, copper, lead => gold}  
+{mukhakaraṇam; silver, copper, lead ⇒ gold}  
 uktānāṃ khoṭabaddhānāṃ mukhaṃ kuryāttaducyate /  
 vacā caṇḍālinīkaṃdaṃ brahmadaṇḍīyamūlakam // 3,20.58 //
 
@@ -11963,7 +11963,7 @@ mukhaṃ baddhvā niyuñjīta tāre tāmre bhujaṃgame // 3,20.61 //
 tatsarvaṃ jāyate svarṇaṃ vedho daśaguṇo mataḥ /  
 siddhayogaḥ samākhyātaḥ samyagdṛṣṭvā gurormukhāt // 3,20.62 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 sūtābhraṃ gaṃdhakaṃ śuddhaṃ tṛṇajyotoyamūlakam /  
 tatsarvaṃ mātuliṃgāmlair dinam ekaṃ samaṃ samam // 3,20.63 //
 
@@ -11972,14 +11972,14 @@ ruddhvā gajapuṭe pacyātpunarutthāpya lepayet // 3,20.64 //
 
 evaṃ puṭatraye pakvaṃ tattāmraṃ kāṃcanaṃ bhavet // 3,20.65 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 raktasnuhīpayobhiśca tāmrapatrāṇi lepayet /  
 kārayedagnitaptāni tasmin kṣīre niṣecayet // 3,20.66 //
 
 ityevaṃ saptadhā kuryāllepatāpaniṣecanam /  
 samāvartya tu tattāmraṃ divyaṃ bhavati kāṃcanam // 3,20.67 //
 
-{copper, lead, silver => gold}  
+{copper, lead, silver ⇒ gold}  
 rasakaṃ daradaṃ gaṃdhaṃ gaganaṃ kunaṭī samam /  
 āraktasnukpayobhistanmardayeddivasatrayam // 3,20.68 //
 
@@ -11991,7 +11991,7 @@ raktasnuhībhavaiḥ kṣīrai rajanīṃ mardayet tryaham /
 tena nāgasya patrāṇi praliptāni puṭe pacet /  
 punarlepyaṃ punaḥ pācyaṃ saptadhā kāṃcanaṃ bhavet // 3,20.70 //
 
-{copper => lead}  
+{copper ⇒ lead}  
 padminīpatrapuṣpābhā vijñeyā sthalapadminī /  
 bhaṅge raktaṃ sravetkṣīraṃ jñātvā tāmuddharettataḥ // 3,20.71 //
 
@@ -12009,13 +12009,13 @@ tattāraṃ padmarāgābhaṃ jāyate drāvayetpunaḥ // 3,20.74 //
 vedhyaṃ rasakasatvena pañcamāṃśena yatnataḥ /  
 tad bhavetkāṃcanaṃ divyaṃ siddhayoga udāhṛtaḥ // 3,20.75 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 raktacitrakapañcāṅgaṃ chāyāśuṣkaṃ vicūrṇayet /  
 tadvāpaṃ drutabaṃgasya ruddhvā ruddhvā trivārakam // 3,20.76 //
 
 deyaṃ tajjāyate tāraṃ śaṃkhakundendusannibham // 3,20.77 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 raktacitrakamūlaṃ tu kāṃjikaṃ śuddhapāradam /  
 kaṅguṇītailasaṃyuktaṃ sarvaṃ kalkaṃ pralepayet // 3,20.78 //
 
@@ -12028,12 +12028,12 @@ raktacitrakamūlāni bhallātatailapeṣitam // 3,20.80 //
 anena pūrvapatrāṇi praliptāni puṭe pacet /  
 evaṃ trisaptadhā kuryād divyaṃ bhavati kāñcanam // 3,20.81 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 nāginīkandasūtendraraktacitrakamūlakam /  
 piṣṭvā tenaiva patrāṇi pūrvoktāni pralepayet /  
 tadvatpacyātpuṭairevaṃ divyaṃ bhavati kāṃcanam // 3,20.82 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 jyotiṣmatībhavaistailaistāmrakumbhaṃ prapūrayet /  
 mukhaṃ ruddhvā kṣipedbhūmau pṛṣṭhe tuṣapuṭaṃ sadā // 3,20.83 //
 
@@ -12043,18 +12043,18 @@ bahistuṣapuṭe pacyāttridinaṃ taddivaniśam // 3,20.84 //
 tattāmraṃ hāṭakaṃ tulyaṃ samāvartaṃ tu kārayet /  
 kṣipte jyotiṣmatītaile sarvaṃ bhavati kāṃcanam // 3,20.85 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 kṣīrakandabhave kṣīre taptaṃ tāmraṃ niṣecayet /  
 śatavāraṃ prayatnena tattāmraṃ kāṃcanaṃ bhavet // 3,20.86 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 gaṃdhakaṃ rasakaṃ tāpyaṃ pāradaṃ raktacandanam /  
 mardyaṃ rudantikādrāvairavicchinnaṃ dinatrayam // 3,20.87 //
 
 tena tārasya patrāṇi liptvā ruddhvā puṭe pacet /  
 ityevaṃ saptadhā kuryāt divyaṃ bhavati kāṃcanam // 3,20.88 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 kṛṣṇāyā vātha pītāyā devadālyā phaladravam /  
 viṣṇukrāntādravaṃ tulyaṃ kṛtvā tenaiva mardayet // 3,20.89 //
 
@@ -12067,13 +12067,13 @@ daśāṃśaṃ tadrasaṃ kṣiptvā divyaṃ bhavati kāṃcanam // 3,20.91 //
 vasubhaṭṭarasenātha tridhā siñcet sutāpitam /  
 loṇavatsphuṭito dhāturmṛduḥ syāt sikthako yathā // 3,20.92 //
 
-{tin => silver}  
+{tin ⇒ silver}  
 devadālyā phalaṃ mūlam īśvarīphalajadravam /  
 piṣṭvā tatkalkavāpena drutaṃ baṃgaṃ dṛḍhaṃ bhavet // 3,20.93 //
 
 bhūyo bhūyas tvayaṃ vāpyastāraṃ bhavati śobhanam // 3,20.94 //
 
-{copper => gold}  
+{copper ⇒ gold}  
 kṛṣṇapakṣe caturdaśyāmaṣṭamyāṃ grahaṇe'thavā /  
 nṛkapāle śvetaguṃjāṃ vāpayecchuddhabhūmiṣu // 3,20.95 //
 
@@ -12086,7 +12086,7 @@ ekaikaṃ pūrvabījānāṃ samyagruddhvā dhamed dṛḍham // 3,20.97 //
 tattāmraṃ jāyate tāraṃ śaṃkhakundendusannibham /  
 tāraṃ tajjāyate svarṇaṃ suśuddhā baddharītikā // 3,20.98 //
 
-{copper => silver}  
+{copper ⇒ silver}  
 bhūnāgānāṃ rasairmardyaṃ śuddhaṃ tālaṃ dināvadhi /  
 tatpiṇḍaṃ haṇḍikāmadhye tālakāṃśaṃ nirodhayet // 3,20.99 //
 
@@ -12216,16 +12216,16 @@ taṃ nāgaṃ kurute rukmaṃ vāñchitārtheṣu siddhidam /
 guṭikāṃ kāmadhenuṃ tāṃ pratyahaṃ dhārayenmukhe /  
 śastrāstrairna ca bhidyeta divyadehamavāpnuyāt // 3,20.137 //
 
-{silver => gold}  
+{silver ⇒ gold}  
 śilayā mārito nāgaḥ sūtarājasamanvitaḥ /  
 rañjito gandharāgeṇa samahemnā ca sārayet /  
 tāravedhaḥ pradātavyo divyaṃ bhavati kāṃcanam // 3,20.138 //
 
-{lead => gold}  
+{lead ⇒ gold}  
 śilayā ravidugdhena nāgapatrāṇi lepayet /  
 mārayetpuṭayogena divyaṃ bhavati kāṃcanam // 3,20.139 //
 
-{sitasvarṇa => gold}  
+{sitasvarṇa ⇒ gold}  
 meṣīkṣīrāmlavargābhyāṃ daradaṃ gharmabhāvitam /  
 śatadhā tatprayogena śoṣyaṃ peṣyaṃ kharātape // 3,20.140 //
 

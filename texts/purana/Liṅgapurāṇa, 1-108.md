@@ -4432,7 +4432,7 @@ tasya tadvacanaṃ śrutvā śrutisāravidāṃ varaḥ
 
 śailādiruvāca
 
-\<Dāruvana>
+⟨Dāruvana⟩
 
 munayo dārugahane tapastepuḥ sudāruṇam  
 tuṣṭyarthaṃ devadevasya sadāratanayāgnayaḥ // 1.29.5 //
@@ -4551,7 +4551,7 @@ yuṣmābhir vikṛtākāraḥ sa eva parameśvaraḥ // 1.29.42 //
 gṛhasthaiś ca na nindyāstu sadā hyatithayo dvijāḥ  
 virūpāś ca surūpāś ca malināścāpyapaṇḍitāḥ // 1.29.43 //
 
-\<story of Sudarśana>
+⟨story of Sudarśana⟩
 
 sudarśanena muninā kālamṛtyurapi svayam  
 purā bhūmau dvijāgryeṇa jito hyatithipūjayā // 1.29.44 //
@@ -5760,7 +5760,7 @@ vyājahāra yathādṛṣṭaṃ yugadharmaṃ suvistaram // 1.39.4 //
 
 śakra uvāca
 
-\<caturyuga>
+⟨caturyuga⟩
 
 ādyaṃ kṛtayugaṃ viddhi tatastretāyugaṃ mune  
 dvāparaṃ tiṣyamityete catvārastu samāsataḥ // 1.39.5 //
@@ -21475,7 +21475,7 @@ iti śrīliṅgamahāpurāṇe pūrvabhāge 'ṣṭottaraśatatamo 'dhyāyaḥ
 
 [^36]: first puruṣa
 
-[^37]: human <-> divine time
+[^37]: human ↔ divine time
 
 [^38]: prakṛti and puruṣa
 
@@ -21497,7 +21497,7 @@ iti śrīliṅgamahāpurāṇe pūrvabhāge 'ṣṭottaraśatatamo 'dhyāyaḥ
 
 [^47]: asura:: nirukti
 
-[^48]: origin of time units (night etc.; => 218)
+[^48]: origin of time units (night etc.; ⇒ 218)
 
 [^49]: deva:: nirukti
 
@@ -21537,7 +21537,7 @@ iti śrīliṅgamahāpurāṇe pūrvabhāge 'ṣṭottaraśatatamo 'dhyāyaḥ
 
 [^67]: Śiva burns Tripura
 
-[^68]: deity => liṅga
+[^68]: deity ⇒ liṅga
 
 [^69]: types of liṅgas acc. to material
 
@@ -21553,7 +21553,7 @@ iti śrīliṅgamahāpurāṇe pūrvabhāge 'ṣṭottaraśatatamo 'dhyāyaḥ
 
 [^75]: material for a liṅga
 
-[^76]: flower => deity
+[^76]: flower ⇒ deity
 
 [^77]: pralaya and sṛṣṭi
 

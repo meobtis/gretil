@@ -172,7 +172,7 @@ tatra kartari #37 ṣaṣṭhī vā, nityaṃ karmaṇi kīrtitā //
 
 SP 'annasya pāko maitrasya, devadattena vā', yathā #38 /
 
-(SPS:) "annasya" karmabhūtasya / evaṃ yuḍādayo vicāraṇīyāḥ. pūrvam akarmakasya nirūpaṇāvasare saty api, karmaṣaṣṭhīprasaṅgenākarmakasya karmābhāvāt sakarmakaṃ nirṇīya \</> #39 paścād akarmakaṃ nirūpayati //
+(SPS:) "annasya" karmabhūtasya / evaṃ yuḍādayo vicāraṇīyāḥ. pūrvam akarmakasya nirūpaṇāvasare saty api, karmaṣaṣṭhīprasaṅgenākarmakasya karmābhāvāt sakarmakaṃ nirṇīya ⟨/⟩ #39 paścād akarmakaṃ nirūpayati //
 
 SP akarmakāj #40 jñeyam evam #41, 'bhāvo maitrasya, tena vā' //
 

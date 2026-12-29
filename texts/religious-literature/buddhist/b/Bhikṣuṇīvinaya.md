@@ -806,7 +806,7 @@ apaviddhā mṛtā śenti śmaśāne bahubhīṣaṇe || [10] ||
 yatra gṛdhrā śṛgālāś ca kākolūkās tathā vṛkāḥ |  
 aṅgamaṅgāni khādanti śmaśāne bahubhīṣaṇe || [11] ||
 
-yatra gṛdhrā śṛgālāś ca kākolūkās tathā vṛkāḥ> |  
+yatra gṛdhrā śṛgālāś ca kākolūkās tathā vṛkāḥ⟩ |  
 astrān ādāya gacchanti śmaśāne kiṃ kariṣyatha || [12] ||
 
 yatra asthīni dṛśyante vikṣiptāni diśodiśaṃ |  

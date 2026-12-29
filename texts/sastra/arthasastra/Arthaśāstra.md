@@ -4460,7 +4460,7 @@ ucitas tasya tena^eva dāya.dharmaṃ prakalpayet //E // 03.7.40 //
 
 03.8.13 sarva.vāstukayoḥ prākṣiptakayor vā śālayoḥ kiṣkur antarikā tripadī vā //
 
-03.8.14 tayoś catur.aṅgulaṃ nīpra.antaram\<nīvra.antaram?> samārūḍhakaṃ vā //
+03.8.14 tayoś catur.aṅgulaṃ nīpra.antaram⟨nīvra.antaram?⟩ samārūḍhakaṃ vā //
 
 03.8.15 kiṣku.mātram āṇi.dvāram antarikāyāṃ khaṇḍa.phulla.artham asampātaṃ kārayet //
 
@@ -5859,7 +5859,7 @@ yājana.adhyāpanād yaunāt taiś ca^anyo^api samācaran //E // 04.7.28 //
 
 04.8.02 tāṃś ca^apadeśaiḥ pratisamānayet //
 
-04.8.03 tataḥ pūrvasya^ahnaḥ pracāraṃ rātrau nivāsaṃ ca\<cā> grahaṇād ity anuyuñjīta //
+04.8.03 tataḥ pūrvasya^ahnaḥ pracāraṃ rātrau nivāsaṃ ca⟨cā⟩ grahaṇād ity anuyuñjīta //
 
 04.8.04 tasya^apasāra.pratisaṃdhāne śuddhaḥ syāt, anyathā karma.prāptaḥ //
 
@@ -9315,7 +9315,7 @@ arthair arthā prabadhyante gajāḥ prajigajair iva //E // 09.4.27 //
 pūrvāṃ pūrvāṃ vijānīyāl laghvīm āpadam āpadām /  
 utthitāṃ balavadbhyo vā gurvīṃ laghvīṃ viparyaye //E // 09.5.32 //
 
-(dūṣya.śatru.samyuktāh <āpadah>)
+(dūṣya.śatru.samyuktāh ⟨āpadah⟩)
 
 09.6.01 dūṣyebhyaḥ śatrubhyaś ca dvividhā śuddhā //
 
@@ -9464,7 +9464,7 @@ utthitāṃ balavadbhyo vā gurvīṃ laghvīṃ viparyaye //E // 09.5.32 //
 vītaṃsa.gilavac ca^arīn yogair ācaritaiḥ śaṭhaḥ /  
 ghātayet para.miśrāyāṃ viśvāsena^āmiṣeṇa ca //E // 09.6.73 //
 
-(artha.anartha.samśaya.yuktāh <āpadah> - tāsām upāya.vikalpajāh siddhayah)
+(artha.anartha.samśaya.yuktāh ⟨āpadah⟩ - tāsām upāya.vikalpajāh siddhayah)
 
 09.7.01 kāma.ādir utsekaḥ svāḥ prakṛtīḥ kopayati, apanayo bāhyāḥ //
 
@@ -9626,7 +9626,7 @@ ghātayet para.miśrāyāṃ viśvāsena^āmiṣeṇa ca //E // 09.6.73 //
 
 09.7.80 teṣām ekena^upāyena siddhir eka.siddhiḥ, dvābhyāṃ dvi.siddhiḥ, tribhis tri.siddhiḥ, caturbhiś catuḥ.siddhir iti //
 
-09.7.81 dharma.mūlatvāt kāma.phalatvāc ca^arthasya dharma.artha.kāma.anubandhā yā^arthasya siddhiḥ sā sarva.artha.siddhiḥ // \<iti siddhayah>
+09.7.81 dharma.mūlatvāt kāma.phalatvāc ca^arthasya dharma.artha.kāma.anubandhā yā^arthasya siddhiḥ sā sarva.artha.siddhiḥ // ⟨iti siddhayah⟩
 
 09.7.82 daivād agnir udakaṃ vyādhiḥ pramāro vidravo durbhikṣam āsurī sṛṣṭir ity āpadaḥ //
 
@@ -10350,7 +10350,7 @@ rakṣet sva.dehaṃ na dhanaṃ kā hy anitye dhane dayā //E // 12.1.32 //
 antaḥ.pura.pura.dvāraṃ dravya.dhānya.parigrahān /  
 daheyus tāṃś ca hanyur vā brūyur asya^ārta.vādinaḥ //E // 12.2.33 //
 
-(senā.mukhya.vadhah\<dvitīyo bhāgah> - maṇḍala.protsāhanam)
+(senā.mukhya.vadhah⟨dvitīyo bhāgah⟩ - maṇḍala.protsāhanam)
 
 12.3.01 rājño rāja.vallabhānāṃ ca^āsannāḥ sattriṇaḥ patty.aśva.ratha.dvipa.mukhyānāṃ "rājā kruddhaḥ" iti suhṛd.viśvāsena mitra.sthānīyeṣu kathayeyuḥ //
 
@@ -10498,7 +10498,7 @@ amitram atisaṃdadhyāt saktam uktāsu bhūmiṣu //E // 12.4.29 //
 
 12.5.20 madhye bhittvā dhūmam udakaṃ vā prayacchet //
 
-12.5.21 prativihita.durgo vā mūle dāyād\<am> kṛtvā pratilomām asya diśaṃ gacchet, yato vā mitrair bandhubhir āṭavikair vā saṃsṛjyeta parasya^amitrair dūṣyair vā mahadbhiḥ, yato vā gato^asya mitrair viyogaṃ kuryāt pārṣṇiṃ vā gṛhṇīyāt rājyaṃ vā^asya hārayet vīvadha.āsāra.prasārān vā vārayet, yato vā śaknuyād ākṣikavad apakṣepeṇa^asya prahartum, yato vā svaṃ rājyaṃ trāyeta mūlasya^upacayaṃ vā kuryāt //
+12.5.21 prativihita.durgo vā mūle dāyād⟨am⟩ kṛtvā pratilomām asya diśaṃ gacchet, yato vā mitrair bandhubhir āṭavikair vā saṃsṛjyeta parasya^amitrair dūṣyair vā mahadbhiḥ, yato vā gato^asya mitrair viyogaṃ kuryāt pārṣṇiṃ vā gṛhṇīyāt rājyaṃ vā^asya hārayet vīvadha.āsāra.prasārān vā vārayet, yato vā śaknuyād ākṣikavad apakṣepeṇa^asya prahartum, yato vā svaṃ rājyaṃ trāyeta mūlasya^upacayaṃ vā kuryāt //
 
 12.5.22 yataḥ saṃdhim abhipretaṃ labheta tato vā gacchet //
 

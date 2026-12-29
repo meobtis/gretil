@@ -6651,7 +6651,7 @@ yan nayena virudhyate |
 īśvarasya vimuktasya  
 kārpaṇyam uta bandhanam || [BhP 3.7.9]
 
-yayā viśva-sṛṣṭy-ādikaṃ bhavati seyaṃ bhagavato'cintya-svarūpa-śakter māyākhyā śaktiḥ | yad yā ca nayena tarkeṇa virudhyate tarkātītatayā seyam apy acintyety arthaḥ | yadyapy evaṃ dvayor apy acintyatvaṃ tathāpi bhagavato m>ayety anena vyaktatvāt svarūpa-śakter antaraṅgatvād bahiraṅgāyā māyāyā guṇaiḥ sattvādibhis tat-kāryaiḥ sthāpanādi-līlābhiś ca nāsau spṛśata ity arthaḥ | tantreṇa cāyam arthaḥ | yad yayā māyayā yena bhagavatā saha na virudhyate nāsau virodha-viṣayīkriyata iti ca evam eva ṣaṣṭhe navamādhyāye - duravabodha iva tavāyam ity [BhP 6.9.34] ādinā gadyena tasya saguṇa-kartṛtvaṃ virudhya punar atha tatrabhavān iti [BhP 6.9.35] gadyenāntaryāmitayā guṇa-visarga-patitatvena jīvavad bhoktṛtva-yogaṃ sambhāvya, na hi virodha ubhayam ity [BhP 6.9.36] ādi gadyena tatra tatrāvitarkya-śaktitvam eva ca siddhānte yojitam |
+yayā viśva-sṛṣṭy-ādikaṃ bhavati seyaṃ bhagavato'cintya-svarūpa-śakter māyākhyā śaktiḥ | yad yā ca nayena tarkeṇa virudhyate tarkātītatayā seyam apy acintyety arthaḥ | yadyapy evaṃ dvayor apy acintyatvaṃ tathāpi bhagavato m⟩ayety anena vyaktatvāt svarūpa-śakter antaraṅgatvād bahiraṅgāyā māyāyā guṇaiḥ sattvādibhis tat-kāryaiḥ sthāpanādi-līlābhiś ca nāsau spṛśata ity arthaḥ | tantreṇa cāyam arthaḥ | yad yayā māyayā yena bhagavatā saha na virudhyate nāsau virodha-viṣayīkriyata iti ca evam eva ṣaṣṭhe navamādhyāye - duravabodha iva tavāyam ity [BhP 6.9.34] ādinā gadyena tasya saguṇa-kartṛtvaṃ virudhya punar atha tatrabhavān iti [BhP 6.9.35] gadyenāntaryāmitayā guṇa-visarga-patitatvena jīvavad bhoktṛtva-yogaṃ sambhāvya, na hi virodha ubhayam ity [BhP 6.9.36] ādi gadyena tatra tatrāvitarkya-śaktitvam eva ca siddhānte yojitam |
 
 tatra svarūpa-śakter avitarkyatvaṃ bhagavatīty ādibhir viśeṣaṇair māyāyāś cātma-māyām ity anena darśitam | tatra svarūpa-dvayābhāvād ity asya tathāpy acintya-śaktyā tat-kartṛtvaṃ tad-antaḥpātitvaṃ ca vidyate ity arthaḥ | sama-viṣama-matīnām iti [BhP 6.9.37] tu gadyaṃ tathāpy uccāvaca-buddhīnāṃ tathā sphurasīti pratipatty-arthaṃ jñeyam | duravabodha iveti prāktana-gadye tv aśarīra iti śarīra-ceṣṭāṃ vinā aśaraṇa iti bhūmy-ādy-āśrayaṃ vinā ity arthaḥ |
 
@@ -13811,7 +13811,7 @@ aghaṃ dhunvanti kārtsnyena nīhāram iva bhāskaraḥ || [BhP 6.1.15]
 
 ṭīkā ca - kecid ity anenaivambhūtā bhakti-prādhānā viralā iti darśayati | kevalayā tapa-ādi-nirapekṣayā vāsudeva-pārāyaṇā iti nādhikāri-viśeṣaṇam etat kintu anyeṣām aśraddhayā tatra pravṛtter arthāt teṣv eva paryavasānād anuvāda-mātram ity eṣā |
 
-atra bhāskaro'pi kevalena svaraśminā sva-sv>avata eva nīhāraṃ niḥśeṣaṃ dhunoti | na tad arthaṃ prayatnatas tathā vāsudeva-parāyaṇā api bhaktyeti jñeyam |
+atra bhāskaro'pi kevalena svaraśminā sva-sv⟩avata eva nīhāraṃ niḥśeṣaṃ dhunoti | na tad arthaṃ prayatnatas tathā vāsudeva-parāyaṇā api bhaktyeti jñeyam |
 
 [127]
 

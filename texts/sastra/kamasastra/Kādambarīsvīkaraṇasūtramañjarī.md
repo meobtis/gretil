@@ -24,7 +24,7 @@ Kādambarīsvīkaraṇasūtramañjarī
 
 ananyajasaptatantau anutarṣasvīkaraṇasyātyāvaśyakatvāt // 1
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* idānīm ātmabhuvā kriyamāṇe saptatantau tatsādhanatvenānirvacanīyasukhodbodhahetutvena vāruṇīprāśanam anudarśayati ananyajasaptatantāv iti || 1.1
 
@@ -38,7 +38,7 @@ ananyajasaptatantau anutarṣasvīkaraṇasyātyāvaśyakatvāt // 1
 
 ratyānandasyodbodhe anirvacanīyānandasya kāraṇabhūtatvāt // 2
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* ratyānandasyeti || 2.1
 
@@ -50,7 +50,7 @@ ratyānandasyodbodhe anirvacanīyānandasya kāraṇabhūtatvāt // 2
 
 udañjyabhyutthāne pracetasaḥ kanyāyāḥ svīkaraṇasya paramakāraṇatvam // 3
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* udañjyabhyutthāne iti || 3.1
 
@@ -62,7 +62,7 @@ udañjyabhyutthāne pracetasaḥ kanyāyāḥ svīkaraṇasya paramakāraṇatva
 
 prayojyaprādhānyakartṛtvābhāve ratitantraṃ vidhātum aśakyatvāt // 4
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* prayojyaprādhānye iti || 4.1
 
@@ -76,7 +76,7 @@ prayojyaprādhānyakartṛtvābhāve ratitantraṃ vidhātum aśakyatvāt // 4
 
 prayojye narmavyāpāravistāre abhyutthānaviśiṣṭodañjyabhāve sarvāṅgīṇavyāpāropalakṣitaṃ ratitantraṃ kartum adhikārābhāvāt // 5
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* prayojye narmavyāpāravistāre iti || 5.1
 
@@ -90,7 +90,7 @@ prayojye narmavyāpāravistāre abhyutthānaviśiṣṭodañjyabhāve sarvāṅg
 
 ratitantravilāse anirvacanīyarasotpattau sīdhusaṃgrahaṇasya paramakāraṇatvam // 6
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* ratitantravilāse iti || 6.1
 
@@ -100,7 +100,7 @@ ratitantravilāse anirvacanīyarasotpattau sīdhusaṃgrahaṇasya paramakāra�
 
 lalitavibhramabandhavilāse puṣkarādhipater ātmajāyāḥ naisargikasvabhāvaḥ // 7
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* lalitavibhramabandheti || 7.1
 
@@ -116,7 +116,7 @@ lalitavibhramabandhavilāse puṣkarādhipater ātmajāyāḥ naisargikasvabhāv
 
 upaśyāmayā saha madhuvāra udañjidhārṣṭye prayojakaḥ // 8
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* upaśyāmayeti || 8.1
 
@@ -130,7 +130,7 @@ upaśyāmayā saha madhuvāra udañjidhārṣṭye prayojakaḥ // 8
 
 śyāmayā saha nirveśanaṃ yāmadvayasopalakṣitadiṣṭāvadhiretaḥstambhane paramakāraṇam // 9
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* śyāmayā saheti || 9.1
 
@@ -140,7 +140,7 @@ upaśyāmayā saha madhuvāra udañjidhārṣṭye prayojakaḥ // 8
 
 nistanūruhavarāṅgasambhede yoṣāyā anuprāśanasyātyāvaśyakatvāt // 10
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* nistanūruhavarāṅga iti || 10.1
 
@@ -150,7 +150,7 @@ nistanūruhavarāṅgasambhede yoṣāyā anuprāśanasyātyāvaśyakatvāt // 1
 
 kriyamāṇe 'nuprāśane nirbhedavyathā nānubhūyate // 11
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* kriyamāṇe 'nuprāśana iti || 11.1
 
@@ -160,7 +160,7 @@ kriyamāṇe 'nuprāśane nirbhedavyathā nānubhūyate // 11
 
 uttarasmin ghasre asaṃbheditam iva varāṅgaṃ paridṛśyate // 12
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* uttarasmin ghasre iti || 12.1
 
@@ -170,7 +170,7 @@ uttarasmin ghasre asaṃbheditam iva varāṅgaṃ paridṛśyate // 12
 
 kriyamāṇe narmavyāpāre udañjer dhārṣṭyasya phalegrahiḥ paridṛśyate // 13
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* kriyamāṇe narmavyāpāra iti || 13.1
 
@@ -186,7 +186,7 @@ kriyamāṇe narmavyāpāre udañjer dhārṣṭyasya phalegrahiḥ paridṛśya
 
 upaśyāmayā saha vyānatādibandhe samupasthitau pāśina ātmajāyāḥ svīkaraṇe anirvacanīyasukhānubhave hetuḥ kāraṇatvam // 14
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* upaśyāmayā saheti || 14.1
 
@@ -198,13 +198,13 @@ aprāptayauvanābhiḥ saha samprayoge aṇumātraprāśanena caritārthatvāt /
 
 aprāptayauvanābhiḥ saheti // 16
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* idānīm utkaṭayauvanāvasthāyām aireyaprāśanaṃ ratitantravilāse upadiśyate netarāvasthāyām upayogābhāvād anadhikāritvād ity ālocya dvitīyāvasthāyām atyāvaśyakatvam iti paurastyasūtreṇānudarśayati || 16.1]
 
 tīyapratyayasya prakṛtibhūtāyām avasthāyāṃ kaśyasvīkaraṇasyātyāvaśyakatvaṃ sati pūrvarūpasaṃyoge // 17
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* tīyapratyayasya prakṛtibhūtāyām iti || 17.1
 
@@ -216,7 +216,7 @@ tīyapratyayasya prakṛtibhūtāyām avasthāyāṃ kaśyasvīkaraṇasyātyāv
 
 taditarāvasthāyāṃ tu nādhikārakatvam // 18
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* taditarāvasthāyām iti || 18.1
 
@@ -226,7 +226,7 @@ taditarāvasthāyāṃ tu nādhikārakatvam // 18
 
 ekatra parijñānābhāvāt // 19
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* ekatra parijñānābhāvād iti || 19.1
 
@@ -234,7 +234,7 @@ ekatra parijñānābhāvāt // 19
 
 itaratra pāñcabhautikāvayavānāṃ kṣīṇataratvāc ca // 20
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* itaratreti || 20.1
 
@@ -246,7 +246,7 @@ itaratra pāñcabhautikāvayavānāṃ kṣīṇataratvāc ca // 20
 
 haripriyāvatāṃ janānām etac chākheṇānuvartanam atyāvaśyakam // 21
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* haripriyāvatāṃ janānām iti || 21.1
 
@@ -254,7 +254,7 @@ haripriyāvatāṃ janānām etac chākheṇānuvartanam atyāvaśyakam // 21
 
 taditareṣām etacchākhe pravṛttir na vidhīyate // 22
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* taditareṣām iti || 22.1
 
@@ -264,7 +264,7 @@ taditareṣām etacchākhe pravṛttir na vidhīyate // 22
 
 pāriśeṣyāj jaladhisambhavayā yukteṣv etac chāstrasya pravṛttiḥ // 23
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* pāriśeṣyād iti || 23.1
 
@@ -274,7 +274,7 @@ pāriśeṣyāj jaladhisambhavayā yukteṣv etac chāstrasya pravṛttiḥ // 2
 
 gotrāpatyaghasre anutarṣasvīkaraṇasyātyāvaśyakatvam iti mārkaṇḍeyādiḥ // 24
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* gotrāpatyaghasreṣv iti || 24.1
 
@@ -284,7 +284,7 @@ gotrāpatyaghasre anutarṣasvīkaraṇasyātyāvaśyakatvam iti mārkaṇḍey�
 
 kāvyaghasreṣv atyāvaśyakatamam iti surathavaiśyau // 25
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* kāvyaghasreṣv iti || 25.1
 
@@ -298,7 +298,7 @@ vākyadvayasya śaktyupāsanāvatāṃ viniyogāt // 26
 
 taditareṣāṃ yathākālopadeśaḥ // 27
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* vākyadvayasyeti || 27.1
 
@@ -308,7 +308,7 @@ taditareṣāṃ yathākālopadeśaḥ // 27
 
 dvitīyavarṇe sārvakālikam abhyanujñānam // 28
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* dvitīyavarṇe iti || 28.1
 
@@ -320,7 +320,7 @@ dvitīyavarṇe sārvakālikam abhyanujñānam // 28
 
 yāgahetunā prathamavarṇasya yathāvācanikābhyanujñānam // 29
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* yāgahetuneti || 29.1
 
@@ -334,7 +334,7 @@ yāgahetunā prathamavarṇasya yathāvācanikābhyanujñānam // 29
 
 khaṇḍamaṇḍalādhipatyādīnām indirāvatāṃ janānām api sīdhugrahaṇasya vilāsaḥ sārvakālikaḥ // 30
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* khaṇḍamaṇḍalādhipatyādīnām iti || 30.1
 
@@ -344,7 +344,7 @@ khaṇḍamaṇḍalādhipatyādīnām indirāvatāṃ janānām api sīdhugraha
 
 svakīyapriyasāhacaryeṇa yuvatīnām abhyanujñānam // 31
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* svakīyapriyasāhacaryeṇeti || 31.1
 
@@ -354,7 +354,7 @@ svakīyapriyasāhacaryeṇa yuvatīnām abhyanujñānam // 31
 
 tatrāpy ananyajamakheṣv eva netaratra vidhānam // 32
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* tatrāpi ananyajamakheṣv eveti || 32.1
 
@@ -364,7 +364,7 @@ tatrāpy ananyajamakheṣv eva netaratra vidhānam // 32
 
 yoṣāyāḥ āsyapadmena prāśanaṃ bhāṣāyāḥ prabodhe avyabhicaritakāraṇam // 33
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* yoṣāyāḥ āsyapadmeneti || 33.1
 
@@ -376,7 +376,7 @@ yoṣāyāḥ āsyapadmena prāśanaṃ bhāṣāyāḥ prabodhe avyabhicaritak�
 
 śyāmāyā āsyasahasrapattrād anuprāśanam aparokṣānubhavena mūlaprakṛteḥ svarūpasyānudarśanam // 34
 
-\* [\<Kommentar zur Kādambarīsvīkaraṇasūtramañjarī>
+\* [⟨Kommentar zur Kādambarīsvīkaraṇasūtramañjarī⟩
 
 \* śyāmāyā āsyasahasrapattrād iti || 34.1
 

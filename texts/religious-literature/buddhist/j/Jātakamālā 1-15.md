@@ -2132,7 +2132,7 @@ ataś ca tasyā unmādayantīty eva bāndhavā nāma cakruḥ // atha tasyāḥ 
 tadānanodvīkṣaṇaniścalākṣā manobhuvā saṃhriyamāṇadhairyāḥ /  
 anīśvarā locanamānasānām āsur madeneva viluptasaṃjñāḥ // 13.5 //
 
-yadā ca naiva śaknuvanti sma pratisaṃkhyānadhīranibhṛtam avasthātuṃ kuta eva bhoktum athaiṣāṃ cakṣuṣpathād utsārya svāṃ duhitaraṃ sa gṛhapatiḥ svayam eva brāhmaṇān pariveṣya visarjayām āsa // atha teṣāṃ buddhir abhavat \</> kṛtyārūpam iva khalv idam atimanoharam asyā dārikāyā rūpacāturyaṃ yato naināṃ rājā draṣṭum apy arhati kutaḥ punaḥ patnītvaṃ gamayitum / anayā hi rūpaśobhayā niyatam asyonmāditahṛdayasya dharmārthakāryapravṛtter visrasyamānotsāhasya rājakāryakālātikramāḥ prajānāṃ hitasukhodayapatham upapīḍayantaḥ parābhavāya syuḥ /
+yadā ca naiva śaknuvanti sma pratisaṃkhyānadhīranibhṛtam avasthātuṃ kuta eva bhoktum athaiṣāṃ cakṣuṣpathād utsārya svāṃ duhitaraṃ sa gṛhapatiḥ svayam eva brāhmaṇān pariveṣya visarjayām āsa // atha teṣāṃ buddhir abhavat ⟨/⟩ kṛtyārūpam iva khalv idam atimanoharam asyā dārikāyā rūpacāturyaṃ yato naināṃ rājā draṣṭum apy arhati kutaḥ punaḥ patnītvaṃ gamayitum / anayā hi rūpaśobhayā niyatam asyonmāditahṛdayasya dharmārthakāryapravṛtter visrasyamānotsāhasya rājakāryakālātikramāḥ prajānāṃ hitasukhodayapatham upapīḍayantaḥ parābhavāya syuḥ /
 
 iyaṃ hi saṃdarśanamātrakeṇa kuryān munīnām api siddhivighnam /  
 prāg eva bhāvārpitadṛṣṭidṛṣṭer yūnaḥ kṣitīśasya sukhe sthitasya // 13.6 //
@@ -2406,7 +2406,7 @@ atha sa mahātmā tena tasya vaṇigjanasya vyasanopanipātena paridahyamānah�
 atidūram upetāḥ smaḥ duḥkham asmān nivartitum /  
 paryanta iva lokasya nalamāly eṣa sāgaraḥ // 14.21 //
 
-tac chrutvā te vāṇijakā viṣādoparudhyamānamanaso visrasyamānagātrotsāhā niśvasitamātraparāyaṇās tatraiva niṣeduḥ / vyatītya tam api samudraṃ sāyāhnasamaye vilambamānamandaraśmimaṇḍale salilanidhim iva praveṣṭukāme divasakare samudvartamānasyeva salilanidher aśanīnām iva ca saṃpatatāṃ veṇuvanānām iva cāgniparigatānāṃ visphuṭatāṃ tumulam atibhīṣaṇaṃ śrutihṛdayavidāraṇaṃ samudradhvanim aśrauṣuḥ / śrutvā ca saṃtrāsavaśagāḥ sphuranmanasaḥ sahasaivotthāya samantato 'nuvilokayanto dadṛśuḥ prapāta iva śvabhra iva ca mahāntaṃ tam udakaughaṃ nipatantam \</> dṛṣṭvā ca paramabhayavihvalāḥ supāragam upetyocuḥ /
+tac chrutvā te vāṇijakā viṣādoparudhyamānamanaso visrasyamānagātrotsāhā niśvasitamātraparāyaṇās tatraiva niṣeduḥ / vyatītya tam api samudraṃ sāyāhnasamaye vilambamānamandaraśmimaṇḍale salilanidhim iva praveṣṭukāme divasakare samudvartamānasyeva salilanidher aśanīnām iva ca saṃpatatāṃ veṇuvanānām iva cāgniparigatānāṃ visphuṭatāṃ tumulam atibhīṣaṇaṃ śrutihṛdayavidāraṇaṃ samudradhvanim aśrauṣuḥ / śrutvā ca saṃtrāsavaśagāḥ sphuranmanasaḥ sahasaivotthāya samantato 'nuvilokayanto dadṛśuḥ prapāta iva śvabhra iva ca mahāntaṃ tam udakaughaṃ nipatantam ⟨/⟩ dṛṣṭvā ca paramabhayavihvalāḥ supāragam upetyocuḥ /
 
 nirbhindann iva naḥ śrutīḥ pratibhayaś cetāṃsi mathnann iva kruddhasyeva saritpater dhvanir ayaṃ dūrād api śrūyate /  
 bhīme śvabhra ivāgrataś ca nipataty etat samagraṃ jalaṃ tat ko 'sāv udadhiḥ kim atra ca paraṃ kṛtyaṃ bhavān manyate // 14.22 //

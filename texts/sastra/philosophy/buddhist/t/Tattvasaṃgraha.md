@@ -69,7 +69,7 @@ This is not a running text of the verses but a grammatical analysis of them by T
 
 7\. (pradhānāt, 5th s.)(kevalāt, 5th s.)(eva\*)(pracitāt, 5th s.)(a-śeṣa-)(śakti-)(bhedāḥ, m. 1st pl.)(kārya-)(pravarttante, pra√vṛt Pr. III p. pl.), (bhāvataḥ\* [-tas suff.])(rūpāḥ, 1st pl.)(tat-)
 
-8\. (yadi\*)(kāryam, n. 1st s.)(bhavet √bhū Opt.)(a-sat, n. 1st s.)(śaktitaḥ\* [-tas suff.])(ātmani, n. 7th s.)(kāraṇa-)(na\*)(eva\*)(śakyeta √śak pass. Opt. III p. s.)(kartum\*)(nairūpyāt, 5th s.)(-vat\*)(viyat-abja- [ap-ja > \`born in the water' = lotus])
+8\. (yadi\*)(kāryam, n. 1st s.)(bhavet √bhū Opt.)(a-sat, n. 1st s.)(śaktitaḥ\* [-tas suff.])(ātmani, n. 7th s.)(kāraṇa-)(na\*)(eva\*)(śakyeta √śak pass. Opt. III p. s.)(kartum\*)(nairūpyāt, 5th s.)(-vat\*)(viyat-abja- [ap-ja ⟩ \`born in the water' = lotus])
 
 9\. (ca\*)(kasmāt, 5th s.)(gṛhṇanti √grah Pr. III p. pl.)(eva\*)(niyatāni, 2nd pl.)(upādānāni, n. 2nd pl.)(bhedataḥ\* [-tas suff.])(śāli-bīja-)(ādi-)(tu\*)(na\*)(param, 2nd s.)(loc. abs.)(a-sattve, 7th s.)(tulye, 7th s.)
 
@@ -77,7 +77,7 @@ This is not a running text of the verses but a grammatical analysis of them by T
 
 11\. (śaktīnām, 6th pl.)(eṣām, 6th pl.)(niyamāt, 5th s.)(na\*)(evam\*)(iti\*)(an-uttaram, 1st s.)(yataḥ\*)(śaktāḥ, 1st pl.)(hetavaḥ, m. 1st pl.)(kurvanti √kṛ Pr. III p. pl.)(eva\*)(kāryam, 2nd s.)(śakyam, 2nd s.)."
 
-12\. (a-)(atiśayam, n. 1st s.)(kārya-)(nīrūpam [> nir-rūpam])(ca\*)(a-vikāri, n. 1st s.)(katham\* nu\*)(tat, n. 1st s.)(kriyeta √kṛ pass. Opt.)(taiḥ, 3rd pl.)(vikṛtau, 7th s.)(āpteḥ, 6th s.)(hāni-)(ātma-)
+12\. (a-)(atiśayam, n. 1st s.)(kārya-)(nīrūpam [⟩ nir-rūpam])(ca\*)(a-vikāri, n. 1st s.)(katham\* nu\*)(tat, n. 1st s.)(kriyeta √kṛ pass. Opt.)(taiḥ, 3rd pl.)(vikṛtau, 7th s.)(āpteḥ, 6th s.)(hāni-)(ātma-)
 
 13\. (ca\*)(evam\*)(kāryasya, 6th s.)(a-yogāt, 5th s.)(kim\*)(kurvat, 1st s.)(bhavet √bhū Opt.)(kāraṇam, n. 1st s.)(tataḥ\*)(kāraṇa-)(bhāvaḥ)(api\*)(ādeḥ, 6th s.)(bīja-)
 
@@ -393,7 +393,7 @@ This is not a running text of the verses but a grammatical analysis of them by T
 
 184\. (ca\*)(ayam, m. 1st s.)(jīvat, m. 1st s.)(dehaḥ)(bhavet √bhū Opt. III p. s.)(viyuktaḥ)(prāṇa-)(ādibhiḥ, m. 3r pl.)(nairātmyāt, n. 5th s.)(-vat\*)(ghaṭa-)(tasmāt, n. 5th s.)(asya, m. 6th s.)(na\*)(eva\*)(asti √as Pr. III p. s.)(nirātmatā, f.)
 
-185\. (sarvam, n. 1st s.)(uttara-)(vijñānam, n. 1st s.)(vedyate √vid caus. pass.)(eva\*)(vedakena, m. 3rd s.)(jāta-)(ādya-vijñāna- [b.v. cpd.])(sadyas\*)(-tvāt, n. 5th s.)(maj>mat-)(jñāna-)(-vat\*)(ādya-)(tat-)
+185\. (sarvam, n. 1st s.)(uttara-)(vijñānam, n. 1st s.)(vedyate √vid caus. pass.)(eva\*)(vedakena, m. 3rd s.)(jāta-)(ādya-vijñāna- [b.v. cpd.])(sadyas\*)(-tvāt, n. 5th s.)(maj⟩mat-)(jñāna-)(-vat\*)(ādya-)(tat-)
 
 186\. (api\*)(nivartti, n. 1st s.)(deśa-)(dūra-)(yuktam, n. 1st s.)(madīyena, n. 3rd s.)(ātmanā, n. 3rd s.)(-mattvāt, 5th s.)(mūrtti-)(ādi-)(kṣiti-)(-vat\*)(asmadīya-)(śarīra-)
 
@@ -407,11 +407,11 @@ This is not a running text of the verses but a grammatical analysis of them by T
 
 191\. (yadi\*)(pra-sādhyate √sādh caus. pass. Pr. III p. s.)(icchā)(ādeḥ, m. 6th s.)(samāśritatvam, n. 1st s.)(kvacit\*)(cet\*)(tatra\*)(parikalpyate √kḷp pass.)(āśrayaḥ)(mātram, n. 2nd s.)(kāraṇa-)
 
-192\. (iṣṭa-siddhiḥ, f.)(cet\*)(tu\*)(tava, 6th s.)(mataḥ)(ādhāraḥ, container)(āśrayaḥ)(tad- >desire, etc.)(kalpanā, f.)(ādhāra-)(gati-śūnyā, f. 1st s.)(niṣ-phalā, f.)
+192\. (iṣṭa-siddhiḥ, f.)(cet\*)(tu\*)(tava, 6th s.)(mataḥ)(ādhāraḥ, container)(āśrayaḥ)(tad- ⟩desire, etc.)(kalpanā, f.)(ādhāra-)(gati-śūnyā, f. 1st s.)(niṣ-phalā, f.)
 
 193\. (kuṇḍa-)(ādiḥ)(upapadyate √pad IV C. Āt.)(āśrayaḥ)(badara-ādīnām)(karaṇāt, 5th s.)(vibandha-)(gateḥ, 6th s.)(vā\*)(utpādanena)(viśeṣa-)
 
-194\. (na\* eva\*)(yukti-mat, n. 1st s.)(nāśasya)(nīrūpasya > nir-rūpasya)(kārya-tvam, n. 1st s.)(ataḥ\*)(viśeṣaṇam, n. 1st s.)(uktam, n. 1st s.)(paraiḥ, 3rd s.)(hetau, 7th s.)(vyartham)(iha\*)
+194\. (na\* eva\*)(yukti-mat, n. 1st s.)(nāśasya)(nīrūpasya ⟩ nir-rūpasya)(kārya-tvam, n. 1st s.)(ataḥ\*)(viśeṣaṇam, n. 1st s.)(uktam, n. 1st s.)(paraiḥ, 3rd s.)(hetau, 7th s.)(vyartham)(iha\*)
 
 195\. (idam)(pratisandhānam, n.)(iti\*)(mayā, 3rd s.)(upa-plavāt, 5th s.)(a-vidyā-)(-ādi-)(bhāsataḥ\* [-tas suff.])(eka-tva-)(or perceiver)(kartṛ-)(sarveṣu, 7th pl.)(kṣaṇikeṣu, 7th pl.)
 
@@ -551,7 +551,7 @@ This is not a running text of the verses but a grammatical analysis of them by T
 
 264\. (bheda-)(avasthā-)(bhedena, 3rd s.)(śūnyaḥ)(api\*)(eka-)(antataḥ\* [-tas suff.])(sthite, 7th s.)(sthira-)(ātmani, n. 7th s.)(ātmani, n. 7th s.)(idam, 1st s.)(parikalpyate √kḷp pass.)
 
-265\. (avastāḥ, f. 2nd pl.)(sukha-)(duḥkha-)(ādi-)(ca\*)(gacchan, m 1st s. [gacchat (>-an)], m. 1st s.)(api\*)(naraḥ)(mama, 6th s.)(na\*)(eva\*)(vimuñcati √muñc Pr. III p. s.)(rūpam, n. 2nd s.)(caitanya-)(dravya-)(sattva-)(ādi-)
+265\. (avastāḥ, f. 2nd pl.)(sukha-)(duḥkha-)(ādi-)(ca\*)(gacchan, m 1st s. [gacchat (⟩-an)], m. 1st s.)(api\*)(naraḥ)(mama, 6th s.)(na\*)(eva\*)(vimuñcati √muñc Pr. III p. s.)(rūpam, n. 2nd s.)(caitanya-)(dravya-)(sattva-)(ādi-)
 
 266\. (utpāde, 7th s.)(avasthā-antara-)(pūrvā, f. 1st s.)(na\*)(vinaśyati √naś 4th C. Pr. III p. s.)(līyate √lī pass.)(sāmānya-)(ātmani, n. 7th s.)(artham\*)(anuguṇa-)(uttara-)
 
@@ -897,7 +897,7 @@ The Doctrine of the \`Soul' according to the Vātsīyaputrīyas
 
 436\. (api\*)(an-)(upakāre, 7th s.)(anyonya-)(ime, 1st pl.)(aviśiṣṭāḥ, 1st pl.)(yataḥ\*)(sva-)(bhūtāḥ, 1st pl.)(balāt, 5th s.)(upādāna-)(utpādaka-)(kalāpa-)
 
-437\. (tataḥ\* prabhṛti\*)(te, 1st pl.)(viśeṣāḥ, 1st pl.)(ye, 1st pl.)(jātāḥ, 1st pl.)(kṛtāḥ, 1st pl.)(tat-)(-tvena suff.)(upayoginām, 6th pl. [upayoga > -in suff.])(tat-)(tad-rūpa-)(prakṛti-)
+437\. (tataḥ\* prabhṛti\*)(te, 1st pl.)(viśeṣāḥ, 1st pl.)(ye, 1st pl.)(jātāḥ, 1st pl.)(kṛtāḥ, 1st pl.)(tat-)(-tvena suff.)(upayoginām, 6th pl. [upayoga ⟩ -in suff.])(tat-)(tad-rūpa-)(prakṛti-)
 
 438\. (pratikṣaṇam\*)(vastūni, 1st pl.)(iha\*)(bhavanti √bhū)(niyata-)(acintya-)(śaktīni, 1st pl.)(na\*)(anuyojyāni, 1st pl.)(-vat\*)(dāha-)(śakti-)(dahane, 7th s.)
 
@@ -2743,7 +2743,7 @@ N.B.: The final quarter has two unclear syllables which precede the final \`-nā
 
 1373\. (avasīyate √so pass.)(iti\*)(iyam, f. 1st s.)(vedanā, f. 1st s.)(me, 6th s.)(kṛtā, f. 1st s.)(patat-)(kīṭa-)(udayatvataḥ\* [-tas suff.])(pratilabdha-)(saṃsparśa-)(patat-)(kīṭaka-)
 
-1374\. (kārye, n. 7th s.)(sadā\*)(grahe, n. 7th s.)(rūpa-)(cakṣur- [cakṣur - rūpa >cakṣū rūpa-])(-mat, n. 1st s.)(atiśaya-)(śakti-)(vyāpāryamānatvāt, n. 5th s.)(tasmin, n. 7th s.)(yadi\* vā\*)(darśanāt, n. 5th s.)(tasya, n. 6th s.)
+1374\. (kārye, n. 7th s.)(sadā\*)(grahe, n. 7th s.)(rūpa-)(cakṣur- [cakṣur - rūpa ⟩cakṣū rūpa-])(-mat, n. 1st s.)(atiśaya-)(śakti-)(vyāpāryamānatvāt, n. 5th s.)(tasmin, n. 7th s.)(yadi\* vā\*)(darśanāt, n. 5th s.)(tasya, n. 6th s.)
 
 1375\. (yadi\* vā\*)(ātma-)(ghaṭa-)(ādayaḥ, m. 1st pl.)(kathañcit\*)(ātmānaḥ, m. 1st pl.)(a-sat-)(na\*)(upalabhyatvāt, n. 5th s.)(kathañcit\*)(-vat\*)(śṛṅga-)(sambandhi-)(khara-)
 
@@ -3717,7 +3717,7 @@ And (ca\*)(tataḥ\*)(saṅgacchante √gam/gacch Āt. Pr. III p. s.)(vyañjakā
 
 1867\. (na\* ca\*)(dhīḥ, f. 1st s.)(avatiṣṭhate √sthā I C. Āt.)(tadā\*)(rūpeṇa, n. 3rd s.)(śakti-)(api\*)(hi\*)(na\*)(śaktīnām, f. 6th pl.)(sthitiḥ, f. 1st s. avakalpate √kḷp I C. Āt.)(nirāśrayatvāt, n. 5th s.)
 
-1868\. (ca\*)(a-sattve, n. 7th s.)(ātmanaḥ, m. 6th s.)(ādhāra-)(jñāna-)(dehaḥ, m. 1st s.)(eva\*)(āśrayaḥ, m. 1st s.)(tat-)(ante, m. 7th s.)(deha-)(nivṛttau, f. 7th s.)(kim-āśrayā, f. 1st s. [bv. cpd. m. >f.])(jñāna-)(vṛttiḥ, f. 1st s.)
+1868\. (ca\*)(a-sattve, n. 7th s.)(ātmanaḥ, m. 6th s.)(ādhāra-)(jñāna-)(dehaḥ, m. 1st s.)(eva\*)(āśrayaḥ, m. 1st s.)(tat-)(ante, m. 7th s.)(deha-)(nivṛttau, f. 7th s.)(kim-āśrayā, f. 1st s. [bv. cpd. m. ⟩f.])(jñāna-)(vṛttiḥ, f. 1st s.)
 
 1869\. (yadi\*)(aparaḥ, m. 1st s.)(dehaḥ, m. 1st s.)(a-dṛṣṭaḥ, m. 1st s.)(katham\*)(gamyate √gam pass.)(iti\*)(samāśrayaḥ, m. 1st s.)(asti √as II C.)(deha-antara- \`other body')(sambhūta-)(tat-anantara-)
 

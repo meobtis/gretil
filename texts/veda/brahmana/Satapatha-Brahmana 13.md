@@ -663,7 +663,7 @@ gomṛgakaṇṭhena prathamāmāhutiṃ juhoti paśavo vai gomṛgā rudraḥ s
 
 13.3.4.[4]
 
-aśvaśaphena dvitīyāmāhutiṃ juhoti paśavo vā ekaśaphā rudraḥ sviṣṭakṛtpaśū>
+aśvaśaphena dvitīyāmāhutiṃ juhoti paśavo vā ekaśaphā rudraḥ sviṣṭakṛtpaśū⟩
 
 13.3.4.[5]
 
@@ -883,7 +883,7 @@ tasyai saptadaśa sāmidhenyo bhavanti sadvantāvājyabhāgau sadevāvarunddhe v
 
 13.4.2.[11]
 
-tasyai prayājeṣu tāyamāneṣu brāhmaṇo vīṇā>
+tasyai prayājeṣu tāyamāneṣu brāhmaṇo vīṇā⟩
 
 13.4.2.[12]
 
@@ -895,7 +895,7 @@ tasyai saptadaśaiva sāmidhenyo bhavanti rayimantāvājyabhāgau vīryaṃ vai 
 
 13.4.2.[14]
 
-tasyai prayājeṣu tāyamāneṣu brāhmaṇo vīṇā>
+tasyai prayājeṣu tāyamāneṣu brāhmaṇo vīṇā⟩
 
 13.4.2.[15]
 
@@ -939,15 +939,15 @@ atha tṛtīye'han evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvary
 
 13.4.3.[8]
 
-atha caturthe'han evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai hotarityevādhvaryuḥ somo vaiṣṇavo rājetyāha tasyāpsaraso viśastā imā āsata iti yuvatayaḥ śobhanāḥ upasametā bhavanti tā upadiśatyaṅgiraso vedaḥ so yamityaṅgirasāmekam parva vyācakṣāṇa ivānudra>
+atha caturthe'han evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai hotarityevādhvaryuḥ somo vaiṣṇavo rājetyāha tasyāpsaraso viśastā imā āsata iti yuvatayaḥ śobhanāḥ upasametā bhavanti tā upadiśatyaṅgiraso vedaḥ so yamityaṅgirasāmekam parva vyācakṣāṇa ivānudra⟩
 
 13.4.3.[9]
 
-atha pañcame'han evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai hotarityevādhvaryurarbudaḥ kādraveyo rājetyāha tasya sarpā viśasta ima āsata iti sarpāśca sarvavidaścopasametā bhavanti tānupadiśati sarpavidyā vedaḥ so'yamiti sarpavidyāyā ekam parva vyācakṣāṇa ivānudra>
+atha pañcame'han evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai hotarityevādhvaryurarbudaḥ kādraveyo rājetyāha tasya sarpā viśasta ima āsata iti sarpāśca sarvavidaścopasametā bhavanti tānupadiśati sarpavidyā vedaḥ so'yamiti sarpavidyāyā ekam parva vyācakṣāṇa ivānudra⟩
 
 13.4.3.[10]
 
-atha ṣaṣṭhe'han evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai hotarityevādhvaryuḥ kubero vaiśravaṇo rājetyāha tasya rakṣāṃsi viśastānīmānyāsata iti selagāḥ pādakṛta upasametā bhavanti tānupadiśati devajanavidyā vedaḥ so'yamiti devajanavidyāyā ekam parva vyācakṣāṇa ivānudra>
+atha ṣaṣṭhe'han evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai hotarityevādhvaryuḥ kubero vaiśravaṇo rājetyāha tasya rakṣāṃsi viśastānīmānyāsata iti selagāḥ pādakṛta upasametā bhavanti tānupadiśati devajanavidyā vedaḥ so'yamiti devajanavidyāyā ekam parva vyācakṣāṇa ivānudra⟩
 
 13.4.3.[11]
 

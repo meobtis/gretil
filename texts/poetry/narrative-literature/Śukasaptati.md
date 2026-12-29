@@ -283,7 +283,7 @@ sattvasthite rāmajanārdanābhyāmādāya rājñaḥ kriyate śarīram // 5.20 
 tathā ca bhārate-
 
 mā vṛkodara pādena ekādaśacamūpatim /  
-pañcanāmapi yo bharttā nāsāprakṛtimānavī <1> <1. \`māninā' iti pā-> // 5.21 // (=50) //
+pañcanāmapi yo bharttā nāsāprakṛtimānavī ⟨1⟩ ⟨1. \`māninā' iti pā-⟩ // 5.21 // (=50) //
 
 svāminkathaṃ na tvaṃ svayameva vicārayasi / yatastvameva sarvasaṃśayacchettā / athānyebhyaścet śrotuṃ kautukaṃ tarhi śṛṇu /
 

@@ -2038,7 +2038,7 @@ yathā prathame, kṛṣṇaḥ --
 
 sakhe, madhumaṅgala, paśya -
 
-atanu-tṛṇa-kadambāsv>ada-śaithilya-bhājām  
+atanu-tṛṇa-kadambāsv⟩ada-śaithilya-bhājām  
 aviralatara-haṃbhārambhatāmyanmukhīyam |  
 caṭulita-nayana-śrīr avalī naicikīnāṃ  
 pathi suvalita-kaṇṭhī gokulotkaṇṭhitābhūt || (1.28)

@@ -641,53 +641,53 @@ punar arkasitāratamoravijāḥ śaśisaumyabṛhaspatayaḥ patayaḥ// 6.1 //
 śacyā sahairāvaṇagaḥ savajro haimo 'thavā dārumayo mahendraḥ/  
 vicitramālyadhvajaraktacandanaiḥ saumyopahāreṇa ca pūjanīyaḥ// 6.2 //
 
-atha mantram[K.mantraḥ:] \<abhī shu naḥ sakhīnām> iti japtvā purataḥ prandarasya/  
+atha mantram[K.mantraḥ:] ⟨abhī shu naḥ sakhīnām⟩ iti japtvā purataḥ prandarasya/  
 puruhūtadiśaṃ nṛpo 'bhiyuñjyāt puruhūtaṃ hṛdaye niveśya samyak// 6.3 //
 
 tāmrajā pratikṛtiḥ sahasrago raktacandanakṛtānulepanā/  
 raktavastrakusumadhvajārcitā[K.dhvajācitā] sūryakāntamaṇibhir vibhūṣitā// 6.4 //
 
-<ā kṛṣṇa> pūrvaṃ yadivā 'py \<ud u tyaṃ> mantraṃ samāvartya raveḥ purastāt/  
+⟨ā kṛṣṇa⟩ pūrvaṃ yadivā 'py ⟨ud u tyaṃ⟩ mantraṃ samāvartya raveḥ purastāt/  
 kṣīraudanena pratipūjya yāyāt prācīm puraskṛtya dineśaśakrau// 6.5 //
 
 agnes tanuḥ kanakenaiva kāryā raktaā[K.raktaṃ] dhvajaṃ kusumaṃ candanaṃ ca/  
-ājyam balir hutabhugvijigīṣor[K.hutabhugdigjigīṣor] mantro[K.mantraṃ] \<ghṛtaṃ ghṛtayonaṃ[K.ghṛtayoneḥ]> pibeti[K.paṭhec ca]// 6.6 //
+ājyam balir hutabhugvijigīṣor[K.hutabhugdigjigīṣor] mantro[K.mantraṃ] ⟨ghṛtaṃ ghṛtayonaṃ[K.ghṛtayoneḥ]⟩ pibeti[K.paṭhec ca]// 6.6 //
 
 kāryaś citro ditisutagurur vāmayorṣāddhakāyo[K.yamo vā 'rdhakāyo] nānārūpāḥ kusumabhalayas tasya citro dhvajaś ca/  
-<śukrajyotiḥ> prabhṛti ca japen[K.paṭhen] mantram asya 'gratas tau kṛtvā yāyād bhṛgujadahanau jetum icchus[K.icchaṃs] tad āśām// 6.7 //
+⟨śukrajyotiḥ⟩ prabhṛti ca japen[K.paṭhen] mantram asya 'gratas tau kṛtvā yāyād bhṛgujadahanau jetum icchus[K.icchaṃs] tad āśām// 6.7 //
 
 ayomayam prodyatadaṇḍahastaṃ yamaṃ sakṛṣṇadhvajapuṣpagandham[K.sakṛṣṇa\\-.dhvaja\\-.puṣpa\\-.gandhaiḥ]/  
-tilaudanair[K.tilodanair] arcya samāṃsamadyair \<yamena dattaṃ> ca japo 'sya kāryaḥ// 6.8 //
+tilaudanair[K.tilodanair] arcya samāṃsamadyair ⟨yamena dattaṃ⟩ ca japo 'sya kāryaḥ// 6.8 //
 
 mūrttiḥ syād rudhirākhyasaṃjñamaṇinā[K.rudhirākṣasaṃjñamaṇinā] bhaumasya raktāḥ srajo raktāni dhvajacandanāni kusumaiḥ pakvānnamāṃsair baliḥ/  
-\<agnir mūrdha[K.mūrdhā]>padaiḥ stutiḥ kṣitisutasyaivaṃ yamāṅgārakau diṅnāthau gamane 'grato narapatiḥ kṛtvā vrajed dakṣiṇam[K.dakṣiṇām]// 6.9 //
+⟨agnir mūrdha[K.mūrdhā]⟩padaiḥ stutiḥ kṣitisutasyaivaṃ yamāṅgārakau diṅnāthau gamane 'grato narapatiḥ kṛtvā vrajed dakṣiṇam[K.dakṣiṇām]// 6.9 //
 
 bhairavāpratikṛtiḥ paṭe kṛtā sarvagandha[K.puṣpa]phalapuṣpa[K.dhūpa]pūjitā/  
-\<eṣa te> nirṛtimantracodanā kṛṣṇaraktakusumadhvajāmbarā// 6.10 //
+⟨eṣa te⟩ nirṛtimantracodanā kṛṣṇaraktakusumadhvajāmbarā// 6.10 //
 
 suradārumayaḥ śaśāṅkaśatruḥ kusumādyair asitaiḥ kṛtopahāraḥ/  
-nirṛtisahitaḥ[K.nirṛter mahitaḥ] svadikprayāṇe stutimantro 'sya ca kīrtitaḥ \<kayā naḥ>// 6.11 //
+nirṛtisahitaḥ[K.nirṛter mahitaḥ] svadikprayāṇe stutimantro 'sya ca kīrtitaḥ ⟨kayā naḥ⟩// 6.11 //
 
 paścād vrajed rajatamayaṃ jaleśvaraṃ pāśānvitam saha gadayā 'bjapūjitam/  
-kṛtvaudanair balim api yāvākānvitaṃ[K.yāvākācitaṃ] \<ye te śataṃ[K.(lacuna)śaṃ]> varuṇa[K.varuṇaṃ] iti stuyād dvijaḥ// 6.12 //
+kṛtvaudanair balim api yāvākānvitaṃ[K.yāvākācitaṃ] ⟨ye te śataṃ[K.(lacuna)śaṃ]⟩ varuṇa[K.varuṇaṃ] iti stuyād dvijaḥ// 6.12 //
 
 saurer arcā nīlakācā ṛśāṅgī pūjyā kṛṣṇair vastramālyopahāraiḥ/  
-<śaṃ no devī> 'ty eṣa mantro 'parāśāṃ jetuṃ yāyāt tau puraskṛtya devau// 6.13 //
+⟨śaṃ no devī⟩ 'ty eṣa mantro 'parāśāṃ jetuṃ yāyāt tau puraskṛtya devau// 6.13 //
 
 vāyor mūrttiḥ śvetamṛdbhir vidheyā pūjyā śvetaiḥ puṣpavastradhvajādyaiḥ/  
-mantro \<vāto vā mano ve> 'ti jāpyo vāyavyāśām prasthitasye ''śvarasya// 6.14 //
+mantro ⟨vāto vā mano ve⟩ 'ti jāpyo vāyavyāśām prasthitasye ''śvarasya// 6.14 //
 
-mantraḥ somasyā<''pyāyasve> 'ty anyac chvetaṃ sragvastrādyam/  
+mantraḥ somasyā⟨''pyāyasve⟩ 'ty anyac chvetaṃ sragvastrādyam/  
 vāyuṃ somaṃ ca 'gre kṛtvā yāyād rājā vāyoḥ kāṣṭhām// 6.15 //
 
 hāṭakamūrtiṃ[K.hāṭakīm mūrtiṃ] kuryād dhanadasya vibhūṣitāṃ[K.bhūṣitāṃ] ratnaiḥ sagadāñ ca[K.sarvaiḥ sagadāṃ ca]/  
-pūjitāṃ sragvastrādyaiś ca vicitrai \<rakṣasām bhāgo 'si> 'ty eṣa hi mantraḥ// 6.16 //
+pūjitāṃ sragvastrādyaiś ca vicitrai ⟨rakṣasām bhāgo 'si⟩ 'ty eṣa hi mantraḥ// 6.16 //
 
 sauvarṇaṃ rajatāsane nṛmithunaṃ candrātmajasyeṣyate hāridraudana\\-.miṣṭa\\-.gandha\\-.kusumair gandhaiś ca saṃpūjitam[K.tat pūjitam]/  
-\<udbudhyasva> japaś ca tasya kathitaḥ syād brahmayajñeti ca[K.brahmayajñādinā] gacched uttarato dhaneśvarabudhau dhyāyan puraskṛtya ca// 6.17 //
+⟨udbudhyasva⟩ japaś ca tasya kathitaḥ syād brahmayajñeti ca[K.brahmayajñādinā] gacched uttarato dhaneśvarabudhau dhyāyan puraskṛtya ca// 6.17 //
 
-gotvagjāpyati bhairavā[K.gotvagjā pratibhairavā] pratikṛtir bhasmotkaṭā śūlino dadhnā codanaṣaṃyutena ca[K.omitted] balir[K.balibhir] mantro \<namaḥ śambhave>/  
-mūrttiḥ syān maṇito guror vimalikā[K.vimalakāt] pītaṃ tu vastrādikaṃ[K.vastrādi yan] mantraś ca 'sya\<bṛhaspater[K.bṛhaspate]> iti tayor yāyād diśam pūjya tau// 6.18 //
+gotvagjāpyati bhairavā[K.gotvagjā pratibhairavā] pratikṛtir bhasmotkaṭā śūlino dadhnā codanaṣaṃyutena ca[K.omitted] balir[K.balibhir] mantro ⟨namaḥ śambhave⟩/  
+mūrttiḥ syān maṇito guror vimalikā[K.vimalakāt] pītaṃ tu vastrādikaṃ[K.vastrādi yan] mantraś ca 'sya⟨bṛhaspater[K.bṛhaspate]⟩ iti tayor yāyād diśam pūjya tau// 6.18 //
 
 diṅnāthaṃ kuladevatāṃ svanagare yeṣāṃ kṛtāc ca ''layās tān sampūjya yathānurūpa\\-.balibhir dadyād balim bhautikīm[K.bhautikam]/  
 kṛtvā pāyasamadyamāṃsapalalair bhakṣyaiś ca nānāvidhair bālakṛīḍanakaiḥ sugandhakusumair[K.sugandhikusumair] mūlaiḥ phalaiḥ svādubhiḥ// 6.19 //
@@ -696,31 +696,31 @@ rathyāpuradvāranadītaṭeṣu catuṣpathāṭṭālakaniḥkuṭeṣu/
 guhaikavṛkṣādiṣu ye vasanti te pūjanīyāḥ pramathā yathāvat// 6.20 //
 
 namo 'stu vaḥ śakrahutāśadaṇḍabhṛtkṣapācarāmbhaḥpatimātariśvanāḥ[K.nām]  
-kuberarudrāhisuparṇaśaktibhṛtpiśācadaityānucarāś ca ye gaṇāḥ>// 6.21 //
+kuberarudrāhisuparṇaśaktibhṛtpiśācadaityānucarāś ca ye gaṇāḥ⟩// 6.21 //
 
 kusumaśaraśarīraspardhinaḥ kāmarūpā vividhasurabhivastrāḥ sragviṇo[K.vividha\\-.surabhivastrasragviṇo] 'sahyavīryāḥ/  
-pavanasadṛśavegā mānino nityahṛṣṭās taruṇadinakaratviṭspardhitejodadhāṇāḥ>// 6.22 //
+pavanasadṛśavegā mānino nityahṛṣṭās taruṇadinakaratviṭspardhitejodadhāṇāḥ⟩// 6.22 //
 
-\<lambakroḍā hrasvā dīrghāḥ khañjaikākṣāḥ śuṣkāḥ sthūlāḥ/  
-nānāpakṣivyāloṣṭrāsyā vaktrair hīnāḥ kroḍāsyāś ca>// 6.23 //
+⟨lambakroḍā hrasvā dīrghāḥ khañjaikākṣāḥ śuṣkāḥ sthūlāḥ/  
+nānāpakṣivyāloṣṭrāsyā vaktrair hīnāḥ kroḍāsyāś ca⟩// 6.23 //
 
-\<bahuvaktraśirobhujapādadṛśaḥ kṛkalāsabhujaṃgakṛtābharaṇāḥ/  
-vikaṭā mukuṭotkaṭaratnabhṛtas taruṇārkataḍiddhutabhukkapilāḥ>// 6.24 //
+⟨bahuvaktraśirobhujapādadṛśaḥ kṛkalāsabhujaṃgakṛtābharaṇāḥ/  
+vikaṭā mukuṭotkaṭaratnabhṛtas taruṇārkataḍiddhutabhukkapilāḥ⟩// 6.24 //
 
-\<bhramaratamāladvipagavalābhāḥ kṣitidharameghapratimaśarīrāḥ[K.kṣitidhara\\-.megha\\-.pratibhaśarīrāḥ]/  
-aśaninipātasvanasaninādā[K.manādā] drutagamane ca sva[K.śva]sanamanogāḥ>// 6.25 //
+⟨bhramaratamāladvipagavalābhāḥ kṣitidharameghapratimaśarīrāḥ[K.kṣitidhara\\-.megha\\-.pratibhaśarīrāḥ]/  
+aśaninipātasvanasaninādā[K.manādā] drutagamane ca sva[K.śva]sanamanogāḥ⟩// 6.25 //
 
-\<simuśalagadāśmaśaktiśūladrumasaśarāsanabāṇacakrahastāḥ/  
-kaṇaya[K.kaṇapa]parighakuntamuṣṭimāyā laguḍakuṭhāraśataghnīdhāriṇaś ca>// 6.26 //
+⟨simuśalagadāśmaśaktiśūladrumasaśarāsanabāṇacakrahastāḥ/  
+kaṇaya[K.kaṇapa]parighakuntamuṣṭimāyā laguḍakuṭhāraśataghnīdhāriṇaś ca⟩// 6.26 //
 
-\<gṛhṇantu[K.gṛhṇīta] pramathagaṇā baliṃ sabhūtā bhūbhartrā vijigīṣuṇā niveditaṃ vaḥ/  
-jitvā 'rīn dviguṇam ato baliṃ vicitraṃ dāsyāmaḥ svaviṣayam etya vaḥ prasādāt>// 6.27 //
+⟨gṛhṇantu[K.gṛhṇīta] pramathagaṇā baliṃ sabhūtā bhūbhartrā vijigīṣuṇā niveditaṃ vaḥ/  
+jitvā 'rīn dviguṇam ato baliṃ vicitraṃ dāsyāmaḥ svaviṣayam etya vaḥ prasādāt⟩// 6.27 //
 
-\<rājā vaḥ śaraṇam upāgataḥ sabhṛtyaḥ sāmātyaḥ sasutakalatramitrabandhuḥ/  
-rakṣārtham manujapateḥ sahāyakṛtyaṃ kruvīdhvaṃ ripubalasaṃkṣayāya ca 'sya>// 6.28 //
+⟨rājā vaḥ śaraṇam upāgataḥ sabhṛtyaḥ sāmātyaḥ sasutakalatramitrabandhuḥ/  
+rakṣārtham manujapateḥ sahāyakṛtyaṃ kruvīdhvaṃ ripubalasaṃkṣayāya ca 'sya⟩// 6.28 //
 
-\<svapne nimittam athavā manujeśvarasya yac chabdam[K.chadhvam] ekatamam asya jayājayāya/  
-evaṃ bhavaty upakṛtaṃ sumahad bhavadbhiḥ kāryaṃ kariṣyati yathā bhavatāṃ prasādāt>//E29
+⟨svapne nimittam athavā manujeśvarasya yac chabdam[K.chadhvam] ekatamam asya jayājayāya/  
+evaṃ bhavaty upakṛtaṃ sumahad bhavadbhiḥ kāryaṃ kariṣyati yathā bhavatāṃ prasādāt⟩//E29
 
 madayantikā 'śvagandhā madanaphalavacāmadhūni śasyante/  
 prathamarkṣe bharaṇīṣu ca[K.(tu)] siddhārthakabhadradāruvacāḥ// 7.1 //
@@ -1535,7 +1535,7 @@ bālārkopamam āviśanty abhimukhā yuddhe vimānaṃ hatāḥ//E32
 atra dhvajapraharaṇāny abhimantritāni kurvanti śatrukadana ripuvāhinīnām/  
 mantraṃ jagāda bhagavān uśanāḥ svaśāstre yal likhyate sa iha pūrvavidhikrameṇa// 16.1 //
 
-\<oṃ indro 'gnir indravajradharo 'yaṃ hariṇo 'bhiniryāya paraṃ hana hana daha daha svāhā>/  
+⟨oṃ indro 'gnir indravajradharo 'yaṃ hariṇo 'bhiniryāya paraṃ hana hana daha daha svāhā⟩/  
 pracalitagajavājiśūrayodhaṃ samabhimukhodyataśastram abhyupetam/  
 abhimukhadinakṛtprabhañjanaṃ ca sthirahṛdayo 'ribala sukhaṃ nihanyāt// 16.2 //
 

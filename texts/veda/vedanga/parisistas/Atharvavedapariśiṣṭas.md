@@ -280,7 +280,7 @@ keywords:
 
 (1,32.5) tiryag nyag vādhipatitaṃ viparītaṃ hīnāṅgāṅgātiriktaṃ vikṛtanagnamuṇḍabaṇḍaś citraśyāmaśyāvadantakunakhijaṭila[[ḥ]] kāṣāyāvikayoś [carmā]brāhmaṇayor (1,32.6) eteṣāṃ kiṃ cid dṛṣṭvā na gacched (1,32.7) yadi gacched arthino yanti ced arthaṃ gacchān id daduṣo rātim | vavṛjyus tṛṣyataḥ kāmam ity etāṃ japet ||
 
-(1,32.8) ni ṣajyato dasyūṃś chādayann indreti vā (1,32.9) stuhi śrutam iti vā (1,32.10) devīṃ vācam ajanayanta devās tāṃ viśvarūpāḥ paśavo vadanti | sā no mandreṣam ūrjaṃ duhānā dhenur vāg asmān upa suṣṭutaitu iti gardabhamukhena pratinadati pratilomapratikṛtyāsya (1,32.11) sarvāś ca pāpikā vāco neṣṭā<ḥ> | kuceladarśanaṃ ca | anarthā hiṃsārtham | taddarśanāya | pāpaṃ vā jihīrṣatāṃ siddhiḥ ||
+(1,32.8) ni ṣajyato dasyūṃś chādayann indreti vā (1,32.9) stuhi śrutam iti vā (1,32.10) devīṃ vācam ajanayanta devās tāṃ viśvarūpāḥ paśavo vadanti | sā no mandreṣam ūrjaṃ duhānā dhenur vāg asmān upa suṣṭutaitu iti gardabhamukhena pratinadati pratilomapratikṛtyāsya (1,32.11) sarvāś ca pāpikā vāco neṣṭā⟨ḥ⟩ | kuceladarśanaṃ ca | anarthā hiṃsārtham | taddarśanāya | pāpaṃ vā jihīrṣatāṃ siddhiḥ ||
 
 (1,33.1) atha rogaparimāṇāny (1,33.2) uttarāsv aṣāḍhāsūttarayoḥ proṣṭhapadayor māsam | (1,33.3) rohiṇyāṃ viṃśatirātram | (1,33.4) punarvasor ūnaviṃśatirātraṃ pūrvāṇi dvandvinām | (1,33.5) mṛgaśirasi ṣoḍaśarātram abhijiti śravaṇe ca (1,33.6) ārdrāyāṃ pañcadaśarātram anūrādhāśraviṣṭhābharaṇīṣu ca | (1,33.7) puṣye dvādaśarātraṃ haste svātau ca |
 
@@ -489,7 +489,7 @@ keywords:
 
 (1,50.3) dhenuṃ ca rūpasaṃpannāṃ gaur gṛṣṭiḥ pūrṇadohanīm | revatyāṃ trivatsāṃ dadyāc chubhakāṃsyopadohinīm ||
 
-(1,50.4) vastreṇānaḍvāhau [saṃ]baddhvā dadyād aśvayujo\<r> naraḥ | daśa varṣasahasrāṇi lomnilomni mahīyate ||
+(1,50.4) vastreṇānaḍvāhau [saṃ]baddhvā dadyād aśvayujo⟨r⟩ naraḥ | daśa varṣasahasrāṇi lomnilomni mahīyate ||
 
 (1,50.5) aṣṭau varṣasahasrāṇi ajadhenvā payo 'śnute | daśa varṣasahasrāṇi godhenvā payo 'śnute ||
 
@@ -2695,7 +2695,7 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (37,3.1) athāta ājyasthālī cyavate pracalati vā kā tatra prāyaścittiḥ || saṃnatimahāvyāhṛtisāvitrīkūṣmāṇḍyaḥ sa sarvābhir juhuyāt sā tatra prāyaścittiḥ ||
 
-(37,4.1) atha pavitram \<cet> praṇaśyeta karmamadhyāt pramādataḥ | anyac chittvā mantrayeta karmaśeṣam upakramet | ātmendriyasamāyuktaṃ tena mantreṇa kārayet ||
+(37,4.1) atha pavitram ⟨cet⟩ praṇaśyeta karmamadhyāt pramādataḥ | anyac chittvā mantrayeta karmaśeṣam upakramet | ātmendriyasamāyuktaṃ tena mantreṇa kārayet ||
 
 (37,4.2) vāyoḥ pūtaḥ pavitreṇa yan me chidraṃ punar maitv indriyaṃ mā na āpo medhāṃ mā no medhāṃ mā naḥ piparid aśvineti saṃnatibhir ājyaṃ juhuyād vyāhṛtibhiś ca gāṃ ca kartre dadyāt sā tatra prāyaścittiḥ ||
 
@@ -2845,7 +2845,7 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (40,2.1) gocarmamātraṃ sthaṇḍilam upalipya gomayenollikhyābhyukṣyāgne prehīty agniṃ praṇīyopasamādhāya paristīrya brahmāṇaṃ kalpayitvā nānyadevatādiśi rudrasya dakṣiṇodapātraṃ sthāpayitvā mahāvyāhṛtibhir agnyāyatane nidhāya rudram āvāhayati ||
 
-(40,2.2) rudraṃ kruddhāśanimukhaṃ devānām īśvaraṃ param | śvetapiṅgalaṃ devānām \<mahādevam> prapadye śaraṇāgataḥ ||
+(40,2.2) rudraṃ kruddhāśanimukhaṃ devānām īśvaraṃ param | śvetapiṅgalaṃ devānām ⟨mahādevam⟩ prapadye śaraṇāgataḥ ||
 
 (40,2.3) yasya yuktā rathe siṃhā vyāghrāś ca viṣamānanāḥ | tam ahaṃ pauṇḍarīkākṣaṃ devam āvāhaye śivam ity āvāhyābhyarcya ||
 
@@ -2915,7 +2915,7 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (40,6.12) yan me duruktaṃ durhutaṃ durdhyātaṃ durvicintitam | tan me bhagavān īśānaḥ sarvaṃ tvaṃ kṣantum arhasi ||
 
-(40,6.13) navonavo bhavasi jāyamāna ity apsu pravāhayed (40,6.14) ye śraddhayedaṃ paśupater vrataṃ caranti | teṣāṃ madhu viśakṣe he dadate na punargamanaṃ madhurivādyehaiva ca | te rudrā viratau paśupatisāyujyaṃ gaccha\<n>ti (40,6.14) tad eṣa ślokaḥ ||
+(40,6.13) navonavo bhavasi jāyamāna ity apsu pravāhayed (40,6.14) ye śraddhayedaṃ paśupater vrataṃ caranti | teṣāṃ madhu viśakṣe he dadate na punargamanaṃ madhurivādyehaiva ca | te rudrā viratau paśupatisāyujyaṃ gaccha⟨n⟩ti (40,6.14) tad eṣa ślokaḥ ||
 
 (40,6.16) vilīnapāśapañjarāḥ samāptatattvagocarāḥ | prayānti śaṃkaraṃ paraṃ patiṃ vibhuṃ sadāśivam ||
 
@@ -2993,13 +2993,13 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (41,5.3) yad vai bhūḥ sa ṛgvedo yad bhuva iti so 'tharvaveda iti (41,5.4) tad yathedam akṣaram om ity akṣaraṃ tat paramaṃ śam ity akṣaraṃ guhyaṃ tat paramaṃ pavitram ||
 
-(41,5.5) ādityo vai sāvitry ādityena saha sāvitrī stauti suvati prātaḥ prasuvati tasmāt sāvitrīt\<v>am ||
+(41,5.5) ādityo vai sāvitry ādityena saha sāvitrī stauti suvati prātaḥ prasuvati tasmāt sāvitrīt⟨v⟩am ||
 
 (41,5.6) akṣaradaivataṃ vyākhyāsyāmaḥ (41,5.7) prathamam āgneyaṃ dvitīyam āśvinaṃ tṛtīyaṃ saumyaṃ caturthaṃ vaiṣṇavaṃ sāvitraṃ pañcamaṃ ṣaṣṭhaṃ pauṣṇaṃ saptamaṃ mārutam aṣṭamaṃ bārhaspatyaṃ navamaṃ maitraṃ daśamaṃ vāruṇam ekādaśam aindraṃ dvādaśaṃ vaiśvadevaṃ vasūnāṃ trayodaśaṃ caturdaśaṃ rudrāṇāṃ pañcadaśam ādityānām aditeḥ ṣoḍaśaṃ vāyavyaṃ saptadaśamaṃ bhaumam aṣṭādaśam ekonaviṃśam āntarikṣaṃ divyaṃ viṃśaṃ digdevatāni catvāry akṣarāṇi ||
 
 (41,6.1) atha yat pūrvāṃ saṃdhyām upāste tad gāyatryāḥ śiras tena pṛthivīṃ jayati ||
 
-(41,6.2) atha yan madhyāhne tīkṣṇaṃ rudras tapati \<tad> dvitīyaṃ śiras tenāntarikṣaṃ jayati ||
+(41,6.2) atha yan madhyāhne tīkṣṇaṃ rudras tapati ⟨tad⟩ dvitīyaṃ śiras tenāntarikṣaṃ jayati ||
 
 (41,6.3) atha yad astamiyāt tat tṛtīyaṃ śiras tena divaṃ jayati ||
 
@@ -3551,11 +3551,11 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (45,1.14) sruvaṃ srucaṃ ca pratitapati niṣṭaptaṃ rakṣo niṣṭaptā arātayaḥ pratyuṣṭaṃ rakṣaḥ pratyuṣṭā arātaya ity  
 (45,1.15) adbhir abhyukṣya carusthālyāṃ sruveṇa sruci gṛhītam iti samānam  
-(45,1.16) srucam ādāya \<mukhasaṃmitām ud> gṛhyāhavanīyam abhikrāmatīdam ahaṃ yajamānaṃ svargaṃ lokam unnayāmīti ||
+(45,1.16) srucam ādāya ⟨mukhasaṃmitām ud⟩ gṛhyāhavanīyam abhikrāmatīdam ahaṃ yajamānaṃ svargaṃ lokam unnayāmīti ||
 
 (45,1.17) barhiṣi srucaṃ nidhāya samidham ādadhāti ||
 
-(45,1.18) agnijyotiṣaṃ tvā vāyumatīṃ prāṇavatīṃ svargyāṃ svargāyopadadhāmi bhāsvatīṃ svāheti \<sāyam || sūryajyotiṣam iti prātaḥ> ||
+(45,1.18) agnijyotiṣaṃ tvā vāyumatīṃ prāṇavatīṃ svargyāṃ svargāyopadadhāmi bhāsvatīṃ svāheti ⟨sāyam || sūryajyotiṣam iti prātaḥ⟩ ||
 
 (45,1.19) samidhaṃ pradīptām abhijuhoti ||
 
@@ -3871,17 +3871,17 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (48,12) īmahe | īmahe | yāmi | manmahe | daddhi | pūrdhi | śagdhi | mimīhi | rirīhi | ririḍhḍhi | mimiḍhḍhi | pīparat | yantāraḥ | iṣudhyati | vanemahi | manāmahe | yācate ||
 
-(48,13) \<dāsati |> dāsati ||9 || dāśati | śikṣati | mahate | pṛṇāti | rāti | rāsati | prāti | tuñjati | [matsyati |] dadāti ||
+(48,13) ⟨dāsati |⟩ dāsati ||9 || dāśati | śikṣati | mahate | pṛṇāti | rāti | rāsati | prāti | tuñjati | [matsyati |] dadāti ||
 
 (48,14) yryṣyati | uruṣyati ||10 || piparti | pārayati | pāti | pāsati | prāti | tuñjati | pṛṇāti | rakṣe ||
 
-(48,15) <ā vayati |> ā vayati | bharvati | babhasti | venati | veti | veveṣṭi | aviṣyan | [praga] psāti | bapsati | bhasathaḥ | babdhām | (48,16) [vadati | ādeti | tirati | tviṣyati | hinoti | vṛddheḥ ||] (48,17) [utpapīti | utpapīti ||11 || tapati | pippahu | sahoti | yugbhidī bhedayojanayoś ca ||] (48,18) heḍate | heḍate ||12 || bhāmate | hṛṇīyate | bhrīṇāti | bhreṣate | dodhati | heḍaḥ | haraḥ | hṛṇiḥ | tyajaḥ | bhāmaḥ | manyuḥ | krodhe nāmāni ca krodhasya ||
+(48,15) ⟨ā vayati |⟩ ā vayati | bharvati | babhasti | venati | veti | veveṣṭi | aviṣyan | [praga] psāti | bapsati | bhasathaḥ | babdhām | (48,16) [vadati | ādeti | tirati | tviṣyati | hinoti | vṛddheḥ ||] (48,17) [utpapīti | utpapīti ||11 || tapati | pippahu | sahoti | yugbhidī bhedayojanayoś ca ||] (48,18) heḍate | heḍate ||12 || bhāmate | hṛṇīyate | bhrīṇāti | bhreṣate | dodhati | heḍaḥ | haraḥ | hṛṇiḥ | tyajaḥ | bhāmaḥ | manyuḥ | krodhe nāmāni ca krodhasya ||
 
 (48,19) śnathati | śnathati ||13 || [dovati | kurvati |] tūrvati | [manuṣyati | dhanuṣyati |] śṛṇāti | mṛṇāti | bhṛjjati | amati | tṛṇeḍhi | dabhnoti | [śūṣati |] dhvarati | dhūrvati | kṛntati | śvasati | snehayati | mṛdnāti | [sradhnāti |] dāsati | stṛṇute | starate | [kṛṇāti |] ni tojati | ni vapati | [amati | riti |] yātayate | ākhaṇḍala | taḍit | hiṃsāyām ||
 
 (48,20) inaddhi | inaddhi ||14 || svarati | hṛṣyati | pathati | sṛjati | jyotate | dyotate | [dyopyate |] bhrājate | bhrāśate | dīdayati | sādhate | dyumat | jamat | kalmalīkinam | malmalābhavan | jañjaṇābhavan | arciḥ | śociḥ | tapaḥ | tejaḥ | haraḥ | sṛṅgāṇi | jvalejvalataś ca nāmāni ||
 
-(48,21) \<irajyati |> irajyati ||15 || patyate | kṣayti | rājati | īśvare ||
+(48,21) ⟨irajyati |⟩ irajyati ||15 || patyate | kṣayti | rājati | īśvare ||
 
 (48,22) [svastyayalepī | svape ||] (48,23) siṣakti | secati | secate ||
 
@@ -3955,7 +3955,7 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (48,65) nirṛtiḥ | nirṛtiḥ ||22 ||kṛcchram | tṛpram | duḥkhasya ||
 
-(48,66) \<tuvi> tuvi | puru | bhūri | śaśvat | viśvam | vyānaśiḥ | vyomanī | śatam | sahasram | ayutam | niyutam | prayutam | arbudam | atyarbudam | asaṃkhyeyam | sariram | bahoḥ ||
+(48,66) ⟨tuvi⟩ tuvi | puru | bhūri | śaśvat | viśvam | vyānaśiḥ | vyomanī | śatam | sahasram | ayutam | niyutam | prayutam | arbudam | atyarbudam | asaṃkhyeyam | sariram | bahoḥ ||
 
 (48,67) ṛhan | ṛhan | nighṛṣvaḥ | kṛśamaḥ | māyukaḥ | pratiṣṭhā | kṛdhukaḥ | daharakaḥ | vamrakaḥ | arbhakaḥ | [athurāṇaḥ] | hrasvasya ||
 
@@ -3969,9 +3969,9 @@ hiraṇyagarbhas tasmāt tvaṃ pāhi māṃ mahato mahān iti (13,4.2) sūryasy
 
 (48,72) gauḥ | gauḥ ||26 || gmā | jmā | kṣmā | kṣā | kṣamā | kṣoṇī | kṣitiḥ | avaniḥ | urvī | mahī | ripaḥ | aditiḥ | iḍā | nirṛtiḥ | gātuḥ | bhūḥ | bhūmiḥ | pūṣā | gotrā | pṛthivyāḥ | parāṇi tadāyatanānām ||
 
-(48,73) \<taḍit |> taḍit | āsāt | ambaram | turvaśe | astamīle | upāke | arvāke | antamānām | avame | upame | antikasya ||
+(48,73) ⟨taḍit |⟩ taḍit | āsāt | ambaram | turvaśe | astamīle | upāke | arvāke | antamānām | avame | upame | antikasya ||
 
-(48,74) <śyāvī |> śyāvī | kṣapā | śarvarī | aktuḥ | [urvī |] ūrmyā | ramyā | namyā | [coṣā |] doṣā | naktā | tamaḥ | rajaḥ | asiknī | tamasvatī | [damasvatī |] mahasvatī | yaśasvatī | ghṛtācī | śiriṇā | mokī | śokī | ūdhaḥ | payaḥ | himā | vasvī | rātreḥ ||
+(48,74) ⟨śyāvī |⟩ śyāvī | kṣapā | śarvarī | aktuḥ | [urvī |] ūrmyā | ramyā | namyā | [coṣā |] doṣā | naktā | tamaḥ | rajaḥ | asiknī | tamasvatī | [damasvatī |] mahasvatī | yaśasvatī | ghṛtācī | śiriṇā | mokī | śokī | ūdhaḥ | payaḥ | himā | vasvī | rātreḥ ||
 
 (48,75) araṇaḥ | araṇaḥ ||27 || garaḥ | kṣodaḥ | kṣadma | nabhaḥ | ambhaḥ | kabandham | salilam | vāḥ | vanam | ghṛtam | madhu | purīṣam | pippalam | kṣīram | viṣam | retaḥ | śakam | jahma | bṛbūkam | busam | tugryāḥ | sukṣemam | varuṇaḥ | surā | ararindrāni | dhvasmanvat | jāmi | āyudhāni | kṣapaḥ | ahiḥ | akṣarāḥ | tṛptiḥ | rasaḥ | saraḥ | payaḥ | bheṣajam | sravaḥ | śavaḥ | sahaḥ | ojaḥ | sukham | kṣatram | āvayāḥ | śubham | yādaḥ | bhūtam | bhuvanam | bhaviṣyat | āpaḥ | mahat | vyoma | yaśaḥ | sarṇīkam | [svarṇīkaram |] gahanam | gabhīram | [gambhīram |] gahvaram | kam | annam | [su] haviḥ |
 
@@ -3987,9 +3987,9 @@ sadma | sadanam | ṛtam | [ṛta] yoniḥ | ṛtasya yoniḥ | satyam | nīram 
 
 (48,81) āyatī | āyatī | cyavānā | abhīśū | apnavānā | vinaṅgṛsau | gabhastī | bāhū | bhurijau | śakvarī | bharitre | bāhvoḥ ||
 
-(48,82) \<agruvaḥ |> agruvaḥ ||33 || aṇvyaḥ | vriśaḥ | śaryāḥ | raśanāḥ | dhītayaḥ | atharyaḥ | vipaḥ | kakṣyāḥ | haritaḥ | svasāraḥ | jāmayaḥ | yoktrāṇi | yojanāni | dhuraḥ | śākhāḥ | abhīśavaḥ | dīdhitayaḥ | aṅgulīnām ||34 ||
+(48,82) ⟨agruvaḥ |⟩ agruvaḥ ||33 || aṇvyaḥ | vriśaḥ | śaryāḥ | raśanāḥ | dhītayaḥ | atharyaḥ | vipaḥ | kakṣyāḥ | haritaḥ | svasāraḥ | jāmayaḥ | yoktrāṇi | yojanāni | dhuraḥ | śākhāḥ | abhīśavaḥ | dīdhitayaḥ | aṅgulīnām ||34 ||
 
-(48,83) [vrajiḥ | dhuniḥ | tarthāḥ |] takvā | \<ripuh> | ribhvā | rikvā | rihvā | tāyuḥ | taskaraḥ | vanarguḥ | malimlucaḥ | aghaśaṃsaḥ | vṛkaḥ | stenasya ||
+(48,83) [vrajiḥ | dhuniḥ | tarthāḥ |] takvā | ⟨ripuh⟩ | ribhvā | rikvā | rihvā | tāyuḥ | taskaraḥ | vanarguḥ | malimlucaḥ | aghaśaṃsaḥ | vṛkaḥ | stenasya ||
 
 (48,84) dhīḥ | dhīḥ | medhā | ketuḥ | cetaḥ | cittam | kratuḥ | asuḥ | śacī | vayunam | māyā | buddheḥ ||35 ||
 
@@ -4015,17 +4015,17 @@ sadma | sadanam | ṛtam | [ṛta] yoniḥ | ṛtasya yoniḥ | satyam | nīram 
 
 (48,95) adhvaraḥ | adhvaraḥ | veṣaḥ | vedaḥ | [vepaḥ | bhāyī |] vidathaḥ | savanam | hotrā | iṣṭiḥ | devatātā | makhaḥ | viṣṇuḥ | induḥ | prajāpatiḥ | gharmaḥ | kratuḥ | karma | yajñasya ||
 
-(48,96) \<bharatāḥ |> bharatāḥ ||45 || kuravaḥ | vāghataḥ | vṛktavarhiṣaḥ | sabādhaḥ | yatasrucaḥ | vṛkaḥ | marutaḥ ||46 || devayavaḥ | ṛtvijaḥ ||
+(48,96) ⟨bharatāḥ |⟩ bharatāḥ ||45 || kuravaḥ | vāghataḥ | vṛktavarhiṣaḥ | sabādhaḥ | yatasrucaḥ | vṛkaḥ | marutaḥ ||46 || devayavaḥ | ṛtvijaḥ ||
 
-(48,97) \<rebhaḥ |> rebhaḥ | jaritā | kāruḥ | kīriḥ | sūriḥ | nadaḥ | nādaḥ | chandasyaḥ | [kvosanaḥ |] rudraḥ | kṛpaṇyuḥ | stāmuḥ | \<stotuh> ||47 ||
+(48,97) ⟨rebhaḥ |⟩ rebhaḥ | jaritā | kāruḥ | kīriḥ | sūriḥ | nadaḥ | nādaḥ | chandasyaḥ | [kvosanaḥ |] rudraḥ | kṛpaṇyuḥ | stāmuḥ | ⟨stotuh⟩ ||47 ||
 
-(48,98) \<ambaram |> ambarahm | viyat | vyoma | barhiḥ | svaḥ | ākāśam | āpaḥ | pṛthivī | bhūḥ | svayaṃbhūḥ | adhvā | bradhnaḥ | [pīriṭham | pīṭham |] sagaraḥ | salilam | samudraḥ | antarikṣasya | parāṇi tadāyatanānām ||48 ||
+(48,98) ⟨ambaram |⟩ ambarahm | viyat | vyoma | barhiḥ | svaḥ | ākāśam | āpaḥ | pṛthivī | bhūḥ | svayaṃbhūḥ | adhvā | bradhnaḥ | [pīriṭham | pīṭham |] sagaraḥ | salilam | samudraḥ | antarikṣasya | parāṇi tadāyatanānām ||48 ||
 
-(48,99) <ātāḥ |> ātāḥ | āśāḥ | āṣṭhāḥ | uparāḥ | kāṣṭhāḥ | vyoma | kakubhaḥ | diśām ||49 ||
+(48,99) ⟨ātāḥ |⟩ ātāḥ | āśāḥ | āṣṭhāḥ | uparāḥ | kāṣṭhāḥ | vyoma | kakubhaḥ | diśām ||49 ||
 
 (48,100) sasniḥ | sasniḥ | alātṛṇaḥ | kvaṇan kuṇāruḥ | dānavaḥ | udadhiḥ | [siriḥ |] vṛtraḥ | parvataḥ | camasaḥ | ahiḥ | abhram | balāhakaḥ | dṛtiḥ | odanaḥ | vṛṣandhiḥ | vṛtraḥ | kośaḥ | asuraḥ | meghasya ||50 ||
 
-(48,101) \<adriḥ |> adriḥ | grāvā | gotraḥ | valaḥ | aśnaḥ | purubhojāḥ | valiśānaḥ | aśmā | giriḥ | vrajaḥ | caruḥ | varāhaḥ | śambaraḥ | rauhiṇaḥ | raivataḥ | parighaḥ | [pāṇighaḥ |] uparaḥ | upalaḥ | sānau | rudraḥ | parvatasya ||51 ||
+(48,101) ⟨adriḥ |⟩ adriḥ | grāvā | gotraḥ | valaḥ | aśnaḥ | purubhojāḥ | valiśānaḥ | aśmā | giriḥ | vrajaḥ | caruḥ | varāhaḥ | śambaraḥ | rauhiṇaḥ | raivataḥ | parighaḥ | [pāṇighaḥ |] uparaḥ | upalaḥ | sānau | rudraḥ | parvatasya ||51 ||
 
 (48,102) gauḥ | gauḥ | gaurī | gāndharvī | gabhīrā | gambhīrā mandrā | mandrājanī | [vāṇīḥ] | vāśī | vāṇī | vāṇīcī | vāṇaḥ | paviḥ | bhāratī | dhamaniḥ | meḍiḥ | sūryā | sarasvatī | nivit | svāhā | vagnuḥ | upabdiḥ | kākuḥ | māyuḥ | jihvā | ghoṣaḥ | ślokaḥ | śabdaḥ | svaraḥ | svanaḥ | ṛk | hotrā | gīḥ | gāthā | gaṇaḥ | dhenā | gnāḥ | vipā | nanā | kaśā | dhiṣaṇā | nauḥ | akṣaram | mahī | aditiḥ | śacī | [tsaghīḥ |] anuṣṭup | [śabdaḥ |] rasaḥ | [vasā | madhu | kaśā |] virāṭ | vācaḥ ||52 ||
 
@@ -4037,15 +4037,15 @@ sadma | sadanam | ṛtam | [ṛta] yoniḥ | ṛtasya yoniḥ | satyam | nīram 
 
 (48,106) [khare | svāram | suṣṭi |] nu | nu | makṣu | dravat | oṣam | jīrāḥ | jūrṇiḥ | śūrtāḥ | śūghanāḥ | śībham | tṛṣu | tūyam | tūrṇiḥ | ajiram | bhuraṇyuḥ | āśu | prāśu | tūtujānaḥ | tūtujiḥ | tujyamānāsaḥ | ajrāḥ | sācīvit | dyugat | tājat | taraṇiḥ | vātaraṃhā | kṣiprasya ||56 ||
 
-(48,107) niṇyam | niṇyam | apīcyam | sasvaḥ | \<hiruk |> [tatra | tattanta | tāyatam |] antarhitasya ||
+(48,107) niṇyam | niṇyam | apīcyam | sasvaḥ | ⟨hiruk |⟩ [tatra | tattanta | tāyatam |] antarhitasya ||
 
-(48,108) \<svaḥ |> svaḥ | pṛśniḥ | nākaḥ | gauḥ | viṣṭap | iṣṭam | nabhaḥ | divaḥ | antarikṣasya ca | parāṇi tadāyatanānām ||57 ||
+(48,108) ⟨svaḥ |⟩ svaḥ | pṛśniḥ | nākaḥ | gauḥ | viṣṭap | iṣṭam | nabhaḥ | divaḥ | antarikṣasya ca | parāṇi tadāyatanānām ||57 ||
 
 (48,109) [hiruk | hiruk |] āke | parācaiḥ | āre | parāvate | iti dūrasya ||58 ||
 
 (48,110) vibhāvarī | vibhāvari | sūnarī | [bhāvatī | sunarī] bhāsvarī | ahanā | dyotanā | śvetyā | aruṣī | sūnṛtāvarī | uṣasaḥ ||59 ||
 
-(48,111) vastoḥ | vastoḥ | bhānuḥ | vāsaram | svasarāṇi | ghraṃsaḥ | gharmaḥ | ghṛṇiḥ | divā | dinam | dive\<dive> | dyavidyavi | ahnaḥ ||60 ||
+(48,111) vastoḥ | vastoḥ | bhānuḥ | vāsaram | svasarāṇi | ghraṃsaḥ | gharmaḥ | ghṛṇiḥ | divā | dinam | dive⟨dive⟩ | dyavidyavi | ahnaḥ ||60 ||
 
 (48,112) dīdhitayaḥ | gabhastayaḥ | vanam | usrāḥ | vasavaḥ | marīcayaḥ | sapta ṛṣayaḥ | sādhyāsaḥ | suparṇāsaḥ | mayūkhāḥ | raśmīnām ||61 ||
 
@@ -4093,7 +4093,7 @@ sadma | sadanam | ṛtam | [ṛta] yoniḥ | ṛtasya yoniḥ | satyam | nīram 
 
 (48,134) indraḥ | viṣṇuḥ | somaḥ | parjanyaḥ | ṛtuḥ | agnāyī | pṛthivī | iḍā | bhṛgavaḥ | atharvāṇa iti saṃstavikās tasyaikavad bahuvat strīvac ca ||
 
-(48,135) vahanam \<ca haviṣām āvāhanaṃ ca> devānāṃ yac ca dāeṣṭiviṣayikaṃ tad asya karma ||
+(48,135) vahanam ⟨ca haviṣām āvāhanaṃ ca⟩ devānāṃ yac ca dāeṣṭiviṣayikaṃ tad asya karma ||
 
 (48,136) ayaṃ lokaḥ | vasantaḥ | prātaḥsavanam | gāyatrī trivṛd rathaṃtaram iti tadbhaktīni ||67 ||
 
@@ -4113,7 +4113,7 @@ sadma | sadanam | ṛtam | [ṛta] yoniḥ | ṛtasya yoniḥ | satyam | nīram 
 
 (48,144) uṣāḥ | sūryā | vṛṣākapāyī | sādhyāḥ | vasavaḥ | ādityā | sapta ṛṣayaḥ | vājinaḥ | viśve devā iti saṃstavikās tasyaikavad bahuvat strīvac ca ||
 
-(48,145) \<rasādānam> raśmibhiś ca rasādhāraṇaṃ yac ca \<pravalhitam> tad asta karma ||
+(48,145) ⟨rasādānam⟩ raśmibhiś ca rasādhāraṇaṃ yac ca ⟨pravalhitam⟩ tad asta karma ||
 
 (48,146) asya lokaḥ | varaṣās | tṛtīyasavanam | jagatī | saptadaśaḥ | vairūpām iti tadbhaktīni ||
 
@@ -4316,7 +4316,7 @@ gaṇamālā | ghṛtakambalam | anulomakalpaḥ | āsurīkalpaḥ | ucchuṣmak
 
 (51,4.2) sāgaranilayāḥ paurāḥ kṣayam upayānti narā vaṇikpradhānāḥ | bhavati tu [rājā] vijayī prayāyī budhabandhane prapatanti cātra sobhyāḥ ||
 
-(51,4.3) daivajñās tapasi ciraṃ suniścitārthāḥ syur dāntā nṛpatigaṇaḥ purohitāś ca | āgantur jayati vadhaś ca nāgarāṇāṃ trailokyam \<ca> bhayam upaiti guros tu ghāte ||
+(51,4.3) daivajñās tapasi ciraṃ suniścitārthāḥ syur dāntā nṛpatigaṇaḥ purohitāś ca | āgantur jayati vadhaś ca nāgarāṇāṃ trailokyam ⟨ca⟩ bhayam upaiti guros tu ghāte ||
 
 (51,4.4) yo rājā prathitaparākramaḥ pṛthivyāṃ vaṅgāṅgādiṣu madadhāḥ saśūrasenāḥ | ye yodhāḥ samaraṇabhumilabdhaśabdās te sainyaiḥ kṣayam upayānti śukraghāte ||
 
@@ -4500,7 +4500,7 @@ gaṇamālā | ghṛtakambalam | anulomakalpaḥ | āsurīkalpaḥ | ucchuṣmak
 
 (53. rāhucāraḥ) (53,1.1) om upetya yaś candramasaṃ raviṃ vā gṛhṇāti sūnor asurasya putraḥ | nibodhataitasya śubhāśubhāni grahasya mṛtyoḥ praticeṣṭitāni ||
 
-(53,1.2) yadā tu rāhuḥ śaśino raver \<vā> [grahe] grahītukāmo bhavati prasahya | tadā karoty adbhutadarśanāni yair jñāyate rāhur upaiṣyatīti ||
+(53,1.2) yadā tu rāhuḥ śaśino raver ⟨vā⟩ [grahe] grahītukāmo bhavati prasahya | tadā karoty adbhutadarśanāni yair jñāyate rāhur upaiṣyatīti ||
 
 (53,1.3) udvepate tadā candro yadā rāhuḥ pradṛśyate || pāṇḍur vā jāyate klībaḥ śaśo vāsya vivardhate ||
 
@@ -4526,7 +4526,7 @@ gaṇamālā | ghṛtakambalam | anulomakalpaḥ | āsurīkalpaḥ | ucchuṣmak
 
 (53,3.4) sarvaṃ saṃgrasate jyotiś ciram antardadhāti vā | hanti sphītāni rāṣṭrāṇi pradhānaṃ ca mahīpatim ||
 
-(53,3.5) yadi \<tu> rāhur ubhau śaśibhāskarau grasati pakṣam anantaram antataḥ | puruṣaśoṇitakardamavāhinī bhavati bhūr na ca varṣati mādhavaḥ ||
+(53,3.5) yadi ⟨tu⟩ rāhur ubhau śaśibhāskarau grasati pakṣam anantaram antataḥ | puruṣaśoṇitakardamavāhinī bhavati bhūr na ca varṣati mādhavaḥ ||
 
 (53,4.1) gṛhītvā bhāskaraṃ pūrvaṃ gṛhṇāti śaśinaṃ yadi | taṃ tu somottaraṃ nāśas tatra rdhyante hi devatāḥ ||
 
@@ -5736,7 +5736,7 @@ gaṇamālā | ghṛtakambalam | anulomakalpaḥ | āsurīkalpaḥ | ucchuṣmak
 
 (68,4.3) mayakharasūkaravānarādhirūḍho hṛtamukuṭāṅgadavastracihnanagnaḥ | vinihataturagadvipo narendro yadi patitadhvajavāṃs tato na yāyāt ||
 
-(68,4.4) narapatir aparājitaḥ parair yo yadi ca paraiḥ parihasyate madadbhiḥ | yadi ca bhavati durdṛśograrūpo \<atha> na sa īdṛśakaḥ parān prayāyāt ||
+(68,4.4) narapatir aparājitaḥ parair yo yadi ca paraiḥ parihasyate madadbhiḥ | yadi ca bhavati durdṛśograrūpo ⟨atha⟩ na sa īdṛśakaḥ parān prayāyāt ||
 
 (68,4.5) svapnān dṛṣṭvā śubhān rājā japadbhir abhimantritaḥ | yuktaḥ sa śakunair bhūpa utpātagaṇavarjitaḥ ||
 
@@ -6300,7 +6300,7 @@ gaṇamālā | ghṛtakambalam | anulomakalpaḥ | āsurīkalpaḥ | ucchuṣmak
 
 (70b,23.4) akālajaṃ phalaṃ puṣpaṃ śītoṣṇatvam akālajam | anyaṃ svāminam icchanti nadyaś cākālasaṃbhavāḥ ||
 
-(70b,23.5) acalaṃ ca calaṃ yatra calaṃ vā\<py> acalaṃ bhavet | rājā vinaśyate tara deśo vāpi vinaśyati ||
+(70b,23.5) acalaṃ ca calaṃ yatra calaṃ vā⟨py⟩ acalaṃ bhavet | rājā vinaśyate tara deśo vāpi vinaśyati ||
 
 (70b,23.6) divā tārā yatra paśyec chvetaḥ pakṣy atha vā bhavet | rātrau cendrāyudhaṃ paśyed deśabhaṅgaṃ vinirdiśet ||
 
@@ -6722,7 +6722,7 @@ gaṇamālā | ghṛtakambalam | anulomakalpaḥ | āsurīkalpaḥ | ucchuṣmak
 
 (72. mahādbhutāni) (72,1.1) atha mahādbhutāni vyākhyāsyāmaḥ ||
 
-(72,1.2) kṣipravipākīny amoghāni ghorāṇi grahopahatam ulkābhihataṃ grastaṃ nirastam upadhūpitaṃ vā yadā syāj janmanakṣatraṃ karmanakṣatram abhiṣecanīyajanapadanakṣatram (72,1.3) eteṣu kṣipram eva mahāśāntim amṛtāṃ kārayed rājāṣṭame ca candramasaḥ sthāne \<vajre> ca devopasṛṣṭe skambhe vā
+(72,1.2) kṣipravipākīny amoghāni ghorāṇi grahopahatam ulkābhihataṃ grastaṃ nirastam upadhūpitaṃ vā yadā syāj janmanakṣatraṃ karmanakṣatram abhiṣecanīyajanapadanakṣatram (72,1.3) eteṣu kṣipram eva mahāśāntim amṛtāṃ kārayed rājāṣṭame ca candramasaḥ sthāne ⟨vajre⟩ ca devopasṛṣṭe skambhe vā
 
 (72,1.4) atha vā nānāvarṇe bahurūpe śṛṅgiṇi cāditye kīlavati c[ādbhutāny] ulkābhihate  
 (72,1.5) kacandha eva niśvasati hasati bhramati  
@@ -6736,7 +6736,7 @@ gaṇamālā | ghṛtakambalam | anulomakalpaḥ | āsurīkalpaḥ | ucchuṣmak
 
 (72,3.1) nānutpanneṣu daiveṣu rājñāṃ śāntir vidhīyate | asthāneṣu kṛtā śāntir nimittāyopapadyate | tasmāt sthānaṃ samuddiśya kārayec chāntim ātmanaḥ ||
 
-(72,3.2) sarpasamitau vāyusaṃbhrame udakaprādurbhāvagamaneṣu (72,3.3) dhanuḥsaṃdhyolkāpariveṣavidyuddaṇḍāśaniparighaparidhinirghāte (72,3.4) rajovarṣam upalavarṣaṃ dadhimadhughṛtakṣīravarṣaṃ majjārudhira\<varṣam> varṣati (72,3.5) hīnagabhastī dve mārge vīthyau vittakṣaye somasya kṣaye 'pūrṇapūraṇe kṣayasyāvabhāsāḥ sadyo 'pararātrād digdāhopadhūpanam (72,3.6) grahavaiṣamyam ārohaṇam ākramaṇaṃ gandharvanagaraṃ mārutaprakopas tithikaraṇamuhūrtanakṣatragrahādīnāṃ somaviyogaḥ (72,3.7) pratisrotogāminyo nadyaḥ prāsādatoraṇadhvajeṣu vāyasasamavāyā vṛkaśakaṭārohaṇaṃ vṛṣadaṃśātimārjanam ulūkapratigarjanaṃ śyenagṛdhrādīnāṃ dhvajābhilapanam (72,3.8) vikṛtāś ca mānuṣāmānuṣaprabhavāḥ strībālavṛddhapralāpāḥ pradīptendrayaṣṭipādabhagne 'dravyeṣv ekavṛkṣe dvichāye pratichāye parivṛktam (72,3.9) ata ūrdhvam [chāyo] 'kasmāc caityavṛkṣastambhapatane virohatsv aviroheṣv achinnaparṇaprapātāc chuṣkaśākhino drumā dhūmarajodakaprādurbhāvagamaneṣu vanaspatiṣu (72,3.10) bahuśastrabhaṅga indrakīlagopurāṭṭālakadhvajādīnāṃ bhaṅga ucitānāṃ vyucchedane 'nucitānāṃ pravardhane dṛḍhabhaṅgesu (72,3.11) śuṣkavirohe gṛhe valmīke śayanadeśe darhastambotpattau mitravirodhe 'mitraprītau ca devatārcayo tathachedane (72,3.12) yatra rājāprasādamukhaḥ paureṣu ca bhṛtyādiṣu bhavati bhavanti cātra ślokāḥ (72,3.13) yadā tu pratipat somo vikṛtyā vikṛto bhavet | anudbhinno vilūno vā rājño maraṇam ādiśet ||
+(72,3.2) sarpasamitau vāyusaṃbhrame udakaprādurbhāvagamaneṣu (72,3.3) dhanuḥsaṃdhyolkāpariveṣavidyuddaṇḍāśaniparighaparidhinirghāte (72,3.4) rajovarṣam upalavarṣaṃ dadhimadhughṛtakṣīravarṣaṃ majjārudhira⟨varṣam⟩ varṣati (72,3.5) hīnagabhastī dve mārge vīthyau vittakṣaye somasya kṣaye 'pūrṇapūraṇe kṣayasyāvabhāsāḥ sadyo 'pararātrād digdāhopadhūpanam (72,3.6) grahavaiṣamyam ārohaṇam ākramaṇaṃ gandharvanagaraṃ mārutaprakopas tithikaraṇamuhūrtanakṣatragrahādīnāṃ somaviyogaḥ (72,3.7) pratisrotogāminyo nadyaḥ prāsādatoraṇadhvajeṣu vāyasasamavāyā vṛkaśakaṭārohaṇaṃ vṛṣadaṃśātimārjanam ulūkapratigarjanaṃ śyenagṛdhrādīnāṃ dhvajābhilapanam (72,3.8) vikṛtāś ca mānuṣāmānuṣaprabhavāḥ strībālavṛddhapralāpāḥ pradīptendrayaṣṭipādabhagne 'dravyeṣv ekavṛkṣe dvichāye pratichāye parivṛktam (72,3.9) ata ūrdhvam [chāyo] 'kasmāc caityavṛkṣastambhapatane virohatsv aviroheṣv achinnaparṇaprapātāc chuṣkaśākhino drumā dhūmarajodakaprādurbhāvagamaneṣu vanaspatiṣu (72,3.10) bahuśastrabhaṅga indrakīlagopurāṭṭālakadhvajādīnāṃ bhaṅga ucitānāṃ vyucchedane 'nucitānāṃ pravardhane dṛḍhabhaṅgesu (72,3.11) śuṣkavirohe gṛhe valmīke śayanadeśe darhastambotpattau mitravirodhe 'mitraprītau ca devatārcayo tathachedane (72,3.12) yatra rājāprasādamukhaḥ paureṣu ca bhṛtyādiṣu bhavati bhavanti cātra ślokāḥ (72,3.13) yadā tu pratipat somo vikṛtyā vikṛto bhavet | anudbhinno vilūno vā rājño maraṇam ādiśet ||
 
 (72,3.14) āyudhākārarūpāṇi śvetavarṇākṛtīni ca | pañcavarṇāni cābhrāṇi tathā daṇḍanibhāni ca ||
 

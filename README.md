@@ -32,7 +32,7 @@ among the Sanskrit texts.
 
 ## 2. Layout
 
-The folders under `texts/` follow GRETIL's own sections (language > section > subsection), so the texts are not in one flat
+The folders under `texts/` follow GRETIL's own sections (language › section › subsection), so the texts are not in one flat
 list. A folder with more than 60 texts (only the two Buddhist ones) is split by the first letter of the title.
 
 ```
@@ -114,7 +114,7 @@ flowchart LR
     C -->|3. Convert| D["texts/<section>/…<br/>and CATALOG.md"]
 ```
 
-1. **Index** (`gretil index`): reads GRETIL's index page, an outline of language > section > subsection, and lists every
+1. **Index** (`gretil index`): reads GRETIL's index page, an outline of language › section › subsection, and lists every
    TEI XML and legacy `.htm` file that a Sanskrit entry links to, with its section path, the folder it goes in, and
    the `buddhist` flag. Cross-references, and texts that live on other sites (such as TITUS), are not texts of GRETIL's own
    and are skipped.

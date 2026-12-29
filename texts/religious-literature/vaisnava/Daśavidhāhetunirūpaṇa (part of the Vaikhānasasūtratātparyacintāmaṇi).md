@@ -2780,8 +2780,8 @@ Daśavidhahetunirūpaṇa
 
 !{658}! MBh: apatyam udapadyata; die Lesart des DHN[D] ist als v.l. angegeben; DHN[T] 396: garbhasamupapadyate.[^583][^584][^585][^586][^587][^588][^589][^590][^591][^592][^593][^594][^595][^596][^597]
 
-[83.1-6] atra āpastambīyā ūcuḥ. "yady asmākaṃ niṣekādyāḥ saṃskārā na bhavantīty ucyate tarhi yuṣmākam api tathaiva, bhavat sūtre 'pi\*{674}\* >yato etad dhutaḥ prahutaḥ\*{675}\* āhutaḥ śūlagavo baliharaṇaṃ pratyavarohaṇam aṣṭakā pārvaṇahoma itī  
-<\*{676}\*ty ārabhya vivāhādyevoktam - na tu niṣekāditvena. kiñca sūtropakrame\*{677}\* saṃskāragaṇanāyām api niṣekas tu saṃskāratvena vā śabdamātreṇa vā na pratipāditaḥ. kiñca >caturyyāṃ snātāyom<\*{678}\* ityādinā pṛthaktvena vidhīyamānasya garbhādhānasya lakṣaṇapratipādanābhāvāt viśiṣya kālanirūpaṇābhāvāc ca.\*{679}\*>
+[83.1-6] atra āpastambīyā ūcuḥ. "yady asmākaṃ niṣekādyāḥ saṃskārā na bhavantīty ucyate tarhi yuṣmākam api tathaiva, bhavat sūtre 'pi\*{674}\* ⟩yato etad dhutaḥ prahutaḥ\*{675}\* āhutaḥ śūlagavo baliharaṇaṃ pratyavarohaṇam aṣṭakā pārvaṇahoma itī  
+⟨\*{676}\*ty ārabhya vivāhādyevoktam - na tu niṣekāditvena. kiñca sūtropakrame\*{677}\* saṃskāragaṇanāyām api niṣekas tu saṃskāratvena vā śabdamātreṇa vā na pratipāditaḥ. kiñca ⟩caturyyāṃ snātāyom⟨\*{678}\* ityādinā pṛthaktvena vidhīyamānasya garbhādhānasya lakṣaṇapratipādanābhāvāt viśiṣya kālanirūpaṇābhāvāc ca.\*{679}\*⟩
 
 [vaikhānasānām eva niṣekādisaṃskāravattvam]
 
@@ -4108,7 +4108,7 @@ Daśavidhahetunirūpaṇa
 
 [^82]: !{94}! Bezug auf TĀ 1.23.3; s. DHN[D] 8.15-19.
 
-[^83]: !{95}! DHN[T] 96 statt DHN[D] 9.15-19: sa prajāpatir evaṃvi(dhānyannādau)dhas svakāryāsādhakāṃ dṛṣṭvā kiñcid viṣādam āpannaḥ punar api svakāraṇaṃ bhagavantaṃ dhyānaparyāyanāma khananenātoṣayat. "ye nakhā" iti bhagavadanugrahavikasite prajāpater manasi vaikhānasā nāma ṛṣayas sambhūtāḥ ye nakhā ity atrādyantavarṇaviparyayo bhavati. kaśyapaḥ >>>paśyako bhavatī"tivat.
+[^83]: !{95}! DHN[T] 96 statt DHN[D] 9.15-19: sa prajāpatir evaṃvi(dhānyannādau)dhas svakāryāsādhakāṃ dṛṣṭvā kiñcid viṣādam āpannaḥ punar api svakāraṇaṃ bhagavantaṃ dhyānaparyāyanāma khananenātoṣayat. "ye nakhā" iti bhagavadanugrahavikasite prajāpater manasi vaikhānasā nāma ṛṣayas sambhūtāḥ ye nakhā ity atrādyantavarṇaviparyayo bhavati. kaśyapaḥ ⟩⟩⟩paśyako bhavatī"tivat.
 
 [^84]: !{96}! DHN[T] 96: kālahalacsvarakartṛyaṅāṃ.
 
@@ -4610,7 +4610,7 @@ Daśavidhahetunirūpaṇa
 
 [^330]: !{372}! MBh: sarvāṃl lokān prapaśyāmi.
 
-[^331]: !{373}! Vgl. die folgende Stelle mit JayākhyaS 22.78-80: [pavitrotsavānte kṛtasya yatyādibhyo dānasya phalādhikyakathanam]: pañca vaikhānasāntāś ca yatipūrvāś ca nārada / āptādipañcabhedena catvāro brāhmaṇādayaḥ // pañca yogaratādyās tu śāstrasandhārakāntimāḥ <śāstrasaṃdhārakāntimāḥ> / asaṃkhyaṃ yataye dattaṃ vaiṣṇavāya prakīrtim \<prakīrtitam> // viddhi koṭiguṇañ \<koṭiguṇaṃ> caiva dattam ekāntine tu yat / tasmād daśaśatāṃśonaṃ dattaṃ yac chikhine tu vai //.
+[^331]: !{373}! Vgl. die folgende Stelle mit JayākhyaS 22.78-80: [pavitrotsavānte kṛtasya yatyādibhyo dānasya phalādhikyakathanam]: pañca vaikhānasāntāś ca yatipūrvāś ca nārada / āptādipañcabhedena catvāro brāhmaṇādayaḥ // pañca yogaratādyās tu śāstrasandhārakāntimāḥ ⟨śāstrasaṃdhārakāntimāḥ⟩ / asaṃkhyaṃ yataye dattaṃ vaiṣṇavāya prakīrtim ⟨prakīrtitam⟩ // viddhi koṭiguṇañ ⟨koṭiguṇaṃ⟩ caiva dattam ekāntine tu yat / tasmād daśaśatāṃśonaṃ dattaṃ yac chikhine tu vai //.
 
 [^332]: !{374}! PārameśvaraS: yatipūrvāṃs tathaiva ca.
 

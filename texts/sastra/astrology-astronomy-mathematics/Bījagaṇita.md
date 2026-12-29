@@ -359,7 +359,7 @@ daśa-pañca-karaṇī-antaram ekas bāhus paras ca ṣaṭ karaṇī/
 bhūs aṣṭādaśa karaṇī rūpa-ūnā lambam ācakṣva// 105 //
 
 asamāna-sama-chedān rāśīn tān caturas vada/  
-yad-aikyam yad-ghana-aikyam vā yeṣām varg-aikya-saṃmitam// [āpaṭe: -dhana- < -ghana-] // 106 //
+yad-aikyam yad-ghana-aikyam vā yeṣām varg-aikya-saṃmitam// [āpaṭe: -dhana- ⟨ -ghana-] // 106 //
 
 tri-asra-kṣetrasya yasya syāt phalam karṇena saṃmitam/  
 dos-koṭi-śruti-ghātena samam yasya ca tad-vat// 107 //
@@ -379,7 +379,7 @@ bhuvi nṛpa-mita-hasteṣu aṅga lagnam tad-agram kathaya katiṣu mūlāt e�
 cakra-krauñca-ākulita-salile kva api dṛṣṭam taḍāge toyāt ūrdhvam kamala-kalikā-agram vitasti-pramāṇam/  
 mandam mandam calitam anilena āhatam hasta-yugme tasmin magnam gaṇaka kathaya kṣipram ambu-pramāṇam// 112 //
 
-vṛkṣāt hasta-śata-ucchrayāt śata-yuge vāpīm kapis kas api agāt uttīrya atha paras drutam śruti-pathāt proḍḍīya kiṃcit drumāt/ [āpaṭe: kiṃci < kiṃcit]  
+vṛkṣāt hasta-śata-ucchrayāt śata-yuge vāpīm kapis kas api agāt uttīrya atha paras drutam śruti-pathāt proḍḍīya kiṃcit drumāt/ [āpaṭe: kiṃci ⟨ kiṃcit]  
 jātā evam samatā tayos yadi gatau uḍḍīya-mānam kiyat vidvan ced su-pariśramas asti gaṇite kṣipram tat ācakṣva me// 113 //
 
 pañcadaśa-daśa-kara-ucchrāya-veṇvos ajñāta-madhya-bhūmikayos/  

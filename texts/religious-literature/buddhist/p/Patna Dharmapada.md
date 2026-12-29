@@ -751,7 +751,7 @@ Uv5:3
 priyaṃ pratītyeha tad asti sarvaṃ priye 'sati syān na kathaṃ cid etat ||
 
 85  
-tassā hi te sukhi\<khi>no vītaśokā yesaṃ priyaṃ nāsti like |  
+tassā hi te sukhi⟨khi⟩no vītaśokā yesaṃ priyaṃ nāsti like |  
 tassā aśokaṃ virajaṃ prātthayānā priyaṃ na kayirātha kahiṃci loke ||
 
 Uv5:4  
@@ -1845,7 +1845,7 @@ eṣānuśaṃso dharme sucīrne na durgatiṃ gacchati dharmacārī ||
 
 228  
 dhammo have rakkhati dhammacārī dhammo sucinno sukhāya dahāti |  
-esā 'nuśaṃso dhamme sucinne na doggatiṃ gaccha\<ccha>ti brahmacārī ||
+esā 'nuśaṃso dhamme sucinne na doggatiṃ gaccha⟨ccha⟩ti brahmacārī ||
 
 229 Dhp155  
 acarittā brahmaceraṃ aladdhā yovvane dhanaṃ |  
@@ -2076,7 +2076,7 @@ evaṃ lokaṃ avekṣaṃ vai mṛtyurājaṃ na paśyati ||
 
 259 Dhp148  
 parijinnam idaṃ rūpaṃ roganīḍaṃ prabhaṃguraṃ |  
-bhijjīhiti\<ti> pūtisaṃdeho maraṇāttaṃ hi jīvitaṃ ||
+bhijjīhiti⟨ti⟩ pūtisaṃdeho maraṇāttaṃ hi jīvitaṃ ||
 
 Uv1:34  
 parijīrṇam idaṃ rūpaṃ roganīḍaṃ prabhaṅguram |  
@@ -2137,7 +2137,7 @@ saṃbodhyaṅgeṣu yeṣāṃs tu samyak cittaṃ subhāvitam |
 kṣīṇāsavā vāntadoṣās te loke parinirvṛtāḥ ||
 
 266 Dhp292  
-yad\<a>hi kiccaṃ tad apaviddhaṃ akiccaṃ puna kīrati |  
+yad⟨a⟩hi kiccaṃ tad apaviddhaṃ akiccaṃ puna kīrati |  
 unnaddhānāṃ pramattānāṃ tesaṃ vaddhaṃti āsavā ||
 
 Uv4:19a-d  
@@ -2182,7 +2182,7 @@ tathā samādhilābhena viviktaśayanena vā ||
 
 272 Dhp272  
 phusāma nekkhaṃmasukhaṃ apṛthujjanasevitaṃ |  
-bhikkhū vi\<ssa>śśāsamāpādi aprāpyāsavakkhayaṃ ||
+bhikkhū vi⟨ssa⟩śśāsamāpādi aprāpyāsavakkhayaṃ ||
 
 Uv32:32  
 bhikṣur viśvāsam āpadyet aprāpte hy āsavakṣaye |  
@@ -2733,7 +2733,7 @@ cittasya damanaṃ sādhu cittaṃ dāntaṃ sukhāvaham ||
 
 346 Dhp36  
 sududdaśaṃ sunipuṇaṃ yathakāmanipātinaṃ |  
-cittaṃ rakkheya medhāvī tad\<a>hi guttaṃ sukhāvahaṃ ||
+cittaṃ rakkheya medhāvī tad⟨a⟩hi guttaṃ sukhāvahaṃ ||
 
 347 Dhp39  
 anapāśrayamāṇassa ananvāhatacetaso |  
@@ -2987,7 +2987,7 @@ yaś cātmānaṃ jayet ekaṃ saṃgrāmo durjayaḥ sa vai ||
 
 379 Dhp106c-f  
 māse māse sahasreṇa yo yajeya śataṃ samā |  
-ekaṃ ca bhāvi\<tta>tāttānaṃ muhuttam api pūjaye |  
+ekaṃ ca bhāvi⟨tta⟩tāttānaṃ muhuttam api pūjaye |  
 sā eva paujanā śreyo yac cha vaśśaśataṃ hutaṃ ||
 
 Uv24:16c-f (māse māse sahasreṇa yo yajeya śataṃ samā |)

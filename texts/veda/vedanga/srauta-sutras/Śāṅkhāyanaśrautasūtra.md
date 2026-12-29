@@ -128,19 +128,19 @@ keywords:
 
 1.4.6: trir.him.kṛtya /
 
-1.4.7: <.pra.vo.vājā>ity.upasaṃdhāya.madhyamayā.vācā /
+1.4.7: ⟨.pra.vo.vājā⟩ity.upasaṃdhāya.madhyamayā.vācā /
 
-1.4.8: <.agna.ā.yāhi.vītaya>.<.īḷenya>.iti.tṛcau /
+1.4.8: ⟨.agna.ā.yāhi.vītaya⟩.⟨.īḷenya⟩.iti.tṛcau /
 
-1.4.9: <.agnim.dūtam.vṛṇīmaha>.ity.ekā /
+1.4.9: ⟨.agnim.dūtam.vṛṇīmaha⟩.ity.ekā /
 
-1.4.10: <.samidhyamāno.adhvara>.ity.ekā /
+1.4.10: ⟨.samidhyamāno.adhvara⟩.ity.ekā /
 
 1.4.11: tisraḥ.sāptadaśye /
 
 1.4.12: tad.anyatra.sāyanābhyām.darśa.pūrṇa.māsābhyām /
 
-1.4.13: <.samiddho.agna.āhuta>.iti.dve /
+1.4.13: ⟨.samiddho.agna.āhuta⟩.iti.dve /
 
 1.4.14: agne.mahān.asi.brāhmaṇa.bhārata.iti.praṇavena.saṃdhāya /
 

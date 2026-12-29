@@ -139,7 +139,7 @@ tadāhuḥ | kiṃ hitaṃ kimupahitamiti prāṇa eva hitaṃ vāgupahitam prā
 
 6.1.2.[16]
 
-so >syaiṣa citya āsīt | cetavyo hyasyāsīttasmāccityaścitya u evāyaṃ yajamānasya bhavati cetavyo hyasya bhavati tasmādveva cityaḥ
+so ⟩syaiṣa citya āsīt | cetavyo hyasyāsīttasmāccityaścitya u evāyaṃ yajamānasya bhavati cetavyo hyasya bhavati tasmādveva cityaḥ
 
 6.1.2.[17]
 
@@ -871,7 +871,7 @@ tribhiranvicati | trivṛdagniryāvānagniryāvatyasya mātrā tāvataivainameta
 
 6.3.3.[1]
 
-pradīptā ete 'gnayo bhavanti | atha mṛdamacayantīme vai lokā ete 'gnayaste yadā pradīptā athaita ime lokāḥ puro vā etadebhyo lokebhyo >gre devāḥ karmānvaicaṃstadyadetānagnīnatītya mṛdamāharati tadenam puraibhyo lokebhyo 'nvicati
+pradīptā ete 'gnayo bhavanti | atha mṛdamacayantīme vai lokā ete 'gnayaste yadā pradīptā athaita ime lokāḥ puro vā etadebhyo lokebhyo ⟩gre devāḥ karmānvaicaṃstadyadetānagnīnatītya mṛdamāharati tadenam puraibhyo lokebhyo 'nvicati
 
 6.3.3.[2]
 

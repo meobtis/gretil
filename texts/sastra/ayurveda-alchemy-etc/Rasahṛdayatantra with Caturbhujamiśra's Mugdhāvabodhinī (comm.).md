@@ -444,7 +444,7 @@ sūtalohādinā dehamanityaṃ nityaṃ bhavet ayameva yatna iti tātparyārtha�
 
 ### 1.12-13
 
-\<Auflösung Pflanzen -> amaratva>  
+⟨Auflösung Pflanzen → amaratva⟩  
 kāṣṭhauṣadhyo nāge nāgaṃ vaṅge vaṅgamapi līyate śulve /  
 śulvaṃ tāre tāraṃ kanake kanakaṃ ca līyate sūte // 1.12 //
 
@@ -849,7 +849,7 @@ kiṃviśiṣṭāḥ saṃskārāḥ pratikarmanirmalāḥ karma karma prati ni
 
 ### 2.1-2
 
-<18 saṃskāras>
+⟨18 saṃskāras⟩
 
 svedanamardanamūrchotthāpanapātananirodhaniyamāśca /  
 dīpanagaganagrāsapramāṇamatha cāraṇavidhānaṃ ca // 2.1 //
@@ -866,7 +866,7 @@ sa śrīmān kārayāmāsa vṛttiṃ mugdhāvabodhinīm // 2.1-2:1 //
 
 ### 2.3
 
-<1. svedana>  
+⟨1. svedana⟩  
 āsurīpaṭukaṭukatrayacitrārdrakamūlakaiḥ kalāṃśaistu /  
 sūtasya kāñjikena tridinaṃ mṛduvahninā svedaḥ // 2.3 //
 
@@ -910,7 +910,7 @@ iti dolāyantralakṣaṇam // 2.3:15 //
 
 ### 2.4
 
-<2. mardana>  
+⟨2. mardana⟩  
 guḍadagdhorṇālavaṇair mandiradhūmeṣṭakāsurīsahitaiḥ /  
 rasaṣoḍaśāṃśamānaiḥ sakāñjikairmardanaṃ tridinam // 2.4 //
 
@@ -947,7 +947,7 @@ pālyāṃ hy aṅgulavistaraśca masṛṇo 'tīvārdhacandropamo gharṣo dvā
 
 ### 2.5-6
 
-<3. mūrchana>  
+⟨3. mūrchana⟩  
 malaśikhiviṣābhidhānā rasasya naisargikās trayo doṣāḥ /  
 mūrchāṃ malena kurute śikhinā dāhaṃ viṣeṇa mṛtyuṃ ca // 2.5 //
 
@@ -1023,7 +1023,7 @@ iti rasasāre // 2.5-6:26 //
 
 ### 2.7
 
-\<saṃskāra:: utthāpana>  
+⟨saṃskāra:: utthāpana⟩  
 amunā vimardanena hi suviśuddho nāgavaṅgaparimuktaḥ /  
 sūtaḥ pātanayantre samutthitaḥ kāñjikakvāthāt // 2.7 //
 
@@ -1063,7 +1063,7 @@ iti // 2.7:14 //
 
 ### 2.8
 
-\<saṃskāra:: pātana:: ūrdhvapātana>  
+⟨saṃskāra:: pātana:: ūrdhvapātana⟩  
 kṛtvā tu śulbapiṣṭiṃ nipātyate nāgavaṅgaśaṅkātaḥ /  
 tasmindoṣān muktvā nipatati śuddhas tathā sūtaḥ // 2.8 //
 
@@ -1104,7 +1104,7 @@ iti // 2.8:12 //
 
 ### 2.9-16
 
-\<pātanayantra>  
+⟨pātanayantra⟩  
 aṣṭāṅgulavistāraṃ dairghyeṇa daśāṅgulaṃ tv adhobhāṇḍam /  
 kaṇṭhādadhaḥ samucchritaṃ caturaṅgulaṃ kṛtajalādhāram // 2.9 //
 
@@ -1114,12 +1114,12 @@ upariṣṭāccipiṭaghaṭī deyodaraṣoḍaśāṅgulaviśālā // 2.10 //
 tasminn ūrdhvabhāṇḍe nipātitaḥ sakaladoṣanirmuktaḥ /  
 sutarāṃ bhavati rasendro dravye ca rasāyane yogyaḥ // 2.11 //
 
-\<adhaḥpātana>  
+⟨adhaḥpātana⟩  
 kṛtvā ca naṣṭapiṣṭiṃ triphalāśikhiśigrurājikāpaṭubhiḥ /  
 saṃlepya cordhvabhāṇḍe dīptaikapalairadhaḥpātyaḥ // 2.12 //
 
 athavā dīpakayantre nipātitaḥ sakaladoṣanirmuktaḥ /  
-\<tiryakpātana>  
+⟨tiryakpātana⟩  
 tiryakpātanavidhinā nipātyaḥ sūtarājastu // 2.13 //
 
 ślakṣṇīkṛtamabhradalaṃ rasendrayuktaṃ tathāranālena /  
@@ -1128,7 +1128,7 @@ khalve dattvā mṛditaṃ yāvat tannaṣṭapiṣṭatām eti // 2.14 //
 kuryāt tiryakpātanapātitasūtaṃ krameṇa dṛḍhavahnau /  
 saṃsvedya pātyate'sau na patati yāvaddṛḍhaścāgniḥ // 2.15 //
 
-\<nirodhana>  
+⟨nirodhana⟩  
 mardanamūrchanapātaiḥ kadarthito bhajati mandavīryatvāt /  
 sṛṣṭyambujair nirodhāllabdhāpyāyo na ṣaṇḍhaḥ syāt // 2.16 //
 
@@ -1170,7 +1170,7 @@ iti // 2.9-16:12 //
 
 ### 2.17
 
-<7. niyamana>  
+⟨7. niyamana⟩  
 iti labdhavīryaḥ samyak capalo'sau saṃniyamyate tadanu /  
 phaṇinayanāmbujamārkavakarkoṭīciñcikāsvedāt // 2.17 //
 
@@ -1204,7 +1204,7 @@ ghaṭayantramidaṃ proktaṃ tadāpyāyanakaṃ smṛtam iti // 2.17:10 //
 
 ### 2.18
 
-<8. dīpana>  
+⟨8. dīpana⟩  
 bhūkhagaṭaṅkaṇamaricair lavaṇāsurīśigrukāñjikais tridinam /  
 svedena dīpito'sau grāsārthī jāyate sūtaḥ // 2.18 //
 
@@ -1240,7 +1240,7 @@ iti // 2.18:11 //
 
 ### 2.19
 
-\<cāraṇa>  
+⟨cāraṇa⟩  
 iti dīpito viśuddhaḥ pracalitavidyullatāsahasrābhaḥ /  
 bhavati yadā rasarājaś cāryo satvādi tadā bījam // 2.19 //
 
@@ -1258,7 +1258,7 @@ kiṃ kṛtvā cāryaḥ idamagre vakṣyamāṇaṃ kiṃcit dhātūparasamahā
 
 ### 2.20
 
-\<cāraṇa:: samukha, nirmukha>  
+⟨cāraṇa:: samukha, nirmukha⟩  
 pītakriyāsu pītaṃ śvetaṃ tārakriyāsu mukham ādau /  
 deyaṃ khalve ghṛṣṭo divyauṣadhibhiḥ sa nirmukhaś carati // 2.20 //
 
@@ -1472,7 +1472,7 @@ saṃdhānaṃ ca vāsanauṣadhayaśca tābhiḥ kṛtvā ye nirmukhasamukhā e
 
 ### 3.5
 
-\<abhra:: preparation for cāraṇa>  
+⟨abhra:: preparation for cāraṇa⟩  
 niścandrikaṃ hi gaganaṃ kṣārāmlairbhāvitaṃ tathā rudhiraiḥ /  
 sṛṣṭitrayanīrakaṇātumbarurasamarditaṃ carati // 3.5 //
 
@@ -1514,7 +1514,7 @@ iti // 3.5:15 //
 
 ### 3.6
 
-\<mercury:: abhracāraṇa>  
+⟨mercury:: abhracāraṇa⟩  
 yavaciñcikāmbupuṭitaṃ tanmūlaśatāvarīgadākulitam /  
 ghanaravaśigrupunarnavarasabhāvitamabhrakaṃ carati // 3.6 //
 
@@ -1572,7 +1572,7 @@ iti nirmukhacāraṇam // 3.6:19 //
 
 ### 3.7-9
 
-<āranāla for jāraṇa>  
+⟨āranāla for jāraṇa⟩  
 sarjīkṣitikhagaṭaṅkaṇalavaṇānvitam arkabhājane tridinam /  
 paryuṣitamāranālaṃ gaganādiṣu bhāvane śastam // 3.7 //
 
@@ -1730,7 +1730,7 @@ samukhaṃ nirmukhamathavā tulyaṃ dviguṇaṃ caturguṇaṃ vāpi /
 aṣṭaguṇaṃ ṣoḍaśaguṇamathavā dvātriṃśatāguṇitam // 3.12 //
 
 iti pattrābhrakam uktaṃ tena vidhānena cārayetsūtam /  
-\<cāraṇa>  
+⟨cāraṇa⟩  
 grāsaḥ piṣṭī garbhastrilakṣaṇā cāraṇā bhavati // 3.13 //
 
 \*Comm. Mugdhāvabodhinī:
@@ -1753,7 +1753,7 @@ kathaṃ grāsaḥ abhrakasya grāsanaṃ nirmukhatvena samukhatvena vāparā pi
 
 ### 3.14-15
 
-\<wrong ideas about jāraṇa>  
+⟨wrong ideas about jāraṇa⟩  
 dolanavidhinā yair api nānāvidhabhaṅgasaṃskṛtaṃ gaganam /  
 cāraṇavidhau pradiṣṭaṃ dṛṣṭaṃ noddhūyamānaṃ taiḥ // 3.14 //
 
@@ -1795,7 +1795,7 @@ iti yaduktaṃ tadasamañjasamiti bhāvaḥ // 3.14-15:13 //
 
 ### 3.16
 
-\<golakamukha>  
+⟨golakamukha⟩  
 tailādikataptarase hāṭakatārādigolakamukhena /  
 carati ghanaṃ rasarājo hemādibhir eti piṇḍatvam // 3.16 //
 
@@ -1836,7 +1836,7 @@ iti // 3.16:12 //
 
 ### 3.17
 
-\<mukha:: śukapicchamukha>  
+⟨mukha:: śukapicchamukha⟩  
 anye svacchaṃ kṛtvā śukapicchamukhena cārayanti ghanam /  
 siddhopadeśavidhinā āśitagrāse na śuṣkeṇa // 3.17 //
 
@@ -1865,7 +1865,7 @@ iti // 3.17:9 //
 
 ### 3.18
 
-\<mercury:: cāraṇa>  
+⟨mercury:: cāraṇa⟩  
 athavā mākṣikagaganaṃ samabhāgaṃ paṭuyutaṃ pakvam /  
 prakṣipya lohapātre svedāntaścarati kṛṣṇābhram // 3.18 //
 
@@ -1909,7 +1909,7 @@ gandhābhrakapraveśena pakṣachinno 'calo bhaved iti bhāvaḥ // 3.19:8 //
 
 ### 3.20
 
-\<sulfur:: special role in alchemy>  
+⟨sulfur:: special role in alchemy⟩  
 rasarājarāgadāyī bījānāṃ pākajāraṇasamarthaḥ /  
 sūtakapakṣacchedī rasabandhe gandhako 'bhihitaḥ // 3.20 //
 
@@ -1927,7 +1927,7 @@ punaḥ kuto bījānāṃ pākajāraṇasamarthaḥ pākaśca jāraṇaṃ ca p�
 
 ### 3.21-25
 
-\<mercury:: māraṇa, pakṣacheda>  
+⟨mercury:: māraṇa, pakṣacheda⟩  
 dattvā khalve truṭiśo gandhakam ādau rasaṃ ca truṭiśo'pi /  
 tāvacca mardanīyaṃ yāvatsā piṣṭikā bhavati // 3.21 //
 
@@ -1980,7 +1980,7 @@ athavā samuccaye avyayo rekārthasambandhāt pakṣāntare ca // 3.21-23:18 //
 
 ### 3.24-25
 
-\<mercury:: māraṇa, compound with gold>
+⟨mercury:: māraṇa, compound with gold⟩
 
 athavā gandhakapiṣṭiṃ paktvā drutagandhakasya madhye tu // 3.24 //
 
@@ -2125,7 +2125,7 @@ kimbhūtaḥ san niyamanaṃ bandhanaṃ ca pnoti niruddhaprasaraḥ san niruddh
 
 ### 4.4
 
-\<pakṣaccheda>  
+⟨pakṣaccheda⟩  
 pakṣacchedamakṛtvā rasabandhaṃ kartum īhate yastu /  
 bījaireva hi sa jaḍo vāñchatyajitendriyo mokṣam // 4.4 //
 
@@ -2166,9 +2166,9 @@ sa pakṣacchinnaḥ sūta iti // 4.5:6 //
 
 ### 4.6
 
-\<abhra:: subtypes>  
+⟨abhra:: subtypes⟩  
 śvetādicaturvarṇāḥ kathitāste sthūlatārakārahitāḥ /  
-\<abhra:: subtypes:: reaction to heating>  
+⟨abhra:: subtypes:: reaction to heating⟩  
 vajrī satvaṃ muñcatyapare dhmātāśca kācatāṃ yānti // 4.6 //
 
 \*Comm. Mugdhāvabodhinī:
@@ -2185,7 +2185,7 @@ apare pinākanāgabhekāhvayāḥ dhmātāḥ santaḥ kācatāṃ yānti kācā
 
 ### 4.7
 
-\<abhra:: subtypes:: potency>  
+⟨abhra:: subtypes:: potency⟩  
 sitaraktāsitapītā ye kecidudāhṛtā ghanā loke /  
 alpabalā niḥsattvā vajrī śreṣṭhastu sarveṣām // 4.7 //
 
@@ -2203,7 +2203,7 @@ sarveṣāṃ caturvarṇānāṃ madhye vajrī vajrasaṃjñakaḥ śreṣṭha
 
 ### 4.8
 
-\<abhra:: inedible variants>  
+⟨abhra:: inedible variants⟩  
 sūte'pi rasāyanināṃ yojyaṃ parikīrtitaṃ paraṃ satvam /  
 trividhaṃ gaganamabhakṣyaṃ kācaṃ kiṭṭaṃ ca pattrarajaḥ // 4.8 //
 
@@ -2223,7 +2223,7 @@ kiṃ tattrividham ekaṃ kācaṃ vahnau dhamanātkācākāratāṃ nītaṃ dv
 
 ### 4.9
 
-\<abhra:: sattva>  
+⟨abhra:: sattva⟩  
 muñcati satvaṃ dhmātas tṛṇasāravikārakair ghanaḥ svinnaḥ /  
 parihṛtya kācakiṭṭaṃ grāhyaṃ sāraṃ prayatnena // 4.9 //
 
@@ -2237,7 +2237,7 @@ punaḥ kācaṃ kiṭṭaṃ ca parihṛtya sattvaṃ patitakācakiṭṭayukta
 
 ### 4.10
 
-\<abhra:: sattva:: pātana>  
+⟨abhra:: sattva:: pātana⟩  
 svedya baddhvā piṇḍaṃ māhiṣadadhidugdhamūtraśakṛdājyaiḥ /  
 atha paṃcagavyayuktaḥ satvaṃ pātayati lohanibham // 4.10 //
 
@@ -2254,7 +2254,7 @@ etatpiṇḍaṃ lohanibhaṃ muṇḍaprabhaṃ sattvaṃ pātayati pūrvasaṃ
 
 ### 4.11
 
-\<sattva:: extract from cool minerals>  
+⟨sattva:: extract from cool minerals⟩  
 sūryātapapītarasāḥ svalpaṃ muñcanti dhātavaḥ satvam /  
 svasthānasthāḥ santo muñcanti ta eva bhūyiṣṭham // 4.11 //
 
@@ -2294,11 +2294,11 @@ dvistrirevamaśeṣaṃ tu dhmātaḥ sattvaṃ vimuñcati // 4.12:7 //
 
 ### 4.13-14
 
-\<abhra:: sattva:: "eaten" without a mukha>  
+⟨abhra:: sattva:: "eaten" without a mukha⟩  
 yadi lohanibhaṃ patitaṃ jātaṃ gaganasya tadrasaścarati /  
 milati ca sarvadvandve hyauṣadhibhiścarati vināpi mukhaiḥ // 4.13 //
 
-\<abhra:: sattva:: produces a mukha>  
+⟨abhra:: sattva:: produces a mukha⟩  
 mākṣikasahitaṃ gaganaṃ dhmātaṃ satvaṃ mukhapradaṃ bhavati /  
 tadanu ca nāgairvaṅgaiḥ sahitaṃ ca mukhapradaṃ satvam // 4.14 //
 
@@ -2318,7 +2318,7 @@ vā sukhapradaṃ iti pāṭhaḥ asmin yoge bahukleśaṃ vihāya sukhena cāra
 
 ### 4.15
 
-\<abhra:: sattva:: induction of garbhadruti, rañjana and bandhana>  
+⟨abhra:: sattva:: induction of garbhadruti, rañjana and bandhana⟩  
 mākṣikasatve yogādghanasatvaṃ carati sūtako nikhilam /  
 niyataṃ garbhadrāvī sa rajyate badhyate caivam // 4.15 //
 
@@ -2340,7 +2340,7 @@ evamamunā vidhānena saha sūtakaḥ pārado rajyate rāgavān bhavati badhyate
 
 ### 4.16
 
-\<abhra:: sattva:: for bandhana of mercury>  
+⟨abhra:: sattva:: for bandhana of mercury⟩  
 satvaṃ ghanasya kāntaṃ tālakayuktaṃ surundhitaṃ dhmātam /  
 vāraistribhiriha satvaṃ bhavati rasendrabandhakāri param // 4.16 //
 
@@ -2361,7 +2361,7 @@ iti // 4.16:5 //
 
 ### 4.17
 
-\<abhra:: sattva:: induction of garbhadruti>  
+⟨abhra:: sattva:: induction of garbhadruti⟩  
 lohaṃ cābhrakasatvaṃ tālakasamabhāgasāritaṃ carati /  
 abhiṣavayogāccāṅgulimṛditaṃ garbhe ca taddravati // 4.17 //
 
@@ -2381,7 +2381,7 @@ lohasya trayo daśabhedānāṃ madhyāt kenāpi bhedena sahayogaḥ kārya iti 
 
 ### 4.18
 
-\<abhra:: sattva:: induction of cāraṇa>  
+⟨abhra:: sattva:: induction of cāraṇa⟩  
 vaṃgamatho ghanasatvaṃ tālakaṣaḍbhāgasāritaṃ carati /  
 abhiṣavayogāccarati vrajati raso nātra sandehaḥ // 4.18 //
 
@@ -2401,7 +2401,7 @@ vaṅgasya laghudravitvāt ṣaḍaṃśayogastālakasya yuktaḥ lohajāteḥ k
 
 ### 4.19-20
 
-\<abhra:: sattva:: induction of cāraṇa>  
+⟨abhra:: sattva:: induction of cāraṇa⟩  
 bahalaṃ suvarṇavarṇaṃ niculapuṭaiḥ patati pañcabhiḥ satvam /  
 vaṭakīkṛtamṛtagaganaṃ nirañjanaṃ kiṭṭarahitaṃ ca // 4.19 //
 
@@ -2434,7 +2434,7 @@ abhrasattvamevaṃ kṛtaṃ sat carati grasati rasaḥ ityadhyāhāraḥ // 4.1
 
 ### 4.21-22
 
-<śulvābhra:: production>  
+⟨śulvābhra:: production⟩  
 ghanasatvaśulbamākṣikasamabhāganiyojitaṃ tathā militam /  
 tacchulbābhraṃ kathitaṃ carati raso jīryati kṣipram // 4.21 //
 
@@ -2469,7 +2469,7 @@ lohakhalvasya kathanāt taptakhalvake mardanaṃ kuryāditi tātparyārthaḥ //
 
 ### 4.23
 
-\<bhasman (of diff. metals):: rañjana>  
+⟨bhasman (of diff. metals):: rañjana⟩  
 iti tīkṣṇaśulbanāgaṃ mākṣikayuktaṃ ca tatkṛtaṃ khoṭam /  
 tadbhasma ca puṭavidhinā nirvyūḍhaṃ satvarañjakaṃ bhavati // 4.23 //
 
@@ -2517,7 +2517,7 @@ sarvajña eva rasakriyāyāṃ pravarteteti bhāvaḥ // 4.25:3 //
 
 ### 4.26
 
-\<abhra:: sattva:: grāsa:: only abhra part is "eaten">  
+⟨abhra:: sattva:: grāsa:: only abhra part is "eaten"⟩  
 gaganagrāsarahasyaṃ vakṣyāmyekaṃ ghanārkasaṃyogāt /  
 kevalamabhrakasatvaṃ grasate yatnānna sarvāṅgam // 4.26 //
 
@@ -2584,7 +2584,7 @@ yena saṃskāreṇa rasarājasya garbhe rasodare bījāni dhātūpadhātujātā
 
 ### 5.4
 
-\<garbhadrutiyogyabīja (1)>  
+⟨garbhadrutiyogyabīja (1)⟩  
 samamākṣikakṛtavāpaṃ samamākṣikasatvasaṃyutaṃ hema /  
 garbhe dravati ca jarati ca jaritaṃ badhnāti nānyathā sūtam // 5.4 //
 
@@ -2606,7 +2606,7 @@ mākṣikasya vāpo hemno varṇotkarṣaprada iti bhāvaḥ // 5.4:7 //
 
 ### 5.5
 
-\<tārāriṣṭa>  
+⟨tārāriṣṭa⟩  
 mākṣikasatvaṃ hemnā pādādikajāritaṃ drutaṃ sūte /  
 tārāriṣṭaṃ kurute varakanakaṃ pattralepena // 5.5 //
 
@@ -2622,7 +2622,7 @@ hemamākṣikasatvajāritasya rūpyapatralepena kanakaṃ syāditi vyaktārtha�
 
 ### 5.6
 
-\<garbhadruti:: test for \~>  
+⟨garbhadruti:: test for \~⟩  
 samarasatāṃ yadi yāto vastrādgalito'dhikaśca tulanāyām /  
 grāso drutaḥ sa garbhe drutvāsau jīryate kṣipram // 5.6 //
 
@@ -2636,7 +2636,7 @@ punarasau raso drutvā dravarūpaṃ śīghraṃ prāpto jīryati dhātūnapi vi
 
 ### 5.7
 
-\<Rolle von tāpyasattva>  
+⟨Rolle von tāpyasattva⟩  
 na biḍairnāpi kṣārairna snehairdravati hemaṃ tāraṃ vā /  
 mākṣikasatvena vinā tridinaṃ nihitena raktena // 5.7 //
 
@@ -2676,7 +2676,7 @@ iti // 5.7:9 //
 
 ### 5.8-12
 
-\<mercury:: cāraṇa, garbhadruti>  
+⟨mercury:: cāraṇa, garbhadruti⟩  
 lavaṇaṃ devīsvarasaplutam ahipatraṃ vicūrṇitaṃ śilayā /  
 etat puṭanatritayāt sumṛtaṃ saṃsthāpayedayaḥpātre // 5.8 //
 
@@ -2734,7 +2734,7 @@ iti pañcabhiḥ ślokaiḥ kulakam // 5.8-12:19 //
 
 ### 5.13
 
-\<silver:: garbhadruti (in mercury)>  
+⟨silver:: garbhadruti (in mercury)⟩  
 tenaiva tārapatraṃ vidhinā saṃsvedya yantrayogena /  
 jāyeta kṛṣṇavarṇaṃ tattāraṃ dravati garbhe ca // 5.13 //
 
@@ -2752,7 +2752,7 @@ punastasmin yantre dravati caśabdāt rasendrastatpatraṃ jarati tārakṛṣ�
 
 ### 5.14
 
-\<gold, silver:: garbhadruti (\~)>  
+⟨gold, silver:: garbhadruti (\~)⟩  
 athavā balinā vaṅgaṃ nāgābhidhānena yantrayogena /  
 hemāhvaṃ tāraṃ vā dravati ca garbhe na sandehaḥ // 5.14 //
 
@@ -2774,7 +2774,7 @@ caśabdājjarati niḥśeṣatvamāpnoti // 5.14:7 //
 
 ### 5.15
 
-\<rasaka:: garbhadruti (\~)>  
+⟨rasaka:: garbhadruti (\~)⟩  
 rasakaṃ balinā yuktaṃ pūrvoktavidhānayogena /  
 pakvaṃ cūrṇaṃ yāvadbhavati bhṛśaṃ dravati garbhe ca // 5.15 //
 
@@ -2786,7 +2786,7 @@ rasakaṃ kharparikaṃ balinā gandhena saha yuktaṃ sat militaṃ sat samabh�
 
 ### 5.16
 
-\<gold:: garbhadruti>  
+⟨gold:: garbhadruti⟩  
 vyūḍho'tha gandhakāśmā śataguṇasaṃkhyaṃ tathottame hemni /  
 sūte ca bhavati piṣṭirdravati hi garbhe na vismayaḥ kāryaḥ // 5.16 //
 
@@ -2800,7 +2800,7 @@ gandhakāśmā gandhapāṣāṇaḥ śataguṇasaṃkhyaṃ yathā syāttathā 
 
 ### 5.17
 
-\<gold:: bīja for garbhadruti>  
+⟨gold:: bīja for garbhadruti⟩  
 athavā śatanirvyūḍhaṃ rasakavaraṃ śuddhahemni varabījam /  
 bījaṃ jarati rasendre dravati ca garbhe na sandehaḥ // 5.17 //
 
@@ -2812,7 +2812,7 @@ athaveti samuccaye rasakavaraṃ śreṣṭhaṃ kharparikaṃ śuddhahemni pūr
 
 ### 5.18
 
-\<gold:: bīja for garbhadruti>  
+⟨gold:: bīja for garbhadruti⟩  
 athavā tālakasatvaṃ śilayā vā tacca hemni nirvyūḍham /  
 śataguṇamatha mūṣāyāṃ jarati rasendro dravati garbhe ca // 5.18 //
 
@@ -2824,7 +2824,7 @@ tālakasatvaṃ haritālasāraṃ śataguṇaṃ śataguṇitaṃ hemni kanake n
 
 ### 5.19-21
 
-\<lead, tin:: combined māraṇa>  
+⟨lead, tin:: combined māraṇa⟩  
 rasadaradābhrakatāpyavimalāmṛtaśulbalohaparpaṭikā /  
 snuhyarkadugdhapiṣṭaṃ kaṃkuṣṭhaśilāyutaṃ nāgam // 5.19 //
 
@@ -2856,7 +2856,7 @@ nāgavaṅgamāraṇam ekavidham evoktam atas tadbhakṣaṇādiṣu paraspara�
 
 ### 5.22
 
-\<gold:: bīja for garbhadruti>  
+⟨gold:: bīja for garbhadruti⟩  
 mṛtanāgaṃ mṛtavaṅgaṃ mṛtavaraśulvaṃ mṛtaṃ tathā tīkṣṇam /  
 ekaikaṃ hemavare śatanirvyūḍhaṃ dravati garbhe ca // 5.22 //
 
@@ -2868,7 +2868,7 @@ mṛtanāgamiti mṛtaṃ nirjīvatāṃ gataṃ yannāgaṃ sīsakaṃ tathāne
 
 ### 5.23
 
-\<gold:: mahābīja>  
+⟨gold:: mahābīja⟩  
 samagarbhe drutikaraṇaṃ hemno vakṣyāmyahaṃ paraṃ yogam /  
 bhrāmakasasyakacūrṇaṃ śatanirvyūḍhaṃ mahābījam // 5.23 //
 
@@ -2880,7 +2880,7 @@ ihāsmiñśāstre vidhinā śāstroktarītyā yāni bījānyuktāni tāni kartav
 
 ### 5.24-26
 
-\<garbhadruti>  
+⟨garbhadruti⟩  
 athavā gandhakadhūmaṃ tālakadhūmaṃ śilāhvarasakasya /  
 dattvādhomukhamūṣāṃ dīrghatamāṃ kharparasyārdhe // 5.24 //
 
@@ -2914,7 +2914,7 @@ punarbījasahito rasendro 'dhike dāhe sati mriyata ityarthaḥ // 5.24-26:9 //
 
 ### 5.27
 
-\<viḍa:: production>  
+⟨viḍa:: production⟩  
 gandhakatālakaśailāḥ sauvīrakarasakagairikaṃ daradam /  
 kṣārāmlalavaṇāni viḍo mākṣikavaikrāntavimalasamabhāgaiḥ // 5.27 //
 
@@ -2932,7 +2932,7 @@ kaiḥ saha mākṣikavaikrāntavimalasamabhāgaiḥ saha mākṣikaṃ svarṇa
 
 ### 5.28
 
-\<viḍa:: for garbhadruti>  
+⟨viḍa:: for garbhadruti⟩  
 kṛtvā suvarṇapiṣṭīṃ mṛditāṃ ca suveṣṭitāmanenaiva /  
 tripuṭaistapte khalve mṛditā garbhe tathā dravati // 5.28 //
 
@@ -2948,7 +2948,7 @@ khalve mṛditā satī tathā tenaiva prakāreṇa natvanyaprakāreṇa garbhe r
 
 ### 5.29
 
-\<viḍa:: for garbhadruti>  
+⟨viḍa:: for garbhadruti⟩  
 rakte śatanirvyūḍhaṃ netrahitaṃ bhasma vaikrāntakaṃ cātha /  
 vimalaṃ śatanirvyūḍhaṃ grasati samaṃ dravati garbhe ca // 5.29 //
 
@@ -2966,7 +2966,7 @@ tadubhayaṃ vaikrāntaṃ vimalaṃ ca raktaśatanirvyūḍhaṃ sat raso grās
 
 ### 5.30
 
-\<viḍa:: for garbhadruti:: immer mit śatanirvāhaṇa>  
+⟨viḍa:: for garbhadruti:: immer mit śatanirvāhaṇa⟩  
 ye kecidviḍayogāḥ kṣārāmlalavaṇāni dīptavargāśca /  
 sarve śatanirvyūḍhā garbhadrutikārakāḥ kathitāḥ // 5.30 //
 
@@ -2978,7 +2978,7 @@ ye kecidviḍayogā atra granthāntareṣvapi ca kathitāḥ tathā kṣārāmla
 
 ### 5.31-32
 
-\<Menge nirvāhaṇa => grāsa, der assimiliert wird>  
+⟨Menge nirvāhaṇa ⇒ grāsa, der assimiliert wird⟩  
 śatanirvyūḍhe ca samaṃ pādonaṃ pañcasaptativyūḍhe /  
 pañcāśati tadardhaṃ pādaḥ syātpañcaviṃśatike // 5.31 //
 
@@ -3005,7 +3005,7 @@ tu punastadardhe sārdhadvādaśake nirvyūḍhe sati aṣṭāṃśaṃ tadardh
 
 ### 5.33
 
-\<garbhadruti>  
+⟨garbhadruti⟩  
 iti gaditāṃ garbhadrutimabhiṣavayogena cāmlavargeṇa /  
 svedanavidhinā jñātvā mṛditāṃ tapte tu khalvatale // 5.33 //
 
@@ -3019,7 +3019,7 @@ kena abhiṣavayogena abhiṣavaḥ saṃmardanaṃ tasya yogena na kevalamanena
 
 ### 5.34
 
-\<Durchfṃhrung von saṃskāra gemĪ“ den verwendeten bījas usw.>  
+⟨Durchfṃhrung von saṃskāra gemĪ“ den verwendeten bījas usw.⟩  
 jñātvā bījabalābalamardanayogaṃ kṛtaṃ ca rasarāje /  
 svedavidhānaṃ ca puṭaṃ yantraṃ vā vihitarasakarma // 5.34 //
 
@@ -3049,7 +3049,7 @@ iti garbhadrutijāraṇaprakaraṇam // 5.35:4 //
 
 ### 5.36
 
-\<bāhyadruti>  
+⟨bāhyadruti⟩  
 bāhyadrutirati vimalā sphurati hi keṣāṃcideva siddhānām /  
 tebhyaḥ samyak jñātvā kalanāḥ kāryāstathā drutayaḥ // 5.36 //
 
@@ -3071,7 +3071,7 @@ tebhyaḥ samyak jñātvā tathā tenaiva siddhodeśavidhānena drutayo bāhyadr
 
 ### 5.37-38
 
-\<jāraṇa of lead>  
+⟨jāraṇa of lead⟩  
 varanāgaṃ rasarājaṃ bījavaraṃ sāritaṃ tathā tritayam /  
 gandhakaśilālasahitaṃ nirnāgaṃ dīpavartito bhavati // 5.37 //
 
@@ -3092,7 +3092,7 @@ anena vidhinā kṣipraṃ śīghraṃ nirnāgaṃ syāditi // 5.37-38:5 //
 
 ### 5.39-40
 
-\<jāraṇa of lead>  
+⟨jāraṇa of lead⟩  
 kṛtvātra dīrghamūṣāṃ sudṛḍhāṃ dhmātaṃ tu bhasmagartāyām /  
 kṣiptvā śilālacūrṇaṃ paścātsūtaṃ tataḥ śilācūrṇaṃ // 5.39 //
 
@@ -3109,7 +3109,7 @@ tatra tasyāṃ mūṣāyāṃ sakalaṃ samastaṃ nāgaṃ subhakṣitaṃ jī
 
 ### 5.41
 
-\<bīja of nāgajīrṇapārada>  
+⟨bīja of nāgajīrṇapārada⟩  
 jñātvā nāgaṃ truṭitaṃ punarapi dadyādyathā bhavettriguṇam /  
 paścācchuddhaṃ kṛtvā bījavaraṃ yojayettadanu // 5.41 //
 
@@ -3125,7 +3125,7 @@ paścātsūtaṃ śuddhaṃ kṛtvā pāradaṃ nirnāgaṃ vidhāya tadanu nāg
 
 ### 5.42
 
-\<mercury:: jāraṇa of tin>  
+⟨mercury:: jāraṇa of tin⟩  
 athavā tāraṃ vaṅgaṃ sūtaṃ saṃsārya vaṅgaparihīnam /  
 tālakayogena tathā nirvaṅgaṃ yantrayogena // 5.42 //
 
@@ -3139,7 +3139,7 @@ tāraṃ vaṅgaṃ sūtam iti tāraṃ rūpyaṃ vaṅgaṃ khurakaṃ sūtaṃ
 
 ### 5.43
 
-\<mercury:: jāraṇa of tin>  
+⟨mercury:: jāraṇa of tin⟩  
 athavā vastranibaddhaṃ girijatusahitaṃ suveṣṭitaṃ māṣaiḥ /  
 pakvaṃ taile vaṭakaṃ nirvaṅgaṃ jāyate nūnam // 5.43 //
 
@@ -3151,9 +3151,9 @@ athavā tāraṃ vaṅgaṃ vaṭakākāraṃ taile tilodbhave pakvaṃ kuryāt 
 
 ### 5.44-46
 
-\<bīja:: for garbhadruti>  
+⟨bīja:: for garbhadruti⟩  
 piṣṭīstambhaṃ kṛtvā bījavareṇaiva sāritaṃ tadanu /  
-\<bīja:: for garbhadruti>  
+⟨bīja:: for garbhadruti⟩  
 athavā baddharasena tu sahitaṃ bījaṃ surañjitaṃ kṛtvā // 5.44 //
 
 gandhakanihitaṃ sūtaṃ nihitānihitaṃ ca śṛṅkhalāyāṃ tat /  
@@ -3180,7 +3180,7 @@ tu punaḥ rasendrake garbhe rasendrakṛto yo'sau garbhastasmin bījaṃ kṛtv
 
 ### 5.47-49
 
-\<bīja:: for garbhadruti>  
+⟨bīja:: for garbhadruti⟩  
 patrābhrakaṃ ca satvaṃ kāṃkṣī vā kāntamākṣikaṃ puṭitam /  
 nirguṇḍī gṛhakanyā cāṅgerī palāśaśākaiśca // 5.47 //
 
@@ -3206,7 +3206,7 @@ kathaṃ aṅgulyā anāmikayā yo 'bhiṣavayogaḥ saṃmardanayogasteneti vi�
 
 ### 5.50
 
-\<gold:: bīja with lead>  
+⟨gold:: bīja with lead⟩  
 āvṛtte'pyāvartyaṃ hemavare kṣepyamujjvale nāgam /  
 triguṇaśilāprativāpaṃ hyahibījaṃ tatsamuddiṣṭam // 5.50 //
 
@@ -3220,7 +3220,7 @@ tatsiddhaṃ ahibījaṃ nāgayogena bījaṃ samuddiṣṭaṃ rasavidbhiḥ it
 
 ### 5.51
 
-\<gold, silver:: bīja with tin>  
+⟨gold, silver:: bīja with tin⟩  
 vaṅgaṃ tu tena vidhinā hemavare kṣepya tālavāpena /  
 tāre vā nirvyūḍhaṃ bījavaraṃ truṭitasaṃyogāt // 5.51 //
 
@@ -3234,7 +3234,7 @@ kasmāt truṭitasaṃyogāt truṭitaṃ bhavati tathā bījavaramiti vaṅgab�
 
 ### 5.52
 
-\<rasāṅkuśa>  
+⟨rasāṅkuśa⟩  
 yo niḥsṛto bhujaṅgād rasakeśarīvajrapañjaraḥ sa punaḥ /  
 phaṇihemaguṇātkuṭilo rasāṅkuśo nāma vikhyātaḥ // 5.52 //
 
@@ -3258,7 +3258,7 @@ atra bhrāntimānalaṅkāraḥ hemabīje vajrapañjaragajāṅkuśadarśanād b
 
 ### 5.53-58
 
-\<jāraṇa without preceding garbhadruti; bāhyadruti??>  
+⟨jāraṇa without preceding garbhadruti; bāhyadruti??⟩  
 evaṃ pakvaṃ vidhinā bījavaraṃ sūtarāṭ tathāmlena /  
 kartavyaḥ saṃsvedyo yāvatpiṣṭī bhavecchlakṣṇā // 5.53 //
 
@@ -3330,7 +3330,7 @@ iti // 5.53-58:22 //
 
 ### 6.1-7
 
-\<jāraṇa:: method>
+⟨jāraṇa:: method⟩
 
 grāsamiti cārayitvā garbhadrutiṃ tato bhūrje /  
 lavaṇakṣārāmlasudhāsurabhīmūtreṇa kṛtalepe // 6.1 //
@@ -3365,7 +3365,7 @@ amunā krameṇeti uktaprakāreṇa tribhistribhirdivasaiḥ tribhiḥ saṃkhy�
 
 jīrṇasya lakṣaṇamatho jñeyaṃ yantrātsamuddhṛtya // 6.3 //
 
-\<Untersuchung, ob jāraṇa stattgefunden hat>  
+⟨Untersuchung, ob jāraṇa stattgefunden hat⟩  
 uddhṛtamātraṃ pātre prakṣālya kāṃjikenātaḥ /  
 samalaṃ ca kāṃjikamato haraṇārthaṃ vastrayogena // 6.4 //
 
@@ -3412,7 +3412,7 @@ punaryadi grāsena saha ekatāṃ yātaḥ san militaḥ san raso daṇḍadharo
 
 ### 6.8
 
-\<grāsājīrṇa:: treatment>  
+⟨grāsājīrṇa:: treatment⟩  
 grāsādajīrṇapiṣṭīṃ sūtāduddhṛtya pātayedyantre /  
 svastho bhavati rasendro grāsaḥ pakvaḥ punarjarati // 6.8 //
 
@@ -3445,7 +3445,7 @@ jāraṇe kimavadhiḥ yāvaddviguṇādikaṃ jarati pāradāddviguṇitaṃ ā
 
 ### 6.10-12
 
-<Īussere Merkmale des Hg nach jāraṇa einer best. Menge abhra>  
+⟨Īussere Merkmale des Hg nach jāraṇa einer best. Menge abhra⟩  
 nādau kartuṃ śakyo'tra grāsapramāṇaniyamastu /  
 grasate na hi sarvāṅgaṃ gaganamato lakṣaṇairjñeyam // 6.10 //
 
@@ -3496,7 +3496,7 @@ kiṃ kṛtvā pañcabhiḥ pūrvoktaiḥ grāsaiścāru yathā syāttathā ghan
 
 ### 6.14-15
 
-<Änderung von phys. Eig. von Hg nach jāraṇa>  
+⟨Änderung von phys. Eig. von Hg nach jāraṇa⟩  
 dhūmraściṭiciṭiśabdo maṇḍūkagatistathā sakampaśca /  
 niṣkampo bhavati raso vijñātavyo'bhrajīrṇastu // 6.14 //
 
@@ -3521,7 +3521,7 @@ punarniṣkampaḥ svasthaḥ punargatirahitaḥ pakṣacchinnaḥ iti lakṣa�
 
 ### 6.16-18
 
-\<kacchapayantra>  
+⟨kacchapayantra⟩  
 jalapūrṇapātramadhye dattvā ghaṭakharparaṃ suvistīrṇam /  
 tadupari madhyagataḥ sūtaḥ sthāpyastataḥ kuḍye // 6.16 //
 
@@ -3580,7 +3580,7 @@ biḍaśabdena piṇḍaḥ // 6.19:8 //
 
 ### 7.1
 
-\<viḍa:: positive effects>
+⟨viḍa:: positive effects⟩
 
 grāsaṃ na muñcati na vāñchati taṃ ca bhūyaḥ kāṃścidguṇānbhajati bhuktavibhuktimātrāt /  
 yajjīryate pracurakevalavahniyogāt tasmādviḍaiḥ suniviḍaiḥ saha jāraṇā syāt // 7.1 //
@@ -3601,7 +3601,7 @@ yato biḍāḥ śreṣṭhās tasmādviḍair eva jāraṇā syāt sugamatvādi
 
 ### 7.2
 
-\<viḍa:: for jāraṇa of copper leafs>  
+⟨viḍa:: for jāraṇa of copper leafs⟩  
 sauvarcalakaṭukatrayakākṣīkāsīsagandhakaiśca viḍaiḥ /  
 śigro rasaśatabhāvyaistāmradalānyapi jārayati // 7.2 //
 
@@ -3619,7 +3619,7 @@ punaḥ kiṃviśiṣṭaiḥ śigro rasaśatabhāvyaiḥ śigroḥ saubhāñjan
 
 ### 7.3
 
-\<viḍa:: for jāraṇa of gold>  
+⟨viḍa:: for jāraṇa of gold⟩  
 sarvāṅgadagdhamūlakabhasma pratigālitaṃ surabhimūtreṇa /  
 śatabhāvyaṃ balivasayā tatkṣaṇato jāryate hema // 7.3 //
 
@@ -3641,7 +3641,7 @@ balivasayā śataṃ śatavāraṃ kṣārabhūtaṃ bhasma bhāvyaṃ punaḥ t
 
 ### 7.4-7
 
-\<viḍa:: for jāraṇa>  
+⟨viḍa:: for jāraṇa⟩  
 kadalīpalāśatilaniculakanakasuradālivāstukairaṇḍāḥ /  
 varṣābhūvṛṣamokṣakasahitāḥ kṣāro yathālābham // 7.4 //
 
@@ -3690,7 +3690,7 @@ tathā ca dravyāṇi tryūṣaṇādīni saṃmiśrya ekīkṛtya nivṛtya ca 
 
 ### 7.8
 
-\<viḍa:: for garbhadruti>  
+⟨viḍa:: for garbhadruti⟩  
 jambīrabījapūrakacāṅgerīvetasāmlasaṃyogāt /  
 kṣārā bhavanti nitarāṃ garbhadrutijāraṇe śastāḥ // 7.8 //
 
@@ -3704,7 +3704,7 @@ kutaḥ jambīrabījapūrakacāṅgerīvetasāmlasaṃyogāt jambīraḥ pratīt
 
 ### 7.9
 
-\<viḍa:: how to use>  
+⟨viḍa:: how to use⟩  
 viḍamadharottaramādau dattvā sūtasya cāṣṭamāṃśena /  
 kuryājjāraṇamevaṃ kramakramādvardhayedagnim // 7.9 //
 
@@ -3716,7 +3716,7 @@ rase viḍayojanamāha biḍamityādi // 7.9:1 //
 
 ### 8.1-2
 
-\<rañjana:: colour acc. to abhra>
+⟨rañjana:: colour acc. to abhra⟩
 
 jīrṇābhrako rasendro darśayati ghanānurūpiṇīṃ chāyām /  
 kṛṣṇāṃ raktāṃ pītāṃ sitāṃ tathā saṃkarairmiśrām // 8.1 //
@@ -3749,7 +3749,7 @@ tathā śvetena śvetai rāgair yujyate raktena raktaiḥ pītena pītaiḥ kapi
 
 ### 8.3
 
-\<mercury transfers own colour on other substances>  
+⟨mercury transfers own colour on other substances⟩  
 atha nijakarme varṇaṃ na jahāti yadā sa rajyate rāgaiḥ /  
 kramaśo hi vakṣyamāṇairnirṇikto raṃjanaṃ kurute // 8.3 //
 
@@ -3763,7 +3763,7 @@ tathā no rakto na rañjanaṃ kurute avidyamānatvānniṣedhaḥ // 8.3:3 //
 
 ### 8.4
 
-<(Stoffe, die versch. saṃskāras induzieren)>  
+⟨(Stoffe, die versch. saṃskāras induzieren)⟩  
 balamāste'bhrakasatve jāraṇarāgāḥ pratiṣṭhitāstīkṣṇe /  
 bandhaśca sāralohe sārakamatha nāgavaṃgābhyām // 8.4 //
 
@@ -3779,7 +3779,7 @@ sāraṇamatha nāgavaṅgābhyām iti nāgavaṅgābhyāṃ duḥsaraṇaṃ s�
 
 ### 8.5
 
-\<potency of tīkṣṇaloha>  
+⟨potency of tīkṣṇaloha⟩  
 krāmati tīkṣṇena rasastīkṣṇena ca jīryate kṣaṇādgrāsaḥ /  
 hemno yonistīkṣṇaṃ rāgān gṛhṇāti tīkṣṇena // 8.5 //
 
@@ -3791,7 +3791,7 @@ tīkṣṇena lohabhedena rasaḥ krāmati krāmaṇaṃ vidadhāti punas tīk�
 
 ### 8.6
 
-\<tīkṣṇaloha:: cāraṇa, jāraṇa>  
+⟨tīkṣṇaloha:: cāraṇa, jāraṇa⟩  
 tadapi ca daradena hataṃ kṛtvā mākṣikeṇa ravisahitam /  
 vāsitamapi vāsanayā ghanavaccāryaṃ ca jāryaṃ ca // 8.6 //
 
@@ -3803,7 +3803,7 @@ api niścayena tat tīkṣṇaṃ daradena hiṅgulena hataṃ māritaṃ vā m�
 
 ### 8.7
 
-\<rañjana:: suitable substances>  
+⟨rañjana:: suitable substances⟩  
 kāntaṃ vā tīkṣṇaṃ vā kāñcīṃ vā vajrasasyakādīnām /  
 ekatamaṃ sarvaṃ vā rasaraṃjane saṃkaro'bhīṣṭaḥ // 8.7 //
 
@@ -3817,11 +3817,11 @@ vā rasarañjane ayameva saṃkaraḥ sarveṣāṃ kāntādīnāṃ melāpaḥ 
 
 ### 8.8-9
 
-<(chem. Potenzen versch. Stoffe)>  
+⟨(chem. Potenzen versch. Stoffe)⟩  
 kuṭile balamabhyadhikaṃ rāgastīkṣṇe tu pannage snehaḥ /  
 rāgasnehabalāni tu kamale śaṃsanti dhātuvidaḥ // 8.8 //
 
-\<mercury:: rañjana>  
+⟨mercury:: rañjana⟩  
 sarvair ebhir lohair mākṣikanihataistathā drutairgarbhe /  
 viḍayogena tu jīrṇo rasarājo rāgamupayāti // 8.9 //
 
@@ -3845,7 +3845,7 @@ punaḥ kiṃviśiṣṭaiḥ garbhe rasodare drutairvidrutairiti // 8.8-9:8 //
 
 ### 8.10-11
 
-\<mercury:: rañjana (with a kṛṣṭi)>  
+⟨mercury:: rañjana (with a kṛṣṭi)⟩  
 tālakadaradaśilābhiḥ snehakṣārāmlalavaṇasahitābhiḥ /  
 samakadviguṇatriguṇān puṭo vahedvaṃgaśastrādīn // 8.10 //
 
@@ -3872,7 +3872,7 @@ kutaḥ cāraṇajāraṇamātrāt punaḥ puṭitadhātūnāṃ cāraṇaṃ ca
 
 ### 8.12
 
-\<mercury:: rañjana>  
+⟨mercury:: rañjana⟩  
 athavā kevalam amalaṃ kamalaṃ daradena vāpitaṃ kurute /  
 triguṇaṃ hi cīrṇajīrṇaṃ lākṣārasasannibhaṃ sūtam // 8.12 //
 
@@ -3884,7 +3884,7 @@ athaveti vidhānāntare kevalaṃ śuddhaṃ vānyasaṃyogena varjitaṃ amala�
 
 ### 8.13
 
-\<mercury:: rañjana>  
+⟨mercury:: rañjana⟩  
 raktagaṇagalitapaśujalabhāvitatāpyagandhakaśilānām /  
 ekena vāpitamṛtaṃ kamalaṃ rañjayati rasarājam // 8.13 //
 
@@ -3896,7 +3896,7 @@ raktagaṇena dāḍimakiṃśukabandhūkādinā pūrvoktena galitaṃ yat paśu
 
 ### 8.14
 
-\<duration of colouring acc. to substance>  
+⟨duration of colouring acc. to substance⟩  
 bāhyo gandhakarāgo vilulitarāge manaḥśilātāle /  
 mākṣikasatvarasakau dvāveva hi rañjane śastau // 8.14 //
 
@@ -3910,7 +3910,7 @@ gandhakarāgo bāhyo bahirbhavaḥ punarmanaḥśilātāle manaḥśilā manohv�
 
 ### 8.15
 
-\<rasarañjak (15)>  
+⟨rasarañjak (15)⟩  
 kramavṛttau ravirasakau saṃśuddhau mūkamūṣikādhmātau /  
 triguṇaṃ cīrṇo jīrṇo hemābho jāyate sūtaḥ // 8.15 //
 
@@ -3922,7 +3922,7 @@ kramavṛttau ravirasakau saṃśuddhau viśeṣavidhānena śodhitau vā uttama
 
 ### 8.16
 
-\<rasarañjak (16)>  
+⟨rasarañjak (16)⟩  
 atha kṛṣṇābhrakacūrṇaṃ puṭitaṃ raktaṃ bhavettathā sakalam /  
 triguṇaṃ cīrṇo jīrṇo hemadrutisannibhaḥ sūtaḥ // 8.16 //
 
@@ -3934,7 +3934,7 @@ atha rasakayogānantaraṃ kṛṣṇavarṇābhrakacūrṇaṃ śyāmavarṇāb
 
 ### 8.17-18
 
-\<mercury:: rañjana>  
+⟨mercury:: rañjana⟩  
 triguṇena mākṣikeṇa tu kanakaṃ ca mṛtaṃ rasakatālayutam /  
 paṭusahitaṃ tatpakvaṃ haṇḍikayā yāvadindragopanibham // 8.17 //
 
@@ -3957,7 +3957,7 @@ evaṃ rañjito rasaḥ sarvalohāni dhātūni kṛtrimākṛtrimāni navavidhā
 
 ### 8.19
 
-\<bījjāraṇ kā mahattv>  
+⟨bījjāraṇ kā mahattv⟩  
 patrādaṣṭaguṇaṃ satvaṃ satvādaṣṭaguṇā drutiḥ /  
 druteraṣṭaguṇaṃ bījaṃ tasmādbījaṃ tu jārayet // 8.19 //
 
@@ -3969,7 +3969,7 @@ patrādaṣṭaguṇaṃ satvaṃ abhrapatre jīrṇe sati rase yo guṇastasmā
 
 ### 9.1
 
-\<bīja (Definition)>
+⟨bīja (Definition)⟩
 
 iti rakto'pi rasendro bījena vinā na karmakṛdbhavati /  
 dvividhaṃ tatpītasitaṃ niyujyate siddhamevaitat // 9.1 //
@@ -3994,7 +3994,7 @@ tadbījaṃ siddhaṃ sarvalakṣaṇopetaṃ rase pārade niyojyaṃ nāsiddham
 
 ### 9.2
 
-\<bīja:: śodhana necessary>  
+⟨bīja:: śodhana necessary⟩  
 tasya viśuddhirbahudhā gaganarasoparasalohacūrṇaiś ca /  
 dvividhaṃ bījaṃ tairapi nāśuddhaiḥ śudhyate vai tat // 9.2 //
 
@@ -4021,7 +4021,7 @@ punarviśeṣeṇa yaḥ saṃskārakṛdetairgaganādyair aśuddhaiḥ kṛtvā
 
 ### 9.4
 
-\<mahārasa>  
+⟨mahārasa⟩  
 vaikrāntakāntasasyakamākṣikavimalādridaradarasakāśca /  
 aṣṭau rasāstathaiṣāṃ sattvāni rasāyanāni syuḥ // 9.4 //
 
@@ -4035,7 +4035,7 @@ tathā eṣāṃ satvāni sārāṇi rasāyanāni jarāvyādhināśanāni syurit
 
 ### 9.5-6
 
-\<uparasa> gandhakagairikaśilālakṣitikhecaramañjanaṃ ca kaṃkuṣṭham /
+⟨uparasa⟩ gandhakagairikaśilālakṣitikhecaramañjanaṃ ca kaṃkuṣṭham /
 
 uparasasaṃjñakānāha gandhaketyādi // 9.4:1 //
 
@@ -4045,11 +4045,11 @@ kimidaṃ gandhakagairikaśilālakṣitikhecaram iti gandhakaṃ pratītaṃ gai
 
 ### 9.5-6
 
-\<sāraloha>
+⟨sāraloha⟩
 
 uparasasaṃjñakamidaṃ syāt śikhiśaśinau sāralohākhyau // 9.5 //
 
-\<pūtiloha>  
+⟨pūtiloha⟩  
 tāmrāratīkṣṇakāntābhrasattvalohāni vaṅganāgau ca /  
 kathitāstu pūtisaṃjñāsteṣāṃ saṃśodhanaṃ kāryam // 9.6 //
 
@@ -4065,7 +4065,7 @@ teṣāṃ pūtilohasaṃjñakānāṃ śodhanaṃ samyaṅmalāpanayanaṃ kār
 
 ### 9.7
 
-<ṣaḍlavaṇa> sauvarcalasaindhavakacūlikasāmudraromakabiḍāni /
+⟨ṣaḍlavaṇa⟩ sauvarcalasaindhavakacūlikasāmudraromakabiḍāni /
 
 lavaṇakṣārasaṃjñe āha sauvarcaletyādi // 9.6:1 //
 
@@ -4075,7 +4075,7 @@ kāni sauvarcalasaindhavakacūlikasāmudraromakabiḍānīti sauvarcalaṃ rucak
 
 ### 9.7
 
-\<trikṣāra>
+⟨trikṣāra⟩
 
 ṣaṭ lavaṇānyetāni tu svarjīṭaṅkaṇayavakṣārāḥ // 9.7 //
 
@@ -4085,7 +4085,7 @@ punaḥ svarjī sarjikā ṭaṅkaṇaṃ saubhāgyaṃ yavakṣāraḥ pratīta
 
 ### 9.8-9
 
-\<uparasa:: śodhana, sattvapātana>  
+⟨uparasa:: śodhana, sattvapātana⟩  
 sūryāvartaḥ kadalī vandhyā kośātakī ca suradālī /  
 śigruśca vajrakando nīrakaṇā kākamācī ca // 9.8 //
 
@@ -4104,7 +4104,7 @@ sūryaṃ prati āvartako bhramaṇaṃ yasyetyevaṃvidhaḥ kadalī rambhā va
 
 ### 9.10-11
 
-\<vaikrānta:: śodhana> svinnaṃ sakṣārāmlairdhmātaṃ vaikrāntakaṃ haṭhād dravati /
+⟨vaikrānta:: śodhana⟩ svinnaṃ sakṣārāmlairdhmātaṃ vaikrāntakaṃ haṭhād dravati /
 
 rasānāṃ krameṇa śodhanamāha svinnamityādi // 9.9:1 //
 
@@ -4112,11 +4112,11 @@ sakṣārāmlairvaikrāntakaṃ svinnaṃ dolābhidhānena sveditaṃ kuryāt ta
 
 ### 9.10-11
 
-\<kānta (= cumbaka):: śodhana>
+⟨kānta (= cumbaka):: śodhana⟩
 
 tad drutamātraṃ śudhyati kāntaṃ śaśaraktabhāvanayā // 9.10 //
 
-\<sasyaka:: śodhana>  
+⟨sasyaka:: śodhana⟩  
 sasyakamapi raktagaṇaiḥ subhāvitaṃ sneharāgasaṃsiktam /  
 śudhyati vāraiḥ saptabhirataḥ paraṃ yujyate kārye // 9.11 //
 
@@ -4134,7 +4134,7 @@ ataḥ paraṃ kārye bījādike yujyate // 9.10-11:5 //
 
 ### 9.12
 
-\<vimala, rasaka, darada, mākṣika:: śodhana>  
+⟨vimala, rasaka, darada, mākṣika:: śodhana⟩  
 kṣāraiḥ snehairādau paścādamlena bhāvitaṃ vimalam /  
 śudhyati tathā ca rasakaṃ daradaṃ mākṣikamapyevam // 9.12 //
 
@@ -4148,7 +4148,7 @@ tathā tenaiva vidhinā rasakaṃ kharparakaṃ śudhyati daradaṃ hiṅgulaṃ
 
 ### 9.13
 
-\<copper:: rañjana, śodhana>  
+⟨copper:: rañjana, śodhana⟩  
 tanurapi patraṃ liptaṃ lavaṇakṣārāmlaravisnuhikṣīraiḥ /  
 dhmātaṃ nirguṇḍīrasasaṃsiktaṃ bahuśo bhaveddhi raktaṃ ca // 9.13 //
 
@@ -4164,7 +4164,7 @@ tarhi svarṇaṃ rūpyaṃ ca raktaṃ āraktachaviyutaṃ bhavedityarthaḥ ca
 
 ### 9.14
 
-\<lead, tin, bronze, copper:: śodhana>  
+⟨lead, tin, bronze, copper:: śodhana⟩  
 śudhyati nāgo vaṃgo ghoṣo raviṇā ca vāramapi munibhiḥ /  
 nirguṇḍīrasasekaistanmūlarajaḥ pravāpaiśca // 9.14 //
 
@@ -4180,9 +4180,9 @@ kativāraṃ secanaiḥ munibhiḥ saptasaṃkhyākaiḥ tanmūlarajaḥ nirgu�
 
 ### 9.15
 
-\<tīkṣṇaloha:: rañjana>  
+⟨tīkṣṇaloha:: rañjana⟩  
 raktagaṇagalitapaśujalabhāvitapuṭitaṃ hi rajyate tīkṣṇam /  
-\<tīkṣṇaloha:: śodhana>  
+⟨tīkṣṇaloha:: śodhana⟩  
 śudhyati kadalīśikhirasabhāvitapuṭitaṃ tribhirvāraiḥ // 9.15 //
 
 \*Comm. Mugdhāvabodhinī:
@@ -4195,7 +4195,7 @@ punastīkṣṇaṃ kadalīśikhirasabhāvitapuṭitaṃ vā rambhācitrakarasab
 
 ### 9.16
 
-\<metals:: śodhana>  
+⟨metals:: śodhana⟩  
 sarvaṃ śudhyati loho rajyati suragopasannibho vāpāt /  
 mākṣikadaradena bhṛśaṃ śulvaṃ vā gandhakena mṛtam // 9.16 //
 
@@ -4213,7 +4213,7 @@ vā śulbaṃ tāmraṃ mākṣikadaradavāpena suragopasannibhaṃ syāt vā ga
 
 atha satvanirgamamabhidhāsyate /
 
-\<sattva:: importance of \~>
+⟨sattva:: importance of \~⟩
 
 vaikrāntakāntasasyakamākṣikavimalādayo vinā satvam /  
 śuddhā api no dvandve milanti na ca tān raso grasati // 10.1 //
@@ -4235,11 +4235,11 @@ punastān śuddhānapi rasaḥ sūto na grasati // 10.1:6 //
 
 ### 10.2-3
 
-\<??>  
+⟨??⟩  
 nāganāsikābhidhānaṃ candrodakam amṛtam āptakāṭhinyam /  
 rasavaikrāntakam evaṃ badhnāti rasaṃ svasattvena // 10.2 //
 
-<śailodaka>  
+⟨śailodaka⟩  
 nānāvidhasaṃsthānaṃ nirjaraśikhariśikharasambhūtam /  
 dhārodambhasi śreṣṭhaṃ tadaśma śailodakaṃ prāpya // 10.3 //
 
@@ -4269,7 +4269,7 @@ nānāvidhasaṃsthānaṃ kutaḥ dhārodambhasi dhārābhirudanta unmattamambh
 
 ### 10.4-5
 
-\<vaikrānta:: sattva:: pātana>  
+⟨vaikrānta:: sattva:: pātana⟩  
 bhastrādvayena haṭhato dhmātavyaṃ pañcamāhiṣasubaddham /  
 dattvā daśāṃśasvarjikapaṭuṭaṃkaṇaguñjikākṣārān // 10.4 //
 
@@ -4296,7 +4296,7 @@ yugmam // 10.4-5:8 //
 
 ### 10.6
 
-\<vaikrānta:: bandhana of mercury>  
+⟨vaikrānta:: bandhana of mercury⟩  
 rasavaikrāntakamevaṃ milati dvandvānvitaṃ samaṃ hemnā /  
 nirvyūḍhaṃ ghanasatvaṃ tena raso bandhamupayāti // 10.6 //
 
@@ -4310,7 +4310,7 @@ punastena satvena saha ghanasatvamabhrasāraṃ nirvyūḍhaṃ nirvāhitaṃ sa
 
 ### 10.7
 
-\<minerals:: sattvapātana>  
+⟨minerals:: sattvapātana⟩  
 vajrābhrakāntasasyakamākṣikaprabhṛtisakaladhātūnām /  
 pātayati satvameṣāṃ piṇḍī dhmātā dṛḍhāṅgāraiḥ // 10.7 //
 
@@ -4322,7 +4322,7 @@ dṛḍhāṅgārair iti dṛḍhakathanāt khadirādīnāṃ pūrvoktatvādbhas
 
 ### 10.8
 
-\<mākṣika:: sattva:: special alchem. potency>  
+⟨mākṣika:: sattva:: special alchem. potency⟩  
 hitvā mākṣikasatvaṃ nānyeṣāṃ śaktirasti lohaghnī /  
 na patati tāvatsatvaṃ bhastrānte na yāvad āhriyet // 10.8 //
 
@@ -4338,7 +4338,7 @@ punastāvatsattvaṃ na patati yāvadbhastrā ante satvasamīpe na āhrīyeta na
 
 ### 10.9
 
-\<mākṣika:: sattva:: phys. properties>  
+⟨mākṣika:: sattva:: phys. properties⟩  
 raktaṃ mṛdu nāgasamaṃ satvaṃ yasmāddhi mākṣikātpatitam /  
 gandhāśmano'pi tadvatkāryaṃ yatnena mṛdubhāvam // 10.9 //
 
@@ -4350,7 +4350,7 @@ raktaṃ lohitaṃ nāgasamaṃ sīsakatulyaṃ mṛdu komalaṃ evaṃvidhaṃ 
 
 ### 10.10
 
-\<mākṣika:: sattva:: pātana>  
+⟨mākṣika:: sattva:: pātana⟩  
 lavaṇāmlena supuṭitaṃ mākṣikamamlena marditaṃ vidhinā /  
 muñcati soṣṇe grāsam āyasapātre tu piṣṭikā bhavati // 10.10 //
 
@@ -4368,7 +4368,7 @@ tu punaḥ soṣṇe āyasapātre vahnau tāpite lohapātre piṣṭikā bhavati
 
 ### 10.11
 
-\<sattva:: colour of diff. \~>  
+⟨sattva:: colour of diff. \~⟩  
 tutthāddhi tāpyajasamaṃ samasṛṣṭaṃ patati vai satvam /  
 abhravaikrāntakāntaprabhṛtīnāṃ tatra lohanibham // 10.11 //
 
@@ -4386,7 +4386,7 @@ abhraketyādi abhrakaṃ pratītaṃ vaikrāntaṃ rasavaikrāntaṃ kāntaṃ c
 
 ### 10.12
 
-\<svarṇamākṣika (?):: sattvapātana (?)>  
+⟨svarṇamākṣika (?):: sattvapātana (?)⟩  
 strīvajrīdugdhabhāvitameraṇḍasnehabhāvitaṃ śataṃ dhmātam /  
 evaṃ tribhiriha vāraiḥ śulvasamaṃ bhavati rañjakaṃ haimam // 10.12 //
 
@@ -4401,7 +4401,7 @@ tato vāraistribhireva dhmātaṃ sat haimaṃ svarṇamākṣikaṃ tasyedaṃ 
 
 ### 10.13
 
-\<mākṣika, rasaka:: sattva:: pātana>  
+⟨mākṣika, rasaka:: sattva:: pātana⟩  
 kadalīrasaśatabhāvitamadhvairaṇḍatailaparipakvam /  
 tāpyaṃ muñcati satvaṃ rasakaṃ caivaṃ trisantāpaiḥ // 10.13 //
 
@@ -4417,7 +4417,7 @@ evaṃ rasakaṃ kharparakamapi satvaṃ muñcatīti // 10.13:4 //
 
 ### 10.14
 
-\<minerals:: sattva:: pātana>  
+⟨minerals:: sattva:: pātana⟩  
 ūrṇāṭaṅkaṇaguḍapuralākṣāsarjarasaiḥ sarvadhātubhiḥ piṣṭaiḥ /  
 chāgīkṣīreṇa kṛtā piṇḍī śastā hi satvavidhau // 10.14 //
 
@@ -4431,7 +4431,7 @@ dhāturasoparasānāṃ satvaṃ pātayatyeveti // 10.14:3 //
 
 ### 10.15-17
 
-\<minerals:: sattva:: pātana>  
+⟨minerals:: sattva:: pātana⟩  
 cūrṇitasatvasambhāraṃ triṃśatpalamādareṇa saṃgṛhya /  
 ṭaṃkaṇapalasaptayutaṃ guṃjāpalatritayayojitaṃ caiva // 10.15 //
 
@@ -4463,7 +4463,7 @@ tathaivoktavidhānena sarvāṇi samastāni satvāni sārāṇi patanti anuktān
 
 atha bījanirvāhaṇam ārabhyate /
 
-\<svarṇamākṣika:: for production of gold (?)>
+⟨svarṇamākṣika:: for production of gold (?)⟩
 
 svīkṛtya sarvasarito gaṅgā jaladhau yathā tathā haimam /  
 praviśati rase gṛhītvā saṃmiliti sarvalohaguṇān // 11.1 //
@@ -4484,7 +4484,7 @@ tasmin satve śulbe milati sati kiṭṭatāṃ yāti lohamalasadṛśaṃ syāt
 
 ### 11.2
 
-\<passende Stoffe für svarṇa-, tārakriyā>
+⟨passende Stoffe für svarṇa-, tārakriyā⟩
 
 hemakriyāsu kariṇā trapuṇā tārakriyāsu nirvyūḍham // 11.2 //
 
@@ -4496,7 +4496,7 @@ punastrapuṇā vaṅgena saha tārakriyāsu rūpyakāryeṣu nirvyūḍhaṃ ku
 
 ### 11.3
 
-\<Herstellung eines bījas>  
+⟨Herstellung eines bījas⟩  
 ghanasatvaṃ khalu raviṇā rasāyane dvaṃdvakaṃ yojyam /  
 raktagaṇapātabhāvitagirijatumākṣikagairikadaradaiḥ // 11.3 //
 
@@ -4508,7 +4508,7 @@ khalu niścaye vākyālaṅkāre vā ghanasatvam abhrasāraṃ raviṇā tāmre�
 
 ### 11.4
 
-\<gold:: bīja>  
+⟨gold:: bīja⟩  
 mṛdulatāmrakāntaghanasatvaṃ mṛtanāgatīkṣṇakanakaṃ ca /  
 kurvīta bījaśeṣaṃ daradaśilātālamākṣikairvāpāt // 11.4 //
 
@@ -4520,7 +4520,7 @@ mṛdulaṃ nepālasaṃjñikaṃ tāmraṃ kāntaṃ lohajāti ghanasatvamabhra
 
 ### 11.5
 
-\<gold, silver:: bīja>  
+⟨gold, silver:: bīja⟩  
 mṛtanāgaṃ vaṅgaṃ vā śulvaṃ ghanasatvatārakanakaṃ vā /  
 dhmātaṃ tadeva sarvaṃ giriṇādhikaśodhanairvāpāt // 11.5 //
 
@@ -4532,7 +4532,7 @@ mayannāgaṃ sīsakaṃ tanmṛtanāgaṃ ca mṛtaṃ yadvaṅgaṃ raktagaṇ
 
 ### 11.6-7
 
-\<gold:: bija (?)>  
+⟨gold:: bija (?)⟩  
 raktagaṇaṃ pītaṃ vā mākṣikarājāvartam atho vimalam /  
 ekatamaṃ vā gairikakunaṭīkṣitigandhakakhagairvā // 11.6 //
 
@@ -4551,7 +4551,7 @@ etaiḥ pūrvoktaireva rase nirvyūḍhe raso rāgādi rañjanādi gṛhṇāti 
 
 ### 11.8
 
-\<bīja for rañjana and bandhana of mercury>  
+⟨bīja for rañjana and bandhana of mercury⟩  
 āyasaśalākikābhyām advandvākhyaiśca saṅkarākhyaiśca /  
 nirvyūḍhaṃ rasalohairjāraṇakarmocitaṃ bhavati // 11.8 //
 
@@ -4576,7 +4576,7 @@ punastadbījaṃ cāritajāritamātraṃ pūrvaṃ ca paścāt jāritaṃ santa�
 
 ### 11.10
 
-\<bīja:: further processing>  
+⟨bīja:: further processing⟩  
 raktasnehaviśodhitamṛtaloharasādibhistu sarveṣām /  
 bījānāṃ kuru vāpaṃ raktasnehe niṣekaṃ ca // 11.10 //
 
@@ -4588,7 +4588,7 @@ raktasneha iti raktagaṇo dāḍimakiṃśukādikaḥ snehaḥ kaṅguṇyādī
 
 ### 11.11
 
-\<silver:: bījas>  
+⟨silver:: bījas⟩  
 vaṅgābhram abhratāraṃ sitaśailamalāhatau ca sitavaṅgau /  
 raktaṃ sitatāpyahataṃ ramati nirvyūḍhavaṅgābhram // 11.11 //
 
@@ -4619,7 +4619,7 @@ evamamunā prakāreṇa yathā dhātunirvāhaṇavidhistathā bījānāṃ rase 
 
 ### 11.13
 
-\<crucible for bījanirvāhaṇa>  
+⟨crucible for bījanirvāhaṇa⟩  
 chāgāsthibhasmanirmitamūṣāṃ kṛtvaiva mallakākārām /  
 dalayoge ghanarandhrāṃ ṭaṅkaṇaviṣaguñjākṛtalepām // 11.13 //
 
@@ -4643,7 +4643,7 @@ evaṃbhūtā mūṣā dalayoge patramelane kāryetyarthaḥ // 11.13:7 //
 
 atha dvandvamelanamabhidhāsyate /
 
-\<Motivation für dvandvamelana>
+⟨Motivation für dvandvamelana⟩
 
 yāvan nāṅgāṅgatayā na milanti lohāni sarvasattveṣu /  
 tāvatsarvāṅgaṃ na ca carati raso dvandvayogena // 12.1 //
@@ -4667,7 +4667,7 @@ kena kṛtvā satveṣu lohāni milanti dvandvayogena daradādinā vā guḍapur
 
 ### 12.2
 
-\<metals:: preparation for dv.\~>  
+⟨metals:: preparation for dv.\~⟩  
 mākṣīkarasakasasyakadaradānyatamena vāpitaṃ loham /  
 saṃtyajati nibiḍabhāvaṃ satve saṃmilati sudhmātam // 12.2 //
 
@@ -4681,7 +4681,7 @@ mākṣikaṃ tāpyaṃ rasakaṃ kharparikaṃ sasyakaṃ capalā daradaṃ hi�
 
 ### 12.3
 
-\<dvandvamelāpaka:: preparation>  
+⟨dvandvamelāpaka:: preparation⟩  
 guḍapuraṭaṅkaṇalākṣāsarjarasair dhātakīsamāyuktaiḥ /  
 strīstanyena tu piṣṭaiḥ rasāyane dvaṃdvitaṃ yojyam // 12.3 //
 
@@ -4697,7 +4697,7 @@ guḍaḥ pratītaḥ puro gugguluḥ ṭaṅkaṇaṃ saubhāgyaṃ lākṣā j
 
 ### 12.4
 
-\<dvandvamelāpaka>  
+⟨dvandvamelāpaka⟩  
 ūrṇāṭaṅkaṇagirijatukarṇākṣimalendragopakarkaṭakaiḥ /  
 nārīpayasā piṣṭaiḥ sarve dvandveṣu hi milanti // 12.4 //
 
@@ -4713,7 +4713,7 @@ kiṃviśiṣṭaiḥ nārīpayasā strīdugdhena piṣṭaiḥ kalkitaiḥ tray
 
 ### 12.5
 
-\<dva.\~ of rasavaikrānta and gold => bandhana of mercury>  
+⟨dva.\~ of rasavaikrānta and gold ⇒ bandhana of mercury⟩  
 rasavaikrāntakamevaṃ milati dvandvānvitaṃ samaṃ hemnā /  
 nirvyūḍhaṃ tatsatvaṃ tena raso bandhamupayāti // 12.5 //
 
@@ -4729,7 +4729,7 @@ tadrasavaikrāntasattvaṃ hemnā saha nirvyūḍhaṃ kuryāt tena rasavaikrān
 
 ### 12.6
 
-\<dvandvamelāpaka>  
+⟨dvandvamelāpaka⟩  
 śastaṃ sarvadvandve girijatulelītakendragopādyaiḥ /  
 mahiṣīkarṇamalādyaiḥ syādbījaṃ ṭaṅkaṇālaviṣaiḥ // 12.6 //
 
@@ -4749,7 +4749,7 @@ punaṣṭaṅkaṇālaviṣaiḥ ṭaṅkaṇaṃ saubhāgyaṃ ālaṃ haritā
 
 ### 12.7
 
-\<dvandvamelāpaka>  
+⟨dvandvamelāpaka⟩  
 madhusahitairapyetaistārābhraṃ milati tāpyakanakaṃ ca /  
 eraṇḍatailaṭaṅkaṇakaṃkuṣṭhaśilendragopaistu // 12.7 //
 
@@ -4765,7 +4765,7 @@ na kevalaṃ pūrvoktayogair milati punaretair eraṇḍatailaṭaṅkaṇakaṅ
 
 ### 12.8
 
-\<melāpana of mercury, gold, and abhra>  
+⟨melāpana of mercury, gold, and abhra⟩  
 sūtena śuddhakanakaṃ niṣpiṣya samābhrayojitaṃ kṛtvā /  
 pādena tu pūrvoktadvandvānyatamakaṃ kalpyam // 12.8 //
 
@@ -4777,7 +4777,7 @@ prathamaṃ sūtena rasena saha śuddhakanakaṃ niṣpiṣya saṃmardya puna�
 
 ### 12.9-10
 
-\<melāpana of gold and abhra>  
+⟨melāpana of gold and abhra⟩  
 rasoparasasya hemno dviguṇaṃ śuddhamākṣikaṃ dattvā /  
 svarasena kākamācyā rambhākandena mṛdnīyāt // 12.9 //
 
@@ -4803,7 +4803,7 @@ iti // 12.9:8 //
 
 ### 12.10
 
-\<melāpana of abhrasattva with diff. substances>
+⟨melāpana of abhrasattva with diff. substances⟩
 
 raviśaśitīkṣṇairevaṃ milanti gaganādisatvāni // 12.10 //
 
@@ -4813,7 +4813,7 @@ evam amunā vidhinā raviśaśitīkṣṇaiḥ saha ravistāmraṃ śaśī rūpy
 
 ### 12.11
 
-\<melāpana for saṅkarabījas>  
+⟨melāpana for saṅkarabījas⟩  
 saṅkarabījānāmapi vidhānamityādi gaganasatvayogena /  
 mākṣīkayogādanyaṃ yojyamavaśyaṃ tu sarvatra // 12.11 //
 
@@ -4944,7 +4944,7 @@ eteṣāṃ mahābījānāṃ cet saṃkarabījaṃ pratyekaṃ dravyasya bījas
 
 ### 13.7
 
-\<mahābīja:: production>  
+⟨mahābīja:: production⟩  
 sarveṣāṃ bījānāmādau kṛtvā yathoktasaṃyogam /  
 śatavāpyaṃ yadvahnau drāvitaṃ hi bījaṃ viśuddhamidaṃ // 13.7 //
 
@@ -4956,7 +4956,7 @@ bījavidhānam āha sarveṣām ityādi // 13.7:1 //
 
 ### 13.8
 
-\<cāraṇa, garbha- and bāhyadruti necessary for bandhana>  
+⟨cāraṇa, garbha- and bāhyadruti necessary for bandhana⟩  
 na patati yadi ghanasatvaṃ garbhe no vā dravanti bījāni /  
 na ca bāhyadrutiyogastatkathamiha badhyate sūtaḥ // 13.8 //
 
@@ -4970,7 +4970,7 @@ garbhadrutibāhyadrutibhyāṃ sūto badhyate niyatamityabhiprāyaḥ // 13.8:3 
 
 ### 14.1
 
-\<production of gold:: preparing the mercury>
+⟨production of gold:: preparing the mercury⟩
 
 samād adhi ca yajjīrṇaṃ bījaṃ tenaiva cāvartatā kāryā /  
 kartavyaṃ tatkaraṇaṃ yasmātkhalu jāyate hema // 14.1 //
@@ -4990,7 +4990,7 @@ samādijīrṇasya sūtasya rūpyādiṣu prayogātkanakaṃ bhavediti vyaktiḥ
 
 ### 14.2-9
 
-\<rasabīja:: production>  
+⟨rasabīja:: production⟩  
 pradrāvya śastrapātre gandhapādena sūtakaṃ dadyāt /  
 svarasena cauṣadhīnāṃ vaṭikāṃ niṣpiṣya kurvīta // 14.2 //
 
@@ -5063,7 +5063,7 @@ paścāt triguṇasīsakadānānantaraṃ hemnā kanakena saha rasabījaṃ mah�
 
 ### 14.8-9
 
-\<mercury:: māraṇa>
+⟨mercury:: māraṇa⟩
 
 tālakasūtenāpi ca kṛtvā vaṭikāṃ niyāmakauṣadhibhiḥ // 14.8 //
 
@@ -5072,7 +5072,7 @@ rasabandhakaraṃ pāradabandhapradaṃ ca punaḥ tālakaṃ haritālaṃ sūto
 
 ### 14.9
 
-\<mercury:: māraṇa>  
+⟨mercury:: māraṇa⟩  
 athavā śilayā sūto mākṣikayogena vā siddhaḥ /  
 jāyeta śuklavarṇo dhūmarodhena tābhyāṃ vā // 14.9 //
 
@@ -5086,7 +5086,7 @@ kena dhūmarodhena saindhavārdramṛdā lepena vā tābhyāṃ śilāmākṣik�
 
 ### 14.10
 
-\<mercury:: mṛta:: medic. use>  
+⟨mercury:: mṛta:: medic. use⟩  
 mṛtaśulvatāpyacūrṇaṃ kāntayutaṃ tena rañjayetkhoṭam /  
 nirvyūḍhaṃ ghanasatvahemayutaṃ tadrasāyane yojyam // 14.10 //
 
@@ -5102,11 +5102,11 @@ evaṃvidhaṃ tatkhoṭaṃ rasāyane jarāvyādhināśane yojyam // 14.10:4 //
 
 ### 14.11-12
 
-\<??>  
+⟨??⟩  
 balinā triguṇena rasāt parpaṭikayutena marditaṃ sūtam /  
 niyāmakadivyauṣadhibhiśchāyāśuṣkā kṛtā vaṭikā // 14.11 //
 
-\<??>  
+⟨??⟩  
 mūṣādhṛtaparpaṭikāmadhye saṃchādya nigūḍhasudṛḍhena /  
 dhmātaṃ gacchati khoṭaṃ hemayutaṃ sūtabandhakaram // 14.12 //
 
@@ -5126,7 +5126,7 @@ tatkhoṭaṃ hemayutaṃ svarṇamilitaṃ sūtabandhakaraṃ syāt rasabandhan
 
 ### 14.13-14
 
-\<mercury:: māraṇa, khoṭa>  
+⟨mercury:: māraṇa, khoṭa⟩  
 baliyuktā parpaṭikā mṛditā snuhyarkabhāvitā guṭikā /  
 madhye gartā kāryā sūtabhṛtācchāditā tadanu // 14.13 //
 
@@ -5151,7 +5151,7 @@ evāvyayamanyaniṣedhavāci // 14.13-14:7 //
 
 ### 14.15
 
-\<mercury:: māraṇa, khoṭa>  
+⟨mercury:: māraṇa, khoṭa⟩  
 evaṃ tālaśilābhyāṃ mākṣikarasakaiśca daradaśikhisahitaiḥ /  
 mriyate puṭasaṃyogād dhmātaṃ khoṭaṃ kṛtaṃ vimalam // 14.15 //
 
@@ -5167,7 +5167,7 @@ ca punaḥ mākṣikarasakaistāpyakharparikaiḥ daradaśikhisahitaiśca hiṅg
 
 ### 14.16
 
-\<mercury:: māraṇa>  
+⟨mercury:: māraṇa⟩  
 kiṭṭakapurasaṃyogād dhmātaiḥ kiṭṭastu kiṭṭataḥ satvam /  
 nipatati satvaṃ rasasākaṃ janayati tadbhasma tasyāpi // 14.16 //
 
@@ -5181,7 +5181,7 @@ tasyāpi bhasmanaḥ sattvaṃ ca nipatatītyarthaḥ // 14.16:3 //
 
 ### 14.17
 
-\<rañjana with smoke and without mercury (????)>  
+⟨rañjana with smoke and without mercury (????)⟩  
 vaṅgarasagandhatālaṃ khaṭikāyā yogataḥ suparpaṭikā /  
 rañjayati satvatālaṃ dhūmena vināpi sūtam // 14.17 //
 
@@ -5193,7 +5193,7 @@ vaṅgaṃ trapu rasaḥ sūtaḥ gandhako baliḥ tālaṃ haritālaṃ etaccat
 
 ### 14.18
 
-\<bīja:: for rañjana>  
+⟨bīja:: for rañjana⟩  
 evaṃ khoṭaṃ bījaṃ kṛtvā rañjanavidhinā surañjanaṃ kāryam /  
 triguṇaṃ rasasya hema saṃyojyaṃ tasya varabījam // 14.18 //
 
@@ -5207,7 +5207,7 @@ tatkārye rasasya sūtasya triguṇaṃ hema saṃyojyaṃ punas tasya hemnaḥ 
 
 ### 15.1
 
-\<abhra:: sattva:: druti:: causes bandhana of mercury>
+⟨abhra:: sattva:: druti:: causes bandhana of mercury⟩
 
 vakṣye tvabhrakasatvād vimaladrutim akhilaguṇagaṇādhārām /  
 sā hi nibadhnāti rasaṃ saṃmilitā milati ca sukhena // 15.1 //
@@ -5231,7 +5231,7 @@ militā satī tulyamiśritā satī punaḥ drutiḥ sukhena milati patrāder dur
 
 ### 15.2
 
-\<abhra:: sattva:: druti:: production>  
+⟨abhra:: sattva:: druti:: production⟩  
 vajravallyāḥ svarasena gaganaṃ sauvarcalānvitaṃ piṣṭam /  
 paripakvaṃ niculapuṭairnirlepaṃ bhavati rasarūpam // 15.2 //
 
@@ -5245,7 +5245,7 @@ kiṃviśiṣṭaṃ gaganaṃ niculapuṭair vetasadravabhāvanābhiḥ pakva�
 
 ### 15.3
 
-\<abhra:: sattva:: druti:: production>  
+⟨abhra:: sattva:: druti:: production⟩  
 ajajalaśatapariplāvitakapitindukacūrṇavāpamātreṇa /  
 drutajātamabhrakasatvaṃ mūṣāyāṃ rasanibhaṃ bhavati // 15.3 //
 
@@ -5259,7 +5259,7 @@ kena ajajalaśataparibhāvitakapitindukacūrṇavāpamātreṇa ajaḥ chāgasta
 
 ### 15.4
 
-\<abhra:: sattva:: druti:: production>  
+⟨abhra:: sattva:: druti:: production⟩  
 nijarasaśataplāvitakañcukikandotthacūrṇakṛtaparivāpam /  
 drutamāste'bhrakasattvaṃ tadvatsarvāṇi lohāni // 15.4 //
 
@@ -5271,7 +5271,7 @@ kiṃviśiṣṭaṃ sattvaṃ nijarasaśataparibhāvitetyādi nijarasena svakī
 
 ### 15.5
 
-\<abhra:: sattva:: druti:: production>  
+⟨abhra:: sattva:: druti:: production⟩  
 gaganaṃ cikuratailaghṛṣṭaṃ gomayaliptaṃ ca kuliśamūṣāyām /  
 sudhmātamatra sattvaṃ plavati jalākāramacireṇa // 15.5 //
 
@@ -5283,7 +5283,7 @@ gaganaṃ abhrasāraṃ cikuratailaghṛṣṭaṃ cikuratailaṃ keśatailaṃ 
 
 ### 15.6
 
-\<abhra:: sattva:: druti:: general rule>  
+⟨abhra:: sattva:: druti:: general rule⟩  
 gaganadrutiriha satve jñeyo hi rasasya sampradāyo 'yam /  
 prathamaṃ nipātya satvaṃ deyo vāpo drute tasmin // 15.6 //
 
@@ -5299,7 +5299,7 @@ punaḥ prathamādau sattvaṃ abhrasāraṃ nipātya tasmindrute sattve vahnin�
 
 ### 15.7
 
-\<gold:: druti>  
+⟨gold:: druti⟩  
 suragopakadeharajaḥ suradāliphalaiḥ samāṃśakairdeyaḥ /  
 vāpo drute suvarṇe drutamāste tadrasaprakhyam // 15.7 //
 
@@ -5311,7 +5311,7 @@ indragopaśarīracūrṇaṃ suradālīphalaiḥ samāṃśakaiḥ suragopacūr�
 
 ### 15.8
 
-\<gold:: druti>  
+⟨gold:: druti⟩  
 atha nijarasaparibhāvitasuradālīcūrṇavāpamātreṇa /  
 drutamevāste kanakaṃ labhate bhūyo na kaṭhinatvam // 15.8 //
 
@@ -5323,7 +5323,7 @@ athendragopadevadālīyogakathanānantaraṃ kanakaṃ hema nijarasaparibhāvita
 
 ### 15.9
 
-\<tīkṣṇaloha:: druti>  
+⟨tīkṣṇaloha:: druti⟩  
 suradālībhasma galitaṃ triḥsaptakṛtvātha gojalaṃ śuṣkam /  
 vāpena salilasadṛśaṃ kurute mūṣāgataṃ tīkṣṇam // 15.9 //
 
@@ -5337,7 +5337,7 @@ atha mūṣāgataṃ vajrasaṃjñāyāṃ sthitaṃ tīkṣṇaṃ sāraṃ vā
 
 ### 15.10
 
-\<mākṣikasattvadruti>  
+⟨mākṣikasattvadruti⟩  
 kūrmāsthiśilājatukameṣīmṛgago'sthivāpitā kāñcī /  
 jalasadṛśī bhavati sadā vāpo deyo drutāyāṃ tu // 15.10 //
 
@@ -5349,7 +5349,7 @@ kūrmāsthi śilājatukaṃ pratītaṃ meṣī meṣapatnī mṛgo hariṇaḥ 
 
 ### 15.11
 
-\<abhra:: druti:: alchem. properties>  
+⟨abhra:: druti:: alchem. properties⟩  
 abhrakadrutiraviśeṣā nirlepā yojitā samāsāttu /  
 āroṭaṃ rasarājaṃ badhnāti hi dvandvayogena // 15.11 //
 
@@ -5363,7 +5363,7 @@ hiśabdo yuktārtha iti // 15.11:3 //
 
 ### 15.12
 
-\<receipe for dvandvana of druti and mercury>  
+⟨receipe for dvandvana of druti and mercury⟩  
 kṛṣṇāgarunābhisitai rasonasitarāmaṭhairimā drutayaḥ /  
 soṣṇe milanti rasena mṛditāḥ strīkusumapalāśabījarasaiḥ // 15.12 //
 
@@ -5379,7 +5379,7 @@ kṛṣṇāgarukastūrikāghanasāraiḥ kṛtvā na kevalametaiḥ rasonasitar
 
 ### 15.13
 
-\<mercury:: baddha:: causes longevity>  
+⟨mercury:: baddha:: causes longevity⟩  
 iti baddho rasarājo guñjāmātropayojito nityam /  
 ekenaiva palena tu kalpāyutajīvitaṃ kurute // 15.13 //
 
@@ -5404,7 +5404,7 @@ atha drutiyogānantaraṃ rasaḥ sūtaḥ pūrvoktagrāsakramāt yojitakavalakr
 
 ### 15.15
 
-\<drutijāraṇa => vedha potency>  
+⟨drutijāraṇa ⇒ vedha potency⟩  
 samajīrṇaḥ śatavedhī dviguṇena rasaḥ sahasravedhī ca /  
 kramaśo hi koṭivedhī dviguṇadviguṇadruteścaraṇāt // 15.15 //
 
@@ -5431,7 +5431,7 @@ yadā ṣoḍaśagrāsā vā dvātriṃśadgrāsā vā catuḥṣaṣṭigrāsā
 
 ### 16.1
 
-\<sāraṇa:: motivation>
+⟨sāraṇa:: motivation⟩
 
 iti rakto'pi rasendro jāritabījo'pi sāraṇārahitaḥ /  
 vyāpī na bhavati dehe loheṣvapyathavāpi hi ṣaṇḍhatāṃ yāti // 16.1 //
@@ -5451,14 +5451,14 @@ iti pūrvoktena vidhānena rakto'pi rāgavānapi rasendraḥ sūtaḥ jaritabīj
 
 ### 16.2-5
 
-\<sāraṇātaila>  
+⟨sāraṇātaila⟩  
 maṇḍūkamatsyakacchapameṣajalaukāhisūkarādīnām /  
 saṃyojyaikasya vasāṃ tataḥ pacetsāraṇātailam // 16.2 //
 
 jyotiṣmatīvibhītakakarañjakaṭutumbītailamekasmāt /  
 dviguṇitaraktakaṣāyaṃ kṣīreṇa caturguṇena pacet // 16.3 //
 
-\<raktavarga>  
+⟨raktavarga⟩  
 dāḍimapalāśabandhukakusumarajanībhir aruṇasahitābhiśca /  
 mañjiṣṭhālākṣārasacandanasahito'pi raktavargo'yam // 16.4 //
 
@@ -5491,7 +5491,7 @@ vidrumaṃ latāmaṇir bhūnāgamalaṃ gaṇḍūpadapurīṣaṃ makṣikādh
 
 ### 16.6-8
 
-\<sāraṇa>  
+⟨sāraṇa⟩  
 paṭagālitaṃ gṛhītvā sūtaṃ sampūrṇadīrghamūṣāyām /  
 tadanu khalu taptataile pradrāvya samaṃ kṣiped bījam // 16.6 //
 
@@ -5526,7 +5526,7 @@ pītādivarṇakathanenāpi kartuṃ sūcitam // 16.6-8:10 //
 
 ### 16.9
 
-\<mercury:: pratisāraṇa>  
+⟨mercury:: pratisāraṇa⟩  
 tadvadgabhīramūṣe sāraṇatailārdrameva rasarājam /  
 sūtāddviguṇaṃ kanakaṃ dattvā pratisārayettadanu // 16.9 //
 
@@ -5540,7 +5540,7 @@ tadanu tatpaścātsūtāddviguṇaṃ yatkanakaṃ hema tadatra dattvā pratisā
 
 ### 16.10
 
-\<mercury:: anusāraṇa>  
+⟨mercury:: anusāraṇa⟩  
 bījena triguṇena tu sūtakamanusārayetprakāśastham /  
 vidhyantaramāha bījenetyādi // 16.9:1 //
 
@@ -5556,7 +5556,7 @@ kiṃ kṛtvā īṣadalpaṃ nāgaṃ dattvā trividhāyāṃ sāraṇāyāmeva
 
 ### 16.11-12
 
-\<sāraṇāyantra>  
+⟨sāraṇāyantra⟩  
 kṛtvā mūṣāṃ dīrghāṃ bandhitatribhāgapraṇālikāṃ tāṃ ca /  
 tasyāgre prakaṭamūṣā sacchidrā sudṛḍhamṛttikāliptā // 16.11 //
 
@@ -5575,7 +5575,7 @@ tasminyantre sāraṇatailānvitaṃ rasaṃ prakṣipya tato'nantaraṃ tulya�
 
 ### 16.13-16
 
-\<sāraṇāyantra>  
+⟨sāraṇāyantra⟩  
 kṛtvā nalikāṃ dīrghāṃ ṣaḍaṃgulāṃ dhūrtakusumasaṃkāśām /  
 mūṣāpyadho vilagnā kartavyā vai mṛdā lepyā // 16.13 //
 
@@ -5610,7 +5610,7 @@ iti kṛte sati rasaḥ sarati hemnā milati na saṃdehaḥ niyatamityarthaḥ 
 
 ### 16.17-18
 
-\<sāraṇāyantra>  
+⟨sāraṇāyantra⟩  
 kṛtvāṣṭāṃgulamūṣāṃ dhūrtakusumopamāṃ dṛḍhāṃ ślakṣṇām /  
 aparā madhyagatāpi ca sacchidrā ca saptāṃgulā kāryā // 16.17 //
 
@@ -5627,7 +5627,7 @@ taccāha pūrvoktāyāmantaḥpraviṣṭāyāṃ saptāṅgulāyāṃ sūtaṃ 
 
 ### 16.19-21
 
-\<sāraṇāyantra>  
+⟨sāraṇāyantra⟩  
 vitastimātranalikāpi kāryā sudṛḍhe tadagrato mūṣe /  
 uttānaikā kāryā niśchidrā chidramudritā ca tanau // 16.19 //
 
@@ -5653,7 +5653,7 @@ tato'nantaraṃ bījaṃ svacchamamalaṃ dravarūpaṃ jñātvā chidrasaṃsth
 
 ### 16.22-23
 
-\<sāraṇā (6)>  
+⟨sāraṇā (6)⟩  
 sā ca prakāśamūṣā nyubjā kāryārdhāṅgulasaṃniviṣṭā /  
 nalikā kāryā vidhinā ūrdhve sūtastvadho bījam // 16.22 //
 
@@ -5670,7 +5670,7 @@ mūṣāṃ nirudhya randhraṃ dūrīkṛtya vidhinā koṣṭhe koṣṭhīyan
 
 ### 16.24
 
-\<sāraṇā:: with ḍamaruyantra>  
+⟨sāraṇā:: with ḍamaruyantra⟩  
 athavā ḍamarukayantre sāraṇavidhinā niyojitaḥ sūtaḥ /  
 sarati rasendro vidhinā jñātvā tatkarmakauśalyam // 16.24 //
 
@@ -5682,7 +5682,7 @@ vidhinā sāraṇavidhānena ḍamarukayantre uktalakṣaṇapātanakaraṇocite
 
 ### 16.25
 
-\<jāraṇā after sāraṇā => vedha potency>  
+⟨jāraṇā after sāraṇā ⇒ vedha potency⟩  
 tatsāritaṃ rasendraṃ grāsavidhānena jārayettadanu /  
 punarapi sāritasūto vidhyati koṭyaṃśataḥ śulbam // 16.25 //
 
@@ -5692,7 +5692,7 @@ kiṃ kṛtvā rasendro niyojitaḥ jñātvā tatkarmakauśalyaṃ rasendrakarma
 
 ### 16.26
 
-\<sāraṇā:: with krāmaṇāvasā>  
+⟨sāraṇā:: with krāmaṇāvasā⟩  
 krāmaṇavasādiyogādvidhinā sūtaḥ saratyeva /  
 capalatvātilaghutvādbījaṃ yato'tha vipluṣaḥ kāryaḥ // 16.26 //
 
@@ -5704,7 +5704,7 @@ sūto vidhinoktavidhānena krāmaṇocitā yā vasā maṇḍūkādīnāṃ tā 
 
 ### 16.27
 
-\<sāraṇa, krāmaṇa:: with lead etc.>  
+⟨sāraṇa, krāmaṇa:: with lead etc.⟩  
 sarati sukhena ca sūto dahati mukhaṃ naiva hastapādādi /  
 kramati rasaḥ phaṇiyogānmākṣikayutahemagairikayā // 16.27 //
 
@@ -5718,7 +5718,7 @@ punaḥ phaṇiyogāt nāgasaṃyogataḥ mākṣikayutahemagairikayā saha tāp
 
 ### 16.28
 
-\<druti, sāraṇā>  
+⟨druti, sāraṇā⟩  
 mākṣīkasattvayogātphaṇiyogānnāgavad dravati śīghram /  
 dravati ca kanake sūtaḥ saṃsāryate vidhinā // 16.28 //
 
@@ -5730,7 +5730,7 @@ kanakaṃ hema mākṣikasattvayogāt phaṇisaṃyogānnāgasaṃyogācca śīg
 
 ### 16.29
 
-\<mercury:: preparation for vedha>  
+⟨mercury:: preparation for vedha⟩  
 tasmād dravyavidhāyī sūto bījena sārito laghunā /  
 samasāritaḥ subaddho mūṣāyāṃ syātsamāvartaḥ // 16.29 //
 
@@ -5746,7 +5746,7 @@ mūṣāyāṃ samāvarto dravaṇaṃ syāt vahnidhamanāt iti śeṣaḥ // 16
 
 ### 16.30
 
-<(prati-, anu-)sāraṇā>  
+⟨(prati-, anu-)sāraṇā⟩  
 sāritavartitasūtaḥ samānabījena milati yaḥ sāryaḥ /  
 dviguṇena pratisāryaḥ sa cānusāryaśca triguṇena // 16.30 //
 
@@ -5760,7 +5760,7 @@ yaḥ samānabījena tulyamahābījena milati sa sāryaḥ yo dviguṇena milati
 
 ### 16.31
 
-\<sāraṇa <=> vedha potency>  
+⟨sāraṇa ⟨=⟩ vedha potency⟩  
 śatavedhī sāryaḥ pratisāritaḥ syātsahasravedhī ca /  
 anusārito'yutena ca vidhināpi balābalaṃ jñātvā // 16.31 //
 
@@ -5836,7 +5836,7 @@ punar anusārito navaguṇagrāsanyāyena bījena sāritaḥ sūtaḥ śaṅkhas
 
 ### 16.36
 
-\<lead (?):: vedha (?)>  
+⟨lead (?):: vedha (?)⟩  
 vidhyed dviguṇaṃ dravyaṃ nāgaṃ dattvānuvāhayecchanakaiḥ /  
 tāvadyāvatkanakaṃ divyaṃ pronmīlayetsakalam // 16.36 //
 
@@ -5887,15 +5887,15 @@ annaṃ godhūmādikaṃ vā dravyaṃ auṣadhaṃ anupānena saha jalādinā s
 
 ### 17.3-5
 
-\<krāmaṇayoga (1)>  
+⟨krāmaṇayoga (1)⟩  
 kāntaviṣarasakadaradai raktailendragopikādyaiśca /  
 krāmaṇametacchreṣṭhaṃ lepe kṣepe sadā yojyam // 17.3 //
 
-\<krāmaṇayoga (2)>  
+⟨krāmaṇayoga (2)⟩  
 kunaṭīmākṣikaviṣaṃ nararudhiraṃ vāyasasya viṣṭhā ca /  
 mahiṣīṇāṃ karṇamalaṃ strīkṣīraṃ krāmaṇe balakṛt // 17.4 //
 
-\<krāmaṇayoga (3)>  
+⟨krāmaṇayoga (3)⟩  
 ṭaṅkaṇakunaṭīrāmaṭhabhūmilatāsaṃyutaṃ mahārudhiram /  
 krāmaṇametatkathitaṃ lepe kṣepe sadā yojyam // 17.5 //
 
@@ -5911,7 +5911,7 @@ tallepe kṣepe ca yojyamityarthaḥ // 17.3-5:4 //
 
 ### 17.6
 
-\<krāmaṇayoga (4): für Gold-/Silberherstellung>
+⟨krāmaṇayoga (4): für Gold-/Silberherstellung⟩
 
 śilayā nihato nāgo vaṅgaṃ vā tālakena śuddhena /  
 kramaśaḥ pīte śukle krāmaṇametatsamuddiṣṭam // 17.6 //
@@ -5924,7 +5924,7 @@ nāgaḥ sīsakaḥ śilayā manohvayā nihato māritaḥ punaḥ vaṅgaṃ śu
 
 ### 17.7
 
-\<krāmaṇa>  
+⟨krāmaṇa⟩  
 tīkṣṇaṃ daradena hataṃ śulbaṃ vā tāpyamāritaṃ vidhinā /  
 krāmaṇametatkathitaṃ kāntamukhaṃ mākṣikairvāpi // 17.7 //
 
@@ -5951,7 +5951,7 @@ dalasiddhe vidhau saṃskāraiḥ pūrṇatāṃ nīte sati asau vidhiḥ saphal
 
 ### 18.1
 
-\<vedhamahattva>
+⟨vedhamahattva⟩
 
 anayā khalu sāraṇayā krāmaṇena ca viśati yojito vidhivat /  
 asati vedhavidhau na rasaḥ svaguṇānprakāśayati // 18.1 //
@@ -5968,7 +5968,7 @@ anayā uktayā sāraṇayā saha krāmaṇasaṃskāre kṛte sati raso viśati 
 
 ### 18.2
 
-\<hemakṛṣṭi>  
+⟨hemakṛṣṭi⟩  
 rasadaradatāpyagandhakamanaḥśilārājavarttakaṃ vimalam /  
 puṭamṛtaśulbaṃ tāre nirvyūḍhaṃ hemakṛṣṭiriyam // 18.2 //
 
@@ -5984,7 +5984,7 @@ evaṃvidhaṃ śulbaṃ tāre nirvāhitaṃ iyaṃ hemakṛṣṭiḥ svarṇak
 
 ### 18.3
 
-<śatāṃśavidhi/-vedha (1)>
+⟨śatāṃśavidhi/-vedha (1)⟩
 
 aṣṭānavatirbhāgāstārastveko'pi kanakabhāgaḥ syāt /  
 sūtasyaiko bhāgaḥ śatāṃśavidhireṣa vikhyātaḥ // 18.3 //
@@ -5997,7 +5997,7 @@ eṣa rasadaradetyādiśatāṃśavedhavidhiḥ kathaṃ atra śatāṃśe aṣ�
 
 ### 18.4
 
-<śatāṃśavidhi (2)>  
+⟨śatāṃśavidhi (2)⟩  
 ekonapañcāśadbhāgāstārasyeha tathaiva śulvasya /  
 kanakasyaiko bhāgo vedhaścaikena sūtasya // 18.4 //
 
@@ -6009,7 +6009,7 @@ ekonapañcāśadbhāgāḥ tārasya rūpyasya kāryāḥ tathaiva śulvasya tām
 
 ### 18.5
 
-\<Definition sahasravedhin und hṆher>  
+⟨Definition sahasravedhin und hṆher⟩  
 evaṃ sahasravedhī niyujyate koṭivedhī ca /  
 jāraṇabījavaśena tu sūtasya balābalaṃ jñātvā // 18.5 //
 
@@ -6025,7 +6025,7 @@ kiṃ kṛtvā tenaiva jāraṇabījavaśena yattasya balābalaṃ nyūnādhikya
 
 ### 18.6
 
-\<kuntavedha>  
+⟨kuntavedha⟩  
 dattvādau prativāpaṃ lākṣāmatsyādipittabhāvanayā /  
 tāre vā śulbe vā tārāriṣṭe tathā kṛṣṭau // 18.6 //
 
@@ -6050,7 +6050,7 @@ kasmin tāre vā śulbe vā vidrute jalarūpe kārya ityarthaḥ // 18.7:3 //
 
 ### 18.8
 
-\<krāmaṇa (?)>  
+⟨krāmaṇa (?)⟩  
 tattailārdrapaṭena sthagayet palalena bhasmanā vāpi /  
 vidhivadvedhyaṃ dravyaṃ rasarājakrāmaṇārthaṃ hi // 18.8 //
 
@@ -6069,7 +6069,7 @@ sāritasya uktavidhānena sāraṇākṛtasya vedhādi krāmaṇaṃ karma vedha
 
 ### 18.9
 
-\<lepavedha/pattrarañjana>
+⟨lepavedha/pattrarañjana⟩
 
 pādādijīrṇabījo yujyate patralepena // 18.9 //
 
@@ -6079,7 +6079,7 @@ pādādijīrṇabījaḥ pādādinā pādārdhena samato nyūnena ca jīrṇaṃ
 
 ### 18.10
 
-\<pattrarañjana (2) durch lepa>  
+⟨pattrarañjana (2) durch lepa⟩  
 amlādyudvartitatārāriṣṭādipatram atiśuddham /  
 ālipya rasena tataḥ krāmaṇalipte puṭeṣu viśrāntam // 18.10 //
 
@@ -6091,7 +6091,7 @@ patrarañjanavidhir ayam // 18.10:2 //
 
 ### 18.11
 
-\<Weiterverarbeitung des pattras; varṇapuṭa>  
+⟨Weiterverarbeitung des pattras; varṇapuṭa⟩  
 ardhena miśrayitvā hemnā jyeṣṭhena taddalaṃ puṭitam /  
 kṣitikhagapaṭuraktamṛdā varṇapuṭo'yaṃ tato deyaḥ // 18.11 //
 
@@ -6107,7 +6107,7 @@ punaḥ kṣitikhagapaṭuraktamṛdā kṛtvā kṣitiḥ sphaṭikaḥ khaga�
 
 ### 18.12
 
-\<vedha:: white gold => red gold>  
+⟨vedha:: white gold ⇒ red gold⟩  
 bhūpativartakacūrṇaṃ śirīṣapuṣparasabhāvitaṃ bahuśaḥ /  
 sadyaḥ karoti raktaṃ sitakanakam aśītibhāgena // 18.12 //
 
@@ -6121,7 +6121,7 @@ bhāvitaṃ gharmapuṭitamiti vidhānavit iti śeṣaḥ // 18.12:3 //
 
 ### 18.13
 
-\<vedha:: silver => gold>  
+⟨vedha:: silver ⇒ gold⟩  
 rasadaradavimalatāpyaṃ paṭuśilāmākṣīkanṛpāścaiva /  
 pravālakaṃkuṣṭhaṭaṅkaṇagairikaprativāpitaṃ sitaṃ kanakam // 18.13 //
 
@@ -6132,7 +6132,7 @@ rasaḥ sūtaḥ daradaṃ hiṅgulaḥ vimalaṃ tāpyabhedaḥ paṭu saiṃdh
 
 ### 18.14
 
-\<colouring of gold>  
+⟨colouring of gold⟩  
 tāpībhavanṛpāvartabījapūrarasārditam /  
 karoti puṭapākena hema sindūrasannibham // 18.14 //
 
@@ -6146,7 +6146,7 @@ sindūravannibhā yasyeti samāsaḥ // 18.14:3 //
 
 ### 18.15
 
-\<silver:: improvement of colour>  
+⟨silver:: improvement of colour⟩  
 vaṅgābhraṃ sitamākṣīkaṃ śailaṃ vā vāhayetsite /  
 tattāraṃ ca daśāṃśena tārotkarṣaṃ karoti hi // 18.15 //
 
@@ -6160,7 +6160,7 @@ punardaśāṃśena etadauṣadhanicayaṃ tārato daśamavibhāgena kṛtvā hi
 
 ### 18.16
 
-\<nirvāhaṇa of diff. substances => phys. results>  
+⟨nirvāhaṇa of diff. substances ⇒ phys. results⟩  
 nāgaḥ karoti mṛdutāṃ nirvyūḍhastāṃ ca raktatāṃ ca raviḥ /  
 tāṃ pītatāṃ ca tīkṣṇaṃ kācastatkālikavināśaṃ ca // 18.16 //
 
@@ -6178,7 +6178,7 @@ punaḥ kācaḥ pratīto loke sa kālikavināśaṃ karotīti tāre nirvyūḍh
 
 ### 18.17
 
-\<gold:: improvement>  
+⟨gold:: improvement⟩  
 kanakāruṇasamamākṣikakarañjatailāpluto dhmātaḥ /  
 pāte pāte daśa daśa vindati yāvaddhi koṭimapi // 18.17 //
 
@@ -6196,7 +6196,7 @@ kiyatkālaṃ yāvatkoṭisaṃkhyāṃ vindati // 18.17:5 //
 
 ### 18.18
 
-\<gold:: bīja for improvement of colour>  
+⟨gold:: bīja for improvement of colour⟩  
 sa cāyamativilīnaḥ kaṃguṇītailasecito bahuśaḥ /  
 mākṣīkaravinivāpaṃ vidhyati kanakaṃ śatāṃśena // 18.18 //
 
@@ -6208,7 +6208,7 @@ saḥ karañjatailapluto yogo bahuśo vāraṃvāraṃ kaṅguṇītailena secit
 
 ### 18.19
 
-\<gold:: bīja for improvement (?)>  
+⟨gold:: bīja for improvement (?)⟩  
 śulbahataṃ rasagandhāhatakhagapītaṃ daśāṃśena /  
 vidhyati kanakaṃ kurute tannirvyūḍhaṃ marditaṃ sudṛḍham // 18.19 //
 
@@ -6220,7 +6220,7 @@ viśeṣamāha śulbetyādi // 18.19:1 //
 
 ### 18.20
 
-\<vedha>  
+⟨vedha⟩  
 rasakasamaṃ sudhmātaṃ kanakaṃ bhuktvā tato'rkacandralepena /  
 mākṣikasattvaṃ hemnā karoti jīrṇo rasaḥ śatāṃśena // 18.20 //
 
@@ -6232,7 +6232,7 @@ tato'nantaraṃ arkacandralepena kanakaṃ rasakasamaṃ dhmātaṃ kuryāt puna
 
 ### 18.21
 
-\<vedha; silver => gold>  
+⟨vedha; silver ⇒ gold⟩  
 aṣṭaguṇaṃ mṛtaśulbaṃ kaladhautena mūkamūṣayā liptam /  
 tatṣoḍaśāṃśajīrṇaṃ vidhyati tāraṃ śatārdhena // 18.21 //
 
@@ -6244,7 +6244,7 @@ aṣṭaguṇaṃ mṛtaśulbaṃ arivargeṇa saha hataṃ yat śulbaṃ tāmra
 
 ### 18.22
 
-\<vedha:: daśāṃśa\~; silver => gold>  
+⟨vedha:: daśāṃśa\~; silver ⇒ gold⟩  
 āvṛtya kanakakariṇau śilayā prativāpitau tato bhuktvā /  
 dolāyantre gandhakajīrṇastāre daśāṃśavedhī syāt // 18.22 //
 
@@ -6256,7 +6256,7 @@ kanakakariṇau samahemanāgau āvṛtya gālayitvā śilayā manohvayā prativ�
 
 ### 18.23
 
-\<vedha:: śatāṃśa; bronze => gold>  
+⟨vedha:: śatāṃśa; bronze ⇒ gold⟩  
 ripunihatalohaṣaṭkaṃ jīrṇo dhānyasthitaścaturmāsam /  
 sahitaḥ purasurābhyāṃ vidhyati ghoṣaṃ śatāṃśena // 18.23 //
 
@@ -6285,7 +6285,7 @@ punaḥ piṣṭistambhādividhiṃ piṣṭistambha ādir yasya vidhestaṃ vid
 
 ### 18.25-40
 
-\<vedha; ghoṣākṛṣṭa => gold>  
+⟨vedha; ghoṣākṛṣṭa ⇒ gold⟩  
 rājāvartakavimalapītābhragandhatāpyarasakaiśca /  
 kāṃkṣīkāsīsaśilādaradaiśca samanvitaṃ nāgam // 18.25 //
 
@@ -6351,7 +6351,7 @@ tadanu tatpaścāt tasya nāgasya madhye śulbaṃ tāmraṃ gandhaṃ pratīta�
 
 ### 18.41-46
 
-\<kṣepavedha>  
+⟨kṣepavedha⟩  
 krāmaṇam etatprāgapi mākṣikadaradagandhakaśilābhiḥ /  
 rājāvartakavimalapravālakaṅkuṣṭhatutthaviṣaiḥ // 18.41 //
 
@@ -6406,7 +6406,7 @@ puṃstvādyān ākāśagamanaparyantān bhogān dadātītyabhiprāyaḥ // 18.4
 
 ### 18.47-48
 
-\<silver => gold>  
+⟨silver ⇒ gold⟩  
 abhrakamākṣikakanakaṃ nāgayutaṃ militaṃ vidhinā /  
 sūte piṣṭiḥ kāryā divyauṣadhiyogataḥ puṭitā // 18.47 //
 
@@ -6425,7 +6425,7 @@ pūrvoktāyāṃ piṣṭyāṃ ṣaḍguṇagandhakadāhaḥ kāryaḥ punaḥ 
 
 ### 18.49-50
 
-\<silver => gold>  
+⟨silver ⇒ gold⟩  
 mākṣikanihataṃ śulbaṃ śilayā nihataṃ ca nāgatulyāṃśam /  
 puṭitaṃ jambīrarasaiḥ saindhavasahitaṃ pacetsthālyām // 18.49 //
 
@@ -6442,7 +6442,7 @@ kva sthālyāṃ mṛdbhājane ityarthaḥ // 18.49-50:3 //
 
 ### 18.51-52
 
-\<copper + silver => gold>  
+⟨copper + silver ⇒ gold⟩  
 śulbaṃ balinā nihataṃ tīkṣṇaṃ daradena nihatasamabhāgam /  
 ekīkṛtvā puṭayetpacen mātārasenaiva // 18.51 //
 
@@ -6465,7 +6465,7 @@ hemārdhena mātrayā tārārdhabhāgena parimāṇena hemnā tulyam anyūnādhi
 
 ### 18.53-55
 
-\<lead => gold>  
+⟨lead ⇒ gold⟩  
 liptaṃ tadanu puṭitaṃ nāgaṃ hi rasena pādayuktena /  
 kharparakasthaṃ kṛtvā kāryaṃ vidhinā dṛḍhaṃ tāpyam // 18.53 //
 
@@ -6495,7 +6495,7 @@ punarhemasamena kanakatulyāṃśena mātrātulyaṃ militaṃ sat ruciraṃ man
 
 ### 18.56-63
 
-\<svarṇamākṣika => gold>  
+⟨svarṇamākṣika ⇒ gold⟩  
 tāpyaṃ cāṃgulisaṃjñaṃ cūrṇaṃ kṛtvā tadantare dattvā /  
 śulbasya guptamūṣā kāryā puṭitāpyatha ca dhmātā // 18.56 //
 
@@ -6512,7 +6512,7 @@ pakvaṃ yanmākṣikacūrṇaṃ taddhemnā kṛtvā // 18.56:5 //
 
 ### 18.57-63
 
-\<gold:: rañjana (??)>
+⟨gold:: rañjana (??)⟩
 
 pādādijīrṇasūte lihyāt patrāṇi hemakṛṣṭīnām // 18.57 //
 
@@ -6530,7 +6530,7 @@ punaḥ paścāddhemnā kanakena sahitaṃ āvartya dhmātaṃ kuryāt // 18.57-
 
 ### 18.59-63
 
-\<gold:: production (?)>  
+⟨gold:: production (?)⟩  
 vakṣyāmi cālepavidhiṃ kramati ca sūto yathā hi patreṣu /  
 rañjati yena vidhinā samāsataḥ sūtarājastu // 18.59 //
 
@@ -6578,7 +6578,7 @@ tato'nantaraṃ sā sūtakṛṣṭī tena patreṇa liptā satī krāmaṇayoga
 
 ### 18.64-67
 
-\<gold:: production>  
+⟨gold:: production⟩  
 athavā daradaśilālair gandhakamākṣīkapakvamṛtanāgaiḥ /  
 kaṃkuṣṭhapravālasahitaiḥ piṣṭaiśca kaṅguṇītaile // 18.64 //
 
@@ -6619,7 +6619,7 @@ evaṃ jāritasūte jāritakarmakṛte rase khalu niścitaṃ sarvā haṇḍik�
 
 ### 18.68
 
-\<relation between bīja and gold (?)>  
+⟨relation between bīja and gold (?)⟩  
 nirbījaṃ samajīrṇe pādaikenaiva ṣoḍaśāṃśena /  
 ardhena pādayogaṃ pādenaikena tulyakanakaṃ ca // 18.68 //
 
@@ -6633,7 +6633,7 @@ tulyakanakaṃ ca jīrṇaṃ pūrṇaṃ phalaṃ dadātīti // 18.68:3 //
 
 ### 18.69
 
-\<tārākṛṣṭi>  
+⟨tārākṛṣṭi⟩  
 tārākṛṣṭiṃ vakṣye mṛtavaṅgaṃ tālakena tulyāṃśam /  
 lambitamatha nirdhmātaṃ tāmraṃ tārachaviṃ vahati // 18.69 //
 
@@ -6656,7 +6656,7 @@ paścādvaṅgatāmrayogānantaraṃ prakāśamūṣāsu yāvat nirmalaṃ malav
 
 ### 18.71-72
 
-\<??>  
+⟨??⟩  
 tālaśilāsarjikābhiḥ saindhavalavaṇena nayanahitasahitaiḥ /  
 ekaikaṃ sahitaṃ vā vedhaṃ dattvā punaḥ śulbe // 18.71 //
 
@@ -6675,7 +6675,7 @@ chagaṇaṃ vanotpannaṃ māhiṣaṃ takraṃ mahiṣyāḥ idaṃ māhiṣa�
 
 ### 18.73
 
-\<tārakṛṣṭī; copper => silver>  
+⟨tārakṛṣṭī; copper ⇒ silver⟩  
 kāñcī brāhmī kuṭilaṃ tālakaṃ samabhāgayojitaṃ dhmātam /  
 śulbaṃ viddhamanena tu tārākṛṣṭirbhaveddivyā // 18.73 //
 
@@ -6687,7 +6687,7 @@ kāñcī svarṇamākṣikaṃ brāhmī somāhvā kuṭilaṃ sīsaṃ tālaka�
 
 ### 18.74-75
 
-\<silver:: optimization>  
+⟨silver:: optimization⟩  
 evaṃ tārākṛṣṭirliptvā viddhā rasena sāritena /  
 tāraṃ karoti vimalaṃ lepaṃ vā pādajīrṇādi // 18.74 //
 
@@ -6730,7 +6730,7 @@ adhunā proktānapi api śabdādanubhūtānapi rasāyane jarāvyādhināśanavid
 
 ### 19.2-4
 
-\<kṣetrīkaraṇa (śarīraśodhana)>  
+⟨kṣetrīkaraṇa (śarīraśodhana)⟩  
 ādau prātaḥ prātaḥ saindhavayuktaṃ ghṛtaṃ pibettridinam /  
 tadanu kvāthaṃ tridinaṃ yuñjīyāt ketakītanujam // 19.2 //
 
@@ -7025,7 +7025,7 @@ kāṣṭhe dāruṇi sthitaḥ san nijakāryaṃ na kurute tu punaḥ yathā gh
 
 ### 19.27
 
-\<abhra:: inedible>  
+⟨abhra:: inedible⟩  
 abhrasya rasāyanināṃ bhakṣyamiha kīrtitaṃ paraṃ satvam /  
 trividhaṃ gaganamabhakṣyaṃ kācaḥ kiṭṭaṃ ca pattrarajaḥ // 19.27 //
 
@@ -7480,7 +7480,7 @@ punaḥ saṃhartā rudravat bhavati sṛṣṭisthitivināśeṣu brahmādīnā
 
 ### 19.65-66
 
-\<amarasundarīguṭikā>  
+⟨amarasundarīguṭikā⟩  
 kāntābhrasattvahematāraṃ cārkaḥ samāṃśataḥ saṃkhyā /  
 baddhaṃ sūtasamāṃśaṃ dhmātaṃ golaṃ kṛtaṃ khoṭam // 19.65 //
 
@@ -7518,7 +7518,7 @@ iti granthāntare // 19.65-66:13 //
 
 ### 19.67-72
 
-\<mṛtasaṃjīvanīguṭikā>  
+⟨mṛtasaṃjīvanīguṭikā⟩  
 yaḥ pūrvoktaḥ sūto lakṣādūrdhvaṃ ca vedhate lohān /  
 baddhe sāraṇayogair mukhāsthe ca jārayedratnam // 19.67 //
 
@@ -7555,7 +7555,7 @@ iti mṛtajīvanīguṭikā // 19.67-72:7 //
 
 ### 19.73-74
 
-\<vajriṇīguṭikā>  
+⟨vajriṇīguṭikā⟩  
 kāntaghanasattvakamalaṃ hema ca tāraṃ yathā kṛtadvandvam /  
 samajīrṇaṃ bījavaraṃ vajrayutaṃ vajriṇī guṭikā // 19.73 //
 
@@ -7572,7 +7572,7 @@ iti vajriṇī guṭikā // 19.73-74:3 //
 
 ### 19.75-76
 
-\<khecarīguṭikā>  
+⟨khecarīguṭikā⟩  
 dhūmāvalokitarase pañcamahāratnajārite sārite /  
 bījena gaganasattve mākṣikakāntaprayuktena // 19.75 //
 

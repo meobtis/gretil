@@ -21,7 +21,7 @@ keywords:
 
 # Bṛhatsaṃhitā
 
-(2) Sandhi For the convenience of word search, internal and external vowel Sandhis are decomposed by^. eg. vizeSa^ukti < vizeSokti ca^iti < ceti horA^anyo < horAnyo ko +api < ko'pi Consonantal sandhis are retained.
+(2) Sandhi For the convenience of word search, internal and external vowel Sandhis are decomposed by^. eg. vizeSa^ukti ⟨ vizeSokti ca^iti ⟨ ceti horA^anyo ⟨ horAnyo ko +api ⟨ ko'pi Consonantal sandhis are retained.
 
 (3) Compounds Members of compound words are sometimes separated by^, but not consistent.
 

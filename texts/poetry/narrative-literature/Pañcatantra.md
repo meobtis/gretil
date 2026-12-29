@@ -1178,7 +1178,7 @@ kasmiṃścid adhiṣṭhāne kaulika-rathakārau mitre prativasataḥ sma | tat
 
 tato rathakāreṇa pṛṣṭaḥ-bho mitra ! kim evaṃ tvam akasmād vicetanaḥ sañjātaḥ ? tat kathyatām ātma-svarūpam ?
 
-sa āha-vayasya ! yady evaṃ tac chṛṇu me rahasyaṃ yena sarvām ātma-vedanāṃ te vadāmi | yadi tvaṃ māṃ suhṛdaṃ manyase tataḥ kāṣṭha-pradānena prasādaḥ kriyatām | kṣamyatāṃ yad vā kiñcit praṇay>atirekād ayuktaṃ tava mayānuṣṭhitam |
+sa āha-vayasya ! yady evaṃ tac chṛṇu me rahasyaṃ yena sarvām ātma-vedanāṃ te vadāmi | yadi tvaṃ māṃ suhṛdaṃ manyase tataḥ kāṣṭha-pradānena prasādaḥ kriyatām | kṣamyatāṃ yad vā kiñcit praṇay⟩atirekād ayuktaṃ tava mayānuṣṭhitam |
 
 so 'pi tad ākarṇya bāṣpa-pihita-nayanaḥ sa-gadgadam uvāca-vayasya, yat kiñcid duḥkha-kāraṇaṃ tad vada yena pratīkāraḥ kriyate, yadi śakyate kartum | uktaṃ ca-
 

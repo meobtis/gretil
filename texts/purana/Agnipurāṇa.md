@@ -526,7 +526,7 @@ kṣeptukāmaṃ jale prāha na māṃ kṣipa narottama(3) || 2.005 ||
 
 3 na māṃ kṣipa nṛpottama iti kha, ga, gha, cihnitapustakatrayapāṭhaḥ
 
-p>grāhādibhyo bhayaṃ me 'dya(1) tac chrutvā kalaśe 'kṣipat /  
+p⟩grāhādibhyo bhayaṃ me 'dya(1) tac chrutvā kalaśe 'kṣipat /  
 sa tu vṛddhaḥ punarmatsyaḥ prāha taṃ dehi me vṛhat || 2.006 ||
 
 sthānametadvacaḥ śrutvā rājāthodañcane 'kṣipat /  

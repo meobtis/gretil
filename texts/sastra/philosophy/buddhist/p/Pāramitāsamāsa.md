@@ -490,7 +490,7 @@ sa kṣāntidhīreṇa ca mānasena kaṣṭāni saṃdarśayate tapāṃsi /
 darponnatiṃ tīrthakṛtāṃ manaḥsu nīcaiḥ kariṣyan hitakāmyayaiva // 3.15 //
 
 loko 'yamātmābhiniveśasamūḍhaḥ śeṣān parānityabhimanyamānaḥ /  
-tadviprakārairabhibhūtacetā<;ḥ>; kṣamāviyogāt parikhedameti // 3.16 //
+tadviprakārairabhibhūtacetā⟨;ḥ⟩; kṣamāviyogāt parikhedameti // 3.16 //
 
 kṛpāsanāthāni satāṃ manāṃsi kṣāntyā kṛtasvastyayanakriyāṇi /  
 naṣṭātmadṛṣṭiṇi parāpakārān na vikriyāṃ yānti guṇānurāgāt // 3.17 //
@@ -559,7 +559,7 @@ avāpya caitadvaśitāmayaṃ dhanaṃ prakṛṣṭaṃ akṣiṣṇu parārtha
 janasya kṛcchreṣu patiṣyataḥ sataḥ sa jāyate dhāraṇakāraṇaṃ vibhuḥ // 3.38 //
 
 tasmāt parārthamahatīṃ dhuramudvahadbhiḥ kṣānterupāyavidhireṣa sadānugamyaḥ /  
-atra sthitasya hi bhavanti parārthacittāḥ sarvā<;ḥ>; kriyā guṇaphalābharaṇābhirāmāḥ // 3.39 //
+atra sthitasya hi bhavanti parārthacittāḥ sarvā⟨;ḥ⟩; kriyā guṇaphalābharaṇābhirāmāḥ // 3.39 //
 
 asyāṃ hi bhaktirapi yā pravirūḍhamūlā tāmabhyasanti munayo munirājabhāve /  
 śraddhānuviddhamanasāṃ na hi dharmamārge dṛṣṭo manoratharathasya yato 'kṣabhaṅgaḥ // 3.40 //
@@ -1077,7 +1077,7 @@ paropakāraikarasā ca maitrī rāgoparāgaprativarjitā ca /
 parasya duḥkheṣu parā dayā ca na śokabhārālasatāṃ gatā ca // 6.44 //
 
 anuddhātatvaṃ mudite 'pi citte tamonirārambhamupekṣitaṃ ca /  
-te te guṇā<;ś>;cābhyadhikaṃ vibhānti prajñāniruddhapratipakṣamārgāḥ // 6.45 //
+te te guṇā⟨;ś⟩;cābhyadhikaṃ vibhānti prajñāniruddhapratipakṣamārgāḥ // 6.45 //
 
 ko nāma lokasya parārthasādhurduḥkhaikahetūni tamāṃsi hanyāt /  
 avyāhatā jñānaśayāśayeṣu prajñā na cet syādatisūryādīptiḥ // 6.46 //
@@ -1103,7 +1103,7 @@ jñāne muneriva kutūhalitānivṛttirmithyābhimānaparisaṃkucitāśca pṛc
 dainyena cātmaparitāpasamudbhavena vidvajjanābhigamanādarakātaratvam /  
 mithyāvikalpapaṭutā vitathā ca dṛṣṭirmohāya tatpraśamanāya tu tadvipakṣāḥ // 6.53 //
 
-skandheṣu sāyatanadhātuṣu satyayuktyo<;r>; hetudbhaveṣu śucayānavinirṇaye ca /  
+skandheṣu sāyatanadhātuṣu satyayuktyo⟨;r⟩; hetudbhaveṣu śucayānavinirṇaye ca /  
 dharmeṣu kauśalamaśeṣata eva yacca prajñāprayogaviṣayo 'ṣṭavikalpa eṣaḥ // 6.54 //
 
 niḥsāraphenanicayairaviśeṣi rūpaṃ tisro 'pi budbudalavā iva vedanāśca /  

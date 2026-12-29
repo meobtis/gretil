@@ -3579,7 +3579,7 @@ saṃbodhāya satāṃ sukhāya sarujāṃ śiṣyārthasaṃsiddhaye vaidyānā
 
 [^191]: svarṇamākṣika (?)
 
-[^192]: mākṣika:: tāpya (<> svarṇa)
+[^192]: mākṣika:: tāpya (⟨⟩ svarṇa)
 
 [^193]: mākṣika:: māraṇa
 

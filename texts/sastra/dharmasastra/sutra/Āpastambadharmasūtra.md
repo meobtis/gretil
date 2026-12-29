@@ -20,7 +20,7 @@ keywords:
 
 # Āpastambadharmasūtra
 
-1.1.1.1 atha-atas- sāmayācārikān ( \<samayācāra ) dharmān [vyākhyāsyāmaḥ[vi.ā\\khyā] / 1.1.1.2-3 dharmajña.samayaḥ pramāṇam / vedāś ca / 1.1.1.4-5 catvāro varṇo brāhmaṇa.kṣatriya.vaiśya.śūdrāḥ / teṣāṃ pūrvas- pūrvas- janmatas- śreyān / 1.1.1.6 aśūdrāṇām aduṣṭakarmaṇām upāyanaṃ veda.adhyayanam agnyādheyaṃ phalavanti ca karmāṇi / 1.1.1.7 śuśrūṣā śūdrasya-itareṣāṃ varṇānām / 1.1.1.8 pūrvasmin pūrvasmin varṇe niḥśreyasam bhūyaḥ / 1.1.1.9 upanayanaṃ vidyā.arthasya śrutitaḥ saṃskāraḥ / 1.1.1.10 sarvebhyo vedebhyaḥ sāvitrī-[anūcyata[anu\\vac] iti hi brāhmaṇam / 1.1.1.11 tamasas- vai- eṣa tamaḥ [praviśati[pra\\viś] yam avidvān(avidvas) [upanayate[upa\\nī] yaś ca-avidvān(avidvas) iti hi brāhmanam /
+1.1.1.1 atha-atas- sāmayācārikān ( ⟨samayācāra ) dharmān [vyākhyāsyāmaḥ[vi.ā\\khyā] / 1.1.1.2-3 dharmajña.samayaḥ pramāṇam / vedāś ca / 1.1.1.4-5 catvāro varṇo brāhmaṇa.kṣatriya.vaiśya.śūdrāḥ / teṣāṃ pūrvas- pūrvas- janmatas- śreyān / 1.1.1.6 aśūdrāṇām aduṣṭakarmaṇām upāyanaṃ veda.adhyayanam agnyādheyaṃ phalavanti ca karmāṇi / 1.1.1.7 śuśrūṣā śūdrasya-itareṣāṃ varṇānām / 1.1.1.8 pūrvasmin pūrvasmin varṇe niḥśreyasam bhūyaḥ / 1.1.1.9 upanayanaṃ vidyā.arthasya śrutitaḥ saṃskāraḥ / 1.1.1.10 sarvebhyo vedebhyaḥ sāvitrī-[anūcyata[anu\\vac] iti hi brāhmaṇam / 1.1.1.11 tamasas- vai- eṣa tamaḥ [praviśati[pra\\viś] yam avidvān(avidvas) [upanayate[upa\\nī] yaś ca-avidvān(avidvas) iti hi brāhmanam /
 
 1.1.1.12 tasminn abhijana.vidyā.[samudetam[sam.ut\\i] [samāhitam[sam.ā\\dhā] saṃskartāram [īpset[\\āp, des.opt.] / 1.1.1.13 tasmiṃś ca-eva vidyā.karma.antam [avipratipanne[vi.prati\\pad] dharmebhyaḥ / 1.1.1.14 yasmāt-dharmān [ācinoti [ā\\ci] sa ācāryaḥ / 1.1.1.15 tasmai na [druhyet[\\druh, opt.] kadā cana / 1.1.1.16 sa hi vidyātas taṃ [janayati[\\jan, caus.] / 1.1.1.17 tat-śreṣṭhaṃ janma / 1.1.1.18 śarīram eva mātā.pitarau(mātṛ/pitṛ) [janayataḥ[\\jan, caus.] / 1.1.1.19 vasante brāhmaṇam [upanayīta[upa\\nī, opt.] grīṣme rājanyaṃ śaradi vaiśyaṃ garbha.aṣṭameṣu brāhmaṇaṃ garbha.ekādaśeṣu rājanyaṃ garbha.dvādaśeṣu vaiśyam /
 
@@ -53,11 +53,11 @@ keywords:
 
 1.1.2.30 na-apsu(ap.) [ślāghamānaḥ[\\ślāgh, pp.] [snāyād[\\snā, op.] yadi [snāyād daṇḍavat [plavet[\\plu] /  
 1.1.2.31-32 jaṭilaḥ, śikhā.jaṭas(jaṭā)- vā [vāpayed[\\vap, caus.op.] itarān /  
-1.1.2.33 mauñjī (\<muñja.) mekhalā trivṛd brāhmaṇasya śakti.viṣaye [dakṣiṇā.āvṛttānām [ā\\vṛt]/  
+1.1.2.33 mauñjī (⟨muñja.) mekhalā trivṛd brāhmaṇasya śakti.viṣaye [dakṣiṇā.āvṛttānām [ā\\vṛt]/  
 1.1.2.34 jyā rājanyasya /  
-1.1.2.35 mauñjī(\<muñja.) vā-ayo.miśrā /  
+1.1.2.35 mauñjī(⟨muñja.) vā-ayo.miśrā /  
 1.1.2.36 āvī.sūtraṃ vaiśyasya /  
-1.1.2.37 sairī(\<sirā.) tāmalī vā-iti-eke /  
+1.1.2.37 sairī(⟨sirā.) tāmalī vā-iti-eke /  
 1.1.2.38 pālāśo daṇḍo brāhmaṇasya , naiyyagrodha.skandhajo- 'avāṅgro rājanyasya , bādara audumbaro vā vaiśyasya , vārkṣo daṇḍa ity avarṇasaṃyogena-eke- [upadiśanti[upa\\diś] /  
 1.1.2.39 vāsaḥ /  
 1.1.2.40 śāṇī.kṣauma.ajināni /  
@@ -69,7 +69,7 @@ keywords:
 1.1.3.4 kṛṣṇaṃ ced [anupastīrṇa.āsana.śāyī[upa\\stṛṛ] [syāt[\\as, op.] /  
 1.1.3.5 rauravaṃ rājanyasya /  
 1.1.3.6 basta.ajinaṃ vaiśyasya /  
-1.1.3.7-8 āvikaṃ sārvavarṇikam(\<sarva.varṇa), kambalaś ca /  
+1.1.3.7-8 āvikaṃ sārvavarṇikam(⟨sarva.varṇa), kambalaś ca /  
 1.1.3.9 brahma.vṛddhim [icchann[\\iṣ] ajināny eva [vasīta[\\vas] kṣatra.vṛddhim [icchan[\\iṣ] vastrāṇy eva-ubhaya.vṛddhim [icchann[\\iṣ] ubhayam iti hi brāhmaṇam /  
 1.1.3.10 ajinaṃ tv eva-uttaraṃ [dhārayet[\\dhṛ, caus.] /  
 1.1.3.11 [anṛtta.darśī[\\dṛś] /  
@@ -176,7 +176,7 @@ Ap1.1.3.26b/ tasmād u ha vai brahmacāri.samghaṃ [carantaṃ[\\car, pp.] na [
 1.2.7.28 tathā [samādiṣṭe[sam.ā\\diś]- '[adhyāpayati[adhi\\i] /  
 1.2.7.29 vṛddhatare ca sa.brahmacāriṇi /  
 1.2.7.30 ucchiṣṭa.aśana.varjam ācāryavad ācāryaputre vṛttiḥ /  
-1.2.7.31 [samāvṛttasya[sam.ā\\vṛt]-apy etad eva sāmayācārikam(\<samaya.ācāra) eteṣu /
+1.2.7.31 [samāvṛttasya[sam.ā\\vṛt]-apy etad eva sāmayācārikam(⟨samaya.ācāra) eteṣu /
 
 1.2.8.1 yathā brahmacāriṇo vṛttam / 1.2.8.2 [mālya.ālipta.mukha[ā\\lip] [upalipta.keśa.śmaśrur[upa\\lip] [akto[\\añj]- '[abhyakto[abhi\\añj] veṣṭity.upaveṣṭitī kāñcuky upānahī pādukī / 1.2.8.3 udācāreṣu ca-asya-etāni na [kuryāt[\\kṛ] [kārayed vā / 1.2.8.4 svairi.karmasu ca / 1.2.8.5 yathā danta.prakṣālana.utsādana.avalekhanāni-iti / 1.2.8.6 tad.dravyāṇāṃ ca na [kathayed[\\kathay] ātma.saṃyogena-ācāryaḥ / 1.2.8.7 [snātas[\\snā] tu kāle yathāvidhy [abhihṛtam[abhi\\hṛ] [āhūto[ā\\hve]- '[abhyeto[abhi\\i] vā na [pratisaṃhared[prati.sam\\hṛ] ity eke / 1.2.8.8-10 uccaistarāṃ na-[āsīta[\\ās] , tathā bahu.pāde , sarvataḥ [pratiṣṭhite[prati\\sthā] /
 
@@ -498,7 +498,7 @@ teno ha-eva#2-asya-etad ahaḥ svādhyāya [upātto [bhavati / ( K 1:vā vāto i
 1.7.21.19 ato- 'anyāni doṣavanty aśuci.karāṇi [bhavanti /  
 1.7.21.20 doṣaṃ [buddhvā na pūrvaḥ parebhyaḥ [patitasya samākhyāne [syād [varjayet tv enaṃ dharmeṣu /
 
-1.8.22.1 adhyātmikān yogān [anutiṣṭhen nyāya.saṃhitān anaiścārikān / 1.8.22.2 ātma.lābhān na paraṃ [vidyate / 1.8.22.3 tatra-ātma.lābhīyān-ślokān [udāhariṣyāmaḥ / 1.8.22.4 (ś)? pūḥ prāṇinaḥ sarva eva guhā.śayasya / [ahanyamānasya vikalmaṣasya / acalaṃ cala.niketaṃ ye- 'anutiṣṭhanti te- 'amṛtāḥ / 1.8.22.5 (ś) yad idam id iha-id iha loke viṣayam [ucyate / [vidhūya kavir etad [anutiṣṭhed guhā.śayam / 1.8.22.6 ātmann eva-aham alabdhvā-etad dhitaṃ sevasva na-ahitam / (ś) atha-anyeṣu [pratīcchāmi sādhuṣṭhānam anapekṣayā / mahāntaṃ tejasas- kāyaṃ sarvatra [nihitaṃ prabhum / 1.8.22.7 (ś)? sarva.bhūteṣu yo nityo vipaścid amṛto dhruvaḥ / anaṅgo- 'aśabdo- 'aśarīro- 'asparśaś ca mahān-śuciḥ / sa sarvaṃ paramā kāṣṭhā sa vaiṣuvataṃ(\<viṣuvat) sa vai vaibhājanaṃ puram / 1.8.22.8 (ś) taṃ yo- 'anutiṣṭhet sarvatra prādhvaṃ ca-asya sadā- ācaret / durdarśaṃ nipuṇaṃ [yukto yaḥ [paśyet sa [modeta viṣṭape //
+1.8.22.1 adhyātmikān yogān [anutiṣṭhen nyāya.saṃhitān anaiścārikān / 1.8.22.2 ātma.lābhān na paraṃ [vidyate / 1.8.22.3 tatra-ātma.lābhīyān-ślokān [udāhariṣyāmaḥ / 1.8.22.4 (ś)? pūḥ prāṇinaḥ sarva eva guhā.śayasya / [ahanyamānasya vikalmaṣasya / acalaṃ cala.niketaṃ ye- 'anutiṣṭhanti te- 'amṛtāḥ / 1.8.22.5 (ś) yad idam id iha-id iha loke viṣayam [ucyate / [vidhūya kavir etad [anutiṣṭhed guhā.śayam / 1.8.22.6 ātmann eva-aham alabdhvā-etad dhitaṃ sevasva na-ahitam / (ś) atha-anyeṣu [pratīcchāmi sādhuṣṭhānam anapekṣayā / mahāntaṃ tejasas- kāyaṃ sarvatra [nihitaṃ prabhum / 1.8.22.7 (ś)? sarva.bhūteṣu yo nityo vipaścid amṛto dhruvaḥ / anaṅgo- 'aśabdo- 'aśarīro- 'asparśaś ca mahān-śuciḥ / sa sarvaṃ paramā kāṣṭhā sa vaiṣuvataṃ(⟨viṣuvat) sa vai vaibhājanaṃ puram / 1.8.22.8 (ś) taṃ yo- 'anutiṣṭhet sarvatra prādhvaṃ ca-asya sadā- ācaret / durdarśaṃ nipuṇaṃ [yukto yaḥ [paśyet sa [modeta viṣṭape //
 
 1.8.23.1 (ś) ātman [paśyan sarva.bhūtāni na [muhyec [cintayan kaviḥ / ātmānaṃ ca-eva sarvatra yaḥ [paśyet sa vai brahmā nāka.pṛṣṭhe [virājati //
 

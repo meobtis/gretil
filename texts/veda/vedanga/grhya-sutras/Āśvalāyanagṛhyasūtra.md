@@ -30,7 +30,7 @@ samidham.eva.api.śraddadhāna.ādadhan.manyeta.yaja.idam.iti.namas.tasmai.ya.ā
 
 ago.rudhāya.gaviṣe.dyukṣāya.dasmyam.vacaḥ./.ghṛtāt.svādīyo.madhunaś.ca.vocata.iti./.vaca.eva.ma.idam.ghṛtāc.ca.mahdunaś.ca.svādīyo.asti.prītiḥ.svādīyo.astv.ity.eva.tad.āha./ 1.1-4b //
 
-.ā.te.agna.>.ṛcā.havirhṛdā.taṣṭam.bharāmasi./.te.te.bhavantu.ukṣaṇa.ṛṣabhāso.vaśā.uta.iti./.eta.eva.ma.ukṣāṇaś.ca.ṛṣabhāś.ca.vaśāś.ca.bhavanti.ya.imam.svādhyāyam.adhīyata.iti./ 1.1-4c //
+.ā.te.agna.⟩.ṛcā.havirhṛdā.taṣṭam.bharāmasi./.te.te.bhavantu.ukṣaṇa.ṛṣabhāso.vaśā.uta.iti./.eta.eva.ma.ukṣāṇaś.ca.ṛṣabhāś.ca.vaśāś.ca.bhavanti.ya.imam.svādhyāyam.adhīyata.iti./ 1.1-4c //
 
 .yo.namasā.svadhvara.iti.namas.kāreṇa.vai.khalv.api.na.vai.devā.namas.kāramati.yajño.vai.nama.iti.hi.brāhmaṇam.bhavati./ 1.1-4d //
 
@@ -1100,7 +1100,7 @@ stuhi.śrutam.gartasadam.yuvānam.iti.mṛgasya./ 3.10-10 //
 
 yasyā.diśo.bibhīyād.yasmād.vā.tām.diśam.ulmukam.ubhayataḥ.pradīptam.pratyasyen.mantham.vā.prasavyam.āloḍya.abhayam.mitrāvaruṇā.mahyam.astv.arciṣā.śatrūn.dahatam.pratītya./.mā.jñātāram.mā.pratiṣṭhām.vindantu.mitho.bhindānā.upayantu.mṛtyum.iti./ 3.10-11 //
 
-\>/saṃsṛṣṭam.dhanam.ubhayam.samākṛtam.iti.mantham.nyañcam.karoti./ 3.10-12 //
+⟩/saṃsṛṣṭam.dhanam.ubhayam.samākṛtam.iti.mantham.nyañcam.karoti./ 3.10-12 //
 
 sarvato.bhayād.anājñātād.aṣṭāv.ājya.āhutīr.juhuyāt.pṛthivī.vṛtā.sāgninā.vṛtā.tayā.vṛtayā.vartryā.yasmād.bhayād.bibhemi.tad.vāraye.svāhā./ 3.11-1a //
 

@@ -35,7 +35,7 @@ gadyāṇakas tad-%dvayam #indra-14-tulyais vallais tathā %ekas ghaṭakas prad
 %daśa-%ardha-guñjam @pravadanti māṣam māṣa-āhvayais %ṣoḍaśabhis ca karṣam/  
 karṣais %caturbhis ca palam tulā-jñāḥ karṣam suvarṇasya suvarṇa-saṃjñam//[upajāti] // 4 //
 
-yava-udarais aṅgulam %aṣṭa-saṃkhyais hastas aṅgulais %ṣaṣ-guṇitais %caturbhis/[āpaṭe: aguṅlam < aṅgulam]  
+yava-udarais aṅgulam %aṣṭa-saṃkhyais hastas aṅgulais %ṣaṣ-guṇitais %caturbhis/[āpaṭe: aguṅlam ⟨ aṅgulam]  
 hastais %caturbhis @bhavati iha daṇḍas krośas %sahasra-%dvitayena teṣām//[upajāti] // 5 //
 
 @syāt yojanam krośa-%catuṣṭayena tathā karāṇām %daśakena vaṃśas/  
@@ -443,7 +443,7 @@ nyāsas {btabular} 16 & 1 \\\\ 300 & 30 \\\\ 10 & \* {etabular} labdhāni dāḍ
 atha miśraka-vyavahāre karaṇa-sūtram sa-%ardha-vṛttam/ 89p2 //
 
 pramāṇa-kālena hatam pramāṇam vimiśra-kālena hatam phalam ca/  
-sva-yoga-bhakte ca pṛthak-sthite te miśra-āhate mūla-kalā-antare @stas/ [āpaṭe: prathak- < pṛthak-]  
+sva-yoga-bhakte ca pṛthak-sthite te miśra-āhate mūla-kalā-antare @stas/ [āpaṭe: prathak- ⟨ pṛthak-]  
 yat vā iṣṭa-karma-ākhya-vidhes tu mūlam miśrāt cyutam tat ca kalā-antaram @syāt// 90 //
 
 uddeśakas/ 90p //
@@ -482,14 +482,14 @@ vāpīm yadā yugapad eva sakhe vimuktās te kena vāsara-lavena tadā @vada ā�
 nyāsas 1_1/ 1_2/ 1_3/ 1_6/ labdhas vāpī-pūraṇa-kālas dina-aṃśas 1_12// kraya-vikraye karaṇa-sūtram vṛttam/ 97p //
 
 paṇyais sva-mūlyāni @bhajet sva-bhāgais @hatvā tad-aikyena @bhajet ca tāni/  
-bhāgān ca miśreṇa dhanena @hatvā mūlyāni paṇyāni yathā-kramam @syus// [āpaṭe: krama < kramam] // 98 //
+bhāgān ca miśreṇa dhanena @hatvā mūlyāni paṇyāni yathā-kramam @syus// [āpaṭe: krama ⟨ kramam] // 98 //
 
 uddeśakas/ 98p //
 
 sa-%ardham taṇḍula-mānaka-%trayam aho drammeṇa māna-%aṣṭakam mudgānām ca yadi %trayodaśa-mitās etās vaṇik kākiṇīs/  
 @ādāya @arpaya taṇḍula-aṃśa-#yugalam mudga-%eka-bhāga-anvitam kṣipram kṣipra-bhujas @vrajema hi yatas sa-arthas agratas @yāsyati// 99 //
 
-nyāsas/ mūlye 1/ 1/ paṇye 7_2/ 8_1/ sva-bhāgau 2_1/ 1_1/ miśra-dhanam 13_64/ atra mūlye sva-bhāga-guṇite paṇyābhyām bhakte jāte 4_7/ 1_8/ anayos yogena 39_56/ ete 4_7/ 1_8 bhāgau ca 1_2/ 1_1/ miśra-dhanena 13_64/ @saṃguṇya bhakte jāte taṇḍula-muḍga-mūlye 1_6/ 7_192/ tathā taṇḍula-mudga-māne bhāgau 7_12/ 7_24/ atra taṇḍula-mūlye paṇau 2 kākiṇyau < 2 varāṭakās 13/ varāṭaka-bhāgas ca 1_3/ mudga-mūlye [āpaṭe: mūdga- < mudga-] kākiṇyau 2/ varāṭakās 6/ varāṭaka-bhāgau ca 2_3// udāharaṇam/ 99p //
+nyāsas/ mūlye 1/ 1/ paṇye 7_2/ 8_1/ sva-bhāgau 2_1/ 1_1/ miśra-dhanam 13_64/ atra mūlye sva-bhāga-guṇite paṇyābhyām bhakte jāte 4_7/ 1_8/ anayos yogena 39_56/ ete 4_7/ 1_8 bhāgau ca 1_2/ 1_1/ miśra-dhanena 13_64/ @saṃguṇya bhakte jāte taṇḍula-muḍga-mūlye 1_6/ 7_192/ tathā taṇḍula-mudga-māne bhāgau 7_12/ 7_24/ atra taṇḍula-mūlye paṇau 2 kākiṇyau ⟨ 2 varāṭakās 13/ varāṭaka-bhāgas ca 1_3/ mudga-mūlye [āpaṭe: mūdga- ⟨ mudga-] kākiṇyau 2/ varāṭakās 6/ varāṭaka-bhāgau ca 2_3// udāharaṇam/ 99p //
 
 karpūrasya varasya niṣka-#yugalena %ekam palam @prāpyate vaiśyā-nandana candanasya ca palam dramma-%aṣṭa-bhāgena ced/  
 %aṣṭa-aṃśena tathā agaros pala-#dalam niṣkeṇa me @dehi tān bhāgais %ekaka-%ṣoḍaśa-%aṣṭaka-mitais dhūpam @cikīrṣāmi aham// 100 //
@@ -736,7 +736,7 @@ yais yais %tri-asram @bhavet jātyam koṭi-dos-śravaṇais sakhe/
 
 nyāsas/ atra iṣṭe 2/ 1/ ābhyām koṭi-bhuja-karṇās 4/ 3/ 5// atha vā iṣṭe 2/ 3/ ābhyām koṭi-bhuja-karṇās 12/ 5/ 13// atha vā 2/ 4/ ābhyām koṭi-bhuja-karṇās 16/ 12/ 20// evam anyatra anekadhā// karṇa-koṭi-yutau bhuje ca jñāte pṛthak-karaṇa-sūtram vṛttam/ 148p //
 
-vaṃśa-agra-mūla-antara-bhūmi-vargas vaṃśa-uddhṛtas tena pṛthak yuta-ūnau/ [āpaṭe: -uddhṛtes < -uddhṛtas]  
+vaṃśa-agra-mūla-antara-bhūmi-vargas vaṃśa-uddhṛtas tena pṛthak yuta-ūnau/ [āpaṭe: -uddhṛtes ⟨ -uddhṛtas]  
 vaṃśau tad-ardhe @bhavatas krameṇa vaṃśasya khaṇḍe śruti-koṭi-rūpe// 149 //
 
 udāharaṇam/ 149p //
@@ -772,7 +772,7 @@ mandam mandam calitam anilena āhatam hasta-#yugme tasmin magnam gaṇaka @katha
 nyāsas/ koṭi-karṇa-antaram 1_2/ bhujas 2/ labdham jala-gāmbhīryam 15_4/ iyam koṭis 15_4/ iyam eva koṭis kalikā-māna-yutā jātas karṇas 17_4// koṭi-%eka-deśena yute karṇe bhuje ca dṛṣṭe koṭi-karṇa-jñānāya karaṇa-sūtram vṛttam/ 155p //
 
 %dvi-nighna-tāla-ucchriti-saṃyutam yat saras-antaram tena vibhājitāyās/  
-tāla-ucchrites tāla-saras-antara-ghnyās uḍḍīna-mānam khalu @labhyate tat// [āpaṭe: khala < khalu] // 156 //
+tāla-ucchrites tāla-saras-antara-ghnyās uḍḍīna-mānam khalu @labhyate tat// [āpaṭe: khala ⟨ khalu] // 156 //
 
 udāharaṇam/ 156p //
 
@@ -807,14 +807,14 @@ itaretara-mūla-agra-ga-sūtra-yutes lamba-mānam @ācakṣva// 162 //
 nyāsas/ vaṃśau 15/ 10 jātas lambas 6/ vaṃśa-antara-bhūs 5/ atas jāte bhū-khaṇḍe 3/2/ atha vā bhūs 10 khaṇḍe 6/4 vā bhūs 15/ khaṇḍe 9/6 vā bhūs 20 khaṇḍe 12/8// evam sarvatra lambas sas eva/ yadi atra bhūmi-tulye bhuje vaṃśas koṭis tadā bhū-khaṇḍena kim iti trairāśikena sarvatra pratītis// atha akṣetra-lakṣaṇa-sūtram/ 162p //
 
 dhṛṣṭa-uddiṣṭam ṛju-bhuja-kṣetram yatra %eka-bāhutas su-alpā/  
-tad-itara-bhuja-yutis atha vā tulyā jñeyam tat akṣetram// [āpaṭe: -yatis < -yutis] // 163 //
+tad-itara-bhuja-yutis atha vā tulyā jñeyam tat akṣetram// [āpaṭe: -yatis ⟨ -yutis] // 163 //
 
 udāharaṇam/ 163p //
 
 %catur-asre %tri-%ṣaṣ-%dvi-#arkās bhujās %tri-asre %tri-%ṣaṣ-%navās/  
-uddiṣṭās yatra dhṛṣṭena tat akṣetram @vinirdiśet// [āpaṭe: dhaṣṭena < dhṛṣṭena] // 164 //
+uddiṣṭās yatra dhṛṣṭena tat akṣetram @vinirdiśet// [āpaṭe: dhaṣṭena ⟨ dhṛṣṭena] // 164 //
 
-ete anupapanne kṣetre/ bhuja-pramāṇās ṛju-śalākās bhuja-sthāneṣu @vinyasya anupapattis darśanīyā// [āpaṭe: anapapattis < anupapattis] ābādhā-ādi-jñānāya karaṇa-sūtram āryā-%dvayam/ 164p //
+ete anupapanne kṣetre/ bhuja-pramāṇās ṛju-śalākās bhuja-sthāneṣu @vinyasya anupapattis darśanīyā// [āpaṭe: anapapattis ⟨ anupapattis] ābādhā-ādi-jñānāya karaṇa-sūtram āryā-%dvayam/ 164p //
 
 %tri-bhuje bhujayos yogas tad-antara-guṇas bhuvā hṛtas labdhyā/  
 %dvis-sthā bhūs ūna-yutā dalitā ābādhe tayos @syātām// 165 //
@@ -976,9 +976,9 @@ hāra-hṛtas para-lambas sūcī-lambas @bhavet bhū-ghnas// 197 //
 sūcī-lamba-ghna-bhujau nija-nija-lamba-uddhṛtau bhujau sūcyās/  
 evam kṣetra-kṣodas prājñais trairāśikāt @kriyate// 198 //
 
-atra kila ayam lambas 224/ asya saṃdhis 132/ ayam para-lambena 189 guṇitas 224 anena bhaktas jātas sama-āhvayas 891_8/ asya para-saṃdhes ca 48/ yogas hāras 1275_8/ anena bhū-ghnas 300 samas 267300_8 para-saṃdhis ca 14400_1/ bhaktas jāte sūcī-ābādhe 3564_17/ 1536_17/ evam %dvitīya-sama-āhvayas 512_9/ %dvitīyas hāras 1700_9/ anena bhū-ghnas svīyas samas 153600_9/ para-saṃdhis ca 39600_1/ bhaktas jāte sūcī-ābādhe 1536_17/ 3564_17/ [āpaṭe: jāta < jāte] para-lambas 224/ bhūmi-300-guṇas hāreṇa 1700_9 bhaktas jātas sūcī-lambas 6048_17/ sūcī-lambena bhujau 195/ 260 guṇitau sva-sva-lambābhyām 189/ 224 yathā-kramam bhaktau jātau sva-mārga-vṛddhau sūcī-bhujau 6240_17[/] 7020_17/ evam atra sarvatra bhāga-hāra-rāśi-pramāṇam/ guṇya-guṇakau tu yathā-yogyam phala-icche @prakalpya sudhiyā trairāśikam ūhyam// atha vṛtta-kṣetre karaṇa-sūtram vṛttam/ 198p //
+atra kila ayam lambas 224/ asya saṃdhis 132/ ayam para-lambena 189 guṇitas 224 anena bhaktas jātas sama-āhvayas 891_8/ asya para-saṃdhes ca 48/ yogas hāras 1275_8/ anena bhū-ghnas 300 samas 267300_8 para-saṃdhis ca 14400_1/ bhaktas jāte sūcī-ābādhe 3564_17/ 1536_17/ evam %dvitīya-sama-āhvayas 512_9/ %dvitīyas hāras 1700_9/ anena bhū-ghnas svīyas samas 153600_9/ para-saṃdhis ca 39600_1/ bhaktas jāte sūcī-ābādhe 1536_17/ 3564_17/ [āpaṭe: jāta ⟨ jāte] para-lambas 224/ bhūmi-300-guṇas hāreṇa 1700_9 bhaktas jātas sūcī-lambas 6048_17/ sūcī-lambena bhujau 195/ 260 guṇitau sva-sva-lambābhyām 189/ 224 yathā-kramam bhaktau jātau sva-mārga-vṛddhau sūcī-bhujau 6240_17[/] 7020_17/ evam atra sarvatra bhāga-hāra-rāśi-pramāṇam/ guṇya-guṇakau tu yathā-yogyam phala-icche @prakalpya sudhiyā trairāśikam ūhyam// atha vṛtta-kṣetre karaṇa-sūtram vṛttam/ 198p //
 
-vyāse #bha-#nanda-#agni-3927-hate vibhakte #kha-#bāṇa-#sūryais 1250 paridhis sas sūkṣmas/ [śarma: susūkṣmas < sas sūkṣmas]  
+vyāse #bha-#nanda-#agni-3927-hate vibhakte #kha-#bāṇa-#sūryais 1250 paridhis sas sūkṣmas/ [śarma: susūkṣmas ⟨ sas sūkṣmas]  
 %dvāviṃśati-22-ghne vihṛte atha #śailais 7 sthūlas atha vā @syāt vyavahāra-yogyas// 199 //
 
 udāharaṇam/ 199p //
@@ -988,7 +988,7 @@ viṣkambha-mānam kila %sapta 7 yatra tatra pramāṇam paridhes @pracakṣva/
 
 nyāsas/ vyāsa-mānam 7/ labdham paridhi-mānam 21_1239_1250/ [fig.20] sthūlas vā paridhis labdhas 22// atha vā paridhi-tas vyāsa-ānayanāya nyāsas/ [paridhi-mānam 22/] guṇa-hāra-viparyayeṇa vyāsa-mānam sūkṣmam 7_11_3927[/] sthūlam vā 7// vṛtta-golayos phala-ānayane karaṇa-sūtram vṛttam/ 200p //
 
-vṛtta-kṣetre paridhi-guṇita-vyāsa-pādas phalam yat kṣuṇṇam vedais upari paritas kandukasya iva jālam/ [āpaṭe: -kṣetra < -kṣetre]  
+vṛtta-kṣetre paridhi-guṇita-vyāsa-pādas phalam yat kṣuṇṇam vedais upari paritas kandukasya iva jālam/ [āpaṭe: -kṣetra ⟨ -kṣetre]  
 golasya evam tat api ca phalam pṛṣṭha-jam vyāsa-nighnam %ṣaḍbhis bhaktam @bhavati niyatam gola-garbhe ghana-ākhyam// 201 //
 
 udāharaṇam/ 201p //
@@ -996,7 +996,7 @@ udāharaṇam/ 201p //
 yad-vyāsas #turagais mitas kila phalam kṣetre same tatra kim vyāsas %sapta-mitas ca yasya sumate golasya tasya api kim/  
 pṛṣṭhe kanduka-jāla-saṃnibha-phalam golasya tasya api kim madhye @brūhi ghanam phalam ca vimalām ced @vetsi līlāvatīm// 202 //
 
-vṛtta-kṣetra-phala-darśanāya nyāsas/ [fig.22] vyāsas 7/ paridhis 21_1239_1250/ [āpaṭe: 1250 < 1239] kṣetra-phalam 38_2423_5000/ gola-pṛṣṭha-phala-darśanāya nyāsas/ [fig.23] vyāsas 7/ gola-pṛṣṭha-phalam 153_1173_1250/ gola-antar-gata-ghana-phala-darśanāya nyāsas/ [fig.24] vyāsas 7/ golasya antar-gatam ghana-phalam 179_1487_2500// atha prakāra-antareṇa tad-phala-ānayane karaṇa-sūtram sa-%ardha-vṛttam/ 202p //
+vṛtta-kṣetra-phala-darśanāya nyāsas/ [fig.22] vyāsas 7/ paridhis 21_1239_1250/ [āpaṭe: 1250 ⟨ 1239] kṣetra-phalam 38_2423_5000/ gola-pṛṣṭha-phala-darśanāya nyāsas/ [fig.23] vyāsas 7/ gola-pṛṣṭha-phalam 153_1173_1250/ gola-antar-gata-ghana-phala-darśanāya nyāsas/ [fig.24] vyāsas 7/ golasya antar-gatam ghana-phalam 179_1487_2500// atha prakāra-antareṇa tad-phala-ānayane karaṇa-sūtram sa-%ardha-vṛttam/ 202p //
 
 vyāsasya varge #bha-%nava-#agni-nighne sūkṣmam phalam %pañca-%sahasra-bhakte/  
 #rudra-āhate #śakra-hṛte atha vā @syāt sthūlam phalam tat vyavahāra-yogyam//  
@@ -1015,14 +1015,14 @@ tatra iṣum @vada bāṇāt jyām jyā-bāṇābhyām ca vistṛtim// 205 //
 
 nyāsas/ [fig.25] vyāsas 10/ jyā 6/ yogas 16/ antaram 4/ ghātas 64/ mūlam 8/ etad-ūnas vyāsas 2/ dalitas 1/ jātas śaras 1/ vyāsāt 10/ śara-ūnāt 9/ śara-1-saṃguṇāt 9/ mūlam 3 %dvi-nighnam jātā jīvā 6// evam jñātābhyām jyā-bāṇābhyām vyāsa-ānayanam yathā/ jīvā-%ardha-3-varge 9 śara-1-bhakte 9/ śara-1-yukte jātas vyāsas 10// atha vṛtta-antar-%tri-asra-ādi-%nava-asra-anta-kṣetrāṇām bhuja-māna-ānayanāya karaṇa-sūtram vṛtta-%trayam/ 205p //
 
-%tri-%dvi-#aṅka-#agni-#nabhas-#candrais 103923 %tri-#bāṇa-%aṣṭa-#yuga-%aṣṭabhis 84853/ [śarma: %dvi-%dvi- < tri-dvi-]  
+%tri-%dvi-#aṅka-#agni-#nabhas-#candrais 103923 %tri-#bāṇa-%aṣṭa-#yuga-%aṣṭabhis 84853/ [śarma: %dvi-%dvi- ⟨ tri-dvi-]  
 #veda-#agni-#bāṇa-#kha-#aśvais 70534 ca #kha-#kha-#abhra-#abhra-#rasais 60000 kramāt// 206 //
 
-#bāṇa-#iṣu-#nakha-#bāṇais 52055 ca %dvi-%dvi-#nanda-#iṣu-#sāgarais 45922/ [śarma: #śaila-#ṛtu- < bāṇa-iṣu-]  
-#ku-#rāma-%daśa-#vedais 41031 ca vṛtta-vyāse samāhate// [śarma: %tri-#veda- < ku-rāma-] // 207 //
+#bāṇa-#iṣu-#nakha-#bāṇais 52055 ca %dvi-%dvi-#nanda-#iṣu-#sāgarais 45922/ [śarma: #śaila-#ṛtu- ⟨ bāṇa-iṣu-]  
+#ku-#rāma-%daśa-#vedais 41031 ca vṛtta-vyāse samāhate// [śarma: %tri-#veda- ⟨ ku-rāma-] // 207 //
 
 #kha-#kha-#kha-#abhra-#arka-120000-saṃbhakte @labhyante kramaśas bhujās/  
-vṛtta-antar-%tri-asra-pūrvāṇām %nava-asra-antam pṛthak pṛthak// [śarma: vṛtta-tad- < vṛtta-antar-, nava-antānām < nava-asra-antam] // 208 //
+vṛtta-antar-%tri-asra-pūrvāṇām %nava-asra-antam pṛthak pṛthak// [śarma: vṛtta-tad- ⟨ vṛtta-antar-, nava-antānām ⟨ nava-asra-antam] // 208 //
 
 udāharaṇam/ 208p //
 
@@ -1050,7 +1050,7 @@ labdha-ūnitāt paridhi-varga-%caturtha-bhāgāt āpte pade vṛti-#dalāt patit
 
 udāharaṇam/ 212p //
 
-viditās iha ye guṇās tatas @vada teṣām adhunā dhanus-mitīs/ [śarma: svatas < tatas, atha me < adhunā, -mitim < -mitīs]  
+viditās iha ye guṇās tatas @vada teṣām adhunā dhanus-mitīs/ [śarma: svatas ⟨ tatas, atha me ⟨ adhunā, -mitim ⟨ -mitīs]  
 yadi te @asti dhanus-guṇa-kriyā-gaṇite gāṇitika atinaipuṇam// [śarma: atinaipuṇī] // 213 //
 
 nyāsas/ jyās 42/ 82/ 120/ 154/ 184/ 208/ 226/ 236/ 240[/] sas eva apavartita-paridhis 18/ jīvā-#aṅghriṇā 21_2 %pañcabhis 5 ca paridhes 18 vargas 324 guṇitas 17010/ vyāsa-240-#abdhi-4-ghāta-960-yuta-maurvikayā 1002 anayā vibhaktas labdhas 17/ atra aṅka-lāghavāya %caturviṃśates %dvi-adhika-%sahasra-aṃśa-yutas gṛhītas/ anena ūnitāt paridhi-18-varga-324-%caturtha-81-bhāgāt 64 pade prāpte 8 vṛti-18-#dalāt 9 patite 1 jātam dhanus/ evam jātāni dhanūṃṣi 1/ 2/ 3/ 4/ 5/ 6/ 7/ 8/ 9[/] etāni paridhi-%aṣṭādaśa-aṃśena guṇitāni @syus// iti bhāskara-ācārya-viracitāyām līlāvatyām kṣetra-vyavahāras samāptas// 213p1 //
@@ -1061,30 +1061,30 @@ atha khāta-vyavahāras/ karaṇa-sūtram sa-%ardhā āryā/ 213p2 //
 
 @gaṇayitvā vistāram bahuṣu sthāneṣu tad-yutis bhājyā/  
 sthānaka-mityā sama-mitis evam dairghyam ca vedhe ca//  
-kṣetra-phalam vedha-guṇam khāte ghana-hasta-saṃkhyā @syāt// [śarma: ghāte < khāte] // 214 //
+kṣetra-phalam vedha-guṇam khāte ghana-hasta-saṃkhyā @syāt// [śarma: ghāte ⟨ khāte] // 214 //
 
 udāharaṇam/ 214p //
 
 bhuja-vakratayā dairghyam %daśa-#īśa-#arka-karais mitam/  
-%triṣu sthāneṣu %ṣaṣ-%pañca-%sapta-hastā ca vistṛtis// [śarma: -hastā atra < -hastā ca] // 215 //
+%triṣu sthāneṣu %ṣaṣ-%pañca-%sapta-hastā ca vistṛtis// [śarma: -hastā atra ⟨ -hastā ca] // 215 //
 
-yasya khātasya vedhas api %dvi-%catur-%tri-karas sakhe/ [śarma: -tri-mitas < -tri-karas]  
+yasya khātasya vedhas api %dvi-%catur-%tri-karas sakhe/ [śarma: -tri-mitas ⟨ -tri-karas]  
 tatra khāte kiyantas @syus ghana-hastās @pracakṣva me// 216 //
 
-nyāsas/ [fig.33] atra sama-miti-karaṇena vistāre hastās 6/ dairghye 11 vedhe ca 3/ tathā kṛte kṣetra-darśanam/ nyāsas/ [fig.34] yathā-ukta-karaṇena labdhā ghana-hasta-saṃkhyā 198// [āpaṭe: -raṇena < -karaṇena] khāta-antare karaṇa-sūtram sa-ardha-vṛttam/ 216p //
+nyāsas/ [fig.33] atra sama-miti-karaṇena vistāre hastās 6/ dairghye 11 vedhe ca 3/ tathā kṛte kṣetra-darśanam/ nyāsas/ [fig.34] yathā-ukta-karaṇena labdhā ghana-hasta-saṃkhyā 198// [āpaṭe: -raṇena ⟨ -karaṇena] khāta-antare karaṇa-sūtram sa-ardha-vṛttam/ 216p //
 
 mukha-ja-tala-ja-tad-yuti-ja-kṣetra-phala-aikyam hṛtam %ṣaḍbhis/  
-kṣetra-phalam samam evam vedha-hatam ghana-phalam spaṣṭam// [śarma: -guṇam < -hatam]  
+kṣetra-phalam samam evam vedha-hatam ghana-phalam spaṣṭam// [śarma: -guṇam ⟨ -hatam]  
 sama-khāta-phala-%tri-aṃśas sūcī-khāte phalam @bhavati// 217 //
 
 udāharaṇam/ 217p //
 
-mukhe %daśa-%dvādaśa-hasta-tulyam vistāra-dairghyam tu tale tad-%ardham/ [śarma: -tulye < -tulyam, -dairghye < -dairghyam]  
+mukhe %daśa-%dvādaśa-hasta-tulyam vistāra-dairghyam tu tale tad-%ardham/ [śarma: -tulye ⟨ -tulyam, -dairghye ⟨ -dairghyam]  
 yasyās sakhe %sapta-karas ca vedhas kā khāta-saṃkhyā @vada tatra vāpyām// 218 //
 
 nyāsas/ [fig.35] mukha-jam kṣetra-phalam 120/ tala-jam 30/ tad-yuti-jam 270/ eṣām aikyam 420/ %ṣaḍbhis 6 hṛtam jātam sama-phalam 70 vedha-7-hatam jātam khāta-phalam ghana-hastās 490// %dvitīya-udāharaṇam/ 218p //
 
-khāte atha #tigmakara-tulya-%catur-bhuje ca kim @syāt phalam %nava-mitas kila yatra vedhas/ [śarma: khalu < kila]  
+khāte atha #tigmakara-tulya-%catur-bhuje ca kim @syāt phalam %nava-mitas kila yatra vedhas/ [śarma: khalu ⟨ kila]  
 vṛtte tathā eva %daśa-vistṛti-%pañca-vedhe sūcī-phalam @vada tayos ca pṛthak pṛthak me// 219 //
 
 nyāsas/ [fig.36] bhujas 12/ vedhas 9/ jātam yathā-ukta-karaṇena khāta-phalam ghana-hastās 1296/ sūcī-phalam 432// vṛtta-khāta-darśanāya nyāsas/ [fig.37] vyāsas 10/ vedhas 5/ atra sūkṣma-paridhis 3927_125/ sūkṣma-kṣetra-phalam 3927_50/ vedha-guṇam jātam khāta-phalam 3927_10/ sūkṣma-sūcī-phalam 1309_10/ yat vā sthūla-khāta-phalam 2750_7/ sūcī-phalam sthūlam 2750_21// iti khāta-vyavahāras samāptas// 219p1 //
@@ -1093,8 +1093,8 @@ nyāsas/ [fig.36] bhujas 12/ vedhas 9/ jātam yathā-ukta-karaṇena khāta-phal
 
 citau karaṇa-sūtram sa-%ardha-vṛttam/ 219p1 //
 
-ucchrayeṇa guṇitam cites kila kṣetra-saṃbhava-phalam ghanam @bhavet/ [śarma: api < kila]  
-iṣṭakā-ghana-hṛte ghane cites iṣṭakā-parimitis ca @labhyate// [śarma: tu < ca]  
+ucchrayeṇa guṇitam cites kila kṣetra-saṃbhava-phalam ghanam @bhavet/ [śarma: api ⟨ kila]  
+iṣṭakā-ghana-hṛte ghane cites iṣṭakā-parimitis ca @labhyate// [śarma: tu ⟨ ca]  
 iṣṭakā-ucchraya-hṛt-ucchritis cites @syus starās ca dṛṣadām cites api// 220 //
 
 udāharaṇam/ 220p //
@@ -1102,8 +1102,8 @@ udāharaṇam/ 220p //
 %aṣṭādaśa-aṅgulam dairghyam vistāras %dvādaśa-aṅgulas/  
 ucchritis %tri-aṅgulā yāsām iṣṭakās tās citau kila// 221 //
 
-yad-vistṛtis %pañca-karā %aṣṭa-hastam dairghyam ca yasyām %tri-kara-ucchritis ca/ [śarma: yasyās < yasyām]  
-tasyām citau kim phalam iṣṭakānām saṃkhyā ca kā @brūhi kati starās ca// [śarma: kim < kā]  
+yad-vistṛtis %pañca-karā %aṣṭa-hastam dairghyam ca yasyām %tri-kara-ucchritis ca/ [śarma: yasyās ⟨ yasyām]  
+tasyām citau kim phalam iṣṭakānām saṃkhyā ca kā @brūhi kati starās ca// [śarma: kim ⟨ kā]  
 nyāsas/ [fig.38] iṣṭakā-citis/ iṣṭakāyās ghana-hasta-mānam 3_64/ cites kṣetra-phalam 40/ ucchrayeṇa guṇitam cites ghana-phalam 120/ labdhā iṣṭakā-saṃkhyā 2560/ stara-saṃkhyā 24/ evam pāṣāṇa-citau api// iti citi-vyavahāras// 222 //
 
 [krakaca-vyavahāra]
@@ -1120,7 +1120,7 @@ tad-dāru-dāraṇa-patheṣu %caturṣu kim @syāt hasta-ātmakam @vada sakhe g
 
 nyāsas/ [fig.39] piṇḍa-yoga-#dalam 18[/] dairghyeṇa 100 saṃguṇitam 1800/ dāru-dāraṇa-pathais 4 guṇitam 7200/ %ṣaṣ-#svara-#iṣu-576-vihṛtam jātam kara-ātmakam gaṇitam 25_2// krakaca-antare karaṇa-sūtram sa-%ardha-vṛttam/ 224p //
 
-@chidyate tu yadi tiryak ukta-vat piṇḍa-vistṛti-hates phalam tadā/ [śarma:-hṛtes < -hates]  
+@chidyate tu yadi tiryak ukta-vat piṇḍa-vistṛti-hates phalam tadā/ [śarma:-hṛtes ⟨ -hates]  
 iṣṭakā-citi-dṛṣad-citi-khāta-krākaca-vyavahṛtau khalu mūlyam/  
 karma-kāra-jana-saṃpratipattyā tad-mṛdutva-kaṭhinatva-vaśena// 225 //
 
@@ -1134,12 +1134,12 @@ nyāsas/ [fig.40] vistāras 32/ piṇḍas 16/ piṇḍa-vistṛti-hatis 512/ d�
 
 atha rāśi-vyavahāre karaṇa-sūtram vṛttam/ 226p1 //
 
-anaṇuṣu %daśama-aṃśas aṇuṣu atha %ekādaśa-aṃśas paridhi-%navama-bhāgas śūki-dhānyeṣu vedhas/ [śarma: śūka- < śūki-]  
+anaṇuṣu %daśama-aṃśas aṇuṣu atha %ekādaśa-aṃśas paridhi-%navama-bhāgas śūki-dhānyeṣu vedhas/ [śarma: śūka- ⟨ śūki-]  
 @bhavati paridhi-%ṣaṣṭhe vargite vedha-nighne ghana-gaṇita-karās @syus māgadhās tās ca khāryas// 227 //
 
 udāharaṇam/ 227p //
 
-sama-bhuvi kila rāśis yas sthitas sthūla-dhānya-paridhi-parimitis @syāt hasta-%ṣaṣṭis yadīyā/ [śarma:-dhānyas < -dhānya-, vai < syāt]  
+sama-bhuvi kila rāśis yas sthitas sthūla-dhānya-paridhi-parimitis @syāt hasta-%ṣaṣṭis yadīyā/ [śarma:-dhānyas ⟨ -dhānya-, vai ⟨ syāt]  
 @pravada gaṇaka khāryas kim-mitās @santi tasmin atha pṛthak aṇu-dhānyais śūka-dhānyais ca śīghram// [śarma: aṇu-dhānye śūki-dhānye ca] // 228 //
 
 atha sthūla-dhānya-rāśi-māna-avabodhanāya nyāsas/ [fig.41] paridhis 60/ vedhas 6/ paridhes %ṣaṣṭha-aṃśas 10/ vargitas 100/ vedha-6-nighnas/ labdhās khāryas 600// atha aṇu-dhānya-rāśi-māna-ānayanāya nyāsas/ [fig.42] paridhis 60/ vedhas 60_11/ jātam phalam 545_5_11// atha śūka-dhānya-rāśi-māna-ānayanāya nyāsas/ [fig.43] paridhis 60/ vedhas 20_3/ khāryas 666_2_3// atha bhitti-antar-bāhya-koṇa-saṃlagna-rāśi-pramāṇa-ānayana-karaṇa-sūtram vṛttam/ 228p //
@@ -1162,12 +1162,12 @@ atra api sthūla-ādi-dhānyānām rāśi-māna-avabodhanāya spaṣṭam kṣet
 atha chāyā-vyavahāre karaṇa-sūtram vṛttam/ 231p2 //
 
 chāyayos karṇayos antare ye tayos varga-viśleṣa-bhaktās #rasa-#adri-#iṣavas/  
-sa-%eka-labdhes pada-ghnam tu karṇa-antaram bhā-antareṇa ūna-yuktam #dale @stas prabhe// [śarma: stambha-bhe < stas prabhe] // 232 //
+sa-%eka-labdhes pada-ghnam tu karṇa-antaram bhā-antareṇa ūna-yuktam #dale @stas prabhe// [śarma: stambha-bhe ⟨ stas prabhe] // 232 //
 
 udāharaṇam/ 232p //
 
 #nanda-#candrais mitam chāyayos antaram karṇayos antaram #viśva-tulyam yayos/  
-te prabhe @vakti yas yuktimān @vetti asau vyaktam avyakta-yuktam hi @manye akhilam// [śarma: yukti-mārgeṇa me < yuktimān vetti asau, avyaktam uktam < avyakta-yuktam] // 233 //
+te prabhe @vakti yas yuktimān @vetti asau vyaktam avyakta-yuktam hi @manye akhilam// [śarma: yukti-mārgeṇa me ⟨ yuktimān vetti asau, avyaktam uktam ⟨ avyakta-yuktam] // 233 //
 
 chāyā-antaram 19/ karṇa-antaram 13/ anayos varga-antareṇa 192 bhaktās #rasa-#adri-#iṣavas 576 labdham 3/ sa-%ekasya asya 4 mūlam 2/ anena karṇa-antaram 13 guṇitam 26 %dvi-stham 26/ 26 bhā-antareṇa 19 ūna-yute 7/ 45/ tad-%ardhe labdhe chāye 7_2/ 45_2/ tad-kṛtyos yoga-padam iti-ādinā jātau karṇau 25_2/ 51_2[//] chāyā-antare karaṇa-sūtram vṛtta-%ardham/ 233p //
 
@@ -1180,12 +1180,12 @@ udāharaṇam/ 234p //
 
 nyāsas/ [fig.48] śaṅkus 1_2/ pradīpa-śaṅku-tala-antaram 3/ anayos ghātas 3_2/ vi-nara-dīpa-śikha-aucyena 3 bhaktas labdhāni chāyā-aṅgulāni 12// atha dīpa-ucchriti-ānayanāya karaṇa-sūtram vṛtta-%ardham/ 235p //
 
-chāyā-hṛte tu nara-dīpa-tala-antara-ghne śaṅkau @bhavet nara-yute khalu dīpaka-aucyam// [śarma: -uddhṛte < hṛte, -auccam < -aucyam] // 236 //
+chāyā-hṛte tu nara-dīpa-tala-antara-ghne śaṅkau @bhavet nara-yute khalu dīpaka-aucyam// [śarma: -uddhṛte ⟨ hṛte, -auccam ⟨ -aucyam] // 236 //
 
 udāharaṇam/ 236p //
 
 pradīpa-śaṅku-antara-bhūs %tri-hastā chāyā-aṅgulais %ṣoḍaśabhis samā ced/  
-dīpa-ucchritis @syāt kiyatī @vada āśu pradīpa-śaṅku-antaram @ucyatām me// [śarma: tathā ābhyām < vada āśu] // 237 //
+dīpa-ucchritis @syāt kiyatī @vada āśu pradīpa-śaṅku-antaram @ucyatām me// [śarma: tathā ābhyām ⟨ vada āśu] // 237 //
 
 nyāsas/ [fig.49] śaṅkus 12/ chāyā-aṅgulāni 16/ śaṅku-pradīpa-antara-hastās 3/ labdham dīpaka-auccyam hastās 11_4// pradīpa-śaṅku-antara-bhū-māna-ānayanāya karaṇa-sūtram vṛtta-%ardham/ 237p //
 
@@ -1207,7 +1207,7 @@ nyāsas/ [fig.50] atra chāyā-agrayos antaram aṅgula-ātmakam 52/ chāye ca 8
 evam pṛthak pṛthak chāyā-pradīpa-tala-antara-pramāṇam @labhyate/ tatas %dvitīyam trairāśikam/ yadi chāyā-tulye bhuje śaṅkus koṭis tadā bhū-tulye bhuje kim iti/ labdham dīpaka-auccyam ubhayatas api tulyam eva/ evam pañcarāśika-ādikam akhilam trairāśika-kalpanayā eva siddham/ yathā bhagavatā śrī-nārāyaṇena janana-maraṇa-kleśa-apahāriṇā nikhila-jagat-janana-%eka-bījena sakala-bhuvana-bhāvanena giri-sarit-sura-nara-asura-ādibhis sva-bhedais idam jagat vyāptam tathā idam akhilam gaṇita-jātam trairāśikena vyāptam// yadi evam tad-bahubhis kim iti āśaṅkyā āha/ 240p //
 
 yat kiṃcit guṇa-bhāga-hāra-vidhinā bīje atra vā @gaṇyate tat trairāśikam eva nirmala-dhiyām eva avagamyam vidām/ [śarma: avagamyā bhidā]  
-etat yat bahudhā asmad-ādi-jaḍa-dhī-dhī-vṛddhi-buddhyā budhais tad-bhedān su-gamān @vidhāya racitam prājñais prakīrṇa-ādikam// [śarma: -buddhi-pravṛddhyai < -vṛddhi-buddhyā, -bheda-anugamān < -bhedān sugamān]  
+etat yat bahudhā asmad-ādi-jaḍa-dhī-dhī-vṛddhi-buddhyā budhais tad-bhedān su-gamān @vidhāya racitam prājñais prakīrṇa-ādikam// [śarma: -buddhi-pravṛddhyai ⟨ -vṛddhi-buddhyā, -bheda-anugamān ⟨ -bhedān sugamān]  
 iti śrī-bhāskara-ācārya-viracitāyām līlāvatyām chāyā-adhikāras samāptim @agāt// 241 //
 
 [kuṭṭaka]
@@ -1255,7 +1255,7 @@ atra pūrva-udāharaṇe %navati-kṣepe yau labdhi-guṇau jātau 30/ 18/ etau 
 yad-guṇā gaṇaka %ṣaṣṭis anvitā varjitā ca %daśabhis %ṣaṣ-uttarais/  
 @syāt %trayodaśa-hṛtā nis-agrakā tat guṇam @kathaya me pṛthak pṛthak// 251 //
 
-nyāsas/ bhājyas 60 hāras 13 kṣepas 16/ prāk-vat jātā vallī {btabular} 4 \\\\ 1 \\\\ 1 \\\\ 1 \\\\ 1 \\\\ 16 \\\\ 0 {etabular} tathā jāte guṇa-āptī 2/ 8/ atra api labdhayas viṣamās/ atas guṇa-āptī sva-takṣaṇābhyām 13/ 60 śodhite jāte 11/ 52/ evam %ṣoḍaśa-kṣepe etau eva labdhi-guṇau 52/ 11/ [āpaṭe: etās < etau] sva-sva-harābhyām śodhitau jātau %ṣoḍaśa-viśuddhau 2/ 8// kuṭṭaka-antare karaṇa-sūtram sa-%ardha-vṛttam/ 251p //
+nyāsas/ bhājyas 60 hāras 13 kṣepas 16/ prāk-vat jātā vallī {btabular} 4 \\\\ 1 \\\\ 1 \\\\ 1 \\\\ 1 \\\\ 16 \\\\ 0 {etabular} tathā jāte guṇa-āptī 2/ 8/ atra api labdhayas viṣamās/ atas guṇa-āptī sva-takṣaṇābhyām 13/ 60 śodhite jāte 11/ 52/ evam %ṣoḍaśa-kṣepe etau eva labdhi-guṇau 52/ 11/ [āpaṭe: etās ⟨ etau] sva-sva-harābhyām śodhitau jātau %ṣoḍaśa-viśuddhau 2/ 8// kuṭṭaka-antare karaṇa-sūtram sa-%ardha-vṛttam/ 251p //
 
 guṇa-labdhyos samam grāhyam dhī-matā takṣaṇe phalam/  
 hara-taṣṭe dhana-kṣepe guṇa-labdhī tu pūrva-vat/  
@@ -1266,7 +1266,7 @@ udāharaṇam/ 252p //
 yena saṃguṇitās %pañca %trayoviṃśati-saṃyutās/  
 varjitās vā %tribhis bhaktās nis-agrās @syus sa kas guṇas// 253 //
 
-nyāsas/ bhājyas 5/ hāras 3/ kṣepas 23/ atra vallī {btabular} 46 \\\\ 23 {etabular} pūrva-vat jātam rāśi-%dvayam {btabular} 14 \\\\ 3 \\\\ 10 \\\\ 0 {etabular} etau bhājya-hārābhyām taṣṭau/ atra adhas-rāśau 23 %tribhis taṣṭe %sapta @labhyante/ ūrdhva-rāśau 46 %pañcabhis taṣṭe %nava @labhyante/ tatra %nava na grāhyās/ guṇa-labdhyos samam grāhyam dhī-matā takṣaṇe phalam iti/ atas %sapta eva grāhyās/ evam jāte guṇa-āptī 2/ 11/ kṣepa-je takṣaṇāt śuddhe iti %trayoviṃśati-śuddhau jātā viparīta-śodhanāt avaśiṣṭā labdhis 6/ [āpaṭe: -śuddhas < -śuddhau] śuddhau jāte 1/ 6/ iṣṭa-āhata-sva-sva-hareṇa yukte iti vakṣyamāṇa-vidhinā dhana-ṛṇayos antaram eva yogas iti bīja-uktyā ca/
+nyāsas/ bhājyas 5/ hāras 3/ kṣepas 23/ atra vallī {btabular} 46 \\\\ 23 {etabular} pūrva-vat jātam rāśi-%dvayam {btabular} 14 \\\\ 3 \\\\ 10 \\\\ 0 {etabular} etau bhājya-hārābhyām taṣṭau/ atra adhas-rāśau 23 %tribhis taṣṭe %sapta @labhyante/ ūrdhva-rāśau 46 %pañcabhis taṣṭe %nava @labhyante/ tatra %nava na grāhyās/ guṇa-labdhyos samam grāhyam dhī-matā takṣaṇe phalam iti/ atas %sapta eva grāhyās/ evam jāte guṇa-āptī 2/ 11/ kṣepa-je takṣaṇāt śuddhe iti %trayoviṃśati-śuddhau jātā viparīta-śodhanāt avaśiṣṭā labdhis 6/ [āpaṭe: -śuddhas ⟨ -śuddhau] śuddhau jāte 1/ 6/ iṣṭa-āhata-sva-sva-hareṇa yukte iti vakṣyamāṇa-vidhinā dhana-ṛṇayos antaram eva yogas iti bīja-uktyā ca/
 
 iṣṭa-guṇita-sva-hāra-kṣepaṇena yathā dhana-labdhis @syāt iti tathā kṛte jāte guṇa-āptī 7/ 4/ evam sarvatra// atha vā hara-taṣṭe dhana-kṣepe iti/ nyāsas/ bhājyas 5/ hāras 3/ kṣepas 2/ pūrva-vat jāte guṇa-āptī 2/ 4 ete sva-sva-hārābhyām śodhite viśuddhi-je jāte 1/ 1/ kṣepa-takṣaṇa-lābha-āḍhyā labdhis iti jātau kṣepa-jau labdhi-guṇau 11/ 2/ śuddhau tu varjitā iti śuddhi-jau @bhavatas/ kintu atra śuddhā na @bhavati tasmāt viparīta-śodhanena ṛṇa-labdhis 6/ guṇas 1/ dhana-labdhi-artham %dvi-guṇe sva-hāre kṣipte sati jāte 7/ 4// kuṭṭaka-antare karaṇa-sūtram vṛttam/ 253p //
 
@@ -1293,7 +1293,7 @@ kalpyā atha śuddhis vikalā-avaśeṣas %ṣaṣṭis ca bhājyas ku-dināni h
 tad-jam phalam @syus vikalā guṇas tu liptā-agram asmāt ca kalā lava-agram/  
 evam tad-ūrdhvam ca tathā adhimāsa-avama-agrakābhyām divasās ravi-indvos// 258 //
 
-grahasya vikalā-avaśeṣāt graha-ahargaṇayos ānayanam tat yathā/ tatra %ṣaṣṭis bhājyas/ ku-dināni hāras vikalā-avaśeṣam śuddhis iti @prakalpya sādhye guṇa-āptī/ tatra labdhis vikalās @syus/ guṇas tu kalā-avaśeṣam// evam kalā-avaśeṣam śuddhis tatra %ṣaṣṭis bhājyas ku-dināni hāras labdhis kalā guṇas bhāga-śeṣam// bhāga-śeṣam śuddhis/ %triṃśat bhājyas ku-dināni hāras phalam bhāgās/ [āpaṭe: bhāgā < bhāgās] guṇas rāśi-śeṣam// evam rāśi-śeṣam śuddhis %dvādaśa bhājyas ku-dināni hāras phalam gata-rāśayas guṇas bha-gaṇa-śeṣam// kalpa-bha-gaṇas bhājyas ku-dināni hāras bha-gaṇa-śeṣam śuddhis phalam gata-bha-gaṇas guṇas ahar-gaṇas @syāt iti// asya udāharaṇāni %tri-praśna-adhyāye// evam kalpa-adhimāsās bhājyas ravi-dināni hāras adhimāsa-śeṣam śuddhis/ phalam gata-adhimāsās guṇas gata-ravi-divasās// evam kalpa-avamāni bhājyas candra-divasās hāras/ avama-śeṣam śuddhis/ phalam gata-avamāni guṇas gata-cāndra-divasās iti// saṃśliṣṭa-kuṭṭake karaṇa-sūtram vṛttam/ 258p //
+grahasya vikalā-avaśeṣāt graha-ahargaṇayos ānayanam tat yathā/ tatra %ṣaṣṭis bhājyas/ ku-dināni hāras vikalā-avaśeṣam śuddhis iti @prakalpya sādhye guṇa-āptī/ tatra labdhis vikalās @syus/ guṇas tu kalā-avaśeṣam// evam kalā-avaśeṣam śuddhis tatra %ṣaṣṭis bhājyas ku-dināni hāras labdhis kalā guṇas bhāga-śeṣam// bhāga-śeṣam śuddhis/ %triṃśat bhājyas ku-dināni hāras phalam bhāgās/ [āpaṭe: bhāgā ⟨ bhāgās] guṇas rāśi-śeṣam// evam rāśi-śeṣam śuddhis %dvādaśa bhājyas ku-dināni hāras phalam gata-rāśayas guṇas bha-gaṇa-śeṣam// kalpa-bha-gaṇas bhājyas ku-dināni hāras bha-gaṇa-śeṣam śuddhis phalam gata-bha-gaṇas guṇas ahar-gaṇas @syāt iti// asya udāharaṇāni %tri-praśna-adhyāye// evam kalpa-adhimāsās bhājyas ravi-dināni hāras adhimāsa-śeṣam śuddhis/ phalam gata-adhimāsās guṇas gata-ravi-divasās// evam kalpa-avamāni bhājyas candra-divasās hāras/ avama-śeṣam śuddhis/ phalam gata-avamāni guṇas gata-cāndra-divasās iti// saṃśliṣṭa-kuṭṭake karaṇa-sūtram vṛttam/ 258p //
 
 %ekas haras ced guṇakau vibhinnau tadā guṇa-aikyam @parikalpya bhājyam/  
 agra-aikyam agram kṛtas ukta-vat yas saṃśliṣṭa-saṃjñas sphuṭa-kuṭṭakas asau// 259 //
@@ -1333,7 +1333,7 @@ atra uddeśakas/ 264p //
 
 nyāsas/ 2/ 2/ 1/ 1/ atra prāk-vat bhedās 24/ yāvat-sthāneṣu tulya-aṅkās iti atra %prathamam tāvat sthāna-%dvaye tulyau/ prāk-vat sthāna-%dvayāt jātau bhedau 2/ punar atra api sthāna-%dvaye tulyau/ tatra api evam bhedau 2/ bhedābhyām prāk-bhedās 24 bhaktās jātās bhedās 6/ tat yathā 2211/ 2121/ 2112/ 1212/ 1221/ 1122/ pūrva-vat saṃkhyā-aikyam ca 9999// %dvitīya-udāharaṇe nyāsas/ 4/ 8/ 5/ 5/ 5/ atra api pūrva-vat bhedās 120/ sthāna-%traya-uttha-bhedais 6 bhaktās jātās 20/ tat yathā 48555/ 84555/ 54855/ 58455/ 55485/ 55845/ 55548/ 55584/ 45855/ 45585/ 45558/ 85455/ 85545/ 85554/ 54585/ 58545/ 55458/ 55854/ 54558/ 58554/ evam viṃśatis/ atha saṃkhyā-aikyam ca 1199988// aniyata-aṅkais atulyais ca vibhede karaṇa-sūtram vṛtta-%ardham/ 265p //
 
-sthāna-antam %eka-apacita-antima-aṅka-ghātas asama-aṅkais ca miti-prabhedās// [āpaṭe: -antimaṅka- < -antima-aṅka-] // 266 //
+sthāna-antam %eka-apacita-antima-aṅka-ghātas asama-aṅkais ca miti-prabhedās// [āpaṭe: -antimaṅka- ⟨ -antima-aṅka-] // 266 //
 
 udāharaṇam/ 266p //
 

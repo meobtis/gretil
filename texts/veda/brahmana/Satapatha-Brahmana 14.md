@@ -517,7 +517,7 @@ atha śaphāvādatte gāyatraṃ cando'si traiṣṭubhaṃ cando'sīti gāyatre
 
 14.2.1.[17]
 
-athodayamanyopagṛhṇāti antarikṣeṇopayacāmītyantarikṣam vā upayamanyantarikṣeṇa hīdaṃ sarvamupayatamat>o udaram vā upayamanyudareṇa hīdaṃ sarvamannādyamupayataṃ tasmādāhāntarikṣeṇopayacāmīti
+athodayamanyopagṛhṇāti antarikṣeṇopayacāmītyantarikṣam vā upayamanyantarikṣeṇa hīdaṃ sarvamupayatamat⟩o udaram vā upayamanyudareṇa hīdaṃ sarvamannādyamupayataṃ tasmādāhāntarikṣeṇopayacāmīti
 
 14.2.1.[18]
 
@@ -673,11 +673,11 @@ svāhā pratiravebhya iti prāṇā vai pratiravāḥ prāṇānhīdaṃ sarvam 
 
 14.2.2.[35]
 
-svāhā pitṛbhya ūrdhvabarhirbhyo gharmapāvabhya iti ahutvaivodaṅṅīkṣamāṇo dakṣiṇārdhe barhiṣa upagūhati yajñasya śīrṣac>innasya [raso vyakṣaratsa] pitṝ!nagacattrayā vai pitarastānevaitatprīṇātyatha yanna prekṣate sakṛdu hyeva parāñcaḥ pitaraḥ
+svāhā pitṛbhya ūrdhvabarhirbhyo gharmapāvabhya iti ahutvaivodaṅṅīkṣamāṇo dakṣiṇārdhe barhiṣa upagūhati yajñasya śīrṣac⟩innasya [raso vyakṣaratsa] pitṝ!nagacattrayā vai pitarastānevaitatprīṇātyatha yanna prekṣate sakṛdu hyeva parāñcaḥ pitaraḥ
 
 14.2.2.[36]
 
-svāhā dyāvāpṛthivībhyāmiti prāṇodānau vai dyāvāpṛthivīprāṇodānāvevāsminnetaddadhāti hutvā madhyame parid>āupaśrayati
+svāhā dyāvāpṛthivībhyāmiti prāṇodānau vai dyāvāpṛthivīprāṇodānāvevāsminnetaddadhāti hutvā madhyame parid⟩āupaśrayati
 
 14.2.2.[37]
 
@@ -805,7 +805,7 @@ sa gāyati agniṣṭapati pratidahatyahāvo'hāva iti tannāṣṭrā vai tadra
 
 14.3.1.[13]
 
-ta udañco niṣkrāmanti jag>anena cātvālamagreṇāgnīdhrameṣā hi yajñasya dvāḥ sa yasyāṃ tato diśyāpo bhavanti tadyanti
+ta udañco niṣkrāmanti jag⟩anena cātvālamagreṇāgnīdhrameṣā hi yajñasya dvāḥ sa yasyāṃ tato diśyāpo bhavanti tadyanti
 
 14.3.1.[14]
 
@@ -835,7 +835,7 @@ purastādupaśayām mṛdam māṃsamevāsminnetaddadhāti tadabhitaḥ parīś�
 
 14.3.1.[21]
 
-uttarato'bhrim taddhi tasyā āyatanaṃ dakṣiṇataḥ samrāḍāsandīṃ taddhi tasyā āyatanamuttarataḥ kṛṣṇājinaṃ taddhi tasyāyatanaṃ sarvato dhavitrāṇi prāṇā vai dhavitrāṇi prāṇānevāsminnetaddad>āti trīṇi bhavanti trayo vai prāṇāḥ pr:ṇa udāno vyānastānevāsminnetaddadhāti
+uttarato'bhrim taddhi tasyā āyatanaṃ dakṣiṇataḥ samrāḍāsandīṃ taddhi tasyā āyatanamuttarataḥ kṛṣṇājinaṃ taddhi tasyāyatanaṃ sarvato dhavitrāṇi prāṇā vai dhavitrāṇi prāṇānevāsminnetaddad⟩āti trīṇi bhavanti trayo vai prāṇāḥ pr:ṇa udāno vyānastānevāsminnetaddadhāti
 
 14.3.1.[22]
 
@@ -913,43 +913,43 @@ pṛthivyai svāheti pṛthivī vai sarveṣāṃ devānāmāyatanaṃ tatsarvā
 
 14.3.2.[5]
 
-agnaye svāheti agnirvai sarveṣāṃ devānāmātmā tatsarvābhirevaitaddevatābhirbhiṣajyati yatkiṃ ca vivṛḍ>aṃ yajñasya
+agnaye svāheti agnirvai sarveṣāṃ devānāmātmā tatsarvābhirevaitaddevatābhirbhiṣajyati yatkiṃ ca vivṛḍ⟩aṃ yajñasya
 
 14.3.2.[6]
 
-antarikṣāya svāheti antarikṣam vai sarveṣāṃ devānāmāyatanaṃ tatsarvā>
+antarikṣāya svāheti antarikṣam vai sarveṣāṃ devānāmāyatanaṃ tatsarvā⟩
 
 14.3.2.[7]
 
-vāyave svāheti vāyurvai sarveṣāṃ devānāmātmā tatsarvā>
+vāyave svāheti vāyurvai sarveṣāṃ devānāmātmā tatsarvā⟩
 
 14.3.2.[8]
 
-dive svāheti dyaurvai sarveṣāṃ devānāmāyatanaṃ tatsarvā>
+dive svāheti dyaurvai sarveṣāṃ devānāmāyatanaṃ tatsarvā⟩
 
 14.3.2.[9]
 
-sūryāya svāheti sūryo vai sarveṣāṃ devānāmātmā tatsarvā>
+sūryāya svāheti sūryo vai sarveṣāṃ devānāmātmā tatsarvā⟩
 
 14.3.2.[10]
 
-digbhyaḥ svāheti diśo vai sarveṣāṃ devānāmāyatanaṃ tatsarvā>
+digbhyaḥ svāheti diśo vai sarveṣāṃ devānāmāyatanaṃ tatsarvā⟩
 
 14.3.2.[11]
 
-candrāya svāheti candro vai sarveṣāṃ devānāmātmā tatsarvā>
+candrāya svāheti candro vai sarveṣāṃ devānāmātmā tatsarvā⟩
 
 14.3.2.[12]
 
-nakṣatrebhyaḥ svāheti nakṣatrāṇi vai sarveṣāṃ devānāmāyatanaṃ tatsarvā>
+nakṣatrebhyaḥ svāheti nakṣatrāṇi vai sarveṣāṃ devānāmāyatanaṃ tatsarvā⟩
 
 14.3.2.[13]
 
-adbhyaḥ svāheti āpo vai sarveṣāṃ devānāmāyatanaṃ tatsarvā>
+adbhyaḥ svāheti āpo vai sarveṣāṃ devānāmāyatanaṃ tatsarvā⟩
 
 14.3.2.[14]
 
-varuṇāya svāheti varuṇo vai sarveṣāṃ devānāmātmā tatsarvā>
+varuṇāya svāheti varuṇo vai sarveṣāṃ devānāmātmā tatsarvā⟩
 
 14.3.2.[15]
 
@@ -1643,51 +1643,51 @@ iyam pṛthivī sarveṣām bhūtānām madhvasyai pṛthivyai sarvāṇi bhūt�
 
 14.5.5.[2]
 
-imā āpaḥ sarveṣām bhūtānām madhvāsāmapāṃ sarvāṇi bhūtāni madhu yaścāyamāsvapsu tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ raitasastejomayo'mṛta>
+imā āpaḥ sarveṣām bhūtānām madhvāsāmapāṃ sarvāṇi bhūtāni madhu yaścāyamāsvapsu tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ raitasastejomayo'mṛta⟩
 
 14.5.5.[3]
 
-ayamagniḥ sarveṣām bhūtānām madhvasyāgneḥ sarvāṇi bhūtāni madhu yaścāyamasminnagnau tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ vāṅmayastejomayo'mṛta>
+ayamagniḥ sarveṣām bhūtānām madhvasyāgneḥ sarvāṇi bhūtāni madhu yaścāyamasminnagnau tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ vāṅmayastejomayo'mṛta⟩
 
 14.5.5.[4]
 
-ayamākāśaḥ sarveṣām bhūtānām madhvasyākāśasya sarvāṇi bhūtāni madhu yaścāyamasminnākāśe tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ hṛdyākāśastejomayo'mṛta>
+ayamākāśaḥ sarveṣām bhūtānām madhvasyākāśasya sarvāṇi bhūtāni madhu yaścāyamasminnākāśe tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ hṛdyākāśastejomayo'mṛta⟩
 
 14.5.5.[5]
 
-ayaṃ vāyuḥ sarveṣām bhūtānām madhvasya vāyoḥ sarvāṇi bhūtāni madhu yaścāyamasminvāyau tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmam prāṇastejomayo'mṛta>
+ayaṃ vāyuḥ sarveṣām bhūtānām madhvasya vāyoḥ sarvāṇi bhūtāni madhu yaścāyamasminvāyau tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmam prāṇastejomayo'mṛta⟩
 
 14.5.5.[6]
 
-ayamādityaḥ sarveṣām bhūtānām madhvasyādityasya sarvāṇi bhūtāni madhu yaścāyamasminnāditye tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ cakṣuṣastejomayo'mṛta>
+ayamādityaḥ sarveṣām bhūtānām madhvasyādityasya sarvāṇi bhūtāni madhu yaścāyamasminnāditye tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ cakṣuṣastejomayo'mṛta⟩
 
 14.5.5.[7]
 
-ayaṃ candraḥ sarveṣām bhūtānām madhvasya candrasya sarvāṇi bhūtāni madhu yaścāyamasmiṃścandre tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmam mānasastejomayo'mṛta>
+ayaṃ candraḥ sarveṣām bhūtānām madhvasya candrasya sarvāṇi bhūtāni madhu yaścāyamasmiṃścandre tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmam mānasastejomayo'mṛta⟩
 
 14.5.5.[8]
 
-imā diśaḥ sarveṣām bhūtānām madhvāsāṃ diśāṃ sarvāṇi bhūtāni madhu yaścāyamāsu dikṣu tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ śrautraḥ prātiśrutkastejomayo'mṛta>
+imā diśaḥ sarveṣām bhūtānām madhvāsāṃ diśāṃ sarvāṇi bhūtāni madhu yaścāyamāsu dikṣu tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ śrautraḥ prātiśrutkastejomayo'mṛta⟩
 
 14.5.5.[9]
 
-iyaṃ vidyut sarveṣām bhūtānām madhvasyai vidyutaḥ sarvāṇi bhūtāni madhu yaścāyamasyāṃ vidyuti tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ taijasastejomayo'mṛta>
+iyaṃ vidyut sarveṣām bhūtānām madhvasyai vidyutaḥ sarvāṇi bhūtāni madhu yaścāyamasyāṃ vidyuti tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ taijasastejomayo'mṛta⟩
 
 14.5.5.[10]
 
-ayaṃ stanayitnuḥ sarveṣām bhūtānām madhvasya stanayitnoḥ sarvāṇi bhūtāni madhu yaścāyamasmintstanayitnau tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ śābdaḥ sauvarastejomayo'mṛta>
+ayaṃ stanayitnuḥ sarveṣām bhūtānām madhvasya stanayitnoḥ sarvāṇi bhūtāni madhu yaścāyamasmintstanayitnau tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ śābdaḥ sauvarastejomayo'mṛta⟩
 
 14.5.5.[11]
 
-ayaṃ dharmaḥ sarveṣām bhūtānām madhvasya dharmasya sarvāṇi bhūtāni madhu yaścāyamasmindharme tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ dhārmastejomayo'mṛta>
+ayaṃ dharmaḥ sarveṣām bhūtānām madhvasya dharmasya sarvāṇi bhūtāni madhu yaścāyamasmindharme tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ dhārmastejomayo'mṛta⟩
 
 14.5.5.[12]
 
-idaṃ satyaṃ sarveṣām bhūtānām madhvasya satyasya sarvāṇi bhūtāni madhu yaścāyamasmintsatye tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ sātyastejomayo'mṛta>
+idaṃ satyaṃ sarveṣām bhūtānām madhvasya satyasya sarvāṇi bhūtāni madhu yaścāyamasmintsatye tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmaṃ sātyastejomayo'mṛta⟩
 
 14.5.5.[13]
 
-idam mānuṣam sarveṣām bhūtānām madhvasya mānuṣasya sarvāṇi bhūtāni madhu yaścāyamasminmānuṣe tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmam mānuṣastejomayo'mṛta>
+idam mānuṣam sarveṣām bhūtānām madhvasya mānuṣasya sarvāṇi bhūtāni madhu yaścāyamasminmānuṣe tejomayo'mṛtamayaḥ puruṣo yaścāyamadhyātmam mānuṣastejomayo'mṛta⟩
 
 14.5.5.[14]
 
@@ -1887,23 +1887,23 @@ yo'gnau tiṣṭhan agnerantaro yamagnirna veda yasyāgniḥ śarīraṃ yo'gnim
 
 ya ākāśe tiṣṭhan ākāśādantaro yamākāśo na veda yasyākāśaḥ śarīraṃ ya ākāśamantaro yamayati sa ta ātmāntaryāmyamṛtaḥ
 
-14.6.7.[11] yo vāyau tiṣṭhan vāyorantaro yaṃ vāyurna veda yasya vāyuḥ śarīraṃ yo vāyumantaro yama>
+14.6.7.[11] yo vāyau tiṣṭhan vāyorantaro yaṃ vāyurna veda yasya vāyuḥ śarīraṃ yo vāyumantaro yama⟩
 
 14.6.7.[12]
 
-ya āditye tiṣṭhan ādityādantaro yamādityo na veda yasyādityaḥ śarīraṃ ya ādityamantaro yama>
+ya āditye tiṣṭhan ādityādantaro yamādityo na veda yasyādityaḥ śarīraṃ ya ādityamantaro yama⟩
 
 14.6.7.[13]
 
-yaścandratārake tiṣṭhan candratārakādantaro yaṃ candratārakaṃ na veda yasya candratārakaṃ śarīraṃ yaścandratārakamantaro yama>
+yaścandratārake tiṣṭhan candratārakādantaro yaṃ candratārakaṃ na veda yasya candratārakaṃ śarīraṃ yaścandratārakamantaro yama⟩
 
 14.6.7.[14]
 
-yo dikṣu tiṣṭhan digbhyo'ntaro yaṃ diśo na viduryasya diśaḥ śarīraṃ yo diśo'ntaro yama>
+yo dikṣu tiṣṭhan digbhyo'ntaro yaṃ diśo na viduryasya diśaḥ śarīraṃ yo diśo'ntaro yama⟩
 
 14.6.7.[15]
 
-yo vidyuti tiṣṭhan vidyuto'ntaro yaṃ vidyunna veda yasya vidyucarīraṃ yo vidyutamantaro yama>
+yo vidyuti tiṣṭhan vidyuto'ntaro yaṃ vidyunna veda yasya vidyucarīraṃ yo vidyutamantaro yama⟩
 
 14.6.7.[16]
 
@@ -1929,39 +1929,39 @@ yaḥ prāṇe tiṣṭhan prāṇādantaro yam prāṇo na veda yasya prāṇa�
 
 14.6.7.[22]
 
-yo vāci tiṣṭhan vāco'ntaro>
+yo vāci tiṣṭhan vāco'ntaro⟩
 
 14.6.7.[23]
 
-yaścakṣuṣi tiṣṭhan cakṣuṣo'ntaro>
+yaścakṣuṣi tiṣṭhan cakṣuṣo'ntaro⟩
 
 14.6.7.[24]
 
-yaḥ śrotre tiṣṭhan śrotrādantaro>
+yaḥ śrotre tiṣṭhan śrotrādantaro⟩
 
 14.6.7.[25]
 
-yo manasi tiṣṭhan manaso'ntaro>
+yo manasi tiṣṭhan manaso'ntaro⟩
 
 14.6.7.[26]
 
-yastvaci tiṣṭhan tvaco'ntaro>
+yastvaci tiṣṭhan tvaco'ntaro⟩
 
 14.6.7.[27]
 
-yastejasi tiṣṭhan tejaso'ntaro>
+yastejasi tiṣṭhan tejaso'ntaro⟩
 
 14.6.7.[28]
 
-yastamasi tiṣṭhan tamaso'ntaro>
+yastamasi tiṣṭhan tamaso'ntaro⟩
 
 14.6.7.[29]
 
-yo retasi tiṣṭhan retaso'ntaro>
+yo retasi tiṣṭhan retaso'ntaro⟩
 
 14.6.7.[30]
 
-ya ātmani tiṣṭhan ātmano'ntaro>
+ya ātmani tiṣṭhan ātmano'ntaro⟩
 
 14.6.7.[31]
 
@@ -2065,27 +2065,27 @@ rūpāṇyeva yasyāyatanam cakṣurloko manojyotiryo vai tam puruṣaṃ vidyā
 
 14.6.9.[13]
 
-ākāśa eva yasyāyatanam cakṣurloko mano> ya evāyaṃ vāyau puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti prāṇa iti hovāca
+ākāśa eva yasyāyatanam cakṣurloko mano⟩ ya evāyaṃ vāyau puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti prāṇa iti hovāca
 
 14.6.9.[14]
 
-kāma eva yasyāyatanam cakṣurloko mano> ya evāsau candre puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti mana iti hovāca
+kāma eva yasyāyatanam cakṣurloko mano⟩ ya evāsau candre puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti mana iti hovāca
 
 14.6.9.[15]
 
-teja eva yasyāyatanam cakṣurloko mano> ya evāyamagnau puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti vāgiti hovāca
+teja eva yasyāyatanam cakṣurloko mano⟩ ya evāyamagnau puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti vāgiti hovāca
 
 14.6.9.[16]
 
-tama eva yasyāyatanam cakṣurloko mano> ya evāyaṃ cāyāmayaḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti mṛtyuriti hovāca
+tama eva yasyāyatanam cakṣurloko mano⟩ ya evāyaṃ cāyāmayaḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti mṛtyuriti hovāca
 
 14.6.9.[17]
 
-āpa eva yasyāyatanam cakṣurloko mano> ya evāyamapsu puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti varuṇa iti hovāca
+āpa eva yasyāyatanam cakṣurloko mano⟩ ya evāyamapsu puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti varuṇa iti hovāca
 
 14.6.9.[18]
 
-reta eva yasyāyatanam cakṣurloko mano> ya evāyam putramayaḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti prajāpatiriti hovāca
+reta eva yasyāyatanam cakṣurloko mano⟩ ya evāyam putramayaḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti prajāpatiriti hovāca
 
 14.6.9.[19]
 
@@ -2175,7 +2175,7 @@ sa vai no brūhi yājñavalkya vāgevāyatanamākāśaḥ pratiṣṭhā prajñe
 
 14.6.10.[7]
 
-devo bhūtvā devānapyeti ya evaṃ vidvānetadupāste hastyṛ>
+devo bhūtvā devānapyeti ya evaṃ vidvānetadupāste hastyṛ⟩
 
 14.6.10.[8]
 
@@ -2199,7 +2199,7 @@ sa vai no brūhi yājñavalkya śrotramevāyatanamākāśaḥ pratiṣṭhānant
 
 14.6.10.[13]
 
-devo bhūtvā devānapyeti ya evaṃ vidvānetadupāste hastyṛ>
+devo bhūtvā devānapyeti ya evaṃ vidvānetadupāste hastyṛ⟩
 
 14.6.10.[14]
 
@@ -2211,7 +2211,7 @@ sa vai no brūhi yājñavalkya mana evāyatanamākāśaḥ pratiṣṭhānanda i
 
 14.6.10.[16]
 
-devo bhūtvā devānapyeti ya evaṃ vidvānetadupāste hastyṛ>
+devo bhūtvā devānapyeti ya evaṃ vidvānetadupāste hastyṛ⟩
 
 14.6.10.[17]
 
@@ -2573,21 +2573,21 @@ brahma tam parādāt yo'nyatrātmano devānveda vedāstam parāduryo'nyatrātman
 
 14.7.3.[8]
 
-sa yathā dundubherhanya>
+sa yathā dundubherhanya⟩
 
 14.7.3.[9]
 
-sa yathā vīṇāyai>
+sa yathā vīṇāyai⟩
 
 14.7.3.[10]
 
-sa yathā śaṅkhasya>
+sa yathā śaṅkhasya⟩
 
-14.7.3.[11] sa yathārdraidhāgnera> sūtrāṇyanuvyākhyānāni vyākhyānāni dattaṃ hutamāśitam pāyitamayaṃ ca lokaḥ paraśca lokaḥ sarvāṇi ca bhūtānyasyaivaitāni sarvāṇi niśvasitāni
+14.7.3.[11] sa yathārdraidhāgnera⟩ sūtrāṇyanuvyākhyānāni vyākhyānāni dattaṃ hutamāśitam pāyitamayaṃ ca lokaḥ paraśca lokaḥ sarvāṇi ca bhūtānyasyaivaitāni sarvāṇi niśvasitāni
 
 14.7.3.[12]
 
-sa yathā sarvāsāmapāṃ samudra ekāyana>
+sa yathā sarvāsāmapāṃ samudra ekāyana⟩
 
 14.7.3.[13]
 
@@ -2603,11 +2603,11 @@ sa hovāca yājñavalkyo na vā are'ham moham bravīmyavināśī vā are yamātm
 
 14.7.3.[16]
 
-yadvai tanna paśyati>
+yadvai tanna paśyati⟩
 
 14.7.3.[17]
 
-yadvai tanna jighrati>
+yadvai tanna jighrati⟩
 
 14.7.3.[18]
 
@@ -2615,7 +2615,7 @@ yadvai tanna rasayati
 
 14.7.3.[19]
 
-yadvai tanna vadati>
+yadvai tanna vadati⟩
 
 14.7.3.[20]
 
@@ -2623,7 +2623,7 @@ yadvai tanna śṛṇoti
 
 14.7.3.[21]
 
-yadvai tanna manute>
+yadvai tanna manute⟩
 
 14.7.3.[22]
 
@@ -2631,7 +2631,7 @@ yadvai tanna spṛśati
 
 14.7.3.[23]
 
-yadvai tanna vijānāti>
+yadvai tanna vijānāti⟩
 
 14.7.3.[24]
 
@@ -2951,23 +2951,23 @@ yā tiraścī nipadyase'haṃ vidharaṇī iti tāṃ tvā ghṛtasya dhārayā 
 
 14.9.3.[4]
 
-jyeṣṭhāya svāhā śreṣṭhāya svāheti agnau hutvā manthe saṃsravamavanayati prāṇāya svāhā vasiṣṭhāyai svāhetyagnau cakṣuṣe svāhā sampade svāhetyagnau śrotrāya svāhāyatanāya svāhetyagnau> manase svāhā prajātyai svāhetyagnau> retase svāhetyagnau>
+jyeṣṭhāya svāhā śreṣṭhāya svāheti agnau hutvā manthe saṃsravamavanayati prāṇāya svāhā vasiṣṭhāyai svāhetyagnau cakṣuṣe svāhā sampade svāhetyagnau śrotrāya svāhāyatanāya svāhetyagnau⟩ manase svāhā prajātyai svāhetyagnau⟩ retase svāhetyagnau⟩
 
 14.9.3.[5]
 
-bhūtāya svāheti agnau> bhaviṣyate svāhetyagnau> viśvāya svāhetyagnau> sarvāya svāhetyagnau>
+bhūtāya svāheti agnau⟩ bhaviṣyate svāhetyagnau⟩ viśvāya svāhetyagnau⟩ sarvāya svāhetyagnau⟩
 
 14.9.3.[6]
 
-pṛthivyai svāheti agnau> antarikṣāya svāhetyagnau> dive svāhetyagnau> digbhyaḥ svāhetyagnau> brahmaṇe svāhetyagnau> kṣatrāya svāhetyagnau>
+pṛthivyai svāheti agnau⟩ antarikṣāya svāhetyagnau⟩ dive svāhetyagnau⟩ digbhyaḥ svāhetyagnau⟩ brahmaṇe svāhetyagnau⟩ kṣatrāya svāhetyagnau⟩
 
 14.9.3.[7]
 
-bhūḥ svāheti agnau> bhuvaḥ svāhetyagnau svaḥ svāhetyagnau> bhūrbhuvaḥ svaḥ svāhetyagnau>
+bhūḥ svāheti agnau⟩ bhuvaḥ svāhetyagnau svaḥ svāhetyagnau⟩ bhūrbhuvaḥ svaḥ svāhetyagnau⟩
 
 14.9.3.[8]
 
-agnaye svāheti agnau> somāya svāhetyagnau> tejase svāhetyagnau> śriyai svāhetyagnau> lakṣmyai svāhetyagnau> savitre svāhetyagnau> sarasvatyai svāhetyagnau viśvebhyo devebhyaḥ svāhetyagnau> prajāpataye svāhetyagnau hutvā manthe saṃsravamavanayati
+agnaye svāheti agnau⟩ somāya svāhetyagnau⟩ tejase svāhetyagnau⟩ śriyai svāhetyagnau⟩ lakṣmyai svāhetyagnau⟩ savitre svāhetyagnau⟩ sarasvatyai svāhetyagnau viśvebhyo devebhyaḥ svāhetyagnau⟩ prajāpataye svāhetyagnau hutvā manthe saṃsravamavanayati
 
 14.9.3.[9]
 
@@ -2999,19 +2999,19 @@ taṃ haitamuddālaka āruṇiḥ vājasaneyāya yājñavalkyāyāntevāsina ukt
 
 14.9.3.[16]
 
-etamu haiva vājasaneyo yājñavalkyo madhukāya paiṅgyāyāntevā>
+etamu haiva vājasaneyo yājñavalkyo madhukāya paiṅgyāyāntevā⟩
 
 14.9.3.[17]
 
-etamu haiva madhukaḥ paiṅgyaḥ cūḍāya bhāgavittaye'ntevā>
+etamu haiva madhukaḥ paiṅgyaḥ cūḍāya bhāgavittaye'ntevā⟩
 
 14.9.3.[18]
 
-etamu haiva cūḍo bhāgavittiḥ jānakaya āyasthūṇāyāntevā>
+etamu haiva cūḍo bhāgavittiḥ jānakaya āyasthūṇāyāntevā⟩
 
 14.9.3.[19]
 
-etamu haiva jānakirāyasthūṇaḥ satyakāmāya jābālāyāntevā>
+etamu haiva jānakirāyasthūṇaḥ satyakāmāya jābālāyāntevā⟩
 
 14.9.3.[20]
 
@@ -3079,15 +3079,15 @@ sa ya icet putro me gauro jāyeta vedamanubruvīta sarvamāyuriyāditi kṣīrau
 
 14.9.4.[14]
 
-atha ya icet putro me kapilaḥ piṅgalo jāyeta dvau vedāvanubruvīta sarvamāyuriyāditi dadhyodanam pācayitvā>
+atha ya icet putro me kapilaḥ piṅgalo jāyeta dvau vedāvanubruvīta sarvamāyuriyāditi dadhyodanam pācayitvā⟩
 
 14.9.4.[15]
 
-atha ya icet putro me śyāmo lohitākṣo jāyeta trīnvedānanubruvīta sarvamāyuriyādityudaudanam pācayitvā>
+atha ya icet putro me śyāmo lohitākṣo jāyeta trīnvedānanubruvīta sarvamāyuriyādityudaudanam pācayitvā⟩
 
 14.9.4.[16]
 
-atha ya icet duhitā me paṇḍitā jāyeta sarvamāyuriyāditi tilaudanam pācayitvā>
+atha ya icet duhitā me paṇḍitā jāyeta sarvamāyuriyāditi tilaudanam pācayitvā⟩
 
 14.9.4.[17]
 
@@ -3195,7 +3195,7 @@ svāhā prāṇebhyaḥ sādhipatikebhya iti mano vai prāṇānāmadhipatirmana
 
 pṛthivyai svāheti pṛthivī vai sarveṣāṃ devānāmāyatanaṃ tatsarvābhirevaitaddevatābhirbhiṣajyati yatkiṃ ca vivṛḍhaṃ yajñasya
 
-14.3.2.5 agnaye svāheti agnirvai sarveṣāṃ devānāmātmā tatsarvābhirevaitaddevatābhirbhiṣajyati yatkiṃ ca vivṛḍ>aṃ yajñasya
+14.3.2.5 agnaye svāheti agnirvai sarveṣāṃ devānāmātmā tatsarvābhirevaitaddevatābhirbhiṣajyati yatkiṃ ca vivṛḍ⟩aṃ yajñasya
 
 14.3.2.6
 

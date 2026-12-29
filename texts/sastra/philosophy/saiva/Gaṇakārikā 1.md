@@ -24,7 +24,7 @@ keywords:
 Gaṇakārikā, 1
 
 pañcakās tv aṣṭa vijñeyā gaṇaś caikas trikātmakaḥ /  
-\* [\<Gaṇakārikāṭīkā>  
+\* [⟨Gaṇakārikāṭīkā⟩  
 \* pañcapañcasaṃkhyāvacchinnāḥ samudāyāḥ pañcakā lābhādayas teṣāṃ nyūnādhikavyavacchedena aṣṭa iti saṃkhyām āha // 1.1ab:1
 
 \* tuśabdaḥ saṃkṣepavistāraparijñānayoḥ tulyaphalatvam avadhārayati śiṣyajijñāsānurodhena bhāṣyārambho 'py arthavān iti // 1.1ab:2  
@@ -62,7 +62,7 @@ pañcakās tv aṣṭa vijñeyā gaṇaś caikas trikātmakaḥ /
 \* yasmāt // 1.1ab:34]  
 vettā navagaṇasyāsya saṃskartā gurur ucyate // 1.1 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* evaṃ cānuṣṭhānābhiniveśāsamartho 'pi yadi śraddhānvito bhūtveṣad api samayamātraṃ pālayan jñānābhyāsaṃ na muñcati tadāpavargagantā bhavaty ācārya iti cocyate // 1.1cd:1  
 \* yas tv āgamārthajñānamātreṇa tuṣṭaḥ san śraddhādivirahitaḥ śraddhādimātrayukto vā lābhādijñānavikalaḥ sa khalv ācāryābhāsa eva nāpavargaganteti // 1.1cd:2  
@@ -72,7 +72,7 @@ vettā navagaṇasyāsya saṃskartā gurur ucyate // 1.1 //
 lābhā malā upāyāś ca deśāvasthāviśuddhayaḥ /  
 dīkṣākāribalāny aṣṭa pañcakās trīṇi vṛttayaḥ // 1.2 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* vidhīyamānam upāyaphalaṃ lābhaḥ athavā jñānatapodevanityatvasthitisiddhibhedabhinnā lābhāḥ athavānabhivyaktapūrvā bhāvāḥ sādhakātmani vyajyamānā lābhāḥ // 1.2:1 //
 
@@ -156,7 +156,7 @@ dīkṣākāribalāny aṣṭa pañcakās trīṇi vṛttayaḥ // 1.2 //
 gurubhaktiḥ prasādaś ca mater dvaṃdvajayas tathā /  
 dharmaś caivāpramādaś ca balaṃ pañcavidhaṃ smṛtam // 1.3 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* guruḥ ācāryaḥ pañcārthajñānopadeṣṭā // 1.3:1 //
 
@@ -260,7 +260,7 @@ dharmaś caivāpramādaś ca balaṃ pañcavidhaṃ smṛtam // 1.3 //
 ajñānahānyadharmasya hāniḥ saṅgakarasya ca /  
 cyutihāniḥ paśutvasya śuddhiḥ pañcavidhā smṛtā // 1.4 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* ajñānahānir adharmasya iti prāpte chandobhaṅgaparihārārtham ajñānahānyadharmasyety uktam // 1.4:1 //
 
@@ -297,7 +297,7 @@ cyutihāniḥ paśutvasya śuddhiḥ pañcavidhā smṛtā // 1.4 //
 \* ucyate prāyeṇa tāvad avasthābhedabhinnasya yasmād avasthābhedam āha // 1.4:17 //]
 
 vyaktāvyaktaṃ jayacchedo niṣṭhā caiveha pañcamī /  
-\* [\<Gaṇakārikāṭīkā>  
+\* [⟨Gaṇakārikāṭīkā⟩  
 \* prātipadāvasthā khalu vyaktāvasthety uktā // 1.5ab:1
 
 \* kasmāt // 1.5ab:2  
@@ -325,7 +325,7 @@ vyaktāvyaktaṃ jayacchedo niṣṭhā caiveha pañcamī /
 \* yatas tatkāraṇapratipādanārtham idam āha // 1.5ab:24]  
 dravyaṃ kālaḥ kriyā mūrtir guruś caiveha pañcamaḥ // 1.5 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* atra vidyākalāpaśusaṃjñitaṃ vividhaṃ kāryaṃ dravyam ity ucyate // 1.5cd:1  
 \* tatra vidyā tāvac chiṣyagatā dīkṣāṅgaṃ yayā śiṣyo dīkṣādhikṛto bhavati // 1.5cd:2  
@@ -362,7 +362,7 @@ dravyaṃ kālaḥ kriyā mūrtir guruś caiveha pañcamaḥ // 1.5 //
 \* yasmāt tadartham idam āha // 1.5cd:26]
 
 jñānaṃ tapo 'tha nityatvaṃ sthitiḥ siddhiś ca pañcamī /  
-\* [\<Gaṇakārikāṭīkā>  
+\* [⟨Gaṇakārikāṭīkā⟩  
 \* tatra pañcapadārthaviṣayaṃ samāsavistaravibhāgaviśeṣopasaṃhāranigamanatas tattvajñānaṃ prathamo vidyālābho jñānam iti cocyate // 1.6ab:1
 
 \* teṣāṃ samāsādīnāṃ svarūpaṃ yady api śrīmatācāryeṇa bhāṣyāvasāne prakaṭitaṃ tathāpi leśatas tadbhāṣyavivaraṇārtham asmābhir apy ucyate // 1.6ab:2  
@@ -601,7 +601,7 @@ jñānaṃ tapo 'tha nityatvaṃ sthitiḥ siddhiś ca pañcamī /
 \* yatas tadartham idam āha // 1.6ab:185]  
 gurujanaguhādeśaḥ śmaśānaṃ rudra eva ca // 1.6 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* ārṣatvād vā yathāśrute 'py adoṣaḥ // 1.6cd:1  
 \* guruḥ pūrvoktas tadājñayāvatiṣṭhamānas tadāśrito bhavati yathā grāmaṇyam āśrito grāma iti // 1.6cd:2  
@@ -629,7 +629,7 @@ gurujanaguhādeśaḥ śmaśānaṃ rudra eva ca // 1.6 //
 vāsaścaryā japadhyānaṃ sadārudrasmṛtistathā /  
 prasādaścaiva lābhānāmupāyāḥ pañca niścitāḥ // 1.7 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* grahaṇadhāraṇohāpohavijñānavacanakriyāyathānyāyābhiniveśānāṃ vāsa iti saṃjñā tāntrikī śiṣṭaiḥ kṛtā // 1.7:1 //
 
@@ -896,7 +896,7 @@ prasādaścaiva lābhānāmupāyāḥ pañca niścitāḥ // 1.7 //
 mithyājñānamadharmaśca saktihetuś cyutistathā /  
 paśutvaṃ mūlaṃ pañcaite tantre heyādhikārataḥ // 1.8 //
 
-\* [\<Gaṇakārikāṭīkā>
+\* [⟨Gaṇakārikāṭīkā⟩
 
 \* tatra pramāṇābhāsajaṃ jñānaṃ mithyājñānam uktaṃ saṃśayaviparyayādilakṣaṇam // 1.8:1 //
 

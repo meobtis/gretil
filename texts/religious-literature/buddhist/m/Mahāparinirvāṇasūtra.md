@@ -146,7 +146,7 @@ ayaṃ dharmaḥ saṃraṃjanī(yaḥ) pūrvavat ||
 
 2.35 yeyaṃ dṛṣṭir āryā nairyāṇikā nairvedhikā niryāti tatkarasamyagduḥkhakṣayāya duḥkhasyāntakriyāyai tadrūpayā dṛṣṭyā dṛṣṭisāmānyagatā bhaviṣyāmaḥ sārdhaṃ vijñaiḥ sabrahmacāribhiḥ || ayaṃ dharmaḥ saṃraṃjanīyaḥ pūrvavad yāvad ekotībhāvā(ya saṃ)vartate ||
 
-2.36 (yāvac ca bhikṣava imān ṣaṭ saṃraṃjanīyān dharmān samādāya vartiṣyante bhikṣuṣu ca ṣaṭ saṃraṃjanīyā dharmāḥ sandrakṣyante vṛddhir eva bhikṣūṇāṃ pratikāṃkṣitavyā kuśalānāṃ dharmāṇāṃ na parihāṇiḥ ||) 2.37 \<Nur Chin.> \<Hier im Tib. Uddāna>
+2.36 (yāvac ca bhikṣava imān ṣaṭ saṃraṃjanīyān dharmān samādāya vartiṣyante bhikṣuṣu ca ṣaṭ saṃraṃjanīyā dharmāḥ sandrakṣyante vṛddhir eva bhikṣūṇāṃ pratikāṃkṣitavyā kuśalānāṃ dharmāṇāṃ na parihāṇiḥ ||) 2.37 ⟨Nur Chin.⟩ ⟨Hier im Tib. Uddāna⟩
 
 3.1 (tatra bhagavān āyuṣmantam ānandam āmantrayate || āgamayānanda yena pāṭaligrāmakaḥ ||) 3.2 (evaṃ bhadantety āyuṣmān ānando bhagavataḥ pratyaśrauṣīt || atha bhagavān sārdhaṃ bhikṣusaṃghena magadheṣu janapadeṣu caryāṃ caran antarā ca pāṭaligrāmakam antarā ca rājagṛhaṃ rājāgārake rātrīṃ viharati veṇuyaṣṭikām upaniśritya ||) 3.3 (atha bhagavān bhikṣūn āmantrayate sma || caturṇāṃ bhikṣava āryasatyānām ajñānād adarśanād anavabodhād aprativedhād idaṃ dīrgham adhvānaṃ saṃdhāvitaṃ saṃsṛtaṃ mayā yuṣmābhir eva ca || katameṣāṃ caturṇām ||) 3.4 (duḥkhasya duḥkhasamudayasya duḥkhanirodhasya duḥkhanirodhagāminyāḥ pratipado 'jñānād adarśanād anavabodhād aprativedhād idaṃ dīrgham adhvānaṃ saṃdhāvitaṃ saṃsṛtaṃ mayā yuṣmā)bhir eva ca ||
 
@@ -465,7 +465,7 @@ svarge ramante sugatasya śrāvakāḥ | 3
 
 14.26 evaṃ hi bhikṣur ātmadvīpo bhavaty ātmaśaraṇo dharmadvīpo dharmaśaraṇo 'nanyadvīpo 'nanyaśaraṇaḥ ||
 
-\<Hier im Tib. Uddāna>
+⟨Hier im Tib. Uddāna⟩
 
 15.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||
 
@@ -597,11 +597,11 @@ nirvāṇāya) prayāto 'yaṃ mallānām upavartane |
 
 21.2 tatra bhagavān bhikṣūn āmantrayate | 21.3 itīmāni bhikṣ(avaḥ śīlāni || ayaṃ samādhiḥ || iyaṃ prajñā || śīlaprabhāvitaḥ samādhiś cirasthitiko bhavati || prajñāparibhāvitaṃ cittaṃ samyag eva vimucyate rāgadveṣamohebhyaḥ ||) 21.4 (evaṃ samyaksuvimuktacitta āryaśrāvakaḥ samyag eva prajānāti ||) 21.5 (kṣīṇā me jātir uṣitaṃ brahmacaryaṃ kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānāmi ||)
 
-\<hier im Tib. und Skt. Uddāna; cf. MPS p. 495>:  
+⟨hier im Tib. und Skt. Uddāna; cf. MPS p. 495⟩:  
 kuṣṭha gaṇḍa āmra ca  
 jambu śūrpa tūla hasti ca ||
 
-grāmau (ca) vṛjimallau bhoganagarakaṃ tathā |> 21.6 (yathā ku)ṣṭhagrāmaka evaṃ gaṇḍagrāmako droṇagrāmakaḥ śūrpagrāmaka ā(mragrāmako jambugrāmako hastigrāmakaḥ ||) 21.7 (vṛjigrāmakān mallagrāmakād bhoganagarakam anu)prāptaḥ || bhoganagarake viharaty uttareṇa grāmasya śiṃśapāvane ||
+grāmau (ca) vṛjimallau bhoganagarakaṃ tathā |⟩ 21.6 (yathā ku)ṣṭhagrāmaka evaṃ gaṇḍagrāmako droṇagrāmakaḥ śūrpagrāmaka ā(mragrāmako jambugrāmako hastigrāmakaḥ ||) 21.7 (vṛjigrāmakān mallagrāmakād bhoganagarakam anu)prāptaḥ || bhoganagarake viharaty uttareṇa grāmasya śiṃśapāvane ||
 
 21.8 ta(t)r(a bhagavān bhikṣūn āmantrayate ||) 21.9 (itīmāni bhikṣavaḥ śīlāni pūrvavad yāvad nāpa)ram asmād bhāvaṃ prajānāmi ||
 
@@ -609,7 +609,7 @@ grāmau (ca) vṛjimallau bhoganagarakaṃ tathā |> 21.6 (yathā ku)ṣṭhagr�
 
 22.4 ko bhadanta he(tuḥ kaḥ pratyayo yenaitarhy abhūd mahāpṛthivīcāla ulkāpātā diśodāhā antarīkṣe devadundubhayo 'bhinada)nti ||
 
-22.5 traya ime ānanda hetavas trayaḥ pratyayā (mahataḥ pṛthivīcālasya ||) 22.6 (katame trayaḥ ||) 22.7 (iyaṃ mahāpṛthivy apsu pratiṣṭhitā pūrvavad yāvac cālayanti ||) 22.8 (ayaṃ prathamo hetuḥ pra)th(amaḥ) pratyayo mahataḥ pṛthivīcāl(asya ||) 22.9 (punar aparaṃ bhikṣur maharddhiko bhavati pūrvavad yāvac cālayati ||) 22.10 \<Nur Tibetisch.> 22.11 (ayaṃ dvitīyo hetur dvitīyaḥ pratyayo mahataḥ pṛthivīcālasya ||) 22.12 (punar a)paraṃ na cirasyedānīṃ tathāgatasyānu(padhi)ś(e)ṣ(e) n(irvāṇa)dhātau parini(rvāṇaṃ bhaviṣyati || atyarthaṃ tasmin samaye mahāpṛthivīcā)l(a)ś ca bhavaty ulk(āpātā diśo)dāhā antarīkṣe devadundubhayo 'bhinadanti ||
+22.5 traya ime ānanda hetavas trayaḥ pratyayā (mahataḥ pṛthivīcālasya ||) 22.6 (katame trayaḥ ||) 22.7 (iyaṃ mahāpṛthivy apsu pratiṣṭhitā pūrvavad yāvac cālayanti ||) 22.8 (ayaṃ prathamo hetuḥ pra)th(amaḥ) pratyayo mahataḥ pṛthivīcāl(asya ||) 22.9 (punar aparaṃ bhikṣur maharddhiko bhavati pūrvavad yāvac cālayati ||) 22.10 ⟨Nur Tibetisch.⟩ 22.11 (ayaṃ dvitīyo hetur dvitīyaḥ pratyayo mahataḥ pṛthivīcālasya ||) 22.12 (punar a)paraṃ na cirasyedānīṃ tathāgatasyānu(padhi)ś(e)ṣ(e) n(irvāṇa)dhātau parini(rvāṇaṃ bhaviṣyati || atyarthaṃ tasmin samaye mahāpṛthivīcā)l(a)ś ca bhavaty ulk(āpātā diśo)dāhā antarīkṣe devadundubhayo 'bhinadanti ||
 
 22.13 ayaṃ tṛtīyo (hetu)s tṛtīy(aḥ pratyayo mahataḥ pṛthivīcālasya ||) 23.1 (athāyuṣmān ānando bhagavantam idam avocat ||) 23.2 (āsca)ryādbhutadharmasa(manvāgatā)s tathāgatā arhantaḥ samyaksaṃbuddhāḥ || yatredānīṃ na cira(sya tathāgatasyānupadhiśeṣe nirvāṇadhātau parinirvāṇaṃ bhavi)ṣyaty aty(a)rthaṃ tasmi(n samaye) mahāpṛthivīcālaś ca bhavaty ulkāpātā diśodāhā (antarīkṣe devadundubhayo 'bhinadanti ||) 23.3 (evam etad ānanda evam e)tad ānanda || āścaryādbh(utadharma)samanvāgatā eva tathāgatā a(rhanta)ḥ samyaksaṃbuddhāḥ ||
 
@@ -641,7 +641,7 @@ grāmau (ca) vṛjimallau bhoganagarakaṃ tathā |> 21.6 (yathā ku)ṣṭhagr�
 
 24.19 addhāyuṣmaṃs tair bhikṣubhir dha(rmasaṃjñibhiś ca vinayasaṃjñibhiś cādharmaś cāvinayaś ca bhāṣitaḥ || pūrvavad) 24.20 (yāvad iti viditvā chorayitavyāḥ ||) 24.21 (punar aparam ānanda) bhikṣur āgacchet sa evaṃ vadet ||
 
-24.22 amuṣminn āvāse (bhikṣuḥ prativasati sthaviraḥ ..............) <= 24.45> 24.23 (saṃ)mukhaṃ me tasya bhikṣor antikāc chrutaṃ saṃmukha(m udgṛhītam ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanaṃ ||) 24.24 (tasya bhikṣavas tan notsāhayitavyaṃ pūrvavad yāvat sa evaṃ syād vacanīyaḥ ||) 24.25 (addhāyuṣmaṃs tena bhi)kṣuṇā dharmasaṃjñinā ca vinayasaṃjñinā cā(dharmaś cāvinayaś ca bhāṣitaḥ || pūrvavad) 24.26 (yāvad iti viditvā chorayitavyāḥ ||) 24.27 (punar aparam āna)nda bhikṣur āgacchet sa evaṃ vadet ||
+24.22 amuṣminn āvāse (bhikṣuḥ prativasati sthaviraḥ ..............) ⟨= 24.45⟩ 24.23 (saṃ)mukhaṃ me tasya bhikṣor antikāc chrutaṃ saṃmukha(m udgṛhītam ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanaṃ ||) 24.24 (tasya bhikṣavas tan notsāhayitavyaṃ pūrvavad yāvat sa evaṃ syād vacanīyaḥ ||) 24.25 (addhāyuṣmaṃs tena bhi)kṣuṇā dharmasaṃjñinā ca vinayasaṃjñinā cā(dharmaś cāvinayaś ca bhāṣitaḥ || pūrvavad) 24.26 (yāvad iti viditvā chorayitavyāḥ ||) 24.27 (punar aparam āna)nda bhikṣur āgacchet sa evaṃ vadet ||
 
 24.28 saṃmukhaṃ me bhagava(to 'ntikāc chrutaṃ saṃmukham udgṛhītam ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanam ||) 24.29 (tasya bhikṣavas tan notsāhayitav)y(aṃ) nāvasādayitavyam || anutsāhayitvānavasā(dayitvā śrotram avadhāya tāni padavyañjanāny udgṛhya sūtre 'vatārayitavyaṃ vinaye sandarśayi)tavyaṃ || yadi sūtre 'vat(ā)ryamā(ṇā vina)ye sandarśy(amā)nāḥ sūtre '(vataranti vinaye saṃdṛśyante dharmatāṃ ca na vilomayanti sa evaṃ syād vacanīyaḥ ||) 24.30 (addhāyuṣman)n (i)me dharmā bhagavatā bhāṣitāḥ || āyu(ṣmat)ā ceme dh(ar)m(ā)ḥ sugṛhītā(s tathā hīme dharmāḥ sūtre 'vatāryamāṇā vinaye saṃdarśyamānāḥ sūtre 'vataranti vina)ye saṃdṛśyante dharmatāṃ ca na vilomayanti ||
 
@@ -653,11 +653,11 @@ grāmau (ca) vṛjimallau bhoganagarakaṃ tathā |> 21.6 (yathā ku)ṣṭhagr�
 
 24.41 (tasya bhikṣavas tan notsāhayitavyaṃ) pūrvava(d) y(ā)vat sa evaṃ (syād vacanīyaḥ ||) 24.42 (addhāyuṣmaṃs tair bhikṣubhir dharmasaṃjñibhiś ca vinayasaṃjñibhiś ca dharmaś ca vina)yaś ca bhāṣitaḥ || āyuṣmatā ceme dharmāḥ sugṛhītās tathā hī(me dharmāḥ sūtre 'vatāryamāṇā pūrvavad yāvad) 24.43 (ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanam iti viditvā dhārayitavyāḥ ||) 24.44 punar aparam (ānanda) bhikṣur āgacchet sa e(va)ṃ (vade)t ||
 
-24.45 amuṣminn āvāse bhikṣuḥ prati(vasati sthaviraḥ ..............) <= 24.22> 24.46 (saṃmukhaṃ me ta)sya bhikṣor antikāc chrutaṃ saṃmukha(m udgṛhī)tam ayaṃ (dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanam ||) 24.47 (tasya bhikṣavas tan no)tsāha(yitavyaṃ pūrvavad yāvat) s(a) evaṃ syād vacan(ī)y(aḥ ||) 24.48 (addhāyuṣmaṃs tena bhikṣuṇā dharmasaṃjñinā ca vinayasaṃjñinā ca dharmaś ca vinayaś ca bhāṣitaḥ || pūrvavad) 24.49 (yāvad i)t(i) viditvā dhā(rayitavyāḥ ||) 24.50 (tatr)ānanda ye te pūrvakāś ca(t)v. .................. (nāyaṃ dharmo nāyaṃ vinayo nedaṃ) śāstuḥ (śāsanam iti) viditvā chorayitavyāḥ ||
+24.45 amuṣminn āvāse bhikṣuḥ prati(vasati sthaviraḥ ..............) ⟨= 24.22⟩ 24.46 (saṃmukhaṃ me ta)sya bhikṣor antikāc chrutaṃ saṃmukha(m udgṛhī)tam ayaṃ (dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanam ||) 24.47 (tasya bhikṣavas tan no)tsāha(yitavyaṃ pūrvavad yāvat) s(a) evaṃ syād vacan(ī)y(aḥ ||) 24.48 (addhāyuṣmaṃs tena bhikṣuṇā dharmasaṃjñinā ca vinayasaṃjñinā ca dharmaś ca vinayaś ca bhāṣitaḥ || pūrvavad) 24.49 (yāvad i)t(i) viditvā dhā(rayitavyāḥ ||) 24.50 (tatr)ānanda ye te pūrvakāś ca(t)v. .................. (nāyaṃ dharmo nāyaṃ vinayo nedaṃ) śāstuḥ (śāsanam iti) viditvā chorayitavyāḥ ||
 
 24.51 ta(trānanda ye te .....................) (a)yaṃ dharmo ('yaṃ vinaya) idaṃ śāst(uḥ) śāsana(m iti viditvā dhārayitavyāḥ ||) 24.52 (evam evānanda bhikṣubhiḥ sūtrāntapratisaraṇair bhavitavyaṃ na pudgalapratisaraṇaiḥ ||)
 
-25\. = Sondertext I (ST.I) \<CT 417ff.>
+25\. = Sondertext I (ST.I) ⟨CT 417ff.⟩
 
 25.1 (ST.I) tatra bhagavān āyuṣm(antam ānadam ā)mantr(aya)t(e ||) 25.2 (ST.I) āgam(ayānanda yena rāmagrāmakaḥ || evaṃ bhadantety āyuṣmān ānando bhagavataḥ pratyaśrauṣīt ||) 25.3 (ST.I) (atha bhagavān krauḍyeṣu jana)padeṣu caryāṃ caraṃ rā(magrāmaka)m anuprāp(to rāmagrāmake viharati ......) 25.4 (ST.I) (tatra bhagavān āyuṣmantam ānandam āmantrayate ||) (rāma)grāmake r. .i .. (nāma krau)ḍyaḥ prativasati || sa tathā(gatasya parinirvṛtasya rāmagrāmake śarīrastūpaṃ pratiṣṭhāpayiṣyati śarīrāṇāṃ satkārāya) guruk(ārāya mānanā)ya pūjanāya arcanā(ya apacitaye ||) 25.5 (ST.I) (sa tathāgatasya parinirvṛtasya śarīrastūpapratiṣṭhāpanena ...... kalpān vinipātaṃ na gamiṣyati devāṃś ca ma)nuṣyāṃś ca sandhā(vya saṃsṛtya pa)ścime bhave paścime nikete (paścime samucchraye paścime ātmabhāvapratilambhe manuṣyatvaṃ pratilabhya ................ dharma)caritena (keśaśmaśrūṇy avatā)rya kāṣāyāṇi vastrā(ṇy ācchādya samyag eva śraddhayāgārād anagārikāṃ pravrajya pratyekāṃ bodhiṃ sākṣīkariṣyati ||) 25.6 (ST.I) (vi)ṣṇudvīpe ānanda śubhākṛtsno nāma brāhmaṇa(ḥ prativasati ||
 
@@ -709,7 +709,7 @@ vipākaḥ syād acintitaḥ |) 10
 
 (guṇapāram adhigantum | 11)
 
-<25.24 (uddānam\* |) Cf. Bl. (185) R 6: .. calakalpā viṣṇu(dvīpaṃ kapilavastu) + rājagṛhaṃ paścimaṃ jñeyam\* rāmaś ca ro>
+⟨25.24 (uddānam\* |) Cf. Bl. (185) R 6: .. calakalpā viṣṇu(dvīpaṃ kapilavastu) + rājagṛhaṃ paścimaṃ jñeyam\* rāmaś ca ro⟩
 
 26.1 (tatra bhagavān āyuṣmantam ānandam āmantrayate ||) 26.2 (āgamayānanda yena pāpāgrāmakaḥ || evaṃ bhadantety āyuṣmān ānando bhagavataḥ pratyaśrauṣīt ||) 26.3 (atha bhagavān malleṣu janapadeṣv anupūrveṇa caryāṃ caran pāpām anuprāptaḥ pāpāyāṃ viharati jalūkāvanaṣaṇḍe ||) 26.4. (aśrauṣuḥ pāpīyakā mallā bhagavān malleṣu janapadeṣv anupūrveṇa caryāṃ caran pāpām anuprāptaḥ pāpāyāṃ viharati jalūkāvanaṣaṇḍe ||) 26.5. (śrutvā ca punaḥ saṃghāt saṃghaṃ pūgāt pūgaṃ saṃgamya samāgamya pāpāyā niṣkramya yena bhagavāṃs tenopajagmuḥ ||) 26.6 (upetya bhagavatpādau śirasā vanditvaikānte nyaṣīdan || ekāntaniṣaṇṇān bhagavān dhārmyā kathayā sandarśayati samādāpayati samuttejayati saṃpraharṣayati ||) 26.7 (tena khalu samayena cundaḥ karmāraputras tasmin samāje sanniṣaṇṇo 'bhūt sannipatitaḥ ||
 
@@ -781,7 +781,7 @@ jñātvaitān + + + ti tasya śraddhām | 8
 \+ + + + + + + + + + + +  
 \+ + + + + + + + + + + + |
 
-26.27 \<Tib.>  
+26.27 ⟨Tib.⟩  
 26.28 + + pakaṃ dhūpitā karṇikeva  
 lohārdhamāṣa iva hiraṇyanaddhaḥ ||
 
@@ -797,7 +797,7 @@ lohārdhamāṣa iva hiraṇyanaddhaḥ ||
 rāgadveṣamohakṣayāt sunirvṛtiḥ |  
 26.31 atha bh(agavāṃś cundaṃ karmā)raputraṃ dhārmyā kath(ayā sandarśayitvā samādāpayitvā samuttejayitvā saṃpraharṣa)yitvotthāyāsanāt prakrāntaḥ ||
 
-\<Hier im Tib. Uddāna>
+⟨Hier im Tib. Uddāna⟩
 
 27.1 tatra bhagavān āyuṣmant(am ānandam āmantrayate ||) 27.2 āgamayān(anda yena kuśinagarī ||
 
@@ -879,7 +879,7 @@ upetyārāḍaṃ kālāmam idam avocat ||) 28.11 (kiṃ bhavān pañcamātrā�
 
 \+ bodhyaṅgāni vartante | 1
 
-30.19 \<Chin.>  
+30.19 ⟨Chin.⟩  
 30.20 sādhv ity avadat sthaviro  
 'py (ā)nandaḥ pa + + + + + + + ||
 
@@ -943,7 +943,7 @@ p(arinirvāsyanti bhūtvārhan | 11
 
 \+ + + + + + + stu | 12
 
-31\. = Sondertext II (ST.II) \<CT 136ff.>
+31\. = Sondertext II (ST.II) ⟨CT 136ff.⟩
 
 31.1 (ST.II) tatra bhagavān āyu(ṣmantam ānandam āmant)r(aya)ti || āgamayānanda yena kuśinagarī || evaṃ bhadante(ty āyuṣmān ānando bhagavataḥ pratyaśrauṣīt ||) 31.2 (ST.II) aśrauṣuḥ kauśināgarāṇāṃ ma(llapramukhāḥ pañca ca) mallaśatāny anyatarasmiṃ saṃsthāgāre sanniṣaṇṇāni s(annipatitāni || bhagavān malleṣu janapa)deṣv anupūrveṇa caryāṃ caraṃ pāpām anuprāptaḥ pāp(āyāṃ viharati jaluk)āvanaṣaṇḍe || tam enaṃ (pā)pīyakā mallāḥ paramayā mān(anayā mānitavantaḥ paramayā pūjana)yā pūjitavantaḥ paramayā g(urukāra)tayā (gurukṛtavantaḥ ||) punas (t)eṣām ag(r)eṇa praṇ(ī)tenānuttareṇa dhar(madā)ne(nopakṛt). + + + + + + + + + + + + + + + + + + + + ti bhagavā(ṃ) bh(i)kṣ(u)s(aṃ)gh(aparivṛto) bhikṣu(saṃghapuraskṛto kuśinagarīm āgamiṣyaty asmākaṃ grāmakṣetre ||) 31.3 (ST.II) + + + + + + + + + + + + + + +(ā)tmahitahetoḥ sarvān kuśi + + + + + + śo + + + suhi + + + + + + + + + + + + + + + + + + + + + + + + + + + + + ch(a)tradh(v)ajapatākāṃś cāropay(e)ma mahāṃś ca prasthāpayema + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + tataḥ paścāt sarveṣāṃ pratyudgamanam eva śreyaḥ syāt ||
 
@@ -959,7 +959,7 @@ p(arinirvāsyanti bhūtvārhan | 11
 
 kim etad ārabdhaṃ kumārakāḥ parameṇa ca mahatā p(arākrameṇa ||) 31.15 (ST.II) + + + + + + + + + + + + + + + + + + + + + + (vaya)ṃ bhadantāśrauṣma kauśināgarā mallāḥ || bhagavāṃ malleṣu janapade(ṣv anupūrveṇa caryāṃ caran pāpām anuprāptaḥ pāpāyāṃ viharati jalukāvanaṣaṇḍe || tam enaṃ pāpīyakā) mallāḥ paramayā mānanayā māni(tavantaḥ paramayā pūjanayā pūjitavantaḥ paramayā gurukāratayā gurukṛtavantaḥ || punas teṣām agreṇa) p(ra)ṇītenānuttareṇa dharmadānenopakṛ(t). + + + + + + + + + + + + + + + + + + + + + + + (ti bhagavāṃ bhikṣusaṃghaparivṛto bhikṣusaṃghapuraskṛto kuśinagarī)m āgamiṣyaty asmā(ka)ṃ grāmakṣetre ||
 
-ś(ru)t(vā) .................... große Lücke \<mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala> ...... 31.16 (ST.II) + + + c. taṃ + + + pūrṇam anūnam avikal(am) + + (a)bhisaṃkṣipya saṃpiṇḍayitvā t(ad) ṛ(ddhibala) + + + + + + m akārṣīd vivikte(na) + + + + + + ś. pr. n. .dh. + + n idaṃ tathāgatasya bhāvanābalam ||
+ś(ru)t(vā) .................... große Lücke ⟨mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala⟩ ...... 31.16 (ST.II) + + + c. taṃ + + + pūrṇam anūnam avikal(am) + + (a)bhisaṃkṣipya saṃpiṇḍayitvā t(ad) ṛ(ddhibala) + + + + + + m akārṣīd vivikte(na) + + + + + + ś. pr. n. .dh. + + n idaṃ tathāgatasya bhāvanābalam ||
 
 31.17 (ST.II) kīdṛśe(na) bh(a)danta mātāpaitṛkeṇa balena sa(manvāgatās tathāgatā a)rhantaḥ samyaksaṃbuddh(āḥ) ||
 
@@ -993,7 +993,7 @@ yac caturmahārājikānāṃ de)vānāṃ puṇyaṃ tac ca(tu)rṇā(ṃ) mahā
 
 31.36 (ST.II) yat koṭiśatasahasram akaniṣṭhānāṃ (puṇyaṃ tad) + + + + + (puṇyeṣūpanidhāya śa)timām api kalāṃ nopaiti pūrv(avad yā)vad upaniṣadam api nopaiti || yat koṭiśa(tasahasram) + + + + (puṇyaṃ tad eka)sya maitreyasya bodh(i)satvasya puṇye(ṣūpanidhāya śatimām api kalāṃ nopaiti pūrvavad yāvad upaniṣadam api nopaiti ||) 31.37 (ST.II) (yat koṭiśatasahasraṃ maitreyā)ṇāṃ bodhisatvānāṃ (p)uṇyaṃ tad e(kasya) + + + + (puṇyeṣūpanidhāya śatimām api kalāṃ nopaiti pūrvavad yāvad upaniṣadam api nopaiti || yat) + + + tiy. .gaṅgāvālukānāṃ cara(mabha)vināṃ (p)r(āṇināṃ puṇyaṃ tad) + + + + (puṇyeṣūpanidhāya śatimām api kalāṃ nopaiti pūrva)vad yā(vad) upani(ṣadam a)p(i) nopaiti || y. + + + + +
 
-31.38 (ST.II) Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 \<Ende puṇyabala) 31.39 (ST.II) Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 \<Ende puṇyabala)
+31.38 (ST.II) Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 ⟨Ende puṇyabala) 31.39 (ST.II) Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 ⟨Ende puṇyabala)
 
 Prajñābala  
 31.40 (ST.II) Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43  
@@ -1206,7 +1206,7 @@ tad devaḥ pra(tigṛhṇātv anukampām upādāya ||) 34.30 (madrājye 'pi yad
 
 34.70 sauv(arṇas)y(a) kūṭāg(ā)r(as)y(a p)ura(s)t(ā)d r(ā)jatas tālo mā(pito 'bhūt sauvarṇena patreṇa puṣpeṇa phalena || rājatasya sauvarṇo vaiḍūryamayasya sphaṭikamayaḥ || sphaṭikamayasya) vaiḍūryamayaḥ sphaṭikamayena patreṇa puṣpe(ṇa phalena ||) 34.71 (teṣāṃ khalu tālānāṃ vāyunā preritānām ayam evaṃrūpo manojñaḥ śabdo niścarati yathā pañcāṅgikasya) tūryasya kuśalena puruṣeṇa (samyaksupravāditasya ||) 34.72 (dhārmaḥ prāsādaḥ kanakavālikāstṛto 'bhūc candanavāripariṣikto hemajālāvatata)s suvarṇakaṅkaṇikāvṛtaḥ ||
 
-\<Hier im Tib. Uddāna>
+⟨Hier im Tib. Uddāna⟩
 
 34.73 atha caturaśītikoṭṭarājasahasrāṇi s(arvajātakṛtaniṣṭhitaṃ dhārmaṃ prāsādaṃ viditvā dhārmasya prāsādasya purastād dhārmīṃ puṣkariṇīṃ māpayanti yojanam āyā)mena yojanaṃ vistāreṇa ||
 
@@ -1280,9 +1280,9 @@ anyā avaśeṣastriyaḥ svakasvakarathaṃ niṣadya yena dhārmaḥ prāsāda
 
 34.157 tathā dvitīyāṃ tathā tṛtīyāṃ (tathā caturthīm ity ūrdhvam adhas tiryak sarvaśaḥ sarvā)vant(am imaṃ) lokaṃ maitrāsaha(ga)tena c(i)ttenāvaireṇāsapatnenāvyāvadhyena vipulena mahadgatenāpra(māṇenādvayena subhāvitenaikāṃ diśam adhimucya sphari)tvopasaṃ(pad)ya (v)yahārṣīt ||
 
-34.158 sauvarṇāt kūṭāgārān n(i)ṣkramya rājataṃ kūṭāgāraṃ praviśya sauvarṇaparyaṅke niṣadya karuṇāsaha(gatena cittenāvaireṇa pūrvavat ||) 34.159 \<Im Tib. Wiederholung von 157> 34.160 (atha) rājatāt kūṭāgārān niṣkramya vaiḍūryamayaṃ kūṭāgāraṃ praviśya sphaṭikamayaparyaṅke niṣadya muditāsahagatena cittenāvai(reṇa pūrvavat ||) 34.161 \<Im Tib. Wiederholung von 157> 34.162 (atha vaiḍūryamayāt kūṭāgārān niṣkramya sphaṭika)mayaṃ kūṭāgār(aṃ pra)viśya vaiḍūryamaye paryaṅke ni(ṣadyope)kṣāsahagatena cittenāvaireṇa pūrvavat ||
+34.158 sauvarṇāt kūṭāgārān n(i)ṣkramya rājataṃ kūṭāgāraṃ praviśya sauvarṇaparyaṅke niṣadya karuṇāsaha(gatena cittenāvaireṇa pūrvavat ||) 34.159 ⟨Im Tib. Wiederholung von 157⟩ 34.160 (atha) rājatāt kūṭāgārān niṣkramya vaiḍūryamayaṃ kūṭāgāraṃ praviśya sphaṭikamayaparyaṅke niṣadya muditāsahagatena cittenāvai(reṇa pūrvavat ||) 34.161 ⟨Im Tib. Wiederholung von 157⟩ 34.162 (atha vaiḍūryamayāt kūṭāgārān niṣkramya sphaṭika)mayaṃ kūṭāgār(aṃ pra)viśya vaiḍūryamaye paryaṅke ni(ṣadyope)kṣāsahagatena cittenāvaireṇa pūrvavat ||
 
-34.163 \<Im Tib. Wiederholung von 157> 34.164 a(tha rājā mahāsudarśanaś caturo brahmavihārān bhāvayi)tv(ā) k(āmeṣu kāma)cchand(aṃ) pr(a)h(āya) tadbahul(avihārī bra)hmal(o)kasya svabhāvatāy(ā)m upagataḥ ||
+34.163 ⟨Im Tib. Wiederholung von 157⟩ 34.164 a(tha rājā mahāsudarśanaś caturo brahmavihārān bhāvayi)tv(ā) k(āmeṣu kāma)cchand(aṃ) pr(a)h(āya) tadbahul(avihārī bra)hmal(o)kasya svabhāvatāy(ā)m upagataḥ ||
 
 34.165 rajñ(a ānanda mahāsudarśanasya paści)mā māra(ṇān)t(i)kā vedanā babhūva tadyathā balavataḥ puru(ṣa)sya (subho)jana(ṃ) bhuktavato muhūrte syād bhaktaklamaḥ ||
 
@@ -1340,7 +1340,7 @@ atha ca punar āyuṣm(ān ānando 'natikrānte madhyame yāme tāṃs tāṅ ka
 
 40.21 al(am ānanda) mā subhad(r)aṃ pariv(rājakaṃ vāraya pravi)śatu pṛcchatu yad yad evākāṅkṣate || tat kasmād dhetoḥ || ayaṃ (me paści)mo 'nyatī(r)thik(a)p(arivrājakaiḥ sārdham a)ntarākath(ā)samu(dāhāraḥ || ayaṃ ca m)e paścimo bhav(iṣyati sākṣācchrā)vakāṇām ehibhikṣukapravr(ajitānāṃ yad uta subhadraḥ parivrājakaḥ ||) 40.22 (atha subha)dra(ḥ) parivrājako bhag(avatā kṛtāvakāśo hṛṣṭatuṣṭapramudita) udagraḥ prītisaumanasyajā(to yena bhagavāṃs) t(e)nopa(saṃkrāntaḥ ||) 40.23 (upasaṃkramya bhagavat)ā sārdhaṃ saṃmukhaṃ saṃmodanī(ṃ) saṃrañjan(īṃ) kathā(ṃ) vividhām upasa(ṃ)hṛtyaikānte nyaṣīdat ||
 
-40.24 ekāntaniṣaṇṇ(aḥ subhadraḥ parivrājako bhagavanta)m (i)dam avo(cat ||) 40.25 pṛccheyam ahaṃ bho gautama kañcid eva pradeśam || saced avakāśaṃ kuryāt praśnasya vyākar(aṇāya ||) 40.26 \<Nur Tib. und Chin.> 40.27 (yānīmāni bho gauta)ma pṛthag loke tīrthyāyatan(ā)n(i) tadyathā pūraṇaḥ kāśyapo maskarī gośālīputraḥ saṃjayī (vai)ru(ṭī)p(ut)r(o 'jitaḥ keśakambalaḥ kakudaḥ kātyāyano nir)grantho jñātiputraḥ pratyajñāsiṣur ime s(vāṃ) svā(ṃ) pratijñām ||
+40.24 ekāntaniṣaṇṇ(aḥ subhadraḥ parivrājako bhagavanta)m (i)dam avo(cat ||) 40.25 pṛccheyam ahaṃ bho gautama kañcid eva pradeśam || saced avakāśaṃ kuryāt praśnasya vyākar(aṇāya ||) 40.26 ⟨Nur Tib. und Chin.⟩ 40.27 (yānīmāni bho gauta)ma pṛthag loke tīrthyāyatan(ā)n(i) tadyathā pūraṇaḥ kāśyapo maskarī gośālīputraḥ saṃjayī (vai)ru(ṭī)p(ut)r(o 'jitaḥ keśakambalaḥ kakudaḥ kātyāyano nir)grantho jñātiputraḥ pratyajñāsiṣur ime s(vāṃ) svā(ṃ) pratijñām ||
 
 40.28 atha bhagavāṃs tasyāṃ vel(āyā)ṃ gā(th)e babhāṣe ||
 

@@ -58,7 +58,7 @@ keywords:
 
 1.17 deśa.dharma.jāti.dharma.kula.dharmān^śruti.abhāvāt^abravīt(brū-)^manus^//
 
-1.18 sūrya.abhyuditas(abhi-ud-i-)^sūrya.abhinimruktas(< abhi-nir-muc-)^kunakhī śyāva.dantas^parivittis^parivettā^agredidhiṣūs^didhiṣūpatis^vīrahā brahma.ujjhas^iti^enasvinas^//
+1.18 sūrya.abhyuditas(abhi-ud-i-)^sūrya.abhinimruktas(⟨ abhi-nir-muc-)^kunakhī śyāva.dantas^parivittis^parivettā^agredidhiṣūs^didhiṣūpatis^vīrahā brahma.ujjhas^iti^enasvinas^//
 
 1.19 pañca mahāpātakāni^ācakṣate(ā-cakṣ-) //
 
@@ -316,7 +316,7 @@ keywords:
 
 3.12 tāni^an.āvṛṣṭim ṛcchanti(ṛ-) mahat^vā jāyate(jan-) bhayam(c) iti //
 
-3.13 aprajñāyamānam(< pra-jñā-)^vittam^yas^adhigacchet(adhi-gam-)^rājā tat^haret(hṛ-)^adhigantre ṣaṣṭham aṃśam^pradāya(pra-dā-) //
+3.13 aprajñāyamānam(⟨ pra-jñā-)^vittam^yas^adhigacchet(adhi-gam-)^rājā tat^haret(hṛ-)^adhigantre ṣaṣṭham aṃśam^pradāya(pra-dā-) //
 
 3.14 brāhmaṇas^cet^adhigacchet(adhi-gam-) ṣaṭsu karmasu varttamānas(vṛt-)^na rājā haret(hṛ-) //{BṣPṣ varttamānas}{F vartamānas}
 
@@ -468,7 +468,7 @@ keywords:
 
 4.2 brāhmaṇas^asya mukham āsīt(as-)^bāhū rājanyas(rājaniyas)^kṛtas^(c)/
 
-4.2 urū tat^asya yat^vaiśyas^padbhyām^śūdro ajāyata(jan-) (c)//{BṣPṣ urū}{F ūrū}{śūdro < śūdras}
+4.2 urū tat^asya yat^vaiśyas^padbhyām^śūdro ajāyata(jan-) (c)//{BṣPṣ urū}{F ūrū}{śūdro ⟨ śūdras}
 
 4.2 iti^api nigamas^bhavati(bhū-) //
 
@@ -792,7 +792,7 @@ keywords:
 
 8.7 anityam^hi sthitas^yasmāt tasmāt^atithis^ucyate(vac-) (c)//
 
-8.8 na^eka.grāmīṇa atithis^vipras^sāṅgatikas tathā (c)/{grāmīṇa < grāmīṇas.}
+8.8 na^eka.grāmīṇa atithis^vipras^sāṅgatikas tathā (c)/{grāmīṇa ⟨ grāmīṇas.}
 
 8.8 kāle prāpte akāle vā na^asya^an.aśnan(aś-) gṛhe vaset(vas-) (c)//
 
@@ -1659,9 +1659,9 @@ keywords:
 
 17.2 anantās^putriṇām^lokās^na^a.putrasya lokas^asti(as-).(c) iti śrūyate(śru-) //
 
-17.3 a.pajās^santu^atriṇas^iti^abhiśāpas^//(cf^ṛV.<1.021.05c> aprajāḥ santv atriṇaḥ || )
+17.3 a.pajās^santu^atriṇas^iti^abhiśāpas^//(cf^ṛV.⟨1.021.05c⟩ aprajāḥ santv atriṇaḥ || )
 
-17.4 prajābhis^agne amṛta.tvam aśyām iti^api nigamas^bhavati(bhū-) //(cf^ṛV.<5.004.10c> jātavedo yaśo asmāsu dhehi prajābhir agne amṛtatvam aśyām ||)
+17.4 prajābhis^agne amṛta.tvam aśyām iti^api nigamas^bhavati(bhū-) //(cf^ṛV.⟨5.004.10c⟩ jātavedo yaśo asmāsu dhehi prajābhir agne amṛtatvam aśyām ||)
 
 17.5 putreṇa lokān^jayati(ji-) pautreṇa^anantyam aśnute(aś-) (c)/
 
@@ -2313,7 +2313,7 @@ keywords:
 
 23.22 yat^ca^anyat^mahāpātakebhyas^sarvam etena pūyate(pū-)^iti //
 
-23.23 atha^api^ācamet(ā-cam-)^agnis^ca mā manyus(man-)^ca^iti prātarmanasā pāpam^dhyātvoṃpūrvās^satyāntā vyāhṛtīs^japet(jap-)^aghamarṣaṇam^vā paṭhet(paṭh-) //{dhyātvoṃpūrvās < dhyātvā(dhyā-). oṃpūrvās}
+23.23 atha^api^ācamet(ā-cam-)^agnis^ca mā manyus(man-)^ca^iti prātarmanasā pāpam^dhyātvoṃpūrvās^satyāntā vyāhṛtīs^japet(jap-)^aghamarṣaṇam^vā paṭhet(paṭh-) //{dhyātvoṃpūrvās ⟨ dhyātvā(dhyā-). oṃpūrvās}
 
 23.24 mānuṣa.asthi snigdham^spṛṣṭvā(spṛś-) tri.rātram āśaucam //
 
@@ -2461,7 +2461,7 @@ keywords:
 
 26.4 api bhrūṇahanam^māsātpunanti(pū-)^ahar.ahas^kṛtās^(c)//
 
-26.5 japtvā(jap-) kautsam apa^iti^etadvāsiṣṭham^ca tricam^prati (c)/(cf^ṛV.<1.097.01a> apa naḥ śośucad agham agne śuśugdhy ā rayim |ṛV.<7.080.01a> prati stomebhir uṣasaṃ vasiṣṭhā gīrbhir viprāsaḥ prathamā abudhran |)
+26.5 japtvā(jap-) kautsam apa^iti^etadvāsiṣṭham^ca tricam^prati (c)/(cf^ṛV.⟨1.097.01a⟩ apa naḥ śośucad agham agne śuśugdhy ā rayim |ṛV.⟨7.080.01a⟩ prati stomebhir uṣasaṃ vasiṣṭhā gīrbhir viprāsaḥ prathamā abudhran |)
 
 26.5 māhitram^śuddhavatyas^ca surāpas^api viśudhyati(vi-śudh-) (c)//
 
@@ -2469,7 +2469,7 @@ keywords:
 
 26.6 suvarṇam apahṛtya(apa-hṛ-)^api kṣaṇāt^bhavati(bhū-) nir.malas^(c)//
 
-26.7 haviṣyantīyam abhyasya(abhi-as-) na tam aṃhas^iti tricam^(c)/(cf^ṛV.<10.126.01ab> na tam aṃho na duritaṃ devāso aṣṭa martyam |)
+26.7 haviṣyantīyam abhyasya(abhi-as-) na tam aṃhas^iti tricam^(c)/(cf^ṛV.⟨10.126.01ab⟩ na tam aṃho na duritaṃ devāso aṣṭa martyam |)
 
 26.7 sūktam^ca pauruṣam^japtvā(jap-) mucyate(muc-) guru.talpa.gas^(c)//
 

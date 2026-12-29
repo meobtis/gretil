@@ -1905,7 +1905,7 @@ smṛtyupasthānāni na samanupasyati, samyakprahāṇāni na samanupaśyati, �
 
 tat kasya hetoḥ?
 
-tathā hi bhagavan yo rūpasyānutpādo na tad rūpam, iti hi rūpaṃ >; cānutpādaś cādvayam etad advaidhīkāram. tat kasya hetoḥ? tathā hi bhagavan nānutpāda eko na dvau na bahavo na pṛthak, tasmād yo rūpasyānutpādo na tad rūpaṃ,
+tathā hi bhagavan yo rūpasyānutpādo na tad rūpam, iti hi rūpaṃ ⟩; cānutpādaś cādvayam etad advaidhīkāram. tat kasya hetoḥ? tathā hi bhagavan nānutpāda eko na dvau na bahavo na pṛthak, tasmād yo rūpasyānutpādo na tad rūpaṃ,
 
 tathā hi bhagavan yo vedanāyā anutpādo na sā vedanā, iti hi vedanā cānutpādaś cādvayam etad advaidhīkāram. tat kasya hetoḥ? tathā hi bhagavan nānutpāda eko na dvau na bahavo na pṛthak, tasmād yo vedanāyā anutpādo na sā vedanā,
 

@@ -11635,7 +11635,7 @@ taṃ kāmayata bhadraṃ vo nāhaṃ tulyaḥ svarociṣā // 65.26 //
 
 iti śrīmārkaṇḍeyapurāṇe svārociṣe manvantare pañcaṣaṣṭitamo 'dhyāyaḥ
 
-ÆÑḥâå%>üúåßÑādādanāgatam /  
+ÆÑḥâå%⟩üúåßÑādādanāgatam /  
 yathāhaṃ samatītañca vartamānañca sarvataḥ // 69.53 //
 
 ālocyājñāpayetyukte tato jñātaṃ mayāpi tat /  

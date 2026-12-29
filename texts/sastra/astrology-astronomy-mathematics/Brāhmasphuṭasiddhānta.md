@@ -718,13 +718,13 @@ jyā-%ardhāni vṛtta-paridhes %ṣaṣṭha-%caturtha-%tri-bhāgānām// 21.22
 utkrama-sama-khaṇḍa-guṇāt vyāsāt atha vā %caturtha-bhāgāt yat/  
 kṛtvā ukta-khaṇḍakāni jyā-%ardha-ānayanam na laghu asmāt// 21.23 //
 
-[^1]: D: parivarttya < parivartya
+[^1]: D: parivarttya ⟨ parivartya
 
-[^2]: D: -kṛtyantyantara- < -kṛti-antara-
+[^2]: D: -kṛtyantyantara- ⟨ -kṛti-antara-
 
-[^3]: D: vāhu < bāhu
+[^3]: D: vāhu ⟨ bāhu
 
-[^4]: D: avaparttyau < apavartyau
+[^4]: D: avaparttyau ⟨ apavartyau
 
 [^5]: Cb.8
 
@@ -736,7 +736,7 @@ kṛtvā ukta-khaṇḍakāni jyā-%ardha-ānayanam na laghu asmāt// 21.23 //
 
 [^9]: Cb.13
 
-[^10]: Cb.15; ḍ: -apavartta- < -apavarta-
+[^10]: Cb.15; ḍ: -apavartta- ⟨ -apavarta-
 
 [^11]: Cb.16
 
@@ -886,11 +886,11 @@ kṛtvā ukta-khaṇḍakāni jyā-%ardha-ānayanam na laghu asmāt// 21.23 //
 
 [^84]: Cb.89
 
-[^85]: D: -apavartta- < -apavarta-
+[^85]: D: -apavartta- ⟨ -apavarta-
 
 [^86]: Cb.90
 
-[^87]: D: uddhatayos < uddhṛtayos, Cb.89
+[^87]: D: uddhatayos ⟨ uddhṛtayos, Cb.89
 
 [^88]: Cb.91
 
@@ -910,14 +910,14 @@ kṛtvā ukta-khaṇḍakāni jyā-%ardha-ānayanam na laghu asmāt// 21.23 //
 
 [^96]: Cb.100
 
-[^97]: D: hṛdi-ghātram > hṛd-mātram
+[^97]: D: hṛdi-ghātram ⟩ hṛd-mātram
 
 [^98]: Cb.101
 
-[^99]: Cb.102, ḍ: śata-śas > sūtrais
+[^99]: Cb.102, ḍ: śata-śas ⟩ sūtrais
 
 [^100]: Cb.103
 
-[^101]: D: śaṅka- < śaṅku-
+[^101]: D: śaṅka- ⟨ śaṅku-
 
-[^102]: D: dṛṣṭvā gṛha-tala-antara-jālabhos > gṛha-puruṣa-antara-salile yas
+[^102]: D: dṛṣṭvā gṛha-tala-antara-jālabhos ⟩ gṛha-puruṣa-antara-salile yas

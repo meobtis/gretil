@@ -637,7 +637,7 @@ tad uktaṃ spande
 Q: glānir vilumpikā dehe tasyāś cājñānataḥ sṛtiḥ /  
 Q: tad unmeṣaviluptaṃ cet kutaḥ sā syād ahetukā // SpaKā_3.8 //
 
-var: a:: viluṇṭhikā>
+var: a:: viluṇṭhikā⟩
 
 iti /[^93]
 
