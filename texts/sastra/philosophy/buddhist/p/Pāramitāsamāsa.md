@@ -17,7 +17,7 @@ licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAli
 keywords:
   - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 english_title: Compendium of the Perfections
-summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's training through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
+summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's progress through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
 intro_updated: 2026-12-30
 ---
 

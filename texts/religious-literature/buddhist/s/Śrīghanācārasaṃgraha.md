@@ -17,7 +17,7 @@ licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAli
 keywords:
   - Sanskrit -- Religious Literature -- Buddhist
 english_title: Compendium of the Conduct of Novices
-summary: A Sanskrit verse manual in four chapters on the training and daily conduct of a Buddhist novice (śrāmaṇera), covering going for refuge, the ten training precepts, and etiquette toward senior bhikṣus.
+summary: A Sanskrit verse manual in four chapters on the conduct and daily discipline of a Buddhist novice (śrāmaṇera), covering going for refuge, the ten precepts, and etiquette toward senior bhikṣus.
 intro_updated: 2026-12-30
 ---
 
@@ -27,7 +27,7 @@ intro_updated: 2026-12-30
 
 ### Background
 
-The *Śrīghanācārasaṃgraha* ("Compendium of the Conduct of Novices") is a short Sanskrit verse manual of monastic discipline setting out the training rules and daily etiquette of a Buddhist novice (*śrāmaṇera*, glossed in the title as *śrīghana*). Rather than circulating in an independent verse manuscript tradition, its stanzas are preserved embedded inside Jayarakṣita's Sanskrit prose commentary, the *Sphuṭārthā Śrīghanācārasaṃgrahaṭīkā* ("Commentary of Clear Meaning").
+The *Śrīghanācārasaṃgraha* ("Compendium of the Conduct of Novices") is a short Sanskrit verse manual of monastic discipline setting out the precepts and daily etiquette of a Buddhist novice (*śrāmaṇera*, glossed in the title as *śrīghana*). Rather than circulating in an independent verse manuscript tradition, its stanzas are preserved embedded inside Jayarakṣita's Sanskrit prose commentary, the *Sphuṭārthā Śrīghanācārasaṃgrahaṭīkā* ("Commentary of Clear Meaning").
 
 In the opening verses of that commentary, Jayarakṣita states that he composed his explanation to help practitioners of slower wit remember the compendium by condensing material drawn from extensive sūtras, and throughout his glosses he quotes earlier Vinaya authorities such as Bhadanta Prajñāsiṃha, Bhadanta Parahitaghoṣa, and Bhadanta Dharmāvalokitamitra. In the fourth chapter, where the commentary sets out how a resident bhikṣu questions a visiting novice or bhikṣu about seniority and school (*nikāya*), Jayarakṣita supplies the sample answer "I am an Ārya Mahāsāṃghika" and lists the six divisions of the Mūlasāṃghikas, linking the manual to the Mahāsāṃghika Vinaya tradition.
 
@@ -35,8 +35,8 @@ In the opening verses of that commentary, Jayarakṣita states that he composed 
 
 Composed in *śloka* verses divided into four chapters (*adhyāya*)—the closing verse refers to the compilation as two hundred stanzas—the *Śrīghanācārasaṃgraha* has no narrative setting or dialogue. Each chapter colophon notes the restoration of the verses by Saṃghasena from the commentary.
 
-- **Homage and the status of a novice (chapters 1–2):** Chapter 1 opens with a single verse bowing to the Buddha who has given up all defilements and crossed the ocean of what is to be known, announcing a compilation of novice conduct. Chapter 2 defines a *śrāmaṇera* as one who has gone with confidence for refuge to the Buddha, Dharma, and Saṅgha, accepted the five training precepts, gone forth after the Conqueror, and abstained for life from ten things: killing, stealing, sexual intercourse, false speech, intoxicating drink, high and large beds, dancing and the like, garlands and perfumes, eating at the wrong time, and accepting gold and silver.
-- **The ten training rules (*śikṣāpada*, chapter 3):** Divided into ten numbered subsections, this main chapter frequently distinguishes grave breaches that destroy the novice's restraint (*saṃvaratyāga*) from lesser infractions (*duṣkṛta*):
+- **Homage and the status of a novice (chapters 1–2):** Chapter 1 opens with a single verse bowing to the Buddha who has given up all defilements and crossed the ocean of what is to be known, announcing a compilation of novice conduct. Chapter 2 defines a *śrāmaṇera* as one who has gone with confidence for refuge to the Buddha, Dharma, and Saṅgha, accepted the five precepts, gone forth after the Conqueror, and abstained for life from ten things: killing, stealing, sexual intercourse, false speech, intoxicating drink, high and large beds, dancing and the like, garlands and perfumes, eating at the wrong time, and accepting gold and silver.
+- **The ten precepts (*śikṣāpada*, chapter 3):** Divided into ten numbered subsections, this main chapter frequently distinguishes grave breaches that destroy the novice's restraint (*saṃvaratyāga*) from lesser infractions (*duṣkṛta*):
   1. *Abstaining from killing living beings:* Defines taking human life under five factors (effort, perception of a human, human being, intent to kill, and loss of life), forbids poison, abortifacients, and guiding others into danger, prohibits harming animals or eating meat or fish prepared specifically for oneself (known through seeing, hearing, or suspicion), and gives detailed rules for inspecting and straining water containing tiny visible creatures.
   2. *Abstaining from taking what is not given:* Defines theft under five factors (substantial property belonging to another, awareness of that, intent to steal, and removal from its place), and regulates community versus personal property, lost bowls and robes, customs duties, and ten kinds of monastic distributions.
   3. *Abstaining from sexual conduct:* Lists breaches of restraint and prohibits looking or listening with passion, touching or praising women, acting as a marriage go-between, or supplying breeding animals.
