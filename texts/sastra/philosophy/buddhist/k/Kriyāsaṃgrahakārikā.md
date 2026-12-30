@@ -1,6 +1,6 @@
 ---
 title: Kriyāsaṃgrahakārikā
-category: Buddhist Philosophy
+category: other/sciences
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Summary Verses on the Rites
 summary: Ten Sanskrit verses ascribed in their colophon to Nāgārjuna, listing in sequence the ritual and architectural stages from examining teacher and pupil to consecrating images and worshipping the assembly maṇḍala.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Kriyāsaṃgrahakārikā

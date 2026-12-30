@@ -1,6 +1,6 @@
 ---
 title: Sambandhaparīkṣā 1-25
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Examination of Relations
 summary: Dharmakīrti's twenty-five-verse philosophical treatise refuting the real existence of relations of every kind, including causality, conjunction, and inherence, and treating them as conceptual constructions.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Sambandhaparīkṣā 1-25

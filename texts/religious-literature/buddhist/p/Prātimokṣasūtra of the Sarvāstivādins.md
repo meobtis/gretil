@@ -1,6 +1,6 @@
 ---
 title: Prātimokṣasūtra of the Sarvāstivādins
-category: Buddhist Religious Literature
+category: vinaya/pratimoksa
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 十誦律 (Shisong lü)
     url: https://cbetaonline.dila.edu.tw/en/T1435_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Prātimokṣasūtra of the Sarvāstivādins

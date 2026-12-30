@@ -1,6 +1,6 @@
 ---
 title: Citralakṣaṇam (= NCit)
-category: Buddhist Religious Literature
+category: other/sciences
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Characteristics of Painting
 summary: A three-chapter Sanskrit verse treatise on painting, associated with Nagnajit, setting out the mythic origin of painting, the beginning of image worship, and the proportional measurements of human and divine figures.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Citralakṣaṇam (= NCit)

@@ -1,6 +1,6 @@
 ---
 title: Dramatic Fragments (buddhist)
-category: Poetry / Drama
+category: verse/kavya
 section: Poetry / Drama
 buddhist: false
 script: iast
@@ -18,6 +18,7 @@ keywords:
   - Sanskrit -- Poetry -- Drama
 summary: Surviving Sanskrit and Prakrit dramatic fragments from Central Asia, including parts of Aśvaghoṣa's nine-act Śāriputraprakaraṇa and two other plays featuring allegorical figures and a courtesan.
 intro_updated: 2026-12-30
+source_category: Poetry / Drama
 ---
 
 # Dramatic Fragments (buddhist)

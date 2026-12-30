@@ -1,6 +1,6 @@
 ---
 title: Dharmasaṃgraha
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 佛說法集名數經 (Foshuo faji mingshu jing)
     url: https://cbetaonline.dila.edu.tw/en/T0764_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Dharmasaṃgraha

@@ -1,6 +1,6 @@
 ---
 title: Mṛtyuvañcanopadeśatārāsādhana
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Tārā Sādhana from the Treatise on Cheating Death
 summary: A sixteen-verse ritual manual (sādhana) for averting death through preliminary worship, emptiness contemplation, self-generation as White Tārā, heart-wheel visualisation, and recitation of her ten-syllable mantra.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mṛtyuvañcanopadeśatārāsādhana

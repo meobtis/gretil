@@ -1,6 +1,6 @@
 ---
 title: Mañjuśrīnāmasaṃgīti
-category: Buddhist Religious Literature
+category: tantra/tantras
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: 聖妙吉祥真實名經
     url: https://cbetaonline.dila.edu.tw/en/T1190_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mañjuśrīnāmasaṃgīti

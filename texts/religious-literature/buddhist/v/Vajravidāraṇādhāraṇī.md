@@ -1,6 +1,6 @@
 ---
 title: Vajravidāraṇādhāraṇī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: རྡོ་རྗེ་རྣམ་པར་འཇོམས་པ་ཞེས་བྱ་བའི་གཟུངས།
     url: https://84000.co/translation/toh949
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vajravidāraṇādhāraṇī

@@ -1,6 +1,6 @@
 ---
 title: Nāgānanda
-category: Poetry / Drama
+category: verse/kavya
 section: Poetry / Drama
 buddhist: false
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Joy of the Serpents
 summary: A five-act Sanskrit play attributed to the seventh-century king Harṣa, opening with a benediction to the Buddha and presenting through its verses the vidyādhara prince Jīmūtavāhana's renunciation of kingship, marriage to Malayavatī, and self-sacrifice to Garuḍa to save the serpent Śaṅkhacūḍa.
 intro_updated: 2026-12-30
+source_category: Poetry / Drama
 ---
 
 # Nāgānanda

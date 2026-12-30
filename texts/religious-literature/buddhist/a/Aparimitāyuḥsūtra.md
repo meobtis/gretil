@@ -1,6 +1,6 @@
 ---
 title: Aparimitāyuḥsūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -35,6 +35,7 @@ parallels:
     title: ’Phags pa tshe dang ye shes dpag tu med pa zhes bya ba theg pa chen po’i mdo
     url: https://84000.co/translation/toh675
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Aparimitāyuḥsūtra

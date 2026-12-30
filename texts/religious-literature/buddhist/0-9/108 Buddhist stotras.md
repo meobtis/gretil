@@ -1,6 +1,6 @@
 ---
 title: 108 Buddhist stotras
-category: Buddhist Religious Literature
+category: verse/stotra-buddha
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: 108 Buddhist Hymns
 summary: An anthology of 108 Sanskrit Buddhist praise poems (stotra) dedicated to Buddhas, bodhisattvas, deities, and Buddhist teachings, spanning early devotional hymns, philosophical praises, and tantric litanies.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # 108 Buddhist stotras

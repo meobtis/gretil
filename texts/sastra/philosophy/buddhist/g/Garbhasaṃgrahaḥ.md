@@ -1,6 +1,6 @@
 ---
 title: Garbhasaṃgrahaḥ
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Compendium of the Essence
 summary: Fourteen Sanskrit verses attributed to Atiśa Dīpaṃkaraśrījñāna on dissatisfaction, dualistic apprehension, the mind of awakening (bodhicitta), the Mahāyāna path, and relying on a good friend.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Garbhasaṃgrahaḥ

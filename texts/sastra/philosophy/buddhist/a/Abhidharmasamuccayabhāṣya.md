@@ -1,6 +1,6 @@
 ---
 title: Abhidharmasamuccayabhāṣya
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Commentary on the Compendium of Abhidharma
 summary: A five-chapter Yogācāra commentary explaining Asaṅga's Abhidharmasamuccaya phrase by phrase across characteristics, truths, Dharma, attainment, and analytical discussion.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhidharmasamuccayabhāṣya

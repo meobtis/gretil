@@ -1,6 +1,6 @@
 ---
 title: Sāratama
-category: Buddhist Religious Literature
+category: sastra/prajnaparamita-sastra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: The Quintessential Commentary
 summary: Ratnākaraśānti's thirty-two-chapter Sanskrit commentary (pañjikā) on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra step by step through Maitreya's Abhisamayālaṃkāra and the Yogācāra three-nature framework.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sāratama

@@ -1,6 +1,6 @@
 ---
 title: Smaller Sukhāvatīvyūha
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -31,6 +31,7 @@ parallels:
     title: "'Phags pa bde ba can gyi bkod pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh115
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Smaller Sukhāvatīvyūha

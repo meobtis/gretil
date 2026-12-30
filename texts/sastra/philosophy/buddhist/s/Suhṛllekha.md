@@ -1,6 +1,6 @@
 ---
 title: Suhṛllekha
-category: Buddhist Philosophy
+category: sastra/lekha
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -33,6 +33,7 @@ parallels:
     title: 龍樹菩薩勸誡王頌 (Longshu pusa quanjie wang song)
     url: https://cbetaonline.dila.edu.tw/en/T1674_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Suhṛllekha

@@ -1,6 +1,6 @@
 ---
 title: Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: 觀所緣論釋 (Guan suoyuan lun shi)
     url: https://cbetaonline.dila.edu.tw/en/T1625_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti

@@ -1,6 +1,6 @@
 ---
 title: Buddhabalādhānaprātihāryavikurvāṇanirdeśasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: ʼphags pa sangs rgyas kyi stobs bskyed paʼi cho ʼphrul rnam par ʼphrul pa bstan pa zhes bya ba theg pa chen poʼi mdo
     url: https://84000.co/translation/toh186
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Buddhabalādhānaprātihāryavikurvāṇanirdeśasūtra

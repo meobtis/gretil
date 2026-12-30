@@ -1,6 +1,6 @@
 ---
 title: Bodhisattvaprātimokṣasūtra
-category: Buddhist Religious Literature
+category: vinaya/pratimoksa
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Bodhisattva Prātimokṣa Sūtra
 summary: A short ritual manual setting out the formal procedure for a layperson or renunciant to receive the three bodies of bodhisattva virtue, either from a qualified bodhisattva teacher or directly before an image of the Tathāgata.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Bodhisattvaprātimokṣasūtra

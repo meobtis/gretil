@@ -1,6 +1,6 @@
 ---
 title: Gaṇapatihṛdayadhāraṇī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: ’Phags pa tshogs kyi bdag po’i snying po
     url: https://84000.co/translation/toh665
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Gaṇapatihṛdayadhāraṇī

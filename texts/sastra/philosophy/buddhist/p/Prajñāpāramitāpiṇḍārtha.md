@@ -1,6 +1,6 @@
 ---
 title: Prajñāpāramitāpiṇḍārtha
-category: Buddhist Philosophy
+category: sastra/prajnaparamita-sastra
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 佛母般若波羅蜜多圓集要義論
     url: https://cbetaonline.dila.edu.tw/en/T1518_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Prajñāpāramitāpiṇḍārtha

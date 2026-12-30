@@ -1,6 +1,6 @@
 ---
 title: Daśabhūmikasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -44,6 +44,7 @@ parallels:
     title: ས་བཅུ་པ། (sa bcu pa)
     url: https://84000.co/translation/toh44-31
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Daśabhūmikasūtra

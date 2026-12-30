@@ -1,6 +1,6 @@
 ---
 title: Rāṣṭrapālasūtra
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: 佛說護國經 (Foshuo huguo jing)
     url: https://cbetaonline.dila.edu.tw/en/T0069_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Rāṣṭrapālasūtra

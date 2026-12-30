@@ -1,7 +1,7 @@
 ---
 title: Tattvajñānasaṃsiddhi
-category: Buddhist Philosophy
-section: Sastra / Philosophy / Buddhist
+category: tantra/tantra-commentary
+section: Yoginī tantra
 buddhist: true
 script: iast
 language: sa
@@ -21,6 +21,7 @@ keywords:
 english_title: Accomplishment of the Knowledge of Reality
 summary: A short Sanskrit tantric ritual manual attributed to Śūnyasamādhipāda setting out the external worship, subtle-body visualisation, disciple initiation, mantra extraction, and protective rites of the goddess Vajravārāhī.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Tattvajñānasaṃsiddhi

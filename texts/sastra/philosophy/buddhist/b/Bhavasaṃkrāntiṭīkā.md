@@ -1,6 +1,6 @@
 ---
 title: Bhavasaṃkrāntiṭīkā
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Commentary on the Passage Through Existences
 summary: A five-chapter commentary attributed to Maitreyanātha, restored into Sanskrit from Tibetan, on the nineteen-verse Bhavasaṅkrānti ascribed to Nāgārjuna, explaining how action and appearing again operate conventionally when nothing has intrinsic nature.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bhavasaṃkrāntiṭīkā

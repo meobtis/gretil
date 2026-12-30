@@ -1,6 +1,6 @@
 ---
 title: Mahāsāhasrapramardanī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: སྟོང་ཆེན་མོ་རབ་ཏུ་འཇོམས་པ་ཞེས་བྱ་བའི་མདོ།
     url: https://84000.co/translation/toh558
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahāsāhasrapramardanī

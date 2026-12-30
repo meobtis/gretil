@@ -1,6 +1,6 @@
 ---
 title: Catuḥstavasamāsārtha
-category: Buddhist Religious Literature
+category: sastra/madhyamaka
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Summarised Meaning of the Four Hymns
 summary: A fragmentary Sanskrit prose commentary by Amṛtākara on Nāgārjuna's Catuḥstava, explaining the Niraupamyastava, Acintyastava, and Paramārthastava in terms of the bodhisattva stages.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Catuḥstavasamāsārtha

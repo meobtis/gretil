@@ -1,6 +1,6 @@
 ---
 title: Sarvatathāgatādhiṣṭhānavyūhasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: "'phags pa de bzhin gshegs pa thams cad kyi byin gyi rlabs sems can la gzigs shing sangs rgyas kyi zhing gi bkod pa kun tu ston pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh98
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sarvatathāgatādhiṣṭhānavyūhasūtra

@@ -1,6 +1,6 @@
 ---
 title: Kṣaṇabhaṅgasiddhi vyatirekātmikā
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Proof of Momentariness
 summary: Ratnakīrti's eleventh-century philosophical treatise in two companion parts—one arguing by positive concomitance and the other by negative concomitance—defending the Buddhist inference that whatever exists is momentary.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Kṣaṇabhaṅgasiddhi vyatirekātmikā

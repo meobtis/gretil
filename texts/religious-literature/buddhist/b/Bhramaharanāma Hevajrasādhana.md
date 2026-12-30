@@ -1,6 +1,6 @@
 ---
 title: Bhramaharanāma Hevajrasādhana
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Hevajra Sādhana Called Dispeller of Delusion
 summary: A tantric visualisation manual by Ratnākaraśānti setting out the generation-stage practice of the eight-faced, sixteen-armed Hevajra in union with Nairātmyā, from preliminary protection and mind-only contemplation to the deity mandala, mantra repetition, and daily and nightly conduct.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Bhramaharanāma Hevajrasādhana

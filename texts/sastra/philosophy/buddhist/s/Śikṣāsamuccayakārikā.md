@@ -1,6 +1,6 @@
 ---
 title: Śikṣāsamuccayakārikā
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -18,6 +18,7 @@ keywords:
 english_title: Root Verses of the Compendium of Practice
 summary: The twenty-seven root verses of Śāntideva's Śikṣāsamuccaya, presenting the bodhisattva's progress as the protection, purification, and increase of bodily form, possessions, and merit so they can be given to all beings.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Śikṣāsamuccayakārikā

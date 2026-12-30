@@ -1,6 +1,6 @@
 ---
 title: Tattvasaṃgraha
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Compendium of Principles
 summary: Śāntarakṣita's eighth-century verse treatise of 3,646 verses across twenty-six chapters, examining and refuting rival Indian philosophical doctrines on causality, the self, language, valid knowledge, scripture, and omniscience.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Tattvasaṃgraha

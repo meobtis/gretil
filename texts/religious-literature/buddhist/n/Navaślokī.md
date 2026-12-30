@@ -1,6 +1,6 @@
 ---
 title: Navaślokī
-category: Buddhist Religious Literature
+category: sastra/prajnaparamita-sastra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 聖佛母般若波羅蜜多九頌精義論
     url: https://cbetaonline.dila.edu.tw/en/T1516_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Navaślokī

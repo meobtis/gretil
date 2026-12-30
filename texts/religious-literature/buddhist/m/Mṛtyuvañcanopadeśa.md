@@ -1,6 +1,6 @@
 ---
 title: Mṛtyuvañcanopadeśa
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Treatise on Cheating Death
 summary: A four-chapter verse treatise of 380 stanzas by Vāgīśvarakīrti detailing external and internal signs of approaching death and outer ritual and inner contemplative methods for lengthening life.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mṛtyuvañcanopadeśa

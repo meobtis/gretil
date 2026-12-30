@@ -1,7 +1,7 @@
 ---
 title: Tattvaratnāvaloka
-category: Buddhist Philosophy
-section: Sastra / Philosophy / Buddhist
+category: tantra/tantra-commentary
+section: Yogottara tantra
 buddhist: true
 script: iast
 language: sa
@@ -19,6 +19,7 @@ keywords:
 english_title: Light on the Jewel of Reality
 summary: A twenty-verse Sanskrit tantric treatise by Vāgīśvarakīrti surveying non-Buddhist, perfection-path, and mantra-path accounts of the ultimate goal in order to clarify the fourth consecration.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Tattvaratnāvaloka

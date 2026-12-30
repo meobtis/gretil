@@ -1,6 +1,6 @@
 ---
 title: Bodhisattvayogācāracatuḥśatakaṭīkā
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Commentary on the Four Hundred Verses on the Yogic Practice of a Bodhisattva
 summary: Candrakīrti's prose commentary on Āryadeva's sixteen-chapter Catuḥśataka, surviving partially in Sanskrit and explaining the dismantling of four everyday distortions and the refutation of non-Buddhist and Buddhist essentialist views.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bodhisattvayogācāracatuḥśatakaṭīkā

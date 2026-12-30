@@ -1,6 +1,6 @@
 ---
 title: Sāmānyadūṣaṇadikprasāritā
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Exposition of the Refutation of Universals
 summary: A short Sanskrit philosophical treatise by Paṇḍita Aśoka refuting real, permanent, pervasive universals (sāmānya) by undermining opponents' inferences and establishing the non-apprehension (anupalabdhi) of any universal alongside distinct particulars.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Sāmānyadūṣaṇadikprasāritā

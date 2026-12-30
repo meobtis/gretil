@@ -1,6 +1,6 @@
 ---
 title: Grahamātṛkādhāraṇī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: gza' rnams kyi yum zhes bya ba'i gzungs
     url: https://84000.co/translation/toh661
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Grahamātṛkādhāraṇī

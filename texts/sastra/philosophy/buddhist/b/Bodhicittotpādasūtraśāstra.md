@@ -1,6 +1,6 @@
 ---
 title: Bodhicittotpādasūtraśāstra
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 發菩提心經論 (Fa putixin jing lun)
     url: https://cbetaonline.dila.edu.tw/en/T1659_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bodhicittotpādasūtraśāstra

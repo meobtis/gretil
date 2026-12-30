@@ -1,6 +1,6 @@
 ---
 title: Svalpākṣarā prajñāpāramitā
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: Shes rab kyi pha rol tu phyin pa yi ge nyung ngu
     url: https://84000.co/translation/toh530
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Svalpākṣarā prajñāpāramitā

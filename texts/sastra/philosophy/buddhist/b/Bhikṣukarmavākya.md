@@ -1,6 +1,6 @@
 ---
 title: Bhikṣukarmavākya
-category: Buddhist Philosophy
+category: vinaya/pratimoksa
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 根本說一切有部百一羯磨 (Genbenshuoyiqieyoubu baiyijiemo, Yijing, 703 CE)
     url: https://cbetaonline.dila.edu.tw/en/T1453_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bhikṣukarmavākya

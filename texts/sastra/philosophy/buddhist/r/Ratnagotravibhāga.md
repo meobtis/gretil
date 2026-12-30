@@ -1,6 +1,6 @@
 ---
 title: Ratnagotravibhāga
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 究竟一乘寶性論 (Jiūjìng yīshèng bǎoxìng lùn)
     url: https://cbetaonline.dila.edu.tw/en/T1611_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Ratnagotravibhāga

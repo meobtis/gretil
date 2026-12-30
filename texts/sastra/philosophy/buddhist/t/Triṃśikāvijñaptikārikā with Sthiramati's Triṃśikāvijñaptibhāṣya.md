@@ -1,6 +1,6 @@
 ---
 title: Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Commentary on the Thirty Verses
 summary: A Sanskrit prose commentary attributed to Sthiramati that quotes and explains all thirty verses of Vasubandhu's Triṃśikāvijñaptikārikā word by word across the threefold transformation of consciousness, the three natures, and the revolving of the basis.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya

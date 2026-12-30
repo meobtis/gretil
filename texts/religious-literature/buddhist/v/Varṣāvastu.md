@@ -1,6 +1,6 @@
 ---
 title: Varṣāvastu
-category: Buddhist Religious Literature
+category: vinaya/vinayavastu
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: Dbyar gyi gzhi
     url: https://84000.co/translation/toh1-4
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Varṣāvastu

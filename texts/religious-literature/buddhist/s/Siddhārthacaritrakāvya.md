@@ -1,6 +1,6 @@
 ---
 title: Siddhārthacaritrakāvya
-category: Buddhist Religious Literature
+category: verse/kavya
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Crest-Jewel of Verses (The Deeds of Siddhārtha)
 summary: A Sanskrit court poem (mahākāvya) in ten cantos, ascribed to Buddhaghoṣa, recounting the life of Siddhārtha from life in Kapilavastu and descent from Tuṣita to his awakening beneath the tree.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Siddhārthacaritrakāvya

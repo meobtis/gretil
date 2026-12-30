@@ -1,6 +1,6 @@
 ---
 title: Mahāyānasūtrālaṃkāra
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 大乘莊嚴經論 (Dacheng zhuangyan jing lun)
     url: https://cbetaonline.dila.edu.tw/en/T1604_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Mahāyānasūtrālaṃkāra

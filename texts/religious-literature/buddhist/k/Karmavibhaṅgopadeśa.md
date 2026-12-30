@@ -1,6 +1,6 @@
 ---
 title: Karmavibhaṅgopadeśa
-category: Buddhist Religious Literature
+category: sastra/lekha
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Instruction on the Analysis of Actions
 summary: A prose-and-verse commentary accompanying the Karmavibhaṅga that defends offerings at a Tathāgata's stūpa on the grounds that the Buddha's true body is the Dharma, and critiques worship of non-Buddhist deities and Brahmanical creation accounts.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Karmavibhaṅgopadeśa

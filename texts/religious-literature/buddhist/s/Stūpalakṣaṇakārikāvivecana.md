@@ -1,6 +1,6 @@
 ---
 title: Stūpalakṣaṇakārikāvivecana
-category: Buddhist Religious Literature
+category: other/sciences
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Commentary on the Verses on the Characteristics of the Stūpa
 summary: A technical Sanskrit work on the design, proportions, and symbolism of the Buddhist stūpa, combining verses attributed to the Lokottaravāda teacher Bhadravyūha, a prose list of doctrinal correspondences, and a prose commentary.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Stūpalakṣaṇakārikāvivecana

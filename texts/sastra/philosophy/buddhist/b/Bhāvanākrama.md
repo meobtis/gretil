@@ -1,6 +1,6 @@
 ---
 title: Bhāvanākrama
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 廣釋菩提心論 (Guangshi putixin lun)
     url: https://cbetaonline.dila.edu.tw/en/T1664_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bhāvanākrama

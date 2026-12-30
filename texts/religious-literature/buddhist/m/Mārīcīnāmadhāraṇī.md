@@ -1,6 +1,6 @@
 ---
 title: Mārīcīnāmadhāraṇī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: འཕགས་པ་འོད་ཟེར་ཅན་གྱི་གཟུངས། ('Phags pa 'od zer can gyi gzungs)
     url: https://84000.co/translation/toh564
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mārīcīnāmadhāraṇī

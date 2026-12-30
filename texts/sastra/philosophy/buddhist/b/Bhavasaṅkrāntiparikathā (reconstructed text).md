@@ -1,6 +1,6 @@
 ---
 title: Bhavasaṅkrāntiparikathā (reconstructed text)
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 大乘破有論 (Dacheng poyou lun, Dānapāla)
     url: https://cbetaonline.dila.edu.tw/en/T1574_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bhavasaṅkrāntiparikathā (reconstructed text)

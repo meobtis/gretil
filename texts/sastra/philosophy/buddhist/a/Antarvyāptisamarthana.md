@@ -1,6 +1,6 @@
 ---
 title: Antarvyāptisamarthana
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Justification of Internal Pervasion
 summary: A short logical treatise by Ratnākaraśānti defending internal pervasion (antarvyāpti), using the Buddhist proof of momentariness from existence to argue that invariable concomitance can be established within the subject of inference without an external example.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Antarvyāptisamarthana

@@ -1,6 +1,6 @@
 ---
 title: Upāyahṛdaya (reconstructed text)
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 方便心論 (Fangbian xin lun, Kekaya & Tanyao, 472 CE)
     url: https://cbetaonline.dila.edu.tw/en/T1632_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Upāyahṛdaya (reconstructed text)

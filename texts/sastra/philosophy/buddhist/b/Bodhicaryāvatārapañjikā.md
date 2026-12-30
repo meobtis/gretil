@@ -1,6 +1,6 @@
 ---
 title: Bodhicaryāvatārapañjikā
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Commentary on the Difficult Points of the Bodhicaryāvatāra
 summary: Prajñākaramati's Sanskrit prose commentary explaining chapters 1 to 9 of Śāntideva's Bodhicaryāvatāra word by word alongside the root verses and extensive sūtra and śāstra quotations, followed by the uncommented verses of chapter 10.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bodhicaryāvatārapañjikā

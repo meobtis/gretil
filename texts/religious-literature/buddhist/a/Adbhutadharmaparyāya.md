@@ -1,6 +1,6 @@
 ---
 title: Adbhutadharmaparyāya
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: རྨད་དུ་བྱུང་བའི་ཆོས་ཀྱི་རྣམ་གྲངས།
     url: https://84000.co/translation/toh319
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Adbhutadharmaparyāya

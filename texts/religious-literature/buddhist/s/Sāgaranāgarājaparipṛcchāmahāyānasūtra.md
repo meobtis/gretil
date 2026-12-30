@@ -1,6 +1,6 @@
 ---
 title: Sāgaranāgarājaparipṛcchāmahāyānasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -27,6 +27,7 @@ parallels:
     title: "'Phags pa klu'i rgyal po rgya mtshos zhus pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh155
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sāgaranāgarājaparipṛcchāmahāyānasūtra

@@ -1,6 +1,6 @@
 ---
 title: Aṣṭādaśasāhasrikā Prajñāpāramitā, 55-82
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཁྲི་བརྒྱད་སྟོང་པ།
     url: https://84000.co/translation/toh10
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Aṣṭādaśasāhasrikā Prajñāpāramitā, 55-82

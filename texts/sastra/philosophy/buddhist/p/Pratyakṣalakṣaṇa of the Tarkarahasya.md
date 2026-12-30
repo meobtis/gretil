@@ -1,6 +1,6 @@
 ---
 title: Pratyakṣalakṣaṇa of the Tarkarahasya
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Secret of Reasoning
 summary: An incomplete treatise on Buddhist epistemology in prose and verse, covering the number and definition of valid means of knowledge, perception, the object and fruit of cognition, pervasion, and relations.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Pratyakṣalakṣaṇa of the Tarkarahasya

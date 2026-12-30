@@ -1,6 +1,6 @@
 ---
 title: Abhidharmadīpa with auto(?)-commentary Vibhāṣāprabhāvṛtti
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Lamp of Abhidharma with the Vibhāṣāprabhā Commentary
 summary: An eight-chapter Sanskrit Sarvāstivāda–Vaibhāṣika verse treatise together with its prose commentary, defending Kashmir Vaibhāṣika doctrine against Vasubandhu's Abhidharmakośabhāṣya, Sautrāntika and Dārṣṭāntika positions, and Mahāyāna critics.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhidharmadīpa with auto(?)-commentary Vibhāṣāprabhāvṛtti

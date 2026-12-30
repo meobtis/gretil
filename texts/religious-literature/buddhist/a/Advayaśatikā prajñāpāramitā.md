@@ -1,6 +1,6 @@
 ---
 title: Advayaśatikā prajñāpāramitā
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 佛說五十頌聖般若波羅蜜經 (Dānapāla, c. 1000 CE)
     url: https://cbetaonline.dila.edu.tw/en/T0248_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Advayaśatikā prajñāpāramitā

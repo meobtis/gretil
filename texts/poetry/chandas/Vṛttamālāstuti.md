@@ -1,6 +1,6 @@
 ---
 title: Vṛttamālāstuti
-category: Poetry / Chandas
+category: other/sciences
 section: Poetry / Chandas
 buddhist: false
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Praise in the Form of a Garland of Metres
 summary: A 154-verse hymn to Mañjuśrī by Jñānaśrīmitra that illustrates 150 Sanskrit metres by weaving each metre's name into the praise, accompanied by Śākyarakṣita's commentary.
 intro_updated: 2026-12-30
+source_category: Poetry / Chandas
 ---
 
 # Vṛttamālāstuti

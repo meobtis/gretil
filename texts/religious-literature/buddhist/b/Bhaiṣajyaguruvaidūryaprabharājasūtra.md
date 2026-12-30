@@ -1,6 +1,6 @@
 ---
 title: Bhaiṣajyaguruvaidūryaprabharājasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -40,6 +40,7 @@ parallels:
     title: འཕགས་པ་བཅོམ་ལྡན་འདས་སྨན་གྱི་བླ་བཻ་ཌུརྱའི་འོད་ཀྱི་སྨོན་ལམ་གྱི་ཁྱད་པར་རྒྱས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh504
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Bhaiṣajyaguruvaidūryaprabharājasūtra

@@ -1,6 +1,6 @@
 ---
 title: Viśvantarāvadāna
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: 六度集經・須大拏經 (Liu du ji jing, No. 14)
     url: https://cbetaonline.dila.edu.tw/en/T0152_002
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Viśvantarāvadāna

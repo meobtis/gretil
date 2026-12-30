@@ -1,6 +1,6 @@
 ---
 title: Hastavālaprakaraṇavṛtti
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 掌中論 (Zhǎngzhōng lùn)
     url: https://cbetaonline.dila.edu.tw/en/T1621_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Hastavālaprakaraṇavṛtti

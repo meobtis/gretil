@@ -1,6 +1,6 @@
 ---
 title: Bodhisattvabhūmi
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: 菩薩善戒經 (Pusa shanjie jing)
     url: https://cbetaonline.dila.edu.tw/en/T1582_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bodhisattvabhūmi

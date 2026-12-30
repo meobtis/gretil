@@ -1,6 +1,6 @@
 ---
 title: Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās attributed to Maitreyanātha
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -29,6 +29,7 @@ parallels:
     title: 辯中邊論 (Bian zhongbian lun)
     url: https://cbetaonline.dila.edu.tw/en/T1600_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās attributed to Maitreyanātha

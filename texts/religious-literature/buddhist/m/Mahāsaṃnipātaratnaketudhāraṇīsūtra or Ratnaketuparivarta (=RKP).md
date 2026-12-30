@@ -1,6 +1,6 @@
 ---
 title: Mahāsaṃnipātaratnaketudhāraṇīsūtra or Ratnaketuparivarta (=RKP)
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: འཕགས་པ་འདུས་པ་ཆེན་པོ་རིན་པོ་ཆེ་ཏོག་གི་གཟུངས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh138
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahāsaṃnipātaratnaketudhāraṇīsūtra or Ratnaketuparivarta (=RKP)

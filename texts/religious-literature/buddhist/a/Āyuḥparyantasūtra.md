@@ -1,6 +1,6 @@
 ---
 title: Āyuḥparyantasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: ཚེའི་མཐའི་མདོ།
     url: https://84000.co/translation/toh307
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Āyuḥparyantasūtra

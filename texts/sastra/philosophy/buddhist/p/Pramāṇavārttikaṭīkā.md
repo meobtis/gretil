@@ -1,6 +1,6 @@
 ---
 title: Pramāṇavārttikaṭīkā
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
   - Sanskrit -- Śāstra -- Philosophy -- Buddhist
 summary: Fragmentary Sanskrit remains (sections A to X) of Śākyabuddhi's sub-commentary on the first chapter of Dharmakīrti's Pramāṇavārttika and its autocommentary, addressing universals, exclusion, causality, and non-apprehension.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Pramāṇavārttikaṭīkā

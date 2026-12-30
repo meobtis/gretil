@@ -1,6 +1,6 @@
 ---
 title: Vādanyāya (Gokhale edition)
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Logic of Argumentation
 summary: Dharmakīrti's treatise on the rules of formal debate, arguing that a debater suffers defeat only by failing to state a valid proof or failing to expose a real fault in the opponent's argument.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Vādanyāya (Gokhale edition)

@@ -1,6 +1,6 @@
 ---
 title: Mahāvadānasūtra
-category: Buddhist Religious Literature
+category: sutra/buddha-life
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -48,6 +48,7 @@ parallels:
     title: 七佛父母姓字經
     url: https://cbetaonline.dila.edu.tw/en/T0004_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahāvadānasūtra

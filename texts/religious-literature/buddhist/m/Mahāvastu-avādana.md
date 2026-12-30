@@ -1,6 +1,6 @@
 ---
 title: Mahāvastu-avādana
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -40,6 +40,7 @@ parallels:
     title: Mahāvagga (Vinayapiṭaka)
     url: https://tipitaka2500.github.io/tipitaka/3V/1.html
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahāvastu-avādana

@@ -1,6 +1,6 @@
 ---
 title: Madhyamakaśālistambasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -44,6 +44,7 @@ parallels:
     title: "'Phags pa sā lu ljang pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh210
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Madhyamakaśālistambasūtra

@@ -1,6 +1,6 @@
 ---
 title: Dvāviṃśatyavadānakathā
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Account of the Twenty-Two Avadānas
 summary: A medieval Sanskrit prose-and-verse collection on the merit of giving and shrine worship, framed as the elder Upagupta recounting twenty-two discourses of the Buddha to King Aśoka, followed by additional giving stories and a closing sūtra.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Dvāviṃśatyavadānakathā

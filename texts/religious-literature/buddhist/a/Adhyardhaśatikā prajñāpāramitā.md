@@ -1,6 +1,6 @@
 ---
 title: Adhyardhaśatikā prajñāpāramitā
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -44,6 +44,7 @@ parallels:
     title: 佛說最上根本大樂金剛不空三昧大教王經
     url: https://cbetaonline.dila.edu.tw/en/T0244_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Adhyardhaśatikā prajñāpāramitā

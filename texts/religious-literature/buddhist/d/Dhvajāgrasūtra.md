@@ -1,6 +1,6 @@
 ---
 title: Dhvajāgrasūtra
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -44,6 +44,7 @@ parallels:
     title: མདོ་ཆེན་པོ་རྒྱལ་མཚན་དམ་པ་ཞེས་བྱ་བ།
     url: https://84000.co/translation/toh293
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Dhvajāgrasūtra

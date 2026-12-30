@@ -1,6 +1,6 @@
 ---
 title: Mahāpratisarāmahāvidyārājñī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: སོ་སོར་འབྲང་བ་ཆེན་མོ། (Mahāpratisarāvidyārājñī)
     url: https://84000.co/translation/toh561
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahāpratisarāmahāvidyārājñī

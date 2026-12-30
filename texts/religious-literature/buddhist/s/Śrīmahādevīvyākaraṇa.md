@@ -1,6 +1,6 @@
 ---
 title: Śrīmahādevīvyākaraṇa
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: "'phags pa lha mo chen mo dpal lung bstan pa"
     url: https://84000.co/translation/toh739
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śrīmahādevīvyākaraṇa

@@ -1,6 +1,6 @@
 ---
 title: Svayaṃbhupurāṇa
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Svayambhū Purāṇa
 summary: A ten-chapter Sanskrit chronicle of the Newar Buddhist tradition recounting the arising of the self-existent Svayambhū light in the Kathmandu Valley, the draining of its primordial lake by Mañjuśrī, and the sacred sites and royal legends of Nepal.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Svayaṃbhupurāṇa

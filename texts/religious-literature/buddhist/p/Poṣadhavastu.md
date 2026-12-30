@@ -1,6 +1,6 @@
 ---
 title: Poṣadhavastu
-category: Buddhist Religious Literature
+category: vinaya/vinayavastu
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: གསོ་སྦྱོང་གི་གཞི།
     url: https://84000.co/translation/toh1-2
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Poṣadhavastu

@@ -1,6 +1,6 @@
 ---
 title: Bodhisattvāvadānakalpalatā 93, Sumāgadhāvadāna
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: The Wish-Fulfilling Vine of Tales of the Bodhisattva
 summary: Kṣemendra's eleventh-century Sanskrit verse collection of Buddhist avadāna and jātaka tales in pallava chapters, covering past lives of the Buddha, episodes from his life, accounts of disciples and patrons, and verse teachings on gestation and contingent coarising.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Bodhisattvāvadānakalpalatā 93, Sumāgadhāvadāna

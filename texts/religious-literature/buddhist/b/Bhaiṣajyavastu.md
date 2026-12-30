@@ -1,6 +1,6 @@
 ---
 title: Bhaiṣajyavastu
-category: Buddhist Religious Literature
+category: vinaya/vinayavastu
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: Sman gyi gzhi
     url: https://84000.co/translation/toh1-6
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Bhaiṣajyavastu

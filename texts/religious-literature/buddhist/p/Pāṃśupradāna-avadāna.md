@@ -1,6 +1,6 @@
 ---
 title: Pāṃśupradāna-avadāna
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 阿育王經 (Āyùwáng jīng)
     url: https://cbetaonline.dila.edu.tw/en/T2043_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Pāṃśupradāna-avadāna

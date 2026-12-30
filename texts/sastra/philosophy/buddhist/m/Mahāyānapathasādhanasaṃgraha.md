@@ -1,6 +1,6 @@
 ---
 title: Mahāyānapathasādhanasaṃgraha
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Compendium of Accomplishing the Mahāyāna Path
 summary: A short Sanskrit treatise of ten verses, attributed to Atiśa (Dīpaṃkaraśrījñāna), outlining the sequential practice of the Mahāyāna path from taking refuge and upholding virtue to arousing bodhicitta, progressing in the six perfections, and reaching Buddhahood.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Mahāyānapathasādhanasaṃgraha

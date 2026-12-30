@@ -1,6 +1,6 @@
 ---
 title: Nyāyabinduprakaraṇakārikā
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Drop of Reasoning
 summary: Dharmakīrti's concise three-chapter prose treatise on Buddhist epistemology and logic, analysing valid cognition as perception and inference (for oneself and for others), logical reasons, fallacies, and refutation.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Nyāyabinduprakaraṇakārikā

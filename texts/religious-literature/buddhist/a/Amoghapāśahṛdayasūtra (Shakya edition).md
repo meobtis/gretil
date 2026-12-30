@@ -1,6 +1,6 @@
 ---
 title: Amoghapāśahṛdayasūtra (Shakya edition)
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: 佛說聖觀自在菩薩不空王祕密心陀羅尼經
     url: https://cbetaonline.dila.edu.tw/en/T1099_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Amoghapāśahṛdayasūtra (Shakya edition)

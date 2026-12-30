@@ -1,6 +1,6 @@
 ---
 title: Cittotpādasaṃvaravidhikrama
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Graded Ritual for Generating the Aspiration and Taking the Vow
 summary: A short Sanskrit ritual manual by Dīpaṃkaraśrījñāna (Atīśa) setting out the liturgy for generating the aspiration to awakening (bodhicitta) and receiving the bodhisattva vows.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Cittotpādasaṃvaravidhikrama

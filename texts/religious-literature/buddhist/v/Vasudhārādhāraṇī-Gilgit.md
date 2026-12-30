@@ -1,6 +1,6 @@
 ---
 title: Vasudhārādhāraṇī-Gilgit
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: Shèng chíshì tuōluóní jīng (聖持世陀羅尼經)
     url: https://cbetaonline.dila.edu.tw/en/T1165_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vasudhārādhāraṇī-Gilgit

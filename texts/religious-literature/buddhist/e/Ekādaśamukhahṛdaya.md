@@ -1,6 +1,6 @@
 ---
 title: Ekādaśamukhahṛdaya
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: 十一面觀自在菩薩心密言念誦儀軌經
     url: https://cbetaonline.dila.edu.tw/en/T1069_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Ekādaśamukhahṛdaya

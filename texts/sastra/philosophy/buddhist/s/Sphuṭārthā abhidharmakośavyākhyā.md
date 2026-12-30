@@ -1,6 +1,6 @@
 ---
 title: Sphuṭārthā abhidharmakośavyākhyā
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: "Clear Meaning: Commentary on the Abhidharmakośabhāṣya"
 summary: Yaśomitra's Sanskrit sub-commentary on Vasubandhu's Abhidharmakośabhāṣya, glossing the eight chapters of Abhidharma together with the refutation of a real person (pudgala) appended to the eighth chapter.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Sphuṭārthā abhidharmakośavyākhyā

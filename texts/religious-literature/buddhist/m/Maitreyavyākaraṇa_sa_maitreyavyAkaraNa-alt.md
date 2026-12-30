@@ -1,6 +1,6 @@
 ---
 title: Maitreyavyākaraṇa
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 佛說彌勒下生成佛經 (Foshuo Mile xiasheng chengfo jing)
     url: https://cbetaonline.dila.edu.tw/en/T0455_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Maitreyavyākaraṇa

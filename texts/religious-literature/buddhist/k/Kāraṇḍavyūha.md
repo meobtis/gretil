@@ -1,6 +1,6 @@
 ---
 title: Kāraṇḍavyūha
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: འཕགས་པ་ཟ་མ་ཏོག་བཀོད་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh116
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Kāraṇḍavyūha

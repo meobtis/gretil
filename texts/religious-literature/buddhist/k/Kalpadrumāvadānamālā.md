@@ -1,6 +1,6 @@
 ---
 title: Kalpadrumāvadānamālā
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Wish-Fulfilling Tree Garland of Legends
 summary: A Sanskrit verse garland of Buddhist legends (avadāna) framed as a dialogue between King Aśoka and the elder Upagupta; this section presents the 486-verse Subhūtyavadāna on Subhūti's anger, ordination, teaching of goodwill to nāgas and garuḍas, and past deeds.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Kalpadrumāvadānamālā

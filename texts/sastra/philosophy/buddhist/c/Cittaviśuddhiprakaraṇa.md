@@ -1,7 +1,7 @@
 ---
 title: Cittaviśuddhiprakaraṇa
-category: Buddhist Philosophy
-section: Sastra / Philosophy / Buddhist
+category: tantra/tantra-commentary
+section: Yogottara tantra
 buddhist: true
 script: iast
 language: sa
@@ -20,6 +20,7 @@ keywords:
 english_title: Treatise on the Purification of the Mind
 summary: A short Sanskrit verse treatise attributed to the later tantric Āryadeva, combining Mahāyāna teachings on mind, intention, and emptiness with Vajrayāna deity yoga and a critique of external purification rites and caste.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Cittaviśuddhiprakaraṇa

@@ -1,6 +1,6 @@
 ---
 title: Kāśyapaparivartasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: 佛說大迦葉問大寶積正法經
     url: https://cbetaonline.dila.edu.tw/en/T0352_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Kāśyapaparivartasūtra

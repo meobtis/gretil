@@ -1,6 +1,6 @@
 ---
 title: Buddhist stotras
-category: Buddhist Religious Literature
+category: verse/stotra-buddha
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -18,6 +18,7 @@ keywords:
   - Sanskrit -- Religious Literature -- Buddhist
 summary: A modern grouping of Sanskrit Buddhist hymns of praise and short didactic poems, including Mātṛceṭa's Anaparāddhastotra, the Praṇāmastava, Sattvārādhanastava, Munayastava, Rāhulastava, Saṅghastotrastava, Udgatastotra, Brāhmaṇakṛtastava, and Vasantatilakāstava.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Buddhist stotras

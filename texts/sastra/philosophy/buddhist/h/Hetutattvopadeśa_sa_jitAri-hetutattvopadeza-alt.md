@@ -1,6 +1,6 @@
 ---
 title: Hetutattvopadeśa
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Instruction on the True Nature of a Reason
 summary: A concise manual of Buddhist logic by Jitāri setting out proof, refutation, the three marks of a valid reason, direct perception, inference, and their fallacious counterparts.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Hetutattvopadeśa

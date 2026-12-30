@@ -1,6 +1,6 @@
 ---
 title: Abhidharmadīpa
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Lamp of Abhidharma
 summary: The verse text (kārikā) of the Abhidharmadīpa, comprising 597 verses across eight chapters of Sarvāstivāda–Vaibhāṣika Abhidharma doctrine, with shorter recensions ending at verse 383 in Chapter 5.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhidharmadīpa

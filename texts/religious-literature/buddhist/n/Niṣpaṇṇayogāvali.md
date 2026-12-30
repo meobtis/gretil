@@ -1,6 +1,6 @@
 ---
 title: Niṣpaṇṇayogāvali
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Garland of Completed Yogas
 summary: The opening section and nineteen-deity Mañjuvajra maṇḍala from Abhayākaragupta's manual of Vajrayāna maṇḍalas, defining completed yoga and detailing the deities' arrangement, emblems, seed syllables, and protective circle.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Niṣpaṇṇayogāvali

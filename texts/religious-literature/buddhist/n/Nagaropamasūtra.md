@@ -1,6 +1,6 @@
 ---
 title: Nagaropamasūtra
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -48,6 +48,7 @@ parallels:
     title: 佛說舊城喻經
     url: https://cbetaonline.dila.edu.tw/en/T0715_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Nagaropamasūtra

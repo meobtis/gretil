@@ -1,6 +1,6 @@
 ---
 title: Mahādaṇḍadhāraṇīśītavatī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 大寒林聖難拏陀羅尼經 (Dahanlin shengnanna tuoluoni jing)
     url: https://cbetaonline.dila.edu.tw/en/T1392_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahādaṇḍadhāraṇīśītavatī

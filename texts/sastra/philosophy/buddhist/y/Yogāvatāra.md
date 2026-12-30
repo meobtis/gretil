@@ -1,6 +1,6 @@
 ---
 title: Yogāvatāra
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Entry into Yoga
 summary: A nine-verse treatise on contemplative practice attributed to Dignāga, opening with homage to Tārā and outlining contemplation from a mind-only perspective through non-apprehension to the perfection of wisdom and action for beings.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Yogāvatāra

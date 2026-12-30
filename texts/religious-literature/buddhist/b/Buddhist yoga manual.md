@@ -1,6 +1,6 @@
 ---
 title: Buddhist yoga manual
-category: Buddhist Religious Literature
+category: sastra/lekha
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -18,6 +18,7 @@ keywords:
   - Sanskrit -- Religious Literature -- Buddhist
 summary: A fragmentary visualisation manual on breath awareness, the six components, the five collections, the twelve sense bases, contingent coarising, goodwill, compassion, empathetic joy, equanimity, and recollection of the Buddha, Dharma, Saṅgha, virtue, and devas.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Buddhist yoga manual

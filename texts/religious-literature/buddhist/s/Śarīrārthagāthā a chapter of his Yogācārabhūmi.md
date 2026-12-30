@@ -1,6 +1,6 @@
 ---
 title: Śarīrārthagāthā a chapter of his Yogācārabhūmi
-category: Buddhist Religious Literature
+category: sastra/yogacara
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 瑜伽師地論 (Yuqieshidi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1579_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śarīrārthagāthā a chapter of his Yogācārabhūmi

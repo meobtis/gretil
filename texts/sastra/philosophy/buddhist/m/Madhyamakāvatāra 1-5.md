@@ -1,6 +1,6 @@
 ---
 title: Madhyamakāvatāra 1-5
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -18,6 +18,7 @@ keywords:
 english_title: Commentary on the Entry into the Middle Way
 summary: Candrakīrti's prose auto-commentary on his own Madhyamakāvatāra; the text here covers the first five chapters on the bodhisattva grounds from Pramuditā to Sudurjayā.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Madhyamakāvatāra 1-5

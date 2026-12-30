@@ -1,6 +1,6 @@
 ---
 title: Śārdūlakarṇāvadāna [= Avadāna 33 of the Divyāvadāna]
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: sTag rna'i rtogs pa brjod pa
     url: https://84000.co/translation/toh358
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śārdūlakarṇāvadāna [= Avadāna 33 of the Divyāvadāna]

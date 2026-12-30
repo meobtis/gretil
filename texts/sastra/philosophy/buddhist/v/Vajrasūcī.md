@@ -1,6 +1,6 @@
 ---
 title: Vajrasūcī
-category: Buddhist Philosophy
+category: sastra/lekha
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 金剛針論
     url: https://cbetaonline.dila.edu.tw/en/T1642_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Vajrasūcī

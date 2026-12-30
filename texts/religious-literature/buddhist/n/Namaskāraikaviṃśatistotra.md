@@ -1,7 +1,7 @@
 ---
 title: Namaskāraikaviṃśatistotra
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: verse/stotra-deity
+section: Āryatārā
 buddhist: true
 script: iast
 language: sa
@@ -36,6 +36,7 @@ parallels:
     title: དེ་བཞིན་གཤེགས་པ་ཐམས་ཅད་ཀྱི་ཡུམ་སྒྲོལ་མ་ལས་སྣ་ཚོགས་འབྱུང་བ་ཞེས་བྱ་བའི་རྒྱུད།
     url: https://84000.co/translation/toh726
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Namaskāraikaviṃśatistotra

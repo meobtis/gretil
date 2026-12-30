@@ -1,6 +1,6 @@
 ---
 title: Bhikṣuṇīvinaya
-category: Buddhist Religious Literature
+category: vinaya/vinaya-other
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: "摩訶僧祇律 · 比丘尼戒法 (Mohe sengqi lü: Biqiuni jiefa)"
     url: https://cbetaonline.dila.edu.tw/en/T1425_036
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Bhikṣuṇīvinaya

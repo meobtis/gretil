@@ -1,6 +1,6 @@
 ---
 title: Śālistambakamahāyānasūtraṭīkā
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Commentary on the Mahāyāna Rice Seedling Sūtra
 summary: A four-chapter prose commentary, ascribed to Nāgārjuna, explaining the seventy verses of the Śālistambakakārikā word by word alongside passages of the Śālistamba Sūtra on contingent coarising.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Śālistambakamahāyānasūtraṭīkā

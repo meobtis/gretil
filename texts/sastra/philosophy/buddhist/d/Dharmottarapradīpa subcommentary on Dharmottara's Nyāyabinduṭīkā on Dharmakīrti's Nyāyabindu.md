@@ -1,6 +1,6 @@
 ---
 title: Dharmottarapradīpa subcommentary on Dharmottara's Nyāyabinduṭīkā on Dharmakīrti's Nyāyabindu
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Lamp on Dharmottara
 summary: A Sanskrit subcommentary by Durvekamiśra on Dharmottara's Nyāyabinduṭīkā, itself a commentary on Dharmakīrti's short treatise on perception and inference, the Nyāyabindu.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Dharmottarapradīpa subcommentary on Dharmottara's Nyāyabinduṭīkā on Dharmakīrti's Nyāyabindu

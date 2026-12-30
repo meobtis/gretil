@@ -1,6 +1,6 @@
 ---
 title: Pārivāsikavastu
-category: Buddhist Religious Literature
+category: vinaya/vinayavastu
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: Samuccayakkhandhaka
     url: https://tipitaka2500.github.io/tipitaka/4V/3.html
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Pārivāsikavastu

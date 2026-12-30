@@ -1,6 +1,6 @@
 ---
 title: Abhidharmasamuccaya
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 大乘阿毘達磨集論 (Dasheng apidamo ji lun)
     url: https://cbetaonline.dila.edu.tw/en/T1605_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhidharmasamuccaya

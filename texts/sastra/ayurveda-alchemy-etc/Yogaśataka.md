@@ -1,6 +1,6 @@
 ---
 title: Yogaśataka
-category: Sastra / Ayurveda, alchemy etc.
+category: other/sciences
 section: Sastra / Ayurveda, alchemy etc.
 buddhist: false
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Hundred Formulas
 summary: A 110-verse Āyurvedic handbook of medical formulas attributed to Nāgārjuna, arranged across the branches of healing together with humoral diagnostics and seasonal regimens.
 intro_updated: 2026-12-30
+source_category: Sastra / Ayurveda, alchemy etc.
 ---
 
 # Yogaśataka

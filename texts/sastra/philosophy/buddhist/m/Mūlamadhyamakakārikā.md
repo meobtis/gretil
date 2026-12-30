@@ -1,6 +1,6 @@
 ---
 title: Mūlamadhyamakakārikā
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: 大乘中觀釋論
     url: https://cbetaonline.dila.edu.tw/en/T1567_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Mūlamadhyamakakārikā

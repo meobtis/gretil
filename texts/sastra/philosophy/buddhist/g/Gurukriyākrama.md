@@ -1,6 +1,6 @@
 ---
 title: Gurukriyākrama
-category: Buddhist Philosophy
+category: tantra/sadhana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Sequence of the Teacher's Actions
 summary: A short prose manual attributed to Atiśa (Dīpaṃkaraśrījñāna) setting out how a qualified teacher prepares a disciple, leads the sevenfold offering and arousal of the awakening mind, and instructs the disciple in bodhisattva conduct and progress.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Gurukriyākrama

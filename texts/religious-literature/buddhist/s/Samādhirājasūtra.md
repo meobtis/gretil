@@ -1,6 +1,6 @@
 ---
 title: Samādhirājasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: "'Phags pa chos thams cad kyi rang bzhin mnyam pa nyid rnam par spros pa ting nge 'dzin gyi rgyal po zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh127
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Samādhirājasūtra

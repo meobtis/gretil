@@ -1,6 +1,6 @@
 ---
 title: Saṃghāṭasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 佛說大集會正法經
     url: https://cbetaonline.dila.edu.tw/en/T0424_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Saṃghāṭasūtra

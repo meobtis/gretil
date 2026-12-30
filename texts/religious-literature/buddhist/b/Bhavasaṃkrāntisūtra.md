@@ -1,6 +1,6 @@
 ---
 title: Bhavasaṃkrāntisūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: ’Phags pa srid pa ’pho ba zhes bya ba theg pa chen po’i mdo
     url: https://84000.co/translation/toh226
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Bhavasaṃkrāntisūtra

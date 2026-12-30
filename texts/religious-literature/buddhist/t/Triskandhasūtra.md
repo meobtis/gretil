@@ -1,6 +1,6 @@
 ---
 title: Triskandhasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: ’Dul ba rnam par gtan la dbab pa nye bar ’khor gyis zhus pa (Vinayaviniścayopāliparipṛcchā)
     url: https://84000.co/translation/toh68
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Triskandhasūtra

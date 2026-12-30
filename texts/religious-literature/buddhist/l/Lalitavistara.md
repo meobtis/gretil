@@ -1,6 +1,6 @@
 ---
 title: Lalitavistara
-category: Buddhist Religious Literature
+category: sutra/buddha-life
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: རྒྱ་ཆེར་རོལ་པ། (Rgya cher rol pa)
     url: https://84000.co/translation/toh95
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Lalitavistara

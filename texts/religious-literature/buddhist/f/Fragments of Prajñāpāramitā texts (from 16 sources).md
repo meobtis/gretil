@@ -1,6 +1,6 @@
 ---
 title: Fragments of Prajñāpāramitā texts (from 16 sources)
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Fragments of Prajñāpāramitā Texts
 summary: A modern compilation of Sanskrit fragments from Central Asia representing several Perfection of Wisdom scriptures—chiefly the Eighteen-Thousand-Line, Twenty-Five-Thousand-Line, and Eight-Thousand-Line versions—alongside the Heart Sūtra and the Prajñāpāramitāstotra.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Fragments of Prajñāpāramitā texts (from 16 sources)

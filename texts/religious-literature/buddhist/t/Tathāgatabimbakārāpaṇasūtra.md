@@ -1,6 +1,6 @@
 ---
 title: Tathāgatabimbakārāpaṇasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Discourse on Having Images of the Tathāgata Made
 summary: A fragmentary discourse on the merit of commissioning, bathing, and honouring images of the Buddha, told through the past life of Prince Suvarṇaprabha and concluding with his going forth and attainment of arhatship.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Tathāgatabimbakārāpaṇasūtra

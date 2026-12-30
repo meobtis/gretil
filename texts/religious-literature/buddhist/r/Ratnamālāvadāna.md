@@ -1,6 +1,6 @@
 ---
 title: Ratnamālāvadāna
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: A Garland of Precious Gems
 summary: A Sanskrit verse collection of thirty-eight avadāna tales, framed as King Aśoka questioning the elder Upagupta on the fruits of action and Mahāyāna practice, closing with the observance of Vasudhārā.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Ratnamālāvadāna

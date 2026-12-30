@@ -1,6 +1,6 @@
 ---
 title: Abhisamācārikadharma
-category: Buddhist Religious Literature
+category: vinaya/vinaya-other
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -23,6 +23,7 @@ parallels:
     title: "摩訶僧祇律 · 威儀法 (Mohe sengqi lü: Weiyi fa)"
     url: https://cbetaonline.dila.edu.tw/en/T1425_034
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Abhisamācārikadharma

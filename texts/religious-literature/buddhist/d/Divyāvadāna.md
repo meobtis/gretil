@@ -1,6 +1,6 @@
 ---
 title: Divyāvadāna
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Divine Stories
 summary: A Sanskrit anthology of thirty-eight avadāna narratives, many drawn from the Mūlasarvāstivāda Vinaya, illustrating how past-life actions ripen into present fortunes and misfortunes.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Divyāvadāna

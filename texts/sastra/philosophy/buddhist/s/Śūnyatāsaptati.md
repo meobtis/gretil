@@ -1,6 +1,6 @@
 ---
 title: Śūnyatāsaptati
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Seventy Verses on Emptiness
 summary: A verse treatise in seventy-three stanzas attributed to Nāgārjuna arguing that all phenomena—arising, the twelve links of contingent coarising, extinguishment, action and its result, form, and the sense bases—are empty of intrinsic nature and exist only conventionally in dependence on causes.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Śūnyatāsaptati

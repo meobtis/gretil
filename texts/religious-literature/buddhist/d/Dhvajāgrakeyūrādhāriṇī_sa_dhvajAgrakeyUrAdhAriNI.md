@@ -1,6 +1,6 @@
 ---
 title: Dhvajāgrakeyūrādhāriṇī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -31,6 +31,7 @@ parallels:
     title: རྒྱལ་མཚན་རྩེ་མོའི་དཔུང་རྒྱན་གྱི་གཟུངས།
     url: https://84000.co/translation/toh612
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Dhvajāgrakeyūrādhāriṇī

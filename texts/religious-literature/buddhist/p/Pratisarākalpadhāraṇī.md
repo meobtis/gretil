@@ -1,6 +1,6 @@
 ---
 title: Pratisarākalpadhāraṇī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Ritual Dhāraṇī of Pratisarā
 summary: A short Sanskrit dhāraṇī presented as a vidyādhara ritual procedure, opening with homage to the Three Jewels and Śākyamuni and invoking the multi-armed goddess Pratisarā through mantras and epithets for protection against enemies, spirits, illness, and karmic obstacles.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Pratisarākalpadhāraṇī

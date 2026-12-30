@@ -1,6 +1,6 @@
 ---
 title: Śatasāhasrikā Prajñāpāramitā, Part I
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 大般若波羅蜜多經（初會）
     url: https://cbetaonline.dila.edu.tw/en/T0220_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śatasāhasrikā Prajñāpāramitā, Part I

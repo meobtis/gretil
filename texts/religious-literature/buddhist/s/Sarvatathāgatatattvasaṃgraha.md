@@ -1,7 +1,7 @@
 ---
 title: Sarvatathāgatatattvasaṃgraha
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: tantra/tantras
+section: Yoga tantra
 buddhist: true
 script: iast
 language: sa
@@ -32,6 +32,7 @@ parallels:
     title: 佛說一切如來真實攝大乘現證三昧大教王經 (Foshuo yiqie rulai zhenshi she dasheng xianzheng sanmei dajiaowang jing)
     url: https://cbetaonline.dila.edu.tw/en/T0882_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sarvatathāgatatattvasaṃgraha

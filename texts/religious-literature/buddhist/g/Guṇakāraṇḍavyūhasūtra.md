@@ -1,6 +1,6 @@
 ---
 title: Guṇakāraṇḍavyūhasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -18,6 +18,7 @@ keywords:
   - Sanskrit -- Religious Literature -- Buddhist
 summary: A twenty-chapter Nepalese verse sūtra in which Upagupta recounts to King Aśoka how the Buddha Śākyamuni, questioned by Sarvanīvaraṇaviṣkambhin, taught the qualities and deeds of the bodhisattva Avalokiteśvara (Lokeśvara).
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Guṇakāraṇḍavyūhasūtra

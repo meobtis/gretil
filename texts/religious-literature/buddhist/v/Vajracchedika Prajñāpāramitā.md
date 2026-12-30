@@ -1,6 +1,6 @@
 ---
 title: Vajracchedika Prajñāpāramitā
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -45,6 +45,7 @@ parallels:
     title: 佛說能斷金剛般若波羅蜜多經 (Yijing, 703 CE)
     url: https://cbetaonline.dila.edu.tw/en/T0239_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vajracchedika Prajñāpāramitā

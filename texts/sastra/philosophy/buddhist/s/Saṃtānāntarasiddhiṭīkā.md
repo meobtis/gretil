@@ -1,6 +1,6 @@
 ---
 title: Saṃtānāntarasiddhiṭīkā
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Commentary on the Proof of Other Mindstreams
 summary: Vinītadeva's word-by-word commentary on Dharmakīrti's Saṃtānāntarasiddhi, explaining the treatise's purpose and arguments against external-object realists and concluding with the four knowledges of a tathāgata.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Saṃtānāntarasiddhiṭīkā

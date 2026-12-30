@@ -1,6 +1,6 @@
 ---
 title: Saṅghabhedavastu
-category: Buddhist Religious Literature
+category: vinaya/vinayavastu
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     ref: T 1450
     title: 根本說一切有部毘奈耶破僧事 (Genben Shuoyiqieyoubu pinaiye poseng shi)
     url: https://cbetaonline.dila.edu.tw/en/T1450_001
+source_category: Buddhist Religious Literature
 ---
 
 # Saṅghabhedavastu

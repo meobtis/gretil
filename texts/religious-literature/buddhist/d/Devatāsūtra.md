@@ -1,6 +1,6 @@
 ---
 title: Devatāsūtra
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: ལྷའི་མདོ།
     url: https://84000.co/translation/toh329
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Devatāsūtra

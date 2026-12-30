@@ -1,6 +1,6 @@
 ---
 title: Arthaviniścayasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -32,6 +32,7 @@ parallels:
     title: "'phags pa don rnam par nges pa zhes bya ba'i chos kyi rnam grangs"
     url: https://84000.co/translation/toh317
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Arthaviniścayasūtra

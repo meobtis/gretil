@@ -1,6 +1,6 @@
 ---
 title: Piṇḍīkrama (transmitted as the first krama of Nāgārjuna's Pañcakrama)
-category: Buddhist Philosophy
+category: tantra/sadhana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: The Condensed Ritual Sequence
 summary: A Sanskrit verse sādhana of 226 stanzas for the Guhyasamāja tantra, attributed to Nāgārjuna, setting out protective kīla rituals, the thirty-two-deity maṇḍala, body-maṇḍala consecration, subtle yoga, and inner offering.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Piṇḍīkrama (transmitted as the first krama of Nāgārjuna's Pañcakrama)

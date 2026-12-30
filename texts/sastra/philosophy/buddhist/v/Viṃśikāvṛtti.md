@@ -1,6 +1,6 @@
 ---
 title: Viṃśikāvṛtti
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -31,6 +31,7 @@ parallels:
     title: 唯識二十論 (Weishi ershi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1590_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Viṃśikāvṛtti

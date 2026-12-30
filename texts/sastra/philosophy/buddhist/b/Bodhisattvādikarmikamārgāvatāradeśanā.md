@@ -1,6 +1,6 @@
 ---
 title: Bodhisattvādikarmikamārgāvatāradeśanā
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Instruction on Entering the Path for a Beginner Bodhisattva
 summary: A short treatise attributed to Atīśa Dīpaṃkaraśrījñāna that outlines the daily routine, preliminary observances, mental cultivation, and mealtime discipline of a beginner bodhisattva.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bodhisattvādikarmikamārgāvatāradeśanā

@@ -1,6 +1,6 @@
 ---
 title: Vinayasūtra
-category: Buddhist Religious Literature
+category: vinaya/vinaya-other
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Aphorisms on the Vinaya
 summary: Guṇaprabha's digest of Mūlasarvāstivāda monastic discipline in concise Sanskrit aphorisms across seventeen sections, followed by summary verses on Vinaya procedures.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vinayasūtra

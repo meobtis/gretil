@@ -1,6 +1,6 @@
 ---
 title: Hayagrīvavidyā
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Protective Spell of Hayagrīva
 summary: A short protective dhāraṇī and ritual manual centred on the horse-necked deity Hayagrīva as spoken by Avalokiteśvara, preserved in two versions containing mantra invocations against poisons, harmful spirits, and hostile spells along with instructions for protective rites.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Hayagrīvavidyā

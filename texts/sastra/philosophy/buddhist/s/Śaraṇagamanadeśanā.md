@@ -1,6 +1,6 @@
 ---
 title: Śaraṇagamanadeśanā
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Teaching on Going for Refuge
 summary: A short prose treatise with embedded verses attributed to Dīpaṃkaraśrījñāna (Atīśa) that sets out taking refuge in the Buddha, Dharma, and Saṃgha under fifteen headings, contrasting Mahāyāna and Hīnayāna approaches and closing with the benefits of refuge.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Śaraṇagamanadeśanā

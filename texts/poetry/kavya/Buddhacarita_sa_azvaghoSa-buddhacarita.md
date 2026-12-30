@@ -1,6 +1,6 @@
 ---
 title: Buddhacarita
-category: Poetry / Kavya
+category: verse/kavya
 section: Poetry / Kavya
 buddhist: false
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 佛所行讚 (Fo suoxing zan)
     url: https://cbetaonline.dila.edu.tw/en/T0192_001
 intro_updated: 2026-12-30
+source_category: Poetry / Kavya
 ---
 
 # Buddhacarita

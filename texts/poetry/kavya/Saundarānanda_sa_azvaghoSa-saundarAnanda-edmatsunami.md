@@ -1,6 +1,6 @@
 ---
 title: Saundarānanda
-category: Poetry / Kavya
+category: verse/kavya
 section: Poetry / Kavya
 buddhist: false
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: Nandasutta
     url: https://tipitaka2500.github.io/tipitaka/18Ud/3/3.2.html
 intro_updated: 2026-12-30
+source_category: Poetry / Kavya
 ---
 
 # Saundarānanda

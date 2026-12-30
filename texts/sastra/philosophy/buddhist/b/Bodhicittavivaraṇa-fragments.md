@@ -1,6 +1,6 @@
 ---
 title: Bodhicittavivaraṇa-fragments
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 菩提心離相論 (Putixin lixiang lun)
     url: https://cbetaonline.dila.edu.tw/en/T1661_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bodhicittavivaraṇa-fragments

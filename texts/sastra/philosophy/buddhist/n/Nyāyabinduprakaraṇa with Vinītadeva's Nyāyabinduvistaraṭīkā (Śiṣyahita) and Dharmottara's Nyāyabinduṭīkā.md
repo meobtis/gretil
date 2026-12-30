@@ -1,6 +1,6 @@
 ---
 title: Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Commentary on the Drop of Reasoning
 summary: Dharmakīrti's three-chapter Nyāyabindu accompanied sentence by sentence by Vinītadeva's commentary (Śiṣyahitā, reconstructed into Sanskrit from Tibetan), Dharmottara's Nyāyabinduṭīkā, and an anonymous sub-commentary (ṭippaṇī) on Dharmottara.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā

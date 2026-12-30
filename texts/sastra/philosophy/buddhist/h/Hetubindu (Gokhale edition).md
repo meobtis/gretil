@@ -1,6 +1,6 @@
 ---
 title: Hetubindu (Gokhale edition)
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Drop of Logical Reasons
 summary: Dharmakīrti's short treatise on pure logic, defining the three-featured logical reason, its three valid forms, and the nature of invariable connection.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Hetubindu (Gokhale edition)

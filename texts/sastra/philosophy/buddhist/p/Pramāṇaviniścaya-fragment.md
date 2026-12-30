@@ -1,6 +1,6 @@
 ---
 title: Pramāṇaviniścaya-fragment
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Ascertainment of Valid Knowledge
 summary: A single-folio Sanskrit fragment of Dharmakīrti's Pramāṇaviniścaya examining double negation, scriptural versus inferential proof, and whether a self can be inferred from vital breaths.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Pramāṇaviniścaya-fragment

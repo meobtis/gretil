@@ -1,6 +1,6 @@
 ---
 title: Vajracchedikāṭīkā
-category: Buddhist Religious Literature
+category: sastra/prajnaparamita-sastra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -21,6 +21,7 @@ keywords:
 english_title: Extensive Commentary on the Diamond Cutter Sūtra
 summary: Kamalaśīla's extensive commentary on the Vajracchedikā Prajñāpāramitā Sūtra, interpreting the sūtra from a Madhyamaka standpoint across five topical heads and eighteen bodhisattva standing-points.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vajracchedikāṭīkā

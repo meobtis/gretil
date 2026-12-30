@@ -1,6 +1,6 @@
 ---
 title: Vidyāsthānopamasūtra
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Discourse on the Comparison with the Branches of Knowledge
 summary: A short sūtra set at Śrāvastī in which the Buddha contrasts worldly skills and branches of knowledge—which cannot end dissatisfaction—with the four realisations and the eightfold path taught by Tathāgatas.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vidyāsthānopamasūtra

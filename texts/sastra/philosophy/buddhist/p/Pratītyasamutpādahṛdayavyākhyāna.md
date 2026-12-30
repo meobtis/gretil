@@ -1,6 +1,6 @@
 ---
 title: Pratītyasamutpādahṛdayavyākhyāna
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 因緣心論釋 (Yinyuan xin lun shi)
     url: https://cbetaonline.dila.edu.tw/en/T1654_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Pratītyasamutpādahṛdayavyākhyāna

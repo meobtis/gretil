@@ -1,6 +1,6 @@
 ---
 title: Śiṣyalekha
-category: Buddhist Religious Literature
+category: sastra/lekha
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Letter to a Disciple
 summary: A Sanskrit verse epistle in 115 stanzas attributed to Candragomin, surveying the dissatisfactions of the cycle of rebirth and urging a disciple to turn from sensual pursuits and strive for the welfare of all beings.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śiṣyalekha

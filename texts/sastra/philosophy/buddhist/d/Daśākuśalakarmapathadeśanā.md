@@ -1,6 +1,6 @@
 ---
 title: Daśākuśalakarmapathadeśanā
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 十不善業道經 (Shí bùshàn yèdào jīng, attributed to Aśvaghoṣa)
     url: https://cbetaonline.dila.edu.tw/en/T0727_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Daśākuśalakarmapathadeśanā

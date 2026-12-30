@@ -1,6 +1,6 @@
 ---
 title: Hetubinduṭīkā (commentary on Dharmakīrti's Hetubindu)
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Commentary on the Hetubindu
 summary: Bhaṭṭa Arcaṭa's detailed Sanskrit commentary on Dharmakīrti's Hetubindu, explaining each passage on logical reasons, inference, momentariness, causality, and non-apprehension.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Hetubinduṭīkā (commentary on Dharmakīrti's Hetubindu)

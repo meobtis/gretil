@@ -1,6 +1,6 @@
 ---
 title: Prātimokṣasūtra of the Mahāsāṃghikas
-category: Buddhist Religious Literature
+category: vinaya/pratimoksa
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 摩訶僧祇律 (Mohe sengqi lü)
     url: https://cbetaonline.dila.edu.tw/en/T1425_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Prātimokṣasūtra of the Mahāsāṃghikas

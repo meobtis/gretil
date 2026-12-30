@@ -1,7 +1,7 @@
 ---
 title: Sekoddeśa
-category: Buddhist Philosophy
-section: Sastra / Philosophy / Buddhist
+category: tantra/tantras
+section: Advaya tantra
 buddhist: true
 script: iast
 language: sa
@@ -20,6 +20,7 @@ keywords:
 english_title: Summary of Consecration
 summary: A 174-verse Kālacakra treatise in the form of the Bhagavān's reply to King Sucandra on the sevenfold, threefold, and unsurpassed consecrations, visionary signs, subtle channels, and unchanging bliss.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Sekoddeśa

@@ -1,6 +1,6 @@
 ---
 title: Ālambanaparīkṣā
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 觀所緣緣論 (Guan suoyuan yuan lun)
     url: https://cbetaonline.dila.edu.tw/en/T1624_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Ālambanaparīkṣā

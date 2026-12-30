@@ -1,6 +1,6 @@
 ---
 title: Saṃyuktāgama (966-972 according to the Chinese canon)
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -56,6 +56,7 @@ parallels:
     ref: Toh 1-1 (parallel to SA 969)
     title: རབ་ཏུ་འབྱུང་བའི་གཞི། (Pravrajyāvastu)
     url: https://84000.co/translation/toh1-1
+source_category: Buddhist Religious Literature
 ---
 
 # Saṃyuktāgama (966-972 according to the Chinese canon)

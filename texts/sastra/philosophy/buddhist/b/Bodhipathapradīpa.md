@@ -1,6 +1,6 @@
 ---
 title: Bodhipathapradīpa
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: A Lamp for the Path to Awakening
 summary: A verse treatise of sixty-nine stanzas attributed to Atiśa that classifies practitioners into three scopes and outlines the Mahāyāna path from refuge and bodhisattva vows through calm abiding, wisdom, and tantric initiation.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Bodhipathapradīpa

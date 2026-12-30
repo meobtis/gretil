@@ -1,6 +1,6 @@
 ---
 title: Hetubinduṭīkāloka (subcommentary on Arcaṭa's Hetubinduṭīkā on Dharmakīrti's Hetubindu)
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Light on the Commentary on the Hetubindu
 summary: Durvekamiśra's Sanskrit subcommentary on Arcaṭa's Hetubinduṭīkā, giving word-by-word grammatical and philosophical explanations across the whole commentary.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Hetubinduṭīkāloka (subcommentary on Arcaṭa's Hetubinduṭīkā on Dharmakīrti's Hetubindu)

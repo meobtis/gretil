@@ -1,6 +1,6 @@
 ---
 title: Candrasūtra
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: ཟླ་བའི་མདོ། (Zla ba'i mdo)
     url: https://84000.co/translation/toh331
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Candrasūtra

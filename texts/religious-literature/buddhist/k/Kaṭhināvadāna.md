@@ -1,6 +1,6 @@
 ---
 title: Kaṭhināvadāna
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -18,6 +18,7 @@ keywords:
   - Sanskrit -- Religious Literature -- Buddhist
 summary: A Sanskrit compilation combining ritual instructions for lay donors and bhikṣus in the kaṭhina robe-offering ceremony with verses from the Lake Anavatapta gathering, stanzas on the fruits of offerings, and three past-life narratives of the Buddha.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Kaṭhināvadāna

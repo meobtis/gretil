@@ -1,6 +1,6 @@
 ---
 title: Āpattideśanāvidhi
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Ritual for the Confession of Downfalls
 summary: A brief liturgical manual attributed to Dīpaṃkaraśrījñāna (Atiśa) giving a three-part confession formula for transgressions of the prātimokṣa, bodhisattva, and tantric commitments, together with brief responses for the officiant and saṃgha.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Āpattideśanāvidhi

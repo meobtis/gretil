@@ -1,6 +1,6 @@
 ---
 title: Sūtrārthasamuccayopadeśa
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Instruction That Gathers the Meaning of the Sūtras
 summary: A prose work with an opening homage verse attributed to Dīpaṅkaraśrījñāna (Atiśa) that explains fifty bodhisattva qualities through everyday similes, lists fifty-five and thirty-two obstacles to awakening from sūtras, and advises seeking a true teacher and reading the sūtras constantly.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Sūtrārthasamuccayopadeśa

@@ -1,6 +1,6 @@
 ---
 title: Samādhisaṃbhāraparivarta
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Chapter on the Accumulations for Focus
 summary: A twelve-verse tantric manual attributed to Dīpaṃkaraśrījñāna (Atīśa) outlining the bodhicitta foundation, reliance on a guru, initiations, and the limbs of focus and their opposites.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Samādhisaṃbhāraparivarta

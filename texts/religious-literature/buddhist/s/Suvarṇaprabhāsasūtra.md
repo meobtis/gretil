@@ -1,6 +1,6 @@
 ---
 title: Suvarṇaprabhāsasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -45,6 +45,7 @@ parallels:
     title: gser 'od dam pa mdo sde'i dbang po'i rgyal po
     url: https://84000.co/translation/toh557
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Suvarṇaprabhāsasūtra

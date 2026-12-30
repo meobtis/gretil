@@ -1,6 +1,6 @@
 ---
 title: Abhisamayālaṃkāravivaraṇa
-category: Buddhist Philosophy
+category: sastra/prajnaparamita-sastra
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Brief Explanation of the Topics Included in the Ornament of Clear Realisation
 summary: A concise Sanskrit prose handbook that sets out the eight subjects and seventy topics of the Abhisamayālaṅkāra, giving each topic's definition, divisions, and scope along with the corresponding root verses.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhisamayālaṃkāravivaraṇa

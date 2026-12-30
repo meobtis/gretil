@@ -1,6 +1,6 @@
 ---
 title: Yaśodharācarita
-category: Buddhist Religious Literature
+category: verse/kavya
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: The Story of Yaśodharā
 summary: A fifty-five-verse Sanskrit poem by Davuldeṇa Jñāneśvara Mahāsthavira portraying Yaśodharā's grief at Kapilavastu after Siddhārtha's departure, her exchanges with household and park attendants, and the park-keeper's account of his birth and youth.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Yaśodharācarita

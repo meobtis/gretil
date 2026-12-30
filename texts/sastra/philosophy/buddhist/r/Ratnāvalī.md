@@ -1,6 +1,6 @@
 ---
 title: Ratnāvalī
-category: Buddhist Philosophy
+category: sastra/lekha
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 寶行王正論
     url: https://cbetaonline.dila.edu.tw/en/T1656_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Ratnāvalī

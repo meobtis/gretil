@@ -1,6 +1,6 @@
 ---
 title: Abhisamayālaṃkāravṛttiḥ sphuṭārthā
-category: Buddhist Philosophy
+category: sastra/prajnaparamita-sastra
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Clear-Meaning Commentary on the Ornament of Clear Realisation
 summary: Haribhadra's eight-chapter Sanskrit prose-and-verse commentary on Maitreya's Abhisamayālaṃkāra, explaining each stanza through the eight subjects, seventy topics, and alternate threefold and sixfold summaries, and ending with a Tibetan translation colophon.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhisamayālaṃkāravṛttiḥ sphuṭārthā

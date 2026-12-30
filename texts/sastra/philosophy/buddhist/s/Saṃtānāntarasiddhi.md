@@ -1,6 +1,6 @@
 ---
 title: Saṃtānāntarasiddhi
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Proof of Other Mindstreams
 summary: Dharmakīrti's short treatise in one opening verse and ninety-three prose sections arguing that a Yogācāra idealist can infer other mindstreams from apparent bodily and verbal activity just as validly as a realist, and explaining yogic knowledge of other minds.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Saṃtānāntarasiddhi

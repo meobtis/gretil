@@ -1,6 +1,6 @@
 ---
 title: Pramāṇavārttika
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -18,6 +18,7 @@ keywords:
 english_title: Commentary on Valid Cognition
 summary: Dharmakīrti's verse treatise in four chapters on valid cognition, perception, inference for oneself, and inference for others, framed as a commentary on Dignāga's Pramāṇasamuccaya.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Pramāṇavārttika

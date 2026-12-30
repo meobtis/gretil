@@ -1,6 +1,6 @@
 ---
 title: Abhidharmakośa
-category: Buddhist Philosophy
+category: sastra/abhidharma
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 阿毘達磨俱舍論本頌 (Apidamo jushe lun bensong)
     url: https://cbetaonline.dila.edu.tw/en/T1560_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhidharmakośa

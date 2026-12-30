@@ -1,7 +1,7 @@
 ---
 title: Śatapañcāśatka
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: verse/stotra-buddha
+section: Śākyamuni
 buddhist: true
 script: iast
 language: sa
@@ -25,6 +25,7 @@ parallels:
     title: 佛說一百五十讚佛頌
     url: https://cbetaonline.dila.edu.tw/en/T1680_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śatapañcāśatka

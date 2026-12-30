@@ -1,7 +1,7 @@
 ---
 title: Pañcakrama
-category: Buddhist Philosophy
-section: Sastra / Philosophy / Buddhist
+category: tantra/tantra-commentary
+section: Yogottara tantra
 buddhist: true
 script: iast
 language: sa
@@ -20,6 +20,7 @@ keywords:
 english_title: The Five Stages
 summary: A Sanskrit tantric treatise in five chapters (krama) on the completion process of the Guhyasamāja tradition, attributed to Nāgārjuna with its second chapter ascribed to Śākyamitra.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Pañcakrama

@@ -1,6 +1,6 @@
 ---
 title: Śatagāthā
-category: Buddhist Philosophy
+category: verse/anthologies
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: One Hundred Verses
 summary: A collection of 107 Sanskrit aphoristic verses (nīti) attributed to Vararuci, offering maxims on learning, character, friendship, governance, avoiding deceitful people, and turning toward the Dharma in the face of impermanence and death.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Śatagāthā

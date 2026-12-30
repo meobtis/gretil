@@ -1,6 +1,6 @@
 ---
 title: Mṛtyuvañcanasitatārāsādhana
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Sādhana of White Tārā for Cheating Death
 summary: A fifteen-verse sādhana extracted from a death-averting compendium associated with Vāgīśvara, instructing the practitioner to visualise White Tārā with an eight-spoked wheel at her heart and recite her ten-syllable mantra for six months.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mṛtyuvañcanasitatārāsādhana

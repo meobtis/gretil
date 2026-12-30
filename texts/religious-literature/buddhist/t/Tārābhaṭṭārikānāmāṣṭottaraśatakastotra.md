@@ -1,7 +1,7 @@
 ---
 title: Tārābhaṭṭārikānāmāṣṭottaraśatakastotra
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: verse/stotra-deity
+section: Āryatārā
 buddhist: true
 script: iast
 language: sa
@@ -28,6 +28,7 @@ parallels:
     title: ལྷ་མོ་སྒྲོལ་མའི་མཚན་བརྒྱ་རྩ་བརྒྱད་པ།
     url: https://84000.co/translation/toh728
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Tārābhaṭṭārikānāmāṣṭottaraśatakastotra

@@ -1,6 +1,6 @@
 ---
 title: Jātakamālā
-category: Buddhist Religious Literature
+category: narratives/jataka
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Garland of Birth Stories
 summary: Thirteen Sanskrit birth stories and legends in mixed prose and verse associated with Gopadatta, illustrating generosity, forbearance, devotion to the Buddha, and the consequences of past actions.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Jātakamālā

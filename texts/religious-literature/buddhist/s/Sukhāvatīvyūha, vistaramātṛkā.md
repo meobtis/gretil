@@ -1,6 +1,6 @@
 ---
 title: Sukhāvatīvyūha, vistaramātṛkā
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -40,6 +40,7 @@ parallels:
     title: 大寶積經無量壽如來會 (Dabaoji jing Wuliangshou rulai hui)
     url: https://cbetaonline.dila.edu.tw/en/T0310_017
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sukhāvatīvyūha, vistaramātṛkā

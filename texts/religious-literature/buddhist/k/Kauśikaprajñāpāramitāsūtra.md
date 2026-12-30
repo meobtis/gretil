@@ -1,6 +1,6 @@
 ---
 title: Kauśikaprajñāpāramitāsūtra
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཀཽ་ཤི་ཀ་ཞེས་བྱ་བ།
     url: https://84000.co/translation/toh19
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Kauśikaprajñāpāramitāsūtra

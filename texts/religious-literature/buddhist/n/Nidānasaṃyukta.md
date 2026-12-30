@@ -1,6 +1,6 @@
 ---
 title: Nidānasaṃyukta
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     ref: Toh 211 (Sūtra 16)
     title: rten cing ’brel bar ’byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba’i mdo
     url: https://84000.co/translation/toh211
+source_category: Buddhist Religious Literature
 ---
 
 # Nidānasaṃyukta

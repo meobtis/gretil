@@ -1,6 +1,6 @@
 ---
 title: Sphuṭārthā Śrīghanācārasaṃgrahaṭīkā
-category: Buddhist Religious Literature
+category: vinaya/vinaya-other
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Clear Meaning Commentary on the Compendium of Novice Conduct
 summary: Jayarakṣita's Sanskrit prose commentary on the Śrīghanācārasaṃgraha, explaining the ten precepts and supplementary monastic etiquette for novices (śrāmaṇera) within a Mahāsāṃghika lineage.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sphuṭārthā Śrīghanācārasaṃgrahaṭīkā

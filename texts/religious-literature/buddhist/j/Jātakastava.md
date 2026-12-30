@@ -1,6 +1,6 @@
 ---
 title: Jātakastava
-category: Buddhist Religious Literature
+category: verse/stotra-buddha
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Hymn on the Birth Stories
 summary: A twenty-verse Sanskrit hymn attributed to Jñānayaśas that praises the Buddha by recalling deeds from his former lives as a bodhisattva and dedicating the merit to the welfare of beings.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Jātakastava

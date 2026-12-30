@@ -1,6 +1,6 @@
 ---
 title: Tarkasopāna
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Steps of Reasoning
 summary: A three-chapter manual of Buddhist epistemology and logic by Vidyākaraśānti, treating valid cognition, the four kinds of perception, inference for oneself, inference for others, fallacies, and sham rejoinders.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Tarkasopāna

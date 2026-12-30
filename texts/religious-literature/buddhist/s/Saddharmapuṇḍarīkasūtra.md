@@ -1,6 +1,6 @@
 ---
 title: Saddharmapuṇḍarīkasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: dam pa'i chos pad ma dkar po
     url: https://84000.co/translation/toh113
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Saddharmapuṇḍarīkasūtra

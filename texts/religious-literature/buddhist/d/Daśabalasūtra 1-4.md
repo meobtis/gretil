@@ -1,6 +1,6 @@
 ---
 title: Daśabalasūtra 1-4
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -44,6 +44,7 @@ parallels:
     title: 雜阿含經
     url: https://cbetaonline.dila.edu.tw/en/T0099_026
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Daśabalasūtra 1-4

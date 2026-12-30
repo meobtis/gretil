@@ -1,6 +1,6 @@
 ---
 title: Vādarahasya also known as Udayananirākaraṇa
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: The Refutation of Udayana (The Secret of Debate)
 summary: A three-chapter Sanskrit treatise of Buddhist epistemology and logic, attributed in colophons to Ratnakīrti, defending momentariness and the exclusion theory of meaning against Nyāya arguments associated with Udayana.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Vādarahasya also known as Udayananirākaraṇa

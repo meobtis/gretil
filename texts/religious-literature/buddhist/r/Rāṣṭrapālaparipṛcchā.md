@@ -1,6 +1,6 @@
 ---
 title: Rāṣṭrapālaparipṛcchā
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: འཕགས་པ་ཡུལ་འཁོར་སྐྱོང་གིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh62
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Rāṣṭrapālaparipṛcchā

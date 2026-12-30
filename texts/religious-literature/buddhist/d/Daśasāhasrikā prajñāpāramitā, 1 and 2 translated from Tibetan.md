@@ -1,6 +1,6 @@
 ---
 title: Daśasāhasrikā prajñāpāramitā, 1 and 2 translated from Tibetan
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཁྲི་པ། (Shes rab kyi pha rol tu phyin pa khri pa)
     url: https://84000.co/translation/toh11
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Daśasāhasrikā prajñāpāramitā, 1 and 2 translated from Tibetan

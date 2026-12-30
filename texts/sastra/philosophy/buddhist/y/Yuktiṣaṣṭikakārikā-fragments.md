@@ -1,6 +1,6 @@
 ---
 title: Yuktiṣaṣṭikakārikā-fragments
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 六十頌如理論 (Liushi song ruli lun)
     url: https://cbetaonline.dila.edu.tw/en/T1575_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Yuktiṣaṣṭikakārikā-fragments

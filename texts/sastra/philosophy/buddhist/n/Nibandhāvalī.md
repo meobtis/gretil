@@ -1,6 +1,6 @@
 ---
 title: Nibandhāvalī
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Garland of Ratnakīrti's Treatises
 summary: Ten philosophical treatises by the eleventh-century logician Ratnakīrti on omniscience, refuting a creator god, exclusion theory (apoha), momentariness, means of cognition, invariable concomitance, enduring objects, variegated non-duality, and other mindstreams.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Nibandhāvalī

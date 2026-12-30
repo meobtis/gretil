@@ -1,6 +1,6 @@
 ---
 title: Avadānaśataka
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 撰集百緣經 (Zhuanji baiyuan jing)
     url: https://cbetaonline.dila.edu.tw/en/T0200_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Avadānaśataka

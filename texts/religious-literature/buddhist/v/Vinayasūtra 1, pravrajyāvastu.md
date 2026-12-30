@@ -1,6 +1,6 @@
 ---
 title: Vinayasūtra 1, pravrajyāvastu
-category: Buddhist Religious Literature
+category: vinaya/vinaya-other
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Auto-commentary on the Vinayasūtra
 summary: Guṇaprabha's own prose commentary on the first section (Pravrajyāvastu) of his Vinayasūtra, explaining word by word the rules for novice admission, full ordination, dependency, and bhikṣuṇī discipline.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vinayasūtra 1, pravrajyāvastu

@@ -1,6 +1,6 @@
 ---
 title: Subhāṣitaratnakaraṇḍakathā
-category: Buddhist Religious Literature
+category: verse/anthologies
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Discourses Forming a Casket of Jewels of Fine Sayings
 summary: A Sanskrit verse treatise of twenty-seven short discourses—attributed in its closing colophon to ācārya Śūra—urging hearers to cultivate merit, generosity, shrine devotion, and the six perfections.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Subhāṣitaratnakaraṇḍakathā

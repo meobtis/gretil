@@ -1,6 +1,6 @@
 ---
 title: Caryāsaṃgrahapradīpa
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: A Lamp Summarising Conduct
 summary: A twenty-two-verse Sanskrit manual attributed to Dīpaṃkaraśrījñāna (Atiśa) setting out the daily conduct, ethical restraint, mental cultivation, meals, offerings, and sleep of a bodhisattva practising the perfection path.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Caryāsaṃgrahapradīpa

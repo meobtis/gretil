@@ -1,6 +1,6 @@
 ---
 title: Sambandhaparīkṣā with Prabhācandra's commentary
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Exposition of the Examination of Relations
 summary: Prabhācandra's Sanskrit prose commentary on the first twenty-two verses of Dharmakīrti's Sambandhaparīkṣā, examining and rejecting real relations between existents.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Sambandhaparīkṣā with Prabhācandra's commentary

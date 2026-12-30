@@ -1,6 +1,6 @@
 ---
 title: Mekhalādhāraṇī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: "'Phags pa me kha la zhes bya ba'i gzungs"
     url: https://84000.co/translation/toh772
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mekhalādhāraṇī

@@ -1,6 +1,6 @@
 ---
 title: Caryāmelāvaṇapradīpa
-category: Buddhist Philosophy
+category: tantra/sadhana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Lamp that Integrates the Practices
 summary: An eleven-chapter Vajrayāna treatise attributed to Āryadeva in the Noble Guhyasamāja tradition, setting out the gradual completion-stage path across the isolation of body, speech, and mind, the two truths, and non-elaborated conduct.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Caryāmelāvaṇapradīpa

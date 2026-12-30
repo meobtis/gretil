@@ -1,7 +1,7 @@
 ---
 title: Advayasiddhi
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: tantra/tantra-commentary
+section: Yogottara tantra
 buddhist: true
 script: iast
 language: sa
@@ -19,6 +19,7 @@ keywords:
 english_title: Accomplishment of Non-Duality
 summary: A thirty-six-verse tantric manual attributed to the yoginī Lakṣmīṅkarā setting out a sādhana of Vajrasattva without external maṇḍalas, lunar days, or purity rules, teaching worship of the body through reality contemplation, respect for women as prajñā, and reliance on the teacher.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Advayasiddhi

@@ -1,6 +1,6 @@
 ---
 title: Caturdharmanirdeśasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: "'Phags pa chos bzhi bstan pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh249
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Caturdharmanirdeśasūtra

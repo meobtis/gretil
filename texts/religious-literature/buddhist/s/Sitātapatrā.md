@@ -1,6 +1,6 @@
 ---
 title: Sitātapatrā
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -44,6 +44,7 @@ parallels:
     title: ’phags pa de bzhin gshegs pa’i gtsug tor nas byung ba’i gdugs dkar po can gzhan gyis mi thub pa zhes bya ba’i gzungs
     url: https://84000.co/translation/toh593
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sitātapatrā

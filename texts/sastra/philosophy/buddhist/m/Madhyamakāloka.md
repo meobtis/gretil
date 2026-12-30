@@ -1,6 +1,6 @@
 ---
 title: Madhyamakāloka
-category: Buddhist Philosophy
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Illumination of the Middle Way
 summary: Kamalaśīla's treatise establishing through scripture and reasoning that all phenomena lack intrinsic nature and that there is ultimately one vehicle, presented as replies to seventy-eight objections.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Madhyamakāloka

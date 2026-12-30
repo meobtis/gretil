@@ -1,6 +1,6 @@
 ---
 title: Gaṇḍavyūhasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -40,6 +40,7 @@ parallels:
     title: Sangs rgyas phal po che (chapter 45, ’Phags pa sdong po bkod pa)
     url: https://84000.co/translation/toh44-45
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Gaṇḍavyūhasūtra

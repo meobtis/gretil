@@ -1,6 +1,6 @@
 ---
 title: Larger Prajñāpāramitā
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -40,6 +40,7 @@ parallels:
     title: "'Phags pa shes rab kyi pha rol tu phyin pa stong phrag nyi shu lnga pa"
     url: https://84000.co/translation/toh9
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Larger Prajñāpāramitā

@@ -1,6 +1,6 @@
 ---
 title: Śrāvakabhūmi
-category: Buddhist Religious Literature
+category: sastra/yogacara
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: The Level of the Hearers
 summary: The thirteenth level of the Basic Section of the Yogācārabhūmi, organised in four yogasthānas setting out the disciple's lineage, entry, renunciation, classification of practitioners, mental progress, and mundane and supramundane paths to liberation.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śrāvakabhūmi

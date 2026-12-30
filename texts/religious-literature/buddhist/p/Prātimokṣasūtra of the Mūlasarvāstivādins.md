@@ -1,6 +1,6 @@
 ---
 title: Prātimokṣasūtra of the Mūlasarvāstivādins
-category: Buddhist Religious Literature
+category: vinaya/pratimoksa
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 根本說一切有部毘奈耶 (Genben Shuoyiqieyoubu pinaiye)
     url: https://cbetaonline.dila.edu.tw/en/T1442_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Prātimokṣasūtra of the Mūlasarvāstivādins

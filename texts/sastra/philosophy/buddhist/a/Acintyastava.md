@@ -1,7 +1,7 @@
 ---
 title: Acintyastava
-category: Buddhist Philosophy
-section: Sastra / Philosophy / Buddhist
+category: verse/stotra-buddha
+section: Madhyamaka
 buddhist: true
 script: iast
 language: sa
@@ -19,6 +19,7 @@ keywords:
 english_title: Hymn to the Unthinkable One
 summary: A fifty-nine-verse Sanskrit hymn of praise to the Buddha, attributed to Nāgārjuna, presenting emptiness, contingent coarising, and the absence of intrinsic nature.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Acintyastava

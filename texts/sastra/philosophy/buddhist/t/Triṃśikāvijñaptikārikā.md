@@ -1,6 +1,6 @@
 ---
 title: Triṃśikāvijñaptikārikā
-category: Buddhist Philosophy
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -28,6 +28,7 @@ parallels:
     title: 轉識論 (Zhuanshi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1587_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Triṃśikāvijñaptikārikā

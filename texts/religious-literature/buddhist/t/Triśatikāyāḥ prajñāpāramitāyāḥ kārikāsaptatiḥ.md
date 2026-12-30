@@ -1,6 +1,6 @@
 ---
 title: Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ
-category: Buddhist Religious Literature
+category: sastra/prajnaparamita-sastra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -25,6 +25,7 @@ parallels:
     title: 能斷金剛般若波羅蜜多經論頌 (Nengduan jin'gang bore boluomiduo jing lun song)
     url: https://cbetaonline.dila.edu.tw/en/T1514_001
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ

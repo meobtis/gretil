@@ -1,6 +1,6 @@
 ---
 title: Guhyasamājamaṇḍalavidhi
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -20,6 +20,7 @@ keywords:
 english_title: Procedure for the Guhyasamāja Maṇḍala
 summary: A Sanskrit verse ritual manual by Dīpaṃkarabhadra of the Jñānapāda school setting out the qualifications of the officiating master, preliminary practices, maṇḍala drawing, fire offering, and disciple initiation in the Guhyasamāja cycle.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Guhyasamājamaṇḍalavidhi

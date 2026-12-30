@@ -1,7 +1,7 @@
 ---
 title: Prajñāpāramitāstotra
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: verse/stotra-deity
+section: Prajñāpāramitā
 buddhist: true
 script: iast
 language: sa
@@ -25,6 +25,7 @@ parallels:
     title: 大智度論（卷十八）
     url: https://cbetaonline.dila.edu.tw/en/T1509_018
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Prajñāpāramitāstotra

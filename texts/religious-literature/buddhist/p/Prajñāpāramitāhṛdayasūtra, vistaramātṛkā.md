@@ -1,6 +1,6 @@
 ---
 title: Prajñāpāramitāhṛdayasūtra, vistaramātṛkā
-category: Buddhist Religious Literature
+category: sutra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -37,6 +37,7 @@ parallels:
     title: བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།
     url: https://84000.co/translation/toh21
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Prajñāpāramitāhṛdayasūtra, vistaramātṛkā

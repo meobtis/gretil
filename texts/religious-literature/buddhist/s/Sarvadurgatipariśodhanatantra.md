@@ -1,7 +1,7 @@
 ---
 title: Sarvadurgatipariśodhanatantra
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: tantra/tantras
+section: Yoga tantra
 buddhist: true
 script: iast
 language: sa
@@ -32,6 +32,7 @@ parallels:
     title: ངན་སོང་ཡོངས་སུ་སྦྱོང་བ་རྒྱལ་པོའི་བརྟག་པ་ཕྱོགས་གཅིག་པ།
     url: https://84000.co/translation/toh485
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Sarvadurgatipariśodhanatantra

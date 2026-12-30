@@ -1,6 +1,6 @@
 ---
 title: Pāramitāsamāsa
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Compendium of the Perfections
 summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's progress through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Pāramitāsamāsa

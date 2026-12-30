@@ -1,6 +1,6 @@
 ---
 title: Abhisamayālaṃkāra
-category: Buddhist Philosophy
+category: sastra/prajnaparamita-sastra
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Ornament of Clear Realisation
 summary: A verse treatise of eight chapters attributed to Maitreya that organises the Prajñāpāramitā sūtras into eight clear realisations—three knowledges, four applications, and the dharmakāya—and seventy subtopics.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Abhisamayālaṃkāra

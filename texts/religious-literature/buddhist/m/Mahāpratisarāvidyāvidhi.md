@@ -1,6 +1,6 @@
 ---
 title: Mahāpratisarāvidyāvidhi
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: The Spell-Manual of Mahāpratisarā
 summary: A short ritual manual giving step-by-step instructions for drawing the protective diagram (cakra) of Mahāpratisarā and inscribing its concentric rings of mantras, seed syllables, vajras, and lotuses.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahāpratisarāvidyāvidhi

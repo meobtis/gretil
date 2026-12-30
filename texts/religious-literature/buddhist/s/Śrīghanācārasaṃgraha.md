@@ -1,6 +1,6 @@
 ---
 title: Śrīghanācārasaṃgraha
-category: Buddhist Religious Literature
+category: vinaya/vinaya-other
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Compendium of the Conduct of Novices
 summary: A Sanskrit verse manual in four chapters on the conduct and daily discipline of a Buddhist novice (śrāmaṇera), covering going for refuge, the ten precepts, and etiquette toward senior bhikṣus.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Śrīghanācārasaṃgraha

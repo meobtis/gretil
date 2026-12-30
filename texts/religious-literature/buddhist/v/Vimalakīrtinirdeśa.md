@@ -1,6 +1,6 @@
 ---
 title: Vimalakīrtinirdeśa
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -36,6 +36,7 @@ parallels:
     title: "'Phags pa dri ma med par grags pas bstan pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh176
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Vimalakīrtinirdeśa

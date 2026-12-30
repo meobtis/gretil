@@ -1,6 +1,6 @@
 ---
 title: Mahāmāyūrīvidyārājñī
-category: Buddhist Religious Literature
+category: tantra/dharani
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -48,6 +48,7 @@ parallels:
     title: rig sngags kyi rgyal mo rma bya chen mo
     url: https://84000.co/translation/toh559
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mahāmāyūrīvidyārājñī

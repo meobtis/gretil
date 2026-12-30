@@ -1,6 +1,6 @@
 ---
 title: Ahoratravratakathā
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Story of the Day-and-Night Vow
 summary: Two Sanskrit versions of a narrative text on the day-and-night vow (ahorātravrata) and caitya worship—one in prose with inserted verses set at Kapilavastu, and one in prose and 140 numbered verses set at Śrāvastī.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Ahoratravratakathā

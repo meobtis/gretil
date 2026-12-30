@@ -1,7 +1,7 @@
 ---
 title: Mañjuśrīmūlakalpa
-category: Buddhist Religious Literature
-section: Religious Literature / Buddhist
+category: tantra/tantras
+section: Kriyā tantra
 buddhist: true
 script: iast
 language: sa
@@ -28,6 +28,7 @@ parallels:
     title: "'Phags pa 'jam dpal gyi rtsa ba'i rgyud"
     url: https://84000.co/translation/toh543
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Mañjuśrīmūlakalpa

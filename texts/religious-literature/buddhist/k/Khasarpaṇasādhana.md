@@ -1,6 +1,6 @@
 ---
 title: Khasarpaṇasādhana
-category: Buddhist Religious Literature
+category: tantra/sadhana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Sādhana of Khasarpaṇa
 summary: A concise Sanskrit prose ritual manual ascribed to Śubhaṅkara for visualising and worshipping Avalokiteśvara as Khasarpaṇa together with his four-deity retinue.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Khasarpaṇasādhana

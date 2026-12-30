@@ -1,6 +1,6 @@
 ---
 title: Ahorātravratacaityasevānuśaṃsāvadāna
-category: Buddhist Religious Literature
+category: narratives/avadana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -19,6 +19,7 @@ keywords:
 english_title: Avadāna on the Benefits of Serving Caityas in the Day-and-Night Vow
 summary: A 356-verse avadāna in which Upagupta, answering King Aśoka at the Kukkuṭārāma, recounts the Buddha’s teaching at Jetavana on the rules, ritual procedures, and benefits of the day-and-night vow (ahorātravrata) and caitya worship.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Ahorātravratacaityasevānuśaṃsāvadāna

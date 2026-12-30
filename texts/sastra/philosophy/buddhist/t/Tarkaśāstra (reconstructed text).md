@@ -1,6 +1,6 @@
 ---
 title: Tarkaśāstra (reconstructed text)
-category: Buddhist Philosophy
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast
@@ -24,6 +24,7 @@ parallels:
     title: 如實論 (Rushi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1633_001
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Tarkaśāstra (reconstructed text)
