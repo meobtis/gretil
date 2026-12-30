@@ -1,6 +1,6 @@
 ---
 title: Prajñāpāramitāpiṇḍārtha
-category: sastra/prajnaparamita-sastra
+category: sastra/prajnaparamita
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast

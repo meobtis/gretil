@@ -1,6 +1,6 @@
 ---
 title: Āyuḥparyantasūtra
-category: sutra/mahayana-sutra
+category: sutra/core-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

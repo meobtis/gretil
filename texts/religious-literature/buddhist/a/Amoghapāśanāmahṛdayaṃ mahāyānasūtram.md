@@ -1,6 +1,6 @@
 ---
 title: Amoghapāśanāmahṛdayaṃ mahāyānasūtram
-category: tantra/dharani
+category: sutra/vajra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

@@ -1,6 +1,6 @@
 ---
 title: Tattvasaṃgraha
-category: sastra/madhyamaka-yogacara
+category: sastra/pramana
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast

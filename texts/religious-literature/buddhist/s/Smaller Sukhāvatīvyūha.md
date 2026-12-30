@@ -1,6 +1,6 @@
 ---
 title: Smaller Sukhāvatīvyūha
-category: sutra/mahayana-sutra
+category: sutra/pure-land
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

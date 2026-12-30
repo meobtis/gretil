@@ -1,6 +1,6 @@
 ---
 title: Ratnāvalī
-category: sastra/lekha
+category: sastra/madhyamaka
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast

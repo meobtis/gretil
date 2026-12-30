@@ -1,6 +1,6 @@
 ---
 title: Bodhisattvaprātimokṣasūtra
-category: vinaya/pratimoksa
+category: vinaya/bodhisattva-vajra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

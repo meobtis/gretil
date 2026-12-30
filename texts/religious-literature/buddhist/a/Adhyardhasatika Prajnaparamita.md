@@ -1,6 +1,6 @@
 ---
 title: Adhyardhasatika Prajnaparamita
-category: sutra/prajnaparamita
+category: sutra/vajra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

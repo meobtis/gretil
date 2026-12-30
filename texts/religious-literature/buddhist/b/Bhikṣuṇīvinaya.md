@@ -1,6 +1,6 @@
 ---
 title: Bhikṣuṇīvinaya
-category: vinaya/vinaya-other
+category: vinaya/manuals
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

@@ -1,6 +1,6 @@
 ---
 title: Saddharmalaṅkāvatārasūtra
-category: sutra/mahayana-sutra
+category: sutra/yogacara
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

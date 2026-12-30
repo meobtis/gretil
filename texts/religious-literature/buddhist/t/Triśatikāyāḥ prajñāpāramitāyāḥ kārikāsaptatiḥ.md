@@ -1,6 +1,6 @@
 ---
 title: Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ
-category: sastra/prajnaparamita-sastra
+category: sastra/prajnaparamita
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

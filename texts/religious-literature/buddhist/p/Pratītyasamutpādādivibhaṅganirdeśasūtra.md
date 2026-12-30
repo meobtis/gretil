@@ -1,6 +1,6 @@
 ---
 title: Pratītyasamutpādādivibhaṅganirdeśasūtra
-category: sutra/early-discourses
+category: sutra/core-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

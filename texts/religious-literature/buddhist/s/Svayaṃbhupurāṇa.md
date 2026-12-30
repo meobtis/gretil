@@ -1,6 +1,6 @@
 ---
 title: Svayaṃbhupurāṇa
-category: narratives/avadana
+category: narratives/vrata-purana
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

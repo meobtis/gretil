@@ -1,6 +1,6 @@
 ---
 title: Sarvatathāgatādhiṣṭhānavyūhasūtra
-category: sutra/mahayana-sutra
+category: sutra/vajra
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

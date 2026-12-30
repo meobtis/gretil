@@ -1,6 +1,6 @@
 ---
 title: Saṃyuktāgama (966-972 according to the Chinese canon)
-category: sutra/early-discourses
+category: sutra/core-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

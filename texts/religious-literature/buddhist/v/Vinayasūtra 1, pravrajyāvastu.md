@@ -1,6 +1,6 @@
 ---
 title: Vinayasūtra 1, pravrajyāvastu
-category: vinaya/vinaya-other
+category: vinaya/manuals
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

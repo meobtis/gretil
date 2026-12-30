@@ -1,6 +1,6 @@
 ---
 title: Cittotpādasaṃvaravidhikrama
-category: sastra/madhyamaka-yogacara
+category: sastra/bodhisattva-path
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast

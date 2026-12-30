@@ -1,6 +1,6 @@
 ---
 title: Daśākuśalakarmapathadeśanā
-category: sastra/abhidharma
+category: sastra/bodhisattva-path
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast

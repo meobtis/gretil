@@ -1,6 +1,6 @@
 ---
 title: Śālistambasūtra
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

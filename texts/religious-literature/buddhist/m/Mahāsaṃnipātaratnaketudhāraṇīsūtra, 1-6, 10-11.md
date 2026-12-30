@@ -1,6 +1,6 @@
 ---
 title: Mahāsaṃnipātaratnaketudhāraṇīsūtra, 1-6, 10-11
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

@@ -1,6 +1,6 @@
 ---
 title: Abhidharmasamuccaya
-category: sastra/abhidharma
+category: sastra/yogacara
 section: Sastra / Philosophy / Buddhist
 buddhist: true
 script: iast

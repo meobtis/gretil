@@ -1,6 +1,6 @@
 ---
 title: Samādhirājasūtra, transliteration 1-11, 13, 15-22
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
